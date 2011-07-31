@@ -3,20 +3,20 @@ jurisdiction: "BL"
 number: "649.2"
 title: "Regionales Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/7054/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/188597/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1953"
 format: "pdf"
 ---
 
-1
-
 649.2
+
+1
 
 Regionales Schulabkommen über die gegenseitige
 Aufnahme von Auszubildenden und Ausrichtung von
 Beiträgen (RSA 2009)
-Vom 19. August 2008 (Stand 1. August 2009)
+Vom 19. August 2008 (Stand 1. August 2011)
 
 Zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich, nachfolgend Abkommenskantone
 genannt, wird folgendes Abkommen getroffen:
@@ -25,18 +25,18 @@ genannt, wird folgendes Abkommen getroffen:
 Art. 1
 Zweck
 1
-Dieses Abkommen regelt für die Kindergärten, Volksschulen, allgemein bildenden Schulen auf der Sekundarstufe II sowie die vom Bund nicht anerkannten tertiären Bildungsgänge
+Dieses Abkommen regelt für die Kindergärten, Volksschulen, allgemein bildenden Schulen auf der Sekundarstufe II sowie die vom Bund nicht anerkannten tertiären Bildungsgänge:
 a.
-den interkantonalen Zugang
+den interkantonalen Zugang;
 b.
-die Stellung der Auszubildenden
+die Stellung der Auszubildenden;
 c.
 die Abgeltung, welche die Wohnsitzkantone der Auszubildenden leisten.
 Art. 2
 Geltungsbereich
 1
 Dieses Abkommen gilt für öffentliche und private, vom Standortkanton subventionierte Kindergärten, Volksschulen und allgemein bildende Schulen auf
-der Sekundarstufe II sowie die vom Bund nicht anerkannten tertiären Bildungs gänge.
+der Sekundarstufe II sowie die vom Bund nicht anerkannten tertiären Bildungsgänge.
 Art. 3
 Grundsätze
 1
@@ -62,37 +62,38 @@ Zahlungspflichtiger Wohnsitzkanton
 1
 Als zahlungspflichtiger Wohnsitzkanton gilt:
 a.
-Der Wohnsitzkanton der Pflegefamilie für die unmündigen Auszubildenden.
+der Wohnsitzkanton der Pflegefamilie für die unmündigen Auszubildenden;
 b.
-Der Kanton des zivilrechtlichen Wohnsitzes der Eltern bei unmündigen
-Auszubildenden, die ihren Aufenthaltsort im Schulortskanton oder in einem anderen Kanton haben.
+der Kanton des zivilrechtlichen Wohnsitzes der Eltern bei unmündigen
+Auszubildenden, die ihren Aufenthaltsort im Schulortskanton oder in einem anderen Kanton haben;
 c.
-Der Heimatkanton für mündige Schweizerinnen und Schweizer, deren Eltern im Ausland wohnen oder die elternlos im Ausland wohnen, bei mehreren Heimatkantonen gilt das zuletzt erworbene Bürgerrecht.
+der Heimatkanton für mündige Schweizerinnen und Schweizer, deren Eltern im Ausland wohnen oder die elternlos im Ausland wohnen, bei mehreren Heimatkantonen gilt das zuletzt erworbene Bürgerrecht;
 d.
-Der zugewiesene Kanton für mündige Flüchtlinge und Staatenlose, die elternlos sind oder deren Eltern im Ausland wohnen; vorbehalten bleibt
-Buchstabe f.
+der zugewiesene Kanton für mündige Flüchtlinge und Staatenlose, die elternlos sind oder deren Eltern im Ausland wohnen; vorbehalten bleibt
+Buchstabe f;
 e.
-Der Kanton des zivilrechtlichen Wohnsitzes für mündige Ausländerinnen
+der Kanton des zivilrechtlichen Wohnsitzes für mündige Ausländerinnen
 und Ausländer, die elternlos sind oder dessen Eltern im Ausland wohnen;
-vorbehalten bleibt Buchstabe f.
+vorbehalten bleibt Buchstabe f;
 f.
-Der Kanton, in dem mündige Auszubildende beim Ausbildungsbeginn
-mindestens zwei Jahre ununterbrochen gewohnt haben und, ohne gleichzeitig in Ausbildung zu sein, finanziell unabhängig gewesen sind; als Erwerbstätigkeit gelten auch die Führung eines Familienhaushalts und das
-Leisten von Militärdienst.
+der Kanton, in dem mündige Auszubildende beim Ausbildungsbeginn
+mindestens 2 Jahre ununterbrochen gewohnt haben und, ohne gleichzeitig in Ausbildung zu sein, finanziell unabhängig gewesen sind; als Erwerbstätigkeit gelten auch die Führung eines Familienhaushalts und das
+Leisten von Militärdienst;
 g.
-In allen anderen Fällen der Kanton, in dem sich am Stichdatum der Rechnungsstellung der zivilrechtliche Wohnsitz der Eltern befindet oder aber
+in allen anderen Fällen der Kanton, in dem sich am Stichdatum der Rechnungsstellung der zivilrechtliche Wohnsitz der Eltern befindet oder aber
 der Sitz der zuletzt zuständigen Vormundschaftsbehörde.
 Art. 5
 Voraussetzungen für die Beitragsleistung
 1
-Die Leistung von Kantonsbeiträgen gemäss Anhang I 1) für den ausserkantonalen Schulbesuch setzt die Erteilung einer Bewilligung durch den Wohnsitzkanton voraus.
+Die Leistung von Kantonsbeiträgen gemäss Anhang I1) für den ausserkantonalen Schulbesuch setzt die Erteilung einer Bewilligung durch den Wohnsitzkanton voraus.
 2
 Der Wohnsitzkanton kann eine Bewilligung aus geographischen oder anderen
 wichtigen Gründen erteilen.
 3
 Die ausserkantonalen Auszubildenden auf der Sekundarstufe II und der Tertiärstufe werden vom Standortkanton nur aufgenommen, sofern sie die Aufnahmebestimmungen des Standort- und des Wohnsitzkantons erfüllen.
 
-1) Der Anhang kann auf der entsprechenden Website der NW EDK eingesehen werden.
+1) Anhang I kann auf der entsprechenden Website der NW EDK unter den dort am linken Rand aufgeführten RSA-Listen zu
+den jeweiligen Schuljahren eingesehen werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -105,7 +106,7 @@ GS 37.0189
 Art. 6
 Liste der beitragsberechtigten Schulen
 1
-Als Anhang II1) zu diesem Abkommen wird die Liste der beitragsberechtigten
+Als Anhang II2) zu diesem Abkommen wird die Liste der beitragsberechtigten
 Schulen und Ausbildungsgänge geführt.
 2
 Die Konferenz der Abkommenskantone entscheidet auf Antrag des Standortkantons über die Aufnahme öffentlicher und privater, subventionierter Schulen
@@ -122,7 +123,7 @@ Festsetzung der Kantonsbeiträge
 1
 Die Kantonsbeiträge werden in Form von Pauschalbeiträgen, abgestuft nach
 Schulstufe und Ausbildungsgang, pro Auszubildenden und Jahr, für die Dauer
-von 2 Jahren festgelegt (vgl. Anhang I2)). Sie sind jeweils für ein volles Semester geschuldet.
+von 2 Jahren festgelegt (vgl. Anhang I3)). Sie sind jeweils für ein volles Semester geschuldet.
 2
 Massgebend für die Festlegung der Kantonsbeiträge sind die durchschnittlichen gewichteten Netto-Ausbildungskosten, d.h. die Betriebs- und die Infrastrukturkosten (inkl. Zins- und Kapitalkosten), abzüglich allfälliger Schul- bzw.
 Kurs- und Studiengebühren sowie Beiträge Dritter.
@@ -134,8 +135,10 @@ Nicht beitragsberechtigte Auszubildende
 Auszubildende sowie Anwärterinnen und Anwärter aus Nichtabkommenskantonen oder aus Kantonen, welche ein Angebot gemäss Liste der beitragsberechtigten Schulen belegen, das vom Wohnsitzkanton nicht als beitragsberechtigt anerkannt worden ist, haben keinen Anspruch auf Gleichbehandlung. Sie
 können zu einem Ausbildungsgang zugelassen werden, wenn die Auszubildenden aus den Abkommenskantonen, die das Angebot als beitragsberechtigt anerkennen, Aufnahme gefunden haben und die Finanzierung geregelt ist.
 
-1) Der Anhang kann auf der entsprechenden Website der NW EDK unter den RSA-Listen zu den jeweiligen Schuljahren eingesehen werden.
-2) Der Anhang kann auf der entsprechenden Website der NW EDK eingesehen werden.
+2) Anhang II kann auf der entsprechenden Website der NW EDK unter den dort am linken Rand aufgeführten RSA-Listen zu
+den jeweiligen Schuljahren eingesehen werden. Er ist aufgeteilt in Codeliste und nach Kantonen geordneten Listen.
+3) Anhang I kann auf der entsprechenden Website der NW EDK unter den dort am linken Rand aufgeführten RSA-Listen zu
+den jeweiligen Schuljahren eingesehen werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -150,7 +153,7 @@ GS 37.0189
 Auszubildenden aus Nichtabkommenskantonen oder aus Kantonen, welche
 ein Angebot belegen, das vom Wohnsitzkanton in der Liste der beitragsberechtigten Schulen nicht als beitragsberechtigt anerkannt worden ist, wird neben
 den Schul- bzw. Kurs- und Studiengebühren ein Schulgeld auferlegt, welches
-mindestens der Abgeltung gemäss Anhang I3) zu diesem Abkommen entspricht.
+mindestens der Abgeltung gemäss Anhang I 2) zu diesem Abkommen entspricht.
 Art. 9
 Wohnsitzwechsel von Auszubildenden
 1
@@ -167,18 +170,19 @@ Art. 10 Anmeldeverfahren
 Die Anmeldung der Auszubildenden erfolgt an die aufnehmende Schule. Die
 Schule stellt die Anmeldungen (Liste der Auszubildenden) mit einer Bestätigung über den Wohnsitzkanton bis zum Beginn des Schuljahres dem zuständigen Departement des zahlungspflichtigen Abkommenskantons zu.
 2
-Negative Entscheide hinsichtlich der Übernahme des Kantonsbeitrages werden innert 40 Tagen der aufnehmenden Schule, dem oder der betroffenen Auszubildenden sowie dem zuständigen Departement des aufnehmenden Kantons
-mitgeteilt.
+Negative Entscheide hinsichtlich der Übernahme des Kantonsbeitrages werden innert 40 Tagen der aufnehmenden Schule, dem oder der betroffenen
+Auszubildenden sowie dem zuständigen Departement des aufnehmenden
+Kantons mitgeteilt.
 Art. 11 Rechnungsstellung der Kantonsbeiträge
 1
-Stichdaten für die Ermittlung der Auszubildenden aus den Abkommenskantonen und für die Rechnungsstellung der Kantonsbeiträge sind der 15. November
-und der 15. Mai.
+Stichdaten für die Ermittlung der Auszubildenden aus den Abkommenskantonen und für die Rechnungsstellung der Kantonsbeiträge sind der 15. November und der 15. Mai.
 2
 Der Standortkanton regelt die Zuständigkeit für die Rechnungsstellung an die
 Abkommenskantone. Die Rechnungsstellung erfolgt semesterweise am
 15. November und am 15. Mai. Die Rechnung ist innert 60 Tagen zu begleichen.
 
-3) Der Anhang kann auf der entsprechenden Website der NW EDK eingesehen werden.
+2) Anhang I kann auf der entsprechenden Website der NW EDK unter den dort am linken Rand aufgeführten RSA-Listen zu
+den jeweiligen Schuljahren eingesehen werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -195,20 +199,21 @@ Kantone zusammen, die dem Abkommen beigetreten sind.
 2
 Ihr obliegen die folgenden Aufgaben:
 a.
-die Revision (Aufnahme bzw. Streichung von Schulen/Ausbildungsgängen) der Liste der beitragsberechtigten Schulen
+die Revision (Aufnahme bzw. Streichung von Schulen/Ausbildungsgängen) der Liste der beitragsberechtigten Schulen;
 b.
-die Festlegung der Kantonsbeiträge für eine jeweilige Dauer von 2 Jahren
+die Festlegung der Kantonsbeiträge für eine jeweilige Dauer von 2
+Jahren;
 c.
-die Behandlung der von der vorberatenden Kommission (Sekretärenkommission) in Bezug auf dieses Abkommen z.H. der Konferenz der Abkommenskantone vorbereiteten Geschäfte
+die Behandlung der von der vorberatenden Kommission (Sekretärenkommission) in Bezug auf dieses Abkommen z.H. der Konferenz der Abkommenskantone vorbereiteten Geschäfte;
 d.
-die Abnahme der Berichterstattung der Kommission zum Vollzug des Abkommens
+die Abnahme der Berichterstattung der Kommission zum Vollzug des Abkommens;
 e.
-die Wahl des/r Vorsitzenden der Kommission zum Vollzug des Abkommens
+die Wahl der/s Vorsitzenden der Kommission zum Vollzug des Abkommens;
 f.
 die Zustimmung zur Revision des Abkommens zu erteilen.
 3
-Entscheide im Sinne von Absatz 2 erfordern die Zustimmung der Mehrheit der
-Mitglieder der Konferenz der Abkommenskantone.
+Entscheide im Sinne von Absatz 2 erfordern die Zustimmung der Mehrheit
+der Mitglieder der Konferenz der Abkommenskantone.
 4
 Sie bestimmt die Geschäftsstelle und wählt die begleitende Kommission zum
 Vollzug des Abkommens.
@@ -216,7 +221,7 @@ Art. 13 Geschäftsstelle
 1
 Der Geschäftsstelle obliegen die folgenden Aufgaben:
 a.
-die Information der Abkommenskantone zum Vollzug des Abkommens
+die Information der Abkommenskantone zum Vollzug des Abkommens;
 b.
 die Vorbereitung der Geschäfte der Kommission zum Vollzug des Abkommens zuhanden der Sekretärenkommission und der Konferenz der Abkommenskantone.
 Art. 14 Kommission zum Vollzug des Abkommens
@@ -224,37 +229,40 @@ Art. 14 Kommission zum Vollzug des Abkommens
 Der Kommission zum Vollzug des Abkommens obliegen die folgenden Aufgaben:
 a.
 Vorschläge für die Anpassung und Weiterentwicklung des Abkommens
-ausarbeiten (Initialfunktion)
+ausarbeiten (Initialfunktion);
 b.
-Gegenseitiger Austausch von Erfahrungen und praktische interkantonale
-Kooperation bei der kantonalen Aufgabenerfüllung (Kooperationsfunktion)
+gegenseitiger Austausch von Erfahrungen und praktische interkantonale
+Kooperation bei der kantonalen Aufgabenerfüllung (Kooperationsfunktion);
 c.
-Erarbeitung von Stellungnahmen (Begutachterfunktion)
+Erarbeitung von Stellungnahmen (Begutachterfunktion);
 d.
-die Antragstellung zur Revision der Liste der beitragsberechtigten Schulen
-e.
-die Antragstellung zur Überprüfung und allfälligen Anpassung der
-Kantonsbeiträge
-f.
-die regelmässige Durchführung von Kostenerhebungen
+die Antragstellung zur Revision der Liste der beitragsberechtigten Schulen;
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 37.0189
 
+6
+
 649.2
 
-6
+e.
+
+die Antragstellung zur Überprüfung und allfälligen Anpassung der
+Kantonsbeiträge;
+die regelmässige Durchführung von Kostenerhebungen;
+die periodengerechte Aufgabenplanung;
+Koordinationsaufgaben;
+die Regelung von Verfahrensfragen;
+die Erstellung von Richtlinien zum RSA 2009;
+weitere Vollzugsaufgaben.
+
+f.
 g.
 h.
 i.
 j.
 k.
-
-die periodengerechte Aufgabenplanung
-Koordinationsaufgaben
-die Regelung von Verfahrensfragen
-die Erstellung von Richtlinien zum RSA 2009
-weitere Vollzugsaufgaben.
 
 Art. 15 Schiedsinstanz
 1
@@ -279,13 +287,11 @@ Bedingung für das Inkrafttreten ist, dass mindestens 5 Kantone den Beitritt
 zum RSA 2009 erklärt haben.
 3
 Das Regionale Schulabkommen (RSA 2000)1) über die gegenseitige Aufnahme von Auszubildenden zwischen den Kantonen Aargau, Basel-Landschaft,
-Basel-Stadt, Bern, Freiburg, Luzern, Solothurn und Zürich wird mit der Liste der
-beitragsberechtigten Schulen vom 1. August 2008 auf den Zeitpunkt des Inkrafttretens2) des neuen Abkommens durch Beschluss der Konferenz der Abkommenskantone aufgehoben.
-Art. 18 Kündigung
-1
-Das Abkommen kann unter Einhaltung einer Frist von 2 Jahren jeweils auf
-den 31. Juli durch schriftliche Erklärung an die Geschäftsstelle gekündigt werden, erstmals jedoch nach 5 Beitrittsjahren.
-1) SGS 649.2, GS 34.240
+Basel-Stadt, Bern, Freiburg, Luzern, Solothurn und Zürich wird mit der Liste
+der beitragsberechtigten Schulen vom 1. August 2008 auf den Zeitpunkt des
+Inkrafttretens2) des neuen Abkommens durch Beschluss der Konferenz der Abkommenskantone aufgehoben.
+
+1) GS 34.240
 2) In Kraft seit 1. August 2009.
 
 * Änderungstabellen am Schluss des Erlasses
@@ -296,6 +302,10 @@ GS 37.0189
 
 649.2
 
+Art. 18 Kündigung
+1
+Das Abkommen kann unter Einhaltung einer Frist von 2 Jahren jeweils auf
+den 31. Juli durch schriftliche Erklärung an die Geschäftsstelle gekündigt werden, erstmals jedoch nach 5 Beitrittsjahren.
 Art. 19 Weiterdauer der Verpflichtungen
 1
 Kündigt ein Kanton das Abkommen oder streicht er die Zahlungsbereitschaft
@@ -316,10 +326,12 @@ Der zahlungspflichtige Wohnsitzkanton leistet die Kantonsbeiträge für seine
 Auszubildenden, die einen Ausbildungsgang gemäss RSA 2000 in einem Abkommenskanton belegen bis zum Abschluss der ordentlichen Ausbildung. In
 gleicher Weise bleibt der Anspruch auf Gleichstellung erhalten.
 
-Anhang I zum RSA 2009 2) *
+Anhang I zum RSA 20092) *
 
-1) Der Anhang kann auf der entsprechenden Website der NW EDK eingesehen werden.
-2) Der Anhang kann auf der entsprechenden Website der NW EDK eingesehen werden.
+1) Anhang I kann auf der entsprechenden Website der NW EDK unter den dort am linken Rand aufgeführten RSA-Listen zu
+den jeweiligen Schuljahren eingesehen werden.
+2) Anhang I kann auf der entsprechenden Website der NW EDK unter den dort am linken Rand aufgeführten RSA-Listen zu
+den jeweiligen Schuljahren eingesehen werden.
 
 * Änderungstabellen am Schluss des Erlasses
 
