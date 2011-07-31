@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.311"
 title: "Lehrpersonalverordnung"
 lang: "de"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/127493/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/127497/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22767"
 format: "pdf"
 ---
@@ -72,20 +72,26 @@ nach ihrer Bevölkerungszahl gewichtet.
 Zusätzliche
 Vollzeiteinheiten
 
-§ 2 c. 1 Die Bildungsdirektion teilt den Gemeinden für die Schulleitung folgende zusätzliche Vollzeiteinheiten zu:23
+§ 2 c.37 1 Die Bildungsdirektion teilt den Gemeinden für die
+Schulleitung folgende zusätzliche Vollzeiteinheiten zu:
 a. in Gemeinden mit zehn oder mehr Vollzeiteinheiten 0,04 pro Vollzeiteinheit,
 b. in Gemeinden mit weniger als zehn Vollzeiteinheiten 0,02 pro Vollzeiteinheit und zusätzlich 0,2.
-2 Diese zusätzlichen Vollzeiteinheiten werden jeweils für drei Jahre
-zugeteilt. Vorbehalten bleiben grössere Veränderungen in der Anzahl
-Vollzeiteinheiten einer Gemeinde.21
-3 Die Bildungsdirektion teilt den Gemeinden zusätzlich 0,028 Vollzeiteinheiten pro Lehrerstelle in Vollzeiteinheiten zu. Damit werden
-Lehrpersonen für Aufgaben gemäss § 18 Abs. 3 und 5 des Lehrpersonalgesetzes7 entlastet, die Pensen der Schulleitungen oder die Anzahl
-Vollzeiteinheiten erhöht. Die Schulpflege regelt Verwendung und Aufteilung.22
-4 Die Bildungsdirektion kann zusätzliche Vollzeiteinheiten zuteilen, insbesondere:16
-a. für kleine Gemeinden,
-b. für Gemeinden mit besonderer Siedlungsstruktur,
-c. für Gemeinden mit einem überdurchschnittlichen Anteil von Schülerinnen und Schülern in der Aufnahmeklasse,
-d. bei unvorhergesehenen Veränderungen.
+2 Die Vollzeiteinheiten für die Schulleitungen werden jeweils für
+drei Jahre zugeteilt. Vorbehalten bleiben grössere Veränderungen der
+Lehrerstellen, die sich in Vollzeiteinheiten in einer Gemeinde auswirken.
+3 Die Schulpflege kann mit einem Teil der Vollzeiteinheiten für die
+Schulleitungen den Beschäftigungsumfang der Lehrpersonen erhöhen,
+falls diese Aufgaben der Schulleitungen übernehmen.
+4 Die Bildungsdirektion teilt den Gemeinden für jede Lehrerstelle
+in Vollzeiteinheiten zusätzlich 0,028 Vollzeiteinheiten zu. Diese dienen
+dazu,
+a. Lehrpersonen für Aufgaben gemäss § 18 Abs. 3 und 5 des Lehrpersonalgesetzes7 zu entlasten,
+b. die Anzahl Vollzeiteinheiten der Schulleitungen zu erhöhen,
+c. die Anzahl Vollzeiteinheiten für den Unterricht zu erhöhen,
+d. Lehrpersonen für zusätzliche Arbeiten zu entschädigen,
+e. Lehrpersonen zu beurlauben und Vikariate einzurichten.
+5 Die Schulpflege regelt auf Antrag der Schulleitung Verwendung
+und Aufteilung.
 
 2
 
@@ -93,10 +99,17 @@ Lehrpersonalverordnung (LPVO)
 
 412.311
 
+6 Die Bildungsdirektion kann zusätzliche Vollzeiteinheiten zuteilen, insbesondere:16
+a. für kleine Gemeinden,
+b. für Gemeinden mit besonderer Siedlungsstruktur,
+c. für Gemeinden mit einem überdurchschnittlichen Anteil von Schülerinnen und Schülern in der Aufnahmeklasse,
+d. bei unvorhergesehenen Veränderungen.
+
 § 2 d. 1 Die Gemeinden sind verpflichtet, auf eigene Kosten 0,011 GemeindeVollzeiteinheiten für jede ihnen auf der Sekundarstufe zugeteilte Voll- eigene Vollzeitzeiteinheit für Koordinationsaufgaben einzusetzen. Damit werden Lehr- einheiten
 personen entlastet oder die Pensen der Schulleitungen erhöht.19
-2 Die Gemeinden dürfen auf ihre Kosten zusätzliche Vollzeiteinheiten ausschliesslich einsetzen für:16
-a. Wahl- und Wahlpflichtfächer, ohne Wahlpflichtfächer im Sprachbereich,
+2 Die Gemeinden dürfen auf eigene Kosten zusätzliche Vollzeiteinheiten ausschliesslich einsetzen für37
+a.37 Wahlfächer und Wahlpflichtfächer, ohne Wahlpflichtfächer im
+Sprachbereich, sowie Projektunterricht der 3. Klassen der Sekundarstufe,
 b. Freifächer,
 c. Therapien,
 d. Aufnahmeunterricht,
@@ -116,15 +129,6 @@ oder für eine allfällige Verlängerung des Anstellungsverhältnisses
 für die Abfindungsdauer,
 c. die Weiterausrichtung des Lohnes gemäss § 99 Abs. 4 und 5 der
 Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999 (VVO)3,
-d. die Genehmigung des Verzichts auf eine Bewährungsfrist gemäss
-§ 18 Abs. 3 VVO,
-e. die Freistellung gemäss § 15 Abs. 2 VVO.
-3 Die Bildungsdirektion fasst die Beschlüsse gemäss Abs. 2 lit. a–c
-sowie e in der Regel nach Rücksprache mit der Schulpflege.
-§ 4. 1 Die Schulpflegen melden der Bildungsdirektion unverzüg- Meldepflicht
-lich alle Änderungen, die sich auf die Entlöhnung der Lehrpersonen
-und der Schulleiterinnen und Schulleiter auswirken sowie die Anstellung und die Beendigung des Arbeitsverhältnisses von Lehrpersonen
-und Schulleitungen.16
 
 1. 7. 11 - 73
 
@@ -134,6 +138,16 @@ und Schulleitungen.16
 
 Lehrpersonalverordnung (LPVO)
 
+d. die Genehmigung des Verzichts auf eine Bewährungsfrist gemäss
+§ 18 Abs. 3 VVO,
+e. die Freistellung gemäss § 15 Abs. 2 VVO.
+3 Die Bildungsdirektion fasst die Beschlüsse gemäss Abs. 2 lit. a–c
+sowie e in der Regel nach Rücksprache mit der Schulpflege.
+Meldepflicht
+
+§ 4. 1 Die Schulpflegen melden der Bildungsdirektion unverzüglich alle Änderungen, die sich auf die Entlöhnung der Lehrpersonen
+und der Schulleiterinnen und Schulleiter auswirken sowie die Anstellung und die Beendigung des Arbeitsverhältnisses von Lehrpersonen
+und Schulleitungen.16
 2 Sie verwendet dafür die von der Bildungsdirektion zur Verfügung
 gestellten Formulare.
 
@@ -161,25 +175,22 @@ Stufen aus 28 Wochenlektionen.
 2 Unterrichten Fachlehrpersonen oder Lehrpersonen in mehrklassigen Klassen nebst Schülerinnen und Schülern der 1.–3. auch solche
 der 4.–6. Klasse der Primarstufe, gilt die tiefere Wochenlektionenzahl.
 3 Eine Lektion dauert 45 Minuten.
-4 Die Tätigkeit, die durch die Pflichtlektionenzahl abgegolten wird,
-richtet sich nach dem Lehrplan und den Lektionentafeln. Die Bildungsdirektion kann weitere Tätigkeiten ganz oder teilweise anrechnen.
-
-Vollpensum
-auf der Kindergartenstufe
-
-§ 7 a.18 1 Das Vollpensum einer Lehrperson auf der Kindergartenstufe besteht aus 23 Stunden pro Woche. In dieser Zeit finden der
-Unterricht, die begleiteten Pausen und höchstens fünf Stunden Auffangzeit statt.
-2 Die Bestimmungen, die auf die Anzahl Lektionen verweisen, gelten sinngemäss für Lehrpersonen auf der Kindergartenstufe.
-
 4
 
 Lehrpersonalverordnung (LPVO)
 
 412.311
 
+4 Die Tätigkeit, die durch die Pflichtlektionenzahl abgegolten wird,
+richtet sich nach dem Lehrplan und den Lektionentafeln. Die Bildungsdirektion kann weitere Tätigkeiten ganz oder teilweise anrechnen.
+
+§ 7 a.18 1 Das Vollpensum einer Lehrperson auf der Kindergarten- Vollpensum
+stufe besteht aus 23 Stunden pro Woche. In dieser Zeit finden der auf der KinderUnterricht, die begleiteten Pausen und höchstens fünf Stunden Auf- gartenstufe
+fangzeit statt.
+2 Die Bestimmungen, die auf die Anzahl Lektionen verweisen, gelten sinngemäss für Lehrpersonen auf der Kindergartenstufe.
 3 Eine Lektion entspricht auf der Kindergartenstufe einer vollen
 Stunde.
-
+4 Teilen sich zwei Lehrpersonen das ganze Pensum einer Regelklasse, können sie im Einverständnis mit der Schulleitung den Unterricht am Mittwoch abwechslungsweise erteilen. Der Beschäftigungsgrad wird als Durchschnitt von zwei Wochen bestimmt.36
 § 8.16 1 Die minimale Unterrichtsverpflichtung beträgt für:
 Mindest- und
 Teilpensen
@@ -204,17 +215,6 @@ personen
 den, gelten als Mehrlektionen. Es dürfen höchstens sechs Mehrlektionen pro Woche vergütet werden.
 2 Die Vergütung für Mehrlektionen darf pro Jahreslektion 1/28 des
 Jahresgrundlohns der unterrichteten Schulstufe nicht übersteigen.
-§ 12. 1 Die Zusammenarbeit im Schulhaus, in der Gemeinde16, mit Erfüllung
-den Eltern und anderen Erziehungsberechtigten sowie mit den Behör- weiterer
-den und die Erledigung administrativer Arbeiten finden in der unter- Berufspflichten
-richtsfreien Zeit statt. Gemeindeeigene Weiterbildung fällt mindestens zur Hälfte in die unterrichtsfreie Zeit.12
-2 Die Erfüllung dieser Berufspflichten ist vom Pensum unabhängig.
-Die Schulpflege16 trägt den anstellungsrechtlichen und persönlichen
-Verhältnissen der Lehrpersonen Rechnung.
-§ 13. 1 Die Arbeitszeit und die Ferien der Lehrpersonen bestim- Arbeitszeit
-men sich durch den Schuljahresplan, die ordnungsgemässe Erfüllung und Ferien
-der Unterrichtsverpflichtung gemäss Lektionenplan und die weiteren
-Berufspflichten sowie durch die obligatorische und freiwillige Weiterbildung.
 
 1. 7. 11 - 73
 
@@ -224,6 +224,22 @@ Berufspflichten sowie durch die obligatorische und freiwillige Weiterbildung.
 
 Lehrpersonalverordnung (LPVO)
 
+Erfüllung
+weiterer
+Berufspflichten
+
+§ 12. 1 Die Zusammenarbeit im Schulhaus, in der Gemeinde16, mit
+den Eltern und anderen Erziehungsberechtigten sowie mit den Behörden und die Erledigung administrativer Arbeiten finden in der unterrichtsfreien Zeit statt. Gemeindeeigene Weiterbildung fällt mindestens zur Hälfte in die unterrichtsfreie Zeit.12
+2 Die Erfüllung dieser Berufspflichten ist vom Pensum unabhängig.
+Die Schulpflege16 trägt den anstellungsrechtlichen und persönlichen
+Verhältnissen der Lehrpersonen Rechnung.
+
+Arbeitszeit
+und Ferien
+
+§ 13. 1 Die Arbeitszeit und die Ferien der Lehrpersonen bestimmen sich durch den Schuljahresplan, die ordnungsgemässe Erfüllung
+der Unterrichtsverpflichtung gemäss Lektionenplan und die weiteren
+Berufspflichten sowie durch die obligatorische und freiwillige Weiterbildung.
 2 Die §§ 81–83, § 96 Abs. 5 sowie §§ 116–134 VVO35 sind nicht anwendbar.16
 
 III. Lohn
@@ -247,6 +263,13 @@ Sekundarstufe,
 b. Fachlehrpersonen auf der Sekundarstufe,
 c. Förderlehrpersonen und Lehrpersonen an Einschulungs- und Kleinklassen auf der Primarstufe mit
 Lehrdiplom in Schulischer Heilpädagogik,
+
+6
+
+Lehrpersonalverordnung (LPVO)
+
+412.311
+
 d. Förderlehrpersonen und Lehrpersonen an Kleinklassen auf der Sekundarstufe ohne Lehrdiplom in
 Schulischer Heilpädagogik;
 Kategorie V: Förderlehrpersonen und Lehrpersonen in Kleinklassen
@@ -256,19 +279,12 @@ der Sekundarstufe mit Lehrdiplom in Schulischer Heilpädagogik.
 Pflichtlektionenzahl ausgerichtet.
 4 Ein Wechsel in der Lohnkategorie erfolgt auf Beginn des Schuljahres oder des Monats nach Erhalt des Fähigkeitszeugnisses oder
 Diploms.
-
-6
-
-Lehrpersonalverordnung (LPVO)
-
-412.311
-
-§ 15.16 Üben Lehrpersonen Unterrichtstätigkeiten verschiedener Unterrichtstätigkeit in
-Lohnkategorien aus, erhalten sie den Lohn anteilmässig.
-
+§ 15.37 1 Üben Lehrpersonen Unterrichtstätigkeiten verschiedener UnterrichtsLohnkategorien aus, erhalten sie den Lohn in der Regel anteilmässig. tätigkeit in
 verschiedenen
+2 Unterrichtet eine Förderlehrperson der Primarstufe gleichzeitig
 Kategorien
-
+auf der Kindergartenstufe, erhält sie den Lohn der Primarstufe, wenn
+das Pensum auf der Kindergartenstufe weniger als ein Drittel des gesamten Unterrichtspensums als Förderlehrperson beträgt.
 § 16.29 1 Neu in den Schuldienst eintretende Lehrpersonen wer- Einstufung
 den in Stufe 1 eingestuft, sofern nicht die Anrechnung von Unterrichts- und Berufstätigkeiten zu einer höheren Einstufung führt.
 2 Unterrichts-, Schulleitungs- und andere Berufstätigkeiten werden
@@ -282,17 +298,6 @@ Haus-, Erziehungs- und Betreuungsarbeit, sofern dieselbe Zeitspanne nicht bereit
 3 Unterrichts- und Berufstätigkeiten müssen vor dem Eintritt in
 den Schuldienst geltend gemacht werden. Spätere Eingaben werden
 nicht mehr berücksichtigt.
-4 Beim Wechsel der Gemeinde oder beim Wiedereintritt in den
-Zürcher Schuldienst innert einer Frist von drei Jahren zuzüglich eines
-Tages wird die bisherige Einstufung der kantonalen Anstellung übernommen. Lohnwirksame Beschlüsse aufgrund einer Mitarbeiterbeurteilung bleiben gültig. Bei einem späteren Wiedereintritt wird mindestens die bisherige Einstufung der kantonalen Anstellung gewährt.
-5 Eine Anrechnung von Tätigkeiten gemäss Abs. 2 erfolgt höchstens bis zur Stufe, in welche die Lehrperson eingestuft wäre, wenn sie
-während der anrechenbaren Zeit unterrichtet hätte. Fachlehrpersonen
-und nicht stufengerecht ausgebildete Lehrpersonen werden tiefer eingestuft. Die Bildungsdirektion legt die Einstufungen in einer Tabelle
-fest.
-§ 17.35 1 Lehrpersonen sowie Schulleiterinnen und Schulleiter, die Lohnzahlung
-auf Beginn eines Schuljahres angestellt werden, beziehen den Lohn ab
-1. August. Bei der Beendigung des Arbeitsverhältnisses auf Ende eines
-Schuljahres wird der Lohn bis 31. Juli ausgerichtet.
 
 1. 7. 11 - 73
 
@@ -302,6 +307,20 @@ Schuljahres wird der Lohn bis 31. Juli ausgerichtet.
 
 Lehrpersonalverordnung (LPVO)
 
+4 Beim Wechsel der Gemeinde oder beim Wiedereintritt in den
+Zürcher Schuldienst innert einer Frist von drei Jahren zuzüglich eines
+Tages wird die bisherige Einstufung der kantonalen Anstellung übernommen. Lohnwirksame Beschlüsse aufgrund einer Mitarbeiterbeurteilung bleiben gültig. Bei einem späteren Wiedereintritt wird mindestens die bisherige Einstufung der kantonalen Anstellung gewährt.
+5 Eine Anrechnung von Tätigkeiten gemäss Abs. 2 erfolgt höchstens bis zur Stufe, in welche die Lehrperson eingestuft wäre, wenn sie
+während der anrechenbaren Zeit unterrichtet hätte. Fachlehrpersonen
+und nicht stufengerecht ausgebildete Lehrpersonen werden tiefer eingestuft. Die Bildungsdirektion legt die Einstufungen in einer Tabelle
+fest.
+
+Lohnzahlung
+
+§ 17.35 1 Lehrpersonen sowie Schulleiterinnen und Schulleiter, die
+auf Beginn eines Schuljahres angestellt werden, beziehen den Lohn ab
+1. August. Bei der Beendigung des Arbeitsverhältnisses auf Ende eines
+Schuljahres wird der Lohn bis 31. Juli ausgerichtet.
 2 Bei Anstellung oder Auflösung des Arbeitsverhältnisses während
 des Schuljahres beginnt oder endet das Anstellungsverhältnis der
 Lehrperson mit dem ersten oder letzten Schultag. Der Lohn wird unter
@@ -329,33 +348,29 @@ c. Handarbeitslehrpersonen mit Unterricht in zwei- oder mehrklassigen Klassen.
 Förderung werden keine Zulagen ausgerichtet.
 4 Die Berechtigung zum Bezug wird jedes Jahr überprüft.
 
-Dienstliche
-Auslagen
-
-§ 20. 1 Die Gemeinden vergüten den Lehrpersonen sowie Schulleiterinnen und Schulleitern den Ersatz notwendiger dienstlicher Auslagen.34
-2 Die Bildungsdirektion kann den Lehrpersonen, den Schulleiterinnen und Schulleitern besondere Auslagen im Zusammenhang mit
-dem Besuch von obligatorischen Weiterbildungsveranstaltungen ganz
-oder teilweise vergüten.16
-3 Die Bildungsdirektion bestimmt die Ansätze; sie kann Spesen
-pauschal abgelten.
-4 Bei freiwilligen Weiterbildungsveranstaltungen kann die Schulpflege16 die Spesen vergüten.
-
-Dienstaltersgeschenk
-
-§ 21. 1 Die Grundlage für die Berechnung des Dienstaltersgeschenks in Form von Urlaub bilden 39 Schulwochen pro Jahr.
-2 Der Bezug des Dienstaltersgeschenks in Form von Urlaub ist nur
-möglich, wenn die Stellvertretung gesichert ist. Der Urlaub kann in
-höchstens zwei Teilen bis zwei Jahre nach Fälligkeit bezogen werden,
-wobei ein Teil auch ausbezahlt werden kann.
 8
 
 Lehrpersonalverordnung (LPVO)
 
 412.311
 
+§ 20. 1 Die Gemeinden vergüten den Lehrpersonen sowie Schul- Dienstliche
+leiterinnen und Schulleitern den Ersatz notwendiger dienstlicher Aus- Auslagen
+lagen.34
+2 Die Bildungsdirektion kann den Lehrpersonen, den Schulleiterinnen und Schulleitern besondere Auslagen im Zusammenhang mit
+dem Besuch von obligatorischen Weiterbildungsveranstaltungen ganz
+oder teilweise vergüten.16
+3 Die Bildungsdirektion bestimmt die Ansätze; sie kann Spesen
+pauschal abgelten.
+4 Bei freiwilligen Weiterbildungsveranstaltungen kann die Schulpflege16 die Spesen vergüten.
+§ 21. 1 Die Grundlage für die Berechnung des Dienstalters- Dienstaltersgeschenk
+geschenks in Form von Urlaub bilden 39 Schulwochen pro Jahr.
+2 Der Bezug des Dienstaltersgeschenks in Form von Urlaub ist nur
+möglich, wenn die Stellvertretung gesichert ist. Der Urlaub kann in
+höchstens zwei Teilen bis zwei Jahre nach Fälligkeit bezogen werden,
+wobei ein Teil auch ausbezahlt werden kann.
 3 Die Gemeinde meldet im Einvernehmen mit der Lehrperson, der
 Schulleiterin oder dem Schulleiter der Bildungsdirektion bis spätestens einen Monat vor Fälligkeit, in welcher Form das Dienstaltersgeschenk bezogen wird.16
-
 §§ 22 und 22 a.17
 
 IV. Beurteilungsverfahren
@@ -368,10 +383,21 @@ Im letzten Schuljahr vor der Alterspensionierung kann die Lehrperson
 auf die Mitarbeiterbeurteilung verzichten.35
 2 Eine Mitarbeiterbeurteilung mit der Qualifikation «Ungenügend» wird spätestens nach einem Jahr überprüft.
 3 Die Schulpflege16 kann für die Mitarbeiterbeurteilung Fachpersonen beiziehen.
-§ 24.29 1 In den Lohnstufen 1 und 2 (Anlaufstufen) wird der Lohn Lohnerhöhung
+
+1. 7. 11 - 73
+
+9
+
+412.311
+
+Lehrpersonalverordnung (LPVO)
+
+Lohnerhöhung
 und
-auf Beginn des folgenden Kalenderjahres um eine Stufe erhöht.
 Rückstufung
+
+§ 24.29 1 In den Lohnstufen 1 und 2 (Anlaufstufen) wird der Lohn
+auf Beginn des folgenden Kalenderjahres um eine Stufe erhöht.
 2 In den Lohnstufen 3, 5, 7, 9, 11 und 12 wird der Lohn auf Beginn
 des folgenden Kalenderjahres um eine Stufe erhöht, sofern die Lehrperson in der Mitarbeiterbeurteilung mit «Gut» qualifiziert worden ist.
 Mit der Qualifikation «Sehr gut» kann zudem eine Individuelle Lohnerhöhung um eine weitere Stufe gewährt werden.
@@ -384,15 +410,9 @@ Individuelle Lohnerhöhung um eine Lohnstufe gewährt werden.
 werden. Voraussetzung für die Rückstufung ist die Einräumung einer
 Bewährungsfrist von drei bis sechs Monaten. Nach Ablauf der Bewährungsfrist ist eine neuerliche Mitarbeiterbeurteilung durchzuführen.
 Diese beschränkt sich auf die beanstandeten Tätigkeiten.
-1. 7. 11 - 73
 
-9
-
-412.311
 Ergänzende
 Bestimmungen
-
-Lehrpersonalverordnung (LPVO)
 
 § 25.29 1 Individuelle Lohnerhöhungen sind nur im Rahmen der
 bewilligten Kredite und Quoten zulässig.
@@ -410,6 +430,13 @@ Unterrichts sowie über den Abtausch von Unterrichtslektionen zwischen Lehrperso
 a. die Schulpflege auf Gesuch ganzer Schulen,
 b. die Schulleitung auf Gesuch einzelner Lehrpersonen.
 2 Die Gesuche sind in der Regel spätestens 14 Tage vor der geplanten Abweichung einzureichen.
+
+10
+
+Lehrpersonalverordnung (LPVO)
+
+412.311
+
 3 Fehlt eine Lehrperson unvorhergesehen an einer Klasse, übernehmen die anderen Lehrpersonen oder die Schulleitung im Rahmen
 ihres Pensums die Stellvertretung, bis ein Ersatz zur Verfügung steht.
 Die Wochenlektionenzahl der betroffenen Klasse kann angemessen
@@ -419,11 +446,9 @@ die Schulpflege von der Stellvertretung absehen, insbesondere bei
 Aussenwachtschulen oder nicht in eine Schulanlage integrierten Kindergärten.
 4 Die Gemeinde sorgt unverzüglich für einen Ersatz.
 
-Bezahlte
-Abwesenheiten
-
-§ 27.16 1 Zusätzlich zu den im allgemeinen Personalrecht in den
-§§ 84–115 VVO35 genannten Gründen kann auch zur beruflichen Weiterbildung, für Aufgaben im Schulwesen oder aus anderen wichtigen
+§ 27.16 1 Zusätzlich zu den im allgemeinen Personalrecht in den Bezahlte
+§§ 84–115 VVO35 genannten Gründen kann auch zur beruflichen Wei- Abwesenheiten
+terbildung, für Aufgaben im Schulwesen oder aus anderen wichtigen
 Gründen bezahlter Urlaub gewährt werden.
 2 Lehrpersonen sowie Schulleiterinnen und Schulleiter, die infolge
 ansteckender Krankheiten in der Familie oder in der Schule an der
@@ -432,17 +457,10 @@ Ausübung ihrer Tätigkeit verhindert sind, erhalten dieselben Lohnleistungen wi
 kompensiert werden, falls sie nicht in die Unterrichtszeit fallen. Ebenso
 berechtigen Krankheit, Unfall, Mutterschaftsurlaub, Militärdienst-,
 Zivilschutz- und Zivildienstleistungen nicht zur Kompensation während der Unterrichtszeit.
-10
-
-Lehrpersonalverordnung (LPVO)
-
-412.311
-
 4 Fallen die letzten zwei Wochen vor dem ärztlich bestimmten
 Niederkunftstermin in die Schulferien, wird diese Zeit an den Mutterschaftsurlaub angerechnet. Ersucht die Lehrerin oder die Schulleiterin
 nach der Niederkunft um Entlassung, wird das Arbeitsverhältnis auf
 Ende des bezahlten Schwangerschafts- und Mutterschaftsurlaubs aufgelöst.
-
 § 28.16 1 Die Gemeinde bewilligt bezahlten Urlaub bis zu einer Bezahlter
 Urlaub
 Woche. Sie meldet diesen der Bildungsdirektion.
@@ -454,20 +472,6 @@ die Auferlegung der Stellvertretungskosten.
 § 29.16 1 Für die Bewilligung von unbezahltem Urlaub ist die Unbezahlter
 Urlaub
 Gemeinde zuständig. Die Stellvertretung muss gewährleistet sein.
-2 Der auf den unbezahlten Urlaub entfallende Schulferienanteil
-gemäss § 18 wird auf ganze Besoldungstage abgerundet und an die
-Dauer der Lohnsistierung angerechnet.35
-§ 29 a.15 Werden im Rahmen einer Fachaufsicht Berufspflicht- Berufspflichtverletzungen festgestellt, kann die Bildungsdirektion die Erlaubnis zur verletzung
-Fortführung oder Aufnahme der Lehrtätigkeit in einer anderen Gemeinde mit Auflagen versehen.
-
-VI. Besondere Bestimmungen für Schulleitungen15
-§ 29 b.20 Die §§ 7, 9, 11, 13–16, 17 Abs. 2, 18, 21 Abs. 1, 24 Abs. 1–3 Nicht anwendund 29 dieser Verordnung sowie die §§ 132–134 VVO35 finden auf die bare BestimAnstellungen der Schulleiterinnen und Schulleiter keine Anwendung. mungen
-§ 29 c.15 1 Schulleiterinnen und Schulleiter ohne Zusatzausbildung Zusatzkönnen für höchstens drei Jahre eingesetzt werden, wenn sie während ausbildung
-dieser Zeit die Zusatzausbildung absolvieren.
-2 Die Bildungsdirektion bezeichnet die anerkannten Ausbildungen.
-3 Sie kann im Einzelfall andere gleichwertige Ausbildungen oder
-die Berufserfahrung einer Schulleiterin oder eines Schulleiters als
-genügende Ausbildung anerkennen.
 
 1. 7. 11 - 73
 
@@ -476,6 +480,32 @@ genügende Ausbildung anerkennen.
 412.311
 
 Lehrpersonalverordnung (LPVO)
+
+2 Der auf den unbezahlten Urlaub entfallende Schulferienanteil
+gemäss § 18 wird auf ganze Besoldungstage abgerundet und an die
+Dauer der Lohnsistierung angerechnet.35
+
+Berufspflichtverletzung
+
+§ 29 a.15 Werden im Rahmen einer Fachaufsicht Berufspflichtverletzungen festgestellt, kann die Bildungsdirektion die Erlaubnis zur
+Fortführung oder Aufnahme der Lehrtätigkeit in einer anderen Gemeinde mit Auflagen versehen.
+
+VI. Besondere Bestimmungen für Schulleitungen15
+Nicht anwendbare Bestimmungen
+
+§ 29 b.20 Die §§ 7, 9, 11, 13–16, 17 Abs. 2, 18, 21 Abs. 1, 24 Abs. 1–3
+und 29 dieser Verordnung sowie die §§ 132–134 VVO35 finden auf die
+Anstellungen der Schulleiterinnen und Schulleiter keine Anwendung.
+
+Zusatzausbildung
+
+§ 29 c.15 1 Schulleiterinnen und Schulleiter ohne Zusatzausbildung
+können für höchstens drei Jahre eingesetzt werden, wenn sie während
+dieser Zeit die Zusatzausbildung absolvieren.
+2 Die Bildungsdirektion bezeichnet die anerkannten Ausbildungen.
+3 Sie kann im Einzelfall andere gleichwertige Ausbildungen oder
+die Berufserfahrung einer Schulleiterin oder eines Schulleiters als
+genügende Ausbildung anerkennen.
 
 Einreihung und
 Einstufung der
@@ -500,9 +530,13 @@ Ferien während der Schulferien.
 2 Für die Bewilligung von unbezahltem Urlaub ist die Schulpflege
 zuständig.
 
-Stellvertretung
+12
 
-§ 29 f.15 1 Bei längeren Abwesenheiten kann die Schulpflege die
+Lehrpersonalverordnung (LPVO)
+
+412.311
+
+§ 29 f.15 1 Bei längeren Abwesenheiten kann die Schulpflege die Stellvertretung
 Stellvertretung der Schulleitung einer anderen in der entsprechenden
 Schule tätigen Lehrperson oder einer anderen Schulleitung wie folgt
 übertragen:
@@ -512,51 +546,55 @@ b.35 bei vorhergesehenen Abwesenheiten von mehr als drei Schulwochen ab der 1. S
 Bewilligung der Bildungsdirektion kann die Schulpflege eine Aushilfe
 auf der Grundlage von § 161 VVO anstellen.35
 
-VII. Besondere Bestimmungen für Vikariate und Studierende
-der praxisbegleiteten Studiengänge16
-Arbeitsverhältnis
-der Vikarinnen
+VII. Besondere Bestimmungen für Vikariate37
+§ 30. 1 Vikariate für voraussichtlich mehr als drei Tage werden Arbeitsdurch die Bildungsdirektion errichtet. Ist mit der Abwesenheit eine verhältnis
+Vikarinnen
+Erwerbsersatzleistung verbunden, wird die Vikarin oder der Vikar der
 und Vikare
-
-§ 30. 1 Vikariate für voraussichtlich mehr als drei Tage werden
-durch die Bildungsdirektion errichtet. Ist mit der Abwesenheit eine
-Erwerbsersatzleistung verbunden, wird die Vikarin oder der Vikar
 auch für eine kürzere Dauer abgeordnet.
 2 Für Abwesenheiten bis zu drei Tagen kann die Gemeinde auf
 eigene Kosten ein Vikariat errichten.16
 3 Die Vikarin oder der Vikar meldet der Bildungsdirektion die Beendigung des Vikariats innert einer Woche unter Angabe des letzten
 Schultags.
-
-12
-
-Lehrpersonalverordnung (LPVO)
-
-412.311
-
 § 31.16 1 Der Lohn wird für die tatsächlich erteilten Unterrichts- Lohnanspruch
 lektionen ausgerichtet. Die Lektionenansätze gemäss Anhang enthalten die Vergütungen für Sonntage, weitere Ruhetage und Ferien. Fällt
 der Unterricht wegen eines Kapitels aus, wird der Lohn ausgerichtet,
 wenn der Vikar oder die Vikarin am Kapitel teilgenommen hat.
 2 Als Berechnungsgrundlage dienen die §§ 7, 14 und 18 sowie die
 Stufen 1 der Lohnskalen gemäss Anhang.
-3 Wird ein Vikariat während insgesamt 16 Schulwochen an der
-gleichen Stelle geleistet, richtet die Bildungsdirektion auf Antrag der
+3 Wird ein Vikariat während insgesamt 16 Schulwochen an der gleichen Stelle geleistet, richtet die Bildungsdirektion auf Antrag der
 Vikarin oder des Vikars oder der Gemeinde den monatlichen Lohn
-gemäss den §§ 14–19 aus. Sie kann den monatlichen Lohn für kürzere
-Einsätze bewilligen. Vikarinnen und Vikare ohne Lehrdiplom erhalten
-80% des monatlichen Lohns.
+gemäss §§ 14–19 aus. Der Antrag ist spätestens innert sechs Monaten
+nach Abschluss des Vikariats zu stellen. Die Bildungsdirektion kann
+den monatlichen Lohn für kürzere Einsätze bewilligen. Vikarinnen
+und Vikare ohne Lehrdiplom für die Volksschule erhalten den monatlichen Lohn37
+a. zu 100% mit Lehrdiplom für die Sekundarstufe II,
+
+1. 7. 11 - 73
+
+13
+
+412.311
+
+Lehrpersonalverordnung (LPVO)
+
+b. zu 90% nach Abschluss des Basisstudiums als Volksschullehrperson
+oder in besonderen Ausbildungen gemäss § 18 des Gesetzes über
+die Pädagogische Hochschule8,
+c. zu 80% in den übrigen Fällen.
 4 Steht vor der Abordnung fest, dass das Vikariat länger als 16 Schulwochen dauern wird, kann ab Beginn des Vikariats der Lohn einer
 Lehrperson ausbezahlt werden.
-§ 31 a.13 1 Für Studierende der praxisbegleiteten Studiengänge Praxisbegleitete
-gemäss § 18 Abs. 2 des Gesetzes über die Pädagogische Hochschule8 Studiengänge
-gelten die Bestimmungen über das Vikariat sinngemäss.
-2 Die Studierenden werden auf Antrag der Pädagogischen Hochschule und der Schulpflege16 durch die Bildungsdirektion abgeordnet.
+§ 31 a.38
 
 VIII. Schlussbestimmungen16
-§ 32. Die Schulpflegen16 erlassen bis spätestens Ende 2000 Anstel- Überführung
-lungsverfügungen für die gemäss den Übergangsbestimmungen vom
+Überführung
+
+§ 32. Die Schulpflegen16 erlassen bis spätestens Ende 2000 Anstellungsverfügungen für die gemäss den Übergangsbestimmungen vom
 19. Januar 2000 überführten Lehrpersonen. Die bisherigen Pensenverpflichtungen sowie Einreihungen und Einstufungen bleiben unverändert.
-§ 33. 1 Diese Verordnung tritt unter Vorbehalt der Genehmigung Inkrafttreten
+
+Inkrafttreten
+
+§ 33. 1 Diese Verordnung tritt unter Vorbehalt der Genehmigung
 der §§ 14 und 19 sowie den Teilen A und B des Anhanges durch den
 Kantonsrat10 am 1. Oktober 2000 in Kraft.
 2 Die §§ 8 Abs. 1, 9 und 10 treten am 16. August 2001 in Kraft. Für
@@ -566,18 +604,17 @@ der bisherigen Altersentlastung. Bei Änderung des Beschäftigungsgrads entfäll
 treten am 1. Januar 2001 in Kraft.
 4 Die Lehrerbesoldungsverordnung vom 5. März 1986 wird mit
 Ausnahme von § 33, der bis 15. August 2009 in Kraft bleibt, aufgehoben.20
-1. 7. 11 - 73
-
-13
-
-412.311
-
-Lehrpersonalverordnung (LPVO)
 
 Übergangsbestimmung zur Änderung vom 15. Dezember 2004
 (OS 59, 509)
 Die im Jahr 2005 auszurichtenden Staatsbeiträge bemessen sich
 nach der am 1. Januar 2005 geltenden Rechtslage.
+
+14
+
+Lehrpersonalverordnung (LPVO)
+
+412.311
 
 Übergangsbestimmung zur Änderung vom 11. Juli 2007 (OS 62, 314)
 § 2 c Abs. 3 gilt für die Gemeinden der ersten Staffel gemäss
@@ -585,7 +622,9 @@ nach der am 1. Januar 2005 geltenden Rechtslage.
 (LS 412.100.2) ab dem Schuljahr 2008/09, für die Gemeinden der zweiten und dritten Staffel ein bzw. zwei Jahre später.
 
 Übergangsbestimmung zur Änderung vom 24. März 2010 (OS 65, 187)
-1 Lehrpersonen, die gestützt auf § 16 Abs. 2 in der Fassung vom
+1
+
+Lehrpersonen, die gestützt auf § 16 Abs. 2 in der Fassung vom
 24. März 2010 eine Änderung ihrer Einstufung begehren, haben bis
 spätestens 30. April 2011 beim Volksschulamt ein entsprechendes
 Gesuch einzureichen. Die geleisteten Berufstätigkeiten sind nachzuweisen.
@@ -598,12 +637,6 @@ a. Stufen 1 aller Lohnkategorien per 1. Januar 2011,
 b. Stufen 2 aller Lohnkategorien per 1. Januar 2012,
 c. Stufen 3 der Lohnkategorien I, II und III per 1. Januar 2013.
 
-14
-
-Lehrpersonalverordnung (LPVO)
-
-412.311
-
 Übergangsbestimmung zur Änderung vom 16. Februar 2011
 (OS 66, 291)
 1 Alle Lehrpersonen, Schulleiterinnen und Schulleiter sowie Vikarinnen und Vikare im Monatslohn, die am 31. Juli 2011 angestellt sind,
@@ -611,6 +644,15 @@ erhalten bei Beendigung dieser Anstellung eine Lohnnachzahlung für
 einen halben Monat. Die Lohnnachzahlung berechnet sich auf der
 Grundlage des aktuellen Lohns und des Beschäftigungsgrads am
 31. Juli 2011 und ist BVK-versichert, sofern ein Versicherungsverhältnis besteht.
+
+1. 7. 11 - 73
+
+15
+
+412.311
+
+Lehrpersonalverordnung (LPVO)
+
 2 Für die Zuweisung der Vollzeiteinheiten an die Gemeinden für das
 Schuljahr 2012/13 werden zu zwei Dritteln die nach bisheriger Methode
 berechneten Sozialindizes der Jahre 2010 und 2011 einbezogen. Für die
@@ -644,19 +686,7 @@ seit 16. August 2007.
 seit 16. August 2007.
 17 Aufgehoben durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In
 Kraft seit 31. Dezember 2007.
-2
-
-1. 7. 11 - 73
-
-15
-
-412.311
-
-18
-
-Lehrpersonalverordnung (LPVO)
-
-Eingefügt durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft
+18 Eingefügt durch RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft
 seit 1. Januar 2008.
 19 Fassung gemäss RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft
 seit 1. Januar 2008.
@@ -664,7 +694,17 @@ seit 1. Januar 2008.
 seit 1. Mai 2008.
 21 Fassung gemäss RRB vom 28. Juni 2006 (OS 61, 245; ABl 2006, 808). In Kraft
 seit 16. August 2008.
-22 Eingefügt durch RRB vom 11. Juli 2007 (OS 62, 313; ABl 2007, 1407). In Kraft
+2
+
+16
+
+Lehrpersonalverordnung (LPVO)
+
+412.311
+
+22
+
+Eingefügt durch RRB vom 11. Juli 2007 (OS 62, 313; ABl 2007, 1407). In Kraft
 seit 16. August 2008.
 23 Fassung gemäss RRB vom 11. Juli 2007 (OS 62, 313; ABl 2007, 1407). In Kraft
 seit 16. August 2008.
@@ -692,8 +732,15 @@ In Kraft seit 1. Januar 2011.
 Kraft seit 1. Mai 2011.
 35 Fassung gemäss RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In
 Kraft seit 1. Mai 2011.
+36 Eingefügt durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In
+Kraft seit 1. August 2011.
+37 Fassung gemäss RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731). In
+Kraft seit 1. August 2011.
+38 Aufgehoben durch RRB vom 16. Februar 2011 (OS 66, 291; ABl 2011, 731).
+In Kraft seit 1. August 2011.
+1. 7. 11 - 73
 
-16
+17
 
 412.311
 
@@ -708,7 +755,7 @@ A. Lohnskala (§§ 14–29 d)
 
 Anlaufstufen
 
-1. 7. 11 - 73
+18
 
 Stufe
 
@@ -917,8 +964,6 @@ alt 130
 98 570
 94 745
 
-17
-
 412.311
 
 Lehrpersonalverordnung (LPVO)
@@ -957,7 +1002,7 @@ f. Lehrperson und Fachlehrperson
 an Aufnahmeklassen der Primarstufe
 g. Förderlehrperson und Lehrperson ohne Lehrdiplom in Schulischer Heilpädagogik sowie
 Fachlehrpersonen an Einschulungs- und Kleinklassen der Primarstufe
-18
+1. 7. 11 - 73
 
 Lohn pro Unterrichtslektion
 in Franken
@@ -1009,10 +1054,12 @@ ab Jahr
 83.64
 
 86.86
+19
 
 412.311
 
 Lehrpersonalverordnung (LPVO)
+
 Anstellung
 
 h. Förderlehrperson und Lehrperson an Einschulungs- und Kleinklassen der Primarstufe
@@ -1065,36 +1112,14 @@ ab Jahr
 98.49
 
 * Lohn pro Unterrichtsstunde
-2 Vikarinnen und Vikare ohne Lehrdiplom erhalten 80% des Lektionenansatzes gemäss Abs. 1
+2 Vikarinnen und Vikare ohne Lehrdiplom für die Volksschule erhalten den Lektionenansatz gemäss Abs. 137
+a. zu 100% mit Lehrdiplom für die Sekundarstufe II,
+b. zu 90% nach Abschluss des Basisstudiums als Volksschullehrperson
+oder in besonderen Ausbildungen gemäss § 18 des Gesetzes über
+die Pädagogische Hochschule8,
+c. zu 80% in den übrigen Fällen.
 3 Die Pensenreduktion gemäss § 9 wird anteilmässig berücksichtigt.
 
-D. Lohnskalen der Studierenden der praxisbegleiteten Studiengänge33
-Primarstufe
-Alter bei Beginn des praxisbegleiteten Studienteils
+D.38
 
-Jahresgrundlohn (in Franken)
-
-29–35 Jahre
-36–42 Jahre
-Ab 43 Jahren
-
-89 577
-95 587
-100 886
-
-Sekundarstufe
-Alter bei Beginn des praxisbegleiteten Studienteils
-
-Jahresgrundlohn (in Franken)
-
-30–36 Jahre
-37–43 Jahre
-Ab 44 Jahren
-
-95 763
-101 483
-107 909
-
-1. 7. 11 - 73
-
-19
+20
