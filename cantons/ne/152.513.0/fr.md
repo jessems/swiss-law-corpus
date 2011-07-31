@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "152.513.0"
-title: "Règlement d'application, pour le personnel des établissements d'enseignement public, de la loi concernant le statut général du personnel relevant du budget de l'Etat"
+title: "Règlement d'application pour le personnel des établissements d'enseignement public, de la loi concernant le statut général du personnel relevant du budget de l'Etat"
 lang: "fr"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/56864/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/56868/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10764"
 format: "pdf"
 ---
@@ -14,13 +14,13 @@ format: "pdf"
 juillet
 1982
 
-Règlement d'application,
+Règlement d'application
 pour le personnel des établissements d'enseignement
-public, de la loi concernant le statut général du
-personnel relevant du budget de l'Etat
+public, de la loi concernant le statut général du personnel
+relevant du budget de l'Etat
 
 Etat en
-août 2010
+août 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
@@ -40,12 +40,7 @@ Dispositions générales
 Art. 1 à 183)
 Classification
 
-4)
-
-Art. 19
-
-La classification des fonctions est la suivante:
-
+Art. 194) La classification des fonctions est la suivante:
 Classes D2 - D1
 directeur de l'Ecole normale cantonale
 directeurs des gymnases cantonaux
@@ -57,6 +52,7 @@ directeur général du Centre de formation professionnelle du Jura neuchâtelois
 La Chaux-de-Fonds
 Classes D3 - D2
 directeur de la formation pédagogique de l'enseignement secondaire
+directeur du Gymnase Numa-Droz, Neuchâtel
 RLN VIII 373
 1)
 RSN 152.510
@@ -71,7 +67,6 @@ Teneur selon A du 20 février 1985 (RLN X 528) et A du 19 janvier 1998 (FO 1998 
 1
 
 152.513.0
-directeur du Gymnase Numa-Droz, Neuchâtel
 directeur du Gymnase du Val-de-Travers et du Collège régional de Fleurier
 directeur de l'Ecole supérieure de commerce et de l'Ecole secondaire du Locle
 directeur de l'Ecole supérieure de commerce de La Chaux-de-Fonds
@@ -158,31 +153,30 @@ ETS
 
 Art. 25 Les maîtres de l'Ecole d'ingénieurs ETS (division supérieure),
 titulaires d'une licence, d'un diplôme d'ingénieur EPF ou ETS, ou d'un titre
-équivalent qui, en plus de leur enseignement, ont qualité de chef de
-laboratoire ou de bureau de construction, reçoivent, pour cette fonction, un
-supplément de traitement fixé par le Conseil d'Etat.
+équivalent qui, en plus de leur enseignement, ont qualité de chef de laboratoire
+ou de bureau de construction, reçoivent, pour cette fonction, un supplément de
+traitement fixé par le Conseil d'Etat.
 
 Indice horaire
 
-Art. 26 L'indice horaire appliqué à chaque catégorie de membres du
+Art. 269) L'indice horaire appliqué à chaque catégorie de membres du
 personnel enseignant est déterminant pour la fixation du traitement assuré,
 des allégements d'horaire à consentir ou des leçons supplémentaires à payer.
-
-9)
-
 Art. 27 à 2910)
+
 Cas particulier de
 collocation
 
 Art. 30 1Lorsqu'un maître enseignant des branches principales est chargé
-jusqu'à concurrence d'un cinquième de poste, de quelques leçons de
-branches spéciales, il est rétribué, pour la totalité de son enseignement, selon
-le barème de la classe supérieure de traitement, à l'indice correspondant à
-chaque discipline.
+jusqu'à concurrence d'un cinquième de poste, de quelques leçons de branches
+spéciales, il est rétribué, pour la totalité de son enseignement, selon le barème
+de la classe supérieure de traitement, à l'indice correspondant à chaque
+discipline.
 2
 
 Le département dresse la liste des branches principales et des branches
 spéciales.
+
 5)
 
 o
@@ -207,7 +201,7 @@ Abrogés par A du 18 décembre 1996 (FO 1996 N 97)
 152.513.0
 Art. 31 à 9811)
 
-Disposition transitoire à la modification du 11 décembre 1989 12)
+Disposition transitoire à la modification du 11 décembre 198912)
 En 1990, le traitement sera divisé en vingt-six parts égales, et versé à raison
 de deux vingt-sixièmes par mois, du mois de janvier au mois de novembre, et
 de trois vingt-sixièmes au mois de décembre.
@@ -229,7 +223,9 @@ Classes de traitement et indices horaires du personnel enseignant
 
 Cycles 1 et 2 de la scolarité
 obligatoire
+
 Tableau 1
+
 Ecoles enfantine et primaire
 
 Cycles 2 et 3 de la scolarité
@@ -262,8 +258,8 @@ Années
 de scolarité selon
 HarmoS
 
-ACT: Activités Créatrices sur Textile / compl.: complémentaire / EE: Ecole Enfantine / ens.: enseignement / EP: Ecole Primaire / EPS: Education Physique et Sportive / FCES: Formation
-Complémentaire en Enseignement Spécialisé / HEP: Haute Ecole Pédagogique / insti.: instituteur-institutrice / péd.: pédagogique / SE1: Secondaire 1
+ACT: Activités Créatrices sur Textile / compl.: complémentaire / EE: Ecole Enfantine / ens.: enseignement / EP: Ecole Primaire / EPS: Education Physique et Sportive / FCES: Formation Complémentaire
+en Enseignement Spécialisé / HEP: Haute Ecole Pédagogique / insti.: instituteur-institutrice / péd.: pédagogique / SE1: Secondaire 1
 
 1ère
 et
@@ -273,21 +269,6 @@ et
 
 EE
 
-Diplôme
-d'insti. de
-l'école normale
-(ou certificat
-péd.)
-
-Diplôme
-d'ens. +
-formation
-compl. HEP
-pour le cycle
-1 (-2/+2)
-
-Enseignant-e
-
 17a-16a-15a
 (25)
 
@@ -302,15 +283,6 @@ Enseignant-e
 
 17a-16a-15a
 (25)
-
-17a-16a-15a
-(25)
-
-1ère
-et
-2e
-
-EE
 
 Enseignant-e
 de soutien
@@ -326,17 +298,9 @@ Enseignant-e
 de soutien par
 le mouvement
 
-3e
-à
-7e
-
 EP
 
 Enseignant-e
-
-3e
-à
-7e
 
 EP
 
@@ -376,6 +340,38 @@ pédagogique
 7e
 
 Diplôme
+d'ens. +
+formation
+compl. HEP
+pour le cycle
+1 (-2/+2)
+
+17a-16a-15a
+(25)
+
+EE
+
+3e
+à
+7e
+
+Diplôme
+d'insti. de
+l'école normale
+(ou certificat
+péd.)
+
+Enseignant-e
+
+1ère
+et
+2e
+
+3e
+à
+7e
+
+Diplôme
 d'ens. HEP
 pour les cycles
 1 et 2 de la
@@ -407,6 +403,15 @@ spécialisé
 
 FCES
 
+11a-10a-9a
+(29)
+
+12a-11a-10a
+(29)
+
+11a-10a-9a
+(29)
+
 Formation
 compl.
 reconnue
@@ -415,20 +420,11 @@ par le
 mouvement ou
 pédagogique)
 
-11a-10a-9a
-(29)
-
-12a-11a-10a
-(29)
-
-11a-10a-9a
-(29)
-
-12a-11a-10a
-(29)
-
 Brevet
 spécial B
+
+12a-11a-10a
+(29)
 
 12a-11a-10a
 (29)
@@ -505,6 +501,15 @@ cycle 1)
 
 Cycles 2 et 3 de la scolarité obligatoire  Secondaire 1 (tableaux 2 et 3)
 
+Années
+de scolarité
+selon HarmoS
+
+ACM: Activités Créatrices et Manuelles / BESI: Brevet pour l'Enseignement littéraire ou Scientifique / CEP: Certificat d'Education Physique / compl.: complémentaire / ECTS: European Credit
+Transfer and accumulation System / EFA: Economie Familiale / EMU: Education Musicale / ens.: enseignement / EPS: Education Physique et Sportive / EVA: Education Visuelle et Artistique / FCES:
+Formation Complémentaire en Enseignement Spécialisé / HEP: Haute Ecole Pédagogique / péd.: pédagogique / HES: Haute Ecole Spécialisée / Instit.: instituteur-institutrice / PF: Plateforme /
+sec.: secondaire / TE: classe Terminale / uni. : universitaire
+
 2
 
 Master* ou
@@ -567,51 +572,6 @@ l'ens.
 ménager
 (EFA)
 
-Années
-de scolarité selon HarmoS
-
-Années
-de scolarité
-selon HarmoS
-
-ACM: Activités Créatrices et Manuelles / BESI: Brevet pour l'Enseignement littéraire ou Scientifique / CEP: Certificat d'Education Physique / compl.: complémentaire / ECTS: European Credit
-Transfer and accumulation System / EFA: Economie Familiale / EMU: Education Musicale / ens.: enseignement / EPS: Education Physique et Sportive / EVA: Education Visuelle et Artistique / FCES:
-Formation Complémentaire en Enseignement Spécialisé / HEP: Haute Ecole Pédagogique / péd.: pédagogique / HES: Haute Ecole Spécialisée / Instit.: instituteur-institutrice / PF: Plateforme /
-sec.: secondaire / TE: classe Terminale / uni. : universitaire
-
-3
-
-8e
-à
-11e
-
-Enseignant
--e d'une
-classe
-spéciale
-(classe
-d'accueil ou
-de TE)
-
-8e
-à
-11e
-
-Enseignant
--e d'EPS
-
-Master*
-ou
-licence*
-uni. ou
-HES
-+ titre
-péd.
-reconnu
-
-9a-8a7a
-(30)
-
 Certificats* uni. ou
 HES
 A: de 120 à 179 ECTS
@@ -645,9 +605,71 @@ pour le sec. 1
 Certificat
 d'ens. HEP
 
+Brevet
+d'ens.
+ménager
+
 13a-12a11a
 (30)
 12a-11a10a
+(30)
+
+12a-11a10a
+(30)
+
+Brevet
+spécial A
+
+Brevet
+spécial B
+
+10a-9a-8a
+(30)
+
+13a-12a-11a
+(30)
+
+10a-9a-8a
+(30)
+
+7
+
+Années
+de scolarité selon HarmoS
+
+152.513.0
+
+3
+
+8e
+à
+11e
+
+Enseignant
+-e d'une
+classe
+spéciale
+(classe
+d'accueil ou
+de TE)
+
+8e
+à
+11e
+
+Enseignant
+-e d'EPS
+
+Master*
+ou
+licence*
+uni. ou
+HES
++ titre
+péd.
+reconnu
+
+9a-8a7a
 (30)
 
 Bachelor*
@@ -690,10 +712,6 @@ reconnu
 13a-12a-11a
 (30)
 
-Brevet
-d'ens.
-ménager
-
 Certificat
 d'ens. HEP
 
@@ -708,24 +726,6 @@ spécial A
 
 Brevet
 spécial B
-
-12a-11a10a
-(30)
-
-Brevet
-spécial A
-
-Brevet
-spécial B
-
-10a-9a-8a
-(30)
-
-13a-12a-11a
-(30)
-
-10a-9a-8a
-(30)
 
 Master
 en ens.
@@ -771,7 +771,7 @@ sec. 1
 
 * en lien avec la-les branche-s enseignée-s
 
-7
+8
 
 152.513.0
 
@@ -780,8 +780,8 @@ Enseignement spécialisé (tableau 4)
 Années
 de scolarité selon HarmoS
 
-compl.: complémentaire / dévelop.: développement / EE: Ecole Enfantine / ens.: enseignement / ESp: Enseignement Spécialisé
-Enseignement Spécialisé / HEP: Haute Ecole Pédagogique / HES: Haute Ecole Spécialisée / insti.: instituteur-institutrice
+compl.: complémentaire / dévelop.: développement / EE: Ecole Enfantine / ens.: enseignement / ESp: Enseignement Spécialisé / ex.: exemple / FCES: Formation Complémentaire en Enseignement
+Spécialisé / HEP: Haute Ecole Pédagogique / HES: Haute Ecole Spécialisée / insti.: instituteur-institutrice
 
 3e
 à
@@ -839,8 +839,6 @@ les
 malentendant
 s ou les
 malvoyants)
-
-/ ex.: exemple
 
 FCES
 
@@ -923,10 +921,6 @@ ESp
 10a-9a-8a
 (29)
 
-/
-
-FCES: Formation Complémentaire en
-
 Diplôme
 d'éducateurtrice
 spécialisé
@@ -969,18 +963,18 @@ ou péd.)
 
 * CCT-ES: Convention Collective de Travail pour l'Enseignement Spécialisé, du 24 mai 2005
 
-8
+9
 
 152.513.0
 
-Lycées et fonctions couvrant l'ensemble du post-obligatoire (tableau 5)
-Bureaut.: bureautique / CEP: Certificat d'Education Physique / corres.: correspondance / ECTS: European Credit Transfer and Accumulation System / EFSM: Ecole Fédéral de Sport de Macolin /
-ens.: enseignement / HEP: Haute Ecole Pédagogique / HES: Haute Ecole Spécialisée / mat.: maturité / péd.: pédagogique / prof.: professionnel / uni.: universitaire
+Lycées et fonctions couvrant l'ensemble du post-obligatoire (tableau 5)13)
+Bureaut.: bureautique / CEP: Certificat d'Education Physique / corres.: correspondance / ECTS: European Credit Transfer and Accumulation System / EFSM: Ecole Fédéral de Sport de Macolin / ens.:
+enseignement / HEP: Haute Ecole Pédagogique / HES: Haute Ecole Spécialisée / mat.: maturité / péd.: pédagogique / prof.: professionnel / uni.: universitaire
+Master*
+ou licence*
 
 5
 
-Master*
-ou licence*
 uni. ou
 HES
 + titre péd.
@@ -998,8 +992,6 @@ A: de 120 à 179
 ECTS
 B: 180 à 239
 ECTS
-C: dès 240
-ECTS
 
 Brevet
 spécial
@@ -1011,81 +1003,20 @@ modernes
 Brevet
 spécial A
 
-Enseignant-e
-de théorie
-
-2a-1a-hca
-(24)
-
-4a-3a-2a
-(24)
-
-A: 5a-4a-3a
-B: 4a-3a-2a
-C: 2a-1a-hca
-(24)
-
 5a-4a-3a
-(24)
 
 6a-5a-4a
+
+6a-5a-4a
+
+9a-8a-7a
+
 (24)
 
-Enseignant-e
-de pratique
-
-7a-6a-5a
-(30)
-
-8a-7a-6a
-(30)
-
-A: 9a-8a-7a
-B: 8a-7a-6a
-C: 7a-6a-5a
-(30)
-
-8a-7a-6a
-(30)
-
-11a-10a-9a
-(30)
-
-Enseignant-e
-d'EPS
-(pratique)
-
-7a-6a-5a
-(30)
-
-8a-7a-6a
-(30)
-
-A: 9a-8a-7a
-B: 8a-7a-6a
-C: 7a-6a-5a
-(30)
-
-8a-7a-6a
-(30)
-
-11a-10a-9a
-(30)
-
-Enseignant-e
-de théorie de
-l'ens.
-commercial
-
-2a-1a-hca
 (24)
 
-4a-3a-2a
 (24)
 
-A: 5a-4a-3a
-B: 4a-3a-2a
-C: 2a-1a-hca
 (24)
 
 Brevet
@@ -1111,53 +1042,101 @@ licence
 avec
 licence
 
-Diplôme
-fédéral
-de
-maître
-prof. en
-bureaut.
-et
-corres.
-
-9a-8a-7a
-(24)
-
-Fonctions couvrant l'ensemble
-du post-obligatoire
-
-Lycées
-
-6a-5a-4a
-(24)
-
 Maturité
 fédérale ou
 cantonale
 
+C: dès 240
+ECTS
+A: 5a-4a-3a
+4a-3a-2a
+
+(24)
+
+(24)
+
+7a-6a-5a
+
+8a-7a-6a
+
+(30)
+
+(30)
+
+Lycées
+
 Enseignant-e
-de bureautique
+de théorie
 
-5a-4a-3a
+2a-1a-hca
+
+B: 4a-3a-2a
+C: 2a-1a-hca
 (24)
+A: 9a-8a-7a
 
-6a-5a-4a
-(24)
+Enseignant-e
+de pratique
 
-8a-7a-6a
-(28)
-
-8a-7a-6a
+B: 8a-7a-6a
+C: 7a-6a-5a
 (30)
 
-10a-9a-8a
+8a-7a-6a
+
+11a-10a-9a
+
 (30)
 
-8a-7a-6a
 (30)
 
 11a-10a-9a
+
+13)
+
+du post-obligatoire
+
+Fonctions couvrant l'ensemble
+
+A: 9a-8a-7a
+Enseignant-e
+d'EPS
+(pratique)
+
+7a-6a-5a
+
+8a-7a-6a
+
 (30)
+
+(30)
+
+B: 8a-7a-6a
+C: 7a-6a-5a
+(30)
+
+8a-7a-6a
+
+11a-10a-9a
+
+8a-7a-6a
+
+10a-9a-8a
+
+8a-7a-6a
+
+(30)
+
+(30)
+
+(30)
+
+(30)
+
+(30)
+
+(30)
+
 (dès 1/5 de
 poste en
 EPS)
@@ -1171,23 +1150,67 @@ EPS)
 11a-10a-9a
 (30)
 
-6a-5a-4a
+A: 5a-4a-3a
+Enseignant-e
+de théorie de
+l'ens.
+commercial
+
+2a-1a-hca
+
+4a-3a-2a
+
 (24)
 
+(24)
+
+B: 4a-3a-2a
+C: 2a-1a-hca
+(24)
+
+5a-4a-3a
+
+6a-5a-4a
+
+6a-5a-4a
+
+(24)
+
+(24)
+
+(24)
+
+Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire 2011-2012
+
+10
+
+152.513.0
+7a-6a-5a
+Enseignant-e
+de bureautique
+
+7a-6a-5a
+
+7a-6a-5a
+
 11a-10a-9a
+
 (28)
 
-8a-7a-6a
+(28)
+
+(28)
+
 (28)
 
 * en lien avec la-les branche-s enseignée-s
 
-9
+11
 
 152.513.0
 Formation professionnelle (tableau 6)
-Cant.: cantonal / Constr: construction / Dipl. : diplôme / ECTS: European Credit Transfer and accumulation System / EFSM: Ecole Fédérale de Sport de Macolin / ens.: enseignement / équi.: équivalent / ES: Ecole Supérieure /
-ESCEA: Ecole Supérieure de Cadres pour l'Economie et l'Administration / ESES: Educateur-trice Social-e ES / ET: Ecole Technique / ETS: Ecole Technique Supérieure / HEP: Haute Ecole Pédagogique / HES: Haute Ecole
+Cant.: cantonal / Constr: construction / Dipl. : diplôme / ECTS: European Credit Transfer and accumulation System / EFSM: Ecole Fédérale de Sport de Macolin / ens.: enseignement / équi.: équivalent / ES: Ecole Supérieure
+/ ESCEA: Ecole Supérieure de Cadres pour l'Economie et l'Administration / ESES: Educateur-trice Social-e ES / ET: Ecole Technique / ETS: Ecole Technique Supérieure / HEP: Haute Ecole Pédagogique / HES: Haute Ecole
 Spécialisée / IFFP: Institut Fédéral de Formation Professionnelle / ing. : ingénieur / insti. : instituteur-institutrice / péd.: pédagogique / prof.: professionnelle / sec.: secondaire / techn.: technicien-ne / uni. : universitaire
 
 6
@@ -1245,8 +1268,8 @@ générale
 Enseignant-e de
 théorie (filières
 menant à une
-maturité prof. ou à
-un titre ES)
+maturité prof. ou
+à un titre ES)
 
 2a-1a-hca
 (24)
@@ -1390,6 +1413,9 @@ social
 Diplôme
 ES**
 
+7a-6a-5a
+(28)
+
 Brevet
 fédéral
 (équivalent
@@ -1403,9 +1429,6 @@ fédérale
 (équivalent
 à 4 ans de
 formation)
-
-7a-6a-5a
-(28)
 
 9a-8a-7a
 (28)
@@ -1443,10 +1466,6 @@ C: 2a-1a-hca
 
 9a-7a-8a
 (35)
-
-8a-7a-6a
-(35)
-
 Junior:
 17a-16a-15a
 Standard:
@@ -1454,6 +1473,9 @@ Standard:
 Senior:
 12a-11a-10a
 (50)
+
+8a-7a-6a
+(35)
 
 11a-10a-9a
 (35)
@@ -1492,8 +1514,11 @@ Senior:
 7a-6a-5a
 (35)
 
+12
+
+152.513.0
 * en lien avec la-les branche-s enseignée-s
 ** les anciens diplômes ET sont maintenant devenus des diplômes ES
 *** attention: la pratique telle que définie ici ne correspond pas aux branches de pratique de l'enseignement obligatoire et des lycées
 
-10
+13
