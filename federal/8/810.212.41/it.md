@@ -4,8 +4,8 @@ sr: "810.212.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/282"
 title: "Ordinanza del DFI del 2 maggio 2007 concernente l'attribuzione di organi per il trapianto (Ordinanza del DFI sull'attribuzione di organi)"
 lang: "it"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20101201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20101201-it-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20110801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFI
 concernente l’attribuzione di organi per il trapianto
 (Ordinanza del DFI sull’attribuzione di organi)
-del 2 maggio 2007 (Stato 1° dicembre 2010)
+del 2 maggio 2007 (Stato 1° agosto 2011)
 
 Il Dipartimento federale dell’interno,
 vista l’ordinanza del 16 marzo 20071 concernente l’attribuzione di organi per il
@@ -217,20 +217,17 @@ polmone e del cuore;
 
 Medicina e dignità umana
 
-b.5 in terzo luogo a pazienti d’età inferiore a 35 anni, se il donatore ha meno di
-35 anni;
-c.6 in quarto luogo a pazienti affetti da fibrosi polmonare.
+b.5 in secondo luogo a pazienti affetti da ipertonia polmonare;
+c.6 in terzo luogo a pazienti d’età inferiore a 40 anni, se il donatore ha meno di
+40 anni;
 d.7 in quarto luogo a pazienti affetti da fibrosi polmonare.
 2 Il polmone di qualità adeguata è attribuito:
 
-a.
-
-in primo luogo a pazienti d’età inferiore a 35 anni, se il donatore ha meno di
-35 anni;
-
+a.8 in primo luogo a pazienti d’età inferiore a 40 anni, se il donatore ha meno di
+40 anni;
 b.
 
-in secondo luogo a pazienti affetti da fibrosi polmonare.8
+in secondo luogo a pazienti affetti da fibrosi polmonare.9
 
 Art. 9
 
@@ -245,12 +242,17 @@ secondo l’articolo 11 dell’ordinanza sull’attribuzione di organi;
 
 b.
 
-in secondo luogo a un paziente con gruppo sanguigno 0 o B, se il donatore è
-del gruppo sanguigno 0;
+in secondo luogo a un paziente con ossigenazione extracorporea a membrana
+e con respirazione meccanica invasiva nel reparto di cure intense;
 
 c.
 
-in terzo luogo al paziente con il tempo d’attesa più lungo.
+in terzo luogo a un paziente con gruppo sanguigno 0 o B, se il donatore è del
+gruppo sanguigno 0;
+
+d.
+
+in quarto luogo al paziente con il tempo d’attesa più lungo.10
 
 2 Se più pazienti presentano un’urgenza medica ai sensi dell’articolo 7 capoverso 1,
 
@@ -268,8 +270,27 @@ Urgenza medica
 6
 7
 8
+9
+10
 
 4
+
+Nuovo testo giusta il n. I dell'O del DFI del 1° lug. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3377).
+Nuovo testo giusta il n. I dell'O del DFI del 1° lug. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3377).
+Introdotta dal n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4469).
+Nuovo testo giusta il n. I dell'O del DFI del 1° lug. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3377).
+Nuovo testo giusta il n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4469).
+Nuovo testo giusta il n. I dell'O del DFI del 1° lug. 2011, in vigore dal 1° ago. 2011
+(RU 2011 3377).
+
+O del DFI sull’attribuzione di organi
+
+810.212.41
 
 a.
 
@@ -285,19 +306,6 @@ c.
 è colpito da degenerazione epatolenticolare (Morbo di Wilson) fulminante
 scompensata.
 
-Nuovo testo giusta il n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4469).
-Nuovo testo giusta il n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4469).
-Introdotta dal n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4469).
-Nuovo testo giusta il n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4469).
-
-O del DFI sull’attribuzione di organi
-
-810.212.41
-
 2 Un’urgenza medica ha una durata massima di 6 giorni. È prorogata ogni volta di
 
 ulteriori 2 giorni se è confermata dal centro di trapianto competente.
@@ -305,7 +313,7 @@ ulteriori 2 giorni se è confermata dal centro di trapianto competente.
 
 gruppo sanguigno, può essere attribuito a un paziente il cui gruppo sanguigno non è
 compatibile se egli vi acconsente.
-Art. 119
+Art. 1111
 
 Attribuzione secondo un sistema a punti
 
@@ -354,7 +362,18 @@ Urgenza medica
 
 È considerato in imminente pericolo di morte, in particolare, il paziente che non può
 o non può più essere sottoposto a dialisi.
-Art. 13a10
+
+11
+
+Nuovo testo giusta il n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4469).
+
+5
+
+810.212.41
+Art. 13a12
+
+Medicina e dignità umana
 
 Compatibilità del gruppo sanguigno e corrispondenza dell’età
 
@@ -363,20 +382,7 @@ Compatibilità del gruppo sanguigno e corrispondenza dell’età
 meno, il rene è attribuito in seconda priorità:
 a.
 
-9
-10
-
 in primo luogo a un paziente di età inferiore a 20 anni il cui gruppo sanguigno è identico a quello del donatore;
-Nuovo testo giusta il n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4469).
-Introdotto dal n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4469).
-
-5
-
-810.212.41
-
-Medicina e dignità umana
 
 b.
 
@@ -416,9 +422,10 @@ Art. 14
 Immunizzazione, stato infettivo e compatibilità delle caratteristiche
 tissutali
 
-1 In terza priorità il rene è attribuito:11
+1 In terza priorità il rene è attribuito:13
 
-11
+12
+13
 
 6
 
@@ -447,6 +454,14 @@ e.
 
 in quinto luogo ai pazienti che, al pari del donatore, sono risultati negativi al
 test del virus di Epstein-Barr;
+Introdotto dal n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4469).
+Nuovo testo giusta il n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4469).
+
+O del DFI sull’attribuzione di organi
+
+810.212.41
 
 f.
 
@@ -458,17 +473,10 @@ g.
 in settimo luogo ai pazienti le cui caratteristiche tissutali sono interamente
 compatibili con quelle del donatore.
 
-Nuovo testo giusta il n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4469).
-
-O del DFI sull’attribuzione di organi
-
-810.212.41
-
 2 Nei casi di cui al capoverso 1 lettere a–d è inoltre necessario che almeno tre carat-
 
 teristiche tissutali dei pazienti siano compatibili con quelle del donatore come
-segue:12
+segue:14
 a.
 
 una compatibilità a livello di ognuno dei loci HLA-A, HLA-B e HLA-DR;
@@ -483,13 +491,13 @@ c.
 due compatibilità a livello del locus HLA-B e una compatibilità a livello del
 locus HLA-DR.
 
-Art. 1513
+Art. 1515
 
 Attribuzione secondo un sistema a punti
 
 Il rene va attribuito in quarta priorità al paziente che ha ottenuto il maggior numero
 di punti secondo l’allegato 2.
-Art. 15a14
+Art. 15a16
 
 Attribuzione in caso di insufficiente compatibilità
 delle caratteristiche tissutali
@@ -518,9 +526,22 @@ Priorità
 
 Un pancreas destinato a un trapianto di isole di Langerhans è attribuito come segue:
 
-12
-13
 14
+15
+16
+
+Nuovo testo giusta il n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4469).
+Nuovo testo giusta il n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4469).
+Introdotto dal n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
+(RU 2008 4469).
+
+7
+
+810.212.41
+
+Medicina e dignità umana
 
 a.
 
@@ -533,19 +554,7 @@ in secondo luogo ai pazienti ai quali devono essere trapiantate per la prima
 volta isole di Langerhans o che necessitano di un ulteriore trapianto di isole
 di Langerhans dopo oltre un anno dal primo trapianto.
 
-Nuovo testo giusta il n. I dell’O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4469).
-Nuovo testo giusta il n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4469).
-Introdotto dal n. I dell'O del DFI del 17 set. 2008, in vigore dal 15 ott. 2008
-(RU 2008 4469).
-
-7
-
-810.212.41
 Art. 18
-
-Medicina e dignità umana
 
 Trapianto combinato del pancreas o delle isole di Langerhans
 e di un rene
@@ -586,6 +595,8 @@ in quarto luogo al paziente le cui caratteristiche tissutali sono meglio compati
 sistema a punti dell’allegato 2.
 3 Vi è compatibilità del gruppo sanguigno se:
 
+8
+
 a.
 
 il donatore appartiene al gruppo sanguigno A e il paziente:
@@ -604,6 +615,10 @@ c.
 
 il donatore e il paziente appartengono al gruppo sanguigno B.
 
+O del DFI sull’attribuzione di organi
+
+810.212.41
+
 Sezione 7: Attribuzione di un intestino tenue
 Art. 20
 
@@ -611,14 +626,7 @@ Urgenza medica
 
 È considerato in imminente pericolo di morte, in particolare, il paziente che non può
 o non può più essere nutrito per via parenterale.
-
-8
-
-O del DFI sull’attribuzione di organi
-
 Art. 21
-
-810.212.41
 
 Attribuzione in caso di pari grado di priorità
 
@@ -655,7 +663,7 @@ Capitolo 3: Entrata in vigore
 Art. 22
 La presente ordinanza entra in vigore il 1° luglio 2007.
 
-Disposizione transitoria della modifica del 3 novembre 201015
+Disposizione transitoria della modifica del 3 novembre 201017
 1 L’articolo 3 capoverso 1bis si applica anche ai pazienti che all’entrata in vigore
 della presente modifica erano già iscritti nella lista d’attesa.
 2 I pazienti già iscritti nella lista d’attesa o la cui iscrizione in tale lista non è avvenu-
@@ -664,7 +672,7 @@ ta tempestivamente secondo l’articolo 3 capoverso 1bis ottengono nel sistema a
 secondo l’allegato 2 un punto per mese di tempo d’attesa prima dell’inizio della
 dialisi, fino all’entrata in vigore della presente modifica.
 
-15
+17
 
 RU 2010 5073
 
@@ -674,7 +682,7 @@ RU 2010 5073
 
 Medicina e dignità umana
 
-Allegato 116
+Allegato 118
 (art. 11)
 
 Sistema a punti per l’attribuzione di un fegato
@@ -683,7 +691,7 @@ Sistema a punti per l’attribuzione di un fegato
 I punti rilevanti per l’attribuzione di un fegato secondo l’articolo 11 sono
 determinati in base al Model for End-Stage Liver Disease (MELD) Scoring
 System, conformemente al numero 3.6.4.1 dell’Organ Distribution Policy:
-Allocation of Livers nella versione del 22 giugno 201017 dello United
+Allocation of Livers nella versione del 22 giugno 201019 dello United
 Network for Organ Sharing (UNOS).
 
 2.
@@ -703,8 +711,8 @@ Il Centro nazionale di attribuzione stabilisce nel singolo caso il numero di
 punti, previa consultazione di esperti, anche per pazienti di età inferiore ai
 12 anni.
 
-16
-17
+18
+19
 
 10
 
@@ -718,7 +726,7 @@ oppure richiamato all’indirizzo Internet www.bag.admin.ch/transplantation/,
 O del DFI sull’attribuzione di organi
 
 810.212.41
-Allegato 218
+Allegato 220
 (art. 15 e 19)
 
 Sistema a punti per l’attribuzione di reni,
@@ -760,7 +768,7 @@ Per la determinazione della migliore compatibilità delle caratteristiche
 tissutali secondo l’articolo 19 capoverso 2 non si prende in considerazione il
 criterio del tempo d’attesa.
 
-18
+20
 
 Nuovo testo giusta il n. II cpv. 2 dell’O del DFI del 3 nov. 2010, in vigore
 dal 1° dic. 2010 (RU 2010 5073).
