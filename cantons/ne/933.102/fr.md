@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.102"
 title: "Règlement concernant l'obtention du certificat neuchâtelois de capacité pour chef-fe d'établissement"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/62092/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/62093/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11733"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ capacité pour chef-fe d'établissement1)
 
 Etat au
 er
-1 janvier 2011
+1 août 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19782);
@@ -315,8 +315,8 @@ allonger au-delà de douze mois la durée maximale de formation fixée à l'arti
 Certificat
 
 Art. 1621) 1Le certificat est établi par le service des formations
-postobligatoires sur une formule officielle et signé par le-la chef-fe du
-Département de l'éducation, de la culture et des sports.
+postobligatoires et de l'orientation sur une formule officielle et signé par le-la
+chef-fe du Département de l'éducation, de la culture et des sports.
 2
 
 L'attestation prévue à l'article 4, alinéa 1, lettre b, du présent règlement est
@@ -343,15 +343,16 @@ plus tard avant l'ouverture du cours.
 
 Les candidats en situation d'échec qui souhaitent suivre à nouveau les cours
 sont redevables d'une finance.
-
 19)
 
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
 21)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 7 mars 2007 (FO 2007 N° 19) et A
+Teneur selon A du 7 mars 2007 (FO 2007 N° 19), A du 27 septembre 2010 (FO 2010 N° 39)
 er
-du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier 2010
+avec effet rétroactif au 1 janvier 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet
+er
+rétroactif au 1 août 2011
 22)
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
 20)
@@ -363,12 +364,7 @@ Finance de
 procédure de
 qualification
 
-23)
-
-1
-
-Art. 18
-Les finances de procédures de qualification sont incluses dans les
+Art. 1823) 1Les finances de procédures de qualification sont incluses dans les
 finances de cours.
 2
 
@@ -382,9 +378,15 @@ Art. 19 Le certificat est délivré moyennant le versement d'un émolument de
 Couverture
 financière
 
-Art. 2024) 1La couverture financière des charges d'exploitation entraînées par
+Art. 20
+La couverture financière des charges d'exploitation entraînées par
 l'organisation de la formation et des procédures de qualification est assurée
 par:
+
+24)
+
+1
+
 a) les subventions ordinaires éventuelles;
 b) les finances de cours et de procédures de qualification;
 c) les émoluments.
@@ -398,27 +400,26 @@ Le découvert du compte annuel d'exploitation est pris en charge par l'Etat en
 application des dispositions de l'article 31, alinéa 1, lettre a, LEP.
 
 VI. Dispositions finales
-25)
-
 Voies de recours
 
-Art. 21
-Les décisions prises en application du présent règlement peuvent
+Art. 2125) Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours au Département de l'éducation, de la culture et des
 sports, puis auprès du Tribunal cantonal, conformément à la loi sur la
-26)
-procédure et la juridiction administratives (LPJA), du 27 juin 1979 .
+procédure et la juridiction administratives (LPJA), du 27 juin 197926).
 
 Abrogation
 
 Art. 22 Le règlement concernant l'obtention du certificat neuchâtelois de
-cafetier, restaurateur et hôtelier, du 28 juin 199327), est abrogé.
-Art. 22a28) Les candidats qui se sont trouvés en situation d’échec, en
+27)
+cafetier, restaurateur et hôtelier, du 28 juin 1993 , est abrogé.
+28)
+
+Art. 22a
+Les candidats qui se sont trouvés en situation d’échec, en
 application du règlement du 25 octobre 1995, peuvent faire relever leurs
 acquisitions, conformément à l’article 13, alinéa 4, et éventuellement prétendre
 à la délivrance du certificat, dans la mesure où les branches échouées ne
 figurent plus au plan de formation.
-
 Entrée en vigueur
 
 Art. 23
