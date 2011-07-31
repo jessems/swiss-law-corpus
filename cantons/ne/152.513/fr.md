@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513"
 title: "Règlement général d'application de la loi sur le statut de la fonction publique dans l'enseignement"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/54900/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/54901/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10326"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ d'application de la loi sur le statut de la fonction publique
 dans l'enseignement (RSten)
 
 Etat au
-1er janvier 2008
+er
+1 août 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -74,7 +75,9 @@ scolaires, pour les membres de la direction et du personnel enseignant des
 communes ou par d'autres personnes morales et reconnus par l'Etat; ces
 actes de nomination sont soumis à la ratification du Conseil d'Etat.
 
-FO 2005 No 100
+o
+
+FO 2005 N 100
 1)
 RSN 152.510
 
@@ -114,18 +117,18 @@ initial, après consultation des services d'enseignement compétents.
 Contrats de droit
 privé
 
-Art. 7 L'autorité engage le personnel enseignant par contrat de droit privé
+Art. 72) L'autorité engage le personnel enseignant par contrat de droit privé
 dans les cas suivants:
 a) activités très partielles, soit inférieures à un tiers de poste, sous réserve des
 postes durables;
 b) activités temporaires;
 c) absence des titres d'enseignement requis;
-d) absence d'offre publique d'emploi.
+d) abrogé
 
 Dispositions
 particulières
 
-Art. 82) 1Dans la règle, les parents ou alliés jusqu'au deuxième degré
+Art. 83) 1Dans la règle, les parents ou alliés jusqu'au deuxième degré
 inclusivement, ainsi que les personnes unies par le mariage, les partenaires
 enregistrés ou les personnes vivant en ménage commun, ne sont pas engagés
 à des fonctions établissant entre eux des rapports de subordination immédiate.
@@ -159,15 +162,17 @@ Avec l'autorisation du département, des offres publiques d'emploi peuvent être
 publiées dans les principaux quotidiens du canton, dans d'autres quotidiens ou
 des revues spécialisées.
 2)
+3)
 
 2
 
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
 
 152.513
 2. Contenu
 
-Art. 103)
+Art. 104)
 
 1
 
@@ -217,7 +222,7 @@ professionnels qui y travaillent.
 Groupe de
 confiance
 
-Art. 13 1Le département met un groupe de confiance à disposition des
+Art. 135) 1Le département met un groupe de confiance à disposition des
 membres du corps enseignant qui s'estiment victimes de harcèlement
 psychologique ou sexuel sur leur lieu de travail.
 2
@@ -226,9 +231,8 @@ Les membres de ce groupe reçoivent les personnes concernées à leur
 demande, les écoutent, procèdent en cas de besoin à la recherche
 d'informations, notamment par le biais d'auditions, offrent leur médiation et, en
 cas d'échec de celle-ci ou si la gravité des faits le requiert, transmettent
-l'affaire à l'autorité scolaire compétente ou au département. Dans des cas
-particuliers, le groupe de confiance peut faire appel à des intervenants
-externes.
+l'affaire à l'autorité compétente ou au département. Dans des cas particuliers,
+le groupe de confiance peut faire appel à des intervenants externes.
 3
 
 Le groupe de confiance est composé de quatre membres, dont deux au moins
@@ -240,9 +244,11 @@ Une suppléance est désignée pour chaque membre, afin notamment
 d'assurer que la personne concernée ne sera pas entendue par un collègue ou
 un membre de l'autorité scolaire dont elle dépend.
 
-3)
+4)
+5)
 
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
 
 3
 
@@ -380,27 +386,32 @@ Pendant la période visée, les membres du personnel enseignant conservent
 leur statut antérieur.
 Régularisation
 
-Art. 19 1A l'issue de la période convenue, les intéressés informent l'autorité
+Art. 196) 1A l'issue de la période convenue, les intéressés informent l'autorité
 du choix qu'ils opèrent, soit:
 a) reprendre leur statut antérieur;
 b) garder un poste comptant un nombre d'heures d'enseignement inférieur,
 cette option devant faire l'objet d'une décision de réduction de poste,
 soumise à la ratification du Conseil d'Etat.
-2
 
-Dès que leur titularisation à temps partiel est intervenue, les enseignants
-intéressés ne peuvent revenir à une activité à temps complet que si un poste
+6)
+
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
 
 5
 
 152.513
-devient vacant dans leur ressort scolaire ou, le cas échéant, en présentant leur
-candidature dans un autre ressort.
+2
+
+Dès que leur titularisation à temps partiel est intervenue, les enseignants
+intéressés ne peuvent revenir à une activité à temps complet que si un poste
+devient vacant dans leur cercle scolaire ou, le cas échéant, en présentant leur
+candidature dans un autre cercle.
 Duo
 
-Art. 20 L'enseignement en duo dans l'enseignement primaire et à l'école
-enfantine est régi par l'arrêté concernant l'enseignement à temps partiel dans
-les écoles primaires, du 11 décembre 19894).
+Art. 207) L'enseignement en duo au cours des sept premières années de la
+scolarité obligatoire est régi par l'arrêté concernant l'enseignement à temps
+partiel au cours des sept premières années de la scolarité obligatoire, du 11
+décembre 19898).
 
 Décharge pour
 raison d'âge
@@ -423,9 +434,9 @@ ans, selon des modalités définies par le département.
 Décharge pour
 maîtrise de classe
 
-Art. 22 1Dans les écoles de l'enseignement secondaire ou professionnel, le
-personnel enseignant auquel est confié une maîtrise de classe est déchargé
-d'une période hebdomadaire.
+Art. 229) 1Dans les écoles des quatre dernières années de la scolarité
+obligatoire ou de l'enseignement professionnel, le personnel enseignant auquel
+est confié une maîtrise de classe est déchargé d'une période hebdomadaire.
 2
 
 La décharge pour maîtrise de classe peut être portée à deux périodes
@@ -459,25 +470,29 @@ personne concernée doit impérativement informer l'autorité.
 
 Lorsque son absence excède trois jours de travail consécutifs, la personne
 concernée malade ou victime d'accident doit présenter un certificat médical.
+
+7)
+8)
+9)
+
+6
+
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+RSN 410.420.12
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+
+152.513
 3
 
 En cas d'absence prolongée, un nouveau certificat médical sera produit
 chaque mois. L'avis du médecin cantonal ou d'un médecin-conseil peut en tout
 temps être requis par la Caisse cantonale de remplacement du personnel des
 établissements d'enseignement public (ci-après: la Caisse de remplacement).
-
-4)
-
-6
-
-RSN 410.420.12
-
-152.513
 4
 
 Le médecin cantonal et le médecin-conseil peuvent être récusés
 conformément aux articles 11 et 12 de la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 19795).
+administratives (LPJA), du 27 juin 197910).
 5
 
 Les frais résultant de l'examen médical sont à la charge de la Caisse de
@@ -537,6 +552,14 @@ décision d'octroi.
 
 En l'absence des données nécessaires au maintien ou à la calculation de
 l'allocation complémentaire, son versement peut être suspendu en tout temps.
+
+10)
+
+RSN 152.130
+
+7
+
+152.513
 Modalités du
 versement
 
@@ -547,14 +570,6 @@ versement de tout ou partie de l'allocation complémentaire, celle-ci est versé
 
 Lorsqu'un ayant droit exerce une activité partielle auprès de plusieurs
 employeurs visés par le présent règlement, l'allocation complémentaire est
-
-5)
-
-RSN 152.130
-
-7
-
-152.513
 versée par celui qui sert l'allocation familiale ou, à défaut, par celui auprès
 duquel s'exerce l'activité principale.
 
@@ -617,29 +632,30 @@ personne concernée.
 Ne sont en outre pas remboursés les frais de subsistance dans un rayon de
 quatre kilomètres à compter du lieu habituel de travail, sauf exception admise
 par l'autorité.
+8
+
+152.513
 Limitation des frais Art. 35 1Les personnes
 et utilisation des
 déplacements.
 transports publics
-2
 
 concernées veillent à limiter leurs frais de
 
+2
+
 Elles utilisent prioritairement les possibilités offertes par les entreprises de
 transport public.
-8
-
-152.513
 Utilisation d'un
 véhicule privé
 
-Art. 36 L'utilisation d'un véhicule privé lors de déplacements professionnels
-doit faire l'objet d'une autorisation délivrée par l'autorité scolaire ou la direction
-d'école compétente.
+Art. 3611) L'utilisation d'un véhicule privé lors de déplacements professionnels
+doit faire l'objet d'une autorisation délivrée par l'autorité ou la direction d'école
+compétente.
 
 Assurance
 
-Art. 37 1Le Conseil d'Etat contracte une assurance couvrant les dommages
+Art. 3712) 1Le Conseil d'Etat contracte une assurance couvrant les dommages
 subis par des véhicules privés utilisés conformément à l'article 36 lors d'un
 accident survenu pendant le service.
 2
@@ -648,8 +664,8 @@ Les clauses du contrat relatives à la franchise sont opposables au conducteur
 ou à la conductrice en cause.
 3
 
-Le cas des personnes relevant d'une autorité communale est réservé.
-
+Le cas des personnes relevant d'une autorité communale ou intercommunale
+est réservé.
 Indemnités de
 transport, de
 subsistance et de
@@ -673,8 +689,7 @@ Le cas des cours obligatoires organisés sous l'égide des conventions
 intercantonales est réservé.
 2. Facultatifs
 Art. 40 1Les frais de subsistance, de logement et de transport engendrés par
-a) dont les frais ne
-les cours facultatifs de formation continue ayant lieu dans le canton ne sont
+a) dont les frais ne les cours facultatifs de formation continue ayant lieu dans le canton ne sont
 sont pas
 pas remboursés.
 remboursés
@@ -703,6 +718,15 @@ scolaire compétente et du département.
 
 Le département peut en outre:
 
+11)
+12)
+
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+
+9
+
+152.513
 a) limiter l'accès aux cours à un nombre restreint de participant-e-s;
 b) réduire dans une mesure appropriée la participation cantonale aux frais
 d'inscription si ceux-ci sont fixés selon un tarif peu conforme aux usages
@@ -716,9 +740,6 @@ Art. 42 Les indemnités de présence et rétributions par mandat d'auteur
 servies aux membres du personnel enseignant sont fixées selon un barème
 arrêté par le département.
 
-9
-
-152.513
 Directives du
 département
 
@@ -743,12 +764,7 @@ La proposition d'octroi de l'allocation est présentée au département par
 l'autorité de nomination.
 2. Exception
 
-Art. 45 Les
-bénéficiaires
-du
-paiement
-d'heures
-supplémentaires
+Art. 45 Les bénéficiaires du paiement d'heures supplémentaires
 d'enseignement ne peuvent prétendre au versement de l'allocation mensuelle.
 
 CHAPITRE 9
@@ -785,28 +801,25 @@ Activités horscadre
 
 Art. 49 Les activités hors-cadre sont assimilées à des journées d'école
 lorsque l'autorité en détermine le programme et que les élèves se trouvent
+
+10
+
+152.513
 placés sous la direction d'un ou de plusieurs membres du personnel
 enseignant.
-
 Congés de courte
 durée
 
-Art. 506)
+Art. 5013)
+suivants:
 
 1
 
-L'autorité accorde un congé payé notamment dans les cas suivants:
+L'autorité accorde un congé payé notamment dans les cas
 
 a) en cas de mariage de la personne concernée: 3 jours;
 b) en cas de décès du conjoint, d'un partenaire enregistré, d'un parent ou allié
 du premier degré: 3 jours;
-6)
-
-10
-
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-
-152.513
 c) en cas de décès d'un parent ou allié du deuxième degré: 1 à 3 jours;
 d) en cas de naissance d'un enfant, pour le père: 5 jours;
 e) en cas de déménagement: 1 jour;
@@ -846,9 +859,50 @@ imputées au congé de maternité lorsqu'elles sont dues à la grossesse.
 
 La réglementation relative à la Caisse de remplacement est réservée.
 
+Congé parental
+
+Art. 52a14) 1Le congé parental est fixé d'entente avec l'autorité qui en définit
+les modalités en prenant en considération les propositions de la personne
+concernée et en veillant à ce que l'organisation du travail ne soit pas
+compromise.
+2
+
+Le congé est ininterrompu et ne peut être échelonné.
+
+3
+
+La demande de congé parental doit être présentée à l'autorité au plus tard
+trois mois avant la date à laquelle la personne concernée souhaite bénéficier
+du congé.
+
+13)
+14)
+
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+Introduit par A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+
+11
+
+152.513
+Congé en cas
+d'hospitalisation
+prolongée du
+nouveau-né
+
+Art. 52b15) 1En cas d'hospitalisation prolongée du nouveau-né, au sens de la
+loi fédérale sur les allocations pour perte de gain en cas de service et de
+maternité (loi sur les allocations pour perte de gain, LAPG), du 25 septembre
+1952, l'autorité compétente accorde à la mère dès la fin de son congé
+maternité un congé payé d'une durée équivalente à celle de l'hospitalisation,
+mais de 4 mois au maximum.
+2
+
+Lorsqu'il s'agit d'un couple relevant du budget de l'Etat, le congé pourra être
+partagé avec le père pour autant que la mère y consente et que la part de son
+propre congé soit d'au moins 8 semaines.
 Congé d'adoption
 
-Art. 53 1Le congé d'adoption, d'une durée de deux mois et qui inclut les
+Art. 5316) 1Le congé d'adoption, d'une durée de quatre mois et qui inclut les
 vacances scolaires et les jours fériés qui y sont liés, débute dès la prise en
 charge effective de l'enfant.
 2
@@ -882,10 +936,6 @@ partielle
 
 Art. 56 1Avec l'accord de l'autorité, les enseignants en âge de prendre une
 retraite anticipée peuvent la prendre partiellement.
-
-11
-
-152.513
 2
 
 L'autorité en est informée dans les formes et délai prescrits à l'article 43 de la
@@ -909,6 +959,15 @@ de leur mise à la retraite ordinaire.
 
 La demande précise la durée prévisible du prolongement d'activité.
 
+15)
+16)
+
+12
+
+Introduit par A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1er août 2011
+
+152.513
 CHAPITRE 11
 Suppression de poste
 Modalités
@@ -957,10 +1016,6 @@ l'honneur;
 d) le traitement de données illégales, par consultation, téléchargement,
 stockage ou diffusion;
 e) l'utilisation ou la copie non autorisée de logiciels;
-
-12
-
-152.513
 f) le téléchargement d'œuvres musicales, cinématographiques ou autres
 protégées par la loi fédérale du 9 octobre 1992 sur le droit d'auteur et les
 droits voisins.
@@ -978,6 +1033,9 @@ Art. 62 Tout contrevenant aux règles qui précèdent s'expose à son exclusion
 du réseau, ainsi qu'aux sanctions administratives et pénales prévues par la
 législation en vigueur.
 
+13
+
+152.513
 CHAPITRE 13
 Liste des enseignants
 Liste des
@@ -1030,9 +1088,6 @@ concernant des cas précis aux autorités et établissements scolaires
 neuchâtelois, lorsque cette communication est nécessaire à l'exécution de leur
 tâche.
 
-13
-
-152.513
 CHAPITRE 14
 Dispositions finales
 Modification du
@@ -1040,7 +1095,7 @@ droit antérieur
 
 Art. 67 Le règlement d'exécution de la loi sur la Caisse cantonale de
 remplacement du personnel des établissements d'enseignement public, du 8
-mai 19877), est modifié comme suit:
+mai 198717), est modifié comme suit:
 Art. 6, note marginale, al. 1, première phrase, et 2
 1
 
@@ -1049,6 +1104,14 @@ maternité
 
 En cas de maternité, les indemnités servies par la caisse sont versées
 pendant quatre mois, soit 122 jours au maximum. (suite inchangée)
+
+17)
+
+14
+
+RSN 410.423.10
+
+152.513
 2
 
 Le droit aux indemnités prend effet le jour de l'accouchement.
@@ -1056,20 +1119,20 @@ Le droit aux indemnités prend effet le jour de l'accouchement.
 Abrogation
 
 Art. 68 Sont abrogés:
-a) le règlement des enseignants, du 3 juillet 19968);
+a) le règlement des enseignants, du 3 juillet 199618);
 b) l'arrêté concernant le statut du personnel enseignant nommé exerçant une
-activité partielle dans les écoles publiques, du 19 décembre 19839);
+activité partielle dans les écoles publiques, du 19 décembre 198319);
 c) l'arrêté concernant les obligations des membres de la direction des écoles
-primaires et secondaires du degré inférieur, du 7 décembre 198710);
+primaires et secondaires du degré inférieur, du 7 décembre 198720);
 d) l'arrêté concernant l'enseignement à temps partiel dans les écoles
-enfantines publiques, du 11 décembre 198911);
+enfantines publiques, du 11 décembre 198921);
 e) l'arrêté relatif aux indemnités de présence et aux rétributions par mandat
 d'auteur servies aux membres du personnel enseignant des écoles
-cantonales et communales, du 17 février 199312);
+cantonales et communales, du 17 février 199322);
 f) l'article 4 et les articles 30, alinéa 2, et 32, alinéa 5, du règlement général
-d'application de la loi sur le statut de la fonction publique, du 9 mars 200513);
+d'application de la loi sur le statut de la fonction publique, du 9 mars 200523);
 g) les articles 9 à 12 et 20-21 du règlement concernant les indemnités versées
-aux titulaires de fonctions publiques, du 20 décembre 200214).
+aux titulaires de fonctions publiques, du 20 décembre 200224).
 
 Entrée en vigueur
 et publication
@@ -1085,25 +1148,23 @@ Le présent règlement entre en vigueur le 1er janvier 2006.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-7)
+18)
 
-RSN 410.423.10
 FO 1996 N° 50
-9)
 RLN X 74
-10)
+20)
 RLN XIII 141
-11)
+21)
 RLN XIV 389
-12)
+22)
 FO 1993 N° 30
-13)
+23)
 RSN 152.511
-14)
+24)
 RSN 152.511.2
-8)
+19)
 
-14
+15
 
 152.513
 
@@ -1116,68 +1177,27 @@ Articles
 CHAPITRE 1
 
 Dispositions générales
-Champ d'application ..........................................
-Statuts spéciaux ................................................
+Champ d'application .........................................
+Statuts spéciaux ...............................................
 
 CHAPITRE 2
 
 Création des rapports de service
-Autorités de nomination .....................................
+Autorités de nomination ....................................
 Engagement provisoire .....................................
 Durée des fonctions directoriales ......................
-Forme de l'engagement .....................................
-Contrats de droit privé .......................................
-Dispositions particulières ...................................
+Forme de l'engagement ....................................
+Contrats de droit privé ......................................
+Dispositions particulières ..................................
 Offre publique d'emploi
-1. Supports .......................................................
-2. Contenu ........................................................
+1. Supports ......................................................
+2. Contenu .......................................................
 
 CHAPITRE 3
-
-9
-10
 
 11
 12
 13
-
-Charges d'enseignement et dispositions
-d'organisation
-Direction d'école ................................................
-Personnel enseignant ........................................
-Charge horaire ..................................................
-Variation de la charge d'enseignement .............
-Réduction de poste ............................................
-Régularisation ...................................................
-Duo ....................................................................
-Décharge pour raison d'âge ..............................
-Décharge pour maîtrise de classe .....................
-Allégements spéciaux ........................................
-Formation continue ............................................
-Absences ...........................................................
-Exercice d'une charge publique ........................
-Aménagement du travail en cas de grossesse ..
-
-CHAPITRE 5
-
-3
-4
-5
-6
-7
-8
-
-Ressources à disposition du personnel
-enseignant, des établissements et
-autorités scolaires
-Mobilité professionnelle .....................................
-Qualité de vie au travail .....................................
-Groupe de confiance .........................................
-
-CHAPITRE 4
-
-1
-2
 
 14
 15
@@ -1195,45 +1215,87 @@ CHAPITRE 4
 27
 
 Allocation complémentaire
-Principe .............................................................
-Formalités ..........................................................
+Principe ............................................................
+Formalités .........................................................
 Modalités du versement ....................................
+
+16
+
+9
+10
+
+Charges d'enseignement et dispositions
+d'organisation
+Direction d'école ...............................................
+Personnel enseignant .......................................
+Charge horaire ..................................................
+Variation de la charge d'enseignement .............
+Réduction de poste ...........................................
+Régularisation ..................................................
+Duo ...................................................................
+Décharge pour raison d'âge ..............................
+Décharge pour maîtrise de classe ....................
+Allégements spéciaux .......................................
+Formation continue ...........................................
+Absences ..........................................................
+Exercice d'une charge publique ........................
+Aménagement du travail en cas de grossesse ..
+
+CHAPITRE 5
+
+3
+4
+5
+6
+7
+8
+
+Ressources à disposition du personnel
+enseignant, des établissements et
+autorités scolaires
+Mobilité professionnelle ....................................
+Qualité de vie au travail ....................................
+Groupe de confiance ........................................
+
+CHAPITRE 4
+
+1
+2
 
 28
 29
 30
 
-15
-
 152.513
 CHAPITRE 6
 
 Prime de fidélité
-Principe .............................................................
-Modalités d'application ......................................
+Principe ............................................................
+Modalités d'application .....................................
 
 CHAPITRE 7
 
 Déplacements et indemnités
-Principe .............................................................
-Personnel enseignant ........................................
+Principe ............................................................
+Personnel enseignant .......................................
 Limitation des frais et utilisation des transports
-publics ...............................................................
+publics ..............................................................
 Utilisation d'un véhicule privé ............................
-Assurance .........................................................
+Assurance ........................................................
 Indemnités de transport, de subsistance et de
-logement ............................................................
+logement ...........................................................
 Cours de formation continue
-1. Obligatoires ...................................................
+1. Obligatoires ..................................................
 2. Facultatifs
 a) dont les frais ne sont pas remboursés ..........
-b) dont les frais sont remboursés ......................
+b) dont les frais sont remboursés .....................
 Indemnités de présence et rétributions par
-mandat d'auteur .................................................
-Directives du département .................................
+mandat d'auteur ................................................
+Directives du département ................................
 
 CHAPITRE 8
 
+39
 40
 41
 42
@@ -1249,6 +1311,8 @@ CHAPITRE 8
 50
 51
 52
+52a
+52b
 53
 54
 55
@@ -1256,29 +1320,16 @@ CHAPITRE 8
 56
 57
 
-58
-59
-
-Informatique scolaire
-Informatique
-1. Principes .......................................................
-2. Journal ..........................................................
-3. Sanctions ......................................................
-
-16
-
-39
-
 Suppression de poste
-Modalités ...........................................................
-Réinsertion ........................................................
+Modalités ..........................................................
+Réinsertion .......................................................
 
 CHAPITRE 12
 
 38
 
 Retraite anticipée et différée
-Retraite anticipée partielle .................................
+Retraite anticipée partielle ................................
 Mise à la retraite différée des femmes ..............
 
 CHAPITRE 11
@@ -1288,15 +1339,18 @@ CHAPITRE 11
 37
 
 Vacances et congés
-Personnel enseignant ........................................
-Membres de la direction ....................................
+Personnel enseignant .......................................
+Membres de la direction ...................................
 Journée syndicale .............................................
-Activités hors-cadre ...........................................
-Congés de courte durée ....................................
-Autres congés ...................................................
-Congé de maternité ...........................................
+Activités hors-cadre ..........................................
+Congés de courte durée ...................................
+Autres congés ..................................................
+Congé de maternité ..........................................
+Congé parental ..................................................
+Congé en cas d'hospitalisation prolongée du
+nouveau-né .......................................................
 Congé d'adoption ..............................................
-Congés sabbatiques ..........................................
+Congés sabbatiques .........................................
 Communication .................................................
 
 CHAPITRE 10
@@ -1308,26 +1362,33 @@ Indemnités versées au personnel
 enseignant des institutions pour enfants
 et adolescent-e-s
 Allocation mensuelle
-1. Principe .........................................................
-2. Exception ......................................................
+1. Principe ........................................................
+2. Exception .....................................................
 
 CHAPITRE 9
 
 31
 32
 
-60
-61
-62
+58
+59
+
+Informatique scolaire
+Informatique
+17
 
 152.513
+1. Principes ......................................................
+2. Journal .........................................................
+3. Sanctions .....................................................
+
 CHAPITRE 13
 
 Liste des enseignants
 Liste des enseignants
-1. Principe .........................................................
+1. Principe ........................................................
 2. Droits de la personne concernée ..................
-3. Radiation .......................................................
+3. Radiation ......................................................
 4. Communication de données .........................
 
 CHAPITRE 14
@@ -1339,11 +1400,15 @@ CHAPITRE 14
 
 Dispositions finales
 Modification du droit antérieur ...........................
-Abrogation .........................................................
-Entrée en vigueur et publication ........................
+Abrogation ........................................................
+Entrée en vigueur et publication .......................
+
+18
+
+60
+61
+62
 
 67
 68
 69
-
-17
