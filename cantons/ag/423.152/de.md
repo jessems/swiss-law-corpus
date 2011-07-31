@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.152"
 title: "Verordnung über die Promotion und die Maturität an den Mittelschulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.152/versions/680/show_as_json"
+version: "2011-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.152/versions/1322/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1036"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Promotion und die Maturität an den Mittelschulen
 
 (Maturitätsverordnung)
 
-Vom 23.06.1999 (Stand 01.08.2010)
+Vom 23.06.1999 (Stand 01.08.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -152,15 +152,15 @@ beschliesst:
 
 ###### § 15 \* Art und Dauer der Prüfungen
 
-<sup>1</sup> Die Prüfungsfächer werden schriftlich und mündlich geprüft. Die schriftlichen Prüfungen dauern 4 Stunden, die mündlichen 15 Minuten. Vorbehalten bleiben die Bestimmungen in den Absätzen 2–4.
+<sup>1</sup> Die Prüfungsfächer werden schriftlich und mündlich geprüft. Die schriftlichen Prüfungen dauern 4 Stunden und sind innerhalb einer Schule einheitlich. Die mündlichen Prüfungen dauern 15 Minuten. Vorbehalten bleiben die Bestimmungen in den Absätzen 2–4. \*
 
-<sup>2</sup> Das Grundlagenfach 3. Sprache wird mündlich geprüft. Die Prüfung dauert 15 Minuten.
+<sup>2</sup> Die Grundlagenfächer 2. und 3. Sprache werden schriftlich geprüft. Die jeweilige Schulleitung legt je Abteilung fest, ob das Grundlagenfach 2. oder 3. Sprache mündlich geprüft wird. \*
 
-<sup>3</sup> Die Schwerpunktfächer Bildnerisches Gestalten und Musik werden schriftlich sowie mündlich oder praktisch geprüft. Die Maturitätsprüfungskommission legt Art und Dauer der einzelnen Prüfungen fest. \*
+<sup>3</sup> Das Schwerpunktfach Bildnerisches Gestalten wird sowohl schriftlich beziehungsweise praktisch als auch mündlich geprüft. Das Schwerpunktfach Musik wird sowohl schriftlich als auch mündlich beziehungsweise praktisch geprüft. Die Maturitätsprüfungskommission legt Art und Dauer der einzelnen Prüfungen fest. \*
 
-<sup>4</sup> Das Ergänzungsfach wird schriftlich geprüft. Es kann zudem mündlich oder praktisch geprüft werden. Die Maturitätsprüfungskommission legt die Art und Dauer der einzelnen Prüfungen fest. \*
+<sup>4</sup> Das Ergänzungsfach wird mündlich oder praktisch geprüft. Die Maturitätsprüfungskommission legt Art und Dauer der einzelnen Prüfungen fest. \*
 
-<sup>5</sup> Die schriftlichen Prüfungen sind innerhalb einer Schule einheitlich. \*
+<sup>5</sup> … \*
 
 ###### § 16 Prüfungsnoten
 
@@ -414,6 +414,11 @@ Pfirter
 | 19.05.2010 | 01.08.2010 | § 23 Abs. 3 | geändert | 2010 S. 152 |
 | 19.05.2010 | 01.08.2010 | § 27 Abs. 1 | geändert | 2010 S. 152 |
 | 19.05.2010 | 01.08.2010 | § 28 Abs. 3, lit. b) | geändert | 2010 S. 152 |
+| 20.10.2010 | 01.08.2011 | § 15 Abs. 1 | geändert | 2011/3-14 |
+| 20.10.2010 | 01.08.2011 | § 15 Abs. 2 | geändert | 2011/3-14 |
+| 20.10.2010 | 01.08.2011 | § 15 Abs. 3 | geändert | 2011/3-14 |
+| 20.10.2010 | 01.08.2011 | § 15 Abs. 4 | geändert | 2011/3-14 |
+| 20.10.2010 | 01.08.2011 | § 15 Abs. 5 | aufgehoben | 2011/3-14 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -439,9 +444,14 @@ Pfirter
 | § 13 Abs. 1 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
 | § 14 | 22.05.2002 | 01.08.2002 | totalrevidiert | 2002 S. 173 |
 | § 15 | 22.05.2002 | 01.08.2002 | totalrevidiert | 2002 S. 173 |
+| § 15 Abs. 1 | 20.10.2010 | 01.08.2011 | geändert | 2011/3-14 |
+| § 15 Abs. 2 | 20.10.2010 | 01.08.2011 | geändert | 2011/3-14 |
 | § 15 Abs. 3 | 02.05.2007 | 01.08.2007 | geändert | 2007 S. 67 |
+| § 15 Abs. 3 | 20.10.2010 | 01.08.2011 | geändert | 2011/3-14 |
 | § 15 Abs. 4 | 02.05.2007 | 01.08.2007 | geändert | 2007 S. 67 |
+| § 15 Abs. 4 | 20.10.2010 | 01.08.2011 | geändert | 2011/3-14 |
 | § 15 Abs. 5 | 02.05.2007 | 01.08.2007 | eingefügt | 2007 S. 67 |
+| § 15 Abs. 5 | 20.10.2010 | 01.08.2011 | aufgehoben | 2011/3-14 |
 | § 16 Abs. 2 | 22.05.2002 | 01.08.2002 | geändert | 2002 S. 173 |
 | § 17 Abs. 1 | 02.05.2007 | 01.08.2007 | geändert | 2007 S. 67 |
 | § 18 | 02.05.2007 | 01.08.2007 | totalrevidiert | 2007 S. 67 |
