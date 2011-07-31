@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "411.106"
-title: "Beschluss über das Schulzeugnis für die obligatorische Schulzeit"
+title: "Beschluss über die Beurteilung der Leistungen von Schülerinnen und Schülern der obligatorischen Schulzeit und des Kindergartens"
 lang: "fr"
-version: "1976-09-01"
-source: "https://www.lexfind.ch/tolv/96968/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/96969/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19087"
 format: "pdf"
 ---
@@ -13,138 +13,267 @@ format: "pdf"
 -1-
 
 Arrêté
-concernant le livret scolaire
-de l'enseignement obligatoire
-du 23 mars 1977
-
+concernant l'évaluation du travail des élèves de la
+scolarité obligatoire et de l'école enfantine
+du 22 juin 2011
 Le Conseil d'Etat du canton du Valais
-vu la nécessité d'adapter les dispositions relatives à l'évaluation du travail scolaire et à la promotion des élèves;
-vu les dispositions de l'article 41 de la loi du 4 juillet 1962 sur l'instruction
-publique et de l'article 15, lettre j, du règlement du 23 août 1967 concernant le
-statut de la commission scolaire;
-vu les articles 16, 17, 18, 19, 20 du règlement général du 15 novembre 1973
-concernant les écoles du cycle d'orientation;
-sur proposition du Département de l'instruction publique,
+vu l’article 41 de la loi sur l’instruction publique du 4 juillet 1962;
+vu l’article 17 lettre a du règlement fixant le statut de la commission scolaire
+du 9 janvier 1991;
+vu la loi sur le cycle d’orientation du 10 septembre 2009;
+sur la proposition du Département de l’éducation, de la culture et du sport,
 arrête:
 
-Article premier Validité du livret scolaire
-Un nouveau livret scolaire, couvrant l'école enfantine et la totalité de la scolarité obligatoire, est introduit progressivement dans les classes selon les directives du Département de l'instruction publique (ci-après Département).
-Des dispositions spéciales édictées par le Département règlent l'utilisation des
-anciens livrets encore en usage.
-Art. 2
-Attribution des notes
-Les notes sont attribuées, trois fois par an, en principe:
-– fin novembre;
-– fin février;
-– fin de l'année scolaire.
+Section 1:
+
+Dispositions générales
+
+Art. 1
+Buts
+Le présent arrêté définit les modalités d’évaluation du travail des élèves et les
+critères de promotion dans les degrés de l’enseignement obligatoire et de
+l’école enfantine.
+2
+Organisation de l’année scolaire
+L’année scolaire est divisée en deux semestres allant en principe:
+a) du début de l’année scolaire aux vacances de Noël;
+b) de janvier à la fin de l’année scolaire.
+
+Section 2:
+
+Evaluation du travail des élèves
+
 Art. 3
-Appréciation du travail
-La valeur de tous les travaux doit être exprimée par les notes suivantes:
-– entre 6 et 4 pour les prestation suffisantes;
-– entre 4 (exclusivement) et 1 pour les prestations insuffisantes.
-– La note 0 peut être donnée lorsque toute réponse a été refusée ou en cas de
-tricherie.
-Les enseignants doivent rendre aux élèves les travaux écrits avec mention des
-corrections et des notes obtenues.
+Buts de l’évaluation
+Le travail de l’élève est évalué en référence aux objectifs d’apprentissage.
+L’évaluation vise à:
+a) conduire l’enseignement dans le but de permettre à chaque élève
+d’atteindre les objectifs fixés dans le plan d’études;
+b) guider l’élève dans ses apprentissages;
+c) dresser des bilans des connaissances et des compétences acquises en vue
+des décisions de promotion et d’orientation;
+d) informer les parents, respectivement le représentant légal (ci-après les
+parents) sur la progression et / ou les difficultés de leur enfant.
+Art. 4
+Evaluation des disciplines
+1
+En principe, toutes les disciplines figurant à la grille horaire font l’objet d’une
+appréciation semestrielle et annuelle.
+2
+Les disciplines qui font l’objet d’une évaluation chiffrée ou non ainsi que leur
+pondération sont précisées dans une directive du Département.
 
 411.106
--2Art. 4
-Suppression de notes
-Dans certains cas l'inspecteur peut décider la suppression de notes pour des
-enfants faisant l'objet d'un traitement médico-pédagogique. La demande doit
-être faite par le Service médico-pédagogique.
+-2Lorsque l’évaluation n’est pas chiffrée, elle se traduit par des appréciations
+liées à l’atteinte d’objectifs.
+4
+Lorsque l’évaluation est donnée en valeur chiffrée, elle est exprimée par:
+a) des notes de 6 à 4 pour les prestations suffisantes;
+b) des notes de 3.9 à 1 pour les prestations insuffisantes;
+c) la note 1 peut être attribuée en cas de feuille blanche;
+d) la note 0 peut être attribuée en cas de tricherie.
+5
+Les notes et les moyennes sont calculées au dixième suivant le système
+conventionnel admis (exemple: 5.29 = 5.3 ; 4.25 = 4.3 ; 4.64 = 4.6).
+6
+Les enseignants doivent rendre aux élèves les épreuves et travaux corrigés
+dans un délai raisonnable. Ils leur communiquent les évaluations de toutes les
+épreuves.
+3
+
 Art. 5
-Calcul des notes
-Toutes les notes inscrites sur le livret scolaire sont calculées avec une décimale (ex. 5,25 = 5,2; 5,06 = 5,0).
+Epreuves cantonales
+Des épreuves cantonales peuvent être organisées par le Département. Les
+directives concernant les examens sont élaborées par le Service de
+l’enseignement. Elles font mention entre autres du degré et des disciplines
+concernées, du coefficient de l’examen dans le calcul de la moyenne annuelle.
 Art. 6
-Appréciation du comportement
-Les notes de comportement sont basées sur l'observation personnelle de
-l'élève.
-La note d'"application" concerne le comportement au travail, l'intérêt à l'étude,
-la persévérance, la présentation des travaux.
-La note de "conduite" concerne le comportement à l'égard des autres élèves et
-des adultes, l'observation des règlements d'étude, le respect du matériel, la
-tenue.
-Le titulaire de classe attribue ces notes en collaboration avec tous les enseignants de la classe.
+Appréciation de l’attitude de l’élève dans le cadre scolaire
+1
+L’appréciation de l’attitude de l’élève prend notamment en compte:
+a) l’attitude face au travail et aux apprentissages;
+b) le comportement à l’égard des autres élèves et des adultes, l’observation
+des règles d’école et de classe, le respect du matériel et la tenue.
+2
+Le titulaire attribue ces appréciations en collaboration avec tous les
+enseignants de l’élève.
+3
+Ces appréciations ne sont pas chiffrées.
+
+Section 3:
+
+Moyennes et promotion
+
 Art. 7
-Rubrique "Observations"
-La rubrique "Observations" est réservée à l'interprétation des notes, à la décision de promotion, à la justification des absences prolongées, aux arrivées
-pendant l'année scolaire, aux commentaires concernant la langue étrangère.
-Les remarques relatives au caractère de l'élève ne sont pas admises.
+Moyennes
+1
+Au degré primaire, lorsque l’évaluation est chiffrée, une moyenne du 1er
+groupe et une moyenne générale sont calculées.
+2
+Au cycle d’orientation, une moyenne générale est calculée. Elle est la
+moyenne de toutes les disciplines sauf celles enseignées à niveaux.
+3
+Les indications relatives au calcul des moyennes sont définies dans une
+directive du Département.
 Art. 8
-Critères de passage
-Les critères de passage au cours supérieur sont:
-a) la moyenne des notes de l'année, selon indications contenues dans le livret
-scolaire ou communiquées par le Département;
-b) le résultat des examens organisés par le Département.
-La combinaison des critères précités est de la compétence du Département.
-Art. 9
-Examens
-Des directives concernant les examens sont élaborées chaque année par le
-Département. Elles font mention entre autres des branches examinées, du
-coefficient de l'examen dans le calcul de la moyenne annuelle.
+Dispense de moyennes
+1
+Pour toute situation particulière attestée, seul l’inspecteur peut décider de la
+dispense de moyennes, pour une discipline ou une composante de la
+discipline, et ce pour des élèves faisant l’objet de mesures spéciales.
+2
+Sur demande écrite des parents, la direction d’école (à défaut la commission
+scolaire) est compétente pour les dispenses de cours d’éthique et de cultures
+religieuses, et donc de moyenne dans cette discipline.
+3
+Demeurent réservées les situations particulières liées notamment aux
+échanges linguistiques, à l’enseignement immersif, aux élèves allophones.
+
+411.106
+-3Art. 9
+Parcours et promotion scolaire
+1
+En principe, l’élève parcourt la scolarité obligatoire selon le cursus prévu par
+la loi.
+2
+En règle générale, la promotion dans la classe supérieure ou le changement
+de niveau s’effectue sur la base des résultats scolaires de l’élève.
+3
+Degré primaire et école enfantine: Lorsque l’évaluation n’est pas chiffrée, un
+bilan est effectué portant notamment sur la maîtrise des objectifs en vue de la
+décision de promotion de l’élève. Lorsque l’évaluation est chiffrée, l'élève doit
+obtenir au moins la note 4 dans la moyenne annuelle du premier groupe et
+dans la moyenne générale.
+4
+Cycle d’orientation: Les conditions de promotion sont définies par la loi sur
+le CO.
+5
+Dans certains cas soumis à l’approbation de l’inspecteur, et ce pour des
+motifs justifiés, une évaluation globale peut guider la décision de promotion
+ou de non promotion.
 Art. 10
-Promotion
-Pour être promu, l'élève doit obtenir au moins la note 4 dans la moyenne annuelle du premier groupe et dans la moyenne générale. Les résultats des examens sont pris en considération selon des normes fixées par le Département.
-Demeurent réservées les dispositions de l'article 19 du règlement général du
-15 novembre 1973 concernant les écoles du cycle d'orientation.
+Mesures particulières
+1
+Lorsqu’un élève rencontre des difficultés dans ses apprentissages, il y a lieu
+de prendre, avec l’accord des parents, des mesures d’aide pédagogique
+particulières.
+2
+Le Département arrête les dispositions générales et les modalités utiles pour
+les élèves ayant des besoins particuliers.
 Art. 11
 Instance de promotion
-L'autorité compétente pour la promotion des élèves est la commission scolaire
-ou la direction d'école. Elle décide conformément aux dispositions réglementaires fixant le passage des élèves d'un degré à l'autre. Le recours à l'inspecteur
-est réservé.
+1
+L’autorité compétente pour la promotion des élèves est la direction d’école
+(sur délégation de compétences de la commission scolaire). Elle décide
+conformément aux dispositions fixant la promotion des élèves.
+2
+Les cas particuliers sont soumis à l’approbation de l’inspecteur.
+3
+Le recours à l’inspecteur (décision de la direction d’école) ou au DECS
+(décision de l’inspecteur) est réservé.
+
+Section 4:
+
+Communication des résultats
+
+Art. 12
+Supports cantonaux officiels liés à l’évaluation
+1
+Le Service de l’enseignement élabore les documents cantonaux officiels liés
+à l’évaluation.
+2
+Le livret scolaire couvre la totalité de la scolarité obligatoire et de l’école
+enfantine.
+a) Le livret scolaire est le document attestant l’accomplissement de la
+scolarité de chaque élève;
+b) il contient des indications sur le degré d’atteinte des objectifs du plan
+d’études ainsi que les décisions concernant le parcours scolaire de l’élève;
+c) il appartient à l’élève; il est conservé à l’école, puis remis à son
+propriétaire au terme de la scolarité obligatoire; ensuite, il doit être
+conservé avec soin par l’élève et ses parents afin de pouvoir être présenté
+en toutes circonstances;
 
 411.106
--3Art. 12
-Rubriques à remplir
-Le maître complète toutes les rubriques du livret scolaire. Il y inscrit en plus
-des notes notamment le nom, le prénom, la filiation, le lieu d'origine et de
-domicile, la date de naissance et d'entrée à l'école de l'élève, les changements
-de domicile et les absences.
+-4d) seuls les titulaires et les autorités scolaires peuvent effectuer des
+annotations dans le livret scolaire;
+e) les remarques relatives au caractère et au comportement de l'élève ne sont
+pas admises dans ce document;
+f) quiconque perd, détériore le livret scolaire ou y apporte des annotations
+personnelles doit le remplacer à ses frais.
+3
+Le dossier d’évaluation est établi pour chaque élève dès le début de sa
+scolarité. Le dossier d’évaluation est composé des documents officiels
+suivants:
+a) un carnet d’accompagnement
+1. Il complète et détaille les informations fournies par le livret scolaire. Il
+favorise le dialogue entre les enseignants, les parents et l’élève.
+2. Il renseigne sur le degré d’atteinte des objectifs d’apprentissage, sur la
+progression de l’élève, ses difficultés, son attitude et son
+comportement.
+3 Il contient notamment l’appréciation de l’attitude de l’élève dans le
+cadre scolaire.
+4. Il appartient à l’élève; il est conservé à l’école, puis remis à son
+propriétaire au terme de périodes telles que définies dans les directives.
+Il doit être conservé avec soin par l’élève et ses parents.
+b) d’autres documents officiels peuvent figurer dans le dossier d’évaluation.
+4
+Ces deux supports sont dûment remplis par le titulaire et transmis aux parents
+selon la directive du Département.
+5
+Les parents prennent connaissance des résultats inscrits dans ces documents,
+les signent et les remettent au titulaire dans un délai raisonnable. La signature
+ne signifie pas que les parents en approuvent le contenu, mais qu’ils en ont
+pris connaissance.
 Art. 13
-Annotations dans le livret scolaire
-Seuls les maîtres et les autorités scolaires peuvent effectuer des annotations
-dans le livret scolaire. Toute correction éventuelle de note est confirmée par le
-maître sous la rubrique "Observations".
+Collaboration avec les parents
+1
+Afin d’informer les parents, un entretien parents - titulaire (voire autres
+enseignants) - élève a lieu au moins une fois par année. Cette rencontre revêt
+un caractère obligatoire durant le 1er semestre. La date de cet entretien est
+inscrite dans le carnet d’accompagnement.
+2
+D’autres rencontres peuvent être sollicitées par les parents ou l’école.
+3
+En vue de l’admission au CO, des entretiens individuels d’appréciation entre
+le titulaire de la dernière année du degré primaire, l’élève et les parents sont
+organisés. L’appui d’un intervenant spécialisé peut être demandé.
+4
+Pour permettre à l’élève de choisir progressivement la voie de formation qui
+convient le mieux à ses aptitudes et à ses goûts, en milieu de 2CO, un bilan
+d’orientation scolaire et professionnelle est réalisé par l’élève en collaboration
+avec le titulaire et les parents et, en cas de besoin, avec le conseiller en
+orientation.
 Art. 14
-Signature du livret scolaire
-Les parents ou le représentant légal prennent connaissance du livret scolaire,
-le signent et le remettent au maître dans un délai maximum d'une semaine.
-La signature ne signifie pas que les parents approuvent les notes, mais simplement qu'ils en ont pris connaissance.
-Art. 15
-Moyenne de la classe
-Les parents et les élèves peuvent s'adresser aux maîtres pour prendre connaissance de la moyenne générale de la classe.
-Art. 16
 Changement de domicile
-Les parents ou le représentant légal informent la commission scolaire ou la
-direction d'école de chaque changement de domicile de leurs enfants, cela au
-moins dix jours avant le départ. La commission scolaire ou la direction d'école
-transmet le livret et tous les autres documents scolaires à l'autorité compétente
-du nouveau domicile.
-Lorsque l'élève quitte le canton ou son nouveau domicile n'est pas connu, le
-livret scolaire est transmise dans les mêmes délais au Département.
-Art. 17
-Attestation de scolarité
-Le livret scolaire a le caractère de document justifiant l'accomplissement de la
-scolarité obligatoire. L'élève doit le conserver avec soin afin de pouvoir le
-présenter en toutes circonstances.
-Art. 18
-Registre communal ou régional
-La commission scolaire ou la direction d'école tient une formule sur laquelle
-le maître inscrit le nom, le prénom, l'âge des enfants tenus à fréquenter l'école
-ainsi que les moyennes des notes annuelles de chaque branche du programme.
-Art. 19
-Remplacement du livret scolaire
-Quiconque perd, détériore le livret scolaire ou y apporte des annotations personnelles doit le remplacer à ses frais.
-Art. 20
-Entrée en vigueur
-Le présent arrêté entre en vigueur avec effet rétroactif au 1er septembre 1976.
-Il annule et remplace celui du 9 octobre 1968. Le Département est chargé de
-son application.
+1
+Les parents informent la direction d’école (à défaut la commission scolaire)
+de chaque changement de domicile de leur enfant, cela au moins dix jours
+avant son départ. La direction d'école transmet le livret et tous les autres
+documents scolaires à l'autorité compétente du nouveau domicile.
 
 411.106
--4-
+-5Lorsqu’un élève quitte l’établissement sans en avoir informé la direction,
+celle-ci transmet le livret scolaire à l’inspecteur d’arrondissement.
+2
 
-Ainsi arrêté en séance du Conseil d'Etat, à Sion, le 23 mars 1977.
-Le président du Conseil d'Etat: A. Zufferey
-Le chancelier d'Etat: G. Moulin
+Art. 15
+Registre communal ou régional
+1
+La direction d’école (à défaut la commission scolaire) tient une formule
+d’archive sous format papier contenant le nom, le prénom, l'âge de tous les
+enfants de chaque classe ainsi que tous les résultats d’évaluation contenus
+dans le livret scolaire.
+2
+Ce document doit être conservé pendant 15 ans.
+Art. 16
+Entrée en vigueur
+Le présent arrêté abroge toutes les dispositions antérieures relatives au même
+objet et entre en vigueur selon la progression suivante:
+- 2011 - 2012: 1CO
+- 2012 - 2013: 1-2 EE; 3P-4P; 2CO
+- 2013 - 2014: 1P-2P; 5P-6P; 3CO
+Ainsi arrêté en Conseil d'Etat, à Sion, le 22 juin 2011.
+Le président du Conseil d’Etat: Jacques Melly
+Le chancelier d’Etat: Philipp Spörri
+
+Powered by TCPDF (www.tcpdf.org)
