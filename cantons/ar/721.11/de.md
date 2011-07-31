@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "721.11"
 title: "Bauverordnung"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/8948/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/8950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2471"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Bauverordnung
 (BauV)
-vom 2. Dezember 2003 (Stand 1. Januar 2004)
+vom 2. Dezember 2003 (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Appenzell A.Rh.,
 gestützt auf das Gesetz vom 12. Mai 2003 über die Raumplanung und das
@@ -37,8 +37,8 @@ Landfläche (LF).
 2
 
 Zur anrechenbaren Bruttogeschossfläche zählen alle für das Wohnen oder
-das Gewerbe verwendbaren Geschossflächen einschliesslich Gänge, Treppenhäuser, Liftschächte sowie Mauer- und Wandquerschnitte (inkl. Aussenmauerwerk). Bei abgeschrägten Räumen werden Geschossflächen, die eine
-lichte Raumhöhe von weniger als 1,50 m aufweisen, nicht angerechnet.
+das Gewerbe verwendbaren Geschossflächen einschliesslich Gänge, Treppenhäuser, Liftschächte sowie Mauer- und Wandquerschnitte (ohne Konstruktionsstärke der Aussenwand). Bei abgeschrägten Räumen werden Geschossflächen, die eine lichte Raumhöhe von weniger als 1,50 m aufweisen,
+nicht angerechnet. *
 3
 
 Der Bruttogeschossfläche nicht angerechnet werden dem Wohnen oder
@@ -48,11 +48,11 @@ Einstellräume, verglaste und nicht mit Fremdenergie beheizte Veranden,
 Vorbauten, Balkone (ausser der Erschliessung von anrechenbaren Räumen
 dienende Laubengänge), Terrassen und Wintergärten, ferner unterirdische
 Gewerberäume ohne Arbeitsplätze, insbesondere Lagerräume.
-
 1)
 
 Baugesetz (bGS 721.1)
 
+* vgl. Änderungstabelle am Schluss des Erlasses
 852
 
 1
@@ -85,8 +85,8 @@ eine Quartierstrasse oder ein kleines Fliessgewässer voneinander getrennt;
 der Zonenzweck wird nicht unterlaufen;
 es stehen keine anderen öffentlichen Interessen entgegen;
 die betroffene Grundeigentümerschaft hat schriftlich auf die entsprechende Ausnützung auf ihrem Grundstück verzichtet;
-die zuständige Gemeindebehörde verfügt die Verpflichtung gemäss lit.
-d als öffentlich-rechtliche Eigentumsbeschränkung und lässt sie im
+die zuständige Gemeindebehörde verfügt die Verpflichtung gemäss
+lit. d als öffentlich-rechtliche Eigentumsbeschränkung und lässt sie im
 Grundbuch anmerken.
 
 Art. 2
@@ -103,10 +103,9 @@ notwendig sind, kann der projektierte oder erstellte neue Terrainverlauf als
 gewachsener Boden angenommen werden.
 3
 
-Ebenfalls als Baumasse zu berücksichtigen sind Anbauten gemäss Art. 11
-Abs. 1. Nicht hinzuzurechnen sind dagegen Nebenbauten gemäss Art. 11
-Abs. 2, nicht beheizbare Wintergärten und Veranden sowie alle mindestens
-dreiseitig offenen Bauteile wie Vordächer und Balkone.
+Ebenfalls als Baumasse zu berücksichtigen sind Anbauten gemäss
+Art. 11 Abs. 1. Nicht hinzuzurechnen sind dagegen Nebenbauten gemäss
+Art. 11 Abs. 2, nicht beheizbare Wintergärten und Veranden, alle mindestens dreiseitig offenen Bauteile wie Vordächer und Balkone sowie die Konstruktionsstärke der Aussenwand und des Daches. *
 4
 
 2
@@ -115,13 +114,23 @@ Die anrechenbare Landfläche bestimmt sich nach Art. 1 Abs. 4.
 
 Ausserrhodische Gesetzessammlung
 
-721.11
-
 5
 
-Ausnützungsübertragungen sind unter den Voraussetzungen von Art. 1
-Abs. 5 möglich.
+Ausnützungsübertragungen
+Art. 1 Abs. 5 möglich.
 Art. 3
+
+sind
+
+unter
+
+den
+
+721.11
+
+Voraussetzungen
+
+von
 
 Bauweise
 
@@ -860,35 +869,29 @@ Namentlich gilt dies auf dem gesamten Gemeindegebiet für:
 
 a)
 
-b)
-c)
-
-d)
-e)
-f)
-
-g)
-
-1)
-
-16
-
 Renovationen, die dem normalen Unterhalt dienen und gegenüber
 dem Bestehenden keine nach aussen sichtbare Veränderung mit sich
 bringen, ausser an Kulturobjekten und in Ortsbildschutzzonen nationaler Bedeutung;
+b)
 Reparatur und Unterhaltarbeiten;
+c)
 mobile Tunnels und nicht fest installierte Treibhäuser mit einer Gesamtfläche von maximal 150 m² für den Gemüse- und Gartenbau während der Saison;
+d)
 ortsübliche offene Einfriedungen wie Häge, Zäune und dergleichen;
-Mauern und geschlossene Einfriedungen, welche eine Höhe von
-1,20 m nicht überschreiten;
+e) * Mauern und geschlossene Einfriedungen, welche eine Höhe von
+1,20 m nicht überschreiten, ausserhalb der Bauzone nur Natursteinmauern aus kleinformatigen Steinen bis 1,20 m Höhe;
+f)
 ausser in Schutzzonen und in der näheren Umgebung von Kulturobjekten: einmalige Terrainveränderungen (Aufschüttung, Abgrabung)
 bis zu einer maximalen Differenz von höchstens 1,20 m zum gewachsenen Terrain und einer veränderten Bodenfläche von höchstens
-200 m² innerhalb der Bauzonen
-bzw. 500 m² ausserhalb der Bauzonen;
+200 m² innerhalb der Bauzonen bzw. 500 m² ausserhalb der Bauzonen;
+g)
 das Aufstellen einzelner Mobilheime, Wohnwagen und dergleichen:
 1.
 auf bestehenden, rechtmässig erstellten Abstellflächen während
 der Nichtbetriebszeit, sofern ausreichend Abstellplätze für Motorfahrzeuge verbleiben;
+1)
+
+16
 
 Art. 85 Baugesetz
 
@@ -911,9 +914,8 @@ Parabolantennen bis zu 0,85 m Durchmesser, sofern sie bezüglich der Farbgebung 
 Kleinstsende- und Empfangsanlagen für Funkdienste, namentlich
 sog. Mikro- und Pikozell-Anlagen mit einer Leistung von weniger
 als 6 W (ERP);
-3.
-nicht leuchtende Eigenreklamen auf privatem Grund bis zu einer
-Fläche von 1,20 m²; an Kulturobjekten und in Ortsbildern von nationaler Bedeutung bis zu einer Fläche von 0,25 m²;
+3. * nicht leuchtende Eigenreklamen auf privatem Grund bis zu einer
+Fläche von 1,50 m²; an Kulturobjekten und in Ortsbildern von nationaler Bedeutung bis zu einer Fläche von 0,50 m²;
 4.
 Fahnenstangen, Verkehrssignale, Strassentafeln, Strassenbeleuchtungseinrichtungen, Vermessungszeichen, einzelne Pfähle
 und Stangen, Messeinrichtungen, Schaltkästen, Hydranten und
@@ -927,35 +929,29 @@ künstlerische Plastiken.
 3
 
 Zusätzlich bedürfen in den Bauzonen keiner Bewilligung und keiner Meldung, ausser an Kulturobjekten und in Ortsbildschutzzonen nationaler Bedeutung:
-a)
+a) * mindestens auf zwei Seiten offene, ungedeckte Gartensitzplätze und
+Pergolas bis 25 m² Grundfläche;
 b)
-
-c)
-
-d)
-
-mindestens auf zwei Seiten offene, ungedeckte Gartensitzplätze und
-Pergolas bis 16 m² Grundfläche;
 Bauten und Anlagen, die nicht länger als sechs Monate am gleichen
 Ort aufgestellt bleiben (Festhütten, Zirkuszelte, Tribünen usw.), zu beachten ist dabei Art. 15;
+c)
 einzelne Kleinstbauten (Kleintierställe, Fahrradunterstände, Werkzeughäuschen, Hütte für hobbymässige Gartenbewirtschaftung oder
 Tierhaltung, usw.) von höchstens 2,50 m Gesamthöhe und einer
-Grundfläche von höchstens
-6 m²;
-Dachflächenfenster (maximal eines je Dachfläche von höchstens
-0,8 m² aussen gemessener Fläche);
+Grundfläche von höchstens 6 m²;
+d) * Dachflächenfenster (maximal eines je Dachfläche von höchstens
+1,50 m² aussen gemessener Fläche);
 
 17
 
 721.11
 e)
-f)
+f) *
 
 Ausserrhodische Gesetzessammlung
 
 Ersatz von Fenstern, sofern damit keine gegen aussen sichtbaren Veränderungen verbunden sind;
 in Dachflächen integrierte, nicht reflektierende Anlagen zur Nutzung
-von Sonnenenergie bis maximal 20 m².
+von Sonnenenergie bis maximal 30 m².
 
 4
 
@@ -1068,8 +1064,8 @@ Ausserrhodische Gesetzessammlung
 
 Aussenantennen und Solaranlagen zum privaten Gebrauch, soweit bewilligungspflichtig;
 Terrainveränderungen (Aufschüttung, Abgrabung) von höchstens 2 m
-vertikaler Ausdehnung und einer veränderten Fläche von höchstens 1
-000 m²;
+vertikaler Ausdehnung und einer veränderten Fläche von höchstens
+1 000 m²;
 Einbau von Heizanlagen und Öltanks;
 Parkplätzen, Dachaufbauten, Dachflächenfenstern bis insgesamt 2 m²
 aussen gemessener Fläche.
@@ -1176,8 +1172,8 @@ Bei allen Fassadenänderungen (z.B. Einbau von Fenstern, Türen, Vorplatzüberda
 Änderungen darzustellen.
 3
 
-Bei Vorhaben mit erheblichen Terrainveränderungen, insbesondere bei Deponien und Kiesgruben, sind Höhenkurvenpläne und aussagekräftige
-Längs- und Querschnitte für den Zustand vor Inangriffnahme und nach Abschluss des Vorhabens sowie gegebenenfalls ein Etappierungsplan einzureichen.
+Bei Vorhaben mit erheblichen Terrainveränderungen, insbesondere bei Deponien und Kiesgruben, sind Höhenkurvenpläne und aussagekräftige Längsund Querschnitte für den Zustand vor Inangriffnahme und nach Abschluss
+des Vorhabens sowie gegebenenfalls ein Etappierungsplan einzureichen.
 4
 
 Falls die Beurteilung eines Gesuches es erfordert, können die Bewilligungs- und Koordinationsbehörden von der Gesuchstellerin oder dem Gesuchsteller weitere Unterlagen wie Modelle, Perspektiven, Schattendiagramme oder Fotos verlangen. Zur Verfahrensbeschleunigung können die Bewilligungs- und Koordinationsbehörden die Einreichung zusätzlicher Gesuchssätze verlangen.
@@ -1376,8 +1372,8 @@ das Baugesuch abgelehnt wird.
 
 2
 
-Bei Vorliegen kantonaler Zuständigkeiten überweist die Gemeindebaubehörde die Baumeldung unverzüglich dem Baukoordinationsdienst. Teilt dieser der Gemeindebaubehörde nicht innert 10 Tagen Einwände gemäss Abs.
-1 schriftlich mit, gilt das Vorhaben aus kantonaler Sicht als bewilligt.
+Bei Vorliegen kantonaler Zuständigkeiten überweist die Gemeindebaubehörde die Baumeldung unverzüglich dem Baukoordinationsdienst. Teilt dieser der Gemeindebaubehörde nicht innert 10 Tagen Einwände gemäss
+Abs. 1 schriftlich mit, gilt das Vorhaben aus kantonaler Sicht als bewilligt.
 V. Einspracheverfahren
 Art. 58
 
@@ -1460,13 +1456,15 @@ Erstinstanzliches Bewilligungsverfahren
 
 1
 
-Baugesuche und Bauermittlungsgesuche im Anwendungsbereich von Art.
-100 Abs. 2 Baugesetz werden innert acht Wochen seit Eingang des vollständigen Gesuchs mit Bau- bzw. Bauermittlungsentscheiden erledigt. Sofern
-ein Einspracheverfahren durchzuführen ist, beträgt diese Frist 14 Wochen.
+Baugesuche und Bauermittlungsgesuche im Anwendungsbereich von
+Art. 100 Abs. 2 Baugesetz werden innert acht Wochen seit Eingang des vollständigen Gesuchs mit Bau- bzw. Bauermittlungsentscheiden erledigt. Sofern ein Einspracheverfahren durchzuführen ist, beträgt diese Frist 14 Wochen.
 2
 
-Baugesuche und Bauermittlungsgesuche im Anwendungsbereich von Art.
-100 Abs. 1 Baugesetz werden innert zwölf Wochen seit Eingang des vollständigen Gesuchs mit Bau- bzw. Bauermittlungsentscheiden erledigt. Sofern ein Einspracheverfahren durchzuführen ist, beträgt diese Frist 18 Wochen.
+Baugesuche und Bauermittlungsgesuche im Anwendungsbereich von
+Art. 100 Abs. 1 Baugesetz werden innert zwölf Wochen seit Eingang des
+vollständigen Gesuchs mit Bau- bzw. Bauermittlungsentscheiden erledigt.
+Sofern ein Einspracheverfahren durchzuführen ist, beträgt diese Frist 18
+Wochen.
 3
 
 Die maximale Behandlungsdauer für Bewilligungen der einzelnen kantonalen Amtsstellen beträgt vier Wochen. Der Baukoordinationsdienst kann einzelfallweise kürzere Fristen festsetzen.
@@ -1524,6 +1522,171 @@ bGS 721.11 (If. Nr. 206)
 2)
 
 28
+
+Ausserrhodische Gesetzessammlung
+
+721.11
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+05.07.2011
+
+Inkrafttreten
+01.08.2011
+
+Element
+Art. 1 Abs. 2
+
+Änderung
+geändert
+
+05.07.2011
+
+01.08.2011
+
+Art. 2 Abs. 3
+
+geändert
+
+05.07.2011
+
+01.08.2011
+
+geändert
+
+05.07.2011
+
+01.08.2011
+
+05.07.2011
+
+01.08.2011
+
+05.07.2011
+
+01.08.2011
+
+05.07.2011
+
+01.08.2011
+
+Art. 39 Abs. 2,
+e)
+Art. 39 Abs. 2,
+h), 3.
+Art. 39 Abs. 3,
+a)
+Art. 39 Abs. 3,
+d)
+Art. 39 Abs. 3,
+f)
+
+geändert
+geändert
+geändert
+geändert
+
+Lf. Nr. / Abl.
+1193/Abl.
+2001, 804
+1193/Abl.
+2001, 804
+1193/Abl.
+2001, 804
+1193/Abl.
+2001, 804
+1193/Abl.
+2001, 804
+1193/Abl.
+2001, 804
+1193/Abl.
+2001, 804
+
+29
+
+721.11
+
+Ausserrhodische Gesetzessammlung
+
+Änderungstabelle - Nach Artikel
+Element
+Art. 1 Abs. 2
+
+Beschluss
+05.07.2011
+
+Inkrafttreten
+01.08.2011
+
+Änderung
+geändert
+
+Art. 2 Abs. 3
+
+05.07.2011
+
+01.08.2011
+
+geändert
+
+Art. 39 Abs. 2,
+e)
+Art. 39 Abs. 2,
+h), 3.
+Art. 39 Abs. 3,
+a)
+Art. 39 Abs. 3,
+d)
+Art. 39 Abs. 3,
+f)
+
+05.07.2011
+
+01.08.2011
+
+geändert
+
+05.07.2011
+
+01.08.2011
+
+geändert
+
+05.07.2011
+
+01.08.2011
+
+geändert
+
+05.07.2011
+
+01.08.2011
+
+geändert
+
+05.07.2011
+
+01.08.2011
+
+geändert
+
+30
+
+Lf. Nr. / Abl.
+1193/Abl.
+2001, 804
+1193/Abl.
+2001, 804
+1193/Abl.
+2001, 804
+1193/Abl.
+2001, 804
+1193/Abl.
+2001, 804
+1193/Abl.
+2001, 804
+1193/Abl.
+2001, 804
 
 1
 
