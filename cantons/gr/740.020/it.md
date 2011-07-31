@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.020"
 title: "Regierungsrätliche Jagdverordnung"
 lang: "it"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/42796/it"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/42800/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8040"
 format: "pdf"
 ---
@@ -55,7 +55,7 @@ caccia e il certificato comprovante la stipulazione dell'assicurazione di
 4) Abrogazione giusta DG del 9 novembre 2010; entrata in vigore il 1° gennaio
 
 2011
-1.1.2011
+1.7.2011
 
 1
 
@@ -130,7 +130,7 @@ L'Ufficio per la caccia e la pesca dispone un controllo ogni dieci anni.
 
 2
 
-1.1.2011
+1.7.2011
 
 Ordinanza governativa sulla caccia (OGC)
 
@@ -180,18 +180,19 @@ Il Governo può designare parcheggi straordinari nelle prescrizioni per
 l'esercizio della caccia ed emanare regolamentazioni divergenti
 sull'utilizzo dei veicoli a motore.
 Art. 12
-1
-Il giorno prima dell'inizio della caccia, il giorno prima della ripresa della b) Inizio della
+1 1)
+Il giorno prima dell'inizio della caccia, il giorno prima della ripresa b) Inizio della
 fine della
-caccia dopo un'interruzione, il giorno della Festa federale di preghiera e caccia,
+della caccia dopo un'interruzione, il giorno della Festa federale di caccia,
 caccia, trasporto
-quello della Festa di ringraziamento i cacciatori in assetto di caccia di ungulati
-possono utilizzare a partire dalle ore 18:00 i veicoli a motore per recarsi
-nella zona di caccia o per ritornare con l'arma da caccia nei loro rifugi. I
-veicoli devono essere parcheggiati la sera stessa su un posteggio
+preghiera e quello della Festa di ringraziamento i cacciatori in assetto di di ungulati
+caccia possono utilizzare a partire dalle ore 16.00 i veicoli a motore per
+recarsi nella zona di caccia o per ritornare con l'arma da caccia nei loro
+rifugi. I veicoli devono essere parcheggiati la sera stessa su un posteggio
 autorizzato.
+1) Testo giusta DG del 5 luglio 2011; entrato in vigore il 1° agosto 2011
 
-1.1.2011
+1.7.2011
 
 3
 
@@ -273,7 +274,7 @@ nonché all'approntamento di depositi, scorte e simili.
 
 4
 
-1.1.2011
+1.7.2011
 
 Ordinanza governativa sulla caccia (OGC)
 
@@ -325,7 +326,7 @@ ricerca è interrotta.
 
 1) RS 922.01
 
-1.1.2011
+1.7.2011
 
 5
 
@@ -411,7 +412,7 @@ anche in merito alla marcatura di mammiferi e uccelli protetti.
 
 6
 
-1.1.2011
+1.7.2011
 
 Ordinanza governativa sulla caccia (OGC)
 
@@ -447,13 +448,14 @@ VII.
 Polizia della caccia
 
 Art. 31
-1
+1 1)
 I compiti e le competenze degli organi di vigilanza sulla caccia ai sensi Funzione degli
 ufficiali di
-dell'articolo 44 capoverso 1 della legge cantonale sulla caccia 1) si organi
+dell'articolo 44 capoverso 1 della legge cantonale sulla caccia 2) si organi
 vigilanza sulla
+3)
 caccia
-conformano alla legge cantonale sulla giustizia penale 2).
+conformano alla legge cantonale sulla giustizia penale .
 2
 Gli organi di vigilanza sulla caccia devono denunciare in particolare tutte
 le contravvenzioni alla legislazione sulla caccia di cui vengono a
@@ -466,17 +468,31 @@ caccia, controllare i veicoli, esaminare il contenuto di zaini, carnieri e
 mezzi di trasporto, nonché a sequestrare la selvaggina abbattuta
 illegalmente e le armi, gli attrezzi da caccia e i mezzi ausiliari utilizzati
 illegalmente.
+Art.
 
-1) CSC 740.000
-2) CSC 350.000
+32
+Cani randagi
 
-1.1.2011
+1) Testo giusta numero 7 dell'appendice OLACPP, FUC 2010, 4816; entrato in
+
+vigore il 1° gennaio 2011
+2) CSC 740.000
+3) CSC 350.000
+
+1.7.2011
 
 7
 
 740.020
 
-Cani randagi
+Ordinanza governativa sulla caccia (OGC)
+I cani che si aggirano senza sorveglianza nelle zone di passaggio della
+selvaggina seguendone le tracce, dandole la caccia o sbranandola sono
+considerati cani randagi.
+2
+I cani possono essere abbattuti soltanto da guardiani della selvaggina e
+guardacaccia se hanno ripetutamente sbranato una o più volte selvaggina.
+1
 
 Autodenuncia
 
@@ -489,16 +505,6 @@ cacciabilità
 Rimborso del
 valore
 
-Ordinanza governativa sulla caccia (OGC)
-
-Art. 32
-1
-I cani che si aggirano senza sorveglianza nelle zone di passaggio della
-selvaggina seguendone le tracce, dandole la caccia o sbranandola sono
-considerati cani randagi.
-2
-I cani possono essere abbattuti soltanto da guardiani della selvaggina e
-guardacaccia se hanno ripetutamente sbranato una o più volte selvaggina.
 Art. 33
 Un'autodenuncia ai sensi dell'articolo 15 capoverso 3 della legge
 cantonale sulla caccia 1) sussiste se il cacciatore esterna il proprio
@@ -541,7 +547,7 @@ motivi, deve essere rimborsato il valore di un animale vivo equivalente.
 
 8
 
-1.1.2011
+1.7.2011
 
 Ordinanza governativa sulla caccia (OGC)
 
@@ -560,6 +566,6 @@ Entrata in vigore
 1) AGS 1990, 2274 e modifiche giusta AGS 1994, 3057; AGS 1995, 3270; AGS
 
 1996, 3775; AGS 1998, 4143; AGS 1998, 4284 e AGS FUC 2004, 2780
-1.1.2011
+1.7.2011
 
 9

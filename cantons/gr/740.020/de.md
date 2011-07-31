@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "740.020"
 title: "Regierungsrätliche Jagdverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/42796/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/42800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8040"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ getreten
 4) Aufgehoben gemäss RB vom 9. November 2010; am 1. Januar 2011 in Kraft
 
 getreten.
-1.01.2011
+1.01.2012
 
 1
 
@@ -115,7 +115,7 @@ Das Amt für Jagd und Fischerei ordnet alle zehn Jahre eine Nachkontrolle der Wa
 
 2
 
-1.01.2011
+1.01.2012
 
 Regierungsrätliche Jagdverordnung (RJV)
 
@@ -161,28 +161,29 @@ Die Regierung kann in den Jagdbetriebsvorschriften ausserordentliche
 Parkplätze bezeichnen und abweichende Regelungen über das Verwenden
 von Motorfahrzeugen erlassen.
 Art. 12
-1
-Am Tag vor Jagdbeginn, am Tag vor Wiederaufnahme der Jagd nach ei- b) Jagdbeginn,
-Transnem Unterbruch, am Eidgenössischen Bettag und am Erntedankfest dür- Jagdende,
-port von Schalenfen Jägerinnen und Jäger in Jagdausrüstung ab 18.00 Uhr Motorfahrzeuge wild
+1 1)
+Am Tag vor Jagdbeginn, am Tag vor Wiederaufnahme der Jagd nach b) Jagdbeginn,
+Transeinem Unterbruch, am Eidgenössischen Bettag und am Erntedankfest dür- Jagdende,
+port von Schalenfen Jägerinnen und Jäger in Jagdausrüstung ab 16.00 Uhr Motorfahrzeuge wild
 für die Fahrt ins Jagdgebiet verwenden oder mit der Jagdwaffe den Weg
 zu ihren Unterkünften antreten. Fahrzeuge müssen noch am gleichen
 Abend auf einem erlaubten Parkplatz abgestellt werden.
-2
-Vor einem jagdfreien Tag und am Ende der Hoch- und Niederjagd dürfen
-Motorfahrzeuge nach Ende der Schusszeit für die Heimfahrt verwendet
-werden.
 
-1.01.2011
+1) Fassung gemäss RB vom 5. Juli 2011; am 1. August 2011 in Kraft getreten
+
+1.01.2012
 
 3
 
 740.020
 
 Regierungsrätliche Jagdverordnung (RJV)
-Für den Transport von erlegtem Schalenwild dürfen Motorfahrzeuge benützt werden. Dabei dürfen die Mitglieder der Jagdgruppe mitfahren.
-
+Vor einem jagdfreien Tag und am Ende der Hoch- und Niederjagd dürfen
+Motorfahrzeuge nach Ende der Schusszeit für die Heimfahrt verwendet
+werden.
 3
+Für den Transport von erlegtem Schalenwild dürfen Motorfahrzeuge benützt werden. Dabei dürfen die Mitglieder der Jagdgruppe mitfahren.
+2
 
 c) Ausnahmen für
 Jägerinnen und
@@ -239,20 +240,21 @@ Art. 17
 1
 Für die Ausübung der Jagd ist das Aufschlagen von Zelten und Blachen
 sowie die Benützung von Wohnwagen, Wohnmobilen oder anderen Motorfahrzeugen zur Übernachtung nur auf gekennzeichneten Campingplätzen gestattet.
-2
-Bauliche Massnahmen zum Einrichten von Schlafplätzen sowie das Anlegen von Depots, Vorräten und dergleichen sind verboten.
-
 1) Fassung gemäss RB vom 17. November 2009; am 1. Januar 2010 in Kraft
 
 getreten
 
 4
 
-1.01.2011
+1.01.2012
 
 Regierungsrätliche Jagdverordnung (RJV)
 
 740.020
+
+Bauliche Massnahmen zum Einrichten von Schlafplätzen sowie das Anlegen von Depots, Vorräten und dergleichen sind verboten.
+
+2
 
 Art. 18
 Bewegungsmelder, Infrarotsensoren, Lichtschranken, Fotofallen und Weitere verbotene
@@ -290,31 +292,33 @@ Wird Wild bei der Ausübung der Jagd mit Jagdhunden von nicht beteiligten Jäger
 3
 Bei Nachsuchen erlischt das Recht auf die Beute erst, wenn die Suche
 aufgegeben wird.
-Art. 23
-1
-Wechselt angeschossenes Wild in ein Wildschutzgebiet und verendet in Nachsuche
-WildschutzSichtweite, darf die Jägerin oder der Jäger das Schutzgebiet betreten und 1.
-gebiete
-das Wild an Ort aufbrechen und versorgen. Vor dem Abtransport der
-Beute ist die Wildhut zu benachrichtigen.
+
 1) SR 922.01
 
-1.01.2011
+1.01.2012
 
 5
 
 740.020
 
+Nachsuche
+1. Wildschutzgebiete
+
+2. Schweizerischer Nationalpark
+
 Regierungsrätliche Jagdverordnung (RJV)
+
+Art. 23
+1
+Wechselt angeschossenes Wild in ein Wildschutzgebiet und verendet in
+Sichtweite, darf die Jägerin oder der Jäger das Schutzgebiet betreten und
+das Wild an Ort aufbrechen und versorgen. Vor dem Abtransport der
+Beute ist die Wildhut zu benachrichtigen.
+2
 Verendet das Wild nicht in Sichtweite, hat die Schützin oder der Schütze
 nebst dem eigenen Standort und dem Anschussort des Wildes auch den
 Ort des Zutrittes in das Schutzgebiet kenntlich zu machen. Die Nachsuche
 darf erst mit Zustimmung der Wildhut aufgenommen werden.
-
-2
-
-2. Schweizerischer Nationalpark
-
 Art. 24
 Wechselt angeschossenes Wild in den Schweizerischen Nationalpark, ist
 die Parkdirektion zu benachrichtigen. Das Betreten des Parkes oder die
@@ -338,8 +342,6 @@ Markierung
 wildlebender
 Säugetiere und
 Vögel
-
-Selbsthilfemassnahmen
 
 Wildschutz, Selbsthilfemassnahmen, Abschuss- und
 Fangprämien
@@ -366,31 +368,29 @@ vom Amt für Jagd und Fischerei erteilt.
 2
 Das Amt äussert sich gegenüber den zuständigen Bundesbehörden auch
 zur Markierung geschützter Säugetiere und Vögel.
-Art. 29
-Grundeigentümer und Pächter dürfen nach vorgängiger Orientierung der
-Wildhut Füchse, Dachse, Marder und verwilderte Hauskatzen einfangen
-oder erlegen, wenn diese zu Wohn- oder Wirtschaftsgebäuden vordringen
-oder in diese eindringen.
-
-1
 
 1) SR 922.01
 
 6
 
-1.01.2011
+1.01.2012
 
 Regierungsrätliche Jagdverordnung (RJV)
 
 740.020
 
+Art. 29
+Grundeigentümer und Pächter dürfen nach vorgängiger Orientierung der SelbsthilfeWildhut Füchse, Dachse, Marder und verwilderte Hauskatzen einfangen massnahmen
+oder erlegen, wenn diese zu Wohn- oder Wirtschaftsgebäuden vordringen
+oder in diese eindringen.
+2
 Ringeltauben, Türkentauben, Amseln, Wacholderdrosseln, Eichelhäher,
 Elstern, Raben- und Nebelkrähen, Kolkraben, Stare sowie Haus- und
 Feldsperlinge dürfen nur eingefangen oder erlegt werden, wenn dies zum
 Schutz von Hausgärten oder landwirtschaftlichen Kulturen notwendig ist.
 3
 Eingefangene oder erlegte Tiere sind umgehend dem zuständigen Wildhüter oder Jagdaufseher zu melden.
-2
+1
 
 Art. 30
 1
@@ -410,7 +410,9 @@ Art. 31
 Die Aufgaben und Befugnisse der Jagdaufsichtsorgane gemäss Artikel Stellung der
 Jagd44 Absatz 1 des kantonalen Jagdgesetzes 2) richten sich nach der amtlichen
 aufsichtsorgane
-Strafprozessordnung 3) und der kantonalen Einführungsgesetzgebung 4).
+3)
+4)
+Strafprozessordnung und der kantonalen Einführungsgesetzgebung .
 2
 Die Jagdaufsichtsorgane haben namentlich alle ihnen zur Kenntnis gelangenden Widerhandlungen gegen die Jagdgesetzgebung anzuzeigen, bei
 Verdacht einer strafbaren Handlung die ersten Erhebungen vorzunehmen,
@@ -419,14 +421,6 @@ Massnahmen zu treffen, um die Täterin oder den Täter zu ermitteln.
 3
 Sie sind insbesondere berechtigt, sich die Jagdausweise vorweisen zu
 lassen, Fahrzeuge zu kontrollieren, Rucksäcke, Weidtaschen und Transportmittel zu untersuchen sowie widerrechtlich erlegtes Wild und widerrechtlich verwendete Waffen, Jagdgeräte und Hilfsmittel sicherzustellen.
-Art. 32
-1
-Hunde, die sich unbeaufsichtigt in den Wildeinständen herumtreiben und Wildernde Hunde
-Wildspuren aufnehmen, Wild verfolgen, Wild hetzen oder reissen, gelten
-als wildernde Hunde.
-2
-Hunde dürfen nur von Wildhütern und Jagdaufsehern erlegt werden,
-wenn sie Wild gerissen oder wiederholt gewildert haben.
 
 1) Fassung
 
@@ -435,11 +429,13 @@ Januar 2011 in Kraft getreten
 2) BR 740.000
 3) SR 312.0
 4) BR 350.100
-1.01.2011
+1.01.2012
 
 7
 
 740.020
+
+Wildernde Hunde
 
 Selbstanzeige
 
@@ -453,8 +449,15 @@ Wertersatz
 
 Regierungsrätliche Jagdverordnung (RJV)
 
-Art. 33
+Art. 32
 1
+Hunde, die sich unbeaufsichtigt in den Wildeinständen herumtreiben und
+Wildspuren aufnehmen, Wild verfolgen, Wild hetzen oder reissen, gelten
+als wildernde Hunde.
+2
+Hunde dürfen nur von Wildhütern und Jagdaufsehern erlegt werden,
+wenn sie Wild gerissen oder wiederholt gewildert haben.
+Art. 33
 Eine Selbstanzeige im Sinne von Artikel 15 Absatz 3 des kantonalen
 Jagdgesetzes 1) liegt vor, wenn die Jägerin oder der Jäger diesen Willen
 durch entsprechendes Verhalten bekundet. Der Abschuss ist sofort mit
@@ -463,6 +466,8 @@ erstatten.
 2
 Bestehen Zweifel an der Jagdbarkeit des erlegten Tieres, ist der Abschuss mit dem Vermerk „Kontrolle“ in die Abschussliste einzutragen. Im
 Übrigen gilt Absatz 1 dieser Bestimmung.
+1
+
 Art. 34
 Beurteilt die Wildhut erlegtes Wild als nicht jagdbar und wird dieser Entscheid nicht anerkannt, holt das Amt für Jagd und Fischerei auf schriftliches Ersuchen der Jägerin oder des Jägers ein Gutachten ein.
 Art. 35
@@ -488,7 +493,7 @@ bezahlen.
 
 8
 
-1.01.2011
+1.01.2012
 
 Regierungsrätliche Jagdverordnung (RJV)
 
@@ -507,6 +512,6 @@ Inkrafttreten
 1) AGS 1990, 2274 und Änderungen gemäss AGS 1994, 3057; AGS 1995, 3270;
 
 AGS 1996, 3775; AGS 1998, 4143; AGS 1998, 4284 und AGS KA 2004, 2780
-1.01.2011
+1.01.2012
 
 9
