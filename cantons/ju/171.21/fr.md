@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "171.21"
 title: "Loi d’organisation du Parlement de la République et Canton du Jura"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/47869/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/47872/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9017"
 format: "pdf"
 ---
@@ -182,6 +182,72 @@ clairement qualifiées confidentielles.
 
 171.21
 
+Obligation de
+signaler les
+intérêts
+
+Art. 14a11) 1 Avant son assermentation, chaque député indique au Secrétariat
+du Parlement :
+a) son activité professionnelle;
+b) ses fonctions au sein d'organes de direction ou de surveillance de
+fondations, de sociétés et d'établissements importants, suisses ou
+étrangers, de droit public ou de droit privé;
+c) ses fonctions permanentes de direction ou de consultation pour le compte
+de groupes d'intérêts importants, suisses ou étrangers.
+2
+
+Le Secrétariat du Parlement tient un registre des intérêts indiqués par les
+membres du Parlement, conformément aux instructions du Bureau.
+
+3
+
+Le registre est public.
+
+Récusation
+a) Cas
+
+Art. 14b11) Lors des séances du Parlement et de ses organes, le député qui,
+pour lui-même, ses ascendants, descendants, frères, sœurs, conjoint,
+partenaire enregistré, ou alliés au même degré que les précédents, une
+personne physique dont il est le représentant légal, le curateur ou le
+mandataire, a un intérêt personnel direct à l'objet soumis à la discussion, ne
+peut ni intervenir ni participer au vote, à l'exception des délibérations et des
+votes d'ensemble sur le budget et les comptes.
+
+b) Procédure
+
+Art. 14c11) 1 La personne qui se trouve dans un cas de récusation avise sans
+retard le président du Parlement ou de la commission. Elle quitte la salle de
+séance pour la durée de l'examen de l'objet concerné, après l'annonce de la
+présidence à ce sujet.
+2
+
+La récusation est consignée au procès-verbal.
+
+3
+
+En cas de contestation surgissant au sein d'une commission, le Bureau
+tranche définitivement la question.
+
+4
+
+Les contestations surgissant en séance plénière sont soulevées par motion
+d'ordre.
+
+c) Effet
+
+Art. 14d11) 1 Un défaut de récusation n'entraîne pas l'invalidité de la décision
+prise par le Parlement.
+
+4
+
+171.21
+
+2
+
+Toutefois, s'il estime qu'un défaut de récusation a pu fausser le résultat d'un
+vote, le Parlement peut décider de revoter tant que la séance au cours de
+laquelle a eu lieu le vote final n'a pas été levée.
 Discipline
 
 Art. 15 1 Lors des séances du plenum, le président veille au bon déroulement
@@ -198,7 +264,6 @@ cas de récidive, il lui retire la parole.
 
 Si les délibérations sont troublées, le président avertit le perturbateur et, au
 besoin, suspend la séance.
-
 Election des
 suppléants
 
@@ -216,7 +281,6 @@ permanente.
 
 Ils remplacent les membres du Parlement lors des séances plénières. Ils ne
 peuvent remplacer que les députés du district dans lequel ils ont été élus.
-
 3
 
 Ils peuvent représenter leur groupe dans les commissions.
@@ -229,8 +293,12 @@ Ils participent aux séances de groupe.
 
 Ils reçoivent la même documentation et les mêmes indemnités que les
 titulaires.
-CHAPITRE III : Organisation et fonctionnement du Parlement
 
+5
+
+171.21
+
+CHAPITRE III : Organisation et fonctionnement du Parlement
 SECTION 1 : Organes du Parlement
 Président et viceprésidents
 
@@ -241,9 +309,6 @@ immédiatement rééligible.
 
 Le président veille à la stricte application de la présente loi et du règlement.
 
-4
-
-171.21
 3
 
 Il préside les séances du Parlement et du Bureau, dont il dirige les débats.
@@ -253,10 +318,12 @@ Il préside les séances du Parlement et du Bureau, dont il dirige les débats.
 Si le président est empêché, sa fonction est exercée par le premier viceprésident ou, à défaut, par le deuxième. S’ils sont empêchés tous les trois, la
 présidence est assumée par le dernier président du Parlement ou l’un de ses
 prédécesseurs.
+
 5
 
 Pour accomplir sa tâche, le président bénéficie de l'appui du Secrétariat du
 Parlement.7)
+
 Bureau
 
 Art. 19 1 Le Bureau du Parlement se compose du président, des deux viceprésidents et des présidents des groupes; ces derniers peuvent se faire
@@ -269,18 +336,26 @@ plenum; il fixe le calendrier des séances ordinaires du Parlement.
 
 Il veille au bon fonctionnement des commissions parlementaires. Il leur
 attribue, ou à lui-même, les projets soumis aux délibérations du Parlement.
+
 4
 
 Il nomme les membres, proposés par les groupes, des commissions
 spéciales, ainsi que le président et le vice-président de chacune d’elles.
+
 5
 
 Il traite toute question que lui soumettent le Parlement et ses commissions,
 le Gouvernement ou les autorités judiciaires.
+
 6
 
 Il s’assure de la présentation au Parlement et à ses organes des objets
 relevant de leurs compétences.
+
+6
+
+171.21
+
 7
 
 Il se détermine dans les procédures administratives et judiciaires qui
@@ -298,21 +373,14 @@ Bureau remet à cette dernière le message gouvernemental de l’acte législati
 attaqué, les procès-verbaux de la commission parlementaire, dans la mesure
 où ils concernent le problème soulevé par la requête, ainsi que la transcription
 des débats relatifs à la norme contestée.5)
-
-5
-
-171.21
-
 10
 
 Il peut proposer au Parlement une revision de la présente loi et des
 dispositions qui en découlent.
-
 11
 
 Il exerce d’autres attributions fixées par le règlement du Parlement de la
 République et Canton du Jura.
-
 Commissions
 
 Art. 20 1 Le Parlement peut créer des commissions permanentes et
@@ -321,12 +389,10 @@ spéciales.
 
 Il peut, par voie d’arrêté, créer en son sein une commission d’enquête dont il
 définit le mandat, les compétences et la composition.
-
 3
 
 Les membres d’une commission peuvent se faire remplacer par un membre
 de leur groupe, élu ou nommé pour la durée du mandat de la commission.
-
 4
 
 Le règlement définit la composition, le mandat et les attributions des
@@ -345,6 +411,10 @@ a) organise les séances du Parlement, du Bureau et des commissions,
 d’entente avec les présidents respectifs;
 b) assiste aux séances et en tient le procès-verbal;
 c) exécute les tâches qui lui sont attribuées par le Bureau;
+
+7
+
+171.21
 d) expédie les affaires administratives du Parlement;
 e) réunit la documentation et les informations nécessaires au Bureau, aux
 commissions ainsi qu’aux députés dans la mesure où l’exige le travail
@@ -361,24 +431,24 @@ Sur proposition du Bureau, le Parlement élit, pour la législature, le Secréta
 du Parlement selon la procédure prévue par l'article 36 de la présente loi et
 l'article 66, alinéas 1 à 6, du règlement du Parlement. Le Secrétaire du
 Parlement est rééligible.8)
-6
-
-171.21
 
 4
 
 La législation sur le statut, le traitement et les rapports de service des
 magistrats, fonctionnaires et employés s'applique au personnel du Secrétariat
 du Parlement.
+
 5
 
 Le personnel du Secrétariat du Parlement est géré administrativement par le
 Service du personnel de l'Etat.
+
 6
 
 Pour l'accomplissement de ses tâches, le Secrétariat du Parlement bénéficie
 du concours des services de l'Etat.
 SECTION 2 : Séances
+
 Convocation,
 ajournement et
 clôture
@@ -393,13 +463,18 @@ Gouvernement ou de douze députés.
 
 Le Gouvernement convoque la séance constitutive du Parlement en début
 de législature.
+
 Hôtes et
 observateurs
 
 Art. 225) Le Bureau peut inviter ses hôtes et des observateurs à assister aux
 séances du Parlement et à s'y exprimer.
-SECTION 3 : Initiative parlementaire
 
+8
+
+171.21
+
+SECTION 3 : Initiative parlementaire
 Objet
 
 Art. 23 Tout député a le droit de proposer, par le dépôt d’une initiative
@@ -422,10 +497,6 @@ La commission soumet le résultat de ses délibérations au
 Gouvernement, qui peut lui proposer des amendements et lui soumettre un
 contre-projet.
 
-7
-
-171.21
-
 Consultation des
 milieux
 intéressés
@@ -444,7 +515,6 @@ Parlement de donner suite à l’initiative parlementaire.
 La procédure devant le Parlement est la même que pour les projets
 d’articles constitutionnels, de lois ou de décrets élaborés par le
 Gouvernement.
-
 SECTION 4 : Autres interventions parlementaires
 Motion
 
@@ -463,6 +533,10 @@ Art. 30
 L’interpellation est une demande d’explication adressée au
 Gouvernement sur n’importe quel objet ressortissant à la politique ou à
 l’administration du Canton.
+
+9
+
+171.21
 
 Question écrite
 
@@ -483,12 +557,8 @@ Motion interne
 
 Art. 34 Tout député a le droit de demander, sous forme de motion interne,
 qu’un objet concernant exclusivement le Parlement soit mis en discussion.
-
-8
-
-171.21
-
 SECTION 4BIS : Pétition7)
+
 Pétition
 
 Art. 34a7) 1 Toute pétition adressée au Parlement est examinée par une
@@ -497,6 +567,7 @@ commission permanente compétente à raison de la matière.
 
 L'avis de la commission ainsi que la décision éventuelle du Parlement
 relatifs à une pétition sont adressés au(x) pétitionnaire(s).
+
 3
 
 Si la commission accepte de donner suite à la pétition, elle la soumet au
@@ -505,6 +576,7 @@ plénum du Parlement.
 
 Si la commission refuse de donner suite à la pétition, elle demande au
 Bureau d'en prendre acte et de ne pas la soumettre au plénum du Parlement.
+
 SECTION 5 : Procédure parlementaire
 Quorum et
 majorité absolue
@@ -519,6 +591,11 @@ Les décisions sont prises à la majorité absolue des votants.
 
 Toutefois, elles sont prises à la majorité des deux tiers des soixante députés
 en application de l'article 123a de la Constitution cantonale1).10)
+
+10
+
+171.21
+
 Elections
 
 Art. 36 Les élections ont lieu au scrutin secret selon le système majoritaire.
@@ -539,10 +616,6 @@ Le texte adopté est publié au Journal officiel après chaque lecture.
 3
 
 Un intervalle d’une semaine au moins doit séparer les deux lectures.
-
-9
-
-171.21
 
 SECTION 6 : Financement
 Frais de
@@ -567,6 +640,10 @@ Parlement fait partie.
 3
 
 Le Parlement fixe, par voie d’arrêté, le montant des différentes indemnités.
+
+11
+
+171.21
 
 CHAPITRE IV : Relations extérieures du Parlement
 SECTION 1 : Relations avec le Gouvernement
@@ -593,9 +670,6 @@ Gouvernement et l’administration, le Parlement a droit à toutes les
 informations nécessaires de la part du Gouvernement ou du chef de
 département désigné par lui. Seul un intérêt public ou privé prépondérant peut
 s’opposer à la révélation d’une information.
-10
-
-171.21
 2
 
 Le président du Parlement a en tout temps le droit de prendre connaissance
@@ -604,11 +678,13 @@ du résultat des délibérations du Gouvernement.
 
 Le Parlement, le Bureau ou la commission compétente peut charger le
 Contrôle des finances de mandats de contrôle particuliers.
+
 4
 
 Le droit du Parlement d’accéder aux informations n’est pas limité aux
 réponses aux interventions ni aux différents rapports et programmes d’activité
 présentés par le Gouvernement au Parlement.
+
 5
 
 Le rapport d’activité du Contrôle des finances est soumis à l’approbation du
@@ -619,6 +695,9 @@ Rapport d’activité
 Art. 42 Le Tribunal cantonal soumet à l’approbation du Parlement un rapport
 annuel qui rend compte de la gestion des affaires traitées par les autorités
 judiciaires du Canton.
+12
+
+171.21
 
 Autres mesures
 de surveillance
@@ -650,9 +729,6 @@ d’activité
 Art. 455) Les rapports d’activité des établissements cantonaux autonomes
 (Caisse de pensions, Etablissement cantonal d'assurance immobilière et de
 prévention, Hôpital du Jura) sont soumis à l’approbation du Parlement.
-11
-
-171.21
 
 Autres mesures
 de surveillance
@@ -667,7 +743,6 @@ renseignements sur un aspect particulier de ses activités.
 Le Parlement peut établir des recommandations à l’intention de ces
 établissements cantonaux autonomes mais il n’est pas compétent pour leur
 donner des instructions ou des directives.
-
 SECTION 4 : Relations avec le public
 Séances
 
@@ -675,6 +750,10 @@ Art. 47 1 Des places sont réservées au public dans la salle du Parlement.
 2
 
 Toute manifestation est interdite dans l’enceinte du Parlement.
+
+13
+
+171.21
 
 SECTION 5 : Relations avec la presse
 Séances
@@ -704,11 +783,6 @@ particuliers.
 Les présidents des commissions, après accord des commissaires, informent
 le public de manière appropriée sur les travaux en cours et les décisions des
 commissions.
-
-12
-
-171.21
-
 CHAPITRE V : Dispositions finales
 Dispositions
 d’application
@@ -729,6 +803,10 @@ AU NOM DU PARLEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : André Henzelin
 Le vice-chancelier : Jean-Claude Montavon
+
+14
+
+171.21
 
 1)
 
@@ -754,10 +832,12 @@ législatifs liés à la prolongation de la législature, en vigueur depuis le 1
 Nouvelle teneur selon le ch. l de la loi du 1er septembre 2010, en vigueur depuis le
 1er janvier 2011
 10)
-introduit par le ch. l de la loi du 1er septembre 2010, en vigueur depuis le 1er janvier 2011
+Introduit par le ch. l de la loi du 1er septembre 2010, en vigueur depuis le 1er janvier 2011
+11)
+Introduit par le ch. l de la loi du 8 décembre 2010, en vigueur depuis le 1er août 2011
 2)
 
-13
+15
 
 171.21
 
@@ -779,6 +859,11 @@ Groupes parlementaires..........................................................
 Indépendance .............................................................................................................. 12
 Immunité ...................................................................................................................... 13
 Devoirs......................................................................................................................... 14
+Obligation de signaler les intérêts .............................................................................. 14a
+Récusation
+a) Cas ........................................................................................................................ 14b
+b) Procédure .............................................................................................................. 14c
+c) Effet........................................................................................................................ 14d
 Discipline...................................................................................................................... 15
 Election des suppléants ............................................................................................... 16
 Droits et devoirs des suppléants .................................................................................. 17
@@ -788,14 +873,14 @@ Président et vice-présidents..................................................
 Bureau ......................................................................................................................... 19
 Commissions................................................................................................................ 20
 Secrétariat du Parlement ........................................................................................... 20a
-SECTION 2 : Séances
-Convocation, ajournement et clôture............................................................................ 21
-Hôtes et observateurs .................................................................................................. 22
 
-14
+16
 
 171.21
 Article
+SECTION 2 : Séances
+Convocation, ajournement et clôture ........................................................................... 21
+Hôtes et observateurs.................................................................................................. 22
 SECTION 3 : Initiative parlementaire
 Objet ............................................................................................................................ 23
 Procédure devant la commission................................................................................. 24
@@ -824,13 +909,12 @@ Présence aux séances .........................................................
 Surveillance ................................................................................................................. 41
 SECTION 2 : Relations avec les autorités judiciaires
 Rapport d’activité ......................................................................................................... 42
-Autres mesures de surveillance................................................................................... 43
-Cour constitutionnelle .................................................................................................. 44
-
-15
+17
 
 171.21
 Article
+Autres mesures de surveillance ................................................................................... 43
+Cour constitutionnelle................................................................................................... 44
 SECTION 3 : Relations avec les établissements cantonaux autonomes
 Rapports d’activité........................................................................................................ 45
 Autres mesures de surveillance ................................................................................... 46
@@ -844,4 +928,4 @@ Dispositions d’application....................................................
 Référendum ................................................................................................................. 51
 Entrée en vigueur......................................................................................................... 52
 
-16
+18
