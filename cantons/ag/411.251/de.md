@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.251"
 title: "Verordnung über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/1572/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/1574/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/609"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 über die Beteiligung der Gemeinden am Personalaufwand
 der Volksschulen und Kindergärten 1)
 (Gemeindebeteiligungsverordnung, GbV)
-Vom 16. November 2005 (Stand 1. Januar 2010)
+Vom 16. November 2005 (Stand 1. August 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 2 Abs. 2 des Dekrets über die Beteiligung am Personalaufwand der
@@ -29,9 +29,7 @@ Die Funktion «Einschulungsklasse» gemäss Einreihungsplan des Dekrets über di
 Löhne der Lehrpersonen (Lohndekret Lehrpersonen, LDLP) vom 24. August 2004 3)
 wird der Kategorie «Primarschule» gemäss § 2 Abs. 1 des Gemeindebeteiligungsdekrets zugeordnet.
 2
-Die Funktion «Kleinklasse» gemäss Einreihungsplan des Lohndekrets
-Lehrpersonen wird der Kategorie «Sekundar- und Realschule» gemäss § 2 Abs. 1
-des Gemeindebeteiligungsdekrets zugeordnet.
+Die Funktion «Kleinklasse» gemäss Einreihungsplan des Lohndekrets Lehrpersonen wird der Kategorie «Sekundarstufe I» gemäss § 2 Abs. 1 des Gemeindebeteiligungsdekrets zugeordnet. 4)
 § 2
 
 Ausschluss der Kostenbeteiligung der Gemeinden
@@ -41,41 +39,45 @@ Der Kanton übernimmt im Rahmen des lehrplanmässigen Unterrichts für folgende
 Funktionen den vollen Personalaufwand ohne Beteiligung der Gemeinden:
 a)
 Musikalische Grundschulung,
-b)
-Deutsch als Zweitsprache,
 1)
 
 2)
 3)
+4)
 
 Fassung gemäss Verordnung vom 16. Dezember 2009, in Kraft seit 1. Januar 2010
 (AGS 2010 S. 28).
 SAR 411.250
 SAR 411.210
+Fassung vom 11. Mai 2011, in Kraft seit 1. August 2011 (AGS 2011/3-30)
 
 AGS 2005 S. 700
 
 1
 
 411.251
+b)
 c)
 d) 1)
 e)
 f)
-g) 2)
+g) 1)
 
+Deutsch als Zweitsprache,
 Instrumentalunterricht Volksschule,
-...
+…
 Kleinklasse Werkjahr,
 Berufswahljahr,
-...
+…
 
 § 3
 b) Spezielle Massnahmen
-... 3)
+1
+1)
+…
 2
 Der Kanton übernimmt den Anteil an den Kosten für den Personalaufwand gemäss
-§ 5a der Verordnung über das Schulgeld vom 16. Dezember 1985 4)
+§ 5a der Verordnung über das Schulgeld vom 16. Dezember 1985 2)
 a)
 für Schülerinnen und Schüler, die in Deutschland wohnen und die aargauische
 Volksschule besuchen;
@@ -84,8 +86,6 @@ für Schülerinnen und Schüler aus anderen Kantonen oder Ländern, die im
 Austausch mit anderen Schülerinnen und Schülern die aargauische
 Volksschule besuchen, nach aargauischem Recht aber nicht mehr
 schulpflichtig sind.
-1
-
 § 4
 Inkrafttreten
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
@@ -105,16 +105,8 @@ DR. GRÜNENFELDER
 
 2)
 
-3)
-
-4)
-
 2
 
-Aufgehoben durch Verordnung vom 16. Dezember 2009, in Kraft seit 1. Januar 2010
-(AGS 2010 S. 28).
-Aufgehoben durch Verordnung vom 16. Dezember 2009, in Kraft seit 1. Januar 2010
-(AGS 2010 S. 28).
 Aufgehoben durch Verordnung vom 16. Dezember 2009, in Kraft seit 1. Januar 2010
 (AGS 2010 S. 28).
 SAR 403.151
