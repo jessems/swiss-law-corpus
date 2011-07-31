@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "170.31"
 title: "Loi d’incompatibilité"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/47907/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/47908/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9025"
 format: "pdf"
 ---
@@ -23,10 +23,10 @@ CHAPITRE PREMIER : Généralités
 Champ
 d’application
 
-Article premier La présente loi s’applique aux membres des autorités et aux
-magistrats de la République et Canton du Jura, aux fonctionnaires de
-l’administration cantonale, ainsi qu’au personnel des établissements
-autonomes.
+Article premier16) La présente loi s’applique aux membres des autorités et
+aux magistrats de la République et Canton du Jura, aux employés de l'Etat,
+aux enseignants des écoles publiques, ainsi qu’au personnel des
+établissements autonomes.
 
 Incompatibilité à
 l’échelon
@@ -45,9 +45,9 @@ Exercice de
 charges
 publiques
 
-Art. 4 L’autorité apte à nommer peut interdire à un fonctionnaire d’assumer
-une charge publique lorsque l’exercice de celle-ci nuit à l’accomplissement du
-devoir de service.
+Art. 416) L’autorité de nomination peut interdire à un employé de l'Etat ou à un
+enseignant d'une école publique d’assumer une charge publique lorsque
+l’exercice de celle-ci nuit à l’accomplissement du devoir de service.
 CHAPITRE II : Incompatibilités tenant à la parenté
 
 Parents
@@ -84,14 +84,30 @@ h) le président de la Commission cantonale des recours en matière
 d’impôts;
 i)
 les préposés aux Offices des poursuites et faillites;
-2.
+2.16) les secrétaires des ministres, du chancelier et du Service de l'information
+et de la communication, les employés du Parlement, les chefs d'unités
+(services, offices, sections et bureaux), de même que leurs adjoints, le
+chimiste cantonal, le médecin cantonal, le pharmacien cantonal, le
+directeur du centre médico-psychologique, les délégués aux transports, à
+l'énergie, le directeur général et les directeurs de divisions du centre
+jurassien d'enseignement et de formation, le commandant de la police
+cantonale, le chef de la gendarmerie territoriale, le chef des opérations
+circulation, le chef de la sécurité et de la protection de la population, le
+chef de la sûreté, les greffiers du Tribunal de première instance et du
+Tribunal cantonal, les juristes de l'administration cantonale;
+3.
 
-les fonctionnaires de l’administration cantonale à l’exception des
-enseignants;
-3. les directeurs des écoles cantonales;
+…17)
+
 4.14) les membres de la direction de la Banque cantonale du Jura;
-5. le directeur de l’Etablissement d’assurance immobilière;
-6. l’administrateur de la Caisse de pensions.
+5.
+
+le directeur de l’Etablissement d’assurance immobilière;
+
+6.
+
+l’administrateur de la Caisse de pensions.
+
 SECTION 2 : Tribunaux
 Tribunaux et
 ministère public
@@ -99,6 +115,11 @@ ministère public
 Art. 73)15) 1 Les ministres et les fonctionnaires ne peuvent exercer aucune
 fonction judiciaire. Demeure réservé l’engagement d’un greffier en qualité de
 juge.
+
+2
+
+170.31
+
 2
 
 Les procureurs et les juges du Tribunal de première instance ne peuvent
@@ -113,12 +134,9 @@ Art. 86) Le mandat de parlementaire fédéral est incompatible avec les
 fonctions suivantes :
 député et suppléant au Parlement cantonal;
 magistrats de l’ordre judiciaire (art. 6, al. 1, LOJ)3);
-
-2
-
-170.31
 membre du Gouvernement.
 SECTION 4 : Communes3)
+
 Autorité
 communale
 a) Ministres
@@ -153,6 +171,10 @@ Lorsque, du fait d’une personne déjà en fonction, un nouvel élu tombe sous
 le coup de l’article 5, l’élection est nulle si la personne en fonction ne se retire
 pas.
 
+3
+
+170.31
+
 Nouvelle fonction
 
 Art. 12 Si un problème d’incompatibilité surgit lors de la création d’une
@@ -166,11 +188,6 @@ Art. 13 1 La loi du 26 octobre 1978 sur le statut des magistrats et
 fonctionnaires de la République et Canton du Jura7) est modifiée comme suit :
 Article 16, alinéa 2
 …8)
-
-3
-
-170.31
-
 2
 
 La loi du 9 novembre 1978 sur les communes2) est modifiée comme suit :
@@ -185,6 +202,7 @@ La loi du 26 octobre 1978 sur la Banque cantonale du Jura9) est modifiée
 comme suit :
 Article 11, alinéa 2
 …8)
+
 4
 
 Le règlement du Parlement du 26 avril 197910) est modifié comme suit :
@@ -199,6 +217,10 @@ b) l’article 3 de la loi du 26 octobre 1978 sur le statut des magistrats et
 fonctionnaires de la République et Canton du Jura7);
 c) l’article 88, alinéa 2, du règlement du Parlement du 26 avril 197910).
 
+4
+
+170.31
+
 Entrée en
 vigueur
 
@@ -210,9 +232,19 @@ REPUBLIQUE ET CANTON DU JURA
 La présidente : Liliane Charmillot
 Le secrétaire : Jean-Claude Montavon
 
-4
+Dispositions finales et transitoires de la modification du 8 décembre
+2010
+1
 
-170.31
+La présente modification est soumise au référendum obligatoire
+
+2
+
+La présente modification ne s'applique pas aux députés et suppléants élus
+le 24 octobre 2010, ni à leurs viennent-ensuite.
+3
+
+Le Gouvernement fixe l'entrée en vigueur de la présente modicfication.
 
 1)
 
@@ -253,5 +285,12 @@ en vigueur depuis le 1er janvier 2011
 5
 
 170.31
+
+16)
+
+Nouvelle teneur selon le ch. I de la loi du 8 décembre 2010, en vigueur depuis le 1er août
+2011
+17)
+Abrogé par le ch. I de la loi du 8 décembre 2010, en vigueur depuis le 1er août 2011
 
 6
