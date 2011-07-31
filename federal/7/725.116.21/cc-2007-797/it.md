@@ -5,24 +5,24 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Ordinanza del 7 novembre 2007 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale (OUMin)"
 short: "OUMin"
 lang: "it"
-version: "2011-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20110301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20110301-it-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20110801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 725.116.21
 Ordinanza
 concernente l’utilizzazione dell’imposta sugli oli minerali
-a destinazione vincolata
+a destinazione vincolata nel traffico stradale1
 (OUMin)
-del 7 novembre 2007 (Stato 1° marzo 2011)
+del 7 novembre 2007 (Stato 1° agosto 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 48, 49a capoverso 3, 60 e 62a capoverso 3 della legge federale
-dell’8 marzo 19601 sulle strade nazionali (LSN);
+dell’8 marzo 19602 sulle strade nazionali (LSN);
 visti gli articoli 12 capoverso 1, 13 capoverso 3, 17b capoverso 2 e 38 della legge
-federale del 22 marzo 19852 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata (LUMin);
-nonché gli articoli 8 capoverso 2 e 16 della legge del 6 ottobre 20063 sul fondo
+federale del 22 marzo 19853 concernente l’utilizzazione dell’imposta sugli oli minerali a destinazione vincolata (LUMin);
+nonché gli articoli 8 capoverso 2 e 16 della legge del 6 ottobre 20064 sul fondo
 infrastrutturale (LFIT),
 ordina:
 
@@ -37,6 +37,24 @@ nonché la vigilanza delle finanze nell’ambito delle strade nazionali.
 
 non sono disciplinati nella presente ordinanza.
 
+RU 2007 5987
+1
+Nuovo testo giusta l'art. 12 dell'O del 29 giu. 2011 concernente l’utilizzazione
+dell’imposta sugli oli minerali a destinazione vincolata per provvedimenti nel traffico
+aereo, in vigore dal 1° ago. 2011 (RU 2011 3473).
+2
+RS 725.11
+3
+RS 725.116.2
+4
+RS 725.13
+
+1
+
+725.116.21
+
+Lavori pubblici
+
 Capitolo 2: Strade nazionali
 Sezione 1: Costruzione e sistemazione
 Art. 2
@@ -44,21 +62,7 @@ Art. 2
 Definizione dei costi di costruzione e sistemazione
 
 Nel progetto esecutivo sono definite le spese computabili, globalmente o parzialmente, come costi di costruzione e sistemazione.
-
-RU 2007 5987
-1
-RS 725.11
-2
-RS 725.116.2
-3
-RS 725.13
-
-1
-
-725.116.21
 Art. 3
-
-Lavori pubblici
 
 Costi per scavi archeologici
 
@@ -110,7 +114,15 @@ Art. 6
 Acquisto del terreno
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni (DATEC) disciplina i dettagli relativi all’acquisto del terreno per il completamento della rete delle strade nazionali approvata.
+
+2
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+nel traffico stradale
+
 Art. 7
+
+725.116.21
 
 Versamento
 
@@ -122,11 +134,6 @@ costruzione e per l’acquisto di terreno al trapasso di proprietà.
 
 servizio dei pagamenti il mandato di pagamento. La Confederazione non si assume
 oneri bancari o interessi legati alle modalità di pagamento.
-2
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
-
-725.116.21
 
 Sezione 2: Manutenzione
 Art. 8
@@ -135,7 +142,7 @@ Art. 8
 a.
 
 le parti costitutive delle strade nazionali conformemente all’articolo 2
-dell’ordinanza del 7 novembre 20074 sulle strade nazionali (OSN), eccettuati
+dell’ordinanza del 7 novembre 20075 sulle strade nazionali (OSN), eccettuati
 gli impianti accessori;
 
 b.
@@ -166,11 +173,21 @@ progettazione
 esenti da progettazione le spese per:
 a.
 
-le parti costitutive delle strade nazionali giusta l’articolo 2 OSN5, eccettuati
+5
+6
+
+le parti costitutive delle strade nazionali giusta l’articolo 2 OSN6, eccettuati
 la carreggiata di una via di comunicazione di sotto o soprapassaggio, gli impianti accessori, i mezzi di gestione della polizia delle centrali dei controlli
 del traffico pesante, nonché le installazioni per gli altri controlli del traffico;
+RS 725.111
+RS 725.111
 
+3
+
+725.116.21
 b.
+
+Lavori pubblici
 
 gli altri impianti che servono alle strade nazionali, indipendentemente dai
 loro rapporti di proprietà giusta l’articolo 8 capoverso 1 lettera b della presente ordinanza.
@@ -180,19 +197,6 @@ interventi di manutenzione edile esenti da progettazione tra la Confederazione e
 gestori per le prestazioni convenute sono stabiliti importi forfetari o che coprono i
 costi. Se ciò non fosse possibile per singole prestazioni, le spese sono calcolate
 secondo l’onere.
-
-4
-5
-
-RS 725.111
-RS 725.111
-
-3
-
-725.116.21
-
-Lavori pubblici
-
 3 Per gli impianti utilizzati insieme a terzi, l’USTRA stabilisce il contributo della
 
 Confederazione ai costi commisurato all’interesse delle strade nazionali.
@@ -202,7 +206,7 @@ Costi di determinazione delle immissioni
 
 1 I costi di determinazione delle immissioni secondo l’articolo 27 dell’ordinanza del
 
-16 dicembre 19856 contro l’inquinamento atmosferico sono indennizzati in funzione
+16 dicembre 19857 contro l’inquinamento atmosferico sono indennizzati in funzione
 della quota di inquinamento atmosferico da imputare al traffico stradale sulle strade
 nazionali.
 2 L’USTRA può stipulare convenzioni sulle prestazioni con i Cantoni. In tali con-
@@ -238,6 +242,17 @@ Controllo delle finanze da parte dei Cantoni
 1 Nel quadro del completamento della rete delle strade nazionali approvata, i Canto-
 
 ni devono sottoporre a un organo di controllo finanziario le attività riguardanti le
+7
+
+4
+
+RS 814.318.142.1
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+nel traffico stradale
+
+725.116.21
+
 strade nazionali per quanto siano cofinanziate dalla Confederazione, in particolare
 l’acquisto del terreno, l’appalto e l’esecuzione dei lavori di costruzione.
 2 L’organo cantonale di controllo finanziario vigila in particolare affinché tutti gli
@@ -247,16 +262,6 @@ disposizione.
 3 Su richiesta, i rapporti di revisione degli organi cantonali di controllo finanziario
 devono essere messi a disposizione dell’USTRA e del Controllo federale delle
 finanze.
-6
-
-4
-
-RS 814.318.142.1
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
-
-725.116.21
-
 4 Possono essere inclusi nella fatturazione delle strade nazionali, nella misura del
 
 tempo di lavoro impiegato, le spese direttamente collegate all’attività di revisione da
@@ -300,6 +305,13 @@ Calcolo dei contributi
 quale il fattore volume di traffico è valutato, in funzione della quantità di traffico,
 fino a un livello otto, mentre il fattore altitudine e carattere di strada di montagna è
 valutato, in funzione della topografia, fino a un livello sei. Il fattore altitudine e
+
+5
+
+725.116.21
+
+Lavori pubblici
+
 carattere di strada di montagna ha un peso pari a quattro volte il fattore volume di
 traffico (art. 14 cpv. 3 LFIT).
 3 Se singoli fattori subiscono modifiche di limitata entità, il DATEC può adeguare
@@ -312,12 +324,6 @@ Strade principali nelle regioni di montagna e nelle regioni periferiche
 I Cantoni con strade principali nelle regioni di montagna e nelle regioni periferiche
 che ricevono contributi forfetari conformemente all’articolo 8 LFIT sono designati
 nell’allegato 3.
-
-5
-
-725.116.21
-
-Lavori pubblici
 
 Capitolo 4:
 Contributi per infrastrutture di trasporto nelle città e negli agglomerati
@@ -368,8 +374,13 @@ i costi relativi alle misure di protezione dell’ambiente e del paesaggio, nonc
 
 a.
 
+6
+
 i costi dovuti a misure particolari adottate su domanda di una delle parti interessate senza che siano assolutamente necessarie per l’opera; occorre tuttavia
 tenere conto in misura adeguata del progresso tecnico e degli usuali standard;
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+nel traffico stradale
 
 b.
 
@@ -381,19 +392,14 @@ i costi d’acquisto e gli interessi dei crediti edilizi.
 
 Art. 22
 
+725.116.21
+
 Entità dei contributi
 
 La partecipazione della Confederazione ai programmi d’agglomerato si eleva, in
 funzione della loro efficacia globale, al 30–50 per cento delle spese computabili e
 documentabili; al massimo, tuttavia, all’importo fissato dall’Assemblea federale.
-
-6
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
-
 Art. 23
-
-725.116.21
 
 Ente responsabile
 
@@ -425,22 +431,31 @@ ferroviari o di progetti dei trasporti pubblici.
 nell’accordo sul finanziamento con l’ente responsabile le modalità di pagamento dei
 provvedimenti pronti per essere realizzati. Può convenire con l’ente responsabile che
 quest’ultimo realizzi i provvedimenti e che il contributo federale sia versato in un
-secondo tempo (prefinanziamento da parte dell’ente responsabile).7
+secondo tempo (prefinanziamento da parte dell’ente responsabile).8
 5 Se a ricevere il pagamento è un’impresa ai sensi della legge federale del 20 dicem-
 
-bre 19578 sulle ferrovie, possono essere accordati prestiti rimborsabili condizionalmente, senza interessi.
+bre 19579 sulle ferrovie, possono essere accordati prestiti rimborsabili condizionalmente, senza interessi.
 6 L’Ufficio federale dello sviluppo territoriale verifica periodicamente il rispetto
 
 delle convenzioni sulle prestazioni.
-Art. 24a9
+
+8
+9
+
+Nuovo testo giusta il n. I dell’O del 12 gen. 2011, in vigore dal 1° mar. 2011
+(RU 2011 491).
+RS 742.101
+
+7
+
+725.116.21
+Art. 24a10
+
+Lavori pubblici
 
 Prefinanziamento da parte dell’ente responsabile
 
 1 Il prefinanziamento da parte dell’ente responsabile può essere convenuto se:
-
-7
-8
-9
 
 a.
 
@@ -455,16 +470,6 @@ c.
 
 il provvedimento o il pacchetto di provvedimenti rispetta i principi di base
 del programma d’agglomerato, in particolare l’ordine di priorità ivi previsto;
-Nuovo testo giusta il n. I dell’O del 12 gen. 2011, in vigore dal 1° mar. 2011
-(RU 2011 491).
-RS 742.101
-Introdotto dal n. I dell’O del 12 gen. 2011, in vigore dal 1° mar. 2011 (RU 2011 491).
-
-7
-
-725.116.21
-
-Lavori pubblici
 
 d.
 
@@ -512,7 +517,19 @@ Casi di rigore
 
 Per i casi di rigore può essere anticipatamente prelevato, dalla quota dei contributi
 generali nel settore stradale, un importo annuo di 5 milioni di franchi al massimo.
+
+10
+
+8
+
+Introdotto dal n. I dell’O del 12 gen. 2011, in vigore dal 1° mar. 2011 (RU 2011 491).
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+nel traffico stradale
+
 Art. 28
+
+725.116.21
 
 Chiave di ripartizione per i contributi generali
 
@@ -533,14 +550,7 @@ b.
 2 Il calcolo delle quote cantonali di cui al capoverso 1 lettera b avviene in base al
 
 modello dell’allegato 5.
-
-8
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
-
 Art. 29
-
-725.116.21
 
 Lunghezza delle strade
 
@@ -559,7 +569,7 @@ Oneri stradali
 
 1 Per oneri stradali s’intendono le spese sostenute dai Cantoni per le strade principali
 
-e cantonali e per le altre strade aperte al traffico motorizzato nonché le spese sostenute dai Cantoni secondo l’allegato 1 OSN10 per il completamento della rete delle
+e cantonali e per le altre strade aperte al traffico motorizzato nonché le spese sostenute dai Cantoni secondo l’allegato 1 OSN11 per il completamento della rete delle
 strade nazionali approvata. Sono determinanti gli ultimi tre anni per i quali sono
 disponibili dati statistici.
 2 Per spese s’intendono le spese di personale, d’amministrazione, di costruzione,
@@ -591,6 +601,16 @@ Art. 31
 Contributi ai Cantoni privi di strade nazionali
 
 1 Sono Cantoni privi di strade nazionali Appenzello Esterno e Appenzello Interno.
+11
+
+RS 725.111
+
+9
+
+725.116.21
+
+Lavori pubblici
+
 2 I contributi ai Cantoni privi di strade nazionali sono ripartiti come segue:
 
 a.
@@ -605,16 +625,6 @@ b.
 
 coli 29 e 30. Il calcolo delle quote cantonali di cui al capoverso 2 lettera b avviene in
 base al modello dell’allegato 5.
-
-10
-
-RS 725.111
-
-9
-
-725.116.21
-
-Lavori pubblici
 
 Capitolo 6: Disposizioni finali
 Art. 32
@@ -641,7 +651,7 @@ Disposizioni transitorie
 
 1 Ai fondi e alle opere non trasferiti conformemente all’articolo 56 capoversi 3 e 4
 
-OSN11 si applica, riguardo all’indennizzo, il seguente disciplinamento:
+OSN12 si applica, riguardo all’indennizzo, il seguente disciplinamento:
 a.
 
 per i fondi, la Confederazione è risarcita secondo l’entità della sua partecipazione all’acquisto;
@@ -665,6 +675,17 @@ capoverso 1. Sono computati i risarcimenti conformemente al capoverso 1.
 in funzione della loro partecipazione alle spese d’acquisto e di costruzione.
 L’obbligo di risarcimento decade dopo 15 anni dal trasferimento della proprietà alla
 Confederazione.
+12
+
+10
+
+RS 725.111
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+nel traffico stradale
+
+725.116.21
+
 4 I capoversi 1 e 2 si applicano per analogia agli edifici utilizzati in comune.
 5 Se il risarcimento è controverso, l’USTRA emana una decisione.
 6 Il DATEC determina se e in quale misura i costi infrastrutturali che servono alla
@@ -674,16 +695,6 @@ gestione e al controllo del traffico pesante attraverso le Alpi devono essere re
 
 50 per cento dei costi sostenuti dai Cantoni, tuttavia al massimo al 50 per cento del
 salario annuo di base per persona interessata. In caso di pensionamento anticipato, la
-11
-
-10
-
-RS 725.111
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
-
-725.116.21
-
 partecipazione è pari al massimo al 50 per cento del doppio del salario annuo di
 base. Non vi è alcuna partecipazione ai costi relativi al periodo precedente il
 1° luglio 2007 e successivo al 1° gennaio 2011.
@@ -694,50 +705,50 @@ Diritto previgente: abrogazione
 Sono abrogate le seguenti ordinanze:
 1.
 
-Ordinanza del 9 novembre 196512 sulla costruzione e manutenzione delle
+Ordinanza del 9 novembre 196513 sulla costruzione e manutenzione delle
 strade nazionali;
 
 2.
 
-Ordinanza dell’8 aprile 198713 sulle strade principali;
+Ordinanza dell’8 aprile 198714 sulle strade principali;
 
 3.
 
-Ordinanza del 25 aprile 199014 sui contributi per i provvedimenti resi necessari dal traffico stradale giusta l’ordinanza contro l’inquinamento atmosferico;
+Ordinanza del 25 aprile 199015 sui contributi per i provvedimenti resi necessari dal traffico stradale giusta l’ordinanza contro l’inquinamento atmosferico;
 
 4.
 
-Ordinanza del 9 dicembre 198515 sulla ripartizione delle quote dell’imposta
+Ordinanza del 9 dicembre 198516 sulla ripartizione delle quote dell’imposta
 sugli oli minerali non direttamente vincolate alle opere;
 
 5.
 
-Ordinanza del 6 novembre 199116 sulla separazione dei modi di traffico.
+Ordinanza del 6 novembre 199117 sulla separazione dei modi di traffico.
 
 Art. 35
 
 Modifica del diritto vigente
 
-…17
+…18
 Art. 36
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2008.
 
-12
 13
 14
 15
 16
 17
+18
 
 [RU 1965 1007]
 [RU 1987 725 1278, 1996 2243 3393 app. n. 6 lett. a, 1999 2204 n. II 2387 n. I 3]
 [RU 1990 695, 1996 3393 app. n. 6 lett. b, 1997 1586, 2004 4623 n. II]
 [RU 1985 1967, 1995 1327, 1996 3393 app. n. 6 lett. c]
 [RU 1991 2404, 1996 3393 app. n. 6 lett. d, 1997 1599, 2004 4625]
-La modifica può essere consultata alla RU 2007 5987.
+La mod. può essere consultata alla RU 2007 5987.
 
 11
 
@@ -821,16 +832,18 @@ urbane
 
 65
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
-
 725.116.21
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+nel traffico stradale
+
 Allegato 2
 (art. 16 e 17)
 
 Rete delle strade principali cui la Confederazione accorda
 contributi globali
 Numerazione e indicazione dei tratti secondo l’allegato 2 dell’ordinanza del
-18 dicembre 199118 concernente le strade di grande transito
+18 dicembre 199119 concernente le strade di grande transito
 Legenda:
 N
 SN
@@ -878,7 +891,7 @@ BE
 
 10
 
-18
+19
 
 Anschluss N 1 Kirchberg–Langenthal –
 Aegerten–Ktsgr. Aargau
@@ -1198,7 +1211,10 @@ ponderato
 
 49,95
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
+725.116.21
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+nel traffico stradale
 
 Cantone Str. n.
 
@@ -1276,9 +1292,6 @@ Jaun (FR)
 Jonction H 189 La Tour-de-Trême–
 Montbovon–frontière cantonale Vaud
 Jaun (FR)–Ktsgr. Bern (Jaunpass)
-Quota percentuale
-
-725.116.21
 
 Lunghezza g (S/V) 4xg (T/H)
 km
@@ -1414,22 +1427,22 @@ ponderato
 139,81
 64,56
 
-51,06
-
-512,31
-1.97
-
 15
 
 725.116.21
 
-Lavori pubblici
-
 Cantone Str. n.
+
+Lavori pubblici
 
 Tratto
 
+Quota percentuale
 SO
+
+2
+5
+5a
 
 Anschluss H 5 Olten–Ktsgr. Aargau
 (Aarburg)
@@ -1437,12 +1450,8 @@ Anschluss N 2 Egerkingen–Hägendorf–Olten–Schönenwerd–Wöschnau–
 Ktsgr. Aargau
 Westtangente Solothurn (Verbindung
 N 5–abgelöste H 5)2)
-
-2
-5
-5a
-
 Quota percentuale
+
 BS
 
 320
@@ -1502,15 +1511,14 @@ Ktsgr. Appenzell i. Rh.–Anschluss
 H 447 (Gais)
 Anschluss H 448 Urnäsch–Anschluss
 H 8 Waldstatt
-Quota percentuale
-
-16
 
 Lunghezza g (S/V) 4xg (T/H)
 km
 
-Totale km
-ponderato
+51,06
+
+512,31
+1.97
 
 0,88
 
@@ -1644,23 +1652,34 @@ ponderato
 
 42,95
 
-426,23
-1.64
+16
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
+Totale km
+ponderato
+
+426,23
+
+725.116.21
+
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+nel traffico stradale
 
 Cantone Str. n.
 
 Tratto
 
-AI
+Lunghezza g (S/V) 4xg (T/H)
+km
 
-Ktsgr. Appenzell a. Rh.–Gonten–
-Appenzell–Ktsgr. Appenzell a. Rh.
+Quota percentuale
+AI
 
 448
 
+Ktsgr. Appenzell a. Rh.–Gonten–
+Appenzell–Ktsgr. Appenzell a. Rh.
 Quota percentuale
+
 SG
 
 8
@@ -1726,13 +1745,12 @@ Müstair–Landesgrenze
 Anschluss H 27 (Punt Muragl)–Passo
 del Bernina–Poschiavo–Campocologno
 –Confine nazionale
-Anschluss H 19 Disentis–Lukmanierpass–Ktsgr. Tessin
+Anschluss H 19 Disentis–Lukmanier-
 
-725.116.21
+Totale km
+ponderato
 
-Lunghezza g (S/V) 4xg (T/H)
-km
-
+1.64
 13,25
 
 2,00
@@ -1740,9 +1758,6 @@ km
 7,00
 
 13,25
-
-Totale km
-ponderato
 
 119,25
 119,25
@@ -1842,19 +1857,15 @@ ponderato
 1275,44
 
 49,62
-
-2,01
-
-12,84
-
-736,75
-
 19,96
 
+2,01
 2,00
 
+12,84
 16,05
 
+736,75
 360,38
 
 17
@@ -1863,11 +1874,18 @@ ponderato
 
 Cantone Str. n.
 
-417
-
 Lavori pubblici
 
 Tratto
+
+Lunghezza g (S/V) 4xg (T/H)
+km
+
+Totale km
+ponderato
+
+pass–Ktsgr. Tessin
+417
 
 Anschluss N 13 Thusis-Süd–Sils i. D–
 Alvaschein–Anschluss H 3 Tiefencastel (Schinstrasse).
@@ -1931,7 +1949,6 @@ TI
 13
 394
 398
-399
 
 18
 
@@ -1940,12 +1957,6 @@ Quartino)–Locarno–Brissago–Confine
 nazionale Valmara
 Confine nazionale Gaggiolo–Stabio Est
 Confine nazionale Ponte Tresa–
-raccordo H 399 Agno
-Raccordo H 398 Agno–raccordo N 2
-Lugano Nord–Lugano (Cassarate)3
-
-Lunghezza g (S/V) 4xg (T/H)
-km
 
 45,06
 
@@ -1954,9 +1965,6 @@ km
 14,36
 
 455,51
-
-Totale km
-ponderato
 
 736,99
 7 130,71
@@ -2057,41 +2065,33 @@ ponderato
 
 98,43
 
+22,03
+3,20
+4,88
+
 626,51
 2.40
 
-22,03
-3,20
-
 3,87
 2,54
+4,89
 
 13,14
 4,07
+5,69
 
 374,79
 21,11
-
-4,88
-
-4,89
-
-5,69
-
 51,64
 
-4,72
+725.116.21
 
-3,16
-
-4,86
-
-37,87
-
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+nel traffico stradale
 
 Cantone Str. n.
 
+399
 405
 406
 416
@@ -2099,6 +2099,9 @@ Cantone Str. n.
 
 Tratto
 
+raccordo H 399 Agno
+Raccordo H 398 Agno–raccordo N 2
+Lugano Nord–Lugano (Cassarate)3
 Confine nazionale–Dirinella–Gerra–
 Gambarogno–raccordo H 13/406
 (Bivio di Quartino)
@@ -2147,7 +2150,6 @@ VS
 201
 203
 206a
-212
 
 Ktsgr. Bern (Grimselpass)–Anschluss
 H 19 Gletsch
@@ -2167,16 +2169,20 @@ jonction H 21 Monthey
 Jonction H 21 Martigny–La Forclaz–
 Trient–frontière nationale
 Déviation Sion Est–La Muraz
-Anschluss N 9 Visp-West–
-Stalden/Illas–Saas Grund
-
-725.116.21
 
 Lunghezza g (S/V) 4xg (T/H)
 km
 
 Totale km
 ponderato
+
+4,72
+
+3,16
+
+4,86
+
+37,87
 
 12,48
 
@@ -2320,26 +2326,23 @@ ponderato
 328,77
 55,00
 
-24,04
-
-2,00
-
-14,20
-
-389,37
-
 19
 
 725.116.21
 
 Cantone Str. n.
 
-213
-509
-
 Lavori pubblici
 
 Tratto
+
+212
+
+Anschluss N 9 Visp-West–
+Stalden/Illas–Saas Grund
+
+213
+509
 
 Anschluss H 212 (Stalden/Illas)–Täsch
 Anschluss N 9 Gampel–Goppenstein
@@ -2408,6 +2411,14 @@ km
 
 Totale km
 ponderato
+
+24,04
+
+2,00
+
+14,20
+
+389,37
 
 21,09
 
@@ -2517,9 +2528,11 @@ Il tratto Rive droite de la Sarine–Pont de la Poya non è ancora in esercizio.
 L’intero tratto non è ancora in esercizio.
 Il tratto Lugano nord–Lugano (Cassarate) non è ancora in esercizio.
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+nel traffico stradale
 
 725.116.21
+
 Allegato 3
 (art. 18)
 
@@ -2581,7 +2594,8 @@ Bösingen, Schmitten (FR), Wünnewil-Flamatt
 
 22
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+nel traffico stradale
 
 725.116.21
 
@@ -2614,9 +2628,7 @@ Comuni: Bulle, Echarlens, Marsens, Morlon, Le Pâquier (FR), Riaz, Vuadens
 Fribourg
 Comuni: Arconciel, Avry, Belfaux, Corminboeuf, Corpataux-Magnedens, Cottens
 (FR), Ependes (FR), Farvagny, Ferpicloz, Fribourg, Givisiez, Granges-Paccot,
-Grolley, Marly, Matran, Neyruz (FR), Le Mouret, Rossens (FR), Senèdes, Villars-
-
-23
+Grolley, Marly, Matran, Neyruz (FR), Le Mouret, Rossens (FR), Senèdes, Villars23
 
 725.116.21
 
@@ -2656,7 +2668,8 @@ Rheinfall, Schaffhausen
 Comune estero: Büsingen am Hochrhein
 24
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+nel traffico stradale
 
 725.116.21
 
@@ -2730,7 +2743,8 @@ Comuni esteri: Campione d’Italia, Lavena Ponte Tresa, Cugliate Fabiasco, March
 
 26
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+nel traffico stradale
 
 725.116.21
 
@@ -2801,7 +2815,8 @@ Vicques
 
 28
 
-Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata. O
+Utilizzazione dell’imposta sugli oli minerali a destinazione vincolata
+nel traffico stradale
 
 725.116.21
 
@@ -2810,64 +2825,54 @@ Lyss, Langenthal, Einsiedeln, Davos, Martigny
 
 29
 
-30
+725.116.21
 
-1
-2
-3
+Lavori pubblici
 
-141 229 360
+Allegato 5
+(art. 28 e 31)
 
-7 400 715
-
-1 269 984
-958 574
-352 664
-34 683
-133 505
-…
-
-3
-
-Popolazione
-residente media
-2002–2004
-
-Calcolo: valore «media oneri stradali» * 100/ø «media oneri stradali»
-Calcolo: valore «somma da ripartire» * valore «indice»/100
-Calcolo: valore «coefficiente»/totale «coefficiente» * totale «somma da ripartire»
-
-13 208 516
-
-CH
-
-24 202 219
-15 757 126
-5 361 676
-819 241
-2 327 746
-…
-
-2
-
-1
-
-2 263 519
-1 473 690
-501 452
-76 620
-217 703
-…
-
-Somma da ripartire
-(40 %) in Fr.
-(non ponderata)
+Contributi generali nel settore stradale: modello di calcolo degli oneri stradali
+Cantone
 
 Totale oneri
 stradali dei
 Cantoni in
 1 000 Fr.
 2002–2004
+
+Somma da ripartire
+(40 %) in Fr.
+(non ponderata)
+
+Popolazione
+residente media
+2002–2004
+
+Media oneri
+stradali
+(Fr. a testa e
+all’anno)
+
+Indice
+
+Coefficiente
+
+Ripartizione in Fr.
+
+1
+
+2
+
+3
+
+4
+
+51
+
+62
+
+73
 
 ZH
 BE
@@ -2876,9 +2881,26 @@ UR
 SZ
 …
 
-Cantone
+2 263 519
+1 473 690
+501 452
+76 620
+217 703
+…
 
-ø 594.92
+24 202 219
+15 757 126
+5 361 676
+819 241
+2 327 746
+…
+
+1 269 984
+958 574
+352 664
+34 683
+133 505
+…
 
 594.11
 512.46
@@ -2887,20 +2909,12 @@ Cantone
 543.56
 …
 
-4
-
-Media oneri
-stradali
-(Fr. a testa e
-all’anno)
-
-Contributi generali nel settore stradale: modello di calcolo degli oneri stradali
-
-725.116.21
-
-100.00
-
-153 350 402
+99.86
+86.14
+79.67
+123.78
+91.37
+…
 
 24 169 112
 13 573 042
@@ -2909,23 +2923,6 @@ Contributi generali nel settore stradale: modello di calcolo degli oneri stradal
 2 126 774
 …
 
-62
-
-51
-
-99.86
-86.14
-79.67
-123.78
-91.37
-…
-
-Coefficiente
-
-Indice
-
-141 229 360
-
 22 258 749
 12 500 209
 3 933 945
@@ -2933,11 +2930,28 @@ Indice
 1 958 671
 …
 
-73
+CH
 
-Ripartizione in Fr.
+13 208 516
 
-Allegato 5
-(art. 28 e 31)
+141 229 360
 
-Lavori pubblici
+7 400 715
+
+ø 594.92
+
+100.00
+
+153 350 402
+
+141 229 360
+
+1
+2
+3
+
+30
+
+Calcolo: valore «media oneri stradali» * 100/ø «media oneri stradali»
+Calcolo: valore «somma da ripartire» * valore «indice»/100
+Calcolo: valore «coefficiente»/totale «coefficiente» * totale «somma da ripartire»

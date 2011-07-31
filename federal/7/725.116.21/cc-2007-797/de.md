@@ -5,28 +5,26 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Verordnung vom 7. November 2007 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassenverkehr zweckgebundener Mittel (MinVV)"
 short: "MinVV"
 lang: "de"
-version: "2011-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20110301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20110301-de-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-797-20110801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
+725.116.21
 Verordnung
 über die Verwendung der
-zweckgebundenen Mineralölsteuer
-
-725.116.21
-
+zweckgebundenen Mineralölsteuer im Strassenverkehr1
 (MinVV)
-vom 7. November 2007 (Stand am 1. März 2011)
+vom 7. November 2007 (Stand am 1. August 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 48, 49a Absatz 3, 60 und 62a Absatz 3 des Bundesgesetzes
-vom 8. März 19601 über die Nationalstrassen (NSG),
+vom 8. März 19602 über die Nationalstrassen (NSG),
 die Artikel 12 Absatz 1, 13 Absatz 3, 17b Absatz 2 und 38 des
-Bundesgesetzes vom 22. März 19852 über die Verwendung der zweckgebundenen
+Bundesgesetzes vom 22. März 19853 über die Verwendung der zweckgebundenen
 Mineralölsteuer (MinVG)
 sowie die Artikel 8 Absatz 2 und 16 des Infrastrukturfondsgesetzes vom 6. Oktober
-20063 (IFG),
+20064 (IFG),
 verordnet:
 
 1. Kapitel: Gegenstand
@@ -41,6 +39,23 @@ Beiträge sowie die Finanzaufsicht im Bereich der Nationalstrassen.
 durch diese Verordnung geregelt werden die übrigen werkgebundenen
 Beiträge und die Beiträge an die Forschung im Strassenwesen.
 
+AS 2007 5987
+1
+Fassung gemäss Art. 12 der V vom 29. Juni 2011 über die Verwendung der zweckgebundenen Mineralölsteuer für Massnahmen im Luftverkehr, in Kraft seit 1. Aug. 2011
+(AS 2011 3473).
+2
+SR 725.11
+3
+SR 725.116.2
+4
+SR 725.13
+
+1
+
+725.116.21
+
+Öffentliche Werke
+
 2. Kapitel: Nationalstrassen
 1. Abschnitt: Bau und Ausbau
 Art. 2
@@ -49,21 +64,7 @@ Festlegung der Bau- und Ausbaukosten
 
 Im Ausführungsprojekt wird festgelegt, welche Aufwendungen ganz oder teilweise
 als Bau- und Ausbaukosten gelten.
-
-AS 2007 5987
-1
-SR 725.11
-2
-SR 725.116.2
-3
-SR 725.13
-
-1
-
-725.116.21
 Art. 3
-
-Öffentliche Werke
 
 Kosten für archäologische Ausgrabungen
 
@@ -113,7 +114,14 @@ Beitragssätze
 Bei der Fertigstellung des beschlossenen Nationalstrassennetzes richtet sich die
 Beteiligung des Bundes an den anrechenbaren Baukosten nach den in Anhang 1
 festgelegten Beitragssätzen.
+
+2
+
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
+
 Art. 6
+
+725.116.21
 
 Landerwerb
 
@@ -127,12 +135,6 @@ Auszahlung
 
 die Zahlungen an die Kantone entsprechend dem Baufortschritt, beim Landerwerb
 mit der Handänderung.
-2
-
-Verwendung der zweckgebundenen Mineralölsteuer
-
-725.116.21
-
 2 Die zuständige kantonale Instanz fertigt die Anweisungen aus und erteilt der Zahl-
 
 stelle den Zahlungsauftrag direkt. Der Bund trägt keine Bankkosten oder Zinsen, die
@@ -144,7 +146,7 @@ Art. 8
 
 a.
 
-die Bestandteile der Nationalstrassen nach Artikel 2 der Nationalstrassenverordnung vom 7. November 20074 (NSV), ausgenommen Nebenanlagen;
+die Bestandteile der Nationalstrassen nach Artikel 2 der Nationalstrassenverordnung vom 7. November 20075 (NSV), ausgenommen Nebenanlagen;
 
 b.
 
@@ -172,19 +174,8 @@ Betrieblicher und projektfreier baulicher Unterhalt
 
 Aufwendungen für:
 
-4
 5
 
-a.
-
-die Bestandteile der Nationalstrassen nach Artikel 2 NSV5, ausgenommen
-die Fahrbahn eines unter- oder überführenden Verkehrsweges, die Nebenanlagen, die polizeilichen Betriebsmittel der Zentren für Schwerverkehrskontrollen sowie die Einrichtungen für die anderen Verkehrskontrollen;
-
-b.
-
-die der Nationalstrasse dienenden weiteren Anlagen ungeachtet der Eigentumsverhältnisse nach Artikel 8 Absatz 1 Buchstabe b dieser Verordnung.
-
-SR 725.111
 SR 725.111
 
 3
@@ -192,6 +183,15 @@ SR 725.111
 725.116.21
 
 Öffentliche Werke
+
+a.
+
+die Bestandteile der Nationalstrassen nach Artikel 2 NSV6, ausgenommen
+die Fahrbahn eines unter- oder überführenden Verkehrsweges, die Nebenanlagen, die polizeilichen Betriebsmittel der Zentren für Schwerverkehrskontrollen sowie die Einrichtungen für die anderen Verkehrskontrollen;
+
+b.
+
+die der Nationalstrasse dienenden weiteren Anlagen ungeachtet der Eigentumsverhältnisse nach Artikel 8 Absatz 1 Buchstabe b dieser Verordnung.
 
 2 In
 
@@ -208,7 +208,7 @@ Kosten für die Ermittlung der Immissionen
 
 1 Die Kosten für die Ermittlung der Immissionen nach Artikel 27 der Luftreinhalte-
 
-Verordnung vom 16. Dezember 19856 werden gemäss dem Anteil vergütet, den der
+Verordnung vom 16. Dezember 19857 werden gemäss dem Anteil vergütet, den der
 Strassenverkehr auf den Nationalstrassen an der Luftverunreinigung hat.
 2 Das ASTRA kann mit den Kantonen Leistungsvereinbarungen abschliessen. In der
 
@@ -240,7 +240,19 @@ Finanzkontrolle durch die Kantone
 
 1 Bei der Fertigstellung des beschlossenen Nationalstrassennetzes haben die Kantone
 
-ihre die Nationalstrassen betreffenden Tätigkeiten, soweit sie vom Bund mitfinanziert werden, durch ein Finanzkontrollorgan überprüfen zu lassen, insbesondere den
+ihre die Nationalstrassen betreffenden Tätigkeiten, soweit sie vom Bund mitfinan6
+7
+
+4
+
+SR 725.111
+SR 814.318.142.1
+
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
+
+725.116.21
+
+ziert werden, durch ein Finanzkontrollorgan überprüfen zu lassen, insbesondere den
 Landerwerb sowie die Vergabe und die Ausführung von Bauarbeiten.
 2 Das kantonale Finanzkontrollorgan wacht insbesondere darüber, dass die Pflicht
 
@@ -249,16 +261,6 @@ Vollzugsorganen eingehalten wird.
 3 Die Revisionsberichte der kantonalen Finanzkontrollorgane sind dem ASTRA und
 
 der Eidgenössischen Finanzkontrolle auf Verlangen zur Verfügung zu stellen.
-6
-
-4
-
-SR 814.318.142.1
-
-Verwendung der zweckgebundenen Mineralölsteuer
-
-725.116.21
-
 4 Die unmittelbaren Aufwendungen für die Revisionstätigkeit der kantonalen Ange-
 
 stellten oder Beauftragten können im Ausmass der dafür aufgewendeten Arbeitszeit
@@ -302,6 +304,13 @@ Beitragsbemessung
 stärke je nach Verkehrsaufkommen bis zu einem Gewicht acht, der Faktor Höhenlage und Bergstrassencharakter je nach Topografie bis zu einem Gewicht sechs
 bewertet ist. Der Faktor Höhenlage und Bergstrassencharakter wird viermal höher
 gewichtet als der Faktor Verkehrsstärke (Art. 14 Abs. 3 IFG).
+
+5
+
+725.116.21
+
+Öffentliche Werke
+
 3 Das UVEK kann Anhang 2 anpassen, wenn sich einzelne Faktoren geringfügig
 
 ändern.
@@ -310,12 +319,6 @@ Art. 18
 Hauptstrassen in Berggebieten und Randregionen
 
 Die Kantone mit Hauptstrassen in Berggebieten und Randregionen, die Pauschalbeiträge nach Artikel 8 IFG erhalten, sind in Anhang 3 bezeichnet.
-
-5
-
-725.116.21
-
-Öffentliche Werke
 
 4. Kapitel:
 Beiträge an Verkehrsinfrastrukturen in Städten und Agglomerationen
@@ -364,6 +367,8 @@ Schutzmassnahmen gegen Naturgewalten.
 
 2 Nicht anrechenbar sind:
 
+6
+
 a.
 
 die Kosten für besondere Massnahmen, die auf Wunsch eines Beteiligten
@@ -378,20 +383,17 @@ c.
 
 die Kosten der Beschaffung und die Verzinsung von Baukrediten.
 
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
+
 Art. 22
+
+725.116.21
 
 Höhe der Beteiligung
 
 Die Beteiligung des Bundes an den Agglomerationsprogrammen beträgt abhängig
 von deren Gesamtwirkung 30–50 Prozent der nachgewiesenen anrechenbaren Kosten, maximal jedoch den von der Bundesversammlung festgelegten Höchstbetrag.
-
-6
-
-Verwendung der zweckgebundenen Mineralölsteuer
-
 Art. 23
-
-725.116.21
 
 Trägerschaft
 
@@ -419,35 +421,25 @@ des öffentlichen Verkehrs ist das Bundesamt für Verkehr zuständig.
 
 der Trägerschaft für die baureifen Massnahmen die Auszahlungsmodalitäten in der
 Finanzierungsvereinbarung. Es kann mit der Trägerschaft vereinbaren, dass diese die
-Massnahmen realisiert und der Bundesbeitrag später ausgerichtet wird (Vorfinanzierung durch die Trägerschaft).7
+Massnahmen realisiert und der Bundesbeitrag später ausgerichtet wird (Vorfinanzierung durch die Trägerschaft).8
 5 Geht
 
 die Zahlung an ein Unternehmen im Sinne des Eisenbahngesetzes vom
-20. Dezember 19578, so können bedingt rückzahlbare, zinslose Darlehen gewährt
+20. Dezember 19579, so können bedingt rückzahlbare, zinslose Darlehen gewährt
 werden.
 
 6 Das Bundesamt für Raumentwicklung überprüft die Einhaltung der Leistungsver-
 
 einbarungen periodisch.
-Art. 24a9
+Art. 24a10
 
 Vorfinanzierung durch die Trägerschaft
 
 1 Die Vorfinanzierung durch die Trägerschaft kann vereinbart werden, wenn:
 
-7
 8
 9
-
-a.
-
-das Agglomerationsprogramm im entsprechenden Bundesbeschluss über die
-Freigabe der Mittel für das Programm Agglomerationsverkehr die Massnahme enthält;
-
-b.
-
-die Vorfinanzierung den Bundesbeitrag für eine einzelne Massnahme oder
-ein Massnahmenpaket betrifft;
+10
 
 Fassung gemäss Ziff. I der V vom 12. Jan. 2011, in Kraft seit 1. März 2011
 (AS 2011 491).
@@ -460,6 +452,16 @@ Eingefügt durch Ziff. I der V vom 12. Jan. 2011, in Kraft seit 1. März 2011
 725.116.21
 
 Öffentliche Werke
+
+a.
+
+das Agglomerationsprogramm im entsprechenden Bundesbeschluss über die
+Freigabe der Mittel für das Programm Agglomerationsverkehr die Massnahme enthält;
+
+b.
+
+die Vorfinanzierung den Bundesbeitrag für eine einzelne Massnahme oder
+ein Massnahmenpaket betrifft;
 
 c.
 
@@ -518,22 +520,23 @@ Verteilschlüssel für die allgemeinen Beiträge
 1 Die für allgemeine Beiträge im Strassenwesen verfügbaren Mittel werden wie folgt
 
 auf die Kantone verteilt:
-
+a.
 8
 
-a.
-
 60 Prozent nach der Strassenlänge, und zwar:
-1. 30 Prozent nach der Länge der Hauptstrassen,
-2. 30 Prozent nach der Länge der Kantons- und der übrigen dem Motorfahrzeugverkehr geöffneten Strassen;
 
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
+
+1.
+2.
 b.
 
-40 Prozent nach den Strassenlasten.
-
-Verwendung der zweckgebundenen Mineralölsteuer
-
 725.116.21
+
+30 Prozent nach der Länge der Hauptstrassen,
+30 Prozent nach der Länge der Kantons- und der übrigen dem Motorfahrzeugverkehr geöffneten Strassen;
+
+40 Prozent nach den Strassenlasten.
 
 2 Die Berechnung der Anteile der Kantone nach Absatz 1 Buchstabe b erfolgt nach
 
@@ -559,7 +562,7 @@ Strassenlasten
 1 Als Strassenlasten gelten die Ausgaben der Kantone für die Haupt- und Kantons-
 
 strassen und für die übrigen dem Motorfahrzeugverkehr geöffneten Strassen sowie
-die Ausgaben der Kantone nach Anhang 1 NSV10 für die Fertigstellung des beschlossenen Nationalstrassennetzes. Massgebend sind die letzten drei Jahre, für die
+die Ausgaben der Kantone nach Anhang 1 NSV11 für die Fertigstellung des beschlossenen Nationalstrassennetzes. Massgebend sind die letzten drei Jahre, für die
 statistische Daten verfügbar sind.
 2 Als Ausgaben gelten die gemäss Strassenrechnung geleisteten Aufwendungen für
 
@@ -592,10 +595,17 @@ nerrhoden.
 2 Der Anteil für Beiträge an Kantone ohne Nationalstrassen wird wie folgt verteilt:
 
 a.
+11
 
 60 Prozent nach den Strassenlängen der Kantone;
+SR 725.111
 
+9
+
+725.116.21
 b.
+
+Öffentliche Werke
 
 40 Prozent nach den Strassenlasten der Kantone.
 
@@ -603,15 +613,6 @@ b.
 
 und 30. Die Berechnung der Anteile der Kantone nach Absatz 2 Buchstabe b erfolgt
 nach dem Modell in Anhang 5.
-10
-
-SR 725.111
-
-9
-
-725.116.21
-
-Öffentliche Werke
 
 6. Kapitel: Schlussbestimmungen
 Art. 32
@@ -638,7 +639,7 @@ Art. 33
 
 1 Bei nicht übertragenen Grundstücken und Bauwerken nach Artikel 56 Absätze 3
 
-und 4 NSV11 gilt bezüglich Entschädigung folgende Regelung:
+und 4 NSV12 gilt bezüglich Entschädigung folgende Regelung:
 a.
 
 Bei Grundstücken ist der Bund in der Höhe seines Anteils beim Erwerb des
@@ -663,22 +664,21 @@ Kantone anteilsmässig aufgrund des seinerzeitigen Anteils an den Erwerbs- und
 Baukosten zu entschädigen. Die Entschädigungspflicht erlischt 15 Jahre nach der
 Eigentumsübertragung auf den Bund.
 4 Bei gemischt genutzten Gebäuden gelten die Absätze 1 und 2 sinngemäss.
-5 Ist die Entschädigung streitig, so erlässt das ASTRA eine Verfügung.
-6 Das UVEK bestimmt, ob und in welchem Umfang die Kosten für Infrastrukturen,
-
-die dem Management und der Kontrolle des alpenquerenden Güterschwerverkehrs
-dienen, rückwirkend durch den Bund übernommen werden.
-
-11
+12
 
 10
 
 SR 725.111
 
-Verwendung der zweckgebundenen Mineralölsteuer
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
 
 725.116.21
 
+5 Ist die Entschädigung streitig, so erlässt das ASTRA eine Verfügung.
+6 Das UVEK bestimmt, ob und in welchem Umfang die Kosten für Infrastrukturen,
+
+die dem Management und der Kontrolle des alpenquerenden Güterschwerverkehrs
+dienen, rückwirkend durch den Bund übernommen werden.
 7 Die Beteiligung des Bundes an den Sozialplänen der Kantone beträgt 50 Prozent
 
 der Kosten der Kantone, maximal jedoch 50 Prozent des Jahresgrundlohnes pro
@@ -692,43 +692,43 @@ Aufhebung bisherigen Rechts
 Folgende Verordnungen werden aufgehoben:
 1.
 
-Verordnung vom 9. November 196512 betreffend die Aufsicht über Bau und
+Verordnung vom 9. November 196513 betreffend die Aufsicht über Bau und
 Unterhalt der Nationalstrassen;
 
 2.
 
-Verordnung vom 8. April 198713 über die Hauptstrassen;
+Verordnung vom 8. April 198714 über die Hauptstrassen;
 
 3.
 
-Verordnung vom 25. April 199014 über Beiträge an strassenverkehrsbedingte
+Verordnung vom 25. April 199015 über Beiträge an strassenverkehrsbedingte
 Massnahmen gemäss Luftreinhalte-Verordnung;
 
 4.
 
-Verordnung vom 9. Dezember 198515 über die Verteilung der nicht werkgebundenen Mineralölsteueranteile;
+Verordnung vom 9. Dezember 198516 über die Verteilung der nicht werkgebundenen Mineralölsteueranteile;
 
 5.
 
-Verkehrstrennungsverordnung vom 6. November 199116.
+Verkehrstrennungsverordnung vom 6. November 199117.
 
 Art. 35
 
 Änderung bisherigen Rechts
 
-…17
+…18
 Art. 36
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-12
 13
 14
 15
 16
 17
+18
 
 [AS 1965 1009]
 [AS 1987 725 1278, 1996 2243 3393 Anhang Ziff. 6 Bst. a, 1999 2204 Ziff. II 2387
@@ -820,15 +820,14 @@ von Städten
 
 65
 
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
+
 725.116.21
-
-Verwendung der zweckgebundenen Mineralölsteuer
-
 Anhang 2
 (Art. 16 und 17)
 
 Hauptstrassennetz, für das der Bund Globalbeiträge gewährt
-Nummerierung und Streckenbezeichnung nach Anhang 2 der Durchgangsstrassenverordnung vom 18. Dezember 199118
+Nummerierung und Streckenbezeichnung nach Anhang 2 der Durchgangsstrassenverordnung vom 18. Dezember 199119
 Legende:
 N
 SN
@@ -878,7 +877,7 @@ BE
 
 219
 
-18
+19
 
 Anschluss N 1 Kirchberg–Langenthal–
 Aegerten–Ktsgr. Aargau
@@ -1219,9 +1218,7 @@ gewichtet
 
 20,96
 
-725.116.21
-
-Verwendung der zweckgebundenen Mineralölsteuer
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
 
 Kanton Strasse Nr. Strassenstrecke
 
@@ -1290,6 +1287,8 @@ Jonction H 189 La Tour-de-Trême–
 Montbovon–frontière cantonale Vaud
 Jaun (FR)–Ktsgr. Bern (Jaunpass)
 Prozentualer Anteil
+
+725.116.21
 
 Länge km g (S/V) 4xg (T/H)
 
@@ -1639,9 +1638,7 @@ gewichtet
 426,23
 1.64
 
-725.116.21
-
-Verwendung der zweckgebundenen Mineralölsteuer
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
 
 Kanton Strasse Nr. Strassenstrecke
 
@@ -1721,6 +1718,8 @@ del Bernina–Poschiavo–Campocologno
 –Confine nazionale
 Anschluss H 19 Disentis–
 Lukmanierpass–Ktsgr. Tessin
+
+725.116.21
 
 Länge km g (S/V) 4xg (T/H)
 
@@ -2078,9 +2077,7 @@ gewichtet
 
 37,87
 
-725.116.21
-
-Verwendung der zweckgebundenen Mineralölsteuer
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
 
 Kanton Strasse Nr. Strassenstrecke
 
@@ -2159,6 +2156,8 @@ Trient–frontière nationale
 Déviation Sion Est–La Muraz
 Anschluss N 9 Visp-West–
 Stalden/Illas–Saas Grund
+
+725.116.21
 
 Länge km g (S/V) 4xg (T/H)
 
@@ -2501,7 +2500,7 @@ Strecke Rive droite de la Sarine–Pont de la Poya noch nicht in Betrieb
 ganze Strecke noch nicht in Betrieb
 Strecke Lugano Nord–Lugano (Cassarate) noch nicht in Betrieb
 
-Verwendung der zweckgebundenen Mineralölsteuer
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
 
 725.116.21
 Anhang 3
@@ -2563,7 +2562,7 @@ Bösingen, Schmitten (FR), Wünnewil-Flamatt
 
 22
 
-Verwendung der zweckgebundenen Mineralölsteuer
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
 
 725.116.21
 
@@ -2634,7 +2633,7 @@ Grenzach-Wyhlen, Kembs
 
 24
 
-Verwendung der zweckgebundenen Mineralölsteuer
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
 
 725.116.21
 
@@ -2703,7 +2702,7 @@ Gordevio, Maggia
 
 26
 
-Verwendung der zweckgebundenen Mineralölsteuer
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
 
 725.116.21
 
@@ -2778,7 +2777,7 @@ Ausländische Gemeinden: Gex, Messery, Échenevex, Grilly, Chens-sur-Léman,
 Cessy, Douvaine, Crozet, Sauverny, Versonnex, Ballaison, Ségny, Bons-enChablais, Chevry, Loisin, Ornex, Veigy-Foncenex, Prévessin-Moëns, Sergy, SaintGenis-Pouilly, Thoiry, Machilly, Ferney-Voltaire, Saint-Cergues, Saint-Jean-deGonville, Juvigny, Cranves-Sales, Ville-la-Grand, Lucinges, Ambilly, Annemasse,
 28
 
-Verwendung der zweckgebundenen Mineralölsteuer
+Verwendung der zweckgebundenen Mineralölsteuer im Strassenverkehr
 
 725.116.21
 
@@ -2793,77 +2792,49 @@ Lyss, Langenthal, Einsiedeln, Davos, Martigny
 
 29
 
-30
+725.116.21
 
-141 229 360
+Öffentliche Werke
 
-7 400 715
+Anhang 5
+(Art. 28 und 31)
 
-1 269 984
-958 574
-352 664
-34 683
-133 505
-…
-
-3
-
-Mittlere
-Wohnbevölkerung
+Allgemeine Beiträge im Strassenwesen: Berechnungsmodell Strassenlasten
+Total Strassenlasten der Kantone
+in 1 000 Fr.
 2002–2004
-
-ø 594.92
-
-594.11
-512.46
-473.97
-736.38
-543.56
-…
-
-4
-
-Strassenlasten im
-Mittel (Fr. pro Kopf
-und Jahr)
-
-Berechnung: Einzelwert «Strassenlasten im Mittel» * 100/ø «Strassenlasten im Mittel»
-Berechnung: Einzelwert «Summe zu verteilen» * Einzelwert «Index»/100
-Berechnung: Einzelwert «Masszahl»/Total «Masszahl» * Total «Summe zu verteilen»
-
-13 208 516
-
-1
-2
-3
-
-CH
-
-24 202 219
-15 757 126
-5 361 676
-819 241
-2 327 746
-…
-
-2
-
-1
-
-2 263 519
-1 473 690
-501 452
-76 620
-217 703
-…
 
 Summe zu verteilen
 (40 %) in Fr.
 (ungewichtet)
 
-Total Strassenlasten der Kantone
-in 1 000 Fr.
+Mittlere
+Wohnbevölkerung
 2002–2004
+
+Strassenlasten im
+Mittel (Fr. pro Kopf
+und Jahr)
+
+Index
+
+Masszahl
+
+Verteilung in Fr.
+
+1
+
+2
+
+3
+
+4
+
+51
+
+62
+
+73
 
 ZH
 BE
@@ -2872,26 +2843,33 @@ UR
 SZ
 …
 
-Kanton
-
-Allgemeine Beiträge im Strassenwesen: Berechnungsmodell Strassenlasten
-
-Öffentliche Werke
-
-100.00
-
-153 350 402
-
-24 169 112
-13 573 042
-4 271 577
-1 014 041
-2 126 774
+2 263 519
+1 473 690
+501 452
+76 620
+217 703
 …
 
-62
+24 202 219
+15 757 126
+5 361 676
+819 241
+2 327 746
+…
 
-51
+1 269 984
+958 574
+352 664
+34 683
+133 505
+…
+
+594.11
+512.46
+473.97
+736.38
+543.56
+…
 
 99.86
 86.14
@@ -2900,11 +2878,12 @@ Allgemeine Beiträge im Strassenwesen: Berechnungsmodell Strassenlasten
 91.37
 …
 
-Masszahl
-
-Index
-
-141 229 360
+24 169 112
+13 573 042
+4 271 577
+1 014 041
+2 126 774
+…
 
 22 258 749
 12 500 209
@@ -2913,11 +2892,30 @@ Index
 1 958 671
 …
 
-73
+CH
 
-Verteilung in Fr.
+13 208 516
 
-Anhang 5
-(Art. 28 und 31)
+141 229 360
 
-725.116.21
+7 400 715
+
+ø 594.92
+
+100.00
+
+153 350 402
+
+141 229 360
+
+Kanton
+
+1
+2
+3
+
+30
+
+Berechnung: Einzelwert «Strassenlasten im Mittel» * 100/ø «Strassenlasten im Mittel»
+Berechnung: Einzelwert «Summe zu verteilen» * Einzelwert «Index»/100
+Berechnung: Einzelwert «Masszahl»/Total «Masszahl» * Total «Summe zu verteilen»
