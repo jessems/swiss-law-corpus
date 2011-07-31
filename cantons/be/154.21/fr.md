@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/124762/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/124776/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -1364,12 +1364,6 @@ paiements directs
 Contributions:
 a
 
-b
-
-Recouvrement de
-contributions indûment
-perçues
-
 Emolument administratif
 en cas de données
 incomplètes, à rechercher
@@ -1377,7 +1371,27 @@ ou erronées
 
 50 à 150
 
+b
+
+Surcroît de charges en cas
+d'inobservation du délai
+supplémentaire accordé
+pour le traitement des
+données [Teneur du 29. 6.
+
+200
+
+2011]
+
+c
+
+Recouvrement de
+contributions indûment
+perçues [Ancien chiffre
+
 100 à 200
+
+2.2.b]
 
 2.3
 
@@ -1395,9 +1409,6 @@ d'exploitation, par exploitation
 3.
 
 Service vétérinaire [Chiffre 3
-
-50
-
 selon teneur du 21. 1. 2009]
 
 3.1
@@ -1421,6 +1432,8 @@ par la législation fédérale.
 ...
 
 2009]
+
+50
 
 3.1.12 [Introduit le 23. 5. 2007]
 
@@ -1553,6 +1566,8 @@ contrôle des viandes
 
 ...
 
+200
+
 3.8
 
 Pour les approbations des plans,
@@ -1564,8 +1579,6 @@ denrées alimentaires, il est perçu
 des émoluments dans le cadre
 autorisé par cette même
 législation.
-
-200
 
 3.9
 
@@ -8735,10 +8748,9 @@ GRUDIS. Sont déterminantes les
 conditions au 31 décembre de
 l'année précédente.
 fTeneur Centrales
-du 14. d'approvisionnement et
-10.
+du 4. 5. d'approvisionnement et
+2011
 centres d'élimination
-2009
 des déchets
 La base de calcul est
 le nombre de
@@ -8760,6 +8772,10 @@ L'émolument est au plus de
 
 25 000
 
+Lorsqu'il n'est pas possible de
+déterminer le nombre de
+personnes approvisionnées,
+l'émolument est de
 g
 
 Caisse de pension
@@ -8776,6 +8792,8 @@ iIntroduite Unités
 le 14. 10. administratives de la
 2009
 Confédération
+
+5 000
 
 5000
 
@@ -8862,7 +8880,7 @@ petites quantités
 
 Emoluments de l'Office des
 eaux et des déchets [Teneur du
-29. 10. 2008]
+4. 5. 2011]
 
 3.1
 
@@ -8879,18 +8897,22 @@ lieu à des contestations
 3.3
 
 Approbation du tracé des
-conduites et procédure de
+conduites au sens de la loi sur
+l'alimentation en eau (LAEE) et de
+la loi cantonale sur la protection
+des eaux (LCPE), procédure de
 délimitation de zones de
-protection au sens de la loi sur
-l'alimentation en eau (LAEE) et
-utilisation des forces hydrauliques
-et de l'eau d'usage au sens de la
-loi sur l'utilisation des eaux (LUE)
+protection au sens de la LAEE,
+ainsi qu'utilisation des forces
+hydrauliques et de l'eau d'usage
+au sens de la loi sur l'utilisation
+des eaux (LUE)
 
 3.3.1
 
 Approbation du tracé des
-conduites au sens de la LAEE
+conduites au sens de la LAEE et
+de la LCPE
 a
 
 en cas de charge de travail
@@ -8905,7 +8927,8 @@ b
 traitement d'oppositions
 téméraires
 
-gratuit
+en fonction du temps requis
+
 400 à 4000
 
 200 à 2000
@@ -8930,17 +8953,12 @@ Octroi et modification de
 concessions et d'autorisations
 d'utilisation au sens de la LUE
 
-300 à 5000
-
 3.3.5
 
-Permis de construire au sens de
-l'article 19 LUE: 1 pour mille des
+Permis de construire au sens de 100 à 20 000
+l'article 18a LUE: 1 pour mille des
 coûts de construction, auquel
 s'ajoutent:
-
-100 à 20 000
-
 a
 
 traitement d'oppositions
@@ -8951,6 +8969,8 @@ b
 
 traitement de demandes de
 dérogation, par demande
+
+300 à 5000
 
 selon le temps requis
 
@@ -8979,9 +8999,7 @@ b
 Emolument de traitement
 
 Cas particuliers servant l'intérêt
-public (p. ex. octroi de
-concessions pour pompes à
-chaleur)
+public
 
 120
 
@@ -9136,10 +9154,10 @@ des dispositions légales.
 
 Conseils et contrôles STEP: sont
 gratuits les contrôles périodiques
-des installations de plus de 100
+des installations de plus de 200
 EH et les contrôles effectués par
 sondages, sans avis préalable,
-des installations de moins de 100
+des installations de moins de 200
 EH. Les autres cas sont soumis
 aux émoluments suivants:
 a
@@ -9279,7 +9297,6 @@ canton
 250
 
 300
-
 100
 
 0,2 à 0,5
@@ -9516,7 +9533,6 @@ dénoncés au juge pénal.
 
 Emoluments de l'Office des
 ponts et chaussées
-
 aTeneur Décisions en matière
 du 29. de police de
 10.
@@ -9526,6 +9542,7 @@ routes et de circulation
 routière, rapports
 officiels, rapports
 techniques
+
 120
 –
 
@@ -9599,11 +9616,12 @@ sens de l'article 38 OAE
 Emolument forfaitaire
 de base
 
-300 à 2000
 –
 
 Emolument de
 traitement
+
+300 à 2000
 
 fTeneur Intervention
 du 29. souterraine sous une
@@ -9612,6 +9630,9 @@ route pour des
 2008
 conduites, points par
 mètre linéaire
+
+10–40
+
 g
 
 ... [Abrogée le 29. 10. 2008]
@@ -9657,8 +9678,6 @@ base
 
 Emolument de traitement
 
-10–40
-
 5–30
 
 5 à 15
@@ -9691,8 +9710,6 @@ Tarifs de l'Office des
 immeubles et des
 constructions
 
-30 à 1000
-
 7.1 [Introduit le 20. 10. 2004]
 
 Autorisation de poser une
@@ -9705,6 +9722,8 @@ publiques interdisent
 expressément la perception d'une
 indemnité pour l'établissement
 d'une conduite
+
+30 à 1000
 
 7.2 [Introduit le 20. 10. 2004]
 
@@ -9785,8 +9804,6 @@ Tutelle
 Institution ou révocation d'une
 tutelle ou d'un conseil légal
 
-100
-
 3.2
 
 Publication de l'institution ou de 50
@@ -9803,6 +9820,8 @@ L'obligation de verser des
 personnes dans le besoin au
 sens de la législation sur les
 uvres sociales.
+
+100
 
 3.4
 
@@ -9859,9 +9878,6 @@ de plus de 800 000 francs à 900 490
 000 francs
 de plus de 900 000 francs à 1
 000 000 francs
-
-540
-
 Le ou la pupille verse en outre
 l'équivalent de 150 points par
 tranche supplémentaire d'un
@@ -9888,6 +9904,8 @@ curatelle et de conseil légal.
 4.
 
 Successions
+
+540
 
 4.1
 
@@ -9954,6 +9972,9 @@ de plus de 25 000 francs à 200
 
 de plus de 200 000 francs à 500 150
 000 francs
+
+4.9
+
 de plus de 500 000 francs à 1
 000 000 francs
 
@@ -9967,8 +9988,6 @@ de plus de 1 000 000 francs à 2
 de plus de 2 000 000 francs
 
 500
-
-4.9
 
 Travaux préparatoires en vue
 d'un inventaire successoral
@@ -9988,9 +10007,6 @@ de plus de 25 000 francs à 200
 
 de plus de 200 000 francs à 500 75
 000 francs
-
-4.10
-
 de plus de 500 000 francs à 1
 000 000 francs
 
@@ -10004,6 +10020,8 @@ de plus de 1 000 000 francs à 2
 de plus de 2 000 000 francs
 
 250
+
+4.10
 
 Décision ordonnant un inventaire
 officiel, réception et contrôle des
@@ -10068,10 +10086,6 @@ construire générale: 0,7
 pour mille des frais de
 construction
 
-100 à 20 000
-
-700 à 14 000
-
 –
 
 Demande de permis de
@@ -10080,6 +10094,10 @@ d'exécution), consécutive
 à l'octroi d'un permis
 général: 0,5 pour mille des
 frais de construction
+
+100 à 20 000
+
+700 à 14 000
 
 500 à 10 000
 
@@ -10117,13 +10135,13 @@ minimum
 6.
 
 Hôtellerie et restauration
+
 Emoluments couvrant les frais
 selon le temps requis
 des opérations accomplies par
 les préfets et les préfètes (art.
 36, 1er al. de la loi sur l'hôtellerie
 et la restauration [RSB 935.11])
-
 7. [Abrogée le 14. 10. 2009]
 
 ...
@@ -10218,6 +10236,7 @@ ou des communes mixtes
 (fortunes à destination
 bourgeoise) pour une fortune
 nette jusqu'à 50 000 francs
+
 de plus de 50 000 francs à 100
 000 francs
 
@@ -10241,6 +10260,9 @@ de plus de 800 000 francs à 900 485
 000 francs
 de plus de 900 000 francs à 1
 000 000 francs
+
+540
+
 Un équivalent de 150 points est
 en outre dû par tranche
 supplémentaire d'un million de
@@ -10257,14 +10279,10 @@ Divers
 
 ...
 
-540
-
 10.2
 
 Autorisation de transport de
 cadavre
-
-40
 
 10.3
 
@@ -10285,6 +10303,8 @@ faveur de sociétés d'assurance
 
 ...
 
+40
+
 Appendice
 22.2.1995 O
 ROB 95–24; en vigueur dès le 1. 5. 1995
@@ -10295,6 +10315,7 @@ sciences de l'éducation et de la formation; en vigueur dès le 1. 10. 1995
 20.9.1995 O
 ROB 95–63 (art. 16); O sur la pêche; en vigueur dès le 1. 1. 1996
 18.10.1995 O
+
 ROB 95–86; en vigueur dès le 1. 1. 1996
 La présente modification entre en vigueur le 1erjanvier 1996. Les nouveaux montants (chiffre 2.4)
 s'appliquent à partir de l'année fiscale 1995 à tous les plans de répartition qui n'ont pas encore été notifiés
@@ -10326,7 +10347,6 @@ ROB 96–97; en vigueur dès le 1. 1. 1997
 ROB 97–1; en vigueur dès le 1. 2. 1997
 11.12.1996 O
 ROB 97–10; en vigueur dès le 1. 1. 1997
-
 18.12.1996 O
 ROB 97–16; en vigueur dès le 1. 4. 1997
 26.2.1997 O
@@ -10348,6 +10368,7 @@ ROB 98–44 (art.25); O concernant la recherche expérimentale sur l'homme; en v
 24.6.1998 O
 ROB 98–45; en vigueur dès le 1. 10. 1998
 Dispositions transitoires
+
 Les émoluments annuels au sens du chiffre 2.1, lettre c de l'annexe VIII de l'ordonnance du 22 février
 1995 fixant les émoluments de l'administration cantonale s'appliquent également aux contrats de remise
 de données par abonnement conclus avant l'entrée en vigueur de la présente modification.
@@ -10379,7 +10400,6 @@ vigueur dès le 1. 1. 2000
 ROB 00–2 (art. 7); O sur la réclame extérieure et la réclame routière; en vigueur dès le 1. 3. 2000
 19.1.2000 O
 ROB 00–16; en vigueur dès le 1. 4. 2000 et le 1. 8. 2000
-
 5.7.2000 O
 ROB 00–60; en vigueur dès le 1. 10. 2000
 20.9.2000 O
@@ -10398,6 +10418,7 @@ ROB 01–16; en vigueur dès le 1. 2. 2001
 24.10.2001 O
 ROB 01–75; en vigueur dès le 1. 1. 2001, le 1. 8. 2001 et le 1. 1. 2002
 Dispositions transitoires
+
 1. La réglementation en vigueur jusqu'au 31 décembre 2001 reste applicable aux participants au
 semestre d'hiver 2001/2002 qui suivent le perfectionnement modulaire en agriculture et
 économie domestique.
@@ -10432,7 +10453,6 @@ ROB 03–9; en vigueur dès le 1. 1. 2003
 18.12.2002 O
 ROB 03–11 (art. 7); O sur les exceptions à la limitation de l'admission des fournisseurs de prestations à
 pratiquer à la charge de l'assurance-maladie obligatoire (O sur les exceptions à l'admission des
-
 fournisseurs de prestations, OEA); en vigueur dès le 1. 1. 2003
 22.1.2003 O
 ROB 03–19; en vigueur dès le 1. 4. 2003
@@ -10452,6 +10472,7 @@ ROB 03–79 (II.); O sur les Archives de l'Etat de Berne; en vigueur dès le 1. 
 ROB 03–88; O sur la mise en uvre des mesures découlant de l'Examen stratégique des prestations
 publiques dans les domaines de compétence de la Direction de la police et des affaires militaires; en
 vigueur dès le 1. 1. 2004
+
 22.10.2003 O
 ROB 03–96; en vigueur dès le 1. 1. 2004
 3.12.2003 O
@@ -10485,7 +10506,6 @@ ROB 05–25; en vigueur dès le 1. 6. 2005
 ROB 05–32 (art. 63); O sur les écoles cantonales de maturité spécialisée (OEMSp); en vigueur dès le 1. 8.
 2005
 27.4.2005 O
-
 ROB 05–35 (II); O sur l'organisation et les tâches de la Direction des finances (O d'organisation FIN, OO
 FIN); en vigueur dès le 1. 7. 2005
 25.5.2005 O
@@ -10506,6 +10526,7 @@ ROB 05–136 (art. 151); O sur la formation professionnelle, la formation contin
 professionnelle (OFOP); en vigueur dès le 1. 1. 2006
 1.3.2006 O
 ROB 06–36 (art. 20); O sur la procédure de naturalisation et d'admission au droit de cité (O sur la
+
 naturalisation, ONat); en vigueur dès le 1. 6. 2006
 17.5.2006 O
 ROB 06–63 (II.); O sur les procédures de consultation et de corapport (OPC); en vigueur dès le 1. 8. 2006
@@ -10540,7 +10561,6 @@ ROB 07–108; en vigueur dès le 1. 1. 2008
 7.11.2007 O
 ROB 08–9 (art. 93); O sur les écoles moyennes (OEM); en vigueur dès le 1. 8. 2008
 7.5.2008 O
-
 ROB 08–57 (II.); O sur les écoles moyennes (OEM); en vigueur dès le 1. 8. 2008
 2.7.2008 O
 ROB 08–73 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
@@ -10559,6 +10579,7 @@ de l'énergie (O d'organisation TTE, OO TTE); en vigueur dès le 1. 1. 2009
 26.11.2008 O
 ROB 09–2; en vigueur dès le 1. 2. 2009
 21.1.2009 O
+
 ROB 09–19 (art. 41); O cantonale sur la protection des animaux (OCPA); en vigueur dès le 1. 4. 2009
 29.4.2009 O
 ROB 09–49 (art. 16); O sur l'utilisation d'appareils de vidéosurveillance lors de manifestations de masse et
@@ -10593,7 +10614,6 @@ ROB 10–60 (II.); O sur l'harmonisation des registres officiels (OReg); en vigu
 ROB 10–68 (II.); O sur les communes (OCo); en vigueur dès le 1. 11. 2010
 22.9.2010 O
 ROB 10–71; en vigueur dès le 1. 1. 2011
-
 22.9.2010 O
 ROB 10–76; en vigueur dès le 1. 1. 2011
 27.10.2010 O
@@ -10606,3 +10626,8 @@ tribunaux; en vigueur dès le 1. 1. 2011
 ROB 10–104; en vigueur dès le 1. 2. 2011
 15.12.2010 O
 ROB 11–5 (II.); O sur la viticulture (OVit); en vigueur dès le 1. 3. 2011
+4.5.2011 O
+ROB 11–44; en vigueur dès le 1. 8. 2011
+29.6.2011 O
+ROB 11–63 (II.); O sur la production et la commercialisation dans l'agriculture (OPCA); en vigueur dès le
+1. 8. 2011
