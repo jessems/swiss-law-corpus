@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.122.10"
 title: "Règlement de la filière du certificat de culture générale de l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget"
 lang: "fr"
-version: "2011-07-13"
-source: "https://www.lexfind.ch/tolv/58131/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/58133/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10998"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ de la filière du certificat de culture générale de l'Ecole
 supérieure Numa-Droz du Lycée Jean-Piaget
 
 Etat au
-13 juillet 2011
+er
+1 août 2011
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -50,12 +51,12 @@ Sont admis-e-s en filière de certificat de culture générale les élèves:
 
 – de la section maturités qui remplissent les conditions de promotion;
 – de la section moderne qui remplissent les conditions de promotion au terme
-des premier et second semestres de 9e année et ont un total de 18 points
+des premier et second semestres de 11e année et ont un total de 18 points
 au moins dans le groupe I (français, allemand, anglais ou italien et
 mathématiques);
-– de la section moderne qui ont réussi l'examen d'admission et sont promu-es en fin de 9e année avec un total de 18 points au moins dans le groupe I;
+– de la section moderne qui ont réussi l'examen d'admission et sont promu-es en fin de 11e année avec un total de 18 points au moins dans le groupe I;
 – de la section préprofessionnelle qui ont réussi l'examen d'admission et sont
-promu-e-s en fin de 9e année avec un total de 20 points en français,
+promu-e-s en fin de 11e année avec un total de 20 points en français,
 allemand, anglais et mathématiques;
 – d'une classe de raccordement reconnue du canton de Neuchâtel et qui sont
 promu-e-s au terme du premier et du second semestres de raccordement
@@ -66,8 +67,10 @@ o
 
 FO 2006 N 6
 1)
-Teneur selon A du 12 décembre 2010 (FO 2010 N° 51) avec effet au 12 décembre 2010 et A
-du 13 juillet 2011 (FO 2011 N° 32)
+Teneur selon A du 12 décembre 2010 (FO 2010 N° 51) avec effet au 12 décembre 2010, A
+du 13 juillet 2011 (FO 2011 N° 32) et A du 26 octobre 2011 (FO 2011 N° 43) avec effet
+er
+rétroactif au 1 août 2011
 
 1
 
@@ -85,9 +88,9 @@ d'admission
 Art. 32) 1 Peuvent se présenter à un examen d'admission qui porte sur le
 français, l'allemand, l'anglais ou l'italien et les mathématiques, les élèves
 provenant:
-– de la section moderne qui au terme du premier semestre de 9e année ne
+– de la section moderne qui au terme du premier semestre de 11e année ne
 remplissent pas les conditions énumérées à l'article 2;
-– de la section préprofessionnelle qui au terme du premier semestre de 9e
+– de la section préprofessionnelle qui au terme du premier semestre de 11e
 année ont un total de 20 points en français, allemand, anglais et
 mathématiques, et pour autant qu'ils-elles remplissent les conditions de
 promotion;
@@ -126,26 +129,31 @@ Art. 3a3)
 Sont admis conditionnellement:
 
 – les élèves provenant de la section moderne qui remplissent les conditions
-énumérées à l'article 2 au terme du premier semestre de 9e année ou qui
-ont réussi l'examen d'admission, mais sont promu-e-s en fin de 9e année
+énumérées à l'article 2 au terme du premier semestre de 11e année ou qui
+ont réussi l'examen d'admission, mais sont promu-e-s en fin de 11e année
 avec un total de moins de 18 points dans le groupe I;
 – les élèves provenant de la section préprofessionnelle qui ont réussi
-l'examen d'admission, mais sont promu-e-s en fin de 9e année avec un total
-de moins de 20 points en français, allemand, anglais et mathématiques;
-– les élèves provenant de la classe de raccordement qui remplissent les
-conditions énumérées à l'article 2 au terme du premier semestre ou qui ont
+l'examen d'admission, mais sont promu-e-s en fin de 11e année avec un
+total de moins de 20 points en français, allemand, anglais et
+mathématiques;
 2)
 
 3)
 
 2
 
-Teneur selon A du 12 décembre 2010 (FO 2010 N° 51) avec effet au 12 décembre 2010 et A
-du 13 juillet 2011 (FO 2011 N° 32)
-Introduit par A du 12 décembre 2010 (FO 2010 N° 51) avec effet au 12 décembre 2010 et
-modifié par A du 13 juillet 2011 (FO 2011 N° 32)
+Teneur selon A du 12 décembre 2010 (FO 2010 N° 51) avec effet au 12 décembre 2010, A
+du 13 juillet 2011 (FO 2011 N° 32) et A du 26 octobre 2011 (FO 2011 N° 43) avec effet
+er
+rétroactif au 1 août 2011
+Introduit par A du 12 décembre 2010 (FO 2010 N° 51) avec effet au 12 décembre 2010,
+modifié par A du 13 juillet 2011 (FO 2011 N° 32) et par A du 26 octobre 2011 (FO 2011 N°
+er
+43) avec effet rétroactif au 1 août 2011
 
 411.122.10
+– les élèves provenant de la classe de raccordement qui remplissent les
+conditions énumérées à l'article 2 au terme du premier semestre ou qui ont
 réussi l'examen d'admission, mais sont promu-e-s en fin d'année avec un
 total de moins de 18 points dans les disciplines suivantes: français,
 allemand, anglais, mathématiques.
@@ -218,11 +226,7 @@ Art. 9 1Pour les élèves mineur-e-s, toute absence due à la maladie doit être
 justifiée par une déclaration écrite des parents ou de leurs représentant-e-s
 légaux-ales, remise au-à la maître-sse de classe à bref délai mais au plus tard
 le jour du retour à l'école.
-2
 
-En troisième année et pour autant que les parents ou leurs représentants ou
-représentantes légaux-ales en aient fourni l'autorisation, les élèves mineur-e-s
-sont habilité-e-s à rédiger et signer eux-elles-mêmes les excuses justifiant
 4)
 
 Teneur selon A du 20 août 2007 (FO 2008 N° 28)
@@ -230,6 +234,11 @@ Teneur selon A du 20 août 2007 (FO 2008 N° 28)
 3
 
 411.122.10
+2
+
+En troisième année et pour autant que les parents ou leurs représentants ou
+représentantes légaux-ales en aient fourni l'autorisation, les élèves mineur-e-s
+sont habilité-e-s à rédiger et signer eux-elles-mêmes les excuses justifiant
 leurs absences. La direction peut retirer ce droit à un élève lorsque les
 circonstances l'exigent.
 3
@@ -290,13 +299,13 @@ a) heures d'arrêts;
 b) avertissement écrit adressé à l'élève s'il-elle est majeur-e ou à ses
 parents ou représentant-e-s légaux-ales s'il-elle est mineur-e;
 c) suspension jusqu'à deux semaines, assortie de travaux au retour;
-d) sur préavis de la conférence de classe, suspension dépassant deux
-semaines et interdiction de se présenter aux examens;
-3. par la commission du lycée:
 
 4
 
 411.122.10
+d) sur préavis de la conférence de classe, suspension dépassant deux
+semaines et interdiction de se présenter aux examens;
+3. par la commission du lycée:
 – exclusion de l'élève, sur préavis de la conférence de classe et du Conseil
 de direction.
 Dispenses
@@ -365,14 +374,13 @@ Moyenne générale Art. 19
 
 La moyenne générale est la moyenne des notes annuelles de
 chaque discipline, à l'exception de l'éducation physique et de l'expression.
+5
+
+411.122.10
 2
 
 Les notes des disciplines facultatives n'entrent pas dans la moyenne générale
 et n'influencent pas la promotion.
-
-5
-
-411.122.10
 3
 
 La moyenne générale de toutes les moyennes annuelles se calcule au
@@ -438,8 +446,6 @@ Au cours du cursus, une seule interruption des études avant le 31 décembre
 est possible. Dans la mesure où cette interruption est due à des circonstances
 indépendantes de la volonté de l'élève (maladie, accident, etc.) et qu'elle est
 attestée médicalement, la direction peut déroger à la règle ci-devant.
-Promotion en cas
-de répétition
 
 5)
 
@@ -448,6 +454,9 @@ de répétition
 Teneur selon A du 20 août 2007 (FO 2008 N° 28)
 
 411.122.10
+Promotion en cas
+de répétition
+
 Art. 24 En première et en deuxième années, un-e élève qui répète l'année
 doit satisfaire aux conditions de promotion dès la fin du premier semestre de
 l'année de répétition. Dans le cas contraire, il-elle doit quitter l'école.
