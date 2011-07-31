@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.215"
 title: "Verordnung über die Weiterbildung der Lehrpersonen"
 lang: "de"
-version: "2007-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.215/versions/295/show_as_json"
+version: "2011-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.215/versions/1122/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Weiterbildung der Lehrpersonen
 
 (Weiterbildungsverordnung Lehrpersonen)
 
-Vom 15.11.2006 (Stand 01.01.2007)
+Vom 15.11.2006 (Stand 01.08.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -113,7 +113,7 @@ beschliesst:
 
 <sup>2</sup> Weiterbildungen werden in der Regel zwischen den Lehrpersonen und der Schulleitung vereinbart.
 
-<sup>3</sup> Teilzeitbeschäftigte haben dieselbe Weiterbildungsverpflichtung wie Vollzeitbeschäftigte. Die Anrechnung einer Weiterbildung an die gemeinsame und individuelle Arbeitszeit erfolgt bei den Teilzeitbeschäftigten proportional zum vereinbarten Beschäftigungsgrad.
+<sup>3</sup> … \*
 
 ###### § 13 Spesen
 
@@ -273,12 +273,14 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 15.11.2006 | 01.01.2007 | Erlass | Erstfassung | 2006 S. 259 |
+| 11.05.2011 | 01.08.2011 | § 12 Abs. 3 | aufgehoben | 2011/3-30 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.11.2006 | 01.01.2007 | Erstfassung | 2006 S. 259 |
+| § 12 Abs. 3 | 11.05.2011 | 01.08.2011 | aufgehoben | 2011/3-30 |
 
 [^1]: SAR 411.200
 [^2]: SAR 401.100
