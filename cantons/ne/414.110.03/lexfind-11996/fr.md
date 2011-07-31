@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.03"
 title: "Arrêté relatif au subventionnement de la formation des adultes dans le canton de Neuchâtel"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/63071/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/63073/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11996"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ dans le canton de Neuchâtel
 
 Etat au
 er
-1 janvier 2010
+1 août 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle, du 22 février 20051);
@@ -45,9 +45,9 @@ des prestations de formation continue, en fonction de leurs domaines de
 compétences.
 2
 
-Le service des formations postobligatoires (ci-après SFPO) peut reconnaître
-d'autres institutions de formation actives dans le canton. Dans ces cas, un
-contrat de prestations est conclu.
+Le service des formations postobligatoires et de l'orientation (ci-après SFPO)
+peut reconnaître d'autres institutions de formation actives dans le canton. Dans
+ces cas, un contrat de prestations est conclu.
 3
 
 Ce contrat mentionne:
@@ -69,7 +69,7 @@ le nombre minimum requis de participants;
 le montant de la subvention accordée;
 la preuve de la certification Qualité.
 
-Art. 3 1Les cours reconnus et bénéficiant d'une subvention du canton sont
+Art. 34) 1Les cours reconnus et bénéficiant d'une subvention du canton sont
 ceux qui:
 – préparent à l'obtention d'un titre reconnu;
 – sont destinés à des personnes faiblement qualifiées;
@@ -85,14 +85,18 @@ RSN 414.110
 3)
 er
 Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
-2010
+er
+2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+4)
+er
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
 
 1
 
 414.110.03
 2
 
-La liste des cours reconnus est validée une fois par an par le SFPL.
+La liste des cours reconnus est validée une fois par an par le SFPO.
 
 Certification
 Qualité
@@ -136,7 +140,7 @@ du total des traitements de formateurs engagés.
 4. Subventions
 particulières
 
-Art. 7a4) 1Le Département de l'éducation, de la culture et des sports peut
+Art. 7a5) 1Le Département de l'éducation, de la culture et des sports peut
 reconnaître une association ou une institution privée comme d'utilité publique
 aux conditions suivantes:
 – elle est implantée dans le canton;
@@ -170,7 +174,7 @@ cotisations au 2e pilier de la prévoyance.
 
 Le matériel d'enseignement, les locations et les dépenses de l'administration
 ne font pas partie des dépenses déterminantes.
-4)
+5)
 
 2
 
@@ -190,7 +194,7 @@ indiqués pour ses ressortissants.
 
 Entrée en vigueur
 
-Art. 105) 1Le présent arrêté entre en vigueur rétroactivement au 1er janvier
+Art. 106) 1Le présent arrêté entre en vigueur rétroactivement au 1er janvier
 2008 pour les nouvelles offres de formation.
 2
 
@@ -198,17 +202,18 @@ Les formations ayant débuté avant le 1er janvier 2008 resteront soumises aux
 anciennes conditions.
 3
 
-Le service des formations postobligatoires est chargé de l'application du
-présent arrêté.
+Le service des formations postobligatoires et de l'orientation est chargé de
+l'application du présent arrêté.
 4
 
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
 
-5)
+6)
 
 Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1
-2010
+er
+2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
 
 er
 
