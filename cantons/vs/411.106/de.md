@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "411.106"
-title: "Beschluss über das Schulzeugnis für die obligatorische Schulzeit"
+title: "Beschluss über die Beurteilung der Leistungen von Schülerinnen und Schülern der obligatorischen Schulzeit und des Kindergartens"
 lang: "de"
-version: "1976-09-01"
-source: "https://www.lexfind.ch/tolv/96968/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/96969/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19087"
 format: "pdf"
 ---
@@ -13,128 +13,282 @@ format: "pdf"
 -1-
 
 Beschluss
-über das Schulzeugnis für die obligatorische
-Schulzeit
-vom 23. März 1977
-
+über die Beurteilung der Leistungen von
+Schülerinnen und Schülern der obligatorischen
+Schulzeit und des Kindergartens
+vom 22. Juni 2011
 Der Staatsrat des Kantons Wallis
-eingesehen die Notwendigkeit, die Bestimmungen über die Bewertung der
-Schularbeit und über die Beförderung der Schüler neu anzupassen;
-eingesehen die Bestimmungen von Artikel 41 des Gesetzes vom 4. Juli 1962
-über das öffentliche Unterrichtswesen und von Artikel 15, Buchstabe j des
-Reglementes vom 23. August 1967 über das Statut der Schulkommission;
-eingesehen die Artikel 16, 17, 18, 19 und 20 des allgemeinen Reglementes
-vom 15. November 1973 über die Orientierungsschule;
+eingesehen Artikel 41 des Gesetzes über das öffentliche Unterrichtswesen
+vom 4. Juli 1962;
+eingesehen Artikel 17 Buchstabe a des Reglements betreffend das Statut der
+Schulkommission vom 9. Januar 1991;
+eingesehen das Gesetz über die Orientierungsschule vom 10. September 2009;
+auf Antrag des Departements für Erziehung, Kultur und Sport,
 beschliesst:
 
+1. Abschnitt:
+
+Allgemeine Bestimmungen
+
 Art. 1
-Anwendungsbereich des Schulzeugnisses
-Ein neues Schulzeugnis wird für den Kindergarten und die ganze obligatorische Schulzeit nach den Richtlinien des Erziehungsdepartementes (nachstehende Departement genannt) stufenweise eingeführt.
-Das Departement erlässt besondere Weisungen über die Verwendung der noch
-in Gebrauch stehenden alten Schulzeugnisse.
+Ziele
+Der vorliegende Beschluss definiert die Beurteilungskriterien für die
+Leistungen der Schüler und die Promotionsbestimmungen für die Stufen der
+obligatorischen Schulzeit und des Kindergartens.
 Art. 2
-Notengebung
-Der Lehrer hat für jeden Schüler jährlich dreimal ein Zeugnis auszustellen und
-zwar grundsätzlich
-– Ende November
-– Ende Februar
-– Ende des Schuljahres
+Organisation des Schuljahres
+Das Schuljahr ist in zwei Semester aufgeteilt, grundsätzlich dauern sie:
+a) von Anfang des Schuljahres bis zu den Weihnachtsferien;
+b) von Januar bis Ende des Schuljahres.
+
+2. Abschnitt:
+
+Beurteilung der Leistungen der Schüler
+
 Art. 3
-Bewerbung der Arbeiten
-Der Wert aller Arbeiten ist in folgenden Noten auszudrücken:
-zwischen 6 - 4 für genügende Leistungen
-zwischen 4 (exkl.) – 1 für ungenügende Leistungen.
-Die Note 0 kann nur bei Verweigerung jeder Antwort oder bei Betrug gegeben
-werden.
-Die Lehrer haben den Schülern die verbesserten und bewerteten Arbeiten zurückzugeben und ihnen alle Noten mitzuteilen.
+Ziele der Beurteilung
+Die Leistungen der Schüler werden in Bezug auf die Lernziele beurteilt. Diese
+Beurteilung will:
+a) den Unterricht so lenken, dass jeder Schüler die im Lehrplan festgelegten
+Ziele erreichen kann;
+b) den Schüler in seinem Lernprozess begleiten;
+c) eine Bilanz über das erworbene Wissen und die Kompetenzen erstellen im
+Hinblick auf die Promotion und die Berufswahl des Schülers;
+d) die Eltern bzw. den gesetzlichen Vertreter (nachstehend die Eltern) über
+die Fortschritte und/oder die Schwierigkeiten informieren.
+Art. 4
+Beurteilung der Fächer
+1
+Grundsätzlich werden alle im Stundenplan aufgeführten Fächer halbjährlich
+und jährlich beurteilt.
 
 411.106
--2Art. 4
-Aufhebung der Notengebung
-In gewissen Fällen kann der Schulinspektor die Aufhebung der Notengebung
-für Kinder, die sich in der Behandlung bei der Erziehungsberatung befinden,
-verfügen. Das diesbezügliche Gesuch ist von der Erziehungsberatung zu stellen.
+-2Eine Weisung des Departements definiert die Fächer, die mit Noten bzw.
+ohne Noten bewertet werden, sowie deren Gewichtung.
+3
+Eine notenlose Beurteilung wird in Bezug auf die Erreichung der Lernziele
+ausgedrückt.
+4
+Eine Beurteilung in Noten wird ausgedrückt mit:
+a) den Noten 6 bis 4 für genügende Leistungen;
+b) den Noten 3.9 bis 1 für ungenügende Leistungen;
+c) die Note 1 kann bei einer leer abgegebenen Prüfung erteilt werden;
+d) die Note 0 kann bei Betrug erteilt werden.
+5
+Die Noten und die Durchschnitte werden nach dem üblichen System auf
+Zehntelsnoten gerundet (Beispiel: 5.29 = 5.3; 4.25 = 4.3; 4.64 = 4.6).
+6
+Die Lehrpersonen müssen den Schülern die Prüfungen und die korrigierten
+Arbeiten innerhalb einer vernünftigen Frist zurückgeben. Sie teilen ihnen die
+Ergebnisse aller Beurteilungen mit.
+2
+
 Art. 5
-Berechnung der Noten
-Alle Noten werden auf eine Dezimale berechnet, z.B. 5,25 = 5,2; 5.06 = 5,0.
+Kantonale Prüfungen
+Kantonale Prüfungen können vom Departement durchgeführt werden.
+Entsprechende Weisungen zu diesen Examen werden von der Dienststelle für
+Unterrichtswesen ausgearbeitet. Sie enthalten u. a. die betroffenen Stufen und
+Fächer sowie den Koeffizienten der Prüfung, der bei der Berechnung des
+Jahresdurchschnitts angewendet wird.
 Art. 6
-Verhaltensnoten
-Die Verhaltensnoten dürfen nur Kriterien ansprechen, die sich auf die Schule
-beziehen und die durch den Lehrer einwandfrei beurteilt werden können.
-Die Note «Arbeitsverhalten» umschreibt besonders die Selbständigkeit im
-Arbeiten, das Interesse und die Mitarbeiter im Unterricht, die Ausdauer, die
-Darstellung der schriftlichen Arbeiten.
-Die Note «Verhalten in der Gemeinschaft» umschreibt besonders das Benehmen gegenüber Mitschülern und Erwachsenen, das Beobachten der Schulordnung, den Umgang mit dem Schulmaterial sowie die Ordnung und Sauberkeit.
-Der Klassenlehrer erteilt die Verhaltensnoten im Einverständnis mit allen
-Fachlehrern.
+Beurteilung des Verhaltens des Schülers im schulischen Umfeld
+1
+Die Beurteilung des Schülerverhaltens berücksichtigt insbesondere:
+a) das Lern- und Arbeitsverhalten;
+b) das Sozialverhalten.
+2
+Die Klassenlehrperson, gemeinsam mit allen Lehrpersonen des Schülers,
+erstellt diese Beurteilung.
+3
+Diese Beurteilungen werden nicht in Ziffern ausgedrückt.
+
+3. Abschnitt:
+
+Durchschnittsnoten und Promotion
+
 Art. 7
-Die Rubrik «Bemerkungen»
-Die Rubrik «Bemerkungen» dient zur Erklärung der Noten, für Promotionsentscheide, Begründung längerer Absenzen, Eintritt während des Schuljahres,
-Bemerkungen über Fremdsprachigkeit und für den Besuch der Hilfs- und
-Sonderschulen.
-Bemerkungen über Charaktereigenschaften sind unzulässig.
+Durchschnittsnoten
+1
+Wird auf der Primarschulstufe eine Beurteilung in Noten abgegeben,
+berechnet man den Durchschnitt der ersten Gruppe und den allgemeinen
+Durchschnitt.
+2
+In der Orientierungsschule wird ein allgemeiner Durchschnitt berechnet. Die
+Note ist der Durchschnitt aller Fächer mit Ausnahme der Fächer, die in
+Niveaus unterrichtet werden.
+3
+Die Angaben für die Berechnung der Durchschnitte werden in einer Weisung
+des Departements festgelegt.
 Art. 8
-Promotionsbedingungen
-Massgebend für die Beförderung in eine höhere Klasse sind:
-a) Die Jahresdurchschnittsnote gemäss den Angaben im Schulzeugnis oder
-nach den Mitteilungen des Departementes;
-b) Das Ergebnis der vom Departement durchgeführten Prüfungen.
-Das Departement ist zuständig zu bestimmen, welcher Koeffizient den erwähnten Ergebnissen für die Errechnung der Promotionsdurchschnitte zukommt.
+Aufhebung der Durchschnittsnote
+1
+Für ausgewiesene Sonderfälle kann ausschliesslich der Schulinspektor über
+eine Dispensation einer Durchschnittsnote, einer Fachnote oder einer Note in
+einem Fachbereich entscheiden. Dies gilt für Schüler, die besondere
+schulische Massnahmen erhalten.
+
+411.106
+-3Aufgrund eines schriftlichen Gesuches der Eltern kann die Schuldirektion
+(oder die Schulkommission) eine Dispensation für den Ethik- und
+Religionsunterricht aussprechen und damit die Durchschnittsnote in diesen
+Fächern aufheben.
+3
+Vorbehalten bleiben spezielle Situationen, namentlich im Fall von
+Sprachaustauschen, immersivem Unterricht oder fremdsprachigen Schülern.
+2
+
 Art. 9
-Prüfungen
-Die Weisungen über die Prüfungen werden alljährlich vom Departement erlassen. Sie enthalten u.a. die Bezeichnungen der Prüfungsfächer sowie den
-Koeffizienten, der bei der Berechnung der Jahresnote angewendet wird.
+Schulische Laufbahn und Promotion
+1
+Grundsätzlich durchlaufen die Schüler ihre obligatorische Schulzeit wie im
+Gesetz vorgesehen.
+2
+In der Regel erfolgt die Promotion in die höhere Klasse oder der Übertritt in
+ein anderes Niveau aufgrund der schulischen Leistungen des Schülers.
+3
+Primarschulstufe: Wird die Beurteilung nicht in Noten ausgedrückt, wird der
+Schüler in die nächst höhere Klasse befördert, wenn aufgrund der
+Gesamtbeurteilung die Lernziele erreicht sind. Wird die Beurteilung in Noten
+ausgedrückt, muss der Schüler im Durchschnitt der ersten Gruppe und im
+Gesamtdurchschnitt mindestens die Note 4 erreichen.
+4
+Orientierungsschule: Die Promotionsbedingungen sind im Gesetz über die
+OS festgelegt.
+5
+In gewissen Fällen, und zwar aus triftigen Gründen, wird eine
+Gesamtbeurteilung zum Promotions- oder Nichtpromotionsentscheid erstellt.
+Dieser wird dem Schulinspektor zum Entscheid unterbreitet.
 Art. 10
-Beförderung
-Um befördert zu werden, muss der Schüler bei der ersten Gruppe und im Gesamtdurchschnitt mindestens die Note 4 erhalten. Die Ergebnisse der Jahresprüfungen werden für die Jahresnote nach den vom Departement erlassenen
-Weisungen in Betracht gezogen. Die Bestimmungen von Artikel 19 des allgemeinen Reglementes vom 15. November 1973 über die Orientierungsschulen bleiben vorbehalten.
+Besondere Massnahmen
+1
+Im Einverständnis mit den Eltern können besondere schulische
+Hilfsmassnahmen getroffen werden, wenn ein Schüler in seinem Lernprozess
+Schwierigkeiten aufweist.
+2
+Das Departement erlässt die allgemeinen Bestimmungen und die
+Anwendungsmodalitäten für Schüler mit besonderen Bedürfnissen.
+Art. 11
+Promotionsinstanz
+1
+Die zuständige Instanz für die Promotion der Schüler ist die Schuldirektion
+(aufgrund der Kompetenzübertragung seitens der Schulkommission). Sie
+entscheidet auf der Grundlage der Promotionsbestimmungen.
+2
+Sonderfälle werden dem Schulinspektor zur Genehmigung unterbreitet.
+3
+Vorbehalten bleibt der Einspruch beim Schulinspektor (bei Entscheiden der
+Schuldirektion) oder beim DEKS (bei Entscheiden des Schulinspektors).
 
-411.106
--3Art. 11
-Zuständige Behörde für die Beförderung
-Die Schulkommission oder die Schulleitung ist für die Beförderung der Schüler zuständig. Die reglementarischen Bestimmungen über die Beförderung
-eines Schülers sind für den Entscheid massgebend. Der Rekurs an den Schulinspektor bleibt vorbehalten.
+4. Abschnitt:
+
+Bekanntgabe der Ergebnisse
+
 Art. 12
-Auszufüllende Rubriken
-Der Lehrer füllt alle Rubriken des Schulzeugnisses aus. Nebst den Noten hat
-er Name und Vorname, Namen der Eltern, Heimat- und Wohnort, Geburtsdatum, Datum des Schuleintritts, Wohnortsänderung und Absenzen einzutragen.
-Art. 13
-Bemerkungen im Schulzeugnis
-Nur Lehrerschaft und Schulbehörde dürfen im Zeugnis Eintragungen vornehmen. Jede allfällige Änderung einer Note im Zeugnis ist vom Lehrer unter der
-Rubrik «Bemerkung» zu bestätigen.
-Art. 14
-Unterschrift
-Das Zeugnis ist von den Eltern oder von ihren gesetzlichen Vertretern einzusehen, zu unterschreiben und dem Lehrer innert einer Woche zurückzugeben.
-Diese Unterschrift bedeutet nicht die Anerkennung, sondern ausschliesslich
-die Kenntnisnahme der Noten.
-Art. 15
-Notendurchschnitt der Klasse
-Eltern und Schüler können beim Lehrer den Notendurchschnitt der Klasse
-erfragen.
-Art. 16
-Wohnortswechsel
-Die Eltern oder deren Vertreter müssen der Schulleitung jeden Wechsel des
-Wohnortes ihrer Kinder mindestens zehn Tage vor dem Wegzug bekanntgeben.
-Die Schulkommission oder die Schuldirektion leitet das Zeugnis mit den übrigen Schulakten an die Schulbehörde des neuen Wohnortes weiter.
-Ist der neue Wohnort bekannt oder verlässt der Schüler den Kanton, wird das
-Schulzeugnis innert der gleichen Frist dem Departement zugestellt.
-Art. 17
-Ausweis über die erfüllte Schulpflicht
-Das Schulzeugnis dient als Ausweis über die erfüllte Schulpflicht. Der Schüler hat es sorgfältig aufzubewahren, um es jederzeit vorweisen zu können.
-Art. 18
-Notenregister der Gemeinde oder der Schulregion
-Die Schulkommission oder die Schulleitung führt ein Register, in das der Lehrer Name, Vorname, Alter des schulpflichtigen Kindes sowie die Jahresnote
-für jedes Unterrichtsfach einträgt.
-Art. 19
-Ersetzen des Schulzeugnisses
-Wer das Zeugnis verliert, beschädigt oder darin persönlich Bemerkungen anbringt, muss es auf eigene Kosten ersetzen lassen.
+Kantonale Beurteilungsinstrumente
+1
+Die
+Dienststelle
+für
+Unterrichtswesen
+erarbeitet
+kantonale
+Beurteilungsdokumente.
+2
+Das Schulzeugnis deckt die gesamte obligatorische Schulzeit ab.
+a) Das Schulzeugnis bestätigt, dass ein Schüler die obligatorische Schulzeit
+absolviert hat;
 
 411.106
--4Art. 20
+-4b) es enthält die Angaben über den erreichten Stand der im Lehrplan
+festgelegten Ziele sowie die Entscheide in Bezug auf die schulische
+Laufbahn des Schülers;
+c) es gehört dem Schüler und wird in der Schule aufbewahrt. Am Ende der
+obligatorischen Schulzeit wird es dem Schüler ausgehändigt; der Schüler
+und seine Eltern müssen es sorgfältig aufbewahren, damit es jederzeit
+vorgewiesen werden kann;
+d) im Zeugnis dürfen nur die Klassenlehrperson und die Schulbehörde
+Einträge vornehmen;
+e) Bemerkungen über Charaktereigenschaften und das Verhalten des
+Schülers sind im Dokument nicht zugelassen;
+f) wer das Zeugnis verliert, beschädigt oder darin persönliche Bemerkungen
+anbringt, muss es auf eigene Kosten ersetzen.
+3
+Beim Schuleintritt wird für jeden Schüler ein Beurteilungsdossier erstellt. Es
+beinhaltet die folgenden offiziellen Dokumente:
+a) eine Begleitmappe
+1. Sie vervollständigt die Informationen, die im Schulzeugnis festgehalten
+wurden. Sie fördert den Dialog zwischen Lehrpersonen, Eltern und
+Schülern.
+2. Sie informiert über den erreichten Stand der Lernziele, über die
+Fortschritte des Schülers, seine Schwierigkeiten, seine Einstellung und
+sein Verhalten.
+3. Sie enthält insbesondere die Einschätzung des Verhaltens des Schülers
+im schulischen Umfeld.
+4. Sie ist Eigentum des Schülers, wird in der Schule aufbewahrt und dem
+Eigentümer am Ende der in den Weisungen beschrieben Zeitabstände
+ausgehändigt. Der Schüler und seine Eltern müssen sie sorgfältig
+aufbewahren.
+b) die Begleitmappe kann weitere offizielle Dokumente enthalten.
+4
+Diese Beurteilungsinstrumente werden von der Klassenlehrperson
+ordnungsgemäss ausgefüllt und den Eltern entsprechend den Weisungen des
+Departements ausgehändigt.
+5
+Die Eltern nehmen Kenntnis von den Ergebnissen, unterschreiben die
+Dokumente und geben sie der Klassenlehrperson innert nützlicher Frist
+zurück. Mit der Unterschrift bezeugen die Eltern nicht die Anerkennung,
+sondern ausschliesslich die Kenntnisnahme des Inhalts.
+Art. 13
+Zusammenarbeit mit den Eltern
+1
+Zur Information der Eltern findet mindestens einmal jährlich ein Treffen
+zwischen den Eltern, der Klassenlehrperson (eventuell weiteren
+Lehrpersonen) und dem Schüler statt. Das Treffen ist im 1. Semester
+obligatorisch. Das Datum dieses Treffens wird in der Begleitmappe
+eingetragen.
+2
+Auf Wunsch der Eltern oder der Schule können weitere Gespräche
+durchgeführt werden.
+3
+Im Hinblick auf den Übertritt in die OS finden zwischen der
+Klassenlehrperson der letzten Primarschulklasse, dem Schüler und den Eltern
+Einzelgespräche statt. Der Beizug einer Fachperson kann verlangt werden.
+
+411.106
+-5Um seine schrittweise Berufsfindung zu unterstützen, erstellt der Schüler in
+der Mitte der 2. OS in Zusammenarbeit mit der Klassenlehrperson, den Eltern
+und gegebenenfalls mit dem Berufsberater eine Bilanz über seine berufliche
+und schulische Orientierung.
+4
+
+Art. 14
+Wohnortswechsel
+1
+Die Eltern haben die Schuldirektion (oder die Schulkommission) über den
+Wohnortswechsel ihres Kindes mindestens zehn Tage vor dem Wegzug in
+Kenntnis zu setzen. Die Schuldirektion leitet das Zeugnis mit den übrigen
+Dokumenten an die Schulbehörde des neuen Wohnortes weiter.
+2
+Verlässt ein Schüler die Einrichtung, ohne dass die Schuldirektion darüber
+informiert wurde, übermittelt diese das Zeugnis an den Inspektor des
+Schulkreises.
+Art. 15
+Notenregister
+1
+Die Schuldirektion (oder Schulkommission) führt ein Archiv, in dem die
+Namen, Vornamen und das Geburtsjahr der Schüler jeder Klasse sowie die
+Zeugnisergebnisse in Papierform festgehalten sind.
+2
+Diese Dokumente müssen während 15 Jahren aufbewahrt werden.
+Art. 16
 Inkrafttreten
-Vorliegender Beschluss tritt rückwirkend auf den 1. September 1976 in Kraft.
-Er annulliert und ersetzt denjenigen vom 9. Oktober 1968. Das Departement
-ist mit seinem Vollzug beauftragt.
-So angenommen in der Sitzung vom Staatsrat in Sitten am 23. März 1977.
-Der Präsident des Staatsrates: A. Zufferey
-Der Staatskanzler: G. Moulin
+Der vorliegende Beschluss hebt alle früheren Bestimmungen über dieselbe
+Thematik auf und tritt folgendermassen in Kraft:
+- 2011 - 2012: 1. OS
+- 2012 - 2013: 1. - 2. KG; 3. - 4. PS; 2. OS
+- 2013 - 2014: 1. - 2. PS; 5. - 6. PS; 3. OS
+So beschlossen im Staatsrat zu Sitten, den 22. Juni 2011.
+Der Präsident des Staatsrats: Jacques Melly
+Der Staatskanzler: Philipp Spörri
+
+Powered by TCPDF (www.tcpdf.org)
