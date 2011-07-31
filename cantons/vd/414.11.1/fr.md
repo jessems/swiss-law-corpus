@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "414.11.1"
 title: "RÈGLEMENT d'application de la loi du 6 juillet 2004 sur l'Université de Lausanne"
 lang: "fr"
-version: "2005-04-01"
-source: "https://www.lexfind.ch/tolv/94091/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/94097/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18682"
 format: "pdf"
 ---
 
-Adopté le 06.04.2005, entrée en vigueur le 01.04.2005 - Etat au 01.04.2005 (en vigueur)
+Adopté le 06.04.2005, entrée en vigueur le 01.04.2005 - Etat au 01.08.2011 (en vigueur)
 
 RÈGLEMENT
 d'application de la loi du 6 juillet 2004 sur l'Université de Lausanne
@@ -22,7 +22,7 @@ du 6 avril 2005
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
 vu la loi du 6 juillet 2004 sur l'Université de Lausanne A
-vu le préavis du Département de la formation et de la jeunesse
+vu le préavis du Département de la formation et de la jeunesse B
 arrête
 
 TITRE I
@@ -45,37 +45,48 @@ Art. 2
 Règlement interne
 1
 Les matières suivantes sont régies par le RI :
-a. la subdivision de l'Université en facultés;
-b. la procédure de désignation du recteur;
-c. la désignation des membres de la Direction;
-d. les modalités d'élection du Conseil de l'Université;
-e. la représentation de chaque corps de chaque faculté au sein du Conseil de l'Université;
-f. l'organisation du Conseil de l'Université;
-g. la répartition des sièges entre chaque corps au sein des Conseils de facultés;
-h. la désignation des membres du Conseil de discipline;
-i. le mode d'élection de la Commission du personnel et les conditions de désignation de ses membres;
-j. les conditions et la procédure de promotion du corps enseignant;
-k. les modalités d'évaluation et de renouvellement du corps enseignant;
-l. les modalités d'octroi des congés scientifiques;
+a. la subdivision de l'Université en facultés ;
+b. la procédure de désignation du recteur ;
+c. la désignation des membres de la Direction ;
+d. les modalités d'élection du Conseil de l'Université ;
+e. la représentation de chaque corps de chaque faculté au sein du Conseil de l'Université ;
+f. l'organisation du Conseil de l'Université ;
+g. la répartition des sièges entre chaque corps au sein des Conseils de facultés ;
+h. la désignation des membres du Conseil de discipline ;
+i. le mode d'élection de la Commission du personnel et les conditions de désignation de ses membres ;
+j. les conditions et la procédure de promotion du corps enseignant ;
+k. les modalités d'évaluation et de renouvellement du corps enseignant ;
+l. les modalités d'octroi des congés scientifiques ;
 m. la procédure disciplinaire.
 2
-
 Les matières qui ne relèvent pas expressément du RI sont de la compétence de la Direction.
-
 Art. 3
 Surveillance de l'Etat
 1
-Afin de permettre le contrôle des missions de l'Université, la Direction adresse chaque année au Département en charge
+Afin de permettre le contrôle des missions de l'Université, la Direction adresse chaque année au département en charge
 des affaires universitaires (ci-après : le département) Aun rapport de gestion portant sur l'exercice écoulé.
 2
 
 Ce rapport contient notamment des informations sur le suivi du plan stratégique pluriannuel.
 
-Art. 4
-Plan de développement pluriannuel
+Art. 4 1
+
+…
+
+Art. 4a
+Plan d'intentions 1
 1
-Le plan de développement pluriannuel décline les objectifs du plan stratégique pluriannuel en vue de sa réalisation; il est
-adopté par le Conseil de l'Université après l'adoption du plan stratégique pluriannuel par le Grand Conseil.
+Le plan d'intentions prévu à l'article 9, alinéa 2 de la LUL Aprésente la position de l'Université dans le processus de
+négociation du plan stratégique pluriannuel avec le département.
+2
+
+Il précise notamment :
+a.
+b.
+
+les objectifs que l'Université se propose de poursuivre durant la période considérée ;
+les critères et les indicateurs d'atteinte de ses objectifs.
+
 Art. 5
 Evaluation des activités de l'Université
 1
@@ -86,22 +97,22 @@ qualitatifs.
 Les standards, critères et calendrier sont ceux appliqués par l'Organe d'accréditation et d'assurance qualité pour
 l'enseignement et la recherche, qui est un organe commun à la Confédération, aux cantons universitaires et aux hautes
 écoles universitaires.
-Art. 6
-Collaboration interuniversitaire
-1
-Les accords de collaboration interuniversitaire sont négociés et conclus par la Direction et transmis par elle pour
-information au Conseil de l'Université et au département.
 
 414.11.1
 
 R. Université de Lausanne
 
+Art. 6
+Collaboration interuniversitaire
+1
+Les accords de collaboration interuniversitaire sont négociés et conclus par la Direction et transmis par elle pour
+information au Conseil de l'Université et au département.
 Art. 7
-Association avec les Hospices cantonaux
+Association avec le Centre hospitalier universitaire vaudois 1
 1
 La Direction veille à ce que les intérêts de l'Université, en particulier l'enseignement et la recherche, soient
-convenablement pris en compte lors de l'élaboration et de l'application des règlements et accords d'association avec les
-Hospices cantonaux et d'autres institutions du domaine de la santé.
+convenablement pris en compte lors de l'élaboration et de l'application des règlements et accords d'association avec le
+Centre hospitalier universitaire vaudois et d'autres institutions du domaine de la santé.
 Art. 8
 Collaboration avec les milieux économiques et des personnes privées
 1
@@ -112,37 +123,45 @@ applications concrètes de l'enseignement et de la recherche.
 Elle s'assure de disposer au préalable des ressources nécessaires et constitue des provisions suffisantes pour les risques.
 
 Art. 9
-Communauté universitaire
+Communauté universitaire 1
 1
 Sont aussi considérés comme membres de la communauté universitaire :
-a. les privat-docents;
-b. les professeurs titulaires;
-c. les professeurs invités;
-d. les chargés de cours.
+a.
+b.
+c.
+d.
+e.
+
+les privat-docents ;
+les professeurs titulaires ;
+les professeurs invités ;
+les chargés de cours ;
+les professeurs remplaçants.
+
 Art. 10
-Associations universitaires
+Associations universitaires 1
 1
-Peuvent être reconnues comme associations universitaires régulièrement constituées, celles qui comprennent
-majoritairement des membres de la communauté universitaire et dont les buts ou les activités sont compatibles avec les
-missions de l'Université et les principes que celle-ci doit respecter.
+Sont considérées comme des associations universitaires celles qui comprennent majoritairement des membres de la
+communauté universitaire et dont les buts ou les activités s'inscrivent dans les missions et la Charte de l'Université et les
+principes que celle-ci doit respecter.
 2
 
-La demande de reconnaissance est présentée à la Direction, accompagnée des statuts.
+Les associations déposent leurs statuts ainsi que toutes modifications de ceux-ci auprès de la Direction.
 
 3
 
-Toute modification des statuts est communiquée à la Direction.
-
+La possibilité de tenir des assemblées dans les locaux de l'Université est accordée dans la mesure des disponibilités et est
+limitée dans le temps. Elle peut être renouvelée.
 Art. 11
 Locaux universitaires
 1
 Les conditions d'utilisation des locaux universitaires, tant par les membres de la communauté universitaire que par les
 tiers, sont définies par la Direction.
 Art. 12
-Année académique
+Année académique 1
 1
-L'année académique commence le 1er septembre. Elle se subdivise en un semestre d'hiver et un semestre d'été. La
-Direction fixe la date de début et de fin des cours.
+L'année académique commence le 1er août. Elle se subdivise en un semestre d'automne et un semestre de printemps. La
+Direction fixe la date de début et de fin des cours, ainsi que des sessions d'examens.
 Art. 13
 Langue officielle
 1
@@ -180,6 +199,10 @@ La proposition du Conseil de l'Université est adressée au Conseil d'Etat par l
 avant la fin du mandat du recteur en fonction. Outre le nom du candidat désigné, elle contient des éléments d'appréciation
 permettant au Conseil d'Etat de se prononcer en connaissance de cause, en particulier des indications sur les autres
 candidats ayant recueilli un nombre significatif de suffrages.
+
+414.11.1
+
+Université
 3
 
 La désignation intervient au plus tard six mois avant la fin du mandat du recteur en fonction.
@@ -188,10 +211,28 @@ La désignation intervient au plus tard six mois avant la fin du mandat du recte
 
 En cas de refus de sa proposition, le Conseil de l'Université reprend la procédure.
 
-414.11.1
+Art. 15a
+Entretien 1
+1
+Avant la fin de son mandat, la commission de sélection entend le recteur. Ce dernier dresse un bilan de son activité et fait
+part de son intention de solliciter ou non un nouveau mandat.
+Art. 15b
+Reconduction du mandat du recteur 1
+1
+Si le recteur en fonction entend solliciter un nouveau mandat, la commission en prend acte et en informe le Conseil de
+l'Université.
+2
 
-Université
+Le Conseil de l'Université se prononce sur la base d'un préavis documenté de la commission.
 
+3
+
+Si le Conseil de l'Université se prononce en faveur de la reconduction du mandat du recteur, il adresse une proposition en
+ce sens au Conseil d'Etat par l'intermédiaire du département.
+4
+
+Si le Conseil de l'Université décide de ne pas reconduire le mandat du recteur ou si le recteur n'entend pas solliciter un
+nouveau mandat, la procédure de désignation prévue aux articles 14 et 15 du présent règlement s'applique.
 Art. 16
 Désignation des autres membres de la Direction
 1
@@ -262,6 +303,10 @@ Le Conseil de l'Université se réunit en séance constitutive au plus tard le 3
 triennales prévues à l'article 27 LUL A, sous la présidence du recteur. Il élit son président, à la majorité absolue des
 membres présents.
 
+414.11.1
+
+R. Université de Lausanne
+
 Chapitre II
 
 Organisation des facultés
@@ -291,16 +336,16 @@ Election des autres membres du Décanat
 1
 Une fois désigné par la Direction, le Doyen fait parvenir aux membres du Conseil de faculté une liste de deux à quatre
 candidats, selon ce que prévoit le règlement de faculté, choisis parmi le corps enseignant, pour constituer le Décanat.
-
-414.11.1
-
-R. Université de Lausanne
-
 Art. 27
 Attributions du Décanat
 1
 La répartition des attributions entre le Décanat et le Conseil de faculté doit refléter celle fixée entre la Direction et le
 Conseil de l'Université.
+Art. 27a
+Direction d'unité 1
+1
+Les directeurs d'unité sont désignés par la Direction, sur proposition du ou des Décanats concernés selon qu'il s'agit d'une
+unité facultaire ou interfacultaire.
 Art. 28
 Règlement de faculté
 1
@@ -336,7 +381,7 @@ FINANCES
 Art. 31
 Finances
 1
-Les dispositions prévues aux articles 40, alinéas 1 et 4 et 41 LUL Afont l'objet d'un règlement B particulier du Conseil
+Les dispositions prévues aux articles 40, alinéas 1 et 4 et 41 LUL Afont l'objet d'un règlement Bparticulier du Conseil
 d'Etat.
 
 TITRE IV
@@ -361,6 +406,10 @@ A. Elle exerce les attributions qui y sont prévues.
 
 Le RI fixe le mode d'élection de la Commission et détermine les conditions de désignation de ses membres.
 
+414.11.1
+
+Université
+
 Art. 34
 Associations de personnel
 1
@@ -376,13 +425,13 @@ SECTION I
 DÉFINITION DES FONCTIONS
 
 Art. 35
-Privat-docent
+Privat-docent 1
 1
 Le titre de privat-docent peut être conféré à celui qui, justifiant de qualifications scientifiques suffisantes, est autorisé sur
 sa demande à donner un enseignement optionnel ou facultatif sur un sujet spécial, déterminé d'entente avec la Faculté.
 2
 
-La durée de l'engagement est de deux ans, renouvelable.
+La durée de l'engagement est de six ans, renouvelable.
 
 Art. 36
 Professeur titulaire
@@ -394,17 +443,17 @@ cadre d'un plan d'études de la Faculté.
 
 Ce titre ne donne droit à aucune rémunération. Il est conféré pour une durée de six ans, renouvelable.
 
-Université
-
-414.11.1
-
 Art. 37
 Professeur invité
 1
 Peut être engagé comme professeur invité :
-a. le professeur d'une autre université, appelé à assurer une suppléance à l'Université de Lausanne ou à y
-enseigner temporairement;
-b. une personnalité éminente appelée à enseigner occasionnellement à l'Université de Lausanne.
+a.
+b.
+
+le professeur d'une autre université, appelé à assurer une suppléance à l'Université de Lausanne ou à y
+enseigner temporairement ;
+une personnalité éminente appelée à enseigner occasionnellement à l'Université de Lausanne.
+
 Art. 38
 Chargé de cours
 1
@@ -417,9 +466,12 @@ Art. 39
 Maître d'enseignement et de recherche
 1
 Peuvent être engagés dans la fonction de maître d'enseignement et de recherche :
-a. Type 1 : des chercheurs confirmés, titulaires d'un doctorat, assurant des travaux de recherche et/ou des
-responsabilités techniques et astreints à des t¿ches d'enseignement, même réduites;
-b. Type 2 : des enseignants assurant pour l'essentiel des tâches d'enseignement dans le cadre de la formation de
+a.
+b.
+
+Type 1 : des chercheurs confirmés, titulaires d'un doctorat, assurant des travaux de recherche et/ou des
+responsabilités techniques et astreints à des tâches d'enseignement, même réduites ;
+Type 2 : des enseignants assurant pour l'essentiel des tâches d'enseignement dans le cadre de la formation de
 base, et astreints à une activité de recherche réduite.
 
 SECTION II
@@ -458,7 +510,10 @@ réservé le dépôt d'un éventuel rapport de minorité.
 
 Le rapport est soumis pour préavis au Décanat et transmis à la Direction pour adoption.
 
+414.11.1
 3
+
+R. Université de Lausanne
 
 La délibération de la commission peut être déclarée secrète.
 
@@ -466,11 +521,12 @@ Art. 44
 Mise au concours
 1
 Un poste professoral peut être mis au concours :
-a. s'il est proposé par le Décanat, à condition qu'il soit prévu par le rapport d'une commission de planification
-académique, et s'il fait l'objet d'une autorisation de la Direction;
+a.
+
+s'il est proposé par le Décanat, à condition qu'il soit prévu par le rapport d'une commission de planification
+académique, et s'il fait l'objet d'une autorisation de la Direction ;
 b. s'il est proposé par la Direction.
 2
-
 Tout poste du corps professoral mis au concours fait l'objet d'une annonce publique, sous réserve des dispositions prévues
 aux articles 47 et 48 du présent règlement.
 3
@@ -487,19 +543,19 @@ Le Décanat constitue une commission de présentation, dont la composition et la
 
 Si la mise au concours d'un poste est proposée par la Direction, la commission est composée par elle.
 
-414.11.1
-
-R. Université de Lausanne
-
-b) Mission
+b) Mission 1
 Art. 46
 1
-La commission de présentation est chargée de rechercher les candidats, d'examiner les candidatures et de proposer les
-engagements à la Direction.
+La commission de présentation est chargée de rechercher les candidats, d'examiner les candidatures et de formuler des
+propositions d'engagements.
 2
 
-Elle soumet ses propositions au préavis du Conseil de faculté avant de les transmettre à la Direction.
+Le Décanat soumet ces propositions au préavis du Conseil de faculté avant de les transmettre à la Direction.
 
+2bis
+
+Si la mise au concours d'un poste est proposée par la Direction, la commission soumet ses propositions directement à
+cette dernière.
 3
 
 Les travaux de la commission sont strictement confidentiels.
@@ -509,17 +565,23 @@ Engagement ad personam
 2
 Ce titre ne donne droit à aucune rémunération et n'entraîne en aucun cas la création d'un poste.
 Art. 48
-Appel
+Appel 1
 1
 Lorsque l'Université veut s'assurer la collaboration d'une personnalité éminente, un poste de professeur ordinaire ou de
-professeur associé peut, à titre exceptionnel, être pourvu par voie d'appel sur proposition d'une faculté ou par la Direction.
+professeur associé peut, à titre exceptionnel, être pourvu par voie d'appel sur proposition du Décanat d'une faculté ou par la
+Direction.
 2
 
-Une commission d'appel est constituée par le Décanat. Sa composition est approuvée par la Direction.
-
+La proposition du Décanat est soumise à l'approbation de la Direction, de même que la composition de la commission
+d'appel.
 3
 
-La commission soumet sa proposition au préavis du Conseil de faculté avant de la transmettre à la Direction.
+Le Décanat soumet la proposition d'engagement au préavis du Conseil de faculté avant de la transmettre à la Direction.
+
+4
+
+Si la Direction pourvoit directement le poste, elle constitue une commission d'appel qui lui soumet sa proposition
+d'engagement pour décision.
 
 SECTION III
 
@@ -558,6 +620,10 @@ Conditions générales
 1
 Les candidats à une fonction ne relevant pas du corps professoral doivent attester de leur aptitude à l'enseignement ou à la
 recherche.
+
+414.11.1
+
+Université
 2
 
 Les maîtres d'enseignement et de recherche (type 1), les maîtres assistants, les privat-docents, les professeurs titulaires et
@@ -591,11 +657,6 @@ confidentiels.
 
 Les propositions d'engagement sont adressées à la Direction, avec préavis du Conseil de faculté pour les maîtres
 d'enseignement et de recherche et du Décanat pour les maîtres assistants.
-
-414.11.1
-
-Université
-
 b) médecins-cadres
 Art. 54
 1
@@ -631,7 +692,7 @@ de la commission et les conditions de la confirmation.
 L'évaluation porte sur la qualité du dossier scientifique, la qualité de l'enseignement et l'intégration de l'intéressé dans
 l'institution.
 Art. 59
-Durée de l'engagement des assistants
+Durée de l'engagement des assistants 1
 1
 Les dispositions de l'article 65, 2ème alinéa, LUL As'appliquent aux postes d'assistants financés par le budget ordinaire de
 l'Université, ainsi qu'à ceux financés par des fonds externes mais spécifiquement destinés à la préparation d'une thèse de
@@ -639,9 +700,9 @@ doctorat.
 2
 
 A condition qu'il ait obtenu un doctorat à l'issue de son engagement comme assistant et que le projet de recherche proposé
-soit significativement différent du précédent, un assistant peut être engagé comme premier assistant à l'Université de
-Lausanne, quelle que soit la durée de son engagement antérieur, pour autant qu'il ait, en principe, effectué un séjour dans
-une autre université.
+soit significativement différent du précédent, un assistant peut être engagé comme premier assistant à l'Université, en
+principe, après une interruption incluant un séjour d'une année académique dans une autre université, quelle que soit la
+durée de son engagement antérieur.
 
 SECTION VI
 
@@ -662,6 +723,10 @@ pour décision.
 
 En cas de nécessité, la période probatoire peut être prolongée au maximum pour deux ans.
 
+414.11.1
+
+R. Université de Lausanne
+
 Art. 61
 Evaluation lors du renouvellement des fonctions
 1
@@ -673,25 +738,22 @@ règlement.
 La décision de renouvellement ou de non-renouvellement est prise par la Direction.
 
 Art. 62
-Cessation de fonction : obligation
+Cessation de fonction : obligation 1
 1
 Dans les cas de cessation de fonction d'un membre du corps enseignant, la faculté est tenue d'assurer le maintien de
 l'enseignement en cours et de veiller à l'administration des examens et d'autres épreuves telles que les soutenances de thèse,
 de façon que les étudiants ne subissent aucun préjudice.
 2
 
-L'enseignant démissionnaire est tenu d'administrer les examens de la session qui suit la fin de son enseignement.
-
+L'enseignant démissionnaire est tenu d'administrer les examens de la session qui suit la fin de son enseignement à titre
+gracieux.
 Art. 63
 Démission
 1
 La démission doit être en principe donnée pour la fin d'une année académique. La lettre officielle de démission est
 adressée à la Direction par la voie de service, six mois au plus tard avant la fin de l'activité.
 
-414.11.1
 SECTION VII
-
-R. Université de Lausanne
 
 DISPOSITIONS DIVERSES
 
@@ -741,59 +803,69 @@ SECTION I
 IMMATRICULATION
 
 Art. 66
-Principe
+Principe 1
 1
 L'immatriculation n'est possible que pour le début de l'année académique, sauf décision contraire de la Direction.
+2
+
+L'étudiant déjà immatriculé dans une Haute école ne peut s'immatriculer à l'Université, sauf dérogation accordée par la
+Direction.
 Art. 67
-Equivalence des titres
+Equivalence des titres 1
 1
-La Direction détermine l'équivalence des titres mentionnés à l'article 75, 1er alinéa, LUL Aet fixe les éventuelles exigences
-complémentaires, compte tenu des recommandations émanant des organes de coordination universitaires.
+La Direction détermine l'équivalence des titres mentionnés aux articles 73a, 74, 76 et 89a du présent règlement et fixe les
+éventuelles exigences complémentaires, compte tenu des recommandations émanant des organes de coordination
+universitaires.
 Art. 68
-Délais
+Délais 1
 1
-Les demandes d'immatriculation doivent être déposées auprès du Bureau des immatriculations et inscriptions dans les
+Les demandes d'immatriculation doivent être déposées auprès du Service des immatriculations et inscriptions dans les
 délais arrêtés par la Direction.
 2
 
-Les délais pour le paiement des taxes sont également fixés par la Direction.
+…
 
 3
 
 La Direction veille à ce que les étudiants soient informés suffisamment tôt des délais à observer.
 
-Art. 69
-Refus d'immatriculation
+414.11.1
+
+Université
+
+Art. 69 1
+
+…
+
+Art. 69a
+Immatriculation en cas d'études antérieures 1
 1
-L'immatriculation à l'Université est refusée si :
-a. l'étudiant a été éliminé ou exclu pour des motifs disciplinaires d'une autre Haute Ecole universitaire;
-b. l'étudiant a été immatriculé et inscrit dans une ou plusieurs Hautes Ecoles universitaires pendant six semestres
-sans que ce temps d'études ait été sanctionné par l'obtention de soixante crédits ECTS (« European Credits
-Transfer System ») dans un programme donné ou d'attestations certifiant de résultats équivalents;
-c. l'étudiant a été immatriculé et inscrit successivement dans deux facultés ou dans deux Hautes Ecoles
-universitaires sans y avoir obtenu un bachelor (baccalauréat universitaire) ou un titre jugé équivalent.
+L'étudiant qui a déjà effectué des études universitaires peut être admis à l'immatriculation en vue de l'obtention d'un
+bachelor (baccalauréat universitaire) ou dans un cursus proposé par l'Ecole de français langue étrangère pour autant qu'il ait
+obtenu, pendant ses six derniers semestres d'études universitaires, au moins soixante crédits ECTS ("European Credit
+Transfer and Accumulation System") dans un programme donné ou des attestations certifiant de résultats équivalents.
+2
+
+Demeurent réservées les conditions générales précisées aux articles 66, 67 et 68 du présent règlement.
+
+Art. 69b
+Refus d'immatriculation 1
+1
+L'étudiant qui a été exclu d'une autre Haute école universitaire pour des motifs disciplinaires ne peut s'immatriculer à
+l'Université.
+Art. 69c
+Candidats étrangers aux études de médecine 1
+1
+L'admission des candidats étrangers aux études de médecine fait l'objet d'un règlement spécifique.
 
 SECTION II
 Sous-section I
+Art. 70 1
 
 INSCRIPTION
 Dispositions générales
 
-Art. 70
-Connaissances linguistiques
-1
-Pour les cursus enseignés en français, la personne dont la langue maternelle n'est pas le français, et qui n'est pas titulaire
-d'une maturité fédérale ni d'un titre suisse jugé équivalent, doit, avant la confirmation de son inscription, réussir un examen
-de français, à moins qu'elle n'établisse d'une autre manière qu'elle possède des compétences linguistiques suffisantes dans
-cette langue. La liste des diplômes permettant d'être dispensé de l'examen de français est fixée par la Direction.
-2
-
-Pour les cursus enseignés dans d'autres langues, les facultés responsables fixent le niveau de connaissance nécessaire ainsi
-que les diplômes de langues requis.
-
-414.11.1
-
-Université
+…
 
 Art. 71
 Conditions particulières d'inscription et équivalences au sein des facultés
@@ -810,19 +882,18 @@ pas autorisé à s'inscrire dans la même orientation ou discipline à l'Univers
 Demeurent réservées les conventions interuniversitaires.
 
 Art. 72
-Changement de faculté
+Changement de faculté 1
 1
 L'étudiant qui désire changer de faculté doit remplir les conditions d'inscription et d'accès aux examens de sa nouvelle
 faculté.
 2
 
-Le changement de faculté ou de cursus est exclu lorsque l'une des conditions de l'article 69 du présent règlement appliqué
-par analogie est réalisée.
+Le changement de faculté ou de cursus est exclu lorsque l'une des conditions des articles 69a ou 69b du présent règlement
+appliquées par analogie est réalisée.
 3
 
-L'étudiant qui a été éliminé d'une faculté de l'Université ou d'une autre Haute école universitaire et qui est admis à
-s'inscrire dans une autre faculté ne bénéficie que d'une seule tentative à la première série d'examens, sous réserve du droit
-fédéral.
+L'étudiant qui a été exclu d'une faculté de l'Université ou d'une autre Haute école universitaire et qui est admis à s'inscrire
+dans une autre faculté ne bénéficie que d'une seule tentative à la première série d'examens.
 Art. 73
 Délais
 1
@@ -832,22 +903,46 @@ Direction.
 
 La Direction veille à ce que les étudiants en soient informés suffisamment tôt.
 
+Art. 73a
+Connaissances linguistiques 1
+1
+Pour les cursus de bachelor enseignés en français, la personne dont la langue maternelle n'est pas le français doit, avant la
+confirmation de son inscription, réussir un examen de français, à moins qu'elle n'établisse d'une autre manière qu'elle
+possède des compétences linguistiques suffisantes dans cette langue. La liste des diplômes permettant d'être dispensé de
+l'examen de français est fixée par la Direction.
+2
+
+Les titulaires d'un certificat de maturité suisse, d'un certificat de maturité cantonal reconnu sur le plan suisse (selon
+l'Ordonnance fédérale du 15 février 1995 sur la reconnaissance des certificats de maturité gymnasiale Aet le Règlement de
+la Conférence suisse des directeurs cantonaux de l'instruction publique (CDIP) du 16 janvier 1995 sur la reconnaissance des
+certificats de maturité gymnasiale B) ou d'un titre suisse jugé équivalant, sont dispensés de l'examen de français.
+
 Sous-section II
 
 Inscription en vue de l'obtention d'un bachelor (baccalauréat universitaire)
 
 Art. 74
-Inscription sur titre
+Inscription sur titre 1
 1
-Sous réserve des articles 69, 70, 71, 2ème alinéa, 72, 2ème alinéa et 77 à 81 du présent règlement, sont admises à
-l'inscription en vue de l'obtention d'un bachelor (baccalauréat universitaire) les personnes qui possèdent une maturité
-gymnasiale, un diplôme de fin d'études délivré par une Haute Ecole spécialisée (HES) ou un titre jugé équivalent.
+Sous réserve des articles 69a, 69b, 71, alinéa 2, 72, alinéa 2, 73a et 77 à 81 du présent règlement, sont admises à
+l'inscription en vue de l'obtention d'un bachelor les personnes qui possèdent un certificat de maturité suisse ou un certificat
+de maturité cantonal reconnu sur le plan suisse (selon l'Ordonnance fédérale du 15 février 1995 sur la reconnaissance des
+certificats de maturité gymnasiale Aet le Règlement de la Conférence suisse des directeurs cantonaux de l'instruction
+publique (CDIP) du 16 janvier 1995 sur la reconnaissance des certificats de maturité gymnasiale B) ou un titre jugé
+équivalent.
+
+414.11.1
+2
+
+R. Université de Lausanne
+
+Sont également admis les titulaires d'un bachelor d'une Haute école spécialisée ou d'une Haute école pédagogique.
+
 Art. 75
-Examen préalable d'admission
+Examen préalable d'admission 1
 1
-Sous réserve des articles 69, 71, 2ème alinéa, 72, 2ème alinéa et 77 à 81 du présent règlement, les personnes ayant réussi
-l'examen préalable d'admission organisé par une faculté sont admises à l'inscription en vue d'un bachelor (baccalauréat
-universitaire) de cette faculté.
+Sous réserve des articles 69a, 69b, 71, alinéa 2, 72, alinéa 2 et 77 à 81 du présent règlement, les personnes ayant réussi
+l'examen préalable d'admission organisé par une faculté sont admises à l'inscription en vue d'un bachelor de cette faculté.
 
 Sous-section III
 
@@ -878,22 +973,18 @@ ADMISSION SUR DOSSIER EN VUE DE L'OBTENTION D'UN BACHELOR (BACCALAURÉAT
 UNIVERSITAIRE)
 
 Art. 77
-Principe
+Principe 1
 1
-Sous réserve des articles 69, 71 et 72 du présent règlement, toute personne non titulaire d'un certificat de maturité, âgée
-d'au moins vingt-cinq ans au moment du début prévu des études, peut être immatriculée pour des études à l'Université si
-elle remplit les conditions énumérées à l'article 78 du présent règlement.
+Sous réserve des articles 69a, 69b, 71 et 72 du présent règlement, toute personne non titulaire d'un certificat de maturité,
+âgée d'au moins vingt-cinq ans au moment du début prévu des études, peut être immatriculée pour des études à l'Université
+si elle remplit les conditions énumérées à l'article 78 du présent règlement.
 2
 
 Sont exclus les candidats qui ont précédemment subi un échec définitif à l'examen préalable d'admission organisé, le cas
 échéant, par la faculté choisie.
 3
 
-Ces dispositions ne sont pas applicables aux études de pharmacie et de médecine.
-
-414.11.1
-
-R. Université de Lausanne
+…
 
 Art. 78
 Conditions administratives
@@ -901,16 +992,14 @@ Conditions administratives
 Peuvent déposer un dossier de candidature : les candidats de nationalité suisse, les ressortissants du Liechtenstein, les
 étrangers établis en Suisse (avec permis C), les autres étrangers domiciliés en Suisse au bénéfice d'un permis de travail
 suisse depuis trois ans au moins ainsi que les réfugiés politiques,
-– pour autant qu'ils remplissent en outre les conditions suivantes :
-a. disposer d'une formation professionnelle ou du secondaire supérieur certifiée;
-b. disposer d'une pratique professionnelle à plein temps subséquente équivalant à une durée de trois ans;
-c. constituer et déposer un dossier;
-d. franchir avec succès les différentes étapes de la procédure d'admission;
+pour autant qu'ils remplissent en outre les conditions suivantes :
+a. disposer d'une formation professionnelle ou du secondaire supérieur certifiée ;
+b. disposer d'une pratique professionnelle à plein temps subséquente équivalant à une durée de trois ans ;
+c. constituer et déposer un dossier ;
+d. franchir avec succès les différentes étapes de la procédure d'admission ;
 e. remplir les formalités administratives d'immatriculation.
 2
-
 Les dossiers de candidats remplissant ces conditions administratives sont transmis à la faculté concernée par la Direction.
-
 Art. 79
 Commission d'admission
 1
@@ -943,6 +1032,11 @@ A l'issue de cet entretien, la commission transmet au Décanat son préavis moti
 En cas d'acceptation, la commission d'admission peut proposer de subordonner l'admission à la réussite d'un examen
 d'admission ad hoc, comportant tout ou partie de l'examen d'admission à la faculté. Chaque épreuve imposée doit être
 réussie indépendamment des autres.
+
+414.11.1
+
+Université
+
 Art. 81
 Décision
 1
@@ -964,10 +1058,14 @@ Art. 82
 Exclusion de la faculté
 1
 Est exclu de la faculté :
-a. l'étudiant qui a subi un échec définitif selon les modalités du règlement de la faculté concernée;
-b. l'étudiant qui ne se présente pas aux examens ou qui ne termine pas ses études dans les délais fixés par le
+a.
+b.
+
+l'étudiant qui a subi un échec définitif selon les modalités du règlement de la faculté concernée ;
+l'étudiant qui ne se présente pas aux examens ou qui ne termine pas ses études dans les délais fixés par le
 règlement de la faculté concernée. L'exclusion ne peut être prononcée que si l'étudiant en a été préalablement
 averti par la faculté concernée.
+
 Art. 83
 Renvoi
 1
@@ -978,41 +1076,96 @@ Art. 84
 Exmatriculation
 1
 La Direction exmatricule d'office :
-a. l'étudiant qui quitte l'Université;
-b. l'étudiant qui n'est pas ou plus inscrit au sein d'une faculté;
-c. l'étudiant qui ne s'acquitte pas de ses taxes universitaires;
-d. l'étudiant qui est exclu pour motif disciplinaire.
-
-414.11.1
-
-Université
+a.
+b.
+c.
+d.
 
 SECTION V
+
+l'étudiant qui quitte l'Université ;
+l'étudiant qui n'est pas ou plus inscrit au sein d'une faculté ;
+l'étudiant qui ne s'acquitte pas de ses taxes universitaires ;
+l'étudiant qui est exclu pour motif disciplinaire.
 
 DISPOSITIONS DIVERSES
 
 Art. 85
-Congés
+Congés 1
 1
-Un congé d'un semestre ou d'une année peut être accordé pour les motifs suivants :
-a. fréquentation de cours en dehors de programmes de mobilité dans une autre Haute Ecole universitaire suisse ou
-étrangère;
-b. accomplissement d'un stage pratique en rapport direct avec les études;
-c. préparation d'examens;
-d. accomplissement d'un service militaire ou civil;
-e. grossesse, maternité ou raison médicale dûment attestée.
+Le congé est une période d'un ou deux semestres pendant laquelle l'étudiant ne suit aucun enseignement à l'Université de
+Lausanne.
 2
 
-Le congé est renouvelable aux conditions fixées par la Direction.
+…
 
 3
 
-Pendant le congé, l'étudiant reste immatriculé et inscrit. A ce titre, il est astreint au paiement des taxes universitaires.
+…
 
-Art. 86
-Taxes universitaires
+Art. 85a
+Formes du congé 1
 1
-Le Conseil d'Etat fixe les taxes d'inscription aux cours A. Les autres taxes sont fixées par la Direction.
+Le congé peut être complet ou restreint. Le Décanat de la faculté auprès de laquelle l'étudiant est inscrit décide de la
+forme du congé.
+Art. 85b
+Motifs de congé 1
+1
+Le congé peut être accordé pour les motifs suivants :
+a.
+b.
+c.
+d.
+e.
+f.
+
+fréquentation de cours dans une autre Haute école suisse ou étrangère, en dehors d'un programme de mobilité ;
+accomplissement d'un stage pratique ;
+préparation d'un examen ;
+engagement particulier au service de la communauté universitaire ;
+accomplissement d'un service militaire ou civil ;
+grossesse, maternité ou raison médicale dûment attestée.
+
+Art. 85c
+Octroi et renouvellement du congé 1
+1
+L'étudiant dépose une demande écrite auprès du Décanat de sa faculté d'inscription dans les délais arrêtés par la Direction.
+2
+
+Le Décanat statue sur la demande et sur la forme du congé.
+
+3
+
+Le congé est renouvelable aux conditions fixées par la Direction.
+
+Art. 85d
+Statut de l'étudiant en congé 1
+1
+L'étudiant en congé reste immatriculé et inscrit. Il est astreint au paiement d'une taxe d'inscription aux cours réduite et de
+la taxe semestrielle.
+
+414.11.1
+
+R. Université de Lausanne
+
+Art. 85e
+Acquisition de crédits ECTS, comptabilisation des semestres dans la durée des études 1
+1
+L'étudiant au bénéfice d'un congé complet ne peut acquérir aucun crédit ECTS. Le ou les semestres de congé ne sont pas
+comptabilisés dans la durée des études.
+2
+
+L'étudiant au bénéfice d'un congé restreint peut se présenter à des examens et acquérir des crédits ECTS. Il doit se
+présenter aux examens obligatoires. Le ou les semestres de congé restreints sont comptabilisés dans la durée des études.
+Art. 86
+Taxes universitaires 1
+1
+Le Conseil d'Etat fixe les taxes d'immatriculation, d'inscription aux cours et aux examens perçues par l'Université A. Les
+autres taxes sont fixées par la Direction.
+2
+
+Les délais pour le paiement des taxes sont fixés par la Direction.
+
 Art. 87
 Bourses, prêts
 1
@@ -1032,6 +1185,12 @@ Chapitre II
 
 Doctorants
 
+Art. 89a
+Conditions d'admission 1
+1
+Sont admises à l'inscription en vue de l'obtention d'un doctorat les personnes qui possèdent un master délivré par une
+université suisse ou un grade jugé équivalent par la Direction. Des dérogations sont possibles par décision de la Direction.
+Les conditions supplémentaires à remplir sont fixées par la Direction ainsi que dans les règlements de faculté.
 Art. 90
 Candidat au doctorat
 1
@@ -1087,7 +1246,7 @@ L'autorité disciplinaire instruit l'enquête elle-même ou en charge un enquêt
 
 414.11.1
 
-R. Université de Lausanne
+Université
 
 Art. 94
 Audition
@@ -1174,18 +1333,21 @@ Le règlement général du 9 mars 1994 de l'Université de Lausanne est abrogé.
 Art. 104
 Mise en vigueur
 1
-Le Département de la formation et de la jeunesse est chargé de l'exécution du présent règlement qui entre en vigueur le
-1er avril 2005.
+Le Département de la formation et de la jeunesse Aest chargé de l'exécution du présent règlement qui entre en vigueur
+le 1er avril 2005.
 
 Tableau des modifications ( RLUL )
 
 414.11.1
 
 en vigueur
-Etat au 01.04.2005
+Etat au 01.08.2011
 
 Règlement d'application de la loi du 6 juillet 2004 sur l'Université de
 Lausanne (RLUL)
+
+414.11.1-01
+
 du 06.04.2005
 
 (RA/FAO 15.04.2005)
@@ -1193,6 +1355,179 @@ du 06.04.2005
 ev le 01.04.2005
 
 (RA/FAO 15.04.2005)
+
+modif. en
+
+(RA/FAO 26.08.2011)
+
+ev le 01.08.2011
+
+(RA/FAO 26.08.2011)
+
+bloc le 17.08.2011
+Actes liés
+Art.
+4
+4a
+7
+9
+10
+12
+15a
+15b
+27a
+35
+46
+46
+48
+48
+59
+62
+66
+67
+68
+68
+69
+69a
+69b
+69c
+70
+72
+73a
+74
+74
+75
+77
+77
+85
+85
+85a
+85b
+85c
+85d
+85e
+86
+86
+89a
+
+Alinéa(s)
+
+1e
+1-3
+1
+
+2
+1-2
+2bis
+1-3
+4
+2
+2
+2
+1
+1
+2
+
+2-3
+1
+2
+1
+1
+3
+1
+2-3
+
+1
+2
+
+En vigueur le
+
+Etat
+Abrogation
+Introduction
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+Modification
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Modification
+Modification
+Abrogation
+Abrogation
+Introduction
+Introduction
+Introduction
+Abrogation
+Modification
+Introduction
+Modification
+Introduction
+Modification
+Modification
+Abrogation
+Modification
+Abrogation
+Introduction
+Introduction
+Introduction
+Introduction
+Introduction
+Modification
+Introduction
+Introduction
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
 
 414.11.1
 
@@ -1207,6 +1542,7 @@ Lausanne (RLUL)
 du 06.04.2005
 Préambule
 Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne ( RSV 414.11)
+Comm. B : Actuellement Département de l'intérieur
 
 Art. 1
 
@@ -1220,31 +1556,39 @@ lien vers article
 
 Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne ( RSV 414.11)
 
+Art. 4a
+
+lien vers article
+
+Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne (RSV 414.11)
+
 Art. 24
 
 lien vers article
 
-Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne ( RSV 414.11)
+Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne (RSV 414.11)
 
 Art. 31
 
 lien vers article
 
-Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne ( RSV 414.11)
+Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne (RSV 414.11)
 Comm. B : Règlement du 06.04.2005 d'application des dispositions ﬁnancières de la loi du 06.07.2007 sur
-l'Université de Lausanne ( RSV 414.11.3)
+l'Université de Lausanne (RSV 414.11.3)
 
 Art. 33
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 
 Art. 44
 
 lien vers article
 
-Comm. A : Règlement du 03.03.2000 sur les médecins-cadres (RSV 811.13.1)
+Comm. A : Règlement du 09.01.2008 sur les médecins chefs de département, les médecins chefs de
+service, les médecins cadres, les médecins agréés et médecins hospitaliers du CHUV (
+RSV 811.13.1)
 
 Art. 54
 
@@ -1256,19 +1600,32 @@ Art. 59
 
 lien vers article
 
-Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne ( RSV 414.11)
+Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne (RSV 414.11)
 
-Art. 67
+Art. 73a
 
 lien vers article
 
-Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne ( RSV 414.11)
+Comm. A : Ordonnance du 15.02.1995 sur la reconnaissance des certiﬁcats de maturité gymnasiale
+(RS 413.11)
+Comm. B : Règlement du 16.01.1995 sur la reconnaissance des certiﬁcats de maturité gymnasiale (FAO
+1995, p.3829)
+
+Art. 74
+
+lien vers article
+
+Comm. A : Ordonnance du 15.02.1995 sur la reconnaissance des certiﬁcats de maturité gymnasiale
+(RS 413.11)
+Comm. B : Règlement du 16.01.1995 sur la reconnaissance des certiﬁcats de maturité gymnasiale (FAO
+1995, p.3829)
 
 Art. 86
 
 lien vers article
 
-Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne ( RSV 414.11)
+Comm. A : Règlement du 15.06.2011 sur les taxes d'immatriculation, d'inscription aux cours et aux
+examens perçues par l'Université de Lausanne (RSV 414.11.1.2)
 
 Art. 87
 
@@ -1287,3 +1644,9 @@ Art. 102
 lien vers article
 
 Comm. A : Loi du 06.07.2004 sur l'Université de Lausanne ( RSV 414.11)
+
+Art. 104
+
+lien vers article
+
+Comm. A : Actuellement Département de l'intérieur
