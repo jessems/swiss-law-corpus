@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.411"
 title: "Gesetz über die Berner Fachhochschule"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/114536/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/114542/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21062"
 format: "pdf"
 ---
@@ -61,22 +61,31 @@ intermédiaires reconnues.
 
 2 La structure et la durée des études sont conformes aux directives nationales et internationales
 
-reconnues. Les études sanctionnées par le diplôme durent au moins trois ans lorsqu'elles sont suivies à
-plein temps.
+reconnues. [Teneur du 3. 6. 2010]
 3 Les prestations des étudiants et des étudiantes sont certifiées de manière transparente.
+4 Les règlements d'études peuvent limiter la durée des études dans les différentes filières ou parties de
 
-Art. 3
-Diplômes et attestations
-La Haute école spécialisée bernoise décerne des diplômes pour les études sanctionnées par le diplôme
-et pour les études postgrades et délivre des certificats pour les cours postgrades ainsi que d'autres
-attestations.
+formation. Ils contiennent des dispositions autorisant la prolongation des délais pour de justes motifs.
+[Introduit le 3. 6. 2010]
+5 Ils peuvent prévoir l'exclusion de la filière suivie en cas de dépassement de délai sans juste motif.
+
+[Introduit le 3. 6. 2010]
+
+Art. 3 [Teneur du 3. 6. 2010]
+Attestations [Teneur du 3. 6. 2010]
+1 La Haute école spécialisée bernoise délivre les titres de bachelor et de master, des diplômes, des
+
+certificats et d'autres attestations.
+2 Elle retire les titres, diplômes, certificats ou d'autres attestations délivrés par erreur ou acquis
+
+frauduleusement.
 2. Tâches de la Haute école spécialisée bernoise
+
 Art. 4
 Tâches fondamentales
 1 Avec les filières d'études qu'elle propose, ses activités de recherche et de développement ainsi que ses
 
 prestations de service, la Haute école spécialisée bernoise développe le niveau de la formation et donc la
-
 création de valeur ajoutée dans le canton.
 2 Dans le cadre de filières d'études axées sur la pratique, elle dispense un enseignement préparant à
 
@@ -87,13 +96,15 @@ de méthodes scientifiques ou appellent une capacité de création artistique.
 rendent notamment aptes à
 a
 
-développer et appliquer, de manière autonome ou en groupe, des méthodes permettant de
-résoudre les problèmes qui se posent dans leur activité professionnelle;
+développer et appliquer, de manière autonome ou en groupe, des méthodes permettant la
+résolution de problèmes ou l'innovation artistique dans le cadre de leur activité professionnelle;
+[Teneur du 3. 6. 2010]
 
 b
 
 exercer une activité professionnelle en tenant compte des connaissances et des développements
-les plus récents de la science et de la pratique;
+les plus récents de la science et de la pratique ou sur la base d'un profil artistique autonome;
+[Teneur du 3. 6. 2010]
 
 c
 
@@ -109,12 +120,16 @@ assumer des responsabilités sociales et à s'engager pour la sauvegarde de l'en
 des bases naturelles de la vie humaine.
 
 4 Elle complète ses filières d'études par des cours de formation continue [Teneur du 8. 9. 2004] .
-5 Elle peut proposer des cours de préparation à ses filières d’études. [Teneur du 27. 3. 2007]
+5 Elle peut proposer des cours de préparation à ses filières d'études et, sur mandat du canton, des filières
+
+de formation de la formation professionnelle supérieure. [Teneur du 3. 6. 2010]
 6 Elle conduit des travaux de recherche appliquée et de développement. Elle assure ainsi le lien entre les
 
 milieux scientifiques et la pratique et intègre les résultats à l'enseignement. [Anciens alinéas 5 et 6]
 7 Elle fournit des prestations de services à des tiers. [Anciens alinéas 5 et 6]
+8 Elle encourage le transfert de connaissances et d'innovation et apporte une contribution efficace au
 
+développement durable. [Introduit le 3. 6. 2010]
 Art. 5
 Collaboration
 1 La Haute école spécialisée bernoise collabore avec des tiers, notamment
@@ -130,7 +145,7 @@ science, de la recherche, des arts et de la culture, du travail social et de la 
 
 c
 
-avec l'Université de Berne et avec les institutions de formation du personnel enseignant,
+avec l'Université de Berne et la Haute école pédagogique, [Teneur du 3. 6. 2010]
 
 d
 
@@ -154,6 +169,7 @@ Coordination
 La Haute école spécialisée bernoise coordonne ses offres dans l'enseignement, la recherche et le
 développement ainsi que ses prestations de services en s'associant aux efforts de coordination et de
 répartition des tâches menés à l'échelle cantonale, suisse et internationale.
+
 Art. 7
 Evaluation et développement de la qualité
 1 La Haute école spécialisée bernoise évalue l'effet de ses prestations et de ses processus de travail.
@@ -162,7 +178,6 @@ Evaluation et développement de la qualité
 Haute école spécialisée bernoise.
 Art. 8
 Rapports avec le public
-
 La Haute école spécialisée bernoise informe régulièrement le public de ses activités.
 Art. 9
 Statuts, charte, règlements
@@ -244,7 +259,9 @@ Art. 15
 Langues d'enseignement
 1 L'enseignement est dispensé en allemand ou en français.
 2 Des cours peuvent également être donnés dans d'autres langues.
-3 Les statuts peuvent contenir d'autres dispositions concernant les langues d'enseignement.
+3 Les règlements d'études peuvent contenir d'autres dispositions concernant les langues d'enseignement.
+
+[Teneur du 3. 6. 2010]
 
 Art. 16
 Institutions sociales ou culturelles
@@ -261,16 +278,18 @@ difficultés liées à leurs études ou à leur activité d’enseignement. [Ten
 3.2 Collaborateurs et collaboratrices
 3.2.1 Dispositions générales
 Art. 18
-Législation sur le personnel, traitement, engagement
+Législation sur le personnel, traitements, engagement [Teneur du 3. 6. 2010]
 1 Le statut du personnel de la Haute école spécialisée bernoise est régi par la législation sur le statut
 
 général de la fonction publique si la présente loi ou ses textes d'application ne fixent pas de dispositions
 particulières en la matière
 2 Le Conseil-exécutif règle par voie d'ordonnance les modalités de détail concernant les traitements et
 
-l'engagement ainsi que les compétences. Pour les membres du corps enseignant et pour les assistants et
-les assistantes, il peut prévoir des termes et des délais de résiliation dérogeant à la législation sur le
-personnel.
+l'engagement ainsi que les compétences. Pour les enseignants et les enseignantes ainsi que pour les
+assistants et les assistantes, il peut prévoir des réglementations dérogeant à la législation sur le
+personnel; cela vaut pour la durée des rapports de travail, le montant du traitement dans le cadre des
+plafonds légaux, les termes et les délais de résiliation des rapports de travail ainsi que les conséquences
+de cette résiliation. [Teneur du 3. 6. 2010]
 Art. 19
 Activités annexes
 1 Les activités annexes exercées par des collaborateurs et des collaboratrices ne doivent pas nuire à
@@ -298,7 +317,6 @@ Qualifications
 
 et posséder les aptitudes didactiques et méthodologiques requises. L'enseignement spécialisé requiert en
 outre une expérience professionnelle de plusieurs années.
-
 2 Lorsqu'un enseignant ou une enseignante manque d'aptitudes didactiques et méthodologiques, il ou elle
 
 est astreinte à suivre une formation continue [Teneur du 8. 9. 2004] correspondante.
@@ -317,10 +335,10 @@ souhaitent se consacrer à une activité de recherche ou de formation.
 
 de l'enseignante concernée est réduit de dix pour cent. Le montant de la réduction sert à financer les
 remplacements.
-3 Si l'enseignant ou l'enseignante quitte le service du canton dans les deux années qui suivent le congé, il
+3 Si l'enseignant ou l'enseignante quitte le service du canton pendant le congé ou dans les deux années
 
-ou elle est tenue de rembourser la totalité ou une partie du traitement perçu pendant le congé. La date du
-départ détermine l'étendue du remboursement.
+qui suivent le congé, il ou elle doit rembourser la totalité ou une partie du traitement perçu pendant le
+congé; la date du départ détermine l'étendue du remboursement. [Teneur du 3. 6. 2010]
 4 Le Conseil-exécutif règle les modalités de détail, notamment concernant l'octroi des congés de
 
 recherche ou de formation et de l'étendue du remboursement par voie d'ordonnance.
@@ -345,43 +363,34 @@ développement ainsi qu'aux prestations de services.
 
 3.3 Etudiants et étudiantes
 Art. 25
-Admission
-1 Ont accès aux études de la Haute école spécialisée bernoise toutes les personnes qui
+Admission aux études [Teneur du 3. 6. 2010]
 
-a
+1 L'admission aux études est régie par le droit fédéral. Les restrictions d'admission sont réservées.
 
-ont suivi une formation de base dans une profession ayant un lien avec les études choisies et
-possèdent une maturité professionnelle reconnue par la Confédération;
+[Teneur du 3. 6. 2010]
+2 Toute personne exclue définitivement d'une filière d'études dans une autre haute école spécialisée suite
 
-b
+à un échec à des contrôles de connaissances n'est pas admise à cette filière d'études à la Haute école
+spécialisée bernoise. Le Conseil-exécutif peut prévoir des exceptions par voie d'ordonnance. [Teneur du 3.
+6. 2010]
+3 Au surplus, les modalités d'admission sont fixées dans des règlements édictés par le conseil de l'école.
 
-possèdent une maturité gymnasiale reconnue par la Confédération et disposent, dans le
-domaine correspondant aux études choisies, d'une expérience professionnelle d'une année au
-minimum acquise dans des conditions réglementées et sanctionnée par une qualification;
+[Teneur du 3. 6. 2010]
+4 ... [Abrogé le 3. 6. 2010]
 
-c
-
-ont suivi une formation préalable et disposent d'une expérience professionnelle reconnues
-équivalentes ou
-
-d
-
-ont réussi un examen d'admission correspondant aux exigences de la maturité professionnelle.
-
-2 Des conditions supplémentaires peuvent être imposées pour l'admission dans des filières exigeant des
-
-aptitudes ou une expérience professionnelle spécifiques.
-3 Les étudiants et les étudiantes issus de formations du degré tertiaire ne faisant pas partie des hautes
-
-écoles peuvent être admis, leur formation préalable étant dûment prise en compte.
-4 Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance. La Haute école spécialisée
-
-bernoise définit les conditions d'accès à ses cours de formation continue [Teneur du 8. 9. 2004] .
+Art. 25a [Introduit le 3. 6. 2010]
+Admission aux offres de formation continue
+La Haute école spécialisée bernoise règle les modalités d'admission à ses offres de formation continue
+dans des règlements de formation continue.
+Art. 25b [Introduit le 3. 6. 2010]
+Procédure
+Les statuts régissent la procédure d'inscription et d'immatriculation ainsi que la procédure
+d'exmatriculation.
 Art. 26
 Restrictions d'admission
-1 Sur proposition du conseil de l'école, le Conseil-exécutif peut fixer des restrictions d'admission pour
+1 Sur proposition du conseil de l'école, le Conseil-exécutif peut fixer des restrictions d'admission pour des
 
-certains départements ou certaines filières d'études.
+départements, des filières d'études et des domaines de spécialité. [Teneur du 3. 6. 2010]
 2 La fixation de restrictions d'admission présuppose que
 
 a
@@ -390,7 +399,8 @@ la Haute école spécialisée bernoise ait pris les dispositions propres à évi
 
 b
 
-les moyens financiers du canton ne permettent pas d'améliorer la capacité d'accueil et que
+les ressources dont disposent le canton et la Haute école spécialisée bernoise ne permettent pas
+d'améliorer la capacité d'accueil et que [Teneur du 3. 6. 2010]
 
 c
 
@@ -408,6 +418,14 @@ avant ou après l'admission.
 procédure d'aptitude organisée avant l'admission.
 7 Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance.
 
+Art. 26a [Introduit le 3. 6. 2010]
+Candidats et candidates étrangers
+1 En cas de restrictions d'admission, des conditions d'admission particulières peuvent être fixées pour les
+
+candidats et les candidates étrangers non titulaires d'un permis d'établissement, notamment en ce qui
+concerne le domicile, le statut d'étranger et le titre de fin d'études requis.
+2 Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance.
+
 Art. 27
 Association des étudiants et des étudiantes
 1 Les étudiants et les étudiantes de la Haute école spécialisée bernoise immatriculés forment l'Association
@@ -417,6 +435,7 @@ recteur ou la rectrice.
 2 L'Association des étudiants et des étudiantes est une corporation de droit public dotée de la personnalité
 
 juridique.
+
 Art. 28
 Tâches, financement
 1 L'Association des étudiants et des étudiantes représente les étudiants et les étudiantes et défend leurs
@@ -511,79 +530,78 @@ d
 
 d'un représentant ou d'une représentante des étudiants et des étudiantes.
 
-3 Le Conseil-exécutif nomme les membres et le président ou la présidente du conseil de l'école pour une
+3 Le Conseil-exécutif désigne [Teneur du 3. 6. 2010] les membres et le président ou la présidente du
 
-période de fonction de quatre ans. Les domaines de spécialité de la Haute école spécialisée bernoise
-doivent être représentés de manière appropriée par les personnalités choisies. Le mandat peut être
-renouvelé deux fois. Les enseignants et les enseignantes ainsi que les étudiants et les étudiantes
-délèguent la personne de leur choix pour les représenter.
+conseil de l'école pour une période de fonction de quatre ans. Les domaines de spécialité de la Haute
+école spécialisée bernoise doivent être représentés de manière appropriée par les personnalités choisies.
+Le mandat peut être renouvelé deux fois. Les enseignants et les enseignantes ainsi que les étudiants et
+les étudiantes délèguent la personne de leur choix pour les représenter.
 4 Un représentant ou une représentante de la direction de la Haute école spécialisée et un représentant
 
-ou une représentante de la Direction de l’instruction publique participent aux séances du conseil de l’école
+ou une représentante de la Direction de l'instruction publique participent aux séances du conseil de l'école
 avec voix consultative. [Teneur du 8. 9. 2004]
 Art. 33
 Compétences
-1 Le conseil de l'école
+1 Le conseil de l'école [Alinéa 1 selon teneur du 3. 6. 2010]
 
 a
 
-édicte les statuts;
+décide la création et la suppression de départements;
 
 b
 
-arrête la charte;
+édicte les statuts;
 
 c
 
-élabore un catalogue d'objectifs (portfolio) avec la Direction de l'instruction publique;
+arrête la charte;
 
 d
 
-arrête la stratégie de la Haute école spécialisée bernoise en fonction des objectifs et des
-directives du Conseil-exécutif;
+répond de l'accomplissement du mandat de prestations envers le Conseil-exécutif;
 
 e
 
-conclut la convention de prestations avec la Direction de l'instruction publique;
+arrête la stratégie de la Haute école spécialisée bernoise en fonction du mandat de prestations
+du Conseil-exécutif;
 
 f
 
-arrête le budget de la Haute école spécialisée bernoise dans le cadre des directives cantonales;
+arrête le plan de développement et le plan financier;
 
 g
 
-répond du respect du budget envers la Direction de l'instruction publique;
+arrête le rapport de gestion;
 
 h
 
-arrête le plan intégré «mission - financement» de la Haute école spécialisée bernoise dans le
-cadre des directives cantonales;
+arrête les autres rapports visés à l'article 46;
 
 i
 
-adopte le rapport de gestion à l'intention de la Direction de l'instruction publique;
+engage le recteur ou la rectrice;
 
 k
 
-adopte le rapport sur l'exécution de la convention de prestations à l'intention de la Direction de
-l'instruction publique;
+engage les responsables de département;
 
 l
 
-engage le recteur ou la rectrice; [Teneur du 2. 4. 2008]
+édicte les règlements concernant la Haute école spécialisée bernoise dans son ensemble,
+notamment dans les domaines des finances et de l'organisation;
 
-m engage les responsables de département; [Teneur du 2. 4. 2008]
+m approuve les statuts de l'Association des étudiants et des étudiantes;
 n
 
-édicte les règlements d'études et d'examens;
+édicte les règlements d'études;
 
 o
 
-adopte le concept de développement de la qualité;
+édicte les règlements de formation continue;
 
 p
 
-approuve le règlement de la direction de l'école.
+adopte le concept de développement de la qualité.
 
 2 Il accomplit les autres tâches qui lui sont assignées par la législation sur la Haute école spécialisée
 
@@ -598,7 +616,7 @@ Art. 35
 1 Le recteur ou la rectrice s'occupe de la direction opérationnelle de la Haute école spécialisée bernoise. Il
 
 ou elle répond de la gestion de l'école envers le conseil de l'école.
-2 Le recteur ou la rectrice accomplit notamment les tâches suivantes:
+2 Le recteur ou la rectrice accomplit en particulier les tâches suivantes: [Teneur du 3. 6. 2010]
 
 a
 
@@ -610,7 +628,7 @@ présider la direction de l'école;
 
 c
 
-diriger les services centraux de l'école;
+diriger le rectorat [Teneur du 3. 6. 2010] de l'école;
 
 d
 
@@ -626,7 +644,7 @@ assumer la responsabilité de l'administration du personnel de l'école;
 
 g
 
-agir en qualité d’autorité compétente en matière d’admission; [Teneur du 8. 9. 2004]
+agir en qualité d'autorité compétente en matière d'admission; [Teneur du 8. 9. 2004]
 
 h
 
@@ -638,7 +656,7 @@ ne sont du ressort d'aucun autre organe. [Ancienne lettre g]
 4.2.3 Direction de l'école
 Art. 36
 1 La direction de l'école se compose du recteur ou de la rectrice et des responsables de département.
-2 La direction de l'école est notamment chargée de
+2 Elle est en particulier chargée de [Teneur du 3. 6. 2010]
 
 a
 
@@ -647,12 +665,12 @@ bernoise;
 
 b
 
-coordonner les filières d'études sanctionnées par le diplôme, la formation continue [Teneur du 8.
-9. 2004], la recherche appliquée et le développement ainsi que les prestations de services;
+coordonner les filières d'études, la formation continue, la recherche appliquée et le
+développement ainsi que les prestations de services; [Teneur du 3. 6. 2010]
 
 c
 
-répartir les ressources financières cantonales affectées au mandat de prestations élargi;
+... [Abrogée le 3. 6. 2010]
 
 d
 
@@ -714,7 +732,6 @@ spécialisée bernoise.
 
 4.5 Institutions de formation rattachées
 Art. 43
-
 1 Les institutions de formation qui ne sont ni gérées par le canton, ni financées selon la présente loi et qui
 
 accomplissent les tâches d'une haute école spécialisée peuvent être rattachées à la Haute école
@@ -751,6 +768,7 @@ Législation sur les finances
 Les finances de la Haute école spécialisée bernoise sont régies par la législation sur le pilotage des
 finances et des prestations, sauf dispositions particulières de la présente loi.
 Art. 48
+
 Compte spécial
 1 La Haute école spécialisée bernoise tient un compte spécial.
 2 Le Grand Conseil déclare le plan intégré «mission -financement» obligatoire pour une ou plusieurs
@@ -769,16 +787,15 @@ Gestion des postes
 Dans le cadre des moyens mis à sa disposition, la Haute école spécialisée bernoise gère les postes de
 ses collaborateurs et collaboratrices selon un système qui lui est propre.
 Art. 51
-
 Accords sur la participation au financement des hautes écoles
 Le Conseil-exécutif conclut avec d'autres cantons des accords sur la participation au financement des
 hautes écoles.
 Art. 52
-Taxes et émoluments [Teneur du 8. 9. 2004]
-1 La Haute école spécialisée bernoise prélève des taxes pour les études sanctionnées par le diplôme
+Taxes [Teneur du 3. 6. 2010]
+1 La Haute école spécialisée bernoise prélève des taxes pour les études qu'elle organise. Le montant des
 
-qu'elle organise. Le montant des taxes d'études est de 500 à 1000 francs par semestre. Le montant des
-taxes d'examens est de 150 à 500 francs.
+taxes d'études se situe entre 500 et 1000 francs par semestre. Le montant des taxes d'examen est de 150
+à 500 francs. [Teneur du 3. 6. 2010]
 2 Les étudiants et les étudiantes qui suivent des cours complémentaires préalables à l'admission dans la
 
 filière d'études choisie s'acquittent d'une taxe de 2000 à 4000 francs par semestre.
@@ -790,15 +807,25 @@ marché.
 4 Elle prélève des taxes pour les cours de préparation. Ceux-ci couvrent au plus 50 pour cent des coûts
 
 totaux. [Teneur du 27. 3. 2007]
-5 Elle prélève des taxes pour les prestations de services de droit public qu'elle fournit. En règle générale,
+5 Des taxes couvrant les coûts peuvent, dans le respect des traités et accords internationaux, être
 
-les émoluments [Teneur du 8. 9. 2004] doivent couvrir les coûts et s'aligner sur les tarifs du marché.
-[Anciens alinéas 4 et 5]
-6 Le Conseil-exécutif règle les modalités de détail par voie d'ordonnance. Il peut déléguer à la Direction
+prélevées pour les étudiants et étudiantes étrangers non titulaires d'un permis d'établissement. [Teneur du
+3. 6. 2010]
+6 La Haute école spécialisée bernoise prélève des taxes auprès des auditeurs et auditrices. Ces taxes
 
-de l'instruction publique la compétence d'approuver les tarifs des prestations de service de droit public.
-[Anciens alinéas 4 et 5]
+s'élèvent au maximum à 150 francs par heure de cours hebdomadaire sur un semestre et à 1200 francs
+au maximum par semestre. [Teneur du 3. 6. 2010]
+7 Le Conseil-exécutif règle les taxes par voie d'ordonnance. Il peut déléguer partiellement ou totalement
 
+cette compétence à la Direction de l'instruction publique. [Introduit le 3. 6. 2010]
+Art. 52a [Introduit le 3. 6. 2010]
+Taxes pour les prestations de services de droit public
+1 La Haute école spécialisée bernoise prélève des taxes pour les prestations de services de droit public
+
+qu'elle fournit. En principe, les taxes doivent couvrir les coûts et s'aligner sur les tarifs du marché.
+2 Le Conseil-exécutif règle les taxes par voie d'ordonnance. Il peut déléguer partiellement ou totalement
+
+cette compétence à la Direction de l'instruction publique ou au conseil de l'école.
 Art. 53 [Teneur du 8. 9. 2004]
 Taxes pour les institutions sociales et culturelles
 1 La Haute école spécialisée bernoise peut prélever une taxe annuelle auprès de ses membres pour
@@ -833,39 +860,35 @@ l'engagement de collaborateurs ou de collaboratrices à la Haute école spécial
 
 gère dans le cadre d'une comptabilité propre. Les frais liés à l'administration de ces contributions sont
 couverts en premier lieu par les intérêts qu'elles rapportent.
-Art. 55
+Art. 55 [Teneur du 3. 6. 2010]
 Legs et fondations non autonomes
-1 Les legs et les fondations non autonomes au sens de la loi du 26 mars 2002 sur le pilotage des finances
+1 Les legs et les fondations non autonomes sont des patrimoines de la Haute école spécialisée bernoise
 
-et des prestations (LFP) [RSB 620.0] dont bénéficie la Haute école spécialisée bernoise font partie
-intégrante de son patrimoine.
-2 Il appartient au recteur ou à la rectrice d’accepter les legs et les fondations qui sont à l’avantage de la
+sans personnalité juridique que des particuliers lui ont cédés, volontairement et pour une affectation
+déterminée.
+2 Il appartient au recteur ou à la rectrice d'accepter ces legs et fondations.
+3 La Direction de l'instruction publique peut, sur proposition du recteur ou de la rectrice, joindre à d'autres
 
-Haute école spécialisée bernoise. [Teneur du 8. 9. 2004]
+legs ou fondations non autonomes ayant respectivement une affectation ou un but semblables les legs ou
+les fondations non autonomes qui n'ont plus d'objet ou dont le but ne peut plus être convenablement
+poursuivi.
+4 Elle peut, sur proposition du recteur ou de la rectrice, modifier ou compléter l'affectation de legs ou le but
+
+de fondations non autonomes lorsqu'il est impossible de procéder à une fusion conformément à l'alinéa 3.
 6. Autorités cantonales
-
-Art. 56
+Art. 56 [Teneur du 3. 6. 2010]
 Grand Conseil
-Le Grand Conseil
-a
+1 Le Grand Conseil exerce la haute surveillance.
+2 Il prend connaissance du rapport de gestion de la Haute école spécialisée bernoise et accomplit les
 
-arrête la création et la suppression de départements;
-
-b
-
-approuve les traités intercantonaux conformément aux dispositions de la Constitution cantonale;
-
-c
-
-prend connaissance du rapport de gestion.
-
+autres tâches qui lui sont assignées par la présente loi.
 Art. 57
 Conseil-exécutif
 1 Le Conseil-exécutif
 
 a
 
-approuve les statuts;
+statue sur la création, le regroupement et la suppression de départements; [Teneur du 3. 6. 2010]
 
 b
 
@@ -905,8 +928,11 @@ Art. 58
 Direction de l'instruction publique
 1 La Direction de l'instruction publique exerce la surveillance directe sur la Haute école spécialisée
 
-bernoise.
-2 Elle approuve les règlements d'études et d'examens.
+bernoise. La Haute école spécialisée bernoise est tenue de renseigner la Direction de l'instruction
+publique, de lui donner accès aux dossiers ainsi qu'aux installations et de la soutenir dans tous les
+domaines pour autant que ces mesures soient nécessaires à l'exercice de la surveillance. [Teneur du 3. 6.
+2010]
+2 La Direction de l'instruction publique approuve les règlements d'études. [Teneur du 3. 6. 2010]
 3 Elle accomplit les autres tâches qui lui sont assignées par la loi et par ses dispositions d'exécution.
 4 Elle traite toutes les affaires qui ne sont du ressort ni de la Haute école spécialisée bernoise, ni d'une
 
@@ -928,23 +954,32 @@ contre les autres décisions rendues en vertu de la présente loi.
 
 commission de recours. [Teneur du 10. 4. 2008]
 4 Le grief d'inopportunité n'est pas recevable dans les recours formés contre des résultats d'examen.
-
 5 Le Conseil-exécutif édicte les dispositions concernant l'organisation de la commission de recours et la
 
 désignation de ses membres.
-Art. 61
+Art. 61 [Teneur du 3. 6. 2010]
 Dispositions pénale
-Toute personne qui s'arroge un diplôme cantonal relevant de l'article 3 sans avoir réussi les examens
-requis sera punie de l'amende [Teneur du 14. 12. 2004] .
-Art. 61a [Introduit le 8. 9. 2004]
+Toute personne qui prétend être titulaire d'un titre, d'un diplôme, d'un certificat ou d'une autre attestation
+selon l'article 3 sans avoir réussi les examens requis sera punie d'une amende. Les dispositions pénales
+de la Confédération sont réservées.
+Art. 61a [Teneur du 3. 6. 2010]
 Droit disciplinaire
-1 Afin d’assurer le bon fonctionnement de la Haute école spécialisée bernoise, les statuts prévoient des
+1 Afin d'assurer le bon fonctionnement de la Haute école spécialisée bernoise, le Conseil-exécutif règle le
 
-règles disciplinaires.
-2 Les étudiants et les étudiantes qui commettent des infractions graves ou répétées au règlement
+droit disciplinaire de la Haute école spécialisée bernoise par voie d'ordonnance.
+2 Le recteur ou la rectrice peut prendre les sanctions ci-après à l'encontre des étudiants et des étudiantes
 
-disciplinaire ou qui violent le principe de l’intégrité de la science peuvent être exclus de la Haute école
-spécialisée bernoise.
+qui commettent des infractions graves ou répétées au règlement disciplinaire ou qui violent le principe
+d'intégrité de la science:
+a
+
+exclusion de certains cours et interdiction d'utiliser certaines installations de la Haute école
+spécialisée bernoise pour une durée d'un ou plusieurs semestres,
+
+b
+
+exclusion temporaire ou définitive de la Haute école spécialisée bernoise.
+
 8. Dispositions transitoires et dispositions finales
 Art. 62
 Cantonalisation
@@ -991,7 +1026,6 @@ l'alinéa 2.
 
 responsables actuels continuent de mettre à disposition leurs immeubles dans des proportions
 inchangées, à des conditions inchangées et dans un état conforme aux besoins de l'exploitation.
-
 Art. 65
 Projet particulier de reprise
 Si aucun accord n'est trouvé pour la cantonalisation d'ici à fin 2006, le Conseil-exécutif soumet au Grand
@@ -1044,7 +1078,6 @@ Les actes législatifs suivants sont abrogés :
 2. décret du 16 juin 1997 sur les principes régissant la rémunération des collaborateurs et des
 collaboratrices des hautes écoles spécialisées cantonales (DHES) (RSB 435.412).
 Art. 71
-
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, le 19 juin 2003
@@ -1058,6 +1091,7 @@ Appendice
 ROB 03–114; en vigueur dès le 1. 1. 2004
 Modifications
 8.9.2004 L
+
 ROB 05–65 (art. 81); L sur la Haute école pédagogique germanophone (LHEP); en vigueur dès le 1. 9.
 2005
 14.12.2004 L
@@ -1068,3 +1102,13 @@ ROB 08–7 (art. 74); L sur les écoles moyennes (LEM); en vigueur dès le 1. 8.
 ROB 08–108 (II.); L sur le personnel (LPers); en vigueur dès le 1. 1. 2009
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
+3.6.2011 L
+ROB 11–11 (II.); L sur l'Université (LUni); en vigueur dès le 1. 8. 2011
+ACE no 903/2011 (ROB 11–51)
+La modification de la loi du 19 juin 2003 sur la Haute école spécialisée bernoise (LHESB) arrêtée au
+chiffre II.1 de la modification du 3 juin 2010 de la loi sur l'Université entre en vigueur comme suit:
+1. Les dispositions suivantes entrent en vigueur le 1er août 2011:
+Articles 2, 3, 4, 5, 15, 18, 22, 25, 25a, 25b, 26, 26a, 32, 33, 35, 36, 52, 52a, 55, 56, 57 alinéa 1,
+lettre a et alinéa 3, 58, 61, 61a.
+2. Les autres dispositions modifiées entreront en vigueur à une date ultérieure sur la base d'un
+arrêté séparé.

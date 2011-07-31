@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.411"
 title: "Gesetz über die Berner Fachhochschule"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/114536/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/114542/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21062"
 format: "pdf"
 ---
@@ -60,15 +60,25 @@ Studium, das sich in Ausbildungsblöcke mit anerkannten Zwischenabschlüssen gli
 
 2 Struktur und Umfang der Studien richten sich nach national und international anerkannten Richtlinien.
 
-Diplomstudien dauern bei Vollzeit mindestens drei Jahre.
+[Fassung vom 3. 6. 2010]
 3 Studienleistungen werden transparent ausgewiesen.
+4 Die Studienreglemente können die Dauer der einzelnen Studiengänge und Studienabschnitte
 
-Art. 3
-Diplome und Bescheinigungen
-Die Berner Fachhochschule erteilt Diplome für Diplom- und Nachdiplomstudien und stellt Ausweise für
-Nachdiplomkurse sowie weitere Bescheinigungen aus.
+beschränken. Sie sehen Fristverlängerungen aus wichtigen Gründen vor. [Eingefügt am 3. 6. 2010]
+5 Sie können den Ausschluss vom betreffenden Studiengang vorsehen, wenn eine Frist ohne wichtigen
+
+Grund überschritten wird. [Eingefügt am 3. 6. 2010]
+Art. 3 [Fassung vom 3. 6. 2010]
+Bescheinigungen
+1 Die Berner Fachhochschule verleiht Bachelor- und Mastertitel, Diplome, Ausweise sowie weitere
+
+Bescheinigungen.
+2 Sie entzieht einen Titel, ein Diplom, einen Ausweis oder eine weitere Bescheinigung bei Erwerb durch
+
+Täuschung oder Irrtum.
 2. Aufgaben der Berner Fachhochschule
 Art. 4
+
 Kernaufgaben
 1 Die Berner Fachhochschule erhöht mit ihrem Studienangebot, mit Forschung und Entwicklung sowie mit
 
@@ -77,19 +87,20 @@ Dienstleistungen den Bildungswert und dadurch die Wertschöpfung im Kanton.
 
 und Weiterentwicklung wissenschaftlicher Erkenntnisse und Methoden oder die Fähigkeit zu künstlerischer
 Gestaltung erfordern.
-
 3 Sie vermittelt den Studierenden Allgemeinbildung sowie grundlegendes Wissen und befähigt sie
 
 insbesondere,
 a
 
-in ihrer beruflichen Tätigkeit selbstständig oder innerhalb einer Gruppe Methoden zur
-Problemlösung zu entwickeln und anzuwenden,
+in ihrer beruflichen Tätigkeit selbständig oder innerhalb einer Gruppe Methoden zur
+Problemlösung oder zur künstlerischen Innovation zu entwickeln und anzuwenden, [Fassung vom
+3. 6. 2010]
 
 b
 
 die berufliche Tätigkeit nach den neuesten Erkenntnissen und Entwicklungen in Wissenschaft
-und Praxis auszuüben,
+und Praxis oder auf der Grundlage eines eigenständigen künstlerischen Profils auszuüben,
+[Fassung vom 3. 6. 2010]
 
 c
 
@@ -107,13 +118,17 @@ Lebensgrundlagen des Menschen zu übernehmen.
 4 Sie ergänzt die Studiengänge durch ein Angebot an Weiterbildungsveranstaltungen [Fassung vom 8. 9.
 
 2004].
-5 Sie kann Vorbereitungskurse für ihre Studiengänge anbieten. [Fassung vom 27. 3. 2007]
+5 Sie kann Vorbereitungskurse für ihre Studiengänge sowie im Auftrag des Kantons Ausbildungsgänge
+
+der höheren Berufsbildung anbieten. [Fassung vom 3. 6. 2010]
 6 Sie führt anwendungsorientierte Forschungs- und Entwicklungsarbeiten durch. Sie sichert damit die
 
 Verbindung zu Wissenschaft und Praxis und integriert die Ergebnisse in die Lehre. [Die Absätze 6 und 7
 entsprechen den bisherigen Absätzen 5 und 6]
 7 Sie erbringt Dienstleistungen für Dritte. [Die Absätze 6 und 7 entsprechen den bisherigen Absätzen 5 und 6]
+8 Sie fördert den Wissens- und Innovationstransfer und leistet einen wirkungsvollen Beitrag zur
 
+Nachhaltigen Entwicklung. [Eingefügt am 3. 6. 2010]
 Art. 5
 Zusammenarbeit
 1 Die Berner Fachhochschule arbeitet mit Dritten zusammen, namentlich mit
@@ -129,7 +144,7 @@ im Sozial- und Gesundheitswesen,
 
 c
 
-der Universität Bern und der Lehrerinnen- und Lehrerbildung,
+der Universität Bern und der Pädagogischen Hochschule, [Fassung vom 3. 6. 2010]
 
 d
 
@@ -152,6 +167,7 @@ und die Dienstleistungen im Rahmen kantonaler, schweizerischer und international
 Zusammenarbeit und Aufgabenteilung.
 Art. 7
 Evaluation und Qualitätsentwicklung
+
 1 Die Berner Fachhochschule evaluiert die Wirkung ihrer Leistungen und der betrieblichen Prozesse.
 2 Die Umsetzung des Qualitätsentwicklungskonzepts gewährleistet die Qualität der Leistungen der Berner
 
@@ -161,7 +177,6 @@ Beziehungen zur Öffentlichkeit
 Die Berner Fachhochschule informiert die Öffentlichkeit regelmässig über ihre Tätigkeit.
 Art. 9
 Statut, Leitbild, Reglemente
-
 1 Die Berner Fachhochschule gibt sich ein Statut und ein Leitbild.
 2 Sie erlässt die zur Erfüllung ihrer Aufgaben erforderlichen Reglemente.
 
@@ -229,6 +244,7 @@ der Evaluation und der Qualitätsentwicklung.
 
 Art. 14
 Gleichstellung von Frauen und Männern
+
 1 Frauen und Männer sind an der Berner Fachhochschule gleichberechtigt.
 2 Die Berner Fachhochschule fördert durch geeignete Massnahmen die tatsächliche Gleichstellung von
 
@@ -240,8 +256,9 @@ Art. 15
 Unterrichtssprachen
 1 Die Unterrichtssprachen sind Deutsch oder Französisch.
 2 Es können auch Veranstaltungen in anderen Sprachen durchgeführt werden.
+3 Die Studienreglemente können weitere Bestimmungen zu den Unterrichtssprachen enthalten. [Fassung
 
-3 Das Statut kann weitere Bestimmungen zu den Unterrichtssprachen enthalten.
+vom 3. 6. 2010]
 
 Art. 16
 Soziale und kulturelle Einrichtungen
@@ -259,16 +276,19 @@ zum wirksamen Lernen und Lehren und zum Bewältigen von Schwierigkeiten in Studi
 3.2 Mitarbeiterinnen und Mitarbeiter
 3.2.1 Gemeinsame Bestimmungen
 Art. 18
-Dienstrecht, Gehalt, Anstellung
+Personalrecht, Gehalt, Anstellung [Fassung vom 3. 6. 2010]
 1 Soweit dieses Gesetz und seine Ausführungsbestimmungen keine besonderen Vorschriften über die
 
 Anstellung der Mitarbeiterinnen und Mitarbeiter der Berner Fachhochschule enthalten, gilt die
 Personalgesetzgebung.
 2 Der Regierungsrat regelt das Nähere zum Gehalt und zur Anstellung sowie die Zuständigkeiten durch
 
-Verordnung. Er kann für Dozentinnen und Dozenten sowie für Assistentinnen und Assistenten Fristen und
-Termine für die Beendigung des Angestelltenverhältnisses vorsehen, die von der Personalgesetzgebung
-abweichen.
+Verordnung. Er kann für Dozentinnen und Dozenten sowie für Assistentinnen und Assistenten Regelungen
+vorsehen, die von der Personalgesetzgebung abweichen; dies gilt für Befristungen des
+Angestelltenverhältnisses, die Bemessung des Gehalts innerhalb der gesetzlichen Höchstbeträge, Fristen
+und Termine für die Beendigung des Angestelltenverhältnisses sowie Folgen von dessen Beendigung.
+[Fassung vom 3. 6. 2010]
+
 Art. 19
 Nebenbeschäftigung
 1 Nebenbeschäftigungen von Mitarbeiterinnen und Mitarbeitern dürfen die dienstliche Tätigkeit und den
@@ -302,7 +322,6 @@ entsprechenden Weiterbildung [Fassung vom 8. 9. 2004] verpflichtet.
 3 Der Regierungsrat regelt das Nähere durch Verordnung.
 
 Art. 21
-
 Hochschuldidaktik
 Die Berner Fachhochschule fördert die methodisch-didaktischen Fähigkeiten ihrer in der Lehre tätigen
 Dozentinnen und Dozenten.
@@ -315,10 +334,10 @@ gewähren.
 
 Bildungsurlaubs, der mehr als drei Monate dauert, um zehn Prozent gekürzt. Der Betrag aus der
 Gehaltskürzung dient der Finanzierung von Stellvertretungen.
-3 Wenn die Dozentin oder der Dozent innerhalb von zwei Jahren nach Bezug des Urlaubs aus dem
+3 Wenn die Dozentin oder der Dozent während des Urlaubs oder innerhalb von zwei Jahren nach Bezug
 
-Kantonsdienst austritt, hat sie oder er das während des Urlaubs bezogene Gehalt je nach Zeitpunkt des
-Austritts ganz oder teilweise zurückzuzahlen.
+des Urlaubs aus dem Kantonsdienst austritt, hat sie oder er das während des Urlaubs bezogene Gehalt je
+nach Zeitpunkt des Austritts ganz oder teilweise zurückzuzahlen. [Fassung vom 3. 6. 2010]
 4 Der Regierungsrat regelt das Nähere, insbesondere die Einzelheiten zur Gewährung von Forschungs-
 
 und Bildungsurlauben sowie den Umfang der Rückzahlungspflicht, durch Verordnung.
@@ -343,43 +362,32 @@ Entwicklungsarbeiten sowie an den Dienstleistungen mit.
 
 3.3 Studierende
 Art. 25
-Zulassung
-1 Zum Studium an der Berner Fachhochschule wird zugelassen, wer
+Zulassung zum Studium [Fassung vom 3. 6. 2010]
+1 Die Zulassung zum Studium richtet sich nach dem Bundesrecht. Vorbehalten bleiben die
 
-a
+Zulassungsbeschränkungen. [Fassung vom 3. 6. 2010]
+2 Ein endgültiger Ausschluss in einem Studiengang infolge Nichtbestehens von Kompetenznachweisen an
 
-eine Grundausbildung in einem der Studienrichtung verwandten Beruf und eine eidgenössisch
-anerkannte Berufsmaturität erworben hat,
+einer anderen Fachhochschule schliesst eine Zulassung zum Studium im gleichen Studiengang aus. Der
+Regierungsrat kann Ausnahmen durch Verordnung vorsehen. [Fassung vom 3. 6. 2010]
+3 Die Zulassung wird im Übrigen in Reglementen, die der Schulrat erlässt, geregelt. [Fassung vom 3. 6.
 
-b
+2010]
+4 ... [Aufgehoben am 3. 6. 2010]
 
-über eine eidgenössisch anerkannte gymnasiale Maturität sowie über eine mindestens einjährige
-geregelte und qualifizierende Berufserfahrung auf dem Gebiet der gewählten Studienrichtung
-verfügt,
-
-c
-
-sich über eine als gleichwertig anerkannte Vorbildung und Erfahrung ausweist oder
-
-d
-
-eine Aufnahmeprüfung bestanden hat, die den Anforderungen der Berufsmaturität entspricht.
-
-2 Für Studiengänge, welche eine spezifische Eignung oder Berufserfahrung erfordern, können zusätzliche
-
-Zulassungsvoraussetzungen vorgesehen werden.
-3 Absolventinnen und Absolventen von Ausbildungen auf Tertiärstufe ausserhalb der Hochschulen
-
-können unter Anrechnung ihrer Vorbildung zugelassen werden.
-4 Der Regierungsrat regelt das Nähere durch Verordnung. Die Berner Fachhochschule regelt die
-
-Zulassung für ihre Weiterbildungsangebote [Fassung vom 8. 9. 2004] .
-
+Art. 25a [Eingefügt am 3. 6. 2010]
+Zulassung zur Weiterbildung
+Die Berner Fachhochschule regelt die Zulassung zu ihren Weiterbildungsangeboten in den
+Weiterbildungsreglementen.
+Art. 25b [Eingefügt am 3. 6. 2010]
+Verfahren
+Das Statut regelt das Verfahren der Anmeldung und der Immatrikulation sowie das Verfahren der
+Exmatrikulation.
 Art. 26
 Zulassungsbeschränkung
-1 Der Regierungsrat kann auf Antrag des Schulrates für einzelne Departemente oder für einzelne
+1 Der Regierungsrat kann auf Antrag des Schulrates für Departemente, Studiengänge und Fachbereiche
 
-Studiengänge Zulassungsbeschränkungen anordnen.
+Zulassungsbeschränkungen anordnen. [Fassung vom 3. 6. 2010]
 2 Die Anordnung von Zulassungsbeschränkungen setzt voraus, dass
 
 a
@@ -389,7 +397,8 @@ ergriffen hat,
 
 b
 
-die finanziellen Mittel des Kantons eine Verbesserung der Aufnahmefähigkeit nicht zulassen und
+die Ressourcen des Kantons und der Berner Fachhochschule eine Verbesserung der
+Aufnahmekapazität nicht zulassen und [Fassung vom 3. 6. 2010]
 
 c
 
@@ -405,6 +414,14 @@ Studiums.
 anwärtern eine Gebühr von 100 bis 500 Franken verlangt werden.
 7 Der Regierungsrat regelt das Nähere durch Verordnung.
 
+Art. 26a [Eingefügt am 3. 6. 2010]
+Ausländische Studienanwärterinnen und Studienanwärter
+1 Bei Zulassungsbeschränkungen können für ausländische Studienanwärterinnen und Studienanwärter
+
+ohne Niederlassungsbewilligung besondere Zulassungsbedingungen festgelegt werden, insbesondere
+betreffend Wohnsitz, Ausländerstatus und Vorbildungsausweis.
+2 Der Regierungsrat regelt das Nähere durch Verordnung.
+
 Art. 27
 Vereinigung der Studierenden
 1 Die immatrikulierten Studierenden der Berner Fachhochschule bilden die Vereinigung der Studierenden.
@@ -416,6 +433,7 @@ Rechtspersönlichkeit.
 Art. 28
 Aufgaben, Finanzierung
 1 Die Vereinigung der Studierenden vertritt die Anliegen und Interessen der Studierenden.
+
 2 Sie kann den Studierenden und weiteren Angehörigen der Berner Fachhochschule Dienstleistungen und
 
 kulturelle Veranstaltungen anbieten.
@@ -505,77 +523,77 @@ d
 
 einer Vertreterin oder einem Vertreter der Studierenden.
 
-3 Der Regierungsrat ernennt die Mitglieder des Schulrates sowie die Präsidentin oder den Präsidenten für
+3 Der Regierungsrat wählt [Fassung vom 3. 6. 2010] die Mitglieder des Schulrates sowie die Präsidentin
 
-eine Amtsdauer von vier Jahren. Die ausgewählten Persönlichkeiten sollen die Fachbereiche der Berner
-Fachhochschule angemessen abdecken. Zweimalige Wiederwahl ist möglich. Die Dozierenden bzw. die
-Studierenden delegieren ihre Vertreterin oder ihren Vertreter selbstständig.
+oder den Präsidenten für eine Amtsdauer von vier Jahren. Die ausgewählten Persönlichkeiten sollen die
+Fachbereiche der Berner Fachhochschule angemessen abdecken. Zweimalige Wiederwahl ist möglich.
+Die Dozierenden bzw. die Studierenden delegieren ihre Vertreterin oder ihren Vertreter selbstständig.
+
 4 Je eine Vertreterin oder ein Vertreter der Fachhochschulleitung sowie der Erziehungsdirektion nimmt mit
 
 beratender Stimme an den Sitzungen des Schulrates teil. [Fassung vom 8. 9. 2004]
 Art. 33
 Zuständigkeiten
-1 Der Schulrat
+1 Der Schulrat [Absatz 1 Fassung vom 3. 6. 2010]
 
 a
 
-erlässt das Statut,
+beschliesst über die Errichtung und Aufhebung von Departementen,
 
 b
 
-beschliesst das Leitbild,
+erlässt das Statut,
 
 c
 
-erarbeitet zusammen mit der Erziehungsdirektion ein Zielportfolio,
+beschliesst das Leitbild,
 
 d
 
-beschliesst auf Grund der Ziele und Vorgaben des Regierungsrates die Strategie der Berner
-Fachhochschule,
+ist gegenüber dem Regierungsrat für die Erfüllung des Leistungsauftrags verantwortlich,
 
 e
 
-schliesst mit der Erziehungsdirektion die Leistungsvereinbarung ab,
+beschliesst aufgrund des Leistungsauftrags des Regierungsrates die Strategie der Berner
+Fachhochschule,
 
 f
 
-beschliesst das Budget der Berner Fachhochschule im Rahmen der kantonalen Vorgaben,
+beschliesst den Entwicklungs- und den Finanzplan,
 
 g
 
-ist der Erziehungsdirektion gegenüber verantwortlich für die Einhaltung des Budgets,
+beschliesst den Geschäftsbericht,
 
 h
 
-beschliesst den Aufgaben- und Finanzplan der Berner Fachhochschule im Rahmen der
-kantonalen Vorgaben,
+beschliesst die weiteren Berichte gemäss Artikel 46,
 
 i
 
-verabschiedet den Geschäftsbericht zuhanden der Erziehungsdirektion,
+stellt die Rektorin oder den Rektor an,
 
 k
 
-verabschiedet den Bericht über die Umsetzung der Leistungsvereinbarung zuhanden der
-Erziehungsdirektion,
+stellt die Departementsleiterinnen und -leiter an,
 
 l
 
-stellt die Rektorin oder den Rektor an, [Fassung vom 2. 4. 2008]
+erlässt die Reglemente über Bereiche, welche die Berner Fachhochschule als Gesamtheit
+betreffen, insbesondere über die Finanzen und Organisation,
 
-m stellt die Departementsleiterinnen und -leiter an, [Fassung vom 2. 4. 2008]
+m genehmigt die Statuten der Vereinigung der Studierenden,
 n
 
-erlässt die Studien- und Prüfungsreglemente,
+erlässt die Studienreglemente,
 
 o
 
-verabschiedet das Qualitätsentwicklungskonzept,
+erlässt die Weiterbildungsreglemente,
 
 p
 
-genehmigt das Reglement der Fachhochschulleitung.
+verabschiedet das Qualitätsentwicklungskonzept.
 
 2 Er erfüllt die weiteren Aufgaben, die ihm durch die Fachhochschulgesetzgebung übertragen sind.
 
@@ -602,7 +620,7 @@ führt den Vorsitz in der Fachhochschulleitung,
 
 c
 
-leitet die zentralen Dienste der Berner Fachhochschule,
+leitet das Rektorat [Fassung vom 3. 6. 2010] der Berner Fachhochschule,
 
 d
 
@@ -632,7 +650,7 @@ Art. 36
 1 Die Fachhochschulleitung setzt sich zusammen aus der Rektorin oder dem Rektor und den
 
 Departementsleiterinnen und -leitern.
-2 Die Fachhochschulleitung ist insbesondere zuständig für
+2 Sie [Fassung vom 3. 6. 2010] ist insbesondere zuständig für
 
 a
 
@@ -641,12 +659,12 @@ Fachhochschule,
 
 b
 
-die Koordination der Diplomstudiengänge, der Weiterbildung [Fassung vom 8. 9. 2004] , der
-anwendungsorientierten Forschung und Entwicklung sowie der Dienstleistungen,
+die Koordination der Studiengänge, der Weiterbildung, der anwendungsorientierten Forschung
+und Entwicklung sowie der Dienstleistungen, [Fassung vom 3. 6. 2010]
 
 c
 
-die Verteilung der kantonalen finanziellen Mittel für den erweiterten Leistungsauftrag,
+... [Aufgehoben am 3. 6. 2010]
 
 d
 
@@ -716,7 +734,6 @@ Fachhochschulplanung, Zielportfolio
 2 Sie bestimmt im Rahmen eines Zielportfolios die mittel- und langfristigen Schwerpunkte sowie die
 
 Fachgebiete mit Aus- und Abbaubedarf.
-
 3 Sie erfolgt nach dem Grundsatz der rollenden Planung.
 
 Art. 45
@@ -746,6 +763,7 @@ Ausgabenbefugnisse
 3 Für Investitionen gelten die ordentlichen Ausgabenbefugnisse.
 
 Art. 50
+
 Stellenbewirtschaftung
 Die Berner Fachhochschule bewirtschaftet die Stellen ihrer Mitarbeiterinnen und Mitarbeiter im Rahmen
 der verfügbaren Mittel nach eigenem System.
@@ -754,10 +772,10 @@ Hochschulvereinbarungen
 Der Regierungsrat schliesst mit anderen Kantonen Vereinbarungen über Hochschulbeiträge ab.
 Art. 52
 Gebühren
-1 Die Berner Fachhochschule erhebt für ihre Leistungen im Diplomstudium Gebühren. Die
+1 Die Berner Fachhochschule erhebt für ihre Leistungen im Studium Gebühren. Die Studiengebühren
 
-Studiengebühren betragen 500 bis 1000 Franken pro Semester. Die Prüfungsgebühren betragen 150 bis
-500 Franken.
+betragen 500 bis 1000 Franken pro Semester. Die Prüfungsgebühren betragen 150 bis 500 Franken.
+[Fassung vom 3. 6. 2010]
 2 Studierende, die an der Berner Fachhochschule für die Zulassung zum gewählten Studiengang
 
 erforderliche Ergänzungsangebote besuchen, haben Gebühren von 2000 bis 4000 Franken pro Semester
@@ -768,15 +786,24 @@ Kursgebühren. Diese sind grundsätzlich kostendeckend und marktgerecht festzule
 4 Sie erhebt für die Vorbereitungskurse Gebühren. Diese decken höchstens 50 Prozent der gesamten
 
 Kosten. [Fassung vom 27. 3. 2007]
-5 Sie erhebt für die öffentlich-rechtlichen Dienstleistungen Gebühren. Diese sind grundsätzlich
+5 Für ausländische Studierende ohne Niederlassungsbewilligung können unter Berücksichtigung
 
-kostendeckend und marktgerecht festzulegen. [Die Absätze 5 und 6 entsprechen den bisherigen Absätzen 4
-und 5]
-6 Der Regierungsrat regelt das Nähere durch Verordnung. Er kann die Zuständigkeit zur Genehmigung
+internationaler Abkommen kostendeckende Gebühren erhoben werden. [Fassung vom 3. 6. 2010]
+6 Die Berner Fachhochschule erhebt für Fachhörerinnen und Fachhörer Gebühren. Die Gebühren
 
-der Tarife für die öffentlich-rechtlichen Dienstleistungen der Erziehungsdirektion übertragen. [Die Absätze 5
-und 6 entsprechen den bisherigen Absätzen 4 und 5]
+betragen höchstens 150 Franken pro Semesterwochenstunde und höchstens 1200 Franken pro Semester.
+[Fassung vom 3. 6. 2010]
+7 Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise
 
+der Erziehungsdirektion übertragen. [Eingefügt am 3. 6. 2010]
+Art. 52a [Eingefügt am 3. 6. 2010]
+Gebühren für öffentlich-rechtliche Dienstleistungen
+1 Die Berner Fachhochschule erhebt für die öffentlich-rechtlichen Dienstleistungen Gebühren. Diese sind
+
+grundsätzlich kostendeckend und marktgerecht festzulegen.
+2 Der Regierungsrat regelt die Gebühren durch Verordnung. Er kann diese Befugnis ganz oder teilweise
+
+der Erziehungsdirektion oder dem Schulrat übertragen.
 Art. 53 [Fassung vom 8. 9. 2004]
 Gebühren für soziale und kulturelle Einrichtungen
 1 Die Berner Fachhochschule kann für die sozialen und kulturellen Einrichtungen sowie den Sport jährlich
@@ -811,39 +838,36 @@ Mitarbeiterinnen oder Mitarbeitern an der Berner Fachhochschule entstanden sind.
 
 Rahmen einer eigenen selbstständigen Rechnung. Die damit verbundenen Verwaltungsaufwendungen
 sind vorab aus den Zinserträgen der Drittmittel zu finanzieren.
-Art. 55
+Art. 55 [Fassung vom 3. 6. 2010]
 Legate und unselbstständige Stiftungen
-1 Legate und unselbstständige Stiftungen im Sinne des Gesetzes vom 26. März 2002 über die Steuerung
+1 Legate und unselbstständige Stiftungen, die Private der Berner Fachhochschule freiwillig für einen
 
-von Finanzen und Leistungen (FLG) [BSG 620.0], welche die Berner Fachhochschule begünstigen,
-gehören zu deren Vermögen.
-2 Zuständig für die Annahme von begünstigenden Legaten und Stiftungen ist die Rektorin oder der Rektor.
+bestimmten Verwendungszweck übertragen, sind deren Vermögen ohne eigene Rechtspersönlichkeit.
+2 Die Rektorin oder der Rektor ist für die Annahme zuständig.
+3 Legate und unselbstständige Stiftungen, deren Zweckbestimmung entfällt oder nicht mehr sachgerecht
 
-[Fassung vom 8. 9. 2004]
+verfolgt werden kann, können durch die Erziehungsdirektion auf Antrag der Rektorin oder des Rektors mit
+anderen Legaten oder unselbstständigen Stiftungen mit ähnlicher Zweckbestimmung zusammengelegt
+werden.
+4 Die Erziehungsdirektion kann auf Antrag der Rektorin oder des Rektors in den Fällen von Absatz 3 die
 
+Zweckbestimmung von Legaten und unselbstständigen Stiftungen ändern oder ergänzen, wenn eine
+Zusammenlegung nach Absatz 3 nicht möglich ist.
 6. Kantonale Behörden
-Art. 56
+Art. 56 [Fassung vom 3. 6. 2010]
 Grosser Rat
-Der Grosse Rat
-a
+1 Der Grosse Rat übt die Oberaufsicht aus.
+2 Er nimmt Kenntnis vom Geschäftsbericht der Berner Fachhochschule und erfüllt die weiteren Aufgaben,
 
-beschliesst über die Errichtung und Aufhebung von Departementen,
-
-b
-
-genehmigt interkantonale Verträge nach den Bestimmungen der Kantonsverfassung,
-
-c
-
-nimmt den Geschäftsbericht zur Kenntnis.
-
+die ihm durch dieses Gesetz übertragen sind.
 Art. 57
 Regierungsrat
 1 Der Regierungsrat
 
 a
 
-genehmigt das Statut,
+entscheidet über die Errichtung, Zusammenlegung und Aufhebung von Studiengängen, [Fassung
+vom 3. 6. 2010]
 
 b
 
@@ -880,9 +904,14 @@ die Zulassung und die Zulassungsbeschränkungen.
 
 Art. 58
 Erziehungsdirektion
-1 Die Erziehungsdirektion übt die direkte Aufsicht über die Berner Fachhochschule aus.
-2 Sie genehmigt die Studien- und Prüfungsreglemente.
+1 Die Erziehungsdirektion übt die direkte Aufsicht über die Berner Fachhochschule aus. Die Berner
+
+Fachhochschule ist verpflichtet, der Erziehungsdirektion Auskünfte zu erteilen, Einsicht in sämtliche Akten
+zu gewähren, Zutritt zu den Einrichtungen zu verschaffen und sie in allen Belangen zu unterstützen,
+soweit dies für die Wahrnehmung der Aufsicht erforderlich ist. [Fassung vom 3. 6. 2010]
+2 Die Erziehungsdirektion genehmigt die Studienreglemente. [Fassung vom 3. 6. 2010]
 3 Sie erfüllt die weiteren Aufgaben, die ihr durch Gesetz und Ausführungsbestimmungen übertragen sind.
+
 4 Sie ist für alle Angelegenheiten zuständig, die nicht der Berner Fachhochschule oder einer anderen
 
 kantonalen oder eidgenössischen Behörde übertragen sind.
@@ -906,21 +935,30 @@ geführt werden. [Fassung vom 10. 4. 2008]
 5 Der Regierungsrat erlässt Bestimmungen über die Organisation der Rekurskommission und die Wahl
 
 ihrer Mitglieder.
-Art. 61
+Art. 61 [Fassung vom 3. 6. 2010]
 Strafbestimmung
-Wer ein kantonales Diplom nach Artikel 3 führt, ohne die erforderlichen Prüfungen bestanden zu haben,
-wird mit Busse [Fassung vom 14. 12. 2004] bestraft.
-Art. 61a [Eingefügt am 8. 9. 2004]
+Wer behauptet, Inhaberin oder Inhaber eines Titels, eines Ausweises oder einer anderen Bescheinigung
+nach Artikel 3 zu sein, ohne die erforderlichen Prüfungen bestanden zu haben, wird mit Busse bestraft. Die
+strafrechtlichen Bestimmungen des Bundes bleiben vorbehalten.
+Art. 61a [Fassung vom 3. 6. 2010]
 Disziplinarrecht
-1 Zur Gewährleistung eines geordneten Hochschulbetriebs regelt das Statut das Disziplinarrecht der
+1 Zur Gewährleistung eines geordneten Hochschulbetriebs regelt der Regierungsrat das Disziplinarrecht
 
-Berner Fachhochschule.
-2 Studierende, die schwer oder wiederholt gegen die Disziplinarordnung oder gegen den Grundsatz der
+der Berner Fachhochschule durch Verordnung.
+2 Die Rektorin oder der Rektor kann gegen Studierende, die schwer oder wiederholt gegen die
 
-Lauterkeit der Wissenschaft verstossen, können vom Studium an der Berner Fachhochschule
-ausgeschlossen werden.
+Disziplinarordnung oder gegen den Grundsatz der Lauterkeit der Wissenschaft verstossen, folgende
+Sanktionen ergreifen:
+a
+
+Ausschluss von einzelnen Lehrveranstaltungen sowie von der Benützung einzelner Einrichtungen
+der Berner Fachhochschule für die Dauer von einem oder mehreren Semestern,
+
+b
+
+vorübergehender oder dauerhafter Ausschluss vom Studium an der Berner Fachhochschule.
+
 8. Übergangs- und Schlussbestimmungen
-
 Art. 62
 Kantonalisierung
 1 Die nachfolgenden Bestimmungen gelten für die Kantonalisierung von massgeblich kantonal
@@ -938,6 +976,7 @@ Investitions- und Betriebskosten.
 
 Vorbehalt darin festgehaltener abweichender Regelungen die Rechte und Pflichten dieser
 Bildungsinstitutionen.
+
 Art. 63
 Finanzierung
 1 Beiträge des Kantons setzen eine angemessene Träger- und Eigenleistung von mindestens 15 Prozent
@@ -985,7 +1024,6 @@ Besitzstandsgarantie gewährt.
 3 Die Besitzstandsgarantie gilt so lange, bis die Differenz zwischen dem Maximum der neuen
 
 Gehaltsklasse und dem bisher ausgerichteten Bruttogehalt durch Nichtausrichten des
-
 Teuerungsausgleichs kompensiert ist.
 4 Mitarbeiterinnen und Mitarbeiter von kantonalisierten und zu kantonalisierenden Bildungsinstitutionen
 
@@ -1035,7 +1073,6 @@ BAG 03–114; in Kraft am 1. 1. 2004
 8.9.2004 G
 über die deutschsprachige Pädagogische Hochschule, BAG 05–65 (Art. 81), in Kraft am 1. 9. 2005
 14.12.2004 G
-
 über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
 27.3.2007 G
 Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008
@@ -1043,3 +1080,14 @@ Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008
 Personalgesetz, BAG 08–108 (II.), in Kraft am 1. 1. 2009
 10.4.2008 G
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
+3.6.2010 G
+über die Universität, BAG 11–11 (II.), in Kraft am 1. 8. 2011
+RRB Nr. 903/2011 (BAG 11–51)
+Die mit Ziffer II. 1. der Änderung vom 3. Juni 2010 des Universitätsgesetzes beschlossene Änderung des
+Gesetzes vom 19. Juni 2003 über die Berner Fachhochschule (FaG) tritt wie folgt in Kraft:
+
+1. Die folgenden Bestimmungen treten am 1. August 2011 in Kraft:
+Artikel 2, 3, 4, 5, 15, 18, 22, 25, 25a, 25b, 26, 26a, 32, 33, 35, 36, 52, 52a, 55, 56, 57 Absatz 1
+Buchstabe a und Absatz 3, 58, 61, 61a.
+2. Die übrigen geänderten Bestimmungen des FaG werden zu einem späteren Zeitpunkt mit
+separatem Beschluss in Kraft gesetzt.
