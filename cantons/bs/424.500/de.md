@@ -1,52 +1,58 @@
 ---
 jurisdiction: "BS"
 number: "424.500"
-title: "Verordnung betreffend den Passerellen-Lehrgang und die Ergänzungsprüfungen für die Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den universitären Hochschulen"
+title: "Verordnung betreffend den Passerelle-Lehrgang und die Ergänzungsprüfungen für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen"
 lang: "de"
-version: "2009-12-03"
-source: "https://www.lexfind.ch/tolv/13996/de"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/13998/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3381"
 format: "pdf"
 ---
 
-Passerellenverordnung
+Passarelleverordnung
 
 424.500
 
-Verordnung betreffend den Passerellen-Lehrgang und
-die Ergänzungsprüfungen für die Anerkennung von
-Berufsmaturitätsausweisen für die Zulassung zu den
-universitären Hochschulen (Passerellenverordnung)
-Vom 18. Oktober 2005
-Der Regierungsrat des Kantons Basel-Stadt, gestützt auf das Reglement über die Anerkennung von Berufsmaturitätsausweisen für die
-Zulassung zu den universitären Hochschulen (Passerellenreglement)
-der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
-(EDK) vom 4. März 20041) und auf § 74 des Schulgesetzes vom 4. April
-19292), beschliesst:
+Verordnung betreffend den Passerelle-Lehrgang und die
+Ergänzungsprüfungen für die Zulassung von Inhaberinnen
+und Inhabern eines eidgenössischen
+Berufsmaturitätszeugnisses zu den universitären Hochschulen
+(Passerelleverordnung)
+Vom 21. Juni 2011 (Stand 1. August 2011)
+Der Regierungsrat des Kantons Basel-Stadt,
+gestützt auf das Reglement über die Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen der
+Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
+(EDK) vom 17. März 2011 1) und auf § 74 des Schulgesetzes vom 4.
+April 1929 2), auf Antrag des Erziehungsrats,
+beschliesst:
 
-i. allgemeine bestimmungen
-Grundsatz
-§ 1. Der Kanton Basel-Stadt bietet einen Passerellen-Lehrgang und
-Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen an.
+I. Allgemeine Bestimmungen
+§ 1.
+
+Angebot
+
+Am Gymnasium Kirschgarten (GKG) wird ein Passerelle-Lehrgang
+mit Ergänzungsprüfungen für die Zulassung zu den universitären
+Hochschulen angeboten.
 2
-Der Passerellen-Lehrgang bereitet Inhaberinnen und Inhaber einer
-Berufsmaturität auf die Ergänzungsprüfungen für die Zulassung zu
-den universitären Hochschulen vor.
+Der Passerelle-Lehrgang bereitet Inhaberinnen und Inhaber eines
+Berufsmaturitätszeugnisses auf die Ergänzungsprüfungen für die Zulassung zu den universitären Hochschulen vor.
 3
-Die erfolgreich abgelegten Ergänzungsprüfungen berechtigen zusammen mit einem Berufsmaturitätsausweis zur Zulassung zu den universitären Hochschulen.
-Organisation und Durchführung
-§ 2. Der Passerellen-Lehrgang und die Ergänzungsprüfungen richten
-sich nach dem Passerellenreglement vom 4. März 2004 sowie den Richtlinien der Schweizerischen Maturitätskommission zu Prüfungsinhalten
-und -verfahren der Passerelle «Berufsmatur – universitäre Hochschulen».
-2
-Passerellen-Lehrgang und Ergänzungsprüfungen werden im Auftrag
-des Erziehungsdepartements von der Maturitätsschule für Berufstätige
-Basel (MfB) organisiert und durchgeführt.
+Die erfolgreich abgelegten Ergänzungsprüfungen berechtigen zusammen mit einem Berufsmaturitätszeugnis zur Zulassung zu den universitären Hochschulen.
+1
 
-ii. organe
-Schulleitung
-§ 3. Die Leitung des Passerellen-Lehrgangs wird von der Schulleitung der MfB wahrgenommen und ist für sämtliche Belange des Passerellen-Lehrgangs und der Ergänzungsprüfungen zuständig, soweit
-diese Verordnung keine anderen Zuständigkeiten vorsieht.
+§ 2.
+
+Organisation und Durchführung
+
+Der Passerelle-Lehrgang und die Ergänzungsprüfungen richten sich
+nach dem Passerellereglement der EDK vom 17. März 2011 sowie den
+Richtlinien der Schweizerischen Maturitätskommission zu Prüfungsinhalten und -verfahren der Passerelle «Berufsmatur – universitäre
+Hochschulen».
+2
+Der Passerelle-Lehrgang mit Ergänzungsprüfungen ist eine Abteilung des GKG.
+1
+
 1)
 2)
 
@@ -54,14 +60,30 @@ EDK Sammlung der Rechtsgrundlagen 4.2.1.3. (http://www.edk.ch).
 SG 410.100.
 
 1
-1. 10. 2010 85
 
 424.500
 
 Berufsmaturitäten
 
+II. Organe
+§ 3.
+
+Schulleitung
+
+Dem Passerelle-Lehrgang und den Ergänzungsprüfungen steht eine
+Schulleiterin oder ein Schulleiter vor. Sie oder er ist für die Leitung
+des Passerelle-Lehrgangs und die Durchführung der Ergänzungsprüfungen verantwortlich.
+2
+Anstellungsbehörde für die Schulleiterin oder den Schulleiter ist der
+Rektor oder die Rektorin des GKG. Die Schulkommission des GKG
+ist vor der Anstellung zu konsultieren.
+1
+
+§ 4.
+
 Examinierende sowie Expertinnen und Experten
-§ 4. Die Fachlehrpersonen nehmen als Examinierende die Ergänzungsprüfungen ab und legen die Noten fest.
+
+Die Fachlehrpersonen nehmen als Examinierende die Ergänzungsprüfungen ab und legen die Noten fest.
 2
 Die Fachlehrpersonen sind Lehrkräfte, die an baselstädtischen oder
 basellandschaftlichen Gymnasien unterrichten.
@@ -71,74 +93,131 @@ Expertinnen und Experten sind die von der Kantonalen Maturitätskommission Basel
 Die Expertinnen und Experten begutachten die im Rahmen der
 schriftlichen Prüfungen abgelegten Prüfungsarbeiten und überwachen
 den ordnungsgemässen Verlauf der mündlichen Prüfungen.
+1
+
+§ 5.
+
 Prüfungskonferenz
-§ 5. Die Prüfungskonferenz besteht aus allen Lehrpersonen, welche
-in Fächern der Ergänzungsprüfungen Noten erteilen, und der Leitung
-des Passerellen-Lehrgangs.
+
+Die Prüfungskonferenz besteht aus allen Lehrpersonen, welche in
+Fächern der Ergänzungsprüfungen Noten erteilen, und der Leitung
+des Passerelle-Lehrgangs.
 2
 Sie entscheidet aufgrund der Einzelnoten über das Bestehen oder
 nicht Bestehen der Ergänzungsprüfungen.
-Aufsichtskommission
-§ 6. Mit der Aufsicht über den Passerellen-Lehrgang ist die Kommission der MfB betraut.
-Maturitätskommission
-§ 7. Die KMK koordiniert und beaufsichtigt die Ergänzungsprüfungen.
+1
 
-iii. passerellen-lehrgang und ergänzungsprüfungen
+§ 6.
+Mit der Aufsicht über den Passerelle-Lehrgang ist die Schulkommission des GKG betraut.
+2
+Die Schulleiterin oder der Schulleiter und eine Vertretung der Lehrerschaft des Passerelle-Lehrgangs nehmen an der Sitzung der Schulkommission des GKG mit beratender Stimme teil, wenn Geschäfte
+des Passerelle-Lehrgangs behandelt werden.
+1
+
+§ 7.
+1
+
+Maturitätskommission
+
+Die KMK koordiniert und beaufsichtigt die Ergänzungsprüfungen.
+
+2
+
+Passarelleverordnung
+
+424.500
+
+III. Passerelle-Lehrgang und Ergänzungsprüfungen
+§ 8.
+
 Aufnahme
-§ 8. Voraussetzungen für die Aufnahme in den Passerellen-Lehrgang
-sind:
-a) ein Berufsmaturitätszeugnis und
-b) ein Aufnahmegespräch mit der Schulleitung.
+
+Voraussetzungen für die Aufnahme in den Passerelle-Lehrgang sind:
+a)
+ein Berufsmaturitätszeugnis und
+b)
+ein Aufnahmegespräch mit der Schulleitung.
 2
 Die Schulleitung entscheidet gestützt auf die eingereichten Anmeldeunterlagen und das Aufnahmegespräch über die Aufnahme.
 3
 Bei beschränkter Platzzahl werden Personen mit höherem Notendurchschnitt im Berufsmaturitätszeugnis zuerst berücksichtigt.
-Dauer
-§ 9. Der Passerellen-Lehrgang dauert ein Jahr (August–Juni). Die
+1
+
+§ 9.
+Der Passerelle-Lehrgang dauert ein Schuljahr (August – Juni). Die
 Prüfungen finden im darauf folgenden August/September statt.
+1
 
-2
-
-Passerellenverordnung
-
-424.500
+§ 10.
 
 Lernkontrollen
-§ 10. Während des Passerellen-Lehrgangs werden freiwillige Lernkontrollen zur Überprüfung des Leistungsstandes der Studierenden
-durchgeführt. Nicht absolvierte Lernkontrollen können nicht nachgeholt werden.
+
+Während des Passerelle-Lehrgangs werden Lernkontrollen zur
+Überprüfung des Leistungsstandes der Studierenden durchgeführt.
+2
+Nicht absolvierte Lernkontrollen können nicht nachgeholt werden.
+1
+
+§ 11.
+
 Lehrmittel
-§ 11. Der Bezug der vorgeschriebenen Lehrmittel zum Selbststudium ist für den Kursbesuch obligatorisch.
+
+Der Bezug der vorgeschriebenen Lehrmittel zum Selbststudium ist
+für den Besuch des Passerelle-Lehrgangs obligatorisch.
+1
+
+§ 12.
+
 Ergänzungsprüfungen
-§ 12. Prüfungsfächer und -inhalte, Prüfungsart und Bestehensnormen richten sich nach dem Passerellenreglement vom 4. März 2004.
+
+Prüfungsfächer und -inhalte, Prüfungsart und Bestehensnormen richten sich nach dem Reglement über die Ergänzungsprüfungen für die
+Zulassung von Inhaberinnen und Inhabern eines eidgenössischen Berufsmaturitätszeugnisses zu den universitären Hochschulen der EDK
+vom 17. März 2011.
+1
+
+§ 13.
+
 Zulassung
-§ 13. Zu den Ergänzungsprüfungen an der MfB werden Studierende
-zugelassen, welche den ganzen Passerellen-Lehrgang an der MfB absolviert haben.
+
+Zu den Ergänzungsprüfungen am GKG werden Studierende zugelassen, welche den ganzen Passerelle-Lehrgang am GKG absolviert
+und den Unterricht regelmässig besucht haben.
+1
+
+§ 14.
+
 Wiederholung
-§ 14. Wer die Ergänzungsprüfungen nicht besteht, kann den Passerellen-Lehrgang einmal in allen oder nur in den nicht bestandenen Fächern wiederholen.
 
-iv. kosten und rechtsmittel
-Kosten
-§ 15. Die Studien- und Prüfungsgebühren richten sich nach der Kursgeldverordnung für den Passerellen-Lehrgang des Kantons BaselStadt. Die Studierenden haben ausserdem für Lehrmittel und Schulmaterial aufzukommen.
-Rekurs
-§ 16.3) Gegen Verfügungen der in dieser Verordnung genannten Organe kann nach den allgemeinen Bestimmungen an die Vorsteherin
-oder den Vorsteher des Erziehungsdepartementes rekurriert werden.
-
-3)
-
-§ 16 Satz 2 aufgehoben durch RRB vom 20. 1. 2009 (wirksam seit 3. 12. 2009).
+Wer die Ergänzungsprüfungen nicht besteht, kann den PasserelleLehrgang einmal in allen oder nur in den nicht bestandenen Fächern
+wiederholen.
+1
 
 3
-1. 10. 2010 85
 
 424.500
+§ 15.
 
 Berufsmaturitäten
 
-v. schlussbestimmung
-Diese Verordnung ist zu publizieren; sie wird rückwirkend auf Beginn des Schuljahres 2005/2006 am 15. August 2005 wirksam.4)
+Kosten
 
-4)
+Die Studien- und Prüfungsgebühren richten sich nach der Kursgeldverordnung für den Passerelle-Lehrgang des Kantons Basel-Stadt.
+Die Studierenden haben ausserdem für Lehrmittel und Schulmaterial
+aufzukommen.
+1
+
+§ 16.
+
+Rekurs
+
+Gegen Verfügungen der in dieser Verordnung genannten Organe
+kann nach den allgemeinen Bestimmungen an die Vorsteherin oder
+den Vorsteher des Erziehungsdepartements rekurriert werden.
+1
+
+IV. Schlussbestimmung
+
+Diese Verordnung ist zu publizieren; sie wird am 1. August 2011 wirksam. Auf den gleichen Zeitpunkt wird die Verordnung betreffend den
+Passerellen-Lehrgang und die Ergänzungsprüfungen für die Anerkennung von Berufsmaturitätsausweisen für die Zulassung zu den universitären Hochschulen (Passerellenverordnung) vom 18. Oktober 2005
+aufgehoben.
 
 4
-
-Publiziert am 22. 10. 2005.
