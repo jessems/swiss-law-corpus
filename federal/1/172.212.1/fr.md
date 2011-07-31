@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordonnance du 28 juin 2000 sur l'organisation du Département fédéral de l'intérieur (Org DFI)"
 short: "Org DFI"
 lang: "fr"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20100801-fr-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-282-20110801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral de l’intérieur
 (Org DFI)
-du 28 juin 2000 (Etat le 1er août 2010)
+du 28 juin 2000 (Etat le 1er août 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -853,10 +853,10 @@ des produits thérapeutiques (RO 2001 3025). Nouvelle teneur selon le ch. 4 de l
 à l'O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
 RS 414.110
 RS 414.110.3
-Introduit par le ch. 4 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le 1er août
+Introduit par le ch. 4 de l'annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
 2010 (RO 2010 3175).
 RS 414.110
-Introduit par le ch. 4 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le 1er août
+Introduit par le ch. 4 de l'annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
 2010 (RO 2010 3175).
 RS 414.110
 
@@ -898,22 +898,12 @@ Swissmedic, Institut suisse des produits thérapeutiques
 Les tâches et l’organisation de Swissmedic, Institut suisse des produits thérapeutiques, sont régies par la loi du 15 décembre 2000 sur les produits thérapeutiques40 et
 par l’ordonnance du 28 septembre 2001 sur l’organisation de l’Institut suisse des
 produits thérapeutiques41.
+Art. 16g42
 
-Chapitre 4
+Commission de haute surveillance de la prévoyance professionnelle
 
-Dispositions finales
-
-Art. 17
-
-Règlement d’organisation
-
-Le département édicte un règlement d’organisation au sens de l’art. 29 OLOGA.
-Art. 18
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 24 février 1988 instituant le Bureau de l’égalité entre femmes et
-hommes42 est abrogée.
+Les tâches et l’organisation de la Commission de haute surveillance de la prévoyance professionnelle sont régies par loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité43 et par le règlement
+d’organisation et de gestion édicté sur cette base.
 
 34
 35
@@ -924,39 +914,59 @@ hommes42 est abrogée.
 40
 41
 42
+43
 
 12
 
-Introduit par le ch. 4 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le 1er août
+Introduit par le ch. 4 de l'annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
 2010 (RO 2010 3175).
 RS 432.30
-Introduit par le ch. 4 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le 1er août
+Introduit par le ch. 4 de l'annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
 2010 (RO 2010 3175).
 RS 447.1
 RS 220
-Introduit par le ch. 4 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le 1er août
+Introduit par le ch. 4 de l'annexe 3 à l’O du 30 juin 2010, en vigueur depuis le 1er août
 2010 (RO 2010 3175).
 RS 812.21
 RS 812.216
-[RO 1988 408]
+Introduit par le ch. I de l’O du 10 juin 2011, en vigueur depuis le 1er août 2011
+(RO 2011 3321).
+RS 831.40
 
 Organisation du Département fédéral de l’intérieur
 
-Art. 19
+Chapitre 4
+
+Dispositions finales
+
+Art. 17
+
+Règlement d’organisation
 
 172.212.1
 
+Le département édicte un règlement d’organisation au sens de l’art. 29 OLOGA.
+Art. 18
+
+Abrogation du droit en vigueur
+
+L’ordonnance du 24 février 1988 instituant le Bureau de l’égalité entre femmes et
+hommes44 est abrogée.
+Art. 19
+
 Modification du droit en vigueur
 
-...43
+...45
 Art. 20
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2000.
 
-43
+44
+45
 
+[RO 1988 408]
 Les modifications peuvent être consultées au RO 2000 1837.
 
 13
