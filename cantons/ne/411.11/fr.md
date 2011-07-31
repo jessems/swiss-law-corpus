@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.11"
 title: "Règlement général des lycées cantonaux"
 lang: "fr"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/56335/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/56336/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10602"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ mai
 Règlement
 général des lycées cantonaux
 
-Etat en
-août 2010
+Etat au
+er
+1 août 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
@@ -151,8 +152,7 @@ du département.
 2
 
 Font en outre partie de la commission cantonale, avec voix consultative, un
-représentant du service des formations postobligatoires (ci-après: SFPO), un
-5)
+représentant du service des formations postobligatoires et de l'orientation (ci5)
 6)
 7)
 
@@ -162,12 +162,13 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
 2010-2011
 Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
-2010-2011
+er
+2010-2011 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
 
 411.11
-directeur de chacun des lycées, un représentant des écoles professionnelles
-et un représentant du corps enseignant par lycée. Ces derniers n'assistent pas
-aux débats concernant les préavis de nomination.
+après: SFPO), un directeur de chacun des lycées, un représentant des écoles
+professionnelles et un représentant du corps enseignant par lycée. Ces
+derniers n'assistent pas aux débats concernant les préavis de nomination.
 3
 
 Le procès-verbal des séances est tenu par le SFPO.
