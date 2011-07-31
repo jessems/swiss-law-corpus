@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "916.125.2"
 title: "RÈGLEMENT sur les vins vaudois"
 lang: "fr"
-version: "2010-11-15"
-source: "https://www.lexfind.ch/tolv/91492/fr"
+version: "2011-08-01"
+source: "https://www.lexfind.ch/tolv/91496/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18379"
 format: "pdf"
 ---
 
-Adopté le 27.05.2009, entrée en vigueur le 01.06.2009 - Etat au 15.11.2010 (en vigueur)
+Adopté le 27.05.2009, entrée en vigueur le 01.06.2009 - Etat au 01.08.2011 (en vigueur)
 
 RÈGLEMENT
 sur les vins vaudois
@@ -21,25 +21,12 @@ du 27 mai 2009
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 21 novembre 1973 sur la viticulture
-
-A
-
-vu la loi fédérale du 29 avril 1998 sur l’agriculture
-
-B
-
-vu la loi fédérale du 9 octobre 1992 sur les denrées alimentaires
-
-C
-
+vu la loi du 21 novembre 1973 sur la viticulture A
+vu la loi fédérale du 29 avril 1998 sur l’agriculture B
+vu la loi fédérale du 9 octobre 1992 sur les denrées alimentaires C
 vu la loi du 12 décembre 1994 relative à l'exécution de la loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les
-D
-objet usuels
-vu l’ordonnance du 14 novembre 2007 sur la viticulture et l’importation de vin
-
-E
-
+objet usuels D
+vu l’ordonnance du 14 novembre 2007 sur la viticulture et l’importation de vin E
 vu l'ordonnance du DFI du 23 novembre 2005 sur les boissons alcooliques
 vu les préavis du Département de l'économie (ci-après : le département) et du Département de la sécurité et de
 l'environnement
@@ -54,13 +41,8 @@ Chapitre I
 Canton
 
 Art. 1
-
-Appellations d’origine contrôlée comportant les termes "vaudois" ou "Vaud"
-
-2
-
+Appellations d’origine contrôlée comportant les termes "vaudois" ou "Vaud" 2
 1
-
 Les vins issus de raisins récoltés sur le territoire du Canton de Vaud et qui satisfont aux exigences des articles 14 à 21 ont
 droit à l'appellation d'origine contrôlée "Vaud" ou comportant le terme "vaudois" associé à un ou plusieurs noms de
 cépages.
@@ -69,29 +51,26 @@ cépages.
 La mention "Pays de Vaud" n’est pas admise.
 
 Chapitre II
-Art. 2
 
 Régions viticoles
+
+Art. 2
 Définition
-
 1
-
 Il faut entendre par région viticole l'ensemble des vignobles des communes viticoles ayant droit à une appellation
 géographique commune, dont les vins présentent des caractéristiques dues essentiellement à un milieu géographique
 particulier et des caractères organoleptiques analogues.
 Art. 3
+Délimitation 3
 1
-
-Délimitation
-
 Les six régions viticoles du vignoble vaudois sont délimitées ainsi :
-
-
-
-
+a.
+b.
+c.
+d.
 
-
-
+e.
+f.
 
 la région du Chablais comprend toutes les communes viticoles du district d'Aigle ;
 la région de Lavaux comprend toutes les communes viticoles des districts de Lavaux-Oron et de la
@@ -109,31 +88,27 @@ Essert-sous-Champvent, La Sarraz, Mathod, Montcherand, Orbe, Orny, Pompaples, Ra
 Valeyres-sous-Rances, Villars-sous-Champvent, Yverdon-les-Bains et Yvonand ;
 la région de Bonvillars comprend les communes de Bonvillars, Champagne, Concise, Corcelles-près-Concise,
 Fiez, Grandson, Montagny-près-Yverdon, Onnens et Valeyres-sous-Montagny ;
-la région du Vully comprend toutes les communes viticoles du district de la Broye-Vully.
+la région du Vully comprend la commune viticole vaudoise de Vully-les-Lacs et les communes viticoles
+déterminées par la législation fribourgeoise, soit Bas-Vully et Haut-Vully.
 
-916.125.2
 Art. 4
-
-R. vins vaudois
-
 Appellation d’origine contrôlée de région viticole
-
 1
-
 Le vin issu des raisins récoltés sur le territoire d'une région viticole a droit à l'appellation d’origine contrôlée de cette
 région, savoir "Chablais", "Lavaux", "La Côte", "Côtes-de-l'Orbe", "Bonvillars" ou "Vully", pour autant qu’ils répondent
 aux exigences des articles 14 à 21.
 
+916.125.2
 Chapitre III
-Art. 5
-1
+
+R. vins vaudois
 
 Lieux de production
 
+Art. 5
 Définition
-
+1
 Les régions viticoles du vignoble vaudois sont subdivisées en lieux de production.
-
 2
 
 Il faut entendre par lieu de production l'ensemble des vignobles sis sur une ou plusieurs communes viticoles ou parties de
@@ -141,11 +116,8 @@ celles-ci, présentant des caractéristiques géologiques et climatiques commune
 organoleptiques analogues ou ayant acquis de longue date et selon des usages loyaux et constants la mention de ce lieu de
 production.
 Art. 6
-
 Droit à la mention du lieu de production
-
 1
-
 Ont droit à la mention d’un lieu de production les vins d’appellation d’origine contrôlée issus au moins à 60% de raisins
 récoltés sur un lieu de production et à 40% au plus de raisins provenant d’un autre lieu de production de la même région
 viticole.
@@ -154,37 +126,36 @@ viticole.
 La mention d’un lieu de production supprime le droit à la mention conjointe du nom de la commune dont le vin est issu.
 
 Art. 7
-1
-
 Lieux de production de la région du Chablais
-
-La région du Chablais est subdivisée en lieux de production qui donnent droit aux mentions ci-après :
-
-
-
-
-
-
-Art. 8
 1
+La région du Chablais est subdivisée en lieux de production qui donnent droit aux mentions ci-après :
+1.
+2.
+3.
+4.
+5.
 
 Mention "Aigle" : commune d'Aigle.
 Mention "Villeneuve" : communes de Villeneuve et de Roche.
 Mention "Yvorne" : communes d'Yvorne et de Corbeyrier.
 Mention "Ollon" : commune d'Ollon.
 Mention "Bex" : communes de Bex et de Lavey.
+
+Art. 8
 Lieux de production de la région de Lavaux
-
+1
 La région de Lavaux est subdivisée en lieux de production qui donnent droit aux mentions ci-après :
-
-
-
+1.
+2.
+3.
 
-
+4.
 
-
-
-
+5.
+6.
+7.
+
+8.
 
 Mention "Lutry" : communes de Lutry (hormis le territoire appartenant au lieu de production "Villette"), Pully,
 Paudex et Belmont (hormis le territoire sis à l'est du ruisseau de Bouteiller) et Lausanne.
@@ -203,34 +174,26 @@ Saint-Saphorin), de Corseaux, Jongny et Corsier.
 Mention "Montreux" ou "Vevey" : communes de Montreux, Vevey, Saint-Légier, Blonay, La Tour-de-Peilz et
 Veytaux.
 Mention "Dézaley Grand cru" :
- Territoire de la commune de Puidoux délimité
- à l'ouest : par la coulisse de la Chenalettaz, jusqu'à la route de la Corniche et de là par la limite
+– Territoire de la commune de Puidoux délimité
+– à l'ouest : par la coulisse de la Chenalettaz, jusqu'à la route de la Corniche et de là par la limite
 communale jusqu'au lac ;
- au nord : par le chemin de la Tour de Marsens se prolongeant en ligne droite jusqu'à la coulisse de la
+– au nord : par le chemin de la Tour de Marsens se prolongeant en ligne droite jusqu'à la coulisse de la
 Chenalettaz, le chemin de la Chapotannaz, la route de la Corniche jusqu'au chemin de la Dame, et de
 là par ce chemin jusqu'au ruisseau du Forestay ;
- Les parcelles de vignes, situées au nord de la route de la Corniche, entre le chemin public de la Croix de
+– Les parcelles de vignes, situées au nord de la route de la Corniche, entre le chemin public de la Croix de
 Notre Dame et la Chapotannaz, ont aussi droit à la mention "Dézaley Grand cru".
-
-916.125.2
-
-Vigne et vin
-
-
-
-Art. 9
-1
-
- à l'est : par le ruisseau du Forestay ;
- au sud : par le lac.
- La partie de cette aire sise au nord de la route de la Corniche entre le chemin de la Chapotannaz et la
+– à l'est : par le ruisseau du Forestay ;
+– au sud : par le lac.
+– La partie de cette aire sise au nord de la route de la Corniche entre le chemin de la Chapotannaz et la
 coulisse de la Chenalettaz peut aussi porter la mention "Dézaley-Marsens Grand cru".
 Mention "Calamin Grand cru" :
- Territoire de la commune d'Epesses sis au sud de la route de la Corniche.
-Lieux de production de la région de La Côte
+– Territoire de la commune d'Epesses sis au sud de la route de la Corniche.
 
+Art. 9
+Lieux de production de la région de La Côte
+1
 La région de La Côte est subdivisée en lieux de production qui donnent droit aux mentions ci-après :
-
+1.
 
 Mention "Morges" : territoire viticole des communes de Aclens, Bremblens, Buchillon, Bussy-Chardonney,
 Chavannes-près-Renens, Chigny, Clarmont, Colombier, Crissier, Denens, Denges, Echandens, Echichens,
@@ -241,57 +204,52 @@ Villlars-Sainte-Croix,
 Vaux-sur-Morges,
 Villars-sous-Yens,
 Vufflens-la-Ville,
+
+916.125.2
+
+Vigne et vin
+
 Vufflens-le-Château, Vullierens, Yens.
- Mention "Aubonne" : le territoire de la commune d'Aubonne, sis à l'ouest de la rivière l'Aubonne, hormis le
+Mention "Aubonne" : le territoire de la commune d'Aubonne, sis à l'ouest de la rivière l'Aubonne, hormis le
 territoire concédé au lieu de production "Féchy".
- Mention "Perroy" : territoire des communes de Perroy et d'Allaman, hormis le territoire de la commune de
+3. Mention "Perroy" : territoire des communes de Perroy et d'Allaman, hormis le territoire de la commune de
 Perroy concédé aux lieux de production "Mont-sur-Rolle" et "Féchy".
- Mention "Féchy" : communes de Féchy et de Bougy-Villars, ainsi que le territoire de la commune de Perroy sis
+4. Mention "Féchy" : communes de Féchy et de Bougy-Villars, ainsi que le territoire de la commune de Perroy sis
 au nord de la route de l'Etraz, limité à l'ouest par le ruisseau de la Gaillarde prolongé par la route cantonale de
 Bougy ; commune d'Aubonne, le vignoble des "Curzilles" à l'ouest du ruisseau du Trévelin et au nord de la
 route de Chamberet.
- Mention "Mont-sur-Rolle" : communes de Mont-sur-Rolle, Rolle et d'Essertines-sur-Rolle, ainsi que le
+5. Mention "Mont-sur-Rolle" : communes de Mont-sur-Rolle, Rolle et d'Essertines-sur-Rolle, ainsi que le
 territoire de la commune de Perroy sis au nord de la voie ferrée Lausanne-Genève hormis le territoire concédé
 au lieu de production "Féchy".
- Mention "Tartegnin" : commune de Tartegnin, ainsi que le territoire de la commune de Gilly à l'est du ruisseau
+6. Mention "Tartegnin" : commune de Tartegnin, ainsi que le territoire de la commune de Gilly à l'est du ruisseau
 du Flon La Gillière et au nord de la voie ferrée Lausanne-Genève.
 Le territoire de la commune d'Essertines délimité à l'est par le chemin AF (Creux-du-Mars - Domaine de
 Roussillon), puis en droite ligne sur la jonction route de Bugnaux - chemin de la Romma a droit à la mention
 "Mont-sur-Rolle" ou "Tartegnin".
- Mention "Coteau de Vincy" : commune de Gilly, hormis le territoire concédé au lieu de production
+7. Mention "Coteau de Vincy" : commune de Gilly, hormis le territoire concédé au lieu de production
 "Tartegnin".
- Mention "Bursinel" : communes de Bursinel et de Dully.
- Mention "Vinzel" : communes de Vinzel et de Bursins.
- Mention "Luins" : commune de Luins, ainsi que le territoire de la commune de Begnins à l'est du ruisseau du
+8. Mention "Bursinel" : communes de Bursinel et de Dully.
+9. Mention "Vinzel" : communes de Vinzel et de Bursins.
+10. Mention "Luins" : commune de Luins, ainsi que le territoire de la commune de Begnins à l'est du ruisseau du
 Nant et du vignoble des Sâles de la commune de Gland, à l'est du fossé antichar.
- Mention "Begnins" : territoire viticole des communes de Begnins, Vich et Gland, hormis le territoire de la
+11. Mention "Begnins" : territoire viticole des communes de Begnins, Vich et Gland, hormis le territoire de la
 commune de Begnins et de la commune de Gland concédé au lieu de production "Luins".
- Mention "Nyon" : territoire viticole des communes sises entre les rivières de la Sérine et de la Promenthouse
+12. Mention "Nyon" : territoire viticole des communes sises entre les rivières de la Sérine et de la Promenthouse
 d'une part et la frontière Vaud-Genève d'autre part.
+2.
+
 Art. 10
-1
-
-La région des Côtes-de-l'Orbe constitue un seul lieu de production.
-
-Art. 11
-1
-
-Lieux de production de la région de Bonvillars
-
-La région de Bonvillars constitue un seul lieu de production.
-
-Art. 12
-1
-
 Lieux de production de la région des Côtes-de-l’Orbe
-
-Lieux de production de la région du Vully
-
-La région du Vully constitue un seul lieu de production.
-
-916.125.2
-
-R. vins vaudois
+1
+La région des Côtes-de-l'Orbe constitue un seul lieu de production.
+Art. 11
+Lieux de production de la région de Bonvillars
+1
+La région de Bonvillars constitue un seul lieu de production.
+Art. 12
+Lieux de production de la région du Vully 3
+1
+Le vignoble du Vully constitue un seul lieu de production.
 
 TITRE II
 
@@ -308,42 +266,42 @@ Seuls peuvent porter une des appellations d’origine contrôlée prévue aux ar
 répondant aux exigences des articles 14 à 21.
 
 Chapitre II
-Art. 14
 
 Encépagement
-Cépages admis
 
+Art. 14
+Cépages admis 3
 1
-
 Seuls sont admis les cépages figurant à l’annexe du présent règlement, ainsi que d’autres cépages proposés par
 l’Interprofession et agréés par l’Office cantonal de la viticulture. Celui-ci en tient la liste à jour et la publie chaque année
 jusqu’au 31 juillet.
+2
+
+Pour le vignoble du Vully, seuls sont admis les cépages figurant à l'annexe de l'ordonnance fribourgeoise du 1er
+octobre 2009 sur la vigne et le vin.
 
 Chapitre III
-Art. 15
-1
 
 Méthodes de culture
 
+Art. 15
 Généralités
-
-Les méthodes de culture sont celles qui sont reconnues par l’Office cantonal de la viticulture.
-
-Art. 16
-
-Densité de plantation
-
 1
-
+Les méthodes de culture sont celles qui sont reconnues par l’Office cantonal de la viticulture.
+Art. 16
+Densité de plantation
+1
 Quelle que soit la méthode de culture, la densité de plantation doit être suffisante pour garantir une surface foliaire utile
 d'un mètre carré par kilogramme de raisin.
+
+916.125.2
+
+R. vins vaudois
+
 Art. 17
+Arrosage 3
 1
-
-Arrosage
-
-L'arrosage des vignes en production est en principe interdit.
-
+L'arrosage des vignes en production est en principe interdit, hormis pour le vignoble du Vully.
 2
 
 L’Office cantonal de la viticulture peut autoriser l'arrosage de parcelles sujettes à un déficit hydrique, ainsi que lors
@@ -353,173 +311,94 @@ d'années de sécheresse.
 En tous les cas, l'arrosage est interdit au-delà de la véraison.
 
 Chapitre IV
-Art. 18
-1
 
 Teneurs naturelles minimales en sucre
 
-Exigences
-
+Art. 18
+Exigences 3
+1
 Les teneurs naturelles minimales en sucre (% Brix) sont les suivantes :
-Cépages blancs
+Cépages
+blancs
 
 Gamay
 
-Autres cépages rouges
+Autres
+cépages rouges
 
 Chablais
-
-15,9
-
-(65° Oe)
-
-17,0 (70° Oe)
-
-18,2
-
-(75° Oe)
-
+15,9 (65° Oe) 17,0 (70° Oe) 18,2 (75° Oe)
 Lavaux
-
-15,9
-
-(65° Oe)
-
-17,0 (70° Oe)
-
-18,2
-
-(75° Oe)
-
+15,9 (65° Oe) 17,0 (70° Oe) 18,2 (75° Oe)
 La Côte
-
-15,7
-
-(64° Oe)
-
-17,0 (70° Oe)
-
-18,2
-
-(75° Oe)
-
-Côtes de l’Orbe
-
-15,7
-
-(64° Oe)
-
-17,0 (70° Oe)
-
-18,2
-
-(75° Oe)
-
+15,7 (64° Oe) 17,0 (70° Oe) 18,2 (75° Oe)
+Côtes de l'Orbe
+15,7 (64° Oe) 17,0 (70° Oe) 18,2 (75° Oe)
 Bonvillars
+15,7 (64° Oe) 17,0 (70° Oe) 18,2 (75° Oe)
+Dézaley Grand cru 17,3 (71° Oe) 18,9 (78° Oe) 19,3 (80° Oe)
+Calamin Grand cru 17,3 (71° Oe) 18,9 (78° Oe) 19,3 (80° Oe)
+2
+Pour la région du Vully, les teneurs naturelles minimales en sucre (% Brix) sont les suivantes :
+Chasselas
+Autres blancs
+Pinot noir
+Autres rouges
 
 15,7
+17,0
+18,2
+17,0
 
 (64° Oe)
-
-17,0 (70° Oe)
-
-18,2
-
+(70° Oe)
 (75° Oe)
-
-Vully
-
-15,7
-
-(64° Oe)
-
-17,0 (70° Oe)
-
-18,2
-
-(75° Oe)
-
-Dézaley Grand cru
-
-17,3
-
-(71° Oe)
-
-18,9 (78° Oe)
-
-19,3
-
-(80° Oe)
-
-Calamin Grand cru
-
-17,3
-
-(71° Oe)
-
-18,9 (78° Oe)
-
-19,3
-
-(80° Oe)
+(70° Oe)
 
 Art. 19
+Paiement à la qualité
 1
-
 Le paiement de la vendange doit s'effectuer de manière à favoriser sa qualité.
 
 Chapitre V
-Art. 20
-1
-
-Paiement à la qualité
 
 Rendements à l'unité de surface
-Limitation de la production
 
+Art. 20
+Limitation de la production
+1
 Ne peuvent bénéficier d'une appellation d'origine contrôlée que les vins issus de raisins dont la production a été limitée en
 application du règlement sur la limitation de la production et le contrôle officiel de la vendange.
 
-916.125.2
-
-Vigne et vin
-
 Chapitre VI
-Art. 21
-1
 
 Procédés de vinification
 
-Principe
-
+Art. 21
+Principe 3
+1
 Les procédés de vinification doivent correspondre aux pratiques et traitements œnologiques admis par le droit fédéral.
-
-2
-
-Le coupage des vins blancs d’appellation d’origine contrôlée ne peut être effectué qu’avec d’autres vins blancs vaudois de
-classe équivalente.
 3
 
 Le coupage des vins rouges d’appellation d’origine contrôlée ne peut être effectué qu’avec d’autres vins rouges suisses de
 classe équivalente.
+4
+
+L'utilisation de morceaux ou de copeaux de chêne à des fins d'aromatisation est interdite pour les vins d'appellation
+d'origine contrôlée.
 
 Chapitre VII
-Art. 22
-1
-
-Désignation des appellations d’origine contrôlée
-
-La mention "Appellation d'origine contrôlée" doit figurer en toutes lettres sur l'étiquette.
-
-Art. 23
-1
 
 Conditions particulières
 
+Art. 22
+Désignation des appellations d’origine contrôlée
+1
+La mention "Appellation d'origine contrôlée" doit figurer en toutes lettres sur l'étiquette.
+Art. 23
 Désignation des cépages blancs
-
+1
 A droit à l'appellation d'origine contrôlée et sans désignation de cépage tout vin blanc issu d'au moins 90 % de chasselas.
-
 2
 
 Pour les vins blancs d'appellation d'origine contrôlée issus d'un seul cépage autre que le chasselas, la désignation de ce
@@ -529,17 +408,17 @@ cépage est obligatoire.
 Pour les vins blancs issus d'un assemblage de cépages dont les noms ne figurent pas sur l'étiquette, la mention
 "assemblage de cépages" est obligatoire.
 
+916.125.2
+
+Vigne et vin
+
 Chapitre VIII
-Art. 24
 
 Dénominations traditionnelles
 
-Dénomination traditionnelle "Salvagnin"
-
-2
-
+Art. 24
+Dénomination traditionnelle "Salvagnin" 2
 1
-
 Seuls peuvent porter la dénomination traditionnelle "Salvagnin" les vins issus de vendanges de cépages rouges définis à
 l’article 14 du présent règlement, récoltés dans le Canton de Vaud et qui ont atteint une teneur naturelle en sucre
 conforme aux exigences de l’article 18.
@@ -552,11 +431,8 @@ mention de la région viticole, du lieu de production ou de la commune dont le v
 La dénomination traditionnelle "Salvagnin rosé" doit figurer sur l’étiquette des vins vinifiés en rosé, dans le même champ
 visuel que les autres mentions prescrites.
 Art. 25
-
 Dénomination traditionnelle "Dorin"
-
 1
-
 Seuls peuvent porter la dénomination traditionnelle "Dorin" les vins issus de vendanges de chasselas récoltées dans le
 Canton de Vaud qui ont atteint les teneurs naturelles en sucre conformes aux exigences de l’article 18.
 2
@@ -564,42 +440,31 @@ Canton de Vaud qui ont atteint les teneurs naturelles en sucre conformes aux exi
 La dénomination traditionnelle "Dorin" peut être accompagnée des termes "vaudois" ou "Vaud", ou encore de la mention
 de la région viticole dont le vin est issu.
 Art. 26
-
 Droit à l’appellation d’origine contrôlée de vins comportant des dénominations traditionnelles
-
 1
-
 Les vins mentionnés aux articles 24 et 25 doivent répondre aux exigences des articles 14 à 21 et sont des vins
 d’appellation d’origine contrôlée.
 
 Chapitre IX
-Art. 27
 
 Organisation administrative
 
+Art. 27
 Application
-
 1
-
 Le département, en collaboration avec le Service de la consommation et des affaires vétérinaires, est l'autorité compétente
 pour contrôler l'application du présent règlement.
 2
-3
 
 Il peut édicter des directives d'application.
 
+3
+
 Il décide du retrait de l'appellation d'origine contrôlée aux vins qui ne satisfont pas aux conditions du présent règlement et
 de leur déclassement en classes inférieures.
-
-916.125.2
 Art. 28
-
-R. vins vaudois
-
-Commission de dégustation AOC
-
+Commission de dégustation AOC 3
 1
-
 Il est constitué une commission de dégustation des vins d'appellation d'origine contrôlée (Commission de dégustation
 AOC).
 2
@@ -622,27 +487,27 @@ Commission de dégustation.
 
 Lorsque elle décide que la qualité du vin est insuffisante après avoir procédé à son examen organoleptique et, le cas
 échéant, fait procéder à son analyse, elle en informe le département.
+7
+
+Pour l'examen organoleptique des vins du Vully, l'organisme désigné par la législation fribourgeoise exerce les fonctions
+réservées à la commission de dégustation, notamment celles prévues aux alinéas 5 et 6 du présent article.
 Art. 29
-
 Prélèvement des échantillons
-
 1
-
 Les échantillons de vin conditionnés dans leurs emballages définitifs sont prélevés par les soins du Service de la
 consommation et des affaires vétérinaires, ou par tout autre organe désigné par le département, chez le producteur, le
 négociant ou dans le commerce.
 2
-3
 
 La procédure de prélèvement est fixée par le département.
+
+3
+
 Lorsqu'ils sont prélevés à la source, les échantillons sont fournis en tous les cas sans contrepartie.
 
 Art. 30
-
 Exécution des contrôles
-
 1
-
 Les contrôles effectués par le département, le Service de la consommation et des affaires vétérinaires et la Commission de
 dégustation pour vérifier si un vin peut être reconnu d'appellation d'origine contrôlée donnent lieu à la perception
 d'émoluments auprès du fournisseur responsable.
@@ -650,16 +515,17 @@ d'émoluments auprès du fournisseur responsable.
 
 Le Service de la consommation et des affaires vétérinaires applique son tarif.
 
+916.125.2
+
+R. vins vaudois
+
 3
 
 Les émoluments perçus par l’Office cantonal de la viticulture et la Commission de dégustation font l'objet d'un tarif du
 Conseil d'Etat.
 Art. 31
-
 Recours
-
 1
-
 Les décisions du département retirant l'appellation d'origine contrôlée et ordonnant le déclassement peuvent faire l'objet
 d'un recours au Tribunal cantonal, Cour de droit administratif et public.
 
@@ -672,13 +538,8 @@ Chapitre I
 Mentions communales
 
 Art. 32
-
-Droit à la mention d’un nom de commune
-
-2
-
+Droit à la mention d’un nom de commune 2
 1
-
 Ont droit à la mention d’un nom de commune les vins d’appellation d’origine contrôlée issus au moins à 60% de raisins
 récoltés sur le territoire de cette commune et à 40% au plus de raisins provenant d’une autre commune appartenant au
 même lieu de production.
@@ -696,24 +557,17 @@ d’origine contrôlée issus de raisins exclusivement récoltés sur le territo
 Les noms des communes ici visés sont ceux des communes existantes au 1er juin 2009. Lorsque des communes viticoles
 ont fusionné, le vin qui est issu du nouveau territoire peut également porter le nom de la nouvelle commune.
 
-916.125.2
-
-Vigne et vin
-
 Chapitre II
-Art. 33
-1
 
 Autres mentions
-Clos
-
 2
 
+Art. 33
+Clos
+1
 La mention "clos..." s'applique à la récolte d'une ou plusieurs parcelles qui
-
-
-
-Art. 34
+a.
+b.
 
 sont cadastrées comme telles. Dans les cas justifiés, la mention peut être étendue à une ou plusieurs parcelles
 contiguës aux vignes considérées, pour autant qu'elles bénéficient des mêmes conditions de sol et d'exposition ;
@@ -721,10 +575,9 @@ ou
 doivent être séparées des vignes voisines par une clôture, un mur, une haie vive, une falaise ou autre accident
 du terrain. La mention est alors formée du nom cadastral associé au mot "clos".
 
+Art. 34
 Château
-
 1
-
 La mention "château..." s'applique à la récolte d'une ou plusieurs parcelles voisines, formant une unité d'exploitation
 homogène, faisant partie de la propriété comprenant un bâtiment historiquement ou traditionnellement désigné
 comme château.
@@ -737,18 +590,12 @@ traditionnellement désigné comme château.
 La mention est formée du terme "château" associé au nom historique ou traditionnel du bâtiment considéré.
 
 Art. 35
-1
-
 Abbaye
-
-Les dispositions de l'article 34 sont applicables par analogie.
-
-Art. 36
-
-Domaine
-
 1
-
+Les dispositions de l'article 34 sont applicables par analogie.
+Art. 36
+Domaine
+1
 La mention "domaine..." s'applique à la récolte d'une ou plusieurs parcelles de même nature, situées en principe dans le
 même lieu de production, et formant une unité d'exploitation homogène.
 2
@@ -764,19 +611,18 @@ Seule la mention d'un domaine répondant aux conditions précitées peut être f
 La mention "domaine..." ne peut être constituée avec les termes "clos", "château" ou "abbaye" que si toutes les parcelles
 constituant le domaine ont droit à cette désignation selon les articles 33, 34 ou 35.
 Art. 37
-
 Nom cadastral
-
 1
-
 La mention d’un nom cadastral (nom géographique de la mensuration officielle) s'applique à la récolte d'une ou plusieurs
 parcelles cadastrées sous ce nom.
+
+916.125.2
+
+Vigne et vin
+
 Art. 38
-
 Vinification et encavage des vins portant des mentions particulières
-
 1
-
 Les vins portant les mentions prévues aux articles 33 à 36 peuvent être vinifiés et encavés ailleurs que dans l’unité
 d’exploitation concernée, pour autant qu’ils le soient de manière distincte.
 2
@@ -784,19 +630,13 @@ d’exploitation concernée, pour autant qu’ils le soient de manière distinct
 Les indications telles que par exemple "vinification au château" ou "mise en bouteilles au domaine" doivent être
 conformes à la réalité.
 Art. 39
-
 Mention du lieu de production
-
 1
-
 Un vin portant une des mentions prévues aux articles 33 à 37 peut également comporter la mention de la commune ou du
 lieu de production auquel le territoire viticole concerné appartient en totalité ou en majorité.
 Art. 40
-
 Noms de fantaisie
-
 1
-
 L'emploi de noms de fantaisie (marques de commerce) constitués avec les mentions prévues aux articles 33 à 37 est
 prohibé.
 2
@@ -806,22 +646,16 @@ sans renommée d'une parcelle viticole, ou qui en est dérivé, n'est autorisé 
 déposée" ou du sigle ® , associé à ce nom et nettement visible et lisible. Il en est de même des autres noms cadastraux qui
 ont fait l'objet d'un long usage paisible. Cet emploi est limité aux vins ayant droit à la mention du lieu de production.
 
-916.125.2
-
-R. vins vaudois
-
 Chapitre III
-Art. 41
-1
-2
 
 Organisation administrative
 
-Commission des désignations
-
+Art. 41
+Commission des désignations 2
+1
+Il est constitué une commission des désignations.
 2
 
-Il est constitué une commission des désignations.
 Ses membres sont nommés pour la durée de la législature par le Conseil d'Etat. Ils sont rééligibles.
 
 3
@@ -842,11 +676,8 @@ cantonal, Cour de droit administratif et public, en les formes et délais prévu
 La Commission des désignations perçoit un émolument de Fr. 300.- à Fr. 2’000.- pour ses décisions, frais éventuels
 d'expertise non compris.
 Art. 42
-
 Mutations
-
 1
-
 Toute mutation intervenant pour une mention prévue aux articles 33 à 36, telle que changement de propriétaire, extension
 d'un domaine, etc., doit être annoncée sans tarder à l'Office cantonal de la viticulture, au plus tard avant la prochaine
 récolte.
@@ -860,11 +691,8 @@ Chapitre I
 Définitions
 
 Art. 43
-
 Grand cru
-
 1
-
 La mention "Grand cru" est réservée aux vins bénéficiant d’une mention de lieu de production ou de commune et issus au
 moins à 90% de raisins récoltés sur le lieu de production ou la commune, et à 10% au plus de raisins provenant d’un autre
 lieu de production de la même région viticole.
@@ -874,19 +702,16 @@ A l’exception du Dézaley Grand cru et du Calamin Grand cru, les vins bénéfi
 issus de vendanges dont la teneur naturelle en sucre est supérieure de 5°Oe aux minima prévus à l’article 18 du présent
 règlement.
 3
-4
 
 Les vins bénéficiant de la mention "Grand cru" ne peuvent pas être coupés.
+
+4
+
 La mention du millésime est obligatoire.
 
 Art. 44
-
-Premier grand cru
-
-2
-
+Premier grand cru 2
 1
-
 La mention "Premier grand cru" est réservée aux vins bénéficiant d'une des mentions prévues aux articles 33 à 37 ou du
 lieu-dit dont ils sont issus. Son emploi est subordonné à une autorisation délivrée par la Commission des Premiers grands
 crus.
@@ -894,88 +719,69 @@ crus.
 
 Les conditions complémentaires donnant droit à la mention Premier grand cru sont définies par les articles 45 à 51.
 
+916.125.2
 Chapitre II
-Art. 45
-1
 
-Dossier technique
-
-L’obtention de la mention Premier grand cru est subordonnée à la soumission d’un dossier technique portant:
-
-
-
-2
+R. vins vaudois
 
 Conditions d’octroi de la mention Premier grand cru
+
+Art. 45
+Dossier technique
+1
+L’obtention de la mention Premier grand cru est subordonnée à la soumission d’un dossier technique portant:
+a.
+b.
 
 sur les critères pédo-climatiques tels que type de sol, microclimat, orientation, pente, altitude ;
 sur la notoriété du produit, notamment sur des références historiques qualitatives et sur l’obtention de
 distinctions ou de labels.
-
+2
 Un dossier technique doit être fourni pour chaque parcelle ou fraction de parcelle faisant l’objet d’une demande
 d’attribution de la mention Premier grand cru.
-
-916.125.2
-
-Vigne et vin
-
 Art. 46
-
 Pratiques viticoles
-
 1
-
 Les vins doivent être obtenus conformément au cahier des charges de la production intégrée, de la production biologique
 ou de pratiques équivalentes.
 2
-3
 
 La densité de plantation minimale est de 6'000 pieds par hectare.
+
+3
+
 Les vendanges doivent être effectuées manuellement.
 
 Art. 47
+Cépages admis 2
 1
-
-Cépages admis
-
-2
-
 Les cépages admis sont le chasselas, le pinot noir et le gamay.
-
 2
 
 D'autres cépages peuvent être admis par l'Office cantonal de la viticulture sur proposition de la Commission des Premiers
 grands crus pour autant que :
-
-
-
+a.
+b.
+c.
 
 la démonstration de leur importance qualitative puisse être apportée pour la région donnée ;
 une dégustation portant sur plusieurs millésimes et plusieurs producteurs fournisse des résultats probants ;
 ils couvrent au moins le 5% de la surface totale de leurs couleurs dans la région de production dont ils
 proviennent.
-
 3
-
 Peuvent aussi bénéficier de la mention "Premier grand cru" les vins issus d'une parcelle comportant, outre les cépages
 rouges admis, 5% d'autres cépages rouges.
 Art. 47a
+Assemblages admis 2
 1
-2
-
-Assemblages admis
-
-2
-
 L'assemblage de pinot noir et de gamay est admis.
+2
+
 La Commission des Premiers grands crus se détermine quant aux assemblages de cépages nouvellement admis.
 
 Art. 48
-
 Rendement
-
 1
-
 Le rendement maximal, exprimé en litre de vin clair par mètre carré, est de 0,80 pour le chasselas et de 0,64 pour le pinot
 noir et le gamay.
 2
@@ -983,119 +789,100 @@ noir et le gamay.
 Les droits de production font l’objet d’un acquit spécifique.
 
 Art. 49
-1
-
 Assemblage et coupage
-
-L’assemblage et le coupage avec d’autres vins sont interdits.
-
-Art. 50
-
-Teneurs naturelles minimales en sucre
-
 1
-
+L’assemblage et le coupage avec d’autres vins sont interdits.
+Art. 50
+Teneurs naturelles minimales en sucre
+1
 Les vins bénéficiant de la mention "Premier grand cru" doivent être issus de vendanges dont la teneur naturelle en sucre
 est d’au moins 18,2% Brix (75°Oe) pour le chasselas, 19,3% Brix (80°Oe) pour le gamay et 20,5% Brix (85°Oe) pour le
 pinot noir.
 Art. 51
+Dispositions particulières
 1
+La vinification et la mise en bouteille doivent avoir intégralement lieu dans le Canton de Vaud.
 2
+
+Les bouteilles utilisées doivent être de forme vaudoise et de contenances suivantes : 35, 37.5, 70, 75, 140 ou 150 cl.
+
 3
+
+La mention du millésime est obligatoire.
+
 4
 
-Dispositions particulières
-
-La vinification et la mise en bouteille doivent avoir intégralement lieu dans le Canton de Vaud.
-Les bouteilles utilisées doivent être de forme vaudoise et de contenances suivantes : 35, 37.5, 70, 75, 140 ou 150 cl.
-La mention du millésime est obligatoire.
 Les vins doivent présenter une teneur en sucres résiduels inférieure à 4 grammes par litre.
 
 Chapitre III
-Art. 52
-1
 
 Organisation administrative
 
+Art. 52
 Commission des Premiers grands crus
-
+1
 Il est constitué une commission des Premiers grands crus (ci-après : Commission PGC).
-
 2
 
 Ses membres sont nommés pour la durée de la législature par le Conseil d'Etat, sur proposition des organisations
 professionnelles. Ils sont rééligibles.
 3
-4
 
-A
-
-Le département en fixe les règles d'organisation et de fonctionnement . Il peut déléguer des tâches à l’Interprofession.
-
-Les décisions de la Commission PGC sont motivées. Elles sont susceptibles d’un recours, dans un délai de 30 jours dès
-notification, devant le chef du département.
+Le département en fixe les règles d'organisation et de fonctionnement A. Il peut déléguer des tâches à l’Interprofession.
 
 916.125.2
 
-R. vins vaudois
+Vigne et vin
+4
 
+Les décisions de la Commission PGC sont motivées. Elles sont susceptibles d’un recours, dans un délai de 30 jours dès
+notification, devant le chef du département.
 5
 
 La Commission PGC perçoit un émolument de Fr. 100.- à Fr 2'000.- pour ses décisions, frais éventuels d’expertise non
 compris.
 Art. 53
-1
-
 Compétences de la Commission PGC
-
+1
 La Commission PGC examine les dossiers déposés et se prononce sur l’octroi des mentions Premier grand cru.
-
 2
 
 Elle organise les dégustations, les visites de vignobles et tous autres examens nécessaires à l’octroi ou au maintien de la
 mention Premier grand cru.
 3
 
-Lorsque les conditions requises ne sont plus réunies, elle en informe le département qui retire le droit à la mention Premier
-grand cru.
+Lorsque les conditions requises ne sont plus réunies, elle en informe le département qui retire le droit à la mention
+Premier grand cru.
 Art. 54
-1
-
 Prélèvement des échantillons et exécution des contrôles
-
-Le prélèvement des échantillons et les contrôles sont effectués conformément aux dispositions des articles 29 et 30.
-
-Art. 55
-
-Recours
-
 1
-
+Le prélèvement des échantillons et les contrôles sont effectués conformément aux dispositions des articles 29 et 30.
+Art. 55
+Recours
+1
 Les décisions du département retirant le droit à la mention Premier grand cru peuvent faire l'objet d'un recours au Tribunal
 cantonal, Cour de droit administratif et public, en les formes et délais prévus par la loi sur la procédure administrative.
 
 TITRE V
-Art. 56
 
 TERMES VINICOLES SPECIFIQUES
+
+Art. 56
 Sélection de grains nobles
-
 1
-
 La mention "Sélection de grains nobles" est réservée aux vins d’appellation d’origine contrôlée élaborés avec des raisins
 atteints par la pourriture noble.
 2
-3
 
 La teneur naturelle minimale en sucre est au minimum de 26,0% Brix (110°Oe).
+
+3
+
 Tout enrichissement ou concentration est interdit.
 
 Art. 57
-
 Vendanges tardives
-
 1
-
 La mention "Vendanges tardives" est réservée aux vins d’appellation d’origine contrôlée issus de raisins récoltés au
 moins 14 jours après la date usuelle des vendanges de l’appellation et du cépage considéré.
 2
@@ -1103,11 +890,8 @@ moins 14 jours après la date usuelle des vendanges de l’appellation et du cé
 La richesse naturelle en sucre doit être supérieure à la moyenne de l’année.
 
 Art. 58
-
 Vin doux naturel
-
 1
-
 La mention "Vin doux naturel" est réservée aux vins de liqueur d’appellation d’origine contrôlée ayant une teneur en
 alcool d’au moins 15% volume et d’au plus 22% volume, obtenus à partir de moût de raisin, de moût de raisin en cours de
 fermentation ou de vin, par addition de vin ou d’alcool neutre d’origine vinique.
@@ -1117,22 +901,18 @@ Cette mention est réservée aux vins issus de raisins dont la production a ét�
 limitation de la production et le contrôle officiel de la vendange.
 
 TITRE VI
-Art. 59
 
 DISPOSITIONS PÉNALES, TRANSITOIRES, ABROGATOIRES ET FINALES
+
+Art. 59
 Dispositions pénales
-
 1
-
 Les contraventions aux prescriptions du présent règlement sont réprimées conformément aux dispositions pénales de la loi
 fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels et à la loi relative à l'exécution de la loi fédérale
 du 9 octobre 1992 sur les denrées alimentaires et les objets usuels.
 Art. 60
-
 Dispositions transitoires
-
 1
-
 Les vins issus des vendanges 2008 ou antérieures peuvent être mis dans le commerce jusqu’à épuisement des stocks, ou
 utilisés comme vins de coupage et d’assemblage de cépages ou de millésimes.
 2
@@ -1140,282 +920,179 @@ utilisés comme vins de coupage et d’assemblage de cépages ou de millésimes.
 Dans des cas exceptionnels, les mentions conformes aux dispositions de l’ancien droit et qui ont fait l'objet d'un long
 usage paisible jusqu'à l'entrée en vigueur du présent règlement peuvent subsister.
 Art. 61
-1
-
 Abrogation
-
-Les règlements suivants sont abrogés:
-
-916.125.2
-
-Vigne et vin
-
-
-
-
-
-Art. 62
 1
+Les règlements suivants sont abrogés:
+–
+–
+–
+–
 
 règlement du 19 juin 1985 sur les appellations d’origine des vins vaudois
 règlement du 21 août 1985 concernant la mise dans le commerce des vins vaudois
 règlement du 26 mars 1993 sur la qualité des vins vaudois
 règlement du 28 juin 1995 sur les appellations d’origine contrôlées des vins vaudois.
-Exécution et entrée en vigueur
 
+916.125.2
+
+R. vins vaudois
+
+Art. 62
+Exécution et entrée en vigueur
+1
 Le Département de l'économie et celui de la sécurité et de l'environnement sont chargés de l'exécution du présent
 règlement qui entre en vigueur le 1er juin 2009, à l'exception des articles 44 à 55 dont l'entrée en vigueur sera fixée
 ultérieurement.
+Les articles 44 à 55 sont entrés en vigueur le 15 novembre 2010 (FAO 19.11.2010).
 
-Annexe : Liste des cépages (art. 14)
-1. Cépages blancs
+Cépages admis pour l'appellation d'origine contrôlée
+En application de l'article 14, alinéa 1 du règlement sur les vins vaudois du 27 mai 2009, la liste des
+cépages admis pour l'appellation d'origine contrôlée s'établit comme suit :
+Cépages blancs
 1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+26.
+27.
+28.
+29.
+30.
+31.
+32.
+33.
+34.
+35.
+36.
 
 Aligoté
-
-18.
-
-Lafnetscha
-
-2.
-
 Altesse
-
-19.
-
-Marsanne
-
-3.
-
 Amigne
-
-20.
-
-Muscat/Muscat Ottonel
-
-4.
-
 Arvine (petite)
-
-20.
-
-Müller-Thurgau
-
-5.
-
 Auxerrois
-
-21.
-
-Pinot gris/Malvoisie
-
-6.
-
 Chardonnay
-
-22.
-
-Pinot blanc
-
-7.
-
 Charmont
-
-23.
-
-Räuschling
-
-8.
-
 Chasselas/Chasselas violet
-
-24.
-
-Rèze
-
-9.
-
 Chenin blanc
-
-25.
-
-Riesling
-
-10.
-
 Completer
-
-26.
-
-Roussanne
-
-11.
-
 Doral
-
-27.
-
-Sauvignon blanc
-
-12.
-
 Elbling
-
-28.
-
-Sauvignon gris
-
-13.
-
 Freisamer/Freiburger
-
-29.
-
-Savagnin blanc
-
-14.
-
 Gewürztraminer
-
-30.
-
-Sémillon
-
-15.
-
 Gouais
-
-31.
-
-Seyval blanc
-
-16.
-
 Humagne blanc
-
-32.
-
-Sylvaner
-
-17.
-
+Johanniter
 Kerner
-
-33.
-
+Lafnetscha
+Marsanne blanche/Hermitage/Ermitage
+Müller Thurgau
+Muscat/Muscat Ottonel
+Pinot blanc
+Pinot gris/Malvoisie
+Räuschling
+Rèze
+Riesling
+Roussanne
+Sauvignon blanc
+Sauvignon gris
+Savagnin blanc
+Sémillon
+Seyval blanc
+Solaris
+Sylvaner
 Viognier
 
-2. Cépages rouges
+Cépages rouges
 1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+26.
+27.
+28.
 
 Ancelotta
-
-14.
-
-Mara
-
-2.
-
 Bondola
-
-15.
-
-Galotta
-
-3.
-
+Cabernet Dorsa
 Cabernet franc
-
-16.
-
-Garanoir
-
-4.
-
-Cabernet-Sauvignon
-
-17.
-
-Humagne rouge
-
-5.
-
+Cabernet Sauvignon
 Carminoir
-
-18.
-
-Léon Millot
-
-6.
-
 Cornalin
-
-19.
-
-Malbec
-
-7.
-
 Dakapo
-
-20.
-
-Maréchal Foch
-
-8.
-
 Diolinoir
-
-21.
-
-Mondeuse
-
-9.
-
 Dornfelder
-
-22.
-
-Merlot
-
-10.
-
 Dunkelfelder
-
-23.
-
-Pinot noir/Servagnin
-
-11.
-
 Freisa
-
-24.
-
-Regent
-
-12.
-
+Galotta
 Gamaret
-
-25.
-
+Gamay/Plant Robert Robez Robaz
+Garanoir
+Humagne rouge
+Léon Millot
+Malbec
+Mara
+Maréchal Foch
+Merlot
+Mondeuse
+Pinot noir/Servagnin
+Regent
 Seibel 5455/Plantet
-
-13.
-
-Gamay/Plant Robert Robez
-
-26.
-
 Syrah
+Trousseau
+
+Cette liste entre en vigueur le 1er août 2011.
+Pour le vignoble de Vully, conformément à l'article 14, alinéa 2 du règlement précité, seuls sont admis
+les cépages figurant à l'annexe de l'ordonnance fribourgeoise du 1er octobre 2009 sur la vigne et le vin.
+(FAO du 29.07.2011)
 
 Tableau des modifications ( RVV )
 
 916.125.2
 
 en vigueur
-Etat au 15.11.2010
+Etat au 01.08.2011
 
 Règlement sur les vins vaudois (RVV)
 du 27.05.2009
@@ -1510,12 +1187,17 @@ Alinéa(s)
 1
 2
 4
+
+En vigueur le
+
 3
 1
 2
 3
 
-En vigueur le
+916.125.2-03
+
+modif. en
 
 Etat
 Modification
@@ -1528,6 +1210,8 @@ Modification
 Introduction
 Introduction
 
+(RA/FAO 08.07.2011)
+
 historique
 historique
 historique
@@ -1536,6 +1220,76 @@ historique
 historique
 historique
 historique
+historique
+
+ev le 01.07.2011
+
+(RA/FAO 08.07.2011)
+
+bloc le 29.06.2011
+Actes liés
+Art.
+3
+12
+14
+17
+18
+18
+21
+28
+
+Alinéa(s)
+1f
+
+En vigueur le
+
+2
+1
+1
+2
+4
+7
+
+916.125.2-04
+
+modif. en
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Modification
+Introduction
+Introduction
+Introduction
+
+(RA/FAO 29.07.2011)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.08.2011
+
+(RA/FAO 29.07.2011)
+
+bloc le 29.07.2011
+Art.
+Annexe
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
+
 historique
 
 916.125.2
@@ -1549,11 +1303,11 @@ lien vers acte en vigueur
 Règlement sur les vins vaudois (RVV)
 du 27.05.2009
 Préambule
-Comm. A : Loi du 21.11.1973 sur la viticulture ( RSV 916.125)
+Comm. A : Loi du 21.11.1973 sur la viticulture (RSV 916.125)
 Comm. B : Loi fédérale du 29.04.1998 sur l’agriculture (RS 910.1)
 Comm. C : Loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0)
 Comm. D : Loi du 12.12.1994 relative à l'exécution de la loi fédérale du 09.10.1992 sur les denrées
-alimentaires et les objets usuels ( RSV 817.01)
+alimentaires et les objets usuels (RSV 817.01)
 Comm. E : Actuellement ordonnance du 07.12.1998 sur la viticulture et l’importation de vin (RS 916.140)
 
 Art. 52
@@ -1563,245 +1317,144 @@ lien vers article
 Comm. A : Voir règlement du 23 septembre 2010 sur l'organisation et le fonctionnement de la Commission
 des Premiers grands crus (FAO 19.11.2010)
 
-Annexe : Liste des cépages (art. 14)
-1. Cépages blancs
+Cépages admis pour l'appellation d'origine contrôlée
+En application de l'article 14, alinéa 1 du règlement sur les vins vaudois du 27 mai 2009, la liste des
+cépages admis pour l'appellation d'origine contrôlée s'établit comme suit :
+Cépages blancs
 1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+26.
+27.
+28.
+29.
+30.
+31.
+32.
+33.
+34.
+35.
+36.
 
 Aligoté
-
-18.
-
-Lafnetscha
-
-2.
-
 Altesse
-
-19.
-
-Marsanne
-
-3.
-
 Amigne
-
-20.
-
-Muscat/Muscat Ottonel
-
-4.
-
 Arvine (petite)
-
-20.
-
-Müller-Thurgau
-
-5.
-
 Auxerrois
-
-21.
-
-Pinot gris/Malvoisie
-
-6.
-
 Chardonnay
-
-22.
-
-Pinot blanc
-
-7.
-
 Charmont
-
-23.
-
-Räuschling
-
-8.
-
 Chasselas/Chasselas violet
-
-24.
-
-Rèze
-
-9.
-
 Chenin blanc
-
-25.
-
-Riesling
-
-10.
-
 Completer
-
-26.
-
-Roussanne
-
-11.
-
 Doral
-
-27.
-
-Sauvignon blanc
-
-12.
-
 Elbling
-
-28.
-
-Sauvignon gris
-
-13.
-
 Freisamer/Freiburger
-
-29.
-
-Savagnin blanc
-
-14.
-
 Gewürztraminer
-
-30.
-
-Sémillon
-
-15.
-
 Gouais
-
-31.
-
-Seyval blanc
-
-16.
-
 Humagne blanc
-
-32.
-
-Sylvaner
-
-17.
-
+Johanniter
 Kerner
-
-33.
-
+Lafnetscha
+Marsanne blanche/Hermitage/Ermitage
+Müller Thurgau
+Muscat/Muscat Ottonel
+Pinot blanc
+Pinot gris/Malvoisie
+Räuschling
+Rèze
+Riesling
+Roussanne
+Sauvignon blanc
+Sauvignon gris
+Savagnin blanc
+Sémillon
+Seyval blanc
+Solaris
+Sylvaner
 Viognier
 
-2. Cépages rouges
+Cépages rouges
 1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+26.
+27.
+28.
 
 Ancelotta
-
-14.
-
-Mara
-
-2.
-
 Bondola
-
-15.
-
-Galotta
-
-3.
-
+Cabernet Dorsa
 Cabernet franc
-
-16.
-
-Garanoir
-
-4.
-
-Cabernet-Sauvignon
-
-17.
-
-Humagne rouge
-
-5.
-
+Cabernet Sauvignon
 Carminoir
-
-18.
-
-Léon Millot
-
-6.
-
 Cornalin
-
-19.
-
-Malbec
-
-7.
-
 Dakapo
-
-20.
-
-Maréchal Foch
-
-8.
-
 Diolinoir
-
-21.
-
-Mondeuse
-
-9.
-
 Dornfelder
-
-22.
-
-Merlot
-
-10.
-
 Dunkelfelder
-
-23.
-
-Pinot noir/Servagnin
-
-11.
-
 Freisa
-
-24.
-
-Regent
-
-12.
-
+Galotta
 Gamaret
-
-25.
-
+Gamay/Plant Robert Robez Robaz
+Garanoir
+Humagne rouge
+Léon Millot
+Malbec
+Mara
+Maréchal Foch
+Merlot
+Mondeuse
+Pinot noir/Servagnin
+Regent
 Seibel 5455/Plantet
-
-13.
-
-Gamay/Plant Robert Robez
-
-26.
-
 Syrah
+Trousseau
+
+Cette liste entre en vigueur le 1er août 2011.
+Pour le vignoble de Vully, conformément à l'article 14, alinéa 2 du règlement précité, seuls sont admis
+les cépages figurant à l'annexe de l'ordonnance fribourgeoise du 1er octobre 2009 sur la vigne et le vin.
+(FAO du 29.07.2011)
