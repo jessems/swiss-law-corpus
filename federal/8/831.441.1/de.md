@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543"
 title: "Verordnung vom 18. April 1984 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVV 2)"
 short: "BVV 2"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20110101-de-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20110801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.441.1
 
 (BVV 2)
-vom 18. April 1984 (Stand am 1. Januar 2011)
+vom 18. April 1984 (Stand am 1. August 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 97 Absatz 1 des Bundesgesetzes vom 25. Juni 19821
@@ -1989,53 +1989,52 @@ Rückstellungen und Schwankungsreserven
 Die Vorsorgeeinrichtung legt in einem Reglement Regeln zur Bildung von Rückstellungen und Schwankungsreserven fest. Dabei ist der Grundsatz der Stetigkeit zu
 beachten.
 
-2b. Abschnitt:119 Loyalität in der Vermögensverwaltung
+2b. Abschnitt:119 Integrität und Loyalität der Verantwortlichen
 Art. 48f
 
-Interessenkonflikte und Vermögensvorteile
-(Art. 53a Bst. a BVG)
+Anforderungen an die Geschäftsführung und Vermögensverwaltung
+(Art. 51b Abs. 1 BVG)
 
-1 Personen und Institutionen, die mit der Anlage und Verwaltung von Vorsorgever-
+1 Personen, welche die Geschäftsführung einer Vorsorgeeinrichtung oder einer
+Einrichtung, die nach ihrem Zweck der beruflichen Vorsorge dient, ausüben, müssen
+gründliche praktische und theoretische Kenntnisse im Bereich der beruflichen Vorsorge nachweisen.
+2 Personen
 
-mögen betraut sind, dürfen Eigengeschäfte tätigen, sofern solche Geschäfte durch
-die zuständigen Organe nicht ausdrücklich untersagt worden sind und nicht missbräuchlich sind.
-2 Missbräuchlich
-
-sind namentlich die folgenden Verhaltensweisen, unabhängig
-davon, ob daraus Vermögensvorteile resultieren oder nicht:
-a.
-
-das Ausnützen eines kursrelevanten Informationsvorsprunges zur Erlangung
-eines Vermögensvorteils;
-
-b.
-
-das Handeln in einem Titel oder in einer Anlage, solange die Vorsorgeeinrichtung mit diesem Titel oder dieser Anlage handelt und sofern der Vorsorgeeinrichtung daraus ein Nachteil entstehen kann. Dem Handel gleichgestellt
-ist die Teilnahme an solchen Geschäften in anderer Form;
-
-c.
-
-das Tätigen von Anlagen in Kenntnis von geplanten oder beschlossenen
-Transaktionen der Vorsorgeeinrichtung («front running»).
-
-3 Das Tätigen von Parallelanlagen («parallel running») ist erlaubt, sofern der Vor-
-
-sorgeeinrichtung daraus keine Nachteile erwachsen.
+und Institutionen, die mit der Vermögensverwaltung betraut werden,
+müssen dazu befähigt sein und Gewähr bieten, dass sie insbesondere die Anforderungen nach Artikel 51b Absatz 1 BVG erfüllen und die Artikel 48g–48l einhalten.
 Art. 48g
 
-Persönliche Vermögensvorteile: Offenlegung
-(Art. 53a Bst. a und c BVG)
+Prüfung der Integrität und Loyalität der Verantwortlichen
+(Art. 51b Abs. 1 BVG)
 
-Personen und Institutionen, die mit der Anlage und Verwaltung von Vorsorgevermögen betraut sind, haben dem paritätischen Organ jährlich eine schriftliche Erklärung darüber abzugeben, ob und welche persönlichen Vermögensvorteile sie im
-Zusammenhang mit der Ausübung ihrer Tätigkeit für die Vorsorgeeinrichtung entgegengenommen haben. Nicht offenlegungspflichtig sind Bagatell- und übliche
-Gelegenheitsgeschenke. Personen und Einrichtungen, auf welche das Bankengesetz
+1 Die Prüfung der Integrität und Loyalität der Verantwortlichen einer Vorsorgeein-
+
+richtung oder einer Einrichtung, die nach ihrem Zweck der beruflichen Vorsorge
+dient, erfolgt regelmässig bei der Prüfung der Gründungsvoraussetzungen nach
+Artikel 13 der Verordnung vom 10. und 22. Juni 2011120 über die Aufsicht in der
+beruflichen Vorsorge.
+2 Personelle Wechsel im obersten Organ, in der Geschäftsführung, Verwaltung oder
+
+Vermögensverwaltung sind der zuständigen Aufsichtsbehörde umgehend zu melden.
+Diese kann eine Prüfung der Integrität und Loyalität durchführen.
+Art. 48h
+
+Vermeidung von Interessenkonflikten
+(Art. 51b Abs. 2 BVG)
+
+1 Mit der Geschäftsführung oder Vermögensverwaltung betraute externe Personen
+
+oder wirtschaftlich Berechtigte von mit diesen Aufgaben betrauten Unternehmen
+dürfen nicht im obersten Organ der Einrichtung vertreten sein.
 118
-119
 
 Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
 (AS 2004 4279 4653).
-Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4279 4653).
+Eingefügt durch Ziff. I der V vom 18. Aug. 2004 (AS 2004 4279 4653). Fassung gemäss
+Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3435). Siehe
+auch die UeB dieser Änd. am Schluss des Textes.
+120 SR 831.435.1; AS 2011 3425
+119
 
 31
 
@@ -2043,18 +2042,86 @@ Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
 
 Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-vom 8. November 1934120 anwendbar ist, brauchen die jährliche schriftliche Erklärung nicht abzugeben.121
-Art. 48h
+2 Vermögensverwaltungs-,
 
-Anforderungen an Vermögensverwalter
+Versicherungs- und Verwaltungsverträge, welche die
+Einrichtung zur Durchführung der beruflichen Vorsorge abschliesst, müssen spätestens fünf Jahre nach Abschluss ohne Nachteile für die Einrichtung aufgelöst werden
+können.
+Art. 48i
+
+Rechtsgeschäfte mit Nahestehenden
+(Art. 51c BVG)
+
+1 Bei bedeutenden Rechtsgeschäften mit Nahestehenden müssen Konkurrenzofferten
+
+eingefordert werden. Dabei muss über die Vergabe vollständige Transparenz herrschen.
+2 Als nahestehende Personen gelten insbesondere der Ehegatte oder die Ehegattin,
+
+der eingetragene Partner oder die eingetragene Partnerin, der Lebenspartner oder die
+Lebenspartnerin und Verwandte bis zum zweiten Grad sowie juristische Personen,
+an denen eine wirtschaftliche Berechtigung besteht.
+Art. 48j
+
+Eigengeschäfte
+(Art. 53a Bst. a BVG)
+
+Personen und Institutionen, die mit der Vermögensverwaltung betraut sind, müssen
+im Interesse der Einrichtung handeln. Sie dürfen insbesondere nicht:
+a.
+
+die Kenntnis von Aufträgen der Einrichtung zur vorgängigen, parallelen oder
+unmittelbar danach anschliessenden Durchführung von gleichlaufenden Eigengeschäften (Front / Parallel / After Running) ausnützen;
+
+b.
+
+in einem Titel oder in einer Anlage handeln, solange die Einrichtung mit
+diesem Titel oder dieser Anlage handelt und sofern der Einrichtung daraus
+ein Nachteil entstehen kann; dem Handel gleichgestellt ist die Teilnahme an
+solchen Geschäften in anderer Form;
+
+c.
+
+Depots der Einrichtung ohne einen in deren Interesse liegenden wirtschaftlichen Grund umschichten.
+
+Art. 48k
+
+Abgabe von Vermögensvorteilen
 (Art. 53a Bst. b BVG)
 
-Die Vorsorgeeinrichtung darf nur Personen und Institutionen mit der Anlage und
-Verwaltung ihres Vorsorgevermögens betrauen, welche dazu befähigt und so organisiert sind, dass sie für die Einhaltung der Vorschriften von Artikel 48f und 48g
-Gewähr bieten.
+1 Personen und Institutionen, die mit der Geschäftsführung, Verwaltung oder Ver-
+
+mögensverwaltung einer Vorsorgeeinrichtung betraut sind, müssen die Art und
+Weise der Entschädigung und deren Höhe eindeutig bestimmbar in einer schriftlichen Vereinbarung festhalten. Sie müssen der Einrichtung zwingend sämtliche
+Vermögensvorteile abliefern, die sie darüber hinaus im Zusammenhang mit der
+Ausübung ihrer Tätigkeit für die Einrichtung erhalten.
+2 Werden externe Personen und Institutionen mit der Vermittlung von Vorsorgege-
+
+schäften beauftragt, so müssen sie beim ersten Kundenkontakt über die Art und
+Herkunft sämtlicher Entschädigungen für ihre Vermittlungstätigkeit informieren.
+Die Art und Weise der Entschädigung sind zwingend in einer schriftlichen Vereinbarung zu regeln, die der Vorsorgeeinrichtung und dem Arbeitgeber offenzulegen
+ist. Die Bezahlung und die Entgegennahme von zusätzlichen volumen-, wachstumsoder schadenabhängigen Entschädigungen sind untersagt.
+32
+
+831.441.1
+
+BVV 2
+
+Art. 48l
+
+Offenlegung
+(Art. 51b Abs. 2, 52c Abs. 1 Bst. b und 53a Bst. b BVG)
+
+1 Personen und Institutionen, die mit der Geschäftsführung oder Vermögensverwal-
+
+tung betraut sind, müssen ihre Interessenverbindungen jährlich gegenüber dem
+obersten Organ offenlegen. Dazu gehören insbesondere auch wirtschaftliche Berechtigungen an Unternehmen, die in einer Geschäftsbeziehung zur Einrichtung stehen.
+Beim obersten Organ erfolgt diese Offenlegung gegenüber der Revisionsstelle.
+2 Personen und Institutionen, die mit der Geschäftsführung, Verwaltung oder Ver-
+
+mögensverwaltung der Einrichtung betraut sind, müssen dem obersten Organ jährlich eine schriftliche Erklärung darüber abgeben, dass sie sämtliche Vermögensvorteile nach Artikel 48k abgeliefert haben.
 
 3. Abschnitt: Anlage des Vermögens
-Art. 49122
+Art. 49121
 
 Begriff des Vermögens
 (Art. 71 Abs. 1 BVG)
@@ -2066,7 +2133,7 @@ ausgewiesene Summe der Aktiven, ohne einen allfälligen Verlustvortrag.
 
 hinzugerechnet werden. Sie sind als Forderung im Sinne von Artikel 53 Absatz 1
 Buchstabe b zu betrachten.
-Art. 49a123
+Art. 49a122
 
 Führungsverantwortung und Aufgaben des obersten Organs
 (Art. 51 Abs. 1 und 2, 53a und 71 Abs. 1 BVG)
@@ -2077,37 +2144,34 @@ gestaltet, überwacht und steuert nachvollziehbar die ertrags- und risikogerecht
 Vermögensbewirtschaftung.
 2 Das oberste Organ hat insbesondere folgende Aufgaben:
 
-120
-121
-
 a.
 
 Es legt in einem Reglement die Ziele und Grundsätze, die Organisation und
-das Verfahren für die Vermögensanlage fest;
+das Verfahren für die Vermögensanlage fest.
 
 b.
 
-Es stellt die Regeln auf, die bei der Ausübung der Aktionärsrechte der Vorsorgeeinrichtung zur Anwendung gelangen;
+Es stellt die Regeln auf, die bei der Ausübung der Aktionärsrechte der Vorsorgeeinrichtung zur Anwendung gelangen.
 
-c.
+c.123 Es trifft die zur Umsetzung der Artikel 48f–48l geeigneten organisatorischen
+Massnahmen.
 
-Es trifft die zur Umsetzung der Mindestvorschriften der Artikel 48f–48h geeigneten organisatorischen Massnahmen;
+121
 
-SR 952.0
-Fassung des letzten Satzes gemäss Ziff. I der V vom 10. Juni 2005, in Kraft seit
-1. Jan. 2006 (AS 2005 4279).
-122 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4651).
-123 Eingefügt gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+Eingefügt gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4651).
+123 Fassung gemäss Ziff. I der V vom 10. und 22. Juni 2011, in Kraft seit 1. Aug. 2011
+(AS 2011 3435). Siehe auch die UeB dieser Änd. am Schluss des Textes.
+122
 
-32
+33
 
 831.441.1
-
-BVV 2
-
 d.
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 Es legt die Anforderungen fest, welche die Personen und Einrichtungen erfüllen müssen, die das Vermögen der Vorsorgeeinrichtung anlegen und verwalten.
 
@@ -2165,12 +2229,13 @@ Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
 128 Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4651).
 
-33
+34
 
 831.441.1
-Art. 52
 
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+BVV 2
+
+Art. 52
 
 Liquidität
 (Art. 71 Abs. 1 BVG)
@@ -2180,8 +2245,8 @@ Freizügigkeitsleistungen bei deren Fälligkeit erbringen kann. Sie sorgt für e
 Art. 53129
 
 Zulässige Anlagen
-
 (Art. 71 Abs. 1 BVG)
+
 1 Als Anlagen für das Vermögen einer Vorsorgeeinrichtung sind zulässig:
 
 a.
@@ -2226,24 +2291,22 @@ kel 53 Absatz 1 Buchstabe b bei einem einzelnen Schuldner angelegt werden.
 
 Obergrenze nach Absatz 1 darf bei folgenden Forderungen überschritten
 werden:
+a.
 
 129
 130
 
-34
+Forderungen gegenüber der Eidgenossenschaft;
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
+Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4651).
 
-Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4651).
-Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4651).
+35
 
 831.441.1
 
-BVV 2
-
-a.
-
-Forderungen gegenüber der Eidgenossenschaft;
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 b.
 
@@ -2288,6 +2351,9 @@ Kategoriebegrenzungen
 (Art. 71 Abs. 1 BVG)
 
 Für die einzelnen Anlagekategorien gelten bezogen auf das Gesamtvermögen folgende Begrenzungen:
+
+131
+
 a.
 
 50 Prozent:
@@ -2301,7 +2367,12 @@ b.
 
 für Anlagen in Aktien;
 
-131
+c.
+
+30 Prozent:
+
+für Anlagen in Immobilien, wovon maximal ein Drittel im
+Ausland;
 
 Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4651).
@@ -2311,15 +2382,11 @@ Eingefügt durch Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4651).
 132
 
-35
+36
 
 831.441.1
 
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-
-c.
-
-30 Prozent:
+BVV 2
 
 d.
 
@@ -2334,9 +2401,6 @@ e.
 für Fremdwährungen ohne Währungssicherung.
 
 Art. 56134
-
-für Anlagen in Immobilien, wovon maximal ein Drittel im
-Ausland;
 
 Kollektive Anlagen
 (Art. 71 Abs. 1 BVG)
@@ -2381,6 +2445,9 @@ Derivative Finanzinstrumente
 1 Die Vorsorgeeinrichtung darf nur derivative Finanzinstrumente einsetzen, die von
 
 Anlagen nach Artikel 53 abgeleitet sind.
+2 Der Bonität der Gegenpartei und der Handelbarkeit ist entsprechend der Besonder-
+
+heit des eingesetzten Derivats Rechnung zu tragen.
 134
 135
 
@@ -2394,15 +2461,12 @@ Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
 138 Eingefügt durch Ziff. I der V vom 24. April 1996, in Kraft seit 1. Juli 1996
 (AS 1996 1494).
 
-36
+37
 
 831.441.1
 
-BVV 2
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-2 Der Bonität der Gegenpartei und der Handelbarkeit ist entsprechend der Besonder-
-
-heit des eingesetzten Derivats Rechnung zu tragen.
 3 Sämtliche Verpflichtungen, die sich für die Vorsorgeeinrichtung aus derivativen
 
 Finanzgeschäften ergeben oder sich im Zeitpunkt der Ausübung des Rechtes ergeben
@@ -2450,6 +2514,8 @@ Sicherstellung der Forderungen gegenüber dem Arbeitgeber144
 1 Die Ansprüche gegen den Arbeitgeber müssen wirksam und ausreichend sicher-
 
 gestellt werden.
+2 Als Sicherstellung gelten:
+
 139
 
 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
@@ -2464,13 +2530,11 @@ Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
 140
 141
 
-37
+38
 
 831.441.1
 
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-
-2 Als Sicherstellung gelten:
+BVV 2
 
 a.
 
@@ -2539,11 +2603,11 @@ Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
 149 Fassung gemäss Ziff. I der V vom 19. Sept. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4651). Siehe auch SchlB Änd. 19.9.2008 am Ende dieses Erlasses.
 
-38
+39
 
 831.441.1
 
-BVV 2
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
 Art. 60150
 
@@ -2574,7 +2638,9 @@ Art. 60b154
 Sonderfälle
 (Art. 79b Abs. 2 BVG)
 
-1 Für Personen, die aus dem Ausland zuziehen und die noch nie einer Vorsorgeeinrichtung in der Schweiz angehört haben, darf in den ersten fünf Jahren nach Eintritt
+1 Für Personen, die aus dem Ausland zuziehen und die noch nie einer Vorsorgeein-
+
+richtung in der Schweiz angehört haben, darf in den ersten fünf Jahren nach Eintritt
 in eine schweizerische Vorsorgeeinrichtung die jährliche Zahlung in Form eines
 Einkaufs 20 Prozent des reglementarischen versicherten Lohnes nicht überschreiten.
 Nach Ablauf der fünf Jahre muss die Vorsorgeeinrichtung den Versicherten, die sich
@@ -2584,8 +2650,12 @@ noch nicht in die vollen reglementarischen Leistungen eingekauft haben, ermögli
 die versicherte Person im Ausland erworbene Vorsorgeansprüche oder
 -guthaben übertragen, so gilt die Einkaufslimite nach Absatz 1 erster Satz nicht,
 sofern:
+a.
 
 150
+
+diese Übertragung direkt von einem ausländischen System der beruflichen
+Vorsorge in eine schweizerische Vorsorgeeinrichtung erfolgt;
 
 Aufgehoben durch Ziff. I der V vom 1. April 2009, mit Wirkung seit 1. Juni 2009
 AS 2009 1667).
@@ -2597,16 +2667,11 @@ der V vom 10. Juni 2005, in Kraft seit 1. Jan. 2006 (AS 2005 4279).
 (AS 2010 4587).
 151
 
-39
+40
 
 831.441.1
 
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-
-a.
-
-diese Übertragung direkt von einem ausländischen System der beruflichen
-Vorsorge in eine schweizerische Vorsorgeeinrichtung erfolgt;
+BVV 2
 
 b.
 
@@ -2649,24 +2714,24 @@ Art. 60e156
 1 In den Fällen nach Artikel 86a Absatz 5 BVG wird eine Gebühr erhoben, wenn die
 
 Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den Artikeln 14 und 16 der Verordnung vom 10. September 1969157 über Kosten und Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
+2 Für Publikationen nach Artikel 86a Absatz 4 BVG wird eine kostendeckende
+
+Gebühr erhoben.
 155
 156
 157
-
-40
 
 Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2909).
 Ursprünglich Art. 60b (AS 2005 5257).
 SR 172.041.0
 
+41
+
 831.441.1
 
-BVV 2
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
 
-2 Für Publikationen nach Artikel 86a Absatz 4 BVG wird eine kostendeckende
-
-Gebühr erhoben.
 3 Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus
 
 anderen wichtigen Gründen ermässigt oder erlassen werden.
@@ -2691,6 +2756,13 @@ Die Verordnung vom 31. Oktober 1947164 über die Alters- und Hinterlassenenversi
 …165
 Art. 62166
 
+1a. Abschnitt:167
+Ausführungsbestimmungen zu Buchstabe e der
+Übergangsbestimmungen der 1. BVG-Revision
+Art. 62a
+1 Das ordentliche Rentenalter der Frauen im AHVG gilt auch als ordentliches BVG-
+
+Rentenalter der Frauen (Art. 13 BVG).
 158
 159
 160
@@ -2700,6 +2772,9 @@ Art. 62166
 164
 165
 166
+167
+
+42
 
 Ursprünglich 5. Kap. vor Art. 61.
 Fassung gemäss Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
@@ -2714,20 +2789,13 @@ SR 831.101. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 Die Änd. können unter AS 1984 543 konsultiert werden.
 Aufgehoben durch Ziff. IV 50 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-
-41
+Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4279 4653).
 
 831.441.1
 
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+BVV 2
 
-1a. Abschnitt:167
-Ausführungsbestimmungen zu Buchstabe e der
-Übergangsbestimmungen der 1. BVG-Revision
-Art. 62a
-1 Das ordentliche Rentenalter der Frauen im AHVG gilt auch als ordentliches BVG-
-
-Rentenalter der Frauen (Art. 13 BVG).
 2 Dieses Rentenalter ist ebenfalls massgebend für:
 
 a.
@@ -2772,20 +2840,6 @@ für bestimmte Jahrgänge
 Für die nachfolgend aufgeführten Jahrgänge und deren ordentliches Rentenalter
 gelten die folgenden Mindestumwandlungssätze für die Berechnung der Alters- und
 Invalidenrenten für die Frauen wie folgt:
-167
-168
-
-42
-
-Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4279 4653).
-Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4279 4653).
-
-831.441.1
-
-BVV 2
-
 Jahrgang
 
 ordentliches Rentenalter Frauen
@@ -2798,11 +2852,7 @@ Mindestumwandlungssatz Frauen
 1945
 1946
 1947
-1948
-1949
 
-64
-64
 64
 64
 64
@@ -2816,6 +2866,30 @@ Mindestumwandlungssatz Frauen
 7.00
 6.95
 6.90
+
+168
+
+Eingefügt durch Ziff. I der V vom 18. Aug. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4279 4653).
+
+43
+
+831.441.1
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
+Jahrgang
+
+ordentliches Rentenalter Frauen
+
+Mindestumwandlungssatz Frauen
+
+1948
+1949
+
+64
+64
+
 6.85
 6.80
 
@@ -2840,22 +2914,6 @@ a. Mindestumwandlungssatz und ordentliches Rentenalter für bestimmte Jahrgänge
 Für die nachfolgend aufgeführten Jahrgänge und deren ordentliches Rentenalter
 gelten die folgenden Mindestumwandlungssätze für die Berechnung der Alters- und
 Invalidenrenten für die Männer:
-
-169
-170
-171
-
-AS 2002 3904. Aufgehoben durch Ziff. IV 50 der V vom 22. Aug. 2007 zur formellen
-Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-AS 2004 1709
-AS 2004 4279 4653
-
-43
-
-831.441.1
-
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
-
 Jahrgang
 
 ordentliches Rentenalter Männer
@@ -2868,15 +2926,7 @@ Mindestumwandlungssatz Männer
 1943
 1944
 1945
-1946
-1947
-1948
-1949
 
-65
-65
-65
-65
 65
 65
 65
@@ -2890,6 +2940,38 @@ Mindestumwandlungssatz Männer
 7.05
 7.05
 7.00
+
+169
+170
+171
+
+44
+
+AS 2002 3904. Aufgehoben durch Ziff. IV 50 der V vom 22. Aug. 2007 zur formellen
+Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+AS 2004 1709
+AS 2004 4279 4653
+
+831.441.1
+
+BVV 2
+
+Jahrgang
+
+ordentliches Rentenalter Männer
+
+Mindestumwandlungssatz Männer
+
+1946
+1947
+1948
+1949
+
+65
+65
+65
+65
+
 6.95
 6.90
 6.85
@@ -2924,18 +3006,22 @@ d. Reglementarische Bestimmungen zur Teil- oder Gesamtliquidation
 
 Die Anpassung der Reglemente und Verträge muss spätestens drei Jahre nach Inkrafttreten dieser Verordnungsänderung abgeschlossen sein.
 
-44
-
-BVV 2
-
-831.441.1
-
 Schlussbestimmungen der Änderung vom 10. Juni 2005172
 a. Formelle Anpassung
 Die Vorsorgeeinrichtungen müssen die formelle Anpassung der Reglemente innerhalb von zwei Jahren nach Inkrafttreten dieser Änderung vornehmen.
 b. Anlagestrategien
 Hat eine Vorsorgeeinrichtung ihren Versicherten Möglichkeiten der Wahl einer
 Anlagestrategie angeboten, die nicht mit Artikel 1e vereinbar sind, muss sie ihre
+172
+
+AS 2005 4279
+
+45
+
+831.441.1
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+
 Regelung innerhalb einer Frist von höchstens zwei Jahren ab Inkrafttreten dieser
 Änderung Artikel 1e anpassen.
 c. Versicherungsprinzip
@@ -2953,19 +3039,25 @@ Die Vorsorgeeinrichtungen und die Einrichtungen nach Artikel 59 müssen bis zum
 1. Januar 2011 die Anlage des Vermögens an die Bestimmungen dieser Änderung
 anpassen.
 
-172
+Übergangsbestimmung zur Änderung vom 10. und 22. Juni 2011174
+Die Vorsorgeeinrichtungen müssen ihre Reglemente und Verträge sowie ihre Organisation bis zum 31. Dezember 2012 den Artikeln 48f Absätze 1 und 2, 48g–48l und
+49a Absatz 2 in der Fassung der Änderung vom 10. und 22. Juni 2011 anpassen. Die
+erstmalige Prüfung nach den neuen Bestimmungen erfolgt für das Rechnungsjahr
+2012.
+
 173
+174
 
-AS 2005 4279
+46
+
 AS 2008 4651
-
-45
+AS 2011 3435
 
 831.441.1
 
-Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
+BVV 2
 
-Anhang174
+Anhang175
 (Art. 44 Abs. 1)
 
 Ermittlung der Unterdeckung
@@ -2993,9 +3085,15 @@ notwendiger Verstärkungen (z.B. für steigende Lebenserwartung).
 
 deckung im Sinne von Artikel 44 Absatz 1 vor.
 
-174
-
-46
+175
 
 Eingefügt durch Ziff. II der V vom 21. Mai 2003 (AS 2003 1725). Fassung gemäss
 Ziff. II der V vom 27. Okt. 2004, in Kraft seit 1. Jan. 2005 (AS 2004 4643).
+
+47
+
+831.441.1
+
+48
+
+Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge

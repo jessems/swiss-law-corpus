@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/543_543_543"
 title: "Ordonnance du 18 avril 1984 sur la prévoyance professionnelle vieillesse, survivants et invalidité (OPP 2)"
 short: "OPP 2"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20110101-fr-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/543_543_543/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-543_543_543-20110801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ survivants et invalidité
 831.441.1
 
 (OPP 2)
-du 18 avril 1984 (Etat le 1er janvier 2011)
+du 18 avril 1984 (Etat le 1er août 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 97, al. 1, de la loi fédérale du 25 juin 1982 sur la prévoyance
@@ -2078,75 +2078,145 @@ Réserves de fluctuation et autres réserves
 L’institution de prévoyance fixe dans un règlement les règles pour la constitution des
 réserves de fluctuation ainsi que pour les autres réserves. Elle doit à cet effet respecter le principe de la permanence.
 
-Section 2b118 Loyauté dans la gestion de fortune
+Section 2b118 Intégrité et loyauté des responsables
 Art. 48f
 
-Conflits d’intérêts et avantages financiers
-(art. 53a, let. a, LPP)
+Exigences à remplir par les membres de l’organe de gestion
+et par les gestionnaires de fortune
+(art. 51b, al. 1, LPP)
 
-1 Les personnes et les institutions qui gèrent et administrent la fortune de l’institution
+1 Les personnes chargées de la gestion d’une institution de prévoyance ou d’une
 
-de prévoyance peuvent conclure des affaires pour leur propre compte pour autant
-que de telles affaires n’aient pas été expressément interdites par les organes compétents et ne soient pas abusives.
-2 Les comportements suivants sont notamment considérés comme abusifs, indépen-
+institution servant à la prévoyance doivent attester qu’elles ont des connaissances
+théoriques et pratiques approfondies dans le domaine de la prévoyance professionnelle.
+2 Les personnes et les institutions chargées de la gestion de la fortune doivent être
+qualifiées pour accomplir ces tâches et garantir en particulier qu’elles remplissent les
+conditions visées à l’art. 51b, al. 1, LPP et qu’elles respectent les art. 48g à 48l.
 
-damment du fait qu’il en résulte ou non un avantage financier:
-a.
+Art. 48g
 
-utiliser une avance d’information ayant un rapport avec les cours de bourse
-dans le but d’obtenir un avantage financier personnel;
+Examen de l’intégrité et de la loyauté des responsables
+(art. 51b, al. 1, LPP)
 
-b.
+1 L’examen de l’intégrité et de la loyauté des responsables d’une institution de
 
-faire commerce d’un titre ou d’un placement aussi longtemps que l’institution de prévoyance fait elle-même commerce de ce titre ou de ce placement, dans la mesure où un désavantage peut en résulter pour celle-ci; est
-aussi considéré comme un commerce toute participation à de telles affaires
-sous une autre forme;
+prévoyance ou d’une institution servant à la prévoyance s’effectue lors de la création
+de telles institutions, dans le cadre de l’examen visé à l’art. 13 de l’ordonnance des
+10 et 22 juin 2011 sur la surveillance dans la prévoyance professionnelle119.
+2 Les mutations de personnel au sein de l’organe suprême, au sein de l’organe de
 
-c.
-
-effectuer des placements en ayant connaissance de transactions décidées ou
-prévues par l’institution de prévoyance («front running»).
-
-3 La pratique des placements parallèles («parallel running») est autorisée pour autant
-qu’il n’en résulte aucun désavantage pour l’institution de prévoyance.
-
+gestion, au sein de l’administration, ou dans la gestion de fortune doivent être
+annoncés immédiatement à l’autorité de surveillance compétente. Celle-ci peut
+examiner l’intégrité et la loyauté des personnes concernées.
 117
 
 Introduit parle ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4279 4653).
-118 Introduite parle ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4279 4653).
+118 Introduite par le ch. I de l’O du 18 août 2004 (RO 2004 4279 4653). Nouvelle teneur
+selon le ch. I de l'O des 10 et 22 juin 2011, en vigueur depuis le 1er août 2011
+(RO 2011 3435). Voir aussi les disp. trans. de cette mod. à la fin du présent texte.
+119 RS 831.435.1
 
 31
 
 831.441.1
 
-Art. 48g
+Art. 48h
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-Avantages financiers personnels: annonce
-(art. 53a, let. a et c, LPP)
+Prévention des conflits d’intérêts
+(art. 51b, al. 2, LPP)
 
-Les personnes et les institutions qui gèrent et administrent la fortune de prévoyance
-doivent déclarer chaque année par écrit à l’organe paritaire si elles ont reçu des
-avantages patrimoniaux personnels en rapport avec l’exercice de leur activité pour
-l’institution de prévoyance et, le cas échéant, préciser lesquels. Ne sont pas soumis
-au devoir d’annonce, les cadeaux bagatelles et les cadeaux occasionnels d’usage. Ne
-sont pas soumises à l’obligation d’annoncer les personnes et les institutions auxquelles s’applique la loi du 8 novembre 1934 sur les banques119.120
-Art. 48h
+1 Les personnes externes chargées de la gestion ou de la gestion de la fortune et les
 
-Exigences à remplir par les gestionnaires de fortune
+ayants droit économiques des entreprises chargées de ces tâches ne peuvent pas être
+membres de l’organe suprême de l’institution.
+2 Les contrats de gestion de fortune, d’assurance et d’administration passés par
+
+l’institution pour la mise en œuvre de la prévoyance professionnelle doivent pouvoir
+être résiliés au plus tard cinq ans après avoir été conclus sans préjudice pour
+l’institution.
+Art. 48i
+
+Actes juridiques passés avec des personnes proches
+(art. 51c LPP)
+
+1 Un appel d’offres a lieu lorsque des actes juridiques importants sont passés avec
+
+des personnes proches. L’adjudication doit être faite en toute transparence.
+2 Sont en particulier considérés comme des personnes proches les conjoints, les
+
+partenaires enregistrés, les partenaires, les parents jusqu’au deuxième degré et, pour
+les personnes morales, les ayants droit économiques.
+Art. 48j
+
+Affaires pour son propre compte
+(art. 53a, let. a, LPP)
+
+Les personnes et les institutions chargées de la gestion de la fortune agissent dans
+l’intérêt de l’institution de prévoyance. Les opérations suivantes en particulier leur
+sont interdites:
+a.
+
+utiliser la connaissance de mandats de l’institution de prévoyance pour faire
+préalablement, simultanément ou subséquemment des affaires pour leur propre compte (front/parallel/after running);
+
+b.
+
+négocier un titre ou un placement en même temps que l’institution de prévoyance, s’il peut en résulter un désavantage pour celle-ci, la participation à
+de telles opérations sous une autre forme étant assimilée à du négoce;
+
+c.
+
+modifier la répartition des dépôts de l’institution de prévoyance sans que
+celle-ci y ait un intérêt économique.
+
+Art. 48k
+
+Restitution des avantages financiers
 (art. 53a, let. b, LPP)
 
-L’institution de prévoyance ne peut confier le placement et la gestion de sa fortune
-qu’à des personnes ou à des institutions dont les aptitudes et l’organisation permettent de garantir que les exigences de l’art. 48f et 48g seront respectées.
+1 Les personnes et les institutions chargées de la gestion ou de l’administration de
+
+l’institution de prévoyance ou de la gestion de sa fortune consignent de manière
+claire et distincte dans une convention la nature et les modalités de leur indemnisation et le montant de leurs indemnités. Elles remettent à l’institution de prévoyance
+tout autre avantage financier en rapport avec l’exercice de leur activité pour celle-ci.
+2 Les personnes externes et les institutions chargées du courtage d’affaires de pré-
+
+voyance fournissent, dès le premier contact avec leur client, des informations sur la
+nature et l’origine de toutes les indemnités qu’elles ont reçues pour leur activité de
+courtage. Les modalités de l’indemnisation sont impérativement réglées dans une
+32
+
+831.441.1
+
+OPP 2
+
+convention, qui est remise à l’institution de prévoyance et à l’employeur. Il est
+interdit de verser ou d’accepter d’autres indemnités en fonction du volume des
+affaires, de leur croissance ou des dommages subis.
+Art. 48l
+
+Déclaration
+(art. 51b, al. 2, 52c, al. 1, let. b, et 53a, let. b, LPP)
+
+1 Les personnes et les institutions chargées de la gestion ou de la gestion de la for-
+
+tune déclarent chaque année à l’organe suprême leurs liens d’intérêt. En font partie
+notamment les relations d’ayants droit économiques avec des entreprises faisant
+affaire avec l’institution de prévoyance. Les membres de l’organe suprême déclarent
+leurs liens d’intérêt à l’organe de révision.
+2 Les personnes et les institutions chargées de la gestion ou de l’administration de
+
+l’institution de prévoyance ou de la gestion de sa fortune attestent chaque année par
+écrit à l’organe suprême qu’elles ont remis conformément à l’art. 48k tous les avantages financiers qu’elles ont reçus.
 
 Section 3
 
 Placement de la fortune
 
-Art. 49121
+Art. 49120
 
 Définition de la fortune
 (art. 71, al. 1, LPP)
@@ -2158,7 +2228,7 @@ commercial, sans un éventuel report de perte.
 
 collective. Celles-ci doivent être considérées comme des créances au sens de
 l’art. 53, al. 1, let. b.
-Art. 49a122
+Art. 49a121
 
 Responsabilité de la gestion et tâches de l’organe suprême
 (art. 51, al. 1 et 2, 53a et 71, al. 1, LPP)
@@ -2168,9 +2238,6 @@ Responsabilité de la gestion et tâches de l’organe suprême
 et pilote de manière compréhensible la gestion de la fortune en tenant compte des
 rendements et des risques.
 2 Il a notamment pour tâche de:
-
-119
-120
 
 a.
 
@@ -2182,25 +2249,21 @@ b.
 définir les règles applicables à l’exercice des droits d’actionnaire de
 l’institution de prévoyance;
 
-RS 952.0
-Nouvelle teneur de la phrase selon le ch. I de l’O du 10 juin 2005, en vigueur depuis le
-1er janv. 2006 (RO 2005 4279).
-121 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
+120
+
+Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4651).
-122 Introduit par le ch. I de l’O du 24 avril 1996 (RO 1996 1494). Nouvelle teneur selon le
+121 Introduit par le ch. I de l’O du 24 avril 1996 (RO 1996 1494). Nouvelle teneur selon le
 ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4651).
 
-32
-
-OPP 2
+33
 
 831.441.1
 
-c.
+Prévoyance professionnelle vieillesse, survivants et invalidité
 
-prendre les mesures organisationnelles appropriées pour l’application des
-prescriptions minimales des art. 48f à 48h;
-
+c.122 prendre les mesures organisationnelles appropriées pour l’application des
+art. 48f à 48l;
 d.
 
 définir les exigences auxquelles doivent satisfaire les personnes et les institutions qui placent ou qui gèrent la fortune de l’institution de prévoyance.
@@ -2237,6 +2300,34 @@ peut aussi exiger d’adapter le placement de la fortune.126
 
 criptions des al. 1 à 3. Cette exigence ne s’applique pas aux placements selon
 l’art. 54, al. 2, let. c et d.127
+
+122
+
+123
+124
+125
+126
+127
+
+34
+
+Nouvelle teneur selon le ch. I de l’O des 10 et 22 juin 2011, en vigueur depuis le
+1er août 2011 (RO 2011 3435). Voir aussi les disp. trans. de cette mod. à la fin du présent
+texte.
+Nouvelle teneur selon le ch. I de l’O du 20 mars 2000 (RO 2000 1265).
+Introduit par le ch. I de l’O du 24 avril 1996 (RO 1996 1494). Nouvelle teneur selon le
+ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4651).
+Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4651).
+Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4651).
+Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4651).
+
+831.441.1
+
+OPP 2
+
 Art. 51
 
 Rendement
@@ -2244,26 +2335,7 @@ Rendement
 
 L’institution de prévoyance doit tendre à un rendement correspondant aux revenus
 réalisables sur le marché de l’argent, des capitaux et des immeubles.
-123
-124
-
-Nouvelle teneur selon le ch. I de l’O du 20 mars 2000 (RO 2000 1265).
-Introduit par le ch. I de l’O du 24 avril 1996 (RO 1996 1494). Nouvelle teneur selon le
-ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 4651).
-125 Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4651).
-126 Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4651).
-127 Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4651).
-
-33
-
-831.441.1
-
 Art. 52
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Liquidité
 (art. 71, al. 1, LPP)
@@ -2313,7 +2385,19 @@ placements directs, de placements collectifs ou d’instruments financiers déri
 selon les art. 56 et 56a. Les placements alternatifs ne sont autorisés que sous la
 forme de placements collectifs diversifiés, de certificats diversifiés ou de produits
 structurés diversifiés.
+
+128
+
+Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4651).
+
+35
+
+831.441.1
+
 Art. 54129
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Limite par débiteur
 (art. 71, al. 1, LPP)
@@ -2321,20 +2405,6 @@ Limite par débiteur
 1 10 % au maximum de la fortune globale peuvent être placés dans des créances
 
 selon l’art. 53, al. 1, let. b sur un seul débiteur.
-
-128
-
-Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4651).
-129 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4651).
-
-34
-
-831.441.1
-
-OPP 2
-
 2 La limite supérieure de l’al. 1 peut être dépassée lorsque les créances sont:
 
 a.
@@ -2386,6 +2456,24 @@ Limites par catégorie
 
 La part maximale de la fortune globale qui peut être placée dans les différentes
 catégories de placements est la suivante:
+
+129
+
+Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4651).
+130 Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4651).
+131 Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4651).
+132 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
+(RO 2008 4651).
+
+36
+
+831.441.1
+
+OPP 2
+
 a.
 
 50 %:
@@ -2400,21 +2488,6 @@ b.
 50 %:
 
 dans les placements en actions;
-
-130
-
-Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4651).
-131 Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4651).
-132 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
-(RO 2008 4651).
-
-35
-
-831.441.1
-
-Prévoyance professionnelle vieillesse, survivants et invalidité
 
 c.
 
@@ -2473,10 +2546,6 @@ b.
 la participation à un placement collectif est inférieure à 5 % de la fortune
 totale de l’institution de prévoyance.
 
-4 Les participations à des placements collectifs sont assimilées à des placements
-
-directs lorsqu’elles remplissent les conditions selon les al. 2 et 3.
-
 133
 134
 
@@ -2488,12 +2557,15 @@ Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1
 136 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4651).
 
-36
+37
 
 831.441.1
 
-OPP 2
+Prévoyance professionnelle vieillesse, survivants et invalidité
 
+4 Les participations à des placements collectifs sont assimilées à des placements
+
+directs lorsqu’elles remplissent les conditions selon les al. 2 et 3.
 Art. 56a137
 
 Instruments financiers dérivés
@@ -2536,15 +2608,15 @@ peuvent pas, ensemble, représenter plus de 5 % de la fortune.
 3 Les placements en biens immobiliers utilisés pour plus de 50 % de leur valeur par
 
 l’employeur pour ses affaires ne peuvent pas dépasser 5 % de la fortune.140
-4 Les créances de l’institution de prévoyance envers l’employeur doivent être rému-
-
-nérées à un taux d’intérêt conforme à celui du marché.141
+4 Les créances de l’institution de prévoyance envers l’employeur doivent être rémunérées à un taux d’intérêt conforme à celui du marché.141
 
 137
 138
 139
 140
 141
+
+38
 
 Introduit par le ch. I de l’O du 24 avril 1996, en vigueur depuis le 1er juillet 1996
 (RO 1996 1494).
@@ -2556,13 +2628,11 @@ Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1
 Introduit par le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4651).
 
-37
-
 831.441.1
 
-Art. 58142
+OPP 2
 
-Prévoyance professionnelle vieillesse, survivants et invalidité
+Art. 58142
 
 Garantie des créances envers l’employeur143
 (art. 71, al. 1, LPP)
@@ -2609,11 +2679,6 @@ de prévoyance professionnelle
 
 1 Les dispositions de la présente section s’appliquent par analogie:
 
-142
-143
-144
-145
-
 a.
 
 aux fondations de financement;
@@ -2621,6 +2686,11 @@ aux fondations de financement;
 b.
 
 aux fonds patronaux de prévoyance;
+
+142
+143
+144
+145
 
 Nouvelle teneur selon le ch. I de l’O du 1er juin 1993 (RO 1993 1881).
 Nouvelle teneur selon le ch. I de l’O du 24 mars 2004 (RO 2004 1709).
@@ -2632,11 +2702,11 @@ Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1
 148 Nouvelle teneur selon le ch. I de l’O du 19 sept. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 4651). Voir aussi la disp. fin. de cette modification, à la fin du présent texte.
 
-38
+39
 
 831.441.1
 
-OPP 2
+Prévoyance professionnelle vieillesse, survivants et invalidité
 
 c.
 
@@ -2696,11 +2766,11 @@ le ch. I de l’O du 10 juin 2005, en vigueur depuis le 1er janv. 2006 (RO 2005 
 153 Nouvelle teneur selon le ch. I de l'O du 24 sept. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 4587).
 
-39
+40
 
 831.441.1
 
-Prévoyance professionnelle vieillesse, survivants et invalidité
+OPP 2
 
 2 Lorsque l’assuré fait transférer des droits ou des avoirs de prévoyance acquis à
 
@@ -2761,11 +2831,11 @@ Introduit par le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 
 (RO 2000 2909).
 155 Anciennement art. 60b (RO 2005 5257).
 
-40
+41
 
 831.441.1
 
-OPP 2
+Prévoyance professionnelle vieillesse, survivants et invalidité
 
 des recherches particulières. Le montant de cet émolument équivaut à ceux des
 art. 14 et 16 de l’ordonnance du 10 septembre 1969 sur les frais et indemnités en
@@ -2812,6 +2882,8 @@ Art. 62165
 164
 165
 
+42
+
 RS 172.041.0
 Anciennement chap. 5, avant l’art. 61.
 Nouvelle teneur selon le ch. I de l’O du 22 nov. 2000, en vigueur depuis le 1er janv. 2001
@@ -2827,11 +2899,9 @@ La modification peut être consultée au RO 1984 543.
 Abrogé par le ch. IV 50 de l’O du 22 août 2007 relative à la mise à jour formelle du droit
 fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 
-41
-
 831.441.1
 
-Prévoyance professionnelle vieillesse, survivants et invalidité
+OPP 2
 
 Section 1a166
 Dispositions en application de la let. e des dispositions transitoires
@@ -2886,13 +2956,13 @@ Introduite par le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv
 168 Introduite par le ch. I de l’O du 18 août 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4279 4653).
 
-42
+43
 
 831.441.1
 
-OPP 2
-
 Art. 62c
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
 
 Taux de conversion minimal et âge ordinaire de la retraite pour des
 classes d’âge déterminées
@@ -2959,11 +3029,11 @@ RO 2002 3904. Abrogées par le ch. IV 50 de l’O du 22 août 2007 relative à l
 formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
 170 RO 2004 1709
 
-43
+44
 
 831.441.1
 
-Prévoyance professionnelle vieillesse, survivants et invalidité
+OPP 2
 
 Dispositions finales de la modification du 18 août 2004171
 a. Taux de conversion minimal et âge ordinaire de la retraite pour des classes d’âge
@@ -3039,13 +3109,13 @@ date.
 
 171
 
-44
-
 RO 2004 4279 4653
 
-OPP 2
+45
 
 831.441.1
+
+Prévoyance professionnelle vieillesse, survivants et invalidité
 
 d. Dispositions réglementaires concernant les liquidations totales et partielles
 (art. 53b à 53d LPP)
@@ -3080,16 +3150,30 @@ le placement de leur fortune aux dispositions de la présente modification avant
 172
 173
 
+46
+
 RO 2005 4279
 RO 2008 4651
 
-45
+OPP 2
+
+831.441.1
+
+Dispositions transitoires de la modification des 10 et 22 juin 2011174
+Les institutions de prévoyance adaptent leurs règlements et contrats et leur organisation d’ici au 31 décembre 2012 à la teneur des art. 48f, al. 1 et 2, 48g à 48l et 49a,
+al. 2, de la modification des 10 et 22 juin 2011. Le premier contrôle selon les nouvelles dispositions porte sur l’exercice comptable 2012.
+
+174
+
+RO 2011 3435
+
+47
 
 831.441.1
 
 Prévoyance professionnelle vieillesse, survivants et invalidité
 
-Annexe174
+Annexe175
 (art. 44, al. 1)
 
 Calcul du découvert
@@ -3119,9 +3203,9 @@ l’espérance de vie).
 
 au sens de l’art. 44, al. 1.
 
-174
+175
 
-46
+48
 
 Introduite par le ch. II de l’O du 21 mai 2003 (RO 2003 1725). Nouvelle teneur selon le
 ch. II de l’O du 27 oct. 2004, en vigueur depuis le 1er janv. 2005 (RO 2004 4643).
