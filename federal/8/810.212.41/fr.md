@@ -4,8 +4,8 @@ sr: "810.212.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/282"
 title: "Ordonnance du DFI du 2 mai 2007 sur l'attribution d'organes destinés à une transplantation (Ordonnance du DFI sur l'attribution d'organes)"
 lang: "fr"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20101201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20101201-fr-pdf-a.pdf"
+version: "2011-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/282/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-282-20110801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DFI
 sur l’attribution d’organes destinés à une transplantation
 (Ordonnance du DFI sur l’attribution d’organes)
-du 2 mai 2007 (Etat le 1er décembre 2010)
+du 2 mai 2007 (Etat le 1er août 2011)
 
 Le Département fédéral de l’intérieur,
 vu l’ordonnance du 16 mars 2007 sur l’attribution d’organes destinés à
@@ -226,19 +226,16 @@ a.
 en premier lieu à un patient pour lequel une transplantation combinée cœurpoumon est nécessaire;
 
 b.5 en deuxième lieu à un patient souffrant d’hypertonie pulmonaire;
-c.6 en troisième lieu à un patient de moins de 35 ans, si le donneur est âgé de
-moins de 35 ans;
+c.6 en troisième lieu à un patient de moins de 40 ans, si le donneur est âgé de
+moins de 40 ans;
 d.7 en quatrième lieu à un patient atteint d’une fibrose pulmonaire.
 2 Le poumon de qualité adéquate est attribué:
 
-a.
-
-en premier lieu à un patient de moins de 35 ans, si le donneur est âgé de
-moins de 35 ans;
-
+a. 8 en premier lieu à un patient de moins de 40 ans, si le donneur est âgé de
+moins de 40 ans;
 b.
 
-en deuxième lieu à un patient atteint d’une fibrose pulmonaire. 8
+en deuxième lieu à un patient atteint d’une fibrose pulmonaire. 9
 
 Art. 9
 
@@ -254,11 +251,17 @@ indiquée, conformément à l’art. 11 de l’ordonnance sur l’attribution d�
 
 b.
 
-puis à un patient de groupe sanguin 0 ou B, si le donneur est de groupe sanguin 0;
+en deuxième lieu à un patient en soins intensifs placé sous oxygénation par
+membrane extracorporelle et sous ventilation mécanique invasive;
 
 c.
 
-enfin, au patient qui attend la transplantation depuis le plus longtemps.
+en troisième lieu à un patient de groupe sanguin 0 ou B, si le donneur est de
+groupe sanguin 0;
+
+d.
+
+en quatrième lieu au patient qui attend la transplantation depuis le plus longtemps. 10
 
 2 Lorsqu’il y a urgence médicale pour plusieurs patients au sens de l’art. 7, al. 1, le
 
@@ -270,17 +273,23 @@ attribué selon l’ordre de priorité défini à l’al. 1.
 6
 7
 8
+9
+10
 
 4
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le
 15 oct. 2008 (RO 2008 4469).
-Nouvelle teneur selon le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le
-15 oct. 2008 (RO 2008 4469).
+Nouvelle teneur selon le ch. I de l’O du DFI du 1er juillet 2011, en vigueur depuis le
+1er août 2011 (RO 2011 3377).
 Introduite par le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le
 15 oct. 2008 (RO 2008 4469).
+Nouvelle teneur selon le ch. I de l’O du DFI du 1er juillet 2011, en vigueur depuis le
+1er août 2011 (RO 2011 3377).
 Nouvelle teneur selon le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le
 15 oct. 2008 (RO 2008 4469).
+Nouvelle teneur selon le ch. I de l’O du DFI du 1er juillet 2011, en vigueur depuis le
+1er août 2011 (RO 2011 3377).
 
 Ordonnance du DFI sur l’attribution d’organes
 
@@ -318,7 +327,7 @@ jours lorsqu’elle est confirmée par le centre de transplantation compétent.
 à celui du donneur ou compatible avec le groupe de ce dernier, le foie peut être
 attribué à un patient dont le groupe sanguin n’est pas compatible, si celui-ci donne
 son consentement.
-Art. 119
+Art. 1111
 
 Attribution selon un système de points
 
@@ -347,7 +356,7 @@ Attribution en présence de degrés de priorité identiques
 
 Lorsque le degré de priorité est le même pour plusieurs patients, le foie est attribué:
 
-9
+11
 
 a.
 
@@ -380,7 +389,7 @@ Urgence médicale
 
 Est notamment considéré comme exposé à un risque de mort immédiate le patient
 qui ne peut pas ou qui ne peut plus être dialysé.
-Art. 13a10
+Art. 13a12
 
 Compatibilité du groupe sanguin et adéquation de l’âge
 
@@ -436,7 +445,7 @@ tissulaires
 
 1 Le rein est attribué en troisième priorité:
 
-10
+12
 
 6
 
@@ -480,10 +489,10 @@ d’anticorps anti-HLA préformés;
 
 g.
 
-en septième lieu, à un patient dont les caractéristiques tissulaires correspondent intégralement à celles du donneur.11
+en septième lieu, à un patient dont les caractéristiques tissulaires correspondent intégralement à celles du donneur.13
 
 2 Pour une attribution dans les cas définis à l’al. 1, let. a à d, il faut en outre que
-patient et donneur soient compatibles en ce qui concerne au moins trois caractéristiques tissulaires, à savoir:12
+patient et donneur soient compatibles en ce qui concerne au moins trois caractéristiques tissulaires, à savoir:14
 
 a.
 
@@ -500,13 +509,13 @@ c.
 deux compatibilités sur le locus HLA-B et une compatibilité sur le locus
 HLA-DR.
 
-Art. 1513
+Art. 1515
 
 Attribution selon un système de points
 
 En quatrième priorité, le rein est attribué au patient qui obtient le plus de points
 selon le système de points visé à l’annexe 2.
-Art. 15a14
+Art. 15a16
 
 Attribution en cas de compatibilité insuffisante des caractéristiques
 tissulaires
@@ -520,10 +529,10 @@ Attribution en présence de degrés de priorité identiques
 
 Lorsque le degré de priorité est le même pour plusieurs patients, le rein est attribué:
 
-11
-12
 13
 14
+15
+16
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 17 sept. 2008, en vigueur depuis le
 15 oct. 2008 (RO 2008 4469).
@@ -691,7 +700,7 @@ La présente ordonnance entre en vigueur le 1er juillet 2007.
 
 Médecine et dignité humaine
 
-Dispositions transitoires de la modification du 3 novembre 201015
+Dispositions transitoires de la modification du 3 novembre 201017
 1 L’art. 3, al. 1bis, s’applique également aux patients qui figurent sur la liste d’attente
 
 au moment de l’entrée en vigueur de la présente modification.
@@ -701,7 +710,7 @@ sente modification, un point est attribué par mois d’attente précédant le d
 dialyse aux patients figurant sur la liste d’attente ou dont l’inscription n’a pas été
 effectuée en temps voulu au sens de l’art. 3, al. 1bis.
 
-15
+17
 
 10
 
@@ -710,7 +719,7 @@ RO 2010 5073
 Ordonnance du DFI sur l’attribution d’organes
 
 810.212.41
-Annexe 116
+Annexe 118
 (art. 11)
 
 Système de points pour l’attribution d’un foie
@@ -718,7 +727,7 @@ Système de points pour l’attribution d’un foie
 
 Le nombre de points décisif pour l’attribution d’un foie conformément à
 l’art. 11 est déterminé sur la base du Model for End-Stage Liver Disease
-(MELD) Scoring System conformément au ch. 3.6.4.1 de l’Organ Distribution Policy: Allocation of Livers (version du 22 juin 2010)17 de l’United
+(MELD) Scoring System conformément au ch. 3.6.4.1 de l’Organ Distribution Policy: Allocation of Livers (version du 22 juin 2010)19 de l’United
 Network for Organ Sharing (UNOS).
 
 2.
@@ -738,7 +747,7 @@ e. sous anticoagulation orale prolongée.
 Pour les patients de moins de 12 ans, le service national des attributions
 détermine le nombre de points au cas par cas, après consultation d’experts.
 
-16
+18
 
 Mise à jour selon le ch. II de l’O du DFI du 17 sept. 2008 (RO 2008 4469) et le ch. II al. 1
 de l'O du DFI du 3 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5073).
@@ -747,7 +756,7 @@ paiement ou consulté gratuitement auprès de l’Office fédéral de la santé 
 division Biomédecine, 3003 Berne; il peut également être téléchargé à l’adresse Internet:
 http://www.bag.admin.ch/transplantation > Bases légales > Ordonnances.
 
-17
+19
 
 11
 
@@ -755,7 +764,7 @@ http://www.bag.admin.ch/transplantation > Bases légales > Ordonnances.
 
 Médecine et dignité humaine
 
-Annexe 218
+Annexe 220
 (art. 15 et 19)
 
 Système de points pour l’attribution d’un rein,
@@ -796,7 +805,7 @@ rein de qualité adéquate.
 Le critère du temps d’attente n’est pas pris en compte pour déterminer la
 meilleure compatibilité des caractéristiques tissulaires selon l’art. 19, al. 2.
 
-18
+20
 
 12
 
