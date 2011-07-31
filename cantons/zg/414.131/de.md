@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.131"
 title: "Promotionsordnung für das Kantonale Gymnasium Menzingen"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.131/versions/151/show_as_json"
+version: "2011-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.131/versions/698/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20141"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Promotionsordnung für das Kantonale Gymnasium Menzingen
 
-Vom 26. Juni 2002 (Stand 1. Januar 2009)
+Vom 26. Juni 2002 (Stand 1. August 2011)
 
 Die Schulkommission der Kantonsschule Zug und des Kantonalen Gymnasiums Menzingen,
 
@@ -51,7 +51,7 @@ beschliessen:
 - a) \* 1. Klasse: Deutsch, Französisch, dritte Sprache (Englisch, Latein oder Italienisch), Geschichte, Geografie, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach
 - b) \* 2. Klasse: Deutsch, Französisch, dritte Sprache (Englisch, Italienisch oder Latein), Geschichte, Geografie, Wirtschaft und Recht, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach
 - c) \* 3. Klasse: Deutsch, Französisch, dritte Sprache (Englisch, Italienisch oder Latein), Geschichte, Geografie, Mathematik, Physik, Chemie, Biologie, Bildnerisches Gestalten oder Musik, Schwerpunktfach, Ergänzungsfach
-- d) \* 4. Klasse: Deutsch, Französisch, dritte Sprache (Englisch, Italienisch oder Latein), Geistes- und Sozialwissenschaften, Mathematik, Naturwissenschaften, Bildnerisches Gestalten oder Musik, Schwerpunktfach, Ergänzungsfach, Maturaarbeit (1. Semester)
+- d) \* 4. Klasse: Deutsch, Französisch, dritte Sprache (Englisch, Italienisch oder Latein), Geistes- und Sozialwissenschaften, Mathematik, Naturwissenschaften, Bildnerisches Gestalten oder Musik, Schwerpunktfach, Ergänzungsfach
 
 ###### § 4 Provisorische Promotion
 
@@ -117,6 +117,7 @@ GS 27, 451
 | 12.06.2008 | 01.08.2008 | § 3 Abs. 1, d) | geändert | GS 29, 789 |
 | 12.06.2008 | 01.08.2008 | § 4 Abs. 1, b) | geändert | GS 29, 789 |
 | 22.12.2008 | 01.01.2009 | § 8 | aufgehoben | GS 29, 1063 |
+| 30.06.2010 | 01.08.2011 | § 3 Abs. 1, d) | geändert | GS 30, 527 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -127,6 +128,7 @@ GS 27, 451
 | § 3 Abs. 1, b) | 12.06.2008 | 01.08.2008 | geändert | GS 29, 789 |
 | § 3 Abs. 1, c) | 12.06.2008 | 01.08.2008 | geändert | GS 29, 789 |
 | § 3 Abs. 1, d) | 12.06.2008 | 01.08.2008 | geändert | GS 29, 789 |
+| § 3 Abs. 1, d) | 30.06.2010 | 01.08.2011 | geändert | GS 30, 527 |
 | § 4 Abs. 1, b) | 12.06.2008 | 01.08.2008 | geändert | GS 29, 789 |
 | § 6 Abs. 2, a) | 13.01.2003 | 01.01.2003 | geändert | GS 27, 623 |
 | § 8 | 22.12.2008 | 01.01.2009 | aufgehoben | GS 29, 1063 |
