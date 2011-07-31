@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "122.515"
 title: "Verordnung über die Integration der ausländischen Bevölkerung"
 lang: "de"
-version: "2009-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.515/versions/495/show_as_json"
+version: "2011-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/122.515/versions/1282/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1409"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Integration der ausländischen Bevölkerung
 
 (IntegrationsV)
 
-Vom 14.01.2009 (Stand 01.03.2009)
+Vom 14.01.2009 (Stand 01.08.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### § 2 Beitragsgewährung
 
-<sup>1</sup> Das Migrationsamt Kanton Aargau (Migrationsamt) richtet nach Massgabe des Bundesrechts und des kantonalen Rechts finanzielle Beiträge an Integrationsmassnahmen aus.
+<sup>1</sup> Das Amt für Migration und Integration Kanton Aargau (MIKA) richtet nach Massgabe des Bundesrechts und des kantonalen Rechts finanzielle Beiträge an Integrationsmassnahmen aus. \*
 
 <sup>2</sup> Als Integrationsmassnahmen gelten Kurse und andere Veranstaltungen, welche öffentlich zugänglich sowie politisch und konfessionell neutral sind.
 
@@ -51,7 +51,7 @@ beschliesst:
 
 ###### § 6 Verfahren
 
-<sup>1</sup> Das Migrationsamt entscheidet über die Gewährung von finanziellen Beiträgen. Es erlässt Weisungen über die Modalitäten des Gesuchsverfahrens und der Auszahlung.
+<sup>1</sup> Das MIKA entscheidet über die Gewährung von finanziellen Beiträgen. Es erlässt Weisungen über die Modalitäten des Gesuchsverfahrens und der Auszahlung. \*
 
 # 3. Migrationskommission
 
@@ -69,13 +69,13 @@ beschliesst:
 
 <sup>4</sup> Die Amtsdauer beträgt 4 Jahre. Eine Wiederwahl ist möglich.
 
-<sup>5</sup> Die Vorsteherin oder der Vorsteher des Departements Volkswirtschaft und Inneres und die Leitung des Migrationsamts sind von Amtes wegen Mitglieder der Migrationskommission.
+<sup>5</sup> Die Vorsteherin oder der Vorsteher des Departements Volkswirtschaft und Inneres und die Leitung des MIKA sind von Amtes wegen Mitglieder der Migrationskommission. \*
 
 ###### § 9 Organisation
 
 <sup>1</sup> Die Migrationskommission ist administrativ dem Departement Volkswirtschaft und Inneres angegliedert.
 
-<sup>2</sup> Die Vorsteherin oder der Vorsteher des Departements Volkswirtschaft und Inneres präsidiert die Migrationskommission. Die Leitung des Migrationsamts bekleidet das Vizepräsidium.
+<sup>2</sup> Die Vorsteherin oder der Vorsteher des Departements Volkswirtschaft und Inneres präsidiert die Migrationskommission. Die Leitung des MIKA bekleidet das Vizepräsidium. \*
 
 <sup>3</sup> Die Kommissionssprache ist Deutsch.
 
@@ -123,12 +123,20 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 14.01.2009 | 01.03.2009 | Erlass | Erstfassung | 2009 S. 40 |
+| 11.05.2011 | 01.08.2011 | § 2 Abs. 1 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 6 Abs. 1 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 8 Abs. 5 | geändert | 2011/3-28 |
+| 11.05.2011 | 01.08.2011 | § 9 Abs. 2 | geändert | 2011/3-28 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.01.2009 | 01.03.2009 | Erstfassung | 2009 S. 40 |
+| § 2 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 6 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 8 Abs. 5 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
+| § 9 Abs. 2 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-28 |
 
 [^1]: SAR 122.500
 [^2]: SAR 165.170
