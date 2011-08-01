@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Internationales Übereinkommen vom 19. Oktober 2005 gegen Doping im Sport (mit Anhängen und Anlagen)"
 lang: "de"
-version: "2010-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20100520/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20100520-de-pdf-a.pdf"
+version: "2011-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20110802/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20110802-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 23. Oktober 2008
 In Kraft getreten für die Schweiz am 1. Dezember 2008
 
-(Stand am 20. Mai 2010)
+(Stand am 2. August 2011)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Erziehung,
 Wissenschaft und Kultur, im Folgenden als «UNESCO» bezeichnet, die vom
@@ -1208,17 +1208,14 @@ peridural/ intradermal sowie per Inhalation) benötigen eine Ausnahmebewilligung
 zu therapeutischen Zwecken gemäss vereinfachtem Verfahren.
 Topische Präparate, die für die Behandlung dermatologischer (einschliesslich Iontophorese / Phonophorese), aurikulärer, nasaler, buccaler, ophtalmologischer, gingivaler und perianaler Beschwerden eingesetzt werden, sind nicht verboten und brauchen keine Ausnahmebewilligung zu therapeutischen Zwecken.
 
-26
-
-Doping im Sport. Internationales Übereink.
-
-0.812.122.2
-
 Bei bestimmten Sportarten verbotene Wirkstoffe
 P.1 Alkohol
 Alkohol (Ethanol) ist in den folgenden Sportarten im Wettkampf verboten. Der
 Nachweis erfolgt durch Atemtest und/oder Blutproben. Der Grenzwert (Blutwert in
 g/l) für einen Dopingverstoss ist für jede Sportart angegeben.
+
+26
+
 –
 
 Aerosport (FAI) (0,20 g/L)
@@ -1226,6 +1223,8 @@ Aerosport (FAI) (0,20 g/L)
 –
 
 Automobilsport (FIA) (0,10 g/L)
+
+Doping im Sport. Internationales Übereink.
 
 –
 
@@ -1250,6 +1249,8 @@ Motorbootsport (UIM) (0,30 g/L)
 –
 
 Motorradsport (FIM) (0,10 g/L)
+
+0.812.122.2
 
 P.2 Beta-Blocker
 Wenn nichts anderes bestimmt ist, sind Betablocker in den folgenden Sportarten nur
@@ -1319,14 +1320,15 @@ Schiessen (ISSF, IPC) [auch ausserhalb des Wettkampfes verboten],
 –
 
 Ski/Snowboard (FIS) [Skisprung, Free Style Sprung/Halfpipe und Snowboard Halfpipe/Big Air]
+
+Zu den Betablockern gehören unter anderem:
+Acebutolol, Alprenolol, Atenolol, Betaxolol, Bisoprolol, Bunolol, Carteolol, Carvedilol, Celiprolol, Esmolol, Labetalol, Levobunolol, Metipranolol, Metoprolol, Nadolol, Oxprenolol, Pindolol, Propranolol, Sotalol, Timolol.
+
 27
 
 0.812.122.2
 
 Therapeutische Substanzen. Medizinisches und Laboratoriumsmaterial
-
-Zu den Betablockern gehören unter anderem:
-Acebutolol, Alprenolol, Atenolol, Betaxolol, Bisoprolol, Bunolol, Carteolol, Carvedilol, Celiprolol, Esmolol, Labetalol, Levobunolol, Metipranolol, Metoprolol, Nadolol, Oxprenolol, Pindolol, Propranolol, Sotalol, Timolol.
 
 Spezifische Wirkstoffe
 «Spezifische Wirkstoffe8» sind unten aufgeführt:
@@ -1642,7 +1644,7 @@ Bezug auf alle medizinischen Informationen.
 
 Doping im Sport. Internationales Übereink.
 
-Geltungsbereich am 20. Mai 20109
+Geltungsbereich am 2. August 20119
 Vertragsstaaten
 
 Ratifikation
@@ -1655,6 +1657,7 @@ Albanien
 Algerien
 Andorra
 Angola
+Antigua und Barbuda
 Äquatorialguinea
 Argentinien*
 Armenien
@@ -1675,6 +1678,7 @@ Brunei
 Bulgarien
 Burkina Faso
 Burundi
+Chile
 China
 Cook-Inseln
 Côte d’Ivoire
@@ -1684,11 +1688,9 @@ Ecuador
 El Salvador
 Eritrea
 Estland
+Fidschi
 Finnland
 Frankreich
-Gabun
-Georgien
-Ghana
 
 23. Mai
 2007
@@ -1698,6 +1700,8 @@ Ghana
 2009 B
 29. Juni
 2009 B
+15. Juli
+2010 B
 10. März
 2010
 29. Dezember 2006
@@ -1731,6 +1735,8 @@ Ghana
 2007
 12. November 2008
 5. September 2007
+11. Februar
+2011
 9. Oktober
 2006 B
 15. Februar
@@ -1747,12 +1753,10 @@ Ghana
 2008
 17. August
 2007
+17. November 2010
 22. Dezember 2006
 5. Februar
 2007
-27. November 2007
-7. Dezember 2009 B
-31. Dezember 2006
 
 1. Juli
 2007
@@ -1764,6 +1768,7 @@ Ghana
 2009
 1. August
 2009
+1. September 2010
 1. Mai
 2010
 1. Februar
@@ -1800,6 +1805,8 @@ Ghana
 1. Januar
 2009
 1. November 2007
+1. April
+2011
 1. Februar
 2007
 1. Februar
@@ -1816,21 +1823,16 @@ Ghana
 2008
 1. Oktober
 2007
+1. Januar
+2011
 1. Februar
 2007
 1. April
 2007
-1. Januar
-2008
-1. Februar
-2010
-1. Februar
-2007
 
 9
 
-AS 2009 555, 2010 245 und 3167. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 2009 555, 2010 245 3167 und 2011 3777. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 35
 
@@ -1845,6 +1847,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Gabun
+Gambia
+Georgien
+Ghana
 Grenada
 Griechenland
 Guatemala
@@ -1867,7 +1873,10 @@ Kap Verde
 Kasachstan
 Katar
 Kenia
+Kirgisistan
 Kolumbien
+Kongo (Kinshasa)
+Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba
@@ -1883,14 +1892,12 @@ Marokko
 Mauritius
 Mazedonien
 Mexiko
-Moldau
-Monaco
-Mongolei
-Montenegro
-Mosambik
-Namibia
-Nauru
 
+27. November 2007
+3. Mai
+2011
+7. Dezember 2009 B
+31. Dezember 2006
 12. Januar
 2009 B
 31. Dezember 2006
@@ -1930,8 +1937,13 @@ Nauru
 2007
 25. August
 2009
+4. März
+2011 B
 31. August
 2009
+28. September 2010
+19. Oktober
+2010 B
 5. Februar
 2007
 3. Oktober
@@ -1960,20 +1972,15 @@ Nauru
 2008
 11. April
 2007
-19. Februar
-2008
-30. Januar
-2006
-15. Oktober
-2007 B
-22. Juni
-2009 B
-23. Oktober
-2006
-29. November 2006
-4. Mai
-2006
 
+1. Januar
+2008
+1. Juli
+2011
+1. Februar
+2010
+1. Februar
+2007
 1. März
 2009
 1. Februar
@@ -2014,8 +2021,12 @@ Nauru
 2007
 1. Oktober
 2009
+1. Mai
+2011
 1. Oktober
 2009
+1. November 2010
+1. Dezember 2010
 1. April
 2007
 1. Dezember 2007
@@ -2042,19 +2053,6 @@ Nauru
 1. Dezember 2008
 1. Juni
 2007
-1. April
-2008
-1. Februar
-2007
-1. Dezember 2007
-1. August
-2009
-1. Februar
-2007
-1. Februar
-2007
-1. Februar
-2007
 
 36
 
@@ -2069,11 +2067,20 @@ Beitritt (B)
 
 Inkrafttreten
 
+Moldau
+Monaco
+Mongolei
+Montenegro
+Mosambik
+Myanmar
+Namibia
+Nauru
 Neuseelandb
 Nicaragua
 Niederlande
 Aruba
-Niederländische Antillen
+Curaçao
+Sint Maarten
 Niger
 Nigeria
 Norwegen
@@ -2082,6 +2089,7 @@ Oman
 Pakistan
 Palau
 Panama
+Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
@@ -2104,22 +2112,29 @@ Slowakei
 Slowenien
 Somalia
 Spanien
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrika
-Suriname
-Thailand
-Togo
-Trinidad und Tobago
-Tschad
-Tschechische Republik
 
+19. Februar
+2008
+30. Januar
+2006
+15. Oktober
+2007 B
+22. Juni
+2009 B
+23. Oktober
+2006
+31. März
+2010
+29. November 2006
+4. Mai
+2006
 23. Dezember 2005
 15. Januar
 2010 B
 17. November 2006
 17. November 2006
+12. Mai
+2009
 12. Mai
 2009
 26. Oktober
@@ -2136,6 +2151,7 @@ Tschechische Republik
 2008
 23. September 2008 B
 27. November 2007
+6. September 2010
 13. Oktober
 2008
 16. Oktober
@@ -2175,24 +2191,22 @@ Tschechische Republik
 2009
 25. Oktober
 2006
-14. April
-2008
-7. Dezember 2007
-25. August
-2009 B
-30. November 2006
-20. Juli
-2009 B
-15. Januar
-2007
-3. Dezember 2009
-9. März
-2007 B
-10. Oktober
-2008
-30. April
-2007
 
+1. April
+2008
+1. Februar
+2007
+1. Dezember 2007
+1. August
+2009
+1. Februar
+2007
+1. Mai
+2010
+1. Februar
+2007
+1. Februar
+2007
 1. Februar
 2007
 1. März
@@ -2201,6 +2215,8 @@ Tschechische Republik
 2007
 1. Februar
 2007
+12. Mai
+2009
 12. Mai
 2009
 1. Februar
@@ -2216,6 +2232,7 @@ Tschechische Republik
 1. November 2008
 1. Januar
 2008
+1. November 2010
 1. Dezember 2008
 1. Februar
 2007
@@ -2256,24 +2273,6 @@ Tschechische Republik
 1. Dezember 2009
 1. Februar
 2007
-1. Juni
-2008
-1. Februar
-2008
-1. Oktober
-2009
-1. Februar
-2007
-1. September 2009
-1. März
-2007
-1. Februar
-2010
-1. Mai
-2007
-1. Dezember 2008
-1. Juni
-2007
 37
 
 0.812.122.2
@@ -2287,12 +2286,27 @@ Beitritt (B)
 
 Inkrafttreten
 
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Suriname
+Swasiland
+Thailand
+Togo
+Trinidad und Tobago
+Tschad
+Tschechische Republik
 Tunesien
 Türkei
+Turkmenistan
 Uganda
 Ukraine
 Ungarn
 Uruguay
+Usbekistan
+Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten*
@@ -2306,9 +2320,30 @@ Kaimaninseln
 Vietnam
 Zypern
 
+9. März
+2011 B
+14. April
+2008
+7. Dezember 2007
+25. August
+2009 B
+30. November 2006
+20. Juli
+2009 B
+13. Dezember 2010
+15. Januar
+2007
+3. Dezember 2009
+9. März
+2007 B
+10. Oktober
+2008
+30. April
+2007
 26. Dezember 2006
 9. Juni
 2009
+3. November 2010
 27. Oktober
 2008 B
 8. November 2006
@@ -2316,6 +2351,10 @@ Zypern
 2007
 28. April
 2008
+29. April
+2011
+26. Januar
+2011
 13. August
 2009
 4. August
@@ -2340,10 +2379,34 @@ Zypern
 2009 B
 8. September 2009
 
+1. Mai
+2011
+1. Juni
+2008
+1. Februar
+2008
+1. Oktober
+2009
+1. Februar
+2007
+1. September 2009
+1. Februar
+2011
+1. März
+2007
+1. Februar
+2010
+1. Mai
+2007
+1. Dezember 2008
+1. Juni
+2007
 1. Februar
 2007
 1. August
 2009
+1. Januar
+2011
 1. Dezember 2008
 1. Februar
 2007
@@ -2351,6 +2414,10 @@ Zypern
 2007
 1. Juni
 2008
+1. Juni
+2011
+1. März
+2011
 1. Oktober
 2009
 1. Oktober
