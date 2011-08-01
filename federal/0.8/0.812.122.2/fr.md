@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Convention internationale du 19 octobre 2005 contre le dopage dans le sport (avec annexes et appendices)"
 lang: "fr"
-version: "2010-05-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20100520/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20100520-fr-pdf-a.pdf"
+version: "2011-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20110802/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20110802-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 juin 20081
 Instrument de ratification déposé par la Suisse le 23 octobre 2008
 Entrée en vigueur pour la Suisse le 1er décembre 2008
 
-(Etat le 20 mai 2010)
+(Etat le 2 août 2011)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
 la science et la culture ci-après dénommée «l’UNESCO», réunie à Paris
@@ -1641,7 +1641,7 @@ avec la section 8.4.
 
 Conv. internationale contre le dopage dans le sport
 
-Champ d’application le 20 mai 20108
+Champ d’application le 2 août 20118
 Etats parties
 
 Ratification
@@ -1653,6 +1653,7 @@ Algérie
 Allemagne
 Andorre
 Angola
+Antigua-et-Barbuda
 Arabie Saoudite
 Argentine*
 Arménie
@@ -1677,15 +1678,14 @@ Cambodge
 Cameroun
 Canada
 Cap-Vert
+Chili
 Chine
 Chypre
 Colombie
+Congo (Kinshasa)
+Corée (Nord)
 Corée (Sud)
 Côte d’Ivoire
-Croatie
-Cuba
-Danemarka
-Egypte
 
 30 novembre
 31 décembre
@@ -1693,6 +1693,7 @@ Egypte
 31 mai
 27 janvier
 29 juin
+15 juillet
 22 mai
 29 décembre
 17 février
@@ -1717,15 +1718,14 @@ Egypte
 15 octobre
 29 novembre
 5 juin
+11 février
 9 octobre
 8 septembre
 31 août
+28 septembre
+19 octobre
 5 février
 29 juillet
-3 octobre
-28 juillet
-15 décembre
-23 mai
 
 8
 
@@ -1737,6 +1737,7 @@ Entrée en vigueur
 2007
 2009 A
 2009 A
+2010 A
 2008 A
 2006
 2010
@@ -1761,15 +1762,14 @@ Entrée en vigueur
 2007 A
 2005
 2008
+2011
 2006 A
 2009
 2009
+2010
+2010
 2007
 2008
-2007
-2008 A
-2005
-2007
 
 1er février
 1er février
@@ -1777,6 +1777,7 @@ Entrée en vigueur
 1er juillet
 1er mars
 1er août
+1er septembre
 1er juillet
 1er février
 1er avril
@@ -1801,15 +1802,14 @@ Entrée en vigueur
 1er décembre
 1er février
 1er août
+1er avril
 1er février
 1er novembre
 1er octobre
+1er novembre
+1er décembre
 1er avril
 1er septembre
-1er décembre
-1er septembre
-1er février
-1er juillet
 
 2007
 2007
@@ -1817,6 +1817,7 @@ Entrée en vigueur
 2007
 2009
 2009
+2010
 2008
 2007
 2010
@@ -1841,19 +1842,18 @@ Entrée en vigueur
 2007
 2007
 2008
+2011
 2007
 2009
 2009
+2010
+2010
 2007
 2008
-2007
-2008
-2007
-2007
 
-RO 2009 553, 2010 245 3167.
+RO 2009 553, 2010 245 3167 et 2011 3777.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites
+(http://www.dfae.admin.ch/traites).
 
 33
 
@@ -1866,6 +1866,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Croatie
+Cuba
+Danemark a
+Egypte
 El Salvador
 Emirats arabes unis
 Equateur
@@ -1874,9 +1878,11 @@ Espagne
 Estonie
 Etats-Unis*
 Ethiopie
+Fidji
 Finlande
 France
 Gabon
+Gambie
 Géorgie
 Ghana
 Grèce
@@ -1898,20 +1904,18 @@ Jamaïque
 Japon
 Jordanie
 Kazakhstan
+Kirghizistan
 Kenya
 Koweït
 Lettonie
 Libye
 Lituanie
 Luxembourg
-Macédoine
-Malaisie
-Malawi
-Mali
-Maroc
-Maurice
-Mexique
 
+3 octobre
+28 juillet
+15 décembre
+23 mai
 5 septembre
 4 août
 22 mars
@@ -1920,9 +1924,11 @@ Mexique
 17 août
 25 août
 30 juillet
+17 novembre
 22 décembre
 5 février
 27 novembre
+3 mai
 7 décembre
 31 décembre
 31 décembre
@@ -1944,24 +1950,22 @@ Mexique
 26 décembre
 20 janvier
 8 février
+4 mars
 25 août
 13 août
 10 avril
 30 mai
 2 août
 11 décembre
-9 octobre
-20 décembre
-19 mars
-30 mai
-15 avril
-6 juillet
-11 avril
 
 34
 
 Entrée en vigueur
 
+2007
+2008 A
+2005
+2007
 2008 A
 2009 A
 2007 A
@@ -1970,9 +1974,11 @@ Entrée en vigueur
 2007
 2008
 2008
+2010
 2006
 2007
 2007
+2011
 2009 A
 2006
 2006
@@ -1994,66 +2000,64 @@ Entrée en vigueur
 2006
 2009
 2010
+2011 A
 2009
 2007 A
 2006 A
 2007
 2006
 2006
-2008
-2006
-2009
-2007
-2009
-2006
-2007
 
-1er novembre
-1er octobre
-1er mai
-1er octobre
-1er février
-1er octobre
-1er octobre
-1er septembre
-1er février
-1er avril
-1er janvier
-1er février
-1er février
-1er février
-1er mars
-1er mai
-1er septembre
-1er mai
-1er juillet
-1er novembre
-1er octobre
-1er février
-1er janvier
-1er mars
-1er mai
-1er septembre
-1er février
-1er avril
-1er février
-1er février
-1er mars
-1er avril
-1er octobre
-1er septembre
-1er février
-1er juillet
-1er février
-1er février
 1er décembre
+1er septembre
 1er février
+1er juillet
+1er novembre
+1er octobre
+1er mai
+1er octobre
+1er février
+1er octobre
+1er octobre
+1er septembre
+1er janvier
+1er février
+1er avril
+1er janvier
+1er juillet
+1er février
+1er février
+1er février
+1er mars
+1er mai
+1er septembre
 1er mai
 1er juillet
-1er juin
+1er novembre
+1er octobre
 1er février
-1er juin
+1er janvier
+1er mars
+1er mai
+1er septembre
+1er février
+1er avril
+1er février
+1er février
+1er mars
+1er avril
+1er mai
+1er octobre
+1er septembre
+1er février
+1er juillet
+1er février
+1er février
 
+2007
+2008
+2007
+2007
 2008
 2009
 2007
@@ -2062,9 +2066,11 @@ Entrée en vigueur
 2007
 2008
 2008
+2011
 2007
 2007
 2008
+2011
 2010
 2007
 2007
@@ -2086,17 +2092,11 @@ Entrée en vigueur
 2007
 2009
 2010
+2011
 2009
 2007
 2007
 2007
-2007
-2007
-2008
-2007
-2009
-2007
-2009
 2007
 2007
 
@@ -2109,27 +2109,38 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Macédoine
+Malaisie
+Malawi
+Mali
+Maroc
+Maurice
+Mexique
 Moldova
 Monaco
 Mongolie
 Monténégro
 Mozambique
+Myanmar
 Namibie
 Nauru
 Nicaragua
 Niger
 Nigéria
 Norvège
-Nouvelle-Zélandeb
+Nouvelle-Zélande b
 Oman
 Ouganda
+Ouzbékistan
 Pakistan
 Palaos
 Panama
+Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Antilles néerlandaises
 Aruba
+Curaçao
+Sint Maarten
 Pérou
 Philippines
 Pologne
@@ -2143,23 +2154,20 @@ Guernesey
 Ile de Man
 Iles Cayman
 Iles Falkland
-Jersey
-Russie
-Rwanda
-Sainte-Lucie
-Saint-Kitts-et-Nevis
-Saint-Marin
-Saint-Vincent-et-les Grenadines
-Samoa
-Sénégal
-Serbie
-Seychelles
 
+9 octobre
+20 décembre
+19 mars
+30 mai
+15 avril
+6 juillet
+11 avril
 19 février
 30 janvier
 15 octobre
 22 juin
 23 octobre
+31 mars
 29 novembre
 4 mai
 15 janvier
@@ -2169,13 +2177,16 @@ Seychelles
 23 décembre
 9 juillet
 27 octobre
+29 avril
 4 février
 23 septembre
 27 novembre
+6 septembre
 13 octobre
 17 novembre
-12 mai
 17 novembre
+12 mai
+12 mai
 16 octobre
 17 mars
 17 janvier
@@ -2189,25 +2200,22 @@ Seychelles
 25 avril
 25 avril
 25 avril
-25 avril
-29 décembre
-12 avril
-7 décembre
-14 avril
-22 février
-25 août
-8 août
-29 avril
-19 juin
-5 juillet
 
 Entrée en vigueur
 
 2008
 2006
+2009
+2007
+2009
+2006
+2007
+2008
+2006
 2007 A
 2009 A
 2006
+2010
 2006
 2006
 2010 A
@@ -2217,13 +2225,16 @@ Entrée en vigueur
 2005
 2007
 2008 A
+2011
 2008
 2008 A
 2007
+2010
 2008
 2006
-2009
 2006
+2009
+2009
 2006
 2010
 2007 A
@@ -2237,23 +2248,20 @@ Entrée en vigueur
 2006
 2006
 2006
-2006
-2006
-2010
-2007
-2008
-2010 A
-2009 A
-2007
-2008
-2009
-2006
 
+1er décembre
+1er février
+1er mai
+1er juillet
+1er juin
+1er février
+1er juin
 1er avril
 1er février
 1er décembre
 1er août
 1er février
+1er mai
 1er février
 1er février
 1er mars
@@ -2263,13 +2271,16 @@ Entrée en vigueur
 1er février
 1er septembre
 1er décembre
+1er juin
 1er avril
 1er novembre
 1er janvier
+1er novembre
 1er décembre
 1er février
-12 mai
 1er février
+12 mai
+12 mai
 1er février
 1er mai
 1er mars
@@ -2283,23 +2294,20 @@ Entrée en vigueur
 1er février
 1er février
 1er février
-1er février
-1er février
-1er juin
-1er février
-1er juin
-1er avril
-1er octobre
-1er octobre
-1er juin
-1er août
-1er février
 
 2008
 2007
+2009
 2007
 2009
 2007
+2007
+2008
+2007
+2007
+2009
+2007
+2010
 2007
 2007
 2010
@@ -2309,13 +2317,16 @@ Entrée en vigueur
 2007
 2007
 2008
+2011
 2008
 2008
 2008
+2010
 2008
+2007
 2007
 2009
-2007
+2009
 2007
 2010
 2007
@@ -2328,17 +2339,6 @@ Entrée en vigueur
 2007
 2007
 2007
-2007
-2007
-2007
-2010
-2008
-2008
-2010
-2009
-2007
-2008
-2009
 2007
 35
 
@@ -2351,40 +2351,70 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Jersey
+Russie
+Rwanda
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Vincent-et-les Grenadines
+Samoa
+Sénégal
+Serbie
+Seychelles
 Singapour
 Slovaquie
 Slovénie
 Somalie
+Sri Lanka
 Suède
 Suisse
 Suriname
+Swaziland
 Tchad
 Thaïlande
 Togo
 Trinité-et-Tobago
 Tunisie
+Turkménistan
 Turquie
 Ukraine
 Uruguay
+Vanuatu
 Venezuela
 Vietnam
 Zambie
 
+25 avril
+29 décembre
+12 avril
+7 décembre
+14 avril
+22 février
+25 août
+8 août
+29 avril
+19 juin
+5 juillet
 5 novembre
 26 janvier
 18 septembre
 14 octobre
+9 mars
 9 novembre
 23 octobre
 20 juillet
+13 décembre
 10 octobre
 15 janvier
 3 décembre
 9 mars
 26 décembre
+3 novembre
 9 juin
 8 novembre
 28 avril
+26 janvier
 13 août
 2 octobre
 2 décembre
@@ -2398,59 +2428,104 @@ b
 
 Entrée en vigueur
 
+2006
+2006
+2010
+2007
+2008
+2010 A
+2009 A
+2007
+2008
+2009
+2006
 2007 A
 2007
 2008 A
 2009
+2011 A
 2005
 2008 A
 2009 A
+2010
 2008
 2007
 2009
 2007 A
 2006
+2010
 2009
 2006
 2008
+2011
 2009
 2009 A
 2008 A
 
+1er février
+1er février
+1er juin
+1er février
+1er juin
+1er avril
+1er octobre
+1er octobre
+1er juin
+1er août
+1er février
 1er janvier
 1er mars
 1er novembre
 1er décembre
+1er mai
 1er février
 1er décembre
 1er septembre
+1er février
 1er décembre
 1er mars
 1er février
 1er mai
 1er février
+1er janvier
 1er août
 1er février
 1er juin
+1er mars
 1er octobre
 1er décembre
 1er février
 
-2008
 2007
+2007
+2010
 2008
+2008
+2010
 2009
 2007
 2008
 2009
+2007
+2008
+2007
+2008
+2009
+2011
+2007
+2008
+2009
+2011
 2008
 2007
 2010
 2007
 2007
+2011
 2009
 2007
 2008
+2011
 2009
 2009
 2009
@@ -2460,5 +2535,5 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes en franç
 anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations
 Unies pour l’éducation, la science et la culture (UNESCO): http://portal.unesco.org (voir
 «textes normatifs») ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-La convention ne s’applique pas à Groënland et aux Iles Féroé.
+La convention ne s’applique pas au Groenland et aux Iles Féroé.
 La convention ne s’applique pas à Tokélaou.
