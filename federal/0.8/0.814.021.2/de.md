@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 25. November 1992"
 lang: "de"
-version: "2009-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20090519/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20090519-de-pdf-a.pdf"
+version: "2011-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20110804/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20110804-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 11. Juni 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 16. September 1996
 In Kraft getreten für die Schweiz am 15. Dezember 1996
 
-(Stand am 5. August 2009)
+(Stand am 4. August 2011)
 
 Art. 1
 
@@ -111,7 +111,7 @@ jährlich 0,5 v.H. der in Absatz 1 genannten Summe nicht übersteigt.
 
 2
 
-Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992 des Prot.
 
 0.814.021.2
 
@@ -203,7 +203,7 @@ die gegen die Anlage nicht Einspruch nach diesen Verfahren eingelegt haben, verb
 
 SR 0.814.02
 
-Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992 des Prot.
 
 0.814.021.2
 
@@ -293,7 +293,7 @@ oder, wenn solche Daten nicht vorliegen, bestmögliche Schätzungen.
 
 6
 
-Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992 des Prot.
 
 0.814.021.2
 
@@ -482,7 +482,7 @@ Ozonabbaupotentials des Isomers mit dem geringsten Ozonabbaupotential.
 Bezeichnet die wirtschaftlich bedeutendsten Stoffe samt Ozonabbaupotentialwerten, die
 für die Zwecke des Protokolls verwendet werden sollen.
 
-Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992 des Prot.
 
 0.814.021.2
 
@@ -728,7 +728,7 @@ haben oder gleichzeitig zu hinterlegen.
 
 10
 
-Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992 des Prot.
 
 Art. 3
 
@@ -758,7 +758,7 @@ SR 0.814.021
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 5. August 20096
+Geltungsbereich am 4. August 20116
 Vertragsstaaten
 
 Ratifikation
@@ -766,16 +766,18 @@ Beitritt (B)
 
 Inkrafttreten
 
-Andorra
 Afghanistan
 Ägypten
 Albanien
 Algerien
+Andorra
+Angola
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien
 Armenien
 Aserbaidschan
+Äthiopien
 Australien
 Bahamas
 Bahrain
@@ -801,14 +803,7 @@ Macau
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
-Dänemark*
-Färöer
-Deutschland
-Dominica
-Dominikanische Republik
 
-26. Januar
-2009 B
 17. Juni
 2004 B
 28. Juni
@@ -817,6 +812,10 @@ Dominikanische Republik
 2006 B
 31. Mai
 2000
+26. Januar
+2009 B
+21. Juni
+2011 B
 19. Juli
 1993 B
 11. Juli
@@ -826,6 +825,7 @@ Dominikanische Republik
 26. November 2003 B
 12. Juni
 1996 B
+25. November 2009
 30. Juni
 1994
 4. Mai
@@ -872,22 +872,16 @@ Dominikanische Republik
 11. November 1998
 8. Oktober
 2003
-21. Dezember 1993
-24. Oktober
-2007
-28. Dezember 1993
-7. März
-2006 B
-24. Dezember 2001 B
 
-26. April
-2009
 15. September 2004
 26. September 1994
 23. August
 2006
 29. August
 2000
+26. April
+2009
+19. September 2011
 14. Juni
 1994
 9. Oktober
@@ -897,6 +891,8 @@ Dominikanische Republik
 24. Februar
 2004
 10. September 1996
+23. Februar
+2010
 28. September 1994
 14. Juni
 1994
@@ -941,25 +937,16 @@ Dominikanische Republik
 1999
 6. Januar
 2004
-14. Juni
-1994
-24. Oktober
-2007
-14. Juni
-1994
-5. Juni
-2006
-24. März
-2002
 
 6
 
 12
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2002 2805, 2004 3921, 2005 2341, 2006 3031, 2007 5083, 2009 2559 und 2011 3779.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
-Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992 des Prot.
 
 0.814.021.2
 
@@ -970,13 +957,17 @@ Beitritt (B)
 
 Inkrafttreten
 
+Dänemark*
+Färöer
+Deutschland
+Dominica
+Dominikanische Republik
 Dschibuti
 Ecuador
 El Salvador
 Eritrea
 Estland
-Europäische Gemeinschaft
-(EG/EWG/EU)
+Europäische Union
 Fidschi
 Finnland
 Frankreich
@@ -1008,14 +999,16 @@ Kambodscha
 Kamerun
 Kanada
 Kap Verde
+Kasachstan
 Katar
-Kenia
-Kirgisistan
-Kiribati
-Kolumbien
-Komoren
-Kongo (Brazzaville)
 
+21. Dezember 1993
+24. Oktober
+2007
+28. Dezember 1993
+7. März
+2006 B
+24. Dezember 2001 B
 30. Juli
 1999 B
 24. November 1993 B
@@ -1024,13 +1017,6 @@ Kongo (Brazzaville)
 2005 B
 12. April
 1999
-
-28. Oktober
-14. Juni
-8. März
-3. Oktober
-11. Juli
-
 20. November 1995
 17. Mai
 2000 B
@@ -1052,7 +1038,7 @@ Kongo (Brazzaville)
 2002 B
 12. November 2002 B
 23. Juli
-1999 B
+1999
 29. März
 2000 B
 5. Mai
@@ -1088,19 +1074,31 @@ Kongo (Brazzaville)
 1994
 31. Juli
 2001 B
+28. Juni
+2011 B
 22. Januar
 1996 B
-27. September 1994
-13. Mai
-2003
-9. August
-2004 B
-5. August
-1997
-2. Dezember 2002 B
-19. Oktober
-2001 B
 
+14. Juni
+1994
+24. Oktober
+2007
+14. Juni
+1994
+5. Juni
+2006
+24. März
+2002
+28. Oktober
+1999
+14. Juni
+1994
+8. März
+2001
+3. Oktober
+2005
+11. Juli
+1999
 18. Februar
 1996
 15. August
@@ -1161,23 +1159,9 @@ Kongo (Brazzaville)
 1994
 29. Oktober
 2001
+26. September 2011
 21. April
 1996
-26. Dezember 1994
-11. August
-2003
-7. November 2004
-3. November 1997
-2. März
-2003
-17. Januar
-2002
-
-1999
-1994
-2001
-2005
-1999
 
 13
 
@@ -1192,6 +1176,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kenia
+Kirgisistan
+Kiribati
+Kolumbien
+Komoren
+Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
@@ -1199,6 +1189,7 @@ Kroatien
 Kuba
 Kuwait
 Laos
+Lesotho
 Lettland
 Libanon
 Liberia
@@ -1224,20 +1215,22 @@ Monaco
 Mongolei
 Montenegro
 Mosambik
+Myanmar
 Namibia
 Nauru
 Neuseeland
 Tokelau
-Nicaragua
-Niederlandeb
-Niger
-Nigeria
-Niue
-Norwegen
-Oman
-Österreich
-Pakistan
 
+27. September 1994
+13. Mai
+2003
+9. August
+2004 B
+5. August
+1997
+2. Dezember 2002 B
+19. Oktober
+2001 B
 30. November 1994 B
 17. Juni
 1999 B
@@ -1250,6 +1243,8 @@ Pakistan
 1994 B
 28. Juni
 2006 B
+15. April
+2010 B
 2. November 1998 B
 31. Juli
 2000 B
@@ -1270,7 +1265,7 @@ Pakistan
 27. September 2001
 7. März
 2003
-22. Dezember 2003 B
+22. Dezember 2003
 28. Dezember 1995 B
 24. Mai
 1993 B
@@ -1289,6 +1284,8 @@ Pakistan
 23. Oktober
 2006 N
 9. September 1994 B
+22. Mai
+2009 B
 28. Juli
 2003
 10. September 2004 B
@@ -1296,20 +1293,16 @@ Pakistan
 1993
 4. Juni
 1993
-13. Dezember 1999
-25. April
-1994
-8. Oktober
-1999
-27. September 2001
-22. Dezember 2003 B
-3. September 1993
-5. August
-1999 B
-19. September 1996
-17. Februar
-1995
 
+26. Dezember 1994
+11. August
+2003
+7. November 2004
+3. November 1997
+2. März
+2003
+17. Januar
+2002
 28. Februar
 1995
 15. September 1999
@@ -1322,6 +1315,8 @@ Pakistan
 20. Oktober
 1994
 26. September 2006
+14. Juli
+2010
 31. Januar
 1999
 29. Oktober
@@ -1366,6 +1361,8 @@ Pakistan
 3. Juni
 2006
 8. Dezember 1994
+20. August
+2009
 26. Oktober
 2003
 9. Dezember 2004
@@ -1373,25 +1370,10 @@ Pakistan
 1994
 14. Juni
 1994
-12. März
-2000
-24. Juli
-1994
-6. Januar
-2000
-26. Dezember 2001
-23. März
-2004
-14. Juni
-1994
-3. November 1999
-18. Dezember 1996
-18. Mai
-1995
 
 14
 
-Stoffe, die zu einem Abbau der Ozonschicht führen - Änd. von 1992 des Prot.
+Stoffe, die zu einem Abbau der Ozonschicht führen. Änd. von 1992 des Prot.
 
 0.814.021.2
 
@@ -1402,6 +1384,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+Nicaragua
+Niederlandeb
+Niger
+Nigeria
+Niue
+Norwegen
+Oman
+Österreich
+Pakistan
 Palau
 Panama
 Papua-Neuguinea
@@ -1413,14 +1404,11 @@ Portugal
 Ruanda
 Rumänien
 Russland
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
 Salomon-Inseln
 Sambia
 Samoa
 San Marino
-Sao Tome und Principe
+São Tomé und Príncipe
 Saudi-Arabien
 Schweden
 Schweiz
@@ -1435,19 +1423,26 @@ Slowenien
 Somalia
 Spanien
 Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika
 Sudan
 Suriname
-Swasiland
-Syrien
-Tadschikistan
-Tansania
-Thailand
-Togo
-Tonga
-Trinidad und Tobago
-Tschad
 
+13. Dezember 1999
+25. April
+1994
+8. Oktober
+1999
+27. September 2001
+22. Dezember 2003 B
+3. September 1993
+5. August
+1999 B
+19. September 1996
+17. Februar
+1995
 29. Mai
 2001 B
 4. Oktober
@@ -1468,11 +1463,6 @@ Tschad
 2004 B
 28. November 2000
 14. Dezember 2005
-8. Juli
-1998 B
-24. August
-1999 B
-2. Dezember 1996 B
 17. August
 1999 B
 11. Oktober
@@ -1507,26 +1497,33 @@ Tschad
 1995
 7. Juli
 1997 B
+8. Juli
+1998 B
+24. August
+1999 B
+2. Dezember 1996 B
 13. März
 2001 B
 2. Januar
 2002 B
 29. März
 2006 B
-16. Dezember 2005 B
-30. November 1999 B
-7. Mai
-2009 B
-6. Dezember 2002
-1. Dezember 1995
-6. Juli
-1998
-26. November 2003
-10. Juni
-1999
-30. Mai
-2001
 
+12. März
+2000
+24. Juli
+1994
+6. Januar
+2000
+26. Dezember 2001
+23. März
+2004
+14. Juni
+1994
+3. November 1999
+18. Dezember 1996
+18. Mai
+1995
 27. August
 2001
 2. Januar
@@ -1546,11 +1543,6 @@ Tschad
 2001
 14. März
 2006
-6. Oktober
-1998
-22. November 1999
-2. März
-1997
 15. November 1999
 9. Januar
 2008
@@ -1582,29 +1574,17 @@ Tschad
 3. September 1995
 5. Oktober
 1997
+6. Oktober
+1998
+22. November 1999
+2. März
+1997
 11. Juni
 2001
 2. April
 2002
 27. Juni
 2006
-16. März
-2006
-28. Februar
-2000
-5. August
-2009
-6. März
-2003
-29. Februar
-1996
-4. Oktober
-1998
-24. Februar
-2004
-8. September 1999
-28. August
-2001
 15
 
 0.814.021.2
@@ -1618,6 +1598,16 @@ Beitritt (B)
 
 Inkrafttreten
 
+Swasiland
+Syrien
+Tadschikistan
+Tansania
+Thailand
+Timor-Leste
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
 Tschechische Republik
 Tunesien
 Turkmenistan
@@ -1640,6 +1630,20 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+16. Dezember 2005 B
+30. November 1999 B
+7. Mai
+2009 B
+6. Dezember 2002
+1. Dezember 1995
+16. September 2009 B
+6. Juli
+1998
+26. November 2003
+10. Juni
+1999
+30. Mai
+2001
 18. Dezember 1996 B
 2. Februar
 1995 B
@@ -1678,6 +1682,24 @@ Zypern
 2. Juni
 2003
 
+16. März
+2006
+28. Februar
+2000
+5. August
+2009
+6. März
+2003
+29. Februar
+1996
+15. Dezember 2009
+4. Oktober
+1998
+24. Februar
+2004
+8. September 1999
+28. August
+2001
 18. März
 1997
 3. Mai
@@ -1729,9 +1751,8 @@ b
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
-Vom 4. April 1995 bis zum 30. Juni 1997 war die Änderung auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
-1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
-China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist die Änderung seit dem
-1. Juli 1997 auch in der SAR Hongkong anwendbar.
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Vom 4. April 1995 bis zum 30. Juni 1997 war die Änderung auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist die
+Änderung seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 Die Änderung gilt für das Königreich in Europa.
