@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05"
 title: "Loi d'application du code civil suisse et autres lois fédérales en matière civile"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/175900/fr"
+version: "2011-08-04"
+source: "https://www.lexfind.ch/tolv/175901/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31463"
 format: "pdf"
 ---
@@ -897,6 +897,19 @@ Art. 171 Publicité du registre foncier
 1 Conformément à l'article 970 du code civil, chacun a le droit d'apprendre qui est inscrit comme propriétaire d'un immeuble au registre foncier.
 2 En outre, celui qui justifie de son intérêt a le droit de consulter le registre foncier ou de s'en faire délivrer des extraits. Le conservateur détermine quels sont les renseignements qui
 peuvent être communiqués en fonction de l'intérêt invoqué.
+Art. 171A(1) Publication des transactions immobilières
+1 Les acquisitions de propriété immobilière sont publiées dans un délai approprié.
+2 La publication porte sur :
+a) le numéro de l’immeuble, sa surface, sa nature et son lieu de situation ainsi que sur la nature des bâtiments mentionnés dans l’état descriptif;
+b) les noms et le domicile ou le siège des personnes morales qui aliènent la propriété et de celles qui l’acquièrent;
+c) la date de l’acquisition de la propriété par l’aliénateur;
+d) les parts de copropriété et de propriété par étage;
+e) la cause de l’acquisition;
+f) la contre-prestation exprimée en francs dans l’acte. Si des prestations accessoires ou en nature sont prévues dans le contrat, leur existence est indiquée dans la publication
+sans autres informations sur leur contenu.
+3 En cas de transfert de propriété entre époux, entre partenaires enregistrés ou entre parents en ligne directe ascendante ou descendante, de partage successoral, d’avancement
+d’hoirie, de contrat de mariage ou de liquidation de régime, la contre-prestation n’est pas publiée.
+4 Les requérants fournissent au registre foncier toutes les informations nécessaires à la publication des transactions immobilières.
 Art. 172 Réquisition pour le registre foncier
 1 Les notaires du canton peuvent requérir l'inscription des actes reçus par eux (art. 963, al. 3, du code civil).
 2 Les dispositions du droit fédéral demeurant réservées, le Conseil d'Etat arrête les normes fixant le contenu et la présentation des réquisitions donnant lieu à une inscription au registre
@@ -905,6 +918,7 @@ foncier.
 
 Sous-section 2 Introduction du feuillet fédéral
 Art. 173 Epuration des droits
+
 1 L'opération d'introduction du feuillet fédéral est précédée d'une épuration des droits inscrits dans le registre foncier cantonal.
 2 Chaque droit est examiné et réinscrit d'office :
 a) s'il est compatible avec le droit civil;
@@ -917,7 +931,6 @@ Art. 174 Enquête publique
 2 Les propriétaires, créanciers et titulaires de droits réels et personnels sont invités, par un avis qui leur est adressé personnellement, à examiner si leurs droits sont réinscrits de
 manière exacte et complète et à présenter leurs réclamations éventuelles par écrit dans un délai de 30 jours.
 3 L'enquête publique fait en outre l'objet d'une publication dans la Feuille d'avis officielle.
-
 4 Faute de réclamation, les intéressés sont réputés avoir accepté les nouvelles inscriptions.
 5 La réinscription n'entre définitivement en vigueur qu'au terme de la procédure de réclamation prévue à l'article 177.
 Art. 175 Anciens droits
@@ -989,6 +1002,7 @@ d) le tableau des estimations ancien état, nouvel état et des soultes;
 e) le tableau de répartition des frais;
 f) le dossier technique cadastral.
 Art. 186 Rectification judiciaire
+
 1 Le Tribunal de première instance est la juridiction compétente pour statuer sur les actions en libération judiciaire en matière de servitudes (art. 736 du code civil), en réinscription de
 droits radiés (art. 975 et 976 du code civil) et en rectification d'inscriptions inexactes (art. 977 du code civil).
 Procédure
@@ -1001,7 +1015,6 @@ Art. 187 Avis aux propriétaires
 publication dans la Feuille d'avis officielle et par affichage au pilier public de la commune de situation des immeubles.
 
 Section 2 Service de la mensuration officielle
-
 Sous-section 1 Dispositions générales
 Art. 188 Eléments de la mensuration officielle
 1 Outre les éléments énoncés à l'article 5 de l'ordonnance sur la mensuration officielle, du 18 novembre 1992, la mensuration officielle genevoise comprend :
@@ -1088,7 +1101,6 @@ Art. 201 Mensuration simplifiée
 Une mensuration simplifiée peut être effectuée dans les périmètres qui ne sont pas destinés à la construction. Cette mensuration simplifiée comprend au moins :
 a) la révision générale des points fixes;
 b) la détermination des limites et des éléments devant figurer sur le plan du registre foncier, par une méthode simplifiée, le cas échéant sans opérations sur le terrain;
-
 c) la révision de l'état descriptif.
 Art. 202 Mise en service technique (caractère provisoire)
 1 Dès qu'il a procédé au contrôle technique du nouveau plan du registre foncier, le service de la mensuration met en service, à titre provisoire, les documents de la nouvelle
@@ -1161,6 +1173,7 @@ Art. 212 Obligation de mise à jour
 l'état des lieux de sa parcelle.
 2 En cas de refus ou si le propriétaire n'obtempère pas après une sommation du géomètre cantonal, ce dernier fait procéder d'office à la mise à jour. Les frais sont garantis par une
 hypothèque légale au sens de l'article 160 de la présente loi.
+
 Art. 213 Rectifications
 Quiconque constate une erreur dans les documents de la mensuration officielle en informe d'office le service de la mensuration.
 Art. 214 Limites
@@ -1172,7 +1185,6 @@ La responsabilité des ingénieurs géomètres officiels ainsi que de toute autr
 l'enregistrement du dossier de mutation au service de la mensuration.
 
 Sous-section 7 Extraits du catalogue des données
-
 Art. 216 Etat descriptif et plan du registre foncier
 1 Le fichier de l'état descriptif ainsi que le plan du registre foncier sont conservés par le service de la mensuration comme partie intégrante du registre foncier (titre final du code civil,
 art. 38).
@@ -1249,6 +1261,7 @@ en rien la responsabilité des contrevenants pour les dommages causés à des ti
 
 Section 2 Amendes
 Art. 226 Amendes
+
 1 Est passible d'une amende administrative de 200 F à 100 000 F tout contrevenant :
 a) à la présente loi;
 b) aux arrêtés édictés en vertu de la présente loi, aux autorisations délivrées et aux décisions prises en application de celle-ci.
@@ -1261,7 +1274,6 @@ responsables.
 
 Chapitre II Dispositions transitoires
 Art. 227 Droits de survie attribués à la veuve
-
 Les droits de survie attribués à la veuve par les articles 1465, 1481 et 1570 du code civil genevois ne sont point considérés comme rentrant dans le régime matrimonial; en
 conséquence, ils ne peuvent plus être exercés dans les successions qui s'ouvrent après le 31 décembre 1911 (art. 9 et 10 du titre final du code civil).
 Art. 228 Droits du conjoint survivant
@@ -1312,10 +1324,17 @@ E 1 05
 
 L d'application du code civil suisse et autres lois fédérales en matière civile
 
-Modification : néant
-
 Date d'adoption
-28.11.2010
 
 Entrée en vigueur
+
+28.11.2010
+
 01.01.2011
+
+27.05.2011
+
+04.08.2011
+
+Modification :
+1. n. : 171A
