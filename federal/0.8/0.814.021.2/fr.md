@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Amendement au Protocole de Montréal relatif à des substances qui appauvrissent la couche d'ozone, du 25 novembre 1992"
 lang: "fr"
-version: "2009-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20090519/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20090519-fr-pdf-a.pdf"
+version: "2011-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20110804/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20110804-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 11 juin 19961
 Instrument de ratification déposé par la Suisse le 16 septembre 1996
 Entré en vigueur pour la Suisse le 15 décembre 1996
 
-(Etat le 5 août 2009)
+(Etat le 4 août 2011)
 
 Art. 1
 
@@ -103,7 +103,8 @@ l’annexe C n’excède pas annuellement zéro virgule cinq pour cent de la som
 
 2
 
-Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 25 nov. 1992
+Substances qui appauvrissent la couche d'ozone.
+Amendement au Prot. de Montréal du 25 nov. 1992
 
 0.814.021.2
 
@@ -202,7 +203,8 @@ Etat non Partie au présent Protocole.
 
 RS 0.814.02
 
-Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 25 nov. 1992
+Substances qui appauvrissent la couche d'ozone.
+Amendement au Prot. de Montréal du 25 nov. 1992
 
 0.814.021.2
 
@@ -300,7 +302,8 @@ les quantités utilisées comme matières premières,
 
 les quantités détruites par des techniques approuvées par les Parties,
 
-Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 25 nov. 1992
+Substances qui appauvrissent la couche d'ozone.
+Amendement au Prot. de Montréal du 25 nov. 1992
 
 –
 
@@ -472,7 +475,8 @@ le potentiel de destruction de l’ozone doivent être utilisées aux fins du Pr
 
 0.814.021.2
 
-Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 25 nov. 1992
+Substances qui appauvrissent la couche d'ozone.
+Amendement au Prot. de Montréal du 25 nov. 1992
 
 Groupe
 
@@ -720,7 +724,8 @@ CH3Br
 
 10
 
-Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 25 nov. 1992
+Substances qui appauvrissent la couche d'ozone.
+Amendement au Prot. de Montréal du 25 nov. 1992
 
 Art. 2
 
@@ -759,7 +764,7 @@ RS 0.814.021
 
 Protection de l'équilibre écologique
 
-Champ d'application le 5 août 20095
+Champ d'application le 4 août 20115
 Etats parties
 
 Ratification
@@ -773,6 +778,7 @@ Albanie
 Algérie
 Allemagne
 Andorre
+Angola
 Antigua et Barbuda
 Arabie Saoudite
 Argentine
@@ -803,8 +809,6 @@ Canada
 Cap-Vert
 Chili
 Chine*
-Hong Kong a
-Macao
 
 17 juin
 13 mars
@@ -812,6 +816,7 @@ Macao
 31 mai
 28 décembre
 26 janvier
+21 juin
 19 juillet
 1er mars
 20 avril
@@ -842,8 +847,6 @@ Macao
 31 juillet
 14 janvier
 22 avril
-6 juin
-22 avril
 
 5
 
@@ -857,6 +860,7 @@ Entrée en vigueur
 2000
 1993
 2009 A
+2011 A
 1993 A
 1993 A
 1995 A
@@ -887,8 +891,6 @@ Entrée en vigueur
 2001 A
 1994
 2003 A
-1997
-2003 A
 
 15 septembre
 11 juin
@@ -896,6 +898,7 @@ Entrée en vigueur
 29 août
 14 juin
 26 avril
+19 septembre
 14 juin
 14 juin
 19 juillet
@@ -926,8 +929,6 @@ Entrée en vigueur
 29 octobre
 14 juin
 21 juillet
-1er juillet
-21 juillet
 
 2004
 2001
@@ -935,6 +936,7 @@ Entrée en vigueur
 2000
 1994
 2009
+2011
 1994
 1994
 1995
@@ -965,15 +967,15 @@ Entrée en vigueur
 2001
 1994
 2003
-1997
-2003
 
+RO 2002 2805, 2004 3921, 2005 2341, 2006 3031, 2007 5083, 2009 2559 et 2011 3779.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (http://www.dfae.admin.ch/traites).
 
 0.814.021.2
 
-Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 25 nov. 1992
+Substances qui appauvrissent la couche d'ozone.
+Amendement au Prot. de Montréal du 25 nov. 1992
 
 Etats parties
 
@@ -982,12 +984,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Hong Kong a
+Macao
 Chypre
 Colombie
-Communauté européenne
-CE/UE/CEE /
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -1009,6 +1009,7 @@ Erythrée
 Espagne
 Estonie
 Etats-Unis
+Ethiopie
 Fidji
 Finlande
 France
@@ -1026,21 +1027,11 @@ Haïti
 Honduras
 Hongrie
 Iles Cook
-Iles Marshall
 
+6 juin
+22 avril
 2 juin
 5 août
-
-2003
-1997
-
-31 août
-3 novembre
-
-2003
-1997
-
-20 novembre
 2 décembre
 19 octobre
 30 novembre
@@ -1062,6 +1053,7 @@ Iles Marshall
 5 juin
 12 avril
 2 mars
+25 novembre
 17 mai
 16 novembre
 3 janvier
@@ -1079,9 +1071,13 @@ Iles Marshall
 24 janvier
 17 mai
 22 décembre
-24 mai
 
-1995
+Entrée en vigueur
+
+1997
+2003 A
+2003
+1997
 2002 A
 2001 A
 1994 A
@@ -1103,6 +1099,7 @@ Iles Marshall
 1995
 1999
 1994
+2009
 2000 A
 1993
 1996
@@ -1120,9 +1117,11 @@ Iles Marshall
 2002
 1994 A
 2003 A
-1993 A
 
-18 février
+1er juillet
+21 juillet
+31 août
+3 novembre
 2 mars
 17 janvier
 28 février
@@ -1144,6 +1143,7 @@ Iles Marshall
 3 septembre
 11 juillet
 14 juin
+23 février
 15 août
 14 juin
 2 avril
@@ -1161,9 +1161,11 @@ Iles Marshall
 24 avril
 15 août
 21 mars
-14 juin
 
-1996
+1997
+2003
+2003
+1997
 2003
 2002
 1995
@@ -1185,6 +1187,7 @@ Iles Marshall
 1995
 1999
 1994
+2010
 2000
 1994
 1996
@@ -1202,7 +1205,6 @@ Iles Marshall
 2002
 1994
 2004
-1994
 13
 
 0.814.021.2
@@ -1216,6 +1218,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Iles Marshall
 Iles Salomon
 Inde
 Indonésie
@@ -1228,11 +1231,13 @@ Italie
 Jamaïque
 Japon
 Jordanie
+Kazakhstan
 Kenya
 Kirghizistan
 Kiribati
 Koweït
 Laos
+Lesotho
 Lettonie
 Liban
 Libéria
@@ -1256,10 +1261,8 @@ Moldova
 Monaco
 Mongolie
 Monténégro
-Mozambique
-Namibie
-Nauru
 
+24 mai
 17 août
 3 mars
 10 décembre
@@ -1272,11 +1275,13 @@ Nauru
 6 novembre
 20 décembre
 30 juin
+28 juin
 27 septembre
 13 mai
 9 août
 22 juillet
 28 juin
+15 avril
 2 novembre
 31 juillet
 15 janvier
@@ -1300,14 +1305,12 @@ Nauru
 15 juin
 mars
 23 octobre
-9 septembre
-28 juillet
-10 septembre
 
 14
 
 Entrée en vigueur
 
+1993 A
 1999 A
 2003 A
 1998 A
@@ -1320,11 +1323,13 @@ Entrée en vigueur
 1997
 1994
 1995
+2011 A
 1994
 2003
 2004 A
 1994 A
 2006 A
+2010 A
 1998 A
 2000 A
 1996 A
@@ -1348,10 +1353,8 @@ Entrée en vigueur
 1999
 1996 A
 2006 S
-1994 A
-2003
-2004 A
 
+14 juin
 15 novembre
 1er juin
 10 mars
@@ -1364,11 +1367,13 @@ Entrée en vigueur
 4 février
 20 mars
 28 septembre
+26 septembre
 26 décembre
 11 août
 7 novembre
 20 octobre
 26 septembre
+14 juillet
 31 janvier
 29 octobre
 14 avril
@@ -1392,10 +1397,8 @@ Entrée en vigueur
 13 septembre
 5 juin
 3 juin
-8 décembre
-26 octobre
-9 décembre
 
+1994
 1999
 2003
 1999
@@ -1408,11 +1411,13 @@ Entrée en vigueur
 1998
 1995
 1995
+2011
 1994
 2003
 2004
 1994
 2006
+2010
 1999
 2000
 1996
@@ -1436,13 +1441,11 @@ Entrée en vigueur
 1999
 1996
 2006
-1994
-2003
-2004
 
 0.814.021.2
 
-Substances qui appauvrissent la couche d'ozone Amendement au Prot. de Montréal du 25 nov. 1992
+Substances qui appauvrissent la couche d'ozone.
+Amendement au Prot. de Montréal du 25 nov. 1992
 
 Etats parties
 
@@ -1453,6 +1456,10 @@ succession (S)
 
 Entrée en vigueur
 
+Mozambique
+Myanmar
+Namibie
+Nauru
 Nicaragua
 Niger
 Nigéria
@@ -1468,7 +1475,7 @@ Palaos
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Bas* b
+Pays-Bas b
 Pérou
 Philippines
 Pologne
@@ -1492,11 +1499,11 @@ Saint-Vincent-et-les
 Grenadines
 Samoa
 Sao Tomé-et-Principe
-Sénégal
-Serbie
-Seychelles
-Sierra Leone
 
+9 septembre
+22 mai
+28 juillet
+10 septembre
 13 décembre
 8 octobre
 27 septembre
@@ -1533,6 +1540,10 @@ Sierra Leone
 23 avril
 5 mai
 
+1994 A
+2009 A
+2003
+2004 A
 1999
 1999
 2001
@@ -1569,6 +1580,10 @@ Sierra Leone
 2009 A
 2008 A
 
+8 décembre
+20 août
+26 octobre
+9 décembre
 12 mars
 6 janvier
 26 décembre
@@ -1605,6 +1620,10 @@ Sierra Leone
 22 juillet
 3 août
 
+1994
+2009
+2003
+2004
 2000
 2000
 2001
@@ -1644,34 +1663,18 @@ Sierra Leone
 2 décembre
 4 octobre
 19 novembre
-12 août
-22 mars
-27 mai
-29 août
 
 1996 A
 2001
-2001 A
-1999 A
-2005 A
-1993
 2001 A
 
 2 mars
 2 janvier
 17 février
-10 novembre
-20 juin
-14 juin
-27 novembre
 
 1997
 2002
 2002
-1999
-2005
-1994
-2001
 15
 
 0.814.021.2
@@ -1685,6 +1688,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Sénégal
+Serbie
+Seychelles
+Sierra Leone
 Singapour
 Slovaquie
 Slovénie
@@ -1700,6 +1707,7 @@ Tadjikistan
 Tanzanie
 Tchad
 Thaïlande
+Timor-Leste
 Togo
 Tonga
 Trinité-et-Tobago
@@ -1708,6 +1716,7 @@ Turkménistan
 Turquie
 Tuvalu
 Ukraine
+Union européenne (UE)
 Uruguay
 Vanuatu
 Venezuela
@@ -1716,6 +1725,10 @@ Yémen
 Zambie
 Zimbabwe
 
+12 août
+22 mars
+27 mai
+29 août
 22 septembre
 8 janvier
 13 novembre
@@ -1731,6 +1744,7 @@ Zimbabwe
 6 décembre
 30 mai
 1er décembre
+16 septembre
 6 juillet
 26 novembre
 10 juin
@@ -1739,6 +1753,7 @@ Zimbabwe
 10 novembre
 31 août
 4 avril
+20 novembre
 3 juillet
 21 novembre
 10 décembre
@@ -1751,12 +1766,14 @@ Zimbabwe
 
 a
 
-b
-
 16
 
 Entrée en vigueur
 
+1999 A
+2005 A
+1993
+2001 A
 2000 A
 1998 A
 1998
@@ -1772,6 +1789,7 @@ Entrée en vigueur
 2002
 2001
 1995
+2009 A
 1998
 2003
 1999
@@ -1780,6 +1798,7 @@ Entrée en vigueur
 1995
 2000
 2002
+1995
 1997 A
 1994
 1997
@@ -1788,6 +1807,10 @@ Entrée en vigueur
 2007 A
 1994
 
+10 novembre
+20 juin
+14 juin
+27 novembre
 21 décembre
 8 avril
 11 février
@@ -1803,6 +1826,7 @@ Entrée en vigueur
 6 mars
 28 août
 29 février
+15 décembre
 4 octobre
 24 février
 8 septembre
@@ -1811,6 +1835,7 @@ Entrée en vigueur
 8 février
 29 novembre
 3 juillet
+18 février
 1er octobre
 19 février
 10 mars
@@ -1819,6 +1844,10 @@ Entrée en vigueur
 9 janvier
 1er septembre
 
+1999
+2005
+1994
+2001
 2000
 1998
 1999
@@ -1834,6 +1863,7 @@ Entrée en vigueur
 2003
 2001
 1996
+2009
 1998
 2004
 1999
@@ -1842,6 +1872,7 @@ Entrée en vigueur
 1996
 2000
 2002
+1996
 1997
 1995
 1998
@@ -1858,6 +1889,31 @@ Section des traités internationaux, 3003 Berne.
 Du 4 avril 1995 au 30 juin 1997, l’amendement était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
+
+Substances qui appauvrissent la couche d'ozone.
+Amendement au Prot. de Montréal du 25 nov. 1992
+
+Etats parties
+
+b
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+0.814.021.2
+
+Entrée en vigueur
+
 populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, l’amendement est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997
 Pour le Royaume en Europe.
+
+17
+
+0.814.021.2
+
+18
+
+Protection de l'équilibre écologique

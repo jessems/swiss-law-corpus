@@ -4,8 +4,8 @@ sr: "0.814.021.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/412"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 25 novembre 1992"
 lang: "it"
-version: "2009-05-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20090519/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20090519-it-pdf-a.pdf"
+version: "2011-08-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/412/20110804/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-412-20110804-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale l’11 giugno 19962
 Ratificato con strumento depositato dalla Svizzera il 16 settembre 1996
 Entrato in vigore per la Svizzera il 15 dicembre 1996
 
-(Stato 22 luglio 2009)
+(Stato 4 agosto 2011)
 
 Art. 1
 
@@ -112,7 +112,7 @@ zero.
 2
 
 Sostanze che riducono lo strato di ozono.
-Emendamento del prot. di Montreal del 25 nov. 1992
+Emendamento del Prot. di Montreal del 25 nov. 1992
 
 0.814.021.2
 
@@ -213,7 +213,7 @@ sia Parte contraente del presente protocollo.»
 RS 0.814.02
 
 Sostanze che riducono lo strato di ozono.
-Emendamento del prot. di Montreal del 25 nov. 1992
+Emendamento del Prot. di Montreal del 25 nov. 1992
 
 0.814.021.2
 
@@ -304,7 +304,7 @@ elencate negli allegati A, B, C ed E e, separatamente, per ciascuna sostanza:
 6
 
 Sostanze che riducono lo strato di ozono.
-Emendamento del prot. di Montreal del 25 nov. 1992
+Emendamento del Prot. di Montreal del 25 nov. 1992
 
 0.814.021.2
 
@@ -491,7 +491,7 @@ che debbono essere utilizzati ai fini del presente protocollo.
 0.814.021.2
 
 Sostanze che riducono lo strato di ozono.
-Emendamento del prot. di Montreal del 25 nov. 1992
+Emendamento del Prot. di Montreal del 25 nov. 1992
 
 Gruppo
 
@@ -738,12 +738,12 @@ all’emendamento adottato nella seconda riunione delle Parti, tenuta a Londra i
 
 10
 
-0.814.021.2
-
 Sostanze che riducono lo strato di ozono.
-Emendamento del prot. di Montreal del 25 nov. 1992
+Emendamento del Prot. di Montreal del 25 nov. 1992
 
 Art. 3
+
+0.814.021.2
 
 Entrata in vigore
 
@@ -762,7 +762,17 @@ esso entra in vigore per tutte le altre Parti contraenti del protocollo il novan
 giorno successivo alla data di deposito del loro strumento di ratifica, accettazione o
 approvazione.
 
-Campo d’applicazione il 22 luglio 20096
+5
+
+RS 0.814.021
+
+11
+
+0.814.021.2
+
+Protezione dell'equilibrio ecologico
+
+Campo d’applicazione il 4 agosto 20116
 Stati partecipanti
 
 Ratifica
@@ -772,6 +782,7 @@ Afghanistan
 Albania
 Algeria
 Andorra
+Angola
 Antigua e Barbuda
 Arabia Saudita
 Argentina
@@ -789,115 +800,6 @@ Belize
 Benin
 Bhutan
 Bolivia
-
-17 giugno
-25 maggio
-31 maggio
-26 gennaio
-19 luglio
-1° marzo
-20 aprile
-26 novembre
-30 giugno
-19 settembre
-12 giugno
-4 maggio
-13 marzo
-27 novembre
-20 luglio
-13 marzo
-7 agosto
-9 gennaio
-21 giugno
-23 agosto
-3 ottobre
-
-5
-6
-
-Entrata in vigore
-
-2004 A
-2006 A
-2000
-2009 A
-1993 A
-1993 A
-1995 A
-2003 A
-1994
-1996
-1996 A
-1993 A
-2001
-2000
-1994
-2007
-1997
-1998 A
-2000
-2004 A
-1994 A
-
-15 settembre
-23 agosto
-29 agosto
-26 aprile
-14 giugno
-14 giugno
-19 luglio
-24 febbraio
-28 settembre
-18 dicembre
-10 settembre
-14 giugno
-11 giugno
-25 febbraio
-18 ottobre
-11 giugno
-5 novembre
-9 aprile
-19 settembre
-21 novembre
-1° gennaio
-
-2004
-2006
-2000
-2009
-1994
-1994
-1995
-2004
-1994
-1996
-1996
-1994
-2001
-2001
-1994
-2007
-1997
-1998
-2000
-2004
-1995
-
-RS 0.814.021
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
-
-11
-
-0.814.021.2
-
-Protezione dell'equilibrio ecologico
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
 Bosnia e Erzegovina
 Botswana
 Brasile
@@ -916,34 +818,29 @@ Cile
 Cina*
 Hong Konga
 Macao
-Cipro
-Colombia
-Comore
-Comunità europea
-(EC/EEC/EU)
-Congo (Brazzaville)
-Congo (Kinshasa)
-Corea (Nord)
-Corea (Sud)
-Costa Rica
-Côte d’Ivoire
-Croazia
-Cuba
-Danimarca*
-Faeröer, Isole
-Dominica
-Dominicana, Repubblica
-Ecuador
-Egitto
-El Salvador
-Emirati Arabi Uniti
-Eritrea
-Estonia
-Figi
-Filippine
-Finlandia
-Francia
 
+17 giugno
+25 maggio
+31 maggio
+26 gennaio
+21 giugno
+19 luglio
+1° marzo
+20 aprile
+26 novembre
+30 giugno
+19 settembre
+12 giugno
+4 maggio
+13 marzo
+27 novembre
+20 luglio
+13 marzo
+7 agosto
+9 gennaio
+21 giugno
+23 agosto
+3 ottobre
 11 agosto
 13 maggio
 25 giugno
@@ -962,10 +859,35 @@ Francia
 22 aprile
 6 giugno
 22 aprile
-2 giugno
-5 agosto
-2 dicembre
 
+6
+
+12
+
+Entrata in vigore
+
+2004 A
+2006 A
+2000
+2009 A
+2011 A
+1993 A
+1993 A
+1995 A
+2003 A
+1994
+1996
+1996 A
+1993 A
+2001
+2000
+1994
+2007
+1997
+1998 A
+2000
+2004 A
+1994 A
 2003 A
 1997 A
 1997
@@ -984,10 +906,29 @@ Francia
 2003 A
 1997
 2003 A
-2003
-1997
-2002 A
 
+15 settembre
+23 agosto
+29 agosto
+26 aprile
+19 settembre
+14 giugno
+14 giugno
+19 luglio
+24 febbraio
+28 settembre
+18 dicembre
+10 settembre
+14 giugno
+11 giugno
+25 febbraio
+18 ottobre
+11 giugno
+5 novembre
+9 aprile
+19 settembre
+21 novembre
+1° gennaio
 9 novembre
 11 agosto
 23 settembre
@@ -1006,10 +947,29 @@ Francia
 21 luglio
 1° luglio
 21 luglio
-31 agosto 2003
-3 novembre
-2 marzo
 
+2004
+2006
+2000
+2009
+2011
+1994
+1994
+1995
+2004
+1994
+1996
+1996
+1994
+2001
+2001
+1994
+2007
+1997
+1998
+2000
+2004
+1995
 2003
 1997
 1997
@@ -1028,11 +988,69 @@ Francia
 2003
 1997
 2003
-2003
-1997
-2003
 
-20 novembre
+RU 2002 2805, 2004 3921, 2005 2341, 2006 3031, 2007 5083, 2009 2559 e 2011 3779.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
+
+0.814.021.2
+
+Sostanze che riducono lo strato di ozono.
+Emendamento del Prot. di Montreal del 25 nov. 1992
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Cipro
+Colombia
+Comore
+Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Nord)
+Corea (Sud)
+Costa Rica
+Côte d’Ivoire
+Croazia
+Cuba
+Danimarca*
+Faeröer, Isole
+Dominica
+Dominicana, Repubblica
+Ecuador
+Egitto
+El Salvador
+Emirati Arabi Uniti
+Eritrea
+Estonia
+Etiopia
+Figi
+Filippine
+Finlandia
+Francia
+Gabon
+Gambia
+Georgia
+Germania
+Ghana
+Giamaica
+Giappone
+Gibuti
+Giordania
+Grecia
+Grenada
+Guatemala
+Guinea equatoriale
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
+India
+
+2 giugno
+5 agosto
+2 dicembre
 19 ottobre
 30 novembre
 17 giugno
@@ -1051,142 +1069,11 @@ Francia
 16 febbraio
 5 luglio
 12 aprile
+25 novembre
 17 maggio
 15 giugno
 16 novembre
 3 gennaio
-
-1995
-2001 A
-1994 A
-1999 A
-1994
-1998
-2003
-1997
-1998
-1993
-2007
-2006 A
-2001 A
-1993 A
-1994
-2000 A
-2005 A
-2005 A
-1999
-2000 A
-2001
-1993
-1996
-
-18 febbraio
-17 gennaio
-28 febbraio
-15 settembre
-2 marzo
-9 febbraio
-6 gennaio
-12 maggio
-17 gennaio
-14 giugno
-24 ottobre
-5 giugno
-24 marzo
-14 giugno
-26 settembre
-8 marzo
-17 maggio
-3 ottobre
-11 luglio
-15 agosto
-13 settembre
-14 giugno
-2 aprile
-
-1996
-2002
-1995
-1999
-1995
-1999
-2004
-1997
-1999
-1994
-2007
-2006
-2002
-1994
-1994
-2001
-2005
-2005
-1999
-2000
-2001
-1994
-1996
-
-12
-
-Entrata in vigore
-
-0.814.021.2
-
-Sostanze che riducono lo strato di ozono.
-Emendamento del prot. di Montreal del 25 nov. 1992
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Gabon
-Gambia
-Georgia
-Germania
-Ghana
-Giamaica
-Giappone
-Gibuti
-Giordania
-Grecia
-Grenada
-Guatemala
-Guinea Equatoriale
-Guinea-Bissau
-Guyana
-Haiti
-Honduras
-India
-Indonesia
-Iran
-Iraq
-Irlanda
-Islanda
-Isole Cook
-Isole Marshall
-Israele
-Italia
-Kenya
-Kirghizistan
-Kiribati
-Kuwait
-Laos
-Lettonia
-Libano
-Liberia
-Libia
-Liechtenstein
-Lituania
-Lussemburgo
-Macedonia
-Madagascar
-Malawi
-Malaysia
-Maldive
-
 4 dicembre
 30 aprile
 12 luglio
@@ -1205,35 +1092,35 @@ Maldive
 29 marzo
 24 gennaio
 3 marzo
-10 dicembre
-4 agosto
-25 giugno
-16 aprile
-15 marzo
-22 dicembre
-24 maggio
-5 aprile
-4 gennaio
-27 settembre
-13 maggio
-9 agosto
-22 luglio
-28 giugno
-2 novembre
-31 luglio
-15 gennaio
-24 settembre
-22 novembre
-3 febbraio
-9 maggio
-9 novembre
-16 gennaio
-28 febbraio
-5 agosto
-27 settembre
 
 Entrata in vigore
 
+2003
+1997
+2002 A
+2001 A
+1994 A
+1999 A
+1994
+1998
+2003
+1997
+1998
+1993
+2007
+2006 A
+2001 A
+1993 A
+1994
+2000 A
+2005 A
+2005 A
+1999
+2009
+2000 A
+2001
+1993
+1996
 2000 A
 2008
 2000 A
@@ -1252,33 +1139,33 @@ Entrata in vigore
 2000 A
 2002
 2003 A
-1998 A
-1997
-2008 A
-1996
-1994
-2003 A
-1993 A
-1995
-1995
-1994
-2003
-2004 A
-1994 A
-2006 A
-1998 A
-2000 A
-1996 A
-2004 A
-1996 A
-1998
-1994
-1998
-2002 A
-1994
-1993 A
-2001
 
+31 agosto 2003
+3 novembre
+2 marzo
+17 gennaio
+28 febbraio
+15 settembre
+2 marzo
+9 febbraio
+6 gennaio
+12 maggio
+17 gennaio
+14 giugno
+24 ottobre
+5 giugno
+24 marzo
+14 giugno
+26 settembre
+8 marzo
+17 maggio
+3 ottobre
+11 luglio
+23 febbraio
+15 agosto
+13 settembre
+14 giugno
+2 aprile
 4 marzo
 29 luglio
 10 ottobre
@@ -1297,33 +1184,33 @@ Entrata in vigore
 27 giugno
 24 aprile
 1° giugno
-10 marzo
-2 novembre
-23 settembre
-15 luglio
-14 giugno
-21 marzo
-14 giugno
-4 luglio
-4 aprile
-26 dicembre
-11 agosto
-7 novembre
-20 ottobre
-26 settembre
-31 gennaio
-29 ottobre
-14 aprile
-23 dicembre
-20 febbraio
-4 maggio
-7 agosto
-7 febbraio
-16 aprile
-14 giugno
-14 giugno
-26 dicembre
 
+2003
+1997
+2003
+2002
+1995
+1999
+1995
+1999
+2004
+1997
+1999
+1994
+2007
+2006
+2002
+1994
+1994
+2001
+2005
+2005
+1999
+2010
+2000
+2001
+1994
+1996
 2001
 2008
 2000
@@ -1342,32 +1229,6 @@ Entrata in vigore
 2000
 2002
 2003
-1999
-1997
-2008
-1996
-1994
-2004
-1994
-1995
-1995
-1994
-2003
-2004
-1994
-2006
-1999
-2000
-1996
-2004
-1997
-1998
-1994
-1999
-2002
-1994
-1994
-2001
 13
 
 0.814.021.2
@@ -1379,6 +1240,34 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Indonesia
+Iran
+Iraq
+Irlanda
+Islanda
+Isole Cook
+Isole Marshall
+Israele
+Italia
+Kazakistan
+Kenya
+Kirghizistan
+Kiribati
+Kuwait
+Laos
+Lesotho
+Lettonia
+Libano
+Liberia
+Libia
+Liechtenstein
+Lituania
+Lussemburgo
+Macedonia
+Madagascar
+Malawi
+Malaysia
+Maldive
 Mali
 Malta
 Marocco
@@ -1391,17 +1280,217 @@ Monaco
 Mongolia
 Montenegro
 Mozambico
+Myanmar
 Namibia
 Nauru
 Nicaragua
 Niger
+
+10 dicembre
+4 agosto
+25 giugno
+16 aprile
+15 marzo
+22 dicembre
+24 maggio
+5 aprile
+4 gennaio
+28 giugno
+27 settembre
+13 maggio
+9 agosto
+22 luglio
+28 giugno
+15 aprile
+2 novembre
+31 luglio
+15 gennaio
+24 settembre
+22 novembre
+3 febbraio
+9 maggio
+9 novembre
+16 gennaio
+28 febbraio
+5 agosto
+27 settembre
+7 marzo
+22 dicembre
+28 dicembre
+22 luglio
+30 novembre
+16 settembre
+27 novembre
+25 giugno
+15 giugno
+7 marzo
+23 ottobre
+9 settembre
+22 maggio
+28 luglio
+10 settembre
+13 dicembre
+8 ottobre
+
+14
+
+Entrata in vigore
+
+1998 A
+1997
+2008 A
+1996
+1994
+2003 A
+1993 A
+1995
+1995
+2011 A
+1994
+2003
+2004 A
+1994 A
+2006 A
+2010 A
+1998 A
+2000 A
+1996 A
+2004 A
+1996 A
+1998
+1994
+1998
+2002 A
+1994
+1993 A
+2001
+2003
+2003
+1995 A
+2005
+1993
+1994
+2001 A
+2001 A
+1999
+1996 A
+2006 S
+1994 A
+2009 A
+2003
+2004 A
+1999
+1999
+
+10 marzo
+2 novembre
+23 settembre
+15 luglio
+14 giugno
+21 marzo
+14 giugno
+4 luglio
+4 aprile
+26 settembre
+26 dicembre
+11 agosto
+7 novembre
+20 ottobre
+26 settembre
+14 luglio
+31 gennaio
+29 ottobre
+14 aprile
+23 dicembre
+20 febbraio
+4 maggio
+7 agosto
+7 febbraio
+16 aprile
+14 giugno
+14 giugno
+26 dicembre
+5 giugno
+21 marzo
+27 marzo
+20 ottobre
+14 giugno
+15 dicembre
+25 febbraio
+23 settembre
+13 settembre
+5 giugno
+3 giugno
+8 dicembre
+20 agosto
+26 ottobre
+9 dicembre
+12 marzo
+6 gennaio
+
+1999
+1997
+2008
+1996
+1994
+2004
+1994
+1995
+1995
+2011
+1994
+2003
+2004
+1994
+2006
+2010
+1999
+2000
+1996
+2004
+1997
+1998
+1994
+1999
+2002
+1994
+1994
+2001
+2003
+2004
+1996
+2005
+1994
+1994
+2002
+2001
+1999
+1996
+2006
+1994
+2009
+2003
+2004
+2000
+2000
+
+0.814.021.2
+
+Sostanze che riducono lo strato di ozono.
+Emendamento del Prot. di Montreal del 25 nov. 1992
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
 Nigeria
 Niue
 Norvegia
 Nuova Zelanda
 Tokelau
 Oman
-Paesi Bassib *
+Paesi Bassib
 Pakistan
 Palau
 Panama
@@ -1424,23 +1513,22 @@ Saint Vincenzo e Grenadine
 Salomone, Isole
 Samoa
 San Marino
+Santa Sede*
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Singapore
+Siria
+Slovacchia
+Slovenia
+Somalia
+Spagna
+Sri Lanka
+Stati Uniti
+Sudafrica
 
-7 marzo
-22 dicembre
-28 dicembre
-22 luglio
-30 novembre
-16 settembre
-27 novembre
-25 giugno
-15 giugno
-7 marzo
-23 ottobre
-9 settembre
-28 luglio
-10 settembre
-13 dicembre
-8 ottobre
 27 settembre
 22 dicembre
 3 settembre
@@ -1470,27 +1558,24 @@ San Marino
 17 agosto
 4 ottobre
 23 aprile
-
-14
+5 maggio
+19 novembre
+27 maggio
+12 agosto
+22 marzo
+29 agosto
+22 settembre
+30 novembre
+8 gennaio
+13 novembre
+1° agosto
+5 giugno
+7 luglio
+2 marzo
+13 marzo
 
 Entrata in vigore
 
-2003
-2003
-1995 A
-2005
-1993
-1994
-2001 A
-2001 A
-1999
-1996 A
-2006 S
-1994 A
-2003
-2004 A
-1999
-1999
 2001
 2003 A
 1993
@@ -1520,23 +1605,22 @@ Entrata in vigore
 1999 A
 2001
 2009 A
+2008 A
+2001 A
+1993
+1999 A
+2005 A
+2001 A
+2000 A
+1999 A
+1998 A
+1998
+2001 A
+1995
+1997 A
+1994
+2001 A
 
-5 giugno
-21 marzo
-27 marzo
-20 ottobre
-14 giugno
-15 dicembre
-25 febbraio
-23 settembre
-13 settembre
-5 giugno
-3 giugno
-8 dicembre
-26 ottobre
-9 dicembre
-12 marzo
-6 gennaio
 26 dicembre
 23 marzo
 14 giugno
@@ -1566,193 +1650,6 @@ Entrata in vigore
 15 novembre
 2 gennaio
 22 luglio
-
-2003
-2004
-1996
-2005
-1994
-1994
-2002
-2001
-1999
-1996
-2006
-1994
-2003
-2004
-2000
-2000
-2001
-2004
-1994
-1994
-1994
-1999
-1994
-1995
-2001
-1997
-2004
-2001
-1999
-1997
-1998
-1996
-1995
-1995
-1995
-1995
-2001
-2004
-2006
-1998
-1999
-1997
-1999
-2002
-2009
-
-0.814.021.2
-
-Sostanze che riducono lo strato di ozono.
-Emendamento del prot. di Montreal del 25 nov. 1992
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-
-Santa Sede*
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
-Sierra Leone
-Singapore
-Siria
-Slovacchia
-Slovenia
-Somalia
-Spagna
-Sri Lanka
-Stati Uniti
-Sudafrica
-Sudan
-Suriname
-Svezia
-Svizzera
-Swaziland
-Tagikistan
-Tanzania
-Thailandia
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia
-Turchia
-Turkmenistan
-Tuvalu
-Ucraina
-Uganda
-Ungheria
-Uruguay
-Uzbekistan
-Vanuatu
-Venezuela
-Vietnam
-Yemen
-Zambia
-Zimbabwe
-
-5 maggio
-19 novembre
-27 maggio
-12 agosto
-22 marzo
-29 agosto
-22 settembre
-30 novembre
-8 gennaio
-13 novembre
-1° agosto
-5 giugno
-7 luglio
-2 marzo
-13 marzo
-2 gennaio
-29 marzo
-9 agosto
-16 settembre
-16 dicembre
-7 maggio
-6 dicembre
-1° dicembre
-6 luglio
-26 novembre
-10 giugno
-2 febbraio
-10 novembre
-28 marzo
-31 agosto
-4 aprile
-22 novembre
-17 maggio
-3 luglio
-10 giugno
-21 novembre
-10 dicembre
-26 gennaio
-23 aprile
-11 ottobre
-3 giugno
-
-*
-
-Entrata in vigore
-
-2008 A
-2001 A
-1993
-1999 A
-2005 A
-2001 A
-2000 A
-1999 A
-1998 A
-1998
-2001 A
-1995
-1997 A
-1994
-2001 A
-2002 A
-2006 A
-1993
-1996
-2005 A
-2009 A
-2002
-1995
-1998
-2003
-1999
-1995 A
-1995
-2008 A
-2000
-2002
-1999 A
-1994 A
-1997 A
-1998 A
-1994
-1997
-1994 A
-2001 A
-2007 A
-1994
-
 3 agosto
 17 febbraio
 14 giugno
@@ -1768,33 +1665,36 @@ Entrata in vigore
 5 ottobre
 14 giugno
 11 giugno
-2 aprile
-27 giugno
-14 giugno
-15 dicembre
-16 marzo
-5 agosto
-6 marzo
-29 febbraio
-4 ottobre
-24 febbraio
-8 settembre
-3 maggio
-8 febbraio
-26 giugno
-29 novembre
-3 luglio
-20 febbraio
-15 agosto
-1° ottobre
-8 settembre
-19 febbraio
-10 marzo
-14 giugno
-22 luglio
-9 gennaio
-1° settembre
 
+2001
+2004
+1994
+1994
+1994
+1999
+1994
+1995
+2001
+1997
+2004
+2001
+1999
+1997
+1998
+1996
+1995
+1995
+1995
+1995
+2001
+2004
+2006
+1998
+1999
+1997
+1999
+2002
+2009
 2008
 2002
 1994
@@ -1810,6 +1710,137 @@ Entrata in vigore
 1997
 1994
 2001
+15
+
+0.814.021.2
+
+Protezione dell'equilibrio ecologico
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Sudan
+Suriname
+Svezia
+Svizzera
+Swaziland
+Tagikistan
+Tanzania
+Thailandia
+Timor-Leste
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia
+Turchia
+Turkmenistan
+Tuvalu
+Ucraina
+Uganda
+Ungheria
+Unione europea
+Uruguay
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
+Yemen
+Zambia
+Zimbabwe
+
+2 gennaio
+29 marzo
+9 agosto
+16 settembre
+16 dicembre
+7 maggio
+6 dicembre
+1° dicembre
+16 settembre
+6 luglio
+26 novembre
+10 giugno
+2 febbraio
+10 novembre
+28 marzo
+31 agosto
+4 aprile
+22 novembre
+17 maggio
+20 novembre
+3 luglio
+10 giugno
+21 novembre
+10 dicembre
+26 gennaio
+23 aprile
+11 ottobre
+3 giugno
+
+*
+
+Entrata in vigore
+
+2002 A
+2006 A
+1993
+1996
+2005 A
+2009 A
+2002
+1995
+2009 A
+1998
+2003
+1999
+1995 A
+1995
+2008 A
+2000
+2002
+1999 A
+1994 A
+1995
+1997 A
+1998 A
+1994
+1997
+1994 A
+2001 A
+2007 A
+1994
+
+2 aprile
+27 giugno
+14 giugno
+15 dicembre
+16 marzo
+5 agosto
+6 marzo
+29 febbraio
+15 dicembre
+4 ottobre
+24 febbraio
+8 settembre
+3 maggio
+8 febbraio
+26 giugno
+29 novembre
+3 luglio
+20 febbraio
+15 agosto
+18 febbraio
+1° ottobre
+8 settembre
+19 febbraio
+10 marzo
+14 giugno
+22 luglio
+9 gennaio
+1° settembre
+
 2002
 2006
 1994
@@ -1818,6 +1849,7 @@ Entrata in vigore
 2009
 2003
 1996
+2009
 1998
 2004
 1999
@@ -1828,6 +1860,7 @@ Entrata in vigore
 2002
 2000
 1994
+1996
 1997
 1998
 1995
@@ -1840,27 +1873,12 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU.
 Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle
-
-15
-
-0.814.021.2
-
-Stati partecipanti
-
-Protezione dell'equilibrio ecologico
-
-Ratifica
-Adesione (A)
-
-Entrata in vigore
-
 Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Dal 4 apr. 1995 al 30 giu. 1997, l’emendamento era applicabile a Hong Kong in base a una
+a Dal 4 apr. 1995 al 30 giu. 1997, l’emendamento era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In
 virtù della dichiarazione cinese del 6 giu. 1997, l’emendamento è applicabile anche alla RAS
 Hong Kong dal 1° lug. 1997.
 b L'emendamento s'applica al Regno in Europa.
-a
 
 16
