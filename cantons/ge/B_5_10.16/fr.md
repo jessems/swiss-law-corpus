@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.16"
 title: "Règlement fixant le statut du corps enseignant HES"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/172508/fr"
+version: "2011-08-04"
+source: "https://www.lexfind.ch/tolv/172509/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31149"
 format: "pdf"
 ---
@@ -815,19 +815,14 @@ b) être au bénéfice d’un résultat satisfaisant de l’analyse des prestati
 c) continuer à remplir les conditions d’engagement, relatives en particulier au domicile et à la résidence, à l’état de santé et à la bonne réputation;
 d) continuer à assurer une fonction permanente au sein d’une école genevoise HES;
 e) pour la ou le professeur HES, avoir son activité principale dans une école genevoise HES.
-Art. 78 Procédure de nomination
-1 Sous réserve de l'alinéa 3 du présent article, une commission de cinq membres nommés par la direction générale de la Haute Ecole de Genève émet un préavis sur les aptitudes
-professionnelles et pédagogiques de la candidate ou du candidat à la nomination.(2) Elle veille à l’équilibre de la représentation des deux sexes au sein du corps enseignant. Elle doit
-comprendre au moins la directrice ou le directeur de l’école, une représentante ou un représentant du corps enseignant désigné par les associations professionnelles concernées de
-l’école ou des écoles concernées et un expert du domaine d’enseignement extérieur aux écoles genevoises. La commission comprend si possible au moins une personne du sexe
-sous-représenté.(1)
-2 La représentante ou le représentant du corps enseignant veille en particulier au déroulement régulier de la procédure et vérifie si la candidate ou le candidat est titulaire des titres
-exigés et/ou, pour les artistes, jouit d’une notoriété artistique suprarégionale, voire internationale.
-3 Au centre de Lullier, la commission de préavis est constituée par la commission consultative instaurée selon l’article 3 du règlement du centre de Lullier, du 14 octobre 1998. Elle
-s’adjoint une représentante ou un représentant du corps enseignant HES du centre.
-4 (18)
-5 Pour les candidates et candidats des écoles genevoises de la HES-SO, la direction d’école requiert en outre le préavis du conseil des écoles genevoises de la HES-SO prévu à
-l’article 12 de la loi cantonale sur les hautes écoles spécialisées, du 19 mars 1998.(2)
+Art. 78(27) Procédure de nomination
+1 Une commission de 5 membres nommés par la direction générale de la Haute Ecole de Genève émet un préavis sur les aptitudes professionnelles et pédagogiques de la candidate
+ou du candidat à la nomination. Elle veille à l’équilibre de la représentation des deux sexes au sein du corps enseignant. Elle doit comprendre au moins la directrice ou le directeur de
+l’école, une représentante ou un représentant du corps enseignant désigné par les associations professionnelles concernées de l’école ou des écoles concernées et une experte ou un
+expert du domaine d’enseignement extérieur aux écoles genevoises. La commission comprend si possible au moins une personne du sexe sous-représenté.
+2 La représentante ou le représentant du corps enseignant veille en particulier au déroulement régulier de la procédure.
+3 Pour la candidate ou le candidat qui travaille dans plusieurs écoles de la HES-SO Genève, la directrice ou le directeur de l’école dans laquelle elle ou il a le taux d’activité le plus
+élevé requiert le préavis des autres directrices ou directeurs d’école.
 Art. 79(12) Lettre de nomination
 1 La lettre de nomination mentionne notamment :
 a) la fonction occupée par la ou le fonctionnaire;
@@ -879,11 +874,11 @@ Recherche
 
 6 Il assure la responsabilité de projets de recherche appliquée-développement et de transfert de technologies, respectivement de recherche fondamentale et d’expérimentation dans les
 domaines artistiques.
-
 Art. 85 Autres caractéristiques liées à la fonction
 1 La ou le professeur HES exerce son activité principale dans une école genevoise HES.
 2 Il est rattaché, sur le plan administratif, à une école genevoise HES.
 3 La ou le professeur HES n’est en principe pas remplacé, sauf exception en cas d’absence de longue durée.
+
 Art. 85A(1) Responsable de filière
 1 Sur mandat, la professeure ou le professeur HES assure en outre l'une des charges suivantes décrites dans un cahier des charges :
 a) responsable de filière ou d'unité d'enseignement et de recherche;
@@ -960,12 +955,12 @@ quitte ses fonctions à la HES-SO Genève, le titre de professeure ou professeur
 Genève.
 2 La directrice générale ou le directeur général propose à la conseillère ou au conseiller d’Etat chargé du département (19) la désignation au titre de professeure ou professeur HES
 honoraire.
-
 3 La directrice ou le directeur d’école peut autoriser les professeures et professeurs HES honoraires à dispenser des enseignements pour autant qu’ils ne puissent pas être accomplis
 par une professeure ou un professeur HES de l’école.
 4 La directrice ou le directeur d’école, d’entente avec la direction générale de la Haute Ecole de Genève, peut autoriser, à titre exceptionnel, les professeures et professeurs HES
 honoraires à poursuivre des travaux de recherche d'envergure selon des modalités définies d'entente entre la direction de l’école, le corps professoral de l’unité de recherche concernée
 et la professeure ou le professeur HES honoraire.
+
 5 Les professeures et professeurs HES honoraires ne peuvent recevoir de traitement sous aucune forme.
 
 Titre III Dispositions particulières relatives au corps intermédiaire
@@ -1041,11 +1036,11 @@ Chapitre V(13) Adjointe ou adjoint scientifique
 Art. 100 Responsabilités
 1 L’adjointe ou l’adjoint scientifique HES effectue des recherches scientifiques ou artistiques originales dans un domaine hautement spécialisé. (1)
 2 A cet effet, il peut être chargé d’un projet de recherche sur délégation d’une ou d’un professeur HES et être amené à encadrer des assistantes et assistants de recherche HES .
-
 3 Il participe à des activités d’enseignement dans son domaine de spécialisation, en particulier pour les cours et études postgrades.
 Art. 101 Autres caractéristiques liées à la fonction
 1 L’adjointe ou l’adjoint scientifique HES est un professionnel ou un artiste expérimenté qui s’est spécialisé dans un domaine particulier, en principe par le biais de cours ou études
 postgrades.(1)
+
 2 Son engagement est lié à un projet, financé ou non par un tiers, de recherche appliquée, de recherche fondamentale ou d’expérimentation.
 3 La durée de son engagement, ainsi que le taux d’activité, sont déterminés par la nature et l’étendue du projet. En principe, elle ne dépasse pas trois ans. Dans des cas exceptionnels,
 et lorsque les besoins de l’école l’exigent, l’engagement peut être renouvelé pour une deuxième période de trois ans au plus. Un congé maternité ou un congé parental d’une année au
@@ -1118,11 +1113,11 @@ Art. 105 Durée, désignation, élection
 1 La commission paritaire est constituée pour une durée de 4 ans après chaque renouvellement du Conseil d’Etat. Elle entre en fonction le 1 er mars suivant.(2)
 2 Sur proposition du département, le Conseil d’Etat nomme par arrêté les membres de la commission paritaire.
 3 La nomination des représentantes et représentants du corps enseignant est faite sur proposition commune des associations ou fédération d'associations professionnelles concernées
-
 qui veillent, de manière concertée, à une représentation équitable des écoles HES ainsi que des deux sexes.(2)
 4 La commission paritaire se réunit au moins une fois par trimestre sur convocation de la présidente ou du président ou en tout temps sur demande de la moitié de ses membres.
 
 Titre V Dispositions finales et transitoires
+
 Art. 106 (2) Dispositions transitoires
 1 Dans les écoles genevoises de la HES-SO et à l'école supérieure des beaux-arts, la phase transitoire de mise en application s'étend du 1 er octobre 2001 au 30 septembre 2006.
 2 Dans les écoles genevoises de la HES-S2, la phase transitoire de mise en application s'étend du 1 er janvier 2005 au 31 décembre 2009.
@@ -1221,6 +1216,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 24. n. : 33/8, 33/9
 25. n. : 63A/6, 63A/7; n.t. : 63A/3, 63A/5
 26. n.t. : 67/1, 67/2, 67/4, 67/6; a. : 58
+27. n.t. : 78
 
 22.10.2003 30.10.2003
 
@@ -1251,6 +1247,7 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 09.02.2011
 02.03.2011
 06.04.2011
+27.07.2011
 
 01.01.2009
 09.04.2009
@@ -1265,3 +1262,4 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 17.02.2011
 15.03.2011
 14.04.2011
+04.08.2011
