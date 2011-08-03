@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 25"
 title: "Loi sur les renseignements et les dossiers de police et la délivrance des certificats de bonne vie et mœurs"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/170804/fr"
+version: "2011-08-04"
+source: "https://www.lexfind.ch/tolv/170805/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30984"
 format: "pdf"
 ---
@@ -90,7 +90,8 @@ g) le service des affaires militaires cantonal en exécution des prescriptions l
 h) les services désignés par le Conseil d’Etat qui sont chargés d’effectuer les enquêtes sur les candidats à certaines fonctions publiques ou à certains emplois dans des
 institutions publiques;
 i) les communes genevoises pour les naturalisations;
-j) le service de protection des mineurs et l’autorité tutélaire en vue de l’application du code civil et de la loi sur les violences domestiques, du 16 septembre 2005; (17)
+j) l'autorité tutélaire, l'office de la jeunesse et le service des tutelles d'adultes, en vue de l'application du code civil, de la loi sur l'office de la jeunesse, du 28 juin 1958, de la loi sur
+l'accueil et le placement d'enfants hors du foyer familial, du 27 janvier 1989, et de la loi sur les violences domestiques, du 16 septembre 2005;(20)
 k) les institutions visées aux articles 8 à 11 de la loi sur les violences domestiques, du 16 septembre 2005. (17)
 2 Ne peuvent être communiquées aux autorités citées à l’alinéa 1 que les données nécessaires à l’exécution des tâches qui leur sont confiées par la loi. (2)
 3 La fiche de renseignements doit rester au dossier ouvert par l’administration qui a sollicité la communication de renseignements. (2)
@@ -214,12 +215,14 @@ Entrée en vigueur
 18.06.2010
 26.09.2010
 01.01.2011
+27.05.2011
 
 11.11.2008
 18.05.2010
 31.08.2010
 01.01.2011
 01.01.2011
+04.08.2011
 
 Modifications :
 1. n.t. : 1, 2/2
@@ -244,3 +247,4 @@ a. : 1/5, 1/6, 1A/2, 1A/3, 1B
 17. n. : 4/1k; n.t. : 4/1j
 18. n.t. : 2/2, 3C; a. : 3A/4
 19. n.t. : rectification selon 7C/1, B 2 05 (7/2)
+20. n.t. : 4/1j
