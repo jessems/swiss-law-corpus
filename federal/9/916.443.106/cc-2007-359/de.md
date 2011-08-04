@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2011-07-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110713/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110713-de-pdf-a.pdf"
+version: "2011-08-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110805/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110805-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 13. Juli 2011)
+vom 16. Mai 2007 (Stand am 5. August 2011)
 
 Das Eidgenössische Volkswirtschaftsdepartement (EVD),
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -237,8 +237,8 @@ Bereinigt gemäss Ziff. I der V des BVET vom 25. Nov. 2010 (AS 2010 5541), vom
 (AS 2011 947), Ziff. I der V des BVET vom 4. März 2011 (AS 2011 955), vom
 24. März 2011 (AS 2011 1267), vom 30. März 2011 (AS 2011 1301), vom 14. April 2011
 (AS 2011 1571), vom 9. Mai 2011 (AS 2011 1795), vom 25. Mai 2011 (AS 2011 2337),
-vom 6. Juni 2011 (AS 2011 2413) und vom 12. Juli 2011, in Kraft seit 13. Juli 2011
-(AS 2011 3455).
+vom 6. Juni 2011 (AS 2011 2413), vom 12. Juli 2011, in Kraft seit 13. Juli 2011
+(AS 2011 3455) und vom 3. Aug. 2011, in Kraft seit 5. Aug. 2011 (AS 2011 3729).
 
 916.443.106
 
@@ -618,12 +618,11 @@ tierischen Ursprungs
 Verordnung (EG) Nr. 854/2004 des Europäischen Parlaments
 und des Rates vom 29. April 2004 mit besonderen Verfahrensvorschriften für die amtliche Überwachung von zum menschlichen Verzehr bestimmten Erzeugnissen tierischen Ursprungs,
 ABl. L 139 vom 30.4.2004, S. 206;
-zuletzt geändert durch Verordnung (EU) Nr. 505/2010 der
-Kommission vom 14. Juni 2010 zur Änderung von Anhang II
-der Verordnung (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates mit besonderen Verfahrensvorschriften für
-die amtliche Überwachung von zum menschlichen Verzehr
-bestimmten Erzeugnissen tierischen Ursprungs, ABl. L 149
-vom 15.6.2010, S. 1.
+zuletzt geändert durch Durchführungsverordnung (EU)
+Nr. 739/2011 der Kommission vom 27. Juli 2011 zur Änderung
+von Anhang I der Verordnung (EG) Nr. 854/2004 des Europäischen Parlaments und des Rates mit besonderen Verfahrensvorschriften für die amtliche Überwachung von zum
+menschlichen Verzehr bestimmten Erzeugnissen tierischen
+Ursprungs, ABl. L 196 vom 28.7.2011, S. 3.
 
 6. Geflügelfleisch
 
