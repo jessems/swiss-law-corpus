@@ -4,8 +4,8 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protokoll von 2005 vom 14. Oktober 2005 zum Übereinkommen zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt"
 lang: "de"
-version: "2010-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20100728/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20100728-de-pdf-a.pdf"
+version: "2011-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20110810/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20110810-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 28. Juli 2010
 
-(Stand am 28. Juli 2010)
+(Stand am 10. August 2011)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -1030,7 +1030,7 @@ Geschehen zu London am 14. Oktober 2005.
 
 Schifffahrt
 
-Geltungsbereich am 15. Juni 201023
+Geltungsbereich am 10. Aug. 201123
 Vertragsstaaten
 
 Ratifikation
@@ -1038,19 +1038,32 @@ Beitritt (B)
 
 Inkrafttreten
 
+Algerien
+Bulgarien
 Cook-Inseln
 Dominikanische Republik
 Estland
 Fidschi
 Lettland
 Liechtenstein
+Luxemburg
 Marshallinseln
 Nauru
+Niederlandea
+Österreich
+Panama
 Schweiz*
+Serbien
 Spanien
 St. Kitts und Nevis
+St. Vincent und die Grenadinen
+Türkei
 Vanuatu
 
+25. Januar
+2011 B
+7. Oktober
+2010
 12. März
 2007 B
 9. März
@@ -1062,50 +1075,84 @@ Vanuatu
 16. November 2009 B
 28. August
 2009 B
+5. Januar
+2011 B
 9. Mai
 2008 B
 29. April
 2010 B
+1. März
+2011
+18. Juni
+2010
+24. Februar
+2011 B
 15. Oktober
 2008 B
+8. Juli
+2010
 16. April
 2008
 29. März
 2007 B
+5. Juli
+2010 B
+19. Juli
+2010
 20. August
 2008 B
 
+25. April
+2011
+5. Januar
+2011
 28. Juli
+2010
 28. Juli
+2010
 28. Juli
+2010
 28. Juli
+2010
 28. Juli
+2010
 28. Juli
+2010
+5. April
+2011
 28. Juli
+2010
 28. Juli
+2010
+30. Mai
+2011
+16. September 2010
+25. Mai
+2011
 28. Juli
+2010
+6. Oktober
+2010
 28. Juli
+2010
 28. Juli
+2010
+3. Oktober
+2010
+17. Oktober
+2010
 28. Juli
+2010
 
 *
 
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
+a
 
 Erklärungen.
 Die Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz.
-Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): http://www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): http://www.imo.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Für das Königreich in Europa und den karibischen Teil der Niederlande (Bonaire,
+Sint Eustatius und Saba).
 
 Erklärung
 Schweiz24
@@ -1113,12 +1160,11 @@ Artikel 2bis
 Die Schweiz erklärt, dass Artikel 2bis des SUA-Übereinkommens in der Fassung des
 Protokolls vom 14. Oktober 2005 nicht so auszulegen ist, als würden dadurch ansonsten rechtswidrige Handlungen entschuldigt oder rechtmässig oder als würde die
 strafrechtliche Verfolgung nach anderen Gesetzen verhindert.
-
 23
 24
 
 24
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2010 3378 und 2011 3823. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 Art. 1 Abs. 3 des BRB vom 13. Juni 2008 (AS 2010 3353).
