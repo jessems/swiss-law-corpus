@@ -4,8 +4,8 @@ sr: "0.747.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/457"
 title: "Protokoll von 2005 vom 14. Oktober 2005 zum Protokoll zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit fester Plattformen, die sich auf dem Festlandsockel befinden"
 lang: "de"
-version: "2010-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20100728/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20100728-de-pdf-a.pdf"
+version: "2011-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20110810/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20110810-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 28. Juli 2010
 
-(Stand am 28. Juli 2010)
+(Stand am 10. August 2011)
 
 Die Vertragsstaaten dieses Protokolls,
 als Vertragsparteien des am 10. März 19883 in Rom beschlossenen Protokolls zur
@@ -328,7 +328,7 @@ Geschehen zu London am 14. Oktober 2005.
 
 Schifffahrt
 
-Geltungsbereich am 15. Juni 20106
+Geltungsbereich am 10. August 20116
 Vertragsstaaten
 
 Ratifikation
@@ -336,62 +336,105 @@ Beitritt (B)
 
 Inkrafttreten
 
+Algerien
+Bulgarien
 Dominikanische Republik
 Estland
 Fidschi
+Guatemala
 Lettland
 Liechtenstein
+Luxemburg
 Marshallinseln
 Nauru
+Niederlandea
+Österreich
+Panama
 Schweiz
 Spanien
+St. Vincent und die Grenadinen
 Vanuatu
 
+25. Januar
+2011 B
+7. Oktober
+2010
 9. Oktober
 2010 B
 16. Mai
 2008
 21. Mai
 2008 B
+26. August
+2009 B
 16. November 2009 B
 28. August
 2009
+5. Januar
+2011
 9. Mai
 2008 B
 29. April
 2010 B
+1. März
+2011 B
+18. Juni
+2010
+24. Februar
+2011 B
 15. Oktober
 2008 B
 16. April
 2008
+5. Juli
+2010
 20. August
 2008 B
 
+25. April
+2011
+5. Januar
+2011
 28. Juli
+2010
 28. Juli
+2010
 28. Juli
+2010
+24. November 2009
 28. Juli
+2010
 28. Juli
+2010
+5. April
+2011
 28. Juli
+2010
 28. Juli
+2010
+30. Mai
+2011
+16. September 2010
+25. Mai
+2011
 28. Juli
+2010
 28. Juli
+2010
+3. Oktober
+2010
 28. Juli
+2010
+
+a
+
+Für das Königreich in Europa und den karibischen Teil der Niederlande (Bonaire,
+Sint Eustatius und Saba).
 
 6
 
-8
-
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-2010
-
+AS 2010 3351 und 2011 3821.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
+
+8

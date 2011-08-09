@@ -4,8 +4,8 @@ sr: "0.747.711.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/457"
 title: "Protocollo del 2005 del 14 ottobre 2005 relativo al Protocollo per la repressione di atti illeciti contro la sicurezza delle piattaforme fisse situate sulla piattaforma continentale"
 lang: "it"
-version: "2010-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20100728/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20100728-it-pdf-a.pdf"
+version: "2011-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/457/20110810/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-457-20110810-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall'Assemblea federale il 13 giugno 20082
 Ratificato con strumento depositato dalla Svizzera il 15 ottobre 2008
 Entrato in vigore per la Svizzera il 28 luglio 2010
 
-(Stato 28 luglio 2010)
+(Stato 10 agosto 2011)
 
 Gli Stati Parte al presente Protocollo,
 essendo parti del Protocollo per la repressione di atti illeciti contro la sicurezza delle
@@ -335,64 +335,115 @@ situate sulla piattaforma continentale. Prot. del 2005 relativo al Prot. del 198
 
 0.747.711.1
 
-Campo di applicazione il 15 giugno 2010
+Campo di applicazione il 10 agosto 20116
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Algeria
+Austria
+Bulgaria
 Dominicana, Repubblica
 Estonia
 Figi
+Guatemala
 Isole Marshall
 Lettonia
 Liechtenstein
+Lussemburgo
 Nauru
+Paesi Bassia
+Panama
+Saint Vincent e Grenadine
 Spagna
 Svizzera
 Vanuatu
 
+25 gennaio
+18 giugno
+7 ottobre
 9 ottobre
 16 maggio
 21 maggio
+26 agosto
 9 maggio
 16 novembre
 28 agosto
+5 gennaio
 29 aprile
+1° marzo
+24 febbraio
+5 luglio
 16 aprile
 15 ottobre
 20 agosto
 
 Entrata in vigore
 
+2011 A
+2010
+2010
 2010 A
 2008
 2008 A
+2009 A
 2008 A
 2009 A
 2009
+2011
 2010 A
+2011 A
+2011 A
+2010
 2008
 2008 A
 2008 A
 
+25 aprile
+16 settembre
+5 gennaio
 28 luglio
 28 luglio
 28 luglio
+24 novembre
 28 luglio
 28 luglio
 28 luglio
+5 aprile
 28 luglio
+30 maggio
+25 maggio
+3 ottobre
 28 luglio
 28 luglio
 28 luglio
 
+a
+
+Per il Regno in Europa e la parte caraibica dei Paesi Bassi (Bonaire, Sint Eustatius e
+Saba).
+
+6
+
+RU 2010 3351 e 2011 3821.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
+
+2011
+2010
+2011
 2010
 2010
 2010
+2009
 2010
 2010
 2010
+2011
+2010
+2011
+2011
 2010
 2010
 2010
