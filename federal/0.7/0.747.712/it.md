@@ -4,8 +4,8 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protocollo del 2005 del 14 ottobre 2005 relativo alla Convenzione per la repressione di atti illeciti contro la sicurezza della navigazione marittima"
 lang: "it"
-version: "2010-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20100728/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20100728-it-pdf-a.pdf"
+version: "2011-08-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20110810/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-459-20110810-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 13 giugno 20082
 Strumento di ratifica depositato il 15 ottobre 2008
 Entrato in vigore per la Svizzera il 28 luglio 2010
 
-(Stato 28 luglio 2010)
+(Stato 10 agosto 2011)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
@@ -1073,72 +1073,119 @@ Prot. del 2005 relativo alla Conv.
 
 0.747.712
 
-Campo d’applicazione il 15 giugno 201023
+Campo d’applicazione il 10 agosto 201123
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Algeria
+Austria
+Bulgaria
 Estonia
 Figi
 Isole Cook
 Isole Marshall
 Lettonia
 Liechtenstein
+Lussemburgo
 Nauru
+Paesi Bassia
+Panama
 Repubblica Dominicana
 Saint Kitts e Nevis
+Saint Vincent e Grenadine
+Serbia
 Spagna
 Svizzera*
+Turchia
 Vanuatu
 
+25 gennaio
+18 giugno
+7 ottobre
 16 maggio
 21 maggio
 12 marzo
 9 maggio
 16 novembre
 28 agosto
+5 gennaio
 29 aprile
+1° marzo
+24 febbraio
 9 marzo
 29 marzo
+5 luglio
+8 luglio
 16 aprile
 15 ottobre
+19 luglio
 20 agosto
 
 *
 
+a
+
 Entrata in vigore
 
+2011 A
+2010
+2010
 2008
 2008 A
 2007 A
 2008 A
 2009 A
 2009 A
+2011 A
 2010 A
+2011
+2011 A
 2010 A
 2007 A
+2010 A
+2010
 2008
 2008 A
+2010
 2008 A
 
+25 aprile
+16 settembre
+5 gennaio
 28 luglio
 28 luglio
 28 luglio
 28 luglio
 28 luglio
 28 luglio
+5 aprile
+28 luglio
+30 maggio
+25 maggio
 28 luglio
 28 luglio
+3 ottobre
+6 ottobre
 28 luglio
 28 luglio
-28 luglio
+17 ottobre
 28 luglio
 
+2011
+2010
+2011
 2010
 2010
 2010
 2010
+2010
+2010
+2011
+2010
+2011
+2011
 2010
 2010
 2010
@@ -1151,6 +1198,8 @@ Entrata in vigore
 Dichiarazioni.
 Le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo in
 inglese può essere consultato sul sito Internet dell’Organizzazione marittima internazionale (IMO): http://www.imo.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Per il Regno in Europa e la parte caraibica dei Paesi Bassi (Bonaire, Sint Eustatius e
+Saba).
 
 Dichiarazione
 Svizzera24
@@ -1158,12 +1207,13 @@ Articolo 2bis
 La Svizzera dichiara che l’articolo 2bis della Convenzione SUA nella versione del
 Protocollo del 14 ottobre 2005 non deve essere interpretato per scusare o rendere
 leciti atti peraltro illeciti o per escludere il perseguimento penale secondo altre leggi.
-
 23
+
 24
 
+RU 2010 3377 e 2011 3823.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/trattati).
+DFAE (http://www.dfae.admin.ch/trattati).
 Art. 1 cpv. 3 del DF del 13 giu. 2008 (RU 2010 3353).
 
 23
