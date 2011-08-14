@@ -3,230 +3,226 @@ jurisdiction: "BS"
 number: "413.100"
 title: "Verordnung betreffend die Beurteilung des Lernens der Orientierungsschülerinnen und -schüler sowie den Übertritt von der Orientierungsschule an die Weiterbildungsschule oder an ein Gymnasium"
 lang: "de"
-version: "2009-08-10"
-source: "https://www.lexfind.ch/tolv/18501/de"
+version: "2011-08-15"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/413.100/versions/3459/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4328"
-format: "pdf"
+format: "lexwork"
 ---
 
-Orientierungsschule: Lernbeurteilungsverordnung
-
 413.100
 
-Verordnung betreffend die Beurteilung des Lernens
-der Orientierungsschülerinnen und -schüler
-sowie den Übertritt von der Orientierungsschule
-an die Weiterbildungsschule oder an ein Gymnasium
+Verordnung betreffend die Beurteilung des Lernens der Orientierungsschülerinnen und -schüler sowie den Übertritt von der Orientierungsschule an die Weiterbildungsschule oder an ein Gymnasium
+
 (Lernbeurteilungsverordnung OS)
-Vom 10. Juni 2003
-Der Regierungsrat des Kantons Basel-Stadt beschliesst, gestützt auf
-§ 74 Abs. 1 des Schulgesetzes vom 4. April 19291), auf Antrag des Erziehungsrates, folgende Verordnung:
 
-i. allgemeines
-Gespräche
-§ 1. Der Klassenlehrerin bzw. dem Klassenlehrer obliegt die Organisation der in dieser Verordnung vorgesehenen Gespräche zwischen
-den in der Klasse unterrichtenden Fachlehrpersonen (im folgenden
-Team genannt) und den Inhaberinnen und Inhabern der elterlichen
-Sorge sowie den Schülerinnen und Schülern.
-Lernberichte
-§ 2. Den Schülerinnen und Schülern der OS wird einmal jährlich, in
-der 1. Klasse im vierten und in der 2. sowie 3. Klasse im dritten Quartal,
-von der Klassenlehrerin bzw. vom Klassenlehrer ein Lernbericht abgegeben.
-2
-Treten Schülerinnen und Schüler im dritten Quartal der 1. Klasse
-bzw. im zweiten Quartal der 2. oder 3. Klasse von der OS aus, so erhalten sie einen vollständigen Lernbericht.
-3
-Das Team erstellt den Lernbericht. Ein Mitglied des Teams bespricht
-ihn mit den Inhaberinnen und Inhabern der elterlichen Sorge sowie
-den Schülerinnen und Schülern. Im Lernbericht wird das Datum des
-stattgefundenen Gespräches festgehalten.
-4
-Die Schulleitung ist zur Einsichtnahme in die Lernberichte berechtigt.2)
+Vom 10. Juni 2003 (Stand 15. August 2011)
 
-1)
-2)
+Der Regierungsrat des Kantons Basel-Stadt beschliesst,
 
-SG 410.100.
-§ 2 Abs. 4 geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009).
+gestützt auf § 74 Abs. 1 des Schulgesetzes vom 4. April 1929[^1], auf Antrag des Erziehungsrates, folgende Verordnung:
 
-1
-1. 1. 2010 83
+# I. Allgemeines
 
-413.100
+###### § 1 Gespräche
 
-Mittelschulen
+<sup>1</sup> Der Klassenlehrerin bzw. dem Klassenlehrer obliegt die Organisation der in dieser Verordnung vorgesehenen Gespräche zwischen den in der Klasse unterrichtenden Fachlehrpersonen (im folgenden Team genannt) und den Inhaberinnen und Inhabern der elterlichen Sorge sowie den Schülerinnen und Schülern.
 
-§ 3. Im Lernbericht wird das Lern-, Arbeits- und Sozialverhalten
-sowie die Erfüllung der fachlichen Anforderungen in allen Pflicht- und
-Wahlfächern beurteilt.
-2
-Der Lernbericht der 2. Klasse nennt die Niveauzuweisung des Teams
-und derjenige der 3. Klasse den Zuteilungsentscheid des Teams an die
-weiterführenden Schulen.
-3
-Ferner werden im Lernbericht die Freiwahlfächer sowie die von den
-Schülerinnen und Schülern besuchten Kurse in heimatlicher Sprache
-und Kultur festgehalten.
-4
-Jedem Lernbericht ist der Bericht der Schülerin bzw. des Schülers
-beizulegen.
-Auffälliges Nachlassen der Leistungen
-§ 4. Die Klassenlehrerin bzw. der Klassenlehrer sorgt bei einem auffälligen Nachlassen der Leistungen einer Schülerin oder eines Schülers
-für die Information der Inhaberinnen und Inhaber der elterlichen
-Sorge.
+###### § 2 Lernberichte
 
-ii. niveaukurse
-Niveauzuweisung
-§ 5. Für die 3. Klasse werden die Schülerinnen und Schüler in den
-Pflichtfächern Deutsch, Mathematik sowie Französisch zwei Niveaukursen, einem Grund- und einem Erweiterungskurs, zugewiesen.
-Grundlage
-§ 6. Massgebend für die Niveauzuweisung sind die in der 2. Klasse erbrachten Leistungen im jeweiligen Fach sowie das Lern-, Arbeits- und
-Sozialverhalten.
-2
-Die Niveauzuweisung erfolgt im dritten Quartal der 2. Klasse.
-Umteilung
-§ 7. Im November und im März können Schülerinnen und Schüler
-vom Team von einem Niveaukurs in den andern umgeteilt werden.
-2
-Massgebend für eine Niveauumteilung sind die Leistungen im jeweiligen Fach sowie das Lern-, Arbeits- und Sozialverhalten.
-3
-Der Entscheid der Niveauumteilung wird den Inhaberinnen und Inhabern der elterlichen Sorge von der Klassenlehrerin bzw. dem Klassenlehrer schriftlich mitgeteilt.
-4
-Wird vom Team eine Niveauumteilung vorgesehen, findet ein Gespräch der Fachlehrperson mit den Inhaberinnen und Inhabern der
-elterlichen Sorge sowie der Schülerin oder dem Schüler statt. Im Entscheid der Niveauumteilung wird das Datum des stattgefundenen Gespräches festgehalten.
+<sup>1</sup> Den Schülerinnen und Schülern der OS wird einmal jährlich, in der 1. Klasse im vierten und in der 2. sowie 3. Klasse im dritten Quartal, von der Klassenlehrerin bzw. vom Klassenlehrer ein Lernbericht abgegeben.
 
-2
+<sup>2</sup> Treten Schülerinnen und Schüler im dritten Quartal der 1. Klasse bzw. im zweiten Quartal der 2. oder 3. Klasse von der OS aus, so erhalten sie einen vollständigen Lernbericht.
 
-Orientierungsschule: Lernbeurteilungsverordnung
+<sup>3</sup> Das Team erstellt den Lernbericht. Ein Mitglied des Teams bespricht ihn mit den Inhaberinnen und Inhabern der elterlichen Sorge sowie den Schülerinnen und Schülern. Im Lernbericht wird das Datum des stattgefundenen Gespräches festgehalten.
 
-413.100
+<sup>4</sup> Die Schulleitung ist zur Einsichtnahme in die Lernberichte berechtigt. \*
 
-iii. übertritte von der os in die weiterführenden schulen
-Zuteilungsentscheid
-§ 8.3) Die Schülerinnen und Schüler werden entweder der Weiterbildungsschule (WBS) oder dem Gymnasium zugeteilt.
-Grundlage
-§ 9.4) Massgebend für den Zuteilungsentscheid sind die in der
-3. Klasse erbrachten Leistungen in allen Pflichtfächern sowie das
-Lern-, Arbeits- und Sozialverhalten. Die Leistungen werden mit Punkten erfasst.
-2
-Die Leistungserfassung ist eine gewichtete und pädagogisch begründete Gesamtbeurteilung, die sich nicht rechnerisch aus den einzelnen
-lernzielorientierten Bewertungen im jeweiligen Fach ableitet.
-3
-Sie erfolgt im dritten Quartal der 3. Klasse.
-4
-Massgebend ist das ungerundete Total der erreichten Punkte, das
-sich wie folgt berechnet:
-– Summe der jeweiligen Punkte in den Fächern Deutsch und Mathematik
-zuzüglich
-– ungerundetem Durchschnitt der Punkte in den Fächern Französisch
-und Englisch
-– ungerundetem Durchschnitt der Punkte in den Fächern Geschichte
-und Geographie/Naturlehre
-zuzüglich
-– ungerundetem Durchschnitt der Punkte in den Fächern Zeichnen,
-Manuelles Gestalten, Musik und Sport.
-Skala der Leistungserfassung
-§ 10. Die Skala reicht in jedem Fach von 4 bis 1 Punkten.
-Die Punkte bedeuten:
-4 = Die fachlichen Leistungen entsprechen den Anforderungen im
-Gymnasium.
-3 = Die fachlichen Leistungen entsprechen den Anforderungen im
-E-Zug der WBS.
-2 = Die fachlichen Leistungen entsprechen den Anforderungen im
-A-Zug der WBS.
-1 = Die fachlichen Leistungen entsprechen teilweise den Anforderungen im A-Zug der WBS.5)
-3
-Der Zuteilungsentscheid erfolgt lernzielorientiert und unabhängig
-vom Besuch des Grund- oder Erweiterungskurses in Deutsch, Französisch und Mathematik.
-2
+###### § 3
 
-3)
+<sup>1</sup> Im Lernbericht wird das Lern-, Arbeits- und Sozialverhalten sowie die Erfüllung der fachlichen Anforderungen in allen Pflicht- und Wahlfächern beurteilt.
 
-§ 8 geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009).
-§ 9: Abs. 4 1. Lemma geändert durch RRB vom 24. 1. 2006 (wirksam seit 14. 8.
-2006); 2. Lemma eingefügt durch denselben RRB; dadurch wurden die bisherigen Lemmata 2 und 3 zu Lemmata 3 und 4.
-5)
-§ 10 Abs. 2 geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009).
-4)
+<sup>2</sup> Der Lernbericht der 2. Klasse nennt die Niveauzuweisung des Teams und derjenige der 3. Klasse den Zuteilungsentscheid des Teams an die weiterführenden Schulen.
 
-3
-1. 1. 2010 83
+<sup>3</sup> Ferner werden im Lernbericht die Freiwahlfächer sowie die von den Schülerinnen und Schülern besuchten Kurse in heimatlicher Sprache und Kultur festgehalten.
 
-413.100
+<sup>4</sup> Jedem Lernbericht ist der Bericht der Schülerin bzw. des Schülers beizulegen.
 
-Mittelschulen
+###### § 4 Auffälliges Nachlassen der Leistungen
 
-4
+<sup>1</sup> Die Klassenlehrerin bzw. der Klassenlehrer sorgt bei einem auffälligen Nachlassen der Leistungen einer Schülerin oder eines Schülers für die Information der Inhaberinnen und Inhaber der elterlichen Sorge.
 
-Fremdsprachige Schülerinnen und Schüler können in einzelnen Fächern aufgrund individueller Lernziele beurteilt werden. In diesem Fall
-ist unter Bemerkungen auf die Fremdsprachigkeit und die individuelle
-Beurteilung hinzuweisen.
-Definitive Zuteilung
-§ 11. Eine definitive Zuteilung erhalten Schülerinnen und Schüler
-entsprechend den erreichten Punkten für folgende weiterführende
-Schulen:
+# II. Niveaukurse
+
+###### § 5 Niveauzuweisung
+
+<sup>1</sup> Für die 3. Klasse werden die Schülerinnen und Schüler in den Pflichtfächern Deutsch, Mathematik sowie Französisch zwei Niveaukursen, einem Grund- und einem Erweiterungskurs, zugewiesen.
+
+###### § 6 Grundlage
+
+<sup>1</sup> Massgebend für die Niveauzuweisung sind die in der 2. Klasse erbrachten Leistungen im jeweiligen Fach sowie das Lern-, Arbeits- und Sozialverhalten.
+
+<sup>2</sup> Die Niveauzuweisung erfolgt im dritten Quartal der 2. Klasse.
+
+###### § 7 Umteilung
+
+<sup>1</sup> Im November und im März können Schülerinnen und Schüler vom Team von einem Niveaukurs in den andern umgeteilt werden.
+
+<sup>2</sup> Massgebend für eine Niveauumteilung sind die Leistungen im jeweiligen Fach sowie das Lern-, Arbeits- und Sozialverhalten.
+
+<sup>3</sup> Der Entscheid der Niveauumteilung wird den Inhaberinnen und Inhabern der elterlichen Sorge von der Klassenlehrerin bzw. dem Klassenlehrer schriftlich mitgeteilt.
+
+<sup>4</sup> Wird vom Team eine Niveauumteilung vorgesehen, findet ein Gespräch der Fachlehrperson mit den Inhaberinnen und Inhabern der elterlichen Sorge sowie der Schülerin oder dem Schüler statt. Im Entscheid der Niveauumteilung wird das Datum des stattgefundenen Gespräches festgehalten.
+
+# III. Übertritte von der OS in die weiterführenden Schulen
+
+###### § 8 \* Zuteilungsentscheid
+
+<sup>1</sup> Die Schülerinnen und Schüler werden entweder der Weiterbildungsschule (WBS) oder dem Gymnasium zugeteilt.
+
+###### § 9 Grundlage
+
+<sup>1</sup> Massgebend für den Zuteilungsentscheid sind die in der 3. Klasse erbrachten Leistungen in allen Pflichtfächern sowie das Lern-, Arbeits- und Sozialverhalten. Die Leistungen werden mit Punkten erfasst.
+
+<sup>2</sup> Die Leistungserfassung ist eine gewichtete und pädagogisch begründete Gesamtbeurteilung, die sich nicht rechnerisch aus den einzelnen lernzielorientierten Bewertungen im jeweiligen Fach ableitet.
+
+<sup>3</sup> Sie erfolgt im dritten Quartal der 3. Klasse.
+
+<sup>4</sup> Massgebend ist das ungerundete Total der erreichten Punkte, das sich wie folgt berechnet:
+
+– Summe der jeweiligen Punkte in den Fächern Deutsch und Mathematik zuzüglich
+
+– ungerundetem Durchschnitt der Punkte in den Fächern Französisch und Englisch
+
+– ungerundetem Durchschnitt der Punkte in den Fächern Geschichte und Geographie/Naturlehre zuzüglich
+
+– ungerundetem Durchschnitt der Punkte in den Fächern Zeichnen, Manuelles Gestalten, Musik und Sport. \*
+
+###### § 10 Skala der Leistungserfassung
+
+<sup>1</sup> Die Skala reicht in jedem Fach von 4 bis 1 Punkten.
+
+<sup>2</sup> Die Punkte bedeuten:
+
+4 = Die fachlichen Leistungen entsprechen den Anforderungen im Gymnasium.
+
+3 = Die fachlichen Leistungen entsprechen den Anforderungen im E-Zug der WBS.
+
+2 = Die fachlichen Leistungen entsprechen den Anforderungen im A-Zug der WBS.
+
+1 = Die fachlichen Leistungen entsprechen teilweise den Anforderungen im A-Zug der WBS. \*
+
+<sup>3</sup> Der Zuteilungsentscheid erfolgt lernzielorientiert und unabhängig vom Besuch des Grund- oder Erweiterungskurses in Deutsch, Französisch und Mathematik.
+
+<sup>4</sup> … \*
+
+###### § 11 Definitive Zuteilung
+
+<sup>1</sup> Eine definitive Zuteilung erhalten Schülerinnen und Schüler entsprechend den erreichten Punkten für folgende weiterführende Schulen:
+
 ab 17 Punkte: Anforderungen für Gymnasium erfüllt
+
 ab 13 Punkte: Anforderungen für E-Zug WBS erfüllt
+
 ab 09 Punkte: Anforderungen für A-Zug WBS erfüllt
-ab 05 Punkte: Anforderungen für A-Zug WBS teilweise erfüllt.6)
-2
-Eine definitive Zuteilung berechtigt zum Übertritt ohne Probezeit.
-Provisorische Zuteilung
-§ 12. Schülerinnen und Schüler, welche die Punkteanforderung maximal um einen Punkt nicht erreicht haben, werden auf Antrag der Inhaberinnen und Inhaber der elterlichen Sorge provisorisch dem nächsthöheren Angebot zugeteilt.
-2
-Eine provisorische Zuteilung berechtigt zum Übertritt mit einer Probezeit von einem Semester.
-Aufnahmeprüfung
-§ 13.7) Schülerinnen und Schüler, welche die Punkte für eine definitive Zuteilung in die gewünschte weiterführende Schule nicht erreicht
-haben, werden mit dem Bestehen einer Aufnahmeprüfung am Gymnasium bzw. an der WBS, ohne Probezeit in die entsprechende Schule aufgenommen.
 
-iv. freiwillige klassenwiederholungen
-§ 14. Die Schulleitung kann auf begründeten Antrag der Inhaberinnen und Inhaber der elterlichen Sorge eine freiwillige Klassenwiederholung genehmigen.
-2
-Wird eine Klassenwiederholung beantragt, findet ein Gespräch mit
-einem Mitglied des Teams, den Inhaberinnen und Inhabern der elterlichen Sorge sowie der Schülerin bzw. dem Schüler statt.
-3
-Eine freiwillige Klassenwiederholung ist ein Mal möglich.
+ab 05 Punkte: Anforderungen für A-Zug WBS teilweise erfüllt. \*
 
-6)
+<sup>2</sup> Eine definitive Zuteilung berechtigt zum Übertritt ohne Probezeit.
 
-§ 11 Abs. 1 und § 13 geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8.
-2009).
-7)
-§ 13: Siehe Fussnote 6.
+###### § 12 Provisorische Zuteilung
 
-4
+<sup>1</sup> Schülerinnen und Schüler, welche die Punkteanforderung maximal um einen Punkt nicht erreicht haben, werden auf Antrag der Inhaberinnen und Inhaber der elterlichen Sorge provisorisch dem nächsthöheren Angebot zugeteilt.
 
-Orientierungsschule: Lernbeurteilungsverordnung
+<sup>2</sup> Eine provisorische Zuteilung berechtigt zum Übertritt mit einer Probezeit von einem Semester.
 
-413.100
+###### § 13 \* Aufnahmeprüfung
 
-v. schulbestätigung
-§ 15. Schülerinnen und Schüler, welche von der OS austreten, erhalten eine Schulbestätigung, welche über die Schuldauer und die in der
-letzten Klasse besuchten Wahl- und Freiwahlfächer Auskunft gibt.
+<sup>1</sup> Schülerinnen und Schüler, welche die Punkte für eine definitive Zuteilung in die gewünschte weiterführende Schule nicht erreicht haben, werden mit dem Bestehen einer Aufnahmeprüfung am Gymnasium bzw. an der WBS, ohne Probezeit in die entsprechende Schule aufgenommen.
 
-vi. rechtsmittel
-§ 16.8) Gegen Verfügungen der Schulleitung und gegen Verfügungen
-betreffend die Niveauzuweisung oder -umteilung, die Verweigerung
-der definitiven Zuteilung ins Gymnasium oder in den E-Zug der WBS
-kann nach den Bestimmungen des Organisationsgesetzes an die zuständige Departementsvorsteherin bzw. den zuständigen Departementsvorsteher rekurriert werden.
-2
-Bei den Verfügungen betreffend die Niveauzuweisung oder -umteilung, die Verweigerung der definitiven Zuteilung ins Gymnasium oder
-in den E-Zug der WBS gilt die Verfügung mit Abschluss des Gesprächs
-als eröffnet. Ab diesem Zeitpunkt beginnt die Rekursfrist zu laufen.
+# III<sup>bis</sup>. Individuelle Lernziele \*
 
-vii. schlussbestimmungen
-§ 17. Durch diese Verordnung wird die Verordnung betreffend die
-Beurteilung des Lernens der Orientierungsschülerinnen und -schüler
-sowie den Übertritt von der Orientierungsschule an die Weiterbildungsschule oder an ein Gymnasium (Lernbeurteilungsverordnung
-OS) vom 14. September 1993 aufgehoben.
-2
-Diese Verordnung ist zu publizieren; sie wird auf den Beginn des
-Schuljahres 2003/2004 am 11. August 2003 wirksam.
+###### § 13a \* Beurteilung von Schülerinnen und Schülern mit individuellen Lernzielen
 
-8)
+<sup>1</sup> Wenn für ein Fach individuelle Lernziele festgelegt wurden, werden die Leistungen für dieses Fach mit einem gesonderten Bericht in Worten beurteilt.
 
-§ 16: Abs. 1 in der Fassung des RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009);
-Abs. 2 geändert durch denselben RRB.
+<sup>2</sup> Im Lernbericht lautet die Eintragung «individuelle Lernziele».
 
-5
-1. 1. 2010 83
+<sup>3</sup> Die Niveauzuweisung oder -umteilung und der Übertritt in die weiterführenden Schulen erfolgt aufgrund einer Gesamtbeurteilung in persönlicher, sozialer und leistungsmässiger Hinsicht und unter Berücksichtigung der Entwicklungsperspektive.
+
+<sup>4</sup> Bei besonders leistungsfähigen Schülerinnen und Schülern werden Abs. 2 und 3 nur dann angewendet, wenn die Leistungen im Vergleich mit den Lehrplanzielen der entsprechenden Schulstufe nicht eingeordnet werden können.
+
+###### § 13b \* Individuelle Prüfungen für Schülerinnen und Schüler mit individuellen Lernzielen
+
+<sup>1</sup> Das Team legt fest, wie in den Fächern, für die individuelle Lernziele festgelegt wurden, die Prüfungen (summative Klassenprüfung und Orientierungsarbeit) an die Leistungsfähigkeit der Schülerinnen und Schüler angepasst werden.
+
+# IV. Freiwillige Klassenwiederholungen
+
+###### § 14
+
+<sup>1</sup> Die Schulleitung kann auf begründeten Antrag der Inhaberinnen und Inhaber der elterlichen Sorge eine freiwillige Klassenwiederholung genehmigen.
+
+<sup>2</sup> Wird eine Klassenwiederholung beantragt, findet ein Gespräch mit einem Mitglied des Teams, den Inhaberinnen und Inhabern der elterlichen Sorge sowie der Schülerin bzw. dem Schüler statt.
+
+<sup>3</sup> Eine freiwillige Klassenwiederholung ist ein Mal möglich.
+
+# V. Schulbestätigung
+
+###### § 15
+
+<sup>1</sup> Schülerinnen und Schüler, welche von der OS austreten, erhalten eine Schulbestätigung, welche über die Schuldauer und die in der letzten Klasse besuchten Wahl- und Freiwahlfächer Auskunft gibt.
+
+# VI. Rechtsmittel
+
+###### § 16
+
+<sup>1</sup> Gegen Verfügungen der Schulleitung und gegen Verfügungen betreffend die Niveauzuweisung oder -umteilung, die Verweigerung der definitiven Zuteilung ins Gymnasium oder in den E-Zug der WBS kann nach den Bestimmungen des Organisationsgesetzes an die zuständige Departementsvorsteherin bzw. den zuständigen Departementsvorsteher rekurriert werden. \*
+
+<sup>2</sup> Bei den Verfügungen betreffend die Niveauzuweisung oder -umteilung, die Verweigerung der definitiven Zuteilung ins Gymnasium oder in den E-Zug der WBS gilt die Verfügung mit Abschluss des Gesprächs als eröffnet. Ab diesem Zeitpunkt beginnt die Rekursfrist zu laufen. \*
+
+# VII. Schlussbestimmungen
+
+###### § 17
+
+<sup>1</sup> Durch diese Verordnung wird die Verordnung betreffend die Beurteilung des Lernens der Orientierungsschülerinnen und -schüler sowie den Übertritt von der Orientierungsschule an die Weiterbildungsschule oder an ein Gymnasium (Lernbeurteilungsverordnung OS) vom 14. September 1993 aufgehoben.
+
+<sup>2</sup> Diese Verordnung ist zu publizieren; sie wird auf den Beginn des Schuljahres 2003/2004 am 11. August 2003 wirksam.
+
+KB 28.06.2003
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 10.06.2003 | 11.08.2003 | Erlass | Erstfassung | KB 28.06.2003 |
+| 24.01.2006 | 14.08.2006 | § 9 Abs. 4 | geändert | - |
+| 04.08.2009 | 10.08.2009 | § 2 Abs. 4 | geändert | - |
+| 04.08.2009 | 10.08.2009 | § 8 | totalrevidiert | - |
+| 04.08.2009 | 10.08.2009 | § 10 Abs. 2 | geändert | - |
+| 04.08.2009 | 10.08.2009 | § 11 Abs. 1 | geändert | - |
+| 04.08.2009 | 10.08.2009 | § 13 | totalrevidiert | - |
+| 04.08.2009 | 10.08.2009 | § 16 Abs. 1 | geändert | - |
+| 04.08.2009 | 10.08.2009 | § 16 Abs. 2 | geändert | - |
+| 24.05.2011 | 15.08.2011 | § 10 Abs. 4 | aufgehoben | - |
+| 24.05.2011 | 15.08.2011 | Titel III<sup>bis</sup>. | eingefügt | - |
+| 24.05.2011 | 15.08.2011 | § 13a | eingefügt | - |
+| 24.05.2011 | 15.08.2011 | § 13b | eingefügt | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.06.2003 | 11.08.2003 | Erstfassung | KB 28.06.2003 |
+| § 2 Abs. 4 | 04.08.2009 | 10.08.2009 | geändert | - |
+| § 8 | 04.08.2009 | 10.08.2009 | totalrevidiert | - |
+| § 9 Abs. 4 | 24.01.2006 | 14.08.2006 | geändert | - |
+| § 10 Abs. 2 | 04.08.2009 | 10.08.2009 | geändert | - |
+| § 10 Abs. 4 | 24.05.2011 | 15.08.2011 | aufgehoben | - |
+| § 11 Abs. 1 | 04.08.2009 | 10.08.2009 | geändert | - |
+| § 13 | 04.08.2009 | 10.08.2009 | totalrevidiert | - |
+| Titel III<sup>bis</sup>. | 24.05.2011 | 15.08.2011 | eingefügt | - |
+| § 13a | 24.05.2011 | 15.08.2011 | eingefügt | - |
+| § 13b | 24.05.2011 | 15.08.2011 | eingefügt | - |
+| § 16 Abs. 1 | 04.08.2009 | 10.08.2009 | geändert | - |
+| § 16 Abs. 2 | 04.08.2009 | 10.08.2009 | geändert | - |
+
+[^1]: SG 410.100.
