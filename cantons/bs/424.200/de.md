@@ -1,101 +1,677 @@
 ---
 jurisdiction: "BS"
 number: "424.200"
-title: "Verordnung für die kaufmännische Berufsmaturität an der Handelsmittelschule Basel"
+title: "Verordnung über die schulischen und betrieblichen Abschlussprüfungen zur Erlangung des Eidgenössischen Fähigkeitszeugnisses (EFZ) Kauffrau EFZ/Kaufmann EFZ und der Berufsmaturität an der Wirtschaftsmittelschule"
 lang: "de"
-version: "1999-08-09"
-source: "https://www.lexfind.ch/tolv/11029/de"
+version: "2011-08-15"
+source: "https://www.lexfind.ch/tolv/11031/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2917"
 format: "pdf"
 ---
 
-Prüfungsverordnung HMS/BM
+Prüfungsverordnung WMS
 
 424.200
 
-Verordnung für die kaufmännische Berufsmaturität
-an der Handelsmittelschule Basel
-(Prüfungsverordnung HMS/BM)
-Vom 5. Februar 2002
-Der Regierungsrat des Kantons Basel-Stadt erlässt, gestützt auf § 74
-des Schulgesetzes vom 4. April 19291), auf Antrag des Erziehungsrates,
-folgende Verordnung:
-Berufsmaturität
-§ 1. An der HMS der Wirtschaftsmittelschule kann die eidgenössische Berufsmaturität erworben werden.
+Verordnung über die schulischen und betrieblichen
+Abschlussprüfungen zur Erlangung des Eidgenössischen
+Fähigkeitszeugnisses (EFZ) Kauffrau EFZ/Kaufmann EFZ
+und der Berufsmaturität an der Wirtschaftsmittelschule
+(Prüfungsverordnung WMS)
+Vom 20. Dezember 2011 (Stand 15. August 2011)
+Der Regierungsrat des Kantons Basel-Stadt,
+gestützt auf § 2 lit. a des kantonalen Gesetzes über die Berufsbildung vom 12. September 2007 1) sowie § 74 Abs. 2 lit. b des Schulgesetzes vom 4. April 1929 2) auf Antrag des Erziehungsrats,
+beschliesst:
+
+I. Allgemeine Bestimmungen
+§ 1.
+
+Gegenstand
+
+Diese Verordnung regelt in Ausführung der bundesrechtlichen Vorschriften die Organisation, Durchführung und Bewertung der schulischen und betrieblichen Abschlussprüfungen zur Erlangung des Eidgenössischen Fähigkeitszeugnisses (EFZ) Kauffrau EFZ/Kaufmann
+EFZ und der Berufsmaturität an der Wirtschaftsmittelschule.
+1
+
+II. Organisation
+§ 2.
+
+Prüfungskommission
+
+Die Kreiskommission Basel für die kaufmännischen Lehrabschlussprüfungen amtet als Prüfungskommission für die schulischen und für
+die betrieblichen Abschlussprüfungen. Sie ist verantwortlich für die
+Qualitätsentwicklung und die Qualitätskontrolle in Bezug auf die Abschlussprüfungen.
 2
-Zu diesem Ausbildungsgang wird zugelassen, wer im ersten Semesterzeugnis der 1. Klasse in den promotionsrelevanten Fächern mindestens einen Notendurchschnitt von 4,5 erreicht hat.
-Zusatzqualifikationen
-§ 2. Die für den Ausbildungsgang nötigen Zusatzqualifikationen in
-den Fächern Mathematik, Biologie, Geographie und Geschichte werden während der dreijährigen Handelsmittelschulzeit erworben.
-2
-Die Inspektion2) des Wirtschaftsgymnasiums und der Wirtschaftsmittelschule bestimmt jährlich auf Antrag der Schulleitung, ob die Zusatzqualifikationen in Form einer mündlichen oder schriftlichen Prüfung
-erworben werden.
-3
-Für die Bewertung der Zusatzqualifikationen werden Fachexpertinnen und Fachexperten zugezogen.
+Die Prüfungskommission hat insbesondere folgende Aufgaben:
+a)
+Aufsicht über die Prüfungen;
+b)
+Validierung der Abschlussnoten und Überprüfung von Grenzfällen;
+c)
+Entscheid über Erteilung oder Verweigerung des schulischen
+Notenausweises aufgrund der Abschlussnoten des dritten
+Ausbildungsjahres;
+d)
+Entscheid über Erteilung oder Verweigerung des Eidgenössischen Fähigkeitsausweises und des Berufsmaturitätsausweises
+aufgrund der Abschlussnoten des vierten Ausbildungsjahres;
+1
 
 1)
 2)
 
+SG 420.200.
 SG 410.100.
-§ 2 Abs. 2: Mit der Änderung des Schulgesetzes vom 14. 1. 2009 ist der Begriff
-«Inspektion» geändert worden in «Schulkommission».
 
 1
-1. 7. 2009 82
+
+424.200
+e)
+
+f)
+
+§ 3.
+
+Berufsmaturitäten
+
+Erlassen einer Wegleitung als Ergänzung zur Prüfungsverordnung. Diese enthält Bestimmungen über den zu prüfenden
+Stoff, die Dauer der Prüfungen, die Durchführung der Prüfungen, die Hilfsmittel und die Bewertung und Berechnung der
+Abschlussnoten in den einzelnen Fächern;
+Behandlung von Einsprachen gegen das Ergebnis von betrieblichen Abschlussprüfungen.
+Prüfungsleitung
+
+Die Schulleitung der Wirtschaftsmittelschule amtet als Prüfungsleitung innerhalb ihres Prüfungskreises der kaufmännischen Grundbildung.
+2
+Sie ist verantwortlich für die Durchführung der Abschlussprüfungen.
+3
+Sie hat insbesondere folgende Aufgaben:
+a)
+Koordination der Prüfungen;
+b)
+Erstellung des Prüfungsprogramms zur Kenntnisnahme durch
+die Prüfungskommission;
+c)
+Aufbieten der Kandidatinnen und Kandidaten zu den Abschlussprüfungen;
+d)
+Entscheid über die Zulassung zu den Abschlussprüfungen und
+über den Ausschluss hiervon;
+e)
+Ernennung der Expertinnen und Experten der schulischen
+Abschlussprüfungen;
+f)
+Entscheid über die Notengebung, wenn Differenzen zwischen
+Examinatorinnen oder Examinatoren und Expertinnen oder
+Experten bei der Bewertung der Prüfungen bestehen;
+g)
+Zusammenstellung der Prüfungsergebnisse zuhanden der Prüfungskommission;
+h)
+Ausstellung des schulischen Notenausweises nach der Validierung der schulischen Prüfungsresultate durch die Prüfungskommission zuhanden der Vorsitzenden oder des Vorsitzenden der Prüfungskommission;
+i)
+Ausstellen des Berufsmaturitätsausweises und des Notenausweises zum Eidgenössischen Fähigkeitsausweis nach der Validierung der betrieblichen Prüfungsresultate durch die Prüfungskommission zuhanden des Regierungsrats;
+j)
+Überreichung der Ausweise an die Absolventinnen und Absolventen;
+k)
+Beratung der Lernenden, welche die Abschlussprüfungen
+nicht bestanden haben, und Treffen geeigneter Massnahmen
+im Sinne der Lehraufsicht;
+l)
+Festlegung der erlaubten Hilfsmittel bei den Prüfungen.
+1
+
+§ 4.
+
+Prüfungsabnahme schulische Abschlussprüfungen
+
+Die Prüfungen werden von den in den Klassen unterrichtenden
+Fachlehrpersonen als Examinatorin oder Examinator unter Beizug
+von einer Prüfungsexpertin oder einem Prüfungsexperten abgenommen.
+1
+
+2
+
+Prüfungsverordnung WMS
+
+424.200
+
+Als Prüfungsexpertin oder -experte amten in der Regel externe
+Fachleute.
+2
+
+§ 5.
+
+Prüfungsabnahme betriebliche Abschlussprüfungen
+
+Die Prüfungen werden durch eine Prüfungsexpertin oder einen Prüfungsexperten abgenommen. Mündliche Prüfungen werden durch
+mindestens zwei Prüfungsexpertinnen oder -experten abgenommen,
+die den Verlauf der Prüfung schriftlich festhalten.
+2
+Die Chefexpertin oder der Chefexperte der jeweiligen Prüfungsbranche stellt die Prüfungsexpertinnen oder -experten für die betrieblichen Abschlussprüfungen und organisiert die Unterlagen zur schriftlichen und mündlichen Abschlussprüfung und ist für die inhaltliche
+Qualität dieser Prüfungen verantwortlich.
+1
+
+III. Schulische Abschlussprüfungen und schulischer Notenausweis
+§ 6.
+
+Zulassung
+
+Zu den schulischen Abschlussprüfungen wird zugelassen, wer mindestens das letzte Schuljahr an der Wirtschaftsmittelschule Basel besucht und einen gültig abgeschlossenen Praktikumsvertrag für das Betriebspraktikum vorweisen kann.
+1
+
+§ 7.
+
+Zeitpunkt der Prüfungen
+
+Die schulischen Abschlussprüfungen finden in der Regel in dem Semester statt, in welchem zum letzten Mal im betreffenden Fach Unterricht erteilt wird. Es dürfen jedoch höchstens drei Fächer vor dem
+Ende der schulischen Ausbildung abgeschlossen werden.
+2
+Ausnahmen werden den Lernenden von der Schulleitung rechtzeitig,
+spätestens sechs Monate vor der Prüfung, mitgeteilt.
+1
+
+§ 8.
+
+Prüfungszweck
+
+In den schriftlichen und mündlichen Prüfungen sollen nach Möglichkeit geistige Reife, selbständiges Denken und klares Ausdrucksvermögen mindestens so stark geprüft werden wie die gedächtnismässig
+erworbenen Kenntnisse und Fähigkeiten.
+1
+
+§ 9.
+
+Massgebende Fächer
+
+Massgebend für die Erteilung des schulischen Notenausweises sind
+die Leistungen in den folgenden Fächern:
+a)
+Fächer für das Eidgenössische Fähigkeitszeugnis (EFZ):
+1)
+Information/Kommunikation/Administration
+2)
+Wirtschaft und Gesellschaft 1
+3)
+Wirtschaft und Gesellschaft 2
+4)
+Wirtschaft und Gesellschaft 3
+5)
+Deutsch
+1
+
+3
+
+424.200
+
+b)
+
+§ 10.
+
+Berufsmaturitäten
+
+6)
+Französisch
+7)
+Englisch
+8)
+Ausbildungseinheiten und selbständige Arbeit.
+Fächer für die Berufsmaturität:
+1)
+Deutsch
+2)
+Französisch
+3)
+Englisch
+4)
+Mathematik
+5)
+Volkswirtschaft, Betriebswirtschaft, Recht
+6)
+Finanz- und Rechnungswesen
+7)
+Geschichte und Staatslehre
+8)
+Ergänzungsfächer: Biologie und Ökologie oder Wirtschaftsgeographie.
+Prüfungsarten
+
+Von den massgebenden Fächern werden schriftlich geprüft: Deutsch,
+Französisch, Englisch, Mathematik, Finanz- und Rechnungswesen, Information/ Kommunikation/ Administration.
+2
+Von den massgebenden Fächern werden mündlich geprüft: Deutsch,
+Französisch, Englisch, Volkswirtschaft, Betriebswirtschaft, Recht, Geschichte und Staatslehre.
+1
+
+§ 11.
+
+Dauer
+
+Die schriftlichen Prüfungen dauern je 2–4 Stunden.
+Die mündlichen Prüfungen dauern je nach Fach 15–40 Minuten einschliesslich der Vorbereitungszeit.
+1
+2
+
+§ 12.
+
+Hilfsmittel
+
+Bei den Prüfungen dürfen die ausdrücklich durch die Prüfungsleitung erlaubten Hilfsmittel verwendet werden.
+1
+
+§ 13.
+
+Ausschluss von den Prüfungen infolge Unregelmässigkeiten
+
+Die Benützung unerlaubter Hilfsmittel während der Prüfungen sowie jede andere Unredlichkeit können zum Ausschluss von den Prüfungen, zur Verweigerung der Erteilung oder Ungültigkeitserklärung
+des schulischen Notenausweises führen.
+2
+Das Nichterscheinen zu einer oder mehreren Prüfungen ohne wichtigen Grund führt zum Ausschluss von den Prüfungen.
+3
+Die Kandidatinnen und Kandidaten sind vor den Prüfungen in geeigneter Form auf diese Bestimmungen aufmerksam zu machen.
+1
+
+§ 14.
+
+Bewertung der Prüfung
+
+Die Prüfungen werden von einer Examinatorin oder einem Examinator sowie von einer Expertin oder einem Experten bewertet.
+1
+
+4
+
+Prüfungsverordnung WMS
+
+424.200
+
+Die Leistungen der Einzelprüfungen werden in ganzen oder halben
+Noten beurteilt. Dabei ist 6 die höchste und 1 die tiefste Note. Noten
+unter 4 stehen für ungenügende Leistungen.
+2
+
+§ 15.
+
+Ermittlung der Noten des schulischen Notenausweises
+
+Die Noten des schulischen Notenausweises werden wie folgt ermittelt:
+a)
+in Fächern mit schriftlicher und mündlicher Prüfung entspricht die Fachnote dem auf eine Dezimalstelle gerundeten
+arithmetischen Mittel von Erfahrungsnote und dem auf halbe
+oder ganze Noten gerundeten Mittel der schriftlichen und
+mündlichen Prüfungsnote;
+b)
+in Fächern mit nur schriftlicher oder nur mündlicher Prüfung
+aus dem arithmetischen Durchschnitt der Prüfungsnote und
+der Erfahrungsnote;
+c)
+in Fächern ohne Prüfung aus der Erfahrungsnote;
+d)
+die Erfahrungsnote für die Fächer der Berufsmaturität aus
+dem arithmetischen Durchschnitt der letzten beiden Zeugnisnoten;
+e)
+die Erfahrungsnote für die Fächer des EFZ resultiert aus dem
+arithmetischen Durchschnitt der letzten vier Zeugnisnoten;
+f)
+die Note des EFZ Fachs Wirtschaft und Gesellschaft 1 resultiert aus der Prüfungsnote Rechnungswesen;
+g)
+die Note des EFZ Fachs Wirtschaft und Gesellschaft 2 resultiert aus der Prüfungsnote Volkswirtschaft, Betriebswirtschaft,
+Recht;
+h)
+die Note des EFZ Fachs Wirtschaft und Gesellschaft 3 resultiert aus der Erfahrungsnote Volkswirtschaft, Betriebswirtschaft, Recht;
+i)
+die Note des EFZ Fachs Ausbildungseinheiten und selbständige Arbeit aus dem arithmetischen Durchschnitt des doppelt
+gewichteten Mittelwerts aller durchgeführten Ausbildungseinheiten und der Note der im Rahmen der Berufsmaturität erfassten interdisziplinären Projektarbeit.
+1
+
+§ 16.
+
+Noten ohne Einfluss auf das Erlangen des schulischen Notenausweis
+
+Die Noten im Fach Sport sowie in den bis zum Schluss besuchten
+Freifächern haben auf das Erlangen des schulischen Notenausweises
+keinen Einfluss.
+1
+
+§ 17.
+
+Bestehensnormen für das Erlangen des schulischen Notenausweises
+
+Für die Erteilung des schulischen Notenausweises müssen die Bestehensnormen für den schulischen Teil EFZ und für die Berufsmaturität erfüllt sein.
+1
+
+5
 
 424.200
 
 Berufsmaturitäten
 
-Berufsmaturitätsnoten
-§ 3. Die Noten der Berufsmaturität kommen auf folgende Weise zustande:
-– Deutsch: Übernahme der HMS-Diplomnote,
-– Französisch: Übernahme der HMS-Diplomnote,
-– Englisch: Übernahme der HMS-Diplomnote,
-– Mathematik: Durchschnitt aus Erfahrungsnote und Zusatzqualifikation,
-– Rechnungswesen: Übernahme der HMS-Diplomnote,
-– Betriebswirtschafts- und Rechtslehre: Übernahme der HMS-Diplomnote,
-– Volkswirtschaftslehre: Übernahme der HMS-Diplomnote,
-– Geschichte/Staatskunde: Durchschnitt aus Erfahrungsnote und Zusatzqualifikation,
-– Geographie: Durchschnitt aus Erfahrungsnote und Zusatzqualifikation,
-– Biologie: Durchschnitt aus Erfahrungsnote und Zusatzqualifikation,
-– Korrespondenz/Bürokommunikation: Übernahme der HMS-Diplomnote,
-– Praktische Arbeiten (Kenntnisse aus Betrieb und Branche): Durchschnitt aus schriftlicher und mündlicher Prüfung.
-Bestehensnorm
-§ 4. Der Berufsmaturitätsausweis wird erteilt, wenn:
-– das eidgenössisch anerkannte Diplom an der HMS und die Zusatzqualifikationen gemäss § 2 erworben wurden,
-– nach dem HMS-Diplomabschluss eine kaufmännische Praxis von
-mindestens 39 Wochen absolviert wurde,
-– im Anschluss an diese Tätigkeit die Prüfung im Bereich «Praktische
-Arbeiten» abgelegt wurde,
-– die Notesumme mindestens 52 beträgt, wobei die Note im «Praktische Arbeiten» doppelt gezählt wird, und
-– das Notenbild den folgenden Bedingungen entspricht:
-höchstens eine Note unter 3,
-nicht mehr als drei ungenügende Noten,
-der Notendurchschnitt der zwölf Berufsmaturitäts-Fächer beträgt
-mindestens 4 und
-im Fach «Praktische Arbeiten» wurde mindestens die Note 4 erreicht.
-Ausführungsbestimmungen
-§ 5. Im Übrigen gilt die Verordnung über die Diplomprüfungen an
-der Handelsmittelschule vom 5. Februar 2002 sinngemäss.
-
+Die Bestehensnormen für den schulischen Teil EFZ sind:
+a)
+Ein Notendurchschnitt von mindestens 4.0 in den Fächern des
+EFZ gemäss § 9 lit. a;
+b)
+höchstens zwei Noten unter 4.0;
+c)
+die Summe der negativen Notenabweichungen von 4.0 darf
+höchstens zwei Notenwerte betragen.
+3
+Die Bestehensnormen für die Berufsmaturität sind:
+a)
+Ein Notendurchschnitt von mindestens 4.0 in den Fächern der
+Berufsmaturität gemäss § 9 lit. b;
+b)
+höchstens zwei Noten unter 4.0;
+c)
+die Summe der negativen Notenabweichungen von 4.0 darf
+höchstens zwei Notenwerte betragen.
 2
 
-Prüfungsverordnung HMS/BM
+§ 18.
+
+Prüfungskonferenz
+
+Nach Abschluss der Prüfungen treten auf Einladung der Prüfungsleitung die Examinatorinnen und Examinatoren und die Lehrpersonen,
+die in den massgebenden Fächern den abschliessenden Unterricht erteilt haben, zu einer Prüfungskonferenz zusammen.
+2
+Sie überprüfen die Noten und stellen in Grenzfällen Anträge an die
+Prüfungskommission zur Erteilung oder Verweigerung des schulischen Notenausweises.
+1
+
+§ 19.
+
+Wiederholung der Prüfung
+
+Kandidatinnen und Kandidaten, welche die schulischen Abschlussprüfungen nicht bestanden haben oder hiervon ausgeschlossen worden sind, können diese einmal wiederholen. Sie können erst zu den
+folgenden ordentlichen Prüfungen wieder zugelassen werden. Dabei
+werden nur jene Fächer geprüft, in denen beim ersten Versuch eine
+ungenügende Fachnote erreicht wurde.
+2
+In Prüfungsfächern gilt bei der Wiederholung das Prüfungsergebnis
+als Fachnote, ohne Berücksichtigung von Erfahrungsnoten.
+3
+An die Stelle ungenügender Erfahrungsnoten in Fächern, die nicht
+geprüft wurden und deren Unterricht nicht mehr besucht werden
+kann, tritt bei der Wiederholung eine Prüfung.
+4
+Wird zur Vorbereitung der Prüfungswiederholung der ordentliche
+Unterricht erneut besucht, so werden die neuen Zeugnisnoten als Erfahrungsnote für die Berechnung der Fachnote berücksichtigt.
+5
+In Fächern, in denen die schulischen Abschlussprüfungen nicht wiederholt werden müssen, wird die Fachnote des ersten Abschlusses
+übernommen.
+6
+Auf Gesuch an die Schulleitung können alle Fächer wiederholt werden.
+7
+In schweren Fällen von Unregelmässigkeiten nach § 13 kann die Prüfungsleitung der Kandidatin oder dem Kandidaten eine Wiederholung der Prüfungen verweigern.
+1
+
+6
 
 424.200
 
-Übergangs- und Schlussbestimmungen
-§ 6. Diese Verordnung ist zu publizieren; sie wird rückwirkend auf
-Beginn des Schuljahres 1999/2000 am 9. August 1999 wirksam.3)
+Prüfungsverordnung WMS
+
+§ 20.
+
+Härtefallregelung für die Zulassung zum Betriebspraktikum
+
+In Härtefällen kann die Prüfungskommission auf Antrag der Prüfungsleitung über die Zulassung zum Betriebspraktikum entscheiden,
+wenn die Bestehensnormen gemäss § 17 zwar nicht erreicht werden,
+jedoch ein Notenschnitt von 4.0 in den schulischen EFZ Fächern Information/Kommunikation/Administration, Wirtschaft und Gesellschaft
+1
+bis
+3,
+Deutsch,
+Französisch,
+Englisch
+und
+Arbeitseinheiten/Selbständige Arbeit erreicht wird.
+1
+
+§ 21.
+1
+
+Schulischer Notenausweis
+
+Der schulische Notenausweis enthält:
+a)
+Die Hauptanschrift «Kanton Basel-Stadt»;
+b)
+den Untertitel «Wirtschaftsgymnasium und Wirtschaftsmittelschule, Abteilung: Wirtschaftsmittelschule»;
+c)
+den Hinweis, dass der Unterricht auf Berufsmaturitäts-Niveau
+besucht wurde;
+d)
+die Noten der massgebenden Fächer gemäss § 9 und die Noten ohne Einfluss gemäss § 16;
+e)
+den Namen, Vornamen, Bürgerort und das Geburtsdatum der
+Inhaberin oder des Inhabers;
+f)
+die Unterschrift der Rektorin oder des Rektors des Wirtschaftsgymnasiums und der Wirtschaftsmittelschule und der
+Präsidentin oder dem Präsidenten der Prüfungskommission.
+
+IV. Betriebliche Abschlussprüfungen
+§ 22.
+
+Lern- und Leistungsdokumentation
+
+Zur Steuerung der Lernprozesse der Lernenden in den integrierten
+Praxisteilen und den Betriebspraktika wird eine Lern- und Leistungsdokumentation eingesetzt.
 2
-Für Schülerinnen und Schüler der früheren vierjährigen Diplomabteilung, welche bis ins Jahr 2007 die eidgenössische Berufsmaturität erwerben können, gilt die Prüfungsverordnung für die kaufmännische
-Berufsmatur an der Diplomabteilung des Wirtschaftsgymnasiums und
-der Kantonalen Handelsschule vom 13. Februar 1996 weiterhin.
+Für das Modell 3 + 1 entspricht die Lern- und Leistungsdokumentation dem auf die Bedürfnisse des Langzeitpraktikums angepassten
+Modellehrgang der beteiligten Ausbildung- und Prüfungsbranchen.
+1
+
+§ 23.
+1
+
+Fächer und Zeitpunkt der betrieblichen Prüfungen
+
+Das Qualifikationsverfahren umfasst folgende Fächer:
+a)
+
+Fach 1: Arbeits- und
+Lernsituationen
+(ALS)
+
+Zwei Beurteilungen
+während des Langzeitpraktikums.
+
+7
+
+424.200
+
+Berufsmaturitäten
+
+b)
+
+Fach 2: Prozesseinheiten (PE)
+
+c)
+
+Fach 3: Berufsprakti- Teilweise zentral vorsche Situationen und gegebene, teilweise
+Fälle
+branchenspezifische
+schriftliche Prüfung
+aufgrund der Leistungsziele für die Bildung in beruflicher
+Praxis.
+Dauer: 120 Minuten.
+Termin: gegen Ende
+der Ausbildung.
+
+d)
+
+Fach 4: Berufliche Situationen, die kommunikative
+Fähigkeiten erfordern
+
+§ 24.
+
+Je eine Prozesseinheit im Rahmen der
+integrierten Praxisteile und während des
+Langzeitpraktikums.
+Termin: frühestens
+im 2. Ausbildungsjahr.
+
+Modell 3 + 1: branchenspezifische
+mündliche Prüfung.
+Dauer: 30 Minuten.
+Termin: gegen Ende
+der Ausbildung.
+
+Zulassung zu Fach 3 und Fach 4 der betrieblichen Abschlussprüfungen
+
+Zu Fach 3 und Fach 4 der betrieblichen Abschlussprüfungen wird
+zugelassen, wer die Leistungsnachweise für Fach 1 und Fach 2 erbracht hat.
+1
+
+§ 25.
+
+Bewertung der betrieblichen Abschlussprüfungen
+
+Eine Prüfungsexpertin oder ein Prüfungsexperte bewerten die Prüfungen, bei mündlichen Prüfungen mindestens zwei Prüfungsexpertinnen oder -experten.
+1
+
+§ 26.
+
+Bestehensnormen für die betrieblichen Abschlussprüfungen
+
+Die betrieblichen Abschlussprüfungen sind bestanden, wenn die Gesamtnote der betrieblichen Prüfungen mindestens 4.0 beträgt, wenn
+höchstens eine Fachnote unter 4.0 liegt und wenn diese ungenügende
+Fachnote nicht tiefer als 3.0 ist.
+1
+
+8
+
+Prüfungsverordnung WMS
+
+§ 27.
+
+424.200
+
+Hilfsmittel und Ausschluss von den Prüfungen infolge Unregelmässigkeiten
+
+In Bezug auf die Hilfsmittel und den Ausschluss von den Prüfungen
+gelten die Bestimmungen von §§ 12 und 13 analog.
+1
+
+§ 28.
+
+Wiederholung der betrieblichen Abschlussprüfungen
+
+Wer die betrieblichen Abschlussprüfungen nicht bestanden hat oder
+von diesen ausgeschlossen worden ist, kann sie höchstens zweimal
+wiederholen. Es müssen alle ungenügenden Prüfungsfächer wiederholt werden.
+2
+Bei einer Verlängerung der Praktikumszeit werden ungenügende
+Fachnoten in den Fächern ALS und PE durch die neuen Noten ersetzt. Für den Abschluss zählen nur die neu erworbenen Noten.
+3
+Ohne Verlängerung der Praktikumszeit ist die gesamtschweizerische
+Ersatzprüfung abzulegen.
+1
+
+V. Abschlusszeugnisse
+§ 29.
+
+Erteilung des Fähigkeitszeugnisses Kauffrau/Kaufmann
+
+Für die Erteilung des Fähigkeitszeugnisses Kauffrau/Kaufmann sind
+folgende Bedingungen zu erfüllen:
+a)
+Ein einjähriges Langzeitpraktikum;
+b)
+Bestandene betriebliche Abschlussprüfungen;
+c)
+Bestandener schulischer Teil EFZ gemäss § 17 Abs. 2.
+1
+
+§ 30.
+
+Erteilung des Berufsmaturitätszeugnisses
+
+Für die Erteilung des Berufsmaturitätszeugnisses sind folgende Bedingungen zu erfüllen:
+a)
+Ein einjähriges Langzeitpraktikum;
+b)
+Bestandene betriebliche Abschlussprüfungen;
+c)
+Bestandener schulischer Notenausweis gemäss § 17 Abs. 3.
+1
+
+§ 31.
+1
+
+Berufsmaturitätszeugnis
+
+Das Berufsmaturitätszeugnis enthält:
+a)
+Die Anschrift «Schweizerische Eidgenossenschaft» und
+«Kanton Basel-Stadt»;
+b)
+die Bezeichnung «Berufsmaturitätszeugnis der Wirtschaftsmittelschule»;
+c)
+Name, Vorname, Bürgerort und Geburtsdatum der Inhaberin
+oder des Inhabers;
+d)
+die Noten der Berufsmaturitätsfächer gemäss § 9 und § 16;
+e)
+die im Rahmen der Abschlussprüfungen erworbenen externen
+Zertifikate;
+
+9
+
+424.200
+f)
+
+Berufsmaturitäten
+
+die Unterschrift der Vorsteherin oder des Vorstehers des Erziehungsdepartements Basel-Stadt und der Rektorin oder des
+Rektors des Wirtschaftsgymnasiums und der Wirtschaftsmittelschule.
+
+VI. Rechtsmittel
+§ 32.
+Gegen das Ergebnis der betrieblichen Abschlussprüfungen kann innert 10 Arbeitstagen seit dessen Eröffnung bei der Prüfungskommission schriftlich und begründet Einsprache erhoben werden.
+2
+Gegen die übrigen Entscheide der Prüfungskommission und die Entscheide der Prüfungsleitung kann nach den Bestimmungen des Organisationsgesetzes vom 22. April 1976 an die zuständige Departementsvorsteherin bzw. den zuständigen Departementsvorsteher rekurriert
+werden.
+1
+
+VII. Übergangs- und Schlussbestimmungen
+§ 33.
+
+Übergangsbestimmung für die Erlangung der Berufsmaturität
+mit dem Handelsdiplom
+
+Lernende, welche bis 2013 das Handelsdiplom mit der Befähigung
+zur Berufsmaturität erlangen, können bis 2015 die Berufsmaturität
+nach bisherigem Recht erreichen. Danach müssen sie zur Erlangung
+der Berufsmaturität die betrieblichen Abschlussprüfungen des 4. Ausbildungsjahres erfüllen.
+1
+
+§ 34.
+
+Übergangsbestimmung für Lernende, welche das Handelsdiplom im Jahr 2013 nicht bestehen
+
+Lernende, welche das Handelsdiplom im Jahr 2013 nicht bestehen,
+repetieren im System der neuen Wirtschaftsmittelschule und erhalten
+nach Bestehen der Abschlussprüfungen am Ende ihrer Ausbildung
+das Handelsdiplom und die Berufsmaturität nach altem Recht. Die
+Schulleitung kann für die Repetierenden auch die Bildung einer eigenen Klasse beschliessen, in der nach alter Ordnung unterrichtet wird.
+2
+Lernende, die vor dem letzten Semester repetieren müssen, holen in
+ihrem Repetitionsjahr die Erfordernisse der neuen WMS nach und
+schliessen nach dem neuen Recht ab.
+1
+
+10
+
+Prüfungsverordnung WMS
+
+424.200
+
+Schlussbestimmung
+Diese Verordnung ist zu publizieren. Sie wird rückwirkend auf Beginn des Schuljahres 2011/12 am 15. August 2011 wirksam. 3) Auf den
+gleichen Zeitpunkt werden die Verordnung über die Diplomprüfung
+an der Handelsmittelschule Basel (Prüfungsverordnung HMS) vom 5.
+Februar 2002, die Verordnung für die kaufmännische Berufsmaturität
+an der Handelsmittelschule Basel (Prüfungsverordnung HMS/BM)
+vom 5. Februar 2002 und die Verordnung über die Zeugnisse und die
+Promotionen und Remotionen für die Kantonale Handelsschule
+Basel vom 26. April 1966 aufgehoben.
 
 3)
 
-Publiziert am 13. 2. 2002.
+Publiziert am 29. 12. 2011.
 
-3
-1. 7. 2009 82
+11
