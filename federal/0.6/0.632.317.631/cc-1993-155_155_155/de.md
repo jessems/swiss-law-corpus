@@ -4,8 +4,8 @@ sr: "0.632.317.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/155_155_155"
 title: "Abkommen vom 10. Dezember 1991 zwischen den EFTA-Ländern und der Türkei (mit Verständigungsprotokoll, Prot. und Anhängen)"
 lang: "de"
-version: "2011-07-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/155_155_155/20110705/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-155_155_155-20110705-de-pdf-a.pdf"
+version: "2011-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/155_155_155/20110815/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-155_155_155-20110815-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 19. März 1992 2
 Schweizerische Ratifikationsurkunde hinterlegt am 2. April 1992
 In Kraft getreten für die Schweiz mit Wirkung ab 1. April 1992
 
-(Stand am 5. Juli 2011)
+(Stand am 15. August 2011)
 
 Präambel
 Die Republik Österreich, die Republik Finnland, die Republik Island,
@@ -204,8 +204,7 @@ Dieses Abkommen steht Einfuhr-, Ausfuhr- und Durchfuhrverboten oder
 von Menschen, Tieren oder Pflanzen, zum Schutz der Umwelt, des nationalen Kulturguts von künstlerischem, geschichtlichem oder archäologischem Wert oder des
 gewerblichen und kommerziellen Eigentums gerechtfertigt sind; ebensowenig steht
 es Regelungen betreffend Gold und Silber entgegen. Diese Verbote oder Beschränkungen dürfen jedoch weder ein Mittel zur willkürlichen Diskriminierung noch eine
-verschleierte Beschränkung des Handels zwischen einem EFTA-Land und der
-Türkei darstellen.
+verschleierte Beschränkung des Handels zwischen einem EFTA-Land und der Türkei darstellen.
 Art. 9
 
 Staatsmonopole
@@ -367,43 +366,37 @@ Verfahren geeignete Massnahmen treffen.
 7
 
 0.632.317.631
-Art. 18
+Art. 1812
 
 Zollbehandlung EFTA
 
-Staatliche Beihilfen
+Subventionen
 
-1. Jede von einem Vertragsstaat gewährte oder aus staatlichen Mitteln in irgendeiner Form stammende Beihilfe, die den Wettbewerb verzerrt oder zu verzerren droht,
-indem sie bestimmte Unternehmen oder die Produktion bestimmter Güter begünstigt, ist mit dem guten Funktionieren dieses Abkommens unvereinbar, soweit sie den
-Warenverkehr zwischen den EFTA-Ländern und der Türkei beeinträchtigt.
-2. Alle Praktiken, die zu Absatz 1 in Widerspruch stehen, werden aufgrund der im
-Anhang I festgelegten Kriterien beurteilt.
-3. Was die Anwendung der Absätze 1 und 2 anbetrifft, so kann die Türkei bis zum
-31. Dezember 1995 und im Einklang mit ihren Verpflichtungen gegenüber der
-Europäischen Wirtschaftsgemeinschaft
-a)
-
-mittels Massnahmen nach Anhang X Buchstabe c) eine höhere Beihilfe gewähren als jene, welche für die EFTA-Länder zugelassen würde;
-
-b)
-
-eine indirekte Hilfe an die Warenausfuhr leisten,
-
-mit dem Ziel, ihre wirtschaftliche Entwicklung zu fördern. Diese Hilfsformen werden als mit dem guten Funktionieren dieses Abkommens vereinbar betrachtet, sofern
-sie die Bedingungen für den Warenverkehr nicht in einem Ausmass verschlechtern,
-das den Interessen der Vertragsstaaten zuwiderläuft.
-4. Die Vertragsstaaten gewährleisten die Transparenz staatlicher Beihilfemassnahmen durch einen in Anhang XI vorgesehenen Informationsaustausch. Innerhalb
-eines Jahres nach dem Inkrafttreten dieses Abkommens legt der Gemischte Ausschuss die für die praktische Durchführung dieses Absatzes erforderlichen Regeln
-fest.
-5. Ist ein Vertragsstaat der Auffassung, dass eine Praktik mit den Absätzen 1–3
-unvereinbar ist, kann er gemäss den in Artikel 23 festgelegten Voraussetzungen und
-Verfahren Ausgleichszölle erheben.
+1. Soweit in diesem Artikel nicht anders bestimmt, richten sich die Rechte und
+Pflichten der Vertragsparteien in Bezug auf Subventionen und Ausgleichs- massnahmen nach Artikel XVI des GATT 199413 und nach dem WTO-Übereinkommen
+über Subventionen und Ausgleichsmassnahmen14.
+2. Das Ausmass der Verpflichtung der Vertragsparteien zur Gewährleistung der
+Transparenz von Subventionsmassnahmen wird durch die in Artikel XVI Absatz 1
+des GATT 1994 und in Artikel 25 des Übereinkommens über Subventionen und
+Ausgleichsmassnahmen festgelegten Kriterien bestimmt.
+3. Bevor, je nach Fall, ein EFTA-Staat oder die Türkei eine Untersuchung einleitet,
+um das Vorliegen, die Höhe und die Auswirkungen einer angeblichen Subvention in
+der Türkei oder in einem EFTA-Staat entsprechend den Bestimmungen in Artikel 11
+des Übereinkommens über Subventionen und Ausgleichsmassnahmen zu ermitteln,
+muss die Partei, welche eine Untersuchung einleiten will, diejenige Partei, deren
+Ware untersucht werden soll, schriftlich benachrichtigen und eine Frist von 30
+Tagen gewähren, damit eine beiderseits annehmbare Lösung gefunden werden kann.
+Wird innerhalb von 30 Tagen keine beiderseits annehmbare Lösung gefunden,
+finden auf Verlangen einer der Vertragsparteien, innerhalb von 10 Tagen nach
+Ablauf der erwähnten 30-tägigen Frist, die Konsultationen im Rahmen des Gemischten Ausschusses statt. Die Konsultationen der Parteien im Gemischten Ausschuss sollen ohne Verzögerung stattfinden und das Finden einer beiderseits annehmbaren Lösung zum Ziel haben. Falls innerhalb von drei Monaten nach der
+Befassung des Gemischten Ausschusses keine annehmbare Lösung gefunden wird,
+kann die betroffene Partei den Fall gemäss WTO-Verfahren weiterziehen.
 Art. 19
 
 Dumping
 
 1. Stellt ein Vertragsstaat in den diesem Abkommen unterstellten Handelsbeziehungen Dumping-Praktiken fest, kann er im Einklang mit Artikel VI des Allgemeinen
-Zoll- und Handelsabkommens12 und mit den Regeln der Abkommen, die mit diesem
+Zoll- und Handelsabkommens15 und mit den Regeln der Abkommen, die mit diesem
 Artikel im Zusammenhang stehen, gemäss den in Artikel 23 festgelegten Voraussetzungen und Verfahren geeignete Massnahmen gegen diese Praktiken treffen.
 2. Die betroffenen Vertragsstaaten werden darnach trachten, den im Rahmen des
 Allgemeinen Zoll- und Handelsabkommens getroffenen einschlägigen Abkommen
@@ -411,8 +404,17 @@ beizutreten.
 
 12
 
+13
+14
+15
+
 8
 
+Fassung gemäss Beschluss Nr. 1/2005 des Gemischten Ausschusses EFTA–Türkei vom
+15. Mai 2005, von der BVers genehmigt am 15. März 2006, in Kraft für die Schweiz seit
+15. August 2011 (AS 2011 4963, 2008 3759; BBl 2006 1767).
+SR 0.632.21
+SR 0.632.20 Anhang 1A.13
 SR 0.632.21
 
 Abk. zwischen den EFTA-Ländern und der Türkei
@@ -465,11 +467,11 @@ geeignete Massnahmen treffen.
 Absatz 1 getroffenen Massnahmen vor deren Einführung. Sofern es die Umstände
 erlauben, prüft der Gemischte Ausschuss die Massnahmen, bevor sie in Kraft treten.
 3. Die Anwendung dieser Massnahmen durch einen Vertragsstaat unterliegt den in
-den einschlägigen Artikeln des Allgemeinen Zoll- und Handelsabkommens13 vorgesehenen Bedingungen, der Erklärung des GATT aus dem Jahr 1979 betreffend
+den einschlägigen Artikeln des Allgemeinen Zoll- und Handelsabkommens16 vorgesehenen Bedingungen, der Erklärung des GATT aus dem Jahr 1979 betreffend
 Handelsmassnahmen aus Zahlungsbilanzgründen und den einschlägigen Instrumenten, welche die Vertragsparteien inskünftig im Rahmen des Allgemeinen Zoll- und
 Handelsabkommens aushandeln werden.
 
-13
+16
 
 SR 0.632.21
 
@@ -490,10 +492,12 @@ Verfahren für die Anwendung von Schutzmassnahmen
 Anwendung von Schutzmassnahmen einleiten, versuchen sie, die zwischen ihnen
 bestehenden Differenzen durch Konsultationen auszuräumen. Sie unterrichten die
 übrigen Vertragsstaaten davon.
-2. In den Fällen gemäss Artikel 16–22 notifiziert ein Vertragsstaat, der beabsichtigt,
-Schutzmassnahmen zu ergreifen, diese Massnahmen unverzüglich dem Gemischten
-Ausschuss. Die betroffenen Parteien stellen dem Gemischten Ausschuss alle zweckdienlichen Auskünfte zur Verfügung und leisten ihm die Unterstützung, derer er zur
-Prüfung des Falles bedarf. Im Gemischten Ausschuss finden ohne Verzug Konsultationen statt mit dem Ziel, eine allseits annehmbare Lösung zu finden.
+2. In den Fällen gemäss den Artikeln 16, 17, 19, 20, 21 und 22 teilt ein Vertragsstaat, der beabsichtigt, Schutzmassnahmen zu ergreifen, dies unverzüglich dem
+Gemischten Ausschuss mit.17 Die betroffenen Parteien stellen dem Gemischten
+Ausschuss alle zweckdienlichen Auskünfte zur Verfügung und leisten ihm die
+Unterstützung, derer er zur Prüfung des Falles bedarf. Im Gemischten Ausschuss
+finden ohne Verzug Konsultationen statt mit dem Ziel, eine allseits annehmbare
+Lösung zu finden.
 3. Hat der betreffende Vertragsstaat innerhalb von drei Monaten nach Befassung
 des Gemischten Ausschusses den beanstandeten Praktiken kein Ende gesetzt oder
 die notifizierten Schwierigkeiten nicht beseitigt und hat der Gemischte Ausschuss
@@ -514,8 +518,13 @@ Fällen gemäss Artikel 19–22 die Präventivmassnahmen, die zur Wiederherstell
 der Lage unbedingt erforderlich sind, sofort anwenden. Diese Massnahmen werden
 ohne Verzug dem Gemischten Ausschuss notifiziert, der sodann Konsultationen
 zwischen den Vertragsstaaten durchführt.
+17
 
 10
+
+Fassung gemäss Beschluss Nr. 1/2005 des Gemischten Ausschusses EFTA–Türkei vom
+15. Mai 2005, von der BVers genehmigt am 15. März 2006, in Kraft für die Schweiz seit
+15. August 2011 (AS 2011 4963, 2008 3759; BBl 2006 1767).
 
 Abk. zwischen den EFTA-Ländern und der Türkei
 
@@ -563,17 +572,13 @@ Tag in Kraft, an dem die Aufhebung des Vorbehalts notifiziert worden ist.
 4. Der Gemischte Ausschuss gibt sich eine Geschäftsordnung, die unter anderem
 Bestimmungen über die Einberufung von Sitzungen und über die Ernennung und die
 Amtsdauer des Vorsitzenden enthalten.
-
+5. Der Gemischte Ausschuss kann die Einsetzung von Unterausschüssen und Arbeitsgruppen beschliessen, die ihm bei der Erfüllung seiner Aufgaben zur Seite stehen.
 11
 
 0.632.317.631
+Art. 27
 
 Zollbehandlung EFTA
-
-5. Der Gemischte Ausschuss kann die Einsetzung von Unterausschüssen und
-Arbeitsgruppen beschliessen, die ihm bei der Erfüllung seiner Aufgaben zur Seite
-stehen.
-Art. 27
 
 Evolutivklausel
 
@@ -592,7 +597,7 @@ Sofern es sich nicht um Änderungen im Sinne von Artikel 25 Absatz 3 handelt, di
 vom Gemischten Ausschuss zu beschliessen sind, werden Änderungen dieses Abkommens den Vertragsstaaten zur Annahme unterbreitet; sie treten in Kraft, sobald
 sie von allen Parteien gutgeheissen worden sind. Die Annahmeurkunden werden
 beim Depositarstaat hinterlegt.
-Art. 2914
+Art. 2918
 
 Protokolle und Anhänge
 
@@ -609,8 +614,16 @@ Art. 31
 Räumlicher Anwendungsbereich
 
 Dieses Abkommen findet im Gebiet der Vertragsstaaten Anwendung.
+Art. 32
 
-14
+Beitritt
+
+1. Jeder Mitgliedstaat der Europäischen Freihandelsassoziation kann diesem Abkommen beitreten, wenn der Gemischte Ausschuss dem durch Beschluss zustimmt,
+unter den in diesem Beschluss festgelegten Bedingungen. Die Beitrittsurkunde wird
+beim Depositarstaat hinterlegt.
+2. In einem beigetretenen Staat tritt das Abkommen am ersten Tag des dritten Monates nach der Hinterlegung seiner Beitrittsurkunde in Kraft.
+
+18
 
 12
 
@@ -619,18 +632,9 @@ Fassung gemäss Beschluss Nr. 4/2000 des Gemischten Ausschusses EFTA–Türkei v
 
 Abk. zwischen den EFTA-Ländern und der Türkei
 
-Art. 32
+Art. 33
 
 0.632.317.631
-
-Beitritt
-
-1. Jeder Mitgliedstaat der Europäischen Freihandelsassoziation kann diesem Abkommen beitreten, wenn der Gemischte Ausschuss dem durch Beschluss zustimmt,
-unter den in diesem Beschluss festgelegten Bedingungen. Die Beitrittsurkunde wird
-beim Depositarstaat hinterlegt.
-2. In einem beigetretenen Staat tritt das Abkommen am ersten Tag des dritten
-Monates nach der Hinterlegung seiner Beitrittsurkunde in Kraft.
-Art. 33
 
 Rücktritt und Beendigung
 
@@ -638,7 +642,7 @@ Rücktritt und Beendigung
 dem Zeitpunkt, an welchem der Depositarstaat die Notifikation erhalten hat, wirksam.
 2. Tritt die Türkei zurück, erlischt das Abkommen nach Ablauf der Kündigungsfrist, und treten alle EFTA-Länder zurück, erlischt es nach Ablauf der letzten Kündigungsfrist.
 3. Jedes EFTA-Land, das vom Übereinkommen zur Errichtung der Europäischen
-Freihandelsassoziation15 zurücktritt, hört ipso facto am selben Tag auf, Partei dieses
+Freihandelsassoziation19 zurücktritt, hört ipso facto am selben Tag auf, Partei dieses
 Abkommens zu sein.
 Art. 34
 
@@ -661,9 +665,12 @@ Art. 35
 
 Depositar
 
-Die Regierung Norwegens16, die als Depositar handelt, notifiziert allen Staaten,
-welche dieses Abkommen unterzeichnet haben oder ihm beigetreten sind, die Hinterlegung jeder Ratifikations-, Genehmigungs- oder Beitrittsurkunde, das Inkrafttre15
-16
+Die Regierung Norwegens20, die als Depositar handelt, notifiziert allen Staaten,
+welche dieses Abkommen unterzeichnet haben oder ihm beigetreten sind, die Hinterlegung jeder Ratifikations-, Genehmigungs- oder Beitrittsurkunde, das Inkrafttreten dieses Abkommens sowie jede andere Handlung oder Notifikation betreffend
+dieses Abkommen oder dessen Beendigung.
+
+19
+20
 
 SR 0.632.31
 Formulierung gemäss Beschluss Nr. 4/1996 des Gemischten Ausschusses EFTA–Türkei
@@ -675,13 +682,10 @@ vom 19. April 1996, in Kraft für die Schweiz seit 19. Dez. 2002 (AS 2010 5439).
 
 Zollbehandlung EFTA
 
-ten dieses Abkommens sowie jede andere Handlung oder Notifikation betreffend
-dieses Abkommen oder dessen Beendigung.
 Zu Urkund dessen haben die Unterzeichner, die hiezu gebührend bevollmächtigt
 sind, das vorliegende Abkommen unterzeichnet.
-Geschehen zu Genf, am 10. Dezember 1991, in einer einzigen verbindlichen Ausfertigung in englischer Sprache, die bei der Regierung Schwedens hinterlegt wird. Der
-Depositar wird allen Signatarstaaten und Staaten, die diesem Abkommen beitreten,
-eine beglaubigte Abschrift übermitteln.
+Geschehen zu Genf, am 10. Dezember 1991, in einer einzigen verbindlichen Ausfertigung in englischer Sprache, die bei der Regierung Schwedens hinterlegt wird.
+Der Depositar wird allen Signatarstaaten und Staaten, die diesem Abkommen beitreten, eine beglaubigte Abschrift übermitteln.
 (Es folgen die Unterschriften)
 
 14
@@ -760,7 +764,7 @@ Beratungen im Unterausschuss für Ursprungs- und Zollfragen vereinbart.
 betreffend die genaue Umschreibung des Begriffes «Ursprungserzeugnisse» und das
 Verfahren für die administrative Zusammenarbeit hat die Türkei die EFTA-Länder
 wissen lassen, sie werde das Abkommen über die Durchführung von Artikel VII des
-GATT17, dem sie als Vertragspartei angehört, ab dem 12. Februar 1994 anwenden.
+GATT21, dem sie als Vertragspartei angehört, ab dem 12. Februar 1994 anwenden.
 Demzufolge besteht Einvernehmen darüber, dass die Türkei bis zu diesem Datum
 den «Zollwert» im Einklang mit dem Übereinkommen über die Bewertung von
 Waren für Zollzwecke bestimmen wird.
@@ -773,7 +777,7 @@ ist Artikel 9 spätestens vom 1. Januar 1995 an anwendbar.
 treten, um die Bestimmungen dieses Abkommens über die Rechte des geistigen
 Eigentums, namentlich im Lichte der Ergebnisse der Verhandlungen Türkei-Europäische Wirtschaftsgemeinschaft, zu verbessern.
 
-17
+21
 
 16
 
@@ -817,7 +821,7 @@ Zahlungen ......................................................................
 Schutz des geistigen Eigentums.......................................................... Art. 15
 Erfüllung von Verpflichtungen ........................................................... Art. 16
 Wettbewerbsregeln betreffend Unternehmen ..................................... Art. 17
-Staatliche Beihilfen ............................................................................. Art. 18
+Subventionen ...................................................................................... Art. 18
 Dumping ............................................................................................. Art. 19
 Dringlichkeitsmassnahmen für Einfuhren bestimmter
 Erzeugnisse ......................................................................................... Art. 20
@@ -852,7 +856,7 @@ Verständigungsprotokoll
 
 Zollbehandlung EFTA
 
-Liste der Anhänge18
+Liste der Anhänge22
 Record of understanding – Verständigungsprotokoll
 Annex I
 
@@ -893,23 +897,26 @@ Annex VIII Referred to in Paragraph 2 of Article 7 – restrictions in EFTA Stat
 scheme for elimination of quantitative restrictions on imports and exports in
 Turkey (deleted)
 Annex IX Referred to in Article 10 – Procedure for the notification of draft technical regulations (deleted)
-Annex X
-Referred to in Paragraph 2 of Article 18 – Criteria for assessments in the application of Article 18 (State Aid)
+Referred to in Paragraph 2 of Article 18 – Criteria for assessments in the applicaAnnex X
+tion of Article 18 (State Aid) (deleted)
 
-18
+22
 
 20
 
 Diese Dokumente und ihre Änderungen (teilweise publiziert in AS 1993 155, 2004 5169)
-werden (mit Ausnahme des Verständigungsprotokolls) weder in der AS noch der SR veröffentlicht (siehe AS 2010 5433, 2011 2233 2235). Sie sind nur in englischer Originalsprache verfügbar und auf folgender Internetseite der EFTA zu finden:
-http://www.efta.int/free-trade/free-trade-agreements/turkey/
+werden (mit Ausnahme des Verständigungsprotokolls) weder in der AS noch der SR veröffentlicht (siehe AS 2010 5433, 2011 2233 2235 4963). Sie sind nur in englischer Originalsprache verfügbar und auf folgender Internetseite der EFTA zu finden:
+www.efta.int/free-trade/free-trade-agreements/turkey/
 
 Abk. zwischen den EFTA-Ländern und der Türkei
 
 0.632.317.631
 
-Annex XI Referred to in Paragraph 4 of Article 18 – Transparency of State Aid measures
-Annex XII Referred to in Article 15 – Protection of _intellectual property
+Annex XI
+
+Referred to in Paragraph 4 of Article 18 – Transparency of State Aid measures
+(deleted)
+Annex XII Referred to in Article 15 – Protection of intellectual property
 Protocol C Concerning the treatment that may be applied by Liechtenstein and Switzerland to
 imports of certain products subject to the scheme for building up compulsory
 reserves
