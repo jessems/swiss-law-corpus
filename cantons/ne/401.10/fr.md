@@ -1,332 +1,176 @@
 ---
 jurisdiction: "NE"
 number: "401.10"
-title: "Règlement d'application de la loi sur l'école enfantine"
+title: "Règlement d'application de la loi sur l'organisation scolaire pour le premier cycle de la scolarité obligatoire"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/55010/fr"
+version: "2011-08-15"
+source: "https://www.lexfind.ch/tolv/55012/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10351"
 format: "pdf"
 ---
 
 401.10
-7
-juillet
-2003
+18
+mai
+2011
 
-Règlement d'application
-de la loi sur l'école enfantine
+Règlement
+d'application de la loi sur l'organisation scolaire pour le
+premier cycle de la scolarité obligatoire (RoC1)
 
 Etat au
-24 mai 2006
+15 août 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'école enfantine, du 17 octobre 19831), notamment révisée en date
-du 21 juin 2000;
-vu la loi sur les communes, du 21 décembre 19642);
-vu la loi concernant les autorités scolaires, du 18 octobre 19833);
-vu la loi sur l'organisation scolaire, du 28 mars 19844);
-vu la loi sur la Haute école pédagogique (HEP-BEJUNE), du 21 juin 20005);
-vu la loi sur le statut de la fonction publique, du 28 juin 19956), et ses
-règlements d'application;
-sur la proposition du conseiller d'Etat, chef du Département de l'instruction
-publique et des affaires culturelles,
+vu la loi sur l'organisation scolaire (LOS), du 28 mars 19841);
+sur la proposition du conseiller d'Etat, chef du Département de l'éducation, de
+la culture et des sports,
 arrête:
 
-CHAPITRE PREMIER
-Principes et statut
-Champ
+CHAPITRE I
+Dispositions générales
+But et champ
 d'application
 
-Article premier Le présent règlement s'applique à l'enseignement
-préscolaire dispensé durant les deux années qui précèdent la scolarité
+Article premier Le présent règlement fixe les principes régissant
+l'organisation du premier cycle de la scolarité obligatoire (ci-après: le cycle 1).
+
+Définition
+
+Art. 2 Le cycle 1 correspond aux quatre premières années de la scolarité
 obligatoire.
 
-Appellation
-
-Art. 2 L'enseignement préscolaire est assumé par l'école enfantine publique
-(ci-après: école enfantine).
-
-Statut
-
-Art. 3 La fréquentation de l'école enfantine est facultative et gratuite.
-L'enseignement qui y est dispensé est laïc.
-
-Enseignement
-privé
-
-Art. 4 L'Etat ne reconnaît ni ne subventionne l'enseignement préscolaire
-privé.
-
-FO 2003 No 52
-1)
-RSN 401.1
-2)
-RSN 171.1
-3)
-RSN 410.23
-4)
-RSN 410.10
-5)
-RSN 416.633.3
-6)
-RSN 152.510
-
-1
-
-401.10
-CHAPITRE 2
-Autorités
-Autorités
-
-Art. 57) Les autorités chargées de l'école enfantine sont:
-a) au niveau cantonal:
-– le Département de l'éducation, de la culture et des sports (ci-après: le
-département);
-b) au niveau communal:
-– en règle générale, la commission scolaire;
-– à titre exceptionnel, le Conseil communal assisté d'une commission
-consultative ou la commission de l'école enfantine.
-
-Autorité cantonale
-
-Art. 6 1Le département exerce la surveillance de l'organisation et des
-activités de l'école enfantine.
-2
-
-Il détermine les modalités de cette tâche en l'attribuant au service de
-l'enseignement obligatoire et à l'inspection de l'école enfantine.
-Commission
-cantonale
-
-Art. 78) Le département consulte le conseil scolaire institué par la loi
-concernant les autorités scolaires qui exerce pour l'école enfantine les mêmes
-compétences que pour la scolarité obligatoire.
-
-Autorité
-communale
-
-Art. 8
-
-1
-
-L'autorité communale est définie par le règlement de commune.
-
-2
-
-Sous réserve de l'accord du département, elle a la faculté d'instituer une
-direction d'école à laquelle elle peut déléguer une partie de ses attributions.
-
-CHAPITRE 3
+CHAPITRE II
 Organisation
-Structure
-communale
-
-Art. 9
-2
-
-1
-
-Chaque commune dispose d'une école enfantine.
-
-Des communes
-intercommunale.
-
-limitrophes
-
-peuvent
-
-créer
-
-une
-
-école
-
-enfantine
-
-3
-
-Des mesures particulières peuvent être prises, avec l'accord du département,
-dans les communes à faible densité de population.
 Organisation des
 classes
 
-Art. 10 1Les classes reconnues sur le plan cantonal sont ouvertes aux
-enfants qui ont atteint l'âge requis pour l'admission.
+Art. 3 1Les classes des deux premières années de la scolarité obligatoire
+sont constituées selon le principe de l'hétérogénéité en âge.
 2
 
-Les élèves de la 1re année d'école enfantine se répartissent en fonction des
-particularités locales:
-– soit dans une classe enfantine homogène (un niveau);
-– soit dans une classe enfantine hétérogène (deux niveaux).
-Effectif
+Les classes des 3e et 4e années de la scolarité obligatoire peuvent être
+organisées selon les principes de l'hétérogénéité ou de l'homogénéité en âge.
+Classes
+comprenant
+plusieurs cycles
 
-Art. 11 1En principe, l'effectif d'une classe de 1re année d'école enfantine
-homogène comprend de 10 à 16 élèves.
+Art. 4 Exceptionnellement, des classes regroupant plusieurs cycles peuvent
+être constituées. Néanmoins, les élèves des deux premières années du cycle
+1 ne peuvent être mélangés avec des élèves d'un autre cycle.
+
+Effectifs
+
+Art. 5 1L'effectif des classes regroupant uniquement les élèves des deux
+premières années de la scolarité est constitué de 16 élèves par classe au
+minimum. Une moyenne de 18 élèves est visée.
 2
 
-En principe, l'effectif d'une classe de 2e année d'école enfantine comprend de
-10 à 22 élèves.
-7)
-8)
+L'effectif des classes se composant d'élèves de 3e ou de 4e année de la
+scolarité est déterminé par l'arrêté concernant l'organisation des classes et le
+subventionnement des traitements dans l'enseignement obligatoire.
+3
 
-2
+Le maximum d'élèves dans une classe du cycle 1 ne doit pas, en principe,
+être supérieur à 20. L'autorité scolaire peut exceptionnellement et d'entente
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+o
+
+FO 2011 N 20
+1)
+RSN 410.10
+
+1
 
 401.10
-3
+avec le Département de l'éducation, de la culture et des sports (ci-après: le
+département) prévoir un effectif compris entre 21 et 24 élèves.
+Appui
 
-En principe, une classe enfantine hétérogène doit comprendre une majorité
-d'enfants de 2e année.
-4
+Art. 6 Un appui pédagogique est organisé en faveur des classes dont l'effectif
+et la composition le justifient.
 
-Un appui pédagogique est organisé en faveur des classes dont l'effectif et la
-composition le justifient.
-5
-
-Le département peut accorder une dérogation momentanée.
-
-Offre publique
-d'emploi
-
-Art. 12 Les postes vacants font l'objet d'une offre publique d'emploi.
-
-CHAPITRE 4
-Enfants
-Admission
-
-Art. 13 1Les enfants âgés de quatre ans révolus au 31 août peuvent être
-admis dans une classe de 1re année enfantine.
-2
-
-Les enfants âgés de cinq ans révolus au 31 août peuvent être admis dans une
-classe de 2e année enfantine.
-Fréquentation
-
-Art. 14 Les parents qui inscrivent leur enfant à l'école enfantine sont tenus
-d'assurer la régularité de sa fréquentation.
-
-Admission
-anticipée en 1re
-année enfantine
-Avancement en 2e
-année enfantine
-
-Art. 15 L'entrée anticipée en classe de 1re année enfantine n'est pas admise.
-Art. 16 1L'avancement en cours d'année de 1re en 2e année enfantine peut
-être admis pour les élèves atteignant l'âge de 5 ans entre le 1er septembre et le
-31 août de l'année suivante.
-2
-
-Les enfants ayant 4 ans révolus au 31 août entrent en 1re année enfantine.
-Dans la perspective d'une demande d'anticipation de la scolarisation (en 1re
-année primaire), les enfants concernés fréquentent d'abord la 1re année
-enfantine, au minimum jusqu'aux vacances automnales, voire, le cas échéant,
-jusqu'aux vacances de Noël.
-3
-
-La décision d'avancement en 2e année enfantine est prise par l'autorité
-scolaire communale après préavis donné par l'inspection des écoles
-enfantines. Dans les villes, la direction d'école est compétente.
-Anticipation en
-scolarité
-obligatoire
-
-Art. 17 L'avancement de ces élèves, de 1re en 2e année enfantine, ne préjuge
-pas de leur entrée anticipée en scolarité obligatoire.
-
-Report de la
-scolarisation
-obligatoire
-
-Art. 18 Le report de l'entrée à l'école enfantine est examiné de cas en cas. Il
-ne préjuge pas d'un report de la scolarisation obligatoire.
-
-Répétition
-
-Art. 19 1En cas de nécessité, un enfant peut répéter la deuxième année
-d'école enfantine.
-2
-
-Dans chaque cas, les parents sont informés des conséquences d'une entrée
-différée en scolarité obligatoire.
-Année scolaire
-
-Art. 20 L'organisation de l'année scolaire est identique à celle qui est fixée
-pour l'école primaire.
-
-3
-
-401.10
 Horaire
-hebdomadaire
 
-Art. 21 En principe, l'horaire hebdomadaire est organisé:
-– sur quatre à cinq demi-journées en 1re année enfantine;
-– sur neuf demi-journées en 2e année enfantine.
+Art. 7 1Le nombre de périodes hebdomadaires correspondant à l'horaire des
+élèves fréquentant le cycle 1 est défini en fonction des années comme suit:
+1ère année
 
-Programme
+16 périodes
 
-Art. 22 Les activités de l'école enfantine sont définies par le document
-"Objectifs et activités préscolaires" adopté par la Conférence des directeurs
-cantonaux de l'instruction publique (CIIP-SR+TI), le 11 juin 1992.
+2e année
 
-Services
-parascolaires
+20 périodes
 
-Art. 23 Les élèves présentant des difficultés sur le plan physique ou
-psychologique peuvent bénéficier, avec l'accord de leurs parents, de l'appui
-des services parascolaires reconnus par le Conseil d'Etat.
+e
 
-CHAPITRE 5
+23 périodes
+
+e
+
+25 périodes
+
+3 année
+4 année
+2
+
+Dès la rentrée de l'année scolaire 2011-2012, les horaires sont organisés
+selon le principe de l'horaire-bloc. Une période transitoire s'étendant jusqu'à la
+rentrée de l'année scolaire 2013-2014 est cependant laissée aux écoles pour
+mettre en place l'horaire-bloc.
+
+CHAPITRE III
 Personnel enseignant
-Statut
+Accès aux
+fonctions et titres
+légaux
 
-Art. 24 Le statut du personnel enseignant est déterminé par la loi sur le statut
-de la fonction publique, du 28 juin 1995.
+Art. 8 Les titres d'enseignement requis pour l'engagement et la nomination à
+un poste de membre du personnel enseignant au cycle 1 sont:
+a) Pour les première et deuxième années de la scolarité:
+- les titres pédagogiques reconnus par la CDIP pour l'enseignement en
+première et deuxième années de la scolarité obligatoire;
+- le diplôme de maître-maîtresse d'école enfantine délivré par le Conseil
+d'Etat;
+- le brevet pédagogique pour l'école enfantine délivré par le Conseil d'Etat;
+- le brevet de maître-maîtresse d'école enfantine obtenu à l'École normale
+de Delémont de 1974 à 1981;
+- les titres jugés équivalents.
+b) Pour les troisième et quatrième années de la scolarité:
+- les titres pédagogiques reconnus par la CDIP pour l'enseignement en
+troisième et quatrième années de la scolarité obligatoire;
+- le diplôme d'instituteur ou d'institutrice délivré par le Conseil d'Etat;
+- les brevets spéciaux délivrés par le Conseil d'Etat;
+- le diplôme ou le certificat d'instituteur ou d'institutrice délivré par l'École
+normale de Neuchâtel;
+- les titres jugés équivalents.
 
-Titre légal
+2
 
-Art. 25 Les titres requis pour l'engagement ou la nomination à un poste de
-maîtresse ou de maître d'école enfantine sont les titres déterminés dans
-l'article 8 de la loi sur l'école enfantine, du 17 octobre 1983.
-
-CHAPITRE 6
-Dispositions financières
-Subventionnement Art. 26
-
-Sous réserve des dispositions qui suivent, les subventions cantonales
-en matière d'école enfantine sont fondées sur les articles 45 à 61 de la loi sur
-l'organisation scolaire, du 28 mars 1984.
-
-Prorata d'horaire
-
-Art. 27 Lorsque l'horaire hebdomadaire d'une classe enfantine est réduit, les
-subventions sont calculées proportionnellement à un horaire hebdomadaire de
-25 périodes.
-
-CHAPITRE 7
+401.10
+CHAPITRE IV
 Dispositions transitoires et finales
-Délai d'application
-
-Art. 28 Les communes prennent toutes les mesures nécessaires à
-l'application du présent règlement jusqu'au début de l'année scolaire 20052006, date à laquelle toutes les communes auront organisé une école
-enfantine fonctionnant sur 2 ans.
-
 Abrogation
 
-Art. 29 Le présent règlement abroge et remplace le règlement d'application
-de la loi sur l'école enfantine, du 16 janvier 20029).
+Art. 9 Le présent règlement abroge et remplace le règlement d'application de
+la loi sur l'école enfantine, du 7 juillet 20032).
 
-Publication
+Entrée en vigueur
+et publication
 
-Art. 30 Le présent règlement est publié dans la Feuille officielle et inséré au
-Recueil de la législation neuchâteloise.
+Art. 10
 
-9)
+1
 
-4
+Le présent règlement entre en vigueur le 15 août 2011.
 
-FO 2002 No 6
+2
+
+Il est publié dans la Feuille officielle et inséré au Recueil systématique de la
+législation neuchâteloise.
+
+2)
+
+FO 2003 N° 52
+
+3
