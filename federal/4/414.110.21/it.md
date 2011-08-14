@@ -4,363 +4,226 @@ sr: "414.110.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/749"
 title: "Regolamento del 18 settembre 2003 della Commissione di ricorso dei PF"
 lang: "it"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/749/20040101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-749-20040101-it-pdf-a.pdf"
-format: "pdf"
+version: "2011-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/749/20110815/it/xml/fedlex-data-admin-ch-eli-cc-2003-749-20110815-it-xml-1.xml"
+format: "akn"
 ---
 
-Regolamento
-della Commissione di ricorso dei PF
-
 414.110.21
 
-del 18 settembre 2003 (Stato 30 dicembre 2003)
+Regolamento <br>della Commissione di ricorso dei PF
+
+del 18 settembre 2003 (Stato 15 agosto 2011) (Stato 15 agosto 2011)
 
 Il Consiglio dei PF,
-visto l’articolo 37a capoverso 5 della legge del 4 ottobre 19911 sui PF,
+
+visto l’articolo 37*a* capoverso 5 della legge del 4 ottobre 1991[^1] sui PF,
+
 ordina:
 
-Sezione 1: Oggetto
-Art. 1
+# Sezione 1: Oggetto
+
+###### Art. 1
+
 Il presente regolamento disciplina l’organizzazione e la procedura della Commissione di ricorso dei PF (Commissione).
 
-Sezione 2: Organizzazione
-Art. 2
+# Sezione 2: Organizzazione
 
-Composizione
+###### Art. 2 Composizione
 
-1 La Commissione si compone:
+<sup>1</sup>
 
-a.
+La Commissione si compone:
 
-del presidente;
+- a. del presidente;
+- b. del vicepresidente;
+- c. di altri cinque membri.
 
-b.
+<sup>2</sup> Il responsabile della segreteria della Commissione è membro d’ufficio della Commissione. Egli può anche esercitare la carica di presidente.
 
-del vicepresidente;
+<sup>3</sup> Il Consiglio dei PF provvede a una composizione equilibrata della Commissione, in modo che siano equamente rappresentati le cerchie competenti nel campo d’attività della Commissione, le regioni del Paese e entrambi i sessi.
 
-c.
+<sup>4</sup> Il Consiglio dei PF pubblica nel Foglio federale cognome, nome, professione e domicilio dei membri nominati per la prima volta e, nell’Annuario federale, l’elenco completo dei membri della Commissione.
 
-di altri cinque membri.
+###### Art. 3 Statuto dei membri
 
-2 Il
+I membri della Commissione, ad eccezione del responsabile della segreteria della Commissione, esercitano la loro carica a titolo accessorio.
 
-responsabile della segreteria della Commissione è membro d’ufficio della
-Commissione. Egli può anche esercitare la carica di presidente.
+###### Art. 4 Eleggibilità
 
-3 Il Consiglio dei PF provvede a una composizione equilibrata della Commissione,
-in modo che siano equamente rappresentati le cerchie competenti nel campo d’attività della Commissione, le regioni del Paese e entrambi i sessi.
-4 Il Consiglio dei PF pubblica nel Foglio federale cognome, nome, professione e
+<sup>1</sup> Può essere nominato membro della Commissione chiunque abbia compiuto 18 anni e non sia interdetto per infermità o debolezza di mente ai sensi dell’articolo 369 del Codice civile[^2].
 
-domicilio dei membri nominati per la prima volta e, nell’Annuario federale, l’elenco
-completo dei membri della Commissione.
-Art. 3
+<sup>2</sup> Il presidente, il vicepresidente e il responsabile della segreteria della Commissione devono avere conoscenze approfondite di diritto.[^3]
 
-Statuto dei membri
+###### Art. 5 Incompatibilità
 
-I membri della Commissione, ad eccezione del responsabile della segreteria della
-Commissione, esercitano la loro carica a titolo accessorio.
+<sup>1</sup> I membri della Commissione non possono far parte né del Consiglio dei PF o del suo stato maggiore né della direzione di un PF o di una stazione di ricerca del settore dei PF o del loro stato maggiore.
 
-RU 2003 5079
-1
-RS 414.110
+<sup>2</sup> I membri della Commissione non possono svolgere attività suscettibili di pregiudicare l’adempimento della loro carica, l’indipendenza o la reputazione della Commissione.
 
-1
+<sup>3</sup> I parenti e gli affini in linea diretta e, fino al terzo grado compreso, in linea collaterale, nonché i coniugi, i coniugi di fratelli e sorelle e le persone che convivono stabilmente non possono far parte contemporaneamente della Commissione.
 
-414.110.21
-Art. 4
+###### Art. 6 Durata della carica
 
-Scuola universitaria
+La durata della carica corrisponde a una legislatura del Consiglio nazionale. Essa comincia il 1° gennaio e termina il 31 dicembre.
 
-Eleggibilità
+###### Art. 7[^4] Indennità e rimborso delle spese
 
-1 Può essere nominato membro della Commissione chiunque abbia compiuto 18 anni
+<sup>1</sup> I membri della Commissione ricevono una diaria di 500 franchi per ogni seduta più la metà di tale importo per lo studio preparatorio degli atti. I membri della Commissione impiegati nel settore dei PF ricevono la metà di questi importi.
 
-e non sia interdetto per infermità o debolezza di mente ai sensi dell’articolo 369 del
-Codice civile2.
-2 Il presidente e il vicepresidente devono essere giuristi. Gli altri membri devono
+<sup>2</sup> Il presidente percepisce un’indennità forfettaria di 18 000 franchi all’anno. Questa copre tutti gli oneri, escluse le spese soggette a rimborso. Se il presidente non può né preparare né dirigere una seduta, tale importo è decurtato di 1000 franchi per ogni seduta e al vicepresidente sono versati 500 franchi in aggiunta all’indennità di cui al capoverso 1. Se il presidente è assente per più di due mesi, il Consiglio dei PF può decurtargli ulteriormente l’indennità forfettaria e accordare al vicepresidente un’indennità supplementare.
 
-essere competenti nel campo d’attività della Commissione.
-Art. 5
+<sup>3</sup> In quanto membro della Commissione, il responsabile della segreteria della Commissione non riceve alcuna indennità.
 
-Incompatibilità
+<sup>4</sup> Dalle diarie e dall’indennità forfettaria sono dedotti i contributi AVS/AI/IPG e AD.
 
-1 I membri della Commissione non possono far parte né del Consiglio dei PF o del
+<sup>5</sup> Le indennità non vengono adeguate al rincaro.
 
-suo stato maggiore né della direzione di un PF o di una stazione di ricerca del settore
-dei PF o del loro stato maggiore.
-2 I membri della Commissione non possono svolgere attività suscettibili di pregiudicare l’adempimento della loro carica, l’indipendenza o la reputazione della Commissione.
-3 I parenti e gli affini in linea diretta e, fino al terzo grado compreso, in linea collate-
+<sup>6</sup> Il rimborso delle spese è retto dalle disposizioni corrispondenti del settore dei PF.
 
-rale, nonché i coniugi, i coniugi di fratelli e sorelle e le persone che convivono
-stabilmente non possono far parte contemporaneamente della Commissione.
-Art. 6
+<sup>7</sup> Le diarie e l’indennità forfettaria come pure il rimborso delle spese sono versati una volta all’anno in dicembre.
 
-Durata della carica
+###### Art. 8 Segreteria
 
-La durata della carica corrisponde a una legislatura del Consiglio nazionale. Essa
-comincia il 1° gennaio e termina il 31 dicembre.
-Art. 7
+<sup>1</sup> Il presidente del Consiglio dei PF designa la segreteria della Commissione, d’intesa con il presidente di quest’ultima.
 
-Indennità
+<sup>2</sup> La segreteria svolge compiti specifici e amministrativi inerenti all’attività della Commissione.
 
-1 Le
+<sup>3</sup> Il rapporto di lavoro dei collaboratori della segreteria è retto dalla legge del 24 marzo 2000[^5] sul personale federale e dall’ordinanza del 15 marzo 2001[^6] sul personale del settore dei politecnici federali.
 
-indennità dei membri della Commissione sono rette dall’ordinanza del
-12 dicembre 19963 sulle diarie e indennità dei membri delle commissioni extraparlamentari (Ordinanza sulle indennità).
-2 I membri della Commissione impiegati nel settore dei PF ricevono unicamente una
+<sup>4</sup> Per far fronte a temporanei sovraccarichi di lavoro è possibile, in casi eccezionali, ricorrere a personale giuridico ausiliario sulla base di un mandato. Questi giuristi non hanno né voce consultiva né possono firmare le decisioni.[^7]
 
-diaria. Essa corrisponde all’importo minimo stabilito nell’ordinanza sulle indennità.
-3 Il presidente percepisce un’indennità supplementare fissata dal Consiglio dei PF,
+###### Art. 9 Informazione e rapporti
 
-salvo che non sia il responsabile della segreteria della Commissione.
-Art. 8
+<sup>1</sup> La Commissione pubblica le decisioni passate in giudicato di importanza fondamentale in organi specializzati o in banche dati elettroniche che servono a diffondere informazioni relative alla giurisdizione amministrativa.[^8]
 
-Segreteria
+<sup>2</sup> I nomi delle persone che sono comparse come parti in causa e che hanno patrocinato esclusivamente interessi privati, nonché le indicazioni che consentono di identificare queste persone possono essere divulgati soltanto con il loro consenso.
 
-1 Il presidente del Consiglio dei PF designa la segreteria della Commissione, d’inte-
+<sup>3</sup> Il presidente presenta annualmente al Consiglio dei PF un rapporto sulle attività svolte dalla Commissione.
 
-sa con il presidente di quest’ultima.
-2 La segreteria svolge compiti specifici e amministrativi inerenti all’attività della
+###### Art. 10 Sede
 
-Commissione.
+<sup>1</sup> La Commissione ha sede a Berna.
 
-2
-3
+<sup>2</sup> La sede della Commissione è pubblicata nell’Annuario federale.
 
-2
+###### Art. 11[^9] Contabilità e logistica
 
-RS 210
-RS 172.311
+<sup>1</sup> Lo Stato maggiore del Consiglio dei PF tiene la contabilità.
 
-Regolamento della Commissione di ricorso dei PF
+<sup>2</sup> Esso fornisce un supporto logistico alla segreteria della Commissione.
 
-414.110.21
+###### Art. 12 Segreto d’ufficio
 
-3 Il
+<sup>1</sup> I membri della Commissione e i collaboratori della segreteria sono tenuti al segreto d’ufficio sui fatti confidenziali di cui vengono a conoscenza nel corso della loro attività al servizio della Commissione.
 
-rapporto di lavoro dei collaboratori della segreteria è retto dalla legge del
-24 marzo 20004 sul personale federale e dall’ordinanza del 15 marzo 20015 sul
-personale del settore dei politecnici federali.
-Art. 9
+<sup>2</sup> La Commissione è l’autorità superiore, ai sensi dell’articolo 320 numero 2 del Codice penale[^10], autorizzata a sciogliere dal segreto d’ufficio.
 
-Informazione e rapporti
+# Sezione 3: Procedura
 
-1 La Commissione pubblica le decisioni di importanza fondamentale nella «Giuri-
+###### Art. 13[^11] Ricusazione
 
-sprudenza delle autorità amministrative della Confederazione» oppure, d’intesa con
-la Cancelleria federale, in altri organi ufficiali o non ufficiali che divulgano informazioni sulla giurisdizione amministrativa.
-2 I nomi delle persone che sono comparse come parti in causa e che hanno patrocina-
+<sup>1</sup> Alle persone che devono prendere o preparare una decisione si applicano i motivi di ricusazione di cui all’articolo 10 della legge federale del 20 dicembre 1968[^12] sulla procedura amministrativa (PA).
 
-to esclusivamente interessi privati, nonché le indicazioni che consentono di identificare queste persone possono essere divulgati soltanto con il loro consenso.
-3 Il presidente presenta annualmente al Consiglio dei PF un rapporto sulle attività
+<sup>2</sup> Se sussiste un motivo di ricusazione, la persona in questione deve comunicarlo tempestivamente al presidente della Commissione.
 
-svolte dalla Commissione.
-Art. 10
+###### Art. 13a[^13] Domanda di ricusazione
 
-Sede
+<sup>1</sup> La parte che intende chiedere la ricusazione di un partecipante alla procedura deve presentare una domanda scritta alla Commissione non appena è a conoscenza del motivo di ricusazione. Deve rendere verosimili i fatti su cui si fonda la domanda.
 
-1 La Commissione ha sede a Berna.
-2 La sede della Commissione è pubblicata nell’Annuario federale.
+<sup>2</sup> Il ricusando si deve pronunciare dinanzi alla Commissione sui motivi di ricusazione addotti.
 
-Art. 11
+###### Art. 13b[^14] Decisione di ricusazione
 
-Contabilità e logistica
+<sup>1</sup> Se il ricusando contesta il motivo di ricusazione, la decisione in merito è presa dalla Commissione in sua assenza.
 
-1 La segreteria generale del Consiglio dei PF tiene la contabilità.
-2 Essa fornisce un supporto logistico alla segreteria della Commissione.
+<sup>2</sup> Se è stata presentata una domanda di ricusazione per la Commissione in corpore, la decisione in merito è presa dal Consiglio dei PF. Se accoglie la domanda, quest’ultimo nomina quattro membri supplenti e stabilisce quale di questi membri assume la funzione del presidente.
 
-Art. 12
+<sup>3</sup> La decisione in merito alla ricusazione può essere presa senza sentire la controparte.
 
-Segreto d’ufficio
+###### Art. 14[^15] Istruzione
 
-1 I membri della Commissione e i collaboratori della segreteria sono tenuti al segreto
+<sup>1</sup> In quanto giudice istruttore, il responsabile della segreteria della Commissione sovrintende all’intera procedura istruttoria, dalla pendenza della causa fino alla presentazione della proposta da parte del presidente.
 
-d’ufficio sui fatti confidenziali di cui vengono a conoscenza nel corso della loro
-attività al servizio della Commissione.
-2 La Commissione è l’autorità superiore, ai sensi dell’articolo 320 numero 2 del
+<sup>2</sup> La supplenza del giudice istruttore è assicurata dal presidente.
 
-Codice penale6, autorizzata a sciogliere dal segreto d’ufficio.
-
-4
-5
-6
-
-RS 172.220.1
-RS 172.220.113
-RS 311.0
-
-3
-
-414.110.21
-
-Scuola universitaria
-
-Sezione 3: Procedura
-Art. 13
-
-Ricusazione
-
-1 I membri della Commissione e i collaboratori della segreteria devono ricusarsi se:
-
-a.
-
-hanno un interesse personale nella causa;
-
-b.
-
-hanno avuto parte nella causa in altra funzione, in particolare come membri
-di un’autorità, come consulenti giuridici di una delle parti o come periti;
-
-c.
-
-sono uniti in matrimonio, convivono stabilmente o sono parenti o affini in
-linea diretta oppure, fino al terzo grado, in linea collaterale con una delle
-parti, con il suo rappresentante o con una persona avente fatto parte
-dell’autorità inferiore nella stessa causa;
-
-d.
-
-per altri motivi, in particolare per il sussistere di un rapporto di lavoro oppure perché sono direttamente subordinati a una delle parti, possono avere una
-prevenzione nella causa.
-
-2 Se sussiste un motivo di ricusazione, i membri della Commissione e i collaboratori
-della segreteria devono comunicarlo tempestivamente al presidente della Commissione.
-3 La Commissione decide in merito alla ricusazione senza il concorso della persona
-
-in questione.
-Art. 14
-
-Istruzione
-
-1 L’istruzione dei ricorsi è compito del responsabile della segreteria della Commis-
-
-sione:
-2 L’istruzione comprende:
-
-a.
-
-la verifica della competenza e l’eventuale trasmissione della causa
-all’autorità competente (art. 8 cpv. 1 della LF del 20 dicembre 19687 sulla
-procedura amministrativa, PA);
-
-b.
-
-la consultazione dell’autorità inferiore e della controparte (art. 57 cpv. 1 PA);
-
-c.
-
-la decisione in merito al versamento di un anticipo e alla dispensa dal pagamento delle spese processuali (art. 63 cpv. 4, 65 cpv. 1 e 2 PA);
-
-d.
-
-l’accertamento dei fatti e la raccolta delle prove (art. 12 segg. e 29 segg. PA);
-
-e.
-
-la pronuncia di decisioni incidentali (art. 11, 11a, 45 cpv. 2, 51–53, 55
-cpv. 2 e 3, 56 PA).
-
-Art. 15
-
-Dibattimento orale
+###### Art. 15 Dibattimento orale
 
 Il presidente può ordinare un dibattimento orale. Quest’ultimo non è pubblico.
 
-7
+###### Art. 16 Decisioni
 
-4
+<sup>1</sup> Il presidente fa richiesta scritta di liquidare il ricorso agli altri membri della Commissione.
 
-RS 172.021
+<sup>2</sup> Le decisioni della Commissione sono prese nel corso di sedute o, in casi eccezionali, per circolazione degli atti.
 
-Regolamento della Commissione di ricorso dei PF
+<sup>3</sup> Se una decisione è presa nel corso di una seduta, la Commissione può deliberare se sono presenti almeno quattro membri. Le decisioni sono prese a maggioranza semplice dei presenti.
 
-Art. 16
+<sup>4</sup> Se una decisione è presa per circolazione degli atti è necessaria la maggioranza dei voti dei membri della Commissione.
 
-414.110.21
+<sup>5</sup> In caso di parità è decisivo il voto del presidente.
 
-Decisioni
+<sup>6</sup> I collaboratori della segreteria della Commissione non facenti parte della Commissione partecipano in qualità di cancellieri all’istruzione e al processo decisionale. Hanno voce consultiva.[^16]
 
-1 Il
+<sup>7</sup> Elaborano rapporti sotto la responsabilità del giudice istruttore e stendono le decisione della Commissione.[^17]
 
-presidente fa richiesta scritta di liquidare il ricorso agli altri membri della
-Commissione.
-2 Le decisioni della Commissione sono prese nel corso di sedute o, in casi eccezio-
+###### Art. 17 Proposta[^18]
 
-nali, per circolazione degli atti.
-3 Se una decisione è presa nel corso di una seduta, la Commissione può deliberare se
+<sup>1</sup> Il presidente esamina le motivazioni delle decisioni redatte in forma provvisoria e sottopone ai membri della Commissione la proposta di liquidazione. Egli può sottoporre agli altri membri della Commissione, per circolazione degli atti, determinate questioni sollevate dalla stesura.[^19]
 
-sono presenti almeno quattro membri. Le decisioni sono prese a maggioranza semplice dei presenti.
-4 Se una decisione è presa per circolazione degli atti è necessaria la maggioranza dei
+<sup>2</sup> Nella decisione è menzionato il nome dei membri della Commissione che vi hanno concorso.
 
-voti dei membri della Commissione.
-5 In caso di parità è decisivo il voto del presidente.
-6 I collaboratori della segreteria non facenti parte della Commissione hanno voce
+<sup>3</sup> Il presidente e il cancelliere competente o un altro membro della Commissione firmano la decisione.[^20]
 
-consultiva nei dibattimenti su una causa se hanno collaborato alla sua istruzione.
-Art. 17
+###### Art. 18 Spese processuali
 
-Stesura delle decisioni
+Le spese processuali sono stabilite conformemente all’articolo 63 PA[^21] e all’ordinanza del 10 settembre 1969[^22] sulle tasse e spese nella procedura amministrativa.
 
-1 Il presidente esamina le motivazioni delle decisioni redatte in forma provvisoria dai
+###### Art. 19[^23] Liquidazione formale
 
-collaboratori della segreteria; egli può sottoporre agli altri membri della Commissione,
-per circolazione degli atti, determinate questioni sollevate dalla stesura.
-2 Nella decisione è menzionato il nome dei membri della Commissione che vi hanno
-concorso.
-3 Il presidente e il collaboratore competente della segreteria firmano la decisione.
+Il giudice istruttore decide quale giudice unico in merito:
 
-Art. 18
+- a. allo stralcio di procedure divenute prive di oggetto;
+- b. alla non entrata nel merito di impugnazioni manifestamente inammissibili.
 
-Spese processuali
+###### Art. 20[^24]
 
-Le spese processuali sono stabilite conformemente all’articolo 63 PA8 e
-all’ordinanza del 10 settembre 19699 sulle tasse e spese nella procedura amministrativa.
-Art. 19
+# Sezione 4: Disposizioni finali
 
-Stralcio
-
-In merito allo stralcio di ricorsi divenuti privi di oggetto decide:
-a.
-
-se né le spese processuali e le ripetibili richieste né quelle che si intende
-accordare sono inferiori a 5000 franchi: il responsabile della segreteria della
-Commissione;
-
-b.
-
-in tutti gli altri casi: la Commissione.
-
-Art. 20
-
-Diritto sussidiario
-
-Per il resto, i lavori della Commissione sono retti dalle disposizioni della PA10.
-
-8
-9
-10
-
-RS 172.021
-RS 172.041.0
-RS 172.021
-
-5
-
-414.110.21
-
-Scuola universitaria
-
-Sezione 4: Disposizioni finali
-Art. 21
-
-Disposizione transitoria
+###### Art. 21 Disposizione transitoria
 
 Con l’entrata in vigore della presente ordinanza, la trattazione di tutti i ricorsi pendenti presso il Consiglio dei PF diventa di competenza della Commissione.
-Art. 22
 
-Entrata in vigore
+###### Art. 21a[^25] Disposizione transitoria della modifica del 7 luglio 2011
 
-Il presente regolamento entra in vigore il 1o gennaio 2004.
+Il vigente ordinamento delle indennità dei membri della Commissione cessa di essere valido all’inizio del periodo di nomina 2012–2015.
 
-6
+###### Art. 22 Entrata in vigore
+
+Il presente regolamento entra in vigore il 1<sup>o</sup> gennaio 2004.
+
+[^1]: RS 414.110
+[^2]: RS 210
+[^3]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 7 lug. 2011, in vigore dal 15 ago. 2011 (RU 2011 3563).
+[^4]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 7 lug. 2011, in vigore dal 15 ago. 2011 (RU 2011 3563).
+[^5]: RS 172.220.1
+[^6]: RS 172.220.113
+[^7]: Introdotto dal n. I dell’O del Consiglio dei PF del 7 lug. 2011, in vigore dal 15 ago. 2011 (RU 2011 3563).
+[^8]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 7 lug. 2011, in vigore dal 15 ago. 2011 (RU 2011 3563).
+[^9]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 7 lug. 2011, in vigore dal 15 ago. 2011 (RU 2011 3563).
+[^10]: RS 311.0
+[^11]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 7 lug. 2011, in vigore dal 15 ago. 2011 (RU 2011 3563).
+[^12]: RS 172.021
+[^13]: Introdotto dal n. I dell’O del Consiglio dei PF del 7 lug. 2011, in vigore dal 15 ago. 2011 (RU 2011 3563).
+[^14]: Introdotto dal n. I dell’O del Consiglio dei PF del 7 lug. 2011, in vigore dal 15 ago. 2011 (RU 2011 3563).
+[^15]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 7 lug. 2011, in vigore dal 15 ago. 2011 (RU 2011 3563).
+[^16]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 7 lug. 2011, in vigore dal 15 ago. 2011 (RU 2011 3563).
+[^17]: Introdotto dal n. I dell’O del Consiglio dei PF del 7 lug. 2011, in vigore dal 15 ago. 2011 (RU 2011 3563).
+[^18]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 7 lug. 2011, in vigore dal 15 ago. 2011 (RU 2011 3563).
+[^19]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 7 lug. 2011, in vigore dal 15 ago. 2011 (RU 2011 3563).
+[^20]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 7 lug. 2011, in vigore dal 15 ago. 2011 (RU 2011 3563).
+[^21]: RS 172.021
+[^22]: RS 172.041.0
+[^23]: Nuovo testo giusta il n. I dell’O del Consiglio dei PF del 7 lug. 2011, in vigore dal 15 ago. 2011 (RU 2011 3563).
+[^24]: Abrogato dal n. I dell’O del Consiglio dei PF del 7 lug. 2011, con effetto dal 15 ago. 2011 (RU 2011 3563).
+[^25]: Introdotto dal n. I dell’O del Consiglio dei PF del 7 lug. 2011, in vigore dal 15 ago. 2011 (RU 2011 3563).

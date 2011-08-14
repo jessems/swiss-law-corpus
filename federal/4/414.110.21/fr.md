@@ -4,393 +4,227 @@ sr: "414.110.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/749"
 title: "Règlement du 18 septembre 2003 de la Commission de recours interne des EPF"
 lang: "fr"
-version: "2004-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/749/20040101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-749-20040101-fr-pdf-a.pdf"
-format: "pdf"
+version: "2011-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/749/20110815/fr/xml/fedlex-data-admin-ch-eli-cc-2003-749-20110815-fr-xml-1.xml"
+format: "akn"
 ---
 
-Règlement
-de la Commission de recours interne des EPF
-
 414.110.21
 
-du 18 septembre 2003 (Etat le 12 octobre 2010)
+Règlement <br>de la Commission de recours interne des EPF
+
+du 18 septembre 2003 (Etat le 15 août 2011)
 
 Le Conseil des EPF,
-vu l’art. 37a, al. 5, de la loi du 4 octobre 1991 sur les EPF1,
+
+vu l’art. 37*a*, al. 5, de la loi du 4 octobre 1991 sur les EPF[^1],
+
 arrête:
 
-Section 1
+# Section 1 Objet
 
-Objet
+###### Art. 1
 
-Art. 1
-Le présent règlement régit l’organisation et la procédure de la commission de
-recours interne des EPF (commission).
+Le présent règlement régit l’organisation et la procédure de la commission de recours interne des EPF (commission).
 
-Section 2
+# Section 2 Organisation
 
-Organisation
+###### Art. 2 Composition
 
-Art. 2
+<sup>1</sup>
 
-Composition
+La commission se compose:
 
-1 La commission se compose:
+- a. d’un président;
+- b. d’un vice-président;
+- c. de cinq autres membres.
 
-a.
+<sup>2</sup> Le directeur du secrétariat de la commission est d’office membre de la commission. Il peut également exercer la fonction de président.[^2]
 
-d’un président;
+<sup>3</sup> Le Conseil des EPF veille à ce que la commission soit composée de manière équilibrée et représente équitablement les milieux concernés, les régions du pays, ainsi que les deux sexes.
 
-b.
+<sup>4</sup> Il fait publier, dans la Feuille fédérale, les nom, prénom, profession et domicile des membres nommés pour la première fois et, dans l’Annuaire fédéral, la liste complète des membres.
 
-d’un vice-président;
+###### Art. 3 Statut des membres
 
-c.
+Les membres exercent leur fonction à titre accessoire, à l’exception du directeur du secrétariat de la commission.
 
-de cinq autres membres.
+###### Art. 4 Eligibilité
 
-2 Le directeur du secrétariat de la commission est d’office membre de la commis-
+<sup>1</sup> Peut être nommé membre de la commission quiconque a 18 ans et n’est pas interdit pour cause de maladie mentale ou de faiblesse d’esprit selon l’art. 369 du code civil[^3].
 
-sion. Il peut également exercer la fonction de président.2
+<sup>2</sup> Le président, le vice-président et le directeur du secrétariat de la commission doivent avoir des connaissances juridiques étendues.[^4]
 
-3 Le Conseil des EPF veille à ce que la commission soit composée de manière équi-
+###### Art. 5 Incompatibilité
 
-librée et représente équitablement les milieux concernés, les régions du pays, ainsi
-que les deux sexes.
-4 Il fait publier, dans la Feuille fédérale, les nom, prénom, profession et domicile des
+<sup>1</sup> Les membres de la commission ne peuvent faire partie du Conseil des EPF ou de son état-major, ni de la direction d’une EPF ou d’un établissement de recherche du domaine des EPF ou de leur état-major.
 
-membres nommés pour la première fois et, dans l’Annuaire fédéral, la liste complète
-des membres.
-Art. 3
+<sup>2</sup> Ils ne peuvent exercer aucune activité susceptible de nuire à l’exercice de leur fonction, à l’indépendance de la commission ou à sa réputation.
 
-Statut des membres
+<sup>3</sup> Les parents et alliés en ligne directe, ou, jusqu’au troisième degré inclus, en ligne collatérale, les conjoints et les conjoints de frères ou de sœurs et les personnes qui font durablement ménage commun ne peuvent être membres de la commission en même temps.
 
-Les membres exercent leur fonction à titre accessoire, à l’exception du directeur du
-secrétariat de la commission.
+###### Art. 6 Durée de fonction
 
-RO 2003 5079
-1
-RS 414.110
-2
-RO 2010 4537
+La durée de fonction est identique à celle de la législature du Conseil national. Elle débute le 1<sup>er</sup> janvier et prend fin le 31 décembre.
 
-1
+###### Art. 7[^5] Rémunération
 
-414.110.21
-Art. 4
+<sup>1</sup> Les membres de la commission touchent une indemnité journalière de 500 francs par séance, à laquelle s’ajoute la moitié de ce montant pour le temps consacré à l’étude des dossiers en vue de la séance. Les membres de la commission ayant un rapport de travail dans le domaine des EPF touchent la moitié de ces montants.
 
-Haute école
+<sup>2</sup> Le président touche une indemnité forfaitaire de 18 000 francs par an. Ce forfait couvre l’ensemble des frais, à l’exception de ceux soumis à remboursement. Si le président ne peut ni préparer ni diriger une séance, la somme de 1000 francs sera déduite de ce forfait et versée au vice-président en sus de l’indemnité de 500 francs selon l’al. 1. En cas d’absence de plus de deux mois du président, le Conseil des EPF peut réduire encore l’indemnité forfaitaire qui lui est due et accorder une indemnité supplémentaire au vice-président.
 
-Eligibilité
+<sup>3</sup> En sa qualité de membre de la commission, le directeur du secrétariat de la commission ne touche aucune indemnité.
 
-1 Peut être nommé membre de la commission quiconque a 18 ans et n’est pas interdit
+<sup>4</sup> Les indemnités journalières et les forfaits sont soumis aux cotisations AVS/AI/APG et AC.
 
-pour cause de maladie mentale ou de faiblesse d’esprit selon l’art. 369 du code civil3.
+<sup>5</sup> Le montant des indemnités et des forfaits n’est pas adapté au renchérissement.
 
-2 Le président et le vice-président doivent avoir des connaissances juridiques étendues. Les autres membres doivent être compétents dans le domaine d’activité de la
-commission.
+<sup>6</sup> Le remboursement des frais est régi par les dispositions applicables du domaine des EPF.
 
-Art. 5
+<sup>7</sup> Les indemnités journalières et les forfaits ainsi que le remboursement des frais sont versés une fois par année, en décembre.
 
-Incompatibilité
+###### Art. 8 Secrétariat
 
-1 Les membres de la commission ne peuvent faire partie du Conseil des EPF ou de
+<sup>1</sup> Le président du Conseil des EPF désigne le secrétariat de la commission, d’entente avec le président de celle-ci.
 
-son état-major, ni de la direction d’une EPF ou d’un établissement de recherche du
-domaine des EPF ou de leur état-major.
-2 Ils ne peuvent exercer aucune activité susceptible de nuire à l’exercice de leur
+<sup>2</sup> Le secrétariat exécute les tâches spécifiques à l’activité de la commission, ainsi que les tâches administratives.
 
-fonction, à l’indépendance de la commission ou à sa réputation.
+<sup>3</sup> Les rapports de travail des collaborateurs du secrétariat sont régis par la loi du 24 mars 2000 sur le personnel de la Confédération[^6] et l’ordonnance du 15 mars 2001 sur le personnel du domaine des EPF[^7].
 
-3 Les parents et alliés en ligne directe, ou, jusqu’au troisième degré inclus, en ligne
+<sup>4</sup> En cas de surcharge momentanée de travail, il est possible, dans des cas exceptionnels, de mandater des adjoints juridiques. Ces juristes n’ont pas de voix consultative et ne signent pas les décisions.[^8]
 
-collatérale, les conjoints et les conjoints de frères ou de sœurs et les personnes qui
-font durablement ménage commun ne peuvent être membres de la commission en
-même temps.
-Art. 6
+###### Art. 9 Information et rapport d’activité
 
-Durée de fonction
+<sup>1</sup> La commission publie les décisions exécutoires de principe dans des organes spécialisés ou dans des bases de données électroniques qui servent à fournir des informations sur la juridiction administrative.[^9]
 
-La durée de fonction est identique à celle de la législature du Conseil national. Elle
-débute le 1er janvier et prend fin le 31 décembre.
-Art. 7
+<sup>2</sup> Les noms des personnes intervenues en qualité de parties et ayant représenté exclusivement des intérêts privés, ainsi que les données permettant d’identifier ces personnes ne peuvent être divulgués qu’avec le consentement de celles-ci.
 
-Rémunération
+<sup>3</sup> Le président fait une fois par an rapport au Conseil des EPF sur l’activité de la commission.
 
-1 La rémunération des membres de la commission est réglée selon l’ordonnance du
+###### Art. 10 Siège
 
-12 décembre 1996 sur les indemnités journalières et sur les autres indemnités versées aux membres de commissions extraparlementaires4.
-2 Les membres de la commission qui ont des rapports de travail dans le domaine des
+<sup>1</sup> Le siège de la commission est à Berne.
 
-EPF n’ont droit qu’à une indemnité journalière. Celle-ci correspond au minimum
-fixé dans l’ordonnance du 12 décembre 1996 sur les indemnités journalières et sur
-les autres indemnités versées aux membres de commissions extraparlementaires.
+<sup>2</sup> Il est publié dans l’Annuaire fédéral.
 
-3 Le président reçoit une indemnité supplémentaire fixée par le Conseil des EPF,
+###### Art. 11 Comptabilité et logistique
 
-pour autant qu’il ne soit pas directeur du secrétariat de la commission.
-Art. 8
+<sup>1</sup> L’état-major du Conseil des EPF est chargé de la comptabilité.[^10]
 
-Secrétariat
+<sup>2</sup> Il apporte un soutien logistique au secrétariat de la commission.
 
-1 Le président du Conseil des EPF désigne le secrétariat de la commission, d’entente
+###### Art. 12 Secret de fonction
 
-avec le président de celle-ci.
-2 Le secrétariat exécute les tâches spécifiques à l’activité de la commission, ainsi que
+<sup>1</sup> Les membres de la commission et le personnel du secrétariat sont tenus de garder le secret sur les faits confidentiels qui parviennent à leur connaissance durant l’activité au service de la commission.
 
-les tâches administratives.
-3
-4
+<sup>2</sup> La commission est l’autorité supérieure habilitée à délier du secret de fonction au sens de l’art. 320, ch. 2, du code pénal[^11].
 
-2
+# Section 3 Procédure
 
-RS 210
-RS 172.311
+###### Art. 13[^12] Récusation
 
-Règlement de la Commission de recours interne des EPF
+<sup>1</sup> Les personnes appelées à prendre une décision ou à la préparer sont tenues de se récuser lorsqu’elles se trouvent dans l’un des cas prévus à l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^13].
 
-414.110.21
+<sup>2</sup> Les personnes concernées par un motif de récusation sont tenues d’en informer en temps utile le président de la commission.
 
-3 Les rapports de travail des collaborateurs du secrétariat sont régis par la loi du
-24 mars 2000 sur le personnel de la Confédération5 et l’ordonnance du 15 mars 2001
-sur le personnel du domaine des EPF6.
+###### Art. 13a[^14] Demande de récusation
 
-Art. 9
+<sup>1</sup> La partie qui sollicite la récusation d’une personne participant à la procédure doit présenter une demande écrite à la commission dès qu’elle a connaissance du motif de récusation. Elle doit rendre vraisemblables les faits qui motivent sa demande.
 
-Information et rapport d’activité
+<sup>2</sup> La personne visée prend position sur le motif de récusation invoqué.
 
-1 La commission publie les décisions de principe dans la Jurisprudence des autorités
+###### Art. 13b[^15] Décision de récusation
 
-administratives de la Confédération ou, d’entente avec la Chancellerie fédérale, dans
-d’autres organes officiels ou non officiels qui diffusent des informations relatives à
-la juridiction administrative.
-2 Les noms des personnes intervenues en qualité de parties et ayant représenté exclusivement des intérêts privés, ainsi que les données permettant d’identifier ces personnes ne peuvent être divulgués qu’avec le consentement de celles-ci.
-3 Le président fait une fois par an rapport au Conseil des EPF sur l’activité de la
-commission.
+<sup>1</sup> Si le motif de récusation est contesté par la personne visée, la commission statue en l’absence de cette dernière.
 
-Art. 10
+<sup>2</sup> Si la demande de récusation concerne l’ensemble de la commission, c’est au Conseil des EPF de statuer. Si la récusation est jugée recevable, le Conseil des EPF désigne quatre membres suppléants en précisant lequel est appelé à assumer la fonction de président.
 
-Siège
+<sup>3</sup> La décision de récusation peut être prise sans que la partie adverse ait été entendue.
 
-1 Le siège de la commission est à Berne.
-2 Il est publié dans l’Annuaire fédéral.
+###### Art. 14[^16] Instruction
 
-Art. 11
+<sup>1</sup> Le directeur du secrétariat de la commission est responsable, en sa qualité de juge instructeur, de toute l’instruction, soit du début de la litispendance jusqu’à la soumission d’une proposition par le président.
 
-Comptabilité et logistique
+<sup>2</sup> La suppléance du juge instructeur est assurée par le président.
 
-1 Le secrétariat général du Conseil des EPF est chargé de la comptabilité.
-2 Il apporte un soutien logistique au secrétariat de la commission.
-
-Art. 12
-
-Secret de fonction
-
-1 Les membres de la commission et le personnel du secrétariat sont tenus de garder
-
-le secret sur les faits confidentiels qui parviennent à leur connaissance durant l’activité au service de la commission.
-
-2 La commission est l’autorité supérieure habilitée à délier du secret de fonction au
-
-sens de l’art. 320, ch. 2, du code pénal7.
-
-5
-6
-7
-
-RS 172.220.1
-RS 172.220.113
-RS 311.0
-
-3
-
-414.110.21
-
-Haute école
-
-Section 3
-
-Procédure
-
-Art. 13
-
-Récusation
-
-1 Les membres de la commission et les collaborateurs du secrétariat se récusent:
-
-a.
-
-s’ils ont un intérêt personnel dans la cause;
-
-b.
-
-s’ils ont agi dans la même cause à un autre titre, en particulier en tant que
-membre d’une autorité, comme conseil d’une partie ou en tant qu’expert;
-
-c.
-
-s’ils sont conjoints ou font durablement ménage commun, ou s’ils sont
-parents ou alliés en ligne directe, ou jusqu’au troisième degré en ligne collatérale, d’une partie, de son mandataire ou d’une personne qui agi dans la
-même cause en tant que membre de l’autorité précédente;
-
-d.
-
-s’il se peut qu’ils soient prévenus de toute autre manière, notamment en raison de l’existence d’un rapport de travail ou d’un lien de subordination
-direct avec une partie.
-
-2 Les membres de la commission et les collaborateurs du secrétariat concernés par
-
-un motif de récusation sont tenus d’en informer en temps utile le président de la
-Commission.
-
-3 La commission se prononce sur la récusation, en l’absence de la personne concer-
-
-née.
-Art. 14
-
-Instruction
-
-1 Le directeur du secrétariat de la commission est chargé de l’instruction des recours.
-2 L’instruction comprend les tâches suivantes:
-
-a.
-
-examiner la compétence et transmettre l’affaire à l’autorité compétente
-(art. 8, al. 1, de la LF du 20 déc. 1968 sur la procédure administrative, PA8);
-
-b.
-
-procéder aux échanges d’écriture avec l’autorité inférieure et les parties
-adverses (art. 57, al. 1, PA);
-
-c.
-
-se prononcer sur l’avance de frais et l’assistance judiciaire (art. 63, al. 4, et
-65, al. 1 et 2, PA);
-
-d.
-
-constater les faits et administrer les preuves (art. 12 ss et 29 ss PA);
-
-e.
-
-rendre des décisions incidentes (art. 11, 11a, 45, al. 2, 51 à 53, 55, al. 2 et 3,
-et 56 PA).
-
-Art. 15
-
-Débats
+###### Art. 15 Débats
 
 Le président peut ordonner des débats. Ces derniers ne sont pas publics.
 
-8
+###### Art. 16 Décisions
 
-4
+<sup>1</sup> Le président soumet aux autres membres de la commission une proposition écrite de liquidation du recours.
 
-RS 172.021
+<sup>2</sup> Les décisions de la commission sont rendues lors de ses séances ou, exceptionnellement, par voie de circulation.
 
-Règlement de la Commission de recours interne des EPF
+<sup>3</sup> La commission peut décider valablement lorsque au moins quatre de ses membres sont présents à la séance. Les décisions sont prises à la majorité simple des membres présents.
 
-Art. 16
+<sup>4</sup> Lorsque la décision est rendue par voie de circulation, la majorité des voix des membres de la commission est requise.
 
-414.110.21
+<sup>5</sup> En cas d’égalité des voix, celle du président est prépondérante.
 
-Décisions
+<sup>6</sup> Les collaborateurs du secrétariat de la commission qui ne sont pas membres de la commission participent en qualité de greffiers à l’instruction et au jugement des affaires. Ils ont une voix consultative.[^17]
 
-1 Le président soumet aux autres membres de la commission une proposition écrite
+<sup>7</sup> Ils élaborent des rapports sous la responsabilité du juge instructeur et rédigent les décisions de la commission.[^18]
 
-de liquidation du recours.
+###### Art. 17 Soumission d’une proposition[^19]
 
-2 Les décisions de la commission sont rendues lors de ses séances ou, exceptionnel-
+<sup>1</sup> Le président examine les projets de motivation de décisions et soumet aux membres de la commission une proposition de liquidation. Il peut demander aux membres de la commission d’examiner, par voie de circulation, certaines questions que soulève la rédaction.[^20]
 
-lement, par voie de circulation.
+<sup>2</sup> Les membres de la commission ayant participé à la décision sont mentionnés nommément.
 
-3 La commission peut décider valablement lorsque au moins quatre de ses membres
+<sup>3</sup> Le président et le greffier responsable ou un autre membre de la commission signent la décision.[^21]
 
-sont présents à la séance. Les décisions sont prises à la majorité simple des membres
-présents.
-4 Lorsque la décision est rendue par voie de circulation, la majorité des voix des
+###### Art. 18 Frais de procédure
 
-membres de la commission est requise.
+Les frais de procédure sont fixés conformément à l’art. 63 PA[^22] et conformément à l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative[^23].
 
-5 En cas d’égalité des voix, celle du président est prépondérante.
-6 Lors des séances de la commission, les collaborateurs du secrétariat qui ne sont pas
+###### Art. 19[^24] Liquidations formelles
 
-membres de la commission ont une voix consultative dans les affaires auxquelles ils
-ont collaboré.
-Art. 17
+Le juge instructeur statue en tant que juge unique sur:
 
-Rédaction des décisions
+- a. la radiation du rôle des causes devenues sans objet;
+- b. le refus d’entrer en matière sur des recours manifestement irrecevables.
 
-1 Le président examine les projets de motivation des décisions de la commission
+###### Art. 20[^25]
 
-élaborés par les collaborateurs du secrétariat; il peut demander aux membres de la
-commission d’examiner, par voie de circulation, certaines questions que soulève la
-rédaction.
-2 Les membres de la commission ayant participé à la décision sont mentionnés
+# Section 4 Dispositions finales
 
-nommément.
+###### Art. 21 Disposition transitoire
 
-3 Le président et le collaborateur du secrétariat compétent signent la décision.
+Le traitement de tous les recours en suspens devant le Conseil des EPF au moment de l’entrée en vigueur du présent règlement tombe dans le domaine de compétence de la commission.
 
-Art. 18
+###### Art. 21a[^26] Dispositions transitoires concernant la modification du 7 juillet 2011
 
-Frais de procédure
+La réglementation actuelle régissant la rémunération des membres de la commission prend fin au début de la nouvelle législature 2012–2015.
 
-Les frais de procédure sont fixés conformément à l’art. 63 PA9 et conformément à
-l’ordonnance du 10 septembre 1969 sur les frais et indemnités en procédure administrative10.
-Art. 19
+###### Art. 22 Entrée en vigueur
 
-Radiation du rôle
+Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 2004.
 
-La décision concernant la liquidation et la radiation du rôle des recours devenus sans
-objet est prise:
-
-9
-10
-
-a.
-
-par le directeur du secrétariat de la commission lorsque les frais de procédure et les dépens réclamés ou à fixer sont inférieurs à 5000 francs;
-
-b.
-
-par la commission dans les autres cas.
-
-RS 172.021
-RS 172.041.0
-
-5
-
-414.110.21
-Art. 20
-
-Haute école
-
-Droit subsidiaire
-
-Au demeurant, les dispositions de la PA11 s’appliquent à la commission.
-
-Section 4
-
-Dispositions finales
-
-Art. 21
-
-Disposition transitoire
-
-Le traitement de tous les recours en suspens devant le Conseil des EPF au moment
-de l’entrée en vigueur du présent règlement tombe dans le domaine de compétence
-de la commission.
-Art. 22
-
-Entrée en vigueur
-
-Le présent règlement entre en vigueur le 1er janvier 2004.
-
-11
-
-6
-
-RS 172.021
+[^1]: RS 414.110
+[^2]: RO 2010 4537
+[^3]: RS 210
+[^4]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 7 juillet 2011, en vigueur depuis le 15 août 2011 (RO 2011 3563).
+[^5]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 7 juillet 2011, en vigueur depuis le 15 août 2011 (RO 2011 3563).
+[^6]: RS 172.220.1
+[^7]: RS 172.220.113
+[^8]: Introduit par le ch. I de l’O du Conseil des EPF du 7 juillet 2011, en vigueur depuis le 15 août 2011 (RO 2011 3563).
+[^9]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 7 juillet 2011, en vigueur depuis le 15 août 2011 (RO 2011 3563).
+[^10]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 7 juillet 2011, en vigueur depuis le 15 août 2011 (RO 2011 3563).
+[^11]: RS 311.0
+[^12]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 7 juillet 2011, en vigueur depuis le 15 août 2011 (RO 2011 3563).
+[^13]: RS 172.021
+[^14]: Introduit par le ch. I de l’O du Conseil des EPF du 7 juillet 2011, en vigueur depuis le 15 août 2011 (RO 2011 3563).
+[^15]: Introduit par le ch. I de l’O du Conseil des EPF du 7 juillet 2011, en vigueur depuis le 15 août 2011 (RO 2011 3563).
+[^16]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 7 juillet 2011, en vigueur depuis le 15 août 2011 (RO 2011 3563).
+[^17]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 7 juillet 2011, en vigueur depuis le 15 août 2011 (RO 2011 3563).
+[^18]: Introduit par le ch. I de l’O du Conseil des EPF du 7 juillet 2011, en vigueur depuis le 15 août 2011 (RO 2011 3563).
+[^19]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 7 juillet 2011, en vigueur depuis le 15 août 2011 (RO 2011 3563).
+[^20]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 7 juillet 2011, en vigueur depuis le 15 août 2011 (RO 2011 3563).
+[^21]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 7 juillet 2011, en vigueur depuis le 15 août 2011 (RO 2011 3563).
+[^22]: RS 172.021
+[^23]: RS 172.041.0
+[^24]: Nouvelle teneur selon le ch. I de l’O du Conseil des EPF du 7 juillet 2011, en vigueur depuis le 15 août 2011 (RO 2011 3563).
+[^25]: Abrogé par le ch. I de l’O du Conseil des EPF du 7 juillet 2011, avec effet au 15 août 2011 (RO 2011 3563).
+[^26]: Introduit par le ch. I de l’O du Conseil des EPF du 7 juillet 2011, en vigueur depuis le 15 août 2011 (RO 2011 3563).
