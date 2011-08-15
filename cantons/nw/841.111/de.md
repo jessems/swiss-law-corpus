@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "841.111"
 title: "Jagdbetriebsvorschriften 2011"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/63602/de"
+version: "2011-08-16"
+source: "https://www.lexfind.ch/tolv/63604/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12135"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ Anmeldung ist die Bestätigung über den absolvierten Jagdlehrgang beizulegen.
 2. fristgerechte Anmeldung
 
 Eine Anmeldung gilt nur dann als fristgerecht eingereicht, wenn die Gebühr spätestens bei Ablauf der Anmeldefrist dem
-Amt überwiesen worden ist (Postscheckkonto 60-45-7).
+Amt überwiesen worden ist (Postcheckkonto 60-45-7).
 § 4
 
 Durchführung
@@ -127,14 +127,13 @@ Fr.
 
 255.–
 
-mit Hochjagdpatent (Hegejagd, ohne
-Rehwildabschuss)
+mit Hochjagdpatent (Hegejagd, ohne Rehwildabschuss)
 
 Fr.
 
 120.–
 
-–
+übrige Personen ohne Hochjagdpatent
 
 Fr.
 
@@ -152,11 +151,10 @@ ohne Hochjagdpatent
 
 –
 
+–
 3.
 
 Kantonseinwohnerinnen und Kantonseinwohner
-
-übrige Personen ohne Hochjagdpatent
 
 Winterjagd
 –
@@ -240,7 +238,8 @@ Kontrollstelle aufzusuchen.
 
 Kontrollzeiten
 
-Die Kontrollzeiten werden wie folgt festgelegt:
+1 Die Kontrollzeiten werden wie folgt festgelegt:
+
 –
 
 Hochjagd:
@@ -261,7 +260,8 @@ Voranmeldung besetzt (Tel. 041 620 27 10)
 
 Jagd-Feldschiessplätze
 
-Das Einschiessen von Jagdwaffen ist auf folgenden, bewilligten Jagd-Feldschiessplätzen zulässig:
+1 Das Einschiessen von Jagdwaffen ist auf folgenden, bewilligten Jagd-Feldschiessplätzen zulässig:
+
 1.
 
 Beckenried, Rütenen;
@@ -284,7 +284,7 @@ Hergiswil, Hüsli;
 
 6.
 
-Oberrickenbach, Fellboden;
+Oberickenbach, Fellboden;
 
 7.
 
@@ -470,11 +470,11 @@ Hirsch, Spiesser, Hirschkuh und Schmaltier unter Vorbehalt der Abs. 2–4;
 –
 
 19. September bis 30. September:
-Hirschkuh, Schmaltier unter Vorbehalt der Abs. 2-4.
+Hirschkuh, Schmaltier unter Vorbehalt der Abs. 2–4.
 
 2 Wer die Jagd auf Rothirsche ausüben will, hat sich ab dem 8. September, täglich vor Jagdbeginn, über die
-Telefonnummer
-041 622 16 59 (Telefonbeantworter), über das noch zur Verfügung stehende Abschusskontingent zu informieren.
+Telefonnummer 041 622 16 59 (Telefonbeantworter), über das noch zur Verfügung stehende Abschusskontingent zu
+informieren.
 3 Ist die Jagd auf Hirsch, Spiesser, Hirschkuh sowie Schmaltier erlaubt, darf diese uneingeschränkt ausgeübt werden,
 selbst wenn die Höchstzahl an diesem Tag überschritten werden könnte.
 4 Wird der Abschuss auf Rotwild nicht erfüllt, kann eine Hege- und Regulationsjagd stattfinden. Diese wird im Amtsblatt
@@ -488,12 +488,16 @@ vom 12. Oktober 2011 publiziert.
 auszuführen:
 
 5. September bis 30. September:
-1. Gämse:
+1.
+
+Gämse:
 
 Galtgeiss, Geissjährling, Gämsbock unter 16 Kilogramm,
 Bockjährling unter 16 Kilogramm
 
-2. Gämse:
+2.
+
+Gämse:
 
 freie Wahl
 
@@ -511,7 +515,6 @@ Kilogramm vorgenommen, darf als zweite Gämse wahlweise nur noch 1 Geissjährlin
 1 Rehbock oder 1 Rehgeiss oder 2 Rehkitze
 21. Oktober bis 04. November:
 1 Rehbock oder 2 Rehkitze
-
 2 Erlegt ein Niederwildjäger am gleichen Tag 2 Rehkitze, so ist unverzüglich die Wildhut zu benachrichtigen.
 3 Jagdberechtigte mit Hochjagdpatent steht während der Niederjagd keine Rehwildmarke zu. (Hegejagd, ohne
 Rehwildabschuss).
@@ -543,8 +546,8 @@ September bis 14. September jeweils am Montag, Dienstag und Mittwoch ausgeübt w
 Galtgeissen, Geissjährlinge, Böcke unter 16 Kilogramm sowie Bockjährlinge unter 16 Kilogramm erlegt werden. Für den
 Abschuss der Rothirsche gelten die Vorgaben gemäss § 17 Abs. 1 und § 18 Abs. 1–4.
 2 Regulierungsmassnahmen dürfen durch Jagdberechtigte nur im ausgeschiedenen Gebiet gemäss Kartenausschnitt
-
 im Anhang durchgeführt werden. Kritische Abgrenzungen im Gelände sind gelb markiert.
+
 3 Die Alp- und Forststrasse Engelberg/Gerschnialp (Bobbahn) darf zur Ausübung der Jagd nicht mit einem
 Motorfahrzeug oder einem Motorfahrrad befahren werden. Unter dieses Verbot fällt auch das sich Führenlassen durch
 berechtigte Dritte. Im eidgenössischen Jagdbanngebiet Huetstock gilt ein generelles Fahrverbot für Motorfahrzeuge.
@@ -592,7 +595,7 @@ Kormoran;
 
 10.
 
-Dachs (bis 15. Januar).
+Dachs (bis 15. Januar)
 
 § 25
 
@@ -646,7 +649,7 @@ Abschuss einer milchtragenden, nichtführenden Gämsgeiss;
 
 –
 
-Abschuss eines Gämskitzes anstelle Gämsjährlings;
+Abschuss eines Gämskitzes anstelle Gämsjährlings
 
 –
 
@@ -655,12 +658,11 @@ Galtgeiss, eines Geissjährlings, eines Gämsbockes unter 16 Kilogramm sowie ein
 Kilogramm.
 
 Niederjagd
-
-3.
-
 –
 
 Abschuss einer Rehgeiss anstelle eines Rehkitzes;
+
+3.
 
 –
 
@@ -717,7 +719,7 @@ für eine milchtragende, nichtführende Hirschkuh je kg Fr. 9.–;
 
 2.
 
-für ein Kalb je kg Fr. 9.–;
+für ein Kalb kg Fr. 9.–;
 
 3.
 
@@ -777,8 +779,7 @@ für eine Rehgeiss oder einen Rehbock über 17 kg anstelle eines Rehkitzes Fr. 1
 
 17.
 
-für ein überzähliges Reh unter 12 kg auf der Gruppenjagd
-Fr. 200.–;
+für ein überzähliges Reh unter 12 kg auf der Gruppenjagd Fr. 200.–;
 
 18.
 
@@ -804,8 +805,8 @@ für einen Dachs zwischen dem 16. Januar und 31. Januar Fr. 80.–;
 
 für eine Schwimm- oder Tauchente anstelle einer Stockente Fr. 50.–.
 
-2 Irrtumsabschüsse gemäss Ziffer 1–7, 10, 12–14 sowie 16–21 werden vom Amt für Justiz, Jagd und Fischerei gemäss
-Art. 9 Abs. 2 Ziff. 2 sowie Art. 18 Abs. 3 kJSG registriert.
+2 Irrtumsabschüsse gemäss Ziffer 1–6, 9, 11–13 sowie 15–20 werden vom Amt für Justiz gemäss Art. 9 Abs. 2 Ziff. 2
+sowie Art. 18 Abs. 3 kJSG 2 registriert. 5
 
 § 29
 
@@ -855,3 +856,7 @@ NG 841.12
 4
 
 SR 922.0
+
+5
+
+Fassung gemäss Regierungsratsbeschluss vom 16. August 2011; in Kraft seit 16. August 2011
