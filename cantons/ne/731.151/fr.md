@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.151"
 title: "Règlement sur les piscines, les plages et les lieux de baignade publics"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/61465/fr"
+version: "2011-08-17"
+source: "https://www.lexfind.ch/tolv/61466/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11615"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ sur les piscines, les plages et les lieux de baignade
 publics
 
 Etat au
-er
-1 janvier 2011
+17 août 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la lutte contre les maladies transmissibles de l'homme, du
@@ -688,53 +687,168 @@ Exigences de qualité de l'eau dans le bassin et exigences
 d'hygiène aux alentours du bassin et dans les locaux des piscines
 publiques34)
 1. Exigences de qualité de l'eau dans le bassin des piscines publiques
-1a) Microbiologie:
-valeurs de tolérance1
-– Germes aérobies mésophiles: 1000 UFC/ml (UFC: unités formant des
-colonies);
-– Escherichia coli: non décelable dans 100 ml;
-– Pseudomonas aeruginosa: non décelable dans 100 ml;
-– Legionella pneumophila: non décelable dans 100 ml.
-Remarques:
-– Les germes aérobies mésophiles, E.coli et P.aeruginosa seront
-recherchés systématiquement lors des contrôles microbiologiques;
-– L. pneumophila ne sera recherchée que dans l'eau des bassins à bulles
-et l'eau des bassins à mouvements circulaires producteurs d'aérosols.
-1b) Physico-chimie:
-valeurs de tolérance1
-– pH: 7,1 à 7,4;
-– limpidité suffisante de l'eau permettant de voir le fond du bassin de tous
-les points de son pourtour;
-– matières organiques: 12,0 mg KMnO4/l au maximum en oxydabilité ou
-4,0 mg C /l au maximum en carbone organique dissous;
-– chlore libre: 0,20 à 1,00 mg Cl2/l. La chloration doit être adaptée au type
-d'installation. Pour des bassins chauffés avec une température de l'eau
-supérieure à 32°C, la teneur en chlore libre doit être maintenue entre
-0,70 et 1,50 mg Cl2/l;
-– chlore combiné: 0,20 mg Cl2/l au maximum;
-– ozone: 0,02 mg/l au maximum (autorisé seulement dans des cas
-spéciaux, par exemple pour des piscines ayant des eaux salines ou
-minérales avec surveillance de l’atmosphère du local).
-valeurs de référence2
-– urée :
-< 2,0 mg/l pour les piscines de plein air;
-< 1,0 mg/l pour les piscines couvertes.
-Remarques concernant le point 1:
-Les méthodes du Manuel suisse des denrées alimentaires font référence
-pour les analyses. Au besoin, le service de la consommation et des affaires
-vétérinaires désigne les méthodes d'analyses à utiliser.
+Les méthodes ISO ou du manuel suisse des denrées alimentaires sont
+utilisées pour les analyses. Au besoin, le SCAV désigne les méthodes à
+utiliser.
+Paramètre
+
+Unités
+
+Objectif de
+qualité
+
+Valeur de
+tolérance 1
+
+Microbiologie
+Germes aérobies mésophiles
+
+UFC/ml
+
+1000
+
+Escherichia coli (E. coli)
+
+UFC/100
+ml
+
+Non
+décelable
+
+Pseudomonas aeruginosa
+
+UFC/100
+ml
+
+Non
+décelable
+
+Legionella spp. dans les bassins à
+bulles à plus de 23°C produisant
+des aérosols
+
+UFC/100
+ml
+
+1
+
+Physico-chimie
+Turbidité
+
+UTN 2
+
+0,2
+
+Fond visible
+en tout point
+
+Limpidité
+7,0 – 7,4
+
+6,8 – 7,6
+
+mgC/l
+
+2
+
+3
+
+mg/l
+
+6
+
+9
+
+Chlore libre, bassins de natation
+
+mg/l
+
+0,2 – 0,4
+
+0,1 – 0,6
+
+Chlore libre, bassins à plus de
+32°C
+
+mg/l
+
+0,7 – 1,0
+
+0,7 – 1,5
+
+Chlore combiné
+
+mg/l
+
+0,2
+
+Trihalométhanes
+
+mg/l
+
+0,02
+
+Ozone 3
+
+mg/l
+
+0,02
+
+Chlorate
+
+mg/l
+
+< 10
+
+Urée, piscine couverte
+
+mg/l
+
+<1
+
+1
+
+Urée, piscine de plein air
+
+mg/l
+
+<2
+
+3
+
+pH
+Carbone organique dissous
+Oxydabilité
+KMnO4)
+
+1
 
 34)
 
 10
 
-Teneur selon A du 16 février 2009 (FO 2009 N°7)
+0,5
+
+(consommation
+
+de
+
+Valeur dont le dépassement exige des mesures correctives.
+
+Teneur selon A du 16 février 2009 (FO 2009 N°7) et A du 17 août 2011 (FO 2011 N° 41)
+avec effet immédiat
 
 731.151
-Les piscines avec des eaux dites thermales, salines ou minérales doivent
-également répondre aux exigences du point 1. Les composants naturels
-particuliers de ces eaux ne doivent cependant poser aucun problème après
-les processus de régénération.
+2
+
+Référence: suspension standard de formazine.
+
+3
+
+Autorisé seulement dans des cas spéciaux, par exemple pour des piscines
+d'eau saline ou minérale, moyennant surveillance de l'atmosphère du
+local.
+
 2. Exigences d'hygiène aux alentours du bassin et dans les locaux des
 piscines publiques
 Pour maintenir des conditions d'hygiène optimale, il faut avoir des surfaces
@@ -747,16 +861,31 @@ par un contrôle visuel critique pour l'appréciation de la propreté des locaux
 et des surfaces. L'efficacité des moyens de nettoyage et de désinfection
 peut être vérifiée à l'aide de contrôles bactériologiques.
 3. Exigences d'hygiène de l’air dans les locaux
-valeurs de tolérance1:
-– Trichloramine: 0,3 mg/m3 au maximum.
-1
+Paramètre
 
-: valeur pour laquelle des mesures doivent être prises lorsqu'elle n'est pas
-atteinte;
+ppm
 
-2
+mg/m3
 
-: valeur souhaitable.
+Chlore*
+
+0,5
+
+1,5
+
+Ozone*
+
+0,1
+
+0,2
+
+Trichloramine (NCl3)
+
+0,04
+
+0,2
+
+* Valeur limite d'exposition VME, SUVA 2011
 
 11
 
