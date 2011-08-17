@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Ordonnance du 18 mai 2011 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2011-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110525/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110525-fr-pdf-a.pdf"
+version: "2011-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110818/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110818-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 18 mai 2011 (Etat le 25 mai 2011)
+du 18 mai 2011 (Etat le 18 août 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -409,6 +409,7 @@ Annexe 24
 
 Personnes physiques, entreprises et entités soumises
 aux mesures prévues aux art. 2 et 4
+A. Personnes physiques
 Nom (et alias éventuels)
 
 Informations d’identification
@@ -427,7 +428,8 @@ no D1903
 
 2.
 
-Mahir (ou Maher) AlAssad
+Mahir (ou Maher)
+Al-Assad
 
 né le 8.12.1967;
 passeport diplomatique
@@ -435,8 +437,8 @@ no 4138
 
 3.
 
-Ali Mamluk (ou
-Mamlouk)
+Ali Mamluk
+(ou Mamlouk)
 
 né le 19.2.1946 à Damas;
 passeport diplomatique
@@ -445,7 +447,9 @@ no 983
 4.
 
 Muhammad Ibrahim
-Al-Sha’ar (ou Mohammad Ibrahim Al-Chaar)
+Al-Sha’ar
+(ou Mohammad
+Ibrahim Al-Chaar)
 Atej (ou Atef ou Atif)
 Najib
 
@@ -453,46 +457,29 @@ Président de la République;
 Ordonnateur et maître
 d’œuvre de la répression
 contre les manifestants.
-Commandant de la 4ème
-division blindée de l’armée,
+Commandant de la 4e division blindée de l’armée,
 membre du commandement
 central du parti Baath,
 homme fort de la Garde
 républicaine; frère du président Bashar Al-Assad;
-principal maître d’œuvre de
-la répression contre les
-manifestants.
+principal maître d’œuvre
+de la répression contre
+les manifestants.
 Chef de la direction des
 renseignements généraux
-syriens; impliqué dans la
-répression contre les manifestants.
+syriens; impliqué dans
+la répression contre
+les manifestants.
 Ministre de l’intérieur;
 impliqué dans la répression
 contre les manifestants.
-Ancien responsable de
-direction de la sécurité
-politique à Deraa; cousin du
-président Bashar Al-Assad;
-impliqué dans la répression
-contre les manifestants.
-Colonel dirigeant l’unité de
-Damas au sein de la direction
-des renseignements généraux; cousin du président
-Bashar Al-Assad; proche de
-Mahir Al-Assad; impliqué
-dans la répression contre les
-manifestants.
-Chef de la direction de la
-sécurité politique; impliqué
-dans la répression contre les
-manifestants.
 
 5.
 
 6.
 
-Hafiz Makhluf (ou
-Hafez Makhlouf)
+Hafiz Makhluf
+(ou Hafez Makhlouf)
 
 7.
 
@@ -510,8 +497,26 @@ né le 2.4.1971 à Damas;
 passeport diplomatique
 no 2246
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 24 mai 2011, en vigueur depuis le
-25 mai 2011 (RO 2011 2285).
+Ancien responsable de
+direction de la sécurité
+politique à Deraa; cousin du
+président Bashar Al-Assad;
+impliqué dans la répression
+contre les manifestants.
+Colonel dirigeant l’unité de
+Damas au sein de la direction
+des renseignements
+généraux; cousin du président Bashar Al-Assad;
+proche de Mahir Al-Assad;
+impliqué dans la répression
+contre les manifestants.
+Chef de la direction de la
+sécurité politique; impliqué
+dans la répression contre les
+manifestants.
+
+Nouvelle teneur selon le ch. I de l'O du DFE du 16 août 2011, en vigueur depuis le
+18 août 2011 (RO 2011 3807).
 
 946.231.172.7
 
@@ -614,11 +619,12 @@ contre les manifestants.
 Chef du service de renseignement militaire syrien;
 impliqué dans la répression
 contre la population civile.
-Chef du service de renseignement de l’armée de l’air
-syrienne; impliqué dans la
-répression contre la population civile.
-Chef du service de renseignement militaire pour le
-gouvernorat de Damas;
+Chef du service de renseignement de l’armée de
+l’air syrienne; impliqué dans
+la répression contre la
+population civile.
+Chef du service de renseignement militaire pour
+le gouvernorat de Damas;
 impliqué dans la répression
 contre la population civile.
 Impliqué dans la répression
@@ -635,15 +641,17 @@ reconnaissance; impliqué
 dans la répression contre la
 population civile.
 Chef du Bureau de la sécurité
-nationale; impliqué dans la
-répression contre la population civile.
-Vice-président; impliqué
-dans la répression contre la
+nationale; impliqué dans
+la répression contre la
 population civile.
+Vice-président; impliqué
+dans la répression contre
+la population civile.
 Vice-président adjoint chargé
 des questions de sécurité
-nationale; impliqué dans la
-répression contre la population civile.
+nationale; impliqué dans
+la répression contre la
+population civile.
 
 9
 
@@ -668,7 +676,8 @@ passeport no 002954347
 
 20.
 
-Iyad (ou Eyad) Makhlouf
+Iyad (ou Eyad)
+Makhlouf
 
 né le 21.1.1973 à Damas;
 passeport no 001820740.
@@ -686,12 +695,36 @@ Dawud Rajiha
 Ihab (ou Ehab ou
 Iehab) Makhlouf
 
+né le 21.1.1973 à Damas;
+passeport no 002848852
+
+24.
+
+Zoulhima Chaliche
+
+Né en 1951 ou en 1946 à
+Kerdaha.
+
+25.
+
+Riyad Chaliche
+
+26.
+
+Mohammad Ali Jafari
+(alias Ja’fari, Aziz;
+alias Jafari, Ali; alias
+Jafari, Mohammad Ali;
+alias Ja’fari, Mohammad Ali; alias JafariNajafabadi, Mohammad Ali)
+Qasem Soleimani, alias
+Qasim
+Soleimany
+
 Beau-frère de Mahir
 Al-Assad; homme d’affaires
 et agent local de plusieurs
-sociétés étrangères; finance
-le régime permettant la
-répression contre les manifestants.
+sociétés étrangères; finance le
+régime permettant la répression contre les manifestants.
 Frère de Rami Makhlouf et
 officier de la direction des
 renseignements généraux;
@@ -703,15 +736,214 @@ impliqué dans la répression
 contre la population civile.
 Chef d’état-major des forces
 armées; responsable de la
-participation de l’armée à la
-répression contre des manifestants pacifiques.
-Vice-président de SyriaTel et
-gérant de la société américaine de Rami Makhlouf;
+participation de l’armée à
+la répression contre des
+manifestants pacifiques.
+Vice-président de SyriaTel
+et gérant de la société américaine de Rami Makhlouf;
 finance le régime permettant
 la répression contre les
 manifestants.
+Chef de la protection présidentielle; impliqué dans la
+répression contre les manifestants; cousin germain du
+président Bachar Al-Assad.
+Directeur du Military Housing Establishment; source
+de financement pour le
+régime; cousin germain du
+président Bachar Al-Assad.
+Commandant de brigade.
+Commandant général du
+Corps des gardiens de la révolution islamique; impliqué
+dans la fourniture de matériel
+et d’assistance pour aider le
+régime syrien à réprimer les
+manifestations en Syrie.
+Général de division. Commandant du Corps des
+gardiens de la révolution
+islamique - Qods; impliqué
+dans la fourniture de matériel
+et d’assistance pour aider le
+régime syrien à réprimer les
+manifestations en Syrie.
+
+27.
 
 10
 
-né le 21.1.1973 à Damas;
-passeport no 002848852
+Date de naissance:
+1er septembre 1957;
+Lieu de naissance: Yazd,
+Iran.
+
+946.231.172.7
+
+Mesures à l’encontre de la Syrie
+
+Nom (et alias éventuels)
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+28.
+
+Hossein Taeb (alias
+Taeb, Hassan; alias
+Taeb, Hosein; alias
+Taeb, Hossein; alias
+Taeb, Hussayn; alias
+Hojjatoleslam Hossein
+Ta’eb)
+
+Date de naissance: 1963;
+Lieu de naissannce:
+Téhéran, Iran.
+
+29.
+
+Khalid QADDUR
+
+30.
+
+Riad Al-Quwatli (alias
+Ri’af Al-Quwatli)
+
+31.
+
+Mohammad Mufleh
+
+32.
+
+Tawfiq Younes
+
+33.
+
+Mohammed Makhlouf
+(alias Abu Rami)
+
+Né à Latakia (Syrie),
+le 19.10.1932.
+
+34.
+
+Ayman Jabir
+
+Né à Latakia.
+
+35.
+
+Ali Habib Mahmoud
+
+Né à Tartous en 1939.
+Nommé ministre de la
+défense le 3 juin 2009.
+
+Commandant adjoint du
+Corps des gardiens de la
+révolution islamique pour le
+renseignement; impliqué
+dans la fourniture de matériel
+et d’assistance pour aider le
+régime syrien à réprimer les
+manifestations en Syrie.
+Partenaire d’affaires de
+Maher Al- Assad; source de
+financement pour le régime.
+Partenaire d’affaires de
+Maher Al- Assad; source de
+financement pour le régime.
+Chef de la sécurité militaire
+syrienne dans la ville de
+Hama, impliqué dans la
+répression contre les manifestants.
+Général de division. Chef de
+la division «Sécurité intérieure» des renseignements
+généraux; impliqué dans les
+violences à l’encontre de la
+population civile.
+Proche associé et oncle
+maternel de Bachar et Mahir
+Al-Assad, associé d’affaires
+et père de Rami, Ihab et Iyad
+Makhlouf.
+Associé de Mahir Al-Assad
+dans le cadre de la milice
+Shabiha. Directement impliqué dans la répression et les
+violences à l’encontre de la
+population civile et la coordination des groupes dépendant de la milice Shabiha.
+Général. Ministre de la
+défense. Responsable de la
+conduite et des opérations
+des forces armées syriennes
+impliquées dans la répression
+et les violences à l’encontre
+de la population civile.
+
+11
+
+946.231.172.7
+
+Commerce extérieur
+
+B. Entreprises et entités
+Nom
+
+1.
+
+Bena Properties
+
+2.
+
+Al Mashreq
+Investment Fund
+(AMIF) (alias
+Sunduq Al Mashrek
+Al Istithmari)
+Hamcho International (alias Hamsho
+International
+Group)
+
+3.
+
+4.
+
+12
+
+Military Housing
+Establishment
+(alias Milihouse)
+
+Adresse
+
+P.O. Box 108, Damas
+Tél.: 963 112110059 /
+963 112110043
+Fax: 963 933333149
+Baghdad Street,
+P.O. Box 8254, Damas
+Tél.: 963 112316675
+Fax: 963 112318875
+Site Internet:
+www.hamshointl. com
+Adresse électronique:
+info@hamshointl.com;
+hamshogroup@yahoo.com
+
+Motifs
+
+Sous le contrôle de Rami
+Makhlouf; source de financement
+pour le régime.
+Sous le contrôle de Rami
+Makhlouf; source de financement
+pour le régime.
+Sous le contrôle de Mohamed
+Hamcho ou Hamsho; source de
+financement pour le régime.
+
+Société de travaux publics sous le
+contrôle de Riyad Chaliche et du
+ministère de la défense; source de
+financement pour le régime.

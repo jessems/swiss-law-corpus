@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Verordnung vom 18. Mai 2011 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2011-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110525/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110525-de-pdf-a.pdf"
+version: "2011-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110818/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110818-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 18. Mai 2011 (Stand am 25. Mai 2011)
+vom 18. Mai 2011 (Stand am 18. August 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -399,6 +399,7 @@ Anhang 24
 Natürliche Personen, Unternehmen und
 Organisationen, gegen die sich die Massnahmen nach
 den Artikeln 2 und 4 richten
+A. Natürliche Personen
 Name
 (und ggf. Aliasname)
 
@@ -419,21 +420,22 @@ gegen Demonstranten.
 Mahir (alias Maher)
 Al-Assad
 
-geboren am 11.9.1965 in
-Damaskus;
-Diplomatenpass Nr.
+geboren am 11.9.1965
+in Damaskus;
+Diplomatenpass-Nr.
 D1903
 geboren am 8.12.1967;
-Diplomatenpass Nr. 4138
+Diplomatenpass-Nr. 4138
 
 3.
 
-Ali Mamluk (alias
-Mamlouk)
+Ali Mamluk
+(alias Mamlouk)
 
 4.
 
-Muhammad Ibrahim Al- Sha’ar
+Muhammad
+Ibrahim Al- Sha’ar
 (alias Mohammad
 Ibrahim Al-Chaar)
 Atej (alias Atef,
@@ -441,34 +443,23 @@ Atif) Najib
 
 5.
 
-geboren am 19.2.1946 in
-Damaskus;
-Diplomatenpass Nr. 983
-
 6.
-
-Hafiz Makhluf
-(alias Hafez Makhlouf)
-
-geboren am 2.4.1971 in
-Damaskus;
-Diplomatenpass Nr. 2246
-
-7.
-
-Muhammad Dib
-Zaytun (alias
-Mohammed Dib
-Zeitoun)
-
-geboren am 20.5.1951 in
-Damaskus;
-Diplomatenpass Nr. D 000
-00 13 00
 
 4
 
 8
+
+Hafiz Makhluf
+(alias Hafez
+Makhlouf)
+
+geboren am 19.2.1946
+in Damaskus;
+Diplomatenpass-Nr. 983
+
+geboren am 2.4.1971
+in Damaskus;
+Diplomatenpass-Nr. 2246
 
 Befehlshaber der 4. Panzerdivision
 des Heeres, Mitglied des Zentralkommandos der Baath-Partei, der
@@ -490,14 +481,13 @@ Al-Assad; Beteiligung am gewaltsamen Vorgehen gegen Demonstranten.
 Oberst und Leiter einer Abteilung
 in der Direktion Allgemeine
 Nachrichtengewinnung (Aussenstelle Damaskus); Cousin von
-Präsident Bashar Al-Assad; Vertrauter von Mahir Al-Assad;
+Präsident Bashar Al-Assad;
+Vertrauter von Mahir Al-Assad;
 Beteiligung am gewaltsamen
 Vorgehen gegen Demonstranten.
-Leiter der Direktion für politische
-Sicherheit; Beteiligung am gewaltsamen Vorgehen gegen Demonstranten.
 
-Fassung gemäss Ziff. I der V des EVD vom 24. Mai 2011, in Kraft seit 25. Mai 2011
-(AS 2011 2285).
+Fassung gemäss Ziff. I der V des EVD vom 16. Aug. 2011, in Kraft seit 18. Aug. 2011
+(AS 2011 3807).
 
 946.231.172.7
 
@@ -505,6 +495,26 @@ Massnahmen gegenüber Syrien
 
 Name
 (und ggf. Aliasname)
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+Funktion bzw. Gründe
+
+7.
+
+Muhammad Dib
+Zaytun (alias
+Mohammed Dib
+Zeitoun)
+
+geboren am 20.5.1951 in
+Damaskus;
+Diplomatenpass-Nr.
+D 000 00 13 00
+
+Leiter der Direktion für politische
+Sicherheit; Beteiligung am gewaltsamen Vorgehen gegen Demonstranten.
 
 8.
 
@@ -517,37 +527,34 @@ Rami Makhlouf
 10. Abd Al-Fatah
 Qudsiyah
 
-Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
-Personalausweis-Nr.)
-
-geboren am 10.7.1969 in
-Damaskus;
-Reisepass Nr. 454224
+geboren am 10.7.1969
+in Damaskus;
+Reisepass-Nr. 454224
 
 geboren 1953 in Hama;
-Diplomatenpass Nr.
+Diplomatenpass-Nr.
 D0005788
 
 11. Jamil Hassan
 
 12. Rustum Ghazali
 
-geboren am 3.5.1953 in
-Deraa;
-Diplomatenpass Nr. D 000
-000 887
+geboren am 3.5.1953
+in Deraa;
+Diplomatenpass-Nr.
+D 000 000 887
 
 13. Fawwaz Al-Assad
 
-geboren am 18.6.1962 in
-Kerdala;
-Reisepass Nr. 88238
-geboren am 1.3.1961 in
-Lattakia;
-Reisepass Nr. 86449 und
+geboren am 18.6.1962
+in Kerdala;
+Reisepass-Nr. 88238
+geboren am 1.3.1961
+in Lattakia;
+Reisepass-Nr. 86449 und
 Nr. 842781
-geboren am 15.1.1950 in
-Al- Madehleh, Tartus
+geboren am 15.1.1950
+in Al-Madehleh, Tartus
 
 14. Munzir Al-Assad
 
@@ -560,16 +567,6 @@ geboren 1941
 17. Faruq Al Shar
 
 geboren am 10.12.1938
-
-18. Muhammad Nasif
-Khayrbik
-
-geboren am 10.4.1937
-(oder 20.5.1937) in Hama;
-Diplomatenpass Nr.
-0002250
-
-Funktion bzw. Gründe
 
 Leiter der politischen Sicherheit in
 Banyas; Beteiligung am gewaltsamen Vorgehen gegen Demonstranten in Baida.
@@ -604,38 +601,46 @@ Repression gegen die Zivilbevölkerung.
 Vizepräsident Syriens. Beteiligung
 an der Repression gegen die
 Zivilbevölkerung.
-Vizepräsident Syriens mit Zuständigkeit für Angelegenheiten der
-nationalen Sicherheit. Beteiligung
-an der Repression gegen die
-Zivilbevölkerung.
 
 9
 
 946.231.172.7
 
+Aussenhandel
+
 Name
 (und ggf. Aliasname)
-
-Aussenhandel
 
 Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
 
 Funktion bzw. Gründe
 
+18. Muhammad Nasif
+Khayrbik
+
+geboren am 10.4.1937
+(oder 20.5.1937) in Hama;
+Diplomatenpass-Nr.
+0002250
+
 19. Mohamed Hamcho
 
 geboren am 20.5.1966;
-Reisepass Nr. 002954347
+Reisepass-Nr. 002954347
 
 20. Iyad (alias Eyad)
 Makhlouf
 
-geboren am 21.1.1973 in
-Damaskus;
-Reisepass Nr.
+geboren am 21.1.1973
+in Damaskus;
+Reisepass-Nr.
 N001820740
 
+Vizepräsident Syriens mit Zuständigkeit für Angelegenheiten der
+nationalen Sicherheit. Beteiligung
+an der Repression gegen die
+Zivilbevölkerung.
 Schwager von Mahir Al-Assad;
 Geschäftsmann und lokaler Vertreter mehrerer ausländischer Gesellschaften; finanziert das Regime,
 wodurch die Repression gegen
@@ -648,10 +653,21 @@ Zivilbevölkerung.
 Stabschef der Streitkräfte, verantwortlich für die militärische Beteiligung an der Repression gegen
 friedliche Demonstranten.
 Vizepräsident von SyriaTel und
-Geschäftsführer von Rami Makhloufs US-amerikanischer Firma;
-finanziert das Regime, wodurch
-das gewaltsame Vorgehen gegen
-Demonstranten ermöglicht wird.
+Geschäftsführer von Rami
+Makhloufs US-amerikanischer
+Firma; finanziert das Regime,
+wodurch das gewaltsame Vorgehen
+gegen Demonstranten ermöglicht
+wird.
+Leiter der Schutzeinheit des Präsidenten; Beteiligung am gewaltsamen Vorgehen gegen Demonstranten; Cousin ersten Grades von
+Präsident Bashar Al-Assad.
+Direktor von Military Housing
+Establishment; finanziert das
+Regime; Cousin ersten Grades von
+Präsident Bashar Al-Assad.
+Brigadebefehlshaber. Generalbefehlshaber des Korps der Iranischen Revolutionsgarden, beteiligt
+an der Bereitstellung von Ausrüstungen und Unterstützung für das
+syrische Regime für das gewaltsame Vorgehen gegen Demonstranten in Syrien.
 
 21. Bassam Al Hassan
 
@@ -660,9 +676,181 @@ Demonstranten ermöglicht wird.
 23. Ihab (alias Ehab,
 Iehab) Makhlouf
 
+geboren am 21.1.1973
+in Damaskus;
+Reisepass-Nr.
+N002848852
+
+24. Zoulhima Chaliche
+(Dhu al-Himma
+Shalish)
+
+geboren 1951 oder 1946
+in Kerdaha.
+
+25. Riyad Chaliche
+(Riyad Shalish)
+26. Mohammad Ali
+Jafari (alias Ja’fari,
+Aziz; alias Jafari,
+Ali; alias Jafari,
+Mohammad Ali;
+alias Ja’fari, Mohammad Ali; alias
+Jafari-Najafabadi,
+Mohammad Ali)
+
 10
 
-geboren am 21.1.1973 in
-Damaskus;
-Reisepass Nr.
-N002848852
+geboren am 1.9.1957
+in Yazd, Iran.
+
+946.231.172.7
+
+Massnahmen gegenüber Syrien
+
+Name
+(und ggf. Aliasname)
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+27. Qasem Soleimani
+(alias Qasim Soleimany)
+
+28. Hossein Taeb (alias
+Taeb, Hassan; alias
+Taeb, Hosein; alias
+Taeb, Hossein; alias
+Taeb, Hussayn;
+alias Hojjatoleslam
+Hossein Ta’eb)
+
+geboren 1963 in Teheran,
+Iran.
+
+29. Khalid Qaddur
+30. Ra’if Al-Quwatli
+(alias Ri’af
+Al-Quwatli)
+31. Mohammad Mufleh
+
+32. Tawfiq Younes
+
+33. Mohammed
+Makhlouf
+(alias Abu Rami)
+
+geboren am 19.10.1932
+in Latakia, Syrien
+
+34. Ayman Jabir
+
+geboren in Latakia
+
+35. Ali Habib
+Mahmoud
+
+geboren 1939 in Tartous;
+am 3.6.2009 zum Verteidigungsminister ernannt
+
+Funktion bzw. Gründe
+
+Generalmajor. Befehlshaber des
+Korps der Iranischen Revolutionsgarden (IRGC) – Qods, beteiligt an
+der Bereitstellung von Ausrüstungen und Unterstützung für das
+syrische Regime für das gewaltsame Vorgehen gegen Demonstranten in Syrien.
+Stellvertretender Befehlshaber des
+Korps der iranischen Revolutionsgarden im Bereich Nachrichtendienste, beteiligt an der Bereitstellung von Ausrüstungen und
+Unterstützung für das syrische
+Regime für das gewaltsame Vorgehen gegen Demonstranten in
+Syrien.
+Geschäftspartner von Maher
+Al-Assad; finanziert das Regime.
+Geschäftspartner von Maher
+Al-Assad; finanziert das Regime.
+Leiter des militärischen Abschirmdienstes der Stadt Hama, Beteiligung an der Repression gegen
+Demonstranten.
+Generalmajor. Leiter der Abteilung
+für innere Sicherheit des Nachrichtendienstes, Beteiligung am
+gewaltsamen Vorgehen gegen die
+Zivilbevölkerung.
+Enger Verbündeter und Onkel
+mütterlicherseits von Bashar und
+Mahir al- Assad, Geschäftspartner
+und Vater von Rami, Ihab und Iyad
+Makhlouf.
+Verbündeter des Mahir al-Assad
+bei der Shabiha-Miliz, direkte
+Beteiligung an der Repression und
+am gewaltsamen Vorgehen gegen
+die Zivilbevölkerung und Koordinierung von Gruppen der ShabihaMiliz
+General.Verteidigungsminister,
+verantwortlich für das Verhalten
+und die Einsätze der an der Repression und am gewaltsamen Vorgehen gegen die Zivilbevölkerung
+beteiligten syrischen Streitkräfte.
+
+11
+
+946.231.172.7
+
+Aussenhandel
+
+B. Unternehmen und Organisationen
+Name
+
+1.
+
+Bena Properties
+
+2.
+
+Al Mashreq
+Investment Fund
+(Amif) (alias
+Sunduq Al Mashrek
+Al Istithmari)
+Hamcho International (alias Hamsho
+International
+Group)
+
+3.
+
+4.
+
+12
+
+Military Housing
+Establishment
+(alias Milihouse)
+
+Adresse
+
+Postfach 108, Damaskus
+Tel.: 963 112110059 /
+963 112110043
+Fax: 963 933333149
+Bagdad-Strasse, Postfach
+8254, Damaskus
+Tel.: 963 112316675
+Fax: 963 112318875
+Website:
+www.hamshointl.com
+E-Mail:
+info@hamshointl.com;
+hamshogroup@yahoo.com
+
+Gründe
+
+Kontrolliert von Rami Makhlouf;
+finanziert das Regime.
+Kontrolliert von Rami Makhlouf;
+finanziert das Regime.
+
+Kontrolliert von Mohamed
+Hamcho bzw. Hamsho;
+finanziert das Regime.
+
+Unternehmen für öffentliche
+Arbeiten, kontrolliert von Riyad
+Chaliche und dem Verteidigungsministerium; finanziert das
+Regime.
