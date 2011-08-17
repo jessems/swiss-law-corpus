@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Ordinanza del 18 maggio 2011 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2011-05-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110525/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110525-it-pdf-a.pdf"
+version: "2011-08-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110818/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110818-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-del 18 maggio 2011 (Stato 25 maggio 2011)
+del 18 maggio 2011 (Stato 18 agosto 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -384,8 +384,9 @@ Commercio con l'estero
 Allegato 24
 (art. 2 cpv. 1 e 4 cpv. 1)
 
-Persone fisiche, imprese e organizzazioni
-alle quali si applicano i provvedimenti di cui agli articoli 2 e 4
+Persone fisiche, imprese e organizzazioni alle quali si applicano
+i provvedimenti di cui agli articoli 2 e 4
+A. Persone fisiche
 Nome (ed eventuali
 pseudonimi)
 
@@ -418,13 +419,15 @@ n. 4138
 
 3.
 
-Ali Mamluk (alias
-Mamlouk)
+Ali Mamluk
+(alias Mamlouk)
 
 4.
 
-Muhammad Ibrahim Al-Sha’ar (alias
-Mohammad Ibrahim Al-Chaar)
+Muhammad
+Ibrahim Al-Sha’ar
+(alias Mohammad
+Ibrahim Al-Chaar)
 Atej (alias Atef,
 Atif) Najib
 
@@ -456,14 +459,9 @@ Zaytun (alias
 Mohammed Dib
 Zeitoun)
 
-Nato il 20.5.1951
-a Damasco;
-passaporto diplomatico
-n. D 000 00 13 00
-
-8.
-
-Amjad Al-Abbas
+Nato il 20.5.1951 a Damasco;
+passaporto diplomatico n.
+D 000 00 13 00
 
 4
 
@@ -491,58 +489,36 @@ Directorate Damascus Branch);
 cugino del presidente Bashar
 Al-Assad; persona vicina a Mahir
 al-Assad; coinvolto nella repressione dei manifestanti.
-Capo della direzione della sicurezza politica; coinvolto nella
-repressione dei manifestanti.
-Capo della sicurezza politica a
-Banyas, coinvolto nella repressione
-dei manifestanti a Baida.
+Capo della direzione della sicurezza politica; coinvolto nella repressione dei manifestanti.
 
-Nuovo testo giusta il n. I dell'O del DFE del 24 mag. 2011, in vigore dal 25 mag. 2011
-(RU 2011 2285).
+Nuovo testo giusta il n. I dell'O del DFE del 16 ago. 2011, in vigore dal 18 ago. 2011
+(RU 2011 3807).
 
 946.231.172.7
 
 Provvedimenti nei confronti della Siria
 
-9.
-
 Nome (ed eventuali
 pseudonimi)
+
+8.
+
+Amjad Al-Abbas
+
+9.
+
+Rami Makhlouf
+
+10. Abd Al-Fatah
+Qudsiyah
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
 di passaporto/carta d’identità)
 
-Funzione o motivi
-
-Rami Makhlouf
-
 Nato il 10.7.1969
 a Damasco;
 passaporto n. 454224
-
-Uomo d’affari siriano; associato a
-Mahir Al-Assad; cugino del presidente Bashar Al-Assad; finanzia il
-regime che permette la repressione
-dei manifestanti.
-Capo dell’intelligence militare
-siriana (SMI); coinvolto nella
-repressione della popolazione
-civile.
-Capo dell’intelligence
-dell’aeronautica militare siriana;
-coinvolto nella repressione della
-popolazione civile.
-Capo della sezione dell’intelligence
-militare siriana della zona rurale di
-Damasco; coinvolto nella repressione della popolazione civile.
-Coinvolto nella repressione della
-popolazione civile in quanto
-membro della milizia Shabiha.
-
-10. Abd Al-Fatah
-Qudsiyah
-
 Nato nel 1953 a Hama;
 passaporto diplomatico
 n. D0005788
@@ -560,10 +536,9 @@ n. D 000 000 887
 Nato il 18.6.1962
 a Kerdala;
 passaporto n. 88238
-Nato l’1.3.1961
-a Lattaquié;
-passaporto n. 86449 e
-n. 842781
+Nato l’1.3.1961 a Lattaquié;
+passaporto n. 86449
+e n. 842781
 Nato il 15.1.1950
 a Al-Madehleh, Tartus
 
@@ -591,26 +566,41 @@ passaporto n. 002954347
 
 19. Mohamed Hamcho
 
-20. Iyad (alias Eyad)
-Makhlouf
+Funzione o motivi
 
-Nato il 21.1.1973
-a Damasco;
-passaporto n. N001820740
-
+Capo della sicurezza politica a
+Banyas, coinvolto nella repressione
+dei manifestanti a Baida.
+Uomo d’affari siriano; associato a
+Mahir Al-Assad; cugino del presidente Bashar Al-Assad; finanzia il
+regime che permette la repressione
+dei manifestanti.
+Capo dell’intelligence militare
+siriana (SMI); coinvolto nella
+repressione della popolazione
+civile.
+Capo dell’intelligence
+dell’aeronautica militare siriana;
+coinvolto nella repressione della
+popolazione civile.
+Capo della sezione dell’intelligence
+militare siriana della zona rurale di
+Damasco; coinvolto nella repressione della popolazione civile.
 Coinvolto nella repressione della
 popolazione civile in quanto
 membro della milizia Shabiha.
-Vice capo di stato maggiore per la
-sicurezza e il riconoscimento;
+Coinvolto nella repressione della
+popolazione civile in quanto
+membro della milizia Shabiha.
+Vice capo di stato maggiore per
+la sicurezza e il riconoscimento;
 coinvolto nella repressione della
 popolazione civile.
 Capo dell’Ufficio per la sicurezza
 nazionale siriana; coinvolto nella
 repressione della popolazione
 civile.
-Vicepresidente della Siria;
-coinvolto nella repressione della
+Vicepresidente della Siria; coinvolto nella repressione della
 popolazione civile.
 Vicepresidente aggiunto della Siria
 incaricato della sicurezza nazionale; coinvolto nella repressione
@@ -620,21 +610,31 @@ d’affari e agente locale di varie
 società straniere; finanzia il regime
 che permette la repressione dei
 manifestanti.
-Fratello di Rami Makhlouf e agente
-del GID, coinvolto nella repressione della popolazione civile.
 
 9
 
 946.231.172.7
 
+Commercio con l'estero
+
 Nome (ed eventuali
 pseudonimi)
-
-Commercio con l'estero
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
 di passaporto/carta d’identità)
+
+Funzione o motivi
+
+20. Iyad (alias Eyad)
+Makhlouf
+
+Nato il 21.1.1973
+a Damasco;
+passaporto n. N001820740
+
+Fratello di Rami Makhlouf e agente
+del GID, coinvolto nella repressione della popolazione civile.
 
 21. Bassam Al Hassan
 
@@ -643,13 +643,47 @@ di passaporto/carta d’identità)
 23. Ihab (alias Ehab,
 Iehab) Makhlouf
 
-10
-
 Nato il 21.1.1973
 a Damasco;
 passaporto n. N002848852
 
-Funzione o motivi
+24. Zoulhima Chaliche
+(Dhu al-Himma
+Shalish)
+
+Nato nel 1951 o nel 1946
+a Kerdaha.
+
+25. Riyad Chaliche
+(Riyad Shalish)
+
+26. Mohammad Ali
+Jafari (alias Ja’fari,
+Aziz; alias Jafari,
+Ali; alias Jafari,
+Mohammad Ali;
+alias Ja’fari,
+Mohammad Ali;
+alias JafariNajafabadi,
+Mohammad Ali)
+27. Qasem Soleimani
+(alias Qasim Soleimany)
+
+Nato il 1° settembre 1957
+a Yazd, Iran.
+
+28. Hossein Taeb (alias
+Taeb, Hassan; alias
+Taeb, Hosein; alias
+Taeb, Hossein; alias
+Taeb, Hussayn;
+alias Hojjatoleslam
+Hossein Ta’eb)
+
+Nato nel 1963 a Teheran,
+Iran.
+
+10
 
 Consigliere presidenziale per gli
 affari strategici; coinvolto nella
@@ -663,3 +697,177 @@ curatore temporaneo della società
 statunitense di Rami Makhlouf;
 finanzia il regime che permette la
 repressione dei manifestanti.
+Capo della protezione presidenziale; coinvolto nella repressione
+dei manifestanti; cugino di primo
+grado del presidente Bachar
+Al-Assad.
+Direttore del Military Housing
+Establishment; fonte di finanziamenti per il regime; cugino di
+primo grado del presidente Bachar
+Al-Assad.
+Brigadiere comandante. Comandante generale del Corpo delle
+Guardie rivoluzionarie iraniane,
+coinvolto nella fornitura di attrezzature e sostegno per aiutare la
+repressione delle proteste in Siria
+da parte del regime siriano.
+
+Maggiore generale. Comandante
+del Corpo delle Guardie rivoluzionarie iraniane (IRGC) – Qods.
+Coinvolto nella fornitura di attrezzature e sostegno per aiutare la
+repressione delle proteste in Siria
+da parte del regime siriano.
+Vicecomandante per i servizi di
+informazione del Corpo delle
+Guardie rivoluzionarie iraniane,
+coinvolto nella fornitura di attrezzature e sostegno per aiutare la
+repressione delle proteste in Siria
+da parte del regime siriano.
+
+946.231.172.7
+
+Provvedimenti nei confronti della Siria
+
+Nome (ed eventuali
+pseudonimi)
+
+Informazioni sull’identità
+(data e luogo di nascita, numero
+di passaporto/carta d’identità)
+
+29. Khalid Qaddur
+30. Ra’if Al-Quwatli
+(alias Ri’af
+Al-Quwatli)
+31. Mohammad Mufleh
+
+32. Tawfiq Younes
+
+33. Mohammed
+Makhlouf
+(alias Abu Rami)
+
+Nato il 19.10.1932 a
+Latakia, Siria.
+
+34. Ayman Jabir
+
+Nato a Latakia
+
+35. Ali Habib
+Mahmoud
+
+Nato nel 1939 a Tartus;
+nominato ministro della
+Difesa il 3.6.2009
+
+Funzione o motivi
+
+Socio d’affari di Maher Al-Assad.
+Fonte di finanziamenti per il
+regime.
+Socio d’affari di Maher Al-Assad.
+Fonte di finanziamenti per il
+regime.
+Capo dell’intelligence militare
+siriana della città di Hama,
+coinvolto nella repressione dei
+manifestanti.
+Maggiore generale. Capo del
+dipartimento della sicurezza interna
+della direzione generale
+dell’intelligence; coinvolto nella
+repressione della popolazione
+civile.
+Stretto collaboratore e zio materno
+di Bashar, socio di Mahir al-Assad,
+e padre di Rami, Ihab e Iyad
+Makhlouf.
+Collaboratore di Mahir al-Assad
+nella milizia Shabiha. Direttamente
+coinvolto nella repressione e negli
+atti violenti contro la popolazione
+civile e nel coordinamento dei
+gruppi della milizia Shabiha.
+Generale. Ministro della Difesa.
+Responsabile della condotta e delle
+operazioni delle forze armate
+siriane coinvolte nella repressione e
+negli atti violenti contro la popolazione civile.
+
+B. Imprese e organizzazioni
+Nome
+
+1.
+
+Bena Properties
+
+2.
+
+Al Mashreq
+Investment Fund
+(Amif) (alias
+Sunduq Al Mashrek
+Al Istithmari)
+
+Indirizzo
+
+Casella postale 108,
+Damasco
+Tel.: 963 112110059 /
+963112110043
+Fax: 963 933333149
+
+Motivi
+
+Sotto il controllo di Rami
+Makhlouf; fonte di finanziamenti
+per il regime.
+Sotto il controllo di Rami
+Makhlouf; fonte di finanziamenti
+per il regime.
+
+11
+
+946.231.172.7
+
+Commercio con l'estero
+
+Nome
+
+Indirizzo
+
+Motivi
+
+3.
+
+Hamcho International (alias Hamsho
+International
+Group)
+
+Bagdad Street,
+casella postale 8254,
+Damasco;
+Tel.: 963 112316675
+Fax: 963 112318875
+Sito Internet:
+www.hamshointl. com
+E-mail:
+info@hamshointl.com;
+hamshogroup@yahoo.com
+
+Sotto il controllo di Mohamed
+Hamcho o Hamsho; fonte
+di finanziamenti per il regime.
+
+4.
+
+Military Housing
+Establishment (alias
+Milihouse)
+
+12
+
+Impresa di lavori pubblici sotto
+il controllo di Riyad Chaliche e
+del Ministero della difesa; fonte
+di finanziamenti per il regime.
