@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.4"
 title: "Reglement für die Aufnahme in die Fachmittelschulen"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/131776/de"
+version: "2011-08-22"
+source: "https://www.lexfind.ch/tolv/131779/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23449"
 format: "pdf"
 ---
@@ -28,15 +28,15 @@ oder eine gleichwertige Ausbildung voraus.
 zum Zeitpunkt der Anmeldung die Abteilung A der Sekundarstufe
 besuchen und, sofern bei einem oder mehreren Prüfungsfächern Anforderungsstufen vorgesehen sind, in den Anforderungsstufen I oder
 II unterrichtet werden.
-§ 1 a.
+§ 1a.
 § 2. 1 In die 1. Klasse werden nur Bewerber zugelassen, die nicht Altersgrenze
 vor dem 1. Mai* des Eintrittsjahres das 18. Altersjahr vollenden. Bei
 einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.
 2 In Ausnahmefällen entscheidet die Schulleitung über die Zulassung.
-§ 3. 1 Die ordentlichen Aufnahmeprüfungen finden im 4. Quartal Prüfungstermine
-des Schuljahres statt.
+§ 3. 1 Die ordentlichen Aufnahmeprüfungen finden im 2. Semes- Prüfungstermine
+ter des Schuljahres statt.5
 2 Ausserordentliche Prüfungen können auf jedes Semesterende
-angesetzt werden, wenn besondere Gründe vorliegen (z. B. Wechsel
+angesetzt werden, wenn besondere Gründe vorliegen (z.B. Wechsel
 des Wohnortes).
 § 4. Die Schulen führen die Prüfungen gemeinsam durch. Für Durchführung
 ausserordentliche Prüfungen ist eine Gebühr zu entrichten.
@@ -46,7 +46,7 @@ Ausschluss der
 Öffentlichkeit
 
 * Der Stichtag im Jahr 2000 ist der 1. April.
-1. 4. 10 - 68
+1. 1. 12 - 75
 
 1
 
@@ -57,10 +57,8 @@ Reglement für die Aufnahme in die Fachmittelschulen
 B. Aufnahme in die 1. Klasse
 Anforderungen
 
-§ 6. Für die Anforderungen, die an der Aufnahmeprüfung gestellt
-werden, sind der Lehrplan und die obligatorischen Lehrmittel der
-zürcherischen Sekundarstufe sowie das vom Erziehungsrat erlassene
-Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
+§ 6.5 Für die Anforderungen, die an der Aufnahmeprüfung gestellt
+werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das vom Bildungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
 
 Prüfungsfächer
 
@@ -105,9 +103,9 @@ die Note für Textverständnis und Sprachbetrachtung einfaches Gewicht.
 2 Die Note der mündlichen Prüfung ist das Mittel aus den Noten in
 allen drei Fächern.
 3 Die Fachnoten werden in ganzen, halben oder Viertelnoten ausgedrückt. Setzt sich eine Fachnote aus mehreren Teilfachnoten zusammen, so werden diese ebenfalls in ganzen, halben oder Viertelnoten
-ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel, das
-zwischen zwei Viertelnoten liegt, so wird zur näherliegenden Viertelnote auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der
-Mitte, so ist aufzurunden.
+ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel, das zwischen zwei Viertelnoten liegt, so wird zur näherliegenden Viertelnote
+auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der Mitte, so
+ist aufzurunden.
 
 Mündlich
 Allgemein
@@ -120,10 +118,9 @@ Reglement für die Aufnahme in die Fachmittelschulen
 
 § 11. 1 Für den Entscheid über die Aufnahme werden bei Kandi- Erfahrungsnote
 daten aus einer öffentlichen zürcherischen Sekundarstufe oder einer
-entsprechenden ausserkantonalen öffentlichen Schule Erfahrungsnoten
-in den drei Prüfungsfächern berücksichtigt, wenn die Kandidaten im
-Zeitpunkt der Anmeldung:
-a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen besuchen,
+entsprechenden ausserkantonalen öffentlichen Schule Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt, wenn die Kandidaten im Zeitpunkt der Anmeldung:
+a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen
+besuchen,
 b. die Abteilung A der Sekundarstufe sowie in allen drei Prüfungsfächern Anforderungsstufen und davon mindestens zwei Prüfungsfächer in der Anforderungsstufe I besuchen,
 c. die Abteilung A der Sekundarstufe und in zwei Prüfungsfächern
 Anforderungsstufen und davon mindestens in einem Prüfungsfach
@@ -137,10 +134,10 @@ wenn die Kandidaten das Fach Geometrie besucht haben.
 Zeugnis
 4 Die Eltern sorgen dafür, dass die entsprechende Kantonsschule Einreichungsfrist
 das Zeugnis mit der Anmeldung erhält.
-5 Als Erfahrungsnote gilt das Mittel aus den Noten in Deutsch, Berechnung
-Französisch und Mathematik. Zur Ermittlung der Note im Fach
-Mathematik zählt die Note für Arithmetik/Algebra doppelt, die Note
-für Geometrie einfach.
+5 Als Erfahrungsnote gilt das Mittel aus den Noten in Deutsch, Fran- Berechnung
+zösisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik
+zählt die Note für Arithmetik/Algebra doppelt, die Note für Geometrie
+einfach.
 § 12. 1 Die Aufnahmeprüfung gilt als bestanden, wenn der Durch- Entscheid mit
 schnitt aus der schriftlichen Prüfungsnote und der Erfahrungsnote Erfahrungsnote
 mindestens 4,25 beträgt. Wer den Durchschnitt 4 nicht erreicht, wird
@@ -155,7 +152,7 @@ berücksichtigt werden kann, entscheidet allein das Prüfungsergebnis. Erfahrung
 Eine schriftliche Prüfungsnote von mindestens 4 berechtigt zur Aufnahme, eine schriftliche Prüfungsnote unter 3,5 führt zur Abweisung.
 Alle übrigen Kandidaten haben in allen drei Fächern eine mündliche
 Prüfung abzulegen.
-1. 4. 10 - 68
+1. 1. 12 - 75
 
 3
 
@@ -163,9 +160,8 @@ Prüfung abzulegen.
 
 Reglement für die Aufnahme in die Fachmittelschulen
 
-2 Nach der mündlichen Prüfung werden Kandidaten aufgenommen, bei denen das Mittel aus der schriftlichen und der mündlichen
-Prüfungsnote mindestens 4 ergibt; die übrigen Kandidaten werden
-abgewiesen.
+2 Nach der mündlichen Prüfung werden Kandidaten aufgenommen,
+bei denen das Mittel aus der schriftlichen und der mündlichen Prüfungsnote mindestens 4 ergibt; die übrigen Kandidaten werden abgewiesen.
 
 Berufsmaturitätslehrgänge
 
@@ -175,8 +171,7 @@ erfüllen gleichzeitig die Aufnahmebedingungen für die an Fachmittelschulen gef
 Übertritt aus
 Mittelschulen
 
-§ 14. 1 Schüler kantonalzürcherischer und eidgenössisch anerkannter Maturitätsschulen werden nach Abschluss des reglementarischen
-9. Schuljahres prüfungsfrei aufgenommen, sofern sie an ihrer angestammten Schulabteilung in die folgende Klasse übertreten könnten.
+§ 14. 1 Schüler kantonalzürcherischer und eidgenössisch anerkannter Maturitätsschulen werden nach Abschluss des reglementarischen 9. Schuljahres prüfungsfrei aufgenommen, sofern sie an ihrer angestammten Schulabteilung in die folgende Klasse übertreten könnten.
 2 Schüler kantonalzürcherischer und eidgenössisch anerkannter
 Maturitätsschulen werden nach dem reglementarischen 10. Schuljahr
 prüfungsfrei aufgenommen, wenn sie an ihrer angestammten Schulabteilung noch repetieren könnten.
@@ -185,9 +180,9 @@ prüfungsfrei aufgenommen, wenn sie an ihrer angestammten Schulabteilung noch re
 
 Doppelanmeldung und Nachprüfung
 
-§ 16. Schüler, welche sich sowohl an eine Maturitätsschule als
-auch an eine Fachmittelschule anmelden, legen zuerst die Aufnahmeprüfung an der Maturitätsschule ab. Sie werden, wenn das Prüfungsergebnis mindestens 3,75 (ohne Erfahrungsnote 3,25) beträgt, an der
-Fachmittelschule zu einer Nachprüfung zugelassen.
+§ 16. Schüler, welche sich sowohl an eine Maturitätsschule als auch
+an eine Fachmittelschule anmelden, legen zuerst die Aufnahmeprüfung
+an der Maturitätsschule ab. Sie werden, wenn das Prüfungsergebnis mindestens 3,75 (ohne Erfahrungsnote 3,25) beträgt, an der Fachmittelschule zu einer Nachprüfung zugelassen.
 
 Probezeit
 
@@ -240,7 +235,7 @@ für die Fachmittelschulen die Bedingungen der definitiven Promotion
 erfüllt haben. Die Schulleitung kann in schulspezifischen Fächern eine
 Nachprüfung anordnen.
 
-1. 4. 10 - 68
+1. 1. 12 - 75
 
 5
 
@@ -260,7 +255,10 @@ gemäss Promotionsreglement über die endgültige Aufnahme.
 
 Wiedereintritt
 
-§ 21. Schüler, die ausgetreten sind, haben bei ihrem Wiedereintritt grundsätzlich eine Aufnahmeprüfung nach Anordnung der Schulleitung zu bestehen. Eine allfällige Repetition und allfällige Provisorien werden angerechnet.
+§ 21. Schüler, die ausgetreten sind, haben bei ihrem Wiedereintritt
+grundsätzlich eine Aufnahmeprüfung nach Anordnung der Schulleitung
+zu bestehen. Eine allfällige Repetition und allfällige Provisorien werden
+angerechnet.
 
 E. Besondere Bestimmungen
 Freie
@@ -300,8 +298,10 @@ Inkrafttreten: 1. März 2010.
 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates
 vom 22. April 1986.
 4 LS 413.21.
+5 Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 572; ABl 2011, 1952). In Kraft
+seit 22. August 2011.
 2
 
-1. 4. 10 - 68
+1. 1. 12 - 75
 
 7
