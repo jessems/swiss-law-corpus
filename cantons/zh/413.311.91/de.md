@@ -1,10 +1,10 @@
 ---
 jurisdiction: "ZH"
 number: "413.311.91"
-title: "Verordnung über die Zulassung zu den Berufsvorbereitungsjahren 2009/2010 und 2010/2011 und die Anforderungen an die Lehrpersonen"
+title: "Verordnung über die Zulassung zu den Berufsvorbereitungsjahren 2011/2012 und 2012/2013 und die Anforderungen an die Lehrpersonen"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/132668/de"
+version: "2011-08-22"
+source: "https://www.lexfind.ch/tolv/132669/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23636"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ Verordnung – Zulassung zu den Berufsvorbereitungsjahren
 
 Verordnung
 über die Zulassung zu den Berufsvorbereitungsjahren
-2009/2010 und 2010/2011 und die Anforderungen
-an die Lehrpersonen
-(vom 27. April 2009)1
+2011/2012 und 2012/2013 und die Anforderungen
+an die Lehrpersonen4
+(vom 27. April 2009)1, 2
 Der Bildungsrat,
-gestützt auf § 7 Abs. 1 des Einführungsgesetzes zum Berufsbildungsgesetz vom 14. Januar 2008 (EG BBG)2,
+gestützt auf § 7 Abs. 1 des Einführungsgesetzes zum Berufsbildungsgesetz vom 14. Januar 2008 (EG BBG)3,
 beschliesst:
 
 A. Zulassungsvoraussetzungen
@@ -43,7 +43,7 @@ vorbereitungsjahr zugelassen werden, welche die Voraussetzungen nach
 § 1 nicht erfüllen.
 2 Erfüllt eine Person die Voraussetzungen von § 1 lit. a nicht, ist die
 Genehmigung des Amtes erforderlich.
-1. 7. 09 - 65
+1. 10. 11 - 74
 
 1
 
@@ -82,7 +82,8 @@ für den allgemeinbildenden
 Unterricht
 
 § 5. 1 Lehrpersonen für den allgemeinbildenden Unterricht, die
-im Haupt- oder Nebenamt unterrichten, verfügen über eine Ausbildung, die es ihnen erlaubt, in der Sekundarstufe I zu unterrichten.
+im Haupt- oder Nebenamt unterrichten, verfügen über eine Ausbildung,
+die es ihnen erlaubt, in der Sekundarstufe I zu unterrichten.
 2 Mindestens eine Lehrperson pro Klasse muss zudem über eine
 Zusatzausbildung für den Bereich der Berufswahlvorbereitung verfügen.
 
@@ -101,17 +102,18 @@ Verordnung – Zulassung zu den Berufsvorbereitungsjahren
 413.311.91
 
 C. Inkrafttreten und Geltungsdauer
-§ 7. 1 Diese Verordnung tritt am 1. April 2009 in Kraft.
-Inkrafttreten
-2 Sie gilt bis zum Ende des Schuljahres 2010/2011 (31. August 2011). und
-Geltungsdauer
+§ 7.4 Die Verordnung gilt bis Ende Schuljahr 2012/2013 (31. Au- Geltungsdauer
+gust 2013).
 
 1
-2
 
 OS 64, 247.
-LS 413.31.
+Inkrafttreten: 1. April 2009.
+3 LS 413.31.
+4 Fassung gemäss B vom 28. Februar 2011 (OS 66, 405; ABl 2011, 1530). In Kraft
+seit 22. August 2011.
+2
 
-1. 7. 09 - 65
+1. 10. 11 - 74
 
 3
