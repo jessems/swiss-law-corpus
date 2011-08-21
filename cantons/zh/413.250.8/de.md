@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.8"
 title: "Reglement für die Aufnahme ins schweizerisch-italienische Liceo artistico (Kunstgymnasium) Zürich"
 lang: "de"
-version: "2010-03-01"
-source: "https://zh.odat.ch/cc/413.250.8-068.html"
+version: "2011-08-22"
+source: "https://zh.odat.ch/cc/413.250.8-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23558"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -38,9 +38,9 @@ beschliesst:
 
 ###### § 3 Prüfungstermine
 
-<sup>1</sup> Die ordentlichen Aufnahmeprüfungen finden in der Regel im 4. Quartal des Schuljahres statt.
+<sup>1</sup> Die ordentlichen Aufnahmeprüfungen finden in der Regel im 2. Semester des Schuljahres statt.[^4]
 
-<sup>2</sup> Ausserordentliche Prüfungen können im ersten und zweiten Schuljahr auf das Semesterende angesetzt werden, wenn besondere Gründe vorliegen (z. B. Wechsel des Wohnortes).
+<sup>2</sup> Ausserordentliche Prüfungen können im ersten und zweiten Schuljahr auf das Semesterende angesetzt werden, wenn besondere Gründe vorliegen (z.B. Wechsel des Wohnortes).
 
 ###### § 4 Durchführung
 
@@ -54,7 +54,7 @@ Die Prüfungen sind nicht öffentlich.
 
 ###### § 6 Anforderungen
 
-<sup>1</sup> Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das vom Erziehungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
+<sup>1</sup> Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das vom Bildungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.[^4]
 
 <sup>2</sup> Bei Schülern, die das italienische Schulsystem durchlaufen haben, werden die Vorkenntnisse angemessen berücksichtigt.
 
@@ -206,9 +206,10 @@ Schulleitung oder zuständige Konvente können bei ihren Entscheiden über die A
 
 ###### § 25 Gültigkeit
 
-Das vorliegende Reglement tritt am 1. Januar 1989[^4] in Kraft.
+Das vorliegende Reglement tritt am 1. Januar 1989[^5] in Kraft.
 
 [^1]: OS 65, 96; Begründung siehe ABl 2010, 118.
 [^2]: Inkrafttreten: 1. März 2010.
 [^3]: LS 413.21.
-[^4]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 5. Juli 1988.
+[^4]: Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 575; ABl 2011, 1952). In Kraft seit 22. August 2011.
+[^5]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 5. Juli 1988.
