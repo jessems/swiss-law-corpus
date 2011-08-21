@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.251.1"
 title: "Promotionsreglement für die Gymnasien des Kantons Zürich"
 lang: "de"
-version: "2008-08-18"
-source: "https://zh.odat.ch/cc/413.251.1-062.html"
+version: "2011-08-22"
+source: "https://zh.odat.ch/cc/413.251.1-074.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21854"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -48,9 +48,11 @@ Die Noten für nicht promotionsrelevante Fächer werden im Zeugnis aufgeführt.
 
 # C. Beurteilung der Leistungen
 
-###### § 5 Zeugnis
+###### § 5[^4] Zeugnis
 
-Für jedes Semester der Ausbildung wird den Schülerinnen und Schülern ein Zeugnis über ihre Leistungen ausgestellt.
+<sup>1</sup> Mit Ausnahme der letzten beiden Semester wird für jedes Semester der Ausbildung den Schülerinnen und Schülern ein Zeugnis über ihre Leistungen ausgestellt.
+
+<sup>2</sup> Für die letzten beiden Semester vor den Maturitätsprüfungen wird ein Jahreszeugnis ausgestellt. Im Sinne einer Standortbestimmung wird den Schülerinnen und Schülern auf Ende des Kalenderjahrs eine Zwischenbeurteilung ihrer Leistungen in ganzen und halben Noten mitgeteilt.
 
 ###### § 6 Noten
 
@@ -77,7 +79,7 @@ Die Bedingungen für die definitive Aufnahme bzw. Promotion sind erfüllt, wenn 
 
 ###### § 10 Nichtaufnahme, provisorische Promotion, Nichtpromotion
 
-Schülerinnen und Schüler, welche die Bedingungen für die definitive Aufnahme bzw. Promotion nach § 9 nicht erfüllen, werden am Ende der Probezeit abgewiesen bzw. am Ende einer Zeugnisperiode provisorisch promoviert oder nicht promoviert[^4]. Sie werden nicht promoviert, wenn sie
+Schülerinnen und Schüler, welche die Bedingungen für die definitive Aufnahme bzw. Promotion nach § 9 nicht erfüllen, werden am Ende der Probezeit abgewiesen bzw. am Ende einer Zeugnisperiode provisorisch promoviert oder nicht promoviert[^5]. Sie werden nicht promoviert, wenn sie
 
 - a. sich in den ersten beiden Klassen eines Gymnasiums mit Anschluss an die 6. Klasse der Primarschule (Langgymnasium) befinden und schon einmal provisorisch promoviert wurden oder
 - b. vom 9. Schuljahr an bereits einmal provisorisch promoviert wurden oder
@@ -91,7 +93,7 @@ Eine provisorische Promotion kann letztmals 1 <sup>1</sup>⁄<sub>2</sub> Jahre,
 
 <sup>1</sup> Wer erstmals nicht promoviert wird, wird zu einer Repetition in der nächsttieferen Klassenstufe zugelassen.
 
-<sup>2</sup> Während der ganzen Mittelschulzeit kann nur einmal repetiert werden[^5]. Dies gilt auch, wenn eine Schülerin oder ein Schüler eine Klasse freiwillig wiederholt.
+<sup>2</sup> Während der ganzen Mittelschulzeit kann nur einmal repetiert werden[^6]. Dies gilt auch, wenn eine Schülerin oder ein Schüler eine Klasse freiwillig wiederholt.
 
 <sup>3</sup> Eine Wiederholung im Anschluss an eine nicht bestandene Maturitätsprüfung zählt nicht als Repetition im Sinne von Absatz 2.
 
@@ -113,21 +115,23 @@ Das Überspringen einer Klasse ist in Ausnahmefällen, spätestens zwei Jahre vo
 
 ###### § 16[^3] Rekurs
 
-Entscheide gegen eine provisorische Promotion oder Nichtpromotion unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz[^5] des Kantons Zürich.
+Entscheide gegen eine provisorische Promotion oder Nichtpromotion unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz[^6] des Kantons Zürich.
 
 # G. Schlussbestimmungen[^3]
 
-###### § 17[^3] Inkrafttreten
+###### § 17[^4] Inkrafttreten
 
-Die Änderung des Reglements tritt auf das Schuljahr 2008/ 2009 (18. August 2008) in Kraft.
+Die Änderung des Reglements tritt auf Beginn des Schuljahrs 2011/2012 (22. August 2011) in Kraft.
 
-###### § 18[^6] Übergangsbestimmung
+###### § 18[^4] Übergangsbestimmung
 
-Für Schülerinnen und Schüler, die die Ausbildung vor dem Schuljahr 2008/2009 begonnen haben, gilt weiterhin das Promotionsreglement für die Gymnasien des Kantons Zürich vom 10. März 1998.
+<sup>1</sup> Für Schülerinnen und Schüler, die die Ausbildung vor dem Schuljahr 2008/2009 begonnen haben, gilt mit Ausnahme von § 5 weiterhin das Promotionsreglement für die Gymnasien des Kantons Zürich in der Fassung vom 10. März 1998 . § 5 (Jahreszeugnis im letzten Schuljahr) gilt für alle Schülerinnen und Schüler in der Fassung vom 30. August 2010.
+
+<sup>2</sup> Als Ausbildung im Sinne von Abs. 1 gelten die letzten vier Jahre des gymnasialen Unterrichts. Somit beginnt die Ausbildung mit der 3. Klasse des Langgymnasiums oder der 1. Klasse des Kurzgymnasiums.
 
 [^1]: OS 54, 556.
 [^2]: Vom Erziehungsrat erlassen.
 [^3]: Fassung gemäss Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 445). In Kraft seit 18. August 2008.
-[^4]: Bei einem prüfungsfreien Übertritt aus einem kantonalzürcherischen oder entsprechenden Gymnasium in die 1. Klasse eines Gymnasiums mit Anschluss an die 2. Klasse der Sekundarschule (Kurzgymnasium) werden provisorische Promotionen, Nichtpromotionen und Repetitionen gemäss § 10 und § 12 berücksichtigt. Wer – sofern die Möglichkeit dazu besteht – eine Aufnahmeprüfung ablegt und die Probezeit absolviert, kann ohne Anrechnung früherer Provisorien, Nichtpromotionen und Repetitionen in die 1. Klasse eines Kurzgymnasiums eintreten.
-[^5]: LS 175.2.
-[^6]: Eingefügt durch Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 445). In Kraft seit 18. August 2008.
+[^4]: Fassung gemäss Beschluss des Bildungsrates vom 30. August 2010 (OS 66, 309; ABl 2011, 631). In Kraft seit 22. August 2011.
+[^5]: Bei einem prüfungsfreien Übertritt aus einem kantonalzürcherischen oder entsprechenden Gymnasium in die 1. Klasse eines Gymnasiums mit Anschluss an die 2. Klasse der Sekundarschule (Kurzgymnasium) werden provisorische Promotionen, Nichtpromotionen und Repetitionen gemäss § 10 und § 12 berücksichtigt. Wer – sofern die Möglichkeit dazu besteht – eine Aufnahmeprüfung ablegt und die Probezeit absolviert, kann ohne Anrechnung früherer Provisorien, Nichtpromotionen und Repetitionen in die 1. Klasse eines Kurzgymnasiums eintreten.
+[^6]: LS 175.2.
