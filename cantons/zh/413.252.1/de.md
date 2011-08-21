@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.252.1"
 title: "Reglement für die Maturitätsprüfungen an den Gymnasien des Kantons Zürich"
 lang: "de"
-version: "2008-08-18"
-source: "https://zh.odat.ch/cc/413.252.1-062.html"
+version: "2011-08-22"
+source: "https://zh.odat.ch/cc/413.252.1-074.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21849"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -20,9 +20,9 @@ Reglement für die Maturitätsprüfungen an den Gymnasien des Kantons Zürich
 
 Das vorliegende Reglement beruht auf den Vorschriften des Bundesrates und der EDK über die Anerkennung von gymnasialen Maturitätsausweisen vom 16. Januar/15. Februar 1995 sowie auf den kantonalen Vorgaben zur Maturität vom 4. Juni 1996.
 
-###### § 2 Zeitpunkt der Prüfungen
+###### § 2[^3] Zeitpunkt der Prüfungen
 
-Die Maturitätsprüfungen beginnen grundsätzlich im Juli des letzten Schuljahres und werden im September abgeschlossen[^3]. Einzelne Prüfungen können vorgezogen und frühestens am Ende des zweitletzten Schuljahres durchgeführt werden.
+Die Maturitätsprüfungen beginnen grundsätzlich im Juni des letzten Schuljahres und werden vor den Sommerferien abgeschlossen. Einzelne Prüfungen können vorgezogen und frühestens am Ende des zweitletzten Schuljahres durchgeführt werden.
 
 ###### § 3[^4] Zulassung
 
@@ -58,7 +58,7 @@ Zur Prüfung werden nur Kandidatinnen und Kandidaten zugelassen, die mindestens 
 - 3. Mathematik
 - 4. Schwerpunktfach
 
-<sup>2</sup> Die Fächer 5 und 6 werden von den Schülerinnen und Schülern im Rahmen der an der Schule angebotenen Möglichkeiten gewählt, wobei das Schwerpunktfach oder Teilfächer daraus ausgeschlossen sind. Unter den Fächern 4, 5 und 6 muss eines Biologie oder Chemie oder Physik und eines Geschichte oder Geographie oder Wirtschaft und Recht[^3] enthalten.
+<sup>2</sup> Die Fächer 5 und 6 werden von den Schülerinnen und Schülern im Rahmen der an der Schule angebotenen Möglichkeiten gewählt, wobei das Schwerpunktfach oder Teilfächer daraus ausgeschlossen sind. Unter den Fächern 4, 5 und 6 muss eines Biologie oder Chemie oder Physik und eines Geschichte oder Geographie oder Wirtschaft und Recht[^5] enthalten.
 
 <sup>3</sup> Die Fächer 1, 2, 3 und 4 werden schriftlich und mündlich geprüft; von den Fächern 5 und 6 muss mindestens eines schriftlich geprüft werden. Eine praktische Prüfung in Bildnerischem Gestalten, Musik oder Sport ersetzt den mündlichen oder schriftlichen Teil einer Prüfung.
 
@@ -112,13 +112,13 @@ Die Leistungen in den für die Maturität massgeblichen Fächern werden mit ganz
 
 <sup>1</sup> Die Maturitätsnoten setzen sich aus den Erfahrungsnoten und in Fächern, in denen Prüfungen stattfinden, zusätzlich aus den Prüfungsnoten zusammen. Die Noten werden wie folgt ermittelt:
 
-<sup>2</sup> Erfahrungsnote: In allen Fächern wird eine Erfahrungsnote gebildet. Sie ist das ungerundete Mittel der Zeugnisnoten der letzten beiden Semester, in denen das Fach erteilt wurde. Bei kombinierten Fächern, die zu einem einzigen Maturitätsfach zusammengefasst werden, zählen die einzelnen Fächer zu gleichen Teilen.
+<sup>2</sup> Erfahrungsnote: In allen Fächern wird eine Erfahrungsnote gebildet. Sie ist entweder die Zeugnisnote des letzten Schuljahres oder das ungerundete Mittel der Zeugnisnoten der letzten beiden Semester, in denen das Fach erteilt wurde.[^3]
 
 <sup>3</sup> Die Schulleitung bezeichnet die Semester, deren Zeugnisnoten für die Erfahrungsnote zählen, entsprechend dem Lehrplan der Schule.
 
 <sup>4</sup> Prüfungsnote: Für die schriftlichen und mündlichen Prüfungen werden ganze und halbe Noten erteilt. Als Prüfungsnote wird das ungerundete Mittel aus den beiden Noten bezeichnet; in Fächern mit nur einer Prüfung gilt die erteilte Note als Prüfungsnote.
 
-<sup>5</sup> Maturitätsarbeitsnote: Die Maturitätsnote für die Maturitätsarbeit wird aufgrund der Bewertung des Arbeitsprozesses, der schriftlichen Arbeit und ihrer Präsentation gesetzt. Jeder dieser drei Teilbereiche wird nach der von der Schule festgelegten Gewichtung zu mindestens 25 Prozent bewertet.
+<sup>5</sup> Maturitätsarbeitsnote: Die Maturitätsnote für die Maturitätsarbeit wird aufgrund der Bewertung des Arbeitsprozesses, der schriftlichen Arbeit und ihrer Präsentation gesetzt. Jede dieser drei Teilleistungen wird nach der von der Schule festgelegten Gewichtung zu mindestens 25% in Noten bewertet. Das gewichtete Mittel wird nach der nächsten ganzen oder halben Zahl gerundet und ergibt die Maturitätsarbeitsnote. Wird eine dieser drei Teilleistungen ohne zwingenden Grund nicht oder nicht rechtzeitig erbracht, so wird dies bei der Bewertung der Teilleistung, bis zur Erteilung der Note 1, angemessen berücksichtigt.[^3]
 
 <sup>6</sup> Maturitätsnote: Das Mittel aus Erfahrungs- und Prüfungsnote wird nach der nächsten ganzen oder halben Zahl gerundet. Ist der Bruchteil des Mittels eine Viertelnote, so ist aufzurunden. Die so ermittelte Note ist die Maturitätsnote im betreffenden Fach. In Fächern, in denen keine Prüfung stattfindet, wird die Rundung auf die Maturitätsnote direkt von der Erfahrungsnote aus vorgenommen.
 
@@ -179,23 +179,23 @@ Der Maturitätsausweis kann ausser den Noten für die massgebenden Fächer und f
 
 ###### § 21[^4] Rekurs
 
-Entscheide der Schulleitung oder der Schulkommission unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz[^5] des Kantons Zürich.
+Entscheide der Schulleitung oder der Schulkommission unterliegen dem Rekurs an die Bildungsdirektion. Die Rekursfrist und das Verfahren richten sich nach dem Verwaltungsrechtspflegegesetz[^6] des Kantons Zürich.
 
 # H. Schlussbestimmungen[^4]
 
-###### § 22[^4] Inkrafttreten
+###### § 22[^3] Inkrafttreten
 
-Die Änderung des Reglements tritt auf das Schuljahr 2008/ 2009 (18. August 2008) in Kraft.
+Die Änderung des Reglements tritt auf Beginn des Schuljahrs 2011/2012 (22. August 2011) in Kraft.
 
-###### § 23[^6] Übergangsbestimmungen
+###### § 23[^3] Übergangsbestimmung
 
-Für Schülerinnen und Schüler, die die Ausbildung vor dem Schuljahr 2008/2009 begonnen haben, gilt weiterhin das Reglement für die Maturitätsprüfungen an den Gymnasien des Kantons Zürich vom
+<sup>1</sup> Für Schülerinnen und Schüler, die 2011/2012 nach nicht bestandener Maturitätsprüfung das letzte Schuljahr wiederholen, gilt mit Ausnahme von § 2 und § 14 Abs. 2 Satz 2 weiterhin das Reglement für die Maturitätsprüfungen an den Gymnasien des Kantons Zürich in der Fassung vom 10. März 1998 . § 2 (Zeitpunkt der Prüfungen) sowie § 14 Abs. 2 Satz 2 (Einbezug des Jahreszeugnisses im letzten Schuljahr in die Bildung der Erfahrungsnote) gelten für alle Schülerinnen und Schüler in der Fassung vom 30. August 2010.
 
-10. März 1998.
+<sup>2</sup> Für die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich gilt im Schuljahr 2011/2012 weiterhin das Reglement für die Maturitätsprüfungen an den Gymnasien des Kantons Zürich in der Fassung vom 10. März 1998 . Im Schuljahr 2012/ 2013 gilt letztere Fassung mit den in Abs. 1 genannten Ausnahmen für Schülerinnen und Schüler, die 2012/2013 nach nicht bestandener Maturitätsprüfung das letzte Schuljahr wiederholen.
 
-[^1]: OS 54, 560.
+[^1]: OS 5 4, 560.
 [^2]: Vom Erziehungsrat erlassen.
-[^3]: Dieses Reglement gilt mit den folgenden Abweichungen auch für die Kantonale Maturitätsschule für Erwachsene (KME): –§ 2: an der KME am Ende des letzten Semesters der Ausbildung. –§ 5 Abs. 2: an der KME statt Geschichte, Geographie oder Wirtschaft und Recht auch die Ergänzungsfächer Philosophie und Anwendungen der Mathematik. –§ 19 lit. e: an der KME ohne Sport. –§ 22 Abs. 2: an der KME Reglement für die Maturitätsprüfungen an der Lehramtsabteilung der KME vom 10. August 1982.
+[^3]: Fassung gemäss Beschluss des Bildungsrates vom 30. August 2010 (OS 66, 315; ABl 2011, 631). In Kraft seit 22. August 2011.
 [^4]: Fassung gemäss Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 451). In Kraft seit 18. August 2008.
-[^5]: LS 175.2.
-[^6]: Eingefügt durch Beschluss des Bildungsrates vom 26. Mai 2008 (OS 63, 451). In Kraft seit 18. August 2008.
+[^5]: Dieses Reglement gilt mit den folgenden Abweichungen auch für die Kantonale Maturitätsschule für Erwachsene (KME): –§ 2: an der KME am Ende des letzten Semesters der Ausbildung. –§ 5 Abs. 2: an der KME statt Geschichte, Geographie oder Wirtschaft und Recht auch die Ergänzungsfächer Philosophie und Anwendungen der Mathematik. –§ 19 lit. e: an der KME ohne Sport. –§ 22 Abs. 2: an der KME Reglement für die Maturitätsprüfungen an der Lehramtsabteilung der KME vom 10. August 1982.
+[^6]: LS 175.2.
