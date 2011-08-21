@@ -1,28 +1,28 @@
 ---
 jurisdiction: "ZH"
 number: "413.311.95"
-title: "Reglement über die Abschlussbeurteilung der Berufsvorbereitungsjahre 2009/2010 und 2010/2011"
+title: "Reglement über die Abschlussbeurteilung der Berufsvorbereitungsjahre 2011/2012 und 2012/2013"
 lang: "de"
-version: "2009-08-17"
-source: "https://zh.odat.ch/cc/413.311.95-067.html"
+version: "2011-08-22"
+source: "https://zh.odat.ch/cc/413.311.95-074.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23701"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Reglement über die Abschlussbeurteilung der Berufsvorbereitungsjahre 2009/2010 und 2010/2011
+Reglement über die Abschlussbeurteilung der Berufsvorbereitungsjahre 2011/2012 und 2012/2013[^1]
 
-(vom 28. September 2009)[^1]
+(vom 28. September 2009)[^2][^3]
 
 Der Bildungsrat,
 
-gestützt auf § 7 Abs. 1 lit. c des Einführungsgesetzes zum Berufsbildungsgesetz vom 14. Januar 2008 (EG BBG)[^2],
+gestützt auf § 7 Abs. 1 lit. c des Einführungsgesetzes zum Berufsbildungsgesetz vom 14. Januar 2008 (EG BBG)[^4],
 
 beschliesst:
 
 ###### § 1 Geltungsbereich
 
-Dieses Reglement regelt die Abschlussbeurteilung im Berufsvorbereitungsjahr gemäss § 7 Abs. 1 lit. c EG BBG[^2].
+Dieses Reglement regelt die Abschlussbeurteilung im Berufsvorbereitungsjahr gemäss § 7 Abs. 1 lit. c EG BBG[^4].
 
 ###### § 2 Abschlussbeurteilung
 
@@ -34,7 +34,7 @@ Die Abschlussbeurteilung erfolgt in der Form eines Zeugnisses mit den Teilen:
 
 ###### § 3 Fachliche Kompetenzen
 
-<sup>1</sup> Die Beurteilung der fachlichen Kompetenzen wird mit den Noten 6–1 ausgedrückt: 6 = sehr gut, 5 = gut, 4 = genügend, 3 = ungenügend, 2 = schwach, 1 = sehr schwach. Zur besseren Abstufung der Bewertung über die Leistungen der Schülerinnen und Schüler in den einzelnen Fächern können auch Halbnoten verwendet werden (z. B. 5–6, 4–5). Andere Notenbezeichnungen sind unzulässig.
+<sup>1</sup> Die Beurteilung der fachlichen Kompetenzen wird mit den Noten 6–1 ausgedrückt: 6 = sehr gut, 5 = gut, 4 = genügend, 3 = ungenügend, 2 = schwach, 1 = sehr schwach. Zur besseren Abstufung der Bewertung über die Leistungen der Schülerinnen und Schüler in den einzelnen Fächern können auch Halbnoten verwendet werden (z.B. 5–6, 4–5). Andere Notenbezeichnungen sind unzulässig.
 
 <sup>2</sup> In der Rubrik «Bemerkungen» können die individuellen Lernleistungen zudem in einer offenen Form erfasst werden.
 
@@ -62,11 +62,11 @@ Sofern die Schule einen Nachweis gemäss § 2 lit. c über Kompetenzen in den Le
 
 Die Schule stellt zweimal jährlich ein Zeugnis aus, auf Ende des ersten Semesters und auf Ende des Berufsvorbereitungsjahrs.
 
-###### § 8 Inkraftsetzung
+###### § 8[^1] Geltungsdauer
 
-<sup>1</sup> Dieses Reglement tritt rückwirkend auf Beginn des Schuljahres 2009/2010 (17. August 2009) in Kraft.
+Dieses Reglement gilt bis Ende Schuljahr 2012/2013 (31. August 2013).
 
-<sup>2</sup> Es gilt bis Ende Schuljahr 2010/2011 (21. August 2011).
-
-[^1]: OS 64, 629; Begründung siehe ABl 2009, 2139.
-[^2]: LS 413.31.
+[^1]: Fassung gemäss B vom 28. Februar 2011 (OS 66, 406; ABl 2011, 1530). In Kraft seit 22. August 2011.
+[^2]: OS 64, 629; Begründung siehe ABl 2009, 2139.
+[^3]: Inkrafttreten: 17. August 2009.
+[^4]: LS 413.31.
