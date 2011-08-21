@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.51"
 title: "Reglement für die Aufnahme in die Pilotklassen der Informatikmittelschulen (IMS) an Handelsmittelschulen des Kantons Zürich"
 lang: "de"
-version: "2010-03-01"
-source: "https://zh.odat.ch/cc/413.250.51-068.html"
+version: "2011-08-22"
+source: "https://zh.odat.ch/cc/413.250.51-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23336"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -12,11 +12,11 @@ license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 
 Reglement für die Aufnahme in die Pilotklassen der Informatikmittelschulen (IMS) an Handelsmittelschulen des Kantons Zürich
 
-(vom 13. Januar 2010)[^1][^2]
+(vom 13. Januar 2010)<sup>1,</sup>[^1]
 
 Der Regierungsrat,
 
-gestützt auf § 14 des Mittelschulgesetzes vom 13. Juni 1999[^3],
+gestützt auf § 14 des Mittelschulgesetzes vom 13. Juni 1999[^2],
 
 beschliesst:
 
@@ -62,9 +62,9 @@ Mit der Anmeldung oder bis zu einem von der Schulleitung festgelegten Zeitpunkt 
 
 Die Schulleitung entscheidet aufgrund des Eignungstests über die Zulassung zur Aufnahmeprüfung.
 
-###### § 7 Prüfungstermine
+###### § 7[^3] Prüfungstermine
 
-Die Aufnahmeprüfung findet am Ende des 1. Quartals oder im 2. Quartal des Schuljahres statt.
+Die Aufnahmeprüfung findet im 2. Semester des Schuljahres statt.
 
 ###### § 8 Durchführung
 
@@ -74,9 +74,9 @@ Die Durchführung der Prüfung obliegt der Schulleitung.
 
 Die Prüfung ist nicht öffentlich.
 
-###### § 10 Anforderungen
+###### § 10[^3] Anforderungen
 
-Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
+Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das vom Bildungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
 
 ###### § 11 Prüfungsfächer
 
@@ -178,7 +178,8 @@ Eine Aufnahme in höhere Klassen oder im Laufe der 1. Klasse ist grundsätzlich 
 
 Dieses Reglement tritt sofort in Kraft[^4].
 
-[^1]: OS 65, 95; Begründung siehe ABl 2010, 118.
-[^2]: Inkrafttreten: 1. März 2010.
-[^3]: LS 413.21.
+[^1]: Inkrafttreten: 1. März 2010.
+[^2]: LS 413.21.
+[^3]: Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 574; ABl 2011, 1952). In Kraft seit 22. August 2011.
 [^4]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Bildungsrates vom 7. März 2000.
+[^5]: OS 65, 95; Begründung siehe ABl 2010, 118.
