@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.8"
 title: "Reglement für die Aufnahme ins schweizerisch-italienische Liceo artistico (Kunstgymnasium) Zürich"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/132266/de"
+version: "2011-08-22"
+source: "https://www.lexfind.ch/tolv/132268/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23558"
 format: "pdf"
 ---
@@ -35,14 +35,14 @@ vor dem 1. Mai des Eintrittsjahres das 17. Altersjahr vollenden. Bei
 einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.
 2 In Ausnahmefällen entscheidet die Schulleitung über die Zulassung.
 § 3. 1 Die ordentlichen Aufnahmeprüfungen finden in der Regel Prüfungstermine
-im 4. Quartal des Schuljahres statt.
+im 2. Semester des Schuljahres statt.5
 2 Ausserordentliche Prüfungen können im ersten und zweiten Schuljahr auf das Semesterende angesetzt werden, wenn besondere Gründe
 vorliegen (z. B. Wechsel des Wohnortes).
 § 4. Die Durchführung der Prüfungen obliegt der Schulleitung Durchführung
 des Liceo artistico. Für ausserordentliche Prüfungen ist eine Gebühr
 zu entrichten.
 
-1. 4. 10 - 68
+1. 1. 12 - 75
 
 1
 
@@ -59,9 +59,7 @@ B. Aufnahme in die 1. Klasse
 Anforderungen
 
 § 6. 1 Für die Anforderungen, die an der Aufnahmeprüfung gestellt
-werden, sind der Lehrplan und die obligatorischen Lehrmittel der
-zürcherischen Sekundarstufe sowie das vom Erziehungsrat erlassene
-Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
+werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das vom Bildungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.5
 2 Bei Schülern, die das italienische Schulsystem durchlaufen haben,
 werden die Vorkenntnisse angemessen berücksichtigt.
 3 An die gestalterischen Fähigkeiten der Kandidaten werden besondere Anforderungen gestellt.
@@ -109,14 +107,14 @@ Aufnahme ins schweizerisch-italienische Liceo artistico – R
 § 9. 1 Für die Eignungsabklärung in den gestalterischen Fächern Gestalterische
 hat der Kandidat eine vierstündige Prüfung abzulegen und Beispiele Eignungsabklärung
 seiner gestalterischen Arbeiten einzureichen.
-2 Die Prüfungsaufgaben werden durch die Lehrer der gestalterischen Fächer gestellt. Die mit der Prüfung betrauten Lehrer stellen
-die Bewertungsrichtlinien auf und bewerten die Leistungen.
+2 Die Prüfungsaufgaben werden durch die Lehrer der gestalterischen Fächer gestellt. Die mit der Prüfung betrauten Lehrer stellen die
+Bewertungsrichtlinien auf und bewerten die Leistungen.
 § 10. 1 Die mündliche Prüfung umfasst die Fächer Deutsch, Fran- Mündliche
 zösisch und Mathematik. Für Absolventen der italienischen scuola Prüfung
 media umfasst die mündliche Prüfung die Fächer Deutsch, Italienisch
 und Mathematik. Sie dauert pro Fach und Schüler etwa 15 Minuten.
-2 Die mündliche Prüfung wird in jedem Fach von einem Mittelschullehrer und einem Sekundarlehrer gemeinsam abgenommen;
-Kandidaten der italienischen scuola media werden von einem Mittelschullehrer und von einer mit dem italienischen Schulsystem vertrauten Fachperson geprüft.
+2 Die mündliche Prüfung wird in jedem Fach von einem Mittelschullehrer und einem Sekundarlehrer gemeinsam abgenommen; Kandidaten der italienischen scuola media werden von einem Mittelschullehrer und von einer mit dem italienischen Schulsystem vertrauten
+Fachperson geprüft.
 § 11. 1 Die schriftliche Prüfungsnote ist das Mittel aus den Noten Prüfungsnote
 in Deutsch, Französisch und Mathematik (für Absolventen der italie- Schriftlich
 nischen scuola media: Deutsch, Italienisch und Mathematik). Zur Ermittlung der Note im Fach Deutsch hat die Note für den verfassten
@@ -133,10 +131,11 @@ ist aufzurunden.
 daten aus der 2. oder 3. Klasse einer öffentlichen zürcherischen Sekundarstufe oder einer entsprechenden ausserkantonalen öffentlichen
 Schule Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt,
 wenn die Kandidaten im Zeitpunkt der Anmeldung:
-a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen besuchen,
+a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen
+besuchen,
 b. die Abteilung A der Sekundarstufe sowie in allen drei Prüfungsfächern Anforderungsstufen und davon mindestens zwei Prüfungsfächer in der Anforderungsstufe I besuchen,
 
-1. 4. 10 - 68
+1. 1. 12 - 75
 
 3
 
@@ -159,9 +158,9 @@ besucht haben.
 3 Massgebend ist das letzte reguläre Zeugnis.
 4 Die Eltern sorgen dafür, dass das Liceo artistico das Zeugnis mit
 der Anmeldung erhält.
-5 Als Erfahrungsnote gilt das Mittel aus den Noten in Deutsch,
-Französisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik zählt die Note für Arithmetik/Algebra doppelt, die Note für
-Geometrie einfach.
+5 Als Erfahrungsnote gilt das Mittel aus den Noten in Deutsch, Französisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik
+zählt die Note für Arithmetik/Algebra doppelt, die Note für Geometrie
+einfach.
 § 13.
 
 Entscheid mit
@@ -171,9 +170,8 @@ Erfahrungsnote
 mindestens 4,25 beträgt. Wer den Durchschnitt 4 nicht erreicht, wird
 abgewiesen. Die übrigen Kandidaten haben die mündliche Prüfung
 abzulegen.
-2 Nach der mündlichen Prüfung gilt die Aufnahmeprüfung als bestanden, wenn der Durchschnitt aus der Prüfungsnote (Mittel aus der
-schriftlichen und der mündlichen Prüfungsnote) und der Erfahrungsnote mindestens 4,25 ergibt. Kandidaten, die diesen Durchschnitt nicht
-erreichen, werden abgewiesen.
+2 Nach der mündlichen Prüfung gilt die Aufnahmeprüfung als bestanden, wenn der Durchschnitt aus der Prüfungsnote (Mittel aus der schriftlichen und der mündlichen Prüfungsnote) und der Erfahrungsnote mindestens 4,25 ergibt. Kandidaten, die diesen Durchschnitt nicht erreichen,
+werden abgewiesen.
 
 Entscheid ohne
 Erfahrungsnote
@@ -181,7 +179,8 @@ Erfahrungsnote
 § 15. 1 Bei Kandidaten, deren Erfahrungsnote gemäss § 12 nicht
 berücksichtigt werden kann, entscheidet allein das Prüfungsergebnis.
 Eine schriftliche Prüfungsnote von mindestens 4 ist Voraussetzung zur
-Aufnahme, eine schriftliche Prüfungsnote unter 3,5 führt zur Abweisung. Alle übrigen Kandidaten haben die mündliche Prüfung abzulegen.
+Aufnahme, eine schriftliche Prüfungsnote unter 3,5 führt zur Abweisung.
+Alle übrigen Kandidaten haben die mündliche Prüfung abzulegen.
 2 Bei Schülern, welche staatlich anerkannte italienische Schulen
 durchlaufen haben, wird die in Worten ausgedrückte Qualifikation des
 letzten Zeugnisses angemessen berücksichtigt.
@@ -189,6 +188,7 @@ letzten Zeugnisses angemessen berücksichtigt.
 werden, bei denen das Mittel aus der schriftlichen und der mündlichen
 Prüfungsnote mindestens 4 ergibt; die übrigen Kandidaten werden
 abgewiesen.
+
 4
 
 Aufnahme ins schweizerisch-italienische Liceo artistico – R
@@ -210,7 +210,8 @@ sich einer Eignungsabklärung in den gestalterischen Fächern zu unterziehen.
 Fächern und nach Massgabe der verfügbaren Plätze.
 2 Für Schüler, welche die Anforderungen gemäss § 14, 15 oder 16
 erfüllen, besteht kein Anspruch auf Aufnahme. Sie sind jedoch berechtigt, in eine andere kantonale Mittelschule des gestuften Bildungsganges einzutreten.
-3 Schüler, die keine Aufnahmeprüfung in Französisch abgelegt haben, haben keinen Anspruch auf Eintritt in eine andere kantonale Mittelschule.
+3 Schüler, die keine Aufnahmeprüfung in Französisch abgelegt haben,
+haben keinen Anspruch auf Eintritt in eine andere kantonale Mittelschule.
 § 18. 1 Die Aufnahme in die 1. Klasse erfolgt auf eine Probezeit. Probezeit
 Diese umfasst das gesamte erste Semester. Nach ihrem Ablauf entscheidet der Klassenkonvent gemäss Promotionsreglement über die
 endgültige Aufnahme. Die Probezeit kann in besonderen Fällen bis
@@ -222,7 +223,7 @@ prüfungsfrei wieder in die Probezeit aufgenommen, sofern sie die Altersgrenze g
 Probezeit nur im unmittelbar folgenden Schuljahr und nur sofern freie
 Plätze vorhanden sind.
 
-1. 4. 10 - 68
+1. 1. 12 - 75
 
 5
 
@@ -299,8 +300,10 @@ Inkrafttreten: 1. März 2010.
 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates
 vom 5. Juli 1988.
 4 LS 413.21.
+5 Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 575; ABl 2011, 1952). In Kraft
+seit 22. August 2011.
 2
 
-1. 4. 10 - 68
+1. 1. 12 - 75
 
 7
