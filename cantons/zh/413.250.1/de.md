@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.1"
 title: "Reglement für die Aufnahme in die Gymnasien mit Anschluss an die 6. Klasse der Primarschule"
 lang: "de"
-version: "2010-03-01"
-source: "https://zh.odat.ch/cc/413.250.1-068.html"
+version: "2011-08-22"
+source: "https://zh.odat.ch/cc/413.250.1-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22795"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -42,9 +42,9 @@ Der Eintritt in die 1. Klasse ist aus der 6. Klasse der zürcherischen Primarsch
 
 ###### § 3 Prüfungstermine
 
-<sup>1</sup> Die ordentlichen Aufnahmeprüfungen finden im 4. Quartal des Schuljahres statt.
+<sup>1</sup> Die ordentlichen Aufnahmeprüfungen finden im 2. Semester des Schuljahres statt.[^4]
 
-<sup>2</sup> Ausserordentliche Prüfungen können auf jedes Semesterende angesetzt werden, wenn besondere Gründe vorliegen (z. B. Wechsel des Wohnortes).
+<sup>2</sup> Ausserordentliche Prüfungen können auf jedes Semesterende angesetzt werden, wenn besondere Gründe vorliegen (z.B. Wechsel des Wohnortes).
 
 ###### § 4 Durchführung
 
@@ -56,9 +56,9 @@ Die Prüfungen sind nicht öffentlich.
 
 # B. Aufnahme in die 1. Klasse
 
-###### § 6 Anforderungen
+###### § 6[^4] Anforderungen
 
-Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Primarschule sowie das vom Erziehungsrat erlassene Anschlussprogramm für den Übertritt von der Primarschule an zürcherische Mittelschulen massgebend.
+Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Primarstufe sowie das vom Bildungsrat erlassene Anschlussprogramm für den Übertritt von der Primarstufe an zürcherische Mittelschulen massgebend.
 
 ###### § 7 Prüfungsfächer
 
@@ -99,7 +99,7 @@ Die mündliche Prüfungsnote ist das Mittel aus den Noten in beiden Fächern.
 
 <sup>1</sup> Für den Entscheid über die Aufnahme wird bei Kandidaten aus öffentlichen zürcherischen oder entsprechenden ausserkantonalen öffentlichen Schulen, die im Zeitpunkt der Anmeldung die 6. Klasse der Primarschule besuchen, die Erfahrungsnote mitberücksichtigt.
 
-<sup>2</sup> Bei Kandidaten aus der 5. Klasse der Primarschule, die gemäss § 1 a. zur Aufnahmeprüfung zugelassen werden, wird für den Entscheid über die Aufnahme die Erfahrungsnote nicht berücksichtigt.
+<sup>2</sup> Bei Kandidaten aus der 5. Klasse der Primarschule, die gemäss § 1a zur Aufnahmeprüfung zugelassen werden, wird für den Entscheid über die Aufnahme die Erfahrungsnote nicht berücksichtigt.
 
 <sup>3</sup>
 
@@ -179,7 +179,7 @@ Die Schulleitung ist berechtigt, Schüler in besonderen Fällen ohne Prüfung f�
 
 ###### § 23 Gültigkeit
 
-Das vorliegende Reglement tritt auf den 1. Januar 1986[^4] in Kraft und ersetzt das Reglement für die Aufnahme in die Gymnasialabteilungen I der Kantonsschulen vom 6. November 1973.
+Das vorliegende Reglement tritt auf den 1. Januar 1986[^5] in Kraft und ersetzt das Reglement für die Aufnahme in die Gymnasialabteilungen I der Kantonsschulen vom 6. November 1973.
 
 # Übergangsbestimmung zur Änderung vom 6. Juli 2005
 
@@ -191,10 +191,11 @@ Schüler, die im Schuljahr 2004/05 die Probezeit nicht bestanden haben, werden i
 
 (OS 63, 438)
 
-Die am 28. Mai 2008 beschlossene Änderung[^5] von § 1 gilt nicht für diejenigen Schülerinnen und Schüler, die im Schuljahr 2007/08 die 6. Klasse der Primarschule besucht haben.
+Die am 28. Mai 2008 beschlossene Änderung[^6] von § 1 gilt nicht für diejenigen Schülerinnen und Schüler, die im Schuljahr 2007/08 die 6. Klasse der Primarschule besucht haben.
 
 [^1]: OS 65, 90; Begründung siehe ABl 2010, 118.
 [^2]: Inkrafttreten: 1. März 2010.
 [^3]: LS 413.21.
-[^4]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 23. Juli 1985.
-[^5]: OS 63, 279.
+[^4]: Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 569; ABl 2011, 1952). In Kraft seit 22. August 2011.
+[^5]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 23. Juli 1985.
+[^6]: OS 63, 279.
