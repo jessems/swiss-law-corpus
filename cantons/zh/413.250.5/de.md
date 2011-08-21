@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.5"
 title: "Reglement für die Aufnahme in die kantonalen Handelsmittelschulen"
 lang: "de"
-version: "2010-03-01"
-source: "https://zh.odat.ch/cc/413.250.5-068.html"
+version: "2011-08-22"
+source: "https://zh.odat.ch/cc/413.250.5-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23332"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -38,9 +38,9 @@ beschliesst:
 
 ###### § 3 Prüfungstermine
 
-<sup>1</sup> Die ordentlichen Aufnahmeprüfungen finden im 4. Quartal des Schuljahres statt.
+<sup>1</sup> Die ordentlichen Aufnahmeprüfungen finden im 2. Semester des Schuljahres statt.[^4]
 
-<sup>2</sup> Ausserordentliche Prüfungen können auf jedes Semesterende angesetzt werden, wenn besondere Gründe vorliegen (z. B. Wechsel des Wohnortes).
+<sup>2</sup> Ausserordentliche Prüfungen können auf jedes Semesterende angesetzt werden, wenn besondere Gründe vorliegen (z.B. Wechsel des Wohnortes).
 
 ###### § 4 Durchführung
 
@@ -52,9 +52,9 @@ Die Prüfungen sind nicht öffentlich.
 
 # B. Aufnahme in die 1. Klasse
 
-###### § 6 Anforderungen
+###### § 6[^4] Anforderungen
 
-Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das vom Erziehungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
+Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das vom Bildungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
 
 ###### § 7 Prüfungsfächer
 
@@ -186,9 +186,10 @@ Die Schulleitung ist berechtigt, Schüler in besonderen Fällen ohne Prüfung f�
 
 ###### § 25 Gültigkeit
 
-Dieses Reglement tritt sofort in Kraft[^4]. Es ersetzt das Reglement für die Aufnahme in die Handelsmittelschulen der Kantonsschulen Enge und Hottingen Zürich mit Anschluss an die 2. Klasse der Sekundarschule vom 22. April 1986 und das Reglement für die Aufnahme in die Handelsmittelschulen der Kantonsschulen Büelrain Winterthur und Zürcher Oberland Wetzikon mit Anschluss an die 3. Klasse der Sekundarschule vom 22. April 1986. Es gilt für den Ausbildungsgang mit Berufsmaturität.
+Dieses Reglement tritt sofort in Kraft[^5]. Es ersetzt das Reglement für die Aufnahme in die Handelsmittelschulen der Kantonsschulen Enge und Hottingen Zürich mit Anschluss an die 2. Klasse der Sekundarschule vom 22. April 1986 und das Reglement für die Aufnahme in die Handelsmittelschulen der Kantonsschulen Büelrain Winterthur und Zürcher Oberland Wetzikon mit Anschluss an die 3.Klasse der Sekundarschule vom 22. April 1986. Es gilt für den Ausbildungsgang mit Berufsmaturität.
 
 [^1]: OS 65, 94; Begründung siehe ABl 2010, 118.
 [^2]: Inkrafttreten: 1. März 2010.
 [^3]: LS 413.21.
-[^4]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 10. Januar 1995.
+[^4]: Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 573; ABl 2011, 1952). In Kraft seit 22. August 2011.
+[^5]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 10. Januar 1995.
