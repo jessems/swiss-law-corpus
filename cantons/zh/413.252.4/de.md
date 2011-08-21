@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.252.4"
 title: "Prüfungsreglement für die Fachmittelschulen des Kantons Zürich"
 lang: "de"
-version: "2007-08-20"
-source: "https://zh.odat.ch/cc/413.252.4-058.html"
+version: "2011-08-22"
+source: "https://zh.odat.ch/cc/413.252.4-074.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23473"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,18 +16,16 @@ Prüfungsreglement für die Fachmittelschulen des Kantons Zürich
 
 Der Bildungsrat beschliesst:
 
-###### § 1 Gegenstand
+###### § 1[^2] Gegenstand
 
 Dieses Reglement regelt die Abschlüsse an den Fachmittelschulen. Diese sind:
 
-- a. der Fachmittelschulausweis,
-- b. die Fachmaturität und
-- c. für das Profil Gesundheit das Eidgenössische Fähigkeitszeugnis Fachangestellte/r Gesundheit sowie
-- d. die Berufsmaturität in gesundheitlicher und sozialer Richtung.
+- a. der Fachmittelschulausweis und
+- b. die Fachmaturität.
 
 # A. Fachmittelschulausweis
 
-###### § 2 Massgebende Fächer
+###### § 2[^2] Massgebende Fächer
 
 <sup>1</sup> Der Abschluss mit Fachmittelschulausweis umfasst die Noten der selbstständigen Arbeit und folgender Fächer:
 
@@ -35,10 +33,10 @@ Dieses Reglement regelt die Abschlüsse an den Fachmittelschulen. Diese sind:
 - b. Französisch,
 - c. Englisch,
 - d. Mathematik,
-- e. je ein Fach oder integriertes Fach aus den Lernbereichen Naturwissenschaften, Sozialwissenschaften sowie musische Aktivitäten und
+- e. drei Fächer oder integrierte Fächer aus den Lernbereichen Naturwissenschaften, Sozialwissenschaften oder musische Aktivitäten und
 - f. ein berufsfeldbezogenes Fach gemäss gewähltem Berufsfeld, welches nicht identisch ist mit den Fächern gemäss lit. a–e.
 
-<sup>2</sup> Die Schulleitung orientiert die Schülerinnen und Schüler bei der Profilwahl über die Möglichkeiten, die massgebenden Fächer zu wählen.
+<sup>2</sup> Die Schulleitung legt für jedes angebotene Profil die für den Abschluss massgebenden Fächer fest.
 
 ###### § 3 Noten
 
@@ -91,10 +89,11 @@ Eine schriftliche Prüfung dauert zwei bis vier Stunden, eine mündliche durchsc
 
 ###### § 12 Ermittlung der Noten
 
-Die Noten werden wie folgt ermittelt:
+Die Noten werden wie folgt ermittelt:[^2]
 
-- Die Erfahrungsnote ergibt sich aus dem arithmetischen Mittel der letzten beiden Zeugnisnoten. In den Fächern, in denen Prüfungen abgelegt werden, entspricht die Note dem arithmetischen Mittel aus Erfahrungsnote und Prüfungsnote. Sie wird auf eine Dezimalstelle gerundet.
-- Für die schriftlichen und mündlichen Prüfungen werden ganze und halbe Noten erteilt. Als Prüfungsnote gilt das arithmetische Mittel aus den beiden Noten. In Fächern mit einer schriftlichen, praktischen und einer mündlichen Prüfung gilt das arithmetische Mittel der Noten als Prüfungsnote. Sie wird auf eine Dezimalstelle gerundet.
+- In den Fächern, in denen Prüfungen abgelegt werden, entspricht die Note dem arithmetischen Mittel aus Erfahrungsnote und Prüfungsnote. Sie wird auf ganze und halbe Noten gerundet. In den Fächern, in denen keine Prüfungen abgelegt werden, entspricht die Note der auf ganze und halbe Noten gerundeten Erfahrungsnote.
+- In allen für das Abschlusszeugnis zählenden Fächern wird eine Erfahrungsnote gebildet. Sie ist entweder die Zeugnisnote des letzten Schuljahres oder das ungerundete Mittel der Zeugnisnoten der beiden letzten Semester, in denen das Fach unterrichtet wurde.
+- Für die schriftlichen und mündlichen Prüfungen werden ganze und halbe Noten erteilt. Als Prüfungsnote gilt das ungerundete arithmetische Mittel aus den beiden Noten. In Fächern mit einer schriftlichen, einer praktischen und einer mündlichen Prüfung gilt das ungerundete arithmetische Mittel der Noten als Prüfungsnote.
 
 ###### § 13 Bedingungen für die Erteilung des Fachmittelschulausweises
 
@@ -176,47 +175,21 @@ Das Fachmaturitätszeugnis umfasst:
 - i. die Unterschrift der zuständigen kantonalen Behörde und der Rektorin oder des Rektors der Schule sowie
 - j. den Ort und das Datum der Ausstellung.
 
-# C. Eidgenössisches Fähigkeitszeugnis Fachangestellte/r Gesundheit und Berufsmaturität in gesundheitlicher und sozialer Richtung
+§§ 24–27.[^3]
 
-###### § 24 Profil Gesundheit
-
-In Abweichung zu den §§ 18–23 und unter den Voraussetzungen von §§ 25 und 26 erlangen die Schülerinnen und Schüler, die das Profil Gesundheit mit dem Fachmittelschulausweis abgeschlossen haben, nach dem vierten Ausbildungsjahr das Eidgenössische Fähigkeitszeugnis Fachangestellte/r Gesundheit und die Berufsmaturität in gesundheitlicher und sozialer Richtung.
-
-###### § 25 Eidgenössisches Fähigkeitszeugnis
-
-Das Qualifikationsverfahren zur Erlangung des Eidgenössischen Fähigkeitszeugnisses Fachangestellte/r Gesundheit richtet sich nach der Bildungsverordnung Fachangestellte/r Gesundheit vom Schweizerischen Roten Kreuz vom 6. Juni 2002 und nach den kantonalen Vollzugsbestimmungen zum Bundesgesetz über die Berufsbildung vom 13. Dezember 2002[^2].
-
-###### § 26 Berufsmaturität in gesundheitlicher und sozialer Richtung
-
-<sup>1</sup> Die Prüfungsfächer für den allgemein bildenden Teil der Berufsmaturität in gesundheitlicher und sozialer Richtung entsprechen den Prüfungsfächern gemäss § 4 zur Erlangung des Fachmittelschulausweises beim Profil Gesundheit.
-
-<sup>2</sup> Die Berufsmaturität in gesundheitlicher und sozialer Richtung erhält, wer das Eidgenössische Fähigkeitszeugnis Fachangestellte/r Gesundheit und den Fachmittelschulausweis beim Profil Gesundheit erlangt hat. In Abweichung zu § 13 lit. b dürfen bei den Prüfungen zur Erlangung des Fachmittelschulausweises jedoch höchstens zwei Fachnoten ungenügend sein.
-
-###### § 27 Inhalt des Berufsmaturitätszeugnisses
-
-Das Berufsmaturitätszeugnis enthält:
-
-- a. die Hauptaufschrift: «Kanton Zürich»,
-- b. den Namen der Schule, die es ausstellt,
-- c. den Namen, Vornamen, Bürgerort (für Ausländerinnen und Ausländer Staatsangehörigkeit und Geburtsort) und das Geburtsdatum der Inhaberin bzw. des Inhabers,
-- d. den Vermerk «vom Bund anerkanntes Berufsmaturitätszeugnis»,
-- e. die Noten der Prüfungsfächer,
-- f. die Noten der beruflichen Praxis und Berufskenntnisse,
-- g. die Unterschrift der zuständigen kantonalen Behörde und der Rektorin bzw. des Rektors der Schule sowie
-- h. den Ort und das Datum der Ausstellung.
-
-# D. Rechtsmittel
+# C. Rechtsmittel[^2]
 
 ###### § 28 Rekurs
 
-Der Rechtsmittelweg richtet sich nach § 39 Abs. 1 des Mittelschulgesetzes vom 13. Juni 1999[^3].
+Der Rechtsmittelweg richtet sich nach § 39 Abs. 1 des Mittelschulgesetzes vom 13. Juni 1999[^4].
 
-# E. Schlussbestimmung
+# D. Schlussbestimmung[^2]
 
-###### § 29 Inkrafttreten
+###### § 29
 
 Dieses Reglement tritt auf Schuljahresbeginn 2007/2008 (20. August 2007) in Kraft.
 
 [^1]: OS 62, 410.
-[^2]: SR 412.10.
-[^3]: LS 413.21.
+[^2]: Fassung gemäss B vom 20. Juni 2011 (OS 66, 506; ABl 2011, 1995). In Kraft seit 22. August 2011.
+[^3]: Aufgehoben durch B vom 20. Juni 2011 (OS 66, 506; ABl 2011, 1995). In Kraft seit 22. August 2011.
+[^4]: LS 413.21.
