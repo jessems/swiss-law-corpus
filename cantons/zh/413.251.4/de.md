@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.251.4"
 title: "Promotionsreglement für die Fachmittelschulen des Kantons Zürich"
 lang: "de"
-version: "2007-08-20"
-source: "https://www.lexfind.ch/tolv/131869/de"
+version: "2011-08-22"
+source: "https://www.lexfind.ch/tolv/131871/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23470"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ und Schülern ein Zeugnis über ihre Leistungen ausgestellt.
 und halben Noten bewertet. 6 ist die höchste, 1 die tiefste Note. Noten
 unter 4 stehen für ungenügende Leistungen.
 
-1. 10. 07 - 58
+1. 10. 11 - 74
 
 1
 
@@ -57,9 +57,9 @@ Leistungsbeurteilung.
 D. Promotionsentscheide
 Entscheid
 
-§ 7. Der Klassenkonvent entscheidet am Ende der Probezeit
-über die definitive Aufnahme und jeweils am Ende des Semesters,
-letztmals am Ende des 5. Semesters, über die Promotion.
+§ 7. Der Klassenkonvent entscheidet am Ende der Probezeit über
+die definitive Aufnahme und jeweils am Ende des Semesters, letztmals
+am Ende des 5. Semesters, über die Promotion.
 
 Bedingungen
 
@@ -76,24 +76,20 @@ Promotion,
 Nichtpromotion
 
 § 9. Schülerinnen und Schüler, welche die Bedingungen für die
-definitive Aufnahme bzw. Promotion nach § 8 nicht erfüllen, werden
-am Ende der Probezeit abgewiesen bzw. am Ende einer Zeugnisperiode provisorisch promoviert oder nicht promoviert. Sie werden
-nicht promoviert, wenn sie bereits einmal provisorisch promoviert
-wurden.
+definitive Aufnahme bzw. Promotion nach § 8 nicht erfüllen, werden am
+Ende der Probezeit abgewiesen bzw. am Ende einer Zeugnisperiode
+provisorisch promoviert oder nicht promoviert. Sie werden nicht promoviert, wenn sie bereits einmal provisorisch promoviert wurden.
 
 Letzte Promotionstermine
 
-§ 10. Eine provisorische Promotion kann letztmals Ende des
-zweiten Schuljahres, eine Nichtpromotion am Ende des 5. Semesters
-ausgesprochen werden.
+§ 10. Eine provisorische Promotion kann letztmals Ende des zweiten Schuljahres, eine Nichtpromotion am Ende des 5. Semesters ausgesprochen werden.
 
 Repetition
 
 § 11. 1 Wer erstmals nicht promoviert wird, wird zu einer Repetition in der nächsttieferen Klassenstufe zugelassen.
 2 Während der ganzen Fachmittelschulzeit kann nur einmal repetiert werden. Dies gilt auch, wenn eine Schülerin oder ein Schüler eine
 Klasse freiwillig wiederholt.
-3 Eine Wiederholung im Anschluss an eine nicht bestandene
-Abschlussprüfung zur Erlangung eines Fachmittelschulausweises zählt
+3 Eine Wiederholung im Anschluss an eine nicht bestandene Abschlussprüfung zur Erlangung eines Fachmittelschulausweises zählt
 nicht als Repetition im Sinne von Abs. 2.
 
 2
@@ -103,11 +99,8 @@ Fachmittelschulen des Kantons Zürich – Promotionsreglement
 413.251.4
 
 E. Besondere Bestimmungen
-§ 12. In Abweichung zu den §§ 8–11 ist bei Schülerinnen und Profil
-Schülern, die das Profil Gesundheit gewählt haben, Art. 14 der eid- Gesundheit
-genössischen Berufsmaturitätsverordnung vom 30. November 19982
-anwendbar.
-§ 13. In besonderen Fällen kann der Klassenkonvent zu Gunsten Besondere Fälle
+§ 12.4
+§ 13. In besonderen Fällen kann der Klassenkonvent zugunsten Besondere Fälle
 der Schülerin oder des Schülers von §§ 8–12 dieser Promotionsbestimmungen abweichen.
 
 F. Schluss- und Übergangsbestimmungen
@@ -118,12 +111,17 @@ beenden, gilt weiterhin das Reglement für die Diplommittelschulen
 des Kantons Zürich vom 9. Januar 1979.
 
 1
-2
 
 OS 62, 405.
-SR 412.103.1.
+Eingefügt durch B vom 20. Juni 2011 (OS 66, 500; ABl 2011, 1995). In Kraft
+seit 22. August 2011.
+3 Fassung gemäss B vom 20. Juni 2011 (OS 66, 500; ABl 2011, 1995). In Kraft
+seit 22. August 2011.
+4 Aufgehoben durch B vom 20. Juni 2011 (OS 66, 500; ABl 2011, 1995). In Kraft
+seit 22. August 2011.
+2
 
-1. 10. 07 - 58
+1. 10. 11 - 74
 
 3
 
@@ -218,44 +216,10 @@ Englisch
 Informations- und
 Kommunikationstechnologien
 
-Naturwissenschaften
+Gesundheit und
+Naturwissenschaften3
 
-Ergänzungsfächer
-Berufsmatura
-Italienisch oder Spanisch
-
-Musische Fächer
-und Sport
-Bildnerisches
-Gestalten
-Musik
-
-Geographie
-Volkswirtschaft,
-Betriebswirtschaft,
-Recht
-Sozialwissenschaften
-Praxis Psychologie
-und Kommunikation
-
-Sozialwissenschaften
-Geschichte und
-Staatslehre
-
-Mathematik und
-Naturwissenschaften
-Mathematik
-Biologie
-Chemie
-
-Sprachen
-Deutsch
-Französisch
-Englisch
-Informations- und
-Kommunikationstechnologien
-
-Gesundheit
+…4
 
 Anhang zum Promotionsreglement FMS (Promotionsfächer je Profil)
 
@@ -326,11 +290,20 @@ Theater
 413.251.4
 Fachmittelschulen des Kantons Zürich – Promotionsreglement
 
-1. 10. 07 - 58
+1. 10. 11 - 74
+Integriertes Projekt
+Gesundheit
+
+Englische Kommunikation2
 
 Französische
 Kommunikation2
 Gesellschaftsfragen
+
+Integriertes musisches
+oder sozialwissenschaftliches Projekt
+
+Biologie
 
 Chor1
 
@@ -338,14 +311,19 @@ Chor1
 
 1
 
-Englische Kommunikation2 Integriertes
+Integriertes
 naturwissenschaftliches
-Projekt2
+Projekt
 
-Biologie
+Integriertes musisches
+oder sozialwissenschaftliches Projekt
+
+Physikalische Phänomene
 
 Anrechnung der Note zu einem Drittel im Fach Musik.
 Anrechnung der Note in der betreffenden Fremdsprache mit einem Viertel.
+
+Physikalische Phänomene
 
 Physik
 
@@ -354,6 +332,50 @@ im Hauptfach
 
 Musiktheorie, Stimmbildung und Klaviergrundlagen
 
+Auftritt und Wahrnehmung
+
+Rhythmus, Bewegung
+und Perkussion
+Musik und Bewegung
+
+Chemie
+
+Musik
+Berufsfeldbezogene
+Fächer 2
+Kulturgeschichte
+
+…4
+
+Berufsfeldbezogene
+Fächer 2
+Biologie
+
+Berufsfeldbezogene
+Fächer 2
+Grafische Gestaltung
+und Bildbearbeitung
+Information und
+Kommunikation
+Rhetorik und
+Auftrittskompetenz
+Physikalische Phänomene
+
+Berufsfeldbezogene
+Fächer 2
+Bildnerisches Gestalten
+oder Musik
+Information und
+Kommunikation
+
+Gesundheit und
+Naturwissenschaften3
+
+Kommunikation
+und Information
+
+Pädagogik
+
 Theaterprojekte
 
 Improvisation,
@@ -361,62 +383,17 @@ Verwandlung und Szene
 
 Stimme und Sprechen
 
+Auftritt und Wahrnehmung
+
 Rhythmus, Bewegung
 und Perkussion
 Musik und Bewegung
 
+Berufsfeldbezogene
+Fächer 2
 Kulturgeschichte
 
 Theater
-
-Auftritt und Wahrnehmung Auftritt und Wahrnehmung
-
-Physikalische Phänomene
-Integriertes
-naturwissenschaftliches
-Projekt1
-
-Integriertes musisches
-oder sozialwissenschaftliches Projekt
-
-Kulturgeschichte
-
-Musik
-
-Rhythmus, Bewegung
-und Perkussion
-Musik und Bewegung
-
-Physik
-
-Gesundheit
-
-Chemie
-
-Biologie
-
-Naturwissenschaften
-
-Integriertes musisches
-oder sozialwissenschaftliches Projekt
-
-Kommunikation
-und Information
-
-Grafische Gestaltung
-und Bildbearbeitung
-Information und
-Kommunikation
-Rhetorik und
-Auftrittskompetenz
-Physikalische Phänomene Physikalische Phänomene
-
-Bildnerisches Gestalten
-oder Musik
-Information und
-Kommunikation
-
-Pädagogik
 
 Fachmittelschulen des Kantons Zürich – Promotionsreglement
 
