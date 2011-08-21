@@ -1,30 +1,30 @@
 ---
 jurisdiction: "ZH"
 number: "413.311.9"
-title: "Verordnung über die Berufsvorbereitungsjahre 2009/2010 und 2010/2011"
+title: "Verordnung über die Berufsvorbereitungsjahre 2009/2010 bis 2012/2013"
 lang: "de"
-version: "2009-04-01"
-source: "https://zh.odat.ch/cc/413.311.9-065.html"
+version: "2011-08-22"
+source: "https://zh.odat.ch/cc/413.311.9-074.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23634"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Berufsvorbereitungsjahre 2009/2010 und 2010/2011
+Verordnung über die Berufsvorbereitungsjahre 2009/2010 bis 2012/2013[^1]
 
-(vom 22. April 2009)[^1]
+(vom 22. April 2009)[^2]
 
 Der Regierungsrat,
 
-gestützt auf § 44 Abs. 3 des Einführungsgesetzes zum Berufsbildungsgesetz vom 14. Januar 2008 (EG BBG)[^2],
+gestützt auf § 44 Abs. 3 des Einführungsgesetzes zum Berufsbildungsgesetz vom 14. Januar 2008 (EG BBG)[^3],
 
 beschliesst:
 
 # A. Allgemeines
 
-###### § 1 Geltungsbereich
+###### § 1[^1] Geltungsbereich
 
-Diese Verordnung gilt für die mit Staatsbeiträgen unterstützten Berufsvorbereitungsjahre der Schuljahre 2009/2010 und 2010/2011.
+Diese Verordnung gilt für die mit Staatsbeiträgen unterstützten Berufsvorbereitungsjahre der Schuljahre 2009/2010 bis 2012/2013.
 
 ###### § 2 Zuständigkeit
 
@@ -111,7 +111,9 @@ Die Bildungsdirektion legt in Zusammenarbeit mit den Anbietenden von Berufsvorbe
 
 <sup>1</sup> Der Kanton richtet den Anbietenden von Berufsvorbereitungsjahren Kostenanteile aus. Ihre Höhe bestimmt sich nach dem Anhang zu dieser Verordnung.
 
-<sup>2</sup> Das Amt erlässt Vorgaben für die Abrechnung der Anbietenden.
+<sup>2</sup> Die Kostenanteile werden für Lernende ausgerichtet, die das dritte Schuljahr der Sekundarstufe abgeschlossen haben.[^4]
+
+<sup>3</sup> Das Amt erlässt Vorgaben für die Abrechnung der Anbietenden.
 
 ###### § 15 b. Elternbeitrag
 
@@ -149,11 +151,11 @@ Abschlussbeurteilungen der Berufsvorbereitungsjahre können entsprechend den Qua
 
 Entscheide von Anbietenden der Berufsvorbereitungsjahre über die Aufnahme sowie die Kosten- und Gebührenauflagen können mit Rekurs bei der Bildungsdirektion angefochten werden.
 
-###### § 21 Inkrafttreten und Geltungsdauer
+###### § 21 Geltungsdauer
 
 <sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. April 2009 in Kraft.
 
-<sup>2</sup> Sie gilt bis Ende Schuljahr 2010/2011 (31. August 2011).
+<sup>2</sup> Sie gilt bis Ende Schuljahr 2012/2013 (31. August 2013).[^1]
 
 # Anhang
 
@@ -183,5 +185,7 @@ Entscheide von Anbietenden der Berufsvorbereitungsjahre über die Aufnahme sowie
 | 2.2 Profil Grundjahr EBA | 12 000 | 14 |
 | 3. Integrationsorientierte Angebote Profil Sprache und Kultur | 7 200 | 14 |
 
-[^1]: OS 64, 214; Begründung siehe ABl 2009, 637.
-[^2]: LS 413.31.
+[^1]: Fassung gemäss RRB vom 25. Mai 2011 (OS 66, 494; ABl 2011, 1725). In Kraft seit 22. August 2011.
+[^2]: OS 64, 214; Begründung siehe ABl 2009, 637.
+[^3]: LS 413.31.
+[^4]: Eingefügt durch RRB vom 25. Mai 2011 (OS 66, 494; ABl 2011, 1725). In Kraft seit 22. August 2011.
