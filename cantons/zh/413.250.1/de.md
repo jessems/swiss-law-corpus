@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.1"
 title: "Reglement für die Aufnahme in die Gymnasien mit Anschluss an die 6. Klasse der Primarschule"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/127772/de"
+version: "2011-08-22"
+source: "https://www.lexfind.ch/tolv/127774/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22795"
 format: "pdf"
 ---
@@ -20,13 +20,12 @@ an die 6. Klasse der Primarschule
 Der Regierungsrat,
 gestützt auf § 14 des Mittelschulgesetzes vom 13. Juni 19995,
 beschliesst:
-
 A. Allgemeine Bestimmungen
 § 1. Der Eintritt in die 1. Klasse ist aus der 6. Klasse der zürche- Vorbildung
 rischen Primarschule möglich oder setzt eine gleichwertige Ausbildung
 voraus. Schüler aus der 1. Klasse einer öffentlichen zürcherischen
 Sekundarstufe oder einer gleichwertigen privaten oder ausserkantonalen Schulstufe sind nicht zugelassen.
-§ 1 a. 1 In Ausnahmefällen ist die vorzeitige Zulassung zur Auf- Vorzeitige Zulassung ab der 5. Kl.
+§ 1a. 1 In Ausnahmefällen ist die vorzeitige Zulassung zur Auf- Vorzeitige Zulassung ab der 5. Kl.
 nahmeprüfung ab der 5. Klasse der Primarschule möglich.
 Ausnahmefälle
 2
@@ -46,8 +45,7 @@ Gutachten zuhanden des Gymnasiums ab.
 vor dem 1. Mai des Eintrittsjahres das 15. Altersjahr vollenden. Bei
 einem späteren Eintritt verschiebt sich diese Altersgrenze entsprechend.
 2 In Ausnahmefällen entscheidet die Schulleitung über die Zulassung.
-
-1. 4. 10 - 68
+1. 1. 12 - 75
 
 1
 
@@ -57,8 +55,7 @@ Aufnahme in die Gymnasien mit Anschluss an die 6. Klasse – R
 
 Prüfungstermine
 
-§ 3. 1 Die ordentlichen Aufnahmeprüfungen finden im 4. Quartal
-des Schuljahres statt.
+§ 3. 1 Die ordentlichen Aufnahmeprüfungen finden im 2. Semester des Schuljahres statt.6
 2 Ausserordentliche Prüfungen können auf jedes Semesterende angesetzt werden, wenn besondere Gründe vorliegen (z. B. Wechsel des
 Wohnortes).
 
@@ -73,10 +70,8 @@ Ausschluss der
 B. Aufnahme in die 1. Klasse
 Anforderungen
 
-§ 6. Für die Anforderungen, die an der Aufnahmeprüfung gestellt
-werden, sind der Lehrplan und die obligatorischen Lehrmittel der
-zürcherischen Primarschule sowie das vom Erziehungsrat erlassene
-Anschlussprogramm für den Übertritt von der Primarschule an zürcherische Mittelschulen massgebend.
+§ 6.6 Für die Anforderungen, die an der Aufnahmeprüfung gestellt
+werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Primarstufe sowie das vom Bildungsrat erlassene Anschlussprogramm für den Übertritt von der Primarstufe an zürcherische Mittelschulen massgebend.
 § 7. Die Prüfungsfächer sind Deutsch und Mathematik.
 
 Prüfungsfächer
@@ -129,28 +124,27 @@ Mitte, so ist aufzurunden.
 daten aus öffentlichen zürcherischen oder entsprechenden ausserkantonalen öffentlichen Schulen, die im Zeitpunkt der Anmeldung die
 6. Klasse der Primarschule besuchen, die Erfahrungsnote mitberücksichtigt.
 2 Bei Kandidaten aus der 5. Klasse der Primarschule, die gemäss
-§ 1 a. zur Aufnahmeprüfung zugelassen werden, wird für den Entscheid über die Aufnahme die Erfahrungsnote nicht berücksichtigt.
+§ 1 a zur Aufnahmeprüfung zugelassen werden, wird für den Entscheid
+über die Aufnahme die Erfahrungsnote nicht berücksichtigt.
 3 Massgebend ist bei Schülern der 6. Klasse der Primarschule das Zeugnis
 letzte reguläre Zeugnis.
 4 Die Eltern sorgen dafür, dass die entsprechende Kantonsschule Einreichungsfrist
 das Zeugnis mit der Anmeldung erhält.
-5 Als Erfahrungsnote gilt bei Schülern der 6. Klasse der Primar- Berechnung
-schule das Mittel aus den Noten in Deutsch und Mathematik.
+5 Als Erfahrungsnote gilt bei Schülern der 6. Klasse der Primarschule Berechnung
+das Mittel aus den Noten in Deutsch und Mathematik.
 § 12. 1 Die Aufnahmeprüfung gilt als bestanden, wenn der Durch- Entscheid mit
 schnitt aus der schriftlichen Prüfungsnote und der Erfahrungsnote Erfahrungsnote
 mindestens 4,5 beträgt. Wer den Durchschnitt 4,25 nicht erreicht, wird
 abgewiesen. Die übrigen Kandidaten haben die mündliche Prüfung
 abzulegen.
-2 Nach der mündlichen Prüfung gilt die Aufnahmeprüfung als
-bestanden, wenn der Durchschnitt aus der Prüfungsnote (Mittel aus
-der schriftlichen und der mündlichen Prüfungsnote) und der Erfahrungsnote mindestens 4,5 ergibt. Kandidaten, die diesen Durchschnitt
-nicht erreichen, werden abgewiesen.
+2 Nach der mündlichen Prüfung gilt die Aufnahmeprüfung als bestanden, wenn der Durchschnitt aus der Prüfungsnote (Mittel aus der schriftlichen und der mündlichen Prüfungsnote) und der Erfahrungsnote
+mindestens 4,5 ergibt. Kandidaten, die diesen Durchschnitt nicht erreichen, werden abgewiesen.
 § 13. 1 Bei Kandidaten, deren Erfahrungsnote gemäss § 11 nicht Entscheid ohne
 berücksichtigt werden kann, entscheidet allein das Prüfungsergebnis. Erfahrungsnote
 Eine schriftliche Prüfungsnote von mindestens 4 berechtigt zur Aufnahme, eine schriftliche Prüfungsnote unter 3,5 führt zur Abweisung.
 Alle übrigen Kandidaten haben die mündliche Prüfung abzulegen.
 
-1. 4. 10 - 68
+1. 1. 12 - 75
 
 3
 
@@ -158,9 +152,8 @@ Alle übrigen Kandidaten haben die mündliche Prüfung abzulegen.
 
 Aufnahme in die Gymnasien mit Anschluss an die 6. Klasse – R
 
-2 Nach der mündlichen Prüfung werden Kandidaten aufgenommen, bei denen das Mittel aus der schriftlichen und der mündlichen
-Prüfungsnote mindestens 4 ergibt; die übrigen Kandidaten werden
-abgewiesen.
+2 Nach der mündlichen Prüfung werden Kandidaten aufgenommen,
+bei denen das Mittel aus der schriftlichen und der mündlichen Prüfungsnote mindestens 4 ergibt; die übrigen Kandidaten werden abgewiesen.
 
 Eintritt aus
 Mittelschulen
@@ -218,9 +211,9 @@ D. Besondere Bestimmungen
 § 20. Schulleitung oder zuständige Konvente können bei ihren Freie
 Entscheiden über die Aufnahme besonderen Umständen angemessen Würdigung
 Rechnung tragen.
-§ 21. Die Schulleitung ist berechtigt, Schüler in besonderen Hospitanten
-Fällen ohne Prüfung für eine beschränkte Zeit als Hospitanten aufzunehmen. Hospitanten unterstehen den Promotionsbestimmungen
-nicht.
+§ 21. Die Schulleitung ist berechtigt, Schüler in besonderen Fällen Hospitanten
+ohne Prüfung für eine beschränkte Zeit als Hospitanten aufzunehmen.
+Hospitanten unterstehen den Promotionsbestimmungen nicht.
 
 E.
 § 22.
@@ -229,7 +222,7 @@ F. Schlussbestimmung
 § 23. Das vorliegende Reglement tritt auf den 1. Januar 19863 in Gültigkeit
 Kraft und ersetzt das Reglement für die Aufnahme in die Gymnasialabteilungen I der Kantonsschulen vom 6. November 1973.
 
-1. 4. 10 - 68
+1. 1. 12 - 75
 
 5
 
@@ -256,6 +249,8 @@ Inkrafttreten: 1. März 2010.
 vom 23. Juli 1985.
 4 OS 63, 279.
 5 LS 413.21.
+6 Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 569; ABl 2011, 1952). In Kraft
+seit 22. August 2011.
 2
 
 6
