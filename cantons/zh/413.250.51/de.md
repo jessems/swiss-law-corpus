@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.51"
 title: "Reglement für die Aufnahme in die Pilotklassen der Informatikmittelschulen (IMS) an Handelsmittelschulen des Kantons Zürich"
 lang: "de"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/131237/de"
+version: "2011-08-22"
+source: "https://www.lexfind.ch/tolv/131239/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23336"
 format: "pdf"
 ---
@@ -37,7 +37,7 @@ zugelassen, die nicht vor dem 1. Mai des Eintrittsjahres das 18. Altersjahr voll
 nicht aufgenommen werden konnten.
 2 In Ausnahmefällen entscheidet die Schulleitung über die Zulassung.
 
-1. 4. 10 - 68
+1. 1. 12 - 75
 
 1
 
@@ -65,8 +65,10 @@ die Zulassung zur Aufnahmeprüfung.
 
 Prüfungstermine
 
-§ 7. Die Aufnahmeprüfung findet am Ende des 1. Quartals oder
-im 2. Quartal des Schuljahres statt.
+§ 7.5
+statt.
+
+Die Aufnahmeprüfung findet im 2. Semester des Schuljahres
 
 Durchführung
 
@@ -79,10 +81,8 @@ Ausschluss der
 
 Anforderungen
 
-§ 10. Für die Anforderungen, die an der Aufnahmeprüfung gestellt
-werden, sind der Lehrplan und die obligatorischen Lehrmittel der
-zürcherischen Sekundarstufe sowie das Anschlussprogramm für den
-Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
+§ 10.5 Für die Anforderungen, die an der Aufnahmeprüfung gestellt
+werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das vom Bildungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
 
 Prüfungsfächer
 
@@ -122,16 +122,16 @@ als Expertinnen und Experten mit.
 Noten in Deutsch, Französisch und Mathematik. Zur Ermittlung der
 Note im Fach Deutsch hat die Note für den verfassten Text doppeltes,
 die Note für Textverständnis und Sprachbetrachtung einfaches Gewicht.
-2 Die Fachnoten werden in ganzen, halben oder Viertelnoten
-ausgedrückt. Setzt sich eine Fachnote aus mehreren Teilfachnoten
-zusammen, so werden diese ebenfalls in ganzen, halben oder Viertelnoten ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel,
-das zwischen zwei Viertelnoten liegt, so wird zur näherliegenden Viertelnote auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der
-Mitte, so ist aufzurunden.
+2 Die Fachnoten werden in ganzen, halben oder Viertelnoten ausgedrückt. Setzt sich eine Fachnote aus mehreren Teilfachnoten zusammen, so werden diese ebenfalls in ganzen, halben oder Viertelnoten
+ausgedrückt. Ergeben die Teilfachnoten ein Fachnotenmittel, das zwischen zwei Viertelnoten liegt, so wird zur näherliegenden Viertelnote
+auf- bzw. abgerundet; liegt das Fachnotenmittel genau in der Mitte, so
+ist aufzurunden.
 § 14. 1 Für den Entscheid über die Aufnahme werden bei Kandi- Erfahrungsnote
 datinnen und Kandidaten einer öffentlichen zürcherischen Sekundarstufe oder einer entsprechenden ausserkantonalen öffentlichen Schule
 Erfahrungsnoten in den drei Prüfungsfächern berücksichtigt, wenn die
 Kandidatinnen und Kandidaten im Zeitpunkt der Anmeldung:
-a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen besuchen,
+a. die Abteilung A der Sekundarstufe ohne Anforderungsstufen
+besuchen,
 b. die Abteilung A der Sekundarstufe sowie in allen drei Prüfungsfächern Anforderungsstufen und davon mindestens zwei Prüfungsfächer in der Anforderungsstufe I besuchen,
 c. die Abteilung A der Sekundarstufe und in zwei Prüfungsfächern
 Anforderungsstufen und davon mindestens in einem Prüfungsfach
@@ -144,11 +144,13 @@ wenn die Kandidatinnen und Kandidaten das Fach Geometrie besucht
 haben.
 3 Massgebend ist das letzte reguläre Zeugnis.
 Zeugnis
-4 Die Eltern sorgen dafür, dass die Informatikmittelschule das Einreichungsfrist
-Zeugnis bis zum ausgeschriebenen Anmeldetermin erhält.
+4 Die Eltern sorgen dafür, dass die Informatikmittelschule das Zeug- Einreichungsfrist
+nis bis zum ausgeschriebenen Anmeldetermin erhält.
 5 Als Erfahrungsnote gilt das Mittel aus den Noten Deutsch, Fran- Berechnung
-zösisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik zählt die Note für Arithmetik/Algebra doppelt, die Note für Geometrie einfach.
-1. 4. 10 - 68
+zösisch und Mathematik. Zur Ermittlung der Note im Fach Mathematik
+zählt die Note für Arithmetik/Algebra doppelt, die Note für Geometrie
+einfach.
+1. 1. 12 - 75
 
 3
 
@@ -160,9 +162,7 @@ Aufnahmereglement Informatikmittelschulen (IMS)
 Entscheid mit
 Erfahrungsnote
 
-§ 16. Die Aufnahmeprüfung gilt als bestanden, wenn der Durchschnitt aus der schriftlichen Prüfungsnote und der Erfahrungsnote
-mindestens 4,25 beträgt. Kandidatinnen und Kandidaten, die diesen
-Durchschnitt nicht erreichen, werden abgewiesen.
+§ 16. Die Aufnahmeprüfung gilt als bestanden, wenn der Durchschnitt aus der schriftlichen Prüfungsnote und der Erfahrungsnote mindestens 4,25 beträgt. Kandidatinnen und Kandidaten, die diesen Durchschnitt nicht erreichen, werden abgewiesen.
 
 Entscheid ohne
 Erfahrungsnote
@@ -205,16 +205,16 @@ Aufnahmereglement Informatikmittelschulen (IMS)
 
 413.250.51
 
-3 Bei negativem Aufnahmeentscheid wird eine bestandene Aufnahmeprüfung für den Eintritt in einem späteren Schuljahr nicht berücksichtigt.
+3 Bei negativem Aufnahmeentscheid wird eine bestandene Aufnahmeprüfung für den Eintritt in einem späteren Schuljahr nicht
+berücksichtigt.
 4 Eine nicht bestandene Probezeit berechtigt nicht zum prüfungsfreien Eintritt in einem späteren Schuljahr.
 
 C. Besondere Bestimmungen
 § 20. Schulleitung oder zuständige Konvente können bei ihren Freie
 Entscheiden über die Aufnahme besonderen Umständen angemessen Würdigung
 Rechnung tragen.
-§ 21. Eine Aufnahme in höhere Klassen oder im Laufe der Späterer Eintritt
-1. Klasse ist grundsätzlich nicht möglich. Über Ausnahmen entscheidet
-die Schulleitung.
+§ 21. Eine Aufnahme in höhere Klassen oder im Laufe der 1. Klasse Späterer Eintritt
+ist grundsätzlich nicht möglich. Über Ausnahmen entscheidet die Schulleitung.
 
 D.
 § 22.
@@ -232,8 +232,10 @@ Inkrafttreten: 1. März 2010.
 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Bildungsrates vom
 7. März 2000.
 4 LS 413.21.
+5 Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 574; ABl 2011, 1952). In Kraft
+seit 22. August 2011.
 2
 
-1. 4. 10 - 68
+1. 1. 12 - 75
 
 5
