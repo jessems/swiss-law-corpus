@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.32"
 title: "Reglement für die Aufnahme in die K+S Klassen am Mathematisch-Naturwissenschaftlichen Gymnasium Rämibühl Zürich"
 lang: "de"
-version: "2010-03-01"
-source: "https://zh.odat.ch/cc/413.250.32-068.html"
+version: "2011-08-22"
+source: "https://zh.odat.ch/cc/413.250.32-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23328"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -50,9 +50,9 @@ Mit der Anmeldung sind Unterlagen über die besondere musikalische, tänzerische
 
 ###### § 5 Prüfungstermine
 
-<sup>1</sup> Die ordentlichen Aufnahmeprüfungen finden im 4. Quartal des Schuljahres statt.
+<sup>1</sup> Die ordentlichen Aufnahmeprüfungen finden im 2. Semester des Schuljahres statt.[^4]
 
-<sup>2</sup> Ausserordentliche Prüfungen können auf jedes Semesterende angesetzt werden, wenn besondere Gründe vorliegen (z. B. Wechsel des Wohnorts).
+<sup>2</sup> Ausserordentliche Prüfungen können auf jedes Semesterende angesetzt werden, wenn besondere Gründe vorliegen (z.B. Wechsel des Wohnorts).
 
 ###### § 6 Durchführung
 
@@ -62,9 +62,9 @@ Die Durchführung der Prüfungen obliegt der Schulleitung. Für ausserordentlich
 
 Die Prüfungen sind nicht öffentlich.
 
-###### § 8 Anforderungen
+###### § 8[^4] Anforderungen
 
-Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
+Für die Anforderungen, die an der Aufnahmeprüfung gestellt werden, sind der Lehrplan und die obligatorischen Lehrmittel der zürcherischen Sekundarstufe sowie das vom Bildungsrat erlassene Anschlussprogramm für den Übertritt von der Sekundarstufe an zürcherische Mittelschulen massgebend.
 
 ###### § 9 Prüfungsfächer
 
@@ -208,9 +208,10 @@ Schulleitung oder zuständige Konvente können bei ihrem Entscheid über die Auf
 
 ###### § 26 Inkrafttreten
 
-Dieses Reglement tritt am 1. Januar 2000 in Kraft[^4].
+Dieses Reglement tritt am 1. Januar 2000 in Kraft[^5].
 
 [^1]: OS 65, 92; Begründung siehe ABl 2010, 118.
 [^2]: Inkrafttreten: 1. März 2010.
 [^3]: LS 413.21.
-[^4]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Bildungsrates vom 17. November 1999.
+[^4]: Fassung gemäss RRB vom 6. Juli 2011 (OS 66, 571; ABl 2011, 1952). In Kraft seit 22. August 2011.
+[^5]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Bildungsrates vom 17. November 1999.
