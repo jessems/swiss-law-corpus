@@ -1,22 +1,24 @@
 ---
 jurisdiction: "ZH"
 number: "413.311.91"
-title: "Verordnung über die Zulassung zu den Berufsvorbereitungsjahren 2009/2010 und 2010/2011 und die Anforderungen an die Lehrpersonen"
+title: "Verordnung über die Zulassung zu den Berufsvorbereitungsjahren 2011/2012 und 2012/2013 und die Anforderungen an die Lehrpersonen"
 lang: "de"
-version: "2009-04-01"
-source: "https://zh.odat.ch/cc/413.311.91-065.html"
+version: "2011-08-22"
+source: "https://zh.odat.ch/cc/413.311.91-074.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23636"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Zulassung zu den Berufsvorbereitungsjahren 2009/2010 und 2010/2011 und die Anforderungen an die Lehrpersonen
+Verordnung über die Zulassung zu den Berufsvorbereitungsjahren 2011/2012 und 2012/2013 und die Anforderungen an die Lehrpersonen[^1]
 
-(vom 27. April 2009)[^1]
+(vom 27. April 2009)[^2][^3]
 
 Der Bildungsrat,
 
-gestützt auf § 7 Abs. 1 des Einführungsgesetzes zum Berufsbildungsgesetz vom 14. Januar 2008 (EG BBG)[^2],
+gestützt auf
+
+§ 7 Abs. 1 des Einführungsgesetzes zum Berufsbildungsgesetz vom 14. Januar 2008 (EG BBG)[^4],
 
 beschliesst:
 
@@ -72,11 +74,11 @@ Lehrpersonen für den berufspraktischen Unterricht, die im Nebenamt unterrichten
 
 # C. Inkrafttreten und Geltungsdauer
 
-###### § 7 Inkrafttreten und Geltungsdauer
+###### § 7[^1] Geltungsdauer
 
-<sup>1</sup> Diese Verordnung tritt am 1. April 2009 in Kraft.
+Die Verordnung gilt bis Ende Schuljahr 2012/2013 (31. August 2013).
 
-<sup>2</sup> Sie gilt bis zum Ende des Schuljahres 2010/2011 (31. August 2011).
-
-[^1]: OS 64, 247.
-[^2]: LS 413.31.
+[^1]: Fassung gemäss B vom 28. Februar 2011 (OS 66, 405; ABl 2011, 1530). In Kraft seit 22. August 2011.
+[^2]: OS 64, 247.
+[^3]: Inkrafttreten: 1. April 2009.
+[^4]: LS 413.31.
