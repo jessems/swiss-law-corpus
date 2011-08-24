@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2011-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110819/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110819-it-pdf-a.pdf"
+version: "2011-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110825/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110825-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 19 agosto 2011)
+del 16 maggio 2007 (Stato 1° settembre 2011)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -250,11 +250,11 @@ del 30.11.2007, pag. 49;
 
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFV del 9 nov. 2010 (RU 2010 5097).
 Aggiornato dai n. I delle O dell’UFV del 25 nov. 2010 (RU 2010 5541), del 10 dic. 2010
-(RU 2010 6291), del 2 mar. 2011 (RU 2011 947), del 4 mar. 2011 (RU 2011 955),
-del 24 mar. 2011 (RU 2011 1267), del 9 mag. 2011 (RU 2011 1795), del 25 mag. 2011
-(RU 2011 2337), del 6 giu. 2011 (RU 2011 2413), del 12 lug. 2011 (RU 2011 3455) del
-3 ago. 2011 (RU 2011 3729), del 15 ago. 2011 (RU 2011 3799) e del 15 ago. 2011, in
-vigore dal 19 ago. 2011 (RU 2011 3803).
+(RU 2010 6291), del 2 mar. 2011 (RU 2011 947), del 4 mar. 2011 (RU 2011 955), del
+24 mar. 2011 (RU 2011 1267), del 25 mag. 2011 (RU 2011 2337), del 6 giu. 2011
+(RU 2011 2413), del 12 lug. 2011 (RU 2011 3455), del 15 ago. 2011 (RU 2011 3799)
+del 15 ago. 2011 (RU 2011 3803), del 24 ago 2011 (RU 2011 3913) del 2 ago. 2011 (RU
+2011 3983) e del 3 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3729).
 
 916.443.106
 
@@ -293,12 +293,13 @@ parti di territorio dei paesi terzi da cui gli Stati membri autorizzano le impor
 embrioni della specie equina e che modifica le decisioni
 93/195/CEE e 94/63/CE, GU L 73 dell’11.3.2004, pag. 1;
 modificata in ultimo dalla decisione di esecuzione
-2011/267/UE della Commissione, del 3 maggio 2011, che
-modifica la decisione 2004/211/CE per quanto concerne la
-voce relativa al Sud Africa figurante nell’elenco dei paesi terzi
-e delle parti di paesi terzi da cui sono autorizzate le importazioni nell’Unione europea di equidi vivi nonché di sperma,
-ovuli ed embrioni della specie equina, GU L 114 del 4.5. 2011,
-pag. 5.
+2011/512/UE della Commissione, del 18 agosto 2011, che
+modifica l’allegato I della decisione 2004/211/CE per quanto
+concerne le voci relative al Bahrein e al Libano figuranti
+nell’elenco dei paesi terzi e delle parti di paesi terzi da cui sono
+autorizzate le importazioni nell’Unione europea di equidi vivi
+nonché di sperma, ovuli ed embrioni della specie equina,
+GU L 214 del 19.8.2011, pag. 22.
 Decisione 2010/613/UE della Commissione, dell’8 ottobre
 2010, che deroga alle decisioni 92/260/CEE e 2004/211/CE
 per quanto riguarda l’ammissione temporanea di determinati
@@ -1371,10 +1372,6 @@ Decisione 2010/472/UE della Commissione, del 26 agosto
 2010, relativa all’importazione di sperma, ovuli ed embrioni di
 animali delle specie ovina e caprina nell’Unione, versione della
 GU L 228 del 31.8.2010, pag. 74.
-Decisione 2008/635/CE della Commissione, del 22 luglio
-2008, relativa alle importazioni di sperma, ovuli ed embrioni
-delle specie ovina e caprina nella Comunità per quanto riguarda gli elenchi dei paesi terzi, dei centri di raccolta dello sperma
-e dei gruppi di raccolta di embrioni, e i requisiti di certificazione, versione della GU L 206 del 2.8.2008, pag. 17.
 
 20
 
