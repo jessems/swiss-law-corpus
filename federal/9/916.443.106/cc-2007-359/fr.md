@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2011-08-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110819/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110819-fr-pdf-a.pdf"
+version: "2011-08-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110825/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110825-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 19 août 2011)
+du 16 mai 2007 (Etat le 1er septembre 2011)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -135,7 +135,7 @@ conformément aux directives du Conseil 91/496/CEE et 97/78/CE10.
 2
 
 RS 0.916.026.81
-http://www.bvet.admin.ch/ein_ausfuhr/?lang=fr
+www.bvet.admin.ch/ein_ausfuhr/?lang=fr
 Nouvelle teneur selon le ch. I de l’O du DFE du 31 oct. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 5273).
 JO L 116 du 4.5.2007, p. 9.
@@ -181,7 +181,7 @@ Introduit par le ch. I de l’O du DFE du 27 août 2008, en vigueur depuis le 1e
 (RO 2008 4443).
 Introduit par le ch. I de l’O du DFE du 8 avril 2009, en vigueur depuis le
 1er mai 2009 (RO 2009 1619).
-Les modifications peuvent être consultées au RO 2007 2717.
+Les mod. peuvent être consultées au RO 2007 2717.
 Abrogé par le ch. I de l’O du DFE du 31 oct. 2008, avec effet au 1er janv. 2009
 (RO 2008 5273).
 
@@ -242,11 +242,10 @@ version du JO L 70 du 17.3.2011, p. 40.
 Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010 5097). Mise
 à jour selon le ch. I des O de l’OVF du 25 nov. 2010 (RO 2010 5541), du 10 déc. 2010
 (RO 2010 6291), le ch. I al. 1 de l’O de l’OVF du 2 mars 2011 (RO 2011 947), le ch. I
-des O de l’OVF du 4 mars 2011 (RO 2011 955), du 24 mars 2011 (RO 2011 1267), du
-9 mai 2011 (RO 2011 1795), du 25 mai 2011 (RO 2011 2337), du 6 juin 2011
-(RO 2011 2413), du 12 juillet 2011 (RO 2011 3455), du 3 août 2011 (RO 2011 3729), du
-15 août 2011 (RO 2011 3799) et du 15 août 2011, en vigueur depuis le 19 août 2011
-(RO 2011 3803).
+des O de l’OVF du 4 mars 2011 (RO 2011 955), du 24 mars 2011 (RO 2011 1267),
+du 25 mai 2011 (RO 2011 2337), du 6 juin 2011 (RO 2011 2413), du 12 juillet 2011 (RO
+2011 3455), du 15 août 2011 (RO 2011 3799 3803), du 24 août 2011 (RO 2011 3913) et
+du 3 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3729).
 
 916.443.106
 
@@ -296,13 +295,12 @@ les importations d’équidés vivants et de sperme, d’ovules et
 d’embryons de l’espèce équine, et modifiant les décisions
 93/195/CEE et 94/63/CE, JO L 73 du 11.3.2004, p. 1;
 modifiée en dernier lieu par la décision d’exécution
-2011/267/UE de la Commission du 3 mai 2011 modifiant la
-décision 2004/211/CE en ce qui concerne la mention relative à
-l’Afrique du Sud figurant dans la liste des pays tiers et des
-parties de ce pays en provenance duquel l’introduction dans
-l’Union européenne d’équidés vivants et de sperme, d’ovules et
-d’embryons de l’espèce équine est autorisée, JO L 114 du
-4.5.2011, p. 5.
+2011/512/UE de la Commission du 18 août 2011 modifiant
+l’annexe I de la décision 2004/211/CE en ce qui concerne les
+mentions relatives à Bahreïn et au Liban figurant dans la liste
+des pays tiers et des parties de ces pays en provenance desquels
+l’introduction dans l’Union européenne d’équidés vivants et de
+sperme, d’ovules et d’embryons de l’espèce équine est autorisée JO L 214 du 19.8.2011, p. 22.
 Décision 2010/613/UE de la Commission du 8 octobre 2010
 portant dérogation aux décisions 92/260/CEE et 2004/211/CE
 en ce qui concerne l’admission temporaire de certains chevaux
@@ -1135,6 +1133,8 @@ conditions de police sanitaire, aux réglementations communautaires spécifiques
 modifiée en dernier lieu par la Décision 2010/270/UE de la
 Commission du 6 mai 2010 modifiant la première et la
 deuxième partie de l’annexe E de la directive 92/65/CEE du
+Conseil relatives aux modèles des certificats sanitaires pour les
+animaux provenant des exploitations et pour les abeilles et les
 
 16
 
@@ -1146,8 +1146,6 @@ Catégorie
 
 Texte législatif de l’UE
 
-Conseil relatives aux modèles des certificats sanitaires pour les
-animaux provenant des exploitations et pour les abeilles et les
 bourdons, JO L 118 du 12.5.2010, p. 56.
 13. oiseaux, à l’exclusion
 des volailles
@@ -1427,11 +1425,6 @@ Décision 2010/472/UE de la Commission du 26 août 2010
 relative aux importations dans l’Union de sperme, d’ovules et
 d’embryons d’ovins et de caprins, version du JO L 228 du
 31.8.2010, p. 74.
-Décision 2008/635/CE de la Commission du 22 juillet 2008
-établissant les listes des pays tiers, des centres de collecte de
-sperme et des équipes de collecte d’embryons en provenance
-desquels les importations de sperme, d’ovules et d’embryons
-des espèces ovine et caprine dans la Communauté sont auto-
 
 20
 
@@ -1443,8 +1436,6 @@ Catégorie
 
 Texte législatif de l’UE
 
-risées, ainsi que les conditions de certification applicables à ces
-importations, version du JO L 206 du 2.8.2008, p. 17.
 26. miel et autres produits de
 l’apiculture
 
@@ -1499,6 +1490,9 @@ Commission du 29 octobre 2009 modifiant la décision
 l’égard des produits d’origine animale importés de Chine,
 JO L 285 du 31.10.2009, p. 42.
 Règlement d’exécution (UE) no 297/2011 de la Commission
+du 25 mars 2011 imposant des conditions particulières à
+l’importation de denrées alimentaires et d’aliments pour
+animaux originaires ou en provenance du Japon à la suite de
 
 21
 
@@ -1510,9 +1504,6 @@ Agriculture
 
 Texte législatif de l’UE
 
-du 25 mars 2011 imposant des conditions particulières à
-l’importation de denrées alimentaires et d’aliments pour
-animaux originaires ou en provenance du Japon à la suite de
 l’accident survenu à la centrale nucléaire de Fukushima,
 JO L 80 du 26.3.2011, p. 5;
 modifié en dernier lieu par le règlement d’exécution (UE)
@@ -1577,6 +1568,9 @@ produits de la pêche importés du Gabon et destinés à la
 consommation humaine, version du JO L 165 du 26.6.2008,
 p. 3.
 Décision 2008/630/CE de la Commission du 24 juillet 2008
+relative à des mesures d’urgence applicables aux crustacés
+importés du Bangladesh et destinés à la consommation
+humaine, version du JO L 205 du 1.8.2008, p. 49.
 
 22
 
@@ -1588,9 +1582,6 @@ Catégorie
 
 Texte législatif de l’UE
 
-relative à des mesures d’urgence applicables aux crustacés
-importés du Bangladesh et destinés à la consommation
-humaine, version du JO L 205 du 1.8.2008, p. 49.
 Décision 2010/387/UE de la Commission du 12 juillet 2010
 modifiant la décision 2008/630/CE relative à des mesures
 d’urgence applicables aux crustacés importés du Bangladesh et
