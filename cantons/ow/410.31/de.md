@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "410.31"
 title: "Kantonsratsbeschluss über den Beitritt zum Regionalen Schulabkommen Innerschweiz"
 lang: "de"
-version: "1993-10-15"
-source: "https://www.lexfind.ch/tolv/69451/de"
+version: "2011-08-29"
+source: "https://www.lexfind.ch/tolv/69453/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13590"
 format: "pdf"
 ---
@@ -12,30 +12,24 @@ format: "pdf"
 410.31
 Kantonsratsbeschluss
 über den Beitritt zum Regionalen Schulabkommen
-Innerschweiz
-vom 15. Oktober 19931
+Innerschweiz 1
+vom 15. Oktober 1993 2
 
 Der Kantonsrat des Kantons Obwalden,
 gestützt auf Artikel 5, 43 und 49, Artikel 50 Absatz 1 und 3 sowie Artikel 51
-Absatz 1 und 2 des Schulgesetzes, Fassung vom 27. September 19922,
+Absatz 1 und 2 des Schulgesetzes, Fassung vom 27. September 1992 3,
 beschliesst:
 1. Der Kanton Obwalden tritt dem Regionalen Schulabkommen
-Innerschweiz (Schulabkommen) vom 30. April 19933 bei.
+Innerschweiz (Schulabkommen) vom 30. April 1993 4 bei.
 2. Der Regierungsrat wird ermächtigt, den Beitritt mit Wirkung ab 1. August
 1993 zu erklären sowie die anerkannten Vertragsschulen festzulegen,
-und
-beauftragt,
-die
-bisherigen
-Vereinbarungen
-anzupassen
-beziehungsweise zu kündigen.
+und beauftragt, die bisherigen Vereinbarungen anzupassen beziehungsweise zu kündigen.
 3. Für Obwaldner Schülerinnen und Schüler, die zur Zeit eine Schule
 besuchen, für die bisher Kantonsbeiträge geleistet worden sind, welche
 nun aber aufgrund des Schulabkommens entfallen, entrichtet der Kanton
 noch bis zum Abschluss der bereits begonnenen Ausbildung Kantonsbeiträge.
 4. Der Regierungsrat wird ermächtigt, das Schulabkommen veränderten
-Verhältnissen anzupassen und gegebenenfalls zu kündigen.
+Verhältnissen anzupassen und gegebenenfalls zu kündigen. 5
 5. Die Kantonsbeiträge nach Art. 4 des Schulabkommens werden gestützt
 auf das Schulgesetz wie folgt getragen:
 a. Mittelschulen und höhere Fachschulen:
@@ -62,14 +56,23 @@ Kanton 40 Prozent, Einwohnergemeinden 60 Prozent (Art. 50 Abs. 2
 des Schulgesetzes);
 darunter fallen u.a.: Seminarien (Primarlehrer-, Handarbeits- und
 Hauswirtschaftslehrerinnen- und Kindergärtnerinnenseminarien),
-Zentralschweizerische Reallehrerausbildung Luzern, Kleinklassenund Sonderschullehrerausbildung Luzern.
-6. Der Regierungsrat wird mit dem Vollzug beauftragt.
-
-KRB über den Beitritt zum Regionalen Schulabkommen Innerschweiz 410.31
 1
 2
 3
+4
+5
 
+Heute: Regionales Schulabkommen Zentralschweiz
 LB XXII, 334
 LB XVI, 121, und XXII, 126
-LB XXII, 329, und XXIV, 10
+LB XXII, 329, und XXIV, 10; siehe nachfolgende Fussnote
+Der Regierungsrat hat mit Beschluss vom 29. August 2011 den Beitritt zum
+Regionalen Schulabkommen Zentralschweiz vom 19. Mai 2011 erklärt
+
+KRB über den Beitritt zum
+Regionalen Schulabkommen Innerschweiz
+
+410.31
+
+Zentralschweizerische Reallehrerausbildung Luzern, Kleinklassenund Sonderschullehrerausbildung Luzern.
+6. Der Regierungsrat wird mit dem Vollzug beauftragt.
