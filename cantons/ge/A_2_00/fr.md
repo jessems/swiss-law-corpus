@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 00"
 title: "Constitution de la République et canton de Genève"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/176717/fr"
+version: "2011-08-30"
+source: "https://www.lexfind.ch/tolv/176718/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31535"
 format: "pdf"
 ---
@@ -512,8 +512,8 @@ Art. 126 Force armée
 1 Le Conseil d’Etat dispose de la force armée pour le maintien de l’ordre public et de la sûreté de l’Etat. Il ne peut employer à cet effet que des corps organisés par la loi.
 2 Il organise les troupes cantonales et nomme leurs officiers.
 Art. 127 Service actif extraordinaire
-Lorsque le Conseil d’Etat appelle à un service actif extraordinaire de plus de quatre jours un corps de troupes supérieur à 300 hommes, il est tenu d’en rendre compte au Grand Conseil
-dans le terme de huit jours, à dater de celui où les troupes ont été appelées.
+Lorsque le Conseil d’Etat appelle à un service actif extraordinaire de plus de 4 jours un corps de troupes supérieur à 300 hommes, il est tenu d’en rendre compte au Grand Conseil dans
+le terme de huit jours, à dater de celui où les troupes ont été appelées.
 Art. 128 Relations extérieures
 1 Le Conseil d’Etat est chargé des relations extérieures dans les limites de la constitution fédérale.
 2 Dans tous les cas où le Grand Conseil est appelé à statuer sur les relations extérieures et les affaires fédérales, le préavis du Conseil d’Etat est nécessaire.
@@ -556,7 +556,7 @@ b) toutes contestations qu’une loi ou un règlement attribue à cette juridict
 Art. 140 (107) Election
 1 La loi fixe le nombre de groupes professionnels représentés dans la juridiction des prud’hommes ainsi que le nombre de juges prud’hommes émanant de chaque groupe
 professionnel.
-2 Les juges prud’hommes sont élus pour une durée de six ans par le Grand Conseil, en nombre égal de prud’hommes employeurs et de prud’hommes salariés pour chaque groupe
+2 Les juges prud’hommes sont élus pour une durée de 6 ans par le Grand Conseil, en nombre égal de prud’hommes employeurs et de prud’hommes salariés pour chaque groupe
 professionnel. Ils sont immédiatement rééligibles.
 3 Pour être élu, un juge prud’homme doit recueillir les deux tiers des voix exprimées. A défaut, les postes non repourvus font l’objet d’une élection par les employeurs et les salariés de
 chaque groupe professionnel, qui élisent séparément leurs prud’hommes, l’élection se faisant au scrutin de liste à la majorité relative.
@@ -591,12 +591,12 @@ communes concernées.
 Art. 145 Electeurs
 Nul ne peut être électeur dans plus d’une commune ou plus d’un arrondissement.
 Art. 146 Administration
-1 Dans les communes de plus de 3 000 habitants autres que la Ville de Genève, l’administration municipale est confiée à un conseil administratif de trois membres élus par l’ensemble
-des électeurs de la commune.
-2 Dans les autres communes, l’administration municipale est confiée à un maire et à deux adjoints.
+1 Dans les communes de plus de 3 000 habitants autres que la Ville de Genève, l’administration municipale est confiée à un conseil administratif de 3 membres élus par l’ensemble des
+électeurs de la commune.
+2 Dans les autres communes, l’administration municipale est confiée à un maire et à 2 adjoints.
 3 Les attributions de l’administration municipale sont déterminées par la loi.
 Art. 147 Conseils municipaux
-1 Les conseils municipaux sont renouvelés intégralement tous les quatre ans.
+1 Les conseils municipaux sont renouvelés intégralement tous les 4 ans.
 2 Les conseillers municipaux sortants sont immédiatement rééligibles.
 Art. 148 Election
 Les membres des conseils municipaux sont élus, dans chaque commune, au scrutin de liste par un collège composé de tous les électeurs communaux :
@@ -800,18 +800,19 @@ Art. 160F (117) Référendum obligatoire
 Pour garantir la volonté populaire et les effets du droit d’initiative exercé par le passé, toute modification des lois ci-après qui ont été adoptées par le Peuple à la suite d’une initiative
 populaire ou qui ont été adoptées par le Grand Conseil en provoquant un retrait d’une initiative populaire, doit être soumise obligatoirement à votation populaire. Il s’agit des lois
 suivantes dans leur état exécutoire au jour du dépôt de l’initiative populaire à l’origine du présent article :
-a) la loi modifiant diverses lois concernant le Tribunal des baux et loyers, à savoir les articles 29, 30, 35B et 56M à 56P de la loi d’organisation judiciaire et les articles 426 à 448
-de la loi de procédure civile, du 4 décembre 1977;
-b) la loi instituant la commission de conciliation en matière de baux et loyers, du 4 décembre 1977;
+a) la loi sur l’organisation judiciaire, du 26 septembre 2010, dans la mesure où elle concerne la commission de conciliation en matière de baux et loyers ou les compétences et la
+composition du Tribunal et de la chambre des baux et loyers, à savoir les articles 1, lettre b, chiffres 2 et 3, 83, alinéas 3 et 4, 88 à 90, 117, alinéa 3, 121 et 122;(130)
+b) la loi organisant la commission de conciliation en matière de baux et loyers, du 28 novembre 2010; (130)
 c) la loi générale sur le logement et la protection des locataires, du 4 décembre 1977;
 d) la loi sur les démolitions, transformations et rénovations de maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi), du 25 janvier 1996;
 e) la loi sur les plans d’utilisation du sol, à savoir les articles 15A à 15G de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités, du 26
-juin 1983.
+juin 1983;
+f) les articles 10, 17, alinéa 1, et 26 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010. (130)
 
 Titre XI Instruction publique
+
 Art. 161 Généralités
 1 La loi règle l’organisation des établissements d’instruction publique qui sont en tout ou en partie à la charge de l’Etat.
-
 2 Ces établissements forment un ensemble qui comprend :
 a) l’enseignement primaire;
 b) l’enseignement secondaire;
@@ -888,8 +889,8 @@ Art. 174A(122) Gestion de l'Etat
 4 Toute prestation ou subvention doit reposer sur une base légale.
 5 L’Etat vérifie périodiquement que les prestations qu’il fournit et les subventions qu’il octroie sont efficaces, nécessaires et supportables financièrement. Il renonce aux prestations et
 subventions qui ne répondent pas à ces conditions.
-Art. 174B(122) Organisation administrative
 
+Art. 174B(122) Organisation administrative
 1 L’administration de l’Etat de Genève et des communes doit être fonctionnelle, efficace et structurée de manière à éviter des lenteurs, des travaux faits à double et, d’une manière
 générale, des dépenses sans relation avec le résultat recherché.
 2 A cet effet et chaque fois qu’il l’estime nécessaire, le Conseil d’Etat mandate une fiduciaire pour procéder à un audit général ou sectoriel afin de :
@@ -976,8 +977,8 @@ suppléants, des juges assesseurs et des juges de conseils de prud’hommes) ave
 k) abrogeant la loi constitutionnelle sur le référendum obligatoire en matière financière, du 9 mars 1927, et la remplaçant par d’autres dispositions, du 21 février 1931;
 l) abrogeant la loi constitutionnelle du 13 septembre 1919 pour l’élection par le peuple des députés au Conseil des Etats et la remplaçant par des dispositions nouvelles, du 9 mai
 1931.
-Art. 182 (106) Dispositions transitoires
 
+Art. 182 (106) Dispositions transitoires
 1 L’abrogation de l’article 156, alinéa 2, n’entre en vigueur qu’au moment où la loi adoptée en application de l’article 125A, alinéa 3, a réglé les rapports entre l’Etat et la Ville de Genève
 concernant la délégation à cette dernière de pouvoirs de police limités.
 2 Les modifications des lois visées par l’article 160F adoptées entre le dépôt de l’initiative populaire à l’origine de l’article 160F et l’entrée en vigueur de cet article, sont soumises au
@@ -1389,3 +1390,5 @@ a. : 131/3
 01.01.2011
 129. n. : (d. : 10A >> 10B) 10A
 28.11.2010 21.12.2010
+130. n. : 160F/f; n.t. : 160F/a, 160F/b
+15.05.2011 30.08.2011
