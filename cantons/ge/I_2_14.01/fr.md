@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 14.01"
 title: "Règlement concernant le concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/177104/fr"
+version: "2011-08-30"
+source: "https://www.lexfind.ch/tolv/177105/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31570"
 format: "pdf"
 ---
@@ -60,15 +60,19 @@ n) contrôler régulièrement l’activité des entreprises de sécurité et des
 légitimation, la publicité, le port d’armes et l’utilisation des chiens;
 o) tenir à jour la liste des entreprises de sécurité autorisées; cette liste est publique. (5)
 Art. 5 Commission d’examen pour les entreprises de sécurité
-1 La commission d’examen pour les entreprises de sécurité (ci-après : commission d’examen) est composée de deux membres titulaires et de deux membres suppléants, nommés pour
-une période de quatre ans.
+1 La commission d’examen pour les entreprises de sécurité (ci-après : la commission d’examen) est composée de deux membres titulaires et de 2 membres suppléants, nommés pour
+une période de 4 ans.
 2 Elle est notamment compétente pour :
 a) faire passer les examens portant sur la connaissance de la profession d’agent de sécurité privé et de la législation applicable en la matière (art. 8, al. 1, lettre f, et art. 9, al. 2,
 du concordat);
 b) examiner les candidats conformément aux dispositions prévues par la commission concordataire.
 
-Chapitre II(1)
-Art. 6 (1)
+Chapitre II(9) Chiens d'agents de sécurité
+Art. 6 (9) Formation et test d'aptitude
+1 Préalablement à leur formation, les chiens d'agents de sécurité doivent être annoncés par les entreprises de sécurité au département, de même que leur conducteur et leur moniteur
+canin, responsable de la formation au sein de l'entreprise.
+2 Un test d'aptitude est organisé par le département et doit être réussi dans les 2 ans suivant l'annonce précitée.
+3 Tous les chiens mis à la retraite ou n'ayant pas réussi leur examen dans les délais requis sont annoncés au service de la consommation et des affaires vétérinaires.
 
 Chapitre III Procédure d’autorisation
 Art. 7 (3) Requêtes
@@ -91,11 +95,11 @@ destruction de la carte.
 3 Les frais d'établissement d'une nouvelle carte de légitimation sont à la charge de l'entreprise.
 Art. 10 Examen pour les chefs d’entreprises et de succursales
 1 L’examen est organisé par le service selon les besoins, en principe au moins une fois par année.
+
 2 Le responsable de l’entreprise de sécurité ou le chef de succursale doit être inscrit à l’examen par l’entreprise de sécurité au moyen de la formule d’inscription adéquate.
 3 Le contenu, le barème et les conditions de réussite de l’examen sont réglés par une directive de la commission concordataire (art. 8, al. 2, du concordat).
 4 En cas d’échec, le candidat peut recourir contre le résultat de l’épreuve auprès de la chambre administrative de la Cour de justice (8). Cette dernière ne peut contrôler que la légalité
 du résultat contesté, l’établissement arbitraire d’un fait étant assimilé à une violation du droit.
-
 Art. 11(1)
 Art. 12 Traitement des données concernant les personnes soumises au concordat
 1 Le service des armes, explosifs et autorisations tient un fichier des entreprises, des succursales et des agents de sécurité titulaires d’une autorisation délivrée par le canton. (3)
@@ -206,6 +210,7 @@ Entrée en vigueur
 08.12.2008
 18.05.2010
 01.01.2011
+27.07.2011
 
 30.05.2006
 12.10.2006
@@ -214,6 +219,7 @@ Entrée en vigueur
 01.01.2009
 18.05.2010
 01.01.2011
+30.08.2011
 
 Modifications :
 1. n. : 2/2d, 3/e;
@@ -226,3 +232,4 @@ a. : chap. II, 6, 8-9, 11
 6. n.t. : 13/1
 7. n.t. : rectification selon 7C/1, B 2 05 (2/1)
 8. n.t. : rectification selon 7C/1, B 2 05 (10/4)
+9. n. : chap. II, 6
