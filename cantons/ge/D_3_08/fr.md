@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 08"
 title: "Loi sur l'imposition des personnes physiques"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/179573/fr"
+version: "2011-08-30"
+source: "https://www.lexfind.ch/tolv/179575/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31836"
 format: "pdf"
 ---
@@ -342,7 +342,7 @@ maternité, et aux caisses d'assurances contre le chômage, ainsi que celles ver
 b) les versements du contribuable à une institution de prévoyance professionnelle, au sens et dans les limites du droit fédéral;
 c) les versements du contribuable en vue d'acquérir des droits contractuels dans une institution reconnue de prévoyance individuelle liée, au sens et dans les limites du droit
 fédéral;
-d) 1° les primes d'assurances sur la vie et les intérêts échus des capitaux d'épargne, à concurrence de 3 300 Fpour les époux vivant en ménage commun, respectivement
+d) 1° les primes d'assurances sur la vie et les intérêts échus des capitaux d'épargne, à concurrence de 3 300 F pour les époux vivant en ménage commun, respectivement
 2 200 F pour le contribuable célibataire, veuf, divorcé, séparé de corps ou de fait.
 Ces limites sont portées au double lorsque les deux époux, respectivement le contribuable célibataire, veuf, divorcé ou séparé, ne sont pas affiliés à une institution de
 prévoyance professionnelle ou de prévoyance individuelle liée. Lorsque, au sein du couple, un seul des deux conjoints est affilié à une telle institution, la limite prévue pour
@@ -390,17 +390,20 @@ Lorsque les époux vivent en ménage commun, un montant de 500 F est déduit du 
 profession, du commerce ou de l'entreprise de l'autre; une déduction analogue est accordée lorsque l'un des conjoints fournit un travail important pour seconder l'autre dans sa
 profession, son commerce ou son entreprise.
 Art. 37 Déduction des dons
-Sont déduits du revenu les dons en espèces et sous forme d’autres valeurs patrimoniales en faveur de personnes morales qui ont leur siège en Suisse et sont exonérées de l’impôt en
-raison de leurs buts de service public ou d’utilité publique, jusqu’à concurrence de 20% des revenus diminués des déductions prévues aux articles 29 à 36. Les dons en faveur de la
+1 Sont déduits du revenu les dons en espèces et sous forme d’autres valeurs patrimoniales en faveur de personnes morales qui ont leur siège en Suisse et sont exonérées de l’impôt
+en raison de leurs buts de service public ou d’utilité publique, jusqu’à concurrence de 20% des revenus diminués des déductions prévues aux articles 29 à 36. Les dons en faveur de la
 Confédération, des cantons, des communes et de leurs établissements sont déductibles dans la même mesure.
+2 Sont déduits du revenu les cotisations et les versements à concurrence d’un montant de 10 000 F en faveur d’un parti politique, pour autant alternativement que ce parti :
+a) soit inscrit au registre des partis conformément à l’article 76a de la loi fédérale sur les droits politiques, du 17 décembre 1976;
+b) soit représenté au Grand Conseil;
+c) ait obtenu au moins 3% des voix lors de la dernière élection du Grand Conseil. (2)
 Art. 38 Frais et dépenses non déductibles
 Ne peuvent pas être déduits les autres frais et dépenses, en particulier :
 a) les frais d'entretien du contribuable et de sa famille, y compris les loyers du logement et les dépenses privées résultant de sa situation professionnelle;
 b) les frais de formation professionnelle;
 c) les sommes affectées au remboursement des dettes;
 d) les frais d'acquisition, de production ou d'amélioration d'éléments de fortune, y compris les intérêts sur crédit de construction;
-e) les impôts de la Confédération, des cantons et des communes sur le revenu, sur les gains immobiliers et sur la fortune, ainsi que les impôts fonciers et les impôts étrangers
-analogues;
+e) les impôts de la Confédération, des cantons et des communes sur le revenu, sur les gains immobiliers et sur la fortune, ainsi que les impôts étrangers analogues; (3)
 f) les commissions non justifiées nominativement, qui ne sont pas conformes à l'usage commercial, ainsi que les intérêts de dettes chirographaires non justifiés;
 g) les commissions occultes, au sens du droit pénal suisse, versées à des agents publics suisses ou étrangers.
 
@@ -529,6 +532,7 @@ Section 5 Calcul de l’impôt
 Art. 41 Taux de l’impôt
 1 L’impôt de base dû pour une année fiscale est calculé, par tranche, selon le barème ci-après :
 Revenu déterminant Taux de la tranche
+
 F
 
 F
@@ -691,11 +695,11 @@ I. Principes d'estimation; II. Expertise
 L'évaluation des immeubles situés dans le canton est faite d'après les principes suivants :
 a) la valeur des immeubles locatifs est calculée en capitalisant l'état locatif annuel aux taux fixés chaque année par le Conseil d'Etat, sur proposition d'une commission d'experts,
 composée paritairement de représentants de l'administration fiscale et de personnes spécialement qualifiées en matière de propriétés immobilières et désignées par le
+
 département.
 L'état locatif annuel se détermine d'après les loyers obtenus des locaux loués et des loyers qui pourraient être obtenus de ceux susceptibles d'être loués, y compris ceux occupés
 par le propriétaire et sa famille;
 b) les immeubles servant exclusivement et directement à l'exploitation d'un commerce ou d'une industrie sont évalués en tenant compte de la valeur actuelle du terrain, des
-
 constructions et des installations qui en sont les accessoires;
 c) les immeubles servant à l'exploitation agricole et sylvicole y compris la partie de logement nécessaire au propriétaire et à sa famille sont évalués à leur valeur de rendement
 calculée selon le droit fédéral;
@@ -780,6 +784,7 @@ Art. 59 Taux de l’impôt sur la fortune
 fortune des époux vivant en ménage commun.
 Tranches
 F
+1 à
 
 Taux de la tranche Impôt maximum de la tranche Impôt total
 F
@@ -789,8 +794,6 @@ F
 F
 
 F
-
-1 à
 
 111 059
 
@@ -1053,10 +1056,10 @@ détermine d'après les fonds propres existant à la fin de l'exercice commercia
 Art. 65 Déductions sociales et barèmes
 1 Les déductions sociales et les barèmes sont déterminés d’après la situation existant à la fin de la période fiscale ou de l’assujettissement.
 2 Si les conditions d’assujettissement ne sont réalisées que durant une partie de la période fiscale, les déductions sociales sont accordées proportionnellement. Elles sont entièrement
+
 prises en considération pour le calcul du taux.
 Art. 66 Epoux; enfants sous autorité parentale
 1 En cas de mariage, les époux sont imposés globalement pour toute la période fiscale.
-
 2 En cas de décès de l'un des époux, les conjoints sont imposés globalement jusqu'au jour du décès. Le décès entraîne la fin de l'assujettissement des deux époux et le début de
 l'assujettissement du conjoint survivant.
 3 En cas de divorce ou de séparation judiciaire ou de fait, chaque époux est imposé séparément pour l'ensemble de la période fiscale.
@@ -1106,6 +1109,9 @@ Adaptation au renchérissement des barèmes et des montants
 4 Pour l’indexation des barèmes et l'adaptation des montants telles que prévues à l'article 67, alinéas 1 et 2, l'indice de renchérissement pour l'année de référence est celui pour l'année
 2009, soit 102,9 (base décembre 2005 = 100). Cette valeur correspond à la moyenne des indices mensuels genevois des prix à la consommation de septembre 2007 à août 2008.
 5 La première adaptation des montants suivant l'entrée en vigueur de la présente loi a lieu pour la période fiscale 2013.
+Modification du 15 mai 2011
+
+6 La déduction prévue à l’article 37, alinéa 2, est autorisée à compter de la période fiscale 2011. (2)
 
 RSG
 
@@ -1125,10 +1131,16 @@ Entrée en vigueur
 
 27.09.2009
 07.03.2010
+15.05.2011
+15.05.2011
 
 01.01.2011
 05.08.2010
+30.08.2011
+30.08.2011
 
 Modifications et commentaires :
 a. ad 19A, 21, 22/3, 44A, 49/3, 60 : (autre date d’entrée en vigueur)
 1. n.t. : 34/d
+2. n. : 37/2, 72/6
+3. n.t. : 38/e
