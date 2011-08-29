@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/173511/fr"
+version: "2011-08-30"
+source: "https://www.lexfind.ch/tolv/173512/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31245"
 format: "pdf"
 ---
@@ -34,7 +34,7 @@ avant-projet étudié par le département, la commune ou des particuliers.
 Elaboration du projet de plan localisé de quartier par la commune
 
 3 Les communes peuvent également solliciter en tout temps du Conseil d’Etat l’adoption, la modification ou l’abrogation d’un plan localisé de quartier concernant leur territoire. A cet
-effet, le conseil administratif, le maire, élabore, en liaison avec le département et la commission d’urbanisme, un projet de plan localisé de quartier. Sur préavis du conseil municipal
+effet, le Conseil administratif, le maire, élabore, en liaison avec le département et la commission d’urbanisme, un projet de plan localisé de quartier. Sur préavis du Conseil municipal
 exprimé sous forme de résolution, le projet est transmis au Conseil d’Etat, lequel, après s’être assuré qu’il répond sur le plan formel aux exigences légales, est alors tenu d’engager la
 procédure prévue à l’article 5.
 Proposition du Grand Conseil
@@ -42,7 +42,9 @@ Proposition du Grand Conseil
 4 Lorsque le Grand Conseil le demande par voie de motion, le département met au point un projet de plan localisé de quartier, conformément à l’alinéa 2 et en liaison avec les
 propriétaires concernés. Dans un délai de 12 mois dès l’adoption de la motion et après en avoir informé la commission d’aménagement du canton, le département est tenu d’engager la
 procédure d’adoption prévue à l’article 5.(30)
-Art. 2 (31)
+Art. 2 (38) Secteur « Praille-Acacias-Vernets »
+Sont réservées les dispositions de la loi du 23 juin 2011 relative à l’aménagement du quartier « Praille-Acacias-Vernets », modifiant les limites de zones sur le territoire des Villes de
+Genève, Carouge et Lancy, dans le secteur dit le quartier « Praille-Acacias-Vernets », selon le plan N° 29712A, visé à l'article 1 de celle-ci.
 Art. 3 (28) Plans localisés de quartier
 Contenu
 
@@ -95,7 +97,17 @@ constructibles dont chaque parcelle dispose selon le plan. Dans un délai d’un
 propriétaires la totalité de leurs avances de frais, y compris les intérêts. Dans ce cas, la taxe d’équipement prévue à l’article 4 est exigible sitôt le remboursement effectué.(32)
 12 Le délai de deux ans visé à l’alinéa 7 s’applique également aux Services industriels de Genève pour la réalisation des éléments de base du programme d’équipement visés à l’alinéa
 2, lettre b.(32)
-Art. 4 (28)
+Art. 4 (38) Catégories de logements dans le quartier « Praille-Acacias-Vernets »
+1 Les logements construits dans le périmètre du quartier « Praille-Acacias-Vernets » sur toutes les parcelles propriété d'une collectivité publique, au sens de l'article 80A de la
+constitution de la République et canton de Genève, du 24 mai 1847, sont des appartements à louer.
+2 A l'échelle de l'ensemble du périmètre, deux tiers des logements réalisés sur des parcelles propriété d'une collectivité publique sont des logements d'utilité publique au sens de la loi
+pour la construction de logements d'utilité publique, du 24 mai 2007.
+3 A l'échelle de l'ensemble du périmètre, la moitié des logements réalisés sur des parcelles propriété d'une collectivité publique sont soumis au régime de l'article 16 de la loi générale
+sur le logement et la protection des locataires, du 4 décembre 1977, étant précisé que 22% de l'ensemble des logements réalisés sur des parcelles propriété d'une collectivité publique
+sont des logements de la catégorie HBM (article 16, alinéa 1, lettre a).
+4 Afin de réaliser un aménagement du territoire équilibré et de qualité, les échanges entre, d'une part, des parcelles propriété d'une collectivité publique dans le périmètre « PrailleAcacias-Vernets » et, d'autre part, des parcelles privées hors du périmètre « Praille-Acacias-Vernets » sont admis. Les terrains acquis hors du périmètre « Praille-Acacias-Vernets » par
+
+ce biais doivent être affectés à des logements d'utilité publique ou à des équipements publics.
 Art. 5 (24) Procédure d’adoption
 Enquête publique
 
@@ -107,13 +119,12 @@ Observations
 2 Pendant la durée de l’enquête publique, chacun peut prendre connaissance du projet à la mairie ou au département et adresser à ce dernier ses observations.
 Préavis communal
 
-3 Simultanément à l’ouverture de l’enquête publique, le département transmet à la commune le projet de plan pour qu’il soit porté à l’ordre du jour du conseil municipal. A l’issue de
+3 Simultanément à l’ouverture de l’enquête publique, le département transmet à la commune le projet de plan pour qu’il soit porté à l’ordre du jour du Conseil municipal. A l’issue de
 l’enquête, le département transmet à la commune les observations reçues. L’autorité municipale doit communiquer son préavis dans un délai de 45 jours à compter de la réception des
-
 observations. Son silence vaut approbation sans réserve.
 4 L'enquête publique visée à l'alinéa 1 est toutefois facultative en cas d'accord des propriétaires concernés et lorsque le périmètre du projet de plan localisé de quartier est compris dans
 celui d'un plan directeur de quartier en force depuis moins de 10 ans. En l'absence d'enquête publique, le département transmet à la commune le projet de plan pour qu’il soit porté à
-l’ordre du jour du conseil municipal. L’autorité municipale doit alors communiquer son préavis dans un délai de 45 jours à compter de la réception du projet de plan. Son silence vaut
+l’ordre du jour du Conseil municipal. L’autorité municipale doit alors communiquer son préavis dans un délai de 45 jours à compter de la réception du projet de plan. Son silence vaut
 approbation sans réserve.(30)
 Projet de décision
 
@@ -178,9 +189,9 @@ les cas d’incendie. Sur la demande des intéressés, le département(33) peut 
 d’expropriation, une aggravation quelconque des charges de l’Etat ou des communes.
 Art. 13
 1 Les restrictions au droit de bâtir résultant de l’article 12 sont d’une durée indéterminée. Toutefois, dès l’approbation des plans de voies nouvelles par le Grand Conseil, l’Etat est tenu
-d’acquérir, dans un délai de deux ans après que la demande lui en a été faite par un propriétaire, toute parcelle non bâtie qui, au moment de l’adoption du plan, se trouve dans sa
-totalité sur l’emplacement d’une voie projetée ou est touchée par cette voie de telle sorte que les parties non atteintes sont inaptes à recevoir une construction convenable.
-2 Tout propriétaire intéressé peut en outre demander au Conseil d’Etat, dès l’expiration d’un délai de six ans à partir de l’approbation du plan d’extension, la modification ou la
+d’acquérir, dans un délai de 2 ans après que la demande lui en a été faite par un propriétaire, toute parcelle non bâtie qui, au moment de l’adoption du plan, se trouve dans sa totalité
+sur l’emplacement d’une voie projetée ou est touchée par cette voie de telle sorte que les parties non atteintes sont inaptes à recevoir une construction convenable.
+2 Tout propriétaire intéressé peut en outre demander au Conseil d’Etat, dès l’expiration d’un délai de 6 ans à partir de l’approbation du plan d’extension, la modification ou la
 suppression du tracé d’une rue, route ou chemin qui n’a pas été amorcé.
 3 Le Conseil d’Etat est tenu de soumettre la question au Grand Conseil dans un délai de 6 mois, en lui présentant soit un projet de modification ou de suppression, soit un projet de
 confirmation du tracé précédemment adopté.
@@ -190,6 +201,7 @@ Lorsqu’un plan d’extension est modifié ou supprimé, le propriétaire qui a
 Art. 15
 Toute demande de réparation du préjudice causé du fait de changement apporté à un plan d’extension doit être adressée par écrit, et à peine de forclusion, au Conseil d’Etat, dans un
 délai de 6 mois, dès la signification aux propriétaires intéressés, par le département, de la décision concernant la suppression ou la modification du plan. Pour l’estimation du
+
 dommage, il est procédé de la même façon qu’en cas d’expropriation pour la fixation de l’indemnité.
 
 Chapitre IIA(14) Plans d’utilisation du sol et règlements d’application(15)
@@ -200,7 +212,6 @@ et en limitant les nuisances qui pourraient résulter de l’activité économiq
 leur conseil municipal.
 2 Le Conseil d’Etat peut imposer aux communes un délai jusqu’à 5 ans pour qu’elles adoptent leurs plans d’utilisation du sol et leurs règlements d’application. Elles rendent public
 l’engagement d’une étude d’élaboration d’un plan d’utilisation du sol.
-
 3 Les présentes dispositions ne s’appliquent pas à la construction et à la transformation de bâtiments destinés principalement à un équipement public de la Confédération, de l’Etat de
 Genève, de la Ville de Genève et d’établissements ou de fondations de droit public. De même, la construction de bâtiments destinés aux organisations intergouvernementales, au
 bénéfice d’un accord de siège, sur des terrains propriété de la Confédération, de l’Etat de Genève ou de la Ville de Genève, n’est pas soumise aux plans d’utilisation du sol. (25)
@@ -270,17 +281,17 @@ conformément aux articles 145, 146 et 149 de la loi sur les constructions et le
 comme en matière d’impôts.
 Art. 24
 1 Elles produisent intérêt à 4% l’an dès l’approbation par l’autorité compétente du compte de construction de la voie exécutée ou, si le sectionnement en a été décidé, de la section de
+
 voie exécutée. Elle sont exigibles, en capital et intérêts, comme suit :
 a) pour les immeubles bâtis, sitôt après cette approbation de compte;
 b) pour les immeubles non bâtis :
-1° au fur et à mesure et dans la proportion de la revente;
-2° dès qu’il est élevé sur le terrain une construction ayant accès à la route;
-3° en tout cas cinq ans après l’approbation du compte de construction de la voie.
+1° au fur et à mesure et dans la proportion de la revente,
+2° dès qu’il est élevé sur le terrain une construction ayant accès à la route,
+3° en tout cas 5 ans après l’approbation du compte de construction de la voie.
 2 Le Conseil d’Etat peut, suivant le cas, étendre les délais de paiement.
 
 Chapitre IV Etendue de l’expropriation
 Art. 25
-
 1 Le Conseil d’Etat a le droit de poursuivre l’expropriation des immeubles situés à une distance inférieure à 25 mètres des alignements prévus.
 2 Il a en outre le droit d’exproprier, dans leur totalité, les parcelles atteintes, s’il n’en reste qu’une partie ne permettant pas d’y élever des constructions salubres ou d’un aspect
 convenable.
@@ -422,12 +433,14 @@ Entrée en vigueur
 18.05.2010
 28.11.2010
 01.01.2011
+23.06.2011
 
 30.05.2006
 05.08.2010
 18.05.2010
 01.01.2011
 01.01.2011
+30.08.2011
 
 Modifications :
 1. n. : 1bis, 4/2 phr. 2; n.t. : chap. V, 33
@@ -473,3 +486,4 @@ n.t. : 3/3, 3/11-12
 35. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 36. n.t. : 21/2
 37. n.t. : rectification selon 7C/1, B 2 05 (15F/1)
+38. n. : 2, 4
