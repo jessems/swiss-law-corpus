@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 65.01"
 title: "Règlement d’exécution de la loi sur les cimetières"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/170584/fr"
+version: "2011-08-30"
+source: "https://www.lexfind.ch/tolv/170585/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30960"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 16 juin 1956
 (Entrée en vigueur : 11 juillet 1956)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi sur les cimetières, du 20 septembre 1876;
 vu la loi sur l’état civil, du 19 septembre 1953;
 vu l’ordonnance fédérale sur l’état civil, du 28 avril 2004; (8)
@@ -32,8 +32,7 @@ Art. 1 Tranquillité
 2 L’ordre, la décence et la tranquillité doivent toujours y régner.
 3 Nul ne peut, sans autorisation, y cueillir des fleurs, y couper de l’herbe ou en emporter des objets quelconques.
 Art. 2 Entrée
-1 L’entrée des cimetières est interdite aux enfants non accompagnés de personnes adultes.
-2 Il est également interdit d’y introduire des chiens ou tout autre animal.
+L’entrée des cimetières est interdite aux enfants non accompagnés de personnes adultes.
 Art. 3 Fossoyeurs
 Les fossoyeurs chargés des inhumations sont placés sous la surveillance immédiate des maires ou de leurs délégués. Ils doivent veiller au bon ordre et à l’entretien des cimetières.
 Art. 4 Fosses
@@ -97,8 +96,8 @@ Refus
 médecine légale. Sinon, il en informe la police.
 Art. 12(9) Confirmation de l'annonce d'un décès
 L'officier de l'état civil délivre la confirmation de l'annonce d'un décès sur la base du certificat de décès et de la déclaration de décès.
-
 Art. 13(2) Inhumation
+
 1 L’inhumation ne peut avoir lieu que 48 heures après le décès, sauf en cas d’urgence et sur décision du département de la sécurité, de la police et de l’environnement (11) (ci-après :
 département).
 2 L’heure de l’inhumation est fixée par l’administration municipale du lieu de sépulture, selon l’ordre chronologique des décès.
@@ -199,6 +198,7 @@ Entrée en vigueur
 26.01.2005
 28.02.2006
 18.05.2010
+27.07.2011
 
 18.08.1966
 20.02.1975
@@ -209,6 +209,7 @@ Entrée en vigueur
 03.02.2005
 28.02.2006
 18.05.2010
+30.08.2011
 
 Modifications :
 1. n.t. : 6/2b
@@ -224,3 +225,4 @@ a. : chap. III, 16-17, chap. V, 23
 9. n.t. : 12, 13/3
 10. n.t. : rectification selon 7C/1, B 2 05 (18, 20, 21, 24)
 11. n.t. : rectification selon 7C/1, B 2 05 (13/1, 18/1, 20/2, 20/3, 21/1, 21/2, 24)
+12. a. : 2/2
