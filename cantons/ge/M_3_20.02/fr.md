@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 20.02"
 title: "Règlement d’application de la loi fédérale sur les épizooties"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/170246/fr"
+version: "2011-08-30"
+source: "https://www.lexfind.ch/tolv/170247/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30924"
 format: "pdf"
 ---
@@ -108,30 +108,16 @@ canton de Genève.
 2 Les personnes qui acquièrent ou prennent en charge un chien pour plus de trois mois sont tenus d’annoncer dans les 10 jours le changement d’adresse et de détenteur à l’exploitant
 de la banque de données « Animal Identity Service » (ANIS).(23)
 3 Le détenteur doit annoncer la mort d’un chien dans les 10 jours. (23)
-4 L’attestation de l’identification des chiens au moyen de la puce électronique doit être présentée pour l’obtention de la marque de contrôle prévue à l’article 392 de la loi générale sur
-les contributions publiques, du 9 novembre 1887, dont les chiens doivent, en outre, être porteurs. (23)
-5 Demeurent réservées les dispositions de l’article 394 de la loi générale sur les contributions publiques, du 9 novembre 1887. (23)
 
 Section 2 Police des chiens et des animaux dangereux
 Art. 26 Animaux dangereux
 Il est interdit au propriétaire ou à toute personne qui a la garde d’un animal dangereux de le laisser circuler en liberté.
-Art. 27 Sanctions
-1 Est punissable : le propriétaire ou détenteur d’un chien, qui excite cet animal ou ne le retient pas, lorsqu’il :
-a) attaque, poursuit ou effraie les passants sur la voie publique, quand même il n’en résulte aucun mal ni dommage;
-b) attaque ou poursuit les personnes inoffensives, même dans une propriété privée.
-2 Le département de la sécurité, de la police et de l’environnement (25) peut faire abattre tout chien ou autre animal qui blesse grièvement quelqu’un ou qui effraie ou poursuit
-habituellement les gens.
+Art. 27(27)
 Art. 28(23) Mesures sanitaires
 1 En cas de morsure, le propriétaire ou détenteur d'un animal est tenu de fournir, dans chaque cas et dans le plus bref délai, au service, un certificat sanitaire établi pour la circonstance
 par un vétérinaire diplômé.
 2 La gendarmerie établit et adresse sans délai, au service, une carte d'annonce pour tous les cas dont elle a connaissance de blessures ou morsures par des animaux.
-Art. 29 Interdiction d’accès
-Il est interdit à tout propriétaire ou détenteur de chien de le faire ou laisser entrer dans les églises et leurs dépendances, dans les salles de spectacles, dans les locaux employés pour
-la vente de denrées alimentaires, ainsi que dans les bains et piscines publics, les établissements hospitaliers, les écoles et sur les places de jeux.
-Art. 29A(7) Dérogation
-1 Le département peut accorder une dérogation aux personnes dont le déplacement nécessite l’utilisation d’un chien-guide.
-2 L’autorisation est délivrée sur demande écrite, accompagnée d’un certificat médical attestant cette nécessité.
-3 Elle peut être retirée en tout temps si le comportement de l’animal sur les lieux indiqués à l’article 29 donne lieu à des plaintes justifiées.
+[Art. 29, 29A] (27)
 
 Section 3 Transport d’animaux
 Art. 30(23) Surveillance du transport
@@ -167,7 +153,6 @@ Les animaux ne peuvent être conduits en estivage sur territoire français que s
 a) ils doivent avoir fait l'objet d'une visite vétérinaire officielle préalable;
 b) ils doivent avoir subi les traitements, et le cas échéant les vaccinations, ordonnés par le vétérinaire cantonal;
 c) ils doivent être séparés du bétail étranger par une double clôture;
-
 d) le pâturage sur lequel ils sont conduits doit être équipé de chalets ou d'abris fermés et pourvus de nourriture et d'eau en suffisance.
 Art. 36 Vaccinations
 1 Les vaccinations obligatoires prescrites par le vétérinaire cantonal doivent être effectuées par des vétérinaires diplômés, autorisés par le Conseil d’Etat à pratiquer dans le canton.
@@ -180,6 +165,7 @@ par l'ordonnance fédérale sur les épizooties doivent être réduites ou, en c
 Art. 39(23) Conditions pour l’octroi des indemnités
 Peuvent seuls être mis au bénéfice de l'indemnité prévue les cas d'épizooties survenus en cours d'estivage sur des animaux remplissant les conditions de l'article 35 et pour lesquels le
 rapport d'un laboratoire reconnu officiellement peut être produit.
+
 Art. 40 Dispositions réservées
 Les dispositions contenues dans le règlement du Conseil d’Etat sur l’estivage, ainsi que celles prises par le canton ou le pays sur les alpages duquel sont conduits les animaux, restent
 réservées.
@@ -243,7 +229,6 @@ Il est interdit de nourrir des porcs, même occasionnellement, avec des produits
 animale, du 23 juin 2004, sans autorisation écrite du service.
 Art. 53(23) Installations
 L'autorisation n'est délivrée qu'aux exploitants qui disposent d'une installation conforme aux exigences mentionnées aux articles 41 à 45 de l'ordonnance fédérale sur les épizooties.
-
 Art. 54(23) Traitement des déchets
 Les déchets doivent subir un traitement conforme aux exigences mentionnées aux articles 41 à 45 de l'ordonnance fédérale sur les épizooties.
 Art. 55 Récipients
@@ -255,6 +240,7 @@ Art. 56(23)
 Section 13 Laboratoires de diagnostics vétérinaires
 Art. 57(23) Autorisation
 Quiconque désire créer, exploiter ou modifier un laboratoire de diagnostic vétérinaire doit en obtenir l'autorisation du département sur préavis du service qui en fixe les conditions.
+
 Art. 58(23) Fermeture
 Le département, sur préavis du service, peut en tout temps ordonner la fermeture temporaire ou définitive d'un tel établissement lorsque les conditions fixées ne sont pas respectées.
 [Art. 59, 59A, 59B, 60, 60A, 60B] (23)
@@ -324,7 +310,6 @@ La révocation ou la modification de toute mesure de police des épizooties n’
 
 Chapitre VI Indemnités allouées pour les dommages causés par les épizooties
 Section 1 Indemnités pour animaux contaminés
-
 Art. 71 Définition
 1 Les animaux sont contaminés :
 a) s’ils présentent des symptômes caractéristiques et des lésions organiques de maladies;
@@ -340,6 +325,7 @@ a) s’il est indemne de tout symptôme de maladie ou lésion organique suspecte
 b) s’il ne peut être présumé avoir été exposé récemment, directement ou indirectement à la contagion.
 Art. 73 Indemnité
 Une indemnité de 90% de la valeur des animaux, produit de la vente compris, est allouée au propriétaire dont les animaux sains :
+
 a) succombent ou doivent être abattus ou détruits par suite d’une intervention ordonnée par l’autorité;
 b) doivent être abattus ou détruits par ordre du vétérinaire cantonal pour prévenir la propagation de l’une des épizooties mentionnées à l’article 61, ainsi que celle de
 l’hypodermose et de la gale des moutons.
@@ -405,7 +391,6 @@ Les frais de vaccination sont à la charge du propriétaire de l’animal.
 Art. 97B(5) Vaccination d’autres animaux
 Lorsque les circonstances l’exigent, le vétérinaire cantonal peut rendre obligatoire la vaccination d’autres animaux.
 Art. 98(5) Frais pour bétail bovin, ovin, caprin
-
 Pour le bétail bovin, ovin et caprin, l’Etat prend en charge :
 a) la totalité des frais lorsque la vaccination est obligatoire;
 b) les frais de vaccin lorsqu’il s’agit de vaccinations volontaires.
@@ -418,6 +403,7 @@ Art. 98B(6) Frais pour examens
 Chapitre X Recours et dispositions pénales
 Art. 108 Recours
 Il peut être recouru dans les 5 jours à la chambre administrative de la Cour de justice (26) contre toute décision prise par un organe de la police des épizooties.
+
 Art. 109 Sanctions
 1 Les contrevenants aux dispositions du présent règlement, ainsi qu'aux prescriptions de l'autorité fédérale et aux décisions d'exécution qui sont prises par les autorités compétentes,
 sont passibles des dispositions pénales de la loi fédérale sur les épizooties, du 1 er juillet 1966, et de son ordonnance d'exécution, du 27 juin 1995. (23)
@@ -494,6 +480,7 @@ chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107
 24. n.t. : rectification selon 7C/1, B 2 05 (31/2)
 25. n.t. : rectification selon 7C/1, B 2 05 (1/1, 1/3, 19, 27/2, 32)
 26. n.t. : rectification selon 7C/1, B 2 05 (108)
+27. a. : 25/4, 25/5, 27, 29, 29A
 
 16.10.1970 27.10.1970
 01.06.1971 21.06.1971
@@ -525,3 +512,4 @@ chap. IX (107C, 107D, 107E), section 13 du chap. IX (107F, 107G, 107H, 107I ,107
 11.11.2008 11.11.2008
 18.05.2010 18.05.2010
 01.01.2011 01.01.2011
+27.07.2011 30.08.2011
