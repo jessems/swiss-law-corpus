@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 35"
 title: "Loi générale sur les zones de développement"
 lang: "fr"
-version: "2011-01-18"
-source: "https://www.lexfind.ch/tolv/176540/fr"
+version: "2011-08-30"
+source: "https://www.lexfind.ch/tolv/176541/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31521"
 format: "pdf"
 ---
@@ -41,6 +41,8 @@ e) pour des projets de constructions ou installations conformes au 1 er prix d�
 base d’un cahier des charges accepté par le département chargé de l’aménagement.(27)
 3 Les conditions fixées par les autorisations de construire délivrées en application de l’alinéa précédent peuvent notamment fixer tout ou partie des éléments visés à l’article 3, alinéas 1
 et 2, de la présente loi.(27)
+4 Sont réservées les dispositions de la loi du 23 juin 2011 relative à l’aménagement du quartier « Praille-Acacias-Vernets », modifiant les limites de zones sur le territoire des Villes de
+Genève, Carouge et Lancy, dans le secteur dit le quartier « Praille-Acacias-Vernets », selon le plan N° 29712A, visé à l'article 1 de celle-ci. (31)
 Art. 3 (20) Plans localisés de quartier
 Contenu
 
@@ -102,9 +104,9 @@ b) les modalités selon lesquelles les espaces libres prévus par le plan sont, 
 commune si elle en fait la demande;
 c) la répartition du coût des terrains destinés à des installations d’intérêt public;
 d) les garanties (notamment servitudes, engagements financiers) fixées dans chaque cas particulier pour assurer la réalisation de l’ensemble et, le cas échéant, les remaniements
+
 parcellaires nécessaires.
 2 A défaut de règlement de quartier adopté spécialement ou de conventions particulières, les dispositions du règlement type annexé au règlement d’exécution de la présente loi sont
-
 applicables et le Conseil d’Etat fixe de cas en cas les participations aux frais d’équipement et les conditions relatives à la limitation des loyers ou des prix.
 3 En règle générale, les prestations prévues à l’alinéa 1, lettres a et c, sont assurées par le paiement d’une taxe d’équipement calculée en fonction des frais d’équipement public du
 quartier considéré, de l’importance et de la destination des constructions et installations projetées.
@@ -132,6 +134,16 @@ au Grand Conseil.
 5 Si les circonstances l'exigent, le département des constructions et des technologies de l'information peut accepter de déroger aux proportions énoncées dans le présent article. Dans
 de tels cas, celui qui réalise des logements doit offrir des compensations équivalentes, de manière à ce que les proportions soient respectées à l'échelle du plan localisé de quartier, du
 plan de zone, voire de la région considérée. Dans des cas de peu d'importance, le département peut exceptionnellement renoncer à cette exigence.
+Art. 4B (31) Catégories de logements dans le quartier « Praille-Acacias-Vernets »
+1 Les logements construits dans le périmètre du quartier « Praille-Acacias-Vernets » sur toutes les parcelles propriété d'une collectivité publique, au sens de l'article 80A de la
+constitution de la République et canton de Genève, du 24 mai 1847, sont des appartements à louer.
+2 A l'échelle de l'ensemble du périmètre, deux tiers des logements réalisés sur des parcelles propriété d'une collectivité publique sont des logements d'utilité publique au sens de la loi
+pour la construction de logements d'utilité publique, du 24 mai 2007.
+3 A l'échelle de l'ensemble du périmètre, la moitié des logements réalisés sur des parcelles propriété d'une collectivité publique sont soumis au régime de l'article 16 de la loi générale
+sur le logement et la protection des locataires, du 4 décembre 1977, étant précisé que 22% de l'ensemble des logements réalisés sur des parcelles propriété d'une collectivité publique
+sont des logements de la catégorie HBM (article 16, alinéa 1, lettre a).
+4 Afin de réaliser un aménagement du territoire équilibré et de qualité, les échanges entre, d'une part, des parcelles propriété d'une collectivité publique dans le périmètre « PrailleAcacias-Vernets » et, d'autre part, des parcelles privées hors du périmètre « Praille-Acacias-Vernets » sont admis. Les terrains acquis hors du périmètre « Praille-Acacias-Vernets » par
+ce biais doivent être affectés à des logements d'utilité publique ou à des équipements publics.
 Art. 5 (10) Besoins d’intérêt général
 1 En exécution de l’article 2, alinéa 1, lettre b, la délivrance de l’autorisation de construire est subordonnée à la condition que :
 Logements destinés à la location
@@ -194,6 +206,7 @@ Modification d'un projet de plan localisé de quartier en cours de procédure
 
 6 Seules les modifications essentielles du projet de plan localisé de quartier, soit celles qui ont pour conséquence un changement fondamental de ses caractéristiques, nécessitent
 l'engagement d'une nouvelle procédure.(21)
+
 Publication
 
 7 A l’issue du délai référendaire, le projet de plan localisé de quartier fait l’objet d’une publication dans la Feuille d’avis officielle et d’affichage dans la commune. (21)
@@ -211,7 +224,6 @@ b) ouverture d’une nouvelle procédure d’opposition, ou
 c) procédure menée simultanément avec celle relative à un projet de modification du régime des zones, dans l’hypothèse visée à l’alinéa 12, dernière phrase.
 L’adoption du plan fait l’objet d’une publication dans la Feuille d’avis officielle. (21)
 10 Toutefois, dans l’hypothèse où une commune a formé une opposition au projet et que le Conseil d’Etat entend la rejeter, il en saisit préalablement le Grand Conseil qui statue sur
-
 celle-ci sous forme de résolution. Si l’opposition est acceptée, le Conseil d’Etat doit modifier le plan en conséquence. Il est ensuite procédé conformément à l’alinéa 9. (21)
 Recours
 
@@ -332,6 +344,7 @@ Entrée en vigueur
 07.03.2010
 18.05.2010
 19.11.2010
+23.06.2011
 
 30.05.2006
 31.07.2007
@@ -339,6 +352,7 @@ Entrée en vigueur
 05.08.2010
 18.05.2010
 18.01.2011
+30.08.2011
 
 Modifications :
 1. n.t. : 1, 7
@@ -376,3 +390,4 @@ n.t. : 3/3, 3/11-12
 28. n. : 3/1f; n.t. : 3/5
 29. n.t. : rectification selon 7C/1, B 2 05 (5A (note), 5A/1, 5A/2, 5A/3, 6/2, 6/3, 6/4, 6/5, 6/12)
 30. n.t. : 2/1b
+31. n. : 2/4, 4B
