@@ -1,38 +1,36 @@
 ---
 jurisdiction: "GE"
 number: "M 3 45.01"
-title: "Règlement d'application de la loi sur les conditions d'élevage, d'éducation et de détention des chiens"
+title: "Règlement d'application de la loi sur les chiens"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/169723/fr"
+version: "2011-08-30"
+source: "https://www.lexfind.ch/tolv/169724/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30879"
 format: "pdf"
 ---
 
-Règlement d'application de la loi sur les
-conditions d'élevage, d'éducation et de détention
-des chiens
+Règlement d'application de la loi sur les chiens
 (RChiens)
 
 M 3 45.01
 
 Tableau historique
-du 17 décembre 2007
-(Entrée en vigueur : 1 er janvier 2008)
+du 27 juillet 2011
+(Entrée en vigueur : 30 août 2011)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi sur les conditions d'élevage, d'éducation et de détention des chiens, du 1 er octobre 2003 (ci-après : la loi),
+vu la loi sur les chiens, du 18 mars 2011 (ci-après : la loi);
+vu la loi générale sur les contributions publiques, du 9 novembre 1887,
 arrête :
 
 Chapitre I Dispositions générales
-Art. 1 Autorité compétente
-1 Le service de la consommation et des affaires vétérinaires (ci-après : le service) et la direction générale de la nature et du paysage sont compétents pour l'application de la loi et du
-présent règlement.
-2 Ils collaborent en particulier avec la direction générale de l'agriculture, la police cantonale et les agents de sécurité municipaux.
+Art. 1 Autorités compétentes
+1 Le service de la consommation et des affaires vétérinaires (ci-après : service) est compétent pour l'application de la loi et du présent règlement.
+2 Il collabore avec les autres départements intéressés, les communes, la direction générale de l'agriculture, la direction générale de la nature et du paysage, la police cantonale et les
+agents de la police municipale.
 Art. 2 Commission consultative en matière de gestion des chiens
-1 La commission consultative en matière de gestion des chiens, prévue à l'article 22 de la loi (ci-après : la commission), est composée de 12 membres, nommés par le Conseil d'Etat,
-et comprend :(3)
-a) le vétérinaire cantonal qui la préside;
+1 La commission consultative en matière de gestion des chiens, prévue à l'article 3, alinéa 2, de la loi (ci-après : la commission), est composée de 12 membres et comprend :
+a) 1 collaborateur du service;
 b) 1 représentant de la direction générale de la nature et du paysage;
 c) 1 représentant de la brigade des chiens de la police;
 d) 1 représentant de l'Association des communes genevoises;
@@ -40,199 +38,122 @@ e) 1 représentant de la Ville de Genève;
 f) 1 représentant des milieux agricoles;
 g) 1 représentant de la société genevoise des vétérinaires;
 h) 1 représentant des milieux de protection des animaux;
-i) 1 représentant des éleveurs;
+i) 1 représentant des éleveurs de chiens;
 j) 2 représentants des éducateurs canins, dont la formation est reconnue par le service;
-k) 1 représentant des milieux de défense des propriétaires de chiens.
-2 La commission désigne en son sein un vice-président.
-3 Elle peut en tout temps faire appel à des experts, en fonction des besoins.
-4 Elle se réunit aussi souvent que nécessaire, mais au minimum 2 fois par an, sur convocation de son président.
-5 Elle tient un procès-verbal de ses séances, et son secrétariat est assuré par le service.
-6 Elle est chargée, notamment, de préaviser la désignation des espaces de liberté, au sens de l'article 23, alinéa 2, du présent règlement, ainsi que de formuler toute proposition utile
-en matière de gestion des chiens.
+k) 1 représentant des écoles canines.
+2 La commission désigne en son sein son président, son vice-président, organise son bureau et assume son secrétariat.
+3 Elle se réunit aussi souvent que nécessaire, mais au minimum une fois par an, sur convocation de son président.
 
-Chapitre II Eleveurs, commerçants et courtiers
-Art. 3 Définitions
-1 Est considéré comme éleveur toute personne qui fait porter sa chienne une fois.
-2 Est considéré comme éleveur professionnel toute personne qui fait porter sa chienne plus d'une fois ou qui élève des portées.
-3 Est considéré comme commerçant toute personne qui procède à la vente de chiens.
-4 Est considéré comme courtier toute personne servant d'intermédiaire dans le commerce de chiens.
-Art. 4 Obligation d'annonce
-1 Conformément à l'article 3, alinéa 2, de la loi, toute naissance de chiots doit être annoncée au service dans les 30 jours par le détenteur de la chienne.
+Chapitre II Elevage et commerce
+Art. 3 Obligation d'annonce
+1 Toute naissance de chiots doit être annoncée par écrit au service dans les 30 jours par le détenteur de la chienne.
 2 Les vétérinaires veillent à informer leurs clients de cette obligation, par tout moyen approprié.
-Art. 5 Conditions d'autorisation pour le commerce et le courtage
-1 L'autorisation pour le commerce et le courtage de chiens est accordée par le service aux conditions suivantes :
-a) bénéficier de connaissances approfondies sur les besoins physiologiques et comportementaux des chiens;
-b) disposer, s'agissant des commerçants, de locaux adaptés à l'élevage et à la vente de chiens.
-2 Le commerce de chiens ne peut avoir lieu sur la voie publique.
-Art. 6 Devoirs des éleveurs, des commerçants et des courtiers
-1 Les éleveurs, commerçants et courtiers sont tenus de fournir au futur détenteur du chien toutes les informations nécessaires relatives aux soins à prodiguer à ce dernier, s'agissant
-notamment de :
-a) son alimentation;
-b) la fréquence et la durée de ses sorties;
-c) son besoin de contacts sociaux;
-d) la nécessité de l'éduquer.
-2 Les éleveurs professionnels, commerçants et courtiers tiennent un registre comportant des indications sur la provenance des chiens, leur date de naissance, de vente, les
-coordonnées de l'acquéreur, ainsi que, pour les courtiers, celles de l'élevage d'origine.
-3 Ces données doivent être conservées pendant 3 ans au minimum, à compter de la vente des chiens, et le service doit pouvoir les consulter en tout temps.
+Art. 4 Autorisation d'élevage professionnel
+1 La demande d'octroi d'une autorisation d'élevage professionnel doit être formulée par écrit et être adressée au service.
+2 Cette autorisation est accordée aux conditions suivantes :
+a) l'éleveur professionnel doit bénéficier de connaissances spécifiques et approfondies sur l'élevage de chiens;
+b) l'élevage doit être affilié et agréé par une société cynologique suisse;
+c) les lignées ne doivent pas avoir été considérées par le service comme présentant un fort potentiel d'agression envers les humains et les animaux;
+d) l'éleveur doit assurer la socialisation des chiots;
+e) l'éleveur doit s'assurer que ses locaux sont conformes à la législation fédérale.
+Art. 5 Registres
+1 Conformément à la législation fédérale, les éleveurs professionnels et les commerces conservent leur registre d'élevage respectivement d'animaux pendant 3 ans au minimum, à
+compter de la naissance ou de la vente des chiens.
+2 Le service peut les consulter en tout temps.
 
-Chapitre III Educateurs et moniteurs
-Art. 7 Educateur canin
-1 Est considéré comme éducateur celui qui enseigne au détenteur la maîtrise de son chien, afin que ce dernier soit capable, notamment :
-a) d'obéir aux ordres donnés;
-b) de venir au rappel sans retard;
-c) de se promener au pied, avec ou sans laisse.
-2 Par ailleurs, l'éducateur :
-a) doit être capable de repérer les déviances comportementales à risque, ainsi que les éventuels symptômes de maltraitance et en informer le service;
-b) doit dispenser au détenteur une information relative à ses devoirs et responsabilités;
-c) doit signaler au service si un chien présente des signes d'un comportement excessivement agressif;
-d) peut dispenser un cours théorique sur la détention des chiens et la manière de les traiter à tout nouvel acquéreur de chien, quelle que soit sa race, après avoir suivi une
-instruction spécifique dispensée par le service.
-3 Le vétérinaire ayant suivi l'instruction spécifique mentionnée à l'article 7, alinéa 2, lettre d, est également habilité à dispenser le cours théorique précité.
-Art. 8 Cours théorique
-1 Le contenu du cours théorique mentionné à l'article 7, alinéa 2, lettre d, ci-dessus, est élaboré par le service.
-2 Par nouvel acquéreur au sens de l'article 7, alinéa 3, de la loi, on entend tout détenteur ayant acheté un chien ou l'ayant reçu à titre gratuit (donation) après le 31 juillet 2007 et qui
-n’est pas encore au bénéfice d'une attestation officielle.
-3 Le cours doit être suivi par le nouvel acquéreur dans les douze mois suivant l'acquisition de son animal et dûment attesté par un éducateur ayant suivi la formation décrite à l'article 7,
-alinéa 3, de la loi. Les attestations de cours sont transmises au service dans les dix jours par les éducateurs et les vétérinaires ayant suivi ladite formation.
-Art. 9 Moniteur canin
-Est considérée comme moniteur canin toute personne engagée dans un club affilié à la société cynologique suisse (SCS), enseignant les disciplines de concours, conformément aux
+Chapitre III Conditions de détention
+Art. 6 Dispense de formation théorique
+Le service accorde une dispense de suivre le cours théorique prévu par la loi si la personne souhaitant détenir un chien prouve qu'elle en a déjà détenu un en présentant notamment :
+a) une marque de contrôle antérieure au 1 er septembre 2008;
+b) une attestation fiscale pour une marque de contrôle antérieure au 1 er septembre 2008;
+c) un récépissé attestant du paiement de l'impôt relatif au chien antérieur au 1 er septembre 2008;
+d) un carnet de vaccination contenant des vaccins enregistrés avant le 1 er septembre 2008 et portant le nom du requérant.
+Art. 7 Educateur canin agréé
+1 Les éducateurs canins sont agréés par le service après avoir suivi une formation théorique et une formation pratique dispensées par celui-ci.
+2 Le vétérinaire cantonal peut reconnaître comme éducateur canin agréé (ci‑après : éducateur canin) toute personne ayant suivi une autre formation qu'il juge équivalente à celle
+reconnue par l'Office vétérinaire fédéral.
+3 Les éducateurs canins sont également astreints à suivre une formation continue conformément à la législation fédérale.
+4 Les éducateurs canins sont autorisés à enseigner la cynologie de manière générale, àdispenser les formations théoriques et pratiques prévues par la loi ainsi qu'à faire passer des
+tests de maîtrise et de comportement (TMC).
+5 De la même manière que les éducateurs canins, les vétérinaires praticiens sont habilités à dispenser la formation théorique prévue par la loi après avoir suivi une formation spécifique
+dispensée par le service.
+Art. 8 Evaluation dans le cadre du programme de prévention
+Les chiens et leurs détenteurs intervenant dans le programme de prévention des accidents par morsure doivent avoir réussi l'évaluation dispensée par le service.
+Art. 9 Collaboration entre les communes et le service concernant la marque de contrôle
+1 La commune de domicile du détenteur est chargée de délivrer la marque de contrôle.
+2 Cette marque de contrôle doit être acquise jusqu'au 1 er avril de l'année en cours ou, passé ce délai, dès l'acquisition du chien et est valable jusqu'au 31 mars de l'année suivante.
+3 Tout chien doit porter à son collier la marque de contrôle, annuelle et numérotée.
+4 Tous les chiens sont soumis à cette obligation dès qu'ils atteignent l'âge de 6 mois.
+5 Un émolument de 24 F peut être perçu à cet effet.
+6 En cas de perte de la marque de contrôle, la commune de domicile du détenteur de chien la remplace. Un émolument de 20 F est perçu pour chaque marque perdue et son
+annulation.
+7 L'attestation d'assurance-responsabilité civile présentée aux fins de la délivrance de la marque de contrôle doit certifier que le chien est assuré pour toute la durée de la validité de la
+marque de contrôle.
+8 La commune transmet chaque mois par écrit au service les numéros des marques délivrées, une liste des détenteurs ayant fourni tous les documents nécessaires à la délivrance de
+la marque de contrôle et une liste des détenteurs n'ayant pas fourni la totalité des documents, en précisant lesquels sont manquants.
+Art. 10 Conditions de l'autorisation pour promeneurs de chiens
+1 La demande d'octroi d'une autorisation pour promeneurs de chiens doit être formulée par écrit, dûment motivée et adressée au service.
+2 L'autorisation délivrée par le service est personnelle, intransmissible et est octroyée si les conditions cumulatives suivantes sont réalisées :
+a) disposer de connaissances suffisantes en matière de besoins comportementaux des chiens;
 
-exigences de la commission technique des chiens d'utilité et de sport (CTUS) ou d'un organisme jugé équivalent.
-Art. 10 Formation et perfectionnement
-1 Pour être agréé par le service, l'éducateur doit être titulaire du brevet délivré par une société cynologique suisse ou pouvoir justifier d'une formation équivalente reconnue par le
-service.
-2 L'éducateur et le moniteur sont tenus de suivre une formation continue.
-3 Les connaissances cynologiques doivent être complétées par une formation théorique, dispensée par le service, relative aux normes légales applicables aux chiens dans le canton.
-4 Le service peut vérifier en tout temps l'éducation dispensée et prendre, le cas échéant, les mesures prévues par la loi et le présent règlement.
-Art. 11 Programme de prévention
-Les personnes et les chiens intervenant dans le programme de prévention des accidents par morsure doivent être au bénéfice d'une autorisation du service.
-Art. 12 Méthodes d'éducation
-1 Les méthodes d'éducation doivent être naturelles, basées notamment sur la motivation du chien; toute contrainte physique ou psychique excessive est prohibée.
-2 Les éducateurs et moniteurs désireux d'utiliser une méthode de rééducation ayant recours à des moyens auxiliaires, tels que définis à l'article 34 de l'ordonnance fédérale sur la
-protection des animaux, du 27 mai 1981, doivent obtenir au préalable une autorisation du service.
-3 Les chiens utilisés par la police, les gardes-frontière, l'armée et les agents de sécurité au bénéfice d'une autorisation sont dressés conformément aux concordats intercantonaux et
-directives techniques y relatifs.
-
-Chapitre IV Acquisition et détention d'un chien potentiellement dangereux
-Art. 13 Principes
-1 L'acquisition et la détention d'un chien potentiellement dangereux sont soumises à autorisation délivrée par le service.
-2 La demande d'autorisation doit être adressée par écrit au service au minimum 30 jours avant l'acquisition du chien.
-3 L'autorisation est personnelle et intransmissible et ne vaut que pour le chien identifié et faisant l'objet de l'autorisation.
-4 Le titulaire de l'autorisation qui confie son chien à un tiers demeure responsable des éventuelles mesures au sens de la loi et du présent règlement.
-Art. 14 Conditions d'acquisition
-1 Les chiens potentiellement dangereux ne peuvent être acquis que :
-a) auprès d'un élevage affilié à un club cynologique suisse;
-b) auprès d'un organisme de protection des animaux suisse.
-2 L'acquisition de ces chiens à l'étranger est soumise à l'autorisation du service sur formule officielle.
-3 Si le chien est acquis sans autorisation du service, il peut être séquestré aux frais de son détenteur.
-4 Si le chien est acquis dans un élevage clandestin, il peut être séquestré ou mis à mort par le service aux frais de son détenteur.
-Art. 15 Conditions de l'autorisation de détenir
-L'octroi d'une autorisation de détention d'un chien potentiellement dangereux est soumis notamment aux conditions suivantes :
-a) la provenance du chiot doit être conforme aux articles 13 et 14 du présent règlement;
-b) le détenteur doit être majeur et n'avoir fait l'objet d'aucune sanction ou mesure administrative relative aux animaux sur le territoire suisse;
-c) le détenteur doit castrer/stériliser son animal dès que celui-ci a atteint l'âge de 7 mois, sauf contre-indication médicale dûment avérée. Un certificat du vétérinaire attestant
-l'acte chirurgical doit être transmis au service;
-d) le détenteur doit suivre avec assiduité des cours d'éducation canine dès l'acquisition du chiot, et ce jusqu'à ce que ce dernier atteigne son 24 e mois. Un rapport trimestriel établi
-par l'éducateur canin doit parvenir au service. Les frais inhérents sont à la charge du détenteur de l'animal;
-e) le détenteur doit remettre chaque année au service, dès la 3 e année du chien, un rapport d'évaluation de la maîtrise de l'animal établi par l'éducateur canin;
-f) le détenteur ne peut détenir dans son ménage un autre chien, quelle que soit la race, la taille ou le poids, qu'avec l'accord écrit du service.
-Art. 16 Demande d'autorisation de détenir
-La demande d'autorisation doit être adressée sur formule officielle au service et doit comporter les documents suivants :
-a) la provenance du chiot ;
-b) la copie recto/verso d'une pièce d'identité du requérant;
-c) la copie de l'enregistrement à Animal Identity Service (ci-après : ANIS) (puce électronique);
-d) la copie de la quittance de la médaille de l'année en cours;
-e) l'attestation d'une assurance responsabilité civile nominative;
-f) l'attestation vétérinaire de castration/stérilisation de l'animal;
-g) la copie de l'inscription aux cours d'éducation canine auprès d'un éducateur canin dûment agréé par le service.
-Art. 17 Décision de détention
-1 L'autorisation ne devient définitive et exécutoire qu'au paiement de l'émolument administratif.
-2 Si l'autorisation est refusée, le service notifie au requérant une décision motivée et décide du sort de l'animal.
-Art. 18 Obligation d'annonce
-Doivent être immédiatement annoncés au service dans un délai de 10 jours :
-a) tout changement de domicile du détenteur d'un chien dangereux ou potentiellement dangereux; la même annonce doit être faite auprès de la banque de données ANIS;
-b) la vente ou la donation des chiens visés à l'article 2A de la loi, avec indication des noms et adresses de l'acquéreur, ainsi que les motifs de ces opérations, de même que leur
-mort, leur perte ou leur vol;
-c) la naissance de chiots appartenant à des races potentiellement dangereuses, avec précision de leur race.
-
-Chapitre V Promeneur (conducteur) pour chiens
-Art. 19 Autorisation
-1 Toute personne détenant pour des promenades plus de trois chiens appartenant à des tiers doit être titulaire d'une autorisation délivrée par le service.
-2 La demande d'octroi d'une telle autorisation doit être formulée par écrit et être dûment motivée. Elle est adressée au service.
-3 L'autorisation délivrée par le service est personnelle et intransmissible.
-Art. 20 Conditions de l'autorisation
-L'autorisation de promeneur pour chiens est octroyée si, notamment, les conditions cumulatives suivantes sont réalisées :
-a) disposer de bonnes connaissances canines;
 b) être majeur et n'avoir fait l'objet d'aucune sanction ou mesure administrative relative aux animaux sur le territoire suisse;
 c) disposer d'un véhicule agréé par le service;
-d) ne pas conduire plus de six chiens sous sa responsabilité lors de la promenade;
+d) ne pas conduire plus de 5 chiens sous sa responsabilité lors de la promenade, y compris ses propres canidés;
 e) faire des trajets, entre le départ et le retour des chiens, les plus courts possibles;
-f) avoir suivi avec succès le cours défini à l'article 7, alinéa 3, de la loi.
+f) avoir suivi avec succès la formation théorique prévue par la loi ainsi qu'une formation complémentaire dispensée par le service;
+g) les nouveaux promeneurs doivent fournir un certificat de bonne vie et mœurs.
+Art. 11 Muselière
+Les chiens ayant l'obligation de porter une muselière doivent être munis d'une muselière de type dit à panier.
+Art. 12 Séjour sur le territoire du canton
+Toute personne séjournant avec son chien sur le territoire du canton durant une période inférieure à 3 mois n'est pas tenue d'enregistrer son chien auprès de la banque de données, de
+suivre les formations théorique et pratique, de s'acquitter de l'impôt sur les chiens, ni d'acquérir la marque de contrôle.
 
-Chapitre VI Accès interdits, autorisés sous conditions et libres
-Art. 21 Accès interdits
+Chapitre IV Accès interdits, autorisés sous conditions et libres
+Art. 13 Accès interdits
 1 Les lieux dans lesquels les chiens ne sont pas admis sont les suivants :
 a) les édifices religieux et leurs dépendances;
 b) les cimetières;
 c) les salles de spectacle;
 d) les établissements hospitaliers;
-e) les écoles, ainsi que leurs préaux;
-f) les bains, plages et piscines publics, ainsi que la jetée des Pâquis;
+e) les écoles ainsi que leurs préaux;
+f) les bains, plages et piscines publics ainsi que la jetée des Pâquis;
 g) les locaux employés pour la vente de denrées alimentaires;
-h) les places de jeux pour enfants, ainsi que les pataugeoires;
+h) les places de jeux pour enfants ainsi que les pataugeoires;
 i) les pelouses, massifs de fleurs et plantations des promenades, jardins et parcs publics;
-j) les parcs publics, tels que désignés par arrêté du département chargé du service de la consommation et des affaires vétérinaires (ci-après : département).
-2 Les chiens ne sont pas non plus admis :
-a) dans les réserves naturelles et forestières, ainsi que dans les secteurs mis à ban;
-
-b) sur les berges et dans l'eau, pendant les mois d’octobre à mars, pour ne pas déranger les oiseaux d'eau, dans le périmètre de la réserve d'oiseaux d'eau et de migrateurs
+j) les parcs publics, tels que désignés par arrêté du département chargé du service de la consommation et des affaires vétérinaires (ci-après : le département) sur proposition des
+communes;
+k) les réserves naturelles sauf dérogations fixées dans les plans de gestion, les réserves forestières, ainsi que les secteurs mis à ban;
+l) sur les berges et dans l'eau, pendant les mois d'octobre à mars, pour ne pas déranger les oiseaux d'eau, dans le périmètre de la réserve d'oiseaux d'eau et de migrateurs
 d'importance internationale, comprenant la rade et le cours du Rhône, ainsi que dans les vallons de la Laire et de l'Allondon, conformément à la signalisation mise en place par la
 direction générale de la nature et du paysage. Dans la mesure où les objectifs de protection ne sont pas remis en cause, la direction générale de la nature et du paysage peut
 lever ces restrictions en tout ou partie;
-c) dans toutes les cultures.
-3 Sont réservées les dispositions relatives aux personnes dont le déplacement nécessite l'utilisation d'un chien-guide.
-4 Des dérogations peuvent être accordées, à titre exceptionnel, par l'autorité compétente, ou le maître des lieux, et le service en est informé.
-5 Le département et les communes, par l'intermédiaire de leur exécutif, après consultation de la commission, sont habilités à désigner, en fonction des besoins, d'autres accès interdits.
-Art. 22 Accès autorisés sous conditions
-1 Les chiens doivent être tenus en laisse :
-a) dans les localités, ainsi que sur les voies publiques ouvertes à la circulation;
-b) dans les promenades et quais-promenades, jardins et parcs publics, ainsi que dans les emplacements analogues, accessibles au public;
+m) dans toutes les cultures.
+2 Ces interdictions ne s'appliquent pas aux personnes dont le déplacement nécessite l'utilisation d'un chien d'aveugle ou de personne handicapée.
+3 Des dérogations peuvent être accordées, à titre exceptionnel, par le service, sous réserve de la compétence de la direction générale de la nature et du paysage.
+Art. 14 Accès autorisés sous condition
+Les chiens doivent être tenus en laisse :
+a) dans les localités ainsi que sur les voies publiques ouvertes à la circulation;
+b) dans les promenades et quais promenades, jardins et parcs publics, ainsi que dans les emplacements analogues, accessibles au public;
 c) à l'aéroport de Genève-Cointrin;
 d) sur les chemins autorisés dans le site protégé du Moulin-de-Vert;
-e) à l'intérieur du périmètre de la réserve d'oiseaux d'eau et de migrateurs d'importance internationale, mentionnée à l'article 21, alinéa 2, lettre b, du présent règlement. Dans la
-mesure où les objectifs de protection ne sont pas remis en cause, la direction générale de la nature et du paysage peut lever ces restrictions en tout ou partie;
+e) à l'intérieur du périmètre de la réserve d'oiseaux d'eau et de migrateurs d'importance internationale, mentionnée à l'article 13, alinéa 1, lettre l; dans la mesure où les objectifs
+de protection ne sont pas remis en cause, la direction générale de la nature et du paysage peut lever ces restrictions en tout ou partie;
 f) en forêt, du 1 er avril au 15 juillet, ainsi que lorsque le détenteur ne possède pas la stricte maîtrise de son animal. La direction générale de la nature et du paysage peut désigner
 des secteurs et fixer des conditions, en vue d'assouplir cette obligation;
 g) dans les installations de camping.
-2 Le département et les communes, par l'intermédiaire de leur exécutif, après consultation de la commission, sont habilités à désigner, en fonction des besoins, d'autres accès autorisés
-sous conditions.
-Art. 23 Accès libres
-1 Les chiens peuvent être laissés en liberté, sous la maîtrise de leur détenteur, dans tous les lieux du domaine public non visés aux articles 21 et 22 du présent règlement.
-2 Sont habilités à désigner de nouveaux espaces de liberté, lesquels sont soumis au préavis de la commission :
-a) la direction générale de la nature et du paysage (2) pour les forêts;
-b) les agriculteurs pour les zones agricoles et après approbation de la direction générale de l'agriculture;
-c) les communes et l'Etat par l'intermédiaire de leur exécutif pour les parcs leur appartenant.
-3 Après consultation de l'exécutif des communes concernées, ces espaces font l'objet d'un arrêté du département et sont représentés sur un plan mis à disposition du public auprès du
-service, de la direction générale de la nature et du paysage, de la direction générale de l'agriculture, ainsi que des administrations communales.
-4 Les frais d'installation et d'entretien des espaces mis à disposition par des particuliers peuvent être pris en charge par le canton et les communes concernées.
+Art. 15 Accès libres
+1 Les chiens peuvent être laissés en liberté, sous la maîtrise et la responsabilité de leur détenteur, dans tous les espaces identifiés par le département.
+2 Ces espaces sont représentés sur un plan mis à disposition du public auprès du service, de la direction générale de la nature et du paysage, de la direction générale de l'agriculture,
+ainsi que des administrations communales.
+3 Les frais d'installation et d'entretien des espaces mis à disposition par des particuliers peuvent être pris en charge par le canton et les communes concernées.
 
-Chapitre VII Nuisances canines
-Art. 24 Morsures
-1 Il appartient aux agents de la force publique, aux communes, aux agents de sécurité municipaux, au corps médical, aux vétérinaires et aux éducateurs canins d'annoncer au service
-les cas de blessures dues à des morsures de chiens qui parviennent à leur connaissance.
-2 Lorsqu'un cas de morsure est signalé au service, celui-ci peut, selon la gravité, procéder à une évaluation et séquestrer immédiatement le chien. Lorsque l'animal présente des
-troubles de comportement avérés, le service ordonne sa mise à mort. Les frais résultant de ces mesures sont à la charge du détenteur du chien.
-3 Dans les cas bénins, le service peut obliger le détenteur à suivre des cours d'éducation canine.
-4 En cas de besoin, le service peut faire appel à un vétérinaire comportementaliste, les frais inhérents étant portés à la charge du détenteur.
-Art. 25 Certificat sanitaire
-Le propriétaire ou détenteur du chien ayant mordu est tenu de fournir au service, dans un délai de 3 jours, un certificat sanitaire établi pour la circonstance par un vétérinaire praticien.
-Art. 26 Vaccination des chiens contre la rage
-1 Tous les chiens âgés de plus de 5 mois doivent être obligatoirement vaccinés contre la rage.
-2 La vaccination doit être renouvelée au moins tous les ans pour les chiens franchissant la frontière, et au moins tous les 2 ans pour les autres.
-Art. 27 Chiens potentiellement dangereux
-1 Le service tient le registre des chiens visés à l'article 2A, alinéa 1, de la loi, qui est accessible aux agents de la force publique ainsi qu'aux agents de sécurité municipaux selon les
-modalités fixées par le Conseil d'Etat.
-2 En font partie, les chiens tels que :
+Chapitre V Chiens dangereux
+Art. 16 Test de maîtrise et de comportement
+1 Le service peut décider en tout temps de dispenser un test de maîtrise et de comportement à la place d'un éducateur canin.
+2 Le test de maîtrise et de comportement est obligatoirement dispensé par le service s'agissant de tous les chiens listés à l'article 17 ainsi que de tous les chiens nouvellement listés.
+Art. 17 Chiens listés
+1 Le service tient le registre des chiens visés à l'article 23, alinéa 1, de la loi, qui est accessible aux agents de la force publique, aux agents de la police municipale ainsi qu'aux gardesfaune.
+2 En font partie les chiens suivants :
 a) Am'staff;
 b) Boerbull;
 c) Cane corso;
@@ -245,36 +166,74 @@ i) Pitbull;
 j) Presa canario;
 k) Rottweiler;
 l) Tosa;
-m) Dogue de Bordeaux;(1)
-n) Bullmastiff;(1)
-o) Thaï Ridgeback Dog. (1)
-3 Cette liste peut être modifiée par le service, après consultation de la commission, en fonction de l'évolution de la classification cynologique et des relevés statistiques des morsures.
-Art. 28 Muselière
-Le port de la muselière est obligatoire :
-a) pour tous les chiens potentiellement dangereux, tels que définis à l'article 2A, alinéa 1, de la loi, sur la voie publique et dans tous les lieux d'ébats, à l'exception des espaces de
-liberté clôturés pour les chiens. Dès l'âge de 6 mois, correspondant à la période prépubère, la muselière, après habituation, est fixée de façon à empêcher le chien de mordre. Le
-modèle conseillé est du type dit à panier;
-b) pour tous les chiens faisant l'objet d'une décision individuelle de port de la muselière notifiée par le service.
-Art. 29 Hygiène
-En application des articles 17 et 18 de la loi, le canton et les communes, après consultation de la commission, veillent à proposer toute solution susceptible de remédier de façon
-efficace aux salissures provoquées par les déjections canines, notamment, en développant la mise en place de distributeurs de sacs de ramassage.
+m) Dogue de Bordeaux;
+n) Bullmastiff;
+o) Thaï Ridgeback Dog.
+3 Le Conseil d'Etat peut modifier cette liste sur proposition du service et après consultation de la commission, en fonction de l'évolution de la classification cynologique et des relevés de
+morsures.
+Art. 18 Chiens de grande taille soumis à autorisation
+1 La personne souhaitant acquérir auprès d'un tiers un chien de grande taille autorisé et âgé de plus de 18 mois et de moins de 8 ans doit s'annoncer auprès d'un éducateur canin en
+vue de passer et réussir le test de maîtrise et de comportement dans les 3 mois suivant son acquisition.
+2 Cette obligation ne s'applique pas à toute personne séjournant avec son chien de grande taille sur le territoire du canton durant une période inférieure à 3 mois.
+Art. 19 Moniteur canin
+1 Est considérée comme moniteur canin agréé (ci-après : moniteur canin) toute personne agréée comme éducateur canin par le service et ayant réussi avec succès un examen
+théorique et pratique organisépar le département chargé de la police en collaboration avec le service.
+2 Le moniteur canin doit être inscrit à cet examen par une entreprise de sécurité domiciliée sur le territoire du canton.
+3 Le moniteur canin peut uniquement dispenser son enseignement auprès de l'entreprise de sécurité qui l'a inscrit à l'examen théorique et pratique organisé par le département chargé
+de la police en collaboration avec le service.
+4 Dès qu'il est mis fin aux rapports de travail entre l'entreprise de sécurité et le moniteur canin, ce dernier perd automatiquement son agrément.
 
-Chapitre VIII Dispositions administratives et émoluments
-Art. 30 Emoluments
-1 Le service perçoit pour toute autorisation, décision et intervention faite en application de la loi et du présent règlement un émolument qui est fixé au tarif temps-horaire prévu par le
-règlement fixant les émoluments perçus par le département des affaires régionales, de l'économie et de la santé(4) et ses services, du 22 août 2006.
-2 Les autorisations ne sont délivrées que contre paiement des émoluments administratifs.
-Art. 31 Accès aux banques de données
-1 Dans le cadre de l'accomplissement des tâches qui leur sont dévolues par la loi et le présent règlement, les agents de sécurité municipaux, la police et les collaborateurs du service
-ont accès à la banque de données nationale créée en application de la législation sur les épizooties.
-2 Les modalités d'accès sont définies par le Conseil d'Etat.
+Chapitre VI Chiens errants
+Art. 20 Dommages causés par les chiens errants
+1 L'étendue de la couverture à titre subsidiaire par l'Etat des dommages causés par les chiens errants est de 50 000 F par sinistre, sans dépasser 20 000 F par victime et 8 000 F pour
+
+les dégâts matériels.
+2 Un montant de 1 F est prélevé auprès de chaque détenteur de chiens, en sus de l'impôt sur les chiens, afin de financer la garantie de l'Etat.
+Art. 21 Annonce
+La compétence pour recevoir les déclarations relatives aux chiens errants et trouvés est déléguée à la Société genevoise pour la protection des animaux et à Tierdatenbank.ch.
+
+Chapitre VII Banque de données
+Art. 22 Exploitant
+L'exploitant de la banque de données est la société Animal Identity Service AG (ci-après : ANIS).
+Art. 23 Délai d'inscription
+Toute personne domiciliée sur le territoire du canton doit faire identifier et enregistrer son chien auprès d'ANIS dans les 10 jours dès son acquisition, et ce au plus tard 3 mois après la
+naissance du chiot mais dans tous les cas avant de le céder.
+Art. 24 Accès et utilisation des données
+Dans le cadre de l'accomplissement des tâches qui leur sont dévolues par la loi et le présent règlement, les agents de la police municipale, la police cantonale et les gardes-faune ont
+accès aux données contenues dans ANIS.
+Art. 25 Données et contenu de la banque de données
+Conformément à la législation fédérale sur les épizooties, les données suivantes doivent être relevées lors de l'identification du chien :
+a) son nom;
+b) son sexe;
+c) sa date de naissance;
+d) sa race ou son type de race;
+e) son ascendance si elle est connue (numéro de la puce électronique ou du tatouage des géniteurs);
+f) la couleur de son pelage;
+g) le nom et l’adresse du détenteur chez lequel le chien est né et du détenteur au moment de l’identification;
+h) le nom du vétérinaire qui effectue l’identification;
+i) la date de l’identification.
+Art. 26 Procédure d'identification et d'enregistrement
+1 L’identification ne peut être effectuée que par des vétérinaires exerçant leur activité en Suisse.
+2 L'enregistrement est effectué auprès d'ANIS.
+
+Chapitre VIII Emoluments
+Art. 27 Emoluments
+1 Les dispenses sont émises par le service sous forme d'autorisation soumise à émoluments.
+2 Lorsque, sans excuse valable parvenue au service au moins 2 jours ouvrables à l'avance, le détenteur ne s'est pas présenté à un test de maîtrise et de comportement, l'émolument
+reste néanmoins dû au service.
 
 Chapitre IX Dispositions finales et transitoires
-Art. 32 Clause abrogatoire
-Le règlement d'application de la loi sur les conditions d'élevage, d'éducation et de détention des chiens, du 6 décembre 2004, est abrogé.
-
-Art. 33 Entrée en vigueur
-Le présent règlement entre en vigueur le 1 er janvier 2008.
+Art. 28 Clause abrogatoire
+Sont abrogés :
+a) le règlement d'application de la loi sur les conditions d'élevage, d'éducation et de détention des chiens, du 17 décembre 2007;
+b) le règlement d'exécution sur l'interdiction des chiens dangereux, du 23 avril 2008.
+Art. 29 Entrée en vigueur
+Le présent règlement entre en vigueur simultanément à la loi sur les chiens, du 18 mars 2011.
+Art. 30 Dispositions transitoires
+1 L'article 9 du présent règlement est applicable dès l'entrée en vigueur de la loi 10537, du 18 mars 2011, modifiant la loi générale sur les contributions publiques, du 9 novembre 1887.
+Dans l'intervalle, le département des finances reste l'autorité chargée de délivrer la marque de contrôle conformément à la loi générale sur les contributions publiques, du 9 novembre
+1887, et au règlement d’application de diverses dispositions de la loi générale sur les contributions publiques, du 30 décembre 1958.
+2 Le montant à prélever au sens de l’article 20, alinéa 2, s’élève à 3 F pour l’année 2011, puis à 1 F dès l’année 2012.
 
 RSG
 
@@ -282,28 +241,12 @@ Intitulé
 
 M 3 45.01
 
-R d'application de la loi sur les conditions d'élevage, d'éducation et de détention des chiens
+R d'application de la loi sur les chiens
+
+Modification : néant
 
 Date d'adoption
+27.07.2011
 
 Entrée en vigueur
-
-17.12.2007
-
-01.01.2008
-
-15.09.2008
-11.11.2008
-10.03.2010
-18.05.2010
-
-01.10.2008
-11.11.2008
-01.06.2010
-18.05.2010
-
-Modifications :
-1. n. : 27/2m, 27/2n, 27/2o
-2. n.t. : rectification selon 7C/1, B 2 05 (23/2a)
-3. n.t. : 2/1 phr. 1
-4. n.t. : rectification selon 7C/1, B 2 05 (30/1)
+30.08.2011
