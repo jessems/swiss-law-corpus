@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 3 50.07"
 title: "Règlement de la fourrière cantonale"
 lang: "fr"
-version: "2010-02-18"
-source: "https://www.lexfind.ch/tolv/169744/fr"
+version: "2011-08-30"
+source: "https://www.lexfind.ch/tolv/169746/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30881"
 format: "pdf"
 ---
@@ -18,14 +18,14 @@ Tableau historique
 du 2 mai 1990
 (Entrée en vigueur : 10 mai 1990)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 30 de la loi sur les épizooties, du 1 er juillet 1966;
 vu la loi fédérale sur la protection des animaux, du 9 mars 1978,
 arrête :
 
 Chapitre I Organisation
 Art. 1 Organisation
-1 La fourrière cantonale (ci-après : fourrière) dépend du service de la consommation et des affaires vétérinaires (ci-après : service). (2)
+1 La fourrière cantonale (ci-après : la fourrière) dépend du service de la consommation et des affaires vétérinaires (ci-après : service). (2)
 2 Elle comprend :
 a) des locaux pour le séquestre ou la mise en quarantaine d’animaux;
 b) un service d’évacuation des cadavres de petits animaux.
@@ -37,7 +37,7 @@ Art. 2 Généralités
 2 En cas d'épizootie, de maladie ou d'accident graves notamment, l'euthanasie de l'animal peut être ordonnée par le vétérinaire cantonal. (2)
 Art. 3 Dispositions applicables aux chiens et autres animaux
 1 Doivent être conduits à la fourrière :
-a) les chiens errants sans médaille;
+a) les chiens errants; (4)
 b) ceux dont le propriétaire ne peut pas être atteint;
 c) ceux qui sont séquestrés :
 1° pour des raisons de police des épizooties,
@@ -125,11 +125,14 @@ Entrée en vigueur
 01.01.2008
 
 10.02.2010
+27.07.2011
 
 18.02.2010
+30.08.2011
 
 Modifications :
 1. a. : 13
 2. n. : 7/1c, 7/1d;
 n.t. : 1/1, 1/3, 2/2, 3/2, 4/2, 5/2, 7/1b, 10
 3. a. : 8
+4. n.t. : 3/1a
