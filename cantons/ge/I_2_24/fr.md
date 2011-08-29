@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 24"
 title: "Loi sur la vente à l’emporter des boissons alcooliques"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177062/fr"
+version: "2011-08-30"
+source: "https://www.lexfind.ch/tolv/177063/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31564"
 format: "pdf"
 ---
@@ -49,6 +49,8 @@ Art. 5 Autorisation
 1 La vente à l'emporter de boissons alcooliques est soumise à l'obtention préalable d'une autorisation délivrée par le département des affaires régionales, de l'économie et de la
 santé(4) (ci-après : département).
 2 Cette autorisation doit être requise lors de chaque création ou reprise d'un commerce existant.
+Art. 5A (5) Exception
+Les producteurs de boissons fermentées du canton peuvent vendre le produit de leur récolte sans être soumis à l’obtention d’une autorisation au sens de l’article 5.
 Art. 6 Conditions personnelles
 L'autorisation est délivrée à condition que le requérant :
 a) soit de nationalité suisse, ou au bénéfice d'un permis d'établissement, ou visé par l'accord du 21 juin 1999 entre la Confédération suisse, d'une part, et la Communauté
@@ -91,9 +93,9 @@ débit de boissons et l'hébergement, du 17 décembre 1987.
 Art. 13 Sanction administrative : fermeture pour défaut d'autorisation
 1 Le département intime l'ordre de cesser immédiatement l'exploitation de tout commerce dépourvu de l'autorisation exigée par l'article 5.
 2 A défaut d'exécution spontanée, il procède à la fermeture du commerce, avec apposition de scellés.
+
 Art. 14 Sanction administrative : fermeture pour cause de perturbation de l'ordre public
 1 Si les circonstances le justifient, un officier de police peut procéder à la fermeture immédiate, avec apposition de scellés, pour une durée maximale de 4 jours, de tout commerce
-
 vendant des boissons distillées et fermentées à l'emporter, dans lequel survient une perturbation grave et flagrante de l'ordre public. Il fait rapport sans délai au département.
 2 Le département peut en outre procéder à la fermeture, avec apposition de scellés, pour une durée maximum de 4 mois, de tout commerce vendant de boissons distillées et
 fermentées à l'emporter dont l'exploitation perturbe ou menace gravement l'ordre public, notamment la sécurité et la tranquillité publiques, ou, en dépit d'un avertissement, en cas de
@@ -136,14 +138,17 @@ Entrée en vigueur
 17.11.2006
 13.03.2009
 18.05.2010
+10.06.2011
 
 30.05.2006
 27.01.2007
 01.07.2009
 18.05.2010
+30.08.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (5)
 2. n.t. : 15
 3. n.t. : 11/1
 4. n.t. : rectification selon 7C/1, B 2 05 (5/1)
+5. n. : 5A
