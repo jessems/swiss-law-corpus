@@ -4,8 +4,8 @@ sr: "0.741.611.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933"
 title: "Protocole du 5 juillet 1978 à la Convention relative au contrat de transport international de marchandises par route (CMR)"
 lang: "fr"
-version: "2008-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20080122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20080122-fr-pdf-a.pdf"
+version: "2011-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20110830/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20110830-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Conclu à Genève le 5 juillet 1978
 Instrument d’adhésion déposé par la Suisse le 10 octobre 1983
 Entré en vigueur pour la Suisse le 8 janvier 1984
 
-(Etat le 20 mars 2008)
+(Etat le 30
+
+août 2011)
 
 Les Parties au présent Protocole,
 Etant Parties à la Convention relative au contrat de transport international de marchandises par route (CMR), en date, à Genève, du 19 mai 19561,
@@ -92,7 +94,7 @@ cessera d’être en vigueur à partir de la date à laquelle la dernière de ce
 
 2
 
-Contrat de transport international de marchandises – prot.
+Contrat de transport international de marchandises. prot.
 
 0.741.611.1
 
@@ -187,9 +189,9 @@ En foi de quoi, les soussignés, à ce dûment autorisés, ont signé le présen
 
 0.741.611.1
 
-Contrat de transport international de marchandises – prot.
+Contrat de transport international de marchandises. prot.
 
-Champ d'application le 20 mars 20083
+Champ d'application le 30 août 20113
 Etats parties
 
 Ratification
@@ -199,6 +201,7 @@ Albanie
 Allemagne
 Arménie
 Autriche
+Bélarus
 Belgique
 Chypre
 Danemark
@@ -212,6 +215,7 @@ Hongrie
 Iran
 Irlande
 Italie
+Jordanie
 Kirghizistan
 Lettonie
 Liban
@@ -223,6 +227,7 @@ Moldova
 Norvège
 Ouzbékistan
 Pays-Basa
+Pologne
 Portugal
 République tchèque
 Roumanie*
@@ -230,14 +235,12 @@ Royaume-Uni
 Gibraltar
 Guernesey
 Ile de Man
-Suède
-Suisse*
-Tunisie
 
 12 janvier
 29 septembre
 9 juin
 19 février
+29 juillet
 6 juin
 2 juillet
 20 mai
@@ -251,6 +254,7 @@ Tunisie
 17 septembre
 31 janvier
 17 septembre
+13 novembre
 2 avril
 14 janvier
 22 mars
@@ -262,6 +266,7 @@ Tunisie
 31 août
 27 novembre
 28 janvier
+23 novembre
 22 août
 29 juin
 4 mai
@@ -269,9 +274,6 @@ Tunisie
 5 octobre
 9 octobre
 19 avril
-30 avril
-10 octobre
-24 janvier
 
 3
 
@@ -281,6 +283,7 @@ Entrée en vigueur
 1980
 2006 A
 1981 A
+2008 A
 1983 A
 2003 A
 1980
@@ -294,6 +297,7 @@ Entrée en vigueur
 1998 A
 1991 A
 1982 A
+2008 A
 1998 A
 1994 A
 2006 A
@@ -305,6 +309,7 @@ Entrée en vigueur
 1984 A
 1996 A
 1986 A
+2010 A
 1989 A
 2006 A
 1981
@@ -312,14 +317,12 @@ Entrée en vigueur
 1979
 1986
 1982
-1985 A
-1983 A
-1994 A
 
 12 avril
 28 décembre
 7 septembre
 20 mai
+27 octobre
 4 septembre
 30 septembre
 28 décembre
@@ -333,6 +336,7 @@ Entrée en vigueur
 16 décembre
 1er mai
 16 décembre
+11 février
 1er juillet
 14 avril
 20 juin
@@ -344,6 +348,7 @@ Entrée en vigueur
 29 novembre
 25 février
 28 avril
+21 février
 20 novembre
 27 septembre
 2 août
@@ -351,14 +356,12 @@ Entrée en vigueur
 28 décembre
 7 janvier
 18 juillet
-29 juillet
-8 janvier
-24 avril
 
 2007
 1980
 2006
 1981
+2008
 1983
 2003
 1980
@@ -372,6 +375,7 @@ Entrée en vigueur
 1998
 1991
 1982
+2009
 1998
 1994
 2006
@@ -383,6 +387,7 @@ Entrée en vigueur
 1984
 1997
 1986
+2011
 1989
 2006
 1981
@@ -390,12 +395,11 @@ Entrée en vigueur
 1980
 1987
 1982
-1985
-1984
-1994
 
+RO 1983 1938, 1985 1617, 1987 1143, 1990 1771, 1991 2271, 2005 2191, 2008 1645 et
+2011 4319.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 5
 
@@ -408,29 +412,51 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
+Slovaquie
+Suède
+Suisse*
+Tunisie
 Turkménistan
 Turquie*
 
-18 septembre 1996 A
+20 février
+30 avril
+10 octobre
+24 janvier
+18 septembre
 2 août
-1995 A
-
-17 décembre
-31 octobre
 
 *
 
 a
 
+Entrée en vigueur
+
+2008 A
+1985 A
+1983 A
+1994 A
+1996 A
+1995 A
+
+20 mai
+29 juillet
+8 janvier
+24 avril
+17 décembre
+31 octobre
+
+2008
+1985
+1984
+1994
 1996
 1995
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
 RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet
-des Nations Unies: http://untreaty.un.org/ ou obtenus à la Direction du droit international
+des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international
 public (DDIP), Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe
 
@@ -442,6 +468,7 @@ Droit de tirage spécial (DTS), de sa monnaie nationale de la manière suivante:
 La Banque nationale suisse (BNS) communique chaque jour au Fonds monétaire
 international (FMI) le cours moyen du dollar des Etats-Unis d’Amérique sur le marché des changes de Zurich. La contre-valeur en francs suisses d’un DTS est déterminée d’après ce cours du dollar et le cours en dollars du DTS, calculé par le FMI. Sur
 la base de ces valeurs, la BNS calcule un cours moyen du DTS qu’elle publie dans
-son bulletin mensuel.
+son bulletin mensu
+el.
 
 6

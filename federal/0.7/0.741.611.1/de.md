@@ -4,8 +4,8 @@ sr: "0.741.611.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933"
 title: "Protokoll vom 5. Juli 1978 zum Übereinkommen über den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR)"
 lang: "de"
-version: "2008-01-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20080122/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20080122-de-pdf-a.pdf"
+version: "2011-08-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1933_1933_1933/20110830/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1933_1933_1933-20110830-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Genf am 5. Juli 1978
 Schweizerische Beitrittsurkunde hinterlegt am 10. Oktober 1983
 In Kraft getreten für die Schweiz am 8. Januar 1984
 
-(Stand am 20. März 2008)
+(Stand am 30. August 2011)
 
 Die Vertragsparteien dieses Protokolls,
 als Vertragsparteien des am 19. Mai 19562 in Genf beschlossenen Übereinkommens
@@ -32,9 +32,9 @@ den Beförderungsvertrag im internationalen Strassengüterverkehr (CMR).
 Art. 2
 Artikel 23 des Übereinkommens wird wie folgt geändert:
 1) Absatz 3 wird durch folgenden Wortlaut ersetzt:
-...3
+…3
 2) Am Schluss dieses Artikels werden die folgenden Absätze 7, 8 und 9 hinzugefügt:
-...4
+…4
 
 Schlussbestimmungen
 Art. 3
@@ -90,7 +90,7 @@ Kraft, an dem das Übereinkommen ausser Kraft tritt.
 2
 
 Beförderungsvertrag im internationalen Strassengüterverkehr
-(CMR) – Prot.
+(CMR). Prot.
 
 0.741.611.1
 
@@ -175,9 +175,9 @@ Zu Urkund dessen haben die hierzu gehörig befugten Unterzeichneten dieses Proto
 0.741.611.1
 
 Beförderungsvertrag im internationalen Strassengüterverkehr
-(CMR) – Prot.
+(CMR). Prot.
 
-Geltungsbereich am 20. März 20085
+Geltungsbereich am 30. August 20115
 Vertragsstaaten
 
 Ratifikation
@@ -187,6 +187,7 @@ Inkrafttreten
 
 Albanien
 Armenien
+Belarus
 Belgien
 Dänemark
 Deutschland
@@ -198,6 +199,7 @@ Griechenland
 Iran
 Irland
 Italien
+Jordanien
 Kirgisistan
 Lettland
 Libanon
@@ -209,26 +211,24 @@ Moldau
 Niederlandea
 Norwegen
 Österreich
+Polen
 Portugal
 Rumänien*
 Schweden
 Schweiz*
+Slowakei
 Spanien
 Tschechische Republik
 Tunesien
 Turkmenistan
 Türkei*
-Ungarn
-Usbekistan
-Vereinigtes Königreich
-Gibraltar
-Guernsey
-Insel Man
 
 12. Januar
 2007 B
 9. Juni
 2006 B
+29. Juli
+2008 B
 6. Juni
 1983 B
 20. Mai
@@ -247,6 +247,7 @@ Insel Man
 31. Januar
 1991 B
 17. September 1982 B
+13. November 2008 B
 2. April
 1998 B
 14. Januar
@@ -268,6 +269,7 @@ Insel Man
 1984 B
 19. Februar
 1981 B
+23. November 2010 B
 22. August
 1989 B
 4. Mai
@@ -276,6 +278,8 @@ Insel Man
 1985 B
 10. Oktober
 1983 B
+20. Februar
+2008 B
 11. Oktober
 1982 B
 29. Juni
@@ -285,21 +289,12 @@ Insel Man
 18. September 1996 B
 2. August
 1995 B
-18. Juni
-1990 B
-27. November 1996 B
-5. Oktober
-1979
-5. Oktober
-1979
-9. Oktober
-1986
-19. April
-1982
 
 12. April
 2007
 7. September 2006
+27. Oktober
+2008
 4. September 1983
 28. Dezember 1980
 28. Dezember 1980
@@ -315,6 +310,8 @@ Insel Man
 1. Mai
 1991
 16. Dezember 1982
+11. Februar
+2009
 1. Juli
 1998
 14. April
@@ -334,6 +331,8 @@ Insel Man
 29. November 1984
 20. Mai
 1981
+21. Februar
+2011
 20. November 1989
 2. August
 1981
@@ -341,6 +340,8 @@ Insel Man
 1985
 8. Januar
 1984
+20. Mai
+2008
 9. Januar
 1983
 27. September 2006
@@ -349,20 +350,12 @@ Insel Man
 17. Dezember 1996
 31. Oktober
 1995
-16. September 1990
-25. Februar
-1997
-28. Dezember 1980
-28. Dezember 1980
-7. Januar
-1987
-18. Juli
-1982
 
 5
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1983 1937, 1985 1617, 1987 1143, 1990 1771, 1991 2271, 2005 2191, 2008 1645
+und 2011 4319. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
+Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 5
 
@@ -375,25 +368,50 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Inkrafttreten
+
+Ungarn
+Usbekistan
+Vereinigtes Königreich
+Gibraltar
+Guernsey
+Insel Man
 Zypern
 
+18. Juni
+1990 B
+27. November 1996 B
+5. Oktober
+1979
+5. Oktober
+1979
+9. Oktober
+1986
+19. April
+1982
 2. Juli
+2003 B
+
+16. September 1990
+25. Februar
+1997
+28. Dezember 1980
+28. Dezember 1980
+7. Januar
+1987
+18. Juli
+1982
+30. September 2003
 
 a
 
 *
 
-Inkrafttreten
-
-2003 B
-
-30. September 2003
-
 Das Protokoll findet Anwendung auf das Königreich in Europa.
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
-der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für
+jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
+der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
 Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Vorbehalte und Erklärungen
