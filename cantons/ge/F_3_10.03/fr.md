@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 10.03"
 title: "Règlement concernant la tranquillité publique"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/174953/fr"
+version: "2011-08-30"
+source: "https://www.lexfind.ch/tolv/174954/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31372"
 format: "pdf"
 ---
@@ -18,10 +18,10 @@ Tableau historique
 du 8 août 1956
 (Entrée en vigueur : 12 août 1956)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu l’article 11 de la loi sur la protection de l’environnement du 7 octobre 1983; (15)
-vu les articles 4 et 45 de l’ordonnance sur la protection contre le bruit du 15 décembre 1986; (15)
-vu l’article 2 de la loi d’application de la loi sur la protection de l’environnement du 2 octobre 1997, (15)
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu l’article 11 de la loi sur la protection de l’environnement, du 7 octobre 1983; (15)
+vu les articles 4 et 45 de l’ordonnance fédérale sur la protection contre le bruit, du 15 décembre 1986; (15)
+vu l’article 2 de la loi d’application de la loi sur la protection de l’environnement, du 2 octobre 1997, (15)
 arrête :
 
 Chapitre I(11) Tranquillité publique
@@ -50,9 +50,7 @@ Sont notamment interdits, de 21 h à 7 h, quel qu’en soit le lieu; pendant les
 nuit à proximité des établissements hospitaliers et d’instruction publique :
 a) les cris, vociférations, appels et sonneries;
 b) les claquements de portes.
-Art. 4 Chiens
-1 Tout détenteur de chien doit prendre les précautions nécessaires pour que cet animal ne trouble pas la tranquillité publique par ses aboiements ou ses hurlements.
-2 En cas de récidive, le département de la sécurité, de la police et de l’environnement (20) peut faire séquestrer le chien ou ordonner qu’il soit abattu.
+Art. 4 (21)
 Art. 5 (9) Etablissements pénitentiaires
 Est interdit aux alentours des établissements affectés à la détention préventive et à l’exécution des peines et mesures de sûreté, tout acte ou manifestation de nature à troubler la
 tranquillité et le bon ordre tant à l’intérieur qu’à l’extérieur de ces établissements.
@@ -98,9 +96,9 @@ Art. 10B(15) Tondeuses à gazon et machines à souffler les feuilles mortes
 1 L’usage des tondeuses à gazon équipées d’un moteur à explosion est interdit :
 a) de 20 h à 8 h du lundi au samedi;
 b) le dimanche et les jours fériés.
-
 2 L’usage de machines à souffler les feuilles équipées d’un moteur à explosion est autorisé du 1 er octobre au 31 janvier. Durant cette période, il est interdit d’en faire usage :
 a) de 20 h à 8 h du lundi au samedi;
+
 b) le dimanche et les jours fériés;
 c) sur les chemins forestiers.
 3 Il peut être dérogé à titre exceptionnel et sur autorisation à la restriction d'usage prévu par l'alinéa 2. Les demandes d'autorisations doivent être déposées auprès du département de
@@ -197,8 +195,10 @@ Entrée en vigueur
 01.11.2008
 
 18.05.2010
+27.07.2011
 
 18.05.2010
+30.08.2011
 
 Modifications :
 1. n. : 10bis
@@ -224,3 +224,4 @@ n.t. : 10B, 13/2
 19. n.t. : intitulé du règlement, 10B/3, 12;
 a. : 4°cons., chap. II (d. : chap. III-IV >> chap. II-III), 11A, 11B, 11C, 13
 20. n.t. : rectification selon 7C/1, B 2 05 (2/d, 4/2, 7, 8/2, 8/3, 10B/3, 10C/1, 10C/2, 10C/3)
+21. a. : 4
