@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "171.1"
 title: "Geschäftsordnung des Grossen Rates des Kantons Thurgau"
 lang: "de"
-version: "2008-05-28"
-source: "https://www.lexfind.ch/tolv/87352/de"
+version: "2011-08-31"
+source: "https://www.lexfind.ch/tolv/87355/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17723"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ Unvereinbarkeit
 1) Fassung gemäss GRB vom 14. Mai 2008.
 2) 101
 
-2/2008
+1/2012
 
 1
 
@@ -110,7 +110,7 @@ Stimmenzählenden.
 
 2
 
-2/2008
+1/2012
 
 Geschäftsordnung des Grossen Rates des Kantons Thurgau
 
@@ -162,7 +162,7 @@ Parlamentsdienste
 
 1) Fassung gemäss GRB vom 14. Mai 2008.
 
-2/2008
+1/2012
 
 3
 
@@ -216,7 +216,7 @@ Tage vor der Sitzung im Besitz der Einladung mit der Tagesordnung sein.
 
 4
 
-2/2008
+1/2012
 
 Geschäftsordnung des Grossen Rates des Kantons Thurgau
 
@@ -265,7 +265,7 @@ Propagandamaterial
 
 1) Fassung gemäss GRB vom 14. Mai 2008.
 
-2/2008
+1/2012
 
 5
 
@@ -319,7 +319,7 @@ mit einer erläuternden Botschaft zuzustellen.
 
 6
 
-2/2008
+1/2012
 
 Geschäftsordnung des Grossen Rates des Kantons Thurgau
 
@@ -372,7 +372,7 @@ Anträge
 
 1) Fassung gemäss GRB vom 14. Mai 2008.
 
-2/2008
+1/2012
 
 7
 
@@ -434,7 +434,7 @@ und vom Präsidium bestritten, entscheidet der Rat. Dem Begehren, über
 eine teilbare Frage getrennt abzustimmen, soll grundsätzlich entsprochen
 werden.
 
-2/2008
+1/2012
 
 Geschäftsordnung des Grossen Rates des Kantons Thurgau
 
@@ -484,7 +484,7 @@ Rückkommensanträge
 
 1) Fassung gemäss GRB vom 14. Mai 2008.
 
-2/2008
+1/2012
 
 9
 
@@ -538,7 +538,7 @@ Büro.
 
 10
 
-2/2008
+1/2012
 
 Geschäftsordnung des Grossen Rates des Kantons Thurgau
 
@@ -558,9 +558,11 @@ B. Gesetze, Verordnungen und weitere Erlasse
 § 37 1)
 1
 Vorlagen über Gesetze, Verordnungen und genehmigungsbedürftige Erlasse sind durch eine Kommission vorzuberaten.
+2)1bis Zur konsultativen Mitwirkung bei interkantonalen Verträgen, die der
+Beschlussfassung durch den Grossen Rat unterliegen, beantragt der Regierungsrat rechtzeitig die vorgezogene Bildung einer Spezialkommission.
 2
 Eine Ausweitung über den Bereich der Vorlage hinaus ist unter Wahrung
-der Mitwirkungsrechte des Regierungsrates gemäss § 42 der Kantonsverfassung 2) zulässig.
+der Mitwirkungsrechte des Regierungsrates gemäss § 42 der Kantonsverfassung 3) zulässig.
 § 38
 1)1 Vorlagen für Gesetze und Verordnungen werden zweimal durchberaten.
 Nach jeder Lesung ist die entsprechende Fassung zuzustellen. Die vorberatende Kommission kann für die zweite Lesung neue Anträge stellen, die
@@ -570,12 +572,6 @@ keine Dringlichkeit besteht, in einer späteren Sitzung statt.
 Bei Beschlüssen über Staatsverträge und Konkordate sowie bei Erlassen,
 die lediglich der Genehmigung des Grossen Rates bedürfen, findet nur
 eine Lesung statt.
-§ 39
-Nach der letzten Lesung wird, Dringlichkeit vorbehalten, jeder Erlass
-der Gesetzgebungs- und Redaktionskommission zur Bereinigung übergeben. Diese umfasst die redaktionelle Korrektur sowie die Beseitigung
-von Widersprüchen oder Unstimmigkeiten. Änderungen an genehmigungsbedürftigen Erlassen beschränken sich auf redaktionelle Korrekturen.
-1)2 Die bereinigte Fassung wird zugestellt.
-1
 
 Vorberatende
 Kommission
@@ -583,16 +579,20 @@ Kommission
 Erste und
 zweite Lesung
 
-Bereinigung
-
 1) Fassung gemäss GRB vom 14. Mai 2008.
-2) 101
+2) Fassung gemäss GRB vom 31. August 2011, in Kraft getreten am 31. August
 
-2/2008
+2011.
+
+3) 101
+
+1/2012
 
 11
 
 171.1
+
+Bereinigung
 
 Redaktionslesung, Schlussabstimmung
 
@@ -604,6 +604,12 @@ Stimmbürgerinnen
 
 Geschäftsordnung des Grossen Rates des Kantons Thurgau
 
+§ 39
+1
+Nach der letzten Lesung wird, Dringlichkeit vorbehalten, jeder Erlass
+der Gesetzgebungs- und Redaktionskommission zur Bereinigung übergeben. Diese umfasst die redaktionelle Korrektur sowie die Beseitigung
+von Widersprüchen oder Unstimmigkeiten. Änderungen an genehmigungsbedürftigen Erlassen beschränken sich auf redaktionelle Korrekturen.
+1)2 Die bereinigte Fassung wird zugestellt.
 § 40
 Über die Fassung der Gesetzgebungs- und Redaktionskommission wird
 eine Redaktionslesung durchgeführt. Im Anschluss daran erfolgt die
@@ -624,15 +630,23 @@ C. Persönliche Vorstösse
 Parlamentarische
 Initiative
 
-12
-
 § 43
 1
 Mit der Parlamentarischen Initiative wird dem Rat der Auftrag erteilt,
 aufgrund eines ausgearbeiteten Entwurfes den Erlass, die Abänderung
 oder die Aufhebung einer Verfassungsvorschrift, eines Gesetzes, einer
 grossrätlichen Verordnung oder eines Grossratsbeschlusses zu prüfen.
-2
+
+1) Fassung gemäss GRB vom 14. Mai 2008.
+
+12
+
+1/2012
+
+171.1
+
+Geschäftsordnung des Grossen Rates des Kantons Thurgau
+
 Eine Parlamentarische Initiative kann von einem Mitglied, mehreren
 Mitgliedern oder von einer Kommission des Rates vorgelegt werden. Der
 ausgearbeitete Entwurf ist mit einer Begründung zu versehen und mit den
@@ -642,12 +656,7 @@ einzureichen.
 Das Präsidium gibt dem Rat vom Eingang der Parlamentarischen
 Initiative Kenntnis. Die Parlamentsdienste teilen den Wortlaut, die Namen
 der Unterzeichnenden und die Begründung schriftlich mit.
-
-2/2008
-
-171.1
-
-Geschäftsordnung des Grossen Rates des Kantons Thurgau
+2
 
 § 44
 1
@@ -677,17 +686,8 @@ Der Rat berät den Bericht und entscheidet über den Kommissionsantrag.
 Mit einer Motion wird dem Regierungsrat der Auftrag erteilt, für den
 Erlass, die Abänderung oder die Aufhebung einer Verfassungsvorschrift,
 eines Gesetzes, einer grossrätlichen Verordnung oder eines Grossratsbeschlusses einen formulierten Entwurf zu unterbreiten.
-2
-Eine Motion kann von einem Mitglied, mehreren Mitgliedern oder von
-einer Kommission des Rates vorgelegt werden. Sie ist mit einem Antrag
-und einer Begründung zu versehen und mit den Unterschriften der
-Mitglieder, welche sie unterstützen, dem Präsidium einzureichen.
-3
-Das Präsidium gibt dem Rat vom Eingang einer Motion Kenntnis. Die
-Parlamentsdienste teilen den Wortlaut, die Namen der Unterzeichnenden
-und die Begründung schriftlich mit.
 
-2/2008
+1/2012
 
 Rückweisung
 einer Parlamentarischen Initiative
@@ -703,6 +703,15 @@ Motion
 
 Geschäftsordnung des Grossen Rates des Kantons Thurgau
 
+2
+Eine Motion kann von einem Mitglied, mehreren Mitgliedern oder von
+einer Kommission des Rates vorgelegt werden. Sie ist mit einem Antrag
+und einer Begründung zu versehen und mit den Unterschriften der
+Mitglieder, welche sie unterstützen, dem Präsidium einzureichen.
+3
+Das Präsidium gibt dem Rat vom Eingang einer Motion Kenntnis. Die
+Parlamentsdienste teilen den Wortlaut, die Namen der Unterzeichnenden
+und die Begründung schriftlich mit.
 1)4 Die Antwort des Regierungsrates erfolgt innert Jahresfrist schriftlich.
 Aus triftigen Gründen kann das Büro auf Antrag des Regierungsrates und
 nach Anhörung des Motionärs oder der Motionärin eine Fristerstreckung
@@ -718,8 +727,6 @@ festhalten.
 Erledigung
 einer Motion
 
-Leistungsmotion
-
 § 47
 1
 Erklärt der Rat eine Motion erheblich, hat der Regierungsrat über den
@@ -731,22 +738,21 @@ Wird der Motionsauftrag erfüllt, bevor der Regierungsrat Bericht erstattet, ste
 Antrag auf eine Nachfrist.
 1)4 Erachtet der Regierungsrat einen Motionsauftrag als nicht erfüllbar,
 stellt er dem Rat Antrag auf Entlastung.
-§ 48
-1)1 Mit einer Leistungsmotion wird dem Regierungsrat der Auftrag erteilt,
-in Verwaltungsbereichen mit Globalbudgets bei bestimmten Leistungsgruppen ein vorgegebenes alternatives Leistungsniveau oder ein vorgegebenes neues Leistungsziel ins Globalbudget aufzunehmen oder ein bestehendes Leistungsziel zu streichen. Besteht für das alternative Leistungsniveau oder das neue Leistungsziel keine genügende Grundlage im
-Gesetz, oder basiert ein zu streichendes Leistungsziel auf einem konkreten
-Auftrag des Gesetzes, ist der Weg der Motion zur Anpassung der gesetzlichen Grundlage vorweg zu beschreiten.
 
 1) Fassung gemäss GRB vom 14. Mai 2008.
 
 14
 
-2/2008
+1/2012
 
 Geschäftsordnung des Grossen Rates des Kantons Thurgau
 
-171.1
-
+§ 48
+1)1 Mit einer Leistungsmotion wird dem Regierungsrat der Auftrag erteilt,
+in Verwaltungsbereichen mit Globalbudgets bei bestimmten Leistungsgruppen ein vorgegebenes alternatives Leistungsniveau oder ein vorgegebenes neues Leistungsziel ins Globalbudget aufzunehmen oder ein bestehendes Leistungsziel zu streichen. Besteht für das alternative Leistungsniveau oder das neue Leistungsziel keine genügende Grundlage im
+Gesetz, oder basiert ein zu streichendes Leistungsziel auf einem konkreten
+Auftrag des Gesetzes, ist der Weg der Motion zur Anpassung der gesetzlichen Grundlage vorweg zu beschreiten.
+2
 Eine Leistungsmotion kann von der Geschäftsprüfungs- und Finanzkommission oder mindestens 30 Ratsmitgliedern vorgelegt werden. Sie ist mit
 einem Antrag und einer Begründung zu versehen und mit den Unterschriften der Mitglieder, welche sie unterstützen, dem Präsidium einzureichen.
 3
@@ -761,8 +767,6 @@ Erheblicherklärung der Leistungsmotion.
 Die Kommission oder der oder die Erstunterzeichnende kann die
 Leistungsmotion bis zum Abschluss der Beratungen zurückziehen. Wer
 mitunterzeichnet hat, kann an der Leistungsmotion festhalten.
-2
-
 § 49
 1)1 Erklärt der Rat eine Leistungsmotion erheblich, unterbreitet ihm der
 Regierungsrat spätestens im übernächsten Globalbudget die verlangte
@@ -774,6 +778,30 @@ Bericht erstattet, stellt der Regierungsrat Antrag auf Erledigung durch Abschrei
 3
 Gelangt der Regierungsrat zur Ansicht, der Auftrag lasse sich nicht
 innert der vorgesehenen Frist erreichen, so legt er dar, mit welchen Massnahmen und innert welcher Frist die Vorgabe erreicht werden kann.
+
+171.1
+
+Leistungsmotion
+
+Erledigung einer
+Leistungsmotion
+
+1) Fassung gemäss GRB vom 14. Mai 2008.
+
+1/2012
+
+15
+
+171.1
+
+Interpellation
+
+Einfache Anfrage
+
+Andere Anträge
+
+Geschäftsordnung des Grossen Rates des Kantons Thurgau
+
 § 50
 1
 Mit einer Interpellation wird vom Regierungsrat Auskunft über eine zu
@@ -781,22 +809,6 @@ seinem Geschäftsbereich gehörende kantonale Angelegenheit verlangt.
 2
 Das Recht der Interpellation steht jedem Mitglied oder mehreren Mitgliedern des Rates zu. Interpellationen sind dem Präsidium zusammen mit
 einer Begründung unterzeichnet einzureichen.
-
-Erledigung einer
-Leistungsmotion
-
-Interpellation
-
-1) Fassung gemäss GRB vom 14. Mai 2008.
-
-2/2008
-
-15
-
-171.1
-
-Geschäftsordnung des Grossen Rates des Kantons Thurgau
-
 3
 Das Präsidium gibt dem Rat vom Eingang einer Interpellation Kenntnis.
 Die Parlamentsdienste teilen den Wortlaut, die Namen der Unterzeichnenden und die Begründung schriftlich mit.
@@ -810,11 +822,6 @@ kurzen Erklärung, ob er oder sie von der Antwort befriedigt sei. Wird die
 Interpellation durch mehrere Ratsmitglieder eingereicht, gibt nur eine Person aus diesem Kreis eine kurze Erklärung ab. Eine Diskussion findet
 statt, wenn sie von einer Mehrheit auf Antrag beschlossen wird. Sie ist in
 der Regel in derselben Sitzung durchzuführen.
-
-Einfache Anfrage
-
-Andere Anträge
-
 § 51
 1
 Eine Auskunft, die durch eine Interpellation verlangt werden kann, ist
@@ -835,7 +842,7 @@ einer Untersuchung betreffen, gilt das Verfahren für Motionen sinngemäss.
 
 16
 
-2/2008
+1/2012
 
 Geschäftsordnung des Grossen Rates des Kantons Thurgau
 
@@ -885,7 +892,7 @@ Begnadigungsgesuche
 2) Fassung gemäss GRB vom 14. Mai 2008.
 3) 162
 
-2/2008
+1/2012
 
 17
 
@@ -931,7 +938,7 @@ die Jugendanwälte und Jugendanwältinnen;
 8.
 die Mitglieder des Bankrates der Kantonalbank;
 9. 1) ...
-10. die Mitglieder des Verwaltungsrates der Gebäudeversicherung.
+10. die Mitglieder des Verwaltungsrates der Gebäudeversicherung;
 11. 1) die Mitglieder, die Ersatzmitglieder und der Präsident oder die
 Präsidentin der Rekurskommission in Anwaltssachen.
 2
@@ -942,7 +949,7 @@ zu wählen sind; jeder Name darf nur einmal geschrieben werden.
 
 18
 
-2/2008
+1/2012
 
 Geschäftsordnung des Grossen Rates des Kantons Thurgau
 
@@ -988,7 +995,7 @@ Offene Wahl
 
 1) Fassung gemäss GRB vom 14. Mai 2008.
 
-2/2008
+1/2012
 
 19
 
@@ -1009,7 +1016,7 @@ Protokollführung
 
 § 60 1)
 1
-Zur Vorberatung seiner Geschäfte wählt der Grosse Rat ständige Kommisionen für die Dauer von vier Jahren:
+Zur Vorberatung seiner Geschäfte wählt der Grosse Rat ständige Kommissionen für die Dauer von vier Jahren:
 1. eine Geschäftsprüfungs- und Finanzkommission von einundzwanzig
 Mitgliedern;
 2. eine Justizkommission von elf Mitgliedern;
@@ -1038,7 +1045,7 @@ Die Gesetzgebungs- und Redaktionskommission kann auf die Protokollführung verzi
 
 20
 
-2/2008
+1/2012
 
 Geschäftsordnung des Grossen Rates des Kantons Thurgau
 
@@ -1084,7 +1091,7 @@ Geschäftsprüfungsund Finanzkommission
 
 1) Fassung gemäss GRB vom 14. Mai 2008.
 
-2/2008
+1/2012
 
 21
 
@@ -1136,7 +1143,7 @@ Auftrag.
 
 22
 
-2/2008
+1/2012
 
 Geschäftsordnung des Grossen Rates des Kantons Thurgau
 
@@ -1184,7 +1191,7 @@ sicher und bereitet insbesondere die Wahlgeschäfte vor.
 Sie kann auch durch das Ratspräsidium oder auf Antrag eines der
 übrigen Mitglieder einberufen werden.
 
-2/2008
+1/2012
 
 Konstituierung
 
@@ -1238,7 +1245,7 @@ In dem für die Motion geltenden Verfahren kann dem Büro des Rates der
 Auftrag erteilt werden, eine Vorlage zur Abänderung dieser Geschäftsordnung zu unterbreiten. Das Büro kann auch von sich aus eine Botschaft
 zur Änderung an den Grossen Rat richten.
 
-2/2008
+1/2012
 
 Geschäftsordnung des Grossen Rates des Kantons Thurgau
 
@@ -1260,7 +1267,7 @@ Inkrafttreten
 
 1) Fassung gemäss GRB vom 14. Mai 2008.
 
-2/2008
+1/2012
 
 25
 
@@ -1308,4 +1315,4 @@ Bevölkerung gewissenhaft und verantwortungsbewusst zu erfüllen
 und dabei die Verfassungen und Gesetze des Bundes und des Kantons
 Thurgau zu achten.»
 
-2/2008
+1/2012
