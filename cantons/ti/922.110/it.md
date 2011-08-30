@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "922.110"
 title: "Regolamento sulla caccia e la protezione dei mammiferi e degli uccelli selvatici"
 lang: "it"
-version: "2011-03-18"
-source: "https://www.lexfind.ch/tolv/118299/it"
+version: "2011-08-31"
+source: "https://www.lexfind.ch/tolv/118302/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21482"
 format: "pdf"
 ---
@@ -204,10 +204,7 @@ b) per l’autorizzazione annuale:
 la ricevuta di versamento del premio attestante la copertura assicurativa ai sensi
 dell’art. 14 dell’OCP;
 - la prova d’aver pagato la tassa d’aﬃliazione alla Federazione di caccia ticinese, oppure
-
-la tassa supplementare di fr. 60.-- al Dipartimento.
-
-[1]
+la tassa supplementare di fr. 60.-- al Dipartimento.[1]
 
 c) Tasse
 2La tassa è ﬁssata in fr. 50.-- per il rilascio della tessera d’identità e dalla LCC per la domanda
@@ -273,9 +270,9 @@ fagiano comune (Phasianus colchicus)
 beccaccia (Scolopax rusticola)
 piccione domestico inselvatichito
 colombaccio (Columba palumbus)
-
 tortora dal collare or. (Streptopelia decacto)
 ghiandaia (Garrulus glandarius)
+
 cornacchia nera (Corvus corone corone)
 cornacchia grigia (Corvus corone cornix)
 corvo imperiale (Corvus corax)
@@ -302,8 +299,7 @@ In caso di necessità l’Uﬃcio della caccia e della pesca può autorizzare la
 invernale al cinghiale, fissandone le condizioni e le modalità di attuazione.
 Caccia speciale alla volpe
 (LCC art. 17)
-[2]
-Art. 28
+Art. 28[2]
 In caso di necessità l’Uﬃcio della caccia e della pesca può autorizzare la caccia
 speciale alla volpe, alle stesse condizioni e sulla medesima parte del territorio cantonale ove è
 autorizzata la caccia tardo autunnale al cervo e la caccia invernale al cinghiale.
@@ -320,8 +316,7 @@ L’iscrizione va fatta per esteso, in caratteri maiuscoli e con inchiostro inde
 In caso d'errore d'iscrizione, la correzione è ammessa unicamente previa autorizzazione
 rilasciata da un guardacaccia o dall'Ufficio della caccia e della pesca;
 b) Presentare ai posti di controllo entro 48 ore dall’abbattimento i cervi, i camosci, i caprioli
-[3]
-e i cinghiali.
+e i cinghiali.[3]
 c)
 Qualora aﬃdi a terze persone il trasporto a valle o il controllo dell’animale da lui
 abbattuto, consegnare assieme al capo di selvaggina l’autorizzazione annuale con il foglio
@@ -343,24 +338,21 @@ Art. 30
 I posti di controllo, per le diverse specie da presentare, con i relativi giorni ed orari
 di apertura, vengono ﬁssati annualmente dall’Uﬃcio della caccia e della pesca
 nell’autorizzazione annuale di caccia.
-
 c) Termine e modalità di controllo
-[4]
-1I maschi di capriolo catturati il 2 settembre, gli anzelli di camoscio catturati il 4
-Art. 31
-settembre, le femmine di capriolo catturate il 14 settembre, nonché i maschi di cervo catturati
-il 15 settembre devono essere portati al controllo entro 24 ore.
+1I maschi di capriolo e gli anzelli di camoscio catturati il 4 settembre, le femmine
+Art. 31[4]
+
+di capriolo catturate il 14 settembre, nonché i maschi di cervo catturati il 15 settembre
+devono essere portati al controllo entro 24 ore.[5]
 2Le femmine allattanti di cervo devono essere portate al posto di controllo con il loro cerbiatto
 entro 24 ore dall’abbattimento del piccolo.
 3I cervi e i cinghiali abbattuti il giorno 20 settembre devono essere sottoposti al controllo al
-[5]
-più tardi entro il 20 settembre.
+più tardi entro il 20 settembre.[6]
 Messa in commercio e consumo
 1Ogni capo di cinghiale abbattuto dev’essere sottoposto al controllo
 Art. 32
 trichinoscopico prima del consumo.
-[6]
-2È vietato il consumo di cormorani.
+2È vietato il consumo di cormorani.[7]
 Mascella della cacciagione
 Art. 33
 Per ogni capo ucciso di cervo con un’età superiore a 1,5 anni e di capriolo è
@@ -368,10 +360,8 @@ obbligatoria la consegna della mascella pulita del muscolo entro 30 giorni dalla
 d’abbattimento. Chi intende imbalsamare il soggetto deve comunicare immediatamente
 all’Uﬃcio della caccia e della pesca le generalità del tassidermista in modo da poter acquisire
 le misure.
-[7]
-Lepri
-[8]
-Art. 34
+Lepri[8]
+Art. 34[9]
 I bottoni delle lepri comuni, degli esemplari catturati durante il periodo di caccia
 bassa, devono essere ritornati all’Uﬃcio della caccia e della pesca unitamente al foglio di
 controllo, specificando su quest’ultimo il luogo e il Comune di abbattimento.
@@ -382,10 +372,9 @@ Art. 35
 cervo e della caccia invernale al cinghiale, fatta eccezione degli speciali cani da sangue che
 possono essere impiegati unicamente per il recupero della selvaggina ferita, previa
 comunicazione a un agente della polizia della caccia o all’Ufficio della caccia e della pesca.
-2È vietato usare cani segugi nell’esercizio della caccia bassa durante i giorni di giovedì 21 e 28
-ottobre e 4, 11, 18 e 25 novembre; nonché sabato 13 sabato 20 e sabato 27 novembre nei
-[9]
-distretti dove è aperta la caccia tardo autunnale al cervo.
+2È vietato usare cani segugi nell’esercizio della caccia bassa durante i giorni di giovedì 20
+ottobre e 17 e 24 novembre; nonché sabato 12, sabato 19 e sabato 26 novembre nelle zone
+dove è aperta la caccia tardo autunnale al cervo.[10]
 b) Bandite e zone protette
 Art. 36
 Nelle zone in cui è vietata la caccia (bandite, zone di protezione, ecc.) i cani
@@ -404,22 +393,19 @@ dagli agenti della polizia della caccia.
 vagare i cani sotto sorveglianza in zone prestabilite laddove per la selvaggina non sia oggetto
 di effettivo disturbo.
 d) Prova
-[10]
-1La prova per i cani da caccia è permessa:
-Art. 38
-a) dal 21 settembre al 14 ottobre il martedì, giovedì, sabato e domenica dalle ore 07.00 alle
+Art. 38[11] 1La prova per i cani da caccia è permessa:
+a) dal 22 settembre al 13 ottobre il martedì, giovedì, sabato e domenica dalle ore 07.00 alle
 ore 17.30;
-b)
-dal 16 ottobre al 30 novembre nei giorni di martedì e sabato negli orari previsti per la
-caccia bassa, fatta eccezione dei distretti dove è aperta la caccia tardo autunnale al cervo,
-dove la prova è vietata sabato 13, 20 e 27 novembre. La prova è pure vietata durante il
-
-[11]
-giorno di apertura e in quello di chiusura della caccia bassa.
+b) dal 16 ottobre al 30 novembre nei giorni di martedì e sabato, nonché giovedì 27 ottobre e
+3 e 10 novembre, negli orari previsti per la caccia bassa, fatta eccezione delle zone dove è
+aperta la caccia tardo autunnale al cervo, dove la prova è vietata sabato 12, 19 e 26
+novembre. La prova è pure vietata durante il giorno di apertura e in quello di chiusura
+della caccia bassa.[12]
 2Nelle zone chiuse alla caccia e nei campi coltivati la prova dei cani è vietata.
 3Tale prova è pure permessa ai proprietari di cani da caccia domiciliati o dimoranti nel
 Cantone, abilitati alla caccia, ma non in possesso di un’autorizzazione di caccia bassa.
 Periodi e giorni di caccia
+
 Art. 39
 Periodi e giorni di caccia:
 Giorni di caccia:
@@ -429,8 +415,7 @@ settembre).
 b) caccia bassa:
 dal 16 ottobre al 30 novembre nei giorni di martedì, mercoledì, giovedì, sabato e
 domenica. Il giorno d’apertura la caccia è permessa a tutte le specie cacciabili, mentre in
-[12]
-quello di chiusura è vietata la caccia alla lepre comune e variabile.
+quello di chiusura è vietata la caccia alla lepre comune.[13]
 c) caccia acquatica:
 dal 15 dicembre al 31 gennaio ad eccezione del lunedì, del mercoledì, e del 25 e 26
 dicembre (Natale e S. Stefano), del 1° gennaio (Capodanno) e del 6 gennaio (Epifania).
@@ -458,9 +443,7 @@ c) caccia acquatica:
 sono posticipati di un’ora.
 Numero massimo e genere
 dei capi e periodi
-[13]
-1Al cacciatore è permessa la cattura:
-Art. 42
+Art. 42[14] 1Al cacciatore è permessa la cattura:
 a) Caccia alta:
 1. Camoscio:
 3 capi per cacciatore, dei quali al massimo:
@@ -470,51 +453,45 @@ abbattuto una femmina non allattante di almeno 2,5 anni, oppure un capo di 1,5 a
 - 2 femmine non allattanti di almeno 2,5 anni dal 1° al 17 settembre;
 - 1 capo di 1,5 anni (anzello) maschio o femmina dal 1° al 4 settembre.
 Colui che cattura un anzello maschio con corna superiori ai 16 cm (fa stato il corno più corto)
-non ha più diritto alla cattura del maschio di almeno 2,5 anni d'età e viceversa.
+non ha più diritto alla cattura del maschio di almeno 2,5 anni d’età e viceversa.
 2. Cervo:
 - 1 maschio con almeno 2 punte su uno dei palchi dal 1° al 15 settembre;
 - e 3 femmine non allattanti dal 1° al 20 settembre;
-e 2 femmine allattanti, dal 12 al 20 settembre, a condizione che prima sia stato
+e 2 femmine allattanti, dal 10 al 20 settembre, a condizione che prima sia stato
 abbattuto il loro cerbiatto nel corso della stessa giornata;
-- e 3 cerbiatti (cervi dell’anno) dal 12 al 20 settembre;
-- e 1 maschio con palchi senza diramazioni (fusone) dal 18 al 20 settembre.
+- e 3 cerbiatti (cervi dell’anno) dal 10 al 20 settembre;
+e 1 maschio con palchi senza diramazioni (fusone) di lunghezza non superiore alle
+orecchie (fa stato il palco più corto) dal 10 al 20 settembre.
 3. Capriolo:
-1 maschio dal 1° al 2 settembre, oppure 1 femmina non allattante dal 1° al 14
-
-settembre;
-Cinghiale:
+1 maschio dal 1° al 4 settembre, oppure 1 femmina non allattante dal 1° al 14
+settembre.
+4. Cinghiale:
 - Numero di capi illimitato dal 1° al 20 settembre.
-5. Marmotta:
-- 2 marmotte dal 1° al 3 settembre.
 b) Caccia bassa:
 1. Lepre (comune e variabile):
 2 capi per cacciatore, dei quali al massimo:
-- 1 lepre comune, cacciabile nei giorni 16, 17, 24 e 31 ottobre;
-- 2 lepri variabili, cacciabili nei giorni 16, 17, 24 e 31 ottobre e 7, 14, 21 e 28 novembre.
-2. Fagiano di monte maschio:
+- 1 lepre comune, cacciabile nei giorni 16, 23, 30 ottobre e 6 novembre;
+
+- 2 lepri variabili, cacciabili nei giorni 16, 23 e 30 ottobre e 6, 13, 20, 27 e 30 novembre.
+Fagiano Di Monte Maschio:
 - 3 fagiani di monte maschi, cacciabili dal 16 ottobre al 30 novembre, limitatamente alla
-domenica e sabato 20 novembre.
-3. Pernice bianca:
+domenica e sabato 19 novembre.
+3. Pernice Bianca:
 2 pernici bianche, cacciabili dal 16 ottobre al 30 novembre, limitatamente alla
-[14]
-domenica e sabato 20 novembre.
+domenica e sabato 19 novembre.
 2Per tutte le altre specie elencate all’art. 25 e non menzionate al capoverso 1, il numero di
 capi è illimitato, fatta eccezione per quanto previsto dall’art. 43. Per i periodi vale quanto
 previsto dall’art. 39.
-4.
+2.
 
 Divieti speciali
-[15]
-Art. 43
-Al cacciatore è vietata l’uccisione:
+Art. 43[15] Al cacciatore è vietata l’uccisione:
 a) Caccia alta:
 - del piccolo dell’anno di camoscio e di capriolo;
 - delle femmine allattanti di camoscio e di capriolo;
-b)
-
-[16]
-- delle femmine di cervo marcate con collare o con marchi auricolari.
-Caccia bassa:
+- delle femmine di cervo marcate con collare o con marchi auricolari;
+- della marmotta.[16]
+b) Caccia bassa:
 - di più di un capo di lepre comune o di lepre variabile al giorno;
 - della lepre comune e variabile in caso di cattura di un fagiano di monte, di una pernice
 bianca, di una beccaccia o di un fagiano di piano e viceversa;
@@ -522,11 +499,8 @@ bianca, di una beccaccia o di un fagiano di piano e viceversa;
 - di più di un capo di fagiano di monte maschio al giorno;
 - del fagiano di monte in pianta;
 - di più di un capo di pernice bianca al giorno.
-
 Zone aperte alla caccia
-[17]
-1Zone di caccia:
-Art. 44
+Art. 44[17] 1Zone di caccia:
 a) Caccia alta:
 1. Camoscio:
 A)
@@ -539,10 +513,11 @@ Nelle bandite cantonali n. 6 Gambarogno e n. 7 Gridone-Corona dei Pinci, la cacc
 permessa dal 1° al 6 settembre.
 2. Cervo:
 A) Nel distretto di Leventina. Inoltre:
-1. nella bandita Nante-Alpe di Ravina n. 45 (1251-1252), ad eccezione della caccia al
+1. nella bandita Nante-Alpe di Ravina N. 45 (1251-1252), ad eccezione della caccia al
 maschio aperta solo dal 1° al 6 settembre, all’interno della seguente zona: sponda
 destra del ﬁume Ticino al di sotto della strada che da Giof conduce a Nante passando
-per Corecco e quindi a Culiscio dove incontra la funivia Pesciüm-Sasso della Boggia;
+per Montagna (1426) e Roncascio, proseguendo poi ﬁno a Culiscio dove incontra la
+funivia Pesciüm-Sasso della Boggia;[18]
 2. nella bandita riale Riascio Vallone di Freggio n. 42 (1252), ad eccezione della caccia al
 maschio aperta solo dal 1° al 6 settembre, all’interno della seguente zona: dalla
 conﬂuenza del riale Riascio con il ﬁume Ticino a sud-est di Varenzo, risale il riale
@@ -553,9 +528,7 @@ direzione Cassinella ﬁno alla conﬂuenza con il Vallone di Freggio. Segue que
 fino alla confluenza con il fiume Ticino e ritorna quindi al punto di partenza;
 3. nella bandita Motto Crostel-Pizzo Erra n. 39 (1253-1273), ad eccezione della caccia al
 maschio aperta solo dal 1° al 6 settembre, all’interno delle seguenti zone:
-a) partendo dal Motto Crostel in linea retta ﬁno al termine intercomunale Rossura-
-
-Calonico-Anzonico, segue poi il conﬁne comunale di Rossura-Calonico ﬁno a
+a) partendo dal Motto Crostel in linea retta ﬁno al termine intercomunale RossuraCalonico-Anzonico, segue poi il conﬁne comunale di Rossura-Calonico ﬁno a
 raggiungere il sentiero, conﬁne inferiore della bandita; segue questo sentiero ﬁno a
 raggiungere il riale Ri Scuro, segue il Ri Scuro e il conﬁne della bandita ﬁno al punto di
 partenza, Motto Crostel;
@@ -564,6 +537,18 @@ bosco ﬁno alla strada Grasso Vecchio-Tre Croci. Segue la strada forestale in d
 Alpe dei Piai sino ad intersecare la linea retta che scende dal p. 2366. Segue questa
 linea sino al punto 2366 quindi la cresta ﬁno al Pizzo Erra e il conﬁne della bandita ﬁno
 al punto di partenza (Buiett);
+
+B)
+
+C)
+D)
+
+E)
+
+F)
+
+G)
+
 4. nella bandita Matro n. 38 (1273), ad eccezione della caccia al maschio aperta solo dal
 1° al 6 settembre, all’interno della seguente zona: dal ponte sulla strada cantonale sul
 Ri Tedro, risale quest’ultimo ﬁno all’incrocio con la strada a nord di Diganengo (p. 960).
@@ -578,23 +563,25 @@ Dentro (1628). Segue la strada ﬁno alla curva panoramica (1793) e da qui il se
 per 200 metri in direzione Pian Larescio ﬁno ad incontrare il vallone che scende verso
 Fontana. Segue il vallone ﬁno alla conﬂuenza con il Ticino e lo stesso ﬁno al punto di
 partenza;
-6. nella bandita Cristallina n. 47 (1251), limitatamente alle femmine e ai cerbiatti,
+6. nella bandita Cristallina N. 47 (1251), limitatamente alle femmine e ai cerbiatti,
 all’interno della seguente zona: dallo sbocco nel Ticino del Ri di Cristallina, a Ossasco,
 segue il riale ﬁno al ponte sulla strada che da Piano di Pescia porta all’Alpe Cristallina
 (1800). Segue la strada ﬁno a Stabiello grande quindi il sentiero principale e poi la
-strada che passando per Folcra di mezzo raggiunge l’Alpe Valleggia. Da qui scende
-lungo la strada ﬁno al ponte sul Ri di Valleggia (1674) e da qui il riale ﬁno alla sua
-confluenza con il fiume Ticino che segue fino al punto di partenza.
-B)
+strada che passando per Folcra di mezzo raggiunge l’Alpe Valleggia. Scende lungo la
+strada per circa 300 metri ﬁno al bivio per la Val Piana. Indi prosegue su questa strada
+ﬁno al ponte sul Ri di Valleggia (1740) e da qui il riale ﬁno alla sua conﬂuenza con il
+fiume Ticino che segue fino al punto di partenza.[19]
 Nel distretto di Blenio (ad esclusione della zona del piano e più precisamente all’interno
-dei seguenti conﬁni: dal ponte di Loderio, strada cantonale passando per Semione ﬁno al
-ponte di Motto qui segue il ﬁume Brenno ﬁno al ponte di Dongio per riprendere la strada
-cantonale passando per Comprovasco, Ponto Valentino ﬁno ad Aquila indi scende la strada
-cantonale per Torre ﬁno al ponte di Acquarossa, prosegue per la strada del Satro ﬁno al
-ponte di Dongio, riprende la cantonale passando per Malvaglia ﬁno al ponte di Loderio
-(punto di partenza).
-C) Nel distretto di Riviera (esclusa la zona del piano).
-D) Nel distretto di Bellinzona (esclusa la zona del piano).
+dei seguenti conﬁni: dal ponte di Loderio, segue la strada cantonale passando per
+Semione ﬁno al ponte di Motto, qui segue il ﬁume Brenno ﬁno al ponte di Dongio per
+riprendere la strada cantonale passando per Comprovasco, Castro ﬁno in zona Traversa,
+qui prende la strada che conduce al ﬁume Brenno, attraversando il ponte delle Frasche
+segue la strada sulla destra che conduce in zona Piano, quindi alla strada cantonale (pto
+658). Da qui segue la cantonale ﬁno al ponte di Acquarossa, prosegue per la strada del
+Satro ﬁno al ponte di Dongio, riprende la cantonale passando per Malvaglia ﬁno al ponte
+di Loderio (punto di partenza).[20]
+Nel distretto di Riviera (esclusa la zona del piano).
+Nel distretto di Bellinzona (esclusa la zona del piano).
 Inoltre: nella bandita n. 4 Isone dove la caccia è permessa nella zona: dall’incrocio dei
 ﬁumi Caneggio e Serdena in zona Caserma, risale quest’ultimo sino al punto 902. Qui
 segue il riale in direzione Monte Bar ﬁno a incontrare la strada della val Serdena.
@@ -603,7 +590,7 @@ vecchio muro) che passando dietro ai Monti delle Sorti conduce a Muricce. Da qui
 sentiero che porta all’Alpe di Zalto ﬁno all’incrocio con il riale (ponte di legno) che scende
 dall’Alpe Crocc. Discende il riale ﬁno al ﬁume Vedeggio in zona Lodra e risale poi il ﬁume
 Vedeggio fino al punto di partenza.
-E) Nel distretto di Locarno (esclusa la zona del piano). Inoltre:
+Nel distretto di Locarno (esclusa la zona del piano). Inoltre:
 1. nella bandita n. 9 Pizzo Vogorno-Alpe Bardughè, dove la caccia è aperta, limitatamente
 alle femmine e ai cerbiatti, all’interno del seguente conﬁne: dalla conﬂuenza del riale
 della val Carecchio con il ﬁume Verzasca a Lavertezzo, risale il riale della val Carecchio
@@ -614,45 +601,47 @@ alla conﬂuenza con il riale della val della Porta. Segue quest’ultimo riale 
 sbocco nel bacino di accumulazione di Vogorno e costeggia inﬁne la riva del lago e il
 fiume Verzasca fino al punto di partenza;
 2. nella bandita n. 6 Gambarogno.
-F) Nel distretto di Lugano, ad eccezione del comune di Brusino Arsizio. Inoltre:
+3. nella bandita n. 7 Gridone-Corona dei Pinci, dove la caccia è aperta limitatamente alle
+femmine e ai cerbiatti.[21]
+Nel distretto di Lugano, ad eccezione del comune di Brusino Arsizio. Inoltre:
 1. nella bandita cantonale n. 2 Arosio-Agra, dove la caccia è aperta limitatamente alle
 femmine e ai cerbiatti;
 2. nella bandita cantonale n. 3 Piandanazzo-Rompiago dove la caccia è permessa al
 disotto della strada forestale che dal tornante prima dell’Alpe di Rompiago, conduce in
 zona Tassera, poi ﬁno a La Spessa (baita forestale) e inﬁne al pto 1215 (inizio del
 sentiero per i Barchi di Scareglia).
-
-G)
-
 Nel distretto di Mendrisio, limitatamente al territorio a sinistra (direzione nord-sud)
 dell’autostrada. Inoltre: nella bandita cantonale N. 1.a Generoso-Bellavista, la caccia è
 aperta limitatamente alle femmine e ai cerbiatti all’interno del seguente conﬁne: da
 Salorino si segue la strada che conduce al Monte Generoso ﬁno al bivio per Cragno; si
+
 prosegue ﬁno a Cragno (942) e quindi prende il sentiero per La Grassa e da qui la strada
 che conduce al bivio della strada-mulattiera che dalla Balduana porta a Dosso Bello. Si
 prosegue ﬁno Dosso Bello e passando per Caviano si arriva a Obino. Da qui la strada
-[18]
-cantonale che passando per Castel S. Pietro raggiunge Salorino (punto di partenza).
+cantonale che passando per Castel S. Pietro raggiunge Salorino (punto di partenza).[22]
 H) Nel distretto di Vallemaggia.
-[19]
-3. Capriolo:
+3. Capriolo:[23]
 A)
 Nei distretti di Leventina, Blenio (esclusa la zona del piano dove è chiusa la caccia al
-cervo) e Bellinzona (esclusa la zona del piano) la caccia è aperta limitatamente al maschio
-il 1° settembre e alla femmina non allattante dal 1° al 4 settembre al disotto dei 1'000
-mslm di quota.
-B) Nei distretti di Riviera (esclusa la zona del piano) e di Vallemaggia.
-C) Nel distretto di Locarno (esclusa la zona del piano). Inoltre:
-1. nella bandita Gridone-Corona dei Pinci N. 7 (1311-1312-1332) dal 1° al 6 settembre;
-2. nella bandita N. 9 Pizzo Vogorno-Alpe Bardughè, dove la caccia è aperta all'interno del
-seguente conﬁne: dalla conﬂuenza del riale della val Carecchio con il ﬁume Verzasca a
-Lavertezzo, risale il riale della val Carecchio sino all'altezza di Carèch (1299), da dove in
-linea retta si congiunge allo spartiacque in sponda sinistra e prosegue passando per il
-punto 2145 sino al punto 2282. Da lì in linea retta scende sino alle sorgenti del riale
-della valle del Molino e segue quest'ultimo sino alla conﬂuenza con il riale della val
-della Porta. Segue quest'ultimo riale sino allo sbocco nel bacino di accumulazione di
-Vogorno e costeggia infine la riva del lago e il fiume Verzasca fino al punto di partenza;
-3. nella bandita N. 6 Gambarogno.
+cervo) e Bellinzona (esclusa la zona del piano), al disotto dei 1’000 mslm di quota.[24]
+B)
+Nei distretti di Riviera (esclusa la zona del piano) e di Vallemaggia, al disotto dei 1’000
+mslm di quota.[25]
+C)
+Nel distretto di Locarno (esclusa la zona del piano), al disotto dei 1’000 mslm di quota.
+Inoltre:
+1. nella bandita Gridone-Corona dei Pinci N. 7 (1311-1312-1332) dal 1° al 6 settembre al
+disotto dei 1’000 mslm di quota;
+2. nella bandita N. 9 Pizzo Vogorno-Alpe Bardughè, dove la caccia è aperta, al di sotto dei
+1'000 mslm di quota, all’interno del seguente conﬁne: dalla conﬂuenza del riale della
+val Carecchio con il ﬁume Verzasca a Lavertezzo, risale il riale della val Carecchio sino
+all’altezza di Carèch (1299), da dove in linea retta si congiunge allo spartiacque in
+sponda sinistra e prosegue passando per il punto 2145 sino al punto 2282. Da lì in linea
+retta scende sino alle sorgenti del riale della valle del Molino e segue quest’ultimo sino
+alla conﬂuenza con il riale della val della Porta. Segue quest’ultimo riale sino allo
+sbocco nel bacino di accumulazione di Vogorno e costeggia inﬁne la riva del lago e il
+fiume Verzasca fino al punto di partenza;
+3. nella bandita N. 6 Gambarogno al disotto dei 1’000 mslm di quota.[26]
 D) Nel distretto di Lugano, ad eccezione del comune di Brusino Arsizio. Inoltre: nella bandita
 cantonale N. 3 Piandanazzo-Rompiago dove è aperta la caccia al cervo. In questo distretto
 è permessa la cattura di 1 maschio e 1 femmina non allattante per cacciatore.
@@ -676,13 +665,10 @@ da un vecchio muro) che passando dietro ai Monti delle Sorti conduce a Muricce. 
 sentiero che porta all’Alpe di Zalto ﬁno all’incrocio con il riale (ponte di legno) che scende
 dall’Alpe Crocc. Discende il riale ﬁno al ﬁume Vedeggio in zona Lodra e risale poi il ﬁume
 Vedeggio ﬁno al punto di partenza; nella N. 6 Gambarogno; nella N. 7 Gridone-Corona dei
-Pinci. Inoltre nella N. 38 Matro (1273) e nella N. 1.a Generoso-Bellavista dove la caccia è
-[20]
-permessa nella stessa zona dove si può cacciare il cervo.
-5. Marmotta:
-su tutto il territorio cantonale ad eccezione dei distretti di Bellinzona, Locarno, Lugano e
-[21]
-Mendrisio.
+Pinci. Inoltre nella N. 38 Matro (1273), nella N. 39 Motto Crostel-Pizzo Erra (1253-1273) e
+nella N. 1.a Generoso-Bellavista dove la caccia è permessa nella stessa zona dove si può
+cacciare il cervo.[27]
+5. ...[28]
 b) caccia bassa:
 - su tutto il territorio cantonale il martedì, mercoledì, giovedì, sabato e domenica;
 - la caccia con o senza imbarcazioni sui laghi Verbano e Ceresio è vietata.
@@ -694,15 +680,18 @@ Rossa (709.050/113.050, Lago Verbano).
 di 200 m dai fabbricati abitati, dai campeggi, dall’area dei percorsi vita e dai sentieri didattici.
 Armi e munizioni
 a) Armi utilizzabili
-
 (LCC art. 18, cpv. 2)
 Art. 45
 Per le seguenti categorie di caccia può essere utilizzato unicamente il tipo di arma
 corrispondente sottoindicato:
 a) caccia alta:
 fucile a palla giusta l’art. 18, cpv. 1, lett. a) LCC;
-b) caccia bassa e acquatica:
+
+b)
+
+caccia bassa e acquatica:
 fucile a pallini, giusta l’art. 18, cpv. 1, lett. b) LCC.
+
 b) Idoneità
 1Le armi usate per la caccia devono funzionare in modo ineccepibile ed essere
 Art. 46
@@ -710,15 +699,12 @@ dotate di un sistema di sicurezza funzionante.
 2Il bloccaggio del magazzino delle armi a ripetizione e semiautomatiche non deve essere
 amovibile se non smontando l’arma.
 c) Detenzione
-[22]
-1Le armi e le munizioni vanno tenute al proprio domicilio.
-Art. 47
+Art. 47[29] 1Le armi e le munizioni vanno tenute al proprio domicilio.
 2Durante il periodo di caccia il cacciatore le può tenere con sé nei luoghi dove egli soggiorna o
 pernotta. Non è tuttavia autorizzato il deposito incustodito, in particolare in abitazioni
 secondarie, cascine o stalle non raggiungibili con le strade consentite elencate all’art. 50.
 d) Impiego
-[23]
-Art. 48
+Art. 48[30]
 
 È vietato portare con sé nell’esercizio della caccia più di un’arma.
 
@@ -748,8 +734,7 @@ agiscono con sostanze chimiche.
 Veicoli a motore, ciclomotori
 a) Trasporto di cacciatori, armi e munizioni
 (LCC art. 20)
-[24]
-Art. 50
+Art. 50[31]
 L’uso di veicoli a motore e di ciclomotori per il trasporto di cacciatori, armi e
 munizioni è consentito esclusivamente sulle seguenti strade, fatta eccezione per quanto
 previsto all’art. 54:
@@ -782,7 +767,6 @@ Locarno/Monte Brè/S. Bernardo;
 Monte Brè/Miranda;
 13.
 Palagnedra-Bordei;
-
 14.
 Brissago: fino agli abitati delle frazioni di Porta, Incella, Piodina;
 15.
@@ -797,6 +781,7 @@ Piano di Peccia: fino all’entrata della galleria della Froda;
 Fusio: fino alla diga del Sambuco (barriera piazzale caseggiato OFIMA);
 20.
 Fontanelle/Borla/Canedo;
+
 21.
 Tesserete/Gola di Lago, ﬁno al posteggio pubblico situato all’entrata sud dell’abitato
 di Lelgio (piazzale ex-cava);
@@ -808,9 +793,8 @@ Cadro/grotto Alpe Vallà;
 Lugano - Bré paese;
 25.
 Novaggio - Alpe Paz;
-[25]
 26.
-Mendrisio/Monte Generoso (Bellavista).
+Mendrisio/Monte Generoso (Bellavista).[32]
 b) Posteggio
 1Il posteggio dei veicoli è consentito in qualsiasi punto delle strade indicate, purché
 Art. 51
@@ -827,8 +811,7 @@ Art. 52
 motoslitte, ecc.) al di fuori delle strade carrozzabili è regolamentato nella legge cantonale di
 applicazione alla legislazione federale sulla circolazione stradale e nel relativo regolamento
 sulle slitte a motore, sui veicoli per la preparazione delle piste e sulla circolazione fuori
-[26]
-strada.
+strada.[33]
 2Durante tutto l’anno è vietato, senza speciﬁca autorizzazione rilasciata dall’Uﬃcio della
 caccia e della pesca:
 a) usare i mezzi d’illuminazione artificiali fissi o mobili per l’osservazione della selvaggina;
@@ -836,22 +819,23 @@ b) posare lecche saline;
 c) adescare la selvaggina con richiami o foraggiamenti;
 d) usare narcotici o sostanze simili.
 Divieti vari
-[27]
-Art. 53
-È vietato:
-a) esercitare la caccia (cacciatore, preda e traiettoria proiettile) entro un raggio di 200 m dai
-fabbricati abitati, dai campeggi, dall’area dei percorsi vita e dai sentieri didattici;
+Art. 53[34] È vietato:
+a) esercitare la caccia (cacciatore, preda e traiettoria proiettile) entro un raggio di 50 m dai
+fabbricati abitati, dai campeggi, dall’area dei percorsi vita e dai sentieri didattici. Prima di
+sparare il cacciatore deve accertarsi che la selvaggina sia cacciabile e sia escluso
+qualsiasi pericolo per le persone e la proprietà di terzi;
 b)
-appostarsi e cacciare a meno di 100 m dalle autostrade, dalle ferrovie, dalle strade
+appostarsi e cacciare a meno di 50 m dalle autostrade, dalle ferrovie, dalle strade
 cantonali Campra-Lucomagno, Airolo-Nufenen, Airolo-Passo S. Gottardo-conﬁne Canton
 Uri, nonché esplodere colpi la cui traiettoria sorvola le suddette strade cantonali.
-Per le restanti strade cantonali la distanza minima è di 50 m;
+Per le restanti strade cantonali la distanza minima è pure di 50 m;
 c) sparare da veicoli a trazione fermi o in moto come pure portare armi cariche sugli stessi;
-d)
+d) effettuare tiri a distanze superiori ai 300 metri;
+e)
 l’uso delle funivie a eccezione della Verdasio-Rasa, delle teleferiche, delle funicolari e
 dell’elicottero per il trasporto di cacciatori, armi e munizioni fatta eccezione di quanto
 previsto all’art. 54;
-e)
+f)
 usare apparecchi per l’intensiﬁcazione della luce residua per l’osservazione della
 selvaggina dal 29 agosto al 20 settembre e dal 10 novembre al 31 gennaio.
 Recupero della cacciagione
@@ -863,13 +847,13 @@ da un guardacaccia o dall’Ufficio della caccia e della pesca.
 3L’utilizzo dei mezzi meccanici soprammenzionati per il recupero sino alle strade permesse
 deve avvenire nell’arco della medesima giornata.
 Capitolo IV
-
 Polizia della caccia
 Carnivori
 (LCC art. 28)
 1L’uso del fucile e delle trappole a trabocchetto per la cattura degli animali
 Art. 55
 carnivori necessita dell’autorizzazione dell’Uﬃcio della caccia e della pesca che ne ﬁssa
+
 condizioni e modalità.
 2La domanda va inoltrata allo stesso, tramite modulo ufficiale.
 3L’autorizzazione può essere concessa solo a chi ha ottenuto una patente di caccia nell’anno
@@ -931,13 +915,13 @@ passeri mattugi e domestici.
 b) Capi viziosi
 2L’Uﬃcio della caccia e della pesca può ognora accordare l’autorizzazione per la cattura o
 l’eliminazione di capi viziosi, appartenenti a specie cacciabili o protette, che causano danni
-
 rilevanti.
 Fanno eccezione le specie protette elencate all’art. 10 OCP.
 Uso di trappole a trabocchetto nei pressi di stabili
 3L’Uﬃcio della caccia e della pesca può accordare l’autorizzazione per l’uso di trappole a
 trabocchetto, nelle immediate adiacenze di stabili, per la cattura di animali selvatici non
 protetti che arrecano danni rilevanti.
+
 d) Procedura
 1La richiesta per l’autodifesa, per la cattura o l’eliminazione di capi viziosi e per la
 Art. 61
@@ -958,9 +942,8 @@ anni.
 Sussidi per l’acquisto di materiale protettivo
 a) Oggetto
 (LCC art. 34)
-[28]
 1Lo Stato può assegnare un sussidio massimo pari all’80% della spesa
-Art. 62
+Art. 62[35]
 d’acquisto di materiale destinato all’esecuzione di opere necessarie alla protezione di colture
 e di animali di reddito.
 2Hanno diritto al sussidio coloro che dichiarano un reddito agricolo o derivante dalla gestione
@@ -999,40 +982,32 @@ b) Colture agricole e animali da reddito
 Art. 65
 contro i quali non sono ammesse misure di autodifesa, hanno diritto al risarcimento coloro che
 dichiarano un reddito agricolo.
-2
-
-2Lo
-
-Stato accorda un risarcimento ﬁno a un massimo dell’80% del danno; quest’ultimo è
+2Lo Stato accorda un risarcimento ﬁno a un massimo dell’80% del danno; quest’ultimo è
 calcolato deducendo l’1% del reddito netto imponibile, ritenuta una deduzione minima di fr.
-[29]
-300.--.
+300.--.[36]
 3Per i danni comprovati di orso, lupo e lince il risarcimento è del 100%.
 4Il risarcimento è riﬁutato se la notiﬁca tardiva o la modiﬁca della situazione di fatto hanno
 ostacolato un accertamento attendibile del danno.
+
 c) Colture viticole
-[30]
 1Per i danni causati ai vigneti da parte di animali contro i quali non sono
-Art. 65a
+Art. 65a[37]
 ammesse misure di autodifesa, hanno diritto al risarcimento coloro che dichiarano un reddito
 agricolo derivante dalla produzione di uva e dalla sua valorizzazione.
 2Il risarcimento corrisponde a fr. 10.-- per ogni chilogrammo di uva mancante (secondo gli
 accertamenti peritali).
 3Il risarcimento è riﬁutato se la notiﬁca tardiva o la modiﬁca della situazione di fatto hanno
 ostacolato un accertamento attendibile del danno.
-[31]
-d) Procedura
+d) Procedura[38]
 1Le domande di risarcimento devono essere presentate dal proprietario o dal
 Art. 66
 danneggiato all’Uﬃcio della caccia e della pesca. Il richiedente è tenuto a comprovare
 l’adempimento delle condizioni di risarcimento. In caso di mancata presentazione della
 documentazione richiesta entro i termini impartiti dall’Uﬃcio della caccia e della pesca, la
-[32]
-domanda di risarcimento decade senza ulteriori formalità.
+domanda di risarcimento decade senza ulteriori formalità.[39]
 2L’Uﬃcio della caccia e della pesca è competente per i necessari accertamenti. Il richiedente
 riceve seduta stante copia dell’esito dell’accertamento eseguito con possibilità di formulare
-[33]
-osservazioni all’Ufficio della caccia e della pesca nel termine di 5 giorni.
+osservazioni all’Ufficio della caccia e della pesca nel termine di 5 giorni.[40]
 3I risarcimenti sino a fr. 10'000.-- sono decisi dall’Uﬃcio della caccia e della pesca, quelli sino
 a fr. 50'000.-- alla Divisione e quelli di importo superiore dal Consiglio di Stato.
 4Contro le decisioni dell’Uﬃcio della caccia e della pesca e della Divisione è dato ricorso al
@@ -1063,87 +1038,61 @@ Allegato
 al regolamento sulla caccia e la protezione dei mammiferi e
 degli uccelli selvatici dell’11 luglio 2006
 Bandite di caccia 2006/2011
-
 Per il periodo di cinque anni dal 1° settembre 2006 al 31
 agosto 2011 - FU n. 50/2006, 4209.
 N.B. il testo completo può essere richiesto all’Ufficio della
 legislazione e delle pari opportunità a Bellinzona (tel.
 091/814.30.10).
 
-[1]
-[2]
-[3]
-[4]
+[1] Lett. modificata dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473.
 
-Lett. modificata dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473.
-Art. modificato dal R 6.7.2010; in vigore dal 31.8.2010 - BU 2010, 263.
-Lett. modificata dal R 6.7.2010; in vigore dal 31.8.2010 - BU 2010, 263.
-
-Art. modiﬁcato dal R 8.7.2009; in vigore dal 31.8.2009 - BU 2009, 321; precedenti modiﬁche: BU
+[2] Art. modificato dal R 6.7.2010; in vigore dal 31.8.2010 - BU 2010, 263.
+[3] Lett. modificata dal R 6.7.2010; in vigore dal 31.8.2010 - BU 2010, 263.
+[4] Art. modiﬁcato dal R 8.7.2009; in vigore dal 31.8.2009 - BU 2009, 321; precedenti modiﬁche: BU
 2007, 521; BU 2008, 473.
-[5]
-Cpv. modificato dal R 6.7.2010; in vigore dal 31.8.2010 - BU 2010, 263.
-[6]
-Cpv. modificato dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
-[7]
-Nota marginale modificata dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473.
-[8]
-Art. modificato dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473.
-[9]
-Cpv. modiﬁcato dal R 6.7.2010; in vigore dal 31.8.2010 - BU 2010, 263; precedenti modiﬁche:
-BU 2007, 521; BU 2008, 473; BU 2009, 321.
-[10]
-Art. modificato dal R 8.7.2009; in vigore dal 31.8.2009 - BU 2009, 321.
-[11]
-Cpv. modificato dal R 6.7.2010; in vigore dal 31.8.2010 - BU 2010, 263.
-[12]
-Lett. modificata dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473.
-[13]
-Art. modiﬁcato dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473; precedente modiﬁca:
+[5] Cpv. modificato dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432.
+[6] Cpv. modificato dal R 6.7.2010; in vigore dal 31.8.2010 - BU 2010, 263.
+[7] Cpv. modificato dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+[8] Nota marginale modificata dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473.
+[9] Art. modificato dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473.
+[10] Cpv. modiﬁcato dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432; precedenti modiﬁche:
+BU 2007, 521; BU 2008, 473; BU 2009, 321; BU 2010, 263.
+[11] Art. modificato dal R 8.7.2009; in vigore dal 31.8.2009 - BU 2009, 321.
+[12] Cpv. modiﬁcato dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432; precedente modiﬁca:
+BU 2010, 263.
+[13] Lett. modiﬁcata dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432; precedente modiﬁca:
+BU 2008, 473.
+[14] Art. modiﬁcato dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432; precedenti modiﬁche:
+BU 2007, 521; BU 2008, 473; BU 2009, 321; BU 2010, 263.
+[15] Art. modiﬁcato dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473; precedente modiﬁca:
 BU 2007, 521.
-[14]
-Cpv. modiﬁcato dal R 6.7.2010; in vigore dal 31.8.2010 - BU 2010, 263; precedente modiﬁca:
-BU 2009, 321.
-[15]
-Art. modiﬁcato dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473; precedente modiﬁca:
-BU 2007, 521.
-[16]
-Lett. modiﬁcata dal R 6.7.2010; in vigore dal 31.8.2010 - BU 2010, 263; precedente modiﬁca:
-BU 2009, 321.
-[17]
-Art. modiﬁcato dal R 8.7.2009; in vigore dal 31.8.2009 - BU 2009, 321; precedenti modiﬁche:
+[16] Lett. modiﬁcata dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432; precedenti modiﬁche:
+BU 2009, 321; BU 2010, 263.
+[17] Art. modiﬁcato dal R 8.7.2009; in vigore dal 31.8.2009 - BU 2009, 321; precedenti modiﬁche:
 BU 2007, 521; BU 2008, 473.
-[18]
-Lett. modificata dal R 6.7.2010; in vigore dal 31.8.2010 - BU 2010, 263.
-[19]
-Cifra modificata dal R 6.7.2010; in vigore dal 31.8.2010 - BU 2010, 263.
-[20]
-Lett. modificata dal R 6.7.2010; in vigore dal 31.8.2010 - BU 2010, 263.
-[21]
-Numero introdotto dal R 6.7.2010; in vigore dal 31.8.2010 - BU 2010, 263.
-[22]
-Art. modificato dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473.
-[23]
-Art. modificato dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
-[24]
-Art. modificato dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
-[25]
-Lett. modificata dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473.
-[26]
-Cpv. modificato dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473.
-[27]
-Art. modificato dal R 8.7.2009; in vigore dal 31.8.2009 - BU 2009, 321.
-[28]
-Art. modificato dal R 12.10.2010; in vigore dal 15.10.2010 - BU 2010, 419.
-[29]
-Cpv. modificato dal R 21.5.2008; in vigore dal 27.5.2008 - BU 2008, 240.
-[30]
-Art. introdotto dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
-
-[31]
-[32]
-[33]
-
-Nota marginale modificata dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
-Cpv. modificato dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
-Cpv. modificato dal R 21.5.2008; in vigore dal 27.5.2008 - BU 2008, 240.
+[18] Cifra modificata dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432.
+[19] Cifra modificata dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432.
+[20] Lett. modificata dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432.
+[21] Cifra introdotta dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432.
+[22] Lett. modificata dal R 6.7.2010; in vigore dal 31.8.2010 - BU 2010, 263.
+[23] Cifra modificata dal R 6.7.2010; in vigore dal 31.8.2010 - BU 2010, 263.
+[24] Lett. modificata dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432.
+[25] Lett. modificata dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432.
+[26] Lett. modificata dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432.
+[27] Lett. modiﬁcata dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432; precedente modiﬁca:
+BU 2010, 263.
+[28] Cifra abrogata dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432; precedente modiﬁca:
+BU 2010, 263.
+[29] Art. modificato dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473.
+[30] Art. modificato dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+[31] Art. modificato dal R 10.7.2007; in vigore dal 31.8.2007 - BU 2007, 521.
+[32] Lett. modificata dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473.
+[33] Cpv. modificato dal R 9.7.2008; in vigore dal 31.8.2008 - BU 2008, 473.
+[34] Art. modiﬁcato dal R 12.7.2011; in vigore dal 31.8.2011 - BU 2011, 432; precedente modiﬁca:
+BU 2009, 321.
+[35] Art. modificato dal R 12.10.2010; in vigore dal 15.10.2010 - BU 2010, 419.
+[36] Cpv. modificato dal R 21.5.2008; in vigore dal 27.5.2008 - BU 2008, 240.
+[37] Art. introdotto dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
+[38] Nota marginale modificata dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
+[39] Cpv. modificato dal R 16.3.2011; in vigore dal 18.3.2011 - BU 2011, 131.
+[40] Cpv. modificato dal R 21.5.2008; in vigore dal 27.5.2008 - BU 2008, 240.
