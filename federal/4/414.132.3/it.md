@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordinanza del 14 giugno 2004 sulla formazione che porta al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla formazione al PFL)"
 lang: "it"
-version: "2010-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20100901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20100901-it-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20110901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ presso il Politecnico federale di Losanna
 414.132.3
 
 (Ordinanza sulla formazione al PFL)
-del 14 giugno 2004 (Stato 1° settembre 2010)
+del 14 giugno 2004 (Stato 1° settembre 2011)
 
 La Direzione del Politecnico federale di Losanna (PFL),
 visto l’articolo 3 capoverso 1 lettera b dell’ordinanza del 13 novembre 20031
@@ -409,9 +409,9 @@ Engineering
 
 Master of Science MSc
 
-Chimica molecolare e
+Chimica molecolare
 Chimico
-biologica
+e biologica
 (chim. dipl. PF)
 Molecular and Biological
 Chemistry
@@ -420,8 +420,8 @@ Chemistry
 
 6
 
-Nuovo testo giusta il n. I dell’O della Direzione del PFL del 3 mag. 2010, in vigore dal
-1° set. 2010 (RU 2010 3313).
+Nuovo testo giusta il n. I dell’O della Direzione del PFL del 27 giu. 2011, in vigore dal
+1° set. 2011 (RU 2011 3793).
 
 414.132.3
 
@@ -431,14 +431,18 @@ Bachelor e master
 
 Sezione/Campo
 
+Designazione professionale
+del titolare del master
+
 Master* of Science MSc
 
 Ingegneria chimica e
+biotecnologie
+Chemical Engineering
+and Biotechnology
+
 Ingegnere chimico
-biochimica
 (ing. chim. dipl. PF)
-Chemical and
-Biochemical Engineering
 
 Bachelor of Science BSc
 
@@ -448,9 +452,6 @@ Matematica
 Mathematics
 
 Master of Science MSc
-
-Designazione professionale
-del titolare del master
 
 Matematico (mat. dipl. PF)
 
@@ -467,7 +468,7 @@ Master* of Science MSc
 Scienze e ingegneria
 computazionali
 Computational Science
-and Ingeneering
+and Engineering
 
 Ingegnere in scienze
 computazionali (ing. sc.
@@ -542,21 +543,46 @@ Management of
 Technology and
 Entrepreneurship
 
-*
-**
-
-Per il master sono richiesti 120 crediti ECTS (per il ciclo master 90 crediti)
-Master che offre anche un percorso di formazione specialistica in micro e nanotecnologie
-per sistemi integrati, di 120 crediti, che si conclude con un Master of Science in ingegneria
-elettrica ed elettronica conferito in comune con altre due istituzioni universitarie
-*** Titolo conferito in comune con il PFZ
-
 7
 
 414.132.3
 
 Scuola universitaria
 
+Bachelor e master
+
+Sezione/Campo
+
+Designazione professionale
+del titolare del master
+
+Master* of Science MSc
+
+Gestione energetica e
+sostenibilità
+Energy management
+and Sustainability
+
+Ingegnere in gestione energetica e sostenibilità (ing. gest.
+ener. sost. dipl. PF)
+Engineer in Energy
+Management and Sustainability (eng. ener. manag. sust.
+dipl. EPF)
+
+*
+**
+
+per il master sono richiesti 120 crediti ECTS (per il ciclo master 90 crediti)
+master che offre anche un percorso di formazione specialistica in micro e nanotecnologie
+per sistemi integrati, di 120 crediti, che si conclude con un Master of Science in ingegneria
+elettrica ed elettronica conferito in comune con altre due istituzioni universitarie
+*** master conferito in comune con il PFZ
+
+8
+
+O sulla formazione al PFL
+
+414.132.3
 Allegato II
 (art. 14)
 
@@ -566,6 +592,12 @@ Le ordinanze qui appresso sono modificate come segue:
 
 12
 
-8
-
 Le modifiche possono essere consultate alla RU 2004 4335.
+
+9
+
+414.132.3
+
+10
+
+Scuola universitaria

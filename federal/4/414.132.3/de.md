@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Verordnung der ETH Lausanne vom 14. Juni 2004 über das Bachelor- und das Masterstudium (Ausbildungsverordnung ETHL)"
 lang: "de"
-version: "2010-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20100901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20100901-de-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20110901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20110901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -407,12 +407,22 @@ Chemieingenieurwesen
 Chemistry and Chemical
 Engineering
 
+Master of Science MSc
+
+Molekulare und
+biologische Chemie
+Molecular and Biological
+Chemistry
+
 11
 
 6
 
-Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 3. Mai 2010, in Kraft seit
-1. Sept. 2010 (AS 2010 3313).
+Chemiker/in
+(Dipl. Chem. ETH)
+
+Fassung gemäss Ziff. I der V der ETHL-Schulleitung vom 27. Juni 2011, in Kraft seit
+1. Sept. 2011 (AS 2011 3793).
 
 414.132.3
 
@@ -422,26 +432,14 @@ Bachelor und Master
 
 Sektionen/Lehrgebiete
 
-Den Master begleitende
-Berufsbezeichnung
-
-Master of Science MSc
-
-Molekulare und
-biologische Chemie
-Molecular and Biological
-Chemistry
-
-Chemiker/in
-(Dipl. Chem. ETH)
-
 Master* of Science MSc
 
-Chemie- und
+Chemieingenieurwesen
 Chemieingenieur/in
-Biochemie-Ingenieurwesen (Dipl. Chem.-Ing. ETH)
-Chemical and Biochemical
-Engineering
+und Biotechnologie
+(Dipl. Chem.-Ing. ETH)
+Chemical Engineering and
+Biotechnology
 
 Bachelor of Science BSc
 
@@ -527,21 +525,6 @@ Ingenieur/in im Bereich
 Finanzen (Dipl. Finanz-Ing.
 ETH)
 
-Master of Science MSc
-
-7
-
-414.132.3
-
-Hochschule
-
-Bachelor und Master
-
-Sektionen/Lehrgebiete
-
-Den Master begleitende
-Berufsbezeichnung
-
 Master* of
 Science MSc
 
@@ -556,6 +539,39 @@ Technologiemanagement
 und Unternehmensführung
 (Dipl. Techn. Manag.-Ing.
 ETH)
+
+Master of Science MSc
+
+Den Master begleitende
+Berufsbezeichnung
+
+7
+
+414.132.3
+
+Hochschule
+
+Bachelor und Master
+
+Sektionen/Lehrgebiete
+
+Den Master begleitende
+Berufsbezeichnung
+
+Master* of Science MSc
+
+Energiemanagement und
+Nachhaltigkeit
+
+Ingenieur/in im Bereich
+Energiemanagement und
+Nachhaltigkeit (Dipl. Ener.Manag.-Nachh.-Ing. ETH)
+Engineer in Energy Management and Sustainability
+(eng. ener. manag. sust.
+dipl. EPF)
+
+Energy management and
+Sustainability
 
 *
 **
