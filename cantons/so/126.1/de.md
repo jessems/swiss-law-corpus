@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.1"
 title: "Gesetz über das Staatspersonal"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/3684/show_as_json"
+version: "2011-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.1/versions/3856/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15992"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz über das Staatspersonal
 
-Vom 27.09.1992 (Stand 01.01.2009)
+Vom 27.09.1992 (Stand 01.09.2011)
 
 Der Kantonsrat von Solothurn
 
@@ -204,9 +204,9 @@ beschliesst:
 
 ###### § 25\* …
 
-###### § 26\* Kündigungsfristen, -termine und -form
+###### § 26\* Demission und Kündigung; Fristen, Termine und Form\*
 
-<sup>1</sup> Die Beamten und Beamtinnen können auf ihr Gesuch hin während der Amtsperiode aus dem Dienstverhältnis entlassen werden. Die Demissionsfrist beträgt drei Monate.
+<sup>1</sup> Die Beamten und Beamtinnen können auf ihr Gesuch hin und ohne Angabe von Gründen während der Amtsperiode auf das Ende eines Monates aus dem Dienstverhältnis entlassen werden. Die Demissionsfrist beträgt drei Monate.\*
 
 <sup>2</sup> Die Frist für die Kündigung des Anstellungsverhältnisses nach Ablauf der Probezeit beträgt beidseitig drei Monate. Wenn das Anstellungsverhältnis bis zu einem Jahr eingegangen wird, beträgt die Kündigungsfrist beidseitig einen Monat. Wird eine Stelle aufgehoben und kann der betroffenen Person kein anderer Arbeitsbereich zugewiesen werden, beträgt die Kündigungsfrist für den Arbeitgeber sechs Monate. Vorbehalten bleibt Absatz 3.
 
@@ -214,11 +214,30 @@ beschliesst:
 
 <sup>4</sup> Die Kündigung wird auf Ende eines Monats ausgesprochen. Sie hat beidseits schriftlich zu erfolgen.
 
+###### § 26<sup>bis</sup>\* Genehmigung der Demission und Nichtwiederwahl
+
+<sup>1</sup> Zuständige Behörde zur Genehmigung einer Demission während der Amtsdauer ist
+
+- a) die Ratsleitung des Kantonsrates für
+  -  den Ratssekretär oder die Ratssekretärin,
+  -  den Chef oder die Chefin Finanzkontrolle,
+  -  die Beauftragte oder den Beauftragten für Information und Datenschutz;
+- b) der Regierungsrat für
+  -  die Mitglieder des Regierungsrates,
+  -  den Staatsschreiber oder die Staatsschreiberin und dessen oder deren Stellvertreter oder Stellvertreterin,
+  -  den Oberstaatsanwalt oder die Oberstaatsanwältin und dessen oder deren Stellvertreter oder Stellvertreterin,
+  -  die leitenden Staatsanwälte oder die leitenden Staatsanwältinnen, die Staatsanwälte oder die Staatsanwältinnen, die leitenden Jugendanwälte oder leitenden Jugendanwältinnen sowie die Jugendanwälte oder Jugendanwältinnen;
+- c) die Gerichtsverwaltungskommission für alle Beamten oder Beamtinnen in richterlichen Funktionen.
+
+<sup>2</sup> Das Demissionsgesuch wird genehmigt, wenn dadurch nicht wesentliche Interessen des Kantons beeinträchtigt werden.
+
+<sup>3</sup> Der Kantonsrat kann ohne Angabe von Gründen auf die Wiederwahl von Beamten und Beamtinnen verzichten.
+
 ###### § 27\* Ordentliche Kündigung
 
-<sup>1</sup> Die Beamten oder Beamtinnen sowie die Angestellten können das Dienstverhältnis ohne Angabe von Gründen kündigen. Die Anstellungsbehörde hat die Kündigung zu begründen.
+<sup>1</sup> Die Angestellten können das Dienstverhältnis ohne Angabe von Gründen kündigen. Die Anstellungsbehörde hat die Kündigung zu begründen.\*
 
-<sup>2</sup> Der Kantonsrat kann ohne Angabe von Gründen auf die Wiederwahl von Beamten oder Beamtinnen verzichten.
+<sup>2</sup> …\*
 
 <sup>3</sup> Die Anstellungsbehörde kann das Anstellungsverhältnis nach Ablauf der Probezeit kündigen, wenn wesentliche Gründe diesen Schritt rechtfertigen.
 
@@ -677,6 +696,11 @@ GS 92, 594
 | 31.01.2007 | 25.05.2007 | § 46 Abs. 2 | geändert | - |
 | 29.10.2008 | 01.01.2009 | § 53 Abs. 1 | geändert | - |
 | 29.10.2008 | 01.01.2009 | § 53 Abs. 2 | geändert | - |
+| 22.03.2011 | 01.09.2011 | § 26 | Sachüberschrift geändert | GS 9, 2011 |
+| 22.03.2011 | 01.09.2011 | § 26 Abs. 1 | geändert | GS 9, 2011 |
+| 22.03.2011 | 01.09.2011 | § 26<sup>bis</sup> | eingefügt | GS 9, 2011 |
+| 22.03.2011 | 01.09.2011 | § 27 Abs. 1 | geändert | GS 9, 2011 |
+| 22.03.2011 | 01.09.2011 | § 27 Abs. 2 | aufgehoben | GS 9, 2011 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -713,7 +737,12 @@ GS 92, 594
 | § 24 | 23.06.2004 | 01.01.2005 | totalrevidiert | - |
 | § 25 | 23.06.2004 | 01.01.2005 | aufgehoben | - |
 | § 26 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 26 | 22.03.2011 | 01.09.2011 | Sachüberschrift geändert | GS 9, 2011 |
+| § 26 Abs. 1 | 22.03.2011 | 01.09.2011 | geändert | GS 9, 2011 |
+| § 26<sup>bis</sup> | 22.03.2011 | 01.09.2011 | eingefügt | GS 9, 2011 |
 | § 27 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
+| § 27 Abs. 1 | 22.03.2011 | 01.09.2011 | geändert | GS 9, 2011 |
+| § 27 Abs. 2 | 22.03.2011 | 01.09.2011 | aufgehoben | GS 9, 2011 |
 | § 27<sup>bis</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
 | § 27<sup>ter</sup> | 08.11.2000 | 01.08.2001 | eingefügt | - |
 | § 28 | 08.11.2000 | 01.08.2001 | totalrevidiert | - |
