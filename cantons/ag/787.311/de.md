@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "787.311"
 title: "Nutzungsordnung über das Naturschutzgebiet Fronwaldwiese bei Arni"
 lang: "de"
-version: "2005-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/787.311/versions/778/show_as_json"
+version: "2011-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/787.311/versions/1381/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/313"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Nutzungsordnung über das Naturschutzgebiet Fronwaldwiese bei Arni
 
-Vom 07.01.1974 (Stand 01.09.2005)
+Vom 07.01.1974 (Stand 01.09.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 159 Abs. 2 des Baugesetzes vom 2. Februar 1971[^1] und auf das Dekret über das Naturschutzgebiet Fronwaldwiese bei Arni vom 19. Dezember 1973[^2],
+gestützt auf § 3 Abs. 1 des Dekrets über das Naturschutzgebiet Fronwaldwiese bei Arni vom 19. Dezember 1973[^1], \*
 
 beschliesst:
 
@@ -59,13 +59,14 @@ Bd. 8 S. 663
 |---|---|---|---|---|
 | 07.01.1974 | 07.01.1974 | Erlass | Erstfassung | Bd. 8 S. 663 |
 | 10.08.2005 | 01.09.2005 | § 2 | totalrevidiert | 2005 S. 440 |
+| 25.05.2011 | 01.09.2011 | Ingress | geändert | 2011/4-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.01.1974 | 07.01.1974 | Erstfassung | Bd. 8 S. 663 |
+| Ingress | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 2 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 440 |
 
-[^1]: AGS Bd. 8 S. 125; der genannten Bestimmung entspricht heute § 40 des Gesetzes über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993, in Kraft seit 1. April 1994 (SAR 713.100).
-[^2]: SAR 787.310
+[^1]: SAR 787.310
