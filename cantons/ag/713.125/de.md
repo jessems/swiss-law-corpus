@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.125"
 title: "Verordnung über die vom Departement Bau, Verkehr und Umwelt für Entscheide über Baugesuche zu erhebenden Gebühren"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/516/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/517/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/115"
 format: "pdf"
 ---
@@ -14,15 +14,15 @@ format: "pdf"
 Verordnung
 über die vom Departement Bau, Verkehr und Umwelt für
 Entscheide über Baugesuche zu erhebenden Gebühren 1)
-Vom 17. August 1994 (Stand 1. September 2005)
+Vom 17. August 1994 (Stand 1. September 2011)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 91 Abs. 2 der Kantonsverfassung vom 25. Juni 1980, § 5 Abs. 2 des
-Gesetzes über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom
-19. Januar 1993 2) sowie § 1 Abs. 1 lit. a und § 2 des Dekretes über die durch den
-Staat zu beziehenden Gebühren vom 23. November 1977 3),
+gestützt auf § 5 Abs. 2 des Gesetzes über Raumentwicklung und Bauwesen
+(Baugesetz, BauG) vom 19. Januar 1993 2) sowie § 1 Abs. 1 lit. a und § 2 des
+Dekretes über die durch den Staat zu beziehenden Gebühren vom 23. November
+1977 3), 4)
 beschliesst:
-§ 1 4)
+§ 1 5)
 1
 Die Gebühr für die Behandlung von Gesuchen für Bauten und Anlagen beträgt
 2 ‰ der anhand von Erfahrungswerten geschätzten Erstellungskosten, mindestens
@@ -38,17 +38,18 @@ Umweltverträglichkeitsprüfung unterliegen, beträgt 2 ‰ der geschätzten
 Erstellungskosten, mindestens aber Fr. 1'500.–, höchstens Fr. 20'000.–. Diese
 Gebühr ist sowohl für die vorläufige als auch für die definitive Beurteilung des
 Projekts geschuldet.
-
 1)
 
 2)
 3)
 4)
+5)
 
 Fassung gemäss Ziff. 82 der Verordnung 1 über die Umsetzung der Regierungsreform vom
 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 426).
 SAR 713.100
 SAR 661.110
+Fassung vom 25. Mai 2011, in Kraft seit 1. September 2011 (AGS 2011/4-2)
 Fassung gemäss Verordnung vom 5. November 2003, in Kraft seit 1. Januar 2004
 (AGS 2003 S. 350).
 
