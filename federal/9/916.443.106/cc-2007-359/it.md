@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2011-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110825/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110825-it-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -253,8 +253,8 @@ Aggiornato dai n. I delle O dell’UFV del 25 nov. 2010 (RU 2010 5541), del 10 d
 (RU 2010 6291), del 2 mar. 2011 (RU 2011 947), del 4 mar. 2011 (RU 2011 955), del
 24 mar. 2011 (RU 2011 1267), del 25 mag. 2011 (RU 2011 2337), del 6 giu. 2011
 (RU 2011 2413), del 12 lug. 2011 (RU 2011 3455), del 15 ago. 2011 (RU 2011 3799)
-del 15 ago. 2011 (RU 2011 3803), del 24 ago 2011 (RU 2011 3913) del 2 ago. 2011 (RU
-2011 3983) e del 3 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3729).
+del 15 ago. 2011 (RU 2011 3803), del 24 ago 2011 (RU 2011 3913) e del 3 ago. 2011,
+in vigore dal 1° set. 2011 (RU 2011 3729).
 
 916.443.106
 
