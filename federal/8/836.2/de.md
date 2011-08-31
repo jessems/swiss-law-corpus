@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Bundesgesetz vom 24. März 2006 über die Familienzulagen und Finanzhilfen an Familienorganisationen (Familienzulagengesetz, FamZG)"
 short: "FamZG"
 lang: "de"
-version: "2010-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20101015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20101015-de-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20110901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20110901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 836.2
 
 (Familienzulagengesetz, FamZG)
-vom 24. März 2006 (Stand am 15. Oktober 2010)
+vom 24. März 2006 (Stand am 1. September 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 116 Absätze 2 und 4 der Bundesverfassung1,
@@ -86,11 +86,12 @@ für Kinder- und Ausbildungszulagen als nach Artikel 5 sowie auch Geburts- und
 Adoptionszulagen vorsehen. Die Bestimmungen dieses Gesetzes gelten auch für
 diese Familienzulagen. Andere Leistungen müssen ausserhalb der Familienzulagenordnungen geregelt und finanziert werden. Weitere durch Gesamt- oder Einzelarbeitsvertrag oder andere Regelungen vorgesehene Leistungen gelten nicht als
 Familienzulagen im Sinne dieses Gesetzes.
-3 Die Geburtszulage wird für jedes Kind ausgerichtet, das lebend oder nach mindestens 23 Wochen Schwangerschaft geboren wurde. Der Bundesrat kann weitere
+3 Die Geburtszulage wird für jedes Kind ausgerichtet, das lebend oder nach mindes-
+
+tens 23 Wochen Schwangerschaft geboren wurde. Der Bundesrat kann weitere
 Voraussetzungen festlegen. Die Adoptionszulage wird für jedes minderjährige Kind
 ausgerichtet, das zur späteren Adoption aufgenommen wird. Keinen Anspruch gibt
 die Adoption des Kindes der Ehefrau oder des Ehemannes.
-
 Art. 4
 
 Anspruchsberechtigung für Kinder
@@ -99,8 +100,7 @@ Anspruchsberechtigung für Kinder
 
 a.
 
-Kinder, zu denen ein Kindesverhältnis im Sinne des Zivilgesetzbuches8
-besteht;
+Kinder, zu denen ein Kindesverhältnis im Sinne des Zivilgesetzbuches8 besteht;
 
 b.
 
@@ -209,8 +209,9 @@ SR 830.1
 
 Familienzulagen
 
-2 Auf begründetes Gesuch hin kann die Ausbildungszulage in Abweichung von Artikel 20 Absatz 1 ATSG direkt dem mündigen Kind ausgerichtet werden.
+2 Auf begründetes Gesuch hin kann die Ausbildungszulage in Abweichung von Arti-
 
+kel 20 Absatz 1 ATSG direkt dem mündigen Kind ausgerichtet werden.
 Art. 10
 
 Ausschluss der Zwangsvollstreckung
@@ -251,7 +252,6 @@ gleichskasse im Kanton, dessen Familienzulagenordnung sie unterstehen, anzuschli
 Unternehmen seinen rechtlichen Sitz hat, oder, wenn ein solcher fehlt, ihres Wohnsitzkantons. Zweigniederlassungen unterstehen der Familienzulagenordnung des
 Kantons, in dem sie sich befinden. Die Kantone können abweichende Regelungen
 vereinbaren.
-
 3 Arbeitnehmerinnen und Arbeitnehmer nicht beitragspflichtiger Arbeitgeber unterstehen der Familienzulagenordnung im Kanton, in dem sie für die AHV erfasst sind.
 
 Art. 13
@@ -263,7 +263,6 @@ Anspruch auf Familienzulagen
 cherten Personen, die von einem diesem Gesetz unterstellten Arbeitgeber beschäftigt
 werden, haben Anspruch auf Familienzulagen. Die Leistungen richten sich nach der
 Familienzulagenordnung des Kantons gemäss Artikel 12 Absatz 2. Der Anspruch
-
 10
 
 4
@@ -331,6 +330,7 @@ c.
 der Erlass und die Eröffnung der Verfügungen und der Einspracheentscheide.
 
 2 Die Familienzulagen werden den anspruchsberechtigten Arbeitnehmerinnen und
+
 Arbeitnehmern in der Regel durch den Arbeitgeber ausbezahlt.
 3 Die
 
@@ -343,7 +343,6 @@ Finanzierung
 1 Die Kantone regeln die Finanzierung der Familienzulagen und der Verwaltungs-
 
 kosten.
-
 2 Die Beiträge werden in Prozent des AHV-pflichtigen Einkommens berechnet.
 
 5
@@ -360,19 +359,18 @@ Kompetenzen der Kantone
 
 Kantone errichten eine kantonale Familienausgleichskasse und übertragen
 deren Geschäftsführung der kantonalen AHV-Ausgleichskasse.
+2 Die Familienausgleichskassen stehen unter der Aufsicht der Kantone. Unter Vor-
 
-2 Die Familienausgleichskassen stehen unter der Aufsicht der Kantone. Unter Vorbehalt dieses Gesetzes und in Ergänzung dazu sowie unter Berücksichtigung der
+behalt dieses Gesetzes und in Ergänzung dazu sowie unter Berücksichtigung der
 Organisationsstrukturen und des Verfahrens für die AHV erlassen die Kantone die
 erforderlichen Bestimmungen. Sie regeln insbesondere:
-
 a.
 
 die obligatorische Errichtung einer kantonalen Familienausgleichskasse;
 
 b.
 
-die Kassenzugehörigkeit und die Erfassung der nach Artikel 11 Absatz 1
-unterstellten Personen;
+die Kassenzugehörigkeit und die Erfassung der nach Artikel 11 Absatz 1 unterstellten Personen;
 
 c.
 
@@ -448,9 +446,9 @@ Finanzierung
 
 1 Die Familienzulagen für Nichterwerbstätige werden von den Kantonen finanziert.
 2 Die Kantone können vorsehen, dass Nichterwerbstätige einen in Prozenten ihrer
+
 AHV-Beiträge zu berechnenden Beitrag leisten müssen, sofern diese Beiträge den
 Mindestbeitrag nach Artikel 10 AHVG12 übersteigen.
-
 Art. 21
 
 Kompetenzen der Kantone
@@ -465,6 +463,10 @@ Art. 21a
 Zweck
 
 Die Zentrale Ausgleichsstelle führt ein Familienzulagenregister, um:
+
+12
+13
+
 a.
 
 den Doppelbezug von Familienzulagen nach Artikel 6 zu verhindern;
@@ -482,17 +484,6 @@ d.
 dem Bund und den Kantonen als Auskunftsstelle zu dienen, sowie die für die
 statistischen Erhebungen benötigten Daten zu liefern.
 
-Art. 21b
-
-Zugang zu den Daten
-
-1 Der Bundesrat bezeichnet die Stellen, denen das Familienzulagenregister durch
-
-Abrufverfahren zugänglich ist.
-
-12
-13
-
 SR 831.10
 Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010
 (AS 2010 4491; BBl 2009 6101).
@@ -503,6 +494,13 @@ Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010
 
 Familienzulagen
 
+Art. 21b
+
+Zugang zu den Daten
+
+1 Der Bundesrat bezeichnet die Stellen, denen das Familienzulagenregister durch
+
+Abrufverfahren zugänglich ist.
 2 Öffentlich zugänglich sind die Informationen darüber, ob für ein Kind eine Fami-
 
 lienzulage bezogen wird und welche Stelle diese ausrichtet. Für die Abfrage sind die
@@ -544,13 +542,14 @@ Art. 21e
 Ausführungsbestimmungen
 
 Der Bundesrat erlässt in Zusammenarbeit mit den Stellen nach Artikel 21c die Ausführungsbestimmungen. Dazu gehören insbesondere:
-a.
 
 14
 15
 16
 
 8
+
+a.
 
 die zu erfassenden Daten und deren Bearbeitung;
 
@@ -598,8 +597,8 @@ im Anwendungsbereich dieses Gesetzes liegen, gelten auch:
 
 a.20 das Abkommen vom 21. Juni 199921 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
 Mitgliedstaaten andererseits über die Freizügigkeit (Freizügigkeitsabkommen) in der Fassung der Protokolle vom 26. Oktober 200422 und vom
-27. Mai 200823 über die Ausdehnung des Freizügigkeitsabkommens auf die
-neuen EG-Mitgliedstaaten, sein Anhang II und die Verordnungen
+27. Mai 200823 über die Ausdehnung des Freizügigkeitsabkommens auf
+die neuen EG-Mitgliedstaaten, sein Anhang II und die Verordnungen
 Nr. 1408/71 und Nr. 574/7224 in ihrer angepassten Fassung;
 
 17
@@ -638,9 +637,7 @@ b.
 
 das Übereinkommen vom 4. Januar 196025 zur Errichtung der Europäischen
 Freihandelsassoziation in der Fassung des Abkommens vom 21. Juni 2001
-zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu
-Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer
-angepassten Fassung.
+zur Änderung des Übereinkommens, sein Anhang K und Anlage 2 zu Anhang K sowie die Verordnungen Nr. 1408/71 und Nr. 574/72 in ihrer angepassten Fassung.
 
 2 Soweit Bestimmungen dieses Gesetzes den Ausdruck «Mitgliedstaaten der Euro-
 
@@ -683,21 +680,12 @@ Vorschriften der Kantone
 1 Die Kantone passen ihre Familienzulagenordnungen bis zum Inkrafttreten dieses
 
 Gesetzes an und erlassen die Ausführungsbestimmungen nach Artikel 17.
-
 2 Ist der Erlass der definitiven Regelung nicht fristgerecht möglich, so kann die
 
 Kantonsregierung eine provisorische Regelung treffen.
-
 3 Die kantonalen Ausführungsbestimmungen sind den Bundesbehörden zur Kennt-
 
 nisnahme zuzustellen.
-Art. 27
-
-Ausführungsbestimmungen
-
-1 Der Bundesrat wird mit dem Vollzug beauftragt. Er erlässt die für eine einheitliche
-
-Anwendung nötigen Ausführungsbestimmungen.
 
 25
 26
@@ -719,6 +707,13 @@ Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010
 
 Bundesgesetz
 
+Art. 27
+
+Ausführungsbestimmungen
+
+1 Der Bundesrat wird mit dem Vollzug beauftragt. Er erlässt die für eine einheitliche
+
+Anwendung nötigen Ausführungsbestimmungen.
 2 Er kann zur Wahrnehmung seiner Aufsichtsfunktion nach Artikel 76 ATSG30 das
 
 Bundesamt für Sozialversicherung beauftragen, den mit der Durchführung dieses
@@ -740,6 +735,12 @@ haben.
 2 Der Bundesrat bestimmt die Einzelheiten der erstmaligen Datenlieferung an die
 
 Zentrale Ausgleichsstelle.
+Art. 28b32
+
+Übergangsbestimmung zur Änderung vom 18. März 2011
+
+Die Kantone passen ihre Familienzulagenordnungen bis zum Inkrafttreten dieser
+Änderung an.
 Art. 29
 
 Referendum und Inkrafttreten
@@ -750,16 +751,19 @@ Referendum und Inkrafttreten
 
 nützten Ablauf der Referendumsfrist oder am ersten Tag des vierten Monats nach
 Annahme des Gesetzes in der Volksabstimmung in Kraft.
-Datum des Inkrafttretens: 1. Januar 200932
+Datum des Inkrafttretens: 1. Januar 200933
 Art. 17 und 26: 1. März 2007
 
 30
 31
 32
+33
 
 SR 830.1
 Eingefügt durch Ziff. I des BG vom 18. Juni 2010, in Kraft seit 15. Okt. 2010
 (AS 2010 4491; BBl 2009 6101).
+Eingefügt durch Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Sept. 2011
+(AS 2011 3973; BBl 2009 5991 6009).
 BRB vom 31. Okt. 2007
 
 11
@@ -773,9 +777,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…33
+…34
 
-33
+34
 
 12
 

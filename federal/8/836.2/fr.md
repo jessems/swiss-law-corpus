@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Loi fédérale du 24 mars 2006 sur les allocations familiales et les aides financières aux organisations familiales (Loi sur les allocations familiales, LAFam)"
 short: "LAFam"
 lang: "fr"
-version: "2010-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20101015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20101015-fr-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20110901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20110901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
-sur les allocations familiales∗
+sur les allocations familiales
 
 836.2
 
 (Loi sur les allocations familiales, LAFam)
-du 24 mars 2006 (Etat le 15 octobre 2010)
+du 24 mars 2006 (Etat le 1er septembre 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 116, al. 2 et 4, de la Constitution1,
@@ -49,7 +49,7 @@ destinées à compenser partiellement la charge financière représentée par un
 plusieurs enfants.
 
 RO 2008 131
-∗
+
 Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 1
 RS 101
@@ -98,7 +98,6 @@ allocation d’adoption. Les dispositions de la présente loi sont également ap
 des allocations familiales. Les autres prestations prévues dans un contrat individuel
 de travail, une convention collective de travail ou d’autres réglementations ne sont
 pas des allocations familiales au sens de la présente loi.
-
 3 L’allocation de naissance est versée pour chaque enfant né vivant ou après une
 
 grossesse d’au moins 23 semaines. Le Conseil fédéral peut fixer d’autres conditions.
@@ -130,6 +129,7 @@ de manière prépondérante.
 
 2 Le Conseil fédéral règle les modalités.
 3 Pour les enfants vivant à l’étranger, le Conseil fédéral détermine les conditions
+
 d’octroi des allocations. Le montant des allocations est établi en fonction du pouvoir
 d’achat du pays de résidence.
 
@@ -223,8 +223,8 @@ elles sont destinées, cette personne ou son représentant légal peut demander,
 dérogation à l’art. 20, al. 1, LPGA9, que les allocations familiales lui soient versées
 directement, même si elle ne dépend pas de l’assistance publique ou privée.
 2 En dérogation à l’art. 20, al. 1, LPGA, l’allocation de formation professionnelle
-peut, sur demande motivée, être versée directement à l’enfant majeur.
 
+peut, sur demande motivée, être versée directement à l’enfant majeur.
 Art. 10
 
 Insaisissabilité
@@ -266,12 +266,11 @@ Régime d’allocations familiales applicable
 compensation pour allocations familiales dans le canton dont le régime d’allocations
 familiales leur est applicable.
 2 Les employeurs sont assujettis au régime d’allocations familiales du canton dans
-
 lequel l’entreprise a un siège, ou à défaut d’un tel siège, de leur canton de domicile.
 Les succursales sont assujetties au régime d’allocations familiales du canton où elles
 sont établies. Les cantons peuvent convenir de dispositions divergentes.
-
 3 Les salariés dont l’employeur n’est pas tenu de payer des cotisations sont assujettis
+
 au régime d’allocations familiales du canton dans lequel ils sont affiliés à l’AVS.
 
 9
@@ -297,10 +296,12 @@ réglées par le régime d’allocations familiales du canton visé à l’art. 
 naît et expire avec le droit au salaire. Le Conseil fédéral règle le droit aux allocations
 familiales après l’expiration du droit au salaire.
 2 Les salariés dont l’employeur n’est pas tenu de payer des cotisations ont droit aux
+
 allocations familiales. Les prestations sont réglées par le régime d’allocations familiales du canton visé à l’art. 12, al. 3. Ce droit naît et expire avec le droit au salaire.
 Le Conseil fédéral règle le droit aux allocations familiales après l’expiration du droit
 au salaire.
 3 Seules des allocations entières sont versées. A droit aux allocations la personne qui
+
 paye des cotisations AVS sur un revenu annuel provenant d’une activité lucrative et
 correspondant au minimum à la moitié du montant annuel de la rente de vieillesse
 complète minimale de l’AVS.
@@ -356,6 +357,7 @@ de prendre et de notifier les décisions et les décisions sur opposition.
 
 allocations familiales sont en règle générale versées par l’employeur aux
 salariés ayants droit.
+
 3 Les caisses de compensation pour allocations familiales veillent à leur équilibre
 
 financier en constituant une réserve adéquate de couverture des risques de fluctuation.
@@ -373,10 +375,9 @@ Financement
 1 Les cantons règlent le financement des allocations familiales et des frais d’admi-
 
 nistration.
-
 2 Les cotisations sont calculées en pour cent du revenu soumis à cotisations dans
-l’AVS.
 
+l’AVS.
 Art. 17
 
 Compétences des cantons
@@ -384,7 +385,6 @@ Compétences des cantons
 1 Les cantons créent une caisse cantonale de compensation pour allocations familia-
 
 les et en transfèrent la gestion à la caisse cantonale de compensation AVS.
-
 2 Les caisses de compensation pour allocations familiales sont soumises à la surveil-
 
 lance des cantons. Sous réserve et en complément de la présente loi, en tenant compte également des structures organisationnelles et de la procédure régissant l’AVS, les
@@ -480,7 +480,6 @@ Financement
 1 Les allocations familiales versées aux personnes sans activité lucrative sont finan-
 
 cées par les cantons.
-
 2 Les cantons peuvent prévoir que ces personnes paient une contribution fixée en
 
 pour cent des cotisations dues à l’AVS, si celles-ci dépassent le minimum prévu par
@@ -538,7 +537,6 @@ Accès aux données
 1 Le Conseil fédéral détermine les services qui ont accès en ligne au registre des
 
 allocations familiales.
-
 2 Le fait que des allocations familiales sont octroyées et le nom du service qui les
 
 verse sont des données accessibles au public. Les demandes d’informations doivent
@@ -767,7 +765,6 @@ Loi fédérale
 2 Lorsqu’il ne peut pas édicter à temps les dispositions définitives, le gouvernement
 
 cantonal peut arrêter une réglementation provisoire.
-
 3 Les dispositions d’exécution cantonales doivent être portées à la connaissance des
 
 autorités fédérales.
@@ -778,7 +775,6 @@ Dispositions d’exécution
 1 Le Conseil fédéral est chargé de l’exécution. Il édicte les dispositions d’exécution
 
 nécessaires pour garantir une application uniforme.
-
 2 Pour assumer le rôle d’autorité de surveillance qui lui est conféré par l’art. 76
 
 LPGA31, il peut charger l’Office fédéral des assurances sociales de donner des
@@ -800,18 +796,18 @@ modification.
 2 Le Conseil fédéral règle les modalités de la livraison initiale des données à la
 
 Centrale de compensation.
+Art. 28b33
+
+Disposition transitoire relative à la modification du 18 mars 2011
+
+Les cantons adaptent leurs régimes d’allocations familiales avant l’entrée en vigueur
+de la présente modification.
 Art. 29
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur, sous réserve de l’al. 3.
-3 Les art. 17 et 26 entrent en vigueur, en l’absence de référendum, le premier jour du
-
-deuxième mois qui suit l’échéance du délai référendaire ou, en cas de référendum, le
-premier jour du quatrième mois qui suit son acceptation par le peuple.
-Date de l’entrée en vigueur33: 1er janvier 2009
-Art. 17 et 26, al. 3: 1er mars 2007
 
 31
 32
@@ -820,7 +816,8 @@ Art. 17 et 26, al. 3: 1er mars 2007
 RS 830.1
 Introduit par le ch. I de la LF du 18 juin 2010, en vigueur depuis le 15 oct. 2010
 (RO 2010 4491; FF 2009 5491).
-ACF du 31 oct. 2007
+Introduit par le ch. I de la LF du 18 mars 2011, en vigueur depuis le 1er sept. 2011
+(RO 2011 3973; FF 2009 5389 5407).
 
 11
 
@@ -828,15 +825,37 @@ ACF du 31 oct. 2007
 
 Allocations familiales
 
-Annexe
-(art. 28)
+3 Les art. 17 et 26 entrent en vigueur, en l’absence de référendum, le premier jour du
 
-Modification du droit en vigueur
-Les lois mentionnées ci-après sont modifiées comme suit:
-...34
+deuxième mois qui suit l’échéance du délai référendaire ou, en cas de référendum, le
+premier jour du quatrième mois qui suit son acceptation par le peuple.
+Date de l’entrée en vigueur34: 1er janvier 2009
+Art. 17 et 26, al. 3: 1er mars 2007
 
 34
 
 12
 
+ACF du 31 oct. 2007
+
+Loi fédérale
+
+836.2
+Annexe
+(art. 28)
+
+Modification du droit en vigueur
+Les lois mentionnées ci-après sont modifiées comme suit:
+...35
+
+35
+
 Les modifications peuvent être consultées au RO 2008 131.
+
+13
+
+836.2
+
+14
+
+Allocations familiales
