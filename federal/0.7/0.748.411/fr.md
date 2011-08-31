@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convention du 28 mai 1999 pour l'unification de certaines règles relatives au transport aérien international"
 lang: "fr"
-version: "2009-12-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20091230/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20091230-fr-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20110901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20110901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 17 décembre 20041
 Instrument de ratification déposé par la Suisse le 7 juillet 2005
 Entrée en vigueur pour la Suisse le 5 septembre 2005
 
-(Etat le 30 décembre 2009)
+(Etat le 1er septembre 2011)
 
 Les Etats parties à la présente Convention,
 reconnaissant l’importante contribution de la Convention pour l’unification de
@@ -1202,7 +1202,7 @@ Protocole de La Haye, à la Convention de Guadalajara, au Protocole de Guatemala
 et aux Protocoles de Montréal.
 (Suivent les signatures)
 
-Champ d’application le 2 décembre 200912
+Champ d’application le 1er septembre 201112
 Etats parties
 
 Ratification
@@ -1212,6 +1212,8 @@ Afrique du Sud
 Albanie
 Allemagne*
 Arabie Saoudite
+Argentine*
+Arménie
 Australie
 Autriche*
 Bahreïn
@@ -1231,16 +1233,14 @@ Chinea
 Macao
 Chypre
 Colombie
-Communauté européenne
-(CE/UE/CEE)*
 Corée (Sud)
-Croatie
-Cuba
 
 22 novembre
 20 octobre
 29 avril
 15 octobre
+16 décembre
+16 avril
 25 novembre
 29 avril
 2 février
@@ -1260,11 +1260,18 @@ Cuba
 1er juin
 20 novembre
 28 mars
+30 octobre
+
+12
+
+Entrée en vigueur
 
 2006
 2004 A
 2004
 2003
+2009 A
+2010
 2008
 2004 A
 2001 A
@@ -1284,11 +1291,14 @@ Cuba
 2005
 2002 A
 2003
+2007 A
 
 21 janvier
 19 décembre
 28 juin
 14 décembre
+14 février
+15 juin
 24 janvier
 28 juin
 4 novembre
@@ -1308,11 +1318,14 @@ Cuba
 31 juillet
 4 novembre
 4 novembre
+29 décembre
 
 2007
 2004
 2004
 2003
+2010
+2010
 2009
 2004
 2003
@@ -1332,33 +1345,11 @@ Cuba
 2005
 2003
 2003
-
-29 avril
-30 octobre
-23 janvier
-14 octobre
-
-2004
-2007 A
-2008 A
-2005
-
-28 juin
-29 décembre
-23 mars
-13 décembre
-
-2004
 2007
-2008
-2005
 
-12
-
-Entrée en vigueur
-
-Une version du champ d’application mise à jour est publiée
-sur le site web du DFAE (http://www.dfae.admin.ch/traites).
+RO 2005 4415, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63 et 2011 4321.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 21
 
@@ -1371,6 +1362,9 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Costa Rica
+Croatie
+Cuba
 Danemarkb
 Egypte
 El Salvador
@@ -1382,12 +1376,14 @@ Etats-Unis*
 Finlande*
 France
 Gambie
+Géorgie
 Grèce
 Hongrie
 Iles Cook
 Inde
 Irlande
 Islande
+Israël
 Italie
 Jamaïque
 Japon*
@@ -1404,19 +1400,17 @@ Malaisie*
 Maldives
 Mali
 Malte
+Maroc
 Mexique
 Moldova
 Monaco
 Mongolie
+Monténégro
 Namibie
-Nigéria
-Norvège
-Nouvelle-Zélande
-Tokelau
-Oman
-Pakistan
-Panama
 
+9 juin
+23 janvier
+14 octobre
 29 avril
 24 février
 7 novembre
@@ -1428,12 +1422,14 @@ Panama
 29 avril
 29 avril
 10 mars
+20 décembre
 22 juillet
 8 novembre
 22 mai
 1er mai
 29 avril
 17 juin
+19 janvier
 29 avril
 7 juillet
 20 juin
@@ -1450,23 +1446,21 @@ Panama
 31 octobre
 16 janvier
 5 mai
+15 avril
 20 novembre
 17 mars
 18 août
 5 octobre
+15 janvier
 27 septembre
-10 mai
-29 avril
-18 novembre
-18 novembre
-28 mai
-19 décembre
-13 septembre
 
 22
 
 Entrée en vigueur
 
+2011
+2008 A
+2005
 2004
 2005 A
 2007 A
@@ -1478,12 +1472,14 @@ Entrée en vigueur
 2004
 2004
 2004 A
+2010 A
 2002
 2004 A
 2007 A
 2009 A
 2004
 2004
+2011 A
 2004
 2009
 2000 A
@@ -1500,19 +1496,17 @@ Entrée en vigueur
 2005 A
 2008 A
 2004
+2010 A
 2000
 2009 A
 2004
 2004 A
+2010 A
 2001
-2002
-2004 A
-2002
-2002
-2007 A
-2006
-2002
 
+8 août
+23 mars
+13 décembre
 28 juin
 25 avril
 6 janvier
@@ -1524,12 +1518,14 @@ Entrée en vigueur
 28 juin
 28 juin
 9 mai
+18 février
 4 novembre
 7 janvier
 21 juillet
 30 juin
 28 juin
 16 août
+20 mars
 28 juin
 5 septembre
 4 novembre
@@ -1546,19 +1542,17 @@ Entrée en vigueur
 30 décembre
 16 mars
 4 juillet
+14 juin
 4 novembre
 17 mai
 17 octobre
 4 décembre
-4 novembre
-4 novembre
-28 juin
-4 novembre
-4 novembre
-27 juillet
-17 février
+16 mars
 4 novembre
 
+2011
+2008
+2005
 2004
 2005
 2008
@@ -1570,12 +1564,14 @@ Entrée en vigueur
 2004
 2004
 2004
+2011
 2003
 2005
 2007
 2009
 2004
 2004
+2011
 2004
 2009
 2003
@@ -1592,17 +1588,12 @@ Entrée en vigueur
 2005
 2008
 2004
+2010
 2003
 2009
 2004
 2004
-2003
-2003
-2004
-2003
-2003
-2007
-2007
+2010
 2003
 
 Unification de certaines règles relatives au transport aérien international - Conv.
@@ -1612,6 +1603,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Nigéria
+Norvège
+Nouvelle-Zélande
+Tokelau
+Oman
+Pakistan
+Panama
 Paraguay
 Pays-Bas*
 Pérou
@@ -1623,6 +1621,8 @@ République tchèque*
 Roumanie
 Royaume-Uni
 Saint-Vincent-et-les Grenadines
+Serbie
+Seychelles
 Singapour*
 Slovaquie
 Slovénie
@@ -1631,10 +1631,19 @@ Suisse
 Syrie
 Tanzanie
 Tonga
+Turquie
 Ukraine
+Union européenne*
 Uruguay
 Vanuatu
 
+10 mai
+29 avril
+18 novembre
+18 novembre
+28 mai
+19 décembre
+13 septembre
 29 mars
 29 avril
 11 avril
@@ -1646,6 +1655,8 @@ Vanuatu
 20 mars
 29 avril
 29 mars
+3 février
+13 septembre
 17 septembre
 11 octobre
 27 mars
@@ -1654,7 +1665,9 @@ Vanuatu
 18 juillet
 11 février
 20 novembre
+25 janvier
 6 mars
+29 avril
 4 février
 9 novembre
 
@@ -1667,6 +1680,13 @@ b
 
 Entrée en vigueur
 
+2002
+2004 A
+2002
+2002
+2007 A
+2006
+2002
 2001
 2004
 2002
@@ -1678,6 +1698,8 @@ Entrée en vigueur
 2001
 2004
 2004 A
+2010 A
+2010 A
 2007 A
 2000
 2002
@@ -1686,10 +1708,19 @@ Entrée en vigueur
 2002 A
 2003 A
 2003 A
+2011
 2009 A
+2004
 2008
 2005 A
 
+4 novembre
+28 juin
+4 novembre
+4 novembre
+27 juillet
+17 février
+4 novembre
 4 novembre
 28 juin
 4 novembre
@@ -1701,6 +1732,8 @@ Entrée en vigueur
 4 novembre
 28 juin
 28 mai
+4 avril
+12 novembre
 16 novembre
 4 novembre
 4 novembre
@@ -1709,13 +1742,22 @@ Entrée en vigueur
 4 novembre
 4 novembre
 19 janvier
+26 mars
 6 mai
+28 juin
 4 avril
 8 janvier
 
 2003
 2004
 2003
+2003
+2007
+2007
+2003
+2003
+2004
+2003
 2006
 2003
 2005
@@ -1724,6 +1766,8 @@ Entrée en vigueur
 2003
 2004
 2004
+2010
+2010
 2007
 2003
 2003
@@ -1732,14 +1776,16 @@ Entrée en vigueur
 2003
 2003
 2004
+2011
 2009
+2004
 2008
 2006
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
-être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile internationale (OACI): http://www.icao.int/icao/fr/leb/treaty_f.htm ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile internationale (OACI): www2.icao.int ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas à la Région administrative spéciale (RAS) Hong Kong.
 La convention ne s’applique pas aux Iles Féroé.
 
