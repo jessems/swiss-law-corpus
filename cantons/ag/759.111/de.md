@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "759.111"
 title: "Verordnung über Fuss- und Wanderwege"
 lang: "de"
-version: "2005-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/759.111/versions/745/show_as_json"
+version: "2011-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/759.111/versions/1371/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/365"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über Fuss- und Wanderwege
 
-Vom 03.04.1989 (Stand 01.09.2005)
+Vom 03.04.1989 (Stand 01.09.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf Art. 4 Abs. 2, Art. 7 Abs. 3, Art. 13 und Art. 16 des Bundesgesetzes über Fuss- und Wanderwege (FWG) vom 4. Oktober 1985[^1] und § 227 des Baugesetzes vom 2. Februar 1971[^2],
+gestützt auf Art. 4 Abs. 2, Art. 7 Abs. 3, Art. 13 und Art. 16 des Bundesgesetzes über Fuss- und Wanderwege (FWG) vom 4. Oktober 1985[^1] und § 164a des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^2], \*
 
 beschliesst:
 
@@ -153,12 +153,14 @@ Bd. 13 S. 45
 | 10.08.2005 | 01.09.2005 | § 10 Abs. 3 | geändert | 2005 S. 431 |
 | 10.08.2005 | 01.09.2005 | § 11 Abs. 3 | geändert | 2005 S. 431 |
 | 10.08.2005 | 01.09.2005 | § 12 | totalrevidiert | 2005 S. 432 |
+| 25.05.2011 | 01.09.2011 | Ingress | geändert | 2011/4-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.04.1989 | 01.07.1989 | Erstfassung | Bd. 13 S. 45 |
+| Ingress | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 3 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 430 |
 | § 3 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 430 |
 | § 5 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 430 |
@@ -172,7 +174,7 @@ Bd. 13 S. 45
 | § 12 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 432 |
 
 [^1]: SR 704
-[^2]: AGS Bd. 8 S. 125; den genannten Bestimmungen entsprechen heute die §§ 84 und 86 des Gesetzes über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993, in Kraft seit 1. April 1994 (SAR 713.100).
+[^2]: SAR 713.100
 [^3]: SR 704
 [^4]: SR 704.1
 [^5]: SAR 991.100
