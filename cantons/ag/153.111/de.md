@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.111"
 title: "Verordnung über die Delegation von Kompetenzen des Regierungsrates"
 lang: "de"
-version: "2011-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.111/versions/1132/show_as_json"
+version: "2011-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.111/versions/1142/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1110"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Delegation von Kompetenzen des Regierungsrates
 
-Vom 08.11.1982 (Stand 01.07.2011)
+Vom 08.11.1982 (Stand 01.09.2011)
 
 Der Regierungsrat des Kantons Aargau
 
@@ -21,7 +21,7 @@ beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Gestützt auf die §§ 13 und 27 des Organisationsgesetzes (Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung) vom 26. März 1985[^1]) nimmt der Regierungsrat folgende Kompetenzdelegationen vor: \*
+<sup>1</sup> Gestützt auf die §§ 13 und 27 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^1] nimmt der Regierungsrat folgende Kompetenzdelegationen vor: \*
 
 - a) \* an das Departement Volkswirtschaft und Inneres:
   -  Genehmigung der Gemeindeordnungen,
@@ -71,7 +71,7 @@ beschliesst:
   -  Genehmigung von Abrechnungen über Strassenbauten,
   -  Genehmigung der kommunalen Abwasserpläne,
   -  Entscheide gemäss § 8 des Reusstalgesetzes vom 15. Oktober 1969[^2],
-  -  Entscheid über Einsprachen und bereinigte Bauprojekte für Kantonsstrassen mit Baukosten bis zu Fr. 100'000.–,
+  -  …
   -  Beiträge an Dritte gemäss den §§ 16 und 19 des Dekrets über den Natur- und Landschaftsschutz vom 26. Februar 1985[^3],
   -  Zusicherung von Beiträgen an Dritte gemäss § 7 des Dekrets zum Schutze des Landschaftsbildes der Lägern und des Geissberges (Lägernschutzdekret) vom 13. Dezember 1977[^4], § 10 des Dekrets über den Schutz der Reuss und ihrer Ufer vom 17. März 1966[^5], § 11 des Dekrets zum Schutze der Hallwilerseelandschaft (Hallwilerseeschutzdekret) vom 13. Mai 1986[^6] und § 13 des Dekrets über den Schutz des Mündungsgebietes Aare–Reuss–Limmat (Wasserschlossdekret, WSD) vom 28. Februar 1989[^7] bis zu einer Höhe von Fr. 10'000.–,
   -  Beschluss über Ausgaben für Einzelmassnahmen technischer Natur zu Gunsten des öffentlichen Verkehrs bis zum Betrag von Fr. 500'000.–,
@@ -102,7 +102,7 @@ beschliesst:
 
 ###### § 2
 
-<sup>1</sup> Gemäss § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^11] und § 13 Abs. 2 des Organisationsgesetzes delegiert der Regierungsrat seine Kompetenz zur Beurteilung von Beschwerden in den nachfolgenden Fällen an die Departemente; wo die angefochtenen Verfügungen und Entscheide auf verbindlichen Weisungen oder Teilverfügungen von Organen des betreffenden Departements beruhen, bleibt es bei der Zuständigkeit des Regierungsrats. Soweit die Departemente erstinstanzlich zuständig sind, verzichtet der Regierungsrat auf seine Entscheidkompetenz als Beschwerdeinstanz. \*
+<sup>1</sup> Gemäss § 50 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007[^11] und § 13 Abs. 2 des Organisationsgesetzes delegiert der Regierungsrat seine Kompetenz zur Beurteilung von Einwendungen und Beschwerden in den nachfolgenden Fällen an die Departemente. Wo der angefochtene Entscheid auf einer verbindlichen Weisung oder einem Teilentscheid eines Departements beruht und sich ein Beschwerdeantrag dagegen richtet, bleibt es bei der Zuständigkeit des Regierungsrats. Soweit die Departemente erstinstanzlich zuständig sind, verzichtet der Regierungsrat auf seine Entscheidkompetenz als Beschwerdeinstanz. \*
 
 - a) Departement Volkswirtschaft und Inneres:
   -  Beurteilung von Verwaltungsbeschwerden und Gemeindebeschwerden gemäss § 109 des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^12],
@@ -120,23 +120,23 @@ beschliesst:
 - c) \* Departement Gesundheit und Soziales:
   -  Beschwerden gegen Verfügungen und Entscheide der Gemeindebehörden, der Amtsärztinnen und Amtsärzte und Amtstierärztinnen und Amtstierärzte im Vollzugsbereich der kantonalen Gesundheitsgesetzgebung
 - d) \* Departement Bau, Verkehr und Umwelt:
-  -  Beschwerden gegen Verfügungen der Gemeinderäte: in Anwendung der Baugesetzgebung einschliesslich der Gemeindebauvorschriften und der Vorschriften aus dem Bereich der Wasserversorgung; in Anwendung der Gewässerschutzgesetzgebung; über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984; über Verkehrsbeschränkungen und -anordnungen,
-  -  Entscheid über Einsprachen und bereinigte Wasserbauprojekte mit Baukosten bis zu Fr. 1'000'000.–,
+  -  Beschwerden gegen Entscheide der Gemeinderäte: in Anwendung der Bau- und Umweltschutzgesetzgebung einschliesslich der Gemeindebauvorschriften und der Vorschriften aus dem Bereich der Wasserversorgung; in Anwendung der Gewässerschutzgesetzgebung; über Strassenverkehrsreklamen gemäss § 3 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom 6. März 1984[^15]; über Verkehrsbeschränkungen und -anordnungen,
+  -  Entscheid über Einwendungen und bereinigte Strassenbauprojekte für Kantonsstrassen mit Baukosten bis zu Fr. 100'000.– sowie Entscheid über Einwendungen und bereinigte Wasserbauprojekte mit Baukosten bis zu Fr. 1'000'000.–,
   -  Beschwerden gegen forstpolizeiliche Verfügungen der Kreisforstämter über: Bestand und Umfang eines Verbots oder die Pflicht zur Einholung einer Bewilligung; Erteilung, Verweigerung, Entzug oder Änderung einer Bewilligung.
 
 <sup>2</sup> … \*
 
 ###### § 2a \*
 
-<sup>1</sup> Die Departemente instruieren die Einsprachen sowie die Beschwerden gegen Entscheide von untergeordneten Behörden, Ämtern und unselbständigen Anstalten zuhanden des Regierungsrats.
+<sup>1</sup> Die Departemente instruieren Einwendungen, Einsprachen sowie Beschwerden gegen Entscheide von untergeordneten Behörden, Ämtern und unselbständigen Anstalten zuhanden des Regierungsrats. \*
 
-<sup>2</sup> Der Rechtsdienst des Regierungsrats und die Departemente sind in Fällen, wo sie Einsprachen oder Beschwerden für den Regierungsrat instruieren, befugt, bei Gegenstandslosigkeit des Verfahrens, bei Beschwerderückzug oder bei Abschluss eines Vergleichs den Entscheid zu fällen und die Verfahrens- und Parteikosten zu verlegen.
+<sup>2</sup> Der Rechtsdienst des Regierungsrats und die Departemente sind in Fällen, wo sie Einwendungen, Einsprachen oder Beschwerden für den Regierungsrat instruieren, befugt, bei Gegenstandslosigkeit des Verfahrens, bei Beschwerderückzug oder bei Abschluss eines Vergleichs den Entscheid zu fällen und die Verfahrens- und Parteikosten zu verlegen. \*
 
 ###### § 3
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 1983 in Kraft.
 
-<sup>2</sup> Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom 13. August 1971[^15] und die Änderungsverordnungen vom 6. Mai 1974[^16] und vom 5. Juli 1976[^17] sind aufgehoben.
+<sup>2</sup> Die Verordnung über die Delegation von Kompetenzen des Regierungsrates vom 13. August 1971[^16] und die Änderungsverordnungen vom 6. Mai 1974[^17] und vom 5. Juli 1976[^18] sind aufgehoben.
 
 Aarau, den 8. November 1982
 
@@ -192,6 +192,13 @@ Bd. 10 S. 734
 | 23.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. a), 20. | eingefügt | 2010/5-12 |
 | 23.06.2010 | 01.01.2011 | § 1 Abs. 1, lit. a), 21. | eingefügt | 2010/5-12 |
 | 11.05.2011 | 01.07.2011 | § 2 Abs. 1, lit. b), 1. | geändert | 2011/3-29 |
+| 25.05.2011 | 01.09.2011 | § 1 Abs. 1 | geändert | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 1 Abs. 1, lit. f), 5. | aufgehoben | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 2 Abs. 1 | geändert | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 2 Abs. 1, lit. d), 1. | geändert | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 2 Abs. 1, lit. d), 2. | geändert | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 2a Abs. 1 | geändert | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 2a Abs. 2 | geändert | 2011/4-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -199,6 +206,7 @@ Bd. 10 S. 734
 |---|---|---|---|---|
 | Erlass | 08.11.1982 | 01.01.1983 | Erstfassung | Bd. 10 S. 734 |
 | § 1 Abs. 1 | 27.09.2000 | 01.11.2000 | geändert | 2000 S. 273 |
+| § 1 Abs. 1 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 1 Abs. 1, lit. a) | 04.03.2009 | 01.05.2009 | geändert | 2009 S. 75 |
 | § 1 Abs. 1, lit. a), 8. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 1 Abs. 1, lit. a), 12. | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
@@ -219,6 +227,7 @@ Bd. 10 S. 734
 | § 1 Abs. 1, lit. e) | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 353 |
 | § 1 Abs. 1, lit. e), 8. | 07.03.2007 | 01.05.2007 | eingefügt | 2007 S. 22 |
 | § 1 Abs. 1, lit. f) | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 448 |
+| § 1 Abs. 1, lit. f), 5. | 25.05.2011 | 01.09.2011 | aufgehoben | 2011/4-02 |
 | § 1 Abs. 1, lit. f), 16. | 03.03.2010 | 01.07.2010 | geändert | 2010 S. 75 |
 | § 1 Abs. 1, lit. f), 17. | 03.03.2010 | 01.07.2010 | geändert | 2010 S. 75 |
 | § 1 Abs. 1, lit. g), 3. | 31.01.2001 | 01.04.2001 | aufgehoben | 2001 S. 20 |
@@ -228,11 +237,16 @@ Bd. 10 S. 734
 | § 1 Abs. 2 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 448 |
 | § 1 Abs. 3 | 29.04.1998 | 01.05.1998 | eingefügt | 1998 S. 161 |
 | § 2 Abs. 1 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 448 |
+| § 2 Abs. 1 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 2 Abs. 1, lit. b), 1. | 11.05.2011 | 01.07.2011 | geändert | 2011/3-29 |
 | § 2 Abs. 1, lit. c) | 11.11.2009 | 01.01.2010 | geändert | 2009 S. 412 |
 | § 2 Abs. 1, lit. d) | 23.09.2009 | 01.01.2010 | geändert | 2009 S. 334 |
+| § 2 Abs. 1, lit. d), 1. | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
+| § 2 Abs. 1, lit. d), 2. | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 2 Abs. 2 | 21.05.2008 | 01.01.2009 | aufgehoben | 2008 S. 448 |
 | § 2a | 21.05.2008 | 01.01.2009 | eingefügt | 2008 S. 448 |
+| § 2a Abs. 1 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
+| § 2a Abs. 2 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 
 [^1]: SAR 153.100
 [^2]: SAR 761.600
@@ -248,6 +262,7 @@ Bd. 10 S. 734
 [^12]: SAR 171.100
 [^13]: SAR 661.710
 [^14]: SAR 723.110
-[^15]: Sammlung der Amtsblattbeilagen 1968/71 Nr. 69
-[^16]: Sammlung der Amtsblattbeilagen 1972/75 Nr. 53
-[^17]: Sammlung der Amtsblattbeilagen 1976/79 Nr. 6
+[^15]: SAR 991.100
+[^16]: Sammlung der Amtsblattbeilagen 1968/71 Nr. 69
+[^17]: Sammlung der Amtsblattbeilagen 1972/75 Nr. 53
+[^18]: Sammlung der Amtsblattbeilagen 1976/79 Nr. 6
