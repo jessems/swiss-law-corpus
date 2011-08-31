@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordonnance du 16 mars 2007 sur la transplantation d'organes, de tissus et de cellules d'origine humaine (Ordonnance sur la transplantation)"
 lang: "fr"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20100201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20100201-fr-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20110901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20110901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Ordonnance
 sur la transplantation d’organes, de tissus et de cellules
 d’origine humaine
 (Ordonnance sur la transplantation)
-du 16 mars 2007 (Etat le 1er février 2010)
+du 16 mars 2007 (Etat le 1er septembre 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 3, 8, al. 8, 9, al. 2, 10, al. 3, 14, al. 4, 15, 24, al. 2, 25, al. 4, 26,
@@ -1517,9 +1517,10 @@ Annexe 117
 Directives
 1.
 
-Directives médico-éthiques de l’Académie suisse des sciences médicales
-relatives au diagnostic de la mort dans le contexte de la transplantation
-d’organes, dans leur version du 24 mai 200518.
+Ch. II, chap. 1 et 2, et ch. III, chap. A à C, des directives médico-éthiques de
+l’Académie suisse des sciences médicales relatives au diagnostic de la mort
+dans le contexte de la transplantation d’organes, dans leur version du
+24 mai 201118.
 
 2.
 
@@ -1532,12 +1533,12 @@ Lignes directrices de la World Marrow Donor Association (association mondiale de
 
 17
 
-Mise à jour selon le ch. I al. 1 de l'O du DFI du 12 janv. 2010, en vigueur depuis le
-1er fév. 2010 (RO 2010 373).
+Mise à jour selon le ch. I al. 1 de l'O du DFI du 12 janv. 2010 (RO 2010 373) et le ch. I de
+l’O du DFI du 15 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3797).
 Le texte des directives peut être consulté gratuitement auprès de l’Office fédéral de la
 santé publique, division Biomédecine, 3003 Berne. Il peut être obtenu auprès de
 l’Académie suisse des sciences médicales, Petersplatz 13, 4051 Bâle; il peut également
-être téléchargé à l’adresse Internet www.samw.ch (rubrique Ethique / Directives).
+être téléchargé à l’adresse Internet www.samw.ch > Ethique > Directives.
 Le texte de ces directives peut être commandé contre paiement ou consulté gratuitement
 auprès de l’Office fédéral de la santé publique, division Biomédecine, 3003 Berne; il peut
 également être téléchargé à l’adresse Internet www.bag.admin.ch/transplantation/.
@@ -2028,52 +2029,16 @@ Annexe 7
 
 Modification du droit en vigueur
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-
-1. Ordonnance du 17 octobre 2001 sur les autorisations dans
-le domaine des médicaments31
-Art. 1
-…
-Art. 48a
-…
-
-2. Ordonnance du 17 octobre 2001 sur les médicaments32
-Art. 1, al. 1bis et 1ter
-...
-Art. 44d
-…
-Art. 19, titre
-…
-Art. 19a
-…
+…31
 
 31
-32
 
-RS 812.212.1. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-RS 812.212.21. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
+Les modifications peuvent être consultées au RO 2007 1961
 
 31
 
 810.211
 
-Médecine et dignité humaine
-
-3. Ordonnance du 17 octobre 2001 sur la publicité pour
-les médicaments33
-Art. 1, titre et al. 1bis
-…
-
-4. Ordonnance du 17 octobre 2001 sur les essais cliniques de
-produits thérapeutiques34
-Art. 2, al. 1bis
-…
-
-33
-34
-
 32
 
-RS 812.212.5. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 812.214.2. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
+Médecine et dignité humaine
