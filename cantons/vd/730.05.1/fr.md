@@ -3,306 +3,178 @@ jurisdiction: "VD"
 number: "730.05.1"
 title: "RÈGLEMENT sur l'utilisation des pompes à chaleur"
 lang: "fr"
-version: "1999-05-26"
-source: "https://www.lexfind.ch/tolv/101920/fr"
+version: "2011-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/730.05.1?id=a51c9c68-5323-4048-8650-2772f78be251"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19813"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 25.08.1982, entrée en vigueur le 25.08.1982 - Etat au 01.04.2004 (en vigueur)
-
 RÈGLEMENT
+
 sur l'utilisation des pompes à chaleur
-(RPCh)
 
-730.05.1
+(RPCL)
 
-du 25 août 1982
+du 31 août 2011
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu l'article 63a, alinéa 1, chiffre 7, de la loi du 5 février 1941 sur les constructions et l'aménagement du territoire A
-vu le préavis du Département des travaux publics Bet du Département de l'intérieur et de la santé publique C
+vu l'article 28, alinéa 2, lettre i) de la loi sur l'énergie du 16 mai 2006[^1]
+
+vu le préavis du Département de la sécurité et de l'environnement
+
 arrête
 
-Art. 1
-Conditions générales 1
-1
-L'installation de pompes à chaleur est autorisée lorsque la protection de l'eau et du sol, ainsi que l'absence de nuisances
-sont assurées.
-2
+###### Art. 1 Conditions générales
 
-Les équipements de pompe à chaleur ne peuvent être installés que sur le domaine privé, sauf autorisation spéciale
-préalable des pouvoirs publics.
-3
+<sup>1</sup> L'installation de pompes à chaleur est autorisée lorsque la protection des eaux, du sol et l'absence d'atteinte à l'environnement sont assurées.
 
-Sont assimilées aux pompes à chaleur toutes installations exploitant la chaleur du sous-sol ou des eaux.
+<sup>2</sup> Sont assimilées aux pompes à chaleur toutes installations exploitant la chaleur du sous-sol ou des eaux, dans un but de chauffage ou de climatisation, à l'exclusion des installations utilisant les calories de l'air.
 
-Art. 2
-Utilisation des eaux
-1
-Le prélèvement de chaleur dans les eaux dépendant du domaine public n'est autorisé que par dérivation ou pompage.
-2
+###### Art. 2 Autorisation - Réserve d'autres dispositions
 
-Les conditions de soutirage tiennent compte d'une utilisation globale des ressources en fonction des besoins (notamment
-alimentation humaine, eau industrielle, arrosage, pêche, etc.).
-3
+<sup>1</sup> La construction de circuits thermiques exploitant la chaleur du sous-sol, des eaux souterraines ou superficielles est soumise à l'autorisation du département en charge de la protection des eaux[^2] . Aucun travail ne peut débuter avant d'avoir été autorisé.
 
-L'eau restituée sera de même qualité que l'eau prélevée, sous réserve de l'abaissement de température.
+<sup>2</sup> Sont notamment concernés :
 
-Art. 3
-Utilisation de nappes souterraines
-1
-En principe, seule l'utilisation de l'eau de nappes souterraines impropres à la consommation peut être autorisée. Les
-prélèvements de chaleur dans les nappes souterraines situées en secteur «S» de protection des eaux sont interdits.
-2
+- les sondes géothermiques, circuits enterrés, corbeilles et pieux géothermiques,
+- les pompages aux nappes d'eau souterraine, aux lacs, aux cours d'eau et les ouvrages de restitution.
 
-L'autorisation n'est accordée que lorsque les caractéristiques de la nappe assurent sa régénération thermique.
+<sup>3</sup> Sont réservés :
 
-3
+- les dispositions des articles 103 et suivants de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions (LATC)[^3] , régissant le permis de construire,
+- les dispositions de la loi du 6 novembre 2007 sur le cadastre géologique (LCG),
+- les restrictions applicables à l'utilisation et l'exploitation du domaine public cantonal et communal,
+- l'état de la technique, les normes applicables et les directives édictées par le département.
 
-L'eau prélevée doit être restituée dans la nappe à distance suffisante du point de captage.
+###### Art. 3 Forme des demandes d'autorisation
 
-4
+<sup>1</sup> Les demandes d'autorisation sont adressées par la commune au Département de la sécurité et de l'environnement, Service des eaux, sols et assainissement[^2] , avec les pièces suivantes :
 
-La température de l'eau restituée ne doit pas être inférieure à + 5° C. La température de la nappe ne peut être abaissée
-au-dessous de + 8° C.
-5
-
-Le système de rejet doit garantir un mélange d'eau rapide et suffisant.
-
-6
-
-Le niveau de la nappe ne doit pas être affecté par le soutirage.
-
-Art. 4
-Utilisation des cours d'eau
-1
-L'utilisation des cours d'eau dépend du débit disponible, compte tenu des autres affectations.
-2
-
-La restitution au cours d'eau a lieu dans le voisinage immédiat du captage.
-
-3
-
-L'abaissement de température du cours d'eau ne doit pas excéder, après le rejet, 1 K (Kelvin). La température de l'eau
-rejetée au cours d'eau ne devra pas être inférieure à + 2° C.
-Art. 5
-Utilisation des lacs
-1
-Les installations de captage de l'eau des lacs doivent être conçues de façon à:
-– permettre leur entretien périodique;
-– résister à toute détérioration mécanique pouvant résulter de l'effet des vagues;
-– ne pas entraver la navigation, l'accès au rivage, la baignade et la pêche;
-– rendre possible, en cas de besoin, le montage d'appareillage de surveillance.
-2
-
-L'eau prélevée doit être restituée au lac.
-
-3
-
-La température de rejet ne doit pas être inférieure à + 2° C. Le choix de l'emplacement doit tenir compte des courants
-locaux et empêcher une stratification locale des températures.
-Art. 6
-Utilisation des sources
-1
-Seules les sources n'alimentant pas des tiers en eau de boisson peuvent être utilisées pour le prélèvement de chaleur.
-2
-
-La température de l'eau rejetée ne doit pas être inférieure à + 2° C.
-
-730.05.1
-
-R. utilisation des pompes à chaleur
-
-3
-
-En cas de rejet dans le sol ou dans un cours d'eau, les exigences de température de l'article 3, respectivement 4, sont
-applicables.
-Art. 7
-Utilisation du sol 1
-1
-Le circuit de prélèvement de chaleur (collecteur horizontal, sonde géothermique) ne peut être installé à moins de 2 mètres
-des bâtiments ou de la limite aux voisins.
-2
-
-Le collecteur horizontal enterré doit se trouver au-dessus du niveau maximum de la nappe phréatique, mais au minimum à
-0,8 mètre de profondeur.
-3
-
-Pour les installations autorisées en secteur «S» de protection des eaux, le collecteur horizontal doit se trouver à 2 mètres
-au moins au-dessus du niveau maximum de la nappe phréatique.
-4
-
-Pour les sondes géothermiques, sont applicables les directives de l'Office fédéral de l'environnement, des forêts et du
-paysage.
-Art. 8
-Mesures de sécurité 1
-1
-Les circuits caloporteurs doivent être étanches. Ne peuvent être utilisés comme fluides caloporteurs que les produits
-agréés par l'Autorité fédérale.
-2
-
-Les échangeurs de chaleur doivent être conçus et disposés de façon à faciliter leur entretien et leur contrôle.
-
-3
-
-Aucun rejet dans les égouts n'est autorisé.
-
-4
-
-Le Département de la sécurité et de l'environnement peut procéder à des contrôles d'installations ou prescrire des
-directives de surveillance et d'entretien.
-Art. 9
-Surveillance, avis obligatoire en cas de fuites 1
-1
-Le détenteur d'une installation prend les mesures de surveillance et d'entretien propres à prévenir toute atteinte à
-l'environnement.
-2
-
-Toute défectuosité ayant entraîné des pertes de fluides caloporteurs doit immédiatement être signalée au Département de
-la sécurité et de l'environnement, Service des eaux, sols et assainissement, avec l'indication de la quantité de matière
-perdue.
-Art. 10
-Préavis du département, permis de construire 1
-1
-La construction de circuits thermiques exploitant la chaleur du sous-sol (collecteurs horizontaux, sondes géothermiques)
-nécessite le préavis du Département de la sécurité et de l'environnement.
-2
-
-La demande de préavis est adressée au Service des eaux, sols et assainissement, en deux exemplaires, avec les pièces
-suivantes:
-a. plan de situation à l'échelle du plan cadastral, indiquant l'implantation des sondes ou des collecteurs
-horizontaux,
-b. description et schéma de l'installation projetée,
-c. formulaire spécial (No 65).
-3
-
-Lors de l'exécution des forages pour la mise en place de sondes géothermiques, une description lithologique du forage
-sera établie par un bureau spécialisé et transmise au département.
-4
-
-Le permis de construire de la municipalité est réservé, conformément aux dispositions de la loi sur l'aménagement du
-territoire et les constructions A.
-Art. 11
-Autorisation spéciale 1
-1
-L'installation de circuits thermiques utilisant les eaux superficielles ou souterraines est soumise à autorisation spéciale. Il
-en va de même des installations qui tirent parti de la chaleur du sous-sol lorsqu'elles sont situées en secteur «S» de
-protection des eaux. Les dispositions régissant l'utilisation et l'exploitation des eaux du domaine public sont réservées.
-2
-
-La demande d'autorisation spéciale est adressée au Département de la sécurité et de l'environnement, Service des eaux,
-sols et assainissement, avec les pièces suivantes, en trois exemplaires:
-a. plan de situation à l'échelle cadastrale, précisant l'emplacement et l'emprise des installations,
-b. plan de détail de la prise et de la restitution,
-c. en cas d'utilisation des eaux souterraines, une étude hydrogéologique de faisabilité, donnant toutes précisions
-sur l'installation, notamment quant au débit maximum pompé et à la température de l'eau à la prise et à la
-restitution,
-d. formulaire spécial (No 65).
-Art. 11a
-Avis d'exécution 1
-1
-Lors de l'octroi du permis d'habiter ou d'exploiter une construction ou une installation comportant une pompe à chaleur, la
-municipalité annonce l'installation au Département de la sécurité et de l'environnement, à des fins statistiques.
+- a. un plan de situation à l'échelle cadastrale, précisant l'emplacement des installations (forages, collecteurs enterrés, pompage, conduites),
+- b. le formulaire spécifique,
+- c. en cas d'utilisation des nappes d'eau souterraine, une étude hydrogéologique de faisabilité, donnant toutes précisions sur l'installation, notamment quant au débit maximum pompé et à la température de l'eau à la prise et à la restitution,
+- d. en cas d'utilisation des eaux de surface, un plan et coupe de détail de la prise et de la restitution.
 
-Énergie en général
-
-730.05.1
-
-Art. 12
-Droit des tiers
-1
-Les autorisations cantonales et communales ne préjugent pas des droits des tiers.
-Art. 13
-Exécution
-1
-Le Département des travaux publics Aest chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
-
-Tableau des modifications ( RPCh )
-
-730.05.1
-
-en vigueur
-Etat au 01.04.2004
-
-Règlement sur l'utilisation des pompes à chaleur (RPCh)
-
-730.05.1-01
-
-du 25.08.1982
-
-(RA/FAO 1982 216)
-
-ev le 25.08.1982
-
-(RA/FAO 1982 216)
-
-modif. en
-
-(RA/FAO 1999 230)
-
-ev le 26.05.1999
-
-(RA/FAO 1999 230)
-
-bloc le 26.05.1999
-Art.
-1
-7
-8
-9
-10
-11
-11a
-
-Alinéa(s)
-3
-4
-
-En vigueur le
-
-Etat
-Introduction
-Modification
-Modification
-Modification
-Modification
-Modification
-Introduction
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-730.05.1
-
-Tableau des commentaires (RPCh)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Règlement sur l'utilisation des pompes à chaleur (RPCh)
-du 25.08.1982
-Préambule
-Comm. A : Actuellement art. 98, al. 1, litt. f, loi du 04.12.1985 sur l'aménagement du territoire et les
-constructions ( RSV 700.11)
-Comm. B : Actuellement Département des infrastructures
-Comm. C : Actuellement Département de la santé et de l'action sociale
-
-Art. 10
-
-lien vers article
-
-Comm. A : Loi du 04.12.1985 sur l'aménagement du territoire et les constructions ( RSV 700.11)
-
-Art. 13
-
-lien vers article
-
-Comm. A : Actuellement Département des infrastructures
+###### Art. 4 Droits de tiers
+
+<sup>1</sup> Les droits de tiers sont réservés.
+
+###### Art. 5 Sondes géothermiques
+
+<sup>1</sup> Les forages doivent être réalisés dans les règles de l'art par une entreprise au bénéfice d'un certificat de qualité pour entreprises de forage de sondes géothermiques.
+
+<sup>2</sup> Ils doivent être injectés sans lacune de bas en haut immédiatement après leur réalisation, au moyen d'un coulis étanche et permanent.
+
+<sup>3</sup> L'autorisation peut être subordonnée à un avis hydrogéologique de faisabilité préalable.
+
+<sup>4</sup> Indépendamment des obligations résultant de la loi sur le cadastre géologique[^4] , l'entreprise spécialisée transmet au service en charge du domaine des eaux un profil lithologique du forage et un rapport signalant les particularités géologiques et hydrogéologiques (nappes captives, arrivées d'eau ou de gaz, cavités, pertes de boues de forage, etc.).
+
+<sup>5</sup> L'installation de sondes géothermiques à l'intérieur des bâtiments est interdite.
+
+<sup>6</sup> Avant la mise en service de l'installation, l'étanchéité des sondes doit être testée.
+
+<sup>7</sup> Les installations doivent être dimensionnées et utilisées correctement, sans surexploitation. L'équilibre thermique du milieu souterrain à long terme doit être assuré. L'autorité peut exiger la pose d'un thermostat antigel ou toute autre mesure technique destinée à prévenir la congélation du sous-sol.
+
+###### Art. 6 Circuits horizontaux
+
+<sup>1</sup> En secteur Au et en zone S3 de protection éloignée, le circuit horizontal enterré doit être placé à 2 mètres au moins au-dessus du niveau piézométrique maximum annuel de la nappe d'eau souterraine. Dans les autres secteurs, il doit se trouver au-dessus du niveau maximum de la nappe.
+
+<sup>2</sup> Une épaisseur de terrain de 0,8 mètre au moins au-dessus du circuit enterré doit être respectée.
+
+<sup>3</sup> Le circuit enterré doit être aménagé à une distance de 2 mètres au moins des bâtiments ou de la limite aux parcelles voisines.
+
+<sup>4</sup> Sont interdits les systèmes à détente directe utilisant des frigorigènes additionnés d'huile ou autres lubrifiants de nature à engendrer des pollutions.
+
+###### Art. 7 Utilisation des eaux - Généralités
+
+<sup>1</sup> Le prélèvement de chaleur dans les eaux dépendant du domaine public n'est autorisé que par dérivation ou pompage.
+
+<sup>2</sup> Les conditions de l'autorisation tiennent compte d'une utilisation globale des ressources en fonction des besoins.
+
+<sup>3</sup> L'eau restituée doit être de même qualité que l'eau prélevée, sous réserve de la différence de température.
+
+###### Art. 8 Utilisation des nappes d'eau souterraine
+
+<sup>1</sup> Les forages d'essai destinés aux recherches en eau sont soumis à autorisation préalable du département.
+
+<sup>2</sup> En principe, seule est autorisée l'utilisation de nappes d'eau souterraine non destinées à la consommation comme eau de boisson.
+
+<sup>3</sup> Les pompages à la nappe sont soumis à une étude hydrogéologique de faisabilité renseignant sur l'installation, le sous-sol (équipement du puits et coupe lithologique), la capacité de la nappe à fournir le débit souhaité, les caractéristiques chimiques de l'eau pompée, la température de l'eau à la prise et à la restitution.
+
+<sup>4</sup> Le prélèvement doit préserver la régénération thermique de la nappe et ne pas porter atteinte à l'environnement, ni au bâti existant.
+
+<sup>5</sup> L'eau pompée doit être restituée à la nappe. La distance entre le point de prélèvement et l'ouvrage d'infiltration doit être suffisante pour éviter une perte de rendement thermique par court-circuit hydraulique.
+
+<sup>6</sup> Sont réservées les dispositions de l'annexe 2 de l'Ordonnance sur la protection des eaux (OEaux)[^5] , relatives à la qualité des eaux souterraines (chiffre 21), notamment quant à l'apport et au prélèvement de chaleur (alinéa 3).
+
+###### Art. 9 Utilisation des sources
+
+<sup>1</sup> Seules peuvent être utilisées pour le prélèvement de chaleur les sources non exploitées pour l'eau de boisson.
+
+<sup>2</sup> Sont réservées les dispositions de l'annexe 2 OEaux[^5] , relatives à la qualité des eaux.
+
+###### Art. 10 Utilisation des cours d'eau
+
+<sup>1</sup> L'utilisation des cours d'eau dépend du débit disponible, compte tenu des autres affectations.
+
+<sup>2</sup> La restitution au cours d'eau doit avoir lieu dans le voisinage immédiat du captage.
+
+<sup>3</sup> Sont réservées les dispositions de l'annexe 2 OEaux[^5] relatives à la qualité des eaux (chiffres 11 pour les exigences générales et 12 pour les exigences supplémentaires pour les cours d'eau).
+
+###### Art. 11 Utilisation des lacs
+
+<sup>1</sup> Les installations de captage de l'eau des lacs doivent être conçues de façon à :
+
+- permettre leur entretien périodique ;
+- résister à toute détérioration mécanique pouvant résulter de l'effet des vagues ;
+- ne pas entraver la navigation, l'accès au rivage, la baignade et la pêche ;
+- rendre possible, en cas de besoin, le montage d'appareillage de surveillance.
+
+<sup>2</sup> L'eau prélevée doit être restituée au lac. Le choix de l'emplacement doit tenir compte des courants locaux et empêcher une stratification locale des températures.
+
+<sup>3</sup> Sont réservées les dispositions de l'annexe 2 OEaux[^5] relatives à la qualité des eaux (chiffres 11 pour les exigences générales et 13 pour les exigences supplémentaires pour les étendues d'eau).
+
+###### Art. 12 Mesures de sécurité
+
+<sup>1</sup> Les circuits caloporteurs doivent être étanches et équipés de manière à prévenir les pertes de fluide.
+
+<sup>2</sup> Seuls sont autorisés les fluides caloporteurs admis par l'Office fédéral de l'environnement (OFEV).
+
+<sup>3</sup> Seules les pompes à refoulement utilisant de l'eau comme lubrifiant sont admissibles.
+
+<sup>4</sup> Les puits de prélèvement et de restitution doivent être munis de couvercles étanches et verrouillables.
+
+<sup>5</sup> Le rejet dans les collecteurs publics n'est pas autorisé, sous réserve de dérogation accordée par le département.
+
+<sup>6</sup> Le département peut procéder à des contrôles d'installations et prescrire des directives de surveillance et d'entretien.
+
+###### Art. 13 Entretien - Avis en cas de fuites
+
+<sup>1</sup> Le détenteur d'une installation prend les mesures de surveillance et d'entretien propres à prévenir toute atteinte à l'environnement.
+
+<sup>2</sup> Il est tenu de signaler immédiatement au service en charge du domaine des eaux toute défectuosité ayant entraîné des pertes de fluides caloporteurs, avec indication de la nature et de la quantité des fluides perdus.
+
+###### Art. 14 Mise hors service des installations
+
+<sup>1</sup> La mise hors service des installations est annoncée par écrit au service en charge du domaine des eaux .
+
+<sup>2</sup> Le fluide caloporteur des sondes et des circuits souterrains est retiré et évacué selon les règles de l'art, puis les circuits souterrains coupés des installations de chauffage.
+
+<sup>3</sup> Les sondes géothermiques sont rincées à l'eau et remplies par injection d'un coulis étanche et permanent.
+
+<sup>4</sup> Les puits de prélèvement et de restitution sont comblés avec du sable ou gravier propres. L'ouvrage est sectionné 50 centimètres au moins sous le terrain naturel et obturé par un bouchon d'argile de 2 mètres de longueur.
+
+<sup>5</sup> En principe, les ouvrages de pompage dans les lacs et cours d'eau sont démontés et évacués. Les tuyaux enterrés ou reposant sur le fond peuvent être laissés sur place dans les cas où cette solution est préférable au démontage du point de vue de la protection de l'environnement.
+
+###### Art. 15 Exécution
+
+<sup>1</sup> Le département en charge du domaine des eaux est chargé de l'exécution du présent règlement qui entre en vigueur le 1er septembre 2011.
+
+<sup>2</sup> Le présent règlement abroge celui du 25 août 1982 sur l'utilisation des pompes à chaleur.
+
+[^1]: Loi du 16.05.2006 sur l'énergie (BLV 730.01)
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[^4]: Loi du 06.11.2007 sur le cadastre géologique (BLV 211.65)
+[^5]: Ordonnance du 28.10.1998 sur la protection des eaux (RS 814.201)
