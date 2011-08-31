@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "910.131"
 title: "Verordnung über die Abgeltung ökologischer Leistungen"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/1521/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/1523/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/578"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Abgeltung ökologischer Leistungen
 (Öko-Verordnung, ÖkoV)
-Vom 26. Mai 1999 (Stand 1. Januar 2009)
+Vom 26. Mai 1999 (Stand 1. September 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 28c Abs. 1 und 35b des Gesetzes über die Erhaltung und
@@ -52,16 +52,14 @@ AGS 1999 S. 107
 1
 
 910.131
-
 § 2
 Anwendungsgebiet
 1
 Die Vereinbarungen können grundsätzlich abgeschlossen werden
-a)
-innerhalb der im kantonalen Richtplan bezeichneten Beitrags- und
-Aufwertungsgebiete gestützt auf § 40 des Gesetzes über Raumplanung,
-Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 1) in
-Verbindung mit § 14 des Dekretes über den Natur- und Landschaftsschutz;
+a) 1) innerhalb der im kantonalen Richtplan bezeichneten Beitrags- und
+Aufwertungsgebiete gestützt auf § 40 des Gesetzes über Raumentwicklung
+und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 2) in Verbindung mit
+§ 14 des Dekrets über den Natur- und Landschaftsschutz;
 b)
 im übrigen Gebiet gestützt auf § 28a des Landwirtschaftsgesetzes.
 
@@ -71,24 +69,13 @@ Gesamtbetriebliche Vereinbarungen
 1
 Gesamtbetriebliche Vereinbarungen setzen voraus:
 a)
-einen gesamtbetrieblichen Massnahmenplan über die vorgesehenen
-ökologischen Leistungen, wobei diese Leistungen und der Mindestanteil an
-ökologischen Ausgleichsflächen wesentlich über dem vom Bundesrecht
-verlangten Mass liegen müssen;
+einen gesamtbetrieblichen Massnahmenplan über die vorgesehenen ökologischen Leistungen, wobei diese Leistungen und der Mindestanteil an ökologischen Ausgleichsflächen wesentlich über dem vom Bundesrecht verlangten Mass liegen müssen;
 b)
 einen ökologischen Leistungsnachweis gemäss den Bestimmungen des
 Bundesrechtes über die Direktzahlungen.
 2
 Für gesamtbetriebliche Vereinbarungen gestützt auf das Landwirtschaftsgesetz
-wird
-zusätzlich
-ein
-von
-der
-Programmleitung
-genehmigtes
-Landschaftsentwicklungskonzept für mindestens die betroffene Landschaftskammer
-verlangt.
+wird zusätzlich ein von der Programmleitung genehmigtes Landschaftsentwicklungskonzept für mindestens die betroffene Landschaftskammer verlangt.
 3
 In Abweichung von § 2 und § 3 Abs. 2 können im ganzen Kantonsgebiet gestützt
 auf das Landwirtschaftsgesetz Abgeltungen geleistet werden
@@ -110,21 +97,22 @@ Vereinbarungen über Einzelmassnahmen
 1
 Vereinbarungen können über die im Anhang genannten Einzelmassnahmen
 abgeschlossen werden.
-
-1)
-
 2
-
-SAR 713.100
-
-910.131
-2
-
 Vereinbarungen über Einzelmassnahmen gestützt auf das Landwirtschaftsgesetz
 setzen voraus:
 a)
 ein von der Programmleitung genehmigtes Landschaftsentwicklungskonzept;
+1)
+2)
+
+2
+
+Fassung vom 25. Mai 2011, in Kraft seit 1. September 2011 (AGS 2011/4-2)
+SAR 713.100
+
+910.131
 b)
+
 einen ökologischen Leistungsnachweis gemäss den Bestimmungen des
 Bundesrechtes über die Direktzahlungen.
 3
@@ -142,14 +130,12 @@ nicht erforderlich.
 Höhe der Abgeltungen
 Die Ansätze für die Abgeltungen sind im Anhang zu dieser Verordnung geregelt.
 2
-Ändern die Bundesbeiträge, so sind Anpassungen bis maximal 10 % der
-kantonalen Ansätze möglich.
+Ändern die Bundesbeiträge, so sind Anpassungen bis maximal 10 % der kantonalen Ansätze möglich.
 1
 
 § 6
 Inhalt der Bewirtschaftungsvereinbarungen
-In den Bewirtschaftungsvereinbarungen zwischen dem Kanton und der
-Bewirtschafterin oder dem Bewirtschafter sind mindestens festzuhalten:
+In den Bewirtschaftungsvereinbarungen zwischen dem Kanton und der Bewirtschafterin oder dem Bewirtschafter sind mindestens festzuhalten:
 a)
 Art, Lage und Umfang der ökologischen Ausgleichsflächen bzw. der
 abgeltungsberechtigten Objekte und Art der Tierhaltung;
@@ -177,16 +163,14 @@ Massnahmenpläne
 Die Massnahmenpläne nach § 28b Abs. 2 des Landwirtschaftsgesetzes haben
 Auskunft zu geben über die Belastungssituation, die angestrebte Verbesserung, den
 Perimeter und die konkret vorgesehenen Massnahmen.
-
-3
-
-910.131
 2
-
 Die Massnahmenpläne und die gestützt darauf ausgearbeiteten Vereinbarungen
 zwischen den Bewirtschafterinnen oder Bewirtschaftern und der Gemeinde bilden
 die Grundlagen für die Festlegung des Kantonsbeitrages.
 
+3
+
+910.131
 4. Vollzug
 § 8
 Gesuchstellung
@@ -213,15 +197,14 @@ Verwaltungsorganisation
 Die interdepartementale Programmleitung besteht aus Vertreterinnen oder
 Vertretern des Departements Finanzen und Ressourcen sowie des Departements
 Bau, Verkehr und Umwelt. Der Regierungsrat legt die Zusammensetzung und das
-Geschäftsreglement fest. 2)
+Geschäftsreglement fest. 1)
 2
 Die Aufgaben der Programmleitung umfassen:
 a)
 die Erarbeitung der auf die besonderen ökologischen Leistungen
 abgestimmten Bewirtschaftungsrichtlinien;
 b)
-das Erstellen der Jahresplanung, der Budgets und eines mehrjährigen
-Finanzierungsplans;
+das Erstellen der Jahresplanung, der Budgets und eines mehrjährigen Finanzierungsplans;
 c)
 die Koordination und die einheitliche Umsetzung der Projekte;
 d)
@@ -234,45 +217,32 @@ g)
 die Berichterstattung an die Departemente;
 h)
 die Genehmigung der kommunalen Massnahmenpläne gemäss § 7;
+i)
+die Kürzung, Verweigerung oder Rückforderung bei Nicht- oder Schlechterfüllung der Vereinbarungen;
+k)
+die Anpassung der Ansätze gemäss § 5 Abs. 2.
 
 1)
-
-2)
 
 4
 
 Fassung gemäss Ziff. 109 der Verordnung 1 über die Umsetzung der Regierungsreform
 vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 451).
-Fassung gemäss Ziff. 109 der Verordnung 1 über die Umsetzung der Regierungsreform
-vom 10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 451).
 
 910.131
-i)
-
-die Kürzung, Verweigerung oder Rückforderung bei Nicht- oder
-Schlechterfüllung der Vereinbarungen;
-k)
-die Anpassung der Ansätze gemäss § 5 Abs. 2.
 3
+
 Der Regierungsrat kann eine beratende Kommission für Fragen der Ökologie im
-Landwirtschafts-, Naturschutz- und Waldgebiet einsetzen. Ihr gehören
-Vertreterinnen und Vertreter von interessierten privaten Organisationen (bäuerliche
-sowie Organisationen des Konsumenten-, Natur-, Umwelt-, und Tierschutzes) sowie
-des Departements Finanzen und Ressourcen und des Departements Bau, Verkehr
-und Umwelt an. 1)
+Landwirtschafts-, Naturschutz- und Waldgebiet einsetzen. Ihr gehören Vertreterinnen und Vertreter von interessierten privaten Organisationen (bäuerliche sowie
+Organisationen des Konsumenten-, Natur-, Umwelt-, und Tierschutzes) sowie des
+Departements Finanzen und Ressourcen und des Departements Bau, Verkehr und
+Umwelt an. 1)
 
 5. Rechtsschutz
 § 11 2) Verwaltungsbeschwerde
 1
 Gegen Entscheide der Programmleitung kann innert 30 Tagen beim Regierungsrat
-Beschwerde
-geführt
-werden,
-sofern
-nicht
-die
-Landwirtschaftliche
-Rekurskommission nach § 41 des Landwirtschaftsgesetzes zuständig ist.
+Beschwerde geführt werden, sofern nicht die Landwirtschaftliche Rekurskommission nach § 41 des Landwirtschaftsgesetzes zuständig ist.
 
 6. Schlussbestimmung
 § 12
