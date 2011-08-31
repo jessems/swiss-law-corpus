@@ -3,20 +3,19 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/77038/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/77041/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif
-KRB vom 24. Oktober 1979 (Stand 1. April 2011)
+KRB vom 24. Oktober 1979 (Stand 1. September 2011)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 371 des Gesetzes über die Einführung des Schweizerischen
-1
-Zivilgesetzbuches vom 4. April 1954 (EG ZGB) )
+Zivilgesetzbuches vom 4. April 1954 (EG ZGB)1)
 nach Kenntnisnahme von Botschaft und Entwurf des Regierungsrates vom
 31. August 1979 und vom 10. Januar 1989
 beschliesst:
@@ -32,7 +31,6 @@ Spezialgesetzgebung, insbesondere auch die Vorschriften über die Gebührenfreih
 Gebührenfrei sind die Verrichtungen für den Staat.
 § 2.
 Auslagenersatz
-1
 Auslagen, wie Expertenhonorare, Entschädigungen für Gutachten und
 Berichte, Zeugengelder, Publikations- und Inseratkosten, Kosten für das
 Einbinden von Akten, Verpflegungs- und Reiseentschädigungen für Verrichtungen ausserhalb des Kantons, Porti, Telefongebühren und Zustellungskosten, sind zu ersetzen. Vorbehalten bleiben besondere Vorschriften, welche den Ersatz der Auslagen ausschliessen.
@@ -40,15 +38,19 @@ Einbinden von Akten, Verpflegungs- und Reiseentschädigungen für Verrichtungen 
 Nicht als Auslagen gelten die Besoldungen der Beamten und Angestellten, die Tag- und Sitzungsgelder, sowie die Verpflegungs- und Reiseentschädigungen bei Verrichtungen innerhalb des Kantons.
 3
 Für Verrichtungen zugunsten des Staates sind keine Auslagen zu verrechnen.
+1
+
 § 3.
 Gebührenrahmen
-1
 Innerhalb eines Gebührenrahmens sind die Gebühren nach dem Zeit- und
 Arbeitsaufwand, nach der Bedeutung des Geschäftes, nach dem Interesse
 an der Verrichtung sowie nach der wirtschaftlichen Leistungsfähigkeit des
 Gebührenpflichtigen zu bemessen.
 
+1
+
 ________________
+
 1
 
 )
@@ -72,8 +74,7 @@ oder
 b) eine nach dem Zeit- und Arbeitsaufwand bemessene Grundgebühr
 erhoben und der Bedeutung des Geschäftes, dem Interesse an der Verrichtung sowie der wirtschaftlichen Leistungsfähigkeit des Gebührenpflichtigen durch Zuschläge oder Abzüge Rechnung getragen wird.
 2bis
-Im Bereich der Rechtsprechung stehen die in Absatz 2 genannten Be1
-fugnisse dem Obergericht zu. )
+Im Bereich der Rechtsprechung stehen die in Absatz 2 genannten Befugnisse dem Obergericht zu.1)
 3
 In besonders umfangreichen und zeitraubenden Fällen und in Geschäften
 mit sehr hohem Streitwert kann die Gebühr bis zum Anderthalbfachen des
@@ -90,18 +91,14 @@ einer Partei vorzunehmen sind, einen Vorschuss für Gebühren und Auslagen verla
 2
 Wird innert Frist weder der Vorschuss geleistet noch die unentgeltliche
 Rechtspflege verlangt, besteht kein Anspruch auf die verlangte Tätigkeit.
-Diese Folge ist der Partei mit der Aufforderung zur Leistung des Vorschusses schriftlich mitzuteilen. Vorbehalten bleiben die Vorschriften des Ver2
-3
-waltungsrechtspflegegesetzes ), der Schweizerischen Straf- ) und Zivilpro4 5
-zessordnung ) ).
+Diese Folge ist der Partei mit der Aufforderung zur Leistung des Vorschusses schriftlich mitzuteilen. Vorbehalten bleiben die Vorschriften des Verwaltungsrechtspflegegesetzes2), der Schweizerischen Straf-3) und Zivilprozessordnung4)5).
 § 6.
 Zuständigkeit
 Gebühren und Auslagenersatz setzt die Behörde oder Amtsstelle fest,
 welche für die Tätigkeit zuständig ist.
 § 7.
 Kontrolle
-6
-Das Finanzdepartement ) kann anordnen, dass Gebührenrechnungen der
+Das Finanzdepartement6) kann anordnen, dass Gebührenrechnungen der
 Verwaltung vor der Eröffnung durch die Finanzkontrolle zu prüfen sind.
 § 8.
 Fälligkeit, Zahlungsfrist
@@ -109,6 +106,7 @@ Gebühren und Auslagenersatz werden mit der Zustellung der Rechnung
 fällig und sind innert 30 Tagen seit Eintritt der Fälligkeit zu bezahlen.
 
 ________________
+
 1
 
 )
@@ -125,9 +123,7 @@ ________________
 
 2
 
-bis
-
-§ 3 Absatz 2 eingefügt am 24. August 2010.
+§ 3 Absatz 2bis eingefügt am 24. August 2010.
 BGS 124.11.
 SR 312.0.
 SR 272.
@@ -140,13 +136,10 @@ Verzugszins
 In Rechnung gestellte, nicht bezahlte Beträge werden zum Verzugszinssatz für kantonale Steuern verzinst, auch wenn die Rechnung angefochten
 ist.
 1bis
-1
-Vorbehalten bleiben die Vorschriften der Schweizerischen Straf- ) und
-2
-Zivilprozessordnung ). Über die Anwendung des bundesrechtlichen Verzugszinssatzes entscheidet die Gerichtsverwaltungskommission. Sie kann
+Vorbehalten bleiben die Vorschriften der Schweizerischen Straf-1) und
+Zivilprozessordnung2). Über die Anwendung des bundesrechtlichen Verzugszinssatzes entscheidet die Gerichtsverwaltungskommission. Sie kann
 diesen für alle Gebühren- und Auslagenforderungen der Gerichte und der
-3
-Strafverfolgungsbehörden als anwendbar erklären. )
+Strafverfolgungsbehörden als anwendbar erklären.3)
 2
 Der Verzugszins wird vom Tage nach Ablauf der Zahlungsfrist bis zum
 Tage des Zahlungseinganges berechnet.
@@ -157,7 +150,6 @@ Verzugszins erhoben.
 1
 
 § 10. Vergütungszins
-1
 In Rechnung gestellte, zuviel bezahlte Beträge werden zum Vergütungszinssatz für kantonale Steuern verzinst. Kostenvorschüsse werden nicht
 verzinst.
 2
@@ -165,25 +157,26 @@ Der Vergütungszins wird vom Tage des Zahlungseinganges bis zum Tage
 der Auszahlung berechnet.
 3
 Eine Zinsvergütung wird nur ausgerichtet, wenn sie 10 Franken übersteigt.
+1
+
 § 11. Vollstreckung
 Rechtskräftige Verfügungen und Entscheide über die im vorliegenden
 Tarif oder in andern Erlassen begründeten Gebühren und Forderungen auf
 Auslagenersatz sind vollstreckbaren gerichtlichen Urteilen gleichgestellt
 (Art. 80 Abs. 2 des Bundesgesetzes über Schuldbetreibung und Konkurs
-4
-vom 11. April 1889, SchKG) ).
+vom 11. April 1889, SchKG)4).
 § 12. Haftung
 Für Gebühren und Auslagenersatz haften alle an einem Geschäft beteiligten Parteien solidarisch, ausgenommen gegnerische Prozessparteien.
 § 13. Zahlungserleichterungen
-1
 Ist die Zahlung einer Gebühr oder des Auslagenersatzes innert der vorgeschriebenen Frist für den Gebührenpflichtigen mit einer erheblichen Härte
 verbunden, kann die Behörde oder Amtsstelle, welche die Forderung festgesetzt hat, Zahlungserleichterungen gewähren.
 1bis
 Für Zahlungserleichterungen bei Gerichtskosten und Verfahrenskosten
-5
-der Strafverfolgungsbehörden ist die Zentrale Gerichtskasse zuständig. )
+der Strafverfolgungsbehörden ist die Zentrale Gerichtskasse zuständig.5)
+1
 
 ________________
+
 1
 
 )
@@ -198,11 +191,9 @@ ________________
 
 SR 312.0.
 SR 272.
-bis
-§ 9 Absatz 1 eingefügt am 24. August 2010.
+§ 9 Absatz 1bis eingefügt am 24. August 2010.
 SR 281.1.
-bis
-§ 13 Absatz 1 eingefügt am 24. August 2010.
+§ 13 Absatz 1bis eingefügt am 24. August 2010.
 
 3
 
@@ -219,21 +210,19 @@ marktgängige Wertschriften, Kapitallebensversicherungen mit Rückkaufswert, Ban
 Gewährte Zahlungserleichterungen werden widerrufen, wenn ihre Voraussetzungen wegfallen oder wenn Bedingungen, an die sie geknüpft
 sind, nicht erfüllt werden.
 § 14. Erlass
-1
 Ist der Gebührenpflichtige durch besondere Verhältnisse wie Naturereignisse, Todesfall, Unglück, Krankheit, Arbeitslosigkeit, geschäftliche Rückschläge und dergleichen in seiner Zahlungsfähigkeit stark beeinträchtigt
 oder befindet er sich sonst in einer Lage, in der die Bezahlung einer Gebühr, eines Zinses oder des Auslagenersatzes zur grossen Härte würde,
 kann die Behörde oder Amtsstelle, welche die Forderung festgesetzt hat,
 die geschuldeten Beträge ganz oder teilweise erlassen, wenn der Rechnungsbetrag 500 Franken nicht übersteigt.
 2
-Der Erlass von Gebühren, Zinsen und Auslagenersatz nach Absatz 1 be1
-darf der Zustimmung durch die Finanzkontrolle. )
+Der Erlass von Gebühren, Zinsen und Auslagenersatz nach Absatz 1 bedarf der Zustimmung durch die Finanzkontrolle.1)
 2bis
 Für den Erlass von Gerichtskosten ist der Vorsitzende desjenigen Gerichts zuständig, das sie festgesetzt hat, für den Erlass von Verfahrenskosten der Strafverfolgungsbehörden diejenige Behörde, die sie festgesetzt
-2
-hat. )
+hat.2)
 3
-3
-In allen übrigen Fällen entscheidet das Finanzdepartement ) über Erlassgesuche.
+In allen übrigen Fällen entscheidet das Finanzdepartement3) über Erlassgesuche.
+1
+
 § 15. Verwendung der Gebühren
 Die Gebühren gehen an die Staatskasse, sofern keine besondere gesetzliche Zweckbestimmung vorgesehen ist.
 § 16. Weisungen
@@ -241,6 +230,7 @@ Der Regierungsrat sorgt im Bereich der Verwaltung, das Obergericht im
 Bereich der Rechtsprechung für die einheitliche Anwendung des Gebührentarifs. Sie erlassen die nötigen Weisungen.
 
 ________________
+
 1
 
 )
@@ -253,8 +243,7 @@ ________________
 4
 
 § 14 Absatz 2 Fassung vom 24. August 2010.
-bis
-§ 14 Absatz 2 Fassung vom 24. August 2010.
+§ 14 Absatz 2bis Fassung vom 24. August 2010.
 Neue Departementsbezeichnung ab 1. August 2000.
 
 615.11
@@ -262,13 +251,13 @@ II. Gebühren der Verwaltung
 A. Gemeinsame Gebühren
 Franken
 § 17.
+1
 Verwaltungsrechtliche Entscheide und Beschwerdeentscheide des Regierungsrates, sofern keine spezielle Gebühr
 vorgesehen ist
 2
 Beschwerdeentscheide eines Departementes
 3
-Auf eine Entscheidgebühr kann ganz oder teilweise verzich1
-tet werden, wenn das Departement für Bildung und Kultur )
+Auf eine Entscheidgebühr kann ganz oder teilweise verzichtet werden, wenn das Departement für Bildung und Kultur1)
 oder der Regierungsrat Schulbeschwerden in erster Instanz
 entscheidet.
 
@@ -285,8 +274,6 @@ Berg- und Rechtsamegemeinden sowie ähnlichen Korporationen
 
 50-1'000
 
-1
-
 § 19.
 1
 Schriftliche Rechtsauskünfte, Expertisen, Gutachten, Übersetzungen, Vorlegen von Akten und Plänen, wenn keine
@@ -294,20 +281,8 @@ Gebühr für ein Rechtsgeschäft erhoben wird
 2
 Mündliche Auskünfte, Beratungen, Nachforschungen, Abklärungen für gewerbsmässig tätige Personen (Rechtsanwälte, Treuhänder, Architekten, Planer usw.), soweit sie das
 übliche Mass überschreiten und keine spezielle Gebühr für
-2
-ein Rechtsgeschäft erhoben wird. )
-
-100-5'000
-
-50-1'000
-
-50-2'000
-
-50-2'000
-
-bis 3
-
-§ 19 . )
+ein Rechtsgeschäft erhoben wird.2)
+§ 19bis.3)
 1
 Besonderer Aufwand (Beratungen, Nachforschungen, Abklärungen, Bearbeiten und Bereitstellen umfangreicher Dokumente u.ä.) für den Zugang zu amtlichen Dokumenten
 (§ 40 Abs. 2 lit. a InfoDG)
@@ -319,11 +294,20 @@ Abgabe von Datenträgern (§ 40 Abs. 2 lit. b InfoDG)
 Für die Abgabe von Vernehmlassungsvorlagen wird keine
 Gebühr erhoben.
 
+100-5'000
+
+50-1'000
+
+50-2'000
+
+50-2'000
+
 50-2'000
 2
 10
 
 ________________
+
 1
 
 )
@@ -335,8 +319,7 @@ ________________
 
 Neue Departementsbezeichnung ab 1. August 2000.
 § 19 Absatz 2 eingefügt am 7. Juli 1999.
-bis
-§ 19 eingefügt am 21. Februar 2002 Öffentlichkeitsprinzip und Datenschutz.
+§ 19bis eingefügt am 21. Februar 2002 Öffentlichkeitsprinzip und Datenschutz.
 
 5
 
@@ -356,8 +339,7 @@ B. Gebühren der Departemente und Amtsstellen
 Franken
 § 21.
 Ausstellen einer Patenturkunde oder eines Duplikates
-1
-a) Rechtsanwalt, Notar, Gerichtsschreiber )
+a) Rechtsanwalt, Notar, Gerichtsschreiber1)
 b) Kaminfeger, Hebamme
 
 100
@@ -375,36 +357,59 @@ Ausstellen einer Apostille
 15
 30
 
-bis 2
-
-§ 22 . )
+§ 22bis.2)
 Bewilligung einer eigenen Wahlzelle oder eines eigenen
 Zustellkuverts
 
 50
 
-ter 3
-
-§ 22 . )
-4
-Zulassung zu einem Rechtspraktikum )
+§ 22ter.3)
+1
+Zulassung zu einem Rechtspraktikum4)
 1bis
-5
-Abänderung oder Abbruch eines Rechtspraktikums )
+Abänderung oder Abbruch eines Rechtspraktikums5)
 1ter
-6
-Verlängerung der Prüfungsfrist )
+Verlängerung der Prüfungsfrist6)
 2
 Ablegen von Prüfungen
-7
-a) als Rechtsanwalt )
+a) als Rechtsanwalt7)
 als Notar
 b) als Gerichtsschreiber
 3
 Wiederholung einer Prüfung
 a) einer schriftlichen Prüfung
 b) einer mündlichen Prüfung
+________________
+
 1
+
+)
+)
+)
+
+2
+3
+
+4
+
+)
+)
+)
+7
+)
+5
+6
+
+6
+
+§ 21 litera a Fassung vom 10. Mai 2000.
+§ 22bis eingefügt am 4. Dezember 1991; GS 92, 267.
+§§ 65 - 70 verschoben und als §§ 22ter - 22septies eingefügt am 28. September
+2010.
+§ 22ter Absatz 1 Fassung vom 10. März 2010.
+§ 22ter Absatz 1bis eingefügt am 10. März 2010.
+§ 22ter Absatz 1ter eingefügt am 10. März 2010.
+§ 22ter Absatz 2 litera a Fassung vom 10. Mai 2000.
 
 100
 100
@@ -415,80 +420,30 @@ b) einer mündlichen Prüfung
 100
 200
 
-________________
-1
-
-)
-)
-)
-4
-)
-5
-)
-6
-)
-7
-)
-2
-3
-
-6
-
-§ 21 litera a Fassung vom 10. Mai 2000.
-bis
-§ 22 eingefügt am 4. Dezember 1991; GS 92, 267.
-ter
-septies
-§§ 65 - 70 verschoben und als §§ 22 - 22
-eingefügt am 28. September 2010.
-ter
-§ 22 Absatz 1 Fassung vom 10. März 2010.
-ter
-bis
-§ 22 Absatz 1 eingefügt am 10. März 2010.
-ter
-ter
-§ 22 Absatz 1 eingefügt am 10. März 2010.
-ter
-§ 22 Absatz 2 litera a Fassung vom 10. Mai 2000.
-
 615.11
 Franken
-quater 1
-
-§ 22
-.)
+§ 22quater.1)
 Bewilligung nach § 10 Absatz 1 des Anwaltsgesetzes
-2
-vom 10. Mai 2000 ) (Substitution)
-1
+vom 10. Mai 20002) (Substitution)
 
 100-500
 
-quinquies 3
-
-§ 22
-.)
+§ 22quinquies.3)
 1
 Ermächtigung zur Ausübung des Notariates
 2
-4
-Befreiung eines Notars von der Schweigepflicht )
+Befreiung eines Notars von der Schweigepflicht4)
 3
-5
-Löschung der Ermächtigung zur Ausübung des Notariats )
+Löschung der Ermächtigung zur Ausübung des Notariats5)
 4
-6
-Entgegennahme der Notariatsakten zur Aufbewahrung )
+Entgegennahme der Notariatsakten zur Aufbewahrung6)
 
 250
 100-2'000
 350
 100-2'000
 
-sexies 7 8
-
-§ 22 . ) )
+§ 22sexies.7)8)
 Entscheid über Begnadigung
 a) des Kantonsrates
 b) des Regierungsrates
@@ -496,10 +451,7 @@ b) des Regierungsrates
 100-5'000
 100-3'000
 
-septies 9
-
-.)
-§ 22
+§ 22septies.9)
 Entscheid über Enteignung
 a) des Kantonsrates
 b) des Regierungsrates
@@ -507,88 +459,76 @@ b) des Regierungsrates
 500-3'000
 100-1'000
 
+1
+
 2. Staatsarchiv
 Franken
 § 23.
-10
-... )
+1
+...10)
 2
 Archivalische und genealogische Nachforschungen
 3
 Abschriften, Übersetzungen, Transkriptionen sowie deren
 Bescheinigungen oder Beglaubigungen
 4-5
-13
-... )
-1
+...13)
 
-11
-
-50-5’000 )
-12
-
-50-5’000 )
+50-5'00011)
+50-5'00012)
 
 ________________
+
 1
 
 )
+
+2
+
 )
+)
+
 3
-)
+
 4
+
 )
-5
 )
-6
 )
 7
 )
 8
 )
+5
+6
+
 9
+
 )
+
 10
+
 )
-11
 )
-12
 )
 13
 )
-2
+11
+12
 
-ter
-
-septies
-
-§§ 65 - 70 verschoben und als §§ 22 - 22
-eingefügt am 28. September 2010.
+§§ 65 - 70 verschoben und als §§ 22ter - 22septies eingefügt am 28. September
+2010.
 BGS 127.10.
-ter
-septies
-§§ 65 - 70 verschoben und als §§ 22 - 22
-eingefügt am 28. September 2010.
-quinquies
-§ 22
-Absatz 2 angefügt am 6. Juli 2005.
-quinquies
-§ 22
-Absatz 3 angefügt am 10. März 2010.
-quinquies
-§ 22
-Absatz 4 angefügt am 10. März 2010.
-sexies
-§ 22
-Fassung vom 10. März 2010.
-ter
-septies
-§§ 65 - 70 verschoben und als §§ 22 - 22
-eingefügt am 28. September 2010.
-ter
-septies
-§§ 65 - 70 verschoben und als §§ 22 - 22
-eingefügt am 28. September 2010.
+§§ 65 - 70 verschoben und als §§ 22ter - 22septies eingefügt am 28. September
+2010.
+§ 22quinquies Absatz 2 angefügt am 6. Juli 2005.
+§ 22quinquies Absatz 3 angefügt am 10. März 2010.
+§ 22quinquies Absatz 4 angefügt am 10. März 2010.
+§ 22sexies Fassung vom 10. März 2010.
+§§ 65 - 70 verschoben und als §§ 22ter - 22septies eingefügt am 28. September
+2010.
+§§ 65 - 70 verschoben und als §§ 22ter - 22septies eingefügt am 28. September
+2010.
 § 23 Absatz 1 aufgehoben am 25. Januar 2006 Archivgesetz.
 § 23 Absatz 2 Gebührenrahmen vom 25. Januar 2006 Archivgesetz.
 § 23 Absatz 3 Gebührenrahmen vom 25. Januar 2006 Archivgesetz.
@@ -600,27 +540,21 @@ eingefügt am 28. September 2010.
 Franken
 6
 
-1
-
-Rückvergrösserung ab Mikrofilmlesegerät )
+Rückvergrösserung ab Mikrofilmlesegerät1)
 a) Format A4
 b) Format A3
 7
-2
-Reproduktion von Archivgut )
+Reproduktion von Archivgut2)
 8
 Ausleihe von Archivgut zu Ausstellungszwecken (pro
-3
-Stück) )
+Stück)3)
 
 1.50
 2
 30
 10-100
 
-4
-
-3. Finanzdepartement )
+3. Finanzdepartement4)
 Franken
 § 24.
 Untersuchungsmassnahmen der Steuerbehörden im Einspracheverfahren
@@ -637,6 +571,7 @@ Katasterschätzung
 300-1'500
 
 § 26.
+1
 Beschwerdeentscheid der Verwaltungskommission der Solothurnischen Gebäudeversicherung (SGV)
 2
 Verkehrswertschätzung von Grundstücken durch eine
@@ -647,9 +582,9 @@ Patentprüfung für Kaminfeger
 Bewilligung zur berufsmässigen Ausführung von Gebäudeblitzschutzvorrichtungen
 5
 Die Gebühren nach § 26 gehen an die SGV.
-1
 
 ________________
+
 1
 
 )
@@ -673,13 +608,9 @@ Neue Departementsbezeichnung ab 1. August 2000.
 100
 
 615.11
-1
-
-4. Forst-Departement )
+4. Forst-Departement1)
 Franken
-2
-
-§ 27. ) Bewilligungen im Waldbereich
+§ 27.2) Bewilligungen im Waldbereich
 a) Rodungsbewilligung
 b) Schlagbewilligung
 c) Ausnahmebewilligung zum Befahren von Waldstrassen
@@ -692,44 +623,38 @@ Wald im öffentlichen Eigentum
 h) Bewilligung zur Durchführung von Veranstaltungen im
 Wald
 
-300-5’000
-100-1’000
+300-5'000
+100-1'000
 20-500
-100-1’000
+100-1'000
 50-200
 200-1'000
 200-1'000
 100-2'000
 
-bis 3
-
-§ 27 . ) Einspracheentscheide
+§ 27bis.3) Einspracheentscheide
 a) gegen Rodungsgesuche
 b) gegen Rodungsbewilligungen
 c) bei Waldfeststellungen im Nutzungsplanverfahren
 d) bei Waldfeststellungen im Einzelfall
 e) gegen Anordnung von Fahrverboten im Wald
 
-100-2’000
-100-2’000
-100-2’000
-100-2’000
-100-2’000
+100-2'000
+100-2'000
+100-2'000
+100-2'000
+100-2'000
 
-ter 4
-
-§ 27 . ) Weitere Gebühren im Waldbereich
+§ 27ter.4) Weitere Gebühren im Waldbereich
 a) Waldfeststellung im Einzelfall
 b) Anordnung von Fahrverboten im Wald
 c) Benützung von Planungsgrundlagen
 
-100-2’000
+100-2'000
 100-500
 100-2'000
 
-5
-
-§ 28. ) Fischereibewilligungen
+§ 28.5) Fischereibewilligungen
 1
 Patente
 a) Jahrespatent
@@ -740,8 +665,6 @@ Jugendpatente
 a) Jahrespatent
 b) Wochenpatent
 c) Tagespatent
-3
-Für Personen mit Wohnsitz ausserhalb des Kantons Solo-
 
 140
 80
@@ -751,6 +674,7 @@ Für Personen mit Wohnsitz ausserhalb des Kantons Solo-
 15
 
 ________________
+
 1
 
 )
@@ -765,16 +689,17 @@ ________________
 
 Heute Kantonsforstamt, Volkswirtschaftsdepartement.
 § 27 Fassung vom 16. Dezember 1998.
-bis
-§ 27 eingefügt am 16. Dezember 1998.
-ter
-§ 27 Fassung vom 16. Dezember 1998.
+§ 27bis eingefügt am 16. Dezember 1998.
+§ 27ter Fassung vom 16. Dezember 1998.
 § 28 Fassung vom 12. März 2008.
 
 9
 
 615.11
-thurn kann ein Zuschlag auf die Patentgebühren von bis zu
+Franken
+3
+
+Für Personen mit Wohnsitz ausserhalb des Kantons Solothurn kann ein Zuschlag auf die Patentgebühren von bis zu
 100% erhoben werden.
 4
 Andere fischereiliche Bewilligungen
@@ -782,15 +707,7 @@ a) Bewilligungen für den Fang von Krebsen und Fischnährtieren
 b) Laichfischenfangbewilligungen
 c) Sonderfangbewilligungen
 d) Einsatzbewilligungen für Elektrofischfanggeräte
-
-50-250
-50-250
-50-250
-50-250
-
-bis 1
-
-§ 28 . ) Weitere Gebühren im Fischereibereich
+§ 28bis.1) Weitere Gebühren im Fischereibereich
 1
 Prüfungsgebühren für die Fischerei- und die Elektrofisch
 fangprüfung
@@ -802,29 +719,14 @@ Ausstellen, Ändern und Aufheben des Pachtvertrages für
 Fischereigewässer
 4
 Bewilligungen für technische Eingriffe in Gewässer
-
-50-300
-20-200
-50-1'000
-50-15'000
-
-2
-
-§ 29. )
+§ 29.2)
 1
 Jägerprüfung
 2
 Wiederholung der praktischen oder der theoretischen Jägerprüfung
 3
 Duplikate für Prüfungsausweise
-
-300
-150
-50
-
-bis 3
-
-§ 29 . ) Jagdpass
+§ 29bis.3) Jagdpass
 1
 Ausstellen eines Jagdpasses
 a) für Jagdpächter mit Wohnsitz im Kanton
@@ -840,12 +742,9 @@ pro Woche
 pro Tag
 f) Dazu kommen die Auslagen für das Passformular und die
 Passkarte.
-2
-Zuschlag für Wildschäden für Jagdgäste
-a) mit Wohnsitz im Kanton
-pro Jahr
-pro Woche
+
 ________________
+
 1
 
 )
@@ -856,12 +755,23 @@ ________________
 
 10
 
-bis
-
-§ 28 Fassung vom 12. März 2008.
+§ 28bis Fassung vom 12. März 2008.
 § 29 Fassung vom 16. Dezember 1998.
-bis
-§ 29 eingefügt am 16. Dezember 1998.
+§ 29bis eingefügt am 16. Dezember 1998.
+
+50-250
+50-250
+50-250
+50-250
+
+50-300
+20-200
+50-1'000
+50-15'000
+
+300
+150
+50
 
 80
 160
@@ -873,10 +783,14 @@ bis
 80
 30
 
-60
-20
-
 615.11
+Franken
+2
+
+Zuschlag für Wildschäden für Jagdgäste
+a) mit Wohnsitz im Kanton
+pro Jahr
+pro Woche
 pro Tag
 b) mit Wohnsitz ausserhalb des Kantons
 pro Jahr
@@ -890,8 +804,29 @@ Zuschlag für Eilausstellung eines Jahresjagdpasses
 Entzug des Jagdpasses
 6
 Duplikate für Jagdpass
+§ 29ter.1) Jagdbewilligungen
+a) Bewilligung zum Einfangen und Halten jagdbarer Tiere
+b) Bewilligung zum Einfangen, Handel, Halten, Aussetzen,
+zur Ein-, Durch- und Ausfuhr und Präparation geschützter
+Tiere
+c) Bewilligung für die Ausübung der Falknerei
+d) Bewilligung für sportliche Veranstaltungen und gesellschaftliche Anlässe in eidg. Bann- und Schutzgebieten
+§ 29quater.2) Weitere Gebühren im Jagdbereich
+1
+Ausstellen oder Ändern des Jagdpachtvertrages
+2
+Prüfungsgebühr für Schweisshunde
+3
+Mitberichte im Bereich Wildschutz und Lebensraumerhaltung
+4
+Verfügung des Departementes betreffend Wildschaden
+§ 30.3) Mahngebühren im Wald-, Jagd- und Fischereibereich
+Mahngebühren
+§ 30bis.4)
+Andere wald-, jagd- und fischereirechtliche Verfügungen
 
-Franken
+60
+20
 10
 100
 40
@@ -901,110 +836,61 @@ Franken
 50
 50
 
-ter 1
-
-§ 29 . ) Jagdbewilligungen
-a) Bewilligung zum Einfangen und Halten jagdbarer Tiere
-b) Bewilligung zum Einfangen, Handel, Halten, Aussetzen,
-zur Ein-, Durch- und Ausfuhr und Präparation geschützter
-Tiere
-c) Bewilligung für die Ausübung der Falknerei
-d) Bewilligung für sportliche Veranstaltungen und gesellschaftliche Anlässe in eidg. Bann- und Schutzgebieten
-
 50-200
-50-1’000
+50-1'000
 50
 100-2'000
-
-quater 2
-
-§ 29
-. ) Weitere Gebühren im Jagdbereich
-Ausstellen oder Ändern des Jagdpachtvertrages
-2
-Prüfungsgebühr für Schweisshunde
-3
-Mitberichte im Bereich Wildschutz und Lebensraumerhaltung
-4
-Verfügung des Departementes betreffend Wildschaden
-1
 
 50-1'000
 50-200
 50-5'000
 100-2'000
 
-3
-
-§ 30. ) Mahngebühren im Wald-, Jagd- und Fischereibereich
-Mahngebühren
-
 50
-
-bis 4
-
-§ 30 . )
-Andere wald-, jagd- und fischereirechtliche Verfügungen
 
 50-1'000
 
-ter 5
+________________
 
-§ 30 . )
+1
+
+)
+)
+3
+)
+4
+)
+2
+
+§ 29ter eingefügt am 16. Dezember 1998.
+§ 29quater eingefügt am 16. Dezember 1998.
+§ 30 Fassung vom 16. Dezember 1998.
+§ 30bis eingefügt am 16. Dezember 1998.
+
+11
+
+615.11
+Franken
+§ 30ter.1)
 Auslagen für forst-, jagd- und fischereitechnische Massnahmen, die durch Dritte verursacht oder in Auftrag gegeben
 werden
 
 50-15'000
 
-________________
-1
-
-)
-)
-3
-)
-4
-)
-5
-)
-2
-
-ter
-
-§ 29 eingefügt am 16. Dezember 1998.
-quater
-§ 29
-eingefügt am 16. Dezember 1998.
-§ 30 Fassung vom 16. Dezember 1998.
-bis
-§ 30 eingefügt am 16. Dezember 1998.
-ter
-§ 30 eingefügt am 16. Dezember 1998.
-
-11
-
-615.11
 5. Departement des Innern
-Franken
 § 31.
 1
 Bewilligung zur Bildung einer neuen Gemeinde und Genehmigung von Gebietsveränderungen (Grenzbereinigung
-oder Änderung im Bestand), soweit damit nicht ein Ge1
-meindezusammenschluss bezweckt wird )
+oder Änderung im Bestand), soweit damit nicht ein Gemeindezusammenschluss bezweckt wird2)
 2
-Revisionsbeanstandungen, Untersuchungen bei Unord2
-nung und gesetzwidrigen Zuständen in Gemeinden )
+Revisionsbeanstandungen, Untersuchungen bei Unordnung und gesetzwidrigen Zuständen in Gemeinden3)
 3
-3
-Entzug der Selbstverwaltung )
+Entzug der Selbstverwaltung4)
 
-1'000-10'000
 200-10'000
 1'000-10'000
 
-4
-
-§ 32. )
+§ 32.5)
 Genehmigung der Formulare für Mietzinserhöhungen und
 Kündigungen
 
@@ -1015,15 +901,14 @@ Anerkennung eines Bankinstitutes zur Anlage von Mündelgeldern und Aufhebung der
 
 200
 
-5
-
-§ 34. )
+§ 34.6)
 Verfügungen im Zusammenhang mit der Aufnahme von
 Pflegekindern nach § 92 EGZGB
 
 50-1'000
 
 § 35.
+1
 Bewilligung zur Eröffnung oder Erweiterung eines Friedhofes
 2
 Bewilligung zur vorzeitigen Exhumierung
@@ -1031,30 +916,18 @@ Bewilligung zur vorzeitigen Exhumierung
 100-1'000
 50-200
 
-1
-
-bis 6
-
-§ 35 . )
+§ 35bis.7)
 1
 Betriebsbewilligung für Alters- und Pflegeheime
 2
 Anerkennung von Heimen nach der Jugendheimgesetzgebung
-ter
-
-quater
-
-§§ 35 -35
-
-7
-
-... )
-
 ________________
+
 1
 
 )
 )
+3
 )
 4
 )
@@ -1065,33 +938,29 @@ ________________
 7
 )
 2
-3
 
 12
 
+§ 30ter eingefügt am 16. Dezember 1998.
 § 31 Absatz 1 Fassung vom 26. Januar 2005.
 § 31 Absatz 2 Fassung vom 26. Januar 2005.
 § 31 Absatz 3 Fassung vom 26. Januar 2005.
 § 32 Fassung vom 4. Dezember 1991; GS 92, 267.
 § 34 Fassung vom 16. März 2004.
-bis
-§ 35 eingefügt am 4. Dezember 1991.
-ter
-quater
-§§ 35 -35
-aufgehoben am 12. Juli 2005.
+§ 35bis eingefügt am 4. Dezember 1991.
+
+1'000-10'000
 
 200-2'000
 200-2'000
 
 615.11
-1
-
-6. Volkswirtschaftsdepartement )
+§§ 35ter-35quater...1)
+6. Volkswirtschaftsdepartement2)
 Franken
 § 36.
-Anordnung von Massnahmen nach Artikel 52 des Arbeitsge2
-setzes (ArG) vom 13. März 1964 )
+1
+Anordnung von Massnahmen nach Artikel 52 des Arbeitsgesetzes (ArG) vom 13. März 19643)
 2
 Arbeitszeitbewilligung, je nach Anzahl bewilligter Arbeitsstunden
 mindestens
@@ -1102,21 +971,8 @@ Entzug und Sperre von Arbeitszeitbewilligungen
 Entzug der Befugnis, Überzeit ohne Bewilligung anzuordnen
 5
 Bewilligung zur Beschäftigung von schulpflichtigen Jugendlichen
-1
-
-100-1'000
-
-20
-400
-50-400
-50-400
-50
-
-3
-
-§ 37. )
-Verfügungen nach der Bundesgesetzgebung über den Kon4
-sumkredit )
+§ 37.4)
+Verfügungen nach der Bundesgesetzgebung über den Konsumkredit5)
 § 38.
 1
 Plangenehmigung für industrielle Betriebe, je nach Grösse
@@ -1135,6 +991,14 @@ Bewilligung zur Einrichtung einer chemischen Kleiderreinigungsanlage
 5
 Anordnung von Massnahmen zur Verhütung von Berufsunfällen
 
+100-1'000
+
+20
+400
+50-400
+50-400
+50
+
 500-5‘000
 
 100
@@ -1146,22 +1010,14 @@ Anordnung von Massnahmen zur Verhütung von Berufsunfällen
 100-500
 300-1'000
 
-5
-
-§§ 39.-41. ... )
-6
-
-§ 42. )
-Verfügung nach der Energiegesetzgebung des Bundes und
-des Kantons
-
-150-600
-
+§§ 39.-41. ...6)
 ________________
+
 1
 
 )
 )
+3
 )
 4
 )
@@ -1170,101 +1026,87 @@ ________________
 6
 )
 2
-3
 
+§§ 35ter-35quater aufgehoben am 12. Juli 2005.
 Neue Departementsbezeichnung ab 1. August 2000.
 SR 822.11.
 § 37 Fassung vom 17. März 2004.
 SR 212.214.1.
 §§ 39-41 aufgehoben am 22. März 2006.
-§ 42 Fassung vom 4. Dezember 1991.
 
 13
 
 615.11
 Franken
+§ 42.1)
+Verfügung nach der Energiegesetzgebung des Bundes und
+des Kantons
+
+150-600
+
 § 43.
 Bewilligung nach der Gesetzgebung über die Begrenzung der
 Zahl der Ausländer
 
 50-500
 
-bis 1
-
-§ 43 . )
+§ 43bis.2)
 Verfügungen und Entscheide im Rahmen der Aufsicht über
 Stiftungen und Vorsorgeeinrichtungen
 
-50-4’000
+50-4'000
 
-ter 2
-
-§ 43 . )
+§ 43ter.3)
 Meldebestätigungen für entsandte Arbeitnehmer
 
 25
 
-quater 3
-
-§ 43
-.)
+§ 43quater.4)
+1
 Adoptionsverfügung
 2
 Bewilligung einer Namensänderung
-1
 
 500-1'000
 100-600
 
-quinquies 4
-
-§ 43
-. ) Erteilen des Kantonsbürgerrechtes
+§ 43quinquies.5) Erteilen des Kantonsbürgerrechtes
 Erteilen des Kantonsbürgerrechts, pro Gesuch
-
-________________
-1
-
-)
-)
-3
-)
-4
-)
-2
-
-14
-
-bis
-
-§ 43 angefügt am 21. Oktober 2003.
-ter
-§ 43 eingefügt am 23. Juni 2004.
-quater
-§ 43
-angefügt am 12. Juli 2005.
-quinquies
-§ 43
-Fassung vom 24. September 2006 Bürgerrechtsgesetz.
 
 200-3'000
 
-615.11
+________________
+
 1
 
-7. Landwirtschafts-Departement )
-Franken
+)
+)
+)
+4
+)
+5
+)
 2
+3
 
-§ 44. )
+14
+
+§ 42 Fassung vom 4. Dezember 1991.
+§ 43bis angefügt am 21. Oktober 2003.
+§ 43ter eingefügt am 23. Juni 2004.
+§ 43quater angefügt am 12. Juli 2005.
+§ 43quinquies Fassung vom 24. September 2006 Bürgerrechtsgesetz.
+
+615.11
+7. Landwirtschafts-Departement1)
+Franken
+§ 44.2)
 Schätzungen und Verfügungen in den Bereichen Boden und
 Pachtrecht
 
-50-1’000
+50-1'000
 
-3
-
-§§ 45–46. ... )
+§§ 45–46. ...3)
 § 47.
 1
 Bewilligung
@@ -1277,11 +1119,7 @@ Genehmigung des Pachtzinses für ein landwirtschaftliches
 Gewerbe
 3
 Einspracheentscheid nach § 5 der Verordnung über die
-4
-landwirtschaftliche Pacht vom 29. September 1986 )
-§ 48. Bewilligung der Zerstückelung von Grundstücken
-a) ohne Subventionsrückerstattung
-b) mit Subventionsrückerstattung
+landwirtschaftliche Pacht vom 29. September 19864)
 
 50-300
 50-300
@@ -1289,19 +1127,19 @@ b) mit Subventionsrückerstattung
 50-600
 100-2'000
 
+§ 48. Bewilligung der Zerstückelung von Grundstücken
+a) ohne Subventionsrückerstattung
+b) mit Subventionsrückerstattung
+
 100
 150
 
-bis 5
-
-§ 48 . ) Produktionslenkung und Einkommenssicherung
+§ 48bis.5) Produktionslenkung und Einkommenssicherung
 Anerkennungen und Beitragsermittlung
 
 50-500
 
-6
-
-§ 49. ) Nachschauen
+§ 49.6) Nachschauen
 a) Grossvieh für das erste Stück
 für jedes weitere Stück
 b) Kleinvieh für das erste Stück
@@ -1323,6 +1161,7 @@ a) Grundgebühr
 75
 
 ________________
+
 1
 
 )
@@ -1341,8 +1180,7 @@ Amt für Landwirtschaft, Volkswirtschaftsdepartement.
 § 44 Fassung vom 2. April 1996; GS 93, 915.
 §§ 45 und 46 aufgehoben am 2. April 1996; GS 93, 915.
 BGS 927 52. Festlegung der Maximalgebühr am 4. Dezember 1991.
-bis
-§ 48 eingefügt am 2. April 1996; GS 93, 915.
+§ 48bis eingefügt am 2. April 1996; GS 93, 915.
 § 49 Fassung vom 2. April 1996; GS 93, 915.
 
 15
@@ -1357,77 +1195,54 @@ pro umgesetztes Stück
 3. Kleinvieh (Schlachtschweine, Kälber unter 3 Monaten,
 Schafe, Ziegen), pro umgesetztes Stück
 4. Ferkel und Faselschweine, pro umgesetztes Stück
+§ 50bis.1) Tierseuchen
+a) Bewilligungen nach der Tierseuchengesetzgebung
+b) Prüfung und Fähigkeitsausweis für Viehinspektoren und
+Viehinspektorinnen
+c) Anordnung von Verwaltungsmassnahmen
+d) Kontrollen, Zertifikate, usw.
+§ 50ter.2)
+Verkehrsscheine
 
 7.50
 1.50
 –.75
 –.40
 
-bis 1
-
-§ 50 . ) Tierseuchen
-a) Bewilligungen nach der Tierseuchengesetzgebung
-b) Prüfung und Fähigkeitsausweis für Viehinspektoren und
-Viehinspektorinnen
-c) Anordnung von Verwaltungsmassnahmen
-d) Kontrollen, Zertifikate, usw.
-
 30-800
 200
-100-2’500
+100-2'500
 50-500
-
-ter 2
-
-§ 50 . )
-Verkehrsscheine
 
 2-14
 
-quater 3
-
-. ) Gebühren der Gemeinden für Viehmärkte (Höchstansätze)
-Tiere der Pferdegattung
-Tiere der Rindergattung über 3 Monate
-Tiere der Rindergattung bis 3 Monate
-Kleinvieh
-
-§ 50
-a)
-b)
-c)
-d)
+§ 50quater.3) Gebühren der Gemeinden für Viehmärkte (Höchstansätze)
+a) Tiere der Pferdegattung
+b) Tiere der Rindergattung über 3 Monate
+c) Tiere der Rindergattung bis 3 Monate
+d) Kleinvieh
 
 pro Stück 6
 pro Stück 6
 pro Stück 3
 pro Stück 3
 
-4
-
-§ 51. )
+§ 51.4)
 Kontrollen, Dienstleistungen und Bewilligungen nach Artikel
 45 Absatz 2 Buchstaben c, d und e des Lebensmittelgesetzes
-5
-vom 9. Oktober 1992 )
+vom 9. Oktober 19925)
 
-50-5’000
+50-5'000
 
-bis 6
-
-§ 51 . )
+§ 51bis.6)
 Prüfung für Fleischkontrolleure und Fleischkontrolleurinnen
-
-400
-
-7
-
-§ 52. ) Tierschutz
+§ 52.7) Tierschutz
 a) Bewilligungen nach der Tierschutzgesetzgebung
 b) Anordnen von Verwaltungsmassnahmen
 c) Kontrollen, Zertifikate, usw.
 
 ________________
+
 1
 
 )
@@ -1446,31 +1261,24 @@ ________________
 
 16
 
-bis
-
-§ 50 eingefügt am 2. April 1996; GS 93, 915.
-ter
-§ 50 eingefügt am 2. April 1996; GS 93, 915.
-quater
-§ 50
-eingefügt am 2. April 1996; GS 93, 915.
+§ 50bis eingefügt am 2. April 1996; GS 93, 915.
+§ 50ter eingefügt am 2. April 1996; GS 93, 915.
+§ 50quater eingefügt am 2. April 1996; GS 93, 915.
 § 51 Fassung vom 2. April 1996; GS 93, 916.
 SR 817.0.
-bis
-§ 51 eingefügt am 30. August 1995; GS 93, 635.
+§ 51bis eingefügt am 30. August 1995; GS 93, 635.
 § 52 Fassung vom 2. April 1996; GS 93, 916.
 
-50-5’000
-100-5’000
-50-2’000
+400
+
+50-5'000
+100-5'000
+50-2'000
 
 615.11
 Franken
-bis 1
-
-§ 52 . )
-Hundehaltung nach dem Gesetz über das Halten von Hun2
-den )
+§ 52bis.1)
+Hundehaltung nach dem Gesetz über das Halten von Hunden2)
 a) Haltebewilligung für Hunde bestimmter Rassen (§ 4)
 b) Anordnung von Massnahmen (§ 5)
 c) Abgabe von Kontroll- oder Ersatzzeichen (§ 11)
@@ -1481,34 +1289,26 @@ d) Mahngebühr pro Mahnung
 20
 50
 
-3
-
-8. Bau- und Justizdepartement )
+8. Bau- und Justizdepartement3)
 Franken
-4
-
-§ 53. )
+§ 53.4)
+1
 Erteilung, Änderung oder Entzug einer Bewilligung
 a) nach der Gesetzgebung über Wasser, Boden und Abfall
-5
-b) ... )
+b) ...5)
 2
 Abnahme und Kontrolle von Anlagen, die nach der Gesetzgebung über Wasser, Boden und Abfall bewilligt wurden
-1
-
-100-15'000
-
-300-3'000
-
-6
-
-§ 54. )
+§ 54.6)
 1
 Bewilligung von Materialentnahmestellen und Deponien
 2
 Überwachung von Materialentnahmestellen, pro Jahr
 
-400-75’000
+100-15'000
+
+300-3'000
+
+400-75'000
 1'000-3'000
 
 § 55.
@@ -1521,6 +1321,7 @@ c) zusätzlich pro kW
 20
 
 ________________
+
 1
 
 )
@@ -1535,9 +1336,7 @@ ________________
 )
 2
 
-bis
-
-§ 52 eingefügt am 7. November 2006.
+§ 52bis eingefügt am 7. November 2006.
 BGS 614.71.
 Neue Departementsbezeichnung ab 1. August 2000.
 § 53 Fassung vom 17. März 2010.
@@ -1548,52 +1347,42 @@ Neue Departementsbezeichnung ab 1. August 2000.
 
 615.11
 Franken
-1
-
-§ 56. )
+§ 56.1)
 1
 Nutzung öffentlicher Oberflächengewässer und von öffentlichem Grundwasser
 a) Dauernde und vorübergehende Nutzungsgebühren
 1. Entnahme von Oberflächenwasser
 - konzedierte Wassermenge, pro Minutenliter
-3
-- zusätzlich für effektive Wassermenge, pro m
+- zusätzlich für effektive Wassermenge, pro m3
 mindestens
 Die Gebühren nach Ziffer 1 für die Entnahme von
-Oberflächenwasser können für Nutzungen im öffent2
-lichen Interesse um 20% ermässigt werden. )
+Oberflächenwasser können für Nutzungen im öffentlichen Interesse um 20% ermässigt werden.2)
 bis 3
 1 . ) Wasserentnahme aus Oberflächengewässern für die
 Bewässerung landwirtschaftlicher Kulturen
 - bewilligte oder konzedierte Entnahmemenge,
 pro Minutenliter
 mindestens
-4
-2. Entnahme von Grund- und Quellwasser )
+2. Entnahme von Grund- und Quellwasser4)
 Kategorie A: private Nutzung als Trinkwasser
 - Wasserrechtszins, pro Minutenliter
-3
-- Wasserverbrauchszins, pro m
+- Wasserverbrauchszins, pro m3
 mindestens
-5
-Kategorie B: ) öffentliche Nutzung als Trinkwasser
+Kategorie B:5) öffentliche Nutzung als Trinkwasser
 - Wasserrechtszins, pro Minutenliter
-3
-- Wasserverbrauchszins, pro m
+- Wasserverbrauchszins, pro m3
 mindestens
 Wird die Fassung allein für die Trinkwasserversorgung
 in Notlagen betriebsbereit gehalten, können Wasserrechts- wie Wasserverbrauchszins reduziert werden.
 Kategorie C: Nutzung für industrielle und gewerbliche
 Zwecke
 - Wasserrechtszins, pro Minutenliter
-3
-- Wasserverbrauchszins, pro m
+- Wasserverbrauchszins, pro m3
 mindestens
 Kategorie D: Nutzung für Wärmepumpe (heizen oder
 kühlen) bei Wiederversickerung
 - Wasserrechtszins, pro Minutenliter
-3
-- Wasserrechtszins, pro m
+- Wasserrechtszins, pro m3
 mindestens
 
 –.65
@@ -1619,6 +1408,7 @@ mindestens
 300
 
 ________________
+
 1
 
 )
@@ -1635,8 +1425,7 @@ ________________
 
 § 56 Fassung vom 27. August 1996; GS 93, 1027.
 § 56 Absatz 1 Buchstabe a Ziffer 1 letzter Satz Fassung vom 17. März 2010.
-bis
-§ 56 Buchstabe a Ziffer 1 eingefügt am 17. März 2010.
+§ 56 Buchstabe a Ziffer 1bis eingefügt am 17. März 2010.
 § 56 Buchstabe a Überschrift Ziffer 2 Fassung vom 17. März 2010.
 § 56 Buchstabe a Ziffer 2 Kategorie B Fassung vom 17. März 2010.
 
@@ -1644,25 +1433,19 @@ bis
 Franken
 Kategorie E: Nutzung zur Bewässerung von landwirtschaftlichen Kulturen
 - Wasserrechtszins, pro Minutenliter
-3
-- Wasserverbrauchszins, pro m
+- Wasserverbrauchszins, pro m3
 mindestens
 Kategorie F: Grundwasserabsenkung (bei Ableitung in
 Vorflut, usw.)
 - Wasserrechtszins, pro Minutenliter
 mindestens
-1
-3. ... )
+3. ...1)
 4. Betrieb von Wärmepumpeanlagen durch Oberflächenwasser, pro MJ/h
-5. Entnahme von Wasser zur Kühlung von Kernkraftwer3
-ken, pro m verdunstetes Wasser (Differenz zwischen
-2
-Wasserentnahme und Wasserrückgabe) )
-2
-6. Schiffshäuser und andere Bauten, pro m beanspruchte Wasserfläche
+5. Entnahme von Wasser zur Kühlung von Kernkraftwerken, pro m3 verdunstetes Wasser (Differenz zwischen
+Wasserentnahme und Wasserrückgabe)2)
+6. Schiffshäuser und andere Bauten, pro m2 beanspruchte Wasserfläche
 mindestens
-2
-7. Schiffsstege, pro m beanspruchte Wasseroberfläche
+7. Schiffsstege, pro m2 beanspruchte Wasseroberfläche
 mindestens
 8. Schiffsanbindepfosten, je Anbindestelle
 9. pro Schiff
@@ -1683,8 +1466,7 @@ mindestens
 mindestens
 - Masten, pro Mast je nach Grösse und Beeinträchtigung des Wasserunterhaltsdienstes
 3. Überbrückungen und Eindeckungen, je nach Art der
-2
-Nutzung und Ort des Objektes, pro m Nutzfläche
+Nutzung und Ort des Objektes, pro m2 Nutzfläche
 mindestens
 
 4
@@ -1719,6 +1501,7 @@ mindestens
 100
 
 ________________
+
 1
 
 )
@@ -1734,27 +1517,15 @@ ________________
 615.11
 Franken
 4. Entnahme von Sand, Kies und anderem Material,
-3
-je nach Wert des gewonnenen Materials, pro m
+je nach Wert des gewonnenen Materials, pro m3
 mindestens
 5. Einbauten in Grundwasser
 Bewilligung
-3
-Konzession, pro m umbauten Raum
+Konzession, pro m3 umbauten Raum
 - bis zum mittleren Grundwasserspiegel
 - unterhalb des mittleren Grundwasserspiegels
 mindestens
-
-3-30
-150
-300-3’000
-–.10-1
-1-10
-200
-
-bis 1
-
-§ 56 . )
+§ 56bis.1)
 1
 Tätigkeiten nach der eidgenössischen Umweltschutzgesetzgebung
 a) Bewilligung und Erlass einer Verfügung
@@ -1762,29 +1533,25 @@ b) Herausgabe von Daten ausserhalb der ordentlichen Publikationen
 2
 Beurteilung von Umweltverträglichkeitsprüfungen (inkl.
 Erfolgskontrolle nach der eidgenössischen Verordnung über
-2
-die Umweltverträglichkeitsprüfung. )
+die Umweltverträglichkeitsprüfung.2)
 3
 Tätigkeiten nach der eidgenössischen Verordnung über den
-3
-Schutz vor Störfällen )
+Schutz vor Störfällen3)
 a) Beurteilung von Kurzberichten und Risikoermittlungen
 b) Kontrolle und Anordnung von Massnahmen
 4
-Tätigkeiten nach der eidgenössischen Luftreinhalte4
-Verordnung )
+Tätigkeiten nach der eidgenössischen LuftreinhalteVerordnung4)
 a) Kontrolle und Erlass einer Verfügung
 b) Emissions- und Immissionsmessungen
 c) Ausbildung und Beratung der Feuerungskontrolleure, pro
 Kontrolle
 5
-Tätigkeiten nach der eidgenössischen Lärmschutzverord5
-nung ) und der eidgenössischen Schall- und Laserverord6
-nung )
+Tätigkeiten nach der eidgenössischen Lärmschutzverordnung5) und der eidgenössischen Schall- und Laserverordnung6)
 a) Erlass einer Verfügung
 b) Bewilligung, Kontrolle, Messungen
 
 ________________
+
 1
 
 )
@@ -1801,14 +1568,19 @@ ________________
 
 20
 
-bis
-
-§ 56 eingefügt am 22. März 2006.
+§ 56bis eingefügt am 22. März 2006.
 SR 814.011.
 SR 814.012.
 SR 814.318.142.1.
 SR 814.41.
 SR 814.49.
+
+3-30
+150
+300-3'000
+–.10-1
+1-10
+200
 
 100-10'000
 50-20'000
@@ -1828,29 +1600,23 @@ SR 814.49.
 Franken
 6
 
-Tätigkeiten nach der eidgenössischen technischen Verord1
-nung über Abfälle ), der eidgenössischen Verordnung über
-2
-den Verkehr mit Abfällen ) und den die Abfallwirtschaft
+Tätigkeiten nach der eidgenössischen technischen Verordnung über Abfälle1), der eidgenössischen Verordnung über
+den Verkehr mit Abfällen2) und den die Abfallwirtschaft
 betreffenden Bestimmungen des kantonalen Gesetzes über
-3 4
-Wasser, Boden und Abfall (GWBA) ) )
+Wasser, Boden und Abfall (GWBA)3)4)
 a) Betriebs- und andere Bewilligungen
 b) Erlass einer Verfügung
 c) Kontrollen und Untersuchungen
 d) Kontrolle und Erfassen von Listen und Berichten pro Seite
 resp. Bericht
 7
-Tätigkeiten nach dem eidgenössischen Strahlenschutzge5
-setz )
+Tätigkeiten nach dem eidgenössischen Strahlenschutzgesetz5)
 a) Durchführen von Messungen
 b) Kontrolle und Erlass einer Verfügung
 8
-Tätigkeiten nach der eidgenössischen Altlasten6
-Verordnung ) und den die Abfallwirtschaft betreffenden
+Tätigkeiten nach der eidgenössischen AltlastenVerordnung6) und den die Abfallwirtschaft betreffenden
 Bestimmungen des kantonalen Gesetzes über Wasser, Boden
-7
-und Abfall (GWBA) )
+und Abfall (GWBA)7)
 a) Genehmigung von Pflichtenheften für technische Untersuchungen
 b) Begleitung von Voruntersuchungen
 c) Begleitung von Detailuntersuchungen und Sanierungen
@@ -1858,13 +1624,10 @@ d) Erlass einer Verfügung
 e) Erteilung von Auskünften
 9
 Verfügung nach der eidgenössischen Verordnung über
-8
-Belastungen des Bodens )
+Belastungen des Bodens8)
 10
 Tätigkeiten nach der Verordnung über den Umgang mit
-9
-Organismen in geschlossenen Systemen ) und der Verord10
-nung über den Umgang mit Organismen in der Umwelt )
+Organismen in geschlossenen Systemen9) und der Verordnung über den Umgang mit Organismen in der Umwelt10)
 a) Kontrolle und Erlass einer Verfügung
 b) Erhebung und Untersuchung von Proben
 
@@ -1887,6 +1650,7 @@ b) Erhebung und Untersuchung von Proben
 300-10'000
 
 ________________
+
 1
 
 )
@@ -1904,23 +1668,20 @@ ________________
 )
 9
 )
-10
-)
-2
-3
 
 SR 814.015.
 SR 814.610.
 BGS 712.15.
-bis
-§ 56 Absatz 6 Fassung vom 17. März 2010.
+§ 56bis Absatz 6 Fassung vom 17. März 2010.
 SR 814.50.
 SR 814.680.
-bis
-§ 56 Absatz 8 Fassung vom 17. März 2010.
+§ 56bis Absatz 8 Fassung vom 17. März 2010.
 SR 814.12.
 SR 814.912.
-SR 814.911.
+10
+) SR 814.911.
+2
+3
 
 21
 
@@ -1929,43 +1690,30 @@ Franken
 11
 
 Tätigkeiten nach der eidgenössischen Verordnung über den
-1
-Schutz vor nichtionisierender Strahlung )
+Schutz vor nichtionisierender Strahlung1)
 a) Überprüfung der Berechnungsgrundlagen
 b) Veranlassen von Messungen, Beurteilung, Verfassen des
 Messberichtes
 c) Verfassen spezieller Berichte
 d) Ausnahmebewilligungen
+§ 56ter.2)
+Überwachung von Deponien
+a) von Reaktordeponien, pro m3 Deponiematerial (fest)
+b) von Inertstoffdeponien, pro m3 Deponiematerial (fest)
+2
+Unterhaltsdienst für Abfalldeponien, pro m3 Deponiematerial (fest)
+3
+Die Gebühren nach Absatz 2 werden für die langfristige
+Überwachung der Abfalldeponien verwendet.
 
 200-2'000
 100-1'000
 200-1'000
 200-2'000
 
-ter 2
-
-§ 56 . )
 1
-Überwachung von Deponien
-3
-a) von Reaktordeponien, pro m Deponiematerial (fest)
-3
-b) von Inertstoffdeponien, pro m Deponiematerial (fest)
-2
-3
-Unterhaltsdienst für Abfalldeponien, pro m Deponiematerial (fest)
-3
-Die Gebühren nach Absatz 2 werden für die langfristige
-Überwachung der Abfalldeponien verwendet.
 
-3
-1
-5
-
-quater 3
-
-§ 56
-.)
+§ 56quater.3)
 Tätigkeiten nach der eidgenössischen und kantonalen Gewässerschutzgesetzgebung
 a) Genehmigung von Abnahmeverträgen
 b) Bewilligung und Erlass einer Verfügung
@@ -1979,6 +1727,7 @@ Lageranlagen (Tank-Kataster Nr.)
 i) Beratungen und Expertisen
 
 ________________
+
 1
 
 )
@@ -1991,11 +1740,12 @@ ________________
 22
 
 SR 814.710.
-ter
-§ 56 eingefügt am 22. März 2006.
-quater
-§ 56
-eingefügt am 22. März 2006.
+§ 56ter eingefügt am 22. März 2006.
+§ 56quater eingefügt am 22. März 2006.
+
+3
+1
+5
 
 200-1'000
 100-10'000
@@ -2009,10 +1759,7 @@ eingefügt am 22. März 2006.
 
 615.11
 Franken
-quinquies 1
-
-§ 56
-.)
+§ 56quinquies.1)
 Tätigkeiten nach der eidgenössischen Chemikaliengesetzgebung
 a) Erhebung, Untersuchung und Beurteilung von Proben
 b) Kontrollen
@@ -2024,11 +1771,8 @@ d) Überprüfung von Sicherheitsdatenblättern
 100-5'000
 100-2'000
 
-sexies 2
-
-§ 56 . )
-Tätigkeiten nach der eidgenössischen Pflanzenschutzmittel3
-verordnung )
+§ 56sexies.2)
+Tätigkeiten nach der eidgenössischen Pflanzenschutzmittelverordnung3)
 a) Erhebung, Untersuchung und Beurteilung von Proben
 b) Kontrollen
 c) Erlass einer Verfügung
@@ -2039,51 +1783,40 @@ d) Überprüfung von Sicherheitsdatenblättern
 100-5'000
 100-2'000
 
-septies 4
-
-.)
-§ 56
-5
-Tätigkeiten nach der eidgenössischen Dünger-Verordnung )
+§ 56septies.4)
+Tätigkeiten nach der eidgenössischen Dünger-Verordnung5)
 a) Erhebung, Untersuchung und Beurteilung von Proben
 b) Kontrollen
 c) Erlass einer Verfügung
 d) Überprüfung von Sicherheitsdatenblättern
-
-100-10'000
-100-5'000
-100-5'000
-100-2'000
-
-octies 6
-
-§ 56 . )
+§ 56octies.6)
 Tätigkeiten nach der eidgenössischen Verordnung über Gefahrgutbeauftragte für die Beförderung gefährlicher Güter
-7
-auf Strasse, Schiene und Gewässern )
+auf Strasse, Schiene und Gewässern7)
 a) Kontrollen
 b) Erlass einer Verfügung
 c) Registrierung von Gefahrgutbeauftragten
+§ 57.8)
+1
+Bewilligung zur Sondernutzung von Kantonsstrassen ohne
+Auswirkung auf den Verkehrsfluss
+a) Bewilligungsgebühr (Grundgebühr)
+b) Kurzfristige Belegung mit kommerzieller Nutzung (insbesondere Gartenwirtschaft, Verkaufsstände etc.) pro m2
+und Saison, je nach Charakter der Strasse
+
+100-10'000
+100-5'000
+100-5'000
+100-2'000
 
 100-5'000
 100-5'000
 50-200
 
-8
-
-§ 57. )
-1
-Bewilligung zur Sondernutzung von Kantonsstrassen ohne
-Auswirkung auf den Verkehrsfluss
-a) Bewilligungsgebühr (Grundgebühr)
-b) Kurzfristige Belegung mit kommerzieller Nutzung (insbe2
-sondere Gartenwirtschaft, Verkaufsstände etc.) pro m
-und Saison, je nach Charakter der Strasse
-
 150-1'500
 50-100
 
 ________________
+
 1
 
 )
@@ -2102,21 +1835,12 @@ ________________
 )
 2
 
-quinquies
-
-§ 56
-eingefügt am 22. März 2006.
-sexies
-§ 56
-eingefügt am 22. März 2006.
+§ 56quinquies eingefügt am 22. März 2006.
+§ 56sexies eingefügt am 22. März 2006.
 SR 916.161.
-septies
-§ 56
-eingefügt am 22. März 2006.
+§ 56septies eingefügt am 22. März 2006.
 SR 916.171.
-octies
-§ 56
-eingefügt am 22. März 2006.
+§ 56octies eingefügt am 22. März 2006.
 SR 741.622.
 § 57 Fassung vom 4. Dezember 1991; GS 92, 267.
 
@@ -2124,15 +1848,13 @@ SR 741.622.
 
 615.11
 Franken
-c) Kurzfristige Belegung ohne kommerzielle Nutzung (ins2
-besondere Mulden, Gerüste, etc.) pro m und Monat, je
+c) Kurzfristige Belegung ohne kommerzielle Nutzung (insbesondere Mulden, Gerüste, etc.) pro m2 und Monat, je
 nach Charakter der Strasse
 d) Langfristige Belegung mit kommerzieller Nutzung (insbesondere Kreisel-Innenflächen, Areal neben Verkehrsflächen etc.) unter Berücksichtigung des Verkehrswertes
 der beanspruchten Fläche, pro Jahr
 e) Langfristige Belegung ohne kommerzielle Nutzung (insbesondere Kreisel-Innenflächen, Areal neben Verkehrsflächen etc.) unter Berücksichtigung des Realwertes der beanspruchten Fläche, pro Jahr
 f) Abgeltung Durchleitungsrecht, pro Laufmeter, je nach
-1
-Charakter der Strasse )
+Charakter der Strasse1)
 
 5-15
 
@@ -2148,8 +1870,7 @@ mit Auswirkungen auf den Verkehrsfluss
 a) Bewilligungsgebühr (Grundgebühr)
 b) Kurzfristige Nutzung mit Verkehrsbeeinträchtigung verbunden (insbesondere Baustelle mit Lichtsignalanlage,
 Aufhebung von Fussgängerpassagen, Fahrspurreduktion
-2
-etc.), pro Tag, je nach Charakter der Strasse )
+etc.), pro Tag, je nach Charakter der Strasse2)
 
 150-1'500
 
@@ -2158,39 +1879,26 @@ etc.), pro Tag, je nach Charakter der Strasse )
 3
 
 Bewilligung von Verankerungen im Strassenareal, je nach
-3
-Tonnen Zugkraft )
+Tonnen Zugkraft3)
 
 150-10'000
 
-4
-
-§ 58. )
-Tätigkeiten
-der Kreisbauämter nach der kantonalen Bauver5
-ordnung )
+§ 58.4)
+Tätigkeiten der Kreisbauämter nach der kantonalen Bauverordnung5)
 Auskünfte, Beratungen, Abklärungen, soweit sie das übliche
 Mass überschreiten und keine spezielle Gebühr verlangt wird
 
 150-2'000
 
-6
-
-§ 59. ... )
+§ 59. ...6)
 § 60.
 Genehmigung oder Änderung von Mietzinsen im subventionierten Wohnungsbau
 § 61.
 Bewilligung zum Bau von Skiliften
-
-15
-
-50-700
-
-bis 7
-
-§ 61 . )
+§ 61bis.7)
 Bewilligungen zur Beförderung von Personen
 ________________
+
 1
 
 )
@@ -2215,8 +1923,11 @@ ________________
 § 58 Fassung vom 4. September 2001.
 BGS 711.61.
 § 59 aufgehoben am 4. September 2001.
-bis
-§ 61 eingefügt am 28. August 2007.
+§ 61bis eingefügt am 28. August 2007.
+
+15
+
+50-700
 
 100-1'000
 
@@ -2226,52 +1937,38 @@ Franken
 Bewilligung zum Bau oder zur Änderung von Rohrleitungsanlagen
 § 63.
 Bewilligung zum Bauen ausserhalb der Bauzone
-§ 64.
-Genehmigung von Nutzungsplänen und Baulandumlegun1
-gen )
 
 500-3'000
 
 50-700
 
+§ 64.
+Genehmigung von Nutzungsplänen und Baulandumlegungen1)
+
 200-15'000
 
-bis 2
+§ 64bis.2)
+Ausnahmebewilligung nach der Verordnung über den Naturund Heimatschutz vom 14. November 19803)
 
-§ 64 . )
-Ausnahmebewilligung nach der Verordnung über den Natur3
-und Heimatschutz vom 14. November 1980 )
+100-1'000
 
-100-1’000
-
-ter 4
-
-§ 64 . )
+§ 64ter.4)
 Bewilligung zur Unterschreitung des gesetzlichen Waldabstandes
 
-100-1’000
+100-1'000
 
-5
-
-9. ... )
-6
-
-§§ 65.–70. ... )
-7
-
-§ 71. ... )
-8
-
-10. Polizei-Departement )
+9. ...5)
+§§ 65.–70. ...6)
+§ 71. ...7)
+10. Polizei-Departement8)
 Franken
-9
-
-§ 72. )
+§ 72.9)
 Bewilligung von motorsportlichen Veranstaltungen
 
 100-500
 
 ________________
+
 1
 
 )
@@ -2293,16 +1990,11 @@ ________________
 3
 
 § 64 Fassung vom 30. Juni 1998.
-bis
-§ 64 eingefügt am 4. Dezember 1991.
+§ 64bis eingefügt am 4. Dezember 1991.
 BGS 435.141.
-ter
-§ 64 eingefügt am 16. Dezember 1998.
+§ 64ter eingefügt am 16. Dezember 1998.
 Bezeichnung 'Justizdepartement' gestrichen am 21. Oktober 2003.
-ter
-septies
-§§ 65–70 verschoben und als §§ 22 –22
-eingefügt am 28. September 2010.
+§§ 65–70 verschoben und als §§ 22ter–22septies eingefügt am 28. September 2010.
 § 71 aufgehoben am 21. Oktober 2003.
 Heute Amt für öffentliche Sicherheit, Departement des Innern.
 § 72 Fassung vom 4. Dezember 1991; GS 92, 267.
@@ -2311,9 +2003,7 @@ Heute Amt für öffentliche Sicherheit, Departement des Innern.
 
 615.11
 Franken
-1
-
-§ 73–75. ... )
+§ 73–75. ...1)
 § 76.
 Bewilligung zur gewerbsmässigen Schiffsvermietung
 2
@@ -2326,18 +2016,11 @@ Saisonbewilligung zur Inverkehrsetzung eines ausserkantonalen Schiffes auf der A
 20-200
 50
 
-2
-
-§ 77. ... )
-3
-
-§ 78. )
+§ 77. ...2)
+§ 78.3)
 Für die in Artikel 12 der Verordnung über die Gebühren zum Bundesgesetz
-über Aufenthalt und Niederlassung der Ausländer vom 20. Mai 1987 (Ge4
-bührenverordnung ANAG) ) aufgeführten Bewilligungen und Amtshandlungen werden die darin enthaltenen Ansätze erhoben.
-bis 5
-
-§ 78 . ) Amtshandlungen im Migrationsbereich
+über Aufenthalt und Niederlassung der Ausländer vom 20. Mai 1987 (Gebührenverordnung ANAG)4) aufgeführten Bewilligungen und Amtshandlungen werden die darin enthaltenen Ansätze erhoben.
+§ 78bis.5) Amtshandlungen im Migrationsbereich
 a) Verfügungen
 b) Stellungnahme zu Visumsantrag
 c) Kontrolle einer Garantieerklärung
@@ -2350,7 +2033,6 @@ der Büroöffnungszeiten wird ein Zuschlag von 50 Prozent
 zur ordentlichen Gebühr erhoben.
 i) Für Annullationen und Ersatzgesuche für Tänzer, Künstler
 sowie für Musiker wird ein Zuschlag von 50 Franken erhoben.
-ter 6
 
 100-1'000
 100
@@ -2360,7 +2042,8 @@ ter 6
 20
 50
 
-§ 78 . ) Grenzkarten
+§ 78ter.6) Grenzkarten
+1
 Verlängerung von Grenzkarten auf die Dauer der Aufenthalts- oder Niederlassungsbewilligung, längstens aber für
 5 Jahre
 50
@@ -2370,9 +2053,8 @@ Grenzkarte der Eltern einbezogen werden.
 3
 Kinder und Jugendliche bis zum zurückgelegten 18. Altersjahr zahlen für
 die eigene Grenzkarte die halbe Gebühr.
-1
-
 ________________
+
 1
 
 )
@@ -2393,38 +2075,21 @@ ________________
 § 77 aufgehoben am 28. August 1996, GS 93, 1037.
 § 78 Fassung vom 31. Oktober 2006.
 SR 142.241.
-bis
-§ 78 eingefügt am 31. Oktober 2006.
-ter
-§ 78 eingefügt am 31. Oktober 2006.
+§ 78bis eingefügt am 31. Oktober 2006.
+§ 78ter eingefügt am 31. Oktober 2006.
 
 615.11
 Franken
-quater
-
-§ 78
-
-1
-
-. ... )
-
-quinquies 2
-
-§ 78
-. ) Aufhebung bisherigen Rechts
+§ 78quater. ...1)
+§ 78quinquies.2) Aufhebung bisherigen Rechts
 Der kantonale Gebührentarif zum Bundesgesetz über Aufenthalt und
-3
-Niederlassung der Ausländer vom 7. Juli 1987 ) ist aufgehoben.
-4
-
-§ 79. ... )
-5
-
-§§ 80–82. ... )
+Niederlassung der Ausländer vom 7. Juli 19873) ist aufgehoben.
+§ 79. ...4)
+§§ 80–82. ...5)
 § 83.
-Ausnahmebewilligung nach der Verordnung über den Laden6
-schluss vom 25. Februar 1987 )
+Ausnahmebewilligung nach der Verordnung über den Ladenschluss vom 25. Februar 19876)
 § 84.
+1
 Bewilligung eines Sonderverkaufs
 a) Verwaltungsgebühr pro Verkaufsstelle
 b) zusätzlich pro Angestellten
@@ -2438,8 +2103,6 @@ höchstens
 
 50-200
 
-1
-
 100
 20
 3'000
@@ -2448,6 +2111,7 @@ höchstens
 3'000
 
 ________________
+
 1
 
 )
@@ -2462,13 +2126,8 @@ ________________
 )
 2
 
-quater
-
-§ 78
-aufgehoben am 14. Juni 2009.
-quinquies
-§ 78
-eingefügt am 31. Oktober 2006.
+§ 78quater aufgehoben am 14. Juni 2009.
+§ 78quinquies eingefügt am 31. Oktober 2006.
 GS 90, 899 (BGS 615.155.6).
 § 79 aufgehoben am 16. Mai 2004 Ausweisverordnung.
 § 80-82 aufgehoben am 25. Juni 1996; GS 93, 999.
@@ -2504,28 +2163,19 @@ Bewilligung zum Aufstellen von Spielapparaten, pro Apparat und Jahr
 800
 25
 
-1
-
-§ 86. ... )
-bis 2
-
-§ 86 . )
+§ 86. ...1)
+§ 86bis.2)
 Ausnahmebewilligung nach der Vollzugsverordnung zum
-3
-Gesetz über die öffentlichen Ruhetage vom 6. Oktober 1964 )
-
-50-1’000
-
-ter 4
-
-§ 86 . )
+Gesetz über die öffentlichen Ruhetage vom 6. Oktober 19643)
+§ 86ter.4)
 Für Tätigkeiten der Bewilligungs- und Aufsichtsbehörde über
-die berufsmässige Vermittlung von Personen aus dem Aus5
-land oder ins Ausland zu Ehe oder fester Partnerschaft )
+die berufsmässige Vermittlung von Personen aus dem Ausland oder ins Ausland zu Ehe oder fester Partnerschaft5)
 werden folgende Gebühren erhoben
 a) Erteilung oder Entzug einer Bewilligung
 b) Erneuerung einer Bewilligung oder Anpassung der Kautionshöhe 250-1’000 Franken
 c) Aufhebung einer Bewilligung oder Freigabe der Kaution
+
+50-1'000
 
 500-2'000
 250-1'000
@@ -2533,8 +2183,7 @@ c) Aufhebung einer Bewilligung oder Freigabe der Kaution
 
 § 87.
 Verfügungen nach der Kantonalen Sprengstoffverordnung
-6
-vom 1. Mai 1984 )
+vom 1. Mai 19846)
 
 50-200
 
@@ -2545,6 +2194,7 @@ der Filmvorführung und Entzug dieser Bewilligung
 200-1'000
 
 ________________
+
 1
 
 )
@@ -2562,11 +2212,9 @@ ________________
 28
 
 § 86 aufgehoben am 6. Mai 2003.
-bis
-§ 86 eingefügt am 4. Dezember 1991; GS 92, 267.
+§ 86bis eingefügt am 4. Dezember 1991; GS 92, 267.
 BGS 512.42.
-ter
-§ 86 eingefügt am 9. Mai 2000.
+§ 86ter eingefügt am 9. Mai 2000.
 AS 1999 (Nr. 51).
 BGS 512.251.
 
@@ -2578,14 +2226,9 @@ Franken
 § 90.
 Für den Auszug aus dem kantonalen Strafregister wird die bundesrechtlich
 erlaubte Maximalgebühr erhoben.
-2
-
-§ 91. ... )
-bis 3
-
-§ 91 . )
-Bewilligung und Entzug der Bewilligung zur gewerbsmässigen Ausübung der Tätigkeiten nach § 45 Absatz 1 des Geset4
-zes über die Kantonspolizei vom 23. September 1990 )
+§ 91. ...2)
+§ 91bis.3)
+Bewilligung und Entzug der Bewilligung zur gewerbsmässigen Ausübung der Tätigkeiten nach § 45 Absatz 1 des Gesetzes über die Kantonspolizei vom 23. September 19904)
 
 200-500
 
@@ -2605,8 +2248,12 @@ a) 2. und 3. Fehlalarm pro Kalenderjahr
 b) ab 4. Fehlalarm pro Kalenderjahr
 3
 Die Gebühren nach Absatz 2 werden halbiert, wenn der
-Alarm mittels Codewort vor Beginn der polizeilichen Inter5
-vention bei der Alarmzentrale widerrufen wird. )
+Alarm mittels Codewort vor Beginn der polizeilichen Intervention bei der Alarmzentrale widerrufen wird.5)
+§ 93.6)
+1
+Einrichten von mobilen Alarmanlagen
+2
+Einrichten von Diebesfallen
 
 500-1'000
 300
@@ -2615,18 +2262,11 @@ vention bei der Alarmzentrale widerrufen wird. )
 150
 250
 
-6
-
-§ 93. )
-1
-Einrichten von mobilen Alarmanlagen
-2
-Einrichten von Diebesfallen
-
 100-800
 50-300
 
 ________________
+
 1
 
 )
@@ -2643,8 +2283,7 @@ ________________
 
 § 89 aufgehoben am 11. Mai 1999.
 § 91 aufgehoben am 28. August 1996; GS 93, 1037.
-bis
-§ 91 eingefügt am 4. Dezember 1991.
+§ 91bis eingefügt am 4. Dezember 1991.
 BGS 511.11.
 § 92 Absatz 3 Fassung vom 8. September 1999.
 § 93 Fassung vom 8. September 1999.
@@ -2661,7 +2300,7 @@ Einsatz/Vermietung technischer Hilfsmittel (ohne Schifffahrtspolizei)
 30-500
 2
 Einsatz technischer Hilfsmittel der Schifffahrtspolizei
-10-1’000
+10-1'000
 3
 Verbrauchsmaterial
 Selbstkosten
@@ -2669,13 +2308,10 @@ Selbstkosten
 Videoauswertungen, Untersuchungen von Ausweisen, Mikrospuren und Glühlampen, kriminaltechnische Gutachten,
 Sargversiegelungen
 50-1'000
-2
-
-§ 95. )
+§ 95.2)
 1
-Lagern/Einstellen aufgefundener oder sichergestellter
-Strassenfahrzeuge
-20-3’000
+Lagern/Einstellen aufgefundener oder sichergestellter Strassenfahrzeuge
+20-3'000
 2
 Lagern/Einstellen aufgefundener oder sichergestellter
 Wasserfahrzeuge
@@ -2686,16 +2322,12 @@ Lagern/Einstellen aufgefundener oder sichergestellter Gegenstände
 4
 Zur Berechnung der Personalkosten sind die Weisungen des Regierungsrates über den Vollzug des Gebührentarifs massgebend. Der Einsatz von
 Sachmitteln wird nach den Ansätzen gemäss Gebührentarif verrechnet.
-3
-
-§ 96. )
+§ 96.3)
 Abgabe von Berichten, Skizzen und Statistiken
 
 25-800
 
-4
-
-§ 97. )
+§ 97.4)
 Fotoaufnahmen, Polaroidbilder, Videoprints, Spurenfotogramme, pro Bild
 
 5-50
@@ -2705,21 +2337,18 @@ Zustellung von Verwaltungsverfügungen
 
 100
 
-5
-
-§ 99. )
+§ 99.5)
 Technische Kontrolle eines Motorfahrrades
 
 120
 
-6
-
-§ 100. )
+§ 100.6)
+1
 Verwendung von staatlichen Strassen-Motorfahrzeugen je
 nach eingesetztem Fahrzeug, pro Einsatz
-1
 
 ________________
+
 1
 
 )
@@ -2754,35 +2383,27 @@ Absatz 1
 a) je nach Fahrzeugkategorie, pro Kilometer
 b) Personalkosten gemäss Weisung des Regierungsrates über
 den Vollzug des Gebührentarifs
-
-–.50-5
-
-1
-
-§ 101. ).
+§ 101.1).
 a) Verwendung eines Polizeibootes, pro Stunde
 b) Personalkosten gemäss Weisung des Regierungsrates über
 den Vollzug des Gebührentarifs
-
-100
-
-2
-
-§ 102. )
+§ 102.2)
+1
 Bewilligung von radsportlichen Veranstaltungen
 2
 Bewilligung von Verkehrsanordnungen bei Festanlässen
 3
 Ausnahmebewilligung für die Durchfahrt bei Verbotssignalen
-1
+
+–.50-5
+
+100
 
 100-500
 50-200
 50-200
 
-3
-
-§ 103. )
+§ 103.3)
 1
 Besondere polizeiliche Leistungen des Kantons sind grundsätzlich kostenpflichtig. Der Einsatz von Sachmitteln wird nach den Ansätzen gemäss
 Gebührentarif verrechnet.
@@ -2797,26 +2418,16 @@ Interesse erfolgt ist.
 Das Departement kann auf den Kostenersatz ganz oder teilweise verzichten bei Veranstaltungen, die teilweise im öffentlichen Interesse liegen
 oder einem ideellen Zweck dienen, sowie bei Anlässen, die keinen oder
 nur einen geringen Gewinn abwerfen.
-bis 4
-
-§ 103 . )
+§ 103bis.4)
 Verfügungen über Wegweisung und Rückkehrverbot bei
-ter
-häuslicher Gewalt (§ 37 des Gesetzes über die Kantonspoli5
-zei vom 23. September 1990 ))
+häuslicher Gewalt (§ 37ter des Gesetzes über die Kantonspolizei vom 23. September 19905))
 
 100-1'000
 
-ter 1
-
-§ 103 . )
+§ 103 ter.6)
 Massnahmen und Verfügungen im Bereich der Verkehrserziehung gegenüber Personen, welche dem Jugendstrafrecht unterstehen (§ 85 Abs. 2 des Gesetzes über die
-2
-Gerichtsorganisation vom 13. März 1977 ))
-
-20-100
-
 ________________
+
 1
 
 )
@@ -2826,41 +2437,33 @@ ________________
 )
 5
 )
+6
+)
 2
 3
 
 § 101 Fassung vom 8. September 1999.
 § 102 Fassung vom 8. September 1999.
 § 103 Fassung vom 10. November 2010.
-bis
-§ 103 Fassung vom 6. Juli 2005.
+§ 103bis Fassung vom 6. Juli 2005.
 BGS 511.11.
+§ 103ter eingefügt am 10. März 2010.
 
 31
 
 615.11
-3
-
-12. Departement des Innern / Gesundheitsamt )
+Gerichtsorganisation vom 13. März 19771))
+20-100
+12. Departement des Innern / Gesundheitsamt2)
 Franken
-4
-
-§ 104. )
+§ 104.3)
 Bewilligung zur Berufsausübung
 a) Medizinalpersonen (§ 22 GHG)
 b) Psychotherapeuten und Psychotherapeutinnen, Heilpraktiker und Heilpraktikerinnen (§§ 26 & 27 GHG)
 c) Andere Berufe der Gesundheitspflege (§ 28 GHG, §§ 27-66
 VVGHG)
 d) Assistenten und Assistentinnen, Stellvertreter und Stellvertreterinnen (§ 16 GHG)
-
-500
-500
-300
-200
-
-5
-
-§ 105. )
+§ 105.4)
 1. Betriebsbewilligungen
 a) Öffentliche Apotheken und Drogerien (§§ 16 und 23
 EGHMG)
@@ -2879,27 +2482,29 @@ a) Herstellung von Arzneimitteln (§ 25 EGHMG)
 b) Zulassung von Leistungserbringern zur Tätigkeit zu
 Lasten der obligatorischen Krankenversicherung
 
+________________
+
 1
 
 )
 )
-3
 )
 4
 )
-5
-)
 2
+3
 
 32
 
-ter
-
-§ 103 eingefügt am 10. März 2010.
 BGS 125.12.
 Ziffer 12 Fassung vom 8. September 1999.
 § 104 Fassung vom 8. September 1999.
 § 105 Fassung vom 17. März 2004.
+
+500
+500
+300
+200
 
 100-1'000
 100-500
@@ -2921,52 +2526,43 @@ Franken
 § 106. )
 1
 Untersuchungen und Inspektionen der Kantonalen Lebensmittelkontrolle nach Artikel 45 des Lebensmittelgesetzes vom
-2
-9. Oktober 1992 )
+9. Oktober 19922)
 2
 Die Gebühr innerhalb des Gebührenrahmens nach Absatz 1
 wird im Einzelfall nach der Verordnung über die Gebühren
 für die Lebensmittelkontrolle und nach dem Gebührentarif
 für amtliche Laboratorien der Lebensmittelkontrolle der
-3
-Schweiz vom 1. Juli 1989 ) festgelegt.
+Schweiz vom 1. Juli 19893) festgelegt.
 3
 Weitere Tätigkeiten und Bewilligungen der Kantonalen
 Lebensmittelkontrolle
 4
 Prüfung für Lebensmittelkontrolleure und Lebensmittelkontrolleurinnen
-
-50-10’000
-
-50-5’000
-400
-
-bis 4
-
-§ 106 . )
+§ 106bis.4)
 Kontrollen in Praxen und Betrieben (mit Berichterstattung)
 
-200-5’000
+50-10'000
 
-5
+50-5'000
+400
 
-13. Departement für Bildung und Kultur )
+200-5'000
+
+13. Departement für Bildung und Kultur5)
 Franken
-6
-
-§ 107. )
+§ 107.6)
 Unbegründetes Fernbleiben oder Zurücktreten von einer
 Abschlussprüfung in der beruflichen Grundbildung einschliesslich der Berufsmaturität
 
 200
 
 § 108.
-Genehmigung von Vereinbarungen nach dem Volksschulge7
-setz vom 14. September 1969 )
+Genehmigung von Vereinbarungen nach dem Volksschulgesetz vom 14. September 19697)
 
 50-800
 
 ________________
+
 1
 
 )
@@ -2990,8 +2586,7 @@ ________________
 SR 8170.
 Nicht abgedruckt. Kann beim Kantonalen Laboratorium eingesehen werden
 (genehmigt vom Bundesrat am 16. Januar 1991).
-bis
-§ 106 eingefügt am 8. September 1999.
+§ 106bis eingefügt am 8. September 1999.
 Neue Departementsbezeichnung ab 1. August 2000.
 § 107 Fassung vom 3. September 2008 GBB.
 BGS 413.111.
@@ -3002,10 +2597,9 @@ BGS 413.111.
 Franken
 § 109.
 Genehmigung des Organisationsstatuts von Zweckverbänden
-1
-nach dem Volksschulgesetz vom 14. September 1969 )
+nach dem Volksschulgesetz vom 14. September 19691)
 
-100-1’000
+100-1'000
 
 § 110.
 Bewilligung zur Eröffnung von Privatschulen
@@ -3015,19 +2609,16 @@ b) ohne gewinnstrebenden Charakter
 300-1'000
 100-500
 
-bis 2
-
-§ 110 . )
+§ 110bis.2)
 Wiedererteilung der Unterrichtsberechtigung
 
-200-1’000
+200-1'000
 
 14. Oberämter
 Franken
 § 111.
-Bevormundung oder Verbeiratung sowie deren Aufhebung
-
 1
+Bevormundung oder Verbeiratung sowie deren Aufhebung
 
 50-500
 
@@ -3035,26 +2626,21 @@ Bevormundung oder Verbeiratung sowie deren Aufhebung
 
 Anordnung zur Aufnahme eines öffentlichen Inventars über
 das Vermögen eines Bevormundeten bei Anordnung oder
+Übernahme der Vormundschaft3)
 3
-Übernahme der Vormundschaft )
-3
-4
-Beschwerdeentscheide in Vormundschaftssachen )
+Beschwerdeentscheide in Vormundschaftssachen4)
 § 112.
+1
 Vollstreckung von Verfügungen, Entscheiden oder Urteilen
 2
-5
-... )
-1
+...5)
 
 50-500
 50-500
 
 50-3'000
 
-6
-
-§ 113. ... )
+§ 113. ...6)
 § 114.
 Beglaubigung oder Einholen einer auswärtigen Beglaubigung
 
@@ -3066,6 +2652,7 @@ Ausstellen eines Leichenpasses
 10
 
 ________________
+
 1
 
 )
@@ -3083,8 +2670,7 @@ ________________
 34
 
 § 107 Absatz 2 eingefügt am 24. Oktober 1990; GS 91, 788.
-bis
-§ 110 eingefügt am 27. Juni 2006.
+§ 110bis eingefügt am 27. Juni 2006.
 Festlegung der Maximalgebühr am 4. Dezember 1991; GS 92, 267.
 BGS 413.111.
 § 112 Absatz 2 aufgehoben am 24. August 2010.
@@ -3097,9 +2683,7 @@ Verfügungen und Entscheide im Rahmen der Stiftungsaufsicht
 
 50-300
 
-1
-
-§ 117. ... )
+§ 117. ...1)
 § 118.
 Massnahmen nach der Gesetzgebung über das Halten von
 Hunden
@@ -3111,21 +2695,17 @@ Bewilligung zur Heimpflege, einer Kinderkrippe, eines Kinderhortes oder einer Sp
 
 50-200
 
-2
-
-§§ 120–134. ... )
-3
-
-15. Amtschreibereien )
+§§ 120–134. ...2)
+15. Amtschreibereien3)
 Franken
 a) Personenrecht
-§ 135.
+§ 135.4)
 Errichtung oder Änderung einer Stiftungsurkunde
 
-300-2'000
+300-3'000
 
 b) Familienrecht
-§ 136.
+§ 136.5)
 1
 Güterausscheidung in einer besonderen Urkunde
 2
@@ -3134,16 +2714,14 @@ Errichtung oder Änderung eines Ehevertrages
 Aufhebung eines Ehevertrages
 4
 Errichtung anderer Urkunden nach Familienrecht
-5
-4
-... )
 
-300-2'000
-200-1'500
-100-300
-100-800
+300-3'000
+300-3'000
+100-400
+300-3‘000
 
 ________________
+
 1
 
 )
@@ -3151,13 +2729,16 @@ ________________
 )
 4
 )
+5
+)
 2
 3
 
 § 117 aufgehoben am 11. Mai 1999.
 §§ 120-134 aufgehoben am 26. April 1989; GS 91, 329.
 Abschnitt III. mit §§ 135-154 Fassung vom 22. Januar 1986; GS 90, 334.
-§ 136 Absatz 5 aufgehoben am 26. April 1989.
+§ 135 Fassung vom 10. November 2010.
+§ 136 Fassung vom 10. November 2010.
 
 35
 
@@ -3167,156 +2748,146 @@ c) Erbrecht
 § 137.
 1
 Errichtung oder Änderung einer öffentlichen letztwilligen
-Verfügung oder eines Erbvertrages
+Verfügung oder eines Erbvertrages1)
 2
 Ausarbeitung eines Entwurfes für eine eigenhändige letztwillige Verfügung (einschliesslich Beratung)
 3
 Aufhebung einer öffentlichen letztwilligen Verfügung oder
-eines Erbvertrages
+eines Erbvertrages2)
 4
-Bewilligung eines öffentlichen Inventars oder einer amtlichen Liquidation
+Bewilligung eines öffentlichen Inventars oder einer amtlichen Liquidation3)
 5
 Eröffnung einer Verfügung von Todes wegen ausserhalb
 eines Erbschaftsinventars
 § 138.
 1
-1
-Errichtung eines Erbschaftsinventars )
+Errichtung eines Erbschaftsinventars4)
 2
 Für Geschäfte, die nicht zur Feststellung des Nachlasses
 dienen (Begründung einer Dienstbarkeit, einer Grundlast,
 eines Grundpfandrechtes, eines vormerkbaren Rechtes usw.),
-ist die entsprechende Minimalgebühr zu erheben.
+ist der entsprechende Zeitaufwand zu erheben.5)
 § 139.
 1
 Erbteilung mit Liquidation des Nachlasses
 2
 Durchführung einer amtlichen Liquidation, zusätzlich zur
 Gebühr für die Errichtung eines Erbschaftsinventars
-§ 140.
+§ 140.6)
 Erbenbescheinigung
 
-200-3'000
+200-6'000
 50-3'000
-100-300
-60
+100-400
+150
 100-2'000
 
-300-10’000
+300-10'000
 
-100-10’000
+300-10‘000
+
+100-10'000
 100-10'000
 
-50-300
+50-1‘000
 
 d) Sachenrecht
-2
-
-§ 141. )
+§ 141.7)
 1
 Kauf-, Tausch- und Schenkungsvertrag
 2
 Aufhebung von Mit- und Gesamteigentum, sofern keine
-3
-Gebühr nach § 139 geschuldet ist. )
+Gebühr nach § 139 geschuldet ist.8)
 3
 Übertragung eines selbständigen und dauernden Rechtes
-4
-Begründung von Stockwerkeigentum
 
-100-10’000
+100-10'000
 200-10'000
 200-10'000
-1'000-10'000
 
 ________________
+
 1
 
 )
-
+)
+)
+4
+)
 2
-
-)
-)
-
 3
+
+5
+
+)
+)
+)
+8
+)
+6
+7
 
 36
 
+§ 137 Absatz 1 Fassung vom 10. November 2010.
+§ 137 Absatz 3 Fassung vom 10. November 2010.
+§ 137 Absatz 4 Fassung vom 10. November 2010.
 § 138 Absatz 1 Fassung vom 26. April 1989. Festlegung der Maximalgebühr am
 4. Dezember 1991; GS 92, 267.
+§ 138 Absatz 2 Fassung vom 10. November 2010.
+§ 140 Fassung vom 10. November 2010.
 § 141 Festlegung der Maximalgebühr am 4. Dezember 1991; GS 92, 267.
 § 141 Absatz 2 Fassung vom 4. Dezember 1991.
 
 615.11
-Franken
+4
+
+Begründung von Stockwerkeigentum1)
+
 § 142.
 1
-Ausübung eines Vorkaufsrechtes
+Ausübung eines Vorkaufsrechtes2)
 2
-1
-Ausübung eines Kaufs- oder Rückkaufsrechtes )
+Ausübung eines Kaufs- oder Rückkaufsrechtes3)
 3
-2
-Begründung eines selbständigen und dauernden Rechtes )
+Begründung eines selbständigen und dauernden Rechtes4)
 4
 Begründung einer andern Dienstbarkeit, einer Grundlast
-3
-oder eines vormerkbaren Rechtes )
-§ 143.
+oder eines vormerkbaren Rechtes5)
+§ 143.6)
 Kontrolle, Prüfung oder Errichtung eines Eintragungsausweises für Grundbuchanmeldungen
+§ 143bis.7)
+Arbeiten im Zusammenhang mit Baulandumlegungen
 
-100-500
+Franken
+1'000-15'000
+
+100-1‘000
 300-10'000
 200-10'000
 100-10'000
 
-40-1'000
+80-1'500
 
-bis 4
+1'000-35'000
 
-§ 143 . )
-Arbeiten im Zusammenhang mit Baulandumlegungen
+§ 144.8)
+Parzellierung und Vereinigung
 
-1’000-35’000
-
-§ 144.
-5
-Parzellierung )
-
-100-10’000
+100-10'000
 
 § 145.
-6
-Vorvertrag )
+Vorvertrag9)
 
-100-10’000
+100-10'000
 
-§ 146.
-Errichtung und Aufteilung eines Grundpfandrechtes oder
-Erhöhung der Pfandsumme, von der Pfandsumme:
-3 Promille von den ersten 500’000 Franken
-2 Promille von den nächsten 500’000 Franken
-1 Promille vom 1 Million Franken übersteigenden Teil
-7
-mindestens )
-höchstens
-2
-Die nach Absatz 1 berechnete und bezahlte Gebühr wird
-angerechnet:
-a) bei der Aufteilung eines Grundpfandrechtes;
-b) bei der Errichtung eines Ersatzpfandrechtes;
-c) bei der Errichtung eines Ersatzpfandrechtes und gleichzeitiger Erhöhung der Pfandsumme.
-3
-Ausdehnung eines Grundpfandrechtes auf weitere Grundstücke, pro Grundstück
-1
+§ 146.10)
+In separater Urkunde begründete Errichtung oder Abänderung eines Grundpfandrechtes
 
-100
-6'000
-
-40
+20-10‘000
 
 ________________
+
 1
 
 )
@@ -3330,46 +2901,33 @@ ________________
 )
 7
 )
-2
-3
+8
+)
+9
+)
 
+§ 141 Absatz 4 Fassung vom 10. November 2010.
+§ 142 Absatz 1 Fassung vom 10. November 2010.
 § 142 Absatz 2 Fassung vom 26. April 1989; GS 91, 329.
 Festlegung der Maximalgebühr am 4. Dezember 1991.
 Festlegung der Maximalgebühr am 4. Dezember 1991.
-bis
-§ 143 eingefügt am 30. Juni 1998.
+§ 143 Fassung vom 10. November 2010.
+§ 143bis eingefügt am 30. Juni 1998.
+§ 144 Fassung vom 10. November 2010.
 Festlegung der Maximalgebühr am 4. Dezember 1991.
-Festlegung der Maximalgebühr am 4. Dezember 1991.
-Fassung vom 24. Oktober 1990; GS 91, 788.
+10
+) § 146 Fassung vom 10. November 2010.
+2
+3
 
 37
 
 615.11
 Franken
-4
-
-Umwandlung eines Namen- in ein Inhabergrundpfandrecht
-oder Umwandlung eines Inhaber- in ein Namengrundpfandrecht
-5
-Änderung von grundpfandrechtlichen Darlehensbestimmungen
-6
-Rangänderung und Rangrücktritt
-7
-Separate Begründung eines Nachrückungsrechtes
-
-40-200
-40-200
-20-200
-40-200
-
 e) Obligationenrecht
-§ 147.
+§ 147.1)
 1
-Beurkundung einer Bürgschaftserklärung, 1 Promille des
-1
-Höchsthaftungsbetrages )
-mindestens
-höchstens
+Beurkundung einer Bürgschaftserklärung
 2
 Errichtung oder Änderung eines Leibrenten- oder Verpfründungsvertrages
 3
@@ -3378,121 +2936,111 @@ Beurkundung nach Gesellschaftsrecht
 Beurkundung nach Wechsel- und Checkrecht
 § 148.
 1
-2
-Freiwillige Versteigerung )
+Freiwillige Versteigerung2)
 2
 Bewilligung einer freiwilligen Versteigerung, sofern sie
-nicht vom Amtschreiber durchgeführt wird
+nicht vom Amtschreiber oder von der Amtschreiberin durchgeführt wird3)
 
-40
-500
-200-2'000
-500-8'000
-40-200
+100-1‘000
+100-10‘000
+500-10‘000
+100-1‘000
 
-200-10’000
-60
+200-10'000
+
+200
 
 f) Verschiedene Verrichtungen
-§ 149.
+§ 149.4)
 Beglaubigung
-
-10
-
 § 150.
 Beurkundungen, wenn keine besondere Gebühr vorgesehen
 ist
 
+20
+
 100-2'000
 
-§ 151.
-Erledigung von Rechtsgeschäften ausserhalb der Amtsstelle
-oder ausserhalb der ordentlichen Arbeitszeit auf ausdrückliches Begehren einer Partei, zusätzlich zur ordentlichen Gebühr
-
-50-500
-
-________________
-1
-
-)
-)
-
-2
-
-38
-
-Fassung vom 24. Oktober 1990; GS 91, 788.
-Festlegung der Maximalgebühr am 4. Dezember 1991; GS 92, 267.
-
-615.11
-Franken
+§ 151. …5)
 § 152.
-1
 Entgegennahme, Aufbewahrung und Auszahlung von Geldern pro 1000 Franken oder Teile davon
 mindestens
 höchstens
 2
 Entgegennahme und Aufbewahrung von Wertpapieren
 oder Gegenständen
-§ 153.
+1
+
+§ 153.6)
 Aufbewahrung einer letztwilligen Verfügung oder einer
 Mitteilung nach § 18 EG ZGB
+________________
+
+1
+
+)
+)
+)
+4
+)
+5
+)
+6
+)
+2
+3
+
+38
+
+§ 147 Fassung vom 10. November 2010.
+Festlegung der Maximalgebühr am 4. Dezember 1991; GS 92, 267.
+§ 148 Absatz 2 Fassung vom 10. November 2010.
+§ 149 Fassung vom 10. November 2010.
+§ 151 aufgehoben am 10. November 2010.
+§ 153 Fassung vom 10. November 2010.
 
 3
 5
 2'000
 10-400
 
-30
+50
 
+615.11
+Franken
+§ 154.1)
 1
-
-§ 154. )
-1
-Grundbuchauszug (einschliesslich Beglaubigung)
-a) Fotokopie
-- erste Grundbuchnummer
-- jede weitere Grundbuchnummer
-b) Abschrift, pro Seite
+Grundbuchauszug mit oder ohne Bescheinigung
 2
 Schriftliche oder mündliche Auskünfte aus Registern an
 Auskunftssuchende, welche sie regelmässig oder geschäftsmässig verlangen (Banken, Kreditauskunfteien, usw.), je
 Auskunft
 
-20
-5
-20
+15-500
 
-3-20
+15-500
 
 ________________
+
 1
 
 )
 
-§ 154 Fassung vom 4. Dezember 1991; GS 92, 267.
+§ 154 Fassung vom 10. November 2010.
 
 39
 
 615.11
 III. Gerichte
 A. Allgemeine Bestimmungen
-1
-
-§ 155. )
+§ 155.1)
 Ist eine Gebühr oder eine Entschädigung vom zuständigen Richter nicht
 festgesetzt worden, so hat sie der Gerichtsschreiber nachträglich festsetzen zu lassen oder, sofern dies nicht mehr möglich ist, selber festzusetzen.
-2
-
-§ 156. )
+§ 156.2)
 Für jedes Verfahren ist ein Kostenverzeichnis anzulegen. Darin sind alle
 Gebühren, Entschädigungen und Auslagen gesondert aufzuführen.
-3
-
-§ 157. ... )
-bis 4
-
-§ 157 . )
+§ 157. ...3)
+§ 157bis.4)
 Für Kopien aus Entscheiden und aus Akten wird eine Gebühr von 50 Rappen für jede Seite erhoben.
 2
 Beträge unter 10 Franken werden nicht in Rechnung gestellt.
@@ -3506,12 +3054,11 @@ Franken
 5
 
 a) ... )
-6
-
-§ 158. )
+§ 158.6)
 Pauschale für das Schlichtungsverfahren vor den Schlichtungsbehörden
 
 ________________
+
 1
 
 )
@@ -3531,8 +3078,7 @@ ________________
 § 155 Fassung vom 29. April 1985; GS 90, 54.
 § 156 Fassung vom 29. April 1985.
 § 157 aufgehoben am 10. März 2010.
-bis
-§ 157 eingefügt am 10. März 2010.
+§ 157bis eingefügt am 10. März 2010.
 Titel a aufgehoben am 24. August 2010.
 § 158 Fassung vom 24. August 2010.
 
@@ -3540,10 +3086,7 @@ Titel a aufgehoben am 24. August 2010.
 
 615.11
 Franken
-1
-
-§ 159. )
-1
+§ 159.1)
 Entscheidgebühr, bei einem Streitwert von
 bis 30'000 Franken
 200-4'000
@@ -3567,29 +3110,18 @@ Kann der Streitwert nicht beziffert werden, beträgt die Entscheidgebühr
 Endet das Verfahren ohne Sachurteil oder ist keine schriftliche Urteilsbegründung erforderlich, so kann die Gebühr reduziert werden bis auf das
 Mass, das dem Aufwand entspricht, der bei Verfahrensbeendigung aufgelaufen ist. Die in Absatz 1 genannten Minimalgebühren dürfen in der
 Regel nicht unterschritten werden.
-2
+1
 
-b) ... )
-3
-
-1. ... )
-4
-
-§ 160. ... )
-5
-
-2. ... )
-6
-
-§ 161. ... )
-7
-
-c) ... )
-8
-
-§§ 162.–163. ... )
+b) ...2)
+1. ...3)
+§ 160. ...4)
+2. ...5)
+§ 161. ...6)
+c) ...7)
+§§ 162.–163. ...8)
 
 ________________
+
 1
 
 )
@@ -3623,40 +3155,26 @@ Titel c aufgehoben am 24. August 2010.
 C. Strafsachen
 Franken
 a) Staatsgebühren
-1
-
-2
-
-§ 164. ) Urteile, Beschlüsse, Vergleiche, Verfügungen )
+§ 164.1) Urteile, Beschlüsse, Vergleiche, Verfügungen2)
 a) Staatsanwalt, Untersuchungsbeamter und Einzelrichter
 1. Strafbefehle und Einstellungsverfügungen
-3
-2. Prozesse und andere Verrichtungen )
-4
-b) Amtsgericht )
-5
-c) Obergericht )
-6
-d) ... )
+2. Prozesse und andere Verrichtungen3)
+b) Amtsgericht4)
+c) Obergericht5)
+d) ...6)
 e) Haftrichter
 1. Entscheide in Haftsachen
-2. Andere ihm von der Gesetzgebung übertragene Ent7
-scheide )
+2. Andere ihm von der Gesetzgebung übertragene Entscheide7)
 f) Jugendrechtspflege
-1. Jugendanwaltschaft: Strafbefehle, Verfügungen, Ent8
-scheide, Berichte, Vollzug von Massnahmen )
-9
-2. Jugendgerichtspräsident )
-10
-3. Jugendgericht )
-11
-4. ... )
+1. Jugendanwaltschaft: Strafbefehle, Verfügungen, Entscheide, Berichte, Vollzug von Massnahmen8)
+2. Jugendgerichtspräsident9)
+3. Jugendgericht10)
+4. ...11)
 b) Kosten der Untersuchungshaft
-12
-
-§ 165. ... )
+§ 165. ...12)
 
 ________________
+
 1
 
 )
@@ -3674,16 +3192,6 @@ ________________
 )
 9
 )
-10
-)
-11
-)
-12
-)
-2
-3
-
-42
 
 § 164 Fassung vom 30. Juni 1998.
 § 164 Einleitungssatz Fassung vom 6. Juli 2005.
@@ -3694,9 +3202,16 @@ ________________
 § 164 Buchstabe e Fassung vom 6. Juli 2005.
 § 164 Buchstabe f Ziffer 1 Fassung vom 10. März 2010.
 § 164 Buchstabe f Ziffer 2 Fassung vom 6. Juli 2005.
-§ 164 Buchstabe f Ziffer 3 Fassung vom 6. Juli 2005.
-§ 164 Buchstabe f Ziffer 4 aufgehoben am 6. Juli 2005.
-§ 165 aufgehoben am 10. März 2010.
+10
+) § 164 Buchstabe f Ziffer 3 Fassung vom 6. Juli 2005.
+11
+) § 164 Buchstabe f Ziffer 4 aufgehoben am 6. Juli 2005.
+12
+) § 165 aufgehoben am 10. März 2010.
+2
+3
+
+42
 
 50-15'000
 80-50'000
@@ -3714,45 +3229,34 @@ ________________
 D. Verwaltungsgerichtssachen
 Franken
 a) Verwaltungsgericht
+§ 166.1)
 1
-
-§ 166. )
-Verfahren nach §§ 48 und 49 des Gesetzes über die Ge2
-richtsorganisation vom 13. März 1977 )
+Verfahren nach §§ 48 und 49 des Gesetzes über die Gerichtsorganisation vom 13. März 19772)
 2
 Übrige Verfahren
-1
 
 50-15'000
 30-10'000
 
 b) Versicherungsgericht
-3
-
-§ 167. )
+§ 167.3)
 Spruchgebühr in Fällen leichtsinniger oder mutwilliger Beschwerde- und Prozessführung
 
 50-600
 
 c) Kantonale Schätzungskommission
-4
-
-§ 168. )
+§ 168.4)
+1
 Verfahren vor dem Präsidenten
 2
-5
-Verfahren vor der Gesamtkommission )
-1
+Verfahren vor der Gesamtkommission5)
 
 50-1'500
 50-6'000
 
 d) Kantonales Steuergericht
-6
-
-§ 169. )
-7
-a) Grundgebühr )
+§ 169.6)
+a) Grundgebühr7)
 b) Zuschläge:
 1. Staatssteuerrekurse
 - Einkommen und Ertrag: 1% des streitigen Einkommens/Ertrags
@@ -3762,6 +3266,7 @@ Vermögens/Kapitals
 50-500
 
 ________________
+
 1
 
 )
@@ -3789,49 +3294,32 @@ Festlegung der Maximalgebühr am 4. Dezember 1991; GS 92, 267.
 43
 
 615.11
-Franken
-50–1'500
-
-1
-
-2. Gemeindesteuerrekurse )
+2. Gemeindesteuerrekurse1)
 3. Beschwerden betreffend direkte Bundessteuer
 - wenn nur die Bundessteuertaxation umstritten ist:
 1/3 der Gebühr nach Ziffer 1;
 - bei gleichzeitiger Beurteilung der Staatssteuerveranlagung: 10% der Gebühr nach Ziffer 1.
 4. Militärpflichtersatz, Verrechnungssteuer sowie Nebensteuern und Gebühren nach § 56 Absatz 1 litera b
-2
-GO ): 5% des Abgabebetrages.
+GO2): 5% des Abgabebetrages.
 5. Beschwerden gegen die Katasterschätzung: 2 Promille
 des streitigen Schätzungsbetrages.
 c) In besonderen Fällen, wie bei Steuerhoheitsstreitigkeiten,
 Zwischenveranlagungen, Anwendung von § 58 Absatz 3
 des Gesetzes über die Staats- und Gemeindesteuern vom
-3
-1. Dezember 1985 (StG) ), Steueraufschub, Verfahrensund Bezugsfragen, kann auf den Zuschlag verzichtet
-werden.
-4
-d) Die Gerichtsgebühr beträgt maximal 15’000 Franken. )
-5
+1. Dezember 1985 (StG)3), Steueraufschub, Verfahrensund Bezugsfragen, kann auf den Zuschlag verzichtet werden.
+d) Die Gerichtsgebühr beträgt maximal 15’000 Franken.4)
 
-e)- f)... )
-bis
+Franken
+50–1'500
 
-ter 6
-
-§§ 169 –169
-
-)
-7
-
-g) Schiedsgericht in der Kranken- und Unfallversicherung )
-quater 8
-
-§ 169
-.)
+e)- f)...5)
+§§ 169bis–169ter 6)
+g) Schiedsgericht in der Kranken- und Unfallversicherung7)
+§ 169quater .8)
 Vermittlungsvorschläge oder Schiedssprüche des Schiedsgerichtes in der Kranken- und Unfallversicherung
 
 ________________
+
 1
 
 )
@@ -3857,13 +3345,9 @@ BGS 125.12.
 BGS 614.11.
 § 169 litera d Fassung vom 4. Dezember 1991; GS 92, 267.
 Titel aufgehoben am 6. Juli 2005.
-bis
-ter
-§§ 169 –169 aufgehoben am 6. Juli 2005.
+§§ 169bis–169ter aufgehoben am 6. Juli 2005.
 Titel Fassung vom 6. Juli 2005.
-quater
-§ 169
-Fassung vom 6. Juli 2005.
+§ 169quater Fassung vom 6. Juli 2005.
 
 500-10'000
 
@@ -3871,27 +3355,22 @@ Fassung vom 6. Juli 2005.
 IV. Weitere Gebühren
 A. Friedensrichter
 Franken
+§ 170.1)
 1
-
-§ 170. )
 Die Friedensrichter beziehen folgende Gebühren:
 a) Partei- oder Zeugenvorladung
-2
-b) Verhandlung )
+b) Verhandlung2)
 1. bei einer Verhandlungsdauer bis eine halbe Stunde
 2. bei einer längeren Verhandlungsdauer
-3
-c) Protokollierung eines Urteils oder eines Vergleichs )
-d) Erlass eines Strafbefehls oder einer Einstellungsverfü4
-gung )
+c) Protokollierung eines Urteils oder eines Vergleichs3)
+d) Erlass eines Strafbefehls oder einer Einstellungsverfügung4)
 e) Durchführung einer Steigerung von andern Gegenständen als Grundstücken, Vieh und Handelsware und Mitwirkung beim Verkauf von Waren, pro Stunde
-f) Anzeige an den Verkäufer oder an eine Partei nach Arti5
-kel 204 Absatz 3, 427 und 445 OR )
+f) Anzeige an den Verkäufer oder an eine Partei nach Artikel 204 Absatz 3, 427 und 445 OR5)
 g) Bescheinigungen, Abschriften und Auszüge, pro Seite
 2
 Neben den Gebühren nach Absatz 1 können sie den Ersatz
-der Auslagen für die Zustellung (Gebühr des Weibels und Porti) verlangen.
-1
+der Auslagen für die Zustellung (Gebühr des Weibels und
+Porti) verlangen.
 
 5
 12
@@ -3902,20 +3381,17 @@ der Auslagen für die Zustellung (Gebühr des Weibels und Porti) verlangen.
 10
 5
 
-6
-
-§ 171. )
+§ 171.6)
 Die Friedensrichter sind berechtigt, von der Klagepartei für die Friedensrichterkosten Kostenvorschuss zu verlangen.
-7
-
-§ 172. )
+§ 172.7)
+1
 Der Vollzug von Bussen und Kosten der Friedensrichter ist Sache der
 Einwohnergemeinden.
 2
 Diese bestimmen die zuständige Vollzugsbehörde.
-1
 
 ________________
+
 1
 
 )
@@ -3945,30 +3421,22 @@ SR 220.
 615.11
 B. Zeugen, Sachverständige, Liquidatoren, Übersetzer,
 Parteien
-1
-
-§ 173. )
+§ 173.1)
 1
 Zeugen erhalten ein Zeugengeld von 20 Franken.
 2
-Das Zeugengeld kann verweigert werden, wenn der Zeuge seine Zeug2
-nispflicht mangelhaft erfüllt. )
-3
-
-§ 174. )
-1
+Das Zeugengeld kann verweigert werden, wenn der Zeuge seine Zeugnispflicht mangelhaft erfüllt.2)
+§ 174.3)
 Die Entschädigung für Sachverständige, Liquidatoren und Übersetzer
-bestimmt nach deren Anhören der Richter, Staatsanwalt oder Untersu4
-chungsbeamte. )
+bestimmt nach deren Anhören der Richter, Staatsanwalt oder Untersuchungsbeamte.4)
 2
 Bei schriftlicher Erledigung des Auftrages haben sie für Aufwand und
 Auslagen Rechnung zu stellen. Die Rechnung ist vom Richter, Staatsanwalt
 oder Untersuchungsbeamten zu genehmigen. Übetriebene Forderungen
-5
-sind zu ermässigen. )
-6
+sind zu ermässigen.5)
+1
 
-§ 175. )
+§ 175.6)
 Zeugen, Auskunftspersonen, Sachverständigen, Liquidatoren und Übersetzern werden Verdienstausfälle, Reiseauslagen und andere Auslagen, die
 durch die Teilnahme an der Gerichtsverhandlung entstanden sind, ersetzt.
 2
@@ -3980,15 +3448,11 @@ entschädigen. Wird das Auto benützt, kann die für das Staatspersonal
 geltende Kilometerentschädigung ausgerichtet werden.
 1
 
-7
+§ 176. ...7)
 
-§ 176. ... )
-
-C. Verteidiger- 8und Parteientschädigungen im
-Strafverfahren )
-9
-
-§ 177. )
+C. Verteidiger- und Parteientschädigungen im
+Strafverfahren8)
+§ 177.9)
 1
 Der Richter setzt die Entschädigung der privat bestellten Verteidiger und
 der Rechtsbeistände von Privatklägern oder Dritten sowie der amtlichen
@@ -3996,6 +3460,7 @@ Verteidiger und unentgeltlichen Rechtsbeistände nach dem Aufwand fest,
 welcher für eine sorgfältige und pflichtgemässe Vertretung erforderlich
 ist. Er gibt den Parteien vor dem Entscheid Gelegenheit zur Einreichung
 ________________
+
 1
 
 )
@@ -4042,16 +3507,11 @@ Verteidiger und unentgeltlichen Rechtsbeistände sowie für die Ausfallhaftung d
 Die Stundenansätze beruhen auf dem Teuerungsstand vom 30. September 2006. Sie werden jeweils der Teuerung angepasst, wenn diese im Vergleich zur aktuellen Festsetzung 5 % beträgt. Die Gerichtsverwaltungskommission legt die neuen Stundenansätze durch Weisung fest.
 5
 Die Vergütung für Fotokopien beträgt 50 Rappen pro Stück. Für die Reiseauslagen gilt § 175 Absatz 3.
-1
-
-§ 178. ... )
+§ 178. ...1)
 
 D. Parteientschädigungen und Entschädigungen der
-2
-unentgeltlichen Rechtsbeistände in Zivilverfahren )
-3
-
-§ 179. )
+unentgeltlichen Rechtsbeistände in Zivilverfahren2)
+§ 179.3)
 1
 Der Richter setzt die Kosten der berufsmässigen Vertretung und die Entschädigung der unentgeltlichen Rechtsbeistände nach dem Aufwand fest,
 welcher für eine sorgfältige und pflichtgemässe Vertretung erforderlich
@@ -4063,16 +3523,16 @@ Der Stundenansatz für die Bestimmung der Kosten der berufsmässigen
 Vertretung beträgt 230-330 Franken zuzüglich Mehrwertsteuer, soweit sie
 durch Anwälte wahrgenommen wird. § 3 ist analog anwendbar.
 3
-Der Stundenansatz für die Bestimmung der Entschädigung der unentgeltlichen Rechtsbeistände sowie für die Ausfallhaftung des Staates beträgt 180 Franken zuzüglich Mehrwertsteuer.
+Der Stundenansatz für die Bestimmung der Entschädigung der unentgeltlichen Rechtsbeistände sowie für die Ausfallhaftung des Staates beträgt
+180 Franken zuzüglich Mehrwertsteuer.
 4
 Die Stundenansätze beruhen auf dem Teuerungsstand vom 30. September 2006. Sie werden jeweils der Teuerung angepasst, wenn diese im Vergleich zur aktuellen Festsetzung 5 % beträgt. Die Gerichtsverwaltungskommission legt die neuen Stundenansätze durch Weisung fest.
 5
 Die Vergütung für Fotokopien beträgt 50 Rappen pro Stück. Für die Reiseauslagen gilt § 175 Absatz 3.
-4
-
-§ 180. ... )
+§ 180. ...4)
 
 ________________
+
 1
 
 )
@@ -4091,25 +3551,15 @@ Titel D Fassung vom 24. August 2010.
 47
 
 615.11
-bis
-
-D . Parteientschädigungen und Entschädigungen der
+Dbis. Parteientschädigungen und Entschädigungen der
 unentgeltlichen Rechtsbeistände in Verwaltungsgerichtsverfahren
-1
-
-§ 181. )
+§ 181.1)
 Im Verwaltungsgerichtsverfahren ist § 179 sinngemäss anwendbar.
-2
-
-§§ 182.–188. ... )
-3
-
-§ 189. ... )
+§§ 182.–188. ...2)
+§ 189. ...3)
 
 E. Entschädigung der Inventurbeamten
-4
-
-§ 190. )
+§ 190.4)
 1
 Für die Siegelung von Nachlassgegenständen, die Aufnahme eines Inventars, die Ausstellung einer Vermögenslosigkeitsbescheinigung, die Durchführung einer Schätzung und die Teilnahme an einer Inventarsverhandlung erhalten die Inventurbeamten eine Stundenentschädigung, die vom
 Regierungsrat festgesetzt wird.
@@ -4121,13 +3571,13 @@ Die Entschädigung für die Ausstellung einer Vermögenslosigkeitsbescheinigung 
 
 F. Erbschaftsverwalter
 § 191.
-Die Entschädigungen der Erbschaftsverwalter werden auf Antrag des
-zuständigen Amtschreibers vom Regierungsrat festgesetzt.
+Die Entschädigungen der Erbschaftsverwalter werden auf Antrag des zuständigen Amtschreibers vom Regierungsrat festgesetzt.
 § 192.
 Die Gebühren für den Vertreter der Erbengemeinschaft bestimmt nach
 dessen Anhören der zuständige Amtschreiber.
 
 ________________
+
 1
 
 )
@@ -4151,22 +3601,16 @@ G. Weibel usw.
 Die Entschädigungen für die Weibel, die Bezirksschätzungskommission
 und die Kantonale Schätzungskommission werden vom Regierungrat in
 Anwendung von § 45 des Gesetzes über das Staatspersonal vom 7. Juni
-1
-1941 ) festgelegt.
-2
+19411) festgelegt.
 
-H. Aufsichtsbehörde für Schuldbetreibung und Konkurs )
-bis 3
-
-§ 193 . )
+H. Aufsichtsbehörde für Schuldbetreibung und Konkurs2)
+§ 193bis.3)
 Die Spruchgebühr bei böswilliger oder mutwilliger Beschwerdeführung
 beträgt 100–3000 Franken.
 
 I. Anwaltskammer
 Franken
-ter 4
-
-§ 193 . )
+§ 193ter.4)
 Die Anwaltskammer erhebt folgende Gebühren:
 a) Eintragung und Löschung im kantonalen Anwaltsregister
 oder in einer gesetzlich vorgesehenen Liste
@@ -4176,6 +3620,7 @@ b) andere Entscheide
 100-10'000
 
 ________________
+
 1
 
 )
@@ -4188,10 +3633,8 @@ ________________
 
 BGS 126.1.
 Titel eingefügt am 3. April 1996.
-bis
-§ 193 eingefügt am 3. April 1996.
-ter
-§ 193 eingefügt am 10. Mai 2000.
+§ 193bis eingefügt am 3. April 1996.
+§ 193ter eingefügt am 10. Mai 2000.
 
 49
 
@@ -4203,37 +3646,28 @@ an diesem Datum hängigen Geschäfte anzuwenden.
 § 195.
 Auf diesen Zeitpunkt treten alle diesem Gebührentarif widersprechenden
 Bestimmungen ausser Kraft, insbesondere:
-1
-a) der Gebührentarif vom 20. April 1971 );
+a) der Gebührentarif vom 20. April 19711);
 b) § 72 der Vollzugsverordnung vom 18. Dezember 1970 zum Gesetz über
-2
-die direkte Staats- und Gemeindesteuer );
+die direkte Staats- und Gemeindesteuer2);
 c) der Regierungsratsbeschluss vom 22. Februar 1978 über die Gebühren
-3
-für die Durchführung von Wirteprüfungen );
-d) § 29 der Vollzugsverordnung über den Handel mit Waffen und Muniti4
-on, das Waffentragen und den Waffenbesitz vom 6. November 1970 );
+für die Durchführung von Wirteprüfungen3);
+d) § 29 der Vollzugsverordnung über den Handel mit Waffen und Munition, das Waffentragen und den Waffenbesitz vom 6. November 19704);
 e) Ziffer 6 des Regierungsratsbeschlusses vom 11. Dezember 1947 über
-5
-den Touristenverkehr im schweizerischen-französischen Grenzgebiet );
-f) § 5 der Verordnung vom 30. Januar 1951 über die Einführung des Bun6
-desgesetzes über die Luftfahrt );
+den Touristenverkehr im schweizerischen-französischen Grenzgebiet5);
+f) § 5 der Verordnung vom 30. Januar 1951 über die Einführung des Bundesgesetzes über die Luftfahrt6);
 g) § 12 Absatz 2 der Verordnung vom 21. Juli 1925 betreffend Vollzug des
-7
-Bundesgesetzes über die Nutzbarmachung der Wasserkräfte );
+Bundesgesetzes über die Nutzbarmachung der Wasserkräfte7);
 h) der Regierungsratsbeschluss vom 16. Juli 1976 über die Zuständigkeit
 zur Behandlung der Gesuche um Erlass oder Stundung von Gebühren
-8
-und Auslagen );
+und Auslagen8);
 i) § 4 Ziffer 4 litera f des kantonalen Gebührentarifs zum Bundesgesetz
 über Aufenthalt und Niederlassung der Ausländer vom 25. Februar
-9
-1976 );
+19769);
 k) der 4. Satz von Absatz 2 des Regierungsratsbeschlusses vom 28. Juli
-1970 über die Ausstellung der Grenzkarten für den kleinen Grenz10
-verkehr mit der Bundesrepublik Deutschland ).
+1970 über die Ausstellung der Grenzkarten für den kleinen Grenzverkehr mit der Bundesrepublik Deutschland10).
 
 ________________
+
 1
 
 )
@@ -4251,12 +3685,6 @@ ________________
 )
 9
 )
-10
-)
-2
-3
-
-50
 
 GS 85, 511.
 GS 85, 313.
@@ -4267,14 +3695,18 @@ GS 78, 156.
 GS 70, 101.
 GS 87, 87.
 GS 87, 36.
-GS 85, 174.
+10
+) GS 85, 174.
+2
+3
+
+50
 
 615.11
-1
-
-Inkrafttreten am 13. Dezember 1979. )
+Inkrafttreten am 13. Dezember 1979.1)
 
 ________________
+
 1
 
 )
@@ -4331,6 +3763,7 @@ Inkrafttreten der Änderungen vom:
 - 10. März 2010 am 1. Januar 2011;
 - 24. August 2010 am 1. Januar 2011;
 - 28. September 2010 am 1. Januar 2011;
-- 10. November 2010 am 1. April 2011 (§ 103).
+- 10. November 2010 am 1. April 2011 (§ 103) und übrige Bestimmungen am
+1. September 2011.
 
 51
