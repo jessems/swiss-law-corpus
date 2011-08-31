@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.415.7"
 title: "Rahmenverordnung für die Double Degree Master-Studiengänge der Rechtswissenschaftlichen Fakultät der Universität Zürich und der ausländischen Partnerfakultäten"
 lang: "de"
-version: "2009-11-01"
-source: "https://www.lexfind.ch/tolv/132855/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/132857/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23667"
 format: "pdf"
 ---
@@ -26,8 +26,7 @@ Zürich (Rechtswissenschaftliche Fakultät) und der ausländischen Partnerfakult
 § 2. Die mit den Partnerfakultäten gemeinsam durchgeführten Zielsetzung
 Double Degree Master-Studiengänge bieten den Studierenden die
 Möglichkeit, ihre Kenntnisse der schweizerischen Rechtsordnung, der
-Rechtsordnung des Landes der jeweiligen Partnerfakultät und des
-internationalen Rechts zu erweitern und zu vertiefen.
+Rechtsordnung des Landes der jeweiligen Partnerfakultät und des internationalen Rechts zu erweitern und zu vertiefen.
 § 3. 1 Die Rechtswissenschaftliche Fakultät und die Partnerfakul- Akademische
 tät verleihen für einen erfolgreich absolvierten Double Degree Master- Grade
 Studiengang den akademischen Grad «Master of Law UZH (MLaw
@@ -40,7 +39,7 @@ jeweiligen Partnerfakultät gemäss Anhang.
 in einem Anhang geregelt.
 3 Beim Abschluss neuer Vereinbarungen trägt die Rechtswissenschaftliche Fakultät der Rahmenverordnung Rechnung.
 
-1. 1. 10 - 67
+1. 10. 11 - 74
 
 1
 
@@ -63,18 +62,17 @@ B. Organisation und Koordination
 Durchführung
 und Aufsicht
 
-§ 6. Jede der beteiligten Fakultäten entscheidet selbstständig
-über die Durchführung des Studienprogramms an ihrer Universität
-und übt die Aufsicht aus.
+§ 6. Jede der beteiligten Fakultäten entscheidet selbstständig über
+die Durchführung des Studienprogramms an ihrer Universität und übt
+die Aufsicht aus.
 
 Gemeinsamer
 Ausschuss
 
 § 7. 1 Für jeden Double Degree Master-Studiengang setzen die
 Rechtswissenschaftliche Fakultät und die jeweilige Partnerfakultät
-einen gemeinsamen Ausschuss mit mindestens zwei Vertreterinnen
-oder Vertretern je Fakultät ein. Der Vorsitz wird nach Absprache
-abwechselnd von der Rechtswissenschaftlichen Fakultät und der Partnerfakultät geführt.
+einen gemeinsamen Ausschuss mit mindestens zwei Vertreterinnen oder
+Vertretern je Fakultät ein. Der Vorsitz wird nach Absprache abwechselnd von der Rechtswissenschaftlichen Fakultät und der Partnerfakultät geführt.
 2 Der gemeinsame Ausschuss ist für die Koordination des Double
 Degree Master-Studiengangs zuständig. Er befasst sich zudem mit Fragen, die nicht in die ausschliessliche Zuständigkeit einer der beiden
 Fakultäten fallen und die nicht einem anderen Organ übertragen sind.
@@ -83,15 +81,15 @@ Ausschuss der
 Rechtswissenschaftlichen
 Fakultät
 
-§ 8. 1 Die Zürcher Vertreterinnen oder Vertreter im gemeinsamen Ausschuss bilden den Ausschuss der Rechtswissenschaftlichen
-Fakultät.
+§ 8. 1 Die Zürcher Vertreterinnen oder Vertreter im gemeinsamen
+Ausschuss bilden den Ausschuss der Rechtswissenschaftlichen Fakultät.
 2 Er nimmt insbesondere folgende Aufgaben wahr:
 – Mitwirkung bei der Beaufsichtigung der Double Degree MasterStudiengänge,
 – regelmässige Information der Fakultätsversammlung über die
 durchgeführten Aktivitäten,
 – Regelung der Qualitätssicherung und der Evaluation der Double
 Degree Master-Studiengänge zuhanden der Fakultätsversammlung,
-– Entscheid über die Zulassung zu den Double Degree MasterStudiengängen.
+– Entscheid über die Zulassung zu den Double Degree Master-Studiengängen.
 
 2
 
@@ -106,9 +104,9 @@ stützt den Ausschuss der Rechtswissenschaftlichen Fakultät bei seinen
 Aufgaben.
 
 C. Immatrikulation und Zulassung
-§ 10. 1 Die Teilnahme an einem Double Degree Master-Studien- Immatrikulation
-gang setzt die Immatrikulation entweder an der Universität Zürich und Studiengebühren
-oder an der jeweiligen Partneruniversität als Heimfakultät voraus.
+§ 10. 1 Die Teilnahme an einem Double Degree Master-Studien- Immatrikulagang setzt die Immatrikulation entweder an der Universität Zürich tion und
+Studienoder an der jeweiligen Partneruniversität als Heimfakultät voraus.
+gebühren
 2 Für die Dauer des Studienprogramms an der anderen Fakultät
 sind die Studierenden in der Regel an beiden Universitäten immatrikuliert.
 3 Das Einschreibeverfahren an der Universität Zürich richtet sich
@@ -116,19 +114,17 @@ nach der Verordnung über die Zulassung zum Studium an der Universität Zürich2
 4 Die Festsetzung der Studiengebühren richtet sich nach der jeweiligen Vereinbarung mit der Partnerfakultät. Vorbehaltlich abweichender Regelungen bezahlen Studierende der Partnerfakultät bei der Immatrikulation an der Universität Zürich die von der Universität Zürich
 festgelegten Studiengebühren für Studierende aus dem Ausland.
 § 11. 1 Zugelassen werden Studierende, welche in einem Master- Zulassung zu
-Studiengang der Rechtswissenschaftlichen Fakultät eingeschrieben einem Double
-Degree Mastersind oder die Voraussetzungen für die Einschreibung erfüllen.
+Studiengang der Rechtswissenschaftlichen Fakultät eingeschrieben sind einem Double
+Degree Masteroder die Voraussetzungen für die Einschreibung erfüllen.
 Studiengang
-2 Die Zulassung von Studierenden einer ausländischen Universität an der Rechtskann in Ausnahmefällen unter Berücksichtigung von § 37 Abs. 3 der wissenschaftlichen Fakultät
-Verordnung über die Zulassung zum Studium an der Universität
-Zürich2 ohne Bachelordiplom erfolgen, wenn die Vorbildung inhaltlich
-gleichwertig ist und das Bachelordiplom an der Universität, an welcher
-es erworben wird, zum Masterstudium berechtigen würde. Das Masterdiplom der Rechtswissenschaftlichen Fakultät kann nur verliehen
-werden, wenn vorgängig das Bachelordiplom erworben wurde.
+2 Die Zulassung von Studierenden einer ausländischen Universität an der Rechtskann in Ausnahmefällen unter Berücksichtigung von § 37 Abs. 3 der Ver- wissenschaftlichen Fakultät
+ordnung über die Zulassung zum Studium an der Universität Zürich2
+ohne Bachelordiplom erfolgen, wenn die Vorbildung inhaltlich gleichwertig ist und das Bachelordiplom an der Universität, an welcher es
+erworben wird, zum Masterstudium berechtigen würde. Das Masterdiplom der Rechtswissenschaftlichen Fakultät kann nur verliehen werden, wenn vorgängig das Bachelordiplom erworben wurde.
 3 Am Bewerbungsverfahren kann auch teilnehmen, wer im Zeitpunkt der Bewerbung noch nicht im Besitz des Bachelordiploms ist. Es
 müssen Leistungsnachweise im Umfang von mindestens 120 Kreditpunkten vorliegen. Die Zulassung erfolgt provisorisch, bis das Bachelordiplom erworben wird. Das Masterdiplom kann nur verliehen werden, wenn vorgängig das Bachelordiplom erworben wurde.
 
-1. 1. 10 - 67
+1. 10. 11 - 74
 
 3
 
@@ -173,8 +169,8 @@ Studienprogramm der
 Rechtswissenschaftlichen
 Fakultät
 
-§ 15. 1 Das Studienprogramm der Rechtswissenschaftlichen Fakultät setzt sich aus den Modulen der Master-Studiengänge der Rechtswissenschaftlichen Fakultät gemäss Studienordnung Master of Law
-der Rechtswissenschaftlichen Fakultät der Universität Zürich zusammen.
+§ 15. 1 Das Studienprogramm der Rechtswissenschaftlichen Fakultät setzt sich aus den Modulen der Master-Studiengänge der Rechtswissenschaftlichen Fakultät gemäss Studienordnung Master of Law der
+Rechtswissenschaftlichen Fakultät der Universität Zürich zusammen.
 2 Das Lehrangebot der Rechtswissenschaftlichen Fakultät ist auf
 den Studienbeginn im Herbstsemester ausgerichtet.
 
@@ -211,16 +207,14 @@ und Diplome
 E. Wechsel des Studiengangs und Abbruch
 § 21. 1 Ein Wechsel von einem Master-Studiengang der Rechts- Wechsel von
 wissenschaftlichen Fakultät in einen Double Degree Master-Studien- einem Masterder
-gang ist möglich, wenn die bisher absolvierten Module einem er- Studiengang
-Rechtswissenfolgreichen Abschluss des Double Degree Master-Studiengangs nicht schaftlichen
-Fakultät in einen
-entgegenstehen.
-2 Die an der Rechtswissenschaftlichen Fakultät bisher erbrachten Double Degree
-Master-StudienLeistungen werden unter Berücksichtigung von §§ 18 und 19 an den gang
+gang ist möglich, wenn die bisher absolvierten Module einem erfolg- Studiengang
+Rechtswissenreichen Abschluss des Double Degree Master-Studiengangs nicht schaftlichen
+Fakultät in eientgegenstehen.
+2 Die an der Rechtswissenschaftlichen Fakultät bisher erbrachten nen Double Degree Master-StuLeistungen werden unter Berücksichtigung von §§ 18 und 19 an den diengang
 Studienabschluss des Master-Studiengangs der Rechtswissenschaftlichen Fakultät im Rahmen des Double Degree Master-Studiengangs
 angerechnet.
 
-1. 1. 10 - 67
+1. 10. 11 - 74
 
 5
 
@@ -263,7 +257,9 @@ welcher der zu beurteilende Leistungsnachweis erbracht wurde.
 2 Das Rechtsmittelverfahren bezüglich an der Rechtswissenschaftlichen Fakultät erbrachter Studienleistungen sowie jenes bezüglich der
 Anrechnung von an einer Partnerfakultät erbrachten Studienleistungen richten sich nach §§ 47–49 der Rahmenordnung für das Studium in
 den Bachelor- und Master-Studiengängen an der Rechtswissenschaftlichen Fakultät der Universität Zürich3.
-3 Die übrigen Rechtsmittelverfahren gestützt auf diese Rahmenverordnung, insbesondere bezüglich der Zulassung zum Double Degree Master-Studiengang, richten sich nach den Bestimmungen derjenigen Fakultät, welche die Verfügung erlassen hat.
+3 Die übrigen Rechtsmittelverfahren gestützt auf diese Rahmenverordnung, insbesondere bezüglich der Zulassung zum Double Degree
+Master-Studiengang, richten sich nach den Bestimmungen derjenigen
+Fakultät, welche die Verfügung erlassen hat.
 
 6
 
@@ -281,9 +277,10 @@ LS 415.31.
 3 LS 415.415.1.
 4 Eingefügt durch URB vom 21. September 2009 (OS 64, 625). In Kraft seit
 1. November 2009.
+5 Eingefügt durch URB vom 22. August 2011 (OS 66, 533). In Kraft seit 1. September 2011.
 2
 
-1. 1. 10 - 67
+1. 10. 11 - 74
 
 7
 
@@ -299,8 +296,8 @@ Law School des King’s College London
 der Universität Zürich
 Die Law School des King’s College London führt als Partnerfakultät gemäss § 1 dieser Rahmenverordnung einen Double Degree Master-Studiengang mit der Rechtswissenschaftlichen Fakultät der Universität Zürich durch.
 2. Vereinbarung
-Die Rechtswissenschaftliche Fakultät der Universität Zürich hat
-mit der Partnerfakultät Law School des King’s College London folgende
+Die Rechtswissenschaftliche Fakultät der Universität Zürich hat mit
+der Partnerfakultät Law School des King’s College London folgende
 Vereinbarung gemäss § 4 Abs. 1 über die Zusammenarbeit geschlossen:
 Vereinbarung über die Zusammenarbeit zwischen der Rechtswissenschaftlichen Fakultät der Universität Zürich und der Law
 School des King’s College London vom 14. Dezember 2005.
@@ -316,8 +313,7 @@ Double Degree Master-Studiengänge – Rahmenverordnung
 Anhang 2
 (§ 1; § 4 Abs. 1 und 2)
 
-Faculteit der Rechtsgeleerdheid van de Universiteit
-Maastricht
+Faculteit der Rechtsgeleerdheid van de Universiteit Maastricht
 1. Partnerfakultät der Rechtswissenschaftlichen Fakultät
 der Universität Zürich
 Die Faculteit der Rechtsgeleerdheid van de Universiteit Maastricht
@@ -334,7 +330,7 @@ vom 12. Oktober 2007.
 3. Besondere Regelungen
 Für den Double Degree Master-Studiengang bestehen keine besonderen Regelungen gestützt auf § 4 Abs. 2 dieser Rahmenverordnung.
 
-1. 1. 10 - 67
+1. 10. 11 - 74
 
 9
 
@@ -348,9 +344,9 @@ Anhang 3
 Faculty of Law of the University of Hong Kong
 1. Partnerfakultät der Rechtswissenschaftlichen Fakultät
 der Universität Zürich
-Die Faculty of Law of the University of Hong Kong führt als
-Partnerfakultät gemäss § 1 dieser Rahmenverordnung einen Double
-Degree Master-Studiengang mit der Rechtswissenschaftlichen Fakultät der Universität Zürich durch.
+Die Faculty of Law of the University of Hong Kong führt als Partnerfakultät gemäss § 1 dieser Rahmenverordnung einen Double Degree
+Master-Studiengang mit der Rechtswissenschaftlichen Fakultät der
+Universität Zürich durch.
 2. Vereinbarung
 Die Rechtswissenschaftliche Fakultät der Universität Zürich hat
 mit der Partnerfakultät Faculty of Law of the University of Hong Kong
@@ -386,6 +382,35 @@ Faculté de Droit de l’Université vom 23. Februar 2009.
 3. Besondere Regelungen mit der Partnerfakultät
 Für den Double Degree Master-Studiengang bestehen keine besonderen Regelungen gestützt auf § 4 Abs. 2 dieser Rahmenverordnung.
 
-1. 1. 10 - 67
+1. 10. 11 - 74
 
 11
+
+415.415.7
+
+Double Degree Master-Studiengänge – Rahmenverordnung
+
+Anhang 55
+(§ 1; § 4 Abs. 1 und 2)
+
+Berkeley Law School, University of California (USA)
+1. Partnerfakultät der Rechtswissenschaftlichen Fakultät
+der Universität Zürich
+Die Berkeley Law School, University of California, führt als Partnerfakultät gemäss § 1 dieser Rahmenverordnung einen Double Degree
+Master-Studiengang mit der Rechtswissenschaftlichen Fakultät der Universität Zürich durch.
+2. Vereinbarung
+Die Rechtswissenschaftliche Fakultät der Universität Zürich hat
+mit der Partnerfakultät Berkeley Law School, University of California,
+folgende Vereinbarung gemäss § 4 Abs. 1 dieser Rahmenverordnung
+über die Zusammenarbeit geschlossen:
+Agreement on the co-operation between Berkeley Law School
+and the Faculty of Law at the University of Zürich, vom 13. Januar 2011
+3. Besondere Regelungen mit der Partnerfakultät
+Gestützt auf § 4 Abs. 2 dieser Rahmenverordnung gelten folgende
+Bestimmungen in Abweichung der Rahmenverordnung:
+§ 14. Ein Double Degree Master-Studiengang dauert in der Regel
+vier Semester. Es werden zwei Semester des Studienprogramms der
+Rechtswissenschaftlichen Fakultät und zwei 10-wöchige Sommerkurse
+an der Partnerfakultät absolviert.
+
+12
