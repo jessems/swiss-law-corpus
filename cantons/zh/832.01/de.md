@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "832.01"
 title: "Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/832.01-059.html"
+version: "2011-09-01"
+source: "https://zh.odat.ch/cc/832.01-074.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23217"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -80,7 +80,7 @@ Die für das Gesundheitswesen zuständige Direktion überprüft die Voraussetzun
 
 <sup>1</sup> Wohnsitz und Aufenthalt bestimmen sich nach den persönlichen Verhältnissen am 1. Januar des dem Auszahlungsjahr vorangehenden Jahres.
 
-<sup>2</sup> Die wirtschaftlichen Verhältnisse beurteilen sich nach dem für die Ermittlung des Steuersatzes massgebenden steuerbaren Gesamteinkommen und steuerbaren Gesamtvermögen. Die Berechnung erfolgt auf Grund der aktuellsten definitiven Steuerfaktoren, die am 1. Januar des dem Auszahlungsjahr vorausgehenden Jahres im Kanton bekannt sind.
+<sup>2</sup> Die wirtschaftlichen Verhältnisse beurteilen sich nach dem für die Ermittlung des Steuersatzes massgebenden steuerbaren Gesamteinkommen und steuerbaren Gesamtvermögen. Die Berechnung erfolgt aufgrund der aktuellsten definitiven Steuerfaktoren, die am 1. Januar des dem Auszahlungsjahr vorausgehenden Jahres im Kanton bekannt sind.
 
 <sup>3</sup> Weichen die aktuellen wirtschaftlichen Verhältnisse im Auszahlungsjahr massgebend von den definitiven Steuerfaktoren am Stichtag ab oder verändern sich die persönlichen Verhältnisse, kann bei der Gemeinde ein Antrag auf Prämienverbilligung gestellt werden.
 
@@ -126,7 +126,7 @@ Die für das Gesundheitswesen zuständige Direktion überprüft die Voraussetzun
 
 <sup>1</sup> Bei Personen, die der Quellensteuer unterliegen, wird der Quellensteuerbetrag entsprechend dem im ordentlichen Einschätzungsverfahren massgebenden steuerbaren Gesamteinkommen umgerechnet.
 
-<sup>2</sup> Das kantonale Steueramt meldet den Gemeinden jährlich die quellensteuerpflichtigen Personen des Vorjahres. Die Gemeinden ermitteln auf Grund dieser Angaben die Personen, welche die Voraussetzungen zur Prämienverbilligung für das nachfolgende Auszahlungsjahr erfüllen, und melden diese der Sozialversicherungsanstalt.[^4]
+<sup>2</sup> Das kantonale Steueramt meldet den Gemeinden jährlich die quellensteuerpflichtigen Personen des Vorjahres. Die Gemeinden ermitteln aufgrund dieser Angaben die Personen, welche die Voraussetzungen zur Prämienverbilligung für das nachfolgende Auszahlungsjahr erfüllen, und melden diese der Sozialversicherungsanstalt.[^4]
 
 <sup>3</sup> Personen, die der Quellensteuer unterliegen und für die beim Steueramt keine Quellensteuerdaten vorliegen, können bei der Gemeinde im Auszahlungsjahr einen Antrag auf Prämienverbilligung stellen. Die Gemeinde informiert diese Personen über diese Möglichkeit.
 
@@ -139,7 +139,7 @@ Der Regierungsrat bestimmt über die Anspruchsberechtigung von Personen, welche 
 <sup>1</sup> Zum Bezug einer Prämienverbilligung berechtigt sind Personen,
 
 - a. die Wohnsitz in einem Mitgliedstaat der Europäischen Gemeinschaft, in Island oder in Norwegen haben,
-- b. die auf Grund eines zwischenstaatlichen Abkommens in der Schweiz obligatorisch für Krankenpflege versichert sind,
+- b. die aufgrund eines zwischenstaatlichen Abkommens in der Schweiz obligatorisch für Krankenpflege versichert sind,
 - c. deren im In- und Ausland erzieltes Gesamteinkommen sowie deren im In- und Ausland liegendes Gesamtvermögen die vom Regierungsrat nach § 8 Abs. 2 festgesetzten Grenzen nicht überschreiten.
 
 <sup>2</sup> Die Prämien werden um so viel verbilligt, als die Durchschnittsprämie 8% des massgebenden Einkommens übersteigt. Beträge unter Fr. 200 pro Jahr werden nicht ausbezahlt.
@@ -148,9 +148,9 @@ Der Regierungsrat bestimmt über die Anspruchsberechtigung von Personen, welche 
 
 <sup>4</sup> Der Regierungsrat legt die Bemessungsgrundlagen fest und regelt die Durchführung der Prämienverbilligung.
 
-###### § 17[^4] Kantonsbeitrag und Höhe der Prämienverbilligung
+###### § 17 Kantonsbeitrag und Höhe der Prämienverbilligung
 
-<sup>1</sup> Der Regierungsrat legt den Kantonsbeitrag für die Prämienverbilligung fest. Dieser entspricht mindestens dem Bundesbeitrag nach Art. 66 KVG[^9].
+<sup>1</sup> Der Regierungsrat legt den Kantonsbeitrag für die Prämienverbilligung fest. Dieser entspricht mindestens 80% des mutmasslichen Bundesbeitrages nach Art. 66 KVG[^9].[^10]
 
 <sup>2</sup> Der Regierungsrat setzt die Höhe der Prämienverbilligung für Erwachsene, junge Erwachsene in Ausbildung und Kinder fest.
 
@@ -169,7 +169,7 @@ Der Regierungsrat bestimmt über die Anspruchsberechtigung von Personen, welche 
 
 <sup>3</sup> Die Gemeinden stellen sicher, dass die Prämienübernahmen nicht doppelt bezahlt werden. Stehen Prämienzahlungen aus, können sie die Beiträge direkt dem Versicherer zukommen lassen.
 
-<sup>4</sup> Die entsprechenden Aufwendungen gehen zu Lasten des Gesamtbetrages der Prämienverbilligung.
+<sup>4</sup> Die entsprechenden Aufwendungen gehen zulasten des Gesamtbetrages der Prämienverbilligung.
 
 ###### § 19 6. Verfahren – a. Vollzug
 
@@ -185,7 +185,7 @@ Der Regierungsrat bestimmt über die Anspruchsberechtigung von Personen, welche 
 
 ###### § 20 b. Rückforderung
 
-Die Sozialversicherungsanstalt fordert unrechtmässig ausgerichtete Prämienverbilligungen bei den versicherten Personen zurück.
+<sup>1</sup> Die Sozialversicherungsanstalt fordert unrechtmässig ausgerichtete Prämienverbilligungen bei den versicherten Personen zurück.
 
 <sup>2</sup> Die Gemeinden fordern unrechtmässig ausgerichtete oder zweckwidrig verwendete Leistungen nach §§ 14 und 18 zurück und leiten sie dem Kanton weiter.[^3]
 
@@ -217,27 +217,27 @@ Die Sozialversicherungsanstalt erhält für die Durchführung der Prämienverbil
 
 # VII. Rechtspflege
 
-###### § 26[^10] Verwaltungsinternes Verfahren
+###### § 26[^11] Verwaltungsinternes Verfahren
 
-In folgenden Bereichen richtet sich das verwaltungsinterne Verfahren nach dem Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^11]:
+In folgenden Bereichen richtet sich das verwaltungsinterne Verfahren nach dem Bundesgesetz vom 6. Oktober 2000 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)[^12]:
 
 - a. Zuteilung im Sinne von § 4 sowie Prämienverbilligung und Prämienübernahme durch die Gemeinde,
 - b. Prämienverbilligung durch die Sozialversicherungsanstalt,
 - c. Befreiung von der Versicherungspflicht sowie ausserkantonale Hospitalisation durch die für das Gesundheitswesen zuständige Direktion.
 
-###### § 27[^10] Beschwerde
+###### § 27[^11] Beschwerde
 
 Gegen Entscheide im Sinne von § 26 kann beim Sozialversicherungsgericht Beschwerde erhoben werden.
 
-###### § 28[^10] Entzug der aufschiebenden Wirkung
+###### § 28[^11] Entzug der aufschiebenden Wirkung
 
 Rechtsmitteln gegen die Zuteilung im Sinne von § 4 kommt keine aufschiebende Wirkung zu.
 
-###### § 29[^12]
+###### § 29[^13]
 
-###### § 29a[^10] Kosten und Entschädigung
+###### § 29a[^11] Kosten und Entschädigung
 
-Kosten und Entschädigung im Rechtsmittelverfahren von Versicherten richten sich nach Art. 61 lit. a und g ATSG[^11].
+Kosten und Entschädigung im Rechtsmittelverfahren von Versicherten richten sich nach Art. 61 lit. a und g ATSG[^12].
 
 # VIII. Schluss- und Übergangsbestimmungen
 
@@ -249,11 +249,11 @@ Die Bestimmungen über die Prämienverbilligung der Einführungsverordnung zum K
 
 ###### § 31
 
-Das Gesundheitsgesetz vom 4. November 1962 wird wie folgt geändert: . . .[^13]
+Das Gesundheitsgesetz vom 4. November 1962 wird wie folgt geändert: . . .[^14]
 
 ###### § 32
 
-Das Gesetz über das Sozialversicherungsgericht vom 7. März 1993 wird wie folgt geändert: . . .[^13]
+Das Gesetz über das Sozialversicherungsgericht vom 7. März 1993 wird wie folgt geändert: . . .[^14]
 
 # Übergangsbestimmungen zur Änderung vom 8. Januar 2007
 
@@ -270,7 +270,8 @@ Die Zuständigkeit für die Beurteilung der im Zeitpunkt des Inkrafttretens hän
 [^7]: LS 832.1.
 [^8]: SR 142.31 ff.
 [^9]: SR 832.10.
-[^10]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
-[^11]: SR 830.1.
-[^12]: Aufgehoben durch G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
-[^13]: Text siehe OS 55, 442.
+[^10]: Fassung gemäss G vom 17. Januar 2011 (OS 66, 431; ABl 2010, 2259). In Kraft seit 1. September 2011.
+[^11]: Fassung gemäss G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
+[^12]: SR 830.1.
+[^13]: Aufgehoben durch G über die Anpassung des kantonalen Rechts an das Bundesgesetz über den Allgemeinen Teil des Sozialversicherungsrechts vom 8. Januar 2007 (OS 62, 350; ABl 2006, 836). In Kraft seit 1. Januar 2008.
+[^14]: Text siehe OS 55, 442.
