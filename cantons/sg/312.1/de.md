@@ -3,670 +3,557 @@ jurisdiction: "SG"
 number: "312.1"
 title: "Verordnung über die Ausübung von Berufen der Gesundheitspflege"
 lang: "de"
-version: "2008-04-01"
-source: "https://www.lexfind.ch/tolv/80421/de"
+version: "2011-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.1/versions/1449/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16262"
-format: "pdf"
+format: "lexwork"
 ---
 
 312.1
 
-Verordnung
-über die Ausübung von Berufen der Gesundheitspflege
-vom 2. Februar 1982 1
-Landammann und Regierungsrat des Kantons St.Gallen
-erlassen
-in Ausführung von Art. 8 Abs. 2, Art. 42, 46 Abs. 3 und Art. 49 des
-Gesundheitsgesetzes vom 28. Juni 19792
-als Verordnung:
+Verordnung<br>über die Ausübung von Berufen der Gesundheitspflege
 
-I. Geltungsbereich
-Grundsatz
-Art. 1.
-1 Diese Verordnung regelt:
-a) die selbständige Ausübung von Berufen der Gesundheitspflege;
-b) die Berufsbezeichnungen.
-2 Die selbständige Ausübung der medizinischen Berufe richtet sich nach
-besonderen Vorschriften3.
-Abgrenzung
-Art. 2.
-1 Nicht als Ausübung von Berufen der Gesundheitspflege gelten insbesondere:
-a) Gesundheits- und Sportmassage;
-b) Gymnastik mit gesunden Schwangeren und Haltungsturnen;
-c) äussere ungefährliche kosmetische Behandlungen;
-d) Bildung und Schulung körperlich und geistig Behinderter;
-e) Übungsbehandlung von Sprachstörungen;
-f) psychologische Beratung und psychotechnische Beurteilung gesunder
-Personen;
-g) Anfertigen und Anpassen von Hilfsgeräten, die nicht als
-Heilvorrichtungen im Sinn der Heilmittelgesetzgebung4 gelten.
+(VBG)
 
-II. Allgemeine Bestimmungen
-Grundsatz
-Art. 3.
-1
-Der Bewilligungsinhaber hält sich bei der Berufsausübung an die der
-Ausbildung entsprechenden Möglichkeiten und Grenzen.
-2 Er führt die in der Bewilligung genannte Berufsbezeichnung.
-Berufsbezeichnungen
-Art. 4.
-1
-Zulässig sind Berufsbezeichnungen, die im Gesundheitsgesetz 5 oder in
-dieser Verordnung genannt sind.
-2 Unzulässig sind Berufsbezeichnungen, die nur einen Teilbereich eines im
-Gesundheitsgesetz 6 oder in dieser Verordnung genannten Berufes erfassen.
-3 Vorbehalten bleiben Berufsbezeichnungen, die von der Gesetzgebung über
-die Berufsbildung7 zugelassen sind.
-Ausländische Fähigkeitszeugnisse
-Art. 5.
-1 Inhaber ausländischer Fähigkeitszeugnisse, die eine Bewilligung zur
-selbständigen Berufsausübung erlangen wollen, haben dem
-Gesundheitsdepartement zuhanden des Gesundheitsrates ein schriftliches
-Gesuch einzureichen.
-2 Dem Gesuch sind beizufügen:
-a) das Original des dem schweizerischen oder, wo ein kantonaler Ausweis
-genügt, des diesem gleichwertigen ausländischen Fähigkeitszeugnisses;
-b) amtlich beglaubigte Ausbildungs- und Prüfungsprogramme, die über
-Ausbildungsgang und Prüfungsstoff Aufschluss geben;
-c) die Ausweise über die einzelnen Ausbildungsperioden, eine allfällige
-Weiterbildung und die nach Erlangung des Fähigkeitszeugnisses erfolgte
-berufliche Tätigkeit;
+vom 21.06.2011 (Stand 01.09.2011)
 
-d) andere für eine Überprüfung der Gleichwertigkeit des Ausweises
-erforderliche Unterlagen.
-3 Unterlagen, die nicht in einer schweizerischen Landessprache abgefasst
-sind, ist neben dem Urtext eine Übersetzung beizufügen.
+Die Regierung des Kantons St.Gallen
 
-Behandlung von Kranken
-Art. 6.
-1
-Kranke dürfen nur nach ärztlicher Diagnose oder ärztlichen
-Therapievorschriften behandelt werden, soweit diese Verordnung nichts
-anderes bestimmt.
-Abgabe und Anwendung von Heilmitteln 8
-Art. 7.
-1 Abgabe und Anwendung von Heilmitteln 9 bedürfen einer besonderen
-Ermächtigung. Diese wird zusammen mit der Bewilligung für die
-selbständige Berufsausübung erteilt.
-Mitteilungspflicht
-Art. 8.
-1 Eröffnung, Verlegung und Aufgabe des Betriebes oder der Praxis sind dem
-Gesundheitsdepartement mitzuteilen.
-Anwesenheit
-Art. 9.
-1 Der Bewilligungsinhaber ist in der Regel während der Öffnungszeiten des
-Betriebes oder der Praxis anwesend.
-Stellvertretung
-Art. 10.
-1 Eine Stellvertretung kann übernehmen, wer eine Bewilligung zur
-selbständigen Berufsausübung hat.
-Aufzeichnungen
-Art. 11.
-1
-Der Bewilligungsinhaber macht über seine berufliche Tätigkeit
-Aufzeichnungen. Diese enthalten Angaben zur Person des Behandelten sowie
-über Zeitraum und Art der Behandlung.
-2
-Die Aufzeichnungen sind während zehn Jahren aufzubewahren.
-Schweigepflicht
-Art. 12.
-1
-Der Bewilligungsinhaber bewahrt Stillschweigen über Geheimnisse, die ihm
-infolge seines Berufes anvertraut worden sind oder die er bei dessen
-Ausübung wahrgenommen hat.
+erlässt
 
-III. Besondere Bestimmungen für einzelne Berufe
-1. Chiropraktor
-Fähigkeitszeugnis
-Art. 13.
-1
-Als schweizerisches Fähigkeitszeugnis gilt der Ausweis der
-Schweizerischen Sanitätsdirektorenkonferenz über die bestandene
-interkantonale Fachprüfung für Chiropraktoren.
-Befugnisse
-Art. 14.
-1 Der Chiropraktor kann Patienten nach eigener Diagnose behandeln.
-2 Er ist zur Aufnahme von Röntgenbildern befugt.
-Assistenten
-Art. 15.
-1
-Assistenten, die das für die Zulassung zur interkantonalen Fachprüfung für
-Chiropraktoren geforderte Praktikum absolvieren, sind dem Kantonsarzt zu
-melden.
-2
-Sie können für befristete Stellvertretungen zugelassen werden.
+gestützt auf Art. 42 Abs. 2 und Art. 46 Abs. 2 des Gesundheitsgesetzes vom 28. Juni 1979[^1]
 
-1bis. Osteopath10
-Fähigkeitszeugnis
-Art. 15bis.11
-1 Als schweizerisches Fähigkeitszeugnis gilt der Ausweis der
+als Verordnung:[^2]
 
-Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und direktoren über die bestandene interkantonale Fachprüfung für Osteopathen.
+# (1.) I. Allgemeine Bestimmungen
 
-Befugnisse
-Art. 15ter.12
-1 Der Osteopath behandelt nach eigener osteopathischer Diagnose mit Hilfe
-osteopathischer Techniken und Manipulationen Gewebezustände, die sich in
-Einschränkungen der Beweglichkeit und funktionellen Störungen des
-Organismus äussern.
-2
-Er darf keine anderen Interventionen vornehmen, keine Arzneimittel
-verschreiben, abgeben oder verabreichen und keine radiologischen Verfahren
-anwenden.
-3 Er verweist den Patienten an einen Arzt, einen Zahnarzt oder einen
-Chiropraktor, wenn der Zustand eine ärztliche oder chiropraktische
-Untersuchung oder Behandlung erfordert.
+###### Art. 1 Geltungsbereich
 
-2. Drogist
-Fähigkeitszeugnis
-Art. 16.
-1 Als schweizerisches Fähigkeitszeugnis für die verantwortliche Leitung einer
-Drogerie gilt der Ausweis über die bestandene höhere eidgenössische
-Fachprüfung für Drogisten.
-Betriebsbewilligung
-Art. 17.
-1
-Der Betrieb einer Drogerie bedarf einer Bewilligung des
-Kantonsapothekers13.
-2
-Diese lautet auf den verantwortlichen Drogisten und ist nicht übertragbar.
-Pläne
-Art. 18.
-1 Pläne für Neubau oder Umbau einer Drogerie bedürfen der Genehmigung
-des Kantonsapothekers14.
-2
-Vor der Genehmigung darf mit der Ausführung nicht begonnen werden.
-Räume
-Art. 19.
-1
-Eine Drogerie muss folgende Räume aufweisen:
-a) einen Verkaufsraum;
-b) einen Arbeitsraum mit fliessendem Wasser;
-c) Vorratsräume;
-d) einen feuersicheren Raum, der den feuerpolizeilichen Anforderungen für
-die Aufbewahrung leicht entzündbarer und explosiver Stoffe genügt.
-Hilfsmittel
-Art. 20.
-1
-Die zum Betrieb der Drogerie erforderlichen technischen Hilfsmittel
-müssen in genügender Anzahl und in zweckmässiger Form vorhanden sein.
+<sup>1</sup> Dieser Erlass regelt:
 
-3. Physiotherapeut
-Zulassungserfordernis
-Art. 21.
-1
-Zugelassen wird, wer eine in der Schweiz geführte Schule für
-Physiotherapie mit wenigstens dreijähriger Ausbildungszeit erfolgreich
-abgeschlossen hat und eine wenigstens zweijährige praktische Tätigkeit bei
-einem zur selbständigen Berufsausübung zugelassenen Physiotherapeuten
-oder in einer physikalisch-therapeutischen Spezialabteilung eines Spitals oder
-einer Klinik nachweist.
-Tätigkeitsbereich
-Art. 22.
-1 Der Physiotherapeut:
-a) führt Wasser-, Wärme- und Elektrotherapien durch;
-b) betreibt Heilgymnastik und Heilmassage;
-c) wendet andere physikalische Heilmethoden an, die nicht dem Arzt oder
-dem Chiropraktor vorbehalten sind.
-Anwendung von Heilmitteln
-Art. 23.
-1
-Der Physiotherapeut darf die in der Physiotherapie gebräuchlichen
+- a) die Ausübung der Berufe der Gesundheitspflege;
+- b) die Berufsbezeichnungen;
+- c) die Berufspflichten.
 
-Heilapparate einsetzen und die notwendigen Arzneimittel15 zum äusseren
-Gebrauch am Patienten anwenden.
+<sup>2</sup> Die Ausübung der medizinischen Berufe richtet sich nach der Verordnung über die medizinischen Berufe vom 21. Juni 2011.[^3]
 
-4. Ergotherapeut
-Zulassungserfordernis
-Art. 24.
-1
-Zugelassen wird, wer eine in der Schweiz geführte Schule für Ergotherapie
-mit wenigstens dreijähriger Ausbildungszeit erfolgreich abgeschlossen hat
-und eine wenigstens zweijährige praktische Tätigkeit in einem Zentrum für
-ambulante Ergotherapie oder in einem ergotherapeutischen Dienst eines
-Spitals oder einer Klinik nachweist.
-Tätigkeitsbereich
-Art. 25.
-1 Der Ergotherapeut führt nach ärztlicher Anordnung Behandlungen an
-körperlich oder geistig Kranken oder Behinderten durch, die darauf
-ausgerichtet sind, dessen körperliche und geistige Selbständigkeit zu
-verbessern oder zu erhalten.
+###### Art. 2 Vollzugsbehörde
 
-5. Hebamme
-Fähigkeitszeugnis
-Art. 26.
-1
-Als schweizerisches Fähigkeitszeugnis gilt ein von einer kantonalen
-Gesundheitsbehörde oder vom Schweizerischen Roten Kreuz anerkanntes
-Diplom als Hebamme.
-2
-Hebammen, die ihren Beruf während wenigstens dreier
-aufeinanderfolgender Jahre nicht mehr ausgeübt haben, werden erst nach dem
-Besuch eines vom Gesundheitsdepartement festgelegten Fortbildungskurses
-zur selbständigen Berufsausübung zugelassen.
-Tätigkeitsbereich
-Art. 27.
-1
-Die Hebamme:
-a) berät und überwacht Schwangere;
-b) bereitet Schwangere auf die Geburt vor;
-c) leitet Geburten;
-d) pflegt Wöchnerinnen und Neugeborene.
-2
-Sie darf vom Kantonsapotheker 16 bewilligte Arzneimittel 17 ohne ärztliche
-Verordnung anwenden.
-Berufspflichten
-a) Grundsatz
-Art. 28.18
-1
-Die Hebamme zieht einen Arzt bei, wenn während der Schwangerschaft, der
-Geburt oder des Wochenbettes Komplikationen auftreten. Sie kann Patienten
-in Notfällen in ein Spital einweisen.
-2
-Sie meldet aussergewöhnliche Befunde bei Mutter oder Kind unverzüglich
-dem Arzt.
-3
-Sie benachrichtigt bei Totgeburten den Amtsarzt.
-b) Fortbildung
-Art. 29.
-1
-Hebammen, die ihren Beruf im Kanton ausüben, müssen alle fünf Jahre den
-vom Gesundheitsdepartement festgelegten Fortbildungkurs besuchen.
-2 Das Gesundheitsdepartement kann Hebammen zu zusätzlichen
-Kursbesuchen verpflichten.
-Gemeinden
-Art. 30.
-1
-Die politische Gemeinde gewährleistet für ihr Gemeindegebiet den Einsatz
-einer Hebamme.
-2
-Sie stellt, soweit erforderlich, eine Gemeindehebamme an.
-3
-Sie erlässt einen Tarif für die Verrichtungen der Hebamme.
+<sup>1</sup> Das Gesundheitsdepartement ist Vollzugsbehörde, soweit dieser Erlass nichts anderes bestimmt.
 
-6. Pflegefachleute und Organisationen der Krankenpflege und Hilfe zu
-Hause19
-Pflegefachleute
-a) Zulassungserfordernisse
-Art. 31.20
+<sup>2</sup> Es ist insbesondere befugt, unangemeldete Kontrollen und Inspektionen durchzuführen oder durchführen zu lassen, Beweismittel zu erheben, unbefugte Praxen zu schliessen sowie die Beseitigung unerlaubter Behandlungs- und Auskündungsmittel zu veranlassen.
 
-1 Als Pflegefachleute werden zugelassen, wer sich ausweist über:
+<sup>3</sup> Den Beauftragten der Vollzugsbehörde wird der unbeschränkte Zutritt zu den Praxis- und Geschäftsräumen gewährt.
 
-a) ein vom Schweizerischen Roten Kreuz anerkanntes Diplom einer Schule
-für Gesundheits- und Krankenpflege, oder ein nach dem Bundesgesetz
-über die Berufsbildung vom 13. Dezember 200221 anerkanntes Diplom;
-b) eine wenigstens zweijährige praktische Erfahrung bei Pflegefachleuten,
-die nach dieser Verordnung zugelassen sind, oder in einem Spital oder
-einer Organisation der Krankenpflege und Hilfe zu Hause unter der
-Leitung von Pflegefachleuten, welche die Zulassungserfordernisse dieser
-Verordnung erfüllen.
+###### Art. 3 Berufe der Gesundheitspflege a) Arten
 
-b) Tätigkeitsbereich
-Art. 32.22
-1
-Die Pflegefachleute nehmen Massnahmen der Abklärung und Beratung, der
-Untersuchung und der Behandlung oder der Grundpflege nach Art. 7 Abs. 2
-der Krankenpflege-Leistungsverordnung vom 29. September 199523 vor.
-2
-Nicht bewilligungspflichtig ist:
-a) die Tätigkeit in einem Spital 24, einem Betagten- oder Altersheim25 oder
-für eine Organisation der Hilfe und Pflege zu Hause;
-b) die Pflege von Familienangehörigen.
-Organisation der Krankenpflege und Hilfe zu Hause
-a) Betriebsbewilligung
-Art. 32bis.26
-1
-Wer eine Organisation der Krankenpflege und Hilfe zu Hause mit
-Angeboten aus dem Tätigkeitsbereich von Pflegefachleuten27 betreibt, bedarf
-einer Betriebsbewilligung, wenn keine Leistungsvereinbarung mit einer
-politischen Gemeinde vorliegt.
-2 Die Betriebsbewilligung wird erteilt, wenn:
-a) die leitende Pflegeperson die Zulassungserfordernisse für die
-Pflegefachleute nach dieser Verordnung erfüllt;
-b) wenigstens die Hälfte des Pflegepersonals einschliesslich der leitenden
-Pflegeperson über ein vom Schweizerischen Roten Kreuz oder ein nach
-dem Bundesgesetz über die Berufsbildung vom 13. Dezember 200228
-anerkanntes Diplom verfügt; Fähigkeitsausweise nach dem Bundesgesetz
-über die Berufsbildung vom 13. Dezember 200229 von Hauspflegerinnen,
-Betagtenbetreuerinnen oder Fachangestellten Gesundheit sowie vom
-Schweizerischen Roten Kreuz anerkannte Fähigkeitsausweise von
-Krankenpflegerinnen können zur Hälfte als Diplomabschluss angerechnet
-werden;
-c) der Tätigkeitsbereich örtlich, zeitlich und sachlich klar bestimmt ist und
-für die Abdeckung des Angebotes genügend Personal eingesetzt wird;
-d) eine Betriebshaftpflichtversicherung nach Massgabe der Art und des
-Umfangs der mit ihrer Tätigkeit verbundenen Risiken, insbesondere
-Körperschädigungen, mit einer Deckungssumme von wenigstens 3 Mio.
-Franken je Einzelfall vorliegt.
-3
-Die Betriebsbewilligung wird für längstens fünf Jahre erteilt.
-b) Bedarfsabklärung
-Art. 32ter.30
-1 Bevor die Organisation der Krankenpflege und Hilfe zu Hause Leistungen
-erbringt, klärt sie den Bedarf mit einem vom Spitex Verband Kanton
-St.Gallen anerkannten Instrument ab.
-2
-Sie erstellt mit der zu betreuenden Person und ihrem Umfeld eine
-Pflegeplanung.
-c) Berichterstattung und Statistik
-Art. 32quater.31
-1
-Die Organisation der Krankenpflege und Hilfe zu Hause erstattet dem
-Gesundheitsdepartement jährlich Bericht über ihre Tätigkeit. Der Bericht
-enthält Jahresrechnung, Bilanz und Revisionsbericht der privaten Einrichtung
-und gibt Auskunft über die erbrachten Dienstleistungen, die Qualifikationen
-und den Beschäftigungsgrad des Personals, die Aus- und
-Weiterbildungsaktivitäten sowie die Massnahmen der Qualitätssicherung und
--entwicklung.
-2
-Die Organisation der Krankenpflege und Hilfe zu Hause liefert dem Spitex
-Verband Kanton St. Gallen jährlich nach seinen Vorgaben auf ihre Kosten
-den Grunddatensatz für die Spitex-Statistik.
+<sup>1</sup> Als Berufe der Gesundheitspflege nach diesem Erlass gelten:
 
-6bis. Psychotherapeut32
+- a) Osteopathin und Osteopath;
+- b) Drogistin und Drogist;
+- c) Physiotherapeutin und Physiotherapeut;
+- d) Ergotherapeutin und Ergotherapeut;
+- e) Hebamme und Entbindungspfleger;
+- f) Pflegefachperson;
+- g) Psychotherapeutin und Psychotherapeut;
+- h) Klinische Psychologin und klinischer Psychologe;
+- i) Zahntechnikerin und Zahntechniker;
+- j) Dentalhygienikerin und Dentalhygieniker;
+- k) Augenoptikerin und Augenoptiker;
+- l) Podologin und Podologe;
+- m) Therapeutin und Therapeut der Komplementär- und Alternativmedizin;
+- n) Logopädin und Logopäde;
+- o) Medizinische Masseurin und Medizinischer Masseur;
+- p) Ernährungsberaterin und Ernährungsberater;
+- q) Rettungssanitäterin und Rettungssanitäter.
 
-Zulassungserfordernisse
-Art. 32a.33
-1
-Zugelassen wird, wer sich ausweist über:
-a) einen Studienabschluss in Psychologie als Hauptfach oder in einer
-entsprechenden Fächerverbindung an einer schweizerischen Hochschule.
-Die Bewilligungsbehörde kann ausnahmsweise eine abweichende
-Grundausbildung anerkennen, wenn der Gesuchsteller eine dem
-Hochschulabschluss gleichwertige Ausbildung im Fach Psychologie
-nachweist;
-b) ausreichende theoretische Kenntnisse auf wissenschaftlich anerkannter
-Grundlage über seelische Störungen von Kindern, Jugendlichen und
-Erwachsenen;
-c) eine in der Regel wenigstens zweijährige, praxisorientierte, die
-psychopathologischen Zustände umfassende Weiterbildung in direktem,
-fachlich kontrolliertem Kontakt mit seelisch gestörten Kindern,
-Jugendlichen und Erwachsenen;
-d) eine besondere Ausbildung zum Psychotherapeuten, die auf einer
-wissenschaftlich anerkannten Psychotherapiemethode beruht, deren
-Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt. Die
-Ausbildung hat die vertiefte Anwendung der gewählten Methoden auf die
-eigene Person sowie auf andere Personen unter fachlicher Kontrolle zu
-umfassen.
-Sonderbewilligung während der Ausbildung
-Art. 32b.34
-1
-Absolventen einer Ausbildung nach Art. 32a lit. a dieser Verordnung kann
-bewilligt werden, im Rahmen der Ausbildung nach Art. 32a lit. d dieser
-Verordnung bei einem zur selbständigen Berufsausübung zugelassenen
-Psychotherapeuten unter dessen Verantwortung tätig zu sein.
-2
-Die Bewilligung wird für längstens fünf Jahre erteilt. Sie kann entzogen
-werden, wenn die Tätigkeit zu Beanstandungen Anlass gibt.
-Fachkommission Psychotherapeuten
-Art. 32c.35
-1
-Die Fachkommission Psychotherapeuten besteht aus sechs Mitgliedern. Ihr
-gehören an:
-a) zwei Vertreter des Gesundheitsdepartementes;
-b) zwei Spezialärzte für Psychiatrie und Psychotherapie;
-c) zwei Psychotherapeuten.
-2 Das Gesundheitsdepartement bestimmt die Spezialärzte und die
-Psychotherapeuten nach Anhören der kantonalen Berufsorganisationen und
-bezeichnet den Vorsitzenden.
-3 Die Fachkommission wird vor der Erteilung von Bewilligungen angehört
-und nimmt zu Fragen der Berufsausübung der Psychotherapeuten Stellung.
-Befugnisse und Berufspflicht
-Art. 32d.36
-1 Der Psychotherapeut kann nach eigener Diagnose Leiden behandeln, bei
-denen Psychotherapie fachlich angezeigt ist.
-2
-Er verweist den Patienten an einen Arzt, wenn ärztliche Abklärung oder
-Behandlung erforderlich ist.
+###### Art. 4 b) Abgrenzung
 
-6ter. Psychologe37
-Zulassung
-a) Erfordernisse
-Art. 32e.38
-1
-Zugelassen wird, wer sich ausweist über:
-a) einen Studienabschluss in Psychologie als Hauptfach oder in einer
-entsprechenden Fächerverbindung an einer schweizerischen Hochschule;
-b) ausreichende theoretische Kenntnisse auf wissenschaftlich anerkannter
-Grundlage über seelische Störungen von Kindern, Jugendlichen und
-Erwachsenen;
-c) eine in der Regel wenigstens zweijährige, praxisorientierte, die
-psychopathologischen Zustände umfassende Weiterbildung in direktem,
-fachlich kontrolliertem Kontakt mit seelisch gestörten Kindern,
-Jugendlichen und Erwachsenen.
-b) Fachkommission Psychologen
-Art. 32f. 39
-1
-Die Fachkommission besteht aus acht Mitgliedern. Ihr gehören an:
+<sup>1</sup> Nicht als Ausübung von Berufen der Gesundheitspflege gelten insbesondere:
 
-a) die Mitglieder der Fachkommission Psychotherapeuten;
-b) zwei vom Gesundheitsdepartement bestimmte klinische Psychologen.
-2 Sie wird vor der Erteilung von Bewilligungen angehört.
+- a) Gesundheits- und Sportmassage;
+- b) Gymnastik und unbedenkliche physikalische Anwendungen bei gesunden Personen zur Hebung des Wohlbefindens und der Leistungsfähigkeit sowie Haltungsturnen;
+- c) äussere ungefährliche kosmetische Behandlungen mit für die Gesundheit unbedenklichen Mitteln und Methoden;
+- d) Bildung und Schulung von Menschen mit körperlicher oder geistiger Behinderung;
+- e) Übungsbehandlung von Sprachstörungen;
+- f) psychologische Beratung und psychotechnische Beurteilung gesunder Personen;
+- g) Anfertigen und Anpassen von Hilfsgeräten und Hilfsmitteln ohne Heilwirkung, soweit nicht besondere Bestimmungen Ausnahmen vorsehen.
 
-Befugnisse
-Art. 32g.40
-1
-Der Psychologe ist zur psychologischen Beratung und zur
-psychodiagnostischen Beurteilung bei seelischen Krankheiten und seelischen
-Gesundheitsstörungen berechtigt.
-2
-Er darf keine therapeutischen Tätigkeiten ausüben.
-3 Er verweist den Patienten an einen Arzt, wenn ärztliche Abklärung oder
-Behandlung erforderlich ist.
+###### Art. 5 c) Ausübung
 
-7. Zahntechniker
-Fähigkeitszeugnis
-Art. 33.
-1 Als schweizerisches Fähigkeitszeugnis gilt der erfolgreiche Lehrabschluss
-nach den Vorschriften des Bundesamtes für Industrie, Gewerbe und Arbeit.
-Tätigkeitsbereich
-Art. 34.
-1 Der Zahntechniker betreibt ein zahntechnisches Laboratorium und führt
-technische Arbeiten aus, die ihm vom Zahnarzt zugewiesen werden.
-2
-Er darf keine Verrichtungen an Patienten vornehmen.
+<sup>1</sup> Wer einen Beruf der Gesundheitspflege:
 
-8. Augenoptiker
-Fähigkeitszeugnis
-Art. 35.
-1
-Als schweizerisches Fähigkeitszeugnis gilt der erfolgreiche Lehrabschluss
-nach den Vorschriften des Bundesamtes für Industrie, Gewerbe und Arbeit.
-2 Für das Bestimmen von Brillengläsern und das Anpassen von Kontaktlinsen
-ist das Diplom der eidgenössischen höheren Fachprüfung im
-Augenoptikerberuf notwendig.
-Betriebsbewilligung
-Art. 36.
-1 Der Betrieb eines Augenoptikergeschäftes bedarf einer Bewilligung des
-Gesundheitsdepartementes.
-2 Diese lautet auf den verantwortlichen Augenoptiker und ist nicht
-übertragbar.
-Refraktionsbestimmungen
-Art. 37.
-1
-Refraktionsbestimmungen an Kindern und Jugendlichen unter 15 Jahren
-sind dem Augenoptiker untersagt.
-Ausbildungspraktikum
-Art. 38.
-1 Augenoptiker, die in der höheren Fachausbildung stehen, dürfen das
-Bestimmen von Brillengläsern und das Anpassen von Kontaktlinsen unter
-Verantwortung des Bewilligungsinhabers durchführen.
+- a) im eigenen Namen und auf eigene Rechnung ausübt, ist selbständig tätig;
+- b) im Namen und auf Rechnung einer Drittperson ausübt, ist unselbständig tätig.
 
-9. Fachmann für Hörhilfen und Orthopädist
-Zulassungserfordernis
-Art. 39.
-1
-Als schweizerisches Fähigkeitszeugnis gilt der erfolgreiche Lehrabschluss
-nach den Vorschriften des Bundesamtes für Industrie, Gewerbe und Arbeit.
-Tätigkeitsbereich
-Art. 40.
-1
-Der Fachmann für Hörhilfen und der Orthopädist fertigen und passen Geräte
-und Heilvorrichtungen41 an.
+<sup>2</sup> Unter Aufsicht tätig ist, wer unter fachlicher Verantwortung und Aufsicht einer Person handelt, welche die Voraussetzungen für die selbständige Berufsausübung im entsprechenden Fachbereich erfüllt.
 
-10. Fusspfleger
-Zulassungserfordernis
-Art. 41.
-1 Zugelassen wird, wer:
-a) sich über eine dreijährige Ausbildung bei einem vom Berufsverband
-anerkannten Fachlehrer oder einer vom Gesundheitsdepartement
+# (2.) II. Bewilligung
 
-anerkannten Ausbildungsstätte ausweist;
-b) die Prüfung vor einer vom Gesundheitsdepartement gewählten
-Prüfungskommission von zwei Ärzten und einem Fusspfleger besteht.
-2 Das Gesundheitsdepartement kann gleichwertige Ausbildungen anerkennen.
+###### Art. 6 Bewilligungspflicht a) Selbständige Tätigkeit
 
-Tätigkeitsbereich
-Art. 42.
-1 Der Fusspfleger behandelt Hühneraugen, Schwielen, Verhornungen und
-Warzen an den Füssen sowie verformte oder eingewachsene Zehennägel.
-2 Er bringt am Fuss Wund- und Druckschutzverbände an und betreibt
-Fussmassage und Fussgymnastik.
-3
-Er darf Fussstützen abgeben, die als Heilvorrichtungen 42 registriert sind.
+<sup>1</sup> Wer einen Beruf der Gesundheitspflege selbständig ausübt, bedarf der Bewilligung.
 
-11. Naturheilpraktiker43
-Zulassung
-Art.42a.44
-1 Zugelassen wird, wer eine der folgenden Voraussetzungen erfüllt:
-a) die bestandene eidgenössische höhere Fachprüfung im Berufsfeld der
-Alternativmedizin;
-b) die bestandene Prüfung der Schulprüfungs- und AnerkennungsKommission der Naturärztevereinigung der Schweiz;
-c) die bestandene Prüfung bei der Schweizerischen Berufsorganisation für
-Traditionelle Chinesische Medizin;
-d) die bestandene Prüfung beim Verein Schweizerische Homöopathie
-Prüfung;
-e) die Registrierung beim Erfahrungsmedizinischen Register.
-2 Das Gesundheitsdepartement kann weitere Qualitätslabel oder Prüfungen
-von gesamtschweizerischen tätigen Institutionen oder Verbänden anerkennen.
-Tätigkeit
-a) zulässige
-Art. 42b.45
-1 Der Naturheilpraktiker wendet die Therapiemethode oder die
-Methodengruppe an, über deren Registrierung oder bestandene Prüfung er
-sich bei der Erteilung der Bewilligung ausgewiesen hat.
-b) unzulässige
-Art. 42c.46
-1 Dem Naturheilpraktiker sind untersagt:
-a) chirurgische Eingriffe;
-b) geburtshilfliche Verrichtungen;
-c) Manipulationen an der Wirbelsäule;
-d) Injektionen;
-e) venöse Blutentnahmen;
-f) Behandlung von Geschlechtskrankheiten und anderen übertragbaren
-Krankheiten;
-g) Elektrotherapien.
-Pflichten
-Art. 42d.47
-1
-Der Naturheilpraktiker überweist den Patienten einem Arzt, wenn der
-Zustand des Patienten eine ärztliche Abklärung oder Behandlung erfordert.
-2 Er benachrichtigt den Kantonsarzt, wenn er Anzeichen einer
-anzeigepflichtigen Krankheit wahrnimmt.
-3 Er führt seine Praxis in geeigneten und zweckmässig eingerichteten
-Räumen.
+<sup>2</sup> Bewilligungen können mit Einschränkungen fachlicher, zeitlicher und räumlicher Art sowie mit Bedingungen und Auflagen verbunden werden.
 
-IV. Schlussbestimmungen
-Bestehende Bewilligungen
-Art. 43.
-1
-Die vor Vollzugsbeginn dieser Verordnung erteilten Bewilligungen gelten
-bis zu deren Ablauf.
-2 Für die Ermächtigung zur Abgabe und Anwendung von Heilmitteln ist dem
-Gesundheitsdepartement innert dreier Monate nach Vollzugsbeginn dieser
-Verordnung ein Gesuch einzureichen.48
-Neu der Bewilligungspflicht unterstellte Berufe
-Art. 44.
-1
-Wer weiterhin selbständig einen neu der Bewilligungspflicht unterstellten
+###### Art. 7 b) Unselbständige Tätigkeit und Tätigkeit unter Aufsicht
 
-Beruf ausüben will, hat innert dreier Monate nach Vollzugsbeginn dieser
-Verordnung beim Gesundheitsdepartement um die Bewilligung
-nachzusuchen.
-2
-Das Gesundheitsdepartement kann die Bewilligung bei langjähriger und
-klagloser Berufsausübung erteilen, auch wenn die Ausbildung den
-Vorschriften dieser Verordnung nicht entspricht.
+<sup>1</sup> Keiner Bewilligung bedarf, wer einen Beruf der Gesundheitspflege unselbständig oder unter Aufsicht ausübt, soweit nicht besondere Bestimmungen eine Bewilligungspflicht festlegen.
 
-Aufhebung bisherigen Rechts
-Art. 45.
-1
-Es werden aufgehoben:
-a) die Verordnung über die Ärzte, die Zahnärzte und die medizinischen
-Hilfsberufe vom 17. Dezember 195549;
-b) die Hebammenordnung vom 28. November 1961 50;
-c) die Verordnung über das Krankenpflegepersonal vom 7. Juni 1951 51;
-d) die Verordnung über den Verkehr mit Heilmitteln und mit Giften, die
-Apotheken und die Drogerien vom 17. Dezember 195552.
-Vollzugsbeginn
-Art. 46.
-1 Diese Verordnung wird ab 1. März 1982 angewendet.
+<sup>2</sup> Zur unselbständigen Tätigkeit ist berechtigt, wer die Voraussetzungen für die selbständige Berufsausübung erfüllt.
 
-1 nGS 17-6; nGS 24-49; nGS 30-11. In Vollzug ab 1.März 1982. Geändert
-durch Nachtrag vom 9. Juli 1985, nGS 20-57; II. Nachtrag vom 20. Dezember
-1994, nGS 30-10; Abschnitt II Ziff. 14 des VII. Nachtrags zur EDBO-MS
-vom 15. Januar 1996, nGS 31-31 (sGS 143.4); III. Nachtrag vom 30. August
-2005, nGS 40-70; Abschnitt II Ziff. 2 des V. Nachtrags zur VEnAe vom
-6. Dezember 2005, nGS 41-6 (sGS 311.5); IV. Nachtrag vom 8. Januar 2008,
-nGS 43-9.
-2 sGS 311.1.
-3 V über die Ausübung der medizinischen Berufe, sGS 312.0.
-4 Art. 4 des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-5 sGS 311.1.
-6 sGS 311.1.
-7 SR 412 und sGS 230/231.
-8 Art. 1 des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-9 Art. 1 des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-10 Eingefügt durch IV. Nachtrag.
-11 Eingefügt durch IV. Nachtrag.
-12 Eingefügt durch IV. Nachtrag.
-13 Geändert durch VII. Nachtrag zur EDBO-MS.
-14 Geändert durch VII. Nachtrag zur EDBO-MS.
-15 Art. 1bis des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-16 Geändert durch VII. Nachtrag zur EDBO-MS.
-17 Art. 1bis des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-18 Geändert durch V. Nachtrag zur VEnAe.
-19 Fassung gemäss III. Nachtrag.
-20 Fassung gemäss III. Nachtrag.
-21 SR 412.10.
-22 Fassung gemäss III. Nachtrag.
-23 eidg Krankenpflege-Leistungsverordnung, SR 832.112.31.
-24 Art. 51 GesG, sGS 311.1; V über den Betrieb privater Einrichtungen des
-Gesundheitswesens, sGS 325.11.
-25 V über private Betagten- und Pflegeheime vom 3. Februar 2004, sGS
-381.18.
-26 Eingefügt durch III. Nachtrag.
-27 Art. 32 Abs. 1.
-28 SR 412.10.
-29 SR 412.10.
-30 Eingefügt durch III. Nachtrag.
-31 Eingefügt durch III. Nachtrag.
-32 Eingefügt durch Nachtrag.
-33 Eingefügt durch Nachtrag.
-34 Eingefügt durch Nachtrag.
-35 Eingefügt durch Nachtrag.
-36 Eingefügt durch Nachtrag.
+<sup>3</sup> Zur Tätigkeit unter Aufsicht ist berechtigt, wer über eine kantonal anerkannte Ausbildung im entsprechenden Fachbereich verfügt. Art. 22 der Verordnung über die medizinischen Berufe vom 21. Juni 2011[^4] wird sachgemäss angewendet.
 
-37 Eingefügt durch Nachtrag.
-38 Eingefügt durch Nachtrag.
-39 Eingefügt durch Nachtrag.
-40 Eingefügt durch Nachtrag.
-41 Art. 4 des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-42 Art. 4 des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-43 Eingefügt durch II. Nachtrag.
-44 Fassung gemäss IV. Nachtrag.
-45 Fassung gemäss IV. Nachtrag.
-46 Eingefügt durch II. Nachtrag.
-47 Eingefügt durch II. Nachtrag.
-48 Vgl. Art. 7 dieser V.
-49 bGS 2, 23; nGS 3, 208; nGS 4, 152; nGS 12-9 (sGS 312.1).
-50 nGS 11-56 (sGS 312.3).
-51 bGS 2, 47 (sGS 312.53).
-52 bGS 2, 81 (sGS 314.3).
+<sup>4</sup> Die Bestimmungen der Verordnung über den Betrieb privater Einrichtungen der Gesundheitspflege vom 21. Juni 2011[^5] bleiben vorbehalten.
+
+###### Art. 8 Gesuch
+
+<sup>1</sup> Das Gesuch um Erteilung der Bewilligung ist der Vollzugsbehörde einzureichen.
+
+<sup>2</sup> Es enthält:
+
+- a) Angaben über Ausbildung und Berufserfahrung;
+- b) den Nachweis der Erfüllung der fachlichen Voraussetzungen zur Ausübung des Berufs, insbesondere Diplome, Ausbildungsnachweise und Anerkennungsbestätigungen;
+- c) einen aktuellen Auszug aus dem Zentralstrafregister oder ein gleichwertiges Dokument des Herkunftsstaates;
+- d) eine aktuelle Bescheinigung der Aufsichtsbehörde am letzten Arbeitsort oder der letzten Arbeitgeberin oder des letzten Arbeitgebers, dass kein Fehlverhalten aktenkundig ist;
+- e) Unterlagen über eine ausreichende Berufshaftpflichtversicherung oder über andere, gleichwertige Sicherheiten.
+
+<sup>3</sup> Die Vollzugsbehörde kann weitere Unterlagen verlangen, wie Nachweise über eine gute gesundheitliche Verfassung und ausreichende Sprachkenntnisse.
+
+###### Art. 9 Zulassung zur eingeschränkten Berufsausübung
+
+<sup>1</sup> Die Vollzugsbehörde kann eine Person mit nicht anerkannter Ausbildung zur eingeschränkten Berufsausübung zulassen, wenn:
+
+- a) die Zulassung für die Sicherung der Versorgungslage notwendig ist;
+- b) die Person die für die eingeschränkte Berufsausübung erforderlichen fachlichen Anforderungen sowie die übrigen Voraussetzungen für die Berufsausübung erfüllt.
+
+###### Art. 10 Berufsausübung nach vollendetem 70. Altersjahr
+
+<sup>1</sup> Wer das 70. Altersjahr vollendet hat und den Beruf der Gesundheitspflege nach diesem Erlass weiterhin ausüben möchte, reicht der Vollzugsbehörde bei Erreichen der Altersgrenze und danach alle drei Jahre einen ärztlichen Nachweis der physischen und psychischen Gesundheit ein.
+
+###### Art. 11 Mitteilungspflicht
+
+<sup>1</sup> Wer die Praxis eröffnet, verlegt oder aufgibt, teilt die Änderung der Vollzugsbehörde innert 30 Tagen nach deren Eintritt mit.
+
+# (3.) III. Berufsausübung
+
+## (3.1.) 1. Allgemeine Bestimmungen
+
+###### Art. 12 Grundsatz
+
+<sup>1</sup> Wer einen Beruf der Gesundheitspflege ausübt:
+
+- a) hält sich an die der Ausbildung entsprechenden Möglichkeiten und Grenzen;
+- b) beachtet die berufsspezifischen Sorgfaltspflichten;
+- c) arbeitet nach den anerkannten Grundsätzen des Berufs und der Ethik.
+
+###### Art. 13 Berufsbezeichnung
+
+<sup>1</sup> Wer zur Ausübung eines Berufs der Gesundheitspflege berechtigt ist, führt die in der Bewilligung genannte Berufsbezeichnung.
+
+###### Art. 14 Auskündungen
+
+<sup>1</sup> Auskündungen einschliesslich der Verwendung akademischer Titel weisen keinen rechtswidrigen Inhalt auf, sind nicht aufdringlich und geben zu keinen Täuschungen Anlass.
+
+<sup>2</sup> Die Verwendung von Bezeichnungen, die auf die Mitgliedschaft in einer Berufsorganisation hinweisen, setzt eine bestehende Mitgliedschaft voraus.
+
+###### Art. 15 Übernahme einer Stellvertretung
+
+<sup>1</sup> Zur Übernahme einer Stellvertretung ist berechtigt, wer eine Bewilligung zur selbständigen Ausübung eines Berufs der Gesundheitspflege besitzt.
+
+###### Art. 16 Besondere Berufspflichten a) bei Behandlung von Patientinnen und Patienten
+
+<sup>1</sup> Wer einen Beruf der Gesundheitspflege ausübt:
+
+- a) weist die Patientin oder den Patienten einer Ärztin oder einem Arzt zu, wenn Komplikationen auftreten oder der Verdacht auf Krankheiten besteht, die eine medizinische Abklärung oder Behandlung erfordern;
+- b) benachrichtigt die Kantonsärztin oder den Kantonsarzt, wenn Anhaltspunkte für eine meldepflichtige Krankheit[^6] bestehen;
+- c) informiert die Patientin oder den Patienten, wenn diese oder dieser keinen Anspruch auf Leistungen der obligatorischen Krankenpflegeversicherung geltend machen kann.
+
+###### Art. 17 b) Schweigepflicht
+
+<sup>1</sup> Wer einen Beruf der Gesundheitspflege ausübt, bewahrt Stillschweigen über Geheimnisse, die ihr oder ihm infolge des Berufs anvertraut worden sind, oder die sie oder er in dessen Ausübung wahrgenommen hat.
+
+<sup>2</sup> Die Vollzugsbehörde erteilt die Entbindung von der Schweigepflicht. Art. 321 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^7] wird sinngemäss angewendet.
+
+###### Art. 18 c) Aufzeichnungen
+
+<sup>1</sup> Wer einen Beruf der Gesundheitspflege ausübt, erstellt Aufzeichnungen über die Behandlungstätigkeit.
+
+<sup>2</sup> Die Aufzeichnungen enthalten Angaben über die Patientin oder den Patienten sowie über Zeitraum und Art der Behandlung.
+
+<sup>3</sup> Sie werden während zehn Jahren aufbewahrt. Die Bestimmungen von Art. 15 der Verordnung über die Ausübung der medizinischen Berufe vom 21. Juni 2011[^8] gelten sachgemäss.
+
+## (3.2.) 2. Besondere Bestimmungen
+
+### (3.2.1.) a) Osteopathin und Osteopath
+
+###### Art. 19 Fähigkeitsnachweis
+
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Osteopathin oder Osteopath setzt als Fähigkeitsnachweis einen Ausweis der Schweizerischen Konferenz der kantonalen Gesundheitsdirektorinnen und -direktoren über die bestandene interkantonale Fachprüfung für Osteopathinnen und Osteopathen voraus.
+
+###### Art. 20 Tätigkeit
+
+<sup>1</sup> Osteopathin und Osteopath behandeln nach eigener osteopathischer Diagnose mit Hilfe osteopathischer Techniken und Manipulationen Gewebezustände, die sich in Einschränkungen der Beweglichkeit und in funktionellen Störungen des Organismus äussern.
+
+<sup>2</sup> Wer als Osteopathin oder Osteopath tätig ist:
+
+- a) nimmt keine anderen Interventionen vor;
+- b) wendet keine radiologischen Verfahren an.
+
+### (3.2.2.) b) Drogistin und Drogist
+
+###### Art. 21 Fähigkeitsnachweis
+
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Drogistin oder Drogist setzt als Fähigkeitsnachweis ein eidgenössisches oder eidgenössisch anerkanntes Diplom einer höheren Fachschule voraus.
+
+### (3.2.3.) c) Physiotherapeutin und Physiotherapeut
+
+###### Art. 22 Fähigkeitsnachweis
+
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Physiotherapeutin oder Physiotherapeut setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 47 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^9] voraus.
+
+###### Art. 23 Tätigkeit
+
+<sup>1</sup> Physiotherapeutin und Physiotherapeut:
+
+- a) führen Wasser-, Wärme- und Elektrotherapien durch;
+- b) betreiben Heilgymnastik und Heilmassage;
+- c) wenden andere physikalische Heilmethoden an, die nicht der Ärztin und dem Arzt oder der Chiropraktorin und dem Chiropraktor vorbehalten sind.
+
+###### Art. 24 Heilapparate und Arzneimittel
+
+<sup>1</sup> Physiotherapeutin und Physiotherapeut:
+
+- a) setzen die in der Physiotherapie gebräuchlichen Heilapparate ein;
+- b) wenden die von der Kantonsapothekerin oder vom Kantonsapotheker bezeichneten Arzneimittel an.
+
+### (3.2.4.) d) Ergotherapeutin und Ergotherapeut
+
+###### Art. 25 Fähigkeitsnachweis
+
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Ergotherapeutin oder Ergotherapeut setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 48 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^10] voraus.
+
+###### Art. 26 Tätigkeit
+
+<sup>1</sup> Ergotherapeutin und Ergotherapeut führen nach ärztlicher Anordnung an körperlich oder geistig kranken oder behinderten Personen Behandlungen durch, die darauf ausgerichtet sind, deren körperliche und geistige Selbständigkeit zu verbessern oder zu erhalten.
+
+### (3.2.5.) e) Hebamme und Entbindungspfleger
+
+###### Art. 27 Fähigkeitsnachweis
+
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Hebamme oder Entbindungspfleger setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 45 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^11] voraus.
+
+###### Art. 28 Tätigkeit a) Grundsatz
+
+<sup>1</sup> Hebamme und Entbindungspfleger:
+
+- a) leiten Geburten;
+- b) leisten Unterstützung, Betreuung und Beratung während Schwangerschaft, Geburt, Wochenbett und Stillzeit.
+
+###### Art. 29 b) Besondere Pflichten
+
+<sup>1</sup> Hebamme und Entbindungspfleger:
+
+- a) ziehen eine Ärztin oder einen Arzt bei, wenn während der Schwangerschaft, der Geburt oder des Wochenbetts Komplikationen auftreten. Sie können Patientinnen in Notfällen in das Spital einweisen;
+- b) melden aussergewöhnliche Befunde bei Mutter oder Kind unverzüglich der Ärztin oder dem Arzt;
+- c) benachrichtigen bei Totgeburten die Amtsärztin oder den Amtsarzt.
+
+###### Art. 30 Wiederaufnahme des Berufs
+
+<sup>1</sup> Hebammen und Entbindungspfleger, die den Beruf während der letzten drei Jahre nicht mehr ausgeübt haben, nehmen diesen wieder auf, nachdem sie einen von der Vollzugsbehörde festgelegten Fortbildungskurs besucht haben.
+
+###### Art. 31 Fortbildung
+
+<sup>1</sup> Hebammen und Entbindungspfleger, die ihren Beruf im Kanton ausüben, besuchen die durch die Vollzugsbehörde festgelegten Fortbildungskurse.
+
+### (3.2.6.) f) Pflegefachpersonen
+
+###### Art. 32 Fähigkeitsnachweis a) Grundsatz
+
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Pflegefachperson setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 49 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^12] voraus.
+
+###### Art. 33 b) Ausnahme
+
+<sup>1</sup> Keiner Bewilligung bedarf:
+
+- a) die Tätigkeit in einem Spital, einem Betagten- oder Altersheim oder für eine Organisation der Hilfe und Pflege zu Hause;
+- b) die Pflege von Familienangehörigen.
+
+###### Art. 34 Tätigkeit
+
+<sup>1</sup> Pflegefachpersonen nehmen nach Art. 7 Abs. 2 der eidgenössischen Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^13] Massnahmen der Abklärung und Beratung, der Untersuchung und der Behandlung sowie der Grundpflege vor.
+
+### (3.2.7.) g) Psychotherapeutin und Psychotherapeut
+
+###### Art. 35 Fähigkeitsnachweis
+
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Psychotherapeutin oder Psychotherapeut setzt als Fähigkeitsnachweis voraus:
+
+- a) einen Master-, Lizentiats- oder Diplomabschluss an einer nach dem Universitätsförderungsgesetz vom 8. Oktober 1999[^14] beitragsberechtigten oder nach dem Fachhochschulgesetz vom 6. Oktober 1995[^15] akkreditierten schweizerischen Hochschule oder einen gleichwertigen ausländischen Ausbildungsabschluss in Psychologie;
+- b) ausreichende theoretische Kenntnisse auf wissenschaftlich anerkannter Grundlage über seelische Störungen von Kindern, Jugendlichen und Erwachsenen;
+- c) eine in der Regel wenigstens zweijährige, praxisorientierte, die psychopathologischen Zustände umfassende praktische klinische Tätigkeit in direktem, fachlich kontrolliertem Kontakt mit seelisch gestörten Kindern, Jugendlichen und Erwachsenen;
+- d) eine Weiterbildung zur Psychotherapeutin oder zum Psychotherapeuten, die auf einer wissenschaftlich anerkannten Psychotherapiemethode beruht, deren Wirksamkeit sich über ein breites Anwendungsgebiet erstreckt. Die Weiterbildung hat die vertiefte Anwendung der gewählten Methoden auf die eigene Person sowie auf andere Personen unter fachlicher Kontrolle zu umfassen.
+
+###### Art. 36 Tätigkeit
+
+<sup>1</sup> Psychotherapeutin und Psychotherapeut behandeln nach eigener Diagnose psychische Störungen und Leiden mit psychologischen Mitteln.
+
+###### Art. 37 Assistenztätigkeit während der Weiterbildung a) Bewilligung
+
+<sup>1</sup> Personen, die eine Ausbildung nach Art. 35 Bst. a dieses Erlasses abgeschlossen haben, kann im Rahmen der Weiterbildung nach Art. 35 Bst. d dieses Erlasses eine Assistenztätigkeit unter der fachlichen Verantwortung und Aufsicht einer Psychotherapeutin oder eines Psychotherapeuten, welche die Voraussetzungen zur selbständigen Berufsausübung erfüllen, bewilligt werden.
+
+<sup>2</sup> Für jede Vollzeitstelle werden höchstens zwei Assistenzstellen bewilligt.
+
+<sup>3</sup> Die Bewilligung wird für längstens fünf Jahre erteilt. Sie kann entzogen werden, wenn die Tätigkeit zu Beanstandungen Anlass gibt.
+
+###### Art. 38 b) Durchführung
+
+<sup>1</sup> Die Assistenztätigkeit erfolgt in den Praxisräumlichkeiten der aufsichtspflichtigen Person.
+
+<sup>2</sup> Die aufsichtspflichtige Person überträgt ausschliesslich Verrichtungen, zu deren Ausführung sie selbst berechtigt ist und die nicht ihre persönliche Berufsausübung erfordern.
+
+<sup>3</sup> Sie überwacht die Assistenztätigkeit und stellt sicher, dass die Assistentin oder der Assistent die übertragenen Aufgaben beherrscht.
+
+###### Art. 39 Fachkommission Psychologie und Psychotherapie
+
+<sup>1</sup> Die Fachkommission Psychologie und Psychotherapie besteht aus sechs Mitgliedern. Ihr gehören an:
+
+- a) eine Vertreterin oder ein Vertreter der Vollzugsbehörde;
+- b) zwei Fachärztinnen oder Fachärzte für Psychiatrie und Psychotherapie;
+- c) zwei Psychotherapeutinnen oder Psychotherapeuten;
+- d) zwei klinische Psychologinnen oder zwei klinische Psychologen.
+
+<sup>2</sup> Die Vollzugsbehörde wählt die Kommissionsmitglieder nach Anhören der kantonalen Berufsorganisationen und legt den Vorsitz fest.
+
+<sup>3</sup> Die Fachkommission konstituiert sich selbst. Sie ist beschlussfähig, wenn mindestens drei Mitglieder anwesend sind.
+
+<sup>4</sup> Die Fachkommission wird vor der Erteilung von Bewilligungen angehört und nimmt zu Fragen der Berufsausübung von Psychologinnen und Psychologen sowie Psychotherapeutinnen und Psychotherapeuten Stellung.
+
+### (3.2.8.) h) Klinische Psychologin und klinischer Psychologe
+
+###### Art. 40 Fähigkeitsnachweis
+
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Psychologin oder Psychologe setzt als Fähigkeitsnachweis voraus:
+
+- a) einen Master-, Lizentiats- oder Diplomabschluss an einer nach dem Universitätsförderungsgesetz vom 8. Oktober 1999[^16] beitragsberechtigten oder nach dem Fachhochschulgesetz vom 6. Oktober 1995[^17] akkreditierten schweizerischen Hochschule oder einen gleichwertigen ausländischen Ausbildungsabschluss in Psychologie;
+- b) ausreichende theoretische Kenntnisse auf wissenschaftlich anerkannter Grundlage über seelische Störungen von Kindern, Jugendlichen und Erwachsenen;
+- c) eine in der Regel wenigstens zweijährige, praxisorientierte, die psychopathologischen Zustände umfassende praktische klinische Tätigkeit in direktem, fachlich kontrolliertem Kontakt mit seelisch gestörten Kindern, Jugendlichen und Erwachsenen.
+
+###### Art. 41 Tätigkeit
+
+<sup>1</sup> Klinische Psychologin und klinischer Psychologe sind zur psychologischen Beratung und zur psychodiagnostischen Beurteilung bei seelischen Krankheiten und seelischen Gesundheitsstörungen berechtigt.
+
+<sup>2</sup> Sie üben keine therapeutischen Tätigkeiten aus.
+
+###### Art. 42 Anhörung Fachkommission Psychologie und Psychotherapie
+
+<sup>1</sup> Die Fachkommission Psychologie und Psychotherapie wird vor der Erteilung von Bewilligungen angehört.
+
+### (3.2.9.) i) Zahntechnikerin und Zahntechniker
+
+###### Art. 43 Fähigkeitsnachweis
+
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Zahntechnikerin oder Zahntechniker setzt als Fähigkeitsnachweis einen eidgenössischen oder eidgenössisch anerkannten Fähigkeitsausweis voraus.
+
+###### Art. 44 Tätigkeit
+
+<sup>1</sup> Zahntechnikerin und Zahntechniker:
+
+- a) betreiben ein zahntechnisches Laboratorium;
+- b) führen technische Arbeiten aus, welche die Zahnärztin oder der Zahnarzt zuweist.
+
+<sup>2</sup> Zahntechnikerin und Zahntechniker nehmen keine Verrichtungen an Patientinnen und Patienten vor.
+
+### (3.2.10.) j) Dentalhygienikerin und Dentalhygieniker
+
+###### Art. 45 Fähigkeitsnachweis
+
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Dentalhygienikerin oder Dentalhygieniker setzt als Fähigkeitsnachweis voraus:
+
+- a) einen vom Schweizerischen Roten Kreuz oder vom Bundesamt für Berufsbildung und Technologie anerkannten Fähigkeitsausweis;
+- b) eine zweijährige praktische Tätigkeit bei Zahnärztinnen oder Zahnärzten, welche die Voraussetzungen für die selbständige Berufsausübung erfüllen.
+
+###### Art. 46 Tätigkeit a) Grundsatz
+
+<sup>1</sup> Dentalhygienikerin und Dentalhygieniker:
+
+- a) führen selbständig die nichtchirurgische, mechanische und erhaltende Paradontaltherapie durch;
+- b) nehmen Zahnreinigungen und Zahnsteinentfernungen vor;
+- c) führen das Bleaching an vitalen Zähnen durch;
+- d) beraten Patientinnen und Patienten über orale Gesundheit und Prophylaxe und leiten diese zu entsprechenden Massnahmen der Gesundheitsförderung an;
+- e) wenden die von der Kantonsapothekerin oder vom Kantonsapotheker bezeichneten Arzneimittel an;
+- f) betreiben die allgemeine zahnmedizinische Diagnostik.
+
+<sup>2</sup> Dentalhygienikerin und Dentalhygieniker sprechen sich bei medizinischen Risikopatientinnen und -patienten vor der Behandlung mit der Zahnärztin oder dem Zahnarzt oder der Ärztin oder dem Arzt ab.
+
+###### Art. 47 b) Ausschluss
+
+<sup>1</sup> Wer als Dentalhygienikerin oder Dentalhygieniker tätig ist:
+
+- 1. unterlässt zahnärztliche Tätigkeiten;
+- 2. führt keine Leitungs-, Lokal- und Oberflächenanästhesien durch;
+- 3. betreibt keine Röntgenanlagen.
+
+<sup>2</sup> Steht die Dentalhygienikerin oder der Dentalhygieniker unter zahnärztlicher Aufsicht und Verantwortung, kann die Vollzugsbehörde bei Vorliegen eines entsprechenden Fähigkeitsnachweises Ausnahmebewilligungen für Lokal- und Oberflächenanästhesieanwendungen erteilen.
+
+### (3.2.11.) k) Augenoptikerin und Augenoptiker
+
+###### Art. 48 Fähigkeitsnachweis
+
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Augenoptikerin oder Augenoptiker setzt als Fähigkeitsnachweis ein eidgenössisches oder eidgenössisch anerkanntes Fähigkeitszeugnis voraus.
+
+<sup>2</sup> Wer als Augenoptikerin oder Augenoptiker Brillengläser bestimmt, optometrische Messungen vornimmt und Kontaktlinsen anpasst, verfügt über das Diplom der eidgenössischen höheren Fachprüfung in Augenoptik oder den Abschluss als Bachelor of Science (FH) in Optometrie.
+
+<sup>3</sup> Die erstmalige Refraktionsbestimmung an Kindern und Jugendlichen unter 15 Jahren wird von einer Fachärztin oder einem Facharzt für Augenheilkunde vorgenommen.
+
+### (3.2.12.) l) Podologin und Podologe
+
+###### Art. 49 Fähigkeitsnachweis
+
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Podologin oder Podologe setzt als Fähigkeitsnachweis voraus:
+
+- a) ein eidgenössisches oder eidgenössisch anerkanntes Fähigkeitszeugnis;
+- b) die eidgenössische höhere Fachprüfung.
+
+###### Art. 50 Tätigkeit
+
+<sup>1</sup> Podologin und Podologe:
+
+- a) behandeln Hühneraugen, Schwielen, Verhornungen und Warzen an den Füssen sowie Nagelmykosen und verformte oder eingewachsene Zehennägel;
+- b) betreiben Nagelprothetik und Spangentechnik;
+- c) bringen am Fuss Entlastungs- und Schutzverbände an;
+- d) betreiben Fuss- und Unterschenkelmassage sowie Fussgymnastik.
+
+### (3.2.13.) m) Therapeutin und Therapeut der Komplementär- und Alternativmedizin
+
+###### Art. 51 Fähigkeitsnachweis
+
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Therapeutin oder Therapeut der Komplementär- und Alternativmedizin setzt als Fähigkeitsnachweis voraus:
+
+- a) die bestandene eidgenössische höhere Fachprüfung im Berufsfeld der Alternativmedizin;
+- b) die bestandene Prüfung der Schulprüfungs- und Anerkennungskommission der Naturärztevereinigung der Schweiz;
+- c) die bestandene Prüfung bei der Schweizerischen Berufsorganisation für Traditionelle Chinesische Medizin;
+- d) die bestandene Prüfung beim Verein schweizer homöopathie prüfung;
+- e) die Registrierung beim Erfahrungsmedizinischen Register.
+
+<sup>2</sup> Die Vollzugsbehörde kann weitere Qualitätslabel oder Prüfungen von gesamtschweizerisch tätigen Institutionen oder Verbänden anerkennen.
+
+###### Art. 52 Tätigkeit a) Grundsatz
+
+<sup>1</sup> Therapeutin und Therapeut der Komplementär- und Alternativmedizin wenden die Therapiemethode oder die Methodengruppe an, über deren Registrierung oder bestandene Prüfung sie sich bei der Erteilung der Bewilligung ausgewiesen haben.
+
+###### Art. 53 b) Ausschluss
+
+<sup>1</sup> Therapeutinnen und Therapeuten der Komplementär- und Alternativmedizin unterlassen:
+
+- a) chirurgische Eingriffe;
+- b) geburtshilfliche Verrichtungen;
+- c) Manipulationen an der Wirbelsäule;
+- d) Injektionen;
+- e) venöse und arterielle Blutentnahmen;
+- f) Behandlungen von Geschlechtskrankheiten und anderen übertragbaren Krankheiten.
+
+### (3.2.14.) n) Logopädin und Logopäde
+
+###### Art. 54 Fähigkeitsnachweis
+
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Logopädin oder Logopäde setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 50 der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^18] voraus.
+
+###### Art. 55 Tätigkeit
+
+<sup>1</sup> Logopädin und Logopäde:
+
+- a) behandeln Patientinnen und Patienten mit komplexen Sprach-, Sprech-, Stimm- oder Schluckstörungen;
+- b) beraten die Angehörigen von Patientinnen und Patienten.
+
+### (3.2.15.) o) Medizinische Masseurin und Medizinischer Masseur
+
+###### Art. 56 Fähigkeitsnachweis
+
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Medizinische Masseurin oder Medizinischer Masseur setzt einen vom Schweizerischen Roten Kreuz oder vom Bundesamt für Berufsbildung und Technologie anerkannten Fähigkeitsausweis voraus.
+
+###### Art. 57 Tätigkeit
+
+<sup>1</sup> Medizinische Masseurin und Medizinischer Masseur führen passive physikalische Heilanwendungen durch, soweit die Behandlungsmethode keine ärztlichen, chiropraktorischen oder physiotherapeutischen Fachkenntnisse voraussetzt.
+
+### (3.2.16.) p) Ernährungsberaterin und Ernährungsberater
+
+###### Art. 58 Fähigkeitsnachweis
+
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Ernährungsberaterin oder Ernährungsberater setzt als Fähigkeitsnachweis die Erfüllung der Voraussetzungen nach Art. 50a der eidgenössischen Verordnung über die Krankenversicherung (KVV) vom 27. Juni 1995[^19] voraus.
+
+###### Art. 59 Tätigkeit
+
+<sup>1</sup> Ernährungsberaterin und Ernährungsberater beraten auf ärztliche Anordnung hin oder in ärztlichem Auftrag Patientinnen und Patienten, die unter den in Art. 9b Abs. 1 der eidgenössischen Verordnung des EDI über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 1995[^20] aufgeführten Krankheiten leiden.
+
+### (3.2.17.) q) Rettungssanitäterin und Rettungssanitäter
+
+###### Art. 60 Fähigkeitsnachweis
+
+<sup>1</sup> Die Bewilligung zur Ausübung des Berufs als Rettungssanitäterin und -sanitäter setzt den eidgenössischen Fähigkeitsausweis als diplomierte Rettungssanitäterin HF oder als diplomierter Rettungssanitäter HF oder einen vom Interverband für Rettungswesen oder vom Schweizerischen Roten Kreuz als gleichwertig anerkannten Fähigkeitsausweis voraus.
+
+###### Art. 61 Tätigkeit
+
+<sup>1</sup> Rettungssanitäterin und Rettungssanitäter führen an Notfallpatientinnen und -patienten präklinische nichtärztliche und ärztlich delegierte Rettungsmassnahmen sowie Sekundärtransporte durch.
+
+# (4.) IV. Schlussbestimmungen
+
+###### Art. 62 [^21]
+
+###### Art. 63 [^22]
+
+###### Art. 64 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung über die Ausübung von Berufen der Gesundheitspflege vom 2. Februar 1982[^23] wird aufgehoben.
+
+###### Art. 65 Übergangsbestimmungen a) Erteilte Bewilligungen
+
+<sup>1</sup> Die vor Vollzugsbeginn dieser Verordnung erteilten Bewilligungen gelten bis zu deren Ablauf.
+
+###### Art. 66 b) Bisher nicht bewilligungspflichtige Berufe
+
+<sup>1</sup> Wer weiterhin selbständig einen neu der Bewilligungspflicht unterstellten Beruf ausüben will, ersucht innert dreier Monate nach Vollzugsbeginn dieser Verordnung bei der Vollzugsbehörde um Erteilung der Bewilligung nach.
+
+<sup>2</sup> Die Vollzugsbehörde kann die Bewilligung bei langjähriger und klagloser Berufsausübung erteilen, auch wenn die Ausbildung den Vorschriften dieser Verordnung nicht entspricht.
+
+###### Art. 67 Vollzugsbeginn
+
+<sup>1</sup> Dieser Erlass wird ab 1. September 2011 angewendet.
+
+nGS 46–91
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 46–91 | 21.06.2011 | 01.09.2011 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 21.06.2011 | 01.09.2011 | Erlass | Grunderlass | 46–91 |
+
+[^1]: sGS 311.1.
+[^2]: Abgekürzt VBG. Im Amtsblatt veröffentlicht am 8. August 2011, ABl 2011, 1992 ff.; in Vollzug ab 1. September2011.
+[^3]: sGS 312.0.
+[^4]: sGS 312.0.
+[^5]: sGS 325.11.
+[^6]: Verordnung vom 13. Januar 1999 über die Meldung übertragbarer Krankheiten des Menschen, SR 818.141.1.
+[^7]: SR 311.0.
+[^8]: sGS 312.0.
+[^9]: SR 832.102.
+[^10]: SR 832.102.
+[^11]: SR 832.102.
+[^12]: SR 832.102.
+[^13]: SR 832.112.31.
+[^14]: SR 414.20.
+[^15]: SR 414.71.
+[^16]: SR 414.20.
+[^17]: SR 414.71.
+[^18]: SR 832.102.
+[^19]: SR 832.102.
+[^20]: SR 832.112.31.
+[^21]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^22]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^23]: nGS 44–79 (sGS 312.1).
