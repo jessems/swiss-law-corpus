@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.115"
 title: "Kantonales Reglement über Ersatzabgaben für die Befreiung von der Parkplatzerstellungspflicht"
 lang: "de"
-version: "1994-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.115/versions/823/show_as_json"
+version: "2011-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.115/versions/1357/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/969"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Kantonales Reglement über Ersatzabgaben für die Befreiung von der Parkplatzers
 
 (EPR)
 
-Vom 23.02.1994 (Stand 01.04.1994)
+Vom 23.02.1994 (Stand 01.09.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 169 Abs. 3 des Gesetzes über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^1],
+gestützt auf § 169 Abs. 3 des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^1], \*
 
 beschliesst:
 
@@ -66,14 +66,16 @@ Bd. 14 S. 603
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 23.02.1994 | 01.04.1994 | Erlass | Erstfassung | Bd. 14 S. 603 |
+| 25.05.2011 | 01.09.2011 | Ingress | geändert | 2011/4-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.02.1994 | 01.04.1994 | Erstfassung | Bd. 14 S. 603 |
+| Ingress | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 
 [^1]: SAR 713.100
 [^2]: Allgemeine Verordnung zum Baugesetz (ABauV) vom 23. Februar 1994, in Kraft seit 1. April 1994 (SAR 713.111).
 [^3]: SR 281.1
-[^4]: SAR 230.100)
+[^4]: SAR 230.100
