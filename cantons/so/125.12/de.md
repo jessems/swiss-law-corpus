@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/77421/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/77423/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "pdf"
 ---
@@ -12,10 +12,10 @@ format: "pdf"
 125.12
 Gesetz über die Gerichtsorganisation
 (GO)
-Vom 13. März 1977 (Stand 1. Januar 2011)
+Vom 13. März 1977 (Stand 1. September 2011)
 
 Der Kantonsrat von Solothurn
-gestützt auf Artikel 41 der Kantonsverfassung vom 23. Oktober 18871)
+gestützt auf Artikel 41 der Kantonsverfassung vom 23. Oktober 1887 1)
 beschliesst:
 
 1. Gerichtsbehörden
@@ -71,8 +71,8 @@ amtsälteste Gemeinderat.*
 3
 Die Gemeinden können für die Stellvertretung in der Gemeinde eine andere Regelung treffen.
 3bis
-Zwei oder mehrere Einwohnergemeinden können mittels öffentlichrechtlichem Vertrag einen Friedensrichterkreis bilden. In diesem Falle ist
-ein Friedensrichter für alle Einwohnergemeinden im Friedensrichterkreis
+Zwei oder mehrere Einwohnergemeinden können mittels öffentlich-rechtlichem Vertrag einen Friedensrichterkreis bilden. In diesem Falle
+ist ein Friedensrichter für alle Einwohnergemeinden im Friedensrichterkreis
 zuständig. Der Vertrag unterliegt der Genehmigung durch die Gerichtsverwaltungskommission.*
 4
 Ist die Einwohnergemeinde als Partei am Verfahren beteiligt, so hat der
@@ -83,7 +83,7 @@ Kläger den Friedensrichter einer benachbarten Gemeinde im Amtskreis anzurufen.
 a) in Zivilsachen
 1
 Der Friedensrichter ist die zuständige Schlichtungsbehörde gemäss Artikel
-197 der Schweizerischen Zivilprozessordnung (ZPO)1), sofern beide bzw.
+197 der Schweizerischen Zivilprozessordnung (ZPO) 1), sofern beide bzw.
 alle Parteien in derselben Gemeinde wohnen oder ihren Sitz haben.
 2
 Ein Schlichtungsverfahren vor dem Friedensrichter findet nicht statt:
@@ -187,7 +187,7 @@ d)*
 …
 2
 Überweist der Amtsgerichtspräsident den Fall in Anwendung von Artikel
-334 der Schweizerischen Strafprozessordnung (StPO)1) dem Amtsgericht, so
+334 der Schweizerischen Strafprozessordnung (StPO) 1) dem Amtsgericht, so
 tritt er im Verfahren vor Amtsgericht in den Ausstand, falls die beschuldigte Person nicht ausdrücklich darauf verzichtet.*
 3
 …*
@@ -275,7 +275,7 @@ Das Obergericht regelt die Organisation und die Geschäftsführung durch
 Verordnung.
 § 20* 2. Kompetenzen
 1
-Der Haftrichter nimmt die Aufgaben wahr, die die Schweizerische Strafprozessordnung und die Schweizerische Jugendstrafprozessordnung1) dem
+Der Haftrichter nimmt die Aufgaben wahr, die die Schweizerische Strafprozessordnung und die Schweizerische Jugendstrafprozessordnung 1) dem
 Zwangsmassnahmengericht zuweisen.*
 2
 …*
@@ -415,7 +415,7 @@ SR 221.411.
 125.12
 § 31* c) Strafkammer
 1
-Die Strafkammer beurteilt die Strafsachen, die gemäss der Schweizerischen Strafprozessordnung sowie der Schweizerischen Jugendstrafprozessordnung mit den Rechtsmitteln der Berufung oder der Revision an das Berufungsgericht weitergezogen werden können.
+Die Strafkammer beurteilt die Strafsachen, die gemäss der Schweizerischen Strafprozessordnung sowie der Schweizerischen Jugendstrafprozessordnung mit den Rechtsmitteln der Berufung oder der Revision an das Be rufungsgericht weitergezogen werden können.
 § 32*
 
 …
@@ -819,9 +819,13 @@ an seiner Stelle der Stellvertreter eines anderen Mitglieds mitzuwirken.*
 14
 
 125.12
-§ 60quater* 3. Kompetenzen
+§ 60quater*
+
+3. Kompetenzen
+
 1
-Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverwaltung. Sie ist insbesondere zuständig für:
+
+Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverwaltung. Sie ist insbesondere zuständig für:*
 a)
 die Wahrnehmung der Aufsichtsfunktion gemäss §§ 105 ff;
 b)
@@ -834,7 +838,8 @@ e)
 Absetzung von geschäftsleitenden Amtsgerichtspräsidenten, sofern
 wichtige Gründe dies gebieten;
 f)
-Durchführung von Disziplinarverfahren nach Massgabe des Verantwortlichkeitsgesetzes.
+Durchführung von Disziplinarverfahren nach Massgabe des Verantwortlichkeitsgesetzes;
+g)* Genehmigung von Demissionen nach dem Gesetz über das Staatspersonal (Staatspersonalgesetz, StPG) vom 27. September 1992.
 2
 Die Gerichtsverwaltungskommission gilt als vorgesetzte Behörde zur Entbindung der Gerichtspersonen vom Amtsgeheimnis (Art. 320 Ziff. 2 StGB,
 § 38 Gesetz über das Staatspersonal).
@@ -868,13 +873,14 @@ Erledigung weiterer ihm durch Reglement oder von der Gerichtsverwaltungskommissi
 1
 Die Richterämter ordnen ihre Organisation und ihre Geschäftsführung in
 einem Reglement.
-§ 60septies* 2. Geschäftsleitender Amtsgerichtspräsident
-1
-Die Amtsgerichtspräsidenten und die Amtsgerichtsschreiber jedes Richteramtes wählen aus der Mitte der Amtsgerichtspräsidenten einen geschäftsleitenden Amtsgerichtspräsidenten.
 
 15
 
 125.12
+§ 60septies* 2. Geschäftsleitender Amtsgerichtspräsident
+1
+Die Amtsgerichtspräsidenten und die Amtsgerichtsschreiber jedes Richteramtes wählen aus der Mitte der Amtsgerichtspräsidenten einen geschäftsleitenden Amtsgerichtspräsidenten.
+2
 In Richterämtern mit nur einem Amtsgerichtsschreiber wählen die Amtsgerichtspräsidenten, der Amtsgerichtsschreiber und die Gerichtsschreiber
 aus der Mitte der Amtsgerichtspräsidenten einen geschäftsleitenden Amtsgerichtspräsidenten.
 3
@@ -890,7 +896,6 @@ b)
 abteilungsübergreifende Geschäfte;
 c)
 die Vertretung des Richteramtes nach aussen.
-2
 
 3bis.4. Verwaltung der Spezialgerichte, des Jugendgerichts
 und Geschäftsführung der Haftrichter*
@@ -915,17 +920,19 @@ Jugendgerichtsschreiber ist der Amtsgerichtsschreiber des Amtsgerichtes,
 welches der Jugendgerichtspräsident präsidiert; er wird vom Stellvertreter
 des Amtsgerichtsschreibers vertreten.
 
+16
+
 4.3. Haftgerichtsschreiber*
+
+125.12
+
 § 63* Anstellung und Stellvertretung
 1
 Die Gerichtsverwaltungskommission stellt einen oder mehrere Haftgerichtsschreiber an.*
 2
 Ausserordentliche Haftgerichtsschreiber sind die Amtsgerichtsschreiber.
-16
-
-125.12
-In Ausnahmefällen kann der Haftgerichtssekretär anstelle der Haftgerichtsschreiber das Protokoll an Gerichtsverhandlungen führen.*
 3
+In Ausnahmefällen kann der Haftgerichtssekretär anstelle der Haftgerichtsschreiber das Protokoll an Gerichtsverhandlungen führen.*
 
 4.4. Gerichtsschreiber des Obergerichtes, des
 Verwaltungsgerichtes und des Versicherungsgerichtes*
@@ -958,6 +965,9 @@ Schätzungskommission und dessen Stellvertreter an.
 4.8. …*
 § 68bis* …
 
+17
+
+125.12
 4.9. Kanzleipersonal
 § 69* Anstellung
 1
@@ -965,9 +975,7 @@ Die Gerichtsverwaltungskommission stellt das Kanzleipersonal an.
 § 70*
 
 …
-17
 
-125.12
 5. Staatsanwaltschaft*
 5.1. Oberstaatsanwalt*
 § 71* 1. Anzahl, Wahlart und Stellvertretung
@@ -999,6 +1007,10 @@ Die Staatsanwälte vertreten einander gegenseitig.
 3
 Der Regierungsrat regelt die Organisation und Geschäftsführung der
 Staatsanwaltschaft. Er kann zur Führung einzelner Abteilungen der Staatsanwaltschaft leitende Staatsanwälte bestimmen.*
+
+18
+
+125.12
 § 75* 2. Kompetenzen
 1
 Der Staatsanwalt nimmt die Aufgaben und Befugnisse wahr, die die
@@ -1007,15 +1019,10 @@ Schweizerische Strafprozessordnung dem Staatsanwalt zuweist. Vorbehalten bleiben
 …*
 3
 …*
-
-18
-
-125.12
+4
 Die Staatsanwaltschaft nimmt Anträge von Verwaltungs- und weiteren
 Behörden auf Festlegung von Ersatzfreiheitsstrafen für Bussen und Geldstrafen (Art. 36 Abs. 2 und 106 Abs. 5 StGB) entgegen. Mit solchen Anträgen verfährt der Staatsanwalt nach den Aufgaben und Befugnissen, die
 die Schweizerische Strafprozessordnung ihm zuweist. Die örtliche Zuständigkeit richtet sich sinngemäss nach Artikel 22 Absatz 1 des Bundesgesetzes über das Verwaltungsstrafrecht vom 22. März 1974.*
-4
-
 § 76* 3. Untersuchungsbeamte
 1
 Der Regierungsrat bestimmt die Zahl der Untersuchungsbeamten der
@@ -1056,13 +1063,13 @@ Zwangsmassnahmen, der Erlass von Strafbefehlen sowie die Anklageerhebung bleiben
 Der Kantonsrat wählt den leitenden und die weiteren Jugendanwälte.
 2
 Die Jugendanwälte vertreten einander gegenseitig.
-3
-Der leitende Jugendanwalt führt die Jugendanwaltschaft. Er hat im Jugendstrafverfahren die gleichen Kompetenzen wie der Oberstaatsanwalt
-(§§ 72 und 73). Der Regierungsrat regelt die Organisation und Geschäftsführung der Jugendanwaltschaft.*
-
 19
 
 125.12
+Der leitende Jugendanwalt führt die Jugendanwaltschaft. Er hat im Jugendstrafverfahren die gleichen Kompetenzen wie der Oberstaatsanwalt
+(§§ 72 und 73). Der Regierungsrat regelt die Organisation und Geschäftsführung der Jugendanwaltschaft.*
+3
+
 § 83*
 
 2. Kompetenzen des Jugendanwalts
@@ -1081,7 +1088,8 @@ Schweizerische Jugendstrafprozessordnung der Untersuchungsbehörde zuweist.
 Der Jugendanwalt vollzieht die gegenüber Jugendlichen angeordneten
 Schutzmassnahmen und Freiheitsstrafen und fällt alle Entscheide über Jugendliche, die im Jugendstrafgesetz der Vollzugsbehörde oder der zuständigen Behörde übertragen sind.
 2
-Die vom Jugendanwalt angeordnete Verkehrsschulung wird von der Kantonspolizei und von den städtischen Polizeikorps vollzogen. Die Polizei
+Die vom Jugendanwalt angeordnete Verkehrsschulung wird von der
+Kantonspolizei und von den städtischen Polizeikorps vollzogen. Die Polizei
 ordnet gegenüber jungen Jugendlichen, welche Übertretungen der Strassenverkehrsgesetzgebung begangen haben, die auf der Ordnungsbussenliste aufgeführt sind, Verkehrsschulung an und vollzieht sie; die Verzeigung von jungen Jugendlichen, welche sich der Verkehrsschulung nicht unterziehen, an den Jugendanwalt bleibt vorbehalten.
 § 85bis* 3. Untersuchungsbeamte
 1
@@ -1103,15 +1111,13 @@ soweit dieses Gesetz keine Regeln enthält, das allgemeine Personalrecht.
 Amtssitz
 1
 Amtssitz für die Friedensrichter ist die Wahlgemeinde.
-2
+20
+
+125.12
 Amtssitz für die Amtsgerichtspräsidenten und die Amtsgerichte ist für die
 Amteien*
 a)
 Solothurn-Lebern: Solothurn;
-
-20
-
-125.12
 b)
 Bucheggberg-Wasseramt1): Solothurn;
 c)
@@ -1126,6 +1132,7 @@ Solothurn. Amtssitz für das Jugendgericht ist der Amtssitz desjenigen
 Amtsgerichtes, dem es administrativ angegliedert ist.*
 4
 Der Regierungsrat kann Geschäftsstellen ausserhalb des Amtssitzes bestimmen.
+2
 
 8. Wählbarkeitsbestimmungen
 § 87
@@ -1138,7 +1145,8 @@ b)* als Mitglieder der Amts- und Jugendgerichte die stimmberechtigten
 Einwohner der Amtei;
 c)*
 als Mitglieder des Kantonalen Steuergerichts und der Kantonalen
-Schätzungskommission die stimmberechtigten Einwohner des Kantons.
+Schätzungskommission die stimmberechtigten Einwohner des
+Kantons.
 § 88
 
 2. Besondere Wahlvoraussetzungen
@@ -1157,12 +1165,9 @@ oder andere fachbezogene Ausbildung.*
 Wahlerfordernis für den Jugendanwalt ist eine an einer schweizerischen
 Hochschule abgeschlossene juristische Ausbildung sowie pädagogische und
 psychologische Kenntnisse.
-§ 90*
 
 1)
 2)
-
-…
 
 Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
 Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
@@ -1170,6 +1175,10 @@ Fassung nach Artikel 43 KV vom 8. Juni 1986; GS 90, 453.
 21
 
 125.12
+§ 90*
+
+…
+
 § 91* d) Gerichtsschreiber und Untersuchungsbeamte
 1
 Wahlerfordernis für den Obergerichtsschreiber, die Gerichtsschreiber des
@@ -1325,7 +1334,7 @@ die Ablehnung zu befinden hat, kann nicht abgelehnt werden.
 9.4. Rechtsfolgen*
 § 100 Rechtsfolgen
 1
-Hat eine Person, die nach § 92 von der Ausübung des Amtes ausgeschlossen war oder die nach § 93 abgelehnt werden konnte, einen Entscheid getroffen oder dabei mitgewirkt, so ist dies ohne Einfluss auf die Gültigkeit
+Hat eine Person, die nach § 92 von der Ausübung des Amtes ausgeschlos sen war oder die nach § 93 abgelehnt werden konnte, einen Entscheid getroffen oder dabei mitgewirkt, so ist dies ohne Einfluss auf die Gültigkeit
 des Entscheides, sofern kein kantonales oder eidgenössisches Rechtsmittel
 ergriffen wird, mit welchem der Mangel geltend gemacht werden kann.
 
@@ -1422,7 +1431,8 @@ Die Bestimmungen über die Aufsichtsbeschwerde an die Gerichtsverwaltungskommiss
 § 109 5. Kantonsrat
 1
 Die Geschäftsführung des Obergerichtes, des Kantonalen Steuergerichtes
-und der Gerichtsverwaltungskommission steht unter der Aufsicht des Kantonsrates.*
+und der Gerichtsverwaltungskommission steht unter der Aufsicht des
+Kantonsrates.*
 2
 Richtet sich die Beschwerde gegen einen bestimmten Entscheid oder eine
 bestimmte Handlung, so ist sie innert 10 Tagen seit der Mitteilung oder
@@ -2528,12 +2538,16 @@ Inkrafttreten
 10.03.2010
 10.03.2010
 10.03.2010
+22.03.2011
+22.03.2011
 
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
+01.09.2011
+01.09.2011
 
 Element
 Titel 3.9ter.
@@ -2566,6 +2580,9 @@ bbis)
 Titel 9.4.
 § 108 Abs. 1, b)
 § 115 Abs. 2
+§ 60quater Abs. 1
+§ 60quater Abs.
+1, g)
 
 Änderung
 eingefügt
@@ -2601,8 +2618,11 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+eingefügt
 
--
+GS 9, 2011
+GS 9, 2011
 
 35
 
@@ -3077,6 +3097,9 @@ Titel 3bis.1.
 § 60ter
 § 60ter Abs. 3
 § 60quater
+§ 60quater Abs. 1
+§ 60quater Abs.
+1, g)
 Titel 3bis.2.
 § 60quinquies
 Titel 3bis.3.
@@ -3107,9 +3130,6 @@ Titel 5.1.
 § 71
 § 72
 § 73
-Titel 5.2.
-§ 74
-§ 74 Abs. 3
 
 38
 
@@ -3147,39 +3167,8 @@ GS Fundstelle
 23.06.2004
 10.03.2010
 23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-05.11.2003
-05.11.2003
-05.11.2003
-23.06.2004
-16.05.2006
-05.11.2003
-23.06.2004
-05.11.2003
-05.11.2003
-05.11.2003
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-23.06.2004
-05.11.2003
-05.11.2003
-05.11.2003
-05.11.2003
-05.11.2003
-05.11.2003
-05.11.2003
-16.05.2006
+22.03.2011
+22.03.2011
 
 01.01.1988
 01.01.1986
@@ -3197,39 +3186,8 @@ GS Fundstelle
 01.08.2005
 01.01.2011
 01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.01.2007
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.08.2005
-01.01.2007
+01.09.2011
+01.09.2011
 
 eingefügt
 geändert
@@ -3247,6 +3205,74 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
+
+GS 9, 2011
+GS 9, 2011
+
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+05.11.2003
+05.11.2003
+05.11.2003
+23.06.2004
+16.05.2006
+05.11.2003
+23.06.2004
+05.11.2003
+05.11.2003
+05.11.2003
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+23.06.2004
+05.11.2003
+05.11.2003
+05.11.2003
+05.11.2003
+05.11.2003
+
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.01.2007
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+01.08.2005
+
 eingefügt
 eingefügt
 eingefügt
@@ -3277,14 +3303,14 @@ geändert
 totalrevidiert
 totalrevidiert
 totalrevidiert
-eingefügt
-totalrevidiert
-geändert
 
 -
 
 125.12
 Element
+Titel 5.2.
+§ 74
+§ 74 Abs. 3
 § 75
 § 75 Abs. 1
 § 75 Abs. 2
@@ -3316,6 +3342,9 @@ Titel 6bis.
 
 Beschluss
 05.11.2003
+05.11.2003
+16.05.2006
+05.11.2003
 10.03.2010
 10.03.2010
 10.03.2010
@@ -3345,6 +3374,9 @@ Beschluss
 23.06.2004
 
 Inkrafttreten
+01.08.2005
+01.08.2005
+01.01.2007
 01.08.2005
 01.01.2011
 01.01.2011
@@ -3398,6 +3430,9 @@ GS Fundstelle
 01.01.2011
 
 Änderung
+eingefügt
+totalrevidiert
+geändert
 totalrevidiert
 geändert
 aufgehoben
@@ -3469,9 +3504,6 @@ Titel 9.3.
 bbis)
 § 98 Abs. 1, c)
 § 98 Abs. 1, d)
-§ 98 Abs. 1, e)
-§ 98 Abs. 1, f)
-§ 98 Abs. 3
 
 05.11.2003
 05.11.2003
@@ -3494,20 +3526,11 @@ bbis)
 10.03.2010
 10.03.2010
 02.12.1990
-10.03.2010
-16.05.2006
-05.11.2003
 
 01.01.2011
 01.04.1991
-01.01.2011
-01.01.2007
-01.08.2005
 
 geändert
-geändert
-aufgehoben
-aufgehoben
 geändert
 
 -
@@ -3518,6 +3541,9 @@ geändert
 
 125.12
 Element
+§ 98 Abs. 1, e)
+§ 98 Abs. 1, f)
+§ 98 Abs. 3
 Titel 9.4.
 § 101
 § 102 Abs. 1
@@ -3553,6 +3579,9 @@ Titel 11.4.
 
 Beschluss
 10.03.2010
+16.05.2006
+05.11.2003
+10.03.2010
 23.06.2004
 23.06.2004
 05.11.2003
@@ -3585,6 +3614,9 @@ Beschluss
 
 Inkrafttreten
 01.01.2011
+01.01.2007
+01.08.2005
+01.01.2011
 01.08.2005
 01.08.2005
 01.08.2005
@@ -3616,6 +3648,9 @@ Inkrafttreten
 01.01.2009
 
 Änderung
+aufgehoben
+aufgehoben
+geändert
 geändert
 totalrevidiert
 geändert
