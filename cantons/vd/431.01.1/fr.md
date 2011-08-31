@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "431.01.1"
 title: "RÈGLEMENT d'application de la loi du 15 septembre 1999 sur la statistique cantonale"
 lang: "fr"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/121024/fr"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/121030/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21895"
 format: "pdf"
 ---
@@ -21,132 +21,107 @@ du 7 février 2000
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu la loi du 15 septembre 1999 sur la statistique cantonale
-
-A
-
+vu la loi du 15 septembre 1999 sur la statistique cantonale A
 vu le préavis du Département des finances
 arrête
 
 Chapitre I
-Art. 1
-1
 
 Dispositions générales
+
+Art. 1
+
 Définitions
 a) activités statistiques
-A
-
-Au sens de la Lstat , on entend par activités statistiques l'ensemble des étapes du processus de production statistique.
+1
+Au sens de la Lstat A, on entend par activités statistiques l'ensemble des étapes du processus de production statistique.
 Cela inclut les travaux de définitions des besoins, de collecte et de validation des données, de production, d'analyse, de
 publication, de diffusion, d'archivage de données et d'informations statistiques.
 2
 
 Ne constituent pas des activités statistiques au sens de la Lstat :
- la production de données chiffrées, à usage propre d'un organisme soumis à la Lstat telles que statistiques
+– la production de données chiffrées, à usage propre d'un organisme soumis à la Lstat telles que statistiques
 d'exploitation, tableaux de bord et indicateurs de gestion,
- l'élaboration de données comptables.
-
-Art. 2
+– l'élaboration de données comptables.
 
 b) enquête directe
-
+Art. 2
 1
-
 Enquête directe : enquête pour laquelle les unités interrogées, principalement les personnes, les ménages privés, les
 entreprises et les établissements, qu'ils soient de droit privé ou public, fournissent des renseignements, généralement sur
 elles-mêmes.
-Art. 3
-
 c) système d'information statistique cantonal
-
+Art. 3
 1
-
 Le système d'information statistique cantonal est un ensemble organisé d'acteurs, d'activités statistiques, d'informations
 statistiques rassemblées sur la plate-forme d'information statistique, de méthodes, d'outils, de procédures de travail et de
 règles de fonctionnement.
-Art. 4
-
 d) plate-forme d'information statistique
-
+Art. 4
 1
-
 La plate-forme d'information statistique est un ensemble de moyens informatiques intégrés. Elle est le réceptacle de
 l'ensemble des données présentant un intérêt dans le champ statistique cantonal.
-Art. 5
-
 e) plan statistique cantonal
-
+Art. 5
 1
-
 Le plan statistique cantonal est la consolidation des plans statistiques thématiques. Il est un moyen de gestion et
 d'information.
 Art. 6
-1
-
 Autorité compétente
-
+1
 Le Service cantonal de recherche et d'information statistiques (ci-après : SCRIS) est le service de l'administration
-A
-cantonale chargé de l'application de la Lstat du 15 septembre 1999 et du présent règlement.
+cantonale chargé de l'application de la Lstat du 15 septembre 1999 Aet du présent règlement.
 
 431.01.1
 Chapitre II
-Art. 7
-1
-
-Organisation de la statistique cantonale
-Tâches du SCRIS
-
-Dans le cadre de l'organisation de la statistique cantonale, le SCRIS a pour tâche :
- de gérer les relations avec les partenaires du système d'information statistique cantonal. Ces partenaires sont les
-services de l'administration cantonale, les organismes paraétatiques, les régions voisines, les milieux
-économiques, le public et les autorités fédérales et communales,
- d'assurer la gestion du système d'information statistique cantonal d'entente avec les partenaires concernés,
- d'assurer l'exploitation du système d'information statistique cantonal en coordination avec les partenaires
-concernés.
- Dans ce cadre il :
- assure la production périodique des traitements et des analyses,
- assure la diffusion des résultats statistiques,
- assure le cadre technique, méthodologique et normatif nécessaire à son exploitation, y inclus la
-protection et la sécurité des données,
- assure la gestion de la plate-forme d'information statistique de l'Etat,
- favorise l'accès aux données pour les utilisateurs reconnus,
- se porte garant du contrôle du respect des lois, règlements, directives et codes déontologiques en
-vigueur pour assurer la protection des données personnelles et le secret statistique,
- de réaliser les enquêtes directes en collaboration avec les partenaires concernés,
- d'exécuter des mandats et des recherches d'intérêt public.
-
-Art. 8
-1
 
 R. d'applic. LStat
 
-Tâches des services de l'administration cantonale
+Organisation de la statistique cantonale
 
-En matière statistique, les services de l'administration cantonale :
- décident des objectifs en matière d'informations statistiques utiles à la conduite de leurs activités et de leurs
-missions,
- désignent les membres des groupes thématiques, des comités et groupes de projets,
- participent à la définition des besoins en données à but statistique, à la collecte et au rassemblement des
-données sélectionnées sur la plate-forme d'information statistique de l'Etat,
- participent à la définition des traitements permettant la production de statistiques périodiques,
- acceptent les projets proposés par les groupes thématiques,
- définissent, en commun avec les partenaires de la fédération statistique, les accès aux résultats statistiques issus
-des données dont ils sont propriétaires,
- accèdent aux données auxquelles ils ont droit sur la plateforme d'information statistique de l'Etat, dans le
-respect des règles de protection des données personnelles,
- peuvent exploiter, en coordination ou collaboration avec le SCRIS, les données dont ils sont propriétaires à des
-fins de planification, dans le cadre d'études et d'analyses spécifiques,
- peuvent diffuser, en collaboration ou en coordination avec le SCRIS, les résultats statistiques issus des données
-dont ils sont propriétaires dans le respect des règles de protection des données personnelles.
-
-Art. 9
-
-Fédération statistique
-
+Art. 7
+Tâches du SCRIS
 1
-
+Dans le cadre de l'organisation de la statistique cantonale, le SCRIS a pour tâche :
+a. de gérer les relations avec les partenaires du système d'information statistique cantonal. Ces partenaires sont les
+services de l'administration cantonale, les organismes paraétatiques, les régions voisines, les milieux
+économiques, le public et les autorités fédérales et communales,
+b. d'assurer la gestion du système d'information statistique cantonal d'entente avec les partenaires concernés,
+c. d'assurer l'exploitation du système d'information statistique cantonal en coordination avec les partenaires
+concernés.
+– Dans ce cadre il :
+– assure la production périodique des traitements et des analyses,
+– assure la diffusion des résultats statistiques,
+– assure le cadre technique, méthodologique et normatif nécessaire à son exploitation, y inclus la
+protection et la sécurité des données,
+– assure la gestion de la plate-forme d'information statistique de l'Etat,
+– favorise l'accès aux données pour les utilisateurs reconnus,
+– se porte garant du contrôle du respect des lois, règlements, directives et codes déontologiques en
+vigueur pour assurer la protection des données personnelles et le secret statistique,
+d. de réaliser les enquêtes directes en collaboration avec les partenaires concernés,
+e. d'exécuter des mandats et des recherches d'intérêt public.
+Art. 8
+Tâches des services de l'administration cantonale
+1
+En matière statistique, les services de l'administration cantonale :
+a. décident des objectifs en matière d'informations statistiques utiles à la conduite de leurs activités et de leurs
+missions,
+b. désignent les membres des groupes thématiques, des comités et groupes de projets,
+c. participent à la définition des besoins en données à but statistique, à la collecte et au rassemblement des
+données sélectionnées sur la plate-forme d'information statistique de l'Etat,
+d. participent à la définition des traitements permettant la production de statistiques périodiques,
+e. acceptent les projets proposés par les groupes thématiques,
+f. définissent, en commun avec les partenaires de la fédération statistique, les accès aux résultats statistiques issus
+des données dont ils sont propriétaires,
+g. accèdent aux données auxquelles ils ont droit sur la plateforme d'information statistique de l'Etat, dans le
+respect des règles de protection des données personnelles,
+h. peuvent exploiter, en coordination ou collaboration avec le SCRIS, les données dont ils sont propriétaires à des
+fins de planification, dans le cadre d'études et d'analyses spécifiques,
+i. peuvent diffuser, en collaboration ou en coordination avec le SCRIS, les résultats statistiques issus des données
+dont ils sont propriétaires dans le respect des règles de protection des données personnelles.
+Art. 9
+Fédération statistique
+1
 La statistique cantonale est organisée de manière thématique, sous une forme fédérative; elle comprend différents acteurs
 qui sont le Conseil d'Etat, les départements et les services de l'administration cantonale.
 2
@@ -154,14 +129,11 @@ qui sont le Conseil d'Etat, les départements et les services de l'administratio
 Les organes de cette fédération sont la Commission cantonale de statistique (ci-après CCstat), les groupes thématiques,
 ainsi que les comités et groupes de projets.
 Art. 10
+CCstat 5
 1
+La CCstat est l'organe faîtier de la fédération statistique.
 2
 
-CCstat
-
-5
-
-La CCstat est l'organe faîtier de la fédération statistique.
 Elle est présidée par le chef du département des finances.
 
 3
@@ -172,19 +144,9 @@ coordinateur du système d'information statistique cantonal.
 
 Elle invite toute personne utile, interne ou externe à l'administration cantonale, en fonction des ordres du jour qu'elle
 traite.
-
-431.01.1
-
-Statistiques
-
 Art. 11
-
-Tâches de la CCstat
-
-5
-
+Tâches de la CCstat 5
 1
-
 La CCstat pilote et coordonne l'activité des groupes thématiques. Elle prend connaissance du plan statistique cantonal.
 Elle en contrôle le respect des objectifs généraux.
 2
@@ -199,15 +161,17 @@ appliquer en matière statistique.
 
 Elle définit et examine régulièrement les thèmes de la fédération statistique en fonction des besoins et des évolutions
 constatées. Elle crée en conséquence le nombre adéquat de groupes thématiques.
+
+431.01.1
+
+Statistiques
+
 Art. 12
-
 Groupes thématiques
-
 1
-
-Les groupes thématiques sont composés de représentants des services de l'administration cantonale, chefs de service, chefs
-d'office ou adjoints, de représentants du SCRIS. Des représentants d'organismes externes peuvent être associés aux travaux
-de ces groupes.
+Les groupes thématiques sont composés de représentants des services de l'administration cantonale, chefs de service,
+chefs d'office ou adjoints, de représentants du SCRIS. Des représentants d'organismes externes peuvent être associés aux
+travaux de ces groupes.
 2
 
 La présidence de chaque groupe est assurée par un chef de service, chef d'office ou adjoint représentant un service
@@ -217,24 +181,18 @@ concerné par la thématique.
 Le secrétariat des groupes thématiques est assuré par le SCRIS.
 
 Art. 13
-1
-
 Tâches des groupes thématiques
-
-Les groupes thématiques ont pour tâche de :
- définir le contenu des systèmes d'information statistique thématique,
- élaborer le plan statistique thématique annuel et en contrôler la réalisation,
- proposer des projets,
- avaliser les normes techniques ou standards propres à la thématique concernée,
- établir les relations avec les partenaires externes à l'administration cantonale et utiles à la réalisation des
-objectifs statistiques.
-
-Art. 14
-
-Comité de projet et groupe de projet
-
 1
-
+Les groupes thématiques ont pour tâche de :
+a. définir le contenu des systèmes d'information statistique thématique,
+b. élaborer le plan statistique thématique annuel et en contrôler la réalisation,
+c. proposer des projets,
+d. avaliser les normes techniques ou standards propres à la thématique concernée,
+e. établir les relations avec les partenaires externes à l'administration cantonale et utiles à la réalisation des
+objectifs statistiques.
+Art. 14
+Comité de projet et groupe de projet
+1
 Le comité de projet est présidé par le chef du service promoteur du projet ou par un adjoint. Il est composé de
 représentants des services concernés, y compris le SCRIS, et de membres du groupe de projet.
 2
@@ -242,24 +200,20 @@ représentants des services concernés, y compris le SCRIS, et de membres du gro
 Une organisation simplifiée peut être envisagée pour la gestion de petits projets. Dans ce cas, le comité de projet fait
 office de groupe de projet.
 Art. 15
+Tâches du comité de projet et du groupe de projet
 1
+Le comité de projet est en charge du contrôle du respect des objectifs du projet, de son avancement et de son budget.
 2
 
-Tâches du comité de projet et du groupe de projet
-
-Le comité de projet est en charge du contrôle du respect des objectifs du projet, de son avancement et de son budget.
 Le groupe de projet est en charge de l'exécution du projet.
 
-Art. 16
-Art. 17
-
-5
+Art. 16 5
 
 …
+
+Art. 17
 Plan statistique
-
 1
-
 La CCstat soumet au Conseil d'Etat, pour approbation, avant la fin de l'année le plan statistique cantonal de l'année
 suivante.
 2
@@ -272,47 +226,35 @@ Il identifie les partenaires concernés et leur rôle respectif dans la conduite
 financières engagées ainsi que le calendrier des projets.
 
 Chapitre III
-Art. 18
-1
 
 Secret statistique
 
+Art. 18
 Nombre minimal d'unités statistiques
-
+1
 Le nombre minimal d'unités statistiques requis pour la diffusion de résultats statistiques est, en principe, de trois unités.
-
-431.01.1
-
-R. d'applic. LStat
-
 2
 
 Les effectifs, sans indication de caractéristiques statistiques complémentaires, qui résultent de dénombrements peuvent
 être diffusés sans restriction.
 Art. 19
-
 Transmission de données individuelles
-
 1
-
-A
-
-La transmission de données individuelles anonymes aux organismes définis à l'article 21, alinéa 4 de la Lstat se fait sur
+La transmission de données individuelles anonymes aux organismes définis à l'article 21, alinéa 4 de la Lstat Ase fait sur
 demande écrite dûment motivée auprès du SCRIS.
 2
 
 La transmission de données individuelles anonymes fait l'objet d'un contrat particulier qui en interdit tout autre usage que
-celui mentionné, engage à respecter les dispositions cantonales en matière de secret statistique et peut exiger la transmission
-au SCRIS des résultats fondés sur les données transmises.
+celui mentionné, engage à respecter les dispositions cantonales en matière de secret statistique et peut exiger la
+transmission au SCRIS des résultats fondés sur les données transmises.
 
 Chapitre IV
-Art. 20
-1
 
 Dispositions finales
 
+Art. 20
 Entrée en vigueur
-
+1
 Le Département des finances est chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
 
 ANNEXE
@@ -379,69 +321,14 @@ Fiche no 1
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-1/24
-
-Enquêtes réalisées en application des articles 8 et 9
-de la loi sur la statistique cantonale
-
-Organe responsable de l’enquête
-
-Service cantonal de recherche et
-d’information statistiques (SCRIS)
-
-Définition de l’enquête
-
-Statistique du mouvement de gaz
-
-Objet de l’enquête
-
-Quantités de gaz reçu, produit et consommé
-annuellement
-
-Type et méthode de l’enquête
-
-Exhaustive
-
-Milieux interrogés
-
-Sociétés distributrices et productrices de gaz
-
-Renseignement
-
-Facultatif
-
-Date de l’enquête
-
-–
-
-Périodicité
-
-Annuelle
-
-Milieu participant à l’enquête
-
-–
-
-Dispositions particulières
-
-–
-
-Coût de l’enquête pour le canton
-
-3 jours équivalent plein-temps
-
-But de l’enquête
-
-Connaître la quantité de gaz consommée
-dans le canton et participer à l’estimation de
-la consommation globale d’énergie au
-niveau cantonal
+1/27
 
 Fiche no 2
 
 Adoptée par le Conseil d’Etat le 07.02.2000
+et abrogée par arrêté du 07.09.2011
 
-2/24
+2/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -507,7 +394,7 @@ Fiche no 3
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-3/24
+3/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -571,14 +458,14 @@ Fiche no 4
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-4/24
+4/27
 
 Fiche no 5
 
 Adoptée par le Conseil d’Etat le 07.02.2000
-et supprimée par règlement du 12.08.2009
+et abrogée par règlement du 12.08.2009
 
-5/24
+5/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -648,7 +535,7 @@ Fiche no 6
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-6/24
+6/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -714,7 +601,7 @@ Fiche no 7
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-7/24
+7/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -783,7 +670,7 @@ Fiche no 8
 Adoptée par le Conseil d’Etat le 07.02.2000
 et modifiée par règlement du 18.12.2003
 
-8/24
+8/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -847,7 +734,7 @@ Coût de l’enquête pour le canton
 
 15 jours équivalent plein-temps
 
-9/24
+9/27
 
 But de l’enquête
 
@@ -862,7 +749,7 @@ Fiche no 9
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-10/24
+10/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -929,7 +816,7 @@ Fiche no 10
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-11/24
+11/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -991,7 +878,7 @@ Coût de l’enquête pour le canton
 
 25 jours équivalent plein-temps
 
-12/24
+12/27
 
 But de l’enquête
 
@@ -1003,7 +890,7 @@ Fiche no 11
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-13/24
+13/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1066,7 +953,7 @@ Coût de l’enquête pour le canton
 
 80 jours équivalent plein-temps
 
-14/24
+14/27
 
 But de l’enquête
 
@@ -1081,7 +968,7 @@ Fiche no 12
 Adoptée par le Conseil d’Etat le 07.02.2000
 et modifiée par règlement du 18.12.2003
 
-15/24
+15/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1125,7 +1012,7 @@ Facultatif
 
 Date de l’enquête
 
-Mai-juin
+Mai - juin
 
 Périodicité
 
@@ -1143,7 +1030,7 @@ Coût de l’enquête pour le canton
 
 100 jours équivalent plein-temps
 
-16/24
+16/27
 
 But de l’enquête
 
@@ -1161,7 +1048,7 @@ Fiche no 13
 Adoptée par le Conseil d’Etat le 07.02.2000
 et modifiée par règlement du 18.12.2003
 
-17/24
+17/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1225,7 +1112,7 @@ complète la statistique administrative des
 hôpitaux, volet de la statistique fédérale des
 établissements de santé
 
-18/24
+18/27
 
 Coût de l’enquête pour le canton
 
@@ -1242,39 +1129,39 @@ Fiche no 14
 
 Adopté par le Conseil d’Etat le 5 mai 2000
 
-19/24
+19/27
 
 Fiche no 15
 
 Adoptée par le Conseil d’Etat le 14.08.2000
-et supprimée par règlement du 18.12.2003
+et abrogée par règlement du 18.12.2003
 
 Fiche no 16
 
 Adoptée par le Conseil d’Etat le 08.10.2001
-et supprimée par règlement du 18.12.2003
+et abrogée par règlement du 18.12.2003
 
 Fiche no 17
 
 Adoptée par le Conseil d’Etat le 12.08.2002
-et supprimée par règlement du 12.08.2009
+et abrogée par règlement du 12.08.2009
 
 Fiche no 18
 
 Adoptée par le Conseil d’Etat le 28.04.2004
-et supprimée par règlement du 12.08.2009
+et abrogée par règlement du 12.08.2009
 
 Fiche no 19
 
 Adoptée par le Conseil d’Etat le 25.08.2004
-et supprimée par règlement du 12.08.2009
+et abrogée par règlement du 12.08.2009
 
 Fiche no 20
 
 Adoptée par le Conseil d’Etat le 16.08.2006
-et supprimée par règlement du 12.08.2009
+et abrogée par règlement du 12.08.2009
 
-20/24
+20/27
 
 Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1310,7 +1197,7 @@ enfants, structures de coordination de
 l’accueil familial de jour et réseaux
 d’accueil de jour des enfants
 
-Renseignements
+Renseignement
 
 Obligatoire
 
@@ -1330,7 +1217,7 @@ enfants, institutions d’accueil collectif de
 jour des enfants, structures de coordination
 de l’accueil familial de jour
 
-21/24
+21/27
 
 Dispositions particulières
 
@@ -1361,7 +1248,7 @@ Fiche no 21
 
 Adoptée par le Conseil d’Etat le 12.08.2009
 
-22/24
+22/27
 
 Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1404,7 +1291,7 @@ Milieux interrogés
 Touristes en visite sur 500 sites touristiques
 préalablement sélectionnés
 
-Renseignements
+Renseignement
 
 Facultatis
 
@@ -1422,7 +1309,7 @@ Milieu participant à l’enquête
 Destinations touristiques du Canton de
 Vaud, prestataires touristiques
 
-23/24
+23/27
 
 Dispositions particulières
 
@@ -1444,7 +1331,156 @@ Fiche no 22
 
 Adoptée par le Conseil d’Etat le 03.03.2010
 
-24/24
+24/27
+
+Enquête réalisée en application des articles 8 et 9
+de la loi sur la statistique cantonale
+
+Organe responsable de l’enquête
+
+Service cantonal de recherche et
+d’information statistiques (SCRIS)
+
+Définition de l’enquête
+
+Enquête auprès des producteurs,
+distributeurs et fournisseurs d’énergie
+
+Objet de l’enquête
+
+Production, distribution et fourniture
+d’énergie dans le Canton de Vaud
+
+Type et méthode de l’enquête
+
+Enquête exhaustive par questionnaire
+
+Milieux interrogés
+
+Producteurs, distributeurs et fournisseurs
+dans le domaine de l’énergie actifs dans le
+Canton de Vaud
+
+Renseignement
+
+Obligatoire
+
+Date de l’enquête
+
+1er trimestre
+
+Périodicité
+
+Annuelle
+
+Milieu participant à l’enquête
+
+Service de l’environnement et de l’énergie
+(SEVEN)
+
+Dispositions particulières
+
+Le SEVEN fournit chaque année au SCRIS
+les coordonnées des entreprises soumises à
+l’enquête
+
+Coût de l’enquête pour le canton
+
+20 jours équivalents plein-temps par an
+
+But de l’enquête
+
+Collecter des informations en vue de décrire
+la production, la distribution et la fourniture
+d’énergie dans le canton et d’élaborer la
+statistique globale de l’énergie, afin de
+mesurer les effets de la mise en œuvre de la
+politique énergétique cantonale
+
+Fiche no 23
+
+Adoptée par le Conseil d’Etat le 07.09.2011
+
+25/27
+
+Enquête réalisée en application des articles 8 et 9
+de la loi sur la statistique cantonale
+
+Organe responsable de l’enquête
+
+Service cantonal de recherche et
+d’information statistiques (SCRIS)
+
+Définition de l’enquête
+
+Enquête auprès des organisations de soins
+à domicile
+
+Objet de l’enquête
+
+Clients des organisations de soins à domicile
+et prestations de soins et d’aide dont ils
+bénéficient.
+Variables relevées : numéro d’assurances
+sociales (NAVS13), date de naissance, sexe,
+commune de domicile, type de prestations,
+dates de prestations
+
+Type et méthode de l’enquête
+
+Enquête exhaustive par questionnaire
+
+Milieux interrogés
+
+Organisations de soins à domicile autorisées
+par le Département de la santé et de l’action
+sociale (DSAS)
+
+Renseignement
+
+Obligatoire
+
+Date de l’enquête
+
+1er trimestre
+
+Périodicité
+
+Annuelle
+
+Milieu participant à l’enquête
+
+DSAS
+
+Dispositions particulières
+
+L’anonymat des clients sera assuré lors de la
+transmission des données par le SCRIS au
+Service de la santé publique et au Service
+des assurances sociales et de l’hébergement
+
+Coût de l’enquête pour le canton
+
+10 jours équivalents plein-temps par an
+
+26/27
+
+But de l’enquête
+
+Collecter toutes informations, y compris des
+données sensibles, en vue de décrire la
+clientèle des organisations de soins à
+domicile et les prestations de soins et d’aide
+dont celle-ci bénéficie dans le canton, afin
+notamment de mesurer les effets de la mise
+en œuvre de la politique cantonale de soins à
+domicile
+
+Fiche no 24
+
+Adoptée par le Conseil d’Etat le 07.09.2011
+
+27/27
 
 Tableau des modifications ( RLStat )
 
@@ -1704,10 +1740,34 @@ Annexe
 
 Alinéa(s)
 
+431.01.1-11
+
 En vigueur le
+
+modif. en
 
 Etat
 Introduction
+
+(RA/FAO 16.09.2011)
+
+historique
+
+ev le 01.09.2011
+
+(RA/FAO 16.09.2011)
+
+bloc le 07.09.2011
+Actes liés
+Art.
+Annexe
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Modification
 
 historique
 
@@ -1815,69 +1875,14 @@ Fiche no 1
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-1/24
-
-Enquêtes réalisées en application des articles 8 et 9
-de la loi sur la statistique cantonale
-
-Organe responsable de l’enquête
-
-Service cantonal de recherche et
-d’information statistiques (SCRIS)
-
-Définition de l’enquête
-
-Statistique du mouvement de gaz
-
-Objet de l’enquête
-
-Quantités de gaz reçu, produit et consommé
-annuellement
-
-Type et méthode de l’enquête
-
-Exhaustive
-
-Milieux interrogés
-
-Sociétés distributrices et productrices de gaz
-
-Renseignement
-
-Facultatif
-
-Date de l’enquête
-
-–
-
-Périodicité
-
-Annuelle
-
-Milieu participant à l’enquête
-
-–
-
-Dispositions particulières
-
-–
-
-Coût de l’enquête pour le canton
-
-3 jours équivalent plein-temps
-
-But de l’enquête
-
-Connaître la quantité de gaz consommée
-dans le canton et participer à l’estimation de
-la consommation globale d’énergie au
-niveau cantonal
+1/27
 
 Fiche no 2
 
 Adoptée par le Conseil d’Etat le 07.02.2000
+et abrogée par arrêté du 07.09.2011
 
-2/24
+2/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1943,7 +1948,7 @@ Fiche no 3
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-3/24
+3/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -2007,14 +2012,14 @@ Fiche no 4
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-4/24
+4/27
 
 Fiche no 5
 
 Adoptée par le Conseil d’Etat le 07.02.2000
-et supprimée par règlement du 12.08.2009
+et abrogée par règlement du 12.08.2009
 
-5/24
+5/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -2084,7 +2089,7 @@ Fiche no 6
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-6/24
+6/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -2150,7 +2155,7 @@ Fiche no 7
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-7/24
+7/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -2219,7 +2224,7 @@ Fiche no 8
 Adoptée par le Conseil d’Etat le 07.02.2000
 et modifiée par règlement du 18.12.2003
 
-8/24
+8/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -2283,7 +2288,7 @@ Coût de l’enquête pour le canton
 
 15 jours équivalent plein-temps
 
-9/24
+9/27
 
 But de l’enquête
 
@@ -2298,7 +2303,7 @@ Fiche no 9
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-10/24
+10/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -2365,7 +2370,7 @@ Fiche no 10
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-11/24
+11/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -2427,7 +2432,7 @@ Coût de l’enquête pour le canton
 
 25 jours équivalent plein-temps
 
-12/24
+12/27
 
 But de l’enquête
 
@@ -2439,7 +2444,7 @@ Fiche no 11
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-13/24
+13/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -2502,7 +2507,7 @@ Coût de l’enquête pour le canton
 
 80 jours équivalent plein-temps
 
-14/24
+14/27
 
 But de l’enquête
 
@@ -2517,7 +2522,7 @@ Fiche no 12
 Adoptée par le Conseil d’Etat le 07.02.2000
 et modifiée par règlement du 18.12.2003
 
-15/24
+15/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -2561,7 +2566,7 @@ Facultatif
 
 Date de l’enquête
 
-Mai-juin
+Mai - juin
 
 Périodicité
 
@@ -2579,7 +2584,7 @@ Coût de l’enquête pour le canton
 
 100 jours équivalent plein-temps
 
-16/24
+16/27
 
 But de l’enquête
 
@@ -2597,7 +2602,7 @@ Fiche no 13
 Adoptée par le Conseil d’Etat le 07.02.2000
 et modifiée par règlement du 18.12.2003
 
-17/24
+17/27
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -2661,7 +2666,7 @@ complète la statistique administrative des
 hôpitaux, volet de la statistique fédérale des
 établissements de santé
 
-18/24
+18/27
 
 Coût de l’enquête pour le canton
 
@@ -2678,39 +2683,39 @@ Fiche no 14
 
 Adopté par le Conseil d’Etat le 5 mai 2000
 
-19/24
+19/27
 
 Fiche no 15
 
 Adoptée par le Conseil d’Etat le 14.08.2000
-et supprimée par règlement du 18.12.2003
+et abrogée par règlement du 18.12.2003
 
 Fiche no 16
 
 Adoptée par le Conseil d’Etat le 08.10.2001
-et supprimée par règlement du 18.12.2003
+et abrogée par règlement du 18.12.2003
 
 Fiche no 17
 
 Adoptée par le Conseil d’Etat le 12.08.2002
-et supprimée par règlement du 12.08.2009
+et abrogée par règlement du 12.08.2009
 
 Fiche no 18
 
 Adoptée par le Conseil d’Etat le 28.04.2004
-et supprimée par règlement du 12.08.2009
+et abrogée par règlement du 12.08.2009
 
 Fiche no 19
 
 Adoptée par le Conseil d’Etat le 25.08.2004
-et supprimée par règlement du 12.08.2009
+et abrogée par règlement du 12.08.2009
 
 Fiche no 20
 
 Adoptée par le Conseil d’Etat le 16.08.2006
-et supprimée par règlement du 12.08.2009
+et abrogée par règlement du 12.08.2009
 
-20/24
+20/27
 
 Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -2746,7 +2751,7 @@ enfants, structures de coordination de
 l’accueil familial de jour et réseaux
 d’accueil de jour des enfants
 
-Renseignements
+Renseignement
 
 Obligatoire
 
@@ -2766,7 +2771,7 @@ enfants, institutions d’accueil collectif de
 jour des enfants, structures de coordination
 de l’accueil familial de jour
 
-21/24
+21/27
 
 Dispositions particulières
 
@@ -2797,7 +2802,7 @@ Fiche no 21
 
 Adoptée par le Conseil d’Etat le 12.08.2009
 
-22/24
+22/27
 
 Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -2840,7 +2845,7 @@ Milieux interrogés
 Touristes en visite sur 500 sites touristiques
 préalablement sélectionnés
 
-Renseignements
+Renseignement
 
 Facultatis
 
@@ -2858,7 +2863,7 @@ Milieu participant à l’enquête
 Destinations touristiques du Canton de
 Vaud, prestataires touristiques
 
-23/24
+23/27
 
 Dispositions particulières
 
@@ -2880,4 +2885,153 @@ Fiche no 22
 
 Adoptée par le Conseil d’Etat le 03.03.2010
 
-24/24
+24/27
+
+Enquête réalisée en application des articles 8 et 9
+de la loi sur la statistique cantonale
+
+Organe responsable de l’enquête
+
+Service cantonal de recherche et
+d’information statistiques (SCRIS)
+
+Définition de l’enquête
+
+Enquête auprès des producteurs,
+distributeurs et fournisseurs d’énergie
+
+Objet de l’enquête
+
+Production, distribution et fourniture
+d’énergie dans le Canton de Vaud
+
+Type et méthode de l’enquête
+
+Enquête exhaustive par questionnaire
+
+Milieux interrogés
+
+Producteurs, distributeurs et fournisseurs
+dans le domaine de l’énergie actifs dans le
+Canton de Vaud
+
+Renseignement
+
+Obligatoire
+
+Date de l’enquête
+
+1er trimestre
+
+Périodicité
+
+Annuelle
+
+Milieu participant à l’enquête
+
+Service de l’environnement et de l’énergie
+(SEVEN)
+
+Dispositions particulières
+
+Le SEVEN fournit chaque année au SCRIS
+les coordonnées des entreprises soumises à
+l’enquête
+
+Coût de l’enquête pour le canton
+
+20 jours équivalents plein-temps par an
+
+But de l’enquête
+
+Collecter des informations en vue de décrire
+la production, la distribution et la fourniture
+d’énergie dans le canton et d’élaborer la
+statistique globale de l’énergie, afin de
+mesurer les effets de la mise en œuvre de la
+politique énergétique cantonale
+
+Fiche no 23
+
+Adoptée par le Conseil d’Etat le 07.09.2011
+
+25/27
+
+Enquête réalisée en application des articles 8 et 9
+de la loi sur la statistique cantonale
+
+Organe responsable de l’enquête
+
+Service cantonal de recherche et
+d’information statistiques (SCRIS)
+
+Définition de l’enquête
+
+Enquête auprès des organisations de soins
+à domicile
+
+Objet de l’enquête
+
+Clients des organisations de soins à domicile
+et prestations de soins et d’aide dont ils
+bénéficient.
+Variables relevées : numéro d’assurances
+sociales (NAVS13), date de naissance, sexe,
+commune de domicile, type de prestations,
+dates de prestations
+
+Type et méthode de l’enquête
+
+Enquête exhaustive par questionnaire
+
+Milieux interrogés
+
+Organisations de soins à domicile autorisées
+par le Département de la santé et de l’action
+sociale (DSAS)
+
+Renseignement
+
+Obligatoire
+
+Date de l’enquête
+
+1er trimestre
+
+Périodicité
+
+Annuelle
+
+Milieu participant à l’enquête
+
+DSAS
+
+Dispositions particulières
+
+L’anonymat des clients sera assuré lors de la
+transmission des données par le SCRIS au
+Service de la santé publique et au Service
+des assurances sociales et de l’hébergement
+
+Coût de l’enquête pour le canton
+
+10 jours équivalents plein-temps par an
+
+26/27
+
+But de l’enquête
+
+Collecter toutes informations, y compris des
+données sensibles, en vue de décrire la
+clientèle des organisations de soins à
+domicile et les prestations de soins et d’aide
+dont celle-ci bénéficie dans le canton, afin
+notamment de mesurer les effets de la mise
+en œuvre de la politique cantonale de soins à
+domicile
+
+Fiche no 24
+
+Adoptée par le Conseil d’Etat le 07.09.2011
+
+27/27
