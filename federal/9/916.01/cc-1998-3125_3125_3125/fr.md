@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20110801-fr-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20110901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20110901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er août 2011)
+du 7 décembre 1998 (Etat le 1er septembre 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -169,7 +169,7 @@ droits de douane des numéros du tarif douanier 1001.9032, 1002.0032,
 blé importé, majoré des droits de douane et de la contribution au fonds de garantie,
 et le prix de référence de 56 francs par 100 kilogrammes se situe dans une fourchette
 de plus ou de moins 3 francs par 100 kilogrammes. La somme des droits de douane
-et de la contribution au fonds de garantie ne peut excéder 23 francs par 100 kilogrammes. 18
+et de la contribution au fonds de garantie ne peut excéder 23 francs par 100 kilogrammes.18
 3 ...19
 4 La base de calcul pour la détermination des droits de douane est le prix du marché
 
@@ -511,7 +511,7 @@ l’office, d’effectuer les contrôles.
 4 Un produit agricole indigène ne peut faire l’objet qu’une seule fois d’une presta-
 
 tion en faveur de la production suisse.
-5 ... 30
+5 ...30
 
 Section 3a31
 Attribution selon l’ordre d’arrivée des demandes d’autorisation
@@ -729,7 +729,7 @@ ral d’importation délivré par réservesuisse, conformément à l’art. 8 de
 le temps, conformément à l’annexe 4b. L’office peut modifier à l’annexe 4b les
 parties de contingents tarifaires et les périodes. Il peut, de plus, modifier le début de
 la période contingentaire afin qu’il ne tombe pas un jour férié officiel, un samedi ou
-un dimanche. 37
+un dimanche.37
 4 En cas de pénurie sur le marché intérieur, le DFE peut relever temporairement le
 
 contingent tarifaire de céréales panifiables après avoir consulté les milieux concernés.38
@@ -1288,9 +1288,8 @@ de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l’O du
 l’O du 14 nov. 2007 (RO 2007 6225), le ch. IV al. 1 de l’O du 25 juin 2008
 (RO 2008 3559), le ch. I de l’O du 6 mai 2009 (RO 2009 2585), le ch. I des O du DFE du
 23 nov. 2010 (RO 2010 5539), du 23 mars 2011 (RO 2011 1209), de l’O du 25 mai 2011
-(RO 2011 2395), de l’O du DFE du 21 juin 2011 (RO 2011 2923), de l’O de l’OFAG du
-21 juin 2011 (RO 2011 3159) et du 20 juillet 2011, en vigueur depuis le 1er août 2011
-(RO 2011 3567).
+(RO 2011 2395), de l’O du DFE du 21 juin 2011 (RO 2011 2923) et de l’O de l’OFAG du
+23 août 2011, en vigueur depuis le 1er sept 2011 (RO 2011 3977).
 
 19
 
@@ -2562,24 +2561,6 @@ douane
 Numéro
 du tarif
 
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
-
 0505.9011
 0511.9919
 0713.1011
@@ -2682,6 +2663,12 @@ douane
 1008.9033
 1008.9071
 
+30
+
+Droit de
+douane
+[1]
+
 6.00
 6.00
 0.70
@@ -2707,7 +2694,7 @@ douane
 12.00
 0.00
 43.00
-7.00
+12.00 *
 0.95
 3.35
 0.10
@@ -2715,6 +2702,9 @@ douane
 8.00
 14.00
 0.40
+
+Numéro
+du tarif
 
 0511.9110
 0709.9091
@@ -2750,8 +2740,12 @@ douane
 1008.9034
 1101.0051
 
+Droit de
+douane
+[1]
+
 0.00
-7.00
+12.00 *
 1.25
 0.70
 6.00
@@ -2775,7 +2769,7 @@ douane
 1.80
 45.90
 0.85
-0.70
+1.20 *
 0.00
 0.00
 0.95
@@ -2783,6 +2777,9 @@ douane
 0.25
 1.40
 18.00
+
+Numéro
+du tarif
 
 0511.9911
 0712.9070
@@ -2818,8 +2815,12 @@ douane
 1008.9041
 1101.0059
 
+Droit de
+douane
+[1]
+
 5.00
-7.00
+12.00 *
 7.00
 0.35
 0.60
@@ -2842,7 +2843,7 @@ douane
 2.75
 42.00
 0.00
-1.75
+3.00 *
 0.95
 3.35
 0.95
@@ -2851,8 +2852,6 @@ douane
 57.00
 0.95
 15.00
-
-30
 
 916.01
 
@@ -2867,24 +2866,6 @@ douane
 
 Numéro
 du tarif
-
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
 
 1102.1051
 1102.9052
@@ -3054,6 +3035,10 @@ douane
 1214.1010
 1501.0012
 
+Droit de
+douane
+[1]
+
 15.00
 18.00
 18.00
@@ -3063,7 +3048,7 @@ douane
 20.00
 18.00
 24.00
-12.00
+17.00 *
 2.00
 23.00
 0.00
@@ -3107,8 +3092,11 @@ douane
 8.00
 16.00
 0.00
+4.00 *
 0.00
-0.00
+
+Numéro
+du tarif
 
 1102.2020
 1103.1111
@@ -3166,7 +3154,11 @@ douane
 1214.9011
 1501.0013
 
-9.00
+Droit de
+douane
+[1]
+
+14.00 *
 4.85
 4.85
 10.35
@@ -3221,6 +3213,9 @@ douane
 0.00
 0.00
 0.00
+
+Numéro
+du tarif
 
 1102.9013
 1103.1112
@@ -3278,9 +3273,13 @@ douane
 1214.9019
 1501.0022
 
+Droit de
+douane
+[1]
+
 17.00
 18.00
-12.00
+17.00 *
 9.00
 20.00
 18.00
@@ -3331,42 +3330,15 @@ douane
 15.00
 7.00
 0.00
-0.00
+2.00 *
 0.00
 
 31
 
 916.01
 
-Agriculture
-
 Numéro
 du tarif
-
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
-Droit de
-douane
-[1]
 
 1501.0023
 1503.0010
@@ -3397,6 +3369,12 @@ douane
 3505.1010
 3823.1210
 
+Agriculture
+
+Droit de
+douane
+[1]
+
 12.00
 7.00
 0.00
@@ -3413,18 +3391,21 @@ douane
 0.00
 0.00
 0.00
-3.00
+0.00 *
 0.00
 0.00
-4.00
+6.00 *
 0.00
-2.00
-1.00
+0.00 *
+5.00 *
 13.00
 10.00
 0.00
 0.00
 5.00
+
+Numéro
+du tarif
 
 1502.0011
 1504.1091
@@ -3455,6 +3436,10 @@ douane
 3505.2010
 3823.1910
 
+Droit de
+douane
+[1]
+
 2.00
 0.00
 12.00
@@ -3475,14 +3460,21 @@ douane
 10.00
 0.00
 0.00
-0.00
+13.00 *
 1.00
-1.00
+5.00 *
 2.00
-0.00
-162.45
+10.00 *
+162.55 *
 13.00
 0.00
+
+Numéro
+du tarif
+
+Droit de
+douane
+[1]
 
 1502.0012
 1504.2010
@@ -3530,15 +3522,18 @@ douane
 0.00
 0.00
 17.00
+6.00 *
+0.00
+3.00 *
+0.00
+0.00
 4.00
-0.00
-0.00
-0.00
-0.00
-4.00
-0.00
-7.25
+1.00 *
+8.55 *
 19.00
+
+Numéro
+du tarif
 
 1502.0019
 1504.3010
@@ -3568,6 +3563,10 @@ douane
 2309.9089
 3823.1110
 
+Droit de
+douane
+[1]
+
 0.00
 0.00
 0.00
@@ -3586,15 +3585,17 @@ douane
 3.00
 0.00
 19.00
-8.00
+10.00 *
 9.00
 0.00
 0.00
 6.00
 0.00
-7.25
-7.25
+8.55 *
+8.55 *
 0.00
+
+[1] Les droits de douane modifiés sont signalés par un «*»
 
 13.2 Numéros du tarif douanier non soumis au régime du PGI
 0713.1012
@@ -3617,8 +3618,6 @@ douane
 1103.2091
 1104.1991
 1104.2921
-1107.1011
-1108.1110
 
 32
 
@@ -3642,8 +3641,6 @@ douane
 1104.1210
 1104.2210
 1104.2931
-1107.1091
-1108.1210
 
 0713.1092
 0713.3112
@@ -3665,8 +3662,6 @@ douane
 1104.1911
 1104.2310
 1104.2991
-1107.2011
-1108.1310
 
 0713.2012
 0713.3113
@@ -3688,22 +3683,28 @@ douane
 1104.1921
 1104.2911
 1104.3091
-1107.2091
-1108.1410
 
 916.01
 
 Importations agricoles
 
+1107.1011
+1108.1110
 1108.1911
 1209.2912
 
+1107.1091
+1108.1210
 1108.1991
 1209.9912
 
+1107.2011
+1108.1310
 1108.2010
 1213.0091
 
+1107.2091
+1108.1410
 1201.0091
 1214.9011
 
@@ -3764,8 +3765,6 @@ Texte complémentaire
 1092
 1093
 2012
-1107 2092
-2093
 
 1.00
 14.10
@@ -3811,8 +3810,6 @@ Texte complémentaire
 43.70
 43.70
 43.70
-43.70
-43.70
 
 Pas de PGI exigé
 Pas de PGI exigé
@@ -3848,8 +3845,6 @@ Pas de PGI exigé
 Pas de PGI exigé
 Pas de PGI exigé
 Pas de PGI exigé
-Pas de PGI exigé
-Pas de PGI exigé
 
 33
 
@@ -3869,6 +3864,8 @@ Texte complémentaire
 
 (Fr.)
 
+1107 2092
+2093
 2099
 1201. 0099
 1202. 1099
@@ -3909,6 +3906,8 @@ Texte complémentaire
 9919
 
 43.70
+43.70
+43.70
 –.10
 –.10
 –.10
@@ -3916,6 +3915,8 @@ Texte complémentaire
 –.10
 –.10
 
+Pas de PGI exigé
+Pas de PGI exigé
 Pas de PGI exigé
 PGI exigé pour les semences
 pas de PGI exigé
