@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Übereinkommen vom 28. Mai 1999 zur Vereinheitlichung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr"
 lang: "de"
-version: "2009-12-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20091230/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20091230-de-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20110901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20110901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 17. Dezember 20042
 Schweizerische Ratifikationsurkunde hinterlegt am 7. Juli 2005
 Inkrafttreten für die Schweiz am 5. September 2005
 
-(Stand am 30. Dezember 2009)
+(Stand am 1. September 2011)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des bedeutenden Beitrags, den das am 12. Oktober 19293 in Warschau unterzeichnete Abkommen zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr (im Folgenden als «Warschauer Abkommen»
@@ -389,15 +389,18 @@ der Schaden verursacht wurde, während der Luftbeförderung eingetreten ist.
 
 Zerstörung, der Verlust oder die Beschädigung der Güter durch einen oder mehrere
 der folgenden Umstände verursacht wurde:
-a)
 
-die Eigenart der Güter oder ein ihnen innewohnender Mangel;
 7
 
 0.748.411
-b)
 
 Luftfahrt
+
+a)
+
+die Eigenart der Güter oder ein ihnen innewohnender Mangel;
+
+b)
 
 mangelhafte Verpackung der Güter durch eine andere Person als den Luftfrachtführer oder seine Leute;
 
@@ -1182,7 +1185,7 @@ des Protokolls von Guatemala-Stadt und der Protokolle von Montreal übermittelt.
 
 Luftfahrt
 
-Geltungsbereich am 2. Dezember 200913
+Geltungsbereich am 1. September 201113
 Vertragsstaaten
 
 Ratifikation
@@ -1192,6 +1195,8 @@ Inkrafttreten
 
 Ägypten
 Albanien
+Argentinien*
+Armenien
 Australien
 Bahrain
 Barbados
@@ -1206,35 +1211,35 @@ Chile*
 Chinaa
 Macau
 Cook-Inseln
+Costa Rica
 Dänemarkb
 Deutschland*
 Dominikanische Republik
 Ecuador
 El Salvador
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)*
+Europäische Union*
 Finnland*
 Frankreich
 Gambia
+Georgien
 Griechenland
 Indien
 Irland
 Island
+Israel
 Italien
 Jamaika
 Japan*
 Jordanien
-Kamerun
-Kanada*
-Kap Verde
-Katar*
-Kenia
 
 24. Februar
 2005 B
 20. Oktober
 2004 B
+16. Dezember 2009 B
+16. April
+2010
 25. November 2008
 2. Februar
 2001 B
@@ -1261,6 +1266,8 @@ Kenia
 2005
 22. Mai
 2007 B
+9. Juni
+2011
 29. April
 2004
 29. April
@@ -1271,10 +1278,41 @@ Kenia
 7. November 2007 B
 10. April
 2003
+29. April
+2004
+29. April
+2004
+29. April
+2004
+10. März
+2004 B
+20. Dezember 2010 B
+22. Juli
+2002
+1. Mai
+2009 B
+29. April
+2004
+17. Juni
+2004
+19. Januar
+2011 B
+29. April
+2004
+7. Juli
+2009
+20. Juni
+2000 B
+12. April
+2002
 
 25. April
 2005
 19. Dezember 2004
+14. Februar
+2010
+15. Juni
+2010
 24. Januar
 2009
 4. November 2003
@@ -1299,6 +1337,8 @@ Kenia
 2005
 21. Juli
 2007
+8. August
+2011
 28. Juni
 2004
 28. Juni
@@ -1309,39 +1349,6 @@ Kenia
 6. Januar
 2008
 4. November 2003
-
-29. April
-2004
-29. April
-2004
-29. April
-2004
-10. März
-2004 B
-22. Juli
-2002
-1. Mai
-2009 B
-29. April
-2004
-17. Juni
-2004
-29. April
-2004
-7. Juli
-2009
-20. Juni
-2000 B
-12. April
-2002
-5. September 2003
-19. November 2002
-23. August
-2004 B
-15. November 2004 B
-7. Januar
-2002
-
 28. Juni
 2004
 28. Juni
@@ -1350,6 +1357,8 @@ Kenia
 2004
 9. Mai
 2004
+18. Februar
+2011
 4. November 2003
 30. Juni
 2009
@@ -1357,23 +1366,19 @@ Kenia
 2004
 16. August
 2004
+20. März
+2011
 28. Juni
 2004
 5. September 2009
 4. November 2003
-4. November 2003
-4. November 2003
-4. November 2003
-22. Oktober
-2004
-14. Januar
-2005
 4. November 2003
 
 13
 
 22
 
+AS 2005 4416, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63 und 2011 4321.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
 EDA (http://www.eda.admin.ch/vertraege).
 
@@ -1389,6 +1394,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kamerun
+Kanada*
+Kap Verde
+Katar*
+Kenia
 Kolumbien
 Korea (Süd-)
 Kroatien
@@ -1403,11 +1413,13 @@ Malaysia*
 Malediven
 Mali
 Malta
+Marokko
 Mazedonien
 Mexiko
 Moldau
 Monaco
 Mongolei
+Montenegro
 Namibia
 Neuseeland
 Tokelau
@@ -1426,14 +1438,14 @@ Rumänien
 Saudi-Arabien
 Schweden
 Schweiz
-Singapur*
-Slowakei
-Slowenien
-Spanien*
-St. Vincent und die Grenadinen
-Südafrika
-Syrien
 
+5. September 2003
+19. November 2002
+23. August
+2004 B
+15. November 2004 B
+7. Januar
+2002
 28. März
 2003
 30. Oktober
@@ -1458,6 +1470,8 @@ Syrien
 2008 B
 5. Mai
 2004
+15. April
+2010 B
 15. Mai
 2000 B
 20. November 2000
@@ -1467,6 +1481,8 @@ Syrien
 2004
 5. Oktober
 2004 B
+15. Januar
+2010 B
 27. September 2001
 18. November 2002
 18. November 2002
@@ -1498,19 +1514,14 @@ Syrien
 2004
 7. Juli
 2005
-17. September 2007 B
-11. Oktober
-2000
-27. März
-2002
-29. April
-2004
-29. März
-2004 B
-22. November 2006
-18. Juli
-2002 B
 
+4. November 2003
+4. November 2003
+22. Oktober
+2004
+14. Januar
+2005
+4. November 2003
 4. November 2003
 29. Dezember 2007
 23. März
@@ -1534,6 +1545,8 @@ Syrien
 2008
 4. Juli
 2004
+14. Juni
+2010
 4. November 2003
 4. November 2003
 17. Mai
@@ -1541,6 +1554,8 @@ Syrien
 17. Oktober
 2004
 4. Dezember 2004
+16. März
+2010
 4. November 2003
 4. November 2003
 4. November 2003
@@ -1566,16 +1581,6 @@ Syrien
 28. Juni
 2004
 5. September 2005
-16. November 2007
-4. November 2003
-4. November 2003
-28. Juni
-2004
-28. Mai
-2004
-21. Januar
-2007
-4. November 2003
 23
 
 0.748.411
@@ -1589,9 +1594,19 @@ Beitritt (B)
 
 Inkrafttreten
 
+Serbien
+Seychellen
+Singapur*
+Slowakei
+Slowenien
+Spanien*
+St. Vincent und die Grenadinen
+Südafrika
+Syrien
 Tansania
 Tonga
 Tschechische Republik*
+Türkei
 Ukraine
 Ungarn
 Uruguay
@@ -1601,10 +1616,27 @@ Vereinigte Staaten*
 Vereinigtes Königreich
 Zypern
 
+3. Februar
+2010 B
+13. September 2010 B
+17. September 2007 B
+11. Oktober
+2000
+27. März
+2002
+29. April
+2004
+29. März
+2004 B
+22. November 2006
+18. Juli
+2002 B
 11. Februar
 2003 B
 20. November 2003 B
 16. November 2000
+25. Januar
+2011
 6. März
 2009 B
 8. November 2004 B
@@ -1618,10 +1650,25 @@ Zypern
 2004
 20. November 2002 B
 
+4. April
+2010
+12. November 2010
+16. November 2007
+4. November 2003
+4. November 2003
+28. Juni
+2004
+28. Mai
+2004
+21. Januar
+2007
+4. November 2003
 4. November 2003
 19. Januar
 2004
 4. November 2003
+26. März
+2011
 6. Mai
 2009
 7. Januar
@@ -1646,7 +1693,7 @@ b
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
 Texte können auf der Internetseite der Internationalen Zivilluftfahrtsorganisation:
-http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+http://www.icao.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
 Das Übereink. gilt nicht für die Besondere Verwaltungsregion (SAR) Hong Kong.
 Das Übereink. gilt nicht für die Färöer.
