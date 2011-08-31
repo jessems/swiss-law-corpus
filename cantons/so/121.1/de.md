@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "121.1"
 title: "Kantonsratsgesetz"
 lang: "de"
-version: "2010-09-03"
-source: "https://bgs.so.ch/api/de/texts_of_law/121.1/versions/3751/show_as_json"
+version: "2011-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/121.1/versions/3855/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15058"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsgesetz
 
-Vom 24.09.1989 (Stand 03.09.2010)
+Vom 24.09.1989 (Stand 01.09.2011)
 
 Der Kantonsrat von Solothurn
 
@@ -91,7 +91,8 @@ beschliesst:
 - d) behandelt Vorstösse, die den Rat in eigener Sache betreffen;
 - e) verfügt über den allgemeinen Kredit des Kantonsrates;
 - f) genehmigt die Verhandlungsprotokolle des Rates;
-- g) erledigt weitere ihm vom Rat übertragene Aufgaben.
+- g) erledigt weitere ihm vom Rat übertragene Aufgaben;
+- h)\* entscheidet über die Genehmigung von Demissionen nach dem Gesetz über das Staatspersonal (Staatspersonalgesetz, StPG) vom 27. September 1992.
 
 <sup>2</sup> Die Ratsleitung ist ermächtigt, Vernehmlassungen zu staatsrechtlichen Beschwerden gegen kantonsrätliche Erlasse oder Beschlüsse an das Bundesgericht zu richten oder dem Regierungsrat hiefür Auftrag und Vollmacht zu erteilen.
 
@@ -605,6 +606,7 @@ GS 91, 464
 | 04.12.2007 | 01.01.2008 | § 28 Abs. 1 | geändert | - |
 | 29.10.2008 | 01.01.2009 | § 40<sup>bis</sup> | eingefügt | - |
 | 19.05.2010 | 03.09.2010 | § 26<sup>bis</sup> | eingefügt | - |
+| 22.03.2011 | 01.09.2011 | § 10 Abs. 1, h) | eingefügt | GS 9, 2011 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -616,6 +618,7 @@ GS 91, 464
 | § 6<sup>bis</sup> | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | § 7 Abs. 1 | 21.02.2001 | 01.01.2003 | geändert | - |
 | § 10 Abs. 1, b) | 19.06.2002 | 03.05.2005 | geändert | - |
+| § 10 Abs. 1, h) | 22.03.2011 | 01.09.2011 | eingefügt | GS 9, 2011 |
 | § 17 Abs. 2 | 21.02.2001 | 01.01.2003 | geändert | - |
 | § 18 | 21.02.2001 | 01.01.2003 | totalrevidiert | - |
 | § 25 Abs. 1, e) | 21.02.2001 | 01.01.2003 | geändert | - |
