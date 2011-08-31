@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.541"
 title: "Promotionsordnung für die Diplomausbildung zur Pflegefachfrau HF oder zum Pflegefachmann HF am Zentrum für Ausbildung im Gesundheitswesen Kanton Zürich"
 lang: "de"
-version: "2008-03-01"
-source: "https://zh.odat.ch/cc/413.541-061.html"
+version: "2011-09-01"
+source: "https://zh.odat.ch/cc/413.541-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22653"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -18,11 +18,14 @@ Die Bildungsdirektion verordnet:
 
 # A. Allgemeines
 
-###### § 1 Ausbildungsdauer
+###### § 1[^2] Ausbildungsdauer
 
-<sup>1</sup> Die Diplomausbildung zur Pflegefachfrau HF oder zum Pflegefachmann HF dauert drei Jahre.
+<sup>1</sup> Die Diplomausbildung zur Pflegefachfrau HF oder zum Pflegefachmann HF dauert
 
-<sup>2</sup> Jedes Ausbildungsjahr besteht aus einem Semester im Lernbereich Schule und einem Semester im Lernbereich Praxis.
+- a. im Vollzeit-Studiengang drei Jahre,
+- b. im berufsbegleitenden Bildungsgang höchstens vier Jahre.
+
+<sup>2</sup> Der Vollzeit-Studiengang besteht je Ausbildungsjahr aus einem Semester im Lernbereich Schule und einem Semester im Lernbereich Praxis. Der berufsbegleitende Bildungsgang besteht aus Modulen in denselben Lernbereichen.
 
 ###### § 2 Lernbereiche
 
@@ -32,7 +35,7 @@ Die Semester im Lernbereich Schule gliedern sich in Basis-, Arbeitsfeld-, Festig
 
 ###### § 3 Allgemeine Promotionsbestimmungen
 
-<sup>1</sup> Jedes Semester wird mit einer Promotion abgeschlossen.
+<sup>1</sup> Jedes Semester bzw. jedes Modul wird mit einer Promotion abgeschlossen.[^2]
 
 <sup>2</sup> Die Beurteilung beruht auf den zu erreichenden Kompetenzen gemäss dem Rahmenlehrplan für den Bildungsgang zur diplomierten Pflegefachfrau HF / zum diplomierten Pflegefachmann HF der Nationalen Dach-Organisation der Arbeitswelt Gesundheit (OdA Santé). Die Kriterien werden den Studierenden vorgängig bekannt gegeben.
 
@@ -64,17 +67,23 @@ F:
 
 nicht bestanden
 
-###### § 5 Qualifikation im Lernbereich Schule
+###### § 5[^2] Qualifikationsbereich Schule
 
-<sup>1</sup> Die Qualifikation im Lernbereich Schule erfolgt durch den Abschluss aller Module des jeweiligen Semesters.
+<sup>1</sup> Die Qualifikation im Lernbereich Schule erfolgt
+
+- a. im Vollzeit-Studiengang durch den Abschluss aller Module des Semesters,
+- b. im berufsbegleitenden Bildungsgang durch den Abschluss aller Module.
 
 <sup>2</sup> Die Schulleitung kann Präsenzverpflichtungen festlegen.
 
-###### § 6 Qualifikation im Lernbereich Praxis
+###### § 6[^2] Qualifikation im Lernbereich Praxis
 
-<sup>1</sup> Die Qualifikation im Lernbereich Praxis erfolgt am Ende des Semesters in Form eines schriftlichen Berichts.
+<sup>1</sup> Die Qualifikation im Lernbereich Praxis erfolgt in Form eines schriftlichen Berichts
 
-<sup>2</sup> Der Bericht wird anhand eines konkreten und überprüfbaren Kompetenzenkatalogs durch die jeweiligen Bezugspersonen der Studierenden und in der Verantwortung der Praktikumsinstitution erstellt.
+- a. im Vollzeit-Studiengang am Ende des Semesters,
+- b. im berufsbegleitenden Bildungsgang in der Mitte und am Ende der Ausbildung.
+
+<sup>2</sup> Der Bericht wird anhand eines konkreten und überprüfbaren Kompetenzenkatalogs durch die jeweiligen Bezugspersonen der Studierenden und in der Verantwortung der Praktikums- oder Anstellungsinstitution erstellt.
 
 # C. Promotionsentscheide
 
@@ -86,11 +95,11 @@ Voraussetzungen für die Promotion sind genügende Qualifikationen in allen Modu
 
 Wegen entschuldigter Abwesenheit nicht abgelegte Prüfungen oder schriftliche Arbeiten gemäss § 5 sind an einem von der Schulleitung festzusetzenden Termin nachzuholen.
 
-###### § 9 Wiederholung von Semestern und Modulabschlüssen
+###### § 9[^2] Wiederholen von Semestern und Modulen
 
-<sup>1</sup> Jeder Modulabschluss nach § 5 kann einmal wiederholt werden. Werden die Promotionsbedingungen nicht erfüllt, ist das Semester zu wiederholen.
+<sup>1</sup> Jeder Modulabschluss nach § 5 kann einmal wiederholt werden. Werden die Promotionsbedingungen nicht erfüllt, ist das Semester bzw. das Modul zu wiederholen.
 
-<sup>2</sup> Jedes Semester kann einmal wiederholt werden.
+<sup>2</sup> Jedes Semester bzw. jedes Modul kann einmal wiederholt werden.
 
 ###### § 10 Unregelmässigkeiten
 
@@ -104,7 +113,10 @@ Das Ausbildungsverhältnis wird aufgelöst, wenn die Promotionsbedingungen auch 
 
 ###### § 12 Diplomprüfung
 
-<sup>1</sup> Die Zulassung zur Diplomprüfung setzt den Abschluss des fünften Semesters voraus.
+<sup>1</sup> Die Zulassung zur Diplomprüfung setzt voraus:[^2]
+
+- a. im Vollzeit-Studiengang den Abschluss des fünften Semesters,
+- b. im berufsbegleitenden Bildungsgang den Abschluss aller schulischen und praktischen Module bis und mit der letzten Praxisqualifikation.
 
 <sup>2</sup> Die Diplomprüfung setzt sich wie folgt zusammen:
 
@@ -124,19 +136,19 @@ Das Ausbildungsverhältnis wird aufgelöst, wenn die Promotionsbedingungen auch 
 
 <sup>1</sup> Anhand des Fachgesprächs zeigen die Studierenden auf, dass sie Fachthemen vernetzen und den Zusammenhang zwischen den Arbeitsfeldern herstellen können.
 
-<sup>2</sup> Das Fachgespräch dauert 30 Minuten und wird von mindestens je einer Expertin oder einem Experten der Schule und einer Praktikumsinstitution durchgeführt. Diese bewerten einvernehmlich und protokollieren ihren Entscheid. Wird keine Einigung erzielt, entscheidet die Rektorin oder der Rektor.
+<sup>2</sup> Das Fachgespräch dauert 30 Minuten und wird von mindestens je einer Expertin oder einem Experten der Schule und einer Praktikums- oder Anstellungsinstitution durchgeführt. Diese bewerten einvernehmlich und protokollieren ihren Entscheid. Wird keine Einigung erzielt, entscheidet die Rektorin oder der Rektor.[^2]
 
 ###### § 15 Praktikumsqualifikation
 
 <sup>1</sup> Die Praktikumsqualifikation im letzten Praxiseinsatz bildet den praktischen Abschluss des Studiums. Die Studierenden erbringen den Nachweis, dass sie komplexe Pflegesituationen umfassend bearbeiten und eigene Erfahrungen einbringen können.
 
-<sup>2</sup> Die Qualifikation erfolgt in Form eines schriftlichen Berichts anhand eines konkreten und überprüfbaren Kompetenzenkatalogs durch die jeweiligen Bezugspersonen der Studierenden und in der Verantwortung der Praktikumsinstitution.
+<sup>2</sup> Die Qualifikation erfolgt in Form eines schriftlichen Berichts anhand eines konkreten und überprüfbaren Kompetenzenkatalogs durch die jeweiligen Bezugspersonen der Studierenden und in der Verantwortung der Praktikums- oder Anstellungsinstitution.[^2]
 
 ###### § 16 Wiederholung der Diplomprüfung
 
 <sup>1</sup> Sind Diplomarbeit und/oder Fachgespräch ungenügend, können sie einmal wiederholt werden.
 
-<sup>2</sup> Wird das Abschlusspraktikum als ungenügend beurteilt, kann es frühestens nach sechs Monaten einmal wiederholt werden.
+<sup>2</sup> Wird das Abschlusspraktikum bzw. die Abschlusspraxisqualifikation als ungenügend beurteilt, kann es bzw. sie frühestens nach sechs Monaten einmal wiederholt werden.[^2]
 
 ###### § 17 Unregelmässigkeiten
 
@@ -188,9 +200,9 @@ Die Promotionskommission tritt nach Bedarf zusammen. Die Schulleitung legt die S
 
 ###### § 24 Rechtsmittel
 
-<sup>1</sup> Gegen Entscheide der Promotionskommission kann nach Massgabe des Verwaltungsrechtspflegegesetzes[^2] innert 30 Tagen seit der Mitteilung der Anordnung Einsprache erhoben werden.
+<sup>1</sup> Gegen Entscheide der Promotionskommission kann nach Massgabe des Verwaltungsrechtspflegegesetzes[^3] innert 30 Tagen seit der Mitteilung der Anordnung Einsprache erhoben werden.
 
-<sup>2</sup> Einspracheentscheide der Promotionskommission können nach Massgabe des Verwaltungsrechtspflegegesetzes[^2] innert 30 Tagen seit der Mitteilung der Anordnung bei der Bildungsdirektion angefochten werden.
+<sup>2</sup> Einspracheentscheide der Promotionskommission können nach Massgabe des Verwaltungsrechtspflegegesetzes[^3] innert 30 Tagen seit der Mitteilung der Anordnung bei der Bildungsdirektion angefochten werden.
 
 ###### § 25 Inkrafttreten
 
@@ -201,4 +213,5 @@ Diese Promotionsordnung tritt am 1. März 2008 in Kraft. Sie ersetzt für neue D
 Für Studierende, die ihre Ausbildung vor Inkrafttreten dieser Promotionsordnung begonnen haben, gilt bis zum Abschluss der Ausbildung die Promotionsordnung für die Diplomausbildung zur Pflegefachfrau HF oder zum Pflegefachmann HF am Zentrum für Ausbildung im Gesundheitswesen Kanton Zürich vom 15. August 2006.
 
 [^1]: OS 63, 154.
-[^2]: LS 175.2.
+[^2]: Fassung gemäss B vom 20. Oktober 2011 (OS 66, 923; ABl 2011, 3246). In Kraft seit 1. September 2011.
+[^3]: LS 175.2.
