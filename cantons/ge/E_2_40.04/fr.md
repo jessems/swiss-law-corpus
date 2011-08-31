@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 40.04"
 title: "Règlement relatif à la prévoyance professionnelle des magistrats du pouvoir judiciaire"
 lang: "fr"
-version: "2009-07-30"
-source: "https://www.lexfind.ch/tolv/174525/fr"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/174526/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31334"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 12 décembre 2001
 (Entrée en vigueur : 1 er janvier 2002)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 Application du droit fédéral
 L’inscription au registre de la prévoyance professionnelle de la caisse de prévoyance des magistrats du pouvoir judiciaire implique de respecter les lois fédérales en la matière, soit :
@@ -34,8 +34,9 @@ Art. 2 Administration
 année.
 Art. 3 Cotisations
 1 Les cotisations sont prélevées en 12 mensualités par retenues sur 12,26/13 du traitement annuel de base à l'exclusion de toute indemnité ou prime. (1)
-2 Le taux de la cotisation est fixé à 6,5% dès le 1 er janvier 2001, par équivalence avec le taux du personnel de l’Etat (8% des traitements de base moins une déduction de coordination
-AVS, selon l’art. 54 des statuts de la CIA et l’art. 1 de l’annexe aux statuts de la CIA).
+2 Le taux de cotisation est fixé à 7,3%, par équivalence avec le taux de cotisation de la Caisse de prévoyance du personnel enseignant de l’instruction publique et des fonctionnaires de
+l’administration du canton de Genève (CIA), applicable au personnel de l'Etat (9% des traitements de base diminué d'une déduction de coordination définie à l'article 1 de l'annexe aux
+statuts de la CIA).(3)
 3 Une modification du taux des cotisations de la CIA entraîne ipso facto une recalculation du taux des cotisations de la caisse de prévoyance des magistrats du pouvoir judiciaire.
 Art. 4 Pension de retraite partielle
 1 Le magistrat ayant droit à une pension de retraite peut demander à exercer sa charge à temps partiel.
@@ -65,6 +66,12 @@ Modifications du 16 mars 2009
 2 Si le traitement assuré, tel que défini par l'article 9, alinéa 2, de la loi concernant le traitement et la retraite des magistrats du pouvoir judiciaire, du 26 novembre 1919, à compter du
 1 er janvier 2009, est inférieur au traitement assuré au 31 décembre 2008, pour un taux d’activité identique, le traitement assuré au 31 décembre 2008 sert de référence pour le calcul
 des prestations.
+Modifications du 24 août 2011
+
+3 La cotisation de l'article 3, alinéa 2, est portée progressivement de 6,5% à 7,3% selon le calendrier suivant :
+a) dès le 1 er septembre 2011 : 6,8%;
+b) dès le 1 er janvier 2012 : 7%;
+c) dès le 1 er janvier 2013 : 7,3%. (3)
 
 RSG
 
@@ -84,10 +91,13 @@ Entrée en vigueur
 
 16.03.2009
 22.07.2009
+24.08.2011
 
 01.01.2009
 30.07.2009
+01.09.2011
 
 Modifications :
 1. n. : 7; n.t. : 3/1
 2. n. : 5A
+3. n. : 7/3; n.t. : 3/2
