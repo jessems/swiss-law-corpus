@@ -4,8 +4,8 @@ sr: "281.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/101"
 title: "Verordnung des EJPD vom 9. Februar 2011 über die elektronische Übermittlung im Betreibungswesen"
 lang: "de"
-version: "2011-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20110301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20110301-de-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20110901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20110901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ im Bereich Schuldbetreibung und Konkurs
 
 281.112.1
 
-vom 9. Februar 2011 (Stand am 1. März 2011)
+vom 9. Februar 2011 (Stand am 1. September 2011)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 gestützt auf Artikel 14 Absätze 1 und 2 der Verordnung vom 18. Juni 20101
@@ -117,10 +117,11 @@ c.
 Datenübermittlung: Grundlagen zur technischen Einbindung in den
 eSchKG-Verbund.
 
-2 Der verbindliche eSchKG-Standard setzt sich zusammen aus:
+2 Der verbindliche eSchKG-Standard setzt sich zusammen aus
 
 3
 4
+5
 
 2
 
@@ -130,15 +131,16 @@ dem Datenmodell eSchKG 1.1a3;
 
 b.
 
-den folgenden Handbüchern zu eSchKG 1.14:
-1. White Book, Version 1.1 vom September 2009,
-2. Orange Book, Version 1.1 vom September 2009,
-3. Blue Book, Version 1.1 vom März 2010, inkl. Appendices 1 (Version
-vom März 2010) und 2 (Version vom März 2010),
-4. Red Book, Version 1.1 vom März 2010.
+den folgenden Handbüchern zu eSchKG4:
+1. White Book, Version 1.1a vom Juni 2011,
+2. Orange Book, Version vom Juni 2011,
+3. Blue Book, Version 1.1a vom Juni 2011, inkl. Appendices 1 (Version 1.1a vom Juni 2011) und 2 (Version 1.1a vom Juni 2011),
+4. Red Book, Version vom Juni 2011.5
 
 Das Datenmodell wird auf www.eschkg.ch veröffentlicht.
 Die Handbücher werden auf www.eschkg.ch veröffentlicht.
+Fassung gemäss Ziff. I der V des EJPD vom 16. Aug. 2011, in Kraft seit 1. Sept. 2011
+(AS 2011 3791).
 
 Elektronische Übermittlung
 

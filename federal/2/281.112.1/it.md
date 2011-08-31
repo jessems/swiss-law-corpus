@@ -4,8 +4,8 @@ sr: "281.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/101"
 title: "Ordinanza del DFGP del 9 febbraio 2011 sulla comunicazione per via elettronica nel settore esecuzione"
 lang: "it"
-version: "2011-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20110301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20110301-it-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20110901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nel settore esecuzione e fallimento
 
 281.112.1
 
-del 9 febbraio 2011 (Stato 1° marzo 2011)
+del 9 febbraio 2011 (Stato 1° settembre 2011)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 visto l’articolo 14 cpv. 1 e 2 dell’ordinanza del 18 giugno 20101 sulla
@@ -107,27 +107,30 @@ c.
 
 trasmissione dei dati: requisiti tecnici per collegarsi al gruppo e-LEF.
 
-2 Lo standard e-LEF obbligatorio è composto da:
+2 Lo standard e-LEF obbligatorio è composto:
 
 3
 4
+5
 
 2
 
 a.
 
-il modello di dati e-LEF 1.1a3;
+del modello di dati e-LEF 1.1a3;
 
 b.
 
-i seguenti manuali tecnici sulla e-LEF 1.14:
-1. White Book, versione 1.1 del settembre 2009,
-2. Orange Book, versione 1.1 del settembre 2009,
-3. Blue Book, versione 1.1 del marzo 2010, incluse le appendici 1 (versione marzo 2010) e 2 (versione marzo 2010),
-4. Red Book, versione 1.1 del marzo 2010.
+dei seguenti manuali tecnici sulla e-LEF4:
+1. White Book, versione 1.1a del giugno 2011,
+2. Orange Book, versione del giugno 2011,
+3. Blue Book, versione 1.1a del giugno 2011, incluse le appendici 1 (versione 1.1a del giugno 2011) e 2 (versione 1.1a del giugno 2011),
+4. Red Book, versione del giugno 2011.5
 
 Il modello di dati è pubblicato su www.eschkg.ch.
 I manuali sono pubblicati su www.eschkg.ch.
+Nuovo testo giusta il n. I dell'O del DFGP del 16 ago. 2011, in vigore dal 1° set. 2011
+(RU 2011 3791).
 
 Comunicazione per via elettronica
 

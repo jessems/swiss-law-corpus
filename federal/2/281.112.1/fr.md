@@ -4,8 +4,8 @@ sr: "281.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/101"
 title: "Ordonnance du DFJP du 9 février 2011 concernant la communication électronique dans le domaine des poursuites"
 lang: "fr"
-version: "2011-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20110301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20110301-fr-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20110901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20110901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DFJP
 concernant la communication électronique
 dans le domaine des poursuites pour dettes et des faillites
-du 9 février 2011 (Etat le 1er mars 2011)
+du 9 février 2011 (Etat le 1er septembre 2011)
 
 Le Département fédéral de justice et police (DFJP),
 vu l’art. 14, al. 1 et 2, de l’ordonnance du 18 juin 2010 sur la communication
@@ -120,6 +120,7 @@ réseau e-LP.
 
 3
 4
+5
 
 2
 
@@ -130,13 +131,15 @@ le modèle de données e-LP 1.1.a3;
 b.
 
 les manuels d’utilisation d’e-LP suivants4:
-1. White Book, version 1.1 de septembre 2009,
-2. Orange Book, version 1.1 de septembre 2009,
-3. Blue Book, version 1.1 de mars 2010, y compris les appendices 1 (version de mars 2010) et 2 (version de mars 2010),
-4. Red Book, version 1.1 de mars 2010.
+1. White Book, version 1.1a de juin 2011,
+2. Orange Book, version de juin 2011,
+3. Blue Book, version 1.1a de juin 2011, y compris les appendices 1 (version 1.1a de juin 2011) et 2 (version 1.1a de juin 2011),
+4. Red Book, version de juin 2011.5
 
-Le modèle de données est publié sur Internet à l’adresse www.e-lp.ch
-Les manuels d’utilisation sont publiés sur Internet à l’adresse www.e-lp.ch
+Le modèle de données est publié sur Internet à l’adresse www.e-lp.ch.
+Les manuels d’utilisation sont publiés sur Internet à l’adresse www.e-lp.ch.
+Nouvelle teneur selon le ch. I de l’O du DFJP du 16 août 2011, en vigueur depuis le
+1er sept. 2011 (RO 2011 3791).
 
 Communication électronique
 
