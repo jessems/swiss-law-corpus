@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.125"
 title: "Verordnung über die vom Departement Bau, Verkehr und Umwelt für Entscheide über Baugesuche zu erhebenden Gebühren"
 lang: "de"
-version: "2005-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.125/versions/865/show_as_json"
+version: "2011-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.125/versions/1150/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/115"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die vom Departement Bau, Verkehr und Umwelt für Entscheide über Baugesuche zu erhebenden Gebühren \*
 
-Vom 17.08.1994 (Stand 01.09.2005)
+Vom 17.08.1994 (Stand 01.09.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 91 Abs. 2 der Kantonsverfassung vom 25. Juni 1980, § 5 Abs. 2 des Gesetzes über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^1] sowie § 1 Abs. 1 lit. a und § 2 des Dekretes über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^2],
+gestützt auf § 5 Abs. 2 des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^1] sowie § 1 Abs. 1 lit. a und § 2 des Dekretes über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^2], \*
 
 beschliesst:
 
@@ -83,6 +83,7 @@ Bd. 14 S. 650
 | 05.11.2003 | 01.01.2004 | § 3 Abs. 2 | eingefügt | 2003 S. 350 |
 | 05.11.2003 | 01.01.2004 | § 4 Abs. 2 | geändert | 2003 S. 350 |
 | 10.08.2005 | 01.09.2005 | Erlasstitel | geändert | 2005 S. 426 |
+| 25.05.2011 | 01.09.2011 | Ingress | geändert | 2011/4-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -90,6 +91,7 @@ Bd. 14 S. 650
 |---|---|---|---|---|
 | Erlass | 17.08.1994 | 04.10.1994 | Erstfassung | Bd. 14 S. 650 |
 | Erlasstitel | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 426 |
+| Ingress | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 1 | 05.11.2003 | 01.01.2004 | totalrevidiert | 2003 S. 350 |
 | § 3 Abs. 1 | 05.11.2003 | 01.01.2004 | geändert | 2003 S. 350 |
 | § 3 Abs. 2 | 05.11.2003 | 01.01.2004 | eingefügt | 2003 S. 350 |
