@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.23"
 title: "Arrêté étendant le champ d'application de la convention collective pour la retraite anticipée dans la métallurgie du bâtiment à Genève conclue à Genève le 3 mai 2004"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/175331/fr"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/175332/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31410"
 format: "pdf"
 ---
@@ -54,7 +54,7 @@ tous les employeurs, les entreprises, les secteurs et parties d’entreprises, q
 - la pose d’installations de protection incendie à eau sous pression;
 - et serrurerie, constructions métalliques, soit :
 - la construction et la pose de façades métalliques et de charpentes métalliques;
-- la construction et la pose d’éléments de sécurité métallique;
+- la construction et la pose d’éléments de sécurité métalliques;
 - la construction et la pose de stores métalliques;
 - la construction et la pose de parois et faux-plafonds métalliques;
 - la menuiserie métallique;
@@ -74,8 +74,8 @@ porte effet jusqu'au 30 juin 2009.
 2 Il est publié dans la Feuille d'avis officielle et inséré dans le Recueil officiel systématique de la législation genevoise.
 Approuvé par le Département fédéral de l’économie le 27 juin 2005.
 
-Arrêté à fin de prorogation (a) de l’arrêté étendant le champ d’application de la convention collective pour la retraite anticipée dans la métallurgie du bâtiment à Genève conclue à
-Genève le 3 mai 2004
+Arrêté à fin de prorogation(a) de l’arrêté étendant le champ d’application de la convention collective pour la
+retraite anticipée dans la métallurgie du bâtiment à Genève conclue à Genève le 3 mai 2004
 du 17 juin 2009 (1)
 (Entrée en vigueur : 1 er septembre 2009)
 
@@ -99,8 +99,8 @@ d’une part à :
 tous les employeurs, les entreprises, les secteurs et parties d’entreprises, qui exécutent des travaux dans les métiers suivants, respectivement :
 – installations électriques, soit :
 – la construction, la pose et la maintenance de tableaux électriques;
-– la pose de luminaires;
 
+– la pose de luminaires;
 – la pose et la maintenance d’installations de systèmes d’alarme;
 – chauffage et ventilation, climatisation et isolation, soit :
 – la construction, la pose et la maintenance technique d’installations frigorifiques et thermiques;
@@ -129,8 +129,65 @@ Art. 5
 1 Après approbation par le Département fédéral de l’économie, le présent arrêté entre en vigueur dès le premier jour du mois qui suit sa publication dans la Feuille d’avis officielle. Il
 porte effet jusqu’au 30 juin 2012.
 2 Il est publié dans la Feuille d’avis officielle et inséré dans le Recueil officiel systématique de la législation genevoise.
-
 Approuvé par le Département fédéral de l’économie le 28 juillet 2009.
+
+Arrêté étendant le champ d’application de diverses modifications à la convention collective pour la retraite
+anticipée dans la métallurgie du bâtiment conclue à Genève le 3 mai 2004
+du 29 juin 2011 (2)
+(Entrée en vigueur : 1 er septembre 2011)
+
+LE CONSEIL D’ÉTAT,
+vu la loi fédérale permettant d’étendre le champ d’application de la convention collective de travail, du 28 septembre 1956, notamment son article 7, alinéa 2;
+vu la loi sur l’inspection et les relations du travail, du 12 mars 2004;
+vu son arrêté du 13 juin 2005 étendant le champ d’application de la convention collective pour la retraite anticipée dans la métallurgie du bâtiment et son arrêté ultérieur du 17 juin 2009
+en prorogeant la validité jusqu’au 30 juin 2012;
+vu la requête présentée le 20 mai 2011 par la conférence paritaire de la métallurgie du bâtiment, Genève, au nom des parties contractantes, et sollicitant l’extension du champ
+d’application de diverses modifications à ladite convention;
+vu la publication de la requête dans la Feuille d’avis officielle du canton de Genève N° 061 du 30 mai 2011, publication signalée dans la Feuille officielle suisse du commerce N° 107 du
+3 juin 2011;
+considérant qu’aucune opposition n’a été formée contre cette demande dans le délai de 15 jours à dater de la publication susmentionnée;
+considérant que les conditions de la loi fédérale précitée sont remplies;
+sur la proposition du département de la solidarité et de l’emploi,
+arrête :
+Art. 1
+Le champ d’application des clauses reproduites en annexe qui modifient la convention collective pour la retraite anticipée dans la métallurgie du bâtiment (CCRAMB) est étendu, à
+l’exception des passages imprimés en caractères italiques.
+Art. 2
+Le présent arrêté s’applique à tout le territoire du canton de Genève.
+Art. 3
+Les clauses étendues s’appliquent
+d’une part à :
+tous les employeurs, les entreprises, les secteurs et parties d’entreprises, qui exécutent des travaux dans les métiers suivants, respectivement :
+– installations électriques, soit :
+– la construction, la pose et la maintenance de tableaux électriques;
+– la pose de luminaires;
+– la pose et la maintenance d’installations de systèmes d’alarme;
+– chauffage et ventilation, climatisation et isolation, soit :
+– la construction, la pose et la maintenance technique d’installations frigorifiques et thermiques;
+– la construction et la pose de tuyauteries industrielles;
+– la construction, la pose et la maintenance technique de brûleurs et citernes;
+– ferblanterie et installations sanitaires, soit :
+– la construction et la pose de conduites de distribution de fluides;
+– la pose d’installations de protection incendie à eau sous pression;
+– et serrurerie, constructions métalliques, soit :
+– la construction et la pose de façades métalliques et de charpentes métalliques;
+– la construction et la pose d’éléments de sécurité métalliques;
+– la construction et la pose de stores métalliques;
+– la construction et la pose de parois et faux-plafonds métalliques;
+– la menuiserie métallique;
+ayant leur siège, une succursale ou un établissement dans le canton de Genève;
+d’autre part à :
+l’ensemble du personnel d’exploitation travaillant dans les ateliers ou sur les chantiers des entreprises ou secteurs d’entreprises mentionnés ci-dessus, à l’exception des apprentis, et ce
+quels que soient le mode de rémunération et la qualification professionnelle de ce personnel.
+Art. 4
+Chaque année, les comptes annuels détaillés, ainsi que le budget pour le prochain exercice, seront présentés à l’office cantonal de l’inspection et des relations du travail au sujet de la
+contribution aux frais d’exécution (art. 21 CCRAMB). Ces comptes doivent être complétés par le rapport d’une institution de révision reconnue. L’office susmentionné peut en outre
+requérir la consultation d’autres pièces et demander des renseignements complémentaires.
+Art. 5
+1 La décision d’extension entre en vigueur le 1 er du mois suivant l’approbation de l’arrêté par la Confédération, pour autant que cette approbation intervienne au plus tard le 15 du mois
+précédent. A défaut, l’entrée en vigueur est reportée au 1er du mois d’après et porte effet jusqu’au 30 juin 2012.
+2 Il est publié dans la Feuille d’avis officielle et inséré dans le Recueil officiel systématique de la législation genevoise.
+Approuvé par le Département fédéral de l’économie le 8 août 2011.
 
 RSG
 
@@ -155,9 +212,13 @@ vigueur
 conclue à Genève le 3 mai 2004
 a. compte tenu de la date d’approbation de la Confédération, le présent arrêté vaut remise en vigueur et non pas prorogation
 —
+2. arrêté étendant le champ d’application de diverses modifications à la convention collective pour la retraite anticipée dans la métallurgie du bâtiment à Genève
+29.06.2011
+conclue à Genève le 3 mai 2004
 
 01.09.2009
 
-Modification et commentaire :
+Modifications et commentaire :
 
 —
+01.09.2011
