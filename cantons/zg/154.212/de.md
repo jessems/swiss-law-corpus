@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.212"
 title: "Kantonsratsbeschluss betreffend Bewilligung von Personalstellen in den Jahren 2009 - 2011"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.212/versions/2934/show_as_json"
+version: "2011-09-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.212/versions/2935/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20726"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss betreffend Bewilligung von Personalstellen in den Jahren 2009 – 2011
 
-Vom 25. September 2008 (Stand 1. Januar 2011)
+Vom 25. September 2008 (Stand 1. September 2011)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 <sup>1</sup> Der kantonalen Verwaltung werden für den Zeitraum 2009 – 2011 maximal 992.05 Personalstellen bewilligt. \*
 
-<sup>2</sup> Für die Dauer des Projektes Pragma werden zwei Personalstellen bewilligt. \*
+<sup>2</sup> \*
 
 - a) \* Zusätzlich 1 Personaleinheit für eine für 4 Jahre befristete Stelle für Statistik.
 
@@ -60,6 +60,7 @@ GS 29, 917
 | 25.09.2008 | 01.01.2009 | Erlass | Erstfassung | GS 29, 917 |
 | 28.08.2008 | 08.11.2008 | § 1 Abs. 3, h) | geändert | GS 29, 919 |
 | 06.05.2010 | 01.08.2010 | § 1 Abs. 2 | geändert | GS 30, 537 |
+| 06.05.2010 | 01.09.2011 | § 1 Abs. 2 | geändert | GS 31, 141 |
 | 06.05.2010 | 01.08.2010 | § 1 Abs. 2, a) | geändert | GS 30, 537 |
 | 27.05.2010 | 04.08.2010 | § 1 Abs. 3, k) | geändert | GS 30, 551 |
 | 26.08.2010 | 01.01.2011 | § 1 Abs. 1 | geändert | GS 30, 619 |
@@ -72,6 +73,7 @@ GS 29, 917
 | Erlass | 25.09.2008 | 01.01.2009 | Erstfassung | GS 29, 917 |
 | § 1 Abs. 1 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 619 |
 | § 1 Abs. 2 | 06.05.2010 | 01.08.2010 | geändert | GS 30, 537 |
+| § 1 Abs. 2 | 06.05.2010 | 01.09.2011 | geändert | GS 31, 141 |
 | § 1 Abs. 2, a) | 06.05.2010 | 01.08.2010 | geändert | GS 30, 537 |
 | § 1 Abs. 3, h) | 28.08.2008 | 08.11.2008 | geändert | GS 29, 919 |
 | § 1 Abs. 3, j) | 26.08.2010 | 04.09.2010 | geändert | GS 30, 575 |
