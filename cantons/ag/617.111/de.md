@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "617.111"
 title: "Verordnung über den Finanzhaushalt der Gemeinden und der Gemeindeverbände"
 lang: "de"
-version: "2008-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/617.111/versions/659/show_as_json"
+version: "2011-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/617.111/versions/1141/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/116"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Finanzhaushalt der Gemeinden und der Gemeindeverbände
 
 (Finanzverordnung)
 
-Vom 09.07.1984 (Stand 01.07.2008)
+Vom 09.07.1984 (Stand 01.09.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -172,13 +172,31 @@ beschliesst:
 
 <sup>2</sup> Die Datensätze zum Rechnungsabschluss sind bis zum 20. März des Folgejahres dem Departement Volkswirtschaft und Inneres zu übermitteln.
 
+###### § 14b \* Externe Bilanzprüfung
+
+<sup>1</sup> Die jährliche externe Bilanzprüfung umfasst folgende Elemente:
+
+- a) korrekte Zuweisung der Aktiven und Passiven gemäss geltendem Kontenplan,
+- b) korrekte Übertragung der Schlussbilanz des Vorjahres in die Eingangsbilanz des Rechnungsjahres,
+- c) formelle Prüfung der Saldonachweise der Bilanzkonti,
+- d) Prüfung der Werthaltigkeit der bilanzierten Aktiven sowie Angemessenheit und Höhe der bilanzierten Passiven,
+- e) Prüfung der Rechtmässigkeit allfälliger Kapitalanlagen gemäss den Bestimmungen dieser Verordnung.
+
+<sup>2</sup> Die externe Revisionsstelle (natürliche Personen und Revisionsunternehmen), welche die externe Bilanzprüfung vornimmt, muss über die entsprechende eidgenössische Zulassung gemäss den Bestimmungen des Bundesgesetzes über die Zulassung und Beaufsichtigung der Revisorinnen und Revisoren (Revisionsaufsichtsgesetz, RAG) vom 16. Dezember 2005[^7] verfügen.
+
+<sup>3</sup> Für die externe Revisionsstelle ist § 6 Abs. 1 des Unvereinbarkeitsgesetzes vom 29. November 1983[^8] sinngemäss anwendbar.
+
+<sup>4</sup> Die externe Bilanzprüfung ist zeitlich so vorzunehmen, dass die schriftliche Berichterstattung über die Prüfungspunkte gemäss Absatz 1 im Schlussbericht der Finanzkommission zuhanden der Gemeindeversammlung beziehungsweise des Einwohnerrats berücksichtigt werden kann.
+
+<sup>5</sup> Der mit der Bilanzprüfung beauftragten externen Revisionsstelle ist das uneingeschränkte Einsichtsrecht in die Unterlagen der Rechnungslegung zu gewähren.
+
 ###### § 15 Schlussbestimmungen
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Juli 1984 in Kraft.
 
 <sup>2</sup> Die Vorschriften über den Investitionsbegriff sind ab Rechnungsjahr 1985 anzuwenden.
 
-<sup>3</sup> Die Verordnung über den Finanzhaushalt der Gemeinden und der Gemeindeverbände (Finanzverordnung) vom 6. Juli 1981[^7] ist aufgehoben.
+<sup>3</sup> Die Verordnung über den Finanzhaushalt der Gemeinden und der Gemeindeverbände (Finanzverordnung) vom 6. Juli 1981[^9] ist aufgehoben.
 
 Aarau, den 9. Juli 1984
 
@@ -214,6 +232,7 @@ Bd. 11 S. 337
 | 14.11.2007 | 01.07.2008 | § 9 Abs. 1 | geändert | 2007 S. 531 |
 | 14.11.2007 | 01.07.2008 | § 9 Abs. 2 | eingefügt | 2007 S. 531 |
 | 14.11.2007 | 01.07.2008 | § 14a | eingefügt | 2007 S. 531 |
+| 22.06.2011 | 01.09.2011 | § 14b | eingefügt | 2011/4-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -235,6 +254,7 @@ Bd. 11 S. 337
 | § 9 Abs. 2 | 14.11.2007 | 01.07.2008 | eingefügt | 2007 S. 531 |
 | § 11 | 22.09.1993 | 01.01.1994 | totalrevidiert | Bd. 14 S. 474 |
 | § 14a | 14.11.2007 | 01.07.2008 | eingefügt | 2007 S. 531 |
+| § 14b | 22.06.2011 | 01.09.2011 | eingefügt | 2011/4-04 |
 
 [^1]: SAR 171.100
 [^2]: SAR 171.200
@@ -242,4 +262,6 @@ Bd. 11 S. 337
 [^4]: SAR 615.100
 [^5]: SAR 615.110
 [^6]: SAR 171.100
-[^7]: AGS Bd. 10 S. 409
+[^7]: SR 221.302
+[^8]: SAR 150.300
+[^9]: AGS Bd. 10 S. 409
