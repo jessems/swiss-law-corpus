@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2011-08-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110825/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110825-de-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20110901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20110901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -318,8 +318,24 @@ Eiprodukte
 Verordnung (EG) Nr. 798/2008 der Kommission vom 8. Auggust
 2008 zur Erstellung einer Liste von Drittländern, Gebieten, Zonen
 und Kompartimenten, aus denen die Einfuhr von Geflügel und Geflügelerzeugnissen in die Gemeinschaft und ihre Durchfuhr durch
-die Gemeinschaft zugelassen ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008,
-S. 1;
+die Gemeinschaft zugelassen ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 226 vom 23.8.2008, S. 1;
+
+zuletzt geändert durch Durchführungsverordnung (EU)
+Nr. 536/2011 der Kommission vom 1. Juni 2011 zur Änderung
+des Anhangs II der Entscheidung 2007/777/EG und des Anhangs I der Verordnung (EG) Nr. 798/2008 hinsichtlich der
+Einträge für Südafrika in den Listen von Drittländern und
+Teilen von Drittländern, ABl. L 147 vom 2.6.2011, S. 1.
+Entscheidung 2009/494/EG der Kommission vom
+25. Juni 2009 über bestimmte Massnahmen zum Schutz vor
+der hoch pathogenen aviären Influenza des Subtyps H5N1 in
+Kroatien und der Schweiz, ABl. L 166 vom 27.6.2009, S. 74;
+zuletzt geändert durch Beschluss 2010/734/EU der Kommission vom 30. November 2010 zur Änderung der Entscheidungen 2005/692/EG, 2005/734/EG, 2006/415/EG, 2007/25/EG
+und 2009/494/EG bezüglich der aviären Influenza, ABl. L 316
+vom 2.12.2010, S. 10.
+Beschluss 2011/163/EU der Kommission vom 16. März 2011
+zur Genehmigung der von Drittländern gemäss Artikel 29 der
+Richtlinie 96/23/EG des Rates vorgelegten Pläne, Fassung
+gemäss ABl. L 70 vom 17.3.2011, S. 40.
 
 5. Rinderembryonen
 
@@ -349,23 +365,6 @@ Veterinärbescheinigung, Fassung gemäss ABl. L 320 vom
 5.12.2009, S. 12
 
 6
-
-zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 536/2011 der Kommission vom 1. Juni 2011 zur Änderung
-des Anhangs II der Entscheidung 2007/777/EG und des Anhangs I der Verordnung (EG) Nr. 798/2008 hinsichtlich der
-Einträge für Südafrika in den Listen von Drittländern und
-Teilen von Drittländern, ABl. L 147 vom 2.6.2011, S. 1.
-Entscheidung 2009/494/EG der Kommission vom
-25. Juni 2009 über bestimmte Massnahmen zum Schutz vor
-der hoch pathogenen aviären Influenza des Subtyps H5N1 in
-Kroatien und der Schweiz, ABl. L 166 vom 27.6.2009, S. 74;
-zuletzt geändert durch Beschluss 2010/734/EU der Kommission vom 30. November 2010 zur Änderung der Entscheidungen 2005/692/EG, 2005/734/EG, 2006/415/EG, 2007/25/EG
-und 2009/494/EG bezüglich der aviären Influenza, ABl. L 316
-vom 2.12.2010, S. 10.
-Beschluss 2011/163/EU der Kommission vom 16. März 2011
-zur Genehmigung der von Drittländern gemäss Artikel 29 der
-Richtlinie 96/23/EG des Rates vorgelegten Pläne, Fassung
-gemäss ABl. L 70 vom 17.3.2011, S. 40.
 
 916.443.106
 
@@ -419,8 +418,8 @@ Kaninchen und Hasen und
 wildlebenden Landsäugetieren (ohne Huftiere)
 
 Verordnung (EG) Nr. 119/2009 der Kommission vom
-9. Februar 2009 zur Erstellung einer Liste von Drittländern
-und Teilen von Drittländern für die Einfuhr von Fleisch von
+9. Februar 2009 zur Erstellung einer Liste von Drittländern und
+Teilen von Drittländern für die Einfuhr von Fleisch von
 wildlebenden Hasenartigen, bestimmten wildlebenden Landsäugetieren und Nutzkaninchen in die Gemeinschaft und für
 die Durchfuhr derartigen Fleisches durch die Gemeinschaft
 sowie zur Festlegung der diesbezüglichen Veterinärbescheinigungen, Fassung gemäss ABl. L 39 vom 10.2.2009, S. 12.
@@ -439,6 +438,7 @@ der Richtlinie 92/118/EWG des Rates zum menschlichen
 Verzehr zulassen, ABl. L 305 vom 22.11.2003, S. 17;
 zuletzt geändert durch Entscheidung 2006/696/EG der
 Kommission vom 28. August 2006 zur Erstellung der Liste
+von Drittländern, aus denen die Einfuhr von Hausgeflügel,
 
 7
 
@@ -450,7 +450,6 @@ Landwirtschaft
 
 EU-Erlass
 
-von Drittländern, aus denen die Einfuhr von Hausgeflügel,
 Bruteiern und Eintagsküken, von Fleisch von Hausgeflügel,
 Laufvögeln und Wildgeflügel sowie von Eiern, Eiprodukten
 und spezifiziert pathogenfreien Eiern in die Gemeinschaft und
@@ -1930,3 +1929,9 @@ höchstens 10 kg pro Person
 30
 
 Landwirtschaft
+
+EDAV-Kontrollverordnung
+
+916.443.106
+
+31
