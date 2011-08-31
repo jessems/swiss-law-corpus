@@ -3,1083 +3,447 @@ jurisdiction: "OW"
 number: "710.11"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/66756/de"
+version: "2011-09-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/710.11/versions/84/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12985"
-format: "pdf"
+format: "lexwork"
 ---
 
 710.11
-Verordnung
-zum Baugesetz
-vom 7. Juli 19941
 
-Der Kantonsrat des Kantons Obwalden
-erlässt,
-gestützt auf Artikel 66 des Baugesetzes vom 12. Juni 19942,
+Verordnung<br>zum Baugesetz
+
+vom 07.07.1994 (Stand 01.09.2011)
+
+Der Kantonsrat des Kantons Obwalden erlässt,
+
+gestützt auf Artikel 66 des Baugesetzes vom 12. Juni 1994[^1],
+
 als Verordnung:
 
-I. Planungsverfahren
-1. Kantonale Richtplanung
-Art. 1
+# 1. Planungsverfahren
 
-Bearbeitung, Mitwirkung und Auflage
+## 1.1. Kantonale Richtplanung
 
-1
+###### Art. 1 Bearbeitung, Mitwirkung und Auflage
 
-Das zuständige Departement erarbeitet den kantonalen Richtplan in
-Zusammenarbeit mit den kantonalen Amtsstellen, welche raumwirksame
-Aufgaben erfüllen.
+<sup>1</sup> Das zuständige Departement erarbeitet den kantonalen Richtplan in Zusammenarbeit mit den kantonalen Amtsstellen, welche raumwirksame Aufgaben erfüllen.
 
-2
+<sup>2</sup> Es sorgt für die Mitwirkung der Gemeinden und nimmt Rücksprache mit den Behörden des Bundes und der Nachbarkantone. Weitere interessierte Kreise sind anzuhören.
 
-Es sorgt für die Mitwirkung der Gemeinden und nimmt Rücksprache mit
-den Behörden des Bundes und der Nachbarkantone. Weitere interessierte
-Kreise sind anzuhören.
+<sup>3</sup> Der Entwurf zum kantonalen Richtplan wird während 90 Tagen öffentlich aufgelegt. Jedermann kann während dieser Frist schriftlich Einwendungen erheben. Das zuständige Departement nimmt zu den Eingaben gesamthaft Stellung.
 
-3
+###### Art. 2 Erlass und Genehmigung
 
-Der Entwurf zum kantonalen Richtplan wird während 90 Tagen öffentlich
-aufgelegt. Jedermann kann während dieser Frist schriftlich Einwendungen
-erheben. Das zuständige Departement nimmt zu den Eingaben gesamthaft
-Stellung.
-Art. 2
+<sup>1</sup> Der kantonale Richtplan wird vom Regierungsrat erlassen. Er bedarf der Genehmigung durch den Kantonsrat. Im übrigen richtet sich das Verfahren nach dem Bundesgesetz über die Raumplanung[^2].
 
-Erlass und Genehmigung
+###### Art. 3 Änderung und Anpassung
 
-Der kantonale Richtplan wird vom Regierungsrat erlassen. Er bedarf der
-Genehmigung durch den Kantonsrat. Im übrigen richtet sich das Verfahren
-nach dem Bundesgesetz über die Raumplanung3.
-Art. 3
+<sup>1</sup> Für Änderungen gilt das gleiche Verfahren; mit Ausnahme von Gesamtüberarbeitungen ist jedoch nur eine Auflagefrist von 30 Tagen zu beachten.
 
-Änderung und Anpassung
+<sup>2</sup> Anpassungen im Rahmen der ordentlichen Fortschreibung des Richtplanes erfordern keine Auflage. Sie werden den Genehmigungsbehörden zur Kenntnis gebracht.
 
-1
+## 1.2. Kantonale Nutzungsplanung
 
-Für Änderungen gilt das gleiche Verfahren; mit Ausnahme von
-Gesamtüberarbeitungen ist jedoch nur eine Auflagefrist von 30 Tagen zu
-beachten.
+###### Art. 4 Nutzungs- und Schutzpläne
 
-2
+<sup>1</sup> Die kantonalen Nutzungs- und Schutzpläne sowie die dazugehörenden Bestimmungen werden durch das zuständige Departement erarbeitet. Die Nutzungs- und Schutzbestimmungen sind Bestandteil der Pläne und müssen alle wesentlichen Wirkungen abschliessend enthalten.
 
-Anpassungen im Rahmen der ordentlichen Fortschreibung des Richtplanes
-erfordern keine Auflage. Sie werden den Genehmigungsbehörden zur
-Kenntnis gebracht.
-2. Kantonale Nutzungsplanung
-Art. 4
+<sup>2</sup> Nach Anhörung der Gemeinden und interessierten Amtsstellen werden die kantonalen Nutzungs- und Schutzpläne während 30 Tagen öffentlich aufgelegt. Einsprachen sind an das zuständige Departement zu richten.
 
-Nutzungs- und Schutzpläne
+<sup>3</sup> Das Departement führt in der Regel eine Einigungsverhandlung durch. Kommt keine Einigung zustande, so sind die Einsprachen vom zuständigen Departement zu behandeln. Der Entscheid ist dem Einsprecher schriftlich begründet mitzuteilen.
 
-1
+<sup>4</sup> Wer Einsprache erhoben hat, kann gegen den Einspracheentscheid beim Regierungsrat Beschwerde erheben.
 
-Die kantonalen Nutzungs- und Schutzpläne sowie die dazugehörenden
-Bestimmungen werden durch das zuständige Departement erarbeitet. Die
-Nutzungs- und Schutzbestimmungen sind Bestandteil der Pläne und müssen
-alle wesentlichen Wirkungen abschliessend enthalten.
+<sup>5</sup> Der Regierungsrat behandelt die Beschwerden und erlässt die Nutzungs- und Schutzpläne.
 
-1
-2
-3
+<sup>6</sup> Der Regierungsrat unterbreitet die kantonalen Nutzungs- und Schutzpläne dem Kantonsrat zur Genehmigung. Sie treten mit der Genehmigung in Kraft.
 
-LB XXIII, 88, geändert durch Nachtrag vom 14. April 2011, in Kraft seit 1. Juni 2011
-(ABl 2011, 687 und 945)
-GDB 710.1
-SR 700
+###### Art. 5 Schutzreglemente
 
-Verordnung zum Baugesetz
+<sup>1</sup> Schutzreglemente[^3] werden während 30 Tagen öffentlich aufgelegt und den betroffenen Grundeigentümern schriftlich mitgeteilt.
 
-710.11
+<sup>2</sup> Gegen Schutzreglemente kann Einsprache bei der erlassenden Behörde und gegen den Einspracheentscheid beim Regierungsrat Beschwerde erhoben werden.
 
-2
+<sup>3</sup> Der Regierungsrat entscheidet über allfällige Beschwerden und genehmigt gleichzeitig die Schutzreglemente und setzt sie in Kraft.
 
-Nach Anhörung der Gemeinden und interessierten Amtsstellen werden die
-kantonalen Nutzungs- und Schutzpläne während 30 Tagen öffentlich
-aufgelegt. Einsprachen sind an das zuständige Departement zu richten.
-3
+## 1.3. Kommunale Nutzungsplanung
 
-Das Departement führt in der Regel eine Einigungsverhandlung durch.
-Kommt keine Einigung zustande, so sind die Einsprachen vom zuständigen
-Departement zu behandeln. Der Entscheid ist dem Einsprecher schriftlich
-begründet mitzuteilen.
+### 1.3.1. Ortsplanung
 
-4
+###### Art. 6 Zonenplan und Baureglement der Gemeinden a. öffentliche Auflage
 
-Wer Einsprache erhoben hat, kann gegen den Einspracheentscheid beim
-Regierungsrat Beschwerde erheben.
+<sup>1</sup> Nach erfolgter Orientierung der Bevölkerung und Vorprüfung durch das zuständige Departement legt der Gemeinderat den Zonenplan und das Baureglement während 30 Tagen öffentlich zur Einsichtnahme auf.
 
-5
-Der Regierungsrat behandelt die Beschwerden und erlässt die Nutzungsund Schutzpläne.
-6
+<sup>2</sup> Einsprachen sind an den Gemeinderat zu richten.
 
-Der Regierungsrat unterbreitet die kantonalen Nutzungs- und Schutzpläne
-dem Kantonsrat zur Genehmigung. Sie treten mit der Genehmigung in Kraft.
-Art. 5
+###### Art. 7 b. Einspracheverfahren
 
-Schutzreglemente
+<sup>1</sup> Der Gemeinderat führt in der Regel eine Einigungsverhandlung durch. Kommt keine Einigung zustande, so sind die Einsprachen vom Gemeinderat zu behandeln. Der Entscheid ist dem Einsprecher schriftlich begründet mitzuteilen.
 
-1
-Schutzreglemente4 werden während 30 Tagen öffentlich aufgelegt und den
-betroffenen Grundeigentümern schriftlich mitgeteilt.
-2
+<sup>2</sup> Führen Einsprachen zu wesentlichen Änderungen des Zonenplans, so ist das Auflageverfahren neu einzuleiten. Berühren unwesentliche Änderungen nur eine kleine Zahl von Einspracheberechtigten, so sind sie den Betroffenen unter Einräumung einer neuen Einsprachefrist von 30 Tagen zur Kenntnis zu bringen. Bei Änderungen des Baureglements wird keine neue Auflage durchgeführt.
 
-Gegen Schutzreglemente kann Einsprache bei der erlassenden Behörde
-und gegen den Einspracheentscheid beim Regierungsrat Beschwerde
-erhoben werden.
+###### Art. 8 c. Beschlussfassung, Genehmigung und Rechtskraft
 
-3
+<sup>1</sup> Nach erfolgter Einsprachebehandlung unterbreitet der Gemeinderat der Gemeindeversammlung den Zonenplan und das Baureglement zur Beschlussfassung.
 
-Der Regierungsrat entscheidet über allfällige Beschwerden und genehmigt
-gleichzeitig die Schutzreglemente und setzt sie in Kraft.
-3. Kommunale Nutzungsplanung
-a. Ortsplanung
-Art. 6
+<sup>2</sup> Nach dem Beschluss der Gemeindeversammlung unterbreitet der Gemeinderat die Ortsplanung dem Regierungsrat mit einem Bericht zur Genehmigung.
 
-Zonenplan und Baureglement der Gemeinden
-a. öffentliche Auflage
+<sup>3</sup> Mit der Genehmigung erlangen der Zonenplan und das Baureglement Rechtskraft. Die Genehmigung kann in begründeten Fällen schrittweise erfolgen. Der Regierungsrat kann die Ortsplanung ganz oder teilweise zur Änderung an die Gemeinde zurückweisen oder Änderungen nach Anhören des Gemeinderates und der in schutzwürdigen Interessen Betroffenen selbst vornehmen, wenn sie von geringer Tragweite sind oder wenn keine erhebliche Entscheidungsfreiheit besteht.
 
-1
+###### Art. 9 d. Beschwerdeverfahren
 
-Nach erfolgter Orientierung der Bevölkerung und Vorprüfung durch das
-zuständige Departement legt der Gemeinderat den Zonenplan und das
-Baureglement während 30 Tagen öffentlich zur Einsichtnahme auf.
+<sup>1</sup> Wer Einsprache erhoben hat, kann gegen den Beschluss der Gemeindeversammlung beim Regierungsrat Beschwerde erheben. Die Beschwerdebehandlung erfolgt im Rahmen des Genehmigungsverfahrens.
 
-2
+###### Art. 10 e. Änderungen
 
-Einsprachen sind an den Gemeinderat zu richten.
+<sup>1</sup> Für Änderungen des Zonenplanes und des Baureglementes gelten sinngemäss die Verfahrensvorschriften gemäss Art. 6 und folgende dieser Verordnung.
 
-Art. 7
+### 1.3.2. Quartierplanung
 
-b. Einspracheverfahren
+###### Art. 11 Zuständigkeit
 
-1
+<sup>1</sup> Quartierpläne werden vom Gemeinderat oder vom Grundeigentümer aufgestellt.
 
-Der Gemeinderat führt in der Regel eine Einigungsverhandlung durch.
-Kommt keine Einigung zustande, so sind die Einsprachen vom Gemeinderat
-zu behandeln. Der Entscheid ist dem Einsprecher schriftlich begründet
-mitzuteilen.
+<sup>2</sup> Auf Gesuch der Mehrheit der beteiligten Grundeigentümer, denen die Mehrheit des in den Quartierplan einzubeziehenden Bodens gehört, kann der Gemeinderat den Quartierplan aufstellen.
 
-2
+###### Art. 12 Öffentliche Auflage
 
-Führen Einsprachen zu wesentlichen Änderungen des Zonenplans, so ist
-das Auflageverfahren neu einzuleiten. Berühren unwesentliche Änderungen
-nur eine kleine Zahl von Einspracheberechtigten, so sind sie den
-Betroffenen unter Einräumung einer neuen Einsprachefrist von 30 Tagen zur
-Kenntnis zu bringen. Bei Änderungen des Baureglements wird keine neue
-Auflage durchgeführt.
-Art. 8
+<sup>1</sup> Nach erfolgter Orientierung der berührten Grundeigentümer legt der Gemeinderat den Quartierplan während 20 Tagen öffentlich auf.
 
-c. Beschlussfassung, Genehmigung und Rechtskraft
+<sup>2</sup> Während der Auflagefrist kann beim Gemeinderat Einsprache erhoben werden.
 
-1
+###### Art. 13 Einspracheverfahren
 
-Nach erfolgter Einsprachebehandlung unterbreitet der Gemeinderat der
-Gemeindeversammlung den Zonenplan und das Baureglement zur
-Beschlussfassung.
+<sup>1</sup> Der Gemeinderat führt in der Regel eine Einigungsverhandlung durch. Kommt keine Einigung zustande, so sind die Einsprachen vom Gemeinderat zu behandeln. Der Einspracheentscheid ist den Einsprechern schriftlich begründet mitzuteilen.
 
-4
+<sup>2</sup> Führen Einsprachen zu Änderungen des Quartierplanes, so sind die Änderungen den Berührten vor der Beschlussfassung über den Quartierplan unter Einräumung einer neuen Einsprachefrist von 20 Tagen zur Kenntnis zu bringen. Bei geringfügigen Änderungen genügt eine Orientierung der von der Änderung Berührten.
 
-Art. 19 der Naturschutzverordnung vom 30. März 1990 (GDB 786.11)
+<sup>3</sup> Gegen Einspracheentscheide kann beim Regierungsrat Beschwerde eingereicht werden.
 
-Verordnung zum Baugesetz
+###### Art. 14 Beschlussfassung, Genehmigung und Rechtskraft
 
-710.11
+<sup>1</sup> Nach Abschluss des Einspracheverfahrens beschliesst der Gemeinderat über den Quartierplan.
 
-2
+<sup>2</sup> Ein vom Gemeinderat in eigener Zuständigkeit aufgestellter oder genehmigter Quartierplan erlangt nach Abschluss des Rechtsmittelverfahrens Rechtskraft.
 
-Nach dem Beschluss der Gemeindeversammlung unterbreitet der
-Gemeinderat die Ortsplanung dem Regierungsrat mit einem Bericht zur
-Genehmigung.
+<sup>3</sup> Bedarf ein Quartierplan der Genehmigung des Regierungsrates, so entscheidet dieser zusammen mit der allfälligen Beschwerdebehandlung über die Genehmigung, wodurch der Quartierplan Rechtskraft erlangt.
 
-3
+###### Art. 15 Änderungen
 
-Mit der Genehmigung erlangen der Zonenplan und das Baureglement
-Rechtskraft. Die Genehmigung kann in begründeten Fällen schrittweise
-erfolgen. Der Regierungsrat kann die Ortsplanung ganz oder teilweise zur
-Änderung an die Gemeinde zurückweisen oder Änderungen nach Anhören
-des Gemeinderates und der in schutzwürdigen Interessen Betroffenen selbst
-vornehmen, wenn sie von geringer Tragweite sind oder wenn keine
-erhebliche Entscheidungsfreiheit besteht.
-Art. 9
+<sup>1</sup> Für Änderungen des Quartierplanes gelten sinngemäss die Verfahrensvorschriften gemäss Art. 11 und folgende dieser Verordnung.
 
-d. Beschwerdeverfahren
+<sup>2</sup> Wird nur ein Teilbereich des ursprünglichen Quartierplanareals von einer Änderung erfasst, so können die davon betroffenen Grundeigentümer die Planänderung dem Gemeinderat einreichen.
 
-Wer Einsprache erhoben hat, kann gegen den Beschluss der
-Gemeindeversammlung beim Regierungsrat Beschwerde erheben. Die
-Beschwerdebehandlung erfolgt im Rahmen des Genehmigungsverfahrens.
-Art. 10
+### 1.3.3. Landumlegungsverfahren
 
-e. Änderungen
+###### Art. 16 a. Einleitung
 
-Für Änderungen des Zonenplanes und des Baureglementes gelten
-sinngemäss die Verfahrensvorschriften gemäss Art. 6 und folgende dieser
-Verordnung.
-b. Quartierplanung
-Art. 11
+<sup>1</sup> Der Gemeinderat bezeichnet das voraussichtliche Landumlegungsgebiet und orientiert die betroffenen Grundeigentümer. Danach beschliesst er über die Einleitung der Landumlegung.
 
-Zuständigkeit
+<sup>2</sup> Im Beschluss ist der Zweck der Landumlegung anzugeben und das Landumlegungsgebiet genau zu umschreiben.
 
-1
+<sup>3</sup> Der Entscheid ist den beteiligten Grundeigentümern mit Rechtsmittelbelehrung zuzustellen.
 
-Quartierpläne werden vom Gemeinderat oder vom Grundeigentümer
-aufgestellt.
-2
+<sup>4</sup> Vom Zeitpunkt des Einleitungsentscheids an bedürfen Parzellierungen und Flächenänderungen der Genehmigung des Gemeinderates. Dieser Genehmigungsvorbehalt ist im Grundbuch anzumerken.
 
-Auf Gesuch der Mehrheit der beteiligten Grundeigentümer, denen die
-Mehrheit des in den Quartierplan einzubeziehenden Bodens gehört, kann
-der Gemeinderat den Quartierplan aufstellen.
-Art. 12
+<sup>5</sup> Beschliesst der Gemeinderat die Einleitung eines Landumlegungsverfahrens, so kann er eine Planungszone erlassen.
 
-Öffentliche Auflage
+###### Art. 17 b. Durchführung der Landumlegung
 
-1
+<sup>1</sup> Die Durchführung der Landumlegung obliegt dem Gemeinderat.
 
-Nach erfolgter Orientierung der berührten Grundeigentümer legt der
-Gemeinderat den Quartierplan während 20 Tagen öffentlich auf.
+<sup>2</sup> Von den in die Landumlegung einbezogenen Grundstücken können die Flächen für Verkehrsanlagen, Spielplätze, Freizeitanlagen und weitere den gemeinsamen Bedürfnissen des Landumlegungsgebietes dienende Anlagen ausgeschieden werden. Diese Flächen sind den Eigentümern der an der Landumlegung beteiligten Grundstücke zu Gesamteigentum zuzuweisen.
 
-2
+<sup>3</sup> Für öffentliche Bauten und Anlagen, die nicht nur dem Landumlegungsgebiet dienen, kann Land ausgeschieden werden, das gegen Entschädigung dem Gemeinwesen zu Eigentum zugewiesen wird.
 
-Während der Auflagefrist kann beim Gemeinderat Einsprache erhoben
-werden.
-Art. 13
+<sup>4</sup> Jeder beteiligte Grundeigentümer soll von den in die Landumlegung einbezogenen Grundstücken einen Anteil erhalten, der wertmässig dem eingebrachten Land entspricht, wobei die für den Gemeinbedarf ausgeschiedenen Flächen anteilmässig anzurechnen sind. Durch Boden nicht ausgleichbare Mehr- oder Minderwerte sind mit Geld auszugleichen.
 
-Einspracheverfahren
+<sup>5</sup> Grundeigentümer, deren Anteil an der Verteilungsmasse zur Bildung eines überbaubaren Grundstücks nicht ausreicht, sind mit Geld oder durch Anrechte auf Stockwerkeigentum zu entschädigen.
 
-1
+###### Art. 18 c. Umlegungsplan
 
-Der Gemeinderat führt in der Regel eine Einigungsverhandlung durch.
-Kommt keine Einigung zustande, so sind die Einsprachen vom Gemeinderat
-zu behandeln. Der Einspracheentscheid ist den Einsprechern schriftlich
-begründet mitzuteilen.
+<sup>1</sup> Die Neuzuteilung wird in einem vom Gemeinderat zu beschliessenden Umlegungsplan festgelegt. Dieser enthält auch die Neuordnung der grundbuchlichen Rechte. Im weiteren gibt er Auskunft über die Bewertung der Grundstücke, den allfälligen Wertausgleich und die zu leistenden Entschädigungen. Er legt den Schlüssel, nach dem die Kosten des Verfahrens zu verteilen sind, im Verhältnis der Vor- und Nachteile fest.
 
-2
+<sup>2</sup> Für die Bewertung der Grundstücke ist der Verkehrswert im Zeitpunkt des Beschlusses des Umlegungsplanes massgebend. Wird eine Landumlegung im Hinblick auf einen neuen oder anzupassenden Nutzungsplan durchgeführt, so wird der Verkehrswert nach den zukünftigen Nutzungsmöglichkeiten bestimmt.
 
-Führen Einsprachen zu Änderungen des Quartierplanes, so sind die
-Änderungen den Berührten vor der Beschlussfassung über den Quartierplan
-unter Einräumung einer neuen Einsprachefrist von 20 Tagen zur Kenntnis zu
-bringen. Bei geringfügigen Änderungen genügt eine Orientierung der von der
-Änderung Berührten.
+<sup>3</sup> Der Umlegungsplan ist den betroffenen Grundeigentümern mit Rechtsmittelbelehrung zuzustellen. Die Inhaber geänderter Dienstbarkeiten und Grundlasten sowie die Pfandgläubiger sind zu benachrichtigen.
 
-3
+<sup>4</sup> Ausgleichszahlungen werden auf den Zeitpunkt des Inkrafttretens des Landumlegungsplanes fällig. Sie sind ab dem Zeitpunkt der Fälligkeit zu fünf Prozent zu verzinsen.
 
-Gegen Einspracheentscheide kann beim Regierungsrat Beschwerde
-eingereicht werden.
-Art. 14
+<sup>5</sup> Ergeben sich bei der Vermessung Korrekturen im Umlegungsplan, so entscheidet der Gemeinderat über Nach- und Rückforderungen.
 
-1
+<sup>6</sup> Nach Rechtskraft des Umlegungsplanes legt der Gemeinderat den Zeitpunkt der Eigentumsübertragung und des Inkrafttretens fest und veranlasst die Anmeldungen im Grundbuch.
 
-Beschlussfassung, Genehmigung und Rechtskraft
+###### Art. 19 d. Rechtsmittel
 
-Nach Abschluss des Einspracheverfahrens beschliesst der Gemeinderat
-über den Quartierplan.
+<sup>1</sup> Gegen den Einleitungsentscheid und den Umlegungsplan kann innert 20 Tagen beim Gemeinderat Einsprache erhoben werden.
 
-Verordnung zum Baugesetz
+<sup>2</sup> Der Gemeinderat prüft die Einsprachen und führt eine Einigungsverhandlung durch. Kommt keine Einigung zustande, so sind die Einsprachen vom Gemeinderat zu behandeln. Der Entscheid ist den Einsprechern schriftlich begründet mitzuteilen.
 
-710.11
+<sup>3</sup> Gegen Einspracheentscheide kann beim Regierungsrat Beschwerde erhoben werden.
 
-2
+## 1.4. Planungszonen
 
-Ein vom Gemeinderat in eigener Zuständigkeit aufgestellter oder
-genehmigter
-Quartierplan
-erlangt
-nach
-Abschluss
-des
-Rechtsmittelverfahrens Rechtskraft.
+###### Art. 20 Verfahren
 
-3
+<sup>1</sup> Planungszonen sowie Entscheide über die Verlängerung bestehender Planungszonen werden während 30 Tagen öffentlich aufgelegt.
 
-Bedarf ein Quartierplan der Genehmigung des Regierungsrates, so
-entscheidet dieser zusammen mit der allfälligen Beschwerdebehandlung
-über die Genehmigung, wodurch der Quartierplan Rechtskraft erlangt.
-Art. 15
+<sup>2</sup> Während der Auflagefrist kann gegen Planungszonen der Gemeinden Einsprache beim Gemeinderat und gegen Planungszonen des Regierungsrates sowie gegen Verlängerungsentscheide Einsprache beim Regierungsrat erhoben werden.
 
-Änderungen
+<sup>3</sup> Beschwerden und Einsprachen haben keine aufschiebende Wirkung.
 
-1
+## 1.5. Kostentragung bei Erschliessungen
 
-Für Änderungen des Quartierplanes gelten sinngemäss die
-Verfahrensvorschriften gemäss Art. 11 und folgende dieser Verordnung.
+###### Art. 21 Erschliessungsanlagen a. Ersatzvornahme der Feinerschliessung
 
-2
+<sup>1</sup> Führt die Gemeinde die Feinerschliessung aus, so legt der Gemeinderat den Kreis der mitwirkungspflichtigen Grundeigentümer fest und erstellt aufgrund eines Projektes mit Kostenvoranschlag einen Beitragsplan über die Aufteilung der Bau- und Unterhaltskosten.
 
-Wird nur ein Teilbereich des ursprünglichen Quartierplanareals von einer
-Änderung erfasst, so können die davon betroffenen Grundeigentümer die
-Planänderung dem Gemeinderat einreichen.
-c. Landumlegungsverfahren
-Art. 16
+<sup>2</sup> Der Beitragsplan wird den betroffenen Grundeigentümern schriftlich zugestellt. Gegen den Beitragsplan kann innert 20 Tagen beim Gemeinderat Einsprache erhoben werden.
 
-a. Einleitung
+<sup>3</sup> Nach Fertigstellung der Erschliessungsanlage legt der Gemeinderat die dinglichen Rechte der Beteiligten entsprechend ihren Beiträgen fest und veranlasst deren Eintragung im Grundbuch.
 
-1
+###### Art. 22 b. Beitragsplan bei Anlagen der Groberschliessung
 
-Der Gemeinderat bezeichnet das voraussichtliche Landumlegungsgebiet
-und orientiert die betroffenen Grundeigentümer. Danach beschliesst er über
-die Einleitung der Landumlegung.
+<sup>1</sup> Die einzelnen Grundeigentümerbeiträge werden von der Gemeinde in einem Beitragsplan festgelegt. Dieser Plan wird während 20 Tagen öffentlich aufgelegt, unter gleichzeitiger schriftlicher Benachrichtigung der betroffenen Grundeigentümer. Der Gemeinderat entscheidet über die während der Auflagefrist erhobenen Einsprachen.
 
-2
+<sup>2</sup> Rechtskräftige Beitragsverfügungen sind einem vollstreckbaren gerichtlichen Urteil im Sinne von Art. 80 des Bundesgesetzes über Schuldbetreibung und Konkurs[^4] gleichgestellt.
 
-Im Beschluss ist der Zweck der Landumlegung anzugeben und das
-Landumlegungsgebiet genau zu umschreiben.
+<sup>3</sup> Die Gemeinden regeln durch Reglement insbesondere:
 
-3
+- a. die Grundsätze der Bemessung und Verteilung der Grundeigentümerbeiträge;
+- b. die Voraussetzungen für die Übernahme privater Erschliessungsanlagen durch die Gemeinde;
+- c. die Tarife für Anschluss und Benützung der Anlagen für Wasser- und Energieversorgung sowie Abwasserbeseitigung;
+- d. allenfalls Einzelheiten anderer Erschliessungen, wie Erstellung, Betrieb und Kostentragung von Fernheizanlagen, Gemeinschaftsantennen und dergleichen.
 
-Der
-Entscheid
-ist
-den
-beteiligten
-Rechtsmittelbelehrung zuzustellen.
+# 2. Baubewilligungsverfahren
 
-Grundeigentümern
+###### Art. 23 Arten von Verfahren
 
-mit
+<sup>1</sup> Bewilligungspflichtige Bauten und Anlagen werden in der Regel im ordentlichen Verfahren bewilligt.
 
-4
+<sup>2</sup> Für Bauvorhaben von geringerer Bedeutung kann ein vereinfachtes Baubewilligungsverfahren durchgeführt werden.
 
-Vom Zeitpunkt des Einleitungsentscheids an bedürfen Parzellierungen und
-Flächenänderungen der Genehmigung des Gemeinderates. Dieser
-Genehmigungsvorbehalt ist im Grundbuch anzumerken.
+<sup>3</sup> Bei grösseren Bauvorhaben oder zur Abklärung wichtiger Bau- und Nutzungsfragen kann der Baugesuchsteller den Gemeinderat um einen Vorentscheid ersuchen.
 
-5
+<sup>4</sup> Bei allen Bauvorhaben ausserhalb der Bauzone prüft das zuständige Departement, ob sie eine Ausnahmebewilligung benötigen; es ist für die Erteilung dieser Ausnahmebewilligung zuständig.
 
-Beschliesst der Gemeinderat die Einleitung eines Landumlegungsverfahrens, so kann er eine Planungszone erlassen.
-Art. 17
-1
+###### Art. 24 Bewilligungspflicht a. Grundsatz
 
-b. Durchführung der Landumlegung
+<sup>1</sup> Einer Baubewilligung bedürfen alle Bauten und Anlagen sowie ihre wesentliche Umgestaltung, Erweiterung oder Zweckänderung.
 
-Die Durchführung der Landumlegung obliegt dem Gemeinderat.
+<sup>2</sup> Bauten und Anlagen sind insbesondere:
 
-2
+- a. alle Gebäude und gebäudeähnlichen sowie alle weiteren, künstlich hergestellten und mit dem Boden fest verbundenen Objekte;
+- b. Tiefbauten, wie Strassen, Plätze, unterirdische Bauten, Schwimmbäder;
+- c. Steinbrüche, Kies- und andere Gruben sowie Ablagerungen und Deponien;
+- d. Freizeit- und andere Anlagen mit erheblichen Einwirkungen auf Umwelt und Umgebung;
+- e. Eingriffe in Gewässer.
 
-Von den in die Landumlegung einbezogenen Grundstücken können die
-Flächen für Verkehrsanlagen, Spielplätze, Freizeitanlagen und weitere den
-gemeinsamen Bedürfnissen des Landumlegungsgebietes dienende Anlagen
-ausgeschieden werden. Diese Flächen sind den Eigentümern der an der
-Landumlegung beteiligten Grundstücke zu Gesamteigentum zuzuweisen.
+###### Art. 25 b. Vereinfachtes Verfahren
 
-3
+<sup>1</sup> In einem vereinfachten Verfahren können Bauten und Anlagen bewilligt werden, die keine wesentlichen öffentlichen Interessen berühren und bei denen der Kreis der betroffenen Privaten eindeutig feststeht. Namentlich können darunter fallen:
 
-Für öffentliche Bauten und Anlagen, die nicht nur dem
-Landumlegungsgebiet dienen, kann Land ausgeschieden werden, das
-gegen Entschädigung dem Gemeinwesen zu Eigentum zugewiesen wird.
+- a. geringfügige, aber bewilligungsrechtlich erhebliche Planänderungen an bereits bewilligten Vorhaben;
+- b. bauliche bewilligungsrechtlich erhebliche Änderungen, die nach aussen nicht oder nur unwesentlich in Erscheinung treten;
+- c. zeitlich befristete Bauten und Anlagen sowie Fahrnisbauten;
+- d. Einfriedungen über 1.2 m Höhe;
+- e. Terrainveränderungen mit einer Aufschüttung oder Abgrabung von höchstens 1.2 m und einer veränderten Kubatur von höchstens 1000 m³;
+- f. \* Parabolantennen sowie Solaranlagen ausgenommen in Ortsbildschutzgebieten, Umgebungsschutzgebieten oder an geschützten Kulturobjekten, sofern diese nicht gemäss Art. 26 Bst. f dieser Verordnung bewilligungsfrei sind;
+- g. \* Aussenreklamen mit einer Fläche von mehr als 1.0 m², ausgenommen in Ortsbildschutzgebieten, Umgebungsschutzgebieten oder an geschützten Kulturobjekten;
+- h. \* unterirdische Werkleitungen.
 
-4
+###### Art. 26 Bewilligungsfreie Bauvorhaben
 
-Jeder beteiligte Grundeigentümer soll von den in die Landumlegung
-einbezogenen Grundstücken einen Anteil erhalten, der wertmässig dem
-eingebrachten Land entspricht, wobei die für den Gemeinbedarf
-ausgeschiedenen Flächen anteilmässig anzurechnen sind. Durch Boden
-nicht ausgleichbare Mehr- oder Minderwerte sind mit Geld auszugleichen.
+<sup>1</sup> Keiner Bewilligung bedürfen:
 
-5
+- a. Unterhaltsarbeiten und Renovationen, bei denen bestehende Materialien durch gleichartige neue ersetzt werden, ausgenommen bei geschützten Kulturobjekten;
+- b. Kleinstbauten, ausgenommen an Orten, wo Schutzinteressen berührt werden;
+- c. Baubaracken, Bauinstallationen und Baureklamen für die Dauer der Bauausführung;
+- d. offene und geschlossene Einfriedungen bis 1.2 m Höhe;
+- e. geringfügige Terrainveränderungen mit einer Aufschüttung oder Abgrabung von höchstens 0.8 m und einer veränderten Kubatur von höchstens 200 m³, ausgenommen an Orten, wo Schutzinteressen berührt werden;
+- f. \* der Gebäudehülle angepasste Parabolantennen bis zu 1.2 m Durchmesser sowie der gleichen Anforderung genügende, nicht reflektierende, in die Dachfläche oder das Balkongeländer integrierte oder der Dachneigung angepasste Solaranlagen bis zu 12 m² Fläche, ausgenommen in Ortsbildschutzgebieten, Umgebungsschutzgebieten oder an geschützten Kulturobjekten;
+- g. \* Aussenreklamen mit einer Fläche von weniger als 1.0 m², ausgenommen in Ortsbildschutzgebieten, Umgebungsschutzgebieten oder an geschützten Kulturobjekten.
 
-Grundeigentümer, deren Anteil an der Verteilungsmasse zur Bildung eines
-überbaubaren Grundstücks nicht ausreicht, sind mit Geld oder durch
-Anrechte auf Stockwerkeigentum zu entschädigen.
-Art. 18
+###### Art. 27 Baugesuch
 
-1
+<sup>1</sup> Für bewilligungspflichtige Bauvorhaben ist vor Baubeginn ein vom Gesuchsteller, Projektverfasser und Grundeigentümer unterschriebenes Baugesuch auf amtlichem Formular in der vorgeschriebenen Anzahl einzureichen.
 
-c. Umlegungsplan
+###### Art. 28 Beilagen
 
-Die Neuzuteilung wird in einem vom Gemeinderat zu beschliessenden
-Umlegungsplan festgelegt. Dieser enthält auch die Neuordnung der
-grundbuchlichen Rechte. Im weiteren gibt er Auskunft über die Bewertung
-der Grundstücke, den allfälligen Wertausgleich und die zu leistenden
+<sup>1</sup> Dem Baugesuch sind in der vorgeschriebenen Anzahl beizulegen:
 
-Verordnung zum Baugesetz
+- a. \* ein Situationsplan basierend auf einem aktuellen Auszug aus dem Grunddatensatz der amtlichen Vermessung, in der Regel im Massstab 1:500, in welchem der geplante Bau und die Nachbargebäude, die Grenz-, Gebäude-, Strassen- und andern Abstände, die Baulinien und die Zu- und Wegfahrten eingezeichnet und vermasst sind sowie zusätzlich ein Auszug des nachgeführten Plans für das Grundbuch mit gleichem Ausschnitt und Massstab, datiert von der zur Ausgabe berechtigten Stelle;
+- b. die Grundrisse aller Geschosse mit Keller- und Dachgeschoss und die Fassaden- und Schnittpläne im Mindestmassstab 1:100; die Pläne müssen Angaben enthalten über Fassaden- und Gebäudehöhe sowie Erdgeschoss- und Firsthöhe in Metern über Meer oder ab Fixpunkt, die hauptsächlichsten Innen- und Aussenmasse, Art der Fundation, Stockwerk- und lichte Raumhöhen, Dachkonstruktionen, Fensterflächen, Bodenflächen, Zweckbestimmung der Räume, Energieerzeugungsanlagen und Kamine, Tankanlagen sowie den bestehenden und projektierten Terrainverlauf mit den wichtigsten Höhenkoten;
+- c. ein Plan über die Umgebungsgestaltung im Massstab 1:100, in dem die Abstellflächen für Fahrzeuge, die Spielplätze und Freizeitanlagen sowie weitere für die Beurteilung wichtige Punkte, wie Gewässer, Wald usw., eingezeichnet und vermasst sind;
+- d. gegebenenfalls die detaillierte Berechnung der Dichteziffer mit entsprechendem Grundrissschema;
+- e. die Pläne für die Abwasseranlagen im Massstab 1:100 mit Vermassung, Höhenkoten und Gefällsangaben;
+- f. ein gültiger Auszug aus dem Grundbuch.
 
-710.11
+Die Beilagen gemäss Buchstabe c und e können vom Gemeinderat in einem späteren Zeitpunkt einverlangt werden.
 
-Entschädigungen. Er legt den Schlüssel, nach dem die Kosten des
-Verfahrens zu verteilen sind, im Verhältnis der Vor- und Nachteile fest.
-2
+<sup>2</sup> Bei Umbauten und Erweiterungsbauten sind bestehende Bauteile schwarz oder grau, neue rot und abzubrechende gelb zu kennzeichnen oder entsprechend zu schraffieren.
 
-Für die Bewertung der Grundstücke ist der Verkehrswert im Zeitpunkt des
-Beschlusses des Umlegungsplanes massgebend. Wird eine Landumlegung
-im Hinblick auf einen neuen oder anzupassenden Nutzungsplan
-durchgeführt, so wird der Verkehrswert nach den zukünftigen
-Nutzungsmöglichkeiten bestimmt.
+<sup>3</sup> Die Beilagen sind zu datieren und die Pläne mit einer Nummer zu versehen. Beilagen und Pläne sind vom Bauherrn, vom Verfasser und vom Grundeigentümer zu unterzeichnen.
 
-3
+<sup>4</sup> Die Gemeinden sind befugt, weitere Planexemplare sowie in besonderen Fällen ergänzende Unterlagen, wie Modelle, Perspektiven, Schattendiagramme, geologische Nachweise, in lärmbelasteten Gebieten den Lärmschutznachweis usw., zu verlangen oder auf einzelne Unterlagen zu verzichten.
 
-Der Umlegungsplan ist den betroffenen Grundeigentümern mit
-Rechtsmittelbelehrung zuzustellen. Die Inhaber geänderter Dienstbarkeiten
-und Grundlasten sowie die Pfandgläubiger sind zu benachrichtigen.
+<sup>5</sup> Bei Gesuchen um einen Vorentscheid sind jene Unterlagen einzureichen, die zur Beurteilung der gestellten Fragen nötig sind.
 
-4
+###### Art. 29 Baugespann und Bekanntmachung
 
-Ausgleichszahlungen werden auf den Zeitpunkt des Inkrafttretens des
-Landumlegungsplanes fällig. Sie sind ab dem Zeitpunkt der Fälligkeit zu fünf
-Prozent zu verzinsen.
+<sup>1</sup> Für Bauvorhaben sind vor der Bekanntmachung des Baugesuches Baugespanne aufzustellen. Baugespanne dürfen ohne Zustimmung des Gemeinderates vor der rechtskräftigen Erledigung des Baugesuches nicht entfernt werden. Bei Rechtsmittelverfahren ist die mit dem Fall befasste Rechtsmittelinstanz für die Bewilligung zur vorzeitigen Entfernung zuständig.
 
-5
+<sup>2</sup> Baugesuche werden während zehn Tagen unter Hinweis auf die Zonenzuordnung bzw. allfällig benötigte Sonderbewilligungen öffentlich aufgelegt und gleichzeitig im Amtsblatt bekanntgemacht. Auf die Einsprachemöglichkeit wird hingewiesen.
 
-Ergeben sich bei der Vermessung Korrekturen im Umlegungsplan, so
-entscheidet der Gemeinderat über Nach- und Rückforderungen.
+###### Art. 30 Vereinfachtes Verfahren
 
-6
+<sup>1</sup> Beim vereinfachten Verfahren kann der Gemeinderat ein vereinfachtes Baugesuch gestatten, auf einzelne Beilagen und das Baugespann verzichten sowie von der öffentlichen Auflage absehen.
 
-Nach Rechtskraft des Umlegungsplanes legt der Gemeinderat den
-Zeitpunkt der Eigentumsübertragung und des Inkrafttretens fest und
-veranlasst die Anmeldungen im Grundbuch.
-Art. 19
+<sup>2</sup> Den vom Baugesuch Berührten ist Gelegenheit zu geben, innert zehn Tagen schriftlich begründete Einsprache zu erheben, sofern sie nicht unterschriftlich dem Baugesuch zugestimmt haben.
 
-d. Rechtsmittel
+<sup>3</sup> Bei Bauten und Anlagen, die offensichtlich keine privaten Interessen Dritter berühren, kann von der Einräumung der Einsprachemöglichkeit abgesehen werden.
 
-1
+<sup>4</sup> Vorbehalten bleiben die bundesrechtlichen Vorschriften für Bauten und Anlagen ausserhalb der Bauzone[^5].
 
-Gegen den Einleitungsentscheid und den Umlegungsplan kann innert
-20 Tagen beim Gemeinderat Einsprache erhoben werden.
+###### Art. 31 Einsprachen
 
-2
+<sup>1</sup> Einsprachen sind innert der Auflagefrist beim Gemeinderat einzureichen. Einsprachen, welche einen Sachverhalt in der Zuständigkeit des Kantons berühren, werden an die entsprechenden kantonalen Bewilligungsinstanzen weitergeleitet.
 
-Der
-Gemeinderat
-prüft
-die
-Einsprachen
-und
-führt
-eine
-Einigungsverhandlung durch. Kommt keine Einigung zustande, so sind die
-Einsprachen vom Gemeinderat zu behandeln. Der Entscheid ist den
-Einsprechern schriftlich begründet mitzuteilen.
+<sup>2</sup> Über öffentlich-rechtliche Einsprachen wird gleichzeitig mit dem Baugesuch entschieden. Der Entscheid ist mit schriftlicher Begründung und Rechtsmittelbelehrung zu eröffnen.
 
-3
+<sup>3</sup> Privatrechtliche Einsprachen werden auf den Zivilrechtsweg verwiesen.
 
-Gegen Einspracheentscheide kann beim Regierungsrat Beschwerde
-erhoben werden.
-4. Planungszonen
-Art. 20
+###### Art. 32 Baubewilligung
 
-Verfahren
+<sup>1</sup> Bauvorhaben werden bewilligt, wenn sie den bau- und planungsrechtlichen sowie weiteren, im Baubewilligungsverfahren zu prüfenden Vorschriften entsprechen.
 
-1
+<sup>2</sup> Die erforderlichen Bewilligungen werden nach Möglichkeit in der Baubewilligung zusammengefasst; die Baubewilligung wird in der Regel erst erteilt, wenn die übrigen Bewilligungen vorliegen.
 
-Planungszonen sowie Entscheide über die Verlängerung bestehender
-Planungszonen werden während 30 Tagen öffentlich aufgelegt.
+<sup>3</sup> Die Baubewilligung kann unter Auflagen und Bedingungen erteilt werden. Auflagen können als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch angemerkt werden.
 
-2
+<sup>4</sup> Die Gemeinden behandeln das Baugesuch in der Regel innert vier Wochen nach Abschluss der öffentlichen Auflage bzw. nach Vorliegen der kantonalen Bewilligungen. Die kantonalen Bewilligungen sind in der Regel innert vier Wochen zu erteilen.
 
-Während der Auflagefrist kann gegen Planungszonen der Gemeinden
-Einsprache beim Gemeinderat und gegen Planungszonen des
-Regierungsrates sowie gegen Verlängerungsentscheide Einsprache beim
-Regierungsrat erhoben werden.
+<sup>5</sup> Die Gemeinden stellen die Baubewilligung den mitwirkenden kantonalen Bewilligungsinstanzen zu. Erfordert eine vom Gemeinderat erteilte Ausnahmebewilligung eine Genehmigung des Kantons, so stellt der Gemeinderat dem zuständigen Departement die Ausnahmebewilligung unter Beilage der Akten zur Genehmigung zu. Er hat in diesem Fall darzulegen, dass die Ausnahmen keine öffentlichen Interessen verletzen und unter angemessener Abwägung der beteiligten privaten Interessen gestattet werden können.
 
-3
+###### Art. 33 Wirkung des Vorentscheids
 
-Beschwerden und Einsprachen haben keine aufschiebende Wirkung.
+<sup>1</sup> Der Vorentscheid gilt nur für die darin beurteilten Sachverhalte.
 
-5. Kostentragung bei Erschliessungen
-Art. 21
+<sup>2</sup> Die Geltungsdauer richtet sich nach Art. 35 Abs. 2 dieser Verordnung.
 
-Erschliessungsanlagen
-a. Ersatzvornahme der Feinerschliessung
+<sup>3</sup> Gegenüber Dritten ist der Vorentscheid nur dann verbindlich, wenn das gleiche Verfahren wie für Bewilligungen durchgeführt worden ist.
 
-1
+###### Art. 34 Beschwerden
 
-Führt die Gemeinde die Feinerschliessung aus, so legt der Gemeinderat
-den Kreis der mitwirkungspflichtigen Grundeigentümer fest und erstellt
-aufgrund eines Projektes mit Kostenvoranschlag einen Beitragsplan über die
-Aufteilung der Bau- und Unterhaltskosten.
+<sup>1</sup> Baugesuchsteller und Einsprecher können gegen den Entscheid über das Baugesuch innert 20 Tagen beim Regierungsrat Beschwerde erheben.
 
-2
+###### Art. 35 Baubeginn und Geltungsdauer der Baubewilligung
 
-Der Beitragsplan wird den betroffenen Grundeigentümern schriftlich
-zugestellt. Gegen den Beitragsplan kann innert 20 Tagen beim Gemeinderat
-Einsprache erhoben werden.
+<sup>1</sup> Mit den Bauarbeiten darf erst begonnen werden, wenn die Baubewilligung in Rechtskraft erwachsen ist. Wurden Einsprachen eingereicht und auf den Zivilrechtsweg verwiesen, so darf frühestens 30 Tage nach der Erteilung der Baubewilligung mit den Grab- und Bauarbeiten begonnen werden.
 
-3
+<sup>2</sup> Die Baubewilligung erlischt, wenn die Bauarbeiten nicht innert 18 Monaten nach Eintritt der Rechtskraft begonnen werden.
 
-Nach Fertigstellung der Erschliessungsanlage legt der Gemeinderat die
-dinglichen Rechte der Beteiligten entsprechend ihren Beiträgen fest und
-veranlasst deren Eintragung im Grundbuch.
+<sup>3</sup> Begonnene Arbeiten müssen ohne erhebliche Unterbrechung zu Ende geführt werden. Bleiben sie länger als 18 Monate eingestellt, so erlischt die Baubewilligung.
 
-Verordnung zum Baugesetz
+<sup>4</sup> Die Fristen können auf begründetes Gesuch hin aus wichtigen Gründen zweimal um je ein Jahr verlängert werden.
 
-Art. 22
+<sup>5</sup> Bei unvollendeten Bauten ist der Gemeinderat berechtigt, angemessene Fristen für die Fertigstellung der von aussen sichtbaren Bauteile festzusetzen.
 
-710.11
+###### Art. 36 Koordination des Baubewilligungsverfahrens
 
-b. Beitragsplan bei Anlagen der Groberschliessung
+<sup>1</sup> Benötigt ein Bauvorhaben auch Bewilligungen von kantonalen oder eidgenössischen Behörden, so sind die Gesuche hiefür ebenfalls beim Gemeinderat einzureichen.
 
-1
+<sup>2</sup> Kann das Bauvorhaben aus Gründen, für deren Beurteilung der Gemeinderat zuständig ist, von vorneherein nicht bewilligt werden, so weist er das Baugesuch ab. Andernfalls leitet er das Baugesuch mit seiner Stellungnahme an die kantonale Koordinationsstelle weiter.
 
-Die einzelnen Grundeigentümerbeiträge werden von der Gemeinde in
-einem Beitragsplan festgelegt. Dieser Plan wird während 20 Tagen öffentlich
-aufgelegt, unter gleichzeitiger schriftlicher Benachrichtigung der betroffenen
-Grundeigentümer. Der Gemeinderat entscheidet über die während der
-Auflagefrist erhobenen Einsprachen.
+<sup>3</sup> Die kantonale Koordinationsstelle prüft die Gesuchsunterlagen auf Vollständigkeit. Sie bezeichnet den Umfang der öffentlichen Planauflage und leitet das Gesuch gleichzeitig an die zuständigen Amtsstellen von Kanton und Bund zur Stellungnahme weiter.
 
-2
+<sup>4</sup> Der Gemeinderat führt die erforderlichen Auflageverfahren durch. Anschliessend leitet er allfällige Einsprachen mit seiner Stellungnahme an die kantonale Koordinationsstelle weiter.
 
-Rechtskräftige
-Beitragsverfügungen
-sind
-einem
-vollstreckbaren
-gerichtlichen Urteil im Sinne von Art. 80 des Bundesgesetzes über
-Schuldbetreibung und Konkurs5 gleichgestellt.
+<sup>5</sup> Die kantonale Koordinationsstelle sorgt für die Koordination unter den zuständigen kantonalen und mit den eidgenössischen Behörden. Die Koordination umfasst alle Vorschriften, zwischen denen ein derart enger Sachzusammenhang besteht, dass sie nicht getrennt und unabhängig voneinander angewendet werden dürfen.
 
-3
+<sup>6</sup> Liegen sämtliche erforderlichen kantonalen und eidgenössischen Bewilligungen vor, so leitet sie die kantonale Koordinationsstelle an den Gemeinderat weiter, der über die Baubewilligung entscheidet.
 
-Die Gemeinden regeln durch Reglement insbesondere:
-a. die Grundsätze der Bemessung und Verteilung der Grundeigentümerbeiträge,
-b. die Voraussetzungen für die Übernahme privater Erschliessungsanlagen
-durch die Gemeinde,
-c. die Tarife für Anschluss und Benützung der Anlagen für Wasser- und
-Energieversorgung sowie Abwasserbeseitigung,
-d. allenfalls Einzelheiten anderer Erschliessungen, wie Erstellung, Betrieb
-und Kostentragung von Fernheizanlagen, Gemeinschaftsantennen und
-dergleichen.
+<sup>7</sup> Der Gemeinderat eröffnet sämtliche Bewilligungen gleichzeitig und gemeinsam.
 
-II. Baubewilligungsverfahren
-Art. 23
+<sup>8</sup> Der Regierungsrat bezeichnet die kantonale Koordinationsstelle und stellt die Verfahrenskoordination auf kantonaler und kommunaler Ebene mit Ausführungsbestimmungen über Verfahren, Zuständigkeit und Rechtsmittelfristen sicher oder entscheidet Verfahrensfragen und Kompetenzkonflikte im Einzelfall.
 
-Arten von Verfahren
+# 3. Rechtsschutz
 
-1
+###### Art. 37 Inhalt der Einsprachen und Beschwerden
 
-Bewilligungspflichtige Bauten und Anlagen werden in der Regel im
-ordentlichen Verfahren bewilligt.
+<sup>1</sup> Einsprachen und Beschwerden müssen schriftlich erfolgen. Sie haben ein klares Rechtsbegehren und eine Begründung zu enthalten. Der angefochtene Entscheid und die Beweismittel sind beizulegen.
 
-2
+<sup>2</sup> Genügt die Einsprache oder Beschwerde den Anforderungen nicht, so ist eine kurze Nachfrist zur Verbesserung anzusetzen. Die Nachfrist wird mit der Androhung verbunden, dass nach unbenutztem Fristablauf aufgrund der Akten entschieden oder, wenn Rechtsbegehren, Unterschrift oder Begründung fehlen, auf das Rechtsmittel nicht eingetreten werde.
 
-Für Bauvorhaben von geringerer Bedeutung kann ein vereinfachtes
-Baubewilligungsverfahren durchgeführt werden.
+###### Art. 38 Vernehmlassung und Aktenauflage
 
-3
+<sup>1</sup> Die Einsprache oder Beschwerde wird den Parteien, insbesondere dem Baugesuchsteller sowie allenfalls weiteren Beteiligten und der Vorinstanz, zur Vernehmlassung zugestellt.
 
-Bei grösseren Bauvorhaben oder zur Abklärung wichtiger Bau- und
-Nutzungsfragen kann der Baugesuchsteller den Gemeinderat um einen
-Vorentscheid ersuchen.
+<sup>2</sup> Ein weiterer Schriftenwechsel wird nur durchgeführt, wenn die Rechtsmittelinstanz oder das instruierende Departement dies anordnet.
 
-4
+<sup>3</sup> Die Vorinstanz hat mit der Stellungnahme sämtliche in der Sache ergangenen Akten einzureichen.
 
-Bei allen Bauvorhaben ausserhalb der Bauzone prüft das zuständige
-Departement, ob sie eine Ausnahmebewilligung benötigen6; es ist für die
-Erteilung dieser Ausnahmebewilligung zuständig.
-Art. 24
+<sup>4</sup> Bei Bedarf kann die Rechtsmittelinstanz oder das instruierende Departement weitere Akten verlangen und, soweit notwendig, einen Augenschein oder eine Verhandlung durchführen oder Personen befragen.
 
-Bewilligungspflicht
-a. Grundsatz
+# 4. Übergangs- und Schlussbestimmungen
 
-1
+###### Art. 39 Änderung bisherigen Rechts
 
-Einer Baubewilligung bedürfen alle Bauten und Anlagen sowie ihre
-wesentliche Umgestaltung, Erweiterung oder Zweckänderung.
+<sup>1</sup> ...[^6]
 
-2
+###### Art. 40 Aufhebung bisherigen Rechts
 
-Bauten und Anlagen sind insbesondere:
-a. alle Gebäude und gebäudeähnlichen sowie alle weiteren, künstlich
-hergestellten und mit dem Boden fest verbundenen Objekte;
-b. Tiefbauten, wie Strassen, Plätze, unterirdische Bauten, Schwimmbäder;
-c. Steinbrüche, Kies- und andere Gruben sowie Ablagerungen und
-Deponien;
-d. Freizeit- und andere Anlagen mit erheblichen Einwirkungen auf Umwelt
-und Umgebung;
-e. Eingriffe in Gewässer.
-Art. 25
+<sup>1</sup> Die dieser Verordnung widersprechenden Bestimmungen werden aufgehoben, namentlich:
 
-b. Vereinfachtes Verfahren
+- a. die Vollziehungsverordnung zum Baugesetz vom 18. April 1972[^7];
+- b. ...[^8]
+- c. die Ausführungsbestimmungen über das Verfahren für die kantonale Richtplanung gemäss Raumplanungsgesetz (Übergangsrecht) vom 17. April 1984[^9];
+- d. ...[^10]
+- e. ...[^11]
 
-In einem vereinfachten Verfahren können Bauten und Anlagen bewilligt
-werden, die keine wesentlichen öffentlichen Interessen berühren und bei
-5
-6
+###### Art. 41 Inkrafttreten
 
-SR 281.1
-SR 700.1 (Art. 25 RPV)
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^12]
 
-Verordnung zum Baugesetz
+<sup>2</sup> Art. 16 Abs. 4 und Art. 32 Abs. 3 dieser Verordnung bedürfen der Genehmigung des Bundes.[^13]
 
-710.11
+OGS 1995, 23
 
-denen der Kreis der betroffenen Privaten eindeutig feststeht. Namentlich
-können darunter fallen:
-a. geringfügige, aber bewilligungsrechtlich erhebliche Planänderungen an
-bereits bewilligten Vorhaben;
-b. bauliche bewilligungsrechtlich erhebliche Änderungen, die nach aussen
-nicht oder nur unwesentlich in Erscheinung treten;
-c. zeitlich befristete Bauten und Anlagen sowie Fahrnisbauten;
-d. Einfriedungen über 1.2 m Höhe;
-e. Terrainveränderungen mit einer Aufschüttung oder Abgrabung von
-höchstens 1.2 m und einer veränderten Kubatur von höchstens 1000 m3;
-f. Parabolantennen
-sowie
-Solaranlagen
-ausgenommen
-in
-Ortsbildschutzgebieten, Umgebungsschutzgebieten oder an geschützten
-Kulturobjekten, sofern diese nicht gemäss Art. 26 Bst. f dieser
-Verordnung bewilligungsfrei sind;7
-g. Aussenreklamen mit einer Fläche von mehr als 1.0 m2, ausgenommen in
-Ortsbildschutzgebieten, Umgebungsschutzgebieten oder an geschützten
-Kulturobjekten;8
-h. unterirdische Werkleitungen.9
-Art. 26
+# Änderungstabelle - Nach Beschluss
 
-Bewilligungsfreie Bauvorhaben
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 07.07.1994 | 01.09.1994 | Erlass | Erstfassung | OGS 1995, 23 |
+| 14.04.2011 | 01.06.2011 | Art. 25 Abs. 1, f. | geändert | OGS 2011, 27 |
+| 14.04.2011 | 01.06.2011 | Art. 25 Abs. 1, g. | eingefügt | OGS 2011, 27 |
+| 14.04.2011 | 01.06.2011 | Art. 25 Abs. 1, h. | geändert | OGS 2011, 27 |
+| 14.04.2011 | 01.06.2011 | Art. 26 Abs. 1, f. | geändert | OGS 2011, 27 |
+| 14.04.2011 | 01.06.2011 | Art. 26 Abs. 1, g. | eingefügt | OGS 2011, 27 |
+| 01.07.2011 | 01.09.2011 | Art. 28 Abs. 1, a. | geändert | OGS 2011, 36 |
 
-Keiner Bewilligung bedürfen:
-a. Unterhaltsarbeiten und Renovationen, bei denen bestehende Materialien
-durch gleichartige neue ersetzt werden, ausgenommen bei geschützten
-Kulturobjekten;
-b. Kleinstbauten, ausgenommen an Orten, wo Schutzinteressen berührt
-werden;
-c. Baubaracken, Bauinstallationen und Baureklamen für die Dauer der
-Bauausführung;
-d. offene und geschlossene Einfriedungen bis 1.2 m Höhe;
-e. geringfügige Terrainveränderungen mit einer Aufschüttung oder
-Abgrabung von höchstens 0.8 m und einer veränderten Kubatur von
-höchstens 200 m3, ausgenommen an Orten, wo Schutzinteressen berührt
-werden;
-f. der Gebäudehülle angepasste Parabolantennen bis zu 1.2 m
-Durchmesser sowie der gleichen Anforderung genügende, nicht
-reflektierende, in die Dachfläche oder das Balkongeländer integrierte
-oder der Dachneigung angepasste Solaranlagen bis zu 12 m2 Fläche,
-ausgenommen in Ortsbildschutzgebieten, Umgebungsschutzgebieten
-oder an geschützten Kulturobjekten;10
-g. Aussenreklamen mit einer Fläche von weniger als 1.0 m2, ausgenommen
-in
-Ortsbildschutzgebieten,
-Umgebungsschutzgebieten
-oder
-an
-geschützten Kulturobjekten.11
-Art. 27
+# Änderungstabelle - Nach Artikel
 
-Baugesuch
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 07.07.1994 | 01.09.1994 | Erstfassung | OGS 1995, 23 |
+| Art. 25 Abs. 1, f. | 14.04.2011 | 01.06.2011 | geändert | OGS 2011, 27 |
+| Art. 25 Abs. 1, g. | 14.04.2011 | 01.06.2011 | eingefügt | OGS 2011, 27 |
+| Art. 25 Abs. 1, h. | 14.04.2011 | 01.06.2011 | geändert | OGS 2011, 27 |
+| Art. 26 Abs. 1, f. | 14.04.2011 | 01.06.2011 | geändert | OGS 2011, 27 |
+| Art. 26 Abs. 1, g. | 14.04.2011 | 01.06.2011 | eingefügt | OGS 2011, 27 |
+| Art. 28 Abs. 1, a. | 01.07.2011 | 01.09.2011 | geändert | OGS 2011, 36 |
 
-Für bewilligungspflichtige Bauvorhaben ist vor Baubeginn ein vom
-Gesuchsteller, Projektverfasser und Grundeigentümer unterschriebenes
-Baugesuch auf amtlichem Formular in der vorgeschriebenen Anzahl
-einzureichen.
-
-7
-8
-9
-10
-11
-
-Geändert durch Nachtrag vom 14. April 2011
-Eingefügt durch Nachtrag vom 14. April 2011
-Bst. geändert durch Nachtrag vom 14. April 2011
-Geändert durch Nachtrag vom 14. April 2011
-Bst. g eingefügt durch Nachtrag vom 14. April 2011
-
-Verordnung zum Baugesetz
-
-Art. 28
-
-710.11
-
-Beilagen
-
-1
-
-Dem Baugesuch sind in der vorgeschriebenen Anzahl beizulegen:
-a. ein Situationsplan (Auszug aus dem nachgeführten Grundbuchplan, ein
-Exemplar datiert und unterzeichnet vom Grundbuchgeometer), in der
-Regel im Massstab 1:500, in welchem der geplante Bau und die
-Nachbargebäude, die Grenz-, Gebäude-, Strassen- und andern
-Abstände, die Baulinien und die Zu- und Wegfahrten eingezeichnet und
-vermasst sind;
-b. die Grundrisse aller Geschosse mit Keller- und Dachgeschoss und die
-Fassaden- und Schnittpläne im Mindestmassstab 1:100; die Pläne
-müssen Angaben enthalten über Fassaden- und Gebäudehöhe sowie
-Erdgeschoss- und Firsthöhe in Metern über Meer oder ab Fixpunkt, die
-hauptsächlichsten Innen- und Aussenmasse, Art der Fundation,
-Stockwerk- und lichte Raumhöhen, Dachkonstruktionen, Fensterflächen,
-Bodenflächen, Zweckbestimmung der Räume, Energieerzeugungsanlagen und Kamine, Tankanlagen sowie den bestehenden und
-projektierten Terrainverlauf mit den wichtigsten Höhenkoten;
-c. ein Plan über die Umgebungsgestaltung im Massstab 1:100, in dem die
-Abstellflächen für Fahrzeuge, die Spielplätze und Freizeitanlagen sowie
-weitere für die Beurteilung wichtige Punkte, wie Gewässer, Wald usw.,
-eingezeichnet und vermasst sind;
-d. gegebenenfalls die detaillierte Berechnung der Dichteziffer mit
-entsprechendem Grundrissschema;
-e. die Pläne für die Abwasseranlagen im Massstab 1:100 mit Vermassung,
-Höhenkoten und Gefällsangaben;
-f. ein gültiger Auszug aus dem Grundbuch.
-Die Beilagen gemäss Buchstabe c und e können vom Gemeinderat in einem
-späteren Zeitpunkt einverlangt werden.
-2
-
-Bei Umbauten und Erweiterungsbauten sind bestehende Bauteile schwarz
-oder grau, neue rot und abzubrechende gelb zu kennzeichnen oder
-entsprechend zu schraffieren.
-
-3
-
-Die Beilagen sind zu datieren und die Pläne mit einer Nummer zu
-versehen. Beilagen und Pläne sind vom Bauherrn, vom Verfasser und vom
-Grundeigentümer zu unterzeichnen.
-
-4
-
-Die Gemeinden sind befugt, weitere Planexemplare sowie in besonderen
-Fällen
-ergänzende
-Unterlagen,
-wie
-Modelle,
-Perspektiven,
-Schattendiagramme, geologische Nachweise, in lärmbelasteten Gebieten
-den Lärmschutznachweis usw., zu verlangen oder auf einzelne Unterlagen
-zu verzichten.
-
-5
-
-Bei Gesuchen um einen Vorentscheid sind jene Unterlagen einzureichen,
-die zur Beurteilung der gestellten Fragen nötig sind.
-Art. 29
-
-Baugespann und Bekanntmachung
-
-1
-
-Für Bauvorhaben sind vor der Bekanntmachung des Baugesuches
-Baugespanne aufzustellen. Baugespanne dürfen ohne Zustimmung des
-Gemeinderates vor der rechtskräftigen Erledigung des Baugesuches nicht
-entfernt werden. Bei Rechtsmittelverfahren ist die mit dem Fall befasste
-Rechtsmittelinstanz für die Bewilligung zur vorzeitigen Entfernung zuständig.
-
-2
-
-Baugesuche werden während zehn Tagen unter Hinweis auf die
-Zonenzuordnung bzw. allfällig benötigte Sonderbewilligungen öffentlich
-aufgelegt und gleichzeitig im Amtsblatt bekanntgemacht. Auf die
-Einsprachemöglichkeit wird hingewiesen.
-
-Art. 30
-1
-
-Vereinfachtes Verfahren
-
-Beim vereinfachten Verfahren kann der Gemeinderat ein vereinfachtes
-Baugesuch gestatten, auf einzelne Beilagen und das Baugespann
-verzichten sowie von der öffentlichen Auflage absehen.
-
-Verordnung zum Baugesetz
-
-710.11
-
-2
-
-Den vom Baugesuch Berührten ist Gelegenheit zu geben, innert zehn
-Tagen schriftlich begründete Einsprache zu erheben, sofern sie nicht
-unterschriftlich dem Baugesuch zugestimmt haben.
-
-3
-
-Bei Bauten und Anlagen, die offensichtlich keine privaten Interessen Dritter
-berühren, kann von der Einräumung der Einsprachemöglichkeit abgesehen
-werden.
-
-4
-
-Vorbehalten bleiben die bundesrechtlichen Vorschriften für Bauten und
-Anlagen ausserhalb der Bauzone12.
-
-Art. 31
-
-Einsprachen
-
-1
-
-Einsprachen sind innert der Auflagefrist beim Gemeinderat einzureichen.
-Einsprachen, welche einen Sachverhalt in der Zuständigkeit des Kantons
-berühren, werden an die entsprechenden kantonalen Bewilligungsinstanzen
-weitergeleitet.
-2
-
-Über öffentlich-rechtliche Einsprachen wird gleichzeitig mit dem Baugesuch
-entschieden. Der Entscheid ist mit schriftlicher Begründung und
-Rechtsmittelbelehrung zu eröffnen.
-3
-
-Privatrechtliche Einsprachen werden auf den Zivilrechtsweg verwiesen.
-
-Art. 32
-
-Baubewilligung
-
-1
-
-Bauvorhaben werden bewilligt, wenn sie den bau- und planungsrechtlichen
-sowie weiteren, im Baubewilligungsverfahren zu prüfenden Vorschriften
-entsprechen.
-
-2
-
-Die erforderlichen Bewilligungen werden nach Möglichkeit in der
-Baubewilligung zusammengefasst; die Baubewilligung wird in der Regel erst
-erteilt, wenn die übrigen Bewilligungen vorliegen.
-
-3
-
-Die Baubewilligung kann unter Auflagen und Bedingungen erteilt werden.
-Auflagen können als öffentlich-rechtliche Eigentumsbeschränkung im
-Grundbuch angemerkt werden.
-
-4
-Die Gemeinden behandeln das Baugesuch in der Regel innert vier Wochen
-nach Abschluss der öffentlichen Auflage bzw. nach Vorliegen der
-kantonalen Bewilligungen. Die kantonalen Bewilligungen sind in der Regel
-innert vier Wochen zu erteilen.
-5
-
-Die Gemeinden stellen die Baubewilligung den mitwirkenden kantonalen
-Bewilligungsinstanzen zu. Erfordert eine vom Gemeinderat erteilte
-Ausnahmebewilligung eine Genehmigung des Kantons, so stellt der
-Gemeinderat dem zuständigen Departement die Ausnahmebewilligung unter
-Beilage der Akten zur Genehmigung zu. Er hat in diesem Fall darzulegen,
-dass die Ausnahmen keine öffentlichen Interessen verletzen und unter
-angemessener Abwägung der beteiligten privaten Interessen gestattet
-werden können.
-Art. 33
-
-Wirkung des Vorentscheids
-
-1
-
-Der Vorentscheid gilt nur für die darin beurteilten Sachverhalte.
-
-2
-
-Die Geltungsdauer richtet sich nach Art. 35 Abs. 2 dieser Verordnung.
-
-3
-
-Gegenüber Dritten ist der Vorentscheid nur dann verbindlich, wenn das
-gleiche Verfahren wie für Bewilligungen durchgeführt worden ist.
-Art. 34
-
-Beschwerden
-
-Baugesuchsteller und Einsprecher können gegen den Entscheid über das
-Baugesuch innert 20 Tagen beim Regierungsrat Beschwerde erheben.
-
-12
-
-SR 700 (Art. 24 RPG); SR 700.1 (Art. 16 RPV)
-
-Verordnung zum Baugesetz
-
-Art. 35
-
-710.11
-
-Baubeginn und Geltungsdauer der Baubewilligung
-
-1
-
-Mit den Bauarbeiten darf erst begonnen werden, wenn die Baubewilligung
-in Rechtskraft erwachsen ist. Wurden Einsprachen eingereicht und auf den
-Zivilrechtsweg verwiesen, so darf frühestens 30 Tage nach der Erteilung der
-Baubewilligung mit den Grab- und Bauarbeiten begonnen werden.
-
-2
-
-Die Baubewilligung erlischt, wenn die Bauarbeiten nicht innert 18 Monaten
-nach Eintritt der Rechtskraft begonnen werden.
-
-3
-
-Begonnene Arbeiten müssen ohne erhebliche Unterbrechung zu Ende
-geführt werden. Bleiben sie länger als 18 Monate eingestellt, so erlischt die
-Baubewilligung.
-
-4
-
-Die Fristen können auf begründetes Gesuch hin aus wichtigen Gründen
-zweimal um je ein Jahr verlängert werden.
-
-5
-
-Bei unvollendeten Bauten ist der Gemeinderat berechtigt, angemessene
-Fristen für die Fertigstellung der von aussen sichtbaren Bauteile
-festzusetzen.
-Art. 36
-
-Koordination des Baubewilligungsverfahrens
-
-1
-
-Benötigt ein Bauvorhaben auch Bewilligungen von kantonalen oder
-eidgenössischen Behörden, so sind die Gesuche hiefür ebenfalls beim
-Gemeinderat einzureichen.
-
-2
-
-Kann das Bauvorhaben aus Gründen, für deren Beurteilung der
-Gemeinderat zuständig ist, von vorneherein nicht bewilligt werden, so weist
-er das Baugesuch ab. Andernfalls leitet er das Baugesuch mit seiner
-Stellungnahme an die kantonale Koordinationsstelle weiter.
-
-3
-
-Die kantonale Koordinationsstelle prüft die Gesuchsunterlagen auf
-Vollständigkeit. Sie bezeichnet den Umfang der öffentlichen Planauflage und
-leitet das Gesuch gleichzeitig an die zuständigen Amtsstellen von Kanton
-und Bund zur Stellungnahme weiter.
-
-4
-
-Der Gemeinderat führt die erforderlichen Auflageverfahren durch.
-Anschliessend leitet er allfällige Einsprachen mit seiner Stellungnahme an
-die kantonale Koordinationsstelle weiter.
-
-5
-
-Die kantonale Koordinationsstelle sorgt für die Koordination unter den
-zuständigen kantonalen und mit den eidgenössischen Behörden. Die
-Koordination umfasst alle Vorschriften, zwischen denen ein derart enger
-Sachzusammenhang besteht, dass sie nicht getrennt und unabhängig
-voneinander angewendet werden dürfen.
-
-6
-
-Liegen sämtliche erforderlichen kantonalen und eidgenössischen
-Bewilligungen vor, so leitet sie die kantonale Koordinationsstelle an den
-Gemeinderat weiter, der über die Baubewilligung entscheidet.
-
-7
-
-Der Gemeinderat eröffnet sämtliche Bewilligungen gleichzeitig und
-gemeinsam.
-
-8
-
-Der Regierungsrat bezeichnet die kantonale Koordinationsstelle und stellt
-die Verfahrenskoordination auf kantonaler und kommunaler Ebene mit
-Ausführungsbestimmungen über Verfahren, Zuständigkeit und Rechtsmittelfristen sicher oder entscheidet Verfahrensfragen und Kompetenzkonflikte im
-Einzelfall.
-
-III. Rechtsschutz
-Art. 37
-
-Inhalt der Einsprachen und Beschwerden
-
-1
-
-Einsprachen und Beschwerden müssen schriftlich erfolgen. Sie haben ein
-klares Rechtsbegehren und eine Begründung zu enthalten. Der
-angefochtene Entscheid und die Beweismittel sind beizulegen.
-
-2
-
-Genügt die Einsprache oder Beschwerde den Anforderungen nicht, so ist
-eine kurze Nachfrist zur Verbesserung anzusetzen. Die Nachfrist wird mit
-
-Verordnung zum Baugesetz
-
-710.11
-
-der Androhung verbunden, dass nach unbenutztem Fristablauf aufgrund der
-Akten entschieden oder, wenn Rechtsbegehren, Unterschrift oder
-Begründung fehlen, auf das Rechtsmittel nicht eingetreten werde.
-Art. 38
-
-Vernehmlassung und Aktenauflage
-
-1
-
-Die Einsprache oder Beschwerde wird den Parteien, insbesondere dem
-Baugesuchsteller sowie allenfalls weiteren Beteiligten und der Vorinstanz,
-zur Vernehmlassung zugestellt.
-
-2
-
-Ein weiterer Schriftenwechsel wird nur durchgeführt, wenn
-Rechtsmittelinstanz oder das instruierende Departement dies anordnet.
-
-die
-
-3
-
-Die Vorinstanz hat mit der Stellungnahme sämtliche in der Sache
-ergangenen Akten einzureichen.
-
-4
-
-Bei Bedarf kann die Rechtsmittelinstanz oder das instruierende
-Departement weitere Akten verlangen und, soweit notwendig, einen
-Augenschein oder eine Verhandlung durchführen oder Personen befragen.
-
-IV. Übergangs- und Schlussbestimmungen
-Art. 39
-
-Änderung bisherigen Rechts
-
-Die Naturschutzverordnung vom 30. März 199013 wird wie folgt geändert:
-a. Art. 19 und Art. 23:
-Der Begriff Schutzverordnung wird durch Schutzreglement ersetzt.
-b. Art. 29 Abs. 4 (neu):
-«4 Kantonale Schutzpläne bedürfen der Genehmigung durch den
-Kantonsrat.»
-c. Art. 32 Abs. 2:
-«2 Sie beurteilt alle Gesuche sowie Vereinbarungs-, Verfügungs- und
-Reglementsentwürfe im Anwendungsbereich dieser Verordnung
-zuhanden der zuständigen Behörde.»
-Art. 40
-
-Aufhebung bisherigen Rechts
-
-Die dieser Verordnung widersprechenden Bestimmungen werden aufgehoben, namentlich:
-a. die Vollziehungsverordnung zum Baugesetz vom 18. April 197214;
-b. Art. 5, 6, 13 Abs. 1 sowie 15 bis 21 der Ausführungsbestimmungen zum
-Bundesgesetz
-über
-die
-Raumplanung
-(Übergangsrechtliche
-Schutzmassnahmen) vom 22. Dezember 198715;
-c. die Ausführungsbestimmungen über das Verfahren für die kantonale
-Richtplanung gemäss Raumplanungsgesetz (Übergangsrecht) vom
-17. April 198416;
-d. Art. 7 bis 14 der Verordnung über das Reklamewesen vom 4. Januar
-193317;
-e. Art. 38 der Naturschutzverordnung vom 30. März 199018.
-
-13
-14
-15
-16
-17
-18
-
-GDB 786.11
-LB XIII, 364, und XIX, 53
-LB XX, 125
-LB XIX, 16
-LB VII, 2, und ABl 1990, 1114
-LB XXI, 13
-
-Verordnung zum Baugesetz
-
-Art. 41
-1
-
-710.11
-
-Inkrafttreten
-
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.19
-
-2
-
-Art. 16 Abs. 4 und Art. 32 Abs. 3 dieser Verordnung bedürfen der
-Genehmigung des Bundes20.
-
-19
-20
-
-Vom Regierungsrat auf 1. September 1994 in Kraft gesetzt
-Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 20. Oktober
-1994
+[^1]: GDB 710.1
+[^2]: SR 700
+[^3]: Art. 19 der Naturschutzverordnung vom 30. März 1990 (GDB 786.11)
+[^4]: SR 281.1
+[^5]: SR 700 (Art. 24 ff. RPG)
+[^6]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 1995, 23 konsultiert werden
+[^7]: OGS 1973, 15, OGS 1986, 23
+[^8]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 1995, 23 konsultiert werden
+[^9]: OGS 1986, 8
+[^10]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 1995, 23 konsultiert werden
+[^11]: Die Änderungen bisherigen Rechts sind im entsprechenden Erlass nachgeführt und können unter OGS 1995, 23 konsultiert werden
+[^12]: Vom Regierungsrat auf 1. September 1994 in Kraft gesetzt
+[^13]: Vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 20. Oktober 1994
