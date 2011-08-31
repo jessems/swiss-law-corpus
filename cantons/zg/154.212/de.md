@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.212"
 title: "Kantonsratsbeschluss betreffend Bewilligung von Personalstellen in den Jahren 2009 - 2011"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/111388/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/111392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20726"
 format: "pdf"
 ---
@@ -21,9 +21,9 @@ beschliesst:
 §1
 Der kantonalen Verwaltung werden für den Zeitraum 2009 – 2011 maximal 992.05 Personalstellen bewilligt.3)
 2
-Für die Dauer des Projektes Pragma werden zwei Personalstellen bewilligt.4)
+…4)
 a) Zusätzlich 1 Personaleinheit für eine für 4 Jahre befristete Stelle für
-Statistik.4)
+Statistik.5)
 3
 Nicht eingeschlossen sind
 a) die richterlichen Behörden und ihr Personal;
@@ -38,13 +38,15 @@ BGS 111.1
 3)
 Fassung gemäss § 128 GOG vom 26. Aug. 2010 (GS 30, 619); in Kraft am 1. Jan. 2011.
 4)
+Aufgehoben durch Änderung vom 6. Mai 2010 (GS 30, 735); in Kraft am 1. Sept. 2011 (GS 31, 141).
+5)
 Fassung gemäss Änderung des Wohnraumförderungsgesetzes vom 6. Mai 2010 (GS 30, 537); in Kraft am
 1. Aug. 2010.
 1)
 2)
 
 1
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 154.212
 e) alle Personen, welche gemäss § 2 Abs. 2 des Personalgesetzes1) durch
