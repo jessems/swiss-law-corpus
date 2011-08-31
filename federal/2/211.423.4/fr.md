@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/47/109_113_57"
 title: "Loi du 25 juin 1930 sur l'émission de lettres de gage (LLG)"
 short: "LLG"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/109_113_57/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-47-109_113_57-20100101-fr-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/47/109_113_57/20110901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-47-109_113_57-20110901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’émission de lettres de gage
 211.423.4
 
 (LLG)1
-du 25 juin 1930 (Etat le 1er janvier 2010)
+du 25 juin 1930 (Etat le 1er septembre 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 64, al. 2, de la constitution2,
@@ -56,7 +56,7 @@ statuts par le Conseil fédéral.
 RS 2 737
 1
 Nouvelle teneur du titre selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le
-1er janv. 1983 (RO 1982 1876 1878; FF 1981 III 181).
+1er janv. 1983 (RO 1982 1876; FF 1981 III 181).
 2
 [RS 1 3]
 3
@@ -126,16 +126,16 @@ revenu du gage foncier sis en Suisse, en effets admis en pen4
 2
 
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 15 fév. 1968
-(RO 1968 225 227; FF 1967 I 649).
+(RO 1968 225; FF 1967 I 649).
 RS 952.0
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 15 fév. 1968
-(RO 1968 225 227; FF 1967 I 649).
+(RO 1968 225; FF 1967 I 649).
 Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 211.423.4
 
-Emission de lettres de gage – Loi
+Emission de lettres de gage. Loi
 
 sion par la Banque nationale et en titres de créances de débiteurs domestiques négociés sur un marché représentatif, en
 dépôts à vue ou à terme soit auprès de leurs membres soit
@@ -187,7 +187,7 @@ bénéfice d’une inscription dans le registre.
 8
 
 Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 3 oct. 2008 sur les titres intermédiés,
-en vigueur depuis le 1er janv. 2010 (RS 957.1).
+en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
 
 3
 
@@ -257,15 +257,15 @@ Les membres des centrales et les autres établissements de crédit auxquels ces 
 autant que possible leurs débiteurs hypothécaires des avantages résultant de l’émission de lettres de gage.
 
 Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 3 oct. 2008 sur les titres intermédiés,
-en vigueur depuis le 1er janv. 2010 (RS 957.1).
+en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
 Nouvelle teneur selon le ch. 2 de l’annexe à la loi du 3 oct. 2008 sur les titres intermédiés,
-en vigueur depuis le 1er janv. 2010 (RS 957.1).
+en vigueur depuis le 1er janv. 2010 (RO 2009 3577; FF 2006 8817).
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 15 fév. 1968
-(RO 1968 225 227; FF 1967 I 649).
+(RO 1968 225; FF 1967 I 649).
 
 211.423.4
 
-Emission de lettres de gage – Loi
+Emission de lettres de gage. Loi
 
 Chapitre 3
 
@@ -336,7 +336,7 @@ par les membres.
 12
 
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 1967, en vigueur depuis le 15 fév. 1968
-(RO 1968 225 227; FF 1967 I 649).
+(RO 1968 225; FF 1967 I 649).
 
 5
 
@@ -377,21 +377,20 @@ gages.
 2 Ils ont l’obligation, dans l’intérêt de la centrale, de faire valoir en leur
 
 propre nom tous les droits dérivant de cette couverture.
-Art. 23
+Art. 2313
 e. Droit de gage
 des prêts
 
 Les prêts faits par les centrales et les intérêts non encore versés jouissent d’un droit de gage sur la couverture inscrite au registre des gages
 des membres sans qu’il y ait lieu de conclure un contrat spécial de
-nantissement ou de remettre la couverture aux centrales ou à leurs
-représentants.
+nantissement, de remettre la couverture aux centrales ou à leurs représentants ou de procéder à une inscription au registre foncier.
+Art. 24
 
 f. Reddition des
 comptes
 
 1 Chaque année, à une date déterminée, et en outre chaque fois que la
 
-Art. 24
 centrale le requiert, le membre débiteur d’un prêt est tenu de présenter
 le compte de gestion de la couverture qui se trouve entre ses mains.
 2 Il ne perçoit d’indemnité ni pour cette gestion, ni pour l’établisse-
@@ -401,17 +400,22 @@ Art. 25
 III. Couverture
 complémentaire
 
+13
+
 6
 
 1 Si la couverture n’atteint plus le montant prescrit et que l’on ne
 
 puisse combler immédiatement la différence, la couverture sera complétée soit en argent, soit par des obligations cotées en bourse de la
-Confédération, des cantons ou des communes. Dans ce cas, les obligations doivent être taxées à 95 pour cent au plus du cours du jour.
+
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 mars 2011 (Garantie des dépôts),
+en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
 
 211.423.4
 
-Emission de lettres de gage – Loi
+Emission de lettres de gage. Loi
 
+Confédération, des cantons ou des communes. Dans ce cas, les obligations doivent être taxées à 95 pour cent au plus du cours du jour.
 2 Les
 
 art. 14 à 23 s’appliquent de même à la couverture complémentaire.
@@ -423,7 +427,7 @@ non affiliés
 
 1 Les établissements de crédit qui, sans être membres d’une centrale,
 
-désirent obtenir des prêts, sont tenus de constituer en gage, à la centrale, aux termes des art. 899 à 901 du code civil suisse13, des créances
+désirent obtenir des prêts, sont tenus de constituer en gage, à la centrale, aux termes des art. 899 à 901 du code civil suisse14, des créances
 hypothécaires ou des valeurs de complément susceptibles de former la
 couverture de lettres de gage et représentant au moins 105 pour cent
 des prêts accordés.
@@ -444,11 +448,11 @@ constitués en sociétés anonymes ou en sociétés coopératives pour
 créances résultant de prêts faits par les centrales ne peuvent avoir lieu
 que par voie de faillite. Est réservée la protection des créanciers des
 lettres de gage et des prêts conformément à l’art. 42.
-Art. 2814
+Art. 2815
 
 II. …
 
-Art. 2915
+Art. 2916
 III. Rang des
 créances
 
@@ -459,20 +463,18 @@ Art. 30
 IV. Communauté
 des créanciers
 
-13
 14
 15
+16
 
 Les prescriptions relatives à la communauté des créanciers dans les
 emprunts par obligations s’appliquent aux créanciers de lettres de
 gage. Dans ce cas, les possesseurs de créances dont le taux d’intérêt est
-le même et les conditions de remboursement sont identiques forment
-une communauté de créanciers.
 
 RS 210
 Abrogé par le ch. 5 de l’annexe à la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
 Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 16 déc. 1994, en vigueur depuis le
-1er janv. 1997 (RO 1995 1227 1309; FF 1991 III 1).
+1er janv. 1997 (RO 1995 1227; FF 1991 III 1).
 
 7
 
@@ -480,6 +482,8 @@ Nouvelle teneur selon le ch. 5 de l’annexe à la LF du 16 déc. 1994, en vigue
 
 Dispositions complémentaires et d’exécution du CC
 
+le même et les conditions de remboursement sont identiques forment
+une communauté de créanciers.
 Art. 31
 V. Réalisation
 des gages
@@ -510,7 +514,7 @@ fédéral.
 
 peut exiger une nouvelle estimation des biens-fonds lorsque la valeur
 de l’argent ou les conditions économiques se sont profondément
-modifiées.16
+modifiées.17
 Art. 33
 II. Base de
 l’estimation
@@ -532,21 +536,22 @@ réserve des hypothèques en rang préférable garantissant un capital et
 des intérêts:
 1.
 
-16
+17
 
 8
 
 les créances hypothécaires grevant des immeubles qui servent
-principalement à une exploitation agricole ou forestière, jusqu’à concurrence de cinq sixièmes au plus de la valeur de rendement, en tant que celle-ci a été établie, mais sans jamais
-dépasser deux tiers de la valeur vénale;
+principalement à une exploitation agricole ou forestière, jusqu’à concurrence de cinq sixièmes au plus de la valeur de ren-
 
 Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 211.423.4
 
-Emission de lettres de gage – Loi
+Emission de lettres de gage. Loi
 
+dement, en tant que celle-ci a été établie, mais sans jamais
+dépasser deux tiers de la valeur vénale;
 2.
 
 les créances hypothécaires grevant d’autres immeubles jusqu’à
@@ -591,14 +596,14 @@ les comptes de profits et pertes, ainsi que les bilans intermédiaires des
 centrales doivent être établis et publiés, les indications spéciales qu’ils
 doivent contenir et les particularités des opérations sur lesquelles le
 rapport de gestion doit s’expliquer.
-Art. 38a17
+Art. 38a18
 
 III. Contrôle
 des centrales
 d’émission de
 lettres de gage
 
-17
+18
 
 1 Les centrales soumettent leurs comptes annuels à une société d’audit
 
@@ -613,7 +618,7 @@ des comptes); et
 s’ils sont conformes aux dispositions statutaires et réglementaires ainsi qu’aux chapitres II, III et V de la présente loi.
 
 Introduit par le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 9
 
@@ -629,7 +634,7 @@ tent les rapports à la société d’audit. Les doubles contrôles doivent êtr
 
 contenu et la réalisation de l’audit, la forme des rapports et les exigences auxquelles doit répondre la société d’audit. Il peut autoriser la
 FINMA à édicter des dispositions d’ordre technique.
-Art. 38b18
+Art. 38b19
 IV. Contrôle
 des membres
 
@@ -642,13 +647,13 @@ prêts.
 consignent les résultats de leur audit dans un rapport à
 l’intention des centrales et des sociétés d’audit mandatées par ces
 dernières.
-Art. 3919
+Art. 3920
 
 V. Surveillance
 
 Les art. 33 à 35 et 37 de la loi du 22 juin 2007 sur la surveillance des
-marchés financiers20 ne sont pas applicables.
-Art. 4021
+marchés financiers21 ne sont pas applicables.
+Art. 4022
 
 VI. Remise des
 valeurs de
@@ -663,32 +668,42 @@ confiance qui lui est faite.
 chargé d’enquête, aux frais de la centrale ou du membre concernés,
 jusqu’à ce que la situation soit rétablie.
 
-18
 19
 20
 21
+22
 
 10
 
 Introduit par le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 RS 956.1
 Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des
-marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
+marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
 
 211.423.4
 
-Emission de lettres de gage – Loi
+Emission de lettres de gage. Loi
 
-Art. 4122
+Art. 4123
 VII. Retrait de
-l’autorisation23
+l’autorisation24
 
 Si une centrale s’oppose de façon répétée aux mesures ordonnées par
-l’autorité de surveillance, la FINMA24 peut proposer au Conseil fédéral de lui retirer l’autorisation d’émettre des lettres de gage.
-Art. 42 et 4325
+l’autorité de surveillance, la FINMA25 peut proposer au Conseil fédéral de lui retirer l’autorisation d’émettre des lettres de gage.
+Art. 4226
+
+VIII. Application
+des dispositions
+sur
+l’insolvabilité
+bancaire
+
+Les art. 25 à 37g de la loi du 8 novembre 1934 sur les banques27 sont
+applicables par analogie.
+Art. 4328
 
 Chapitre 7
 
@@ -701,7 +716,7 @@ civile
 Celui qui contrevient à la présente loi ou à l’ordonnance d’exécution
 est responsable envers les créanciers des lettres de gage ou des prêts du
 dommage causé.
-Art. 4526
+Art. 4529
 
 II. Infractions
 a. Contraventions
@@ -709,23 +724,48 @@ a. Contraventions
 1. Celui qui, sans y être dûment autorisé, émet des obligations désignées sous le nom de lettres de gage,
 celui qui émet des lettres de gage ou reçoit des prêts dont il sait que la
 couverture est insuffisante ou fait défaut,
-est, si le code pénal27 ne prévoit pas une peine plus sévère, puni de
-l’amende jusqu’à concurrence de 50 000 francs.28
+est, si le code pénal30 ne prévoit pas une peine plus sévère, puni de
+l’amende jusqu’à concurrence de 50 000 francs.31
 2. Lorsque l’auteur aura agi par négligence, la peine sera l’amende jusqu’à concurrence de 30 000 francs.
-Art. 4629
 
-b. Inobservation
-de prescriptions
-d’ordre
-
-22
 23
 24
 25
+
 26
 27
 28
 29
+30
+31
+
+Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le
+1er janv. 1983 (RO 1982 1876; FF 1981 III 181).
+Anciennement ch. V.
+Nouvelle expression selon le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance
+des marchés financiers, en vigueur depuis le 1er janv. 2009 (RO 2008 5207; FF 2006
+2741).
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 18 mars 2011 (Garantie des dépôts),
+en vigueur depuis le 1er sept. 2011 (RO 2011 3919; FF 2010 3645).
+RS 952.0
+Abrogé par le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+Nouvelle teneur selon le ch. 3 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RO 1974 1857; FF 1971 I 1017).
+RS 311.0
+Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+
+11
+
+211.423.4
+
+Dispositions complémentaires et d’exécution du CC
+
+Art. 4632
+b. Inobservation
+de prescriptions
+d’ordre
 
 1 Celui qui, intentionnellement ou par négligence,
 
@@ -733,27 +773,6 @@ a.
 
 émet des lettres de gage d’un montant excédant celui qui est
 autorisé en vertu de l’art. 10,
-
-Nouvelle teneur selon le ch. I de la LF du 19 mars 1982, en vigueur depuis le
-1er janv. 1983 (RO 1982 1876 1878; FF 1981 III 181).
-Anciennement ch. V.
-Nouvelle expression selon le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance
-des marchés financiers, en vigueur depuis le 1er janv. 2009 (RS 956.1).
-Abrogés par le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.1).
-Nouvelle teneur selon le ch. 3 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-RS 311.0
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
-Nouvelle teneur selon le ch. 3 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
-(RS 313.0).
-
-11
-
-211.423.4
-
-Dispositions complémentaires et d’exécution du CC
 
 b.
 
@@ -769,15 +788,15 @@ comptable ou de tout autre contrôle officiel,
 sera puni d’une amende d’ordre de 5000 francs au plus.
 2 En cas d’infraction au sens de l’al. 1, let. c, la poursuite pénale
 
-conformément à l’art. 285 du code pénal suisse30 est réservée.
-Art. 4731
-Art. 48 et 4932
+conformément à l’art. 285 du code pénal suisse33 est réservée.
+Art. 4734
+Art. 48 et 4935
 
 Chapitre 8
 
 Dispositions transitoires et finales
 
-Art. 5033
+Art. 5036
 I. …
 
 Art. 51
@@ -785,23 +804,6 @@ II. Lettres de
 gage
 de droit cantonal
 
-La présente loi n’a aucun effet sur les lettres de gage de droit cantonal
-émises avant sa promulgation.
-Art. 52
-
-III. Entrée en
-vigueur
-
-1 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente
-
-loi.
-2 Dès l’entrée en vigueur de la loi sont abrogés les art. 916 à 918 du
-
-code civil suisse.34…35
-Date de l’entrée en vigueur: 1er février 193136
-
-30
-31
 32
 33
 34
@@ -810,11 +812,45 @@ Date de l’entrée en vigueur: 1er février 193136
 
 12
 
+La présente loi n’a aucun effet sur les lettres de gage de droit cantonal
+émises avant sa promulgation.
+
+Nouvelle teneur selon le ch. 3 de l’annexe au DPA, en vigueur depuis le 1er janv. 1975
+(RO 1974 1857; FF 1971 I 1017).
 RS 311.0
 Abrogé par le ch. 6 de l’annexe à la loi du 22 juin 2007 sur la surveillance des marchés
-financiers, avec effet au 1er janv. 2009 (RS 956.1).
-Abrogés par le ch. 3 de l’annexe du DPA (RS 313.0).
+financiers, avec effet au 1er janv. 2009 (RO 2008 5207; FF 2006 2741).
+Abrogés par le ch. 3 de l’annexe du DPA (RO 1974 1857; FF 1971 I 1017).
 Abrogé par le ch. 5 de l’annexe à la LF du 16 déc. 1994 (RO 1995 1227; FF 1991 III 1).
+
+Emission de lettres de gage. Loi
+
+211.423.4
+
+Art. 52
+III. Entrée en
+vigueur
+
+1 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente
+
+loi.
+2 Dès l’entrée en vigueur de la loi sont abrogés les art. 916 à 918 du
+
+code civil suisse.37…38
+Date de l’entrée en vigueur: 1er février 193139
+
+37
+38
+39
+
 RS 210
 Phrase abrogée par le ch. I de la LF du 5 oct. 1967 (RO 1968 225; FF 1967 I 649).
-ACF du 23 janv. 1931 (RO 47 124)
+ACF du 23 janv. 1931
+
+13
+
+211.423.4
+
+14
+
+Dispositions complémentaires et d’exécution du CC
