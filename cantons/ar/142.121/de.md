@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/8810/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/8811/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. März 2011)
+vom 31. Mai 2005 (Stand 1. September 2011)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -45,7 +45,7 @@ die Organisationseinheiten führen eine Geschäftskontrolle für ihre Geschäfte
 1)
 
 OrG (bGS 142.12)
-
+* vgl. Änderungstabelle am Schluss des Erlasses
 904
 
 1
@@ -458,7 +458,8 @@ a) Allgemein
 1
 
 Eintreten gilt als beschlossen, wenn kein Antrag auf Nichteintreten gestellt
-wird. Eintreten ist in den Fällen von Art. 39 der Geschäftordnung des Kantonsrates1) obligatorisch.
+wird. Eintreten ist in den Fällen von Art. 39 der Geschäftordnung des
+Kantonsrates1) obligatorisch.
 2
 
 Ein Antrag kann artikelweise, abschnittsweise oder gesamthaft beraten
@@ -748,7 +749,8 @@ Sekretariat von Regierungsrat und Kantonsrat
 2.
 Planung für Regierungsrat und Kantonsrat
 3.
-Verbindung und Koordination zwischen Regierungsrat und Kantonsrat
+Verbindung und Koordination zwischen Regierungsrat und
+Kantonsrat
 4.
 Information und Kommunikation
 5.
@@ -814,6 +816,8 @@ w)
 x)
 3
 
+Ausserrhodische Gesetzessammlung
+
 Verwaltung der Vermögenswerte
 Verwaltung der Haftpflichtversicherungen
 Erstellung von Budget, Finanzplan und Stellenplan
@@ -840,25 +844,22 @@ Koordination NFA Bund – Kanton
 Dem Departement Bildung sind folgende Aufgaben zugeteilt: *
 
 a)
-b)
-c)
-d)
-e)
-f)
-g)
-
-14
-
-Ausserrhodische Gesetzessammlung
 
 Planung der Rahmenbedingungen und Wahrnehmung der zugewiesenen Aufgaben im Bereich der Volksschule (inklusive Sonderschule)
+b)
 Förderung von Turnen und Sport
+c)
 Administration der Sport-Toto-Beiträge
-Führung eines Zentrums für Schulpsychologie und therapeutische
-Dienste
+d) * Führung eines Zentrums für Schulpsychologie und therapeutische
+Dienste mit angegliederter Kinderschutzgruppe
+e)
 Gewährleistung des Zugangs zur tertiären Bildung im Rahmen der gesetzlichen Vorgaben
+f)
 Aufsicht über die Berufsbildung
+g)
 Führung einer Berufs- und Laufbahnberatung
+
+14
 
 Ausserrhodische Gesetzessammlung
 
@@ -1397,7 +1398,7 @@ Art. 45c * Durchführung
 1
 
 Zur Feststellung des Sachverhaltes bedient sich das Untersuchungsorgan
-der Beweismittel nach dem Gesetz über die Verwaltungsrechtspflege1). Ausgenommen ist die Zeugeneinvernahme.
+der Beweismittel nach dem Gesetz über die Verwaltungsrechtspflege 1). Ausgenommen ist die Zeugeneinvernahme.
 2
 
 Das Untersuchungsorgan weist die Personen, die befragt werden sollen,
@@ -1470,7 +1471,7 @@ Inkrafttreten
 Änderung
 geändert
 
-Fundstelle
+Lf. Nr. / Abl.
 983
 
 geändert
@@ -1798,6 +1799,15 @@ a)
 Art. 44 Abs. 5,
 a), 2.
 
+03.05.2011
+
+01.09.2011
+
+Art. 42 Abs. 3,
+d)
+
+geändert
+
 26
 
 geändert
@@ -1810,7 +1820,7 @@ geändert
 
 geändert
 
-Fundstelle
+Lf. Nr. / Abl.
 1181 / Abl.
 2010, S. 1507
 1181 / Abl.
@@ -1842,6 +1852,8 @@ Fundstelle
 lf. Nr. 1185 /
 Abl. 2011, S.
 168
+1194 / Abl.
+2011, S. 989
 
 Ausserrhodische Gesetzessammlung
 
@@ -1903,7 +1915,7 @@ Art. 42 Abs. 2
 geändert
 geändert
 
-Fundstelle
+Lf. Nr. / Abl.
 1065
 1065
 1181 / Abl.
@@ -1967,21 +1979,29 @@ geändert
 geändert
 
 Art. 42 Abs. 3
+Art. 42 Abs. 3,
+d)
 Art. 42 Abs. 4
 Art. 42 Abs. 5
 Art. 42 Abs. 5
 
 11.12.2007
+03.05.2011
+
+01.01.2008
+01.09.2011
+
+geändert
+geändert
+
 11.12.2007
 11.12.2007
 07.12.2010
 
 01.01.2008
 01.01.2008
-01.01.2008
 01.01.2011
 
-geändert
 geändert
 geändert
 geändert
@@ -2015,8 +2035,6 @@ Art. 44 Abs. 1,
 a)
 Art. 44 Abs. 1,
 a)
-Art. 44 Abs. 1,
-a)
 
 11.12.2007
 01.05.2007
@@ -2035,6 +2053,8 @@ geändert
 1181 / Abl.
 2010, S. 1507
 1065
+1194 / Abl.
+2011, S. 989
 1065
 1065
 1181 / Abl.
@@ -2056,15 +2076,6 @@ geändert
 
 1065
 
-07.12.2010
-
-01.01.2011
-
-geändert
-
-1181 / Abl.
-2010, S. 1507
-
 27
 
 142.121
@@ -2072,6 +2083,8 @@ geändert
 Ausserrhodische Gesetzessammlung
 
 Element
+Art. 44 Abs. 1,
+a)
 Art. 44 Abs. 2,
 a)
 Art. 44 Abs. 2,
@@ -2088,16 +2101,19 @@ Art. 44 Abs. 5,
 a), 2.
 
 Beschluss
-01.05.2007
+07.12.2010
 
 Inkrafttreten
-01.05.2007
+01.01.2011
 
 Änderung
 geändert
 
-Fundstelle
-984
+01.05.2007
+
+01.05.2007
+
+geändert
 
 26.05.2010
 
@@ -2116,12 +2132,6 @@ geändert
 01.05.2007
 
 geändert
-
-1158 / Abl.
-2010, 628
-1181 / Abl.
-2010, S. 1507
-983
 
 07.12.2010
 
@@ -2215,6 +2225,15 @@ eingefügt
 
 28
 
+Lf. Nr. / Abl.
+1181 / Abl.
+2010, S. 1507
+984
+1158 / Abl.
+2010, 628
+1181 / Abl.
+2010, S. 1507
+983
 1181 / Abl.
 2010, S. 1507
 1181 / Abl.
