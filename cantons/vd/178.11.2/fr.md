@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "178.11.2"
 title: "TARIF des honoraires dus aux notaires pour des opérations ministérielles"
 lang: "fr"
-version: "2005-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/8d735b3f-41a1-454a-8afd-bd68f8d513b0/html"
+version: "2011-09-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/3e9fe193-db61-45fa-a8f9-3d0b84e9f508/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22851"
 format: "portal-html"
 ---
@@ -328,6 +328,14 @@ arrête
 
 <sup>1</sup> L'émolument pour la désignation de chaque acte à l'autorité fiscale est de Fr. 20.- à 50.-.
 
+###### Art. 32a Titre authentique exécutoire[^8]
+
+<sup>1</sup> L'émolument pour l'instrumentation d'un titre authentique exécutoire au sens des articles 347 et suivants du Code de procédure civile suisse est de 25% du barème de base de l'article 14 du présent tarif, mais au minimum de Fr. 300.- et au maximum de Fr. 3'000.-.
+
+<sup>2</sup> Il est calculé conformément à l'article 7 du présent tarif.
+
+<sup>3</sup> L'insertion d'une clause d'exécution dans un acte pour lequel le présent tarif prévoit déjà un émolument ne donne pas lieu à une rétribution supplémentaire.
+
 # Chapitre VI Disposition transitoire et entrée en vigueur
 
 ###### Art. 33 Disposition transitoire
@@ -345,5 +353,6 @@ arrête
 [^5]: Historique: Modif. 3 du 20.01.2016 (Modification Al. 1; entrée en vigueur au 01.03.2016)
 [^6]: Historique: Modif. 1 du 16.12.2004 (Modification Al. 1,3; entrée en vigueur au 01.01.2005)
 [^7]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
-[^8]: Voir l'organigramme de l'Etat de Vaud
-[^9]: Code des obligations du 30 mars 1911, RS 220
+[^8]: Historique: Modif. 2 du 24.08.2011 (Introduction Art. 32a; entrée en vigueur au 01.09.2011)
+[^9]: Voir l'organigramme de l'Etat de Vaud
+[^10]: Code des obligations du 30 mars 1911, RS 220
