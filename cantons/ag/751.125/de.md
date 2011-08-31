@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "751.125"
 title: "Verordnung über die Innerortsstrecken an Kantonsstrassen"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/751.125/versions/740/show_as_json"
+version: "2011-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/751.125/versions/1366/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/795"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Innerortsstrecken an Kantonsstrassen
 
-Vom 10.03.1999 (Stand 01.01.2010)
+Vom 10.03.1999 (Stand 01.09.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 83 Abs. 3 des Gesetzes über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^1],
+gestützt auf § 83 Abs. 3 des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^1], \*
 
 beschliesst:
 
@@ -49,7 +49,7 @@ Pfirter
 
 # Anhänge
 
-- [Anhang 1: Anhang](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/162)
+- [Anhang 1: Anhang](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/3682)
 
 # Änderungstabelle - Nach Beschluss
 
@@ -57,12 +57,14 @@ Pfirter
 |---|---|---|---|---|
 | 10.03.1999 | 01.01.2000 | Erlass | Erstfassung | 1999 S. 73 |
 | 10.08.2005 | 01.09.2005 | § 2 Abs. 2 | geändert | 2005 S. 429 |
+| 25.05.2011 | 01.09.2011 | Ingress | geändert | 2011/4-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 10.03.1999 | 01.01.2000 | Erstfassung | 1999 S. 73 |
+| Ingress | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 2 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 429 |
 
 [^1]: SAR 713.100
