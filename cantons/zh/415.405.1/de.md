@@ -1,296 +1,361 @@
 ---
 jurisdiction: "ZH"
 number: "415.405.1"
-title: "Rahmenordnung für das Studium in den Bachelor- und Master-Studiengängen Theologie und Religionswissenschaft an der Theologischen Fakultät der Universität Zürich"
+title: "Rahmenverordnung über die Bachelor- und Masterstudiengänge der Theologischen Fakultät der Universität Zürich"
 lang: "de"
-version: "2006-09-01"
-source: "https://zh.odat.ch/cc/415.405.1-054.html"
+version: "2011-09-01"
+source: "https://zh.odat.ch/cc/415.405.1-074.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23343"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Rahmenordnung für das Studium in den Bachelor- und Master-Studiengängen Theologie und Religionswissenschaft an der Theologischen Fakultät der Universität Zürich
+Rahmenverordnung über die Bachelor- und Masterstudiengänge der Theologischen Fakultät der Universität Zürich
 
-(vom 24. Oktober 2005)[^1]
+(vom 16. Mai 2011)[^1][^2]
 
 Der Universitätsrat beschliesst:
 
-# 1. Teil: Studiengänge an der Theologischen Fakultät
+# I. Allgemeine Bestimmungen
 
-## 1. Abschnitt: Allgemeines, Begriffe
+###### § 1 Anwendungsbereich
 
-###### § 1 Regelungsbereich
+<sup>1</sup> Diese Rahmenverordnung regelt die allgemeinen Bedingungen für die Bachelor- und Masterstudiengänge der Theologischen Fakultät der Universität Zürich.
 
-Diese Rahmenordnung regelt die allgemeinen Bedingungen für die Bachelor- und Master-Studiengänge an der Theologischen Fakultät der Universität Zürich.
+<sup>2</sup> Sie bildet seitens der Theologischen Fakultät auch die Grundlage für den fakultätsübergreifenden Bachelor- und den fakultätsübergreifenden Masterstudiengang mit je einem Hauptfach der Theologischen und der Philosophischen Fakultät der Universität Zürich. Fragen, die durch fakultätsübergreifende Fächerkombinationen entstehen und der spezifischen Regelung oder Präzisierung bedürfen, sind in einer eigenen, die fakultätsübergreifenden Studiengänge betreffenden Rahmenverordnung geregelt.
 
-###### § 2 European-Credit-Transfer-System
+###### § 2 Studiengänge
 
-Alle Studiengänge werden nach dem Prinzip des ECTS-Punktesystems durchgeführt. Ein Kreditpunkt entspricht einer studentischen Arbeitsleistung von 30 Stunden.
+Bei den Studiengängen wird unterschieden zwischen
 
-###### § 3 Studiengänge
+- a. dem Bachelor- und Masterstudiengang in Theologie (Vollstudiengang),
+- b. dem Bachelor- und Masterstudiengang in Religionswissenschaft (Vollstudiengang),
+- c. den Bachelor- und Masterstudiengängen der Theologie bzw. der Religionswissenschaft als Hauptfach in Kombination mit einem oder mehreren anderen Fächern, die an der Theologischen Fakultät oder an einer anderen Fakultät der Universität Zürich studiert werden,
+- d. den Bachelor- und Masterstudiengängen der Theologie bzw. der Religionswissenschaft als Nebenfach in Kombination mit einem oder mehreren anderen Fächern, die an der Theologischen Fakultät oder an einer anderen Fakultät der Universität Zürich studiert werden,
+- e. den Bachelor- und Masterstudiengängen weiterer Nebenfächer der Theologischen Fakultät, die in Kombination mit einem oder mehreren anderen Fächern der Theologischen Fakultät oder einer anderen Fakultät der Universität Zürich studiert werden.
 
-<sup>1</sup> Bei den Studiengängen wird unterschieden zwischen
+###### § 3 Ausrichtung des Bachelorstudiengangs
 
-- dem Bachelor- und Master-Studiengang in Theologie (Vollstudiengang),
-- dem Bachelor- und Master-Studiengang in Religionswissenschaft (Vollstudiengang),
-- dem Bachelor- und Master-Studiengang der Theologie bzw. der Religionswissenschaft als Haupt- oder Nebenfach in Kombination mit einem oder mehreren anderen Fächern,
-- dem Bachelor- und Master-Studiengang weiterer Nebenfächer der Theologischen Fakultät in Kombination mit einem oder mehreren anderen Fächern.
+Das Bachelorstudium vermittelt den Studierenden Grundlagenwissen und die Fähigkeit zu wissenschaftlichem Denken in den entsprechenden Studienrichtungen.
 
-<sup>2</sup> Hauptfächer der Theologischen Fakultät umfassen im Bachelor-Studiengang in der Regel 120 oder 90 Kreditpunkte, im Master-Studiengang in der Regel 90 oder 75 Kreditpunkte. Von der Theologischen Fakultät angebotene Nebenfächer umfassen im Bachelor-Studiengang in der Regel 60 oder 30 Kreditpunkte, im Master-Studiengang in der Regel 45, 30 oder 15 Kreditpunkte.
+###### § 4 Ausrichtung des Masterstudiengangs
 
-###### § 4 Ausrichtung des Bachelor-Studiums
+Das Masterstudium vermittelt den Studierenden eine vertiefte fachliche Kenntnis und die Fähigkeit zum selbstständigen wissenschaftlichen Arbeiten in den entsprechenden Studienrichtungen.
 
-Das Bachelor-Studium vermittelt den Studierenden Grundlagenwissen und die Fähigkeit zu wissenschaftlichem Denken in den entsprechenden Studienrichtungen.
+###### § 5 Titel
 
-###### § 5 Ausrichtung des Master-Studiums
+<sup>1</sup> Die Fakultät verleiht für ein erfolgreich absolviertes Bachelorstudium die folgenden akademischen Titel:
 
-Das Master-Studium vermittelt den Studierenden eine vertiefte fachliche Kenntnis und die Fähigkeit zu selbstständigem wissenschaftlichem Arbeiten in den entsprechenden Studienrichtungen.
+- a. Bachelor in Theologie,
+- b. Bachelor of Arts in Religionswissenschaft.
 
-###### § 6 Studienordnungen und Studienkommissionen
+<sup>2</sup> Die Fakultät verleiht für ein erfolgreich absolviertes Masterstudium die folgenden akademischen Titel:
 
-Die Fakultät erlässt Studienordnungen, in der die Anforderungen für die einzelnen Studiengänge gemäss § 3 sowie die Modalitäten der Prüfungen und Leistungsnachweise geregelt werden. Sie richtet eine Studienkommission Theologie und eine Studienkommission Religionswissenschaft ein, die die ihnen in dieser Rahmenordnung und in den Studienordnungen zugewiesenen Aufgaben wahrnehmen.
+- a. Master in Theologie,
+- b. Master of Arts in Religionswissenschaft.
 
-###### § 7 Module
+<sup>3</sup> Die Master-Titel können mit zusätzlichen Spezifikationen versehen werden, die über Schwerpunktbildungen Auskunft geben. Die Studienordnungen regeln die Einzelheiten.
 
-Die Studiengänge sind in Module gegliedert, wobei unter einem Modul eine inhaltlich und zeitlich abgeschlossene Lerneinheit verstanden wird, die sich aus einer oder mehreren Lehrveranstaltungen zusammensetzt. Module erstrecken sich in der Regel nicht über mehr als zwei Semester. Der Besuch eines Moduls kann von der Erfüllung von Vorbedingungen abhängig gemacht werden. Im Rahmen von Mobilitätsstudien an der Theologischen Fakultät können bei Modulen, die sich über mehrere Semester erstrecken, auch Bestandteile, die ein einzelnes Semesters betreffen, geprüft und separat angerechnet werden.
+<sup>4</sup> Alle Titel werden mit dem Zusatz «Universität Zürich (UZH)» bzw. «University of Zurich (UZH)» gekennzeichnet.
 
-###### § 8 Modultypen
+###### § 6 Studienordnungen
+
+Die Fakultät erlässt Studienordnungen, welche die Einzelheiten regeln.
+
+###### § 7 Kreditpunktesystem
+
+<sup>1</sup> Die Studienleistungen werden gemäss dem europäischen Kreditpunktesystem (ECTS) bemessen.
+
+<sup>2</sup> ECTS Credits werden für bestandene Module vergeben.
+
+<sup>3</sup> Ein ECTS Credit entspricht einer durchschnittlichen Arbeitsleistung von 30 Stunden.
+
+###### § 8 Regelcurriculum
+
+<sup>1</sup> Die Studienordnungen der Bachelor- und der Masterstudiengänge legen ein Regelcurriculum fest.
+
+<sup>2</sup> Das Regelcurriculum ermöglicht Vollzeitstudierenden den Erwerb von mindestens 30 ECTS Credits pro Semester.
+
+###### § 9 Maximalstudienzeit
+
+<sup>1</sup> Die maximale Studienzeit für das Bachelor- bzw. das Masterstudium beträgt das Doppelte der Richtstudienzeit, vom Beginn des jeweiligen Studiums an gerechnet.
+
+<sup>2</sup> Wer innerhalb dieser Frist die Voraussetzungen für den Erwerb des Bachelor- bzw. Mastergrads nicht erfüllt hat, kann für den entsprechenden Studiengang an der Theologischen Fakultät der Universität Zürich keinen Abschluss mehr erwerben.
+
+<sup>3</sup> Die jeweils zuständige Studienkommission kann auf begründetes Gesuch hin längere Studienzeiten bewilligen.
+
+# II. Organisation
+
+###### § 10 Studienkommissionen
+
+<sup>1</sup> Die Fakultät richtet eine Studienkommission Theologie und eine Studienkommission Religionswissenschaft ein. Diese nehmen die ihnen in dieser Rahmenverordnung und in den Studienordnungen zugewiesenen Aufgaben wahr.
+
+<sup>2</sup> Die Studienkommission Theologie setzt sich zusammen aus der Prodekanin Lehre bzw. dem Prodekan Lehre und zwei Professorinnen bzw. Professoren der Theologie.
+
+<sup>3</sup> Die Studienkommission Religionswissenschaft setzt sich zusammen aus der Prodekanin Lehre bzw. dem Prodekan Lehre, einer Professorin bzw. einem Professor der Religionswissenschaft sowie einer am Studiengang Religionswissenschaft beteiligten Professorin bzw. einem am Studiengang Religionswissenschaft beteiligten Professor der Philosophischen Fakultät.
+
+<sup>4</sup> Die Studienkommissionen haben insbesondere folgende Aufgaben:
+
+- a. Bewilligung längerer Studienzeiten,
+- b. Regelung der zusätzlichen Anforderungen, die bei einem Übertritt von einem Bachelorstudium in Religionswissenschaft zu einem Masterstudium in Theologie oder umgekehrt von einem Bachelorstudium in Theologie zu einem Masterstudium in Religionswissenschaft zu erbringen sind,
+- c. Entscheid über die Zulassung von Studierenden gemäss § 12 nach von ihr festgelegten Kriterien,
+- d. Entscheid über die Ähnlichkeit und Anrechenbarkeit von Modulen in Zweifelsfällen,
+- e. Entscheid über die Anrechnung andernorts erworbener ECTS Credits bei einem Wechsel der Universität, der Fakultät oder der Studienrichtung sowie im Mobilitätsstudium (siehe § 23),
+- f. Koordination bei der Organisation der Leistungsnachweise durch die jeweiligen Fächer,
+- g. Behandlung von Abmeldegesuchen, wenn eine Studentin oder ein Student an der Teilnahme an einem Leistungsnachweis verhindert ist,
+- h. Prüfung der Bewerbungen um Verleihung eines Grades (Bachelor- oder Mastergrad) sowie Antragstellung an die Fakultätsversammlung,
+- i. Validierung der Ergebnisse der Leistungsnachweise nach jeder Prüfungsperiode.
+
+<sup>4</sup> Die Studienkommissionen sind für alle Bereiche der Studienorganisation zuständig, soweit diese nicht in die Zuständigkeit eines anderen Organs fallen.
+
+# III. Zulassung
+
+###### § 11 Zulassung zum Bachelorstudium
+
+Für die Zulassung zum Bachelorstudium der Studiengänge gemäss § 2 ist grundsätzlich die Verordnung über die Zulassung zum Studium an der Universität Zürich (VZS)[^3] massgebend. Näheres regeln die Studienordnungen.
+
+###### § 12 Zulassung zum Masterstudium
+
+<sup>1</sup> Die folgenden akademischen Abschlüsse erlauben die Zulassung ohne Bedingung zum Masterstudium in Theologie:
+
+- a. ein Bachelor in Theologie der Theologischen Fakultät der Universität Zürich,
+- b. entsprechende Abschlüsse von in- oder ausländischen Universitäten, die von der Theologischen Fakultät generell anerkannt werden, namentlich Bachelorabschlüsse von evangelisch-theologischen Fakultäten.
+
+<sup>2</sup> Die folgenden akademischen Abschlüsse erlauben die Zulassung ohne Bedingung zum Masterstudium in Religionswissenschaft:
+
+- a. ein Bachelor in Religionswissenschaft der Theologischen Fakultät der Universität Zürich,
+- b. entsprechende Abschlüsse von in- oder ausländischen Universitäten, die von der Fakultät generell anerkannt werden.
+
+<sup>3</sup> Die Studienkommissionen regeln die zusätzlichen Anforderungen, die beim Übertritt von einem Bachelorstudium in Religionswissenschaft zu einem Masterstudium in Theologie oder umgekehrt von einem Bachelorstudium in Theologie zu einem Masterstudium in Religionswissenschaft zu erbringen sind.
+
+###### § 13 Weitere Zulassungsmöglichkeiten zum Masterstudium
+
+<sup>1</sup> Ein Bachelorabschluss in Theologie, der an einer in- oder ausländischen Universität an einer römisch-katholischen Fakultät erworben wurde, erlaubt die Zulassung ohne Bedingungen zum Masterstudium in Theologie. Die Zulassung kann mit Auflagen in der Form von zusätzlichen Leistungsnachweisen verbunden werden, die von der Studienkommission Theologie festgesetzt werden. Dabei gilt für die Prüfung der Äquivalenz von Bachelordiplomen der Grundsatz der Gleichbehandlung.
+
+<sup>2</sup> In allen anderen Fällen, insbesondere bei Fachhochschulabschlüssen entscheidet die jeweils zuständige Studienkommission nach von ihr festgelegten Kriterien. Dabei gilt für die Prüfung der Äquivalenz von Bachelordiplomen bzw. der erworbenen Vorbildung der Grundsatz der Gleichbehandlung.
+
+<sup>3</sup> Die jeweils zuständige Studienkommission kann Bedingungen und Auflagen in der Form von zusätzlichen Leistungsnachweisen festsetzen. Diese dürfen insgesamt 60 ECTS Credits nicht übersteigen, andernfalls kann eine Zulassung nur auf Bachelorstufe erfolgen.
+
+<sup>4</sup> Sie entscheidet über die Anrechnung von andernorts absolvierten Studienleistungen bzw. erworbenen ECTS Credits.
+
+###### § 14 Zweit- und Zusatzstudium
+
+<sup>1</sup> Wer an der Universität Zürich oder einer anderen universitären Hochschule bereits einen Masterabschluss oder einen als gleichwertig anerkannten Studienabschluss in einem anderen Fach erworben hat und Religionswissenschaft oder Theologie studieren möchte, kann entweder ein Zweitstudium oder ein Zusatzstudium absolvieren.
+
+<sup>2</sup> Für das Zweitstudium gelten dieselben Regeln wie für ein Erststudium. Der bereits erworbene Masterabschluss kann jedoch im Umfang eines Nebenfachs zu 30 ECTS Credits für das Bachelor- und 15 ECTS Credits für das Masterstudium angerechnet werden. Zusätzlich können Module, die bereits im Erststudium absolviert wurden, durch Module im selben Umfang im Wahlbereich substituiert werden. Der Gesamtumfang der substituierten Module darf 30 ECTS Credits im Bachelor- und 15 ECTS Credits im Masterstudiengang nicht übersteigen.
+
+<sup>3</sup> Ein Zusatzstudium wird als Hauptfach (zu 90 ECTS Credits im Bachelor- und 75 ECTS Credits im Masterstudium), ohne Nebenfächer, absolviert. Es umfasst alle Leistungen, die im Hauptfachstudium zu erbringen sind. Die Masterarbeit kann durch zwei grössere Seminararbeiten ersetzt werden. Module, die bereits im Erststudium absolviert wurden, können durch Module im selben Umfang im Wahlbereich substituiert werden. Der Gesamtumfang der substituierten Module darf 30 ECTS Credits im Bachelor- und 15 ECTS Credits im Masterstudiengang nicht übersteigen. Für das Zusatzstudium wird kein Titel verliehen.
+
+# IV. Inhalt und Struktur der Studiengänge
+
+###### § 15 Umfang und Gliederung
+
+<sup>1</sup> Ein Vollstudiengang umfasst im Bachelorstudiengang 180 ECTS Credits, im Masterstudiengang 120 ECTS Credits.
+
+<sup>2</sup> Ein Hauptfach umfasst im Bachelorstudiengang in der Regel 90 oder 120 ECTS Credits, im Masterstudiengang in der Regel 75 oder 90 ECTS Credits.
+
+<sup>3</sup> Im fakultätsübergreifenden Masterstudiengang mit je einem Hauptfach der Theologischen und der Philosophischen Fakultät kann ein Hauptfach 45 ECTS Credits umfassen.
+
+<sup>4</sup> Ein Nebenfach umfasst im Bachelorstudiengang in der Regel 60 oder 30 ECTS Credits, im Masterstudiengang in der Regel 30 oder 15 ECTS Credits.
+
+###### § 16 Bachelorarbeit und Bachelorportfolio
+
+<sup>1</sup> Im Verlauf des Bachelorstudiums ist eine Bachelorarbeit zu verfassen. Die Bachelorarbeit wird durch die betreuende Person (siehe § 18) begutachtet und benotet.
+
+<sup>2</sup> Anstelle einer Bachelorarbeit kann auch ein Bachelorportfolio präsentiert werden, das aus einer schriftlich dokumentierten und kommentierten Mappe von Studienleistungen besteht. Das Bachelorportfolio wird durch die betreuende Person (siehe § 18) und eine weitere Person in einem Kolloquium geprüft und benotet.
+
+<sup>3</sup> Eine genügend benotete Bachelorarbeit oder ein genügend benotetes Bachelorportfolio ergibt 10 ECTS Credits.
+
+###### § 17 Masterarbeit
+
+<sup>1</sup> Im Verlauf des Masterstudiums ist eine Masterarbeit zu verfassen. Die Masterarbeit wird durch eine betreuende Person (siehe § 18) und eine weitere, entsprechend qualifizierte Person begutachtet und benotet. Die Benotung der Arbeit ergibt sich aus dem Durchschnitt der beiden Noten.
+
+<sup>2</sup> Eine genügend benotete Masterarbeit ergibt 20 ECTS Credits.
+
+###### § 18 Betreuung, Begutachtung und Benotung der Bachelorarbeit bzw. des Bachelorportfolios und der Masterarbeit
+
+<sup>1</sup> Eine Person aus dem Kreis der ordentlichen und ausserordentlichen Professorinnen und Professoren, der Assistenzprofessorinnen und -professoren, der Titularprofessorinnen und -professoren und der Privatdozentinnen und Privatdozenten der Theologischen Fakultät betreut die Durchführung der Bachelorarbeit bzw. des Bachelorportfolios oder der Masterarbeit.
+
+<sup>2</sup> Die Betreuung, Begutachtung und Benotung von Bachelor- oder Masterarbeiten in Religionswissenschaft kann von entsprechend qualifizierten, am Studiengang Religionswissenschaft beteiligten Mitgliedern der Philosophischen Fakultät übernommen werden.
+
+<sup>3</sup> In Ausnahmefällen kann auch eine Bachelor- oder eine Masterarbeit in Theologie durch ein entsprechend qualifiziertes Mitglied einer anderen Fakultät betreut werden. Dafür ist ein Antrag an die Studienkommission zu stellen.
+
+# V. Module und ECTS Credits
+
+###### § 19 Module
+
+<sup>1</sup> Module bestehen aus einem oder mehreren Modulelementen mit festgelegten ECTS Credits. Module erstrecken sich in der Regel über ein bis maximal zwei Semester.
+
+<sup>2</sup> Der Besuch eines Moduls kann von der Erfüllung von Vorbedingungen abhängig gemacht werden.
+
+<sup>3</sup> Für jedes bestandene Modul wird eine Anzahl von ECTS Credits vergeben, die dem für das Bestehen des Moduls erforderlichen mittleren Aufwand entspricht. Die Punkte für ein Modul werden entweder vollständig oder gar nicht vergeben.
+
+<sup>4</sup> Module können nur als bestanden gewertet werden, wenn ein expliziter Leistungsnachweis erfolgreich erbracht worden ist. Die Vergabe von ECTS Credits auf der Basis blosser Anwesenheit ist ausgeschlossen.
+
+<sup>5</sup> Bestandene Module können nicht wiederholt werden.
+
+<sup>6</sup> Im Rahmen von Mobilitätsstudien an der Theologischen Fakultät können bei Modulen, die sich über zwei Semester erstrecken, auch Bestandteile, die ein einzelnes Semester betreffen, geprüft und separat angerechnet werden.
+
+###### § 20 Modultypen
 
 Bei einem Modul wird unterschieden zwischen:
 
-- Pflicht-Modul: Modul, das für alle Studierenden eines Studiengangs obligatorisch ist.
-- Wahl-Pflicht-Modul: Modul, das aus einer vorgegebenen Liste auszuwählen ist.
-- Wahl-Modul: Modul, das aus dem Angebot eines Faches oder einer Fächergruppe frei wählbar ist.
+- a. Pflichtmodul: Modul, das für alle Studierende eines Studiengangs obligatorisch ist.
+- b. Wahlpflichtmodul: Modul, das aus einer Reihe von zur Wahl stehenden Modulen ausgewählt werden muss.
+- c. Wahlmodul: Modul, das aus dem Angebot eines Faches oder einer Fächergruppe frei wählbar ist.
 
-## 2. Abschnitt: Verliehene akademische Grade
+###### § 21 Themen- bzw. disziplinübergreifendes Masterabschlussmodul
 
-###### § 9 Bachelor-Grad
+Die Fakultät kann für ihre Studiengänge ein themen- bzw. disziplinübergreifendes Masterabschlussmodul vorsehen. Einzelheiten regeln die Studienordnungen.
 
-<sup>1</sup> Die Fakultät verleiht für ein erfolgreich absolviertes Bachelor-Studium die folgenden akademischen Grade: Bachelor in Theologie / Bachelor of Theology Bachelor of Arts in Religionswissenschaft / Bachelor of Arts in Study of Religions
+###### § 22 Information
 
-<sup>2</sup> Alle Titel werden mit dem Zusatz «Universität Zürich» bzw. «University of Zurich» (UZH) gekennzeichnet.
+<sup>1</sup> Die pro Modul zu erwerbende Anzahl ECTS Credits wird in der Studienordnung des betreffenden Studiengangs festgelegt.
 
-<sup>3</sup> Die Diplomurkunden geben gemäss § 43 darüber Auskunft, ob der Abschluss im Rahmen eines Vollstudiengangs oder im Rahmen eines Hauptfach-/Nebenfach-Studiengangs erzielt worden ist.
+<sup>2</sup> Zeitpunkt, Form und Umfang der Leistungsnachweise für die Module werden im Vorlesungsverzeichnis des betreffenden Semesters veröffentlicht.
 
-###### § 10 Master-Grad
+###### § 23 Anrechnung andernorts erbrachter Leistungen
 
-<sup>1</sup> Die Fakultät verleiht für ein erfolgreich absolviertes Master-Studium die folgenden akademischen Grade: Master in Theologie / Master of Theology Master of Arts in Religionswissenschaft / Master of Arts in Study of Religions
+Über die Anrechnung von andernorts erworbenen ECTS Credits beim Wechsel der Universität, der Fakultät oder der Studienrichtung entscheidet die jeweils zuständige Studienkommission.
 
-<sup>2</sup> Diese Grade können mit zusätzlichen Spezifikationen versehen werden, die über Schwerpunktbildungen Auskunft geben. Die Studienordnungen regeln die Einzelheiten.
+# VI. Leistungsnachweise
 
-<sup>3</sup> Alle Titel werden mit dem Zusatz «Universität Zürich» bzw. «University of Zurich» (UZH) gekennzeichnet.
+###### § 24 Leistungsnachweise über die einzelnen Module
 
-<sup>4</sup> Die Diplomurkunden geben gemäss § 43 darüber Auskunft, ob der Abschluss im Rahmen eines Vollstudiengangs oder im Rahmen eines Hauptfach-/Nebenfach-Studiengangs erzielt worden ist.
+<sup>1</sup> Die Organisation der Leistungsnachweise obliegt den jeweiligen Fächern. Die Studienkommissionen übernehmen Koordinationsaufgaben.
 
-## 3. Abschnitt: Zulassung
+<sup>2</sup> Schriftliche Modulprüfungen dauern 60–180 Minuten, mündliche 15–40 Minuten. Bei Leistungsnachweisen in Form von mündlichen Prüfungen hat eine Beisitzerin bzw. ein Beisitzer anwesend zu sein, die bzw. der einen akademischen Abschluss auf Masterstufe (bzw. gleichwertig) oder höher besitzt.
 
-###### § 11 Zulassung zum Bachelor-Studium
+<sup>3</sup> Die Form des Leistungsnachweises wird von den jeweiligen Dozierenden des Moduls in Absprache mit der Fakultätsversammlung oder der zuständigen Studienkommission festgelegt.
 
-Für die Zulassung zum Bachelor-Studium der Studiengänge gemäss § 3 ist grundsätzlich das Reglement über die Zulassung zum Studium an der Universität Zürich (RZS)[^2] massgebend. Das Nähere regeln die Studienordnungen.
+###### § 25 Formen von Leistungsnachweisen
 
-###### § 12 Zulassung zum Master-Studium
+Leistungsnachweise bestehen insbesondere aus:
 
-<sup>1</sup> Die folgenden akademischen Abschlüsse erlauben die prüfungsfreie Zulassung zum Master-Studium in Theologie:
-
-- Ein Bachelor in Theologie der Theologischen Fakultät der Universität Zürich.
-- Entsprechende Abschlüsse von in- und ausländischen Universitäten, die von der Theologischen Fakultät generell anerkannt worden sind.
-
-<sup>2</sup> Die folgenden akademischen Abschlüsse erlauben die prüfungsfreie Zulassung zum Master-Studium in Religionswissenschaft:
-
-- Ein Bachelor in Religionswissenschaft der Theologischen Fakultät der Universität Zürich.
-- Entsprechende Abschlüsse von in- und ausländischen Universitäten, die von der Fakultät generell anerkannt worden sind.
-
-<sup>3</sup> Die Studienkommissionen regeln die zusätzlichen Anforderungen, die beim Übertritt von einem Bachelor-Studium in Religionswissenschaft zu einem Master-Studium in Theologie oder umgekehrt von einem Bachelor-Studium in Theologie zu einem Master-Studium in Religionswissenschaft zu erbringen sind.
-
-<sup>4</sup> Die Zulassungsbedingungen zum Master-Studium der weiteren Haupt- und Nebenfachstudiengänge der Theologischen Fakultät regeln die entsprechenden Studienordnungen.
-
-<sup>5</sup> Die Überprüfung der Abschlüsse gemäss Abs. 1 und 2 erfolgt nach Massgabe von Art. 3 der Bologna-Richtlinien der Schweizerischen Universitätskonferenz[^3].
-
-###### § 13 Weitere Zulassungsmöglichkeiten zum Master-Studium
-
-In allen andern Fällen, insbesondere bei Fachhochschulabschlüssen, entscheidet die jeweils zuständige Studienkommission nach von ihr festgelegten Kriterien. Dabei gilt für die Prüfung der Äquivalenz von Bachelor-Diplomen der Grundsatz der Gleichbehandlung. Die Fakultät kann Auflagen in der Form von zusätzlichen Leistungsnachweisen machen. Sie entscheidet auch über eine Anrechnung von andernorts absolvierten Studienleistungen bzw. erworbenen Kreditpunkten.
-
-## 4. Abschnitt: Generelle Bestimmungen für alle Studiengänge
-
-###### § 14 Verleihung des Bachelor-Grads
-
-Der Bachelor-Grad wird verliehen, wenn innerhalb der Maximalstudienzeit 180 Kreditpunkte erworben worden sind. Davon müssen mindestens 60 Kreditpunkte an der Universität Zürich erworben worden sein. Für die Erteilung des Bachelor-Grads müssen alle entsprechenden Bedingungen der massgeblichen Studienordnung erfüllt sein. Die jeweils zuständige Studienkommission kann Ausnahmen bewilligen.
-
-###### § 15 Verleihung des Master-Grads
-
-Der Master-Grad wird verliehen, wenn innerhalb der Maximalstudienzeit 120 Kreditpunkte erworben worden sind und alle entsprechenden Bedingungen der Studienordnung erfüllt sind. Mindestens 30 Kreditpunkte müssen an der Universität Zürich erworben worden sein. Die jeweils zuständige Studienkommission kann Ausnahmen bewilligen.
-
-###### § 16 Regelcurriculum
-
-Die Studienordnungen legen sowohl im Bachelor- als auch im Master-Studium unter Angabe einer Richtstudienzeit ein Regelcurriculum fest, das so konzipiert ist, dass Vollzeit-Studierende in einem Semester mindestens 30 Kreditpunkte erwerben können.
-
-###### § 17 Maximalstudienzeit
-
-Die maximale Studienzeit für das Bachelor- bzw. das Master-Studium beträgt das Doppelte der Richtstudienzeit, vom Beginn des jeweiligen Studiums an gerechnet. Wer innerhalb dieser Frist die Bedingungen für den Erwerb des Bachelor- bzw. Master-Grads nicht erfüllt hat, kann für den entsprechenden Studiengang an der Theologischen Fakultät der Universität Zürich keinen Abschluss mehr erwerben. Die jeweils zuständige Studienkommission kann auf begründetes Gesuch hin längere Studienzeiten bewilligen.
-
-###### § 18 Vergabe von Kreditpunkten
-
-Für jedes Modul wird auf Grund eines Leistungsnachweises eine festgelegte Anzahl von Kreditpunkten vergeben. Die Studienordnungen legen fest, für welche Module Noten vergeben werden.
-
-###### § 19 Belegung von Modulen
-
-Studierende sind im Rahmen der Vorschriften der Studienordnungen frei, wie viele und welche Veranstaltungen oder Module sie pro Semester belegen. Wurde ein Modul erfolgreich absolviert, so können für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren Kreditpunkte angerechnet werden. In Zweifelsfällen entscheidet die jeweils zuständige Studienkommission über die Ähnlichkeit von Modulen.
-
-# 2. Teil: Vorschriften über die Vergabe von Kreditpunkten
-
-## 1. Abschnitt: Kreditpunkte und Leistungsnachweise
-
-###### § 20 Formen von Leistungsnachweisen
-
-Kreditpunkte werden auf Grund eines Leistungsnachweises vergeben. Diese können z. B. erworben werden durch:
-
-- a. mündliche oder schriftliche Leistungsnachweise über den Stoff eines Moduls,
+- a. mündlichen oder schriftlichen Leistungsnachweisen über den Stoff eines Moduls,
 - b. Referat(e) im Rahmen eines Moduls,
 - c. schriftliche Arbeit(en) im Rahmen eines Moduls,
 - d. Nachweis von im Selbststudium erbrachten Studienleistungen,
-- e. Ausführung einer Bachelor- oder Master-Arbeit,
+- e. Ausführung eines Bachelorportfolios, einer Bachelor- oder einer Masterarbeit,
 - f. Portfolio-Präsentation(en),
-- g. tutorielle Tätigkeit.
+- g. durch eine verantwortliche Dozentin bzw. einen verantwortlichen Dozenten begleitete und überprüfte tutorielle Tätigkeit.
 
-###### § 21 Information der Studierenden über die Anzahl von Kreditpunkten der Module
+###### § 26 An- und Abmeldung
 
-Die zu erwerbende Anzahl Kreditpunkte wird in der Studienordnung des betreffenden Studiengangs festgelegt. Zeitpunkt, Form und Umfang der Leistungsnachweise für die Module werden im kommentierten Vorlesungsverzeichnis des betreffenden Semesters veröffentlicht.
+<sup>1</sup> Für jedes Modul ist eine fristgerechte Einschreibung erforderlich. Diese beinhaltet auch die Anmeldung für den Leistungsnachweis. Die Studierenden können sich bis 4 Wochen nach Beginn eines Moduls zu diesem anmelden, bis 6 Wochen nach Beginn eines Moduls von diesem abmelden.
 
-###### § 22 Leistungsbewertung
+<sup>2</sup> Nicht fristgerechte An- bzw. Abmeldungen werden nur beim Vorliegen wichtiger und belegbarer Gründe berücksichtigt. Entsprechende Anträge sind an das Dekanat zu richten.
 
-<sup>1</sup> Module werden in der Regel benotet. Die Benotung der Leistungen erfolgt auf einer Skala von 1–6, wobei 6 die beste, 1 die schwächste Leistung bezeichnet.
+###### § 27 Verhinderung, Abbruch und unentschuldigtes Fernbleiben
 
-<sup>2</sup> Noten unter 4 stehen für ungenügende Leistungen. Ergibt die Mittelung von Noten Teilnoten, so werden diese auf die nächste Halbnote auf- oder abgerundet.
+<sup>1</sup> Tritt vor Beginn oder während der Durchführung eines Leistungsnachweises ein zwingender, unvorhersehbarer und unabwendbarer Verhinderungsgrund ein, ist dem Dekanat unverzüglich ein schriftliches, begründetes und mit einer entsprechenden Bestätigung (insbesondere einem ärztlichen Zeugnis) versehenes Abmeldegesuch einzureichen. Zu ärztlichen Zeugnissen kann die Fakultät bzw. die zuständige Studienkommission eine Zweitmeinung oder ein vertrauensärztliches Gutachten verlangen.
 
-<sup>3</sup> Kreditpunkte werden erteilt, wenn eine Studienleistung als genügend eingestuft wird.
+<sup>2</sup> Wird das Abmeldegesuch von der zuständigen Studienkommission nicht bewilligt, gilt der Leistungsnachweis als nicht bestanden.
 
-<sup>4</sup> Kreditpunkte zu einem Modul werden entweder vollständig oder gar nicht vergeben.
+<sup>3</sup> Die verspätete Geltendmachung von Abmeldungsgründen, die sich auf einen bereits durchgeführten Leistungsnachweis beziehen, ist ausgeschlossen.
 
-<sup>5</sup> Zu jeder Note wird das entsprechende Äquivalent der ECTS-Notenskala ausgewiesen.
+<sup>4</sup> Bleibt eine Studentin oder ein Student einem Leistungsnachweis unabgemeldet fern, gilt dieser als nicht bestanden.
 
-###### § 23 Anrechnung bereits erworbener Kreditpunkte
+###### § 28 Leistungsbewertung
 
-Über die Anrechnung bereits erworbener Kreditpunkte bei einem Universitäts-, Fakultäts- oder Studienrichtungswechsel entscheidet die jeweils zuständige Studienkommission.
+<sup>1</sup> Module werden benotet oder mit «bestanden» / «nicht bestanden» bewertet. Für benotete Module werden Noten von 6 bis 1 vergeben, wobei 6 die beste und 1 die geringste Leistung bezeichnet. Noten unter 4 sind ungenügend.
 
-###### § 24 Mitteilung der Studienresultate
+<sup>2</sup> Ergibt die Mitteilung von Noten Teilnoten, so werden diese auf die nächste Halbnote auf- oder abgerundet.
 
-Die Studierenden erhalten einmal pro Semester eine Aufstellung über die bisher erworbenen Kreditpunkte und die erzielten Noten. Bei Vorliegen von Unstimmigkeiten sind sie verpflichtet, diese innert 30 Tagen schriftlich dem Dekanat zu melden. Nach Ablauf dieser Frist gelten die aufgeführten Daten als akzeptiert.
+<sup>3</sup> Für jedes als genügend bewertete Modul wird eine durch die Studienordnung bestimmte Anzahl ECTS Credits vergeben. ECTS Credits zu einem Modul werden entweder vollständig oder gar nicht vergeben.
 
-## 2. Abschnitt: Leistungsnachweise
+<sup>4</sup> Für das Bestehen eines Moduls muss ein Leistungsnachweis erbracht werden. Die Vergabe von ECTS Credits aufgrund blosser Anwesenheit ist nicht möglich.
 
-###### § 25 Leistungsnachweise, Module und Kreditpunkte
+###### § 29 Wiederholung von Leistungsnachweisen
 
-Leistungsnachweise beziehen sich in der Regel auf Module. Ohne Leistungsnachweise können keine Kreditpunkte vergeben werden.
+<sup>1</sup> Ein ungenügender Leistungsnachweis kann zweimal wiederholt werden. Wird auch die zweite Wiederholung mit ungenügend bewertet, gilt der Leistungsnachweis als nicht bestanden.
 
-###### § 26 Organisation der Leistungsnachweise
+<sup>2</sup> Besteht der Leistungsnachweis aus einer schriftlichen Arbeit und wird diese als ungenügend bewertet, kann sie zweimal zur Überarbeitung zurückgewiesen werden oder ist eine neue Arbeit zu verfassen. Wird eine schriftliche Arbeit auch nach zweimaliger Überarbeitung als ungenügend bewertet, gilt der Leistungsnachweis als nicht bestanden.
 
-Die Organisation der Leistungsnachweise obliegt den jeweiligen Fächern. Die Studienkommissionen übernehmen Koordinationsaufgaben.
+<sup>3</sup> Nach einem nicht erfolgreich absolvierten Leistungsnachweis besteht kein Anspruch auf eine unmittelbare Wiederholung. Wird eine Wiederholungsmöglichkeit des Leistungsnachweises vor dem nächsten Stattfinden des Moduls angeboten, so sind Studierende mit ungenügenden Leistungen zu dieser Wiederholung automatisch angemeldet. Dies gilt nicht für modulübergreifende Prüfungen.
 
-###### § 27 Leistungsnachweise in Form von schriftlichen und mündlichen Prüfungen
+<sup>4</sup> Ist ein Leistungsnachweis definitiv nicht bestanden, so ist ein Studium in allen Studiengängen der Universität Zürich, die das betreffende Modul als Pflichtmodul enthalten, ausgeschlossen.
 
-Schriftliche Modulprüfungen dauern 60–180 Minuten, mündliche 20–40 Minuten. Bei Leistungsnachweisen in Form von mündlichen Prüfungen hat eine Beisitzerin oder ein Beisitzer anwesend zu sein, die oder der einen akademischen Abschluss auf Master-Stufe (bzw. gleichwertig) oder höher besitzt.
+<sup>5</sup> Bezieht sich ein nicht bestandener Leistungsnachweis auf ein Wahlpflichtmodul oder ein Wahlmodul oder verzichtet die Kandidatin bzw. der Kandidat auf eine Wiederholung, kann das betreffende Modul durch ein anderes Modul substituiert werden.
 
-###### § 28 An- und Abmeldung vom Besuch von Modulen
+###### § 30 Wiederholung einer ungenügenden Bachelorarbeit bzw. eines ungenügenden Bachelorportfolios oder einer ungenügenden Masterarbeit
 
-Für jedes Modul ist eine Einschreibung erforderlich. Diese beinhaltet auch die Anmeldung für den Leistungsnachweis. Die Studierenden können sich bis 6 Wochen nach Beginn des Moduls von diesem abmelden. Später erfolgende Abmeldungen sind nur noch aus wichtigen und belegbaren Gründen möglich.
+<sup>1</sup> Wird eine Bachelor- oder eine Masterarbeit mit einer ungenügenden Note bewertet, kann sie zur einmaligen Überarbeitung zurückgewiesen werden. Wird die Arbeit auch nach der Überarbeitung als ungenügend bewertet, kann einmal eine weitere Arbeit zu einem neuen Thema verfasst werden.
 
-###### § 29 Themenübergreifende Master-Prüfungen
+<sup>2</sup> Wird ein Bachelorportfolio mit einer ungenügenden Note bewertet, so kann das Portfolio überarbeitet und das Kolloquium wiederholt werden.
 
-Die Fakultät kann themenübergreifende Master-Prüfungen im Sinne eines eigenen Moduls, das andere Module ersetzen kann, anbieten. Einzelheiten regeln die Studienordnungen.
+<sup>3</sup> Es ist möglich, nach Zurückweisung einer Bachelorarbeit ein Bachelorportfolio zu erstellen oder nach Zurückweisung eines Bachelorportfolios eine Bachelorarbeit zu verfassen.
 
-###### § 30 Wiederholung von Leistungsnachweisen
+<sup>4</sup> Wenn auch die zweite Bachelorarbeit bzw. das zweite Bachelorportfolio oder die zweite Masterarbeit ungenügend ist, kann die Kandidatin / der Kandidat im betreffenden Studiengang der Theologischen Fakultät an der Universität Zürich den Bachelor- bzw. den Mastergrad nicht mehr erwerben.
 
-<sup>1</sup> Ungenügende Leistungsnachweise können für jedes Modul einmal wiederholt werden. Leistungsnachweise, die Sprachprüfungen beinhalten, können zweimal wiederholt werden.
+###### § 31 Mitteilung der Studienresultate und Einsprache
 
-<sup>2</sup> Ist ein Pflicht-Modul nach der zulässigen Repetition nicht bestanden, kann das Studium in denjenigen (Haupt-)Fächern nicht fortgesetzt werden, für welche dieses Modul obligatorisch ist. Ist ein Wahlpflicht- oder Wahl-Modul nach der zulässigen Repetition nicht bestanden, kann es einmal durch ein anderes Modul substituiert werden.
+<sup>1</sup> Die Studierenden erhalten einmal pro Semester eine Aufstellung über die bisher erworbenen ECTS Credits und die erzielten Noten (Transcript of Records). Die Mitteilung unterliegt bezüglich der neuen Leistungsausweise der Einsprache an die zuständige Studienkommission. Die Einsprache ist innert 30 Tagen seit Erhalt dem Dekanat einzureichen.
 
-<sup>3</sup> Wer einen Leistungsnachweis nicht in genügender Form erbracht hat, erhält mit dem Bescheid über den Leistungsnachweis die Einladung zur Repetition. Die Kandidatin oder der Kandidat hat das Recht, sich bis 10 Tage vor der betreffenden Repetition des Leistungsnachweises abzumelden, muss dann aber das Modul wiederholen.
+<sup>2</sup> Der Einspracheentscheid der zuständigen Studienkommission unterliegt dem Rekurs.
 
-<sup>4</sup> Wer einem Leistungsnachweis fernbleibt, hat diesen nicht erfüllt. Die jeweils zuständige Studienkommission kann beim Vorliegen wichtiger Gründe oder eines ärztlichen Zeugnisses Ausnahmen vorsehen.
+###### § 32 Endgültige Abweisung
 
-<sup>5</sup> Bestandene Leistungsnachweise können nicht wiederholt werden.
+<sup>1</sup> Wer die zweite Wiederholung eines Leistungsnachweises für ein Pflichtmodul nicht besteht, wird endgültig abgewiesen.
 
-## 3. Abschnitt: Bachelor-Arbeit und Master-Arbeit
+<sup>2</sup> Wer an der Theologischen Fakultät der Universität Zürich oder an einer anderen schweizerischen Fakultät endgültig abgewiesen worden ist, wird nicht mehr zu einem Studium in derselben Studienrichtung zugelassen.
 
-###### § 31 Bachelor-Arbeit und Bachelor-Portfolio
+###### § 33 Betrugshandlungen
 
-Im Verlauf des Bachelor-Studiums ist eine Bachelor-Arbeit zu verfassen. Die Bachelor-Arbeit wird durch eine betreuende Person (siehe § 34) und eine weitere Person begutachtet und benotet. Die Benotung der Arbeit ergibt sich aus dem Durchschnitt der beiden Noten. Alternativ zu einer Bachelor-Arbeit kann auch ein Bachelor-Portfolio präsentiert werden, das durch die betreuende Person und eine weitere Person in einem Kolloquium geprüft und benotet wird. Ein Bachelor-Portfolio besteht aus einer schriftlich dokumentierten und kommentierten Mappe von Studienleistungen. Die Benotung ergibt sich zu je einem Drittel aus den beiden Noten und der Note des Kolloquiums.
+<sup>1</sup> Bei Betrugshandlungen, insbesondere wenn jemand die Zulassung durch unrichtige oder unvollständige Angaben erwirkt hat, beim Erbringen eines Leistungsnachweises unerlaubte Hilfsmittel mitbringt oder verwendet, sich unerlaubterweise unterhält oder eine Klausurarbeit oder schriftliche Arbeit nicht selbstständig verfasst, erklärt die Fakultät den Leistungsnachweis als nicht bestanden oder einen ausgestellten Ausweis als ungültig. Die Einleitung eines Disziplinarverfahrens bleibt vorbehalten.
 
-###### § 32 Master-Arbeit
+<sup>2</sup> Wurde aufgrund des ungültig erklärten Leistungsnachweises ein Titel gemäss § 5 verliehen, so wird dieser aufgrund eines Fakultätsbeschlusses aberkannt. Urkunden, die gestützt auf den ungültig erklärten Leistungsnachweis bereits ausgestellt wurden, werden eingezogen.
 
-Im Verlauf des Master-Studiums ist eine Master-Arbeit zu verfassen. Die Master-Arbeit wird durch die betreuende Person (siehe § 34) und eine weitere Person begutachtet und benotet. Die Benotung der Arbeit ergibt sich aus dem Durchschnitt der beiden Noten.
+# VII. Studienabschluss
 
-###### § 33 Kreditpunkte für Bachelor-Arbeit/-Portfolio und Master-Arbeit
+###### § 34 Verleihung der Grade
 
-Eine genügend benotete Bachelor-Arbeit oder ein genügend benotetes Bachelor-Portfolio ergibt 10 Kreditpunkte. Eine genügend benotete Master-Arbeit ergibt 20 Kreditpunkte.
+Der Bachelor- bzw. Mastergrad wird durch die Fakultätsversammlung verliehen, wenn alle Bedingungen gemäss dieser Rahmenverordnung sowie der massgeblichen Studienordnung erfüllt sind.
 
-###### § 34 Betreuung der Bachelor-Arbeit, des Portfolios und der Master-Arbeit
+###### § 35 Benotung
 
-Eine Person aus dem Kreis der ordentlichen und ausserordentlichen Professorinnen und Professoren, der Assistenzprofessorinnen und -professoren, der Titularprofessorinnen und -professoren und der Privatdozentinnen und Privatdozenten betreut die Durchführung der Bachelor-Arbeit oder des Bachelor-Portfolios bzw. der Master-Arbeit.
+Der verliehene Grad wird mit einer Note (Bachelornote bzw. Masternote) bewertet. Diese ist das nach ECTS Credits gewichtete Mittel der in den benoteten Modulen des Bachelor- bzw. Masterstudiengangs sowie der in der Bachelorarbeit (bzw. dem Bachelorportfolio) oder der Masterarbeit erworbenen Noten.
 
-###### § 35 Wiederholung ungenügender Bachelor- bzw. Master-Arbeiten
+###### § 36 Bewerbung für die Verleihung eines Grads
 
-<sup>1</sup> Wird eine Bachelor- bzw. Master-Arbeit mit einer ungenügenden Note bewertet, so kann einmal eine weitere Arbeit zu einem neuen Thema verfasst werden.
+Die Bewerbung für die Verleihung eines Grads (Bachelor- oder Mastergrad) ist bei der jeweils zuständigen Studienkommission einzureichen. Diese prüft, ob alle Bedingungen erfüllt sind, und stellt einen Antrag an die Fakultätsversammlung.
 
-<sup>2</sup> Wenn auch die zweite Bachelor-Arbeit bzw. zweite Master-Arbeit ungenügend ist, kann die Kandidatin/der Kandidat im betreffenden Studiengang an der Theologischen Fakultät der Universität Zürich den Bachelor-Grad bzw. den Master-Grad nicht mehr erwerben.
+# VIII. Diplomurkunde, Zeugnis und Diplomzusatz
 
-## 4. Abschnitt: Validierung der Prüfungsergebnisse
+###### § 37 Dokumente
 
-###### § 36 Validierung
+Die Absolventinnen und Absolventen erhalten drei Dokumente: die Diplomurkunde, das Zeugnis (Academic Record) und den Diplomzusatz (Diploma Supplement).
 
-Die Studienkommissionen validieren nach jeder Prüfungsperiode die Ergebnisse der Leistungsnachweise.
+###### § 38 Diplomurkunde
 
-## 5. Abschnitt: Unlauteres Prüfungsverhalten
+<sup>1</sup> Die Ernennung zum Bachelor bzw. Master in Theologie oder zum Bachelor of Arts bzw. Master of Arts in Religionswissenschaft erfolgt durch die Aushändigung der Diplomurkunde; diese enthält die Schlussnote.
 
-###### § 37 Verwendung unerlaubter Hilfsmittel
+<sup>2</sup> Die Diplomurkunde trägt die Unterschriften der Dekanin bzw. des Dekans und der Rektorin bzw. des Rektors sowie die Siegel der Fakultät und der Universität.
 
-Werden bei der Durchführung eines Leistungsnachweises unerlaubte Hilfsmittel verwendet oder werden sonstige Unredlichkeiten begangen, so wird der Leistungsnachweis für nicht erfüllt erklärt. Die Einleitung eines Disziplinarverfahrens bleibt vorbehalten.
+<sup>3</sup> Die Diplomurkunde wird in deutscher Sprache ausgefertigt; mit der Urkunde wird eine englische Übersetzung abgegeben.
 
-###### § 38 Entzug bereits verliehener Titel
+###### § 39 Zeugnis (Academic Record)
 
-Wird ein derartiges Verhalten nachträglich aufgedeckt, so kann die Fakultät bereits verliehene Titel wieder entziehen.
+Im Zeugnis (Academic Record) werden alle an den Abschluss angerechneten sowie die bestandenen, aber nicht angerechneten Module mit der jeweiligen Bewertung ausgewiesen; ferner werden die Note und der Titel der Bachelorarbeit (bzw. des Bachelorportfolios) bzw. der Masterarbeit aufgeführt.
 
-# 3. Teil: Erteilung der Diplome
+###### § 40 Diplomzusatz (Diploma Supplement)
 
-## 1. Abschnitt: Verfahren
+<sup>1</sup> Zu jeder Diplomurkunde wird ein Diplomzusatz (Diploma Supplement) in deutscher Sprache mit englischer Übersetzung ausgestellt.
 
-###### § 39 Bewerbung für die Verleihung eines Grads
+<sup>2</sup> Der Diplomzusatz (Diploma Supplement) ist eine standardisierte Erläuterung des Studienabschlusses.
 
-Die Bewerbung für die Verleihung eines Grads (Bachelor- oder Master-Grad) ist bei der jeweils zuständigen Studienkommission einzureichen. Diese prüft, ob alle Bedingungen erfüllt sind, und stellt Antrag an die Fakultätsversammlung.
+# IX. Übergangsbestimmungen
 
-###### § 40 Verleihung der Grade
+###### § 41 Übergangsbestimmungen
 
-Der Bachelor- bzw. Master-Grad wird durch die Fakultätsversammlung verliehen, wenn alle Bedingungen gemäss dieser Rahmen- sowie der massgeblichen Studienordnung erfüllt sind.
+<sup>1</sup> Die ersten Bachelor- und Masterstudiengänge beginnen im Wintersemester 2006/07. Studierende, die ihr Studium vor diesem Zeitpunkt begonnen haben, können dieses im Studiengang Theologie nach dem Reglement über die Prüfungen an der Theologischen Fakultät der Universität Zürich vom 26. Januar 2004[^4], im Studiengang Religionswissenschaft nach dem Reglement über die Prüfungen an der Theologischen Fakultät der Universität Zürich vom 9. Juli 1999[^5] innerhalb der Richtstudiendauer oder spätestens im 12. Semester nach Einführung der neuen Studiengänge abschliessen. In begründeten Ausnahmefällen kann das Dekanat eine Verlängerung der Studienzeit über das 12. Semester hinaus bewilligen.
 
-###### § 41 Bewertung der Grade
+<sup>2</sup> Für Studierende, die im Studiengang Theologie nach der propädeutischen Prüfung oder im Studiengang Religionswissenschaft nach der Zwischenprüfung in einen Masterstudiengang übertreten wollen, legt die zuständige Studienkommission die zusätzlichen Anforderungen fest, die es erlauben, ihnen den Bachelorgrad zu verleihen.
 
-Der verliehene Grad wird mit einer Note (Bachelor-Note, bzw. Master-Note) bewertet. Diese ist das nach Kreditpunkten gewichtete Mittel der in den benoteten Modulen des Bachelor- bzw. Master-Studiengangs sowie der in der Bachelor-Arbeit (ggf. Bachelor-Portfolio) und Master-Arbeit erworbenen Noten. Zu dieser Note wird das entsprechende Äquivalent der ECTS-Notenskala ausgewiesen.
+<sup>3</sup> Für fakultätsfremde Fächer, in denen das Kreditpunktesystem noch nicht eingeführt ist, legt die jeweils zuständige Studienkommission in Absprache mit den Fächern Anrechnungsskalen für die erbrachten Studienleistungen in ECTS Credits fest.
 
-## 2. Abschnitt: Diplomurkunden
-
-###### § 42 Sprache
-
-Die Diplomurkunden werden in deutscher und in englischer Sprache abgefasst. Sie tragen die Unterschrift des Dekans oder der Dekanin und des Rektors oder der Rektorin.
-
-###### § 43 Inhalt
-
-<sup>1</sup> Die Diplomurkunden enthalten die Bachelor-Note bzw. die Master-Note gemäss § 41. Die Diplomurkunden geben darüber Auskunft, ob der Abschluss im Rahmen eines Vollstudiengangs oder im Rahmen eines Hauptfach-/Nebenfach-Studiengangs erzielt worden ist.
-
-<sup>2</sup> Die Liste der im betreffenden Studiengang absolvierten Module samt zugehöriger Noten wird dem Diplom beigegeben, ebenso Note und Titel der Bachelor-Arbeit (ggf. Bachelor-Portfolio) und der Master-Arbeit.
-
-###### § 44 Diploma Supplement
-
-Zu jedem Diplom wird ein Diploma Supplement in deutscher und englischer Sprache ausgestellt.
-
-# 4. Teil: Schlussbestimmungen
-
-###### § 45 Schluss- und Übergangsbestimmungen
-
-<sup>1</sup> Diese Rahmenordnung tritt am 1. September 2006 in Kraft. Die ersten Bachelor- und Master-Studiengänge beginnen im Wintersemester 2006/07. Studierende, die ihr Studium vor diesem Zeitpunkt begonnen haben, können dieses nach der Prüfungsordnung der Theologischen Fakultät der Universität Zürich vom 14. Januar 1975 innerhalb der Richtstudiendauer oder spätestens im 12. Semester nach Einführung der neuen Studiengänge abschliessen. Die jeweils zuständige Studienkommission legt für Studierende, die im Studiengang Theologie nach der propädeutischen Prüfung oder im Studiengang Religionswissenschaft nach der Zwischenprüfung in einen Master-Studiengang übertreten wollen, die zusätzlichen Anforderungen fest, die es erlauben, ihnen den Bachelor-Grad zu verleihen.
-
-<sup>2</sup> Für fakultätsfremde Fächer, in denen das ECTS-Punktesystem noch nicht eingeführt ist, legt die jeweils zuständige Studienkommission in Absprache mit den Fächern Anrechnungsskalen für die erbrachten Studienleistungen in ECTS-Punkten fest.
-
-[^1]: OS 61, 75.
-[^2]: LS 415.31.
-[^3]: SR 414.205.1.
+[^1]: OS 66, 439; Begründung siehe ABl 2011, 1641.
+[^2]: Inkrafttreten: 1. September 2011.
+[^3]: LS 415.31.
+[^4]: LS 415.404.2.
+[^5]: LS 415.404.1.
