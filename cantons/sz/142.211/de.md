@@ -3,69 +3,70 @@ jurisdiction: "SZ"
 number: "142.211"
 title: "Regierungsratsbeschluss über die Vertretung der Gemeinden im Kantonsrat"
 lang: "de"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/82802/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/82806/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16777"
 format: "pdf-layout"
 ---
 
 # Regierungsratsbeschluss über die Vertretung der Gemeinden im Kantonsrat[^1]
 
-(Vom 13. August 2002)
+(Vom 6. September 2011)
 
 Der Regierungsrat des Kantons Schwyz,
 
-in Vollzug des § 26 der Kantonsverfassung (Fassung gemäss Kantonsratsbeschluss vom 26. April 1963),[^2] gestützt auf die Ergebnisse der eidgenössischen Volkszählung 2000,
+in Vollzug des § 26 der Kantonsverfassung (Fassung gemäss Kantonsratsbeschluss vom 26. April 1963),[^2] gestützt auf die Ergebnisse der eidgenössischen Volkszählung 2010,
 
 beschliesst:
 
 ###### § 1 Sitzverteilung
 
-Die 100 Abgeordneten des Kantonsrates werden bei einem Teilungsquotienten von 1 280 (Wohnbevölkerung 128 704 abgerundet auf das nächste Tausend : 100) auf die Gemeinden wie folgt verteilt:
+Die 100 Abgeordneten des Kantonsrates werden bei einem Teilungsquotienten von 1460 (Wohnbevölkerung 146 730 abgerundet auf das nächste Tausend : 100) auf die Gemeinden wie folgt verteilt:
 
-| Gemeinde | Wohnbevölkerung Mandate |  | 1. Verteilung Rest | 2. Vert. Mandate | 3. Vert. Mandate | total Mandate |
-|---|---|---|---|---|---|---|
-| Schwyz | 13’802 | 10 | 1002 | - | 1 | 11 |
-| Arth | 9’593 | 7 | 633 | - | - | 7 |
-| Ingenbohl | 7’482 | 5 | 1082 | - | 1 | 6 |
-| Muotathal | 3’507 | 2 | 947 | - | - | 2 |
-| Steinen | 2’775 | 2 | 215 | - | - | 2 |
-| Sattel | 1’402 | 1 | 122 | - | - | 1 |
-| Rothenthurm | 2’089 | 1 | 809 | - | - | 1 |
-| Oberiberg | 718 | - |  | 1 | - | 1 |
-| Unteriberg | 2’220 | 1 | 940 | - | - | 1 |
-| Lauerz | 874 | - |  | 1 | - | 1 |
-| Steinerberg | 896 | - |  | 1 | - | 1 |
-| Morschach | 958 | - |  | 1 | - | 1 |
-| Alpthal | 445 | - |  | 1 | - | 1 |
-| Illgau | 721 | - |  | 1 | - | 1 |
-| Riemenstalden | 59 | - |  | 1 | - | 1 |
-| Gersau | 1’934 | 1 | 654 | - | - | 1 |
-| Lachen | 6’272 | 4 | 1152 | - | 1 | 5 |
-| Altendorf | 4’638 | 3 | 798 | - | - | 3 |
-| Galgenen | 3’927 | 3 | 87 | - | - | 3 |
-| Vorderthal | 988 | - |  | 1 | - | 1 |
-| Innerthal | 167 | - |  | 1 | - | 1 |
-| Schübelbach | 7’030 | 5 | 630 | - | - | 5 |
-| Tuggen | 2’646 | 2 | 86 | - | - | 2 |
-| Wangen | 4’540 | 3 | 700 | - | - | 3 |
-| Reichenburg | 2’787 | 2 | 227 | - | - | 2 |
-| Einsiedeln | 12’622 | 9 | 1102 | - | 1 | 10 |
-| Küssnacht | 10’704 | 8 | 464 | - | - | 8 |
-| Wollerau | 6’074 | 4 | 954 | - | 1 | 5 |
-| Freienbach | 13’055 | 10 | 255 | - | - | 10 |
-| Feusisberg | 3’779 128’704 | 2 85 | 1219 | - 9 | 1 6 | 3 100 |
+| Gemeinde | Wohnbevölkerung Mandate | 1. Verteilung Rest | 2. Vert. | 3. Vert. | total Mandate Mandate Mandate |
+|---|---|---|---|---|---|
+| Schwyz | 14 423 | 9 1283 | - | 1 | 10 |
+| Arth | 10 699 | 7 479 | - | - | 7 |
+| Ingenbohl | 8411 | 5 1111 | - | 1 | 6 |
+| Muotathal | 3561 | 2 641 | - | - | 2 |
+| Steinen | 3182 | 2 262 | - | - | 2 |
+| Sattel | 1781 | 1 321 | - | - | 1 |
+| Rothenthurm | 2143 | 1 683 | - | - | 1 |
+| Oberiberg | 812 | 0 | 1 | - | 1 |
+| Unteriberg | 2305 | 1 845 | - | - | 1 |
+| Lauerz | 1055 | 0 | 1 | - | 1 |
+| Steinerberg | 864 | 0 | 1 | - | 1 |
+| Morschach | 1033 | 0 | 1 | - | 1 |
+| Alpthal | 563 | 0 | 1 | - | 1 |
+| Illgau | 789 | 0 | 1 | - | 1 |
+| Riemenstalden | 87 | 0 | 1 | - | 1 |
+| Gersau | 2094 | 1 634 | - | - | 1 |
+| Lachen | 7850 | 5 550 | - | - | 5 |
+| Altendorf | 6036 | 4 196 | - | - | 4 |
+| Galgenen | 4652 | 3 272 | - | - | 3 |
+| Vorderthal | 1025 | 0 | 1 | - | 1 |
+| Innerthal | 199 | 0 | 1 | - | 1 |
+| Schübelbach | 8457 | 5 1157 | - | 1 | 6 |
+| Tuggen | 2980 | 2 60 | - | - | 2 |
+| Wangen | 4650 | 3 270 | - | - | 3 |
+| Reichenburg | 3134 | 2 214 | - | - | 2 |
+| Einsiedeln | 14 385 | 9 1245 | - | 1 | 10 |
+| Küssnacht | 12 224 | 8 544 | - | - | 8 |
+| Wollerau | 6916 | 4 1076 | - | - | 4 |
+| Freienbach | 15 647 | 10 1047 | - | - | 10 |
+| Feusisberg | 4773 146 730 | 3 393 87 | - 9 | - 4 | 3 100 |
 
 ###### § 2 Aufhebung bisherigen Rechts
 
-Der Regierungsratsbeschluss über die Vertretung der Gemeinden im Kantonsrat vom 3. Dezember 1991[^3] wird aufgehoben.
+Der Regierungsratsbeschluss über die Vertretung der Gemeinden im Kantonsrat vom 13. August 2002[^3] wird aufgehoben.
 
 ###### § 3 Veröffentlichung und Inkrafttreten
 
 <sup>1</sup> Dieser Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Er wird auf den 1. Januar 2003 in Kraft gesetzt und tritt bei den Erneuerungswahlen des Kantonsrates im Frühjahr 2004 erstmals in Wirksamkeit.
+<sup>2</sup> Er wird auf den 1. September 2011[^4] in Kraft gesetzt und tritt bei den Erneuerungswahlen des Kantonsrates im Frühjahr 2012 erstmals in Wirksamkeit.
 
-[^1]: Abl 2002 1379.
+[^1]: GS 23-11.
 [^2]: SRSZ 100.000.
-[^3]: GS 18-146.
+[^3]: GS 20-260.
+[^4]: Abl 2011 1835.
