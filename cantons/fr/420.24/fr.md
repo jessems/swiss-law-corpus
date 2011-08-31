@@ -1,181 +1,857 @@
 ---
 jurisdiction: "FR"
 number: "420.24"
-title: "Beschluss über das Dienstverhältnis und die Besoldung des Lehrpersonals der Berufsschulen, das eine Ausbildung beim Schweizerischen Institut für Berufspädagogik (SIBP) absolviert"
+title: "Reglement für das Lehrpersonal, das der Volkswirtschaftsdirektion untersteht"
 lang: "fr"
-version: "2003-01-01"
-source: "https://www.lexfind.ch/tolv/22287/fr"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/22293/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5085"
 format: "pdf"
 ---
 
 420.24
-Arrêté
-du 16 juillet 1993
+Règlement
+du 11 octobre 2011
 
-concernant le statut et la rémunération du personnel
-enseignant des écoles professionnelles accomplissant une
-formation auprès de l’Institut suisse de pédagogie pour la
-formation professionnelle (ISP-FP)
+relatif au personnel enseignant dépendant de la Direction
+de l’économie et de l’emploi (RPEns DEE)
 
 Le Conseil d’Etat du canton de Fribourg
-Vu l’article 48 de la loi du 22 mai 1975 sur le statut du personnel de l’Etat
-(LStP) ;
-Vu les articles 140 à 142 du règlement du 10 juillet 1985 sur le personnel
-de l’Etat (RPE) ;
-Considérant :
-La formation des maîtres professionnels doit répondre à de nouvelles
-conceptions qui préconisent en règle générale une formation en cours
-d’emploi, avec des programmes d’études variables selon les candidats. Il y
-a lieu dès lors de modifier les principes actuels de la rémunération des
-enseignants professionnels accomplissant leur formation à l’ISP-FP et de
-préciser leur statut pendant cette période.
-Sur la proposition de la Direction de l’économie, des transports et de
-l’énergie,
+Vu la loi fédérale du 13 décembre 2002 sur la formation professionnelle
+(LFPr) et son ordonnance du 19 novembre 2003 (OFPr) ;
+Vu la loi du 13 décembre 2007 sur la formation professionnelle (LFP) et
+son règlement du 23 mars 2010 (RFP) ;
+Vu la loi du 17 octobre 2001 sur le personnel de l’Etat (LPers) et son
+règlement du 17 décembre 2002 (RPers) ;
+Sur la proposition de la Direction de l’économie et de l’emploi,
 
 Arrête :
-1. Principe
+CHAPITRE PREMIER
+Dispositions générales
 Art. 1
-1 L’enseignant professionnel pressenti pour accomplir la formation à
-l’Institut suisse de pédagogie pour la formation professionnelle (ISP-FP),
-en vue de l’obtention du diplôme fédéral de maître professionnel, est mis
-au bénéfice d’une aide financière de l’Etat pendant la durée de sa
-formation.
+Objet
+Le présent règlement contient les dispositions particulières et
+complémentaires à la loi sur le personnel de l’Etat et son règlement, à la loi
+fédérale sur la formation professionnelle et son ordonnance et à la loi sur la
+formation professionnelle et son règlement.
+Art. 2
+
+Champ d’application
+
 1
 
-Personnel enseignant des écoles professionnelles – A
+Ce règlement s’applique au personnel enseignant dépendant de la
+Direction de l’économie et de l’emploi (ci-après : la Direction), soumis à la
+loi sur le personnel de l’Etat.
+2 Le corps enseignant de la Haute Ecole de gestion et de l’Ecole
+d’ingénieurs et d’architectes de Fribourg, qui font partie de la Haute Ecole
+spécialisée de Suisse occidentale (HES-SO Fribourg), de même que le
+corps enseignant engagé sur mandat auprès du Centre de perfectionnement
+interprofessionnel (CPI), n’est pas soumis à ce règlement.
+1
+
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
+
+Art. 3
 
 420.24
 
-2 Pour être mis au bénéfice de la contribution de l’Etat, l’enseignant doit
+Personnel enseignant
 
-donner pleinement satisfaction quant à ses aptitudes et son comportement.
-2. Statut et rémunération pendant la formation
-Art. 2
-Statut
-L’enseignant professionnel a un statut de droit public pendant sa
-formation. Lorsque l’enseignant était fonctionnaire avant le début de sa
-formation, il garde le bénéfice de sa nomination.
-Art. 3
-Traitement
-Dès l’entrée à l’ISP-FP et jusqu’à l’obtention du diplôme, l’enseignant est
-rémunéré de la manière suivante :
-a) pour l’enseignement qu’il dispense à l’école professionnelle, selon la
-classe et l’échelon correspondant à sa formation et son expérience ;
-b) pour le suivi des cours proposés dans le cadre du programme de
-formation de l’ISP-FP, par la contribution de l’Etat fixée en classe 18,
-échelon 0 de l’échelle des traitements.
+1 Sont considérés comme personnel enseignant les maîtres et maîtresses
+
+professionnels, les enseignants et enseignantes professionnels ainsi que les
+doyens et doyennes des écoles professionnelles, de stages et de métiers (ciaprès : les Ecoles).
+2 Les intervenants et intervenantes externes mandatés pour des cours
+ponctuels sont soumis à une réglementation particulière.
 Art. 4
-Allocations et prime de fidélité
-Lorsque l’enseignant continue, durant sa formation, de dispenser un
-enseignement égal ou supérieur à 50 % d’une activité complète, il
-bénéficie du droit aux allocations sociales et à la prime de fidélité. Le
-montant de ces prestations est calculé au prorata du taux d’activité fixé
-selon les articles 5 et 6.
+
+Service de la formation professionnelle
+
+1
+
+Le Service de la formation professionnelle (ci-après : le Service) est
+l’unité administrative à laquelle est rattaché le personnel des Ecoles
+professionnelles. A ce titre, il exerce toutes les tâches de gestion du
+personnel dévolues aux unités administratives par la loi sur le personnel de
+l’Etat et le règlement du personnel de l’Etat. Restent en outre réservées les
+compétences qui pourraient lui être confiées en vertu d’une convention
+entre la Direction et le Service du personnel et d’organisation (ci-après : le
+SPO) en application de l’article 6 al. 2 RPers (création d’une entité de
+gestion).
+2 La Direction, en tant qu’autorité d’engagement du personnel des Ecoles,
+peut déléguer au Service une partie de ses attributions en matière de gestion
+du personnel.
 Art. 5
 
-Taux d’activité
-a) Principe
-1 Le taux d’activité se détermine selon la formule prévue à l’article 6. Dans
-tous les cas, un taux d’activité à plein temps correspond à la somme des
-deux volets d’activité suivants :
-a) enseignement du nombre maximal de leçons prescrit par l’ISP-FP
-pendant la formation ;
-b) programme complet des cours qui sont proposés par l’ISP-FP.
-Pour tenir compte de certains acquis de formation, il peut être établi un
-programme individuel, négocié avec l’ISP-FP : le nombre de cours
-dispensés par celui-ci peut être réduit et, en compensation, selon les
-disponibilités des écoles professionnelles, le nombre maximal normalement
+Attributions des directeurs et directrices des Ecoles
 
+Les directeurs et directrices des Ecoles sont compétents pour exercer les
+attributions découlant des articles 67 al. 1, 68 al. 1 let. a, 70 al. 1 let. a pour
+les congés jusqu’à un jour, 79 al. 2 et 123 al. 2 RPers. Ils assument en outre
+toutes les tâches de gestion du personnel dévolues aux supérieur-e-s
+hiérarchiques par le règlement du personnel de l’Etat.
+Art. 6
+
+Année scolaire et année administrative
+
+1
+
+L’année scolaire comprend au moins trente-huit semaines
+d’enseignement.
+2 Pour le personnel enseignant des Ecoles, l’année administrative
+commence le 1er septembre et s’achève le 31 août.
+CHAPITRE 2
+Procédure d’engagement (art. 14 à 27 et 150 RPers)
+Art. 7
+Mise au concours
+1 La mise au concours relève de l’autorité d’engagement.
 2
 
-Personnel enseignant des écoles professionnelles – A
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
 
 420.24
 
-prescrit d’heures d’enseignement peut être dépassé. Dans tous les cas, le
-taux total d’activité ne peut excéder 100 %.
-2 Lorsque la filière de formation exige des études à plein temps, la
-contribution de l’Etat est réduite à 50 % durant la première partie de la
-formation (1 à 2 semestres) et à 75 % durant la deuxième partie de la
-formation (1 à 2 semestres).
-Art. 6
-b) Mode de calcul
-Le calcul du taux d’activité se détermine selon la formule suivante :
-Nombre d’heures enseignées
-(y compris maîtrises de classes) :
-Nombre d’heures de cours suivies à l’ISP-FP :
-Horaire complet de référence :
-Coefficient par référence :
-Taux d’activité global : A + (B × k) = 25
+2 Les postes à repourvoir pour une durée inférieure à un an ou pour un taux
 
-k=
-
-A
-B
-25
-k
-
-25 – A
-–––––
-B
-
-Art. 7
-Années de service
-Les années de formation auprès de l’ISP-FP comptent comme années de
-service, pour autant que l’enseignant continue à dispenser un enseignement
-égal ou supérieur à 50 % d’une activité complète.
-3. Statut et rémunération après la fin de la formation
+d’activité égal ou inférieur à 25 % ne font, en principe, pas l’objet d’une
+mise au concours externe.
+3 L’autorité d’engagement peut renoncer à la mise au concours externe
+lorsqu’il est à prévoir que le poste pourra être repourvu par voie interne.
+4 La mise au concours est ouverte aussitôt que la vacance est connue mais,
+en principe, au plus tôt six mois avant celle-ci.
+5 Elle se fait sous la forme d’une annonce mentionnant notamment le poste
+à pourvoir, les exigences du poste et les compétences requises, le lieu et le
+taux d’activité ainsi que le délai d’inscription.
 Art. 8
-Promotion et nouveau traitement
-1 Dès le début du mois d’enseignement suivant l’obtention du diplôme
-délivré par l’ISP-FP, l’enseignant est promu en tant que maître
-professionnel.
-2 Conformément à l’article 26 de la loi du 26 février 1987 sur les
-traitements du personnel de l’Etat, le nouveau traitement est fixé, dès la
-date prévue à l’alinéa 1, pendant une année au moins dans la classe initiale
-attribuée à la fonction de maître professionnel, le passage en classe de
-fonction ayant toujours lieu au début de l’année scolaire.
+Publication
+1 La mise au concours est publiée sur le site Internet de l’Etat de Fribourg
+et par voie d’annonce dans la Feuille officielle.
+2 Elle peut être étendue à d’autres journaux ou à des revues spécialisées.
+Art. 9
+Destinataires des offres
+1 Les offres de service sont adressées aux directions des Ecoles.
+2 Les destinataires des offres de service en établissent la liste à l’intention
+du Service et de l’autorité d’engagement.
+Art. 10
+Cas particuliers
+1 Lorsqu’une mise au concours a eu lieu pour un poste déterminé et que,
+dans un délai de trois mois, un autre poste similaire devient vacant,
+l’autorité d’engagement peut renoncer à procéder à une nouvelle mise au
+concours. Le choix s’opère par conséquent parmi les offres reçues lors de la
+mise au concours initiale.
+2 Lorsqu’un poste devient vacant en cours d’année scolaire, il est repourvu
+soit en interne soit en externe par un enseignant ou une enseignante
+remplaçant-e engagé-e pour une durée déterminée, mais au maximum
+jusqu’au dernier jour de classe. Le poste est mis au concours pour l’année
+scolaire suivante, l’autorité d’engagement pouvant toutefois renoncer à
+cette procédure si le poste devait être repourvu à l’interne.
+Art. 11
+
+Examen des candidatures
+
+1
+
+La direction de l’Ecole concernée accuse réception des dossiers et
+procède, sans délai, à l’examen des candidatures.
+2 Le choix entre les personnes candidates se fait en considération de leur
+formation scientifique et pédagogique, de leur expérience, des compétences
 
 3
 
-Personnel enseignant des écoles professionnelles – A
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
 
 420.24
 
-Art. 9
-Remboursement
-1 L’enseignant est tenu de restituer, en tout ou en partie, la contribution de
-l’Etat à sa formation dans les cas suivants :
-a) il ne termine pas sa formation pour un motif qui lui est imputable ;
-b) il échoue aux examens par suite de faute grave de sa part ;
-c) il quitte son enseignement auprès des écoles professionnelles dans les
-cinq ans qui suivent la fin de sa formation. Dans ce cas, le montant du
-remboursement à effectuer est réduit d’un cinquième pour chaque
-année de service accomplie après la fin de sa formation.
-2 Dans des cas de rigueur, l’Etat peut renoncer à exiger tout ou partie du
-remboursement.
-4. Procédure
-Art. 10
-Budget
-Le Service de la formation professionnelle, d’entente avec les écoles
-professionnelles concernées, planifie la formation à l’ISP-FP et en inscrit
-les incidences financières dans une rubrique budgétaire particulière.
-Art. 11
-Inscriptions à l’ISP-FP
-Les inscriptions définitives à la formation à l’ISP-FP doivent être
-approuvées par le Service de la formation professionnelle, en accord avec
-le Service du personnel et d’organisation.
-5. Dispositions finales
+acquises, de leurs aptitudes et de leurs qualités humaines, selon les
+exigences de la fonction.
+3 Le directeur ou la directrice de l’Ecole transmet la liste des candidatures
+au Service en mentionnant la personne sur laquelle son choix s’est porté. Le
+ou la chef-fe du Service valide ce choix et le transmet à l’autorité
+d’engagement qui décide.
+4 Les candidats et candidates retenus sont informés par les Ecoles, sur
+autorisation de l’autorité d’engagement.
+5 Au terme de la procédure d’engagement, les Ecoles, au nom de l’autorité
+d’engagement, informent les candidats et candidates non retenus et
+renvoient les dossiers de candidature.
+6 Sur la proposition des directions des Ecoles, le Service édicte une
+directive relative à la procédure d’engagement.
 Art. 12
-Abrogation
-Les articles 11 à 15 de l’arrêté du Conseil d’Etat du 23 février 1988 relatif
-aux traitements du personnel enseignant des écoles professionnelles sont
-abrogés.
+
+Contrat d’engagement
+
+1 L’engagement est conclu sous la forme d’un contrat, de durée déterminée
+
+ou indéterminée, en principe avant le début de l’activité.
+2 Le contrat revêt la forme écrite. Toutefois, lorsque le contrat est conclu
+pour une période inférieure à trois mois ou que les circonstances le
+justifient, un contrat oral suffit.
 Art. 13
-Entrée en vigueur et publication
-1 Cet arrêté entre en vigueur le 1er septembre 1993.
-2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
-imprimé en livrets.
+
+Conclusion du contrat
+
+1 Le contrat écrit est établi, signé et envoyé par l’autorité d’engagement en
+
+trois exemplaires à la personne engagée. Celle-ci en renvoie un exemplaire
+dûment signé à l’autorité d’engagement et un autre au Service.
+2 Le contrat est communiqué par l’autorité d’engagement au Service, à la
+direction des Ecoles, au SPO et à la Caisse de prévoyance du personnel de
+l’Etat.
+3 En cas de contrat oral, le contrat est conclu dès l’échange des
+consentements.
+4 La personne qui entend renoncer à son engagement doit le signifier par
+écrit à l’autorité d’engagement, dans les cinq jours qui suivent la
+communication de l’engagement. Passé ce délai, elle est considérée comme
+ayant donné son accord à l’autorité d’engagement.
+Art. 14
+
+Période probatoire
+
+1 La durée de la période probatoire est de :
+
+a) un mois pour un engagement inférieur à quatre mois ;
+b) deux mois pour un engagement inférieur à six mois ;
+4
+
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
+
+420.24
+
+c) quatre mois pour un engagement inférieur à douze mois ;
+d) six mois pour un engagement d’un an ;
+e) un an pour un engagement de plus d’un an ou de durée indéterminée.
+2 Durant la période probatoire, les rapports de service peuvent être résiliés
+librement de part et d’autre, par lettre recommandée.
+3 Durant les trois premiers mois de la période probatoire, les rapports de
+service peuvent être résiliés de part et d’autre une semaine d’avance pour la
+fin d’une semaine. Dès le quatrième mois, le délai de résiliation est d’un
+mois d’avance pour la fin d’un mois.
+4 L’autorité d’engagement peut renoncer, dès l’engagement ou pendant la
+période probatoire, à tout ou partie de celle-ci, lorsque l’enseignant ou
+l’enseignante a déjà exercé antérieurement la fonction concernée. De
+même, l’autorité d’engagement peut imposer une période probatoire à
+l’enseignant ou à l’enseignante qui, en cours d’emploi, augmente son taux
+d’activité de manière significative.
+Art. 15
+Garantie de poste
+1 Le contrat d’engagement de durée indéterminée mentionne si le poste est
+garanti ou non.
+2 En cas de garantie partielle, celle-ci est exprimée en nombre d’unités
+d’enseignement garanties.
+3 En cas de diminution temporaire du taux d’activité demandée par
+l’enseignant ou l’enseignante pour une durée ne dépassant pas deux ans, un
+congé partiel non payé peut être octroyé, et la garantie du poste est
+conservée.
+CHAPITRE 3
+Mandat professionnel
+Art. 16
+
+Définition du mandat professionnel
+
+1 Le mandat professionnel est une approche qualitative et quantitative de
+
+l’activité professionnelle du corps enseignant dans son ensemble. Il
+comprend le descriptif des champs d’activité et la détermination du temps
+de travail dévolu à chacun de ces champs.
+2 Le descriptif des champs d’activité et la définition du mandat
+professionnel, au sens des articles 16 et 17, sont applicables aux doyens et
+doyennes pour la part de l’enseignement.
+3 Les doyens et doyennes sont membres de la direction de l’Ecole, sous
+l’autorité et la responsabilité du directeur ou de la directrice. Ils assurent la
+5
+
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
+
+420.24
+
+responsabilité pédagogique des enseignants et enseignantes qui leur sont
+subordonnés.
+4 Les enseignants et enseignantes consacrent, en principe, une partie de leur
+temps à l’enseignement et peuvent être chargés de tâches annexes
+ponctuelles ou permanentes.
+Art. 17
+Descriptif des champs d’activité
+Les tâches du corps enseignant s’inscrivent dans quatre champs d’activité :
+a) l’enseignement, qui comprend :
+– la planification et la préparation des cours,
+– l’enseignement proprement dit,
+– la correction des travaux et l’évaluation des personnes en formation,
+– les formes particulières d’enseignement définies dans le cahier des
+charges ;
+b) le suivi pédagogique et éducatif des personnes en formation, qui
+comprend notamment :
+– l’accueil, le soutien, l’encadrement, l’accompagnement, le conseil
+et la surveillance des personnes en formation,
+– les partenariats avec l’encadrement familial des personnes en
+formation, les services auxiliaires et les formateurs et formatrices ;
+c) le fonctionnement de l’Ecole, qui comprend :
+– la gestion administrative des personnes en formation,
+– la concertation et la coordination avec les responsables de classes et
+les collègues,
+– la participation aux réunions, groupes de travail, conférences,
+manifestations de la vie scolaire et divers projets de l’Ecole,
+– la collaboration avec la direction de l’Ecole et le Service ainsi que
+l’exécution de tâches organisationnelles et administratives pour ces
+entités ;
+d) la formation continue, qui comprend :
+– la mise à jour des connaissances et compétences professionnelles,
+– le développement des compétences personnelles et sociales,
+– l’évaluation de ses propres activités,
+– la fréquentation de cours de formation,
+– la lecture de la littérature spécialisée,
+6
+
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
+
+–
+
+420.24
+
+la supervision et l’intervision.
+
+Art. 18
+Détermination du temps de travail
+1 De façon générale, le temps de travail annuel du corps enseignant est
+équivalent à celui de l’administration cantonale.
+2 Dans le cadre de l’enseignement dispensé dans les Ecoles, le temps de
+travail est réparti dans chacun des champs d’activité selon le degré, le type
+d’enseignement et les conditions cadres de travail comme il suit :
+a) enseignement
+80–85 %
+b) suivi des personnes en formation
+5–10 %
+c) fonctionnement de l’Ecole
+5–10 %
+d) formation continue
+3–5 %
+Art. 19
+
+Cahier des charges
+
+1 Un cahier des charges définit, de façon concrète et précise, les missions et
+
+activités du personnel enseignant dans les quatre champs d’activité prévus à
+l’article 17 du présent règlement.
+2 Sur la proposition des Ecoles, le Service valide les cahiers des charges.
+Art. 20
+
+Unités d’enseignement hebdomadaire du corps enseignant
+
+1 Le nombre d’unités d’enseignement hebdomadaire pour une activité à
+
+100 % est de 24.
+2 Le nombre d’unités d’enseignement hebdomadaire pour une activité à
+100 % pour le sport est de 26.
+Art. 21
+
+Décharge pour raison d’âge
+
+1
+
+Une décharge pour raison d’âge est accordée aux enseignants et
+enseignantes engagés pour un an et plus à partir du début de l’année
+scolaire qui suit la date où ils ont 50 ans révolus.
+2 Les enseignants et enseignantes engagés à plein temps ont droit à une
+décharge de deux unités hebdomadaires.
+3 Les enseignants et enseignantes engagés à temps partiel ont droit à une
+décharge proportionnelle à leur taux d’activité, prise en compte dans le
+calcul de leur traitement.
+4 Les enseignants et enseignantes qui souhaitent obtenir la décharge dès le
+mois qui suit la date de leur 50e anniversaire peuvent obtenir un congé
+partiel non payé depuis le début de l’année scolaire jusqu’à la fin du mois
+de leur anniversaire.
+
+7
+
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
+
+Art. 22
+
+420.24
+
+Autres décharges
+
+1 La maîtrise de classe, qui tient compte notamment de l’encadrement et de
+
+l’accompagnement individuel normal, donne droit à une décharge d’au
+maximum une unité d’enseignement hebdomadaire.
+2 Sur la proposition des Ecoles, le Service peut octroyer des décharges pour
+l’encadrement et l’accompagnement individuel de personnes en formation
+en difficulté.
+3 Sur la proposition des Ecoles, le Service peut octroyer des décharges
+extraordinaires pour d’autres mandats et projets particuliers.
+4 Les décharges prévues aux alinéas 1 à 3 sont précisées dans le cahier des
+charges confié à l’enseignant ou à l’enseignante.
+5 Sur la proposition des Ecoles, les décharges mentionnées aux alinéas 1 à 3
+font l’objet d’une directive validée par le Service.
+Art. 23
+
+Temps de présence sur le lieu de travail
+
+1
+
+En plus de l’horaire des personnes en formation, les enseignants et
+enseignantes sont présents sur leur lieu de travail quelques minutes avant et
+après les cours.
+2 Afin de permettre la bonne exécution des tâches décrites à l’article 17 let.
+c du présent règlement, les enseignants et enseignantes sont présents sur
+leur lieu de travail selon une planification propre à chaque Ecole.
+3 Les enseignants et enseignantes engagés à temps partiel ainsi que les
+remplaçants et remplaçantes participent à ces tâches au prorata de leur taux
+d’activité.
+4 Le reste du temps de travail est librement géré par l’enseignant ou
+l’enseignante.
+CHAPITRE 4
+Evaluation des prestations (art. 22 al. 2 et 3 et art. 72 LPers)
+Art. 24
+
+Procédure
+
+1
+
+L’évaluation du personnel enseignant est fixée par une procédure du
+Service.
+2 Elle s’applique à l’ensemble du corps enseignant des Ecoles.
+Art. 25
+
+Périodicité (art. 22 al. 2 LPers)
+
+1 Chaque année, des entretiens sont menés par le doyen ou la doyenne avec
+
+les enseignants et enseignantes dont il ou elle a la responsabilité.
+
+8
+
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
+
+420.24
+
+2 Dès le deuxième entretien annuel, une évaluation périodique ordinaire a
+
+lieu tous les trois ans.
+Art. 26
+
+Evaluation
+
+1 L’évaluation périodique couvre les quatre champs d’activité mentionnés à
+
+l’article 17 du présent règlement et se fonde, notamment, sur les deux axes
+suivants :
+a) pédagogique (encadrement, suivi et formation continue) ;
+b) administratif (collaboration et participation au fonctionnement de
+l’Ecole).
+2 L’évaluation est réalisée conformément aux articles 22 al. 2 et 3 et 72
+LPers et à la procédure du Service.
+CHAPITRE 5
+Formation
+Art. 27
+
+Exigences lors de l’engagement
+
+1 Lors de l’engagement, l’autorité d’engagement s’assure de l’actualité des
+
+connaissances et compétences scientifiques en relation avec le champ
+professionnel de l’enseignant ou de l’enseignante, en exigeant de sa part,
+conformément aux dispositions de la législation fédérale sur la formation
+professionnelle, la formation pédagogique requise.
+2 Les compléments de formation ainsi que les modalités financières font
+l’objet d’une convention entre l’autorité d’engagement et l’enseignant ou
+l’enseignante.
+Art. 28
+
+Formation pédagogique
+a) Principe
+1 La formation pédagogique, si elle n’a pas été acquise en milieu
+académique, est acquise dans les institutions reconnues par la
+Confédération.
+2 Pour répondre aux exigences des articles 45 et 46 LFPr et des articles 45
+et 46 OFPr et aux besoins des Ecoles, l’enseignant ou l’enseignante
+pressenti-e pour accomplir la formation à la pédagogie professionnelle, en
+vue de l’obtention des qualifications requises, peut bénéficier d’une aide
+financière partielle de l’Etat durant sa formation.
+3 Le financement de cette formation est octroyé sous forme d’une décharge
+et fait l’objet d’une convention entre l’autorité d’engagement et
+l’enseignant ou l’enseignante. Cette personne est en outre tenue aux
+dispositions prévues à l’article 29 al. 2 du présent règlement.
+9
+
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
+
+420.24
 
 4
+
+La décharge octroyée pour l’ensemble de la formation comprend la
+finance d’inscription et des modules. Cette décharge est répartie au prorata
+du taux d’activité et selon les besoins en formation exigés par la législation
+fédérale, précisés à l’alinéa 2, comme il suit :
+a) 12 unités d’enseignement pour la formation de 1800 heures ;
+b) 4 unités d’enseignement pour la formation de 600 heures ;
+c) 2 unités d’enseignement pour la formation de 300 heures.
+5 L’attribution de la décharge est réglée par les directions des Ecoles, en
+accord avec le Service.
+Art. 29
+
+b) Rémunération
+
+1 Dès l’entrée en formation pédagogique et jusqu’à l’obtention du titre,
+
+l’enseignant ou l’enseignante est rémunéré-e selon la classe et le palier
+correspondant à sa formation et à son expérience.
+2 L’enseignant ou l’enseignante est tenu-e de restituer, en tout ou en partie,
+la contribution de l’Etat à sa formation dans les cas suivants :
+a) il ou elle ne termine pas sa formation pour un motif qui lui est
+imputable ;
+b) il ou elle échoue aux examens par suite de faute grave de sa part ;
+c) il ou elle quitte son enseignement auprès des Ecoles dans les cinq ans
+qui suivent la fin de sa formation. Dans ce cas, le montant du
+remboursement à effectuer est réduit d’un cinquième pour chaque année
+de service accomplie après la fin de sa formation.
+3 Dans des circonstances particulières, l’Etat peut renoncer à exiger tout ou
+partie du remboursement.
+4 Les frais de déplacement et de subsistance sont à la charge de l’enseignant
+ou de l’enseignante.
+Art. 30
+c) Promotion
+Dès le début du mois suivant l’obtention du titre pédagogique requis,
+l’enseignant ou l’enseignante est promu-e en qualité de maître ou maîtresse
+professionnel-le.
+Art. 31
+
+Formation continue (art. 121 LPers)
+
+1 La formation continue prend les formes suivantes :
+
+a) une partie obligatoire, sur décision de la direction de l’Ecole ; dans ce
+cas, le corps enseignant y est astreint, quel que soit le taux d’activité ;
+
+10
+
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
+
+420.24
+
+b) une partie facultative, choisie individuellement parmi les cours
+proposés par des institutions reconnues par la Confédération ou
+dispensée par une autre institution de formation ou par d’autres
+prestataires de service ;
+c) une partie librement gérée par l’enseignant ou l’enseignante.
+2 Les enseignants et enseignantes peuvent être autorisés à suivre une
+formation pendant le temps de classe. L’inscription doit être préavisée par
+la direction de l’Ecole.
+3 Sur la base du règlement du personnel de l’Etat et sur le préavis des
+directions des Ecoles, l’autorité d’engagement ou le Service décide de
+l’accès aux cours obligatoires et facultatifs et de la participation aux frais
+par l’Etat.
+Art. 32
+
+Droit d’auteur-e
+(supports didactiques et moyens d’enseignement)
+1 Les supports de cours, les diapositives et le matériel didactique élaboré
+par l’enseignant ou l’enseignante lors de son activité au service de l’Etat et
+distribué aux élèves appartiennent à l’employeur.
+2 L’enseignant ou l’enseignante n’est pas autorisé-e à commercialiser les
+éléments cités à l’alinéa 1.
+CHAPITRE 6
+Prise en compte d’activités antérieures lors de la fixation du traitement
+Art. 33
+
+Prise en compte d’une activité d’enseignement antérieure
+a) dans le canton
+Les années d’enseignement dans une école publique du canton
+préalablement à une cessation des rapports de service sont prises en
+compte, lors de la fixation du nouveau traitement, par l’octroi d’un palier
+pour une année d’enseignement, à la condition que la personne soit titulaire
+des diplômes requis et qu’elle dispense le même enseignement.
+Art. 34
+b) dans un autre canton ou une institution spécialisée
+Les années d’enseignement dans une école publique d’un autre canton ou
+dans une institution spécialisée conventionnée sont prises en compte par
+l’octroi d’un palier par année d’enseignement, à la condition que le taux
+d’activité soit supérieur ou égal à 50 % et que ces années soient attestées
+par le canton concerné ou par la direction de l’institution concernée.
+
+11
+
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
+
+Art. 35
+
+420.24
+
+c) dans une école privée
+
+Les années d’enseignement dans une école privée peuvent être prises en
+compte sur la base des diplômes et d’une attestation de travail de l’école
+privée précisant le type d’enseignement, le degré concerné, le taux
+d’activité et la durée.
+Art. 36
+Prise en compte de la pratique professionnelle
+L’expérience professionnelle acquise dans le domaine concerné par la
+charge d’enseignement tient compte notamment des particularités propres à
+certaines professions, du nombre d’années exercées dans la profession, du
+taux d’activité et de la réalité du marché.
+Art. 37
+
+Autres activités prises en compte
+
+Les personnes qui ont interrompu leur activité professionnelle pour
+s’acquitter de leurs obligations parentales (jusqu’aux 16 ans révolus de
+l’enfant le plus jeune), ou qui ont exercé une activité socio-éducative,
+socio-culturelle ou humanitaire s’inscrivant dans le cadre d’institutions
+publiques ou reconnues d’intérêt public, peuvent obtenir un palier pour
+trois années complètes d’activité, mais au maximum trois paliers.
+CHAPITRE 7
+Classification du personnel enseignant et traitement des remplaçants et
+remplaçantes
+Art. 38
+
+Classification
+
+1
+
+La classification du personnel enseignant dans les Ecoles est fixée
+conformément à la réglementation concernant la classification du personnel
+de l’Etat.
+2 Le personnel enseignant au bénéfice des titres et exigences requis est
+classé comme maître ou maîtresse professionnel-le (MP), selon le niveau
+d’études acquis.
+3 Les enseignants et enseignantes qui ne sont pas titulaires des titres et
+exigences requis sont classés comme enseignants ou enseignantes
+professionnels (EP), selon le niveau d’études acquis.
+4 L’autorité d’engagement peut faire appel à des personnes ne possédant
+pas encore ou que partiellement les diplômes requis.
+5 Sur le préavis du SPO, la Direction établit une directive relative à la
+classification des maîtres et maîtresses professionnels et des enseignants et
+enseignantes professionnels.
+6 Les articles 27 et suivants du présent règlement restent réservés.
+12
+
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
+
+Art. 39
+
+420.24
+
+Traitement des remplaçants et remplaçantes
+
+Les remplaçants et remplaçantes sont classés comme il suit :
+a) les enseignants et enseignantes déjà sous contrat gardent leur
+classification ;
+b) les enseignants et enseignantes sans expérience professionnelle pour la
+branche enseignée obtiennent la classe attribuée à leur fonction sur la
+base du titre acquis au palier zéro ;
+c) les enseignants et enseignantes avec une expérience professionnelle
+pour la branche enseignée obtiennent la classe attribuée à la fonction,
+sur la base des titres acquis et de paliers avancés attribués par analogie
+à l’article 36.
+Art. 40
+Remplacements d’une durée inférieure à trois mois
+Les remplacements d’une durée inférieure à trois mois sont rémunérés à
+l’unité d’enseignement selon la formule prévue à l’article 45 du présent
+règlement.
+Art. 41
+
+Remplacements d’une durée égale ou supérieure à trois mois
+
+Les remplacements d’une durée égale ou supérieure à trois mois sont
+rémunérés mensuellement. Pour qu’il soit tenu compte du droit aux
+vacances et des périodes de non-classe, le traitement est versé pendant une
+période correspondant à 9,6 jours par semaine d’enseignement accomplie.
+CHAPITRE 8
+Heures supplémentaires et complémentaires (art. 49 à 53 RPers)
+Art. 42
+Définitions
+1 Sont des heures supplémentaires de travail les unités d’enseignement
+supplémentaires accomplies en sus d’un horaire d’enseignement complet.
+2 Sont des heures complémentaires de travail les unités d’enseignement
+complémentaires accomplies en sus d’un horaire d’enseignement inférieur à
+un plein-temps.
+Art. 43
+
+Principes
+
+1
+
+L’enseignant ou l’enseignante ne peut prétendre à des heures
+d’enseignement supplémentaires ou complémentaires.
+2 Les heures supplémentaires ou complémentaires sont des unités
+d’enseignement demandées par la direction de l’Ecole, en accord avec
+l’enseignant ou l’enseignante.
+13
+
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
+
+420.24
+
+3
+
+Les heures supplémentaires ne peuvent dépasser deux unités
+d’enseignement hebdomadaire et durant une période qui ne peut excéder
+deux ans.
+4 Les heures supplémentaires ne peuvent être attribuées au détriment d’un
+poste fixe à temps partiel.
+Art. 44
+Compensation et rémunération des heures supplémentaires
+1 Les heures supplémentaires annuelles sont en principe compensées, par
+convention, sur l’année scolaire suivante.
+2 Lorsqu’elles ne peuvent pas être compensées, elles sont rémunérées selon
+les règles suivantes :
+a) dans le cas où l’heure supplémentaire est occasionnelle, la rémunération
+est calculée comme il suit :
+Traitement de base annuel à plein temps de l’enseignant ou de l’enseignante
+Nombre d’unités d’enseignement hebdomadaire à plein temps  52 semaines
+
+b) dans le cas où l’heure supplémentaire est annuelle, la rémunération est
+calculée comme il suit :
+Traitement de base annuel à plein temps de l’enseignant ou de l’enseignante  45 semaines
+Nombre d’unités d’enseignement hebdomadaire à plein temps  52 semaines
+3 Les heures supplémentaires ne sont pas assurées auprès de la Caisse de
+
+prévoyance du personnel de l’Etat.
+Art. 45
+
+Rémunération de l’heure complémentaire
+
+1 L’heure complémentaire est rémunérée. Elle est égale à la rémunération
+
+de base, majorée d’un montant correspondant au treizième salaire, aux
+vacances et aux jours chômés, calculée comme il suit :
+Traitement de base annuel à plein temps de l’enseignant ou de l’enseignante
+Nombre d’unités d’enseignement hebdomadaire à plein temps  52 semaines
+2 Le treizième salaire est égal à 8,33 % de la rémunération de base.
+
+3 Le droit aux vacances s’élève à 15,55 % et les jours chômés à 2 % de la
+
+rémunération de base.
+4 Les heures complémentaires sont assurées auprès de la Caisse de
+prévoyance du personnel de l’Etat.
+
+14
+
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
+
+420.24
+
+CHAPITRE 9
+Vacances et congés (art. 60 à 71 RPers)
+Art. 46
+Durée des vacances
+1 Le personnel enseignant a droit à sept semaines de vacances au moins,
+dont quatre consécutives en été.
+2 Durant la première et la dernière semaine de non-classe de l’été, les
+enseignants et enseignantes peuvent être astreints à participer à des cours
+de formation continue, à des tâches ou à des réunions organisés par la
+direction de l’Ecole ou par le Service.
+3 L’article 62 RPers n’est pas applicable.
+Art. 47
+
+Suspension des vacances
+a) en cas de maladie ou d’accident
+1 En cas de maladie ou d’accident pendant les vacances, ces dernières ne
+sont pas suspendues, sauf cas graves.
+2 Sont notamment considérés comme cas graves les maladies ou accidents
+entraînant une hospitalisation de trois semaines au moins.
+3 Dans ces cas, le droit aux vacances de l’enseignant ou de l’enseignante est
+reporté proportionnellement à la durée de son incapacité ; il n’excédera
+toutefois pas quatre semaines. La période des vacances reportées est arrêtée
+par la direction de l’Ecole en fonction des nécessités de l’enseignement et
+des désirs de l’enseignant ou de l’enseignante.
+Art. 48
+
+b) en cas de congé de maternité ou de service militaire et civil
+
+Les vacances de l’enseignant ou de l’enseignante ne sont pas suspendues
+lorsqu’elles coïncident avec le congé de maternité ou le service militaire, le
+service civil ou de protection civile.
+Art. 49
+Congé non payé total ou partiel
+1 Un congé non payé d’une durée maximale de deux ans peut être octroyé
+par l’autorité d’engagement à l’enseignant ou à l’enseignante.
+2 Un congé non payé ne constitue pas un droit et peut être refusé en
+fonction des nécessités de l’enseignement et de l’Ecole.
+Art. 50
+
+Réduction du traitement en cas de congé non payé
+
+Lorsqu’un enseignant ou une enseignante bénéficie d’un congé non payé, il
+y a lieu de réduire proportionnellement son traitement du droit aux
+vacances et des périodes de non-classe. Le traitement est dès lors calculé de
+la manière suivante :
+15
+
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
+
+420.24
+
+a) congé de 1 à 20 jours : les unités d’enseignement non accomplies sont
+déduites selon la formule prévue à l’article 45 du présent règlement ;
+b) congé de 21 à 364 jours : le traitement est suspendu durant une période
+correspondant à 9,6 jours par semaine d’enseignement non accomplie ;
+c) congé d’une année et plus : le traitement est suspendu durant toute la
+période du congé.
+Art. 51
+Congé de mariage ou d’enregistrement d’un partenariat
+Le congé de mariage ou d’enregistrement d’un partenariat ne peut être pris
+que lors de l’événement qui le justifie et les jours qui le précèdent ou le
+suivent.
+CHAPITRE 10
+Indemnités de transport (art. 122 à 127 RPers)
+Art. 52
+
+Déplacement de service
+
+1 Le déplacement de service est le déplacement effectué par le personnel
+
+enseignant, sur ordre du ou de la supérieur-e hiérarchique, pour se rendre
+sur un ou des lieux de travail autres que l’Ecole figurant dans son contrat,
+pour y dispenser son enseignement.
+2 Le déplacement de service donne droit à une prise en compte de la durée
+des trajets durant le temps de travail ainsi qu’à l’indemnité de transport
+conformément aux articles 122 à 127 RPers.
+3 Le déplacement de service est limité dans le temps, mais peut représenter
+au maximum une année scolaire.
+Art. 53
+Prise en compte de la durée des trajets
+La durée des trajets est convertie en unités d’enseignement de la façon
+suivante :
+Nombre de kilomètres effectués en une semaine  0,5
+60 km/h
+
+Art. 54
+
+Montant de l’indemnité de transport
+
+L’indemnité de transport est calculée selon le barème figurant dans
+l’annexe II du règlement du personnel de l’Etat.
+
+16
+
+Personnel enseignant de la Direction de l'économie et de l'emploi – R
+
+420.24
+
+CHAPITRE 11
+Dispositions finales
+Art. 55
+Abrogation
+L’arrêté du 16 juillet 1993 concernant le statut et la rémunération du
+personnel enseignant des écoles professionnelles accomplissant une
+formation auprès de l’Institut suisse de pédagogie pour la formation
+professionnelle (ISP-FP) (RSF 420.24) est abrogé.
+Art. 56
+
+Modification
+
+Le tableau en annexe de l’arrêté du 19 novembre 1990 concernant la
+classification des fonctions du personnel de l’Etat (RSF 122.72.21) est
+modifié comme il suit.
+...
+Art. 57
+
+Entrée en vigueur
+
+Le présent règlement entre en vigueur avec effet rétroactif au 1er septembre
+2011.
+
+17
