@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111"
 title: "Jagdverordnung"
 lang: "fr"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/100492/fr"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/100495/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19601"
 format: "pdf"
 ---
@@ -178,6 +178,12 @@ Protection des femelles en lactation, tirs par méprise
 2 Lorsque, malgré une identification soigneuse, une chèvre de chamois ou une biche en lactation n'est pas reconnue et est tirée,
 
 chasseuse doit inscrire l'animal dans le carnet de contrôle du gibier tiré et s'acquitter de l'émolument fixé à l'annexe 2.
+
+3 Se fondant sur les objectifs et les mesures de la planification de la chasse et après consultation de la CCPFS, la Direction de l'é
+
+peut, pour une saison de chasse donnée et certaines zones de gestion du gibier présentant une population que le nombre de ses
+intolérable, autoriser le tir de biches en lactation, à la condition impérative que la mère et son faon soient tirés ensemble et présen
+au contrôle. [Introduit le 13. 4. 2011]
 Art. 12
 Infractions aux règles de l'éthique de la chasse
 Enfreint les règles de l'éthique de la chasse la personne qui
@@ -325,10 +331,10 @@ chasse en empruntant les chemins ordinaires.
 
 de mesures de défense personnelle conformément à l’article 5, alinéa 2 LCh ou la chasse sur la base d’une autorisation spéciale.
 Art. 20
+
 Utilisation de trappes
 1 L'utilisation de trappes de tout genre est interdite.
 2 Dans le cadre de la défense personnelle, il est toutefois permis d'utiliser des chatières à l'intérieur de bâtiments ainsi que sous
-
 3 Les chatières doivent être contrôlées au moins deux fois par jour.
 
 3.5 Utilisation de véhicules à moteur
@@ -379,6 +385,16 @@ Tir à partir d'un véhicule à moteur
 1 Il est interdit de tirer depuis l'intérieur d'un véhicule.
 2 Il est permis de tirer à partir d'un bateau à condition que le moteur ait été enlevé.
 
+3.6 Saisie électronique des données [Introduit le 13. 4. 2011]
+Art. 22a [Introduit le 13. 4. 2011]
+
+1 Afin de faciliter le contrôle de l'exercice de la chasse par la voie électronique, l'Inspection exploite une banque de données indé
+
+autre système, notamment pour la gestion des patentes de chasse et l'enregistrement des peines infligées et des mesures ordonn
+législation sur la chasse.
+2 La banque de données décrite à l'alinéa 1 ne doit pas pouvoir être consultée par d'autres offices ou par des tiers.
+3 Les droits d'accès à la banque de données doivent être attribués nommément au sein de l'Inspection de la chasse.
+
 4. Gibier tombé
 Art. 23
 
@@ -396,6 +412,7 @@ ou celle qui l'a trouvé, pour autant qu'il ne soit pas utilisé par le canton.
 5. Aspects financiers
 5.1 Création et gestion de la Caisse pour la protection de la faune sauvage
 Art. 24
+
 Création et placement du patrimoine
 
 1 Le service chargé par l'Office de l'agriculture et de la nature [Teneur du 22. 10. 2003] de la gestion de la Caisse pour la protectio
@@ -415,7 +432,6 @@ Fixation du supplément destiné à la protection et du patrimoine de la Caisse
 
 La Direction de l'économie publique fixe, après consultation du service mandaté, le montant du supplément destiné à la protectio
 de manière à ce que le patrimoine de la Caisse pour la protection de la faune sauvage soit, à la fin de l'exercice annuel, d'au moin
-
 au maximum de 500'000 francs.
 Art. 26
 Mesures donnant droit à des contributions, bénéficiaires
@@ -474,6 +490,7 @@ La Direction de l'économie publique fixe chaque année le montant du supplémen
 Art. 31
 Emoluments de tir
 Les émoluments de tir sont fixés dans l'annexe 2 à la présente ordonnance.
+
 Art. 32
 Remboursement de la valeur du gibier
 1 La valeur du gibier tiré, tué ou enlevé illicitement sera remboursée au canton selon les tarifs de l'annexe 3.
@@ -593,7 +610,6 @@ Examens de chasse relevant de l'ancien droit
 Les chasseurs et les chasseuses qui possédaient déjà une patente de chasse bernoise avant l'entrée en vigueur des présentes p
 autorisés à continuer d'exercer la chasse dans le canton de Berne.
 Art. 38
-
 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
 
@@ -620,7 +636,6 @@ Annexe 1 [Teneur du 9. 4. 2008]
 Annexe 2
 aux articles 11 et 31
 Emoluments pour tirs par méprise
-
 Les tirs par méprise sont portés au compte du contingent de tirs personnel et un émolument est exigé comme suit sur la base du
 constaté lors du contrôle (vidé, non écorché, avec la tête):
 La tête des animaux munis de trophées est en outre confisquée.
@@ -677,13 +692,14 @@ b
 
 Biche en lactation
 
-150 [Teneur du 28. 6. 2006]
+400 [Teneur du 13. 4. 2011]
 
 Supplément pour chaque kilo entier [Introduit le 9.50
 28. 6. 2006]
 
 Annexe 3
 à l'article 32
+
 Remboursement de la valeur du gibier
 La valeur du gibier tiré, tué ou enlevé illicitement selon l'article 32 est remboursée d'après les tarifs suivants:
 Mammifères
@@ -844,3 +860,5 @@ ROB 06–79; en vigueur dès le 1. 9. 2006
 ROB 08–43; en vigueur dès le 1. 6. 2008
 16.9.2009 O
 ROB 09–104; en vigueur dès le 1. 12. 2009
+13.4.2011 O
+ROB 11–46; en vigueur dès le 1. 9. 2011
