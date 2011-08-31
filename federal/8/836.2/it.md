@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/51"
 title: "Legge federale del 24 marzo 2006 sugli assegni familiari e sugli aiuti finanziari a organizzazioni familiari (Legge sugli assegni familiari, LAFam)"
 short: "LAFam"
 lang: "it"
-version: "2010-10-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20101015/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20101015-it-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/51/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-51-20110901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli assegni familiari
 836.2
 
 (Legge sugli assegni familiari, LAFam)
-del 24 marzo 2006 (Stato 15 ottobre 2010)
+del 24 marzo 2006 (Stato 1° settembre 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 116 capoversi 2 e 4 della Costituzione federale1;
@@ -40,6 +40,16 @@ Definizione e scopo degli assegni familiari
 
 Gli assegni familiari sono prestazioni in denaro, uniche o periodiche, versate per
 compensare parzialmente l’onere finanziario rappresentato da uno o più figli.
+Art. 3
+
+Tipi di assegni familiari; competenze dei Cantoni
+
+1 Gli assegni familiari ai sensi della presente legge comprendono:
+
+a.
+
+l’assegno per i figli, versato dal mese in cui il figlio nasce sino alla fine del
+mese in cui il figlio compie il 16° anno d’età; se il figlio presenta un’incapa-
 
 RU 2008 131
 1
@@ -61,18 +71,8 @@ RS 830.1
 
 Assegni familiari
 
-Art. 3
-
-Tipi di assegni familiari; competenze dei Cantoni
-
-1 Gli assegni familiari ai sensi della presente legge comprendono:
-
-a.
-
-l’assegno per i figli, versato dal mese in cui il figlio nasce sino alla fine del
-mese in cui il figlio compie il 16° anno d’età; se il figlio presenta un’incapacità al guadagno (art. 7 LPGA7), l’assegno è versato fino al compimento del
+cità al guadagno (art. 7 LPGA7), l’assegno è versato fino al compimento del
 20° anno d’età;
-
 b.
 
 l’assegno di formazione, versato dalla fine del mese in cui il figlio compie il
@@ -116,16 +116,20 @@ i fratelli, le sorelle e gli abiatici dell’avente diritto se questi provvede p
 
 2 Il Consiglio federale disciplina i dettagli.
 3 Per i figli residenti all’estero, il Consiglio federale disciplina le condizioni del
+
 diritto agli assegni. L’importo degli assegni dipende dal potere d’acquisto nello
 Stato di domicilio.
-
 Art. 5
 
 Importo e adeguamento degli assegni familiari
 
 1 L’assegno per i figli ammonta ad almeno 200 franchi mensili.
 2 L’assegno di formazione ammonta ad almeno 250 franchi mensili.
+3 Il Consiglio federale adegua al rincaro gli importi minimi degli assegni allorché
 
+procede all’adeguamento delle rendite dell’assicurazione vecchiaia e superstiti
+(AVS), sempre che l’indice nazionale dei prezzi al consumo sia aumentato almeno
+di 5 punti dopo l’ultima determinazione.
 7
 8
 
@@ -138,11 +142,6 @@ RS 210
 
 Legge federale
 
-3 Il Consiglio federale adegua al rincaro gli importi minimi degli assegni allorché
-
-procede all’adeguamento delle rendite dell’assicurazione vecchiaia e superstiti
-(AVS), sempre che l’indice nazionale dei prezzi al consumo sia aumentato almeno
-di 5 punti dopo l’ultima determinazione.
 Art. 6
 
 Divieto di cumulare gli assegni
@@ -198,7 +197,13 @@ Versamento a terzi
 della persona cui sono destinati, quest’ultima o il suo rappresentante legale può esigere che gli assegni le siano versati, in deroga all’articolo 20 capoverso 1 LPGA9,
 anche se essa non dipende dall’assistenza pubblica o privata.
 2 Su richiesta motivata, l’assegno di formazione può essere versato direttamente al
+
 figlio maggiorenne, in deroga all’articolo 20 capoverso 1 LPGA.
+Art. 10
+
+Esclusione dell’esecuzione forzata
+
+Gli assegni familiari non sottostanno all’esecuzione forzata.
 
 9
 
@@ -209,12 +214,6 @@ RS 830.1
 836.2
 
 Assegni familiari
-
-Art. 10
-
-Esclusione dell’esecuzione forzata
-
-Gli assegni familiari non sottostanno all’esecuzione forzata.
 
 Capitolo 3: Ordinamenti sugli assegni familiari
 Sezione 1: Salariati di professioni non agricole
@@ -247,7 +246,6 @@ familiari sottostanno.
 
 cui l’impresa ha la sua sede legale oppure, ove questa manchi, del loro Cantone di
 domicilio. Le succursali sottostanno all’ordinamento sugli assegni familiari del Cantone in cui sono situate. I Cantoni possono pattuire regolamentazioni diverse.
-
 3 I salariati il cui datore di lavoro non sottostà all’obbligo contributivo sottostanno
 
 all’ordinamento sugli assegni familiari del Cantone in cui sono registrati ai fini dell’AVS.
@@ -265,7 +263,11 @@ agli assegni è disciplinato dal Consiglio federale.
 sottostà all’obbligo contributivo. Le prestazioni sono disciplinate dall’ordinamento
 sugli assegni familiari del Cantone di cui all’articolo 12 capoverso 3. Il diritto agli
 assegni nasce e si estingue con il diritto allo stipendio. Per il periodo successivo
+all’estinzione del diritto allo stipendio, il diritto agli assegni è disciplinato dal Consiglio federale.
+3 Sono versati soltanto assegni interi. Ha diritto agli assegni chi paga i contributi
 
+AVS su un reddito annuo da attività lucrativa pari almeno alla metà dell’importo
+annuo della rendita completa minima di vecchiaia dell’AVS.
 10
 
 4
@@ -276,11 +278,6 @@ RS 831.10
 
 Legge federale
 
-all’estinzione del diritto allo stipendio, il diritto agli assegni è disciplinato dal Consiglio federale.
-3 Sono versati soltanto assegni interi. Ha diritto agli assegni chi paga i contributi
-
-AVS su un reddito annuo da attività lucrativa pari almeno alla metà dell’importo
-annuo della rendita completa minima di vecchiaia dell’AVS.
 4 Il Consiglio federale disciplina:
 
 a.
@@ -348,17 +345,10 @@ Competenze dei Cantoni
 1 I Cantoni istituiscono una cassa cantonale di compensazione per assegni familiari e
 
 ne affidano la gestione alla cassa di compensazione cantonale AVS.
-
 2 Le casse di compensazione per assegni familiari sottostanno alla vigilanza dei Can-
 
 toni. Fatta salva la presente legge e a suo complemento, nonché tenuto conto delle
 strutture organizzative e della procedura dell’AVS, i Cantoni emanano le disposizioni necessarie. Disciplinano in particolare:
-5
-
-836.2
-
-Assegni familiari
-
 a.
 
 l’istituzione obbligatoria di una cassa cantonale di compensazione per assegni familiari;
@@ -367,6 +357,12 @@ b.
 
 l’affiliazione alla cassa e l’accertamento delle persone di cui all’articolo 11
 capoverso 1;
+
+5
+
+836.2
+
+Assegni familiari
 
 c.
 
@@ -426,6 +422,13 @@ persone senza attività lucrativa sono considerate prive di attività lucrativa.
 
 non ecceda il 150 per cento di una rendita massima completa di vecchiaia dell’AVS
 e che non vengano riscosse prestazioni complementari all’AVS/AI.
+Art. 20
+
+Finanziamento
+
+1 Gli assegni familiari per le persone prive di attività lucrativa sono finanziati dai
+
+Cantoni.
 11
 
 6
@@ -436,17 +439,9 @@ RS 836.1
 
 Legge federale
 
-Art. 20
-
-Finanziamento
-
-1 Gli assegni familiari per le persone prive di attività lucrativa sono finanziati dai
-
-Cantoni.
-
 2 I Cantoni possono disporre che le persone prive di un’attività lucrativa paghino un
-contributo in percentuale dei loro contributi AVS, nella misura in cui questi eccedono il contributo minimo di cui all’articolo 10 LAVS12.
 
+contributo in percentuale dei loro contributi AVS, nella misura in cui questi eccedono il contributo minimo di cui all’articolo 10 LAVS12.
 Art. 21
 
 Competenze dei Cantoni
@@ -484,7 +479,6 @@ Accesso ai dati
 1 Il Consiglio federale designa i servizi autorizzati ad accedere al registro degli
 
 assegni familiari mediante procedura di richiamo.
-
 2 Sono accessibili al pubblico le informazioni necessarie a verificare se e da quale
 
 servizio è versato un assegno per un dato figlio. Per la consultazione vanno indicati
@@ -496,27 +490,30 @@ Obbligo di notifica
 
 I seguenti servizi notificano immediatamente all’Ufficio centrale di compensazione i
 dati necessari alla gestione del registro degli assegni familiari:
-a.
 
 12
 13
+14
+
+a.
 
 le casse di compensazione, per assegni familiari ai sensi dell’articolo 14;
 
+b.
+
+le casse di disoccupazione ai sensi degli articoli 77 e 78 della legge del
+25 giugno 198214 sull’assicurazione contro la disoccupazione;
+
 RS 831.10
-Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 15 ott. 2010
-(RU 2010 4491; FF 2009 5289).
+Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 15 ott. 2010 (RU 2010 4491;
+FF 2009 5289).
+RS 837.0
 
 7
 
 836.2
 
 Assegni familiari
-
-b.
-
-le casse di disoccupazione ai sensi degli articoli 77 e 78 della legge del
-25 giugno 198214 sull’assicurazione contro la disoccupazione;
 
 c.
 
@@ -571,7 +568,6 @@ Disposizioni penali
 Gli articoli 87–91 LAVS18 sono applicabili alle persone che violano le prescrizioni
 della presente legge in uno dei modi specificati in dette disposizioni.
 
-14
 15
 16
 17
@@ -579,7 +575,6 @@ della presente legge in uno dei modi specificati in dette disposizioni.
 
 8
 
-RS 837.0
 RS 836.1
 RS 831.20
 RS 830.1
@@ -678,7 +673,10 @@ e.
 
 al tasso degli interessi di mora e degli interessi rimunerativi;
 
-f.28 al numero d’assicurato AVS (art. 50c LAVS);
+f.28
+
+al numero d’assicurato AVS (art. 50c LAVS);
+
 g.29 all’utilizzazione sistematica del numero d’assicurato AVS (art. 50d LAVS).
 Art. 26
 
@@ -687,12 +685,12 @@ Prescrizioni dei Cantoni
 1 I Cantoni adeguano i loro ordinamenti sugli assegni familiari in vista dell’entrata in
 
 vigore della presente legge e emanano le disposizioni d’esecuzione di cui all’articolo 17.
-
 2 Qualora non sia possibile emanare tempestivamente le disposizioni definitive, il
+
 governo cantonale può adottare una normativa provvisoria.
 3 Le disposizioni cantonali d’esecuzione sono portate a conoscenza delle autorità
-federali.
 
+federali.
 Art. 27
 
 Disposizioni d’esecuzione
@@ -719,7 +717,9 @@ Disposizioni transitorie della modifica del 18 giugno 2010
 la notifica all’Ufficio centrale di compensazione, i servizi di cui all’articolo 21c devono aver preparato tutti i dati necessari all’entrata in funzione del
 registro degli assegni familiari al più tardi tre mesi dopo l’entrata in vigore della
 presente modifica.
-2 Il Consiglio federale definisce i dettagli della prima notifica di dati all’Ufficio centrale di compensazione.
+2 Il Consiglio federale definisce i dettagli della prima notifica di dati all’Ufficio cen-
+
+trale di compensazione.
 28
 29
 30
@@ -727,18 +727,24 @@ presente modifica.
 
 10
 
-Introdotta dal n. I della LF del 18 giu. 2010, in vigore dal 15 ott. 2010
-(RU 2010 4491; FF 2009 5289).
-Introdotta dal n. I della LF del 18 giu. 2010, in vigore dal 15 ott. 2010
-(RU 2010 4491; FF 2009 5289).
+Introdotta dal n. I della LF del 18 giu. 2010, in vigore dal 15 ott. 2010 (RU 2010 4491;
+FF 2009 5289).
+Introdotta dal n. I della LF del 18 giu. 2010, in vigore dal 15 ott. 2010 (RU 2010 4491;
+FF 2009 5289).
 RS 830.1
-Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 15 ott. 2010
-(RU 2010 4491; FF 2009 5289).
+Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 15 ott. 2010 (RU 2010 4491;
+FF 2009 5289).
 
 836.2
 
 Legge federale
 
+Art. 28b32
+
+Disposizione transitoria della modifica del 18 marzo 2011
+
+I Cantoni adeguano i loro ordinamenti sugli assegni familiari entro l’entrata in
+vigore della presente modifica.
 Art. 29
 
 Referendum ed entrata in vigore
@@ -749,11 +755,14 @@ Referendum ed entrata in vigore
 
 alla scadenza inutilizzata del termine di referendum o il primo giorno del quarto
 mese dopo l’accettazione della legge in votazione popolare.
-Data dell’entrata in vigore: 1° gennaio 200932
+Data dell’entrata in vigore: 1° gennaio 200933
 Art. 17 e 26 cpv. 3: 1° marzo 2007
 
 32
+33
 
+Introdotto dal n. I della LF del 18 mar. 2011, in vigore dal 1° set. 2011 (RU 2011 3973;
+FF 2009 5193 5211).
 DCF del 31 ott. 2007.
 
 11
@@ -767,10 +776,10 @@ Allegato
 
 Modifica del diritto vigente
 Le leggi federali qui appresso sono modificate come segue:
-...33
+...34
 
-33
+34
 
 12
 
-Le modifiche possono essere consultate alla RU 2008 131.
+Le mod. possono essere consultate alla RU 2008 131.
