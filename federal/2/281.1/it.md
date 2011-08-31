@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/11/529_488_529"
 title: "Legge federale dell'11 aprile 1889 sulla esecuzione e sul fallimento (LEF)"
 short: "LEF"
 lang: "it"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-11-529_488_529-20110201-it-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/11/529_488_529/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-11-529_488_529-20110901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,8 +15,8 @@ sulla esecuzione e sul fallimento
 
 281.1
 
-(ALEF)1
-dell’11 aprile 1889 (Stato 1° febbraio 2011)
+(LEF)1
+dell’11 aprile 1889 (Stato 1° settembre 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 64 della Costituzione federale2 (Cost.),3
@@ -176,7 +176,7 @@ delle loro operazioni nonché delle domande e dichiarazioni loro presentate e te
 3 L’ufficio d’esecuzione rettifica d’ufficio o su domanda della persona
 
 toccata le iscrizioni erronee.
-Art. A14
+Art. 8a14
 2. Consultazione
 
 1 Chiunque renda verosimile un interesse può consultare i verbali e i
@@ -429,9 +429,9 @@ ritardata giustizia.
 
 6
 
-Abrogato dal n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
+Abrogato dal n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Introdotto dal n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in vigore
+Introdotto dal n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
@@ -482,11 +482,6 @@ collaborazione che da esse ci si può ragionevolmente attendere, dichiararne irr
 3.38 l’autorità di vigilanza apprezza liberamente le prove; fatto salvo l’articolo 22, essa è vincolata dalle conclusioni delle parti;
 4.
 
-la decisione sul ricorso deve essere motivata e indicare i rimedi
-di diritto; essa è notificata per scritto alle parti, all’ufficio e agli altri eventuali interessati;
-
-5.39 le procedure sono gratuite. La parte o il suo rappresentante che
-agiscono in mala fede o in modo temerario possono essere
 31
 32
 33
@@ -497,7 +492,9 @@ agiscono in mala fede o in modo temerario possono essere
 37
 38
 
-39
+la decisione sul ricorso deve essere motivata e indicare i rimedi
+di diritto; essa è notificata per scritto alle parti, all’ufficio e
+agli altri eventuali interessati;
 
 Nuovo testo giusta il n. 6 dell’all. alla L del 17 giu. 2005 sul Tribunale federale,
 in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
@@ -511,13 +508,11 @@ alle disp. della L sul Tribunale federale e della L sul Tribunale amministrativo
 (RU 2006 5599; FF 2006 7109).
 Abrogato dal n. 6 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, con effetto dal
 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
-Nuovo testo giusta il n. 6 dell’all. alla L del 17 giu. 2005 sul Tribunale federale,
-in vigore dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
+Nuovo testo giusta il n. 6 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore
+dal 1° gen. 2007 (RU 2006 1205; FF 2001 3764).
 Nuovo testo giusta il n. I 6 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi
 alle disp. della L sul Tribunale federale e della L sul Tribunale amministrativo federale
 (RU 2006 5599; FF 2006 7109).
-Introdotto dal n. 6 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal
-1° gen. 2007 (RU 2006 1205; FF 2001 3764).
 
 7
 
@@ -525,6 +520,8 @@ Introdotto dal n. 6 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, 
 
 Esecuzione e fallimento
 
+5.39 le procedure sono gratuite. La parte o il suo rappresentante che
+agiscono in mala fede o in modo temerario possono essere
 condannati a una multa sino a 1500 franchi, nonché al pagamento di tasse e spese.
 3 Per il resto, i Cantoni stabiliscono la procedura.
 
@@ -569,17 +566,20 @@ Art. 2542
 
 3. ...
 
+39
 40
 41
 42
 
 8
 
+Introdotto dal n. 6 dell’all. alla L del 17 giu. 2005 sul Tribunale federale, in vigore dal
+1° gen. 2007 (RU 2006 1205; FF 2001 3764).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
-Abrogato dal n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
+Abrogato dal n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 281.1
@@ -705,14 +705,14 @@ di procedura civile del 19 dicembre 200852 (CPC).
 Nuovo testo giusta il n. I 6 dell’O dell’AF del 20 dic. 2006 che adegua taluni atti normativi
 alle disp. della L sul Tribunale federale e della L sul Tribunale amministrativo federale
 (RU 2006 5599; FF 2006 7109).
-Abrogato dal n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
+Abrogato dal n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
 Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
 FF 1991 III 1).
 RS 291
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008,
+Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
 in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 RS 272
 
@@ -775,11 +775,11 @@ di esecuzione e agli uffici dei fallimenti, nonché alle autorità di vigilanza.
 
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
-Abrogato dal n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
+Abrogato dal n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in
+Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in
 vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Abrogato dal n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
+Abrogato dal n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
@@ -787,7 +787,7 @@ Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1
 FF 1991 III 1).
 Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
 FF 1991 III 1).
-Introdotto dal n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in vigore
+Introdotto dal n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 11
@@ -848,7 +848,7 @@ determinati fondi65, ed il pegno sugli accessori di un fondo.
 
 12
 
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in
+Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in
 vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
@@ -2051,20 +2051,20 @@ CPC154;
 
 Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
 FF 1991 III 1).
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in
+Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in
 vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in
+Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in
 vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in
+Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in
 vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Introdotto dal n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in vigore
+Introdotto dal n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in vigore
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 RS 272
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in
+Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in
 vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Abrogato dal n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
+Abrogato dal n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 29
@@ -2127,7 +2127,7 @@ termini dell’articolo 162.
 Introdotto dal n. 3 dell’all. alla L del 17 giu. 2005 contro il lavoro nero, in vigore dal
 1° gen. 2008 (RU 2007 359; FF 2002 3243).
 RS 822.41
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in
+Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in
 vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 RS 291
 Nuovo testo giusta l’art. 3 n. 2 del DF dell’11 dic. 2009 (approvazione ed esecuzione
@@ -2207,7 +2207,7 @@ Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 199
 (RU 1995 1227; FF 1991 III 1).
 Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
 FF 1991 III 1).
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in
+Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in
 vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 31
@@ -2267,9 +2267,9 @@ le speciali disposizioni degli articoli 151 a 153; pel precetto e per
 l’opposizione nella esecuzione cambiaria, quelle degli articoli 178 a
 189.
 
-Abrogato dal n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
+Abrogato dal n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-170 Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in
+170 Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in
 vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 171 RS 220
 172 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
@@ -2950,7 +2950,7 @@ sivo pignoramento, ma soltanto nella misura in cui la somma ricavatane non spett
 
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
-222 Per. abrogato dal n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con
+222 Per. abrogato dal n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con
 effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 223 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
@@ -3027,7 +3027,7 @@ RS 210
 RS 220
 Nuovo testo giusta il n. 16 dell’all. alla L del 18 giu. 2004 sull’unione domestica
 registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-Per. abrogato dal n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con
+Per. abrogato dal n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con
 effetto dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 43
@@ -3818,7 +3818,7 @@ Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 199
 (RU 1995 1227; FF 1991 III 1).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
-Abrogato dal n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
+Abrogato dal n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
 dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
 FF 1991 III 1).
@@ -4402,19 +4402,27 @@ trasmette gli atti al giudice del concordato.
 fallimento dichiara il fallimento.
 Art. 173b330
 3bis. Procedura
-per le banche
 
-Se la domanda di fallimento concerne una banca o un commerciante di
-valori mobiliari, il giudice del fallimento trasmette gli atti all’Autorità
-federale di vigilanza sui mercati finanziari331; essa procede conformemente agli articoli 25–37g della legge dell’8 novembre 1934332 sulle
-banche.
-Art. 174333
+Se la domanda di fallimento concerne una banca, un commerciante di
+valori mobiliari, un’impresa di assicurazione, una centrale d’emissione
+di obbligazioni fondiarie, una direzione di un fondo, una società
+d’investimento a capitale variabile (SICAV), una società in accomandita per investimenti collettivi di capitale o una società d’investimento
+a capitale fisso (SICAF), il giudice del fallimento trasmette gli atti
+all’Autorità federale di vigilanza sui mercati finanziari (FINMA). La
+stessa procede conformemente alle norme di leggi speciali.
 
 4. Reclamo
 
 1 La decisione del giudice del fallimento può essere impugnata entro
 
-dieci giorni mediante reclamo secondo il CPC334. Le parti possono
+dell’Autorità
+federale di
+vigilanza sui
+mercati
+finanziari
+
+Art. 174331
+dieci giorni mediante reclamo secondo il CPC332. Le parti possono
 avvalersi di fatti nuovi, se questi si sono verificati anteriormente alla
 decisione di prima istanza.
 2 L’autorità
@@ -4440,24 +4448,17 @@ il creditore ha ritirato la domanda di fallimento.
 necessari provvedimenti cautelari a tutela dei creditori.
 
 329
-330
-331
-332
-333
-334
-
-64
 
 Introdotto dall’art. 12 della LF del 28 set. 1949 (RU 1950 I 57). Nuovo testo giusta il
 n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227; FF 1991 III 1).
-Introdotto dal n. II 1 della LF del 3 ott. 2003, in vigore dal 1° lug. 2004 (RU 2004 2767;
-FF 2002 7175).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-RS 952.0
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008,
+330 Introdotto dal n. II 1 della LF del 3 ott. 2003 (RU 2004 2767; FF 2002 7175). Nuovo testo
+giusta il n. 2 dell'all. alla LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+331 Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
 in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-RS 272
+332 RS 272
+
+64
 
 281.1
 
@@ -4478,7 +4479,7 @@ giudiziali
 
 2 Il giudice stabilisce tale momento nella sentenza.
 
-Art. 176335
+Art. 176333
 dei fallimenti, al registro di commercio e al registro fondiario:
 1.
 
@@ -4502,7 +4503,7 @@ i provvedimenti conservativi.
 
 2 Il fallimento è menzionato nel registro fondiario al più tardi due gior-
 
-ni dopo la relativa dichiarazione.336
+ni dopo la relativa dichiarazione.334
 
 II. Della esecuzione cambiaria
 Art. 177
@@ -4528,15 +4529,15 @@ notifica immediatamente al debitore un precetto esecutivo.
 
 le indicazioni della domanda d’esecuzione;
 
-2.337 l’ingiunzione di pagare al creditore, entro cinque giorni, il credito e le spese d’esecuzione;
+2.335 l’ingiunzione di pagare al creditore, entro cinque giorni, il credito e le spese d’esecuzione;
 
-335
+333
 
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
-336 Nuovo testo giusta il n. I della LF del 19 mar. 2004 (Menzione del fallimento nel registro
+334 Nuovo testo giusta il n. I della LF del 19 mar. 2004 (Menzione del fallimento nel registro
 fondiario), in vigore dal 1° gen. 2005 (RU 2004 4033; FF 2003 5655 5663).
-337 Nuovo testo giusta l’art. 15 n. 4 disp. fin. e trans. tit. XXIV–XXXIII CO, in vigore dal
+335 Nuovo testo giusta l’art. 15 n. 4 disp. fin. e trans. tit. XXIV–XXXIII CO, in vigore dal
 1° lug. 1937 (RU 53 189).
 
 65
@@ -4545,15 +4546,15 @@ fondiario), in vigore dal 1° gen. 2005 (RU 2004 4033; FF 2003 5655 5663).
 
 Esecuzione e fallimento
 
-3.338 l’avvertenza che il debitore può fare opposizione (art. 179) o
+3.336 l’avvertenza che il debitore può fare opposizione (art. 179) o
 ricorrere all’autorità di vigilanza per violazione delle disposizioni della presente legge (art. 17 e 20);
-4.339 l’indicazione che il creditore può domandare il fallimento, se il
+4.337 l’indicazione che il creditore può domandare il fallimento, se il
 debitore non ottempera al precetto esecutivo, benché non sia
 stata fatta opposizione o questa non sia stata ammessa
 (art. 188).
 3 Sono applicabili gli articoli 70 e 72.
 
-Art. 179340
+Art. 179338
 C. Opposizione
 1. Termini e
 forma
@@ -4578,11 +4579,11 @@ esemplare. Quando l’opposizione non abbia avuto luogo, se ne fa menzione.
 2 Detto esemplare dev’essere notificato al creditore istante subito dopo
 
 l’opposizione o, se non fu fatta, appena scaduto il termine della medesima.
-Art. 181341
+Art. 181339
 3. Trasmissione
 al giudice
 
-338
+336
 
 L’ufficio sottopone senza indugio l’opposizione al giudice del luogo
 dell’esecuzione. Il giudice cita le parti al contraddittorio e statuisce,
@@ -4590,11 +4591,11 @@ anche in loro assenza, entro dieci giorni dal ricevimento dell’opposizione.
 
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
+337 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+338 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
 339 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-340 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-341 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
 
 66
@@ -4621,15 +4622,15 @@ quando appaia verosimile la falsità del titolo allegata dal debitore;
 quando un’eccezione ammessa dal diritto cambiario sembri
 attendibile;
 
-4.342 quando sia opposta un’altra eccezione fondata sull’articolo
-1007 del CO343 ed essa sembri attendibile; in questo caso, tuttavia, il debitore deve depositare l’importo del credito in denaro o in valori oppure fornire una garanzia equivalente.
+4.340 quando sia opposta un’altra eccezione fondata sull’articolo
+1007 del CO341 ed essa sembri attendibile; in questo caso, tuttavia, il debitore deve depositare l’importo del credito in denaro o in valori oppure fornire una garanzia equivalente.
 Art. 183
 1 Ove il giudice rigetti l’opposizione, può ordinare provvedimenti con5. Rigetto
 dell’opposizione.
 servativi, segnatamente la formazione dell’inventario a sensi degli artiProvvedimenti
 conservativi
 coli 162 a 165.
-2 Egli può anche esigere, occorrendo, che il creditore presti cauzione.344
+2 Egli può anche esigere, occorrendo, che il creditore presti cauzione.342
 
 Art. 184
 6. Notificazione
@@ -4640,25 +4641,25 @@ deposito
 
 1 La decisione sull’ammissibilità dell’opposizione è immediatamente
 
-notificata alle parti.345
+notificata alle parti.343
 2 Ove
 
 l’opposizione sia stata ammessa soltanto contro deposito
 dell’ammontare contestato, il creditore è diffidato a promuovere entro
 dieci giorni l’azione di pagamento. Non ottemperando egli a tale diffida, il deposito viene restituito.
-Art. 185346
+Art. 185344
 
 7. Impugnazione
 
+340
+341
 342
 343
 344
 345
-346
-347
 
 La decisione sull’ammissibilità dell’opposizione può essere impugnata
-entro cinque giorni mediante reclamo secondo il CPC347.
+entro cinque giorni mediante reclamo secondo il CPC345.
 
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
@@ -4666,7 +4667,7 @@ RS 220
 Nuovo testo giusta l’art. 15 n. 6 disp. fin. e trans. tit. XXIV–XXXIII CO (RU 53 189).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in
+Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in
 vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 RS 272
 
@@ -4707,7 +4708,7 @@ tempo trascorso dal giorno in cui questa ebbe luogo a quello della
 decisione sulla sua ammissibilità, e, qualora sia stata ammessa, il
 tempo trascorso dal giorno in cui l’azione fu promossa a quello della
 sua giudiziale definizione.
-Art. 189348
+Art. 189346
 F. Decisione del
 giudice del
 fallimento
@@ -4731,7 +4732,7 @@ un creditore
 senza preventiva esecuzione:
 1.
 
-348
+346
 
 68
 
@@ -4766,15 +4767,15 @@ del debitore
 mento facendo nota al giudice la propria insolvenza.
 2 Se non sussistono possibilità di appuramento bonale dei debiti se-
 
-condo gli articoli 333 segg., il giudice dichiara il fallimento.349
-Art. 192350
+condo gli articoli 333 segg., il giudice dichiara il fallimento.347
+Art. 192348
 C. Società di
 capitali e società
 cooperative
 
 Il fallimento delle società anonime, società in accomandita per azioni,
-società a responsabilità limitata e società cooperative può essere dichiarato senza preventiva esecuzione nei casi previsti dal CO351 (art.
-725a, 764 cpv. 2, 817352, 903 CO).
+società a responsabilità limitata e società cooperative può essere dichiarato senza preventiva esecuzione nei casi previsti dal CO349 (art.
+725a, 764 cpv. 2, 817350, 903 CO).
 
 D. In caso di
 rinuncia
@@ -4783,11 +4784,11 @@ eredità oberata
 
 1 L’autorità competente informa il giudice qualora:
 
-Art. 193353
+Art. 193351
 1.
 
 tutti gli eredi abbiano espressamente rinunciato all’eredità o si
-debba presumere la rinuncia (art. 566 segg., 573 CC354);
+debba presumere la rinuncia (art. 566 segg., 573 CC352);
 
 2.
 
@@ -4800,12 +4801,12 @@ fallimento.
 
 creditore o da un erede.
 
+347
+348
 349
 350
 351
 352
-353
-354
 
 Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
 FF 1991 III 1).
@@ -4823,7 +4824,7 @@ RS 210
 
 Esecuzione e fallimento
 
-Art. 194355
+Art. 194353
 E. Procedura
 
 1 Gli articoli 169, 170 e 173a a 176 si applicano ai fallimenti dichiarati
@@ -4834,7 +4835,7 @@ fallimento giusta l’articolo 192.
 
 se il debitore non è soggetto all’esecuzione in via di fallimento.
 
-IV. Della revoca356 del fallimento
+IV. Della revoca354 del fallimento
 Art. 195
 A. In generale
 
@@ -4852,19 +4853,19 @@ con cui ritirano le loro insinuazioni; ovvero
 
 3.
 
-sia intervenuto un concordato.357
+sia intervenuto un concordato.355
 
 2 La rivocazione può essere pronunciata dalla scadenza dei termini per
 
 le insinuazioni fino alla chiusura del fallimento.
 3 La rivocazione del fallimento viene pubblicata.
 
-Art. 196358
+Art. 196356
 B. In caso di
 rinuncia
 all’eredità
 
-355
+353
 
 La liquidazione in via di fallimento di un’eredità a cui gli eredi hanno
 rinunciato è inoltre sospesa se, prima della chiusura della medesima,
@@ -4873,11 +4874,11 @@ garanzie per il pagamento dei debiti.
 
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
-356 Nuovo termine giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+354 Nuovo termine giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1). Di detta mod. è tenuto conto in tutto il presente testo.
-357 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+355 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
-358 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+356 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
 
 70
@@ -4907,7 +4908,7 @@ Art. 198
 in pegno
 
 I beni su cui gravano diritti di pegno sono compresi nella massa, salvo
-il diritto preferenziale359 dei creditori pignoratizi.
+il diritto preferenziale357 dei creditori pignoratizi.
 Art. 199
 
 3. Beni pignorati
@@ -4920,7 +4921,7 @@ al momento della dichiarazione di fallimento e gli oggetti sequestrati.
 
 111) sono scaduti, le somme già ricavate dal pignoramento di denaro,
 di crediti e di salari, nonché dalla realizzazione di beni, sono ripartite a
-norma degli articoli 144 a 150; l’eventuale eccedenza spetta alla massa.360
+norma degli articoli 144 a 150; l’eventuale eccedenza spetta alla massa.358
 Art. 200
 4. Valori oggetto
 di azione
@@ -4945,11 +4946,11 @@ Ove il fallito abbia venduto cose altrui e al tempo della dichiarazione
 di fallimento non ne abbia ancora riscosso il prezzo, il proprietario
 precedente, rimborsando la massa di quanto ha diritto d’esigere sulle
 
-359
+357
 
 Nuovo termine giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1). Di detta mod. è tenuto conto in tutto il presente testo.
-360 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+358 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
 
 71
@@ -5004,11 +5005,11 @@ massa.
 2 Chi però ha pagato prima della pubblicazione del fallimento rimane
 
 liberato se non conosceva ancora la dichiarazione del medesimo.
-Art. 206361
+Art. 206359
 D. Esecuzioni
 contro il fallito
 
-361
+359
 
 72
 
@@ -5032,7 +5033,7 @@ o di realizzazione del pegno.
 
 dichiarazione di un altro fallimento facendo nota la propria insolvenza
 (art. 191).
-Art. 207362
+Art. 207360
 E. Sospensione
 delle cause civili
 e dei
@@ -5065,16 +5066,16 @@ dei debiti
 1 La dichiarazione di fallimento rende esigibili rimpetto alla massa
 
 tutti i debiti del fallito eccettuati quelli che sono effettivamente garantiti da pegno sui suoi fondi. Il creditore può far valere col suo credito
-gli interessi fino al giorno della dichiarazione e le spese di esecuzione.363
+gli interessi fino al giorno della dichiarazione e le spese di esecuzione.361
 2 Dai crediti infruttiferi non ancora scaduti si deduce lo sconto del cin-
 
 que per cento.
 
-362
+360
 
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
-363 Nuovo testo giusta l’art. 58 tit. fin. CC, in vigore dal 1° gen. 1912 (RU 24 233 tit. fin.
+361 Nuovo testo giusta l’art. 58 tit. fin. CC, in vigore dal 1° gen. 1912 (RU 24 233 tit. fin.
 art. 60).
 
 73
@@ -5083,7 +5084,7 @@ art. 60).
 
 Esecuzione e fallimento
 
-Art. 209364
+Art. 209362
 B. Decorso
 degli interessi
 
@@ -5095,7 +5096,7 @@ crediti nei confronti del fallito.
 gli interessi dei crediti garantiti da pegno continuano a
 decorrere sino alla realizzazione, nella misura in cui il ricavo di questa
 sia superiore al debito, compresi gli interessi calcolati sino alla dichiarazione di fallimento.
-Art. 210365
+Art. 210363
 
 C. Crediti
 sottoposti a
@@ -5106,7 +5107,7 @@ condizione
 per l’intero ammontare; tuttavia il creditore non può percepire il riparto che gli spetta sulla massa sino a che non sia adempita la condizione.
 2 Per le pretese derivanti da rendite vitalizie è applicabile l’articolo 518
 
-capoverso 3 del CO366.
+capoverso 3 del CO364.
 Art. 211
 D. Conversione
 in crediti
@@ -5119,19 +5120,19 @@ danaro si risolvono in crediti pecuniari di valore corrispondente.
 
 in luogo del debitore i crediti risultanti da contratti bilaterali non
 ancora eseguiti o eseguiti solo in parte al momento della dichiarazione
-di fallimento. Il cocontraente può pretendere garanzia per l’adempimento.367
+di fallimento. Il cocontraente può pretendere garanzia per l’adempimento.365
 2bis Il diritto dell’amministrazione del fallimento previsto dal capoverso 2 è tuttavia escluso in caso di obbligazioni a tempo determinato
-(art. 108 n. 3 CO368), come pure in caso di operazioni finanziarie a
+(art. 108 n. 3 CO366), come pure in caso di operazioni finanziarie a
 termine, swaps e opzioni, qualora il valore delle prestazioni contrattuali il giorno della dichiarazione di fallimento sia determinabile in base
 al prezzo di mercato o al corso di borsa. L’amministrazione del fallimento e il cocontraente hanno entrambi il diritto di far valere la differenza tra il valore convenuto delle prestazioni contrattuali e il valore di
-mercato al momento della dichiarazione di fallimento.369
+mercato al momento della dichiarazione di fallimento.367
 
+362
+363
 364
 365
 366
 367
-368
-369
 
 74
 
@@ -5153,7 +5154,7 @@ Legge federale
 3 Sono salve le disposizioni di altre leggi federali sullo scioglimento di
 
 contratti in caso di fallimento, come pure le disposizioni sulla riserva
-di proprietà (art. 715 e 716 CC370).371
+di proprietà (art. 715 e 716 CC368).369
 Art. 212
 E. Diritto di
 recesso del
@@ -5171,9 +5172,9 @@ Art. 213
 di lui.
 2 La compensazione non ha luogo:
 
-1.372 quando un debitore del fallito diventi creditore di lui soltanto
+1.370 quando un debitore del fallito diventi creditore di lui soltanto
 dopo la dichiarazione di fallimento, sempreché non abbia adempito un’obbligazione sorta precedentemente o abbia riscattato una cosa data in pegno per un debito del fallito e gli competa su questa cosa la proprietà o un diritto reale limitato (art.
-110 n. 1 CO373);
+110 n. 1 CO371);
 2.
 
 quando un creditore del fallito diventi debitore di lui o della
@@ -5181,25 +5182,25 @@ massa soltanto dopo la dichiarazione di fallimento;
 
 3.
 
-…374
+…372
 
 3 La compensazione con crediti derivanti da titoli al portatore può aver
 
 luogo se e nella misura in cui il creditore fornisce la prova che ha
-acquistato i titoli in buona fede prima dell’apertura del fallimento.375
+acquistato i titoli in buona fede prima dell’apertura del fallimento.373
 4 In caso di fallimento di una società in accomandita, di una società
 
 anonima, di una società in accomandita per azioni, di una società a
 responsabilità limitata o di una società cooperativa, non si possono
-compensare le quote non versate del capitale accomandato o del capitale sociale, né gli arretrati dei contributi statutari di una società cooperativa.376
+compensare le quote non versate del capitale accomandato o del capitale sociale, né gli arretrati dei contributi statutari di una società cooperativa.374
 
+368
+369
 370
 371
 372
 373
 374
-375
-376
 
 RS 210
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
@@ -5235,9 +5236,9 @@ possono far valere nel fallimento.
 2 La massa è surrogata nei diritti del creditore verso il debitore princi-
 
 pale e i coobbligati fino a concorrenza della somma che ha pagato
-(art. 507 CO377). Tuttavia, se viene dichiarato il fallimento anche del
+(art. 507 CO375). Tuttavia, se viene dichiarato il fallimento anche del
 debitore principale o di un coobbligato, si applicano gli articoli 216 e
-217.378
+217.376
 Art. 216
 2. Fallimento
 contemporaneo
@@ -5271,8 +5272,8 @@ al coobbligato.
 soddisfacimento. Sull’eccedenza il coobbligato avente diritto di regresso ottiene la somma che otterrebbe facendo valere direttamente
 tale diritto. Il residuo rimane alla massa.
 
-377
-378
+375
+376
 
 76
 
@@ -5305,7 +5306,7 @@ valere nel fallimento del socio i loro crediti per l’intiero ammontare e
 la massa è surrogata nei diritti menzionati all’articolo 215.
 3 I capoversi 1 e 2 si applicano per analogia ai soci illimitatamente
 
-responsabili di una società in accomandita.379
+responsabili di una società in accomandita.377
 Art. 219
 H. Ordine dei
 creditori
@@ -5319,29 +5320,29 @@ ricavate s’impiegano, in proporzione del loro ammontare, pel pagamento di quel
 3 Il grado dei crediti garantiti da pegno e l’estensione della garanzia
 
 agli interessi ed accessori sono regolati dalle disposizioni sul pegno
-immobiliare.380
+immobiliare.378
 4 I crediti non garantiti da pegno, come pure le quote non soddisfatte di
 
 quelli garantiti, sono collocati nell’ordine seguente sull’intera massa
 residuale del fallimento:
 Prima classe
-a.381 I crediti dei lavoratori derivanti dal rapporto di lavoro, sorti o
+a.379 I crediti dei lavoratori derivanti dal rapporto di lavoro, sorti o
 divenuti esigibili nei sei mesi precedenti la dichiarazione di
 fallimento o successivamente, sino all’importo annuo massimo
 del guadagno assicurato secondo l’assicurazione obbligatoria
 contro gli infortuni.
-abis.382 I crediti dei lavoratori per la cauzione fornita al datore di
+abis.380 I crediti dei lavoratori per la cauzione fornita al datore di
 lavoro.
-379
+377
 
 Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
 FF 1991 III 1).
-380 Nuovo testo giusta l’art. 58 tit. fin. CC, in vigore dal 1° gen. 1912 (RU 24 233 tit. fin.
+378 Nuovo testo giusta l’art. 58 tit. fin. CC, in vigore dal 1° gen. 1912 (RU 24 233 tit. fin.
 art. 60).
-381 Nuovo testo giusta il n. I della LF del 18 giu. 2010, in vigore dal 1° dic. 2010 (RU 2010
+379 Nuovo testo giusta il n. I della LF del 18 giu. 2010, in vigore dal 1° dic. 2010 (RU 2010
 4921; FF 2009 6941 6951). Vedi anche la disp. trans. di detta mod. alla fine del presente
 testo.
-382 Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 1° dic. 2010 (RU 2010 4921;
+380 Introdotto dal n. I della LF del 18 giu. 2010, in vigore dal 1° dic. 2010 (RU 2010 4921;
 FF 2009 6941 6951). Vedi anche la disp. trans. di detta mod. alla fine del presente testo.
 
 77
@@ -5350,20 +5351,20 @@ FF 2009 6941 6951). Vedi anche la disp. trans. di detta mod. alla fine del prese
 
 Esecuzione e fallimento
 
-ater.383 I crediti dei lavoratori derivanti da un piano sociale, sorti o
+ater.381 I crediti dei lavoratori derivanti da un piano sociale, sorti o
 divenuti esigibili nei sei mesi precedenti la dichiarazione di
 fallimento o successivamente.
 b.
 
 I crediti degli assicurati secondo la legge federale del 20 marzo
-1981384 sull’assicurazione infortuni, come pure quelli derivanti
+1981382 sull’assicurazione infortuni, come pure quelli derivanti
 dalla previdenza professionale non obbligatoria e i crediti degli
 istituti di previdenza del personale nei confronti dei datori di
 lavoro affiliati.
 
-c.385 I crediti pecuniari per contributi di mantenimento e d’assistenza in virtù del diritto di famiglia, come pure quelli per contributi di mantenimento secondo la legge del 18 giugno
-2004386 sull’unione domestica registrata, sorti nei sei mesi precedenti la dichiarazione di fallimento.
-Seconda classe387
+c.383 I crediti pecuniari per contributi di mantenimento e d’assistenza in virtù del diritto di famiglia, come pure quelli per contributi di mantenimento secondo la legge del 18 giugno
+2004384 sull’unione domestica registrata, sorti nei sei mesi precedenti la dichiarazione di fallimento.
+Seconda classe385
 a.
 
 I crediti di persone il cui patrimonio era affidato al fallito in
@@ -5372,6 +5373,8 @@ qualità, sia divenuto debitore verso le medesime.
 Questo privilegio vale soltanto quando il fallimento sia stato
 dichiarato durante l’autorità parentale o entro l’anno dalla cessazione della stessa.
 
+381
+382
 383
 384
 385
@@ -5379,19 +5382,17 @@ dichiarato durante l’autorità parentale o entro l’anno dalla cessazione del
 387
 388
 389
-390
-391
 
 78
 
 b.
 
 I crediti di contributi conformemente alla legge federale del
-20 dicembre 1946388 sull’assicurazione per la vecchiaia e per i
-superstiti, alla legge federale del 19 giugno 1959389 sull’assicurazione per l’invalidità, alla legge federale del 20 marzo
+20 dicembre 1946386 sull’assicurazione per la vecchiaia e per i
+superstiti, alla legge federale del 19 giugno 1959387 sull’assicurazione per l’invalidità, alla legge federale del 20 marzo
 1981 sull’assicurazione contro gli infortuni, alla legge federale
-del 25 settembre 1952390 sulle indennità di perdita di guadagno
-in caso di servizio militare, servizio civile o servizio di protezione civile e alla legge federale del 25 giugno 1982391
+del 25 settembre 1952388 sulle indennità di perdita di guadagno
+in caso di servizio militare, servizio civile o servizio di protezione civile e alla legge federale del 25 giugno 1982389
 sull’assicurazione obbligatoria contro la disoccupazione e
 l’indennità per insolvenza.
 
@@ -5422,12 +5423,14 @@ d.
 
 I contributi alla Cassa unica per gli assegni familiari.
 
-e.392 I
+e.390 I
 
 crediti fiscali conformemente alla legge federale del
-12 giugno 2009393 concernente l’imposta sul valore aggiunto,
+12 giugno 2009391 concernente l’imposta sul valore aggiunto,
 ad eccezione dei crediti fondati su prestazioni effettuate in virtù di una legge o su ordine di un’autorità.
 
+f.392 I depositi di cui all’articolo 37a della legge dell’8 novembre
+1934393 sulle banche.
 Terza classe
 Tutti gli altri crediti.394
 5 Non si computano nei termini stabiliti per la prima e seconda classe:
@@ -5461,34 +5464,25 @@ diritto.
 
 dopo soddisfatti quelli della classe precedente.
 
-Titolo settimo: Della liquidazione del fallimento
-I. Della determinazione dell’attivo e della definizione
-della procedura397
-Art. 221
-A. Formazione
-dell’inventario
-
+390
+391
 392
 393
 394
 395
 396
-397
-
-1 Appena l’ufficio dei fallimenti abbia ricevuto comunicazione della
-
-dichiarazione di fallimento, procede alla formazione dell’inventario
 
 Introdotta dall’art. 111 n. 1 della LF del 12 giu. 2009 sull’IVA, in vigore dal 1° gen. 2010
 (RU 2009 5203; FF 2008 6033).
 RS 641.20
+Introdotta dal n. 2 dell'all. alla LF del 18 mar. 2011 (Garanzia dei depositi), in vigore dal
+1° set. 2011 (RU 2011 3919; FF 2010 3513).
+RS 952.0
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
 RS 220
 Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
 FF 1991 III 1).
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
 
 79
 
@@ -5496,6 +5490,16 @@ Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 199
 
 Esecuzione e fallimento
 
+Titolo settimo: Della liquidazione del fallimento
+I. Della determinazione dell’attivo e della definizione
+della procedura397
+Art. 221
+A. Formazione
+dell’inventario
+
+1 Appena l’ufficio dei fallimenti abbia ricevuto comunicazione della
+
+dichiarazione di fallimento, procede alla formazione dell’inventario
 dei beni appartenenti alla massa e prende i provvedimenti opportuni
 per la loro conservazione.
 2 …398
@@ -5529,11 +5533,33 @@ Art. 223
 C. Misure
 cautelari
 
+397
+398
+399
+400
+401
+
+80
+
 1 L’ufficio dei fallimenti fa chiudere immediatamente, con apposizione
 
 di sigilli, i magazzini, i depositi di merci, le officine, le botteghe ecc.,
 quando non possano essere amministrati con sufficiente vigilanza fino
 alla prima assemblea401 dei creditori.
+
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+Abrogato dal n. I della LF del 16 dic. 1994 (RU 1995 1227; FF 1991 III 1).
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+RS 311.0
+Nuovo termine giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1). Di detta mod. è tenuto conto in tutto il presente testo.
+
+281.1
+
+Legge federale
+
 2 Esso prende in custodia il danaro contante, le carte-valori, i libri di
 
 commercio e di famiglia e le altre carte di qualche importanza.
@@ -5542,22 +5568,6 @@ commercio e di famiglia e le altre carte di qualche importanza.
 sigillo; i sigilli si possono apporre di nuovo anche dopo la registrazione nell’inventario, se l’ufficio lo reputa necessario.
 4 L’ufficio provvede alla custodia degli oggetti che si trovano fuori dei
 locali utilizzati dal fallito.
-
-398
-399
-
-Abrogato dal n. I della LF del 16 dic. 1994 (RU 1995 1227; FF 1991 III 1).
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-400 RS 311.0
-401 Nuovo termine giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1). Di detta mod. è tenuto conto in tutto il presente testo.
-
-80
-
-281.1
-
-Legge federale
 
 Art. 224
 D. Beni
@@ -5605,13 +5615,6 @@ fallito
 di pena (art. 323 n. 5 CP403), a rimanere a disposizione dell’amministrazione, a meno che ne venga dispensato espressamente. Se necessario, egli è tradotto sul luogo dall’autorità di polizia. L’amministrazione
 del fallimento gli ricorda esplicitamente il suo obbligo come pure le
 conseguenze penali dell’inosservanza.404
-2 L’amministrazione del fallimento può assegnargli un equo soccorso,
-
-specialmente quando lo obblighi a stare a sua disposizione.
-3 L’amministrazione del fallimento determina a quali condizioni e fino
-
-a quando il fallito e la sua famiglia possono rimanere nell’abitazione,
-sempreché questa faccia parte della massa.405
 
 402
 
@@ -5620,8 +5623,6 @@ Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 199
 403 RS 311.0
 404 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
-405 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
 
 81
 
@@ -5629,6 +5630,13 @@ Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 199
 
 Esecuzione e fallimento
 
+2 L’amministrazione del fallimento può assegnargli un equo soccorso,
+
+specialmente quando lo obblighi a stare a sua disposizione.
+3 L’amministrazione del fallimento determina a quali condizioni e fino
+
+a quando il fallito e la sua famiglia possono rimanere nell’abitazione,
+sempreché questa faccia parte della massa.405
 Art. 230
 I. Sospensione
 della procedura
@@ -5674,15 +5682,7 @@ loro inattività, da terzi interessati.
 2 Se la massa di una persona giuridica in fallimento comprende valori
 
 gravati da diritti di pegno e la procedura di fallimento è stata sospesa
-per mancanza di attivi, ogni creditore pignoratizio può nondimeno
-pretendere dall’ufficio dei fallimenti la realizzazione del proprio
-pegno. L’ufficio impartisce un termine.
-3 In mancanza di una cessione ai sensi del capoverso 1 e se nessun
-
-creditore domanda la realizzazione del proprio pegno entro il termine
-stabilito dall’ufficio, gli attivi, previo prelevamento delle spese, sono
-devoluti allo Stato con gli oneri che li gravano ma senza le obbli-
-
+405
 406
 407
 408
@@ -5691,6 +5691,8 @@ devoluti allo Stato con gli oneri che li gravano ma senza le obbli-
 
 82
 
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
@@ -5705,7 +5707,14 @@ FF 1991 III 1).
 
 Legge federale
 
-gazioni personali, sempreché l’autorità cantonale competente non
+per mancanza di attivi, ogni creditore pignoratizio può nondimeno
+pretendere dall’ufficio dei fallimenti la realizzazione del proprio
+pegno. L’ufficio impartisce un termine.
+3 In mancanza di una cessione ai sensi del capoverso 1 e se nessun
+
+creditore domanda la realizzazione del proprio pegno entro il termine
+stabilito dall’ufficio, gli attivi, previo prelevamento delle spese, sono
+devoluti allo Stato con gli oneri che li gravano ma senza le obbligazioni personali, sempreché l’autorità cantonale competente non
 rifiuti la devoluzione.
 4 Se l’autorità cantonale competente rifiuta la devoluzione, l’ufficio dei
 
@@ -5750,15 +5759,6 @@ osserva le disposizioni degli articoli 256 capoversi 2 a 4 e tiene
 conto con il maggior riguardo possibile degli interessi dei creditori. I fondi possono essere realizzati soltanto dopo che sia
 stato allestito l’elenco degli oneri.
 
-3.
-
-L’ufficio dei fallimenti designa i beni necessari nell’inventario
-e lo deposita insieme con la graduatoria.
-
-4.
-
-Non è necessario depositare lo stato di ripartizione.
-
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
 
@@ -5767,6 +5767,15 @@ Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 199
 281.1
 
 Esecuzione e fallimento
+
+3.
+
+L’ufficio dei fallimenti designa i beni necessari nell’inventario
+e lo deposita insieme con la graduatoria.
+
+4.
+
+Non è necessario depositare lo stato di ripartizione.
 
 II. Della grida e della convocazione dei creditori412
 Art. 232
@@ -5796,9 +5805,6 @@ l’avvertenza circa le conseguenze penali dell’omissione
 5.418 la convocazione della prima assemblea dei creditori, che deve
 aver luogo al più tardi entro venti giorni dalla pubblicazione e
 alla quale possono intervenire anche i condebitori e i fideiussori del fallito, come pure gli obbligati in via di regresso;
-6.419 l’avvertenza che per gli interessati residenti all’estero l’ufficio
-dei fallimenti vale quale luogo per la notificazione, fintanto
-che non ne venga designato un altro in Svizzera.
 412
 413
 414
@@ -5806,7 +5812,6 @@ che non ne venga designato un altro in Svizzera.
 416
 417
 418
-419
 
 84
 
@@ -5822,13 +5827,14 @@ Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 199
 (RU 1995 1227; FF 1991 III 1).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
-Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
-FF 1991 III 1).
 
 281.1
 
 Legge federale
 
+6.419 l’avvertenza che per gli interessati residenti all’estero l’ufficio
+dei fallimenti vale quale luogo per la notificazione, fintanto
+che non ne venga designato un altro in Svizzera.
 Art. 233
 B. Avviso speciale ai creditori
 
@@ -5866,21 +5872,14 @@ presenti o rappresentati raggiunga almeno il quarto dei creditori conosciuti. Ov
 
 parità di voti, prevale quello del presidente. La presidenza decide sulle
 contestazioni relative al computo dei voti.421
-Art. 236422
-2. Mancanza di
-quorum
 
-Se l’assemblea non può essere costituita, l’ufficio dei fallimenti lo
-constata. Esso informa i creditori presenti sullo stato della massa e
-amministra la stessa sino alla seconda assemblea dei creditori.
+419
 
-420
-
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
+FF 1991 III 1).
+420 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
 421 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-422 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
 
 85
@@ -5889,7 +5888,15 @@ Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 199
 
 Esecuzione e fallimento
 
+Art. 236422
+2. Mancanza di
+quorum
+
+Se l’assemblea non può essere costituita, l’ufficio dei fallimenti lo
+constata. Esso informa i creditori presenti sullo stato della massa e
+amministra la stessa sino alla seconda assemblea dei creditori.
 Art. 237
+
 3. Competenze
 a. Designazione
 dell’amministrazione e di una
@@ -5944,34 +5951,34 @@ pendenti e le vendite a trattative private.
 2 Se il fallito propone un concordato, l’assemblea può sospendere la
 
 liquidazione.424
-Art. 239
+
+422
+
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+423 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+424 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+
+86
+
+Legge federale
+
+281.1
+
 4. Impugnazione
 delle
 deliberazioni
 
 1 Le deliberazioni dell’assemblea possono essere deferite, entro cinque
 
+Art. 239
 giorni, all’autorità di vigilanza.425
 2 L’autorità di vigilanza decide a breve termine, udito l’ufficio dei fal-
 
 limenti e, se lo giudichi opportuno, il ricorrente ed i creditori che ne
 facciano istanza.
-
-423
-
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-424 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-425 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-
-86
-
-281.1
-
-Legge federale
-
 Art. 240
 B. Amministrazione del
 fallimento
@@ -6017,19 +6024,14 @@ della massa; occorrendo, in via di esecuzione.
 
 esposti a rapido deprezzamento, che richiedono una manutenzione
 costosa o la cui conservazione comporta spese eccessive. Essa può
-inoltre ordinare la realizzazione immediata di cartevalori e altri oggetti
-che hanno un prezzo di borsa o di mercato.428
-3 Gli altri beni della massa sono realizzati soltanto dopo la seconda
 
-assemblea dei creditori.
-
-426
+425
 
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
-427 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+426 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
-428 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+427 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
 
 87
@@ -6037,6 +6039,12 @@ Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 199
 281.1
 
 Esecuzione e fallimento
+
+inoltre ordinare la realizzazione immediata di cartevalori e altri oggetti
+che hanno un prezzo di borsa o di mercato.428
+3 Gli altri beni della massa sono realizzati soltanto dopo la seconda
+
+assemblea dei creditori.
 
 IV. Della verificazione dei crediti e della graduazione
 dei creditori
@@ -6079,6 +6087,21 @@ del fallimento sottopone alla sua approvazione la graduatoria e
 l’elenco degli oneri; la delegazione può modificarli entro dieci giorni.
 4 L’autorità di vigilanza può, all’occorrenza, prorogare questi termini.
 
+428
+
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+429 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+430 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+
+88
+
+281.1
+
+Legge federale
+
 Art. 248
 2. Crediti
 rigettati
@@ -6093,22 +6116,7 @@ avviso speciale
 1 La graduatoria viene depositata per l’ispezione presso l’ufficio.
 
 Art. 249
-
-429
-
 2 L’amministrazione ne avverte con pubblico avviso i creditori.
-
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-430 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-
-88
-
-281.1
-
-Legge federale
-
 3 Coloro i cui crediti furono in tutto o in parte rigettati o non furono
 
 collocati nel grado domandato ricevono speciale avviso del deposito e
@@ -6149,6 +6157,19 @@ della sua insinuazione.
 tardiva, modifica la graduatoria e pubblica le modificazioni.
 5 È applicabile l’articolo 250.
 
+431
+
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+432 Abrogato dal n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, con effetto
+dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+
+89
+
+281.1
+
+Esecuzione e fallimento
+
 V. Della liquidazione della massa
 Art. 252
 A. Seconda
@@ -6159,20 +6180,6 @@ creditori
 1 Dopo aver depositato la graduatoria, l’amministrazione del fallimen-
 
 to convoca ad una seconda assemblea i creditori i cui crediti non sono
-
-431
-
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-432 Abrogato dal n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, con effetto
-dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-
-89
-
-281.1
-
-Esecuzione e fallimento
-
 stati rigettati definitivamente. L’avviso di convocazione deve essere
 inviato almeno venti giorni prima dell’assemblea.433
 2 Qualora in quest’assemblea si debba deliberare su un concordato,
@@ -6202,43 +6209,36 @@ B. Ulteriori
 assemblee dei
 creditori
 
+433
+
 Ulteriori assemblee dei creditori sono convocate, qualora un quarto dei
 creditori o la delegazione dei creditori ne faccia domanda, oppure
 l’amministrazione del fallimento lo reputi necessario.
-Art. 255a437
 
-C. Deliberazioni
-per mezzo di
-circolare
-
-433
-434
-435
-436
-437
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+434 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+435 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+436 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
 
 90
-
-1 Nei casi urgenti o se non è stato possibile costituire una delle assem-
-
-blee dei creditori, l’amministrazione può sottoporre proposte ai creditori per mezzo di circolare. Una proposta è accettata quando la maggioranza dei creditori la approva, esplicitamente o tacitamente, entro il
-termine impartito.
-
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
-FF 1991 III 1).
 
 281.1
 
 Legge federale
 
+Art. 255a437
+C. Deliberazioni
+per mezzo di
+circolare
+
+1 Nei casi urgenti o se non è stato possibile costituire una delle assem-
+
+blee dei creditori, l’amministrazione può sottoporre proposte ai creditori per mezzo di circolare. Una proposta è accettata quando la maggioranza dei creditori la approva, esplicitamente o tacitamente, entro il
+termine impartito.
 2 Se non si conoscono tutti i creditori, l’amministrazione può inoltre
 
 pubblicare le sue proposte.
@@ -6281,21 +6281,17 @@ Art. 258440
 1 Dopo tre chiamate, gli oggetti da realizzare sono aggiudicati al mag-
 
 gior offerente.
-2 In caso di realizzazione di un fondo sono applicabili le disposizioni
 
-dell’articolo 142 capoversi 1 e 3. I creditori possono inoltre stabilire un
-prezzo d’aggiudicazione minimo per il primo incanto.441
-
-438
+437
 
 Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
+FF 1991 III 1).
+438 Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
 FF 1991 III 1).
 439 Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
 FF 1991 III 1).
 440 Nuovo testo giusta l’art. 16 della LF del 28 set. 1949, in vigore dal 1° feb. 1950
 (RU 1950 I 57).
-441 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
 
 91
 
@@ -6303,6 +6299,10 @@ FF 1991 III 1).
 
 Esecuzione e fallimento
 
+2 In caso di realizzazione di un fondo sono applicabili le disposizioni
+
+dell’articolo 142 capoversi 1 e 3. I creditori possono inoltre stabilire un
+prezzo d’aggiudicazione minimo per il primo incanto.441
 Art. 259442
 3. Condizioni
 dell’incanto
@@ -6347,21 +6347,12 @@ dell’inventario.
 
 soltanto le spese d’inventario, di amministrazione e di realizzazione
 del pegno.
-Art. 263
-C. Deposito
-dello stato di
-ripartizione e del
-conto finale
 
-1 Lo stato di ripartizione ed il conto finale sono depositati per dieci
-
-giorni presso l’ufficio dei fallimenti.
-2 Il deposito è notificato a ciascun creditore insieme ad un estratto
-
-riguardante il suo riparto.
-442
+441
 
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+442 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
 443 Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
 FF 1991 III 1).
@@ -6370,10 +6361,22 @@ FF 1991 III 1).
 
 92
 
-281.1
-
 Legge federale
 
+281.1
+
+C. Deposito
+dello stato di
+ripartizione e del
+conto finale
+
+1 Lo stato di ripartizione ed il conto finale sono depositati per dieci
+
+Art. 263
+giorni presso l’ufficio dei fallimenti.
+2 Il deposito è notificato a ciascun creditore insieme ad un estratto
+
+riguardante il suo riparto.
 Art. 264
 D. Ripartizione
 
@@ -6411,14 +6414,7 @@ a miglior fortuna
 
 ritornato a miglior fortuna, l’ufficio d’esecuzione trasmette l’opposizione al giudice del luogo dell’esecuzione. Questi statuisce dopo aver
 sentito le parti; contro la decisione non è dato alcun mezzo di impugnazione.448
-2 Il giudice ammette l’opposizione se il debitore espone la sua situazione economica e patrimoniale e rende verosimile di non essere ritornato a miglior fortuna.
-3 Se il giudice non ammette l’opposizione, esso determina in quale
 
-misura il debitore è ritornato a miglior fortuna (art. 265 cpv. 2). Il
-giudice può dichiarare pignorabili i beni appartenenti a terzi ma di cui
-il debitore dispone economicamente, qualora il diritto del terzo si fondi
-su una atto compiuto dal debitore nell’intenzione riconoscibile per il
-terzo di impedire il ritorno a miglior fortuna.
 445
 
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
@@ -6426,7 +6422,7 @@ Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 199
 446 Abrogato dal n. I della LF del 16 dic. 1994 (RU 1995 1227; FF 1991 III 1).
 447 Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
 FF 1991 III 1).
-448 Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in
+448 Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in
 vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 93
@@ -6435,6 +6431,14 @@ vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 Esecuzione e fallimento
 
+2 Il giudice ammette l’opposizione se il debitore espone la sua situazione economica e patrimoniale e rende verosimile di non essere ritornato a miglior fortuna.
+3 Se il giudice non ammette l’opposizione, esso determina in quale
+
+misura il debitore è ritornato a miglior fortuna (art. 265 cpv. 2). Il
+giudice può dichiarare pignorabili i beni appartenenti a terzi ma di cui
+il debitore dispone economicamente, qualora il diritto del terzo si fondi
+su una atto compiuto dal debitore nell’intenzione riconoscibile per il
+terzo di impedire il ritorno a miglior fortuna.
 4 Il debitore e il creditore possono promuovere l’azione di contesta-
 
 zione o accertamento del ritorno a miglior fortuna davanti al giudice
@@ -6479,22 +6483,9 @@ finale al giudice del fallimento.
 2 Quando il giudice ritenga esaurita la procedura di fallimento, ne pro-
 
 nuncia la chiusura.
-3 Ove abbia a fare osservazioni sulla gestione dell’amministrazione, ne
-
-informa l’autorità di vigilanza.
-4 L’ufficio pubblica la chiusura del fallimento.
-
-Art. 269
-B. Beni scoperti
-successivamente
-
 449
 
-1 Se, chiuso il fallimento, si scoprono beni che sarebbero spettati alla
-
-massa, ma non vi furono compresi, l’ufficio ne prende possesso e li
-
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in
+Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in
 vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 450 Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
 FF 1991 III 1).
@@ -6507,6 +6498,18 @@ FF 1991 III 1).
 
 Legge federale
 
+3 Ove abbia a fare osservazioni sulla gestione dell’amministrazione, ne
+
+informa l’autorità di vigilanza.
+4 L’ufficio pubblica la chiusura del fallimento.
+
+Art. 269
+B. Beni scoperti
+successivamente
+
+1 Se, chiuso il fallimento, si scoprono beni che sarebbero spettati alla
+
+massa, ma non vi furono compresi, l’ufficio ne prende possesso e li
 realizza senz’altra formalità, distribuendo la somma ricavatane fra i
 creditori perdenti, secondo il grado rispettivo.
 2 L’ufficio
@@ -6556,11 +6559,6 @@ si prepari a prendere la fuga;
 quando il debitore sia di passaggio o appartenga al ceto delle
 persone che frequentano le fiere ed i mercati e si tratti di crediti per loro natura immediatamente esigibili;
 
-4.455 quando il debitore non dimori in Svizzera, se non vi è altra
-causa di sequestro, ma il credito abbia un legame sufficiente
-con la Svizzera o si fondi su un riconoscimento di debito ai
-sensi dell’articolo 82 capoverso 1;
-
 452
 
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
@@ -6569,8 +6567,6 @@ Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 199
 (RU 1995 1227; FF 1991 III 1).
 454 Nuovo testo giusta l’art. 3 n. 2 del DF (Convenzione di Lugano) dell’11 dic. 2009, in
 vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-455 Nuovo testo giusta l’art. 3 n. 2 del DF dell’11 dic. 2009 (approvazione ed esecuzione
-della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
 
 95
 
@@ -6578,6 +6574,10 @@ della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435)
 
 Esecuzione e fallimento
 
+4.455 quando il debitore non dimori in Svizzera, se non vi è altra
+causa di sequestro, ma il credito abbia un legame sufficiente
+con la Svizzera o si fondi su un riconoscimento di debito ai
+sensi dell’articolo 82 capoverso 1;
 5.456 quando al creditore sia stato rilasciato nei confronti del debitore un attestato provvisorio o definitivo di carenza di beni;
 6.457 quando il creditore possieda nei confronti del debitore un titolo
 definitivo di rigetto dell’opposizione.
@@ -6612,27 +6612,19 @@ di beni appartenenti al debitore.
 2 Se il creditore dimora all’estero e non ha eletto domicilio in Svizzera,
 
 lo si ritiene domiciliato presso l’ufficio d’esecuzione.
-Art. 273462
-C. Responsabilità per sequestro
-infondato
 
-1 Il creditore è responsabile sia nei confronti del debitore, sia di terzi,
-
-dei danni cagionati con un sequestro infondato. Il giudice può obbligarlo a prestare garanzia.
-2 L’azione di risarcimento può essere promossa anche avanti al giudice
-
-del luogo del sequestro.
-
+455
 456
 457
 458
 459
 460
 461
-462
 
 96
 
+Nuovo testo giusta l’art. 3 n. 2 del DF dell’11 dic. 2009 (approvazione ed esecuzione
+della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
 Introdotto dall’art. 3 n. 2 del DF dell’11 dic. 2009 (approvazione ed esecuzione della
@@ -6644,13 +6636,21 @@ Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 199
 (RU 1995 1227; FF 1991 III 1).
 Nuovo testo giusta l’art. 3 n. 2 del DF dell’11 dic. 2009 (approvazione ed esecuzione
 della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-
-281.1
 
 Legge federale
 
+281.1
+
+C. Responsabilità per sequestro
+infondato
+
+1 Il creditore è responsabile sia nei confronti del debitore, sia di terzi,
+
+Art. 273462
+dei danni cagionati con un sequestro infondato. Il giudice può obbligarlo a prestare garanzia.
+2 L’azione di risarcimento può essere promossa anche avanti al giudice
+
+del luogo del sequestro.
 Art. 274
 D. Decreto di
 sequestro
@@ -6699,6 +6699,24 @@ all’ufficio.
 2 Questo comunica immediatamente copia del verbale al creditore e al
 
 debitore e informa i terzi i cui diritti sono toccati dal sequestro.465
+
+462
+
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+463 Nuovo testo giusta l’art. 3 n. 2 del DF dell’11 dic. 2009 (approvazione ed esecuzione
+della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+464 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+465 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+
+97
+
+281.1
+
+Esecuzione e fallimento
+
 Art. 277
 G. Garanzia
 prestata dal
@@ -6709,25 +6727,8 @@ presti garanzia che in caso di pignoramento o di fallimento presenterà
 gli identici oggetti o ne sostituirà altri di egual valore. La garanzia si
 presta mediante deposito, fideiussione solidale o un’altra garanzia
 equivalente.466
-
-463
-
-Nuovo testo giusta l’art. 3 n. 2 del DF dell’11 dic. 2009 (approvazione ed esecuzione
-della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-464 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-465 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-466 Nuovo testo del per. giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-
-97
-
-281.1
-
-Esecuzione e fallimento
-
 Art. 278467
+
 H. Opposizione
 al decreto di
 sequestro
@@ -6767,14 +6768,7 @@ dell’esemplare a lui destinato del precetto esecutivo. Se l’opposizione
 è stata rimossa, il termine decorre dal passaggio in giudicato della
 relativa decisione. L’esecuzione si prosegue in via di pignoramento o
 di fallimento, secondo la persona del debitore.471
-4 Se il creditore ha promosso l’azione di accertamento del suo credito
-
-senza preventiva esecuzione, deve promuovere l’esecuzione entro
-dieci giorni dalla notificazione della decisione.
-5 I termini previsti dal presente articolo rimangono sospesi:
-
-1.
-
+466
 467
 468
 469
@@ -6783,9 +6777,8 @@ dieci giorni dalla notificazione della decisione.
 
 98
 
-durante la procedura di opposizione e in caso di impugnazione
-della decisione sull’opposizione;
-
+Nuovo testo del per. giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
 Nuovo testo giusta l’art. 3 n. 2 del DF dell’11 dic. 2009 (approvazione ed esecuzione
 della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
 RS 272
@@ -6799,6 +6792,17 @@ della Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435)
 281.1
 
 Legge federale
+
+4 Se il creditore ha promosso l’azione di accertamento del suo credito
+
+senza preventiva esecuzione, deve promuovere l’esecuzione entro
+dieci giorni dalla notificazione della decisione.
+5 I termini previsti dal presente articolo rimangono sospesi:
+
+1.
+
+durante la procedura di opposizione e in caso di impugnazione
+della decisione sull’opposizione;
 
 2.
 
@@ -6834,6 +6838,21 @@ la domanda di pignoramento, questi partecipa di diritto al pignoramento in via p
 2 Egli preleva sulla somma ricavata le spese del sequestro.
 3 Il sequestro non produce altro diritto di prelazione.
 
+472
+473
+
+RS 0.275.12
+Introdotto dall’art. 3 n. 2 del DF dell’11 dic. 2009 (approvazione ed esecuzione della
+Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
+474 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+
+99
+
+281.1
+
+Esecuzione e fallimento
+
 Titolo nono:
 Disposizioni speciali relative a pigioni e affitti
 Art. 282475
@@ -6850,26 +6869,6 @@ suo diritto di ritenzione (art. 268 segg. e 299c del CO).476
 2 Quando siavi pericolo nel ritardo, si può chiedere l’assistenza della
 
 polizia o delle autorità comunali.
-472
-473
-
-RS 0.275.12
-Introdotto dall’art. 3 n. 2 del DF dell’11 dic. 2009 (approvazione ed esecuzione della
-Conv. di Lugano), in vigore dal 1° gen. 2011 (RU 2010 5601; FF 2009 1435).
-474 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-475 Abrogato dal n. II art. 3 della LF del 15 dic. 1989 che modifica il CO (locazione e affitto)
-(RU 1990 802 disp. fin. tit. VIII e VIIIbis; FF 1985 I 1202).
-476 Nuovo testo giusta il n. II art. 3 della LF del 15 dic. 1989 che modifica il CO (locazione
-e affitto), in vigore dal 1° lug. 1990 (RU 1990 802 disp. fin. tit. VIII e VIIIbis;
-FF 1985 I 1202).
-
-99
-
-281.1
-
-Esecuzione e fallimento
-
 3 L’ufficio fa l’inventario degli oggetti vincolati al diritto di ritenzione
 
 e fissa al locatore un termine per promuovere l’esecuzione in via di
@@ -6896,6 +6895,33 @@ rappresentante del trust.
 2 Il luogo dell’esecuzione è la sede del trust ai sensi dell’articolo 21
 
 capoverso 3 LDIP. Se il luogo designato dell’amministrazione non si
+
+475
+476
+
+477
+478
+
+479
+
+100
+
+Abrogato dal n. II art. 3 della LF del 15 dic. 1989 che modifica il CO (locazione e affitto)
+(RU 1990 802 disp. fin. tit. VIII e VIIIbis; FF 1985 I 1202).
+Nuovo testo giusta il n. II art. 3 della LF del 15 dic. 1989 che modifica il CO (locazione
+e affitto), in vigore dal 1° lug. 1990 (RU 1990 802 disp. fin. tit. VIII e VIIIbis;
+FF 1985 I 1202).
+Nuovo testo del per. giusta il n. II 17 dell’all. 1 al Codice di procedura civile del
+19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+Introdotto dall’art. 3 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero
+la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore
+dal 1° lug. 2007 (RU 2007 2849; FF 2006 517).
+RS 291
+
+281.1
+
+Legge federale
+
 trova in Svizzera, l’esecuzione del trust deve avvenire nel luogo in cui
 il trust è amministrato effettivamente.
 3 L’esecuzione si prosegue in via di fallimento. Il fallimento verte uni-
@@ -6905,24 +6931,9 @@ Art. 284b
 B. Fallimento di
 un trustee
 
-477
-
 In caso di fallimento di un trustee, i beni in trust vengono separati dalla
 massa del fallimento, previa deduzione delle pretese del trustee su di
 essi.
-
-Nuovo testo del per. giusta il n. II 17 dell’all. 1 al codice di procedura civile del
-19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-478 Introdotto dall’art. 3 del DF del 20 dic. 2006 che approva e traspone nel diritto svizzero
-la Conv. dell’Aia relativa alla L applicabile ai trust ed al loro riconoscimento, in vigore
-dal 1° lug. 2007 (RU 2007 2849; FF 2006 517).
-479 RS 291
-
-100
-
-281.1
-
-Legge federale
 
 Titolo decimo: Della revocazione480
 Art. 285
@@ -6954,21 +6965,11 @@ non proporzionato alla sua prestazione;
 2.484 gli atti mediante i quali il debitore avesse costituito a sé o ad
 altri una rendita vitalizia, un vitalizio, un usufrutto o un diritto
 di abitazione.
-Art. 287
-2. Insolvenza
-
-1 Sono revocabili i seguenti atti che il debitore in stato d’insolvenza
-
-avesse compiuto nell’anno precedente il pignoramento o la dichiarazione di fallimento:485
-1.486 la costituzione di garanzie per obbligazioni preesistenti per le
-quali il debitore non si era già prima obbligato a prestar garanzia;
 480
 481
 482
 483
 484
-485
-486
 
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 (RU 1995 1227; FF 1991 III 1).
@@ -6980,10 +6981,6 @@ Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 199
 (RU 1995 1227; FF 1991 III 1).
 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
 RU 1995 1227; FF 1991 III 1).
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
 
 101
 
@@ -6991,6 +6988,14 @@ Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 199
 
 Esecuzione e fallimento
 
+Art. 287
+2. Insolvenza
+
+1 Sono revocabili i seguenti atti che il debitore in stato d’insolvenza
+
+avesse compiuto nell’anno precedente il pignoramento o la dichiarazione di fallimento:485
+1.486 la costituzione di garanzie per obbligazioni preesistenti per le
+quali il debitore non si era già prima obbligato a prestar garanzia;
 2.
 
 l’estinzione di un debito pecuniario che non sia stata eseguita
@@ -7022,21 +7027,36 @@ garanzia dello stesso valore.488
 Art. 288489
 3. Dolo
 
-Sono infine revocabili tutti gli atti che il debitore ha compiuto nei cinque anni precedenti il pignoramento o la dichiarazione di fallimento
-con l’intenzione, riconoscibile dall’altra parte, di recar pregiudizio ai
-suoi creditori o di favorirne alcuni a detrimento di altri.
-Art. 288a490
-
-4. Computo dei
-termini
-
+485
+486
 487
 488
 489
-490
-491
 
 102
+
+Sono infine revocabili tutti gli atti che il debitore ha compiuto nei cinque anni precedenti il pignoramento o la dichiarazione di fallimento
+con l’intenzione, riconoscibile dall’altra parte, di recar pregiudizio ai
+suoi creditori o di favorirne alcuni a detrimento di altri.
+
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+Introdotto dal n. 4 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal
+1° gen. 2010 (RU 2009 3577; FF 2006 8533).
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+
+281.1
+
+Legge federale
+
+Art. 288a490
+4. Computo dei
+termini
 
 Non sono computati nei termini previsti dagli articoli 286 a 288:
 1.
@@ -7056,20 +7076,6 @@ tempo trascorso tra il giorno della morte e l’ordine di liquidazione;
 4.
 
 la durata della preventiva esecuzione.
-
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-Introdotto dal n. 4 dell’all. alla L del 3 ott. 2008 sui titoli contabili, in vigore dal
-1° gen. 2010 (RU 2009 3577; FF 2006 8533).
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
-FF 1991 III 1).
-RS 220
-
-281.1
-
-Legge federale
 
 Art. 289492
 C. Azione
@@ -7102,6 +7108,29 @@ di un atto revocabile, rientra nei suoi diritti.494
 3 Il donatario di buona fede è tenuto a restituire soltanto ciò di cui si è
 
 arricchito.
+
+490
+491
+492
+493
+494
+
+Introdotto dal n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997 (RU 1995 1227;
+FF 1991 III 1).
+RS 220
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+
+103
+
+281.1
+
+Esecuzione e fallimento
+
 Art. 292495
 E. Perenzione
 
@@ -7115,23 +7144,6 @@ dopo pignoramento (art. 285 cpv. 2 n. 1);
 
 due anni dopo la dichiarazione di fallimento (art. 285 cpv. 2
 n. 2).
-
-492
-
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-493 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-494 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-495 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-
-103
-
-281.1
-
-Esecuzione e fallimento
 
 Titolo undecimo:496 Della procedura concordataria
 I. Moratoria concordataria
@@ -7165,9 +7177,25 @@ reclamo498
 
 il creditore richiedente. Egli può inoltre sentire altri creditori oppure
 esigere dal debitore che produca un bilancio dettagliato, un conto
+
+495
+
+Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+496 Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1).
+497 RS 220
+498 Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
+in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+
+104
+
+281.1
+
+Legge federale
+
 d’esercizio o un documento equivalente e l’elenco dei suoi libri di
 commercio.
-
 2 Non appena in possesso dei documenti necessari, il giudice del con-
 
 cordato decide nel tempo più breve sulla domanda; egli ha riguardo
@@ -7176,27 +7204,6 @@ alle possibilità di concordato.
 3 Il debitore e il creditore richiedente possono impugnare la decisione
 
 del giudice dei concordati mediante reclamo secondo il CPC499.500
-496
-497
-498
-499
-500
-
-104
-
-Nuovo testo giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1).
-RS 220
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008,
-in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-RS 272
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008,
-n vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-
-281.1
-
-Legge federale
-
 4 Ogni creditore è legittimato al reclamo se la decisione riguarda la
 
 nomina del commissario.501
@@ -7244,10 +7251,25 @@ Art. 296
 4. Pubblicazione
 
 La concessione della moratoria è pubblicata e comunicata senza indugio all’ufficio dei fallimenti e al registro fondiario. La moratoria
+
+499
+500
+
+RS 272
+Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
+n vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+501 Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
+in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
+
+105
+
+281.1
+
+Esecuzione e fallimento
+
 concordataria è menzionata nel registro fondiario al più tardi due
 giorni dopo essere stata concessa.502
 Art. 297
-
 B. Effetti della
 moratoria
 1. Sui diritti dei
@@ -7258,19 +7280,6 @@ creditori
 esecuzione contro il debitore. Il decorso di tutte le prescrizioni e perenzioni rimane sospeso. L’articolo 199 capoverso 2 si applica per
 analogia ai beni pignorati.
 2 Anche durante la moratoria sono ammissibili:
-
-501
-
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008,
-in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-502 Nuovo testo del per. giusta il n. I della LF del 19 mar. 2004 (Menzione del fallimento
-nel registro fondiario), in vigore dal 1° gen. 2005 (RU 2004 4033; FF 2003 5655 5663).
-
-105
-
-281.1
-
-Esecuzione e fallimento
 
 1.
 
@@ -7309,6 +7318,19 @@ gratuito.
 
 commissario, il giudice del concordato può, su rapporto del commissario, togliere al debitore la facoltà di disporre dei suoi beni o revocare la
 moratoria. Il debitore e i creditori devono essere sentiti. Sono applicabili gli articoli 307 a 309.
+
+502
+
+Nuovo testo del per. giusta il n. I della LF del 19 mar. 2004 (Menzione del fallimento
+nel registro fondiario), in vigore dal 1° gen. 2005 (RU 2004 4033; FF 2003 5655 5663).
+503 RS 220
+
+106
+
+281.1
+
+Legge federale
+
 Art. 299
 C. Compiti
 specifici del
@@ -7330,18 +7352,8 @@ dieci giorni e anticipandone le spese, una nuova stima del pegno. Se la
 medesima è stata domandata da un creditore, questi può pretendere dal
 debitore il rimborso delle spese soltanto se la prima stima è stata
 modificata in notevole misura.
-
-503
-
-106
-
-RS 220
-
-281.1
-
-Legge federale
-
 Art. 300
+
 2. Avviso ai
 creditori
 
@@ -7378,6 +7390,16 @@ che gli venissero chiesti.
 blea, perché l’approvino con la loro sottoscrizione.
 4…
 
+504
+
+RU 2004 1359
+
+107
+
+281.1
+
+Esecuzione e fallimento
+
 Art. 303
 E. Diritti contro
 i coobbligati
@@ -7396,18 +7418,6 @@ CO505).
 
 condebitori, fideiussori e obbligati in via di regresso a deliberare in sua
 vece sull’adesione al concordato.
-504
-505
-
-RU 2004 1359
-RS 220
-
-107
-
-281.1
-
-Esecuzione e fallimento
-
 Art. 304
 F. Relazione del
 commissario;
@@ -7444,6 +7454,21 @@ crediti. I crediti garantiti da pegno si computano soltanto per l’ammontare ch
 3 Il giudice507 decide se e per qual somma si debbano computare anche
 
 i crediti sotto condizione, quelli sottoposti a termine incerto e quelli
+505
+506
+
+RS 220
+Nuovo testo giusta il n. 16 dell’all. alla L del 18 giu. 2004 sull’unione domestica
+registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+507 Nuovo termine giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
+(RU 1995 1227; FF 1991 III 1). Di detta mod. è tenuto conto in tutto il presente testo.
+
+108
+
+281.1
+
+Legge federale
+
 contestati, senza che ne rimanga pregiudicata la questione sulla sussistenza dei medesimi.
 Art. 306
 B. Omologazione
@@ -7459,20 +7484,6 @@ La somma offerta deve essere in giusta proporzione con i mezzi del debitore; il 
 1bis. Se il concordato prevede l’abbandono dell’attivo (art. 317
 cpv. 1), il ricavo della realizzazione o la somma offerta dal terzo devono apparire superiori al prezzo conseguibile mediante
 una liquidazione in via di fallimento.
-
-506
-
-Nuovo testo giusta il n. 16 dell’all. alla L del 18 giu. 2004 sull’unione domestica
-registrata, in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-507 Nuovo termine giusta il n. I della LF del 16 dic. 1994, in vigore dal 1° gen. 1997
-(RU 1995 1227; FF 1991 III 1). Di detta mod. è tenuto conto in tutto il presente testo.
-
-108
-
-281.1
-
-Legge federale
-
 2.
 
 L’esecuzione del concordato, l’integrale soddisfacimento dei
@@ -7507,6 +7518,13 @@ quando muore.
 4 Su domanda di un creditore interessato e dopo aver sentito il debi-
 
 tore, il giudice del concordato revoca la sospensione della realizzazione, se il creditore rende verosimile che:
+
+109
+
+281.1
+
+Esecuzione e fallimento
+
 1.
 
 il debitore l’ha ottenuta dando indicazioni non veritiere al giudice del concordato;
@@ -7519,12 +7537,6 @@ conseguenza questi può rimborsare il debito senza compromettere la sua esistenz
 3.
 
 la realizzazione del pegno immobiliare non mette più in pericolo l’esistenza economica del debitore.
-
-109
-
-281.1
-
-Esecuzione e fallimento
 
 Art. 307508
 3. Reclamo
@@ -7568,25 +7580,13 @@ Art. 311
 b. Estinzione
 delle esecuzioni
 
-L’omologazione del concordato produce estinzione di tutte le esecuzioni promosse prima della moratoria ad eccezione di quelle in via di
-realizzazione del pegno; l’articolo 199 capoverso 2 è applicabile per
-analogia.
-Art. 312
-
-c. Nullità delle
-promesse fatte
-al di fuori del
-concordato
-
 508
 
-È nulla ogni promessa con cui il debitore assicuri ad un creditore più
-di quanto gli spetti secondo i termini del concordato (art. 20 CO510).
+L’omologazione del concordato produce estinzione di tutte le esecuzioni promosse prima della moratoria ad eccezione di quelle in via di
 
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008,
+Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008,
 in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 509 RS 272
-510 RS 220
 
 110
 
@@ -7594,7 +7594,18 @@ in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 Legge federale
 
+realizzazione del pegno; l’articolo 199 capoverso 2 è applicabile per
+analogia.
+Art. 312
+c. Nullità delle
+promesse fatte
+al di fuori del
+concordato
+
+È nulla ogni promessa con cui il debitore assicuri ad un creditore più
+di quanto gli spetti secondo i termini del concordato (art. 20 CO510).
 Art. 313
+
 D. Revoca del
 concordato
 
@@ -7637,17 +7648,10 @@ può, senza pregiudizio dei diritti che questo gli assicura, domandare al
 giudice del concordato la revoca per il suo credito.
 2 L’articolo 307 è applicabile per analogia.
 
-IV. Del concordato con abbandono dell’attivo
-Art. 317
-A. Nozione
-
-1 Il concordato con abbandono dell’attivo può conferire ai creditori il
-
-diritto di disporre dei beni del debitore o consistere nel trasferimento a
-terzi di tutti o di parte di questi beni.
-
+510
 511
 
+RS 220
 RS 220
 
 111
@@ -7656,6 +7660,14 @@ RS 220
 
 Esecuzione e fallimento
 
+IV. Del concordato con abbandono dell’attivo
+Art. 317
+A. Nozione
+
+1 Il concordato con abbandono dell’attivo può conferire ai creditori il
+
+diritto di disporre dei beni del debitore o consistere nel trasferimento a
+terzi di tutti o di parte di questi beni.
 2 I creditori esercitano i loro diritti per il tramite di liquidatori e di una
 
 delegazione dei creditori. Questi sono nominati dall’assemblea che si
@@ -7707,6 +7719,13 @@ beni.
 4 Essi rappresentano la massa in giustizia. L’articolo 242 è applicabile
 
 per analogia.
+
+112
+
+281.1
+
+Legge federale
+
 Art. 320
 D. Situazione dei 1 I liquidatori soggiacciono alla vigilanza e al controllo della delegaliquidatori
 
@@ -7715,13 +7734,6 @@ zione dei creditori.
 2 I provvedimenti dei liquidatori concernenti la realizzazione dell’at-
 
 tivo possono essere impugnati avanti la delegazione dei creditori, e le
-
-112
-
-281.1
-
-Legge federale
-
 decisioni di questa commissione possono essere deferite all’autorità di
 sorveglianza entro dieci giorni dalla comunicazione.
 3 Per il resto, gli articoli 8 a 11, 14, 34 e 35 si applicano per analogia
@@ -7772,11 +7784,6 @@ Art. 324
 gnarli ai liquidatori. Se il concordato comportante moratoria non lo
 vieta, i creditori garantiti da pegni manuali possono realizzarli al
 momento che loro sembra opportuno, mediante esecuzione in via di
-realizzazione del pegno, ovvero, se vi sono autorizzati dall’atto costitutivo del pegno, mediante vendita a trattative private o in borsa.
-2 Se tuttavia l’interesse della massa esige che il pegno sia realizzato, i
-
-liquidatori possono assegnare al creditore pignoratizio un termine non
-inferiore a sei mesi per procedere alla realizzazione. Contemporanea-
 
 113
 
@@ -7784,7 +7791,11 @@ inferiore a sei mesi per procedere alla realizzazione. Contemporanea-
 
 Esecuzione e fallimento
 
-mente, essi ingiungono al creditore pignoratizio, sotto minaccia di
+realizzazione del pegno, ovvero, se vi sono autorizzati dall’atto costitutivo del pegno, mediante vendita a trattative private o in borsa.
+2 Se tuttavia l’interesse della massa esige che il pegno sia realizzato, i
+
+liquidatori possono assegnare al creditore pignoratizio un termine non
+inferiore a sei mesi per procedere alla realizzazione. Contemporaneamente, essi ingiungono al creditore pignoratizio, sotto minaccia di
 pena (art. 324 n. 4 CP512), di consegnare loro il pegno dopo la scadenza del termine per la realizzazione, e lo avvisano che, se la mancata
 consegna non è giustificata, il diritto preferenziale sarà estinto.
 Art. 325
@@ -7832,8 +7843,6 @@ dividendo e agli acconti corrispondenti.
 
 riscossi superano l’ammontare del credito, il creditore dovrà restituire
 l’eccedenza.
-Art. 328
-3. Conto finale
 
 512
 
@@ -7841,18 +7850,21 @@ Art. 328
 
 RS 311.0
 
-Con lo stato di riparto definitivo, i liquidatori devono depositare il
-conto finale, che comprenderà anche il conto delle spese.
-
 281.1
 
 Legge federale
 
-Art. 329
+Art. 328
+3. Conto finale
+
+Con lo stato di riparto definitivo, i liquidatori devono depositare il
+conto finale, che comprenderà anche il conto delle spese.
+
 4. Deposito
 
 1 I dividendi che non sono stati ritirati entro il termine fissato sono
 
+Art. 329
 depositati presso la cassa dei depositi designata dal giudice dei concordati.
 2 I dividendi che non saranno stati ritirati entro il termine di dieci anni
 
@@ -7886,12 +7898,6 @@ dichiarazione di fallimento, la concessione della moratoria concordataria o il d
 
 che competono alla massa in virtù dei disposti relativi all’azione rivocatoria.
 
-V. Del concordato nella procedura di fallimento
-Art. 332
-1 Se il debitore propone un concordato dopo la dichiarazione del suo
-
-fallimento, l’amministrazione lo sottopone col proprio parere ai creditori, i quali deliberano sul medesimo al più presto nella seconda assemblea.
-
 513
 
 RS 220
@@ -7902,6 +7908,11 @@ RS 220
 
 Esecuzione e fallimento
 
+V. Del concordato nella procedura di fallimento
+Art. 332
+1 Se il debitore propone un concordato dopo la dichiarazione del suo
+
+fallimento, l’amministrazione lo sottopone col proprio parere ai creditori, i quali deliberano sul medesimo al più presto nella seconda assemblea.
 2 Gli articoli 302 a 307 e 310 a 331 si applicano per analogia. Tuttavia
 
 le funzioni del commissario spettano all’amministrazione del fallimento. La realizzazione è sospesa sino a decisione del giudice del
@@ -7944,6 +7955,13 @@ previsti dagli articoli 88, 93 capoverso 2, 116 e 154 sono sospesi.
 4 La decisione del giudice del concordato è comunicata ai creditori.
 
 L’articolo 294 capoversi 3 e 4 è applicabile per analogia.
+
+116
+
+281.1
+
+Legge federale
+
 Art. 335
 3. Compiti del
 commissario
@@ -7956,13 +7974,6 @@ facilitare il pagamento del capitale o degli interessi.
 2 Il commissario conduce le trattative con i creditori in vista dell’ac-
 
 cettazione delle proposte di appuramento fatte dal debitore.
-
-116
-
-281.1
-
-Legge federale
-
 3 Il giudice del concordato può incaricare il commissario di vigilare sul
 
 debitore nell’esecuzione dell’appuramento bonale.
@@ -7998,13 +8009,6 @@ domandati.
 3 Se il debitore è sottoposto alla procedura di fallimento, deve allegare
 
 alla domanda anche un bilancio e i suoi libri di commercio.
-4 Dopo la presentazione della domanda, il giudice del concordato può
-
-sospendere, con una misura provvisionale, le esecuzioni pendenti,
-eccezion fatta di quelle per crediti indicati nell’articolo 342. Egli
-decide se e in quale misura il tempo della sospensione debba essere
-computato nella durata della moratoria straordinaria.
-
 514
 
 Introdotto dal n. IV della LF del 3 apr. 1924 (RU 40 391).Nuovo testo giusta il n. I
@@ -8019,6 +8023,12 @@ FF 1988 II 1149).
 
 Esecuzione e fallimento
 
+4 Dopo la presentazione della domanda, il giudice del concordato può
+
+sospendere, con una misura provvisionale, le esecuzioni pendenti,
+eccezion fatta di quelle per crediti indicati nell’articolo 342. Egli
+decide se e in quale misura il tempo della sospensione debba essere
+computato nella durata della moratoria straordinaria.
 Art. 339
 2. Decisione
 
@@ -8057,15 +8067,6 @@ Art. 341
 4. Misure
 cautelari
 
-1 Il giudice del concordato ordina, al più tardi al momento della con-
-
-cessione della moratoria, la formazione di un inventario dei beni. Gli
-articoli 163 e 164 si applicano per analogia. Il giudice può prendere
-altri provvedimenti per la tutela degli interessi dei creditori.
-2 Concedendo la moratoria, egli può affidare a un commissario l’inca-
-
-rico di vigilare sulla gestione del debitore.
-
 516
 517
 518
@@ -8076,22 +8077,31 @@ rico di vigilare sulla gestione del debitore.
 
 118
 
+1 Il giudice del concordato ordina, al più tardi al momento della con-
+
+cessione della moratoria, la formazione di un inventario dei beni. Gli
+
 Introdotto dall’art. 25 della LF del 28 set. 1949, in vigore dal 1° feb. 1950
 (RU 1950 I 57).
 Primitivi cpv. 2 e 3.
 Primitivi cpv. 2 e 3.
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in
+Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in
 vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 RS 272
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in
+Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in
 vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
-Nuovo testo giusta il n. II 17 dell’all. 1 al codice di procedura civile del 19 dic. 2008, in
+Nuovo testo giusta il n. II 17 dell’all. 1 al Codice di procedura civile del 19 dic. 2008, in
 vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 
 281.1
 
 Legge federale
 
+articoli 163 e 164 si applicano per analogia. Il giudice può prendere
+altri provvedimenti per la tutela degli interessi dei creditori.
+2 Concedendo la moratoria, egli può affidare a un commissario l’inca-
+
+rico di vigilare sulla gestione del debitore.
 Art. 342
 5. Comunicazione della
 decisione
@@ -8135,18 +8145,15 @@ concordato
 1 Concedendo la moratoria, il giudice del concordato può disporre che
 
 Art. 345
+
+523
+
 il debitore non potrà, senza il consenso del commissario o, in sua
 assenza, del giudice del concordato, validamente alienare o ipotecare
 fondi, costituire pegni, prestare fideiussioni, disporre dei propri beni a
 titolo gratuito, né fare pagamenti per debiti contratti anteriormente alla
 moratoria. Il consenso non è però richiesto per il pagamento di debiti
 della seconda classe giusta l’articolo 219 capoverso 4, né per il versamento delle rate previste dall’articolo 339 capoverso 4.
-2 Se il giudice del concordato, nel concedere la moratoria, formula
-
-siffatta riserva, quest’ultima deve essere indicata nella pubblicazione e
-la moratoria deve essere menzionata nel registro fondiario come restrizione del diritto di disporre.
-
-523
 
 RS 210
 
@@ -8156,6 +8163,10 @@ RS 210
 
 Esecuzione e fallimento
 
+2 Se il giudice del concordato, nel concedere la moratoria, formula
+
+siffatta riserva, quest’ultima deve essere indicata nella pubblicazione e
+la moratoria deve essere menzionata nel registro fondiario come restrizione del diritto di disporre.
 Art. 346
 3. Crediti non
 soggetti alla
@@ -8199,6 +8210,9 @@ E. Revoca
 1 Su proposta di un creditore o del commissario, il giudice dei concor-
 
 dati deve revocare la moratoria:
+
+120
+
 1.
 
 se il creditore non paga puntualmente le rate che gli sono state
@@ -8213,17 +8227,14 @@ interessi legittimi dei creditori o favorisce alcuni creditori a detrimento d’
 
 se un creditore fornisce la prova che le indicazioni date dal debitore all’autorità dei concordati sono false o che egli è in grado di soddisfare tutti i suoi impegni.
 
-2 Il debitore deve poter esporre oralmente o in iscritto le sue ragioni
-
-circa la domanda di revoca. Il giudice dei concordati, dopo aver fatto
-le indagini eventualmente ancora necessarie, decide in base agli atti;
-
-120
-
 281.1
 
 Legge federale
 
+2 Il debitore deve poter esporre oralmente o in iscritto le sue ragioni
+
+circa la domanda di revoca. Il giudice dei concordati, dopo aver fatto
+le indagini eventualmente ancora necessarie, decide in base agli atti;
 altrettanto fa l’autorità giudiziaria superiore in caso di reclamo.524 La
 revoca vien pubblicata nello stesso modo della concessione della
 moratoria.
@@ -8273,7 +8284,7 @@ della società a responsabilità limitata e alla società cooperativa
 527
 528
 
-Nuovo testo del per. giusta il n. II 17 dell’all. 1 al codice di procedura civile del
+Nuovo testo del per. giusta il n. II 17 dell’all. 1 al Codice di procedura civile del
 19 dic. 2008, in vigore dal 1° gen. 2011 (RU 2010 1739; FF 2006 6593).
 Introdotto dall’art. 28 della LF del 28 set. 1949, in vigore dal 1° feb. 1950 (RU 1950 I 57).
 Ora: art. 725a.
@@ -8464,7 +8475,7 @@ Art. 5
 Art. 6
 Art. 7
 Art. 8
-Art. A
+Art. 8a
 Art. 9
 Art. 10
 Art. 11
@@ -8957,7 +8968,8 @@ D. Decisione giudiziale
 a. Per sospensione dell’esecuzione o motivi di nullità
 b. Per domanda di moratoria concordataria o straordinaria
 oppure d’ufficio
-3bis. Procedura per le banche
+3bis. Procedura dell’Autorità federale di vigilanza sui mercati
+finanziari
 4. Reclamo
 E. Momento dell’apertura del fallimento
 F. Comunicazione delle decisioni giudiziali
@@ -8991,7 +9003,6 @@ C. Opposizione
 2. Notificazione al creditore
 3. Trasmissione al giudice
 4. Ammissibilità
-5. Rigetto dell’opposizione. Provvedimenti conservativi
 132
 
 Art. 177
@@ -9000,10 +9011,10 @@ Art. 179
 Art. 180
 Art. 181
 Art. 182
-Art. 183
 
 Legge federale
 
+5. Rigetto dell’opposizione. Provvedimenti conservativi
 6. Notificazione della decisione. Termine per agire in caso di
 deposito
 7. Impugnazione
@@ -9013,7 +9024,7 @@ E. Domanda di fallimento
 F. Decisione del giudice del fallimento
 
 281.1
-
+Art. 183
 Art. 184
 Art. 185
 Art. 186
@@ -9073,17 +9084,16 @@ Art. 207
 II. Degli effetti del fallimento sui diritti dei creditori
 A. Esigibilità dei debiti
 B. Decorso degli interessi
-C. Crediti sottoposti a condizione
 
 Art. 208
 Art. 209
-Art. 210
 133
 
 281.1
 
 Esecuzione e fallimento
 
+C. Crediti sottoposti a condizione
 D. Conversione in crediti pecuniari
 E. Diritto di recesso del venditore
 F. Compensazione
@@ -9098,6 +9108,7 @@ collettivo, della società in accomandita e dei loro soci
 H. Ordine dei creditori
 I. Rapporto tra le classi
 
+Art. 210
 Art. 211
 Art. 212
 Art. 213
@@ -9216,7 +9227,6 @@ D. Modo di realizzazione
 E. Pubblici incanti
 1. Pubblicazione
 2. Aggiudicazione
-3. Condizioni dell’incanto
 
 Art. 252
 Art. 253
@@ -9226,16 +9236,16 @@ Art. 255a
 Art. 256
 Art. 257
 Art. 258
-Art. 259
-
 135
 
 281.1
 
 Esecuzione e fallimento
 
+3. Condizioni dell’incanto
 F. Cessione dei diritti
 
+Art. 259
 Art. 260
 
 VI. Della ripartizione
