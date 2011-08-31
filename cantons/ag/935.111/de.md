@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "935.111"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2009-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/935.111/versions/866/show_as_json"
+version: "2011-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/935.111/versions/1157/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/732"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Fischereiverordnung
 
-Vom 26.09.1977 (Stand 01.04.2009)
+Vom 26.09.1977 (Stand 01.09.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -37,7 +37,7 @@ beschliesst:
 
 ###### § 2 Fischereiregal
 
-<sup>1</sup> Das staatliche Fischereirecht erstreckt sich auf die oberirdischen öffentlichen Gewässer, wie sie das kantonale Baugesetz vom 2. Februar 1971[^5] definiert.
+<sup>1</sup> Das staatliche Fischereirecht erstreckt sich auf die oberirdischen öffentlichen Gewässer, wie sie das Gesetz über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^5] definiert. \*
 
 ###### § 2a \* Sachkunde-Nachweis
 
@@ -511,6 +511,7 @@ Bd. 9 S. 431
 | 03.12.2008 | 01.04.2009 | § 33 Abs. 1, lit. b), 13. | aufgehoben | 2009 S. 30 |
 | 03.12.2008 | 01.04.2009 | § 54 Abs. 4 | eingefügt | 2009 S. 30 |
 | 03.12.2008 | 01.04.2009 | § 54 Abs. 5 | eingefügt | 2009 S. 30 |
+| 25.05.2011 | 01.09.2011 | § 2 Abs. 1 | geändert | 2011/4-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -518,6 +519,7 @@ Bd. 9 S. 431
 |---|---|---|---|---|
 | Erlass | 26.09.1977 | 23.10.1977 | Erstfassung | Bd. 9 S. 431 |
 | § 1a | 14.03.2001 | 01.05.2001 | eingefügt | 2001 S. 73 |
+| § 2 Abs. 1 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 2a | 03.12.2008 | 01.04.2009 | eingefügt | 2009 S. 30 |
 | § 3 Abs. 2 | 19.10.2005 | 01.01.2006 | geändert | 2005 S. 675 |
 | § 4 Abs. 1 | 19.10.2005 | 01.01.2006 | geändert | 2005 S. 675 |
@@ -594,7 +596,7 @@ Bd. 9 S. 431
 [^2]: SR 0.923.412
 [^3]: AGS Bd. 9 S. 360; aufgehoben (AGS 2009 S. 29)
 [^4]: SAR 935.010
-[^5]: AGS Bd. 8 S. 149; heute: Gesetz über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993, in Kraft seit 1. April 1994 (SAR 713.100).
+[^5]: SAR 713.100
 [^6]: SR 923.0
 [^7]: SR 923.0
 [^8]: AGS Bd. 2 S. 50; Bd. 6 S. 305; Bd. 7 S. 343
