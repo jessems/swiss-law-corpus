@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.311"
 title: "Verordnung über den Rechtsdienst des Regierungsrates"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/1209/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/1212/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/420"
 format: "pdf"
 ---
@@ -13,20 +13,17 @@ format: "pdf"
 
 Verordnung
 über den Rechtsdienst des Regierungsrates
-Vom 17. Mai 1972 (Stand 1. Januar 2010)
+Vom 17. Mai 1972 (Stand 1. September 2011)
 
 Der Regierungsrat des Kantons Aargau,
-in Ausführung des Grossratsbeschlusses über die Einsetzung eines
-Rechtskonsulenten vom 29. Juni 1965, in der Absicht, eine vorläufige, die bisherige
-Lösung ersetzende Regelung für Amt und Tätigkeit zu treffen,
+in Ausführung des Grossratsbeschlusses über die Einsetzung eines Rechtskonsulenten vom 29. Juni 1965,in der Absicht, eine vorläufige, die bisherige Lösung ersetzende Regelung für Amt und Tätigkeit zu treffen,
 beschliesst:
 
 1. Organisation
 § 1
 Stellung
 1
-Der Rechtsdienst ist die ständige Beratungsstelle des Regierungsrates in
-Rechtsfragen.
+Der Rechtsdienst ist die ständige Beratungsstelle des Regierungsrates in Rechtsfragen.
 2
 Er setzt sich aus einem Chef sowie den erforderlichen Mitarbeitern zusammen und
 untersteht funktionell unmittelbar dem Regierungsrat.
@@ -42,9 +39,9 @@ Die Sekretariatsgeschäfte des Rechtsdienstes besorgt die Staatskanzlei.
 § 3
 Grundsatz
 1
-Der Rechtsdienst besorgt die Instruktion der an den Regierungsrat gerichteten
-Beschwerden gegen Verfügungen und Entscheide von Departementen.
+Der Rechtsdienst besorgt die Instruktion der an den Regierungsrat gerichteten Beschwerden gegen Entscheide von Departementen. *
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 1996 S. 189
 
 1
@@ -52,35 +49,27 @@ AGS 1996 S. 189
 153.311
 2
 
-Beschwerden gegen Verfügungen und Entscheide anderer Amtsstellen, z.B.
-selbstständige Ämter oder Gemeinderat, werden durch den Regierungsrat auf Antrag
-des Departements entschieden, in dessen Sachbereich der Beschwerdegegenstand
-gehört. Ausgenommen sind diejenigen Fälle, in denen die angefochtene Verfügung
-auf verbindliche Weisungen oder Teilverfügungen eines Departements
-zurückzuführen ist oder wenn es sich um den Entscheid einer Kommission handelt,
-bei welcher der Vorsteher oder ein Sachbearbeiter des zuständigen Departements
-mitwirkte.
-
+Beschwerden gegen Entscheide anderer Amtsstellen, z.B. selbstständige Ämter
+oder Gemeinderat, werden durch den Regierungsrat auf Antrag des Departements
+entschieden, in dessen Sachbereich der Beschwerdegegenstand gehört. Ausgenommen sind diejenigen Fälle, in denen der angefochtene Entscheid auf einer verbindlichen Weisung oder einem Teilentscheid eines Departements beruht und sich ein
+Beschwerdeantrag dagegen richtet oder wenn es sich um den Entscheid einer Kommission handelt, bei welcher der Vorsteher oder ein Sachbearbeiter des zuständigen
+Departements mitwirkte. *
 § 4
 Aktenbeschaffung, Vernehmlassung, vorsorgliche Verfügungen
-Mit der Zuweisung der Beschwerdeschrift übergibt das beschwerdebeklagte
-Departement dem Rechtsdienst des Regierungsrates sämtliche einschlägigen Akten.
-Es ist ihm freigestellt, gleichzeitig eine Vernehmlassung zu erstatten.
+1
+Mit der Zuweisung der Beschwerdeschrift übergibt das beschwerdebeklagte Departement dem Rechtsdienst des Regierungsrates sämtliche einschlägigen Akten. Es ist
+ihm freigestellt, gleichzeitig eine Vernehmlassung zu erstatten.
 2
-Muss auf Antrag des Beschwerdeführers oder nach der Sachlage über die
-Anordnung einer vorläufigen Massnahme (Erteilung der aufschiebenden Wirkung
-u.Ä.) entschieden werden, so ist die Beschwerdeschrift samt den Vorakten
-unverzüglich dem Rechtsdienst zuzustellen, der sie dem Regierungsrat oder dem
-Landammann zum Entscheid unterbreitet. Das beschwerdebeklagte Departement
-wird später zur Stellungnahme eingeladen.
+Muss auf Antrag des Beschwerdeführers oder nach der Sachlage über die Anordnung einer vorläufigen Massnahme (Erteilung der aufschiebenden Wirkung u.Ä.)
+entschieden werden, so ist die Beschwerdeschrift samt den Vorakten unverzüglich
+dem Rechtsdienst zuzustellen, der sie dem Regierungsrat oder dem Landammann
+zum Entscheid unterbreitet. Das beschwerdebeklagte Departement wird später zur
+Stellungnahme eingeladen.
 3
 Erweist sich im Verlaufe des Verfahrens, dass Vorakten, Akten zusammenhängender oder präjudizieller Fälle der Staatsverwaltung oder andere Behörden
 nötig sind, so werden sie vom Rechtsdienst eingeholt.
-1
-
 § 5
-Verfahrensleitung 1)
-1
+Verfahrensleitung *
 Der Chef des Rechtsdienstes orientiert sich umfassend über die tatsächlichen und
 rechtlichen Grundlagen der Beschwerdesache.
 2
@@ -88,35 +77,29 @@ Zu diesem Zwecke kann er im Rahmen der Gesetze alle dienlichen Vorkehren
 treffen; insbesondere steht ihm zu:
 a)
 schriftliche Vernehmlassungen vom beschwerdebeklagten Departement und
-von sachinteressierten Departementen sowie von allfälligen weiteren
-Vorinstanzen und beteiligten Amtsstellen oder Personen zu verlangen,
+von sachinteressierten Departementen sowie von allfälligen weiteren Vorinstanzen und beteiligten Amtsstellen oder Personen zu verlangen,
 b)
-schriftliche oder mündliche Auskünfte von Regierungsräten und
-Sachbearbeitern einzuholen,
+schriftliche oder mündliche Auskünfte von Regierungsräten und Sachbearbeitern einzuholen,
 c)
 Augenscheine vorzunehmen,
 d)
 den Beschwerdeführer und Auskunftspersonen einzuvernehmen,
-e) 2) zur gemeinsamen Erörterung von Rechts- und Tatfragen den
-Beschwerdeführer, die zuständigen Mitarbeitenden betroffener Departemente
-und interessierter Amtsstellen sowie Sachverständige einzuladen,
-1)
+e) * zur gemeinsamen Erörterung von Rechts- und Tatfragen den Beschwerdeführer, die zuständigen Mitarbeitenden betroffener Departemente und interessierter Amtsstellen sowie Sachverständige einzuladen,
+f) * Sanktionen gemäss § 25 des Gesetzes über die Verwaltungsrechtspflege
+(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1) anzuordnen.
+1
 
-2)
+1)
 
 2
 
-Fassung gemäss Verordnung vom 18. November 2009, in Kraft seit 1. Januar 2010
-(AGS 2009 S. 486).
-Fassung gemäss Verordnung vom 18. November 2009, in Kraft seit 1. Januar 2010
-(AGS 2009 S. 486).
+SAR 271.200
 
 153.311
-f) 1) Sanktionen gemäss § 25 des Gesetzes über die Verwaltungsrechtspflege
-(Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 2)
-anzuordnen.
 3
+
 Alle Vorkehren sind aktenkundig zu machen.
+
 § 6
 Fortgesetzter Schriftenwechsel
 1
@@ -125,28 +108,28 @@ Rechtsdienstes die Vernehmlassungen oder die Auskünfte des beschwerdebeklagten
 Departements dem Beschwerdeführer zur schriftlichen Rückäusserung zu (Replik),
 worauf dem Departement nochmals Gelegenheit zur Stellungnahme (Duplik) zu
 geben ist.
-§ 7 3) Expertisen
+§ 7*
+Expertisen
 1
 Zur Klärung von Entscheidgrundlagen kann der Rechtsdienst Expertisen anordnen.
 Verursachen diese mutmassliche Kosten von mehr als Fr. 10'000.–, ist vorgängig das
 Einverständnis des Regierungsrates einzuholen.
 § 8
 Aktenherausgabe
-Nach Eingang der Beschwerdeschrift steht die Aktenherausgabe an den
-Beschwerdeführer oder an Behörden gemäss den gesetzlichen Vorschriften, den
-allgemeinen verwaltungsrechtlichen Grundsätzen oder den regierungsrätlichen
-Weisungen dem Chef des Rechtsdienstes zu.
+Nach Eingang der Beschwerdeschrift steht die Aktenherausgabe an den Beschwerdeführer oder an Behörden gemäss den gesetzlichen Vorschriften, den allgemeinen
+verwaltungsrechtlichen Grundsätzen oder den regierungsrätlichen Weisungen dem
+Chef des Rechtsdienstes zu.
 2
 Er benachrichtigt vorgängig das beschwerdebeklagte Departement. Erhebt dieses
-Einsprache gegen die Herausgabe bestimmter Dokumente, entscheidet bei
-Uneinigkeit der Regierungsrat.
+Einsprache gegen die Herausgabe bestimmter Dokumente, entscheidet bei Uneinigkeit der Regierungsrat.
 1
 
 § 9
 Antrag
+Der Chef des Rechtsdienstes stellt dem Regierungsrat schriftlich begründete Anträge.
+
 1
-Der Chef des Rechtsdienstes stellt dem Regierungsrat schriftlich begründete
-Anträge.
+
 § 10
 Beratung
 Der Chef des Rechtsdienstes wohnt den Verhandlungen des Regierungsrates über
@@ -154,38 +137,31 @@ die von ihm instruierten Beschwerden mit beratender Stimme bei.
 
 1
 
-1)
-
-2)
-3)
-
-Eingefügt durch Verordnung vom 18. November 2009, in Kraft seit 1. Januar 2010
-(AGS 2009 S. 486).
-SAR 271.200
-Fassung gemäss Verordnung vom 18. November 2009, in Kraft seit 1. Januar 2010
-(AGS 2009 S. 486).
-
-3
-
-153.311
 § 11
 Redaktion
+Die endgültige Redaktion der Erwägungen und des Dispositivs besorgt in der Regel der Rechtsdienst des Regierungsrates.
+
 1
-Die endgültige Redaktion der Erwägungen und des Dispositivs besorgt in der
-Regel der Rechtsdienst des Regierungsrates.
-§ 11a 1) Delegierte Entscheide
-1
+
+§ 11a * Delegierte Entscheide
 Der Rechtsdienst
 a)
 erklärt den Verzicht auf den Entscheid, wenn die Beschwerdeführenden einer
 Sprungbeschwerde zustimmen,
 b)
 fällt bei Nichtbezahlung des Kostenvorschusses den Nichteintretensentscheid,
+
+1
+
+3
+
+153.311
 c)
-erteilt die Zustimmung zur Wiedererwägung,
 d)
-fällt Teil- oder Zwischenentscheide,
 e)
+
+erteilt die Zustimmung zur Wiedererwägung,
+fällt Teil- oder Zwischenentscheide,
 fällt bei Gegenstandslosigkeit des Verfahrens, bei Beschwerderückzug oder
 bei Abschluss eines Vergleichs den Entscheid und verlegt die Verfahrens- und
 Parteikosten,
@@ -200,59 +176,54 @@ Bedeutung handelt oder die Umstände des Falls es als angezeigt erscheinen lasse
 § 12
 Prüfungsrecht
 1
-Der Chef des Rechtsdienstes prüft die dem Regierungskollegium vorgelegten
-Geschäfte unter rechtlichen Gesichtspunkten.
+Der Chef des Rechtsdienstes prüft die dem Regierungskollegium vorgelegten Geschäfte unter rechtlichen Gesichtspunkten.
 2
-Er hat volle Akteneinsicht und kann zu den Sitzungen des Regierungsrates
-zugezogen werden.
+Er hat volle Akteneinsicht und kann zu den Sitzungen des Regierungsrates zugezogen werden.
 § 13
 Vorschlagsrecht, Mitberichtsverfahren
-1
 Der Chef des Rechtsdienstes kann mündlich oder schriftlich rechtliche Bedenken
 gegen Vorschläge anbringen, die dem Regierungsrat von Departementen oder von
 dritter Seite unterbreitet werden. Er ist befugt, die Zuweisung von Geschäften zum
 Mitbericht zu beantragen.
 2
-Dem Rechtsdienst sind im Besonderen alle generellen Erlasse, welche der
-Regierungsrat zu beschliessen oder zuhanden des Grossen Rates zu verabschieden
-hat (Entwürfe für Verordnungen, Dekrete, Gesetze usw.), vor der Beratung durch
-das Kollegium zur Vernehmlassung zuzustellen.
+Dem Rechtsdienst sind im Besonderen alle generellen Erlasse, welche der Regierungsrat zu beschliessen oder zuhanden des Grossen Rates zu verabschieden hat
+(Entwürfe für Verordnungen, Dekrete, Gesetze usw.), vor der Beratung durch das
+Kollegium zur Vernehmlassung zuzustellen.
+1
 
-1)
-
-4
-
-Eingefügt durch Verordnung vom 18. November 2009, in Kraft seit 1. Januar 2010
-(AGS 2009 S. 486).
-
-153.311
 § 14
 Selbstständige Aufträge
-1
 Der Regierungsrat kann dem Rechtsdienst besondere Aufträge erteilen.
+
+1
+
 § 15
 Gutachten
 Der Regierungsrat bestimmt einen verwaltungsunabhängigen Experten, den er mit
 der Begutachtung von besonderen Rechtsfragen beauftragen kann.
 1
 
-§ 15a 1) Akzessorische Normenkontrolle
+§ 15a * Akzessorische Normenkontrolle
 1
 Zweifelt eine kantonale Verwaltungsbehörde an der Rechtmässigkeit einer von ihr
 anzuwendenden bundesrechtlichen oder kantonalen Norm, setzt sie das Verfahren
 aus und ersucht den Regierungsrat um eine akzessorische Normenkontrolle.
 2
 Den am ausgesetzten Verfahren Beteiligten kommt keine Parteistellung zu.
+
+4
+
+153.311
 3
-Der Rechtsdienst nimmt die erforderlichen Abklärungen vor und stellt dem
-Regierungsrat Antrag.
+
+Der Rechtsdienst nimmt die erforderlichen Abklärungen vor und stellt dem Regierungsrat Antrag.
 
 4. Schlussbestimmung
 § 16
 Inkrafttreten, Veröffentlichung
 1
 Diese Verordnung tritt am 1. Juni 1972 in Kraft. Sie ist in der Sammlung der
-Amtsblattbeilagen zu veröffentlichen. 2)
+Amtsblattbeilagen zu veröffentlichen. 1)
 2
 Das Reglement über den Rechtskonsulenten des Regierungsrates vom 3. Dezember
 1965 ist aufgehoben.
@@ -267,10 +238,116 @@ DR. HANS SUTER
 
 1)
 
-2)
-
-Eingefügt durch Verordnung vom 18. November 2009, in Kraft seit 1. Januar 2010
-(AGS 2009 S. 486).
 Hinfällig geworden durch die §§ 1 und 15 des Publikationsgesetzes.
 
 5
+
+153.311
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+18.11.2009
+18.11.2009
+18.11.2009
+18.11.2009
+18.11.2009
+18.11.2009
+25.05.2011
+25.05.2011
+
+6
+
+Inkrafttreten
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.09.2011
+01.09.2011
+
+Element
+§5
+§ 5 Abs. 2, lit. e)
+§ 5 Abs. 2, lit. f)
+§7
+§ 11a
+§ 15a
+§ 3 Abs. 1
+§ 3 Abs. 2
+
+Änderung
+Titel geändert
+geändert
+geändert
+totalrevidiert
+eingefügt
+eingefügt
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2009 S. 486
+AGS 2009 S. 486
+AGS 2009 S. 486
+AGS 2009 S. 486
+AGS 2009 S. 486
+AGS 2009 S. 486
+AGS 2011/4-2
+AGS 2011/4-2
+
+153.311
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 3 Abs. 1
+§ 3 Abs. 2
+§5
+§ 5 Abs. 2, lit. e)
+§ 5 Abs. 2, lit. f)
+§7
+§ 11a
+§ 15a
+
+Beschluss
+25.05.2011
+25.05.2011
+18.11.2009
+18.11.2009
+18.11.2009
+18.11.2009
+18.11.2009
+18.11.2009
+
+Inkrafttreten
+01.09.2011
+01.09.2011
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+01.01.2010
+
+Änderung
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+totalrevidiert
+eingefügt
+eingefügt
+
+AGS Fundstelle
+AGS 2011/4-2
+AGS 2011/4-2
+AGS 2009 S. 486
+AGS 2009 S. 486
+AGS 2009 S. 486
+AGS 2009 S. 486
+AGS 2009 S. 486
+AGS 2009 S. 486
+
+7
