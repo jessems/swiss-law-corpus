@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "44.11"
 title: "Reglement über die Stipendien und Studiendarlehen"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/19579/fr"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/19581/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4534"
 format: "pdf"
 ---
@@ -24,12 +24,17 @@ Arrête :
 CHAPITRE PREMIER
 Principes
 Art. 1
+
 Objet
+
 Le présent règlement fixe les modalités d’application de la loi sur les
 bourses et les prêts d’études (ci-après : LBPE).
 Art. 2
+
 Formations reconnues (art. 3 LBPE)
+
 1 Seules les formations reconnues au sens de l’article 3 LBPE peuvent faire
+
 l’objet de subsides de formation (bourses et prêts d’études).
 2 Les formations doivent en outre respecter les conditions suivantes :
 a) elles sont dispensées sous forme de cours réglementés ;
@@ -38,38 +43,45 @@ minimum, soit à temps partiel ou par modules et comprennent au
 minimum six cents heures de cours et de travail ou vingt crédits ECTS
 (European Credit Transfer System).
 Art. 3
+
 Préparations à la formation (art. 3 LBPE)
+
 Les préparations à la formation suivantes sont reconnues :
 a) les préparations proposées par l’Etat en vue d’une formation
 professionnelle initiale et les préparations transitoires au sens de
+l’article 12 de la loi fédérale du 13 décembre 2002 sur la formation
+professionnelle ;
 1
 
 Bourses et prêts d'études – R
 
 44.11
 
-l’article 12 de la loi fédérale du 13 décembre 2002 sur la formation
-professionnelle ;
 b) le cours préparatoire auprès d’un établissement de formation public ;
 c) le stage obligatoire effectué avant le début de la formation ;
-d) les cours intensifs de langue, nécessaires aux études dans une
-université suisse.
+d) les cours intensifs de langue, nécessaires aux études dans une université
+suisse.
 Art. 4
+
 Formations financées par des tiers
+
 Des subsides ne peuvent être octroyés pour une formation dont les coûts
 sont financés par des tiers tels que l’assurance-invalidité ou la Caisse
 publique de chômage.
 Art. 5
+
 Frais de formation reconnus (art. 5 et 11 LBPE)
+
 1 Les frais d’instruction comprennent :
+
 a) les coûts d’écolage, dont les montants maximaux sont fixés dans
 l’annexe ;
 b) les frais accessoires, notamment les frais de matériel didactique
 obligatoire, les taxes d’inscription et d’examens et les frais pour des
-cours spécifiques, couverts par un montant forfaitaire dont les
-montants maximaux sont fixés dans l’annexe. Ne sont pas pris en
-compte les frais liés à des cours facultatifs, à la location ou à l’achat
-d’outils, d’instruments ou d’appareils de toute nature.
+cours spécifiques, couverts par un montant forfaitaire dont les montants
+maximaux sont fixés dans l’annexe. Ne sont pas pris en compte les frais
+liés à des cours facultatifs, à la location ou à l’achat d’outils,
+d’instruments ou d’appareils de toute nature.
 2 Les frais d’entretien comprennent :
 a) les frais d’entretien proprement dits, fixés sur la base de l’ordonnance
 fixant les normes de calcul de l’aide matérielle de la loi sur l’aide
@@ -79,21 +91,22 @@ moyens du canton publiés par l’Office fédéral de la statistique et
 figurant dans l’annexe ;
 c) les frais des transports publics du lieu de domicile au lieu de formation,
 dont les montants maximaux sont fixés dans l’annexe ;
-d) les frais liés à un stage obligatoire effectué à l’extérieur du canton,
-dont les montants maximaux sont fixés dans l’annexe ;
+d) les frais liés à un stage obligatoire effectué à l’extérieur du canton, dont
+les montants maximaux sont fixés dans l’annexe ;
 e) la pension alimentaire fixée par décision judiciaire.
 3 Si la personne en formation loge chez ses parents, les frais d’entretien
 proprement dits et les frais de logement font partie du budget de la famille
 auquel s’ajoutent d’éventuels frais de repas pris à l’extérieur, dont les
 montants maximaux sont fixés dans l’annexe, et, pour la personne en
+formation de plus de 25 ans, un forfait de 25 % du total des frais d’entretien
+proprement dits et des frais de logement.
+
 2
 
 Bourses et prêts d'études – R
 
 44.11
 
-formation de plus de 25 ans, un forfait de 25 % du total des frais
-d’entretien proprement dits et des frais de logement.
 CHAPITRE 2
 Conditions et modalités d’octroi des subsides
 Art. 6
@@ -106,8 +119,8 @@ leur mère doit en outre être établi-e dans le canton ou être titulaire d’u
 autorisation de séjour. Les alinéas 4 et 5 sont réservés.
 2 Si les parents sont séparés légalement ou divorcés, le domicile
 déterminant se trouve dans le canton si le parent qui exerce la garde ou qui
-l’a exercée jusqu’à la majorité de la personne en formation y a son
-domicile civil.
+l’a exercée jusqu’à la majorité de la personne en formation y a son domicile
+civil.
 3 Les personnes en formation de nationalité suisse dont les parents ne sont
 pas domiciliés en Suisse, ou qui sont domiciliées à l’étranger sans leurs
 parents, ont leur domicile déterminant dans le canton si leur dernier lieu
@@ -129,25 +142,22 @@ règle s’applique aux personnes réfugiées ou apatrides, dans la mesure où
 leur encadrement incombe au canton. L’alinéa 4 est réservé.
 6 Une fois acquis, le domicile déterminant reste valable aussi longtemps
 qu’un nouveau domicile n’est pas constitué.
+7 Lors d’un changement de domicile des parents durant l’année de
+formation, les subsides sont versés jusqu’à la fin de l’année de formation.
 
 3
 
 Bourses et prêts d'études – R
 
-44.11
-
-7
-
-Lors d’un changement de domicile des parents durant l’année de
-formation, les subsides sont versés jusqu’à la fin de l’année de formation.
 Art. 7
+
+44.11
 
 Durée des subsides (art. 9 LBPE)
 
-1 Les subsides de formation sont versés sous forme de bourses pour la
+1 Les subsides de formation sont versés sous forme de bourses pour la durée
 
-durée réglementaire de la formation concernée, prolongée de la manière
-suivante :
+réglementaire de la formation concernée, prolongée de la manière suivante :
 a) pour une formation de niveau secondaire du deuxième degré, de deux
 semestres ;
 b) pour une formation de niveau tertiaire, de deux semestres jusqu’à
@@ -164,36 +174,40 @@ Changement de formation (art. 9 LBPE)
 
 des bourses ne peut pas dépasser la durée fixée à l’article 7.
 2 Sont notamment des raisons majeures la maladie ou l’accident empêchant
-
 la poursuite de la formation entreprise.
 3 Seuls deux changements de formation sont admis par degré de formation.
-
 Au-delà, l’octroi de bourses n’est plus possible.
 CHAPITRE 3
 Bourses
 Art. 9
+
 Montants (art. 13 LBPE)
+
 1 Le montant minimal annuel d’une bourse est de 600 francs.
 2 Le montant maximal annuel d’une bourse est de :
-a) 11 000 francs pour une personne en formation secondaire du deuxième
+
+a) 12 000 francs pour une personne en formation secondaire du deuxième
 degré ;
-b) 14 500 francs pour une personne en formation de degré tertiaire.
+b) 16 000 francs pour une personne en formation de degré tertiaire.
 3 Les montants maximaux sont augmentés de 4000 francs par enfant à la
 charge de la personne en formation.
+Art. 10
 
+Présentation des demandes
+
+1 La demande de bourse doit être présentée annuellement, à l’aide de la
+
+formule officielle, durant le premier semestre de l’année de formation.
+2 Si une demande est présentée au cours du second semestre, la bourse n’est
+due que pour cette période de formation.
 4
 
 Bourses et prêts d'études – R
 
 44.11
 
-Art. 10
-Présentation des demandes
-1 La demande de bourse doit être présentée annuellement, à l’aide de la
-formule officielle, durant le premier semestre de l’année de formation.
-2 Si une demande est présentée au cours du second semestre, la bourse
-n’est due que pour cette période de formation.
 3 Aucune bourse n’est accordée lorsque la demande est déposée durant les
+
 deux mois précédant la fin des cours de l’année de formation ou de la
 formation elle-même.
 4 La demande doit être accompagnée :
@@ -213,28 +227,16 @@ personnes de nationalité étrangère.
 5 Le Service des subsides de formation (ci-après : le Service) peut, en cas
 de besoin, exiger la présentation de documents complémentaires.
 Art. 11
-
 Devoirs de la personne en formation (art. 14 LBPE)
-
 1 La demande est signée par la personne en formation et, si elle est mineure
-
 ou sous tutelle, également par son représentant ou sa représentante légal-e.
-Par leur signature, la personne en formation et, le cas échéant, son
+2 Par leur signature, la personne en formation et, le cas échéant, son
 représentant ou sa représentante légal-e attestent :
 a) que les indications fournies sont complètes et conformes à la vérité ;
 b) avoir pris acte que toute modification de la situation personnelle ou
 financière doit être communiquée au Service ;
 c) s’engager à utiliser la bourse perçue dans le seul but de la formation
 envisagée.
-
-2
-
-5
-
-Bourses et prêts d'études – R
-
-44.11
-
 Art. 12
 Décision (art. 20 LBPE)
 Le Service décide de l’octroi des bourses et communique sa décision à la
@@ -242,17 +244,26 @@ personne en formation ou à son représentant ou sa représentante légal-e.
 Art. 13
 Versement de la bourse
 Le montant de la bourse est versé par le Service, en principe en deux
-tranches. La première tranche est versée à la suite de la décision d’octroi,
-la seconde sur présentation, dans le délai fixé dans la décision d’octroi,
-d’une pièce officielle attestant que la formation est régulièrement suivie. A
+tranches. La première tranche est versée à la suite de la décision d’octroi, la
+seconde sur présentation, dans le délai fixé dans la décision d’octroi, d’une
+5
+
+Bourses et prêts d'études – R
+
+44.11
+
+pièce officielle attestant que la formation est régulièrement suivie. A
 défaut, le montant dû jusqu’à la fin de l’année de formation est annulé.
 Art. 14
+
 Restitution (art. 15 LBPE)
-1 La restitution des montants perçus indûment doit s’effectuer dans un
-délai de trente jours suivant la décision du Service.
-2 Si ce délai n’est pas respecté et qu’une nouvelle bourse soit accordée
-pour une nouvelle année de formation, le montant à restituer est déduit de
-la nouvelle bourse.
+
+1 La restitution des montants perçus indûment doit s’effectuer dans un délai
+
+de trente jours suivant la décision du Service.
+2 Si ce délai n’est pas respecté et qu’une nouvelle bourse soit accordée pour
+une nouvelle année de formation, le montant à restituer est déduit de la
+nouvelle bourse.
 CHAPITRE 4
 Système de calcul des bourses
 1. Calcul du manque identifié (art. 12 et 13 LBPE)
@@ -262,16 +273,22 @@ l’article 9, aux frais reconnus d’instruction et d’entretien de la personn
 formation, diminués d’une participation minimale que l’on peut attendre de
 sa part et de la participation des parents, le cas échéant, de son conjoint ou
 sa conjointe ou de son ou sa partenaire enregistré-e et d’autres personnes
-légalement tenues à son entretien. Le calcul du manque identifié est établi
-à partir du budget de la famille et du budget de la personne en formation.
+légalement tenues à son entretien. Le calcul du manque identifié est établi à
+partir du budget de la famille et du budget de la personne en formation.
 2. Budget de la famille
 Art. 16
 Dispositions générales
-Le budget de la famille (voir annexe) sert à déterminer la situation
-financière des parents de la personne en formation, le cas échéant des
-autres personnes légalement tenues à son entretien.
-
-1
+1 Le budget de la famille (voir annexe) sert à déterminer la situation
+financière des parents de la personne en formation, le cas échéant des autres
+personnes légalement tenues à son entretien.
+2 Si les parents sont mariés ou vivent en ménage commun sans être mariés,
+un budget commun est établi.
+3 Si les parents ne sont pas mariés et ne vivent pas en ménage commun,
+vivent séparés ensuite d’une décision judiciaire, sont divorcés ou sont
+remariés, un budget séparé est établi pour chacun d’eux.
+4 La participation financière des autres personnes légalement tenues à
+l’entretien de la personne en formation est retenue d’une manière
+appropriée.
 
 6
 
@@ -279,17 +296,8 @@ Bourses et prêts d'études – R
 
 44.11
 
-2 Si les parents sont mariés ou vivent en ménage commun sans être mariés,
-
-un budget commun est établi.
-3 Si les parents ne sont pas mariés et ne vivent pas en ménage commun,
-
-vivent séparés ensuite d’une décision judiciaire, sont divorcés ou sont
-remariés, un budget séparé est établi pour chacun d’eux.
-4 La participation financière des autres personnes légalement tenues à
-l’entretien de la personne en formation est retenue d’une manière
-appropriée.
 5 Si l’un des parents est tenu de verser à la personne en formation une
+
 pension alimentaire fixée par décision judiciaire, aucun budget n’est établi
 pour le parent débiteur.
 Art. 17
@@ -312,13 +320,22 @@ liée (3e pilier a)
 15 000 francs ;
 b) pour le ou la contribuable indépendant-e :
 – les autres primes et cotisations (3e pilier b), selon l’avis de taxation
-– le rachat d’années d’assurances (2e pilier, caisse de pension) pour
-la part qui excède 15 000 francs
+– le rachat d’années d’assurances (2e pilier, caisse de pension) pour la
+part qui excède 15 000 francs
 – les intérêts passifs privés pour la part qui excède 30 000 francs
 – les frais d’entretien d’immeubles privés pour la part qui excède
 15 000 francs.
 2 Au revenu net sont également ajoutés les éventuels revenus non
 imposables.
+3 Au-delà d’un total de revenus bruts de 150 000 francs, aucune bourse
+n’est accordée, cela indépendamment du niveau que pourrait atteindre le
+revenu net.
+4 Les revenus des autres personnes (art. 16 al. 4) légalement tenues à
+l’entretien de la personne en formation ne sont retenus qu’à raison de 65 %.
+5 Si l’avis de taxation n’est pas établi, les possibilités financières sont
+calculées sur la base des derniers certificats de salaires ou d’autres revenus
+et des attestations de fortune. Les résultats de la taxation définitive sont
+réservés.
 
 7
 
@@ -326,31 +343,21 @@ Bourses et prêts d'études – R
 
 44.11
 
-3 Au-delà d’un total de revenus bruts de 150 000 francs, aucune bourse
+6 Pour les parents ou les autres personnes légalement tenues à l’entretien de
 
-n’est accordée, cela indépendamment du niveau que pourrait atteindre le
-revenu net.
-4 Les revenus des autres personnes (art. 16 al. 4) légalement tenues à
-l’entretien de la personne en formation ne sont retenus qu’à raison de
-65 %.
-5 Si l’avis de taxation n’est pas établi, les possibilités financières sont
-calculées sur la base des derniers certificats de salaires ou d’autres revenus
-et des attestations de fortune. Les résultats de la taxation définitive sont
-réservés.
-6 Pour les parents ou les autres personnes légalement tenues à l’entretien
-de la personne en formation soumis à l’impôt à la source, le justificatif de
-l’impôt à la source de l’année qui précède l’année de formation sert de
-base pour le calcul des possibilités financières. Les revenus bruts sont
-retenus à raison de 65 %.
+la personne en formation soumis à l’impôt à la source, le justificatif de
+l’impôt à la source de l’année qui précède l’année de formation sert de base
+pour le calcul des possibilités financières. Les revenus bruts sont retenus à
+raison de 65 %.
 7 Lorsqu’un changement majeur et durable survient dans la situation
 financière des parents ou des autres personnes légalement tenues à
 l’entretien de la personne en formation, les possibilités financières peuvent
 être calculées sur la base des revenus actuels. Le produit de la fortune est
 calculé sur la base de l’avis de taxation.
-8 Lorsque les parents ou les autres personnes légalement tenues à
-l’entretien de la personne en formation sont taxés d’office, l’avis de
-taxation est déterminant. Aucun calcul sur la base des revenus actuels ne
-peut être effectué.
+8 Lorsque les parents ou les autres personnes légalement tenues à l’entretien
+de la personne en formation sont taxés d’office, l’avis de taxation est
+déterminant. Aucun calcul sur la base des revenus actuels ne peut être
+effectué.
 9 Exceptionnellement, le Service peut déterminer la participation financière
 des parents sur la base des revenus d’un seul parent, notamment lorsque la
 recherche des informations concernant la situation financière de l’autre
@@ -358,42 +365,48 @@ parent requiert la mise en œuvre d’un dispositif manifestement
 disproportionné.
 10 Les revenus déterminant la participation financière des parents ou des
 autres personnes légalement tenues à l’entretien de la personne en
-formation peuvent être diminués d’un forfait jusqu’à 2000 francs par
-enfant en formation selon les disponibilités budgétaires de l’Etat et le
-nombre de bénéficiaires.
+formation peuvent être diminués d’un forfait jusqu’à 2000 francs par enfant
+en formation selon les disponibilités budgétaires de l’Etat et le nombre de
+bénéficiaires.
 Art. 18
+
 Fortune
+
 1 Les revenus pris en compte dans le budget de la famille sont majorés de
+
 5 % de la fortune imposable figurant sur l’avis de taxation de la période
 fiscale qui précède l’année de formation.
+2 En l’absence d’avis de taxation, il est procédé conformément à l’article 17
+al. 5.
+3 Au-delà d’une fortune brute totale de 1 million de francs, aucune bourse
+n’est accordée, cela indépendamment du niveau que pourraient atteindre la
+fortune imposable et le revenu net.
+Art. 19
 
+Frais d’entretien de la famille
+
+Les frais d’entretien, dont les montants maximaux sont fixés dans l’annexe,
+sont calculés conformément à l’ordonnance fixant les normes de calcul de
+l’aide matérielle de la loi sur l’aide sociale ; ils peuvent être augmentés
+jusqu’à 20 % selon les disponibilités budgétaires de l’Etat et le nombre de
+bénéficiaires.
 8
 
 Bourses et prêts d'études – R
 
+Art. 20
+
 44.11
 
-2 En l’absence d’avis de taxation, il est procédé conformément à l’article
-
-17 al. 5.
-3 Au-delà d’une fortune brute totale de 1 million de francs, aucune bourse
-
-n’est accordée, cela indépendamment du niveau que pourraient atteindre la
-fortune imposable et le revenu net.
-Art. 19
-Frais d’entretien de la famille
-Les frais d’entretien, dont les montants maximaux sont fixés dans
-l’annexe, sont calculés conformément à l’ordonnance fixant les normes de
-calcul de l’aide matérielle de la loi sur l’aide sociale ; ils peuvent être
-augmentés jusqu’à 20 % selon les disponibilités budgétaires de l’Etat et le
-nombre de bénéficiaires.
-Art. 20
 Supplément d’intégration
+
 Un supplément d’intégration, au sens de la législation sur l’aide sociale, de
 100 francs par mois est accordé sans condition à chaque membre de la
 famille.
 Art. 21
+
 Supplément monoparental d’intégration
+
 Un supplément monoparental d’intégration, au sens de la législation sur
 l’aide sociale, de 200 francs par mois est accordé à la personne seule ayant
 à sa charge un ou des enfants de moins de 16 ans révolus.
@@ -408,66 +421,66 @@ Art. 23
 Impôts
 Sont pris en compte les impôts communaux, cantonaux et fédéraux.
 Art. 24
+
 Répartition du solde disponible
+
 1 Tout excédent de recettes dégagé du budget de la famille est divisé par le
+
 nombre d’enfants suivant une formation post-obligatoire. La part retenue
 pour l’enfant en formation auquel des frais de logement ont été accordés
 correspond au double de la part de ceux qui logent chez les parents.
 2 Le résultat est imputé aux recettes du budget de la personne en formation.
-Pour les personnes en formation âgées de plus de 25 ans ne sont imputés
+Pour les personnes en formation âgées de plus de 25 ans ne sont imputés au
+budget personnel que 50 % du résultat réalisé pour l’année de formation qui
+débute après les 25 ans révolus.
+3 Un éventuel solde négatif est réparti selon le nombre de personnes dans la
+famille. La part de la personne en formation est prise en compte à titre de
+frais d’entretien dans son budget personnel. Cependant, si des frais de
+logement sont accordés, le solde négatif n’est pas reporté.
+3. Budget de la personne en formation
+Art. 25
+
+Disposition générale
+
+Le budget de la personne en formation (voir annexe) sert à déterminer sa
+situation financière, le cas échéant celle de son conjoint ou sa conjointe ou
+de son ou sa partenaire enregistré-e.
+
 9
 
 Bourses et prêts d'études – R
 
+Art. 26
+
 44.11
 
-au budget personnel que 50 % du résultat réalisé pour l’année de formation
-qui débute après les 25 ans révolus.
-3 Un éventuel solde négatif est réparti selon le nombre de personnes dans
-la famille. La part de la personne en formation est prise en compte à titre
-de frais d’entretien dans son budget personnel. Cependant, si des frais de
-logement sont accordés, le solde négatif n’est pas reporté.
-3. Budget de la personne en formation
-Art. 25
-Disposition générale
-Le budget de la personne en formation (voir annexe) sert à déterminer sa
-situation financière, le cas échéant celle de son conjoint ou sa conjointe ou
-de son ou sa partenaire enregistré-e.
-Art. 26
 Revenus
+
 Les revenus de la personne en formation comprennent :
 a) la participation financière des parents et des autres personnes
 légalement tenues à son entretien, conformément à l’article 24 al. 2 ;
-b) les éventuelles rentes et prestations d’assurances, avec une déduction
-de 10 %. Toutefois, si la personne en formation loge chez ses parents,
-ces montants sont ajoutés au revenu déterminant des parents ;
+b) les éventuelles rentes et prestations d’assurances, avec une déduction de
+10 %. Toutefois, si la personne en formation loge chez ses parents, ces
+montants sont ajoutés au revenu déterminant des parents ;
 c) les éventuelles pensions alimentaires et prestations complémentaires.
 Toutefois, si la personne en formation loge chez ses parents, ces
 montants sont ajoutés au revenu déterminant des parents ;
 d) une participation minimale de 1500 francs pour les personnes en
 formation secondaire du deuxième degré et de 3000 francs pour les
-personnes en formation de degré tertiaire. En cas d’un revenu
-dépassant le double de la participation minimale, 65 % du montant
-excédentaire sont retenus et ajoutés à la participation minimale. La
-participation minimale exigible des personnes qui effectuent une
-formation à temps partiel ou par modules peut être adaptée ;
-e) le cas échéant, les revenus bruts du conjoint ou de la conjointe ou du
-ou de la partenaire enregistré-e à raison de 65 %.
+personnes en formation de degré tertiaire. En cas d’un revenu dépassant
+le double de la participation minimale, 65 % du montant excédentaire
+sont retenus et ajoutés à la participation minimale. La participation
+minimale exigible des personnes qui effectuent une formation à temps
+partiel ou par modules peut être adaptée ;
+e) le cas échéant, les revenus bruts du conjoint ou de la conjointe ou du ou
+de la partenaire enregistré-e à raison de 65 %.
 Art. 27
 Fortune
 1 Les revenus pris en compte dans le budget de la personne en formation
-sont majorés de 10 % de la fortune imposable figurant sur l’avis de
-taxation de la période fiscale qui précède l’année de formation.
-
-10
-
-Bourses et prêts d'études – R
-
-44.11
-
-2 En l’absence d’avis de taxation, il est procédé conformément à l’article
-
-17 al. 5.
+sont majorés de 10 % de la fortune imposable figurant sur l’avis de taxation
+de la période fiscale qui précède l’année de formation.
+2 En l’absence d’avis de taxation, il est procédé conformément à l’article 17
+al. 5.
 Art. 28
 
 Frais de la personne en formation
@@ -483,8 +496,17 @@ d’une heure entre le domicile des parents et le lieu de formation, la gestion
 d’un ménage incluant les enfants de la personne en formation ainsi qu’une
 situation familiale conflictuelle nécessitant la médiation d’une instance
 officielle.
+
+10
+
+Bourses et prêts d'études – R
+
 Art. 29
+
+44.11
+
 Supplément d’intégration
+
 Un supplément d’intégration, au sens de la législation sur l’aide sociale, de
 100 francs par mois et par personne est accordé si la personne en formation
 est mariée ou est en partenariat enregistré et/ou si elle a un ou des enfants à
@@ -492,18 +514,17 @@ sa charge.
 CHAPITRE 5
 Prêts
 Art. 30
-
 Cas d’octroi (art. 8 LBPE)
-
 1 En application de l’article 8 al. 2 LBPE, le subside de formation prend la
-
 forme du prêt :
 a) pour une formation inachevée dans la durée selon les articles 7 et 8 ;
 b) pour le doctorat et le stage effectués après une formation achevée.
 2 Le subside de formation prend également la forme du prêt pour une
 formation par correspondance.
 Art. 31
+
 Age de la personne en formation
+
 Les prêts ne sont accordés qu’aux personnes en formation qui sont
 majeures.
 Art. 32
@@ -511,6 +532,26 @@ Art. 32
 Montants
 
 1 Le montant minimal d’un prêt est de 1500 francs.
+2 Le montant total des prêts accordés à une personne en formation ne peut
+
+dépasser 30 000 francs.
+Art. 33
+
+Présentation des demandes
+
+1
+
+La demande de prêt doit être présentée annuellement, à l’aide de la
+formule officielle.
+2 Aucun prêt n’est accordé lorsque la demande est déposée durant les deux
+mois précédant la fin des cours de l’année de formation ou de la formation
+elle-même.
+Art. 34
+Devoirs de la personne en formation (art. 14 LBPE)
+Par sa signature, la personne en formation atteste :
+a) que les indications fournies sont complètes et conformes à la vérité ;
+b) avoir pris acte que toute modification de sa situation personnelle ou
+financière doit être communiquée au Service ;
 
 11
 
@@ -518,39 +559,29 @@ Bourses et prêts d'études – R
 
 44.11
 
-2 Le montant total des prêts accordés à une personne en formation ne peut
-
-dépasser 30 000 francs.
-Art. 33
-Présentation des demandes
-La demande de prêt doit être présentée annuellement, à l’aide de la
-formule officielle.
-2 Aucun prêt n’est accordé lorsque la demande est déposée durant les deux
-mois précédant la fin des cours de l’année de formation ou de la formation
-elle-même.
-1
-
-Art. 34
-Devoirs de la personne en formation (art. 14 LBPE)
-Par sa signature, la personne en formation atteste :
-a) que les indications fournies sont complètes et conformes à la vérité ;
-b) avoir pris acte que toute modification de sa situation personnelle ou
-financière doit être communiquée au Service ;
 c) s’engager à utiliser le prêt perçu dans le seul but de la formation
 envisagée.
 Art. 35
+
 Décision (art. 20 LBPE)
+
 Le Service décide de l’octroi des prêts et communique sa décision à la
 personne en formation.
 Art. 36
+
 Versement du prêt
+
 Le montant du prêt est versé par le Service, en principe en deux tranches.
 La première tranche est versée à la suite de la signature du contrat de prêt,
 la seconde sur présentation, dans le délai fixé dans la décision d’octroi,
 d’une pièce officielle attestant que la formation est régulièrement suivie et,
 au besoin, de tout autre document requis par le Service.
 Art. 37
+
 Délai de remboursement
+
+1
+
 En principe, le remboursement commence un an après la fin de la
 formation et doit être achevé en dix ans au plus tard.
 2 Le remboursement se fait par mensualités.
@@ -558,14 +589,6 @@ formation et doit être achevé en dix ans au plus tard.
 prêt est réclamée immédiatement.
 4 En cas d’abandon prématuré de la formation, le prêt doit être remboursé
 immédiatement.
-1
-
-12
-
-Bourses et prêts d'études – R
-
-44.11
-
 Art. 38
 Intérêts
 1 En principe, le prêt ne porte pas d’intérêts.
@@ -574,17 +597,20 @@ Intérêts
 CHAPITRE 6
 Commission des subsides de formation
 Art. 39
-
 Composition (art. 18 LBPE)
-
 1 La Commission des subsides de formation (ci-après : la Commission) se
-
 compose d’un président ou d’une présidente, d’un vice-président ou d’une
 vice-présidente et de neuf membres nommés par le Conseil d’Etat.
 2 Elle comprend une personne représentant les milieux suivants :
 a) la formation professionnelle ;
 b) la formation secondaire du deuxième degré ;
 c) l’Université ;
+12
+
+Bourses et prêts d'études – R
+
+44.11
+
 d) les hautes écoles spécialisées ;
 e) les services sociaux ;
 f) le secteur privé ;
@@ -600,23 +626,17 @@ Séances
 
 la présidence.
 2 Elle ne peut prendre de décision que si la majorité de ses membres est
-
 présente.
 3 Elle prend ses décisions à la majorité des voix exprimées. La présidence
-
 tranche en cas d’égalité. Si un membre le demande, le vote a lieu au
 bulletin secret.
 4 Les délibérations de la Commission font l’objet d’un procès-verbal.
-
-13
-
-Bourses et prêts d'études – R
-
-44.11
-
 Art. 41
+
 Sous-commissions
+
 1 La Commission peut constituer des sous-commissions en son sein pour
+
 l’examen de questions particulières. Les sous-commissions ont les
 compétences décisionnelles qui lui sont déléguées.
 2 Les sous-commissions se réunissent chaque fois que cela est nécessaire,
@@ -633,11 +653,15 @@ Abrogation
 
 prêts de formation (RSF 44.11) est abrogé.
 2 Les règlements communaux relatifs à l’octroi de subsides de formation
-
 sont abrogés.
 Art. 43
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er septembre 2008.
+13
+
+Bourses et prêts d'études – R
+
+44.11
 
 14
 
@@ -647,7 +671,6 @@ Bourses et prêts d'études – R
 
 ANNEXE
 Frais maximaux reconnus pour le calcul de la bourse
-
 1. BUDGET DE LA FAMILLE (art. 16 ss)
 Forfaits
 
