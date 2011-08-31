@@ -3,189 +3,148 @@ jurisdiction: "BL"
 number: "786.211"
 title: "Verordnung über die Öl- und Gasfeuerungskontrolle der Gemeinden"
 lang: "de"
-version: "1999-06-01"
-source: "https://www.lexfind.ch/tolv/14972/de"
+version: "2011-09-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/786.211/versions/3479/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3552"
-format: "pdf"
+format: "lexwork"
 ---
-
-1
 
 786.211
 
-Verordnung
-über die Öl- und Gasfeuerungskontrolle der Gemeinden
-Vom 8. September 1992
+Verordnung<br>über die Öl- und Gasfeuerungskontrolle der Gemeinden
+
+Vom 08.09.1992 (Stand 01.09.2011)
+
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1],
+
+beschliesst:
+
+###### § 1 Geltungsbereich
+
+<sup>1</sup> Diese Verordnung regelt die Kontrolle der Öl- und Gasfeuerungsanlagen nach Anhang 3 der Luftreinhalte-Verordnung vom 16. Dezember 1985[^2] mit einer Feuerungswärmeleistung (FWL) bis 1000 kW.
+
+###### § 2 \* Durchführung der Kontrollen
+
+<sup>1</sup> Die Gemeinden sorgen dafür, dass die Feuerungsanlagen alle 2 Jahre nach der Luftreinhalte-Verordnung kontrolliert werden. Die Kontrollmessungen können durch Beauftragte der Gemeinde oder im Rahmen von Servicearbeiten durchgeführt werden.
+
+<sup>2</sup> Die Messungen müssen nach den Empfehlungen des BAFU und allfälligen ergänzenden Weisungen des Lufthygieneamtes beider Basel durchgeführt werden.
+
+<sup>3</sup> Die Personen-, Adress-, Anlagen-, und Messdaten müssen in der zentralen Feuerungsdatenbank gemäss § 10 Abs.3 nach den Weisungen des Lufthygieneamtes beider Basel erfasst und laufend aktualisiert werden. Die Bewirtschaftung dieser Daten liegt in der Verantwortung der Gemeinde.
+
+<sup>4</sup> Zugriffsberechtigungen auf die zentrale Datenbank haben die Gemeinde und die von der Gemeinde für die Feuerungskontrolle beauftragte Person.
+
+<sup>5</sup> In Gemeinden mit liberalisierter Feuerungskontrolle kann die Gemeinde auch vom Lufthygieneamt beider Basel qualifizierte Unternehmen und Personen zur Dateneingabe berechtigen.
+
+###### § 3 Grenzwerte
+
+<sup>1</sup> Die Grenzwerte richten sich nach der Luftreinhalte-Verordnung.
+
+<sup>2</sup> ... \*
+
+<sup>3</sup> Bei Heizkesseln mit einer Absicherungstemperatur wärmeträgerseitig von über 110 °C, bei denen die Anforderungen an die Abgasverluste nach Anhang 3 Ziffern 414 Abs. 1 oder 63 Abs. 1 der Luftreinhalte-Verordnung technisch oder betrieblich nicht möglich oder wirtschaftlich nicht tragbar sind, kann die Bau- und Umweltschutzdirektion mildere Grenzwerte festlegen. \*
+
+###### § 4 \* Massnahmen und Fristen bei Überschreitung der Grenzwerte
+
+<sup>1</sup> Überschreitet eine Anlage die Grenzwerte, muss sie einreguliert werden.
+
+<sup>2</sup> Führt eine von der Gemeinde beauftragte Person die Kontrollmessung durch, so verfügt die Gemeinde oder die von ihr beauftragte Person die Einregulierung der Anlage. Sie setzt dazu eine Frist von mindestens 30 Tagen. Nach der Einregulierung führt eine Servicefirma eine Kontrollmessung durch und meldet die Messergebnisse der Gemeinde oder der von der Gemeinde für die Feuerungskontrolle beauftragten Person. \*
+
+<sup>3</sup> Führt eine Servicefirma die Kontrollmessung durch, so kann sie die Einregulierung mit dem Einverständnis der Anlagebesitzerin oder des Anlagebesitzers im Anschluss daran vornehmen. Die Servicefirma führt eine Kontrollmessung durch und meldet die Messergebnisse der Gemeinde oder der von der Gemeinde für die Feuerungskontrolle beauftragten Person. \*
+
+<sup>4</sup> Können die Grenzwerte trotz der Einregulierung nicht eingehalten werden, verfügt die Gemeinde oder die von ihr beauftragte Person eine Sanierung der Anlage. Sie setzt dafür in der Regel eine Frist von 2 Jahren. Bei erheblichen Grenzwertüberschreitungen wird die Sanierungsfrist verkürzt. \*
+
+<sup>5</sup> Verursacht die Anlage in der Umgebung übermässige Immissionen, so verkürzt die Gemeinde oder die von ihr beauftragte Person die Sanierungsfrist.
+
+<sup>6</sup> Die Gemeinde kann die Sanierungsfrist in begründeten Fällen auf höchstens 5 Jahre verlängern. Im Rahmen der periodischen Kontrollen und Nachregulierungen muss sichergestellt werden, dass die Emissionen und Abgasverluste so gering wie möglich bleiben. \*
+
+<sup>7</sup> Die Sanierungsfrist kann auf höchstens 10 Jahre verlängert werden, wenn bei Öl- oder Gasfeuerungen ausschliesslich der Grenzwert für den Abgasverlust überschritten wird. \*
+
+###### § 5 \* …
+
+###### § 6 \* Gebühren
+
+<sup>1</sup> Die Gemeinden legen für ihre Leistungen kostendeckende Gebühren fest.
+
+<sup>2</sup> Die Gemeinden können den Servicefirmen für die von ihnen gemessenen Anlagen eine Gebühr zur Deckung ihres administrativen Aufwandes in Rechnung stellen.
+
+###### § 7 \* …
+
+###### § 8 \* Qualifikation der zu Messungen berechtigten Personen
+
+<sup>1</sup> Personen, welche Kontrollmessungen durchführen, müssen die Berufsprüfung als Feuerungskontrolleurin oder Feuerungskontrolleur bzw. als Feuerungsfachfrau oder Feuerungsfachmann bestanden haben. Die zugelassenen Personen werden vom Lufthygieneamt beider Basel in der zentralen Datenbank erfasst.
+
+###### § 9 \* Messgeräte
+
+<sup>1</sup> Für die Kontrollen dürfen nur die vom Bundesamt für Metrologie METAS typengeprüften Messgeräte verwendet werden.
+
+<sup>2</sup> Die Messgeräte müssen jährlich revidiert und von den von METAS zugelassenen Labors kontrolliert werden.
+
+###### § 10 \* Aufsicht
+
+<sup>1</sup> Die Bau- und Umweltschutzdirektion hat die Aufsicht über die Feuerungskontrolle.
+
+<sup>2</sup> Das Lufthygieneamt beider Basel und die Gemeinden können zur Qualitätssicherung stichprobenweise Nachkontrollen durchführen oder durchführen lassen.
+
+<sup>3</sup> Das Lufthygieneamt beider Basel führt eine zentrale Feuerungsdatenbank, in welcher die zur Durchführung von Feuerungskontrollen notwendigen Personen-, Adress-, Anlagen-, und Messdaten erfasst sind. Es regelt die Berechtigung auf diese Daten so, dass die Gemeinden jeweils nur Zugriff auf ihr Gemeindegebiet haben.
+
+<sup>4</sup> Die zur Durchführung von Feuerungskontrollen notwendigen Personendaten können aus anderen kantonalen Datenbanken bezogen werden.
+
+<sup>5</sup> Die periodisch aktualisierten Personendaten umfassen ausschliesslich Angaben über Eigentümer, Betreiber oder Ansprechperson einer Feuerungsanlage zwecks Erleichterung der Kontaktaufnahme.
+
+###### § 11 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Das Reglement vom 7. Mai 1986[^3] der Volkswirtschafts- und Sanitätsdirektion und der Bau- und Landwirtschaftsdirektion über die Kontrolle der Öl- und Gasfeuerungen in den Gemeinden wird aufgehoben.
+
+###### § 12 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Oktober 1992 in Kraft.
 
 GS 31.118
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841, beschliesst:
-§1
-Geltungsbereich
-Diese Verordnung regelt die Kontrolle der Öl- und Gasfeuerungsanlagen nach
-Anhang 3 der Luftreinhalte-Verordnung vom 16. Dezember 19852 mit einer Feuerungswärmeleistung (FWL) bis 1000 kW.
-§2
-Durchführung der Kontrollen
-1
-Die Gemeinden sorgen dafür, dass die Feuerungsanlagen alle zwei Jahre nach
-der Luftreinhalte-Verordnung kontrolliert werden. Die Kontrollmessungen können
-durch Beauftragte der Gemeinde oder im Rahmen von Servicearbeiten durchgeführt werden.3
-2
-Die Messungen müssen nach den Empfehlungen des BUWAL, dem Handbuch
-für die Feuerungskontrolle und allfälligen ergänzenden Weisungen des Lufthygieneamtes beider Basel durchgeführt werden.4
-3
-Den betroffenen Gemeinden obliegt zudem der Vollzug von § 12 der Verordnung vom 14. August 19905 über die Verschärfung von Emissionsbegrenzungen
-für stationäre Anlagen.
-4
-...6
-5
-Bei neuen Anlagen mit einer Feuerungswärmeleistung bis 350 kW, die nach
-dem 1. Januar 1993 in Betrieb genommen werden, sorgen die Gemeinden
-zusätzlich für die Kontrolle, ob typengeprüfte Brenner und Kessel eingesetzt
-werden, die der Luftreinhalte-Verordnung entsprechen.7
-6
-Die Personen, welche die Kontrollen durchführen, müssen über jede kontrollier1
-2
-3
-4
-5
-6
-7
+# Änderungstabelle - Nach Beschlussdatum
 
-GS 29.276, SGS 100
-SR 814.318.142.1
-Fassung vom 18. Mai 1999 (GS 33.666), in Kraft seit 1. Juni 1999.
-Fassung vom 18. Mai 1999 (GS 33.666), in Kraft seit 1. Juni 1999.
-GS 30.346, SGS 786.14
-Aufgehoben am 18. Mai 1999 (GS 33.666), mit Wirkung ab 1. Juni 1999.
-Fassung vom 18. Mai 1999 (GS 33.666), in Kraft seit 1. Juni 1999.
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 08.09.1992 | 01.10.1992 | Erlass | Erstfassung | GS 31.118 |
+| 18.05.1999 | 01.06.1999 | § 4 | totalrevidiert | GS 33.666 |
+| 18.05.1999 | 01.06.1999 | § 5 | aufgehoben | GS 33.666 |
+| 18.05.1999 | 01.06.1999 | § 6 | totalrevidiert | GS 33.666 |
+| 18.05.1999 | 01.06.1999 | § 7 | aufgehoben | GS 33.666 |
+| 21.06.2011 | 01.09.2011 | § 2 | totalrevidiert | GS 37.576 |
+| 21.06.2011 | 01.09.2011 | § 3 Abs. 2 | aufgehoben | GS 37.576 |
+| 21.06.2011 | 01.09.2011 | § 3 Abs. 3 | geändert | GS 37.576 |
+| 21.06.2011 | 01.09.2011 | § 4 Abs. 2 | geändert | GS 37.576 |
+| 21.06.2011 | 01.09.2011 | § 4 Abs. 3 | geändert | GS 37.576 |
+| 21.06.2011 | 01.09.2011 | § 4 Abs. 4 | geändert | GS 37.576 |
+| 21.06.2011 | 01.09.2011 | § 4 Abs. 6 | geändert | GS 37.576 |
+| 21.06.2011 | 01.09.2011 | § 4 Abs. 7 | geändert | GS 37.576 |
+| 21.06.2011 | 01.09.2011 | § 8 | totalrevidiert | GS 37.576 |
+| 21.06.2011 | 01.09.2011 | § 9 | totalrevidiert | GS 37.576 |
+| 21.06.2011 | 01.09.2011 | § 10 | totalrevidiert | GS 37.576 |
 
-63 - 1.9.1999
+# Änderungstabelle - Nach Paragraf
 
-2
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 08.09.1992 | 01.10.1992 | Erstfassung | GS 31.118 |
+| § 2 | 21.06.2011 | 01.09.2011 | totalrevidiert | GS 37.576 |
+| § 3 Abs. 2 | 21.06.2011 | 01.09.2011 | aufgehoben | GS 37.576 |
+| § 3 Abs. 3 | 21.06.2011 | 01.09.2011 | geändert | GS 37.576 |
+| § 4 | 18.05.1999 | 01.06.1999 | totalrevidiert | GS 33.666 |
+| § 4 Abs. 2 | 21.06.2011 | 01.09.2011 | geändert | GS 37.576 |
+| § 4 Abs. 3 | 21.06.2011 | 01.09.2011 | geändert | GS 37.576 |
+| § 4 Abs. 4 | 21.06.2011 | 01.09.2011 | geändert | GS 37.576 |
+| § 4 Abs. 6 | 21.06.2011 | 01.09.2011 | geändert | GS 37.576 |
+| § 4 Abs. 7 | 21.06.2011 | 01.09.2011 | geändert | GS 37.576 |
+| § 5 | 18.05.1999 | 01.06.1999 | aufgehoben | GS 33.666 |
+| § 6 | 18.05.1999 | 01.06.1999 | totalrevidiert | GS 33.666 |
+| § 7 | 18.05.1999 | 01.06.1999 | aufgehoben | GS 33.666 |
+| § 8 | 21.06.2011 | 01.09.2011 | totalrevidiert | GS 37.576 |
+| § 9 | 21.06.2011 | 01.09.2011 | totalrevidiert | GS 37.576 |
+| § 10 | 21.06.2011 | 01.09.2011 | totalrevidiert | GS 37.576 |
 
-786.211
-
-te Anlage einen schriftlichen Rapport nach den Vorgaben des Lufthygieneamtes
-ausfüllen. Sie senden eine Kopie davon der Gemeinde.1
-7
-Liegt der Stickoxidgehalt im Abgas einer Ölfeuerungsanlage über dem Grenzwert, so wird bei der Kontrolle eine Ölprobe sichergestellt.
-§3
-Grenzwerte
-1
-Die Grenzwerte richten sich nach der Luftreinhalte-Verordnung.
-2
-Bei Heizkesseln mit einer Absicherungstemperatur wärmeträgerseitig von über
-110 EC, die vor dem 1. Januar 1993 in Verkehr gebracht wurden, dürfen die Abgasverluste 9% nicht überschreiten.
-3
-Bei Heizkesseln mit einer Absicherungstemperatur wärmeträgerseitig von über
-110 EC, bei denen die Anforderungen an die Abgasverluste nach Absatz 2 und
-nach Anhang 3 Ziffern 414 Absatz 1 oder 631 Absatz 1 der Luftreinhalte-Verordnung technisch oder betrieblich nicht möglich oder wirtschaftlich nicht tragbar
-sind, kann die Bau- und Umweltschutzdirektion mildere Grenzwerte festlegen.
-§ 42
-Massnahmen und Fristen bei Überschreitung der Grenzwerte
-1
-Überschreitet eine Anlage die Grenzwerte, muss sie einreguliert werden.
-2
-Führt eine von der Gemeinde beauftragte Person die Kontrollmessung durch, so
-verfügt die Gemeinde oder die von ihr beauftragte Person die Einregulierung der
-Anlage. Sie setzt dazu in der Regel eine Frist von 30 Tagen. Nach der Einregulierung führt eine Servicefirma eine Nachmessung durch und meldet die Messwerte
-der Gemeinde.
-3
-Führt eine Servicefirma die Kontrollmessung durch, so kann sie die Einregulierung mit dem Einverständnis der Anlagebesitzerin bzw. des Anlagegebesitzers im
-Anschluss daran vornehmen. Die Servicefirma führt eine Nachmessung durch
-und teilt die Messresultate der Gemeinde mit.
-4
-Können die Grenzwerte trotz der Einregulierung nicht eingehalten werden,
-verfügt die Gemeinde oder die von ihr beauftragte Person eine Sanierung der
-Anlage. Sie setzt dafür in der Regel eine Frist von 2 Jahren.
-5
-Verursacht die Anlage in der Umgebung übermässige Immissionen, so verkürzt
-die Gemeinde oder die von ihr beauftragte Person die Sanierungsfrist.
-6
-Die Gemeinde kann die Sanierungsfrist in begründeten Fällen auf höchstens 5
-Jahre verlängern, wenn die Grenzwerte für den Abgasverlust überschritten sind
-und deshalb der Heizkessel ersetzt werden muss. Im Rahmen der periodischen
-Kontrollen und Nachregulierungen muss indessen sichergestellt werden, dass die
-Emissionen und Abgasverluste so gering wie möglich bleiben.
-7
-Werden die Grenzwerte nach Ablauf der Sanierungsfrist noch nicht eingehalten,
-so verfügt die Gemeinde die Stilllegung der Anlage.
-1
-2
-
-Fassung vom 18. Mai 1999 (GS 33.666), in Kraft seit 1. Juni 1999.
-Fassung vom 18. Mai 1999 (GS 33.666), in Kraft seit 1. Juni 1999.
-
-3
-
-786.211
-
-§51
-§62
-Gebühren
-1
-Die Gemeinden legen für ihre Leistungen kostendeckende Gebühren fest.
-2
-Die Gemeinden können den Servicefirmen für die von ihnen gemessenen
-Anlagen eine Gebühr zur Deckung ihres administrativen Aufwandes in Rechnung
-stellen.
-§73
-§84
-Qualifikation der zu Messungen berechtigten Personen
-1
-Personen, welche Kontrollmessungen durchführen, müssen die Berufsprüfung
-als Feuerungskontrolleurin bzw. Feuerungskontrolleur oder als Feuerungsfachfrau bzw. Feuerungsfachmann bestanden haben.
-2
-Das Lufthygieneamt beider Basel kann Ausnahmen gewähren.
-§95
-Messgeräte
-Für amtlich anerkannte Messungen dürfen nur die vom Eidg. Amt für Messwesen (EAM) typengeprüften Messgeräte verwendet werden.
-2
-Die Messgeräte müssen jährlich revidiert und von den vom EAM zugelassenen
-Labors kontrolliert werden.
-1
-
-§ 10
-Aufsicht
-1
-Die Bau- und Umweltschutzdirektion hat die Aufsicht über die Feuerungskontrolle.
-2
-Die Gemeinden verwenden für die Kontrollen die kantonalen Rapportformulare.6
-3
-Sie senden dem Lufthygieneamt beider Basel bis zum festgelegten Termin eine
-Kopie der Rapporte.
-4
-Das Lufthygieneamt und die Gemeinden können zur Qualitätssicherung stichprobenweise Nachkontrollen durchführen oder durchführen lassen.7
-§ 11
-Aufhebung bisherigen Rechts
-Das Reglement vom 7. Mai 19868 der Volkswirtschafts- und Sanitätsdirektion und
-1
-2
-3
-4
-5
-6
-7
-8
-
-Aufgehoben am 18. Mai 1999 (GS 33.666), mit Wirkung ab 1. Juni 1999.
-Fassung vom 18. Mai 1999 (GS 33.666), in Kraft seit 1. Juni 1999.
-Aufgehoben am 18. Mai 1999 (GS 33.666), mit Wirkung ab 1. Juni 1999.
-Fassung vom 18. Mai 1999 (GS 33.666), in Kraft seit 1. Juni 1999.
-Fassung vom 18. Mai 1999 (GS 33.666), in Kraft seit 1. Juni 1999.
-Fassung vom 18. Mai 1999 (GS 33.666), in Kraft seit 1. Juni 1999.
-Ergänzung vom 18. Mai 1999 (GS 33.666), in Kraft seit 1. Juni 1999.
-GS 29.244, SGS 786.211
-
-63 - 1.9.1999
-
-4
-
-786.211
-
-der Bau- und Landwirtschaftsdirektion über die Kontrolle der Öl- und Gasfeuerungen in den Gemeinden wird aufgehoben.
-§ 12
-Inkrafttreten
-Diese Verordnung tritt am 1. Oktober 1992 in Kraft.
+[^1]: GS 29.276, SGS 100
+[^2]: SR 814.318.142.1
+[^3]: GS 29.244, SGS 786.211
