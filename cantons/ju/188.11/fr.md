@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "188.11"
 title: "Loi concernant la profession d'avocat"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50163/fr"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/50166/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9476"
 format: "pdf"
 ---
@@ -68,6 +68,7 @@ professionnelle en préservant l'indépendance de chacun.
 
 L'association ne peut avoir pour effet de restreindre la liberté de chaque
 associé de refuser un dossier ou une clientèle.
+
 3
 
 Les associés s'interdisent toute intervention professionnelle quelconque en
@@ -96,6 +97,7 @@ déclarer sa sortie de l'Ordre des avocats.
 
 L'Ordre des avocats assume la formation continue des avocats et collabore
 à la formation des stagiaires.
+
 5
 
 Il dispense le service juridique gratuit prévu par le droit cantonal.
@@ -185,6 +187,7 @@ documents requis par le droit fédéral3).
 
 La Chambre des avocats inscrit l’avocat au registre s’il remplit les conditions
 posées par le droit fédéral4).
+
 4
 
 Elle publie l’inscription au Journal officiel et la communique, le cas échéant,
@@ -201,8 +204,8 @@ la radiation, elle offre à l’avocat touché la possibilité de se déterminer
 de la radiation envisagée.
 2
 
-La décision de radiation est sujette à recours à la Chambre administrative
-du Tribunal cantonal.
+La décision de radiation est sujette à recours à la Chambre administrative du
+Tribunal cantonal.
 3
 
 La décision de radiation entrée en force est publiée au Journal officiel.
@@ -413,6 +416,7 @@ communiquée à l'avocat ainsi qu'au maître du secret.
 
 Elle est sujette à recours à la Chambre administrative. L'avocat et le maître
 du secret ont qualité pour recourir.
+
 Effets
 
 Art. 26 1 La levée du secret professionnel autorise l'avocat à divulguer des
@@ -427,7 +431,8 @@ Compétences du
 Tribunal cantonal
 
 Art. 27 1 Le Tribunal cantonal est compétent pour la formation des avocats, la
-délivrance et le retrait du brevet cantonal d'avocat.
+délivrance et le retrait du brevet cantonal d'avocat. L'article 33, alinéa 4, est
+réservé.18)
 
 8
 
@@ -437,18 +442,20 @@ délivrance et le retrait du brevet cantonal d'avocat.
 
 Le Tribunal cantonal constitue une commission des examens d'avocat,
 soumise à son autorité.
-Commission des
-examens
+Commission
+des examens
 d'avocat
 
-Art. 28 1 La commission des examens d’avocat est composée de sept à neuf
-membres nommés par le Tribunal cantonal pour la législature. Leur mandat
-est renouvelable.16)
+Art. 2818) 1 La commission des examens d’avocat est composée de neuf à
+onze membres nommés par le Tribunal cantonal pour la durée de la
+législature. Leur mandat est renouvelable.
 2
 
-Trois membres au moins sont choisis parmi les juges des tribunaux
-jurassiens. Deux membres peuvent être choisis parmi des examinateurs
-provenant d'autres cantons.
+Trois membres au moins sont choisis au sein des autorités judiciaires
+jurassiennes et trois autres membres au moins au sein de l'Ordre des
+avocats. Des personnes provenant d'autres cantons peuvent également être
+désignées membres de la commission.
+
 Tâches
 
 Art. 29 La commission des examens d’avocat assume les tâches suivantes :
@@ -475,23 +482,26 @@ d'inscription
 
 Art. 32 1 Avant de commencer la formation d’avocat, le candidat doit s’inscrire au tableau des avocats stagiaires auprès de la commission des examens
 d’avocat.
-2
-
-Sont joints à la demande d’inscription :
-
-a)14) une pièce attestant que le candidat a accompli des études de droit
-complètes sanctionnées soit par une licence, une maîtrise ou un
-baccalauréat universitaire délivré par une université suisse, soit par un
-diplôme équivalent délivré par une université de l’un des Etats qui ont
-conclu avec la Suisse un accord de reconnaissance mutuelle des
-diplômes;
 
 9
 
 188.11
-b) un extrait du casier judiciaire attestant que le candidat n’a pas fait l’objet
-d’une condamnation pénale pour des faits incompatibles avec l’exercice
-de la profession, dont l’inscription n’est pas radiée du casier judiciaire.
+
+2
+
+Sont joints à la demande d’inscription :
+
+a)14)18) une pièce attestant que le candidat a accompli des études de droit
+sanctionnées soit par une licence en droit ou un baccalauréat
+académique en droit délivré par une université suisse, soit par un
+diplôme équivalent délivré par une université de l’un des Etats qui ont
+conclu avec la Suisse un accord de reconnaissance mutuelle des
+diplômes;
+b)
+un extrait du casier judiciaire attestant que le candidat n’a pas fait
+l’objet d’une condamnation pénale pour des faits incompatibles avec
+l’exercice de la profession, dont l’inscription n’est pas radiée du casier
+judiciaire.
 3
 
 La commission des examens d’avocat refuse l’inscription de candidats qui
@@ -508,22 +518,29 @@ La durée du stage est de deux ans au moins.
 3
 
 Le stage est effectué durant douze mois au moins auprès d'un avocat inscrit
-au registre cantonal et six mois au moins auprès d'un tribunal jurassien. Pour
-le surplus, le candidat peut effectuer une période de stage auprès d'un
-service de l'administration cantonale, d'une banque ou d'une fiduciaire. Sur
-requête, il peut en outre être autorisé à faire une période de stage dans une
-étude d'avocat ou dans un tribunal d'un autre canton, dans l'administration
-fédérale, au Tribunal fédéral ou auprès d'une institution judiciaire à l'étranger.
+au registre cantonal et six mois au moins auprès d'une autorité judiciaire
+jurassienne. Pour le surplus, le candidat peut effectuer une période de stage
+auprès d'un service de l'administration cantonale, d'une banque ou d'une
+fiduciaire. Sur requête, il peut en outre être autorisé à faire une période de
+stage dans une étude d'avocat ou dans un tribunal d'un autre canton, dans
+l'administration fédérale ou dans une autorité judiciaire fédérale ou
+étrangère.18)
 4
 
 Le Tribunal cantonal organise les cours de formation dispensés aux avocats
-stagiaires.
+stagiaires, en collaboration avec l'Ordre des avocats et, au besoin, avec des
+organes de formation d'autres cantons.18)
 Activités, devoirs
 
 Art. 34 1 L'avocat stagiaire agit sous la responsabilité de l'avocat chez lequel
 il accomplit son stage. Il ne peut intervenir devant les autorités judiciaires
 qu'au nom de son maître de stage agissant à titre privé ou commis d’office.
 Ce dernier doit signer les pièces de procédure rédigées par son stagiaire.
+
+10
+
+188.11
+
 2
 
 L’avocat stagiaire ne peut pas être désigné en qualité de mandataire
@@ -534,39 +551,51 @@ L'avocat stagiaire est tenu au secret professionnel et au secret de fonction.
 En cas d'infraction grave ou répétée, et après avertissement, la Chambre des
 avocats peut radier l'avocat stagiaire fautif du tableau des avocats stagiaires.
 La décision de radiation est sujette à recours à la Chambre administrative.
+Inscription à
+l'examen
 
-10
-
-188.11
-
-Examens
-
-Art. 35 1 Tout candidat à l'examen d'avocat doit s'inscrire auprès de la
-commission des examens d'avocat. Seul le candidat titulaire d'une licence ou
-d'une maîtrise en droit délivrées par une université suisse ou d'un diplôme
-jugé équivalent peut s'inscrire à l'examen. La demande d'inscription indique la
-durée et les stages accomplis.14)
+Art. 3518) 1 Tout candidat à l'examen d'avocat doit s'inscrire auprès de la
+commission des examens d'avocat dans les cinq ans qui suivent la fin de son
+stage. Ce délai peut être prolongé par celle-ci pour des motifs justifiés et en
+cas d'échec à l'examen.
 2
 
-L'examen d'avocat comprend des épreuves écrites et orales, ainsi qu'une
-épreuve de plaidoirie.
+Seul le candidat titulaire d'une licence ou d'une maîtrise en droit délivrées
+par une université suisse ou d'un diplôme jugé équivalent au sens de l'article
+7, alinéa 1, lettre a, de la loi fédérale sur la libre circulation des avocats1) et
+ayant accompli le stage prescrit à l'article 33 peut s'inscrire à l'examen.
 3
+
+Le candidat doit joindre à sa demande d'inscription une attestation portant
+sur chacun des stages effectués et sur leur durée respective.
+Modalités de
+l'examen
+
+Art. 35a19) 1 L'examen d'avocat comprend des épreuves écrites et orales,
+ainsi qu'une épreuve de plaidoirie.
+2
 
 Les épreuves écrites comprennent la résolution d'un ou plusieurs cas
 pratiques et consistent notamment dans la rédaction d'une pièce de
 procédure, d'un avis de droit ou d'un jugement.
-4
+3
 
 Les épreuves orales portent principalement sur le droit de procédure et sur
 le droit cantonal matériel.
-5
+4
 
 Un règlement du Tribunal cantonal précise le nombre, la durée, l'objet et le
 barème des notes des épreuves, ainsi que les critères de réussite de
 l'examen.
 Brevet
 
-Art. 36 1 Le candidat ayant réussi son examen reçoit un brevet d’avocat.
+Art. 36 1 Le candidat ayant réussi son examen reçoit un brevet d’avocat,
+après avoir fait la promesse solennelle devant un juge du Tribunal cantonal.18)
+
+11
+
+188.11
+
 2
 
 Le brevet d'avocat est un diplôme qui atteste des capacités professionnelles
@@ -589,10 +618,6 @@ membres de l’UE ou de l’AELE souhaitant s’inscrire au registre des avocats
 
 Elle conduit les entretiens servant à évaluer les compétences
 professionnelles des avocats ayant pratiqué sous leur titre d'origine.
-
-11
-
-188.11
 
 Modalités
 
@@ -621,6 +646,9 @@ Le délai de recours est de 30 jours.
 
 La procédure d'opposition est exclue.
 
+12
+
+188.11
 4
 
 Les dispositions du Code de procédure administrative6) sont applicables
@@ -636,10 +664,6 @@ Tarif
 Art. 41 Après avoir consulté le Tribunal cantonal et l’Ordre des avocats, le
 Gouvernement fixe, par voie d’ordonnance, le tarif des honoraires d'avocat
 applicable par les autorités.
-
-12
-
-188.11
 
 Portée du tarif
 des honoraires
@@ -678,13 +702,13 @@ b) le décret du 6 décembre 1978 sur les honoraires des avocats9);
 c) le décret du 6 décembre 1978 sur la procédure devant la Chambre des
 avocats10).
 
-Référendum
-
-Art. 46 La présente loi est soumise au référendum facultatif.
-
 13
 
 188.11
+
+Référendum
+
+Art. 46 La présente loi est soumise au référendum facultatif.
 
 Entrée en
 vigueur
@@ -735,6 +759,11 @@ législatifs liés à la prolongation de la législature, en vigueur depuis le 1
 17)
 Nouvelle teneur selon le ch. V de la loi du 24 mars 2010 modifiant des actes législatifs liés
 à la révision de la législation sur les émoluments, en vigueur depuis le 1er janvier 2011
+18)
+Nouvelle teneur selon le ch. l de la loi du 22 juin 2011, en vigueur depuis le 1er septembre
+2011
+19)
+Introduit par le ch. l de la loi du 22 juin 2011, en vigueur depuis le 1er septembre 2011
 2)
 
 14
