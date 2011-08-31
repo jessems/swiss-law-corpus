@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/79321/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/79323/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -3214,7 +3214,7 @@ Zivilschutz
 Bundesgesetzgebung über den
 Zivilschutz
 
-Gesundheitsdepartement (GD)
+Gesundheitsdepartement (GD) 13
 Nr.
 
 Zuständige Dienststelle
@@ -3319,8 +3319,11 @@ GD.A.12
 
 Gesundheitsdepartement
 
-GD.B.01.01 Amt für Verbraucherschutz
-und Veterinärwesen
+GD.A.17
+
+Gesundheitsdepartement
+
+Gesundheitsdepartement
 
 Bezeichnung der amtlichen
 Tierärztinnen und Tierärzte
@@ -3329,8 +3332,13 @@ Bieneninspektorinnen und
 Bieneninspektoren
 Erteilung und Entzug von
 Viehhandelspatenten
-Verfügungen im Rahmen der
-Lebensmittelkontrolle
+Entbindung von der
+Schweigepflicht bei der
+Ausübung von Berufen der
+Gesundheitspflege
+Entbindung von der
+Schweigepflicht bei
+Chiropraktoren
 
 Art. 321 des Schweizerischen
 Strafgesetzbuches; Art. 3 Abs. 2
@@ -3362,10 +3370,9 @@ Kantonstierarzt
 
 Art. 3 Bst. c des
 Veterinärgesetzes
-Art. 1 Abs. 1 des
-Einführungsgesetzes zur
-eidgenössischen
-Lebensmittelgesetzgebung
+Art. 17 Abs. 2 der Verordnung
+über die Ausübung von Berufen
+der Gesundheitspflege
 
 Kantonstierärztin oder
 Kantonstierarzt
@@ -3373,8 +3380,17 @@ Kantonstierarzt
 Kantonstierärztin oder
 Kantonstierarzt
 
-Kantonstierärztin oder
-Kantonstierarzt
+Leiter Rechtsdienst
+
+Art. 19 der Verordnung über die Leiter Rechtsdienst
+Ausübung der medizinischen
+Berufe
+
+GD.B.01.01 Amt für Verbraucherschutz
+und Veterinärwesen
+
+Verfügungen im Rahmen der
+Lebensmittelkontrolle
 
 GD.B.01.02 Amt für Verbraucherschutz
 und Veterinärwesen
@@ -3412,9 +3428,16 @@ Art. 1 Abs. 1 des
 Einführungsgesetzes zur
 eidgenössischen
 Lebensmittelgesetzgebung
+Art. 1 Abs. 1 des
+Einführungsgesetzes zur
+eidgenössischen
+Lebensmittelgesetzgebung
 Art. 31 des Bundesgesetzes über
 den Schutz vor gefährlichen
 Stoffen und Zubereitungen
+
+Kantonstierärztin oder
+Kantonstierarzt
 
 Kantonschemikerin oder
 Kantonschemiker
@@ -3433,7 +3456,7 @@ Chemikalieninspektor
 
 1 In Vollzug ab 1. Februar 2011. Geändert durch Nachtrag vom 22. Februar 2011, nGS 46-52; Abschnitt II Ziff. 2 des
 Nachtrags zur V zur Bundesgesetzgebung über die Ausländerinnen und Ausländer vom 11. Januar 2011, nGS 46-60 (sGS
-453.51).
+453.51); Art. 63 der V über die Ausübung von Berufen der Gesundheitspflege vom 21. Juni 2011, nGS 46-91 (sGS 312.1).
 2 sGS 140.1.
 3 sGS 951.1.
 4 sGS 151.2.
@@ -3445,3 +3468,4 @@ Nachtrags zur V zur Bundesgesetzgebung über die Ausländerinnen und Ausländer 
 10 nGS 45-2 (sGS 141.41).
 11 sGS 140.1.
 12 Geändert durch Nachtrag zur V zur Bundesgesetzgebung über die Ausländerinnen und Ausländer.
+13 Geändert durch V über die Ausübung von Berufen der Gesundheitspflege
