@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2011-03-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/142.121/versions/544/show_as_json"
+version: "2011-09-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/142.121/versions/563/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Regierungs- und Verwaltungsorganisationsgesetz
 
 (Organisationsverordnung, OrV)
 
-vom 31.05.2005 (Stand 01.03.2011)
+vom 31.05.2005 (Stand 01.09.2011)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -407,7 +407,7 @@ verordnet:
 - a) Planung der Rahmenbedingungen und Wahrnehmung der zugewiesenen Aufgaben im Bereich der Volksschule (inklusive Sonderschule)
 - b) Förderung von Turnen und Sport
 - c) Administration der Sport-Toto-Beiträge
-- d) Führung eines Zentrums für Schulpsychologie und therapeutische Dienste
+- d) \* Führung eines Zentrums für Schulpsychologie und therapeutische Dienste mit angegliederter Kinderschutzgruppe
 - e) Gewährleistung des Zugangs zur tertiären Bildung im Rahmen der gesetzlichen Vorgaben
 - f) Aufsicht über die Berufsbildung
 - g) Führung einer Berufs- und Laufbahnberatung
@@ -737,6 +737,7 @@ Lf. Nr. / Abl. 904
 | 07.12.2010 | 01.01.2011 | Art. 44 Abs. 7 | geändert | 1181 / 2010, S. 1507 |
 | 07.12.2010 | 01.01.2011 | Art. 44 Abs. 8, a) | geändert | 1181 / 2010, S. 1507 |
 | 15.02.2011 | 01.03.2011 | Art. 44 Abs. 5, a), 2. | geändert | 1185 / 2011, S. 168 |
+| 03.05.2011 | 01.09.2011 | Art. 42 Abs. 3, d) | geändert | 1194 / 2011, S. 989 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -760,6 +761,7 @@ Lf. Nr. / Abl. 904
 | Art. 42 Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
 | Art. 42 Abs. 2 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
 | Art. 42 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
+| Art. 42 Abs. 3, d) | 03.05.2011 | 01.09.2011 | geändert | 1194 / 2011, S. 989 |
 | Art. 42 Abs. 4 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
 | Art. 42 Abs. 5 | 11.12.2007 | 01.01.2008 | geändert | 1065 |
 | Art. 42 Abs. 5 | 07.12.2010 | 01.01.2011 | geändert | 1181 / 2010, S. 1507 |
