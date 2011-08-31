@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110801-fr-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du gouvernement et de l’administration
 (OLOGA)
-du 25 novembre 1998 (Etat le 1er août 2011)
+du 25 novembre 1998 (Etat le 1er septembre 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 24, 43, 47 et 57g, al. 1, de la loi du 21 mars 1997 sur l’organisation
@@ -131,7 +131,7 @@ proposition définitive en vue de l’ouverture d’une procédure de co-rapport
 Introduit par le ch. 1 de l’annexe 2 à l’O du 24 mai 2006 sur la transparence, en vigueur
 depuis le 1er juillet 2006 (RO 2006 2331).
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 172.010.1
 
@@ -190,7 +190,7 @@ Confédération détient une participation minoritaire.
 
 Introduit par le ch. I de l’O du 19 nov. 2003 (RO 2003 4117).
 RS 171.10
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3175).
 RS 616.1
 
@@ -278,7 +278,7 @@ b.
 
 à l’une des catégories d’unités définies à l’art. 7a, al. 1.
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 Art. 8
 
@@ -347,7 +347,7 @@ italophone, la Chancellerie fédérale demande au département compétent de le 
 
 Introduite par le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 5949).
-Introduit par le ch. II 1 de l'annexe à l'O du 4 juin 2010 sur les langues, en vigueur depuis
+Introduit par le ch. II 1 de l’annexe à l’O du 4 juin 2010 sur les langues, en vigueur depuis
 le 1er juillet 2010 (RO 2010 2653).
 
 5
@@ -427,10 +427,10 @@ droit d’auteur;
 
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6137).
-Introduite par le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+Introduite par le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3175).
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 i.
 
@@ -506,7 +506,7 @@ lementaires à l’échéance de leur mandat.
 
 Nouvelle teneur selon le ch. I de l’O du 27 nov. 2009, en vigueur depuis le 1er janv. 2010
 (RO 2009 6137).
-Voir aussi les disp. trans. mod. 26 nov. 2008, à la fin du présent texte.
+Voir aussi les disp. trans. mod. 26 nov. 2008 à la fin du présent texte.
 RS 311.0
 
 7
@@ -572,7 +572,7 @@ Introduite par le ch. I de l’O du 26 nov. 2008, en vigueur depuis le 1er janv.
 (RO 2008 5949).
 RS 220
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 172.010.1
 
@@ -712,12 +712,12 @@ supplément équivalent à une indemnité au maximum.
 
 10
 
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3175).
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3175).
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 172.010.1
 
@@ -784,12 +784,12 @@ prescriptions sur l’organisation de la commission concernée.23
 22
 23
 
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3175).
-Nouvelle teneur selon le ch. IV de l'O du 24 nov. 2010, en vigueur depuis le 1er janv.
-2011 (RO 2010 5461).
-Nouvelle teneur selon le ch. IV de l'O du 24 nov. 2010, en vigueur depuis le 1er janv.
-2011 (RO 2010 5461).
+Nouvelle teneur selon le ch. IV de l’O du 24 nov. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5461).
+Nouvelle teneur selon le ch. IV de l’O du 24 nov. 2010, en vigueur depuis le
+1er janv. 2011 (RO 2010 5461).
 
 11
 
@@ -861,7 +861,7 @@ un rythme prédéfini et relativement mesuré;
 
 Nouvelle teneur selon le ch. I de l’O du 16 janv. 2008 (RO 2008 191).
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 d.
 
@@ -1001,7 +1001,7 @@ l’exigent.
 
 14
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 Section 2
 
@@ -1143,7 +1143,7 @@ RO 2006 1295 art. 76]. Voir actuellement l’O du 5 avril 2006 (RS 611.01).
 RO 2003 3543 annexe ch. I 3]. Voir actuellement la loi du 13 déc. 2002 sur le Parlement
 (RS 171.10).
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 172.010.1
 
@@ -1270,7 +1270,7 @@ ou des carences ont mises en évidence;
 Nouvelle teneur de la référence selon le ch. I de l’O du 21 août 2002, en vigueur depuis le
 1er oct. 2002 (RO 2002 2827).
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 b.
 
@@ -1433,7 +1433,7 @@ les délais à respecter.
 
 RS 172.021
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 Art. 27f
 
@@ -1565,7 +1565,7 @@ Chancellerie fédérale.
 Introduit par le ch. I de l’O du 5 avril 2006, en vigueur depuis le 1er juin 2006
 (RO 2006 1269).
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 Art. 27n
 
@@ -1702,7 +1702,7 @@ Le Conseil fédéral édicte une ordonnance sur l’organisation de chaque dépa
 et de la Chancellerie fédérale. Cette ordonnance règle notamment:
 24
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 172.010.1
 
@@ -1786,7 +1786,7 @@ la préparation et l’établissement d’actes législatifs fédéraux;
 e.
 
 les principes de l’attribution des compétences décisionnelles au niveau adéquat;
-Nouvelle teneur selon le ch. I de l'O du 30 juin 2010, en vigueur depuis le 1er août 2010
+Nouvelle teneur selon le ch. I de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010
 (RO 2010 3175).
 Introduite par le ch. I de l’O du 21 août 2002, en vigueur depuis le 1er oct. 2002
 (RO 2002 2827).
@@ -1871,21 +1871,17 @@ Introduit par le ch. 2 de l’annexe à l’O du 19 déc. 2003, en vigueur depui
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 19 déc. 2003, en vigueur depuis le
 1er fév. 2004 (RO 2004 433).
 
-Organisation du gouvernement et de l’administration. O
-
-Section 350
+O sur l’organisation du gouvernement et de l’administration
 
 172.010.1
 
-…
-
+Section 350
 Art. 32
+Abrogé
 
 Section 451
-
-…
-
 Art. 33
+Abrogé
 
 Section 5
 
@@ -1955,7 +1951,7 @@ prochain renouvellement intégral, conformément à l’art. 57d LOGA.
 RO 2009 6137
 RO 2010 3175
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 172.010.1
 Annexe 157
@@ -1996,12 +1992,13 @@ Aucune
 
 57
 
-Nouvelle teneur selon le ch. II al. 1 de l'O du 30 juin 2010 (RO 2010 3175). Selon le ch. II
-al. 3 de ladite modification, si le rattachement à l’administration décentralisée d’une unité
-administrative au sens de l’annexe 1 a des effets sur le statut de la caisse de pensions de
-cette unité, ceux-ci ne se réalisent qu’avec la modification des dispositions d’organisation
-de la loi spécifique. Mise à jour selon le ch. I de l'O du 27 oct. 2010 (RO 2010 5047) et
-l’art. 15 de l’O du 20 avril 2011, en vigueur depuis le 15 mai 2011 (RO 2011 1631).
+Nouvelle teneur selon le ch. II al. 1 de l’O du 30 juin 2010 (RO 2010 3175). Selon le
+ch. II al. 3 de ladite modification, si le rattachement à l’administration décentralisée d’une
+unité administrative au sens de l’annexe 1 a des effets sur le statut de la caisse de pensions
+de cette unité, ceux-ci ne se réalisent qu’avec la modification des dispositions
+d’organisation de la loi spécifique. Mise à jour selon le ch. I de l’O du 27 oct. 2010
+(RO 2010 5047), l’art. 15 de l’O du 20 avril 2011 (RO 2011 1631) et le ch. II de l’O du
+17 août 2011, en vigueur depuis le 1er sept. 2011 (RO 2011 3787).
 
 29
 
@@ -2053,7 +2050,7 @@ Direcziun consulara (DC)
 
 30
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 2.
 
@@ -2149,7 +2146,7 @@ cuntrada (WSL)
 
 32
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 172.010.1
 
@@ -2223,7 +2220,7 @@ Uffizi federal da metrologia (METAS)
 Unités de l’administration fédérale décentralisée:
 2.1 Unités administratives sans personnalité juridique devenues
 autonomes sur le plan organisationnel:
-2.1.1 ...
+2.1.1 …
 2.1.2 Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF)
 Service Surveillance de la correspondance par poste et
 télécommunication (SCPT)
@@ -2247,7 +2244,7 @@ Institut Federal da Proprietad Intellectuala (IPI)
 
 34
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 172.010.1
 
@@ -2342,7 +2339,7 @@ Uffizi federal da protecziun da la populaziun (UFPP)
 
 36
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 172.010.1
 
@@ -2404,6 +2401,10 @@ Uffizi federal d’informatica e da telecommunicaziun (UFIT)
 Office fédéral des constructions et de la logistique (OFCL)
 Ufficio federale delle costruzioni e della logistica (UFCL)
 Uffizi federal per edifizis e logistica (UFEL)
+1.9 Informatikstrategieorgan des Bundes (ISB)
+Unité de stratégie informatique de la Confédération (USIC)
+Organo strategia informatica della Confederazione (OSIC)
+Organ da strategia informatica da la Confederaziun (OSIC)
 2.
 
 Unités de l’administration fédérale décentralisée:
@@ -2436,7 +2437,7 @@ Aucune
 
 38
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 172.010.1
 
@@ -2522,7 +2523,7 @@ Aucune
 
 40
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 172.010.1
 
@@ -2607,7 +2608,7 @@ Aucune
 
 42
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 172.010.1
 
@@ -2667,8 +2668,9 @@ Commission des produits radiopharmaceutiques
 
 58
 
-Introduite par l'O du 27 nov. 2009 (RO 2009 6137). Nouvelle teneur selon le ch. II al. 1
-de l'O du 30 juin 2010 (RO 2010 3175). Voir aussi les disp. trans. de la modification, cidevant. Mise à jour selon le ch. I des O du 20 oct. 2010 (RO 2010 4961), du 20 avril 2011
+Introduite par l’O du 27 nov. 2009 (RO 2009 6137). Nouvelle teneur selon le ch. II al. 1
+de l’O du 30 juin 2010 (RO 2010 3175). Voir aussi les disp. trans. de la mod. ci-devant.
+Mise à jour selon le ch. I des O du 20 oct. 2010 (RO 2010 4961), du 20 avril 2011
 (RO 2011 1941), et du 10 juin 2011, en vigueur depuis le 1er août 2011 (RO 2011 3319).
 
 43
@@ -2742,7 +2744,7 @@ Commission d’examen de pharmacie
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 1.3
 
@@ -2865,7 +2867,7 @@ Commission fédérale des bourses pour étudiants étrangers
 
 172.010.1
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 Département
 compétent
@@ -3012,14 +3014,14 @@ DFJP
 
 48
 
-Organisation du gouvernement et de l’administration. O
+O sur l’organisation du gouvernement et de l’administration
 
 172.010.1
 Annexe 360
 
 60
 
-Introduite par l'O du 27 nov. 2009 (RO 2009 6137). Abrogée par le ch. II al. 2 de l'O du
+Introduite par l’O du 27 nov. 2009 (RO 2009 6137). Abrogée par le ch. II al. 2 de l’O du
 30 juin 2010, avec effet au 1er août 2010 (RO 2010 3175).
 
 49

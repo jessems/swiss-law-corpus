@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110801-it-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 1° agosto 2011)
+del 25 novembre 1998 (Stato 1° settembre 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43, 47 e 57g capoverso 1 della legge del 21 marzo 19971
@@ -1020,9 +1020,7 @@ Art. 17
 Pianificazione
 (art. 6 cpv. 1, 25 cpv. 2 lett. a, 32 lett. a, 36 cpv. 1, 51, 52 LOGA)
 
-1 Il Consiglio federale stabilisce le priorità, gli obiettivi e i mezzi delle pianifica-
-
-zioni.
+1 Il Consiglio federale stabilisce le priorità, gli obiettivi e i mezzi delle pianificazioni.
 2 Le pianificazioni del Consiglio federale constano di:
 
 a.
@@ -1913,8 +1911,8 @@ n. II cpv. 3 se l’attribuzione di un’unità amministrativa all’Amministraz
 decentralizzata conformemente all’all. 1 ha ripercussioni sullo statuto della cassa pensioni
 di tale unità, queste hanno effetto soltanto con la modifica delle pertinenti disposizioni
 organizzative nella legge speciale. Aggiornato dal n. I dell’O del 27 ott. 2010 (RU 2010
-5047)e dall'art. 15 dell'O del 20 apr. 2011 sull’organizzazione del Dipartimento federale
-degli affari esteri, in vigore dal 15 mag. 2011 (RU 2011 1631).
+5047), dall’art. 15 dell’O del 20 apr. 2011 sull’organizzazione del DFAE (RU 2011 1631)
+e dal n. II dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
 
 Organizzazione del Governo e dell’Amministrazione. O
 
@@ -2135,7 +2133,7 @@ Unità amministrative dell’Amministrazione federale
 decentralizzata:
 2.1 Unità amministrative senza personalità giuridica autonome
 sul piano organizzativo:
-2.1.1 ...
+2.1.1 …
 2.1.2 Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF)
 Service Surveillance de la correspondance par poste et
 télécommunication (SCPT)
@@ -2254,17 +2252,18 @@ Uffizi federal da protecziun da la populaziun (UFPP)
 Office fédéral du sport (OFSPO)
 Ufficio federale dello sport (UFSPO)
 Uffizi federal da sport (UFSPO)
-2.
-
-Unità amministrative dell’Amministrazione federale
-decentralizzata:
-Nessuna
 
 35
 
 172.010.1
 
+2.
+
 Organizzazione dell’Amministrazione federale
+
+Unità amministrative dell’Amministrazione federale
+decentralizzata:
+Nessuna
 
 V. Eidgenössisches Finanzdepartement (EFD)
 Département fédéral des finances (DFF)
@@ -2304,18 +2303,22 @@ Office fédéral de l’informatique et de la télécommunication
 Ufficio federale dell’informatica e della telecomunicazione
 (UFIT)
 Uffizi federal d’informatica e da telecommunicaziun (UFIT)
-1.8 Bundesamt für Bauten und Logistik (BBL)
-Office fédéral des constructions et de la logistique (OFCL)
-Ufficio federale delle costruzioni e della logistica (UFCL)
-Uffizi federal per edifizis e logistica (UFEL)
 
 36
 
 Organizzazione del Governo e dell’Amministrazione. O
 
-2.
-
 172.010.1
+
+1.8 Bundesamt für Bauten und Logistik (BBL)
+Office fédéral des constructions et de la logistique (OFCL)
+Ufficio federale delle costruzioni e della logistica (UFCL)
+Uffizi federal per edifizis e logistica (UFEL)
+1.9 Informatikstrategieorgan des Bundes (ISB)
+Unité de stratégie informatique de la Confédération (USIC)
+Organo strategia informatica della Confederazione (OSIC)
+Organ da strategia informatica da la Confederaziun (OSIC)
+2.
 
 Unità amministrative dell’Amministrazione federale
 decentralizzata:
@@ -2345,6 +2348,12 @@ Cassa federala da pensiun PUBLICA
 Confederazione:
 Nessuna
 
+37
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
 VI. Eidgenössisches Volkswirtschaftsdepartement (EVD)
 Département fédéral de l’économie (DFE)
 Dipartimento federale dell’economia (DFE)
@@ -2360,13 +2369,6 @@ Secretariat general (SG-DFE)
 Surveillance des prix (SPR)
 Sorveglianza dei prezzi (SPR)
 Surveglianza dals pretschs (SPR)
-
-37
-
-172.010.1
-
-Organizzazione dell’Amministrazione federale
-
 1.3 Staatssekretariat für Wirtschaft (SECO)
 Secrétariat d’Etat à l’économie (SECO)
 Segreteria di Stato dell’economia (SECO)
@@ -2395,7 +2397,14 @@ Uffizi federal per il provediment economic dal pajais (UFPE)
 Office fédéral du logement (OFL)
 Ufficio federale delle abitazioni (UFAB)
 Uffizi federal d’abitaziuns (UFAB)
+
+38
+
+Organizzazione del Governo e dell’Amministrazione. O
+
 2.
+
+172.010.1
 
 Unità amministrative dell’Amministrazione federale
 decentralizzata:
@@ -2411,13 +2420,6 @@ Svizra Turissem (ST)
 Société suisse de crédit hôtelier (SCH)
 Società svizzera di credito alberghiero (SCA)
 Societad svizra da credit d’hotel (SCH)
-
-38
-
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-
 2.2.3 Schweizerische Exportrisikoversicherung (SERV)
 Assurance suisse contre les risques à l’exportation (ASRE)
 Assicurazione svizzera contro i rischi delle esportazioni
@@ -2431,6 +2433,13 @@ Institut federal da scola auta per la furmaziun professiunala (IFFP)
 2.3 Società anonime con una partecipazione maggioritaria della
 Confederazione:
 Nessuna
+
+39
+
+172.010.1
+
+Organizzazione dell’Amministrazione federale
+
 VII. Eidgenössisches Departement für Umwelt, Verkehr, Energie
 und Kommunikation (UVEK)
 Département fédéral de l’environnement, des transports, de l’énergie
@@ -2458,13 +2467,6 @@ Uffizi federal d’aviatica civila (UFAC)
 Office fédéral de l’énergie (OFEN)
 Ufficio federale dell’energia (UFE)
 Uffizi federal d’energia (UFE)
-
-39
-
-172.010.1
-
-Organizzazione dell’Amministrazione federale
-
 1.5 Bundesamt für Strassen (ASTRA)
 Office fédéral des routes (OFROU)
 Ufficio federale delle strade (USTRA)
@@ -2481,7 +2483,14 @@ Uffizi federal d’ambient (UFAM)
 Office fédéral du développement territorial (ARE)
 Ufficio federale dello sviluppo territoriale (ARE)
 Uffizi federal da svilup dal territori (ARE)
+
+40
+
+Organizzazione del Governo e dell’Amministrazione. O
+
 2.
+
+172.010.1
 
 Unità amministrative dell’Amministrazione federale
 decentralizzata:
@@ -2507,11 +2516,11 @@ Inspecturat federal per la segirezza nucleara (IFSN)
 Confederazione:
 Nessuna
 
-40
-
-Organizzazione del Governo e dell’Amministrazione. O
+41
 
 172.010.1
+
+Organizzazione dell’Amministrazione federale
 
 Allegato 259
 (art. 8 cpv. 2, 8n cpv. 2, 8o cpv. 2, 8p cpv. 2 e 8q cpv. 2)
@@ -2557,6 +2566,8 @@ DATEC
 
 59
 
+42
+
 Commissione federale per la ricerca energetica
 Commissione federale per la sicurezza biologica
 Commissione federale d’etica per la biotecnologia nel settore non
@@ -2568,17 +2579,15 @@ Commissione di esperti in ecotossicologia
 Introdotto dall’O del 27 nov. 2009 (RU 2009 6137). Nuovo testo giusta il n. II cpv. 1
 dell’O del 30 giu. 2010 (RU 2010 3175). Aggiornato dai n. I delle O del 20 nov. 2010
 (RU 2010 4961), del 20 apr. 2011 (RU 2011 1941) e del 10 giu. 2011, in vigore dal
-1° ago. 2011 (RU 2011 3319).
-Vedi anche la disp. trans. della mod. del 30 giu. 2010 qui avanti.
+1° ago. 2011 (RU 2011 3319). Vedi anche la disp. trans. della mod. del 30 giu. 2010 qui
+avanti.
 
-41
-
-172.010.1
+Organizzazione del Governo e dell’Amministrazione. O
 
 Dipartimento
 competente
 
-Organizzazione dell’Amministrazione federale
+172.010.1
 
 Commissione extraparlamentare
 
@@ -2630,16 +2639,15 @@ Commissione federale degli ingegneri geometri
 
 60
 
-42
-
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv.
 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
 
-Organizzazione del Governo e dell’Amministrazione. O
-
-1.3
+43
 
 172.010.1
+1.3
+
+Organizzazione dell’Amministrazione federale
 
 Categoria S1, diaria 200 franchi
 
@@ -2689,11 +2697,12 @@ Commissione della statistica federale
 Commissione per il promovimento dell’istruzione dei giovani Svizzeri all’estero
 Commissione delle statistiche dell’assicurazione contro gli infortuni
 Comitato nazionale svizzero del Codex Alimentarius
-43
+
+44
+
+Organizzazione del Governo e dell’Amministrazione. O
 
 172.010.1
-
-Organizzazione dell’Amministrazione federale
 
 Dipartimento
 competente
@@ -2742,12 +2751,11 @@ Comitato svizzero per la FAO
 Commissione tripartita federale per le misure accompagnatorie alla
 libera circolazione delle persone
 Commissione di periti doganali
-
-44
+45
 
 172.010.1
 
-Organizzazione del Governo e dell’Amministrazione. O
+Organizzazione dell’Amministrazione federale
 
 Dipartimento
 competente
@@ -2771,7 +2779,8 @@ Commissione federale dello sport
 Commissione federale delle inchieste presso i giovani e le reclute
 Commissione per gli impieghi militari della Svizzera per il promovimento internazionale della pace
 Commissione dell’armamento
-Commissione del servizio militare non armato per motivi di coscienza
+Commissione del servizio militare non armato per motivi di
+coscienza
 
 2. Commissioni di vigilanza sul mercato: categoria di indennizzo,
 importo forfetario e attribuzione ai dipartimenti
@@ -2854,11 +2863,11 @@ DATEC
 
 DFGP
 
-45
+46
 
 172.010.1
 
-Organizzazione dell’Amministrazione federale
+Organizzazione del Governo e dell’Amministrazione. O
 
 Dipartimento Commissione extraparlamentare
 competente
@@ -2886,8 +2895,6 @@ M1
 DATEC
 DATEC
 
-46
-
 Commissione d’arbitrato
 in materia ferroviaria
 Commissione Uffici
@@ -2898,20 +2905,17 @@ radiotelevisiva
 
 120 000
 
-Organizzazione del Governo e dell’Amministrazione. O
-
-172.010.1
-Allegato 361
-
-61
-
-Introdotto dall’O del 27 nov. 2009 (RU 2009 6137). Abrogato dal n. II cpv. 2 dell’O del
-30 giu. 2010, con effetto dal 1° ago. 2010 (RU 2010 3175).
-
 47
 
 172.010.1
 
+Organizzazione dell’Amministrazione federale
+
+Allegato 361
+
+61
+
 48
 
-Organizzazione dell’Amministrazione federale
+Introdotto dall’O del 27 nov. 2009 (RU 2009 6137). Abrogato dal n. II cpv. 2 dell’O del
+30 giu. 2010, con effetto dal 1° ago. 2010 (RU 2010 3175).
