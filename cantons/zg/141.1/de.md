@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "141.1"
 title: "Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrats"
 lang: "de"
-version: "2010-08-04"
-source: "https://bgs.zg.ch/api/de/texts_of_law/141.1/versions/15/show_as_json"
+version: "2011-09-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/141.1/versions/459/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20641"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrates
 
-Vom 1. Dezember 1932 (Stand 4. August 2010)
+Vom 1. Dezember 1932 (Stand 1. September 2011)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -150,22 +150,26 @@ beschliesst:
 
 ###### § 18 Staatswirtschaftskommission
 
-<sup>1</sup> Die Staatswirtschaftskommission besteht aus sieben Mitgliedern und hat folgende Befugnisse:
+<sup>1</sup> Die Staatswirtschaftskommission besteht aus sieben Mitgliedern und beaufsichtigt die Regierung, Verwaltung, Gerichte und Anstalten in folgenden Bereichen: \*
 
-- 1. \* sie prüft die Voranschläge des Staates und seiner Anstalten;
-- 2. sie prüft den Rechenschaftsbericht des Regierungsrates, wie auch die Verwaltungsberichte der staatlichen Anstalten;
-- 3. \* sie prüft die Rechnung des Staates und seiner Anstalten;
-- 4. \* sie prüft die Nachtragskreditbegehren;
-- 5. \* sie gibt ihren Bericht zu jedem Antrag oder Gesetzesvorschlag ab, der die Einnahmen oder Ausgaben einmalig um Fr. 100 000.– oder wiederkehrend um Fr. 20 000.– beeinflusst;
-- 6. sie kann die Anstalten des Staates nach vorheriger Mitteilung an die zuständige Direktion besichtigen;
-- 7. sie kann ausserdem Anträge stellen auf Erlass von Gesetzen, Verordnungen und Beschlüssen über die verschiedenen Verwaltungszweige;
-- 8. \* sie prüft die Globalbudgets und die Leistungsaufträge der Pilotämter oder -abteilungen des Projektes Pragma (Verwaltungsführung mit Leistungsauftrag und Globalbudget).
+- 1. \* Budgets des Staates und seiner Anstalten;
+- 2. \* Leistungsaufträge;
+- 3. \* Rechenschaftsbericht des Regierungsrates inklusive die Berichterstattung zum Erreichungsgrad der Leistungsaufträge sowie die Verwaltungsberichte der staatlichen Anstalten;
+- 4. \* Rechnung des Staates und seiner Anstalten;
+- 5. \* Nachtragskreditbegehren;
+- 6. \* Anträge und Gesetzesvorschläge, welche die Einnahmen oder Ausgaben einmalig um mehr als Fr. 100'000 oder wiederkehrend um mehr als Fr. 20'000 beeinflussen.
+- 7. \* …
+- 8. \* …
 
-<sup>2</sup> Für die Behandlung der unter Ziffern 1 bis 3 von Absatz 1 angeführten Geschäfte, nämlich Voranschlag, Rechenschaftsbericht und Staatsrechnung, wird die Staatswirtschaftskommission um acht auf 15 Mitglieder erweitert. Die Wahl dieser zusätzlichen Mitglieder erfolgt für die ganze Amtsdauer. \*
+<sup>2</sup> Sie verschafft sich einen vertieften Einblick in die Vorlagen der Regierung und der Gerichte (Gesetzmässigkeit, Sparsamkeit, Wirtschaftlichkeit, Wirksamkeit, Plausibilität), berät die Vorlagen und erstattet dazu Berichte und Anträge an den Kantonsrat. \*
 
-<sup>3</sup> Bei der Prüfung des Rechenschaftsberichtes und der Rechnung teilen sich die Mitglieder in die Arbeit, bevor sie zur Beratung zusammentreten. \*
+<sup>3</sup> Sie kann die Amtsstellen und Anstalten des Staates nach vorheriger Mitteilungan die zuständige Direktion visitieren. \*
 
-<sup>4</sup> Die Kommission teilt dem Kantonsrat und dem Regierungsrat ihren Bericht und Antrag rechtzeitig schriftlich mit. \*
+<sup>4</sup> Sie kann Anträge stellen auf Erlass von Gesetzen und Beschlüssen über die verschiedenen Verwaltungszweige. \*
+
+<sup>5</sup> Für die Behandlung der unter Ziffer 1 bis 4 von Absatz 1 angeführten Geschäfte wird die Staatswirtschaftskommission um acht auf 15 Mitglieder erweitert. Die Wahl der zusätzlichen Mitglieder erfolgt für die ganze Amtsdauer. \*
+
+<sup>6</sup> Die Mitglieder der erweiterten Staatswirtschaftskommission koordinieren ihre Aufsichtstätigkeit, bevor sie zur Beratung zusammentreten. \*
 
 ###### § 19 \* Justizprüfungskommission
 
@@ -687,6 +691,20 @@ GS 13, 49
 | 24.09.2009 | 05.12.2009 | § 7 Abs. 3 | geändert | GS 30, 333 |
 | 24.09.2009 | 05.12.2009 | § 10 Abs. 1 | geändert | GS 30, 333 |
 | 24.09.2009 | 05.12.2009 | § 10 Abs. 2 | aufgehoben | GS 30, 333 |
+| 06.05.2010 | 01.09.2011 | § 18 Abs. 1 | geändert | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 18 Abs. 1, 1. | geändert | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 18 Abs. 1, 2. | geändert | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 18 Abs. 1, 3. | geändert | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 18 Abs. 1, 4. | geändert | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 18 Abs. 1, 5. | geändert | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 18 Abs. 1, 6. | geändert | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 18 Abs. 1, 7. | aufgehoben | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 18 Abs. 1, 8. | aufgehoben | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 18 Abs. 2 | geändert | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 18 Abs. 3 | geändert | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 18 Abs. 4 | geändert | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 18 Abs. 5 | eingefügt | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 18 Abs. 6 | eingefügt | GS 30, 735 |
 | 27.05.2010 | 04.08.2010 | § 19 Abs. 1 | geändert | GS 30, 551 |
 | 27.05.2010 | 04.08.2010 | § 19 Abs. 2, d) | eingefügt | GS 30, 551 |
 
@@ -722,14 +740,28 @@ GS 13, 49
 | § 17 Abs. 1, 4. | 28.01.2004 | 01.05.2004 | eingefügt | GS 28, 15 |
 | § 17 Abs. 2 | 31.10.1991 | 01.01.1992 | geändert | GS 23, 841 |
 | § 17 Abs. 3 | 26.10.2006 | 04.11.2006 | eingefügt | GS 28, 805 |
+| § 18 Abs. 1 | 06.05.2010 | 01.09.2011 | geändert | GS 30, 735 |
 | § 18 Abs. 1, 1. | 31.10.1991 | 01.01.1992 | geändert | GS 23, 841 |
+| § 18 Abs. 1, 1. | 06.05.2010 | 01.09.2011 | geändert | GS 30, 735 |
+| § 18 Abs. 1, 2. | 06.05.2010 | 01.09.2011 | geändert | GS 30, 735 |
 | § 18 Abs. 1, 3. | 31.10.1991 | 01.01.1992 | geändert | GS 23, 841 |
+| § 18 Abs. 1, 3. | 06.05.2010 | 01.09.2011 | geändert | GS 30, 735 |
 | § 18 Abs. 1, 4. | 29.05.1980 | 01.07.1980 | geändert | GS 21, 423 |
+| § 18 Abs. 1, 4. | 06.05.2010 | 01.09.2011 | geändert | GS 30, 735 |
 | § 18 Abs. 1, 5. | 31.08.2006 | 01.01.2007 | geändert | GS 28, 819 |
+| § 18 Abs. 1, 5. | 06.05.2010 | 01.09.2011 | geändert | GS 30, 735 |
+| § 18 Abs. 1, 6. | 06.05.2010 | 01.09.2011 | geändert | GS 30, 735 |
+| § 18 Abs. 1, 7. | 06.05.2010 | 01.09.2011 | aufgehoben | GS 30, 735 |
 | § 18 Abs. 1, 8. | 27.05.2004 | 01.01.2005 | eingefügt | GS 28, 161 |
+| § 18 Abs. 1, 8. | 06.05.2010 | 01.09.2011 | aufgehoben | GS 30, 735 |
 | § 18 Abs. 2 | 29.05.1980 | 01.07.1980 | geändert | GS 21, 423 |
+| § 18 Abs. 2 | 06.05.2010 | 01.09.2011 | geändert | GS 30, 735 |
 | § 18 Abs. 3 | 31.10.1991 | 01.01.1992 | geändert | GS 23, 841 |
+| § 18 Abs. 3 | 06.05.2010 | 01.09.2011 | geändert | GS 30, 735 |
 | § 18 Abs. 4 | 31.10.1991 | 01.01.1992 | geändert | GS 23, 841 |
+| § 18 Abs. 4 | 06.05.2010 | 01.09.2011 | geändert | GS 30, 735 |
+| § 18 Abs. 5 | 06.05.2010 | 01.09.2011 | eingefügt | GS 30, 735 |
+| § 18 Abs. 6 | 06.05.2010 | 01.09.2011 | eingefügt | GS 30, 735 |
 | § 19 | 31.10.1991 | 01.01.1992 | totalrevidiert | GS 23, 841 |
 | § 19 Abs. 1 | 27.05.2010 | 04.08.2010 | geändert | GS 30, 551 |
 | § 19 Abs. 2, c) | 25.01.2007 | 01.01.2008 | eingefügt | GS 29, 166 |
