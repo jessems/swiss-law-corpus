@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.72.21"
 title: "Beschluss über die Einreihung der Funktionen des Staatspersonals"
 lang: "fr"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/20975/fr"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/20978/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4794"
 format: "pdf"
 ---
@@ -38,8 +38,12 @@ Les fonctions du personnel de l’Etat sont classées d’après le tableau en
 annexe.
 Art. 3
 Fonctions de référence
-Les fonctions énumérées dans le tableau de classification sont des
-fonctions de référence.
+Les fonctions énumérées dans le tableau de classification sont des fonctions
+de référence.
+Art. 4
+Attribution des classes initiales et des classes de sélection
+1 Les classes attribuées par le tableau de classification aux fonctions de
+référence sont des classes de fonction (art. 14 let. b LTP).
 
 1
 
@@ -47,17 +51,15 @@ Personnel de l'Etat, classification des fonctions – A
 
 122.72.21
 
-Art. 4
-Attribution des classes initiales et des classes de sélection
-1 Les classes attribuées par le tableau de classification aux fonctions de
-référence sont des classes de fonction (art. 14 let. b LTP).
-2 Les classes initiales (art. 14 let. a LTP) attribuées aux fonctions de
+2
+
+Les classes initiales (art. 14 let. a LTP) attribuées aux fonctions de
 référence sont les classes de traitement immédiatement inférieures aux
 classes de fonction fixées par le tableau de classification.
 2bis Pour les collaborateurs engagés après le 1er mars 1994, les classes
 initiales (art. 14 let. a LTP) attribuées aux fonctions de référence sont les
-classes de traitement situées deux classes en dessous des classes de
-fonction fixées par le tableau de classification.
+classes de traitement situées deux classes en dessous des classes de fonction
+fixées par le tableau de classification.
 3 Les classes de sélection (art. 14 let. c LTP) attribuées aux fonctions de
 référence sont les classes de traitement immédiatement supérieures aux
 classes de fonction fixées par le tableau de classification. Toutefois, le
@@ -76,36 +78,48 @@ Conseil d’Etat.
 d’Etat et distribuées aux autorités d’engagement ainsi qu’au Service du
 personnel et d’organisation.
 Art. 6
+
 Rattachement des postes de travail
+
 Chaque poste de travail est rattaché à une fonction de référence et à une
 classe de fonction conformément au tableau de classification et aux
 directives adoptées par le Conseil d’Etat en vertu de l’article 5 al. 2.
 Art. 7
+
 Information
+
 Lors de l’entrée en vigueur du présent arrêté, le collaborateur reçoit une
 information indiquant son rattachement à une fonction de référence.
 Art. 8
+
 Modification de la classification
+
 Les modifications de la classification telle qu’elle résulte du tableau de
 classification et des directives adoptées par le Conseil d’Etat sont soumises
 à la procédure prévue par le règlement du 11 juin 1991 relatif à la
+procédure d’évaluation et de classification des fonctions du personnel de
+l’Etat.
+Art. 9
+
+Abrogation
+
+Les arrêtés sectoriels et individuels de classification sont abrogés.
 
 2
 
 Personnel de l'Etat, classification des fonctions – A
 
+Art. 10
+
 122.72.21
 
-procédure d’évaluation et de classification des fonctions du personnel de
-l’Etat.
-Art. 9
-Abrogation
-Les arrêtés sectoriels et individuels de classification sont abrogés.
-Art. 10
 Entrée en vigueur et publication
+
 1 Cet arrêté entre en vigueur le 1er janvier 1991.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
 imprimé en livrets.
+
 ———————
 
 Classification des fonctions du personnel de l’Etat de
@@ -135,6 +149,7 @@ Etablissement cantonal des assurances sociales (ECAS)
 2 30
 2 35
 2 40
+2 50
 
 Justice – police – prison
 Justice
@@ -142,14 +157,6 @@ Gendarmerie
 Sûreté
 Services généraux
 Prisons
-3
-
-Personnel de l'Etat, classification des fonctions – A
-
-122.72.21
-
-2 50
-
 Etablissements de Bellechasse (EB)
 
 3 00
@@ -157,6 +164,18 @@ Etablissements de Bellechasse (EB)
 3 20
 3 30
 3 35
+
+Enseignement
+Ecoles enfantines et primaires
+Ecoles du cycle d’orientation (CO)
+Enseignement professionnel (selon OFFT)
+Ecoles professionnelles (EPAI, EPAC, EM)
+3
+
+Personnel de l'Etat, classification des fonctions – A
+
+122.72.21
+
 3 40
 3 45
 3 47
@@ -165,11 +184,6 @@ Etablissements de Bellechasse (EB)
 3 70
 3 80
 
-Enseignement
-Ecoles enfantines et primaires
-Ecoles du cycle d’orientation (CO)
-Enseignement professionnel (selon OFFT)
-Ecoles professionnelles (EPAI, EPAC, EM)
 Haute Ecole fribourgeoise de technique et de gestion (HEF-TG)
 Haute Ecole pédagogique (HEP)
 Hautes écoles spécialisées HE (HEF-TG, HEP, EPS)
@@ -208,17 +222,6 @@ Arsenal (ARS)
 5 10
 5 20
 5 25
-
-Technique et scientifique
-Domaine général technique et scientifique
-Musée – monuments historiques
-Archéologie
-4
-
-Personnel de l'Etat, classification des fonctions – A
-
-122.72.21
-
 5 30
 5 35
 5 40
@@ -226,12 +229,20 @@ Personnel de l'Etat, classification des fonctions – A
 5 50
 5 55
 
+Technique et scientifique
+Domaine général technique et scientifique
+Musée – monuments historiques
+Archéologie
 Forêts
 Laboratoire
 Protection civile (PC)
 Informatique
 Institut agricole de l’Etat de Fribourg
 Etablissement cantonal d’assurance des bâtiments (ECAB)
+
+4
+
+Personnel de l'Etat, classification des fonctions – A
 
 6 00
 6 10
@@ -242,6 +253,8 @@ Etablissement cantonal d’assurance des bâtiments (ECAB)
 6 33
 6 34
 6 35
+
+122.72.21
 
 Médical-paramédical-social
 Personnel extrahospitalier
@@ -282,17 +295,25 @@ ECAB
 Etablissement cantonal d’assurance des bâtiments
 ECAS
 Etablissement cantonal des assurances sociales
+EIA
+Ecole d’ingénieurs et d’architectes
+EM
+Ecole des métiers
+EP
+Ecole professionnelle
+EPF
+Ecole polytechnique fédérale
+ET
+Ecole technique
+ETS
+Ecole technique supérieure
+HEF-TG Haute Ecole fribourgeoise de technique et de gestion
 5
+
+122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-EIA
-EM
-EP
-EPF
-ET
-ETS
-HEF-TG
 HEP
 HES
 IAG
@@ -308,15 +329,6 @@ SCC
 SITel
 Uni
 
-122.72.21
-
-Ecole d’ingénieurs et d’architectes
-Ecole des métiers
-Ecole professionnelle
-Ecole polytechnique fédérale
-Ecole technique
-Ecole technique supérieure
-Haute Ecole fribourgeoise de technique et de gestion
 Haute Ecole pédagogique
 Hautes écoles spécialisées
 Institut agricole de l’Etat de Fribourg, à Grangeneuve
@@ -339,6 +351,28 @@ Fribourg
 Les fonctions dont les classes sont spécifiées par la lettre « m » ont fait
 l’objet d’une évaluation selon Evalfri, et le Conseil d’Etat a modifié la
 classification existant au moment de l’évaluation.
+Les fonctions dont les classes sont spécifiées par la lettre « c » ont fait
+l’objet d’une évaluation selon Evalfri, et le Conseil d’Etat a confirmé la
+classification existant au moment de l’évaluation.
+1 00
+1 10
+010
+030
+050
+
+Fonctions :
+
+CL
+
+Administration
+Administration générale
+Aide de bureau
+Employé/e de bureau
+Téléphoniste réceptionniste
+
+03–05
+06–08
+06–08
 
 6
 
@@ -346,16 +380,6 @@ classification existant au moment de l’évaluation.
 
 Personnel de l'Etat, classification des fonctions – A
 
-Les fonctions dont les classes sont spécifiées par la lettre « c » ont fait
-l’objet d’une évaluation selon Evalfri, et le Conseil d’Etat a confirmé la
-classification existant au moment de l’évaluation.
-Fonctions :
-
-1 00
-1 10
-010
-030
-050
 070
 090
 110
@@ -377,12 +401,19 @@ Fonctions :
 410
 430
 450
+490
+510
+530
+550
+570
+590
+610
+630
 
-Administration
-Administration générale
-Aide de bureau
-Employé/e de bureau
-Téléphoniste réceptionniste
+Fonctions :
+
+CL
+
 Huissier/ière
 Secrétaire
 Secrétaire de direction
@@ -406,12 +437,10 @@ Collaborateur/trice scientifique
 universitaire
 Juriste
 Economiste
+Adjoint/e du chef de service
+Adjoint/e du directeur *
+Adjoint/e de l’administrateur *
 
-CL
-
-03–05
-06–08
-06–08
 10–14
 08–12
 14–16
@@ -419,6 +448,12 @@ CL
 08–12
 10–14
 16–18
+
+...
+Chef de service adjoint/e
+Directeur/trice adjoint/e *
+Administrateur/trice adjoint/e *
+Conservateur/trice du registre foncier
 
 c
 
@@ -438,21 +473,19 @@ c
 20–24
 20–24
 20–24
-
+16–26
+23–26
+23–26
+20–30
+27–30
+27–30
+24–30
 7
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-490
-510
-530
-550
-570
-590
-610
-630
 650
 670
 690
@@ -464,19 +497,6 @@ Fonctions :
 
 CL
 
-Adjoint/e du chef de service
-Adjoint/e du directeur *
-Adjoint/e de l’administrateur *
-...
-Chef de service adjoint/e
-Directeur/trice adjoint/e *
-Administrateur/trice adjoint/e *
-
-16–26
-23–26
-23–26
-
-Conservateur/trice du registre foncier
 Conseiller/ère scientifique
 Conseiller/ère juridique
 Conseiller/ère économique
@@ -487,6 +507,13 @@ culturelle
 Secrétaire général/e
 Directeur/trice *
 Administrateur/trice *
+
+26–30
+26–30
+26–30
+24–34
+28–30
+25–28
 
 730
 750
@@ -506,6 +533,14 @@ Lieutenant/e de préfet
 050
 070
 090
+110
+130
+150
+1 40
+010
+030
+050
+070
 
 Traduction
 Interprète
@@ -517,17 +552,15 @@ Secrétaire comptable
 Caissier/ière
 Chef du service financier de district
 Inspecteur/trice financier/ière
+Comptable
+Chef comptable
+Chef de la comptabilité générale de l’Etat
+Taxation – contrôle – révision
+Taxateur/trice assurance-chômage
+Taxateur/trice fiscal/e
+Contrôleur/euse fiscal/e
+Taxateur/trice fiscal/e principal/e
 
-20–30
-27–30
-27–30
-24–30
-26–30
-26–30
-26–30
-24–34
-28–30
-25–28
 33
 30–34
 30–34
@@ -541,26 +574,29 @@ Inspecteur/trice financier/ière
 12–14
 18
 18–22
+13–16
+18–22
+29–30
+10–12
+12–15
+11–15
+16–17
 
 m
 
 m
 
 m
+
+m
+m
+
 8
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-110
-130
-150
-1 40
-010
-030
-050
-070
 090
 110
 130
@@ -583,19 +619,18 @@ Personnel de l'Etat, classification des fonctions – A
 010
 050
 1 60
+010
+030
+050
+060
+2 00
+2 10
+010
 
 Fonctions :
 
 CL
 
-Comptable
-Chef comptable
-Chef de la comptabilité générale de l’Etat
-Taxation – contrôle – révision
-Taxateur/trice assurance-chômage
-Taxateur/trice fiscal/e
-Contrôleur/euse fiscal/e
-Taxateur/trice fiscal/e principal/e
 Contrôleur/euse fiscal/e principal/e
 Aide-réviseur
 Réviseur
@@ -619,14 +654,15 @@ Conseiller/ère en personnel ORP
 Chef/fe de groupe ORP
 Etablissement cantonal des assurances
 sociales (ECAS)
+Secrétaire taxateur/trice ECAS
+Chef/fe de groupe ECAS
+Chef/fe de secteur ECAS
+Conseiller/ère en réadaptation
+professionnelle
+Justice – police – prison
+Justice
+Substitut/e à l’Office des poursuites
 
-13–16
-18–22
-29–30
-10–12
-12–15
-11–15
-16–17
 16–17
 14–16
 19–23
@@ -634,10 +670,6 @@ sociales (ECAS)
 20–25
 24–27
 28–29
-
-m
-m
-
 08–09
 09–10
 08–11
@@ -653,19 +685,22 @@ m
 
 m
 
+10–12
+14
+16
+22
+
+m
+m
+m
+
+16–20
 9
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-010
-030
-050
-060
-2 00
-2 10
-010
 020
 030
 040
@@ -684,19 +719,20 @@ Personnel de l'Etat, classification des fonctions – A
 240
 280
 290
+310
+330
+2 20
+050
+070
+090
+210
+230
+290
 
 Fonctions :
 
 CL
 
-Secrétaire taxateur/trice ECAS
-Chef/fe de groupe ECAS
-Chef/fe de secteur ECAS
-Conseiller/ère en réadaptation
-professionnelle
-Justice – police – prison
-Justice
-Substitut/e à l’Office des poursuites
 Huissier/ière à l'Office des poursuites
 Substitut au Registre du commerce
 Huissier/ière-chef/fe de secteur à l'Office
@@ -706,8 +742,7 @@ Huissier/ière à l'Office des faillites
 Substitut à l’Office des faillites
 Préposé/e à l’Office des poursuites
 Greffier/ière adjoint/e
-Greffier/ière adjoint/e au Tribunal
-cantonal
+Greffier/ière adjoint/e au Tribunal cantonal
 Greffier/ière-chef/fe au Tribunal pénal des
 mineurs
 Greffier/ière-chef/fe au Tribunal
@@ -721,17 +756,16 @@ Procureur/e
 Juge ordinaire auprès du Tribunal des
 mesures de contrainte
 Président/e du Tribunal pénal des mineurs
+Président/e du Tribunal d’arrondissement
+...
+Gendarmerie
+Policier/ière
+Agent/e spécialisé/e
+Chef/fe de poste
+Chef/fe de groupe
+Sous-officier/ière spécialisé/e
+Chef/fe de section adjoint/e
 
-10–12
-14
-16
-22
-
-m
-m
-m
-
-16–20
 14
 12–16
 15
@@ -741,11 +775,11 @@ m
 22–26
 21–22
 23–24
+24–25
 
 m
 c
 
-24–25
 25–27
 25–27
 28–29
@@ -754,6 +788,18 @@ c
 33
 33
 33
+33
+
+14–16
+16–18
+15–16
+16–18
+18–20
+19
+
+m
+m
+m
 
 10
 
@@ -761,17 +807,6 @@ c
 
 Personnel de l'Etat, classification des fonctions – A
 
-Fonctions :
-
-310
-330
-2 20
-050
-070
-090
-210
-230
-290
 410
 430
 450
@@ -793,16 +828,20 @@ Fonctions :
 010
 020
 030
+070
+210
+230
+290
+410
+430
+470
+490
+510
 
-Président/e du Tribunal d’arrondissement
-...
-Gendarmerie
-Policier/ière
-Agent/e spécialisé/e
-Chef/fe de poste
-Chef/fe de groupe
-Sous-officier/ière spécialisé/e
-Chef/fe de section adjoint/e
+Fonctions :
+
+CL
+
 Chef/fe de section
 Officier/ière spécialisé/e
 Chef/fe de la police de la circulation
@@ -824,17 +863,16 @@ Services généraux
 Convoyeur/euse
 Chef/fe convoyeur/euse
 Hôtesse de police
+Agent/e spécialisé/e
+Chef/fe de groupe
+Sous-officier/ière spécialisé/e
+Chef/fe de section adjoint/e
+Chef/fe de section
+Officier/ière spécialisé/e
+Chef/fe de secteur
+Chef/fe des services généraux adjoint/e
+Chef/fe des services généraux
 
-CL
-
-33
-
-14–16
-16–18
-15–16
-16–18
-18–20
-19
 21–22
 22–24
 24–26
@@ -860,11 +898,15 @@ m
 10–12
 15
 10–12
-
-m
-
-m
-m
+16–18
+16–18
+18–20
+19
+20–21
+22–24
+22–24
+25
+27–29
 
 m
 
@@ -878,15 +920,8 @@ m
 
 Personnel de l'Etat, classification des fonctions – A
 
-070
-210
-230
-290
-410
-430
-470
-490
-510
+Fonctions :
+
 2 40
 010
 030
@@ -907,20 +942,14 @@ Personnel de l'Etat, classification des fonctions – A
 070
 110
 3 30
+010
+030
+3 35
+050
+070
+090
+3 40
 
-Fonctions :
-
-CL
-
-Agent/e spécialisé/e
-Chef/fe de groupe
-Sous-officier/ière spécialisé/e
-Chef/fe de section adjoint/e
-Chef/fe de section
-Officier/ière spécialisé/e
-Chef/fe de secteur
-Chef/fe des services généraux adjoint/e
-Chef/fe des services généraux
 Prisons
 Agent/e de détention
 Surveillant/e-chef/fe remplaçant/e
@@ -928,7 +957,7 @@ Surveillant/e-chef/fe
 Etablissements de Bellechasse (EB)
 Agent/e de détention EB
 Responsable de secteur EB
-Chef de brigade EB
+Chef/fe de brigade EB
 Enseignement
 Ecoles enfantines et primaires
 Enseignant/e d’école enfantine
@@ -943,16 +972,19 @@ Enseignant/e de classe de développement
 CO
 Enseignant/e du CO
 Enseignement professionnel (selon OFFT)
+Enseignant/e professionnel/elle
+Maître/sse professionnel/elle
+Ecoles professionnelles (EPAI, EPAC,
+EM)
+Constructeur/trice en électronique et
+mécanique EM
+Doyen/ne EP
+Doyen/ne EM
+Haute Ecole fribourgeoise de technique et
+de gestion (HEF-TG)
 
-16–18
-16–18
-18–20
-19
-20–21
-22–24
-22–24
-25
-27–29
+CL
+
 13–14
 15
 17
@@ -984,7 +1016,16 @@ m
 
 m
 
+15–21
+22–25
+
+m
+
 c
+
+24
+26
+26
 
 12
 
@@ -992,13 +1033,8 @@ c
 
 Personnel de l'Etat, classification des fonctions – A
 
-010
-030
-3 35
-050
-070
-090
-3 40
+Fonctions :
+
 010
 030
 070
@@ -1017,33 +1053,18 @@ Personnel de l'Etat, classification des fonctions – A
 090
 110
 3 60
-
-Fonctions :
+010
+020
+030
+050
+070
+090
+110
 
 CL
 
-Enseignant/e professionnel/elle
-Maître/sse professionnel/elle
-Ecoles professionnelles (EPAI, EPAC,
-EM)
-Constructeur/trice en électronique et
-mécanique EM
-Doyen/ne EP
-Doyen/ne EM
-Haute Ecole fribourgeoise de technique et
-de gestion (HEF-TG)
-
-15–21
-22–25
-
-m
-
-24
-26
-26
-
-17–20
 Collaborateur/trice technique EIA
+17–20
 Chef/fe de secteur EIA
 22–24
 Doyen/ne EIA
@@ -1052,11 +1073,11 @@ Haute Ecole pédagogique (HEP)
 Enseignant/e de musique instrumentale
 17–18 m
 HEP
-RémunéraFormateur/trice praticien/ne HEP
-tion par
+Formateur/trice praticien/ne HEP
+Rémunération par
 indemnité
-28–29
 Doyen/ne HEP
+28–29
 Recteur/trice HEP
 29–30
 Hautes écoles spécialisées HE (HEF-TG,
@@ -1077,21 +1098,27 @@ Enseignant/e DSS
 Proviseur/e de collège
 26
 Consultants – inspecteurs scolaires –
+directeurs d’école
+Collaborateur/trice pédagogique
+19–25 m
+Conseiller/ère pédagogique
+21
+…
+…
+Conseiller/ère en orientation scolaire et
+22 m
+professionnelle
+Administrateur/trice d’école
+19–24
+Inspecteur/trice d’écoles
+21–28
+
 13
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-Fonctions :
-
-010
-020
-030
-050
-070
-090
-110
 130
 150
 170
@@ -1111,16 +1138,19 @@ Fonctions :
 130
 140
 150
+4 00
+4 10
+010
+030
+050
+070
+090
+4 15
 
-directeurs d’école
-Collaborateur/trice pédagogique
-Conseiller/ère pédagogique
-…
-…
-Conseiller/ère en orientation scolaire et
-professionnelle
-Administrateur/trice d’école
-Inspecteur/trice d’écoles
+Fonctions :
+
+CL
+
 Directeur/trice école du CO
 Directeur/trice d’une école de formation
 professionnelle
@@ -1144,20 +1174,15 @@ Directeur/trice d’institut Uni
 Professeur associé/e
 Professeur/e extraordinaire
 Professeur/e ordinaire
+Manuel et exploitation
+Manuel
+Ouvrier/ière
+Ouvrier/ière spécialisé/e
+Ouvrier/ière qualifié/e
+Contremaître
+Chef d’atelier
+Magasiniers
 
-CL
-
-19–25
-21
-
-m
-
-22
-
-m
-
-19–24
-21–28
 26–27
 25–28
 28–29
@@ -1180,22 +1205,21 @@ m
 31
 35
 36
+
+04–06
+06–08
+08–12
+13–15
+13–15
+
+c
+
 14
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-Fonctions :
-
-4 00
-4 10
-010
-030
-050
-070
-090
-4 15
 010
 030
 050
@@ -1218,15 +1242,19 @@ Fonctions :
 110
 130
 4 35
+010
+030
+4 40
+010
+020
+030
+050
+4 45
 
-Manuel et exploitation
-Manuel
-Ouvrier/ière
-Ouvrier/ière spécialisé/e
-Ouvrier/ière qualifié/e
-Contremaître
-Chef d’atelier
-Magasiniers
+Fonctions :
+
+CL
+
 Responsable de matériel
 Magasinier/ière
 Chef magasinier/ière
@@ -1246,19 +1274,17 @@ Cantonnier/ière
 ...
 Chauffeur/e cantonnier/ière
 Chauffeur/e machiniste
-Chef d’équipe
+Chef/fe d’équipe
 Chef d’exploitation
 Archéologie (SAEF)
-
-CL
-
-04–06
-06–08
-08–12
-13–15
-13–15
-
-c
+Fouilleur/euse
+Restaurateur/trice SAEF
+Surveillance
+Garde-faune
+Coordinateur/trice de région
+Surveillant/e de musée
+Surveillant/e-chef de musée
+Forêts
 
 07–09
 07–09
@@ -1288,20 +1314,25 @@ m
 m
 m
 
+05–07
+08–10
+
+m
+m
+
+12–14
+14–16
+07–10
+12
+
+m
+
 15
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-010
-030
-4 40
-010
-020
-030
-050
-4 45
 010
 030
 050
@@ -1322,19 +1353,20 @@ Personnel de l'Etat, classification des fonctions – A
 5 10
 010
 030
+050
+070
+090
+110
+130
+150
+170
+190
+210
 
 Fonctions :
 
 CL
 
-Fouilleur/euse
-Restaurateur/trice SAEF
-Surveillance
-Garde-faune
-Coordinateur/trice de région
-Surveillant/e de musée
-Surveillant/e-chef de musée
-Forêts
 Travailleur/euse de forêt
 Forestier/ière bûcheron/ne qualifié/e
 Forestier/ière bûcheron/ne spécialisé/e
@@ -1348,8 +1380,7 @@ Sous-chef cuisinier/ière
 Chef cuisinier/ière
 Arsenal (ARS)
 Employé/e d’exploitation ARS
-Employé/e d’exploitation spécialisé/e
-ARS
+Employé/e d’exploitation spécialisé/e ARS
 Ouvrier/ière qualifié/e ARS
 Contremaître remplaçant/e d’exploitation
 ARS
@@ -1358,19 +1389,15 @@ Technique et scientifique
 Domaine général technique et scientifique
 Employé/e technique
 Employé/e technique qualifié/e
-
-05–07
-08–10
-
-m
-m
-
-12–14
-14–16
-07–10
-12
-
-m
+Dessinateur/trice
+Préparateur/trice
+Assistant/e technique
+Collaborateur/trice technique
+Collaborateur/trice technique supérieur/e
+Chef de chantier diplômé/e
+Chef technique
+Technicien/ienne
+Technicien/ienne ET
 
 05–08
 10
@@ -1395,22 +1422,21 @@ DI–06
 
 06–08
 08–12
-
+08–12
+08–13
+10–14
+10–14
+16–18
+16–18
+16–18
+12–14
+16–18
 16
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-050
-070
-090
-110
-130
-150
-170
-190
-210
 220
 230
 240
@@ -1429,20 +1455,20 @@ Personnel de l'Etat, classification des fonctions – A
 050
 070
 5 25
+010
+020
+030
+050
+5 30
+010
+030
+5 35
+010
 
 Fonctions :
 
 CL
 
-Dessinateur/trice
-Préparateur/trice
-Assistant/e technique
-Collaborateur/trice technique
-Collaborateur/trice technique supérieur/e
-Chef de chantier diplômé/e
-Chef technique
-Technicien/ienne
-Technicien/ienne ET
 Inspecteur/trice du travail
 Collaborateur/trice technique diplômé/e B
 Collaborateur/trice technique diplômé/e A
@@ -1466,16 +1492,16 @@ Restaurateur/trice d’art
 Collaborateur/trice scientifique
 spécialisé/e
 Archéologie (SAEF)
+Technicien/ne de fouille
+Technicien/ne de fouille spécialisé/e
+Assistant/e scientifique SAEF
+Chef de secteur SAEF
+Forêts
+Forestier/ière
+Ingénieur/e forestier/ière d’arrondissement
+Laboratoire
+Aide de laboratoire
 
-08–12
-08–13
-10–14
-10–14
-16–18
-16–18
-16–18
-12–14
-16–18
 17–21
 16–18
 18–20
@@ -1501,21 +1527,27 @@ c
 18–20
 18–20
 
+13
+16
+18–20
+22–24
+
+m
+
+15–16
+28
+
+m
+
+m
+
+03–05
 17
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-010
-020
-030
-050
-5 30
-010
-030
-5 35
-010
 030
 050
 070
@@ -1537,20 +1569,20 @@ Personnel de l'Etat, classification des fonctions – A
 050
 070
 090
+110
+130
+150
+170
+190
+210
+230
+250
+270
 
 Fonctions :
 
 CL
 
-Technicien/ne de fouille
-Technicien/ne de fouille spécialisé/e
-Assistant/e scientifique SAEF
-Chef de secteur SAEF
-Forêts
-Forestier/ière
-Ingénieur/e forestier/ière d’arrondissement
-Laboratoire
-Aide de laboratoire
 Aide-laborantin/ine
 Laboriste
 Laborantin/ine
@@ -1573,20 +1605,16 @@ Opérateur/trice de saisie
 Chef opérateur/trice de saisie
 Moniteur/trice de bureautique
 Opérateur/trice
+Technicien/ienne infocentre
+Préparateur/trice-dispatcher
+Programmeur/euse
+Programmeur/euse système
+Analyste-programmeur/euse
+Chef programmeur/euse
+Instructeur/trice informatique
+Ingénieur système
+Administrateur/trice de base de données
 
-13
-16
-18–20
-22–24
-15–16
-28
-
-m
-m
-
-m
-
-03–05
 06–08
 10–12
 10–12
@@ -1606,21 +1634,24 @@ m
 12–14
 13–16
 14–16
+15–18
+18
+15–18
+18–20
+18–23
+20
+21–23
+23–25
+23–25
+
+c
+
 18
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-110
-130
-150
-170
-190
-210
-230
-250
-270
 290
 310
 330
@@ -1642,20 +1673,19 @@ Personnel de l'Etat, classification des fonctions – A
 090
 110
 130
+150
+170
+190
+210
+230
+250
+270
+290
 
 Fonctions :
 
 CL
 
-Technicien/ienne infocentre
-Préparateur/trice-dispatcher
-Programmeur/euse
-Programmeur/euse système
-Analyste-programmeur/euse
-Chef programmeur/euse
-Instructeur/trice informatique
-Ingénieur système
-Administrateur/trice de base de données
 Responsable d’un système informatique
 Responsable des méthodes
 Conseiller/ère en informatique
@@ -1677,21 +1707,20 @@ Directeur/trice école ménagère agricole
 Inspecteur/trice de laiterie
 Chef d’atelier IAG
 Chef de la culture maraîchère IAG
+Sous-chef d’exploitation IAG
+Chef d’exploitation IAG
+Technicien/ienne IAG
+Collaborateur/trice technique supérieur/e
+IAG
+Ingénieur ETS, IAG
+Collaborateur/trice scientifique IAG
+EPF/universitaire
+Adjoint/e du chef de station IAG
+Chef de station IAG
 
-15–18
-18
-15–18
-18–20
-18–23
-20
-21–23
-23–25
-23–25
 23–25
 24
 24
-
-c
 
 25
 25–27
@@ -1708,21 +1737,22 @@ m
 16–20
 19
 20
-
+15–19
+17–21
+10–12
+15–18
+18–22
+25–26
+28
+29
 19
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-150
-170
-190
-210
-230
-250
-270
-290
+Fonctions :
+
 310
 5 55
 010
@@ -1742,21 +1772,16 @@ Personnel de l'Etat, classification des fonctions – A
 070
 090
 110
+130
+150
+160
+170
+190
+210
+230
+250
+270
 
-Fonctions :
-
-CL
-
-Sous-chef d’exploitation IAG
-Chef d’exploitation IAG
-Technicien/ienne IAG
-Collaborateur/trice technique supérieur/e
-IAG
-Ingénieur ETS, IAG
-Collaborateur/trice scientifique IAG
-EPF/universitaire
-Adjoint/e du chef de station IAG
-Chef de station IAG
 Sous-directeur/trice IAG
 Etablissement cantonal d’assurance des
 bâtiments (ECAB)
@@ -1778,15 +1803,18 @@ Infirmier/ière de santé publique
 Conseiller/ère en santé sexuelle
 et reproductive
 Formateur/trice en santé sexuelle
+Collaborateur/trice social/e
+Assistant/e social/e diplômé/e B
+Assistant/e social/e diplômé/e A
+...
+Logopédiste
+Thérapeute en psychomotricité
+Psychologue
+Psychologue spécialisé/e
+Médecin permanent
 
-15–19
-17–21
-10–12
-15–18
-18–22
-25–26
-28
-29
+CL
+
 31
 
 17–20
@@ -1804,28 +1832,32 @@ Formateur/trice en santé sexuelle
 14
 18
 18
-
-m
-m
-
 18
+13
+16–18
+18–20
+18–21
+20
+21–22
+24
+27–31
 
 m
+m
+m
+m
+m
+m
+c
+m
+m
+
 20
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-130
-150
-160
-170
-190
-210
-230
-250
-270
 290
 310
 6 20
@@ -1847,20 +1879,19 @@ Personnel de l'Etat, classification des fonctions – A
 020
 030
 040
+050
+060
+070
+090
+110
+130
+150
+170
 
 Fonctions :
 
 CL
 
-Collaborateur/trice social/e
-Assistant/e social/e diplômé/e B
-Assistant/e social/e diplômé/e A
-...
-Logopédiste
-Thérapeute en psychomotricité
-Psychologue
-Psychologue spécialisé/e
-Médecin permanent
 Médecin-chef adjoint/e
 ...
 Soins dentaires scolaires
@@ -1882,25 +1913,21 @@ Assistant/e technique
 Auxiliaire de soins
 Aide soignant/e
 Gestionnaire en intendance
+Nurse
+Assistant/e
+en
+soins
+et
+communautaire
+Infirmier/ière assistant/e CC CRS
+Infirmier/ière assistant/e CC CRS
+spécialisé/e
+Homme sage-femme/sage-femme
+Infirmier/ière diplômé/e I
+Infirmier/ière
+Infirmier/ière spécialisé/e
 
-13
-16–18
-18–20
-
-m
-m
-
-18–21
-20
-21–22
-24
-27–31
 30–33
-
-m
-c
-m
-m
 
 09
 09
@@ -1916,25 +1943,38 @@ m
 20–21
 30–33
 30–33
+
+santé
+
 05–06
 06
 07
 8
+08
+10–12
 
+m
+
+10
+10
+
+m
+
+17
+12–14
+17
+18–19
+
+m
+m
+m
+m
 21
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-050
-060
-070
-090
-110
-130
-150
-170
 210
 230
 250
@@ -1951,25 +1991,21 @@ Personnel de l'Etat, classification des fonctions – A
 050
 070
 090
+110
+130
+150
+160
+170
+180
+190
+210
+230
+250
 
 Fonctions :
 
 CL
 
-Nurse
-Assistant/e
-en
-soins
-et
-santé
-communautaire
-Infirmier/ière assistant/e CC CRS
-Infirmier/ière assistant/e CC CRS
-spécialisé/e
-Homme sage-femme/sage-femme
-Infirmier/ière diplômé/e I
-Infirmier/ière
-Infirmier/ière spécialisé/e
 Infirmier/ière-chef/fe adjoint/e d'unité
 de soins/secteur
 Infirmier/ière-chef/fe d’unité de soins/
@@ -1985,26 +2021,8 @@ de clinique/service
 Infirmier/ière-chef/fe de clinique/service
 Infirmier/ière-chef/fe de site
 
-08
-10–12
-
-m
-
-10
-10
-
-m
-
-17
-12–14
-17
-18–19
 19–21
 
-m
-m
-m
-m
 m
 
 21–23
@@ -2025,6 +2043,16 @@ Aide-moniteur/trice
 Assistant/e en pharmacie
 Aide de pathologie
 Moniteur/trice d’atelier
+Moniteur/trice socioprofessionnel/elle
+Animateur/trice
+Employé/e de laboratoire
+Assistant/e médical/e
+Laborantin/e médical/e
+Technicien/ne en analyses biomédicales
+Masseur/euse
+Diététicien/ne
+Ergothérapeute
+Physiothérapeute
 
 17–18
 21–22
@@ -2045,25 +2073,29 @@ m
 11
 06–09
 10–12
+10–12
+10–12
+06–08
+11–12
+13–14
+15–16
+12
+16
+17
+17
 
 m
 
+m
+
+m
+m
 22
 
 122.72.21
 
 Personnel de l'Etat, classification des fonctions – A
 
-110
-130
-150
-160
-170
-180
-190
-210
-230
-250
 260
 270
 330
@@ -2082,16 +2114,6 @@ Fonctions :
 
 CL
 
-Moniteur/trice socioprofessionnel/elle
-Animateur/trice
-Employé/e de laboratoire
-Assistant/e médical/e
-Laborantin/e médical/e
-Technicien/ne en analyses biomédicales
-Masseur/euse
-Diététicien/ne
-Ergothérapeute
-Physiothérapeute
 Technicien/ne en salle d’opération
 Technicien/ne en radiologie
 Adjoint/e du/de la chef/fe d’un secteur
@@ -2107,27 +2129,15 @@ Intendante
 Chef d’exploitation
 Sous-directeur/trice technique
 
-10–12
-10–12
-06–08
-11–12
-13–14
-15–16
-12
-16
-17
-17
 15
 17
 19–20
+
+m
+m
+
 20–22
 
-m
-
-m
-m
-m
-m
 m
 
 06–08
