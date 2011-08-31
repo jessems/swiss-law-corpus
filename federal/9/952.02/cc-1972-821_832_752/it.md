@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1972/821_832_752"
 title: "Ordinanza del 17 maggio 1972 sulle banche e le casse di risparmio (Ordinanza sulle banche, OBCR)"
 short: "OBCR"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20100101-it-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/821_832_752/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1972-821_832_752-20110901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza
-su le banche e le casse di risparmio
+sulle banche e le casse di risparmio
 
 952.02
 
 (Ordinanza sulle banche, OBCR1)2
-del 17 maggio 1972 (Stato 1° gennaio 2010)
+del 17 maggio 1972 (Stato 1° settembre 2011)
 
 Il Consiglio federale svizzero,
 visto gli articoli 3 capoverso 2 lettera b, 4 capoverso 2, 4bis capoverso 2,
@@ -31,13 +31,7 @@ Art. 2a6
 Sono considerate banche, nel senso dell’articolo 1 capoverso 1 della legge, le
 imprese operanti soprattutto nel settore finanziario, in particolare quelle che:
 a.7 raccolgono a titolo professionale depositi del pubblico o si prestano pubblicamente a tale scopo per finanziare, per proprio conto e in qualsiasi modo,
-un numero indeterminato di persone o aziende con le quali esse non costituiscono un’unità economica, oppure
-b.
-
-si rifinanziano in misura rilevante presso più banche, che non partecipano in
-modo determinante al loro capitale, onde finanziare, per proprio conto e in
-qualsiasi modo, un numero indeterminato di persone o imprese con le quali
-non costituiscono un’unità economica; oppure
+un numero indeterminato di persone o aziende con le quali esse non costituiscono un’unità economica; oppure
 
 RU 1972 752
 1
@@ -53,7 +47,7 @@ Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 201
 (RU 2009 5279).
 5
 Abrogati dal n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.161).
+con effetto dal 1° gen. 2009 (RU 2008 5363).
 6
 Introdotto dal n. I dell’O del 23 ago. 1989, in vigore dal 1° gen. 1990 (RU 1989 1772).
 7
@@ -63,9 +57,17 @@ Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 199
 1
 
 952.02
-c.
 
 Credito
+
+b.
+
+si rifinanziano in misura rilevante presso più banche, che non partecipano in
+modo determinante al loro capitale, onde finanziare, per proprio conto e in
+qualsiasi modo, un numero indeterminato di persone o imprese con le quali
+non costituiscono un’unità economica; oppure
+
+c.
 
 …8
 
@@ -76,12 +78,12 @@ accettare depositi del pubblico a titolo professionale, non possono fare pubblic
 tale scopo in nessuna forma, in particolare con inserzioni nella stampa o nei media
 elettronici, con prospetti o circolari.
 2 I banchieri privati non si rivolgono al pubblico per raccogliere depositi di capitali
-conformemente agli articoli 5 capoverso 2 e 6 capoverso 6 della legge, se la loro
+conformemente agli articoli 510 capoverso 2 e 6 capoverso 6 della legge, se la loro
 pubblicità si riferisce unicamente alla loro attività di amministratori di beni o di
-commercianti di valori mobiliari10, senza comprendere la possibilità di effettuare
+commercianti di valori mobiliari11, senza comprendere la possibilità di effettuare
 depositi presso di loro.
 
-Art. 3a11
+Art. 3a12
 1 Oltre alle banche, solo gli enti ed istituti di diritto pubblico, come pure le casse, di
 cui garantiscono integralmente gli impegni, possono accettare depositi del pubblico
 a titolo professionale.
@@ -100,12 +102,10 @@ b.
 i prestiti in obbligazioni e altri titoli emessi secondo criteri unitari e in
 grande numero o diritti aventi la medesima funzione ma non incorporati in
 un titolo (diritti-valori), se i creditori vengono informati conformemente
-all’articolo 1156 del Codice delle obbligazioni12;
+all’articolo 1156 del Codice delle obbligazioni13;
 
-c.13 i saldi avere su conti clienti di negoziatori di valori mobiliari o metalli preziosi, di amministratori di beni o imprese simili se servono unicamente per
+c.14 i saldi avere su conti clienti di negoziatori di valori mobiliari o metalli preziosi, di amministratori di beni o imprese simili se servono unicamente per
 operazioni di clienti e se non viene versato alcun interesse su detti conti;
-d.
-
 8
 9
 10
@@ -116,24 +116,26 @@ d.
 
 2
 
-i fondi la cui accettazione è vincolata ad un contratto di assicurazione sulla
-vita, di previdenza professionale o di altre forme previdenziali riconosciute
-conformemente all’articolo 82 della legge federale del 25 giugno 198214
-sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
-
 Abrogata dall’art. 57 n. 1 dell’O del 2 dic. 1996 sulle borse e il commercio di valori
-mobiliari (RS 954.11).
+mobiliari (RU 1997 85).
 Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
 (RU 1995 253).
+Questo art. è abrogato.
 RU 1998 2828
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 RS 220
 Nuovo testo giusta il n. I dell’O del 14 mar. 2008 (RU 2008 1199).
-RS 831.40
 
 Ordinanza sulle banche
 
+d.
+
 952.02
+
+i fondi la cui accettazione è vincolata ad un contratto di assicurazione sulla
+vita, di previdenza professionale o di altre forme previdenziali riconosciute
+conformemente all’articolo 82 della legge federale del 25 giugno 198215
+sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità.
 
 4 Non sono considerati depositi del pubblico i depositi di:
 
@@ -149,7 +151,7 @@ c.
 
 investitori istituzionali che gestiscono una tesoreria a titolo professionale;
 
-d.15 deponenti presso associazioni, fondazioni o società cooperative sempre che
+d.16 deponenti presso associazioni, fondazioni o società cooperative sempre che
 esse non esercitino alcuna attività nel settore finanziario, che abbiano scopi
 ideali o di mutuo soccorso, che utilizzino i depositi esclusivamente a tale
 fine e che la scadenza dei depositi sia di almeno sei mesi; o
@@ -164,21 +166,41 @@ Art. 4
 lettera b della legge, deve ammontare ad almeno 10 milioni di franchi. Se la fondazione avviene mediante apporti in natura, una società di audit abilitata dall’Autorità
 federale di vigilanza sui mercati finanziari (FINMA) verifica il valore degli attivi e
 la somma dei passivi; parimenti avviene in caso di trasformazione di un’impresa in
-una banca.16
+una banca.17
 2 In caso di trasformazione di un’impresa esistente in una banca, il capitale intera-
 
 mente liberato può essere inferiore a 10 milioni di franchi se i fondi propri di base
-rettificati ai sensi dell’articolo 23 dell’ordinanza del 29 settembre 200617 sui fondi
-propri raggiungono questo importo. La FINMA18 decide al riguardo di caso in
-caso.19
+rettificati ai sensi dell’articolo 23 dell’ordinanza del 29 settembre 200618 sui fondi
+propri raggiungono questo importo. La FINMA19 decide al riguardo di caso in
+caso.20
 3 La FINMA può autorizzare eccezioni, segnatamente quando:
 
 15
 16
 17
 18
-
 19
+
+20
+
+RS 831.40
+Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 20010
+(RU 2009 5279).
+Nuovo testo giusta il n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5363).
+RS 952.03
+Nuovo termine giusta il n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati
+finanziari, in vigore dal 1° gen. 2009 (RU 2008 5363). Di detta mod. é tenuto
+conto in tutto il presente testo.
+Introdotto dal n. I dell’O del 12 dic. 1994 (RU 1995 253). Nuovo testo giusta il n. 1
+dell’all. 7 all’O del 29 set. 2006 sui fondi propri e la ripartizione dei rischi delle banche
+e dei commercianti di valori mobiliari, in vigore dal 1° gen. 2007 (RU 2006 4307).
+
+3
+
+952.02
+
+Credito
 
 a.
 
@@ -190,28 +212,10 @@ b.
 l’organizzazione centrale e le banche affiliate soddisfano su base consolidata
 le prescrizioni in materia di fondi propri e di ripartizione dei rischi; e
 
-Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 20010
-(RU 2009 5279).
-Nuovo testo giusta il n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
-RS 952.03
-Nuovo termine giusta il n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati
-finanziari, in vigore dal 1° gen. 2009 (RS 956.161). Di detta modifica é stato tenuto
-conto in tutto il presente testo.
-Introdotto dal n. I dell’O del 12 dic. 1994 (RU 1995 253). Nuovo testo giusta il n. 1
-dell’all. 7 all’O del 29 set. 2006 sui fondi propri e la ripartizione dei rischi delle banche
-e dei commercianti di valori mobiliari, in vigore dal 1° gen. 2007
-(RS 952.03).
-
-3
-
-952.02
 c.
 
-Credito
-
 la direzione dell’organizzazione centrale può impartire alle banche affiliate
-istruzioni vincolanti.20
+istruzioni vincolanti.21
 
 Art. 5
 1 La reciprocità di cui all’articolo 3bis, capoverso 1 della legge è garantita segnata-
@@ -232,7 +236,7 @@ estere stabilite in Svizzera.
 capoverso 1 della legge, la reciprocità è garantita se le banche svizzere possono
 aprire nello Stato estero rappresentanze permanenti che svolgano funzioni analoghe.
 
-Art. 621
+Art. 622
 1 Le domande di autorizzazione per l’apertura di nuove banche devono fornire indi-
 
 cazioni sulle persone incaricate dell’amministrazione e della direzione giusta l’articolo 3 capoverso 2 lettera c della legge nonché sui titolari di partecipazioni qualificate conformemente all’articolo 3 capoverso 2 lettera cbis della legge. Le domande
@@ -254,10 +258,8 @@ della legge devono contenere le indicazioni richieste nel capoverso 1.
 3 Le persone che detengono una partecipazione qualificata devono consegnare alla
 
 FINMA una dichiarazione nella quale precisano se acquistano la partecipazione per
-proprio conto o a titolo fiduciario per conto di terzi oppure se su questa partecipazione hanno concesso opzioni o diritti simili.
-
-20
 21
+22
 
 4
 
@@ -269,7 +271,8 @@ Ordinanza sulle banche
 
 952.02
 
-Art. 6a22
+proprio conto o a titolo fiduciario per conto di terzi oppure se su questa partecipazione hanno concesso opzioni o diritti simili.
+Art. 6a23
 1 Entro 60 giorni dalla chiusura dell’esercizio, la banca comunica alla FINMA un
 
 elenco delle partecipazioni qualificate.
@@ -279,7 +282,7 @@ azionisti con partecipazioni qualificate il giorno di chiusura nonché eventuali
 3 Le indicazioni ed i documenti secondo l’articolo 6 capoversi 1 e 3 devono essere
 
 forniti inoltre riguardo agli azionisti che non erano stati annunciati in precedenza.
-Art. 6b23
+Art. 6b24
 1 Prima che una banca eserciti la sua attività all’estero ai sensi dell’articolo 3 capo-
 
 verso 7 della legge, deve fornire alla FINMA tutte le indicazioni necessarie affinché
@@ -299,7 +302,7 @@ il nome delle persone incaricate dell’amministrazione e della direzione;
 
 d.
 
-la società di audit24;
+la società di audit25;
 
 e.
 
@@ -314,28 +317,23 @@ di vigilanza.
 Art. 7
 1 La banca deve descrivere esattamente negli statuti, nel contratto di società o nei
 
-regolamenti il campo materiale e geografico di attività.25
-2 …26
-3 La sfera di attività e la sua estensione devono essere adeguate alle possibilità
-
-finanziarie e all’organizzazione amministrativa dell’istituto.
-
-22
+regolamenti il campo materiale e geografico di attività.26
+2 …27
 23
 24
-
 25
+
 26
+27
 
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 Nuova espr. giusta il n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161). Di detta modifica é stato tenuto conto in tutto il
-presente testo.
+in vigore dal 1° gen. 2009 (RU 2008 5363). Di detta mod. é tenuto conto in tutto il presente testo.
 Nuovo testo giusta l’art. 57 n. 1 dell’O del 2 dic. 1996 sulle borse e il commercio di valori
-mobiliari, in vigore dal 1° feb. 1997 (RS 954.11).
+mobiliari, in vigore dal 1° feb. 1997 (RU 1997 85).
 Abrogato dall’art. 57 n. 1 dell’O del 2 dic. 1996 sulle borse e il commercio di valori
-mobiliari (RS 954.11).
+mobiliari (RU 1997 85).
 
 5
 
@@ -343,11 +341,14 @@ mobiliari (RS 954.11).
 
 Credito
 
+3 La sfera di attività e la sua estensione devono essere adeguate alle possibilità
+
+finanziarie e all’organizzazione amministrativa dell’istituto.
 4 La direzione effettiva della banca deve situarsi in Svizzera. Sono salve le istruzioni
 
 generali e le decisioni nell’ambito della vigilanza sui gruppi, sempre che la banca
 faccia parte di un gruppo operante nel settore finanziario e sottoposto ad un’adeguata
-vigilanza su base consolidata da parte delle autorità estere di vigilanza.27
+vigilanza su base consolidata da parte delle autorità estere di vigilanza.28
 Art. 8
 1 Se lo scopo sociale e l’importanza degli affari esigono l’istituzione di un organo
 
@@ -359,7 +360,7 @@ e del controllo di una banca può far parte della direzione.
 3 In casi speciali, la FINMA può concedere eccezioni subordinandole a determinate
 
 condizioni.
-Art. 928
+Art. 929
 1 La banca provvede ad una efficace separazione interna delle funzioni tra commer-
 
 cio, gestione patrimoniale e esecuzione delle transazioni. In singoli casi fondati la
@@ -371,35 +372,34 @@ credito, di cedimento, di liquidazione, di liquidità e di immagine, nonché i r
 operativi e giuridici.
 3 La documentazione interna della banca relativa a decisioni e sorveglianza degli
 affari a rischio deve essere allestita in modo tale da consentire alla società di audit di
-esprimere un giudizio attendibile sull’attività.29
+esprimere un giudizio attendibile sull’attività.30
 4 La banca provvede a istituire un efficace sistema di controllo interno. In particolare
 
 istituisce un organo di audit interno indipendente dalla direzione (ispettorato). In
 singoli casi fondati la FINMA può esonerare la banca dall’obbligo di istituire un
-organo di revisione interno.30
+organo di revisione interno.31
 Art. 10
 I banchieri privati devono inserire nel contratto di società o in un regolamento interno le disposizioni concernenti l’organizzazione della loro banca.
-
-27
 28
 29
 30
+31
 
 6
 
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 Nuovo testo giusta l’art. 57 n. 1 dell’O del 2 dic. 1996 sulle borse e il commercio di valori
-mobiliari, in vigore dal 1° feb. 1997 (RS 954.11).
+mobiliari, in vigore dal 1° feb. 1997 (RU 1997 85).
 Nuovo testo giusta il n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+in vigore dal 1° gen. 2009 (RU 2008 5363).
 Nuovo testo giusta il n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+in vigore dal 1° gen. 2009 (RU 2008 5363).
 
 Ordinanza sulle banche
 
 952.02
 
-4.31 Vigilanza sul gruppo e sul conglomerato
+4.32 Vigilanza sul gruppo e sul conglomerato
 Art. 11
 
 Settore finanziario
@@ -419,7 +419,7 @@ detiene partecipazioni qualificate prevalentemente a imprese attive nel settore 
 
 2 L’attività delle imprese di assicurazione (settore assicurativo) è equiparata all’atti-
 
-vità nel settore finanziario sempreché la presente ordinanza o l’ordinanza 29 settembre 200632 sui fondi propri non prevedano regolamentazioni derogative.
+vità nel settore finanziario sempreché la presente ordinanza o l’ordinanza 29 settembre 200633 sui fondi propri non prevedano regolamentazioni derogative.
 Art. 12
 
 Unità economica e obbligo di assistenza
@@ -463,13 +463,13 @@ gruppo finanziario, attive nel settore finanziario ai sensi dell’articolo 11 c
 Nel quadro della vigilanza sul conglomerato sono inoltre sottoposte a vigilanza le
 società di gruppo ai sensi dell’articolo 11 capoverso 2.
 
-31
-
 32
+
+33
 
 Nuovo testo giusta il n. 1 dell’all. 7 all’O del 29 set. 2006 sui fondi propri e la ripartizione
 dei rischi delle banche e dei commercianti di valori mobiliari, in vigore dal 1° gen. 2007
-(RS 952.03).
+(RU 2006 4307).
 RS 952.03
 
 7
@@ -535,8 +535,8 @@ dispone di una società di audit riconosciuta, indipendente e competente.
 su base consolidata sui conglomerati finanziari.
 
 5. Liquidità
-Art. 1533
-Art. 1634
+Art. 1534
+Art. 1635
 
 Attivi disponibili
 
@@ -544,8 +544,8 @@ Attivi disponibili
 
 valore contabile:
 
-33
 34
+35
 
 8
 
@@ -566,7 +566,7 @@ Ordinanza sulle banche
 
 952.02
 
-c.35 titoli di credito di debitori svizzeri negoziati su un mercato rappresentativo,
+c.36 titoli di credito di debitori svizzeri negoziati su un mercato rappresentativo,
 ad eccezione dei propri titoli della banca e di quelli appartenenti a società
 costituenti con la banca un’entità economica;
 d.
@@ -574,14 +574,14 @@ d.
 valori scontabili, suscettibili di credito lombard o di operazioni pronti contro
 termine presso la banca centrale del Paese di una succursale estera;
 
-e.36 titoli di credito di Stati esteri e di altri enti di diritto pubblico, se sono negoziati su un mercato rappresentativo;
-f.37 titoli di credito e accettazioni di banche estere di primo ordine e valori analoghi, scadenti entro sei mesi;
+e.37 titoli di credito di Stati esteri e di altri enti di diritto pubblico, se sono negoziati su un mercato rappresentativo;
+f.38 titoli di credito e accettazioni di banche estere di primo ordine e valori analoghi, scadenti entro sei mesi;
 g.
 
 metalli preziosi (oro, argento, platino, palladio) e averi in metalli preziosi,
 scadenti entro un mese, previa deduzione degli impegni corrispondenti;
 
-h.38 conti correnti debitori e anticipazioni fisse, scadenti entro un mese e coperti
+h.39 conti correnti debitori e anticipazioni fisse, scadenti entro un mese e coperti
 da valori ai sensi delle lettere b e c;
 i.
 
@@ -595,20 +595,19 @@ o il trasferimento in Svizzera dei pagamenti da fare in valuta estera.
 3 Gli attivi disponibili costituiti in pegno devono essere dedotti, per quanto garanti-
 
 scano impegni assunti, incluso il margine di copertura.
-Art. 16a39
+Art. 16a40
 
-Attivi disponibili da compensare40
+Attivi disponibili da compensare41
 
 I seguenti attivi disponibili sono da compensare se scadono entro il termine di un
-mese:41
+mese:42
 a.
 
 gli averi in banca a vista o a termine;
 
-b.42 titoli di credito, fintanto che non sono contabilizzati nell’articolo 16;
+b.43 titoli di credito, fintanto che non sono contabilizzati nell’articolo 16;
 c.
 
-35
 36
 37
 38
@@ -616,8 +615,11 @@ c.
 40
 41
 42
+43
 
 i crediti contabili a breve termine; crediti contabili a breve termine sono crediti non garantiti, della durata fissa di un anno al massimo, nei confronti di
+debitori di primordine, i quali hanno in circolazione obbligazioni, notes o
+valori del mercato monetario;
 Nuovo testo giusta il n. I dell’O del 30 set. 2005, in vigore dal 1° gen. 2006
 (RU 2005 4849).
 Nuovo testo giusta il n. I dell’O del 30 set. 2005, in vigore dal 1° gen. 2006
@@ -626,10 +628,8 @@ Nuovo testo giusta il n. I dell’O del 30 set. 2005, in vigore dal 1° gen. 200
 (RU 2005 4849).
 Nuovo testo giusta il n. I dell’O del 30 set. 2005, in vigore dal 1° gen. 2006
 (RU 2005 4849).
-Introdotto dal n. I dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988
-(RU 1988 106).
-Introdotta dal n. I dell’O del 24 mar. 2004, in vigore dal 1° gen. 2005
-(RU 2004 2875).
+Introdotto dal n. I dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988 (RU 1988 106).
+Introdotta dal n. I dell’O del 24 mar. 2004, in vigore dal 1° gen. 2005 (RU 2004 2875).
 Nuovo testo giusta il n. I dell’O del 24 mar. 2004, in vigore dal 1° gen. 2005
 (RU 2004 2875).
 Nuovo testo giusta il n. I dell’O del 30 set. 2005, in vigore dal 1° gen. 2006
@@ -638,21 +638,18 @@ Nuovo testo giusta il n. I dell’O del 30 set. 2005, in vigore dal 1° gen. 200
 9
 
 952.02
+d.
 
 Credito
 
-debitori di primordine, i quali hanno in circolazione obbligazioni, notes o
-valori del mercato monetario;
-d.
-
 tutti gli averi iscritti al bilancio come altre poste dell’attivo.
 
-Art. 1743
+Art. 1744
 
-Impegni a breve scadenza da coprire44
+Impegni a breve scadenza da coprire45
 
-Sono considerati impegni a breve scadenza da coprire:45
-a.46 un eccedente degli impegni a breve scadenza (art. 17a) sugli attivi disponibili da compensare (art. 16a);
+Sono considerati impegni a breve scadenza da coprire:46
+a.47 un eccedente degli impegni a breve scadenza (art. 17a) sugli attivi disponibili da compensare (art. 16a);
 b.
 
 il 50 per cento dei conti creditori a vista come anche d’altri conti o libretti
@@ -663,13 +660,13 @@ c.
 il 15 per cento dei depositi su libretti o conti di risparmio e di deposito o su
 conti simili con un limite di prelevamento (senza i fondi di previdenza vincolati).
 
-Art. 17a47
+Art. 17a48
 
-Impegni a breve scadenza da compensare48
+Impegni a breve scadenza da compensare49
 
 1 I seguenti impegni a breve scadenza sono da compensare se scadono entro il termi-
 
-ne di un mese:49
+ne di un mese:50
 a.
 
 gli impegni bancari a vista o a termine;
@@ -698,9 +695,8 @@ tutti gli impegni iscritti al bilancio come altre poste del passivo.
 
 debiti contratti impegnando attivi disponibili (art. 16 cpv. 3) possono essere
 dedotti previamente dall’ammontare degli impegni a breve scadenza e non sono
-calcolati nella compensazione.50
+calcolati nella compensazione.51
 
-43
 44
 45
 46
@@ -708,6 +704,7 @@ calcolati nella compensazione.50
 48
 49
 50
+51
 
 10
 
@@ -718,8 +715,7 @@ Nuovo testo giusta il n. I dell’O del 24 mar. 2004, in vigore dal 1° gen. 200
 (RU 2004 2875).
 Nuovo testo giusta il n. I dell’O del 24 mar. 2004, in vigore dal 1° gen. 2005
 (RU 2004 2875).
-Introdotto dal n. I dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988
-(RU 1988 106).
+Introdotto dal n. I dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988 (RU 1988 106).
 Introdotta dal n. I dell’O del 24 mar. 2004, in vigore dal 1° gen. 2005 (RU 2004 2875).
 Nuovo testo giusta il n. I dell’O del 24 mar. 2004, in vigore dal 1° gen. 2005
 (RU 2004 2875).
@@ -728,35 +724,37 @@ Nuovo testo giusta il n. I dell’O del 24 mar. 2004, in vigore dal 1° gen. 200
 
 Ordinanza sulle banche
 
-Art. 1851
+Art. 1852
 
 952.02
 
-Aliquota di copertura, obbligo di annuncio e consolidamento52
+Aliquota di copertura, obbligo di annuncio e consolidamento53
 
 1 Gli attivi disponibili (art. 16) devono rappresentare costantemente almeno il 33 per
 
 cento degli impegni a breve scadenza (art. 17). Per il calcolo occorre preliminarmente compensare gli attivi disponibili ai sensi dell’articolo 16a e gli impegni a breve
-scadenza ai sensi dell’articolo 17a. Il saldo rappresenta l’eccedente secondo l’articolo 16 capoverso 1 lettera i oppure secondo l’articolo 17 lettera a.53
+scadenza ai sensi dell’articolo 17a. Il saldo rappresenta l’eccedente secondo l’articolo 16 capoverso 1 lettera i oppure secondo l’articolo 17 lettera a.54
 2 La banca informa la società di audit se i suoi impegni a vista e scadenti entro un
 
 mese nei confronti di un cliente o d’una banca superano il 10 per cento del totale degli
 impegni a vista non compensati, scadenti entro un mese. I depositi giusta l’articolo 17
-lettera c sono presi in considerazione soltanto nei limiti della percentuale ivi indicata.54
+lettera c sono presi in considerazione soltanto nei limiti della percentuale ivi indicata.55
 Gli impegni nei confronti di società giuridicamente indipendenti e persone fisiche
 che, per il tramite del capitale di partecipazione, conseguono un’interdipendenza
 superiore al 50 per cento, sono considerati formanti un’unica entità.
 3 Le banche provvedono a un’adeguata liquidità a livello di gruppo finanziario e di
 
 conglomerato finanziario conformemente agli articoli 6–12 dell’ordinanza del
-29 settembre 200655 sui fondi propri.56
-Art. 1957
+29 settembre 200656 sui fondi propri.57
+Art. 1958
 
 Liquidità supplementare
 
-1 Le banche che detengono depositi privilegiati ai sensi dell’articolo 37b della legge
+1 Le banche che detengono depositi privilegiati ai sensi dell’articolo 37a della legge
 
-devono disporre, oltre alla liquidità dell’articolo 18, di attivi disponibili supplementari ai sensi dell’articolo 16, equivalenti al loro obbligo di garanzia secondo l’articolo 37h capoverso 3 della legge.
+devono disporre, oltre alla liquidità di cui all’articolo 18, di attivi disponibili
+supplementari ai sensi dell’articolo 16, equivalenti al loro obbligo di garanzia
+secondo l’articolo 37h capoverso 3 della legge.59
 2 Le banche comunicano alla FINMA, nell’ambito delle generali procedure di noti-
 
 fica, la somma:
@@ -765,23 +763,19 @@ a.
 dei depositi iscritti alla chiusura dell’esercizio nelle poste del bilancio di cui
 all’articolo 25 capoverso 1 numeri 2.3–2.5;
 
-b.
+b.60 dei depositi secondo la lettera a che sono privilegiati conformemente
+all’articolo 37a della legge;
 
-dei depositi secondo la lettera a che sono privilegiati conformemente agli
-articoli 37b della legge e 23 dell’ordinanza del 30 giugno 200558 sul fallimento bancario;
-
-c.59 dei depositi privilegiati secondo la lettera b garantiti conformemente
-all’articolo 37h della legge.
-51
 52
 53
 54
 55
 56
-
 57
+
 58
 59
+60
 
 Nuovo testo giusta il n. I dell’O del 25 nov. 1987, in vigore dal 1° gen. 1988
 (RU 1988 106).
@@ -792,12 +786,13 @@ RU 1988 1064
 RS 952.03
 Nuovo testo giusta il n. 1 dell’all. 7 all’O del 29 set. 2006 sui fondi propri e la ripartizione
 dei rischi delle banche e dei commercianti di valori mobiliari, in vigore dal 1° gen. 2007
-(RS 952.03).
-Abrogato dal n. I dell’O del 24 mar. 2004 (RU 2004 2875). Nuovo testo giusta il n. I
-dell’O del 30 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4849).
-RS 952.812.32
-Nuovo testo giusta il n. I dell'O del 13 mag. 2009, in vigore dal 1° giu. 2009
-(RU 2009 2465).
+(RU 2006 4307).
+Nuovo testo giusta il n. I dell’O del 30 set. 2005, in vigore dal 1° gen. 2006
+(RU 2005 4849).
+Nuovo testo giusta il n. I dell'O del 24 ago. 2011, in vigore dal 1° set. 2011
+(RU 2011 3931).
+Nuovo testo giusta il n. I dell'O del 24 ago. 2011, in vigore dal 1° set. 2011
+(RU 2011 3931).
 
 11
 
@@ -805,9 +800,11 @@ Nuovo testo giusta il n. I dell'O del 13 mag. 2009, in vigore dal 1° giu. 2009
 
 Credito
 
+c.61 dei depositi privilegiati secondo la lettera b garantiti conformemente
+all’articolo 37h della legge.
 3 La FINMA calcola, sulla base dei dati notificati conformemente al capoverso 2
 
-lettera c, le liquidità supplementari necessarie e le comunica a ogni banca.60
+lettera c, le liquidità supplementari necessarie e le comunica a ogni banca.62
 4 Le liquidità supplementari devono essere garantite proporzionalmente a partire dal
 
 1° luglio.
@@ -815,8 +812,8 @@ lettera c, le liquidità supplementari necessarie e le comunica a ogni banca.60
 
 FINMA può eccezionalmente esigere che una banca pubblichi in maniera
 appropriata la somma comunicata secondo il capoverso 2 lettera c, se tale misura
-appare necessaria per tutelare i creditori non privilegiati.61
-Art. 2062
+appare necessaria per tutelare i creditori non privilegiati.63
+Art. 2064
 
 Prospetto sulla liquidità
 
@@ -827,11 +824,11 @@ delle disposizioni sulla liquidità.
 
 stabilisce un apposito formulario.
 
-6.63 …
+6.65 …
 Art. 21 a 22
 
-7. Conti annuali64
-Art 2365
+7. Conti annuali66
+Art 2367
 
 Contenuto
 
@@ -842,19 +839,19 @@ avvenimenti verificatisi dopo il giorno di chiusura del bilancio.
 2 Le banche, il cui totale del bilancio è di almeno 100 milioni di franchi e le cui
 
 operazioni di bilancio rappresentano una parte significativa dell’attività, devono pure
-allestire un conto del flusso di fondi, che costituisce parte integrante del conto
-annuale.
-
-60
 61
 62
 63
-
 64
 65
 
+66
+67
+
 12
 
+Nuovo testo giusta il n. I dell'O del 13 mag. 2009, in vigore dal 1° giu. 2009
+(RU 2009 2465).
 Nuovo testo giusta il n. I dell'O del 13 mag. 2009, in vigore dal 1° giu. 2009
 (RU 2009 2465).
 Nuovo testo giusta il n. I dell'O del 13 mag. 2009, in vigore dal 1° giu. 2009
@@ -863,7 +860,7 @@ Nuovo testo giusta il n. I dell’O del 24 mar. 2004, in vigore dal 1° gen. 200
 (RU 2004 2875).
 Abrogato dal n. 1 dell’all. 7 all’O del 29 set. 2006 sui fondi propri e la ripartizione dei
 rischi delle banche e dei commercianti di valori mobiliari, con effetto dal 1° gen. 2007
-(RS 952.03).
+(RU 2006 4307).
 Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
 (RU 1995 253).
 Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
@@ -871,9 +868,11 @@ Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 199
 
 Ordinanza sulle banche
 
-Art. 23a66
-
 952.02
+
+allestire un conto del flusso di fondi, che costituisce parte integrante del conto
+annuale.
+Art. 23a68
 
 Conto di gruppo
 
@@ -926,7 +925,7 @@ b.
 
 pubblica il conto consolidato della società madre come il suo conto annuale.
 
-Art. 23b67
+Art. 23b69
 
 Chiusura intermedia
 
@@ -938,12 +937,9 @@ consolidamento, una chiusura intermedia consolidata.
 3 Le chiusure intermedie devono essere allestite e valutate secondo gli stessi principi
 
 applicati al conto annuale.
-4 L’articolo 23a capoverso 2 si applica per analogia alle banche che hanno l’obbligo
 
-di consolidamento.
-
-66
-67
+68
+69
 
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
@@ -954,7 +950,10 @@ Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1
 
 Credito
 
-Art. 2468
+4 L’articolo 23a capoverso 2 si applica per analogia alle banche che hanno l’obbligo
+
+di consolidamento.
+Art. 2470
 
 Allestimento regolare dei conti
 
@@ -1016,7 +1015,7 @@ scioglimento deve essere reso noto.
 
 intermedia, occorre indicare nel bilancio le cifre della chiusura dell’anno precedente
 e nel conto economico quelle della chiusura intermedia dell’anno precedente.
-Art. 2569
+Art. 2571
 
 Struttura del bilancio
 
@@ -1029,32 +1028,31 @@ Attivi
 1.1
 1.2
 1.3
-1.4
-1.5
-1.6
 
 Liquidità
 Crediti risultanti da titoli del mercato monetario
 Crediti nei confronti di banche
-Crediti nei confronti della clientela
-Crediti ipotecari
-Portafoglio titoli e metalli preziosi destinati alla negoziazione
 
-68
-
-Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
-(RU 1995 253).
-Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
-(RU 1995 253).
-
-69
+70
+71
 
 14
+
+Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
+(RU 1995 253).
+Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
+(RU 1995 253).
 
 Ordinanza sulle banche
 
 952.02
 
+1.4
+Crediti nei confronti della clientela
+1.5
+Crediti ipotecari
+1.6
+Portafoglio titoli e metalli preziosi destinati alla negoziazione
 1.7
 Investimenti finanziari
 1.8
@@ -1124,20 +1122,21 @@ Operazioni fuori bilancio
 3.3
 3.4
 3.5
-3.6
 
 Impegni eventuali
 Promesse irrevocabili
 Impegni di pagamento e di versamento suppletivo
 Impegni di credito
 Strumenti finanziari derivati
-Operazioni fiduciarie
 
 15
 
 952.02
+3.6
 
 Credito
+
+Operazioni fiduciarie
 
 2 Le altre poste significative per una banca devono inoltre essere menzionate nel
 
@@ -1159,7 +1158,7 @@ capoverso 1 numero 2.13.
 
 sono essere tralasciate le poste crediti e impegni nei confronti di società del gruppo e
 di titolari di partecipazioni qualificate di cui al capoverso 1 numeri 1.13.2 e 2.20.2.
-Art. 25a70
+Art. 25a72
 
 Struttura del conto economico
 
@@ -1190,7 +1189,6 @@ Subtotale: risultato da operazioni in commissione e da prestazioni di
 servizio
 Risultato da operazioni di negoziazione
 Altri risultati ordinari
-Risultato da alienazioni di investimenti finanziari
 
 1.1.3
 1.1.4
@@ -1202,8 +1200,7 @@ Risultato da alienazioni di investimenti finanziari
 1.2.5
 1.3
 1.4
-1.4.1
-70
+72
 
 16
 
@@ -1211,6 +1208,7 @@ Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1
 
 Ordinanza sulle banche
 
+1.4.1
 1.4.2
 1.4.3
 1.4.4
@@ -1222,6 +1220,7 @@ Ordinanza sulle banche
 1.5.3
 1.6
 
+Risultato da alienazioni di investimenti finanziari
 Proventi da partecipazioni
 Risultato da immobili
 Altri proventi ordinari
@@ -1317,7 +1316,7 @@ al capoverso 1 numero 1.6; in questo caso, invece delle poste di cui al capovers
 numero 2, occorre illustrare l’evoluzione dei rischi, come pure le rettifiche di valore
 e gli accantonamenti. Per il resto, il conto economico della chiusura intermedia deve
 essere strutturato conformemente al capoverso 1.
-Art. 25b71
+Art. 25b73
 
 Struttura del conto del flusso di fondi
 
@@ -1345,7 +1344,7 @@ flusso di fondi risultante dall’attività bancaria.
 3 Il flusso di fondi risultante dall’attività bancaria deve essere strutturato in modo
 che il rifinanziamento risulti evidente.
 
-Art. 25c72
+Art. 25c74
 
 Struttura dell’allegato
 
@@ -1371,8 +1370,8 @@ Informazioni sul bilancio
 
 Sommario delle coperture di prestiti e delle operazioni fuori bilancio
 
-71
-72
+73
+74
 
 18
 
@@ -1605,7 +1604,7 @@ bancari generali e rettifiche di valore e accantonamenti liberati
 5.6
 
 Rivalutazioni negli immobilizzi sino al valore d’acquisto al massimo
-(art. 665 a 665a del Codice delle obbligazioni73); le rivalutazioni devono
+(art. 665 a 665a del Codice delle obbligazioni75); le rivalutazioni devono
 essere motivate
 
 5.7
@@ -1619,7 +1618,7 @@ franchi o conta più di 50 dipendenti.
 2 Le poste senza saldo possono essere tralasciate e le poste non significative possono
 
 essere riassunte in modo adeguato.
-Art. 25d74
+Art. 25d76
 
 Principi relativi al conto di gruppo
 
@@ -1628,8 +1627,8 @@ Principi relativi al conto di gruppo
 del reddito del gruppo di banche. L’allestimento regolare del conto di gruppo si basa
 in particolare sui principi di cui all’articolo 24 capoversi 2 e 3.
 
-73
-74
+75
+76
 
 RS 220
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
@@ -1643,7 +1642,7 @@ Credito
 2 Per quanto concerne le cifre dell’anno precedente, si applica l’articolo 24 capo-
 
 verso 5.
-Art. 25e75
+Art. 25e77
 
 Principi relativi al consolidamento
 
@@ -1669,7 +1668,7 @@ secondo il metodo del consolidamento proporzionale o considerate secondo il meto
 6 Le partecipazioni temporanee non devono essere consolidate. L’iscrizione a bilan-
 
 cio di partecipazioni non consolidate deve avvenire al valore d’acquisto, dopo deduzione degli ammortamenti necessari per l’esercizio.
-Art. 25f76
+Art. 25f78
 
 Struttura del bilancio consolidato
 
@@ -1686,8 +1685,8 @@ ro 2.10 deve essere menzionata obbligatoriamente.
 
 prio, riserva di nuova valutazione e utile del gruppo, come pure dedotte le perdite del
 gruppo sostituiscono le poste riserva legale generale, riserva per titoli propri di partecipazione, riserva di rivalutazione, altre riserve, utile riportato, utile dell’esercizio,
-75
-76
+77
+78
 
 22
 
@@ -1704,7 +1703,7 @@ sottoposte «di cui quote minoritarie nell’utile del gruppo» e «di cui quote
 nelle perdite del gruppo».
 5 È applicabile anche l’articolo 25 capoversi 2, 3 e 6.
 
-Art. 25g77
+Art. 25g79
 
 Struttura del conto economico consolidato
 
@@ -1723,7 +1722,7 @@ essere menzionata, quale utile del gruppo, indicando separatamente la quota dell
 parti minoritarie nel risultato.
 4 È applicabile anche l’articolo 25a capoversi 2 e 4 a 6.
 
-Art. 25h78
+Art. 25h80
 
 Struttura del conto del flusso di fondi consolidato
 
@@ -1732,7 +1731,7 @@ Struttura del conto del flusso di fondi consolidato
 formemente all’articolo 25b capoversi 2 e 3.
 2 Le poste devono essere ampliate in funzione delle particolarità del conto di gruppo.
 
-Art. 25i79
+Art. 25i81
 
 Allegato del conto consolidato
 
@@ -1751,9 +1750,9 @@ partecipazioni non consolidate.
 derate secondo il metodo dell’equivalenza devono essere menzionate separatamente.
 Il goodwill iscritto agli attivi deve inoltre essere distinto e le variazioni significative
 del goodwill devono essere illustrate.
-77
-78
 79
+80
+81
 
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
 Introdotto dal n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995 (RU 1995 253).
@@ -1772,7 +1771,7 @@ sensi dell’articolo 25f capoverso 4.
 6 Le indicazioni di cui all’articolo 25c capoverso 1 numero 3.10 devono essere trala-
 
 sciate.
-Art. 25k80
+Art. 25k82
 
 Ripercussioni del conto consolidato sulla chiusura individuale
 
@@ -1784,7 +1783,7 @@ delle poste 3.1, 3.2, 3.3, 3.4, 3.8, 3.12, 3.14, 3.15, 3.16, 4.1, 4.2, 4.3, 5.1,
 2 L’obbligo di allestire una chiusura intermedia consolidata dispensa inoltre la banca
 
 dall’allestimento di una propria chiusura intermedia.
-Art. 2681
+Art. 2683
 
 Modo di pubblicazione
 
@@ -1803,7 +1802,7 @@ di gestione ed eventuali chiusure intermedie.
 4 Il rapporto di gestione e la chiusura intermedia devono essere inviati in tre esem-
 
 plari ciascuno alla FINMA e alla Banca nazionale svizzera.
-Art. 2782
+Art. 2784
 
 Termini di pubblicazione
 
@@ -1814,9 +1813,9 @@ consultazione, conformemente all’articolo 26, entro quattro mesi e le chiusure
 
 chiedere tempestivamente una proroga alla FINMA. Se le circostanze lo giustificano, la FINMA proroga il termine.
 
-80
-81
 82
+83
+84
 
 24
 
@@ -1828,7 +1827,7 @@ Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 199
 
 Ordinanza sulle banche
 
-Art. 2883
+Art. 2885
 
 952.02
 
@@ -1840,37 +1839,37 @@ medie occorre seguire le direttive della FINMA.
 2 Nelle sue direttive, la FINMA può consentire che l’allestimento dei conti deroghi
 
 alle disposizioni di cui sopra, sempreché sia eseguito secondo norme internazionali
-riconosciute che garantiscano un’informazione del pubblico almeno equivalente.84
+riconosciute che garantiscano un’informazione del pubblico almeno equivalente.86
 
-8.85 …
+8.87 …
 Art. 29
 
-9.86 …
+9.88 …
 Art. 30
 
-10.87 …
+10.89 …
 Art. 31 a 32
 
-11.88 ...
+11.90 ...
 Art. 33
 
 12. …
-Art. 3489
+Art. 3491
 
-83
-84
 85
 86
 87
 88
 89
+90
+91
 
 Nuovo testo giusta il n. I dell’O del 12 dic. 1994, in vigore dal 1° feb. 1995
 (RU 1995 253).
 Introdotto dal n. I dell’O dell’8 dic. 1997 (RU 1998 16).
 Abrogato dal n. I dell’O del 12 dic. 1994 (RU 1995 253).
 Abrogata dal n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.161).
+con effetto dal 1° gen. 2009 (RU 2008 5363).
 Abrogato dal n. I dell’O del 30 ott. 1996 (RU 1996 3094).
 Abrogato dal n. I dell’O del 14 ott. 2009, con effetto dal 1° gen. 2010 (RU 2009 5279).
 Abrogato dal n. I dell’O del 12 dic. 1994 (RU 1995 253).
@@ -1881,125 +1880,109 @@ Abrogato dal n. I dell’O del 12 dic. 1994 (RU 1995 253).
 
 Credito
 
-Art. 35 a 4090
-Art. 40a91
-Art. 41 a 4292
+Art. 35 a 4092
+Art. 40a93
+Art. 41 a 4294
 
 13. …
-Art. 43 a 4793
-Art. 47a94
-Art. 48 e 4995
+Art. 43 a 4795
+Art. 47a96
+Art. 48 e 4997
 
 14. …
-Art. 5096
-Art. 50a97
-Art. 5198
-
-90
-91
+Art. 5098
+Art. 50a99
+Art. 51100
 
 92
-93
-94
-
-95
-96
-97
-
-98
-
-26
 
 Abrogati dal n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.161).
+con effetto dal 1° gen. 2009 (RU 2008 5363).
+93
 Introdotto dall’art. 57 n. 1 dell’O del 2 dic. 1996 sulle borse e il commercio di valori
-mobiliari (RS 954.11). Abrogato dal n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei
-mercati finanziari, con effetto dal 1° gen. 2009 (RS 956.161).
+mobiliari (RU 1997 85). Abrogato dal n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei
+mercati finanziari, con effetto dal 1° gen. 2009 (RU 2008 5363).
+94
 Abrogati dal n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
-effetto dal 1° gen. 2009 (RS 956.161).
+effetto dal 1° gen. 2009 (RU 2008 5363).
+95
 Abrogati dal n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
-effetto dal 1° gen. 2009 (RS 956.161).
+effetto dal 1° gen. 2009 (RU 2008 5363).
+96
 Introdotto dal n. I dell’O del 14 gen. 19761976 (RU 1976 91). Abrogato dal n. 7 dell’all.
 all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con effetto dal 1° gen. 2009
-(RS 956.161).
+(RU 2008 5363).
+97
 Abrogati dal n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.161).
+con effetto dal 1° gen. 2009 (RU 2008 5363).
+98
 Abrogato dal n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.161).
+con effetto dal 1° gen. 2009 (RU 2008 5363).
+99
 Introdotto dal n. I dell’O del 14 gen. 1976 (RU 1976 91). Abrogato dal n. 7 dell’all.
 all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con effetto dal 1° gen. 2009
-(RS 956.161).
-Abrogato dal n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
-effetto dal 1° gen. 2009 (RS 956.161).
+(RU 2008 5363).
+100 Abrogato dal n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con
+effetto dal 1° gen. 2009 (RU 2008 5363).
+
+26
 
 Ordinanza sulle banche
 
 952.02
 
-Art. 51a e 51b99
-Art. 52 a 54100
+Art. 51a e 51b101
+Art. 52 a 54102
 
-15.101 Garanzia dei depositi
-Art. 55
-
-Obbligo di comunicazione
-
-1 La FINMA comunica al responsabile della garanzia dei depositi la disposizione
-
-delle misure di protezione secondo l’articolo 26 capoverso 1 lettere e–h della legge o
-la dichiarazione del fallimento bancario secondo l’articolo 33 della legge e lo informa sugli ultimi dati comunicati secondo l’articolo 19 capoverso 2 lettera c.102
-2 Può rinunciare a tale comunicazione fintanto che nell’ambito di un risanamento:
-
-a.
-
-vi è fondato motivo di ritenere che le misure di protezione decise saranno
-revocate; o
-
-b.103 i crediti garantiti secondo l’articolo 37h della legge non sono colpiti dalle
-misure di protezione.
-Art. 56
-
-Termine
-
-1 Il termine per il pagamento dei depositi garantiti secondo l’articolo 37h della legge
-
-è di tre mesi.
-2 Il termine decorre a partire dalla comunicazione al responsabile della garanzia dei
-
-depositi.
-3 Non decorre o è interrotto fintanto che la disposizione secondo l’articolo 55 capo-
-
-verso 1 non è eseguibile.
+15.103 Garanzia dei depositi
+Art. 55 e 56104
 Art. 57
 
 Piano di pagamento
 
-1 Il liquidatore, l’incaricato del risanamento o l’incaricato dell’inchiesta (il mandata-
+1 L’incaricato dell’inchiesta, l’incaricato del risanamento o il liquidatore (manda-
 
-rio) nominato dalla FINMA allestisce un piano di pagamento indicante i crediti
+tario) nominato dalla FINMA allestisce un piano di pagamento indicante i crediti
 allibrati che sono considerati garantiti ai sensi dell’articolo 37h della legge e non
-sono compensati secondo l’articolo 37abis della legge.104
-99
+sono compensati secondo l’articolo 37b della legge.105
+2 Il mandatario non è tenuto a verificare i crediti allibrati da inserire nel piano di
 
-100
+pagamento. I crediti manifestamente ingiustificati non sono iscritti nel piano di
+pagamento.
+3 ...106
+
+Art. 58107
+
+Pagamento dei depositi garantiti
+
+Se l’importo messo a disposizione del mandatario dal responsabile della garanzia dei
+depositi secondo l’articolo 37i capoverso 2 della legge non è sufficiente al pagamento di tutti i crediti iscritti nel piano di pagamento, i singoli importi sono versati
+proporzionalmente.
+
 101
+
 102
 103
 104
+105
+106
+107
 
 Introdotti dal n. I dell’O del 14 gen. 1976 (RU 1976 91). Abrogati dal n. 7 dell’all.
 all’O del 15 ott. 2008 sugli audit dei mercati finanziari, con effetto dal 1° gen. 2009
-(RS 956.161).
+(RU 2008 5363).
 Abrogati dal n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.161).
-Abrogato dal n. I dell’O del 31 mar. 2004 (RU 2004 2777). Nuovo testo giusta il
-n. I dell’O del 30 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4849).
-Nuovo testo giusta il n. I dell'O del 13 mag. 2009, in vigore dal 1° giu. 2009
-(RU 2009 2465).
-Nuovo testo giusta il n. I dell'O del 13 mag. 2009, in vigore dal 1° giu. 2009
-(RU 2009 2465).
-Nuovo testo giusta il n. I dell'O del 13 mag. 2009, in vigore dal 1° giu. 2009
-(RU 2009 2465).
+con effetto dal 1° gen. 2009 (RU 2008 5363).
+Nuovo testo giusta il n. I dell’O del 30 set. 2005, in vigore dal 1° gen. 2006
+(RU 2005 4849).
+Abrogati dal n. I dell'O del 24 ago. 2011, con effetto dal 1° set. 2011
+(RU 2011 3931).
+Nuovo testo giusta il n. I dell'O del 24 ago. 2011, in vigore dal 1° set. 2011
+(RU 2011 3931).
+Abrogato dal n. I dell'O del 24 ago. 2011, con effetto dal 1° set. 2011
+(RU 2011 3931).
+Nuovo testo giusta il n. I dell'O del 24 ago. 2011, in vigore dal 1° set. 2011
+(RU 2011 3931).
 
 27
 
@@ -2007,34 +1990,12 @@ Nuovo testo giusta il n. I dell'O del 13 mag. 2009, in vigore dal 1° giu. 2009
 
 Credito
 
-2 Il mandatario non è tenuto a verificare i crediti allibrati da inserire nel piano di
+Art. 59108
+Art. 60 a 61109
 
-pagamento. I crediti manifestamente ingiustificati non sono iscritti nel piano di
-pagamento.
-3 Il responsabile della garanzia dei depositi può consultare il piano di pagamento
-
-presso il mandatario.
-Art. 58
-
-Pagamento dei depositi garantiti
-
-1 Il responsabile della garanzia dei depositi mette a disposizione del mandatario
-
-l’importo necessario al pagamento. Il mandatario rimborsa i depositi garantiti.105
-2 Se tale importo non è sufficiente al pagamento di tutti i crediti iscritti nel piano di
-pagamento, i singoli importi sono versati proporzionalmente.
-
-Art. 59106
-
-Diritto dei depositanti
-
-Decorso il termine di cui all’articolo 56, i depositanti hanno nei confronti del
-responsabile della garanzia dei depositi un diritto al rimborso dei loro depositi garantiti iscritti nel piano di pagamento secondo l’articolo 57.
-Art. 60 a 61107
-
-16. Disposizioni finali108
-Art. 62109
-Art. 62a110
+16. Disposizioni finali110
+Art. 62111
+Art. 62a112
 
 Disposizioni transitorie della modifica del 14 marzo 2008
 
@@ -2047,35 +2008,10 @@ di vigilanza entro il termine di tre mesi dall’entrata in vigore della stessa.
 d’autorizzazione entro il termine di un anno a decorrere dall’entrata in vigore della
 modifica dell’ordinanza. Possono continuare la loro attività fintanto che l’autorità di
 vigilanza non avrà reso la sua decisione circa l’autorizzazione.
-
-105
-106
-107
-108
-109
-110
-
-28
-
-Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° giu. 2009
-(RU 2009 2465).
-Nuovo testo giusta il n. I dell’O del 13 mag. 2009, in vigore dal 1° giu. 2009
-(RU 2009 2465).
-Abrogato dal n. I dell’O del 31 mar. 2004, con effetto dal 1° luglio 2004 (RU 2004 2777).
-Nuovo testo giusta il n. I dell’O del 30 set. 2005, in vigore dal 1° gen. 2006
-(RU 2005 4849).
-Abrogato dal n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-con effetto dal 1° gen. 2009 (RS 956.161).
-Introdotto dal n. I dell’O del 14 mar. 2008 (RU 2008 1199).
-
-Ordinanza sulle banche
-
-952.02
-
 3 In casi particolari l’autorità di vigilanza ha la facoltà prolungare i termini previsti
 
 dal presente articolo.
-62b111
+62b113
 
 Disposizioni transitorie della modifica del 14 ottobre 2009
 
@@ -2088,36 +2024,57 @@ due anni dall’entrata in vigore della modifica.
 
 Art. 63
 
-Entrata in vigore112
+Entrata in vigore114
 
 1 La presente ordinanza entra in vigore il 1° luglio 1972.
-2 …113
+2 …115
 
-Disposizioni finali della modifica del 1° dicembre 1980114
-Disposizioni finali della modifica del 23 agosto 1989115
-Disposizioni finali della modifica del 4 dicembre 1989116
-Disposizioni finali della modifica del 12 dicembre 1994117
-Disposizioni finali della modifica del 29 novembre 1995118
-Disposizioni finali della modifica dell’8 dicembre 1997119
+108
+109
+110
 111
 112
 113
 114
 115
+
+28
+
+Abrogato dal n. I dell'O del 24 ago. 2011, con effetto dal 1° set. 2011 (RU 2011 3931).
+Abrogato dal n. I dell’O del 31 mar. 2004, con effetto dal 1° luglio 2004 (RU 2004 2777).
+Nuovo testo giusta il n. I dell’O del 30 set. 2005, in vigore dal 1° gen. 2006
+(RU 2005 4849).
+Abrogato dal n. 7 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+con effetto dal 1° gen. 2009 (RU 2008 5363).
+Introdotto dal n. I dell’O del 14 mar. 2008 (RU 2008 1199).
+Introdotto dal n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5279).
+Introdotta dal n. I dell’O del 30 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4849).
+Abrogato dal n. I dell’O del 30 set. 2005, con effetto dal 1° gen. 2006 (RU 2005 4849).
+
+Ordinanza sulle banche
+
+952.02
+
+Disposizioni finali della modifica del 1° dicembre 1980116
+Disposizioni finali della modifica del 23 agosto 1989117
+Disposizioni finali della modifica del 4 dicembre 1989118
+Disposizioni finali della modifica del 12 dicembre 1994119
+Disposizioni finali della modifica del 29 novembre 1995120
+Disposizioni finali della modifica dell’8 dicembre 1997121
+
 116
 117
 118
 119
+120
+121
 
-Introdotto dal n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5279).
-Introdotta dal n. I dell’O del 30 set. 2005, in vigore dal 1° gen. 2006 (RU 2005 4849).
-Abrogato dal n. I dell’O del 30 set. 2005, con effetto dal 1° gen. 2006 (RU 2005 4849).
-RU 1980 1814. Abrogato dal n. II dell’O del 30 set. 2005, con effetto dal
-1° gen. 2006 (RU 2005 4849).
-RU 1989 1772. Abrogata dal n. II dell’O del 30 set. 2005, con effetto dal
-1° gen. 2006 (RU 2005 4849).
-RU 1989 2542. Abrogata dal n. II dell’O del 30 set. 2005, con effetto dal
-1° gen. 2006 (RU 2005 4849).
+RU 1980 1814. Abrogato dal n. II dell’O del 30 set. 2005, con effetto dal 1° gen. 2006
+(RU 2005 4849).
+RU 1989 1772. Abrogata dal n. II dell’O del 30 set. 2005, con effetto dal 1° gen. 2006
+(RU 2005 4849).
+RU 1989 2542. Abrogata dal n. II dell’O del 30 set. 2005, con effetto dal 1° gen. 2006
+(RU 2005 4849).
 RU 1995 253. Abrogata dal n. II dell’O del 30 set. 2005, con effetto dal 1° gen. 2006
 (RU 2005 4849).
 RU 1996 45. Abrogata dal n. II dell’O del 30 set. 2005, con effetto dal 1° gen. 2006
@@ -2131,21 +2088,20 @@ RU 1998 16. Abrogata dal n. II dell’O del 30 set. 2005, con effetto dal 1° ge
 
 Credito
 
-Allegato I120
+Allegato I122
 
-120
+122
 
 30
 
-Abrogato dal n. II dell’O del 24 mar. 2004, con effetto dal 1° gen. 2005
-(RU 2004 2875).
+Abrogato dal n. II dell’O del 24 mar. 2004, con effetto dal 1° gen. 2005 (RU 2004 2875).
 
 Ordinanza sulle banche
 
 952.02
-Allegato II121
+Allegato II123
 
-121
+123
 
 Abrogato dal n. II dell’O del 12 dic. 1994 (RU 1995 253).
 
