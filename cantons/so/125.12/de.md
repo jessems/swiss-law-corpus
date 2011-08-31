@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/3368/show_as_json"
+version: "2011-09-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/3854/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gerichtsorganisation
 
 (GO)
 
-Vom 13.03.1977 (Stand 01.01.2011)
+Vom 13.03.1977 (Stand 01.09.2011)
 
 Der Kantonsrat von Solothurn
 
@@ -552,14 +552,17 @@ beschliesst:
 
 ###### § 60<sup>quater</sup>\* 3. Kompetenzen
 
-<sup>1</sup> Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverwaltung. Sie ist insbesondere zuständig für:
+<sup>1</sup>
+
+Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverwaltung. Sie ist insbesondere zuständig für:\*
 
 - a) die Wahrnehmung der Aufsichtsfunktion gemäss §§ 105 ff;
 - b) die Genehmigung der Geschäftsreglemente der Gerichte;
 - c) die Verabschiedung des Voranschlages, der Rechnung und des Rechenschaftsberichts der Gerichte zuhanden des Kantonsrates;
 - d) Anstellungen, die ihr von diesem Gesetz übertragen sind;
 - e) Absetzung von geschäftsleitenden Amtsgerichtspräsidenten, sofern wichtige Gründe dies gebieten;
-- f) Durchführung von Disziplinarverfahren nach Massgabe des Verantwortlichkeitsgesetzes.
+- f) Durchführung von Disziplinarverfahren nach Massgabe des Verantwortlichkeitsgesetzes;
+- g)\* Genehmigung von Demissionen nach dem Gesetz über das Staatspersonal (Staatspersonalgesetz, StPG) vom 27. September 1992.
 
 <sup>2</sup> Die Gerichtsverwaltungskommission gilt als vorgesetzte Behörde zur Entbindung der Gerichtspersonen vom Amtsgeheimnis (Art. 320 Ziff. 2 StGB, § 38 Gesetz über das Staatspersonal).
 
@@ -1340,6 +1343,8 @@ GS 87, 195
 | 10.03.2010 | 01.01.2011 | Titel 9.4. | geändert | - |
 | 10.03.2010 | 01.01.2011 | § 108 Abs. 1, b) | geändert | - |
 | 10.03.2010 | 01.01.2011 | § 115 Abs. 2 | geändert | - |
+| 22.03.2011 | 01.09.2011 | § 60<sup>quater</sup> Abs. 1 | geändert | GS 9, 2011 |
+| 22.03.2011 | 01.09.2011 | § 60<sup>quater</sup> Abs. 1, g) | eingefügt | GS 9, 2011 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1464,6 +1469,8 @@ GS 87, 195
 | § 60<sup>ter</sup> | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | § 60<sup>ter</sup> Abs. 3 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 60<sup>quater</sup> | 23.06.2004 | 01.08.2005 | eingefügt | - |
+| § 60<sup>quater</sup> Abs. 1 | 22.03.2011 | 01.09.2011 | geändert | GS 9, 2011 |
+| § 60<sup>quater</sup> Abs. 1, g) | 22.03.2011 | 01.09.2011 | eingefügt | GS 9, 2011 |
 | Titel 3<sup>bis</sup>.2. | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | § 60<sup>quinquies</sup> | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | Titel 3<sup>bis</sup>.3. | 23.06.2004 | 01.08.2005 | eingefügt | - |
