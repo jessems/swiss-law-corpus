@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.112"
 title: "Verordnung über Landumlegung, Grenzbereinigung und Enteignung"
 lang: "de"
-version: "2005-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.112/versions/738/show_as_json"
+version: "2011-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.112/versions/1147/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/916"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über Landumlegung, Grenzbereinigung und Enteignung
 
 (LEV)
 
-Vom 23.02.1994 (Stand 01.09.2005)
+Vom 23.02.1994 (Stand 01.09.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 91 Abs. 2 der Kantonsverfassung und § 146 Abs. 2 des Gesetzes über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^1],
+gestützt auf § 146 Abs. 2 des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^1], \*
 
 beschliesst:
 
@@ -252,12 +252,14 @@ Bd. 14 S. 589
 |---|---|---|---|---|
 | 23.02.1994 | 01.04.1994 | Erlass | Erstfassung | Bd. 14 S. 589 |
 | 10.08.2005 | 01.09.2005 | § 2 | totalrevidiert | 2005 S. 426 |
+| 25.05.2011 | 01.09.2011 | Ingress | geändert | 2011/4-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.02.1994 | 01.04.1994 | Erstfassung | Bd. 14 S. 589 |
+| Ingress | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 2 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 426 |
 
 [^1]: SAR 713.100
