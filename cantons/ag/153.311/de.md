@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.311"
 title: "Verordnung über den Rechtsdienst des Regierungsrates"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.311/versions/307/show_as_json"
+version: "2011-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.311/versions/1285/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/420"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Rechtsdienst des Regierungsrates
 
-Vom 17.05.1972 (Stand 01.01.2010)
+Vom 17.05.1972 (Stand 01.09.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -41,9 +41,9 @@ beschliesst:
 
 ###### § 3 Grundsatz
 
-<sup>1</sup> Der Rechtsdienst besorgt die Instruktion der an den Regierungsrat gerichteten Beschwerden gegen Verfügungen und Entscheide von Departementen.
+<sup>1</sup> Der Rechtsdienst besorgt die Instruktion der an den Regierungsrat gerichteten Beschwerden gegen Entscheide von Departementen. \*
 
-<sup>2</sup> Beschwerden gegen Verfügungen und Entscheide anderer Amtsstellen, z.B. selbstständige Ämter oder Gemeinderat, werden durch den Regierungsrat auf Antrag des Departements entschieden, in dessen Sachbereich der Beschwerdegegenstand gehört. Ausgenommen sind diejenigen Fälle, in denen die angefochtene Verfügung auf verbindliche Weisungen oder Teilverfügungen eines Departements zurückzuführen ist oder wenn es sich um den Entscheid einer Kommission handelt, bei welcher der Vorsteher oder ein Sachbearbeiter des zuständigen Departements mitwirkte.
+<sup>2</sup> Beschwerden gegen Entscheide anderer Amtsstellen, z.B. selbstständige Ämter oder Gemeinderat, werden durch den Regierungsrat auf Antrag des Departements entschieden, in dessen Sachbereich der Beschwerdegegenstand gehört. Ausgenommen sind diejenigen Fälle, in denen der angefochtene Entscheid auf einer verbindlichen Weisung oder einem Teilentscheid eines Departements beruht und sich ein Beschwerdeantrag dagegen richtet oder wenn es sich um den Entscheid einer Kommission handelt, bei welcher der Vorsteher oder ein Sachbearbeiter des zuständigen Departements mitwirkte. \*
 
 ###### § 4 Aktenbeschaffung, Vernehmlassung, vorsorgliche Verfügungen
 
@@ -170,12 +170,16 @@ Dr. Hans Suter
 | 18.11.2009 | 01.01.2010 | § 7 | totalrevidiert | 2009 S. 486 |
 | 18.11.2009 | 01.01.2010 | § 11a | eingefügt | 2009 S. 486 |
 | 18.11.2009 | 01.01.2010 | § 15a | eingefügt | 2009 S. 486 |
+| 25.05.2011 | 01.09.2011 | § 3 Abs. 1 | geändert | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 3 Abs. 2 | geändert | 2011/4-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.05.1972 | 01.06.1972 | Erstfassung | 1996 S. 189 |
+| § 3 Abs. 1 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
+| § 3 Abs. 2 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 5 | 18.11.2009 | 01.01.2010 | Titel geändert | 2009 S. 486 |
 | § 5 Abs. 2, lit. e) | 18.11.2009 | 01.01.2010 | geändert | 2009 S. 486 |
 | § 5 Abs. 2, lit. f) | 18.11.2009 | 01.01.2010 | geändert | 2009 S. 486 |
