@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "415.415.7"
 title: "Rahmenverordnung für die Double Degree Master-Studiengänge der Rechtswissenschaftlichen Fakultät der Universität Zürich und der ausländischen Partnerfakultäten"
 lang: "de"
-version: "2009-11-01"
-source: "https://zh.odat.ch/cc/415.415.7-067.html"
+version: "2011-09-01"
+source: "https://zh.odat.ch/cc/415.415.7-074.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23667"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -269,7 +269,32 @@ Vereinbarung über die Zusammenarbeit zwischen der Rechtswissenschaftlichen Faku
 
 Für den Double Degree Master-Studiengang bestehen keine besonderen Regelungen gestützt auf § 4 Abs. 2 dieser Rahmenverordnung.
 
+## Anhang 5[^5]
+
+(§ 1; § 4 Abs. 1 und 2)
+
+## Berkeley Law School, University of California (USA)
+
+## 1. Partnerfakultät der Rechtswissenschaftlichen Fakultät der Universität Zürich
+
+Die Berkeley Law School, University of California, führt als Partnerfakultät gemäss § 1 dieser Rahmenverordnung einen Double Degree Master-Studiengang mit der Rechtswissenschaftlichen Fakultät der Universität Zürich durch.
+
+## 2. Vereinbarung
+
+Die Rechtswissenschaftliche Fakultät der Universität Zürich hat mit der Partnerfakultät Berkeley Law School, University of California, folgende Vereinbarung gemäss § 4 Abs. 1 dieser Rahmenverordnung über die Zusammenarbeit geschlossen:
+
+Agreement on the co-operation between Berkeley Law School and the Faculty of Law at the University of Zürich, vom 13. Januar 2011
+
+## 3. Besondere Regelungen mit der Partnerfakultät
+
+Gestützt auf § 4 Abs. 2 dieser Rahmenverordnung gelten folgende Bestimmungen in Abweichung der Rahmenverordnung:
+
+###### § 14
+
+Ein Double Degree Master-Studiengang dauert in der Regel vier Semester. Es werden zwei Semester des Studienprogramms der Rechtswissenschaftlichen Fakultät und zwei 10-wöchige Sommerkurse an der Partnerfakultät absolviert.
+
 [^1]: OS 64, 258.
 [^2]: LS 415.31.
 [^3]: LS 415.415.1.
 [^4]: Eingefügt durch URB vom 21. September 2009 (OS 64, 625). In Kraft seit 1. November 2009.
+[^5]: Eingefügt durch URB vom 22. August 2011 (OS 66, 533). In Kraft seit 1. September 2011.
