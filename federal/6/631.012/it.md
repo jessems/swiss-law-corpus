@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110801-it-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° agosto 2011)
+del 4 aprile 2007 (Stato 1° settembre 2011)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -739,31 +739,32 @@ peso lordo
 —.10
 
 Aggiornato dai n. I dell’O del DFF del 29 mag. 2007 (RU 2007 2691), della DGD del
-6 giu. 2007 (RU 2007 2883), del DFF del 29 giu. 2007 (RU 2007 3413), della DGD dei
-30 giu. 2007 (RU 2007 3415), 24 lug. 2007 (RU 2007 3721), 31 ago. 2007 (RU 2007
+6 giu. 2007 (RU 2007 2883), del DFF del 29 giu. 2007 (RU 2007 3413), della DGD
+dei 30 giu. 2007 (RU 2007 3415), 24 lug. 2007 (RU 2007 3721), 31 ago. 2007 (RU 2007
 4311), del DFF del 27 set. 2007 (RU 2007 4643), della DGD dei 28 set. 2007 (RU 2007
 4645), 31 ott. 2007 (RU 2007 5257), del DFF del 17 dic. 2007 (RU 2008 3), della DGD
 dei 27 feb. 2008 (RU 2008 687), 29 mag. 2008 (RU 2008 2625), del DFF dei 30 giu. 2008
 (RU 2008 3157), 30 giu. 2008 (RU 2008 3219), della DGD dei 28 lug. 2008 (RU 2008
-3677), 29 ago. 2008 (RU 2008 4147), 30 set. 2008 (RU 2008 4693), 29 ott. 2008 (RU
-2008 5161), 26 nov. 2008 (RU 2008 5991), del DFF del 19 dic. 2008 (RU 2009 87), della
-DGD dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 2009 (RU
-2009 1021), 25 mar. 2009 (RU 2009 1507), 29 apr. 2009 (RU 2009 1837), 27 mag. 2009
-(RU 2009 2619), 28 giu. 2009 (RU 2009 3549), dal n. II dell’O del DFF del 17 lug. 2009
-(RU 2009 3731), dal n. I delle O della DGD del 29 lug. 2009 (RU 2009 3945),
+3677), 29 ago. 2008 (RU 2008 4147), 30 set. 2008 (RU 2008 4693), 29 ott. 2008
+(RU 2008 5161), 26 nov. 2008 (RU 2008 5991), del DFF del 19 dic. 2008 (RU 2009 87),
+della DGD dei 23 dic. 2008 (RU 2009 89), 30 gen. 2009 (RU 2009 579), 27 feb. 2009
+(RU 2009 1021), 25 mar. 2009 (RU 2009 1507), 29 apr. 2009 (RU 2009 1837), 27 mag.
+2009 (RU 2009 2619), 28 giu. 2009 (RU 2009 3549), dal n. II dell’O del DFF del 17 lug.
+2009 (RU 2009 3731), dal n. I delle O della DGD dei 29 lug. 2009 (RU 2009 3945),
 28 ago. 2009 (RU 2009 4551), 30 set. 2009 (RU 2009 5175), 29 ott. 2009 (RU 2009
 5691), 25 nov. 2009 (RU 2009 6509), 23 dic. 2009 (RU 2010 67), 29 gen. 2010 (RU 2010
 531), 23 feb. 2010 (RU 2010 881), 30 mar. 2010 (RU 2010 1497), 28 apr. 2010 (RU 2010
 2053), 26 mag. 2010 (RU 2010 2211), dell’O del DFF del 26 mag. 2010 (RU 2010 2307),
-dell’O della DGD del 29 giu. 2010 (RU 2010 2961), 29 lug. 2010 (RU 2010 3443), dal n.
-II dell’O del DFF del 4 ago. 2010 (RU 2010 3503), dai n. I delle O del DGD del
+dell’O della DGD dei 29 giu. 2010 (RU 2010 2961), 29 lug. 2010 (RU 2010 3443), dal
+n. II dell’O del DFF del 4 ago. 2010 (RU 2010 3503), dal n. I delle O del DGD dei
 30 ago. 2010 (RU 2010 3979), del 28 set. 2010 (RU 2010 4479), dell’O del DFF del
-14 ott. 2010 (RU 2010 4607), dai n. I delle O della DGD del 28 ott. 2010 (RU 2010
-5015), del 26 nov. 2010 (RU 2010 5831), delle O del DFF del 13 dic. 2010 (RU 2010
-6389), dai n. I dell'O della DGD del 29 dic. 2010 (RU 2011 111), del 31 gen. 2011
-(RU 2011 489), 24 feb. 2011 (RU 2011 837), del 29 mar. 2011 (RU 2011 1243), del
-28 apr. 2011 (RU 2011 1749), del 27 mag. 2011 (RU 2011 2353), del 29 giu. 2011
-(RU 2011 3329) e del 27 lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3717).
+14 ott. 2010 (RU 2010 4607), dal n. I delle O della DGD dei 28 ott. 2010 (RU 2010
+5015), del 26 nov. 2010 (RU 2010 5831), dell’O del DFF del 13 dic. 2010 (RU 2010
+6389), dal n. I delle O della DGD dei 29 dic. 2010 (RU 2011 111), 31 gen. 2011
+(RU 2011 489), 24 feb. 2011 (RU 2011 837), 29 mar. 2011 (RU 2011 1243), 28 apr. 2011
+(RU 2011 1749), 27 mag. 2011 (RU 2011 2353), 29 giu. 2011 (RU 2011 3329), 27 lug.
+2011 (RU 2011 3717) e dell’O del DFF dell’11 ago. 2011, in vigore dal 1° set. 2011
+(RU 2011 3895)
 RS 632.10 all.
 
 11
@@ -1470,8 +1471,8 @@ umana
 per l’alimentazione
 umana, senza residui
 per il foraggiamento
-per la fabbricazione di
-corn-flakes
+per la fabbricazione
+di corn-flakes
 
 —.60
 
@@ -1495,7 +1496,7 @@ foraggiamento
 7.20
 
 10.—
-4.50
+––.20
 
 17
 
@@ -1646,6 +1647,13 @@ Amidi
 
 1206.
 
+1213.
+1404.
+
+1501.
+1501.
+1501.
+
 00 23
 00 24
 
@@ -1667,33 +1675,6 @@ Fave di soia
 Semi di colza
 
 Semi di girasole
-
-1213.
-
-Paglia e lolla di cereali, non per usi
-00 99 tecnici e non lavorata come paglia
-
-1404.
-
-Linters di cotone, imbianchiti
-20 90 e sgrassati (idrofili)
-
-1501.
-1501.
-1501.
-
-00 18
-00 19
-00 19
-
-Strutto, fuso o pressato
-Sugna
-
-Grasso di maiale (incluso lo strutto)
-00 18 e grasso di volatili
-00 19
-00 28
-00 29
 
 Impiego
 
@@ -1721,21 +1702,6 @@ e la fabbricazione
 industriale di prodotti
 della voce di
 tariffa 2103.9000
-per lettiera nelle stalle
-o per la fabbricazione
-di lettiera
-per la filatura,
-fabbricazione di carta,
-preparazione di materie
-esplosive, cotonecollodio, celluloide,
-acetato di cellulosa e
-viscosa
-per la fabbricazione di
-grassi commestibili
-come mezzo ausiliario
-nella fabbricazione del
-prosciutto
-per usi tecnici
 
 Dazio di
 favore
@@ -1755,11 +1721,52 @@ peso lordo
 
 —.10
 
-3.—
+00 99
+Linters di cotone, imbianchiti
+20 90 e sgrassati (idrofili)
+
+00 18
+00 19
+00 19
+
+Strutto, fuso o pressato
+Sugna
+
+Grasso di maiale (incluso lo strutto)
+00 18 e grasso di volatili
+00 19
+00 28
+00 29
+1502.
+Grassi di animali della specie bovina,
+00 91 ovina o caprina, greggi o fusi, anche
+00 99 pressati
+
+per la filatura,
+fabbricazione di carta,
+preparazione di materie
+esplosive, cotonecollodio, celluloide,
+acetato di cellulosa e
+viscosa
+per la fabbricazione di
+grassi commestibili
+
 3.—
 
 20.—
+
+come mezzo ausiliario
+nella fabbricazione del
+prosciutto
+per usi tecnici
+
 20.—
+
+per la fabbricazione di
+grassi commestibili
+
+15.—
+
 1.––
 
 19
@@ -1774,10 +1781,6 @@ Designazione della merce
 
 1502.
 
-Grassi di animali della specie bovina,
-00 91 ovina o caprina, greggi o fusi, anche
-00 99 pressati
-1502.
 Grassi di animali della specie bovina,
 00 91 ovina o caprina, greggi o fusi, anche
 00 99 pressati
@@ -1823,11 +1826,6 @@ Dazio di
 favore
 Fr. / 100 kg
 peso lordo
-
-per la fabbricazione di
-grassi commestibili
-
-15.—
 
 per usi tecnici
 
@@ -3447,7 +3445,6 @@ carte e cartoni,
 pannolini e simili
 
 —.10
-—.10
 
 per la fabbricazione
 di cartone di imballaggi
@@ -3480,6 +3477,8 @@ sigarette, cosiddetti
 
 6.—
 
+—.10
+
 ––.10
 ––.10
 
@@ -3492,7 +3491,6 @@ Voce di tariffa
 4810.
 
 4810.
-5007.
 
 Ordinamento generale
 
@@ -3507,6 +3505,8 @@ Carta, liscia non stampata, imbianchita,
 
 Cartone Kraft, patinato su una faccia
 
+5007.
+
 Tessuti di seta o di cascami di seta,
 10 00 greggi, scruditi, imbianchiti o tinti
 20 10
@@ -3517,7 +3517,12 @@ Tessuti di seta o di cascami di seta,
 Tessuti honan e altri tessuti simili
 20 10 dell’Asia orientale, interamente di seta
 selvatica, greggi, scruditi o imbianchiti
+5107.
+Filati di lana pettinata
+20 92
+
 5111.
+
 Tessuti di lana cardata o di peli fini
 11 00 cardati
 19 00
@@ -3530,27 +3535,10 @@ Tessuti di lana pettinata o di peli fini
 19 90
 90 10
 90 90
-5208.
-Tessuti batista, calicò, cambrì mussoli11 00/ na, nansooc, percalle e velo di cotone,
-19 00 greggi, di peso non eccedente 60 g
-per m2
-5210.
-11 00
-19 00
-5212.
-11 00
-5208.
-Tessuti batista, calicò, cambrì musso11 00/ lina, nansooc, percalle e velo di cotone,
-19 00 greggi, di un peso tra 60 e 120 g per m2
-5210.
-11 00
-19 00
-5212.
-11 00
-5208.
-Tessuti di cotone, greggi o cremati su
-12 00/ greggio, di peso eccedente 120 g per m2
-19 00
+5205.
+Filati di cotone, contenenti, in peso,
+12 90 almeno 85% di cotone
+24 90
 
 36
 
@@ -3580,8 +3568,18 @@ stampatura
 
 200.—
 
+per la fabbricazione di
+fili e corde di gomma
+ricoperti di materie
+tessili della voce di
+tariffa 5604.1000 o di
+spago, corde e funi
+della voce di tariffa
+5607
 tessuti di fondo per
 ricami chimici
+
+––.10
 
 25.—
 
@@ -3590,6 +3588,65 @@ ricami chimici
 
 25.—
 
+per la fabbricazione di
+fili e corde di gomma
+ricoperti di materie
+tessili della voce di
+tariffa 5604.1000 o di
+spago, corde e funi
+della voce di tariffa
+5607
+
+––.10
+
+631.012
+
+O sulle agevolazioni doganali
+
+Voce di tariffa
+
+Designazione della merce
+
+5206.
+
+Filati di cotone, contenenti, in peso,
+24 90 meno di 85% di cotone
+44 90
+
+5208.
+
+Tessuti batista, calicò, cambrì mussoli11 00/ na, nansooc, percalle e velo di cotone,
+19 00 greggi, di peso non eccedente 60 g
+per m2
+
+5210.
+5212.
+5208.
+5210.
+5212.
+5208.
+
+5209.
+5210.
+5211.
+5212.
+5402.
+
+Impiego
+
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
+
+per la fabbricazione di
+fili e corde di gomma
+ricoperti di materie
+tessili della voce di
+tariffa 5604.1000 o di
+spago, corde e funi
+della voce di tariffa
+5607
 ricami industriali
 
 50.—
@@ -3602,23 +3659,25 @@ ricami industriali
 
 20.—
 
-631.012
+per la fabbricazione di
+corde, cordoncini, nastri
+e cinghie
 
-O sulle agevolazioni doganali
+––.50
 
-Voce di tariffa
+––.10
 
-5209.
-5210.
-5211.
-5212.
-
-Designazione della merce
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
+11 00
+19 00
+11 00
+Tessuti batista, calicò, cambrì musso11 00/ lina, nansooc, percalle e velo di cotone,
+19 00 greggi, di un peso tra 60 e 120 g per m2
+11 00
+19 00
+11 00
+Tessuti di cotone, greggi o cremati su
+12 00/ greggio, di peso eccedente 120 g per m2
+19 00
 
 11 00/
 19 00
@@ -3628,22 +3687,36 @@ peso lordo
 19 00
 11 00
 21 00
-
-5402.
-
 Filati da multifilamenti di poliammidi,
 11 00 aventi un titolo di 220–5500 decitex
 19 00
+
+37
+
+631.012
+
+Voce di tariffa
+
 5402.
+
+Ordinamento generale
+
+Designazione della merce
+
 Filati di filamenti sintetici (diversi dai
-11 00 filati per cucire), di poliammidi, greggi,
-19 00 imbianchiti od appannati in bianco, non
-45 00 testurizzati, non ritorti, di 16,7 decitex o
-51 00 meno, non condizionati per la vendita al
+filati per cucire), di poliammidi, greggi,
+imbianchiti od appannati in bianco, non
+testurizzati, non ritorti, di 16,7 decitex o
+meno, non condizionati per la vendita al
 minuto
 5402.
 Filati da multifilamenti di poliesteri,
 20 00 aventi un titolo di 220 à 5500 decitex
+11 00
+19 00
+45 00
+51 00
+
 5402.
 
 Cordura, filati testurizzati, di poliam31 00 midi, aventi un titolo variante tra
@@ -3656,35 +3729,59 @@ Filati di filamenti sintetici (fili di
 49 00 imbianchiti od appannati in bianco, non
 59 00 testurizzati, non ritorti, non condizionati
 per la vendita al minuto
+5402.
+Filati di filamenti sintetici
+31 00
+33 00
+45 00
+
+5403.
+
+10 00
+
+Filati a alta tenacità di raion viscosa
+
 5404.
+
 Monofili (fili di elastomero) di
 11 00 poliuretano, greggi, imbianchiti od
 appannati in bianco
 5404.
-
-Impiego
-
 Monofili sintetici, della lunghezza di
 11 00/ 1,5 m al massimo, anche in fasci,
 19 00 misti con altre fibre
 5404.
 Lamelle di polipropilene fibrillate
 90 00
+5407.
 
-per la fabbricazione di
-corde, cordoncini, nastri
-e cinghie
+38
+
+Tessuti di filati di filamenti sintetici,
+41 00 greggi, imbianchiti, appannati in bianco
+42 00 o tinti
+51 00
+52 00
+61 10
+61 20
+
+Impiego
+
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
+
 per l’avvolgimento a
 spirale
+
+10.––
 
 per la fabbricazione di
 corde, cordoncini, nastri
 e cinghie
 per la torcitura o la
 tessitura
-
-––.50
-10.––
 
 ––.50
 55.—
@@ -3696,10 +3793,26 @@ spirale
 
 40.—
 
+per la fabbricazione di
+fili e corde di gomma
+ricoperti di materie
+tessili della voce di
+tariffa 5604.1000 o di
+spago, corde e funi
+della voce di tariffa
+5607
+per la fabbricazione di
+fili e corde di gomma
+ricoperti di materie
+tessili della voce di
+tariffa 5604.1000 o di
+spago, corde e funi
+della voce di tariffa
+5607
 per l’avvolgimento a
 spirale
 
-10.—
+––.10
 
 per la fabbricazione di
 spazzole e pennelli,
@@ -3707,121 +3820,18 @@ scope e spolverini
 per la fabbricazione di
 corde, cordoncini, nastri
 e cinghie
+ricami industriali
 
 30.—
 
 10.––
 
+––.10
+
+10.—
+
 ––.50
-
-37
-
-631.012
-
-Voce di tariffa
-
-Ordinamento generale
-
-Designazione della merce
-
-5407.
-
-Tessuti di filati di filamenti sintetici,
-41 00 greggi, imbianchiti, appannati in bianco
-42 00 o tinti
-51 00
-52 00
-61 10
-61 20
-69 10
-69 20
-71 00
-72 00
-81 00
-82 00
-91 00
-92 00
-5407.
-Tessuti di filati di filamenti di alcole
-71 00 polivinilico, greggi o tinti, di peso non
-72 00 eccedente 50 g per m2 (garza per ricami
-81 00 chimici)
-82 00
-91 00
-92 00
-5408.
-Tessuti di filati di filamenti artificiali,
-21 00 compresi i tessuti di prodotti della voce
-31 00 5405, greggi, imbianchiti o appannati in
-bianco
-5512.
-Tessuti di fibre sintetiche discontinue,
-11 00 greggi, imbianchiti o tinti
-19 10
-21 00
-29 10
-91 00
-99 10
-Tessuti di fibre sintetiche discontinue,
-greggi imbianchiti o tinti, di un peso
-per m2
-5513.
-5514.
-5515.
-
-38
-
-11 00/
-29 00
-11 00/
-29 00
-
-Impiego
-
-Dazio di
-favore
-Fr. / 100 kg
-peso lordo
-
-ricami industriali
-
 100.—
-
-tessuti di fondo per
-ricami chimici
-
-30.—
-
-ricami industriali
-
-70.—
-
-ricami industriali
-
-50.—
-
-ricami industriali
-
-– non eccedente 170 g
-
-50.—
-
-– eccedente 170 g
-
-50.—
-
-Altri tessuti di fibre sintetiche dis11 10 continue, greggi, imbianchiti o tinti
-11 20
-12 10
-12 20
-13 10
-13 20
-19 10
-19 20
-
-ricami industriali
-
-50.—
 
 631.012
 
@@ -3838,6 +3848,118 @@ favore
 Fr. / 100 kg
 peso lordo
 
+69 10
+69 20
+71 00
+72 00
+81 00
+82 00
+91 00
+92 00
+5407.
+
+Tessuti di filati di filamenti di alcole
+71 00 polivinilico, greggi o tinti, di peso non
+72 00 eccedente 50 g per m2 (garza per ricami
+81 00 chimici)
+82 00
+91 00
+92 00
+5408.
+Tessuti di filati di filamenti artificiali,
+21 00 compresi i tessuti di prodotti della voce
+31 00 5405, greggi, imbianchiti o appannati in
+bianco
+5509.
+Filati di fibre sintetiche discontinue
+21 00
+99 10
+99 20
+
+5510.
+
+5512.
+
+11 00
+
+Filati di fibre artificiali discontinue
+
+Tessuti di fibre sintetiche discontinue,
+11 00 greggi, imbianchiti o tinti
+19 10
+21 00
+29 10
+91 00
+99 10
+Tessuti di fibre sintetiche discontinue,
+greggi imbianchiti o tinti, di un peso
+per m2
+– non eccedente 170 g
+5513.
+11 00/
+29 00
+5514.
+– eccedente 170 g
+11 00/
+29 00
+
+tessuti di fondo per
+ricami chimici
+
+30.—
+
+ricami industriali
+
+70.—
+
+per la fabbricazione di
+fili e corde di gomma
+ricoperti di materie
+tessili della voce di
+tariffa 5604.1000 o di
+spago, corde e funi
+della voce di tariffa
+5607
+per la fabbricazione di
+fili e corde di gomma
+ricoperti di materie
+tessili della voce di
+tariffa 5604.1000 o di
+spago, corde e funi
+della voce di tariffa
+5607
+ricami industriali
+
+––.10
+
+––.10
+
+50.—
+
+ricami industriali
+50.—
+50.—
+
+39
+
+631.012
+
+Voce di tariffa
+
+5515.
+
+Ordinamento generale
+
+Designazione della merce
+
+Altri tessuti di fibre sintetiche dis11 10 continue, greggi, imbianchiti o tinti
+11 20
+12 10
+12 20
+13 10
+13 20
+19 10
+19 20
 21 10
 21 20
 22 10
@@ -3849,13 +3971,15 @@ peso lordo
 99 10
 99 20
 5516.
-
 Tessuti di fibre artificiali discontinue,
 11 00 greggi
 21 00
 31 00
 41 00
 91 00
+5806.
+Nastri tessuti di fibre sintetiche
+32 00
 5906.
 Stoffe a maglia di iuta, impregnate
 91 00 di gomma naturale mediante procedimento d’immersione, in pezza
@@ -3882,33 +4006,32 @@ o imballaggi simili
 6403.
 Calzature
 19 00
-7019.
 
-Sacchi filtranti (tasche) di fliselina di
-90 90 fibre di poliestere con strati intermedi
-di fibre di vetro
-7106.
-Argento, altro
-92 90
-7108.
-7110.
+40
 
-13 00
-11 00
+Impiego
 
-Oro, semilavorato
-Platino, greggio o in polvere
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
+
+ricami industriali
+
+50.—
 
 ricami industriali
 
 30.—
 
 per la fabbricazione di
+chiusure lampo
+per la fabbricazione di
 supporti antisdrucciolevoli per tappeti
 per la fabbricazione di
 guarniture di carde
 
-38.—
+104.––
 
 per utilizzo negli
 ospedali e nelle cliniche
@@ -3934,65 +4057,40 @@ strofinacci
 per la fabbricazione di
 pattini da ghiaccio e
 pattini a rotelle
-per la fabbricazione di
-filtri
 
 48.—
 
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
-
-8.––
-
+38.—
 5. —
-
-27.—
-
-8.––
-8.––
-
-39
 
 631.012
 
-Ordinamento generale
+O sulle agevolazioni doganali
 
 Voce di tariffa
 
 Designazione della merce
 
-Impiego
+7019.
 
+Sacchi filtranti (tasche) di fliselina di
+90 90 fibre di poliestere con strati intermedi
+di fibre di vetro
+7106.
+Argento, altro
+92 90
+7108.
+7110.
 7110.
 
-Palladio
-
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la frantumazione
-(shredder)
-per la fabbricazione di
-punte di filo di ferro
-
+13 00
+11 00
 21 00
 29 00
+
+Oro, semilavorato
+Platino, greggio o in polvere
+Palladio
 
 7113.
 
@@ -4014,8 +4112,6 @@ Oggetti di oreficeria e loro parti, di altri
 7605.
 8408.
 
-40
-
 90 20
 49 00
 10 10
@@ -4028,11 +4124,47 @@ Lamiere dette «magnetiche«, di acciaio
 11 11/ al silicio, in lastre o in nastri, senza
 19 90 riguardo alla larghezza
 
+Impiego
+
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
 
+per la fabbricazione di
+filtri
+
+27.—
+
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la frantumazione
+(shredder)
+per la fabbricazione di
+punte di filo di ferro
+
+8.––
+8.––
+8.––
 8.––
 8.––
 8.––
@@ -4071,9 +4203,11 @@ Motori a pistone, con accensione per
 —.60
 21.––
 
+41
+
 631.012
 
-O sulle agevolazioni doganali
+Ordinamento generale
 
 Allegato 2
 (art. 8 cpv. 1 e 17 cpv. 3)
@@ -4097,12 +4231,6 @@ bovina, ovina, caprina e suina nonché i conigli e il pollame domestico.
 
 16
 
-Inserire lo scopo d’impiego per il quale la merce è stata tassata.
-
-41
-
-631.012
-
 42
 
-Ordinamento generale
+Inserire lo scopo d’impiego per il quale la merce è stata tassata.
