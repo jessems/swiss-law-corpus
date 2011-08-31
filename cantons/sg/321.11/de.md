@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "321.11"
 title: "Verordnung über die medizinische und betriebliche Organisation der kantonalen Spitäler, psychiatrischen Kliniken und des Zentrums für Labormedizin"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/70150/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/70151/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13846"
 format: "pdf"
 ---
@@ -13,35 +13,35 @@ format: "pdf"
 
 Verordnung
 über die medizinische und betriebliche Organisation der kantonalen
-Spitäler, psychiatrischen Kliniken und Laboratorien
-(Spitalorganisationsverordnung)
-vom 17. Juni 1980 1
+Spitäler, psychiatrischen Kliniken und des Zentrums für
+Labormedizin (Spitalorganisationsverordnung)1
+vom 17. Juni 1980 2
 Landammann und Regierungsrat des Kantons St.Gallen
 erlassen
-in Ausführung von Art. 30 des Gesundheitsgesetzes 2als Verordnung:
+in Ausführung von Art. 30 des Gesundheitsgesetzes 3als Verordnung:
 
 I. Geltungsbereich und Aufsicht
 Geltungsbereich
-Art. 1.3
+Art. 1.4
 1 Dieser Erlass regelt die medizinische und betriebliche Organisation:
 a) ...
 b) ...
 c) der kantonalen Psychiatrischen Dienste;
 d) der Kantonsapotheke;
-e) des Kantonalen Laboratoriums;
-f) des Instituts für klinische Mikrobiologie und Immunologie;
-g) des Instituts für klinische Chemie und Hämatologie.
+e) des Zentrums für Labormedizin.
+f) ...
+g) ...
 2 Die Bestimmungen dieses Erlasses über Rechte und Pflichten der Patienten
-werden in den Spitälern der Spitalverbunde4 sachgemäss angewendet.
+werden in den Spitälern der Spitalverbunde5 sachgemäss angewendet.
 Aufsicht
-a) Regierungsrat 5
+a) Regierungsrat 6
 Art. 2.
 1 Der Regierungsrat wählt:
 a) die Chefärzte, die Leiter der Institute, den Kantonschemiker und den
 Kantonsapotheker;
 b) die Co-Chefärzte und die leitenden Ärzte;
 c) die Oberärzte.
-b) Gesundheitsdepartement6
+b) Gesundheitsdepartement7
 Art. 3.
 1 Das Gesundheitsdepartement übt die unmittelbare Aufsicht aus, soweit nicht
 die Spitalkommission zuständig ist.
@@ -56,10 +56,10 @@ c) Bezeichnung der Mitglieder der Spitalleitungen;
 d) Genehmigung der Ausbildungsverträge mit Schulen der
 Gesundheitspflege;
 e) Entgegennahme und Behandlung von Schadenersatzbegehren nach Art. 4
-Abs. 2 des Verantwortlichkeitsgesetzes7.
+Abs. 2 des Verantwortlichkeitsgesetzes8.
 c) Spitalkommissionen
 aa) Zusammensetzung
-Art. 4.8
+Art. 4.9
 1 Die Spitalkommissionen der psychiatrischen Dienste bestehen aus fünf bis
 neun Mitgliedern. Ihnen gehören wenigstens je zwei freipraktizierende Ärzte,
 ein Vertreter der Krankenkassen und ein Betriebswirtschafter oder ein
@@ -68,11 +68,10 @@ Präsident.
 2 Die übrigen Mitglieder der Leitung des psychiatrischen Dienstes, die
 Chefärzte sowie ein Vertreter des Gesundheitsdepartementes nehmen in der
 Regel an den Sitzungen teil. Sie haben beratende Stimme.
-3
-Der psychiatrische Dienst stellt den Aktuar.
+3 Der psychiatrische Dienst stellt den Aktuar.
 bb) Aufgaben
 
-Art. 5.9
+Art. 5.10
 1 Die Spitalkommission:
 a) erlässt die Hausordnung und weitere interne Reglemente, soweit nach
 diesem Erlass nicht andere Organe zuständig sind;
@@ -86,7 +85,7 @@ f) wählt die médecins adjoints;
 g) bestätigt die Wahl der Assistenzärzte;
 h) bestimmt die Leitung des Pflegedienstes.
 cc) Kontrollbesuche
-Art. 6.10
+Art. 6.11
 1 Die Mitglieder der Spitalkommission besuchen den psychiatrischen Dienst
 jährlich mehrmals. Sie prüfen Betriebsführung und Betriebsablauf,
 insbesondere Behandlung und Pflege der Patienten.
@@ -97,23 +96,23 @@ mündlich berichtet. Diese gibt den Betroffenen Kenntnis.
 
 II. Organisation und Aufgaben
 1. Kantonsspital St.Gallen
-Art. 7.11
-Art. 8.12
-Art. 9.13
-Art. 10.14
-Art. 11.15
-Art. 12.16
-Art. 13.17
-Art. 14.18
-Art. 15.19
-Art. 16.20
-Art. 17.21
-Art. 18.22
-Art. 19.23
+Art. 7.12
+Art. 8.13
+Art. 9.14
+Art. 10.15
+Art. 11.16
+Art. 12.17
+Art. 13.18
+Art. 14.19
+Art. 15.20
+Art. 16.21
+Art. 17.22
+Art. 18.23
+Art. 19.24
 
 2. Kantonsapotheke
 Kantonsapotheker
-Art. 20.24
+Art. 20.25
 1
 Der Kantonsapotheker ist neben den ihm durch Gesetz und Verordnung
 übertragenen Aufgaben zuständig für:
@@ -125,20 +124,20 @@ Gesundheitsdepartementes können weitere Spitäler einbezogen werden;
 c) Beratung der öffentlichen Spitäler und psychiatrischen Dienste in
 Arzneimittelfragen und Überwachung ihrer Apotheken;
 d) Beschaffung und Lagerung von Medikamenten für Notzeiten.
-Art. 21.25
+Art. 21.26
 
-3. Kantonale Spitäler Grabs, Walenstadt, Uznach und Flawil 26
-Art. 22.27
+3. Kantonale Spitäler Grabs, Walenstadt, Uznach und Flawil 27
+Art. 22.28
 
-Art. 23.28
-Art. 24.29
-Art. 25.30
-Art. 26.31
-Art. 27.32
-Art. 28.33
-Art. 29.34
-Art. 30.35
-Art. 31.36
+Art. 23.29
+Art. 24.30
+Art. 25.31
+Art. 26.32
+Art. 27.33
+Art. 28.34
+Art. 29.35
+Art. 30.36
+Art. 31.37
 
 4. Psychiatrische Kliniken St.Pirminsberg und Wil
 Aufbau
@@ -151,7 +150,7 @@ b) die besonderen Einrichtungen für Untersuchung, Behandlung und
 Betreuung der Patienten;
 c) die Verwaltung;
 d) die besonderen Dienste.
-2 37
+2 38
 ...
 b) Abteilungen und besondere Einrichtungen
 Art. 33.
@@ -184,7 +183,7 @@ a) Klinikleitung
 Art. 35.
 1
 Die Chefärzte, der Verwaltungsleiter und ein Vertreter der Leitung des
-Pflegedienstes bilden die Klinikleitung.38
+Pflegedienstes bilden die Klinikleitung.39
 2
 Diese hat insbesondere folgende Aufgaben:
 a) Erlass von allgemeinen Weisungen für den engeren Klinikbetrieb;
@@ -270,7 +269,7 @@ Untersuchung, Behandlung und Betreuung der Patienten betrifft.
 
 5. Kantonale Laboratorien
 Begriff
-Art. 40. 39
+Art. 40. 40
 1 Das Kantonale Laboratorium, das Institut für klinische Mikrobiologie und
 Immunologie und das Institut für klinische Chemie und Hämatologie werden
 
@@ -321,7 +320,7 @@ d) zur Begutachtung zugewiesene Personen.
 Aufnahmepflicht
 Art. 45.
 1
-Zuständig für den Entscheid nach Art. 33 des Gesundheitsgesetzes 40 über
+Zuständig für den Entscheid nach Art. 33 des Gesundheitsgesetzes 41 über
 die Unaufschiebbarkeit der Untersuchung oder der Behandlung ist der
 Chefarzt oder sein Stellvertreter.
 Aufnahmeprioritäten
@@ -334,11 +333,11 @@ personellen Verhältnisse es gestatten.
 2
 Alterskranke Patienten und Suchtkranke werden in die psychiatrischen
 Kliniken aufgenommen, soweit freie Plätze vorhanden sind.
-3 Vereinbarungen des Regierungsrates mit anderen Staaten 41, Kantonen oder
+3 Vereinbarungen des Regierungsrates mit anderen Staaten 42, Kantonen oder
 Gemeinden bleiben vorbehalten.
 Aufnahme zur stationären Untersuchung oder Behandlung
 a) Allgemein- und Privatstationen
-Art. 47.42
+Art. 47.43
 1
 Anspruch auf Aufnahme in eine Privatstation besteht nur im Rahmen der
 betrieblichen Möglichkeiten.
@@ -372,7 +371,7 @@ Art. 50.
 1
 Das Aufnahmeverfahren richtet sich nach den Weisungen der Spital- oder
 der Klinikleitung.
-Art. 51.43
+Art. 51.44
 Aufnahme zur ambulanten Untersuchung oder Behandlung
 a) Zuständigkeit und Voraussetzungen
 Art. 52.
@@ -430,7 +429,7 @@ Lebensgefahr nicht anders abgewendet werden kann.
 
 Vorbehalten bleiben die zwangsweise Untersuchung, Behandlung und
 Pflege von Patienten, die nach den Vorschriften über die fürsorgerische
-Freiheitsentziehung44 eingewiesen werden.
+Freiheitsentziehung45 eingewiesen werden.
 
 bb) medizinische Eingriffe an Unmündigen
 Art. 58.
@@ -461,7 +460,7 @@ Art. 61.
 Für die Sterbehilfe sind die Richtlinien der Schweizerischen Akademie der
 medizinischen Wissenschaften wegleitend.
 Krankengeschichte
-Art. 62.45
+Art. 62.46
 1 Über den Patienten wird eine Krankengeschichte geführt.
 2
 Krankengeschichte und andere medizinische Unterlagen bleiben im
@@ -472,7 +471,7 @@ Der Chefarzt kann Krankengeschichte und andere medizinische Unterlagen:
 a) zur wissenschaftlichen Auswertung oder für Gutachten freigeben;
 b) dem Patienten, seinem gesetzlichen Vertreter oder Dritten zur Einsicht
 überlassen, soweit sie ein berechtigtes Interesse nachweisen.
-4 Vorbehalten bleiben die Vorschriften über das Berufsgeheimnis 46. Bei
+4 Vorbehalten bleiben die Vorschriften über das Berufsgeheimnis 47. Bei
 Anständen entscheidet das Gesundheitsdepartement.
 Sozialdienst und Seelsorge
 a) Sozialdienst
@@ -525,7 +524,7 @@ wurden, ist nur mit deren Zustimmung zulässig.
 schriftlich die Übernahme der Verantwortung für die vorzeitige Entlassung zu
 erklären.
 5
-Die Vorschriften über die fürsorgerische Freiheitsentziehung 47 bleiben
+Die Vorschriften über die fürsorgerische Freiheitsentziehung 48 bleiben
 vorbehalten.
 bb) auf Anordnung des Chefarztes
 Art. 68.
@@ -594,12 +593,12 @@ Art. 77.
 Ein probeweise entlassener Patient kann innert Monatsfrist ohne
 Formalitäten wieder aufgenommen werden.
 Obduktion und Verpflanzung von Organen Verstorbener
-Art. 78.48
+Art. 78.49
 1
 Als nächste Angehörige des Patienten im Sinn von Art. 34 und 35 des
 Gesundheitsgesetzes gelten:
 a) sein Ehegatte, der im gleichen Haushalt lebte. Eingetragene Partnerinnen
-und Partner 49 sind Ehegatten gleichgestellt;
+und Partner 50 sind Ehegatten gleichgestellt;
 b) die urteilsfähigen, wenigstens 18 Jahre alten Nachkommen, die mit ihm in
 einem Haushalt lebten.
 2 Sind keine der in Abs. 1 genannten Angehörigen vorhanden, so gelten als
@@ -613,19 +612,19 @@ Anstellungsbedingungen
 Art. 79.
 1
 Die Anstellungsbedingungen richten sich nach der Gesetzgebung über den
-Staatsdienst50, 51soweit diese Verordnung nichts anderes bestimmt.
+Staatsdienst51, 52soweit diese Verordnung nichts anderes bestimmt.
 Besondere Vorschriften
 a) für Chefärzte, Institutsleiter, Co-Chefärzte, leitende Ärzte und médecins
 adjoints
 aa) Anstellungsbedingungen
 Art. 80.
 1 Die Anstellungsbedingungen der Chefärzte, der Institutsleiter, der CoChefärzte, der leitenden Ärzte und der médecins adjoints werden ergänzend
-zur Gesetzgebung über den Staatsdienst52, 53 vertraglich geregelt.
+zur Gesetzgebung über den Staatsdienst53, 54 vertraglich geregelt.
 2 Der Anstellungsvertrag regelt insbesondere Aufgaben und Zuständigkeiten
 sowie die Besoldung und das Honorarrecht.
 3 Die Chefärzte, die Institutsleiter, die Co-Chefärzte und die leitenden Ärzte
 gelten für ihre Tätigkeit im Spital, in der psychiatrischen Klinik oder im
-Institut als öffentlich-rechtlich Angestellte54. Ausgenommen bleibt die private
+Institut als öffentlich-rechtlich Angestellte55. Ausgenommen bleibt die private
 Sprechstunden- oder Gutachtertätigkeit.
 bb) private Sprechstunden- oder Gutachtertätigkeit der Chefärzte, der CoChefärzte und der leitenden Ärzte
 Art. 81.
@@ -639,11 +638,11 @@ Räumlichkeiten, Einrichtungen und Personal sowie für verbrauchtes Material
 mit 36 Prozent der Einnahmen zu entschädigen. Nichtärztliche
 Aufwendungen des Spitals, die durch bestehende Tarifpositionen abgegolten
 werden, wie Röntgenbilder und Laboruntersuchungen, sind vollumfänglich
-vom Spital zu vereinnahmen.55
+vom Spital zu vereinnahmen.56
 3 Sie sind verpflichtet, über den Ablauf der Sprechstunden, die erbrachten
 
 Leistungen und den Aufwand Buch zu führen. Die Abrechnung erfolgt über
-die Verwaltung. 56
+die Verwaltung. 57
 4 Anstellungsverträge und Weisungen der Aufsichtsbehörden enthalten die
 näheren Vorschriften, insbesondere über den Umfang der Sprechstunden- oder
 Gutachtertätigkeit.
@@ -690,22 +689,22 @@ Personal ein.
 Abweichende Bestimmungen in den Anstellungsverträgen von Chefärzten,
 Institutsleitern, Co-Chefärzten und leitenden Ärzten bleiben vorbehalten.
 Klinikpools
-Art. 85bis.57
+Art. 85bis.58
 1
 Zur Regelung der Inkonvenienzen, der Fortbildung, der wissenschaftlichen
 Tätigkeit und der Finanzierung klinikinterner Veranstaltungen werden
 Klinikpools geführt.
 2
 In die Klinikpools fliessen 34 Prozent der Einnahmen aus der ärztlichen
-Behandlung ambulanter Patienten58 sowie 58 Prozent der Einnahmen aus der
+Behandlung ambulanter Patienten59 sowie 58 Prozent der Einnahmen aus der
 Erstattung von Zeugnissen , Berichten und Gutachten. Ausgenommen sind
-die Einnahmen aus privater Sprechstunden- und Gutachtertätigkeit59.
+die Einnahmen aus privater Sprechstunden- und Gutachtertätigkeit60.
 
 V. Schlussbestimmungen
 Änderung bisherigen Rechts
 Art. 86.
 Die Vollzugsverordnung zur Gesetzgebung über den Verkehr mit
-Lebensmitteln und Gebrauchsgegenständen vom 8. November 195560 wird
+Lebensmitteln und Gebrauchsgegenständen vom 8. November 195561 wird
 wie folgt geändert:
 
 Art. 2 Abs. 2 und 3 werden aufgehoben.
@@ -720,17 +719,19 @@ Art. 87.
 1
 Es werden aufgehoben:
 a) die Verordnung über die Organisation der kantonalen Krankenanstalten
-und Psychiatrischen Kliniken vom 29. August 195561;
+und Psychiatrischen Kliniken vom 29. August 195562;
 b) der Regierungsratsbeschluss über die Umbenennung des
 Bakteriologischen Instituts in Institut für medizinische Mikrobiologie vom
-14. November 1972 62;
+14. November 1972 63;
 c) der Regierungsratsbeschluss über die Umbenennung der staatlichen Heilund Pflegeanstalten St.Pirminsberg und Wil in kantonale Psychiatrische
-Kliniken vom 13. September 196663.
+Kliniken vom 13. September 196664.
 Vollzugsbeginn
 Art. 88.
 1 Diese Verordnung wird ab 1. September 1980 angewendet.
 
-1 nGS 15-36. In Vollzug ab 1. September 1980. Geändert durch Nachtrag
+1 Geändert durch V über den Betrieb privater Einrichtungen der
+Gesundheitspflege
+2 nGS 15-36. In Vollzug ab 1. September 1980. Geändert durch Nachtrag
 vom 9. August 1983, nGS 18-71; Abschnitt II des II. Nachtrags zur VV zum
 G über die Staatsbeiträge an die Gemeindespitäler, nGS 21-131 (sGS
 323.111); XII. Nachtrag zur VV zur Gesetzgebung über die
@@ -741,22 +742,23 @@ V über den Betrieb privater Einrichtungen der Gesundheitspflege vom 2.
 März 1999, nGS 34-27 (sGS 325.11); V. Nachtrag vom 22. Dezember 1998,
 nGS 34-47; VI. Nachtrag vom 17. Dezember 2002, nGS 38-7; Abschnitt II
 des XIII. Nachtrags zur V zum EG zur Bundesgesetzgebung über die
-Krankenversicherung vom 12. Dezember 2006, nGS 42-11 (sGS 331.111).
-Hinweis: Die Spitalorganisationsverordnung gilt im Rahmen des
-Modellversuchs mit dem Globalkreditsystem für das Kantonsspital St.Gallen
-sowie die kantonalen Spitäler Rorschach und Walenstadt nur insoweit, als
-nicht der RRB zum GRB über das Globalkreditsystem im Spitalbereich
-besondere Regelungen trifft.
-2 sGS 311.1.
-3 Fassung gemäss VI. Nachtrag.
-4 G über die Spitalverbunde, sGS 320.2.
-5 Art. 2 GesG, sGS 311.1.
-6 Art. 3 GesG, sGS 311.1; Art. 26bis GeschR, sGS 141.3.
-7 sGS 161.1.
-8 Fassung gemäss VI. Nachtrag.
+Krankenversicherung vom 12. Dezember 2006, nGS 42-11 (sGS 331.111);
+Art. 34 der V über den Betrieb privater Einrichtungen der Gesundheitspflege
+vom 21. Juni 2011, nGS 46-95 (sGS 325.11). Hinweis: Die
+Spitalorganisationsverordnung gilt im Rahmen des Modellversuchs mit dem
+Globalkreditsystem für das Kantonsspital St.Gallen sowie die kantonalen
+Spitäler Rorschach und Walenstadt nur insoweit, als nicht der RRB zum GRB
+über das Globalkreditsystem im Spitalbereich besondere Regelungen trifft.
+3 sGS 311.1.
+4 Geändert durch V über den Betrieb privater Einrichtungen der
+Gesundheitspflege.
+5 G über die Spitalverbunde, sGS 320.2.
+6 Art. 2 GesG, sGS 311.1.
+7 Art. 3 GesG, sGS 311.1; Art. 26bis GeschR, sGS 141.3.
+8 sGS 161.1.
 9 Fassung gemäss VI. Nachtrag.
 10 Fassung gemäss VI. Nachtrag.
-11 Aufgehoben durch VI. Nachtrag.
+11 Fassung gemäss VI. Nachtrag.
 12 Aufgehoben durch VI. Nachtrag.
 13 Aufgehoben durch VI. Nachtrag.
 14 Aufgehoben durch VI. Nachtrag.
@@ -769,53 +771,54 @@ besondere Regelungen trifft.
 21 Aufgehoben durch VI. Nachtrag.
 22 Aufgehoben durch VI. Nachtrag.
 23 Aufgehoben durch VI. Nachtrag.
-24 Fassung gemäss VI. Nachtrag.
-25 Aufgehoben durch VI. Nachtrag.
-26 Geändert durch II. Nachtrag zur VV zum G über die Staatsbeiträge an die
+24 Aufgehoben durch VI. Nachtrag.
+25 Fassung gemäss VI. Nachtrag.
+26 Aufgehoben durch VI. Nachtrag.
+27 Geändert durch II. Nachtrag zur VV zum G über die Staatsbeiträge an die
 Gemeindespitäler.
-27 Aufgehoben durch VI. Nachtrag.
 28 Aufgehoben durch VI. Nachtrag.
 29 Aufgehoben durch VI. Nachtrag.
 30 Aufgehoben durch VI. Nachtrag.
 31 Aufgehoben durch VI. Nachtrag.
+
 32 Aufgehoben durch VI. Nachtrag.
 33 Aufgehoben durch VI. Nachtrag.
 34 Aufgehoben durch VI. Nachtrag.
-
 35 Aufgehoben durch VI. Nachtrag.
 36 Aufgehoben durch VI. Nachtrag.
-37 Abs. 2 aufgehoben durch III. Nachtrag.
-38 Fassung gemäss III. Nachtrag.
-39 Fassung gemäss Nachtrag.
-40 sGS 311.1.
-41 Vereinbarung über die Aufnahme von Patienten aus dem Fürstentum
+37 Aufgehoben durch VI. Nachtrag.
+38 Abs. 2 aufgehoben durch III. Nachtrag.
+39 Fassung gemäss III. Nachtrag.
+40 Fassung gemäss Nachtrag.
+41 sGS 311.1.
+42 Vereinbarung über die Aufnahme von Patienten aus dem Fürstentum
 Liechtenstein im Kantonsspital St.Gallen und in den kantonalen Spitälern
 Grabs und Walenstadt, sGS 321.51; Vereinbarung über die Aufnahme von
 Patienten aus dem Fürstentum Liechtenstein in den st.gallischen Heil- und
 Pflegeanstalten St.Pirminsberg und Wil, sGS 322.51.
-42 Fassung gemäss VI. Nachtrag.
-43 Aufgehoben durch VI. Nachtrag.
-44 Art. 397a ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+43 Fassung gemäss VI. Nachtrag.
+44 Aufgehoben durch VI. Nachtrag.
+45 Art. 397a ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
-45 Fassung gemäss VI. Nachtrag.
-46 Art. 321 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937,
+46 Fassung gemäss VI. Nachtrag.
+47 Art. 321 des Schweizerischen Strafgesetzbuchs vom 21. Dezember 1937,
 SR 311.0.
-47 Art. 397a ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
+48 Art. 397a ff. des Schweizerischen Zivilgesetzbuchs vom 10. Dezember
 1907, SR 210.
-48 Geändert durch XIII. Nachtrag zur V zum EG zur Bundesgesetzgebung
+49 Geändert durch XIII. Nachtrag zur V zum EG zur Bundesgesetzgebung
 über die Krankenversicherung.
-49 Eidg Partnerschaftsgesetz vom 18. Juni 2004, SR 211.231.
-50 StVG, sGS 140.1; BesV, sGS 143.2; VStD, sGS 143.20.
-51 Fassung gemäss V. Nachtrag.
-52 StVG, sGS 140.1; BesV, sGS 143.2; VStD, sGS 143.20.
-53 Fassung gemäss V. Nachtrag.
+50 Eidg Partnerschaftsgesetz vom 18. Juni 2004, SR 211.231.
+51 StVG, sGS 140.1; BesV, sGS 143.2; VStD, sGS 143.20.
+52 Fassung gemäss V. Nachtrag.
+53 StVG, sGS 140.1; BesV, sGS 143.2; VStD, sGS 143.20.
 54 Fassung gemäss V. Nachtrag.
 55 Fassung gemäss V. Nachtrag.
 56 Fassung gemäss V. Nachtrag.
-57 Eingefügt durch V. Nachtrag.
-58 Art. 7 Abs. 2 der TaxO, sGS 321.61.
-59 Art. 81 dieser V.
-60 sGS 315.1.
-61 bGS 2, 119; nGS 2, 372 (sGS 321.11).
-62 nGS 8, 260 (sGS 321.111).
-63 nGS 4, 277 (sGS 322.111).
+57 Fassung gemäss V. Nachtrag.
+58 Eingefügt durch V. Nachtrag.
+59 Art. 7 Abs. 2 der TaxO, sGS 321.61.
+60 Art. 81 dieser V.
+61 sGS 315.1.
+62 bGS 2, 119; nGS 2, 372 (sGS 321.11).
+63 nGS 8, 260 (sGS 321.111).
+64 nGS 4, 277 (sGS 322.111).
