@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordonnance du 14 juin 2004 sur la formation menant au bachelor et au master de l'École polytechnique fédérale de Lausanne (Ordonnance sur la formation à l'EPFL)"
 lang: "fr"
-version: "2010-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20100901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20100901-fr-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20110901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-653-20110901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ de l’Ecole polytechnique fédérale de Lausanne
 414.132.3
 
 (Ordonnance sur la formation à l’EPFL)
-du 14 juin 2004 (Etat le 1er septembre 2010)
+du 14 juin 2004 (Etat le 1er septembre 2011)
 
 La Direction de l’Ecole polytechnique fédérale de Lausanne (EPFL),
 vu l’art. 3, al. 1, let. b, de l’ordonnance du 13 novembre 2003 sur l’EPFZ
@@ -339,7 +339,7 @@ Annexe I11
 Titres et désignations professionnelles
 Bachelor et master
 
-Sections / Domaines
+Sections/Domaines
 
 Désignation professionnelle
 accompagnant le master
@@ -415,8 +415,8 @@ Ingénieur physicien
 (ing. phys. dipl. EPF)
 
 Master* of Science MSc
-EPF Lausanne – ETH
-Zürich***
+EPF Lausanne –
+ETH Zürich***
 
 Génie nucléaire
 Nuclear Engineering
@@ -430,24 +430,6 @@ Chimie et génie chimique
 Chemistry and Chemical
 Engineering
 
-11
-
-6
-
-Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 3 mai 2010, en vigueur
-depuis le 1er sept. 2010 (RO 2010 3313).
-
-414.132.3
-
-Ordonnance sur la formation à l’EPFL
-
-Bachelor et master
-
-Sections / Domaines
-
-Désignation professionnelle
-accompagnant le master
-
 Master of Science MSc
 
 Chimie moléculaire et
@@ -455,24 +437,49 @@ biologique
 Molecular and Biological
 Chemistry
 
+11
+
+6
+
+Chimiste
+(chim. dipl. EPF)
+
+Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPFL du 27 juin 2011, en
+vigueur depuis le 1er sept. 2011 (RO 2011 3793).
+
+414.132.3
+
+Ordonnance sur la formation à l’EPFL
+
+Bachelor et master
+
+Sections/Domaines
+
+Désignation professionnelle
+accompagnant le master
+
 Master* of Science MSc
 
 Génie chimique et
+biotechnologie
+Chemical Engineering
+and Biotechnology
+
 Ingénieur chimiste
-biochimique
 (ing. chim. dipl. EPF)
-Chemical and Biochemical
-Engineering
 
 Bachelor of Science BSc
 
 Mathématiques
 Mathematics
-Mathématiques
-Mathematics
 
 Mathématicien
 (math. dipl. EPF)
+
+Master of Science MSc
+
+Mathématiques
+Mathematics
 
 Master* of Science MSc
 
@@ -484,10 +491,14 @@ Ingénieur mathématicien
 
 Master* of Science MSc
 
-Science et ingénierie com- Ingénieur en sciences computationnelles
-putationnelles
-Computational Science and (ing. sc. comput. dipl. EPF)
-Engineering
+Science et ingénierie
+computationnelles
+Computational Science
+and Engineering
+
+Ingénieur en sciences
+computationnelles
+(ing. sc. comput. dipl. EPF)
 
 Bachelor of Science BSc
 Master of Science MSc
@@ -506,8 +517,8 @@ des matériaux
 Materials Science and
 Engineering
 
-Ingénieur en science des
-matériaux
+Ingénieur en science
+des matériaux
 (ing. sc. mat. dipl. EPF)
 
 Bachelor of Science BSc
@@ -549,28 +560,7 @@ Ingénieur en sciences
 financières
 (ing. fin. dipl. EPF)
 
-Master of Science MSc
-
-Chimiste
-(chim. dipl. EPF)
-
-7
-
-414.132.3
-
-Bachelor et master
-
-Haute école
-
-Sections / Domaines
-
-Désignation professionnelle
-accompagnant le master
-
 Master* of Science MSc
-
-*
-**
 
 Management de la technologie et entrepreneuriat
 Management of
@@ -581,6 +571,38 @@ Ingénieur en management
 de la technologie et entrepreneuriat
 (ing. manag. techn. entrepr.
 dipl. EPF)
+
+7
+
+414.132.3
+
+Haute école
+
+Bachelor et master
+
+Sections/Domaines
+
+Désignation professionnelle
+accompagnant le master
+
+Master* of Science MSc
+
+Gestion de l’énergie et
+construction durable
+
+Ingénieur en gestion de
+l’énergie et construction
+durable
+
+Energy management and
+Sustainability
+
+Engineer in Energy Management and Sustainability
+(eng. ener. manag. sust. dipl.
+EPF)
+
+*
+**
 
 master à 120 crédits ECTS (cycle master à 90 crédits)
 master offrant également une voie de formation spécialisée en Micro- and Nanotechnologies in Integrated Systems, de 120 crédits, aboutissant à un master of science en Génie
