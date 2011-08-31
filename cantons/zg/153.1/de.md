@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.1"
 title: "Gesetz über die Organisation der Staatsverwaltung"
 lang: "de"
-version: "2009-12-05"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.1/versions/33/show_as_json"
+version: "2011-09-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.1/versions/738/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19983"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Staatsverwaltung
 
 (Organisationsgesetz)
 
-Vom 29. Oktober 1998 (Stand 5. Dezember 2009)
+Vom 29. Oktober 1998 (Stand 1. September 2011)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -96,15 +96,28 @@ beschliesst:
 
 ###### § 7 Steuerung der Verwaltungstätigkeit
 
-<sup>1</sup> Dem Regierungsrat obliegt die Steuerung der Verwaltungstätigkeit nach den Kriterien der Gesetzmässigkeit, der Wirksamkeit und der Wirtschaftlichkeit; er führt mit Zielvorgaben.
+<sup>1</sup> Dem Regierungsrat obliegt die Steuerung der Verwaltungstätigkeit nach den Kriterien der Gesetzmässigkeit, der Wirksamkeit, der Qualität, der Kundenfreundlichkeit und der Wirtschaftlichkeit. Er führt mit Zielvorgaben, insbesondere mit einer mehrjährigen Strategie und mit Legislaturzielen. Strategie und Legislaturziele werden dem Kantonsrat zur Kenntnisnahme unterbreitet. \*
 
-<sup>2</sup> Der Regierungsrat führt zum Zwecke der Erprobung der Verwaltungsführung mit Leistungsauftrag und Globalbudget während der Pilotdauer für mindestens fünf Ämter oder Abteilungen (Pilotämter oder -abteilungen) das Projekt «Pragma» durch. Dazu ist er ermächtigt, von folgenden Gesetzen abzuweichen: \*
+<sup>2</sup> Die Ämter sowie die Staatskanzlei werden mit Leistungsaufträgen und Globalbudgets geführt. Der Regierungsrat kann Ausnahmen von der Verwaltungsführung mit Leistungsauftrag und Globalbudget bewilligen. Bei Vorliegen besonderer Gründe können auch Abteilungen mit Leistungsauftrag und Globalbudget geführt werden. \*
 
-- a) vom Organisationsgesetz betreffend die Einführung von Leistungsaufträgen und eines besonderen Berichtswesens;
-- b) vom Finanzhaushaltgesetz betreffend die Einführung von Globalbudgets, Kosten- und Leistungsrechnung sowie Controlling;
-- c) \* von der Personalgesetzgebung betreffend die Einschränkung des Geltungsbereiches.
+- a) \* …
+- b) \* …
+- c) \* …
 
-<sup>3</sup> Der Kantonsrat beschliesst die Globalbudgets der Pilotämter oder der Pilotabteilungen für ein Jahr und nimmt deren Leistungsaufträge zur Kenntnis. \*
+<sup>3</sup> Der Leistungsauftrag umfasst insbesondere \*
+
+- a) \* den Grundauftrag;
+- b) \* die wesentlichen Leistungen, gegliedert in mehrere Leistungsgruppen, welche innerhalb eines Amtes eine Einheit bilden und in überblickbarer Anzahl die Aufgaben eines Amtes abbilden;
+- c) \* die Leistungsziele und allenfalls die Wirkungsziele;
+- d) \* die Indikatoren zur Messung der Zielerreichung.
+
+<sup>4</sup> Die Leistungsaufträge werden jährlich von den Direktionen mit den Ämtern vereinbart und vom Regierungsrat beschlossen. \*
+
+<sup>5</sup> Der Regierungsrat unterbreitet die Leistungsaufträge dem Kantonsrat zur Genehmigung. Die Genehmigung umfasst den Leistungsauftrag als Ganzes. Sie erfolgt gleichzeitig mit dem Budgetbeschluss. \*
+
+<sup>6</sup> Verweigert der Kantonsrat die Genehmigung eines Leistungsauftrages, so legt der Regierungsrat bis Ende Februar des Budgetjahres einen revidierten Leistungsauftrag samt entsprechendem Globalbudget vor. Ändert der Kantonsrat das Globalbudget, so kann der Regierungsrat bis Ende Februar des Budgetjahres einen revidierten Leistungsauftrag unterbreiten. \*
+
+<sup>7</sup> Der Regierungsrat erstattet dem Kantonsrat jährlich Bericht über die Erfüllung der Leistungsaufträge. Die Ämter erstatten ihren Direktionen periodisch Bericht. \*
 
 ###### § 8 Inkrafttreten
 
@@ -131,6 +144,20 @@ GS 26, 239
 | 28.08.2008 | 01.01.2009 | § 6 Abs. 3 | aufgehoben | GS 29, 933 |
 | 26.02.2009 | 09.05.2009 | § 7 Abs. 2 | geändert | GS 30, 113 |
 | 24.09.2009 | 05.12.2009 | § 4<sup>bis</sup> | totalrevidiert | GS 30, 333 |
+| 06.05.2010 | 01.09.2011 | § 7 Abs. 1 | geändert | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 7 Abs. 2 | geändert | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 7 Abs. 2, a) | aufgehoben | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 7 Abs. 2, b) | aufgehoben | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 7 Abs. 2, c) | aufgehoben | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 7 Abs. 3 | geändert | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 7 Abs. 3, a) | eingefügt | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 7 Abs. 3, b) | eingefügt | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 7 Abs. 3, c) | eingefügt | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 7 Abs. 3, d) | eingefügt | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 7 Abs. 4 | eingefügt | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 7 Abs. 5 | eingefügt | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 7 Abs. 6 | eingefügt | GS 30, 735 |
+| 06.05.2010 | 01.09.2011 | § 7 Abs. 7 | eingefügt | GS 30, 735 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -142,9 +169,23 @@ GS 26, 239
 | § 4<sup>bis</sup> | 24.09.2009 | 05.12.2009 | totalrevidiert | GS 30, 333 |
 | § 6 Abs. 2 | 26.08.2004 | 06.11.2004 | geändert | GS 28, 195 |
 | § 6 Abs. 3 | 28.08.2008 | 01.01.2009 | aufgehoben | GS 29, 933 |
+| § 7 Abs. 1 | 06.05.2010 | 01.09.2011 | geändert | GS 30, 735 |
 | § 7 Abs. 2 | 26.02.2009 | 09.05.2009 | geändert | GS 30, 113 |
+| § 7 Abs. 2 | 06.05.2010 | 01.09.2011 | geändert | GS 30, 735 |
+| § 7 Abs. 2, a) | 06.05.2010 | 01.09.2011 | aufgehoben | GS 30, 735 |
+| § 7 Abs. 2, b) | 06.05.2010 | 01.09.2011 | aufgehoben | GS 30, 735 |
 | § 7 Abs. 2, c) | 27.05.2004 | 01.01.2005 | geändert | GS 28, 161 |
+| § 7 Abs. 2, c) | 06.05.2010 | 01.09.2011 | aufgehoben | GS 30, 735 |
 | § 7 Abs. 3 | 27.05.2004 | 01.01.2005 | geändert | GS 28, 161 |
+| § 7 Abs. 3 | 06.05.2010 | 01.09.2011 | geändert | GS 30, 735 |
+| § 7 Abs. 3, a) | 06.05.2010 | 01.09.2011 | eingefügt | GS 30, 735 |
+| § 7 Abs. 3, b) | 06.05.2010 | 01.09.2011 | eingefügt | GS 30, 735 |
+| § 7 Abs. 3, c) | 06.05.2010 | 01.09.2011 | eingefügt | GS 30, 735 |
+| § 7 Abs. 3, d) | 06.05.2010 | 01.09.2011 | eingefügt | GS 30, 735 |
+| § 7 Abs. 4 | 06.05.2010 | 01.09.2011 | eingefügt | GS 30, 735 |
+| § 7 Abs. 5 | 06.05.2010 | 01.09.2011 | eingefügt | GS 30, 735 |
+| § 7 Abs. 6 | 06.05.2010 | 01.09.2011 | eingefügt | GS 30, 735 |
+| § 7 Abs. 7 | 06.05.2010 | 01.09.2011 | eingefügt | GS 30, 735 |
 
 [^1]: BGS 111.1
 [^2]: GS 19, 331
