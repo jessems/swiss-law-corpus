@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.112"
 title: "Verordnung über Landumlegung, Grenzbereinigung und Enteignung"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/2849/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/2851/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/916"
 format: "pdf"
 ---
@@ -14,12 +14,11 @@ format: "pdf"
 Verordnung
 über Landumlegung, Grenzbereinigung und Enteignung
 (LEV)
-Vom 23. Februar 1994 (Stand 1. September 2005)
+Vom 23. Februar 1994 (Stand 1. September 2011)
 
 Der Regierungsrat des Kantons Aargau,
-gestützt auf § 91 Abs. 2 der Kantonsverfassung und § 146 Abs. 2 des Gesetzes über
-Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar
-1993 1),
+gestützt auf § 146 Abs. 2 des Gesetzes über Raumentwicklung und Bauwesen
+(Baugesetz, BauG) vom 19. Januar 1993 1), 2)
 beschliesst:
 
 1. Landumlegung und Grenzbereinigung
@@ -45,8 +44,10 @@ möglich zu koordinieren. Sofern ein Sondernutzungsplan erforderlich ist, muss e
 vor der Rechtskraft der Neuzuteilung rechtskräftig werden.
 
 1)
+2)
 
 SAR 713.100
+Fassung vom 25. Mai 2011, in Kraft seit 1. September 2011 (AGS 2011/4-2)
 
 AGS Bd. 14 S. 589
 
@@ -359,14 +360,12 @@ Dem Enteignungsvertrag, der nach Rechtskraft des Enteignungstitels
 abgeschlossen und von der Präsidentin oder vom Präsidenten der Schätzungskommission genehmigt wurde, kommt die Wirkung eines rechtskräftigen
 Entscheides zu.
 2
-Für die Anmeldung der Rechtsänderungen im Grundbuch ist bei der
-Nachführungsgeometerstelle die entsprechende Projektmutationstabelle anzufordern.
+Für die Anmeldung der Rechtsänderungen im Grundbuch ist bei der Nachführungsgeometerstelle die entsprechende Projektmutationstabelle anzufordern.
 § 19
 Verzinsung (§ 146 BauG)
+1
 Es gilt jeweils der vom Bundesgericht zu Art. 63 des Bundesgesetzes über die
 Enteignung vom 20. Juni 1930 1) festgesetzte Zinssatz.
-1
-
 § 20
 Leistung der Entschädigung (§ 146 BauG)
 1
