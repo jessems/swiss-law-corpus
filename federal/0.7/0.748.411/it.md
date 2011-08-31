@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convenzione del 28 maggio 1999 per l'unificazione di alcune norme sul trasporto aereo internazionale"
 lang: "it"
-version: "2009-12-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20091230/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20091230-it-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-566-20110901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 17 dicembre 20042
 Ratificata tramite strumenti depositati dalla Svizzera il 7 luglio 2005
 Entrata in vigore per la Svizzera il 5 settembre 2005
 
-(Stato 30 dicembre 2009)
+(Stato 1° settembre 2011)
 
 Gli Stati parte alla presente Convenzione,
 riconoscendo il significativo contributo che la Convenzione per l’unificazione di
@@ -1196,7 +1196,7 @@ Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
 0.748.411
 
-Campo d’applicazione il 2 dicembre 200913
+Campo d’applicazione il 1° settembre 201113
 Stati partecipanti
 
 Ratifica
@@ -1204,6 +1204,8 @@ Adesione (A)
 
 Albania
 Arabia Saudita
+Argentina*
+Armenia
 Australia
 Austria*
 Bahrein
@@ -1224,8 +1226,8 @@ Cinaa
 Macao
 Cipro
 Colombia
-Comunità europea (CE/UE/CEE)*
 Corea (Sud)
+Costa Rica
 Croazia
 Cuba
 Danimarcab
@@ -1238,13 +1240,13 @@ Estonia
 Finlandia*
 Francia
 Gambia
+Georgia
 Germania*
-Giamaica
-Giappone*
-Giordania
 
 20 ottobre
 15 ottobre
+16 dicembre
+16 aprile
 25 novembre
 29 aprile
 2 febbraio
@@ -1265,8 +1267,8 @@ Giordania
 1° giugno
 20 novembre
 28 marzo
-29 aprile
 30 ottobre
+9 giugno
 23 gennaio
 14 ottobre
 29 aprile
@@ -1279,10 +1281,8 @@ Giordania
 29 aprile
 29 aprile
 10 marzo
+20 dicembre
 29 aprile
-7 luglio
-20 giugno
-12 aprile
 
 13
 
@@ -1290,6 +1290,8 @@ Entrata in vigore
 
 2004 A
 2003
+2009 A
+2010
 2008
 2004 A
 2001 A
@@ -1310,8 +1312,8 @@ Entrata in vigore
 2005
 2002 A
 2003
-2004
 2007 A
+2011
 2008 A
 2005
 2004
@@ -1324,13 +1326,13 @@ Entrata in vigore
 2004
 2004
 2004 A
+2010 A
 2004
-2009
-2000 A
-2002
 
 19 dicembre
 14 dicembre
+14 febbraio
+15 giugno
 24 gennaio
 28 giugno
 4 novembre
@@ -1351,8 +1353,8 @@ Entrata in vigore
 31 luglio
 4 novembre
 4 novembre
-28 giugno
 29 dicembre
+8 agosto
 23 marzo
 13 dicembre
 28 giugno
@@ -1365,13 +1367,13 @@ Entrata in vigore
 28 giugno
 28 giugno
 9 maggio
+18 febbraio
 28 giugno
-5 settembre
-4 novembre
-4 novembre
 
 2004
 2003
+2010
+2010
 2009
 2004
 2003
@@ -1392,8 +1394,8 @@ Entrata in vigore
 2005
 2003
 2003
-2004
 2007
+2011
 2008
 2005
 2004
@@ -1406,13 +1408,12 @@ Entrata in vigore
 2004
 2004
 2004
+2011
 2004
-2009
-2003
-2003
 
-Una versione aggiornata del campo d'applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/trattati).
+RU 2005 4416, 2006 3357, 2007 5431, 2008 1649, 2009 3717, 2010 63 e 2011 4321.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 21
 
@@ -1425,11 +1426,15 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Giamaica
+Giappone*
+Giordania
 Grecia
 India
 Irlanda
 Islanda
 Isole Cook
+Israele
 Italia
 Kenya
 Kuwait
@@ -1443,10 +1448,12 @@ Malaysia*
 Maldive
 Mali
 Malta
+Marocco
 Messico
 Moldova
 Monaco
 Mongolia
+Montenegro
 Namibia
 Nigeria
 Norvegia
@@ -1464,18 +1471,16 @@ Qatar*
 Regno Unito
 Romania
 Saint Vincent e Grenadine
-Singapore*
-Siria
-Slovacchia
-Slovenia
-Spagna*
-Stati Uniti*
 
+7 luglio
+20 giugno
+12 aprile
 22 luglio
 1° maggio
 29 aprile
 17 giugno
 22 maggio
+19 gennaio
 29 aprile
 7 gennaio
 11 giugno
@@ -1489,10 +1494,12 @@ Stati Uniti*
 31 ottobre
 16 gennaio
 5 maggio
+15 aprile
 20 novembre
 17 marzo
 18 agosto
 5 ottobre
+15 gennaio
 27 settembre
 10 maggio
 29 aprile
@@ -1510,22 +1517,20 @@ Stati Uniti*
 29 aprile
 20 marzo
 29 marzo
-17 settembre
-18 luglio
-11 ottobre
-27 marzo
-29 aprile
-5 settembre
 
 22
 
 Entrata in vigore
 
+2009
+2000 A
+2002
 2002
 2009 A
 2004
 2004
 2007 A
+2011 A
 2004
 2002
 2002
@@ -1539,10 +1544,12 @@ Entrata in vigore
 2005 A
 2008 A
 2004
+2010 A
 2000
 2009 A
 2004
 2004 A
+2010 A
 2001
 2002
 2004 A
@@ -1560,18 +1567,16 @@ Entrata in vigore
 2004
 2001
 2004 A
-2007 A
-2002 A
-2000
-2002
-2004
-2003
 
+5 settembre
+4 novembre
+4 novembre
 4 novembre
 30 giugno
 28 giugno
 16 agosto
 21 luglio
+20 marzo
 28 giugno
 4 novembre
 4 novembre
@@ -1585,10 +1590,12 @@ Entrata in vigore
 30 dicembre
 16 marzo
 4 luglio
+14 giugno
 4 novembre
 17 maggio
 17 ottobre
 4 dicembre
+16 marzo
 4 novembre
 4 novembre
 28 giugno
@@ -1606,18 +1613,16 @@ Entrata in vigore
 28 giugno
 4 novembre
 28 maggio
-16 novembre
-4 novembre
-4 novembre
-4 novembre
-28 giugno
-4 novembre
 
+2009
+2003
+2003
 2003
 2009
 2004
 2004
 2007
+2011
 2004
 2003
 2003
@@ -1631,10 +1636,12 @@ Entrata in vigore
 2005
 2008
 2004
+2010
 2003
 2009
 2004
 2004
+2010
 2003
 2003
 2004
@@ -1652,12 +1659,6 @@ Entrata in vigore
 2004
 2003
 2004
-2007
-2003
-2003
-2003
-2004
-2003
 
 Unificazione d'alcune norme sul trasporto aereo internazionale. Conv.
 
@@ -1666,72 +1667,117 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Seicelle
+Serbia
+Singapore*
+Siria
+Slovacchia
+Slovenia
+Spagna*
+Stati Uniti*
 Sudafrica
 Svezia
 Svizzera
 Tanzania
 Tonga
+Turchia
 Ucraina
 Ungheria
+Unione europea*
 Uruguay
 Vanuatu
 
+13 settembre
+3 febbraio
+17 settembre
+18 luglio
+11 ottobre
+27 marzo
+29 aprile
+5 settembre
 22 novembre
 29 aprile
 7 luglio
 11 febbraio
 20 novembre
+25 gennaio
 6 marzo
 8 novembre
+29 aprile
 4 febbraio
 9 novembre
-
-*
-
-a
-b
 
 0.748.411
 
 Entrata in vigore
 
+2010 A
+2010 A
+2007 A
+2002 A
+2000
+2002
+2004
+2003
 2006
 2004
 2005
 2003 A
 2003 A
+2011
 2009 A
 2004 A
+2004
 2008
 2005 A
 
+12 novembre
+4 aprile
+16 novembre
+4 novembre
+4 novembre
+4 novembre
+28 giugno
+4 novembre
 21 gennaio
 28 giugno
 5 settembre
 4 novembre
 19 gennaio
+26 marzo
 6 maggio
 7 gennaio
+28 giugno
 4 aprile
 8 gennaio
 
+2010
+2010
+2007
+2003
+2003
+2003
+2004
+2003
 2007
 2004
 2005
 2003
 2004
+2011
 2009
 2005
+2004
 2008
 2006
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere
-consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale:
-http://www.icao.int oppure ottenuto presso la Direzione del diritto internazionale pubblico
-(DDIP), Sezione trattati internazionali, 3003 Berna.
-La Conv. non vale per la Regione amministrativa speciale (RAS) Hong Kong.
-La Conv. non vale per le Isole Faeröer.
+* Riserve e dichiarazioni.
+
+Le riserve e dichiarazioni non sono pubblicate nella RU.
+Il testo, in inglese, può essere consultato sul sito Internet dell’Organizzazione dell’aviazione
+civile internazionale: www.icao.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+a La Conv. non vale per la Regione amministrativa speciale (RAS) Hong Kong.
+b La Conv. non vale per le Isole Féroé.
 
 23
 
