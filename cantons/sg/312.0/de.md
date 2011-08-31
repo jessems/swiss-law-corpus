@@ -3,481 +3,307 @@ jurisdiction: "SG"
 number: "312.0"
 title: "Verordnung über die Ausübung der medizinischen Berufe"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/70310/de"
+version: "2011-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/312.0/versions/1555/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13885"
-format: "pdf"
+format: "lexwork"
 ---
 
 312.0
 
-Verordnung
-über die Ausübung der medizinischen Berufe
-vom 10. November 1981 1
-Landammann und Regierungsrat des Kantons St.Gallen
-erlassen
-in Ausführung von Art. 8 Abs. 2, Art. 11 Abs. 2, Art. 44 Abs. 3, Art. 45 Abs.
-4 und Art. 49 des Gesundheitsgesetzes vom 28. Juni 19792als Verordnung:
+Verordnung<br>über die Ausübung der medizinischen Berufe
 
-I. Allgemeine Bestimmungen
-Geltungsbereich
-Art. 1.
-1 Diese Verordnung regelt:
-a) die selbständige Ausübung der medizinischen Berufe;
-b) die Erteilung der Bewilligung für Stellvertreter und Assistenten;
-c) die Führung einer Privatapotheke;
-d) die Übertragung von Befugnissen auf den Kantonsarzt und den
-Kantonsapotheker.
-Mitteilungspflicht
-Art. 2.
-1 Eröffnung, Verlegung und Aufgabe der Praxis oder der Apotheke sind dem
-Gesundheitsdepartement mitzuteilen.
-Berufsausübung
-Art. 3.
-1 Ärzte, Zahnärzte und Apotheker halten sich bei der Berufsausübung an die
-anerkannten Grundsätze der Wissenschaft und wenden anerkannte
-Heilmethoden an.
-Notfalldienst3
-Art. 4.
-1 Ärzte, Zahnärzte und Apotheker beteiligen sich am Notfalldienst ihrer
-Standesorganisationen.
+(VMB)
 
-II. Arzt
-Praxisführung
-Art. 5.
-1 Der Arzt darf nur in einer Einzel- oder Gemeinschaftspraxis selbständig tätig
-sein, wenn er die Bewilligung zur selbständigen Berufsausübung4 besitzt und
-selber in der Praxis arbeitet.
-Spezialistenbezeichnung
-Art. 6.
-1 Der Arzt darf sich als Spezialarzt FMH bezeichnen, wenn ihm dieser Titel
-von der Verbindung der Schweizer Ärzte verliehen worden ist.
-2 Er darf sich als Spezialarzt bezeichnen, wenn er eine dem Spezialarzt FMH
-gleichwertige Ausbildung nachweist und eine vom Gesundheitsdepartement
-nach Anhören der Kantonalen Ärztegesellschaft ausgestellte Bewilligung
-besitzt.
-Gutachten und Untersuchungen
-Art. 7.
-1 Der von einer Behörde beauftragte Arzt kann die Ausarbeitung von
-Gutachten und die Durchführung von Untersuchungen nur aus wichtigen
-Gründen ablehnen.
-Meldungen
-Art. 8.5
-1 Der Arzt meldet unverzüglich:
-a) der Polizei aussergewöhnliche Todesfälle 6;
-b) dem Kantonsarzt:
-1. übertragbare Krankheiten im Rahmen der eidgenössischen
+vom 21.06.2011 (Stand 01.09.2011)
 
-Meldeverordnung7,
-2. weitere Feststellungen von besonderem gesundheitspolizeilichem
-Interesse.
+Die Regierung des Kantons St.Gallen
 
-Krankengeschichte
-Art. 9.8
-1
-Der Arzt führt über den Patienten eine Krankengeschichte.
-2 Sie gibt Auskunft über Diagnose, Behandlung und verordnete Heilmittel.
-3
-Sie muss während wenigstens zehn Jahren aufbewahrt werden. In
-begründeten Fällen kann der Amtsarzt im Einvernehmen mit dem
-Gesundheitsdepartement und gegen Übernahme der Kosten die amtliche
-Aufbewahrung verfügen.
+erlässt
 
-III. Zahnarzt
-Praxisführung
-Art. 10.
-1
-Der Zahnarzt darf nur in einer Einzel- oder Gemeinschaftspraxis selbständig
-tätig sein, wenn er die Bewilligung zur selbständigen Berufsausübung9 besitzt
-und selber in der Praxis arbeitet.
-Spezialistenbezeichnung
-Art. 11.
-1 Der Zahnarzt darf sich als Spezialzahnarzt SSO bezeichnen, wenn ihm
-dieser Titel von der Schweizerischen Zahnärztegesellschaft verliehen worden
-ist.
-Filialpraxen
-Art. 12.
-1
-Das Gesundheitsdepartement kann Filialpraxen zulassen, wenn sie vom
-Zahnarzt selber geführt werden.
-Narkosen
-Art. 13.
-1
-Der Zahnarzt zieht für Allgemeinnarkosen einen Arzt bei.
-2
-Die Benützung eines Analgesieapparates durch den Zahnarzt bedarf der
-Bewilligung des Gesundheitsdepartementes.
-Patientenkarten
-Art. 14.
-1 Führung und Aufbewahrung von Patientenkarten richten sich sachgemäss
-nach Art. 9 dieser Verordnung.
+in Ausführung des Bundesgesetzes über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 2006[^1] sowie gestützt auf Art. 44 Abs. 3 des Gesundheitsgesetzes vom 28. Juni 1979[^2]
 
-IV. Apotheker
-1. Berufspflichten
-Anwesenheit
-Art. 15. 10
-1 Der verantwortliche Apotheker oder sein Stellvertreter ist in der Regel
-während der Öffnungszeiten der Apotheke anwesend.
-Überwachung
-Art. 15bis.11
-1
-Der Apotheker überwacht:
-a) Herstellung und Abgabe von Arzneimitteln im Bereich der Rezeptur;
-b) Abgabe apothekenpflichtiger Arzneimittel;
-c) Beratung über Arzneimittel.
-Rezept
-a) Ausführung
-Art. 16.
-1
-Ärztliche und zahnärztliche Rezepte dürfen nur von Apotheken ausgeführt
-werden.
-2 Das Rezept bedarf folgender Angaben:12
-a) Name, Praxisadresse und eigenhändige Unterschrift des Arztes oder
-Zahnarztes;
-b) Name des Patienten;
-c) Art und Menge des verordneten Arzneimittels;
-d) Datum.
+als Verordnung:[^3]
 
-b) besondere Fälle
-Art. 17. 13
-1
-Der Apotheker verständigt sich mit dem Arzt, wenn:
-a) das Rezept missverständlich oder unvollständig ist;
-b) er in einem Rezept einen Irrtum findet oder vermutet.
-2
-Ist der Arzt nicht erreichbar und der Patient dringend auf das Arzneimittel
-angewiesen, so kann der Apotheker das Rezept dennoch ausführen. Er setzt
-den Arzt so bald als möglich in Kenntnis.
-3 Hat der Apotheker Zweifel an der Echtheit des Rezeptes, so darf er das
-Rezept ausführen, wenn er die Echtheit beim Arzt geklärt hat. Ein gefälschtes
-Rezept stellt er dem Kantonsapotheker zu.
-c) Etikettierung
-Art. 18. 14
-1
-Werden Arzneimittel auf Rezept hergestellt oder auf Verlangen des Arztes
-nicht in der Originalpackung abgegeben, so wird die Verpackung mit
-folgenden Angaben versehen:
-a) Name und Adresse der Apotheke;
-b) Name des Patienten;
-c) ärztliche Gebrauchsanweisung;
-d) Rezeptbuchnummer oder Chargennummer;
-e) soweit notwendig Verfalldatum und Aufbewahrungshinweise;
-f) Abgabedatum.
-d) Wiederholung
-Art. 19. 15
-1
-Das Rezept kann wiederholt ausgeführt werden. Der Apotheker gibt bei
-jeder Ausführung an:
-a) Name und Adresse der Apotheke;
-b) Menge des Arzneimittels;
-c) Datum.
-2
-Die Wiederholung ist unzulässig, wenn:
-1. der Arzt die Wiederholung durch schriftlichen Vermerk ausschliesst;
-2. Betäubungsmittel oder verschärft rezeptpflichtige Arzneimittel 16
-abgegeben werden.
-3
-Lassen Wiederholungen auf Missbrauch schliessen, so setzt der Apotheker
-den Arzt in Kenntnis.
-e) Sicherheitsmassnahme
-Art. 20.
-1
-Rezepte für Mittel, die einer verschärften Rezeptpflicht 17 unterstehen oder
-nach Anordnung des Arztes nicht wiederholt abgegeben werden dürfen, sind
-zurückzubehalten oder zu entwerten.
-2
-Andere Rezepte dürfen zum wiederholten Gebrauch zurückgegeben werden.
-Ergänzende Vorschriften
-Art. 21.
-1
-Herstellung und Abgabe von Heilmitteln richten sich im übrigen nach der
-interkantonalen Vereinbarung über die Kontrolle der Heilmittel18 und die
-gestützt darauf erlassenen Vorschriften sowie nach der
-Heilmittelverordnung19.
+# (1.) I. Allgemeine Bestimmungen
 
-2. Betriebspflichten
-Betriebsbewilligung
-Art. 22.
-1
-Der Betrieb einer Apotheke bedarf einer Bewilligung des
-Kantonsapothekers20.
-2
-Diese lautet auf den verantwortlichen Apotheker und ist nicht übertragbar.
-3
-Ist der verantwortliche Apotheker nicht Eigentümer der Apotheke, so weist
-er mit dem Bewilligungsgesuch nach, dass er die Apotheke fachlich vom
-Eigentümer unabhängig führt.21
-Pläne
-Art. 23.
-1
-Pläne für Neubau oder Umbau einer Apotheke bedürfen der Genehmigung
-des Kantonsapothekers22.
-2
-Vor der Genehmigung darf mit der Ausführung nicht begonnen werden.
-Räume
+###### Art. 1 Geltungsbereich
 
-Art. 24.
-1
-Eine Apotheke muss folgende Räume aufweisen:
-a) eine Offizin für die Ausführung der Rezepte, den Verkehr mit der
-Kundschaft und die Aufbewahrung der gebräuchlichsten Heilmittel23;
-b) ein Laboratorium für Herstellung und Prüfung von Heilmitteln 24;
-c) Vorratsräume;
-d) einen feuersicheren Raum, der den feuerpolizeilichen Anforderungen für
-die Aufbewahrung leicht entzündbarer und explosiver Stoffe genügt.
-Hilfsmittel
-Art. 25.
-1
-Die zum Betrieb der Apotheke erforderlichen wissenschaftlichen und
-technischen Hilfsmittel müssen in genügender Anzahl und in zweckmässiger
-Form vorhanden sein.
-Einbezug einer Drogerie
-Art. 26.
-1
-Die Apotheke kann ohne zusätzliche Bewilligung als Apotheke und
-Drogerie geführt werden.
-2 Die beiden Bereiche sind durch geeignete Vorkehren erkenntlich zu
-machen.
+<sup>1</sup> Dieser Erlass regelt:
 
-V. Bewilligung für Stellvertreter und Assistenten25
-Zuständigkeit
-Art. 27.
-1
-Die Bewilligung für einen Stellvertreter oder einen Assistenten wird erteilt:
-a) Ärzten und Zahnärzten vom Kantonsarzt;
-b) Apothekern vom Kantonsapotheker.
-Tätigkeit26
-Art. 28. 27
-1
-Der Stellvertreter übt die gleiche fachliche Verantwortlichkeit aus wie der
-vertretene Arzt, Zahnarzt oder Apotheker. Der Assistent steht als Mitarbeiter
-unter der fachlichen Verantwortung und Leitung eines zur selbständigen
-Berufsausübung zugelassenen Arztes, Zahnarztes oder Apothekers.
-Voraussetzungen
-a) Arzt
-1. Stellvertreter28
-Art. 29. 29
-1
-Dem Arzt wird die Bewilligung erteilt, wenn der Stellvertreter:
-a) die Voraussetzungen für die selbständige Berufsausübung erfüllt30;
-b) an einer schweizerischen medizinischen Fakultät immatrikuliert ist und
-wenigstens die Hälfte des Wahlstudienjahres abgeschlossen hat. In diesem
-Fall wird die Bewilligung für längstens drei Monate erteilt.
-2. Assistent
-Art. 29bis.31
-1
-Dem Arzt wird die Bewilligung erteilt, wenn der Assistent:
-a) ein eidgenössisches Diplom besitzt 32;
-b) an einer schweizerischen medizinischen Fakultät immatrikuliert ist und im
-Wahlstudienjahr steht oder dieses abgeschlossen hat. In diesem Fall wird
-die Bewilligung für längstens drei Monate erteilt;
-c) ein gleichwertiges ausländisches Arztdiplom besitzt. Die Bewilligung wird
-befristet und kann mit Auflagen verbunden werden.
-b) Zahnarzt
-1. Stellvertreter33
-Art. 30. 34
-1
-Dem Zahnarzt wird die Bewilligung erteilt, wenn der Stellvertreter die
-Voraussetzungen für die selbständige Berufsausübung erfüllt35.
-2. Assistent
-Art. 30bis.36
-1
-Dem Zahnarzt wird die Bewilligung erteilt, wenn der Assistent:
-a) das eidgenössische Diplom besitzt 37;
-b) an einer schweizerischen medizinischen Fakultät immatrikuliert ist und
-den Abschluss von wenigstens vier zahnärztlichen Semestern nachweist. In
-diesem Fall ist die Bewilligung auf die Zeit der Hochschulferien
+- a) die Ausübung der medizinischen Berufe;
+- b) die Berufspflichten;
+- c) die Bewilligung für Stellvertretung und Assistenz;
+- d) die Übertragung von Befugnissen auf:
+  -  die Kantonsärztin oder den Kantonsarzt;
+  -  die Kantonszahnärztin oder den Kantonszahnarzt;
+  -  die Kantonsapothekerin oder den Kantonsapotheker;
+  -  die Kantonstierärztin oder den Kantonstierarzt.
 
-beschränkt;
-c) ein gleichwertiges ausländisches Zahnarztdiplom besitzt. Die Bewilligung
-wird befristet und kann mit Auflagen verbunden werden.
+###### Art. 2 Vollzugsbehörde
 
-c) Apotheker
-1. Stellvertreter38
-Art. 31. 39
-1
-Dem Apotheker wird die Bewilligung erteilt, wenn der Stellvertreter:
-a) die Voraussetzungen für die selbständige Berufsausübung erfüllt40;
-b) die Assistentenprüfung bestanden und den eidgenössischen
-Prüfungsausweis erworben hat41;
-c) den Fakultätsausweis einer schweizerischen Hochschule als Apotheker
-erworben hat;
-d) ein gleichwertiges ausländisches Apothekerdiplom besitzt und insgesamt
-wenigstens ein halbes Jahr in einer öffentlichen Apotheke der Schweiz
-hauptberuflich tätig gewesen ist.
-2
-In den Fällen nach Abs. 1 lit. b bis d dieser Bestimmung wird die
-Bewilligung für jährlich längstens drei Monate erteilt. Sie kann mit Auflagen
-verbunden werden.
-2. Assistent
-Art. 31bis.42
-1
-Dem Apotheker wird die Bewilligung erteilt, wenn der Assistent:
-a) die Voraussetzungen für die selbständige Berufsausübung43 erfüllt;
-b) die Assistentenprüfung bestanden und den eidgenössischen
-Prüfungsausweis erworben hat44;
-c) den Fakultätsausweis einer schweizerischen Hochschule als Apotheker
-erworben hat;
-d) ein gleichwertiges ausländisches Apothekerdiplom besitzt.
-2 In den Fällen nach Abs. 1 lit. b bis d dieser Bestimmung kann die
-Bewilligung befristet und mit Auflagen verbunden werden.
-Verweigerung
-Art. 32.
-1
-Die Bewilligung kann verweigert werden, wenn der Arzt, der Zahnarzt oder
-der Apotheker wiederholt in schwerer Weise seine Aufsichtspflichten
-gegenüber Stellvertretern oder Assistenten verletzt hat.
+<sup>1</sup> Das Gesundheitsdepartement ist Vollzugsbehörde, soweit dieser Erlass nichts anderes bestimmt.
 
-VI. Privatapotheke45
-Bewilligungsvoraussetzungen
-Art. 33.
-1
-Der Kantonsapotheker erteilt die Bewilligung, wenn: 46
-a) die Arzneimittel 47 in abschliessbaren Räumen oder Kästen aufbewahrt
-werden, zu denen die Patienten keinen Zugang haben;
-b) für nur gekühlt haltbare Arzneimittel 48 ein besonderer Kühlschrank
-vorhanden ist;
-c) Betäubungsmittel und betäubungsmittelähnliche Arzneimittel 49, gesondert
-und unter Verschluss aufbewahrt werden.
-Arzneimittelabgabe
-Art. 34.
-1
-Die Abgabe von Arzneimitteln 50 darf nur auf Anweisung und unter Aufsicht
-von Arzt oder Zahnarzt erfolgen.
-2
-Werden Arzneimittel51 ausnahmsweise nicht in der Originalpackung
-abgegeben, so ist die Verpackung mit folgenden Angaben zu versehen:52
-a) Name des Arztes oder des Zahnarztes und des Patienten;
-b) Bezeichnung des Arzneimittels 53;
-c) Abgabedatum;
-d)54 Gebrauchsanweisung und Warnhinweise;
-e) Verfalldatum bei Arzneimitteln55 mit beschränkter Haltbarkeit und soweit
-nötig Aufbewahrungshinweise;
-f)56 Chargennummer des Arzneimittels 57.
-3
-Der Arzt ist verpflichtet, dem Patienten auf Verlangen anstelle des
-Arzneimittels 58 ein Rezept abzugeben.
-Aufzeichnung der Betäubungsmittel
-Art. 34bis.59
-1
-Arzt und Zahnarzt zeichnen Ein- und Ausgang sowie Bestand jedes
+<sup>2</sup> Es ist insbesondere befugt, unangemeldete Kontrollen und Inspektionen durchzuführen oder durchführen zu lassen, Beweismittel zu erheben, unbefugte Praxen zu schliessen sowie die Beseitigung unerlaubter Behandlungs- und Auskündungsmittel zu veranlassen.
 
-Betäubungsmittels auf.60
+<sup>3</sup> Den Beauftragten der Vollzugsbehörde wird der unbeschränkte Zutritt zu den Praxis- und Geschäftsräumen gewährt.
 
-Kontrollen
-Art. 35.
-1
-Der Kantonsapotheker führt in den Privatapotheken regelmässig Kontrollen
-durch.
-2
-Kontrolliert wird das gesamte Arzneimittellager. 61
-Massnahmen
-Art. 36.
-1
-Bei wiederholt vorschriftswidriger Lagerung, Überwachung oder Abgabe
-von Arzneimitteln62 kann der Kantonsapotheker63 die Bewilligung
-einschränken oder entziehen.
+###### Art. 3 Medizinische Berufe a) Arten
 
-VII. Schlussbestimmungen
-Übergangsbestimmung
-Art. 37.
-1 Die vor Vollzugsbeginn dieser Verordnung erteilten Bewilligungen gelten
-bis zu deren Ablauf.
-Aufhebung bisherigen Rechts
-Art. 38. 64
-1
+<sup>1</sup> Medizinische Berufe üben aus:
 
-Vollzugsbeginn
-Art. 39.
-1
-Diese Verordnung wird ab 1. Januar 1982 angewendet.
+- a) Ärztinnen und Ärzte;
+- b) Zahnärztinnen und Zahnärzte;
+- c) Chiropraktorinnen und Chiropraktoren;
+- d) Apothekerinnen und Apotheker;
+- e) Tierärztinnen und Tierärzte.
 
-1 nGS 16-82. In Vollzug ab 1. Januar 1982. Geändert durch Nachtrag vom
-7. April 1992, nGS 27-48; Abschnitt II Ziff. 13 des VII. Nachtrags zur
-EDBO-MS vom 15. Januar 1996, nGS 31-31 (sGS 143.4); Abschnitt II Ziff. 1
-des V. Nachtrags zur VEnAe vom 6. Dezember 2005, nGS 41-6 (sGS 311.5).
-2 sGS 311.1.
-3 Art. 50 GesG, sGS 311.1.
-4 Art. 44 Abs. 1 und 2 GesG, sGS 311.1.
-5 Geändert durch V. Nachtrag zur VEnAe.
-6 Art. 10 der VV zum G über die Friedhöfe und Bestattungen, sGS 458.11.
-7 eidgV über die Meldung übertragbarer Krankheiten des Menschen vom
-13. Januar 1999, SR 818.141.1.
-8 Geändert durch V. Nachtrag zur VEnAe.
-9 Art. 44 Abs. 1 und 2 GesG, sGS 311.1.
-10 Fassung gemäss Nachtrag.
-11 Eingefügt durch Nachtrag.
-12 Eingefügt durch Nachtrag.
-13 Fassung gemäss Nachtrag.
-14 Fassung gemäss Nachtrag.
-15 Fassung gemäss Nachtrag.
-16 Art. 29 des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-17 Art. 16 Abs. 1 des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-18 sGS 314.11.
-19 sGS 314.3.
-20 Geändert durch VII. Nachtrag zur EDBO-MS.
-21 Eingefügt durch Nachtrag.
-22 Geändert durch VII. Nachtrag zur EDBO-MS.
-23 Art. 1bis des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-24 Art. 1bis des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-25 Art. 44 Abs. 3 GesG, sGS 311.1.
-26 Fassung gemäss Nachtrag.
-27 Fassung gemäss Nachtrag.
-28 Fassung gemäss Nachtrag.
-29 Fassung gemäss Nachtrag.
-30 Art. 44 Abs. 1 und 2 GesG, sGS 311.1.
-31 Eingefügt durch Nachtrag.
-32 Art. 1 des BG betreffend die Freizügigkeit des Medizinalpersonals in der
-Schweizerischen Eidgenossenschaft vom 19. Dezember 1877, SR 811.11.
+<sup>2</sup> Wer einen medizinischen Beruf ausübt, ist Medizinalperson.
 
-33 Fassung gemäss Nachtrag.
-34 Fassung gemäss Nachtrag.
-35 Art. 44 Abs. 1 und 2 GesG, sGS 311.1.
-36 Eingefügt durch Nachtrag.
-37 Art. 1 des BG betreffend die Freizügigkeit des Medizinalpersonals in der
-Schweizerischen Eidgenossenschaft vom 19. Dezember 1877, SR 811.11.
-38 Fassung gemäss Nachtrag.
-39 Fassung gemäss Nachtrag.
-40 Art. 44 Abs. 1 und 2 GesG, sGS 311.1.
-41 Art. 17 der eidgV über die Apothekerprüfungen vom 16. April 1980, SR
-811.112.5.
-42 Eingefügt durch Nachtrag.
-43 Art. 44 Abs. 1 und 2 GesG, sGS 311.1.
-44 Art. 17 der eidgV über die Apothekerprüfungen vom 16. April 1980, SR
-811.112.5.
-45 Art. 45 GesG, sGS 311.1.
-46 Geändert durch VII. Nachtrag zur EDBO-MS.
-47 Art. 1bis des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-48 Art. 1bis des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-49 Art. 1bis des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-50 Art. 1bis des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-51 Art. 1bis des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-52 Fassung des Ingresses gemäss Nachtrag.
-53 Art. 1bis des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-54 Fassung gemäss Nachtrag.
-55 Art. 1bis des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-56 Eingefügt durch Nachtrag.
-57 Art. 1bis des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-58 Art. 1bis des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-59 Eingefügt durch Nachtrag.
-60 Art. 53 und 54 der eidgV über die Betäubungsmittel und die
-psychotropen Stoffe vom 29. Mai 1996, SR 812.121.1.
-61 Fassung gemäss Nachtrag.
-62 Art. 1bis des Regulativs über die Ausführung der interkantonalen
-Vereinbarung über die Kontrolle der Heilmittel, sGS 314.111.
-63 Geändert durch VII. Nachtrag zur EDBO-MS.
-64 Überholt durch Art. 45 lit. a der V über die Ausübung von Berufen der
-Gesundheitspflege, sGS 312.1.
+###### Art. 4 b) Berufsausübung
+
+<sup>1</sup> Wer einen medizinischen Beruf:
+
+- a) im eigenen Namen und auf eigene Rechnung ausübt, ist selbständig tätig;
+- b) im Namen und auf Rechnung einer Drittperson ausübt, ist unselbständig tätig.
+
+<sup>2</sup> Unter Aufsicht tätig ist, wer unter fachlicher Verantwortung und Aufsicht einer Person handelt, welche die Voraussetzungen für die selbständige Berufsausübung im entsprechenden Fachbereich erfüllt.
+
+# (2.) II. Bewilligung
+
+###### Art. 5 Bewilligungspflicht a) Grundsatz
+
+<sup>1</sup> Wer einen medizinischen Beruf ausübt, bedarf der Bewilligung.[^4]
+
+<sup>2</sup> Bewilligungen können mit Einschränkungen fachlicher, zeitlicher und räumlicher Art sowie mit Bedingungen und Auflagen verbunden werden.
+
+###### Art. 6 b) Ausnahme
+
+<sup>1</sup> Keiner Bewilligung bedarf, wer:
+
+- a) in öffentlichen Einrichtungen tätig ist;
+- b) in Einrichtungen nach Art. 5 der Verordnung über den Betrieb privater Einrichtungen der Gesundheitspflege vom 21. Juni 2011[^5] tätig ist.
+
+###### Art. 7 Gesuch
+
+<sup>1</sup> Das Gesuch um Erteilung der Bewilligung ist der Vollzugsbehörde einzureichen.
+
+<sup>2</sup> Es enthält:
+
+- a) Angaben über Ausbildung und Berufserfahrung;
+- b) den Nachweis der Erfüllung der fachlichen Voraussetzungen zur Ausübung des Berufs, insbesondere Diplome, Weiterbildungstitel und Anerkennungsbestätigungen;
+- c) einen aktuellen Auszug aus dem Zentralstrafregister oder ein gleichwertiges Dokument des Herkunftsstaates;
+- d) eine aktuelle Bescheinigung der Aufsichtsbehörde am letzten Arbeitsort oder der letzten Arbeitgeberin oder des letzten Arbeitgebers, dass kein Fehlverhalten aktenkundig ist;
+- e) Unterlagen über eine ausreichende Berufshaftpflichtversicherung oder über andere, gleichwertige Sicherheiten.
+
+<sup>3</sup> Die Vollzugsbehörde kann weitere Unterlagen verlangen, wie Nachweise über eine gute gesundheitliche Verfassung und ausreichende Sprachkenntnisse.
+
+###### Art. 8 Zeitlich begrenzte Tätigkeit
+
+<sup>1</sup> Wer eine ausserkantonale oder ausländische Bewilligung zur Berufsausübung besitzt und den Beruf nach Art. 35 des Bundesgesetzes über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 2006[^6] während höchstens 90 Arbeitstagen je Kalenderjahr im Kanton St.Gallen selbständig auszuüben beabsichtigt, erstattet der Volllzugsbehörde rechtzeitig vor Aufnahme der Tätigkeit schriftlich Meldung.
+
+<sup>2</sup> Der Meldung werden die Unterlagen nach Art. 7 Abs. 2 dieses Erlasses beigelegt.
+
+<sup>3</sup> Die Vollzugsbehörde bescheinigt das Vorliegen der Voraussetzungen für die zeitlich begrenzte selbständige Berufsausübung.
+
+###### Art. 9 Berufsausübung nach vollendetem 70. Altersjahr
+
+<sup>1</sup> Wer das 70. Altersjahr vollendet hat und den medizinischen Beruf weiterhin ausüben möchte, reicht der Vollzugsbehörde bei Erreichen der Altersgrenze und danach alle drei Jahre einen durch eine Amtsärztin oder einen Amtsarzt erstellten Nachweis der physischen und psychischen Gesundheit ein.
+
+###### Art. 10 Mitteilungspflicht
+
+<sup>1</sup> Wer seine berufliche Tätigkeit aufnimmt, verlegt oder aufgibt, teilt die Änderung innert 30 Tagen nach deren Eintritt der Vollzugsbehörde mit.
+
+# (3.) III. Berufsausübung
+
+## (3.1.) 1. Allgemeine Bestimmungen
+
+###### Art. 11 Grundsatz
+
+<sup>1</sup> Wer einen medizinischen Beruf ausübt:
+
+- a) hält sich an die anerkannten Grundsätze des Berufs und der Ethik;
+- b) beachtet die berufsspezifischen Sorgfaltspflichten;
+- c) handelt nach den Regeln der Fachkunde.
+
+###### Art. 12 Auskündungen
+
+<sup>1</sup> Auskündungen einschliesslich der Verwendung akademischer Titel weisen keinen rechtswidrigen Inhalt auf, sind nicht aufdringlich und geben zu keinen Täuschungen Anlass.
+
+<sup>2</sup> Die Verwendung von Bezeichnungen, die auf die Mitgliedschaft in einer Standesorganisation hinweisen, setzt eine bestehende Mitgliedschaft voraus.
+
+###### Art. 13 Notfalldienst
+
+<sup>1</sup> Wer einen medizinischen Beruf ausübt, beteiligt sich am Notfalldienst ihrer oder seiner Standesorganisation.
+
+<sup>2</sup> Die Standesorganisation regelt den Notfalldienst durch Reglement und legt dieses der Vollzugsbehörde zur Kenntnis vor.
+
+###### Art. 14 Krankengeschichte a) Führung
+
+<sup>1</sup> Ärztin und Arzt, Zahnärztin und Zahnarzt sowie Chiropraktorin und Chiropraktor führen über ihre Patientinnen und Patienten eine Krankengeschichte.
+
+<sup>2</sup> Die Krankengeschichte gibt Auskunft über Diagnose, Behandlung und verordnete Heilmittel.
+
+###### Art. 15 b) Aufbewahrung
+
+<sup>1</sup> Die Krankengeschichte wird während wenigstens zehn Jahren aufbewahrt.
+
+<sup>2</sup> Die Vollzugsbehörde kann in begründeten Fällen die amtliche Aufbewahrung verfügen.
+
+<sup>3</sup> Die Medizinalperson trägt die Kosten der amtlichen Aufbewahrung.
+
+## (3.2.) 2. Besondere Bestimmungen
+
+### (3.2.1.) a) Ärztin und Arzt
+
+###### Art. 16 Gutachten und Untersuchungen
+
+<sup>1</sup> Ärztin und Arzt lehnen den Auftrag einer Behörde zur Ausarbeitung von Gutachten und zur Durchführung von Untersuchungen ausschliesslich aus wichtigen Gründen ab.
+
+###### Art. 17 Meldepflicht
+
+<sup>1</sup> Ärztin und Arzt melden unverzüglich:[^7]
+
+- a) der Polizei aussergewöhnliche Todesfälle;
+- b) der Kantonsärztin oder dem Kantonsarzt:
+  -  übertragbare Krankheiten nach den Bestimmungen der eidgenössischen Verordnung über die Meldung übertragbarer Krankheiten des Menschen (Melde-Verordnung) vom 13. Januar 1999;[^8]
+  -  weitere Feststellungen von besonderem gesundheitspolizeilichem Interesse.
+
+### (3.2.2.) b)Zahnärztin und Zahnarzt
+
+###### Art. 18 Allgemeinnarkosen
+
+<sup>1</sup> Zahnärztin und Zahnarzt ziehen für Allgemeinnarkosen eine Ärztin oder einen Arzt bei.
+
+### (3.2.3.) c) Chiropraktorin und Chiropraktor
+
+###### Art. 19 Aufhebung der Schweigepflicht
+
+<sup>1</sup> Die Vollzugsbehörde erteilt die Entbindung von der Schweigepflicht. Art. 321 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^9] wird sachgemäss angewendet.
+
+### (3.2.4.) d) Apothekerin und Apotheker
+
+###### Art. 20 Berufsausübung
+
+<sup>1</sup> Die Berufsausübung der Apothekerin und des Apothekers richtet sich nach den Bestimmungen der Heilmittelverordnung vom 21. Juni 2011.[^10]
+
+# (4.) IV. Stellvertretung und Assistenz
+
+## (4.1.) 1. Tätigkeit
+
+###### Art. 21 Stellvertretung
+
+<sup>1</sup> Die Stellvertreterin oder der Stellvertreter übt die gleiche fachliche Verantwortlichkeit aus wie die vertretene Medizinalperson.
+
+###### Art. 22 Assistenz
+
+<sup>1</sup> Die Assistentin oder der Assistent steht unter der fachlichen Verantwortung und Aufsicht der Medizinalperson, welche die Voraussetzung zur selbständigen Berufsausübung erfüllt.
+
+<sup>2</sup> Die aufsichtspflichtige Medizinalperson überträgt ausschliesslich Verrichtungen, zu deren Ausführung sie selbst berechtigt ist und die nicht ihre persönliche Berufsausübung erfordern.
+
+<sup>3</sup> Sie überwacht die Assistenztätigkeit und stellt sicher, dass die Assistentin oder der Assistent die übertragenen Aufgaben beherrscht.
+
+## (4.2.) 2. Bewilligung
+
+###### Art. 23 Grundsatz
+
+<sup>1</sup> Wer einen medizinischen Beruf ausübt und eine Stellvertreterin oder einen Stellvertreter oder eine Assistentin oder einen Assistenten beschäftigt, bedarf der Bewilligung, soweit nachfolgend nichts anderes bestimmt ist.
+
+###### Art. 24 Zuständigkeit
+
+<sup>1</sup> Die Bewilligung erteilt:
+
+- a) die Kantonsärztin oder der Kantonsarzt für Stellvertretung und Assistenz von Ärztinnen und Ärzten sowie Chiropraktorinnen und Chiropraktoren;
+- b) die Kantonsapothekerin oder der Kantonsapotheker für Stellvertretung von Apothekerinnen und Apothekern;
+- c) die Kantonszahnärztin oder der Kantonszahnarzt für Stellvertretung und Assistenz von Zahnärztinnen und Zahnärzten;
+- d) die Kantonstierärztin oder der Kantonstierarzt für Stellvertretung und Assistenz von Tierärztinnen und Tierärzten.
+
+###### Art. 25 Voraussetzungen a) Stellvertretung
+
+<sup>1</sup> Medizinalpersonen wird die Bewilligung für die Stellvertretung erteilt, wenn die Stellvertreterin oder der Stellvertreter die Voraussetzungen für die selbständige Berufsausübung erfüllt.
+
+<sup>2</sup> Der Tierärztin oder dem Tierarzt wird die Bewilligung für die Stellvertretung erteilt, wenn die Stellvertreterin oder der Stellvertreter ein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt.
+
+###### Art. 26 b) Assistenz
+
+<sup>1</sup> Der Ärztin und dem Arzt sowie der Chiropraktorin und dem Chiropraktor wird die Bewilligung für die Assistenz erteilt, wenn die Assistentin oder der Assistent ein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt und sich im entsprechenden Fachbereich in Weiterbildung befindet.
+
+<sup>2</sup> Der Zahnärztin und dem Zahnarzt sowie der Tierärztin und dem Tierarzt wird die Bewilligung für die Assistenz erteilt, wenn die Assistentin oder der Assistent ein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt.
+
+<sup>3</sup> Die Bewilligung wird befristet.
+
+<sup>4</sup> Für jede Vollzeitstelle werden höchstens zwei Assistenzstellen bewilligt.
+
+###### Art. 27 Verweigerung und Entzug
+
+<sup>1</sup> Die Bewilligung für die Stellvertretung und für die Assistenz kann verweigert oder entzogen werden, wenn wiederholt oder in schwerer Weise Aufsichtspflichten gegenüber Assistentinnen und Assistenten verletzt werden oder gegen Vorschriften dieser Verordnung oder übergeordneter Erlasse verstossen wird.
+
+# (5.) V. Schlussbestimmungen
+
+###### Art. 28 [^11]
+
+###### Art. 29 [^12]
+
+###### Art. 30 [^13]
+
+###### Art. 31 [^14]
+
+###### Art. 32 [^15]
+
+###### Art. 33 [^16]
+
+###### Art. 34 [^17]
+
+###### Art. 35 [^18]
+
+###### Art. 36 [^19]
+
+###### Art. 37 [^20]
+
+###### Art. 38 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Die Verordnung über die Ausübung der medizinischen Berufe vom 10. November 1981[^21] wird aufgehoben.
+
+###### Art. 39 Übergangsbestimmung
+
+<sup>1</sup> Die vor Vollzugsbeginn dieses Erlasses erteilten Bewilligungen gelten bis zu deren Ablauf.
+
+###### Art. 40 Vollzugsbeginn
+
+<sup>1</sup> Dieser Erlass wird ab 1. September 2011 angewendet.
+
+nGS 46–90
+
+# \* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 46–90 | 21.06.2011 | 01.09.2011 |
+
+# \* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 21.06.2011 | 01.09.2011 | Erlass | Grunderlass | 46–90 |
+
+[^1]: SR 811.11.
+[^2]: sGS 311.1.
+[^3]: Abgekürzt VMB. Im Amtsblatt veröffentlicht am 8. August 2011, ABl 2011, 1981 ff.; in Vollzug ab 1. September 2011.
+[^4]: Art. 44 GesG, sGS 311.1.
+[^5]: sGS 325.11.
+[^6]: SR 811.11
+[^7]: SR 818.141.1.
+[^8]: SR 818.141.1.
+[^9]: SR 311.0.
+[^10]: sGS 314.3.
+[^11]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^12]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^13]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^14]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^15]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^16]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^17]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^18]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^19]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^20]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^21]: nGS 27–49 (sGS 312.0).
