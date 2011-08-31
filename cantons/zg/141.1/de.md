@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "141.1"
 title: "Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrats"
 lang: "de"
-version: "2010-08-04"
-source: "https://www.lexfind.ch/tolv/110430/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/110433/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20641"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Fassung gemäss Änderung vom 24. Sept. 2009 (GS 30, 333); in Kraft am 5. Dez. 2
 2)
 
 1
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 141.1
 §3
@@ -138,7 +138,7 @@ Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 Fassung gemäss Änderung vom 24. Sept. 2009 (GS 30, 333); in Kraft am 5. Dez. 2009.
 
 3
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 141.1
 §9
@@ -229,7 +229,7 @@ Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004
 3)
 
 5
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 141.1
 2
@@ -239,40 +239,41 @@ Rechtsanwälte nicht die Mehrheit bilden.1)
 3
 Der Kantonsrat kann Kommissionen mit ständigem Auftrag wählen.2)
 
-§ 18
+§ 183)
 Staatswirtschaftskommission
 1
-Die Staatswirtschaftskommission besteht aus sieben Mitgliedern und hat
-folgende Befugnisse:
-1. sie prüft die Voranschläge des Staates und seiner Anstalten;1)
-2. sie prüft den Rechenschaftsbericht des Regierungsrates, wie auch die Verwaltungsberichte der staatlichen Anstalten;
-3. sie prüft die Rechnung des Staates und seiner Anstalten;1)
-4. sie prüft die Nachtragskreditbegehren;3)
-5. sie gibt ihren Bericht zu jedem Antrag oder Gesetzesvorschlag ab, der die
-Einnahmen oder Ausgaben einmalig um Fr. 100 000.– oder wiederkehrend um Fr. 20 000.– beeinflusst;4)
-6. sie kann die Anstalten des Staates nach vorheriger Mitteilung an die zuständige Direktion besichtigen;
-7. sie kann ausserdem Anträge stellen auf Erlass von Gesetzen, Verordnungen und Beschlüssen über die verschiedenen Verwaltungszweige;
-8. sie prüft die Globalbudgets und die Leistungsaufträge der Pilotämter oder
--abteilungen des Projektes Pragma (Verwaltungsführung mit Leistungsauftrag und Globalbudget).5)
+Die Staatswirtschaftskommission besteht aus sieben Mitgliedern und
+beaufsichtigt die Regierung, Verwaltung, Gerichte und Anstalten in folgenden
+Bereichen:
+1. Budgets des Staates und seiner Anstalten;
+2. Leistungsaufträge;
+3. Rechenschaftsbericht des Regierungsrates inklusive die Berichterstattung
+zum Erreichungsgrad der Leistungsaufträge sowie die Verwaltungsberichte der staatlichen Anstalten;
+4. Rechnung des Staates und seiner Anstalten;
+5. Nachtragskreditbegehren;
+6. Anträge und Gesetzesvorschläge, welche die Einnahmen oder Ausgaben
+einmalig um mehr als Fr. 100’000 oder wiederkehrend um mehr als
+Fr. 20’000 beeinflussen.
 2
-Für die Behandlung der unter Ziffern 1 bis 3 von Absatz 1 angeführten
-Geschäfte, nämlich Voranschlag, Rechenschaftsbericht und Staatsrechnung,
-wird die Staatswirtschaftskommission um acht auf 15 Mitglieder erweitert.
-Die Wahl dieser zusätzlichen Mitglieder erfolgt für die ganze Amtsdauer.3)
+Sie verschafft sich einen vertieften Einblick in die Vorlagen der Regierung und der Gerichte (Gesetzmässigkeit, Sparsamkeit, Wirtschaftlichkeit,
+Wirksamkeit, Plausibilität), berät die Vorlagen und erstattet dazu Berichte und
+Anträge an den Kantonsrat.
 3
-Bei der Prüfung des Rechenschaftsberichtes und der Rechnung teilen
-sich die Mitglieder in die Arbeit, bevor sie zur Beratung zusammentreten.1)
+Sie kann die Amtsstellen und Anstalten des Staates nach vorheriger Mitteilung an die zuständige Direktion visitieren.
 4
-Die Kommission teilt dem Kantonsrat und dem Regierungsrat ihren Bericht und Antrag rechtzeitig schriftlich mit.1)
+Sie kann Anträge stellen auf Erlass von Gesetzen und Beschlüssen über
+die verschiedenen Verwaltungszweige.
+5
+Für die Behandlung der unter Ziffer 1 bis 4 von Absatz 1 angeführten
+Geschäfte wird die Staatswirtschaftskommission um acht auf 15 Mitglieder
+erweitert. Die Wahl der zusätzlichen Mitglieder erfolgt für die ganze Amtsdauer.
+6
+Die Mitglieder der erweiterten Staatswirtschaftskommission koordinieren ihre Aufsichtstätigkeit, bevor sie zur Beratung zusammentreten.
 
-Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
+Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841); in Kraft am 1. Jan. 1992.
 Fassung gemäss Änderung vom 26. Okt. 2006 (GS 28, 805); in Kraft am 4. Nov. 2006.
 3)
-Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
-4)
-Fassung gemäss § 54 FHG vom 31. Aug. 2006 (GS 28, 819); in Kraft am 1. Jan. 2007.
-5)
-Fassung gemäss Änderung vom 27. Mai 2004 (GS 28, 161); in Kraft am 1. Jan. 2005.
+Fassung gemäss Änderung vom 6. Mai 2010 (GS 30, 735); in Kraft am 1. Sept. 2011 (GS 31, 141).
 1)
 2)
 
@@ -322,7 +323,7 @@ Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004
 2)
 
 7
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 141.1
 § 201)
@@ -415,7 +416,7 @@ Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
 2)
 
 9
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 141.1
 3
@@ -496,7 +497,7 @@ Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
 Eingefügt durch Änderung vom 28. Juni 1990 (GS 23, 627).
 
 11
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 141.1
 § 311)
@@ -581,7 +582,7 @@ Fassung gemäss Änderung vom 31. Okt. 1991 (GS 23, 841).
 2)
 
 13
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 141.1
 § 371)
@@ -670,7 +671,7 @@ Fassung gemäss Änderung vom 24. Febr. 2005 (GS 28, 313); in Kraft am 5. März 
 Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 
 15
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 141.1
 § 41
@@ -744,7 +745,7 @@ ohne Diskussion.
 Fassung gemäss Änderung vom 29. Jan. 2004 (GS 28, 15); in Kraft am 1. Mai 2004.
 
 17
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 141.1
 3
@@ -830,7 +831,7 @@ Fassung gemäss Änderung vom 29. März 1990 (GS 23, 499).
 2)
 
 19
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 141.1
 3
@@ -915,7 +916,7 @@ Präsident setzt den Wortlaut der Stimmabgabe fest.
 Fassung gemäss Änderung vom 29. Mai 1980 (GS 21, 423).
 
 21
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 141.1
 2
@@ -996,7 +997,7 @@ Bestätigungswahl
 1
 Das dem Kantonsrate für Wahlen anderer Behörden zustehende Bestätigungsrecht wird in der Form ausgeübt, dass über die Bestätigung mit Stimmzettel durch einfaches Ja oder Nein abgestimmt wird.
 23
-2. A. – 1. 1. 2011 – 12
+2. A. – 1. 8. 2011 – 14
 
 141.1
 2
