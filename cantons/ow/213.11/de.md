@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "213.11"
 title: "Vollziehungsverordnung über die amtliche Vermessung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/65413/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/65416/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12661"
 format: "pdf"
 ---
@@ -12,25 +12,26 @@ format: "pdf"
 213.11
 Vollziehungsverordnung
 über die amtliche Vermessung
-vom 27. April 19951
-
+vom 27. April 1995 (Stand 1. September 2011)
 Der Kantonsrat des Kantons Obwalden,
 in Ausführung der eidgenössischen Verordnung über die amtliche
-Vermessung (VAV) vom 18. November 19922,
+Vermessung (VAV) vom 18. November 19921) und der Verordnung über
+die geografischen Namen (GeoNV) vom 21. Mai 20082),
 gestützt auf Artikel 44 und 72 Ziffer 2 der Kantonsverfassung vom 19. Mai
-19683,
+19683) und Artikel 11 des Geoinformationsgsetzes vom 1. Juli 20114), *
 beschliesst:
-
-I. Allgemeine Bestimmung
-Art. 1
+1. Allgemeine Bestimmung
+Art. 1 *
 
 Zweck
 
+1
+
 Diese Verordnung regelt die Erneuerung, Nachführung, Nutzung und
 Kostentragung der für das ganze Kantonsgebiet definitiv anerkannten
-amtlichen Vermessung.
-
-II. Organisation
+amtlichen Vermessung und den Vollzug der Verordnung über die
+geografischen Namen vom 21. Mai 20085).
+2. Organisation
 Art. 2
 1
 
@@ -40,12 +41,40 @@ Dem Regierungsrat obliegt die Aufsicht über die amtliche Vermessung.
 
 2
 
-Er vereinbart mit dem Bund das langfristige Programm der Vermessungsvorhaben.
+Er vereinbart mit dem
+Vermessungsvorhaben.
+
+1
+2
+3
+4
+5
+
+SR 211.432.2
+SR 510.625
+GDB 101.0
+GDB 131.5
+SR 510.625
+
+OGS 1995, 71
+
+Bund
+
+das
+
+langfristige
+
+Programm
+
+der
+
+213.11
 Art. 3
 
 Zuständiges Departement
 
 1
+
 Soweit in dieser Verordnung keine andere kantonale Vollzugsbehörde
 bestimmt ist und sich die Zuständigkeit auch nicht aus andern kantonalen
 Erlassen ergibt, vollzieht das zuständige Departement die Gesetzgebung
@@ -53,132 +82,173 @@ Erlassen ergibt, vollzieht das zuständige Departement die Gesetzgebung
 2
 
 Es ist insbesondere zuständig für:
-a. die Leitung und Überwachung der amtlichen Vermessung;
-b. die Bezeichnung der Vermessungsaufsicht, welche die Verifikation zu
-besorgen hat;
-c. die Vereinbarung des Jahresprogrammes mit dem Bund;
-d. die Veröffentlichung und Überwachung der Abgabe von Plänen, Daten
-und Akten der amtlichen Vermessung;
-e. den Erlass von Weisungen im Rahmen der eidgenössischen
-Vorschriften4;
-f. die Koordination anderer Projekte zur Erhebung von raumbezogenen
-Daten mit der amtlichen Vermessung.
+a.
+die Leitung und Überwachung der amtlichen Vermessung;
+b.
+die Bezeichnung der Vermessungsaufsicht, welche die Verifikation
+zu besorgen hat;
+c.
+die Vereinbarung des Jahresprogrammes mit dem Bund;
+d.
+die Veröffentlichung und Überwachung der Abgabe von Plänen,
+Daten und Akten der amtlichen Vermessung;
+e.
+den Erlass von Weisungen im Rahmen der eidgenössischen
+Vorschriften6);
+f.
+die
+Koordination
+anderer
+Projekte
+zur
+Erhebung
+von
+raumbezogenen Daten mit der amtlichen Vermessung.
 Art. 4
-1
 
 Nomenklaturkommission
 
-Der Regierungsrat wählt eine kantonale Nomenklaturkommission von fünf
-bis sieben Mitgliedern und bestimmt das Sekretariat. Ihr gehören ein
+1
+
+Der Regierungsrat wählt eine kantonale Nomenklaturkommission von
+fünf bis sieben Mitgliedern und bestimmt das Sekretariat. Ihr gehören ein
 Grundbuchverwalter und ein Nachführungsgeometer von Amtes wegen
 sowie je ein wechselndes Mitglied der betreffenden Gemeinde an.
-
-Vollziehungsverordnung über die amtliche Vermessung
-
-213.11
-
 2
 
-Die kantonale Nomenklaturkommission bezeichnet nach Anhörung der
-Gemeinde die in die amtliche Vermessung aufzunehmenden Flurnamen; sie
-legt deren Schreibweise sowie deren räumlichen und sachlichen
-Geltungsbereich fest.
+…*
+
 Art. 5
+1
 
 Gemeinden
 
 Kommunale Vermessungsbehörde ist der Gemeinderat.
+
 Art. 6
 
 Nachführungsgeometer
 
 1
 
-Der Regierungsrat bezeichnet einen oder mehrere Nachführungsgeometer
-und schliesst mit diesen einen öffentlich-rechtlichen Vertrag ab. Sie müssen
-im Besitze des Ingenieur-Geometer-Patents sein.
+Der
+Regierungsrat
+bezeichnet
+einen
+oder
+mehrere
+Nachführungsgeometer und schliesst mit diesen einen öffentlichrechtlichen Vertrag ab. Sie müssen im Besitze des Ingenieur-GeometerPatents und im Geometerregister eingetragen sein. *
+
+6
+
 2
+
+Technische Verordnung über die amtliche Vermessung des Eidgenössischen
+Justiz- und Polizeidepartementes
+
+213.11
+2
+
 Der Nachführungsgeometer muss zur Deckung von Schäden, die er in
 amtlicher Funktion verursacht, eine angemessene Haftpflichtversicherung
 abschliessen.
 3
 
-Der Nachführungsvertrag wird auf drei Jahre abgeschlossen; er verlängert
-sich um je ein Jahr, wenn er nicht unter Einhaltung einer Frist von einem
-Jahr auf das Ende eines Kalenderjahres gekündigt wird.
-Art. 7
+Der Nachführungsvertrag wird auf drei Jahre abgeschlossen; er
+verlängert sich um je ein Jahr, wenn er nicht unter Einhaltung einer Frist
+von einem Jahr auf das Ende eines Kalenderjahres gekündigt wird.
+Art. 7 *
 
 Unternehmer (Art. 44 und 45 VAV)
 
+1
+
 Die Arbeiten für Erneuerungen und Landumlegungen im Rahmen der
-amtlichen Vermessung können an andere patentierte Ingenieur-Geometer
-oder qualifizierte Vermessungsfachleute vergeben werden.
+amtlichen Vermessung können an andere patentierte und im
+Geometerregister eingetragene Ingenieur-Geometer oder qualifizierte
+Vermessungsfachleute vergeben werden.
 Art. 8
+1
 
 Grundeigentümer
 
-1
+Die Grundeigentümer
+vermessen zu lassen.
 
-Die Grundeigentümer haben ihre Grundstücke vermarken und vermessen
-zu lassen.
+haben
+
+ihre
+
+Grundstücke
+
+vermarken
+
+und
+
 2
 
 Sie müssen insbesondere:
-a. den mit der Durchführung der Vermessung beauftragten Personen Zutritt
-zu ihrem Grundstück gewähren,
-b. die Errichtung, die Sicherung und den Unterhalt der Vermessungsfixpunktzeichen dulden und diese unverändert bestehen lassen;
-erhebliche dauernde Schädigungen werden nach den Grundsätzen des
-Enteignungsrechts vergütet.
-
-III. Inhalt der amtlichen Vermessung (Art. 5 bis 10 VAV)
+a.
+den mit der Durchführung der Vermessung beauftragten Personen
+Zutritt zu ihrem Grundstück gewähren;
+b.
+die Errichtung, die Sicherung und den Unterhalt der
+Vermessungsfixpunktzeichen dulden und diese unverändert
+bestehen lassen; erhebliche dauernde Schädigungen werden nach
+den Grundsätzen des Enteignungsrechts vergütet.
+3. Inhalt der amtlichen Vermessung (Art. 5 bis 10 VAV)
 Art. 9
 
 Informationsebenen ausserhalb der amtlichen Vermessung
+
+1
 
 Kanton, Gemeinden und Dauerbenützer können auf der Grundlage der
 amtlichen Vermessung (Art. 5 VAV) weitere Informationsebenen, wie
 Baulinien, Zonengrenzen oder Werkleitungen usw., erheben.
 
-IV. Erneuerung
+3
+
+213.11
+4. Erneuerung
 Art. 10
 
 Etappenweise Ausführung (Art. 21 Abs. 2 und 3 VAV)
+
+1
 
 Der Regierungsrat bestimmt im Rahmen des mit dem Bund vereinbarten
 Programms und nach Absprache mit den Gemeinden, wann in den
 einzelnen Gemeinden die Erneuerung der einzelnen Informationsebenen
 oder bestimmter Gebiete durchgeführt wird.
-
-Vollziehungsverordnung über die amtliche Vermessung
-
-213.11
-
-V. Nachführung
-A. Laufende Nachführung (Art. 23 VAV)
+5. Nachführung
+5.1. Laufende Nachführung (Art. 23 VAV)
 Art. 11
 
 Mutationsurkunde
 
-Die Mutationsurkunde (Art. 25 Abs. 1 VAV) wird aufgrund einer vorherigen
-Vermarkung und Vermessung der neuen Grenzpunkte oder einer neuen
-Grenze zwischen bestehenden Grenzpunkten erstellt.
+1
+
+Die Mutationsurkunde (Art. 25 Abs. 1 VAV) wird aufgrund einer
+vorherigen Vermarkung und Vermessung der neuen Grenzpunkte oder
+einer neuen Grenze zwischen bestehenden Grenzpunkten erstellt.
 Art. 12
 
 Projektmutation
 
 1
 
-Im Einverständnis mit dem Grundeigentümer wird auf das Anbringen von
-Grenzzeichen vorläufig verzichtet, wenn die Grenzzeichen durch
+Im Einverständnis mit dem Grundeigentümer wird auf das Anbringen
+von Grenzzeichen vorläufig verzichtet, wenn die Grenzzeichen durch
 bevorstehende bauliche Massnahmen gefährdet wären oder aus andern
 wichtigen Gründen nicht angebracht werden können. In solchen Fällen
-werden die Grenzen vorläufig gestützt auf Pläne oder auf andere geeignete
-Grundlagen festgestellt.
+werden die Grenzen vorläufig gestützt auf Pläne oder auf andere
+geeignete Grundlagen festgestellt.
 2
 
-Nach Abschluss der Bauarbeiten bzw. Wegfall des wichtigen Grundes sind
-die Grenzen zu vermarken. Treten dabei Grenzänderungen ein, welche eine
-Zweitmutation nach sich ziehen, so hat eine entsprechende
+Nach Abschluss der Bauarbeiten bzw. Wegfall des wichtigen Grundes
+sind die Grenzen zu vermarken. Treten dabei Grenzänderungen ein,
+welche eine Zweitmutation nach sich ziehen, so hat eine entsprechende
 Grundbuchanmeldung mittels öffentlicher Urkunde zu erfolgen.
 Art. 13
 
@@ -187,46 +257,54 @@ Rückmutation
 1
 
 Werden Änderungen, für die eine Mutationsurkunde erstellt worden ist,
-nicht innert eines Jahres zum Grundbucheintrag angemeldet, so erlässt der
-Grundbuchverwalter eine Mahnung, in welcher er eine angemessene Frist
-zur Anmeldung setzt. Nach deren unbenutztem Ablauf erfolgt die
+nicht innert eines Jahres zum Grundbucheintrag angemeldet, so erlässt
+der Grundbuchverwalter eine Mahnung, in welcher er eine angemessene
+Frist zur Anmeldung setzt. Nach deren unbenutztem Ablauf erfolgt die
 Rückmutation unter Kostenfolge.
 2
 
 Nicht behandelte Mutationen werden durch den Nachführungsgeometer
 von Amtes wegen als ungültig erklärt.
+4
+
+213.11
 Art. 14
 
 Meldepflichten
 
 1
 
-Die Grundeigentümer haben dem Nachführungsgeometer alle Änderungen
-zu melden, die den Inhalt des Plans für das Grundbuch betreffen.
+Die Grundeigentümer haben dem Nachführungsgeometer alle
+Änderungen zu melden, die den Inhalt des Plans für das Grundbuch
+betreffen.
 2
 
-Die zuständigen Behörden bzw. Amtsstellen melden dem Nachführungsgeometer überdies:
-a. die Fertigstellung von Neu- und Anbauten sowie Anlagen und Werken
-unmittelbar nach erfolgter Bauabnahme; den Abbruch von Bauten und
-Anlagen;
-b. im Grundbuch eingetragene und verfallene Mutationen sowie im
+Die zuständigen Behörden bzw. Amtsstellen melden dem
+Nachführungsgeometer überdies:
+a.
+die Fertigstellung von Neu- und Anbauten sowie Anlagen und
+Werken unmittelbar nach erfolgter Bauabnahme; den Abbruch von
+Bauten und Anlagen;
+b.
+im Grundbuch eingetragene und verfallene Mutationen sowie im
 Grundbuch eingetragene Handänderungen von Grundstücken;
-c. Änderungen der flächenmässig ausgeschiedenen, selbständigen und
-dauernden Rechte;
-d. Änderungen im Waldwegnetz sowie Neuaufforstungen und Rodungen;
-e. ausserhalb von Güterzusammenlegungen mit öffentlichen Beiträgen
+c.
+Änderungen der flächenmässig ausgeschiedenen, selbständigen
+und dauernden Rechte;
+d.
+Änderungen im Waldwegnetz sowie Neuaufforstungen und
+Rodungen;
+e.
+ausserhalb von Güterzusammenlegungen mit öffentlichen Beiträgen
 ausgeführte Wegbauten;
-f. bauliche Veränderungen an Gewässern sowie projektierte Zustände,
+f.
+bauliche Veränderungen an Gewässern sowie projektierte Zustände,
 soweit diese nach Bundesrecht in die Vermessung aufgenommen
 werden müssen;
-g. oberirdische Starkstromleitungen sowie Rohrleitungen nach Art. 6 Abs. 2
-VAV.
-
-Vollziehungsverordnung über die amtliche Vermessung
-
+g.
+oberirdische Starkstromleitungen sowie Rohrleitungen nach Art. 6
+Abs. 2 VAV.
 Art. 15
-
-213.11
 
 Rechte und Pflichten des Nachführungsgeometers
 
@@ -234,29 +312,47 @@ Rechte und Pflichten des Nachführungsgeometers
 
 Dem Nachführungsgeometer obliegt die laufende Nachführung und
 Erhaltung der amtlichen Vermessung. Er hat die ihm nach Art. 14 dieser
-Verordnung gemeldeten Änderungen innert Jahresfrist nachzutragen. Nicht
-gemeldete Änderungen trägt er nach, wenn sie ihm zur Kenntnis gelangen.
+Verordnung gemeldeten Änderungen innert Jahresfrist nachzutragen.
+Nicht gemeldete Änderungen trägt er nach, wenn sie ihm zur Kenntnis
+gelangen.
 2
 
 Der Nachführungsgeometer muss ausserdem:
-a. die Vermessungsfixpunkte der Kategorie 3 (Polygonpunkte) instandhalten;
-b. die Rückmutationen ausführen.
+a.
+die Vermessungsfixpunkte der Kategorie
+instandhalten;
+b.
+die Rückmutationen ausführen.
+
 3
 
-Werden Grundstückgrenzen, die zugleich Hoheitsgrenzen sind, geändert
-oder überbaut, so hat der Nachführungsgeometer den beteiligten
-Gemeinwesen eine Grenzregulierung vorzuschlagen.
+(Polygonpunkte)
+
+3
+
+Werden Grundstückgrenzen, die zugleich Hoheitsgrenzen sind,
+geändert oder überbaut, so hat der Nachführungsgeometer den
+beteiligten Gemeinwesen eine Grenzregulierung vorzuschlagen.
 4
 
-Nur der Nachführungsgeometer darf die Nachführungsarbeiten in seinem
-Nachführungsgebiet ausführen.
+Nur der Nachführungsgeometer darf die Nachführungsarbeiten in
+seinem Nachführungsgebiet ausführen.
+5
+
+213.11
 Art. 16
 
 Vermessungsfixpunkte
 
-Voraussehbare Beschädigungen oder Entfernungen von Fixpunktzeichen
-sind dem Nachführungsgeometer zu melden; bei ihm sind auch Gesuche um
-Versetzung einzureichen.
+1
+
+Voraussehbare
+Beschädigungen
+oder
+Entfernungen
+von
+Fixpunktzeichen sind dem Nachführungsgeometer zu melden; bei ihm
+sind auch Gesuche um Versetzung einzureichen.
 Art. 17
 
 Behebung von Fehlern
@@ -266,20 +362,21 @@ Behebung von Fehlern
 Der Nachführungsgeometer hat Fehler in der amtlichen Vermessung zu
 beheben.
 2
+
 Bei Fehlern im Grenzverlauf erstellt er einen Berichtigungsplan und lässt
 ihn von den Grundeigentümern unterzeichnen. Wird die Unterschrift
-verweigert, so kann ein richterliches Urteil im Sinne von Art. 975 Abs. 1 oder
-976 Abs. 3 des Schweizerischen Zivilgesetzbuches5 erwirkt werden.
-
-B. Periodische Nachführung (Art. 24 VAV)
+verweigert, so kann ein richterliches Urteil im Sinne von Art. 975 Abs. 1
+oder 976 Abs. 3 des Schweizerischen Zivilgesetzbuches7) erwirkt werden.
+5.2. Periodische Nachführung (Art. 24 VAV)
 Art. 18
 
 Zuständigkeit
 
+1
+
 Der Regierungsrat bestimmt nach Absprache mit den Gemeinden den
 Zeitpunkt und das Gebiet der periodischen Nachführung.
-
-VI. Auflage- und Einspracheverfahren
+6. Auflage- und Einspracheverfahren
 Art. 19
 
 Auflage (Art. 28 VAV)
@@ -288,78 +385,90 @@ a. Öffentliche Auflage
 1
 
 Nach Abschluss einer Vermessungsarbeit, bei der eine Vielzahl von
-Grundeigentümern in ihren Rechten berührt sind, legt der Gemeinderat den
-Plan für das Grundbuch und die weiteren zum Zwecke der Grundbuchführung erstellten Auszüge aus dem Grunddatensatz während 30 Tagen
-öffentlich auf.
+Grundeigentümern in ihren Rechten berührt sind, legt der Gemeinderat
+den Plan für das Grundbuch und die weiteren zum Zwecke der
+Grundbuchführung erstellten Auszüge aus dem Grunddatensatz während
+30 Tagen öffentlich auf.
 2
 
 Beginn, Ort und Dauer der Auflage sind im Amtsblatt zu veröffentlichen.
 
 3
+
 Sind nur einzelne Grundeigentümer in ihren Rechten berührt, so können
 die Bekanntgabe im Amtsblatt sowie die öffentliche Auflage durch eine
 schriftliche Mitteilung mit Hinweis auf das Einsichtsrecht und die
 Einsprachemöglichkeit ersetzt werden.
 
-Vollziehungsverordnung über die amtliche Vermessung
+7
 
-Art. 20
+6
+
+SR 210
 
 213.11
+Art. 20 *
 
 b. Persönliche Zustellung
 
 1
 
-Den in ihren Rechten berührten Grundeigentümern werden vom
-Gemeinderat rechtzeitig mit eingeschriebenem Brief zugestellt:
-a. eine Kopie des Flächenverzeichnisses,
-b. der Hinweis auf die Planauflage,
-c. eine Rechtsmittelbelehrung, verbunden mit dem Hinweis, dass die
-Vermessung in Rechtskraft erwachse, wenn dagegen während der
-Auflagefrist nicht Einsprache erhoben wird.
+Die in ihren Rechten berührten Grundeigentümer, deren Adresse in der
+Schweiz bekannt ist, werden vom Gemeinderat schriftlich über die
+Auflage und die ihnen zustehenden Rechtsmittel informiert.
 2
-Dem Grundeigentümer ist auf Verlangen eine Ausschnittkopie des Plans
-über einzelne seiner Liegenschaften oder flächenmässig ausgeschiedener
-selbständiger und dauernder Rechte zuzustellen.
-3
 
-Grundeigentümer mit Wohnsitz oder Sitz im Ausland haben beim
-Grundbuchamt eine Vertretung in der Schweiz zu bezeichnen. Wenn die
-Vertretung nicht bestimmt ist, gilt die öffentliche Auflage als Zustellung.
+Dem Grundeigentümer ist auf Verlangen eine Ausschnittkopie des Plans
+für das Grundbuch zuzustellen.
 Art. 21
 
 Einsprache
 
 1
 
-Einsprachen gegen die Vermessung und gegen die Flurnamensbezeichnung sind während der Auflagefrist schriftlich und begründet beim
-Gemeinderat einzureichen.
+Einsprachen
+gegen
+die
+Vermessung
+und
+gegen
+die
+Flurnamensbezeichnung sind während der Auflagefrist schriftlich und
+begründet beim Gemeinderat einzureichen.
 2
 
-Über Einsprachen gegen Flurnamen entscheidet die Nomenklaturkommission; über die übrigen Einsprachen der Gemeinderat.
+Über
+Einsprachen
+gegen
+Flurnamen
+entscheidet
+die
+Nomenklaturkommission; über die übrigen Einsprachen der Gemeinderat.
 Art. 22
 
 Genehmigung und Anerkennung (Art. 29 und 30 VAV)
 
-Gestützt auf den Verifikationsbericht der kantonalen Vermessungsaufsicht
-und auf den Bericht des Gemeinderates über die Planauflage genehmigt der
-Regierungsrat das Vermessungswerk.
+1
 
-VII. Erhaltung und Unterhalt
-A. Aufbewahrung
+Gestützt
+auf
+den
+Verifikationsbericht
+der
+kantonalen
+Vermessungsaufsicht und auf den Bericht des Gemeinderates über die
+Planauflage genehmigt der Regierungsrat das Vermessungswerk.
+7. Erhaltung und Unterhalt
+7.1. Aufbewahrung
 Art. 23
 
 Aufbewahrungsstelle
 
-Die Daten und Akten der amtlichen Vermessung
+1
+
+Die Daten und Akten der amtlichen Vermessung werden vom
 Nachführungsgeometer aufbewahrt und gesichert.
-
-werden
-
-vom
-
-B. Vermarkung
+7.2. Vermarkung
 Art. 24
 
 Meldepflicht und Wiederherstellung
@@ -371,21 +480,17 @@ Beschädigungen, Versetzungen oder das Entfernen von Grenzzeichen
 melden. Der Nachführungsgeometer stellt das Grenzzeichen wieder her.
 2
 
-Nicht gemeldete Mängel sind bei der Ausführung der Mutationsaufträge zu
-beheben.
-C. Vermessung
-Art. 25
-
-Übersichtsplan
-
-Der Nachführungsgeometer sorgt im Rahmen von Art. 55 Abs. 2 VAV für die
-Erhaltung und Nachführung des Übersichtsplans.
-
-Vollziehungsverordnung über die amtliche Vermessung
-
-Art. 26
+Nicht gemeldete Mängel sind bei der Ausführung der Mutationsaufträge
+zu beheben.
+7
 
 213.11
+7.3. Vermessung
+Art. 25 *
+
+…
+
+Art. 26
 
 Bestandteile der amtlichen Vermessung (Art. 31 VAV)
 
@@ -395,68 +500,85 @@ Der Nachführungsgeometer ist für die Erhaltung der Bestandteile der
 amtlichen Vermessung verantwortlich.
 2
 
-Er führt die Unterhaltsarbeiten im Rahmen des Nachführungsvertrags aus.
-
+Er führt die Unterhaltsarbeiten im Rahmen des Nachführungsvertrags
+aus.
 Art. 27
 
 Datenverwaltung und Datensicherheit
 
-Das zuständige Departement erlässt Weisungen über die Datenverwaltung
-und Datensicherheit.
+1
+
+Das zuständige Departement erlässt
+Datenverwaltung und Datensicherheit.
 Art. 28
+
+Weisungen
+
+über
+
+die
 
 Versicherungsverträge
 
+1
+
 Der Kanton versichert die Bestandteile der amtlichen Vermessung durch
 Abschluss von Versicherungsverträgen.
-
-VIII. Benützung der Daten der amtlichen Vermessung
+8. Benützung der Daten der amtlichen Vermessung
 Art. 29
 
 Einsicht und Abgabe (Art. 34 VAV)
 
-Originalakten dürfen nicht herausgegeben werden. Ausnahmen bewilligt das
-zuständige Departement.
+1
+
+Originalakten dürfen nicht herausgegeben werden. Ausnahmen bewilligt
+das zuständige Departement.
 Art. 30
 
 Abgabe von Auszügen und Auswertungen
 (Art. 34 Abs. 3 VAV)
 
 1
-Das zuständige Departement bezeichnet die Amtsstellen, die Auszüge und
-Auswertungen (Daten und Pläne) aus dem Vermessungswerk erstellen und
-abgeben.
+
+Das zuständige Departement bezeichnet die Amtsstellen, die Auszüge
+und Auswertungen (Daten und Pläne) aus dem Vermessungswerk
+erstellen und abgeben.
 2
 
-Der Regierungsrat kann das Recht zur Datenverwaltung, -abgabe und -benützung an Dritte übertragen. Er regelt die Einzelheiten durch Vertrag.
+Der Regierungsrat kann das Recht zur Datenverwaltung, -abgabe und
+-benützung an Dritte übertragen. Er regelt die Einzelheiten durch Vertrag.
+
+8
+
+213.11
 Art. 31
 
 Direkter Zugriff (Art. 36 VAV)
 
-Das zuständige Departement regelt mit Verfügung den direkten Zugriff mit
-Informatikmitteln auf die Daten der amtlichen Vermessung.
+1
+
+Das zuständige Departement regelt mit Verfügung den direkten Zugriff
+mit Informatikmitteln auf die Daten der amtlichen Vermessung.
 Art. 32
 
-Gebühren (Art. 38 VAV)
+Gebühren *
+
+1
 
 Der Regierungsrat erlässt nach Anhörung der Gemeinden eine
 Gebührenordnung für die Abgabe von Daten und Auswertungen der
 amtlichen Vermessung sowie für den direkten Zugriff auf diese.
-
-IX. Gewerbliche Nutzung (Art. 39 VAV)
+9. Gewerbliche Nutzung (Art. 39 VAV)
 Art. 33
 
 Bewilligungsbehörde
 
+1
+
 Bewilligungsbehörde im Sinne der Verordnung über die gewerbliche
-Nutzung der Daten der amtlichen Vermessung6 ist das zuständige
+Nutzung der Daten der amtlichen Vermessung 8) ist das zuständige
 Departement.
-
-Vollziehungsverordnung über die amtliche Vermessung
-
-213.11
-
-X. Vergebung von Arbeiten (Art. 45 VAV)
+10. Vergebung von Arbeiten (Art. 45 VAV)
 Art. 34
 
 Arbeitsvergabe
@@ -466,32 +588,37 @@ Arbeitsvergabe
 Die Vergebung von Arbeiten der amtlichen Vermessung erfolgt nach den
 kantonalen Submissionsvorschriften.
 2
-Bis zum Erlass kantonaler Vorschriften gelten sinngemäss
-Bestimmungen der eidgenössischen Submissionsverordnung7.
 
-die
-
-XI. Kosten (Art. 49 VAV)
-A. Erneuerung und Erhaltung (provisorische Numerisierung)
+Bis zum Erlass kantonaler Vorschriften gelten sinngemäss die
+Bestimmungen der eidgenössischen Submissionsverordnung 9).
+11. Kosten (Art. 49 VAV)
+11.1. Erneuerung und Erhaltung (provisorische Numerisierung)
 Art. 35
 
-Kostentragung 8
+Kostentragung *
 
 1
 
-Die nach Abzug der Beiträge des Bundes, der Dauerbenützer und allfälliger
-Dritter verbleibenden Kosten werden vom Kanton getragen.9
+Die nach Abzug der Beiträge des Bundes, der Dauerbenützer und
+allfälliger Dritter verbleibenden Kosten werden vom Kanton getragen. *
 2
 
-...10
+8
+9
 
+…*
+SR 510.622; AS 1994, 85
+SR 172.056.11
+9
+
+213.11
 3
 
 Das zuständige Departement kontrolliert Teilzahlungsgesuche und die
 Schlussabrechnung der Unternehmer und veranlasst auf deren Verlangen
 die Auszahlung von Teilzahlungen und der Schlusszahlung durch die
 Staatskasse im Rahmen der im Staatsvoranschlag enthaltenen Kredite.
-B. Laufende Nachführung
+11.2. Laufende Nachführung
 Art. 36
 
 Grundsatz
@@ -499,7 +626,7 @@ Grundsatz
 1
 
 Die einzelnen Arbeiten der Nachführung werden nach einer vom
-Regierungsrat genehmigten Honorarordnung berechnet.
+Regierungsrat genehmigten Honorarordnung berechnet. 10)
 2
 
 Die Kosten der Nachführung der amtlichen Vermessung trägt der
@@ -512,16 +639,21 @@ Art. 37
 
 Rechnung
 
+1
+
 Der Nachführungsgeometer stellt Rechnung. Er besorgt das Inkasso der
 Kosten, die zu Lasten des Grundeigentümers gehen.
-Art. 3811
+Art. 38 *
 
 Vermessungsfixpunkte
 
-Die nach Abzug der Bundesbeiträge verbleibenden Kosten für Errichtung,
-Unterhalt und Nachführung der Vermessungsfixpunkte der Kategorien 2
-(Signale) und 3 (Polygonpunkte) trägt der Kanton. Vorbehalten bleibt der
-Rückgriff des Gemeinwesens auf den Schadenverursacher.
+1
+
+Die nach Abzug der Bundesbeiträge verbleibenden Kosten für
+Errichtung, Unterhalt und Nachführung der Vermessungsfixpunkte der
+Kategorien 2 (Signale) und 3 (Polygonpunkte) trägt der Kanton.
+Vorbehalten bleibt der Rückgriff des Gemeinwesens auf den
+Schadenverursacher.
 Art. 39
 
 Vermarkung
@@ -529,122 +661,416 @@ a. Grenzzeichen
 
 1
 
-Die Kosten für Unterhalt und Wiederherstellung der Grenzzeichen tragen
-die Grundeigentümer. Vorbehalten bleibt der Rückgriff des Grundeigentümers auf den Schadenverursacher.
+Die Kosten für Unterhalt und Wiederherstellung der Grenzzeichen
+tragen die Grundeigentümer. Vorbehalten bleibt der Rückgriff des
+Grundeigentümers auf den Schadenverursacher.
+10
+
+10
+
+Der Regierungsrat hat mit Beschluss vom 11. April 2000 die Honorarordnung 33
+(HO33) der Konferenz der kantonalen Vermessungsämter und der Vereinigung
+Ingenieur-Geometer Schweiz (IGS) vom 1. Januar 1995 für die Nachführung der
+amtlichen Vermessung genehmigt. Der Anwendungsfaktor der HO33 wird jährlich
+von der paritätischen Kommission Preisbasis der Konferenz der kantonalen
+Vermessungsämter und der IGS angepasst. Die HO33 kann beim
+Volkswirtschaftsamt eingesehen werden.
+
+213.11
 2
 
 Für die Kosten der Vermarkung neuer Grenzen haben die
 Grundeigentümer aufzukommen, welche die Grenzziehung verursacht
 haben.
-
-Vollziehungsverordnung über die amtliche Vermessung
-
 Art. 40
-
-213.11
 
 b. Hoheitszeichen
 
-Der Unterhalt und das Anbringen besonderer Kantons- und Gemeindegrenzzeichen geht zu Lasten der beteiligten Kantone beziehungsweise der
-Gemeinden.
-C. Periodische Nachführung
-Art. 4112
+1
+
+Der Unterhalt und das Anbringen besonderer Kantons- und
+Gemeindegrenzzeichen geht zu Lasten der beteiligten Kantone
+beziehungsweise der Gemeinden.
+11.3. Periodische Nachführung
+Art. 41 *
 
 Kostentragung
+
+1
 
 Die nach Abzug des Bundesbeitrags und allfälliger Beiträge Dritter
 verbleibenden Kosten der periodischen Nachführung trägt der Kanton.
-D. Leitung, Verifikation und Abrechnung
-Art. 4213
+11.4. Leitung, Verifikation und Abrechnung
+Art. 42 *
 
 Kostentragung
 
-Die Kosten für die Leitung, Verifikation und Abrechnung trägt der Kanton.
+1
 
-XII. Rechtschutz
+Die Kosten für die Leitung, Verifikation und Abrechnung trägt der
+Kanton.
+11a Geografische Namen *
+Art. 42a *
+
+Geografische Namen der amtlichen Vermessung
+
+1
+
+Die Nomenklaturkommission:
+a.
+bezeichnet nach Anhörung der Einwohnergemeinde die in die
+amtliche Vermessung aufzunehmenden geografischen Namen der
+amtlichen Vermessung und legt deren Schreibweise sowie deren
+räumlichen und sachlichen Geltungsbereich fest;
+b.
+führt das Obwaldner Namensverzeichnis weiter und macht dieses
+öffentlich zugänglich;
+c.
+sorgt für eine Harmonisierung der Strassennamen;
+d.
+erhebt für ihre Tätigkeit Gebühren; Behörden und Amtsstellen sind
+von der Gebührenpflicht befreit.
+2
+
+Die geografischen Namen der amtlichen Vermessung sind im amtlichen
+Verkehr anzuwenden.
+11
+
+213.11
+Art. 42b *
+
+Ortschaften und Strassen
+
+1
+
+Der Einwohnergemeinderat ist zuständig für die Festlegung und
+Bezeichnung von Ortschaften und bezeichnet nach Anhörung der
+Nomenklaturkommission die Strassen.
+12. Rechtschutz
 Art. 43
 
 Beschwerden
 
 1
 
-Gegen die Amtsführung des Nachführungsgeometers kann
+Gegen die Amtsführung des Nachführungsgeometers kann beim
 zuständigen Departement Aufsichtsbeschwerde erhoben werden.
-
-beim
-
 2
 
 Gegen Verfügungen und Entscheide des Gemeinderates, der
 Nomenklaturkommission und des zuständigen Departementes kann innert
 20 Tagen seit Eröffnung schriftlich und begründet beim Regierungsrat
 Beschwerde erhoben werden.
+3
 
-XIII. Schlussbestimmungen
+Der Regierungsrat hat volle Überprüfungsbefugnis. *
+
+13. Schlussbestimmungen
 Art. 44
 
 Aufhebung bisherigen Rechts
 
-Mit dem Inkrafttreten dieser Vollziehungsverordnung werden aufgehoben:
-a. die Verordnung über die Vermarkung und Grundbuchvermessung vom
-28. Januar 193614;
-b. das Reglement über die Nachführung der Grundbuchvermessungen vom
-5. Dezember 195915;
-c. Art. 1 der Ausführungsbestimmungen über die Erhebung und Schreibweise der Lokalnamen vom 5. Juli 198316.
+1
+
+Mit dem Inkrafttreten dieser Vollziehungsverordnung werden
+aufgehoben:
+a.
+die Verordnung über die Vermarkung und Grundbuchvermessung
+vom 28. Januar 193611);
+b.
+das Reglement über die Nachführung der Grundbuchvermessungen
+vom 5. Dezember 195912);
+c.
+Art. 1 der Ausführungsbestimmungen über die Erhebung und
+Schreibweise der Lokalnamen vom 5. Juli 198313).
+
+11
+12
+13
+
+12
+
+OGS 1943, 40
+OGS 1962, 32
+OGS 1983, 99
+
+213.11
+Art. 44a *
+
+Übergangsbestimmung
+
+1
+
+Bestehende öffentlich-rechtliche Verträge mit Personen, welche im
+Geometerregister eingetragen sein müssen, gelten weiterhin, sofern die
+Eintragung im Geometerregister innert der Frist von Art. 41 Abs. 4 der
+Verordnung vom 21. Mai 2008 über die Ingenieur-Geometerinnen und
+Ingenieur-Geometer14) erfolgt. Andernfalls sind die öffentlich-rechtlichen
+Verträge zum nächstmöglichen Termin zu beenden.
 Art. 45
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Vollziehungsverordnung in Kraft
-tritt.17 Sie unterliegt dem fakultativen Referendum.
-
 1
 
-2
-3
+Der Regierungsrat bestimmt, wann diese Vollziehungsverordnung in
+Kraft tritt.15) Sie unterliegt dem fakultativen Referendum.
 
-LB XXIII, 362; geändert durch das Gesetz über die Aufgabenteilung zwischen Kanton
-und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
-(ABl 2001, Anhang: Abstimmungsvorlage vom 2. Dezember 2001, S. 48), und das
-Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der
-Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit
-1. Januar 2008 (ABl 2007, 1114)
-SR 211.432.2
-GDB 101
+Informationen zum Erlass
+Ursprüngliche Fundstelle: OGS 1995, 71
+geändert durch
+- das Gesetz über die Aufgabenteilung zwischen Kanton und Gemeinden
+(Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002
+(OGS 2001, 83),
+- das Gesetz über die Umsetzung der Neuverteilung des
+Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen
+(NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38),
+- das Geoinformationsgesetz vom 1. Juli 2011, in Kraft seit 1. September
+2011 (OGS 2011, 36 Anhang Ziff. II.1., OGS 2011, 46)
 
-Vollziehungsverordnung über die amtliche Vermessung
-
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
 14
 15
-16
-17
+
+SR 211.432.261
+Vom Regierungsrat rückwirkend auf 1. Januar 1995 in Kraft gesetzt
+13
 
 213.11
 
-Technische Verordnung über die amtliche Vermessung des Eidgenössischen Justizund Polizeidepartementes
-SR 210
-SR 510.622; AS 1994, 85
-SR 172.056.11
-Geändert durch Art. 18 Bst. a des Gesetzes über die Aufgabenteilung zwischen
-Kanton und Gemeinden (Finanzpaket) vom 20. September 2001
-Geändert durch Art. 18 Bst. b des Gesetzes über die Aufgabenteilung zwischen
-Kanton und Gemeinden (Finanzpaket) vom 20. September 2001
-Aufgehoben durch Art. 18 Bst. b des Gesetzes über die Aufgabenteilung zwischen
-Kanton und Gemeinden (Finanzpaket) vom 20. September 2001
-Fassung gemäss Gesetz über die Umsetzung der NFA (Ziff. IV. 1.a.)
-Fassung gemäss Gesetz über die Umsetzung der NFA (Ziff. IV. 1.b.)
-Fassung gemäss Gesetz über die Umsetzung der NFA (Ziff. IV. 1.c.)
-LB VII, 203
-LB X, 123
-LB XVIII, 229
-Vom Regierungsrat rückwirkend auf 1. Januar 1995 in Kraft gesetzt
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+Fundstelle
+
+27.04.1995
+20.09.2001
+20.09.2001
+20.09.2001
+29.06.2007
+29.06.2007
+29.06.2007
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+
+01.01.1995
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2008
+01.01.2008
+01.01.2008
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+
+Erlass
+Art. 35
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 38
+Art. 41
+Art. 42
+Ingress
+Art. 1
+Art. 4 Abs. 2
+Art. 6 Abs. 1
+Art. 7
+Art. 20
+Art. 25
+Art. 32
+Titel 11a
+Art. 42a
+Art. 42b
+Art. 43 Abs. 3
+Art. 44a
+
+Erstfassung
+Titel geändert
+geändert
+aufgehoben
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+totalrevidiert
+aufgehoben
+geändert
+totalrevidiert
+totalrevidiert
+aufgehoben
+Titel geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+OGS 1995, 71
+OGS 2001, 83
+OGS 2001, 83
+OGS 2001, 83
+OGS 2007, 38
+OGS 2007, 38
+OGS 2007, 38
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+
+14
+
+213.11
+
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
+Erlass
+Ingress
+Art. 1
+Art. 4 Abs. 2
+Art. 6 Abs. 1
+Art. 7
+Art. 20
+Art. 25
+Art. 32
+Art. 35
+Art. 35 Abs. 1
+Art. 35 Abs. 2
+Art. 38
+Art. 41
+Art. 42
+Titel 11a
+Art. 42a
+Art. 42b
+Art. 43 Abs. 3
+Art. 44a
+
+27.04.1995
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+20.09.2001
+20.09.2001
+20.09.2001
+29.06.2007
+29.06.2007
+29.06.2007
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+01.07.2011
+
+01.01.1995
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.01.2002
+01.01.2002
+01.01.2002
+01.01.2008
+01.01.2008
+01.01.2008
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+01.09.2011
+
+Erstfassung
+geändert
+totalrevidiert
+aufgehoben
+geändert
+totalrevidiert
+totalrevidiert
+aufgehoben
+Titel geändert
+Titel geändert
+geändert
+aufgehoben
+totalrevidiert
+totalrevidiert
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+OGS 1995, 71
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+OGS 2001, 83
+OGS 2001, 83
+OGS 2001, 83
+OGS 2007, 38
+OGS 2007, 38
+OGS 2007, 38
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+OGS 2011, 36
+
+15
