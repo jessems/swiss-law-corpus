@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "922.111"
 title: "Jagdverordnung"
 lang: "de"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/100492/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/100495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19601"
 format: "pdf"
 ---
@@ -172,6 +172,11 @@ Schutz Milch tragender Muttertiere, Fehlabschüsse
 2 Wird eine Milch tragende Gämsgeiss oder Hirschkuh trotz sorgfältigem Ansprechen nicht erkannt und erlegt, muss die Erlegerin
 
 Abschusskontrolle eintragen und die in Anhang 2 festgelegte Gebühr entrichten.
+
+3 Gestützt auf die Ziele und Massnahmen der Jagdplanung und nach Anhörung der KJW kann die Volkswirtschaftsdirektion jewe
+
+einzelne, untragbar hohe Bestände aufweisende Wildräume die Erlegung Milch tragender Rothirschkühe gestatten, aber nur mit d
+zusammen mit dem Kalb erlegt und beide Tiere gleichzeitig zur Kontrolle vorgewiesen werden. [Eingefügt am 13. 4. 2011]
 Art. 12
 Verstösse gegen die Weidgerechtigkeit
 Gegen die Weidgerechtigkeit verstösst, wer
@@ -251,7 +256,6 @@ Ausnahmen
 
 benachrichtigen.
 Art. 16a [Eingefügt am 9. 4. 2008]
-
 Beschränkungen der Baujagd
 1 Die Jagd mit Hunden in natürlichen Bodenbauen der Wildtiere (Baujagd) ist nur mit folgenden Beschränkungen gestattet:
 
@@ -366,6 +370,16 @@ vom Fahrzeug aus
 1 Vom Fahrzeuginnern aus darf nicht geschossen werden.
 2 Die Schussabgabe von Booten aus ist gestattet, wenn der Motor abmontiert worden ist.
 
+3.6 Elektronische Datenerfassung [Eingefügt am 13. 4. 2011]
+Art. 22a [Eingefügt am 13. 4. 2011]
+
+1 Das Jagdinspektorat führt zur elektronischen Unterstützung der Kontrolle der Jagdausübung, namentlich zwecks Verwaltung de
+
+der gestützt auf die Jagdgesetzgebung verhängten Strafen und Massnahmen, eine elektronische Datenbank ohne Schnittstellen z
+
+2 Anderen Amtsstellen oder Dritten dürfen keine Abrufverfahren für die Datenbank nach Absatz 1 zur Verfügung gestellt werden.
+3 Innerhalb des Jagdinspektorates sind die Zugriffsmöglichkeiten personengenau festzulegen.
+
 4. Fallwild
 Art. 23
 1 Als Fallwild gelten alle toten, kranken und verletzten Wildtiere oder Teile davon sowie verlassene oder verwaiste Jungtiere.
@@ -387,7 +401,7 @@ und Vermögensanlage
 
 1 Die Stelle, die vom LANAT [Fassung vom 22. 10. 2003] mit der Verwaltung der Hegekasse beauftragt wird, errichtet für den Zahl
 
-Bankinstitut ihrer Wahl ein Konto mit dem Namen "Hegekasse des Kantons Bern".
+Bankinstitut ihrer Wahl ein Konto mit dem Namen 'Hegekasse des Kantons Bern'.
 
 2 Sie legt das Vermögen so an, dass Sicherheit, marktkonformer Ertrag, eine angemessene Verteilung der Risiken und die Liquid
 
@@ -400,6 +414,7 @@ Hegezuschlags und des Kassenvermögens
 
 Die Volkswirtschaftsdirektion legt die Höhe des Hegezuschlags nach Anhörung der beauftragten Stelle so fest, dass das Vermög
 Geschäftsjahrs mindestens 100'000 und höchstens 500'000 Franken beträgt.
+
 Art. 26
 Beitragsberechtigte Massnahmen,
 Empfängerinnen und Empfänger
@@ -575,6 +590,7 @@ Altrechtliche
 Jagdprüfungen
 
 Jägerinnen und Jäger, welche bereits vor dem Inkrafttreten dieser Vorschriften ein bernisches Jagdpatent besessen haben, dürfe
+
 Bern die Jagd ausüben.
 Art. 38
 Änderung
@@ -584,7 +600,6 @@ Folgende Erlasse werden geändert:
 1. Verordnung vom 22. November 1995 über die Verhütung und Entschädigung von Wildschäden (Wildschadenverordnung, WS
 2. Naturschutzverordnung vom 10. November 1993 (NSchV) [BSG 426.111]:
 Art. 39
-
 Aufhebung
 von Erlassen
 Folgende Erlasse werden aufgehoben:
@@ -604,6 +619,7 @@ zu Artikel 10
 
 Anhang 2
 zu Artikel 11 und 31
+
 Abschussgebühren für Fehlabschüsse
 
 Fehlabschüsse werden auf das persönliche Abschusskontingent angerechnet und auf Grund des bei der Kontrolle ermittelten Kör
@@ -654,11 +670,11 @@ Milch tragende Gämsgeiss
 
 50
 
-b [Fassung vom 28. 6. 2006]
+b [Fassung vom 13. 4. 2011]
 
 Milch tragende Rothirschkuh
 
-150
+400
 
 Zusätzlich für jedes volle Kg Körpergewicht
 
@@ -825,3 +841,6 @@ BAG 06–79, in Kraft am 1. 9. 2006
 BAG 08–43, in Kraft am 1. 6. 2008
 16.9.2009 V
 BAG 09–104, in Kraft am 1. 12. 2009
+13.4.2011 V
+
+BAG 11–46, in Kraft am 1. 9. 2011
