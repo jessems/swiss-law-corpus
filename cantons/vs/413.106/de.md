@@ -1,10 +1,10 @@
 ---
 jurisdiction: "VS"
 number: "413.106"
-title: "Reglement der Handelsmittelschulen des Kantons Wallis"
+title: "Reglement über die Handelsmittelschulen (Vollzeit)"
 lang: "de"
-version: "1991-08-01"
-source: "https://www.lexfind.ch/tolv/93680/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/93681/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18620"
 format: "pdf"
 ---
@@ -13,355 +13,492 @@ format: "pdf"
 -1-
 
 Reglement
-der Handelsmittelschulen des Kantons Wallis
-vom 20. Mai 1992
-
+über die Handelsmittelschulen (Vollzeit)
+vom 24. Juni 2011
 Der Staatsrat des Kantons Wallis
-eingesehen die Artikel 46, 47 und 48 des Bundesgesetzes über die Berufsbildung (BBG) vom 19. April 1978;
-eingesehen die Artikel 7, 61 und 70 bis 73 des kantonalen Gesetzes vom
-4. Juli 1962 über das öffentliche Unterrichtswesen;
-auf Antrag des Erziehungsdepartementes,
+eingesehen das Gesetz vom 4. Juli 1962 über das öffentliche
+Unterrichtswesen;
+eingesehen das Bundesgesetz über die Berufsbildung (BBG) vom 13.
+Dezember 2002;
+eingesehen die Bundesverordnung über die Berufsbildung (BBV) vom 19.
+November 2003;
+eingesehen die Verordnung über die eidgenössische Berufsmaturität (BMV)
+vom 24. Juni 2009;
+eingesehen das Einführungsgesetz zum Bundesgesetz über die Berufsbildung
+(EGBBG) vom 13. Juni 2008;
+eingesehen die Verordnung über das Einführungsgesetz zum Bundesgesetz
+über die Berufsbildung (VEGGB) vom 9. Februar 2011;
+eingesehen das Gesetz über die Orientierungsschule vom 10. September 2009;
+eingesehen die Richtlinien des BBT vom 26. November 2009 für die
+Organisation der beruflichen Grundbildung und des Qualifikationsverfahrens
+an Handelsmittelschulen;
+auf Antrag des Departements für Erziehung, Kultur und Sport (nachfolgend
+Departement),
 beschliesst:
 
-1. Kapitel: Allgemeine Bestimmungen
+1. Abschnitt:
+
+Allgemeine Bestimmungen
+
 Art. 1
 Geltungsbereich
 1
-Dieses Reglement umfasst die Aufnahme- und Promotionsbestimmungen der
-Handelsmittelschulen des Kantons Wallis (nachfolgend: HMS).
+Das
+vorliegende
+Reglement
+definiert
+die
+Aufgaben
+der
+Vollzeit-Handelsmittelschulen des Kantons Wallis sowie die Zulassungs- und
+Promotionsbestimmungen.
 2
-Es wird ebenfalls bei den Handelsklassen für Sportler und Künstler angewendet.
-3
-Es enthält die Bedingungen für die Organisation und den Ablauf der Abschlussprüfungen.
+Es enthält die Bestimmungen für die Organisation und den Ablauf der
+Abschlussprüfungen für das eidgenössische Fähigkeitszeugnis „Gelernter
+Kaufmann / Gelernte Kauffrau“ (EFZ) und den kaufmännischer
+Berufsmaturitätsausweis.
 Art. 2
 Definition
-Die HMS bildet eine Abteilung der Mittelschulen.
+Die Handelsmittelschulen sind berufsbildende Schulen der Sekundarstufe II,
+die:
+a) eine vertiefte allgemeine und berufliche Ausbildung vermitteln;
+b) die Entwicklung der Persönlichkeit fördern, indem die sozialen und
+persönlichen Kompetenzen gestärkt werden;
+c) basierend auf dem Reglement über die Ausbildung und die
+Lehrabschlussprüfung
+«Kauffrau/Kaufmann»
+eine
+berufliche
+
+413.106
+-2Grundbildung (EFZ) vermitteln;
+d) im Rahmen des Modells 3+1 (drei Jahre Vollzeit-Schule und ein Jahr
+Berufspraktikum) eine kaufmännische Berufsmaturität (KMB) anbieten;
+e) auf Bildungsgänge der höheren Berufsbildung, die höheren Fachschulen
+(HF) und die Fachhochschulen (FH) vorbereiten.
 Art. 3
-Ziel der Handelsmittelschule
-1
-Sie hat zum Ziel, ihren Schülern eine gute Allgemeinbildung und gründliche
-Berufskenntnisse zu vermitteln.
-2
-Der Unterricht, der auf das Handelsdiplom vorbereitet, entspricht den Richtlinien vom 22. Dezember 1983 über die Voraussetzungen für die Anerkennung der Abschlussprüfung an schweizerischen Handelsmittelschulen und
-dem vom Bundesamt für Industrie, Gewerbe und Arbeit (nachfolgend: BIGA)
-herausgegebenen Rahmenlehrplan vom 9. April 1991 für schweizerischen
-Handelsmittelschulen.
+Ausgestellte Abschlüsse
+Die Handelsmittelschulen stellen ein EFZ Kauffrau/Kaufmann und einen
+kaufmännischen Berufsmaturitätsausweis aus, die den diesbezüglichen
+eidgenössischen Bestimmungen entsprechen.
 Art. 4
-Organisation und Schuldauer
+Anerkannte Schulen
 1
-Die HMS umfasst drei Jahreskurse, die auf das neunte Schuljahr folgen. Die
-Schuldauer für die Handelsklassen für Sportler und Künstler beträgt vier Jahre. Die Ausführungsbestimmungen für diese Klassen werden vom Erziehungsdepartement (nachfolgend: Departement) festgelegt.
-
-413.106
--22
-
-Am Ende des ersten Schuljahres müssen die Schülerinnen und Schüler
-(nachfolgend: Schüler) unter zwei Wahlfachangeboten wählen:
-a) Mat hematik oder Bürokommunikation;
-b) Ein anderes Fach aus dem Wahlfachangebot der Schule.
-Art. 5
-Aushändigung des Diploms
-1
-Am Ende des dritten Jahres legen die Schüler, die regelmässig den Unterricht
-einer offiziellen Handelsmittelschule besucht haben, die Prüfungen zur Erlangung des Handelsdiploms ab.
+Der Staat Wallis erteilt folgenden Einrichtungen eine Bewilligung, diesen
+Ausbildungsgang anzubieten:
+a) Handels- und Fachmittelschule Sankt Ursula (HFMS) in Brig-Glis;
+b) Sportmittelschule hsk+m des Kollegium Spiritus Sanctus in Brig-Glis;
+c) Ecole de commerce et de culture générale (ECCG) in Siders;
+d) Ecole de commerce et de culture générale (ECCG) in Sitten;
+e) Ecole de commerce et de culture générale (ECCG) in Martinach;
+f) Ecole de commerce et de culture générale (ECCG) in Monthey.
 2
-Das Diplom einer Handelsmittelschule, deren Abschlussprüfungen vom zuständigen Bundesamt (BIGA) im Sinne von Artikel 47, Absatz 1, des Bundesgesetzes über die Berufsbildung (BBG) vom 19. April 1978 anerkannt sind,
-berechtigt den Inhaber, sich als gelernten Berufsangehörigen zu bezeichnen.
-Dieser wird zu den Berufsprüfungen und höheren Fachprüfungen sowie zu
-den einschlägigen höheren Fachschulen zugelassen.
-
-2. Kapitel: Aufnahme, Beförderung und Übertritt
-Art. 6
-Aufnahme
-Am Ende der dritten oder vierten Orientierungsschulklasse kann der Schüler
-in die HMS nach den Bestimmungen von Artikel 22 des Gesetzes vom
-13. Mai 1987 über die Orientierungsschulen sowie die Weisungen des Erziehungsdepartementes aufgenommen werden.
-Art. 7
-Sonderfälle für die Aufnahme
-Schüler aus privaten oder ausserkantonalen Schulen werden aufgenommen
-aufgrund der Ergebnisse einer allgemeinen Prüfung, die unter der Kontrolle
-des Inspektors in der betreffenden Schule durchgeführt wird.
-Art. 8
-Beförderung
-1
-Ein Schüler hat die Klasse nur dann bestanden, wenn er:
-1. im Minimum die Punktzahl aus der Anzahl Fächer multipliziert mit vier
-sowie;
-2. im Minimum 20 Punkte aus den folgenden fünf Fächern erreicht hat:
-Muttersprache, erste Fremdsprache (Französisch), zweite Fremdsprache
-(Englisch), betriebliches Rechnungswesen, Mathematik (im 1. Schuljahr),
-Mathematik (1. Wahl im zweiten und dritten Schuljahr) oder Bürokommunikation (2. Wahl im zweiten und dritten Schuljahr).
-2
-Ein Schüler hat aber trotzdem nicht bestanden, wenn er in irgendeinem Fach
-die Note 1 (1 bis 1,4) oder in zwei Fächern die Note 2 (1,5 bis 2,4) oder in
-einem Fach die Note 2 und in zwei Fächern die Note 3 (2,5 bis 3,4) oder in
-mehr als drei Fächern die Note 3 hat.
+Diese Liste kann durch den Staatsrat abgeändert werden.
 3
-Die Trimester oder Semester werden verhältnismässig zu einem Drittel bzw.
-zur Hälfte bei der Berechnung der Jahresnoten berücksichtigt.
+Der Staatsrat kann das Angebot von zweisprachigen Ausbildungsgängen
+bewilligen.
 4
-Ein Schüler kann die gleiche Klasse nur einmal wiederholen.
+Der Staatsrat kann das Angebot von Ausbildungsgängen für
+Nachwuchssportler und Nachwuchskünstler bewilligen.
+Art. 5
+Unterrichtssprache
+Die Sprache, in der an der Schule offiziell unterrichtet wird, gilt als Sprache I.
+Französisch bzw. Deutsch ist zwingend die zweite Unterrichtssprache.
+Art. 6
+Gleichstellung
+Im vorliegenden Reglement gilt jede Bezeichnung der Person, des Statuts oder
+der Funktion in gleicher Weise für Mann und Frau.
+
+2. Abschnitt:
+
+Organisation der Ausbildung
+
+Art. 7
+Dauer der Ausbildung
+1
+Für den gleichzeitigen Erwerb des EFZ und der KBM ist eine
+Ausbildungsdauer von vier Jahren vorgesehen.
+2
+Vorbehalten bleiben die Bestimmungen der Lehrgänge in den
+Sport-Kunst-Ausbildungsstrukturen (S-K-A).
+Art. 8
+Lehrvertrag
+1
+Zwischen dem Lernenden und der Handelsmittelschule muss ein Lehrvertrag
+abgeschlossen werden, den die zuständige Dienststelle zu genehmigen hat.
+Damit verpflichten sich die Vertragsparteien für die Dauer der Ausbildung.
 
 413.106
--3Art. 9
-Übertritt
-Übertritte zwischen einer Maturitätsabteilung, Diplommittelschule und HMS
-sind möglich. Die Bedingungen werden vom Departement festgelegt.
+-3Mit der Unterzeichnung des Lehrvertrags erklärt sich der Lernende oder sein
+gesetzlicher Vertreter einverstanden, sich an die Bestimmungen des
+vorliegenden Reglements sowie den Bestimmungen, die sich aus dem
+Lehrvertrag und der Gesetzgebung über die Berufsmaturität ergeben, zu
+halten.
+2
 
-3. Kapitel: Diplomprüfungen
+Art. 9
+Lehrplan
+1
+Der Lehrplan für den gleichzeitigen Erwerb des EFZ und der BM richtet sich
+nach den Standardlehrplänen des BBT für die Bildung in beruflicher Praxis
+und den schulischen Unterricht an Handelsmittelschulen.
+2
+Die Ausbildung wird in einem Lehrplan formuliert, den der Staatsrat
+genehmigt.
 Art. 10
-Handelsmittelschulen
+Bildung in beruflicher Praxis
 1
-Der Staat Wallis anerkennt das Handelsdiplom folgender Schulen:
-a) Handelsmittelschule des Kollegiums Spiritus Sanctus in Brig;
-b) Handelsmittelschule des Instituts Sankt Ursula in Brig;
-c) Handelsmittelschule Siders;
-d) Handelsmittelschule des Kollegiums Les Creusets in Sitten;
-e) Handelsmittelschule der Stadt Sitten;
-f) Handelsmittelschule Martinach;
-g) Handelsmittelschule Sankt Josef in Monthey.
+In den Handelsmittelschulen wird die Bildung in beruflicher Praxis wie folgt
+vermittelt:
+a) in integrierten Praxisteilen (IPT);
+b) im problemorientierten Unterricht (POU);
+c) in den überbetrieblichen Kursen (ÜK);
+d) in Betriebspraktika (BP).
 2
-Dieses Verzeichnis kann durch den Staatsrat abgeändert werden.
+Die Bildung in beruflicher Praxis wird zusammen mit den betroffenen
+Berufsverbänden umgesetzt.
 Art. 11
-Zulassungsbedingungen
-Zu den Diplomprüfungen werden nur jene Schüler zugelassen, die drei Schuljahre in einer vom Bund anerkannten oder gleichwertigen HMS absolviert und
-alle Kurse des letzten Schuljahres besucht haben. Die Bestimmungen von
-Artikel 33 bleiben vorbehalten.
+Schulischer Unterricht
+Der schulische Unterricht erfolgt gemäss dem kantonalen Lehrplan.
 Art. 12
-Anmeldeform und Anmeldefrist
-Die Kandidaten müssen bis spätestens am 31. März bei der Schulleitung hinterlegen:
-a) ein schriftliches Gesuch um Zulassung zur Prüfung;
-b) eine Bestätigung, dass sie die Einschreibegebühr bezahlt haben.
-Art. 13
-Gesuch um Zulassung zu den Prüfungen
-Die Gesuche um die Zulassung zu den Prüfungen müssen folgende Angaben
-enthalten:
-a) Name, Vorname(n), Wohn- und Bürgerort, Geburtsdatum und Datum des
-Eintritts in die Schule;
-b) Name und Vorname(n) der Eltern;
-c) die Bestätigung, dass der Gesuchsteller vom Text der Artikel 25, 26, 37
-und 38 dieses Reglements Kenntnis genommen hat;
-d) Unterschrift des Schülers und der Eltern.
-Art. 14
-Durchführung der Prüfungen
-Die Durchführung und die Beaufsichtigung der Prüfungen obliegen der Direktion der entsprechenden Schule unter der Kontrolle des Departements.
-Art. 15
-Prüfungsablauf
-Die Prüfungen finden grundsätzlich unter dem Vorsitz der kantonalen Mittelschulkommission (nachfolgend: Kommission) und vor Experten statt, die von
-den einzelnen Schulleitungen vorgeschlagen werden und vom Departement
-genehmigt sind.
+Praktikum
+1
+Im vierten Schuljahr wird in einem Ausbildungsbetrieb des Kantons ein
+zwölfmonatiges Berufspraktikum absolviert.
+2
+Das Berufspraktikum kann, nach Absprache mit der zuständigen Dienststelle,
+auch ausserhalb des Kantons absolviert werden, sofern die Betreuung des
+Lernenden im Unternehmen gewährleistet wird.
+3
+Die zuständige Dienststelle erstellt in Zusammenarbeit mit der
+verantwortlichen zuständigen Organisation der Arbeitswelt (OdA) ein
+Pflichtenheft für die Praktikumsbetreuung. Dieses Pflichtenheft regelt die
+Zusammenarbeit
+zwischen
+der
+Handelsmittelschule
+und
+dem
+Praktikumsbetrieb.
+4
+Die Arbeit des Lernenden wird während des gesamten Praktikums von einer
+Ansprechperson
+im
+Betrieb
+und
+einer
+Ansprechperson
+der
+Handelsmittelschule begleitet.
+5
+Zwischen der Handelsmittelschule, dem Lernenden und dem
+Ausbildungsbetrieb muss ein Praktikumsvertrag geschlossen werden, den die
+zuständige Dienststelle bewilligt.
+6
+Die Schulen sind dafür verantwortlich, dauerhaft eine ausreichende Anzahl
+Praktikumsplätze zur Verfügung zu stellen.
+7
+Die Praktikumsbetriebe unterstehen den Bestimmungen und den
+Anforderungen, die im Reglement über die Ausbildung und die
 
 413.106
--4Art. 16
-Prüfungsaufgaben
-Die Prüfungen erfolgen in einer vom Departement festgelegter Form. Es gibt
-schriftliche und/oder mündliche Examen. Diese sind so zu gestalten, dass sie
-die Beurteilung der Kenntnisse des Kandidaten und seiner Überlegungs- und
-Urteilsfähigkeit gestatten.
+-4Lehrabschlussprüfung «Kauffrau/Kaufmann» an die Ausbildungsbetriebe
+gestellt werden.
+Art. 13
+Überbetriebliche Kurse
+Während dem Praktikum im 4. Jahr sind mindestens vier Tage für die
+überbetrieblichen Kurse (ÜK) vorgesehen. Diese werden von den
+Berufsverbänden organisiert, die sich an den Ausbildungs- und
+Prüfungsbranchen beteiligen. In den Kursen werden berufspraktische Inhalte
+vermittelt, PE bearbeitet sowie die Lernenden auf die betriebliche Prüfung
+vorbereitet.
+
+3. Abschnitt:
+
+Aufnahme und Übertritte
+
+Art. 14
+Aufnahme
+1
+Nach Abschluss des dritten Orientierungsschuljahres kann der Lernende
+gemäss den Bestimmungen im Gesetz über die Orientierungsschule vom 10.
+September 2009 in die Handelsmittelschule übertreten.
+2
+Hat ein Schüler die erste Klasse eines anerkannten Gymnasiums bestanden,
+kann er in das erste Jahr der Handelsmittelschule aufgenommen werden.
+Art. 15
+Sonderfälle für die Aufnahme
+Für Kandidaten, welche die in Artikel 14 festgehaltenen Bestimmungen nicht
+erfüllen, ist die Aufnahme einer schriftlichen Prüfung unterstellt.
+Art. 16
+Übertritte
+1
+Übertritte zwischen den allgemeinen Mittelschulen, der Berufsfachschule
+und der Handelsmittelschule sind möglich.
+2
+Die entsprechenden Bestimmungen werden vom Departement festgelegt.
+
+4. Abschnitt:
+
+Bestimmungen für die Semesterpromotion
+
 Art. 17
-Muttersprache
-Die Sp rache, in der an der Schule offiziell unterrichtet wird, gilt als Muttersprache. Französisch bzw. Deutsch ist vorgeschrieben erste Fremdsprache.
+Notenskala
+1
+Der Wert jeder schriftlichen und mündlichen Prüfung ist in den folgenden
+Noten auszudrücken:
+- 6; 5,5; 5; 4,5 und 4 für genügende Leistungen;
+- 3,5; 3; 2,5; 2; 1,5 und 1 für die ungenügenden Leistungen.
+2
+Die Note 1 wird gegeben, wenn jede Antwort verweigert wird oder Betrug
+vorliegt.
 Art. 18
-Schriftliche Prüfungen
+Bewertung der Leistungen und Notengebung
 1
-Für die schriftlichen Prüfungen muss die Schulleitung dem Departement
-mindestens einen Monat vorher zwei Prüfungsvorschläge zur Wahl unterbreiten. Die Arbeiten der Kandidaten werden von der Aufsicht unterzeichnet und
-vom Lehrer korrigiert und bewertet. Die endgültige Note wird vom Experten
-gegeben. Wenn dieser findet, dass eine Note zu ändern ist, muss mit dem Lehrer Verbindung aufgenommen werden.
+Die im Zeugnis festgehaltenen Durchschnittsnoten werden auf eine
+Zehntelsnote berechnet und dann auf ganze oder halbe Noten gerundet.
 2
-Das Departement kann eine oder mehrere gemeinsame Prüfungen festlegen.
-Art. 19
-Mündliche Prüfungen
+Der Gesamtdurchschnitt entspricht dem Durchschnitt aller berücksichtigten
+Noten und wird auf die erste Dezimale gerundet.
+
+413.106
+-5Art. 19
+Semesterpromotion
 1
-Das Verzeichnis der mündlichen Fragen für jedes Fach muss vom Departement genehmigt werden.
+Für das nächste Semester promoviert ist jener Lernende, der für die im
+Stundenplan aufgeführten Fächer folgende kumulativen Bedingungen erfüllt:
+a) die Gesamtnote beträgt mindestens 4.0;
+b) es sind höchstens zwei Fachnoten ungenügend;
+c) die Differenz der ungenügenden Fachnoten zur Note 4.0 übersteigt
+gesamthaft den Wert 2.0 nicht.
 2
-Bei den mündlichen Prüfungen stellt der Lehrer die Fragen in Gegenwart des
-Experten. Dieser interveniert, wenn er es als notwendig erachtet. Die Note
-wird sogleich vom Experten auf Vorschlag des Lehrers erteilt.
+EFZ-Fächer: Für die Promotion in den ersten beiden Semestern muss
+mindestens eine Gesamtnote von 4.0 erreicht werden.
+3
+Vorbehalten bleiben die Bestimmungen der Lehrgänge in den
+Sport-Kunst-Ausbildungsstrukturen (S-K-A) sowie die Bestimmungen der
+zweisprachigen Ausbildungsgänge.
+4
+Erfüllt ein Lernender die Bedingungen für die Semesterpromotion nicht, wird
+er provisorisch promoviert. Werden die Promotionsbestimmungen ein zweites
+Mal nicht erfüllt, wird der Kandidat von der Ausbildung an der
+Handelsmittelschule ausgeschlossen.
 Art. 20
-Schriftliche Prüfungsfächer
-Die schriftlichen Prüfungen umfassen:
-1. einen Aufsatz und eine Aufgabe in Rechtschreibung in der Muttersprache;
-2. eine Aufgabe in der ersten Fremdsprache;
-3. eine Aufgabe in der zweiten Fremdsprache;
-4. eine Aufgabe im betrieblichen Rechnungswesen;
-5. eine Aufgabe in Mathematik oder Bürokommunikation.
-Art. 21
-Mündliche Prüfungsfächer
-Die mündlichen Prüfungen erstrecken sich über folgende Fächer:
-1. Muttersprache;
-2. erste Fremdsprache;
-3. zweite Fremdsprache;
-4. Volkswirtschaftslehre.
-Art. 22
-Daten der Prüfungen
+Fächer, die zur Semesterpromotion zählen
 1
-Diplomprüfungen finden in der Regel am Ende des Schuljahres statt. Die
-Daten sind dem Departement zur Genehmigung zu unterbreiten.
+Die folgenden Fächer werden gemäss dem Stundenplan bei der
+Semesterpromotion berücksichtigt:
+Französisch
+Englisch
+Geschichte
+/
+Staatslehre
+/
+Religionswissenschaften - Volkswirtschaft / Betriebswirtschaft / Recht /
+Geografie - Mathematik - Finanz- und Rechnungswesen Ergänzungsfächer KBM - IKA (Informatik, Korrespondenz,
+Textverarbeitung)
 2
+Die folgenden Fächer werden benotet, haben allerdings auf die
+Semesterpromotion keinen Einfluss:
+Sport - Wahlfach
+
+5. Abschnitt:
+
+Qualifikationsverfahren
+
+Art. 21
+Prüfungssessionen
+Die Prüfungssessionen der Abschlussprüfungen finden für gewöhnlich im
+Anschluss an das 3. und 4. Schuljahr statt.
+Art. 22
+Zulassungsbedingungen
+1
+Zur ersten Session der Abschlussprüfungen werden nur jene Lernende
+zugelassen, die an ihrer Handelsmittelschule alle Kurse des letzten
+Schuljahres besucht haben.
+2
+Das Berufspraktikum absolvieren können nur jene Lernende, die den
+„schulischen Teil“ der Ausbildung abgeschlossen und bestanden haben.
+Art. 23
+Prüfungsanmeldung
+Die Kandidaten haben bei
+Anmeldeformular einzureichen.
+
+ihrer
+
+Schuldirektion
+
+ein
+
+offizielles
+
+413.106
+-6Art. 24
+Prüfungsaufsicht
+1
+Die Prüfungen finden unter der Zuständigkeit des Departements statt.
+2
+Die Experten werden vom Departement ernannt. Für den betrieblichen Teil
+der Prüfungen können die entsprechenden Berufsverbände Experten
+vorschlagen, die aus der Arbeitgeber- oder Arbeitnehmerschaft ausgewählt
+werden.
+Art. 25
+Durchführung der Prüfungen
+1
+Die Durchführung und die Beaufsichtigung der Prüfungen für den
+„schulischen Teil“ obliegen der Direktion der entsprechenden Schule unter
+der Kontrolle des Departements.
+2
+Die Durchführung und die Beaufsichtigung der betrieblichen Prüfungen
+obliegen den betroffenen Berufsverbänden, die mit den Schuldirektionen
+zusammenarbeiten und unter der Kontrolle des Departements stehen.
+3
 Wenn die Umstände es rechtfertigen, kann das Departement auf Antrag der
 Schuldirektion ausserordentliche Prüfungen durchführen.
-
-413.106
--5Art. 23
+Art. 26
+Abschlussprüfungen «schulischer» und «betrieblicher» Teil
+Die Prüfungen laufen gemäss den in den eidgenössischen Regelungen über die
+kaufmännische Grundbildung und die Berufsmaturität festgehaltenen
+Modalitäten ab.
+Art. 27
+Hilfsmittel
+Die für den «schulischen Teil» der Prüfungen zugelassenen Hilfsmittel werden
+vom Departement festgelegt; die für den «betrieblichen Teil» von den
+Berufsverbänden.
+Art. 28
 Verzicht während der Prüfungen
 1
-Zieht sich ein Kandidat im Verlaufe der Prüfungen zurück, hat er nicht bestanden. Vorbehalten bleiben Fälle höherer Gewalt, über die das Departement
-entscheidet.
+Zieht sich ein Kandidat im Verlaufe der Prüfungen zurück, hat er nicht
+bestanden. Vorbehalten bleiben Fälle höherer Gewalt, über die das
+Departement entscheidet.
 2
-Arztzeugnisse werden nur dann geprüft und für den Entscheid in Betracht
-gezogen, wenn sie spätestens im Verlaufe der Prüfungen abgegeben werden.
-Art. 24
-Dauer
-Dem Kandidaten stehen zur Verfügung:
-1. Für die schriftliche Prüfungen:
-a) vier Stunden für die Aufgabe in der Muttersprache und eine Stunde für
-die Aufgabe in der Rechtschreibung;
-b) vier Stunden für das betriebliche Rechnungswesen;
-c) drei Stunden für jedes der übrigen Fächer.
-2. Für die mündlichen Prüfungen:
-für jedes Fach zehn bis fünfzehn Minuten, während denen sich der folgende Kandidat vorbereitet.
-Art. 25
-Hilfsmittel
-Das Departement bewilligt die Verwendung von Hilfsmitteln.
-Art. 26
+Arztzeugnisse werden nur dann für den Entscheid in Betracht gezogen, wenn
+sie vor Beginn der Prüfungen abgegeben werden.
+Art. 29
+Wiederholung der Prüfungen des schulischen Teils
+1
+Lernende, welche die Berufsmaturitätsprüfungen nicht bestehen, dürfen ein
+zweites Mal antreten.
+2
+Es kann nur für jene Fächer eine neue Prüfung geschrieben werden, bei
+denen bei der ersten Prüfung eine ungenügende Note erzielt wurde.
+3
+Wiederholt der Lernende die Kurse während mindestens zwei Semester,
+werden nur die neuen Erfahrungs- und Prüfungsnoten berücksichtigt.
+4
+Wiederholt der Lernende die Kurse nicht, werden nur die Prüfungsnoten
+berücksichtigt.
+5
+Wiederholt der Lernende ein nichtbestandenes Fach, welches mit einer
+Erfahrungsnote abgeschlossen wird, nicht, hat er dafür eine Prüfung zu
+schreiben.
+
+413.106
+-7Art. 30
+Wiederholung der Prüfungen des betrieblichen Teils
+1
+Besteht ein Lernender die Prüfungen des betrieblichen Teils nicht, kann er
+sie zweimal wiederholen.
+2
+Es kann nur für Fächer eine neue Prüfung geschrieben werden, bei denen bei
+der ersten Prüfung eine ungenügende Note erzielt wurde.
+3
+Wird die Ausbildung verlängert, werden die ungenügenden Fachnoten in den
+Fächern Arbeits- und Lernsituationen sowie Prozesseinheiten durch die neuen
+Noten ersetzt. Wird die Ausbildung nicht verlängert, findet entsprechend den
+Weisungen der Prüfungskommission der ganzen Schweiz eine
+Wiederholungsprüfung statt.
+4
+Die Prüfungen «Berufspraktische Situationen und Fälle» sowie «Berufliche
+Situationen, die kommunikative Fähigkeiten erfordern» werden bei der
+nächsten Prüfungssession wiederholt.
+Art. 31
 Betrug
 1
-Die Benützung nicht bewilligter Hilfsmittel und jeder Betrug sind verboten
-und werden bestraft.
+Bei Benützung nicht bewilligter Hilfsmittel oder bei Betrug schreitet die
+Aufsichtsperson oder der Experte ein. Solange die Sanktion nicht verhängt ist,
+setzt der Kandidat die Prüfung fort.
 2
-Wird ein Kandidat beim Betrug überrascht, muss der Aufseher oder der Experte eingreifen. Solange die Strafe nicht ausgesprochen ist, setzt der Kandidat
-seine Prüfungen fort.
+In allen Fällen von Betrug hat die Aufsichtsperson oder der Experte einen
+schriftlichen Bericht an die Schuldirektion zu richten. Diese leitet den Bericht,
+begleitet mit einem Strafantrag, sofort an die zuständige Behörde weiter.
+Diese legt die Strafe fest, die vom Ausschluss von den Prüfungen bis zum
+Verlust des Anrechts auf die Fachmaturität gehen kann.
 3
-In allen Fällen des Betruges hat der Aufseher oder der Experte einen schriftlichen Bericht an die Schulleitung zu richten. Diese leitet den Bericht, begleitet mit einem Strafantrag, sofort an den Präsidenten der Kommission weiter.
-Diese setzt die Strafe fest.
-4
-Während der schriftlichen Prüfungen ist es den Kandidaten verboten, den
-Saal ohne Sonderbewilligung der Direktion zu verlassen.
-Art. 27
-Anwesenheit von Drittpersonen
-Es sind nur folgende Personen berechtigt, den Prüfungen beizuwohnen: der
-Lehrer, der Experte, der Direktor der Schule, die Vertreter des Departements
-und des BIGA.
-Art. 28
-Noten
-Der Wert jeder Prüfung ist in Noten auszudrücken:
-a) 6; 5,5; 5; 4,5 und 4 für genügende Leistungen;
-b) 3,5; 3; 2,5; 2; 1,5 und 1 für ungenügende Leistungen.
-Art. 29
-Notendurchschnitte
-Die Notendurchschnitte werden auf den Hundertstel berechnet und nach dem
-üblichen System auf Zehntel auf- oder abgerundet (z.B.: 5,29 = 5,3; 4,25 =
-4,3; 3,54 = 3,5).
-
-413.106
--6Art. 30
-Berechnung der Durchschnitte
-1
-Die Schlussnote für jedes Fach ergibt sich aus dem Durchschnitt der Prüfungsresultate und der Note des letzten Schuljahres. In den Fächern, in denen
-mündlich und schriftlich geprüft wird, zählt die Jahresnote zur Hälfte und die
-schriftliche und mündliche Prüfung zu je einem Viertel.
-2
-In den Fächern ohne Jahresprüfung zählt die Jahresnote als Diplomnote.
-3
-Die Jahresnote in Geographie des 2. Schuljahres zählt als Diplomnote.
-4
-Das Departement kann eine andere Berechnungsart einführen.
-Art. 31
-Fächer
-Es werden in folgenden Fächern Noten gegeben:
-Muttersprache, erste Fremdsprache, zweite Fremdsprache, betriebliches
-Rechnungswesen, Betriebswirtschaftslehre und Recht, Mathematik oder Bürokommunikation, Textverarbeitung, Geschichte und Bürgerkunde, Geographie, Volkswirtschaftslehre, Informatik, Handelskorrespondenz in der Muttersprache.
+Die Bestimmungen dieses Artikels und die Liste der bewilligten Hilfsmittel
+werden vor den Prüfungen den Kandidaten ausdrücklich mitgeteilt.
 Art. 32
-Erforderliche Noten
-1
-Das Handelsdiplom wird einem Kandidaten ausgestellt, wenn er:
-1. im Total aller 12 Fächer, wie sie in Artikel 31 aufgeführt sind, 48 Punkte
-erreicht, und zudem
-2. mindestens 20 Punkte in der Gruppe der folgenden fünf Fächer aufweist:
-Muttersprache, erste Fremdsprache, zweite Fremdsprache, betriebliches
-Rechnungswesen, Mathematik oder Bürokommunikation.
-2
-Es wird einem Kandidaten trotzdem verweigert bei:
-– einer Note 1 (1 bis 1,4);
-– oder zwei Noten 2 (1,5 bis 2,4);
-– oder einer Note 2 und zwei Noten 3 (2,5 bis 3,4);
-– oder mehr als drei Noten 3.
+Anwesenheit von Drittpersonen
+Erlaubt ist die Anwesenheit von Aufsichtspersonen, Lehrpersonen, Experten,
+Schuldirektoren, Departementsabgeordneten und Vertretern des BBT.
 Art. 33
-Misserfolg
-1
-Ein Kandidat, der die Prüfung nach Artikel 32 diese Reglementen nicht bestanden hat, kann in der gleichen oder einer anderen Schule nur unter der Bedingung ein zweites Mal zur Prüfung zugelassen werden, dass er den Unterricht des vollen letzten Schuljahres wiederholt hat. Sofern er es wünscht, wird
-er vom Unterricht jener Fächer dispensiert, in denen er eine Note 5 und mehr
-erreicht hat. In diesem Falle werden ihm diese Noten angerechnet.
-2
-Er hat sein Gesuch um Zulassung gemäss Artikel 12 zu erneuern.
-3
-Kein Kandidat kann sich ein drittes Mal zur Diplomprüfung stellen.
+Erwerb des EFZ und der KBM
+Das EFZ «Gelernter Kaufmann / Gelernte Kauffrau» und die KBM werden
+jenen Kandidaten erteilt, die die in der Verordnung über die berufliche
+Grundbildung und der Verordnung über die eidgenössische Berufsmaturität
+festgehaltenen Bestimmungen erfüllen.
 Art. 34
-Gebühr für die Wiederanmeldung
-Bei der Wiederanmeldung zahlt ein Kandidat die volle Einschreibegebühr.
+
+Fächer, die im eidgenössischen Fähigkeitszeugnis «Kaufmann/
+Kauffrau» und im kaufmännischen Berufsmaturitätsausweis
+aufgeführt werden
+Die in den Diplomen aufgeführten Fächer entsprechen den diesbezüglichen
+eidgenössischen Regelungen.
+
+6. Abschnitt:
+
+Beschwerdeverfahren
+
 Art. 35
-Angaben auf dem Diplom
-Das durch das Departement ausgehändigte Handelsdiplom trägt folgende Angaben:
+Beschwerde
+1
+Nicht-Promotionsentscheide oder Entscheide des Nicht-Bestehens der
+Abschlussprüfungen fallen in die Zuständigkeit des Departements und können
 
 413.106
--71. die Überschrift «Kanton Wallis» und den Titel «Handelsdiplom»;
-2. den Namen der Schule, in der die Prüfung abgelegt wurde;
-3. die Angabe betreffend die Anerkennung der Schlussprüfungen im Sinne
-von Artikel 47, Absatz 1, des Bundesgesetzes über die Berufsbildung vom
-19. April 1978;
-4. Name, Vorname(n), Bürgerort und Geburtsdatum des Inhabers sowie die
-Angabe, dass er regelmässig alle Kurse einer offiziellen Handelsmittelschule besucht hat;
-5. das Datum der Ausstellung, die Unterschrift des Departementsvorstehers
-und des Schuldirektors.
+-8innert 30 Tagen nach deren Bekanntgabe beim Staatsrat angefochten werden.
+2
+Ebenfalls Gegenstand einer Beschwerde können Entscheide sein über:
+a) die Zulassung zur Abschlussprüfung;
+b) die Sanktionen bei Examensbetrug.
+
+7. Abschnitt:
+
+Übergangs- und Schlussbestimmungen
+
 Art. 36
-Diplomzeugnis
-Das Zeugnis, das dem Diplom beigegeben wird, trägt den Namen des Schülers
-und die Unterschrift des Schuldirektors. Es enthält die erreichten Noten in den
-unter Artikel 31 aufgeführten Fächern sowie den Wahlfächern. Diese Noten
-werden auf den Zehntel gerundet.
 
-4. Kapitel: Beschwerdeverfahren
+Übergangsbestimmungen
+für
+die
+Zulassung
+zur
+Handelsmittelschule
+1
+Für das Schuljahr 2011/2012 werden die Kandidaten noch basierend auf den
+Bestimmungen des Gesetzes vom 13. Mai 1987 über die Orientierungsschule
+zur Handelsmittelschule zugelassen.
+2
+Für die Schuljahre 2012/2013 und 2013/2014 wird die Zulassung zur
+Handelsmittelschule durch eine Weisung des Departements geregelt.
 Art. 37
-Verfahren
-Die bei der Anwendung dieses Reglements gefällten Entscheide sind den Bestimmungen des Gesetzes vom 6. Oktober 1976 über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) unterworfen.
-Art. 38
-Beschwerden
-1
-Gegen die Entscheide der Kommission und des Departements kann innert 30
-Tagen nach deren Bekanntgabe beim Departement, bzw. beim Staatsrat Beschwerde erhoben werden. Wenn es sich um eine Vor- oder Zwischenverfügung handelt (Art. 41, Absatz 2, und Art. 42 VVRG), beträgt die Frist zehn
-Tage.
-2
-Gegenstand einer Beschwerde können Entscheide sein über:
-a) die Zulassung zur Diplomprüfung;
-b) die Strafmassnahmen im Falle eines Betruges;
-c) die Verweigerung des Diploms.
-
-5. Kapitel: Schlussbestimmungen
-Art. 39
-Unvorhergesehene Fälle
-1
-Die Schüler sind zusätzlich den Bestimmungen des allgemeinen Reglements
-über die Mittelschulen sowie den Weisungen des Departements unterworfen.
-2
-Alle unvorhergesehenen Fälle sind in der Zuständigkeit des Departements.
-Art. 40
 Aufhebung und Inkrafttreten
 1
-Dieses Reglement untersteht der Genehmigung des BIGA1 und ersetzt jenes
-vom 25. August 1982 der Handelsmittelschulen des Kantons Wallis. Es wird
-im kantonalen Amtsblatt veröffentlicht.
+Das vorliegende Reglement hebt das Reglement der Handelsmittelschulen
+des Kantons Wallis vom 20. Mai 1992 sowie das Reglement über die
+kaufmännische Berufsmatura in den Handelsmittelschulen vom 21. Dezember
+1994 auf. Es tritt auf das Schuljahr 2011/2012 für den ersten Lehrgang in
+Kraft.
+2
+Schüler, welche ihre Ausbildung vor Inkrafttreten des vorliegenden
+Reglements begonnen haben, bleiben den Bestimmungen der Reglemente
+vom 20. Mai 1992 und vom 21. Dezember 1994 unterworfen.
+3
+Die Weisungen des Departements regeln bei Nicht-Promotion oder
+Nicht-Bestehen der Abschlussprüfungen die Fälle der Lernenden, die den
+Reglementen vom 20. Mai 1992 und vom 21. Dezember 1994 unterstehen.
+So angenommen im Staatsrat zu Sitten, den 24. Juni 2011.
+Der Präsident des Staatsrates: Jacques Melly
+Der Staatskanzler: Philipp Spörri
 
-413.106
--82
-
-Es tritt in Kraft bei Schulbeginn des Jahres:
-– Schuljahr 1991-1992 für die 1. Klassen;
-– Schuljahr 1992-1993 für die 2. Klassen;
-– Schuljahr 1993-1994 für die 3. Klassen.
-So angenommen im Staatsrat zu Sitten, den 20. Mai 1992.
-Der Präsident des Staatsrates: Hans Wyer
-Der Staatskanzler: Henri v. Roten
-1
-
-Genehmigt durch das BIGA, am 24. September 1992.
+Powered by TCPDF (www.tcpdf.org)
