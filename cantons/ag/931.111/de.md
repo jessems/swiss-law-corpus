@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.111"
 title: "Verordnung zum Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.111/versions/717/show_as_json"
+version: "2011-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.111/versions/1156/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1127"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Waldgesetz des Kantons Aargau
 
 (AWaV)
 
-Vom 16.12.1998 (Stand 01.01.2009)
+Vom 16.12.1998 (Stand 01.09.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -65,7 +65,7 @@ beschliesst:
 
 <sup>1</sup> Das Kreisforstamt macht die Eröffnung des Waldfeststellungsverfahrens im kantonalen Amtsblatt und im amtlichen Publikationsorgan der Gemeinde bekannt.
 
-<sup>2</sup> Wer ein schutzwürdiges eigenes Interesse geltend macht, kann innert 20 Tagen seit der Veröffentlichung beim Kreisforstamt die Verfahrensbeteiligung erklären.
+<sup>2</sup> Wer ein schutzwürdiges eigenes Interesse geltend macht, kann innert 30 Tagen seit der Veröffentlichung beim Kreisforstamt die Verfahrensbeteiligung erklären. \*
 
 ###### § 8 c) Bei Baugesuchen
 
@@ -99,15 +99,15 @@ beschliesst:
 
 ###### § 14 Publikation und Auflage
 
-<sup>1</sup> Die Abteilung Wald des Departementes Bau, Verkehr und Umwelt bzw. im Falle von § 13 Abs. 2 der Gemeinderat macht das Rodungsgesuch im kantonalen Amtsblatt sowie im amtlichen Publikationsorgan der betroffenen Gemeinden bekannt und legt die Akten während 20 Tagen zur Einsicht auf. Der Gemeinderat legt das Rodungs- und das Baugesuch gemeinsam auf. \*
+<sup>1</sup> Die Abteilung Wald des Departementes Bau, Verkehr und Umwelt, im Falle von § 13 Abs. 2 der Gemeinderat, macht das Rodungsgesuch im kantonalen Amtsblatt sowie im amtlichen Publikationsorgan der betroffenen Gemeinden bekannt und legt die Akten während 30 Tagen zur Einsicht auf. Der Gemeinderat legt das Rodungs- und das Baugesuch gemeinsam auf. \*
 
-<sup>2</sup> Bei Baugesuchen für Anlagen, die der Umweltverträglichkeitsprüfung unterliegen, beträgt die Auflagefrist 30 Tage.
+<sup>2</sup> … \*
 
-###### § 15 \* Einsprache
+###### § 15 \* Einwendungen \*
 
-<sup>1</sup> Wer ein schutzwürdiges eigenes Interesse geltend macht, kann innerhalb der Auflagefrist bei der Abteilung Wald des Departementes Bau, Verkehr und Umwelt Einsprache gegen das Rodungsgesuch erheben. Bei Gesuchen gemäss § 13 Abs. 2 dieser Verordnung ist die Einsprache beim Gemeinderat einzureichen.
+<sup>1</sup> Wer ein schutzwürdiges eigenes Interesse geltend macht, kann innerhalb der Auflagefrist bei der Abteilung Wald des Departements Bau, Verkehr und Umwelt Einwendungen gegen das Rodungsgesuch erheben. Bei Gesuchen gemäss § 13 Abs. 2 sind die Einwendungen beim Gemeinderat einzureichen. \*
 
-<sup>2</sup> Der Gemeinderat leitet das Rodungsgesuch gemäss § 13 Abs. 2 dieser Verordnung zusammen mit dem Baugesuch sowie allfälligen Einsprachen an die Koordinationsstelle Baugesuche des Departementes Bau, Verkehr und Umwelt weiter. Diese übermittelt die Akten der Abteilung Wald des Departementes Bau, Verkehr und Umwelt zum materiellen Entscheid bzw. zur Weiterleitung an die zuständige Bundesstelle und sorgt für die Koordination der Verfahren.
+<sup>2</sup> Der Gemeinderat leitet das Rodungsgesuch gemäss § 13 Abs. 2 zusammen mit dem Baugesuch sowie allfälligen Einwendungen an die Abteilung für Baubewilligungen des Departements Bau, Verkehr und Umwelt weiter. Diese übermittelt die Akten der Abteilung Wald des Departements Bau, Verkehr und Umwelt zum materiellen Entscheid beziehungsweise zur Weiterleitung an die zuständige Bundesstelle und sorgt für die Koordination der Verfahren. \*
 
 ###### § 16 Eröffnung
 
@@ -144,11 +144,11 @@ beschliesst:
 
 <sup>1</sup> Gesuche für die Durchführung bewilligungspflichtiger Veranstaltungen sind beim Gemeinderat so einzureichen, dass Gewähr für eine rechtzeitige Behandlung besteht, in der Regel 6 Monate im Voraus. Das Gesuch hat insbesondere Angaben über die Anzahl der Beteiligten und eine Karte mit Angaben über die beanspruchte Fläche zu enthalten.
 
-<sup>2</sup> Der Gemeinderat legt das Gesuch während 20 Tagen öffentlich auf und macht die Auflage im kantonalen Amtsblatt und im amtlichen Publikationsorgan der Gemeinde bekannt.
+<sup>2</sup> Der Gemeinderat legt das Gesuch während 30 Tagen öffentlich auf und macht die Auflage im kantonalen Amtsblatt und im amtlichen Publikationsorgan der Gemeinde bekannt. \*
 
-<sup>3</sup> Wer ein schutzwürdiges eigenes Interesse geltend macht, kann innerhalb der Auflagefrist beim Gemeinderat Einsprache erheben.
+<sup>3</sup> Wer ein schutzwürdiges eigenes Interesse geltend macht, kann innerhalb der Auflagefrist beim Gemeinderat Einwendungen erheben. \*
 
-<sup>4</sup> Der Gemeinderat entscheidet über Veranstaltungen, die auf Gemeindegebiet stattfinden. Gesuche für Veranstaltungen, die das Gebiet mehrerer Gemeinden betreffen, leiten die Gemeinderäte mit ihren Anträgen und den Einsprachen zum Entscheid an das Kreisforstamt weiter.
+<sup>4</sup> Der Gemeinderat entscheidet über Veranstaltungen, die auf Gemeindegebiet stattfinden. Gesuche für Veranstaltungen, die das Gebiet mehrerer Gemeinden betreffen, leiten die Gemeinderäte mit ihren Anträgen und den Einwendungen zum Entscheid an das Kreisforstamt weiter. \*
 
 ###### § 22 Motorfahrzeugverkehr
 
@@ -205,7 +205,7 @@ beschliesst:
 
 <sup>2</sup> Die Abteilung Wald des Departementes Bau, Verkehr und Umwelt erstellt unter Mitwirkung der betroffenen Gemeinden und der Waldeigentümerinnen und Waldeigentümer sowie weiterer interessierter Kreise den Waldentwicklungsplan. \*
 
-<sup>3</sup> Der Planentwurf wird in geeigneter Weise öffentlich bekannt gemacht. Alle interessierten Personen und Institutionen können dazu Vorschläge und Einwendungen einreichen.
+<sup>3</sup> Der Planentwurf wird in geeigneter Weise öffentlich bekannt gemacht. Alle interessierten Personen und Institutionen können Änderungen vorschlagen und Mängel beanstanden. \*
 
 <sup>4</sup> Die Abteilung Wald des Departementes Bau, Verkehr und Umwelt nimmt zu den Eingaben Stellung und fasst die Ergebnisse in einem Bericht zusammen. Die Akten dieses Verfahrens sind öffentlich. \*
 
@@ -279,11 +279,11 @@ beschliesst:
 
 <sup>1</sup> Die zuständigen Behörden zeigen den betroffenen Grundeigentümerinnen und Grundeigentümern mit Sitz oder Wohnsitz ausserhalb der Gemeinde die Auflage eines Waldgrenzenplanes, eines Rodungsgesuches oder die Eröffnung eines Waldfeststellungsverfahrens schriftlich an.
 
-<sup>2</sup> Einsprachen und Erklärungen über eine Verfahrensbeteiligung sind schriftlich einzureichen und haben einen Antrag und eine Begründung zu enthalten.
+<sup>2</sup> Einsprachen, Einwendungen und Erklärungen über eine Verfahrensbeteiligung sind schriftlich einzureichen und haben einen Antrag und eine Begründung zu enthalten. \*
 
-<sup>3</sup> Wer es unterlässt, Einsprache gegen das Rodungsgesuch oder den Waldgrenzenplan zu erheben oder sich am Waldfeststellungsverfahren zu beteiligen, obwohl er dazu Anlass gehabt hätte, kann den Entscheid über das Rodungsgesuch bzw. die Waldfeststellung nicht anfechten. Vorbehalten bleiben die Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^6] betreffend die Wiederherstellung bei unverschuldeter Säumnis.
+<sup>3</sup> Wer es unterlässt, Einsprache gegen den Waldgrenzenplan oder Einwendungen gegen das Rodungsgesuch zu erheben oder sich am Waldfeststellungsverfahren zu beteiligen, obwohl Anlass dazu bestanden hätte, kann den ergehenden Entscheid nicht anfechten. Vorbehalten bleiben die Bestimmungen des Verwaltungsrechtspflegegesetzes[^6] über die Wiederherstellung bei unverschuldeter Säumnis. \*
 
-<sup>4</sup> Gegen Verfügungen und Einspracheentscheide der Kreisforstämter betreffend Waldfeststellungen bzw. Waldgrenzenpläne kann beim Departement Bau, Verkehr und Umwelt Beschwerde geführt werden. Dessen Entscheid ist an das Verwaltungsgericht weiterziehbar. \*
+<sup>4</sup> Gegen Entscheide der Kreisforstämter über Waldgrenzenpläne und Waldfeststellungen kann beim Departement Bau, Verkehr und Umwelt Beschwerde geführt werden. Dessen Entscheid ist an das Verwaltungsgericht weiterziehbar. \*
 
 <sup>5</sup> Entscheide der Abteilung Wald des Departementes Bau, Verkehr und Umwelt über Rodungsgesuche können beim Regierungsrat durch Beschwerde angefochten werden. \*
 
@@ -356,6 +356,19 @@ Pfirter
 | 21.05.2008 | 01.01.2009 | Ingress | geändert | 2008 S. 473 |
 | 21.05.2008 | 01.01.2009 | § 32 Abs. 4 | geändert | 2008 S. 473 |
 | 21.05.2008 | 01.01.2009 | § 33 | totalrevidiert | 2008 S. 473 |
+| 25.05.2011 | 01.09.2011 | § 7 Abs. 2 | geändert | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 14 Abs. 1 | geändert | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 14 Abs. 2 | aufgehoben | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 15 | Titel geändert | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 15 Abs. 1 | geändert | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 15 Abs. 2 | geändert | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 21 Abs. 2 | geändert | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 21 Abs. 3 | geändert | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 21 Abs. 4 | geändert | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 26 Abs. 3 | geändert | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 32 Abs. 2 | geändert | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 32 Abs. 3 | geändert | 2011/4-02 |
+| 25.05.2011 | 01.09.2011 | § 32 Abs. 4 | geändert | 2011/4-02 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -363,20 +376,33 @@ Pfirter
 |---|---|---|---|---|
 | Erlass | 16.12.1998 | 01.03.1999 | Erstfassung | 1999 S. 1 |
 | Ingress | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 473 |
+| § 7 Abs. 2 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 12 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 771 |
 | § 13 Abs. 1 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 771 |
 | § 14 Abs. 1 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 772 |
+| § 14 Abs. 1 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
+| § 14 Abs. 2 | 25.05.2011 | 01.09.2011 | aufgehoben | 2011/4-02 |
 | § 15 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 772 |
+| § 15 | 25.05.2011 | 01.09.2011 | Titel geändert | 2011/4-02 |
+| § 15 Abs. 1 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
+| § 15 Abs. 2 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 19 | 23.11.2005 | 01.01.2006 | totalrevidiert | 2005 S. 772 |
+| § 21 Abs. 2 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
+| § 21 Abs. 3 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
+| § 21 Abs. 4 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 23 Abs. 2 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 772 |
 | § 24 Abs. 1 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 772 |
 | § 25 Abs. 2 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 773 |
 | § 26 Abs. 2 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 773 |
+| § 26 Abs. 3 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 26 Abs. 4 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 773 |
 | § 27 Abs. 3 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 773 |
 | § 29 Abs. 1 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 773 |
 | § 30 Abs. 2 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 773 |
+| § 32 Abs. 2 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
+| § 32 Abs. 3 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 32 Abs. 4 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 473 |
+| § 32 Abs. 4 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 32 Abs. 5 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 774 |
 | § 32 Abs. 6 | 23.11.2005 | 01.01.2006 | geändert | 2005 S. 774 |
 | § 33 | 21.05.2008 | 01.01.2009 | totalrevidiert | 2008 S. 473 |
