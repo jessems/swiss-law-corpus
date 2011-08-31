@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "935.111"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/1985/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/1987/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/732"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 935.111
 
 Fischereiverordnung
-Vom 26. September 1977 (Stand 1. April 2009)
+Vom 26. September 1977 (Stand 1. September 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 22 des Gesetzes vom 15. Mai 1862 über die Ausübung der
@@ -59,11 +59,12 @@ Die in dieser Verordnung verwendeten Funktions-, Berufs- und Personenbezeichnung
 § 2
 Fischereiregal
 Das staatliche Fischereirecht erstreckt sich auf die oberirdischen öffentlichen
-Gewässer, wie sie das kantonale Baugesetz vom 2. Februar 1971 2) definiert.
+Gewässer, wie sie das Gesetz über Raumentwicklung und Bauwesen (Baugesetz,
+BauG) vom 19. Januar 1993 2) definiert. 3)
 
 1
 
-§ 2a 3) Sachkunde-Nachweis
+§ 2a 4) Sachkunde-Nachweis
 1
 Für den Erwerb einer Fischereiberechtigung ist ein Nachweis über ausreichende
 Kenntnisse über Fische und Krebse und die tierschutzgerechte Ausübung der
@@ -97,15 +98,15 @@ bedarf der Zustimmung des Regierungsrates.
 1)
 
 2)
-
 3)
+4)
 
 2
 
 Eingefügt durch Verordnung vom 14. März 2001, in Kraft seit 1. Mai 2001 (AGS 2001
 S. 73).
-AGS Bd. 8 S. 149; heute: Gesetz über Raumplanung, Umweltschutz und Bauwesen
-(Baugesetz, BauG) vom 19. Januar 1993, in Kraft seit 1. April 1994 (SAR 713.100).
+SAR 713.100
+Fassung vom 25. Mai 2011, in Kraft seit 1. September 2011 (AGS 2011/4-2)
 Eingefügt durch Verordnung vom 3. Dezember 2008, in Kraft seit 1. April 2009 (AGS 2009
 S. 30).
 
@@ -151,8 +152,7 @@ Bewerbung vorliegt.
 In allen anderen Fällen erfolgt die Verpachtung auf dem Wege der Versteigerung
 gemäss § 7.
 4
-Das Departement Bau, Verkehr und Umwelt kann das Fischereirecht an
-Zuchtgewässern und künstlich angelegten Weihern aus freier Hand verpachten. 1)
+Das Departement Bau, Verkehr und Umwelt kann das Fischereirecht an Zuchtgewässern und künstlich angelegten Weihern aus freier Hand verpachten. 1)
 
 1)
 
@@ -207,11 +207,9 @@ Der Pachtvertrag verleiht das Recht,
 a)
 die Fischerei auf Grund des ausgestellten Patentes auszuüben und
 b)
-weitere Personen durch Übergabe einer schriftlichen Ermächtigung
-(Fischerkarte) die Fischerei ausüben zu lassen.
+weitere Personen durch Übergabe einer schriftlichen Ermächtigung (Fischerkarte) die Fischerei ausüben zu lassen.
 2
-Die Gehilfen- und Jahreskarten bezieht der Pächter gegen Gebühr vom
-Departement Bau, Verkehr und Umwelt. 1)
+Die Gehilfen- und Jahreskarten bezieht der Pächter gegen Gebühr vom Departement Bau, Verkehr und Umwelt. 1)
 3
 Das Departement Bau, Verkehr und Umwelt kann dem Pächter Wochen- und
 Tageskarten zu 50 % des aufgedruckten Endpreises abgeben. Die Einnahmen aus
@@ -255,16 +253,16 @@ gleichzeitig als Freiangler fischen.
 
 § 14
 Standort des Fischers
-Soweit der Revierbeschrieb nichts anderes bestimmt, darf der Inhaber einer Jahres, Wochen- oder Tageskarte nur vom Ufer aus fischen. Dagegen ist das Waten und
-die Verwendung von Watstiefeln gestattet. Inseln, die durch Waten erreicht werden
-können, sind dem Ufer gleichgestellt.
+Soweit der Revierbeschrieb nichts anderes bestimmt, darf der Inhaber einer
+Jahres-, Wochen- oder Tageskarte nur vom Ufer aus fischen. Dagegen ist das Waten
+und die Verwendung von Watstiefeln gestattet. Inseln, die durch Waten erreicht
+werden können, sind dem Ufer gleichgestellt.
 
 1
 
 § 15 1) Angelfischerei
 Die Angelfischerei in Rhein, Aare, Limmat und Reuss sowie im Hallwilersee ist
-während des ganzen Jahres gestattet. In den übrigen Fliessgewässern ist die
-Angelfischerei während der Monate Oktober bis und mit Februar verboten.
+während des ganzen Jahres gestattet. In den übrigen Fliessgewässern ist die Angelfischerei während der Monate Oktober bis und mit Februar verboten.
 
 1
 
@@ -307,8 +305,7 @@ staatlichen Fischereiaufsehers vorzunehmen. 2)
 
 § 19 1) Kartenabgabe
 1
-Die Pächter von Fluss- und Bachrevieren sind verpflichtet, die ihnen
-zukommenden Jahreskarten abzugeben, soweit Nachfrage vorhanden ist.
+Die Pächter von Fluss- und Bachrevieren sind verpflichtet, die ihnen zukommenden Jahreskarten abzugeben, soweit Nachfrage vorhanden ist.
 § 20
 Kartenpreise
 Der Pächter darf Gehilfen- und Jahreskarten gegen Entgelt abgeben. Auf allen
@@ -408,14 +405,7 @@ ausgeübt werden. 1)
 § 26
 Freianglerrecht im Hallwilersee
 1
-Im Hallwilersee darf jedermann ohne
-Freianglerrecht ausüben.
-
-besondere
-
-Freianglerkarte
-
-das
+Im Hallwilersee darf jedermann ohne besondere Freianglerkarte das Freianglerrecht ausüben.
 
 3. Uferbetretung
 § 27
@@ -482,20 +472,18 @@ Gewinnung von Plankton
 Krebse
 1
 Die Pächter und Gehilfen dürfen in ihrem Revier Krebse fangen. Alle anderen
-Fischereiberechtigten dürfen den Krebsfang mit dem Einverständnis des
-Fischenzinhabers oder -pächters und mit Bewilligung des Departements Bau,
-Verkehr und Umwelt ausüben. 1)
+Fischereiberechtigten dürfen den Krebsfang mit dem Einverständnis des Fischenzinhabers oder -pächters und mit Bewilligung des Departements Bau, Verkehr und
+Umwelt ausüben. 1)
 2
 Krebse dürfen gefangen werden mit Krebstellern, Krebsreusen und von Hand.
 3
-... 2)
+… 2)
 § 31 1) Fischnährtiere, Plankton
 1
 Der Fang von Fischnährtieren und die Gewinnung von Plankton sind den Pächtern
 und Gehilfen in ihrem Revier gestattet. Die anderen Fischereiberechtigten bedürfen
-dazu neben dem Einverständnis des Fischenzinhabers oder -pächters einer
-Bewilligung des Departements Bau, Verkehr und Umwelt. Der Fang zu
-gewerblichen Zwecken ist in jedem Fall bewilligungspflichtig.
+dazu neben dem Einverständnis des Fischenzinhabers oder -pächters einer Bewilligung des Departements Bau, Verkehr und Umwelt. Der Fang zu gewerblichen
+Zwecken ist in jedem Fall bewilligungspflichtig.
 2
 Auf begründetes Gesuch hin kann das Departement Bau, Verkehr und Umwelt im
 Einvernehmen mit dem Fischenzinhaber oder -pächter weiteren Personen den Fang
@@ -554,7 +542,7 @@ Felchen (Hallwilersee-Balchen)
 4.
 Hechte
 1. Februar bis 30. April
-5 2) ...
+5 2) …
 6.
 Edel-, Dohlen- und Steinkrebs
 1. Oktober bis 15. Juli
@@ -579,61 +567,15 @@ Forellen im See
 7. 1) Barsche (Egli)
 8. 3) Aale
 50 cm
-
-1)
-
-2)
-
-3)
-
-10
-
-Fassung gemäss Verordnung vom 14. März 2001, in Kraft seit 1. Mai 2001 (AGS 2001
-S. 73).
-Aufgehoben durch Verordnung vom 3. Dezember 2008, in Kraft seit 1. April 2009
-(AGS 2009 S. 30).
-Fassung gemäss Verordnung vom 19. Oktober 2005, in Kraft seit 1. Januar 2006
-(AGS 2005 S. 675).
-
-935.111
+30 cm
 9. 1) Karpfen
-30 cm
-25 cm
 10. 1) Schleien
-11. 2) Barben im Bach
+25 cm
 30 cm
+11. 3) Barben im Bach
+12. 3) Barben im Fluss
 35 cm
-12. 2) Barben im Fluss
-13. 3) ...
-12 cm
-14. 2) Edelkrebs
-15. 4) Dohlen- und Steinkrebs
-9 cm
-2
-Fische und Krebse, die während ihrer Schonzeit gefangen werden oder die das
-festgesetzte Fangmindestmass nicht erreichen, sind sofort und mit aller Sorgfalt ins
-Gewässer zurückzuversetzen. Die Angel ist von der Schnur abzuschneiden, wenn sie
-sich nicht ohne Verletzung des gefangenen Fisches aus diesem lösen lässt.
-§ 34 2) Verbotsstrecken
-Im Bereich von Zuflüssen und technischen Anlagen kann das Departement Bau,
-Verkehr und Umwelt die Fischerei zeitlich und örtlich beschränken. Solche Verbotsstrecken werden durch Verbotstafeln bezeichnet.
-
-1
-
-§ 35 2) Aufzuchtanlagen
-1
-Das Departement Bau, Verkehr und Umwelt kann die Pächter von Zuchtgewässern
-zur Errichtung und zum Betrieb eigener Fischbrutanstalten verpflichten.
-§ 36 2) Laichfischfang
-1
-Während ihrer Schonzeit dürfen Fische nur zur Gewinnung des für die Fischzucht
-erforderlichen Brutmaterials und nur mit besonderer, pro Fischereijahr gültiger
-Bewilligung des Departements Bau, Verkehr und Umwelt gefangen werden. Die
-Bewilligung nennt die erlaubten Fanggeräte.
-§ 37 2) Bestandesregulierungen
-1
-Das Departement Bau, Verkehr und Umwelt kann die Befischung der Fluss- und
-Hallwilerseereviere mit Netzen anordnen.
+13. 4) …
 
 1)
 
@@ -643,72 +585,102 @@ Hallwilerseereviere mit Netzen anordnen.
 
 4)
 
+10
+
 Fassung gemäss Verordnung vom 14. März 2001, in Kraft seit 1. Mai 2001 (AGS 2001
 S. 73).
+Aufgehoben durch Verordnung vom 3. Dezember 2008, in Kraft seit 1. April 2009
+(AGS 2009 S. 30).
 Fassung gemäss Verordnung vom 19. Oktober 2005, in Kraft seit 1. Januar 2006
 (AGS 2005 S. 675).
 Aufgehoben durch Verordnung vom 3. Dezember 2008, in Kraft seit 1. April 2009
 (AGS 2009 S. 30).
-Eingefügt durch Verordnung vom 19. Oktober 2005, in Kraft seit 1. Januar 2006
-(AGS 2005 S. 675).
-
-11
 
 935.111
-§ 38 1) Kontrolle von Netzen und Reusen
+14. 1) Edelkrebs
+12 cm
+9 cm
+15. 1) Dohlen- und Steinkrebs
+2
+Fische und Krebse, die während ihrer Schonzeit gefangen werden oder die das
+festgesetzte Fangmindestmass nicht erreichen, sind sofort und mit aller Sorgfalt ins
+Gewässer zurückzuversetzen. Die Angel ist von der Schnur abzuschneiden, wenn sie
+sich nicht ohne Verletzung des gefangenen Fisches aus diesem lösen lässt.
+§ 34 1) Verbotsstrecken
+Im Bereich von Zuflüssen und technischen Anlagen kann das Departement Bau,
+Verkehr und Umwelt die Fischerei zeitlich und örtlich beschränken. Solche Verbotsstrecken werden durch Verbotstafeln bezeichnet.
+
 1
+
+§ 35 1) Aufzuchtanlagen
+1
+Das Departement Bau, Verkehr und Umwelt kann die Pächter von Zuchtgewässern
+zur Errichtung und zum Betrieb eigener Fischbrutanstalten verpflichten.
+§ 36 1) Laichfischfang
+1
+Während ihrer Schonzeit dürfen Fische nur zur Gewinnung des für die Fischzucht
+erforderlichen Brutmaterials und nur mit besonderer, pro Fischereijahr gültiger
+Bewilligung des Departements Bau, Verkehr und Umwelt gefangen werden. Die
+Bewilligung nennt die erlaubten Fanggeräte.
+§ 37 1) Bestandesregulierungen
+Das Departement Bau, Verkehr und Umwelt kann die Befischung der Fluss- und
+Hallwilerseereviere mit Netzen anordnen.
+
+1
+
+§ 38 2) Kontrolle von Netzen und Reusen
 Ausgelegte Netze und Reusen sind täglich zu kontrollieren.
-§ 39 1) Fangzahlbeschränkung
+
+1
+
+§ 39 2) Fangzahlbeschränkung
 In Flussrevieren und im Hallwilersee dürfen die Inhaber von Jahres-, Wochen- und
 Tageskarten sowie die Freiangler pro Tag höchstens 6 Edel- oder Gutfische
 (Forellen, Äschen, Hechte) fangen.
-1
-
-7. Schutz der Lebensräume
-§ 40 2) Refugien
-1
-Erstellt ein Pächter in seinem Revier Hegeplätze (Refugien), Laichplätze usw., hat
-er sie nach Ablauf der Pachtperiode ohne Entgelt zu belassen.
-§ 41 2) Laufen lassen von Wassergeflügel
-Die Halter von Wassergeflügel (Enten, Gänse usw.) sind verpflichtet, durch
-geeignete Massnahmen zu verhindern, dass diese Tiere in der Zeit vom 1. Oktober
-bis zum 30. April in die öffentlichen Fliessgewässer mit Ausnahme der Flüsse
-(Aare, Limmat, Reuss, Rhein) gelangen können.
-
-1
-
-§ 42
-Technische Eingriffe
-Für die fischereirechtliche Bewilligung technischer Eingriffe, welche die Gewässer
-oder ihren Wasserhaushalt, die Wasserläufe oder die Ufer und den Grund der
-Gewässer verändern, ist das Departement Bau, Verkehr und Umwelt zuständig.
-Allfällige Kosten für fischereiliche Massnahmen sind dem Bewilligungsnehmer
-aufzuerlegen. 2)
-2
-Die Vornahme bewilligter technischer Eingriffe ist mindestens 10 Tage vor deren
-Ausführung dem Departement Bau, Verkehr und Umwelt zu melden. Bei nichtstaatlichen Fischenzen gilt die Meldepflicht auch gegenüber dem Fischenzinhaber. 2)
 1
 
 1)
 
 2)
 
-12
-
-Fassung gemäss Verordnung vom 14. März 2001, in Kraft seit 1. Mai 2001 (AGS 2001
-S. 73).
 Fassung gemäss Verordnung vom 19. Oktober 2005, in Kraft seit 1. Januar 2006
 (AGS 2005 S. 675).
+Fassung gemäss Verordnung vom 14. März 2001, in Kraft seit 1. Mai 2001 (AGS 2001
+S. 73).
+
+11
 
 935.111
+7. Schutz der Lebensräume
+§ 40 1) Refugien
+1
+Erstellt ein Pächter in seinem Revier Hegeplätze (Refugien), Laichplätze usw., hat
+er sie nach Ablauf der Pachtperiode ohne Entgelt zu belassen.
+§ 41 1) Laufen lassen von Wassergeflügel
+1
+Die Halter von Wassergeflügel (Enten, Gänse usw.) sind verpflichtet, durch
+geeignete Massnahmen zu verhindern, dass diese Tiere in der Zeit vom 1. Oktober
+bis zum 30. April in die öffentlichen Fliessgewässer mit Ausnahme der Flüsse
+(Aare, Limmat, Reuss, Rhein) gelangen können.
+§ 42
+Technische Eingriffe
+Für die fischereirechtliche Bewilligung technischer Eingriffe, welche die Gewässer
+oder ihren Wasserhaushalt, die Wasserläufe oder die Ufer und den Grund der
+Gewässer verändern, ist das Departement Bau, Verkehr und Umwelt zuständig.
+Allfällige Kosten für fischereiliche Massnahmen sind dem Bewilligungsnehmer
+aufzuerlegen. 1)
+2
+Die Vornahme bewilligter technischer Eingriffe ist mindestens 10 Tage vor deren
+Ausführung dem Departement Bau, Verkehr und Umwelt zu melden. Bei nichtstaatlichen Fischenzen gilt die Meldepflicht auch gegenüber dem Fischenzinhaber. 1)
 3
-
 Für die Behandlung von Gesuchen um Erteilung einer fischereirechtlichen
 Bewilligung gemäss den Art. 8 und 9 des Bundesgesetzes über die Fischerei vom
-21. Juni 1991 1) und die Ausübung der damit verbundenen Aufsichts- und
+21. Juni 1991 2) und die Ausübung der damit verbundenen Aufsichts- und
 Kontrollfunktionen wird eine Gebühr zwischen Fr. 50.– und Fr. 5'000.– erhoben.
-Die Gebühr wird nach dem Aufwand bemessen. 2)
-§ 43 3) Bachreinigungen
+Die Gebühr wird nach dem Aufwand bemessen. 3)
+1
+
+§ 43 1) Bachreinigungen
 1
 Während der Forellenschonzeit dürfen Bachreinigungen jeglicher Art nur mit
 Bewilligung des Departements Bau, Verkehr und Umwelt vorgenommen werden.
@@ -718,22 +690,32 @@ Bewilligung des Departements Bau, Verkehr und Umwelt vorgenommen werden.
 Fischereijahr
 1
 Das Fischereijahr fällt mit dem Kalenderjahr zusammen.
+1)
+
+2)
+3)
+
+12
+
+Fassung gemäss Verordnung vom 19. Oktober 2005, in Kraft seit 1. Januar 2006
+(AGS 2005 S. 675).
+SR 923.0
+Eingefügt durch Verordnung vom 20. November 1996, in Kraft seit 1. Januar 1997
+(AGS 1996 S. 395).
+
+935.111
 § 45
 Ausweispflicht
-Jeder Fischer ist verpflichtet, beim Fischen sein Patent oder seine Fischerkarte
-zusammen mit einem Personalausweis bei sich zu haben und sie den
-Aufsichtsorganen oder denjenigen, die sich als Fischereiberechtigte ausweisen, auf
-Verlangen vorzuweisen.
-
 1
-
+Jeder Fischer ist verpflichtet, beim Fischen sein Patent oder seine Fischerkarte
+zusammen mit einem Personalausweis bei sich zu haben und sie den Aufsichtsorganen oder denjenigen, die sich als Fischereiberechtigte ausweisen, auf Verlangen
+vorzuweisen.
 § 46
 Fischereistatistik
 Jeder Fischer ist verpflichtet, über die von ihm gefangenen Fische und Krebse
 genaue Kontrolle nach Massgabe des ihm abgegebenen Statistikformulars zu führen.
 Die Freiangler haben diese Fangstatistik jährlich dem zuständigen Bezirksamt
-zuhanden des Departements Bau, Verkehr und Umwelt, die übrigen
-Fischereiberechtigten dem Fischenzinhaber oder -pächter einzureichen. 3)
+zuhanden des Departements Bau, Verkehr und Umwelt, die übrigen Fischereiberechtigten dem Fischenzinhaber oder -pächter einzureichen. 1)
 2
 Der Freiangler, welcher seine Fischfangstatistik nicht abliefert, hat im folgenden
 Jahr keinen Anspruch auf eine Freianglerkarte. Die Fischenzinhaber oder -pächter
@@ -742,49 +724,45 @@ für das vorangegangene Fischereijahr abhängig machen.
 3
 Jeder Fischenzinhaber und -pächter ist verpflichtet, bis spätestens Ende Februar
 dem Departement Bau, Verkehr und Umwelt auf besonderem Formular eine Zusammenstellung der Fangstatistiken der betreffenden Fischenz im abgelaufenen
-Fischereijahr einzureichen. 3)
+Fischereijahr einzureichen. 1)
+4
+Die einzelnen Statistikformulare sind vom Fischenzinhaber oder -pächter während
+mindestens 10 Jahren aufzubewahren und der Fischereiaufsichtsbehörde auf
+Verlangen vorzuweisen.
 1
 
+§ 47 1) Departement Bau, Verkehr und Umwelt
+Dem Departement Bau, Verkehr und Umwelt obliegt die Aufsicht über die
+Fischerei im Kanton.
+
+1
+
+§ 48 1) Fischereikommission
+Als beratendes Organ des Departements Bau, Verkehr und Umwelt in Fachfragen
+wählt der Regierungsrat auf je 4 Jahre eine Fischereikommis-sion und deren Präsidenten.
+1
+
+§ 49 1) Fischereiaufsicht
+1
+Den vom Departement Bau, Verkehr und Umwelt für bestimmte Gebiete ernannten
+und instruierten staatlichen Fischereiaufsehern obliegt die unmittelbare Aufsicht
+über die Ausübung der Fischerei.
+
 1)
-2)
 
-3)
-
-SR 923.0
-Eingefügt durch Verordnung vom 20. November 1996, in Kraft seit 1. Januar 1997
-(AGS 1996 S. 395).
 Fassung gemäss Verordnung vom 19. Oktober 2005, in Kraft seit 1. Januar 2006
 (AGS 2005 S. 675).
 
 13
 
 935.111
-4
-
-Die einzelnen Statistikformulare sind vom Fischenzinhaber oder -pächter während
-mindestens 10 Jahren aufzubewahren und der Fischereiaufsichtsbehörde auf
-Verlangen vorzuweisen.
-
-§ 47 1) Departement Bau, Verkehr und Umwelt
-1
-Dem Departement Bau, Verkehr und Umwelt obliegt die Aufsicht über die
-Fischerei im Kanton.
-§ 48 1) Fischereikommission
-1
-Als beratendes Organ des Departements Bau, Verkehr und Umwelt in Fachfragen
-wählt der Regierungsrat auf je 4 Jahre eine Fischereikommis-sion und deren Präsidenten.
-§ 49 1) Fischereiaufsicht
-1
-Den vom Departement Bau, Verkehr und Umwelt für bestimmte Gebiete ernannten
-und instruierten staatlichen Fischereiaufsehern obliegt die unmittelbare Aufsicht
-über die Ausübung der Fischerei.
 2
+
 Die privaten Fischereiaufseher üben ihre Tätigkeit nach Instruktion des
 Departements Bau, Verkehr und Umwelt in einem bestimmten Gebiet aus. Sie
 werden auf Vorschlag des Fischenzinhabers oder -pächters nach Genehmigung
 durch das Departement Bau, Verkehr und Umwelt vom zuständigen Bezirksamt in
-Pflicht genommen und erhalten einen Ausweis. Sie sind verpflichtet, die
-periodischen Fischereiaufseherkurse des Departements Bau, Verkehr und Umwelt zu
+Pflicht genommen und erhalten einen Ausweis. Sie sind verpflichtet, die periodischen Fischereiaufseherkurse des Departements Bau, Verkehr und Umwelt zu
 besuchen. Bei Nichtbesuch der Instruktionskurse kann das Departement Bau,
 Verkehr und Umwelt dem Fischereiaufseher den Ausweis entziehen.
 
@@ -792,9 +770,25 @@ Verkehr und Umwelt dem Fischereiaufseher den Ausweis entziehen.
 § 50 1) Strafen
 1
 Widerhandlungen gegen die Bestimmungen dieser Verordnung und die sich darauf
-stützenden Verfügungen oder Entscheide werden, soweit nicht die
-Strafbestimmungen des Bundesgesetzes über die Fischerei (BGF) vom 21. Juni
-1991 2) Anwendung finden, mit Busse bis Fr. 500.– bestraft.
+stützenden Verfügungen oder Entscheide werden, soweit nicht die Strafbestimmungen des Bundesgesetzes über die Fischerei (BGF) vom 21. Juni 1991 2)
+Anwendung finden, mit Busse bis Fr. 500.– bestraft.
+§ 51
+Mitteilung von Strafentscheiden
+Sämtliche Einstellungsverfügungen, Strafbefehle und Urteile in Fischereistrafsachen sind innerhalb der Rechtsmittelfrist auch dem Departement Bau,
+Verkehr und Umwelt zuzustellen. 1)
+2
+Dem Anzeiger ist vom Eintritt der Rechtskraft des Strafbefehls oder des Urteils
+Mitteilung zu machen.
+1
+
+§ 52
+Inkrafttreten
+1
+Die §§ 1, 2, 6, 7, 8, 16, 17, 18, 19, 20, 21, 22, 35, 40 und 44 dieser Verordnung,
+soweit sie sich auf die Neuverpachtung der aargauischen Staatsfischenzreviere für
+die Pachtperiode vom 1. Januar 1978 bis 31. Dezember 1985 beziehen, treten acht
+Tage nach der Veröffentlichung in der Gesetzessammlung, die übrigen
+Bestimmungen am 1. Januar 1978 in Kraft.
 
 1)
 
@@ -807,50 +801,16 @@ Fassung gemäss Verordnung vom 19. Oktober 2005, in Kraft seit 1. Januar 2006
 SR 923.0
 
 935.111
-§ 51
-Mitteilung von Strafentscheiden
-1
-Sämtliche Einstellungsverfügungen, Strafbefehle und Urteile in Fischereistrafsachen sind innerhalb der Rechtsmittelfrist auch dem Departement Bau,
-Verkehr und Umwelt zuzustellen. 1)
-2
-Dem Anzeiger ist vom Eintritt der Rechtskraft des Strafbefehls oder des Urteils
-Mitteilung zu machen.
-§ 52
-Inkrafttreten
-1
-Die §§ 1, 2, 6, 7, 8, 16, 17, 18, 19, 20, 21, 22, 35, 40 und 44 dieser Verordnung,
-soweit sie sich auf die Neuverpachtung der aargauischen Staatsfischenzreviere für
-die Pachtperiode vom 1. Januar 1978 bis 31. Dezember 1985 beziehen, treten acht
-Tage nach der Veröffentlichung in der Gesetzessammlung, die übrigen
-Bestimmungen am 1. Januar 1978 in Kraft.
 § 53
 Aufhebung bisherigen Rechts
 1
 Die aargauische Vollziehungsverordnung vom 18. August 1913 zum Bundesgesetz
-betreffend die Fischerei 2), die Verordnung vom 21. September 1926 über das
-Laufenlassen der Enten in öffentlichen Gewässern 3) und die Verordnung vom
-25. August 1961 über die Festsetzung der Mindestmasse für den Fischfang 4) sind
+betreffend die Fischerei 1), die Verordnung vom 21. September 1926 über das
+Laufenlassen der Enten in öffentlichen Gewässern 2) und die Verordnung vom
+25. August 1961 über die Festsetzung der Mindestmasse für den Fischfang 3) sind
 aufgehoben.
-
-1)
-
-2)
-3)
-4)
-
-Fassung gemäss Verordnung vom 19. Oktober 2005, in Kraft seit 1. Januar 2006
-(AGS 2005 S. 675).
-AGS Bd. 2 S. 50; Bd. 6 S. 305; Bd. 7 S. 343
-AGS Bd. 2 S. 381
-AGS Bd. 5 S. 203; Bd. 7 S. 345
-
-15
-
-935.111
-
 § 54
 Übergangsrecht
-1
 Die nach bisherigem Recht am 30. September 1977 ablaufende Pachtperiode wird
 bis zum 31. Dezember 1977 verlängert, ohne dass dafür ein zusätzlicher Pachtzins
 geschuldet würde.
@@ -865,11 +825,12 @@ Der Sachkunde-Nachweis ist bis spätestens am 31. Dezember 2009 zu erbringen.
 Für die Zeit davor genügt es, dass die Kartenausgabestellen gemäss den §§ 4, 12, 13,
 22 und 24 dieser Verordnung die Nachweispflichtigen in geeigneter Form und nach
 den Weisungen des Departements Bau, Verkehr und Umwelt über den
-tierschutzgerechten Umgang mit Fischen und Krebsen informieren. 1)
+tierschutzgerechten Umgang mit Fischen und Krebsen informieren. 4)
 5
 Personen, die sich an der Versteigerung im Rahmen der Neuverpachtung der
 Staatsfischenzen für die Periode 2010–2017 beteiligen, haben ihre Sachkunde mit
-der Bewerbung nachzuweisen. 1)
+der Bewerbung nachzuweisen. 4)
+1
 
 Aarau, den 26. September 1977
 
@@ -882,8 +843,14 @@ SUTER
 Veröffentlichung: 15. Oktober 1977
 
 1)
+2)
+3)
+4)
 
-16
-
+AGS Bd. 2 S. 50; Bd. 6 S. 305; Bd. 7 S. 343
+AGS Bd. 2 S. 381
+AGS Bd. 5 S. 203; Bd. 7 S. 345
 Eingefügt durch Verordnung vom 3. Dezember 2008, in Kraft seit 1. April 2009 (AGS 2009
 S. 30).
+
+15
