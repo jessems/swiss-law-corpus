@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Ordinanza del 16 marzo 2007 concernente il trapianto di organi, tessuti e cellule umani (Ordinanza sui trapianti)"
 lang: "it"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20100201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20100201-it-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20110901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 concernente il trapianto di organi, tessuti e cellule umani
 (Ordinanza sui trapianti)
-del 16 marzo 2007 (Stato 1° febbraio 2010)
+del 16 marzo 2007 (Stato 1° settembre 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 3, 8 capoverso 8, 9 capoverso 2, 10 capoverso 3,
@@ -67,7 +67,7 @@ RU 2007 1961
 1
 RS 810.21
 2
-Nuovo testo giusta il n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008
+Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008
 (RU 2008 4461).
 
 1
@@ -448,8 +448,8 @@ a un trapianto autogeno deve annunciarlo all’Ufficio federale della sanità pu
 
 6
 
-Introdotto dal n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
-Introdotto dal n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
+Introdotto dal n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
+Introdotto dal n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
 
 Ordinanza sui trapianti
 
@@ -588,7 +588,7 @@ d.
 
 importanti conoscenze riguardanti gli effetti e gli effetti secondari della terapia immunosoppressiva e dell’influsso della compatibilità delle caratteristiche tissutali sulla funzione degli organi;
 
-Nuovo testo giusta il n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008
+Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008
 (RU 2008 4461).
 
 Ordinanza sui trapianti
@@ -676,7 +676,7 @@ il tipo di cellule importate o esportate e il loro numero in unità d’applicaz
 c.
 
 il Paese rispettivamente di provenienza o di destinazione.
-Nuovo testo giusta il n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008
+Nuovo testo giusta il n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008
 (RU 2008 4461).
 
 9
@@ -1379,8 +1379,8 @@ La presente ordinanza entra in vigore il 1° luglio 2007.
 
 [RU 1996 2309, 1999 1403, 2001 1508 3294 n. II 10, 2002 82]
 [RU 1996 2309, 1999 1403, 2001 1508 3294 n. II 10, 2002 82]
-Abrogato dal n. I dell'O del 10 set. 2008, con effetto dal 15 ott. 2008 (RU 2008 4461).
-Introdotto dal n. I dell'O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
+Abrogato dal n. I dell’O del 10 set. 2008, con effetto dal 15 ott. 2008 (RU 2008 4461).
+Introdotto dal n. I dell’O del 10 set. 2008, in vigore dal 15 ott. 2008 (RU 2008 4461).
 
 19
 
@@ -1394,9 +1394,10 @@ Allegato 117
 Direttive
 1.
 
-Direttive medico-etiche dell’Accademia svizzera delle scienze mediche
-concernenti l’accertamento della morte nel contesto del trapianto di organi,
-nella versione del 24 maggio 200518.
+Numero II 1 e 2 nonché numero III A–C delle Direttive medico-etiche
+dell’Accademia svizzera delle scienze mediche concernenti l’accertamento
+della morte nel contesto del trapianto di organi, nella versione del 24 maggio
+201118.
 
 2.
 
@@ -1417,12 +1418,12 @@ Direttive della World Marrow Donor Association nella versione del
 
 20
 
-Aggiornato dal n. I cpv. 1 dell'O del DFI del 12 gen. 2010, in vigore dal 1° feb. 2010
-(RU 2010 373).
-Il testo delle Direttive può essere visionato gratuitamente presso l’Ufficio federale
-della sanità pubblica, Divisione biomedicina, 3003 Berna. Può essere ottenuto presso
+Aggiornato dal n. I cpv. 1 dell’O del DFI del 12 gen. 2010 (RU 2010 373) e dal n. I
+dell’O del DFI del 15 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3797).
+Il testo delle Direttive può essere visionato gratuitamente presso l’Ufficio federale della
+sanità pubblica, Divisione biomedicina, 3003 Berna. Può essere ottenuto presso
 l’Accademia svizzera delle scienze mediche, Petersplatz 13, 4051 Basilea o richiamato
-dal sito Internet www.samw.ch (Rubrica Etica / Direttive).
+dal sito Internet www.samw.ch > Rubrica Etica > Direttive.
 Il testo delle Direttive può essere ottenuto dietro fattura oppure visionato a titolo gratuito
 presso l’Ufficio federale della sanità pubblica, Divisione biomedicina, 3003 Berna o
 richiamato dal sito Internet www.bag.admin.ch/transplantation/.
@@ -1456,7 +1457,7 @@ al periodo che si estende dal prelievo di organi fino al momento immediatamente 
 
 al prelievo, alla preparazione e alla conservazione di tessuti e cellule, eccettuate le cellule staminali del sangue, le disposizioni del capitolo 5 (eccettuato il n. 7) e del capitolo 6;
 
-Aggiornato dal n. I cpv. 1 dell'O del DFI del 12 gen. 2010, in vigore dal 1° feb. 2010
+Aggiornato dal n. I cpv. 1 dell’O del DFI del 12 gen. 2010, in vigore dal 1° feb. 2010
 (RU 2010 373).
 La guida («Guide sur la sécurité et l’assurance de qualité des organes, tissus et cellules,
 3e édition et addendum 2009») può essere ottenuta dietro fattura o visionata gratuitamente in lingua francese o inglese presso l’Ufficio federale della sanità pubblica,
@@ -1500,8 +1501,8 @@ Principi e direttrici della Buona prassi di fabbricazione secondo la Convenzione
 concernenti la fabbricazione dei prodotti farmaceutici, nella versione del
 gennaio 2009.
 
-Aggiornato dal n. II cpv. 1 dell'O del 10 set. 2008 (RU 2008 4461) e dal n. I cpv. 1
-dell'O del DFI del 12 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 373).
+Aggiornato dal n. II cpv. 1 dell’O del 10 set. 2008 (RU 2008 4461) e dal n. I cpv. 1
+dell’O del DFI del 12 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 373).
 GUCE n. L 262 del 14.10.2003, pag. 22. Il testo della direttiva può essere ottenuto dietro
 fattura presso l’Ufficio federale della sanità pubblica, Divisione biomedicina, visionato
 gratuitamente o richiamato sul sito Internet www.bag.admin.ch/transplantation/.
@@ -1510,10 +1511,10 @@ Medicinal Products for Human and Veterinary Use – Good Manufacturing Practices
 (2009)») può essere ottenuta dietro fattura o visionata gratuitamente presso l’Ufficio
 federale della sanità pubblica, Divisione biomedicina, 3003 Berna o richiamata dal sito
 Internet www.bag.admin.ch/transplantation/.
-RS 0.812.101. Il testo di questi principi e di queste direttrici può essere ottenuto dietro
-fattura o visionato gratuitamente presso l’Ufficio federale della sanità pubblica,
-Divisione biomedicina, 3003 Berna o richiamato dal sito Internet
-www.bag.admin.ch/transplantation/.
+RS 0.812.101. Il testo delle Direttive può essere visionato gratuitamente presso l’Ufficio
+federale della sanità pubblica, Divisione biomedicina, 3003 Berna. Può essere ottenuto
+presso l’Accademia svizzera delle scienze mediche, Petersplatz 13, 4051 Basilea o
+richiamato dal sito Internet www.samw.ch > Rubrica Etica > Direttive.
 
 Ordinanza sui trapianti
 
@@ -1542,7 +1543,7 @@ norme internazionali concernenti il prelievo, la preparazione, l’analisi, la
 conservazione, la selezione e la consegna di sangue del cordone ombelicale,
 nella versione del dicembre 200829.
 
-Nuovo testo giusta il n. I cpv. 2 dell'O del DFI del 12 gen. 2010, in vigore dal
+Nuovo testo giusta il n. I cpv. 2 dell’O del DFI del 12 gen. 2010, in vigore dal
 1° feb. 2010 (RU 2010 373).
 Il testo dei «FACT-JACIE International Standards for Cellular Therapy Product
 Collection, Processing, and Administration» può essere ottenuto dietro fattura o visionato
@@ -1601,8 +1602,8 @@ purché non si tratti di persone affette da retinoblastoma, da neoplasie ematolo
 
 24
 
-Aggiornato dal n. II cpv. 1 dell'O del 10 set. 2008 (RU 2008 4461) e dal n. I cpv. 1
-dell'O del DFI del 12 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 373).
+Aggiornato dal n. II cpv. 1 dell’O del 10 set. 2008 (RU 2008 4461) e dal n. I cpv. 1
+dell’O del DFI del 12 gen. 2010, in vigore dal 1° feb. 2010 (RU 2010 373).
 
 Ordinanza sui trapianti
 
@@ -1907,54 +1908,10 @@ Allegato 7
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-
-1. Ordinanza del 17 ottobre 200131 sull’autorizzazione dei medicamenti
-Art. 1
-…
-Art. 48a
-…
-
-2. Ordinanza del 17 ottobre 200132 sui medicamenti
-Art. 1 cpv. 1bis e 1ter
-…
-Art. 44d
-…
-Art. 19 rubrica
-…
-Art. 19a
-…
-
-3. Ordinanza del 17 ottobre 200133 sulla pubblicità dei medicamenti
-Art. 1 rubrica e cpv. 1bis
-…
+…31
 
 31
-32
-33
 
 30
 
-RS 812.212.1. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 812.212.21. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 812.212.5. La modifica qui appresso é inserita nell’O menzionata.
-
-Ordinanza sui trapianti
-
-810.211
-
-4. Ordinanza del 17 ottobre 200134 sulle sperimentazioni cliniche con
-agenti terapeutici
-Art. 2 cpv. 1bis
-…
-
-34
-
-RS 812.214.2. La modifica qui appresso é inserita nell’O menzionata.
-
-31
-
-810.211
-
-32
-
-Medicina e dignità umana
+Le mod. possono essere consultate alla RU 2007 1961.

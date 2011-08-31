@@ -4,8 +4,8 @@ sr: "810.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/280"
 title: "Verordnung vom 16. März 2007 über die Transplantation von menschlichen Organen, Geweben und Zellen (Transplantationsverordnung)"
 lang: "de"
-version: "2010-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20100201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20100201-de-pdf-a.pdf"
+version: "2011-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/280/20110901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-280-20110901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Organen, Geweben und Zellen
 810.211
 
 (Transplantationsverordnung)
-vom 16. März 2007 (Stand am 1. Februar 2010)
+vom 16. März 2007 (Stand am 1. September 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 3, 8 Absatz 8, 9 Absatz 2, 10 Absatz 3,
@@ -466,9 +466,6 @@ Art. 16
 Transplantation von Organen
 
 Die Bewilligung für die Transplantation von Organen wird erteilt, wenn:
-
-7
-
 a.
 
 der Betrieb über eine fachtechnisch verantwortliche Person mit der notwendigen Sachkenntnis und Erfahrung verfügt, die in ihrem Tätigkeitsbereich
@@ -504,19 +501,23 @@ sind.
 5. Die gesundheitlich relevanten Erkenntnisse fliessen in die Information
 künftiger Lebendspenderinnen und -spender ein.
 
+Art. 17
+
+Lagerung von Geweben oder Zellen
+
+Die Bewilligung für die Lagerung von Geweben oder Zellen wird erteilt, wenn:
+
+7
+
 Eingefügt durch Ziff. I der V vom 10. Sept. 2008, in Kraft seit 15. Okt. 2008
 (AS 2008 4461).
 
 7
 
 810.211
-Art. 17
 
 Medizin und Menschenwürde
 
-Lagerung von Geweben oder Zellen
-
-Die Bewilligung für die Lagerung von Geweben oder Zellen wird erteilt, wenn:
 a.
 
 der Betrieb über eine fachtechnisch verantwortliche Person mit der notwendigen Sachkenntnis und Erfahrung verfügt, die in ihrem Tätigkeitsbereich
@@ -983,18 +984,19 @@ diagnostische Untersuchungen, die am betroffenen Paar oder am überzähligen Emb
 
 sene Bedenkzeit eingeräumt werden.
 
-14
-
-Transplantationsverordnung
-
-810.211
-
 7. Kapitel: Bewilligungsverfahren
 Art. 37
 
 Gesuch
 
 1 Das Gesuch um Erteilung einer Bewilligung ist beim BAG einzureichen.
+
+14
+
+Transplantationsverordnung
+
+810.211
+
 2 Für die Transplantation gentechnisch veränderter Organe, Gewebe oder Zellen im
 
 Rahmen eines klinischen Versuchs sind vorzulegen:
@@ -1061,6 +1063,9 @@ Wissenschaftliche Beurteilung von Bewilligungsgesuchen
 1 Das BAG kann für die wissenschaftliche Beurteilung von Bewilligungsgesuchen
 
 unabhängige Expertinnen und Experten oder unabhängige Gremien beiziehen.
+2 Es bringt Gutachten zu Gesuchen betreffend die Bewilligung klinischer Versuche
+
+der zuständigen Ethikkommission zur Kenntnis.
 
 11
 
@@ -1069,13 +1074,9 @@ SR 814.912
 15
 
 810.211
+Art. 39
 
 Medizin und Menschenwürde
-
-2 Es bringt Gutachten zu Gesuchen betreffend die Bewilligung klinischer Versuche
-
-der zuständigen Ethikkommission zur Kenntnis.
-Art. 39
 
 Konsultationsverfahren
 
@@ -1132,23 +1133,25 @@ Art. 43
 Veröffentlichung
 
 Das BAG veröffentlicht:
-a.
 
 16
+
+a.
 
 einmal jährlich die Inhaberinnen und Inhaber von Bewilligungen mit der
 Umschreibung der bewilligten Tätigkeit;
 
-Transplantationsverordnung
-
 b.
+
+innerhalb von 30 Tagen die Entscheide über Erteilung, Entzug oder Sistierung der Bewilligung und die Mitteilungen betreffend das Erlöschen der
+Bewilligung.
+
+Transplantationsverordnung
 
 Art. 44
 
 810.211
 
-innerhalb von 30 Tagen die Entscheide über Erteilung, Entzug oder Sistierung der Bewilligung und die Mitteilungen betreffend das Erlöschen der
-Bewilligung.
 Technische Vorschriften über das Bewilligungs- und Meldewesen
 
 Das Eidgenössische Departement des Innern kann technische Vorschriften über das
@@ -1211,12 +1214,6 @@ e.
 
 Meldung von Spenderinnen und Spendern an die Nationale Zuteilungsstelle;
 
-17
-
-810.211
-
-Medizin und Menschenwürde
-
 f.
 
 Meldung von Organtransplantationen an die Nationale Zuteilungsstelle;
@@ -1228,6 +1225,13 @@ Information von Gewebe- und Zellbanken über Spenderinnen und Spender.
 2 Sie ist zuständig für die Qualitätssicherung und Kontrolle der in Absatz 1 aufge-
 
 führten Prozesse.
+
+17
+
+810.211
+
+Medizin und Menschenwürde
+
 3 Sie arbeitet mit der Nationalen Zuteilungsstelle, anderen Transplantationszentren,
 
 den Spitälern sowie mit Gewebe- und Zellbanken zusammen.
@@ -1283,6 +1287,12 @@ tionen sowie internationale Organisationen weitergeben.
 3 Alle Datenbearbeitungen sowie die Rechte der Personen, deren Daten bearbeitet
 
 werden, richten sich nach dem Bundesgesetz vom 19. Juni 199212 über den Datenschutz.
+Art. 49
+
+Datensicherheit
+
+Die mit dem Vollzug beauftragten Stellen treffen die nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen und technischen Massnahmen, um die bearbeiteten Personendaten vor Verlust und unbefugter Bearbeitung,
+Kenntnisnahme oder Entwendung durch Dritte zu schützen. Sie erstellen namentlich
 
 12
 
@@ -1292,14 +1302,8 @@ SR 235.1
 
 Transplantationsverordnung
 
-Art. 49
-
 810.211
 
-Datensicherheit
-
-Die mit dem Vollzug beauftragten Stellen treffen die nach den datenschutzrechtlichen Bestimmungen erforderlichen organisatorischen und technischen Massnahmen, um die bearbeiteten Personendaten vor Verlust und unbefugter Bearbeitung,
-Kenntnisnahme oder Entwendung durch Dritte zu schützen. Sie erstellen namentlich
 die nach der Verordnung vom 14. Juni 199313 zum Bundesgesetz über den Datenschutz notwendigen Bearbeitungsreglemente.
 
 3. Abschnitt: Stammzellenregister
@@ -1336,8 +1340,6 @@ Meldepflicht
 tet, muss diese der Stiftung melden.
 2 Die Meldung erfolgt in pseudonymisierter Form und umfasst namentlich:
 
-13
-
 a.
 
 den Code der Spenderinnen und Spender;
@@ -1358,6 +1360,14 @@ e.
 
 die Gewebemerkmale.
 
+9. Kapitel: Schlussbestimmungen
+Art. 53
+
+Nachführung der Anhänge
+
+Das Eidgenössische Departement des Innern kann die Anhänge 1–6 entsprechend
+der internationalen oder der technischen Entwicklung nachführen. Es nimmt Nach13
+
 SR 235.11
 
 19
@@ -1366,13 +1376,7 @@ SR 235.11
 
 Medizin und Menschenwürde
 
-9. Kapitel: Schlussbestimmungen
-Art. 53
-
-Nachführung der Anhänge
-
-Das Eidgenössische Departement des Innern kann die Anhänge 1–6 entsprechend
-der internationalen oder der technischen Entwicklung nachführen. Es nimmt Nachführungen, die sich als technische Handelshemmnisse auswirken können, im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement vor.
+führungen, die sich als technische Handelshemmnisse auswirken können, im Einvernehmen mit dem Eidgenössischen Volkswirtschaftsdepartement vor.
 Art. 54
 
 Aufhebung bisherigen Rechts
@@ -1432,7 +1436,9 @@ Anhang 118
 Richtlinien
 1.
 
-Medizinisch-ethische Richtlinien der Schweizerischen Akademie der Medizinischen Wissenschaften zur Feststellung des Todes mit Bezug auf Organtransplantationen in der Fassung vom 24. Mai 200519.
+Ziffer II 1 und 2 sowie Ziffer III A–C der Medizinisch-ethischen Richtlinien
+der Schweizerischen Akademie der Medizinischen Wissenschaften zur Feststellung des Todes mit Bezug auf Organtransplantationen in der Fassung
+vom 24. Mai 201119.
 
 2.
 
@@ -1445,17 +1451,15 @@ Richtlinien der World Marrow Donor Association in der Fassung vom
 
 18
 
-Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 12. Jan. 2010, in Kraft seit
-1. Febr. 2010 (AS 2010 373).
+Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 12. Jan. 2010 (AS 2010 373) und
+Ziff. I der V des EDI vom 15. Aug. 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3797).
 Der Text der Richtlinien kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
-3003 Bern, kostenlos eingesehen werden. Er kann bei der Schweizerischen Akademie der
-Medizinischen Wissenschaften, Petersplatz 13, 4051 Basel, bezogen oder unter der
-Internetadresse www.samw.ch (Rubrik Ethik / Richtlinien) abgerufen werden.
+3003 Bern kostenlos eingesehen werden. Er kann bei der Schweizerischen Akademie der
+Medizinischen Wissenschaften, Petersplatz 13, 4051 Basel, bezogen oder unter der Internetadresse www.samw.ch > Ethik > Richtlinien abgerufen werden.
 Der Text der Leitlinie kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
-3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der
-Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
+3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
 Der Text der Richtlinien kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
-3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
+3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
 
 19
 
@@ -1500,7 +1504,7 @@ Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 12. Jan. 2010, in Kraft seit
 1. Febr. 2010 (AS 2010 373).
 Der Text des Ratgebers («Guide sur la sécurité et l’assurance de qualité des organes,
 tissus et cellules», 3e édition et addendum 2009) kann beim Bundesamt für Gesundheit,
-Abteilung Biomedizin, 3003 Bern, kostenlos eingesehen oder gegen Verrechnung in französischer oder englischer Sprache bezogen werden.
+Abteilung Biomedizin, 3003 Bern kostenlos eingesehen oder gegen Verrechnung in französischer oder englischer Sprache bezogen werden.
 
 Transplantationsverordnung
 
@@ -1534,14 +1538,14 @@ Grundsätze und Leitlinien der Guten Herstellungspraxis nach dem Übereinkommen 
 Bereinigt gemäss Ziff. II Abs. 2 der V vom 10. Sept. 2008 (AS 2008 4461) und Ziff. I
 Abs. 1 der V des EDI vom 12. Jan. 2010, in Kraft seit 1. Febr. 2010 (AS 2010 373).
 ABl. L 262 vom 14.10.2003, S. 22. Der Text der Richtlinie kann beim Bundesamt für
-Gesundheit, Abteilung Biomedizin, 3003 Bern, gegen Verrechnung bezogen, kostenlos
-eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/
-abgerufen werden.
+Gesundheit, Abteilung Biomedizin, 3003 Bern gegen Verrechnung bezogen, kostenlos
+eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen
+werden.
 Der Text des Leitfadens «Rules Governing Medicinal Products in the European Union,
 Volume 4: Medicinal Products for Human and Veterinary Use – Good Manufacturing
 Practices (2009)» kann beim Bundesamt für Gesundheit, Abteilung Biomedizin,
-3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
-SR 0.812.101. Der Text der Grundsätze und Leitlinien kann beim Bundesamt für Gesundheit, Abteilung Biomedizin, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen
+3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
+SR 0.812.101. Der Text der Grundsätze und Leitlinien kann beim Bundesamt für Gesundheit, Abteilung Biomedizin, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen
 werden.
 
 23
@@ -1579,10 +1583,10 @@ Auswahl und Abgabe von Nabelschnurblut, in der Fassung vom Dezember
 Fassung gemäss Ziff. I Abs. 2 der V des EDI vom 12. Jan. 2010, in Kraft seit
 1. Febr. 2010 (AS 2010 373).
 Der Text der «FACT-JACIE International Standards for Cellular Therapy Product
-Collection, Processing, and Administration» kann beim Bundesamt für Gesundheit, Abteilung Biomedizin, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen oder
+Collection, Processing, and Administration» kann beim Bundesamt für Gesundheit, Abteilung Biomedizin, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen oder
 unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
 Der Text der «NetCord FACT International Standards for Cord Blood Collection, Processing, Testing, Banking, Selection, and Release» kann beim Bundesamt für Gesundheit,
-Abteilung Biomedizin, 3003 Bern, gegen Verrechnung bezogen, kostenlos eingesehen
+Abteilung Biomedizin, 3003 Bern gegen Verrechnung bezogen, kostenlos eingesehen
 oder unter der Internetadresse www.bag.admin.ch/transplantation/ abgerufen werden.
 
 Transplantationsverordnung
@@ -1899,57 +1903,24 @@ Laboratorium zur Bestimmung der Immunsuppressiva-Serumspiegel.
 
 30
 
-810.211
-
 Transplantationsverordnung
 
+810.211
 Anhang 7
 (Art. 55)
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-
-1. Arzneimittel-Bewilligungsverordnung vom 17. Oktober 200132
-Art. 1
-…
-Art. 48a
-…
-
-2. Arzneimittelverordnung vom 17. Oktober 200133
-Art. 1 Abs. 1bis und 1ter
-…
-Art. 44d
-…
-Art. 19 Sachüberschrift
-…
-Art. 19a
-…
-
-3. Arzneimittel-Werbeverordnung vom 17. Oktober 200134
-Art. 1 Sachüberschrift und Abs. 1bis
-…
+…32
 
 32
-33
-34
 
-SR 812.212.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 812.212.21. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 812.212.5. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+Die Änderungen können unter AS 2007 1961 konsultiert werden.
 
 31
 
 810.211
 
-Medizin und Menschenwürde
-
-4. Verordnung vom 17. Oktober 200135
-über klinische Versuche mit Heilmitteln
-Art. 2 Abs. 1bis
-…
-
-35
-
 32
 
-SR 812.214.2. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
+Medizin und Menschenwürde
