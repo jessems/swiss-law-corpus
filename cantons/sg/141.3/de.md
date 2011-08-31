@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.3"
 title: "Geschäftsreglement der Regierung und der Staatskanzlei"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/80008/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/80010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16155"
 format: "pdf"
 ---
@@ -210,13 +210,15 @@ Gesundheitsdepartement
 Art. 26bis.18
 1
 In den Geschäftskreis des Gesundheitsdepartementes fallen:
-a) Spitäler, psychiatrische Kliniken und Heilstätten für Suchtkranke;
-b) Kantonsapotheke, kantonale Laboratorien und medizinische Institute;
+a) Spitäler, psychiatrische Kliniken und stationäre Einrichtungen der
+Suchthilfe;
+b) Kantonsapotheke, Zentrum für Labormedizin;
 c) medizinische Berufe und andere Berufe der Gesundheitspflege;
-d) Ausbildungsstätten für medizinische Berufe und andere Berufe der
 
-Gesundheitspflege;
-e) Hauspflege und Hauskrankenpflege;
+d) ...
+d bis) medizinische Laboratorien und medizinische Institute;
+d ter) Rettungs- und Transportdienste;
+e) Hilfe und Pflege zu Hause;
 f) Gesundheitsvorsorge;
 fbis) Verhütung und Bekämpfung des Alkoholmissbrauchs;
 g) Schularzt- und Schulzahnarztdienst;
@@ -225,7 +227,7 @@ i) Vorkehren gegen Gesundheitsschädigungen;
 ibis) Veterinärwesen;
 iter) Tierschutz;
 iquater) Hundepolizei;
-k) Forschung im Dienste der Gesundheit;
+k) Forschung im Dienst der Gesundheit;
 l) Heilmittel, Betäubungsmittel und Gifte;
 m) Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
 n) Gerichtsmedizin;
@@ -251,11 +253,11 @@ IV. Staatskanzlei
 Aufgaben
 a) im Allgemeinen
 Art. 34.22
-1 Die Staatskanzlei unterstützt Regierung und Kantonsrat durch Erledigung
+1
+Die Staatskanzlei unterstützt Regierung und Kantonsrat durch Erledigung
 der ihr durch Gesetz23 sowie ergänzende Anordnungen von Regierung und
 zuständigen Organen des Kantonsrates übertragenen Aufgaben.
-2
-Sie unterstützt den Regierungspräsidenten bei Erfüllung seiner Aufgaben.
+2 Sie unterstützt den Regierungspräsidenten bei Erfüllung seiner Aufgaben.
 b) im Besonderen
 Art. 35.24
 1
@@ -269,8 +271,7 @@ d) die Ausfertigung und der Versand der von der Regierung oder vom
 Regierungspräsidenten ausgehenden Schriftstücke;
 e) die Herausgabe der Gesetzessammlung, des Amtsblattes, des
 Staatskalenders und allfälliger weiterer Veröffentlichungen;
-bis
-e ) die Leitung von und die Mitwirkung in Rechtsetzungsvorhaben im
+ebis) die Leitung von und die Mitwirkung in Rechtsetzungsvorhaben im
 Auftrag der Regierung oder nach vereinbartem Leistungsauftrag mit dem
 zuständigen Departement;
 eter) die Vorprüfung von Erlassentwürfen der Departemente;
@@ -283,13 +284,15 @@ Art. 36.25
 1
 Die Dienststellen der kantonalen Verwaltung beziehen Büromaterial und drucksachen sowie Bürogeräte bei der Materialzentrale der Staatskanzlei.
 Art. 37. 26
+
 1
 
 V. Schlussbestimmung
 Vollzug;
 Aufhebung bisherigen Rechtes
 Art. 38.
-1 Dieses Reglement gelangt ab 1. Januar 1952 zur Anwendung. Das
+1
+Dieses Reglement gelangt ab 1. Januar 1952 zur Anwendung. Das
 Geschäftsreglement des Regierungsrates und der Staatskanzlei vom 7. August
 194227 wird aufgehoben.
 
@@ -339,9 +342,9 @@ Bekämpfung des Alkoholmissbrauchs vom 16. Dezember 1968, nGS 5, 544
 und Zuständigkeit der Departemente vom 1. April 1970, nGS 7, 57 (sGS
 141.33); Art. 2 des RRB über das Justiz- und Polizeidepartement vom 17.
 Dezember 1974, nGS 9, 881 (sGS 141.35); Art. 2 des RRB über das
+
 Gesundheitsdepartement vom 28. Mai 1980, nGS 15-19 (sGS 141.36); Art. 13
 der Bibliotheksverordnung vom 22. März 1983, nGS 18-34 (sGS 271.0,
-
 aufgehoben); Abschnitt II Ziff. 1 des Nachtrags zur NSV vom 29. Mai 1984,
 nGS 19-42 (sGS 671.1); Art. 3 der VV zum BG über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge vom 14. August 1984, nGS 19-66
@@ -363,7 +366,9 @@ Nachtrag vom 2. Mai 2007, nGS 42-59; VI. Nachtrag vom 30. Oktober 2007,
 nGS 42-101; VII. Nachtrag vom 25. August 2009, nGS 44-100; Art. 13 BRV
 vom 19. Oktober 2010, nGS 45-82 (sGS 121.11); Art. 14 der V über die
 Pflegefinanzierung vom 14. Dezember 2010, nGS 46-8 (sGS 331.21); Art. 39
-der StPV vom 23. November 2010, nGS 46-46 (sGS 962.11).
+der StPV vom 23. November 2010, nGS 46-46 (sGS 962.11); Art. 32 der V
+über den Betrieb privater Einrichtungen der Gesundheitspflege vom 21. Juni
+2011, nGS 46-95 (sGS 325.11).
 3 Fassung gemäss II. Nachtrag.
 4 Aufgehoben durch GeschO, sGS 141.2.
 5 Fassung gemäss II. Nachtrag.
@@ -380,7 +385,8 @@ Zuständigkeit der Departemente; aufgehoben durch II. Nachtrag.
 15 Fassung gemäss VI. Nachtrag.
 16 Fassung gemäss VI. Nachtrag.
 17 Geändert durch StPV.
-18 Fassung gemäss VI. Nachtrag.
+18 Geändert durch V über den Betrieb privater Einrichtungen der
+Gesundheitspflege.
 19 Aufgehoben durch RRB über das Justiz- und Polizeidepartement.
 20 Fassung gemäss VI. Nachtrag.
 21 Aufgehoben durch GeschO.
