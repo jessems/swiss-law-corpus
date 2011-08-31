@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.300"
 title: "Verordnung über die Defizitfinanzierung der Institutionen der Berufsbildung und weiterführender Bildungsangebote"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/51579/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/51584/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9773"
 format: "pdf"
 ---
@@ -37,13 +37,13 @@ len notwendigen Unterlagen dem Amt einzureichen, welches gemäss der
 Verordnung über die Berufsbildung und weiterführende Bildungsangebote
 für den betroffenen Bereich zuständig ist.
 Art. 5
-1
 Die beitragsberechtigten Institutionen verwenden für ihre Budgetierung Budgetierung
 und Rechnungslegung das harmonisierte Rechnungsmodell der öffentlichen Hand.
+1
 
 1) BR 110.100
 
-1.07.2008
+1.01.2012
 
 1
 
@@ -67,12 +67,13 @@ Anrechenbare
 Kosten
 
 Art. 6
-1
 Die Jahresrechnung ist mit allen für die Subventionsbemessung massgebenden Unterlagen insbesondere mit dem Beitragsgesuch, Listen der Lernenden, Klassenlisten und Stundenplänen bis spätestens drei Monate nach
 Rechnungsabschluss dem Amt einzureichen.
 2
 Ebenso sind für alle Beschäftigten der Schule Stellenpläne, Art und Anzahl der anrechenbaren Stellen, deren Besoldungsrahmen, das Beschäftigungsausmass, das Aufgabengebiet und die Ausbildungsanforderungen
 einzureichen.
+1
+
 Art. 7
 Vermögensbewertungen und Abschreibungen sind nach den Bestimmungen des Gesetzes über den Finanzhaushalt und die Finanzaufsicht im Kanton Graubünden 1) und den dazugehörigen Ausführungsbestimmungen 2)
 vorzunehmen.
@@ -93,16 +94,18 @@ für die Anrechnung sämtlicher Personalaufwendungen inklusive Sozialleistungen 
 
 1) BR 710.100
 2) BR 710.110
+
 3) BR 170.410
 
 2
 
-1.07.2008
+1.01.2012
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
 
 430.300
 
+2
 Als Lehrmittel anrechenbar sind die für die Stoffvermittlung eingesetzten
 Unterrichtsmittel, die nicht für die Lernenden bestimmt sind und im
 Eigentum der Bildungsinstitution bleiben.
@@ -114,14 +117,12 @@ Mietkosten sind anrechenbar.
 4
 Die übrigen anrechenbaren Kosten werden durch das Departement im
 Jahreskontrakt festgehalten.
-2
 
 Art. 10
 Als anrechenbare Erträge gelten Schul- und Studiengelder, Beiträge ande- Anrechenbare
 Erträge
 rer Kantone oder des Auslandes sowie übrige Einnahmen.
 Art. 11
-1
 Nicht anrechenbar sind alle für den Schulbetrieb nicht notwendigen Aus- Nicht
 lagen. Die nicht anrechenbaren Kosten werden zu Lasten der Trägerschaft anrechenbare
 Kosten und
@@ -130,13 +131,14 @@ Erträge
 2
 Die nicht anrechenbaren Erträge wie freiwillige Zuwendungen Dritter
 werden zu Gunsten der Trägerschaft ausgeschieden.
+1
+
 Art. 12
 Anrechenbares
 Das anrechenbare Betriebsdefizit berechnet sich wie folgt:
 Anrechenbarer Aufwand des Schul- beziehungsweise Studienbetriebs, ab- Betriebsdefizit
 züglich anrechenbarer Erträge.
 Art. 13
-1
 Die Leistungsanbietenden stellen für die ausserkantonalen Lernenden bei Ausserkantonale
 den Lehr- beziehungsweise bei den Wohnsitzkantonen gemäss den Bestim- Lernende
 mungen der interkantonalen Schulgeldvereinbarungen direkt Rechnung.
@@ -150,8 +152,9 @@ die Schulgelder von ausserkantonalen Lernenden einen Deckungsbeitrag
 erbringen und keine zusätzlichen Kosten entstehen, kann die Regierung
 im Einzelfall auf die Erhebung von Vollkosten deckenden Schulgeldern
 ganz oder teilweise verzichten.
+1
 
-1.07.2008
+1.01.2012
 
 3
 
@@ -205,17 +208,17 @@ Schlussbestimmungen
 
 Art. 16
 Die nachfolgenden Erlasse werden aufgehoben:
-1. Weisungen betreffend die Schulführung der Institutionen der Berufsbildung im Kanton Graubünden vom 19. Dezember 1995 (BR
-430.025) 1);
+1. Weisungen betreffend die Schulführung der Institutionen der Berufsbildung im Kanton Graubünden vom 19. Dezember 1995 (BR 430.025) 1);
 2. Verordnung über die Subventionierung der Institutionen der Berufsbildung im Kanton Graubünden, mit Anhängen, vom 19. Dezember
 1995 (BR 430.400) 2).
 
 1) AGS 1995, 3532 und AGS 1998, 4203
+
 2) AGS 1995, 3520; AGS 1998, 4458; AGS 199, 4543 und AGS 2001, KA 4210
 
 4
 
-1.07.2008
+1.01.2012
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
 
@@ -225,14 +228,15 @@ Art. 17
 Die Verordnung zum Gesetz über die Hochschule für Technik und Wirt- Änderung
 bisherigen Rechts
 schaft vom 20. Dezember 2005 (BR 427.510) wird wie folgt geändert:
-Art. 15
+Art.
+15
 Für die Gehaltsregelung gelten die Bestimmungen über Hochschulen
 gemäss Anhang zur Verordnung über die Defizitfinanzierung der
 Institutionen der Berufsbildung und weiterführender Bildungsangebote.
 Art. 18
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2008 in Kraft.
 
-1.07.2008
+1.01.2012
 
 Inkrafttreten
 
@@ -241,9 +245,8 @@ Inkrafttreten
 430.300
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
-
 Anhang
-(Art. 8 Abs. 1)
+(Art. 9 Abs. 1)
 
 Höchstanrechenbare Gehaltsansätze
 I.
@@ -285,12 +288,11 @@ c) Grosse Schulen erteilen mehr als 24 000 Lektionen.
 Grosse Schulen haben die Möglichkeit, pro 24 000 erteilte Lektionen je
 eine Stellvertretung der Schulleitung zu bestimmen.
 Art. 3
+1
 Folgende Kategorien von Lehrpersonen und Mitarbeitenden werden
 unterschieden sowie die höchstanerkannten Gehälter gemäss Gehaltsklassensystem der kantonalen Verwaltung wie folgt festgesetzt:
 
-1
-
-1.07.2008
+1.01.2012
 
 430.300
 
@@ -302,8 +304,6 @@ Hauptamtliche Mitarbeitende
 Kategorie
 
 Funktion/Ausbildung
-
-Lohnklasse
 
 Schulleitende
 
@@ -333,9 +333,6 @@ in ausführender Stellung im administrativen Schulbereich
 mit gewerblicher Ausbildung im
 Haus- und Liegenschaftsdienst
 
-25
-23
-
 Stellvertretende von Schulleitenden grosser Schulen
 
 Mittelschullehrperson II
@@ -353,10 +350,12 @@ Kaufmännische Kaderfunktionen
 Kaufmännische Funktionen
 Hauswarte und Hauswartinnen
 
-1.07.2008
+1.01.2012
 
+Lohnklasse
+25
+23
 22
-
 23
 22
 21,5
@@ -427,7 +426,6 @@ Nebenamtlehrpersonen
 Stellvertretung von Lehrpersonen
 
 Aushilfen im administrativen Bereich
-
 Reinigungspersonal
 
 Kaufmännische Ausbildung oder mehrjährige
@@ -456,12 +454,11 @@ Das Departement kann auf Antrag der Schulleitung in Ausnahmefällen
 für Lehrpersonen eine besondere Unterrichtsbefähigung als gleichwertig
 zu den oben erwähnten Fachqualifikationen bezeichnen. Es kann auch Nebenamtlehrpersonen mit weniger als acht Wochenlektionen Unterricht als
 Lehrbeauftragte anerkennen.
-
 2
 
 8
 
-1.07.2008
+1.01.2012
 
 430.300
 
@@ -504,9 +501,8 @@ Dozierende HF
 Mittelschullehrperson II
 
 Mittelschullehrperson I
-Berufsschullehrperson II
 
-1.07.2008
+1.01.2012
 
 Funktion/Ausbildung
 
@@ -521,14 +517,11 @@ Fachbereich
 mit abgeschlossenem Hochschulstudium, Diplom für das höhere
 Lehramt und mehrjähriger Berufserfahrung
 Mit abgeschlossenem Sekundarlehrstudium
-mit eidg. Diplom als Berufsschullehrperson oder vom Bund als gleichwertig anerkannte Ausbildung;
-Diplom als Turn- und Sportlehrper-
 
 22
 
 21,5
 
-20
 20
 
 9
@@ -539,17 +532,12 @@ Defizitfinanzierung an den Institutionen der Berufsbildung
 
 Kategorie
 
-Berufsschullehrperson I
+Funktion/Ausbildung
 
-Berufswahllehrperson
+Berufsschullehrperson II
 
-Fachlehrperson
-
-b)
-
-Lohnklasse
-
-son I oder II
+mit eidg. Diplom als Berufsschullehrperson oder vom Bund als gleichwertig anerkannte Ausbildung;
+Diplom als Turn- und Sportlehrperson I oder II
 mit eidg. Diplom als Berufschullehrperson EHB
 mit Diplom einer höheren Fachschule oder höhere Fachprüfung
 (Meisterdiplom etc.); Diplom als
@@ -559,6 +547,16 @@ mit Spezialausbildung als Berufswahllehrperson beim Schweizerischen Verband für
 (SVB)
 mit einem oder mehreren Fachlehrdiplomen (z.B. Tastaturschreiben),
 Primarlehrpersonen, Handarbeitslehrpersonen u.ä.
+
+Berufsschullehrperson I
+
+Berufswahllehrperson
+
+Fachlehrperson
+
+b)
+
+20
 
 + ½ Funktionsklasse
 18
@@ -598,7 +596,7 @@ Nebenamtlehrperson
 
 10
 
-Funktion/Ausbildung
+Lohnklasse
 
 Lohnklasse gemäss Artikel 5 litera a, geteilt
 durch Schulwochen und
@@ -607,12 +605,11 @@ werden nur die effektiv
 erteilten Lektionen vergütet. In diesem Ansatz
 ist die Feiertags- und Ferienentschädigung enthalten.
 
-1.07.2008
+1.01.2012
 
 430.300
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
-
 Stellvertretung von Lehrpersonen/ Gastreferenten
 
 Lehrpersonen, die in
@@ -625,6 +622,7 @@ Lohnklasse gemäss Artikel 3 oder 5 litera a Stufe
 In diesem Ansatz ist die
 Feiertags- und Ferienentschädigung enthalten.
 
+2
 Vollamtlich Dozierenden von höheren Fachschulen, die ein Teilpensum
 von maximal 30 Prozent in der beruflichen Weiterbildung erfüllen, sind
 die Ansätze für Dozierende HF (höhere Fachschulen) anrechenbar. Vollamtlich Dozierenden der Weiterbildungsstufe und der Sekundarstufe II,
@@ -640,59 +638,84 @@ Das Departement kann auf Antrag der Schulleitung in Ausnahmefällen
 für Lehrpersonen eine besondere Unterrichtsbefähigung als gleichwertig
 zu den oben erwähnten Fachqualifikationen bezeichnen. Es kann auch Nebenamtlehrpersonen mit weniger als acht Wochenlektionen Unterricht als
 Lehrbeauftragte anerkennen.
-2
 
 Art. 6
-Folgende Kategorien von Lehrpersonen werden unterschieden sowie die Hochschulen
-höchstanerkannten Gehälter gemäss Gehaltsklassensystem der kantonalen
-Verwaltung wie folgt festgesetzt:
+1 1)
+Folgende Kategorien von Lehrpersonen und Hochschulpersonal wer- Hochschulen
+den unterschieden sowie die höchstanerkannten Gehälter gemäss Gehaltsklassensystem der kantonalen Verwaltung wie folgt festgesetzt:
 a) Hauptamtliche Mitarbeitende
-1
+ERP-Funktionsgruppe
+Führung
 
-Kategorie
-Schulleitende Gesamtschule
-Stellvertretende des/der Schulleitenden /Abteilungsleitenden
-Dozierende HS II
+Führung
+Bildung/Instruktion
 
-1.07.2008
+Funktion
+Rektor/-in
+Mitglied der Hochschulleitung
+Abteilungsleiter/-in II, Forschungsleiter/-in, Studienleiter/-in II, Institutsleiter/-in
+Studienleiter/-in I, Ressortleiter/-in, Dozent/-in mit Fachführung, Dozent/-in mit
+Wissens- und Technologietransfer
+(WTT), Leiter/-in Fachgruppe, Abteilungsleiter/-in I
 
-Funktion/Ausbildung
-
-Lohnklasse
+Funktionsklasse
 27
 25
+24
+23
 
-Lehrpersonen mit abgeschlossenem Hochschulstudium
-sowie Verantwortung und Tätigkeit im Technologie- und
-Wissenstransfer und / oder in
-der anwendungsorientierten
-Forschung und Entwicklung
+1) Fassung gemäss RB vom 6. September 2011; rückwirkend auf den 1. September
 
-23,5
+2011 in Kraft getreten
+
+1.01.2012
 
 11
 
 430.300
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
+ERP-Funktionsgruppe
 
-Kategorie
-Dozierende HS I
-
-Dozierende HS
-
-Funktion/Ausbildung
-Lehrpersonen mit abgeschlossenem Hochschulstudium, didaktischer Qualifikation, mehrjähriger Berufserfahrung sowie Führungsverantwortung oder Verantwortung
-für einen Fachbereich
-Lehrpersonen mit abgeschlossenem Hochschulstudium, didaktischer Qualifikation und mehrjähriger Berufserfahrung
-
-Assistierende
+Führung
+Kaufm./Ökonomie
+Bildung/Instruktion
+Technik/Gewerbe
 
 b)
 
-21,5
+Dozent/-in
+Wissenschaftl. Mitarbeiter/-in III
+Abteilungsleiter/-in
+Höhere Stabsfunktion, Wissenschaftl.
+Mitarbeiter/-in II
+Abteilungsleiter/-in Services, Leiter/
+-in Personalwesen, Projektleiter/-in
+Zentrale Dienste
+Fachlehrperson I, I+D Spezialist/-in II
+Fachlehrperson I, Projektmitarbeiter/-in
+Zentrale Dienste, Wissenschaftl. Mitarbeiter/-in I
+Sachbearbeiter/-in Personalwesen,
+Buchhalter/-in
+Chef-Sekretär/-in I, I+D Spezialist/-in I,
+Organisationsassistent/-in mit Fachführung
+Organisationsassistent/-in
+Sekretär/-in II
+Hauswart/-in
 
-17 -21
+Funktionsklasse
+22
+21
+20
+19
+17
+16
+15
+14
+13
+12
+11
+10
 
 Nebenamtliche Mitarbeitende
 
@@ -701,31 +724,23 @@ Lehrbeauftragte
 
 Nebenamtlehrperson
 
-Stellvertretung von Lehrpersonen/ Gastrefenten
-
 12
 
-Lohnklasse
-22,5
+Funktion
 
 Funktion/Ausbildung
-Lehrpersonen mit einer
-unter Artikel 6 litera a
-erwähnten Fachqualifikation, die semesterweise
-und regelmässig Unterricht von mindestens acht
-Wochenlektionen an der
-gleichen Schule erteilen
-Lehrpersonen mit einer
-unter Artikel 6 litera a
-erwähnten Fachqualifikation, die semesterweise
-und regelmässig weniger
-als acht Wochenlektionen
-Unterricht an der gleichen Schule erteilen oder
-in Abendkursen, in branchenbezogenen Unterrichtsfächern oder als
-Stellvertreter/innen einzelne Stunden erteilen.
-Lehrpersonen, die in
-Stellvertretungsfunktion
-während kurzer Zeit Unterricht erteilen
+Lehrpersonen mit einer unter Artikel 6 litera a erwähnten Fachqualifikation, die
+semesterweise und
+regelmässig Unterricht von
+mindestens acht Wochenlektionen an der gleichen
+Schule erteilen
+Lehrpersonen mit einer unter Artikel 6 litera a erwähnten Fachqualifikation, die
+semesterweise und
+regelmässig weniger als acht
+Wochenlektionen Unterricht
+an der gleichen Schule erteilen oder in Abendkursen, in
+branchenbezogenen Unterrichtsfächern oder als Stellvertreter/innen einzelne
+Stunden erteilen.
 
 Entschädigung
 Lohnklasse gemäss Artikel 6 litera a anteilsmässig
@@ -736,17 +751,23 @@ Pflichtpensum (Pflichtlektionen für vollamtliche Lehrpersonen). Es
 werden nur die effektiv
 erteilten Lektionen vergütet. In diesem Ansatz
 ist die Feiertags- und Ferienentschädigung enthalten.
-Lohnklasse gemäss Artikel 3 oder 6 litera a Stufe
-0, geteilt durch Schulwochen und Pflichtpensum
-(Pflichtlektionen für vollamtliche Lehrpersonen).
-In diesem Ansatz ist die
-Feiertags- und Ferienentschädigung enthalten.
 
-1.07.2008
+1.01.2012
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
+Stellvertretung von
+Lehrpersonen/ Gastrefenten
+
+Lehrpersonen, die in Stellvertretungsfunktion während kurzer Zeit Unterricht
+erteilen
 
 430.300
+
+Lohnklasse Min. gemäss
+Artikel 3 oder 6 litera a
+(…), geteilt durch Schulwochen und Pflichtpensum (Pflichtlektionen für
+vollamtliche Lehrpersonen). In diesem Ansatz
+ist die Feiertags- und Ferienentschädigung enthalten.
 
 Vollamtlich Dozierenden von Hochschulen, die ein Teilpensum von
 maximal 30 Prozent an einer höheren Fachschule erfüllen, sind die Ansätze für Dozierende HS (Hochschule) anrechenbar.
@@ -754,6 +775,6 @@ maximal 30 Prozent an einer höheren Fachschule erfüllen, sind die Ansätze fü
 Der Austausch von Dozierenden mit anderen Hochschulen wird auf Antrag durch das Departement geregelt.
 2
 
-1.07.2008
+1.01.2012
 
 13
