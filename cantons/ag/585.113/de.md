@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "585.113"
 title: "Brandschutzverordnung"
 lang: "de"
-version: "2010-04-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/585.113/versions/646/show_as_json"
+version: "2011-09-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/585.113/versions/1344/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/887"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Brandschutzverordnung
 
 (BSV)
 
-Vom 23.03.2005 (Stand 01.04.2010)
+Vom 23.03.2005 (Stand 01.09.2011)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>1</sup> Brandschutzgesuche für kommunale Brandschutzbewilligungen sind dem Gemeinderat der Standortgemeinde einzureichen.
 
-<sup>2</sup> Das Gesuchsverfahren für kantonale Brandschutzbewilligungen, eingeschlossen Gesuche um Vorentscheide, richtet sich nach dem Gesetz über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^3].
+<sup>2</sup> Das Gesuchsverfahren für kantonale Brandschutzbewilligungen, eingeschlossen Gesuche um Vorentscheide, richtet sich nach dem Gesetz über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^3]. \*
 
 <sup>3</sup> Im Brandschutzgesuch ist darzustellen, mit welchen Massnahmen der gesetzliche Brandschutz erfüllt wird. Sind Alternativmassnahmen zu den vorgeschriebenen Massnahmen vorgesehen, hat die Bauherrschaft schriftlich in ausreichender Weise aufzuzeigen, dass ihr Konzept als gleichwertig erachtet werden kann.
 
@@ -214,12 +214,14 @@ Dr. Grünenfelder
 | 02.05.2007 | 01.01.2008 | § 5 Abs. 1, lit. b) | geändert | 2007 S. 211 |
 | 13.01.2010 | 01.04.2010 | § 4 Abs. 2, lit. d) | geändert | 2010 S. 35 |
 | 13.01.2010 | 01.04.2010 | § 4 Abs. 2, lit. e) | geändert | 2010 S. 35 |
+| 25.05.2011 | 01.09.2011 | § 2 Abs. 2 | geändert | 2011/4-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.03.2005 | 01.05.2005 | Erstfassung | 2005 S. 146 |
+| § 2 Abs. 2 | 25.05.2011 | 01.09.2011 | geändert | 2011/4-02 |
 | § 3 Abs. 2 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 211 |
 | § 4 Abs. 1 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 211 |
 | § 4 Abs. 2 | 02.05.2007 | 01.01.2008 | geändert | 2007 S. 211 |
