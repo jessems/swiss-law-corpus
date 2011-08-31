@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "751.172"
 title: "Verordnung über die Offenhaltung von Versorgungsrouten für Ausnahmetransporte von unteilbaren Lasten"
 lang: "de"
-version: "2005-09-01"
-source: "https://www.lexfind.ch/tolv/4327/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/4329/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1231"
 format: "pdf"
 ---
@@ -15,13 +15,12 @@ Verordnung
 über die Offenhaltung von Versorgungsrouten für
 Ausnahmetransporte von unteilbaren Lasten
 (Ausnahmetransportroutenverordnung, ATRV)
-Vom 22. Dezember 2004 (Stand 1. September 2005)
+Vom 22. Dezember 2004 (Stand 1. September 2011)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 106 Abs. 3 des Strassenverkehrsgesetzes (SVG) vom 19. Dezember
 1958 1), Art. 110 Abs. 4 der Signalisationsverordnung (SSV) vom 5. September
-1979 2) und § 92 Abs. 4 des Gesetzes über Raumplanung, Umweltschutz und
-Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 3),
+1979 2) und § 92 Abs. 4 des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993 3), *
 beschliesst:
 
 1. Ausbau und Offenhaltung von Versorgungsrouten
@@ -30,10 +29,15 @@ Grundsatz
 1
 Bei Änderung und Erneuerung von aargauischen Kantons- und Gemeindestrassen,
 die gemäss Anhang 1 und 2 zu den Routen für Ausnahmetransporte von unteilbaren
-Lasten (Versorgungsrouten) gehören, sind die Anforderungen an die
-Versorgungsrouten entsprechend dieser Verordnung zu berücksichtigen.
+Lasten (Versorgungsrouten) gehören, sind die Anforderungen an die Versorgungsrouten entsprechend dieser Verordnung zu berücksichtigen.
 2
 Versorgungsrouten sind zu unterhalten und dauernd offen zu halten.
+§ 2*
+Aufsicht
+Das Departement Bau, Verkehr und Umwelt übt die Aufsicht über das Netz der
+Versorgungsrouten aus. Es ist befugt, alle Massnahmen zu treffen, welche zur Offenhaltung dieser Routen notwendig sind.
+
+1
 
 1)
 2)
@@ -43,31 +47,22 @@ SR 741.01
 SR 741.21
 SAR 713.100
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2005 S. 16
 
 1
 
 751.172
-§ 2 1) Aufsicht
-1
-Das Departement Bau, Verkehr und Umwelt übt die Aufsicht über das Netz der
-Versorgungsrouten aus. Es ist befugt, alle Massnahmen zu treffen, welche zur
-Offenhaltung dieser Routen notwendig sind.
 § 3
 Beeinträchtigung von Versorgungsrouten
-Vorhaben, welche die Versorgungsrouten vorübergehend oder dauernd
-beeinträchtigen, bedürfen der Zustimmung des Departements Bau, Verkehr und
-Umwelt. 2)
+1
+Vorhaben, welche die Versorgungsrouten vorübergehend oder dauernd beeinträchtigen, bedürfen der Zustimmung des Departements Bau, Verkehr und Umwelt. *
 2
 Es kann zur Auflage machen, eine gleichwertige Ersatzroute bereitzustellen.
-1
-
 § 4
 Finanzierung der Mehrkosten
-Der Kanton trägt für den Bau und den baulichen Unterhalt von Kantons- und
-Gemeindestrassen die Mehrkosten, welche durch die Versorgungsrouten begründet
+Der Kanton trägt für den Bau und den baulichen Unterhalt von Kantons- und Gemeindestrassen die Mehrkosten, welche durch die Versorgungsrouten begründet
 sind.
-
 1
 
 2. Versorgungsrouten
@@ -81,10 +76,10 @@ Typ
 
 Durchfahrtsbreite b
 
-Lichte
-Höhe H
+Lichte Höhe
+H
 
-Gesamtgewicht G 3)
+Gesamtgewicht G 1)
 
 Achslast A
 
@@ -126,103 +121,80 @@ III
 
 900 kN
 
-SVG/VRV 4)
+SVG/VRV 2)
 
+§ 6
+Versorgungsrouten Typ I
+1
+Die nachgenannten Strassenstrecken werden als Versorgungsrouten Typ I bezeichnet:
+a)
+(Winterthur) – (Dielsdorf) – Schneisingen K284 – Döttingen K285 – Aarebrücke – Kleindöttingen K285 – Leibstadt K130 – Kaisten K293 – Stein K292 –
+Kaiseraugst K498 bis vor A3 – Gemeindestrasse – (Augst) – (Auhafen)
+b)
+(Zürich) – (Otelfingen) – Würenlos K120 – Wettingen K275 – Baden K115 –
+K282 – Oberehrendingen K282 – Unterehrendingen K284 (Zürich) – (Dietikon) – Rudolfstetten-Friedlisberg K127 – K411 – Baden-Dättwil K268 –
+Sommerhaldenstrasse – Fislisbach K418 – Gebenstorf K117 – Baden Industrie
 1)
-
 2)
-
-3)
-4)
 
 2
 
-Fassung gemäss Ziff. 88 der Verordnung 1 über die Umsetzung der Regierungsreform vom
-10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 429).
-Fassung gemäss Ziff. 88 der Verordnung 1 über die Umsetzung der Regierungsreform vom
-10. August 2005, in Kraft seit 1. September 2005 (AGS 2005 S. 429).
-Gewichtskraft in SI-Einheit Newton N (alte Einheit: Tonne t, 1 t ≅ 10 kN)
+Gewichtskraft in SI-Einheit Newton N (alte Einheit: Tonne t, 1 t 10 kN)
 Art. 9 SVG und Art. 67 der Verkehrsregelnverordnung (VRV) vom 13. November 1962
 (SR 741.11)
 
 751.172
-§ 6
-Versorgungsrouten Typ I
-1
-Die nachgenannten Strassenstrecken werden als Versorgungsrouten Typ I
-bezeichnet:
-a)
-(Winterthur) – (Dielsdorf) – Schneisingen K284 – Döttingen K285 –
-Aarebrücke – Kleindöttingen K285 – Leibstadt K130 – Kaisten K293 – Stein
-K292 – Kaiseraugst K498 bis vor A3 – Gemeindestrasse – (Augst) –
-(Auhafen)
-b)
-(Zürich) – (Otelfingen) – Würenlos K120 – Wettingen K275 – Baden K115 –
-K282 – Oberehrendingen K282 – Unterehrendingen K284 (Zürich) –
-(Dietikon) – Rudolfstetten-Friedlisberg K127 – K411 – Baden-Dättwil K268
-– Sommerhaldenstrasse – Fislisbach K418 – Gebenstorf K117 – Baden
-Industrie
 c)
-Baden K117 – Siggenthalerbrücke – Obersiggenthal K114 – K113 –
-Döttingen K285 – (Basel)
 d)
+
+e)
+f)
+g)
+h)
+
+Baden K117 – Siggenthalerbrücke – Obersiggenthal K114 – K113 – Döttingen K285 – (Basel)
 (Zürich) – Fislisbach K268 – Umfahrung Mellingen – K269 – Wohlenschwil
 K268 – Mägenwil K267 – Othmarsingen K266 – Dottikon K266 – Wohlen
 K265 – Villmergen K123 – Lenzburg K247 – K248 – Wildegg K112 – K244
 – Aarau Anschluss neue Staffeleggstrasse – Küttigen K470 – K107 – Aarau
 K243 – Erlinsbach K243 – (Olten) – (Genf)
-e)
 Birr K398 – Lupfig K399 – Schinznach-Bad K112 – Wildegg – (Olten) –
 (Genf)
-f)
 Stein K293 – K294 – Rheinbrücke Stein – (Bad Säckingen/BRD)
-g)
 Döttingen K113 – Beznaustrasse – KKW Beznau I + II
-h)
 Leibstadt K130 – KKW Leibstadt
+
 § 7
 Versorgungsrouten Typ I reduziert
 Die nachgenannten Strassenstrecken werden als Versorgungsrouten Typ I reduziert
 bezeichnet:
 a)
-(Birmensdorf/ZH) – Arni K406 – Oberlunkhofen K262 – Jonen K262 –
-(Obfelden/ZH) – Merenschwand K353 – K352 – Benzenschwil K124 –
-Villmergen K252 – K378 – K123
+(Birmensdorf/ZH) – Arni K406 – Oberlunkhofen K262 – Jonen K262 – (Obfelden/ZH) – Merenschwand K353 – K352 – Benzenschwil K124 – Villmergen K252 – K378 – K123
 b)
 Lenzburg K247 – K249 – Hallwil K250 – Teufenthal K242 – Suhr K235 –
-Oftringen K235 – Zofingen K234 – Nigglishüser/Gemeinde-strasse –
-Zofingen K233 – Strengelbach K233 – (St. Urban) – (Langenthal)
+Oftringen K235 – Zofingen K234 – Nigglishüser/Gemeinde-strasse – Zofingen K233 – Strengelbach K233 – (St. Urban) – (Langenthal)
 c)
-Lenzburg K247 (Tunnel Malaga) – Lenzburg Bahnhofstrasse – Augustin
-Keller-Strasse – K247 – Suhr K253 – K242
+Lenzburg K247 (Tunnel Malaga) – Lenzburg Bahnhofstrasse – Augustin Keller-Strasse – K247 – Suhr K253 – K242
 d)
 Oberlunkhofen K406 – K262 – Bremgarten K127 – K271 – Fislisbach K268
 e)
 Niederlenz K248 – Niederlenz K393 – Möriken K394 – Brunegg K395 – Birr
 K395 – K399 – K398 – Industrie Birr
 f)
-Suhr K235 – K242 – Aarau K210 – Buchs K210 – Gysistrasse –
-Neubuchserstrasse – Aarau Tellistrasse – Mühlemattstrasse – K107– K243
+Suhr K235 – K242 – Aarau K210 – Buchs K210 – Gysistrasse – Neubuchserstrasse – Aarau Tellistrasse – Mühlemattstrasse – K107– K243
 g)
 Aarau K107 – Frick K116
 h)
 Etzgen K130 – K287 – Stilli K112 – Brugg K116 – Frick K292 – Eiken K296
 – Wegenstetten K494 – Möhlin K292
+i)
+Baden K115 – Ennetbaden K114 – Obersiggenthal K114
 
 1
-
-3
-
-751.172
-i)
-
-Baden K115 – Ennetbaden K114 – Obersiggenthal K114
 
 § 8
 Versorgungsrouten Typ II
-1
-Die nachgenannten Strassenstrecken werden als Versorgungsrouten Typ II
-bezeichnet:
+Die nachgenannten Strassenstrecken werden als Versorgungsrouten Typ II bezeichnet:
 a)
 (Luzern) – Dietwil K125 – Sins K124 – Benzenschwil K352
 b)
@@ -237,9 +209,15 @@ f)
 Wohlen K266 – Wohlen K265
 g)
 Teufenthal K242 – Reinach K242
+
+1
+
+3
+
+751.172
 h)
-Aarau K107 – Flösserstrasse – Schiffländestrasse – Allmendweg –
-Schachenstrasse (Wöschnau) – (Schönenwerd)
+
+Aarau K107 – Flösserstrasse – Schiffländestrasse – Allmendweg – Schachenstrasse (Wöschnau) – (Schönenwerd)
 i)
 Aarburg K104 – K103 – (Olten)
 k)
@@ -285,32 +263,21 @@ ah) (Weiach) – Kaiserstuhl K131 – Rekingen – UW Sodafabrik
 ai) Mellikon K131 – K437– UW Zementfabrik
 ak) Laufenburg K130 – KW Laufenburg
 al) Laufenburg K130 – K462 – UW Laufenburg
+am) Frick K292 – Stöcklimattstrasse – Stieracker – UW Frick
+an) Mumpf K292 – Stein Zufahrt UW Münchwilen ab K293
+ao) Kaiseraugst K292 – Challereweg – Zufahrt UW
+ap) Rheinfelden K292 – K495 – Möhlin-Riburg – KW Riburg-Schwörstadt
+aq) Rheinfelden K292 – Zollrain – Salinenstrasse – Kellerstrasse – Roberstenstrasse – KW Rheinfelden
+ar) Zofingen K233 – K104 – K234 – K235 – K311 – UW Oftringen
 
 4
 
 751.172
-am)
-an)
-ao)
-ap)
-aq)
-ar)
-
-Frick K292 – Stöcklimattstrasse – Stieracker – UW Frick
-Mumpf K292 – Stein Zufahrt UW Münchwilen ab K293
-Kaiseraugst K292 – Challereweg – Zufahrt UW
-Rheinfelden K292 – K495 – Möhlin-Riburg – KW Riburg-Schwörstadt
-Rheinfelden K292 – Zollrain – Salinenstrasse – Kellerstrasse
-Roberstenstrasse – KW Rheinfelden
-Zofingen K233 – K104 – K234 – K235 – K311 – UW Oftringen
-
-–
 
 § 9
 Versorgungsrouten Typ III
 1
-Die nachgenannten Strassenstrecken werden als Versorgungsrouten Typ III
-bezeichnet:
+Die nachgenannten Strassenstrecken werden als Versorgungsrouten Typ III bezeichnet:
 a)
 (Reiden) – Brittnau K305 – (Pfaffnau)
 b)
@@ -328,8 +295,7 @@ Würenlos K275 – UW Würenlos
 h)
 Untersiggenthal K114 – KW Stroppel (H 4,50 m)
 i)
-Gebenstorf K117 – Turgi K117 – K440 – K438 – KW ABB Turgi – KW
-Vogelsang – Untersiggenthal K114 – K438 – KW Schiffmühle
+Gebenstorf K117 – Turgi K117 – K440 – K438 – KW ABB Turgi – KW Vogelsang – Untersiggenthal K114 – K438 – KW Schiffmühle
 k)
 Baden K117 – Haselstrasse – Parkstrasse – Römerstrasse – Gaswerkstrasse –
 KW Baden Kappelerhof
@@ -345,28 +311,31 @@ Möriken-Wildegg K112 – Zufahrt zum UW der Zementwerke Wildegg und
 Holderbank (H 4,50 m)
 § 10
 Werkanschlüsse
-Die privaten Zufahrten zu den einzelnen Werken ab Kantons- oder
-Gemeindestrasse werden als Werkanschlüsse bezeichnet.
+Die privaten Zufahrten zu den einzelnen Werken ab Kantons- oder Gemeindestrasse werden als Werkanschlüsse bezeichnet.
 2
-Die Sicherstellung der Zufahrten zu den Werken ab Gemeinde- oder
-Kantonsstrassen obliegt den Werkeigentümerinnen und Werkeigentümern. Die
-Darstellung der Zufahrten im Plan der Versorgungsrouten ist unverbindlich.
+Die Sicherstellung der Zufahrten zu den Werken ab Gemeinde- oder Kantonsstrassen obliegt den Werkeigentümerinnen und Werkeigentümern. Die Darstellung der
+Zufahrten im Plan der Versorgungsrouten ist unverbindlich.
 1
 
-5
-
-751.172
 3. Schlussbestimmungen
 § 11
 Aufhebung bisherigen Rechts
 1
 Die Verordnung über die Offenhaltung der Versorgungsrouten für Ausnahmetransporte vom 19. Februar 1973 1) wird aufgehoben.
+
+1)
+
+AGS Bd. 8 S. 501
+
+5
+
+751.172
+
 § 12
 Publikation und Inkrafttreten
+1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt 10 Tage
 nach der Veröffentlichung in Kraft.
-
-1
 
 Aarau, 22. Dezember 2004
 
@@ -378,11 +347,67 @@ DR. GRÜNENFELDER
 
 Veröffentlichung: 18. Februar 2005
 
-1)
-
 6
 
-AGS Bd. 8 S. 501
+751.172
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+10.08.2005
+10.08.2005
+25.05.2011
+
+Inkrafttreten
+01.09.2005
+01.09.2005
+01.09.2011
+
+Element
+§2
+§ 3 Abs. 1
+Ingress
+
+Änderung
+totalrevidiert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2005 S. 429
+AGS 2005 S. 429
+AGS 2011/4-2
+
+7
+
+751.172
+
+Änderungstabelle - Nach Paragraph
+Element
+Ingress
+§2
+§ 3 Abs. 1
+
+8
+
+Beschluss
+25.05.2011
+10.08.2005
+10.08.2005
+
+Inkrafttreten
+01.09.2011
+01.09.2005
+01.09.2005
+
+Änderung
+geändert
+totalrevidiert
+geändert
+
+AGS Fundstelle
+AGS 2011/4-2
+AGS 2005 S. 429
+AGS 2005 S. 429
 
 Anhang 1
 
