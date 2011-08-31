@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "265.51_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die amtlichen Kosten (Anhang: Gebührentarif)"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/181253/de"
+version: "2011-09-01"
+source: "https://www.lexfind.ch/tolv/181254/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32134"
 format: "pdf"
 ---
@@ -235,17 +235,17 @@ bis
 
 500.–
 
-1.21
-
 1.25
 
 technische und audiovisuelle Einrichtung jeder Art, je Tag
 
-10.–
-
 bis
 
 250.–
+
+1.21
+
+10.–
 
 BESONDERE GEBÜHREN
 Regierungsrat
@@ -422,6 +422,10 @@ Lastwagen mit Kran, je Stunde
 
 135.–
 
+3.6
+
+3.7
+
 3.5.13
 
 Kleinlastwagen, je Stunde
@@ -430,11 +434,10 @@ Kleinlastwagen, je Stunde
 
 3.5.14
 
-Kleinlastwagen mit Aufbaustreuer,
+Kleinlastwagen mit Aufbaustreuer, je Stunde
 
 110.–
 
-je Stunde
 3.5.15
 
 Kleinlastwagen mit Pflug, je Stunde
@@ -443,14 +446,9 @@ Kleinlastwagen mit Pflug, je Stunde
 
 3.5.16
 
-Kleinlastwagen mit Aufbaustreuer,
+Kleinlastwagen mit Aufbaustreuer, je Stunde
 
 180.–
-
-je Stunde
-3.6
-
-3.7
 
 Benutzung von Spezialfahrzeugen:
 3.6.1
@@ -598,8 +596,6 @@ Abbauhammer, je Stunde
 
 13.–
 
-3.8
-
 3.7.8
 
 Bohrhammer, je Stunde
@@ -629,6 +625,8 @@ Baustellenwagen, je Tag
 Vibriernadel Druckluft, je Stunde
 
 17.–
+
+3.8
 
 3.7.13
 
@@ -694,8 +692,8 @@ verkehrsunabhängig, je Tag
 
 3.8.9
 
-Verkehrsregelungsanlage
-verkehrsabhängig, je Tag
+Verkehrsregelungsanlage verkehrsabhängig,
+je Tag
 
 37.–
 
@@ -708,8 +706,8 @@ verkehrsunabhängig, je Monat
 
 3.8.11
 
-Verkehrsregelungsanlage
-verkehrsabhängig, je Monat
+Verkehrsregelungsanlage verkehrsabhängig,
+je Monat
 
 790.–
 
@@ -775,8 +773,8 @@ Laufmeter
 3.12.3
 
 Gewährung Durchleitungsrecht von Leitungen
-mit einem Durchmesser kleiner als 100 cm, pro
-Laufmeter
+mit einem Durchmesser kleiner als 100 cm,
+pro Laufmeter
 
 8.–
 
@@ -797,8 +795,8 @@ als 80 cm
 
 3.12.6
 
-Schachtdeckel mit einem Durchmesser grösser
-als 80 cm
+Schachtdeckel mit einem Durchmesser
+grösser als 80 cm
 
 200.–
 
@@ -810,7 +808,7 @@ Durchmesser kleiner als 15 cm pro Rohr
 
 1.50
 
-Justiz– und Sicherheitsdirektion
+Justiz- und Sicherheitsdirektion
 4.1
 
 Vollstreckungsbefehl (Art. 260 ZPO)
@@ -825,8 +823,8 @@ bis
 
 Die Tagessätze für die Unterbringung, Verpflegung und
 Betreuung von Straf-, Massnahme- und
-Untersuchungsgefangenen richten sich nach den Ansätzen
-der Konkordatskonferenz über die Planung im
+Untersuchungsgefangenen richten sich nach den
+Ansätzen der Konkordatskonferenz über die Planung im
 Strafvollzugswesen der Nordwest- und Innerschweiz.
 
 4.3
@@ -857,8 +855,10 @@ bis
 
 4.6
 
-Für Zwischenaufenthalte im Gefängnis von weniger als vier 80.–
-Stunden Dauer
+Für Zwischenaufenthalte im Gefängnis von weniger als
+vier Stunden Dauer
+
+80.–
 
 bis
 
@@ -903,6 +903,10 @@ Benutzung von Fahrzeugen:
 
 4.11.3
 
+4.11.4
+
+4.12
+
 40.–
 25.–
 
@@ -937,12 +941,6 @@ im Minimum
 
 10.–
 
-4.11.4
-
-4.12
-
-4.13
-
 Motorboot:
 je Minute
 
@@ -959,6 +957,8 @@ Einsatz eines Polizeihundes, je Stunde
 im Minimum
 
 100.–
+
+4.13
 
 Erstellen von Rapporten:
 4.13.1
@@ -1117,7 +1117,8 @@ Verwendung von Ölbinder, je Kessel
 
 4.22
 
-Verwahrung eines Fahrzeuges auf dem Abstellplatz, je Tag
+Verwahrung eines Fahrzeuges auf dem Abstellplatz, je
+Tag
 
 10.–
 
@@ -1125,12 +1126,11 @@ Verwahrung eines Fahrzeuges auf dem Abstellplatz, je Tag
 
 Verwahrung eines Fahrzeuges in der Einstellhalle, je Tag
 
-15.–
-
 4.24
 
 Begleitung von Sondertransporten
 
+15.–
 nach Zeitaufwand
 
 im Minimum
@@ -1233,22 +1233,21 @@ im Minimum
 4.30.3
 
 jährliche Abonnementstaxe, inbegriffen
+600.–
 Alarmempfang und Alarmverarbeitung, interne
 Instruktionen, Adressmutationen
-
-600.–
-
-bis
 
 4.30.4
 
 Einsatz der Polizei bei Fehlalarm, je Einsatz
 
+bis
+
+800.–
+
 nach Zeitaufwand
 
 im Minimum
-
-800.–
 
 300.–
 
@@ -1259,14 +1258,15 @@ Fehlalarms erhoben.
 Gefahrenmeldeanlagen mit örtlicher Alarmierung oder mit
 Anschluss bei einer andern Empfangsstelle: Einsatz der
 Polizei bei Fehlalarm, je Einsatz
-im Minimum
-Die Gebühr wird ungeachtet der Ursache des Fehlalarms
-erhoben.
 
 nach Zeitaufwand
 
+im Minimum
+
 400.–
 
+Die Gebühr wird ungeachtet der Ursache des Fehlalarms
+erhoben.
 4.32
 
 Strassensignalisationen:
@@ -1275,15 +1275,16 @@ Strassensignalisationen:
 Bewilligungen von Betriebswegweisern,
 Markierungen, Strassenreklamen sowie von
 touristischen und von Verkehrssignalisationen
+im Minimum
 
 nach Zeitaufwand
 
-im Minimum
+100.–
+
 4.32.2
 
 verkehrspolizeiliche Gutachten, je Stunde
 
-100.–
 100.–
 
 im Minimum
@@ -1411,6 +1412,19 @@ Nächte
 
 50.–
 
+36.–
+
+/
+
+40.–
+
+Doppelzimmer, Dusche nicht im Zimmer, ohne 32.–
+Bedienung (Kaserne)
+
+/
+
+35.–
+
 Bei den Einer- und Zweierzimmern werden die
 Preise pro Person und Nacht, bei den
 Mehrbettzimmern pro Zimmer und Nacht
@@ -1424,7 +1438,6 @@ Internet Fr. 5.– pro Tag
 
 Doppelzimmer, mit Dusche/WC, ohne
 Bedienung, (Kursgebäude)
-
 –
 
 Zuschlag für Multimedia-Paket, TV und
@@ -1434,19 +1447,6 @@ Einzelzimmer, Dusche nicht im Zimmer, ohne
 Bedienung (Kaserne)
 
 4.36.3
-
-36.–
-
-/
-
-40.–
-
-Doppelzimmer, Dusche nicht im Zimmer, ohne 32.–
-Bedienung (Kaserne)
-
-/
-
-35.–
 
 Zimmer mit 6 Betten, Dusche/WC nicht im
 Zimmer, ohne Bedienung (Kaserne)
@@ -1484,8 +1484,10 @@ Bedienung (Lehrgebäude)
 
 50.–
 
-Einzelzimmer (Container), Dusche/WC nicht im 32.–
-Zimmer, ohne Bedienung (Camp)
+Einzelzimmer (Container), Dusche/WC nicht
+im Zimmer, ohne Bedienung (Camp)
+
+32.–
 
 /
 
@@ -1551,9 +1553,7 @@ Ess-/Theorieraum klein (Kaserne)
 
 100.–
 
-Theorieräume inkl. Beamer, Leinwand (Camp)
-
-100.–
+Theorieräume inkl. Beamer, Leinwand (Camp) 100.–
 
 /
 
@@ -1592,8 +1592,8 @@ Büro, PC Anschluss, Telefon (Kursgebäude)
 
 50.–
 
-Für Arbeits- und Theorieräume 50 % Rabatt für
-Ausbildungskurse der Polizeikorps, der
+Für Arbeits- und Theorieräume 50 % Rabatt
+für Ausbildungskurse der Polizeikorps, der
 Feuerwehr, des Zivilschutzes, der Securitas
 sowie für J+S-Anlässe
 4.36.4
@@ -1626,6 +1626,7 @@ Für Ausbildungs- und Schiessplatz 50 %
 Rabatt für Ausbildungskurse der Polizeikorps,
 der Feuerwehr, des Zivilschutzes, der
 Securitas sowie für J+S-Anlässe
+
 4.36.5
 
 Mehrzweckhalle / Magazine
@@ -1633,8 +1634,8 @@ Halle (Stundenweise Belegung)
 
 30.–
 
-Halle (Tageweise Belegung)
-(inkl. Sicherheitsinstruktion und Reinigung)
+Halle (Tageweise Belegung)(inkl.
+Sicherheitsinstruktion und Reinigung)
 
 1000.–
 
@@ -1674,12 +1675,10 @@ Pro gewaschene Wäsche im Wäschesack
 
 10.–
 
-Landwirtschafts– und Umweltdirektion
+Landwirtschafts- und Umweltdirektion
 5.1
 
-Bewilligung der Verkürzung einer ordentlichen Pachtdauer
-
-150.–
+Bewilligung der Verkürzung einer ordentlichen Pachtdauer 150.–
 
 bis
 
@@ -1708,7 +1707,7 @@ bis
 
 5.4
 
-Bewilligung von Ausnahmen vom Realteilungs– und
+Bewilligung von Ausnahmen vom Realteilungs- und
 Zerstückelungsverbot
 
 150.–
@@ -1748,14 +1747,7 @@ bis
 
 5.8
 
-Gewährung von landwirtschaftlichen Investitionskrediten
-und Betriebshilfedarlehen
-
-250.–
-
-bis
-
-1‘500.–
+… 2
 
 5.9
 
@@ -1907,35 +1899,49 @@ nach Zeitaufwand
 Kontrolle von Feuerungen für Heizöl "extra
 leicht" (nach Massgabe des
 Nennleistungsbereichs des Heizkessels)
-– bis 70 kW
-– 71–350 kW
-– 351–1’000 kW
-
-50.–
-70.–
-80.–
-
 –
 
-nach Zeitaufwand
+bis 70 kW
 
-über 1’000 kW
-
-bis
-bis
-bis
+50.–
 
 bis
 
 90.–
+
+–
+
+71–350 kW
+
+70.–
+
+bis
+
 100.–
+
+–
+
+351–1’000 kW
+
+80.–
+
+bis
+
 120.–
+
+–
+
+über 1’000 kW
+
+nach Zeitaufwand
 
 5.21.4
 
 Kontrolle von Holzfeuerungen bis 70 kW
 
 30.–
+
+bis
 
 90.–
 
@@ -1976,14 +1982,14 @@ bis
 
 400.–
 
-bis
-
-1‘200.–
-
-Gesundheits– und Sozialdirektion
+Gesundheits- und Sozialdirektion
 6.1
 
 Berufsausübungsbewilligung für Gesundheitsfachpersonen 300.–
+
+bis
+
+1‘200.–
 
 6.2
 
@@ -2038,7 +2044,7 @@ bis
 6.7
 
 Bewilligung zur Abgabe nicht verschreibungspflichtiger
-Arzneimittel (Art. 85 Gessundheitsgesetz)
+Arzneimittel (Art. 85 Gesundheitsgesetz)
 
 200.–
 
@@ -2144,9 +2150,12 @@ im Minimum
 Personenbeförderung
 7.4.1
 
-Bewilligung von Transporten von Schülerinnen- 150.–
-und Schülern oder von Arbeiterinnen- und
-Arbeitern sowie von Werkverkehr
+Bewilligung von Transporten von
+Schülerinnen- und Schülern oder von
+Arbeiterinnen- und Arbeitern sowie von
+Werkverkehr
+
+150.–
 
 bis
 
@@ -2156,11 +2165,11 @@ bis
 
 übrige Bewilligungen
 
+200.–
+
 bis
 
 1'000.–
-
-200.–
 
 Viehverpfändung:
 7.5.1
@@ -2193,25 +2202,22 @@ der Pfandsache
 
 Amtshandlung des Viehinspektors
 
-Gastgewerbegesetzgebung:
-
 70.–
 
 bis
 
 200.–
 
+Gastgewerbegesetzgebung:
 7.6.1
 
 Plangenehmigung
-
-nach Zeitaufwand
-
 im Minimum
 
-7.7
-
+nach Zeitaufwand
 250.–
+
+7.7
 
 7.6.2
 
@@ -2343,7 +2349,7 @@ bis
 Beaufsichtigung von Bewilligungen gemäss
 Lotteriegesetzgebung
 
-Bewilligung für die transnationale Ehe– und
+Bewilligung für die transnationale Ehe- und
 Partnerschaftsvermittlung
 
 nach Zeitaufwand
@@ -2357,3 +2363,7 @@ Endnoten
 1
 
 Fassung gemäss Regierungsratsbeschluss vom 9. Dezember 2008, A 2008, 2577; in Kraft seit 1. Januar 2009
+
+2
+
+Fassung gemäss Regierungsratsbeschluss vom 16. August 2011; A 2011, 1103; in Kraft seit 1. September 2011
