@@ -4,13 +4,14 @@ sr: "0.970.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1961/870_884_901"
 title: "Convenzione del 14 dicembre 1960 istitutiva dell'Organizzazione di cooperazione e di sviluppo economici (con Protocollo add. 1, 2)"
 lang: "it"
-version: "2006-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/870_884_901/20060510/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-870_884_901-20060510-it-pdf-a.pdf"
+version: "2011-09-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/870_884_901/20110902/it/pdf-a/fedlex-data-admin-ch-eli-cc-1961-870_884_901-20110902-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.970.4
 Traduzione1
+
+0.970.4
 
 Convenzione istitutiva
 dell’Organizzazione di cooperazione
@@ -20,7 +21,7 @@ Approvata dall’Assemblea federale il 14 giugno 19612
 Ratificata dalla Svizzera con strumento depositato il 28 settembre 1961
 Entrata in vigore per la Svizzera il 30 settembre 1961
 
-(Stato 15 agosto 2006)
+(Stato 2 settembre 2011)
 
 I Governi della Repubblica d’Austria, del Regno del Belgio, del Canada,
 del Regno di Danimarca, della Repubblica Francese, della Repubblica federale
@@ -44,8 +45,6 @@ Riconoscendo che le loro economie sono sempre più interdipendenti;
 Determinati, grazie a consultazioni mutue e alla cooperazione, a sviluppare al massimo e ad utilizzare più efficacemente le loro capacità e possibilità per espandere il
 più possibile la loro economia e migliorare il benessere economico e sociale dei loro
 popoli;
-Stimando che le nazioni economicamente più evolute debbano cooperare per aiutare
-con tutte le loro facoltà i paesi sottosviluppati;
 
 RU 1961 901; 1962 799
 1
@@ -60,6 +59,8 @@ RU 1961 899
 
 Cooperazione economica e tecnica
 
+Stimando che le nazioni economicamente più evolute debbano cooperare per aiutare
+con tutte le loro facoltà i paesi sottosviluppati;
 Riconoscendo che il proseguimento dell’espansione del commercio mondiale costituisce uno dei massimi fattori a favore dello sviluppo economico dei vari paesi e del
 miglioramento dei rapporti economici internazionali;
 Determinati a realizzare questi progetti compatibilmente agli obblighi derivanti loro
@@ -115,7 +116,7 @@ di sviluppo mediante mezzi appropriati e, in particolare, mediante l’apporto
 in questi paesi di capitali, tenendo conto dell’importanza che rappresentano
 per la loro economia l’assistenza tecnica e l’offerta di mercati per i loro prodotti di esportazione.
 
-Organizzazione di cooperazione e di sviluppo economici – Conv.
+Organizzazione di cooperazione e di sviluppo economici. Conv.
 
 0.970.4
 
@@ -215,7 +216,7 @@ della Repubblica francese, designato come Governo depositario.
 
 4
 
-Organizzazione di cooperazione e di sviluppo economici – Conv.
+Organizzazione di cooperazione e di sviluppo economici. Conv.
 
 0.970.4
 
@@ -282,7 +283,7 @@ firmatari.
 
 6
 
-Organizzazione di cooperazione e di sviluppo economici – Conv.
+Organizzazione di cooperazione e di sviluppo economici. Conv.
 
 0.970.4
 
@@ -358,9 +359,9 @@ conforme a tutti firmatari.
 
 0.970.4
 
-Organizzazione di cooperazione e di sviluppo economici – Conv.
+Organizzazione di cooperazione e di sviluppo economici. Conv.
 
-Campo d'applicazione il 10 maggio 20064
+Campo d’applicazione il 2 settembre 20114
 Stati partecipanti
 
 Ratifica
@@ -370,8 +371,11 @@ Australia
 Austria
 Belgio
 Canada
+Ceca, Repubblica
+Cile
 Corea (Sud)
 Danimarca
+Estonia
 Finlandia
 Francia
 Germania
@@ -379,6 +383,7 @@ Giappone
 Grecia
 Irlanda
 Islanda
+Israele
 Italia
 Lussemburgo
 Messico
@@ -388,8 +393,8 @@ Paesi Bassi
 Polonia
 Portogallo
 Regno Unito
-Repubblica Ceca
 Slovacchia
+Slovenia
 Spagna
 Stati Uniti
 Svezia
@@ -401,8 +406,11 @@ Ungheria
 29 settembre
 13 settembre
 10 aprile
+21 dicembre
+7 maggio
 12 dicembre
 30 maggio
+9 dicembre
 28 gennaio
 7 agosto
 27 settembre
@@ -410,6 +418,7 @@ Ungheria
 27 settembre
 17 agosto
 5 giugno
+7 settembre
 29 marzo
 7 dicembre
 18 maggio
@@ -419,8 +428,8 @@ Ungheria
 22 novembre
 4 agosto
 2 maggio
-21 dicembre
 14 dicembre
+21 luglio
 3 agosto
 12 aprile
 28 settembre
@@ -436,8 +445,11 @@ Entrata in vigore
 1961
 1961
 1961
+1995 A
+2010 A
 1996 A
 1961
+2010 A
 1969 A
 1961
 1961
@@ -445,6 +457,7 @@ Entrata in vigore
 1961
 1961
 1961
+2010 A
 1962
 1961
 1994 A
@@ -454,8 +467,8 @@ Entrata in vigore
 1996 A
 1961
 1961
-1995 A
 2000 A
+2010 A
 1961
 1961
 1961
@@ -467,8 +480,11 @@ Entrata in vigore
 30 settembre
 30 settembre
 30 settembre
+21 dicembre
+7 maggio
 12 dicembre
 30 settembre
+9 dicembre
 28 gennaio
 30 settembre
 30 settembre
@@ -476,6 +492,7 @@ Entrata in vigore
 30 settembre
 30 settembre
 30 settembre
+7 settembre
 29 marzo
 7 dicembre
 18 maggio
@@ -485,8 +502,8 @@ Entrata in vigore
 22 novembre
 30 settembre
 30 settembre
-21 dicembre
 14 dicembre
+21 luglio
 30 settembre
 30 settembre
 30 settembre
@@ -498,8 +515,11 @@ Entrata in vigore
 1961
 1961
 1961
+1995
+2010
 1996
 1961
+2010
 1969
 1961
 1961
@@ -507,6 +527,7 @@ Entrata in vigore
 1961
 1961
 1961
+2010
 1962
 1961
 1994
@@ -516,8 +537,8 @@ Entrata in vigore
 1996
 1961
 1961
-1995
 2000
+2010
 1961
 1961
 1961
@@ -525,8 +546,9 @@ Entrata in vigore
 1961
 1996
 
-Una versione del campo d'applicazione aggiornata è pubblicata sul sito internet del DFAE
-(http://www.eda.admin.ch/eda/i/home/foreign/intagr/dabase.html).
+RU 1974 1445, 2006 3297 e 2011 4377.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 9
 
