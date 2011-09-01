@@ -4,8 +4,8 @@ sr: "0.970.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1961/870_884_901"
 title: "Convention du 14 décembre 1960 relative à l'Organisation de Coopération et de Développement Économiques (avec protocole add. n<sup>o</sup> 1, 2)"
 lang: "fr"
-version: "2006-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/870_884_901/20060510/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-870_884_901-20060510-fr-pdf-a.pdf"
+version: "2011-09-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/870_884_901/20110902/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1961-870_884_901-20110902-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,9 @@ Approuvée par l’Assemblée fédérale le 14 juin 19611
 Instrument de ratification déposé par la Suisse le 28 septembre 1961
 Entrée en vigueur pour la Suisse le 30 septembre 1961
 
-(Etat le 15 août 2006)
+(Etat le 2
+
+septembre 2011)
 
 Les Gouvernements de la République Fédérale d’Allemagne,
 de la République d’Autriche, du Royaume de Belgique, du Canada,
@@ -124,7 +126,7 @@ et, en particulier, par l’apport à ces pays de capitaux, en tenant en outre
 compte de l’importance que présentent pour leur économie la fourniture
 d’assistance technique et l’élargissement des débouchés offerts à leurs produits d’exportation.
 
-Organisation de Coopération et de Développement Economiques – Conv.
+Organisation de Coopération et de Développement Economiques. Conv.
 
 0.970.4
 
@@ -164,7 +166,8 @@ Art. 6
 spéciaux, les décisions sont prises et les recommandations sont faites par accord
 mutuel de tous les Membres.
 2. Chaque Membre dispose d’une voix. Si un Membre s’abstient de voter une décision ou une recommandation, une telle abstention ne fait pas obstacle à cette décision ou recommandation, qui est applicable aux autres Membres mais pas au Membre qui s’abstient.
-3. Aucune décision ne peut lier un Membre aussi longtemps qu’il ne s’est pas conformé aux prescriptions de sa procédure constitutionnelle. Les autres Membres
+3. Aucune décision ne peut lier un Membre aussi longtemps qu’il ne s’est pas
+conformé aux prescriptions de sa procédure constitutionnelle. Les autres Membres
 peuvent convenir que cette décision s’appliquera provisoirement entre eux.
 Art. 7
 Un Conseil, composé de tous les Membres, est l’organe duquel émanent tous les
@@ -215,7 +218,7 @@ dans un Protocole Additionnel No 1 à la présente Convention.
 
 4
 
-Organisation de Coopération et de Développement Economiques – Conv.
+Organisation de Coopération et de Développement Economiques. Conv.
 
 0.970.4
 
@@ -237,9 +240,9 @@ d’acceptation;
 
 c.
 
-Soit après le 30 septembre 1961, mais au plus tard deux ans après la signature de la présente Convention, dès que ces instruments auront été déposés
-par quinze signataires, et à l’égard de ces signataires, ainsi qu’à l’égard de
-tout autre signataire dès le dépôt de son instrument de ratification ou d’acceptation.
+Soit après le 30 septembre 1961, mais au plus tard deux ans après la signature de la présente Convention, dès que ces instruments auront été déposés par
+quinze signataires, et à l’égard de ces signataires, ainsi qu’à l’égard de tout
+autre signataire dès le dépôt de son instrument de ratification ou d’acceptation.
 
 4. Les signataires n’ayant pas déposé leur instrument de ratification ou d’acceptation lors de l’entrée en vigueur de la Convention pourront participer aux activités
 de l’Organisation dans les conditions qui seront fixées par accord entre l’Organisation et lesdits signataires.
@@ -294,7 +297,7 @@ tous les signataires.
 
 6
 
-Organisation de Coopération et de Développement Economiques – Conv.
+Organisation de Coopération et de Développement Economiques. Conv.
 
 0.970.4
 
@@ -349,7 +352,9 @@ Canada et l’Organisation;
 c.
 
 Aux Etats-Unis, de la capacité juridique, des privilèges, exemptions et
-immunités prévus dans l’Executive Order No 10133 du 27 juin 1950, conformément aux dispositions de l’International Organisations Immunities Act; et
+immunités prévus dans l’Executive Order No 10133 du 27 juin 1950,
+conformément aux dispositions de l’International Organisations Immunities
+Act; et
 
 d.
 
@@ -359,35 +364,45 @@ les privilèges, exemptions et immunités qui interviendra entre le Gouvernement
 
 En foi de quoi, les Plénipotentiaires soussignés, dûment habilités, ont apposé leurs
 signatures au bas du présent Protocole.
-Fait à Paris, le quatorze décembre mil neuf cent soixante, en français et en anglais,
-les deux textes faisant également foi, en un seul exemplaire, qui sera déposé auprès
-du Gouvernement de la République Française, qui en communiquera une copie
-certifiée conforme à tous les signataires.
-(Suivent les signatures)
+
 2
 
 8
 
 [RO 1949 26 35 40]
 
-Organisation de Coopération et de Développement Economiques – Conv.
+Organisation de Coopération et de Développement Economiques. Conv.
 
 0.970.4
 
-Champ d'application le 10 mai 20063
+Fait à Paris, le quatorze décembre mil neuf cent soixante, en français et en anglais,
+les deux textes faisant également foi, en un seul exemplaire, qui sera déposé auprès
+du Gouvernement de la République Française, qui en communiquera une copie
+certifiée conforme à tous les signataires.
+(Suivent les signatures)
+
+9
+
+0.970.4
+
+Coopération économique et technique
+
+Champ d’application 2 septembre 20113
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Allemagne*
+Allemagne
 Australie
 Autriche
 Belgique
 Canada
+Chili
 Corée (Sud)
 Danemark
 Espagne
+Estonie
 Etats-Unis
 Finlande
 France
@@ -395,6 +410,7 @@ Grèce
 Hongrie
 Irlande
 Islande
+Israël
 Italie
 Japon
 Luxembourg
@@ -407,6 +423,7 @@ Portugal
 République tchèque
 Royaume-Uni
 Slovaquie
+Slovénie
 Suède
 Suisse
 Turquie
@@ -416,9 +433,11 @@ Turquie
 29 septembre
 13 septembre
 10 avril
+7 mai
 12 décembre
 30 mai
 3 août
+9 décembre
 12 avril
 28 janvier
 7 août
@@ -426,6 +445,7 @@ Turquie
 7 mai
 17 août
 5 juin
+7 septembre
 29 mars
 28 avril
 7 décembre
@@ -438,11 +458,14 @@ Turquie
 21 décembre
 2 mai
 14 décembre
+21 juillet
 28 septembre
 28 septembre
 2 août
 
 3
+
+10
 
 Entrée en vigueur
 
@@ -451,9 +474,11 @@ Entrée en vigueur
 1961
 1961
 1961
+2010 A
 1996 A
 1961
 1961
+2010 A
 1961
 1969 A
 1961
@@ -461,6 +486,7 @@ Entrée en vigueur
 1996 A
 1961
 1961
+2010 A
 1962
 1964 A
 1961
@@ -473,6 +499,7 @@ Entrée en vigueur
 1995 A
 1961
 2000 A
+2010 A
 1961
 1961
 1961
@@ -482,9 +509,11 @@ Entrée en vigueur
 30 septembre
 30 septembre
 30 septembre
+7 mai
 12 décembre
 30 septembre
 30 septembre
+9 décembre
 30 septembre
 28 janvier
 30 septembre
@@ -492,6 +521,7 @@ Entrée en vigueur
 7 mai
 30 septembre
 30 septembre
+7 septembre
 29 mars
 28 avril
 7 décembre
@@ -504,6 +534,7 @@ Entrée en vigueur
 21 décembre
 30 septembre
 14 décembre
+21 juillet
 30 septembre
 30 septembre
 30 septembre
@@ -513,9 +544,11 @@ Entrée en vigueur
 1961
 1961
 1961
+2010
 1996
 1961
 1961
+2010
 1961
 1969
 1961
@@ -523,6 +556,7 @@ Entrée en vigueur
 1996
 1961
 1961
+2010
 1962
 1964
 1961
@@ -535,17 +569,11 @@ Entrée en vigueur
 1995
 1961
 2000
+2010
 1961
 1961
 1961
 
+RO 1974 1445, 2006 3297 et 2011 4377.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/f/home/foreign/intagr/dabase.html).
-
-9
-
-0.970.4
-
-10
-
-Coopération économique et technique
+(http://www.dfae.admin.ch/traites).
