@@ -4,8 +4,8 @@ sr: "0.970.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1961/870_884_901"
 title: "Übereinkommen vom 14. Dezember 1960 über die Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung (mit Zusatzprotokoll Nr. 1 und 2)"
 lang: "de"
-version: "2006-05-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/870_884_901/20060510/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-870_884_901-20060510-de-pdf-a.pdf"
+version: "2011-09-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1961/870_884_901/20110902/de/pdf-a/fedlex-data-admin-ch-eli-cc-1961-870_884_901-20110902-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 14. Juni 19612
 Schweizerische Ratifikationsurkunde hinterlegt am 28. September 1961
 In Kraft getreten für die Schweiz am 30. September 1961
 
-(Stand am 15. August 2006)
+(Stand am 2. September 2011)
 
 Die Regierungen des Königreichs Belgien, des Königreichs Dänemark,
 der Bundesrepublik Deutschland, der Französischen Republik,
@@ -70,16 +70,15 @@ bessere internationale Wirtschaftsbeziehungen ist,
 entschlossen, diese Ziele in einer Weise zu verfolgen, die vereinbar ist mit den
 Verpflichtungen, welche sie als Teilnehmer an anderen internationalen Organisationen und Einrichtungen oder als Vertragsparteien internationaler Vereinbarungen
 haben –
-sind über folgende Bestimmungen zur Umgestaltung der Organisation für Europäische Wirtschaftliche Zusammenarbeit in die Organisation für Wirtschaftliche
-Zusammenarbeit und Entwicklung übereingekommen:
+sind über folgende Bestimmungen zur Umgestaltung der Organisation für Europäische Wirtschaftliche Zusammenarbeit in die Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung übereingekommen:
 Art. 1
 Ziel der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung (im
 folgenden als «Organisation» bezeichnet) ist es, eine Politik zu fördern, die darauf
 gerichtet ist,
 a.
 
-in den Mitgliedstaaten unter Wahrung der finanziellen Stabilität eine optimale Wirtschaftsentwicklung und Beschäftigung sowie einen steigenden
-Lebensstandard zu erreichen und dadurch zur Entwicklung der Weltwirtschaft beizutragen,
+in den Mitgliedstaaten unter Wahrung der finanziellen Stabilität eine optimale Wirtschaftsentwicklung und Beschäftigung sowie einen steigenden Lebensstandard zu erreichen und dadurch zur Entwicklung der Weltwirtschaft
+beizutragen,
 
 b.
 
@@ -112,7 +111,7 @@ d.
 ihre Bemühungen um den Abbau oder die Abschaffung der Behinderungen
 des zwischenstaatlichen Waren- und Dienstleistungsverkehrs sowie des laufenden Zahlungsverkehrs fortzusetzen und die Liberalisierung des Kapitalverkehrs beizubehalten und zu erweitern,
 
-Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung – Übereink.
+Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung. Übereink.
 
 e.
 
@@ -143,8 +142,7 @@ Art. 5
 Um ihre Ziele zu erreichen, kann die Organisation
 a.
 
-Beschlüsse fassen; diese sind für alle Mitglieder bindend, soweit nichts
-anderes vorgesehen,
+Beschlüsse fassen; diese sind für alle Mitglieder bindend, soweit nichts anderes vorgesehen,
 
 b.
 
@@ -156,8 +154,7 @@ mit Mitgliedern, Nichtmitgliedstaaten und internationalen Organisationen
 Vereinbarungen abschliessen.
 
 Art. 6
-(1) Sofern die Organisation nicht für Sonderfälle einstimmig etwas anderes
-beschliesst, bedarf die Beschlussfassung und die Abgabe von Empfehlungen des
+(1) Sofern die Organisation nicht für Sonderfälle einstimmig etwas anderes beschliesst, bedarf die Beschlussfassung und die Abgabe von Empfehlungen des
 gegenseitigen Einverständnisses sämtlicher Mitglieder.
 (2) Jedes Mitglied hat eine Stimme. Enthält sich ein Mitglied bei der Abstimmung
 über einen Beschluss oder eine Empfehlung der Stimme, so steht die Stimmenthaltung solchen Beschlüssen oder Empfehlungen nicht entgegen; sie finden auf die
@@ -215,7 +212,7 @@ c.
 Nichtmitgliedsregierungen und Organisationen einladen, an Arbeiten der
 Organisation teilzunehmen.
 
-Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung – Übereink.
+Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung. Übereink.
 
 0.970.4
 
@@ -238,10 +235,7 @@ Unterzeichner, und danach für jeden anderen Unterzeichner mit Hinterlegung sein
 
 c.
 
-oder nach dem 30. September 1961, jedoch spätestens zwei Jahre nach
-Unterzeichnung dieses Übereinkommens, sobald fünfzehn Unterzeichner
-derartige Urkunden hinterlegt haben, und zwar für diese Unterzeichner, und
-danach für jeden anderen Unterzeichner mit Hinterlegung seiner Ratifikations- oder Annahmeurkunde.
+oder nach dem 30. September 1961, jedoch spätestens zwei Jahre nach Unterzeichnung dieses Übereinkommens, sobald fünfzehn Unterzeichner derartige Urkunden hinterlegt haben, und zwar für diese Unterzeichner, und danach für jeden anderen Unterzeichner mit Hinterlegung seiner Ratifikationsoder Annahmeurkunde.
 
 (4) Ein Unterzeichner, der bei Inkrafttreten des Übereinkommens seine Ratifikations- oder Annahmeurkunde noch nicht hinterlegt hat, kann an den Arbeiten der
 Organisation zu Bedingungen teilnehmen, die zwischen dieser und ihm zu vereinbaren sind.
@@ -258,7 +252,7 @@ Ein solcher Beschluss bedarf der Einstimmigkeit; jedoch kann der Rat im Einzelfa
 
 Wirtschaftliche und technische Zusammenarbeit
 
-einstimmig beschlossen, Stimmenthaltung zu gestatten; in diesem Fall gilt der
+einstimmig beschliessen, Stimmenthaltung zu gestatten; in diesem Fall gilt der
 Beschluss ungeachtet des Artikels 6 für alle Mitglieder. Der Beitritt wird mit Hinterlegung einer Beitrittsurkunde bei der Verwahrerregierung wirksam.
 Art. 17
 Jede Vertragspartei kann die Anwendung dieses Übereinkommens auf sich selbst
@@ -283,7 +277,7 @@ Zu Urkund dessen haben die unterzeichneten, hierzu gehörig befugten Bevollmäch
 
 6
 
-Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung – Übereink.
+Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung. Übereink.
 
 0.970.4
 
@@ -297,14 +291,12 @@ haben folgendes vereinbart:
 (1) Die Vertretung der durch die Verträge von Paris und Rom vom 18. April
 1951 beziehungsweise 25. März 1957 gegründeten Europäischen Gemeinschaften in der Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung wird nach den in diesen Vorträgen enthaltenen Vorschriften über
 die Organe geregelt.
-(2) Die Kommissionen der Europäischen Wirtschaftsgemeinschaft und der
-Europäischen Atomgemeinschaft sowie die Hohe Behörde der Europäischen
+(2) Die Kommissionen der Europäischen Wirtschaftsgemeinschaft und der Europäischen Atomgemeinschaft sowie die Hohe Behörde der Europäischen
 Gemeinschaft für Kohle und Stahl nehmen an den Arbeiten dieser Organisation teil.
 Zu Urkund dessen haben die unterzeichneten, hierzu gehörig befugten Bevollmächtigten dieses Protokoll mit ihren Unterschriften versehen.
 Geschehen zu Paris am 14. Dezember 1960 in englischer und französischer Sprache,
 wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die bei der
-Regierung der Französischen Republik hinterlegt wird; diese übermittelt allen
-Unterzeichnern beglaubigte Abschriften.
+Regierung der Französischen Republik hinterlegt wird; diese übermittelt allen Unterzeichnern beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
 7
@@ -325,8 +317,7 @@ der Organisation, ihren Bediensteten und den Vertretern der Mitglieder bei ihr
 zustehen, bestimmen sich wie folgt:
 a.
 
-im Hoheitsgebiet der Vertragsparteien des Abkommens über die Europäische Wirtschaftliche Zusammenarbeit vom 16. April 19483 nach dem
-Zusatzprotokoll Nr. 1 zu dem genannten Abkommen;
+im Hoheitsgebiet der Vertragsparteien des Abkommens über die Europäische Wirtschaftliche Zusammenarbeit vom 16. April 19483 nach dem Zusatzprotokoll Nr. 1 zu dem genannten Abkommen;
 
 b.
 
@@ -346,21 +337,20 @@ Regierung und der Organisation abzuschliessenden Abkommen oder entsprechenden Ve
 Zu Urkund dessen haben die unterzeichneten, hierzu gehörig befugten Bevollmächtigten dieses Protokoll mit ihren Unterschriften versehen.
 Geschehen zu Paris am 14. Dezember 1960 in englischer und französischer Sprache,
 wobei jeder Wortlaut gleichermassen verbindlich ist, in einer Urschrift, die bei der
-Regierung der Französischen Republik hinterlegt wird; diese übermittelt allen
-Unterzeichnern beglaubigte Abschriften.
+Regierung der Französischen Republik hinterlegt wird; diese übermittelt allen Unterzeichnern beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
 3
 
 8
 
-[AS 1949 26]
+AS 1949 26
 
-Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung – Übereink.
+Organisation für Wirtschaftliche Zusammenarbeit und Entwicklung. Übereink.
 
 0.970.4
 
-Geltungsbereich am 10. Mai 20064
+Geltungsbereich am 2. September 20114
 Vertragsstaaten
 
 Ratifikation
@@ -370,13 +360,16 @@ Inkrafttreten
 
 Australien
 Belgien
+Chile
 Dänemark
 Deutschland
+Estland
 Finnland
 Frankreich
 Griechenland
 Irland
 Island
+Israel
 Italien
 Japan
 Kanada
@@ -392,6 +385,7 @@ Portugal
 Schweden
 Schweiz
 Slowakei
+Slowenien
 Spanien
 Tschechische Republik
 Türkei
@@ -402,9 +396,12 @@ Vereinigtes Königreich
 7. Juni
 1971 B
 13. September 1961
+7. Mai
+2010 B
 30. Mai
 1961
 27. September 1961
+9. Dezember 2010 B
 28. Januar
 1969 B
 7. August
@@ -414,6 +411,7 @@ Vereinigtes Königreich
 1961
 5. Juni
 1961
+7. September 2010 B
 29. März
 1962
 28. April
@@ -436,6 +434,8 @@ Vereinigtes Königreich
 28. September 1961
 28. September 1961
 14. Dezember 2000 B
+21. Juli
+2010 B
 3. August
 1961
 21. Dezember 1995 B
@@ -451,14 +451,18 @@ Vereinigtes Königreich
 7. Juni
 1971
 30. September 1961
+7. Mai
+2010
 30. September 1961
 30. September 1961
+9. Dezember 2010
 28. Januar
 1969
 30. September 1961
 30. September 1961
 30. September 1961
 30. September 1961
+7. September 2010
 29. März
 1962
 28. April
@@ -478,6 +482,8 @@ Vereinigtes Königreich
 30. September 1961
 30. September 1961
 14. Dezember 2000
+21. Juli
+2010
 30. September 1961
 21. Dezember 1995
 30. September 1961
@@ -488,8 +494,9 @@ Vereinigtes Königreich
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/g/home/foreign/intagr/dabase.html).
+Diese Veröffentlichung ergänzt die früheren in AS 1974 1445, 2006 3297 und 2011 4377.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 9
 
