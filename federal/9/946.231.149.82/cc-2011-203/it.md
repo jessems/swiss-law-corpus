@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2011-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20110624/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20110624-it-pdf-a.pdf"
+version: "2011-09-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20110906/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20110906-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordinanza
 che istituisce provvedimenti nei confronti della Libia
-del 30 marzo 2011 (Stato 24 giugno 2011)
+del 30 marzo 2011 (Stato 6 settembre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -862,8 +862,8 @@ Muammar GHEDDAFI. Responsabile della sicurezza del regime.
 Già in passato ha diretto azioni
 violente contro dissidenti.
 
-Nuovo testo giusta il n. I dell'O del DFE del 22 giu. 2011, in vigore dal 24 giu. 2011
-(RU 2011 3163).
+Nuovo testo giusta il n. I dell'O del DFE del 5 set. 2011, in vigore dal 6 set. 2011
+(RU 2011 4119).
 
 946.231.149.82
 
@@ -934,8 +934,8 @@ Anno di nascita: 1946
 Luogo di nascita: Traghen
 Anno di nascita: 1946
 Luogo di nascita: Genzur
-Data di nascita: 1° luglio
-1949
+Data di nascita:
+1° luglio 1949
 Luogo di nascita:
 Al Bayda
 
@@ -1089,8 +1089,6 @@ Nome
 
 1.
 
-2.
-
 3.
 
 4.
@@ -1107,14 +1105,6 @@ generale libico,
 Tel.: (+218) 21 369 1840
 Fax: (+218) 21 369 6447
 http://www.hib.org.ly
-Economic and
-Qaser Bin Ghasher Road
-Social Development Salaheddine Cross,
-Fund (ESDF)
-PB 93599, Libia, Tripoli
-Tel.: (+218) 21 490 8893
-Fax: (+218) 21 491 8893
-E-mail: info@esdf.ly
 Libyan Arab
 Sito web:
 African Investment http://www.laaico.com
@@ -1183,14 +1173,9 @@ Sotto il controllo del regime di
 Muammar GHEDDAFI e fonte
 potenziale di finanziamento per
 quest’ultimo.
-
-Sotto il controllo del regime di
-Muammar GHEDDAFI e fonte
-potenziale di finanziamento per
-quest’ultimo.
-Istigazione pubblica all’odio e alla
-violenza mediante la partecipazione a campagne di disinformazione
-relative alla repressione dei manifestanti.
+Istigazione pubblica all’odio e
+alla violenza mediante la partecipazione a campagne di disinformazione relative alla repressione dei
+manifestanti.
 Coinvolto nella repressione dei
 manifestanti.
 
@@ -1198,199 +1183,15 @@ manifestanti.
 
 946.231.149.82
 
-8.
-
-Commercio con l’estero
-
 Nome
 
-Informazioni identificative
-
-National Commercial Bank
-
-Orouba Street,
-Al-Bayda, Libia
-Tel.: (+218) 21-361-2429
-Fax: (+218) 21-446-705
-www.ncb.ly
-
-Motivi
-
-Banca commerciale libica, fondata
-nel 1970 e con sede a Al Bayda,
-Libia. Ha sede a Tripoli e Al
-Bayda, con filiali in tutta la Libia.
-Di proprietà dello Stato al 100 % e
-potenziale fonte di finanziamento
-del regime.
-9. Gumhouria Bank
-Gumhouria Bank Building, Banca commerciale libica. Creata
-Omar Al Mukhtar Avenue, nel 2008 dalla fusione delle banche
-Giaddal Omer,
-Al Ummah e Gumhouria. Di
-Al Moukhtar
-proprietà dello Stato al 100 % e
-P.O. Box 685
-potenziale fonte di finanziamento
-Tarabulus,Tripoli, Libia
-del regime.
-Tel.: (+218) 21-333-4035
-(+218) 21-444-2541
-(+218) 21-444-2544
-(+218) 21-333-4031
-Fax: (+218) 21-444-2476
-(+218) 21-333-2505
-E-mail: info@gumhouriabank.com.ly
-Sito web:
-www.gumhouriabank.com.ly
-10. Sahara Bank
-Sahara Bank Building
-Banca commerciale libica. Di
-First of September Street
-proprietà dello Stato all’81 % e
-P.O. Box 270
-potenziale fonte di finanziamento
-Tarabulus, Tripoli, Libia
-del regime.
-Tel: +218 21-379-0022
-Fax: +218 21-333-7922
-E-mail:
-info@saharabank.com.ly
-Sito web:
-www.saharabank.com.ly
-11. Azzawia (Azawiya) P.O. Box 6451
-Sotto il controllo di Muammar
-Refining
-Tripoli, Libia
-GHEDDAFI e fonte potenziale di
-finanziamento del suo regime.
-Tel.: (+218) 023 7976
-26778
-http://www.arc.com.ly
-12. Ras Lanuf Oil and
-Ras Lanuf Oil and Gas
-Sotto il controllo di Muammar
-Gas Processing
-Processing,
-GHEDDAFI e fonte potenziale di
-Company (RASCO) Company Building
-finanziamento del suo regime.
-Ras Lanuf City
-P.O. Box 2323
-Libia
-Tel.: (+218) 21-360-5171
-(+218) 21-360-5177
-(+218) 21-360-5182
-Fax: (+218) 21-360-5174
-E-mail: info@raslanuf.ly
-Sito web: www.raslanuf.ly
-
-16
-
-946.231.149.82
-
-Provvedimenti nei confronti della Libia
-
-Nome
-
-13. Brega
-
-Informazioni identificative
-
-Head Office:
-Azzawia, coast road,
-P.O. Box Azzawia 16649
-Tel.: 2 – 625021-023 /
-3611222
-Fax: 3610818
-Telex:
-30460 / 30461 / 30462
-14. Sirte Oil Company
-Sirte Oil Company
-Building
-Marsa Al Brega Area
-P.O. Box 385
-Tarabulus
-Tripoli, Libia
-Tel.: (+218) 21-361-0376
-(+218) 21-361-0390
-Fax: (+218) 21-361-0604
-(+218) 21-360-5118
-E-mail:
-info@soc.com.ly
-Sito web:
-www.soc.com.ly
-15. Waha Oil Company Waha Oil Company
-Office Location: Off
-Airport Road Tripoli
-Tarabulus, Libia
-Recapito postale: P.O. Box
-395 Tripoli, Libia
-Tel.: (+218) 21-3331116
-Fax: (+218) 21-3337169
-Telex: 21058
-16. Libyan Agricultural El Ghayran Area, Ganzor
-Bank (alias Agricul- El Sharqya, P.O. Box
-tural Bank; alias Al 1100, Tripoli, Libia;
+16. Libyan Agricultural
+Bank (alias Agricultural Bank; alias Al
 Masraf Al Zirae
-Al Jumhouria Street,
 Agricultural Bank;
-East Junzour, Al Gheran,
 alias Al Masraf Al
-Tripoli, Libia
 Zirae)
-Email:
-agbank@agribankly.org;
-SWIFT/BIC AGRULYLT
-(Libia)
-Tel.: (+218) 214870586
-Tel.: (+218) 214870714
-Tel.: (+218) 214870745
-Tel.: (+218) 213338366
-Tel.: (+218) 213331533
-Tel.: (+218) 213333541
-Tel.: (+218) 213333544
-Tel.: (+218) 213333543
-Tel.: (+218) 213333542
-Fax: (+218) 214870747
-Fax: (+218) 214870767
 
-Motivi
-
-Sotto il controllo di Muammar
-GHEDDAFI e fonte potenziale di
-finanziamento del suo regime.
-
-Sotto il controllo di Muammar
-GHEDDAFI e fonte potenziale di
-finanziamento del suo regime.
-
-Sotto il controllo di Muammar
-GHEDDAFI e fonte potenziale di
-finanziamento del suo regime.
-
-Controllata libica della Central
-Bank of Libya.
-
-17
-
-946.231.149.82
-
-Nome
-
-Commercio con l’estero
-
-Informazioni identificative
-
-Motivi
-
-Fax: (+218) 214870777
-Fax: (+218) 213330927
-Fax: (+218) 213333545
-17. Tamoil Africa
-Holdings Limited
-(alias Oil Libya
-Holding Company)
 18. Al-Inma Holding
 Co. for Services
 Investments
@@ -1408,31 +1209,54 @@ Investment
 22. Al-Inma Holding
 Co. for Construction and Real Estate
 Developments
-23. First Gulf Libyan
-Bank
-
 24. LAP Green
 Networks (alias
 LAP Green Holding
 Company)
-25. National Oil Wells
-and Drilling and
-Workover Company
-(alias National Oil
-Wells Chemical and
-Drilling and Workover Equipment
-Co.; alias National
-Oil Wells Drilling
-And Workover
-Equipment Co.)
+29. Zuietina Oil
+Company (alias
+ZOC; alias
+Zueitina)
 
-18
+16
 
-Controllata libica della Lybian
-Africa Investment Portfolio.
-Controllata libica dell’Economic &
+Commercio con l’estero
+
+Informazioni identificative
+
+Motivi
+
+El Ghayran Area, Ganzor
+El Sharqya, P.O. Box
+1100, Tripoli, Libia;
+Al Jumhouria Street,
+East Junzour, Al Gheran,
+Tripoli, Libia
+E-mail:
+agbank@agribankly.org;
+SWIFT/BIC AGRULYLT
+(Libia)
+Tel.: (+218) 214870586
+Tel.: (+218) 214870714
+Tel.: (+218) 214870745
+Tel.: (+218) 213338366
+Tel.: (+218) 213331533
+Tel.: (+218) 213333541
+Tel.: (+218) 213333544
+Tel.: (+218) 213333543
+Tel.: (+218) 213333542
+Fax: (+218) 214870747
+Fax: (+218) 214870767
+Fax: (+218) 214870777
+Fax: (+218) 213330927
+Fax: (+218) 213333545
+
+Succursale libica della Central
+Bank of Libya.
+
+Succursale libica dell’Economic &
 Social Development Fund.
-Controllata libica dell’Economic &
+Succursale libica dell’Economic &
 Social Development Fund.
 Hasan al-Mashay Street
 (off al-Zawiyah Street)
@@ -1440,43 +1264,22 @@ Tel.: (+218) 213345187
 Fax: (+218).21.334.5188
 e-mail: info@ethic.ly
 
-Controllata libica dell’Economic &
+Succursale libica dell’Economic &
 Social Development Fund.
 
-Controllata libica dell’Economic &
+Succursale libica dell’Economic &
 Social Development Fund.
-Controllata libica dell’Economic &
+Succursale libica dell’Economic &
 Social Development Fund.
-The 7th of November
-Street, P.O. Box 81200,
-Tripoli, Libia
-SWIFT/ BIC FGLBLYLT
-(Libia)
-Tel.: (218) 213622262;
-Fax: (218) 213622205
-
-Controllata libica dell’Economic &
-Social Development Fund.
-
-Controllata libica della Libyan
+Succursale libica della Libyan
 Africa Investment Portfolio.
-National Oil Wells Drilling and Workover
-Company Building, Omar
-Al Mokhtar Street, P.O.
-Box 1106, Tarabulus,Tripoli, Libia
-Tel.: (+218) 213332411
-Tel.: (+218) 213368741
-Tel.: (+218) 213368742
-Fax: (+218) 214446743
-Email: info@nwd-ly.com
-Sito web:
-www.nwd-ly.com
+Zueitina Oil Building, Sidi
+Issa Street, Al Dahra Area,
+P.O. Box 2134, Tripoli,
+Libia
 
-Controllata libica della National
-Oil Corporation (NOC). Società
-creata nel 2010 dalla fusione della
-National Drilling Co. e National
-Company for Oil Wells Services.
+Joint Venture tra l’Occidental e
+la National Oil Corporation.
 
 946.231.149.82
 
@@ -1484,76 +1287,37 @@ Provvedimenti nei confronti della Libia
 
 Nome
 
-26. North African
-Geophysical Exploration Company
-(alias NAGECO;
-alias North African
-Geophysical Exploration)
-27. National Oil Fields
-and Terminals
-Catering Company
-28. Mabruk Oil Operations
-29. Zuietina Oil
-Company (alias
-ZOC; alias
-Zueitina)
-30. Harouge Oil Operations (alias Harouge; alias Veba Oil
-Libya GMBH)
-31. Jawaby Property
-Investment Limited
-
-32. Tekxel Limited
-
 33. Sabtina Ltd
 
 34. Dalia Advisory
 Limited (LIA sub)
 
 35. Ashton Global
-Investments Limited
+Investments
+Limited
+
+36. Capitana Seas
+Limited
+
+37. Kinloss Property
+Limited
+
+38. Baroque
+Investments
+Limited
+
+42. Afriqiyah Airways
+
+49. Organisation for
+
+Development of
+Administrative
+Centres (ODAC)
 
 Informazioni identificative
 
 Motivi
 
-Airport Road, Ben Ghasir
-6.7 KM, Tripoli, Libia
-Tel.: (+218) 215634670/4
-Fax: (+218) 215634676
-Email:
-nageco@nageco.com
-Sito web:
-www.nageco.com
-Airport Road Km 3,
-Tripoli, Libia
-
-Controllata libica della National
-Oil Corporation. Nel 2008 la NOC
-ha acquisito la proprietà al 100 %
-della NAGECO.
-
-Dat El-Emad 2, Ground
-Floor, PO Box 91171,
-Tripoli, Libia
-Zueitina Oil Building, Sidi
-Issa Street, Al Dahra Area,
-P.O. Box 2134, Tripoli,
-Libia
-Al Magharba Street, P.O.
-Box 690, Tripoli, Libia
-
-Joint Venture tra la Total e la
-National Oil Corporation.
-
-Cutlers Farmhouse,
-Marlow Road, Lane End,
-High Wycombe, Buckinghamshire, UK
-Per informazioni:
-Reg. n. 01612618 (UK)
-One Wood Street, Londra,
-UK
-Per informazioni:
-Reg. n. 02439691
 530-532 Elder Gate, Elder
 House, Milton Keynes,
 UK
@@ -1568,69 +1332,6 @@ Woodbourne Hall, PO Box
 Isole Vergini britanniche
 Per informazioni:
 Reg. n. 1510484 (BVI)
-
-Controllata libica della National
-Oil Corporation.
-
-Joint Venture tra l’Occidental e la
-National Oil Corporation.
-Joint Venture tra la Petro Canada e
-la National Oil Corporation.
-Controllata, registrata nel Regno
-Unito, della National Oil Corporation.
-
-Controllata, registrata nel Regno
-Unito, della National Oil Corporation.
-Controllata, registrata nel Regno
-Unito, della Libyan Investment
-Authority.
-
-Controllata, registrata nel Regno
-Unito, della Libyan Investment
-Authority.
-Controllata, registrata nelle Isole
-Vergini britanniche, della Libyan
-Investment Authority.
-
-19
-
-946.231.149.82
-
-Nome
-
-36. Capitana Seas
-Limited
-
-37. Kinloss Property
-Limited
-
-38. Baroque Investments Limited
-
-39. Mediterranean Oil
-Services Company
-(alias Mediterranean Sea Oil Services
-Company)
-40. Mediterranean Oil
-Services GMBH
-(alias MED OIL
-OFFICE
-DUESSELDORF,
-alias MEDOIL)
-41. Libyan Arab Airlines
-
-42. Afriqiyah Airways
-
-43. Autorità portuale di
-Tripoli
-
-20
-
-Commercio con l’estero
-
-Informazioni identificative
-
-Motivi
-
 c/o Trident Trust Company
 (BVI) Ltd, Trident Chambers, PO Box 146, Road
 Town, Tortola, Isole
@@ -1648,116 +1349,50 @@ House, Victoria Road,
 Douglas, Isola di Man
 Per informazioni:
 Reg. n. 59058C (IOM)
-Bashir El Saadawy Street,
-P.O. Box 2655, Tripoli,
-Libia.
-
-Entità, registrata nelle Isole Vergini
-britanniche, di proprietà di Saadi
-Gheddafi.
-
-Werdener Strasse 8,
-Duesseldorf, Renania
-settentrionale, Vestfalia,
-40227, Germania
-
-Di proprietà o sotto il controllo
-della National Oil Company.
-
-P.O.Box 2555, Haiti street
-Tripoli, Libia
-Tel.: (sede centrale):
-(+ 218) 21 602 093
-Fax (sede centrale):
-(+ 218) 22 30970
 Afriqiyah Airways
 1° piano, Edificio Waha,
 Via Omar Almokhtar, 273,
 C.P. 83428, Tripoli, Libia
-email:
+E-mail:
 afriqiyah@afriqiyah.aero
-Autorità portuale: Socialist
-Ports Company (per
-quanto riguarda l'attività
-del porto di Tripoli)
-Tel.: (+218) 21 43946
 
-Di proprietà del governo libico al
-100 %.
+Succursale, registrata nel Regno
+Unito, della Libyan Investment
+Authority.
 
-Controllata, registrata nelle Isole
+www.odac-libya.com
+
+Succursale, registrata nel Regno
+Unito, della Libyan Investment
+Authority.
+Succursale, registrata nelle Isole
 Vergini britanniche, della Libyan
 Investment Authority.
 
-Controllata, registrata nell’Isola di
+Organizzazione, registrata nelle
+Isole Vergini britanniche, di
+proprietà di Saadi Gheddafi.
+
+Succursale, registrata nelle Isole
+Vergini britanniche, della Libyan
+Investment Authority.
+
+Succursale, registrata nell’Isola di
 Man, della Libyan Investment
 Authority.
 
-Di proprietà o sotto il controllo
-della National Oil Company.
+Succursale libica della/di proprietà
+della Libyan African Investment
+Portfolio (Portafoglio di investimenti Libia Africa).
 
-Controllata libica/di proprietà della
-Libyan African Investment Portfolio (Portafoglio di investimenti
-Libia Africa).
+Organizzazione che agisce per
+conto o sotto la direzione del
+regime di Gheddafi e fonte
+potenziale di finanziamenti per il
+regime. L’ODAC ha facilitato
+migliaia di progetti per infrastrutture finanziate dal governo.
 
-Sotto il controllo del regime di
-Gheddafi.
-
-946.231.149.82
-
-Provvedimenti nei confronti della Libia
-
-Nome
-
-44. Autorità portuale di
-Al Khoms
-
-45. Autorità portuale di
-Brega
-46. Autorità portuale di
-Ras Lanuf
-
-47. Autorità portuale di
-Zawia
-48. Autorità portuale di
-Zuwara
-
-Informazioni identificative
-
-Motivi
-
-Autorità portuale: Socialist
-Ports Company (per
-quanto riguarda l'attività
-del porto di Al Khoms
-Tel.: (+218) 21 43946
-
-Sotto il controllo del regime di
-Gheddafi.
-
-Autorità portuale: Veba
-Oil Operations BV
-Address: PO Box 690,
-Tripoli, Libya
-Tel.: (+218) 21 333 0081
-
-Autorità portuale: Authority of Zuara
-PO Box 648, Port Affairs
-and Marine Transport,
-Tripoli, Libya
-Tel.: (+218) 25 25305
-
-Sotto il controllo del regime di
-Gheddafi.
-Sotto il controllo del regime di
-Gheddafi.
-
-Sotto il controllo del regime di
-Gheddafi.
-Sotto il controllo del regime di
-Gheddafi.
-
-21
+17
 
 946.231.149.82
 
@@ -1881,7 +1516,7 @@ nell’approvvigionamento di armi.
 Figlia di Muammar GHEDDAFI.
 Associazione stretta con il regime.
 
-22
+18
 
 Figlio di Muammar GHEDDAFI.
 Associazione stretta con il regime.
@@ -2000,7 +1635,7 @@ Colonnello
 Governatore di Ghat (Libia meridionale). Direttamente coinvolto
 nel reclutamento di mercenari.
 
-23
+19
 
 946.231.149.82
 
@@ -2079,7 +1714,7 @@ Luogo di nascita: Genzur
 
 8
 
-24
+20
 
 Funzione o motivi
 
@@ -2238,7 +1873,7 @@ direttore della Radio-Televisione;
 coinvolto nella repressione dei
 manifestanti.
 
-25
+21
 
 946.231.149.82
 
@@ -2247,7 +1882,7 @@ pseudonimi)
 
 21. JUWADI, Taher
 
-26
+22
 
 Commercio con l’estero
 
