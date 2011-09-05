@@ -1,0 +1,306 @@
+---
+jurisdiction: "BS"
+number: "BaB 152.110"
+title: "Ausführungsbestimmungen zur Geschäftsordnung des Bürgergemeinderates der Stadt Basel"
+lang: "de"
+version: "2011-09-06"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BaB%20152.110/versions/2085/show_as_json"
+lexfind: "https://www.lexfind.ch/fe/de/tol/5104"
+format: "lexwork"
+---
+
+BaB 152.110
+
+Ausführungsbestimmungen zur Geschäftsordnung des Bürgergemeinderates der Stadt Basel.
+
+Vom 9. September 1986 (Stand 6. September 2011)
+
+Der Bürgergemeinderat der Stadt Basel
+
+erlässt in Ausführung von § 42 seiner Geschäftsordnung vom 9. September 1986[^1] folgende Ausführungsbestimmungen:
+
+# I. Allgemeine Bestimmungen
+
+###### § 1 Sitzordnung
+
+<sup>1</sup> Die Mitglieder des Bürgergemeinderates nehmen ihre Sitze in der Regel nach der Reihenfolge der Parteilisten und ihren persönlich erhaltenen Stimmen ein. Der Präsident/die Präsidentin, der Statthalter/die Statthalterin, die Mitglieder des Bürgerrates und der Protokollführer haben besondere Sitzplätze.
+
+###### § 2 Sitzungstage
+
+<sup>1</sup> Die Sitzungen finden in der Regel an einem Dienstagnachmittag statt.
+
+###### § 3 Einladung; Tagesordnung
+
+<sup>1</sup> Die Einladung zur Sitzung erlässt der Präsident/die Präsidentin im Einvernehmen mit dem Bürgerrat durch Versand einer schriftlichen Mitteilung und durch Publikation im Kantonsblatt.
+
+<sup>2</sup> Die Einladung ist zusammen mit der vorgeschlagenen Tagesordnung spätestens zehn Tage vor der Sitzung zum Versand aufzugeben.
+
+<sup>3</sup> Das Sitzungsdatum muss den Mitgliedern möglichst frühzeitig, in der Regel vier Wochen vor der Sitzung, mitgeteilt werden.
+
+###### § 4 Präsenz
+
+<sup>1</sup> Die Mitglieder sind gehalten, allen Sitzungen beizuwohnen. Zu Beginn der Sitzung findet ein Namensaufruf statt. Die Namen der Abwesenden werden im Protokoll vermerkt.
+
+###### § 5 Protokoll
+
+<sup>1</sup> Das Protokoll über die Sitzungen des Bürgergemeinderates wird vom Präsidenten/von der Präsidentin und vom Protokollführer unterzeichnet und liegt nach jeder Sitzung vom zehnten Tag an beim Bürgerratsschreiber/bei der Bürgerratsschreiberin zur Einsicht offen.
+
+<sup>2</sup> Es hat in der Hauptsache zu enthalten:
+
+- 1. sämtliche Gegenstände der Verhandlung;
+- 2. die Namen der Votanten;
+- 3. die zur Abstimmung kommenden Anträge;
+- 4. sämtliche Beschlüsse;
+- 5. die Abstimmungs- und Wahlergebnisse;
+- 6. bei Namensaufruf die Namen der anwesenden Ratsmitglieder;
+- 7. bei namentlicher Abstimmung die Namen der Ratsmitglieder und ihre Stellungnahme.
+
+<sup>3</sup> Weitere Gegenstände sind gemäss Weisung des Büros bzw. gemäss den Beschlüssen des Plenums ins Protokoll aufzunehmen. Mitglieder des Bürgergemeinderates und des Bürgerrates können bis 21 Tage nach der Sitzung beim Bürgerratsschreiber/bei der Bürgerratsschreiberin das Protokoll betreffende Beanstandungen vorbringen; über ihre Berücksichtigung entscheidet das Büro endgültig.
+
+###### § 6 Amtssprache
+
+<sup>1</sup> Die Amtssprache ist Deutsch (Dialekt oder Schriftsprache); die Anrede lautet: Herr Präsident/Frau Präsidentin, meine Damen und Herren.
+
+###### § 7 Sitzungsgeld
+
+<sup>1</sup> Die Mitglieder des Bürgergemeinderates und der von ihm gewählten Kommissionen erhalten folgendes Sitzungsgeld:
+
+Für jede halbtägige Sitzung in Rat, Kommission oder Subkommission, wenn ein Protokoll geführt wird: \*
+
+- a) Präsidentin oder Präsident
+- b) Übrige Mitglieder
+
+<sup>2</sup> Der Anspruch auf das Sitzungsgeld entfällt für Mitglieder, die bei Namensaufruf zu Sitzungsbeginn nicht anwesend waren oder nicht innerhalb einer Viertelstunde nach Eröffnung der Sitzung eingetroffen sind, sowie für Mitglieder, die bei einem Namensaufruf gemäss § 10 Abs. 2 der Geschäftsordnung nicht anwesend sind.
+
+###### § 8 Ausserordentlicher Statthalter/ausserordentliche Statthalterin
+
+<sup>1</sup> Im Bedarfsfall wählt der Bürgergemeinderat aus der Reihe seiner Mitglieder für eine Sitzung einen ausserordentlichen Statthalter/ eine ausserordentliche Statthalterin.
+
+###### § 9 Büro
+
+<sup>1</sup> Für die Behandlung der Geschäfte des Büros gelten sinngemäss die Vorschriften der §§ 30–38.
+
+###### § 10 Medien
+
+<sup>1</sup> Den Vertretern der Medien wird die Berichterstattung über die Verhandlungen des Bürgergemeinderates nach Möglichkeit erleichtert. Diese Erleichterungen und die Voraussetzungen, unter welchen sie gewährt werden, regelt das Büro.
+
+# II. Behandlung der Geschäfte
+
+###### § 11 Versand der Berichte
+
+<sup>1</sup> Die Berichte und Anträge des Bürgerrates und der Kommissionen müssen mindestens zehn Tage vor ihrer Behandlung an die Mitglieder des Bürgergemeinderates versandt werden. In dringenden Fällen kann der Bürgergemeinderat mit einer Mehrheit von zwei Dritteln der Stimmen auch dann die Behandlung eines Geschäftes beschliessen, wenn diese Frist nicht eingehalten worden ist.
+
+###### § 12 Beratung
+
+<sup>1</sup> Die Behandlung einer Vorlage oder eines Berichtes beginnt mit der Eintretensdebatte. Durch einen Ordnungsantrag wird die Beratung zur Sache nur unterbrochen, falls der Bürgergemeinderat die sofortige Erledigung des Ordnungsantrages beschliesst. Auf den Eintretensbeschluss folgt die Detailberatung.
+
+<sup>2</sup> Der Referent des Bürgerrates und, bei Kommissionsberichten, der Referent der Kommission haben das erste Votum und das Schlusswort. Zur Auskunftserteilung kann ihnen jederzeit das Wort erteilt werden.
+
+###### § 13 Zweite Lesung; Schlussabstimmung
+
+<sup>1</sup> Der Bürgergemeinderat kann eine zweite Lesung der zur Beratung stehenden Vorlage beschliessen. Nach ihrer Durchführung oder beim Verzicht auf eine solche erfolgt die Schlussabstimmung.
+
+###### § 14 Wortbegehren
+
+<sup>1</sup> Wortbegehren sind an den Präsidenten/die Präsidentin zu richten. Das Wort wird in der Reihenfolge der Anmeldung erteilt. Der Präsident/die Präsidentin kann zuerst den Fraktionssprechern das Wort geben.
+
+<sup>2</sup> Ausser der Reihe kann das Wort nur zur Geschäftsordnung erteilt werden, wobei die Redezeit auf fünf Minuten beschränkt ist.
+
+<sup>3</sup> Jedes Ratsmitglied darf zum gleichen Gegenstand nur zweimal sprechen; ausgenommen sind persönliche Erklärungen gemäss § 9 der Geschäftsordnung.
+
+###### § 15 Anträge
+
+<sup>1</sup> Die Anträge zu einem in Beratung stehenden Geschäft sind dem Präsidenten/der Präsidentin schriftlich und unterzeichnet einzureichen. Wird ein Antrag vom Antragsteller zurückgezogen, so kann er von einem andern Ratsmitglied wieder aufgenommen werden.
+
+###### § 16 Redezeit
+
+<sup>1</sup> Sofern die Ausführungsbestimmungen nichts anderes vorsehen, ist die Redezeit für alle Ratsmitglieder bei einem ersten Votum auf zehn Minuten und bei einem zweiten Votum auf fünf Minuten beschränkt. Ausgenommen sind die Referenten des Bürgerrates, des Büros und der Kommissionen.
+
+###### § 17 Schliessung der Rednerliste
+
+<sup>1</sup> Mit zwei Dritteln der Stimmen kann der Bürgergemeinderat die Rednerliste schliessen. Den bereits gemeldeten Votanten ist das Wort noch zu erteilen.
+
+###### § 18 Voten der Mitglieder des Bürgerrates
+
+<sup>1</sup> Die Mitglieder des Bürgerrates sind, soweit keine besonderen Regelungen gelten, den Mitgliedern des Bürgergemeinderates bezüglich Worterteilung, Antragstellung und Redezeit gleichgestellt.
+
+###### § 19 Stimmabgabe
+
+<sup>1</sup> Die Stimmabgabe erfolgt durch Erheben der Hand. Der Präsident/die Präsidentin stellt fest, ob das Mehr unzweifelhaft ist oder ob eine Auszählung stattzufinden hat. Diese ist auch durchzuführen, wenn ein Ratsmitglied dies verlangt. Stimmenzähler ist der Protokollführer.
+
+<sup>2</sup> Liegt zu einem Gegenstand nur ein einziger Antrag vor, stellt der Präsident/die Präsidentin dessen stillschweigende Annahme fest.
+
+<sup>3</sup> Schlussabstimmungen über Vorlagen sowie Abstimmungen über Bürgeraufnahmen sind immer durch Abmehrung durchzuführen.
+
+###### § 20 Wahlen
+
+<sup>1</sup> Bei Wahlen bezeichnet der Präsident/die Präsidentin die Stimmenzähler aus der Mitte der Ratsmitglieder.
+
+<sup>2</sup> Die Mandatsverteilung bei der Bestellung von Kommissionen nach Fraktionsstärken richtet sich nach dem prozentualen Sitzanteil der Fraktionen aufgrund ihrer Sitzzahl im Bürgergemeinderat. Nach Zuweisung der Vollmandate (= ganze Verteilungszahlen) werden der Reihe nach die grösseren Restwerte hinter dem Komma berücksichtigt.
+
+<sup>3</sup> Das Wahlergebnis wird von den Stimmenzählern unter Aufsicht des Statthalters/der Statthalterin oder eines andern Mitglieds des Büros ermittelt und dem Bürgergemeinderat vom Präsidenten/von der Präsidentin mitgeteilt.
+
+###### § 21 Überprüfung der Stimmzettel
+
+<sup>1</sup> Die Stimmenzähler haben die Zahl der ausgeteilten und der wiedereingegangenen Stimmzettel festzustellen. Übersteigt die Zahl der eingegangenen Stimmzettel die Zahl der ausgeteilten, so ist der Wahlgang ungültig, und es hat ein neuer stattzufinden.
+
+###### § 22 Einsprachen
+
+<sup>1</sup> Werden gegen ein Wahlverfahren Einsprachen erhoben, so entscheidet das Plenum, ob ein neuer Wahlgang vorzunehmen ist.
+
+# III. Instrumentarium
+
+###### § 23 Interpellation
+
+<sup>1</sup> Eine Interpellation ist spätestens am Vormittag des dritten der Sitzung vorangehenden Arbeitstages (also in der Regel am Donnerstag) beim Bürgerratsschreiber/bei der Bürgerratsschreiberin zuhanden des Präsidenten/der Präsidentin des Bürgergemeinderates schriftlich einzureichen. Die Redezeit zur Begründung ist auf zehn Minuten beschränkt.
+
+<sup>2</sup> Nach der Beantwortung der Interpellation erklärt der Interpellant, ob er von der Antwort befriedigt ist. Hiezu ist die Redezeit auf zehn Minuten zu beschränken. Der Vertreter des Bürgerrates hat danach das Recht auf eine kurze Erklärung.
+
+<sup>3</sup> Der Rat kann Diskussion beschliessen.
+
+###### § 24 \* Auftrag
+
+<sup>1</sup> Ein Auftrag ist schriftlich einzureichen.
+
+<sup>2</sup> Wird der Auftrag mindestens 20 Tage vor einer Sitzung eingereicht, so wird er in dieser Sitzung behandelt. Er ist gemäss § 3 auf die vorgeschlagene Tagesordnung zu setzen und sein Wortlaut binnen der Frist von § 11 den Mitgliedern des Bürgergemeinderates zur Kenntnis zu bringen.
+
+<sup>3</sup> Wird der Auftrag später oder während einer Sitzung eingereicht, so gibt der Präsident/die Präsidentin dem Plenum unverzüglich Kenntnis vom Wortlaut des Auftrags. Die Behandlung erfolgt in der folgenden Sitzung, doch kann der Bürgergemeinderat mit zwei Dritteln der Stimmen Behandlung in der gleichen Sitzung beschliessen.
+
+<sup>4</sup> Nach der Einreichung darf ein Auftrag materiell nicht mehr abgeändert werden. Zieht ihn der Erstunterzeichner vor oder während der Beratung zurück, so kann er von einem andern Ratsmitglied aufgenommen werden.
+
+<sup>5</sup> Eine Diskussion findet nur statt, wenn der Auftrag bestritten ist. Nach einer Diskussion hat der Erstunterzeichner bzw. das vom Büro oder einer Kommission zur Vertretung des Auftrags bestimmte Mitglied das Schlusswort.
+
+<sup>6</sup> Der Auftrag ist erledigt, wenn er vom Bürgergemeinderat abgeschrieben worden ist.
+
+###### § 25 Kleine Anfrage
+
+<sup>1</sup> Eine Kleine Anfrage ist schriftlich einzureichen. Sie wird dem Bürgerrat durch den Präsidenten/die Präsidentin des Bürgergemeinderates direkt überwiesen. Eine mündliche Begründung oder eine Diskussion findet nicht statt. Eine Kleine Anfrage ist mit der schriftlichen Beantwortung durch den Bürgerrat erledigt.
+
+###### § 26 \* Antrag
+
+<sup>1</sup> Ein Antrag ist dem Präsidenten/der Präsidentin spätestens bei der Behandlung des betreffenden Teiles des Leistungsauftrags und des Globalkredits schriftlich einzureichen. Er wird dort in Beratung gezogen.
+
+###### § 27 Resolution
+
+<sup>1</sup> Der Antrag zu einer Resolution ist schriftlich und unterzeichnet einzureichen und hat den vorgeschlagenen Wortlaut zu enthalten.
+
+<sup>2</sup> Beschliesst der Bürgergemeinderat, auf den Antrag einzutreten, so entscheidet er, an welcher Stelle die Resolution auf die Tagesordnung zu setzen ist.
+
+###### § 28 \* …
+
+###### § 29 Petition
+
+<sup>1</sup> Eine Petition ist zuhanden des Bürgergemeinderates an den Präsidenten/die Präsidentin mittels schriftlicher Eingabe zu richten. Dieser/Diese bringt die Petition dem Bürgergemeinderat zur Kenntnis.
+
+# IV. Kommissionen
+
+###### § 30 Einberufung
+
+<sup>1</sup> Die Kommissionen werden rechtzeitig durch ihre Präsidenten/ Präsidentinnen unter Angabe der Traktanden eingeladen. Ein Viertel der Kommissionsmitglieder, mindestens zwei, können die Einberufung einer Sitzung verlangen.
+
+<sup>2</sup> Die Kommissionen können zur Vorbereitung einzelner Geschäfte Subkommissionen bilden.
+
+###### § 31 Abstimmung
+
+<sup>1</sup> Die Kommissionen sind beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist.
+
+<sup>2</sup> Der Präsident/die Präsidentin stimmt mit und hat bei Stimmengleichheit den Stichentscheid.
+
+<sup>3</sup> Beschlüsse können mit einfachem Mehr in Wiedererwägung gezogen werden.
+
+###### § 32 Teilnahme von Mitgliedern des Bürgerrates
+
+<sup>1</sup> Zu den Beratungen der ständigen und der Spezialkommissionen können Mitglieder des Bürgerrates beigezogen werden. Dem Bürgerrat ist Gelegenheit zu geben, seine Ansicht vor der Kommission zu vertreten. \*
+
+<sup>2</sup> Der Vertreter des Bürgerrates ist befugt, Beamte und Sachverständige zur Auskunfterteilung beizuziehen, sofern die Kommission zustimmt.
+
+<sup>3</sup> Die Kommissionen sind berechtigt, vom Bürgerrat oder von einzelnen seiner Mitglieder nähere Aufschlüsse und Ergänzungen zu den Akten zu verlangen. Ausserdem steht es ihnen frei, innerhalb der bürgerlichen Verwaltung tätige Personen zur Auskunfterteilung zu ihren Beratungen zuzuziehen.
+
+###### § 33 Zuziehung Aussenstehender
+
+<sup>1</sup> Die Kommissionen haben die Wünsche und Anregungen der Mitglieder des Bürgergemeinderates entgegenzunehmen.
+
+<sup>2</sup> Die Kommissionen können unter Anzeige an den zuständigen Bürgerrat Gutachten von Sachverständigen einholen und ausserhalb der bürgerlichen Verwaltung stehende Persönlichkeiten zur Auskunfterteilung zu ihren Beratungen zuziehen. Bei entgeltlichen Aufträgen ist vor der Auftragerteilung dem Präsidenten/der Präsidentin des Bürgergemeinderates ein Kostenvoranschlag zu unterbreiten.
+
+<sup>3</sup> Die Kommissionen können auch Delegierte einer kantonalen oder eidgenössischen Behörde mit beratender Stimme zu ihren Sitzungen einladen.
+
+###### § 34 Protokoll
+
+<sup>1</sup> Über die Kommissionssitzungen wird ein Protokoll geführt. Es hat mindestens die Namen der anwesenden Kommissionsmitglieder, die gestellten Anträge und die Beschlüsse samt Abstimmungsergebnissen zu enthalten.
+
+<sup>2</sup> Die Protokollführung kann einem Kommissionsmitglied, dem Bürgerratsschreiber/der Bürgerratsschreiberin, einem seiner Stellvertreter oder einem Dritten übertragen werden.
+
+###### § 35 Einsichtnahme in die Protokolle
+
+<sup>1</sup> Drittpersonen sowie Ratsmitglieder, die einer Kommission nicht angehören, sind nicht berechtigt, ohne Bewilligung Einsicht in die Protokolle und Akten einer Kommission zu nehmen. Die Kompetenz für die Bewilligung liegt bei der betreffenden Kommission oder, sofern sich eine Kommission aufgelöst hat, beim Büro des Bürgergemeinderates.
+
+<sup>2</sup> Die Protokolle von ständigen und Spezialkommissionen sind auch den Zentralen Diensten der Bürgergemeinde zuzustellen, ausserdem den Mitgliedern des Bürgerrates für diejenigen Sitzungen, zu welchen sie eingeladen worden sind. \*
+
+###### § 36 Zwischenberichte
+
+<sup>1</sup> Auf Ende ihrer Amtsdauer haben ständige und Spezialkommissionen, bei welchen unerledigte Geschäfte liegen, einen Rechenschaftsbericht über ihre Tätigkeit und die bereits gefassten Beschlüsse dem Präsidenten/der Präsidentin des Bürgergemeinderates abzuliefern. Über weitere Zwischenberichte entscheiden die Kommissionen selbst.
+
+###### § 37 Anträge an den Bürgergemeinderat; Berichterstattung
+
+<sup>1</sup> Die Berichte von ständigen und Spezialkommissionen, welche die Anträge der Kommissionen und eventuelle Minderheitsanträge samt Abstimmungsergebnissen zu enthalten haben, sind dem Präsidenten/der Präsidentin des Bürgergemeinderates schriftlich einzureichen.
+
+<sup>2</sup> Wenn die Kommission keinen andern Referenten bestimmt, erstattet der Präsident/die Präsidentin dem Bürgergemeinderat Bericht. Eine Minderheit von mindestens zwei Kommissionsmitgliedern kann einen eigenen Bericht vorlegen und durch einen von ihr bestimmten Referenten vertreten lassen.
+
+<sup>3</sup> Nur mündliche Berichterstattung ist in dringenden Fällen, sonst mit Zustimmung des Präsidenten/der Präsidentin des Bürgergemeinderates, zulässig.
+
+###### § 38 \* Kommissionsakten
+
+<sup>1</sup> Nach Erledigung eines Geschäftes oder nach Auflösung einer Spezialkommission sind alle Kommissionsakten den Zentralen Diensten der Bürgergemeinde abzuliefern.
+
+# V. Schlussbestimmungen
+
+###### § 39 Änderungen und Abweichungen
+
+<sup>1</sup> Anträge auf Abänderungen dieser Ausführungsbestimmungen hat der Bürgergemeinderat, sofern er darauf eintreten will, dem Büro oder einer Kommission zur Berichterstattung zu überweisen.
+
+<sup>2</sup> Befristete Abweichungen kann er jederzeit mit zwei Dritteln der Stimmen beschliessen.
+
+###### § 40 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Durch diese Ausführungsbestimmungen werden diejenigen vom 13. Dezember 1977 aufgehoben.
+
+###### § 40a \* …
+
+Diese Ausführungsbestimmungen sind zu publizieren; sie werden gleichzeitig mit der Geschäftsordnung des Bürgergemeinderates vom 9. September 1986 wirksam.[^2]
+
+KB 27.09.1986
+
+# Anhänge
+
+- [Anhang BaB 152.110 Anhang 1: Anhang betreffend Fussnoten §§ 24, 26, 32, 35 und 38](https://www.gesetzessammlung.bs.ch/api/annex_document_dictionaries/22)
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 09.09.1986 | 12.11.1986 | Erlass | Erstfassung | KB 27.09.1986 |
+| 08.12.1992 | 13.02.1993 | § 28 | aufgehoben | - |
+| 27.04.1999 | 01.01.1999 | § 40a | aufgehoben | - |
+| 02.11.2004 | 06.09.2005 | § 24 | totalrevidiert | - |
+| 02.11.2004 | 06.09.2005 | § 26 | totalrevidiert | - |
+| 02.11.2004 | 06.09.2005 | § 32 Abs. 1 | geändert | - |
+| 02.11.2004 | 06.09.2005 | § 35 Abs. 2 | geändert | - |
+| 02.11.2004 | 06.09.2005 | § 38 | totalrevidiert | - |
+| 29.03.2011 | 06.09.2011 | § 7 Abs. 1 | geändert | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 09.09.1986 | 12.11.1986 | Erstfassung | KB 27.09.1986 |
+| § 7 Abs. 1 | 29.03.2011 | 06.09.2011 | geändert | - |
+| § 24 | 02.11.2004 | 06.09.2005 | totalrevidiert | - |
+| § 26 | 02.11.2004 | 06.09.2005 | totalrevidiert | - |
+| § 28 | 08.12.1992 | 13.02.1993 | aufgehoben | - |
+| § 32 Abs. 1 | 02.11.2004 | 06.09.2005 | geändert | - |
+| § 35 Abs. 2 | 02.11.2004 | 06.09.2005 | geändert | - |
+| § 38 | 02.11.2004 | 06.09.2005 | totalrevidiert | - |
+| § 40a | 27.04.1999 | 01.01.1999 | aufgehoben | - |
+
+[^1]: BaB152.100.
+[^2]: Wirksam seit 12. 11. 1986.
