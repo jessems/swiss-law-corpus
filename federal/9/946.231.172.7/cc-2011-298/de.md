@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Verordnung vom 18. Mai 2011 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2011-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110818/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110818-de-pdf-a.pdf"
+version: "2011-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110913/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110913-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 18. Mai 2011 (Stand am 18. August 2011)
+vom 18. Mai 2011 (Stand am 13. September 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -468,8 +468,9 @@ Garde; Bruder von Präsident
 Bashar Al-Assad; Hauptanführer
 des gewaltsamen Vorgehens gegen
 Demonstranten.
-Chef der syrischen Direktion
-Allgemeine Nachrichtengewinnung; Beteiligung am gewaltsamen
+Chef der syrischen Direktion für
+allgemeine Nachrichtengewinnung;
+Beteiligung am gewaltsamen
 Vorgehen gegen Demonstranten.
 Innenminister; Beteiligung am
 gewaltsamen Vorgehen gegen
@@ -486,8 +487,8 @@ Vertrauter von Mahir Al-Assad;
 Beteiligung am gewaltsamen
 Vorgehen gegen Demonstranten.
 
-Fassung gemäss Ziff. I der V des EVD vom 16. Aug. 2011, in Kraft seit 18. Aug. 2011
-(AS 2011 3807).
+Fassung gemäss Ziff. I der V des EVD vom 9. Sept. 2011, in Kraft seit 13. Sept. 2011
+(AS 2011 4353).
 
 946.231.172.7
 
@@ -508,8 +509,8 @@ Zaytun (alias
 Mohammed Dib
 Zeitoun)
 
-geboren am 20.5.1951 in
-Damaskus;
+geboren am 20.5.1951
+in Damaskus;
 Diplomatenpass-Nr.
 D 000 00 13 00
 
@@ -646,8 +647,9 @@ Geschäftsmann und lokaler Vertreter mehrerer ausländischer Gesellschaften; fin
 wodurch die Repression gegen
 Demonstranten ermöglicht wird.
 Bruder von Rami Makhlouf und
-Offizier in der Direktion Allgemeine Nachrichtengewinnung; Beteiligung an der Repression gegen die
-Zivilbevölkerung.
+Offizier in der Direktion für allgemeine Nachrichtengewinnung;
+Beteiligung an der Repression
+gegen die Zivilbevölkerung.
 Berater des Präsidenten für strategische Angelegenheiten; Beteiligung an der Repression gegen die
 Zivilbevölkerung.
 Stabschef der Streitkräfte, verantwortlich für die militärische Beteiligung an der Repression gegen
@@ -665,9 +667,12 @@ Direktor von Military Housing
 Establishment; finanziert das
 Regime; Cousin ersten Grades von
 Präsident Bashar Al-Assad.
-Brigadebefehlshaber. Generalbefehlshaber des Korps der Iranischen Revolutionsgarden, beteiligt
-an der Bereitstellung von Ausrüstungen und Unterstützung für das
-syrische Regime für das gewaltsame Vorgehen gegen Demonstranten in Syrien.
+Brigadebefehlshaber. Generalbefehlshaber des Korps der iranischen
+Revolutionsgarden, beteiligt an der
+Bereitstellung von Ausrüstungen
+und Unterstützung für das syrische
+Regime für das gewaltsame Vorgehen gegen Demonstranten in
+Syrien.
 
 21. Bassam Al Hassan
 
@@ -682,11 +687,11 @@ Reisepass-Nr.
 N002848852
 
 24. Zoulhima Chaliche
-(Dhu al-Himma
+(Dhu Al-Himma
 Shalish)
 
 geboren 1951 oder 1946
-in Kerdaha.
+in Kerdaha
 
 25. Riyad Chaliche
 (Riyad Shalish)
@@ -702,7 +707,7 @@ Mohammad Ali)
 10
 
 geboren am 1.9.1957
-in Yazd, Iran.
+in Yazd, Iran
 
 946.231.172.7
 
@@ -726,7 +731,7 @@ alias Hojjatoleslam
 Hossein Ta’eb)
 
 geboren 1963 in Teheran,
-Iran.
+Iran
 
 29. Khalid Qaddur
 30. Ra’if Al-Quwatli
@@ -750,13 +755,12 @@ geboren in Latakia
 35. Ali Habib
 Mahmoud
 
-geboren 1939 in Tartous;
-am 3.6.2009 zum Verteidigungsminister ernannt
+geboren 1939 in Tartous
 
 Funktion bzw. Gründe
 
 Generalmajor. Befehlshaber des
-Korps der Iranischen Revolutionsgarden (IRGC) – Qods, beteiligt an
+Korps der iranischen Revolutionsgarden (IRGC) – Qods, beteiligt an
 der Bereitstellung von Ausrüstungen und Unterstützung für das
 syrische Regime für das gewaltsame Vorgehen gegen Demonstranten in Syrien.
 Stellvertretender Befehlshaber des
@@ -776,24 +780,189 @@ gewaltsamen Vorgehen gegen die
 Zivilbevölkerung.
 Enger Verbündeter und Onkel
 mütterlicherseits von Bashar und
-Mahir al- Assad, Geschäftspartner
+Mahir Al-Assad, Geschäftspartner
 und Vater von Rami, Ihab und Iyad
 Makhlouf.
-Verbündeter des Mahir al-Assad
+Verbündeter von Mahir Al-Assad
 bei der Shabiha-Miliz, direkte
 Beteiligung an der Repression und
 am gewaltsamen Vorgehen gegen
-die Zivilbevölkerung und Koordinierung von Gruppen der ShabihaMiliz
-General.Verteidigungsminister,
-verantwortlich für das Verhalten
-und die Einsätze der an der Repression und am gewaltsamen Vorgehen gegen die Zivilbevölkerung
-beteiligten syrischen Streitkräfte.
+die Zivilbevölkerung und Koordinierung von Gruppen der ShabihaMiliz.
+General. Ehemaliger Verteidigungsminister, verantwortlich für
+das Verhalten und die Einsätze der
+an der Repression und am gewaltsamen Vorgehen gegen die Zivilbevölkerung beteiligten syrischen
+Streitkräfte.
 
 11
 
 946.231.172.7
 
+Name
+(und ggf. Aliasname)
+
 Aussenhandel
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+36. Hayel Al-Assad
+
+37. Ali Al-Salim
+
+38. Nizar Al-Assaad
+
+39. Rafiq Shahadah
+
+40. Jamea Jamea
+(Jami Jami)
+
+41. Hassan Bin-Ali
+Al-Turkmani
+42. Muhammad Said
+Bukhaytan
+
+12
+
+geboren 1935 in Aleppo
+
+Funktion bzw. Gründe
+
+Stellvertreter von Maher Al-Assad,
+Befehlshaber der an der Repression
+beteiligten Militärpolizeieinheit der
+4. Militärdivision.
+Direktor des Versorgungsbüros des
+syrischen Verteidigungsministeriums, der Beschaffungsstelle für
+sämtliche Rüstungsgüter der
+syrischen Armee.
+Sehr enger Vertrauter einflussreicher Regierungsbeamter. Finanzierung der Shabiha-Miliz in der
+Region Latakia.
+Brigadegeneral. Leiter der Abteilung 293 (innere Angelegenheiten)
+des syrischen militärischen Nachrichtendienstes (SMI) in Damaskus. Unmittelbare Beteiligung an
+der Repression und dem gewaltsamen Vorgehen gegen die Zivilbevölkerung in Damaskus. Berater
+des Präsidenten Bashar Al-Assad
+für strategische Fragen und militärnachrichtendienstliche Angelegenheiten.
+Brigadegeneral. Örtlicher Leiter
+des syrischen militärischen Nachrichtendienstes (SMI) in Dayr azZor. Unmittelbare Beteiligung an
+der Repression und dem gewaltsamen Vorgehen gegen die Zivilbevölkerung in Dayr az-Zor und
+Alboukamal.
+Stellvertretender Vizeminister,
+ehemaliger Verteidigungsminister,
+Sondergesandter des Präsidenten
+Bashar Al-Assad.
+Unterregionalsekretär der arabischen sozialistischen Baath-Partei
+seit 2005, 2000–2005 Direktor für
+nationale Sicherheit der Regionalformation der Baath-Partei. Ehemaliger Gouverneur von Hama (1998–
+2000). Enger Vertrauter des Präsidenten Bashar Al-Assad und von
+Maher Al-Assad. Massgeblicher
+Entscheidungsträger innerhalb des
+Regimes in Bezug auf die Repression gegen die Zivilbevölkerung.
+
+946.231.172.7
+
+Massnahmen gegenüber Syrien
+
+Name
+(und ggf. Aliasname)
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+43. Ali Douba
+
+44. Nawful Al-Husayn
+
+45. Husam Sukkar
+
+46. Muhammed
+Zamrini
+
+47. Munir Adanov
+(Adnuf)
+
+48. Ghassan Khalil
+
+49. Mohammed Jabir
+
+50. Samir Hassan
+
+geboren in Latakia
+
+Funktion bzw. Gründe
+
+Verantwortlich für die Tötungen in
+Hama im Jahr 1980, wurde als
+Sonderberater des Präsidenten
+Bashar Al-Assad nach Damaskus
+zurückberufen.
+Brigadegeneral. Örtlicher Leiter
+des syrischen militärischen Nachrichtendienstes (SMI) in Idlib.
+Unmittelbare Beteiligung an der
+Repression und dem gewaltsamen
+Vorgehen gegen die Zivilbevölkerung im Gouvernement Idlib.
+Brigadegeneral. Berater des Präsidenten in Sicherheitsfragen. Berater des Präsidenten in Bezug auf
+repressives und gewaltsames
+Vorgehen der Sicherheitskräfte
+gegen die Zivilbevölkerung.
+Brigadegeneral. Örtlicher Leiter
+des syrischen militärischen Nachrichtendienstes (SMI) in Homs.
+Unmittelbare Beteiligung an der
+Repression und dem gewaltsamen
+Vorgehen gegen die Zivilbevölkerung in Homs.
+Generalleutnant. Stellvertretender
+Generalstabschef der syrischen
+Streitkräfte (Einsatz- und Ausbildungsleitung). Unmittelbare
+Beteiligung an der Repression und
+dem gewaltsamen Vorgehen gegen
+die Zivilbevölkerung in Syrien.
+Brigadegeneral. Leiter der Direktion für allgemeinen Nachrichtendienst (GID) – Informationsabteilung. Unmittelbare Beteiligung an
+der Repression und dem gewaltsamen Vorgehen gegen die Zivilbevölkerung in Syrien.
+Shabiha-Miliz. Verbündeter von
+Maher Al-Assad in Angelegenheiten der Shabiha-Miliz. Unmittelbare Beteiligung an der Repression
+und dem gewaltsamen Vorgehen
+gegen die Zivilbevölkerung sowie
+Koordinierung der Shabiha-MilizGruppen.
+Enger Partner von Maher Al-Assad
+in geschäftlichen Angelegenheiten.
+Bekannt als finanzieller Förderer
+des syrischen Regimes.
+
+13
+
+946.231.172.7
+
+Name
+(und ggf. Aliasname)
+
+Aussenhandel
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+51. Fares Chehabi
+
+Funktion bzw. Gründe
+
+Präsident der Industrie- und Handelskammer Aleppo. Unterstützt
+das syrische Regime in wirtschaftlicher Hinsicht.
+Präsident der Industriekammer
+Damaskus (Zuhair Ghraiwati
+Sons). Unterstützt das syrische
+Regime in wirtschaftlicher Hinsicht.
+Gründer der Akhras Group (Rohstoffe, Handel, Verarbeitung und
+Logistik), Homs. Unterstützt das
+syrische Regime in wirtschaftlicher
+Hinsicht.
+Präsident von Issam Anbouba Est.
+(Agrarindustrie). Unterstützt das
+syrische Regime in wirtschaftlicher
+Hinsicht.
+
+52. Emad Ghraiwati
+
+53. Tarif Akhras
+
+54. Issam Anbouba
 
 B. Unternehmen und Organisationen
 Name
@@ -817,11 +986,20 @@ Group)
 
 4.
 
-12
-
 Military Housing
 Establishment
 (alias Milihouse)
+
+5.
+
+Direktion für
+politische Sicherheit
+Direktion für
+allgemeinen Nachrichtendienst
+
+6.
+
+14
 
 Adresse
 
@@ -854,3 +1032,99 @@ Unternehmen für öffentliche
 Arbeiten, kontrolliert von Riyad
 Chaliche und dem Verteidigungsministerium; finanziert das
 Regime.
+Unmittelbar an der Repression
+beteiligte staatliche Stelle Syriens.
+Unmittelbar an der Repression
+beteiligte staatliche Stelle Syriens.
+
+946.231.172.7
+
+Massnahmen gegenüber Syrien
+
+Name
+
+7.
+8.
+9.
+
+Direktion für
+militärischen
+Nachrichtendienst
+Nachrichtendienst
+der Luftwaffe
+Qods-Einheit des
+IRGC (alias QudsEinheit)
+
+10. Mada Transport
+
+11. Cham Investment
+Group
+
+12. Real Estate Bank
+
+Adresse
+
+Gründe
+
+Unmittelbar an der Repression
+beteiligte staatliche Stelle Syriens.
+
+Teheran (Iran)
+
+Tochterunternehmen der
+Cham - Holding (Sehanya
+daraa Highway, PO Box
+9525, Tel.: 00 963 11 99
+62)
+Tochterunternehmen der
+Cham - Holding (Sehanya
+daraa Highway, PO Box
+9525, Tel.: 00 963 11 99
+62)
+Insurance Bldg. Yousef
+Al-azmeh sqr., Damaskus,
+P.O.Box: 2337 Damaskus,
+Arabische Republik
+Syrien.
+Tel.: (+963) 11 2456777
+und 2218602;
+Fax: (+963) 11 2237938
+und 2211186;
+E-Mail-Adresse der Bank
+Publicrelations@reb.sy;
+Website: www.reb.sy
+
+Unmittelbar an der Repression
+beteiligte staatliche Stelle Syriens.
+Die Qods- bzw. Quds-Einheit ist
+eine Spezialeinheit des Korps der
+iranischen Revolutionsgarden
+(IRGC). Die Qods-Einheit ist
+beteiligt an der Bereitstellung von
+Ausrüstung und Unterstützung für
+das syrische Regime für das
+gewaltsame Vorgehen gegen
+Demonstranten in Syrien. Die
+Qods-Einheit der IRGC hat den
+syrischen Sicherheitskräften
+technische Hilfe, Ausrüstung und
+Unterstützung für die Repression
+gegen die zivile Protestbewegung
+bereitgestellt.
+Wirtschaftliche Einheit, die das
+Regime finanziert.
+
+Wirtschaftliche Einheit, die das
+Regime finanziert.
+
+Im staatlichen Eigentum stehende
+Bank, die das Regime finanziell
+unterstützt.
+
+15
+
+946.231.172.7
+
+16
+
+Aussenhandel
