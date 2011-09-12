@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Ordinanza del 18 maggio 2011 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2011-08-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110818/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110818-it-pdf-a.pdf"
+version: "2011-09-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110913/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110913-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-del 18 maggio 2011 (Stato 18 agosto 2011)
+del 18 maggio 2011 (Stato 13 settembre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -491,8 +491,8 @@ Al-Assad; persona vicina a Mahir
 al-Assad; coinvolto nella repressione dei manifestanti.
 Capo della direzione della sicurezza politica; coinvolto nella repressione dei manifestanti.
 
-Nuovo testo giusta il n. I dell'O del DFE del 16 ago. 2011, in vigore dal 18 ago. 2011
-(RU 2011 3807).
+Nuovo testo giusta il n. I dell'O del DFE del 9 set. 2011, in vigore dal 13 set. 2011
+(RU 2011 4353).
 
 946.231.172.7
 
@@ -669,8 +669,8 @@ Mohammad Ali)
 27. Qasem Soleimani
 (alias Qasim Soleimany)
 
-Nato il 1° settembre 1957
-a Yazd, Iran.
+Nato il 1.9.1957 a Yazd,
+Iran.
 
 28. Hossein Taeb (alias
 Taeb, Hassan; alias
@@ -756,9 +756,13 @@ Nato a Latakia
 35. Ali Habib
 Mahmoud
 
-Nato nel 1939 a Tartus;
-nominato ministro della
-Difesa il 3.6.2009
+Nato nel 1939 a Tartus
+
+36. Hayel Al-Assad
+
+37. Ali Al-Salim
+
+38. Nizar Al-Assaad
 
 Funzione o motivi
 
@@ -774,10 +778,8 @@ coinvolto nella repressione dei
 manifestanti.
 Maggiore generale. Capo del
 dipartimento della sicurezza interna
-della direzione generale
-dell’intelligence; coinvolto nella
-repressione della popolazione
-civile.
+della direzione generale dell’intelligence; coinvolto nella repressione
+della popolazione civile.
 Stretto collaboratore e zio materno
 di Bashar, socio di Mahir al-Assad,
 e padre di Rami, Ihab e Iyad
@@ -788,11 +790,183 @@ coinvolto nella repressione e negli
 atti violenti contro la popolazione
 civile e nel coordinamento dei
 gruppi della milizia Shabiha.
-Generale. Ministro della Difesa.
+Generale. Ex Ministro della Difesa.
 Responsabile della condotta e delle
 operazioni delle forze armate
 siriane coinvolte nella repressione e
 negli atti violenti contro la popolazione civile.
+Vice di Maher Al-Assad, capo
+dell’unità di polizia militare della
+quarta divisione dell’esercito,
+coinvolta nella repressione.
+Direttore dell’ufficio acquisizioni
+del ministero della difesa siriano,
+punto d’ingresso per tutti gli acquisti d’armi dell’esercito siriano.
+Vicino agli alti funzionari del
+governo. Finanziamento della
+milizia Shabiha nella regione di
+Latakia.
+
+11
+
+946.231.172.7
+
+Nome (ed eventuali
+pseudonimi)
+
+Commercio con l'estero
+
+Informazioni sull’identità
+(data e luogo di nascita, numero
+di passaporto/carta d’identità)
+
+39. Rafiq Shahadah
+
+40. Jamea Jamea
+(Jami Jami)
+
+41. Hassan Bin-Ali
+Al- Turkmani
+42. Muhammad Said
+Bukhaytan
+
+43. Ali Douba
+
+44. Nawful
+Al-Husayn
+
+45. Husam Sukkar
+
+12
+
+Nato nel 1935 ad Aleppo
+
+Funzione o motivi
+
+Brigadiere generale. Capo
+dell’intelligence militare siriana
+dipartimento 293 (affari interni) a
+Damasco. Direttamente coinvolto
+nella repressione e nelle violenze
+perpetrate contro la popolazione
+civile a Damasco. Consigliere del
+presidente Bashar Al-Assad nelle
+questioni strategiche e di
+intelligence militare.
+Brigadiere generale. Capo dipartimento dell’intelligence militare
+siriana a Dayr az-Zor. Direttamente
+coinvolto nella repressione e nelle
+violenze perpetrate contro la
+popolazione civile a Dayr az-Zor e
+Alboukamal.
+Viceministro aggiunto, ex ministro
+della difesa, inviato speciale del
+presidente Bashar Al-Assad.
+Segretario regionale aggiunto del
+partito socialista arabo Baath dal
+2005; direttore della sicurezza
+nazionale del partito Baath a livello
+regionale 2000-2005. Ex governatore di Hama (1998-2000). Stretto
+collaboratore del presidente Bashar
+Al-Assad e di Maher Al-Assad.
+Alto responsabile del regime nella
+repressione della popolazione
+civile.
+Responsabile del massacro di
+Hama nel 1980, è stato richiamato
+a Damasco come consigliere
+speciale del presidente Bashar AlAssad.
+Brigadiere generale. Capo dipartimento dell’intelligence militare
+siriana a Idlib. Direttamente coinvolto nella repressione e nelle
+violenze perpetrate contro la
+popolazione civile nella provincia
+di Idlib.
+Brigadiere generale. Consigliere
+del presidente per quanto riguarda
+la sicurezza. Consigliere del
+presidente per quanto riguarda la
+repressione e le violenze perpetrate
+contro la popolazione civile dai
+servizi di sicurezza.
+
+946.231.172.7
+
+Provvedimenti nei confronti della Siria
+
+Nome (ed eventuali
+pseudonimi)
+
+Informazioni sull’identità
+(data e luogo di nascita, numero
+di passaporto/carta d’identità)
+
+46. Muhammed
+Zamrini
+
+47. Munir Adanov
+(Adnuf)
+
+48. Ghassan Khalil
+
+49. Mohammed Jabir
+
+50. Samir Hassan
+51. Fares Chehabi
+
+52. Emad Ghraiwati
+
+53. Tarif Akhras
+
+54. Issam Anbouba
+
+Nato a Latakia
+
+Funzione o motivi
+
+Brigadiere generale. Capo dipartimento dell’intelligence militare
+siriana a Homs. Direttamente
+coinvolto nella repressione e nelle
+violenze perpetrate contro la
+popolazione civile a Homs.
+Tenente generale. Vicecapo di
+Stato maggiore (operazioni ed esercitazioni dell’esercito siriano).
+Direttamente coinvolto nella
+repressione e nelle violenze perpetrate contro la popolazione civile in
+Siria.
+Brigadiere generale. Capo del
+dipartimento informazioni della
+direzione generale dell’intelligence. Direttamente coinvolto
+nella repressione e nelle violenze
+perpetrate contro la popolazione
+civile in Siria.
+Milizia Shabiha. Collaboratore di
+Maher Al- Assad in ordine alla
+milizia shabiha. Direttamente
+coinvolto nella repressione e nelle
+violenze perpetrate contro la
+popolazione civile e nel coordinamento dei gruppi della milizia
+Shabiha.
+Socio d’affari di Maher Al-Assad.
+Risulta sostenere economicamente
+il regime siriano.
+Presidente della camera di commercio e dell’industria di Aleppo.
+Sostiene economicamente il regime
+siriano.
+Presidente della camera
+dell’industria di Damasco (Zuhair
+Ghraiwati Sons). Sostiene economicamente il regime siriano.
+Fondatore del gruppo Akhras
+(materie prime, commercio, lavorazione e logistica), Homs. Sostiene economicamente il regime
+siriano.
+Presidente dell’Issam Anbouba Est.
+(settore agroindustriale). Sostiene
+economicamente il regime siriano.
+
+13
+
+946.231.172.7
+
+Commercio con l'estero
 
 B. Imprese e organizzazioni
 Nome
@@ -808,6 +982,45 @@ Investment Fund
 (Amif) (alias
 Sunduq Al Mashrek
 Al Istithmari)
+Hamcho International (alias Hamsho
+International
+Group)
+
+3.
+
+4.
+
+Military Housing
+Establishment (alias
+Milihouse)
+
+5.
+
+Direzione della
+sicurezza politica
+
+6.
+
+Direzione delle
+informazioni
+generali
+Direzione delle
+informazioni
+militari
+Direzione delle
+informazioni
+dell’aeronautica
+militare
+Forza Qods
+dell’IRGC (alias:
+Forza Quds)
+
+7.
+8.
+
+9.
+
+14
 
 Indirizzo
 
@@ -816,34 +1029,6 @@ Damasco
 Tel.: 963 112110059 /
 963112110043
 Fax: 963 933333149
-
-Motivi
-
-Sotto il controllo di Rami
-Makhlouf; fonte di finanziamenti
-per il regime.
-Sotto il controllo di Rami
-Makhlouf; fonte di finanziamenti
-per il regime.
-
-11
-
-946.231.172.7
-
-Commercio con l'estero
-
-Nome
-
-Indirizzo
-
-Motivi
-
-3.
-
-Hamcho International (alias Hamsho
-International
-Group)
-
 Bagdad Street,
 casella postale 8254,
 Damasco;
@@ -855,19 +1040,86 @@ E-mail:
 info@hamshointl.com;
 hamshogroup@yahoo.com
 
+Motivi
+
+Sotto il controllo di Rami
+Makhlouf; fonte di finanziamenti
+per il regime.
+Sotto il controllo di Rami
+Makhlouf; fonte di finanziamenti
+per il regime.
 Sotto il controllo di Mohamed
 Hamcho o Hamsho; fonte
 di finanziamenti per il regime.
-
-4.
-
-Military Housing
-Establishment (alias
-Milihouse)
-
-12
 
 Impresa di lavori pubblici sotto
 il controllo di Riyad Chaliche e
 del Ministero della difesa; fonte
 di finanziamenti per il regime.
+Servizio dello Stato siriano direttamente coinvolto nella repressione.
+Servizio dello Stato siriano direttamente coinvolto nella repressione.
+Servizio dello Stato siriano direttamente coinvolto nella repressione.
+Servizio dello Stato siriano direttamente coinvolto nella repressione.
+Teheran (Iran)
+
+La forza Qods (o Quds) è un
+braccio speciale del corpo delle
+guardie rivoluzionarie islamiche
+iraniane (IRGC). La forza Qods è
+coinvolta nell’approvvigionamento
+e nel sostegno del regime siriano
+per la repressione delle proteste in
+Siria. La forza Qods dell’IRGC ha
+fornito assistenza tecnica, materiale
+e sostegno ai servizi di sicurezza
+siriani nella repressione dei movimenti di protesta civili.
+
+946.231.172.7
+
+Provvedimenti nei confronti della Siria
+
+Nome
+
+10. Mada Transport
+
+11. Cham Investment
+Group
+12. Real Estate Bank
+
+Indirizzo
+
+Motivi
+
+Filiale della Holding Cham
+(Sehanya daraa Highway,
+PO Box 9525, tel: 00 963
+11 99 62)
+Filiale della Holding Cham
+(Sehanya daraa Highway,
+PO Box 9525, tel: 00 963
+11 99 62)
+Insurance Bldg. Yousef
+Al-azmeh sqr. Damascus,
+P.O.Box: 2337, Damasco,
+Repubblica araba siriana;
+Tel: (+963) 11 2456777 e
+2218602;
+Fax: (+963) 11 2237938 e
+2211186;
+E-mail della banca: Publicrelations@reb.sy;
+Sito web: www.reb.sy
+
+Entità economica che finanzia il
+regime.
+Entità economica che finanzia il
+regime.
+Banca di proprietà dello Stato che
+sostiene finanziariamente il regime.
+
+15
+
+946.231.172.7
+
+16
+
+Commercio con l'estero
