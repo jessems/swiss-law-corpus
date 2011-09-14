@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/111693/fr"
+version: "2011-09-15"
+source: "https://www.lexfind.ch/tolv/111696/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20753"
 format: "pdf"
 ---
@@ -641,6 +641,52 @@ prescriptions du code de procédure pénale suisse sur l'arrestation provisoire 
 sous réserve des dispositions de la législation spéciale. Pour les mineurs, elles sont régies par la loi
 fédérale du 20 mars 2009 sur la procédure pénale applicable aux mineurs (procédure pénale applicable
 aux mineurs, PPMin) [FF 2009 1705] . [Teneur du 27. 10. 2010]
+Art. 35a [Introduit le 4. 4. 2011]
+Observation
+1 Afin d'empêcher des crimes ou des délits, la Police cantonale peut observer secrètement des personnes
+
+et des choses dans des lieux librement accessibles et effectuer des enregistrements audio et vidéo si
+a
+
+elle dispose d'indices sérieux laissant présumer que des crimes ou des délits vont être commis et
+que
+
+b
+
+d'autres mesures de recherche d'informations n'aient aucune chance d'aboutir ou soient
+excessivement difficiles.
+
+2 Si la durée d'une observation atteint un mois, son maintien requiert l'approbation du tribunal des
+
+mesures de contraintes.
+3 Les articles 141 et 283 CPP [RS 312.0] s'appliquent par analogie.
+
+Art. 35b [Introduit le 4. 4. 2011]
+Investigation secrète
+1 Afin d'empêcher des crimes ou des délits, la Police cantonale peut ordonner une investigation secrète
+
+a
+
+si l'une des infractions visées à l'article 286, alinéa 2 CPP va être commise;
+
+b
+
+si la gravité de cette infraction justifie une investigation secrète et que
+
+c
+
+d'autres mesures de recherche d'informations n'aient aucune chance d'aboutir ou soient
+excessivement difficiles.
+
+2 Le commandant ou la commandante de la Police cantonale peut doter les agents infiltrés d'une identité
+
+d'emprunt.
+3 L'intervention d'agents ou d'agentes infiltrés requiert l'approbation du tribunal des mesures de contrainte.
+
+La Police cantonale adresse sa demande au plus tard 24 heures après que l'investigation secrète a été
+ordonnée.
+4 Les articles 141, 151 et 286 à 298 CPP s'appliquent par analogie.
+
 Art. 36
 Fouille de personnes
 1 La Police cantonale [Teneur du 11. 3. 2007] peut fouiller une personne
@@ -709,7 +755,6 @@ Perquisition
 1 La Police cantonale [Teneur du 11. 3. 2007] peut pénétrer dans une maison, un appartement ou un local
 
 sans l'accord de l'ayant droit et perquisitionner uniquement
-
 a
 
 pour écarter un danger menaçant gravement la sécurité et l'ordre public;
@@ -796,7 +841,6 @@ personnes font valoir un droit sur un objet à restituer ou qu'il subsiste un do
 un délai est imparti aux intéressés pour obtenir une décision judiciaire quant à leur droit à la restitution. A
 l'échéance de ce délai, l'ordonnance de conservation est levée et l'objet est restitué à la personne à
 laquelle l'objet avait été enlevé.
-
 3 La restitution porte sur le produit de la réalisation de l'objet si celui-ci a été réalisé.
 
 Art. 44
@@ -822,6 +866,7 @@ Secours aux blessés
 Il est immédiatement porté assistance et secours médical aux personnes qui ont été blessées par le
 recours à la contrainte directe, pour autant que cela soit nécessaire et que les circonstances le permettent.
 Art. 47
+
 Emploi de liens
 L'emploi de liens est admissible uniquement
 a
@@ -844,7 +889,6 @@ Recours aux armes à feu
 1. si elle est dangereusement attaquée ou menacée d'une attaque dangereuse imminente,
 2. si d'autres personnes sont dangereusement attaquées ou menacées d'une attaque dangereuse
 imminente,
-
 3. si la mission ne peut être remplie qu'en faisant usage de l'arme, en particulier
 a
 
@@ -919,7 +963,6 @@ des communes [Teneur du 11. 3. 2007] . Les obligations particulières de garder 
 
 Art. 51
 Enregistrements d'images et de sons lors de manifestations de masse
-
 1 Lors de manifestations publiques ou dans le contexte de telles manifestations, la Police cantonale
 
 [Teneur du 11. 3. 2007] peut filmer ou photographier des personnes ou des groupes de personnes et
@@ -967,6 +1010,7 @@ aux voies de droit.
 Art. 51d [Introduit le 4. 9. 2008]
 4. Signalisation
 L’utilisation d’appareils d’enregistrement ou de transmission d’images doit être signalée clairement.
+
 Art. 51e [Introduit le 4. 9. 2008]
 5. Analyse
 1 Les images enregistrées sont analysées en cas de dénonciation, de plainte pénale ou d'indices concrets
@@ -982,7 +1026,6 @@ pas en rapport avec le fait à élucider, les données correspondantes seront é
 [Teneur du 27. 10. 2010] .
 
 Art. 51f [Introduit le 4. 9. 2008]
-
 6. Ordonnance
 Le Conseil-exécutif règle les détails par voie d’ordonnance. Il définit en particulier
 a
@@ -1154,6 +1197,7 @@ avec celui de la Police cantonale.
 Art. 55b [Introduit le 11. 3. 2007]
 Dénomination «Police/Polizei»
 Il est interdit aux communes et aux tiers d’utiliser les dénominations «Police» ou «Polizei» pour se référer
+
 à leur personnel.
 8. Assistance à l'exécution
 Art. 56
@@ -1216,6 +1260,7 @@ Art. 60
 Les compétences et la procédure sont régies par les dispositions générales de la loi sur le personnel et de
 la loi sur les communes.
 Art. 61
+
 Remboursement des frais
 1 Le remboursement des frais des interventions de la police peut être exigé dans les cas prévus par la
 
@@ -1283,6 +1328,7 @@ pénale applicable aux mineurs (LiCPM); RSB 271.1]
 Art. 66
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
+
 Berne, 24 juin 1996
 Au nom du Grand Conseil,
 le président: Kaufmann
@@ -1293,7 +1339,6 @@ Appendice
 8.6.1997 L
 ROB 97–135; en vigueur dès le 1. 1. 1998
 Modifications
-
 11.6.2001 L
 ROB 01–84 (art. 88); L sur l'aide sociale (LASoc); en vigueur dès le 1. 1. 2002
 25.3.2002 L
@@ -1365,7 +1410,6 @@ la réglementation actuelle des compétences.
 ROB 08–102 (II.); L sur la protection des données (LCPD); en vigueur dès le 1. 12. 2008
 4.9.2008 L
 ROB 09–24; en vigueur dès le 1. 7. 2009
-
 Dispositions transitoires
 1. Les appareils d'enregistrement ou de transmission d'images au sens de l'article 51a déjà installés
 à la date d'entrée en vigueur de la présente modification doivent être mis hors service
@@ -1376,3 +1420,5 @@ décision doit être publiée avec une indication des voies de droit.
 27.10.2010 O
 ROB 10–109; O sur les adaptations de lois relevant de la technique législative dans le cadre de la
 réorganisation de l'administration de la justice et des tribunaux; en vigueur dès le 1. 1. 2011
+4.4.2011 L
+ROB 11–93; en vigueur dès le 15. 9. 2011

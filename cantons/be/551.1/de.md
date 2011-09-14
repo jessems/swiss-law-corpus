@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "551.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/111693/de"
+version: "2011-09-15"
+source: "https://www.lexfind.ch/tolv/111696/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20753"
 format: "pdf"
 ---
@@ -656,6 +656,53 @@ Festnahme und der Untersuchungshaft nach der StPO. Bei Jugendlichen gilt die Sch
 Jugendstrafprozessordnung vom 20. März 2009 (Jugendstrafprozessordnung, JStPO [BBl 2009 1993] ).
 [Fassung vom 27. 10. 2010]
 
+Art. 35a [Eingefügt am 4. 4. 2011]
+Observation
+1 Zur Verhinderung von Verbrechen oder Vergehen kann die Kantonspolizei Personen und Sachen an
+
+allgemein zugänglichen Orten verdeckt beobachten und dabei Bild- und Tonaufnahmen machen, wenn
+a
+
+ernsthafte Anzeichen dafür bestehen, dass Verbrechen oder Vergehen vor der Ausführung
+stehen und
+
+b
+
+andere Massnahmen zur Informationsbeschaffung aussichtslos wären oder unverhältnismässig
+erschwert würden.
+
+2 Hat eine Observation einen Monat gedauert, so bedarf ihre Fortsetzung der Genehmigung durch das
+
+Zwangsmassnahmengericht.
+3 Die Artikel 141 und 283 StPO [SR 312.0] sind sinngemäss anwendbar.
+
+Art. 35b [Eingefügt am 4. 4. 2011]
+Verdeckte Ermittlung
+1 Zur Verhinderung von Verbrechen oder Vergehen kann die Kantonspolizei eine verdeckte Ermittlung
+
+anordnen, wenn
+a
+
+eine in Artikel 286 Absatz 2 StPO genannte Straftat vor der Ausführung steht,
+
+b
+
+die Schwere dieser Straftat die verdeckte Ermittlung rechtfertigt und
+
+c
+
+andere Massnahmen zur Informationsbeschaffung aussichtslos wären oder unverhältnismässig
+erschwert würden.
+
+2 Die Polizeikommandantin oder der Polizeikommandant kann verdeckte Ermittlerinnen und Ermittler mit
+
+einer Legende ausstatten, die ihre wahre Identität verschleiert.
+3 Der Einsatz einer verdeckten Ermittlerin oder eines verdeckten Ermittlers bedarf der Genehmigung
+
+durch das Zwangsmassnahmengericht. Die Kantonspolizei stellt den Antrag innert 24 Stunden seit der
+Anordnung der verdeckten Ermittlung.
+4 Die Artikel 141, 151 und 286 bis 298 StPO sind sinngemäss anwendbar.
+
 Art. 36
 Durchsuchung von Personen
 1 Die Kantonspolizei [Fassung vom 11. 3. 2007] kann eine Person durchsuchen, wenn
@@ -718,7 +765,6 @@ Wenn es zur Erfüllung der polizeilichen Aufgaben notwendig ist, dürfen die Pol
 und der Gemeinden [Fassung vom 11. 3. 2007] private Grundstücke betreten.
 Art. 39
 Betreten und Durchsuchen von Räumlichkeiten
-
 1 Die Kantonspolizei [Fassung vom 11. 3. 2007] darf Häuser, Wohnungen und Räumlichkeiten ohne
 
 Einwilligung der berechtigten Person nur betreten und durchsuchen
@@ -757,6 +803,7 @@ Art. 40
 Sicherstellung
 1. Voraussetzungen
 Die Kantonspolizei [Fassung vom 11. 3. 2007] kann eine Sache sicherstellen,
+
 a
 
 um eine Gefahr für die öffentliche Sicherheit und Ordnung abzuwehren oder
@@ -805,7 +852,6 @@ Art. 43
 1 Sobald die Voraussetzungen für die Sicherstellung weggefallen sind, sind die Sachen an die Person
 
 herauszugeben, bei der sie sichergestellt worden sind, wenn nicht deren Berechtigung zweifelhaft ist.
-
 2 Im Falle von Artikel 42 Absatz 1 Buchstabe b erfolgt die Herausgabe an die berechtigte Person.
 
 Erheben mehrere Personen Anspruch auf eine herauszugebende Sache oder ist die Berechtigung sonst
@@ -857,7 +903,6 @@ einer den Umständen angemessenen Weise von der Waffe Gebrauch,
 1. wenn sie mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich angegriffen wird,
 2. wenn andere Personen mit einem gefährlichen Angriff unmittelbar bedroht oder gefährlich
 angegriffen werden,
-
 3. wenn die dienstlichen Aufgaben nicht anders als durch Waffengebrauch auszuführen sind,
 insbesondere
 a
@@ -904,6 +949,7 @@ vom 27. 10. 2010] nichts anderes bestimmen.
 
 Interesse der Betroffenen liegt, sind Daten der Polizeiorgane des Kantons und der Gemeinden [Fassung
 vom 11. 3. 2007] nach einer Aufbewahrungsdauer von längstens fünf Jahren im erforderlichen Umfang zu
+
 vernichten.
 Art. 50
 Datenübermittlung
@@ -932,7 +978,6 @@ Absatz 3]
 
 Art. 51
 Einsatz von Bild- und Tonaufzeichnungsgeräten bei Massenveranstaltungen
-
 1 Die Kantonspolizei [Fassung vom 11. 3. 2007] kann bei oder im Zusammenhang mit öffentlichen
 
 Veranstaltungen und Kundgebungen Personen oder Personengruppen sowie deren Äusserungen auf Bildund Tonträgern aufnehmen, wenn konkrete Anhaltspunkte die Annahme rechtfertigen, es könne zu
@@ -1109,7 +1154,6 @@ die Kontrollverfahren.
 
 Art. 53
 Datenbearbeitungssysteme einer Polizeibehörde des Bundes
-
 1 Sieht der Bund den Anschluss kantonaler Stellen an ein Datenbearbeitungssystem einer Polizeibehörde
 
 des Bundes vor, so bezeichnet der Regierungsrat die zum Abruf und zur Eingabe berechtigten
@@ -1164,6 +1208,7 @@ Informationsberichts.
 4 Sofern das rechtliche Gehör nicht von der ersuchenden Behörde gewährt wird, hat die Polizei der
 
 betroffenen Person Gelegenheit zu einer Stellungnahme zu geben.
+
 7a. Uniform, Begriff «Police/Polizei» [Eingefügt am 11. 3. 2007]
 Art. 55a [Eingefügt am 11. 3. 2007]
 Uniform
@@ -1182,7 +1227,6 @@ Art. 56
 auf Gesuch Vollzugshilfe, wenn die Ausübung polizeilicher Massnahmen oder die Anwendung
 unmittelbaren Zwangs gesetzlich vorgesehen oder für die Erfüllung der Aufgaben der ersuchenden
 Behörde erforderlich sind.
-
 2 Die Rechtmässigkeit der Massnahme, die in Vollzugshilfe verwirklicht werden soll, richtet sich nach dem
 
 Recht der ersuchenden Behörde, die Durchführung der Massnahme nach dem für die Polizeibehörden
@@ -1226,6 +1270,7 @@ des Schadens, den sie in Ausübung dieser Tätigkeit erlitten haben.
 
 Schadenersatzes von Gesetzes wegen an den Kanton oder die Gemeinde über.
 Art. 59
+
 3. persönliche Verantwortlichkeit
 1 Die Polizeiorgane des Kantons oder der Gemeinden können nicht persönlich von Dritten belangt
 
@@ -1247,7 +1292,6 @@ vorsieht.
 Sportveranstaltungen, welche einen aufwendigen Ordnungsdienst oder Polizeischutz erfordern, kann von
 den Veranstaltern eine Gebühr erhoben werden. Die Höhe der Abgabe richtet sich nach den zusätzlichen
 Kosten, nach dem Zweck der betreffenden Grossveranstaltung und dem Mass des öffentlichen Interesses
-
 an deren Durchführung. Das Nähere regeln die Gemeinden und, soweit die Kantonspolizei betreffend, der
 Regierungsrat durch Verordnung.
 10. Pflichten Privater
@@ -1303,7 +1347,10 @@ Strassenfahrzeuge: [Aufgehoben durch Kantonales Strassenverkehrsgesetz vom 27. 3
 (RstG): [Aufgehoben durch G vom 28. 3. 2006 über die Regierungsstatthalterinnen und
 Regierungsstatthalter; BSG 152.321]
 
-6. Gesetz vom 15. März 1995 über das Strafverfahren (StrV): [BSG 321.1]
+6. Gesetz vom 15. März 1995 über das Strafverfahren (StrV): [Aufgehoben durch EG vom 11. 6.
+2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung; BSG
+271.1]
+
 Art. 66
 Inkrafttreten
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
@@ -1312,7 +1359,6 @@ Im Namen des Grossen Rates
 Der Präsident: Kaufmann
 Der Vizestaatsschreiber: Krähenbühl
 RRB Nr. 2032 vom 3. September 1997:
-
 Inkraftsetzung auf den 1. Januar 1998
 Anhang
 8.6.1997 G
@@ -1329,6 +1375,91 @@ BAG 05–47, in Kraft am 3. 6. 2005 [RRB Nr. 1849 vom 1. Juni 2005]
 11.3.2007 G
 BAG 07–91, in Kraft am 1. 1. 2008
 Übergangsbestimmungen
+1. Die Kantonspolizei übernimmt von den Gemeinden Angehörige der Gemeindepolizeien unter
+folgenden kumulativen Voraussetzungen:
+a
+
+Die Polizeiangehörigen verfügen über eine Polizeiausbildung, die den Anforderungen
+des Schweizerischen Polizeiinstituts entspricht, oder über den Eidgenössischen
+Fachausweis «Polizist».
+
+b
+
+Die Polizeiangehörigen sind grundsätzlich für den Polizeiberuf geeignet.
+
+c
+
+Die jeweilige Gemeinde bestellt mindestens so viele Leistungen wie Polizeiangehörige
+zu übernehmen sind.
+
+2. Die zur Kantonspolizei übertretenden Gemeindepolizistinnen und -polizisten werden in das
+kantonale Gehaltssystem integriert. Bei deren Einreihung wird der bisherigen Entlöhnung im
+Rahmen der Festlegung der Gehaltsstufen so weit wie möglich Rechnung getragen.
+Vorbehalten bleiben spezielle Lösungen für Kaderangehörige der Gemeindepolizeien.
+
+3. Bei den Gemeinden Bern, Biel/Bienne, Langenthal und Burgdorf erfolgt die erstmalige
+Bezeichnung ihrer Ansprechperson bei der Kantonspolizei im gegenseitigen Einvernehmen
+zwischen der betroffenen Gemeinde und dem Kanton.
+4. Die Kündigung der bereits abgeschlossenen Verträge zwischen dem Kanton und einzelnen
+Gemeinden richtet sich nach der entsprechenden vertraglichen Abmachung. Falls nach der
+neuen finanziellen Berechnung die gleiche Leistung des Kantons eine Gemeinde teurer oder
+günstiger zu stehen kommt, ist der entsprechende Vertrag innerhalb von zwei Jahren seit
+Inkrafttreten dieses Gesetzes anzupassen.
+5. Der Übergang der Einsatzverantwortung von den einzelnen Gemeinden auf den Kanton erfolgt
+wie folgt:
+a
+
+Bern: 1. Januar 2008,
+
+b
+
+Biel/Bienne: 1. Januar 2009,
+
+c
+
+Burgdorf, Langenthal, Moutier, St-Imier, Interlaken, Saanen, Grindelwald, Köniz und
+Ostermundigen: unter den Beteiligten zu vereinbarendes Datum, spätestens 1. Januar
+2010,
+
+d
+
+übrige Gemeinden mit eigener Gemeindepolizei: unter den Beteiligten zu
+vereinbarendes Datum, spätestens 1. Januar 2011.
+
+6. Der Regierungsrat kann in begründeten Fällen die Termine gemäss Ziffer 5 von den einzelnen
+Gemeinden auf den Kanton um maximal ein Jahr verschieben.
+7. Der Regierungsrat wird ermächtigt, den Gerichtspolizeivertrag zwischen dem Kanton und der
+Gemeinde Bern entsprechend zu verlängern, wenn der Übergang der Einsatzverantwortung von
+der Stadt Bern auf den Kanton gemäss Ziffer 6 verschoben werden muss.
+8. Die Bestimmungen gemäss Unterabschnitt 3.2 des Polizeigesetzes gelten für die Gemeinden
+gemäss Ziffer 5 erst ab dem jeweiligen Zeitpunkt des Übergangs der Einsatzverantwortung. Bis
+dahin erfüllen diese Gemeinden die Aufgaben nach diesem Gesetz gemäss bestehender
+Kompetenzordnung.
+31.3.2008 G
+Datenschutzgesetz, BAG 08–102 (II.), in Kraft am 1. 12. 2008
+4.9.2008 G
+BAG 09–24, in Kraft am 1. 7. 2009
+Übergangsbestimmungen
+1. Die Bildübermittlungs- und Bildaufzeichnungsgeräte gemäss Artikel 51a, die bei Inkrafttreten
+dieser Änderung angebracht sind, müssen umgehend ausser Betrieb genommen werden.
+2. Der Einsatz bereits angebrachter Bildübermittlungs- und Bildaufzeichnungsgeräte an Orten
+gemäss Artikel 51b ist innert drei Monaten nach Inkrafttreten dieser Änderung nachträglich zu
+verfügen und mit einer Rechtsmittelbelehrung zu veröffentlichen.
+27.10.2010 V
+BAG 10–109, in Kraft am 1. 1. 2011
+Änderungen
+11.6.2001 G
+über die öffentliche Sozialhilfe, BAG 01–84 (Art. 88), in Kraft am 1. 1. 2002
+25.3.2002 G
+Feuerschutz- und Feuerwehrgesetz, BAG 02-67 (II.), in Kraft am 1. 1. 2003
+14.9.2004 G
+BAG 05–47, in Kraft am 3. 6. 2005 [RRB Nr. 1849 vom 1. Juni 2005]
+14.12.2004 G
+über das Strafverfahren, BAG 06–129 (II.), in Kraft am 1. 1. 2007
+11.3.2007 G
+BAG 07–91, in Kraft am 1. 1. 2008
+Übergangsbestimmungen
+
 1. Die Kantonspolizei übernimmt von den Gemeinden Angehörige der Gemeindepolizeien unter
 folgenden kumulativen Voraussetzungen:
 a
@@ -1381,7 +1512,6 @@ vereinbarendes Datum, spätestens 1. Januar 2011.
 
 6. Der Regierungsrat kann in begründeten Fällen die Termine gemäss Ziffer 5 von den einzelnen
 Gemeinden auf den Kanton um maximal ein Jahr verschieben.
-
 7. Der Regierungsrat wird ermächtigt, den Gerichtspolizeivertrag zwischen dem Kanton und der
 Gemeinde Bern entsprechend zu verlängern, wenn der Übergang der Einsatzverantwortung von
 der Stadt Bern auf den Kanton gemäss Ziffer 6 verschoben werden muss.
@@ -1399,5 +1529,5 @@ dieser Änderung angebracht sind, müssen umgehend ausser Betrieb genommen werde
 2. Der Einsatz bereits angebrachter Bildübermittlungs- und Bildaufzeichnungsgeräte an Orten
 gemäss Artikel 51b ist innert drei Monaten nach Inkrafttreten dieser Änderung nachträglich zu
 verfügen und mit einer Rechtsmittelbelehrung zu veröffentlichen.
-27.10.2010 V
-BAG 10–109, in Kraft am 1. 1. 2011
+4.4.2011 G
+BAG 11–93, in Kraft am 15. 9. 2011
