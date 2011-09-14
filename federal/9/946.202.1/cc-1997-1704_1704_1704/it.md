@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordinanza del 25 giugno 1997 sull'esportazione, l'importazione e il transito dei beni utilizzabili a fini civili e militari e dei beni militari speciali (Ordinanza sul controllo dei beni a duplice impiego, OBDI)"
 short: "OBDI"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20100101-it-pdf-a.pdf"
+version: "2011-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20110915/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20110915-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e dei beni militari speciali
 946.202.1
 
 (Ordinanza sul controllo dei beni a duplice impiego, OBDI)
-del 25 giugno 1997 (Stato 1° gennaio 2010)
+del 25 giugno 1997 (Stato 15 settembre 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 2, 11 e 22 capoverso 1 della legge del
@@ -61,7 +61,7 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 (RU 2002 349).
 5
 Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore
-dal 1° mag. 2007 (RS 631.01).
+dal 1° mag. 2007 (RU 2007 1469).
 
 1
 
@@ -112,8 +112,7 @@ materia d’esercizio, formazione, consulenza ecc.;
 
 g.
 
-valore dei beni: prezzo o valore secondo l’articolo 9 dell’ordinanza del
-5 dicembre 19886 sulla statistica del commercio esterno.
+valore dei beni: prezzo o valore secondo l’articolo 9 dell’ordinanza del 5 dicembre 19886 sulla statistica del commercio esterno.
 
 2 Nell’allegato 1 sono elencate altre definizioni.
 
@@ -136,9 +135,9 @@ destinazione, di un permesso d’esportazione della Segreteria di Stato dell’e
 2
 
 RS 632.14
-La designazione dell’unità amministrativa è stata adattata in applicazione
-dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-Di detta modifica è stato tenuto conto in tutto il presente testo.
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
+dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1). Di detta mod. è tenuto conto in
+tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 
@@ -152,33 +151,39 @@ nato negli allegati 2 e 3, ma che contiene componenti ivi menzionati che fanno p
 degli elementi principali del bene o che costituiscono complessivamente oltre il 25 per
 cento del valore del bene. Gli impianti non sono considerati come beni ai sensi della
 presente disposizione.
-Art. 4
+Art. 49
 
 Obbligo di notifica
 
-1 L’esportazione pianificata di beni, che non sottostanno all’obbligo del permesso di
+1 L’esportatore notifica alla SECO l’esportazione pianificata di beni non elencati negli
 
-cui all’articolo 3, deve essere notificata per scritto alla SECO se:
+allegati 2, 3 e 5 dei quali sa o sospetta che sono o potrebbero essere destinati allo
+sviluppo, alla produzione o all’impiego di armi nucleari, biologiche o chimiche (armi
+ABC) o di sistemi vettori destinati all’impiego di armi ABC o alla costruzione di
+impianti per armi ABC o dei loro sistemi vettori.
+2 L’obbligo di notifica si applica anche ai beni di cui agli allegati 2, 3 e 5 per i quali è
+
+già stato rilasciato un permesso d’esportazione o per i quali sono previste agevolazioni o deroghe all’obbligo del permesso.
+3 La SECO vieta l’esportazione se sa o ha motivo di ritenere che i beni da esportare
+
+sono o potrebbero essere destinati allo sviluppo, alla produzione o all’impiego di armi
+ABC o di sistemi vettori destinati all’impiego di armi ABC o alla costruzione di
+impianti per armi ABC o dei loro sistemi vettori.
+4 La SECO decide in merito all’esportazione entro 14 giorni dalla notifica. Se ne-
+
+cessario tale termine può essere prorogato. Fino alla decisione della SECO l’esportazione è vietata.
+5 Conformemente
+
+all’articolo 15 capoverso 1 lettera b della legge federale del
+13 dicembre 1996 sul controllo dei beni a duplice impiego, è punito chiunque:
 a.
 
-l’esportatore sa che tali beni sono destinati o potrebbero essere destinati, totalmente o parzialmente, allo sviluppo, alla produzione o all’utilizzazione di
-armi nucleari, biologiche o chimiche (armi ABC) o di sistemi vettori destinati
-all’impiego di armi ABC o alla costruzione di impianti per armi ABC o dei
-loro sistemi vettori;
+viola l’obbligo di notifica di cui al capoverso 1 o 2;
 
 b.
 
-l’esportatore è stato informato dalla SECO che i beni potrebbero essere destinati, totalmente o parzialmente, a uno degli scopi menzionati nella lettera a.
+viola il divieto di esportazione di cui al capoverso 3 o 4.
 
-2 L’obbligo di notifica di cui al capoverso 1 si applica pure ai beni degli allegati 2 e 3
-
-per i quali è già stato rilasciato un permesso d’esportazione o per i quali sono previste
-agevolazioni o deroghe all’obbligo del permesso.
-3 Nei 14 giorni che seguono la notifica, i beni possono essere esportati solo con
-
-l’approvazione della SECO. La SECO verifica se l’esportazione è compatibile con
-l’articolo 7 della legge federale del 13 dicembre 19969 sul materiale bellico. Se il
-termine di 14 giorni non è sufficiente, può ordinare un divieto d’esportazione provvisorio o altri provvedimenti cautelari.
 Art. 5
 
 Condizioni per il rilascio di un permesso individuale
@@ -209,19 +214,19 @@ d.
 
 certificati d’importazione dello Stato destinatario;
 
-e.
-
-dichiarazioni relative alla destinazione finale del destinatario;
-
-RS 514.51
+Nuovo testo giusta il n. I dell’O del 24 ago. 2011, in vigore dal 15 set. 2011
+(RU 2011 3981).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 
 3
 
 946.202.1
+e.
 
 Commercio
+
+dichiarazioni relative alla destinazione finale del destinatario;
 
 f.11 per l’esportazione di armi da fuoco12, relativi accessori e parti, nonché munizioni o elementi di munizioni: un permesso d’importazione dello Stato di
 destinazione, sempreché il destinatario non sia un Governo estero o
@@ -268,8 +273,6 @@ Permesso generale d’esportazione ordinario
 
 La SECO può rilasciare un permesso generale d’esportazione ordinario (PGO) per
 l’esportazione di beni dell’allegato 2 parte 2 e degli allegati 3 e 5 verso gli Stati che
-partecipano a tutte le misure di controllo internazionali non obbligatorie dal profilo
-del diritto internazionale sostenute dalla Svizzera (elenco di Stati dell’allegato 4).
 
 11
 12
@@ -281,7 +284,7 @@ del diritto internazionale sostenute dalla Svizzera (elenco di Stati dell’alle
 
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 349).
 Nuova espr. giusta il n. II 3 dell’all. 4 all’O del 2 lug. 2008 sulle armi, gli accessori di armi
-e le munizioni, in vigore dal 12 dic. 2008 (RS 514.541). Di detta modifica è tenuto conto in
+e le munizioni, in vigore dal 12 dic. 2008 (RU 2008 5525). Di detta mod. è tenuto conto in
 tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
@@ -290,9 +293,11 @@ Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 200
 
 Ordinanza sul controllo dei beni a duplice impiego
 
-Art. 915
-
 946.202.1
+
+partecipano a tutte le misure di controllo internazionali non obbligatorie dal profilo
+del diritto internazionale sostenute dalla Svizzera (elenco di Stati dell’allegato 4).
+Art. 915
 
 Permesso generale d’esportazione straordinario
 
@@ -337,8 +342,6 @@ Rifiuto del permesso generale d’esportazione
 17
 18
 19
-20
-21
 
 a.
 
@@ -350,20 +353,15 @@ la persona fisica o giuridica o i suoi organi sono stati condannati con sentenza
 passata in giudicato, nei due anni precedenti la presentazione della domanda,
 per infrazioni:
 1. alla legge federale del 13 dicembre 199619 sul controllo dei beni a duplice impiego;
-2.20 alle disposizioni relative all’esportazione, all’importazione e al transito
-della legge federale del 13 dicembre 199621 sul materiale bellico, della
 
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 349).
 Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2002 349). Nuovo testo giusta il n. 63
-dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RS 631.01).
+dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
 Nuovo testo giusta il n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 1999
 (RU 1999 2471).
 RS 946.202
-Nouvo testo giusta il n. 4 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare, in vigore
-dal 1° feb. 2005 (RS 732.11).
-RS 514.51
 
 5
 
@@ -371,12 +369,11 @@ RS 514.51
 
 Commercio
 
-3.
-
+2.20 alle disposizioni relative all’esportazione, all’importazione e al transito
+della legge federale del 13 dicembre 199621 sul materiale bellico, della
 legge federale del 25 giugno 198222 sulle misure economiche esterne o
 della legge federale del 21 marzo 200323 sull’energia nucleare; o
-…24
-
+3. …24
 2 Se del caso, il PGO o il PGS è rifiutato per un anno. In casi motivati tale durata può
 
 essere ridotta a sei mesi.25
@@ -394,6 +391,8 @@ Deroghe all’obbligo del permesso d’esportazione
 
 1 Non è necessario alcun permesso d’esportazione per:
 
+20
+21
 22
 23
 24
@@ -435,15 +434,9 @@ f.
 i beni di truppe svizzere e dei relativi membri, esportati nel quadro di impieghi
 internazionali o a scopo d’istruzione;
 
-g.
-
-i beni di truppe estere e dei relativi membri, riesportati in seguito a un’istruzione in Svizzera;
-
-h.
-
-le armi da caccia, quelle per il tiro sportivo e le relative munizioni di persone
-che verosimilmente le utilizzano all’estero per la caccia, il tiro sportivo o lo
-
+Nouvo testo giusta il n. 4 dell’all. 7 all’O del 10 dic. 2004 sull’energia nucleare, in vigore
+dal 1° feb. 2005 (RU 2005 601).
+RS 514.51
 RS 946.201
 RS 732.1
 Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 349).
@@ -455,8 +448,17 @@ Ordinanza sul controllo dei beni a duplice impiego
 
 946.202.1
 
+g.
+
+i beni di truppe estere e dei relativi membri, riesportati in seguito a un’istruzione in Svizzera;
+
+h.
+
+le armi da caccia, quelle per il tiro sportivo e le relative munizioni di persone
+che verosimilmente le utilizzano all’estero per la caccia, il tiro sportivo o lo
 sport di combattimento, se in seguito le stesse armi sono reimportate in
 Svizzera;
+
 i.
 
 le armi da caccia, quelle per il tiro sportivo e le relative munizioni di persone
@@ -497,7 +499,6 @@ Forniture a depositi doganali aperti o a depositi franchi doganali
 
 La fornitura di beni degli allegati 2, 3 e 5 a depositi doganali aperti o a depositi franchi
 doganali necessita di un permesso individuale.
-
 27
 28
 29
@@ -505,14 +506,14 @@ doganali necessita di un permesso individuale.
 31
 
 Introdotta dal n. II 3 dell’all. 4 all’O del 2 lug. 2008 sulle armi, gli accessori di armi e le
-munizioni, in vigore dal 12 dic. 2008 (RS 514.541).
+munizioni, in vigore dal 12 dic. 2008 (RU 2008 5525).
 Introdotto dal n. II 3 dell’all. 4 all’O del 2 lug. 2008 sulle armi, gli accessori di armi e le
-munizioni, in vigore dal 12 dic. 2008 (RS 514.541).
+munizioni, in vigore dal 12 dic. 2008 (RU 2008 5525).
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 349).
 Nuovo testo giusta il n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 1999
 (RU 1999 2471).
 Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RS 631.01).
+1° mag. 2007 (RU 2007 1469).
 
 7
 
@@ -568,7 +569,6 @@ Indicazione del numero del permesso all’atto dell’esportazione
 Chiunque esporta beni con un permesso deve indicare il numero del permesso nella
 dichiarazione doganale. Se si tratta di un permesso individuale, esso deve essere
 presentato all’ufficio doganale con la dichiarazione doganale per lo scarico o
-all’ufficio doganale di controllo per l’esame. Se si tratta di un permesso generale di
 32
 33
 34
@@ -577,19 +577,20 @@ all’ufficio doganale di controllo per l’esame. Se si tratta di un permesso g
 
 8
 
-Nuovo testo giusta il n. II 22 dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività
-informative della Confederazione, in vigore dal 1° gen. 2010 (RS 121.1).
+Nuovo testo giusta il n. II 22 dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività
+informative della Confederazione, in vigore dal 1° gen. 2010 (RU 2009 6937).
 Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 RS 311.0
 Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore
-dal 1° mag. 2007 (RS 631.01).
+dal 1° mag. 2007 (RU 2007 1469).
 
 Ordinanza sul controllo dei beni a duplice impiego
 
 946.202.1
 
+all’ufficio doganale di controllo per l’esame. Se si tratta di un permesso generale di
 esportazione, il numero del permesso (n. PGO o n. PGS) deve figurare sulla dichiarazione doganale.
 Art. 2037
 
@@ -625,10 +626,7 @@ a.
 
 lo Stato che fornisce i beni lo richiede espressamente, e
 
-b.41
-
-il richiedente è domiciliato o ha sede in Svizzera o nel Liechtenstein.
-
+b.41 il richiedente è domiciliato o ha sede in Svizzera o nel Liechtenstein.
 2 Esso può subordinare il rilascio dei certificati di importazione all’esibizione di prove
 
 relative all’importazione considerata (copie di ordini ecc.) e all’impiego finale dei
@@ -636,7 +634,6 @@ beni.
 3 Esso controlla l’importazione dei beni per i quali ha rilasciato un certificato di
 
 importazione.
-
 37
 38
 39
@@ -644,10 +641,10 @@ importazione.
 41
 
 Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore
-dal 1° mag. 2007 (RS 631.01).
+dal 1° mag. 2007 (RU 2007 1469).
 RS 632.10, all.
 Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore
-dal 1° mag. 2007 (RS 631.01).
+dal 1° mag. 2007 (RU 2007 1469).
 Nuovo testo giusta il n. I dell’O del 25 ago. 1999, in vigore dal 1° ott. 1999
 (RU 1999 2471).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
@@ -710,7 +707,7 @@ In casi fondati, può essere concessa una proroga del termine.
 10
 
 Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore
-dal 1° mag. 2007 (RS 631.01).
+dal 1° mag. 2007 (RU 2007 1469).
 Abrogato dal n. I dell’O del 21 nov. 2001 (RU 2002 349).
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
@@ -761,12 +758,12 @@ sul controllo dei beni a duplice impiego.
 49
 
 Nuovo testo giusta il n. 63 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore
-dal 1° mag. 2007 (RS 631.01).
+dal 1° mag. 2007 (RU 2007 1469).
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 349).
 Introdotto dal n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002 (RU 2002 349).
 Introdotto dal n. I dell’O del 21 nov. 2001 (RU 2002 349). Nuovo testo giusta il n. II 22
-dell'all. 4 all'O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione,
-in vigore dal 1° gen. 2010 (RS 121.1).
+dell’all. 4 all’O del 4 dic. 2009 sul Servizio delle attività informative della Confederazione,
+in vigore dal 1° gen. 2010 (RU 2009 6937).
 
 11
 
@@ -807,13 +804,7 @@ Art. 2955
 
 Modifica del diritto vigente
 
-L’ordinanza del 18 gennaio 198456 sull’energia nucleare è modificata come segue:
-Art. 12 e 15 cpv. 1 lett. b
-Abrogati
-Art. 16 cpv. 1 lett. c
-…
-Allegato
-…
+…56
 Art. 30
 
 Entrata in vigore
@@ -837,8 +828,7 @@ La presente ordinanza entra in vigore il 1° ottobre 1997.
 [RU 1993 2268]
 Nuovo testo giusta il n. I dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
-[RU 1984 209, 1987 546 1484, 1991 1450, 1993 901 all. n. 10, 1994 140, 1995 4959,
-1996 2243 n. I 65, 1997 2128. RU 2005 601 art. 80 n. 3].
+Le modifiche possono essere consultate alla RU 1997 1704.
 
 Ordinanza sul controllo dei beni a duplice impiego
 
@@ -936,7 +926,7 @@ Aeromobili appositamente progettati o modificati per l’addestramento militare,
 Introdotto dal n. II cpv. 3 dell’O del 21 nov. 2001, in vigore dal 1° mar. 2002
 (RU 2002 349).
 [RU 1998 2549, 2001 1009, 2002 319 n. II 2671, 2003 5143, 2005 2695 n. II 4, 2007 1469
-all. 4 n. 11. RU 2008 5525 allegato n. I 1]. Vedi ora l'O del 12 lug. 2008 (RS 514.541).
+all. 4 n. 11. RU 2008 5525 allegato n. I 1]. Vedi ora l’O del 12 lug. 2008 (RS 514.541).
 RS 941.41
 
 15
@@ -994,9 +984,9 @@ l’Unione europea e la Comunità europea riguardante l’associazione della
 Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 Introdotto dal n. II 3 dell’all. 4 all’O del 2 lug. 2008 sulle armi, gli accessori di armi e le
-munizioni, in vigore dal 12 dic. 2008 (RS 514.541).
+munizioni, in vigore dal 12 dic. 2008 (RU 2008 5525).
 RS 0.362.31
 RS 0.362.1
 RS 0.362.32
 RS 0.362.33
-RS 0.362.311, non ancora pubblicato.
+RS 0.362.311
