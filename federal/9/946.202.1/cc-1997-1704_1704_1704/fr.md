@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704"
 title: "Ordonnance du 25 juin 1997 sur l'exportation, l'importation et le transit des biens utilisables à des fins civiles et militaires et des biens militaires spécifiques (Ordonnance sur le contrôle des biens, OCB)"
 short: "OCB"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20100101-fr-pdf-a.pdf"
+version: "2011-09-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/1704_1704_1704/20110915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-1704_1704_1704-20110915-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ et des biens militaires spécifiques
 946.202.1
 
 (Ordonnance sur le contrôle des biens, OCB)
-du 25 juin 1997 (Etat le 1er janvier 2010)
+du 25 juin 1997 (Etat le 15 septembre 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 2, 11 et 22, al. 1, de la loi du 13 décembre 1996 sur le contrôle
@@ -67,7 +67,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 (RO 2002 349).
 5
 Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
 1
 
@@ -156,32 +156,37 @@ dans les annexes 2 et 3, mais qui contient des composants qui y sont mentionnés
 lesquels font partie des éléments principaux du bien en question ou constituent, au
 total, plus de 25 % de sa valeur. Les installations ne sont pas considérées comme des
 biens au sens de la présente disposition.
-Art. 4
+Art. 48
 
 Obligation de déclarer
 
-1 L’exportation planifiée de biens qui ne sont pas soumis au régime du permis selon
+1 L’exportateur déclare au SECO l’exportation prévue de biens non mentionnés dans
 
-l’art. 3 doit être déclarée par écrit au SECO 8 lorsque:
+les annexes 2, 3 et 5 lorsqu’il présume ou sait que ces biens sont destinés, ou pourraient l’être, au développement, à la production ou à l’utilisation d’armes nucléaires,
+biologiques ou chimiques (armes ABC) ou de systèmes vecteurs destinés à
+l’engagement d’armes ABC ou à la construction d’installations pour armes ABC ou
+leurs systèmes vecteurs.
+2 La déclaration obligatoire s’applique également aux biens mentionnés dans les
+
+annexes 2, 3 et 5 pour lesquels un permis d’exportation a déjà été délivré ou pour
+lesquels sont prévus des allégements ou des exceptions au régime du permis.
+3 Le SECO interdit l’exportation lorsqu’il a des raisons de penser ou qu’il sait que
+les biens destinés à l’exportation sont destinés, ou pourraient l’être, au développement, à la production ou à l’utilisation d’armes ABC ou de systèmes vecteurs
+destinés à l’engagement d’armes ABC ou à la construction d’installations pour
+armes ABC ou leurs systèmes vecteurs.
+4 Il prend sa décision dans un délai maximal de quatorze jours à compter de la déclaration de l’exportation. Ce délai peut être prolongé si nécessaire. L’exportation est
+interdite jusqu’à la décision du SECO.
+5 Conformément
+
+à l’art. 15, al. 1, let. b, de la loi du 13 décembre 1996 sur le
+contrôle des biens, est puni quiconque:
 a.
 
-l’exportateur sait que ces biens sont destinés ou pourraient l’être, en totalité
-ou en partie, au développement, à la production ou à l’utilisation d’armes
-nucléaires, biologiques ou chimiques (armes ABC) ou de systèmes vecteurs
-destinés à l’engagement d’armes ABC ou à la construction d’installations
-pour armes ABC ou leurs systèmes vecteurs;
+viole la déclaration obligatoire visée à l’al. 1 ou 2;
 
 b.
 
-l’exportateur a été informé par le SECO que les biens pourraient être destinés, en totalité ou en partie, à l’une des fins mentionnées à la let. a.
-
-2 La déclaration obligatoire visée à l’al. 1 s’applique également aux biens mention-
-
-nés dans les annexes 2 et 3 pour lesquels un permis d’exportation a déjà été délivré
-ou pour lesquels sont prévus des allégements ou des exceptions au régime du permis.
-3 Dans les quatorze jours qui suivent la déclaration, les biens ne peuvent être exportés qu’avec l’assentiment du SECO. Le SECO vérifie si l’exportation est compatible
-avec l’art. 7 de la loi fédérale du 13 décembre 1996 sur le matériel de guerre9. Si le
-délai de quatorze jours n’est pas suffisant, il peut ordonner une interdiction temporaire d’exporter ou d’autres mesures provisionnelles.
+enfreint l’interdiction d’exporter visée à l’al. 3 ou 4.
 
 Art. 5
 
@@ -191,13 +196,11 @@ Conditions d’octroi du permis individuel
 
 ayant leur domicile ou leur siège sur le territoire douanier suisse ou dans une enclave
 douanière suisse. Les autorités compétentes peuvent prévoir des exceptions dans des
-cas motivés.10
+cas motivés.9
 2 Le SECO peut notamment exiger les documents suivants:
 
 8
-
 9
-10
 
 a.
 
@@ -207,6 +210,17 @@ b.
 
 confirmation de commande, contrat de vente ou facture adressée au client;
 
+Nouvelle teneur selon le ch. I de l’O du 24 août 2011, en vigueur depuis le 15 sept. 2011
+(RO 2011 3981).
+Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
+(RO 2002 349).
+
+3
+
+946.202.1
+
+Commerce extérieur
+
 c.
 
 déclarations d’utilisation de l’exportateur;
@@ -215,23 +229,11 @@ d.
 
 certificats d’importation de l’Etat destinataire;
 
-Nouvelle dénomination selon l’art. 21 ch. 11 de l’O du 17 nov. 1999, en vigueur depuis le
-1er juillet 1999 (RO 2000 187). Il a été tenu compte de cette modification dans tout le
-présent texte.
-RS 514.51
-Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
-(RO 2002 349).
-
-3
-
-946.202.1
 e.
-
-Commerce extérieur
 
 déclarations de destination finale du destinataire;
 
-f.11 pour l’exportation d’armes à feu12, de leurs accessoires et composants, de
+f.10 pour l’exportation d’armes à feu11, de leurs accessoires et composants, de
 munitions et composants de munitions: un certificat d’importation de l’Etat
 de destination si le destinataire n’est pas un gouvernement étranger ni une
 entreprise travaillant pour le compte de celui-ci; en lieu et place d’un certificat d’importation, il est possible de présenter la preuve que ledit certificat
@@ -261,7 +263,7 @@ menace la sécurité régionale ou internationale.
 
 2 Au demeurant, les motifs de refus du permis énoncés à l’art. 6 de la loi sur le
 
-contrôle des biens sont applicables.13
+contrôle des biens sont applicables.12
 3 La réexportation d’un bien importé peut également être refusée si l’Etat d’origine
 
 informe le SECO qu’il exige son consentement pour la réexportation et que celui-ci
@@ -273,17 +275,17 @@ Interdiction de la transmission et durée de validité
 1 Les permis individuels ne sont pas transmissibles.
 2 Ils sont valables douze mois et peuvent être prolongés de six mois au plus.
 
+10
 11
-12
 
-13
+12
 
 4
 
 Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 Nouvelle expression selon le ch. II 3 de l’annexe 4 à l’O du 2 juillet 2008 sur les armes,
-en vigueur depuis le 12 déc. 2008 (RS 514.541). Il a été tenu compte de cette
+en vigueur depuis le 12 déc. 2008 (RO 2008 5525). Il a été tenu compte de cette
 modification dans tout le présent texte.
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
@@ -294,7 +296,7 @@ Section 2
 
 Licences générales d’exportation
 
-Art. 814
+Art. 813
 
 Licence générale ordinaire d’exportation
 
@@ -305,7 +307,7 @@ l’exportation de biens mentionnés dans l’annexe 2, partie 2, et dans les an
 5 vers les Etats qui participent à toutes les mesures internationales de contrôle non
 obligatoires en droit international soutenues par la Suisse (liste d’Etats figurant dans
 l’annexe 4).
-Art. 915
+Art. 914
 
 Licence générale extraordinaire d’exportation
 
@@ -326,27 +328,27 @@ b.
 
 assurent une exécution réglementaire des affaires transfrontalières;
 
-c.16 s’engagent à n’exporter des armes à feu, des composants, des accessoires,
+c.15 s’engagent à n’exporter des armes à feu, des composants, des accessoires,
 des munitions et composants de munitions qu’à réception d’un certificat
 d’importation de l’Etat de destination ou de la preuve que ce certificat n’est
 pas nécessaire.
 1bis Le certificat d’importation ou la preuve que ce certificat n’est pas nécessaire
 doivent pouvoir être fournis à tout moment à la demande du SECO. L’obligation de
-présenter ces documents s’éteint cinq ans après le placement sous régime douanier.17
+présenter ces documents s’éteint cinq ans après le placement sous régime douanier.16
 2 Pour la LGE, la personne physique ou morale doit en outre assurer un contrôle
 
 interne à l’entreprise fiable lors de l’exportation des biens soumis aux contrôles à
-l’exportation.18
+l’exportation.17
 3 Le SECO peut exiger des renseignements sur la destination finale des biens qui
 
 seront exportés au moyen d’une LGO ou d’une LGE.
 
+13
 14
 15
 16
-17
 
-18
+17
 
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
@@ -354,9 +356,9 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 (RO 2002 349).
 Introduite par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
-Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2002 349). Nouvelle teneur selon le ch.
-63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007
-(RS 631.01).
+Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2002 349). Nouvelle teneur selon le
+ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le
+1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. I de l’O du 25 août 1999, en vigueur depuis le 1er oct. 1999
 (RO 1999 2471).
 
@@ -378,17 +380,15 @@ s’il subsiste un des motifs de refus selon l’art. 6; ou
 b.
 
 si la personne physique ou morale ou ses organes ont été condamnés, au
-cours des deux années ayant précédé la présentation de la demande, pour
-infraction:
+cours des deux années ayant précédé la présentation de la demande, pour infraction:
 1. à la loi du 13 décembre 1996 sur le contrôle des biens;
-2.19 aux dispositions concernant l’exportation, l’importation et le transit
-figurant dans la loi du 13 décembre 1996 sur le matériel de guerre20, de
-la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures21 ou de la loi du 21 mars 2003 sur l’énergie nucléaire22;
-3. …23
+2.18 aux dispositions concernant l’exportation, l’importation et le transit figurant dans la loi du 13 décembre 1996 sur le matériel de guerre19, de
+la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures20 ou de la loi du 21 mars 2003 sur l’énergie nucléaire21;
+3. …22
 
 2 La LGO et la LGE peuvent le cas échéant être refusées pendant un an. Ce délai
 
-peut être ramené à six mois dans des cas fondés.24
+peut être ramené à six mois dans des cas fondés.23
 Art. 12
 
 Interdiction de la transmission et durée de validité
@@ -400,41 +400,38 @@ Section 3
 
 Dispositions spécifiques
 
-Art. 1325
+Art. 1324
 
 Exceptions au régime du permis d’exportation
 
 1 Aucun permis d’exportation n’est nécessaire pour:
 
+18
 19
 20
 21
 22
 23
 24
-25
 
 6
 
 a.
 
-les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste
-répond au code 0-099, vers les Etats énumérés dans l’annexe 4;
+les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste répond au code 0-099, vers les Etats énumérés dans l’annexe 4;
 
 b.
 
-les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste
-répond au code 0-099, si la valeur des biens expédiés ne dépasse pas
+les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste répond au code 0-099, si la valeur des biens expédiés ne dépasse pas
 5000 francs;
 
 c.
 
-les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste
-répond au code 101-399, si la valeur des biens expédiés ne dépasse pas
+les biens mentionnés dans l’annexe 2, partie 2, dont le numéro de liste répond au code 101-399, si la valeur des biens expédiés ne dépasse pas
 1000 francs;
 
 Nouvelle teneur selon le ch. 4 de l’annexe 7 à l’O du 10 déc. 2004 sur l’énergie nucléaire,
-en vigueur depuis le 1er fév. 2005 (RS 732.11).
+en vigueur depuis le 1er fév. 2005 (RO 2005 601).
 RS 514.51
 RS 946.201
 RS 732.1
@@ -483,15 +480,15 @@ j.
 les biens mentionnés dans les annexes 2, 3 et 5, réexpédiés à leur fournisseur
 initial sans plus-value technologique;
 
-k.26 les armes à feu, leurs composants et accessoires ainsi que leurs munitions et
+k.25 les armes à feu, leurs composants et accessoires ainsi que leurs munitions et
 composants de munitions figurant à l’annexe 3 ou 5 et devant être exportés
 vers un Etat lié par l’un des accords d’association à Schengen.
 2 Les exportations aux termes de l’al. 1, let. b et c, ne peuvent être fractionnées pour
 
 échapper au régime du permis.
-3 Les accords d’association à Schengen sont mentionnés à l’annexe 6. 27
+3 Les accords d’association à Schengen sont mentionnés à l’annexe 6. 26
 
-Art. 13a28
+Art. 13a27
 
 Procédure simplifiée pour les agents de sécurité accompagnant
 des transports de valeurs ou des personnes
@@ -501,21 +498,21 @@ n’ont besoin, pour exporter et réimporter des armes à feu et leurs munitions
 cadre de leur activité d’agents de sécurité, que d’une autorisation par arme, munitions comprises. Cette autorisation, valable une année, permet des passages répétés
 de la frontière.
 
+25
 26
 27
-28
 
-Intoduite par le ch. II 3 de l’annexe 4 à l’O du 2 juillet 2008 sur les armes,
-en vigueur depuis le 12 déc. 2008 (RS 514.541).
-Intoduit par le ch. II 3 de l’annexe 4 à l’O du 2 juillet 2008 sur les armes,
-en vigueur depuis le 12 déc. 2008 (RS 514.541).
+Introduite par le ch. II 3 de l’annexe 4 à l’O du 2 juillet 2008 sur les armes,
+en vigueur depuis le 12 déc. 2008 (RO 2008 5525).
+Introduit par le ch. II 3 de l’annexe 4 à l’O du 2 juillet 2008 sur les armes,
+en vigueur depuis le 12 déc. 2008 (RO 2008 5525).
 Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 
 7
 
 946.202.1
-Art. 1429
+Art. 1428
 
 Commerce extérieur
 
@@ -523,7 +520,7 @@ Livraisons à des représentations diplomatiques ou consulaires
 
 La livraison de biens à des représentations diplomatiques ou consulaires étrangères
 ainsi qu’à des organisations internationales en Suisse ou au Liechtenstein est assimilée à une exportation.
-Art. 1530
+Art. 1529
 
 Livraison aux entrepôts douaniers ouverts ou aux dépôts francs
 sous douane
@@ -546,10 +543,10 @@ décide en accord avec les services compétents du Département fédéral des af
 étrangères, du Département fédéral de la défense, de la protection de la population et
 des sports et du Département fédéral de l’environnement, des transports, de l’énergie
 et de la communication après avoir consulté le Service de renseignement de la
-Confédération (SRC).31
+Confédération (SRC).30
 2 S’il n’est pas possible de parvenir à une entente, le Conseil fédéral tranche, sur
 
-proposition du Département fédéral de l’économie32.
+proposition du Département fédéral de l’économie31.
 Art. 17
 
 Recours à des experts aux fins d’expertises techniques
@@ -558,26 +555,26 @@ Recours à des experts aux fins d’expertises techniques
 
 SECO peut faire appel à d’autres autorités fédérales, à l’Association de
 l’industrie suisse des machines, des équipements électriques et des métaux (Swissmem), à la Société suisse des industries chimiques (SSIC), à d’autres organisations
-spécialisées ou à des experts pour des expertises techniques.33
+spécialisées ou à des experts pour des expertises techniques.32
 
 2 Le personnel des organisations spécialisées et les experts sont tenus au secret de
-fonction au sens de l’art. 320 du code pénal suisse34.
+fonction au sens de l’art. 320 du code pénal suisse33.
 
+28
 29
 30
 31
 32
 33
-34
 
 8
 
 Nouvelle teneur selon le ch. I de l’O du 25 août 1999, en vigueur depuis le 1er oct. 1999
 (RO 1999 2471).
 Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
-Nouvelle teneur selon le ch. II 22 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de
-renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+Nouvelle teneur selon le ch. II 22 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de
+renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
@@ -615,18 +612,18 @@ Art. 20
 
 Preuve de l’exportation exempte de permis
 
-1 Quiconque exporte des biens relevant des chapitres du tarif douanier35 28, 29, 30
+1 Quiconque exporte des biens relevant des chapitres du tarif douanier34 28, 29, 30
 
 (uniquement les numéros 3002.1000/9000), 34, 36 à 40, 54 à 56, 59, 62, 65 (uniquement le numéro 6506.1000), 68 à 76, 79, 81 à 90 et 93, mais qui ne sont pas
 soumis au régime du permis d’exportation selon l’art. 3, ou en sont exemptés aux
 termes de l’art. 13, est tenu de faire figurer la mention «exempt de permis» dans la
-déclaration d’exportation.36
+déclaration d’exportation.35
 2 Sur demande du SECO, il doit pouvoir être prouvé à n’importe quel moment, par
 la présentation des documents idoines, que l’exportation sans permis a eu lieu
 conformément au droit. L’obligation de fournir cette preuve expire cinq ans après le
-placement sous régime douanier.37
+placement sous régime douanier.36
 
-Art. 2138
+Art. 2137
 
 Conservation des documents
 
@@ -634,18 +631,18 @@ Tous les documents nécessaires à l’exportation doivent être conservés pend
 ans après la date du placement sous régime douanier et être remis sur demande aux
 autorités compétentes.
 
+34
 35
 36
 37
-38
 
 RS 632.10 annexe
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
 9
 
@@ -665,12 +662,12 @@ Certificat d’importation
 
 1 Le SECO délivre pour l’importation de biens, sur demande écrite de l’importateur,
 
-un certificat d’importation officiel:39
+un certificat d’importation officiel:38
 a.
 
 si l’Etat fournisseur des biens le requiert expressément; et
 
-b.40 si le requérant est domicilié ou établi en Suisse ou au Liechtenstein.
+b.39 si le requérant est domicilié ou établi en Suisse ou au Liechtenstein.
 2 Il peut subordonner l’octroi de certificats d’importation à la présentation de preu-
 
 ves relatives à l’importation envisagée (notamment copies de commandes) ainsi qu’à
@@ -689,7 +686,7 @@ tation a été délivré dans un délai de six mois à compter de l’établisse
 factures du fournisseur, que l’importation a bien eu lieu. La preuve doit être apportée
 immédiatement après l’établissement des décisions de taxation. Le régime douanier
 de l’admission temporaire et les importations temporaires sous carnet ATA ne
-constituent pas une taxation à l’importation.41
+constituent pas une taxation à l’importation.40
 Art. 24
 
 Certificats d’importation non utilisés ou seulement partiellement
@@ -703,9 +700,9 @@ importés en Suisse, le certificat d’importation doit être retourné au SECO.
 seulement une partie des biens annoncés est importée, l’importateur est tenu de le
 notifier par écrit au SECO avant l’échéance du délai pour l’importation des biens.
 
+38
 39
 40
-41
 
 10
 
@@ -714,7 +711,7 @@ Nouvelle teneur selon le ch. I de l’O du 25 août 1999, en vigueur depuis le 1
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 
 Ordonnance sur le contrôle des biens
 
@@ -724,44 +721,44 @@ Transit
 
 Art. 25
 
-…42
+…41
 
 946.202.1
 
 1 Les organes de douane sont habilités à retenir des biens en transit mentionnés dans
 
-les annexes 2, 3 et 5 aux fins d’éclaircissements.43
+les annexes 2, 3 et 5 aux fins d’éclaircissements.42
 2 Pour autant que l’Etat d’origine limite l’exportation de biens mentionnés dans les
 
 annexes 2, 3 et 5, leur transit est interdit si l’ayant droit ne peut pas prouver que les
 biens ont été expédiés dans le nouvel Etat de destination conformément aux prescriptions juridiques de l’Etat d’origine. Cette preuve n’est pas nécessaire si les biens
-sont destinés à un Etat mentionné dans l’annexe 4.44
+sont destinés à un Etat mentionné dans l’annexe 4.43
 3 La preuve de l’expédition juridiquement conforme dans le nouveau pays de desti-
 
 nation doit être apportée lors de l’entrée des biens sur le territoire douanier suisse.
-Un délai peut être accordé dans les cas fondés.45
+Un délai peut être accordé dans les cas fondés.44
 4 Le SECO interdit le transit s’il y a des raisons de supposer qu’il contrevient aux
 
 mesures internationales de contrôle soutenues par la Suisse.
 5 La sortie d’un entrepôt douanier ouvert, d’un entrepôt de marchandises de grande
 
-consommation ou d’un dépôt franc sous douane est assimilée à un transit.46
+consommation ou d’un dépôt franc sous douane est assimilée à un transit.45
 6 Les al. 1 à 3 ne sont pas applicables aux voyageurs en transit dans les aéroports
 
 suisses, qui ont dans leurs bagages, pour un usage personnel, des armes à feu, leurs
 composants et accessoires ainsi que des munitions et composants de munitions, pour
 autant que ces biens ne quittent pas la zone de transit de l’aéroport. Cette règle
-s’applique par analogie aux bagages expédiés d’avance ou que l’on fait suivre.47
+s’applique par analogie aux bagages expédiés d’avance ou que l’on fait suivre.46
 7 Les al. 1 à 3 ne sont pas applicables aux agents de sécurité mandatés par un Etat,
-en transit lors de visites officielles annoncées et en possession d’armes et de munitions.48
+en transit lors de visites officielles annoncées et en possession d’armes et de munitions.47
 
+41
 42
 43
 44
 45
 46
 47
-48
 
 Abrogé par le ch. I de l’O du 21 nov. 2001 (RO 2002 349).
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
@@ -771,7 +768,7 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 Nouvelle teneur de la phrase selon le ch. I de l’O du 25 août 1999, en vigueur depuis le
 1er oct. 1999 (RO 1999 2471).
 Nouvelle teneur selon le ch. 63 de l’annexe 4 à l’O du 1er nov. 2006 sur les douanes,
-en vigueur depuis le 1er mai 2007 (RS 631.01).
+en vigueur depuis le 1er mai 2007 (RO 2007 1469).
 Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 Introduit par le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
@@ -793,7 +790,7 @@ Contrôle
 
 1 Le SECO effectue les contrôles.
 2 Le contrôle à la frontière incombe aux organes de douane.
-3 Le SRC assure le service de renseignement.49
+3 Le SRC assure le service de renseignement.48
 
 Art. 27
 
@@ -820,41 +817,41 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-49
+48
 
+49
 50
 51
 52
 53
 54
-55
 
 12
 
 a.
 
-l’ordonnance du 12 février 1992 sur l’exportation et le transit de marchandises et de technologies ayant trait aux armes ABC et aux missiles50;
+l’ordonnance du 12 février 1992 sur l’exportation et le transit de marchandises et de technologies ayant trait aux armes ABC et aux missiles49;
 
 b.
 
-l’ordonnance du 7 mars 1983 sur le trafic des marchandises avec l’étranger51;
+l’ordonnance du 7 mars 1983 sur le trafic des marchandises avec l’étranger50;
 
 c.
 
-l’ordonnance du 7 mars 1983 concernant la surveillance des importations52;
+l’ordonnance du 7 mars 1983 concernant la surveillance des importations51;
 
 d.
 
-l’ordonnance du DDPS53 du 20 novembre 1991 concernant la désignation
-des substances chimiques soumises à autorisation54;
+l’ordonnance du DDPS52 du 20 novembre 1991 concernant la désignation
+des substances chimiques soumises à autorisation53;
 
 e.
 
 l’ordonnance du DDPS du 28 juin 1993 concernant les agents biologiques
-soumis à autorisation55.
+soumis à autorisation54.
 
 Introduit par le ch. I de l’O du 21 nov. 2001 (RO 2002 349). Nouvelle teneur selon le ch.
-II 22 de l'annexe 4 à l'O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RS 121.1).
+II 22 de l’annexe 4 à l’O du 4 déc. 2009 sur le Service de renseignement de la Confédération, en vigueur depuis le 1er janv. 2010 (RO 2009 6937).
 [RO 1992 409, 1994 1328 art. 13 ch. 2, 1995 5654, 1997 506]
 [RO 1983 358, 1991 32]
 [RO 1983 361, 1994 1328 art. 13 ch. 1, 1995 5650]
@@ -865,32 +862,25 @@ cette modification dans tout le présent texte.
 
 Ordonnance sur le contrôle des biens
 
-Art. 2956
+Art. 2955
 
 946.202.1
 
 Modification du droit en vigueur
 
-L’ordonnance atomique du 18 janvier 198457 est modifiée comme suit:
-Art. 12 et 15, al. 1, let. b
-Abrogés
-Art. 16, al. 1, let. c
-...
-Annexe
-...
+…56
 Art. 30
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 1997.
 
+55
 56
-57
 
 Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
-[RO 1984 209, 1987 546 1484, 1991 1450, 1993 901 annexe ch. 10, 1994 140,
-1995 4959, 1996 2243 ch. I 65, 1997 2128. RO 2005 601 art. 80 ch. 3]
+Les modifications peuvent être consultées au RO 1997 1704.
 
 13
 
@@ -898,10 +888,10 @@ Nouvelle teneur selon le ch. I de l’O du 21 nov. 2001, en vigueur depuis le 1e
 
 Commerce extérieur
 
-Annexes 1 à 358
+Annexes 1 à 357
 (art. 3, al. 1)
 
-58
+57
 
 14
 
@@ -914,7 +904,7 @@ Le texte sur Internet fait foi. (voir RO 2009 6371).
 Ordonnance sur le contrôle des biens
 
 946.202.1
-Annexe 459
+Annexe 458
 (art. 8 et 13)
 
 Liste des pays selon les art. 8 et 13
@@ -948,7 +938,7 @@ Suède
 Turquie
 Ukraine
 
-59
+58
 
 Nouvelle teneur selon le ch. I de l’O du DFE du 1er juillet 2005, en vigueur depuis le
 1er août 2005 (RO 2005 3537).
@@ -959,16 +949,16 @@ Nouvelle teneur selon le ch. I de l’O du DFE du 1er juillet 2005, en vigueur d
 
 Commerce extérieur
 
-Annexe 560
+Annexe 559
 (art. 3, al. 1)
 
 Biens qui ne sont pas soumis aux régimes internationaux
 de contrôle à l’exportation
 
+59
 60
-61
 
-62
+61
 
 16
 
@@ -978,12 +968,12 @@ Les armes, éléments essentiels d’armes, accessoires d’armes, munitions et
 éléments de munitions mentionnés dans la loi du 20 juin 1997 sur les armes,
 qui ne sont pas soumis à la législation sur le matériel de guerre ni à
 l’annexe 3 de la présente ordonnance. Sont exemptés du trafic à titre non
-professionnel les poignards et les couteaux selon l’art. 7, al. 2, de l’ordonnance du 21 septembre 1998 sur les armes61.
+professionnel les poignards et les couteaux selon l’art. 7, al. 2, de l’ordonnance du 21 septembre 1998 sur les armes60.
 
 2.
 
 Les matières explosives et la poudre de guerre mentionnées dans la loi du
-25 mars 1977 sur les explosifs62, qui ne sont pas soumises à la législation sur
+25 mars 1977 sur les explosifs61, qui ne sont pas soumises à la législation sur
 le matériel de guerre ni aux annexes 2 et 3 de la présente ordonnance.
 
 3.
@@ -994,7 +984,7 @@ conçus.
 Introduite par le ch. II al. 3 de l’O du 21 nov. 2001, en vigueur depuis le 1er mars 2002
 (RO 2002 349).
 [RO 1998 2549, 2001 1009, 2002 319 2671, 2003 5143, 2005 2695 ch. II 4, 2007 1469
-annexe 4 ch. 11. RO 2008 5525 annexe 4 ch. I 1]. Voir actuellement l'O du 2 juillet 2008
+annexe 4 ch. 11. RO 2008 5525 annexe 4 ch. I 1]. Voir actuellement l’O du 2 juillet 2008
 (RS 514.541).
 RS 941.41
 
@@ -1002,30 +992,29 @@ RS 941.41
 
 Ordonnance sur le contrôle des biens
 
-Annexe 663
+Annexe 662
 (art. 13, al. 4)
 
 Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
+62
 63
 64
 65
 66
 67
-68
 
 a.
 
-Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération
-suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen64;
+Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de
+Schengen63;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs65;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs64;
 
 c.
 
@@ -1033,26 +1022,26 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’État responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège66;
+d’asile introduite en Suisse, en Islande ou en Norvège65;
 
 d.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties
-de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne67;
+de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne66;
 
 e.
 
 Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur
 l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au
-développement de l’acquis de Schengen68.
+développement de l’acquis de Schengen67.
 
-Intoduite par le ch. II 3 de l’annexe 4 à l’O du 2 juillet 2008 sur les armes,
-en vigueur depuis le 12 déc. 2008 (RS 514.541).
+Introduite par le ch. II 3 de l’annexe 4 à l’O du 2 juillet 2008 sur les armes,
+en vigueur depuis le 12 déc. 2008 (RO 2008 5525).
 RS 0.362.31
 RS 0.362.1
-RS 0. 362.32
-RS 0. 362.33
-RS 0. 362.311, pas encore en vigueur.
+RS 0.362.32
+RS 0.362.33
+RS 0.362.311
 
 17
 
