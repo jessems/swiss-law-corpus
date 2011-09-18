@@ -1,56 +1,89 @@
 ---
 jurisdiction: "VS"
 number: "414.734"
-title: "Beschluss zur Erhebung von Studiengebühren von Studenten an der Fachhochschule Wallis (FH-Wallis)"
+title: "Beschluss betreffend die Studiengebühren, die von den Studierenden der Bachelorstudiengänge der HES-SO Wallis erhoben werden"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/96371/fr"
+version: "2011-09-19"
+source: "https://lex.vs.ch/api/fr/texts_of_law/414.734/versions/1345/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19009"
-format: "pdf"
+format: "lexwork"
 ---
 
 414.734
--1-
 
-Arrêté
-concernant les taxes d’études à percevoir
-des étudiants de la Haute école spécialisée Valais
-(HES-Valais)
-du 7 février 2007
-______________________________________________________________
+Arrêté<br>concernant les taxes d'études perçues auprès des étudiants des filières bachelor HES-SO valaisannes
+
+du 05.10.2011 (état 19.09.2011)
+
 Le Conseil d'Etat du Canton du Valais
-vu la loi d’adhésion au concordat intercantonal créant la Haute école spécialisée de Suisse occidentale, du 13 mai 1998;
-vu l’article 40 de la loi d’application sur la Haute école spécialisée Valais
-(HES-Valais), du 22 septembre 1999;
-vu la décision du 3 novembre 1997 du comité stratégique de la Haute école
-spécialisée de Suisse occidentale;
-vu la décision du 19 mai 2006 du comité directeur de la Haute école spécialisée de Suisse occidentale;
-sur la proposition du Département de l'éducation, de la culture et du sport,
-arrête:
-Art. 1
-1
-La taxe annuelle de cours à charge des étudiants de la Haute école spécialisée Valais est fixée à 1000 francs.
-2
-La taxe annuelle de cours est perçue au début de l'année académique.
-3
-Sauf cas exceptionnels, elle n'est pas remboursée en cas d'interruption des
-études.
-Art. 2
-1
-La taxe d'inscription est fixée à 150 francs. Elle est perçue auprès de tout
-nouvel étudiant qui annonce son intention d'entreprendre ses études au sein de
-la HES-Valais.
-2
-Elle est due dans tous les cas, même si la demande ne débouche pas sur une
-immatriculation.
-Art. 3
-Le présent arrêté abroge l’arrêté concernant la taxe de cours à percevoir des
-étudiants de la Haute école spécialisée – Valais (HES-Valais) du 6 juin 2001.
 
-414.734
--2Art. 4
-Le présent arrêté est publié au Bulletin officiel pour entrer en vigueur le
-1er janvier 2007.
-Ainsi arrêté en Conseil d'Etat, à Sion, le 7 février 2007.
-Le président du Conseil d’Etat: Thomas Burgener
-Le chancelier d'Etat: Henri v. Roten
+vu la loi d’adhésion au concordat intercantonal créant la Haute Ecole Spécialisée de Suisse occidentale du 13 mai 1998 (HES-SO);
+
+vu la loi d’adhésion à la convention intercantonale créant la Haute Ecole Spécialisée santé-social de Suisse romande du 12 septembre 2001 (HES-S2);
+
+vu l’article 40 de la loi d’application sur la Haute Ecole Spécialisée Valais du 22 septembre 1999 (HES-Valais);
+
+vu l’article 32 de la loi créant la Haute Ecole Spécialisée santé-social Valais du 22 mars 2002 (HEVs2);
+
+vu le règlement relatif aux taxes à la HES-SO des Comités stratégiques HES-SO/HES-S2 du 26 mai 2011;
+
+sur la proposition du Département de l'éducation, de la culture et du sport,
+
+arrête:
+
+###### Art. 1 Champ d'application
+
+<sup>1</sup> Le présent arrêté précise les dispositions du règlement relatif aux taxes à la HES-SO des Comités stratégiques HES-SO/HES-S2 du 26 mai 2011.
+
+<sup>2</sup> Il s’applique aux candidats à l’admission dans les filières bachelor de la HES-Valais et de la HEVs2 ainsi qu’aux étudiants qui y sont immatriculés.
+
+###### Art. 2 Taxe d'inscription
+
+<sup>1</sup> La taxe d’inscription est due pour toute nouvelle ouverture de dossier de candidature dans une filière bachelor de la HES-Valais et de la HEVs2.
+
+<sup>2</sup> Le montant de la taxe est de 150 francs.
+
+<sup>3</sup> Ce montant n’est pas remboursable.
+
+<sup>4</sup> Le non-paiement de la taxe d’inscription entraîne la nullité de l’inscription du candidat.
+
+###### Art. 3 Taxe d'examen d'admission
+
+<sup>1</sup> La HES-Valais et la HEVs2 peuvent percevoir une taxe pour les examens organisés à l’intention des candidats qui y sont soumis pour leur admission en Bachelor HES-SO.
+
+<sup>2</sup> Cette taxe est conforme à celle appliquée par les filières du domaine HES-SO concerné.
+
+###### Art. 4 Taxe d'études
+
+<sup>1</sup> Le montant de la taxe d’études est de 500 francs par semestre.
+
+<sup>2</sup> La taxe d’études ne fait pas l’objet de remboursement.
+
+<sup>3</sup> Le non-paiement de la taxe d’études entraîne l’exmatriculation.
+
+<sup>4</sup> Tout étudiant exmatriculé pour défaut de paiement est tenu de s’acquitter de sa dette en cas de nouvelle demande d’immatriculation.
+
+###### Art. 5 Abrogations
+
+<sup>1</sup> Le présent arrêté abroge:
+
+- a) l’arrêté concernant la taxe de cours à percevoir des étudiants de la Haute école spécialisée Valais du 7 février 2007 (HES-Valais);
+- b) l'arrêté concernant la taxe de cours à percevoir des étudiants de la Haute école spécialisée santé-social Valais du 7 février 2007 (HEVs2).
+
+###### Art. 6 Mise en vigueur
+
+<sup>1</sup> Le présent arrêté est publié au Bulletin officiel pour entrer en vigueur le 19 septembre 2011.
+
+RCV BO/Abl. 41/2011
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 05.10.2011 | 19.09.2011 | Acte législatif | première version | BO/Abl. 41/2011 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 05.10.2011 | 19.09.2011 | première version | BO/Abl. 41/2011 |
