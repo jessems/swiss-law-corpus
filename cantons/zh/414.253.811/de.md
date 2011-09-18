@@ -1,22 +1,22 @@
 ---
 jurisdiction: "ZH"
 number: "414.253.811"
-title: "Studienordnung für die Bachelorstudiengänge Betriebsökonomie und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften"
+title: "Studienordnung für die Bachelorstudiengänge Betriebsökonomie, International Management, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2009-06-01"
-source: "https://zh.odat.ch/cc/414.253.811-065.html"
+version: "2011-09-19"
+source: "https://zh.odat.ch/cc/414.253.811-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23638"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Studienordnung für die Bachelorstudiengänge Betriebsökonomie und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften
+Studienordnung für die Bachelorstudiengänge Betriebsökonomie, Wirtschaftsinformatik und Wirtschaftsrecht an der Zürcher Hochschule für Angewandte Wissenschaften[^1]
 
-(vom 29. Januar 2009)[^1]
+(vom 29. Januar 2009)[^2]
 
 Die Hochschulleitung,
 
-gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^2],
+gestützt auf § 2 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der Zürcher Hochschule für Angewandte Wissenschaften (ZHAW) vom 29. Januar 2008[^3],
 
 beschliesst:
 
@@ -24,15 +24,15 @@ beschliesst:
 
 ###### § 1 Gegenstand
 
-Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^2] die Bachelorstudiengänge des Departements Wirtschaft, Management und Recht.
+Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008 (RPO)[^3] die Bachelorstudiengänge des Departements Wirtschaft, Management und Recht.
 
 ###### § 2 Anhang
 
 Einzelheiten zu den Studiengängen, insbesondere zu den angebotenen Vertiefungen, zur Studienform und den zu belegenden Modulen, werden in einem Anhang geregelt.
 
-###### § 3 Studiengänge und Vertiefungen
+###### § 3[^1] Studiengänge und Vertiefungen
 
-<sup>1</sup> Die ZHAW bietet am Departement Wirtschaft, Management und Recht die Bachelorstudiengänge Betriebsökonomie und Wirtschaftsrecht an.
+<sup>1</sup> Die ZHAW bietet am Departement Wirtschaft, Management und Recht die Bachelorstudiengänge Betriebsökonomie, Wirtschaftsinformatik und Wirtschaftsrecht an.
 
 <sup>2</sup> Der Studiengang Betriebsökonomie kann in den folgenden Vertiefungen durchgeführt werden:
 
@@ -41,12 +41,11 @@ Einzelheiten zu den Studiengängen, insbesondere zu den angebotenen Vertiefungen
 - c. Accounting, Controlling, Auditing,
 - d. Risk and Insurance,
 - e. Economics and Politics,
-- f. Business Information Technology,
-- g. International Management.
+- f. International Management.
 
 ###### § 4 Studienform
 
-<sup>1</sup> Die Bachelorstudiengänge Betriebsökonomie und Wirtschaftsrecht können als Vollzeit- und als Teilzeitstudium geführt werden. Der Anhang bestimmt die Studienform in den einzelnen Vertiefungen.
+<sup>1</sup> Die Bachelorstudiengänge Betriebsökonomie, Wirtschaftsinformatik und Wirtschaftsrecht können als Vollzeit- und als Teilzeitstudium geführt werden.[^1]
 
 <sup>2</sup> Ein Wechsel vom Vollzeitstudium ins Teilzeitstudium und umgekehrt ist erst nach bestandenem Assessment möglich.
 
@@ -72,7 +71,7 @@ Wer ein Modul nicht besteht, muss alle Leistungsnachweise des Moduls wiederholen
 
 ###### § 8 Aufnahmeprüfung
 
-<sup>1</sup> Nicht prüfungsfrei zugelassene Studienanwärterinnen und Studienanwärter müssen eine Aufnahmeprüfung ablegen. Das Departement Wirtschaft, Management und Recht der ZHAW stützt sich dabei auf die Vorgaben des Berufsmaturitätsreglements des Kantons Zürich vom 1. Oktober 2002[^3].
+<sup>1</sup> Nicht prüfungsfrei zugelassene Studienanwärterinnen und Studienanwärter müssen eine Aufnahmeprüfung ablegen. Das Departement Wirtschaft, Management und Recht der ZHAW stützt sich dabei auf die Vorgaben des Berufsmaturitätsreglements des Kantons Zürich vom 1. Oktober 2002[^4].
 
 <sup>2</sup> Die Einzelheiten zur Aufnahmeprüfung werden im Anhang geregelt.
 
@@ -127,7 +126,7 @@ Das Hauptstudium bildet eine Modulgruppe.
 
 ###### § 16 Wechsel der Vertiefung
 
-Ein Wechsel der Vertiefung nach Beginn des Hauptstudiums richtet sich sinngemäss nach § 18 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008[^2].
+Ein Wechsel der Vertiefung nach Beginn des Hauptstudiums richtet sich sinngemäss nach § 18 der Rahmenprüfungsordnung für Bachelor- und Masterstudiengänge an der ZHAW vom 29. Januar 2008[^3].
 
 ###### § 17 Abschluss
 
@@ -183,7 +182,8 @@ Die Abschlussnote setzt sich aus den Modulnoten der Pflicht- und Wahlpflichtmodu
 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 
 - a. Bachelor of Science ZFH in Betriebsökonomie mit Vertiefung in [Vertiefungsrichtung],
-- b. Bachelor of Science ZFH in Wirtschaftsrecht.
+- b. [^5] Bachelor of Science ZFH in Wirtschaftsinformatik,
+- c. Bachelor of Science ZFH in Wirtschaftsrecht.
 
 # G. Schlussbestimmungen
 
@@ -215,6 +215,24 @@ Studierende, die ihr Studium vor dem Herbstsemester 2009/ 2010 aufgenommen haben
 
 <sup>3</sup> Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen.
 
-[^1]: OS 64, 168. Vom Fachhochschulrat genehmigt am 24. März 2009.
-[^2]: LS 414.252.3.
-[^3]: LS 413.326.
+# I. Übergangsbestimmungen zur Änderung vom 12. Juli 2011[^5]
+
+###### § 28[^5] Allgemein
+
+Studierende, die ihr Studium im Studiengang Betriebsökonomie mit Vertiefung in Business Information Technology begonnen haben, unterstehen den nachfolgenden Übergangsbestimmungen.
+
+###### § 29[^5] Studierende im Assessment
+
+<sup>1</sup> Studierende, die das Assessment im Studiengang Betriebsökonomie mit Vertiefung in Business Information Technology nicht bestanden haben, wiederholen das Assessment im Studiengang Wirtschaftsinformatik.
+
+<sup>2</sup> Bereits erbrachte Leistungen werden vollumfänglich angerechnet.
+
+###### § 30[^5] Studierende im Hauptstudium
+
+Studierende im Hauptstudium des Studiengangs Betriebsökonomie mit Vertiefung in Business Information Technology schliessen ihr Studium mit dem Titel «Bachelor of Science ZFH in Betriebsökonomie mit Vertiefung in Business Information Technology» ab.
+
+[^1]: Fassung gemäss B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit 19. September 2011.
+[^2]: OS 64, 168. Vom Fachhochschulrat genehmigt am 24. März 2009.
+[^3]: LS 414.252.3.
+[^4]: LS 413.326.
+[^5]: Eingefügt durch B vom 12. Juli 2011 (OS 66, 803; ABl 2011, 2386). In Kraft seit 19. September 2011.
