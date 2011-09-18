@@ -1,81 +1,123 @@
 ---
 jurisdiction: "FR"
 number: "428.92"
-title: "Verordnung über die Einschreibe- und Studiengebühren für die Grundausbildung an der Fachhochschule Freiburg für Soziale Arbeit"
+title: "Verordnung über die Einschreibe- und Studiengebühren an der Fachhochschule Freiburg für Soziale Arbeit --> 432.12.58"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/29789/de"
+version: "2011-09-19"
+source: "https://www.lexfind.ch/tolv/29793/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6233"
 format: "pdf"
 ---
 
 428.92
 Verordnung
-vom 2. Oktober 2006
+vom 8. November 2011
 
-über die Einschreibe- und Studiengebühren für die
-Grundausbildung an der Fachhochschule Freiburg für
-Soziale Arbeit
-
+über die Einschreibe- und Studiengebühren an der
+Fachhochschule Freiburg für Soziale Arbeit
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Interkantonale Vereinbarung vom 6. Juli 2001 über die
 Errichtung der Fachhochschule Westschweiz für Gesundheit und Soziale
 Arbeit (FH-GS);
 gestützt auf das Gesetz vom 9. September 2005 über die Fachhochschule
 Freiburg für Soziale Arbeit (FHF-SA);
-gestützt auf den Beschluss des Strategischen Ausschusses der FH-GS vom
-26. April 2002;
+gestützt auf das Gebührenreglement der FH Westschweiz vom 26. Mai
+2011, das vom Strategischen Ausschuss der HES-SO und FH-GS
+verabschiedet wurde;
 in Erwägung:
-Der Grosse Rat hat in seiner Sitzung vom 9. September 2005 das Gesetz
-über die Fachhochschule Freiburg für Soziale Arbeit angenommen. Mit
-dem Inkrafttreten dieses Gesetzes am 1. Januar 2006 ist diese Schule vom
-Status einer privaten Institution in denjenigen einer öffentlich-rechtlichen
-kantonalen Schule überführt werden. Somit müssen die von ihr erhobenen
-Gebühren in der kantonalen Gesetzgebung geregelt werden.
-Der Artikel 37 der Interkantonalen Vereinbarung vom 6. Juli 2001 über die
-Errichtung der Fachhochschule Westschweiz für Gesundheit und Soziale
-Arbeit (FH-GS) sieht vor, dass die Ausbildungsstätten einheitliche
-Studiengebühren für jeden Studiengang erheben, deren Höhe vom
-Strategischen Ausschuss festgelegt und mit den Studiengebühren der
-anderen Fachhochschulen harmonisiert wird. Die Höhe wurde mit
-Beschluss vom 26. April 2002 auf 1000 Franken pro Jahr festgelegt.
-Gleichzeitig wurden einheitliche Einschreibegebühren für alle
-Ausbildungsorte festgelegt.
-Artikel 38 der Interkantonalen Vereinbarung sieht zudem vor, dass die
-Ausbildungsstätten in Absprache mit der Fachhochschule Westschweiz für
-Gesundheit und Soziale Arbeit weitere Beiträge für bestimmte besondere
-Leistungen erheben können.
+Die Interkantonale Vereinbarung vom 6. Juli 2001 über die Errichtung der
+Fachhochschule Westschweiz für Gesundheit und Soziale Arbeit (FH-GS)
+sieht vor, dass die Ausbildungsstätten einheitliche Studiengebühren für
+jeden Studiengang erheben können, deren Höhe vom Strategischen
+Ausschuss festgelegt und mit den Studiengebühren der anderen
+Fachhochschulen harmonisiert wird. Der Entwurf der neuen HES-SOVereinbarung soll eine ähnliche Bestimmung enthalten.
+Am 26. Mai 2011 genehmigte der Strategische Ausschuss das
+Gebührenreglement der FH Westschweiz, in dem nun die Bestimmungen
+zusammengefasst sind, die zuvor in verschiedenen Sonderverfügungen
+dieses Organs geregelt waren. Mit dem neuen Reglement wird gleichzeitig
+eine reduzierte Gebühr für beurlaubte Studierende eingeführt; zudem
+werden terminologische Änderungen vorgenommen.
+Auch wenn die Anpassungen der Verordnung über die Einschreibe- und
+Studiengebühren für die Grundausbildung an der Fachhochschule Freiburg
+für Soziale Arbeit vor allem formaler Natur sind, betreffen sie doch
+sämtliche Artikel. Daher drängt sich der Erlass einer neuen Verordnung
+auf.
+
 1
 
+Fachhochschule für Soziale Arbeit, Einschreibe- und Studiengebühren – V
+
 428.92
+
+Diese Verordnung tritt gleichzeitig mit dem Gebührenreglement der FH
+Westschweiz auf den Beginn des Herbstsemesters 2011 am 19. September
+2011 in Kraft.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
 Art. 1
-1 Bei der Einreichung des Gesuchs zur Aufnahme in die Grundausbildung
-an der Fachhochschule Freiburg für Soziale Arbeit (FHF-SA) wird eine
-nicht rückzahlbare Einschreibegebühr erhoben.
+Einschreibegebühr
+1 Bei der Einreichung des Gesuchs um Zulassung zur Grundausbildung an
+der Fachhochschule Freiburg für Soziale Arbeit (FHF-SA) wird eine nicht
+rückzahlbare Einschreibegebühr erhoben.
 2 Die Einschreibegebühr beträgt 150 Franken.
+
+Wird die Einschreibegebühr nicht bezahlt, so gilt die Anmeldung der
+Kandidatin oder des Kandidaten als nichtig.
+
+3
+
 Art. 2
-Die Studiengebühr in der Grundausbildung beträgt pro Semester 500
-Franken. Diese Gebühr wird zu Beginn des Semesters eingezogen.
-Studierende, die im Laufe des Semesters aus der Schule austreten, haben
-keinen Anspruch auf eine teilweise Rückerstattung der Studiengebühren.
+
+Studiengebühr
+
+Die Studiengebühr in der Grundausbildung beträgt 500 Franken pro
+Semester. Wird das Studium im Laufe des Semesters unter- oder
+abgebrochen, so besteht kein Anspruch auf Rückerstattung der
+Studiengebühr.
+2 Während eines Urlaubssemesters kann die Studiengebühr auf 150 Franken
+pro Semester reduziert werden.
+1
+
+3 Die Studiengebühr wird zu Beginn des Semesters eingezogen.
+4 Wer diese Gebühr nicht bezahlt, wird exmatrikuliert.
+
 Art. 3
-Die Direktion für Erziehung, Kultur und Sport kann ausnahmsweise die
-Studiengebühr in Einzelfällen und auf begründetes Gesuch hin ganz oder
+
+Gebührenbefreiung
+
+Die Direktion für Erziehung, Kultur und Sport kann die Studiengebühr in
+Einzelfällen ausnahmsweise und auf begründetes Gesuch hin ganz oder
 teilweise erlassen.
 Art. 4
-Die Fachhochschule Freiburg für Soziale Arbeit erhebt eine Gebühr von
-100 Franken pro Semester als Beitrag an die Ausbildungskosten. Diese
-Gebühr wird bei allen Studierenden, die an der Fachhochschule Freiburg für
-Soziale Arbeit immatrikuliert bleiben, zu Semesterbeginn eingezogen.
+Beitrag an die Ausbildungskosten
+1 Die FHF-SA erhebt eine Gebühr von 100 Franken pro Semester als
+Beitrag an Sach- und Dienstleistungen in Zusammenhang mit der
+Ausbildung, die in der Studiengebühr nicht enthalten sind.
+2 Dieser Beitrag wird zu Semesterbeginn eingezogen und kann nicht
+rückerstattet werden.
 Art. 5
-Die Einschreibegebühr, die Studiengebühren und der Beitrag an die
-Ausbildungskosten werden von der Verwaltung der Fachhochschule
-Freiburg für Soziale Arbeit eingezogen.
+
+Erhebung der Gebühren und des Ausbildungsbeitrags
+
+Die Einschreibegebühr, die Studiengebühr und der Beitrag an die
+Ausbildungskosten werden von der Verwaltung der FHF-SA erhoben.
+2
+
+Fachhochschule für Soziale Arbeit, Einschreibe- und Studiengebühren – V
+
+428.92
+
 Art. 6
-Diese Verordnung wird rückwirkend auf den 1. Oktober 2006 in Kraft
+Aufhebung bisherigen Rechts
+Die Verordnung vom 2. Oktober 2006 über die Einschreibe- und
+Studiengebühren für die Grundausbildung an der Fachhochschule Freiburg
+für Soziale Arbeit (SGF 428.92) wird aufgehoben.
+Art. 7
+
+Inkrafttreten
+
+Diese Verordnung wird rückwirkend auf den 19. September 2011 in Kraft
 gesetzt.
 
-2
+3
