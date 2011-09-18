@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "417.101"
 title: "Studienreglement für die Studiengänge der Fachhochschule Wallis"
 lang: "fr"
-version: "2006-09-18"
-source: "https://www.lexfind.ch/tolv/94058/fr"
+version: "2011-09-19"
+source: "https://www.lexfind.ch/tolv/94059/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18679"
 format: "pdf"
 ---
@@ -16,8 +16,7 @@ Règlement d'études
 concernant les filières de la Haute école spécialisée
 Valais
 du 20 septembre 2006
-______________________________________________________________
-Le Conseil d’Etat du canton du Valais
+Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur les hautes écoles spécialisées (LHES) du 6 octobre 1995;
 vu la loi d'adhésion du canton du Valais au concordat intercantonal créant la
 Haute école spécialisée de Suisse occidentale (HES-SO) du 13 mai 1998;
@@ -25,155 +24,220 @@ vu la loi d'application sur la Haute école spécialisée Valais (HES-Valais) du
 22 septembre 1999;
 vu les directives-cadres édictées par le Comité directeur de la HES-SO sur les
 études bachelor;
-sur la proposition du Département de l’éducation, de la culture et du sport,
+sur la proposition du Département de l'éducation, de la culture et du sport,
 arrête:
 
-Section 1: Dispositions générales
+Section 1:
+
+Dispositions générales
+
+1
+
 Art. 1
-Champ d’application
-Le présent règlement fixe les dispositions d’application relatives à
-l’organisation des études et aux modalités d'évaluation, de promotion et de
-certification des connaissances dans les filières du cycle bachelor des domaines Sciences de l'ingénieur et Économie & Services de la HES-Valais.
+Champ d'application
+Le présent règlement fixe les dispositions d’application relatives aux études
+menant au titre de bachelor délivré par la Haute Ecole spécialisée Valais dans
+les domaines sciences de l'ingénieur et économie et services.
 Art. 2
 Principe d'égalité
-Toute désignation de personne, de statut ou de fonction s'entend indifféremment au féminin et au masculin.
-Art. 3
+Toute désignation de personne, de statut ou de fonction s'entend
+indifféremment au féminin et au masculin.
+Art. 3 1
+
 Forme et durée des études
+
 1
-La formation se déroule à plein temps, à temps partiel ou sous une forme
-mixte.
-2
-La formation dure au minimum six semestres et au maximum douze semestres. Des dérogations peuvent être accordées dans des cas particuliers.
+
+La formation se déroule à plein temps, à temps partiel ou en emploi.
+La formation à plein temps dure au minimum six semestres et au maximum
+douze semestres. Des dérogations peuvent être accordées dans des cas
+particuliers et selon les modalités définies dans les directives de filières.
 3
-La durée maximale des études n’inclut pas les périodes d’interruption dans le
-cadre des congés.
-Art. 4
-Admission - Etudiants
+En cas d’équivalences accordées au sens de l’article 8bis, la durée maximale
+des études peut être réduite. Le cas échéant, la décision est communiquée à
+l’étudiant au début de sa formation.
+4
+La durée maximale des études n’inclut pas les périodes d’interruption
+découlant des congés prévus à l’article 16 alinéa 4.
+2
+
+Art. 4 1
 1
-Les candidats doivent remplir les conditions d'admission fixées dans des
-directives spécifiques de la HES-SO, fondées sur les dispositions légales fédérales régissant les hautes écoles spécialisées.
+
+Admission - Etudiants
+
+Les candidats doivent remplir les conditions fixées dans les directives
+d’admission en Bachelor dans le domaine Ingénierie et Architecture HES-SO,
+respectivement dans les filières du domaine économie et services HES-SO.
 
 417.101
--22
+-2Sont considérées comme étudiants au sens du présent règlement les
+personnes immatriculées dans une filière des domaines Sciences de l'ingénieur
+et Économie & Services de la HES-Valais en vue d'y obtenir un diplôme
+bachelor.
+3
+La HES-Valais peut accepter des auditeurs qui, sans être immatriculés, sont
+autorisés à suivre certains enseignements. Les auditeurs n’obtiennent pas de
+crédits ECTS et reçoivent une attestation de présence pour les modules suivis.
+Ils s’acquittent de la taxe fixée par la direction en fonction des modules suivis.
+2
 
-Sont considérées comme étudiants au sens du présent règlement les personnes immatriculées dans une filière des domaines Sciences de l'ingénieur et
-Économie & Services de la HES-Valais en vue d'y obtenir un diplôme bachelor.
+Section 2:
 
-Section 2: Organisation des études
+Organisation de la formation
+
 Art. 5
-
-Principe
-
-La HES-Valais applique un système qualité qui comprend notamment les procédures et directives spécifiques à sa mission d'enseignement, depuis l'admission des étudiants jusqu'à et y compris la remise des diplômes.
-Art. 6
+Assurance qualité
+La HES-Valais applique un système qualité qui comprend notamment les
+procédures et directives spécifiques à sa mission d'enseignement, depuis
+l'admission des étudiants jusqu'à et y compris la remise des diplômes.
+Art. 6 1
 
 Année académique
 
 1
 
 L'année académique commence à la 38e semaine de l'année. Elle comprend
-deux semestres de 16 semaines chacun. Les jours fériés peuvent être compensés.
+deux semestres de 16 semaines chacun. Les jours fériés peuvent être
+compensés.
 2
-
-La période de 16 semaines de formation inclut les enseignements et des évaluations/examens. Une partie des activités pédagogiques peut être planifiée en
-dehors des 16 semaines.
+La période de 16 semaines de formation inclut les enseignements et des
+évaluations/examens. Une partie des activités pédagogiques peut être planifiée
+en dehors des 16 semaines.
 3
-
-Les semaines de vacances qui interrompent les semestres sont fixées par la
-HES-SO.
+Les semaines de vacances qui interrompent les semestres sont en règle
+générale fixées par la HES-SO.
+4
+L’organisation des semestres peut être aménagée en fonction des contraintes
+de la formation.
 Art. 7
-
 Organisation de la formation et plans d'études
-
 1
-
 La formation est organisée selon un système modulaire, avec attribution de
-crédits ECTS en référence au Système européen de transfert et d’accumulation
+crédits ECTS en référence au Système européen de transfert et d'accumulation
 de crédits (ci-après crédits).
 2
 Le cycle bachelor correspond à 180 crédits.
 3
-
 Les programmes de formation sont arrêtés avant le début de chaque année
 académique et approuvés par la direction de la HES-Valais. Ils sont conformes
 aux plans d'études-cadres arrêtés par les mêmes filières de la HES-SO.
-Art. 8
-
-Langues d’enseignement
-
+Art. 8 1
 1
 
-Les langues d'enseignement sont en règle générale le français et/ou l'allemand. La HES-Valais veille à ce que la formation délivrée soit équilibrée
-entre ces deux langues.
-2
+Langues d'enseignement
 
+Les langues d’enseignement sont en règle générale le français et ou
+l’allemand. Une partie ou la totalité de l’enseignement peut être dispensée en
+anglais.
+2
 Les contrôles continus et les examens sont formulés dans la langue choisie
-par l'étudiant (français ou allemand) ou dans les deux langues lorsque l'enseignement est bilingue.
+par l'étudiant (français ou allemand) ou dans les deux langues lorsque
+l'enseignement est bilingue.
 3
-Certains cours particuliers peuvent être donnés en anglais.
+Abrogé
 
 417.101
--3-
+-3Art. 8bis
 
-Section 3: Evaluation des connaissances, promotion et
-certification
-Art. 9
-Validation des modules et attribution des crédits ECTS
 1
+
+Equivalence et validation des acquis
+
+1
+
+En fonction de leurs parcours antérieurs et sur la base d’équivalences, les
+étudiants peuvent être dispensés de suivre une partie de leur formation.
+2
+Les équivalences sont traitées par filière. Elles sont octroyées par le
+responsable de celle-ci, conformément aux recommandations et conditions
+relatives aux reconnaissances partielles de crédits en bachelor HES-SO.
+3
+La validation des acquis de l’expérience est régie par le dispositif HES-SO en
+la matière.
+
+Section 3:
+Art. 9
+
+1
+
+Evaluation et validation des modules
+Validation des modules et attribution des crédits ECTS
+
+1
+
 Chaque module fait l'objet d'un descriptif élaboré selon les normes standard
 édictées par la HES-SO ; ce document, qui précise notamment les modalités
-d'évaluation et de validation, est communiqué aux étudiants au début du semestre.
+d'évaluation et de validation, est communiqué aux étudiants au début du
+semestre.
 2
 Les crédits sont attribués ou refusés en bloc pour chaque module.
 3
-Le module est considéré comme réussi lorsque l'étudiant obtient une qualification comprise entre A (excellent) et E (suffisant). Dans ce cas, les crédits
-correspondants lui sont attribués.
+Le module est considéré comme réussi et les crédits correspondants attribués
+lorsque l’étudiant obtient une note minimale de 4 sur une échelle allant de 6
+(la meilleure) à 1 (la plus mauvaise). Les notes inférieures à 4 sanctionnent
+des prestations insuffisantes.
 4
-Si les exigences liées à la validation du module ne sont pas remplies (légèrement ou nettement insuffisantes), l'étudiant reçoit une qualification FX ou F.
-Les crédits correspondants ne lui sont pas octroyés.
-Art. 10
+Abrogé
+Art. 10 1
+
 Remédiation
+
 1
-L'étudiant qui obtient la qualification FX (insuffisance légère) à un module
-peut bénéficier d'une rémédiation pour autant que celle-ci soit prévue et expressément mentionnée dans le descriptif du module.
+
+L'étudiant qui obtient un résultat légèrement insuffisant à un module peut
+bénéficier d'une remédiation, pour autant que celle-ci soit prévue et
+expressément mentionnée dans le descriptif du module.
 2
-Selon la qualification obtenue après la remédiation, A à E ou F (sauf restriction explicitement mentionnée dans le descriptif du module), les crédits sont
-alloués ou refusés à l'étudiant.
+Le descriptif de module précise le seuil à partir duquel la remédiation est
+possible et les modalités de la remédiation.
+3
+Lorsque les résultats de la remédiation sont suffisants, les crédits sont
+alloués. En cas de résultats insuffisants, l’étudiant peut répéter le module aux
+conditions prévues à l’article 11.
 Art. 11
 Répétition
 1
-L'étudiant qui échoue à un module doit le répéter dès que celui-ci est à nouveau dispensé.
+L'étudiant qui échoue à un module doit le répéter dès que celui-ci est à
+nouveau dispensé.
 2
 Chaque module ne peut être répété qu'une seule fois. Les abandons sont
 considérés comme échecs. Les cas particuliers sont réservés.
 3
 Pour un même module, les formes d'enseignement peuvent être différentes
 selon que l'étudiant le fréquente pour la première fois ou le répète.
-Art. 12
-Experts
+Art. 12 1
 1
+
+Experts
+
 Les experts participent à l'attribution de la qualification des modules qui sont
 répétés.
+
+417.101
+-4La direction générale engage les experts, sur proposition du directeur du
+domaine.
 2
-La direction générale engage les experts, sur proposition du directeur de la
-formation.
-Art. 13
+
+Art. 13 1
+
 Commission de validation
+
 1
-La direction nomme, pour chaque filière, une commission chargée de la validation des modules. Celle-ci se compose du directeur de la formation qui en
+
+La direction nomme, pour chaque filière, une commission chargée de la
+validation des modules. Celle-ci se compose du directeur du domaine qui en
 assure la présidence, du responsable de filière concerné et de représentants du
 corps professoral.
 2
 Ladite commission intervient obligatoirement pour l'attribution des crédits.
 Elle est seule compétente pour modifier une qualification et ne peut le faire
 qu'après avoir entendu le(s) professeur(s) du module.
-
-417.101
--4Art. 14
+Art. 14
 Echec définitif
 1
-L’échec définitif à un module est prononcé lorsque les performances de
-l’étudiant dans ce module demeurent insuffisantes après répétition.
+L'échec définitif à un module est prononcé lorsque les performances de
+l'étudiant dans ce module demeurent insuffisantes après répétition.
 2
 Sont réservées des circonstances particulières explicitement documentées.
 Art. 15
@@ -182,47 +246,72 @@ L'étudiant est exclu de la filière dans les cas suivants:
 a) échec définitif à un module défini comme obligatoire;
 b) non-obtention des 180 crédits dans le temps imparti.
 
-Section 4: Etudiants
-Art. 16
-Participation, congés
+Section 4:
+Art. 16 1
+
+Droits et obligations des étudiants
+Fréquentation de la formation, congés
+
 1
-La participation aux activités d'enseignement encadrées, dont les cours, et à
-toute autre animation d'ordre pédagogique organisée par la filière, est obligatoire.
+
+Les exigences liées à la fréquentation de la formation sont précisées dans les
+descriptifs de modules. La participation à toute animation d'ordre pédagogique
+organisée par la filière est obligatoire.
 2
-Si les absences dans un module dépassent 20 pour cent du total des périodes
-d’enseignement encadrées, le responsable de filière peut exiger du candidat un
-travail personnel supplémentaire, conditionnel pour l'obtention de la qualification.
+Abrogé
 3
 Des congés dûment motivés de courte durée peuvent être accordés dans des
 cas exceptionnels par le responsable de filière. En cas d'absence de plus de
-trois jours pour raison de santé, l'étudiant peut être tenu de présenter un certificat médical.
+trois jours pour raison de santé, l'étudiant peut être tenu de présenter un
+certificat médical.
 4
-L’étudiant qui désire interrompre sa formation avec l’intention de la reprendre ultérieurement peut demander un congé d'une durée d'un semestre ou
-d'une année. La direction statue sur préavis du responsable de filière.
-Art. 17
-Taxe de cours et frais d'études
+L'étudiant qui désire interrompre sa formation avec l'intention de la reprendre
+ultérieurement peut demander un congé d'une durée d'un semestre ou d'une
+année. La direction statue sur préavis du responsable de filière.
+Art. 17 1
 1
-Le versement de la taxe de cours telle que prévue par la HES-SO doit intervenir dans un délai de 45 jours à compter du début de l'année académique.
+
+Taxes de cours et contributions aux frais d’études
+
+Le versement de la taxe de cours telle que prévue par la HES-SO doit
+intervenir dans un délai de 45 jours à compter du début de l'année
+académique.
 2
-Le montant des frais relatifs à la documentation scolaire et aux autres prestations fournies aux étudiants (voyages d'études, manifestations culturelles et
-préparation des stages notamment) doit être acquitté dans un délai de 45 jours
-à compter du début du semestre.
+Le montant des contributions aux frais d’études doit être acquitté dans un
+délai de 45 jours à compter du début du semestre.
 3
 Le non-paiement des factures dans les délais impartis sans motifs justifiés
 peut entraîner la suspension du droit à la fréquentation des cours.
-Art. 18
-Assurances
-Les étudiants doivent contracter, à leurs frais, les assurances maladie / accident et responsabilité civile.
-Art. 19
-Consultation et droit de s'organiser
-1
-Les étudiants peuvent se grouper en une association. Celle-ci doit être représentative de l’ensemble des étudiants.
 
 417.101
--52
+-5Art. 18
+Assurances
+Les étudiants doivent contracter, à leurs frais, les assurances maladie /
+accident et responsabilité civile.
+Art. 19 1
 
-L’association peut être consultée notamment en matière d’organisation et de
-déroulement des études ainsi que sur la vie de l'école.
+Consultation et droit de s'organiser
+
+1
+
+Les étudiants peuvent se grouper en une association. Celle-ci doit être
+représentative de l'ensemble des étudiants.
+2
+Les étudiants sont consultés de manière appropriée au sujet des décisions
+concernant les études et la vie à l’école.
+Art. 19bis 1
+
+Propriété intellectuelle
+
+1
+
+A l’exception des droits d’auteur, les droits sur les biens immatériels réalisés
+par les étudiants dans le cadre de leur formation ou d’un mandat de recherche
+confié par ou à la HES-Valais sont la propriété de cette dernière.
+2
+Les droits sur les biens immatériels résultant de collaborations sont définis
+dans les contrats ou accords passés entre les étudiants et la HES-Valais, et cas
+échéant les partenaires intéressés.
 Art. 20
 Absence aux examens et/ou contrôles
 1
@@ -231,13 +320,16 @@ Les examens et contrôles ont un caractère obligatoire. Toute absence doit
 examens, un certificat médical est exigé dans tous les cas.
 2
 En cas d'absence justifiée, l'étudiant absent est astreint à des épreuves de
-rattrapage se déroulant à une date fixée par le responsable de la filière et pouvant se situer en dehors de l'horaire régulier des cours.
+rattrapage se déroulant à une date fixée par le responsable de la filière et
+pouvant se situer en dehors de l'horaire régulier des cours.
 3
 Le traitement réservé à toute absence injustifiée relève de la compétence de
 la direction.
-Art. 21
-Fraude
+Art. 21 1
 1
+
+Fraude
+
 Les moyens auxiliaires autorisés sont indiqués aux étudiants avant chaque
 examen. L'utilisation de moyens non autorisés est passible de sanction.
 2
@@ -248,36 +340,52 @@ sanction n'est pas prononcée.
 Dans tous les cas de fraude, le professeur doit en référer à son responsable de
 filière lequel prononce la sanction.
 4
-Toute fraude y compris plagiat ou tentative de fraude dans les travaux d'évaluation, les examens et l'élaboration du travail de diplôme de fin d'études entraîne la non-acquisition des crédits correspondants voire la non-obtention du
-diplôme ou son annulation.
-Art. 22
-Devoirs et sanctions
+Toute fraude y compris le plagiat ou la tentative de fraude dans les travaux
+d'évaluation, les examens et l'élaboration du travail de diplôme de fin d'études
+entraîne la non-acquisition des crédits correspondants voire l’invalidation du
+titre et peut faire l’objet de sanctions prévues à l’article 22.
+5
+L’usage de faux titres ou certificats par les étudiants entraîne l’annulation des
+décisions antérieures et l’exclusion définitive de la HES-SO.
+
+417.101
+-6Art. 22
+
 1
-L'étudiant est tenu de se conformer aux directives et procédures qualité appliquées dans sa filière. Il doit également traiter correctement les objets, appareils et outils qui lui sont confiés pour les travaux pratiques. Il est responsable
-des dommages causés aux équipements et aux locaux.
+
+Devoirs et sanctions
+
+1
+
+L'étudiant est tenu de se conformer aux directives et procédures qualité
+appliquées dans sa filière. Il doit également traiter correctement les objets,
+appareils et outils qui lui sont confiés pour les travaux pratiques. Il est
+responsable des dommages causés aux équipements et aux locaux.
 2
-L'étudiant qui viole les dispositions normatives ou se rend coupable de faute
-grave est passible des sanctions disciplinaires suivantes, selon le degré de
-gravité de la cause:
+L'étudiant qui enfreint les règles et les usages est passible des sanctions
+disciplinaires suivantes, selon le degré de gravité de la faute:
 a) le blâme;
 b) l'exclusion temporaire des cours;
 c) le renvoi définitif de la HES-Valais;
-d) l'exclusion de la filière HES-SO.
+d) l'exclusion de la filière HES-SO, voire du domaine HES-SO, si les
+directives du domaine le précisent.
 3
 Avant le prononcé d'une sanction, l'étudiant doit être entendu.
 4
-La décision est communiquée à l'étudiant par écrit.
+La direction prononce les sanctions. Cette décision est communiquée à
+l'étudiant par écrit avec mention des voies de recours.
 
-Section 5: Dispositions finales
+Section 5:
+
+Dispositions finales
+
 Art. 23
 Voies de recours
 1
-Les décisions de la direction de la HES-Valais fondées sur le présent règlement peuvent faire l’objet d’un recours au Conseil d’Etat, dans les 30 jours
-suivant leur notification.
-
-417.101
--62
-
+Les décisions de la direction de la HES-Valais fondées sur le présent
+règlement peuvent faire l'objet d'un recours au Conseil d'Etat, dans les 30
+jours suivant leur notification.
+2
 La procédure de recours est régie par la loi sur la procédure et la juridiction
 administratives.
 3
@@ -285,16 +393,41 @@ Peuvent notamment faire l'objet d'un recours, les décisions concernant:
 a) le renvoi de la HES-Valais;
 b) l'échec définitif à un module;
 c) le refus du titre.
-Art. 24
-Exmatriculation
+Art. 24 1
 1
-Est exmatriculé l’étudiant qui:
+
+Exmatriculation
+
+Est exmatriculé l'étudiant qui:
 a) a obtenu un bachelor;
-b) est exclu pour cause d’échec définitif;
+b) est exclu pour cause d'échec définitif;
 c) est exclu suite à des sanctions disciplinaires;
-d) a abandonné sa formation.
+d)
+ne s’est pas acquitté des taxes de cours et contributions aux frais d’études
+après deux rappels;
+e) a abandonné sa formation.
 2
-L’exmatriculation conduit au retrait immédiat de la carte d’étudiant.
+L’exmatriculation entraîne une interdiction de reprise des études de la filière,
+voire du domaine si les directives du domaine le précisent, durant une période
+de cinq ans dans les cas prévus aux lettres b et c de l’alinéa 1 du présent
+article. Dans le cas d’une sanction disciplinaire relevant d’une faute grave
+et/ou d’une décision de justice, l’interdiction de reprise des études peut être
+prolongée par le recteur de la HES-SO au-delà de la durée prévue ci-dessus.
+3
+Dans les cas prévus aux lettres d et e de l’alinéa 1 du présent article,
+l’étudiant peut présenter une demande de réadmission. Dans le cas d’un
+non-paiement de taxes ou de contributions financières aux frais d’études, la
+dette reste redevable en cas de nouvelle demande d’admission.
+
+417.101
+-7Une nouvelle admission à la HES-SO est exclue:
+a) après un second échec définitif dans la même filière;
+b) après un troisième échec définitif dans plusieurs filières.
+5
+Suite à une décision d’exmatriculation et en cas de reprise d’études, l’étudiant
+est astreint à se présenter à une procédure d’admission et d’immatriculation.
+4
+
 Art. 25
 Dispositions transitoires
 1
@@ -305,7 +438,7 @@ Afin d'assurer le passage du système de formation à l'autre sont arrêtés les
 principes suivants:
 a) échec à un module: l'équivalence des crédits affectés au module échoué est
 garantie; les modalités concernant la répétition du module, notamment les
-formes d'enseignement à mettre en œuvre, sont arrêtées par le directeur de
+formes d'enseignement à mettre en oeuvre, sont arrêtées par le directeur de
 la formation, sur proposition du responsable de la filière;
 b) pour les étudiants de la filière économie d'entreprise en emploi qui, non
 promus, répèteront leur quatrième année en 2007/2008: validation de 135
@@ -313,7 +446,8 @@ crédits.
 3
 Pour les étudiants qui ont commencé leur formation avant l'introduction des
 études bachelor, le règlement des études concernant les filières de la Haute
-école spécialisée Valais du 6 mars 2002 demeure valable jusqu'au terme normal de leur cursus académique.
+école spécialisée Valais du 6 mars 2002 demeure valable jusqu'au terme
+normal de leur cursus académique.
 Art. 26
 Entrée en vigueur
 1
@@ -321,6 +455,21 @@ Le présent règlement est publié au Bulletin officiel pour entrer en vigueur a
 18 septembre 2006.
 2
 Il abroge le règlement sur le même objet du 6 mars 2002 avec ses annexes.
-Ainsi adopté en Conseil d’Etat, à Sion, le 20 septembre 2006.
+Ainsi adopté en Conseil d'Etat, à Sion, le 20 septembre 2006.
 Le président du Conseil d'Etat: Thomas Burgener
 Le chancelier d'Etat: Henri v. Roten
+Intitulé et modifications
+1
+
+Powered by TCPDF (www.tcpdf.org)
+
+Modification du 5.10.2011
+
+Publication
+BO No 39/2006
+BO No 41/2011
+
+Entrée en
+vigueur
+18.09.2006
+19.09.2011
