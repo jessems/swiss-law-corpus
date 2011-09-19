@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.310.3"
 title: "Règlement du doctorat ès lettres ou en sciences humaines"
 lang: "fr"
-version: "2010-01-11"
-source: "https://www.lexfind.ch/tolv/63536/fr"
+version: "2011-09-20"
+source: "https://www.lexfind.ch/tolv/63538/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12114"
 format: "pdf"
 ---
@@ -17,9 +17,12 @@ mai
 Règlement
 du doctorat ès lettres ou en sciences humaines
 
+Etat au
+20 septembre 2011
+
 Le Conseil de faculté des lettres et sciences humaines,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l’Université (LU), du
-5 novembre 2002)1;
+5 novembre 20021);
 arrête:
 
 Objet
@@ -239,7 +242,7 @@ Le colloque, qui n’est pas ouvert au public, permet aux membres du jury de
 communiquer à la candidate ou au candidat leurs critiques et commentaires et
 de demander des modifications.
 Soutenance de
-Art. 13 1A l’issue du colloque de thèse, la directrice ou le directeur de thèse
+Art. 132) 1A l’issue du colloque de thèse, la directrice ou le directeur de thèse
 thèse, manuscrit et propose une date de soutenance, d’entente avec la candidate ou le candidat et
 présentation
 les autres membres du jury. Elle ou il transmet cette proposition au décanat.
@@ -271,7 +274,8 @@ membres de la Faculté titulaires du doctorat qui ont assisté à la séance, la
 présidente ou le président octroie l’imprimatur; le jury octroie, le cas échéant,
 la mention magna cum laude ou summa cum laude. La présidente ou le
 président précise le libellé du titre conféré sous article 1 du présent règlement.
-La candidate ou le candidat reçoit une attestation de soutenance.
+La candidate ou le candidat reçoit une attestation de soutenance et les
+rapports authentifiés.
 Exemplaires
 requis et
 publication
@@ -296,14 +300,19 @@ En cas de publication commerciale, l’auteure ou auteur remettra (en plus des
 exigences des directives de l’Université), deux exemplaires ou tirés à part
 gratuits, un pour la Faculté des lettres et sciences humaines et un pour la BPU
 de Neuchâtel.
-Doctorat en
-cotutelle
+
+2)
 
 4
 
-Art. 15 Les doctorats en cotutelle font l’objet d’une convention.
+Teneur selon A du 4 mai 2011 (FO 2011 N° 28) avec effet au 20 septembre 2011
 
 416.310.3
+Doctorat en
+cotutelle
+
+Art. 15 Les doctorats en cotutelle font l’objet d’une convention.
+
 Voie de recours
 
 Art. 16 Les décisions prises en application du présent règlement peuvent
@@ -318,7 +327,7 @@ rectorat.
 2
 
 Le présent règlement abroge le règlement du doctorat ès lettres ou en
-sciences humaines, du 20 mars 20072).
+sciences humaines, du 20 mars 20073).
 3
 
 Le présent règlement s’applique avec effet immédiat à toutes les doctorantes
@@ -331,7 +340,7 @@ de la législation neuchâteloise.
 
 Règlement ratifié par le rectorat le 11 janvier 2010
 
-2)
+3)
 
 FO 2008 N° 24
 
