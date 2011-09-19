@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.330"
 title: "Règlement d'études et d'examens de la faculté de droit"
 lang: "fr"
-version: "2008-09-15"
-source: "https://www.lexfind.ch/tolv/53748/fr"
+version: "2011-09-20"
+source: "https://www.lexfind.ch/tolv/53751/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10108"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d'études et d'examens de la faculté de droit
 
 Etat au
-15 septembre 2008
+20 septembre 2011
 
 Le Conseil de faculté,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l’Université (LU), du 5
@@ -74,7 +74,9 @@ RSN 416.182
 La forme masculine désigne aussi bien les personnes de sexe féminin que de
 sexe masculin.
 4)
-Teneur selon A du 1er juin 2006 (FO 2006 N° 64) avec effet au 1er octobre 2006
+er
+er
+Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006
 
 1
 
@@ -243,7 +245,11 @@ L'étudiant doit obtenir la note 4 au moins à chaque examen, sous peine
 d’échec.
 6)
 
-Teneur selon A du 1er juin 2006 (FO 2006 N° 64) avec effet au 1er octobre 2006
+er
+
+er
+
+Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006
 
 3
 
@@ -384,7 +390,8 @@ titulaire de l'enseignement concerné.
 
 Le mémoire est rédigé en principe en français. Toutefois, avec l'accord du
 professeur responsable, il peut l'être en anglais ou dans l'une des langues
-officielles suisses (allemand ou italien)8).
+officielles suisses (allemand ou italien). Le plan d’études peut prévoir la
+rédaction d’un ou plusieurs mémoires dans une langue déterminée8).
 3
 
 Le plan d'études fixe les objectifs et les exigences du mémoire.
@@ -403,11 +410,16 @@ L’étudiant doit obtenir la note 4 au moins au mémoire de master.
 
 Le décanat peut accorder une dispense, totale ou partielle, aux personnes qui
 ont présenté un travail analogue dans une autre faculté, en principe de droit.
-
 7)
+
 8)
 
-Teneur selon A du 1er juin 2006 (FO 2006 N° 64) avec effet au 1er octobre 2006
+er
+
+er
+
+Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006 et A du 24
+mars 2011 (FO 2011 N° 26) avec effet au 20 septembre 2011
 Le mémoire rédigé dans la partie "neuchâteloise" du Master commun bilingue institué par la
 Convention pour une collaboration en matière de mobilité et pour la création d'un Master
 commun bilingue avec la faculté de droit de l'Université de Lucerne doit cependant être
@@ -463,13 +475,10 @@ supplément au diplôme.
 
 CHAPITRE 4
 Doctorat en droit
-Conditions d'accès Art. 2310)
+Conditions d'accès Art. 2310) 1Les personnes candidates au doctorat doivent être immatriculées à
 au doctorat
-
-1
-
-Les personnes candidates au doctorat doivent être immatriculées à
 l'Université de Neuchâtel et avoir obtenu un Master en droit ou un titre jugé
+
 équivalent, avec une moyenne générale d'au moins 4,75 et une note de 5 au
 moins pour le mémoire du master.
 2
@@ -486,21 +495,30 @@ du corps professoral de la faculté, puis approuvé par le Conseil des
 désignation du jury
 professeurs.
 de thèse
-2
 
-Lors de l'approbation du sujet de la thèse, le Conseil des professeurs désigne
-le directeur de la thèse, parmi les membres du corps professoral, ainsi que
 9)
 
-Teneur selon A du 1er juin 2006 (FO 2006 N° 64) avec effet au 1er octobre 2006
-Teneur selon A du 1er juin 2006 (FO 2006 N° 64) avec effet au 1er octobre 2006
+er
+
+er
+
+Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006
+er
+er
+Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006
 11)
-Teneur selon A du 1er juin 2006 (FO 2006 N° 64) avec effet au 1er octobre 2006
+er
+er
+Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006
 10)
 
 6
 
 416.330
+2
+
+Lors de l'approbation du sujet de la thèse, le Conseil des professeurs désigne
+le directeur de la thèse, parmi les membres du corps professoral, ainsi que
 deux autres membres du corps professoral, dont l'un au moins est choisi en
 dehors de la faculté. Ensemble, ils forment le jury de la thèse.
 Directeur de la
@@ -573,17 +591,21 @@ pour cette prestation.
 
 Les crédits ECTS acquis sont comptabilisés dans le titre dont les prestations
 d'études correspondantes relèvent.
-3
-
-Au moment de s’inscrire dans une filière d’études, l’étudiant peut toutefois
-adresser au décanat une demande écrite de comptabilisation de crédits ECTS
 12)
 
-Abrogé par A du 1er juin 2006 (FO 2006 N° 64) avec effet au 1er octobre 2006
+er
+
+er
+
+Abrogé par A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006
 
 7
 
 416.330
+3
+
+Au moment de s’inscrire dans une filière d’études, l’étudiant peut toutefois
+adresser au décanat une demande écrite de comptabilisation de crédits ECTS
 déjà acquis mais non comptabilisés dans une filière d’études précédemment
 suivie.
 Equivalences en
@@ -622,7 +644,6 @@ Le décanat décide des équivalences à accorder pour des prestations
 d'études déjà effectuées auprès d'une institution d'enseignement supérieur
 suisse ou étrangère, en s'inspirant, dans la mesure du possible, des principes
 applicables en cas de mobilité.
-
 2
 
 La demande d’équivalence doit être faite au moment de l'inscription dans la
@@ -655,7 +676,6 @@ du séminaire concerné. Le plan d’études peut prévoir des exceptions.
 
 L'inscription à un enseignement vaut inscription à l’évaluation continue de cet
 enseignement.
-
 8
 
 416.330
@@ -708,15 +728,11 @@ caduque.
 Si, en revanche, le retrait n'est pas admis, l'inscription est valable et la
 personne concernée doit se présenter aux examens. A défaut, elle est réputée
 avoir échoué.
-Retrait en cours de Art. 37
+Retrait en cours de Art. 37 1Lorsque la personne candidate se retire après avoir déjà passé un ou
 session
-
-1
-
-Lorsque la personne candidate se retire après avoir déjà passé un ou
 plusieurs examens, les notes obtenues pour chaque examen passé sont
-maintenues, que le retrait soit admis ou non.
 
+maintenues, que le retrait soit admis ou non.
 2
 
 Lorsque le retrait n'est pas admis ou que la personne concernée ne se
@@ -739,7 +755,6 @@ Art. 38 1En cas de fraude à un examen, la personne candidate est réputée
 avoir échoué à tous les examens de la session auxquels elle s’est inscrite, y
 compris les examens auxquels elle s'est déjà présentée, quel que soit le
 résultat.
-
 9
 
 416.330
@@ -756,12 +771,17 @@ Section 3: Déroulement des examens, évaluation et communication des
 résultats
 Examens oraux
 
-Art. 39 1Les examens oraux sont publics et durent en principe quinze
+Art. 3914)
 minutes.
+
+1
+
+Les examens oraux sont publics et durent en principe quinze
+
 2
 
-L’examen se passe en français ou, si l’étudiant le demande, dans la langue
-dans laquelle l’enseignement a été dispensé (art. 6, al. 2).
+L’examen a lieu dans la langue dans laquelle l’enseignement a été dispensé.
+
 3
 
 Les examens se déroulent devant un jury de deux membres au moins, dont la
@@ -774,7 +794,7 @@ Les autres membres du jury sont désignés par le décanat.
 
 Examens écrits
 
-Art. 40
+Art. 4015)
 
 1
 
@@ -782,8 +802,8 @@ Les examens écrits durent en principe de deux à quatre heures.
 
 2
 
-L’examen se passe en français ou, si l’étudiant le demande, dans la langue
-dans laquelle l’enseignement a été dispensé (art. 6, al. 2).
+L’examen a lieu dans la langue dans laquelle l’enseignement a été dispensé
+ou, si l’étudiant le demande, en français.
 3
 
 Les examens se déroulent sous la surveillance d'un membre du corps
@@ -824,17 +844,22 @@ qui doivent se tenir à disposition.
 
 Avec l'accord du jury de l'examen concerné, le décanat peut corriger le
 résultat en faveur de l’étudiant.
+
+13)
+
+RSN 416.101
+Teneur selon A du 24 mars 2011 (FO 2011 N° 26) avec effet au 20 septembre 2011
+15)
+Teneur selon A du 24 mars 2011 (FO 2011 N° 26) avec effet au 20 septembre 2011
+14)
+
+10
+
+416.330
 4
 
 Les membres du corps professoral n'ont aucune compétence pour modifier de
 leur propre chef les notes décernées.
-13)
-
-10
-
-RSN 416.101
-
-416.330
 Communication
 des résultats,
 procès-verbal
@@ -854,7 +879,7 @@ Seul ce procès-verbal fait foi.
 Section 4: Mention, remise du titre et supplément au diplôme
 Mention
 
-Art. 4414) 1Tout titre de Bachelor en droit ou de Master en droit délivré porte la
+Art. 4416) 1Tout titre de Bachelor en droit ou de Master en droit délivré porte la
 mention "excellent (summa cum laude)" si la moyenne générale est d'au moins
 5,75, la mention "très bien (magna cum laude)" si la moyenne générale est
 d'au moins 5,5 et la mention "bien (cum laude)" si la moyenne générale est
@@ -898,17 +923,21 @@ Les procès-verbaux d'examens valent dans tous les cas décision.
 3
 
 Au surplus, sont applicables les règles de procédure de la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197915).
+et la juridiction administratives (LPJA), du 27 juin 197917).
 Voies de recours
 
 Art. 47 Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours au rectorat, conformément à l'article 80 de la loi sur
 l'Université, du 5 novembre 2002.
 
-14)
-15)
+16)
+17)
 
-Teneur selon A du 1er juin 2006 (FO 2006 N° 64) avec effet au 1er octobre 2006
+er
+
+er
+
+Teneur selon A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006
 RSN 152.130
 
 11
@@ -925,7 +954,7 @@ faite de l'article 49 qui entre en vigueur le 1er juin 2004.
 2
 
 Il remplace le règlement des examens de la faculté de droit et des sciences
-économiques, du 1er juillet 199916).
+économiques, du 1er juillet 199918).
 3
 
 Le règlement des examens, du 1er juillet 1999, reste applicable aux étudiants
@@ -942,7 +971,7 @@ Art. 49 1"N" représente l'année académique de l'entrée en vigueur du présen
 règlement, soit l'année universitaire 2004/2005.
 2
 
-Conformément à l'article 2 de l'arrêté I du rectorat, du 16 juin 200317),
+Conformément à l'article 2 de l'arrêté I du rectorat, du 16 juin 200319),
 concernant les mesures transitoires dues à l'introduction du système de
 Bologne (arrêté I), les étudiants ayant commencé leurs études à N-1 sont
 automatiquement soumis au présent règlement dès son entrée en vigueur,
@@ -978,8 +1007,8 @@ transition entre l'ancien et le nouveau régime. Cette commission peut rendre
 des décisions, susceptibles de recours au rectorat selon l'article 80 de la loi sur
 l'Université, du 5 novembre 2002.
 
-16)
-17)
+18)
+19)
 
 12
 
@@ -990,9 +1019,10 @@ RSN 416.182
 Dispositions
 transitoires de la
 modification du
-1er juin 2006
+er
+1 juin 2006
 
-Art. 5018) 1Les modifications introduites par la révision du présent règlement
+Art. 5020) 1Les modifications introduites par la révision du présent règlement
 en date du 1er juin 2006 s’appliquent dès leur entrée en vigueur à tous les
 étudiants. Les prestations d’études acquises sous l'empire du régime antérieur
 le restent sous le nouveau régime. Les alinéas 2 et 3 sont réservés.
@@ -1017,8 +1047,12 @@ l’ancien et le nouveau régime.
 Sanctionné par arrêté du chef du Département de l'instruction publique et des
 affaires culturelles, du 12 août 2004.
 
-18)
+20)
 
-Introduit par A du 1er juin 2006 (FO 2006 N° 64) avec effet au 1er octobre 2006
+er
+
+er
+
+Introduit par A du 1 juin 2006 (FO 2006 N° 64) avec effet au 1 octobre 2006
 
 13
