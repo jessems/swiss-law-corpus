@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.331.3"
 title: "Règlement d'études et d'examens de la maîtrise universitaire en journalisme (Master of Arts in Journalism)"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/63471/fr"
+version: "2011-09-20"
+source: "https://www.lexfind.ch/tolv/63472/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12097"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Règlement
 d'études et d'examens de la maîtrise universitaire
 en journalisme (Master of Arts in Journalism)
 
-Etat en
-septembre 2009
+Etat au
+20 septembre 2011
 
 Le Conseil de la faculté des sciences économiques,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l'Université (LU), du
@@ -53,7 +53,6 @@ remplissent les conditions d'immatriculation de l'UniNE et qui possèdent un
 Bachelor délivré par une université suisse ou un autre titre universitaire jugé
 équivalent. L’admission fait l’objet d’une directive qui en précise la procédure
 et les conditions. Cette directive est ratifiée par le rectorat.
-
 2bis
 
 Des conditions supplémentaires pour l’obtention du MAJ peuvent être fixées
@@ -101,7 +100,6 @@ Le nombre de candidats admis chaque année est déterminé par le rectorat
 sur proposition de la Faculté et consultation préalable par l’AJM des
 partenaires professionnels qui mettent à disposition les places de stages
 nécessaires.
-
 Validation des
 prestations
 d'études et calcul
@@ -114,7 +112,6 @@ d'évaluation prévus à l'article 10.
 
 Le nombre de crédits ECTS attribué à chaque prestation est déterminé dans
 le plan d’études adopté par la Faculté et ratifié par le rectorat.
-
 3
 
 Les crédits ECTS ne sont acquis qu'une fois remplies les conditions de
@@ -124,7 +121,6 @@ réussite définies par l'article 18.
 Les prestations d’études acquises et les crédits ECTS y relatifs ne peuvent
 être comptabilisés qu'une seule fois dans le cadre des différentes filières
 d'études.
-
 Conditions
 générales
 d'obtention du
@@ -142,9 +138,9 @@ Plan d'études et organisation
 Programme et
 durée d'études
 
-Art. 6 1Le MAJ comporte 120 crédits ECTS répartis entre des cours,
-séminaires et ateliers rédactionnels (75 ECTS), deux périodes de stages de
-huit semaines (30 ECTS) et un mémoire obligatoire (15 ECTS).
+Art. 65) 1Le MAJ comporte 120 crédits ECTS répartis entre des cours,
+séminaires et ateliers rédactionnels, deux périodes de stages de huit semaines
+et un mémoire obligatoire.
 2
 
 Il se déroule en principe sur quatre semestres. Lorsqu'il existe de justes
@@ -152,18 +148,19 @@ motifs, le doyen peut, sur demande motivée et sur préavis de la commission
 d'admission et des stages, autoriser des études à temps partiel. Les modalités
 sont réglées dans un contrat pédagogique entre le décanat et l’étudiant
 concerné.
-
 3
 
 Sauf cas de force majeure, la durée maximale des études, y compris pour les
 étudiants à temps partiel, est de 8 semestres.
 3)
 4)
+5)
 
 2
 
 Introduit selon A du 28 avril 2009 (FO 2009 N° 33)
 Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
+Teneur selon A du 24 mars 2011 (FO 2011 N° 28) avec effet au 20 septembre 2011
 
 416.331.3
 Plan d'études
@@ -194,12 +191,10 @@ crédits correspondants.
 
 Sous réserve d'accord contraire, le nombre de crédits obtenus dans le cadre
 de ce type de demande ne peut en aucun cas dépasser 30.
-
 3
 
 Le doyen, sur préavis de la commission d'admission et des stages, décide de
 l'équivalence en appliquant les directives de la CRUS.
-
 Equivalences en
 cas de mobilité
 
@@ -226,7 +221,6 @@ obtenus.
 
 Le nombre de crédits ECTS obtenus dans le cadre de programmes de
 mobilité ne peut pas dépasser 30.
-
 4
 
 Le décanat décide, sur préavis de la commission d'admission et des stages,
@@ -248,21 +242,18 @@ sont précisées dans le plan d'études.
 Les prestations faisant l’objet d’une évaluation notée reçoivent une note allant
 de 1 à 6, la note minimale de réussite étant 4, la meilleure note étant 6. Seule
 la fraction 0,5 est admise.
-
 3
 
 En cas de fraude à un examen, l'étudiant est réputé avoir échoué (note 0) à
 tous les examens de la session auxquels il est inscrit, y compris les examens
 auxquels il s’est déjà présenté, quel que soit leur résultat. Ces cas sont
 dénoncés au rectorat.
-
 4
 
 Le plagiat est considéré comme un cas de fraude. Des sanctions
 supplémentaires allant jusqu’à l’exclusion du candidat du programme peuvent
 être proposées par la faculté et décidées par le rectorat (cf. art. 12 du
-règlement général de l'Université (RGU), du 10 septembre 19975)).
-
+règlement général de l'Université (RGU), du 10 septembre 19976)).
 Sessions
 d'examens et
 inscription aux
@@ -315,7 +306,7 @@ du cas de justes motifs, accompagnée des justificatifs nécessaires.
 Le doyen décide dans les 3 jours, mais au plus tard la veille du premier
 examen de la personne concernée, si le retrait est admis ou non.
 
-5)
+6)
 
 4
 
@@ -331,7 +322,6 @@ caduque.
 Si, en revanche, le retrait n'est pas admis, l'inscription est valable et la
 personne concernée doit se présenter aux examens. A défaut, elle est réputée
 avoir échoué.
-
 Retrait en cours de Art. 15 1Lorsque la personne candidate se retire après avoir déjà passé un ou
 session
 plusieurs examens, les notes obtenues pour chaque examen passé sont
@@ -344,7 +334,6 @@ Lorsque le retrait n'est pas admis ou que la personne concernée ne se
 présente pas, sans juste motif, à un ou plusieurs examens, elle est réputée
 avoir échoué aux examens auxquels elle ne s'est pas présentée. Cela ne
 l'empêche pas de se présenter aux examens ultérieurs de la session.
-
 3
 
 Lorsque l'absence ou le retrait est admis, l'inscription est réputée caduque
@@ -359,14 +348,12 @@ minutes.
 
 L’examen se passe en français ou, si l’étudiant le demande, dans la langue
 dans laquelle l’enseignement a été dispensé.
-
 3
 
 Les examens se déroulent devant un jury de deux membres au moins, dont la
 personne titulaire de l’enseignement concerné; en cas d’empêchement de
 cette dernière, le doyen désigne un remplaçant et peut faire appel à un
 membre du corps professoral d’une autre université.
-
 4
 
 Les autres membres du jury sont désignés par le doyen.
@@ -383,7 +370,6 @@ Les examens écrits durent de deux à quatre heures.
 
 L’examen se passe en français ou, si l’étudiant le demande, dans la langue
 dans laquelle l’enseignement a été dispensé.
-
 3
 
 Les examens se déroulent sous la surveillance d'un membre du corps
@@ -394,11 +380,10 @@ L’examen est évalué par un jury de deux membres au moins, dont la
 personne titulaire de l’enseignement concerné; en cas d'empêchement de
 cette dernière, le doyen désigne un remplaçant et peut faire appel à un
 membre du corps professoral d'une autre université.
-
 Conditions de
 réussite
 
-Art. 186) 1Une épreuve est considérée comme réussie si le candidat obtient
+Art. 187) 1Une épreuve est considérée comme réussie si le candidat obtient
 une note égale ou supérieure à 4. Dans ce cas, la note et le nombre de crédits
 correspondant sont acquis.
 2
@@ -410,7 +395,7 @@ Abrogé
 Pour chaque épreuve dont les crédits ne sont pas acquis, le candidat a droit à
 une seconde et dernière tentative.
 
-6)
+7)
 
 Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
 
@@ -430,7 +415,6 @@ passé à nouveau.
 Le nombre total de crédits obtenus avec des examens dont le résultat est
 inférieur à 4 mais supérieur ou égal à 3 ne doit pas excéder 12 crédits ECTS
 pour l’ensemble du programme MAJ.
-
 Stages
 
 Art. 19 1Les étudiants doivent accomplir deux stages de huit semaines dans
@@ -440,7 +424,6 @@ fait l’objet d’un contrat entre les partenaires.
 
 La commission d'admission et des stages coordonne l’attribution des places
 de stages en entreprise aux étudiants.
-
 3
 
 Le plan d'études détermine le nombre de crédits ECTS à obtenir avant
@@ -451,7 +434,6 @@ d'échec.
 
 Les périodes de stages peuvent être acquises par équivalence si l'étudiant
 peut justifier d'une expérience professionnelle dans le domaine correspondant.
-
 Mémoire de
 recherche
 
@@ -483,17 +465,14 @@ limites pour les personnes qui se trouvent en situation éliminatoire.
 
 Le doyen convoque au besoin les membres du corps professoral concernés
 qui doivent se tenir à disposition.
-
 3
 
 Avec l'accord du jury de l'examen concerné, le doyen peut corriger le résultat
 en faveur de l’étudiant.
-
 4
 
 Les membres du corps professoral n'ont aucune compétence pour modifier de
 leur propre chef les notes décernées.
-
 Communication
 des résultats,
 procès-verbal
@@ -514,7 +493,6 @@ Chaque étudiant reçoit communication de ses résultats par voie électronique.
 Les décisions d'échec définitif sont communiquées sous forme de procèsverbal d'examens, au sens de l'article 26, alinéa 2. Sur demande de l'étudiant,
 les autres résultats peuvent aussi faire l'objet d'un procès-verbal d'examens au
 sens de l'article 26, alinéa 2.
-
 Mention
 
 Art. 23 Tout titre délivré de maîtrise universitaire en journalisme porte la
@@ -533,7 +511,7 @@ c) qui a obtenu, à une évaluation, une note inférieure à 3.
 
 Echec définitif
 
-Art. 257) Subit un échec définitif le candidat:
+Art. 258) Subit un échec définitif le candidat:
 a) Abrogée
 b) qui a échoué deux fois à un enseignement obligatoire selon le plan
 d'études;
@@ -557,16 +535,15 @@ Les procès-verbaux d’examens valent décision dans tous les cas.
 3
 
 Au surplus, sont applicables les règles de procédure de la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 19798).
-
+et la juridiction administratives (LPJA), du 27 juin 19799).
 Voies de recours
 
 Art. 27 Les décisions prises en application du présent règlement peuvent
 faire l’objet d’un recours auprès du rectorat conformément à l’article 80 de la loi
 sur l’Université (LU), du 5 novembre 2002.
 
-7)
 8)
+9)
 
 Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
 RSN 152.130
