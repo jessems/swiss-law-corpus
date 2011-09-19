@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "411.011"
 title: "Standeskommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/2379/de"
+version: "2011-09-20"
+source: "https://www.lexfind.ch/tolv/2382/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/809"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – August 2010
+Gesetzessammlung Appenzell I. Rh. – Juni 2012
 1
 
 411.011
@@ -54,13 +54,13 @@ Für die Turn- und Sportlehrkräfte mit Fachdiplom ETH, Universität oder Fachho
 
 Fachlehrkräfte, welche die nötige Qualifikation zum Unterrichten der entsprechenden Stufe vorweisen, erhalten das Gehalt der Stufe, in welcher sie unterrichten. Das
 
-1 Mit Revisionen vom 16. Mai 2006, 14. August 2006, 21. November 2006, 26. Mai 2008 und 17. März
-2009.
+1 Mit Revisionen vom 16. Mai 2006, 14. August 2006, 21. November 2006, 26. Mai 2008, 17. März
+2009 und 20. September 2011.
 2 Ingress abgeändert durch StKB vom 14. August 2006.
 
 Besoldung
 
-Gesetzessammlung Appenzell I. Rh. – August 2010
+Gesetzessammlung Appenzell I. Rh. – Juni 2012
 
 411.011
 
@@ -124,7 +124,7 @@ Dienstantritt im ersten Schulsemester wird das betreffende Schuljahr voll als Di
 1 Abgeändert (Abs. 2) durch StKB vom 17. März 2009 (Inkrafttreten: 1. Januar 2009).
 2 Abgeändert (Abs. 2) durch StKB vom 26. Mai 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – August 2011
+Gesetzessammlung Appenzell I. Rh. – Juni 2012
 3
 
 411.011
@@ -190,7 +190,7 @@ ihren Dienstjahren entsprechenden Lohn der unterrichteten Stufe inkl. 13. Monats
 Vergütungen bei
 Stellvertretungen
 
-Gesetzessammlung Appenzell I. Rh. – August 2010
+Gesetzessammlung Appenzell I. Rh. – Juni 2012
 
 411.011
 
@@ -259,7 +259,7 @@ Für die Entschädigung der Lehrerin bei Mutterschaft gelten Art. 16b ff. des Bu
 1 Abgeändert (Abs. 5) durch StKB vom 14. August 2006.
 2 Abgeändert und in zwei Absätze aufgeteilt durch StKB vom 14. August 2006.
 
-Gesetzessammlung Appenzell I. Rh. – August 2011
+Gesetzessammlung Appenzell I. Rh. – Juni 2012
 5
 
 411.011
@@ -329,7 +329,7 @@ Es besteht kein Anspruch auf bezahlten Urlaub, wenn einer der angeführten Grün
 
 Bezahlter Urlaub
 
-Gesetzessammlung Appenzell I. Rh. – August 2010
+Gesetzessammlung Appenzell I. Rh. – Juni 2012
 
 411.011
 
@@ -387,7 +387,7 @@ fünf Wochen ab dem 50. Altersjahr. Die Abgeltung der 5. Ferienwoche ab dem
 50. Altersjahr erfolgt mit Altersentlastung ab dem 57. Altersjahr in Form von
 zwei Wochenlektionen.
 
-Gesetzessammlung Appenzell I. Rh. – August 2011
+Gesetzessammlung Appenzell I. Rh. – Juni 2012
 7
 
 411.011
@@ -458,7 +458,7 @@ Administrative Aufgaben, Erstellen von Zeugnissen und Schulberichten etc.;
 Unterrichtsfreie
 Zeit
 
-Gesetzessammlung Appenzell I. Rh. – August 2010
+Gesetzessammlung Appenzell I. Rh. – Juni 2012
 
 411.011
 
@@ -519,7 +519,7 @@ vorgängigen Erlaubnis des Schulamtes. Der Kanton übernimmt keine Entschädigun
 
 1 Eingefügt durch StKB vom 16. Mai 2006.
 
-Gesetzessammlung Appenzell I. Rh. – August 2011
+Gesetzessammlung Appenzell I. Rh. – Juni 2012
 9
 
 411.011
@@ -550,56 +550,7 @@ Für die Ausrichtung von Rentenleistungen gilt der Standeskommissionsbeschluss
 D. Schlussbestimmungen
 
 Art. 293
-1
-
-Lehrkräfte, die bis zum Inkrafttreten dieses Beschlusses eine Familienzulage erhalten haben, aber gemäss Art. 4 Abs. 2 dieses Beschlusses hiezu nicht mehr berechtigt sind, erhalten noch während zwei Jahren die bisherige Familienzulage (Fr.
-2'907.--). Ab 1. August 2007 bis 31. Juli 2009 erhalten sie die Hälfte (Fr. 1'453.50).
-2
-
-Für Lehrkräfte, die vor Inkrafttreten dieses Beschlusses ein Dienstaltersgeschenk
-erhalten haben, wird der Art. 8 dieses Beschlusses wie folgt angewendet:
-- Dienstaltersgeschenk vor 1 Jahr
-20 % der Treueprämie
-- Dienstaltersgeschenk vor 2 Jahren
-40 % der Treueprämie
-- Dienstaltersgeschenk vor 3 Jahren
-60 % der Treueprämie
-- Dienstaltersgeschenk vor 4 Jahren
-80 % der Treueprämie
-3
-
-Lehrkräfte, die vor Auszahlung der nächsten Treueprämie nach bisherigem Recht
-einen Anspruch auf ein Dienstaltersgeschenk gehabt hätten, erhalten:
--
-
-20 % der Treueprämie, wenn der Anspruch auf das Dienstaltersgeschenk ein
-Jahr vor der nächsten Treueprämie entstanden wäre;
-40 % der Treueprämie, wenn der Anspruch auf das Dienstaltersgeschenk zwei
-Jahre vor der nächsten Treueprämie entstanden wäre;
-
-1 Abgeändert durch StKB vom 21. November 2006.
-2 Abgeändert (Abs. 2) durch StKB vom 14. August 2006.
-3 Abgeändert (Abs. 2) durch StKB vom 14. August 2006.
-
-Übergangsbestimmungen
-
-Gesetzessammlung Appenzell I. Rh. – August 2010
-
-411.011
-
-10
-
--
-
-60 % der Treueprämie, wenn der Anspruch auf das Dienstaltersgeschenk drei
-Jahre vor der nächsten Treueprämie entstanden wäre;
-80 % der Treueprämie, wenn der Anspruch auf das Dienstaltersgeschenk vier
-Jahre vor der nächsten Treueprämie entstanden wäre.
-Die anteilige Treueprämie wird in jenem Jahr ausbezahlt, in dem nach bisherigem
-Recht das Dienstaltersgeschenk zur Auszahlung gekommen wäre.
-Art. 301
-Inkrafttreten
-
+Art. 304
 1
 
 Dieser Beschluss tritt unter Vorbehalt von Abs. 2 dieses Artikels nach Annahme
@@ -608,15 +559,22 @@ durch die Standeskommission rückwirkend auf den 1. August 2005 in Kraft.
 
 Art 19 Abs. 2 und 3 dieses Beschlusses treten am 1. Januar 2006 in Kraft.
 
-1 Abs. 2 abgeändert und bisheriger Abs. 3 aufgehoben durch StKB vom 14. August 2006.
+1 Abgeändert durch StKB vom 21. November 2006.
+2 Abgeändert (Abs. 2) durch StKB vom 14. August 2006.
+3 Abgeändert (Abs. 2) durch StKB vom 14. August 2006. Aufgehoben durch StKB vom 20. September
+2011.
+4 Abs. 2 abgeändert und bisheriger Abs. 3 aufgehoben durch StKB vom 14. August 2006.
 
-Gesetzessammlung Appenzell I. Rh. – August 2011
+Übergangsbestimmungen
+Inkrafttreten
+
+Gesetzessammlung Appenzell I. Rh. – Juni 2012
 
 411.011
 
-11
+10
 
-Besoldung für Lehrkräfte für das Schuljahr 2011/2012
+Besoldung für Lehrkräfte für das Schuljahr 2012/2013
 Stufe
 
 Kindergarten
