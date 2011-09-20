@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131.6"
 title: "Règlement transitoire d'exécution de la loi fédérale concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT) en matière de formation scolaire spéciale"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/63329/fr"
+version: "2011-09-21"
+source: "https://www.lexfind.ch/tolv/63330/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12068"
 format: "pdf"
 ---
@@ -22,8 +22,7 @@ Confédération et les cantons (RPT) en matière de
 formation scolaire spéciale (REFOSCOS)
 
 Etat au
-er
-1 juillet 2011
+21 septembre 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’arrêté fédéral concernant la réforme de la péréquation financière et de la
@@ -182,9 +181,9 @@ collaboration avec le centre de psychomotricité et les psychomotriciens;
 e) la coordination des mesures et des prestations d’éducation précoce
 spécialisée avec le service éducatif itinérant;
 f) la coordination avec les services partenaires, notamment le service médicopsychologique pour enfants et adolescents (SMPea), le service des
-institutions pour adultes et mineurs (SIAM), le service des mineurs et
-tutelles (SMT), et le service de l’orientation scolaire et professionnelle
-(SOSP);
+institutions pour adultes et mineurs (SIAM), le service de protection de
+l'adulte et la jeunesse (SPAJ), et le service de l’orientation scolaire et
+professionnelle (SOSP);
 g) la conduite et la gestion de la structure spécialisée pour le soutien itinérant
 aux élèves sourds et malentendants;
 h) le lien fonctionnel avec le soutien itinérant pour les élèves malvoyants;
@@ -207,9 +206,12 @@ Il représente l’Etat dans les conseils de fondation qui lui sont attribués.
 
 7)
 
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1
+septembre 2011 (FO 2011 N° 38) avec effet au 21 septembre 2011
+
 er
 
-Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+juillet 2011 et A du 21
 
 3
 
