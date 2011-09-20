@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.101"
 title: "Règlement d'exécution de la loi sur l'aide financière aux établissements spécialisés pour enfants et adolescents du canton"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/61080/fr"
+version: "2011-09-21"
+source: "https://www.lexfind.ch/tolv/61086/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11553"
 format: "pdf"
 ---
@@ -16,12 +16,11 @@ mars
 
 Règlement
 d'exécution de la loi sur l'aide financière aux
-établissements spécialisés pour enfants et adolescents
-du canton
+établissements spécialisés pour enfants et adolescents du
+canton
 
 Etat au
-er
-1 juillet 2011
+21 septembre 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide financière aux établissements spécialisés pour enfants et
@@ -43,7 +42,7 @@ Article premier Seuls peuvent être subventionnés, en vertu de la loi, les
 établissements spécialisés pour enfants et adolescents, les services d'action
 éducative en milieu ouvert, les centres de traitement et d'information pour
 toxicomanes, du canton, qui:
-a) sont reconnus d'utilisé publique;
+a) sont reconnus d'utilité publique;
 b) ne poursuivent aucun but lucratif;
 c) ont une activité ne faisant manifestement pas double emploi avec celle
 d'une autre institution ou service;
@@ -290,9 +289,8 @@ toxicomanes.
 
 Les demandes d’admission de pensionnaires ou de jeunes dans les
 établissements spécialisés pour enfants et adolescents doivent être soumises
-à l'office des mineurs, lorsqu'elles n'émanent pas d'un autre service officiel de
-placement tel que l'autorité tutélaire ou le service médico-psychologique pour
-enfants et adolescents.
+à l'office de protection de l'enfant, lorsqu'elles n'émanent pas d'un autre
+service officiel de placement tel que l'autorité tutélaire ou le service médicopsychologique pour enfants et adolescents.
 
 TITRE IV
 Gestion
@@ -318,16 +316,16 @@ qui ne sont pas des cas ambulatoires, mentionnant expressément les
 noms, prénoms, date de naissance, commune de domicile légal, période de
 placement et nombre de journées passées par chacun d'eux dans
 l'institution;
-
 15)
+
+Teneur selon A du 15 août 2007 (FO 2007 N° 61) et A du 21 septembre 2011 (FO 2011 N°
+38) avec effet immédiat
 16)
-
-4
-
-Teneur selon A du 15 août 2007 (FO 2007 N° 61)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
 er
 et A du 22 juin 2011 avec effet rétroactif au 1 juillet 2011 (FO 2011 N° 27)
+
+4
 
 832.101
 d) pour les services d'action éducative en milieu ouvert, la liste des enfants et
