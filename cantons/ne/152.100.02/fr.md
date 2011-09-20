@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.02"
 title: "Règlement d'organisation du Département de la santé et des affaires sociales"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/64047/fr"
+version: "2011-09-21"
+source: "https://www.lexfind.ch/tolv/64049/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12243"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ d'organisation du Département de la santé et des affaires
 sociales
 
 Etat au
-er
-1 juillet 2011
+21 septembre 2011
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -158,9 +157,6 @@ jeunesse
 Art. 96) 1Le service de protection de l'adulte et de la jeunesse assure la
 protection des enfants, des adolescents et des adultes en difficulté et gère le
 dispositif cantonal de l’accueil extrafamilial des enfants.
-2
-
-Il comprend:
 
 4)
 5)
@@ -174,12 +170,17 @@ Teneur selon A du 19 janvier 2011 (FO 2011 N° 3) avec effet au 1 janvier 2011
 er
 Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 er
-Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011 et A du 21
+septembre 2011 (FO 2011 N° 38) avec effet immédiat
 
 152.100.02
-a) l'office des mineurs de La Chaux-de-Fonds;
-b) l’office des mineurs de Neuchâtel;
-c) l'office des tutelles;
+2
+
+Il comprend:
+
+a) l'office de protection de l'enfant de La Chaux-de-Fonds;
+b) l’office de protection de l'enfant de Neuchâtel;
+c) l'office de protection de l'adulte;
 d) l'office de l'accueil extrafamilial.
 3
 
