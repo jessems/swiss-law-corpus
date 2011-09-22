@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2011-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20110906/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20110906-it-pdf-a.pdf"
+version: "2011-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20110923/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20110923-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordinanza
 che istituisce provvedimenti nei confronti della Libia
-del 30 marzo 2011 (Stato 6 settembre 2011)
+del 30 marzo 2011 (Stato 23 settembre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -481,18 +481,21 @@ degli articoli di cui al presente elenco.
 
 Provvedimenti nei confronti della Libia
 
-Allegato 2
+Allegato 27
 (art. 2 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni alle quali si applicano i
 provvedimenti di cui all’articolo 2
 A. Persone fisiche
+
+7
+
 Nome (ed eventuali
 pseudonimi)
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
-di passaporto/carta d’identità, …)
+di passaporto/carta d’identità)
 
 Funzione o motivi
 
@@ -565,16 +568,9 @@ Umar
 JABIR, Abu Bakr
 Yunis
 
-9.
-
-MATUQ, Matuq
-Mohammed
-
 Anno di nascita: 1952
 Luogo di nascita: Jalo,
 Libia
-Anno di nascita: 1956
-Luogo di nascita: Khoms
 
 Figlio di Muammar GHEDDAFI.
 Associazione stretta con il regime.
@@ -583,7 +579,7 @@ Figlio di Muammar GHEDDAFI.
 Associazione stretta con il regime.
 Comando di unità militari coinvolte
 nella repressione delle manifestazioni.
-Leader della Rivoluzione, comandante supremo delle Forze Armate.
+Leader della Rivoluzione, comandante supremo delle forze armate.
 Responsabile di aver ordinato la
 repressione delle manifestazioni,
 violazioni dei diritti umani.
@@ -597,35 +593,59 @@ Dichiarazioni pubbliche incendiarie
 che incitano alla violenza contro i
 dimostranti.
 Direttore dell’Organizzazione per
-la sicurezza esterna. Capo
-dell’agenzia di intelligence esterna.
+la sicurezza esterna. Fedele al
+regime. Capo dell’agenzia di
+intelligence esterna.
 Maggiore generale
 Ministro della difesa. Responsabile
 di tutte le azioni delle forze armate.
+
+Nuovo testo giusta il n. I dell'O del DFE del 21 set. 2011, in vigore dal 23 set. 2011
+(RU 2011 4473).
+
+9
+
+946.231.149.82
+
+9.
+
+Commercio con l’estero
+
+Nome (ed eventuali
+pseudonimi)
+
+Informazioni sull’identità
+(data e luogo di nascita, numero
+di passaporto/carta d’identità)
+
+Funzione o motivi
+
+MATUQ, Matuq
+Mohammed
+
+Anno di nascita: 1956
+Luogo di nascita: Khoms
+
 Segretario per i servizi di approvvigionamento. Membro di alto
 livello del regime. Coinvolgimento
 nei comitati rivoluzionari. Già in
 passato è stato coinvolto nella
 repressione del dissenso e delle
 violenze.
-
-9
-
-946.231.149.82
-
-Nome (ed eventuali
-pseudonimi)
-
-Commercio con l’estero
-
-Informazioni sull’identità
-(data e luogo di nascita, numero
-di passaporto/carta d’identità, …)
-
-Funzione o motivi
+Presidente della Società generale
+libica delle Poste e Telecomunicazioni.
+Figlio di Muammar GHEDDAFI.
+Associazione stretta con il regime.
+Comandante delle forze speciali.
+Figlio di Muammar GHEDDAFI.
+Associazione stretta con il regime.
+Comando di unità militari coinvolte
+nella repressione delle manifestazioni.
+Figlio di Muammar GHEDDAFI.
+Associazione stretta con il regime.
 
 10. GHEDDAFI,
-Mo-hammed
+Mohammed
 Muammar
 
 Anno di nascita: 1970
@@ -647,18 +667,6 @@ Luogo di nascita: Tripoli,
 Libia
 Anno di nascita: 1949
 Luogo di nascita: Sudan
-
-Presidente della Società generale
-libica delle Poste e Telecomunicazioni.
-Figlio di Muammar GHEDDAFI.
-Associazione stretta con il regime.
-Comandante delle forze speciali.
-Figlio di Muammar GHEDDAFI.
-Associazione stretta con il regime.
-Comando di unità militari coinvolte
-nella repressione delle manifestazioni.
-Figlio di Muammar GHEDDAFI.
-Associazione stretta con il regime.
 
 13. AL-SENUSSI,
 Abdullah
@@ -682,8 +690,6 @@ Nome
 
 2.
 
-3.
-
 10
 
 Central Bank of
@@ -698,9 +704,6 @@ Foreign Investment
 Company
 (LAFICO)) (Autorità libica per gli
 investimenti)
-Libyan Foreign
-Bank (Banca estera
-libica)
 
 Informazioni identificative
 
@@ -720,20 +723,17 @@ GHEDDAFI e dalla sua famiglia e
 potenziale fonte di finanziamento
 del suo regime.
 
-Controllata da Muammar
-GHEDDAFI e dalla sua famiglia e
-potenziale fonte di finanziamento
-del suo regime.
-
 946.231.149.82
 
 Provvedimenti nei confronti della Libia
 
 Nome
 
-Informazioni identificative
+3.
 
-Motivi
+Libyan Foreign
+Bank (Banca estera
+libica)
 
 4.
 
@@ -741,20 +741,13 @@ Portafoglio di
 investimenti Libia
 Africa
 
+Informazioni identificative
+
 Via Jamahiriya, Edificio
 del LAP, Casella postale
 91330, Tripoli, Libia
 
-5.
-
-Libyan National Oil
-Corporation
-(Società petrolifera
-nazionale della
-Libia)
-
-Via Bashir Saadwi,
-Tripoli, Tarabulus, Libia
+Motivi
 
 Controllata da Muammar
 GHEDDAFI e dalla sua famiglia e
@@ -771,7 +764,7 @@ del suo regime.
 
 Commercio con l’estero
 
-Allegato 37
+Allegato 38
 (art. 2 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni alle quali
@@ -805,7 +798,7 @@ ASHKAL, Omar
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
-di passaporto/carta d’identità, …)
+di passaporto/carta d’identità)
 
 Anno di nascita: 1952
 Luogo di nascita: Tripoli,
@@ -832,7 +825,16 @@ Anno di nascita: 1946
 Luogo di nascita: Houn,
 Libia
 
-7
+8.
+
+QADHAF
+AL-DAM, Ahmed
+Mohammed
+
+Anno di nascita: 1952
+Luogo di nascita: Egitto
+
+8
 
 12
 
@@ -841,7 +843,7 @@ Funzione o motivi
 Colonnello
 N. 3 nella linea di comando delle
 forze armate. Ruolo significativo
-nell’Intelligence militare.
+nell’intelligence militare.
 Capo dell’antiterrorismo, Organizzazione per la sicurezza esterna.
 Membro di spicco del Comitato
 rivoluzionario. Stretto collaboratore di Muammar GHEDDAFI.
@@ -849,7 +851,7 @@ Vicecapo dell’Organizzazione per
 la sicurezza esterna. Membro di
 spicco del regime. Cognato di
 Muammar GHEDDAFI.
-Vicedirettore, Intelligence militare.
+Vicedirettore, intelligence militare.
 Membro di alto livello del regime.
 Capo del movimento dei comitati
 rivoluzionari. I comitati rivoluzionari sono coinvolti nelle violenze
@@ -861,42 +863,6 @@ Capo della sicurezza personale di
 Muammar GHEDDAFI. Responsabile della sicurezza del regime.
 Già in passato ha diretto azioni
 violente contro dissidenti.
-
-Nuovo testo giusta il n. I dell'O del DFE del 5 set. 2011, in vigore dal 6 set. 2011
-(RU 2011 4119).
-
-946.231.149.82
-
-Provvedimenti nei confronti della Libia
-
-Nome (ed eventuali
-pseudonimi)
-
-Informazioni sull’identità
-(data e luogo di nascita, numero
-di passaporto/carta d’identità, …)
-
-Funzione o motivi
-
-8.
-
-QADHAF
-AL-DAM, Ahmed
-Mohammed
-
-Anno di nascita: 1952
-Luogo di nascita: Egitto
-
-9.
-
-QADHAF
-AL-DAM, Sayyid
-Mohammed
-
-Anno di nascita: 1948
-Luogo di nascita: Sirte,
-Libia
-
 Cugino di Muammar GHEDDAFI.
 Si ritiene che dal 1995 sia al
 comando di un battaglione d’élite
@@ -905,19 +871,22 @@ sicurezza personale di Gheddafi e
 che svolga un ruolo chiave
 nell’Organizzazione per la sicurezza esterna. È stato coinvolto nella
 pianificazione delle operazioni
-contro i dissidenti libici all’estero e
-ha partecipato direttamente ad
-attività terroristiche.
-Cugino di Muammar GHEDDAFI.
-Negli anni ’80, Sayyid è stato
-coinvolto in una campagna di
-uccisioni di dissidenti e ritenuto
-responsabile di diverse morti in
-Europa. È inoltre sospettato di
-essere stato coinvolto
-nell’approvvigionamento di armi.
-Moglie di Muammar GHEDDAFI.
-Associazione stretta con il regime.
+
+Nuovo testo giusta il n. I dell'O del DFE del 21 set. 2011, in vigore dal 23 set. 2011
+(RU 2011 4473).
+
+946.231.149.82
+
+Provvedimenti nei confronti della Libia
+
+Nome (ed eventuali
+pseudonimi)
+
+9.
+
+QADHAF
+AL-DAM, Sayyid
+Mohammed
 
 10. AL-BARASSI,
 Safia Farkash
@@ -926,6 +895,14 @@ Safia Farkash
 13. FARKASH,
 Mohammed
 Boucharaya
+
+Informazioni sull’identità
+(data e luogo di nascita, numero
+di passaporto/carta d’identità)
+
+Anno di nascita: 1948
+Luogo di nascita: Sirte,
+Libia
 
 Anno di nascita: 1952
 Luogo di nascita: Al
@@ -951,6 +928,34 @@ Abdelhaziz
 
 Anno di nascita: 1935
 
+18. HOUEJ, Mohamad
+Ali
+
+Anno di nascita: 1949
+Luogo di nascita:
+Al-Azizia
+(vicino a Tripoli)
+
+19. AL-GAOUD,
+Abdelmajid
+
+Anno di nascita: 1943
+
+Funzione o motivi
+
+contro i dissidenti libici all’estero e
+ha partecipato direttamente ad
+attività terroristiche.
+Cugino di Muammar GHEDDAFI.
+Negli anni ’80, Sayyid è stato
+coinvolto in una campagna di
+uccisioni di dissidenti e ritenuto
+responsabile di diverse morti in
+Europa. È inoltre sospettato di
+essere stato coinvolto
+nell’approvvigionamento di armi.
+Moglie di Muammar GHEDDAFI.
+Associazione stretta con il regime.
 Capo del gabinetto del Leader.
 Associazione stretta con il regime.
 Generale. Direttore dell’Ufficio per
@@ -974,6 +979,15 @@ Ministro della programmazione e
 delle finanze del governo del
 colonnello GHEDDAFI; coinvolto
 nella repressione dei manifestanti.
+Ministro dell’industria,
+dell’economia e del commercio del
+governo del colonnello
+GHEDDAFI; coinvolto nella
+repressione dei manifestanti.
+Ministro dell’agricoltura e delle
+risorse animali e marittime del
+governo del colonnello
+GHEDDAFI.
 
 13
 
@@ -986,45 +1000,7 @@ Commercio con l’estero
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
-di passaporto/carta d’identità, …)
-
-Funzione o motivi
-
-18. HOUEJ, Mohamad
-Ali
-
-Anno di nascita: 1949
-Luogo di nascita:
-Al-Azizia
-(vicino a Tripoli)
-
-19. AL-GAOUD,
-Abdelmajid
-
-Anno di nascita: 1943
-
-Ministro dell’industria,
-dell’economia e del commercio del
-governo del colonnello
-GHEDDAFI; coinvolto nella
-repressione dei manifestanti.
-Ministro dell’agricoltura e delle
-risorse animali e marittime del
-governo del colonnello
-GHEDDAFI.
-Ministro degli affari sociali del
-governo del colonnello
-GHEDDAFI; coinvolto nella
-repressione dei manifestanti.
-Ministro dell’istruzione,
-dell’insegnamento superiore e della
-ricerca del governo del colonnello
-GHEDDAFI; coinvolto nella
-repressione dei manifestanti.
-Ministro dei trasporti del governo
-del colonnello GHEDDAFI;
-coinvolto nella repressione dei
-manifestanti.
+di passaporto/carta d’identità)
 
 20. AL-CHARIF,
 Ibrahim Zarroug
@@ -1060,10 +1036,25 @@ Husain
 
 14
 
+Funzione o motivi
+
+Ministro degli affari sociali del
+governo del colonnello
+GHEDDAFI; coinvolto nella
+repressione dei manifestanti.
+Ministro dell’istruzione,
+dell’insegnamento superiore e della
+ricerca del governo del colonnello
+GHEDDAFI; coinvolto nella
+repressione dei manifestanti.
+Ministro dei trasporti del governo
+del colonnello GHEDDAFI;
+coinvolto nella repressione dei
+manifestanti.
 Stretto collaboratore del colonnello
 GHEDDAFI, ruolo di primo piano
 nei servizi di sicurezza ed ex
-direttore della Radio-Televisione;
+direttore della radio-televisione;
 coinvolto nella repressione dei
 manifestanti.
 Ambasciatore libico in Ciad. Ha
@@ -1077,7 +1068,7 @@ nel reclutamento di mercenari.
 Colonello
 Quarto nella catena di comando
 della Guardia rivoluzionaria.
-Membro chiave del regime di
+Membro di spicco del regime di
 Gheddafi.
 
 946.231.149.82
@@ -1087,49 +1078,63 @@ Provvedimenti nei confronti della Libia
 B. Imprese e organizzazioni
 Nome
 
+Informazioni identificative
+
+Motivi
+
 1.
+
+Libyan Housing
+and Infrastructure
+Board (HIB)
+
+Controllata da Muammar
+GHEDDAFI e dalla sua famiglia e
+potenziale fonte di finanziamento
+del suo regime.
 
 3.
 
+Libyan Arab
+African Investment
+Company –
+LAAICO
+
 4.
+
+Gaddafi International Charity and
+Development
+Foundation
 
 5.
 
-Informazioni identificative
+Fondazione
+Waatassimou
 
-Libyan Housing and Tajora, Tripoli, Libia, Atto
-Infrastructure Board legislativo n.: 60/2006
-(HIB)
+Tajora, Tripoli, Libia, Atto
+legislativo n.: 60/2006
 del Comitato popolare
 generale libico,
 Tel.: (+218) 21 369 1840
 Fax: (+218) 21 369 6447
 http://www.hib.org.ly
-Libyan Arab
 Sito web:
-African Investment http://www.laaico.com
-Company –
+http://www.laaico.com
 Società creata nel 1981
-LAAICO
 76351 Janzour, Libia
 81370 Tripoli, Libia
 Tel.: (+218) 21 4890146 –
 4890586 – 4892613
 Fax: (+218) 21 4893800 –
 4891867
-E-mail: info@laaico.com
-Gaddafi Internatio- Recapito dell’ammininal Charity and
-strazione: Hay Alandalus –
-Development
+e-mail: info@laaico.com
+Recapito dell’amministrazione: Hay Alandalus –
 Jian St., Tripoli, PoBox:
-Foundation
 1101, Libia
 Tel.: (+218) 214778301
 Fax: (+218) 214778766
-E-mail: info@gicdf.org
-Fondazione
+e-mail: info@gicdf.org
 Sede a Tripoli.
-Waatassimou
 
 6.
 
@@ -1150,14 +1155,7 @@ Tel.: (+218) 21 444 59 26;
 (+21) 444 59 00;
 Fax: (+218) 21 340 21 07
 http://www.ljbc.net;
-E-mail: info@ljbc.net
-
-Motivi
-
-Controllata da Muammar
-GHEDDAFI e dalla sua famiglia e
-potenziale fonte di finanziamento
-del suo regime.
+e-mail: info@ljbc.net
 
 Sotto il controllo del regime di
 Muammar GHEDDAFI e fonte
@@ -1183,48 +1181,25 @@ manifestanti.
 
 946.231.149.82
 
-Nome
-
-16. Libyan Agricultural
-Bank (alias Agricultural Bank; alias Al
-Masraf Al Zirae
-Agricultural Bank;
-alias Al Masraf Al
-Zirae)
-
-18. Al-Inma Holding
-Co. for Services
-Investments
-19. Al-Inma Holding
-Co. For Industrial
-Investments
-20. Al-Inma Holding
-Company for
-Tourism Investment
-
-21. Libyan Holding
-Company for
-Development and
-Investment
-22. Al-Inma Holding
-Co. for Construction and Real Estate
-Developments
-24. LAP Green
-Networks (alias
-LAP Green Holding
-Company)
-29. Zuietina Oil
-Company (alias
-ZOC; alias
-Zueitina)
-
-16
-
 Commercio con l’estero
+
+Nome
 
 Informazioni identificative
 
 Motivi
+
+16.
+
+Libyan Agricultural
+Bank (altrimenti
+detta Agricultural
+Bank; altrimenti
+detta Al Masraf Al
+Zirae Agricultural
+Bank; altrimenti
+detta Al Masraf Al
+Zirae)
 
 El Ghayran Area, Ganzor
 El Sharqya, P.O. Box
@@ -1232,7 +1207,7 @@ El Sharqya, P.O. Box
 Al Jumhouria Street,
 East Junzour, Al Gheran,
 Tripoli, Libia
-E-mail:
+e-mail:
 agbank@agribankly.org;
 SWIFT/BIC AGRULYLT
 (Libia)
@@ -1254,6 +1229,42 @@ Fax: (+218) 213333545
 Succursale libica della Central
 Bank of Libya.
 
+18.
+
+Al-Inma Holding
+Co. for Services
+Investments
+Al-Inma Holding
+Co. For Industrial
+Investments
+Al-Inma Holding
+Company for
+Tourism
+Investment
+
+19.
+20.
+
+21.
+
+22.
+
+24.
+
+16
+
+Libyan Holding
+Company for
+Development and
+Investment
+Al-Inma Holding
+Co. for Construction and Real Estate
+Developments
+LAP Green
+Networks (altrimenti detta LAP
+Green Holding
+Company)
+
 Succursale libica dell’Economic &
 Social Development Fund.
 Succursale libica dell’Economic &
@@ -1273,13 +1284,6 @@ Succursale libica dell’Economic &
 Social Development Fund.
 Succursale libica della Libyan
 Africa Investment Portfolio.
-Zueitina Oil Building, Sidi
-Issa Street, Al Dahra Area,
-P.O. Box 2134, Tripoli,
-Libia
-
-Joint Venture tra l’Occidental e
-la National Oil Corporation.
 
 946.231.149.82
 
@@ -1287,36 +1291,48 @@ Provvedimenti nei confronti della Libia
 
 Nome
 
-33. Sabtina Ltd
-
-34. Dalia Advisory
-Limited (LIA sub)
-
-35. Ashton Global
-Investments
-Limited
-
-36. Capitana Seas
-Limited
-
-37. Kinloss Property
-Limited
-
-38. Baroque
-Investments
-Limited
-
-42. Afriqiyah Airways
-
-49. Organisation for
-
-Development of
-Administrative
-Centres (ODAC)
-
 Informazioni identificative
 
 Motivi
+
+33.
+
+Sabtina Ltd
+
+Succursale, registrata nel Regno
+Unito, della Libyan Investment
+Authority.
+
+34.
+
+Dalia Advisory
+Limited (LIA sub)
+
+35.
+
+Ashton Global
+Investments Limited
+
+36.
+
+Capitana Seas
+Limited
+
+37.
+
+Kinloss Property
+Limited
+
+38.
+
+Baroque Investments Limited
+
+49.
+
+Organisation for
+Development of
+Administrative
+Centres (ODAC)
 
 530-532 Elder Gate, Elder
 House, Milton Keynes,
@@ -1349,17 +1365,6 @@ House, Victoria Road,
 Douglas, Isola di Man
 Per informazioni:
 Reg. n. 59058C (IOM)
-Afriqiyah Airways
-1° piano, Edificio Waha,
-Via Omar Almokhtar, 273,
-C.P. 83428, Tripoli, Libia
-E-mail:
-afriqiyah@afriqiyah.aero
-
-Succursale, registrata nel Regno
-Unito, della Libyan Investment
-Authority.
-
 www.odac-libya.com
 
 Succursale, registrata nel Regno
@@ -1381,16 +1386,12 @@ Succursale, registrata nell’Isola di
 Man, della Libyan Investment
 Authority.
 
-Succursale libica della/di proprietà
-della Libyan African Investment
-Portfolio (Portafoglio di investimenti Libia Africa).
-
 Organizzazione che agisce per
 conto o sotto la direzione del
-regime di Gheddafi e fonte
-potenziale di finanziamenti per il
-regime. L’ODAC ha facilitato
-migliaia di progetti per infrastrutture finanziate dal governo.
+regime di Gheddafi e fonte potenziale di finanziamenti per il regime.
+L’ODAC ha facilitato migliaia di
+progetti per infrastrutture finanziate
+dal governo.
 
 17
 
@@ -1641,7 +1642,7 @@ nel reclutamento di mercenari.
 
 Commercio con l’estero
 
-Allegato 58
+Allegato 59
 (art. 4)
 
 Persone fisiche interessate dai provvedimenti di cui all’articolo 4
@@ -1712,7 +1713,7 @@ Luogo di nascita: Traghen
 Anno di nascita: 1946
 Luogo di nascita: Genzur
 
-8
+9
 
 20
 
