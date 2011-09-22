@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2011-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20110906/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20110906-de-pdf-a.pdf"
+version: "2011-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20110923/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20110923-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.149.82
 
-vom 30. März 2011 (Stand am 6. September 2011)
+vom 30. März 2011 (Stand am 23. September 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -476,7 +476,7 @@ in dieser Liste aufgeführten Güter.
 
 Massnahmen gegenüber Libyen
 
-Anhang 2
+Anhang 27
 (Art. 2 Abs. 1)
 
 Natürliche Personen, Unternehmen und
@@ -491,6 +491,8 @@ Name
 2.
 
 3.
+
+7
 
 Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
 
@@ -581,6 +583,9 @@ Generalmajor
 Verteidigungsminister. Gesamtverantwortung für das Vorgehen der
 Streitkräfte.
 
+Fassung gemäss Ziff. I der V des EVD vom 21. Sept. 2011, in Kraft seit 23. Sept. 2011
+(AS 2011 4473).
+
 9
 
 946.231.149.82
@@ -669,7 +674,8 @@ Authority (LIA,
 alias Libyan Arab
 Foreign Investment
 Company
-(LAFICO)) (Libysche Investitionsbehörde)
+(LAFICO))
+(Libysche Investitionsbehörde)
 
 der Identifizierung dienende
 Angaben
@@ -694,9 +700,6 @@ Massnahmen gegenüber Libyen
 
 Name
 
-der Identifizierung dienende
-Angaben
-
 3.
 
 Libyan Foreign
@@ -708,25 +711,15 @@ Auslandsbank)
 Libyan Africa
 Investment Portfolio
 
+der Identifizierung dienende
+Angaben
+
 Jamahiriya Strasse, LAP
 Gebäude, Postfach 91330,
 Tripolis, Libyen
 
-5.
-
-Libyan National Oil
-Corporation (Nationale Ölgesellschaft
-Libyens)
-
-Bashir Saadwi Strasse,
-Tripolis, Tarabulus,
-Libyen
-
 Gründe
 
-Wird von Moammar GADDAFI
-und seiner Familie kontrolliert und
-ist eine potenzielle Finanzierungsquelle für sein Regime.
 Wird von Moammar GADDAFI
 und seiner Familie kontrolliert und
 ist eine potenzielle Finanzierungsquelle für sein Regime.
@@ -740,7 +733,7 @@ ist eine potenzielle Finanzierungsquelle für sein Regime.
 
 Aussenhandel
 
-Anhang 37
+Anhang 38
 (Art. 2 Abs. 1)
 
 Natürliche Personen, Unternehmen und
@@ -802,26 +795,23 @@ Geburtsort: Sirte, Libyen
 Chef, Bewegung der Revolutionskomitees. Die Revolutionskomitees
 sind an Gewalt gegen Demonstranten beteiligt.
 Geburtsdatum: 1. Juli 1950 Chef des Verbindungsbüros der
-Revolutionskomitees. Die
-Reisepass-Nr.: B010574
-Revolutionskomitees sind an
-Gewalt gegen Demonstranten
-beteiligt.
+Revolutionskomitees. Die RevoluReisepass-Nr.: B010574
+tionskomitees sind an Gewalt
+gegen Demonstranten beteiligt.
 Geburtsjahr: 1946
 Chef der persönlichen SicherheitsGeburtsort: Houn, Libyen garde von Moammar GADDAFI.
 Verantwortlich für die Sicherheit
-des Regimes. Bereits in der
-Vergangenheit verantwortlich für
+des Regimes. Bereits in der Vergangenheit verantwortlich für
 Gewalt gegen Dissidenten.
 
-7
+8
 
 12
 
 Funktion bzw. Gründe
 
-Fassung gemäss Ziff. I der V des EVD vom 5. Sept. 2011, in Kraft seit 6. Sept. 2011
-(AS 2011 4119).
+Fassung gemäss Ziff. I der V des EVD vom 21. Sept. 2011, in Kraft seit 23. Sept. 2011
+(AS 2011 4473).
 
 946.231.149.82
 
@@ -1038,9 +1028,9 @@ Allgemeinen Volkskomitees
 Tel.: +218 21 369 1840,
 Fax: +218 21 369 6447
 http://www.hib.org.ly
-Libyan Arab
-Website:
-African Investment http://www.laaico.com
+Libyan Arab AfriWebsite:
+can Investment
+http://www.laaico.com
 Company
 Unternehmen 1981
 (LAAICO)
@@ -1145,9 +1135,7 @@ Investment
 22. Al-Inma Holding
 Co. for Construction and Real Estate
 Developments
-24. LAP Green
-Networks (auch
-bekannt als LAP
+24. LAP Green Networks (auch bekannt als LAP
 Green Holding
 Company)
 
@@ -1219,10 +1207,6 @@ Massnahmen gegenüber Libyen
 
 Name
 
-29. Zuietina Oil Company (auch bekannt
-als ZOC; auch
-bekannt als.
-Zueitina)
 33. Sabtina Ltd
 
 34. Dalia Advisory
@@ -1239,20 +1223,15 @@ Limited
 
 38. Baroque Investments Limited
 
-42. Afriqiyah Airways
+49. Organisation for
+Development of
+Administrative
+Centres (ODAC)
 
 der Identifizierung dienende
 Angaben
 
 Gründe
-
-Zueitina Oil Building, Sidi
-Issa Street, Al Dahra Area,
-P.O. Box 2134, Tripolis,
-Libyen
-
-Joint Venture zwischen Occidental
-und der National Oil Corporation
 
 530-532 Elder Gate, Elder
 House, Milton Keynes,
@@ -1285,15 +1264,7 @@ Ltd, First Floor, Millennium House, Victoria Road,
 Douglas, Isle of Man
 Weitere Informationen:
 Reg. Nr. 59058C (IOM)
-Afriqiyah Airways,
-1. Stock,
-Waha Building,
-273, Omar Almokhtar
-Street
-Postfach 83428
-Tripolis, Libyen
-E-Mail:
-afriqiyah@afriqiyah.aero
+www.odac-libya.com
 
 Tochtergesellschaft der Libyan
 Investment Authority in Grossbritannien
@@ -1316,42 +1287,15 @@ Tochtergesellschaft der Libyan
 Investment Authority auf der Isle
 of Man
 
-Libysche Tochtergesellschaft
-von/in Besitz von Libyan Africa
-Investment Portfolio
+Handelt im Namen oder auf Weisung des Gaddafi-Regimes und ist
+eine potenzielle Finanzierungsquelle des Regimes. Hat Tausende von
+Infrastrukturprojekten der Regierung in die Wege geleitet.
 
 17
 
 946.231.149.82
 
-Name
-
-49. Organisation for
-
-Development of
-Administrative
-Centres (ODAC)
-
-18
-
 Aussenhandel
-
-der Identifizierung dienende
-Angaben
-
-Gründe
-
-www.odac-libya.com
-
-Handelt im Namen oder auf
-Weisung des Gaddafi-Regimes
-und ist eine potenzielle Finanzierungsquelle des Regimes. Hat
-Tausende von Infrastrukturprojekten der Regierung in die Wege
-geleitet.
-
-946.231.149.82
-
-Massnahmen gegenüber Libyen
 
 Anhang 4
 (Art. 4)
@@ -1459,12 +1403,15 @@ an Waffenbeschaffungen beteiligt
 war.
 Tochter von Moammar GADDAFI.
 Eng mit dem Regime verbunden.
+
+18
+
 Sohn von Moammar GADDAFI.
 Eng mit dem Regime verbunden.
 
-19
-
 946.231.149.82
+
+Massnahmen gegenüber Libyen
 
 Name
 (und ggf. Aliasname)
@@ -1499,10 +1446,6 @@ Abdullah
 
 17. GADDAFI, Quren
 Salih Quren
-
-20
-
-Aussenhandel
 
 Geburtsjahr: 1970
 Geburtsort: Tripolis,
@@ -1567,15 +1510,19 @@ der Anwerbung und Koordinierung
 von Söldnern für das Regime
 beteiligt.
 
-946.231.149.82
+19
 
-Massnahmen gegenüber Libyen
+946.231.149.82
 
 Name
 (und ggf. Aliasname)
 
 18. AL KUNI, Amid
 Husain
+
+20
+
+Aussenhandel
 
 Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
 
@@ -1586,19 +1533,19 @@ Gouverneur von Ghat (Südlibyen).
 Unmittelbar an der Anwerbung von
 Söldnern beteiligt.
 
-21
-
 946.231.149.82
 
-Aussenhandel
+Massnahmen gegenüber Libyen
 
-Anhang 58
+Anhang 59
 (Art. 4)
 
 Natürliche Personen, gegen die sich die Massnahmen nach
 Artikel 4 richten
 Name
 (und ggf. Aliasname)
+
+9
 
 Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
 
@@ -1652,10 +1599,6 @@ Libyen
 Geburtsjahr: 1946
 Geburtsort: Traghen
 
-8
-
-22
-
 Geburtsjahr: 1952
 Geburtsort: Tripolis,
 Libyen
@@ -1691,9 +1634,9 @@ verbunden.
 Fassung gemäss Ziff. I der V des EVD vom 22. Juni 2011, in Kraft seit 24. Juni 2011
 (AS 2011 3163).
 
-946.231.149.82
+21
 
-Massnahmen gegenüber Libyen
+946.231.149.82
 
 9.
 
@@ -1731,6 +1674,10 @@ Abdelkebir
 Mohamad
 19. ZIDANE,
 Mohamad Ali
+
+22
+
+Aussenhandel
 
 Funktion bzw. Gründe
 
@@ -1784,9 +1731,9 @@ gung an der Repression gegen
 (läuft Ende 2013 ab)
 Demonstranten.
 
-23
-
 946.231.149.82
+
+Massnahmen gegenüber Libyen
 
 Name
 (und ggf. Aliasname)
@@ -1795,10 +1742,6 @@ Name
 Abdallah
 
 21. JUWADI, Taher
-
-24
-
-Aussenhandel
 
 Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
 
@@ -1810,9 +1753,16 @@ Reisepass-Nr. B/014924
 in den Sicherheitsdiensten und
 (läuft Ende 2013 ab)
 ehemaliger Direktor der Rundfunkund Fernsehanstalt; Beteiligung an
-der Repression gegen
-Demonstranten.
+der Repression gegen Demonstranten.
 Oberst
 Vierter innerhalb der Befehlskette
 der Revolutionsgarde. Führendes
 Mitglied des Gaddafi-Regimes.
+
+23
+
+946.231.149.82
+
+24
+
+Aussenhandel
