@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye"
 lang: "fr"
-version: "2011-09-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20110906/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20110906-fr-pdf-a.pdf"
+version: "2011-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20110923/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20110923-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordonnance
 instituant des mesures à l’encontre de la Libye
-du 30 mars 2011 (Etat le 6 septembre 2011)
+du 30 mars 2011 (Etat le 23 septembre 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -493,12 +493,14 @@ l’utilisation des biens cités dans la présente liste.
 
 Mesures à l’encontre de la Libye
 
-Annexe 2
+Annexe 27
 (art. 2, al. 1)
 
 Personnes physiques, entreprises et entités soumises
 aux mesures prévues à l’art. 2
-A. Personnes physiques
+
+7
+
 Nom (et alias éventuels)
 
 Informations d’identification
@@ -606,6 +608,9 @@ Directeur de l’Organisation
 de la sécurité extérieure.
 Fidèle du régime. Chef de
 l’organisme de renseignement extérieur.
+
+Nouvelle teneur selon le ch. I de l’O du DFE du 21 sept. 2011, en vigueur depuis le
+23 sept. 2011 (RO 2011 4473).
 
 9
 
@@ -744,8 +749,6 @@ Tour Al-Fateh, Tour I,
 rue Borgaida, Tripoli,
 1103 Libye
 
-4.
-
 LAP (Libya Africa
 Investment Portfolio)
 
@@ -753,22 +756,12 @@ rue Jamahiriya, Bâtiment du
 LAP, BP 91330, Tripoli,
 Libye
 
-5.
-
-Compagnie pétrolière
-nationale libyenne
-
-Rue Bashir Saadwi, Tripoli,
-Tarabulus, Libye
-
 3.
+
+4.
 
 Motifs
 
-Sous le contrôle de Mouammar KADHAFI et de sa
-famille, et source potentielle
-de financement de son
-régime.
 Sous le contrôle de Mouammar KADHAFI et de sa
 famille, et source potentielle
 de financement de son
@@ -792,7 +785,7 @@ régime.
 
 Commerce extérieur
 
-Annexe 37
+Annexe 38
 (art. 2, al. 1)
 
 Personnes physiques, entreprises et entités soumises
@@ -850,7 +843,7 @@ Année de naissance: 1946
 Lieu de naissance: Houn
 (Libye)
 
-7
+8
 
 12
 
@@ -893,8 +886,8 @@ KADHAFI. Responsable de
 la sécurité du régime. A, par
 le passé, orchestré la violence contre les dissidents.
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 5 sept. 2011, en vigueur depuis le
-6 sept. 2011 (RO 2011 4119).
+Nouvelle teneur selon le ch. I de l’O du DFE du 21 sept. 2011, en vigueur depuis le
+23 sept. 2011 (RO 2011 4473).
 
 946.231.149.82
 
@@ -1353,8 +1346,6 @@ Nom
 
 24.
 
-29.
-
 33.
 
 34.
@@ -1367,6 +1358,8 @@ Nom
 
 38.
 
+49.
+
 Al-Inma Holding Co.
 for Construction and
 Real Estate Developments
@@ -1374,29 +1367,9 @@ LAP Green Networks
 (également connue
 sous le nom de LAP
 Green Holding Company)
-Zuietina Oil Company
-(également connue
-sous le nom de ZOC;
-également connue sous
-le nom de Zueitina)
 Sabtina Ltd
 
 Informations d’identification
-
-Motifs
-
-Filiale libyenne du Fonds de
-développement économique
-et social.
-Filiale libyenne du Libyan
-Africa Investment Portfolio.
-
-Zueitina Oil Building, Sidi
-Issa Street, Al Dahra Area,
-P.O. Box 2134, Tripoli,
-Libye
-
-Coentreprise entre Occidental et la National Oil Corporation
 
 530-532 Elder Gate, Elder
 House, Milton Keynes, UK
@@ -1435,6 +1408,19 @@ House, Victoria Road,
 Douglas, Isle of Man
 Autres informations:
 Reg no 59058C (IOM)
+Organisation for
+www.odac-libya.com
+Development of
+Administrative Centres
+(ODAC)
+
+Motifs
+
+Filiale libyenne du Fonds de
+développement économique
+et social.
+Filiale libyenne du Libyan
+Africa Investment Portfolio.
 
 Filiale de droit britannique
 de la Libyan Investment
@@ -1460,54 +1446,19 @@ de la Libyan Investment
 Authority (Autorité libyenne
 d’investissement).
 
+Entité agissant pour le
+compte ou selon les instructions du régime Kadhafi et
+source potentielle de financement du régime. L’ODAC
+a facilité la réalisation de
+milliers de projets
+d’infrastructure financés par
+l’État.
+
 17
 
 946.231.149.82
 
 Commerce extérieur
-
-Nom
-
-Informations d’identification
-
-42.
-
-Afriqiyah Airways
-
-Afriqiyah Airways
-Filiale libyenne/propriété du
-1st Floor Waha Building
-Libyan African Investment
-273, Omar Almokhtar Street Portfolio.
-P.O.Box 83428 Tripoli,
-Libye
-Courriel:
-afriqiyah@afriqiyah.aero
-
-49.
-
-Organisation for
-Development of
-Administrative
-Centres (ODAC)
-
-www.odac-libya.com
-
-18
-
-Motifs
-
-Entité agissant pour le
-compte ou selon les instructions du régime Kadhafi et source potentielle de
-financement du régime.
-L’ODAC a facilité la
-réalisation de milliers de
-projets d’infrastructure
-financés par l’État.
-
-946.231.149.82
-
-Mesures à l’encontre de la Libye
 
 Annexe 4
 (art. 4)
@@ -1618,11 +1569,11 @@ Fille de Mouammar
 KADHAFI. Association
 étroite avec le régime.
 
-19
+18
 
 946.231.149.82
 
-Commerce extérieur
+Mesures à l’encontre de la Libye
 
 Nom (et alias éventuels)
 
@@ -1708,8 +1659,6 @@ B014995
 Lieu de naissance: Tripoli
 (Libye)
 
-20
-
 Année de naissance: 1970
 Lieu de naissance: Tripoli
 (Libye)
@@ -1754,9 +1703,11 @@ Déclarations publiques
 incendiaires incitant à la
 violence envers les manifestants.
 
+19
+
 946.231.149.82
 
-Mesures à l’encontre de la Libye
+Commerce extérieur
 
 Nom (et alias éventuels)
 
@@ -1807,21 +1758,26 @@ la Libye). Directement
 impliqué dans le recrutement
 de mercenaires.
 
-21
+20
 
 946.231.149.82
 
-Commerce extérieur
+Mesures à l’encontre de la Libye
 
-Annexe 58
+Annexe 59
 (art. 4)
 
 Personnes physiques soumises aux mesures prévues à l’art. 4
+
+9
+
 Nom (et alias éventuels)
 
 Informations d’identification
 (date et lieu de naissance, numéro
 de passeport /carte d’identité)
+
+Fonction resp. motifs
 
 1.
 
@@ -1904,18 +1860,14 @@ Lieu de naissance: Al Bayda KADHAFI. Association
 étroite avec le régime.
 (Libye)
 
-8
-
-22
-
-Fonction resp. motifs
-
 Nouvelle teneur selon le ch. I de l’O du DFE du 22 juin 2011, en vigueur depuis le
 24 juin 2011 (RO 2011 3163).
 
+21
+
 946.231.149.82
 
-Mesures à l’encontre de la Libye
+Commerce extérieur
 
 Nom (et alias éventuels)
 
@@ -2026,11 +1978,11 @@ KADHAFI; implication dans
 la répression contre les
 manifestants.
 
-23
+22
 
 946.231.149.82
 
-Commerce extérieur
+Mesures à l’encontre de la Libye
 
 Nom (et alias éventuels)
 
@@ -2061,8 +2013,6 @@ MANSOUR, Abdallah
 
 JUWADI, Taher
 
-24
-
 Fonction resp. motifs
 
 Ministre de l’éducation, de
@@ -2090,3 +2040,11 @@ chaîne de commandement de
 la Garde révolutionnaire.
 Membre haut placé du
 régime de Kadhafi.
+
+23
+
+946.231.149.82
+
+24
+
+Commerce extérieur
