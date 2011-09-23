@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Verordnung vom 18. Mai 2011 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2011-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110913/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110913-de-pdf-a.pdf"
+version: "2011-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110924/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110924-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 18. Mai 2011 (Stand am 13. September 2011)
+vom 18. Mai 2011 (Stand am 24. September 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -76,6 +76,26 @@ vorübergehende Ausfuhr von Schutzkleidung, einschliesslich kugelsicherer
 Westen und Helme, zur persönlichen Verwendung durch das Personal der Vereinten
 Nationen, der Europäischen Union oder des Bundes, durch Medienvertreter sowie
 durch humanitäres Personal ist von den Verboten der Absätze 1–3 ausgenommen.
+Art. 1a2
+
+Verbote betreffend Erdöl und Erdölprodukte
+
+1 Es ist verboten, Erdöl und Erdölprodukte nach Anhang 3:
+
+a.
+
+einzuführen oder zu transportieren, falls sie ihren Ursprung in Syrien haben
+oder aus Syrien ausgeführt wurden;
+
+b.
+
+zu kaufen, falls sie sich in Syrien befinden oder ihren Ursprung in Syrien
+haben.
+
+2 Es ist verboten, im Zusammenhang mit den Tätigkeiten nach Absatz 1 direkt oder
+
+indirekt Finanzmittel oder finanzielle Unterstützung, einschliesslich Finanzderivate,
+sowie Versicherungen und Rückversicherungen bereitzustellen.
 Art. 2
 
 Sperrung von Geldern und wirtschaftlichen Ressourcen
@@ -109,10 +129,11 @@ Art. 3
 Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
+a.
 
 2
 
-a.
+2
 
 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
 Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel,
@@ -120,9 +141,15 @@ Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel, Wer
 Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder
 Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung,
 Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen;
+Eingefügt durch Ziff. I der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
+(AS 2011 4483).
+
+Massnahmen gegenüber Syrien
+
+946.231.172.7
+
 Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur
 Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
-
 b.
 
 Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
@@ -133,24 +160,44 @@ wirtschaftliche Ressourcen: Vermögenswerte jeder Art, unabhängig davon,
 ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach
 Buchstabe a;
 
-Massnahmen gegenüber Syrien
-
 d.
-
-Art. 4
-
-946.231.172.7
 
 Sperrung wirtschaftlicher Ressourcen: die Verhinderung der Verwendung
 von wirtschaftlichen Ressourcen zum Erwerb von Geldern, Waren oder
 Dienstleistungen, einschliesslich des Verkaufs, des Vermietens oder des
 Verpfändens solcher Ressourcen.
+
+Art. 3a3
+
+Verbot der Erfüllung bestimmter Forderungen
+
+Es ist verboten, Forderungen der folgenden Personen, Unternehmen und Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückgehen, dessen
+Durchführung direkt oder indirekt durch Massnahmen nach dieser Verordnung
+verhindert oder beeinträchtigt wurde:
+a.
+
+des syrischen Staates sowie jeder Behörde dieses Staates;
+
+b.
+
+natürlicher Personen, Unternehmen und Organisationen nach Anhang 2;
+
+c.
+
+natürlicher Personen, Unternehmen und Organisationen, die im Auftrag oder
+zugunsten einer Person, eines Unternehmens oder einer Organisation nach
+Buchstabe a oder b handeln.
+
+Art. 4
+
 Ein- und Durchreiseverbot
 
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in
 
 Anhang 2 aufgeführten natürlichen Personen verboten.
 2 Das Bundesamt für Migration (BFM) kann Ausnahmen gewähren:
+
+3
 
 a.
 
@@ -164,14 +211,23 @@ c.
 
 zur Wahrung schweizerischer Interessen.
 
+Eingefügt durch Ziff. I der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
+(AS 2011 4483).
+
+3
+
+946.231.172.7
+
+Aussenhandel
+
 2. Abschnitt: Vollzug und Strafbestimmungen
 Art. 5
 
 Kontrolle und Vollzug
 
-1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1
+1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1,
 
-und 2.
+1a, 2 und 3a.4
 2 Das BFM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 4.
 3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
@@ -189,38 +245,81 @@ nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
+3 Verträge nach Artikel 7a müssen dem SECO unverzüglich gemeldet werden.5
+
 Art. 7
 
 Strafbestimmungen
 
-1 Wer gegen Artikel 1, 2 oder 4 verstösst, wird nach Artikel 9 EmbG bestraft.
+1 Wer gegen Artikel 1, 1a, 2, 3a oder 4 verstösst, wird nach Artikel 9 EmbG be-
+
+straft.6
 2 Wer gegen Artikel 6 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-3
-
-946.231.172.7
-
-3. Abschnitt: Inkrafttreten
-Art. 8
-Diese Verordnung tritt am 19. Mai 2011 in Kraft.
+4
+5
+6
 
 4
 
-Aussenhandel
+Fassung gemäss Ziff. I der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
+(AS 2011 4483).
+Eingefügt durch Ziff. I der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
+(AS 2011 4483).
+Fassung gemäss Ziff. I der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
+(AS 2011 4483).
 
 Massnahmen gegenüber Syrien
 
 946.231.172.7
+
+3. Abschnitt: Schlussbestimmungen7
+Art. 7a8
+
+Übergangsbestimmungen zur Änderung vom 23. September 2011
+
+1 Die Verbote nach Artikel 1a gelten nicht für Verträge, die vor dem 24. September
+
+2011 abgeschlossen wurden, sofern der betreffende Vertrag bis zum 15. November
+2011 erfüllt wird.
+2 Sie gelten ebenfalls nicht für den Kauf von Erdöl und Erdölprodukten, die vor dem
+
+24. September 2011 aus Syrien ausgeführt wurden.
+
+3. Abschnitt: Inkrafttreten
+Art. 8
+
+Inkrafttreten9
+
+Diese Verordnung tritt am 19. Mai 2011 in Kraft.
+
+7
+8
+9
+
+Fassung gemäss Ziff. I der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
+(AS 2011 4483).
+Eingefügt durch Ziff. I der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
+(AS 2011 4483).
+Eingefügt durch Ziff. I der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
+(AS 2011 4483).
+
+5
+
+946.231.172.7
+
+Aussenhandel
+
 Anhang 1
 (Art. 1 Abs. 2)
 
 Güter, die zur internen Repression verwendet werden können
 1
 
-Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 19982 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 19973 (GKV) erfasst werden.
+Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199810 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 199711 (GKV) erfasst werden.
 
 2
 
@@ -259,20 +358,20 @@ Ausgenommen sind Geräte und Ausrüstung, die in industriellen
 Produkten zur Anwendung kommen, zum Beispiel Anzünder für
 Airbags.
 
-2
-3
+10
+11
+
+6
 
 SR 514.511
 SR 946.202.1. Anhang 3 GKV ist abrufbar unter folgender Internetadresse:
 www.seco.admin.ch > Themen > Aussenwirtschaft > Exportkontrollen > Industrieprodukte > Rechtliche Grundlagen/Güterlisten.
 
-5
-
-946.231.172.7
+Massnahmen gegenüber Syrien
 
 3.2
 
-Aussenhandel
+946.231.172.7
 
 Andere Explosivstoffe und dazugehörige Stoffe, wie folgt:
 a. Amatol;
@@ -344,13 +443,13 @@ vom Aussenrand einer Schelle zum Aussenrand der anderen Schelle,
 zwischen 150 und 280 mm beträgt und die nicht verändert wurden,
 um körperliche Schmerzen oder Leiden zu verursachen.
 
-6
+7
 
-Massnahmen gegenüber Syrien
+946.231.172.7
 
 11.3
 
-946.231.172.7
+Aussenhandel
 
 Daumenschellen und Daumenschrauben, einschliesslich gezackter
 Daumenschellen.
@@ -387,18 +486,17 @@ aufgeführten Güter.
 Spezifische Technologie zur Entwicklung, Herstellung oder Verwendung der
 in dieser Liste aufgeführten Güter.
 
-7
+8
 
 946.231.172.7
 
-Aussenhandel
+Massnahmen gegenüber Syrien
 
-Anhang 24
-(Art. 2 Abs. 1 und 4 Abs. 1)
+Anhang 212
+(Art. 2 Abs. 1, 3a Bst. b und 4 Abs. 1)
 
-Natürliche Personen, Unternehmen und
-Organisationen, gegen die sich die Massnahmen nach
-den Artikeln 2 und 4 richten
+Natürliche Personen, Unternehmen und Organisationen, gegen
+die sich die Massnahmen nach den Artikeln 2, 3a und 4 richten
 A. Natürliche Personen
 Name
 (und ggf. Aliasname)
@@ -443,16 +541,6 @@ Atif) Najib
 
 5.
 
-6.
-
-4
-
-8
-
-Hafiz Makhluf
-(alias Hafez
-Makhlouf)
-
 geboren am 19.2.1946
 in Damaskus;
 Diplomatenpass-Nr. 983
@@ -487,12 +575,21 @@ Vertrauter von Mahir Al-Assad;
 Beteiligung am gewaltsamen
 Vorgehen gegen Demonstranten.
 
-Fassung gemäss Ziff. I der V des EVD vom 9. Sept. 2011, in Kraft seit 13. Sept. 2011
-(AS 2011 4353).
+6.
+
+Hafiz Makhluf
+(alias Hafez
+Makhlouf)
+
+12
+
+Fassung gemäss Ziff. I der V des EVD vom 9. Sept. 2011 (AS 2011 4353). Bereinigt gemäss Ziff. II der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011 (AS 2011 4483).
+
+9
 
 946.231.172.7
 
-Massnahmen gegenüber Syrien
+Aussenhandel
 
 Name
 (und ggf. Aliasname)
@@ -569,6 +666,8 @@ geboren 1941
 
 geboren am 10.12.1938
 
+10
+
 Leiter der politischen Sicherheit in
 Banyas; Beteiligung am gewaltsamen Vorgehen gegen Demonstranten in Baida.
 Syrischer Geschäftsmann; zählt
@@ -603,11 +702,9 @@ Vizepräsident Syriens. Beteiligung
 an der Repression gegen die
 Zivilbevölkerung.
 
-9
-
 946.231.172.7
 
-Aussenhandel
+Massnahmen gegenüber Syrien
 
 Name
 (und ggf. Aliasname)
@@ -704,17 +801,17 @@ alias Ja’fari, Mohammad Ali; alias
 Jafari-Najafabadi,
 Mohammad Ali)
 
-10
-
 geboren am 1.9.1957
 in Yazd, Iran
 
-946.231.172.7
+11
 
-Massnahmen gegenüber Syrien
+946.231.172.7
 
 Name
 (und ggf. Aliasname)
+
+Aussenhandel
 
 Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
@@ -757,6 +854,8 @@ Mahmoud
 
 geboren 1939 in Tartous
 
+12
+
 Funktion bzw. Gründe
 
 Generalmajor. Befehlshaber des
@@ -793,14 +892,12 @@ das Verhalten und die Einsätze der
 an der Repression und am gewaltsamen Vorgehen gegen die Zivilbevölkerung beteiligten syrischen
 Streitkräfte.
 
-11
-
 946.231.172.7
+
+Massnahmen gegenüber Syrien
 
 Name
 (und ggf. Aliasname)
-
-Aussenhandel
 
 Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
@@ -820,8 +917,6 @@ Personalausweis-Nr.)
 Al-Turkmani
 42. Muhammad Said
 Bukhaytan
-
-12
 
 geboren 1935 in Aleppo
 
@@ -858,12 +953,14 @@ Maher Al-Assad. Massgeblicher
 Entscheidungsträger innerhalb des
 Regimes in Bezug auf die Repression gegen die Zivilbevölkerung.
 
-946.231.172.7
+13
 
-Massnahmen gegenüber Syrien
+946.231.172.7
 
 Name
 (und ggf. Aliasname)
+
+Aussenhandel
 
 Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
@@ -885,6 +982,8 @@ Zamrini
 49. Mohammed Jabir
 
 50. Samir Hassan
+
+14
 
 geboren in Latakia
 
@@ -927,14 +1026,12 @@ in geschäftlichen Angelegenheiten.
 Bekannt als finanzieller Förderer
 des syrischen Regimes.
 
-13
-
 946.231.172.7
+
+Massnahmen gegenüber Syrien
 
 Name
 (und ggf. Aliasname)
-
-Aussenhandel
 
 Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
@@ -999,8 +1096,6 @@ allgemeinen Nachrichtendienst
 
 6.
 
-14
-
 Adresse
 
 Postfach 108, Damaskus
@@ -1037,9 +1132,9 @@ beteiligte staatliche Stelle Syriens.
 Unmittelbar an der Repression
 beteiligte staatliche Stelle Syriens.
 
-946.231.172.7
+15
 
-Massnahmen gegenüber Syrien
+946.231.172.7
 
 Name
 
@@ -1061,6 +1156,10 @@ IRGC (alias QudsEinheit)
 Group
 
 12. Real Estate Bank
+
+16
+
+Aussenhandel
 
 Adresse
 
@@ -1121,10 +1220,63 @@ Im staatlichen Eigentum stehende
 Bank, die das Regime finanziell
 unterstützt.
 
-15
+Massnahmen gegenüber Syrien
+
+946.231.172.7
+Anhang 313
+(Art. 1a Abs. 1)
+
+Erdöl und Erdölprodukte
+Zolltarif-Nr.
+
+Bezeichnung
+
+2709
+
+Erdöle oder Öle aus bituminösen Mineralien, roh
+
+2710
+
+Erdöle oder Öle aus bituminösen Mineralien, andere als rohe Öle;
+anderweit weder genannte noch inbegriffene Zubereitungen mit
+einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von 70 % oder mehr, in denen diese Öle den wesentlichen
+Bestandteil bilden; Ölabfälle
+
+2711
+
+Erdgas und andere gasförmige Kohlenwasserstoffe
+
+2712
+
+Vaselin; Paraffin, mikrokristallines Erdölwachs, «slack wax»,
+Ozokerit, Montanwachs, Torfwachs, andere Mineralwachse und
+ähnliche, durch Synthese oder andere Verfahren gewonnene Erzeugnisse, auch gefärbt
+
+2713
+
+Petrolkoks, Bitumen aus Erdöl und andere Rückstände aus Erdölen
+oder Ölen aus bituminösen Mineralien
+
+2714
+
+Naturbitumen und Naturasphalt; bituminöse Schiefer und Sande;
+Asphaltite und Asphaltgesteine
+
+2715.0000
+
+Bituminöse Mischungen auf der Grundlage von Naturasphalt oder
+Naturbitumen, Bitumen aus Erdöl, Mineralteer oder Mineralteerpech
+(z.B. Asphaltmastix, Verschnittbitumen)
+
+13
+
+Eingefügt durch Ziff. III der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
+(AS 2011 4483).
+
+17
 
 946.231.172.7
 
-16
+18
 
 Aussenhandel
