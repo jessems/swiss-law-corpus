@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Ordinanza del 18 maggio 2011 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2011-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110913/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110913-it-pdf-a.pdf"
+version: "2011-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110924/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110924-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-del 18 maggio 2011 (Stato 13 settembre 2011)
+del 18 maggio 2011 (Stato 24 settembre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -70,6 +70,26 @@ Commercio con l'estero
 iettile e i caschi, destinati a un uso individuale da parte del personale delle Nazioni
 Unite, dell’Unione europea o della Confederazione, dei rappresentanti dei media e
 del personale umanitario è esclusa dai divieti di cui ai capoversi 1–3.
+Art. 1a2
+
+Divieti relativi a petrolio e prodotti petroliferi
+
+1 Per quanto concerne il petrolio e i prodotti petroliferi di cui all’allegato 3, sono
+
+vietati:
+a.
+
+l’importazione o il trasporto, qualora tali prodotti siano originari della Siria o
+siano stati esportati dalla Siria;
+
+b.
+
+l’acquisto, qualora si trovino in Siria o siano originari della Siria;
+
+2 È vietato mettere a disposizione direttamente o indirettamente mezzi finanziari o
+
+fornire sostegno finanziario, inclusi derivati, assicurazioni o riassicurazioni,
+concernenti le attività di cui al capoverso 1.
 Art. 2
 
 Blocco degli averi e delle risorse economiche
@@ -102,16 +122,24 @@ Art. 3
 Definizioni
 
 Nella presente ordinanza s’intende per:
+a.
 
 2
 
-a.
+2
 
 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
 dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
-diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro
-strumento di finanziamento delle esportazioni;
+diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, contratti di assicurazione, documenti di tito-
 
+Introdotto dal n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
+
+Provvedimenti nei confronti della Siria
+
+946.231.172.7
+
+larizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro
+strumento di finanziamento delle esportazioni;
 b.
 
 blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
@@ -130,11 +158,28 @@ blocco delle risorse economiche: l’impedimento dell’impiego di tali risorse
 per acquisire averi, merci o servizi, comprese la vendita, la locazione o la
 costituzione in pegno delle risorse medesime.
 
-Provvedimenti nei confronti della Siria
+Art. 3a3
+
+Divieto di soddisfare determinati crediti
+
+È vietato soddisfare crediti delle seguenti persone, imprese e organizzazioni se vi è
+correlazione tra queste e un contratto o un’attività la cui esecuzione viene
+direttamente o indirettamente impedita o pregiudicata da provvedimenti previsti
+dalla presente ordinanza:
+a.
+
+lo Stato siriano e qualsiasi ente pubblico della Siria;
+
+b.
+
+le persone fisiche, le imprese e le organizzazioni di cui all'allegato 2;
+
+c.
+
+le persone fisiche, le imprese e le organizzazioni che operano su incarico o a
+favore di una persona, impresa od organizzazione di cui alla lettera a o b.
 
 Art. 4
-
-946.231.172.7
 
 Divieto di entrata e di transito
 
@@ -160,7 +205,22 @@ Art. 5
 
 Controllo ed esecuzione
 
-1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1 e 2.
+1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1, 1a, 2
+
+e 3a.4
+3
+4
+
+Introdotto dal n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
+Nuovo testo giusta il n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011
+(RU 2011 4483).
+
+3
+
+946.231.172.7
+
+Commercio con l'estero
+
 2 L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
 colo 4.
@@ -183,13 +243,15 @@ senza indugio alla SECO.
 2 Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli
 
 averi e delle risorse economiche bloccati.
+3 I contratti di cui all’articolo 7a devono essere dichiarati senza indugio alla SECO.5
+
 Art. 7
 
 Disposizioni penali
 
-1 Chiunque viola gli articoli 1, 2 o 4 della presente ordinanza è punito conformemen-
+1 Chiunque viola gli articoli 1, 1a, 2, 3a o 4 della presente ordinanza è punito
 
-te all’articolo 9 LEmb.
+conformemente all’articolo 9 LEmb.6
 2 Chiunque
 
 viola l’articolo 6 della presente ordinanza è punito conformemente
@@ -199,21 +261,53 @@ all’articolo 10 LEmb.
 
 SECO; essa può ordinare sequestri o confische.
 
-3
+Sezione 3: Disposizioni finali7
+Art. 7a8
 
-946.231.172.7
+Disposizioni transitorie relative alla modifica del 23 settembre 2011
 
-Sezione 3: Entrata in vigore
-Art. 8
-La presente ordinanza entra in vigore il 19 maggio 2011.
+1 I divieti di cui all’articolo 1a non si applicano ai contratti stipulati prima del 24
+
+settembre 2011, purché il contratto in questione venga eseguito entro il 15 novembre
+2011.
+2 Tali divieti non si applicano nemmeno all’acquisto di petrolio e prodotti petroliferi
+
+esportati dalla Siria prima del 24 settembre 2011.
+
+5
+6
+7
+8
 
 4
 
-Commercio con l'estero
+Introdotto dal n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
+Nuovo testo giusta il n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011
+(RU 2011 4483).
+Nuovo testo giusta il n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011
+(RU 2011 4483).
+Introdotto dal n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
 
 Provvedimenti nei confronti della Siria
 
+Art. 8
+
 946.231.172.7
+
+Entrata in vigore9
+
+La presente ordinanza entra in vigore il 19 maggio 2011.
+
+9
+
+Introdotta dal n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
+
+5
+
+946.231.172.7
+
+Commercio con l'estero
+
 Allegato 1
 (art. 1 cpv. 2)
 
@@ -221,7 +315,7 @@ Beni che possono essere utilizzati per la repressione interna
 1
 
 Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del
-25 febbraio 19982 sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 25 giugno 19973 sul controllo dei beni a duplice impiego (OBDI).
+25 febbraio 199810 sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 25 giugno 199711 sul controllo dei beni a duplice impiego (OBDI).
 
 2
 
@@ -264,19 +358,19 @@ d. tetranitrato di pentaeritrite (PETN);
 e. cloruro di picrile;
 f. 2,4,6 trinitrotoluene (TNT).
 
-2
-3
+10
+11
 
 RS 514.511
 RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente sito Internet:
 www.seco.admin.ch (>Temi > Politica economica esterna > Controlli delle esportazioni >
 Prodotti industriali > Leggi ed elenchi dei beni).
 
-5
+6
+
+Provvedimenti nei confronti della Siria
 
 946.231.172.7
-
-Commercio con l'estero
 
 4
 
@@ -341,11 +435,11 @@ manette aventi una dimensione totale massima in posizione allacciata (catene inc
 esterno di un bracciale al bordo esterno dell’altro, e che non presentano modifiche atte a causare dolore o sofferenze fisiche;
 11.3 serrapollici e viti schiacciapollici, compresi i serrapollici chiodati.
 
-6
-
-Provvedimenti nei confronti della Siria
+7
 
 946.231.172.7
+
+Commercio con l'estero
 
 12
 
@@ -375,17 +469,17 @@ presente elenco.
 Tecnologia specifica destinata allo sviluppo, alla fabbricazione e all’utilizzo
 degli articoli di cui al presente elenco.
 
-7
+8
 
 946.231.172.7
 
-Commercio con l'estero
+Provvedimenti nei confronti della Siria
 
-Allegato 24
-(art. 2 cpv. 1 e 4 cpv. 1)
+Allegato 212
+(art. 2 cpv. 1, 3a lett. b e 4 cpv. 1)
 
-Persone fisiche, imprese e organizzazioni alle quali si applicano
-i provvedimenti di cui agli articoli 2 e 4
+Persone fisiche, imprese e organizzazioni alle quali si applicano i
+provvedimenti di cui agli articoli 2, 3a e 4
 A. Persone fisiche
 Nome (ed eventuali
 pseudonimi)
@@ -438,8 +532,30 @@ a Damasco;
 passaporto diplomatico
 n. 983
 
+Comandante della quarta divisione
+corazzata dell’esercito, membro del
+comando centrale del Baath, uomo
+di punta della guardia repubblicana; fratello del presidente Bashar
+Al-Assad; principale responsabile
+della repressione dei manifestanti.
+Capo dei servizi d’informazione
+generali siriani (GID); coinvolto
+nella repressione dei manifestanti.
 Ministro dell’interno; coinvolto
 nella repressione dei manifestanti.
+Ex capo della direzione della
+sicurezza politica a Deraa; cugino
+del presidente Bashar Al-Assad;
+coinvolto nella repressione dei
+manifestanti.
+Colonnello a capo di un’unità
+presso i servizi d’informazione
+generali (General Intelligence
+Directorate Damascus Branch);
+cugino del presidente Bashar
+Al-Assad; persona vicina a Mahir
+al-Assad; coinvolto nella repressione dei manifestanti.
+Capo della direzione della sicurezza politica; coinvolto nella repressione dei manifestanti.
 
 6.
 
@@ -463,40 +579,14 @@ Nato il 20.5.1951 a Damasco;
 passaporto diplomatico n.
 D 000 00 13 00
 
-4
+12
 
-8
+Nuovo testo giusta il n. I dell'O del DFE del 9 set. 2011 (RU 2011 4353). Aggiornato dal
+n. II dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
 
-Comandante della quarta divisione
-corazzata dell’esercito, membro del
-comando centrale del Baath, uomo
-di punta della guardia repubblicana; fratello del presidente Bashar
-Al-Assad; principale responsabile
-della repressione dei manifestanti.
-Capo dei servizi d’informazione
-generali siriani (GID); coinvolto
-nella repressione dei manifestanti.
-
-Ex capo della direzione della
-sicurezza politica a Deraa; cugino
-del presidente Bashar Al-Assad;
-coinvolto nella repressione dei
-manifestanti.
-Colonnello a capo di un’unità
-presso i servizi d’informazione
-generali (General Intelligence
-Directorate Damascus Branch);
-cugino del presidente Bashar
-Al-Assad; persona vicina a Mahir
-al-Assad; coinvolto nella repressione dei manifestanti.
-Capo della direzione della sicurezza politica; coinvolto nella repressione dei manifestanti.
-
-Nuovo testo giusta il n. I dell'O del DFE del 9 set. 2011, in vigore dal 13 set. 2011
-(RU 2011 4353).
+9
 
 946.231.172.7
-
-Provvedimenti nei confronti della Siria
 
 Nome (ed eventuali
 pseudonimi)
@@ -511,6 +601,8 @@ Rami Makhlouf
 
 10. Abd Al-Fatah
 Qudsiyah
+
+Commercio con l'estero
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
@@ -566,6 +658,8 @@ passaporto n. 002954347
 
 19. Mohamed Hamcho
 
+10
+
 Funzione o motivi
 
 Capo della sicurezza politica a
@@ -611,11 +705,9 @@ società straniere; finanzia il regime
 che permette la repressione dei
 manifestanti.
 
-9
-
 946.231.172.7
 
-Commercio con l'estero
+Provvedimenti nei confronti della Siria
 
 Nome (ed eventuali
 pseudonimi)
@@ -683,8 +775,6 @@ Hossein Ta’eb)
 Nato nel 1963 a Teheran,
 Iran.
 
-10
-
 Consigliere presidenziale per gli
 affari strategici; coinvolto nella
 repressione della popolazione
@@ -723,12 +813,14 @@ coinvolto nella fornitura di attrezzature e sostegno per aiutare la
 repressione delle proteste in Siria
 da parte del regime siriano.
 
-946.231.172.7
+11
 
-Provvedimenti nei confronti della Siria
+946.231.172.7
 
 Nome (ed eventuali
 pseudonimi)
+
+Commercio con l'estero
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
@@ -763,6 +855,8 @@ Nato nel 1939 a Tartus
 37. Ali Al-Salim
 
 38. Nizar Al-Assaad
+
+12
 
 Funzione o motivi
 
@@ -807,14 +901,12 @@ governo. Finanziamento della
 milizia Shabiha nella regione di
 Latakia.
 
-11
-
 946.231.172.7
+
+Provvedimenti nei confronti della Siria
 
 Nome (ed eventuali
 pseudonimi)
-
-Commercio con l'estero
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
@@ -836,8 +928,6 @@ Bukhaytan
 Al-Husayn
 
 45. Husam Sukkar
-
-12
 
 Nato nel 1935 ad Aleppo
 
@@ -889,12 +979,14 @@ repressione e le violenze perpetrate
 contro la popolazione civile dai
 servizi di sicurezza.
 
-946.231.172.7
+13
 
-Provvedimenti nei confronti della Siria
+946.231.172.7
 
 Nome (ed eventuali
 pseudonimi)
+
+Commercio con l'estero
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
@@ -918,6 +1010,8 @@ Zamrini
 53. Tarif Akhras
 
 54. Issam Anbouba
+
+14
 
 Nato a Latakia
 
@@ -962,11 +1056,9 @@ Presidente dell’Issam Anbouba Est.
 (settore agroindustriale). Sostiene
 economicamente il regime siriano.
 
-13
-
 946.231.172.7
 
-Commercio con l'estero
+Provvedimenti nei confronti della Siria
 
 B. Imprese e organizzazioni
 Nome
@@ -1020,7 +1112,7 @@ Forza Quds)
 
 9.
 
-14
+10. Mada Transport
 
 Indirizzo
 
@@ -1073,27 +1165,30 @@ Siria. La forza Qods dell’IRGC ha
 fornito assistenza tecnica, materiale
 e sostegno ai servizi di sicurezza
 siriani nella repressione dei movimenti di protesta civili.
+Filiale della Holding Cham Entità economica che finanzia il
+(Sehanya daraa Highway,
+regime.
+PO Box 9525, tel: 00 963
+11 99 62)
+
+15
 
 946.231.172.7
 
-Provvedimenti nei confronti della Siria
-
 Nome
-
-10. Mada Transport
 
 11. Cham Investment
 Group
 12. Real Estate Bank
 
+16
+
+Commercio con l'estero
+
 Indirizzo
 
 Motivi
 
-Filiale della Holding Cham
-(Sehanya daraa Highway,
-PO Box 9525, tel: 00 963
-11 99 62)
 Filiale della Holding Cham
 (Sehanya daraa Highway,
 PO Box 9525, tel: 00 963
@@ -1111,15 +1206,65 @@ Sito web: www.reb.sy
 
 Entità economica che finanzia il
 regime.
-Entità economica che finanzia il
-regime.
 Banca di proprietà dello Stato che
 sostiene finanziariamente il regime.
 
-15
+Provvedimenti nei confronti della Siria
+
+946.231.172.7
+Allegato 313
+(art. 1a cpv. 1)
+
+Petrolio e prodotti petroliferi
+Voce di tariffa
+
+Designazione delle merci
+
+2709
+
+Oli greggi di petrolio o di minerali bituminosi
+
+2710
+
+Oli di petrolio o di minerali bituminosi, diversi dagli oli greggi;
+preparazioni non nominate né comprese altrove contenenti, in peso,
+il 70 % o più di oli di petrolio o di minerali bituminosi e delle quali
+tali oli costituiscono il componente base; oli usati
+
+2711
+
+Gas di petrolio e altri idrocarburi gassosi:
+
+2712
+
+Vaselina; paraffina, cera di petrolio microcristallina, «slack wax»,
+ozocerite, cera di lignite, cera di torba, altre cere minerali e prodotti
+simili ottenuti per sintesi o con altri procedimenti, anche colorati
+
+2713
+
+Coke di petrolio, bitume di petrolio ed altri residui degli oli di
+petrolio o di minerali bituminosi;
+
+2714
+
+Bitumi ed asfalti, naturali; scisti e sabbie bituminosi; asfaltiti e rocce
+asfaltiche;
+
+2715.0000
+
+Miscele bituminose a base di asfalto o di bitume naturali, di bitume
+di petrolio, di catrame minerale o di pece di catrame minerale
+(ad esempio: mastici bituminosi, «cut-backs»).
+
+13
+
+Introdotto dal n. III dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
+
+17
 
 946.231.172.7
 
-16
+18
 
 Commercio con l'estero

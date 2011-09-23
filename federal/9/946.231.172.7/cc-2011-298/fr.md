@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Ordonnance du 18 mai 2011 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2011-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110913/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110913-fr-pdf-a.pdf"
+version: "2011-09-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110924-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 18 mai 2011 (Etat le 13 septembre 2011)
+du 18 mai 2011 (Etat le 24 septembre 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -74,6 +74,26 @@ Commerce extérieur
 raire de vêtements de protection, y compris les gilets et casques pare-balles, par le
 personnel des Nations Unies, de l’Union européenne ou de la Confédération, les
 représentants des médias et les agents humanitaires, pour leur usage personnel.
+Art. 1a2
+
+Interdictions concernant le pétrole et les produits pétroliers
+
+1 Il est interdit:
+
+a.
+
+d’importer ou de transporter le pétrole et les produits pétroliers cités à
+l’annexe 3 si ceux-ci sont originaires de Syrie ou ont été exportés de Syrie;
+
+b.
+
+d’acheter le pétrole et les produits pétroliers cités à l’annexe 3 si ceux-ci se
+trouvent en Syrie ou sont originaires de Syrie.
+
+2 Il est interdit de fournir, directement ou indirectement, un financement ou une aide
+
+financière, y compris des produits financiers dérivés, ainsi que des produits
+d’assurance et de réassurance, en lien avec les activités visées à l’al. 1.
 Art. 2
 
 Gel des avoirs et des ressources économiques
@@ -105,10 +125,11 @@ Art. 3
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
+a.
 
 2
 
-a.
+2
 
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
@@ -116,10 +137,16 @@ paiement, les dépôts, les créances et reconnaissances de dette, les titres et
 titres de dette, les certificats de titres, les obligations, les titres de créances,
 les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
 les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les
+Introduit par le ch. I de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
+(RO 2011 4483).
+
+Mesures à l’encontre de la Syrie
+
+946.231.172.7
+
 connaissements, les contrats d’assurance, les documents de titrisation de
 parts à des fonds ou à d’autres ressources financières et tout autre instrument
 de financement des exportations;
-
 b.
 
 gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
@@ -136,11 +163,28 @@ gel des ressources économiques: toute action visant à empêcher l’utilisatio
 de ressources économiques afin d’obtenir des avoirs, des biens ou des services de quelque manière que ce soit, y compris par leur vente, leur location
 ou leur hypothèque.
 
-Mesures à l’encontre de la Syrie
+Art. 3a3
+
+Interdiction d’honorer certaines créances
+
+Il est interdit d’honorer les créances des personnes physiques, entreprises et entités
+suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont
+l’exécution a été empêchée ou affectée directement ou indirectement par des mesures imposées par la présente ordonnance:
+a.
+
+l’Etat syrien et toute autorité publique de cet Etat;
+
+b.
+
+les personnes physiques, entreprises et entités citées à l’annexe 2;
+
+c.
+
+les personnes physiques, entreprises et entités agissant selon les instructions
+ou pour le compte d’une personne physique, d’une entreprise et d’une entité
+visée à la let. a ou b.
 
 Art. 4
-
-946.231.172.7
 
 Interdiction d’entrée en Suisse et de transit par la Suisse
 
@@ -148,6 +192,8 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 
 citées à l’annexe 2.
 2 L’Office fédéral des migrations (ODM) peut accorder des exceptions:
+
+3
 
 a.
 
@@ -161,6 +207,15 @@ c.
 
 si la sauvegarde d’intérêts suisses l’exige.
 
+Introduit par le ch. I de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
+(RO 2011 4483).
+
+3
+
+946.231.172.7
+
+Commerce extérieur
+
 Section 2
 
 Exécution et dispositions pénales
@@ -169,7 +224,9 @@ Art. 5
 
 Contrôle et exécution
 
-1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1 et 2.
+1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1, 1a, 2
+
+et 3a.4
 2 L’ODM
 
 surveille l’exécution de l’interdiction d’entrée et de transit prévue à
@@ -191,13 +248,15 @@ coup du gel des avoirs prévu à l’art. 2, al. 1, doivent le déclarer sans d�
 2 La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
+3 Les contrats visés à l’art. 7a doivent être déclarés sans délai au SECO.5
+
 Art. 7
 
 Dispositions pénales
 
-1 Quiconque viole les dispositions des art. 1, 2 ou 4 est puni conformément à l’art. 9
+1 Quiconque viole les dispositions des art. 1, 1a, 2, 3a ou 4 est puni conformément à
 
-LEmb.
+l’art. 9 LEmb.6
 2 Quiconque viole les dispositions de l’art. 6 est puni conformément à l’art. 10
 
 LEmb.
@@ -205,24 +264,62 @@ LEmb.
 
 ordonner des saisies ou des confiscations.
 
-3
-
-946.231.172.7
-
-Section 3
-
-Commerce extérieur
-
-Entrée en vigueur
-
-Art. 8
-La présente ordonnance entre en vigueur le 19 mai 2011.
+4
+5
+6
 
 4
 
+Nouvelle teneur selon le ch. I de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
+(RO 2011 4483).
+Introduit par le ch. I de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
+(RO 2011 4483).
+Nouvelle teneur selon le ch. I de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
+(RO 2011 4483).
+
 Mesures à l’encontre de la Syrie
 
+Section 3
+
+Dispositions finales7
+
+Art. 7a8
+
+Dispositions transitoires concernant la modification
+du 23 septembre 2011
+
 946.231.172.7
+
+1 Les interdictions prévues à l’art. 1a ne s’appliquent pas aux contrats conclus avant
+
+le 24 septembre 2011 pour autant que le contrat visé soit exécuté jusqu’au
+15 novembre 2011.
+2 Elles ne s’appliquent pas non plus à l’achat de pétrole et de produits pétroliers
+
+exportés de Syrie avant le 24 septembre 2011.
+Art. 8
+
+Entrée en vigueur9
+
+La présente ordonnance entre en vigueur le 19 mai 2011.
+
+7
+8
+9
+
+Nouvelle teneur selon le ch. I de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
+(RO 2011 4483).
+Introduit par le ch. I de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
+(RO 2011 4483).
+Introduit par le ch. I de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
+(RO 2011 4483).
+
+5
+
+946.231.172.7
+
+Commerce extérieur
+
 Annexe 1
 (art. 1, al. 2)
 
@@ -230,8 +327,8 @@ Biens susceptibles d’être utilisés à des fins de répression interne
 1
 
 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance
-du 25 février 1998 sur le matériel de guerre (OMG)2 et dans l’annexe 3 de
-l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)3.
+du 25 février 1998 sur le matériel de guerre (OMG)10 et dans l’annexe 3 de
+l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)11.
 
 2
 
@@ -276,19 +373,19 @@ d. pentaérythritol tétranitrate (PETN),
 e. chlorure de picryle,
 f. 2,4,6-trinitrotoluène (TNT).
 
-2
-3
+10
+11
+
+6
 
 RS 514.511
 RS 946.202.1. L’annexe 3 peut être consultée sur le site internet suivant:
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à
 l’exportation > Produits industriels> Bases légales/listes des biens
 
-5
+Mesures à l’encontre de la Syrie
 
 946.231.172.7
-
-Commerce extérieur
 
 4
 
@@ -358,11 +455,11 @@ modifiées de façon à provoquer une douleur physique ou des
 souffrances;
 11.3 poucettes et vis pour les pouces, y compris les poucettes dentelées.
 
-6
-
-Mesures à l’encontre de la Syrie
+7
 
 946.231.172.7
+
+Commerce extérieur
 
 12
 
@@ -398,17 +495,17 @@ la présente liste.
 Technologies spécifiques requises pour la mise au point, la production ou
 l’utilisation des biens cités dans la présente liste.
 
-7
+8
 
 946.231.172.7
 
-Commerce extérieur
+Mesures à l’encontre de la Syrie
 
-Annexe 24
-(art. 2, al. 1 et 4, al. 1)
+Annexe 212
+(art. 2, al. 1, 3a, let. b, et 4, al. 1)
 
-Personnes physiques, entreprises et entités soumises
-aux mesures prévues aux art. 2 et 4
+Personnes physiques, entreprises et entités soumises aux mesures
+prévues aux art. 2, 3a et 4
 A. Personnes physiques
 Nom (et alias éventuels)
 
@@ -478,9 +575,7 @@ contre les manifestants.
 
 6.
 
-4
-
-8
+12
 
 Hafiz Makhluf
 (ou Hafez Makhlouf)
@@ -504,13 +599,16 @@ impliqué dans la répression
 contre les manifestants.
 
 Nouvelle teneur selon le ch. I de l’O du DFE du 9 sept. 2011, en vigueur depuis le
-13 sept. 2011 (RO 2011 4353).
+13 sept. 2011 (RO 2011 4353). Mise à jour selon le ch. II de l’O du 23 sept. 2011,
+en vigueur depuis le 24 sept. 2011 (RO 2011 4483).
+
+9
 
 946.231.172.7
 
-Mesures à l’encontre de la Syrie
-
 Nom (et alias éventuels)
+
+Commerce extérieur
 
 Informations d’identification
 (date et lieu de naissance, numéro
@@ -591,6 +689,8 @@ Faruq Al Shar
 
 né le 10.12.1938
 
+10
+
 Fonction resp. motifs
 
 Chef de la direction de la
@@ -638,11 +738,9 @@ Vice-président; impliqué
 dans la répression contre
 la population civile.
 
-9
-
 946.231.172.7
 
-Commerce extérieur
+Mesures à l’encontre de la Syrie
 
 Nom (et alias éventuels)
 
@@ -756,18 +854,18 @@ et d’assistance pour aider le
 régime syrien à réprimer les
 manifestations en Syrie.
 
-10
-
 Date de naissance:
 1er septembre 1957;
 Lieu de naissance: Yazd,
 Iran.
 
+11
+
 946.231.172.7
 
-Mesures à l’encontre de la Syrie
-
 Nom (et alias éventuels)
+
+Commerce extérieur
 
 Informations d’identification
 (date et lieu de naissance, numéro
@@ -819,6 +917,8 @@ Ayman Jabir
 
 Né à Latakia.
 
+12
+
 Date de naissance: 1963;
 Lieu de naissannce:
 Téhéran, Iran.
@@ -867,11 +967,9 @@ Shabiha. Directement impliqué dans la répression et les
 violences à l’encontre de la
 population civile et la coordination des groupes dépendant de la milice Shabiha.
 
-11
-
 946.231.172.7
 
-Commerce extérieur
+Mesures à l’encontre de la Syrie
 
 Nom (et alias éventuels)
 
@@ -959,14 +1057,12 @@ ministre de la défense,
 envoyé spécial du président
 Bashar Al-Assad.
 
-12
-
 Date de naissance: 1935, à
 Alep
 
-946.231.172.7
+13
 
-Mesures à l’encontre de la Syrie
+946.231.172.7
 
 Nom (et alias éventuels)
 
@@ -994,6 +1090,10 @@ Mohammed Zamrini
 47.
 
 Munir Adanov (Adnuf)
+
+14
+
+Commerce extérieur
 
 Informations d’identification
 (date et lieu de naissance, numéro
@@ -1047,17 +1147,17 @@ et les violences à l’encontre
 de la population civile en
 Syrie.
 
-13
-
 946.231.172.7
 
-Commerce extérieur
+Mesures à l’encontre de la Syrie
 
 Nom (et alias éventuels)
 
 Informations d’identification
 (date et lieu de naissance, numéro
 de passeport/carte d’identité)
+
+Fonction resp. motifs
 
 48.
 
@@ -1127,13 +1227,11 @@ Président du Issam Anbouba
 Est. for agro-industry.
 Apporte un soutien économique au régime syrien.
 
-14
-
-Fonction resp. motifs
+15
 
 946.231.172.7
 
-Mesures à l’encontre de la Syrie
+Commerce extérieur
 
 B. Entreprises et entités
 Nom
@@ -1225,6 +1323,8 @@ directement à la répression.
 
 10. Mada Transport
 
+16
+
 Service de l’Etat syrien participant
 directement à la répression.
 Service de l’Etat syrien participant
@@ -1249,19 +1349,15 @@ régime.
 PO Box 9525, tél.: 00 963
 11 99 62)
 
-15
-
 946.231.172.7
+
+Mesures à l’encontre de la Syrie
 
 Nom
 
 11. Cham Investment
 Group
 12. Real Estate Bank
-
-16
-
-Commerce extérieur
 
 Adresse
 
@@ -1287,3 +1383,60 @@ Entité économique finançant le
 régime.
 Banque d’Etat apportant un soutien
 financier au régime.
+
+17
+
+946.231.172.7
+
+Commerce extérieur
+
+Annexe 313
+(art. 1a, al. 1)
+
+Pétrole et produits pétroliers
+No du tarif
+
+Désignation
+
+2709
+
+Huiles brutes de pétrole ou de minéraux bitumineux
+
+2710
+
+Huiles de pétrole ou de minéraux bitumineux, autres que les huiles
+brutes; préparations non dénommées ni comprises ailleurs, contenant
+en poids 70 % ou plus d’huiles de pétrole ou de minéraux bitumineux et dont ces huiles constituent l’élément de base; déchets d’huile
+
+2711
+
+Gaz de pétrole et autres hydrocarbures gazeux
+
+2712
+
+Vaseline; paraffine, cire de pétrole microcristalline, slack wax,
+ozokérite, cire de lignite, cire de tourbe, autres cires minérales et
+produits similaires obtenus par synthèse ou par d’autres procédés,
+même colorés
+
+2713
+
+Coke de pétrole, bitume de pétrole et autres résidus des huiles de
+pétrole ou de minéraux bitumineux
+
+2714
+
+Bitumes et asphaltes, naturels; schistes et sables bitumineux; asphaltites et roches asphaltiques
+
+2715.0000
+
+Mélanges bitumineux à base d’asphalte ou de bitume naturels, de
+bitume de pétrole, de goudron minéral ou de brai de goudron minéral
+(mastics bitumineux, cut-backs, par exemple)
+
+13
+
+18
+
+Introduite par le ch. III de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
+(RO 2011 4483).
