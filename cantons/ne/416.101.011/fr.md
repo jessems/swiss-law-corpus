@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.101.011"
 title: "Règlement concernant les congés scientifiques"
 lang: "fr"
-version: "2009-11-30"
-source: "https://www.lexfind.ch/tolv/64029/fr"
+version: "2011-09-26"
+source: "https://www.lexfind.ch/tolv/64033/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12240"
 format: "pdf"
 ---
@@ -16,6 +16,9 @@ novembre
 
 Règlement
 concernant les congés scientifiques
+
+Etat au
+26 septembre 2011
 
 Le rectorat,
 vu l’article 54 de la loi sur l’Université (LU), du 5 novembre 20021),
@@ -55,15 +58,13 @@ examens et de la direction des mémoires et des thèses.
 
 Rémunération
 
-Art. 4 1La personne au bénéfice d’un congé scientifique conserve son plein
-traitement durant le congé.
+Art. 43) 1La personne au bénéfice d’un congé scientifique conserve son plein
+traitement durant le congé, sous réserve de l’article 6 ci-dessous
 2
 
 Si une activité rémunérée, en rapport direct avec le congé scientifique est
 envisagée durant le congé, la rémunération y relative est acquise à la
 personne en congé. L’arrêté du Conseil d’Etat sur la rétrocession partielle des
-gains annexes importants est applicable si le gain ainsi réalisé peut être
-considéré comme important.
 o
 
 FO 2009 N 50
@@ -71,10 +72,14 @@ FO 2009 N 50
 RSN 416.10
 2)
 RSN 416.101.01
+3)
+Teneur selon A du 26 septembre 2011 (FO 2011 N° 40) avec effet immédiat
 
 1
 
 416.101.011
+gains annexes importants est applicable si le gain ainsi réalisé peut être
+considéré comme important.
 Budget
 
 Art. 5 1Les décanats des facultés soumettent annuellement au rectorat, en
@@ -95,8 +100,11 @@ CHAPITRE 2
 Les congés scientifiques professoraux
 Durée
 
-Art. 6 La durée du congé professoral est d’un semestre au maximum. Le
-cumul de congés professoraux est exclu.
+Art. 64) 1La durée du congé professoral est d’un semestre à plein traitement
+au maximum ou de deux semestres à 60%.
+2
+
+Le cumul de congés professoraux est exclu.
 
 Périodicité
 
@@ -131,15 +139,18 @@ Procédure
 
 Art. 9 1La demande de congé professoral est adressée au décanat au moins
 six mois avant le début du semestre de congé scientifique.
+4)
+
+2
+
+Teneur selon A du 26 septembre 2011 (FO 2011 N° 40) avec effet immédiat
+
+416.101.011
 2
 
 La demande de congé précise que les conditions énumérées à l’article 8 sont
 remplies et indique les modalités de remplacement prévues. Elle indique
 également si une activité rémunérée est envisagée durant le congé.
-
-2
-
-416.101.011
 3
 
 Le décanat soumet la demande au Conseil des professeurs qui se prononce
@@ -157,16 +168,12 @@ CHAPITRE 3
 Les congés scientifiques post-rectoraux et post-décanaux
 Durée
 
-Art. 10
-
-1
-
-La durée d’un congé post-décanal est au maximum d’un semestre.
-
+Art. 105) 1La durée d’un congé post-décanal est au maximum d’un semestre,
+à plein traitement.
 2
 
-La durée d’un congé post-rectoral est au maximum de deux semestres.
-
+La durée d’un congé post-rectoral est au maximum de deux semestres, à
+plein traitement.
 3
 
 Si les personnes potentiellement concernées par un congé post-décanal ou
@@ -176,12 +183,13 @@ par la loi pour la fonction concernée. La durée maximale du congé est réduit
 proportionnellement.
 Cumul
 
-Art. 11 1Le cumul de congés post-rectoraux et post-décanaux avec un congé
-professoral est possible.
+Art. 116) 1Les congés post-rectoraux et post-décanaux sont cumulables y
+compris avec un congé professoral.
 2
 
 Toutefois, les congés cumulés ne sauraient excéder une durée de deux ans
-au maximum.
+au maximum, peu importe si le traitement est versé entièrement ou non durant
+cette période.
 Exercice du droit
 
 Art. 12 1Les personnes concernées par un congé post-rectoral ou postdécanal exercent leur droit, en général, à l’issue de leur mandat.
@@ -202,7 +210,7 @@ Art. 13 1La demande de congé post-décanal est adressée au décanat au
 moins six mois avant le début du semestre de congé.
 2
 
-La demande de congé précise que les conditions énumérées à l’article 8
+La demande de congé précise que les conditions énumérées à l’article 8,
 lettres b à f sont remplies et indique les modalités de remplacement prévues.
 Elle indique également si une activité rémunérée est envisagée durant le
 congé.
@@ -211,6 +219,15 @@ congé.
 Le décanat soumet la demande au Conseil des professeurs qui se prononce
 sur la légitimité scientifique du projet, sur les modalités de remplacement
 prévues et sur les exigences liées aux plans d’études.
+5)
+6)
+
+Teneur selon A du 26 septembre 2011 (FO 2011 N° 40) avec effet immédiat
+Teneur selon A du 26 septembre 2011 (FO 2011 N° 40) avec effet immédiat
+
+3
+
+416.101.011
 4
 
 Le décanat transmet le dossier avec son préavis au rectorat.
@@ -224,13 +241,9 @@ congé postrectoral
 
 Art. 14 1La demande de congé post-rectoral est adressée au recteur ou à la
 rectrice au moins six mois avant le début du semestre de congé.
-
-3
-
-416.101.011
 2
 
-La demande de congé précise que les conditions énumérées à l’article 8
+La demande de congé précise que les conditions énumérées à l’article 8,
 lettres b, c, e et f sont remplies et indique les modalités de remplacement
 prévues, le cas échéant. Elle indique également si une activité rémunérée est
 envisagée durant le congé.
@@ -272,7 +285,7 @@ Le présent règlement entre en vigueur immédiatement.
 
 2
 
-Conformément à l'article 24 al. 1 lettre b RGOU, le Conseil de l'Université
+Conformément à l'article 24, alinéa 1, lettre b RGOU, le Conseil de l'Université
 s'est prononcé sur le présent règlement, lors de sa séance du 27 octobre
 2009.
 3
