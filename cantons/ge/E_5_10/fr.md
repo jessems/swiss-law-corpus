@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 5 10"
 title: "Loi sur la procédure administrative"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/174041/fr"
+version: "2011-09-27"
+source: "https://www.lexfind.ch/tolv/174042/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31296"
 format: "pdf"
 ---
@@ -83,13 +83,14 @@ ascendant ou un descendant majeur, respectivement par un avocat ou par un autre 
 3 Les collectivités et autres personnes de droit public peuvent en outre se faire représenter par les membres de leurs autorités ou organes ainsi que par les membres de leur personnel.
 4 Les parties peuvent également se faire assister dans toutes les phases de la procédure par 3 personnes au plus.
 Art. 10 Assistance juridique
-1 Les avocats et les avocats-stagiaires sont tenus lorsqu’ils en sont requis, de représenter dans une procédure contentieuse portée devant une juridiction administrative une partie dont
-les revenus ou la fortune ne sont pas suffisants pour couvrir les frais d’une procédure.
+1 Les avocats sont tenus, lorsqu’ils en sont requis, de représenter dans une procédure contentieuse portée devant une juridiction administrative une partie dont les revenus ou la
+fortune ne sont pas suffisants pour couvrir les frais d’une procédure. (22)
 2 Le président du Tribunal civil accorde l’assistance juridique sur sa demande à toute personne physique dont la fortune ou les revenus ne sont pas suffisants pour couvrir les frais
 d’une procédure administrative ou pour lui assurer l’aide et les conseils d’un avocat ou d’un avocat stagiaire lorsque ceux-ci sont nécessaires. L’assistance juridique peut être refusée si
 les prétentions ou les moyens sont manifestement mal fondés.(19)
 3 En cas de refus ou de retrait de l’assistance juridique, la personne qui l’a sollicitée peut recourir par écrit dans les 30 jours dès la notification de la décision auprès du président de la
 Cour de justice. En règle générale, le recourant est entendu.(19)
+4 Les dispositions règlementaires édictées par le Conseil d’Etat en matière d’assistance juridique s’appliquent pour le surplus. (22)
 
 Titre II Règles générales de procédure
 
@@ -149,9 +150,9 @@ f) s’ils pourraient être prévenus de toute autre manière, notamment en rais
 3 Les juges, les membres des juridictions et les membres du personnel des juridictions qui se trouvent dans un cas de récusation sont tenus d’en informer sans délai le président de
 leur juridiction.
 4 La demande de récusation doit être présentée sans délai et par écrit à la juridiction compétente.
-5 La décision sur la récusation d’un juge, d’un membre d’une juridiction ou d’un membre du personnel d’une juridiction est prise par la juridiction siégeant en séance plénière; l’article 30
-de la loi sur l’organisation judiciaire, du 26 septembre 2010, s’applique. Si la demande de récusation vise un juge titulaire, un membre d’une juridiction et un membre du personnel
-d’une juridiction, ce dernier ne peut participer à la décision.
+5 La décision sur la récusation d’un juge, d’un membre d’une juridiction ou d’un membre du personnel d’une juridiction est prise par une délégation de 3 juges, dont le président ou le
+vice-président et 2 juges titulaires; l’article 30 de la loi sur l’organisation judiciaire, du 26 septembre 2010, s’applique. Si la demande de récusation vise un juge titulaire, un membre
+d’une juridiction ou un membre du personnel d’une juridiction, ce dernier ne peut participer à la décision.(22)
 Art. 15B(19) Violation des dispositions sur la récusation
 1 Les opérations auxquelles a participé une personne tenue de se récuser sont annulées si une partie le demande au plus tard 5 jours après avoir eu connaissance du motif de
 récusation.
@@ -172,10 +173,18 @@ dernier mois, le délai expire le dernier jour dudit mois.
 4 Les écrits doivent parvenir à l’autorité ou être remis à son adresse à un bureau de poste suisse ou à une représentation diplomatique ou consulaire suisse au plus tard le dernier jour
 du délai avant minuit.
 5 Les délais sont réputés observés lorsqu’une partie s’adresse par erreur en temps utile à une autorité incompétente.
+Art. 17A(22) Suspension des délais
+
+1 Les délais en jours ou en mois fixés par la loi ou par l’autorité ne courent pas :
+a) du 7 e jour avant Pâques au 7 e jour après Pâques inclusivement;
+b) du 15 juillet au 15 août inclusivement;
+c) du 18 décembre au 2 janvier inclusivement.
+2 Cette règle ne s’applique pas dans :
+a) les procédures en matière de votations et d’élections;
+b) les procédures en matière de marchés publics.
 
 Chapitre III Etablissement des faits
 Section 1 Principes
-
 Art. 18 Procédure écrite
 La procédure administrative est en principe écrite, toutefois si le règlement et la nature de l’affaire le requièrent, l’autorité peut procéder oralement.
 Art. 18A(18) Communication électronique
@@ -208,9 +217,7 @@ réservées.
 Art. 21 Mesures provisionnelles
 1 L’autorité peut d’office ou sur requête ordonner des mesures provisionnelles en exigeant au besoin des sûretés.
 2 Ces mesures sont ordonnées par le président s’il s’agit d’une autorité collégiale ou d’une juridiction administrative.
-Art. 21A(19) Conciliation
-1 Les juridictions administratives peuvent en tout temps procéder à une tentative de conciliation.
-2 Elles peuvent déléguer un de leurs magistrats à cet effet.
+Art. 21A(22)
 
 Section 2 Coopération des parties
 Art. 22 Coopération des parties
@@ -258,7 +265,6 @@ b) les autorités administratives qui sont chargées d’instruire des procédur
 c) les juridictions administratives.
 2 L’autorité cite les témoins par écrit. (6)
 3 La citation mentionne le droit du témoin à être indemnisé et les conséquences du défaut.
-
 Art. 29 Défaut des témoins
 1 Le témoin cité qui, sans justifier de son absence, ne paraît pas à l’audience à laquelle il a été convoqué, peut être condamné à une amende n’excédant pas 1 000 F.
 2 Si cité à nouveau il est encore défaillant, il est condamné à une amende n’excédant pas 3 000 F, ainsi qu’en procédure contentieuse aux frais et dépens causés par ses absences et,
@@ -333,6 +339,7 @@ Art. 42 Participation des parties à l’administration des preuves
 2 Lors de l’audition des témoins, les parties présentes ne peuvent ni interrompre les témoins, ni les interroger elles-mêmes. Elles peuvent proposer des questions sur l’admission
 desquelles statue l’autorité chargée de l’audition.
 3 Chaque partie peut exiger l’inscription au procès-verbal du refus de poser une question.
+
 4 Les parties ont également la possibilité de s’exprimer sur le libellé des questions à poser et de proposer des modifications de la mission en cas d’expertise destinée à établir des faits
 contestés. De même, elles ont le droit, sous réserve des dispositions de l’article 45, de prendre connaissance des renseignements écrits ou des pièces que l’autorité recueille auprès de
 tiers ou d’autres autorités lorsque ceux-ci sont destinés à établir des faits contestés et servant de fondement à la décision administrative.
@@ -343,7 +350,6 @@ s’exprimer et proposer les contre-preuves avant que la décision ne soit prise
 Art. 43 Exceptions
 L’autorité n’est pas tenue d’entendre les parties avant de prendre :
 a) une décision par laquelle elle fait entièrement droit à leurs conclusions concordantes;
-
 b) une mesure d’exécution;
 c) une décision incidente qui n’est pas séparément susceptible de recours;
 d) d’autres décisions lorsqu’il y a péril en la demeure.
@@ -398,7 +404,7 @@ Art. 51 Procédure
 1 La réclamation est formée par écrit avec indication des motifs ainsi que des moyens de preuves éventuels.
 2 La réclamation a effet suspensif. Les dispositions de l’article 66, alinéa 2, sont réservées.
 3 A qualité pour former réclamation celui qui a qualité pour recourir.
-4 La réclamation doit être formée dans les 30 jours dès la notification de la décision. Les dispositions de l’article 63, alinéas 2 à 5, sont applicables par analogie.
+4 La réclamation doit être formée dans les 30 jours dès la notification de la décision. Les dispositions de l’article 62, alinéas 2 à 5, sont applicables par analogie. (22)
 Art. 52 Délais pour statuer
 1 La nouvelle décision doit être prise dans les 60 jours dès la réception de la réclamation.
 2 Si les circonstances l’exigent, l’autorité peut statuer dans un délai plus long; l’administré doit être informé par écrit de cet ajournement et de ses raisons avant l’expiration du premier
@@ -414,6 +420,7 @@ c) l’effet suspensif a été retiré.
 Art. 54 Exécution des décisions de nature non pécuniaire
 1 Les autorités administratives exécutent ou font exécuter leurs propres décisions.
 2 Les décisions prises par les juridictions administratives sont exécutées par l’autorité administrative compétente en première instance.
+
 3 En dehors des cas où l’exécution forcée a lieu en conformité de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889, les autorités d’exécution peuvent au besoin
 requérir les agents de la force publique.
 Art. 55 Exécution des décisions de nature pécuniaire
@@ -422,7 +429,6 @@ jugements exécutoires au sens de l’article 80 de la loi citée à l’article
 2 Les dispositions du concordat intercantonal sur l’entraide judiciaire pour l’exécution des prétentions de droit public, du 21 janvier 1977, sont réservées.
 Art. 56 Autres moyens
 1 Pour l’exécution des autres décisions, l’autorité peut recourir :
-
 a) à l’exécution aux frais de l’obligé par l’autorité ou par un tiers mandaté; ces frais sont fixés par une décision spéciale;
 b) à l’exécution directe contre la personne de l’obligé ou de ses biens;
 c) à la privation d’avantages administratifs et aux autres contraintes ou sanctions administratives prévues par la loi;
@@ -472,14 +478,7 @@ distribution.(15)
 5 Lorsqu’une personne à qui une décision devait être notifiée ne l’a pas reçue, sans sa faute, le délai de recours court du jour où cette personne a eu connaissance de la décision. (15)
 6 Une partie peut recourir en tout temps pour déni de justice ou retard non justifié si l’autorité concernée ne donne pas suite rapidement à la mise en demeure prévue à l’article 4, alinéa
 4.(10)
-Art. 63(19) Suspension des délais
-1 Les délais en jours ou en mois fixés par la loi ou par l’autorité ne courent pas :
-a) du 7 e jour avant Pâques au 7 e jour après Pâques inclusivement;
-b) du 15 juillet au 15 août inclusivement;
-c) du 18 décembre au 2 janvier inclusivement.
-2 Cette règle ne s’applique pas dans :
-a) les procédures en matière de votations et d’élections;
-b) les procédures en matière de marchés publics.
+Art. 63(22)
 Art. 64 Acte de recours
 1 Le recours est formé par écrit et adressé à la juridiction administrative appelée à en connaître.
 2 Le recours adressé à une autorité incompétente est transmis d’office à la juridiction administrative compétente et le recourant en est averti. L’acte est réputé déposé à la date à
@@ -490,6 +489,34 @@ Art. 65 Contenu
 saisie impartit un bref délai au recourant pour satisfaire à ces exigences, sous peine d’irrecevabilité.
 3 Sur demande motivée du recourant dont le recours répond aux exigences des alinéas 1 et 2, la juridiction saisie peut l’autoriser à compléter l’acte de recours et lui impartir à cet effet
 un délai supplémentaire convenable.
+
+Chapitre IA(22) Conciliation
+Art. 65A(22) En général
+1 Les juridictions administratives peuvent en tout temps procéder à une tentative de conciliation.
+2 Elles peuvent déléguer un de leurs magistrats à cet effet.
+Art. 65B(22) Conciliation en matière d’égalité
+1 Dans les procédures en matière d’égalité au sens de la loi fédérale en matière d’égalité entre femmes et hommes, du 24 mars 1995, il est procédé, dès réception du recours, à une
+tentative de conciliation, sauf si le recourant déclare d’emblée y renoncer. Les exigences de l’article 65, alinéa 2, ne sont pas applicables.
+2 Si le recourant a renoncé à la tentative de conciliation prévue par l’alinéa 1, il peut, de même que toute partie si le recourant ne s’y oppose pas, demander jusqu’au terme de
+l’instruction du recours qu’il soit procédé à une telle tentative.
+3 La conciliation est tentée par le Tribunal administratif de première instance, à qui le dossier est transmis sans délai à cet effet.
+4 Le Tribunal administratif de première instance siège dans la composition d’un juge, qui le préside, et de 2 juges assesseurs, un homme et une femme, de formation juridique. En
+
+dérogation à l’article 6, alinéa 1, lettre f, de la loi sur l’organisation judiciaire, du 26 septembre 2010, les juges assesseurs peuvent être pris parmi les conciliateurs-assesseurs institués
+par l’article 7 de la loi sur le Tribunal des prud’hommes, du 11 février 2010.
+5 Les parties comparaissent en personne. Le Tribunal administratif de première instance s’efforce de les amener à un accord. Il peut proposer toute solution propre à régler le litige. La
+procédure est confidentielle.
+6 Lorsque la tentative de conciliation aboutit, le Tribunal administratif de première instance consigne l’accord dans un procès-verbal, lequel est soumis à sa signature et à celle des
+parties. Chaque partie en reçoit une copie.
+7 La transaction a les effets d’une décision entrée en force. Sauf accord contraire, elle emporte retrait du recours. La juridiction administrative saisie du recours renonce dans la règle à
+condamner les parties à des frais, émoluments ou indemnités de procédure.
+8 Lorsque la tentative de conciliation échoue, la juridiction administrative saisie du recours impartit au recourant un délai pour compléter son recours.
+Art. 65C(22) Conciliation hors procédure
+1 Indépendamment de toute procédure, toute personne qui subit ou risque de subir une discrimination au sens des articles 3 et 4 de la loi fédérale sur l’égalité entre femmes et
+hommes, du 24 mars 1995, peut saisir le Tribunal administratif de première instance.
+2 L’article 65B, alinéas 3 à 6, s’applique par analogie.
+3 Les parties peuvent se faire assister par un avocat, un mandataire professionnellement qualifié ou une personne de confiance.
+4 La procédure est gratuite.
 
 Chapitre II Effets et instruction du recours
 Art. 66 Effet suspensif
@@ -504,7 +531,6 @@ donne connaissance à l’autorité de recours.
 Art. 68 Nouveaux moyens
 Sauf exception prévue par la loi, le recourant peut invoquer des motifs, des faits et des moyens de preuves nouveaux qui ne l’ont pas été dans les précédentes procédures.
 Art. 69 Pouvoir de décision
-
 1 La juridiction administrative chargée de statuer est liée par les conclusions des parties. Elle n’est en revanche pas liée par les motifs que les parties invoquent.
 2 Toutefois, sur recours adressé au Conseil d’Etat, à l’un de ses départements ou à la chancellerie, ainsi qu’aux instances hiérarchiques supérieures des communes, établissements et
 corporations de droit public, l’autorité peut modifier la décision au détriment du recourant. Elle doit cependant l’en aviser préalablement en indiquant les motifs qui peuvent justifier une
@@ -581,7 +607,7 @@ Art. 83 Décision
 Art. 84 Interprétation
 1 A la demande d’une partie, la juridiction qui a statué interprète sa décision, lorsqu’elle contient des obscurités ou des contradictions dans le dispositif ou entre le dispositif et les
 considérants.
-2 La demande d’interprétation doit être présentée dans les délais prévus à l’article 63 pour les recours.
+2 La demande d’interprétation doit être présentée dans les délais prévus à l’article 62 pour les recours. (22)
 3 Un nouveau délai de recours commence à courir dès l’interprétation.
 Art. 85 Rectification
 La juridiction qui a statué peut rectifier, en tout temps, les fautes de rédaction et les erreurs de calcul.
@@ -592,7 +618,8 @@ Art. 86(15) Avances et sûretés
 suffisant.(19)
 2 Si l'avance n'est pas faite dans le délai imparti, la juridiction déclare le recours irrecevable.
 Art. 87 Frais et émoluments
-1 La juridiction administrative qui rend la décision statue sur les frais de procédure et émoluments.
+1 La juridiction administrative qui rend la décision statue sur les frais de procédure et émoluments. En règle générale, l’Etat, les communes et les institutions de droit public ne peuvent
+se voir imposer de frais de procédure si leurs décisions font l’objet d’un recours.(22)
 2 La juridiction administrative peut, sur requête, allouer à la partie ayant entièrement ou partiellement gain de cause, une indemnité pour les frais indispensables causés par le recours.
 3 La juridiction administrative statue dans les limites établies par règlement du Conseil d’Etat et cela conformément au principe de proportionnalité.
 4 Les frais de procédure, émoluments et indemnités arrêtés par la juridiction administrative peuvent faire l’objet d’une réclamation dans le délai de 30 jours dès la notification de la
@@ -632,6 +659,7 @@ La chambre des assurances sociales de la Cour de justice (19) peut réformer au 
 préalablement donner aux parties l'occasion de se prononcer ou de retirer le recours.
 Art. 89F(9) Délai pour statuer
 La décision de la chambre des assurances sociales de la Cour de justice (19) doit intervenir dans un délai de 4 mois dès la clôture de l'instruction.
+
 Art. 89G(9) Communication des arrêts
 1 Les arrêts rendus par la chambre des assurances sociales de la Cour de justice (19) sont communiqués à l'Office fédéral des assurances sociales dans les causes relevant de la loi
 fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959, de la loi fédérale sur les prestations
@@ -647,20 +675,17 @@ indispensable.
 3 Une indemnité est allouée au recourant qui obtient gain de cause.
 4 En dérogation à l'alinéa 1, les procédures portant sur l'octroi ou le refus de prestations fondées sur la loi fédérale sur l'assurance-invalidité, du 19 juin 1959, sont soumises à des frais
 de justice. Ces frais sont fixés par règlement du Conseil d'Etat.(12)
-5 Les mêmes règles s’appliquent aux procédures devant le Tribunal administratif de première instance, lorsqu’elles sont susceptibles d’être portées en deuxième instance devant la
-chambre des assurances sociales de la Cour de justice.(20)
 Art. 89I(9) Révision
 1 Les demandes en révision sont formées conformément à l'article 89B.
-2 Est applicable l'article 61, lettre i, de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, pour les causes visées à l'article 56V, alinéa 1, de la loi
-sur l'organisation judiciaire du 22 novembre 1941.
-3 Est applicable l'article 80 de la présente loi pour les causes visées à l'article 56V, alinéa 2, de la loi sur l'organisation judiciaire, du 22 novembre 1941.
+2 Est applicable l'article 61, lettre i, de la loi fédérale sur la partie générale du droit des assurances sociales, du 6 octobre 2000, pour les causes visées à l'article 134, alinéa 1, de la loi
+sur l’organisation judiciaire, du 26 septembre 2010.(22)
+3 Est applicable l'article 80 de la présente loi pour les causes visées à l'article 134, alinéa 3, de la loi sur l’organisation judiciaire, du 26 septembre 2010. (22)
 
 Titre V Dispositions finales et transitoires
 Art. 90 Clause abrogatoire
 La loi instituant un code de procédure administrative, du 6 décembre 1968, est abrogée.
 Art. 91 Entrée en vigueur
 Le Conseil d’Etat fixe la date d’entrée en vigueur de la présente loi.
-
 Art. 92 Dispositions transitoires
 1 La présente loi n’est applicable ni aux procédures pendantes devant les autorités administratives au moment de son entrée en vigueur, ni aux recours, réclamations ou actions
 pendants devant les juridictions administratives au moment de son entrée en vigueur. Dans ces procédures, les anciennes règles sont applicables.
@@ -736,9 +761,11 @@ vigueur
 
 28.11.2010
 01.01.2011
+27.05.2011
 
 01.01.2011
 01.01.2011
+27.09.2011
 
 Modifications :
 1. a. : 62 (ATF non publié)
@@ -771,3 +798,6 @@ Remplacement de « Tribunal des assurances sociales » par « chambre des assura
 89F, 89G/1, 89H/1
 20. n. : 89H/5
 21. n.t. : rectification selon 7C/1, B 2 05 (18A/6)
+22. n. : 10/4, 17A, chap. IA du titre IV, 65A, 65B, 65C;
+n.t. : 10/1, 15A/5, 51/4, 84/2, 87/1, 89I/2, 89I/3;
+a. : 21A, 63, 89H/5
