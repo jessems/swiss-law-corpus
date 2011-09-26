@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05"
 title: "Loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/175298/fr"
+version: "2011-09-27"
+source: "https://www.lexfind.ch/tolv/175299/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31408"
 format: "pdf"
 ---
@@ -180,7 +180,7 @@ de services, du 18 septembre 1992, sont réservées.
 Chapitre IV Relations du travail
 Section 1 Observation du marché du travail
 Art. 18 Autorité compétente
-Le conseil de surveillance du marché de l'emploi institué par la loi sur le service de l'emploi et la location de services, du 18 septembre 1992 (ci-après : le conseil de surveillance) est
+Le conseil de surveillance du marché de l'emploi institué par la loi sur le service de l'emploi et la location de services, du 18 septembre 1992 (ci‑après : conseil de surveillance) est
 l'autorité compétente en matière de politique générale du marché du travail.
 Art. 19 Observatoire du marché du travail
 1 Il est constitué un observatoire du marché du travail (ci-après : l'observatoire), rattaché au conseil de surveillance. Il est composé :
@@ -218,8 +218,8 @@ l'accomplissement de leurs tâches légales. Ils sont soumis pour le surplus au 
 
 Section 2 Conditions de travail et prestations sociales en usage
 Art. 23 Constatation des usages
-1 L'office est l'autorité compétente chargée d'établir les documents qui reflètent les conditions de travail et prestations sociales en usage à Genève (ci-après : les usages), sur la base
-des directives émises par le conseil de surveillance.
+1 L'office est l'autorité compétente chargée d'établir les documents qui reflètent les conditions de travail et prestations sociales en usage à Genève (ci-après : usages), sur la base des
+directives émises par le conseil de surveillance.
 2 Pour constater les usages, l'office se base notamment sur les conventions collectives de travail, les contrats-type de travail, les résultats de données recueillies ou d'enquêtes
 menées auprès des entreprises, les travaux de l'observatoire, ainsi que sur les statistiques disponibles en la matière.
 3 Sauf exception reconnue par le conseil de surveillance, les conventions collectives de travail qui ont fait l'objet d'une décision d'extension sont réputées constituer les usages du
@@ -306,8 +306,10 @@ souhaitent fournir une prestation de service en Suisse d'une durée inférieure 
 Art. 38B(4) Contrôle
 Sur requête de l'office ou des commissions paritaires, les prestataires de services indépendants doivent, par pièces, fournir la preuve de leur statut d'indépendant.
 
-Section 6(7)
-Art. 39(7)
+Section 6(9) Secrétariat de la chambre des relations collectives de travail
+Art. 39(9) Compétences de l’office
+1 L’office assure le secrétariat de la chambre des relations collectives de travail.
+2 La loi concernant la Chambre des relations collectives de travail, du 29 avril 1999, est applicable.
 
 Chapitre IVA(4) Lutte contre le travail au noir
 Section 1(4) Autorités compétentes
@@ -335,10 +337,10 @@ Section 2(4) Contrôle
 Art. 39F(4) Objet
 1 Le contrôle en matière de lutte contre le travail au noir vise notamment à détecter et à sanctionner :
 a) l'occupation de travailleurs non déclarés aux assurances sociales obligatoires;
+
 b) l'exécution non déclarée de travaux par des travailleurs percevant des prestations de l'assurance-chômage, d'une autre assurance ou de l'aide sociale;
 c) l'exécution de travaux dans le cadre d'un contrat de travail non désigné comme tel, avec pour effet de contourner toutes les dispositions légales (indépendance fictive);
 d) l'occupation de travailleurs étrangers en infraction aux dispositions du droit des étrangers;
-
 e) la non-déclaration de travailleurs aux autorités fiscales en infraction à l'obligation légale de déclaration.
 2 Sauf dispositions contraires du droit fédéral, le sous-traitant engage sa responsabilité au même titre que s'il était employeur principal.
 Art. 39G(4) Exécution
@@ -418,9 +420,9 @@ Sont abrogées :
 a) la loi instituant un service des relations du travail, du 6 octobre 1943;
 b) la loi d'application de la loi fédérale permettant d'étendre le champ d'application de la convention collective de travail, du 24 mai 1957;
 c) la loi d'application de la loi fédérale sur le travail, du 8 janvier 1966.
+
 Art. 51 Entrée en vigueur
 La présente loi entre en vigueur le lendemain de sa promulgation dans la Feuille d'avis officielle, à l'exception des dispositions suivantes dont l'entrée en vigueur est fixée au 1 er juin
-
 2004 :
 a) article 19, alinéa 4, lettre e;
 b) article 20;
@@ -461,6 +463,7 @@ n.t. : 12°cons.
 6. a. : 9°cons., 1/1b (d. : 1/1c-f >> 1/1b-e), 6/4, chap. III ( d. : chap. IIIA >> chap. III), 17, 48/1b ( d. : 48/1c-g >> 48/1b-f)
 7. a. : section 6 du chap. IV, 39
 8. n.t. : rectification selon 7C/1, B 2 05 (47/1)
+9. n. : section 6 du chap. IV, 39
 
 30.05.2006
 17.11.2006
@@ -476,8 +479,10 @@ n.t. : 12°cons.
 28.05.2010
 28.11.2010
 01.01.2011
+27.05.2011
 
 01.01.2011
 16.12.2010
 01.01.2011
 01.01.2011
+27.09.2011
