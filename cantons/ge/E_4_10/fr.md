@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/170217/fr"
+version: "2011-09-27"
+source: "https://www.lexfind.ch/tolv/170218/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30922"
 format: "pdf"
 ---
@@ -98,8 +98,7 @@ zb) prolonger l’assistance de probation, prolonger les règles de conduite et 
 zc) ordonner l’interruption puis la reprise de l’exécution de la peine privative de liberté ou de la mesure entraînant une privation de liberté (art. 92 CP);
 zd) recevoir le rapport constatant l’inobservation, l’impossibilité d’exécuter ou la contingence de l’assistance de probation ou des règles de conduite, puis prolonger le délai
 d’épreuve, lever l’assistance de probation, en ordonner une nouvelle, modifier les règles de conduite, les révoquer, en imposer de nouvelles, révoquer le sursis et ordonner la
-réintégration dans l’exécution de la peine ou de la mesure (art. 95, al. 3 à 5, CP);
-ze) remplacer plusieurs peines privatives de liberté par une peine d’ensemble (art. 344, al. 2, CP).
+réintégration dans l’exécution de la peine ou de la mesure (art. 95, al. 3 à 5, CP).
 
 Chapitre II Autres autorités
 Art. 4 Commission d’évaluation de la dangerosité
@@ -107,8 +106,8 @@ Art. 4 Commission d’évaluation de la dangerosité
 a) exprimer son point de vue sur la libération conditionnelle de l’exécution d’une mesure thérapeutique institutionnelle et sur la levée d’une telle mesure (art. 62d, al. 2, CP);
 b) exprimer son point de vue sur la libération conditionnelle de l’exécution d’un internement et sur la réalisation des conditions d’un traitement thérapeutique institutionnel (art.
 64b, al. 2, lettre c, CP);
-
 c) apprécier le caractère dangereux pour la collectivité du détenu qui a commis un crime visé à l’article 64, alinéa 1, CP, lorsque l’autorité d’exécution ne peut se prononcer d’une
+
 manière catégorique sur cette question (art. 75a, al. 1, et 90, al. 4bis, CP).
 2 La commission entend le condamné. Elle peut toutefois renoncer à son audition en motivant ce choix.
 3 La commission est composée :
@@ -117,6 +116,7 @@ b) de 3 fonctionnaires rattachés à l’office pénitentiaire, nommés par le C
 c) de 3 psychiatres, nommés par le Conseil d’Etat.
 4 Elle siège dans la composition d’un magistrat du Ministère public, d’un fonctionnaire rattaché à l’office pénitentiaire et d’un psychiatre.
 5 En cas d’empêchement ou de récusation de l’ensemble des commissaires titulaires issus du même corps, leur autorité de nomination désigne un suppléant.
+6 Siégeant en séance plénière, la commission adopte un règlement de fonctionnement. Ce dernier est publié au recueil systématique de la législation genevoise. (1)
 Art. 5 Département de la sécurité, de la police et de l’environnement
 1 Le département de la sécurité, de la police et de l’environnement est l’autorité d’exécution compétente pour :
 a) fixer au condamné un délai pour le paiement de la peine pécuniaire ou de l’amende, autoriser le paiement par acomptes, prolonger les délais octroyés, exiger le paiement
@@ -192,12 +192,11 @@ compétence.
 contraventions.
 4 Aux fins d'application de la procédure ordinaire, le Ministère public peut dessaisir le service des contraventions tant que celui-ci n'a pas rendu d'ordonnance pénale (art. 357, al. 2,
 CPP) ou d'ordonnance de classement (art. 357, al. 3, CPP).
-5 Dans la procédure judiciaire consécutive à une opposition à son ordonnance pénale, l'autorité administrative compétente en matière de contraventions a la qualité de partie.
 Art. 12 Jonction de procédures
 La jonction de plusieurs procédures pénales (art. 29 et 30 CPP) a pour effet de proroger la compétence en faveur de la juridiction de jugement habilitée à prononcer la sanction la plus
 grave.
-
 Art. 13 Langue de la procédure
+
 La langue de la procédure est le français (art. 67, al. 1, CPP).
 Art. 14 Chronique judiciaire
 La loi sur l’organisation judiciaire, du 26 septembre 2010, et ses dispositions d’exécution régissent l’accréditation des chroniqueurs judiciaires et définissent leurs droits et leurs devoirs
@@ -279,7 +278,6 @@ b) le directeur de l'institution de santé, au sens de l'article 100 de la loi s
 Art. 32 Surveillance de la correspondance par poste et télécommunication et autres mesures techniques de surveillance
 En cas de surveillance d’une personne appartenant à l’une des catégories professionnelles énumérées aux articles 170 à 173 CPP, le tri des informations qui n’ont pas de rapport avec
 l’objet de l’enquête ni avec le motif pour lequel la personne concernée est soumise à surveillance est exécuté sous la direction du Tribunal des mesures de contrainte (art. 271, al. 1,
-
 phr. 1, et 281, al. 4, CPP).
 
 Chapitre VI Procédure préliminaire
@@ -291,6 +289,11 @@ Art. 34 Administration des preuves par le Ministère public
 CPP).
 2 L’opposition n’est recevable que si elle est manifestée avant le début de l’exécution de l’acte.
 3 Les collaborateurs scientifiques du Ministère public peuvent assister et participer à l’administration des preuves par les magistrats du Ministère public.
+Art. 34A(1) Médiation
+1 En lieu et place d’une conciliation (art. 316, al. 1, phr. 1, et al. 2, CPP), le Ministère public peut inviter le prévenu et le plaignant ou le lésé à engager une médiation au sens des articles
+66 et suivants de la loi sur l’organisation judiciaire, du 26 septembre 2010.
+2 L’article 316, alinéa 3, CPP s’applique par analogie.
+3 Le Ministère public peut également procéder selon l’alinéa 1 lorsqu’une exemption de peine au titre de l’absence d’intérêt à punir selon l’article 52 CP entre en ligne de compte.
 
 Chapitre VII Procédures spéciales
 Art. 35 Procédure pénale en matière de contraventions
@@ -332,11 +335,13 @@ b) recouvrer les prestations financières (art. 442, al. 3, CPP).
 4 La loi sur la procédure administrative, du 12 septembre 1985, s’applique (art. 439, al. 1, CPP).
 Art. 41 Tribunal d’application des peines et des mesures
 Le Tribunal d’application des peines et des mesures statue dans les cas visés à l’article 3 (art. 439, al. 1, CPP).
-Art. 42 Chambre pénale d’appel et de révision de la Cour de justice
-1 La chambre pénale d’appel et de révision de la Cour de justice connaît des recours dirigés contre les décisions rendues par le département de la sécurité, de la police et de
-l’environnement, ses offices et ses services conformément à l’article 40 (art. 439, al. 1, CPP). Les articles 379 à 397 CPP s’appliquent par analogie.
-2 Elle connaît en outre des appels dirigés contre les jugements rendus par le Tribunal d’application des peines et des mesures conformément à l’article 41 (art. 439, al. 1, CPP). Les
-articles 379 à 392 et 398 à 409 CPP s’appliquent.
+Art. 42(1) Cour de justice
+1 La chambre pénale de recours de la Cour de justice connaît des recours dirigés contre :
+a) les décisions rendues par le département de la sécurité, de la police et de l’environnement, ses offices et ses services conformément à l’article 40 (art. 439, al. 1, CPP), les
+articles 379 à 397 CPP s’appliquant par analogie;
+b) les ordonnances, les décisions et les actes de procédure du Tribunal d’application des peines et des mesures statuant conformément à l’article 41 (art. 439, al. 1, CPP).
+2 La chambre pénale d’appel et de révision de la Cour de justice connaît des appels dirigés contre les jugements du Tribunal d’application des peines et des mesures statuant
+conformément à l’article 41 (art. 439, al. 1, CPP).
 Art. 43 Publications officielles
 1 L’autorité en charge de la procédure est compétente pour procéder aux publications officielles nécessaires (art. 444 CPP).
 2 A défaut, la dernière autorité saisie de la procédure est compétente.
@@ -358,13 +363,13 @@ c) ordonner l’interruption puis la reprise de l’exécution d’une peine pri
 lettre i, DPMin).
 Art. 45 Tribunal des mineurs
 Le Tribunal des mineurs exerce les attributions de l’autorité de jugement (art. 10 à 15, 18, al. 1, phr. 2, 21, 22, 23, al. 1 à 3 et 6, 24, al. 1 et 4, 25, 26, 31, al. 1 à 3 et 5, 32, al. 3 et 4, 34 et
+
 35 DPMin) dans le cadre des débats (art. 34, al. 1, 2 et 4, PPMin).
 Art. 46 Commission d’évaluation de la dangerosité
 La commission d’évaluation de la dangerosité visée à l’article 4 est compétente pour donner son point de vue sur la libération conditionnelle d’un mineur condamné à une peine privative
 de liberté pour une infraction commise alors qu’il avait 16 ans ou plus (art. 28, al. 3, DPMin).
 
 Titre V Application de la loi fédérale sur la procédure pénale applicable aux mineurs (PPMin)
-
 Art. 47 Infractions de droit cantonal
 Les infractions prévues par la législation genevoise et commises par un mineur (art. 3, al. 1, DPMin; art. 1 PPMin) sont poursuivies et jugées conformément à la PPMin, appliquée à titre
 de droit cantonal supplétif, ainsi qu’à ses dispositions cantonales d’application.
@@ -440,6 +445,7 @@ a) le Tribunal d’application des peines et des mesures;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs a été appliquée (art. 3, al. 1, DPMin; art. 1 PPMin).
 2 La procédure est réglée par les articles 363 à 365 CPP.
 Art. 63 Mandataire d’office
+
 Sous réserve de la compétence de l’office fédéral, le mandataire d’office est désigné (art. 21, al. 1, phr. 2, EIMP) par :
 a) le Ministère public;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin).
@@ -525,6 +531,7 @@ b) recevoir de l’office fédéral le dossier de la procédure pénale étrang�
 Chapitre V Délégation de l’exécution des décisions pénales
 Section 1 Délégation à l’étranger
 Art. 78 Requête à l’office fédéral
+
 La présentation à un Etat étranger d’une demande d’exécution d’une décision pénale suisse est requise auprès de l’office fédéral (art. 30, al. 2, EIMP) par :
 a) le Ministère public;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs a été appliquée (art. 3, al. 1, DPMin; art. 1 PPMin).
@@ -532,21 +539,24 @@ b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs a �
 Section 2 Délégation à la Suisse
 Art. 79 Procédure pénale des majeurs
 1 Le Ministère public est compétent pour :
-
 a) conférer avec l’office fédéral sur l’acceptation d’une demande étrangère d’exécution (art. 104, al. 1, phr. 1, EIMP);
 b) recevoir de l’office fédéral le dossier de la procédure pénale étrangère (art. 104, al. 1, phr. 2, EIMP).
 2 Le Tribunal d’application des peines et des mesures est compétent pour prononcer l’exequatur de la décision pénale étrangère (art. 105 et 106, al. 1, 2 et 3, phr. 1, EIMP). Les articles
 363 à 365 CPP s’appliquent par analogie.
-3 Le jugement du Tribunal d’application des peines et des mesures peut faire l’objet d’un appel auprès de la chambre pénale d’appel et de révision de la Cour de justice (art. 106, al. 3,
-phr. 2, EIMP). Les articles 379 à 392 et 398 à 409 CPP s’appliquent par analogie.
+3 La chambre pénale de recours de la Cour de justice connaît des recours dirigés contre les ordonnances, les décisions et les actes de procédure du Tribunal d’application des peines
+et des mesures statuant conformément à l’alinéa 2 (art. 106, al. 3, phr. 2, EIMP). Les articles 379 à 397 CPP s’appliquentpar analogie.(1)
+4 La chambre pénale d’appel et de révision de la Cour de justice connaît des appels dirigés contre les jugements du Tribunal d’application des peines et des mesures statuant
+conformément à l’alinéa 2 (art. 106, al. 3, phr. 2, EIMP). Les articles 379 à 392 et 398 à 409 CPP s’appliquent par analogie.(1)
 Art. 80 Procédure pénale des mineurs
 1 Lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin), le juge du Tribunal des mineurs est compétent pour :
 a) conférer avec l’office fédéral sur l’acceptation d’une demande étrangère d’exécution (art. 104, al. 1, phr. 1, EIMP);
 b) recevoir de l’office fédéral le dossier de la procédure pénale étrangère (art. 104, al. 1, phr. 2, EIMP).
 2 Le Tribunal des mineurs est compétent pour prononcer l’exequatur de la décision pénale étrangère (art. 105 et 106, al. 1, 2 et 3, phr. 1, EIMP). Les articles 363 à 365 CPP s’appliquent
 par analogie.
-3 Le jugement du Tribunal des mineurs peut faire l’objet d’un appel auprès de la chambre pénale d’appel et de révision de la Cour de justice (art. 106, al. 3, phr. 2, EIMP). Les articles
-379 à 392 et 398 à 409 CPP s’appliquent par analogie.
+3 La chambre pénale de recours de la Cour de justice connaît des recours dirigés contre les ordonnances, les décisions et les actes de procédure du Tribunal des mineurs statuant
+conformément à l’alinéa 2 (art. 106, al. 3, phr. 2, EIMP). Les articles 379 à 397 CPP s’appliquent par analogie.(1)
+4 La chambre pénale d’appel et de révision de la Cour de justice connaît des appels dirigés contre les jugements du Tribunal des mineurs statuant conformément à l’alinéa 2 (art. 106,
+al. 3, phr. 2, EIMP). Les articles 379 à 392 et 398 à 409 CPP s’appliquent par analogie.(1)
 
 Titre VIII Application de la loi fédérale relative au traité conclu avec les Etats-Unis d'Amérique sur l'entraide
 judiciaire en matière pénale (LTEJUS)
@@ -573,10 +583,11 @@ b) au juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s�
 
 Titre IX Application de la loi fédérale sur la surveillance de la correspondance par poste et
 télécommunication (LSCPT)
-Art. 83 Recherche et sauvetage de personnes disparues
-1 Le Ministère public est compétent pour ordonner la surveillance de la correspondance par poste et télécommunication en dehors d’une procédure pénale, lorsqu’il s’agit de retrouver
-une personne disparue (art. 1, al. 1, lettre c, LSCPT).
-2 Le Tribunal des mesures de contrainte est compétent pour autoriser la surveillance de la correspondance par poste et télécommunication.
+Art. 83(1) Recherche de personnes disparues
+1 Le Ministère public est compétent pour ordonner une surveillance de la correspondance par poste et télécommunication en dehors d’une procédure pénale, afin de retrouver une
+personne disparue (art. 3, al. 4, phr. 1, LSCPT).
+2 Le Tribunal des mesures de contrainte est compétent pour autoriser la surveillance (art. 3, al. 4, LSCPT).
+3 La chambre pénale de recours de la Cour de justice connaît des recours (art. 3, al. 4, phr. 1, LSCPT). Les articles 379 à 397 CPP s’appliquent par analogie.
 
 Titre X Application de la loi fédérale sur l’utilisation de profils d’ADN dans les procédures pénales et sur
 l’identification de personnes inconnues ou disparues (LPADN)
@@ -584,15 +595,21 @@ Art. 84 Approbation de l’effacement de profils d’ADN
 L’effacement du profil d’ADN d’une personne est approuvé (art. 17, al. 1, LPADN) par :
 a) le Tribunal des mesures de contrainte;
 b) le juge du Tribunal des mineurs lorsque la procédure pénale des mineurs s’applique (art. 3, al. 1, DPMin; art. 1 PPMin).
-Art. 85 Prélèvement d’échantillons et établissement d’un profil d’ADN en dehors d’une procédure pénale
-1 Le prélèvement non invasif d'échantillons et leur analyse pour l’établissement d’un profil d’ADN aux fins d’identification de personnes en dehors d’une procédure pénale (art. 6
-LPADN) sont ordonnés par la police (art. 7, al. 1, lettre a, en relation avec l’al. 5 LPADN).
-2 Sans préjudice des règles de compétence internes à la police, le Conseil d'Etat peut par règlement réserver la compétence pour ordonner ces mesures à des fonctionnaires de police
-titulaires d'un grade ou d'une fonction déterminés.
-3 Si la personne visée par la mesure s’y oppose (art. 7, al. 2, en relation avec l’al. 5 LPADN), le fonctionnaire de police en réfère par écrit au Ministère public pour décision.
-4 Le prélèvement invasif d'échantillons et leur analyse pour l'établissement d'un projet d'ADN aux fins d'identification de personnes en dehors d'une procédure pénale (art. 6 LPADN)
-sont ordonnés par le Ministère public (art. 7, al. 3, lettre b, en relation avec l’al. 5 LPADN).
-5 Les décisions rendues par le Ministère public en application du présent article peuvent faire l'objet d'un recours auprès de la chambre pénale de recours de la Cour de justice. Les
+Art. 85(1) Identification de personnes en dehors d’une procédure pénale
+1 Aux fins de l’identification de personnes en dehors d’une procédure pénale, la police est compétente (art. 7, al. 1 en relation avec al. 5, LPADN) pour ordonner :
+a) l’établissement d’un profil d’ADN à partir d’échantillons provenant de personnes décédées (art. 6, al. 1, lettre a, LPADN);
+b) le prélèvement non invasif d’échantillons et leur analyse en vue de l’établissement d’un profil d’ADN sur des personnes qui ne peuvent donner d’information sur leur identité
+(art. 6, al. 1, lettre b, LPADN);
+c) l’analyse du matériel biologique des personnes mentionnées aux lettres a et b (art. 6, al. 2, LPADN);
+d) l’analyse du matériel biologique de personnes disparues (art. 6, al. 3, LPADN);
+e) l’établissement du profil d’ADN de parents présumés de la personne à identifier (art. 6, al. 4, LPADN).
+2 Sans préjudice des règles de compétence internes à la police, le Conseil d’Etat peut par règlement réserver la compétence pour ordonner ces mesures à des fonctionnaires de police
+titulaires d’un grade ou d’une fonction déterminés.
+3 Si la personne visée à l’alinéa 1, lettre b, s’oppose à la mesure, le fonctionnaire de police en réfère par écrit au Ministère public pour décision (art. 7, al. 2 en relation avec al. 5,
+LPADN).
+4 Le prélèvement invasif d’échantillons et leur analyse en vue de l’établissement d’un profil d’ADN sur des personnes qui ne peuvent donner d’information sur leur identité (art. 6, al. 1,
+lettre b, LPADN) sont ordonnés par le Ministère public (art. 7, al. 3, lettre b, en relation avec al. 5, LPADN).
+5 Les ordonnances rendues par le Ministère public en application du présent article peuvent faire l’objet d’un recours auprès de la chambre pénale de recours de la Cour de justice. Les
 articles 379 à 397 CPP s’appliquent par analogie.
 
 Titre XI Dispositions finales et transitoires
@@ -600,8 +617,10 @@ Art. 86 Clause abrogatoire
 Sont abrogés :
 a) la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 17 novembre 2006;
 b) le code de procédure pénale, du 29 septembre 1977;
-c) la loi sur les juridictions pour enfants et adolescents, du 21 septembre 1973.
+c) la loi sur les juridictions pour enfants et adolescents, du 21 septembre 1973;
+d) la loi relative au concordat sur l’entraide judiciaire et la coopération intercantonale en matière pénale, du 10 juin 1993. (1)
 Art. 87 Entrée en vigueur
+
 Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 Art. 88 Dispositions transitoires
 Les dispositions transitoires des actes normatifs fédéraux mentionnés à l’article 1, alinéa 1, s’appliquent par analogie.
@@ -614,10 +633,19 @@ E 4 10
 
 L d’application du code pénal suisse et d’autres lois fédérales en matière pénale
 
-Modification : néant
-
 Date d'adoption
-27.08.2009
 
 Entrée en vigueur
+
+27.08.2009
+
 01.01.2011
+
+27.05.2011
+
+27.09.2011
+
+Modifications :
+1. n. : 4/6, 34A, 79/4, 80/4, 86/d;
+n.t. : 42, 79/3, 80/3, 83, 85;
+a. : 3/ze, 11/5
