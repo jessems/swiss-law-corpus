@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 10"
 title: "Loi sur la profession d’avocat"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/174818/fr"
+version: "2011-09-27"
+source: "https://www.lexfind.ch/tolv/174821/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31362"
 format: "pdf"
 ---
@@ -48,7 +48,7 @@ droits civils et qui est titulaire du certificat de fin d’apprentissage de cle
 mentionne pour chacun d’eux le nom de son employeur.
 Art. 7 Incompatibilités
 L’exercice de la profession d’avocat est incompatible avec :
-a) la fonction de magistrat du pouvoir judiciaire, à l’exception de celle de juge prud’hommes, de juge à la Cour d’appel du pouvoir judiciaire, de juge assesseur et de juge
+a) la fonction de magistrat du pouvoir judiciaire, à l’exception de celle de juge prud’homme, de juge à la Cour d’appel du pouvoir judiciaire, de juge assesseur et de juge
 suppléant;(6)
 b) les fonctions de notaire et d’huissier judiciaire;
 c) toute activité professionnelle contraire à la dignité du barreau.
@@ -57,11 +57,13 @@ L’avocat nommé d’office ne peut refuser son ministère ou mettre unilatéra
 un membre avocat de la commission du barreau, désigné par celle-ci. Ce membre est soumis à cet effet au secret professionnel.
 Art. 8A (3) Permanence
 1 A défaut de volontaires en nombre suffisant, les avocats inscrits au registre cantonal peuvent être tenus d’assurer un service de permanence, destiné à offrir aux personnes prévenues
-d’une infraction grave, arrêtées provisoirement par la police et qui en font la demande, la possibilité d’être assistées d’un défenseur (art. 159, 217 à 219 et 307, al. 1, du code de
-procédure pénale suisse, du 5 octobre 2007).
-2 L’avocat de permanence peut se faire remplacer par un avocat stagiaire placé sous sa responsabilité. L’article 31 s’applique.
+d’une infraction grave, arrêtées provisoirement par la police et qui en font la demande, la possibilité d’être assistées d’un défenseur (art. 159, 217 à 219 du code de procédure pénale
+suisse, du 5 octobre 2007).(8)
+2 L’avocat de permanence peut se faire remplacer par un avocat stagiaire placé sous sa responsabilité. L’article 33 s’applique. (8)
 3 La commission du barreau organise la permanence. Par convention, elle peut déléguer cette tâche à une ou plusieurs organisations professionnelles d'avocats ayant leur siège dans
 le canton de Genève; elle en conserve alors la surveillance.
+4 La commission du barreau édicte par voie de directive la liste des infractions graves au sens de l’alinéa 1, après consultation du Ministère public et des organisations professionnelles
+d’avocats. Elle est publiée au recueil systématique de la législation genevoise. (8)
 Art. 9 Suppléance
 1 En cas d’empêchement majeur, d’absence prolongée, de maladie grave ou de décès, ainsi qu’en cas d’interdiction, temporaire ou définitive, de pratiquer, la sauvegarde des intérêts
 des clients doit être confiée à un autre avocat inscrit au registre cantonal, qui est désigné par l’avocat intéressé avec l’accord du président de la commission du barreau ou, à défaut, par
@@ -89,6 +91,7 @@ peut demander que sa requête soit soumise à la commission plénière qui statu
 Art. 13 Confidentialité des échanges transactionnels entre avocats
 Conformément aux us et coutumes de la profession d’avocat :
 a) nul ne peut se prévaloir d’échanges confidentiels;
+
 b) sont confidentiels les échanges désignés comme tels par la mention « sous les réserves d’usage » ou ceux qui se rapportent à des propositions transactionnelles;
 c) la confidentialité est levée soit d’entente entre les parties, soit lorsqu’un accord complet a été trouvé entre elles.
 
@@ -172,10 +175,10 @@ Art. 26(2) Conditions d'admission au stage
 Art. 27(2) Serment professionnel
 Avant de requérir son inscription au registre des avocats stagiaires, la personne qui remplit les conditions de l'article 26, alinéa 1, prête devant le Conseil d'Etat le serment suivant :
 « Je jure ou je promets solennellement :
+
 d'exercer ma profession dans le respect des lois et des usages professionnels avec honneur, dignité, conscience, indépendance et humanité;
 de ne jamais m'écarter du respect dû aux tribunaux et aux autorités;
 de n'employer sciemment, pour soutenir les causes qui me seront confiées, aucun moyen contraire à la vérité, de ne pas chercher à tromper les juges par aucun artifice, ni par
-
 aucune exposition fausse des faits ou de la loi;
 de m'abstenir de toute personnalité offensante et de n'avancer aucun fait contre l'honneur et la réputation des parties, s'il n'est indispensable à la cause dont je serai chargé;
 de n'inciter personne, par passion ou par intérêt, à entreprendre ou à poursuivre un procès;
@@ -233,9 +236,8 @@ L’avocat stagiaire inscrit au registre peut intervenir en justice conformémen
 spécifiques concernant l’accomplissement du stage, qui sont fixées par le règlement d’application de la présente loi. Sa responsabilité civile professionnelle, dans le cadre des mandats
 d’office, est couverte par une assurance contractée par le chef de l’étude ou par une assurance collective contractée par l’Etat.
 Art. 33(2) Intervention en justice
-1 L’avocat stagiaire ne peut faire des actes de procédure et d’instruction, se présenter ou plaider au civil, au pénal et en matière administrative qu’au nom et sous la responsabilité de
-l’avocat chez lequel il accomplit son stage. Dans le cadre de procédures portant sur des contraventions, il jouit, sur le plan cantonal, des mêmes droits que les avocats.
-2 Il ne peut être nommé d’office que s’il a réussi l’examen validant la formation approfondie.
+L’avocat stagiaire ne peut faire des actes de procédure et d’instruction, se présenter ou plaider au civil, au pénal et en matière administrative qu’au nom et sous la responsabilité de
+l’avocat chez lequel il accomplit son stage.(8)
 Art. 33A(2) Examen final
 1 Pour être admis à l'examen final, le candidat doit :
 a) avoir obtenu une licence en droit ou un master en droit délivré par une université suisse ou un diplôme équivalent délivré par une université d’un Etat qui a conclu avec la
@@ -258,43 +260,31 @@ La commission d'examens mentionnée à l'article 33A, alinéa 2, est également 
 professionnelles des avocats des Etats membres de l’Union européenne ou de l’Association européenne de libre échange désirant être inscrits au registre cantonal.
 
 Chapitre V Honoraires
-
-Art. 34 Principe
-Les honoraires sont, sous réserve des décisions de la commission de taxation, fixés par l’avocat lui-même compte tenu du travail qu’il a effectué, de la complexité et de l’importance de
-l’affaire, de la responsabilité qu’il a assumée, du résultat obtenu et de la situation de son client.
+Art. 34(8) Principe
+Les honoraires sont fixés par l’avocat lui-même compte tenu du travail qu’il a effectué, de la complexité et de l’importance de l’affaire, de la responsabilité qu’il a assumée, du résultat
+obtenu et de la situation de son client.
 Art. 35 Modes de rémunération interdits
 Il est interdit à l’avocat de devenir cessionnaire des droits litigieux ou de conclure une convention lui assurant une rémunération fixée exclusivement en proportion du gain du procès.
-Art. 36 Taxation
-1 La commission de taxation, comprenant 2 magistrats du pouvoir judiciaire et un avocat, saisie à la requête de la partie la plus diligente, statue en cas de contestation relative au
-montant des honoraires et des débours d’un avocat en matière judiciaire ou extrajudiciaire. La même procédure est applicable à la taxation des honoraires du défenseur en cas
-d’échéance des sûretés déposées en vue de garantir la représentation d’un inculpé mis en liberté provisoire.
-2 Le secrétariat de la commission est confié au greffier de la Cour de justice.
-3 Pour le surplus, la composition de la commission est fixée par le règlement.
-Art. 37 Procédure
-1 La commission de taxation est saisie par simple lettre adressée au greffe de la Cour de justice.
-2 Les débats ont lieu à huis clos, après convocation de l’avocat et de son client. Ce dernier peut être assisté d’un conseil.
-3 La maxime d’office est applicable. Avant de statuer, la commission peut demander des observations écrites aux magistrats qui ont connu l’affaire. Elle peut exceptionnellement
-ordonner des mesures probatoires.
-4 La procédure est gratuite. Dans les cas où les intérêts en jeu, la complexité de la cause, l'ampleur de la procédure ou la quantité du travail qu'elle implique sont importants, la
-commission peut toutefois prélever un émolument n'excédant par 5000 F. Elle peut exiger que la partie requérante en fasse l'avance.(7)
-Art. 38 Décision
-1 La décision de la commission est notifiée aux parties par pli recommandé.
-2 La chambre civile de la Cour de justice est compétente pour connaître des recours. (7)
-Art. 39 Compétence et transaction
-1 La commission se borne à fixer le montant des honoraires et des débours. Les questions relatives à l’existence et au montant de la créance, notamment celles qui ont trait à
-l’exécution du mandat ou au règlement des comptes entre les parties, sont du ressort du juge ordinaire.
-2 Si les parties acceptent de transiger, le président de la commission procède selon l'article 208 du code de procédure civile suisse. (7)
-Art. 40 Arbitrage
-1 Si les parties le requièrent et acceptent sa juridiction, la commission se constitue en tribunal arbitral et statue définitivement sur l’existence et le montant de la créance. Aucun recours
-n’est ouvert contre ses décisions.
-2 En pareil cas, la commission détermine la procédure à suivre.
-3 L’article 378 du code de procédure civile suisse est applicable par analogie en ce qui concerne la perception des frais d'arbitrage, qui comprennent les honoraires des arbitres et
-l'allocation de dépens.(7)
-Art. 41 Indemnisation du défenseur d’office
-1 Le droit de l’avocat commis d’office à une indemnité et au remboursement de ses frais dans le cadre de l’assistance juridique est réglé selon les dispositions de la loi sur l’organisation
-judiciaire, du 22 novembre 1941.
-2 En matière pénale, même si l’assistance juridique n’a pas été sollicitée ou accordée, l’Etat rembourse ses frais à l’avocat commis d’office et lui verse l’indemnité équitable prévue par
-le règlement, si l’inculpé refuse de l’en défrayer. Le montant ainsi payé est recouvré par l’Etat auprès de l’inculpé.
+Art. 36(8) Commission en matière d’honoraires
+1 Tout différend relatif au montant des honoraires et des débours d’avocat en matière judiciaire ou extrajudiciaire peut faire l’objet, sur requête de la partie la plus diligente, d’une
+tentative de règlement amiable et d’un préavis par une commission.
+2 Cette commission est composée du président de la Cour de justice ou d’un vice-président désigné par lui, qui la préside, du président du Tribunal civil ou d’un vice-président désigné
+par lui, et de 4 avocats, 1 titulaire et 3 suppléants, nommés par le Conseil d’Etat après consultation des organisations professionnelles d’avocats.
+3 Le secrétariat de la commission est assuré par le département.
+4 Les membres de la commission sont soumis au secret de fonction. Si nécessaire, le Conseil d’Etat fixe par voie réglementaire les autres modalités de fonctionnement de la
+commission.
+Art. 37(8) Procédure
+1 La commission prévue à l'article 36 est saisie par simple lettre.
+2 Les travaux ont lieu à huis clos, après convocation de l’avocat et de son client. Ce dernier peut être assisté d’un conseil.
+3 La commission peut demander des observations écrites aux magistrats qui ont connu l’affaire. Elle peut exceptionnellement proposer des mesures probatoires.
+4 La procédure est gratuite. Dans les cas où les intérêts en jeu, la complexité de la cause, l’ampleur de la procédure ou la quantité du travail qu’elle implique sont importants, la
+commission peut toutefois prélever un émolument n’excédant pas 5 000 F. Elle peut exiger que la partie requérante en fasse l’avance.
+Art. 38(8)
+Art. 39(8) Transaction
+Si les parties acceptent de transiger, la commission dresse un procès-verbal d’accord.
+Art. 40(8) Arbitrage
+Si les parties en ont convenu ou le requièrent, les membres de la commission se constituent en tribunal arbitral et statuent sur l’existence et le montant de la créance.
+Art. 41(8)
 Art. 41A(3) Garantie de l’indemnisation du défenseur de permanence
 1 L’article 41 s’applique par analogie au défenseur intervenant dans le cadre de la permanence visée à l’article 8A.
 2 La part de l’indemnité versée au titre des honoraires est majorée de 50%.
@@ -343,6 +333,7 @@ a) celui qui aura contrevenu aux prescriptions protégeant le port du titre d'av
 b) celui qui aura exercé la profession d'avocat en contrevenant à l'obligation d'être inscrit au tableau.
 
 Chapitre IX Dispositions d’exécution, droit transitoire et entrée en vigueur
+
 Art. 52 Règlement d’exécution
 Le Conseil d’Etat édicte les dispositions réglementaires nécessaires à l’exécution de la présente loi.
 Art. 53 Clause abrogatoire
@@ -376,6 +367,102 @@ l’Ecole d’avocature. Cette commission sera dissoute de plein droit lorsqu’
 officielles, du 18 septembre 2009, des magistrats du pouvoir judiciaire peuvent siéger au sein de la commission d’examens; en application de l’article 16, alinéa 1, in fine, de la loi sur
 les commissions officielles, du 18 septembre 2009, les magistrats du pouvoir judiciaire ne sont pas rémunérés, sauf pour la préparation et la correction des examens écrits. (2)
 
+Liste des infractions devant être considérées comme graves au sens de l’article 8A
+1. Art. 111 (meurtre)
+2. Art. 112 (assassinat)
+3. Art. 113 (meurtre passionnel)
+4. Art. 114 (meurtre sur la demande de la victime)
+5. Art. 115 (incitation et assistance au suicide)
+6. Art. 116 (infanticide)
+7. Art. 117 (homicide par négligence)
+8. Art. 122 (lésions corporelles graves)
+9. Art. 127 (exposition)
+10. Art. 129 (mise en danger de la vie d’autrui)
+11. Art. 134 (agression dans l’hypothèse de la mort ou d’une lésion corporelle grave)
+12. Art. 138 ch.1 (abus de confiance avec plancher de 100 000 F)
+13. Art. 138 ch. 2 (abus de confiance aggravé)
+14. Art. 139 ch. 2 (vol aggravé avec plancher de 100 000 F)
+15. Art. 139 ch. 3 (vol en bande, auteur qui s’est muni d’une arme à feu ou autre arme dangereuse ou auteur particulièrement dangereux avec plancher de 100 000 F)
+16. Art. 140 ch. 1 (brigandage avec plancher de 100 000 F)
+17. Art. 140 ch. 2 (brigandage où l’auteur s’est muni d’une arme à feu ou d’une autre arme dangereuse)
+18. Art. 140 ch. 3 (brigandage en bande ou auteur particulièrement dangereux)
+19. Art. 140 ch. 4 (brigandage où l’auteur a mis la victime en danger de mort, lui a fait subir une lésion corporelle grave ou l’a traitée avec cruauté)
+20. Art. 144 al. 3 (dommage à la propriété)
+21. Art. 146 al. 1 (escroquerie avec plancher de 100 000 F)
+22. Art. 146 al. 2 (escroquerie par métier)
+23. Art. 147 al. 1 (utilisation frauduleuse d’un ordinateur avec plancher de 100 000 F)
+24. Art. 147 al. 2 (utilisation frauduleuse d’un ordinateur aggravée)
+25. Art. 156 ch. 1 (extorsion et chantage avec plancher de 100 000 F)
+26. Art. 156 ch. 2 (extorsion et chantage par métier)
+27. Art. 156 ch. 3 (extorsion et chantage aggravés)
+28. Art. 156 ch. 4 (extorsion et chantage aggravés)
+29. Art. 158 ch. 1 al. 3 (gestion déloyale aggravée)
+30. Art. 158 ch. 2 (gestion déloyale avec abus du pouvoir de représentation et plancher de 100 000 F)
+31. Art. 160 (recel avec plancher de 100 000 F)
+32. Art. 160 ch. 2 (recel aggravé)
+33. Art. 163 ch. 1 (banqueroute frauduleuse et fraude dans la saisie avec plancher de 100 000 F)
+34. Art. 164 ch. 1 (diminution effective de l’actif au préjudice des créanciers avec plancher de 100 000 F)
+35. Art. 165 (gestion fautive avec plancher de 100 000 F)
+36. Art. 182 (traite d’êtres humains)
+37. Art. 183 (séquestration et enlèvement)
+38. Art. 184 (séquestration et enlèvement aggravés)
+39. Art. 185 (prise d’otage)
+40. Art. 187 (actes d’ordre sexuel avec des enfants)
+41. Art. 188 (actes d’ordre sexuel avec des personnes dépendantes)
+42. Art. 189 (contrainte sexuelle)
+43. Art. 190 (viol)
+44. Art. 191 (actes d’ordre sexuel commis sur une personne incapable de discernement ou de résistance)
+45. Art. 192 (actes d’ordre sexuel avec des personnes hospitalisées, détenues ou prévenues)
+46. Art. 193 (abus de la détresse)
+47. Art. 195 (encouragement à la prostitution)
+48. Art. 221 al. 1 (incendie intentionnel)
+
+49. Art. 221 al. 2 (incendie intentionnel avec mise en danger de la vie ou l’intégrité corporelle des personnes)
+50. Art. 223 ch. 1 al. 1 (explosion)
+51. Art. 224 al. 1 (emploi avec dessein délictueux d’explosifs ou de gaz toxiques)
+52. Art. 226 bis (danger imputable à l’énergie nucléaire, à la radioactivité et au rayonnement ionisant)
+53. Art. 226 ter (acte préparatoire punissable)
+54. Art. 227 ch. 1 al. 1 (inondation et écroulement)
+55. Art. 228 ch. 1 1 re phr. (dommage aux installations électriques, travaux hydrauliques et ouvrages de protection)
+56. Art. 230 bis al. 1 (mise en danger par des organismes génétiquement modifiés ou pathogènes)
+57. Art. 231 ch. 1 (propagation d’une maladie de l’homme)
+58. Art. 232 ch. 1 al. 2 (propagation d’une épizootie)
+59. Art. 233 ch. 1 al. 2 (propagation d’un parasite dangereux)
+60. Art. 237 ch. 1 al. 2 (entrave à la circulation publique)
+61. Art. 238 al. 1 (entrave au service des chemins de fer)
+62. Art. 240 al. 1 (fabrication de fausse monnaie avec plancher de 10 000 F)
+63. Art. 241 al. 1 (falsification de la monnaie avec plancher de 10 000 F)
+64. Art. 242 al. 1 (mise en circulation de fausse monnaie avec plancher de 10 000 F)
+65. Art. 260 bis al. 1 et 3 (actes préparatoires délictueux)
+66. Art. 260 ter (organisation criminelle)
+67. Art. 260 quater (mise en danger de la sécurité publique au moyen d’armes)
+68. Art. 260 quinquies al. 1 (financement du terrorisme)
+69. Art. 264 (génocide)
+70. Art. 265 (haute trahison)
+71. Art. 266 (atteinte à l’indépendance de la Confédération)
+72. Art. 266 bis (entreprises et menées de l’étranger contre la sécurité de la Suisse)
+73. Art. 267 ch. 1 (trahison diplomatique)
+74. Art. 271 ch. 1 in fine et ch. 2 (actes exécutés sans droit pour un Etat étranger)
+75. Art. 272 ch. 2 (service de renseignements politiques)
+76. Art. 273 (service de renseignements économiques – cas graves)
+77. Art. 274 ch. 1 in fine (service de renseignements militaires)
+78. Art. 275 (atteintes à l’ordre constitutionnel)
+79. Art. 276 ch. 2 (provocation et incitation à la violation des devoirs militaires)
+80. Art. 305 al. 1 et 2 (entrave à l’action pénale)
+81. Art. 305 bis ch. 1 (blanchiment d’argent avec plancher de 100 000 F)
+82. Art. 305 bis ch. 2 (blanchiment d’argent aggravé)
+83. Art. 306 al. 1 et 2 (fausse déclaration d’une partie en justice)
+84. Art. 307 al. 2 (faux témoignage, faux rapport, fausse traduction en justice)
+85. Art. 312 (abus d’autorité)
+86. Art. 314 (gestion déloyale des intêrets publics)
+87. Art. 320 (violation du secret de fonction)
+88. Art. 321 (violation du secret professionnel)
+89. Art. 322 ter (corruption active)
+90. Art. 322 quater (corruption passive)
+91. Art. 322 septies (corruption active d’agent public étranger)
+92. 19 ch. 2 LStup (avec plancher de la quantité de 70 g pour la cocaïne, de 120 g pour l’héroïne, de 100 kg pour le cannabis et de 1 000 pilules pour l’ecstasy)
+93. LCD (violation de la loi sur la concurrence déloyale avec plancher de 100 000 F)
+
 RSG
 
 Intitulé
@@ -404,20 +491,25 @@ Entrée en vigueur
 02.07.2010
 26.09.2010
 28.11.2010
+27.05.2011
 
 01.01.2011
 31.08.2010
 31.08.2010
 01.01.2011
 01.01.2011
+27.09.2011
 
 Modifications :
 1. n.t. : 42/3, 51
-2. n. : 43/3; n.t. : 9/1, 10/2
+2. n. : 43/3; n.t. : 9/1, 10/2;
 n. : 30A, 33A, 33B, 33C, 33D, 49A, 55/5, 55/6, 55/7, 55/8, 55/9;
-n.t. : chap. IV, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33,
+n.t. : chap. IV, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33
 3. n. : 8A, 41A; n.t. : 3/2, 31
 4. n.t. : 23/1 phr. 1, 27 phr. 1, 33
 5. n. : 32/1 phr. 3
 6. n.t. : 7/a, 8
 7. n.t. : 18, 37/4, 38/2, 39/2, 40/3; a. : 50
+8. n. : 8A/4;
+n.t. : 8A/1, 8A/2, 33/1, 34, 36, 37, 39, 40;
+a. : 33/2, 38, 41
