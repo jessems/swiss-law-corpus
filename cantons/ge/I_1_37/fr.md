@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 1 37"
 title: "Loi sur l'aide aux entreprises"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175842/fr"
+version: "2011-09-27"
+source: "https://www.lexfind.ch/tolv/175843/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31458"
 format: "pdf"
 ---
@@ -107,7 +107,7 @@ Art. 12 Sanctions
 1 En cas de refus de renseigner, d’infraction aux obligations découlant de la présente loi ou des charges et conditions assorties à la décision d’aide, la fondation dénonce le cas au
 département des affaires régionales, de l'économie et de la santé (4), qui peut infliger à l’entreprise ou à ses dirigeants pris individuellement une amende administrative d’un montant
 maximal de 50 000 F ou toute autre sanction jugée nécessaire.
-2 Les articles 212 à 216 du code de procédure pénale s’appliquent.
+2 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (5)
 Art. 13 Voies de recours
 1 La fondation statue sur l’attribution de l’aide financière, sur sa nature et sur son montant. Ces décisions ne peuvent faire l’objet d’aucun recours.
 2 Demeurent réservées les dispositions de la loi sur la procédure administrative, du 12 septembre 1985.
@@ -169,8 +169,10 @@ Entrée en vigueur
 14.07.2009
 
 18.05.2010
+27.05.2011
 
 18.05.2010
+27.09.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (12, 18)
@@ -178,3 +180,4 @@ Modifications :
 3. n. : 7A;
 n.t. : 4/1, 6, 7 (note), 7/1, 7/3, 9, 14/1, 16/2, 19/1
 4. n.t. : rectification selon 7C/1, B 2 05 (12/1, 18)
+5. n.t. : 12/2
