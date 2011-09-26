@@ -4,14 +4,13 @@ sr: "0.456"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/919_919_919"
 title: "Convenzione europea del 13 novembre 1987 per la protezione degli animali da compagnia"
 lang: "it"
-version: "2005-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/919_919_919/20050707/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-919_919_919-20050707-it-pdf-a.pdf"
+version: "2011-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/919_919_919/20110927/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-919_919_919-20110927-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.456
+Traduzione1
 
 Convenzione europea
 per la protezione degli animali da compagnia
@@ -20,7 +19,7 @@ Approvata dall’Assemblea federale il 17 giugno 19932
 Istrumento di ratificazione depositato dalla Svizzera il 3 novembre 1993
 Entrata in vigore per la Svizzera il 1° giugno 1994
 
-(Stato 2 agosto 2005)
+(Stato 27 settembre 2011)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
@@ -224,7 +223,8 @@ esposizioni, competizioni o manifestazione analoghe a meno che:
 a)
 
 l’organizzatore non abbia provveduto a creare le condizioni necessarie per un
-trattamento di tali animali che sia conforme con i requisiti dell’articolo 4 paragrafo 2 e che
+trattamento di tali animali che sia conforme con i requisiti dell’articolo 4
+paragrafo 2 e che
 
 b)
 
@@ -482,8 +482,8 @@ Adesione di Stati non membri
 1. Dopo l’entrata in vigore della presente Convenzione, il Comitato dei Ministri del
 Consiglio d’Europa potrà invitare ogni Stato non membro del Consiglio d’Europa ad
 aderire alla presente Convenzione, mediante decisione presa a maggioranza secondo
-l’articolo 20 lettera d) dello Statuto del Consiglio d’Europa3 ed all’unanimità dai
-rappresentanti degli Stati contraenti abilitati a partecipare al Comitato dei Ministri.
+l’articolo 20 lettera d) dello Statuto del 5 maggio 19493 del Consiglio d’Europa ed
+all’unanimità dai rappresentanti degli Stati contraenti abilitati a partecipare al Comitato dei Ministri.
 2. La Convenzione entrerà in vigore, per ogni Stato membro, il primo giorno del
 mese successivo alla scadenza di un periodo di sei mesi dopo la data del deposito dello
 strumento d’adesione presso il Segretario Generale del Consiglio d’Europa.
@@ -544,14 +544,16 @@ Notifiche
 
 Il Segretario Generale del Consiglio d’Europa notificherà agli Stati membri del Consiglio e ad ogni Stato che abbia aderito alla presente Convenzione o sia stato invitato a
 farlo:
-a)
 
-ogni firma;
 9
 
 0.456
 
 Protezione della natura e del paesaggio
+
+a)
+
+ogni firma;
 
 b)
 
@@ -581,31 +583,36 @@ Stato invitato ad aderire alla presente Convenzione.
 
 Protezione degli animali da compagnia – Conv. europea
 
-Campo d’applicazione il 7 luglio 2005
+Campo d’applicazione il 27 settembre 20114
 Stati partecipanti
 
 Ratifica
 
 Austria
+Azerbaigian*
 Belgio
 Bulgaria
 Cipro
-Danimarca*
+Danimarca* a
 Finlandia
-Francia* a
+Francia* b
 Germania*
 Grecia
+Italia
+Lettonia*
 Lituania
 Lussemburgo
 Norvegia
 Portogallo*
 Repubblica Ceca*
 Romania
+Serbia
 Svezia
 Svizzera
 Turchia
 
 10 agosto
+19 ottobre
 20 dicembre
 20 luglio
 9 dicembre
@@ -614,19 +621,30 @@ Turchia
 3 ottobre
 27 maggio
 29 aprile
+19 aprile
+22 ottobre
 19 maggio
 25 ottobre
 3 febbraio
 28 giugno
 23 settembre
 6 agosto
+2 dicembre
 14 marzo
 3 novembre
 28 novembre
 
+*
+
+a
+b
+
+4
+
 Entrata in vigore
 
 1999
+2007
 1991
 2004
 1993
@@ -635,58 +653,77 @@ Entrata in vigore
 2003
 1991
 1992
+2011
+2010
 2004
 1991
 1987
 1993
 1998
 2004
+2010
 1989
 1993
 2003
 
 1° marzo
-2000
+1° maggio
 1° luglio
-1992
-1° febbraio 2005
+1° febbraio
 1° luglio
-1994
 1° maggio
-1993
 1° luglio
-1992
 1° maggio
-2004
 1° maggio
-1992
-1° novembre 1992
-1° dicembre 2004
+1° novembre
+1° novembre
 1° maggio
-1992
+1° dicembre
 1° maggio
-1992
-1° gennaio 1994
+1° maggio
+1° gennaio
 24 marzo
-1999
 1° marzo
-2005
+1° luglio
 1° maggio
+1° giugno
+1° giugno
+
+2000
+2008
 1992
-1° giugno
+2005
 1994
-1° giugno
+1993
+1992
+2004
+1992
+1992
+2011
+2011
+2004
+1992
+1992
+1994
+1999
+2005
+2011
+1992
+1994
 2004
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese si
-possono consultare sul Sito Internet del Consiglio d’Europa:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm od ottenere presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-a La Conv. si applica al territorio della Repubblica francese, ad eccezione della
-Nuova Caledonia, della Polinesia francese e delle terre australi ed antartiche
-francesi
-*
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
+Non si applica alle isole Faroe e alla Groenlandia.
+La Conv. si applica al territorio della Repubblica francese, ad eccezione della Nuova
+Caledonia, della Polinesia francese e delle terre australi ed antartiche francesi
+
+Completa quelli in RU 1994 928, 2002 3504, 2005 3569 e 2011 4559.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 11
 

@@ -4,8 +4,8 @@ sr: "0.456"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/919_919_919"
 title: "Convention européenne du 13 novembre 1987 pour la protection des animaux de compagnie"
 lang: "fr"
-version: "2005-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/919_919_919/20050707/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-919_919_919-20050707-fr-pdf-a.pdf"
+version: "2011-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/919_919_919/20110927/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-919_919_919-20110927-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvée par l’Assemblée fédérale le 17 juin 19931
 Instrument de ratification déposé par la Suisse le 3 novembre 1993
 Entrée en vigueur pour la Suisse le 1er juin 1994
 
-(Etat le 2 août 2005)
+(Etat le 27
+
+septembre 2011)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
@@ -67,7 +69,8 @@ pratiquées de façon régulière en quantités substantielles et à des fins lu
 l’élevage et la garde pratiqués principalement à des fins lucratives et en quantités
 substantielles.
 4. On entend par refuge pour animaux un établissement à but non lucratif où des
-animaux de compagnie peuvent être détenus en nombre substantiel. Lorsque la législation nationale et/ou des mesures administratives le permettent, un tel établissement peut accueillir des animaux errants.
+animaux de compagnie peuvent être détenus en nombre substantiel. Lorsque la
+législation nationale et/ou des mesures administratives le permettent, un tel établissement peut accueillir des animaux errants.
 5. On entend par animal errant tout animal de compagnie qui, soit n’a pas de foyer,
 soit se trouve en-dehors des limites du foyer de son propriétaire ou de son gardien et
 n’est sous le contrôle ou sous la surveillance directe d’aucun propriétaire ou gardien.
@@ -81,14 +84,16 @@ dispositions de cette Convention en ce qui concerne:
 a.
 
 les animaux de compagnie détenus par une personne physique ou morale
-dans tout foyer, dans tout établissement se livrant au commerce ou à l’élevage et à la garde à titre commercial de tels animaux, ainsi que dans tout refuge pour animaux;
+dans tout foyer, dans tout établissement se livrant au commerce ou à l’élevage et à la garde à titre commercial de tels animaux, ainsi que dans tout
+refuge pour animaux;
 
 b.
 
 le cas échéant, les animaux errants.
 
 2. Aucune disposition de cette Convention ne porte atteinte à la mise en œuvre
-d’autres instruments pour la protection des animaux ou pour la préservation des espèces sauvages menacées.
+d’autres instruments pour la protection des animaux ou pour la préservation des
+espèces sauvages menacées.
 3. Aucune disposition de la présente Convention ne porte atteinte à la faculté des
 Parties d’adopter des règles plus strictes pour assurer la protection des animaux de
 compagnie ou d’appliquer les dispositions ci-après à des catégories d’animaux qui
@@ -96,7 +101,7 @@ ne sont pas expressément citées dans le présent instrument.
 
 2
 
-Protection des animaux de compagnie – conv. européenne
+Protection des animaux de compagnie. Conv. européenne
 
 0.456
 
@@ -113,7 +118,8 @@ Art. 4
 
 Détention
 
-1. Toute personne qui détient un animal de compagnie ou qui a accepté de s’en occuper doit être responsable de sa santé et de son bien-être.
+1. Toute personne qui détient un animal de compagnie ou qui a accepté de s’en
+occuper doit être responsable de sa santé et de son bien-être.
 2. Toute personne qui détient un animal de compagnie ou s’en occupe doit lui procurer des installations, des soins et de l’attention qui tiennent compte de ses besoins
 éthologiques, conformément à son espèce et à sa race, et notamment:
 a.
@@ -131,7 +137,7 @@ prendre toutes les mesures raisonnables pour ne pas le laisser s’échapper.
 3. Un animal ne doit pas être détenu en tant qu’animal de compagnie si:
 a.
 
-les conditions visées au paragraphe 2 ci-dessus ne sont pas remplies ou si,
+les conditions visées au par. 2 ci-dessus ne sont pas remplies ou si,
 
 b.
 
@@ -172,7 +178,8 @@ Commerce, élevage et garde à titre commercial,
 refuges pour animaux
 
 1. Toute personne qui, à l’époque de l’entrée en vigueur de la Convention, se livre
-au commerce ou, à titre commercial, à l’élevage ou à la garde d’animaux de compagnie ou qui gère un refuge pour animaux doit, dans un délai approprié qui est à déterminer par chaque Partie, le déclarer à l’autorité compétente.
+au commerce ou, à titre commercial, à l’élevage ou à la garde d’animaux de compagnie ou qui gère un refuge pour animaux doit, dans un délai approprié qui est à
+déterminer par chaque Partie, le déclarer à l’autorité compétente.
 Toute personne qui a l’intention de se livrer à l’une de ces activités doit en faire la
 déclaration à l’autorité compétente.
 2. Cette déclaration doit indiquer:
@@ -196,11 +203,13 @@ si la personne responsable possède les connaissances et l’aptitude nécessair
 b.
 
 si les installations et les équipements utilisés pour l’activité satisfont aux
-exigences posées à l’article 4.
+exigences posées à l’art. 4.
 
-4. Sur la base de la déclaration faite conformément aux dispositions du paragraphe
-1, l’autorité compétente doit déterminer si les conditions mentionnées au paragraphe 3 sont remplies ou non. Au cas où elles ne seraient pas remplies de façon satisfaisante, l’autorité compétente devra recommander des mesures et, si cela est nécessaire pour la protection des animaux, interdire le commencement ou la poursuite de
-l’activité.
+4. Sur la base de la déclaration faite conformément aux dispositions du par. 1,
+l’autorité compétente doit déterminer si les conditions mentionnées au par. 3 sont
+remplies ou non. Au cas où elles ne seraient pas remplies de façon satisfaisante,
+l’autorité compétente devra recommander des mesures et, si cela est nécessaire pour
+la protection des animaux, interdire le commencement ou la poursuite de l’activité.
 5. L’autorité compétente doit, conformément à la législation nationale, contrôler si
 les conditions mentionnées ci-dessus sont remplies ou non.
 Art. 9
@@ -212,8 +221,7 @@ semblables
 a.
 
 l’organisateur n’ait créé les conditions nécessaires pour que ces animaux
-soient traités conformément aux exigences de l’article 4, paragraphe 2, et
-que
+soient traités conformément aux exigences de l’art. 4, par. 2, et que
 
 b.
 
@@ -225,10 +233,6 @@ le niveau naturel de ses performances:
 
 4
 
-Protection des animaux de compagnie – conv. européenne
-
-0.456
-
 a.
 
 au cours de compétitions ou
@@ -238,7 +242,11 @@ b.
 à tout autre moment, si cela peut constituer un risque pour la santé et le
 bien-être de cet animal.
 
+Protection des animaux de compagnie. Conv. européenne
+
 Art. 10
+
+0.456
 
 Interventions chirurgicales
 
@@ -300,28 +308,27 @@ soit commencer par l’administration d’une anesthésie générale profonde su
 
 La personne responsable du sacrifice doit s’assurer que l’animal est mort avant que
 la dépouille soit éliminée.
+2. Les méthodes de sacrifice suivantes doivent être interdites:
+a.
+
+la noyade et autres méthodes d’asphyxie, si elles ne produisent pas les effets
+mentionnés au par. 1, al. b;
+
+b.
+
+l’utilisation de tout poison ou drogue dont le dosage et l’application ne
+peuvent être contrôlés de manière à obtenir les effets mentionnés au par. 1;
+
+c.
+
+l’électrocution, à moins qu’elle ne soit précédée de la perte de conscience
+immédiate.
 
 5
 
 0.456
 
 Protection de la nature et du paysage
-
-2. Les méthodes de sacrifice suivantes doivent être interdites:
-a.
-
-la noyade et autres méthodes d’asphyxie, si elles ne produisent pas les effets
-mentionnés au paragraphe 1, alinéa b;
-
-b.
-
-l’utilisation de tout poison ou drogue dont le dosage et l’application ne
-peuvent être contrôlés de manière à obtenir les effets mentionnés au paragraphe 1;
-
-c.
-
-l’électrocution, à moins qu’elle ne soit précédée de la perte de conscience
-immédiate.
 
 Chapitre III
 Mesures complémentaires concernant les animaux errants
@@ -343,10 +350,12 @@ ii) si des animaux capturés sont détenus ou sacrifiés, cela soit fait conform
 b.
 
 Les Parties s’engagent à envisager:
-i) l’identification permanente des chiens et des chats par des moyens appropriés qui ne provoquent que des douleurs, souffrances ou angoisses
-légères ou passagères, tels que le tatouage accompagné de l’enregistrement du numéro ainsi que des noms et adresses des propriétaires;
-il) de réduire la reproduction non planifiée des chiens et des chats en encourageant leur stérilisation;
-iii) d’encourager la personne qui a trouvé un chien ou un chat errant à le signaler à l’autorité compétente.
+i) l’identification permanente des chiens et des chats par des moyens
+appropriés qui ne provoquent que des douleurs, souffrances ou angoisses légères ou passagères, tels que le tatouage accompagné de l’enregistrement du numéro ainsi que des noms et adresses des propriétaires;
+il) de réduire la reproduction non planifiée des chiens et des chats en
+encourageant leur stérilisation;
+iii) d’encourager la personne qui a trouvé un chien ou un chat errant à le
+signaler à l’autorité compétente.
 
 Art. 13
 
@@ -354,12 +363,6 @@ Exceptions pour la capture, la détention et le sacrifice
 
 Les exceptions aux principes posés dans la présente Convention concernant la capture, la détention et le sacrifice des animaux errants ne doivent être admises que
 lorsqu’elles sont inévitables dans le cadre de programmes gouvernementaux de contrôle des maladies.
-
-6
-
-Protection des animaux de compagnie – conv. européenne
-
-0.456
 
 Chapitre IV
 Information et éducation
@@ -372,6 +375,13 @@ et d’éducation pour promouvoir, parmi les organisations et individus concern�
 la détention, l’élevage, le. dressage, le commerce et la garde d’animaux de compagnie, la prise de conscience et la connaissance des dispositions et des principes de la
 présente Convention. Dans ces programmes, l’attention doit être appelée notamment
 sur les points suivants:
+
+6
+
+Protection des animaux de compagnie. Conv. européenne
+
+0.456
+
 a.
 
 le dressage d’animaux de compagnie à des fins de commerce ou de compétitions, qui doit être effectué par des personnes ayant les connaissances et les
@@ -406,9 +416,16 @@ Consultations multilatérales
 Convention et tous les cinq ans par la suite, et, en tout cas, toutes les fois qu’une
 majorité des représentants des Parties le demande, à des consultations multilatérales
 au sein du Conseil de l’Europe, en vue d’examiner l’application de la Convention,
-ainsi que l’opportunité de sa révision ou d’un élargissement de certaines de ses dispositions. Ces consultations auront lieu au cours de réunions convoquées par le Secrétaire Général du Conseil de l’Europe.
+ainsi que l’opportunité de sa révision ou d’un élargissement de certaines de ses dispositions. Ces consultations auront lieu au cours de réunions convoquées par le
+Secrétaire Général du Conseil de l’Europe.
 2. Toute Partie a le droit de désigner un représentant pour participer à ces consultations. Tout Etat membre du Conseil de l’Europe qui n’est pas Partie à la Convention
 a le droit de se faire représenter à ces consultations par un observateur.
+3. Après chaque consultation, les Parties soumettent au Comité des Ministres du
+Conseil de l’Europe un rapport sur la consultation et sur le fonctionnement de la
+Convention en y incluant, si elles l’estiment nécessaire, des propositions visant à
+amender les Art. 15 à 23 de la Convention.
+4. Sous réserve des dispositions de la présente Convention, les Parties établissent le
+règlement intérieur des consultations.
 
 7
 
@@ -416,24 +433,16 @@ a le droit de se faire représenter à ces consultations par un observateur.
 
 Protection de la nature et du paysage
 
-3. Après chaque consultation, les Parties soumettent au Comité des Ministres du
-Conseil de l’Europe un rapport sur la consultation et sur le fonctionnement de la
-Convention en y incluant, si elles l’estiment nécessaire, des propositions visant à
-amender les Articles 15 à 23 de la Convention.
-4. Sous réserve des dispositions de la présente Convention, les Parties établissent le
-règlement intérieur des consultations.
-
 Chapitre VI
 Amendements
 Art. 16
 
 Amendements
 
-1. Tout amendement aux Articles 1 à 14, proposé par une Partie ou par le Comité
-des Ministres, est communiqué au Secrétaire Général du Conseil de l’Europe et
-transmis par ses soins aux Etats membres du Conseil de l’Europe, à toute Partie et à
-tout Etat invité à adhérer à la Convention conformément aux dispositions de l’article
-19.
+1. Tout amendement aux Art. 1 à 14, proposé par une Partie ou par le Comité des
+Ministres, est communiqué au Secrétaire Général du Conseil de l’Europe et transmis
+par ses soins aux Etats membres du Conseil de l’Europe, à toute Partie et à tout Etat
+invité à adhérer à la Convention conformément aux dispositions de l’art. 19.
 2. Tout amendement proposé conformément aux dispositions du paragraphe précédent est examiné, au moins deux mois après la date de sa transmission par le Secrétaire Général, lors d’une consultation multilatérale où cet amendement peut être
 adopté à la majorité des deux tiers des Parties. Le texte adopté est communiqué aux
 Parties.
@@ -454,14 +463,7 @@ Entrée en vigueur
 
 1. Lai présente Convention entrera en vigueur le premier jour du mois qui suit
 l’expiration d’une période de six mois après la date à laquelle quatre Etats membres
-du Conseil de l’Europe auront exprimé leur consentement à être liés par la Convention conformément aux dispositions de l’article 17.
-
-8
-
-Protection des animaux de compagnie – conv. européenne
-
-0.456
-
+du Conseil de l’Europe auront exprimé leur consentement à être liés par la Convention conformément aux dispositions de l’art. 17.
 2. Pour tout Etat membre qui exprimera ultérieurement son consentement à être lié
 par la Convention, celle-ci entrera en vigueur le premier jour du mois qui suit
 l’expiration d’une période de six mois après la date du dépôt de l’instrument de ratification, d’acceptation ou d’approbation.
@@ -469,19 +471,29 @@ Art. 19
 
 Adhésion d’Etats non membres
 
-1. Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
+Après l’entrée en vigueur de la présente Convention, le Comité des Ministres du
 Conseil de l’Europe pourra inviter tout Etat non membre du Conseil de l’Europe à
-adhérer à la présente Convention, par une décision prise à la majorité prévue à l’article 20.d du Statut du Conseil de l’Europe2 et à l’unanimité des représentants des
-Etats contractants ayant le droit de siéger au Comité des Ministres.
+adhérer à la présente Convention, par une décision prise à la majorité prévue à
+
+8
+
+Protection des animaux de compagnie. Conv. européenne
+
+0.456
+
+l’art. 20.d du Statut du Conseil de l’Europe du 5 mai 19492 et à l’unanimité des
+représentants des Etats contractants ayant le droit de siéger au Comité des Ministres.
 Art. 20
 
 Clause territoriale
 
 1. Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, désigner le ou les
 territoires auxquels s’appliquera la présente Convention.
-2. Toute Partie peut, à tout moment par la suite, par une déclaration adressée au Secrétaire Général du Conseil de l’Europe, étendre l’application de la présente Convention à tout autre territoire désigné dans la déclaration. La Convention entrera en
+2. Toute Partie peut, à tout moment par la suite, par une déclaration adressée au
+Secrétaire Général du Conseil de l’Europe, étendre l’application de la présente Convention à tout autre territoire désigné dans la déclaration. La Convention entrera en
 vigueur à l’égard de ce territoire le premier jour du mois qui suit l’expiration d’une
-période de six mois après la date de réception de la déclaration par le Secrétaire Général.
+période de six mois après la date de réception de la déclaration par le Secrétaire
+Général.
 3. Toute déclaration faite en vertu des deux paragraphes précédents pourra être retirée, en ce qui concerne tout territoire désigné dans cette déclaration, par notification
 adressée au Secrétaire Général. Le retrait prendra effet le premier jour du mois qui
 suit l’expiration d’une période de six mois après la date de réception de la notification par le Secrétaire Général.
@@ -490,14 +502,24 @@ Art. 21
 Réserves
 
 1. Tout Etat peut, au moment de la signature ou au moment du dépôt de son instrument de ratification, d’acceptation, d’approbation ou d’adhésion, déclarer faire usage
-d’une ou plusieurs réserves à l’égard de l’article 6 et de l’alinéa a du paragraphe 1 de
-l’article 10. Aucune autre réserve ne peut être faite.
+d’une ou plusieurs réserves à l’égard de l’art. 6 et de l’alinéa a du par. 1 de l’art. 10.
+Aucune autre réserve ne peut être faite.
 2. Toute Partie qui a formulé une réserve en vertu du paragraphe précédent peut la
 retirer en tout ou en partie en adressant une notification au Secrétaire Général du
 Conseil de l’Europe. Le retrait prendra effet à la date de réception de la notification
 par le Secrétaire Général.
 3. La Partie qui a formulé une réserve au sujet d’une disposition de la présente Convention ne peut demander l’application de cette disposition par une autre Partie;
 toutefois, elle peut, si la réserve est partielle ou conditionnelle, demander l’application de cette disposition dans la mesure où elle l’a acceptée.
+Art. 22
+
+Dénonciation
+
+1. Toute Partie peut, à tout moment, dénoncer la présente Convention en adressant
+une notification au Secrétaire Général du Conseil de l’Europe.
+2. La dénonciation prendra effet le premier jour du mois qui suit l’expiration d’une
+période de six mois après la date de réception de la notification par le Secrétaire
+Général.
+
 2
 
 RS 0.192.030
@@ -505,17 +527,9 @@ RS 0.192.030
 9
 
 0.456
-Art. 22
+Art. 23
 
 Protection de la nature et du paysage
-
-Dénonciation
-
-1. Toute Partie peut, à tout moment, dénoncer la présente Convention en adressant
-une notification au Secrétaire Général du Conseil de l’Europe.
-2. La dénonciation prendra effet le premier jour du mois qui suit l’expiration d’une
-période de six mois après la date de réception de la notification par le Secrétaire Général.
-Art. 23
 
 Notifications
 
@@ -532,7 +546,7 @@ d’adhésion;
 c.
 
 toute date d’entrée en vigueur de la présente Convention conformément à ses
-Articles 18, 19, 20;
+Art. 18, 19, 20;
 
 d.
 
@@ -550,34 +564,39 @@ et à tout Etat invité à adhérer à la présente Convention.
 
 0.456
 
-Protection des animaux de compagnie – conv. européenne
+Protection des animaux de compagnie. Conv. européenne
 
-Champ d’application le 7 juillet 2005
+Champ d’application le 27 septembre 20113
 Etats parties
 
 Ratification
 
 Allemagne*
 Autriche
+Azerbaïdjan*
 Belgique
 Bulgarie
 Chypre
-Danemark*
+Danemark* a
 Finlande
-France* a
+France* b
 Grèce
+Italie
+Lettonie*
 Lituanie
 Luxembourg
 Norvège
 Portugal*
 République tchèque*
 Roumanie
+Serbie
 Suède
 Suisse
 Turquie
 
 27 mai
 10 août
+19 octobre
 20 décembre
 20 juillet
 9 décembre
@@ -585,12 +604,15 @@ Turquie
 2 décembre
 3 octobre
 29 avril
+19 avril
+22 octobre
 19 mai
 25 octobre
 3 février
 28 juin
 23 septembre
 6 août
+2 décembre
 14 mars
 3 novembre
 28 novembre
@@ -598,11 +620,15 @@ Turquie
 *
 
 a
+b
+
+3
 
 Entrée en vigueur
 
 1991
 1999
+2007
 1991
 2004
 1993
@@ -610,60 +636,78 @@ Entrée en vigueur
 1991
 2003
 1992
+2011
+2010
 2004
 1991
 1987
 1993
 1998
 2004
+2010
 1989
 1993
 2003
 
 1er mai
+1er mars
+1er mai
+1er juillet
+1er février
+1er juillet
+1er mai
+1er juillet
+1er mai
+1er novembre
+1er novembre
+1er mai
+1er décembre
+1er mai
+1er mai
+1er janvier
+24 mars
+1er mars
+1er juillet
+1er mai
+1er juin
+1er juin
+
 1992
 2000
-1er mars
-1er juillet
+2008
 1992
-1er février
 2005
 1994
-1er juillet
-1er mai
 1993
-1er juillet
 1992
-1er mai
 2004
-1er novembre 1992
-1er décembre 2004
 1992
-1er mai
-1er mai
+2011
+2011
+2004
 1992
-1er janvier
+1992
 1994
-24 mars
 1999
-1er mars
 2005
-1er mai
+2011
 1992
 1994
-1er juin
-1er juin
 2004
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
-http://conventions.coe.int/treaty/FR/cadreprincipal.htm
-ou obtenus à la Direction du droit international public (DDIP),
+anglais pourront être consultés à l’adresse du site Internet du Conseil de l'Europe:
+http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
+Ne s'applique pas aux îles Féroé et au Groënland.
 La Convention s’applique au territoire de la République française, à l’exception de la
 Nouvelle Calédonie, de la Polynésie française et des terres australes et antarctiques
 françaises.
+
+RO 1994 928, 2002 3504, 2005 3569 et 2011 4559.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 11
 
