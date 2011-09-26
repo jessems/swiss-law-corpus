@@ -4,8 +4,8 @@ sr: "0.456"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/919_919_919"
 title: "Europäisches Übereinkommen vom 13. November 1987 zum Schutz von Heimtieren"
 lang: "de"
-version: "2005-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/919_919_919/20050707/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-919_919_919-20050707-de-pdf-a.pdf"
+version: "2011-09-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/919_919_919/20110927/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-919_919_919-20110927-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 17. Juni 19932
 Schweizerische Ratifikationsurkunde hinterlegt am 3. November 1993
 Inkrafttreten für die Schweiz am 1. Juni 1994
 
-(Stand am 2. August 2005)
+(Stand am 27. September 2011)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die dieses Übereinkommen unterzeichnen –
@@ -43,11 +43,10 @@ in der Erwägung, dass eine gemeinsame grundlegende Richtschnur für Einstellung
 und Umgang, die zu einem verantwortungsvollen Verhalten der Eigentümer von
 Heimtieren führt, ein nicht nur wünschenswertes, sondern auch realistisches Ziel
 ist –
-sind wie folgt übereingekommen:
+
 AS 1994 919; BBl 1992 V 1003
 1
-Der französische Originaltext findet sich unter der gleichen Nummer
-in der entsprechenden Ausgabe dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 Art. 1 Abs. 1 Bst. c des BB vom 17. Juni 1993 (AS 1994 918).
 
@@ -56,6 +55,8 @@ Art. 1 Abs. 1 Bst. c des BB vom 17. Juni 1993 (AS 1994 918).
 0.456
 
 Natur- und Heimatschutz
+
+sind wie folgt übereingekommen:
 
 Kapitel I
 Allgemeine Bestimmungen
@@ -102,7 +103,7 @@ nicht ausdrücklich aufgeführt sind.
 
 2
 
-Schutz von Heimtieren – Europäisches Übereink.
+Schutz von Heimtieren. Europäisches Übereink.
 
 0.456
 
@@ -230,22 +231,24 @@ b.
 Gesundheit und Wohlbefinden der Heimtiere nicht gefährdet werden.
 
 2. Heimtieren dürfen keine Mittel verabreicht werden, sie dürfen keinen Behandlungen unterzogen werden, und es dürfen keine Verfahren auf sie angewendet werden, die darauf abzielen, ihr natürliches Leistungsniveau zu steigern oder herabzusetzen:
-a.
 
 4
 
-bei Wettkämpfen oder
-
-Schutz von Heimtieren – Europäisches Übereink.
-
-b.
-
-Art. 10
+Schutz von Heimtieren. Europäisches Übereink.
 
 0.456
 
+a.
+
+bei Wettkämpfen oder
+
+b.
+
 zu jeder anderen Zeit, wenn dadurch Gesundheit und Wohlbefinden des
 betreffenden Tieres gefährdet würden.
+
+Art. 10
+
 Chirurgische Eingriffe
 
 1. Chirurgische Eingriffe zur Veränderung der äusseren Erscheinung eines Heimtiers oder zu anderen nicht der Heilung dienenden Zwecken sind verboten, insbesondere:
@@ -309,9 +312,7 @@ ist, bevor der Tierkörper beseitigt wird.
 2. Folgende Tötungsmethoden sind zu verbieten:
 a.
 
-Ertränken und andere Methoden des Erstickens, wenn sie nicht die in Absatz
-1 Buchstabe b geforderte Wirkung haben;
-
+Ertränken und andere Methoden des Erstickens, wenn sie nicht die in Absatz 1 Buchstabe b geforderte Wirkung haben;
 5
 
 0.456
@@ -365,7 +366,7 @@ sind.
 
 6
 
-Schutz von Heimtieren – Europäisches Übereink.
+Schutz von Heimtieren. Europäisches Übereink.
 
 0.456
 
@@ -388,8 +389,8 @@ oder Wettkämpfe von Personen mit angemessenen Kenntnissen und Fähigkeiten durc
 b.
 
 die Notwendigkeit, davon abzuraten,
-i) Heimtiere ohne ausdrückliche Zustimmung der Eltern oder anderer Personen, welche die elterliche Gewalt innehaben, an Personen unter 16
-Jahren zu verschenken,
+i) Heimtiere ohne ausdrückliche Zustimmung der Eltern oder anderer Personen, welche die elterliche Gewalt innehaben, an Personen unter
+16 Jahren zu verschenken,
 ii) Heimtiere als Preise, Gewinne oder Prämien auszusetzen,
 iii) Heimtiere sich ungeplant fortpflanzen zu lassen;
 
@@ -399,8 +400,7 @@ die möglichen nachteiligen Folgen für Gesundheit und Wohlbefinden wildlebender
 
 d.
 
-die Gefahren eines verantwortungslosen Erwerbs von Heimtieren, der zu
-einer Erhöhung der Anzahl unerwünschter und ausgesetzter Tiere führt.
+die Gefahren eines verantwortungslosen Erwerbs von Heimtieren, der zu einer Erhöhung der Anzahl unerwünschter und ausgesetzter Tiere führt.
 
 Kapitel V
 Multilaterale Konsultationen
@@ -417,8 +417,6 @@ Sitzungen statt, die vom Generalsekretär des Europarats anberaumt werden.
 2. Jede Vertragspartei hat das Recht, einen Vertreter zur Teilnahme an diesen Konsultationen zu benennen. Jeder Mitgliedstaat des Europarats, der nicht Vertragspartei
 des Übereinkommens ist, hat das Recht, sich bei diesen Konsultationen durch einen
 Beobachter vertreten zu lassen.
-3. Nach jeder Konsultation legen die Vertragsparteien dem Ministerkomitee des
-Europarats einen Bericht über die Konsultationen sowie über die Wirkungsweise des
 
 7
 
@@ -426,6 +424,8 @@ Europarats einen Bericht über die Konsultationen sowie über die Wirkungsweise 
 
 Natur- und Heimatschutz
 
+3. Nach jeder Konsultation legen die Vertragsparteien dem Ministerkomitee des
+Europarats einen Bericht über die Konsultationen sowie über die Wirkungsweise des
 Übereinkommens vor, der, falls sie dies für notwendig halten, auch Vorschläge zur
 Änderung der Artikel 15 bis 23 des Übereinkommens enthält.
 4. Vorbehältlich dieses Übereinkommens geben sich die Vertragsparteien für die
@@ -464,21 +464,24 @@ Inkrafttreten
 Zeitabschnitt von sechs Monaten nach dem Tag folgt, an dem vier Mitgliedstaaten
 des Europarats nach Artikel 17 ihre Zustimmung ausgedrückt haben, durch das
 Übereinkommen gebunden zu sein.
-2. Für jeden Mitgliedstaat, der später seine Zustimmung ausdrückt, durch das Übereinkommen gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der auf
-einen Zeitabschnitt von sechs Monaten nach Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde folgt.
+
 8
 
-Schutz von Heimtieren – Europäisches Übereink.
-
-Art. 19
+Schutz von Heimtieren. Europäisches Übereink.
 
 0.456
 
+2. Für jeden Mitgliedstaat, der später seine Zustimmung ausdrückt, durch das Übereinkommen gebunden zu sein, tritt es am ersten Tag des Monats in Kraft, der auf
+einen Zeitabschnitt von sechs Monaten nach Hinterlegung der Ratifikations-, Annahme- oder Genehmigungsurkunde folgt.
+Art. 19
+
 Beitritt von Nichtmitgliedstaaten
 
-1. Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europarats durch einen mit der in Artikel 20 Buchstabe d der Satzung des Europarats3
-vorgesehenen Mehrheit und mit einhelliger Zustimmung der Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im Ministerkomitee haben, gefassten Beschluss
-jeden Nichtmitgliedstaat des Europarats einladen, dem Übereinkommen beizutreten.
+1. Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europarats durch einen mit der in Artikel 20 Buchstabe d der Satzung des Europarats
+vom 5. Mai 19493 vorgesehenen Mehrheit und mit einhelliger Zustimmung der
+Vertreter der Vertragsstaaten, die Anspruch auf einen Sitz im Ministerkomitee
+haben, gefassten Beschluss jeden Nichtmitgliedstaat des Europarats einladen, dem
+Übereinkommen beizutreten.
 2. Für jeden beitretenden Staat tritt das Übereinkommen am ersten Tag des Monats
 in Kraft, der auf einen Zeitabschnitt von sechs Monaten nach Hinterlegung der
 Beitrittsurkunde beim Generalsekretär des Europarats folgt.
@@ -506,10 +509,6 @@ einem oder mehreren Vorbehalten zu Artikel 6 und zu Artikel 10 Absatz 1 Buchstab
 durch eine an den Generalsekretär des Europarats gerichtete Notifikation ganz oder
 teilweise zurücknehmen. Die Rücknahme wird mit dem Eingang der Notifikation
 beim Generalsekretär wirksam.
-3. Eine Vertragspartei, die einen Vorbehalt zu einer Bestimmung dieses Übereinkommens angebracht hat, kann nicht verlangen, dass eine andere Vertragspartei
-diese Bestimmung anwendet; sie kann jedoch, wenn es sich um einen Teilvorbehalt
-oder einen bedingten Vorbehalt handelt, die Anwendung der betreffenden Bestimmung insoweit verlangen, als sie selbst sie angenommen hat.
-
 3
 
 SR 0.192.030
@@ -517,9 +516,13 @@ SR 0.192.030
 9
 
 0.456
-Art. 22
 
 Natur- und Heimatschutz
+
+3. Eine Vertragspartei, die einen Vorbehalt zu einer Bestimmung dieses Übereinkommens angebracht hat, kann nicht verlangen, dass eine andere Vertragspartei
+diese Bestimmung anwendet; sie kann jedoch, wenn es sich um einen Teilvorbehalt
+oder einen bedingten Vorbehalt handelt, die Anwendung der betreffenden Bestimmung insoweit verlangen, als sie selbst sie angenommen hat.
+Art. 22
 
 Kündigung
 
@@ -560,22 +563,25 @@ im Archiv des Europarats hinterlegt wird. Der Generalsekretär des Europarats ü
 
 0.456
 
-Schutz von Heimtieren – Europäisches Übereink.
+Schutz von Heimtieren. Europäisches Übereink.
 
-Geltungsbereich am 7. Juli 2005
+Geltungsbereich am 27. September 20114
 Vertragsstaaten
 
 Ratifikation
 
-In-Kraft-Treten
+Inkrafttreten
 
+Aserbaidschan*
 Belgien
 Bulgarien
-Dänemark*
+Dänemark* a
 Deutschland*
 Finnland
-Frankreich* a
+Frankreich* b
 Griechenland
+Italien
+Lettland*
 Litauen
 Luxemburg
 Norwegen
@@ -584,10 +590,13 @@ Portugal*
 Rumänien
 Schweden
 Schweiz
+Serbien
 Tschechische Republik*
 Türkei
 Zypern
 
+19. Oktober
+2007
 20. Dezember 1991
 20. Juli
 2004
@@ -600,6 +609,10 @@ Zypern
 2003
 29. April
 1992
+19. April
+2011
+22. Oktober
+2010
 19. Mai
 2004
 25. Oktober
@@ -615,10 +628,13 @@ Zypern
 14. März
 1989
 3. November 1993
+2. Dezember 2010
 23. September 1998
 28. November 2003
 9. Dezember 1993
 
+1. Mai
+2008
 1. Juli
 1992
 1. Februar
@@ -632,6 +648,9 @@ Zypern
 1. Mai
 2004
 1. November 1992
+1. November 2011
+1. Mai
+2011
 1. Dezember 2004
 1. Mai
 1992
@@ -647,6 +666,8 @@ Zypern
 1992
 1. Juni
 1994
+1. Juli
+2011
 24. März
 1999
 1. Juni
@@ -654,13 +675,25 @@ Zypern
 1. Juli
 1994
 
-* Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener
-der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite des
-Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal htm eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-a Das Übereink. gilt für das Hoheitsgebiet der Französischen Republik mit Ausnahme von
-Neukaledonien, Französisch-Polynesien und die Französischen Süd- und Antarktis-Gebiete.
+*
+
+a
+b
+
+4
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite des Europarates:
+http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
+Das Übereink. gilt nicht für Färöer und Grönland.
+Das Übereink. gilt für das Hoheitsgebiet der Französischen Republik mit Ausnahme von
+Neukaledonien, Französisch-Polynesien und die Französischen Süd- und AntarktisGebiete.
+
+AS 1994 928, 2002 3504, 2005 3569 und 2011 4559.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 11
 
