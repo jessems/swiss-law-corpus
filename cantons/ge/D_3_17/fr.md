@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 17"
 title: "Loi de procédure fiscale"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/175742/fr"
+version: "2011-09-27"
+source: "https://www.lexfind.ch/tolv/175743/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31450"
 format: "pdf"
 ---
@@ -119,7 +119,7 @@ q) au personnel de l’autorité compétente chargée de l’application de la l
 r) au personnel des offices et services chargés de l’application de la loi sur le revenu déterminant le droit aux prestations sociales cantonales du 19 mai 2005; (1)
 s) au personnel des offices et services chargés de l'application de la loi fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, et son
 ordonnance d'application, du 6 septembre 2006;(8)
-t) au personnel de l'autorité compétente chargée de l'orientation des bénéficiaires au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; (11)
+t) au personnel de l’institution compétente chargée de l'orientation des bénéficiaires au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008; (21)
 u) au personnel de l’office cantonal de la population. (14)
 2 Le Conseil d’Etat édicte les dispositions d’exécution nécessaires de l’alinéa 1 du présent article.
 En cas de poursuite pénale
@@ -638,7 +638,7 @@ peine privative de liberté de trois ans au plus ou d'une peine pécuniaire.(4)
 commises dans le but de soustraire des impôts. Cette disposition s’applique également aux cas visés aux articles 71, alinéa 3, et 74A, alinéas 3 et 4. (17)
 Art. 80(4) Procédure
 1 Le département dénonce le délit fiscal au Ministère public. (18)
-2 Les dispositions du code de procédure pénale s'appliquent.
+2 Les dispositions du code de procédure pénale suisse, du 5 octobre 2007, s’appliquent. (22)
 Art. 81(4) Prescription de la poursuite pénale
 La poursuite pénale des délits fiscaux se prescrit par 15 ans à compter du jour où le délinquant a exercé sa dernière activité coupable.
 
@@ -728,6 +728,8 @@ Remplacement de « de la loi d’application du code civil et du code des obliga
 en matière civile, du 28 novembre 2010 » : 12/1 phr. 1;
 20. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 12/1 phr. 1, 12/1h, 12/3, 39/3, chap. I du titre V de la 2 e partie, 49/1, 50/1, 50/2, 51/1, 52/1, 52/2, 52/3, chap. II du titre V01.01.2011
 de la 2e partie, 53 (note), 53, 54 (note), 54)
+21. n.t. : 12/1t
+22. n.t. : 80/2
 
 01.01.2007
 30.05.2006
@@ -748,3 +750,6 @@ de la 2e partie, 53 (note), 53, 54 (note), 54)
 01.01.2011
 
 01.01.2011
+
+18.03.2011 01.01.2012
+27.05.2011 27.09.2011
