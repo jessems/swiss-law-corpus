@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 15"
 title: "Loi concernant la Chambre des relations collectives de travail"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/173221/fr"
+version: "2011-09-27"
+source: "https://www.lexfind.ch/tolv/173222/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31218"
 format: "pdf"
 ---
@@ -32,22 +32,21 @@ a) prévenir et concilier, dans la mesure du possible, les différends d’ordre
 mars 1995; la chambre remplit la fonction d’office cantonal de conciliation au sens de l’article 30 de la loi fédérale sur le travail dans les fabriques, du 18 juin 1914;
 b) susciter la conclusion de conventions collectives de travail (art. 356 CO);
 c) édicter des contrats-type de travail d’office ou sur la proposition d’intéressés (art. 359 et 360a CO); (1)
-d) juger les litiges, comme instance judiciaire cantonale unique, dans les limites fixées par la présente loi;
-e) trancher les différends collectifs comme Tribunal arbitral public.
-f) statuer, en instance cantonale unique, sur la désignation, la mission et la répartition des coûts de l’organe de contrôle spécial, au sens de l’article 6 de la loi fédérale permettant
-d'étendre le champ d'application de la convention collective de travail, du 28 septembre 1956;(1)
+d) (7)
+e) trancher les différends collectifs comme Tribunal arbitral public;
+f) statuer sur la désignation, la mission et la répartition des coûts de l’organe de contrôle spécial, au sens de l’article 6 de la loi fédérale permettant d’étendre le champ
+d’application de la convention collective de travail, du 28 septembre 1956.(7)
 2 La chambre est indépendante de l’administration.
 Art. 2 Entreprises concernées
 Les compétences de la chambre s’étendent à toutes les entreprises soumises ou non à la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce, du 13 mars 1964.
-Art. 3 Composition
+Art. 3 (7) Composition
 1 La chambre est composée :
-a) d’un président et son suppléant, juges ou anciens juges à la Cour de justice, (6) professeurs de droit à l’Université, ou ayant des qualifications équivalentes, élus par le Grand
-Conseil après consultation des partenaires sociaux;
-b) de 4 juges assesseurs (2 employeurs et 2 salariés) et de leurs suppléants (8 employeurs et 8 salariés) nommés par les juges prud’hommes.
-2 Le président est assisté d’un fonctionnaire du greffe de la chambre pour tenir le procès-verbal.
+a) d’un président et son suppléant, titulaires du brevet d’avocat ou professeurs de droit à l’université, élus par le Grand Conseil après consultation des partenaires sociaux;
+b) de 4 assesseurs (2 employeurs et 2 salariés) et de leurs suppléants (8 employeurs et 8 salariés), nommés par les juges prud’hommes.
+2 Le président et le suppléant sont soumis par analogie aux articles 5, alinéa 1, lettres a à c, f et g, et 6, alinéa 1, lettres a à c, de la loi sur l’organisation judiciaire, du 26 septembre
+2010.
 Art. 4 Désignation du président et des membres
-1 Tous les 6 ans, au début de chaque législature prud’homale, le Grand Conseil élit le président de la chambre et son suppléant. Les juges de la Cour de justice peuvent suppléer ces
-derniers en cas de besoin.
+1 Tous les 6 ans, au début de chaque législature prud’homale, le Grand Conseil élit le président de la chambre et son suppléant. (7)
 2 Les juges assesseurs et leurs suppléants sont désignés de la manière suivante :
 a) aussitôt après la prestation de serment qui suit leur élection, les juges prud’hommes employeurs et salariés sont réunis en assemblées générales distinctes par les soins du
 greffe de la juridiction des prud’hommes;
@@ -55,46 +54,35 @@ b) chacune des ces assemblées désigne en son sein, parmi les juges prud’homm
 titulaires et 8 suppléants. L’ordre des suppléants est donné par le nombre de voix obtenues par chaque candidat et, en cas d’égalité de suffrages, par l’âge;
 c) les suppléants remplacent dans l’ordre de leur nomination les titulaires en cas d’absences (notamment maladie, vacances, récusation motivée) annoncées à la chambre en
 temps utile;
-d) si, dans l’intervalle des élections de prud’hommes le nombre de postes vacants de juges assesseurs et de suppléants atteint la moitié du chiffre total pour les employeurs, ou
-pour les salariés, une assemblée générale doit être convoquée afin de pourvoir aux remplacements.
-3 Les mandats du président, des juges assesseurs ainsi que de leurs suppléants sont renouvelables.
-Art. 5 Fin des fonctions
-Les fonctions de juge assesseur de la chambre prennent fin simultanément à celles de juge prud’homme.
+d) si, dans l’intervalle des élections de prud’hommes, le nombre de postes vacants d’assesseurs et de suppléants atteint la moitié du chiffre total pour les employeurs ou pour les
+salariés, une assemblée générale doit être convoquée afin de pourvoir aux remplacements.(7)
+3 Les mandats du président, des assesseurs et de leurs suppléants sont renouvelables. (7)
+Art. 5 (7) Fin des fonctions
+Les fonctions d’assesseur de la chambre prennent fin simultanément à celles de juge prud’homme.
 Art. 6 Récusation
-1 Tout juge est récusable :
+1 Tout membre de la chambre est récusable : (7)
 a) s’il a un intérêt personnel dans la contestation;
 b) si lui, son conjoint ou son partenaire enregistré, est employeur ou salarié de l’une des parties; (3)
 c) s’il est parent ou allié de l’une des parties jusqu’au sixième degré inclusivement;
 d) s’il y a eu procès pénal entre lui et l’une des parties, son conjoint, son partenaire enregistré, ses parents ou alliés en ligne directe; (3)
 e) s’il y a procès civil pendant entre lui et l’une des parties, son conjoint ou son partenaire enregistré; (3)
 f) s’il a donné son avis dans l’affaire.
-2 Tout juge qui a connaissance d’une cause de récusation sur sa personne est tenu de la déclarer à la chambre qui décide s’il doit s’abstenir.
+2 Tout membre de la chambre qui a connaissance d’une cause de récusation sur sa personne est tenu de la déclarer à la chambre qui décide s’il doit s’abstenir. (7)
 3 Au surplus, les articles 47 à 51 du code de procédure civile suisse sont également applicables. (5)
-4 Le président indique aux parties, au début de l’audience, les noms de juges appelés à siéger.
-5 La demande de récusation est jugée immédiatement à huis clos en l’absence du juge dont la récusation est demandée.
-6 Les demandes de récusation dirigées simultanément contre tous les juges de la chambre ou une majorité d’entre eux sont jugées par le Conseil supérieur de la magistrature.
-Art. 7 (5) Greffe de la chambre
-Le greffe de la chambre est assuré par celui de la juridiction des prud’hommes.
+4 Le président indique aux parties, au début de la séance, les noms des membres de la chambre appelés à siéger. (7)
+5 La demande de récusation est jugée immédiatement à huis clos en l’absence du membre dont la récusation est demandée. (7)
+Art. 7 (7) Secrétariat de la chambre
+Le secrétariat de la chambre est organisé conformément à la loi sur l’inspection et les relations du travail, du 12 mars 2004.
 
-Chapitre II Conciliation, jugement et arbitrage
+Chapitre II(7) Conciliation et arbitrage
 Art. 8 Instance de conciliation
 1 La chambre intervient d’office, à la requête d’une autorité ou d’intéressés. Le règlement d’exécution détermine la procédure applicable.
 2 En cas de conciliation, l’accord des parties, revêtu de la signature du président et du secrétaire, déploie les effets d’un jugement exécutoire.
 3 En cas d’échec de la conciliation, la chambre peut émettre une recommandation.
 4 Si la recommandation n’est pas acceptée par toutes les parties intéressées, le Conseil d’Etat peut, exceptionnellement, désigner un médiateur ou tenter lui-même une conciliation.
-Art. 9 Instance de jugement
-1 La chambre est de plein droit compétente pour juger tout litige relatif à l’interprétation ou à l’application d’une convention collective de travail à la demande des parties contractantes
-ou de l’une d’entre elles.
-2 Cette compétence s’étend également aux litiges entre les parties à une convention collective de travail, et un employeur ou un travailleur, au sens de l’article 357b CO (exécution
-commune).
-3 La chambre est également compétente pour trancher tout litige qui lui est soumis par une organisation professionnelle, lorsque celle-ci a la qualité pour agir selon le droit fédéral et
-que le litige concerne les rapports de travail.
-4 (5)
-5 L’arrêt de la chambre est exécutoire sous réserve de recours au Tribunal fédéral.
-6 Est réservée la compétence des tribunaux arbitraux privés institués par les conventions collectives de travail.
+Art. 9 (7)
 Art. 10 Instance d’arbitrage
 1 La chambre peut statuer comme Tribunal arbitral public sur tout litige qui lui est soumis d’entente entre les parties.
-
 2 La procédure est déterminée par accord entre les parties ou, à défaut d’accord, par le président. La chambre peut prendre des mesures provisionnelles.
 
 Chapitre III Dispositions particulières
@@ -104,6 +92,7 @@ Art. 12 Interdiction de médiatisation et de mesures de combat
 1 Jusqu’à la fin de la procédure de conciliation, les parties doivent s’abstenir de toute médiatisation et de toutes mesures de combat telles que suspension générale ou partielle du
 travail, grève, lock-out, boycottage.
 2 Celui qui enfreint l’interdiction statuée à l’alinéa premier sera puni d’une amende de 5 000 F au plus. (2)
+
 3 La chambre prononce l'amende. (2)
 4 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007, s’applique. (4)
 Art. 13 Information du public
@@ -111,14 +100,12 @@ Si elle le juge opportun, la chambre peut, après consultation des parties, rens
 Art. 14 Gratuité de la procédure
 1 La procédure est en principe gratuite pour les parties.
 2 Selon les circonstances, la chambre peut toutefois mettre tout ou partie des frais et débours à la charge des parties.
-Art. 15 Conservation des actes de procédure
-Les requêtes et autres pièces, les procès-verbaux, recommandations, transactions conciliatoires et sentences sont conservés en original au greffe de la chambre.
+Art. 15(7) Conservation des actes de procédure
+Les requêtes et autres pièces, les procès-verbaux, recommandations, transactions conciliatoires et sentences sont conservés en original au secrétariat de la chambre.
 Art. 16 Secret de fonction
 Les personnes désignées à l’article 3 de la présente loi, ainsi que le médiateur, sont tenus de garder le secret absolu sur les renseignements, documents et pièces dont ils ont
 connaissance dans les fonctions que la présente loi leur confère.
-Art. 17 Indemnités
-Les membres de la chambre reçoivent des jetons de présence suivant, par analogie, le tarif fixé par le Conseil d’Etat pour les juges prud’hommes, respectivement les présidents de la
-chambre des prud’hommes de la Cour de justice (6).
+Art. 17(7)
 Art. 18(2) Citation à comparaître
 1 Les personnes citées par la chambre sont tenues de prendre part aux débats et de fournir tous renseignements.
 2 En cas d’infraction à l'alinéa premier, elles sont passibles d’une amende de 5 000 F au plus.
@@ -159,6 +146,7 @@ Entrée en vigueur
 27.08.2009
 28.11.2010
 01.01.2011
+27.05.2011
 
 15.05.2004
 27.01.2007
@@ -166,6 +154,7 @@ Entrée en vigueur
 01.01.2011
 01.01.2011
 01.01.2011
+27.09.2011
 
 Modifications :
 1. n. : 1/1f; n.t. : 1/1c, 7
@@ -174,3 +163,5 @@ Modifications :
 4. n.t. : 12/4, 18/4
 5. n.t. : 6/3, 7; a. : 9/4, 10/3, 10/4
 6. n.t. : rectification selon 7C/1, B 2 05 (3/1a, 4/2b, 17)
+7. n.t. : 1/1f, 3, 4/2d, 4/3, 5, 6/1 phr. 1, 6/2, 6/4, 6/5, 7, chap. II, 15;
+a. : 1/1d, 4/1 phr. 2, 6/6, 9, 17
