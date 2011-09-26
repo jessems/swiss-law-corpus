@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2011-06-16"
-source: "https://www.lexfind.ch/tolv/174671/fr"
+version: "2011-09-27"
+source: "https://www.lexfind.ch/tolv/174672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -674,15 +674,16 @@ Art. 96 Publication dans la Feuille d’avis officielle
 Un extrait de l’ordre du jour est publié dans la Feuille d’avis officielle le lundi qui précède la séance du Grand Conseil.
 Art. 97(47) Maîtrise du Grand Conseil
 1 Le Grand Conseil est maître de son ordre du jour et ne peut le modifier qu’au début de chaque session. (81)
-2 Exceptionnellement, le Grand Conseil peut, sur proposition d’un député, décider, à la majorité des deux tiers des députés présents, de modifier en tout temps l’ordre du jour ou de
-traiter en urgence un objet qui n’y figure pas.
-3 Le bureau, après accord unanime des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non
-controversés.(89)
-4 Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour des extraits des rapports sur des pétitions, les objets revenant
+2 Exceptionnellement, le Grand Conseil peut, sur proposition d'un député, décider en tout temps de modifier l'ordre du jour, à la majorité des deux tiers des membres présents. (99)
+3 Lors de chaque session, les demandes de modifications de l'ordre du jour formées par les députés sont limitées à deux par groupe parlementaire. Sont réservées les demandes
+formées par un député au nom du bureau ou d'une commission unanime.(99)
+4 Le bureau, après accord unanime des chefs de groupe, décide des points qui seront traités lors de la séance des extraits, en veillant à ne retenir que des objets non
+controversés.(99)
 
+5 Outre ce type d’objet, le bureau, après accord unanime des chefs de groupes, peut inscrire à l’ordre du jour des extraits des rapports sur des pétitions, les objets revenant
 automatiquement de commission pour cause de non-respect du délai prévu à l’article 194 de la présente loi, ainsi que les propositions de motion à l’ordre du jour depuis plus d’une
-année. (89)
-5 Le bureau peut fixer l’heure du débat. (89)
+année. (99)
+6 Le bureau peut fixer l’heure du débat. (99)
 Art. 98 Regroupement
 1 Le bureau peut proposer la discussion conjointe d’objets présentant des analogies.
 2 Le bureau peut fixer l’heure d’un débat important. (19)
@@ -737,11 +738,14 @@ Art. 107 (19) Documents requis
 2 Les candidats au pouvoir judiciaire, non membres de ce pouvoir, doivent joindre en plus à leur candidature les documents permettant d’établir les conditions de leur éligibilité, au sens
 de l’article 5 de la loi sur l’organisation judiciaire, du 26 septembre 2010, soit notamment :(91)
 a) un certificat de bonne vie et mœurs;
-b) une attestation de l’office des poursuites et faillites;
-c) une photocopie du brevet d’avocat, lorsque le poste à pourvoir le nécessite.
-3 Si tous les documents requis ne sont pas déposés au plus tard à la clôture de l’inscription, la candidature est irrecevable.
+b) une attestation de l’office des poursuites; (98)
+c) une attestation de l’office des faillites; (98)
+d) une photocopie du brevet d’avocat, lorsque le poste à pourvoir le nécessite. (98)
+3 Si tous les documents requis ne sont pas déposés au plus tard à la clôture de l’inscription, le secrétariat général du Grand Conseil impartit au candidat un bref délai pour compléter
+son dossier.(98)
+4 Si le dossier n’est pas complet ou si les conditions d’éligibilité ne sont pas remplies, le bureau déclare la candidature irrecevable. (98)
 Art. 107A(19) Cas particuliers
-1 Pour l’élection du bureau, les articles 106 et 107, alinéa 1, ne sont pas applicables.
+1 Pour l’élection du bureau, les articles 106 et 107 ne sont pas applicables. (98)
 2 Lorsque la loi prévoit que chaque groupe a droit à un nombre déterminé d’élus, chaque candidat ne peut être présenté que par un groupe. Les candidats sont néanmoins soumis aux
 suffrages de l’assemblée.
 Art. 108 (19) Renvoi d’une élection
@@ -753,11 +757,11 @@ Art. 109 (19) Bulletins
 3 Ces bulletins portent la griffe du président ou d’un des vice-présidents.
 4 A la séance initiale de la législature, les bulletins portent la griffe du doyen d’âge.
 5 Toutefois, lors des séances où il est procédé à l’élection du bureau, les bulletins de vote peuvent porter la griffe du président sortant.
+
 Art. 110 Distribution et dépouillement
 Dès que les députés ont rejoint leurs places respectives, les huissiers distribuent les bulletins. Les scrutateurs procèdent ensuite au dépouillement, sous la présidence d'un des
 membres du bureau, qui dispose àcet effet du secrétariat général du Grand Conseil. (76)
 Art. 111 Contrôle
-
 Le nombre des bulletins non délivrés doit être contrôlé sitôt la distribution terminée.
 Art. 112 Nullité du scrutin
 Si le nombre des bulletins retrouvés dans les urnes excède celui des bulletins délivrés, le vote est déclaré nul.
@@ -833,12 +837,12 @@ Art. 123 (17) Refus
 Sans contreprojet
 
 L’initiative refusée par le Grand Conseil sans contreprojet est soumise à la votation populaire.
+
 Art. 123A(17) Avec contreprojet
 1 Lorsque le Grand Conseil décide d’opposer un contreprojet à l’initiative, il peut renvoyer celle-ci à une commission chargée de préparer un contreprojet de même genre et de même
 forme que l’initiative.
 2 Son rapport est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 30 mois après la constatation de l’aboutissement de
 l’initiative.(47)
-
 3 Le refus du contreprojet ou l’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 2 a pour effet que l’initiative est soumise à la votation populaire sans contreprojet.
 
 Chapitre VII Projet de loi
@@ -1000,11 +1004,11 @@ Réserve
 3 La voie de la motion est réservée.
 
 Chapitre X Interpellation
+
 Art. 157 Définition
 L’interpellation est une question posée oralement au Conseil d’Etat sur sa politique. Elle doit porter sur un objet déterminé.
 Art. 158 (19) Forme de la demande
 La demande d’interpellation, signée par son auteur et contresignée par 5 députés au moins, doit être remise au sautier qui l’enregistre, la numérote et la transmet au bureau.
-
 Art. 159 (47) Inscription à l’ordre du jour
 L’interpellation est inscrite à l’ordre du jour de la première session qui suit le 16 e jour après sa réception.
 Art. 160 Retrait
@@ -1077,12 +1081,12 @@ traitement de la pétition.(60)
 Rapport du Conseil d’Etat
 
 3 Dans le cas de l’alinéa 1, lettre b, le Conseil d’Etat ou l’autorité compétente sont tenus de faire connaître au Grand Conseil, dans un délai de 6 mois à compter de la date de la
+
 décision de celui-ci, la suite qu’ils ont donnée à la pétition.(60)
 4 Le Grand Conseil prend acte de ce rapport. (60)
 5 Toutefois, si le rapport est incomplet, le Grand Conseil peut demander au Conseil d’Etat ou à l’autorité compétente de lui fournir un rapport complémentaire. (60)
 
 Chapitre XIII Rapports divers
-
 Art. 173 Définition
 1 Les rapports divers sont les documents remis au Grand Conseil par le Conseil d’Etat ou des commissions en application d’articles légaux ou réglementaires.
 2 Il s’agit notamment des rapports sur :
@@ -1154,13 +1158,13 @@ Art. 179 Nomination
 Art. 180 Modifications
 1 Sous réserve des dispositions concernant les commissions :
 a) de grâce;
+
 b) (83)
 c) des finances;
 d) des jurys;
 e) des droits politiques et du règlement; (19)
 f) des visiteurs officiels;
 g) législative,(17)
-
 le Grand Conseil peut, en tout temps, dessaisir une commission d’un objet et le renvoyer à une autre.
 2 Le nombre des membres d’une commission précédemment nommée peut être augmenté par décision du Grand Conseil.
 Art. 181 Participation des auteurs
@@ -1237,13 +1241,13 @@ a) de préparer et d’organiser les travaux et les séances de commissions;
 b) d’assurer les travaux de documentation et d’archivage en relation avec le centre de documentation du Grand Conseil;
 c) de veiller à ce que le suivi des décisions soit assuré;
 d) d’aider à la préparation des rapports des commissions (de majorité et de minorité), notamment en fournissant au rapporteur le texte voté et les résultats détaillés de tous les
+
 votes; (79)
 e) d’assister les membres du Grand Conseil, notamment les présidents et les membres de la commission dont ils dépendent, en les conseillant dans les domaines de la
 procédure et en leur fournissant des informations techniques ou juridiques dans le domaine relevant de la compétence de leur(s) commission(s);
 f) sur mandat des commissions, d’assurer la liaison avec l’administration cantonale et les autres autorités et toute autre personne concernée, ainsi que d’effectuer les recherches
 nécessaires;
 g) sur mandat des commissions, d’élaborer des projets d’actes ou d’amendements; (79)
-
 h) de veiller à la cohérence interne et externe des textes votés par les commissions, le cas échéant en formulant les propositions d’amendements nécessaires; (79)
 i) de veiller à la coordination des travaux des commissions entre elles et avec ceux du Grand Conseil; (79)
 j) d’assister le cas échéant les commissions en ce qui concerne l’information du public sur leurs travaux. (79)
@@ -1317,11 +1321,11 @@ Art. 200A(9) Composition et attributions
 a) l'activité des établissements publics médicaux, au sens de la loi sur les établissements publics médicaux, du 19 septembre 1980;
 b) la police sanitaire, selon les dispositions de la loi sur la santé, du 7 avril 2006;
 c) le maintien à domicile, au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008;
+
 d) les questions relevant de la protection des consommateurs et de l'écotoxicologie. (78)
 
 Section 3B (9) Commission des affaires sociales
 Art. 200B(9) Composition et attributions
-
 1 Dès le début de la législature, le Grand Conseil nomme une commission des affaires sociales composée de 15 membres.
 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer, touchant notamment :
 a) aux assurances sociales fédérales et cantonales, y compris l’ensemble du régime des allocations familiales;
@@ -1399,12 +1403,12 @@ bureau.(19)
 5 Des membres suppléants sont également tirés au sort pour chaque groupe, en nombre égal à celui des titulaires et d’un suppléant en plus quand un groupe n’a droit qu’à un seul
 titulaire.
 6 Les députés tirés au sort ou désignés ne peuvent refuser ce mandat. (61)
+
 7 Les députés qui exercent une fonction judiciaire au sein d’une juridiction pénale ou qui sont membres de la commission de libération conditionnelle sont exclus du tirage au sort. (61)
 Art. 204 Modalités du recours
 1 Le recours en grâce est formé par le condamné ou son représentant légal, ou, avec son consentement exprès, par son défenseur, son conjoint ou son partenaire enregistré. (70)
 2 Ce recours est adressé au Grand Conseil. Le sautier le transmet à l’un des rapporteurs désignés à la précédente séance de la commission de grâce. Pour la première séance, les
 rapporteurs sont désignés par le président de la commission.
-
 3 Les autorités judiciaires et administratives communiquent au sautier les dossiers relatifs aux condamnations qui font l’objet du recours.
 4 Le rapporteur ou la commission de grâce peut ordonner l’apport de dossiers relatifs à des condamnations antérieures.
 5 Les dossiers ne peuvent être consultés que sur place et seulement par les membres du Grand Conseil. Seuls le rapporteur et le président peuvent les avoir à domicile. Les députés
@@ -1480,6 +1484,7 @@ Art. 216A(59) Rectifications formelles et matérielles
 Conseil et la chancellerie procèdent en vertu de la loi sur la forme, la publication et la promulgation des actes officiels, du 8 décembre 1956. (76)
 2 La commission législative peut être saisie par le Grand Conseil, le bureau, le sautier ou la chancellerie pour examiner des textes votés par le plénum qui contiendraient des erreurs
 matérielles.
+
 3 Lorsque la commission législative constate une erreur matérielle, elle saisit le Grand Conseil d’une proposition de correction qui est formulée :
 a) soit sous forme d’une résolution, s’il s’agit d’une correction de peu d’importance portant sur une erreur manifeste;
 b) soit sous forme de projet de loi.
@@ -1558,6 +1563,7 @@ au sujet des décisions ou jugements rendus.
 6 Les commissaires sont tenus au secret sur toutes les informations relatives à des procédures pénales et aux dispositifs de sécurité des établissements dont ils ont connaissance.
 Art. 228 (34) Visite d’établissements
 1 La commission ou une délégation de celle-ci, composée de trois membres au moins, si possible de partis différents, procède, deux fois par année au moins, à la visite des prisons
+
 situées sur le territoire du canton de Genève. La commission visite, si possible une fois par année au moins, les établissements concordataires où sont placés des détenus par suite de
 condamnations prononcées par les juridictions genevoises. Elle procède également à une visite des établissements où sont placés des adolescents. La commission procède selon son
 gré à la visite d'autres établissements.(80)
@@ -1565,7 +1571,6 @@ gré à la visite d'autres établissements.(80)
 président de la commission, qui indique la date de la visite et mentionne les compétences de la commission.
 3 Lorsqu’elle s’apprête à visiter un établissement situé dans un autre canton, la commission en informe le service de l’application des peines et mesures qui envoie immédiatement
 l’avis de visite signé par le président de la commission aux personnes qui y sont privées de liberté et placées par une autorité genevoise.
-
 Art. 228A(34) Visites inopinées
 1 En plus des visites annoncées, prévues par l’article 228, la commission peut procéder à des visites inopinées des lieux de privation de liberté situés dans le canton.
 2 Pour chaque visite le président de la commission réunit une délégation composée de 3 membres au moins, si possible de partis différents. (80)
@@ -1652,7 +1657,6 @@ Art. 230D(35) Composition et attributions
 2 Du seul point de vue des Droits de l’Homme, elle est chargée, en permanence :
 a) d’examiner le contenu de la législation genevoise;
 b) de s’exprimer sur l’activité des administrations tant cantonales que communales;
-
 c) de s’exprimer sur l’activité des établissements de droit public et des institutions subventionnées par l’Etat;
 d) de veiller au respect des Droits de l’Homme;
 e) d’examiner les moyens permettant de promouvoir les Droits de l’Homme dans le canton.
@@ -1927,6 +1931,9 @@ n.t. : 29A/1, 29A/4, 29A/5, 42/4, 44/2, 44/3, 45
 95. n. : 47/6; n.t. : 47/5
 96. n. : 26A, 32B, 91/5; n.t. : 32A; a. : 92
 97. n. : 2/n; n.t. : 230A/6
+98. n. : (d. : 107/2c >> 107/2d) 107/2c, 107/4;
+n.t. : 107/2b, 107/3, 107A/1
+99. n. : (d. : 97/3-5 >> 97/4-6) 97/3; n.t. : 97/2
 
 14.06.2007 28.08.2007
 
@@ -1960,3 +1967,5 @@ n.t. : 29A/1, 29A/4, 29A/5, 42/4, 44/2, 44/3, 45
 27.01.2011 29.03.2011
 10.02.2011 12.04.2011
 14.04.2011 16.06.2011
+27.05.2011 27.09.2011
+23.06.2011 30.08.2011
