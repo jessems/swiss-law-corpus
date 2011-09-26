@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 3 60"
 title: "Loi d’application de la loi fédérale sur la poursuite pour dettes et la faillite"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/175201/fr"
+version: "2011-09-27"
+source: "https://www.lexfind.ch/tolv/175202/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31399"
 format: "pdf"
 ---
@@ -49,8 +49,8 @@ la comptabilité, ainsi que les modalités de surveillance interne.
 
 Chapitre II Autorité de surveillance
 Art. 6 Autorité de surveillance
-1 La fonction d’autorité cantonale de surveillance au sens de l'article 13 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1899 (ci‑après : la loi fédérale), est exercée
-par l’autorité de surveillance instituée par l’article 125 de la loi sur l’organisation judiciaire, du 26 septembre 2010.
+1 La fonction d’autorité cantonale de surveillance (ci-après : l’autorité de surveillance) au sens de l'article 13 de la loi fédérale sur la poursuite pour dettes et la faillite, du 11 avril 1889
+(ci-après : la loi fédérale), est exercée par la chambre de surveillance de la Cour de justice.(1)
 2 L’autorité de surveillance est chargée des tâches d’inspection et de contrôle des offices et prononce les mesures disciplinaires prévues à l’article 14 de la loi fédérale. Elle ordonne
 toutes les mesures imposées par ses tâches d’inspection et de contrôle et les offices sont tenus d’exécuter ses décisions.
 3 Elle statue sur les plaintes prévues à l’article 17 de la loi fédérale.
@@ -76,8 +76,7 @@ d) d'examiner la comptabilité des offices, la légalité et l'opportunité des 
 e) de vérifier la régularité des procédures ainsi que l'adéquation qualitative et quantitative des ressources humaines mises à disposition des offices pour accomplir leur mission;
 f) d'assurer la haute surveillance sur les comptes des faillites;
 g) de s'entretenir régulièrement avec les préposés des offices et leurs substituts;
-h) de proposer toutes mesures nécessaires pour le bon fonctionnement des offices;
-i) en cas de changement de mandataire, de sélectionner, sur la base d'appels d'offres, les gérants légaux.
+h) de proposer toutes mesures nécessaires pour le bon fonctionnement des offices.
 2 L’autorité de surveillance a accès à tous les locaux, documents et registres des offices. Le personnel des offices est tenu de collaborer avec l’autorité de surveillance et de donner
 suite avec célérité à ses demandes. L’autorité de surveillance ordonne s'il y a lieu les mesures et rectifications propres à assurer l'application des législations fédérales et cantonales
 pertinentes et fixe un bref délai aux offices pour s'exécuter. Ceux-ci sont tenus de se conformer aux directives et aux décisions de l’autorité de surveillance.
@@ -92,8 +91,8 @@ Art. 10 Mesures disciplinaires
 2 Les dispositions disciplinaires des lois et règlements applicables au personnel de l’Etat sont réservées.
 
 Chapitre III Dispositions diverses
-
 Art. 11 Publication
+
 1 La publication prévue aux articles 138 et 257 de la loi fédérale est insérée trois fois, à une semaine d’intervalle, dans la Feuille d’avis officielle.
 2 Elle est affichée, aux emplacements destinés à cet usage dans la ville de Genève et dans les communes du lieu de situation des immeubles saisis. L'apposition des placards a lieu
 sans frais par les soins de l'autorité municipale; l'accomplissement de cette formalité est constaté par une déclaration de ladite autorité.
@@ -139,10 +138,17 @@ E 3 60
 
 L d’application de la loi fédérale sur la poursuite pour dettes et la faillite
 
-Modification : néant
-
 Date d'adoption
-29.01.2010
 
 Entrée en vigueur
+
+29.01.2010
+
 01.01.2011
+
+27.05.2011
+
+27.09.2011
+
+Modifications :
+1. n.t. : 6/1; a. : 8/1i
