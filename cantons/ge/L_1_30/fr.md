@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 30"
 title: "Loi d’application de la loi fédérale sur l’aménagement du territoire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/172426/fr"
+version: "2011-09-27"
+source: "https://www.lexfind.ch/tolv/172427/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31144"
 format: "pdf"
 ---
@@ -160,6 +160,9 @@ Subvention cantonale
 
 10 L’élaboration d’un projet de plan directeur communal peut faire l’objet d’une subvention qui tient compte de la capacité financière de la commune, destinée à couvrir une partie des
 frais liés à l’établissement d’un tel document.
+11 Sont réservées les dispositions particulières de procédure prévues par la loi du 23 juin 2011 relative à l’aménagement du quartier « Praille-Acacias-Vernets », modifiant les limites de
+zones sur le territoire des Villes de Genève, Carouge et Lancy, selon le plan N° 29712A, visé à l'article 1 de celle-ci, et son règlement d’application, élaboré en collaboration avec les
+Villes de Genève, Carouge et Lancy. (54)
 
 Titre III Plans d’affectation du sol
 Chapitre I Généralités
@@ -203,7 +206,6 @@ Zones ordinaires
 Zones de développement
 
 4 En vue de favoriser l’urbanisation, la restructuration de certains territoires, l’extension des villages ou de zones existantes, la création de zones d’activités publiques ou privées, le
-
 Grand Conseil peut délimiter des périmètres de développement, dits zones de développement, dont il fixe le régime d’affectation. A l’intérieur de ces périmètres, le Conseil d’Etat peut,
 en vue de la délivrance d’une autorisation de construire, autoriser le département(43) à faire application des normes résultant de la zone de développement, en lieu et place de celles de
 la zone à laquelle elle se substitue.
@@ -229,15 +231,17 @@ h) les plans localisés de chemin pédestre visés par la loi d’application de
 i) les plans d’extraction visés par la loi sur les gravières et exploitations assimilées, du 28 octobre 1999; (28)
 j) les plans de réservation de site routier visés par la loi sur les routes, du 28 avril 1967; (32)
 k) les zones de danger lié aux crues visées dans la loi sur les eaux, du 5 juillet 1961; (34)
-l) les plans localisés agricoles visés par l’article 20, alinéa 5, de la présente loi. (37)
+l) les plans localisés agricoles visés par l’article 20, alinéa 5, de la présente loi; (37)
+m) les plans localisés de quartier « Praille-Acacias-Vernets » visés par la loi du 23 juin 2011 relative à l’aménagement du quartier « Praille-Acacias-Vernets », modifiant les limites
+de zones sur le territoire des Villes de Genève, Carouge et Lancy, selon le plan N° 29712A, visé à l'article 1 de celle-ci.(54)
 2 (33)
 3 Les plans localisés de quartier visés à l’alinéa 1, lettre a, comprennent les programmes d’équipement au sens de l’article 19 de la loi fédérale, à savoir le type d’équipements à
 réaliser, soit les voies d’accès et les conduites auxquelles il est possible de se raccorder sans frais disproportionnés pour l’alimentation en eau et en énergie ainsi que pour l’évacuation
 des eaux usées. Ils prévoient également le délai de réalisation de ces équipements.(31)
 Art. 13A(40) Réexamen d’un plan d’affectation du sol
 1 Lorsque les circonstances se sont sensiblement modifiées, les plans d'affectation sont réexaminés et, si nécessaire, adaptés.
-2 Tout propriétaire peut demander au Conseil d’Etat le réexamen d’un plan d’affectation du sol au sens de l'article 13, alinéa 1, lettres a et b, dix ans au moins après son entrée en
-vigueur, une nouvelle demande ne pouvant être présentée, cas échéant, que dix ans après le rejet de la précédente. La demande doit être accompagnée de la réponse du département
+2 Tout propriétaire peut demander au Conseil d’Etat le réexamen d’un plan d’affectation du sol au sens de l'article 13, alinéa 1, lettres a et b, 10 ans au moins après son entrée en
+vigueur, une nouvelle demande ne pouvant être présentée, cas échéant, que 10 ans après le rejet de la précédente. La demande doit être accompagnée de la réponse du département
 à une demande de renseignement au sens de l’article 5, alinéa 4, de la loi sur les constructions et installations diverses, du 14 avril 1988 et être contresignée par la majorité, en surface
 et en nombre, des propriétaires et ayants droit des terrains directement concernés.
 3 Le Conseil d’Etat dispose d’un délai de 3 mois pour rendre sa décision. Dans l’hypothèse où il décide d’entrer en matière, il dispose d’un nouveau délai de 6 mois pour mettre à
@@ -290,6 +294,7 @@ canton. Sans retard, le département s’assure de la conformité du projet, sur
 échéant, les adaptations nécessaires après en avoir informé la commission d’aménagement du canton et met l’avant-projet de loi à l’enquête publique, selon la procédure prévue à
 l’article 16. (30)
 Art. 16 Préconsultation
+
 Avant-projet de loi
 
 1 L’avant-projet de loi doit être soumis à une enquête publique de 30 jours, annoncée par voie de publication dans la Feuille d’avis officielle et d’affichage dans la commune. Des avis
@@ -391,11 +396,11 @@ par le Conseil d’Etat, d’un plan localisé agricole destiné à permettre l'
 16a, alinéa 3, de la loi fédérale, le département(43) s’assure que cette requête répond sur le plan formel aux exigences légales et porte sur des périmètres désignés à cet effet par le
 plan directeur cantonal. Dans cette hypothèse et en cas de préavis favorable de la direction générale de l'agriculture (46), le département est tenu d’élaborer, dans les meilleurs délais
 suivant la réception de ce préavis, un projet de plan localisé agricole, lequel est mis à l’enquête publique sans tarder.(37)
+
 7 Lorsque la surface des constructions et installations projetées est égale ou supérieure à 5 000 m 2 , le plan visé à l’alinéa 5 règle le gabarit, la destination et l’implantation de ces
 constructions et installations, en dérogeant au besoin aux normes de la 5e zone.(37)
 8 L’adoption d’un plan localisé agricole suit la procédure prévue par les articles 1 et 5 de la loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités,
 du 9 mars 1929, pour l’adoption des plans localisés de quartier. Toutefois, le préavis communal relève de la compétence du maire ou du conseil administratif de la commune
-
 concernée. La commune doit communiquer son préavis dans un délai de 30 jours à compter de la réception des observations qui lui sont transmises par le département dès l’issue de
 l’enquête publique. Le silence de la commune vaut approbation sans réserve.(37)
 Art. 21(1) Constructions
@@ -478,12 +483,12 @@ plans d’affectation du sol, dans les limites des articles 24c et 37a de la loi
 2 Les constructions visées à l’article 43 de l’ordonnance fédérale sont régies par les normes de la 4 e zone. Les autres constructions existantes sont régies par les normes de la 5 e
 zone.
 Art. 27D(36) Exceptions de droit cantonal hors zone à bâtir
+
 1 Le département (43) délivre les autorisations visant le maintien de l’habitation sans rapport avec l’agriculture ou le changement complet d’affectation de constructions ou installations
 dignes d’être protégées au sens et aux conditions fixées à l’article 24d de la loi fédérale.
 2 Constituent des mesures de protection au sens de l’article 24d, alinéa 2, lettre a, de la loi fédérale, celles qui sont prévues par la loi sur la protection des monuments, de la nature et
 des sites, du 4 juin 1976, à savoir :
 a) le classement;
-
 b) la mise à l'inventaire, dans les limites fixées par le règlement d'application de la présente loi;
 c) le maintien par un plan de site.
 
@@ -573,12 +578,12 @@ Titre IIIA(51) Compensation des plus-values et indemnisation
 Art. 30C(51) Principe
 Les avantages et les inconvénients décrits aux articles 30E et 30F résultant de mesures d’aménagement du territoire font l’objet d’une compensation, selon les articles 30D à 30O.
 Art. 30D(51) Fonds de compensation
+
 1 Un fonds de compensation recueille le produit des taxes perçues en vertu des articles 30E et suivants. Il finance, dans la mesure de ses disponibilités :
 a) les équipements communaux, à l'exception des équipements visés à l’article 19 de la loi fédérale, en fonction de la capacité financière de la commune concernée;
 b) le fonds de compensation agricole prévu par la loi sur la promotion de l’agriculture, du 21 octobre 2004;
 c) les indemnités versées en application de l’article 30F.
 2 La répartition du produit des taxes perçues entre les bénéficiaires définis aux lettres a et b de l’alinéa 1 est fixée par voie réglementaire après consultation des milieux concernés.
-
 3 Le fonds de compensation verse à la caisse de l’Etat les montants qui, sans la taxation prévue à l’article 30J, auraient été perçus au titre de l’impôt sur les bénéfices et gains
 immobiliers.
 4 Le Conseil d'Etat présente au Grand Conseil, à la fin de chaque législature, un rapport sur l'utilisation du fonds.
@@ -645,28 +650,28 @@ zones pour l’ensemble du territoire cantonal.
 Art. 34(40) Recours contre les décisions du département
 1 Les modalités de recours prévues aux articles 145 à 150 de la loi sur les constructions et les installations diverses, du 14 avril 1988, sont applicables aux décisions du
 département(43) prises en vertu des articles 13B, ainsi que 18 à 29 de la présente loi.
-2 Les décisions prises en application de l’article 30J peuvent faire l’objet d’un recours à la commission cantonale de recours en matière administrative, dans sa composition prévue par
-l’article 44 de la loi de procédure fiscale, du 4 octobre 2001.(51)
+2 Les décisions prises en application de l’article 30J peuvent faire l’objet d’un recours au Tribunal administratif de première instance (55), dans sa composition prévue par l’article 44 de
+la loi de procédure fiscale, du 4 octobre 2001.(51)
 Art. 35(24) Recours contre les plans d’affectation du sol
 1 Les décisions par lesquelles le Grand Conseil, respectivement le Conseil d’Etat adopte les plans d’affectation du sol visés aux articles 12 et 13, alinéa 1, lettres a à f et i, de la
+
 présente loi peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice(53).(28)
 2 Le délai de recours est de 30 jours dès la publication de la décision dans la Feuille d’avis officielle pour les plans visés à l’article 13 ou dès la publication de l’arrêté de promulgation
 de la loi pour les plans visés à l’article 12.
-3 Les communes et les associations d’importance cantonale ou actives depuis plus de trois ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives
-
-à l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.(27)
+3 Les communes et les associations d’importance cantonale ou actives depuis plus de 3 ans qui, aux termes de leurs statuts, se vouent par pur idéal à l’étude de questions relatives à
+l’aménagement du territoire, à la protection de l’environnement ou à la protection des monuments, de la nature ou des sites ont qualité pour recourir.(27)
 4 Le recours n’est recevable que si la voie de l’opposition a été préalablement épuisée.
 5 La loi sur la procédure administrative, du 12 septembre 1985, est applicable.
 6 Le recours contre les plans d’utilisation du sol et leurs règlements d’application est régi par l’article 15F de la loi sur l’extension des voies de communication et l’aménagement des
 quartiers ou localités, du 9 mars 1929.
-Art. 35A(51) Demandes d'indemnité
-Les demandes d'indemnité pour expropriation matérielle au sens de l'article 30F peuvent être adressées à la commission cantonale de conciliation et d’estimation instituée par la loi sur
-l’expropriation pour cause d’utilité publique, du 10 juin 1933, dans un délai de 5 ans à dater de l'entrée en vigueur de la mesure d'aménagement considérée. Une transaction judiciaire
-peut intervenir pendant la procédure à tous les stades de celle-ci.
+Art. 35A(56) Demandes d'indemnité
+Les demandes d'indemnité pour expropriation matérielle au sens de l'article 30F peuvent être adressées au Tribunal administratif de première instance, siégeant dans la composition
+prévue par l’article 36, alinéa 1, de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933, dans un délai de 5 ans à dater de l'entrée en vigueur de la mesure
+d'aménagement considérée. Une transaction judiciaire peut intervenir pendant la procédure à tous les stades de celle-ci.
 Art. 36(35) Dispositions transitoires
 Modification du 29 novembre 2002
 
-1 Les communes disposent d’un délai de trois ans à compter de l’entrée en vigueur de l’article 11A pour établir leur plan directeur communal.
+1 Les communes disposent d’un délai de 3 ans à compter de l’entrée en vigueur de l’article 11A pour établir leur plan directeur communal.
 Modifications du 1 er juillet 2010
 
 2 Les articles 30C à 30O, 34, alinéa 2, et 35A ne sont pas applicables aux mesures d’aménagement adoptées avant le 1 er janvier 2005.(51)
@@ -856,6 +861,9 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 51. n. : titre IIIA, 30C, 30D, 30E, 30F, 30G, 30H, 30I, 30J, 30K, 30L, 30M, 30N, 30O, 34/2, 35A, 36/2, 36/3
 52. n.t. : 4/3 phr. 1
 53. n.t. : rectification selon 7C/1, B 2 05 (13A/4, 30B/8, 35/1)
+54. n. : 10/11, 13/1m
+55. n.t. : rectification selon 7C/1, B 2 05 (34/2)
+56. n.t. : rectification selon 216A/3a, B 1 01 (35A)
 
 03.04.2009
 
@@ -866,11 +874,17 @@ a. : 9, 10, 11 (d. : 11bis-11A >> 10-11)
 01.07.2010
 02.07.2010
 01.01.2011
+23.06.2011
+06.09.2011
+22.09.2011
 
 24.11.2009
 18.05.2010
 01.01.2011
 31.08.2010
 01.01.2011
+30.08.2011
+06.09.2011
+27.09.2011
 
 Modifications et commentaire :
