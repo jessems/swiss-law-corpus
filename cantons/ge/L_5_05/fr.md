@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05"
 title: "Loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2011-03-29"
-source: "https://www.lexfind.ch/tolv/171247/fr"
+version: "2011-09-27"
+source: "https://www.lexfind.ch/tolv/171248/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31020"
 format: "pdf"
 ---
@@ -421,15 +421,24 @@ au maximum de 5 ans, à la délivrance d’autorisations de construire.
 
 Titre II Dispositions applicables dans les différentes zones
 Art. 17 Champ d’application
-Les dispositions du présent titre sont applicables aux autorisations prévues à l’article 1 de la présente loi,
+1 Les dispositions du présent titre sont applicables aux autorisations prévues à l’article 1 de la présente loi,
+
 conformément aux différentes zones instituées en vertu de l’article 19 de la loi d’application de la loi fédérale
 sur l’aménagement du territoire, du 4 juin 1987.
+Secteur « Praille-Acacias-Vernets »
+
+2 Sont réservées les dispositions de la loi du 23 juin 2011 relative à l’aménagement du quartier « Praille-
+
+Acacias-Vernets », modifiant les limites de zones sur le territoire des Villes de Genève, Carouge et Lancy, selon
+le plan N° 29712A, visé à l'article 1 de celle-ci, au périmètre duquel les articles 22 à 25 et 36 à 48 de la
+présente loi ne sont pas applicables.(51)
 
 Chapitre I Première zone
 Section 1 Gabarit de hauteur des constructions
 Art. 18 Gabarits
 1 Les constructions ne doivent en aucun cas dépasser un gabarit limité par un alignement et une ligne verticale
 de façade dont la hauteur est définie à l’article 19.
+
 2 Le même gabarit doit être appliqué à toutes les faces d’une construction, à l’exception des murs en attente.
 Art. 19 Dimensions du gabarit
 1 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut dépasser de plus de 3 m
@@ -499,14 +508,13 @@ la rue; il est notamment tenu compte du gabarit des immeubles voisins.(41)
 
 département établit des cartes indicatives, par quartier, des immeubles susceptibles d'être surélevés. La
 délivrance d'une autorisation en application de l'alinéa 3 est subordonnée à l'adoption par le Conseil d'Etat de la
-carte applicable à l'immeuble concerné.(41)
 
+carte applicable à l'immeuble concerné.(41)
 5 A front ou en retrait des voies publiques ou privées, la hauteur du gabarit ne peut toutefois pas dépasser de
 plus de 6 m la distance fixée entre alignements (H ≤ D + 6). La hauteur du gabarit est calculée, par rapport
 aux limites de propriétés privées, conformément aux dispositions de l'article 25, alinéa 2 (H ≤ 2D + 6).(41)
 
 6 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 24 m (H ≤ 24). Afin de permettre la
-
 construction de logements supplémentaires au sens des alinéas 3 à 5, la hauteur de la ligne verticale du
 gabarit ne peut dépasser nulle part 30 m (H ≤ 30).(41)
 
@@ -636,7 +644,6 @@ distance fixée entre alignements
 dispositions de l'article 34 (H ≤ D).
 3 La hauteur de la ligne verticale du gabarit ne peut dépasser nulle part 15 m en zone urbaine et 10 m en zone
 rurale; restent toutefois réservées les dispositions des articles 10 et 11 et celles des plans localisés de quartier
-
 au sens de la loi sur l'extension des voies de communication et l'aménagement des quartiers ou localités, du 9
 mars 1929, et de la loi générale sur les zones de développement, du 29 juin 1957 (H ≤ 15 ou H ≤ 10).(7)
 
@@ -705,6 +712,7 @@ Art. 40 Distances sur rue
 1 Les distances entre constructions séparées par une voie publique ou privée sont déterminées par les
 
 dispositions applicables dans chaque zone au gabarit de hauteur des constructions ainsi qu’aux dispositions de
+
 la présente section.
 2 Restent réservées les dispositions des règlements de quartier et des plans localisés de quartier adoptés
 conformément à la loi sur l’extension des voies de communication et l’aménagement des quartiers ou
@@ -712,7 +720,6 @@ localités, du 9 mars 1929, et de la loi générale sur les zones de développem
 
 Section 2 Constructions sur cour et constructions basses ou de peu
 d’importance
-
 Art. 41 Cours couvertes
 Il est interdit de couvrir les cours au-dessus des jours des pièces habitables.
 Art. 42(3) Constructions basses sur cour(7)
@@ -780,6 +787,7 @@ de-chaussée et 2,60 m pour tous les autres étages, sauf en 4e zone rurale où 
 
 vide d’étage est égal ou supérieur à 2,60 m et pour moitié lorsqu’il est situé entre 1,80 m et 2,60 m.(3)
 3 Les locaux en rez-de-chaussée ne peuvent être utilisés pour l’habitation que si leur plancher est situé à 1 m
+
 au moins au-dessus du niveau général du sol adjacent. Dans ce cas, le vide par étage ne peut être inférieur à
 2,50 m. Des dérogations par rapport au respect de la hauteur de 1 m au-dessus du niveau général du sol
 adjacent peuvent cependant être accordées pour des constructions situées à une certaine distance de la voie
@@ -789,7 +797,6 @@ publique.(3)
 2,60 m, s’il ne comporte aucun local destiné au travail ou à l’habitation.(3)
 5 Toutefois, lorsqu’il en résulte un avantage prépondérant pour la construction et que le caractère architectural
 d’une rue n’en est pas affecté, notamment par une rupture de l’harmonie d’une série de bâtiments contigus, le
-
 département peut réduire le vide d’étage jusqu’à 2,40 m aux fins de construction de logements. Cette
 disposition est également applicable aux combles.(3)
 Art. 50 Locaux de travail
@@ -858,16 +865,18 @@ surface brute de plancher de la totalité de la construction hors sol.(3)
 3 Lorsque les circonstances le justifient et que cette mesure est compatible avec le caractère, l’harmonie et
 l’aménagement du quartier, le département peut renoncer à prendre en considération dans le calcul du rapport
 des surfaces, la surface de plancher :
+
 a) des combles, lorsque le vide d’étages est inférieur à 2,40 m par rapport au niveau supérieur de la
 faîtière;
 b) des combles de peu d’importance, indépendamment du vide d’étages;
 c) des garages de dimensions modestes, lorsque ceux-ci font partie intégrante du bâtiment principal;
 d) des serres, jardins d’hiver ou constructions analogues en matériaux légers et de dimensions
 modestes.
+
 4 Lorsque les circonstances le justifient et que cette mesure est compatible avec le caractère, l'harmonie et
+
 l'aménagement du quartier, le département :
 a) peut autoriser, après consultation de la commune et de la commission d'architecture, un projet de
-
 construction en ordre contigu dont la surface de plancher habitable n'excède pas 25% de la surface du
 terrain, 27,5% lorsque la construction est conforme à un standard de haute performance énergétique,
 30% lorsque la construction est conforme à un standard de très haute performance énergétique,
@@ -883,7 +892,6 @@ mention de la possibilité d'augmenter le taux d'utilisation du sol lorsque la c
 standard énergétique.
 Ces pourcentages sont également applicables aux constructions rénovées qui respectent l'un de ces
 standards.(44)
-
 5 L’application de l’alinéa 4 peut être subordonnée à des conditions analogues à celles prescrites par l’article 5
 de la loi générale sur les zones de développement, du 29 juin 1957.
 6 Lorsque plusieurs constructions sont érigées sur la même parcelle ou lorsqu’une construction comprend
@@ -930,7 +938,6 @@ Art. 62 Nombre de niveaux habitables
 compris, est limité à :
 
 a) 1 niveau lorsque la surface au sol de la construction est inférieure à 80 m2 ;
-
 b) 2 niveaux lorsque la surface au sol de la construction est au moins égale à 80 m2;
 c) 3 niveaux lorsque la surface au sol de la construction est supérieure à 180 m2 .
 
@@ -939,6 +946,7 @@ c) 3 niveaux lorsque la surface au sol de la construction est supérieure à 180
 d’architecture, être ramenée à 70 m2 si cette réduction ne nuit pas à l’esthétique de la construction.
 Art. 63 Calcul du gabarit
 1 La hauteur de la ligne verticale du gabarit se mesure, pour chaque construction, à partir du niveau moyen du
+
 sol adjacent.
 2 Sur les voies en pente, la façade d’une construction d’une longueur supérieure à 25 m est divisée en
 
@@ -949,7 +957,6 @@ Art. 64 Toitures et superstructures
 
 excéder 35°. Des dérogations peuvent toutefois être accordées, sur préavis de la commission d’architecture,
 si des motifs d’esthétique le justifient.
-
 2 Des dérogations peuvent également être accordées en vue de faciliter la pose d’installations de captage de
 l’énergie solaire.
 3 Lorsque les constructions sont couvertes par un toit à pentes, les combles formés par cette toiture ne
@@ -1097,6 +1104,7 @@ autorisation, au sens de l’article 40, alinéa 5, de cette ordonnance, pourra 
 Chapitre IX Zones protégées
 Section 1 Vieille-Ville et secteur sud des anciennes fortifications
 Art. 83 Principe
+
 1 L’aménagement et le caractère architectural original des quartiers de la Vieille-Ville et du secteur sud des
 anciennes fortifications doivent être préservés.
 Dérogations
@@ -1108,7 +1116,6 @@ raison de leur caractère ou d’un motif prépondérant d’intérêt général
 3 Dans les quartiers de la Vieille-Ville, en cas de rénovation ou de transformation, les structures intérieures de
 même que les autres éléments dignes de protection doivent, en règle générale, être sauvegardés.
 4 Dans le secteur sud des anciennes fortifications, en cas de rénovation ou de transformation, les structures
-
 porteuses de même que les éléments particulièrement dignes de protection doivent, en règle générale, être
 sauvegardés.
 5 Dans tous les cas, l’architecture notamment le volume, l’échelle, les matériaux et la couleur des
@@ -1183,9 +1190,9 @@ Art. 93A(14) Normes spéciales
 habitations, ainsi que des locaux à usage administratif et un garage collectif souterrain, dont les modalités
 d’exploitation sont fixées par le Conseil d’Etat.
 2 Les constructions doivent s’harmoniser avec celles de la zone protégée de la Vieille-Ville et du secteur sud
+
 des anciennes fortifications selon l’article 83, ainsi qu’avec la salle de spectacle existante de l’Alhambra. Des
 liaisons entre la basse et la haute ville doivent être aménagées.
-
 3 Les demandes d'autorisation sont soumises, pour préavis, à la commission des monuments, de la nature et
 des sites. Ce préavis est motivé.(36)
 
@@ -1248,6 +1255,7 @@ aucun cas inférieure à 4 m
 
 accorder des dérogations à l'alinéa 1 pour la transformation ou la reconstruction de bâtiments d'angle (vues
 droites croisées). Les conditions sont fixées par voie de règlement.(45)
+
 Art. 102 Vides d’étages
 1 Les vides d’étages (hauteur entre planchers et plafonds) ne peuvent être inférieurs à 2,80 m pour le rez-dechaussée et 2,50 m pour tous les autres étages éclairés au-dessous de la corniche. Dans l’étage éclairé audessus de la corniche, la hauteur peut être réduite à 2,30 m.
 2 Les locaux en rez-de-chaussée ne peuvent être utilisés pour l’habitation que si leur plancher est situé à
@@ -1255,7 +1263,6 @@ Art. 102 Vides d’étages
 0,30 m au-dessus du niveau général du trottoir adjacent. Dans ce cas, le vide d’étage ne peut être inférieur à
 2,50 m.
 3 En vue de maintenir les structures existantes, le département peut accorder des dérogations aux
-
 dispositions des alinéas précédents : demeurent réservées les conditions fixées par voie de règlement.
 Art. 103 Aménagements et assainissement des îlots
 1 En vue :
@@ -1329,6 +1336,7 @@ amélioration sensible de l’environnement ou de la circulation.
 
 Art. 109(9) Accessibilité des constructions et installations(49)
 1 Les constructions et installations, de même que leurs abords, doivent être conçus et aménagés de manière
+
 à en permettre l’accès et l’utilisation par tous les usagers, y compris ceux qui éprouvent des difficultés à
 s’orienter, à se mouvoir ou à communiquer.(49)
 
@@ -1339,7 +1347,6 @@ b) bâtiments offrant des places de travail;
 
 c) habitations collectives de logements subventionnées ou non.(49)
 3 Le règlement d'application détermine à partir de quel nombre de places de travail et de logements l'alinéa 2
-
 s'applique ainsi que les mesures à prendre. Lors de son élaboration, le département consulte les milieux
 intéressés, notamment les associations actives depuis plus de 3 ans dans le secteur du handicap ou de la
 personne âgée.(49)
@@ -1414,6 +1421,7 @@ la reconnaissance de la haute performance énergétique selon l'article 59, alin
 
 compte, ni dans le calcul du gabarit, ni dans celui des distances aux limites de propriété ou entre constructions.
 Art. 115 Installations de chauffage
+
 1 Les installations de chauffage doivent être dimensionnées conformément à la nature et à la destination de la
 construction et munies d’une régulation adéquate, permettant notamment une adaptation automatique de la
 température du fluide à la température extérieure, aux horaires naturels et aux horaires d’utilisation.
@@ -1423,7 +1431,6 @@ département.
 
 sur le ramonage et les contrôles spécifiques des émanations de fumées, afin de déterminer notamment si elles
 respectent les prescriptions de sécurité et de rendement thermique optimal.
-
 Art. 116(30) Dispositions spéciales
 Au surplus, les dispositions de la loi sur l’énergie, du 18 septembre 1986, sont réservées.
 [Art. 117, 118, 119](30)
@@ -1502,8 +1509,8 @@ Art. 128 Stockage des résidus
 1 Tout immeuble destiné à l’habitation ou au travail doit être pourvu de locaux réservés à la remise de
 
 conteneurs. Ces locaux doivent en principe être dimensionnés de manière à permettre un tri et une collecte
-
 sélective des déchets.(25)
+
 2 Les dimensions des locaux sont fonction de la surface habitable, de la destination de l’immeuble, du volume
 des conteneurs et du mode de conditionnement des résidus.
 3 Les locaux doivent être conçus de manière à permettre un maniement aisé des conteneurs. Ils doivent
@@ -1570,6 +1577,7 @@ ouvrage a été entrepris sans autorisation mais que les travaux sont conformes 
 notamment des circonstances aggravantes la violation des prescriptions susmentionnées par cupidité, les cas
 de récidive et l'établissement, par le mandataire professionnellement qualifié ou le requérant, d'une attestation,
 au sens de l'article 7, non conforme à la réalité.(43)
+
 4 Si l’infraction a été commise dans la gestion d’une personne morale, d’une société en commandite, d’une
 
 société en nom collectif ou d’une entreprise à raison individuelle, les sanctions sont applicables aux personnes
@@ -1578,8 +1586,8 @@ individuelle répondant solidairement des amendes. Les sanctions sont applicable
 entreprises précitées lorsqu’il n’apparaît pas de prime abord quelles sont les personnes responsables.(43)
 
 5 La poursuite et la sanction administrative se prescrivent par 7 ans.(43)
-Art. 138 Procès-verbaux
 
+Art. 138 Procès-verbaux
 1 Les amendes sont infligées par le département sans préjudice de plus fortes peines en cas de crimes ou
 
 délits.
@@ -1651,11 +1659,10 @@ Art. 143(47) Composition
 Lorsqu’il est compétent pour statuer en matière de constructions, le Tribunal administratif de première instance
 siège dans la composition d’un juge, qui le préside, et de deux juges assesseurs spécialisés en matière de
 construction, d’urbanisme et d’hygiène publique.
-Art. 144 Fonctionnement
-1 Les 2 sections exercent les mêmes compétences. Elles se répartissent entre elles l’instruction des recours.
-2 Chaque section rend sa décision au nom du Tribunal administratif de première instance(48).
+Art. 144(50)
 
 Section 2 Recours au Tribunal administratif de première instance(48)
+
 Art. 145 Recours
 
 en général
@@ -1737,12 +1744,12 @@ Art. 153 Restrictions du droit de propriété
 
 mention au registre foncier.
 2 Lorsqu’une autorisation de construire implique, pour assurer le respect de conditions dont elle est assortie en
+
 vertu de la présente loi ou de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
 1987, une interdiction relative d’aliéner un immeuble dont il est fait mention au registre foncier, le conservateur
 écarte la réquisition translative de propriété qui n’a pas reçu l’agrément préalable du département.
 Art. 154 Emoluments
 1 Le département perçoit un émolument pour toutes les autorisations et permis d’habiter ou d’occuper qu’il
-
 délivre, ainsi que pour les recherches d’archives ayant trait aux autorisations de construire.
 2 Ces émoluments sont fixés par le Conseil d’Etat.
 Art. 155 Clause abrogatoire
@@ -2085,3 +2092,15 @@ n.t. : 109 (note), 109/1, 109/2, 109/5, 109/6
 28.01.2011
 
 29.03.2011
+
+50. a. : 144
+
+27.05.2011
+
+27.09.2011
+
+51. n. : 17/2
+
+23.06.2011
+
+30.08.2011
