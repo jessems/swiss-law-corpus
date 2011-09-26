@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05"
 title: "Loi sur l’administration des communes"
 lang: "fr"
-version: "2011-01-25"
-source: "https://www.lexfind.ch/tolv/176003/fr"
+version: "2011-09-27"
+source: "https://www.lexfind.ch/tolv/176004/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31471"
 format: "pdf"
 ---
@@ -819,9 +819,7 @@ f) pour infraction grave aux lois et règlements.
 2 Les conseillers administratifs, les maires et les adjoints révoqués ne sont pas immédiatement rééligibles.
 
 Titre VI Recours
-Art. 85(15) En général
-Les recours contre les décisions administratives des autorités communales sont régis par les articles 56A et suivants de la loi d’organisation judiciaire, du 22 novembre 1941, et la loi
-sur la procédure administrative, du 12 septembre 1985.
+Art. 85(37)
 Art. 86(15) Délibérations
 1 Lorsqu’une délibération d’un conseil municipal fait l’objet d’un recours à la chambre administrative de la Cour de justice (36), ce recours est communiqué au Conseil d’Etat, qui a accès
 au dossier de la cause.
@@ -943,8 +941,10 @@ Entrée en vigueur
 25.01.2011
 
 01.01.2011
+27.05.2011
 
 01.01.2011
+27.09.2011
 
 Modifications :
 1. n.t. : 86/2
@@ -989,3 +989,4 @@ a. rectification selon 7B/3, B 2 05 (erreur de publication dans la FAO du 03.10.
 35. n. : 2/2, chap. I du titre IV, chap. II du titre IV, 60A, 60B, 60C, 60D, 89/2;
 n.t. : titre IV
 36. n.t. : rectification selon 7C/1, B 2 05 (70/5, 86/1, 86/2)
+37. a. : 85
