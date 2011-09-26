@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 2 05"
 title: "Loi sur la formation professionnelle"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/176389/fr"
+version: "2011-09-27"
+source: "https://www.lexfind.ch/tolv/176390/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31507"
 format: "pdf"
 ---
@@ -606,10 +606,9 @@ c) porte un titre protégé sans avoir réussi l’examen correspondant ou sans 
 d) utilise un titre donnant l’impression qu’il a réussi l’examen correspondant ou suivi avec succès une procédure de qualification équivalente.
 2 Les dispositions pénales de la loi fédérale contre la concurrence déloyale, du 19 décembre 1986, sont réservées.
 3 Dans les cas visés aux lettres a et b de l'alinéa 1, l’amende peut être remplacée par un avertissement en cas de faute légère. Le département peut le prononcer.
-Art. 86 Compétences pénales
-1 Le Tribunal de police connaît des infractions à la loi fédérale sur la formation professionnelle, à son ordonnance d’exécution, aux dispositions de la présente loi et de son règlement
-d’application.
-2 La compétence du Tribunal de la jeunesse est réservée.
+Art. 86(11) Compétences pénales
+1 Le département prononce l'amende et l'avertissement prévus à l'article 85 de la présente loi; il peut déléguer cette compétence à l'un de ses services.
+2 L'article 357 du code de procédure pénale suisse, du 5 octobre 2007, s'applique.
 Art. 87 Compétence disciplinaire
 Demeure réservée la compétence disciplinaire des autorités scolaires et des autorités préposées aux examens.
 
@@ -931,9 +930,11 @@ L sur la formation professionnelle
 
 26.09.2010
 01.01.2011
+27.05.2011
 
 01.01.2011
 01.01.2011
+27.09.2011
 
 Modifications :
 1. n.t. : annexe : 98/5a, 99/1b, 118/1
@@ -949,3 +950,4 @@ Remplacement de « fonds » par « fondation » : 60/2, 60/3, 61 (note), 61/1, 6
 a. : 81/2, 81/3, 81/5 (d. : 81/4 >> 81/2)
 9. n.t. : 66/1
 10. n.t. : rectification selon 7C/1, B 2 05 (71)
+11. n.t. : 86
