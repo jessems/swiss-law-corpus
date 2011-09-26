@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 15"
 title: "Loi sur la profession d'huissier judiciaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/179859/fr"
+version: "2011-09-27"
+source: "https://www.lexfind.ch/tolv/179860/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31871"
 format: "pdf"
 ---
@@ -77,22 +77,20 @@ Art. 9 Organisation
 Art. 10 Compétences
 1 La commission statue sur tout manquement aux devoirs professionnels.
 2 Elle organise et évalue l’examen prévu à l’article 4, lettre d.
-3 Elle statue sur toute contestation portant sur les émoluments, honoraires et débours des huissiers. La commission se borne à en fixer le montant. Les questions relatives à l’existence
-et au montant de la créance, notamment celles qui ont trait à l’exécution du mandat ou au règlement des comptes entre les parties, sont du ressort du juge ordinaire.
+3 Tout différend relatif au montant des émoluments, honoraires et débours d’huissier judiciaire peut faire l’objet, sur requête de la partie la plus diligente, d’une tentative de règlement
+amiable et d’un préavis par la commission. (1)
 Art. 11 Sanctions
 1 En cas de manquement aux devoirs professionnels, la commission peut, suivant la gravité de la faute, prononcer un avertissement ou un blâme, ces sanctions pouvant être cumulées
 avec une amende de 20 000 F au plus.
 2 Sur préavis de la commission, le Conseil d’Etat peut prononcer la suspension pour un an au plus ou la destitution.
 Art. 12 Délibération
 1 La commission siège à huis clos. Elle délibère valablement lorsque 5 au moins de ses membres sont présents.
-2 Les contestations en matière d’émoluments et d’honoraires sont tranchées par une délégation de 3 membres issus de chacune des catégories visées à l’article 8, alinéa 1, lettres b, c
-et d.
+2 La commission exerce les compétences visées à l’article 10, alinéa 3, en délégation de 3 membres, issus de chacune des catégories visées à l’article 8, alinéa 1, lettres b, c et d. (1)
 
 Chapitre IV Dispositions finales et transitoires
 Art. 13 Dispositions d'application
 Le Conseil d'Etat édicte les dispositions nécessaires à l'application de la présente loi.
 Art. 14 Entrée en vigueur
-
 Le Conseil d'Etat fixe la date d'entrée en vigueur de la présente loi.
 
 RSG
@@ -103,10 +101,17 @@ E 6 15
 
 L sur la profession d'huissier judiciaire
 
-Modification : néant
-
 Date d'adoption
-19.03.2010
 
 Entrée en vigueur
+
+19.03.2010
+
 01.01.2011
+
+27.05.2011
+
+27.09.2011
+
+Modifications :
+1. n.t. : 10/3, 12/2
