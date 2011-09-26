@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 50"
 title: "Loi sur le remembrement foncier urbain"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/177035/fr"
+version: "2011-09-27"
+source: "https://www.lexfind.ch/tolv/177036/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31562"
 format: "pdf"
 ---
@@ -190,29 +190,29 @@ qui sont intervenus au cours de l’enquête publique.
 3 La notification et la publication mentionnent le droit de recours prévu à l’article 35.
 
 Section 2 Recours
-§ 1 Recours à la commission cantonale de conciliation et d’estimation
+§ 1 Recours au Tribunal administratif de première instance (12)
 Art. 35 Recours
 1 Toute personne dont les immeubles ou les autres droits réels sont atteints par le remembrement foncier peut recourir contre les décisions prises par le Conseil d’Etat, en application
-de l’article 33, auprès de la commission cantonale de conciliation et d’estimation (ci-après : commission d’estimation), instituée par le titre IV de la loi sur l’expropriation.
+de l’article 33, auprès du Tribunal administratif de première instance (ci-après : tribunal), siégeant dans la composition prévue par l’article 36, alinéa 1, de la loi sur l’expropriation.(12)
 2 Les dispositions du présent article ne sont pas applicables aux propriétaires qui ont adhéré à l’ensemble du projet de remembrement. (1)
-Art. 36 Compétence de la commission
-1 La commission d’estimation est compétente pour contrôler et modifier s’il y a lieu l’estimation des immeubles et la répartition des indemnités, soultes, participations et charges.
-2 Elle ne peut revoir ni les dispositions du plan ni la nouvelle répartition des immeubles.
+Art. 36 Compétence du tribunal (12)
+1 Le tribunal (12) est compétent pour contrôler et modifier s’il y a lieu l’estimation des immeubles et la répartition des indemnités, soultes, participations et charges.
+2 Il ne peut revoir ni les dispositions du plan ni la nouvelle répartition des immeubles.
 Art. 37 Appel en cause
 Toute personne dont les immeubles ou les autres droits réels sont atteints par le remembrement foncier et dont la situation peut être modifiée selon les conclusions du recourant doit
-être appelée en cause, soit par le recourant, soit d’office par la commission d’estimation.
+être appelée en cause, soit par le recourant, soit d’office par le tribunal(12).
 Art. 38 Procédure
-1 La commission d’estimation applique aux recours dont elle est saisie la procédure prévue par le titre V de la loi sur l’expropriation.
+1 Le tribunal (12) applique aux recours dont il est saisi la procédure prévue par le titre V de la loi sur l’expropriation.
 Décision
 
-2 Elle tranche simultanément toutes les questions relatives à un remembrement foncier déterminé.
+2 Il tranche simultanément toutes les questions relatives à un remembrement foncier déterminé.
 3 Les décisions sont communiquées au département et à l’entreprise de remembrement.
 
 § 2 Recours à la chambre administrative de la Cour de justice (11)
 Art. 39(3) Recours
-Les décisions de la commission d’estimation peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (11).
+Les décisions du tribunal (12) peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (11).
 Art. 40 Compétences de la chambre administrative de la Cour de justice (11)
-La compétence de la chambre administrative de la Cour de justice (11) est limitée à l’examen des questions soumises à la commission d’estimation en conformité de l’article 36.
+La compétence de la chambre administrative de la Cour de justice (11) est limitée à l’examen des questions soumises au tribunal (12) en conformité de l’article 36.
 Art. 41 Appel en cause
 Toute personne dont les immeubles ou les autres droits réels sont atteints par le remembrement foncier et dont la situation peut être modifiée selon les conclusions du recourant doit
 être appelée en cause, soit par le recourant, soit d’office par la chambre administrative de la Cour de justice(11).(3)
@@ -254,7 +254,6 @@ code civil).
 Naissance
 
 2 L’hypothèque prend naissance, sans inscription, à la date de l’ouverture de l’enquête publique ou, lorsque celle-ci n’a pas lieu, dès la notification prévue à l’article 30. Elle est en 1 er
-
 rang, en concours avec les autres hypothèques légales de droit public et prime tout autre gage immobilier et charge foncière.
 Répartition
 
@@ -343,12 +342,12 @@ En vertu de la loi
 L’entrée en possession des nouveaux immeubles a lieu lors de l’entrée en vigueur du nouvel état de la propriété et des charges.
 Art. 64 Par décision du Conseil d’Etat
 1 Le Conseil d’Etat peut, dès l’approbation du projet de remembrement foncier, avancer ou différer la mise en possession des nouveaux immeubles.
-2 Toutefois, l’entrée en possession anticipée des immeubles dont les propriétaires sont évincés ne peut avoir lieu que selon les modalités des articles 81 b, lettres b et c, et 81 c à 81 e
 
+2 Toutefois, l’entrée en possession anticipée des immeubles dont les propriétaires sont évincés ne peut avoir lieu que selon les modalités des articles 81B, lettres b et c, et 81C à 81E
 de la loi sur l’expropriation.
 Art. 65 Notification
-Le département notifie aux intéressés la décision du Conseil d’Etat relative à l’entrée en possession et, en cas d’entrée en possession anticipée, saisit la commission d’estimation ou la
-Cour de justice.
+Le département notifie aux intéressés la décision du Conseil d’Etat relative à l’entrée en possession et, en cas d’entrée en possession anticipée, saisit le tribunal (12) ou la Cour de
+justice.
 
 Titre III Remembrement foncier par voie d’expropriation
 Chapitre I Dispositions applicables
@@ -356,9 +355,9 @@ Art. 66 Loi sur l’expropriation
 A moins que la présente loi n’en dispose autrement, la loi sur l’expropriation est applicable à l’exclusion toutefois :
 a) des articles 1 à 5, 12 et 13 du titre I : Droits d’expropriation;
 b) du titre III : Mesures préalables à l’expropriation, en entier;
-c) de l’article 43 du titre IV : Commission d’estimation;
+c) de l’article 43 du titre IV : Tribunal administratif de première instance (12);
 d) des articles 62, lettre a, et 71 du titre VI : Recours à la chambre administrative de la Cour de justice (11);(4)
-e) des articles 80 et 81a du titre VII : Exécution;
+e) des articles 80 et 81A du titre VII : Exécution;
 f) du titre VIII : Dispositions diverses et finales, en entier.
 
 Chapitre II Indemnité d’expropriation et estimation des terrains
@@ -413,48 +412,48 @@ e) un tableau de révision des droits réels ou personnels inscrits au registre 
 Art. 78 Publication et notification
 1 L’arrêté du Conseil d’Etat est notifié à tous les propriétaires, aux titulaires de droits énumérés à l’article 17 de la loi sur l’expropriation, ainsi qu’aux titulaires de droits réels restreints
 qui sont intervenus au cours de l’enquête publique.
-2 Cette notification mentionne que le destinataire sera cité à comparaître devant la commission d’estimation à laquelle le dossier sera transmis.
+2 Cette notification mentionne que le destinataire sera cité à comparaître devant le tribunal (12), auquel le dossier sera transmis.
 3 L’arrêté du Conseil d’Etat est également publié 2 fois à 10 jours d’intervalle au moins dans la Feuille d’avis officielle du canton de Genève.
-4 La publication mentionne que toute personne dont les immeubles ou les droits sont atteints par l’expropriation peut intervenir devant la commission d’estimation.
+4 La publication mentionne que toute personne dont les immeubles ou les droits sont atteints par l’expropriation peut intervenir devant le tribunal (12).
 5 La publication et la notification mentionnent le recours prévu à l’article 84.
 
 Section 2 Expropriation
 Art. 79(1) Dispositions applicables et recours
 1 Sous réserve des dispositions de la présente section, la procédure prévue par le titre V de la loi sur l’expropriation est applicable. (5)
-2 Les décisions de la commission cantonale de conciliation et d’estimation peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (11).(3)
+2 Les décisions du tribunal (12) peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (11).(3)
 3 L’article 50 de la loi sur l’expropriation est applicable devant la chambre administrative de la Cour de justice (11).(5)
-Art. 80 Dépôt des dossiers
 
-Le département transmet à la commission d’estimation le dossier de tous les cas figurant au tableau prévu à l’article 77, lettre c, soit pour déterminer le montant des indemnités, soit
-pour faire homologuer les conventions amiables.
+Art. 80 Dépôt des dossiers
+Le département transmet au tribunal (12) le dossier de tous les cas figurant au tableau prévu à l’article 77, lettre c, soit pour déterminer le montant des indemnités, soit pour faire
+homologuer les conventions amiables.
 Art. 81 Transaction
-1 Toute transaction amiable ou conciliatoire doit être homologuée soit par la commission d’estimation, soit par la chambre administrative de la Cour de justice (11).(5)
+1 Toute transaction amiable ou conciliatoire doit être homologuée soit par le tribunal (12), soit par la chambre administrative de la Cour de justice (11).(5)
 2 Le procès-verbal d’homologation doit indiquer séparément les divers éléments de l’indemnité; il a même valeur que les décisions définitives de l’instance qui l’a homologué.
 Art. 82(1)
 Art. 83 Décision
-La commission d’estimation ou la chambre administrative de la Cour de justice (11) tranche simultanément toutes les questions relatives à une opération d’expropriation déterminée.
+Le tribunal (12) ou la chambre administrative de la Cour de justice (11) tranche simultanément toutes les questions relatives à une opération d’expropriation déterminée.
 
 Section 3 Estimation des nouveaux immeubles
-§ 1 Recours à la commission d’estimation
+§ 1 Recours au tribunal (12)
 Art. 84 Recours
-1 Les propriétaires expropriés, ainsi que les bénéficiaires d’un usufruit ou d’un droit de superficie distinct et permanent ou d’un droit d’habitation, peuvent recourir à la commission
-d’estimation contre la décision du Conseil d’Etat approuvant le tableau provisoire des valeurs d’estimation prévu à l’article 77, lettre d.
+1 Les propriétaires expropriés, ainsi que les bénéficiaires d’un usufruit ou d’un droit de superficie distinct et permanent ou d’un droit d’habitation, peuvent recourir au tribunal (12) contre
+la décision du Conseil d’Etat approuvant le tableau provisoire des valeurs d’estimation prévu à l’article 77, lettre d.
 2 (1)
 Art. 85 Compétence
-1 La commission est compétente pour contrôler et modifier l’estimation des nouveaux immeubles et la répartition des excédents; elle ne peut revoir les dispositions du plan
-d’aménagement et du projet de réunion et de division parcellaires.
+1 Le tribunal (12) est compétent pour contrôler et modifier l’estimation des nouveaux immeubles et la répartition des excédents; il ne peut revoir les dispositions du plan d’aménagement
+et du projet de réunion et de division parcellaires.
 Procédure
 
-2 Elle tranche simultanément les recours interjetés en application du présent paragraphe et les questions qui lui ont été soumises en application de l’article 80.
+2 Il tranche simultanément les recours interjetés en application du présent paragraphe et les questions qui lui ont été soumises en application de l’article 80.
 Décision
 
 3 Les décisions sont communiquées au département et à l’entreprise de remembrement.
 
 § 2 Recours à la chambre administrative de la Cour de justice (11)
 Art. 86 Recours
-Les décisions de la commission d’estimation peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (11).(3)
+Les décisions du tribunal (12) peuvent faire l’objet d’un recours à la chambre administrative de la Cour de justice (11).(3)
 Art. 87 Compétence
-1 La compétence de la chambre administrative de la Cour de justice (11) est limitée à l’examen des questions soumises à la commission d’estimation en conformité de l’article 85.
+1 La compétence de la chambre administrative de la Cour de justice (11) est limitée à l’examen des questions soumises au tribunal (12) en conformité de l’article 85.
 Procédure
 
 2 L’article 50 de la loi sur l’expropriation est applicable devant la chambre administrative de la Cour de justice (11).(3)
@@ -505,10 +504,10 @@ Art. 96 Transfert de propriété
 Les transferts de propriété résultant des actes prévus aux articles 92, 93 et 94 ne peuvent être inscrits au registre foncier avant l’échéance du délai prévu à l’article 100, alinéa 2, à
 moins que l’expropriant ne se désiste irrévocablement de son droit de renonciation.
 Art. 97 Droit d’emption et de réméré des pouvoirs publics
+
 1 L’Etat ou à défaut la commune sont au bénéfice soit d’un droit d’emption soit d’un droit de réméré sur tous les immeubles compris dans le périmètre de remembrement foncier.
 2 Ces droits peuvent être exercés au cas où les travaux prévus par le plan d’aménagement ne seraient pas entrepris dans un délai déterminé ou leur exécution poursuivie sans
 interruption jusqu’à achèvement. Le prix d’acquisition est alors égal au prix de l’enchère ou de la vente de gré à gré.
-
 3 Les droits d’emption et de réméré sont inscrits à titre déclaratif au registre foncier.
 
 Section 3 Répartition de l’excédent et des frais
@@ -589,6 +588,7 @@ Art. 111 Mise en vigueur
 4 Le département notifie l’arrêté du Conseil d’Etat aux intéressés.
 
 Section 4 Paiement des indemnités
+
 Art. 112 Paiement
 au registre foncier
 
@@ -603,21 +603,21 @@ Art. 113 Entrée en possession
 En vertu de la loi
 
 1 L’expropriant entre en possession des nouveaux immeubles lors de l’entrée en vigueur du nouvel état de la propriété et des charges.
-2 Toutefois, il ne peut entreprendre des travaux sans y avoir été autorisé conformément aux dispositions des articles 81b, lettres b et c, et 81c à 81e de la loi sur l’expropriation.
+2 Toutefois, il ne peut entreprendre des travaux sans y avoir été autorisé conformément aux dispositions des articles 81B, lettres b et c, et 81C à 81E de la loi sur l’expropriation.
 Art. 114 Par décision du Conseil d’Etat
 1 Le Conseil d’Etat peut, dès l’approbation du projet d’expropriation, avancer ou différer la mise en possession de l’expropriant.
-2 Toutefois, l’entrée en possession anticipée ne peut avoir lieu que selon les modalités des articles 81b, lettres b et c, et 81c à 81e de la loi sur l’expropriation.
+2 Toutefois, l’entrée en possession anticipée ne peut avoir lieu que selon les modalités des articles 81B, lettres b et c, et 81C à 81E de la loi sur l’expropriation.
 Art. 115 Par les nouveaux propriétaires
 Les nouveaux propriétaires ne peuvent entrer en possession avant le transfert de propriété.
 Art. 116 Notification
-Le département notifie aux intéressés la décision du Conseil d’Etat relative à l’entrée en possession et saisit, le cas échéant, la commission d’estimation ou la Cour de justice.
+Le département notifie aux intéressés la décision du Conseil d’Etat relative à l’entrée en possession et saisit, le cas échéant, le tribunal (12) ou la Cour de justice.
 
 Titre IV Rectification de limites
 Art. 117 Condition
 Les immeubles et droits échangés par les propriétaires voisins doivent, autant que possible, être égaux en valeur.
 Art. 118 Dispositions applicables
 1 Les dispositions du titre II relatives au remembrement foncier par voie d’échange sont applicables par analogie, à l’exclusion toutefois des articles 39 et 42.
-2 Les décisions de la commission d’estimation sont rendues en dernier ressort.
+2 Les décisions du tribunal (12) sont rendues en dernier ressort.
 3 Les publications prévues aux articles 30 et 34 ne sont pas obligatoires, les notifications en tenant lieu.
 
 Titre V Entreprise de remembrement foncier
@@ -678,9 +678,9 @@ d) les actes nécessaires à l’application de la loi qui seraient soumis à de
 foncier.
 Art. 128 Des droits de timbre
 Sont exonérés des droits de timbre tous les écrits nécessaires à l’application de la présente loi qui sont exonérés des droits d’enregistrement.
+
 Art. 129 Mesures conservatoires
 1 L’entreprise de remembrement foncier urbain prend toutes dispositions utiles pour assurer le paiement des droits et des émoluments. Elle en retient le montant sur toutes les sommes
-
 dues aux propriétaires du périmètre. Elle est personnellement débitrice des droits et des émoluments exigibles en application des articles 124, lettre a, et 125, lettre a.
 2 Les notaires ne peuvent dresser aucun acte en relation avec la présente loi sans s’être assurés du paiement des droits et des émoluments, sous peine d’en être personnellement
 responsables.
@@ -714,37 +714,34 @@ L sur le remembrement foncier urbain
 
 Modifications :
 1. n.t. : 42/1, 79;
+06.12.1968 01.03.1969
 a. : 35/2 (d. : 35/3 >> 35/2), 39/2, 82, 84/2, 86/2
 2. n.t. : 124/d, 126/g
+09.10.1969 01.01.1970
 3. n.t. : §2 de la section 2 du chap. II du
+29.05.1970 21.06.1971
 titre II; 39, 40-41, 42/1-2, 79/1-2, §2 de la section 3 du chap. III du titre III, 86,
 87/1-3, 89
 4. n.t. : 66/d, 79/1
+30.04.1971 22.06.1971
 5. n. : 79/3; n.t. : 79/1, 81/1, 83
+18.03.1972 29.04.1972
 6. Restructuration des chap. I-II du titre I;
+18.04.1975 31.05.1975
 n.t. : intitulé de la loi, 2-4, 5-8, 13, 29
 7. n.t. : 2
+14.04.1988 11.06.1988
 8. n.t. : dénomination du département (10/1)
+28.04.1994 25.06.1994
 9. n.t. : rectification selon 7C/1, B 2 05 (10)
+30.05.2006 30.05.2006
 10. n.t. : 46/2, 131
+28.11.2010 01.01.2011
 11. n.t. : rectification selon 7C/1, B 2 05 (paragraphe 2 de la section 2 du chap. II du titre II, 39, 40 (note), 40, 41, 42/2, 66/d, 79/2, 79/3, 81/1, 83, paragraphe 2 de la
+01.01.2011 01.01.2011
 section 3 du chap. III du titre III, 86, 87/1, 87/2, 87/3, 89)
-
-06.12.1968 01.03.1969
-09.10.1969 01.01.1970
-29.05.1970 21.06.1971
-
-30.04.1971 22.06.1971
-18.03.1972 29.04.1972
-18.04.1975 31.05.1975
-14.04.1988
-28.04.1994
-30.05.2006
-28.11.2010
-01.01.2011
-
-11.06.1988
-25.06.1994
-30.05.2006
-01.01.2011
-01.01.2011
+12. n.t. : rectification selon 216A/3a, B 1 01 (35/1);
+22.09.2011 27.09.2011
+n.t. : rectification selon 7C/1, B 2 05 (paragraphe 1 de la section 2 du chap. II du titre II, 36 (note), 36/1, 37, 38/1, 39, 40, 65, 66/c, 78/2, 78/4, 79/2, 80, 81/1, 83, paragraphe
+1 de la section 3 du chap. III du titre III, 84, 85/1, 86, 87/1, 116, 118/2)
+27.09.2011 27.09.2011
