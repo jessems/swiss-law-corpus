@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 3 10"
 title: "Loi sur le Tribunal des prud’hommes"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/174910/fr"
+version: "2011-09-27"
+source: "https://www.lexfind.ch/tolv/174911/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31369"
 format: "pdf"
 ---
@@ -30,7 +30,10 @@ a) les litiges découlant d'un contrat de travail, au sens du titre dixième du 
 b) les litiges impliquant des caisses de compensation lorsque ces dernières sont appelées à appliquer les dispositions de conventions collectives de travail, y compris celles ayant
 fait l’objet d’une décision d’extension. Si la caisse n’a pas la personnalité juridique, la présente disposition s’applique aux associations dont dépend cet organisme;
 c) les actions en constatation de l’existence ou de l’inexistence d’un rapport de droit en une matière pour laquelle le tribunal est compétent en application du présent article;
-d) les litiges qu’une autre loi lui attribue.
+d) les litiges relatifs à l’interprétation ou à l’application d’une convention collective de travail, à la demande des parties contractantes ou de l’une d’entre elles; (2)
+e) les litiges entre les parties à une convention collective de travail et un employeur ou un travailleur, au sens de l’article 357b CO (exécution commune); (2)
+f) les litiges qui lui sont soumis par une organisation professionnelle, lorsque celle-ci a la qualité pour agir selon le droit fédéral et que le litige concerne les rapports de travail; (2)
+g) les litiges qu’une autre loi lui attribue. (2)
 2 Ne sont pas du ressort du tribunal :
 a) les actions en responsabilité dirigées contre les employeurs sur la base de l’article 328, alinéa 2, du code des obligations;
 b) les litiges relatifs aux assurances sociales fédérales et cantonales;
@@ -59,8 +62,8 @@ informatique; publicité; relations publiques; économie domestique et aides fam
 2 Si l’employeur déploie son activité dans plusieurs domaines, c’est l’activité exercée par le salarié qui détermine l’attribution au groupe.
 Art. 4 Prestation de serment
 Avant d’entrer en fonction, les juges prud’hommes prêtent, devant le Conseil d’Etat, le serment prévu à l’article 12 de la loi sur l’organisation judiciaire.
-Art. 5 Désignation des membres de la Chambre des relations collectives de travail
-Les juges assesseurs de la Chambre des relations collectives de travail sont élus parmi les juges prud'hommes conformément à l'article 4 de la loi concernant la Chambre des relations
+Art. 5 (2) Désignation des membres de la Chambre des relations collectives de travail
+Les assesseurs de la Chambre des relations collectives de travail sont élus parmi les juges prud’hommes conformément à l’article 4 de la loi concernant la Chambre des relations
 collectives de travail, du 29 avril 1999.
 Art. 6 Réunion constitutive
 1 Après la prestation de serment et au plus tard dans la semaine qui suit, chaque groupe tient une réunion constitutive.
@@ -90,21 +93,26 @@ Art. 9 Président du tribunal
 4 Il exerce les compétences attribuées au président par l’article 29, alinéa 4, de la loi sur l’organisation judiciaire.
 Art. 10 Incompatibilités
 1 Un salarié et son employeur ne peuvent siéger ensemble dans le même groupe de prud’hommes.
+
 2 Un juge prud’homme ne peut ni représenter, ni assister une partie en justice lorsque la cause est portée devant son propre groupe professionnel.
 
 Chapitre III Degrés d’instance
-
 Art. 11 Conciliation
 1 Les conciliateurs et les conciliateurs-assesseurs exercent les fonctions que le code de procédure civile suisse attribue à l’autorité de conciliation. (1)
 2 Les conciliateurs siègent seuls. Ils se suppléent entre eux.
 3 Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, l’autorité de conciliation est composée d’un conciliateur qui la préside et
 de 2 conciliateurs-assesseurs, un homme et une femme. Lorsque l’homme est employeur, la femme doit être salariée et inversement. (1)
+4 Lorsque la compétence du tribunal est fondée sur l’article 1, alinéa 1, lettres d, e ou f, la Chambre des relations collectives de travail est l’autorité de conciliation. Si la tentative de
+conciliation échoue, la Chambre des relations collectives de travail propose aux parties de s’ériger en tribunal arbitral. (2)
 Art. 12 Tribunal
 1 Le tribunal est composé du président ou du vice-président du groupe, ou d’un président de tribunal désigné par le groupe, d'un juge prud’homme employeur et d'un juge prud’homme
 salarié.
 2 Dans la mesure du possible, les causes sont attribuées alternativement à un tribunal présidé par un employeur et à un tribunal présidé par un salarié.
 3 En cas de besoin, un président de tribunal peut assurer, à titre exceptionnel, la présidence d’un tribunal d’un autre groupe que le sien.
 4 Lorsqu’une demande est fondée sur la loi fédérale sur l’égalité entre femmes et hommes, du 24 mars 1995, le tribunal comprend au moins une personne de chaque sexe.
+5 Lorsque sa compétence est fondée sur l’article 1, alinéa 1, lettres d, e ou f, le tribunal est composé du président ou du vice-président du tribunal, de 2 juges prud’hommes employeurs
+et de 2 juges prud’hommes salariés. Les juges prud’hommes employeurs et salariés sont pris parmi les assesseurs de la Chambre des relations collectives de travail, au sens de
+l’article 5.(2)
 
 Titre II Procédure
 Art. 13 Dispositions applicables
@@ -119,8 +127,8 @@ connaître des recours.
 Art. 15 Mesures provisionnelles
 1 Le tribunal, dans sa composition ordinaire, statue sur les mesures provisionnelles.
 2 Le président du tribunal statue seul sur les mesures superprovisionnelles.
-Art. 16 Ordonnances d'instruction
-Le président du tribunal prend seul les ordonnances nécessaires à la conduite de la procédure.
+Art. 16(2) Ordonnances d'instruction
+Le président de tribunal prend seul les ordonnances nécessaires à la conduite de la procédure.
 
 Titre III Fonctionnement du tribunal
 Chapitre I Indemnités et pénalités
@@ -146,8 +154,7 @@ Art. 20 Formation continue des présidents de tribunal
 Chapitre II Greffe
 Art. 21 Greffe
 1 Le tribunal dispose d’un greffe en charge de l’autorité de conciliation et du tribunal.
-2 Le greffe assume le secrétariat de la chambre des relations collectives de travail instituée par la loi concernant la Chambre des relations collectives de travail, du 29 avril 1999. (1)
-3 Les articles 35 à 37 de la loi sur l’organisation judiciaire sont applicables.
+2 Les articles 35 à 37 de la loi sur l’organisation judiciaire sont applicables. (2)
 Art. 22 Tâches du greffe
 1 Le greffe assume les tâches qui lui sont confiées par la loi et par le règlement du tribunal.
 2 Le greffe reçoit les demandes, fixe les audiences et envoie les citations.
@@ -163,6 +170,7 @@ Chapitre III Frais
 Art. 24 Frais
 1 La procédure de conciliation est gratuite.
 2 L’article 15 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010, règle les frais dans la procédure au fond.
+
 3 Les parties sont dispensées de faire enregistrer les pièces produites devant le tribunal des prud’hommes.
 Art. 25 Délivrance de copies et d'attestations
 Nonobstant la gratuité de la procédure, la délivrance de toute attestation et copie demandée par les parties peut être soumise à la perception d’un émolument dont le montant est fixé
@@ -177,6 +185,7 @@ Art. 27 Dispositions transitoires
 1999.
 2 La composition du tribunal prévue par la présente loi s’applique, dès l’entrée en vigueur de cette dernière, à toutes les autres causes.
 3 L’article 6, alinéa 4, ne s’applique pas aux présidents en fonction lors de l’entrée en vigueur de la présente loi.
+4 L’article 7, alinéa 3, ne s’applique pas aux conciliateurs en fonction lors de l’entrée en vigueur de la présente loi. (2)
 Art. 28 Clause abrogatoire
 La loi sur la juridiction des prud’hommes (juridiction du travail), du 25 février 1999, est abrogée.
 Art. 29 Entrée en vigueur
@@ -199,8 +208,13 @@ Entrée en vigueur
 01.01.2011
 
 28.11.2010
+27.05.2011
 
 01.01.2011
+27.09.2011
 
 Modifications :
 1. n.t. : 7, 11/1, 11/3, 21/2
+2. n. : (d. : 1/1d >> 1/1g) 1/1d, 1/1e, 1/1f, 11/4, 12/5, 27/4;
+n.t. : 5, 16;
+a. : 21/2 (d. : 21/3 >> 21/2)
