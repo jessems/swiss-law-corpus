@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05"
 title: "Loi sur le notariat"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/178106/fr"
+version: "2011-09-27"
+source: "https://www.lexfind.ch/tolv/178107/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31674"
 format: "pdf"
 ---
@@ -171,8 +171,15 @@ Art. 36 Fixation
 1 Les émoluments des notaires sont fixés conformément à un règlement édicté par le Conseil d’Etat.
 2 Les honoraires, s’il y a lieu, sont fixés à l’amiable, compte tenu de la complexité, de l’importance de l’activité déployée, de la responsabilité assumée, ainsi que de la situation du
 client.
-3 Tout litige relatif aux émoluments et honoraires est, sur requête de la partie la plus diligente, tranché par le président du Tribunal civil. Le président de la Cour de justice est
-compétent pour connaître des recours.(12)
+Commission en matière d’émoluments et d’honoraires
+
+3 Tout différend relatif aux émoluments et honoraires peut faire l’objet, sur requête de la partie la plus diligente, d’une tentative de règlement amiable et d’un préavis par une
+commission. (13)
+4 Cette commission, dont le secrétariat est assuré par le département, est composée de 3 membres de formation juridique, dont un notaire, et de 3 suppléants répondant aux qualités
+du membre qu’ils suppléent, nommés par le Conseil d’Etat pour une période de 6 ans, après consultation des organisations professionnelles de notaires.(13)
+
+5 La commission siège à huis clos et sans frais. Ses membres sont soumis au secret de fonction. Si nécessaire, le Conseil d’Etat fixe par voie réglementaire les autres modalités de
+fonctionnement de la commission.(13)
 Art. 37 Dépôt préalable
 Les notaires peuvent exiger des parties le dépôt préalable d’une somme suffisante pour couvrir les droits, émoluments, frais et honoraires auxquels donnent lieu les actes qu’ils sont
 appelés à recevoir.
@@ -251,12 +258,12 @@ président.
 3 La commission siège à huis clos. (11)
 4 Lorsqu’elle formule un préavis, la commission de surveillance se prononce au sujet de l’opportunité ou non de la publication des décisions du département dans la Feuille d’avis
 officielle.
+
 Art. 52(3) Saisine de la commission
 1 La commission de surveillance est convoquée par le département lorsque celui-ci a des raisons de craindre qu'un notaire a manqué à ses obligations, notamment suite à une
 dénonciation émanant d'un lésé, d'une autorité judiciaire ou administrative, d'un membre de la commission de surveillance ou de la Chambre des notaires. Son instruction peut
 s'étendre à d'autres faits que ceux dont elle a été saisie.(10)
 2 La commission ne peut valablement délibérer que si 4 membres ou suppléants au moins sont présents. Le notaire mis en cause doit être entendu ou avoir été dûment appelé.
-
 Art. 53 Récusation
 La récusation des membres de la commission est régie par les dispositions de la loi sur la procédure administrative, du 12 septembre 1985, relatives à la récusation des membres des
 autorités administratives.
@@ -331,9 +338,11 @@ Entrée en vigueur
 
 02.07.2010
 28.11.2010
+27.05.2011
 
 31.08.2010
 01.01.2011
+27.09.2011
 
 Modifications :
 1. n.t. : dénomination du département (49/1)
@@ -349,3 +358,4 @@ Modifications :
 n.t. : 4/1 phr. 2, 29, 39, 42, 44, 47/1, 48, 49/1, 51, 52/1, 57, 58
 11. n. : 41A; n.t. : 51/3
 12. n.t. : 36/3
+13. n. : 36/4, 36/5; n.t. : 36/3
