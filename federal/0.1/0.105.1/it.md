@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Protocollo facoltativo del 18 dicembre 2002 alla Convenzione contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20101201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20101201-it-pdf-a.pdf"
+version: "2011-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20110928/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20110928-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall'Assemblea federale il 20 marzo 20092
 Strumento di ratificazione depositato dalla Svizzera il 24 settembre 2009
 Entrato in vigore per la Svizzera il 24 ottobre 2009
 
-(Stato 1° dicembre 2010)
+(Stato 28 settembre 2011)
 
 Preambolo
 Gli Stati Parte al presente Protocollo,
@@ -654,7 +654,7 @@ copia certificata conforme a tutti gli Stati.
 Tortura ed altre pene o trattamenti crudeli, inumani o degradanti.
 Prot. facoltativo
 
-Campo d’applicazione il 1° dicembre 20108
+Campo d’applicazione il 28 settembre 20118
 Stati partecipanti
 
 Ratifica
@@ -666,7 +666,8 @@ Armenia
 Azerbaigian*
 Benin
 Bolivia
-Bosnia ed Erzegovina
+Bosnia ed Erzegovina*
+Bulgaria
 Brasile
 Burkina Faso
 Cambogia
@@ -698,7 +699,6 @@ Malta
 Maurizio
 Messico
 Moldova
-Montenegro*
 
 1° ottobre
 15 novembre
@@ -707,6 +707,7 @@ Montenegro*
 20 settembre
 23 maggio
 24 ottobre
+1° giugno
 12 gennaio
 7 luglio
 30 marzo
@@ -738,7 +739,6 @@ Montenegro*
 21 giugno
 11 aprile
 24 luglio
-6 marzo
 
 8
 
@@ -751,6 +751,7 @@ Entrata in vigore
 2006
 2006
 2008
+2011
 2007
 2010
 2007
@@ -782,7 +783,6 @@ Entrata in vigore
 2005 A
 2005
 2006
-2009
 
 22 giugno
 22 giugno
@@ -791,6 +791,7 @@ Entrata in vigore
 20 ottobre
 22 giugno
 23 novembre
+1° luglio
 11 febbraio
 6 agosto
 29 aprile
@@ -822,7 +823,6 @@ Entrata in vigore
 22 giugno
 22 giugno
 23 agosto
-5 aprile
 
 2006
 2006
@@ -831,6 +831,7 @@ Entrata in vigore
 2006
 2006
 2008
+2011
 2007
 2010
 2007
@@ -862,9 +863,8 @@ Entrata in vigore
 2006
 2006
 2006
-2009
 
-RU 2009 5463, 2010 6407.
+Completa quelli in RU 2009 5463, 2010 6407 e 2011 4555.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -879,10 +879,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Montenegro*
 Nicaragua
 Nigeria
 Nuova Zelandaa
 Paesi Bassib
+Pakistan
+Panama
 Paraguay
 Perù
 Polonia
@@ -895,13 +898,17 @@ Spagna
 Svezia
 Svizzera
 Togo
+Tunisia
 Ucraina
 Uruguay
 
+6 marzo
 25 febbraio
 27 luglio
 14 marzo
 28 settembre
+5 luglio
+2 giugno
 2 dicembre
 14 settembre
 14 settembre
@@ -914,6 +921,7 @@ Uruguay
 14 settembre
 24 settembre
 20 luglio
+29 giugno
 19 settembre
 8 dicembre
 
@@ -927,9 +935,12 @@ b
 Entrata in vigore
 
 2009
+2009
 2009 A
 2007
 2010
+2011
+2011
 2005
 2006 A
 2005
@@ -942,13 +953,17 @@ Entrata in vigore
 2005
 2009
 2010
+2011 A
 2006
 2005
 
+5 aprile
 27 marzo
 26 agosto
 13 aprile
 28 ottobre
+4 agosto
+2 luglio
 22 giugno
 14 ottobre
 22 giugno
@@ -961,13 +976,17 @@ Entrata in vigore
 22 giugno
 24 ottobre
 19 agosto
+29 luglio
 19 ottobre
 22 giugno
 
 2009
 2009
+2009
 2007
 2010
+2011
+2011
 2006
 2006
 2006
@@ -980,6 +999,7 @@ Entrata in vigore
 2006
 2009
 2010
+2011
 2006
 2006
 

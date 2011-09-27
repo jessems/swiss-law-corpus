@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Fakultativprotokoll vom 18. Dezember 2002 zum Übereinkommen gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe"
 lang: "de"
-version: "2010-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20101201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20101201-de-pdf-a.pdf"
+version: "2011-09-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20110928/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-664-20110928-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 20092
 Schweizerische Ratifikationsurkunde hinterlegt am 24. September 2009
 In Kraft getreten für die Schweiz am 24. Oktober 2009
 
-(Stand am 1. Dezember 2010)
+(Stand am 28. September 2011)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -643,7 +643,7 @@ Strafe. Fakultativprot.
 
 0.105.1
 
-Geltungsbereich am 1. Dezember 20108
+Geltungsbereich am 28. September 20118
 Vertragsstaaten
 
 Ratifikation
@@ -657,8 +657,9 @@ Armenien
 Aserbaidschan*
 Benin
 Bolivien
-Bosnien und Herzegowina
+Bosnien und Herzegowina*
 Brasilien
+Bulgarien
 Burkina Faso
 Chile
 Costa Rica
@@ -688,8 +689,6 @@ Mazedonien
 Mexiko
 Moldau
 Montenegro*
-Neuseelanda
-Nicaragua
 
 1. Oktober
 2003 B
@@ -704,6 +703,8 @@ Nicaragua
 2008
 12. Januar
 2007
+1. Juni
+2011
 7. Juli
 2010
 12. Dezember 2008
@@ -750,10 +751,6 @@ Nicaragua
 2006
 6. März
 2009
-14. März
-2007
-25. Februar
-2009
 
 22. Juni
 2006
@@ -770,6 +767,8 @@ Nicaragua
 23. November 2008
 11. Februar
 2007
+1. Juli
+2011
 6. August
 2010
 11. Januar
@@ -825,15 +824,10 @@ Nicaragua
 2006
 5. April
 2009
-13. April
-2007
-27. März
-2009
 
 8
 
-AS 2009 5463 und 2010 6407. Eine aktualisierte Fassung des Geltungsbereiches findet
-sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 2009 5463, 2010 6407 und 2011 4555. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 15
 
@@ -848,8 +842,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Neuseelanda
+Nicaragua
 Niederlandeb
 Nigeria
+Pakistan
+Panama
 Paraguay
 Peru
 Polen
@@ -862,14 +860,23 @@ Slowenien
 Spanien
 Togo
 Tschechische Republik
+Tunesien
 Ukraine
 Uruguay
 Vereinigtes Königreich
 Zypern
 
+14. März
+2007
+25. Februar
+2009
 28. September 2010
 27. Juli
 2009 B
+5. Juli
+2011
+2. Juni
+2011
 2. Dezember 2005
 14. September 2006 B
 14. September 2005
@@ -888,16 +895,26 @@ Zypern
 2010
 10. Juli
 2006
+29. Juni
+2011 B
 19. September 2006
 8. Dezember 2005
 10. Dezember 2003
 29. April
 2009
 
+13. April
+2007
+27. März
+2009
 28. Oktober
 2010
 26. August
 2009
+4. August
+2011
+2. Juli
+2011
 22. Juni
 2006
 14. Oktober
@@ -921,6 +938,8 @@ Zypern
 2010
 9. August
 2006
+29. Juli
+2011
 19. Oktober
 2006
 22. Juni
@@ -940,6 +959,7 @@ b
 Das Protokoll gilt nicht für Tokelau.
 Für das Königreich in Europa.
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten
+Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
