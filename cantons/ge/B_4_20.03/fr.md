@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 20.03"
 title: "Règlement de la centrale commune d'achats"
 lang: "fr"
-version: "2004-01-29"
-source: "https://www.lexfind.ch/tolv/174543/fr"
+version: "2011-09-29"
+source: "https://www.lexfind.ch/tolv/174544/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31337"
 format: "pdf"
 ---
@@ -100,8 +100,11 @@ Art. 11 Principes
 
 1 La centrale fournit aide et conseil aux départements, à la chancellerie d'Etat ou à leurs services pour définir et satisfaire de manière optimum leurs besoins.
 2 La centrale a la compétence d’imposer certains articles ou le fournisseur dans le cas des achats directs autorisés.
-3 La centrale retire le mobilier, le matériel ou les machines inutilisés ou hors d’usage. Elle récupère ce qui peut l’être et détruit ce qui ne peut manifestement être remployé.
-4 Exceptionnellement, elle a la faculté de vendre les objets ne pouvant plus être utilisés avec profit dans l’administration.
+3 La centrale mandate une entreprise afin de :
+a) retirer les objets (mobilier, matériel ou machine) qui ne sont plus utilisés. Lorsqu'ils peuvent encore être utilisés dans l'administration, ils sont transférés auprès d'un autre
+service ou placés au garde-meuble de l'Etat;
+b) détruire ou éliminer les objets hors d'usage ou qui ne peuvent être réutilisés dans l'administration. Dans la mesure du possible, la filière de revalorisation des déchets est
+privilégiée. (1)
 Art. 12 Procédures AIMP
 La centrale, soit pour elle son service juridique, est l'instance de conseil et d'assistance pour l’ensemble des procédures d’appels d’offres publiques relatives à l’acquisition de fournitures
 et de services qui ne sont pas liées au domaine de la construction ou du génie civil.
@@ -166,7 +169,7 @@ notamment en ce qui concerne la couverture du personnel en matière de retraite,
 f) attestation de l’autorité fiscale compétente justifiant que le fournisseur s’est acquitté de ses obligations en matière d’impôts à la source retenus sur les salaires du personnel
 soumis à cet impôt;
 g) déclaration du fournisseur s’engageant à respecter le principe de l’égalité entre femmes et hommes;
-h) déclaration du fournisseur s'engageant à respecter les principes du développement durable.
+h) déclaration du fournisseur s'engageant à respecter les principes du développement durable;
 i) références auprès desquelles la centrale peut s’assurer de la qualification professionnelle du fournisseur;
 j) bilans des trois exercices précédents.
 3 Le fournisseur doit également s'engager à respecter et appliquer les conditions générales de la centrale.
@@ -182,10 +185,9 @@ cadre d'un appel d'offres public en fournissant toutes les pièces demandées et
 Chapitre VII Budget et comptabilité
 Art. 22 Budget
 1 Les départements et la chancellerie d'Etat sont responsables d'établir leurs prévisions annuelles d'achats dans le cadre de l'élaboration du budget.
-2 La centrale chiffre ces prévisions.
-3 Les départements et la chancellerie d'Etat restent responsables de l’utilisation des crédits qui leur sont alloués pour leurs fournitures.
-4 Aucun engagement ou dépense ne peut être effectué par la centrale si le département concerné ou la chancellerie d'Etat ne dispose pas de la couverture financière effective.
+2 Les départements et la chancellerie d'Etat restent responsables de l’utilisation des crédits qui leur sont alloués pour leurs fournitures. (1)
 
+3 Aucun engagement ou dépense ne peut être effectué par la centrale si le département concerné ou la chancellerie d'Etat ne dispose pas de la couverture financière effective. (1)
 Art. 23 Comptabilité
 La centrale effectue les paiements selon la procédure en vigueur.
 
@@ -203,10 +205,18 @@ B 4 20.03
 
 R de la centrale commune d'achats
 
-Modification : néant
-
 Date d'adoption
-21.01.2004
 
 Entrée en vigueur
+
+21.01.2004
+
 29.01.2004
+
+21.09.2011
+
+29.09.2011
+
+Modifications :
+1. n.t. : 11/3;
+a. : 11/4, 22/2 (d. : 22/3-4 >> 22/2-3)
