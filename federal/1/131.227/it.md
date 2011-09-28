@@ -4,2882 +4,2428 @@ sr: "131.227"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga"
 title: "Costituzione del Cantone di Argovia, del 25 giugno 1980"
 lang: "it"
-version: "2010-12-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga/20101208/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2_249_249_253_fga-20101208-it-pdf-a.pdf"
+version: "2011-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga/20110929/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2_249_249_253_fga-20110929-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verfassung
-des Kantons Aargau
-
 131.227
 
-vom 25. Juni 1980 (Stand am 8. Dezember 2010)
+Traduzione1
 
-Das Aargauer Volk
-in der Absicht
-die Verantwortung vor Gott gegenüber Mensch, Gemeinschaft und Umwelt
-wahrzunehmen,
-den Kanton in seiner Einheit und Vielfalt zu gestalten,
-Freiheit und Recht im Rahmen einer demokratischen Ordnung zu schützen,
-die Wohlfahrt aller zu fördern,
-die Entfaltung des Menschen als Individuum und als Glied der Gemeinschaft
-zu erleichtern,
-den Stand zu einer aktiven Mitarbeit an der Festigung und am Ausbau
-der Schweizerischen Eidgenossenschaft zu verpflichten,
-gibt sich nachstehende
-Verfassung:
+Costituzione
+del Cantone di Argovia
+del 25 giugno 1980 (Stato 29 settembre 2011)
 
-Erster Abschnitt: Allgemeine Grundsätze
-§1
+Il Popolo argoviese,
+nell’intento di
+assumere davanti a Dio la propria responsabilità verso l’essere umano, la collettività
+e l’ambiente,
+organizzare il Cantone nella sua unità e molteplicità,
+proteggere la libertà e il diritto nell’ambito di un ordinamento democratico,
+promuovere la comune prosperità,
+agevolare lo sviluppo dell’essere umano in quanto individuo e membro della collettività,
+obbligare il Cantone a collaborare attivamente al consolidamento e allo sviluppo
+della Confederazione Svizzera,
+si è dato la presente
+Costituzione:
 
-Volk und Staatsgewalt
+Capitolo 1: Principi generali
+§ 1
 
-Die Staatsgewalt geht vom Volke aus. Sie wird durch die Stimmberechtigten und die
-Behörden ausgeübt.
-§2
+Popolo e potere dello Stato
 
-Ausrichtung der öffentlichen Tätigkeit
+Il potere dello Stato discende dal Popolo. È esercitato dagli aventi dritto di voto e
+dalle autorità.
+§ 2
 
-Volk und Behörden richten ihr Handeln am Rechte aus und verhalten sich nach Treu
-und Glauben. Jede öffentliche Tätigkeit muss ihren Zielen angemessen sein.
-§3
+Orientamento dell’attività pubblica
 
-Verhältnis zur Eidgenossenschaft
+Il Popolo e le autorità improntano al diritto il loro operato e agiscono secondo buona
+fede. Qualsiasi attività pubblica dev’essere adeguata ai suoi scopi.
+§ 3
 
-1 Der Kanton beteiligt sich nach Massgabe des Bundesrechts aktiv an der Gestaltung
+Rapporti con la Confederazione
 
-der Schweizerischen Eidgenossenschaft.
-2 Er erfüllt umsichtig und loyal die ihm vom Bund übertragenen Aufgaben.
+1 Il Cantone partecipa attivamente, nella misura stabilita dal diritto federale, all’or-
 
-§4
+ganizzazione della Confederazione Svizzera.
+2 Esso adempie con circospezione e lealtà i compiti affidatigli dalla Confederazione.
 
-Verhältnis zu andern Kantonen
-
-Der Kanton Aargau arbeitet bei allen Aufgaben, die sinnvollerweise interkantonal zu
-lösen sind, mit anderen Kantonen zusammen. Er fördert die gemeinschaftliche Tätigkeit der Kantone.
-Angenommen in der Volksabstimmung vom 28. Sept. 1980, in Kraft seit 1. Jan. 1982.
-Gewährleistungsbeschluss vom 15. Dez. 1981 (BBl 1981 III 1131 Art. 1 II 249).
+Accettata nella votazione popolare del 28 set. 1980, in vigore dal 1° gen. 1982. Garantita
+dall’AF il 15 dic. 1981 (FF 1981 III 1059 art. 1 II 253).
+1
+Il testo originale è pubblicato sotto lo stesso numero nell’ediz. ted. della presente
+Raccolta.
 
 1
 
 131.227
-§5
+§ 4
 
-Kantonsverfassungen
+Costituzioni cantonali
 
-Gemeinden
+Rapporti con gli altri Cantoni
 
-1 Der Kanton gliedert sich in Gemeinden.
-2 Die Gemeinden ordnen und verwalten unter Aufsicht des Kantons ihre Angelegen-
+Il Cantone di Argovia collabora con gli altri Cantoni in tutti i compiti per cui risulta
+ragionevole una soluzione a livello intercantonale. Promuove l’attività solidale dei
+Cantoni.
+§ 5
 
-heiten selbständig.
+Comuni
+
+1 Il Cantone si suddivide in Comuni.
+2 I Comuni disciplinano e amministrano i loro affari autonomamente, sotto la vigi-
+
+lanza del Cantone.
 §6
 
-Bürgerrecht
+Cittadinanza
 
-Das Kantons- und das Gemeindebürgerrecht werden durch das Gesetz geregelt.
+La cittadinanza cantonale e comunale è disciplinata dalla legge.
 
-Zweiter Abschnitt: Grundrechte
+Capitolo 2: Diritti fondamentali
 §7
 
-1. Geltung
+1. Valenza
 
-1 Die Grundrechte binden alle öffentliche Gewalt.
-2 Soweit sie ihrem Wesen nach dazu geeignet sind, verpflichten sie Privatpersonen
+1 I diritti fondamentali vincolano tutti i poteri pubblici.
+2 Per quanto consono alla loro natura, essi vincolano anche i privati nelle loro relazioni reciproche.
 
-untereinander.
 §8
 
-2. Schranken
+2. Limiti
 
-1 Grundrechte dürfen nur eingeschränkt werden, soweit das Bundesrecht oder diese
+1 I diritti fondamentali possono essere limitati soltanto nella misura consentita dal di-
 
-Verfassung es zulassen.
-2 Für Personen, die in einem besonderen Abhängigkeitsverhältnis zum Staate stehen,
+ritto federale o dalla presente Costituzione.
+2 Per chi si trova in uno speciale rapporto di dipendenza nei confronti dello Stato, i
 
-dürfen die Grundrechte zusätzlich nur soweit eingeschränkt werden, als es das
-besondere öffentliche Interesse erfordert, das diesem Verhältnis zugrunde liegt.
+diritti fondamentali possono essere limitati ulteriormente soltanto nella misura in cui
+lo esiga lo speciale interesse pubblico su cui si fonda tale rapporto.
 §9
 
-3. Wahrung der Menschenwürde
+3. Tutela della dignità umana
 
-Volk und Behörden achten und schützen die Würde des Menschen.
+Il Popolo e le autorità rispettano e proteggono la dignità umana.
 § 10
 
-4. Die einzelnen Grundrechte.
-a) Rechtsgleichheit
+4. I singoli diritti fondamentali
+a) Uguaglianza giuridica
 
-1 Alle Menschen sind vor dem Gesetze gleich.
-2 Niemand darf wegen seines Geschlechtes, seiner Abstammung, seiner Herkunft,
+1 Tutti sono uguali dinanzi alla legge.
+2 Nessuno dev’essere sfavorito o avvantaggiato a causa del sesso, dell’ascendenza,
 
-seiner Sprache, seiner Rasse, seiner sozialen Stellung, seiner Bekenntniszugehörigkeit oder seiner religiösen oder politischen Anschauungen benachteiligt oder bevorzugt werden.
-§ 11
-
-b) Glaubens- und Gewissensfreiheit
-
-1 Die Glaubens- und Gewissensfreiheit ist unverletzlich.
-2 Weltanschauliche Auffassungen und religiöse Vorschriften entbinden nicht von der
-
-Erfüllung bürgerlicher Pflichten.
+dell’origine, della lingua, della razza, della posizione sociale, dell’appartenenza confessionale o delle sue idee religiose o politiche.
 
 2
 
 131.227
 
-Aargau
+Argovia
 
+§ 11
+
+b) Libertà di credo e di coscienza
+
+1 La libertà di credo e di coscienza è inviolabile.
+2 Le convinzioni filosofiche e i precetti religiosi non dispensano dall’adempiere gli
+
+obblighi civici.
 § 12
 
-c) Freiheit der Religionsgemeinschaften
+c) Libertà delle comunità religiose
 
-1 Die Religionsgemeinschaften sind frei in der Gestaltung ihrer Lehre, ihrer Organi-
+1 Le comunità religiose possono strutturare liberamente il loro insegnamento, la loro
 
-sation und ihres Kultes.
-2 Die Religionsgemeinschaften dürfen den öffentlichen Frieden unter den Angehö-
+organizzazione e il loro culto.
+2 Le comunità religiose non devono compromettere la pace pubblica tra i loro mem-
 
-rigen verschiedener Religionsgemeinschaften und die Rechte der Bürger nicht beeinträchtigen.
+bri rispettivi, né i diritti dei cittadini.
 § 13
 
-d) Meinungs- und Informationsfreiheit
+d) Libertà di opinione e d’informazione
 
-1 Jedermann
+1 Ognuno ha il diritto di formare liberamente la propria opinione, di esprimerla e
 
-hat das Recht, sich seine Meinung frei zu bilden und sie in Wort,
-Schrift, Bild oder in anderer Weise ungehindert zu äussern und zu verbreiten sowie
-die Meinungsäusserung anderer frei zu empfangen.
+diffonderla senza impedimenti con la parola, lo scritto, l’immagine o in altro modo e
+di ricevere liberamente le opinioni altrui.
+2 Ognuno ha il diritto di ricevere le informazioni destinate alla collettività e di diffondere fatti a lui noti.
+3 Rimangono salve le disposizioni a tutela della gioventù e delle relazioni personali,
+nonché le leggi sui mezzi di comunicazione di massa.
+4 La censura è vietata.
+5 L’istigazione a commettere reati non è protetta dalla libertà di opinione.
 
-2 Jedermann hat das Recht, Informationen, die für die Allgemeinheit bestimmt sind,
-
-zu erhalten und ihm bekannte Tatsachen weiterzuverbreiten.
-3 Vorbehalten bleiben Bestimmungen zum Jugendschutz und zum Schutz der per-
-
-sönlichen Verhältnisse sowie Gesetze über die Massenmedien.
-4 Die Zensur ist untersagt.
-5 Nicht unter den Schutz der Meinungsfreiheit fällt die Aufforderung zu strafbaren
-
-Handlungen.
 § 14
 
-e) Wissenschafts- und Kunstfreiheit
+e) Libertà della scienza e dell’arte
 
-Die wissenschaftliche Lehre und Forschung sowie die künstlerische Betätigung sind
-frei. Lehre und Forschung haben die Würde der Kreatur zu achten.
+L’insegnamento e la ricerca scientifici, nonché l’attività artistica sono liberi. L’insegnamento e la ricerca devono rispettare la dignità della creatura.
 § 15
 
-f) Recht auf persönliche Freiheit und auf Wahrung der Privatsphäre
+f) Diritto alla libertà personale e alla tutela della sfera privata
 
-1 Die persönliche Freiheit ist unverletzlich. Jedermann hat das Recht auf Leben, kör-
+1 La libertà personale è inviolabile. Ognuno ha diritto alla vita, all’integrità fisica e
 
-perliche und geistige Unversehrtheit und Bewegungsfreiheit.
-2 Die Geheim- und Intimsphäre des Privat- und Familienlebens, der Schutz vor Da-
+psichica e alla libertà di movimento.
+2 La sfera segreta e intima della vita privata e familiare, la protezione dall’abuso dei
 
-tenmissbrauch, die Unverletzlichkeit der Wohnung sowie das Brief- und Fernmeldegeheimnis sind gewährleistet.
-3 Vorbehalten sind im Gesetz vorgesehene Massnahmen zum Schutze der Jugend
+dati, l’inviolabilità del domicilio e il segreto della corrispondenza e delle telecomunicazioni sono garantiti.
+3 Rimangono salve le misure previste dalla legge al fine di tutelare la gioventù e la
 
-und der Gesundheit, zur Ermöglichung der Fürsorge, der Rechtspflegeverfahren, der
-Strafverfolgung und des Strafvollzuges. Zulässig sind ferner vorübergehende Eingriffe zur Aufrechterhaltung der öffentlichen Ordnung und Sicherheit.
-4 Beeinträchtigungen der Willensfreiheit, Folterungen und andere menschenunwür-
+salute, nonché al fine di permettere l’assistenza, l’amministrazione della giustizia, il
+perseguimento penale e l’esecuzione delle pene. Sono inoltre ammessi interventi
+temporanei volti a salvaguardare l’ordine e la sicurezza pubblici.
+4 Gli attentati alla libera volontà, le torture e altri trattamenti inumani sono in ogni
 
-dige Behandlungen sind in keinem Falle zulässig.
-§ 16
-
-g) Freizügigkeit
-
-Alle Schweizer haben das Recht der Freizügigkeit auf dem ganzen Kantonsgebiet.
-Sie können sich an jedem Orte niederlassen und jederzeit ausreisen.
+caso inammissibili.
 
 3
 
 131.227
+§ 16
+
+Costituzioni cantonali
+
+g) Libertà di movimento
+
+Tutti gli Svizzeri hanno il diritto di spostarsi liberamente sull’intero territorio cantonale. Possono stabilirvisi dove vogliono e partire in qualsiasi momento.
 § 17
 
-Kantonsverfassungen
+h) Libertà di riunione
 
-h) Versammlungsfreiheit
+1 La libertà di riunione è garantita.
+2 Le riunioni su suolo pubblico possono essere sottoposte a restrizioni se costituisco-
 
-1 Die Versammlungsfreiheit ist gewährleistet.
-2 Versammlungen auf öffentlichem Grund können beschränkt werden, sofern sie ei-
-
-ne schwere und unmittelbare Gefahr für die öffentliche Ordnung und Sicherheit darstellen.
+no un pericolo serio e immediato per l’ordine e la sicurezza pubblici.
 § 18
 
-i) Vereinigungsfreiheit
+i) Libertà di associazione
 
-1 Die Vereinigungsfreiheit ist gewährleistet, sofern die verfolgten Zwecke und die
+1 La libertà di associazione è garantita, sempre che gli scopi perseguiti e i mezzi
 
-angewendeten Mittel nicht rechtswidrig sind.
-2 Niemand darf zur Mitgliedschaft in einer privatrechtlichen Vereinigung gezwun-
+utilizzati non siano illeciti.
+2 Nessuno può essere costretto a far parte di un’associazione di diritto privato.
 
-gen werden.
 § 19
 
-k) Petitionsfreiheit
+k) Libertà di petizione
 
-Jedermann kann an die Behörden Gesuche und Eingaben richten. Diese sind zu beantworten.
+Ognuno può rivolgere richieste e reclami alle autorità. Le autorità sono tenute a rispondere.
 § 20
 
-l) Wirtschaftsfreiheit
+1) Libertà economica
 
-1 Jede Person hat das Recht auf freie Wahl und Ausübung eines Berufes sowie auf
+1 Ognuno ha il diritto di scegliere ed esercitare liberamente una professione e di
 
-freie wirtschaftliche Betätigung.1
-2 Vorbehalten sind polizeiliche Bestimmungen, die kantonalen Regalrechte und die
+svolgere liberamente un’attività economica.2
+2 Sono salve le disposizioni di polizia, i diritti di regalia cantonali e le misure di po-
 
-nach Massgabe des Bundesrechts zulässigen wirtschaftspolitischen Massnahmen.
+litica economica ammissibili secondo il diritto federale.
 § 21
 
-m) Eigentumsgarantie
+m) Garanzia della proprietà
 
-1 Das Eigentum und vermögenswerte Rechte sind gewährleistet. Die Gesetzgebung
+1 La proprietà e i diritti inerenti ai beni patrimoniali sono garantiti. La legislazione ne
 
-umschreibt ihren Inhalt.
-2 Eigentumsbeschränkungen
+definisce il contenuto.
+2 Restrizioni della proprietà possono essere decise nell’interesse pubblico, purché
 
-können im öffentlichen Interesse auf gesetzlicher
-Grundlage vorgenommen werden.
+fondate su una legge.
+3 Espropriazioni possono essere ordinate dal Gran Consiglio o dal Consiglio di Stato,
 
-3 Enteignungen dürfen nur nach Massgabe des Gesetzes durch den Grossen Rat oder
+ma soltanto nei limiti stabiliti dalla legge.
+4 In caso di espropriazioni e di restrizioni della proprietà equivalenti a un’espropria-
 
-den Regierungsrat angeordnet werden.
-4 Bei
-
-Enteignungen und Eigentumsbeschränkungen, die einer Enteignung gleichkommen, ist volle Entschädigung zu leisten.
+zione è dovuta piena indennità.
 § 22
 
-n) Allgemeine Verfahrensgarantien
+n) Garanzie procedurali generali
 
-1 Die Betroffenen haben in behördlichen Verfahren Anspruch auf rechtliches Gehör
+1 Nei procedimenti delle autorità, gli interessati hanno il diritto di essere sentiti e
 
-und faire Behandlung.
-2 Unbeholfene dürfen in den Verfahren nicht benachteiligt werden. Wenig Bemittel-
-
-te haben Anspruch auf unentgeltliche Rechtspflege.
-1
+trattati con correttezza.
+2
 
 4
 
-Angenommen in der Volksabstimmung vom 1. Juni 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 3 1191).
+Accettato nella votazione popolare del 1° giu. 2008. Garanzia dell’AF del 28 mag. 2009
+(FF 2009 4167 art. 1 n. 3 931).
 
 131.227
 
-Aargau
+Argovia
+
+2 Nei procedimenti, le persone inesperte non devono essere svantaggiate. Le persone
+poco abbienti hanno diritto al gratuito patrocinio.
 
 § 23
 
-o) Besondere Verfahrensgarantien
+o) Garanzie procedurali speciali
 
-1 Jeder,
+1 Chi venga privato della libertà di movimento dev’essere informato senza indugio e
 
-dem die Bewegungsfreiheit entzogen wird, muss unverzüglich und verständlich über die Gründe der Massnahme unterrichtet werden. Er hat Anspruch auf
-rechtliches Gehör vor einem Richter oder einem gesetzlich besonders ermächtigten
-Beamten innert 24 Stunden seit der Festnahme und auf Überprüfung des Freiheitsentzuges durch einen Richter.
+in modo a lui comprensibile sui motivi di tale privazione. Ha diritto d’essere sentito
+da un giudice o da un funzionario specialmente abilitato per legge entro ventiquattro
+ore dall’arresto e di chiedere che la privazione della libertà sia esaminata da un
+giudice.
+2 Se una privazione della libertà o un’altra grave restrizione della libertà personale si
 
-2 Erweist sich ein Freiheitsentzug oder eine andere schwere Beschränkung der per-
-
-sönlichen Freiheit als ungesetzlich oder unbegründet, schuldet das verantwortliche
-Gemeinwesen vollen Ersatz des Schadens und allenfalls Genugtuung.
+rivela illegale o infondata, l’ente pubblico responsabile è tenuto a risarcire il danno
+integralmente e, se è il caso, a versare un’indennità a titolo di riparazione morale.
 § 24
 
-p) Verbot rückwirkender Erlasse
+p) Divieto di atti normativi con effetto retroattivo
 
-Die Rückwirkung von Erlassen ist unzulässig, wenn sie zu einer unverhältnismässigen Belastung führt.
+La retroattività degli atti normativi è esclusa se comporta l’imposizione di un onere
+sproporzionato.
 
-Dritter Abschnitt: Die öffentlichen Aufgaben
-A. Allgemeines
+Capitolo 3: Compiti pubblici
+A. In genere
 § 25
 
-Staatsziele
+Finalità dello Stato
 
-1 Der Staat fördert die allgemeine Wohlfahrt und die soziale Sicherheit.
-2 In Beachtung der Verantwortung des Einzelnen trifft er im Rahmen seiner Gesetz-
+1 Lo Stato promuove la prosperità generale e la sicurezza sociale.
+2 Tenuto conto della responsabilità del singolo, lo Stato, nei limiti delle sue competenze legislative e del diritto federale, prende provvedimenti affinché ciascuno possa:
 
-gebungsbefugnisse und des Bundesrechts Vorkehren, damit jedermann:
 a.
 
-sich nach seinen Fähigkeiten und Neigungen bilden und weiterbilden kann;
+formarsi e perfezionarsi secondo le proprie capacità e inclinazioni;
 
 b.
 
-seinen Unterhalt durch angemessene Arbeit bestreiten kann und gegen den
-ungerechtfertigten Verlust des Arbeitsplatzes und die Folgen der Arbeitslosigkeit geschützt ist;
+sovvenire ai propri bisogni con un lavoro adeguato ed essere protetto contro
+la perdita ingiustificata del posto di lavoro e contro le conseguenze della disoccupazione;
 
 c.
 
-eine angemessene Wohnung zu tragbaren Bedingungen finden kann;
+trovare, a condizioni sopportabili, un’abitazione adeguata;
 
 d.
 
-die für seine Existenz unerlässlichen Mittel hat.
+avere i mezzi indispensabili alla propria esistenza.
 
 § 26
 
-Rechtliche Grundlagen
+Basi giuridiche
 
-1 Für die Erfüllung der Aufgaben, die dem Kanton nicht durch Bundesrecht übertra-
+1 Per adempiere i compiti che non gli sono affidati dal diritto federale, il Cantone
 
-gen sind, muss eine verfassungsrechtliche Grundlage gegeben sein.
-2 Dieser Vorbehalt gilt nicht für die Gemeinden.
-3 Wenn in diesem Abschnitt der Verfassung die Gemeinden ausdrücklich genannt
-
-werden, sind sie berechtigt und verpflichtet, die erwähnten Aufgaben wahrzunehmen.
+deve disporre di una base costituzionale.
+2 Questa riserva non si applica ai Comuni.
+3 Laddove siano nominati espressamente nel presente capitolo, i Comuni hanno il
+diritto e l’obbligo di assumere i compiti ivi menzionati.
 
 5
 
 131.227
 § 27
 
-Kantonsverfassungen
+Costituzioni cantonali
 
-Öffentliche Ordnung und Sicherheit
+Ordine e sicurezza pubblici
 
-Kanton und Gemeinden gewährleisten die öffentliche Ordnung und Sicherheit. Sie
-schützen insbesondere Leben, Freiheit, Gesundheit und Sittlichkeit. Sie wenden soziale Notstände ab.
+Il Cantone e i Comuni garantiscono l’ordine e la sicurezza pubblici. Proteggono in
+particolare la vita, la libertà, la salute e la moralità. Prevengono le situazioni di
+emergenza sociale.
 
-B. Die einzelnen Aufgaben
+B. I singoli compiti
 § 28
 
-1. Erziehung und Bildung.
-a) Grundlage
+1. Educazione e formazione
+a) Base
 
-1 Jedes Kind hat Anspruch auf eine seinen Fähigkeiten angemessene Bildung.
-2 Der Kanton unterstützt die Eltern bei der Erziehung und Bildung der Kinder.
-3 Das Schulwesen wird durch Gesetz geordnet.
+1 Ogni fanciullo ha diritto a una formazione adeguata alle sue capacità.
+2 Il Cantone sostiene i genitori nell’educazione e formazione dei figli.
+3 Il sistema scolastico è disciplinato dalla legge.
 
-§ 292
+§ 293
 
-b) Volksschulen, Kindergärten, Sonderschulen, Heime
+b) Scuole di base, scuole d’infanzia, scuole speciali,
+case di accoglienza
 
-1 Träger des obligatorischen Volksschulunterrichts und der Kindergärten sind die
+1 Gli enti responsabili dell’istruzione di base obbligatoria e delle scuole d’infanzia
+sono i Comuni o i consorzi intercomunali.
+2 Il Cantone aiuta i Comuni e i consorzi intercomunali nell’adempimento di questi
 
-Gemeinden oder die Gemeindeverbände.
-2 Der Kanton unterstützt die Gemeinden und die Gemeindeverbände bei der Erfül-
+compiti, segnatamente remunerando gli insegnanti e i membri delle direzioni delle
+scuole di base e d’infanzia.
+3 I Comuni e i consorzi intercomunali partecipano alle spese per il personale delle
 
-lung dieser Aufgaben, insbesondere durch die Entlöhnung der Lehrpersonen und
-Mitglieder der Schulleitungen an den Volksschulen und Kindergärten.
-3 Die Gemeinden und Gemeindeverbände beteiligen sich am Personalaufwand der
+scuole di base e d’infanzia. La legge determina l’entità di questa partecipazione.
+4 Il Cantone sostiene o gestisce scuole speciali e case di accoglienza.
+5 Esso vigila sulle scuole di base e sulle scuole d’infanzia, nonché sulle scuole spe-
 
-Volksschulen und Kindergärten. Das Gesetz legt den Rahmen der Beteiligung fest.
-4 Der Kanton unterstützt oder führt Sonderschulen und Heime.
-5 Er beaufsichtigt die Volksschulen und Kindergärten sowie die Sonderschulen und
-
-Heime.
+ciali e sulle case di accoglienza.
 § 30
 
-c) Mittelschulen, Berufs- und Weiterbildung
+c) Scuole medie superiori, formazione e perfezionamento
+professionali
 
-1 Der Kanton führt die Mittelschulen und die Lehrerbildungsanstalten.
-2 Er unterstützt die berufliche Aus- und Weiterbildung und übt die Aufsicht über das
+1 Il Cantone gestisce le scuole medie superiori e gli istituti magistrali.
+2 Esso sostiene la formazione e il perfezionamento professionali e esercita la vigilanza sull’intero settore della formazione professionale. Può gestire scuole professionali
+e corsi preparatori a scuole specializzate superiori.
+3 II Cantone provvede all’istruzione generale di tutti gli adolescenti, anche di quelli
 
-Berufsbildungswesen aus. Er kann Berufsschulen und Lehrgänge zur Vorbereitung
-auf höhere Fachschulen führen.
-3 Er sorgt für die allgemein bildende Schulung aller Jugendlichen, auch jener, die
+che non seguono un insegnamento scolastico regolamentare.
+4 Esso promuove la formazione degli adulti.
 
-keinen geregelten Lehrgang durchlaufen.
-4 Er fördert die Erwachsenenbildung.
+3
+
+6
+
+Accettato nella votazione popolare del 5 giu. 2005. Garanzia dell’AF del 12 giu. 2006
+(FF 2006 2609 art. 1 n. 4 5653).
+
+131.227
+
+Argovia
 
 § 31
 
-d) Schulbehörden
+d) Autorità scolastiche
 
-Durch Gesetz werden festgelegt:
-2
-
-6
-
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-
-131.227
-
-Aargau
-
+La legge determina:
 a.
 
-die Entscheidungsbefugnisse des Erziehungsrates und seine Zuständigkeiten
-als vorberatendes Organ des Regierungsrates;
+i poteri decisionali del Consiglio dell’educazione e le sue competenze in
+quanto organo consultivo del Consiglio di Stato;
 
 b.
 
-die Zuständigkeiten der Bezirksschulräte und der Schulpflegen.
+le competenze dei consigli scolastici distrettuali e delle commissioni scolastiche.
 
 § 32
 
-e) Hochschulwesen
+e) Università
 
-1 Der Kanton leistet einen angemessenen Beitrag an das schweizerische Hochschul-
+1 Il Cantone versa un adeguato contributo alle università svizzere e alle scuole sviz-
 
-und Fachschulwesen sowie an die wissenschaftliche Forschung.
-2 Er kann eine Hochschule, Forschungseinrichtungen oder höhere Fachschulen füh-
+zere specializzate, nonché alle ricerca scientifica.
+2 Esso può gestire un’università, istituti di ricerca o scuole specializzate superiori.
 
-ren.
 § 33
 
-f) Privatschulen
+f) Scuole private
 
-1 Der Kanton kann anerkannte Privatschulen unterstützen.
-2 Privatschulen der Volksschulstufe unterstehen der Aufsicht des Kantons.
+1 Il Cantone può sostenere scuole private riconosciute.
+2 Le scuole private dell’istruzione di base sottostanno alla vigilanza del Cantone.
 
 § 34
 
-g) Kostentragung
+g) Assunzione delle spese
 
-1 Der Unterricht an öffentlichen Schulen und Bildungsanstalten ist für Kantonsein-
+1 L’istruzione nelle scuole pubbliche e in altri istituti pubblici di formazione è gratui-
 
-wohnerinnen und Kantonseinwohner unentgeltlich. Ausnahmen bestimmt das Gesetz.3
-2 Jedem Kind ist Gelegenheit zu geben, den Kindergarten während wenigstens eines
+ta per gli abitanti del Cantone. La legge determina le eccezioni.4
+2 Ogni fanciullo deve avere la possibilità di frequentare gratuitamente una scuola
 
-Jahres unentgeltlich zu besuchen.
-3 Für Kinder, die wegen der Lage ihres Wohnortes oder aus sozialen Gründen oder
-
-wegen Behinderung benachteiligt sind, sorgen die Träger der Schulen für ausgleichende Massnahmen.
-4 Der Kanton kann Ausbildungsbeiträge gewähren.
+d’infanzia per almeno un anno.
+3 Gli enti responsabili delle scuole prendono misure compensative in favore dei
+fanciulli che risultino svantaggiati a causa dell’ubicazione del loro domicilio, per
+ragioni d’ordine sociale o perché disabili.
+4 Il Cantone può accordare sussidi alla formazione.
 
 § 35
 
-h) Grundsätze für den Unterricht an öffentlichen Schulen
+h) Principi dell’istruzione nelle scuole pubbliche
 
-1 Der Unterricht an öffentlichen Schulen hat das Recht der Eltern auf Erziehung und
+1 L’istruzione nelle scuole pubbliche deve tener conto del diritto dei genitori all’e-
 
-Bildung ihrer Kinder und die Persönlichkeit der Schüler zu achten.
-2 Die Lehrer an öffentlichen Schulen sind im Unterricht an die verfassungsmässige
+ducazione e alla formazione dei figli e rispettare la personalità degli allievi.
+2 Nell’istruzione, i maestri delle scuole pubbliche sono vincolati all’ordinamento co-
 
-Grundordnung und an die staatlichen Lehrziele gebunden.
+stituzionale fondamentale e alle finalità pubbliche dell’insegnamento.
 § 36
 
-2. Kulturpflege
+2. Politica culturale
 
-1 Der Kanton fördert kulturelles schaffen und Gemeinschaftsleben.
-2 Er sorgt für die Erhaltung der Kulturgüter. Er schützt insbesondere erhaltenswerte
+1 Il Cantone promuove la creazione culturale e la vita comunitaria.
 
-Ortsbilder sowie historische Stätten und Baudenkmäler.
-3 Er unterhält Einrichtungen für die Pflege der Wissenschaften, der Künste und des
+4
 
-Volkstums.
-3
-
-Angenommen in der Volksabstimmung vom 25. Juni 1995. Gewährleistungsbeschluss
-vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1 Ziff. 6, I 1301).
+Accettato nella votazione popolare del 25 giu. 1995. Garanzia dell’AF del 16 set. 1996
+(FF 1996 IV 749 art. 1 n. 6, I 1101).
 
 7
 
 131.227
+
+Costituzioni cantonali
+
+2 Esso provvede alla conservazione dei beni culturali. Protegge segnatamente i siti
+
+degni d’essere conservati, nonché i centri e i monumenti storici.
+3 Il Cantone gestisce istituzioni attive nell’ambito delle scienze, delle arti e del fol-
+
+clore.
 § 37
 
-Kantonsverfassungen
+3. Pluralità dell’informazione
 
-3. Vielfalt der Information
-
-Der Kanton erlässt ein Gesetz über die Massenmedien, insbesondere um die Vielfalt
-der Information zu fördern.
+Il Cantone emana una legge sui mezzi di comunicazione di massa, al fine segnatamente di promuovere la pluralità dell’informazione.
 § 38
 
-4. Sozialwesen.
-a) Familienschutz
+4. Socialità
+a) Protezione della famiglia
 
-Der Kanton trifft Vorkehren zur Erhaltung und Stärkung der Familie.
-§ 38bis 4
+Il Cantone prende provvedimenti per mantenere e rafforzare la famiglia.
+§ 38bis 5
 
-abis) Jugendbelange
+abis) Interessi della gioventù
 
-1 Der Kanton und die Gemeinden berücksichtigen bei allen ihren Tätigkeiten die
-Anliegen und Bedürfnisse der Jugend.
-2 Der Kanton und die Gemeinden können die Schaffung entsprechender Infrastruktu-
+1 In tutte le loro attività, il Cantone e i Comuni tengono conto delle aspirazioni e dei
 
-ren unterstützen.
+bisogni dei giovani.
+2 In tal senso, il Cantone e i Comuni possono sostenere la creazione di pertinenti in-
+
+frastrutture.
 § 39
 
-b) Sozialhilfe
+b) Assistenza sociale
 
-1 Der Kanton sorgt in Zusammenarbeit mit Gemeinden und privaten Organisationen
+1 Il Cantone, in collaborazione con i Comuni e le organizzazioni private, provvede
 
-für hilfsbedürftige Menschen. Sie fördern die Vorkehren zur Selbsthilfe.
-2 Er kann Vorsorge- und Fürsorgeeinrichtungen sowie ergänzende Einrichtungen zu
+alle persone nel bisogno. Essi promuovono le misure di autoaiuto.
+2 Il Cantone può creare o sostenere istituzioni di previdenza e di assistenza, nonché
+istituzioni complementari alle assicurazioni sociali della Confederazione.
+3 Esso aiuta o gestisce centri di accoglienza nell’ambito dell’assistenza sociale.
+4 Si adopera per attenuare la disoccupazione e prende provvedimenti in favore della
 
-den Sozialversicherungen des Bundes schaffen oder unterstützen.
-3 Er unterstützt oder führt Heime im Rahmen der Sozialhilfe.
-4 Er sorgt für die Milderung der Arbeitslosigkeit und trifft Massnahmen für die Um-
-
-schulung und Weiterbildung.
+riqualificazione e del perfezionamento professionali.
 § 40
 
-c) Straf- und Massnahmenvollzug
+c) Esecuzione delle pene e delle misure
 
-Der Kanton regelt durch Gesetz die Grundzüge der Rechte und Pflichten der Gefangenen im Straf- und Massnahmenvollzug, der Untersuchungsgefangenen sowie der
-aus fürsorgerischen Gründen Eingewiesenen.
+Il Cantone disciplina in una legge gli elementi fondamentali dei diritti e dei doveri
+dei detenuti durante l’esecuzione delle pene e delle misure, delle persone in carcere
+preventivo e di quelle internate per motivi di assistenza.
 § 41
 
-5. Gesundheitswesen
+5. Politica sanitaria
 
-1 Der Kanton trifft im Zusammenwirken mit den Gemeinden und Privaten Vorkeh-
+1 Il Cantone, in collaborazione con i Comuni e i privati, prende provvedimenti al fine
 
-ren zur Erhaltung und Wiederherstellung der Gesundheit.
-2 Er schafft Voraussetzungen für eine angemessene medizinische Versorgung der
+di mantenere e ripristinare la salute.
 
-gesamten Bevölkerung. Er fördert die häusliche Krankenpflege.
-3 Er fördert und beaufsichtigt die medizinischen Anstalten. Er kann eigene Einrich-
-
-tungen schaffen.
-4 Er unterstützt die Forschung sowie die Aus- und Weiterbildung des Medizinalper-
-
-sonals.
-4
+5
 
 8
 
-Angenommen in der Volksabstimmung vom 13. Juni 1999. Gewährleistungsbeschluss
-vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 6 4879).
+Accettato nella votazione popolare del 13 giu. 1999. Garanzia dell’AF dell’11 dic. 2001
+(FF 2001 5802 art. 1 n. 6 4365).
 
 131.227
 
-Aargau
+Argovia
 
-5 Er überwacht und koordiniert das Medizinalwesen.
-6 Er fördert Turnen und Sport.
+2 Esso crea le condizioni necessarie per garantire un adeguato approvvigionamento
+
+medico all’intera popolazione. Promuove le cure a domicilio.
+3 II Cantone promuove e sorveglia gli stabilimenti medici. Può creare propri istituti.
+4 Esso sostiene la ricerca, nonché la formazione e il perfezionamento del personale
+
+medico.
+5 Vigila sul settore medico e lo coordina.
+6 Promuove la ginnastica e lo sport.
 
 § 42
 
-6. Umweltschutz.
-a) Allgemeines
+6. Protezione dell’ambiente
+a) In genere
 
-1 Kanton und Gemeinden sorgen durch ihre Rechtssetzung und bei der Wahrneh-
+1 Con le loro normative e nell’esercizio di tutte le loro competenze, il Cantone e i
 
-mung aller ihrer Zuständigkeiten für den grösstmöglichen Schutz des Menschen und
-seiner natürlichen Umwelt gegen schädliche und lästige Einwirkungen.
-2 Namentlich sind Luft und Wasser rein zu halten, die Schönheit und Eigenart der
+Comuni si adoperano per proteggere al meglio l’essere umano e il suo ambiente naturale dagli effetti nocivi o molesti.
+2 Vanno segnatamente preservate la salubrità dell’aria e delle acque, la bellezza e la
 
-Landschaft und die Fruchtbarkeit des Bodens zu bewahren und der Lärm einzudämmen.
-3 Kanton und Gemeinden erlassen die nötigen Bestimmungen zur Erhaltung und
+peculiarità dei paesaggi e la fertilità del suolo, nonché presi provvedimenti per lottare contro il rumore.
+3 Il Cantone e i Comuni emanano le disposizioni necessarie alla conservazione e alla
 
-zum Schutz von Tier- und Pflanzenwelt, eigenartigen Bodenformen, Gesteinen und
-Gewässern. Bei der Ausbeutung von Rohstoffen ist auf das Landschaftsbild besonders Rücksicht zu nehmen.
-4 Sie schaffen und unterhalten Schutzgebiete.
-5 Der Kanton Aargau schafft innert zwanzig Jahren nach Inkrafttreten dieser Verfas-
+protezione della fauna e della flora, nonché delle forme del suolo, delle rocce e dei
+corsi d’acqua caratteristici. Nello sfruttamento delle materie prime, va prestato particolare riguardo al quadro paesaggistico circostante.
+4 Il Cantone e i Comuni creano zone protette e provvedono alla loro manutenzione.
+5 Entro vent’anni dall’entrata in vigore della presente disposizione, il Cantone di
 
-sungsbestimmung zum Schutze des bedrohten Lebensraumes der Flussauen und zur
-Erhaltung der landschaftlich und biologisch einzigartigen, national bedeutsamen
-Reste der ehemaligen Auengebiete einen Auen-Schutzpark. Dieser setzt sich, ausgehend vom Wassertor der Schweiz, aus Teilflächen längs der Flüsse Aare und Reuss
-und ihrer Zuflüsse zusammen. Er weist eine Gesamtfläche von mindestens einem
-Prozent der Kantonsfläche auf.5
+Argovia crea una riserva alluvionale protetta al fine di salvaguardare lo spazio vitale
+minacciato delle zone alluvionali e di preservare quanto resta delle vecchie zone
+alluvionali d’importanza nazionale e d’interesse paesaggistico e biologico unico nel
+suo genere. Questa riserva comprende, a partire dalla confluenza dell’Aar, della
+Reuss e della Limmat («Wassertor der Schweiz»), aree che costeggiano l’Aar, la
+Reuss e i loro affluenti. Essa si estende su una superficie totale pari almeno all’uno
+per cento della superficie del Cantone.6
 § 43
 
-b) Heilquellen
+b) Sorgenti d’acque minerali
 
-Kanton und Gemeinden schützen die Heilquellen und Heilbäder sowie deren Ruheund Erholungslandschaft.
+Il Cantone e i Comuni proteggono le sorgenti d’acque minerali e le terme, nonché gli
+spazi di riposo e convalescenza circostanti.
 § 44
 
-c) Abfallbeseitigung
+c) Eliminazione dei rifiuti
 
-Die Gemeinden sorgen nach Massgabe des kantonalen Rechts für die umweltgerechte Ableitung des Abwassers und die Beseitigung der Abfälle. Der Kanton kann
-besondere Aufgaben der Abfallbeseitigung übernehmen. Die Wiederverwertung von
-Altstoffen ist zu fördern.
-§ 45
+I Comuni provvedono, conformemente al diritto cantonale e in modo rispettoso dell’ambiente, all’evacuazione delle acque luride e all’eliminazione dei rifiuti. Il Cantone può assumersi compiti speciali nell’ambito dell’eliminazione dei rifiuti.
+Dev’essere promosso il riciclaggio dei materiali usati.
+6
 
-7. Raumordnung und Bauwesen.
-a) Raumplanung
-
-Der Kanton, die Gemeinden und Gemeindeverbände stellen die geordnete Besiedlung des Landes und die zweckmässige Nutzung des Bodens sicher. Sie berücksichtigen bei allen ihren Tätigkeiten die Ziele und Erfordernisse der Raumplanung.
-5
-
-Angenommen in der Volksabstimmung vom 6. Juni 1993. Gewährleistungsbeschluss vom
-9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 5; 1993 IV 465).
+Accettato nella votazione popolare del 6 giu. 1993. Garanzia dell’AF del 9 giu. 1994
+(FF 1994 III 320 art. 1 ch. 5, 1993 IV 409).
 
 9
 
 131.227
+§ 45
+
+Costituzioni cantonali
+
+7. Assetto territoriale e costruzioni
+a) Pianificazione del territorio
+
+Il Cantone, i Comuni e i consorzi intercomunali assicurano un’occupazione razionale del territorio e un’utilizzazione appropriata del suolo. In tutte le loro attività, tengono conto degli obiettivi e delle esigenze della pianificazione del territorio.
 § 46
 
-Kantonsverfassungen
+b) Cose pubbliche
 
-b) Öffentliche Sachen
-
-Der Kanton stellt Vorschriften über die öffentlichen Sachen sowie über deren Gebrauch und Nutzung auf.
+Il Cantone emana prescrizioni sulle cose pubbliche, nonché sul loro impiego e sulla
+loro utilizzazione.
 § 47
 
-c) Bauwesen
+c) Costruzioni
 
-1 Kanton und Gemeinden erlassen Bauvorschriften sowie Bestimmungen über Lan-
+1 Il Cantone e i Comuni emanano prescrizioni edilizie, nonché disposizioni sull’urba-
 
-derschliessungen. Der Kanton regelt Landumlegungen und Grenzbereinigungen.
-2 Der Kanton ordnet das Vermessungs- und Katasterwesen.
-3 Er kann den sozialen Wohnungsbau, die Wohnbausanierung und die Streuung des
+nizzazione dei terreni. Il Cantone disciplina le ricomposizioni particellari e le correzioni di confini.
+2 Il Cantone disciplina le misurazioni e il sistema catastali.
+3 Esso può promuovere la costruzione di abitazioni a pigione moderata, il risanamen-
 
-Wohnungseigentums fördern.
+to di abitazioni e l’accesso alla proprietà dell’abitazione.
 § 48
 
-8. Ethnische Minderheiten
+8. Minoranze etniche
 
-Der Kanton kann in Zusammenarbeit mit den Gemeinden nichtsesshaften ethnischen
-Minderheiten geeignete Örtlichkeiten für einen befristeten Aufenthalt zur Verfügung
-stellen.
+Il Cantone, in collaborazione con i Comuni, può mettere a disposizione delle minoranze etniche non sedentarie luoghi appropriati per un soggiorno di durata limitata.
 § 49
 
-9. Verkehrswesen
+9. Trasporti
 
-1 Der Kanton und die Gemeinden ordnen das Verkehrs- und das Strassenwesen.
-2 Sie
+1 Il Cantone e i Comuni disciplinano i trasporti e il settore stradale.
+2 Essi si adoperano per organizzare i trasporti in modo quanto favorevole possibile
 
-sorgen für eine volkswirtschaftlich möglichst günstige und umweltgerechte
-Verkehrsordnung.
-
-3 Der Kanton fördert zusammen mit den Gemeinden den öffentlichen Verkehr.
+sotto il profilo dell’economia pubblica e rispettoso dell’ambiente.
+3 Il Cantone, d’intesa con i Comuni, promuove i trasporti pubblici.
 
 § 50
 
-10. Wirtschaftsordnung.
-a) Ziele kantonaler Wirtschaftspolitik
+10. Ordinamento economico
+a) Obiettivi della politica economica cantonale
 
-1 Der Kanton strebt in Zusammenarbeit mit den Sozialpartnern die Wahrung des so-
+1 Il Cantone, in collaborazione con le parti sociali, si adopera per salvaguardare la
+pace sociale e uno sviluppo equilibrato dell’economia.
+2 In tal ambito, l’economia dev’essere produttiva, mantenere un grado di occupazio-
 
-zialen Friedens und die ausgeglichene Entwicklung der Wirtschaft an.
-2 Dabei
-
-soll die Wirtschaft leistungsfähig sein, den höchstmöglichen Beschäftigungsgrad halten, regionale Ausgleiche herstellen, sich Vielgestaltig und umweltgerecht entfalten sowie eine breite Eigentumsstreuung ermöglichen.
-
-2bis Der Kanton trifft Massnahmen, um die Regelungsdichte und die administrative
-
-Belastung für die Wirtschaft so gering wie möglich zu halten. Er berücksichtigt
-dabei insbesondere die Anliegen der kleinen und mittelgrossen Unternehmen.6
-3 Der Kanton richtet seine eigenen wirtschaftlich bedeutsamen Tätigkeiten auf die
-
-Ziele der kantonalen Wirtschaftspolitik aus.
-§ 51
-
-b) Land- und Forstwirtschaft
-
-Der Kanton ordnet durch Gesetz:
-6
+ne quanto alto possibile, provvedere a compensazioni regionali, svilupparsi nella diversità e nel rispetto dell’ambiente e consentire un’ampia diffusione della proprietà.
 
 10
 
-Angenommen in der Volksabstimmung vom 1. Juni 2008. Gewährleistungsbeschluss vom
-28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 3 1191).
-
 131.227
 
-Aargau
+Argovia
 
+2bis Il Cantone prende provvedimenti per limitare quanto possibile la densità norma-
+
+tiva e l’onere amministrativo per l’economia. Ciò facendo, tiene conto degli interessi
+delle piccole e medie imprese. 7
+3 Il Cantone impronta agli obiettivi della politica economica cantonale le sue proprie
+attività economicamente rilevanti.
+
+§ 51
+
+b) Agricoltura e silvicoltura
+
+Il Cantone disciplina mediante legge:
 a.
 
-die Förderung einer leistungsfähigen, eigenständigen und umweltgerecht
-produzierenden Landwirtschaft;
+la promozione di un’agricoltura produttiva, indipendente e rispettosa dell’ambiente;
 
 b.
 
-die Förderung einer möglichst breiten Eigentumsstreuung zugunsten von
-Selbstbewirtschaftern;
+l’incentivazione di un accesso quanto ampio possibile alla proprietà per i
+coltivatori diretti;
 
 c.
 
-die Erhaltung und Förderung der Familienbetriebe sowohl als Vollerwerbssowie als Kleinbetriebe;
+il mantenimento e la promozione delle aziende familiari sia come imprese
+autosufficienti sia come piccole imprese;
 
 d.
 
-die Sicherstellung einer funktionsgerechten Bewirtschaftung aller Wälder;
+l’attuazione di una gestione forestale funzionale;
 
 e.
 
-die Förderung der Zusammenarbeit auf genossenschaftlicher Grundlage.
+l’incentivazione della collaborazione su base cooperativa.
 
 § 52
 
-c) Wirtschaftspolizeiliche Vorschriften
+c) Prescrizioni di polizia economica
 
-Der Kanton erlässt im Rahmen der bundesrechtlichen Vorbehalte und Ermächtigungen die Vorschriften, die eine geordnete Ausübung der wirtschaftlichen Tätigkeiten
-sicherstellen.
+Nei limiti delle riserve e delle autorizzazioni previste dal diritto federale, il Cantone
+emana prescrizioni che assicurino un esercizio razionale delle attività economiche.
 § 53
 
-d) Wasserversorgung
+d) Approvvigionamento idrico
 
-Der Kanton fördert und koordiniert die Vorkehren der Gemeinden zur Sicherstellung
-der Wasserversorgung.
+Il Cantone promuove e coordina i provvedimenti dei Comuni per assicurare l’approvvigionamento idrico.
 § 54
 
-e) Energieversorgung
+e) Approvvigionamento energetico
 
-1 Der Kanton fördert die umweltgerechte und wirtschaftliche Energieversorgung so-
+1 Il Cantone promuove un approvvigionamento energetico rispettoso dell’ambiente
 
-wie die sparsame Energieverwendung. Er kann Versorgungsbetriebe errichten und
-unterhalten oder sich an Werken beteiligen.
-2 Der Grosse Rat kann Rechtsform, Aufgaben und Organisation der Versorgungsbetriebe regeln, soweit das Gesetz keine Bestimmungen enthält. Er beschliesst über
-Beteiligungen des Kantons.7
-
-§ 55
-
-f) Regalrechte
-
-1 Dem Kanton stehen zur ausschliesslichen wirtschaftlichen Betätigung zu:
+ed economico, nonché un uso parsimonioso dell’energia. Può costituire e mantenere
+imprese di approvvigionamento o partecipare a centrali energetiche.
+2 Il Gran Consiglio può determinare la forma giuridica, i compiti e l’organizzazione
+delle imprese di approvvigionamento, per quanto la legge non contenga disposizioni
+in materia. Decide circa le partecipazioni del Cantone.8
 
 7
+8
 
-a.
-
-die Jagd;
-
-b.
-
-die Fischerei;
-
-c.
-
-die Gewinnung von Bodenschätzen;
-
-d.
-
-der Salzverkauf;
-
-e.
-
-die Fassung und Nutzung Von öffentlichen Gewässern, Heilquellen und
-Thermalwasser;
-
-f.
-
-die Gebäudefeuerversicherung.
-
-Angenommen in der Volksabstimmung vom 27. Sept. 1998. Gewährleistungsbeschluss
-vom 10. Juni 1999 (BBl 1999 5181 Art. 1 Ziff. 8 2514).
+Accettato nella votazione popolare del 1° giu. 2008. Garanzia dell’AF del 28 mag. 2009
+(FF 2009 4167 art. 1 n. 3 931).
+Accettato nella votazione popolare del 27 set. 1998. Garanzia dell’AF del 10 giu. 1999
+(FF 1999 4488 art. 1 n. 8 2157).
 
 11
 
 131.227
+§ 55
 
-Kantonsverfassungen
+Costituzioni cantonali
 
-2 Der Kanton kann diese Befugnisse selber ausüben oder durch Gesetz oder Konzes-
+f) Diritti di regalìa
 
-sion auf Dritte übertragen. Bestehende Privatrechte an Regalgütern bleiben vorbehalten.
-§ 55bis 8
+1 Il Cantone ha il diritto esclusivo di esercitare a fini economici le seguenti attività:
 
-fbis) Lotterien
+a.
 
-Der Kanton regelt durch Gesetz die Ausgabe und die Durchführung von Lotterien zu
-gemeinnützigen und wohltätigen Zwecken. Er kann nichtstaatliche Lotterien zu
-gemeinnützigen oder wohltätigen Zwecken zulassen.
+caccia;
+
+b.
+
+pesca;
+
+c.
+
+estrazione delle ricchezze naturali del sottosuolo;
+
+d.
+
+vendita del sale;
+
+e.
+
+captazione e utilizzazione di acque, sorgenti di acque minerali e acque termali pubbliche;
+
+f.
+
+assicurazione contro gli incendi degli edifici.
+
+2 Il Cantone può esercitare esso stesso queste attribuzioni o delegarle a terzi median-
+
+te una legge o una concessione. Rimangono salvi i diritti privati esistenti su beni
+soggetti a regalìa.
+§ 55bis 9
+
+fbis) Lotterie
+
+Il Cantone legifera sull’organizzazione e l’esercizio delle lotterie a fini di utilità
+pubblica e di beneficenza. Può autorizzare lotterie non statali quando servano a fini
+di utilità pubblica o di beneficenza.
 § 56
 
-g) Obligatorische Versicherungen
+g) Assicurazioni obbligatorie
 
-Der Kanton kann durch Gesetz Versicherungen obligatorisch erklären sowie Versicherungseinrichtungen schaffen oder unterstützen.
+Il Cantone può, mediante legge, dichiarare obbligatorie certe assicurazioni, nonché
+creare o sostenere istituti assicurativi.
 § 57
 
-h) Kantonalbank
+h) Banca cantonale
 
-Der Kanton unterhält zur Förderung der wirtschaftlichen und sozialen Entwicklung
-eine Kantonalbank.
+Il Cantone gestisce una banca cantonale al fine di promuovere lo sviluppo economico e sociale.
 § 58
 
-i) Beteiligungen
+i) Partecipazioni
 
-Der Kanton kann sich auf Grund von Gesetzen zur Erfüllung seiner Aufgaben an
-gemischtwirtschaftlichen und privaten Unternehmungen beteiligen.
+Per adempiere i suoi compiti, il Cantone può, se la legge lo prevede, partecipare a
+imprese a economia mista o private.
 
-Vierter Abschnitt: Politische Rechte und Pflichten des Volkes
-§ 59
-
-Stimmrecht
-
-1 Stimmberechtigt sind alle Schweizer Bürgerinnen und Bürger, die das 18. Alters-
-
-jahr zurückgelegt haben, im Kanton Aargau wohnen und nicht wegen Geisteskrankheit oder Geistesschwäche entmündigt sind.9
-2 Das Stimmrecht berechtigt und Verpflichtet, an Wahlen und Abstimmungen sowie
-
-an Gemeindeversammlungen teilzunehmen.
-§ 60
-
-Ausübung des Stimmrechts
-
-1 Das Stimmrecht wird in der Gemeinde ausgeübt, wo der Stimmberechtigte wohnt
-
-und angemeldet ist. Ausnahmen bestimmt das Gesetz.
-2 Für Schweizer Bürger gibt es keine Warte- und Anpassungsfristen.
-
-8
 9
 
 12
 
-Angenommen in der Volksabstimmung vom 24. Sept. 2000. Gewährleistungsbeschluss
-vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 6 4879).
-Angenommen in der Volksabstimmung vom 2. Juni 1991. Gewährleistungsbeschluss vom
-3. Okt. 1991 (BBl 1991 IV 200 Art. 1 Ziff. 4 II 1097).
+Accettato nella votazione popolare del 24 set. 2000. Garanzia dell’AF dell’11 dic. 2001
+(FF 2001 5802 art. 1 n. 6 4365).
 
 131.227
 
-Aargau
+Argovia
+
+Capitolo 4: Diritti e doveri politici del Popolo
+§ 59
+
+Diritto di voto
+
+1 Hanno diritto di voto i cittadini svizzeri d’ambo i sessi che hanno compiuto i 18
+
+anni, risiedono nel Cantone di Argovia e non sono interdetti per infermità o debolezza mentali.10
+2 Il diritto di voto autorizza e obbliga a partecipare alle elezioni e votazioni, nonché
+alle assemblee comunali.
+
+§ 60
+
+Esercizio del diritto di voto
+
+1 Il diritto di voto si esercita nel Comune dove l’avente diritto risiede ed è formal-
+
+mente annunciato. Le eccezioni sono stabilite dalla legge.
+2 Per i cittadini svizzeri non vi sono termini di attesa o di adeguamento.
 
 § 61
 
-Volkswahlen
+Elezioni popolari
 
-1 Die Stimmberechtigten wählen:
+1 Gli aventi diritto di voto eleggono:
 
 a.
 
-den Grossen Rat;
+il Gran Consiglio;
 
 b.
 
-den Verfassungsrat;
+la Costituente;
 
 c.
 
-den Regierungsrat;
+il Consiglio di Stato;
 
 d.
 
-die Ständeräte;
+i deputati al Consiglio degli Stati;
 
 e.
 
-die Bezirksgerichtspräsidenten und die Bezirksrichter;
+i presidenti dei tribunali distrettuali e i giudici distrettuali;
 
 f.
 
-die Friedensrichter und ihre Statthalter;
+i giudici di pace e i loro supplenti;
 
 g.
 
-die Bezirksamtmänner und ihre Stellvertreter;
+...11
 
 h.
 
-Gemeindebehörden gemäss den Bestimmungen dieser Verfassung und des
-Gesetzes;
+le autorità comunali conformemente alle disposizioni della presente Costituzione e della legge;
 
 i.
 
-weitere durch das Gesetz bezeichnete Behörden und Beamte.
+le altre autorità e gli altri funzionari designati dalla legge.
 
-2 Der
+2 Il Gran Consiglio, la Costituente e i Consigli comunali sono designati secondo lo
 
-Grosse Rat, der Verfassungsrat und die Einwohnerräte werden nach dem
-gleichen Verhältniswahlverfahren gewählt. Für die Wahl des Grossen Rates und des
-Verfassungsrates kann durch Gesetz ein Quorum festgelegt werden.10
+stesso sistema proporzionale. Per l’elezione del Gran Consiglio e della Costituente la
+legge può stabilire un quorum.12
+3 Tutte le altre autorità sono elette secondo il sistema maggioritario.13
 
-3 Alle andern Behörden werden im Mehrheitswahlverfahren bestellt.11
-
-§ 62
-
-Obligatorische Volksabstimmungen
-
-1 Der Volksabstimmung unterliegen im jedem Fall:
-
-a.
-
-Verfassungsänderungen;
-
-b.12
-
-Gesetze, wenn sie nicht von der absoluten Mehrheit aller Mitglieder des
-Grossen Rates angenommen worden sind; ist dieses Quorum erreicht, kann
-ein Viertel aller Mitglieder des Grossen Rates das Gesetz gleichwohl der
-Volksabstimmung unterstellen;
-
-c.
-
-Grossratsbeschlüsse und Volksinitiativbegehren über die Einleitung der Totalrevision der Verfassung;
-
-d.
-
-Volksinitiativbegehren auf Erlass, Änderung und Aufhebung von Verfassungsbestimmungen oder Gesetzen, sofern der Grosse Rat ihnen keine Folge
-geben will oder ihnen Gegenvorschläge gegenüberstellt;
-
-e.13 Grossratsbeschlüsse gemäss § 63 Abs. 1 Bst. b–d und f dieser Verfassung,
-wenn sie nicht von der absoluten Mehrheit aller Mitglieder des Grossen Rates angenommen worden sind; ist dieses Quorum erreicht, kann ein Viertel
 10
 11
 12
 13
 
-Angenommen in der Volksabstimmung vom 24. Febr. 2008. Gewährleistungsbeschluss
-vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 4, 2008 6053).
-Angenommen in der Volksabstimmung vom 24. Febr. 2008. Gewährleistungsbeschluss
-vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 4, 2008 6053).
-Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
-12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 6, 2002 6686).
-Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
-12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 6, 2002 6686).
+Accettato nella votazione popolare del 2 giu. 1991. Garanzia dell’AF del 3 ott. 1991
+(FF 1991 IV 187 art. 1 n. 4 III 878).
+Abrogata nella votazione popolare del 13 giu. 2010. Garanzia dell’AF del 29 set. 2011
+(FF 2011 6777 art. 1 n. 7 4015).
+Accettato nella votazione popolare del 24 feb. 2008. Garanzia dell’AF del 18 dic. 2008
+(FF 2009 455 art. 1 n. 4, 2008 5277).
+Accettato nella votazione popolare del 24 feb. 2008. Garanzia dell’AF del 18 dic. 2008
+(FF 2009 455 art. 1 n. 4, 2008 5277).
 
 13
 
 131.227
+§ 62
 
-Kantonsverfassungen
+Costituzioni cantonali
 
-aller Mitglieder des Grossen Rates den Grossratsbeschluss gleichwohl der
-Volksabstimmung unterstellen.
-2 Beschlüsse der Gemeindeversammlung oder des Einwohnerrates unterliegen nach
+Votazioni popolari obbligatorie
 
-Massgabe von Gesetz und Gemeindeordnung der obligatorischen Volksabstimmung.
-§ 63
+1 Sono sottoposti in ogni caso al voto del Popolo:
 
-Fakultative Volksabstimmungen
-
-1 Auf Begehren von 3000 Stimmberechtigten werden der Volksabstimmung unter-
-
-breitet:
 a.
 
-Gesetze;
+le modifiche della presente Costituzione;
 
-b.
-
-die vom Gesetz bezeichneten grundlegenden Pläne der staatlichen Tätigkeit,
-wenn sie verbindlich sind;
-
+b.14 le leggi che non siano state accettate dalla maggioranza assoluta di tutti i
+membri del Gran Consiglio; se questo quorum è raggiunto, un quarto di tutti
+i membri del Gran Consiglio può nondimeno sottoporre la legge al voto del
+Popolo;
 c.
 
-die vom Grossen Rat genehmigten internationalen und interkantonalen Verträge;
+le risoluzioni del Gran Consiglio e le iniziative popolari che chiedono una
+revisione totale della Costituzione;
 
 d.
 
-Beschlüsse des Grossen Rates über neue einmalige Ausgaben von mehr als
-5 Millionen Franken oder über neue jährlich wiederkehrende Ausgaben von
-mehr als 500 000 Franken;
+le iniziative popolari che chiedono l’emanazione, la modifica o l’abrogazione di disposizioni costituzionali o di leggi, qualora il Gran Consiglio decida
+di non dare loro seguito o opponga loro un controprogetto;
 
-e.
+e.15 le decisioni del Gran Consiglio secondo il § 63 capoverso 1, lettere b–d e f,
+quando non siano state accettate dalla maggioranza assoluta di tutti i membri
+del Gran Consiglio; se questo quorum è raggiunto, un quarto di tutti i membri del Gran Consiglio può nondimeno sottoporre la decisione al voto del
+Popolo.
+2 Le decisioni dell’Assemblea comunale o del Consiglio comunale sono sottoposte
 
-Beschlüsse des Grossen Rates über die Aufnahme fremder Gelder, die zu
-einer Höherverschuldung des Kantons führen;
+obbligatoriamente al voto del Popolo per quanto previsto dalla legge e dal regolamento comunale.
+§ 63
 
-f.
+Votazioni popolari facoltative
 
-weitere durch Gesetz bezeichnete Beschlüsse des Grossen Rates.14
+1 Su domanda di 3000 aventi diritto di voto sono sottoposti al voto del Popolo:
 
-2 Die Volksabstimmung über neue Ausgaben betreffend Bauten und Baubeiträge
-
-darf nur ausgeschlossen und die endgültige Zuständigkeit der Behörden angeordnet
-werden, sofern durch Gesetz oder durch einen Beschluss des Grossen Rates, welcher
-der Volksabstimmung untersteht,
 a.
 
-die Kosten bestimmt sind oder
+le leggi;
 
 b.
 
-bei kantonalen Bauten Objekt und Standort festgelegt sind oder
+se vincolanti, i piani di base dell’attività statale designati dalla legge;
 
 c.
 
-bei Baubeiträgen die Objekte bezeichnet sind.15
+i trattati internazionali e intercantonali approvati dal Gran Consiglio;
 
-3 Der
+d.
 
-Grosse Rat darf ermächtigt werden, für einen besonderen Zweck fremde
-Gelder aufzunehmen, sofern deren Höhe durch Gesetz oder durch einen Beschluss
-des Grossen Rates, welcher der Volksabstimmung untersteht, festgelegt ist.16
+le decisioni del Gran Consiglio vertenti su nuove spese uniche di oltre 5 milioni di franchi o su nuove spese annue ricorrenti di oltre 500 000 franchi;
 
-4 Beschlüsse der Gemeindeversammlung oder des Einwohnerrates unterliegen nach
+e.
 
-Massgabe von Gesetz und Gemeindeordnung der fakultativen Volksabstimmung.
+le decisioni del Gran Consiglio di far ricorso a capitali di terzi, se comportano un indebitamento supplementare del Cantone;
 
+f.
+
+altre decisioni del Gran Consiglio designate dalla legge.16
+
+2 La votazione popolare su nuove spese concernenti costruzioni o sussidi di costru-
+
+zione può essere esclusa e la competenza definitiva lasciata alle autorità soltanto se,
+in base a una legge o a una decisione del Gran Consiglio sottostante a votazione
+popolare:
 14
 15
 16
 
 14
 
-Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
-12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 6, 2002 6686).
-Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
-12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 6, 2002 6686).
-Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
-12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 6, 2002 6686).
+Accettata nella votazione popolare del 2 giu. 2002. Garanzia dell’AF del 12 mar. 2003
+(FF 2003 2514 art. 1 n. 6, 2002 5948).
+Accettatanella votazione popolare del 2 giu. 2002. Garanzia dell’AF del 12 mar. 2003
+(FF 2003 2514 art. 1 n. 6, 2002 5948).
+Accettato nella votazione popolare del 2 giu. 2002. Garanzia dell’AF del 12 mar. 2003
+(FF 2003 2514 art. 1 n. 6, 2002 5948).
 
 131.227
 
-Aargau
+Argovia
+
+a.
+
+i costi sono determinati; o
+
+b.
+
+per le costruzioni cantonali, l’opera e l’ubicazione sono fissati; o
+
+c.
+
+per i sussidi di costruzione, le opere sono designate.17
+
+3 Per uno scopo speciale, il Gran Consiglio ha facoltà di far capo a capitali di terzi, a
+
+condizione che il relativo importo sia fissato in una legge o in una decisione del
+Gran Consiglio sottostante a votazione popolare.18
+4 Le decisioni dell’Assemblea comunale o del Consiglio comunale sottostanno a
+votazione popolare facoltativa per quanto previsto dalla legge e dal regolamento comunale.
 
 § 64
 
-Einreichung von Volksinitiativbegehren
+Deposito di iniziative popolari
 
-1 3000
+1 3000 aventi diritto di voto possono chiedere la revisione totale della presente Costi-
 
-Stimmberechtigte können das Begehren auf Totalrevision der Verfassung
-oder auf Erlass, Änderung und Aufhebung einzelner Verfassungsbestimmungen oder
-eines Gesetzes stellen.
+tuzione o l’emanazione, la modifica o l’abrogazione di singole disposizioni costituzionali o di una legge.
+2 Le iniziative popolari possono essere presentate in forma di proposta generica o, se
 
-2 Volksinitiativbegehren werden als allgemeine Anregung oder, sofern sie nicht die
-
-Totalrevision der Verfassung verlangen, als ausgearbeitete Vorlagen eingereicht.
-Volksinitiativbegehren auf Teilrevision der Verfassung müssen sich auf einen einheitlichen Regelungsbereich beschränken.
+non chiedono la revisione totale della Costituzione, in forma di progetto elaborato.
+Se chiedono una revisione parziale della Costituzione devono rispettare l’unità della
+materia.
 § 65
 
-Behandlung von Volksinitiativbegehren
+Trattazione delle iniziative popolari
 
-1 Der Grosse Rat prüft vorweg, ob ein Volksinitiativbegehren den Formvorschriften
+1 Il Gran Consiglio esamina anzitutto se l’iniziativa soddisfi alle prescrizioni relative
 
-nachkommt, dem Bundesrecht nicht widerspricht und, sofern es sich auf Gesetzesrecht bezieht, dem kantonalen Verfassungsrecht gemäss ist. Genügt es einem Erfordernis nicht, wird es als ungültig erklärt.
-2 Handelt es sich um ein gültiges Volksinitiativbegehren in der Form der allgemei-
+alla forma, non sia contraria al diritto federale e, sempre che si riferisca a una normativa con rango di legge, sia conforme al diritto costituzionale cantonale. Se non
+soddisfa a una di queste esigenze, è dichiarata nulla.
+2 Se si tratta di un’iniziativa generica valida, il Gran Consiglio elabora un progetto
 
-nen Anregung, so hat der Grosse Rat eine entsprechende Vorlage auszuarbeiten.
-Will der Grosse Rat dem Volksinitiativbegehren keine Folge geben, so entscheidet
-das Volk, ob er dem Begehren nachzukommen habe.
-3 Der Grosse Rat kann einem Volksinitiativbegehren einen Gegenvorschlag gegen-
+che la concretizza. Se il Gran Consiglio non intende dare seguito all’iniziativa, il
+Popolo decide se esso debba nondimeno conformarvisi.
+3 Il Gran Consiglio può opporre all’iniziativa un controprogetto. In tal caso, il Popolo
 
-überstellen. In diesem Falle hat das Volk gleichzeitig in einer Hauptabstimmung
-über die Volksinitiative und in einer Eventualabstimmung über den Gegenvorschlag
-zu entscheiden.
+si pronuncia simultaneamente sui due testi, in una votazione principale sull’iniziativa e in una votazione eventuale sul controprogetto.
 § 66
 
-Anhörungen
+Consultazioni
 
-1 Bei der Vorbereitung von Vorlagen können der Grosse Rat oder der Regierungsrat
+1 Nella preparazione dei progetti, il Gran Consiglio o il Consiglio di Stato può con-
 
-die politischen Kantonalparteien und interessierte Organisationen anhören.
-2 Unterliegen Vorlagen der obligatorischen oder fakultativen Volksabstimmung, darf
+sultare i partiti cantonali e le organizzazioni interessate.
+2 Siffatta consultazione è obbligatoria per i progetti sottostanti a votazione popolare
+obbligatoria o facoltativa. Ognuno può presentare proposte.
 
-auf eine Anhörung nicht verzichtet werden. Jedermann kann Vorschläge unterbreiten.
-§ 67
+17
+18
 
-Politische Parteien
-
-1 Politische Parteien wirken bei der Meinungs- und Willensbildung der Stimmbe-
-
-rechtigten mit.
-2 Kantonalparteien, deren Ziele und innere Ordnung demokratischen Grundsätzen
-
-entsprechen, können durch Gesetz Beiträge zugesprochen werden.
+Accettato nella votazione popolare del 2 giu. 2002. Garanzia dell’AF del 12 mar. 2003
+(FF 2003 2514 art. 1 n. 6, 2002 5948).
+Accettato nella votazione popolare del 2 giu. 2002. Garanzia dell’AF del 12 mar. 2003
+(FF 2003 2514 art. 1 n. 6, 2002 5948).
 
 15
 
 131.227
+§ 67
 
-Kantonsverfassungen
+Costituzioni cantonali
 
-Fünfter Abschnitt: Die Behörden und ihre Funktionen
-A. Allgemeines
+Partiti
+
+1 I partiti collaborano alla formazione dell’opinione e della volontà degli aventi di-
+
+ritto di voto.
+2 Ai partiti i cui scopi e la cui organizzazione interna poggiano su principi democra-
+
+tici possono essere assegnati sussidi in virtù di una legge.
+
+Capitolo 5: Autorità e loro funzioni
+A. In genere
 § 68
 
-Die Grundsätze der staatlichen Wirksamkeit und der
-Gewaltenteilung
+Principi inerenti all’efficienza dello Stato e alla divisione dei poteri
 
-1 Die Behörden stellen die rechtmässige und wirksame Tätigkeit des Staates sicher.
+1 Le autorità assicurano la conformità al diritto e l’efficienza delle attività dello Sta-
 
-Sie wahren das öffentliche Interesse.
-2 Die Organisation der Behörden richtet sich am Grundsatz der Gewaltenteilung aus.
+to. Esse tutelano l’interesse pubblico.
+2 Le autorità sono organizzate secondo il principio della divisione dei poteri.
 
 § 69
 
-Wählbarkeit, Unvereinbarkeit und Ausstand
+Eleggibilità, incompatibilità e astensione
 
-1 In den Grossen Rat, in den Regierungsrat, in die Gerichte und in die durch diese
+1 Sono eleggibili al Gran Consiglio, al Consiglio di Stato, nei tribunali e alle cariche
 
-Verfassung festgesetzten Ämter sind die Stimmberechtigten des Kantons wählbar.
-2 Für Ämter, die besondere Kenntnisse erfordern, können zusätzliche Wählbarkeits-
+istituite dalla presente Costituzione gli aventi diritto di voto nel Cantone.
+2 Per le cariche che richiedono conoscenze speciali, possono essere previste condi-
 
-voraussetzungen aufgestellt werden.
-3 Niemand kann gleichzeitig Mitglied des Grossen Rates und des Regierungsrates
+zioni di eleggibilità supplementari.
+3 Nessuno può essere simultaneamente membro del Gran Consiglio e del Consiglio
 
-oder Mitglied einer dieser Behörden und des Obergerichtes sein. Weitere Unvereinbarkeiten werden durch Gesetz festgelegt.
-4 Wer in einem öffentlich-rechtlichen Dienstverhältnis des kantonalen Rechtes steht,
-kann dem Grossen Rat nicht angehören. Ausnahmen, die mit dem Grundsatz der
-Gewaltenteilung vereinbar sind, bestimmt das Gesetz.
-5 Mitglieder von Behörden und Beamte haben sich bei Geschäften, die sie unmittel-
+di Stato, né membro di una di queste autorità e del Tribunale cantonale. Ulteriori
+incompatibilità sono stabilite dalla legge.
+4 Chi si trova in un rapporto di servizio di diritto pubblico sottostante al diritto can-
 
-bar betreffen, in den Ausstand zu begeben.
+tonale non può far parte del Gran Consiglio. Le eccezioni compatibili con il principio della divisione dei poteri sono determinate dalla legge.
+5 I membri delle autorità e i funzionari devono astenersi negli affari che li concerno-
+
+no direttamente.
 § 70
 
-Amtsdauer und Anstellungsverhältnisse17
+Periodo amministrativo e rapporti d’impiego19
 
-1 Die Amtsdauer der Behörden beträgt vier Jahre.
+1 La durata delle funzioni delle autorità è di quattro anni.
+2 Tenuto conto del § 61 della presente Costituzione, la legge determina i collaborato-
 
-2 Das Gesetz legt unter Beachtung von § 61 fest, welche Mitarbeiterinnen und Mit-
-
-arbeiter auf Amtsdauer gewählt und welche vertraglich angestellt werden.18
+ri eletti per un periodo amministrativo e quelli assunti su base contrattuale.20
 § 71
 
-Amtssitz
+Sede ufficiale
 
-Der Sitz des Grossen Rates, des Regierungsrates und des Obergerichtes ist Aarau.
-§ 72
-
-Öffentlichkeit
-
-1 Jede Person ist befugt, Einsicht in amtliche Akten zu nehmen.19
-
-17
-18
+La sede del Gran Consiglio, del Consiglio di Stato e del Tribunale cantonale è Aarau.
 19
+20
 
 16
 
-Angenommen in der Volksabstimmung vom 24. Sept. 2000. Gewährleistungsbeschluss
-vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 6 4879).
-Angenommen in der Volksabstimmung vom 24. Sept. 2000. Gewährleistungsbeschluss
-vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 6 4879).
-Angenommen in der Volksabstimmung vom 11. März 2007. Gewährleistungsbeschluss
-vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 9, 2007 7663).
+Accettato nella votazione popolare del 24 set. 2000. Garanzia dell’AF dell’11 dic. 2001
+(FF 2001 5802 art. 1 n. 6 4365).
+Accettato nella votazione popolare del 24 set. 2000. Garanzia dell’AF dell’11 dic. 2001
+(FF 2001 5802 art. 1 n. 6 4365).
 
 131.227
 
-Aargau
+Argovia
 
-2 Die Verhandlungen des Grossen Rates und der Gerichte sind öffentlich.20
-3 Das Gesetz bezeichnet die durch die öffentlichen und privaten Interessen gebote-
+§ 71a 21
+La lingua nazionale è il tedesco. Le autorità e gli uffici possono comunicare anche in
+altre lingue nazionali o in inglese, se non ne derivano svantaggi per altri partecipanti
+ai procedimenti.
+§ 72
 
-nen Ausnahmen.
+Pubblicità
+
+1 Ognuno ha diritto di consultare gli incartamenti ufficiali.22
+2 Le deliberazioni del Gran Consiglio e dei tribunali sono pubbliche.23
+3 La legge determina le eccezioni che si impongono a tutela di interessi pubblici e
+
+privati.
 § 73
 
-Informationswesen
+Informazione
 
-1 Die Öffentlichkeit wird laufend über die Tätigkeit der Behörden informiert.
-2 Der Regierungsrat stellt die ausgewogene Information der Stimmberechtigten im
+1 Il pubblico è informato permanentemente sull’attività delle autorità.
+2 Il Consiglio di Stato assicura un’informazione equilibrata degli aventi diritto di
 
-Hinblick auf kantonale Volksabstimmungen sicher.
+voto in vista delle votazioni popolari cantonali.
 § 74
 
-Verpflichtung auf Verfassung und Gesetz
+Impegno verso la Costituzione e la legge
 
-Die Mitglieder von Behörden und die Beamten werden vor Amtsantritt auf Verfassung und Gesetz verpflichtet.
+Prima di entrare in funzione, i membri delle autorità e i funzionari s’impegnano verso la Costituzione e la legge.
 § 75
 
-Verantwortlichkeiten
+Responsabilità
 
-1 Der Kanton und die Gemeinden haften für den Schaden, den ihre Behörden, Beam-
+1 Il Cantone e i Comuni rispondono dei danni causati illecitamente a terzi dalle loro
 
-ten und übrigen Mitarbeitenden in Ausübung der amtlichen Tätigkeit Dritten widerrechtlich verursachen. Sie haften auch für rechtmässig verursachte Schäden, wenn
-Einzelne davon schwer betroffen sind und ihnen nicht zugemutet werden kann, den
-Schaden selbst zu tragen. Das Gesetz kann Ausnahmen vorsehen und regelt die
-Geltendmachung des Haftungsanspruchs.21
-2 Organisationen
+autorità o dai loro funzionari o altri collaboratori nell’esercizio della loro attività
+ufficiale. Rispondono parimenti dei danni causati lecitamente se singoli ne risultano
+gravemente lesi e non si può ragionevolmente pretendere ch’essi abbiano a sopportare il danno da sé. La legge può prevedere eccezioni e disciplina l’esercizio della
+pretesa di risarcimento.24
+2 Le organizzazioni o persone incaricate di compiti pubblici rispondono con il proprio patrimonio del danno da esse causato illecitamente; se questo patrimonio non
+basta alla copertura del danno, l’ente pubblico che ha affidato loro il mandato risponde per lo scoperto. La legge può prevedere eccezioni e disciplina l’esercizio
+della pretesa di risarcimento.25
 
-und Personen, die übertragene öffentliche Aufgaben erfüllen,
-haften für den von ihnen widerrechtlich verursachten Schaden mit ihrem Vermögen;
-reicht dieses zur Deckung des Schadens nicht aus, haftet das auftraggebende Gemeinwesen für den Ausfall. Das Gesetz kann Ausnahmen vorsehen und regelt die
-Geltendmachung des Haftungsanspruchs.22
-
-3 Das Gesetz regelt den Rückgriff von Kanton und Gemeinden auf die Person, die
-
-den Schaden gemäss Absatz 1 und 2 verursacht hat.23
-4 Für Äusserungen im Grossen Rat und in seinen Kommissionen sind die Mitglieder
-
-des Grossen Rates rechtlich nicht verantwortlich. Der Grosse Rat ist jedoch befugt,
-hinsichtlich einer Äusserung die Straffreiheit aufzuheben, wenn diese offensichtlich
-missbraucht wird.
-
-20
 21
 22
 23
+24
+25
 
-Angenommen in der Volksabstimmung vom 11. März 2007. Gewährleistungsbeschluss
-vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 9, 2007 7663).
-Angenommen in der Volksabstimmung vom 27. Sept. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 1, 2010 4901).
-Angenommen in der Volksabstimmung vom 27. Sept. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 1, 2010 4901).
-Angenommen in der Volksabstimmung vom 27. Sept. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 1, 2010 4901).
+Accettato nella votazione popolare del 13 giu. 2010. Garanzia dell’AF del 29 set. 2011
+(FF 2011 6777 art. 1 n. 7 4015).
+Accettato nella votazione popolare dell’11 mar. 2007. Garanzia dell’AF del 6 mar. 2008
+(FF 2008 2171 art. 1 n. 9, 2007 7107).
+Accettato nella votazione popolare dell’11 mar. 2007. Garanzia dell’AF del 6 mar. 2008
+(FF 2008 2171 art. 1 n. 9, 2007 7107).
+Accettato nella votazione popolare del 27 set. 2009. Garanzia dell’AF dell’8 dic. 2010
+(FF 2011 253 art. 1 n. 1, 2010 4295).
+Accettato nella votazione popolare del 27 set. 2009. Garanzia dell’AF dell’8 dic. 2010
+(FF 2011 253 art. 1 n. 1, 2010 4295).
 
 17
 
 131.227
 
-Kantonsverfassungen
+Costituzioni cantonali
 
-B. Der Grosse Rat
+3 La legge disciplina il regresso del Cantone e dei Comuni nei confronti di chi ha
+causato il danno ai sensi dei capoversi 1 e 2.26
+4 I membri del Gran Consiglio non possono essere tenuti a rispondere in giudizio di
+quanto da essi dichiarato in Gran Consiglio e nelle sue commissioni. Il Gran Consiglio può tuttavia levare tale immunità nei casi di abuso manifesto.
+
+B. Gran Consiglio
 § 76
 
-1. Stellung und Zusammensetzung
+1. Statuto e composizione
 
-1 Der Grosse Rat ist die gesetzgebende und die oberste aufsichtsführende Behörde
+1 Il Gran Consiglio è l’autorità legislativa e la suprema autorità di vigilanza del Can-
 
-des Kantons.
-2 Er besteht aus hundertvierzig Mitgliedern.24
+tone.
+2 Esso si compone di 140 membri.27
 
 § 77
 
-2. Wahl
+2. Elezione
 
-1 Das Volk bestellt den Grossen Rat nach dem Verhältniswahlverfahren.
-2 Wahlkreise sind die Bezirke. Die Zuteilung der Sitze an die politischen Gruppie-
+1 Il Gran Consiglio è eletto dal Popolo secondo il sistema proporzionale.
+2 I circondari elettorali sono i distretti. I seggi sono assegnati ai gruppi politici in
 
-rungen erfolgt entsprechend deren Wählerstärke im Kanton.25
-3 Die Mandate werden nach Massgabe der Wohnbevölkerung auf die Wahlkreise
+funzione della rispettiva forza elettorale nel Cantone.28
+3 I mandati sono ripartiti tra i circondari elettorali proporzionalmente alla popola-
 
-verteilt.26
+zione residente.29
 § 78
 
-3. Die Zuständigkeiten des Grossen Rates.
-a) Rechtssetzung
+3. Competenze del Gran Consiglio
+a) Attività normativa
 
-1 Der Grosse Rat erlässt in der Form des Gesetzes alle wichtigen Bestimmungen,
+1 Il Gran Consiglio emana sotto forma di legge tutte le norme importanti, segnata-
 
-insbesondere diejenigen, welche die Rechte und Pflichten der Bürger oder Grundzüge der Organisation des Kantons und der Gemeinden festlegen. Er regelt den Vollzug des Bundesrechts durch Gesetz, soweit das Bundesrecht, diese Verfassung oder
-Gesetze nichts anderes bestimmen.27
-2 Er kann für ausführende Bestimmungen Dekrete erlassen, soweit die Gesetze ihn
+mente quelle che definiscono i diritti e i doveri dei cittadini o le linee fondamentali
+dell’organizzazione del Cantone e dei Comuni. Esso disciplina in una legge l’esecuzione del diritto federale, eccetto che il diritto federale, la presente Costituzione o
+una legge disponga altrimenti.30
+2 II Gran Consiglio può emanare decreti d’esecuzione per quanto le leggi lo autorizzino espressamente. Tali decreti non sottostanno al voto del Popolo.
+3 Le leggi devono essere oggetto di duplice lettura.
+4 Le leggi la cui entrata in vigore non possa essere ritardata possono essere messe
 
-dazu ausdrücklich ermächtigen. Dekrete unterliegen keiner Volksabstimmung.
-3 Gesetze bedürfen der zweimaligen Beratung.
-4 Gesetze, deren Inkrafttreten keinen Aufschub erträgt, können sofort in Kraft ge-
-
-setzt werden, wenn die absolute Mehrheit aller Mitglieder des Grossen Rates die
-Dringlichkeit beschliesst. Diese Gesetze unterstehen der nachträglichen Volksabstimmung gemäss § 62 Abs. 1 Bst. b oder § 63 Abs. 1 Bst. a dieser Verfassung.28
-5 Das Gesetz kann die Anwendbarkeit privater Ausführungsbestimmungen vorsehen.
-
-Es regelt die Voraussetzungen und Grenzen der Anwendbarkeit.29
-
-24
-25
+immediatamente in vigore se la maggioranza assoluta di tutti i membri del Gran
 26
 27
 28
 29
+30
 
 18
 
-Angenommen in der Volksabstimmung vom 18. Mai 2003. Gewährleistungsbeschluss
-vom 10. März 2004 (BBl 2004 1393 Art. 1 Ziff. 5, 2003 8087).
-Angenommen in der Volksabstimmung vom 24. Febr. 2008. Gewährleistungsbeschluss
-vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 4, 2008 6053).
-Angenommen in der Volksabstimmung vom 24. Febr. 2008. Gewährleistungsbeschluss
-vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 4, 2008 6053).
-Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
-12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 6, 2002 6686).
-Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
-12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 6, 2002 6686).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+Accettato nella votazione popolare del 27 set. 2009. Garanzia dell’AF dell’8 dic. 2010
+(FF 2011 253 art. 1 n. 1, 2010 4295).
+Accettato nella votazione popolare del 18 mag. 2003. Garanzia dell’AF del 10 mar. 2004
+(FF 2004 1203 art. 1 n. 5, 2003 7009).
+Accettato nella votazione popolare del 24 feb. 2008. Garanzia dell’AF del 18 dic. 2008
+(FF 2009 455 art. 1 n. 4, 2008 5277).
+Accettato nella votazione popolare del 24 feb. 2008. Garanzia dell’AF del 18 dic. 2008
+(FF 2009 455 art. 1 n. 4, 2008 5277).
+Accettato nella votazione popolare del 2 giu. 2002. Garanzia dell’AF del 12 mar. 2003
+(FF 2003 2514 art. 1 n. 6, 2002 5948).
 
 131.227
 
-Aargau
+Argovia
 
-§ 7930
+Consiglio lo decide. Queste leggi sottostanno poi al voto del Popolo conformemente
+ai §§ 62 capoverso 1 lettera b o 63 capoverso 1 lettera a della presente Costituzione.31
+5 La legge può prevedere l’applicabilità di disposizioni d’esecuzione private. Essa
 
-b) Planung
+disciplina le condizioni e i limiti di tale applicabilità. 32
+§ 7933
 
-1 Der
+b) Pianificazione
 
-Grosse Rat genehmigt die vom Gesetz bezeichneten Pläne der staatlichen
-Tätigkeiten.31
+1 Il Gran Consiglio approva i piani delle attività dello Stato designati dalla legge.
+2 La legge disciplina gli effetti vincolanti che tali piani hanno per le autorità, l’im-
 
-2 Das Gesetz regelt die Bindung der Behörden, die Mitbeteiligung des Grossen Rates
-
-sowie das Verfahren.32
+plicazione del Gran Consiglio e la procedura.
 § 80
 
-c) Parlamentarische Oberaufsicht
+c) Alta vigilanza parlamentare
 
-Der Grosse Rat übt die Oberaufsicht über alle Behörden und Organe aus, die kantonale Aufgaben wahrnehmen.
+Il Gran Consiglio esercita l’alta vigilanza su tutte le autorità e su tutti gli organi che
+svolgono compiti cantonali.
 § 81
 
-d) Budgetierung und Berichterstattung33
+d) Adozione del bilancio di previsione e rapporto34
 
-1 Der Grosse Rat setzt das Budget fest und genehmigt den Jahresbericht mit der
+1 Il Gran Consiglio adotta il bilancio di previsione e approva il rapporto di gestione
 
-Jahresrechnung.34
-2 Er beschliesst unter Vorbehalt der Zuständigkeiten des Volkes über neue Ausgaben
+con il consuntivo annuale.35
+2 Fatte salve le competenze del Popolo, esso decide circa nuove spese e circa il ri-
 
-und die Aufnahme fremder Gelder.
+corso a capitali di terzi.
 § 82
 
-e) Weitere Zuständigkeiten
+e) Altre competenze
 
-1 Der Grosse Rat
+1 Il Gran Consiglio:
 
-30
 31
 32
 33
 34
 35
 36
+37
 
 a.
 
-genehmigt die internationalen und interkantonalen Verträge, soweit nicht der
-Regierungsrat durch Gesetz zum endgültigen Abschluss als zuständig erklärt
-wird;
+approva i trattati internazionali e intercantonali, salvo che per la loro conclusione definitiva la legge dichiari competente il Consiglio di Stato;
 
 b.
 
-übt die den Kantonen in der Bundesverfassung35 eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89bis und 9336);
+esercita i diritti di partecipazione confederale che la Costituzione federale36
+conferisce ai Cantoni dal (art. 86, 89, 89bis e 9337);
 
 c.
 
-kann zu den Vernehmlassungen, die der Regierungsrat an Bundesbehörden
-richtet, Stellung nehmen;
-
-d.
-
-entscheidet Zuständigkeitskonflikte zwischen kantonalen Behörden;
-
-e.
-
-regelt die vom Kanton ausgerichteten Besoldungen, Pensionen, Ruhegehälter und allfällige Invaliden- und Hinterbliebenenrenten;
-
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-SR 101
-[BS 1 3; AS 1949 1511, 1977 807 2228]. Den genannten Bestimmungen entsprechen
-heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 1999
-(SR 101).
+può pronunciarsi sulle risposte alle consultazioni che il Consiglio di Stato
+intende inviare alle autorità federali;
+Accettato nella votazione popolare del 2 giu. 2002. Garanzia dell’AF del 12 mar. 2003
+(FF 2003 2514 art. 1 n. 6, 2002 5948).
+Accettato nella votazione popolare del 5 giu. 2005. Garanzia dell’AF del 12 giu. 2006
+(FF 2006 5653 art. 1 n. 4 2609).
+Accettato nella votazione popolare del 5 giu. 2005. Garanzia dell’AF del 12 giu. 2006
+(FF 2006 5653 art. 1 n. 4 2609).
+Accettato nella votazione popolare del 5 giu. 2005. Garanzia dell’AF del 12 giu. 2006
+(FF 2006 5653 art. 1 n. 4 2609).
+Accettato nella votazione popolare del 5 giu. 2005. Garanzia dell’AF del 12 giu. 2006
+(FF 2006 5653 art. 1 n. 4 2609).
+RS 101
+[CS 1 3; RO 1949 614 ediz. franc., RU 1977 I 807 II 2228]. Alle disp. menzionate
+corrispondono ora gli art. 45, 136, 140, 141, 151, 159, 160 e 165 della Cost. del
+18 apr. 1999 (RS 101).
 
 19
 
 131.227
 
-Kantonsverfassungen
-
-f.
-
-setzt die dem Kanton und seinen Anstalten zukommenden Gebühren fest, soweit Gesetze nichts anderes vorsehen;
-
-g.
-
-erlässt allgemeinverbindliche Raumnutzungspläne des Kantons;
-
-h.
-
-wählt die Mitglieder und Präsidenten kantonaler Gerichte;
-
-i.
-
-verleiht das Kantonsbürgerrecht an Ausländer;
-
-k.
-
-übt das Begnadigungsrecht aus;
-
-l.37 regelt durch Dekret das öffentliche Beschaffungswesen.
-2 Weitere Zuständigkeiten können dem Grossen Rat durch Gesetz eingeräumt wer-
-
-den, sofern sie nicht rechtsetzender Natur sind.
-3 Erfordern internationale oder interkantonale Verträge Verfassungsänderungen, sind
-
-diese vor der Genehmigung oder dem endgültigen Abschluss vorzunehmen.
-§ 83
-
-4. Verfahrensordnung.
-a) Konstituierung
-
-Das Präsidium des Grossen Rates besteht aus dem Präsidenten und zwei Vizepräsidenten. Der Präsident und die beiden Vizepräsidenten werden jährlich neu gewählt.38
-§ 84
-
-b) Kommissionen und Fraktionen
-
-1 Der Grosse Rat kann zur Vorbereitung der Beratungen Kommissionen aus seiner
-
-Mitte bilden.
-2 Durch Gesetz können diesen Kommissionen bestimmte Entscheidungsbefugnisse
-
-aus den Zuständigkeiten des Grossen Rates übertragen werden. Dem Grossen Rat
-muss jedoch die Möglichkeit gewahrt bleiben, ein einzelnes Geschäft an sich zu ziehen.
-3 Die Mitglieder des Grossen Rates können Fraktionen bilden. Diesen werden Bei-
-
-träge ausgerichtet.
-§ 85
-
-c) Vorschlagsrecht
-
-Das Recht, dem Grossen Rat neue Gegenstände zur Beratung zu unterbreiten, haben
-die Mitglieder, die Fraktionen und ständigen Kommissionen des Grossen Rates, der
-Regierungsrat und das Leitungsorgan der Gerichte.39
-
-37
-38
-39
-
-20
-
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-
-131.227
-
-Aargau
-
-§ 86
-
-5. Organisationsrecht
-
-1 Soweit die Verfassung keine Bestimmungen enthält, werden die Grundzüge der
-
-Organisation des Grossen Rates und des Verkehrs zwischen dem Grossen Rat und
-dem Regierungsrat sowie dem Obergericht durch Gesetz geregelt.
-2 Die weiteren Bestimmungen über die Geschäftsführung trifft der Grosse Rat in ei-
-
-ner Geschäftsordnung.
-
-C. Der Regierungsrat
-§ 87
-
-1. Stellung und Zusammensetzung
-
-1 Der Regierungsrat ist die leitende und oberste vollziehende Behörde des Kantons.
-2 Er besteht aus fünf Mitgliedern.
-
-§ 88
-
-2. Wahl
-
-1 Der Regierungsrat wird vom Volk nach dem Mehrheitswahlverfahren bestellt.
-2 Es darf nicht mehr als ein Mitglied des Regierungsrates der Bundesversammlung
-
-angehören.
-§ 89
-
-3. Die Zuständigkeiten des Regierungsrates.
-a) Regierungstätigkeiten
-
-1 Der Regierungsrat bezeichnet unter Vorbehalt der Befugnisse der Stimmberechtig-
-
-ten und des Grossen Rates die hauptsächlichen Ziele und Mittel des staatlichen
-Handelns. Er plant und koordiniert die staatlichen Tätigkeiten.
-2 Dem Regierungsrat obliegt weiter:
-
-a.
-
-die Wahrung der öffentlichen Ordnung und Sicherheit;
-
-b.
-
-die Vertretung des Kantons nach innen und nach aussen;
-
-c.
-
-die Pflege der Beziehungen mit den Behörden des Bundes und anderer Kantone;
+Costituzioni cantonali
 
 d.
 
-der endgültige Abschluss internationaler und interkantonaler Verträge, soweit ihn Gesetze für zuständig erklären;
+decide i conflitti di competenza tra autorità cantonali;
 
 e.
 
-die Vornahme von Wahlen, soweit diese nicht anderen Organen übertragen sind.
+stabilisce le retribuzioni, le pensioni, i trattamenti di quiescenza e le eventuali rendite d’invalidità e per superstiti versati dal Cantone;
+
+f.
+
+fissa gli emolumenti spettanti al Cantone e ai suoi istituti, salvo che la legge
+disponga altrimenti;
+
+g.
+
+emana i piani cantonali di obbligatorietà generale concernenti l’utilizzazione
+del territorio;
+
+h.
+
+elegge i membri e i presidenti dei tribunali cantonali;
+
+i.
+
+conferisce la cittadinanza cantonale agli stranieri;
+
+k.
+
+esercita il diritto di grazia;
+
+l.38 disciplina gli appalti pubblici mediante decreto.
+2 La legge può attribuire al Gran Consiglio ulteriori competenze, sempre che non
+siano di natura normativa.
+3 Le modifiche costituzionali eventualmente richieste in seguito a un trattato interna-
+
+zionale o intercantonale devono essere attuate prima dell’approvazione o della conclusione definitiva del trattato medesimo.
+§ 83
+
+4. Procedura interna
+a) Presidenza
+
+La presidenza del Gran Consiglio consta di un presidente e di due vicepresidenti. Il
+presidente e i due vicepresidenti sono eletti per la durata di un anno.39
+§ 84
+
+b) Commissioni e gruppi parlamentari
+
+1 Per la preparazione delle deliberazioni, il Gran Consiglio può costituire commis-
+
+sioni al suo interno.
+2 A queste commissioni la legge può attribuire determinati poteri decisionali che
+
+rientrano nelle competenze del Gran Consiglio. Il Gran Consiglio rimane tuttavia
+libero di avocare a sé singoli affari.
+3 I membri del Gran Consiglio possono formare gruppi. Ai gruppi sono versati sussidi.
+
+§ 85
+
+c) Diritto di proporre nuovi oggetti
+
+I membri del Gran Consiglio, i gruppi parlamentari, le commissioni permanenti del
+Gran Consiglio, il Consiglio di Stato e l’organo direttivo dei tribunali hanno il diritto
+di sottoporre nuovi oggetti al Gran Consiglio per deliberazione.40
+38
+39
+40
+
+20
+
+Accettata nella votazione popolare del 5 giu. 2005. Garanzia dell’AF del 12 giu. 2006
+(FF 2006 5653 art. 1 n. 4 2609).
+Accettato nella votazione popolare del 5 giu. 2005. Garanzia dell’AF del 12 giu. 2006
+(FF 2006 5653 art. 1 n. 4 2609).
+Accettato nella votazione popolare del 5 giu. 2005. Garanzia dell’AF del 12 giu. 2006
+(FF 2006 5653 art. 1 n. 4 2609).
+
+131.227
+
+Argovia
+
+§ 86
+
+5. Norme organizzative
+
+1 Per quanto la presente Costituzione non disponga altrimenti, le linee fondamentali
+
+dell’organizzazione del Gran Consiglio e dei rapporti tra il Gran Consiglio e il Consiglio di Stato o il Tribunale cantonale sono disciplinate dalla legge.
+2 Il Gran Consiglio disciplina in un regolamento interno le altre disposizioni relative
+alla gestione degli affari parlamentari.
+
+C. Consiglio di Stato
+§ 87
+
+1. Statuto e composizione
+
+1 Il Consiglio di Stato è la suprema autorità direttoriale e esecutiva del Cantone.
+2 Esso si compone di cinque membri.
+
+§ 88
+
+2. Elezione
+
+1 Il Consiglio di Stato è eletto dal Popolo secondo il sistema maggioritario.
+2 Non più di un membro del Consiglio di Stato può far parte dell’Assemblea federale.
+
+§ 89
+
+3. Competenze del Consiglio di Stato
+a) Attività governative
+
+1 Fatte salve le attribuzioni degli aventi diritto di voto e del Gran Consiglio, il Consiglio di Stato determina gli obiettivi e i mezzi principali dell’operato statale. Pianifica e coordina le attività dello Stato.
+2 È inoltre compito del Consiglio di Stato:
+
+a.
+
+preservare l’ordine e la sicurezza pubblici;
+
+b.
+
+rappresentare il Cantone all’interno e all’esterno;
+
+c.
+
+curare le relazioni con le autorità della Confederazione e degli altri Cantoni;
+
+d.
+
+concludere definitivamente i trattati internazionali e intercantonali, per quanto la legge lo dichiari competente a tal fine;
+
+e.
+
+procedere a nomine, sempre che non ne siano incaricati altri organi.
 
 § 90
 
-b) Leitung der Verwaltung
+b) Direzione dell’amministrazione
 
-1 Der Regierungsrat steht der kantonalen Verwaltung vor. Er beaufsichtigt die an-
+1 Il Consiglio di Stato è a capo dell’amministrazione cantonale. Vigila sugli altri enti
 
-dern Träger von öffentlichen Aufgaben.
-2 Er sorgt für die rechtmässige und wirksame Tätigkeit der Verwaltung und be-
+incaricati di compiti pubblici.
+2 Esso provvede affinché l’attività dell’amministrazione sia conforme al diritto ed
 
-stimmt im Rahmen von Verfassung und Gesetz die zweckmässige Organisation.
+efficace e, nei limiti della Costituzione e della legge, fa in modo che l’amministrazione sia organizzata in modo appropriato.
 
 21
 
 131.227
 
-Kantonsverfassungen
+Costituzioni cantonali
 
-3 Im Rahmen des Budgets der grossrätlichen Steuerungsbereiche setzt er die Budgets
+3 Nei limiti dei fondi disponibili per i settori gestionali del Gran Consiglio, stabilisce
 
-der ihm zugewiesenen Steuerungsbereiche fest.40
-4 Er entscheidet nach Massgabe des Gesetzes über Verwaltungsbeschwerden.41
-5 Er versagt Erlassen die Anwendung, die Bundesrecht, kantonalem Verfassungs-
+i fondi occorrenti per i settori gestionali che gli sono attribuiti.41
+4 Il Consiglio di Stato decide sui ricorsi amministrativi deferitigli in virtù della leg-
 
-oder Gesetzesrecht widersprechen.42
+ge.42
+5 Esso non dà attuazione agli atti normativi che contraddicano al diritto federale, al
+diritto costituzionale cantonale o alle leggi cantonali.43
+
 § 91
 
-c) Rechtssetzung
+c) Attività normativa
 
-1 Der Regierungsrat legt dem Grossen Rat Entwürfe zu Verfassungsänderungen, Ge-
+1 Il Consiglio di Stato presenta al Gran Consiglio disegni di modifiche costituzionali,
 
-setzen und Dekreten vor.
-2 Er kann rechtsetzende Bestimmungen in der Form der Verordnung erlassen. Der
+di leggi e di decreti.
+2 Esso può emanare disposizioni normative sotto forma di ordinanza. Lo scopo e i
 
-Zweck und die Grundsätze der inhaltlichen Gestaltung der Verordnung müssen im
-Gesetz oder im Dekret festgelegt sein.
-2bis Der Regierungsrat kann die zum Vollzug des Bundesrechts notwendigen Bestimmungen erlassen,
+principi relativi al contenuto dell’ordinanza devono essere fissati nella legge o nel
+decreto.
+2bis Il Consiglio di Stato può emanare le disposizioni necessarie all’esecuzione del
 
+diritto federale:
 a.
 
-soweit das Bundesrecht den Inhalt des Ausführungsrechts im Sinne von Absatz 2 festlegt;
+laddove il diritto federale determini il contenuto delle disposizioni d’esecuzione ai sensi del capoverso 2;
 
 b.
 
-in den übrigen Fällen, sofern zeitliche Dringlichkeit besteht; die Verordnungsbestimmungen verlieren spätestens zwei Jahre nach ihrem Inkrafttreten
-die Gültigkeit.43
+negli altri casi, quando vi è urgenza; le disposizioni di tali ordinanze decadono il più tardi due anni dopo essere entrate in vigore.44
 
-3 Er erlässt zu internationalen und interkantonalen Verträgen die notwendigen Ver-
+3 II Consiglio di Stato emana le ordinanze richieste da trattati internazionali e intercantonali, eccetto che siano necessarie leggi cantonali.
+4 Esso può altresì emanare ordinanze per far fronte a turbative già in atto o imminenti
 
-ordnungen, soweit nicht kantonale Gesetze erforderlich sind.
-4 Er kann überdies Verordnungen erlassen, um eingetretenen oder unmittelbar dro-
+dell’ordine e della sicurezza pubblici, nonché a situazioni di emergenza sociale. Tali
+ordinanze decadono il più tardi due anni dopo essere entrate in vigore.
+5 La competenza normativa del Consiglio di Stato non può essere delegata.
 
-henden Störungen der öffentlichen Ordnung und Sicherheit sowie sozialen Notständen zu begegnen. Solche Verordnungen fallen spätestens zwei Jahre nach ihrem
-Inkrafttreten dahin.
-5 Die
-
-Zuständigkeit des Regierungsrates zur Rechtssetzung darf nicht übertragen
-werden.
 § 92
 
-4. Kollegialsystem
+4. Sistema collegiale
 
-1 Der Regierungsrat fasst seine Beschlüsse als Kollegialbehörde.
-2 Er wählt den Landammann und den Landstatthalter auf die Dauer eines Jahres.
+1 Il Consiglio di Stato decide in quanto autorità collegiale.
+2 Esso nomina il landamano e il suo vice per la durata di un anno. La loro rielezione
 
-Eine Wiederwahl für das nächstfolgende Jahr ist ausgeschlossen.
-3 Der Staatsschreiber leitet die Staatskanzlei, die dem Regierungsrat als allgemeine
+immediata è esclusa.
+3 Il cancelliere dello Stato dirige la cancelleria dello Stato, la quale funge da segreta-
 
-Stabsstelle dient.
-40
+riato generale del Consiglio di Stato.
+
 41
 42
 43
+44
 
 22
 
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
-12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 6, 2002 6686).
+Accettato nella votazione popolare del 5 giu. 2005. Garanzia dell’AF del 12 giu. 2006
+(FF 2006 5653 art. 1 n. 4 2609).
+Accettato nella votazione popolare del 5 giu. 2005. Garanzia dell’AF del 12 giu. 2006
+(FF 2006 5653 art. 1 n. 4 2609).
+Accettato nella votazione popolare del 5 giu. 2005. Garanzia dell’AF del 12 giu. 2006
+(FF 2006 5653 art. 1 n. 4 2609).
+Accettato nella votazione popolare del 2 giu. 2002. Garanzia dell’AF del 12 mar. 2003
+(FF 2003 2514 art. 1 n. 6, 2002 5948).
 
 131.227
 
-Aargau
+Argovia
 
 § 93
 
-5. Kantonale Verwaltung
+5. Amministrazione cantonale
 
-1 Die kantonale Verwaltung wird in Departemente gegliedert. Es können dezentra-
+1 L’amministrazione cantonale è suddivisa in dipartimenti. Possono essere formate
 
-lisierte Verwaltungseinheiten gebildet werden.
-2 Die Departemente werden durch Mitglieder des Regierungsrates geleitet.
-3 Verwaltungsobliegenheiten des Kantons können selbständigen Anstalten, Gemein-
+unità amministrative decentralizzate.
+2 I dipartimenti sono diretti da membri del Consiglio di Stato.
+3 Mansioni amministrative cantonali possono essere delegate a istituti autonomi, a
+Comuni, a organizzazioni intercantonali o intercomunali o a imprese a economia
+mista. Per eccezione, anche organizzazioni di diritto privato possono essere incaricate di svolgere tali compiti, sempre che siano assicurate la tutela giurisdizionale dei
+cittadini e la vigilanza da parte del Consiglio di Stato.
 
-den, interkantonalen und interkommunalen Organisationen oder gemischtwirtschaftlichen Unternehmen übertragen werden. Ausnahmsweise können auch privatrechtliche Organisationen mit der Erfüllung solcher Aufgaben betraut werden, sofern der Rechtsschutz der Bürger und die Aufsicht durch den Regierungsrat sichergestellt sind.
 § 94
 
-6. Organisations- und Anstaltsrecht
+6. Normative in materia di organizzazione e regolamentazioni degli
+istituti
 
-1 Soweit die Verfassung keine Bestimmungen enthält, werden die Grundzüge der
+1 Per quanto la presente Costituzione non contenga disposizioni in materia, le linee
 
-Organisation des Regierungsrates, der kantonalen Verwaltung und des Beamtenrechts durch Gesetz geregelt.
-2 Unselbständige Anstalten können unter den Voraussetzungen, die für das Verordnungsrecht des Regierungsrates massgebend sind, Bestimmungen über ihre Organisation und die Benützung ihrer Einrichtungen erlassen.
-3 Selbständige Anstalten legen im Rahmen des Gesetzes ihre Organisation und die
+fondamentali dell’organizzazione del Consiglio di Stato, dell’amministrazione cantonale e dell’ordinamento dei funzionari sono disciplinate dalla legge.
+2 Gli istituti non autonomi possono, alle condizioni determinanti per le ordinanze del
 
-ihnen zukommenden Gebühren fest.
+Consiglio di Stato, emanare disposizioni concernenti la loro organizzazione e l’utilizzazione delle loro attrezzature.
+3 Gli istituti autonomi stabiliscono nei limiti della legge la loro organizzazione e gli
 
-D. Die Gerichte
+emolumenti che loro spettano.
+
+D. Tribunali
 § 95
 
-1. Richterliche Unabhängigkeit
+1. Indipendenza giudiziaria
 
-1 Die Gerichte sind unabhängig und nur Gesetz und Recht unterworfen.
-2 Sie sind gehalten, Erlassen die Anwendung zu versagen, die Bundesrecht oder
+1 I tribunali sono indipendenti e sottostanno unicamente alla legge e al diritto.
+2 Essi sono tenuti a non dare attuazione agli atti normativi che contraddicano al
+diritto federale, al diritto costituzionale cantonale o alle leggi cantonali.
 
-kantonalem Verfassungs- oder Gesetzesrecht widersprechen.
 § 96
 
-2. Justizverwaltung und Leitung der Gerichte44
+2. Amministrazione della giustizia e direzione dei tribunali45
 
-1 Die Justizverwaltung ist Sache der Gerichte. Unter Vorbehalt der Zuständigkeit
+1 L’amministrazione della giustizia è di competenza dei tribunali. Ferma restando la
 
-anderer Behörden plant das Leitungsorgan der Gerichte die Tätigkeiten der Gerichte
-und setzt deren Budgets fest. Es vertritt die Gerichte im Verkehr mit anderen Behörden.45
-2 Es dürfen nicht mehr als zwei Mitglieder des Obergerichtes der Bundesversamm-
+competenza di altre autorità, l’organo direttivo dei tribunali pianifica l’attività dei
+tribunali e stabilisce l’importo dei fondi loro assegnati. Rappresenta i tribunali nei
+rapporti con altre autorità.46
+2 Non più di due membri del Tribunale cantonale possono far parte dell’Assemblea
+federale.
 
-lung angehören.
-
-44
 45
+46
 
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
+Accettato nella votazione popolare del 5 giu. 2005. Garanzia dell’AF del 12 giu. 2006
+(FF 2006 5653 art. 1 n. 4 2609).
+Accettato nella votazione popolare del 5 giu. 2005. Garanzia dell’AF del 12 giu. 2006
+(FF 2006 5653 art. 1 n. 4 2609).
 
 23
 
 131.227
 § 97
 
-Kantonsverfassungen
+Costituzioni cantonali
 
-3. Gerichtsorganisation und Verfahrensrecht.
-a) Allgemeines
+3. Organizzazione giudiziaria e diritto processuale
+a) In genere
 
-1 Die Gerichte und ihre Verfahren sind durch Gesetz übersichtlich und einfach ein-
+1 I tribunali sono strutturati in modo chiaro e semplice nella legge. Occorre assicurare che la giustizia sia amministrata in modo affidabile e con celerità.47
+2 Il Cantone provvede affinché vi siano uffici d’informazioni giuridiche gratuite.
+3 Vi sono tribunali per la giurisdizione civile, penale e amministrativa. Un tribunale
+può essere istituito per più giurisdizioni.
+4 La giurisdizione arbitrale è riconosciuta nelle controversie in materia patrimoniale.
+I lodi possono essere impugnati dinanzi a tribunali statali nella misura prevista dalla
+legge.
+5 L’organo direttivo dei tribunali può emanare un regolamento sull’organizzazione
 
-zurichten. Es soll verlässlich und rasch Recht gesprochen werden können.
-2 Der Kanton sorgt für unentgeltliche Rechtsauskunftsstellen.
-3 Es bestehen Gerichte für die Zivil-, Straf- und Verwaltungsgerichtsbarkeit. Ein
-
-Gericht kann für mehrere Gerichtsbarkeiten eingesetzt werden.
-4 Die Schiedsgerichtsbarkeit in vermögensrechtlichen Streitigkeiten wird anerkannt.
-
-Schiedsurteile können nach Massgabe des Gesetzes an staatliche Gerichte weitergezogen werden.
-5 Das Leitungsorgan der Gerichte kann in der Form des Reglements Bestimmungen
-
-über die betriebliche Organisation der Gerichte erlassen. Der Zweck und die Grundsätze der inhaltlichen Gestaltung des Reglements müssen im Gesetz oder im Dekret
-festgelegt sein.46
+interna dei tribunali. La legge o un decreto determina lo scopo e i principi contenutistici cui si configura il regolamento.48
 § 98
 
-b) Zivilgerichte
+b) Tribunali civili
 
-1 Die Zivilgerichtsbarkeit wird ausgeübt durch:
+1 La giurisdizione civile è esercitata da:
 
-a.
-
-die Friedensrichter;
-
+a.49 le autorità di conciliazione;
 b.
 
-die Bezirksgerichtspräsidenten;
+i presidenti dei tribunali distrettuali;
 
 c.
 
-die Bezirksgerichte;
+i tribunali distrettuali;
 
+cbis 50i giudici unici del Tribunale cantonale;
 d.
 
-das Obergericht.
+il Tribunale cantonale.
 
-2 Arbeitsrechtliche, handelsrechtliche und mietrechtliche Streitigkeiten können be-
+2 Le controversie in materia di diritto del lavoro, di diritto commerciale, di diritto di
 
-sonderen Gerichten zugewiesen werden.
+locazione e di diritto assicurativo possono essere attribuite a tribunali speciali.51
 § 99
 
-c) Strafgerichte
+c) Tribunali penali
 
-1 Die Strafgerichtsbarkeit wird ausgeübt durch:
+1 La giurisdizione penale è esercitata da:
 
-a.
-
-die Strafbefehlsrichter;
-
-b.
-
-die Bezirksgerichte;
-
-c.
-
-die Jugendgerichte;
-
-d.
-
-das Obergericht.
-
-2 Das Gesetz kann kantonale Verwaltungsstellen und Gemeindebehörden ermächti-
-
-gen, geringfügige Bussen auszufällen.
-3 Die Strafkompetenz für die vom Bundesrecht vorgesehenen Bussen des Steuer-
-
-strafrechts wegen Verletzung von Verfahrenspflichten und Steuerhinterziehung kann
-
-46
-
-24
-
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-
-131.227
-
-Aargau
-
-durch das Gesetz den Steuerbehörden und den Verwaltungsgerichten zugewiesen
-werden.47
-§ 100
-
-d) Verwaltungsgerichte
-
-1 Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
-
-a.
-
-Rekurs- und Schätzungskommissionen;
-
-b.
-
-das Versicherungsgericht;
-
-c.
-
-das Verwaltungsgericht.
-
-2 Zuständigkeitskonflikte zwischen Verwaltungsbehörden und Verwaltungsgerichten
-
-entscheidet das Verwaltungsgericht.
-3 Streitigkeiten über die Haftung von Kanton und Gemeinden sowie von Organisati-
-
-onen und Personen, die übertragene öffentliche Aufgaben erfüllen, entscheidet das
-Verwaltungsgericht. Das Gesetz kann Ausnahmen vorsehen.48
-
-E. Ombudsmann
-§ 101
-
-Ombudsmann
-
-Durch Gesetz kann das Amt des kantonalen Ombudsmannes geschaffen werden.
-
-Sechster Abschnitt: Die Gliederung des Kantons
-A. Die Bezirke
-§ 102
-
-Stellung und Aufgaben
-
-Die Bezirke sind dezentralisierte Gebietsorganisationen des Kantons für Aufgaben
-der kantonalen Verwaltung, der Rechtspflege und für Wahlen. Es bestehen Bezirksgerichte und Bezirksämter.
-§ 103
-
-Bestand
-
-1 Der Kanton wird in die Bezirke Aarau, Baden, Bremgarten, Brugg, Kulm, Laufen-
-
-burg, Lenzburg, Muri, Rheinfelden, Zofingen und Zurzach eingeteilt.
-2 Grenzänderungen
-
-können durch Gesetz vorgenommen werden. Die betroffenen
-Gemeinden sind vorgängig anzuhören.
+a.52 il giudice dei provvedimenti coercitivi;
 
 47
 48
+49
+50
+51
+52
 
-Angenommen in der Volksabstimmung vom 18. April 1999. Gewährleistungsbeschluss
-vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 5 1107).
-Angenommen in der Volksabstimmung vom 27. Sept. 2009. Gewährleistungsbeschluss
-vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 1 2010 4901).
+24
+
+b.
+
+i tribunali distrettuali;
+
+c.
+
+i tribunali per i minorenni;
+Accettato nella votazione popolare del 13 giu. 2010. Garanzia dell’AF del 29 set. 2011
+(FF 2011 6777 art. 1 n. 7 4015).
+Accettato nella votazione popolare del 5 giu. 2005. Garanzia dell’AF del 12 giu. 2006
+(FF 2006 5653 art. 1 n. 4 2609).
+Accettata nella votazione popolare del 13 giu. 2010. Garanzia dell’AF del 29 set. 2011
+(FF 2011 6777 art. 1 n. 7 4015).
+Accettata nella votazione popolare del 13 giu. 2010. Garanzia dell’AF del 29 set. 2011
+(FF 2011 6777 art. 1 n. 7 4015).
+Accettato nella votazione popolare del 13 giu. 2010. Garanzia dell’AF del 29 set. 2011
+(FF 2011 6777 art. 1 n. 7 4015).
+Accettata nella votazione popolare del 13 giu. 2010. Garanzia dell’AF del 29 set. 2011
+(FF 2011 6777 art. 1 n. 7 4015).
+
+131.227
+
+Argovia
+
+d.
+
+il Tribunale cantonale.
+
+2 La legge può autorizzare uffici amministrativi cantonali e autorità comunali a in-
+
+fliggere multe di lieve entità.
+3 La legge può altresì conferire alle autorità fiscali e ai tribunali amministrativi la
+
+competenza d’infliggere le multe di diritto penale fiscale previste dal diritto federale
+per violazione degli obblighi procedurali e per sottrazione d’imposta.53
+§ 100
+
+d) Tribunali amministrativi
+
+1 La giurisdizione amministrativa è esercitata da:
+
+a.
+
+le commissioni di ricorso e di stima;
+
+b.
+
+il Tribunale delle assicurazioni;
+
+c.
+
+il Tribunale amministrativo.
+
+2 I conflitti di competenza tra autorità amministrative e tribunali amministrativi sono
+
+decisi dal Tribunale amministrativo.
+3 Le controversie concernenti la responsabilità del Cantone e dei Comuni, nonché
+delle organizzazioni o persone incaricate di compiti pubblici sono decise dal Tribunale amministrativo. La legge può prevedere eccezioni.54
+
+E. Difensore civico
+§ 101
+
+Difensore civico
+
+La legge può istituire l’Ufficio del difensore civico cantonale.
+
+Capitolo 6: Suddivisione del Cantone
+A. Distretti
+§ 10255
+
+Statuto e compiti
+
+I distretti sono organizzazioni territoriali decentralizzate del Cantone, incaricate di
+compiti dell’amministrazione cantonale e della giustizia, nonché delle elezioni. Vi
+sono tribunali distrettuali.
+
+53
+54
+55
+
+Accettato nella votazione popolare del 18 apr. 1999. Garanzia dell’AF del 14 giu. 2000
+(FF 2000 3232 art. 1 n. 5 990).
+Accettato nella votazione popolare del 27 set. 2009. Garanzia dell’AF dell’8 dic. 2010
+(FF 2011 253 art. 1 n. 1, 2010 4295).
+Accettato nella votazione popolare del 13 giu. 2010. Garanzia dell’AF del 29 set. 2011
+(FF 2011 6777 art. 1 n. 7 4015).
 
 25
 
 131.227
+§ 103
 
-Kantonsverfassungen
+Costituzioni cantonali
 
-B. Die Gemeinden
+Effettivo
+
+1 Il Cantone comprende i distretti di Aarau, Baden, Bremgarten, Brugg, Kulm, Lau-
+
+fenburg, Lenzburg, Muri, Rheinfelden, Zofingen e Zurzach.
+2 La legge può procedere a modifiche di confini. I Comuni coinvolti sono previa-
+
+mente sentiti.
+
+B. Comuni
 § 104
 
-Stellung und Aufgaben
+Statuto e compiti
 
-1 Die Gemeinden sind selbständige Körperschaften des öffentlichen Rechts. Sie för-
+1 I Comuni sono enti autonomi di diritto pubblico. Promuovono il bene e il pieno
 
-dern das Wohl und die Entfaltung ihrer Einwohner.
-2 Die Einwohnergemeinden versehen die Aufgaben von lokaler Bedeutung, soweit
+sviluppo dei loro abitanti.
+2 I Comuni politici attendono ai compiti d’importanza locale, per quanto non siano di
 
-diese nicht in die Zuständigkeit anderer Organisationen fallen.
-3 Die Ortsbürgergemeinden verwalten das Ortsbürgergut, unterstützen die Einwoh-
+competenza di altre organizzazioni.
+3 I Comuni patriziali amministrano i beni patriziali, sostengono i Comuni politici e
 
-nergemeinden und fördern das Kulturleben.
+promuovono la vita culturale.
 § 105
 
-Bestand
+Effettivo
 
-1 Für den Zusammenschluss, die Aufteilung und die Neueinteilung der Einwohner-
+1 L’aggregazione, la divisione o una nuova ripartizione dei Comuni politici richiedo-
 
-gemeinden sind die an der Urne ermittelte Zustimmung der betroffenen Gemeinden
-und die Genehmigung des Grossen Rates erforderlich.
-2 In einer Einwohnergemeinde gibt es nur eine einzige Ortsbürgergemeinde. Orts-
+no il consenso dei Comuni coinvolti, espresso alle urne, e l’approvazione del Gran
+Consiglio.
+2 In un Comune politico vi può essere un solo Comune patriziale. I Comuni patriziali
+possono aggregarsi ai rispettivi Comuni politici, se i due Comuni lo decidono.
 
-bürgergemeinden können sich mit den entsprechenden Einwohnergemeinden vereinigen, wenn beide Gemeinden es beschliessen.
 § 106
 
-Selbständigkeit
+Autonomia
 
-1 Die Gemeinden sind im Rahmen von Verfassung und Gesetz befugt, sich selbst zu
+1 Nei limiti fissati dalla Costituzione e dalla legge, i Comuni sono autorizzati a or-
 
-organisieren, ihre Behörden und Beamten zu wählen, ihre Aufgaben nach eigenem
-Ermessen zu erfüllen und ihre öffentlichen Sachen selbständig zu verwalten.
-2 Der Gesetzgeber gewährt den Gemeinden möglichst weiten Handlungsspielraum.
+ganizzarsi da sé, a eleggere le proprie autorità e i propri funzionari, a svolgere i
+propri compiti a propria discrezione e ad amministrare in piena indipendenza la cosa
+pubblica comunale.
+2 Il legislatore lascia ai Comuni un margine d’azione quanto ampio possibile.
 
 § 107
 
-Organisation
+Organizzazione
 
-1 Notwendige Organe jeder Gemeinde sind die Gesamtheit der Stimmberechtigten
+1 Gli organi che ogni Comune deve necessariamente avere sono il corpo elettorale,
 
-an der Urne, die Gemeindeversammlung oder der Einwohnerrat, der Gemeinderat
-und der Gemeindeammann.
-2 Die Gemeinden legen im Rahmen von Verfassung und Gesetz ihre Organisation in
-
-einer Gemeindeordnung fest.
-§ 108
-
-Zusammenarbeit der Gemeinden; Zusammenschlüsse49
-
-1 Der Kanton fördert und regelt die Zusammenarbeit unter den Gemeinden. Er kann
-
-Gemeindezusammenschlüsse unterstützen.50
-2 Mehrere Gemeinden können sich zur Erfüllung bestimmter Aufgaben zu Gemein-
-
-deverbänden zusammenschliessen. Die Organisation wird in Satzungen getroffen,
-die der Genehmigung des Regierungsrates unterliegen.
-49
-50
+composto degli aventi diritto di voto che si pronunciano alle urne, l’Assemblea
+comunale o il Consiglio comunale, il Municipio e il sindaco.
+2 I Comuni determinano la loro organizzazione in un regolamento comunale, nei
+limiti fissati dalla Costituzione e dalla legge.
 
 26
 
-Angenommen in der Volksabstimmung vom 30. Nov. 2003. Gewährleistungsbeschluss
-vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-Angenommen in der Volksabstimmung vom 30. Nov. 2003. Gewährleistungsbeschluss
-vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-
 131.227
 
-Aargau
+Argovia
 
-3 Durch Gesetz können die Gemeinden verpflichtet werden, Gemeindeverbände zu
+§ 108
 
-bilden oder einem Gemeindeverband beizutreten.
-4 Die Stimmberechtigten der angeschlossenen Gemeinden haben in den Gemeinde-
+Collaborazione intercomunale; aggregazioni56
 
-verbänden nach Massgabe des Gesetzes Wahl-, Antrags- und Entscheidungsrechte.
+1 Il Cantone promuove e disciplina la collaborazione intercomunale. Può sostenere
 
-Siebenter Abschnitt: Staat und Kirche
+l’aggregazione di Comuni.57
+2 Al fine di svolgere determinati compiti, più Comuni possono associarsi in consorzi.
+L’organizzazione consortile è disciplinata in uno statuto sottostante all’approvazione
+del Consiglio di Stato.
+3 La legge può obbligare i Comuni a costituire consorzi o ad aderirvi.
+4 Nei consorzi, gli aventi diritto di voto dei Comuni associati hanno, nella misura
+prevista dalla legge, diritti di voto, di proposta e di decisione.
+
+Capitolo 7
+
+Stato e Chiesa
+
 § 109
 
-Religionsgemeinschaften
+Comunità religiose
 
-1 Die
+1 La Chiesa evangelica riformata, la Chiesa cattolica romana e la Chiesa cattolica
 
-evangelisch-reformierte, die römisch-katholische und die christkatholische
-Kirche werden als Landeskirchen mit öffentlich-rechtlicher Selbständigkeit und eigener Rechtspersönlichkeit anerkannt.
+cristiana sono riconosciute quali chiese nazionali, con autonomia di diritto pubblico
+e propria personalità giuridica.
+2 Il Gran Consiglio può riconoscere quali enti ecclesiastici di diritto pubblico altre
 
-2 Der
+chiese e comunità religiose e in tal caso le disposizioni qui appresso sono loro applicabili per analogia.
+3 Le altre comunità religiose sottostanno al diritto privato. Esse hanno la possibilità
 
-Grosse Rat kann weitere Kirchen und Religionsgemeinschaften öffentlichrechtlich anerkennen, womit für sie die nachfolgenden Vorschriften sinngemäss zur
-Anwendung kommen.
-
-3 Die übrigen Religionsgemeinschaften unterstehen dem Privatrecht. Sie haben die
-
-Möglichkeit, die Zugehörigkeit ihrer Mitglieder in staatlichen Registern eintragen zu
-lassen.
+di far iscrivere in registri statali l’appartenenza dei loro membri.
 § 110
 
-Selbständigkeit der Landeskirchen
+Autonomia delle chiese nazionali
 
-1 Die Landeskirchen organisieren sich im Rahmen dieser Verfassung nach demokra-
+1 Le chiese nazionali si organizzano autonomamente secondo principi democratici,
 
-tischen Grundsätzen selbständig.
-2 Sie geben sich ein Organisationsstatut, dessen Erlass und Änderung der Genehmi-
+nei limiti fissati dalla presente Costituzione.
+2 Esse si danno uno statuto organizzativo la cui emanazione e le cui eventuali modifiche sottostanno all’approvazione del Gran Consiglio. Il Gran Consiglio accorda
+l’approvazione se lo statuto non contraddice né al diritto federale né a quello cantonale.
+3 L’organo supremo di ogni chiesa nazionale è il sinodo. Esso nomina l’organo esecutivo ed emana lo statuto organizzativo.
 
-gung des Grossen Rates unterliegt. Diese ist zu erteilen, wenn das Organisationsstatut weder Bundesrecht noch kantonalem Recht widerspricht.
-3 Oberstes Organ jeder Landeskirche ist die Synode. Diese wählt das vollziehende
-
-Organ und erlässt das Organisationsstatut.
 § 111
 
-Zugehörigkeit zu den Landeskirchen
+Appartenenza alle chiese nazionali
 
-1 Kantonseinwohner gehören der Landeskirche ihrer Konfession an, wenn sie die im
+1 Gli abitanti del Cantone appartengono alla chiesa nazionale della loro confessione
 
-Organisationsstatut genannten Erfordernisse erfüllen.
-2 Der Austritt kann jederzeit durch schriftliche Erklärung vorgenommen werden.
-3 Das Stimm- und Wahlrecht wird durch das Organisationsstatut geregelt.
+se adempiono le condizioni menzionate nello statuto organizzativo.
 
-§ 112
+56
+57
 
-Kirchgemeinden
-
-1 Die Landeskirchen setzen sich nach den Bestimmungen ihres Organisationsstatuts
-
-aus Kirchgemeinden zusammen.
-2 Die Kirchgemeinden sind selbständige Körperschaften des öffentlichen Rechts mit
-
-eigener Rechtspersönlichkeit. Jede Kirchgemeinde wählt eine Kirchenpflege als
-vollziehendes Organ ihre Abgeordneten in die Synode und ihre Pfarrer.
+Accettato nella votazione popolare del 30 nov. 2003. Garanzia dell’AF del 12 giu. 2006
+(FF 2006 5653 art. 1 n. 4 2609).
+Accettato nella votazione popolare del 30 nov. 2003. Garanzia dell’AF del 12 giu. 2006
+(FF 2006 5653 art. 1 n. 4 2609).
 
 27
 
 131.227
+
+Costituzioni cantonali
+
+2 L’uscita da una chiesa nazionale può avvenire in ogni tempo mediante dichiarazio-
+
+ne scritta.
+3 Il diritto di voto è disciplinato dallo statuto organizzativo.
+
+§ 112
+
+Parrocchie
+
+1 Le chiese nazionali si compongono di parrocchie secondo le disposizioni del loro
+
+statuto organizzativo.
+2 Le parrocchie sono enti autonomi di diritto pubblico con propria personalità giuri-
+
+dica. Ogni parrocchia elegge un consiglio parrocchiale quale organo esecutivo, i
+propri delegati al sinodo e i propri pastori o parroci.
 § 113
 
-Kantonsverfassungen
+Finanze
 
-Finanzwesen
+1 Per adempiere i compiti ecclesiastici elencati nello statuto organizzativo, le parroc-
 
-1 Für die Erfüllung kirchlicher Aufgaben, die im Organisationsstatut aufgezählt sind,
+chie possono riscuotere imposte dai loro membri.
+2 L’obbligo fiscale si conforma alla legislazione fiscale e alla tassazione dello Stato.
 
-können die Kirchgemeinden von ihren Angehörigen Steuern erheben.
-2 Die Steuerpflicht richtet sich nach der staatlichen Steuergesetzgebung und Veran-
+Lo statuto organizzativo deve prevedere un diritto di referendum per le decisioni
+parrocchiali relative all’aliquota fiscale e alle spese.
+3 Le chiese nazionali hanno il diritto di chiedere alle loro parrocchie contributi uniformi.
+4 Le chiese nazionali assicurano la perequazione finanziaria tra le parrocchie.
+5 Le chiese nazionali e le parrocchie amministrano il loro patrimonio e i loro introiti
+in completa indipendenza, secondo i principi applicati dallo Stato nell’amministrazione dei beni e introiti pubblici.
 
-lagung. Das Organisationsstatut hat für die Beschlüsse der Kirchgemeinden über
-Steuerfuss und Ausgaben ein Referendumsrecht vorzusehen.
-3 Den Landeskirchen steht das Recht zu, von ihren Kirchgemeinden gleichmässige
-
-Beiträge zu beziehen.
-4 Die Landeskirchen sind für den Finanzausgleich unter den Kirchgemeinden be-
-
-sorgt.
-5 Die Landeskirchen und Kirchgemeinden verwalten ihr Vermögen und ihre Ein-
-
-künfte selbständig nach den staatlichen Grundsätzen, die für die Verwaltung öffentlichen Gutes und öffentlicher Einkünfte gelten.
 § 114
 
-Rechtsschutz
+Tutela giurisdizionale
 
-1 Die Landeskirchen sind für einen genügenden Rechtsschutz der Konfessionsange-
+1 Le chiese nazionali si adoperano per una tutela giurisdizionale sufficiente degli ap-
 
-hörigen und der Kirchgemeinden besorgt.
-2 Letztinstanzliche Entscheide der landeskirchlichen Behörden sind nach Massgabe
+partenenti alle loro confessioni e delle parrocchie.
+2 Le decisioni di ultima istanza delle autorità delle chiese nazionali possono essere
 
-der Gesetzgebung an staatliche Organe weiterziehbar. Diesen steht die Kontrolle
-hinsichtlich der Übereinstimmung der Entscheide mit der Verfassung und dem Organisationsstatut zu.
+impugnate presso organi statali, nei limiti fissati dalla legislazione. Compete a questi
+organi controllare se tali decisioni siano conformi alla presente Costituzione e allo
+statuto organizzativo.
 § 115
 
-Verhältnis zum Bistum Basel
+Rapporti con la Diocesi di Basilea
 
-Die Bistumsverhältnisse der römisch-katholischen Landeskirche richten sich nach
-den Übereinkommen der Diözesanstände unter sich und mit der Kurie. Die Vertretung des Kantons in der Diözesankonferenz des Bistums Basel wird durch Abgeordnete der römisch-katholischen Landeskirche besorgt.
-
-Achter Abschnitt: Finanzordnung
-§ 116
-
-Finanzhaushalt und Finanzplanung
-
-1 Der
-
-Finanzhaushalt ist sparsam, wirtschaftlich, konjunkturgerecht und auf die
-Dauer ausgeglichen zu führen. Die Einhaltung dieser Grundsätze ist durch eine ausreichende Kontrolle zu überprüfen.
-
-2 Der Kanton und die Gemeinden sorgen für eine umfassende Aufgaben- und Fi-
-
-nanzplanung, die mit der Finanzplanung des Bundes in Einklang zu halten ist.
-3 Die Aufgaben und Ausgaben sind laufend auf ihre Notwendigkeit und Zweckmäs-
-
-sigkeit sowie auf ihre finanziellen Auswirkungen und ihre Tragbarkeit hin zu überprüfen.
+I rapporti diocesani della Chiesa cattolica romana si conformano alle convenzioni
+concluse dai Cantoni diocesani tra loro e con la Curia. La rappresentanza del Cantone alla Conferenza diocesana della Diocesi di Basilea è assicurata dai delegati della
+Chiesa cattolica romana.
 
 28
 
 131.227
 
-Aargau
+Argovia
+
+Capitolo 8: Ordinamento finanziario
+§ 116
+
+Gestione delle finanze e pianificazione finanziaria
+
+1 Le finanze devono essere gestite in modo parsimonioso, economico, adeguato alla
+
+congiuntura e, sul lungo periodo, equilibrato. L’osservanza di questi principi dev’essere oggetto di un controllo sufficiente.
+2 Il Cantone e i Comuni provvedono a una pianificazione completa dei compiti e
+
+delle finanze, che dev’essere mantenuta in sintonia con la pianificazione finanziaria
+della Confederazione.
+3 I compiti e le spese vanno periodicamente esaminati per accertarne la necessità e
+l’opportunità, le conseguenze finanziarie e la sostenibilità.
 
 § 117
 
-Gesetzliche Grundlagen
+Basi legali
 
-1 Der kantonale Finanzhaushalt, die Erhebung von kantonalen Abgaben und der Fi-
+1 La gestione delle finanze cantonali, la riscossione di tributi cantonali e la perequa-
 
-nanzausgleich sind durch Gesetz zu regeln. Der Grosse Rat ist ermächtigt, den Steuerfuss innerhalb eines durch das Gesetz begrenzten Rahmens festzusetzen.
-2 Die
+zione finanziaria sono disciplinate dalla legge. Il Gran Consiglio è autorizzato a
+fissare l’aliquota fiscale nei limiti fissati dalla legge.
+2 I Comuni riscuotono le loro imposte secondo il diritto cantonale. Essi determinano
+l’aliquota fiscale.
 
-Gemeinden beziehen ihre Steuern nach kantonalem Recht. Sie setzen den
-Steuerfuss fest.
 § 118
 
-Beschaffung der Mittel
+Provenienza dei fondi
 
-1 Der Kanton und die Gemeinden beschaffen ihre Mittel durch:
+1 Il Cantone e i Comuni si procurano i fondi loro necessari mediante:
 
 a.
 
-die Erhebung von Steuern, Gebühren und Beitragen;
+la riscossione di imposte, emolumenti e contributi;
 
 b.
 
-die Erträgnisse des Vermögens;
+i redditi patrimoniali;
 
 c.
 
-Beiträge und Anteile an Einnahmen öffentlicher Körperschaften, Unternehmungen und Einrichtungen;
+contributi e partecipazioni agli utili di enti, imprese e istituti pubblici;
 
 d.
 
-die Aufnahme von Darlehen und Anleihen.
+emissione e assunzione di prestiti.
 
-2 Gemeindeverbände bestreiten ihre Ausgaben aus Leistungen der Mitglieder sowie
+2 I consorzi intercomunali sopperiscono alle loro spese con prestazioni dei membri,
 
-aus Gebühren und Beiträgen.
+nonché con emolumenti e contributi.
 § 119
 
-Gestaltung der Steuern
+Strutturazione delle imposte
 
-1 Bei der Ausgestaltung der Steuern sind die Grundsätze der Solidarität und der Lei-
+1 Le imposte sono strutturate secondo i principi della solidarietà e della capacità dei
 
-stungsfähigkeit der Steuerpflichtigen zu beachten.
-2 Die Steuern sind so zu bemessen, dass die gesamte Belastung der Steuerpflichtigen
+contribuenti.
+2 Esse vanno calcolate in modo che l’onere complessivo dei contribuenti risulti sop-
 
-mit Abgaben nach sozialen Grundsätzen tragbar ist, die Leistungsfähigkeit der Wirtschaft nicht überfordert, der Wille zur Einkommens- und Vermögenserzielung nicht
-geschwächt und die Selbstvorsorge gefördert wird.
-3 Steuerhinterziehungen und Widerstände gegen die Steuererhebung sind wirksam
+portabile sotto il profilo sociale, non si esiga troppo dalla produttività dell’economia,
+la volontà del singolo di conseguire un reddito e un patrimonio non risulti affievolita
+e la previdenza individuale sia incentivata.
+3 Le sottrazioni d’imposta e le resistenze frapposte alla riscossione delle imposte
 
-zu ahnden.
-§ 120
+vanno represse efficacemente.
 
-Finanzausgleich
-
-1 Der Kanton stellt den Finanzausgleich sicher.
-2 Durch den Finanzausgleich sollen ausgewogene Verhältnisse in der Steuerbela-
-
-stung und in den Leistungen der Gemeinden zustande gebracht und die zeitgemässe
-Entwicklung der Gemeinden ermöglicht werden.
-3 An die Ausrichtung von Finanzausgleichsbeiträgen können aufgrund des Gesetzes
-
-Bedingungen und Auflagen geknüpft werden.
-
-Neunter Abschnitt: Die Revision der Verfassung
-§ 121
-
-1. Freie Revisionsmöglichkeit
-
-Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
 29
 
 131.227
+§ 120
+
+Costituzioni cantonali
+
+Perequazione finanziaria
+
+1 Il Cantone assicura la perequazione finanziaria.
+2 La perequazione finanziaria è volta a instaurare condizioni equilibrate nell’imposizione fiscale e nelle prestazioni dei Comuni, nonché a consentire uno sviluppo dei
+Comuni conforme alle esigenze dei tempi.
+3 Il versamento di contributi di perequazione finanziaria può, in base alla legge,
+
+essere subordinato a condizioni e oneri.
+
+Capitolo 9: Revisione della Costituzione
+§ 121
+
+1. Possibilità di revisione
+
+La Costituzione può essere riveduta in ogni tempo, totalmente o parzialmente.
 § 122
 
-Kantonsverfassungen
+2. Revisioni parziali
 
-2. Teilrevisionen
+1 Le revisioni parziali della Costituzione vengono intraprese in via legislativa e poi
 
-1 Die Teilrevisionen der Verfassung werden auf dem Wege der Gesetzgebung mit
-
-obligatorischer Volksabstimmung vorgenommen.
-2 Gegenstand einer Teilrevision können sein:
+sottoposte obbligatoriamente al voto del Popolo.
+2 Possono essere oggetto di una revisione parziale:
 
 a.
 
-eine einzelne Verfassungsbestimmung; oder
+una singola disposizione costituzionale; o
 
 b.
 
-eine Mehrzahl von Verfassungsbestimmungen, die einen einheitlichen Regelungsbereich ausmachen.
+più disposizioni costituzionali concernenti una stessa materia.
 
 § 123
 
-3. Totalrevisionen.
-a) Einleitung einer Totalrevision
+3. Revisione totale
+a) Avvio della revisione totale
 
-1 Das Volk entscheidet aufgrund eines Volksinitiativbegehrens oder eines Beschlus-
+1 Il Popolo decide previamente, in base a un’iniziativa popolare o a una decisione del
 
-ses des Grossen Rates vorweg, ob eine Totalrevision der Verfassung einzuleiten ist.
-2 Die Totalrevision ist durch einen Verfassungsrat vorzunehmen.
+Gran Consiglio, se occorra intraprendere una revisione totale della Costituzione.
+2 La revisione totale dev’essere elaborata da una Costituente.
 
 § 124
 
-b) Ausarbeitung durch den Verfassungsrat
+b) Elaborazione da parte della Costituente
 
-1 Der Verfassungsrat wird auf Anordnung des Regierungsrates aus allen Stimmbe-
+1 La Costituente è eletta su ordine del Consiglio di Stato fra tutti gli aventi diritto di
 
-rechtigten in derselben Mitgliederzahl und auf die gleiche Weise wie der Grosse Rat
-gewählt.
-2 Der Verfassungsrat erlässt eine Geschäftsordnung und bestimmt sein Verfahren.
+voto, con lo stesso numero di membri e la stessa procedura elettorale del Gran Consiglio.
+2 La Costituente si dà un regolamento interno e determina la propria procedura.
 
 § 125
 
-c) Volksabstimmung
+c) Votazione popolare
 
-Die revidierte Verfassung unterliegt der Volksabstimmung.
-
-Zehnter Abschnitt: Übergangsordnung
-§ 126
-
-Inkrafttreten
-
-1 Diese Verfassung tritt auf den 1. Januar des der Gewährleistung durch die Bundes-
-
-versammlung51 folgenden Jahres in Kraft.
-2 Auf diesen Zeitpunkt ist die Staatsverfassung vom 23. April 188552 des Kantons
-
-Aargau aufgehoben.
-§ 126a53
-
-Personen- und Funktionsbezeichnungen
-
-Die in der Kantonsverfassung genannten Personen- und Funktionsbezeichnungen
-beziehen sich auf beide Geschlechter.
-
-51
-52
-53
+La Costituzione riveduta è sottoposta al voto del Popolo.
 
 30
 
-Die Gewährleistung erfolgte am 15. Dez. 1981 (BBl 1981 III 1131).
-[AGS 1 1]
-Angenommen in der Volksabstimmung vom 5. Juni 2005. Gewährleistungsbeschluss vom
-12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 4 2813).
-
 131.227
 
-Aargau
+Argovia
 
+Capitolo 10: Ordinamento transitorio
+§ 126
+
+Entrata in vigore
+
+1 La presente Costituzione entra in vigore il 1° gennaio dell’anno successivo a quello
+
+in cui l’Assemblea federale le avrà conferito la garanzia federale.58
+2 A tale data sarà abrogata la Costituzione del Cantone di Argovia del 23 aprile
+1885.59
+
+§ 126a60
+
+Designazioni di persone e funzioni
+
+Nella presente Costituzione, le designazioni di persone e funzioni si riferiscono ai
+due sessi.
 § 127
 
-Aufhebung bisherigen Rechts
+Abrogazione del diritto anteriore
 
-Bestimmungen im bisherigen Recht, welche dieser Verfassung widersprechen, sind
-aufgehoben. Vorbehalten bleiben besondere Bestimmungen dieser Übergangsordnung.
+Le disposizioni del diritto anteriore che contraddicano alla presente Costituzione sono abrogate. Sono salve le disposizioni speciali del presente ordinamento transitorio.
 § 128
 
-Beschränkte Weitergeltung bisherigen Rechts
+Ultrattività parziale del diritto anteriore
 
-1 Erlasse, die in einem nach dieser Verfassung nicht mehr vorgesehenen Verfahren
+1 Gli atti normativi che erano stati elaborati secondo una procedura non più prevista
 
-geschaffen worden sind, bleiben weiter in Kraft.
-2 Die
+dalla presente Costituzione rimangono in vigore.
+2 L’eventuale modifica di tali atti normativi avverrà secondo la presente Costituzione. Le disposizioni che secondo la presente Costituzione devono essere emanate
+sotto forma di legge possono essere modificate soltanto in via legislativa.
+3 Le disposizioni relative all’adempimento di compiti pubblici privi di base costituzionale ai sensi del § 26 capoverso 1 della presente Costituzione rimangono in vigore sino alla loro modifica.
+4 Il § 82 capoverso 3 della presente Costituzione si applica anche in caso di modifica
 
-Änderung dieser Erlasse richtet sich nach dieser Verfassung. Insbesondere
-können Bestimmungen, die nach dieser Verfassung der Gesetzesform bedürfen, nur
-auf dem Wege der Gesetzgebung abgeändert werden.
+dei trattati internazionali e intercantonali attualmente in vigore.
+5 Le proposte sottoposte al Gran Consiglio di emanare disposizioni legali o prendere
 
-3 Bestimmungen über die Erfüllung öffentlicher Aufgaben, die einer verfassungs-
-
-mässigen Grundlage im Sinne von § 26 Absatz 1 dieser Verfassung entbehren, bleiben bis zu ihrer Änderung in Kraft.
-4 Auf die Änderung bisheriger internationaler und interkantonaler Verträge findet
-
-§ 82 Absatz 3 dieser Verfassung Anwendung.
-5 Dem Grossen Rat unterbreitete Anträge auf Erlass gesetzlicher Bestimmungen
-
-oder zur Fassung von Beschlüssen nach § 63 dieser Verfassung werden nach bisherigem Recht behandelt, wenn sie im Zeitpunkt des Inkrafttretens der Verfassungsänderung vom 18. Dezember 2001 beim Grossen Rat hängig waren.54
+decisioni secondo il § 63 della presente Costituzione sono trattate secondo il diritto
+anteriore se ancora pendenti dinanzi al Gran Consiglio al momento dell’entrata in
+vigore della modifica costituzionale del 18 dicembre 2001.61
 § 129
 
-Übergangsfristen für behördliche Ermächtigungen
+Termini transitori per competenze conferite alle autorità
 
-1 Spätestens fünf Jahre nach Inkrafttreten dieser Verfassung fallen Ermächtigungen
+1 Il più tardi cinque anni dopo l’entrata in vigore della presente Costituzione, le com-
 
-des Grossen Rates und des Regierungsrates zur Ausgabenbewilligung, Anleihensaufnahme und Rechtssetzung dahin, soweit sie § 63 Absätze 1, 2 und 3, § 78 Absätze 1 und 2 oder § 91 Absatz 2 dieser Verfassung nicht entsprechen.
-2 Der Grosse Rat kann innert fünf Jahren, vom Inkrafttreten dieser Verfassung an ge-
+petenze conferite al Gran Consiglio e al Consiglio di Stato di autorizzare spese, as58
+59
+60
+61
 
-rechnet, solche Ermächtigungen der Behörden den Bestimmungen von § 63 Absätze
-2 und 3, § 78 Absatz 2 und § 91 Absatz 2 anpassen. Soweit diese Beschlüsse nicht
-als Dekrete und Verordnungen gemäss. 78 Absatz 2 und § 91 Absatz 2 ergehen
-können, unterliegen sie der Volksabstimmung gemäss § 63 Absatz 1 und. 131 dieser
-Verfassung.
-§ 130
-
-Erlass neuen Rechts
-
-1 Ist neues Recht zu erlassen, so haben es die Behörden beförderlich auszuarbeiten.
-2 Die Gesetzgebung zu § 69 Absätze 3 und 4 ist spätestens bis ein Jahr vor Beginn
-
-der Amtsperiode 1985/89 der Volksabstimmung zu unterbreiten.
-
-54
-
-Angenommen in der Volksabstimmung vom 2. Juni 2002. Gewährleistungsbeschluss vom
-12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 6, 2002 6686).
+Garanzia conferita dall’AF il 15 dic. 1981 (FF 1981 III 1059 art. 1 II 253).
+[Raccolta delle leggi del Canton Argovia, AGS 1 1]
+Accettato nella votazione popolare del 5 giu. 2005. Garanzia dell’AF del 12 giu. 2006
+(FF 2006 5653 art. 1 n. 4 2609).
+Accettato nella votazione popolare del 2 giu. 2002. Garanzia dell’AF del 12 mar. 2003
+(FF 2003 2514 art. 1 n. 6, 2002 5948).
 
 31
 
 131.227
 
-Kantonsverfassungen
+Costituzioni cantonali
 
-3 Die
+sumere prestiti o emanare atti normativi decadono se non sono conformi ai §§ 63
+capoversi 1, 2 e 3, 78 capoversi 1 e 2 o 91 capoverso 2 della presente Costituzione.
+2 Il Gran Consiglio può, entro cinque anni dall’entrata in vigore della presente Costi-
 
-Landeskirchen haben ihre Organisationsstatute innert drei Jahren, vom Inkrafttreten dieser Verfassung an gerechnet, dem Grossen Rat zur Genehmigung zu
-unterbreiten.
+tuzione, adattare queste competenze delle autorità alle disposizioni dei §§ 63 capoversi 2 e 3, 78 capoverso 2 e 91 capoverso 2. Laddove non possano essere fatti
+mediante decreti o ordinanze ai sensi dei §§ 78 capoverso 2 e 91 capoverso 2, questi
+adattamenti sottostanno al voto del Popolo conformemente ai §§ 63 capoverso 1 e
+131 della presente Costituzione.
+§ 130
+
+Emanazione di nuovo diritto
+
+1 Se dev’essere emanato nuovo diritto, le autorità devono elaborarlo in tempi brevi.
+2 La legislazione relativa al § 69 capoversi 3 e 4 della presente Costituzione dev’essere sottoposta al voto del Popolo il più tardi un anno prima dell’inizio della legislatura 1985/89.
+3 Le Chiese nazionali sono tenute a sottoporre per approvazione al Gran Consiglio i
+
+loro statuti organizzativi entro tre anni dall’entrata in vigore della presente Costituzione.
 § 131
 
-Begehren um fakultative Volksabstimmungen
+Richiesta di votazioni popolari facoltative
 
-Bis zum Erlass gesetzlicher Bestimmungen gelten für das Recht, fakultative Volksabstimmungen gemäss § 63 Absatz 1 dieser Verfassung zu begehren, folgende Bestimmungen:
+Per quanto concerne il diritto di chiedere votazioni popolari facoltative ai sensi del
+§ 63 capoverso 1 della presente Costituzione, sino alla promulgazione delle pertinenti disposizioni di legge si applica quanto segue:
 
-55
+62
 
 32
 
 a.
 
-Die Referendumsfrist dauert 90 Tage ab amtlicher Veröffentlichung der dem
-fakultativen Referendum unterstellten Erlasse und Beschlüsse.
+il termine di referendum è di 90 giorni dalla pubblicazione ufficiale degli atti
+normativi o delle decisioni sottoposti a referendum facoltativo;
 
 b.
 
-Die Zustimmung zum Referendumsbegehren erfolgt durch Einzelunterschrift auf Unterschriftenlisten.
+l’adesione alla domanda di referendum si esprime con la firma individuale
+su apposite liste;
 
 c.
 
-Jede Unterschriftenliste muss die Bezeichnung des referendumspflichtigen
-Erlasses oder Beschlusses mit dem Datum der Verabschiedung durch den
-Grossen Rat, die Einwohnergemeinde der stimmberechtigten Unterzeichner
-sowie den Hinweis darauf enthalten, dass sich strafbar macht, wer das Ergebnis einer Unterschriftensammlung für ein Referendum fälscht (Art. 282
-StGB55).
+ogni lista di firme deve indicare l’atto normativo o la decisione sottoposti a
+referendum, la data di adozione da parte del Gran Consiglio e il Comune politico del firmatario avente diritto di voto, nonché menzionare che chiunque
+altera il numero delle firme a sostegno della domanda di referendum si rende punibile (art. 282 CP62);
 
 d.
 
-Der Stimmberechtigte muss seinen Namen handschriftlich und leserlich auf
-die Unterschriftenliste schreiben und alle weitern zur Feststellung der Identität nötigen Angaben, wie Vornamen, Jahrgang und Adresse, machen. Er
-darf das gleiche Referendumsbegehren nur einmal unterschreiben.
+l’avente diritto di voto deve apporre di proprio pugno e leggibilmente il proprio nome sulla lista e dare tutte le indicazioni che consentano di identificare
+la sua identità, quali prenomi, anno di nascita e indirizzo. Può firmare una
+sola volta la stessa domanda di referendum;
 
 e.
 
-Die Unterschriftenlisten sind rechtzeitig vor Ablauf der Referendumsfrist
-der Gemeindekanzlei der Einwohnergemeinde, in welcher die Unterzeichner
-stimmberechtigt sind, zuzustellen. Der Gemeindeschreiber bescheinigt kostenlos das Stimmrecht der in der Einwohnergemeinde stimmberechtigten
-Unterzeichner, worauf die Unterschriftenlisten umgehend den Absendern zurückzugeben sind.
+le liste delle firme devono essere inviate tempestivamente, prima della scadenza del termine di referendum, alla cancelleria del Comune politico dove i
+firmatari hanno diritto di voto. Il segretario comunale attesta gratuitamente il
+diritto di voto dei firmatari aventi diritto di voto nel Comune, dopo di che,
+senza indugio, rinvia le liste ai mittenti;
 
-f.
-
-Die Stimmrechtsbescheinigung muss in Worten oder Ziffern die Zahl der bescheinigten Unterschriften angeben, datiert sein, die eigenhändige Unterschrift des Gemeindeschreibers sowie den Stempel des Bescheinigenden
-aufweisen.
-
-g.
-
-Die Stimmrechtsbescheinigung wird verweigert, wenn und soweit die in Bst.
-c und d dieses Paragraphen genannten Voraussetzungen nicht erfüllt sind.
-Der Verweigerungsgrund ist auf der Unterschriftenliste anzugeben. Hat der
-Stimmberechtigte mehrfach unterschrieben, so wird nur eine Unterschrift bescheinigt.
-
-h.
-
-Das Referendumsbegehren ist innerhalb der Referendumsfrist der Staatskanzlei einzureichen.
-
-SR 311.0
+RS 311.0
 
 131.227
 
-Aargau
+Argovia
+
+f.
+
+l’attestazione del diritto di voto deve indicare in tutte lettere o in cifre il numero delle firme attestate, dev’essere datata, firmata di proprio pugno dal
+segretario comunale e munita del timbro dell’attestatore;
+
+g.
+
+l’attestazione è negata qualora e per quanto le condizioni di cui alle lettere c)
+e d) del presente paragrafo non siano adempiute. Il motivo del diniego va indicato sulla lista. Se l’avente diritto di voto ha firmato più volte, soltanto una
+firma è attestata;
+
+h.
+
+la domanda di referendum dev’essere depositata alla Cancelleria dello Stato
+entro il termine di referendum;
 
 i.
 
-Die Staatskanzlei kann Mängel der Bescheinigung vor und nach Ablauf der
-Referendumsfrist beheben lassen, soweit das Zustandekommen des Referendums davon abhängt.
+la Cancelleria dello Stato può far rimediare ai difetti dell’attestazione prima
+e dopo la scadenza del termine di referendum, se la riuscita formale del referendum ne dipende;
 
 k.
 
-Ungültig sind Unterschriften auf Listen, welche die gestellten Erfordernisse
-nicht erfüllen oder nach Ablauf der Referendumsfrist eingereicht worden
-sind, sowie Unterschriften von Unterzeichnern, deren Stimmrecht nicht, ungültig oder zu Unrecht bescheinigt worden ist.
+sono nulle le firme che figurano su liste che non soddisfanno alle esigenze
+menzionate o che sono state depositate dopo la scadenza del termine di referendum, nonché quelle di persone il cui diritto di voto non è stato attestato o
+riguardo alle quali l’attestazione risulta nulla o accordata a torto;
 
-l.
+1.
 
-Nach Ablauf der Referendumsfrist stellt der Regierungsrat fest, ob das Referendum gültig zustande gekommen ist, und veröffentlicht die entsprechende
-Verfügung unter Angabe der Zahl der gültigen und ungültigen Unterschriften im Amtsblatt des Kantons Aargau.
+scaduto il termine di referendum, il Consiglio di Stato accerta se il referendum è formalmente riuscito e pubblica la relativa decisione nel Foglio ufficiale del Cantone di Argovia, indicando il numero delle firme valide e quello
+delle firme nulle.
 
 § 132
 
-Verschiedene Übergangsbestimmungen
+Disposizioni transitorie diverse
 
-1 Die Behörden und die Beamten beenden die bei Inkrafttreten dieser Verfassung
+1 Le autorità e i funzionari portano a termine secondo il diritto anteriore il periodo
 
-laufende Amtsperiode nach bisherigem Recht.
-2 Bis zum Erlass der Gesetzgebung gemäss § 69 Absätze 3 und 4 sowie § 130 Ab-
+amministrativo in corso al momento dell’entrata in vigore della presente Costituzione.
+2 Sino all’entrata in vigore della legislazione ai sensi dei §§ 69 capoversi 3 e 4 e 130
+capoverso 2 della presente Costituzione, le disposizioni della vecchia Costituzione
+continuano ad applicarsi per quanto concerne le incompatibilità per parentela in seno
+alle autorità e l’eleggibilità al Gran Consiglio.
+3 I prefetti supplenti già in funzione al momento dell’entrata in vigore della presente
 
-satz 2 dieser Verfassung gelten für den Verwandtenausschluss in Behörden und für
-die Wählbarkeit in den Grossen Rat die Bestimmungen der bisherigen Verfassung.
-3 Die Bezirksamtmann-Stellvertreter, die beim Inkrafttreten dieser Verfassung be-
-
-reits im Amte stehen, unterliegen für ihre Wiederwahlen nicht § 61 Absatz 1 Bst. g
-dieser Verfassung.
+Costituzione non sottostanno per la loro rielezione al § 61 capoverso 1 lettera g.
 
 33
 
 131.227
 
-Kantonsverfassungen
+Costituzioni cantonali
 
-Sachregister
-Die Zahlen verweisen auf die Paragraphen und Paragraphenteile der Verfassung
+Indice
+Capitolo 1: Principi generali
+Popolo e potere dello Stato .................................................................... § 1
+Orientamento dell’attività pubblica ....................................................... § 2
+Rapporti con la Confederazione............................................................. § 3
+Rapporti con gli altri Cantoni ................................................................ § 4
+Comuni................................................................................................... § 5
+Cittadinanza ........................................................................................... § 6
 
-Abfallbeseitigung 44
-Abgaben s. Steuern
-Abkommen s. Verträge
-Abstimmungen s. Volksabstimmungen
-Abwässer Ableitung 44
-Ämter Wählbarkeit, Unvereinbarkeit und
-Ausstand 69
-Amtsdauer 70
-Amtssitz 71
-Alter als Voraussetzung zur Stimmberechtigung 59
-Altstoffe Wiederverwertung 44
-Anhörung bei Vorlagen 66
-Anleihen
-– Kompetenz des Grossen Rates 812
-– Volksabstimmung 631 e, 3
-Anregung allgemeine
-– bei Gesetzesinitiativen 641
-– bei Volksinitiativbegehren 642
-Anstalten
-– Gebührenfestsetzung 821 f
-– Organisation 942, 3
-Arbeitsgerichte s. Gerichte
-Arbeitslosigkeit
-– Schutz und Milderung 252 b, 394
-s. auch Staatsziele
-Armenrecht 222
-Auen-Schutzpark 425
-Aufgaben
-– vom Bund übertragene 32
-– der Gemeinden 263, 27, 104
-– interkantonale 4
-– der Kantone 25–27
-Aufgabenplanung 116
-Aufsicht (Oberaufsicht)
-– des Grossen Rates 80
-– des Regierungsrates 901, 933
-– des Staates über
-– Gemeinden 5
-– Privatschulen 332
-Ausbildung s. Erziehung und Ausbildung
-Ausgaben
-– laufende Überprüfung 1163
-– Volksabstimmung, fakultative 631 d, 2
-– in Kirchgemeinden 1132
-– Zuständigkeit des Grossen Rates 811
+Capitolo 2: Diritti fondamentali
+1. Valenza .............................................................................................. § 7
+2. Limiti ................................................................................................. § 8
+3. Tutela della dignità umana ................................................................. § 9
+4. I singoli diritti fondamentali ...................................................................
+a) Uguaglianza giuridica ................................................................... § 10
+b) Libertà di credo e di coscienza ..................................................... § 11
+c) Libertà delle comunità religiose ................................................... § 12
+d) Libertà di opinione e d’informazione ........................................... § 13
+e) Libertà della scienza e dell’arte .................................................... § 14
+f) Diritto alla libertà personale e alla tutela della sfera
+privata ............................................................................................... § 15
+g) Libertà di movimento ................................................................... § 16
+h) Libertà di riunione ........................................................................ § 17
+i) Libertà di associazione .................................................................. § 18
+k) Libertà di petizione ....................................................................... § 19
+1) Libertà economica ........................................................................ § 20
+m) Garanzia della proprietà .............................................................. § 21
+n) Garanzie procedurali generali ...................................................... § 22
+o) Garanzie procedurali speciali ....................................................... § 23
+p) Divieto di atti normativi con effetto retroattivo ........................... § 24
+
+Capitolo 3: Compiti pubblici
+A. In genere
+Finalità dello Stato ............................................................................... § 25
+Basi giuridiche ..................................................................................... § 26
+Ordine e sicurezza pubblici .................................................................. § 27
 
 34
 
-Ausstand s. Unvereinbarkeit
-Baudenkmäler Schutz 362
-Bauwesen 47
-Beamte
-– Ausstand, Unvereinbarkeit 694, 5
-– Beamtenrecht, Regelung durch Gesetz 941
-– Verantwortlichkeit 751, 3
-– Verpflichtung auf Verfassung und
-Gesetz 74
-– Wahl durch
-– Gemeinden 1061
-– Regierungsrat 892 e
-– Volk 611
-Begnadigung 821 k
-Behörden 68 ff.
-– Amtsdauer 70
-– Amtseid oder Gelöbnis 74
-– Ausübung der Staatsgewalt 1
-– Grundsätze der Tätigkeit 68
-– Informationspflicht 73
-– Verantwortlichkeit 75
-– Wählbarkeit, Unvereinbarkeit,
-Ausstand 69
-Benachteilige Kinder
-– ausgleichende Massnahmen 343
-Berufsausübung Freiheit 20
-Berufsbildung 301–3
-Berufswahlfreiheit 20
-Beteiligung an gemischtwirtschaftlichen
-und privaten Unternehmungen 58
-Bezirke
-– Bezirksgerichte s. Gerichte
-– Bezirksschulrat, Zuständigkeit 31b
-– Einteilung 1031
-– Stellung und Aufgaben 102
-– Wahlkreise 772
-Bildung 28–35 s. auch Staatsziele
-Bildungsanstalten
-– Lehrerbildungsanstalten 301
-– Kostentragung 341
-Bistum Basel 115
-Boden s. Umweltschutz
-Bodenschätze Gewinnung 551 c
-Briefgeheimnis 15
-Budget
-– Festsetzung durch Grossen Rat 811
-
-Aargau
-
-– Festsetzung durch Leitungsorgan der
-Gerichte 961
-– Festsetzung durch Regierungsrat 903
-Bund
-– Begehren um Volksabstimmung über
-Bundesgesetze und um Einberufung
-der Bundesversammlung 821 b
-Bundesaufgaben Erfüllung 3
-Bundesversammlung
-– Begrenzung der Zahl der
-– Oberrichter 962
-– Regierungsräte 882
-Bürger
-– Bürgerrecht 6
-– Gleichheit vor dem Gesetz 10
-– Niederlassungsfreiheit 16
-– Stimmrecht 59, 60
-s. auch Grundrechte
-Bussen
-– Ausfällung 992
-– Strafkompetenz 993
-Datenmissbrauch Schutz 15
-Denkmäler s. Kulturpflege
-Departemente s. Kantonale Verwaltung
-Eigentum
-– Beschränkungen 212, 4
-– Garantie 211
-– Streuung 502, 51b
-Einnahmen von Kanton und
-Gemeinden 1181
-Einwohnergemeinden s. Gemeinden
-Einwohnerrat 622, 634, 1071
-Energie 54
-Enteignung 213, 4
-Entlastung, administrative von Unternehmen 502bis
-Erholungslandschaft Schutz 43
-Erwachsenenbildung 304
-Erziehung 28–35
-Ethnische Minderheiten 48
-Fachschulen 302, 32
-Fakultatives Referendum s. Referendum
-Familienschutz 38
-Festnahme s. Freiheitsentzug
-Finanzausgleich 1171, 120
-– Landeskirchen 1134
-Finanzhaushalt und -kontrolle 116, 117
-– Mittelbeschaffung 1181
-Finanzplan 1162
-Fischereiregal 55
-
 131.227
 
-Forschung
-– Beitragsleistung 321
-– Einrichtungen 322
-– Freiheit 14
-– medizinische 414
-Freiheitsrechte s. Grundrechte
-Freiheitsentzug 23
-Freizügigkeitsrecht 16
-Friede, sozialer 50
-Friedensrichter
-– Funktion 981 a
-– Wahl 611 f
-Fürsorge 39
-Gebäudefeuerversicherung
-– Regalrecht 551 f
-Gefangene
-– Rechte und Pflichten 40
-Gemeinden
-– Aufgaben 26, 27, 291, 104
-– Behörden
-– Bussenkompetenz 992
-– Volkswahl 611 f
-– Bestand, Einteilung 105
-– Gemeindesteuern 1172
-– Gemeindeverbände 1082–4, 1182
-– Gemeindeversammlung 592, 622, 634,
-1071
-– Organisation 107
-– Selbständigkeit 5, 106
-– Zusammenarbeit 108
-Gemeindezusammenschlüsse 1081
-Gerichte
-– Handelsgericht 98
-– Jugendgericht 99
-– Justizverwaltung 96
-– Leitungsorgan der 961, 975
-– Obergericht 98, 99
-– Mitgliedschaft in der Bundesversammlung 961
-– Öffentlichkeit der Verhandlungen 722
-– Organisation und Verfahren 97
-– Strafgerichte 99
-– Unabhängigkeit 95
-– Versicherungsgericht 1001
-– Verwaltungsgericht 1001
-– Zivilgerichte 98
-Gesetz
-– Begriff 781
-– dringliches 784
-– Gesetzesinitiative 621 d, 64
-– Rückwirkung, Verbot 24
-– Volksabstimmung 621 b, 63
-– Volksinitiativbegehren 64
-– Vollzug 871
-– Zuständigkeit zur Rechtsetzung 78
+Argovia
 
+B. I singoli compiti
+1. Educazione e formazione ........................................................................
+a) Base .............................................................................................. § 28
+b) Scuole di base, scuole d’infanzia, scuole speciali, case
+di accoglienza ................................................................................... § 29
+c) Scuole medie superiori, formazione e perfezionamento
+professionali ..................................................................................... § 30
+d) Autorità scolastiche ...................................................................... § 31
+e) Università ..................................................................................... § 32
+f) Scuole private ............................................................................... § 33
+g) Assunzione delle spese ................................................................. § 34
+h) Principi dell’istruzione nelle scuole pubbliche
+2. Politica culturale .............................................................................. § 36
+3. Pluralità dell’informazione .............................................................. § 37
+4. Socialità ..................................................................................................
+a) Protezione della famiglia .............................................................. § 38
+abis) Interessi della gioventù ..........................................................§ 38bis
+b) Assistenza sociale......................................................................... § 39
+c) Esecuzione delle pene e delle misure ........................................... § 40
+5. Politica sanitaria............................................................................... § 41
+6. Protezione dell’ambiente ........................................................................
+a) In genere ....................................................................................... § 42
+b) Sorgenti d’acque minerali ............................................................ § 43
+c) Eliminazione dei rifiuti ................................................................. § 44
+7. Assetto territoriale e costruzioni .............................................................
+a) Pianificazione del territorio .......................................................... § 45
+b) Cose pubbliche ............................................................................. § 46
+c) Costruzioni ................................................................................... § 47
+8. Minoranze etniche ........................................................................... § 48
+9. Trasporti ........................................................................................... § 49
+10. Ordinamento economico .......................................................................
+a) Obiettivi della politica economica cantonale ............................... § 50
+b) Agricoltura e silvicoltura.............................................................. § 51
+c) Prescrizioni di polizia economica................................................. § 52
+d) Approvvigionamento idrico ......................................................... § 53
+e) Approvvigionamento energetico .................................................. § 54
+f) Diritti di regalìa ............................................................................. § 55
+fbis) Lotterie ...................................................................................§ 55bis
+g) Assicurazioni obbligatorie ........................................................... § 56
 35
 
 131.227
 
-Gesteine Schutz s. Umweltschutz
-Gesuche und Eingaben s. Petitionsfreiheit
-Gesundheitswesen 41
-Gewaltenteilung
-– Grundsatz 682
-Gewässerschutz s. Umweltschutz
-Glaubens- und Gewissensfreiheit
-– Grundsatz 111
-– Schranken 112
-Grenzänderungen und -bereinigungen
-471, 1032
-Grosser Rat
-– Beschlüsse 621 c, e, 631 c-e
-– bundesstaatliche Mitwirkungsrechte 821 b
-– Finanzzuständigkeiten 129
-– Fraktionen 843
-– Kommissionen 841, 2
-– Konstituierung 83
-– Oberaufsicht 80
-– Organisation 86
-– Planung 79
-– Sitzverteilung 773
-– Straffreiheit parlamentarischer
-Äusserungen 754
-– Volkswahl 611 a
-– Vorschlagsrecht 85
-– Wahl 77
-– Zusammensetzung 762
-– Zuständigkeiten
-– finanzielle 81
-– Rechtsetzung 78
-– bei Volksinitiativbegehren 65
-– weitere 82
-Grundeigentum Garantie 21
-Grundrechte 7–24
-Haftung des Staates s. Verantwortlichkeit
-Handelsgericht s. Gerichte
-Heilquellen und -bäder Schutz 43
-s. auch Regalrechte
-Heime 294, 5, 393
-Historische Stätten s. Kulturpflege
-Hochschulen s. Schulwesen
-Information der Öffentlichkeit 73
-Informationsfreiheit 13
-Initiative
-– Volksinitiative
-– Abstimmung 621 c, d
-– Gesetzesinitiative 64
-– Verfassungsinitiative 64
-– Behandlung von Initiativen durch den
-Grossen Rat 65
+Costituzioni cantonali
+
+h) Banca cantonale ............................................................................ § 57
+i) Partecipazioni ................................................................................ § 58
+
+Capitolo 4: Diritti e doveri politici del Popolo
+Diritto di voto....................................................................................... § 59
+Esercizio del diritto di voto .................................................................. § 60
+Elezioni popolari .................................................................................. § 61
+Votazioni popolari obbligatorie ........................................................... § 62
+Votazioni popolari facoltative.............................................................. § 63
+Deposito di iniziative popolari ............................................................. § 64
+Trattazione delle iniziative popolari .................................................... § 65
+Consultazioni ....................................................................................... § 66
+Partiti .................................................................................................... § 67
+
+Capitolo 5: Autorità e loro funzioni
+A. In genere
+Principi inerenti all’efficienza dello Stato e alla divisione dei
+poteri .................................................................................................... § 68
+Eleggibilità, incompatibilità e astensione ............................................ § 69
+Periodo amministrativo e rapporti d’impiego ...................................... § 70
+Sede ufficiale ....................................................................................... § 71
+Pubblicità ............................................................................................. § 72
+Informazione ........................................................................................ § 73
+Impegno verso la Costituzione e la legge ............................................ § 74
+Responsabilità ...................................................................................... § 75
+
+B. Gran Consiglio
+1. Statuto e composizione .................................................................... § 76
+2. Elezione............................................................................................ § 77
+3. Competenze del Gran Consiglio .............................................................
+a) Attività normativa ......................................................................... § 78
+b) Pianificazione ............................................................................... § 79
+c) Alta vigilanza parlamentare .......................................................... § 80
+d) Adozione del bilancio di previsione e rapporto............................ § 81
+e) Altre competenze .......................................................................... § 82
+4. Procedura interna ....................................................................................
+a) Presidenza ..................................................................................... § 83
+b) Commissioni e gruppi parlamentari ............................................. § 84
+c) Diritto di proporre nuovi oggetti .................................................. § 85
+5. Norme organizzative ........................................................................ § 86
 
 36
 
-Kantonsverfassungen
-
-Interkantonale und internationale Verträge s. Verträge
-Jagdregal 551 a
-Jahresbericht, des Grossen Rates 811
-Jahresrechnung 811
-Jugend
-– Jugendbelange 38bis
-– Jugendschutz 133, 153
-Kantonalbank 57
-Kantonale Verwaltung
-– Gliederung 93
-– Leitung 90
-– Organisation 94
-– Übertragung der Aufgaben 933
-Kantonalparteien s. Parteien
-Kindergärten 291-3, 5, 342
-Kirchen
-– Anerkennung 109
-– Austritt 1112
-– Freiheit der Religionsgemeinschaften 12
-– Kirchgemeinden 112
-– Steuerhoheit 113
-– Organisation 110
-– Rechtsschutz 114
-– Synode 1103
-– Verhältnis zum Bistum Basel 115
-– Zugehörigkeit zu den Landeskirchen 111
-Kulturpflege und -güter 36
-Kultusfreiheit s. Kirchen
-Kunstfreiheit 14
-Landammann Wahl 922
-Landeskirchen s. Kirchen
-Landschaftsschutz s. Umweltschutz
-Landstatthalter Wahl 922
-Landwirtschaft Förderung 51a, d
-Lärmbekämpfung s. Umweltschutz
-Leben
-– polizeilicher Schutz 27
-– Recht auf Leben 151
-Lehrziele staatliche 35
-Lotterien 55bis
-Massenmedien 133, 37
-Massnahmenvollzug 40
-Medizinalpersonen s. Gesundheitswesen
-Medizinische Versorgung s. Gesundheitswesen
-Mehrheitswahlverfahren 613
-Meinungsäusserung im Grossen Rat 754
-
-Aargau
-
-Meinungsfreiheit 13
-Menschen hilfsbedürftige 391
-Menschenwürde Achtung 9, 154
-Mietgerichte 982
-Minderheiten ethnische 48
-Mittelschulen s. Schulwesen
-Natur s. Umweltschutz
-Niederlassungsfreiheit 16
-Notverordnung des Regierungsrates 914
-Obergericht s. Gerichte
-Öffentliche Aufgaben
-– Allgemeines 25–27
-– einzelne Aufgaben 28 ff.
-– Verantwortlichkeit von Organisationen
-und Privaten 752, 3, 1003
-Öffentliche Ordnung und Sicherheit
-Wahrung
-– Grundsatz 27
-– Zuständigkeit des Regierungsrates 892 a
-Öffentliches Beschaffungswesen 821 l
-Öffentliches Interesse Wahrung 68
-Öffentliche Sachen 46
-Öffentlicher Verkehr s. Verkehrswesen
-Öffentlichkeit
-– Öffentlichkeitsprinzip 721
-– Information 73
-– Verhandlungen im Grossen Rat 722
-Ombudsmann 101
-Organisationen
-– Verantwortlichkeit bei der Erfüllung
-öffentlicher Aufgaben 752, 3, 1003
-Ortsbürgergemeinden 1043, 1052
-Parlament s. Grosser Rat
-Parteien politische 67
-Partialrevision s. Revision
-Personalrecht 702
-Personenbezeichnungen 126a
-Persönliche Freiheit 15
-Petitionsfreiheit 19
-Planungsreferendum 631 a
-Polizeiklausel 27
-Pressefreiheit 13
-Private
-– Ausführungsbestimmungen 785
-– Verantwortlichkeit bei der Erfüllung
-öffentlicher Aufgaben 752, 3, 1003
-Privatschulen s. Schulwesen
-
 131.227
 
-Privatsphäre Schutz 152
-Raumplanung 45
-Rechte
-– politische
-– Initiative s. Initiative
-– Stimm- und Wahlrecht 59
-– Volksabstimmung 62, 63
-– Volkswahlen 61
-– verfassungsmässige s. Grundrechte
-Rechtliches Gehör Ansprach 221, 231
-Rechtsauskunftsstellen 972
-Rechtsgleichheit 10
-Rechtspflege
-– allgemeine s. Gerichte
-– Gewaltentrennung 682
-– Kompetenzstreitigkeiten, Entscheid 1002
-– unentgeltliche 222
-Rechtsstaatliches Handeln 2
-Referendum (Volksabstimmung)
-– fakultatives 63
-– Übergangsregelung 131
-– obligatorisches 62
-– Vertragsreferendum 63 1 c
-– Verfassungsreferendum 122, 123
-Regalgüter Vorbehalt bestehender Privatrechte 552
-Regalrechte des Kantons 55
-– als Vorbehalt zur Wirtschaftsfreiheit 202
-Regierungsrat
-– Funktion 871
-– Kollegialsystem 921
-– Kompetenzen 89
-– Leitung der Verwaltung 90
-– Mitgliedschaft in der Bundesversammlung
-882
-– Organisation 94
-– Rechtsetzung 91
-– Staatskanzlei 923
-– Wahl 611 c, 88
-– Zusammensetzung 872
-Religion s. Glaubensfreiheit, Kirchen
-Religionsgemeinschaften s. Kirchen
-Revision der Verfassung
-– Grundsatz 121
-– Teilrevision 122
-– Totalrevision 123
-– Ausarbeitung durch einen Verfassungsrat 124
-Rückwirkung von Erlassen Verbot 24
-Salzverkaufsregal 55
-Sittlichkeit öffentliche Schutz 27
-Sonderschulen s. Schulwesen
+Argovia
 
+C. Consiglio di Stato
+1. Statuto e composizione .................................................................... § 87
+2. Elezione ........................................................................................... § 88
+3. Competenze del Consiglio di Stato ........................................................
+a) Attività governative ...................................................................... § 89
+b) Direzione dell’amministrazione ................................................... § 90
+c) Attività normativa......................................................................... § 91
+4. Sistema collegiale ............................................................................ § 92
+5. Amministrazione cantonale ............................................................. § 93
+6. Normative in materia di organizzazione e
+regolamentazioni degli istituti ............................................................. § 94
+
+D. Tribunali
+1. Indipendenza giudiziaria .................................................................. § 95
+2. Amministrazione della giustizia e direzione dei tribunali ............... § 96
+3. Organizzazione giudiziaria e diritto processuale ....................................
+a) In genere ....................................................................................... § 97
+b) Tribunali civili .............................................................................. § 98
+c) Tribunali penali ............................................................................ § 99
+d) Tribunali amministrativi............................................................. § 100
+
+E. Difensore civico
+Difensore civico ................................................................................. § 101
+
+Capitolo 6: Suddivisione del Cantone
+A. Distretti
+Statuto e compiti ................................................................................ § 102
+Effettivo ............................................................................................. § 103
+
+B. Comuni
+Statuto e compiti ................................................................................ § 104
+Autonimia .......................................................................................... § 105
+Effettivo ............................................................................................. § 106
+Organizzazione .................................................................................. § 107
+Collaborazione intercomunale; aggregazioni .................................... § 108
+
+Capitolo 7 Stato e Chiesa
+Comunità religiose ............................................................................. § 109
+Autonomia delle chiese nazionali ...................................................... § 110
+Appartenenza alle chiese nazionali .................................................... § 111
+Parrocchie .......................................................................................... § 112
+Finanze ............................................................................................... § 113
 37
 
 131.227
 
-Souveränität des Volkes 1
-Sozialhilfe 39
-Spitäler s. Gesundheitswesen
-Synode s. Kirchen
-Schadenshaftung von Kanton und
-Gemeinde 75
-Schulwesen 28–35
-– Grundlage 28, 35
-– Hochschulen 32
-– Kostentragung 34
-– Mittelschulen 30
-– Privatschulen 33
-– Schulbehörden 31
-– Sonderschulen 294, 5
-– Volksschulen 291-3, 5
-Schutzgebiete s. Umweltschutz
-Schweizer Bürger s. Bürger
-Staat
-– Grundsatz jeglicher Tätigkeit 2
-– Staatsgewalt 1
-– Staatskanzlei 923
-– Staatsschreiber 923
-– Staatsverfassung s. Verfassung
-– Staatsziele 25
-Ständeräte Volkswahl 611 d
-Steuerfuss
-– Festsetzung
-– in den Gemeinden 1172
-– im Kanton 1171
-– in den Kirchgemeinden 1132
-Steuern
-– Bemessung 119
-– Grundlage der Erhebung 117
-– Kirchgemeinden 1131, 2
-– Mittelbeschaffung 118
-s. auch Finanzausgleich
-Stimmrecht
-– Allgemeines 59
-– Ausübung 60
-– im Gemeindeverband 1084
-– in der Landeskirche 1113
-– Stimmpflicht 592
-Strafbefehlsrichter 991 a
-Strafgerichte s. Gerichte
-Strafvollzug 40
-Strassen s. Verkehrswesen
-Teilrevision der Verfassung s. Verfassung
-Tierwelt Schutz s. Umweltschutz
-Totalrevision der Verfassung
-s. Verfassung
-Turnen und Sport Förderung 416
+Costituzioni cantonali
+
+Tutela giurisdizionale......................................................................... § 114
+Rapporti con la Diocesi di Basilea ..................................................... § 115
+
+Capitolo 8: Ordinamento finanziario
+Gestione delle finanze e pianificazione finanziaria ........................... § 116
+Basi legali .......................................................................................... § 117
+Provenienza dei fondi ........................................................................ § 118
+Strutturazione delle imposte .............................................................. § 119
+Perequazione finanziaria .................................................................... § 120
+
+Capitolo 9: Revisione della Costituzione
+1. Possibilità di revisione ................................................................... § 121
+2. Revisioni parziali ........................................................................... § 122
+3. Revisione totale.......................................................................................
+a) Avvio della revisione totale ........................................................ § 123
+b) Elaborazione da parte della Costituente ..................................... § 124
+c) Votazione popolare ..................................................................... § 125
+
+Capitolo 10: Ordinamento transitorio
+Entrata in vigore................................................................................. § 126
+Designazioni di persone e funzioni .................................................. § 126a
+Abrogazione del diritto anteriore ....................................................... § 127
+Ultrattività parziale del diritto anteriore ............................................ § 128
+Termini transitori per competenze conferite alle autorità .................. § 129
+Emanazione di nuovo diritto .............................................................. § 130
+Richiesta di votazioni popolari facoltative ........................................ § 131
+Disposizioni transitorie diverse.......................................................... § 132
 
 38
-
-Kantonsverfassungen
-
-Übergangsordnung 126–132
-Umschulung s. Arbeitslosigkeit
-Umweltschutz
-– Allgemeines 42
-– Abfallbeseitigung 44
-– Heilquellen 43
-Unselbständige Anstalten s. Anstalten
-Unternehmen
-– gemischtwirtschaftliche
-– Beteiligung des Kantons 58
-– Übertragung von Verwaltungsaufgaben 933
-– kleine und mittlere 502bis
-– Verantwortlichkeit bei der Erfüllung
-öffentlicher Aufgaben 752, 3, 1003
-Unterricht an öffentlichen Schulen
-– Grundsätze 35
-– Unentgeltlichkeit 341
-Untersuchungsgefangene Rechte und
-Pflichten 40
-Unvereinbarkeiten
-– Grosser Rat und Beamte 694
-– Grosser Rat, Regierungsrat und Obergericht 693
-– Höchstzahl in der Bundesversammlung
-– von Oberrichtern 962
-– von Regierungsräten 882
-Unversehrtheit Recht auf – 15
-Verantwortlichkeit
-– Behörden und Beamte 751, 3
-– Organisationen und Personen, die übertragene öffentliche Aufgaben erfüllen 752, 3
-– Mitglieder des Grossen Rates 754
-– Rechtsweg 1003
-Vereinigungsfreiheit 18
-Verfahrensgarantien
-– allgemeine 22
-– besondere 23
-Verfassung
-– Rechtsgrundlage zur Erfüllung der
-Aufgaben 261
-– Verfassungsinitiative s. Initiative
-– Verfassungsrat 611 b, 124
-– Verfassungsrevision s. Revision
-– Volksabstimmung 621 a
-Verhaftung s. Freiheitsentzug
-Verhältnis
-– zu andern Kantonen 4
-– zur Eidgenossenschaft 3
-– Zuständigkeit des Regierungsrates 892 c
-Verhältnismässigkeit der öffentlichen Tätigkeit 2
-Verhältniswahlverfahren 612
-
-Aargau
-
-Verkehrswesen 49
-Vermessung und Kataster 472
-Vernehmlassungen s. Anhörung
-Versammlungsfreiheit 17
-Versicherungen 56
-Versicherungsgericht s. Gerichte
-Verträge interkantonale und internationale
-– fakultative Volksabstimmung 631 c
-– Genehmigung durch den
-– Grossen Rat 821 a
-– Voraussetzung 823
-– Regierungsrat 892 d
-– Übergangsregelung 1284
-Vertretung des Kantons durch den Regierungsrat 892 b
-Verwaltung
-– Verwaltungsaufgaben, Übertragung 933
-– Verwaltungsbehörden, Zuständigkeitskonflikte mit dem Verwaltungsgericht 1003
-– Verwaltungsbeschwerde, Entscheid durch
-den Regierungsrat 904
-– Verwaltungsgericht s. Gerichte
-– Verwaltungstätigkeit, Grundsatz 681
-s. auch Regierungsrat
-Volk Staatsgewalt 1
-Volksabstimmungen
-– fakultative 63
-– in den Gemeinden 634
-– Übergangsordnung 131
-– nachträgliche 784
-– obligatorische 62
-– in den Gemeinden 62 2
-s. auch Revision der Verfassung
-Volksinitiativbegehren s. Initiative
-Volksschulen 29
-
-131.227
-
-Volkswahlen s. Wahlen
-Vollzug
-– des Bundesrechts 781, 912bis
-– der kantonalen Gesetze 871
-Vorschläge der Bürger 19, 662
-Vorsorgeeinrichtungen s. Sozialhilfe
-Wählbarkeit Voraussetzung 69
-Wahlen
-– Berechtigung s. Stimmrecht
-– durch den Grossen Rat 821 h
-– durch den Regierungsrat 892 e
-– in die Landeskirchen 111
-Wahlen
-– Volkswahlen 61
-– Wahlkreise 77
-– Wahlkreisverbände 77
-Wälder Bewirtschaftung 51 d
-Wasser
-– Reinhaltung 422
-– Versorgung 53
-Wirtschaft
-– Wirtschaftsfreiheit 20 1
-– Wirtschaftspolitik 50
-– wirtschaftspolizeiliche Vorschriften 52
-Wissenschaften s. Kulturpflege
-Wissenschaftsfreiheit 14
-Wohnung
-– Förderung des sozialen Wohnungsbaues 473
-– Unverletzlichkeit 152
-– Vermittlung 252 c
-Zensurverbot 134
-Zivilgerichte s. Gerichte
-Zusammenarbeit mit andern Kantonen 4
-
-39
-
-131.227
-
-40
-
-Kantonsverfassungen
