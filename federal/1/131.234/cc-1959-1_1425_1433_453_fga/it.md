@@ -4,256 +4,252 @@ sr: "131.234"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga"
 title: "Costituzione della Repubblica e Cantone di Ginevra, del 24 maggio 1847"
 lang: "it"
-version: "2011-03-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga/20110302/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1_1425_1433_453_fga-20110302-it-pdf-a.pdf"
+version: "2011-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga/20110929/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1_1425_1433_453_fga-20110929-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Constitution
-de la République et Canton de Genève
-
 131.234
 
-du 24 mai 1847 (Etat le 2 mars 2011)
+Traduzione1
 
-Le peuple genevois a décrété la constitution suivante:
+Costituzione
+della Repubblica e Cantone di Ginevra
+del 24 maggio 1847 (Stato 29 settembre 2011)
 
-Titre I
+Il Popolo ginevrino si è dato la presente Costituzione:
 
-Etat politique
+Titolo I
+
+Statuto politico
 
 Art. 1
-Souveraineté
+Sovranità
 
-1 La République de Genève forme un des cantons souverains de la
+1 La Repubblica di Ginevra è uno dei Cantoni sovrani della Confede-
 
-Confédération suisse.
-2 La souveraineté réside dans le peuple; tous les pouvoirs politiques et
+razione Svizzera.
+2 La sovranità risiede nel Popolo; tutti i poteri politici e tutte le funzio-
 
-toutes les fonctions publiques ne sont qu’une délégation de sa suprême
-autorité.
-3 Le peuple se compose de l’ensemble des citoyens.
-4 La forme du gouvernement est une démocratie représentative.
+ni pubbliche non sono altro che una delega della suprema autorità del
+Popolo.
+3 Il Popolo si compone dell’insieme dei cittadini.
+4 La forma di governo è una democrazia rappresentativa.
 
-Titre II
+Titolo II
 
-Déclaration des droits individuels
+Dichiarazione dei diritti individuali
 
 Art. 2
-Egalité devant
-la loi
+Uguaglianza
+giuridica
 
-1 Tous les Genevois sont égaux devant la loi.
-2 Le peuple genevois renonce à toute distinction de territoires et à toute
-inégalité de droits qui pourraient résulter soit de traités, soit d’une différence d’origine entre les citoyens du canton.
+1 Tutti i Ginevrini sono uguali dinanzi alla legge.
+2 Il Popolo ginevrino rinuncia a qualsiasi distinzione di territori ed a
+qualsiasi disparità di diritti che dovessero risultare da trattati o da una
+diversità di origine tra i cittadini del Cantone.
 
-Art. 2 A1
-Egalité
-entre hommes
-et femmes
-
-1 L’homme et la femme sont égaux en droits.
-2 Il appartient aux autorités législatives et exécutives de prendre des
-
-mesures pour assurer la réalisation de ce principe et aux autorités judiciaires de veiller à son respect.
-
-Mise à jour le 7 nov. 1958, acceptée en votation populaire du 7 déc. 1958 et entrée en vigueur
-le 19 déc. 1958 (Recueil authentique des lois et actes du Gouvernement de la République et
-Canton de Genève, RG, 144 217 298). Garantie par l’Ass. féd. le 12 juin 1959 sous la réserve
-que les art. 10, 21, 43, 107, 127, 176 et 178 soient appliqués en conformité avec le droit fédéral,
-notamment avec les art. 12, 19, 43, 60 et 69ter cst. (FF 1959 I 1591 1433;
-RS 1 3). Voir actuellement la Constitution du 18 avril 1999 (RS 101).
+Aggiornata del 7 nov. 1958, accettata nella votazione popolare del 7 dic. 1958 ed entrata in
+vigore del 19 dic. 1958 (Recueil authentique des lois et actes du Gouvernement de la
+République et Canton de Genève, RG, 144 217 298). Garantita dall’AF del 12 giu. 1959 su
+riserva che gli art. 10, 21, 43, 107, 127, 176 e 178 siano applicati conformemente al diritto
+federale, in particolar modo agli art. 12, 19, 43, 60 e 69ter Cost. (FF 1959 I 1591 1433 ediz.
+franc.; CS 1 3). Vedi ora la Cost. federale del 18 apr. 1999 (RS 101).
 1
-Accepté en votation populaire du 6 déc. 1987. Garanti par l’Ass. féd. le 21 juin 1989
-(FF 1989 II 880 art. 1 ch. 4, 1988 III 489).
+Del testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
+Raccolta.
 
 1
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
-Art. 2 B2
-Famille
+Art. 2 A2
+Parità dei sessi
 
-La famille est la cellule fondamentale de la société. Son rôle dans la
-communauté doit être renforcé.
+1 L’uomo e la donna hanno pari diritti.
+2 È compito delle autorità legislative ed esecutive prendere provvedi-
+
+menti per garantire l’attuazione di questo principio, e compito delle
+autorità giudiziarie vigilare sul suo rispetto.
+Art. 2 B3
+Famiglia
+
+La famiglia è la cellula fondamentale della società. Il suo ruolo in seno
+alla comunità va rafforzato.
 Art. 3
 
-Liberté individuelle
+Libertà individuale
 
-1 La liberté individuelle est garantie.
-2 …3
+1 La libertà individuale è garantita.
+2 …4
 
-Art. 44
-Présomption
-d’innocence
+Art. 45
+Presunzione
+d’innocenza
 
-Toute personne accusée d’un acte délictueux est présumée innocente
-jusqu’à ce que sa culpabilité ait été légalement établie.
+Chiunque sia accusato di un reato è presunto innocente fintanto che la
+sua colpevolezza non sia stata legalmente accertata.
 Art. 5
 
-For naturel
+Foro naturale
 
-Nul ne peut être distrait de ses juges naturels.
+Nessuno può essere sottratto ai suoi giudici naturali.
 
-Inviolabilité
-de la propriété
+Inviolabilità
+della proprietà
 
-1 La propriété est inviolable.
+1 La proprietà è inviolabile.
 
 Art. 6
-2 Toutefois la loi peut exiger, dans l’intérêt de l’Etat ou d’une commune,
+2 Tuttavia, nell’interesse dello Stato o di un Comune, la legge può esi-
 
-l’aliénation d’une propriété immobilière, moyennant une juste et préalable indemnité. Dans ce cas, l’utilité publique ou communale est déclarée par le pouvoir législatif et l’indemnité fixée par les tribunaux.
-Art. 75
-Confiscation
-
-La confiscation générale des biens ne peut être établie.
-
-Liberté de la
-presse
-
-1 La liberté de la presse est consacrée.
-
-Art. 8
-2 La loi réprime l’abus de cette liberté.
-3 La censure préalable ne peut être établie.
-4 Aucune mesure fiscale ne peut grever les publications de la presse.
+gere l’alienazione di una proprietà fondiaria, previa corresponsione di
+una giusta indennità. In tal caso, l’utilità pubblica o comunale è dichiarata dal potere legislativo e l’indennità stabilita dai tribunali.
+Art. 76
+Confisca
 
 2
 3
 4
 5
+6
 
 2
 
-Anciennement art. 2 A. Accepté en votation populaire du 2 déc. 1984. Garanti par l’Ass.
-féd. le 3 oct. 1985 (FF 1985 II 1381 art. 1 ch. 2 521).
-Abrogé en votation populaire du 25 sept. 1977. Garantie de l’Ass. féd. du 20 juin 1978
-(FF 1978 I 1607 art. 1 ch. 6 1281).
-Accepté en votation populaire du 25 sept. 1977. Garanti par l’Ass. féd. le 20 juin 1978
-(FF 1978 I 1607 art. 1 ch. 6 1281).
-Accepté en votation populaire du 17 mai 2009. Garanti par l’Ass. féd. le 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
+La confisca integrale dei beni è inammissibile.
+
+Accettato nella votazione popolare del 6 dic. 1987. Garanzia dell’AF del 21 giu. 1989
+(FF 1989 II 774 art. 1 n. 4, 1988 III 441).
+Originario art. 2 A. Accettato nella votazione popolare del 2 dic. 1984. Garanzia dell’AF
+del 3 ott. 1985 (FF 1985 II 1217 art. 1 n. 2 493).
+Abrogato nella votazione popolare del 25 set. 1977. Garanzia dell’AF del 20 giu. 1978
+(FF 1978 I 1522 art. 1 n. 6 1197).
+Accettato nella votazione popolare del 25 set. 1977. Garanzia dell’AF del 20 giu. 1978
+(FF 1978 I 1522 art. 1 n. 6 1197).
+Accettato nella votazione popolare del 17 mag. 2009. Garanzia dell’AF dell’8 dic. 2010
+(FF 2011 253 art. 1 n. 4, 2010 4295).
 
 131.234
 
-Genève
+Ginevra
 
+Art. 8
+Libertà della
+stampa
+
+1 La libertà della stampa è pienamente riconosciuta.
+2 La legge ne reprime l’abuso.
+3 La censura preliminare è inammissibile.
+4 Le pubblicazioni della stampa non possono essere gravate da misure
+
+fiscali.
 Art. 9
-Liberté
-d’établissement
+Libertà
+di domicilio
 
-1 Le droit de libre établissement est garanti à tous les citoyens.
-2 Il en est de même de la liberté d’industrie, sous les modifications que
+1 A tutti i cittadini è garantita la libertà di domicilio.
+2 Lo stesso vale per la libertà d’industria, con le eventuali modifiche
 
-la loi peut y apporter dans l’intérêt général.
+introdotte dalla legge nell’interesse generale.
 Art. 10
-Liberté de
-l’enseignement
+Libertà
+d’insegnamento
 
-1 La liberté d’enseignement est garantie à tous les Genevois, sous la
+1 La libertà d’insegnamento è garantita a tutti i Ginevrini, ferme re-
 
-réserve des dispositions prescrites par les lois dans l’intérêt de l’ordre
-public ou des bonnes moeurs.
-2 Les étrangers ne peuvent enseigner qu’après avoir obtenu une auto-
+stando le disposizioni prescritte dalle leggi nell’interesse dell’ordine
+pubblico o dei buoni costumi.
+2 Gli stranieri possono accedere all’insegnamento solo previa autoriz-
 
-risation du Conseil d’Etat.
-Art. 10 A6
-Droit au logement
+zazione del Consiglio di Stato.
+Art. 10 A7
+Diritto
+all’alloggio
 
-1 Le droit au logement est garanti.
-2 L’Etat et les communes encouragent par des mesures appropriées la
+1 Il diritto all’alloggio è garantito.
+2 Lo Stato e i Comuni promuovono mediante misure appropriate la
 
-réalisation de logements - en location ou en propriété - répondant aux
-besoins de la population.
-3 A cette fin, dans les limites du droit fédéral, ils mènent une politique
+realizzazione di alloggi, in locazione o in proprietà, consoni ai bisogni
+della popolazione.
+3 A tal fine e nei limiti del diritto federale, essi attuano una politica so-
 
-sociale du logement, notamment par:
+ciale dell’alloggio, segnatamente mediante:
 
-6
 7
 
 a.
 
-la lutte contre la spéculation foncière;
+la lotta alla speculazione fondiaria;
 
 b.
 
-la construction et le subventionnement de logements avec priorité aux habitations à bas loyers;
+la costruzione e il sovvenzionamento di alloggi, con priorità
+alle abitazioni a bassa pigione;
 
 c.
 
-une politique active d’acquisition de terrains;
+una politica attiva di acquisizione di terreni;
 
 d.
 
-l’octroi de droits de superficie à de organes désireux de construire des logements sociaux et ne poursuivant pas de but lucratif;
+la concessione di diritti di superficie a enti che desiderino costruire abitazioni popolari e non abbiano fini di lucro;
 
 e.
 
-l’encouragement à la recherche de solutions économiques de
-construction;
+incentivi alla ricerca di soluzioni edilizie economiche;
 
 f.
 
-des mesures propres à la remise sur le marché des logements
-laissés vides dans un but spéculatif;
+misure atte a rimettere sul mercato alloggi lasciati vuoti per fini speculativi;
 
-g.
-
-des mesures propres à éviter que des personnes soient sans logement, notamment en cas d’évacuation forcée;
-
-h.
-
-une politique active de concertation en cas de conflit en matière de logement.7
-
-Accepté en votation populaire du 16 fév. 1992. Garanti par l’Ass. féd. le 17 déc. 1992
-(FF 1994 III 883 art. 1 ch. 4, 1992 V 1157).
-Accepté en votation populaire du 28 nov. 1993. Garanti par l’Ass. féd. le 14 déc. 1994 (FF
-1995 I 10 art. 1 ch. 3, 1994 II 1373).
+Accettato nella votazione popolare del 16 feb. 1992. Garanzia dell’AF del 17 dic. 1992
+(FF 1994 III 819 art. 1 n. 4, 1992 V 973).
 
 3
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
+
+g.
+
+misure atte ad evitare che persone vengano a trovarsi senza un
+alloggio, segnatamente in caso di evacuazione forzata;
+
+h.
+
+una politica attiva di concertazione in caso di conflitti in materia di alloggi.8
 
 Art. 11
-Droit de
-pétition
+Diritto di
+petizione
 
-1 Le droit d’adresser des pétitions au Grand Conseil et aux autres au-
+1 Il diritto di rivolgere petizioni al Gran Consiglio e alle altre autorità
 
-torités constituées est garanti.
-2 La loi règle l’exercice de ce droit.
+costituite è garantito.
+2 La legge ne disciplina l’esercizio.
 
-Titre III8
-Liberté individuelle et inviolabilité du domicile
-Art. 129
-Liberté
-individuelle
+Titolo III9
+Libertà individuale e inviolabilità del domicilio
+Capitolo I Principi generali
+Art. 1210
+Libertà
+individuale
 
-Nul ne peut être privé de sa liberté, si ce n’est aux conditions prévues
-par la loi.
+Nessuno può essere privato della sua libertà, se non alle condizioni
+previste dalla legge.
 Art. 13
 
-Inviolabilité
-du domicile
+Inviolabilità
+del domicilio
 
-Le domicile est inviolable.
-Art. 14 à 3710
+Il domicilio è inviolabile.
+Art. 14 a 3711
 Art. 38
 
-Contrainte par
-corps
-
-La contrainte par corps est interdite.
-Art. 3911
-
-Domaine réglé
-par la loi
+Arresto personale per debiti
 
 8
 9
@@ -262,746 +258,728 @@ par la loi
 
 4
 
-La loi règle ce qui est relatif:
-a.
+L’arresto personale per debiti è vietato.
 
-aux visites domiciliaires nécessaires à la sauvegarde de la santé
-et de la salubrité publique;
-
-b.
-
-aux visites domiciliaires en cas de constructions dangereuses
-ou nuisibles au public;
-
-c.
-
-aux mesures administratives relatives aux aliénés, aux alcooliques, ainsi qu’aux toxicomanes;
-
-Accepté en votation populaire du 25 sept. 1977. Garanti par l’Ass. féd. le 20 juin 1978
-(FF 1978 I 1607 art. 1 ch. 6 1281).
-Accepté en votation populaire du 17 mai 2009. Garanti par l’Ass. féd. le 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
-Abrogés en votation populaire du 17 mai 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
-Accepté en votation populaire du 26 sept. 1982. Garanti par l’Ass. féd. le 22 juin 1983
-(FF 1983 II 733 art. 1 ch. 4 473).
+Accettato nella votazione popolare del 28 nov. 1993. Garanzia dell’AF del 14 dic. 1994
+(FF 1995 I 10 art. 1 n. 3, 1994 II 1241).
+Accettato nella votazione popolare del 25 set. 1977. Garanzia dell’AF del 20 giu. 1978
+(FF 1978 I 1522 art. 1 n. 6 1197).
+Accettato nella votazione popolare del 17 mag. 2009. Garanzia dell’AF dell’8 dic. 2010
+(FF 2011 253 art. 1 n. 4, 2010 4295).
+Abrogati nella votazione popolare del 17 mag. 2009. Garanzia dell’AF dell’8 dic. 2010
+(FF 2011 253 art. 1 n. 4, 2010 4295).
 
 131.234
 
-Genève
+Ginevra
 
-d.
+Capitolo IX Ambito disciplinato dalla legge
+Art. 3912
+Ambito disciplinato dalla legge
 
-aux contrôles d’identité;
-
-e.
-
-aux mesures pénales applicables aux enfants et adolescents;
-
-f.
-
-aux mesures d’expulsion et d’extradition.
-
-Titre IV
-
-Qualité de citoyen
-
-Art. 4012
-Nationalité
-
-Sont citoyens genevois et citoyennes genevoises:
+La legge disciplina quanto concerne:
 a.
 
-ceux et celles qui sont reconnus comme tels par les lois politiques antérieures;
+le visite domiciliari necessarie alla salvaguardia della salute e
+della salubrità pubblica;
 
 b.
 
-ceux et celles qui acquièrent la nationalité genevoise, conformément au droit fédéral et aux dispositions cantonales en la
-matière.
+le visite domiciliari in caso di costruzioni pericolose o nocive
+per il pubblico;
 
-Art. 4113
-Droits
-politiques
+c.
 
-Les citoyens, sans distinction de sexe, âgés de 18 ans révolus, ont
-l’exercice des droits politiques, à moins qu’ils ne se trouvent dans l’un
-des cas prévus par l’art. 43.
-Art. 4214
+le misure amministrative relative agli alienati, agli alcolisti e ai
+tossicodipendenti;
 
-Droits de vote et
-de signer des
-initiatives et
-référendums en
-matière communale des
-étrangers
+d.
 
-1 Les
+i controlli d’identità;
 
-ressortissants étrangers, ayant leur domicile légal en Suisse
-depuis 8 ans au moins, exercent les droits de voter et de signer des
-initiatives et des référendums en matière communale à leur lieu de
-domicile.
+e.
 
-2 Pour le surplus, les législations tant fédérale que cantonale en la
+le misure penali applicabili ai fanciulli e agli adolescenti;
 
-matière s’appliquent.
-Art. 4315
-Privation
+f.
 
-Ne peuvent exercer de droits politiques dans le canton:
-a.16 ceux qui sont interdits pour cause de maladie mentale ou de
-faiblesse d’esprit;
+i provvedimenti di espulsione e di estradizione.
+
+Titolo IV
+
+Qualità di cittadino
+
+Art. 4013
+Cittadinanza
+
+Sono cittadini ginevrini, senza distinzione di sesso:
+a.
+
+coloro che sono riconosciuti tali dalle leggi politiche anteriori;
+
+b.
+
+coloro che acquistano la cittadinanza ginevrina conformemente
+al diritto federale e alle disposizioni cantonali in materia.
+
+Art. 4114
+Diritti
+politici
 
 12
 13
 14
 
-15
-16
+I cittadini, senza distinzione di sesso, che hanno compiuto i 18 anni di
+età possono esercitare i diritti politici, eccetto che rientrino in uno dei
+casi previsti dall’articolo 43.
 
-Accepté en votation populaire du 27 sept. 1992. Garanti par l’Ass. féd. le 14 déc. 1993
-(FF 1993 IV 612 art. 1 ch. 10, II 181).
-Accepté en votation populaire du 15 juin 1980. Garanti par l’Ass. féd. le 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-Abrogé en votation populaire du 15 juin 1980. Garantie de l’Ass. féd. du 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137). Accepté en votation populaire du
-24 avril 2005. Garanti par l’Ass. féd. le 12 juin 2006 (FF 2006 5853 art. 1 ch. 7 2725).
-Accepté en votation populaire du 15 juin 1980. Garanti par l’Ass. féd. le 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-Acceptée en votation populaire du 15 juin 1980. Garantie par l’Ass. féd. le 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
+Accettato nella votazione popolare del 26 set. 1982. Garanzia dell’AF del 22 giu. 1983
+(FF 1983 II 688 art. 1 n. 4 483).
+Accettato nella votazione popolare del 27 set. 1992. Garanzia dell’AF del 14 dic. 1993
+(FF 1993 IV 548 art. 1 n. 10, II 163).
+Accettato nella votazione popolare del 15 giu. 1980. Garanzia dell’AF del 4 mar. 1981
+(FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
 
 5
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
+Art. 4215
+Diritto degli
+stranieri di
+votare e firmare
+iniziative e
+referendum in
+materia comunale
+
+1 Gli stranieri legalmente domiciliati in Svizzera da almeno 8 anni
+
+esercitano il diritto di votare e firmare iniziative e referendum in materia comunale nel loro luogo di domicilio.
+2 Per il resto, si applicano le legislazioni federale e cantonale pertinen-
+
+ti.
+Art. 4316
+
+Privazione dei
+diritti politici
+
+Non possono esercitare diritti politici nel Cantone:
+a.17 gli interdetti per infermità o debolezza mentali;
 b.
 
-ceux qui exercent des droits politiques hors du canton;
+coloro che esercitano i diritti politici fuori del Cantone;
 
 c.
 
-ceux qui sont au service d’une puissance étrangère.
+coloro che sono al servizio di una potenza straniera.
 
-Art. 4417
+Art. 4418
 Art. 45
-Service
-militaire
+Servizio
+militare
 
-Tout Suisse habitant le canton de Genève est tenu au service militaire,
-sauf les cas de dispense déterminés par la loi.
+Ogni Svizzero che abiti nel Cantone di Ginevra è tenuto a prestare
+servizio militare, salvi i casi di dispensa determinati dalla legge.
 
-Titre V
+Titolo V
 
-Conseil général
+Consiglio generale
 
 Art. 46
-Conseil général
+Consiglio
+generale
 
-Le corps électoral, agissant collectivement, forme le Conseil général; il
-ne délibère pas.
+Il Consiglio generale è costituito dal corpo elettorale, quando agisce
+collettivamente; esso non ha funzione deliberativa.
 Art. 47
 
-Compétences
+Competenze
 
-1 Le Conseil général élit directement le pouvoir législatif, le pouvoir
+1 Il Consiglio generale elegge direttamente il potere legislativo, il pote-
 
-exécutif, le pouvoir judiciaire et la Cour des comptes.18
-2 Il vote sur tous les changements et additions à la constitution, ainsi
+re esecutivo, il potere giudiziario e la Corte dei conti.19
 
-que sur les changements à la Constitution fédérale19.
-Art. 48
-Votations et
-élections
+15
 
-1 Dans toutes les votations et élections, l’électeur exerce son droit de
-
-vote dans la commune sur les registres électoraux de laquelle il est inscrit.
-2 L’électeur peut voter dans un local de vote, par correspondance ou,
-
-dans la mesure prévue par la loi, par la voie électronique.20
-3 Les élections cantonales ont lieu au scrutin secret et de liste.21
-4 Les opérations électorales sont contrôlées par une commission élec-
-
-torale centrale nommée par le Conseil d’Etat. 22
-
+16
 17
 18
 19
-20
-21
-22
 
 6
 
-Abrogé en votation populaire du 15 juin 1980. Garantie de l’Ass. féd. du 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-Accepté en votation populaire du 25 nov. 2005. Garanti par l’Ass. féd. le 15 mars 2007
-(FF 2007 2407, 2006 8337).
-RS 101
-Accepté en votation populaire du 8 fév. 2009. Garanti par l’Ass. féd. le 8 juin 2010
-(FF 2010 3977 art. 1 ch. 6 1955).
-Anciennement al. 2.
-Accepté en votation populaire du 8 fév. 2009. Garanti par l’Ass. féd. le 8 juin 2010
-(FF 2010 3977 art. 1 ch. 6 1955).
+Abrogato nella votazione popolare del 15 giu. 1980. Garanzia dell’AF del 4 mar. 1981
+(FF 1981 I 778 art. 1 n. 8, 1980 III 1041). Accettato nella votazione popolare del 24 apr.
+2005. Garanzia dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 7 2609).
+Accettato nella votazione popolare del 15 giu. 1980. Garanzia dell’AF del 4 mar. 1981
+(FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
+Accettato nella votazione popolare del 15 giu. 1980. Garanzia dell’AF del 4 mar. 1981
+(FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
+Abrogato nella votazione popolare del 15 giu. 1980. Garanzia dell’AF del 4 mar. 1981
+(FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
+Accettato nella votazione popolare del 25 nov. 2005. Garanzia dell’AF del 15 mar. 2007
+(FF 2007 2345, 2006 8069).
 
 131.234
 
-Genève
+Ginevra
 
-5 La Chancellerie d’Etat est chargée de consolider les résultats des
+2 Esso vota su tutte le modifiche ed aggiunte alla presente Costituzio-
 
-votations et, en outre, pour les élections, de procéder à un dépouillement centralisé. 23
-6 Le
+ne, nonché sulle modifiche della Costituzione federale20.
+Art. 48
+Votazioni ed
+elezioni
 
-résultat des opérations électorales est constaté par le Conseil
-d’Etat qui, dans la mesure de sa compétence, en prononce la validité.24
+1 In tutte le votazioni ed elezioni, l’elettore esercita il diritto di voto nel
 
-Art. 4925
-Entrée
-en fonction.
-Elections
-complémentaires. Votations
+Comune sui cui registri elettorali è iscritto.
+2 L’elettore può votare presso un seggio elettorale, per corrispondenza
 
-1 Les députés au Grand Conseil, les membres du Conseil d’Etat, les
+o, nella misura prevista dalla legge, per via elettronica.21
+3 Le elezioni cantonali si svolgono a scrutinio segreto e di lista.22
+4 Le operazioni elettorali sono controllate da una commissione eletto-
 
-magistrats du pouvoir judiciaire, les magistrats de la Cour des comptes, les conseillers municipaux et les magistrats communaux entrent en
-fonctions après avoir prêté serment. La prestation de serment a lieu au
-plus tard dans les 30 jours qui suivent la date de leur élection, sauf en
-cas d’impossibilité justifiée.26
-2 Les élections complémentaires doivent avoir lieu dans le plus bref
+rale centrale nominata dal Consiglio di Stato.23
+5 La Cancelleria dello Stato è incaricata di accertare i risultati delle
 
-délai.
-3 Les votations cantonales et communales doivent avoir lieu dans le
+votazioni e inoltre, per le elezioni, di procedere a uno spoglio decentralizzato.24
+6 Il risultato delle operazioni elettorali è accertato dal Consiglio di Sta-
 
-plus bref délai, mais au plus tard dans celui d’un an:
+to che, nell’ambito della propria competenza, ne pronuncia la validità.25
+Art. 4926
+Entrata
+in funzione.
+Elezioni
+complementari.
+Votazioni
+
+1 I deputati al Gran Consiglio, i membri del Consiglio di Stato, i magi-
+
+strati del potere giudiziario, i magistrati della Corte dei conti, i consiglieri comunali, i sindaci, gli assessori e i municipali entrano in funzione dopo aver prestato giuramento. Il giuramento è prestato entro 30
+giorni a decorrere dalla data dell’elezione, salvo in caso di giustificata
+impossibilità.27
+2 Le elezioni complementari devono svolgersi il più presto possibile.
+3 Le votazioni cantonali e comunali devono svolgersi il più presto possibile, ma il più tardi entro un anno:
+
 a.
 
-après l’adoption d’une loi constitutionnelle par le Grand Conseil;
-
-b.
-
-après le refus d’une initiative sans contre-projet ou l’adoption
-d’un contre-projet pour autant que l’initiative ne soit pas retirée;
-
-c.
-
-après l’écoulement du délai imparti par la constitution pour le
-traitement d’une initiative;
-
-d.
-
-après la constatation par le Conseil d’Etat de l’aboutissement
-d’une demande de référendum.27
-
-Art. 5028
-Candidats élus.
-Election tacite
-
-1 Dans toutes les élections à système majoritaire, sont élus les candi-
-
-dats qui ont obtenu la majorité relative des suffrages, pourvu que cette
-majorité ne soit pas inférieure au tiers des bulletins valables.
-2 Si un second tour de scrutin est nécessaire pour compléter l’élection,
-il a lieu à la majorité relative.
-
+20
+21
+22
 23
 24
 25
 26
-27
-28
 
-Accepté en votation populaire du 8 fév. 2009. Garanti par l’Ass. féd. le 8 juin 2010
-(FF 2010 3977 art. 1 ch. 6 1955).
-Anciennement al. 4.
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
-(RG 147 471 477 478). Garanti par l’Ass. féd. le 29 sept. 1961 (FF 1961 II 661 333).
-Accepté en votation populaire du 25 nov. 2005. Garanti par l’Ass. féd. le 15 mars 2007
-(FF 2007 2407, 2006 8337).
-Accepté en votation populaire du 7 mars 1993. Garanti par l’Ass. féd. le 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
-(RG 147 471 477 478). Garanti par l’Ass. féd. le 29 sept. 1961 (FF 1961 II 661 333).
+27
+
+dall’adozione di una legge costituzionale da parte del Gran
+Consiglio;
+
+RS 101
+Accettato nella votazione popolare dell’8 feb. 2009. Garanzia dell’AF dell’8 giu. 2010
+(FF 2010 3839 art. 1 n. 6 1905).
+Originario cpv. 2.
+Accettato nella votazione popolare dell’8 feb. 2009. Garanzia dell’AF dell’8 giu. 2010
+(FF 2010 3839 art. 1 n. 6 1905).
+Accettato nella votazione popolare dell’8 feb. 2009. Garanzia dell’AF dell’8 giu. 2010
+(FF 2010 3839 art. 1 n. 6 1905).
+Originario cpv. 4.
+Accettato nella votazione popolare del 28 mag. 1961 ed entrato in vigore del 1° lug. 1961
+(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 II 661 333 ediz.
+franc.).
+Accettato nella votazione popolare del 25 nov. 2005. Garanzia dell’AF del 15 mar. 2007
+(FF 2007 2345, 2006 8069).
 
 7
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
-3 En cas d’égalité de suffrages, le candidat le plus âgé est élu. S’il y a
+b.
 
-égalité de suffrages entre candidats du même âge, c’est le sort qui décide.
-4 Si, dans une élection complémentaire, le nombre des candidats est
+dal rifiuto di un’iniziativa senza controprogetto o l’adozione di
+un controprogetto per quanto l’iniziativa non sia ritirata;
 
-égal à celui des sièges à pourvoir, le Conseil d’Etat proclame tous les
-candidats élus sans scrutin.
-5 Lors des élections générales des magistrats du pouvoir judiciaire ou
+c.
 
-des tribunaux de prud’hommes, si le nombre de candidats inscrits pour
-une juridiction ou dans une catégorie d’un groupe ne dépasse pas celui
-des sièges à pourvoir, le Conseil d’Etat proclame tous les candidats
-élus sans scrutin.29
-6 Lors de l’élection de la Cour des comptes, si le nombre des candidats
+dalla scadenza del termine stabilito dalla Costituzione per la
+trattazione di un’iniziativa;
 
-inscrits ne dépasse pas celui des magistrats à élire, l’élection est tacite.
-Le Conseil d’Etat proclame tous ces candidats élus sans scrutin. En cas
-de vacance dans l’intervalle de la prochaine élection, il est procédé
-dans les trois mois à une élection partielle.30
+d.
+
+dall’accertamento da parte del Consiglio di Stato della riuscita
+formale di una domanda di referendum.28
+
+Art. 5029
+Candidati eletti.
+Elezione tacita
+
+1 In tutte le elezioni a sistema maggioritario, sono eletti i candidati che
+
+hanno ottenuto la maggioranza relativa dei suffragi, a condizione che
+tale maggioranza non sia inferiore a un terzo delle schede valide.
+2 Se è necessario per completare l’elezione, il ballottaggio si svolge a
+maggioranza relativa.
+3 In caso di parità di voti, è eletto il candidato più anziano. In caso di
+
+parità di voti tra candidati della stessa età, decide la sorte.
+4 Se in un’elezione complementare il numero dei candidati è pari al
+
+numero dei seggi da assegnare, il Consiglio di Stato proclama eletti
+tutti i candidati senza che si proceda a una votazione.
+5 Nelle elezioni generali dei magistrati del potere giudiziario o dei tri-
+
+bunali dei probiviri, se il numero dei candidati proposti per una giurisdizione o in una categoria di un gruppo non supera quello dei seggi da
+assegnare, il Consiglio di Stato proclama eletti tutti i candidati senza
+che si proceda a una votazione.30
+6 Nell’elezione della Corte dei conti, se il numero dei candidati non su-
+
+pera quello dei magistrati da eleggere, l’elezione si svolge tacitamente.
+Il Consiglio di Stato proclama eletti tutti i candidati senza che si proceda a una votazione. In caso di vacanza nell’intervallo fino alla prossima elezione, si procede entro tre mesi a un’elezione parziale.31
 Art. 51
-1 Les députés de Genève au Conseil des Etats sont élus par l’ensemble
-Election des
-députés au
-Conseil des Etats des électeurs jouissant dans le canton du droit de vote en matière cantonale et suivant le mode prévu pour l’élection du Conseil d’Etat.31
-2 Ils sont nommés pour quatre ans et sont immédiatement rééligibles.
+Elezione dei
+deputati al
+Consiglio degli
+Stati
 
-Art. 52
-Dispositions
-législatives
-d’exécution
-
-Les autres dispositions concernant les votations et les élections sont
-réglées par la loi.
-
-Titre VI
-Chapitre I
-
-Référendum et initiative
-Référendum cantonal
-
-Art. 5332
-Généralités
-
+28
 29
+
 30
 31
-32
 
 8
 
-Les lois votées par le Grand Conseil sont soumises à la sanction du
-peuple lorsque le référendum est demandé par 7000 électeurs au moins
+1 I deputati di Ginevra al Consiglio degli Stati sono eletti dall’insieme
 
-Accepté en votation populaire du 3 mai 1970 et entré en vigueur le 21 mai 1970
-(RG 156 116 128). Garanti par l’Ass. féd. le 17 déc. 1970 (FF 1970 II 1678 1369).
-Accepté en votation populaire du 25 nov. 2005. Garanti par l’Ass. féd. le 15 mars 2007
-(FF 2007 2407, 2006 8337).
-Accepté en votation populaire du 6 mars 1960 et entré en vigueur le 6 sept. 1960
-(RG 146 52 67). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 231 I 1611).
-Accepté en votation populaire du 7 mars 1982. Garanti par l’Ass. féd. le 16 déc. 1982
-(FF 1982 III 1087 art. 1 ch. 4 725).
+degli elettori che nel Cantone hanno diritto di voto in materia cantona-
+
+Accettato nella votazione popolare del 7 mar. 1993. Garanzia dell’AF del 9 giu. 1994
+(FF 1994 III 320 art. 1 n. 6, 1993 IV 473).
+Accettato nella votazione popolare del 28 mag. 1961 ed entrato in vigore del 1° lug. 1961
+(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 II 661 333 ediz.
+franc.).
+Accettato nella votazione popolare del 3 mag. 1970 ed entrato in vigore del 21 mag. 1970
+(RG 156 116 128). Garanzia dell’AF del 17 dic. 1970 (FF 1970 II 1678 1369 ediz. franc.).
+Accettato nella votazione popolare del 25 nov. 2005. Garanzia dell’AF del 15 mar. 2007
+(FF 2007 2345, 2006 8069).
 
 131.234
 
-Genève
+Ginevra
 
-dans le cours des quarante jours qui suivent celui de la publication de
-ces lois et sous les réserves ci-après.
-Art. 53 A33
-Référendum
-obligatoire en
-matière d’impôt
+le e secondo le modalità previste per l’elezione del Consiglio di Stato.32
+2 Essi sono nominati per quattro anni e sono immediatamente rieleggi-
 
-1 Les lois qui ont pour objet un nouvel impôt ou la modification du
+bili.
+Art. 52
+Disposizioni
+legislative
+di esecuzione
 
-taux ou de l’assiette d’un impôt sont soumises obligatoirement à
-l’approbation du Conseil général (corps électoral).
-2 Est également soumise obligatoirement à l’approbation du Conseil
+Le altre disposizioni in materia di votazioni ed elezioni sono disciplinate dalla legge.
 
-général (corps électoral) toute modification à l’une des lois de protection des locataires et des habitants de quartier énumérées à l’art. 160
-F.34
-Art. 53 B35
-1 Les mesures d’assainissement financier qui nécessitent des modifica-
+Titolo VI
+Capitolo I
 
-tions de rang législatif sont soumises obligatoirement à l’approbation
-du Conseil général (corps électoral). Pour chacune de ces mesures
-réduisant les charges, le vote oppose la modification législative proposée à une augmentation d’impôts d’effet équivalent.
-2 Le Conseil général doit faire un choix. Il ne peut opposer une double
+Referendum e iniziativa
+Referendum cantonale
 
-acceptation ou un double refus à l’alternative proposée.
-Art. 54
-Budget
+Art. 5333
+In genere
 
-1 Le référendum ne peut s’exercer contre la loi annuelle sur les dépen-
+Le leggi votate dal Gran Consiglio sono sottoposte a votazione popolare quando il referendum sia chiesto da almeno 7000 elettori entro 40
+giorni da quello della pubblicazione, fatte salve le disposizioni qui
+appresso.
+Art. 53 A34
 
-ses et les recettes prise dans son ensemble.
-2 Ne peuvent être soumises au référendum que les dispositions spécia-
+Referendum
+obbligatorio in
+materia fiscale
 
-les de cette loi36 établissant:
-a.37 un nouvel impôt ou la modification du taux ou de l’assiette
-d’un impôt;
-b.
+1 Le
 
-une émission de rescriptions ou un emprunt sous une autre
-forme.
+leggi il cui oggetto sia una nuova imposta o la modifica
+dell’aliquota d’imposta o della base d’imposizione sono sottoposte
+obbligatoriamente al voto del Consiglio generale (corpo elettorale).
 
-3 Le Grand Conseil indique, dans la loi budgétaire, les articles qui doi-
+2 È altresì sottoposta obbligatoriamente al voto del Consiglio generale
 
-vent attendre le délai de quarante jours pour être promulgués.38
+(corpo elettorale) qualsiasi modifica di una delle leggi di protezione
+degli inquilini e degli abitanti di quartiere elencate nell’articolo 160
+F.35
+Art. 53 B36
+1 Le misure di risanamento finanziario che richiedono modifiche a
+
+livello legislativo sottostanno obbligatoriamente all’approvazione del
+Consiglio generale (corpo elettorale). Nella votazione relativa a ciascuna di queste misure che comporti una riduzione degli oneri, alla
+32
 33
 34
 35
 36
-37
-38
 
-Accepté en votation populaire du 2 déc. 2001. Garanti par l’Ass. féd. le 12 mars 2003
-(FF 2003 2572 art. 1 ch. 7, 2002 6213).
-Accepté en votation populaire du 24 sept. 2006. Garanti par l’Ass. féd. le 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 4, 5361).
-Accepté en votation populaire du 21 mai 2006. Garanti par l’Ass. féd. le 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
-A savoir la loi annuelle sur les dépenses et les recettes.
-Acceptée en votation populaire du 2 déc. 2001. Garantie par l’Ass. féd. le 12 mars 2003
-(FF 2003 2572 art. 1 ch. 7, 2002 6213).
-Accepté en votation populaire du 7 mars 1982. Garanti par l’Ass. féd. le 16 déc. 1982
-(FF 1982 III 1087 art. 1 ch. 4 725).
+Accettato nella votazione popolare del 6 mar. 1960 ed entrato in vigore del 6 set. 1960
+(RG 146 52 67). Garanzia dell’AF del 24 giu. 1960 (FF 1960 II 231 I 1611 ediz. franc.).
+Accettato nella votazione popolare del 7 mar. 1982. Garanzia dell’AF del 16 dic. 1982
+(FF 1982 III 1083 art. 1 n. 4 721).
+Accettato nella votazione popolare del 2 dic. 2001. Garanzia dell’AF del 12 mar. 2003
+(FF 2003 2514 art. 1 n. 7, 2002 5948).
+Accettato nella votazione popolare del 24 set. 2006. Garanzia dell’AF del 10 dic. 2009
+(FF 2009 7985 art. 1 n. 4 5165).
+Accettato nella votazione popolare del 21 mag. 2006. Garanzia dell’AF dell’8 dic. 2010
+(FF 2011 253 art. 1 n. 4, 2010 4295).
 
 9
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
-Art. 5539
-Clause d’urgence 1 Le référendum ne peut également pas s’exercer contre les lois ayant
+modifica legislativa proposta è contrapposto un aumento d’imposte di
+effetto equivalente.
+2 Il Consiglio generale deve operare una scelta. Non può opporre una
 
-un caractère d’urgence exceptionnelle.
-2 La décision constatant le caractère d’urgence est de la compétence
+doppia accettazione o un doppio rifiuto all’alternativa proposta.
+Art. 54
+Legge finanziaria
 
-exclusive du Grand Conseil.
-Art. 5640
-Référendum
-financier
+1 Il referendum non può essere chiesto contro la legge annuale sulle
 
-1 Sont soumises obligatoirement au référendum facultatif toutes les
+entrate e sulle uscite considerata nel suo complesso.
+2 Possono essere sottoposte a referendum unicamente le disposizioni
+speciali di tale legge37 che stabiliscono:
 
-lois entraînant, pour le canton et pour un même objet, une dépense
-unique de plus de 125 000 francs ou une dépense annuelle de plus de
-60 000 francs.41
-2 En cas de référendum, ces lois sont soumises au vote populaire con-
+a.38 una nuova imposta o la modifica dell’aliquota o della base
+d’imposizione di un’imposta;
+b.
 
-curremment avec leur couverture financière.
-Art. 5742
-Exclusion de
-l’urgence
+un’emissione di buoni del tesoro o un prestito sotto altra forma.
 
-L’urgence ne peut être prononcée par le Grand Conseil pour les lois
-prévues à l’article précédent, à l’exception des lois relatives à un emprunt.
-Art. 5843
+3 Il Gran Consiglio indica, nelle legge finanziaria, gli articoli che devono attendere il termine di 40 giorni per essere promulgati.39
 
-Votation
+Art. 5540
+Clausola
+d’urgenza
 
-1 Dans le cas où le nombre de 7000 signatures valables exigé par la
+1 Inoltre, il referendum non può essere chiesto contro le leggi di ec-
 
-constitution est atteint, le Conseil d’Etat soumet la loi à la votation populaire.44
-2 La loi est adoptée lorsqu’elle est acceptée à la majorité absolue.
+cezionale urgenza.
+2 La decisione che costata l’urgenza è di competenza esclusiva del
 
+Gran Consiglio.
+Art. 5641
+Referendum
+finanziario
+
+1 Sono sottoposte obbligatoriamente a referendum facoltativo tutte le
+
+leggi che comportino, per il Cantone e per un medesimo oggetto, una
+spesa unica superiore a 125 000 franchi o una spesa annuale superiore
+a 60 000 franchi.42
+2 In caso di referendum, tali leggi sono sottoposte a votazione popolare
+insieme alla relativa copertura finanziaria.
+
+37
+38
 39
 40
+
 41
+
 42
-43
-44
 
 10
 
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 229 I 1233).
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 229 I 1233).
-Accepté en votation populaire du 2 fév. 1986. Garanti par l’Ass. féd. le 7 oct. 1986
-(FF 1986 III 389 art. 1 ch. 3, II 985).
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 229 I 1233).
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 229 I 1233).
-Accepté en votation populaire du 6 mars 1960 et entré en vigueur le 6 sept. 1960
-(RG 146 52 67). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 231 I 1611).
+Vale a dire: loi annuelle sur les dépenses et les recettes.
+Accettato nella votazione popolare del 2 dic. 2001. Garanzia dell’AF del 12 mar. 2003
+(FF 2003 2514 art. 1 n. 7, 2002 5948).
+Accettato nella votazione popolare del 7 mar. 1982. Garanzia dell’AF del 16 dic. 1982
+(FF 1982 III 1083 art. 1 n. 4 721).
+Accettato nella votazione popolare del 7 feb. 1960 ed entrato in vigore del 19 feb. 1960
+(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 II 229 I 1233 ediz.
+franc.).
+Accettato nella votazione popolare del 7 feb. 1960 ed entrato in vigore del 19 feb. 1960
+(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 II 229 I 1233 ediz.
+franc.).
+Accettato nella votazione popolare del 2 feb. 1986. Garanzia dell’AF del 7 ott. 1986
+(FF 1986 III 389 art. 1 n. 3, II 985).
 
 131.234
 
-Genève
+Ginevra
 
-Chapitre II Référendum municipal
-Art. 5945
-Généralités
+Art. 5743
+Esclusione
+dell’urgenza
 
-1 Les délibérations des conseils municipaux sont soumises à la sanc-
+L’urgenza non può essere pronunciata dal Gran Consiglio per le leggi
+di cui all’articolo precedente, fatta eccezione per le leggi relative a un
+prestito.
+Art. 5844
 
-tion des électeurs de la commune lorsque le référendum est demandé
-par:
+Votazione
+
+1 Se è raggiunto il numero di 7000 firme valide richiesto dalla Costituzione, il Consiglio di Stato sottopone la legge a votazione popolare.45
+2 La legge è adottata se è accettata a maggioranza assoluta.
+
+Capitolo II Referendum comunale
+Art. 5946
+In genere
+
+1 Le delibere dei Consigli comunali sono sottoposte al voto degli elettori del Comune quando il referendum è chiesto:
+
 a.
 
-30 pour cent des électeurs dans les communes de 500 électeurs
-au plus;
+dal 30 per cento degli elettori nei Comuni con non oltre 500
+elettori;
 
 b.
 
-20 pour cent des électeurs dans les communes de 501 à 5000
-électeurs, mais au moins par 150 électeurs;
+dal 20 per cento degli elettori nei Comuni da 501 a 5000 elettori, ma almeno da 150 elettori;
 
 c.
 
-10 pour cent des électeurs dans les communes de 5001 à 30
-000 électeurs, mais au moins par 1000 électeurs;
+dal 10 per cento degli elettori nei Comuni da 5001 a 30 000
+elettori, ma almeno da 1000 elettori;
 
 d.
 
-3000 électeurs dans les communes de plus de 30 000 électeurs,
-à l’exception de la ville de Genève;
+da 3000 elettori nei Comuni con oltre 30 000 elettori, ad eccezione della città di Ginevra;
 
 e.
 
-4000 électeurs dans la ville de Genève.
+da 4000 elettori nella città di Ginevra.
 
-2 Le référendum doit être demandé dans un délai de:
+2 Il referendum deve essere chiesto entro:
 
-a.
+43
 
-21 jours après l’affichage de la délibération dans les communes de 1000 électeurs ou moins;
-
-b.
-
-30 jours après l’affichage dans les autres communes, à l’exception de la ville de Genève;
-
-c.
-
-40 jours après l’affichage pour la ville de Genève.46
-
-Art. 60
-Budget
-
-1 Le référendum ne peut s’exercer contre le budget communal pris
-
-dans son ensemble.
-2 Ne peuvent être soumises au référendum que les dispositions bud-
-
-gétaires qui introduisent une recette ou une dépense nouvelle ou qui
-modifient le chiffre d’une recette ou d’une dépense de l’exercice précédent.
-Art. 61
-Clause d’urgence
+44
 
 45
 46
 
-Le référendum ne peut s’exercer contre les délibérations ayant un caractère d’urgence exceptionnelle. La décision constatant le caractère
-d’urgence est de la compétence du conseil municipal, sous réserve de
-l’approbation du Conseil d’Etat.
+a.
 
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
-(RG 147 471 477 478). Garanti par l’Ass. féd. le 29 sept. 1961 (FF 1961 II 661 333).
-Accepté en votation populaire du 7 mars 1982. Garanti par l’Ass. féd. le 16 déc. 1982
-(FF 1982 III 1087 art. 1 ch. 4 725).
+21 giorni dopo l’affissione della delibera, nei Comuni con almeno 1000 elettori;
+
+b.
+
+30 giorni dopo l’affissione della delibera, negli altri Comuni ad
+eccezione della città di Ginevra;
+
+Accettato nella votazione popolare del 7 feb. 1960 ed entrato in vigore del 19 feb. 1960
+(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 II 229 I 1233 ediz.
+franc.).
+Accettato nella votazione popolare del 7 feb. 1960 ed entrato in vigore del 19 feb. 1960
+(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 II 229 I 1233 ediz.
+franc.).
+Accettato nella votazione popolare del 6 mar. 1960 ed entrato in vigore del 6 set. 1960
+(RG 146 52 67). Garanzia dell’AF del 24 giu. 1960 (FF 1960 II 231 I 1611 ediz. franc.).
+Accettato nella votazione popolare del 28 mag. 1961 ed entrato in vigore del 1° lug. 1961
+(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 II 661 333 ediz.
+franc.).
 
 11
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
+
+c.
+
+40 giorni dopo l’affissione della delibera, nella città di Ginevra.47
+
+Art. 60
+Bilancio di
+previsione
+
+1 Il referendum non può essere chiesto contro il bilancio di previsione
+
+comunale nel suo insieme.
+2 Possono essere sottoposte a referendum soltanto le disposizioni del
+
+bilancio di previsione che prevedano una nuova entrata o una nuova
+uscita o che modifichino l’importo di un’entrata o di un’uscita dell’esercizio precedente.
+Art. 61
+Clausola
+d’urgenza
+
+Il referendum non può essere chiesto contro le delibere di eccezionale
+urgenza. La decisione che costata l’urgenza è di competenza del Consiglio comunale, fatta salva l’approvazione del Consiglio di Stato.
+
+Votazione
+
+1 Se è raggiunto il numero di firme richiesto dalla Costituzione, il Con-
 
 Art. 62
-Votation
+siglio di Stato sottopone la delibera a votazione popolare.
+2 La delibera è adottata se è accettata a maggioranza assoluta.
 
-1 Dans le cas où le nombre des signatures exigé par la constitution est
-
-atteint, le Conseil d’Etat soumet la délibération à la votation populaire.
-2 La délibération est adoptée lorsqu’elle est acceptée à la majorité ab-
-
-solue.
 Art. 63
-Délai
-référendaire
+Termine di
+referendum
 
-Le Conseil d’Etat n’approuve les délibérations des conseils municipaux qu’après les délais référendaires; toutefois, il annule immédiatement celles qui sont contraires aux lois.
+Il Consiglio di Stato approva le delibere dei Consigli comunali soltanto
+dopo la scadenza del termine di referendum; tuttavia, annulla immediatamente le delibere contrarie alle leggi.
 
-Chapitre III Initiative cantonale47
-Art. 6448
-Principe
-
-10 000 électeurs disposent du droit de soumettre une proposition au
-Grand Conseil. Une clause de retrait total et sans réserve est obligatoire.
-Art. 6549
-
-Genre et forme.
-Initiative non
-formulée
-
-L’initiative peut être présentée sous la forme d’une proposition conçue
-en termes généraux et susceptible de formulation par une révision de la
-constitution ou par une loi, ce choix appartenant au Grand Conseil.
-Art. 65 A50
-
-Initiative constitutionnelle
-
-L’initiative peut proposer une révision totale ou partielle de la constitution rédigée de toutes pièces.
-Art. 65 B51
-
-Initiative
-législative
+Capitolo III Iniziativa cantonale48
+Art. 6449
+Principio
 
 47
 48
 49
-50
-51
 
 12
 
-L’initiative peut proposer un projet de loi rédigé de toutes pièces dans
-toutes les matières de la compétence des députés.
+10 000 elettori hanno il diritto di sottoporre una proposta al Gran Consiglio. La proposta dev’essere corredata di una clausola di ritiro totale
+e incondizionato.
 
-Nouvel intitulé accepté en votation populaire du 10 mai 1981. Garanti par l’Ass. féd.
-le 15 déc. 1981 (FF 1981 III 1097 art. 1 ch. 8 881).
-Accepté en votation populaire du 7 mars 1993. Garanti par l’Ass. féd. le 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
-Accepté en votation populaire du 7 mars 1993. Garanti par l’Ass. féd. le 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
-Accepté en votation populaire du 7 mars 1993. Garanti par l’Ass. féd. le 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
-Accepté en votation populaire du 7 mars 1993. Garanti par l’Ass. féd. le 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
+Accettato nella votazione popolare del 7 mar. 1982. Garanzia dell’AF del 16 dic. 1982
+(FF 1982 III 1083 art. 1 n. 4 721).
+Nuovo tit. accettato nella votazione popolare del 10 mag. 1981. Garanzia dell’AF del
+15 dic. 1981 (FF 1981 III 1057 art. 1 n. 8 853).
+Accettato nella votazione popolare del 7 mar. 1993. Garanzia dell’AF del 9 giu. 1994
+(FF 1994 III 320 art. 1 n. 6, 1993 IV 473).
 
 131.234
 
-Genève
+Ginevra
 
-Art. 6652
-Invalidation
+Art. 6550
+Genere e forma.
+Iniziativa
+generica
 
-1 Le Grand Conseil déclare nulle l’initiative qui ne respecte pas l’unité
+L’iniziativa può rivestire la forma di proposta generica, da elaborare
+mediante una revisione della Costituzione o mediante una legge, a
+scelta del Gran Consiglio.
+Art. 65 A51
 
-de la forme ou du genre.
-2 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas
+Iniziativa costituzionale
 
-l’unité de la matière, selon que ses différentes parties sont en ellesmêmes valides ou non; à défaut, il déclare l’initiative nulle.
-3 Il déclare partiellement nulle l’initiative dont une partie est manifes-
+L’iniziativa in forma di progetto elaborato può proporre una revisione
+totale o parziale della Costituzione.
+Art. 65 B52
 
-tement non conforme au droit si la ou les parties qui subsistent sont en
-elles-mêmes valides; à défaut, il déclare l’initiative nulle.
-Art. 6753
-Prise en
-considération
+Iniziativa
+legislativa
 
-Le Grand Conseil se prononce sur l’initiative. S’il la refuse, il peut lui
-opposer un contre-projet de même genre et de même forme.
-Art. 67 A54
+L’iniziativa in forma di progetto elaborato può altresì proporre un
+disegno di legge in qualsiasi materia di competenza dei deputati.
 
-Procédure
-et délais
+Dichiarazione di
+nullità
 
-1 La loi règle les modalités de la procédure relative à l’initiative can-
+1 Il Gran Consiglio dichiara nulla l’iniziativa che non rispetti l’unità
 
-tonale de manière à respecter les délais suivants, dès la constatation de
-son aboutissement:
-a.
+Art. 6653
+della forma o del genere.
+2 Esso scinde o dichiara parzialmente nulla l’iniziativa che non rispetti
 
-9 mois au plus pour décider son invalidation éventuelle;
+l’unità della materia, a seconda che le diverse parti dell’iniziativa siano
+o no valide in se stesse; altrimenti, dichiara nulla l’iniziativa.
+3 Dichiara parzialmente nulla l’iniziativa una cui parte non sia manifestamente conforme al diritto, se la parte o le parti restanti sono valide
+in se stesse; altrimenti, dichiara nulla l’iniziativa.
 
-b.
+Art. 6754
+Pronuncia
+sull’iniziativa
 
-18 mois au plus pour statuer sur sa prise en considération;
+Il Gran Consiglio si pronuncia sull’iniziativa. Se la respinge, può opporle un controprogetto di medesimo genere e di medesima forma.
+Art. 67 A55
 
-c.
+Procedura
+e termini
 
-30 mois au plus pour l’ensemble de la procédure d’examen si
-le Grand Conseil a approuvé une initiative non formulée ou décidé d’opposer un contre-projet à une initiative.
-
-2 Ces délais sont impératifs, en cas de recours au Tribunal fédéral, ils
-
-sont suspendus jusqu’à droit jugé.
-Art. 6855
-Vote des
-électeurs
-
-1 L’initiative refusée par le Grand Conseil est soumise à la votation
-
-populaire, pour autant qu’elle ne soit pas retirée. Il en va de même de
-l’initiative non encore traitée après l’écoulement du délai prescrit à
-l’art. 67 A, let. b ou c.
-2 Le contre-projet du Grand Conseil est soumis à la votation populaire,
-
-pour autant que l’initiative ne soit pas retirée. Le peuple se prononce
-
+50
+51
 52
 53
 54
 55
 
-Accepté en votation populaire du 7 mars 1993. Garanti par l’Ass. féd. le 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
-Accepté en votation populaire du 7 mars 1993. Garanti par l’Ass. féd. le 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
-Accepté en votation populaire du 7 mars 1993. Garanti par l’Ass. féd. le 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
-Accepté en votation populaire du 7 mars 1993. Garanti par l’Ass. féd. le 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
+1 La legge disciplina le modalità della procedura relativa all’iniziativa
+
+cantonale in modo da rispettare i termini qui appresso, appena ne sia
+accertata la riuscita formale:
+
+Accettato nella votazione popolare del 7 mar. 1993. Garanzia dell’AF del 9 giu. 1994
+(FF 1994 III 320 art. 1 n. 6, 1993 IV 473).
+Accettato nella votazione popolare del 7 mar. 1993. Garanzia dell’AF del 9 giu. 1994
+(FF 1994 III 320 art. 1 n. 6, 1993 IV 473).
+Accettato nella votazione popolare del 7 mar. 1993. Garanzia dell’AF del 9 giu. 1994
+(FF 1994 III 320 art. 1 n. 6, 1993 IV 473).
+Accettato nella votazione popolare del 7 mar. 1993. Garanzia dell’AF del 9 giu. 1994
+(FF 1994 III 320 art. 1 n. 6, 1993 IV 473).
+Accettato nella votazione popolare del 7 mar. 1993. Garanzia dell’AF del 9 giu. 1994
+(FF 1994 III 320 art. 1 n. 6, 1993 IV 473).
+Accettato nella votazione popolare del 7 mar. 1993. Garanzia dell’AF del 9 giu. 1994
+(FF 1994 III 320 art. 1 n. 6, 1993 IV 473).
 
 13
 
 131.234
 
-Constitutions cantonales
-
-indépendamment sur chacune des deux questions, puis indique sa préférence en répondant à une question subsidiaire.
-3 Si le peuple accepte l’initiative non formulée ou son contre-projet, le
-
-Grand Conseil est tenu d’adopter un projet de loi conforme dans un
-délai de douze mois.
-
-Chapitre IV Initiative municipale56
-Art. 68 A57
-Principe
-
-1 Les électeurs d’une commune disposent du droit d’initiative en ma-
-
-tière municipale sur les objets définis par la loi.
-2 L’initiative, adressée au conseil municipal, doit lui demander de dé-
-
-libérer sur un objet déterminé.
-Art. 68 B58
-Modalités
-
-1 L’initiative doit être demandée par:
+Costituzioni cantonali
 
 a.
 
-30 pour cent des électeurs dans les communes de 500 électeurs
-au plus;
+9 mesi al massimo per deciderne l’eventuale nullità;
 
 b.
 
-20 pour cent des électeurs dans les communes de 501 à 5000
-électeurs, mais au moins par 150 électeurs;
+18 mesi al massimo per decidere se prenderla in considerazione;
 
 c.
 
-10 pour cent des électeurs dans les communes de 5001 à 30000
-électeurs, mais au moins par 1000 électeurs;
+30 mesi al massimo per l’insieme della procedura d’esame, se
+il Gran Consiglio ha approvato un’iniziativa generica o deciso
+di elaborare un controprogetto.
 
-d.
+2 Tali termini sono imperativi; in caso di impugnazione mediante ri-
 
-3000 électeurs dans les communes de plus de 30 000 électeurs,
-à l’exception de la Ville de Genève;
+corso al Tribunale federale, sono sospesi fino al pronunciamento.
+Art. 6856
+Voto degli
+elettori
 
-e.
+1 L’iniziativa respinta dal Gran Consiglio è sottoposta a votazione po-
 
-4000 électeurs dans la Ville de Genève.
+polare, a condizione che non sia ritirata. Lo stesso vale per l’iniziativa
+non ancora trattata dopo la scadenza del termine di cui all’articolo
+67A, lettera b o c.
+2 Il controprogetto del Gran Consiglio è sottoposto a votazione popola-
 
-2 Elle doit être munie d’une clause de retrait total et sans réserve.
+re, a condizione che l’iniziativa non sia ritirata. Il Popolo si pronuncia
+separatamente su ciascuna delle due domande, e poi indica la propria
+preferenza rispondendo a una domanda sussidiaria.
+3 Se il Popolo accetta l’iniziativa generica o il relativo controprogetto,
 
-Art. 68 C59
-Invalidation
+il Gran Consiglio è tenuto ad adottare entro 12 mesi un disegno di
+legge conforme.
 
-1 Le conseil municipal déclare nulle l’initiative qui ne respecte pas
+Capitolo IV Iniziativa comunale57
+Art. 68 A58
+Principio
 
-l’unité de la forme ou du genre.
-2 Il scinde ou déclare partiellement nulle l’initiative qui ne respecte pas
+1 Gli elettori di un Comune dispongono del diritto d’iniziativa in ma-
 
-l’unité de la matière, selon que ses différentes parties sont en ellesmêmes valides ou non; à défaut, il déclare l’initiative nulle.
+teria comunale sugli oggetti definiti dalla legge.
+2 L’iniziativa consiste in una richiesta rivolta al Consiglio comunale di
+
+deliberare su un oggetto determinato.
+Art. 68 B59
+Modalità
+
 56
 57
 58
@@ -1009,698 +987,733 @@ l’unité de la matière, selon que ses différentes parties sont en ellesmême
 
 14
 
-Accepté en votation populaire du 10 mai 1981. Garanti par l’Ass. féd. le 15 déc. 1981
-(FF 1981 III 1097 art. 1 ch. 8 881).
-Accepté en votation populaire du 10 mai 1981. Garanti par l’Ass. féd. le 15 déc. 1981
-(FF 1981 III 1097 art. 1 ch. 8 881).
-Accepté en votation populaire du 10 mai 1981. Garanti par l’Ass. féd. le 15 déc. 1981
-(FF 1981 III 1097 art. 1 ch. 8 881).
-Accepté en votation populaire du 7 mars 1993. Garanti par l’Ass. féd. le 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
+1 L’iniziativa dev’essere proposta:
+
+Accettato nella votazione popolare del 7 mar. 1993. Garanzia dell’AF del 9 giu. 1994
+(FF 1994 III 320 art. 1 n. 6, 1993 IV 473).
+Accettato nella votazione popolare del 10 mag. 1981. Garanzia dell’AF del 15 dic. 1981
+(FF 1981 III 1057 art. 1 n. 8 853).
+Accettato nella votazione popolare del 10 mag. 1981. Garanzia dell’AF del 15 dic. 1981
+(FF 1981 III 1057 art. 1 n. 8 853).
+Accettato nella votazione popolare del 10 mag. 1981. Garanzia dell’AF del 15 dic. 1981
+(FF 1981 III 1057 art. 1 n. 8 853).
 
 131.234
 
-Genève
+Ginevra
 
-3 Il déclare partiellement nulle l’initiative dont une partie est manifes-
-
-tement non conforme au droit si la ou les parties qui subsistent sont en
-elles-mêmes valides; à défaut, il déclare l’initiative nulle.
-Art. 68 D60
-Prise en considération
-
-Le conseil municipal se prononce sur l’initiative. S’il la refuse, il peut
-lui opposer un contre-projet.
-Art. 68 E61
-
-Procédure et
-délais
-
-1 La loi règle les modalités de la procédure relative à l’initiative mu-
-
-nicipale de manière à respecter les délais suivants, dès la constatation
-de son aboutissement:
 a.
 
-9 mois au plus pour décider son invalidation éventuelle;
+dal 30 per cento degli elettori nei Comuni con non oltre 500
+elettori;
 
 b.
 
-18 mois au plus pour statuer sur sa prise en considération;
+dal 20 per cento degli elettori nei Comuni da 501 a 5000 elettori, ma almeno da 150 elettori;
 
 c.
 
-24 mois au plus pour l’ensemble de la procédure d’examen si
-le conseil municipal a approuvé l’initiative ou décidé
-d’opposer un contre-projet à une initiative.
+dal 10 per cento degli elettori nei Comuni da 5001 a 30 000
+elettori, ma almeno da 1000 elettori;
 
-2 Ces délais sont impératifs, en cas de recours au Tribunal fédéral, ils
+d.
 
-sont suspendus jusqu’à droit jugé.
-Art. 68 F62
-Vote des
-électeurs
+da 3000 elettori nei Comuni con oltre 30 000 elettori, ad eccezione della città di Ginevra;
 
-1 L’initiative refusée par le conseil municipal est soumise à la votation
+e.
 
-populaire, pour autant qu’elle ne soit pas retirée. Il en va de même de
-l’initiative non encore traitée après l’écoulement du délai prescrit à
-l’art. 68 E, let. b ou c.
-2 Le contre-projet du conseil municipal à l’initiative est soumis à la vo-
+da 4000 elettori nella città di Ginevra.
 
-tation populaire, pour autant que l’initiative ne soit pas retirée. Les
-électeurs se prononcent indépendamment sur chacune des deux questions, puis indiquent leur préférence en répondant à une question subsidiaire.
-3 Si les électeurs acceptent l’initiative ou son contre-projet, le conseil
+2 L’iniziativa dev’essere corredata di una clausola di ritiro totale e in-
 
-municipal est tenu d’adopter une délibération conforme dans un délai
-de douze mois.
+condizionato.
+Art. 68 C60
+Dichiarazione di
+nullità
+
+1 Il Consiglio comunale dichiara nulla l’iniziativa che non rispetti l’u-
+
+nità della forma e del genere.
+2 Esso scinde o dichiara parzialmente nulla l’iniziativa che non rispetti
+
+l’unità della materia, a seconda che le diverse parti dell’iniziativa siano
+o no valide in se stesse; altrimenti, dichiara nulla l’iniziativa.
+3 Dichiara parzialmente nulla l’iniziativa una cui parte non sia manifestamente conforme al diritto, se la parte o le parti restanti sono valide
+in se stesse; altrimenti, dichiara nulla l’iniziativa.
+
+Art. 68 D61
+Pronuncia
+sull’iniziativa
+
+Il Consiglio comunale si pronuncia sull’iniziativa. Se la respinge, può
+opporle un controprogetto.
+Art. 68 E62
+
+Procedura e
+termini
 
 60
 61
 62
 
-Accepté en votation populaire du 7 mars 1993. Garanti par l’Ass. féd. le 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
-Accepté en votation populaire du 7 mars 1993. Garanti par l’Ass. féd. le 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
-Accepté en votation populaire du 7 mars 1993. Garanti par l’Ass. féd. le 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
+1 La legge disciplina le modalità della procedura relativa all’iniziativa
+
+comunale in modo da rispettare i termini qui appresso, appena ne sia
+accertata la riuscita formale:
+a.
+
+9 mesi al massimo per deciderne l’eventuale nullità;
+
+b.
+
+18 mesi al massimo per decidere se prenderla in considerazione;
+
+Accettato nella votazione popolare del 7 mar. 1993. Garanzia dell’AF del 9 giu. 1994
+(FF 1994 III 320 art. 1 n. 6, 1993 IV 473).
+Accettato nella votazione popolare del 7 mar. 1993. Garanzia dell’AF del 9 giu. 1994
+(FF 1994 III 320 art. 1 n. 6, 1993 IV 473).
+Accettato nella votazione popolare del 7 mar. 1993. Garanzia dell’AF del 9 giu. 1994
+(FF 1994 III 320 art. 1 n. 6, 1993 IV 473).
 
 15
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
+c.
+
+24 mesi al massimo per l’insieme della procedura d’esame, se
+il Consiglio comunale ha approvato l’iniziativa o deciso di elaborare un controprogetto.
+
+2 Tali termini sono imperativi; in caso di impugnazione mediante ri-
+
+corso al Tribunale federale, sono sospesi fino al pronunciamento.
+Art. 68 F63
+Voto degli
+elettori
+
+1 L’iniziativa respinta dal Consiglio comunale è sottoposta a votazione
+
+popolare, a condizione che non sia ritirata. Lo stesso vale per
+l’iniziativa non ancora trattata dopo la scadenza del termine di cui
+all’articolo 67A, lettera b o c.
+2 Il controprogetto del Consiglio comunale è sottoposto a votazione
+
+popolare, a condizione che l’iniziativa non sia ritirata. Gli elettori si
+pronunciano separatamente su ciascuna delle due domande, e poi
+indicano la propria preferenza rispondendo a una domanda sussidiaria.
+3 Se gli elettori accettano l’iniziativa o il controprogetto, il Consiglio
+
+comunale è tenuto a procedere entro 12 mesi a una delibera conforme.
 Art. 69
-Dispositions
-législatives
-d’exécution
+Disposizioni
+legislative di
+esecuzione
 
-La loi règle tout ce qui concerne l’exécution du présent titre.
+La legge disciplina tutto ciò che concerne l’esecuzione del presente titolo.
 
-Titre VII
-Chapitre I
+Titolo VII
+Capitolo I
 
-Grand Conseil
-Composition et élection du Grand Conseil
+Gran Consiglio
+Composizione ed elezione del Gran Consiglio
 
 Art. 70
-Généralités
+In genere
 
-Le pouvoir législatif est exercé par un Grand Conseil de 100 membres
-élus par le Conseil général au scrutin de liste, en un seul collège,
-d’après le principe de la représentation proportionnelle tempéré par un
-quorum de 7 pour cent.
-Art. 7163
+Il potere legislativo è esercitato da un Gran Consiglio composto di 100
+membri eletti dal Consiglio generale a scrutinio di lista, in un unico
+collegio, secondo il sistema proporzionale, moderato da un quorum del
+7 per cento.
+Art. 7164
 
-Election et
-durée du mandat
-
-1 Le Grand Conseil est renouvelé intégralement tous les quatre ans.
-2 Ses membres sont immédiatement rééligibles.
-
-Art. 7264
-Eligibilité
-
-Sont éligibles tous les citoyens laïques jouissant de leurs droits électoraux.
-Art. 7365
-Art. 7466
-
-Incompatibilités
+Elezione e durata 1 Il Gran Consiglio è rinnovato integralmente ogni quattro anni.
+del mandato
+2 I suoi membri sono immediatamente rieleggibili.
 
 63
 64
-65
-66
 
 16
 
-1 Sont incompatibles avec le mandat de député les fonctions:
-
-a.
-
-de conseiller d’Etat et de chancelier d’Etat;
-
-b.
-
-de collaborateur de l’entourage immédiat des conseillers d’Etat
-et du chancelier d’Etat;
-
-c.
-
-de collaborateur du service du Grand Conseil;
-
-d.
-
-de cadre supérieur de la fonction publique;
-
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
-(RG 147 471 477 478). Garanti par l’Ass. féd. le 29 sept. 1961 (FF 1961 II 661 333).
-Accepté en votation populaire du 8 déc. 1968 et entré en vigueur le 31 déc. 1968
-(RG 154 302 339 340). Garanti par l’Ass. féd. le 21 mars 1969 (FF 1969 I 646 306).
-Abrogé en votation populaire du 29 nov. 1998. Garantie de l’Ass. féd. du 21 déc. 1999
-(FF 2000 127 art. 1 ch. 5, 1999 4957).
-Accepté en votation populaire du 29 nov. 1998. Garanti par l’Ass. féd. le 21 déc. 1999 (FF
-2000 127 art. 1 ch. 5, 1999 4957).
+Accettato nella votazione popolare del 7 mar. 1993. Garanzia dell’AF del 9 giu. 1994
+(FF 1994 III 320 art. 1 n. 6, 1993 IV 473).
+Accettato nella votazione popolare del 28 mag. 1961 ed entrato in vigore del 1° lug. 1961
+(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 II 661 333 ediz.
+franc.).
 
 131.234
 
-Genève
+Ginevra
 
-e.67 de magistrat du pouvoir judiciaire;
-f.
+Art. 7265
+Eleggibilità
 
-de magistrat de la Cour des comptes.68
+Sono eleggibili tutti i cittadini laici che godano dei diritti elettorali.
+Art. 7366
+Art. 7467
 
-2 Les personnes concernées par l’al. 1 sont néanmoins éligibles mais
+Incompatibilità
 
-doivent, après les élections, opter entre les deux mandats.
-Art. 75
-Validation de
-l’élection
+1 Sono incompatibili con il mandato di deputato le funzioni di:
 
-Le Grand Conseil statue sur la validité de l’élection de ses membres.
-Art. 76
-
-Dispositions
-législatives
-d’exécution
-
-La loi règle ce qui est relatif:
 a.
 
-à la confection des listes électorales;
+consigliere di Stato e cancelliere dello Stato;
 
 b.
 
-au mode de remplacement des députés décédés ou démissionnaires;
+stretto collaboratore dei consiglieri di Stato e del cancelliere
+dello Stato;
 
 c.
 
-au délai dans lequel un député élu doit accepter sa nomination;
+collaboratore del Servizio del Gran Consiglio;
 
 d.
 
-aux formes à suivre dans les élections.
+quadro superiore della funzione pubblica;
 
-Chapitre II Attributions du Grand Conseil
-Art. 77
-Droit de grâce
+e.68 magistrato del potere giudiziario;
+f.
 
-1 Le droit de grâce appartient au Grand Conseil. Il peut déléguer ce
+magistrato della Corte dei conti.69
 
-droit à une commission formée dans son sein.
-2 La loi détermine l’étendue de cette délégation et établit dans quelle
+2 Le persone di cui al capoverso 1 sono nondimeno eleggibili, ma, do-
 
-forme s’exerce le droit de grâce.
-3 Le Grand Conseil reste seul compétent pour se prononcer sur une
+po le elezioni, devono optare per l’uno o l’altro dei mandati.
+Art. 75
+Convalida
+dell’elezione
 
-nouvelle demande de grâce concernant la même condamnation.
-Art. 7869
-Délibérations
+Il Gran Consiglio delibera sulla validità dell’elezione dei suoi membri.
+Art. 76
 
+Disposizioni
+legislative di
+esecuzione
+
+65
+
+66
 67
-
 68
 69
 
-Le Grand Conseil adopte, amende ou rejette les projets qui lui sont
-présentés par les députés ou par le Conseil d’Etat.
+La legge disciplina quanto concerne:
+a.
 
-Acceptée en votation populaire du 21 mai 2006. Garantie par l’Ass. féd. le 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463). Les juges suppléants et les juges prud'hommes
-peuvent terminer les mandats déjà entamés (art. 2, al. 2, de la loi constitutionnelle
-A 2 00–9120).
-Accepté en votation populaire du 25 nov. 2005. Garanti par l’Ass. féd. le 15 mars 2007
-(FF 2007 2407, 2006 8337).
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 229 I 1233).
+la compilazione delle liste elettorali;
+
+b.
+
+le modalità di sostituzione dei deputati deceduti o dimissionari;
+
+c.
+
+il termine entro il quale un deputato eletto deve accettare la nomina;
+
+d.
+
+le forme da osservare nelle elezioni.
+
+Accettato nella votazione popolare dell’ 8 dic. 1968 ed entrato in vigore del 31 dic. 1968
+(RG 154 302 339 340). Garanzia dell’AF del 21 mar. 1969 (FF 1969 I 646 306 ediz.
+franc.).
+Abrogato nella votazione popolare del 29 nov. 1998. Garanzia dell’AF del 21 dic. 1999
+(FF 2000 121 art. 1 n. 5, 1999 4649).
+Accettato nella votazione popolare del 29 nov. 1998. Garanzia dell’AF del 21 dic. 1999
+(FF 2000 121 art. 1 n. 5, 1999 4649).
+Accettato nella votazione popolare del 21 mag. 2006. Garanzia dell’AF dell’8 dic. 2010
+(FF 2011 253 art. 1 n. 4, 2010 4295).
+Accettato nella votazione popolare del 25 nov. 2005. Garanzia dell’AF del 15 mar. 2007
+(FF 2007 2345, 2006 8069).
 
 17
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
+Capitolo II Attribuzioni del Gran Consiglio
+Art. 77
+Diritto di grazia
+
+1 Il diritto di grazia compete al Gran Consiglio. Il Gran Consiglio può
+
+delegarlo a una commissione costituita al proprio interno.
+2 La legge determina l’estensione di tale delega e stabilisce in qual for-
+
+ma si esercita il diritto di grazia.
+3 Il Gran Consiglio mantiene la competenza esclusiva per pronunciare
+
+su una nuova domanda di grazia concernente la medesima condanna.
+Art. 7870
+Deliberazioni
+
+Il Gran Consiglio adotta, emenda o respinge i progetti che gli sono
+sottoposti dai deputati o dal Consiglio di Stato.
 Art. 79
-Amnisties
 
-Le Grand Conseil a seul le droit d’accorder des amnisties générales ou
-particulières.
+Amnistie
+
+Il Gran Consiglio ha diritto esclusivo di accordare amnistie generali o
+particolari.
 Art. 80
 
-Recettes et
-dépenses
+Entrate e uscite
 
-Le Grand Conseil vote les impôts, décrète les dépenses, les emprunts
-et les aliénations du domaine public, reçoit et arrête les comptes de
-l’Etat, lesquels sont rendus publics et doivent nécessairement être
-soumis à l’examen d’une commission.
-Art. 80 A70
+Il Gran Consiglio vota le imposte, decide le spese, i prestiti e le alienazioni del demanio pubblico, riceve e chiude i conti dello Stato, i quali
+sono resi pubblici e devono necessariamente essere sottoposti all’esame di una commissione.
+Art. 80 A71
 
-Aliénation
-d’immeubles
+Alienazione di
+beni fondiari
 
-1 L’aliénation des immeubles qui sont propriété privée de l’Etat, de
+1 L’alienazione di beni fondiari di proprietà privata dello Stato, di enti
 
-collectivités publiques, d’établissements publics, ou de fondations de
-droit public à des personnes morales ou physiques autres que des collectivités publiques, des établissements publics ou des fondations de
-droit public est soumise à l’approbation du Grand Conseil.
-2 Restent toutefois réservés à la compétence du Conseil d’Etat l’ap-
+pubblici, di istituti pubblici o di fondazioni di diritto pubblico a persone giuridiche o fisiche che non siano enti pubblici, istituti pubblici o
+fondazioni di diritto pubblico sottostà all’approvazione del Gran Consiglio.
+2 Rimangono tuttavia di competenza del Consiglio di Stato l’appro-
 
-probation de l’aliénation d’immeubles propriété des Services industriels, d’une commune ou d’une fondation de droit public communale,
-ainsi que les échanges et les transferts effectués dans le cadre d’opérations d’aménagement du territoire, de remembrement foncier et de
-projets routiers ou de projets déclarés d’utilité publique.
-3 Reste réservée à la compétence de la Banque cantonale de Genève
-
-l’aliénation des immeubles dont elle est propriétaire.71
-Art. 81
-Vote du budget
-
-En votant le budget annuel, le Grand Conseil ne peut pas dépasser la
-somme totale des dépenses fixées par le Conseil d’Etat sans prévoir
-concurremment la couverture financière de ce dépassement. L’emprunt
-ne peut être considéré comme une couverture financière.
-Art. 82
-
-Compte rendu
+vazione dell’alienazione di beni fondiari di proprietà dei Servizi industriali, di un Comune o di una fondazione di diritto pubblico comunale,
+nonché gli scambi e i trasferimenti effettuati nell’ambito di operazioni
+di pianificazione territoriale, di ricomposizione fondiaria e di progetti
+stradali o progetti dichiarati di pubblica utilità.
 
 70
+
 71
 
 18
 
-Le Grand Conseil reçoit annuellement le compte rendu par le Conseil
-d’Etat de toutes les parties de l’administration. Il en renvoie l’examen
-à une commission, sur le rapport de laquelle il statue.
-
-Accepté en votation populaire du 10 mars 1985. Garanti par l’Ass. féd. le 21 mars 1986
-(FF 1986 I 866 art. 1 ch. 7 113).
-Accepté en votation populaire du 6 juin 1993. Garanti par l’Ass. féd. le 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
+Accettato nella votazione popolare del 7 feb. 1960 ed entrato in vigore del 19 feb. 1960
+(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 II 229 I 1233 ediz.
+franc.).
+Accettato nella votazione popolare del 10 mar. 1985. Garanzia dell’AF del 21 mar. 1986
+(FF 1986 I 747 art. 1 n. 7 109).
 
 131.234
 
-Genève
+Ginevra
 
+3 L’alienazione dei beni fondiari di proprietà della Banca cantonale di
+
+Ginevra rimane di competenza della Banca medesima.72
+Art. 81
+Voto del bilancio
+di previsione
+
+Nel votare il bilancio di previsione annuale, il Gran Consiglio non può
+superare l’importo totale delle spese previste dal Consiglio di Stato, se
+non prevede nel contempo la relativa copertura finanziaria. Il prestito
+non può essere considerato una copertura finanziaria.
+Art. 82
+
+Rendiconto
+
+Il Gran Consiglio riceve annualmente il rendiconto del Consiglio di
+Stato relativo a tutte le parti dell’amministrazione. Ne rinvia l’esame a
+una commissione, sul cui rapporto decide.
 Art. 83
-Traitements des
-fonctionnaires
 
-Le Grand Conseil statue par la loi sur les traitements des fonctionnaires publics, lorsque ces traitements n’ont pas été fixés par la constitution.
+Retribuzione dei
+funzionari
+
+Il Gran Consiglio delibera per legge sulle retribuzioni dei funzionari
+pubblici, qualora tali retribuzioni non siano stabilite dalla Costituzione.
 Art. 84
 
-Mandats
-impératifs
+Mandati
+imperativi
 
-Les députés ne peuvent être liés par des mandats impératifs.
+I deputati non possono essere vincolati da mandati imperativi.
 
-Chapitre III
-Sessions et mode de délibération du Grand Conseil
-Art. 8572
-Le Grand Conseil s’assemble sur le territoire de la république.
+Capitolo III
+Sessioni e modalità di deliberazione del Gran Consiglio
+Art. 8573
+Luogo
 
-Lieu
+Il Gran Consiglio si riunisce sul territorio della Repubblica.
+Art. 85 A74
 
-Art. 85 A73
-Séances
-ordinaires
+Sedute ordinarie
 
-1 La première séance de la législature a lieu dans un délai de 30 jours à
+1 La prima seduta della legislatura si svolge entro 30 giorni dall’e-
 
-compter de la date de l’élection du Grand Conseil.
-2 Pour les années suivantes, le Grand Conseil se réunit au moins deux
+lezione del Gran Consiglio.
+2 Negli anni successivi, il Gran Consiglio si riunisce almeno due volte
 
-fois par année, en janvier et en septembre.
-Art. 8674
-Séances
-extraordinaires
-
-1 Le Grand Conseil est convoqué en séance extraordinaire par son pré-
-
-sident:
-a.
-
-soit après consultation du bureau;
-
-b.
-
-soit sur la demande écrite de 30 députés;
-
-c.
-
-soit sur la demande du Conseil d’Etat.75
-
-2 Dans les séances extraordinaires, le Grand Conseil ne peut s’occuper
-
-que des objets pour lesquels il a été convoqué.
+all’anno, in gennaio e settembre.
 
 72
 73
-74
-75
 
-Accepté en votation populaire du 3 mai 1970 et entré en vigueur le 21 mai 1970
-(RG 156 116 125 126). Garanti par l’Ass. féd. le 17 déc. 1970 (FF 1970 II 1678 1369).
-Accepté en votation populaire du 2 fév. 1986. Garanti par l’Ass. féd. le 7 oct. 1986
-(FF 1986 III 389 art. 1 ch. 3, II 985).
-Accepté en votation populaire du 3 mai 1970 et entré en vigueur le 21 mai 1970
-(RG 156 116 125 126). Garanti par l’Ass. féd. le 17 déc. 1970 (FF 1970 II 1678 1369).
-Accepté en votation populaire du 2 fév. 1986. Garanti par l’Ass. féd. le 7 oct. 1986
-(FF 1986 III 389 art. 1 ch. 3, II 985).
+74
+
+Accettato nella votazione popolare del 6 giu. 1993. Garanzia dell’AF del 9 giu. 1994
+(FF 1994 III 320 art. 1 n. 6, 1993 IV 473).
+Accettato nella votazione popolare del 3 mag. 1970 ed entrato in vigore del 21 mag. 1970
+(RG 156 116 125 126). Garanzia dell’AF del 17 dic. 1970 (FF 1970 II 1678 1369 ediz.
+franc.).
+Accettato nella votazione popolare del 2 feb. 1986. Garanzia dell’AF del 7 ott. 1986
+(FF 1986 III 333 art. 1 n. 3, II 781).
 
 19
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
-Art. 8776
-Bureau
+Art. 8675
+Sedute straordinarie
 
-Le Grand Conseil nomme parmi ses membres, pour une durée fixée
-par la loi, un président, deux vice-présidents et des secrétaires, de manière à ce que chaque groupe parlementaire soit représenté au bureau.
-Art. 88
+1 Il Gran Consiglio è convocato in seduta straordinaria dal suo presi-
 
-Commission
-législative
-
-1 Le
-
-Grand Conseil nomme à chacun de ses renouvellements une
-commission législative, à laquelle les projets de loi demandés ou présentés individuellement par ses membres peuvent être renvoyés par le
-Grand Conseil.
-
-2 L’auteur d’une proposition est toujours admis dans la commission
-
-législative pour y délibérer sur sa proposition.
-Art. 8977
-Initiative
-des membres
-du Grand Conseil
-
-Les membres du Grand Conseil exercent leur droit d’initiative en présentant:
+dente:
 a.
 
-un projet de loi;
+dopo consultazione dell’Ufficio;
 
 b.
 
-une proposition de résolution;
+su richiesta scritta di 30 deputati; o
 
 c.
 
-une motion;
+su richiesta del Consiglio di Stato.76
 
-d.
+2 Nelle sedute straordinarie, il Gran Consiglio può occuparsi solo degli
 
-une demande d’interpellation;
+oggetti per i quali è stato convocato.
+Art. 8777
+Ufficio
 
-e.
+Il Gran Consiglio nomina tra i suoi membri, per la durata stabilita dalla
+legge, un presidente, due vicepresidenti e dei segretari, in modo tale
+che ciascun gruppo parlamentare sia rappresentato nell’Ufficio.
+Art. 88
 
-une question écrite.
+Commissione
+legislativa
 
-Art. 90
-Droits des
-conseillers d’Etat
+1 Ad ogni rinnovazione, il Gran Consiglio nomina una commissione
 
-Les conseillers d’Etat assistent aux séances du Grand Conseil et ont le
-droit de prendre part aux discussions, de présenter des projets de lois et
-des amendements et de faire toutes propositions.
-Art. 91
+legislativa, a cui può sottoporre i progetti di legge chiesti o presentati
+individualmente dai suoi membri.
+2 L’autore di una proposta è sempre ammesso nella commissione le-
 
-Retrait d’un
-projet
+gislativa per partecipare alla deliberazione.
+Art. 8978
+Iniziativa
+dei membri
+del Gran Consiglio
+
+75
 
 76
 77
+78
 
 20
 
-Lorsqu’un projet a été présenté par le Conseil d’Etat de sa propre initiative, ce corps a la faculté de le retirer jusqu’au moment du vote définitif.
+I membri del Gran Consiglio esercitano il loro diritto di iniziativa presentando:
+a.
 
-Accepté en votation populaire du 27 sept. 1998. Garanti par l’Ass. féd. le 21 déc. 1999 (FF
-2000 127 art. 1 ch. 5, 1999 4957).
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 229 I 1233).
+un progetto di legge;
+
+b.
+
+una proposta di risoluzione;
+
+c.
+
+una mozione;
+
+d.
+
+una richiesta di interpellanza;
+
+e.
+
+un’interrogazione scritta.
+
+Accettato nella votazione popolare del 3 mag. 1970 ed entrato in vigore del 21 mag. 1970
+(RG 156 116 125 126). Garanzia dell’AF del 17 dic. 1970 (FF 1970 II 1678 1369 ediz.
+franc.).
+Accettato nella votazione popolare del 2 feb. 1986. Garanzia dell’AF del 7 ott. 1986
+(FF 1986 III 333 art. 1 n. 3, II 781).
+Accettato nella votazione popolare del 27 set. 1998. Garanzia dell’AF del 21 dic. 1999
+(FF 2000 121 art. 1 n. 5, 1999 4649).
+Accettato nella votazione popolare del 7 feb. 1960 ed entrato in vigore del 19 feb. 1960
+(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 II 229 I 1233 ediz.
+franc.).
 
 131.234
 
-Genève
+Ginevra
 
-Art. 9278
-Motion
+Art. 90
+Diritto dei
+consiglieri di
+Stato
 
-Lorsqu’une motion a été adressée au Conseil d’Etat, ce dernier est tenu
-d’y répondre dans un délai de six mois, en motivant son refus s’il
-n’adhère pas à la proposition.
-Art. 9379
+I consiglieri di Stato assistono alle sedute del Gran Consiglio e hanno
+il diritto di partecipare alle discussioni, di presentare disegni di legge
+ed emendamenti, nonché di fare qualsiasi proposta.
+Art. 91
 
-Projet préparé
-sans l’intermédiaire du Conseil
-d’Etat
+Ritiro di un
+progetto
 
-Lorsque le Grand Conseil fait préparer un projet de loi par une commission, sans l’intermédiaire du Conseil d’Etat, ce projet est délibéré
-suivant les formes ordinaires et, s’il est adopté par l’assemblée, il est
-transmis au Conseil d’Etat pour être promulgué comme loi.
+Qualora abbia presentato un progetto di moto proprio, il Consiglio di
+Stato ha facoltà di ritirarlo fino al momento del voto definitivo.
+Art. 9279
+
+Mozione
+
+Qualora gli sia stata rivolta una proposta mediante mozione, il Consiglio di Stato è tenuto a rispondere entro sei mesi, motivando il rifiuto
+qualora non aderisca alla proposta.
+Art. 9380
+
+Progetto
+preparato senza
+l’intermediazione del Consiglio
+di Stato
+
+Quando il Gran Consiglio faccia preparare un progetto di legge da una
+commissione, senza l’intermediazione del Consiglio di Stato, la deliberazione su tale progetto avviene secondo le forme ordinarie e il progetto, se è adottato dal plenum, è trasmesso al Consiglio di Stato per essere promulgato come legge.
 Art. 94
 
-Nouvel examen
-à la demande du
-Conseil d’Etat
+Riesame su
+richiesta del
+Consiglio di
+Stato
 
-1 Dans le cas prévu par l’article précédent, le Conseil d’Etat peut,
+1 Nel caso previsto dall’articolo precedente, il Consiglio di Stato può,
+prima della promulgazione, risottoporre il progetto di legge al Gran
+Consiglio con le sue osservazioni, entro il termine di sei mesi.
+2 Se, dopo nuova deliberazione, il Gran Consiglio adotta il progetto
 
-avant de promulguer le projet de loi, le représenter au Grand Conseil
-avec ses observations, dans le délai de six mois.
-2 Si, après en avoir délibéré de nouveau, le Grand Conseil adopte le
-
-projet élaboré dans la session précédente, le Conseil d’Etat promulgue
-la loi ainsi votée et la rend exécutoire sans nouveau délai.
-Art. 9580
-Exclusion de la
-clause d’urgence
-en matière
+elaborato nella sessione precedente, il Consiglio di Stato promulga la
+legge così votata e la rende immediatamente esecutiva.
+Art. 9581
+Esclusione della
+clausola d’urgenza in materia
 fiscale
 
-Les lois établissant un impôt nouveau ou l’augmentation d’un impôt
-déjà existant ne peuvent être munies de la clause d’urgence, c’est-àdire soustraites au référendum facultatif.
-Art. 9681
-
-Dépense nouvelle82
-
-1 Lorsqu’un député dépose un projet de loi comportant une dépense
-
-nouvelle, ce projet doit prévoir la couverture financière de cette dépense par une recette correspondante.
-2 Tout projet de loi présenté par le Conseil d’Etat qui comporte une
-
-dépense nouvelle doit prévoir une recette correspondante si cette dépense excède 60 000 francs. La même disposition s’applique à un
-
-78
 79
-80
-81
-82
 
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 229 I 1233).
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 229 I 1233).
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 229 I 1233).
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 229 I 1233).
-Accepté en votation populaire du 2 fév. 1986. Garanti par l’Ass. féd. le 7 oct. 1986
-(FF 1986 III 389 art. 1 ch. 3, II 985)
+80
+
+81
+
+Le leggi che introducono una nuova imposta o stabiliscono l’aumento
+di un’imposta già esistente non possono essere dichiarate urgenti, ossia
+sottratte al referendum facoltativo.
+
+Accettato nella votazione popolare del 7 feb. 1960 ed entrato in vigore del 19 feb. 1960
+(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 II 229 I 1233 ediz.
+franc.).
+Accettato nella votazione popolare del 7 feb. 1960 ed entrato in vigore del 19 feb. 1960
+(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 II 229 I 1233 ediz.
+franc.).
+Accettato nella votazione popolare del 7 feb. 1960 ed entrato in vigore del 19 feb. 1960
+(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 II 229 I 1233 ediz.
+franc.).
 
 21
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
-groupe de dépenses concernant un même objet dont le total excède
-60 000 francs.83
-3 L’emprunt ne peut être considéré comme recette au sens du présent
+Art. 9682
+Nuova spesa83
 
-article.
+1 Se un deputato presenta un progetto di legge che comporti una nuova
+
+spesa, tale progetto deve prevederne la copertura finanziaria mediante
+un’entrata corrispondente.
+2 Qualsiasi disegno di legge presentato dal Consiglio di Stato che com-
+
+porti una nuova spesa superiore a 60 000 franchi deve prevedere
+un’entrata corrispondente. La medesima disposizione si applica a un
+gruppo di spese concernenti uno stesso oggetto il cui importo totale
+superi i 60 000 franchi.84
+3 Il prestito non può essere considerato un’entrata ai sensi del presente
+
+articolo.
 Art. 97
-Couverture
-financière
+Copertura
+finanziaria
 
-1 Le Grand Conseil ne peut voter une dépense nouvelle qu’avec sa
+1 Il Gran Consiglio può votare una nuova spesa superiore a 60 000
 
-couverture financière, si cette dépense excède 60 000 francs. La même
-disposition s’applique à un groupe de dépenses nouvelles concernant
-un même objet dont le total excède 60 000 francs.84
-2 L’emprunt ne peut en aucun cas être considéré comme une couver-
+franchi soltanto assieme alla rispettiva copertura finanziaria. La medesima disposizione si applica a un gruppo di spese concernenti uno
+stesso oggetto il cui importo totale superi i 60 000 franchi.85
+2 Il prestito non può essere considerato un’entrata ai sensi del presente
 
-ture financière.
-Art. 9885
-Publicité des
-séances
+articolo.
+Art. 9886
+Pubblicità della
+sedute
 
-Les séances du Grand Conseil sont publiques. Toutefois il peut siéger
-à huis clos pour délibérer sur un objet déterminé.
+Le sedute del Gran Consiglio sono pubbliche. Tuttavia, per deliberazioni su oggetti determinati possono essere decise le porte chiuse.
 Art. 99
 
-Concordats
-et traités
+Trattati intercantonali e internazionali
 
-Le Grand Conseil accepte ou rejette les concordats et les traités dans
-les limites tracées par la Constitution fédérale86.
+Il Gran Consiglio approva o respinge i trattati intercantonali o internazionali nei limiti tracciati dalla Costituzione federale87.
 Art. 100
 
-Règlement
+Regolamento
 
-Le Grand Conseil détermine par un règlement la forme de ses délibérations.
-
-Titre VIII
-Chapitre I
-
-Conseil d’Etat
-Composition et élection du Conseil d’Etat
-
-Art. 101
-Généralités
+82
 
 83
 84
 85
 86
 
+87
+
 22
 
-Le pouvoir exécutif et l’administration générale du canton sont confiés
-à un Conseil d’Etat composé de 7 membres.
+Il Gran Consiglio stabilisce in un regolamento la forma delle proprie
+deliberazioni.
 
-Accepté en votation populaire du 2 fév. 1986. Garanti par l’Ass. féd. le 7 oct. 1986
-(FF 1986 III 389 art. 1 ch. 3, II 985)
-Accepté en votation populaire du 2 fév. 1986. Garanti par l’Ass. féd. le 7 oct. 1986
-(FF 1986 III 389 art. 1 ch. 3, II 985)
-Accepté en votation populaire du 7 fév. 1960 et entré en vigueur le 19 fév. 1960
-(RG 146 27 31 33). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 229 I 1233).
+Accettato nella votazione popolare del 7 feb. 1960 ed entrato in vigore del 19 feb. 1960
+(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 II 229 I 1233 ediz.
+franc.).
+Accettato nella votazione popolare del 2 feb. 1986. Garanzia dell’AF del 7 ott. 1986
+(FF 1986 III 333 art. 1 n. 3, II 781).
+Accettato nella votazione popolare del 2 feb. 1986. Garanzia dell’AF del 7 ott. 1986
+(FF 1986 III 333 art. 1 n. 3, II 781).
+Accettato nella votazione popolare del 2 feb. 1986. Garanzia dell’AF del 7 ott. 1986
+(FF 1986 III 333 art. 1 n. 3, II 781).
+Accettato nella votazione popolare del 7 feb. 1960 ed entrato in vigore del 19 feb. 1960
+(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 II 229 I 1233 ediz.
+franc.).
 RS 101
 
 131.234
 
-Genève
+Ginevra
 
-Art. 10287
-Mode d’élection
-et durée
-du mandat
+Titolo VIII Consiglio di Stato
+Capitolo I
+Composizione ed elezione del Consiglio di Stato
+Art. 101
+In genere
 
-1 Le Conseil d’Etat est élu par le Conseil général en un seul collège,
+Il potere esecutivo e l’amministrazione generale del Cantone sono affidati a un Consiglio di Stato composto di 7 membri.
+Art. 10288
 
-selon le système majoritaire.
-2 Le Conseil d’Etat est renouvelé intégralement tous les quatre ans.
-3 Les conseillers d’Etat sortant de charge sont immédiatement rééligi-
+Modo di
+elezione e durata
+del mandato
 
-bles.
-Art. 10388
+1 Il Consiglio di Stato è eletto dal Consiglio generale in un unico col-
+
+legio, secondo il sistema maggioritario.
+2 È rinnovato integralmente ogni quattro anni.
+3 I consiglieri di Stato uscenti sono immediatamente rieleggibili.
+
+Art. 10389
 Art. 104
-Eligibilité
+Eleggibilità
 
-Sont éligibles au Conseil d’Etat les électeurs laïques, âgés de 27 ans
-accomplis.
-Art. 10589
+Sono eleggibili al Consiglio di Stato gli elettori laici che hanno compiuto il 27° anno di età.
+Art. 10590
 
-Incompatibilité
-d’ordre familial
+Incompatibilità
+d’ordine
+familiare
 
-Ne peuvent siéger ensemble au Conseil d’Etat des conjoints, des parents en ligne directe, des frères, des soeurs, des frères et soeurs, ainsi
-que des alliés au premier degré.
-Art. 10690
+Non possono essere simultaneamente membri del Consiglio di Stato
+coniugi, parenti in linea retta, fratelli, sorelle, fratelli e sorelle, nonché
+affini di primo grado.
+Art. 10691
 
-Autres incompatibilités
+Altre incompatibilità
 
-1 La charge de conseiller d’Etat est incompatible:
-
-a.
-
-avec toute autre fonction publique salariée;
-
-b.
-
-avec tout emploi rémunéré ou avec l’exercice d’une activité lucrative;
-
-c.91 avec le mandat de conseiller national ou de conseiller aux
-Etats.
-2 L’entreprise dont le conseiller d’Etat est propriétaire, ou dans la-
-
-quelle il exerce, soit directement, soit par personne interposée, une influence prépondérante, ne peut être en relations d’affaires, directes ou
-indirectes, avec l’Etat.
-3 Les conseillers d’Etat peuvent cependant appartenir, à titre de délé-
-
-gués des pouvoirs publics, aux conseils d’institutions de droit public,
-de sociétés ou de fondations auxquelles la Confédération, l’Etat ou les
-87
 88
+
 89
+
 90
 91
 
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
-(RG 147 471 477 478). Garanti par l’Ass. féd. le 29 sept. 1961 (FF 1961 II 661 333).
-Abrogé en votation populaire du 28 mai 1961 (RG 147 471 477 478). Garantie de l’Ass.
-féd. du 29 sept. 1961 (FF 1961 II 661 333).
-Accepté en votation populaire du 6 mars 1960 et entré en vigueur le 6 sept. 1960
-(RG 146 52 67). Garanti par l’Ass. féd. le 24 juin 1960 (FF 1960 II 231 I 1611).
-Accepté en votation populaire du 8 déc. 1974. Garanti par l’Ass. féd. le 18 juin 1975
-(FF 1975 II 211 art. 1 ch. 4, I 1645).
-Acceptée en votation populaire du 8 fév. 2009. Garantie par l’Ass. féd. le 8 juin 2010
-(FF 2010 3977 art. 1 ch. 6 1955).
+1 La carica di consigliere di Stato è incompatibile:
+
+a.
+
+con qualsiasi altra funzione pubblica stipendiata;
+
+b.
+
+con qualsiasi impiego retribuito o con l’esercizio di un’attività
+lucrativa;
+
+Accettato nella votazione popolare del 28 mag. 1961 ed entrato in vigore del 1° lug. 1961
+(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 II 661 333 ediz.
+franc.).
+Abrogato nella votazione popolare del 28 mag. 1961 ed entrato in vigore del 1° lug. 1961
+(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 II 661 333 ediz.
+franc.).
+Accettato nella votazione popolare del 6 mar. 1960 ed entrato in vigore del 6 set. 1960
+(RG 146 52 67). Garanzia dell’AF del 24 giu. 1960 (FF 1960 II 231 I 1611 ediz. franc.).
+Accettato nella votazione popolare del 2 mar. 1975. Garanzia dell’AF del 18 giu. 1975
+(FF 1975 II 211 art. 1 n. 4, I 1633.
 
 23
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
-communes sont intéressés, au sens de l’art. 762 du code des obligations92.
-4 et 5 ... 93
-6 Les conseillers d’Etat doivent, dans les six mois qui suivent la pro-
+c.92 con il mandato di consigliere nazionale o di consigliere agli
+Stati.
+2 L’impresa appartenente a un consigliere di Stato o in cui un consi-
 
-clamation de leur élection, renoncer à toute activité incompatible avec
-les prescriptions du présent article.
-7 Les fonctionnaires cantonaux ou municipaux élus conseillers d’Etat
+gliere di Stato esercita un’influenza preponderante, direttamente o per
+interposta persona, non può intrattenere relazioni commerciali, dirette
+o indirette, con lo Stato.
+3 I consiglieri di Stato possono tuttavia appartenere, in veste di delegati
 
-doivent être mis au bénéfice d’un congé pendant la durée de leur mandat.
+dei poteri pubblici, ai consigli di istituzioni di diritto pubblico, di società o di fondazioni in cui sono interessati la Confederazione, lo Stato
+o i Comuni, ai sensi dell’articolo 762 del Codice delle obbligazioni 93.
+4 e 5 … 94
+6 Nei sei mesi successivi alla proclamazione dell’elezione, i consiglieri
+
+di Stato devono rinunciare a qualsiasi attività incompatibile con le
+disposizioni del presente articolo.
+7 I funzionari cantonali o comunali eletti alla carica di consiglieri di
+Stato devono poter fruire di un congedo per tutta la durata del mandato.
+
 Art. 107
-Décorations
-et pensions
-étrangères
+Decorazioni
+e pensioni estere
 
-Aucun conseiller d’Etat ne peut porter de décoration, ni recevoir de
-pension, conférées par une puissance étrangère, lors même qu’il les
-aurait acceptées avant sa nomination.
-Art. 10894
+Nessun consigliere di Stato può portare decorazioni, né ricevere pensioni conferitegli da una potenza straniera, quand’anche le avesse accettate prima della nomina.
+Art. 10895
 Art. 109
 
-Acceptation et
-remplacement
+Accettazione e
+sostituzione
 
-1 Les conseillers d’Etat nommées par le Conseil général doivent faire
+1 I consiglieri di Stato nominati dal Consiglio generale devono comu-
 
-connaître s’ils acceptent les fonctions qui leur sont confiées, dans les
-huit jours qui suivent leur élection s’ils sont présents dans le canton, et
-dans le délai d’un mois s’ils sont absents.
-2 Dans le cas de non-acceptation, de décès ou de démission, il est
+nicare se accettano il mandato, entro otto giorni dall’elezione se sono
+presenti nel Cantone ed entro un mese se sono assenti.
+2 In caso di mancata accettazione del mandato, di morte o di dimissio-
 
-pourvu au remplacement des membres du Conseil d’Etat. Le nouveau
-conseiller élu l’est pour le temps pendant lequel le conseiller qu’il
-remplace devait encore exercer ses fonctions.
-3 S’il ne survient qu’une seule vacance dans les trois mois qui précè-
+ni, si procede alla sostituzione del seggio vacante. Il consigliere neoeletto rimane in carica per il rimanente periodo durante il quale il consigliere sostituito avrebbe dovuto esercitare le proprie funzioni.
+3 Se nei tre mesi prima della rinnovazione del Consiglio di Stato si
 
-dent le renouvellement du Conseil d’Etat, le siège n’est pas repourvu.
-Art. 11095
-Serment
-
-1 Dans les huit jours qui suivent la date de la validation de l’élection
-
-du Conseil d’Etat, ses membres prêtent serment devant le Grand Conseil réuni dans le temple de Saint-Pierre.
+verifica una sola vacanza, il seggio non è riassegnato.
 
 92
 93
@@ -1709,1240 +1722,1232 @@ du Conseil d’Etat, ses membres prêtent serment devant le Grand Conseil réuni
 
 24
 
+Accettato nella votazione popolare dell’8 feb. 2009. Garanzia dell’AF dell’8 giu. 2010
+(FF 2010 3839 art. 1 n. 6 1905).
 RS 220
-Abrogés en votation populaire du 8 fév. 2009. Garantie de l’Ass. féd. du 8 juin 2010
-(FF 2010 3977 art. 1 ch. 6 1955).
-Abrogé en votation populaire du 28 mai 1961 (RG 147 471 477 478). Garantie de l’Ass.
-féd. du 29 sept. 1961 (FF 1961 II 661 333).
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
-(RG 147 471 477 478). Garanti par l’Ass. féd. le 29 sept. 1961 (FF 1961 II 661 333).
+Abrogati nella votazione popolare dell’8 feb. 2009. Garanzia dell’AF dell’8 giu. 2010
+(FF 2010 3839 art. 1 n. 6 1905).
+Abrogato nella votazione popolare del 28 mag. 1961 (RG 147 471 477 478). Garanzia
+dell’AF del 29 set. 1961 (FF 1961 II 661 333 ediz. franc.).
 
 131.234
 
-Genève
+Ginevra
 
-2 La formule du serment est la suivante:
+Art. 11096
+Giuramento
 
-Je jure ou je promets solennellement:
-d’être fidèle à la République et canton de Genève, d’observer et de
-faire observer religieusement la constitution et les lois, sans jamais
-perdre de vue que mes fonctions ne sont qu’une délégation de la suprême autorité du peuple;
-de maintenir l’indépendance et l’honneur de la république, de même
-que la sûreté et la liberté de tous les citoyens;
-d’être assidu aux séances du Conseil et d’y donner mon avis impartialement et sans aucune acception de personnes;
-d’observer tous les devoirs que nous impose notre union à la Confédération suisse et d’en maintenir, de tout mon pouvoir, l’honneur, l’indépendance et la prospérité.
-Art. 11196
-Entrée en
-fonction
+1 Negli otto giorni dopo quello di convalida dell’elezione, i membri del
 
-1 Le Conseil d’Etat entre en fonction sitôt après avoir prêté serment.
-2 Les conseillers d’Etat élus en vertu de l’art. 109, al. 2, entrent en
+Consiglio di Stato prestano giuramento davanti al Gran Consiglio
+riunito nel tempio di Saint-Pierre.
+2 La formula del giuramento è la seguente:
 
-fonction sitôt après avoir prêté serment devant le Grand Conseil.
+Giuro o prometto solennemente
+di essere fedele alla Repubblica e Cantone di Ginevra, di osservare e
+far osservare scrupolosamente la Costituzione e le leggi, senza mai
+perdere di vista il fatto che le mie funzioni non sono altro che una
+delega della suprema autorità del Popolo;
+di mantenere l’indipendenza e l’onore della Repubblica, come pure
+la sicurezza e la libertà di tutti i cittadini;
+di partecipare assiduamente alle sedute del Consiglio e di esprimervi
+il mio parere imparzialmente e senza considerazione di persone;
+di adempiere tutti i doveri che ci impone la nostra unione alla Confederazione Svizzera e di preservarne, nei limiti del potere conferitomi, l’onore, l’indipendenza e la prosperità.
+Art. 11197
+Entrata in
+funzione
+
+1 Il Consiglio di Stato entra in funzione subito dopo aver prestato giu-
+
+ramento.
+
+2 I consiglieri di Stato eletti in virtù dell’articolo 109 capoverso 2 en-
+
+trano in funzione subito dopo aver prestato giuramento davanti al Gran
+Consiglio.
 Art. 112
-Proclamation
+Proclama
 
-En entrant en charge, le Conseil d’Etat adresse une proclamation aux
-citoyens.
+Nell’entrare in funzione, il Consiglio di Stato rivolge un proclama ai
+cittadini.
 
-Traitement
+Retribuzione
 
-1 Les fonctions des membres du Conseil d’Etat sont rétribuées.
+1 I membri del Consiglio di Stato sono retribuiti.
 
 Art. 113
-2 Le traitement des conseillers d’Etat est fixé par la loi.
-
-Chapitre II Organisation et attributions du Conseil d’Etat
-Art. 114
-Bureau
-
-1 Le Conseil d’Etat nomme chaque année parmi ses membres son pré-
-
-sident et son vice-président.
-2 Le président est rééligible qu’après un an d’intervalle.
-
-Art. 115
-Pouvoir
-provisionnel
+2 La retribuzione è fissata dalla legge.
 
 96
 
-Le président ou, en son absence, le vice-président, a le pouvoir provisionnel, à la charge d’en référer dans le plus bref délai au Conseil
-d’Etat.
+97
 
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
-(RG 147 471 477 478). Garanti par l’Ass. féd. le 29 sept. 1961 (FF 1961 II 661 333).
+Accettato nella votazione popolare del 28 mag. 1961 ed entrato in vigore del 1° lug. 1961
+(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 II 661 333 ediz.
+franc.).
+Accettato nella votazione popolare del 28 mag. 1961 ed entrato in vigore del 1° lug. 1961
+(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 II 661 333 ediz.
+franc.).
 
 25
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
+Capitolo II
+Organizzazione e attribuzioni del Consiglio di Stato
+Art. 114
+Ufficio presiden- 1 Il Consiglio di Stato nomina ogni anno tra i propri membri il presiziale
+
+dente e il vicepresidente.
+
+2 Il presidente è rieleggibile soltanto dopo un intervallo di un anno.
+
+Art. 115
+Potere contingibile urgente
+
+Il presidente o, in sua assenza, il vicepresidente, ha il potere di prendere direttamente provvedimenti in caso di urgenza o necessità, a condizione di riferirne appena possibile al Consiglio di Stato.
 Art. 116
-Promulgation
-et exécution
-des lois
 
-Le Conseil d’Etat promulgue les lois; il est chargé de leur exécution et
-prend à cet effet les règlements et arrêtés nécessaires.
+Promulgazione e
+esecuzione delle
+leggi
+
+Il Consiglio di Stato promulga le leggi; è incaricato della loro esecuzione e a tal fine emana i regolamenti e i decreti necessari.
+
+Bilancio di
+previsione e
+rendiconto
+
+1 Il Consiglio di Stato sottopone ogni anno al Gran Consiglio il bilan-
+
 Art. 117
+cio di previsione delle entrate e delle uscite.
+2 Ogni anno, sottopone altresì al Gran Consiglio un resoconto sull’am-
 
-Budget et
-compte rendu
-
-1 Le Conseil d’Etat présente, chaque année, au Grand Conseil le bud-
-
-get des recettes et des dépenses.
-2 Il lui rend compte, chaque année, de l’administration et des finances,
-
-conformément aux art. 80 et 82.
+ministrazione e sulle finanze, conformemente agli articoli 80 e 82.
 Art. 118
-Administration.
-Chancellerie
-d’Etat
+Amministrazione. Cancelleria
+dello Stato
 
-1 L’administration de l’Etat est divisée en départements, dirigés cha-
+1 L’amministrazione dello Stato è suddivisa in Dipartimenti, ciascuno
 
-cun par un conseiller d’Etat responsable.
-2 La chancellerie d’Etat est confiée à un chancelier pris en dehors du
+dei quali diretto da un consigliere di Stato.
+2 La cancelleria dello Stato è affidata a un cancelliere scelto al di fuori
 
-Conseil d’Etat et nommé par ce corps. Il a voix consultative dans les
-séances du Conseil d’Etat.
+del Consiglio di Stato e nominato da quest’ultimo. Il cancelliere ha voto consultivo nelle sedute del Consiglio di Stato.
 Art. 119
-Organisation
+Organizzazione
 
-Le Conseil d’Etat règle les attributions et l’organisation des bureaux de
-chaque département; il détermine le nombre et les occupations des
-employés; il fixe leurs émoluments sous réserve de l’approbation du
-Grand Conseil dans les budgets annuels.
+Il Consiglio di Stato regola le attribuzioni e l’organizzazione degli uffici di ciascun Dipartimento; determina il numero e le incombenze dei
+dipendenti; ne fissa gli emolumenti, fatta salva l’approvazione del
+Gran Consiglio nell’ambito dei bilanci di previsione annuali.
 Art. 120
 
-Fonctionnaires
-
-Le Conseil d’Etat nomme et révoque les fonctionnaires et les employés
-dont l’élection n’est pas réservée à d’autres corps par la constitution ou
-par la loi.
-Art. 121
-
-Cumul de traitements
-
-Nul, sauf dans les cas déterminés par la loi, ne peut recevoir deux
-traitements de l’Etat.
-
-Autorités
-inférieures et
-préséances
-
-1 Le Conseil d’Etat surveille et dirige les autorités inférieures.
-
-Art. 122
-2 Il règle les préséances dans les cas non déterminés par la loi.
-
-Art. 123
-Commissions
-temporaires
+Funzionari e
+impiegati
 
 26
 
-Le Conseil d’Etat ne peut s’adjoindre comme comités auxiliaires que
-des commissions nommées temporairement.
+Il Consiglio di Stato nomina e revoca i funzionari e gli impiegati la cui
+elezione non sia riservata ad altri organi dalla Costituzione o dalla legge.
 
 131.234
 
-Genève
+Ginevra
+
+Art. 121
+Doppia retribuzione
+
+Salvo nei casi previsti dalla legge, nessuno può ricevere due retribuzioni dallo Stato.
+
+Autorità
+inferiori e
+precedenze
+
+1 Il Consiglio di Stato vigila sulle autorità inferiori e le dirige.
+
+Art. 122
+2 Disciplina l’ordine di precedenza nei casi non prestabiliti dalla legge.
+
+Art. 123
+Commissioni
+temporanee
+
+Il Consiglio di Stato può farsi assistere, in veste di comitati ausiliari,
+soltanto da commissioni nominate temporaneamente.
+
+Vigilanza sui
+tribunali
+
+1 Impregiudicate le norme relative all’organizzazione interna e al fun-
 
 Art. 124
-Surveillance des
-tribunaux
-
-1 Sans préjudice des règles relatives à l’organisation intérieure et au
-
-fonctionnement des tribunaux et sous réserve des compétences disciplinaires du Conseil supérieur de la magistrature, le Conseil d’Etat
-veille à ce que les tribunaux remplissent leurs fonctions avec exactitude.
-2 et 3 …97
+zionamento dei tribunali e fatte salve le competenze disciplinari del
+Consiglio superiore della magistratura, il Consiglio di Stato vigila sui
+tribunali assicurandosi ch’essi adempiano correttamente le loro funzioni.
+2 e 3 …98
 
 Art. 125
-Règlements de
-police
+Regolamenti di
+polizia
 
-1 Le Conseil d’Etat édicte les règlements de police dans les limites
+1 Il Consiglio di Stato emana i regolamenti di polizia nei limiti stabiliti
 
-fixées par la loi.
-2 Il en ordonne et en surveille l’exécution.
+dalla legge.
+2 Ne ordina e controlla l’esecuzione.
 
-Art. 125 A98
-1 La police est exercée dans tout le canton par un seul corps de police
+Art. 125 A99
+1 La funzione di polizia è esercitata in tutto il Cantone da un unico cor-
 
-placé sous la haute surveillance du Conseil d’Etat.
-2 La loi règle ce qui a trait à cet exercice, notamment les attributions,
+po di polizia posto sotto l’alta vigilanza del Consiglio di Stato.
+2 La legge disciplina quanto concerne l’esercizio di tale funzione, se-
 
-l’organisation et les modes d’intervention de la police.
-3 La loi peut aussi déléguer au personnel qualifié des communes des
+gnatamente le attribuzioni, l’organizzazione e le modalità d’intervento
+della polizia.
+3 La legge può altresì delegare a personale comunale qualificato poteri
 
-pouvoirs de police limités.
-Art. 126
-Force armée
+di polizia limitati.
 
-1 Le Conseil d’Etat dispose de la force armée pour le maintien de l’or-
-
-dre public et de la sûreté de l’Etat. Il ne peut employer à cet effet que
-des corps organisés par la loi.
-2 Il organise les troupes cantonales et nomme leurs officiers.
-
-Art. 127
-Service actif
-extraordinaire
-
-Lorsque le Conseil d’Etat appelle à un service actif extraordinaire de
-plus de quatre jours un corps de troupes supérieur à 300 hommes, il est
-tenu d’en rendre compte au Grand Conseil dans le terme de huit jours,
-à dater de celui où les troupes ont été appelées.
-
-Relations
-extérieures
-
-1 Le Conseil d’Etat est chargé des relations extérieures dans les limites
-
-Art. 128
-
-97
 98
 99
 
-de la Constitution fédérale99.
-
-Abrogés en votation populaire du 7 juin 1998. Garantie de l’Ass. féd. du 21 déc. 1999
-(FF 2000 127 art. 1 ch. 5, 1999 4957).
-Accepté en votation populaire du 13 juin 1999. Garanti par l’Ass. féd. le 14 juin 2000
-(FF 2000 3419 art. 1 ch. 8 1048).
-RS 101
+Abrogati nella votazione popolare del 7 giu. 1998. Garanzia dell’AF del 21 dic. 1999
+(FF 2000 121 art. 1 n. 5, 1999 4649).
+Accettato nella votazione popolare del 13 giu. 1999. Garanzia dell’AF del 14 giu. 2000
+(FF 2000 3232 art. 1 n. 8 990).
 
 27
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
-2 Dans tous les cas où le Grand Conseil est appelé à statuer sur les re-
+Art. 126
+Forza armata
 
-lations extérieures et les affaires fédérales, le préavis du Conseil d’Etat
-est nécessaire.
+1 Il Consiglio di Stato dispone della forza armata per mantenere l’or-
+
+dine pubblico e la sicurezza dello Stato. A tal fine, può avvalersi soltanto di corpi organizzati dalla legge.
+2 Esso organizza le truppe cantonali e ne nomina gli ufficiali.
+
+Art. 127
+Servizio attivo
+straordinario
+
+Qualora chiami in servizio attivo straordinario un corpo di truppe superiore a 300 uomini e per una durata di oltre quattro giorni, il Consiglio di Stato è tenuto a renderne conto al Gran Consiglio entro otto
+giorni da quello dell’ordine di chiamata.
+Art. 128
+
+Relazioni esterne 1 Il Consiglio di Stato è incaricato delle relazioni esterne nei limiti della Costituzione federale100.
+2 In tutti i casi in cui il Gran Consiglio è chiamato a deliberare sulle re-
+
+lazioni esterne e su affari federali, è necessario il preavviso del Consiglio di Stato.
 Art. 129
-Responsabilité
+Responsabilità
 
-1 Le Conseil d’Etat est responsable de ses actes.
-2 La loi règle ce qui concerne cette responsabilité.
+1 Il Consiglio di Stato è responsabile delle proprie azioni.
+2 La legge disciplina quanto attiene a tale responsabilità.
 
-Titre IX
-Chapitre I
+Titolo IX
+Capitolo I
 
-Pouvoir judiciaire
-Dispositions générales
+Potere giudiziario
+Disposizioni generali
 
 Art. 130
-Séparation
+Separazione
 
-Le pouvoir judiciaire est séparé du pouvoir législatif et du pouvoir
-exécutif.
+Il potere giudiziario è separato dal potere legislativo e dal potere esecutivo.
 Art. 131
 
-Tribunaux
-permanents
+Tribunali
+permanenti
 
-1 La loi établit des tribunaux permanents pour juger toutes les causes
+1 La legge istituisce tribunali permanenti per giudicare tutte le cause
 
-civiles, pénales et administratives.100
-2 Elle en régit le nombre, l’organisation et la compétence, dans la
+civili, penali e amministrative.101
+2 Essa ne disciplina il numero, l’organizzazione e la competenza, per
 
-mesure où le droit fédéral n’impose pas de règles à ces égards.101
-3 Un tribunal des conflits est institué pour trancher les questions de
-
-compétence entre une juridiction administrative, d’une part, et une juridiction civile ou pénale, d’autre part.102
-4 Il ne peut être établi en aucun cas des tribunaux temporaires excep-
-
-tionnels.103
-Art. 132104
-Pouvoir
-judiciaire
-
-1 Les
-
-magistrats du pouvoir judiciaire, à l’exception des juges
-prud’hommes, sont élus par le Conseil général, en un seul collège, selon le système majoritaire.
-
-2 L’élection générale a lieu tous les six ans.
-3 Les magistrats sortant de charge sont immédiatement rééligibles.
+quanto il diritto federale non imponga regole in merito.102
 100
 101
-102
-103
-104
+
+RS 101
+Accettato nella votazione popolare del 17 mag. 2009. Garanzia dell’AF dell’8 dic. 2010
+(FF 2011 253 art. 1 n. 4, 2010 4295).
+102 Accettato nella votazione popolare del 17 mag. 2009. Garanzia dell’AF dell’8 dic. 2010
+(FF 2011 253 art. 1 n. 4, 2010 4295).
 
 28
 
-Accepté en votation populaire du 17 mai 2009. Garanti par l’Ass. féd. le 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
-Accepté en votation populaire du 17 mai 2009. Garanti par l’Ass. féd. le 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
-Accepté en votation populaire du 3 mai 1970 et entré en vigueur le 21 mai 1970
-(RG 156 116 129). Garanti par l’Ass. féd. le 17 déc. 1970 (FF 1970 II 1678 1369).
-Anciennement al. 2
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
-(RG 147 471 477 478). Garanti par l’Ass. féd. le 29 sept. 1961 (FF 1961 II 661 333).
-
 131.234
 
-Genève
+Ginevra
 
-4 La loi règle tout ce qui concerne l’exécution du présent article, ainsi
+3 ... 103
+4 In nessun caso possono essere istituiti tribunali temporanei eccezionali.104
 
-que, même en dérogation au principe constitutionnel, le mode de pourvoir aux fonctions qui deviennent vacantes dans l’intervalle des élections générales.
-Art. 133105
-Incompatibilités
+Art. 132105
+Potere giudiziario
 
-1 Les fonctions de juge, de procureur général ou d’autre magistrat du ministère
+1 I magistrati del potere giudiziario, ad eccezione dei giudici probiviri,
 
-public, exercées à charge pleine, sont incompatibles avec toute autre activité
-lucrative.
-2 La loi peut prévoir des exceptions.
+sono eletti dal Consiglio generale, in un unico collegio, secondo il sistema maggioritario.
+2 L’elezione generale si svolge ogni sei anni.
+3 I magistrati uscenti sono immediatamente rieleggibili.
+4 La legge disciplina tutto quanto concerne l’esecuzione del presente
 
-Art. 134106
+articolo, nonché, foss’anche in deroga al principio costituzionale, il
+modo per sopperire alle funzioni che diventano vacanti nell’intervallo
+tra le elezioni generali.
+Art. 133106
+Incompatibilità
+
+1 Le funzioni di giudice, di procuratore generale o di altro magistrato
+
+del Pubblico ministero esercitate a tempo pieno sono incompatibili con
+qualsiasi altra attività lucrativa.
+2 La legge può prevedere eccezioni.
+
+Art. 134107
 Art. 135
-Conseil supérieur de la magistrature
+Consiglio
+superiore della
+magistratura
 
-1 Sans préjudice des règles du droit commun, de l’art. 124 de la consti-
+1 Impregiudicate le norme del diritto comune, la disposizione dell’ar-
 
-tution et des règles relatives à l’organisation intérieure et au fonctionnement des tribunaux, les magistrats de l’ordre judiciaire sont soumis
-pendant la durée de leur charge à la surveillance d’un Conseil supérieur de la magistrature dont la composition et les compétences disciplinaires sont déterminées par la loi.
-2 Le Conseil supérieur de la magistrature veille au bon fonctionnement
-des tribunaux, et notamment à ce que les magistrats de l’ordre judiciaire exercent leur charge avec dignité.
+ticolo 124 della presente Costituzione e le norme relative all’organizzazione interna e al funzionamento dei tribunali, i magistrati dell’ordine giudiziario sono sottoposti per la durata delle loro funzioni alla
+vigilanza di un Consiglio superiore della magistratura, la cui composizione e le cui competenze disciplinari sono stabilite dalla legge.
+2 Il Consiglio superiore della magistratura vigila sul corretto funzio-
 
-Art. 136 et 137107
-Art. 138108
-
-Chapitre II109
-Juridiction des prud’hommes (juridiction du travail)
-Art. 139
-Compétence
-
+namento dei tribunali, controllando segnatamente che i magistrati
+dell’ordine giudiziario esercitino le loro funzioni con dignità.
+103
+104
 105
+
 106
 107
-108
-109
 
-La juridiction des prud’hommes (juridiction du travail) est compétente
-dans la mesure et dans les conditions prévues par la loi pour juger:
-
-Accepté en votation populaire du 17 mai 2009. Garanti par l’Ass. féd. le 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
-Abrogé en votation populaire du 17 mai 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
-Abrogés en votation populaire du 17 mai 2009. Garantie de l’Ass. féd. du 8 déc. 2010
-(FF 2011 255 art. 1 ch. 4, 2010 4463).
-Abrogé en votation populaire du 6 mars 1960 (RG 146 52 67). Garantie de l’Ass. féd. du
-24 juin 1960 (FF 1960 II 231 I 1611).
-Anciennement chap. III. Accepté en votation populaire du 26 sept. 1999. Garanti par
-l’Ass. féd. le 27 sept. 2000 (FF 2000 4772 art. 1 ch. 4 3310).
+Abrogato nella votazione popolare del 26 set. 2010. Garanzia dell’AF del 29 set. 2011
+(FF 2011 6777 art. 1 n. 9 4015).
+Originario cpv. 2
+Accettato nella votazione popolare del 28 mag. 1961 ed entrato in vigore del 1° lug. 1961
+(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 II 661 333 ediz.
+franc.).
+Accettato nella votazione popolare del 17 mag. 2009. Garanzia dell’AF dell’8 dic. 2010
+(FF 2011 253 art. 1 n. 4, 2010 4295).
+Abrogato nella votazione popolare del 17 mag. 2009. Garanzia dell’AF dell’8 dic. 2010
+(FF 2011 253 art. 1 n. 4, 2010 4295).
 
 29
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
+Art. 136 e 137108
+Art. 138109
+
+Capitolo II110
+Giurisdizione dei probiviri (giurisdizione del lavoro)
+Art. 139
+Competenza
+
+La giurisdizione dei probiviri (giurisdizione del lavoro) è competente a
+giudicare, nella misura e alle condizioni previste dalla legge:
 a.
 
-les contestations entre employeurs et salariés;
+le controversie tra datori di lavoro e lavoratori;
 
 b.
 
-toutes contestations qu’une loi ou un règlement attribue à cette
-juridiction.
+qualsiasi controversia attribuitale da una legge o da un regolamento.
 
 Art. 140
-Election
+Elezione
 
-1 La loi fixe le nombre de groupes professionnels représentés dans la
+1 La legge stabilisce il numero di gruppi professionali rappresentati
 
-juridiction des prud’hommes ainsi que le nombre de juges
-prud’hommes émanant de chaque groupe professionnel.
-2 Les juges prud’hommes sont élus pour une durée de six ans par le
+nella giurisdizione dei probiviri, nonché il numero di giudici probiviri
+provenienti da ciascun gruppo professionale.
+2 I giudici probiviri sono eletti per una durata di sei anni dal Gran Con-
 
-Grand Conseil, en nombre égal de prud’hommes employeurs et de
-prud’hommes salariés pour chaque groupe professionnel. Ils sont immédiatement rééligibles.
-3 Pour être élu, un juge prud’homme doit recueillir les deux tiers des
+siglio, in numero uguale per i datori di lavoro e per i lavoratori di ciascun gruppo professionale. Sono immediatamente rieleggibili.
+3 Per essere eletto, un giudice proboviro deve ottenere i due terzi dei
 
-voix exprimées. A défaut, les postes non repourvus font l’objet d’une
-élection par les employeurs et les salariés de chaque groupe professionnel, qui élisent séparément leurs prud’hommes, l’élection se faisant au scrutin de liste à la majorité relative.
-4 Les élections sont tacites s’il n’y a pas plus de candidats que de pos-
+voti emessi. I posti non assegnati sono oggetto di un’elezione da parte
+dei datori di lavoro e dei lavoratori di ciascun gruppo professionale, i
+quali eleggono separatamente i rispettivi probiviri con elezione a scrutinio di lista e a maggioranza relativa.
+4 Le elezioni sono tacite se il numero dei candidati non supera quello
 
-tes à repourvoir.
-5 Sont électeurs et éligibles les employeurs et les salariés de nationalité
+dei posti da assegnare.
+5 Sono elettori ed eleggibili i datori di lavoro e i lavoratori di cittadi-
 
-suisse, âgés de 18 ans révolus, ayant exercé pendant 1 an au moins leur
-activité professionnelle dans le canton. Sont également éligibles les
-employeurs et les salariés étrangers ayant exercé pendant 10 ans au
-moins leur activité professionnelle en Suisse, dont la dernière année au
-moins dans le canton.
-6 La loi règle les modalités d’élection ainsi que les conditions à remplir
+nanza svizzera e di 18 anni compiuti che abbiano esercitato la loro attività professionale nel Cantone per almeno un anno. Sono parimenti
+eleggibili i datori di lavoro e i lavoratori stranieri che abbiano esercitato la loro attività professionale in Svizzera per almeno dieci anni, di
+cui almeno l’ultimo nel Cantone.
 
-pour être élu comme juge employeur ou salarié. Elle fixe également
-l’organisation de la juridiction des prud’hommes (juridiction du travail).
-Art. 141110
+108
 
-Cour des comptes
-
-1 Un contrôle indépendant et autonome de l’administration cantonale,
-
-des institutions cantonales de droit public et des organismes subventionnés est confié à une Cour des comptes. Les contrôles qu’elle opère
-relèvent du libre choix de la Cour et font l’objet de rapports rendus
-publics, pouvant comporter des recommandations, qui sont communiqués au Conseil d’Etat, au Grand Conseil ainsi qu’à l’entité contrôlée.
-2 La Cour des comptes est élue par le Conseil général en un seul collè-
-
-ge, selon le système majoritaire.
-
-110
+Abrogati nella votazione popolare del 17 mag. 2009. Garanzia dell’AF dell’8 dic. 2010
+(FF 2011 253 art. 1 n. 4, 2010 4295).
+109 Abrogato nella votazione popolare del 6 mar. 1960 (RG 146 52 67). Garanzia dell’AF del
+24 giu. 1960 (FF 1960 II 231 I 1611 ediz. franc.).
+110 Originario Cap. III. Accettato nella votazione popolare del 17 mag. 2009. Garanzia
+dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 4, 2010 4295).
 
 30
 
-Accepté en votation populaire du 25 nov. 2005. Garanti par l’Ass. féd. le 15 mars 2007, à
-l’exception de la clause de laïcité de l’al. 3 (FF 2007 2407, 2006 8337).
-
 131.234
 
-Genève
+Ginevra
 
-3 Sont éligibles à la Cour des comptes les électeurs laïques, jouissant
+6 La legge disciplina le modalità di elezione, nonché i requisiti per es-
 
-de leurs droits civiques et âgés de 27 ans accomplis. Les autres conditions d’éligibilité sont fixées dans la loi.
-4 La Cour des comptes est renouvelée intégralement tous les 6 ans. Les
+sere eletto giudice datore di lavoro o lavoratore. La legge stabilisce altresì l’organizzazione della giurisdizione dei probiviri (giurisdizione
+del lavoro).
+Art. 141111
 
-magistrats sortant de charge sont immédiatement rééligibles. Ils entrent en fonctions sitôt après avoir prêté serment devant le Grand
-Conseil.
-5 La Cour des comptes établit chaque année son budget de fonction-
+Corte dei conti
 
-nement, inscrit au budget de l’Etat dans une rubrique spécifique à cet
-effet, ainsi que ses comptes et un rapport de gestion qui sont soumis à
-l’approbation du Grand Conseil.
-6 Le Grand Conseil exerce la haute surveillance de la Cour des comp-
+1 A una Corte dei conti è affidato un controllo indipendente e autono-
 
-tes.
-7 La loi fixe les compétences et le nombre des membres de la Cour des
+mo dell’amministrazione cantonale, delle istituzioni cantonali di diritto
+pubblico e degli enti sovvenzionati, nonché della segreteria generale
+della Costituente. I controlli operati dalla Corte avvengono a sua libera
+scelta e sono oggetto di relazioni rese pubbliche che possono comportare raccomandazioni a destinazione del Consiglio di Stato, del Gran
+Consiglio e dell’ente controllato.112
+2 La Corte dei conti è eletta dal Consiglio generale in un unico colle-
 
-comptes, qui est composée d’au moins trois magistrats à plein temps et
-d’au moins un suppléant. Elle règle l’exécution du présent article.
-Art. 142 à 143111
+gio, secondo il sistema maggioritario.
+3 Sono eleggibili alla Corte dei conti gli elettori laici che godano dei
 
-Titre X
-Chapitre I
+diritti civici e abbiano compiuto il 27° anno di età. Le altre condizioni
+di eleggibilità sono stabilite dalla legge.
+4 La Corte dei conti è rinnovata integralmente ogni sei anni. I magi-
 
-Organisation des communes
-Communes et autorités communales
+strati uscenti sono immediatamente rieleggibili. Entrano in funzione
+appena abbiano prestato giuramento dinanzi al Gran Consiglio.
+5 La Corte dei conti allestisce ogni anno il proprio preventivo, iscritto
 
-Art. 144112
-Limites
-territoriales
+nel bilancio di previsione dello Stato in un’apposita rubrica, nonché i
+conti e un rapporto di gestione, che vengono sottoposti per approvazione al Gran Consiglio.
+6 Il Gran Consiglio esercita l’alta vigilanza sulla Corte dei conti.
+7 La legge stabilisce le competenze e il numero dei membri della Corte
 
-Les limites d’une commune ne peuvent être modifiées que par une loi,
-précédée d’une délibération acceptant cette modification adoptée par le
-Conseil municipal de la ou des communes concernées.
-Art. 145
-
-Electeurs
-
-Nul ne peut être électeur dans plus d’une commune ou plus d’un arrondissement.
-Art. 146
-
-Administration
-
-1 Dans les communes de plus de 3000 habitants autres que la ville de
-
-Genève, l’administration municipale est confiée à un conseil administratif de trois membres élus par l’ensemble des électeurs de la commune.
+dei conti, che è composta di almeno tre magistrati a tempo pieno e di
+almeno un supplente. Essa disciplina l’esecuzione del presente articolo.
+Art. 142 a 143113
 
 111
 
-Abrogés en votation populaire du 26 sept. 1999. Garantie de l’Ass. féd. du 27 sept. 2000
-(FF 2000 4772 art. 1 ch. 4 3310).
-112 Accepté en votation populaire du 26 nov. 2000. Garanti par l’Ass. féd. le 11 déc. 2001
-(FF 2001 6190 art. 1 ch. 8 4659).
+Accettato nella votazione popolare del 25 nov. 2005. Garanzia dell’AF del 15 mar. 2007
+ad eccezione della clausola di laicità del cpv. 3 (FF 2007 2345, 2006 8069).
+112 Accettato nella votazione popolare del 26 set. 2010. Garanzia dell’AF del 29 set. 2011
+(FF 2011 6777 art. 1 n. 9 4015).
+113 Abrogato nella votazione popolare del 26 set. 1999. Garanzia dell’AF del 27 set. 2000
+(FF 2000 4495 art. 1 n. 4 3123).
 
 31
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
-2 Dans les autres communes, l’administration municipale est confiée à
+Titolo X
+Capitolo I
 
-un maire et à deux adjoints.
-3 Les attributions de l’administration municipale sont déterminées par
+Organizzazione dei Comuni
+Comuni e autorità comunali
 
-la loi.
+Art. 144114
+Limiti
+territoriali
+
+I confini di un Comune possono essere modificati soltanto mediante
+una legge, preceduta da una deliberazione di accettazione da parte del
+Consiglio comunale del Comune o dei Comuni implicati.
+Art. 145
+
+Elettori
+
+Nessuno può essere elettore in più di un Comune o in più di un circondario.
+Art. 146
+
+Amministrazione 1 Nei Comuni con più di 3000 abitanti, eccettuata la città di Ginevra,
+
+l’amministrazione comunale è affidata a un Municipio composto di tre
+membri eletti dall’insieme degli elettori del Comune.
+2 Negli altri Comuni, l’amministrazione comunale è affidata a un sindaco e a due assessori.
+3 Le attribuzioni dell’amministrazione comunale sono stabilite dalla
+
+legge.
 Art. 147
-Conseils
-municipaux
+Consigli
+comunali
 
-1 Les conseils municipaux sont renouvelés intégralement tous les qua-
-
-tre ans.
-2 Les conseillers municipaux sortants sont immédiatement rééligibles.
+1 I Consigli comunali sono rinnovati integralmente ogni quattro anni.
+2 I consiglieri comunali uscenti sono immediatamente rieleggibili.
 
 Art. 148
-Election
+Elezione
 
-Les membres des conseils municipaux sont élus, dans chaque commune, au scrutin de liste par un collège composé de tous les électeurs
-communaux:
+In ciascun Comune, i membri dei Consigli comunali sono eletti a scrutinio di lista da un collegio composto di tutti gli elettori comunali:
 a.
 
-pour les communes dépassant 800 habitants, d’après le principe de la représentation proportionnelle, tempéré par un quorum de 7 pour-cent;
+per i Comuni con oltre 800 abitanti, secondo il sistema proporzionale, moderato da un quorum del 7 per cento;
 
 b.
 
-pour les communes de 800 habitants et au-dessous, suivant le
-système majoritaire.
+per i Comuni con 800 abitanti o meno, secondo il sistema maggioritario.
 
 Art. 149
-Composition
+Composizione
 
-1 La loi détermine le nombre des membres des conseils municipaux.
-2 Les conseillers municipaux doivent être choisis parmi les électeurs
+1 La legge determina il numero dei membri dei Consigli comunali.
+2 I consiglieri comunali devono essere scelti tra gli elettori del Comu-
 
-de la commune.
-3 Ils sont considérés comme démissionnaires lorsqu’ils cessent d’être
-
-électeurs dans la commune où ils ont été élus.
-Art. 150
-Publicité
-des séances
-
-Les séances des conseils municipaux sont publiques; toutefois, ces
-conseils délibèrent à huis clos lorsqu’ils le jugent convenable.
-Art. 151
-
-Droits des
-magistrats
-municipaux
+ne.
+114
 
 32
 
-Les conseillers administratifs, les maires et les adjoints qui ne font pas
-partie du conseil municipal ont voix consultative dans ce conseil et
-possèdent le droit d’initiative, mais ne peuvent y voter.
+Accettato nella votazione popolare del 26 nov. 2000. Garanzia dell’AF dell’11 dic. 2001
+(FF 2001 5802 art. 1 n. 8 4365).
 
 131.234
 
-Genève
+Ginevra
 
-Art. 152113
-Conseillers administratifs,
-maires et
-adjoints
+3 Essi sono considerati dimissionari quando cessano di essere elettori
 
-Les conseillers administratifs, les maires et les adjoints sont élus pour
-quatre ans, selon le système majoritaire, par l’ensemble des électeurs
-de la commune.
+nel Comune in cui sono stati eletti.
+Art. 150
+Pubblicità delle
+sedute
+
+Le sedute dei Consigli comunali sono pubbliche; tuttavia, i Consigli
+comunali deliberano a porte chiuse ove lo ritengano opportuno.
+Art. 151
+
+Diritti dei
+municipali, dei
+sindaci e degli
+assessori
+
+I municipali, i sindaci e gli assessori che non fanno parte del Consiglio
+comunale hanno, in tale Consiglio, voto consultivo e diritto d’iniziativa, ma non voto deliberativo.
+Art. 152115
+
+Municipali,
+sindaci e
+assessori
+
+I municipali, i sindaci e gli assessori sono eletti per quattro anni, secondo il sistema maggioritario, dall’insieme degli elettori del Comune.
 Art. 153
 
-Dispositions
-législatives
-d’exécution
+Disposizioni
+legislative di
+esecuzione
 
-La loi détermine, sous réserve des dispositions ci-dessus:
+Fatte salve le disposizioni di cui sopra, la legge stabilisce:
 a.
 
-les conditions d’élection, d’éligibilité et de serment des conseillers administratifs, des maires, des adjoints et des conseillers municipaux;
+le condizioni di elezione, di eleggibilità e di giuramento dei
+municipali, dei sindaci, degli assessori e dei consiglieri comunali;
 
 b.
 
-dans quel cas et par quelle autorité les conseillers administratifs, les maires et les adjoints peuvent être révoqués;
+in qual caso e da quale autorità i municipali, i sindaci e gli assessori possono essere revocati;
 
 c.
 
-dans quel cas et par quelle autorité les conseils municipaux
-peuvent être suspendus ou dissous.
+in quale caso e da quale autorità i Consigli comunali possono
+essere sospesi o sciolti.
 
-Chapitre II
-Dispositions spéciales concernant la ville de Genève
+Capitolo II
+Disposizioni speciali concernenti la città di Ginevra
 Art. 154
-Conseil
-municipal
+Consiglio
+comunale
 
-La ville de Genève a un conseil municipal de 80 membres.
-Art. 155114
+La città di Ginevra ha un Consiglio comunale di 80 membri.
+Art. 155116
 
-Conseil administratif
+Municipio
 
-1 L’administration de la ville de Genève est confiée à un conseil ad-
+1 L’amministrazione della città di Ginevra è affidata a un Municipio di
+5 membri, nominato dal corpo elettorale della città di Ginevra riunito
 
-ministratif de 5 membres, nommé par le corps électoral de la ville de
-Genève réuni en un seul collège. Ce conseil administratif répartit ses
-fonctions entre ses membres.
-2 Les dispositions du chapitre I concernant l’éligibilité, l’élection, la
+115
 
-durée des fonctions et la révocation des magistrats municipaux des autres communes sont applicables aux membres du conseil administratif
-de la ville.
-3 Les conseillers administratifs ont voix consultative dans le Conseil
-
-municipal et possèdent le droit d’initiative mais ne peuvent y voter.
-4 La charge de conseiller administratif est incompatible:
-
-a.
-
-avec toute autre fonction publique salariée;
-
-b.
-
-avec tout emploi rémunéré ou avec l’exercice d’une activité lucrative.
-
-113
-
-Accepté en votation populaire du 28 mai 1961 et entré en vigueur le 1er juillet 1961
-(RG 147 471 477 478). Garanti par l’Ass. féd. le 29 sept. 1961 (FF 1961 II 661 333).
-114 Accepté en votation populaire du 8 déc. 1974. Garanti par l’Ass. féd. le 18 juin 1975
-(FF 1975 II 211 art. 1 ch. 4, I 1645).
+Accettato nella votazione popolare del 28 mag. 1961 ed entrato in vigore del 1° lug. 1961
+(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 II 661 333 ediz.
+franc.).
+116 Accettato nella votazione popolare dell’ 8 dic. 1974. Garanzia dell’AF del 18 giu. 1975
+(FF 1975 II 211 art. 1 n. 4, I 1645 ediz. franc.).
 
 33
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
-5 L’entreprise dont le conseiller administratif est propriétaire, ou dans
+in un unico collegio. Il Municipio ripartisce le sue funzioni tra i suoi
+membri.
+2 Le disposizioni di cui al capitolo I concernenti l’eleggibilità, l’ele-
 
-laquelle il exerce une influence sensible, ne peut être en relations
-d’affaires, directes ou indirectes, avec la Ville de Genève et les institutions qui en dépendent.
-6 Les conseillers administratifs peuvent cependant appartenir, à titre de
+zione, la durata delle funzioni e la revoca dei municipali, dei sindaci e
+degli assessori degli altri Comuni sono applicabili ai membri del Municipio della città.
+3 Nel Consiglio comunale i municipali hanno voto consultivo e diritto
 
-délégués de pouvoirs publics, aux conseils d’institutions de droit public, de sociétés ou de fondations auxquelles la Confédération, l’Etat
-ou les communes sont intéressés, au sens de l’art. 762 du code des
-obligations115.
-7 Ils peuvent être également députés au Grand Conseil ou conseillers
+d’iniziativa, ma non voto deliberativo.
+4 La carica di municipale è incompatibile:
 
-nationaux ou aux Etats. Toutefois, seuls deux d’entre eux au plus peuvent être députés au Grand Conseil et un seul conseiller national, et un
-seul conseiller aux Etats, le cumul de trois charges étant interdit.
-8 Si le nombre fixé à l’al. 7 est dépassé et à défaut de renonciation
+a.
 
-volontaire à l’un ou l’autre des mandats, la priorité appartient, lors
-d’une élection au Conseil administratif, aux plus anciens conseillers
-administratifs, et lors d’une élection au Grand Conseil ou à l’Assemblée fédérale, aux députés au Grand Conseil ou aux conseillers nationaux ou aux Etats sortants, puis aux plus anciens conseillers administratifs. A ancienneté égale, le plus âgé a la préséance.
-9 Les conseillers administratifs doivent, dans les six mois qui suivent
+con qualsiasi altra funzione pubblica stipendiata;
 
-la proclamation de leur élection, renoncer à toute activité incompatible
-avec les prescriptions du présent article.
+b.
+
+con qualsiasi impiego retribuito o con l’esercizio di un’attività
+lucrativa.
+
+5 L’impresa
+
+appartenente a un municipale o in cui un municipale
+esercita un’influenza considerevole non può intrattenere relazioni commerciali, dirette o indirette, con la città di Ginevra e con le istituzioni
+che ne dipendono.
+
+6 Tuttavia, i municipali possono appartenere, in veste di delegati dei
+
+poteri pubblici, ai consigli di istituzioni di diritto pubblico, di società o
+di fondazioni in cui sono interessati la Confederazione, lo Stato o i
+Comuni, ai sensi dell’articolo 762 del Codice delle obbligazioni117.
+7 Essi possono essere altresì deputati al Gran Consiglio o ricoprire la
+
+carica di consiglieri nazionali o agli Stati. Tuttavia, solo due di essi al
+massimo possono essere deputati al Gran Consiglio e uno solo consigliere nazionale e uno solo consigliere agli Stati, il cumulo delle tre
+cariche rimanendo vietato.
+8 Se è superato
+
+il numero stabilito nel capoverso 7 e se non vi è rinuncia volontaria all’uno o all’altro dei mandati, la precedenza spetta, in
+caso di elezione al Municipio, ai municipali più anziani e, in caso di
+elezione al Gran Consiglio o all’Assemblea federale, ai deputati al
+Gran Consiglio o ai consiglieri nazionali o agli Stati uscenti, e successivamente ai municipali più anziani. A parità di anzianità di servizio,
+la precedenza spetta al più anziano per età.
+
+9 Nei sei mesi successivi alla proclamazione della loro elezione, i mu-
+
+nicipali devono rinunciare a qualsiasi attività incompatibile con le disposizioni del presente articolo.
 Art. 156
-Compétences
+Competenze
 
-1 Les compétences du conseil municipal et du conseil administratif de
+1 Le competenze del Consiglio comunale e del Municipio della città
 
-la ville sont déterminées par la loi.
-2 …116
+sono stabilite dalla legge.
 
-Art. 157
-Dépenses
-
-1 Les dépenses résultant des travaux exécutés dans le territoire de la
-
-ville sont supportées par cette dernière.
-2 Elles sont soumises à l’approbation du conseil municipal de la ville,
-
-si la loi cantonale sur les routes n’en dispose autrement.
-
-115
-116
+117
 
 34
 
 RS 220
-Abrogé en votation populaire du 13 juin 1999. Garantie de l’Ass. féd. du 14 juin 2000
-(FF 2000 3419 art. 1 ch. 8 1048).
 
 131.234
 
-Genève
+Ginevra
 
-Titre X A117 Services industriels de Genève
-Art. 158118
-Principes – But – 1 L’approvisionnement et la distribution d’eau sont un monopole public
-Siège – Surveilexercé par les Services industriels de Genève.
-lance nouvelle
-2 L’approvisionnement et la distribution d’électricité sont un monopole
+2 …118
 
-public exercé par les Services industriels de Genève.
-3 Les
+Art. 157
+Spese
 
-Services industriels de Genève (ci-après: les Services industriels), établissement de droit public doté de la personnalité juridique,
-autonome dans les limites des présentes dispositions constitutionnelles
-et de la loi qui en détermine le statut, ont pour but de fournir dans le
-canton de Genève l’eau, le gaz, l’électricité, de l’énergie thermique,
-dans le respect de l’art. 160 E fixant la politique énergétique du canton, ainsi que de traiter les déchets. Les Services industriels ont également pour tâches d’évacuer et de traiter les eaux polluées dans le cadre
-fixé par la loi: cette activité ne peut pas être sous-traitée à des tiers. Ils
-peuvent en outre développer des activités dans des domaines liés au
-but décrit ci-dessus, exercer leurs activités à l’extérieur du canton et
-fournir des prestations et des services en matière de télécommunications.
+1 Le spese derivanti dai lavori eseguiti nel territorio urbano sono a ca-
 
-4 Leur siège est à Genève.
-5 Ils sont placés sous la surveillance du Conseil d’Etat.
+rico della città.
+2 Esse sono sottoposte all’approvazione del Consiglio comunale della
 
-Art. 158 A119
-Capital de
-dotation
+città, salvo diversa disposizione della legge cantonale sulle strade.
 
-1 Un capital de dotation est affecté aux Services industriels. La loi en
+Titolo X A119
 
-détermine le montant.
-2 Le capital de dotation porte intérêt annuellement au taux fixé par la
+Servizi industriali di Ginevra
 
-loi.
-3 L’Etat de Genève participe à la constitution du capital de dotation
+Art. 158120
+Principi. Scopo.
+Sede. Nuova
+vigilanza
 
-pour 55 pour-cent, la Ville de Genève pour 30 pour-cent et les autres
-communes genevoises pour 15 pour-cent répartis entre elles en proportion pour chacune d’elles du chiffre de sa population comparé à
-celui de la population totale de ces communes.
-4 Les montants des participations de ces autres communes sont arrêtés
+1 L’approvvigionamento e la distribuzione di acqua sono un monopolio
+pubblico esercitato dai Servizi industriali di Ginevra.
+2 L’approvvigionamento e la distribuzione di elettricità sono un monopolio pubblico esercitato dai Servizi industriali di Ginevra.
+3 I Servizi industriali di Ginevra (detti qui di seguito “Servizi industriali”), ente di diritto pubblico con personalità giuridica, autonomo
+nei limiti delle presenti disposizioni costituzionali e della legge che ne
+determina lo statuto, hanno lo scopo di fornire nel Cantone di Ginevra
+l’acqua, l’elettricità e l’energia termica, nel rispetto dell’articolo 160 E
+relativo alla politica energetica del Cantone, nonché di gestire i rifiuti. I Servizi industriali hanno inoltre il compito di evacuare e trattare le
+acque luride nell’ambito stabilito dalla legge; tale attività non può essere subappaltata a terzi. I Servizi industriali possono altresì sviluppare
+attività in settori connessi allo scopo descritto qui sopra, esercitare le
+loro attività all’esterno del Cantone e fornire prestazioni e servizi in
+materia di telecomunicazioni.
+4 La loro sede è a Ginevra.
+5 Sono posti sotto la vigilanza del Consiglio di Stato.
 
-par le Conseil d’Etat.
-117
+Art. 158 A121
+Capitale di
+dotazione
 
-Accepté en votation populaire du 23 sept. 1973. Garanti par l’Ass. féd. le 28 juin 1974
-(FF 1974 II 170 art. 1 ch. 5, I 1224).
-118 Accepté en votation populaire du 16 déc. 2007. Garanti par l’Ass. féd. le 18 déc. 2008
-(FF 2009 465 art. 1 ch. 5, 2008 5497). La garantie fédérale accordée aux modifications
-instaurant un monopole de l’électricité est limitée jusqu'au 31 déc. 2008 car ces
-modifications sont contraires au droit fédéral qui entrera en vigueur le 1er janv. 2009.
-119 Accepté en votation populaire du 23 sept. 1973. Garanti par l’Ass. féd. le 28 juin 1974
-(FF 1974 II 170 art. 1 ch. 5, I 1224).
+1 Ai Servizi industriali è assegnato un capitale di dotazione. La legge
+
+ne stabilisce l’importo.
+
+118
+
+Abrogato nella votazione popolare del 13 giu. 1999. Garanzia dell’AF del 14 giu. 2000
+(FF 2000 3232 art. 1 n. 8 990).
+119 Accettato nella votazione popolare del 23 set. 1973. Garanzia dell’AF del 28 giu. 1974
+(FF 1974 II 170 art. 1 n. 5, I 1217).
+120 Accettato nella votazione popolare del 16 dic. 2007. Garanzia dell’AF del 18 dic. 2008
+(FF 2009 455 art. 1 n. 5, 2008 5277). La garanzia federale accordata alle modifiche che
+instaurano un monopolio dell'elettricità è limitata al 31 dic. 2008 poiché queste modifiche
+sono contrarie al diritto federale che entrerà in vigore del 1° gen. 2009.
+121 Accettato nella votazione popolare del 23 set. 1973. Garanzia dell’AF del 28 giu. 1974
+(FF 1974 II 170 art. 1 n. 5, I 1217).
 
 35
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
-5 En cas d’augmentation du capital de dotation, il est procédé à sa
+2 Il capitale di dotazione frutta un interesse annuo al saggio stabilito
 
-nouvelle répartition selon les mêmes principes. Toutefois, en ce qui
-concerne les 15 pour-cent attribués aux communes genevoises autres
-que la Ville de Genève, les participations ne peuvent être réduites.
-Art. 158 B120
-Propriété.
-Responsabilité
+dalla legge.
+3 Lo Stato di Ginevra partecipa alla costituzione del capitale di dota-
 
-1 Les Services industriels sont propriétaire des biens et sont titulaires
+zione per il 55 per cento, la Città di Ginevra per il 30 per cento e gli altri Comuni ginevrini per il 15 per cento, suddiviso tra loro proporzionalmente al numero degli abitanti di ciascun Comune rispetto alla popolazione totale di tali Comuni.
+4 L’importo delle partecipazioni di tali altri Comuni è stabilito dal
 
-des droits affectés à leur but, sous réserve des terrains de l’usine des
-Cheneviers, de ceux des installations du réseau primaire et de ceux de
-la station de réalimentation de la nappe du Genevois, qui restent propriété de l’Etat. Ils répondent personnellement et exclusivement de
-leurs dettes et engagements.121
-2 En cas de cessation de cette affectation pour cause de dissolution des
+Consiglio di Stato.
+5 In caso di aumento del capitale di dotazione, si procede alla nuova
 
-Services industriels, le produit net de la liquidation revient à l’Etat, à la
-Ville de Genève et aux autres communes genevoises en proportion de
-leur participation au capital de dotation.
-Art. 158 C122
-Utilisation du
-domaine public
-et redevances
+ripartizione secondo i medesimi principi. Tuttavia, per quanto concerne il 15 per cento attribuito ai Comuni ginevrini che non siano la Città
+di Ginevra, le partecipazioni non possono essere ridotte.
+Art. 158 B122
+Propriétà.
+Responsabilità
 
-1 Les Services industriels peuvent utiliser le domaine public genevois
+1 I Servizi industriali sono proprietari dei beni e titolari dei diritti de-
 
-pour l’installation de leurs réseaux de transport et de distribution contre redevances annuelles.
-2 La loi précise les conditions de cette utilisation ainsi que le mode de
+stinati al conseguimento del loro scopo, eccettuati i terreni dell’officina dei Cheneviers, di quelli degli impianti della rete primaria e di
+quelli della stazione di rialimentazione della falda del Genevois, che
+rimangono di proprietà dello Stato. Rispondono personalmente ed
+esclusivamente dei loro debiti e impegni.123
+2 Qualora tale destinazione venga meno in seguito allo scioglimento
 
-calcul des redevances.
-Art. 159123
-Organisation
+dei Servizi industriali, il prodotto netto della liquidazione spetta allo
+Stato, alla Città di Ginevra e agli altri Comuni ginevrini proporzionalmente alla loro partecipazione al capitale di dotazione.
+Art. 158 C124
+Utilizzazione
+del demanio
+pubblico
+e canoni
 
-L’organisation des Services industriels est réglée dans la loi.
-Art. 160124
+1 I Servizi industriali possono utilizzare il demanio pubblico ginevrino
 
-1 Sont soumis à l’approbation du Grand Conseil:
-Pouvoirs
-d’approbation du
-Grand Conseil et
-a. les budgets annuels d’exploitation et d’investissement. Le réfédu Conseil
-rendum ne peut s’exercer contre la loi y relative, ni prise dans
-d’Etat
+per installarvi le loro reti di trasporto e distribuzione dietro corresponsione di canoni annui.
+2 La legge precisa le condizioni di tale utilizzazione e il modo di cal-
 
-son ensemble, ni dans l’une ou l’autre de ses rubriques;
+colo dei canoni.
+Art. 159125
+Organizzazione
 
-120
-121
 122
-123
-124
+
+L’organizzazione dei Servizi industriali è disciplinata dalla legge.
+
+Accettato nella votazione popolare del 23 set. 1973. Garanzia dell’AF del 28 giu. 1974
+(FF 1974 II 170 art. 1 n. 5, I 1217).
+123 Accettato nella votazione popolare del 17 giu. 2007. Garanzia dell’AF del 18 dic. 2008
+(FF 2009 455 art. 1 n. 5, 2008 5277).
+124 Accettato nella votazione popolare del 23 set. 1973. Garanzia dell’AF del 28 giu. 1974
+(FF 1974 II 170 art. 1 n. 5, I 1217).
+125 Accettato nella votazione popolare del 27 set. 1998. Garanzia dell’AF del 21 dic. 1999
+(FF 2000 121 art. 1 n. 5, 1999 4649).
 
 36
 
-Accepté en votation populaire du 23 sept. 1973. Garanti par l’Ass. féd. le 28 juin 1974
-(FF 1974 II 170 art. 1 ch. 5, I 1224).
-Accepté en votation populaire du 17 juin 2007. Garanti par l’Ass. féd. le 18 déc. 2008
-(FF 2009 465 art. 1 ch. 5, 2008 5497).
-Accepté en votation populaire du 23 sept. 1973. Garanti par l’Ass. féd. le 28 juin 1974
-(FF 1974 II 170 art. 1 ch. 5, I 1224).
-Accepté en votation populaire du 27 sept. 1998. Garanti par l’Ass. féd. le 21 déc. 1999 (FF
-2000 127 art. 1 ch. 5, 1999 4957).
-Accepté en votation populaire du 23 sept. 1973. Garanti par l’Ass. féd. le 28 juin 1974
-(FF 1974 II 170 art. 1 ch. 5, I 1224).
-
 131.234
 
-Genève
+Ginevra
 
+Art. 160126
+1 Sono sottoposti all’approvazione del Gran Consiglio:
+Poteri di
+approvazione del
+Gran Consiglio e
+a. i bilanci di previsione annuali concernenti l’esercizio e gli indel Consiglio di
+vestimenti. Il referendum non può essere chiesto contro la relaStato
+
+tiva legge, né nel suo complesso, né limitatamente all’una o
+all’altra delle sue rubriche;
 b.
 
-le rapport annuel de gestion comportant le compte de profits et
-pertes et le bilan;
+il rapporto annuale di gestione includente il conto profitti e
+perdite e il bilancio;
 
 c.
 
-les modifications du capital de dotation.
+le modifiche del capitale di dotazione.
 
-2 Sont soumis à l’approbation du Conseil d’Etat:
+2 Sono sottoposti all’approvazione del Consiglio di Stato:
 
 a.
 
-les tarifs de vente et les conditions des contrats d’abonnement;
+le tariffe di vendita e le condizioni dei contratti di abbonamento;
 
 b.
 
-le plan des amortissements industriels des biens;
+il piano degli ammortamenti industriali dei beni;
 
 c.
 
-les dépenses d’investissement hors budget ou les engagements
-ayant de tels effets;
+le spese per investimenti fuori preventivo o impegni aventi tali
+effetti;
 
 d.
 
-les emprunts excédant en montant ou en durée les normes
-fixées par la loi;
+i prestiti di importo o durata superiori alle norme stabilite dalla
+legge;
 
 e.
 
-l’aliénation des biens immobiliers y compris par vente
-d’actions;
+l’alienazione dei beni fondiari, anche mediante vendita di azioni;
 
 f.
 
-les conventions générales avec les communes;
+le convenzioni generali con i Comuni;
 
 g.
 
-le statut du personnel;
+lo statuto del personale;
 
 h.
 
-les nominations aux fonctions supérieures de l’administration
-désignées par le statut du personnel.
+le nomine alle funzioni superiori dell’amministrazione designate dallo statuto del personale.
 
-Titre X B
-Transports125
-126
-Chapitre I Liberté du choix du mode de transport
+Titolo X B
+
+Trasporti 127
+
+Capitolo I128
+
+Libera scelta del modo di trasporto
+
 Art. 160 A
-Choix du mode
-de transport
+Scelta del modo
+di trasporto
 
-La liberté individuelle du choix du mode de transport est garantie.
+La libera scelta individuale del modo di trasporto è garantita.
 
-Chapitre II127
+126
 
-Transports privés
-
-Art. 160 B
-Principes
-Objectif
-Moyens
-
-1 Le réseau routier des communes et du canton est conçu et organisé,
-
-dans les limites du droit fédéral, de manière à assurer un équilibre entre les divers modes de transport. Il doit répondre aux besoins de mobilité de la population, des entreprises et des visiteurs par une bonne
-accessibilité de l’agglomération urbaine et de l’ensemble du territoire
-cantonal.
-
-125
-
-Accepté en votation populaire du 2 juin 2002. Garanti par l’Ass. féd. le 24 sept. 2003
-(FF 2003 6299 art. 1 ch. 5 2999).
-126 Accepté en votation populaire du 2 juin 2002. Garanti par l’Ass. féd. le 24 sept. 2003
-(FF 2003 6299 art. 1 ch. 5 2999).
-127 Accepté en votation populaire du 2 juin 2002. Garanti par l’Ass. féd. le 24 sept. 2003
-(FF 2003 6299 art. 1 ch. 5 2999).
+Accettato nella votazione popolare del 23 set. 1973. Garanzia dell’AF del 28 giu. 1974
+(FF 1974 II 170 art. 1 n. 5, I 1217).
+127 Accettato nella votazione popolare del 2 giu. 2002. Garanzia dell’AF del 24 set. 2003
+(FF 2003 5989 art. 1 n. 5 2908).
+128 Accettato nella votazione popolare del 2 giu. 2002. Garanzia dell’AF del 24 set. 2003
+(FF 2003 5989 art. 1 n. 5 2908).
 
 37
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
-2 Le réseau routier des communes et du canton est conçu et organisé,
+Capitolo II129
 
-dans les limites du droit fédéral, par les autorités cantonales de manière à assurer la meilleure fluidité possible du trafic privé, ainsi
-qu’une accessibilité optimale au centre ville en complémentarité avec
-les transports publics.
-3 L’objectif énoncé à l’al. 2 est réalisé de la manière suivante:
+Trasporti privati
 
-a. et b. …128
+Art. 160 B
+Principi.
+Obiettivo.
+Mezzi
+
+1 La rete stradale dei Comuni e del Cantone è concepita e organizzata,
+
+nei limiti del diritto federale, in modo da assicurare un equilibrio tra i
+diversi modi di trasporto. Deve rispondere ai bisogni di mobilità della
+popolazione, delle imprese e dei visitatori grazie a una buona accessibilità dell’agglomerato urbano e dell’insieme del territorio cantonale.
+2 La rete stradale dei Comuni e del Cantone è concepita e organizzata
+
+dalle autorità cantonali, nei limiti del diritto federale, in modo da assicurare la miglior fluidità possibile del traffico privato, nonché un’accessibilità ottimale al centro città, in complemento all’offerta dei trasporti pubblici.
+3 L’obiettivo di cui al capoverso 2 è attuato nel modo seguente:
+
+a. e b. …130
 c.
 
-le stationnement des véhicules automobiles est organisé de
-manière à répondre aux besoins propres des divers types
-d’usagers.
+lo stazionamento degli autoveicoli è organizzato in modo da
+rispondere ai bisogni specifici dei diversi tipi di utenti.
 
-Chapitre III Transports publics129
-Art. 160 C130
-1 L’Etat, dans les limites du droit fédéral, prend les mesures nécessaiOrganisation et
-développement.
-Objectif. Etablis- res à l’organisation et au développement du réseau des lignes de transsement de droit
-ports publics.
-public. Contrat
-de prestations.
-2 Dans le but de créer des conditions-cadres favorables au développeFinancement.
-Dispositions
-ment de la vie économique et sociale à Genève et dans la région, l’Etat
-législatives
-favorise l’utilisation de transports publics respectueux de l’environned’exécution
+Capitolo III
 
-ment dans une perspective de complémentarité entre les différents modes de déplacement.
+Trasporti pubblici131
 
-3 Un établissement de droit public est chargé de la gestion des trans-
+Art. 160 C132
+Organizzazione e 1 Nei limiti del diritto federale, lo Stato prende le misure necessarie
+sviluppo.
+all’organizzazione e allo sviluppo della rete delle linee dei trasporti
+Obiettivo.
+Ente di diritto
+pubblici.
+pubblico.
+Contratto di
+2 Al fine di creare condizioni quadro favorevoli allo sviluppo della vita
+prestazioni.
+Finanziamento.
+economica e sociale a Ginevra e nella regione, lo Stato favorisce l’utiDisposizioni
+lizzazione di trasporti pubblici rispettosi dell’ambiente, in una prospetlegislative di
+esecuzione
+tiva di complementarità tra i diversi modi di trasporto.
+3 Un ente di diritto pubblico è incaricato della gestione dei trasporti
+pubblici. Tale ente è sottoposto alla vigilanza del Consiglio di Stato.
+4 I rapporti tra lo Stato e l’ente sono oggetto di un contratto di diritto
 
-ports publics. Cet établissement est soumis à la surveillance du Conseil
-d’Etat.
-4 Les rapports entre l’Etat et l’établissement font l’objet d’un contrat
-de droit public qui, dans les limites de la loi, détermine en particulier
-les prestations de l’établissement, les conditions d’exploitation du réseau et les contributions financières de l’Etat pour une période pluriannuelle.
-5 Le contrat de prestations est soumis à l’approbation du Grand Con-
+pubblico che, nei limiti della legge, determina in particolare le prestazioni dell’ente, le condizioni di gestione della rete e i contributi finanziari dello Stato per un periodo pluriennale.
+129
 
-seil. Le référendum ne peut s’exercer contre la loi y relative, qui comprend les contributions à la charge du budget de l’Etat pour la durée du
-contrat.
-6 La loi règle tout ce qui concerne l’exécution du présent titre.
-
-128
-
-Lettres déclarées invalides par décision du Grand Conseil du 17.03.2000, le recours
-interjeté contre cette décision a été rejeté par arrêt du Tribunal fédéral du 26.01.2001.
-129 Accepté en votation populaire du 2 juin 2002. Garanti par l’Ass. féd. le 24 sept. 2003
-(FF 2003 6299 art. 1 ch. 5 2999).
-130 Anciennement art. 160 A. Accepté en votation populaire du 10 mars 1996. Garanti par
-l’Ass. féd. le 5 juin 1997 (FF 1997 III 874 art. 1 ch. 6, I 1327).
+Accettato nella votazione popolare del 2 giu. 2002. Garanzia dell’AF del 24 set. 2003
+(FF 2003 5989 art. 1 n. 5 2908).
+130 Lettere dichiarate non valide dalla decisione Gran Consiglio del 17.03.2000, del ricorso
+contro questa decisione è stato respinto dal Tribunale federale del 26.01.2001.
+131 Accettato nella votazione popolare del 2 giu. 2002. Garanzia dell’AF del 24 set. 2003
+(FF 2003 5989 art. 1 n. 5 2908).
+132 Originario art. 160 A. Accettato nella votazione popolare del 10 mar. 1996. Garanzia
+dell’AF del 5 giu. 1997 (FF 1997 III 811 art. 1 n. 6, I 1268).
 
 38
 
 131.234
 
-Genève
+Ginevra
 
-Titre X C131 Protection de l’environnement
+5 Il
+
+contratto di prestazioni è sottoposto all’approvazione del Gran
+Consiglio. Il referendum non può essere chiesto contro la relativa legge, che comprende i contributi a carico del bilancio preventivo dello
+Stato per tutta la durata del contratto.
+
+6 La legge disciplina tutto quanto concerne l’esecuzione del presente
+
+titolo.
+
+Titolo X C133
+
+Protezione dell’ambiente
+
 Art. 160 D
-Principe.
-Moyens. Participation
+Principi. Mezzi.
+Partecipazione
 
-1 L’Etat veille à maintenir l’équilibre entre les exigences de la vie éco-
+1 Lo Stato provvede a mantenere l’equilibrio tra le esigenze della vita
 
-nomique et sociale et la préservation du milieu naturel ainsi qu’à assurer un environnement sain et une bonne qualité de la vie.
-2 Il protège en particulier la faune, la flore, la forêt, les sites et le pay-
+economica e sociale e la preservazione dell’ambiente naturale, nonché
+ad assicurare un ambiente sano e una buona qualità di vita.
+2 Esso protegge in particolare la fauna, la flora, i boschi, i siti e il pae-
 
-sage. Il combat les nuisances et les pollutions affectant l’homme et son
-environnement, l’air, l’eau et le sol.
-3 Il favorise un usage rationnel et économe des ressources.
-4 Il se dote des moyens d’une politique d’ensemble, préventive et con-
+saggio. Lotta contro gli elementi nocivi e gli inquinamenti che colpiscono l’uomo e il suo ambiente, l’aria, l’acqua e il suolo.
+3 Lo Stato favorisce un uso razionale ed economo delle risorse.
+4 Esso si dota dei mezzi per attuare una politica globale, preventiva e
 
-certée; il contrôle en particulier l’évolution de l’état de l’environnement.
-5 Il veille notamment:
+concertata; controlla in particolare l’evoluzione delle condizioni ambientali.
+5 Lo Stato provvede segnatamente a:
 
-a.132 à la coordination des activités des services chargés de la protection de l’eau, de l’air, du sol et du sous-sol contre les pollutions, de la gestion des déchets, de la lutte contre le bruit, le
-gaspillage d’énergie et des ressources;
+a.134 coordinare le attività dei servizi incaricati della protezione
+dell’acqua, dell’aria, del suolo e del sottosuolo contro gli inquinamenti, della gestione dei rifiuti, nonché della lotta al rumore e allo spreco di energia e delle risorse;
 b.
 
-à l’évaluation de la conformité des projets de construction et
-d’installations avec les exigences de la protection de l’environnement, de l’aménagement rationnel du territoire et de la conservation de l’énergie.
+valutare la conformità dei progetti di costruzione e di impianti
+con le esigenze della protezione dell’ambiente, della pianificazione razionale del territorio e della conservazione dell’energia.
 
-6 Il
+6 Lo Stato può sentire i gruppi e gli ambienti interessati e, all’occor-
 
-peut entendre les groupements et milieux intéressés et, le cas
-échéant, les associer aux mesures décidées.
+renza, coinvolgerli nelle misure decise.
 
-Titre X D133 Energie
-Art. 160 E
-Principes
+133
 
-1 La politique cantonale en matière d’approvisionnement, de transfor-
-
-mation, de distribution et d’utilisation de l’énergie est fondée, dans les
-limites du droit fédéral, sur la conservation de l’énergie, le développement prioritaire des sources d’énergie renouvelables et le respect de
-l’environnement.
-
-131
-
-Anciennement art. 160 B. Accepté en votation populaire du 7 mars 1982. Garanti par
-l’Ass. féd. le 16 déc. 1982 (FF 1982 III 1087 art. 1 ch. 4 725).
-132 Accepté en votation populaire du 26 nov. 2000. Garanti par l’Ass. féd. le 11 déc. 2001
-(FF 2001 6190 art. 1 ch. 8 4659).
-133 Anciennement art. 160 C. Accepté en votation populaire du 7 déc. 1986. Garanti par l’Ass.
-féd. le 20 juin 1988 sous la réserve que l’art. 160 C al. 5 soit appliqué en conformité avec
-l’art. 24quinquies cst. et la législation fédérale qui en résulte (FF 1988 II 1127 I 221;
-RS 1 3). Voir actuellement la Constitution du 18 avril 1999 (RS 101).
+Originario art. 160 B. Accettato nella votazione popolare del 7 mar. 1982. Garanzia
+dell’AF del 16 dic. 1982 (FF 1982 III 1083 art. 1 n. 4 721).
+134 Accettato nella votazione popolare del 26 nov. 2000. Garanzia dell’AF dell’11 dic. 2001
+(FF 2001 5802 art. 1 n. 8 4365).
 
 39
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
-2 Cette politique est réalisée par les autorités cantonales et communa-
+Titolo X D135
 
-les, l’administration et les établissements publics dans le cadre de leurs
-attributions.
-3 La conservation de l’énergie est obtenue notamment:
+Energia
+
+Art. 160 E
+Principi
+
+1 La politica cantonale in materia di approvvigionamento, trasforma-
+
+zione, distribuzione e utilizzazione dell’energia si fonda, nei limiti del
+diritto federale, sulla conservazione dell’energia, sullo sviluppo prioritario delle fonti energetiche rinnovabili e sul rispetto dell’ambiente.
+2 Tale politica è realizzata dalle autorità cantonali e comunali, dall’am-
+
+ministrazione e dagli enti pubblici nell’ambito delle loro attribuzioni.
+3 La conservazione dell’energia si ottiene segnatamente:
+
+a.
+
+nel settore immobiliare mediante:
+1. la definizione di specifiche norme di consumo, per esempio consumo energetico per m³ riscaldato e per anno,
+2. esigenze e incentivi atti a garantire bassi consumi specifici,
+3.
+
+4.
+
+5.
+6.
+
+7.
+
+135
 
 40
 
-a.
-
-dans le secteur immobilier:
-1. par l’établissement de normes de consommation spécifiques d’énergie, par exemple, consommation d’énergie par
-m3 chauffé et par année,
-2. par des exigences et des encouragements garantissant de
-basses consommations spécifiques,
-3. par des exigences et des encouragements favorisant l’isolation thermique et l’optimalisation des installations de
-chauffage, de préparation d’eau chaude et ventilation de
-tous les bâtiments et la récupération de la chaleur,
-4. par une répartition adéquate des frais de consommation de
-chaleur, notamment par le décompte individuel de chauffage pour tous les bâtiments et par le décompte individuel
-de chauffage et d’eau chaude pour les bâtiments neufs ou
-soumis à une rénovation importante,
-5. par la soumission de la climatisation à un régime d’autorisation exceptionnelle ou d’interdiction,
-6. par des exigences quant à la rationalité de l’utilisation de
-l’énergie primaire, notamment par la soumission du
-chauffage «tout électrique» par résistance à un régime
-d’autorisation exceptionnelle ou d’interdiction,
-7. par l’encouragement de recherches et d’expériences dans
-le domaine de l’économie d’énergie dans le bâtiment;
+esigenze e incentivi atti a favorire l’isolamento termico e
+l’ottimizzazione degli impianti di riscaldamento, di preparazione dell’acqua calda e di ventilazione di tutti gli edifici e il recupero del calore,
+un’adeguata ripartizione delle spese di consumo del calore, segnatamente mediante il computo individuale del riscaldamento per tutti gli edifici e mediante il computo individuale del riscaldamento e dell’acqua calda per gli edifici nuovi o sottoposti a importante rinnovo,
+l’assoggettamento della climatizzazione a un regime di
+autorizzazione eccezionale o di divieto,
+esigenze di utilizzazione razionale dell’energia primaria,
+segnatamente sottoponendo il riscaldamento "100 per
+cento elettrico" a resistenza a un regime di autorizzazione
+eccezionale o di divieto,
+l’incentivazione di ricerche ed esperienze nel campo del
+risparmio energetico nell’edilizia;
 
 b.
 
-dans le secteur des transports, en favorisant les déplacements
-en transports publics, à vélo et à pied, notamment sur le plan
-des investissements et des équipements;
+nel settore dei trasporti, favorendo gli spostamenti con i trasporti pubblici, in bicicletta e a piedi, segnatamente sul piano
+degli investimenti e delle infrastrutture;
 
 c.
 
-dans le secteur industriel:
-1. par la collaboration entre autorités publiques, services publics et industries en vue d’une utilisation optimale de
-l’énergie primaire, notamment par l’installation de production chaleur-force et la récupération de la chaleur,
-2. par la récupération et le recyclage des matières et des déchets lorsqu’il en résulte une économie d’énergie appréciable,
-3. par l’encouragement de l’amélioration de la durabilité des
-objets manufacturés;
+nel settore industriale mediante:
+1. la collaborazione tra autorità pubbliche, servizi pubblici e
+industrie in vista di un’utilizzazione ottimale dell’energia
 
-d.
-
-dans le secteur de l’approvisionnement et la transformation de
-l’énergie:
+Originario art. 160 C. Accettato nella votazione popolare del 7 dic. 1986. Garanzia
+dell’AF del 20 giu. 1988 su riserva che l’art. 160 C cpv. 5 sia applicato in conformità con
+l’art. 24quinquies Cost. e la legislazione federale che ne risulta (FF 1988 II 1031, I 217;
+CS 1 3). Vedi ora la nuova Cost. del 18 apr. 1999 (RS 101).
 
 131.234
 
-Genève
+Ginevra
 
-1.
 2.
+3.
+d.
 
-par l’obligation de rachat à des conditions adéquates du
-courant produit par les centrales du secteur agricole, immobilier et industriel,
-par l’interdiction des tarifs dégressifs qui ne sont pas justifiés par les fondements de la politique cantonale en matière d’énergie et par une tarification conforme à ces derniers.
+primaria, segnatamente mediante l’installazione di produzione calore-forza e il recupero del calore,
+il recupero ed il riciclaggio dei materiali e dei rifiuti quando ne derivi un risparmio energetico apprezzabile,
+l’incentivazione al miglioramento della durevolezza degli
+oggetti manufatti;
 
-4 Le développement des sources d’énergie renouvelables est obtenu
+nel settore dell’approvvigionamento e della trasformazione
+dell’energia mediante:
+1. l’obbligo di riacquistare a condizioni adeguate la corrente
+prodotta dalle centrali del settore agricolo, immobiliare e
+industriale,
+2. il divieto di tariffe decrescenti che non siano giustificate
+dai fondamenti della politica cantonale in materia energetica e mediante una tariffazione conforme a questi ultimi.
 
-notamment:
+4 Lo sviluppo di fonti energetiche rinnovabili è realizzato in particola-
+
+re:
 a.
 
-par la promotion d’installations utilisant ces énergies et des
-mesures permettant leur utilisation, immédiate ou future, dans
-l’architecture et l’aménagement du territoire;
+promuovendo gli impianti che utilizzino tali energie e misure
+che ne consentano l’utilizzazione, immediata o futura, nell’architettura e nella pianificazione del territorio;
 
 b.
 
-par la promotion de la chaleur de l’environnement, notamment
-par l’intégration optimale des sources de chaleur de l’environnement du lac, des cours d’eau, de la nappe phréatique et des
-rejets de chaleur, dans l’approvisionnement énergétique;
+promuovendo il calore dell’ambiente, segnatamente integrando
+in modo ottimale nell’approvvigionamento energetico le fonti
+di calore dell’ambiente del lago, dei corsi d’acqua, della falda
+freatica e degli scarichi di calore;
 
 c.
 
-par la prise en compte des sources d’énergie renouvelables
-dans le chauffage à distance, notamment en ce qui concerne sa
-température et le dimensionnement du réseau;
+prendendo in considerazione le fonti energetiche rinnovabili
+nel riscaldamento a distanza, segnatamente per quanto concerne la sua temperatura e il dimensionamento della rete;
 
 d.
 
-par l’encouragement de recherches et d’expériences dans le
-domaine des énergies renouvelables.
+promovendo ricerche ed esperienze nel campo delle energie
+rinnovabili.
 
-5 Les autorités cantonales s’opposent par tous les moyens juridiques et
+5 Le autorità cantonali si oppongono con ogni mezzo giuridico e politi-
 
-politiques à leur disposition à l’installation de centrales nucléaires, de
-dépôts de déchets hautement et moyennement radioactifs et d’usines
-de retraitement sur le territoire du canton et au voisinage de celui-ci.
-Pour les installations ne répondant pas à ces conditions de localisation,
-le préavis du canton est donné par le Grand Conseil sous forme de loi.
-6 Les investissements énergétiques des collectivités publiques s’ins-
+co di cui dispongono all’installazione di centrali nucleari, di depositi di
+rifiuti altamente e mediamente radioattivi e di impianti di riciclaggio
+sul territorio cantonale e nelle sue vicinanze. Per gli impianti non conformi a tali condizioni di ubicazione, il preavviso del Cantone è dato
+dal Gran Consiglio sotto forma di legge.
+6 Gli investimenti energetici degli enti pubblici rientrano negli obiettivi
 
-crivent dans les objectifs du présent article. Les établissements publics
-sont liés par ces objectifs dans l’utilisation de leurs droits sociaux.
-7 La loi règle tout ce qui concerne l’exécution du présent article.
+del presente articolo. Gli istituti pubblici sono vincolati da tali obiettivi
+nell’esercizio dei loro diritti sociali.
+7 La legge disciplina tutto quanto concerne l’esecuzione del presente
 
-Titre X E134
-Logement et protection des locataires et des habitants
-Art. 160 F
-Pour garantir la volonté populaire et les effets du droit d’initiative
-exercé par le passé, toute modification des lois ci-après qui ont été
-adoptées par le Peuple à la suite d’une initiative populaire ou qui ont
-134
-
-Accepté en votation populaire du 24 sept. 2006. Garanti par l’Ass. féd. le 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 4, 5361).
+articolo.
 
 41
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
-été adoptées par le Grand Conseil en provoquant un retrait d’une
-initiative populaire, doit être soumise obligatoirement à votation
-populaire. Il s’agit des lois suivantes dans leur état exécutoire au jour
-du dépôt de l’initiative populaire à l’origine du présent article:
+Titolo X E136
+Alloggio e protezione degli inquilini e degli abitanti
+Art. 160 F
+Per garantire la volontà popolare e gli effetti del diritto d’iniziativa
+esercitato in passato, qualsiasi modifica delle leggi elencate qui sotto,
+approvate dal Popolo in seguito a un’iniziativa popolare o adottate dal
+Gran Consiglio con conseguente ritiro di un’iniziativa popolare,
+dev’essere sottoposta obbligatoriamente a votazione popolare. Trattasi
+delle leggi seguenti, nel loro stato esecutorio il giorno del deposito
+dell’iniziativa popolare all’origine del presente articolo:
 a.
 
-la loi modifiant diverses lois concernant le Tribunal des baux
-et loyers, à savoir les art. 29, 30, 35 B et 56 M à 56 P de la loi
-d’organisation judiciaire et les art. 426 à 448 de la loi de procédure civile, du 4 décembre 1977;
+legge che modifica diversi articoli di leggi concernenti il Tribunale delle locazioni e delle pigioni, ossia gli articoli 29, 30,
+35 B e da 56 M a 56 P della legge sull’organizzazione giudiziaria e gli articoli da 426 a 448 della legge di procedura civile,
+del 4 dicembre 1977;
 
 b.
 
-la loi instituant la commission de conciliation en matière de
-baux et loyers, du 4 décembre 1977;
+legge istitutiva della Commissione di conciliazione in materia
+di locazioni e pigioni, del 4 dicembre 1977;
 
 c.
 
-la loi générale sur le logement et la protection des locataires,
-du 4 décembre 1977;
+legge generale sull’alloggio e sulla protezione degli inquilini,
+del 4 dicembre 1977;
 
 d.
 
-la loi sur les démolitions, transformations et rénovations de
-maisons d’habitation (mesures de soutien en faveur des locataires et de l’emploi), du 25 janvier 1996;
+legge sulle demolizioni, trasformazioni e rinnovazioni di case
+d’abitazione (misure di sostegno in favore degli inquilini e
+dell’impiego), del 25 gennaio 1996;
 
 e.
 
-la loi sur les plans d’utilisation du sol, à savoir les art. 15 A à
-15 G de la loi sur l’extension des voies de communication et
-l’aménagement des quartiers ou localités, du 26 juin 1983.
+legge sui piani di utilizzazione del suolo, ossia articoli da 15 A
+a 15 G della legge sull’estensione delle vie di comunicazione e
+la sistemazione dei quartieri o delle località, del 26 giugno
+1983.
 
-Titre XI
+Titolo XI
 
-Instruction publique
+Pubblica educazione
 
 Art. 161
-Généralités
+In genere
 
-1 La loi règle l’organisation des établissements d’instruction publique
+1 La legge disciplina l’organizzazione degli istituti di pubblica educa-
 
-qui sont en tout ou en partie à la charge de l’Etat.
-2 Ces établissements forment un ensemble qui comprend:
+zione che sono totalmente o parzialmente a carico dello Stato.
+2 Tali istituti formano un insieme che comprende:
 
-a.
-
-l’enseignement primaire;
-
-b.
-
-l’enseignement secondaire;
-
-c.
-
-l’enseignement supérieur et universitaire.
-
-Art. 162
-Enseignement
-primaire
-
-1 Chaque
-
-commune doit être pourvue d’établissements pour
-l’instruction primaire et subvient, concurremment avec l’Etat, aux frais
-de leur création et de leur entretien.
-
-2 L’instruction est gratuite dans les écoles primaires.
-
-Art. 163
-Enseignement
-religieux
+136
 
 42
 
-L’enseignement religieux est distinct des autres parties de l’instruction, afin de permettre à tout élève d’être admis dans les divers établissements d’instruction publique du canton.
+a.
+
+l’insegnamento elementare;
+
+b.
+
+l’insegnamento secondario;
+
+c.
+
+l’insegnamento superiore e universitario.
+
+Accettato nella votazione popolare del 24 set. 2006. Garanzia dell’AF del 10 dic. 2009
+(FF 2009 7985 art. 1 n. 4, 5165).
 
 131.234
 
-Genève
+Ginevra
 
-Titre XII
+Art. 162
+Insegnamento
+elementare
 
-Cultes
+1 Ciascun Comune deve disporre di istituti per l’istruzione elementare
+
+e, insieme allo Stato, sovviene alle spese relative alla loro creazione e
+manutenzione.
+2 Nelle scuole elementari l’istruzione è gratuita.
+
+Art. 163
+Insegnamento
+religioso
+
+L’insegnamento religioso è distinto dalle altre parti dell’istruzione, onde permettere a qualsiasi allievo di essere ammesso nei diversi istituti
+di pubblica educazione del Cantone.
+
+Titolo XII
+
+Culti
 
 Art. 164
-Liberté des cultes
+Libertà di culto
 
-1 La liberté des cultes est garantie.
-2 L’Etat
+1 La libertà di culto è garantita.
+2 Lo Stato e i Comuni non retribuiscono né sovvenzionano alcun culto.
+3 Nessuno può essere tenuto a contribuire alle spese di un culto me-
 
-et les communes ne salarient ni ne subventionnent aucun
-
-culte.
-3 Nul ne peut être tenu de contribuer par l’impôt aux dépenses d’un
-
-culte.
+diante l’imposta.
 Art. 165
-Organisation
-des Eglises
+Organizzazione
+delle Chiese
 
-1 Les cultes s’exercent et les Eglises s’organisent en vertu de la liberté
+1 I culti si esercitano e le Chiese si organizzano in virtù della libertà di
 
-de réunion et du droit d’association. Leurs adhérents sont tenus de se
-conformer aux lois générales ainsi qu’aux règlements de police sur
-leur exercice extérieur.
-2 Les Eglises peuvent, en se conformant aux prescriptions du code fé-
+riunione e del diritto di associazione. I loro aderenti sono tenuti a conformarsi alle leggi generali e ai regolamenti di polizia concernenti il
+loro esercizio esterno.
+2 Conformandosi alle disposizioni del Codice delle obbligazioni137, le
 
-déral des obligations135, acquérir la personnalité civile avec toutes les
-conséquences juridiques qui en découlent. Elles peuvent se constituer
-en fondation.
+Chiese possono acquisire la personalità civile con tutte le conseguenze
+giuridiche che ne derivano. Esse possono costituirsi in fondazione.
 Art. 166
-Edifices religieux
+Edifici religiosi
 
-1 Les temples, églises, cures ou presbytères qui sont propriété commu-
+1 I templi, le chiese, le canoniche o i presbiteri di proprietà comunale
 
-nale conservent leur destination religieuse. Ils demeurent comme par le
-passé gratuitement affectés au culte qui s’y exerçait avant le 1er janvier
-1909. La cojouissance ne peut avoir lieu que du consentement de la
-communauté occupante.
-2 Sous réserve de l’approbation du Conseil d’Etat, les communes ont la
+conservano la loro destinazione religiosa. Essi rimangono come in
+passato destinati gratuitamente al culto che vi si esercitava prima del
+1° gennaio 1909. Il co-godimento è possibile solo previo consenso
+della comunità occupante.
+2 Fatta salva l’approvazione del Consiglio di Stato, i Comuni hanno la
 
-faculté de transférer la propriété de ces édifices aux représentants du
-culte qui les occupe, à charge par eux de les entretenir. Cette cession
-est gratuite et exempte des droits de mutation.
-3 Dans le cas où les communes transfèrent la propriété des édifices
-
-précités, il est stipulé qu’ils doivent conserver leur destination religieuse et qu’il ne peut en être disposé à titre onéreux.
-Art. 167
-Temple de
-Saint-Pierre
-
-135
-
-Le temple de Saint-Pierre est affecté au culte protestant. L’Etat continue à en disposer pour les cérémonies nationales, même si la propriété
-en est transférée en vertu de l’art. 166 de la présente constitution.
+facoltà di trasferire la proprietà di tali edifici ai rappresentanti del culto
+che li occupa, con l’onere per costoro di provvedere alla manutenzione. Tale cessione è gratuita ed esente da tasse di mutazione.
+137
 
 RS 220
 
@@ -2950,1390 +2955,1273 @@ RS 220
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
-Titre XIII
+3 Qualora i Comuni trasferiscano la proprietà degli edifici summenzio-
 
-Assistance publique
+nati, è stipulato che questi devono conservare la destinazione religiosa
+e che non se ne potrà disporre a titolo oneroso.
+Art. 167
+Tempio di
+Saint-Pierre
 
-Art. 168136
-Principe et autorité responsable
+Il tempio di Saint-Pierre è destinato al culto protestante. Lo Stato continua a disporne per le cerimonie nazionali, anche se la proprietà è
+trasferita in virtù dell’articolo 166 della presente Costituzione.
 
-1 L’assistance publique est destinée à venir en aide aux personnes qui
+Titolo XIII
 
-ont des difficultés sociales ou sont dépourvues des moyens nécessaires
-pour satisfaire leurs besoins vitaux et personnels indispensables.
-2 Elle est subsidiaire aux autres prestations sociales fédérales, canto-
+Assistenza pubblica
 
-nales ou communales et à celles des assurances sociales.
-3 L’assistance publique est placée sous la direction générale et la sur-
+Art. 168138
+Principio e
+autorità responsabile
 
-veillance du Conseil d’Etat et plus spécialement sous le contrôle des
-départements qu’il en charge.
-Art. 169137
-Organismes
+1 L’assistenza pubblica è destinata ad aiutare le persone che versano in
 
-Les organismes chargés de l’assistance publique sont:
+difficoltà sociali o sono prive dei mezzi necessari per soddisfare i
+fabbisogni vitali e personali indispensabili.
+2 Essa è sussidiaria rispetto alle altre prestazioni sociali federali, canto-
+
+nali o comunali e a quelle delle assicurazioni sociali.
+3 L’assistenza pubblica è posta sotto la direzione generale e la vigilan-
+
+za del Consiglio di Stato e, più specificamente, sotto il controllo dei
+Dipartimenti a cui esso ne affida l’incarico.
+Art. 169139
+Organismi
+
+Gli organismi incaricati dell’assistenza pubblica sono:
 a.
 
-l’hospice général, institution genevoise d’action sociale;
+l’Ospizio generale, istituzione ginevrina di intervento sociale;
 
 b.
 
-les autres organismes publics ou privés auxquels la loi attribue
-de telles tâches.
+gli altri organismi pubblici o privati cui la legge attribuisce simili compiti.
 
-Art. 170138
-Hospice général
+Art. 170140
+Ospizio generale
 
-1 L’hospice général est géré par une commission administrative.
-2 Il conserve les biens qui lui sont propres et qui composent sa fortune;
+1 L’Ospizio generale è gestito da una commissione amministrativa.
+2 Esso conserva i beni che gli sono propri e che ne costituiscono il
 
-ceux-ci ne peuvent être détournés de leur destination et doivent rester
-séparés de ceux de l’Etat.
-3 Les revenus qui proviennent de ses biens propres ainsi que les autres
+patrimonio; questi beni non possono essere distolti dalla loro destinazione e devono rimanere separati da quelli dello Stato.
+3 I redditi provenienti dai beni propri e le altre risorse di spettanza
 
-ressources qui lui échoient sont destinés à l’assistance et à l’aide sociale.
-Art. 170 A139
-Couverture
-du déficit
+dell’Ospizio sono destinati all’assistenza e all’aiuto sociale.
+138
 
-136
-
-Le déficit des organismes chargés de l’assistance publique est couvert
-par un crédit porté chaque année au budget de l’Etat.
-
-Accepté en votation populaire du 15 juin 1980. Garanti par l’Ass. féd. le 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-137 Accepté en votation populaire du 15 juin 1980. Garanti par l’Ass. féd. le 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-138 Accepté en votation populaire du 15 juin 1980. Garanti par l’Ass. féd. le 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-139 Accepté en votation populaire du 15 juin 1980. Garanti par l’Ass. féd. le 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
+Accettato nella votazione popolare del 15 giu. 1980. Garanzia dell’AF del 4 mar. 1981
+(FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
+139 Accettato nella votazione popolare del 15 giu. 1980. Garanzia dell’AF del 4 mar. 1981
+(FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
+140 Accettato nella votazione popolare del 15 giu. 1980. Garanzia dell’AF del 4 mar. 1981
+(FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
 
 44
 
 131.234
 
-Genève
+Ginevra
 
-Art. 170 B140
-Dispositions
-législatives
-d’exécution
+Art. 170 A141
+Copertura del
+disavanzo
 
-La loi règle tout ce qui concerne l’application du présent titre.
+Il disavanzo degli organismi incaricati dell’assistenza pubblica è coperto da un credito iscritto ogni anno nel bilancio di previsione dello
+Stato.
+Art. 170 B142
 
-Titre XIII A
-Soins médicaux et établissements publics médicaux141
-Art. 171142
-Principe et
-autorité responsable
+Disposizioni
+legislative
+di esecuzione
 
-1 Les soins médicaux sont dispensés par les établissements publics
+La legge disciplina tutto quanto concerne l’applicazione del presente
+titolo.
 
-médicaux et par les personnes autorisées à pratiquer une profession
-médicale et auxiliaire.
-2 L’activité de chacun de ces secteurs médicaux et les modalités de
+Titolo XIII A
 
-leur collaboration sont définies par la loi.
-3 Les établissements publics médicaux sont placés sous la direction
+Cure mediche e istituti pubblici medici143
 
-générale et la surveillance du Conseil d’Etat et plus spécialement sous
-le contrôle des départements qu’il en charge.
-Art. 172143
-Institutions
+Art. 171144
+Principio e
+autorità responsabile
 
-Les établissements publics médicaux sont ceux définis par la loi.
-Art. 173144
+1 Le cure mediche sono dispensate dagli istituti pubblici medici e dalle
 
-Administration
+persone autorizzate all’esercizio di una professione medica o paramedica.
+2 L’attività di ciascuno di tali settori medici e le modalità della loro
 
-1 Chaque établissement public médical est administré par une commis-
+collaborazione sono definite dalla legge.
+3 Gli istituti pubblici medici sono posti sotto la direzione generale e la
 
-sion qui lui est propre; elle nomme et révoque les employés de
-l’établissement, sous réserve de l’approbation du Conseil d’Etat, lorsque la loi le prévoit.
-2 Chaque établissement conserve les biens qui lui sont propres; ces
+vigilanza del Consiglio di Stato e, più specificamente, sotto il controllo
+dei Dipartimenti a cui esso ne affida l’incarico.
+Art. 172145
+Istituti
 
-biens ne peuvent être détournés de leur destination et doivent rester
-séparés de ceux de l’Etat.
-3 Le
+Gli istituti pubblici medici sono quelli definiti dalla legge.
+Art. 173146
 
-déficit d’exploitation des établissements publics médicaux est
-couvert par une subvention portée chaque année au budget de l’Etat.
+Amministrazione 1 Ogni istituto pubblico medico è amministrato da un’apposita com-
 
-140
+missione; questa commissione nomina e revoca i dipendenti dell’istituto, fatta salva l’approvazione del Consiglio di Stato, quando la legge
+lo preveda.
+
 141
 142
 143
 144
+145
+146
 
-Accepté en votation populaire du 15 juin 1980. Garanti par l’Ass. féd. le 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-Accepté en votation populaire du 15 juin 1980. Garanti par l’Ass. féd. le 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-Accepté en votation populaire du 15 juin 1980. Garanti par l’Ass. féd. le 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-Accepté en votation populaire du 15 juin 1980. Garanti par l’Ass. féd. le 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
-Accepté en votation populaire du 15 juin 1980. Garanti par l’Ass. féd. le 4 mars 1981
-(FF 1981 I 848 art. 1 ch. 8, 1980 III 1137).
+Accettato nella votazione popolare del 15 giu. 1980. Garanzia dell’AF del 4 mar. 1981
+(FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
+Accettato nella votazione popolare del 15 giu. 1980. Garanzia dell’AF del 4 mar. 1981
+(FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
+Accettato nella votazione popolare del 15 giu. 1980. Garanzia dell’AF del 4 mar. 1981
+(FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
+Accettato nella votazione popolare del 15 giu. 1980. Garanzia dell’AF del 4 mar. 1981
+(FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
+Accettato nella votazione popolare del 15 giu. 1980. Garanzia dell’AF del 4 mar. 1981
+(FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
+Accettato nella votazione popolare del 15 giu. 1980. Garanzia dell’AF del 4 mar. 1981
+(FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
 
 45
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
+2 Ciascun istituto conserva i beni che gli sono propri; tali beni non
+
+possono essere distolti dalla loro destinazione e devono rimanere separati da quelli dello Stato.
+3 Il disavanzo di esercizio degli istituti pubblici medici è coperto da
+
+una sovvenzione iscritta ogni anno nel bilancio di previsione dello
+Stato.
 Art. 174
-Dispositions
-législatives
-d’exécution
+Disposizioni
+legislative
+di esecuzione
 
-La loi règle tout ce qui concerne l’application du présent titre.
+La legge disciplina tutto quanto concerne l’applicazione del presente
+titolo.
 
-Titre XIV
+Titolo XIV
 
-Dispositions diverses
+Disposizioni varie
 
-Art. 174 A145
-Gestion de l’Etat
+Art. 174 A147
+Gestione dello
+Stato
 
-1 La gestion de l’Etat doit être économe et efficace; elle respecte le
+1 La gestione dello Stato dev’essere economa ed efficace; rispetta il
 
-principe de subsidiarité, notamment à l’égard des communes et des
-particuliers.
-2 L’Etat se dote d’une planification financière quadriennale.
-3 L’approbation d’un budget de fonctionnement déficitaire requiert la
+principio di sussidiarietà, segnatamente riguardo ai Comuni e ai privati.
+2 Lo Stato si dota di una pianificazione finanziaria quadriennale.
+3 L’approvazione di un preventivo di funzionamento deficitario richie-
 
-majorité absolue des membres composant le Grand Conseil.
-4 Toute prestation ou subvention doit reposer sur une base légale.
-5 L’Etat vérifie périodiquement que les prestations qu’il fournit et les
+de la maggioranza assoluta dei membri del Gran Consiglio.
+4 Qualsivoglia prestazione o sovvenzione deve poggiare su una base
 
-subventions qu’il octroie sont efficaces, nécessaires et supportables
-financièrement. Il renonce aux prestations et subventions qui ne répondent pas à ces conditions.
-Art. 174 B146
-Organisation
-administrative
+legale.
+5 Lo Stato verifica periodicamente che le prestazioni da esso fornite e
 
-1 L’administration
+le sovvenzioni da esso accordate siano efficaci, necessarie e finanziariamente sostenibili. Rinuncia alle prestazioni e sovvenzioni che non
+soddisfacciano a tali condizioni.
+Art. 174 B148
+Organizzazione
+amministrativa
 
-de l’Etat de Genève et des communes doit être
-fonctionnelle, efficace et structurée de manière à éviter des lenteurs,
-des travaux faits à double et, d’une manière générale, des dépenses
-sans relation avec le résultat recherché.
+1 L’amministrazione dello Stato di Ginevra e dei Comuni deve essere
 
-2 A cet effet et chaque fois qu’il l’estime nécessaire, le Conseil d’Etat
+funzionale, efficace e strutturata in modo da evitare lentezze, doppioni
+e, in generale, spese senza relazione con il risultato ricercato.
+2 A tal fine e ogni qualvolta lo ritenga necessario, il Consiglio di Stato
 
-mandate une fiduciaire pour procéder à un audit général ou sectoriel
-afin de:
-
-145
-
+incarica una fiduciaria di procedere a una revisione generale o settoriale per:
 a.
 
-vérifier que la structure corresponde aux critères mentionnés à
-l’al. 1;
+147
 
-b.
+verificare che la struttura corrisponda ai criteri di cui al capoverso 1;
 
-vérifier que les frais d’administration correspondent à l’importance des objectifs;
-
-c.
-
-vérifier le statut du personnel et, notamment, que les traitements correspondent aux qualifications et aux prestations requises pour chaque poste considéré;
-
-d.
-
-déterminer si telle ou telle fonction de l’Etat pourrait être remplie à moindre frais par une entreprise privée.
-
-Accepté en votation populaire du 30 nov. 2008. Garanti par l’Ass. féd. le 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 4, 5361).
-146 Anciennement art. 174 A. Accepté en votation populaire du 25 juin 1995. Garanti par
-l’Ass. féd. le 16 sept. 1996 (FF 1996 IV 882 art. 1 ch. 7, I 1249).
+Accettato nella votazione popolare del 30 nov. 2008. Garanzia dell’AF del 10 dic. 2009
+(FF 2009 7985 art. 1 n. 4, 5165).
+148 Originario art. 174 A. Accettato nella votazione popolare del 25 giu. 1995. Garanzia
+dell’AF del 16 set. 1996 (FF 1996 IV 749 art. 1 n. 7, I 1101).
 
 46
 
 131.234
 
-Genève
+Ginevra
 
-3 Les fonctionnaires sont libérés du secret de fonction à l’égard de la
+b.
 
-fiduciaire.
-4 A la remise de son rapport l’expert fait publier dans la Feuille d’avis
+verificare che le spese di amministrazione corrispondano
+all’importanza degli obiettivi;
 
-officielle la date du dépôt de son rapport.
-5 Un audit général ou partiel peut également être ordonné par le Grand
+c.
 
-Conseil ou par une initiative populaire selon l’art. 65 de la constitution.
-Dispositions transitoires
-Dans le mois qui suit l’adoption par le peuple de l’art. 174 A,
-le Conseil d’Etat confie à une importante fiduciaire nationale
-le contrôle général de tous les services publics dépendant de
-l’Etat dans le cadre d’un audit global.
+verificare lo statuto del personale e, segnatamente, che le retribuzioni corrispondano alle qualifiche e alle prestazioni richieste per ogni posto considerato;
+
+d.
+
+determinare se tale o tal altra funzione dello Stato potrebbe essere svolta a costi inferiori da un’impresa privata.
+
+3 I funzionari sono liberati dal segreto professionale rispetto alla fidu-
+
+ciaria.
+4 Quando consegna il proprio rapporto, l’esperto fa pubblicare sul Fo-
+
+glio ufficiale cantonale la data di deposito del rapporto.
+5 Una revisione generale o parziale può essere altresì ordinata dal Gran
+
+Consiglio o su iniziativa popolare secondo l’articolo 65.
+Disposizione transitoria
+Nel mese successivo all’adozione dell’articolo 174A da parte
+del Popolo, il Consiglio di Stato affida a un’importante fiduciaria nazionale, nell’ambito di una revisione globale, il controllo generale di tutti i servizi pubblici che dipendono dallo
+Stato.
 Art. 175
-Fondations de
-droit public
+Fondazioni di
+diritto pubblico
 
-Aucune fondation de droit public ne peut être établie que par la loi.
+Una fondazione di diritto pubblico può essere istituita soltanto mediante una legge.
 
-Congrégations
+Congregazioni
 
-1 Aucune corporation, soit congrégation, ne peut s’établir dans le can-
+1 Nel Cantone non può stabilirsi alcuna corporazione o congregazione
 
 Art. 176
-ton, sans l’autorisation du Grand Conseil, qui statue après avoir entendu le préavis du Conseil d’Etat.
-2 Cette autorisation est toujours révocable.
+senza l’autorizzazione del Gran Consiglio, il quale delibera dopo avere
+sentito il parere del Consiglio di Stato.
+2 Tale autorizzazione è sempre revocabile.
 
-Art. 177147
-Banque cantonale de Genève
+Art. 177149
+Banca cantonale
+di Ginevra
 
-1 La Banque cantonale de Genève, créée par la fusion de la Caisse
+1 La Banca cantonale di Ginevra, sorta dalla fusione tra la Caisse d’é-
 
-d’épargne de la République et canton de Genève, fondée en 1816, et la
-Banque hypothécaire du canton de Genève, fondée en 1847, est une
-société anonyme de droit public.
-2 La Banque cantonale de Genève a pour but principal de contribuer au
+pargne de la République et canton de Genève, fondata nel 1816, e la
+Banque hypothécaire du canton de Genève, fondata nel 1847, è una
+società anonima di diritto pubblico.
+2 Essa ha lo scopo principale di contribuire allo sviluppo economico
 
-développement économique du canton et de la région.
-3 Le canton et les communes détiennent la majorité des voix attachées
+del Cantone e della regione.
 
-au capital social de la banque.
-4 La loi et les statuts règlent l’organisation et les activités de la banque.
+149
 
-Art. 178
-Décorations et
-titres étrangers
-
-147
-
-1 Aucun membre du Grand Conseil, aucun fonctionnaire ou employé
-
-salarié de l’Etat ne peut accepter un titre, une décoration, des émoluments ou une pension d’un gouvernement étranger, sans autorisation.
-
-Accepté en votation populaire du 6 juin 1993. Garanti par l’Ass. féd. le 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
+Accettato nella votazione popolare del 6 giu. 1993. Garanzia dell’AF del 9 giu. 1994
+(FF 1994 III 320 art. 1 n. 6, 1993 IV 473).
 
 47
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
-2 Cette autorisation est donnée par le Grand Conseil pour ses membres
+3 Il Cantone e i Comuni detengono la maggioranza dei voti connessi al
 
-et par le Conseil d’Etat pour les employés et les fonctionnaires publics.
-Art. 178 A148
-1 La chasse aux mammifères et oiseaux est interdite sous
-toutes ses formes sur l’ensemble du territoire du canton de Genève.
+capitale sociale della Banca.
+4 La legge e lo statuto disciplinano l’organizzazione e le attività della
 
-Chasse
+Banca.
+Art. 178
+Decorazioni e
+titoli esteri
 
-2 Le Conseil d’Etat peut, sur préavis d’une commission formée des
+1 Senza previa autorizzazione, nessun membro del Gran Consiglio e
 
-représentants des associations protectrices des animaux et de la nature,
-lever l’interdiction pour assurer une sélection et un meilleur état sanitaire de la faune ou pour détruire les espèces nuisibles.
-Art. 178 B149
-Protection de
-l’hygiène
-publique et de la
-santé; fumée
-passive
+nessun funzionario o impiegato stipendiato dello Stato possono accettare titoli, decorazioni, emolumenti o pensioni da un governo straniero.
+2 L’autorizzazione è concessa dal Gran Consiglio per quanto riguarda i
 
-1 Vu l’intérêt public que constitue le respect de l’hygiène publique et
+propri membri e dal Consiglio di Stato per quanto riguarda i funzionari
+e gli impiegati pubblici.
+Art. 178 A150
+1 Su tutto il territorio del Cantone di Ginevra è vietata in
+tutte le sue forme la caccia ai mammiferi e agli uccelli.
 
-la protection de la santé, le Conseil d’Etat est chargé de prendre des
-mesures contre les atteintes à l’hygiène et à la santé de la population
-résultant de l’exposition à la fumée du tabac, dont il est démontré
-scientifiquement qu’elle entraîne la maladie, l’invalidité et la mort.
-2 Afin de protéger l’ensemble de la population, il est interdit de fumer
+Caccia
 
-dans les lieux publics intérieurs ou fermés, tout particulièrement dans
-ceux qui sont soumis à une autorisation d’exploitation.
-3 Sont concernés:
+2 Su parere di una commissione formata di rappresentanti delle asso-
 
-148
+ciazioni di protezione degli animali e della natura, il Consiglio di Stato
+può togliere il divieto per assicurare una selezione e un migliore stato
+sanitario della fauna o per distruggere le specie nocive.
+Art. 178 B151
+Protezione
+dell’igiene
+pubblica e della
+salute; fumo
+passivo
+
+1 Visto l’interesse pubblico al rispetto dell’igiene pubblica e alla pro-
+
+tezione della salute, il Consiglio di Stato è incaricato di prendere provvedimenti per preservare l’igiene e la salute della popolazione dagli
+effetti nocivi dell’esposizione al fumo del tabacco, la quale, come è
+scientificamente dimostrato, è causa di malattia, invalidità e morte.
+2 Onde proteggere l’insieme della popolazione, è vietato fumare nei
+
+luoghi pubblici interni o chiusi, in special modo in quelli che sottostanno a un’autorizzazione di esercizio.
+3 Il divieto concerne:
+
+150
 
 a.
 
-tous les bâtiments ou locaux publics dépendant de l’Etat et des
-communes ainsi que de toutes autres institutions de caractère
-public;
+tutti gli edifici o locali pubblici che dipendono dallo Stato o dai
+Comuni, nonché da qualsiasi altra istituzione di carattere pubblico;
 
 b.
 
-tous les bâtiments ou locaux ouverts au public, notamment
-ceux affectés à des activités médicales, hospitalières, parahospitalières, culturelles, récréatives, sportives ainsi qu’à des
-activités de formation, de loisirs, de rencontres, d’exposition;
+tutti gli edifici o locali aperti al pubblico, segnatamente quelli
+adibiti ad attività mediche, ospedaliere, paraospedaliere, culturali, ricreative o sportive, nonché ad attività di formazione o di
+svago, incontri o esposizioni;
 
-c.
-
-tous les établissements publics au sens de la législation sur la
-restauration, le débit de boissons et l’hébergement;
-
-d.
-
-les transports publics et les autres transports professionnels de
-personnes;
-
-e.
-
-les autres lieux ouverts au public tels que définis par la loi.
-
-Accepté en votation populaire du 19 mai 1974. Garanti par l’Ass. féd. le 17 déc. 1976
-(FF 1976 III 1570 art. 1 ch. 6 1042).
-149 Accepté en votation populaire du 24 fév. 2008. Garanti par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 4 981).
+Accettato nella votazione popolare del 19 mag. 1974. Garanzia dell’AF del 17 dic. 1976
+(FF 1976 III 1539 art. 1 n. 6 1051).
+151 Accettato nella votazione popolare del 24 feb. 2008. Garanzia dell’AF del 28 mag. 2009
+(FF 2009 4167 art. 1 n. 4 931).
 
 48
 
 131.234
 
-Genève
+Ginevra
 
-Art. 178 C150
-Chiens dangereux
-Interdictions et
-mesures de
-sécurité
+c.
 
-1 En vue de garantir la sécurité publique, les chiens appartenant à des
+tutti gli esercizi pubblici ai sensi della legislazione sulla ristorazione, sulla mescita di bevande e sull’attività alberghiera;
 
-races dites d’attaque ou jugées dangereuses, dont le Conseil d’Etat
-dresse la liste, ainsi que les croisements issus de l’une de ces races,
-sont interdits sur l’ensemble du territoire du canton.
-2 Cette interdiction s’applique à tout autre chien dressé à l’attaque ou
+d.
 
-ayant un comportement agressif ou dangereux ainsi qu’aux chiens
-provenant de toute lignée présentant des caractéristiques génétiques
-d’agressivité et de dangerosité.
-3 Les chiens de grande taille, d’un poids supérieur à 25 kilos, pouvant
+i trasporti pubblici e gli altri trasporti professionali di persone;
 
-de ce fait présenter un danger potentiel, doivent être déclarés et faire
-l’objet d’une éducation adéquate et d’une autorisation de détention
-délivrée par l’autorité compétente. Celle-ci est délivrée sur la base
-d’un examen destiné à évaluer le comportement de l’animal et la
-capacité du détenteur à le maîtriser en toutes circonstances.
-4 Les agents de la force publique ainsi que les gardes-frontière ayant
+e.
 
-une formation adéquate sont autorisés à utiliser des chiens de races
-dites d’attaque. Le Conseil d’Etat adopte des règles quant à l’utilisation de chiens par la force publique.
-5 Toute violation des al. 1 et 2 ainsi que de l’art. 182, al. 2, est passible
+gli altri luoghi aperti al pubblico quali definiti dalla legge.
 
-d’une peine pénale de police et entraîne le séquestre ainsi que, le cas
-échéant, l’euthanasie de l’animal. L’autorité compétente peut retirer
-l’effet suspensif aux recours interjetés contre ces mesures, qui sont
-également applicables aux chiens de grande taille, au sens de l’al. 3,
-n’ayant pas fait l’objet d’une autorisation de détention.
-6 L’application des dispositions du présent article est confiée à une
+Art. 178 C152
+Cani pericolosi.
+Divieti e misure
+di sicurezza
 
-autorité désignée par le Conseil d’Etat, laquelle doit présenter chaque
-année au Grand Conseil un rapport sur ses activités.
+1 In vista di garantire la sicurezza pubblica, i cani appartenenti a razze
 
-Titre XV
+dette di attacco o ritenute pericolose, elencate nella lista compilata dal
+Consiglio di Stato, nonché gli incroci nati da una di queste razze sono
+proibiti sull’intero territorio del Cantone.
+2 Questo divieto si applica a qualsiasi altro cane addestrato all’attacco
 
-Mode de Revision
+o avente un comportamento aggressivo o pericoloso, nonché ai cani discendenti da stirpi con caratteristiche genetiche di aggressività e pericolosità.
+3 I cani di grossa taglia, di peso superiore ai 25 chilogrammi e pertanto
 
-Art. 179
-Procédure
+potenzialmente pericolosi, devono essere dichiarati ed essere sottoposti
+a un addestramento adeguato e a un’autorizzazione di detenzione rilasciata dall’autorità competente. L’autorizzazione è rilasciata in base a
+un esame di valutazione del comportamento dell’animale e della capacità del detentore di tenerlo a bada in qualsiasi circostanza.
+4 Le forze dell’ordine e le guardie di confine che dispongano di una
 
-1 Tout projet de changement à la constitution est d’abord délibéré et
+formazione adeguata sono autorizzate a utilizzare cani di razze dette di
+attacco. Il Consiglio di Stato disciplina l’utilizzazione di cani da parte
+delle forze dell’ordine.
+5 Qualsiasi violazione dei capoversi 1 e 2, nonché dell’articolo 182
 
-voté suivant les formes prescrites pour les lois ordinaires.
-2 Il est ensuite porté à la sanction du Conseil général.
-3 La majorité absolue des votants décide de l’acceptation ou du rejet.
+capoverso 2 è passibile di una pena di polizia e comporta il sequestro
+e, se del caso, la soppressione indolore dell’animale. L’autorità competente può togliere l’effetto sospensivo ai ricorsi interposti contro queste misure, parimenti applicabili ai cani di grossa taglia ai sensi del
+capoverso 3 che non siano stati oggetto di un’autorizzazione di detenzione.
+6 L’applicazione delle disposizioni del presente articolo è affidata a
 
-150
+un’autorità designata dal Consiglio di Stato, la quale deve presentare
+ogni anno al Gran Consiglio un rapporto sulle sue attività.
 
-Accepté en votation populaire du 24 fév. 2008. Garanti par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 4 981).
+152
+
+Accettato nella votazione popolare del 24 feb. 2008. Garanzia dell’AF del 28 mag. 2009
+(FF 2009 4167 art. 1 n. 4 931).
 
 49
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
-Art. 180151
+Titolo XV
 
-Titre XVI
+Modo di revisione
 
-Dispositions finales
+Art. 179
+Procedura
+
+1 Qualsiasi progetto di cambiamento della Costituzione è anzitutto de-
+
+liberato e votato secondo le forme stabilite per le leggi ordinarie.
+2 Esso è successivamente sottoposto al voto del Consiglio generale.
+3 La maggioranza assoluta dei votanti decide dell’accettazione o del ri-
+
+fiuto.
+Art. 180153
+
+Titolo XVI
+
+Disposizioni finali
 
 Art. 181
-Clause
-abrogatoire
+Clausola
+abrogatoria
 
-151
+153
 
 50
 
-Sont abrogées les lois constitutionnelles.
+Sono abrogate le leggi costituzionali :
 a.
 
-sur la liberté individuelle et sur l’inviolabilité du domicile, du
-21 mars 1849;
+sulla libertà individuale e sull’inviolabilità del domicilio, del
+21 marzo 1849;
 
 b.
 
-pour la création d’un hospice général, du 26 août 1868;
+sull’istituzione di un ospizio generale, del 26 agosto 1868;
 
 c.
 
-sur le référendum facultatif, du 26 avril 1879;
+sul referendum facoltativo, del 26 aprile 1879;
 
 d.
 
-instituant des conseils de prud’hommes, du 4 octobre 1882:
+istitutiva dei Consigli dei probiviri, del 4 ottobre 1882;
 
 e.
 
-introduisant le référendum facultatif dans le domaine municipal, du 12 janvier 1895;
+che introduce il referendum facoltativo in materia comunale,
+del 12 gennaio 1895;
 
 f.
 
-modifiant l’organisation de l’assistance publique, du 29 octobre 1898;
+che modifica l’organizzazione dell’assistenza pubblica, del 29
+ottobre 1898;
 
 g.
 
-sur les incompatibilités, du 31 mars 1901;
+sulle incompatibilità, del 31 marzo 1901;
 
 h.
 
-abrogeant et remplaçant la loi constitutionnelle du 6 juin 1891
-sur le droit d’initiative, du 17 juin 1905;
+che abroga e sostituisce la legge costituzionale del 6 giugno
+1891 sul diritto d’iniziativa, del 17 giugno 1905;
 
 i.
 
-supprimant le budget des cultes, du 15 juin 1907;
+che sopprime il bilancio preventivo dei culti, del 15 giugno
+1907;
 
 j.
 
-décrétant l’incompatibilité des fonctions de conseiller d’Etat et
-de celles des magistrats de l’ordre judiciaire (à l’exception des
-juges à la Cour de cassation, des juges suppléants, des juges
-assesseurs et des juges de conseils de prud’hommes) avec le
-mandat de député au Grand Conseil et abrogeant l’art. 69 de la
-constitution du 24 mai 1847, du 13 mars 1926;
+che dichiara l’incompatibilità delle funzioni di consigliere di
+Stato e di quelle dei magistrati dell’ordine giudiziario (ad eccezione dei giudici della Corte di cassazione, dei giudici supplenti, dei giudici assessori e dei giudici dei Consigli dei probiviri) con il mandato di deputato al Gran Consiglio e che
+abroga l’articolo 69 della Costituzione del 24 maggio 1847, del
+13 marzo 1926;
 
-k.
-
-abrogeant la loi constitutionnelle sur le référendum obligatoire
-en matière financière du 9 mars 1927 et la remplaçant par
-d’autres dispositions, du 21 février 1931;
-
-l.
-
-abrogeant la loi constitutionnelle du 13 septembre 1919 pour
-l’élection par le peuple des députés au Conseil des Etats et la
-remplaçant par des dispositions nouvelles, du 9 mai 1931.
-
-Abrogé en votation populaire du 7 mars 1993. Garantie de l’Ass. féd. du 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 6, 1993 IV 473).
+Abrogato nella votazione popolare del 7 mar. 1993. Garanzia dell’AF del 9 giu. 1994
+(FF 1994 III 320 art. 1 n. 6, 1993 IV 473).
 
 131.234
 
-Genève
+Ginevra
 
-Art. 182152
-Dispositions
-transitoires
+k.
 
-1 L’abrogation de l’art. 156, al. 2, n’entre en vigueur qu’au moment où
+che abroga la legge costituzionale sul referendum obbligatorio
+in materia finanziaria del 9 marzo 1927 e la sostituisce con altre disposizioni, del 21 febbraio 1931;
 
-la loi adoptée en application de l’art. 125 A, al. 3, a réglé les rapports
-entre l’Etat et la Ville de Genève concernant la délégation à cette
-dernière de pouvoirs de police limités.
-2 Les modifications des lois visées par l’art. 160 F adoptées entre le
+l.
 
-dépôt de l’initiative populaire à l’origine de l’art. 160 F et l’entrée en
-vigueur de cet article, sont soumises au référendum populaire obligatoire dans les quatre mois qui suivent l’adoption de l’initiative. A
-défaut, elles sont annulées de plein droit. 153
-3 Si la votation populaire prévue à l’al. 2 aboutit à une annulation de la
+che abroga la legge costituzionale del 13 settembre 1919 per
+l’elezione dei deputati al Consiglio degli Stati da parte del Popolo e la sostituisce con nuove disposizioni, del 9 maggio
+1931.
 
-modification légale, cette annulation prend effet à la date de la votation
-populaire et s’applique aux procédures pendantes devant l’autorité
-administrative et aux décisions qui ne sont pas entrées en force, notamment pour cause de recours. La même règle vaut en cas
-d’annulation de plein droit d’une modification légale.154
-4 L’interdiction des chiens dangereux, au sens de l’art. 178C, al. 1 et 2,
+Art. 182154
+Disposizioni
+transitorie
 
-n’est pas applicable aux animaux qui se trouvent légalement sur le
-territoire du canton avant son adoption par le peuple. Toutefois et dès
-son entrée en vigueur, les détenteurs de chiens au sens des al. 1 à 3
-doivent déclarer ces chiens à l’autorité compétente et obtenir, dans le
-délai d’une année, une autorisation de détention au sens de l’al. 3. De
-plus, les chiens visés par les al. 1 et 2 doivent être tenus en laisse et
-muselés, lorsqu’ils ne sont pas enfermés, et ils doivent être castrés ou
-stérilisés pour éviter une reproduction.155
-5 L’art. 106, al. 1, let. c, déploie ses effets pour la première fois lors du
+1 L’abrogazione dell’articolo 156 capoverso 2 entra in vigore soltanto
 
-premier renouvellement du Conseil d’Etat consécutif à son adoption.156
+allorché la legge adottata in applicazione dell’articolo 125A capoverso
+3 avrà disciplinato i rapporti tra lo Stato e la Città di Ginevra in materia di delega a quest’ultima di poteri di polizia limitati.
+2 Le modifiche delle leggi di cui all’articolo 160 F adottate tra il deposito dell’iniziativa popolare all’origine di tale articolo e l’entrata in vigore del medesimo sono sottoposte a votazione popolare nei quattro
+mesi successivi all’accettazione dell’iniziativa. Altrimenti, esse decadono automaticamente.155
+3 Se il responso della votazione popolare prevista nel capoverso 2 è
 
-152
-153
+l’annullamento della modifica di legge, tale annullamento ha effetto
+dal giorno della votazione popolare e si applica ai procedimenti pendenti dinanzi all’autorità amministrativa e alle decisioni che non siano
+passate in giudicato, segnatamente perché impugnate. Lo stesso vale in
+caso di decadenza automatica della modifica in questione.156
+4 Il divieto d tenere cani pericolosi, ai sensi dell’articolo 178C capo-
+
+versi 1 e 2, non è applicabile agli animali che si trovano legalmente sul
+territorio del Cantone prima della sua accettazione da parte del Popolo.
+Tuttavia, a partire dalla sua entrata in vigore, i detentori di cani ai sensi
+dei capoversi da 1 a 3 devono dichiarare questi cani all’autorità competente e ottenere, entro un anno, un’autorizzazione di detenzione ai
+sensi del capoverso 3. Inoltre, i cani di cui ai capoversi 1 e 2 devono
+essere tenuti al guinzaglio e muniti di museruola quando non sono rinchiusi, e devono essere castrati o sterilizzati per evitare che si riproducano.157
+
 154
-155
-156
 
-Accepté en votation populaire du 13 juin 1999. Garanti par l’Ass. féd. le 14 juin 2000
-(FF 2000 3419 art. 1 ch. 8, 1048).
-Accepté en votation populaire du 24 sept. 2006. Garanti par l’Ass. féd. le 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 4, 5361).
-Accepté en votation populaire du 24 sept. 2006. Garanti par l’Ass. féd. le 10 déc. 2009
-(FF 2009 8295 art. 1 ch. 4, 5361).
-Accepté en votation populaire du 24 fév. 2008. Garanti par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 4 981).
-Accepté en votation populaire du 8 fév. 2009. Garanti par l’Ass. féd. le 8 juin 2010
-(FF 2010 3977 art. 1 ch. 6 1955).
+Accettato nella votazione popolare del 13 giu. 1999. Garanzia dell’AF del 14 giu. 2000
+(FF 2000 3232 art. 1 n. 8 990).
+155 Accettato nella votazione popolare del 24 set. 2006. Garanzia dell’AF del 10 dic. 2009
+(FF 2009 7985 art. 1 n. 4, 5165).
+156 Accettato nella votazione popolare del 24 set. 2006. Garanzia dell’AF del 10 dic. 2009
+(FF 2009 7985 art. 1 n. 4, 5165).
+157 Accettato nella votazione popolare del 24 feb. 2008. Garanzia dell’AF del 28 mag. 2009
+(FF 2009 4167 art. 1 n. 4 931).
 
 51
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
-Loi constitutionnelle modifiant la constitution de la
-République et canton de Genève
-(Une nouvelle constitution pour Genève) (A 2 01) 157
-Article unique
-La constitution de la République et canton de Genève, du 24 mai 1847,
-est complétée par la loi constitutionnelle «Une nouvelle constitution
-pour Genève» qui suit:
+5 L’articolo 106 capoverso 1 lettera c si applica per la prima volta in
+
+occasione del primo rinnovo del Consiglio di Stato dopo la sua accettazione da parte del Popolo.158
+6 Le disposizioni transitorie della legge del 9 ottobre 2009 concernente
+
+l’organizzazione giudiziaria, relative alle diverse giurisdizioni, possono prevedere, nel testo in vigore a tale data, che, in deroga al principio
+costituzionale dell’elezione da parte del Consiglio generale, i magistrati del potere giudiziario vengano eletti dal Gran Consiglio oppure
+rimangano in carica o possano essere attribuiti di diritto a un’altra
+giurisdizione. 159
+
+Legge costituzionale che modifica la Costituzione della
+Repubblica e Cantone di Ginevra
+(Una nuova Costituzione per Ginevra) (A 2 01) 160
+
+Articolo unico
+La Costituzione della Repubblica e Cantone di Ginevra, del 24 maggio
+1847, è completata dalla seguente legge costituzionale «Una nuova
+Costituzione per Ginevra»:
 Art. 1
-Révision totale
+Revisione totale
 
-La constitution de la République et canton de Genève, du 24 mai 1847,
-est soumise à une révision totale.
+La Costituzione della Repubblica e Cantone di Ginevra, del 24 maggio
+1847, è sottoposta a revisione totale.
 Art. 2
 
-Assemblée
-constituante
+Costituente
 
-La révision totale est opérée par une Assemblée constituante, élue au
-plus tard un an après l’entrée en vigueur de cette loi constitutionnelle.
+La revisione totale è operata da una Costituente, eletta il più tardi un
+anno dopo l’entrata in vigore della presente legge costituzionale.
 Art. 3
 
-Procédure
+Procedura
 
-Au plus tard quatre ans après son élection, l’Assemblée constituante
-soumet au Conseil général un projet de nouvelle constitution. En cas
-de refus, la révision totale a échoué.
-Art. 4
+158
 
-Election
+Il più tardi quattro anni dopo essere stata eletta, la Costituente sottopone al Consiglio generale un progetto di nuova Costituzione. In caso di
+rifiuto, la revisione totale si ha per non riuscita.
 
-L’Assemblée constituante est élue comme le Grand Conseil, sous
-réserve des règles suivantes:
-a.
-
-elle est composée de 80 membres;
-
-b.
-
-le quorum est de 3 %;
-
-c.
-
-l’apparentement de listes est interdit;
-
-d.
-
-les dispositions relatives aux incompatibilités et à la durée de
-fonction ne s’appliquent pas;
-
-e.
-
-la durée de fonction s’étend de la séance constitutive à
-l’acceptation de la nouvelle constitution ou à l’échec de la révision totale.
-
-Art. 5
-Séance constitutive, règlement
-
-157
+Accettato nella votazione popolare dell’8 feb. 2009. Garanzia dell’AF dell’8 giu. 2010
+(FF 2010 3839 art. 1 n. 6 1905).
+159 Accettato nella votazione popolare del 26 set. 2010. Garanzia dell’AF del 29 set. 2011
+(FF 2011 6777 art. 1 n. 9 4015).
+160 Accettata nella votazione popolare del 24 feb. 2008. Garantita dall’AF del 2 mar. 2011
+(FF 2011 2667 art. 1 n. 4, 2010 7007).
 
 52
 
-1 Le Conseil d’Etat convoque les membres de l’Assemblée constituan-
-
-te à la séance constitutive, qui est présidée par le benjamin.
-
-Acceptée en votation populaire du 24 fév. 2008. Garantie par l’Ass. féd. le 2 mars 2011
-(FF 2011 2737 art. 1 ch. 4, 2010 7239).
-
 131.234
 
-Genève
+Ginevra
 
-2 L’Assemblée constituante se constitue elle-même et édicte un règle-
+Art. 4
+Elezione
 
-ment. Elle s’organise en commissions, dont une commission de rédaction.
+La Costituente è eletta come il Gran Consiglio, ferme restando le
+disposizioni seguenti:
+a.
+
+essa si compone di 80 membri;
+
+b.
+
+il quorum è pari al 3 per cento ;
+
+c.
+
+è vietata la congiunzione di liste;
+
+d.
+
+le disposizioni relative alle incompatibilità e alla durata delle
+funzioni non sono applicabili;
+
+e.
+
+la durata delle funzioni si estende dalla seduta costitutiva
+all’accettazione della nuova Costituzione o alla non riuscita
+della revisione totale.
+
+Art. 5
+Seduta costitutiva, regolamento
+
+1 Il Consiglio di Stato convoca i membri della Costituente alla seduta
+
+costitutiva, presieduta dal membro più giovane.
+2 La Costituente si costituisce da sé ed emana un regolamento. Si
+
+organizza in commissioni, fra cui una commissione di redazione.
 Art. 6
-Fonctionnement
+Funzionamento
 
-1 L’Assemblée constituante dispose d’un secrétariat général, qui lui
+1 La Costituente dispone di un segretariato generale, che le fornisce il
 
-fournit l’appui nécessaire à l’exécution de ses travaux. Le secrétariat
-général est composé d’un secrétaire général, d’un secrétaire-juriste et
-de personnel de secrétariat.
-2 L’Assemblée constituante s’assure le concours d’experts.
-3 Le Grand Conseil vote annuellement, dans le cadre du budget de
+sostegno necessario per l’esecuzione dei lavori. Il segretariato generale
+consta di un segretario generale, di un segretario giurista e di personale
+amministrativo.
+2 La Costituente si avvale della consulenza di esperti.
+3 Il Gran Consiglio stanzia annualmente, nell’ambito del bilancio di
 
-l’Etat, les moyens nécessaires au fonctionnement de l’Assemblée
-constituante.
-4 Les
+previsione dello Stato, i mezzi occorrenti al funzionamento della
+Costituente.
+4 I membri della Costituente hanno diritto alle stesse indennità corri-
 
-membres de l’Assemblée constituante ont droit aux mêmes
-indemnités que les députés au Grand Conseil.
+sposte ai deputati al Gran Consiglio.
 Art. 7
+Relazioni con il
+pubblico
 
-Relation avec le
-public
+1 La Costituente procede ad indagini conoscitive presso gli ambienti e
 
-1 L’Assemblée
+gruppi rappresentativi della vita ginevrina.
+2 Le sedute della Costituente sono pubbliche. Le sedute delle commis-
 
-constituante auditionne les milieux et groupements
-représentatifs de la vie genevoise.
+sioni e i loro processi verbali non sono pubblici.
+3 La Costituente informa periodicamente il pubblico sull’andamento
 
-2 Les séances de l’Assemblée constituante sont publiques. Les séances
-
-de commission et leurs procès-verbaux ne sont pas publics.
-3 L’Assemblée
-
-constituante informe régulièrement le public sur
-l’avancement de ses travaux.
-Art. 8
-
-Relations avec
-les autorités
-
-1 L’Assemblée constituante a le droit de consulter tous les documents
-
-nécessaires à ses travaux.
-2 Elle peut auditionner les membres des autorités cantonales et com-
-
-munales, les magistrats du pouvoir judiciaire et de la Cour des comptes, ainsi que les fonctionnaires de l’Etat et des communes, et leur
-demander des rapports sur des objets précis.
-3 Elle informe régulièrement le Conseil d’Etat et le Grand Conseil sur
-
-l’avancement de ses travaux.
-Art. 9
-Position du
-Conseil d’Etat
-
-1 Les membres du Conseil d’Etat ne peuvent pas être membres de
-
-l’Assemblée constituante.
-2 Ils peuvent assister aux séances avec voix consultative et jouissent du
-
-droit de proposition.
+dei lavori.
 
 53
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
+Art. 8
+Relazioni con le
+autorità
+
+1 La Costituente ha il diritto di consultare tutti i documenti necessari ai
+
+suoi lavori.
+2 Essa può interpellare i membri delle autorità cantonali e comunali, i
+
+magistrati del potere giudiziario e della Corte dei conti, nonché i
+funzionari dello Stato e dei Comuni, e chiedere loro rapporti su oggetti
+determinati.
+3 La Costituente informa periodicamente il Consiglio di Stato e il Gran
+
+Consiglio sull’andamento dei lavori.
+Art. 9
+Posizione del
+Consiglio di
+Stato
+
+1 I membri del Consiglio di Stato non possono far parte della Costitu-
+
+ente.
+2 Possono assistere alle sedute con voto consultivo e hanno diritto di
+
+proposta.
 Art. 10
-Dispositions de
-la constitution
-genevoise
+Disposizioni
+della Costituzione ginevrina
 
-Les dispositions de la constitution de la République et canton de
-Genève concernant la révision totale de la constitution ne sont pas
-applicables pendant la durée de fonction de l’Assemblée constituante.
+Le disposizioni della Costituzione della Repubblica e Cantone di
+Ginevra concernenti la revisione totale della Costituzione non sono
+applicabili fintanto che è in funzione la Costituente.
+
+Entrata in vigore
+
+1 La presente legge costituzionale è sottoposta al Consiglio generale.
+
 Art. 11
+2 Essa
 
-Entrée en
-vigueur
+entra in vigore il giorno dopo essere stata promulgata con
+pubblicazione nel Foglio ufficiale del Cantone.
 
-1 La présente loi constitutionnelle est soumise au Conseil général.
-2 Elle entre en vigueur le lendemain de sa promulgation dans la Feuille
+3 Cessa d’essere in vigore con l’entrata in vigore della nuova Costitu-
 
-d’avis officielle.
-3 Elle cesse d’être en vigueur avec l’entrée en vigueur de la nouvelle
-
-constitution ou en cas d’échec de la révision totale.
+zione o in caso di non riuscita della revisione totale.
 
 54
 
+Ginevra
+
 131.234
 
-Genève
+Indice
+Titolo I Statuto politico
+Sovranità
+Titolo II Dichiarazione dei diritti individuali
+Uguaglianza giuridica
+Parità dei sessi
+Famiglia
+Libertà individuale
+Presunzione d’innocenza
+Foro naturale
+Inviolabilità della proprietà
+Confisca
+Libertà della stampa
+Libertà di domicilio
+Libertà d’insegnamento
+Diritto all’alloggio
+Diritto di petizione
 
-Index des matières
-Les chiffres renvoient aux articles et divisions d’articles de la constitution
-Administration
-– autorités administratives cf. pouvoirs
-– fonctionnaires, employés
-cf. fonctionnaires
-– surveillance cf. surveillance
-– compte rendu au Grand Conseil 82
-– de la justice 130 à 140
-– généralités 130 à 135
-– juridiction des prud’hommes 139, 140
-– liberté individuelle, violation de domicile 12, 13, 38, 39
-– garantie du juge naturel 5
-– confiscation de biens 7
-– élection tacite des magistrats du pouvoir judiciaire et tribunaux de
-prud’hommes 50
-– incompatibilité entre le Grand Conseil
-et l’ordre judiciaire 74
-– exécution des lois 116
-– surveillance des tribunaux 124
-– titres, décorations, etc. 178
-– administration de l’assistance publique
-170
-– administration des établissements publics
-médicaux 1731
-– organisation administrative 174A
-Age
-– condition pour l’électorat 41
-– éligibilité au Grand Conseil 72
-– éligibilité au Conseil d’Etat 104
-Aliénation d’immeubles 80 A
-Amnistie
-– compétence du Grand Conseil 79
-– droit de grâce, compétence du Grand Conseil 77
-Arrestation
-– généralités 12, 13, 38, 39
-– dispositions finales, abrogation de la loi
-sur la liberté individuelle 181a
-Assainissement financier 53 B
-Assemblée constituante 1 à 11 loi cst.
-Assistance publique
-– généralités 168 à 170 B
-– abrogation de l’organisation de 1898, disposition finale 181f
+Art. 1
+Art. 2
+Art. 2 A
+Art. 2 B
+Art. 3
+Art. 4
+Art. 5
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Art. 10 A
+Art. 11
 
-Budget
-– vote du budget, par le Grand Conseil 81
-– dépenses nouvelles 96, 97
-– présentation par le Conseil d’Etat 117
-– budget des services industriels 160
-– contributions financières de l’Etat aux
-transports publics 160 C
-– suppression du budget des cultes 181i
-– financement de l’assistance publique 170
-A
-– financement des établissements publics
-médicaux 1733
-Canton
-– souveraineté 1
-– citoyens cf. citoyens
-– constitution cantonale cf. constitution
-Censure interdiction 8
-Chancellerie d’Etat
-– généralités 118
-– consolidation des résultats des votations et
-dépouillement centralisé 48
-– dépôt d’une initiative 65, 67
-Chasse
-– suppression 178 A
-Cheneviers 158 B1
-Chiens dangereux 178C, 1822
-Citoyen
-– exercice de la souveraineté de l’Etat 1
-– égalité devant la loi 2
-– égalité entre hommes et femmes 2 A
-– droit de suffrage 41
-– privation du droit de suffrage 43
-– exercice du droit de suffrage 46 à 52
-– établissement 9
-Commerce et industrie liberté 9
-Commissions
-– électorale centrale 48
-– délégation du droit de grâce à une commission 77
-– nomination de la commission législative
-88
-– préparation des projets de loi 93
-– commissions temporaires du Conseil
-d’Etat 123
+Titolo III Libertà individuale e inviolabilità del domicilio
+Capitolo I Principi generali
+Libertà individuale
+Inviolabilità del domicilio
+Abrogati
+Arresto personale per debiti
+Capitolo IX Ambito disciplinato dalla legge
+Ambito disciplinato dalla legge
+Titolo IV Qualità di cittadino
+Cittadinanza
+Diritti politici
+Diritto degli stranieri di votare e firmare iniziative e
+referendum in materia comunale
+Privazione dei diritti politici
+
+Art. 12
+Art. 13
+Art. 14 a 37
+Art. 38
+Art. 39
+Art. 40
+Art. 41
+Art. 42
+Art. 43
 
 55
 
 131.234
-– commission administrative de l’assistance
-publique 1701
-– commission d’examen des comptes,
-Grand Conseil 80
-– commission d’examen de l’administration
-de l’Etat, Grand Conseil 82
-– commission spéciale des établissements
-publics médicaux 1731
-Communes
-– organisation des communes
-– communes et autorités 144 à 153
-– ville de Genève 154 à 160
-– pouvoirs de police limités 125 A3
-– rapports entre les communes et les Eglises
-164
-– rapports entre les communes et les Eglises
-164
-– instruction publique 162
-– banque hypothécaire, dividendes 177
-– serment 49
-Comptes, rapports
-– du Conseil d’Etat
-– comptes de l’Etat, examen, publication
-par le Grand Conseil 80
-– administration de l’Etat, examen par le
-Grand Conseil 82
-– présentation au Grand Conseil des comptes et du compte rendu sur l’administration
-117
-– de la cour des comptes 141
-Concordats, traités
-– compétence du Grand Conseil 99
-Confédération
-– canton membre 1
-– serment des Conseillers d’Etat 110
-– relations avec la Confédération 128
-– votations sur le plan fédéral 47
-– élection des députés de Genève au Conseil
-des Etats 51
-Conseil d’Etat
-– élection par le peuple, modalités
-47 à 49
-– composition et élection 101 à 113
-– organisation et attributions 114 à 129
-– autorisation d’enseigner, pour étrangers
-10
-– obligations lors d’un référendum cantonal 58
-– compétence lors d’un référendum
-communal 61 à 63
-– droits des conseillers d’Etat 90
-– compétences lors de l’élaboration de
-lois etc. 92 à 96
-– surveillance des services industriels
-158, 158 A, 160
+
+Costituzioni cantonali
+
+Abrogato
+Servizio militare
+Titolo V Consiglio generale
+Consiglio generale
+Competenze
+Votazioni ed elezioni
+Entrata in funzione. Elezioni complementari. Votazioni
+Candidati eletti. Elezione tacita
+Elezione dei deputati al Consiglio degli Stati
+Disposizioni legislative di esecuzione
+
+Art. 44
+Art. 45
+Art. 46
+Art. 47
+Art. 48
+Art. 49
+Art. 50
+Art. 51
+Art. 52
+
+Titolo VI Referendum e iniziativa
+Capitolo I Referendum cantonale
+In genere
+Referendum obbligatorio in materia fiscale
 
 56
 
-Constitutions cantonales
+Art. 53
+Art. 53 A
 
-– direction de l’assistance publique 168
-– direction des établissements publics
-médicaux 1713, 1731
-– préavis lors d’une demande d’établissement d’une corporation religieuse 176
-– titres, décorations étrangers 178
-– serment 110
-Conseil des Etats
-– élection 51
-– abrogation de la loi sur l’élection 181l
-Conseil général
-– généralités 46 à 52
-Constitution
-– acceptation populaire, lors de révisions
-des constitutions cantonale et fédérale 47
-– revision de la constitution 179
-– nouvelle constitution 1 à 11 loi cst.
-Contrat de prestations
-– transports publics 160 C
-Corporations religieuses, établissement 176
-Cour des comptes 47, 49, 74, 141
-Débats
-– du Grand Conseil, généralités 85 à 100
-– droit des conseillers d’Etat à assister aux
-débats du Grand Conseil 90
-– des conseils municipaux 150, 151
-Déchets
-– traitement par les SIG 1583
-– gestion 160 D5
-Décrets, sentences cf. lois
-Départements
-– du Conseil d’Etat, organisation 119
-Dépenses
-– compétence du Grand Conseil 80
-– dépenses nouvelles 96, 97
-– réduction des dépenses abusives de l’Etat
-174A
-– présentation du budget, par le Conseil
-d’Etat 117
-– référendum cantonal contre la loi sur les
-dépenses 54
-– référendum communal contre une dépense
-nouvelle 60
-– dépenses de la ville de Genève 157
-– dépenses d’un culte 164
+Abrogato
+
+Art. 53 B
+
+Legge finanziaria
+Clausola d’urgenza
+Referendum finanziario
+Esclusione dell’urgenza
+Votazione
+
+Art. 54
+Art. 55
+Art. 56
+Art. 57
+Art. 58
+
+Capitolo II Referendum comunale
+In genere
+Bilancio di previsione
+Clausola d’urgenza
+Votazione
+Termine di referendum
+
+Art. 59
+Art. 60
+Art. 61
+Art. 62
+Art. 63
+
+Capitolo III Iniziativa cantonale
+Principio
+Genere e forma. Iniziativa generica
+Iniziativa costituzionale
+Iniziativa legislativa
+Dichiarazione di nullità
+
+Art. 64
+Art. 65
+Art. 65 A
+Art. 65 B
+Art. 66
 
 131.234
 
-Genève
+Ginevra
 
-Détention cf. liberté individuelle 12, 13, 38,
-39
-Domicile
-– inviolabilité 12, 13, 38, 39
-– généralités cf. établissement
-Droits
-– politiques
-– droit de suffrage 40 à 45
-– acceptation par le peuple obligatoire
-47, 179
-– référendum, initiative cf. référendum,
-initiative
-– élection du Grand Conseil 47, 49, 70
-– élection du Conseil d’Etat 47, 102
-– élection du Conseil des Etats 51
-– éligibilité cf. éligibilité
-– constitutionnels
-– égalité devant la loi 2
-– égalité entre hommes et femmes 2A
-– liberté individuelle 3, 12, 13, 38, 39
-– présomption d’innocence 4
-– inviolabilité du domicile 12, 13, 38, 39
-– droit au juge naturel 5
-– interdiction des tribunaux d’exception
-131
-– garantie de la propriété 6
-– liberté de la presse 8
-– liberté d’établissement 9
-– liberté d’enseignement 10
-– liberté des cultes 164
-– confiscation générale des biens 7
-– droit de pétition 11
-– choix du mode de transport 160 A
-– droit des conseillers d’Etat à assister aux
-débats du Grand Conseil 90
-– droit des magistrats municipaux 151
-– séparation des pouvoirs cf. séparation
-Eau
-– approvisionnement et distribution 158
-Eaux polluées, transport et traitement par les
-SIG 1583
-Egalité
-– devant la loi 2
-– des droits entre hommes et femmes 2A
-Eglise
-– généralités 164 à 167
-– établissement des corporations religieuses
-176
-– enseignement religieux 163
-– suppression du budget des cultes, dispositions finales 181i
+Pronuncia sull’iniziativa
+Procedura e termini
+Voto degli elettori
+Capitolo IV Iniziativa comunale
+Principio
+Modalità
+Dichiarazione di nullità
+Pronuncia sull’iniziativa
+Procedura e termini
+Voto degli elettori
+Disposizioni legislative di esecuzione
 
-Elections, nominations
-– par le peuple
-– Conseil d’Etat 47, 102
-– Grand Conseil 47, 70
-– ordre judiciaire 47, 132
-– cour des comptes 141
-– administration municipale 146
-– conseils municipaux 148
-– conseil administratif (ville de Genève)
-155
-– députés de Genève au Conseil des Etats
-51
-– par le Grand Conseil
-– président, vice-présidents et secrétaires
-du Grand Conseil 87
-– commission législative 88
-– commission de grâce 77
-– juridiction des prud’hommes 140
-– par le Conseil d’Etat
-– constatation du résultat des opérations
-électorales 48
-– président, vice-président du Conseil
-d’Etat 114
-– fonctionnaires, employés 120
-– chancellerie d’Etat 118
-– commissions temporaires 123
-– officiers 126
-– par les employeurs et les salariés
-– juridiction des prud’hommes 140
-Electricité 158
-Eligibilité
-– Grand Conseil 72
-– Conseil d’Etat 104
-– ordre judiciaire 132
-– prud’hommes 140
-– cour des comptes 141
-– conseils municipaux, maires, adjoints,
-conseils administratifs 153a, 155
-– inéligibilité due à la parenté 105
-– réélections possibles
-– Grand Conseil 71
-– Conseil d’Etat 102
-– ordre judiciaire 132
-– conseils municipaux 147
-– réélections impossibles
-– président, vice-président du Grand
-Conseil 87
-– président du Conseil d’Etat 114
-Emprunts
-– compétence du Grand Conseil 80, 81
-– distinction entre recette et emprunt 96
-– distinction entre couverture financière et
-emprunt 97
-– référendum contre un emprunt 54b
-Energie 160 E
+Art. 67
+Art. 67 A
+Art. 68
+Art. 68 A
+Art. 68 B
+Art. 68 C
+Art. 68 D
+Art. 68 E
+Art. 68 F
+Art. 69
 
+Titolo VII Gran Consiglio
+Capitolo I Composizione ed elezione del Gran Consiglio
+In genere
+Elezione e durata del mandato
+Eleggibilità
+Abrogato
+Incompatibilità
+Convalida dell’elezione
+Disposizioni legislative di esecuzione
+Capitolo II Attribuzioni del Gran Consiglio
+Diritto di grazia
+Deliberazioni
+Amnistie
+Entrate e uscite
+Alienazione di beni fondiari
+Voto del bilancio di previsione
+Rendiconto
+Retribuzione dei funzionari
+Mandati imperativi
+Capitolo III Sessioni e modalità di deliberazione del
+Gran Consiglio
+Luogo
+
+Art. 70
+Art. 71
+Art. 72
+Art. 73
+Art. 74
+Art. 75
+Art. 76
+Art. 77
+Art. 78
+Art. 79
+Art. 80
+Art. 80 A
+Art. 81
+Art. 82
+Art. 83
+Art. 84
+
+Art. 85
 57
 
 131.234
 
-Constitutions cantonales
+Costituzioni cantonali
 
-Energie thermique 158
+Sedute ordinarie
+Sedute straordinarie
+Ufficio
+Commissione legislativa
+Iniziativa dei membri del Gran Consiglio
+Diritto dei consiglieri di Stato
+Ritiro di un progetto
+Mozione
+Progetto preparato senza l’intermediazione del Consiglio
+di Stato
+Riesame su richiesta del Consiglio di Stato
+Esclusione della clausola d’urgenza in materia fiscale
+Nuova spesa
+Copertura finanziaria
+Pubblicità della sedute
+Trattati intercantonali e internazionali
+Regolamento
 
-Expropriation 6
+Art. 85 A
+Art. 86
+Art. 87
+Art. 88
+Art. 89
+Art. 90
+Art. 91
+Art. 92
+Art. 93
+Art. 94
+Art. 95
+Art. 96
+Art. 97
+Art. 98
+Art. 99
+Art. 100
 
-Environnement
-– protection 160 D
-– transports publics 160 C
-
-Famille 2 B
-
-Etablissement
-– liberté 9
-– condition pour le droit de suffrage
-– cantonal 40, 48
-– communal 145, 148
-– obligation de service militaire 45
-– des corporations religieuses 176
-Etablissements
-– d’instruction publique 161 à 163
-– d’assistance publique 168 à 170 B
-– chargé de la gestion des services industriels 158
-– chargé de la gestion des transports publics
-160 C
-– publics médicaux 171 à 173
-Etat
-– généralités
-– souveraineté 1
-– instruction publique 161 à 163
-– rapports avec les Eglises à 164 à 67,
-176
-– assistance publique 168 à 170 B
-– fondations de droit public 175
-– banque hypothécaire 177
-– pouvoirs, autorités de l’Etat cf. pouvoirs
-– comptes de l’Etat
-– approbation par le Grand Conseil 80
-– établissement par le Conseil d’Etat 117
-– impôt de l’Etat
-– vote par le Grand Conseil 80
-– interdiction de la clause d’urgence 95
-– référendum contre une loi d’impôt 54a
-– surveillance par l’Etat cf. surveillance
-Etrangers
-– droits politiques en matière communale 42
-– droits politiques des naturalisés 40f
-– enseignement dispensé par des étrangers
-10
-– éligibilité aux prud’hommes 140
-Exclusion, privation
-– droit de suffrage 43
-Exécution
-– pouvoir exécutif 101 à 129
-– exécutif communal 146
-– ville de Genève 155
-– exécution des lois, etc. 116
-– exécution des règlements de police 125
-
+Titolo VIII Consiglio di Stato
+Capitolo I Composizione ed elezione del Consiglio di
+Stato
+In genere
+Modo di elezione e durata del mandato
+Abrogato
+Eleggibilità
+Incompatibilità d’ordine familiare
+Altre incompatibilità
+Decorazioni e pensioni estere
+Abrogato
+Accettazione e sostituzione
+Giuramento
+Entrata in funzione
+Proclama
+Retribuzione
 58
 
-Fonctionnaires
-– nomination, révocation 120
-– organisation des départements, nombre
-d’employés 119
-– cumul de traitements 121
-– surveillance 122
-– incompatibilité avec l’ordre judiciaire 133
-– décorations et titres étrangers 178
-Fonction publique
-– éligibilité cf. éligibilité
-– durée du mandat
-– Grand Conseil 71
-– Conseil d’Etat 102
-– ordre judiciaire 132
-– conseils municipaux 147
-– incompatibilités cf. incompatibilités
-– serment du Conseil d’Etat 110
-– serment 49
-Force armée disposition 126
-Fumée passive 178B
-Gaz 158
-Gestion de l'Etat 174A
-Grand Conseil
-– généralités 70 à 100
-– composition et élection 70 à 76
-– attributions 77 à 84
-– sessions et modes de délibération 85 à
-100
-– compte rendu du Conseil d’Etat 117
-– organisation des départements, approbation du Grand Conseil 119
-– service actif extraordinaire, compte rendu
-au Grand Conseil 127
-– préavis du Conseil d’Etat pour les relations extérieures 128
-– séparation des pouvoirs cf. séparation
-– surveillance cf. surveillance
-– autorisation d’établissement pour une corporation, congrégation religieuse 176
-– titres et décorations étrangers 178
-– serment du Conseil d’Etat, présence du
-Grand Conseil 110
-– serment du Grand Conseil 49
-Hygiène publique et santé 178B
-Impôts
-– vote par le Grand Conseil 80
+Art. 101
+Art. 102
+Art. 103
+Art. 104
+Art. 105
+Art. 106
+Art. 107
+Art. 108
+Art. 109
+Art. 110
+Art. 111
+Art. 112
+Art. 113
 
 131.234
 
-Genève
+Ginevra
 
-– exclusion de la clause d’urgence pour une
-loi d’impôt 95
-– référendum obligatoire en matière d’impôt
-53a
-– référendum contre une loi d’impôt 54a
-– impôts d’Eglise, facultatifs 164
-Incompatibilités
-– Grand Conseil
-– cadres de la fonction publique 74
-– magistratures exécutives et judiciaires
-74
-– Conseil d’Etat
-– fonction publique salariée, activité lucrative, emploi rémunéré, conseiller national ou aux Etats 106, 182
-– titres et décorations étrangers 107
-– Conseil administratif (ville de Genève)
-– fonction publique salariée, activité lucrative ou emploi rémunéré 155
-– ordre judiciaire
-– toute autre activité lucrative 133
-– abrogation de la loi constitutionnelle sur
-l’incompatibilité 181
-Indemnités
-– pour expropriation 6
-Initiative
-– cantonale 64 à 68
-– municipale 68 A à 68 F
-– des membres du Grand Conseil 89
-– des membres du Conseil d’Etat 90
-– revision de la constitution 179
-– votation populaire finale 49
-– abrogation de la loi sur l’initiative 181
-Instruction publique
-– généralités 161 à 163
-Juge
-– généralités cf. tribunaux
-– droit au juge naturel 5
-Juridiction
-– des prud’hommes (juridiction du travail)
-139, 140
-Législature, durée cf. fonction publique
-Logement
-– droit au - 10 A
-– et protection des locataires et des habitants
-160 F
-– référendum obligatoire 53 A
-Lois
-– égalité devant la loi 2
-– votations populaires 48
-– initiative cantonale 64 à 68
+Capitolo II Organizzazione e attribuzioni del Consiglio
+di Stato
+Ufficio presidenziale
+Art. 114
+Potere contingibile urgente
+Art. 115
+Promulgazione e esecuzione delle leggi
+Art. 116
+Bilancio di previsione e rendiconto
+Art. 117
+Amministrazione. Cancelleria dello Stato
+Art. 118
+Organizzazione
+Art. 119
+Funzionari e impiegati
+Art. 120
+Doppia retribuzione
+Art. 121
+Autorità inferiori e precedenze
+Art. 122
+Commissioni temporanee
+Art. 123
+Vigilanza sui tribunali
+Art. 124
+Regolamenti di polizia
+Art. 125
+Abrogato
+Art. 125 A
+Forza armata
+Art. 126
+Servizio attivo straordinario
+Art. 127
+Relazioni esterne
+Art. 128
+Responsabilità
+Art. 129
+Titolo IX Potere giudiziario
+Capitolo I Disposizioni generali
+Separazione
+Tribunali permanenti
+Potere giudiziario
+Incompatibilità
+Abrogato
+Consiglio superiore della magistratura
+Abrogati
+Abrogato
 
-– initiative municipale 68 A à 68 E
-– initiative des membres du Grand Conseil
-89
-– initiative des membres du Conseil d’Etat
-90
-– votation populaire finale 49
-– commission législative 88
-– préparation des projets de lois 93
-– procédure législative au Grand Conseil 85
-à 100
-– promulgation et exécution 116
-– règlements de police 125
-– référendum cantonal 53 à 58
-– référendum municipal 59 à 63
-– abrogation de lois constitutionnelles 181
-Majorité (système majoritaire)
-– élection des candidats (système majoritaire) 50
-– adoption d’une loi par le peuple
-– principe 68
-– lors d’un référendum cantonal 58
-– lors d’un référendum communal 62
-– élection du Conseil d’Etat 102
-– élection des magistrats du pouvoir judiciaire 132
-– élection des prud’hommes 140
-– élection des conseils communaux 148
-– élection des conseils administratifs, maires
-et adjoints 152
-– élection des députés de Genève au Conseil
-des Etats 51
-– revision de la constitution 179, 1 à 11 loi
-cst.
-Militaire
-– service militaire obligatoire 45
-– disposition de la force armée 126
-Motivation
-– du refus d’une motion par le Conseil
-d’Etat 92
-Organisation
-– des services industriels 159
-Parenté
-– au sein du Conseil d’Etat, cas d’inéligibilité 105
-Pénal
-– tribunaux permanents 131
-– loi relative aux mesures pénales applicables aux enfants et adolescents 39d
-Pétition, droit 11
-Peuple
-– souveraineté 1
-– exercice de la souveraineté 46 à 52
+Art. 130
+Art. 131
+Art. 132
+Art. 133
+Art. 134
+Art. 135
+Art. 136 e 137
+Art. 138
 
+Capitolo II Giurisdizione dei probiviri (giurisdizione del
+lavoro)
+Competenza
+Elezione
+
+Art. 139
+Art. 140
 59
 
 131.234
-– acceptation par le peuple, élections
-– généralités 47 à 51
-– matière constitutionnelle 179
-– demandes populaires cf. initiative
-Police
-– règlements de police 125
-– exercice de la - 125 A
-Pouvoirs, autorités
-– exercice de la souveraineté du peuple 1
-– autorités de l’Etat
-– Grand Conseil 70 à 100
-– Conseil d’Etat 101 à 129
-– ordre judiciaire 130 à 140
-– autorités communales 144 à 153
-– ville de Genève 154 à 160
-– séparation des pouvoirs cf. séparation
-– surveillance cf. surveillance
-– serment du Conseil d’Etat 110
-– autorités administratives
-– directions, surveillance des autorités
-intérieures 122
-– division en départements 118
-– chancellerie d’Etat 118 cf. chancellerie
-– organisation 119
-– fonctionnaires cf. fonctionnaires
-Presse, liberté 8
-Propriété
-– garantie 6
-– transferts de propriété par une commune
-166
-Prud’hommes
-– généralités 139, 140
-– abrogation de la loi instituant les
-prud’hommes 181d
-Publication, promulgation
-– délai référendaire, publication d’une loi 53
-Publication
-– délai référendaire, approbation des délibérations des conseils municipaux 63
-– publication des comptes de l’Etat 80
-– promulgation des lois 116
-– promulgation d’un projet préparé sans
-l’intermédiaire du Conseil d’Etat 93
-– délai référendaire, promulgation 30 jours
-après la publication 54
-Publicité
-– débats du Grand Conseil 98
-– débats des conseils communaux 150
-Référendum
-– constitutionnel 47, 49
+
+Corte dei conti
+Abrogati
+
+Costituzioni cantonali
+
+Art. 141
+Art. 142 a 143
+
+Titolo X Organizzazione dei Comuni
+Capitolo I Comuni e autorità comunali
+Limiti territoriali
+Elettori
+Amministrazione
+Consigli comunali
+Elezione
+Composizione
+Pubblicità delle sedute
+Diritti dei municipali, dei sindaci e degli assessori
+Municipali, sindaci e assessori
+Disposizioni legislative di esecuzione
+
+Art. 144
+Art. 145
+Art. 146
+Art. 147
+Art. 148
+Art. 149
+Art. 150
+Art. 151
+Art. 152
+Art. 153
+
+Capitolo II Disposizioni speciali concernenti la città di
+Ginevra
+Consiglio comunale
+Municipio
+Competenze
+Spese
+
+Art. 154
+Art. 155
+Art. 156
+Art. 157
+
+Titolo X A Servizi industriali di Ginevra
+Principi. Scopo. Sede. Nuova vigilanza
+Art. 158
+Capitale di dotazione
+Art. 158 A
+Propriétà. Responsabilità
+Art. 158 B
+Utilizzazione del demanio pubblico e canoni
+Art. 158 C
+Organizzazione
+Art. 159
+Poteri di approvazione del Gran Consiglio e del Consiglio
+di Stato
+Art. 160
+Titolo X B Trasporti
 
 60
 
-Constitutions cantonales
+Capitolo I Libera scelta del modo di trasporto
+Scelta del modo di trasporto
 
-– aboutissement d’une demande de
-référendum 49
-– cantonal 53 à 58
-– en matière d'assainissement financier
-53 B
-– financier 54, 60
-– municipal 59 à 63
-– interdiction de la clause d’urgence 95
-– abrogation de la loi sur le référendum facultatif dans le domaine municipal 181
-– abrogation de la loi sur le référendum facultatif 181c
-– abrogation de la loi sur le référendum financier 181k
-Religion
-– généralités 164 à 167
-– enseignement religieux 163
-– congrégations religieuses, établissements
-176
-Représentation proportionnelle
-– élection du Grand Conseil 70
-– élection des conseils municipaux 148
-Responsabilité
-– du Conseil d’Etat 129
-Revision
-– de la constitution cantonale
-– principe 47
-– mode 179
-– nouvelle constitution 1 à 11 loi cst.
-– de la Constitution fédérale 47
-Séparation des pouvoirs
-– incompatibilités entre les pouvoirs
-– Grand Conseil et cadres de la fonction
-publique 74
-– Grand Conseil et pouvoir exécutif, pouvoir judiciaire 74
-– Conseil d’Etat et fonctions publiques
-salariées 106
-– pouvoir judiciaire et pouvoir législatif,
-pouvoir exécutif 130
-– surveillance cf. surveillance
-– droit des Conseillers d’Etat à assister aux
-séances du Grand Conseil 90
-– droit des conseillers administratifs, maires,
-adjoints à assister aux séances du conseil
-municipal 151
-– ville de Genève 155
-Services industriels 158 à 160
-Soins médicaux 171 à 173
+Art. 160 A
+
+Capitolo II Trasporti privati
+Principi. Obiettivo. Mezzi
+
+Art. 160 B
+
+Ginevra
+
+Capitolo III Trasporti pubblici
+Organizzazione e sviluppo. Obiettivo. Ente di diritto
+pubblico. Contratto di prestazioni. Finanziamento.
+Disposizioni legislative di esecuzione
 
 131.234
 
-Genève
+Art. 160 C
 
-Station de réalimentation de la nappe du
-Genevois 158 B1
-Surveillance
-– par le Grand Conseil
-– administration de l’Etat 82
-– services industriels 160
-– cour des comptes 141
-– par le Conseil d’Etat
-– services industriels 158, 158 A, 160
-– délibérations des conseils communaux
-63
-– autorités inférieures 122
-– tribunaux 124
-– transports publics 160 C
-– assistance publique 168
-– établissements publics médicaux 1713
-– par le Conseil supérieur de la magistrature
-– par les magistrats de l’ordre judiciaire
-135
-Télécommunications
-– prestations des services industriels 1583
-Traités, concordats
-– compétence du Grand Conseil 99
+Titolo X C Protezione dell’ambiente
+Principi. Mezzi. Partecipazione
 
-Transport
-– garantie de la liberté du mode de - 160 A
-– transports privés 160 B
-– transports publics 160 C
-Tribunaux
-– généralités, ordre judiciaire 130 à 140
-– dispositions générales 130 à 135
-– surveillance 124
-– titres, décorations, etc. 178
-– droit au juge naturel 5
-Vote
-– droit des étrangers 42
-– droit de suffrage 41
-– privation 43
-– par correspondance et par la voie électronique 48
-– exercice du droit, Conseil général 46 à 52
-– élections cf. élections
-– votations cf. référendum
-– électeurs communaux 145, 148
-Vote électronique 48
+Art. 160 D
+
+Titolo X D Energia
+Principi
+
+Art. 160 E
+
+Titolo X E Alloggio e protezione degli inquilini e degli
+abitanti
+Art. 160 F
+
+Titolo XI Pubblica educazione
+In genere
+Insegnamento elementare
+Insegnamento religioso
+
+Art. 161
+Art. 162
+Art. 163
+
+Titolo XII Culti
+Libertà di culto
+Organizzazione delle Chiese
+Edifici religiosi
+Tempio di Saint-Pierre
+
+Art. 164
+Art. 165
+Art. 166
+Art. 167
+
+Titolo XIII Assistenza pubblica
+Principio e autorità responsabile
+Organismi
+Ospizio generale
+Copertura del disavanzo
+Disposizioni legislative di esecuzione
+Titolo XIII A Cure mediche e istituti pubblici medici
+Principio e autorità responsabile
+Istituti
+Amministrazione
+Disposizioni legislative di esecuzione
+
+Art. 168
+Art. 169
+Art. 170
+Art. 170 A
+Art. 170 B
+Art. 171
+Art. 172
+Art. 173
+Art. 174
 
 61
 
 131.234
 
+Titolo XIV Disposizioni varie
+Gestione dello Stato
+Organizzazione amministrativa
+Fondazioni di diritto pubblico
+Congregazioni
+Banca cantonale di Ginevra
+Decorazioni e titoli esteri
+Caccia
+Protezione dell’igiene pubblica e della salute; fumo
+passivo
+Cani pericolosi. Divieti e misure di sicurezza
+Titolo XV Modo di revisione
+Procedura
+Abrogato
+Titolo XVI Disposizioni finali
+Clausola abrogatoria
+Disposizioni transitorie
+Revisione totale
+Costituente
+Procedura
+Elezione
+Seduta costitutiva, regolamento
+Funzionamento
+Relazioni con il pubblico
+Relazioni con le autorità
+Posizione del Consiglio di Stato
+Disposizioni della Costituzione ginevrina
+Entrata in vigore
+
 62
+
+Costituzioni cantonali
+
+Art. 174 A
+Art. 174 B
+Art. 175
+Art. 176
+Art. 177
+Art. 178
+Art. 178 A
+Art. 178 B
+Art. 178 C
+Art. 179
+Art. 180
+Art. 181
+Art. 182
+Articolo unico
+Art. 1
+Art. 2
+Art. 3
+Art. 4
+Art. 5
+Art. 6
+Art. 7
+Art. 8
+Art. 9
+Art. 10
+Art. 11
+
+Genève
+131.234
+
+63
+
+131.234
+
+64
 
 Constitutions cantonales
