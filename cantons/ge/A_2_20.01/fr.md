@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 2 20.01"
 title: "Règlement sur les commissions officielles"
 lang: "fr"
-version: "2011-06-23"
-source: "https://www.lexfind.ch/tolv/179746/fr"
+version: "2011-09-29"
+source: "https://www.lexfind.ch/tolv/179747/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31856"
 format: "pdf"
 ---
@@ -87,7 +87,7 @@ r) la commission cantonale de tir;
 s) la commission consultative militaire;
 t) la commission de surveillance des agents en fonds de commerce;
 u) la commission de taxation des agents intermédiaires;
-v) la commission d’examens pour les entreprises de sécurité;
+v) (7)
 w) la commission de suivi de la protection de l'air;
 x) la commission de suivi des projets d'assainissement du bruit des routes;
 y) la commission cantonale de protection contre le bruit;
@@ -198,8 +198,8 @@ Art. 14 Règlement interne
 Une commission peut édicter un règlement interne de fonctionnement lorsque la loi ou le règlement qui l’institue le prévoit.
 Art. 15 Présidence
 La présidence de la commission :
-a) assure la planification des tâches et leur suivi;
 
+a) assure la planification des tâches et leur suivi;
 b) convoque les séances, fixe l’ordre du jour et dirige les débats;
 c) traite les affaires courantes;
 d) représente, cas échéant, la commission.
@@ -267,7 +267,7 @@ Art. 28 Remboursement de frais
 1 Le règlement fixant les débours, frais de représentation et de déplacement et autres dépenses en faveur du personnel de l'administration cantonale, du 21 février 2007, s’applique
 par analogie en ce qui concerne le remboursement aux membres de la commission des frais extraordinaires liés à l’exercice de leur fonction.
 2 Les frais envisagés sont soumis à l’autorité compétente avant d’être engagés.
-3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 5.
+3 Cas échéant, la demande de remboursement est présentée avec les pièces justificatives, conformément à l’article 24, alinéa 6.
 Art. 29 Membres de la fonction publique
 Les dispositions relatives au personnel de l’administration cantonale concernant l’exercice d’une activité accessoire sont applicables.
 Art. 30 Notion d’institution subventionnée
@@ -279,8 +279,8 @@ Chapitre V Information du public
 Art. 31 Conseil d’Etat
 1 Conformément à l’article 4, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les arrêtés de nomination des membres des commissions officielles.
 2 Conformément à l’article 14, alinéa 2, de la loi, le Conseil d’Etat rend publics, par voie électronique, les rapports annuels d’activité des commissions, dans les 4 semaines qui suivent
-leur réception.
 
+leur réception.
 Art. 32 Chancellerie d’Etat et départements
 1 La chancellerie d’Etat établit la liste des commissions officielles, disponible par voie électronique.
 2 A cet effet, la chancellerie d’Etat gère une base de données contenant :
@@ -330,10 +330,12 @@ Entrée en vigueur
 12.01.2011
 06.04.2011
 15.06.2011
+21.09.2011
 
 20.01.2011
 14.04.2011
 23.06.2011
+29.09.2011
 
 Modifications :
 1. n. : 7/k
@@ -343,3 +345,4 @@ a. : 6/k (d. : 6/l-w >> 6/k-v)
 4. n. : 3/y
 5. a. : 4/j, 4/k
 6. n. : 8/t; n.t. : 8/s
+7. a. : 4/v
