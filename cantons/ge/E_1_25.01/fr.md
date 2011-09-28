@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 25.01"
 title: "Règlement d’application de la loi sur l’avance et le recouvrement des pensions alimentaires"
 lang: "fr"
-version: "2009-09-15"
-source: "https://www.lexfind.ch/tolv/175320/fr"
+version: "2011-09-29"
+source: "https://www.lexfind.ch/tolv/175321/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31409"
 format: "pdf"
 ---
@@ -19,12 +19,12 @@ Tableau historique
 du 2 juin 1986
 (Entrée en vigueur : 1 er juillet 1986)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu la loi sur l’avance et le recouvrement des pensions alimentaires, du 22 avril 1977 (ci-après : loi),
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu la loi sur l’avance et le recouvrement des pensions alimentaires, du 22 avril 1977 (ci-après : la loi),
 arrête :
 Art. 1 (8) Organisation
-Le département de la solidarité et de l'emploi, soit pour lui le service cantonal d'avance et de recouvrement des pensions alimentaires (ci-après : le service) est chargé de l'application
-de la loi.
+Le département de la solidarité et de l'emploi, soit pour lui le service cantonal d'avance et de recouvrement des pensions alimentaires (ci-après : service) est chargé de l'application de
+la loi.
 Art. 2 Conditions de domicile
 1 Pour obtenir l’intervention du service, le créancier doit être domicilié ou résider de façon permanente dans le canton.
 2 Le service peut également intervenir, à l’exclusion de versements d’avances, dans le cas où le débiteur est domicilié ou réside de façon permanente dans le canton.
@@ -37,17 +37,16 @@ mais au maximum à 833 F par mois.
 Art. 5 (9) Limites de revenu – avances en faveur des enfants
 Le créancier d'une contribution d'entretien en faveur de son enfant peut bénéficier d'une avance du service si son revenu annuel déterminant ne dépasse pas 125 000 F.
 Art. 5A (9) Limites de revenu – avances en faveur du conjoint ou du partenaire enregistré
-1 Le conjoint, l'ex-conjoint, le partenaire ou l'ex-partenaire enregistré peut bénéficier d'une avance du service si son revenu annuel déterminant ne dépasse pas 43 000 F.
-2 Le conjoint, l'ex-conjoint, le partenaire ou l'ex-partenaire enregistré avec enfant(s) à charge peut bénéficier d'une avance du service si son revenu annuel déterminant ne dépasse pas
+1 Le conjoint, l'ex-conjoint, le partenaire ou l'ex-partenaire enregistrépeut bénéficier d'une avance du service si son revenu annuel déterminant ne dépasse pas 43 000 F.
+2 Le conjoint, l'ex-conjoint, le partenaire ou l'ex-partenaire enregistréavec enfant(s) à charge peut bénéficier d'une avance du service si son revenu annuel déterminant ne dépasse pas
 50 000 F.
-Art. 6 (9) Revenu annuel déterminant
+Art. 6 (11) Revenu annuel déterminant
 1 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005.
-2 Sont déduites du revenu annuel déterminant :
-a) les pensions ou avances reçues pour l'entretien d'un enfant, à concurrence du montant de 673 F par mois fixé à l'article 4, alinéa 1, soit au maximum 8 076 F par an et par
-enfant;
-b) les pensions ou avances reçues pour le conjoint, l'ex-conjoint, le partenaire ou l'ex-partenaire enregistré, à concurrence du montant de 833 F par mois fixé à l'article 4, alinéa 2,
-soit au maximum 9 996 F par an.
-3 A la demande du service, le bénéficiaire fournit toutes les pièces nécessaires à l'établissement de sa situation financière.
+2 Pour le calcul des limites de revenu figurant à l'article 5, les pensions ou avances reçues pour l'entretien d'un enfant sont déduites du revenu annuel déterminant, à concurrence du
+montant de 673 F par mois fixé à l'article 4, alinéa 1, soit au maximum 8 076 F par an et par enfant.
+3 Pour le calcul des limites de revenu figurant à l'article 5A, les pensions ou avances reçues pour le conjoint, l'ex-conjoint, le partenaire ou l'ex-partenaire enregistré sont déduites du
+revenu annuel déterminant, à concurrence du montant de 833 F par mois fixé à l'article 4, alinéa 2, soit au maximum 9 996 F par an.
+4 A la demande du service, le bénéficiaire fournit toutes les pièces nécessaires à l'établissement de sa situation financière.
 Art. 7 Récupération
 Le service entreprend les démarches en vue de récupérer les pensions dès qu’il a versé la première avance.
 Art. 8 Remboursement des frais
@@ -55,35 +54,26 @@ Les frais de poursuite, y compris ceux de la procédure en mainlevée, sont avan
 bénéficiaire.
 Art. 8A (10) Emoluments
 Le service est autorisé à percevoir les émoluments suivants :
-a)
-copie de documents :
-1°
-par photocopie de page ou fraction de page
-2°
-à partir de la 11 e page, par page
-b)
-c)
-d)
+a) copie de documents :
+1° par photocopie de page ou fraction de page
 
 2F
+
+2° à partir de la 11 e page, par page
+
 1F
 
-duplicata, par document
-document ou attestation spécifique, par document
-relevé de compte :
-1°
-par relevé portant sur une période à compter du 1 er janvier 2003
+b) duplicata, par document
 
 10 F
+
+c) document ou attestation spécifique, par document
+
 10 F
 
-2°
-
-40 F
-
-par relevé comprenant une période antérieure au 1 er janvier 2003
-
-20 F
+d) relevé de compte :
+1° par relevé portant sur une période à compter du 1 er janvier 2003 20 F
+2° par relevé comprenant une période antérieure au 1 er janvier 2003 40 F
 
 Art. 9 Représentant légal
 Le représentant légal visé par l’article 11A de la loi est celui qui assume une obligation légale d’entretien.
@@ -125,6 +115,7 @@ Entrée en vigueur
 20.12.2006
 01.12.2008
 07.09.2009
+21.09.2011
 
 01.01.1988
 01.01.1989
@@ -136,6 +127,7 @@ Entrée en vigueur
 01.01.2007
 01.01.2009
 15.09.2009
+29.09.2011
 
 Modifications :
 1. n.t. : 4/1, 5/1-2
@@ -148,3 +140,4 @@ Modifications :
 8. n. : 5A, 6, 12; n.t. : 1, 4, 5
 9. n.t. : 4, 5, 5A, 6
 10. n. : 8A
+11. n.t. : 6
