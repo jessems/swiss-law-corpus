@@ -4,8 +4,8 @@ sr: "131.217"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga"
 title: "Constitution du canton de Glaris, du 1<sup>er</sup> mai 1988"
 lang: "fr"
-version: "2010-06-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga/20100608/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-3_730_706_654_fga-20100608-fr-pdf-a.pdf"
+version: "2011-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/3_730_706_654_fga/20110929/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1989-3_730_706_654_fga-20110929-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 du canton de Glaris
-du 1er mai 1988 (Etat le 8 juin 2010)
+du 1er mai 1988 (Etat le 29 septembre 2011)
 
 Préambule
 Le peuple du canton de Glaris,
@@ -708,25 +708,21 @@ tous les cas en apprécier les conséquences financières et, si nécessaire, cr
 couverture complémentaire.
 2 Elles doivent présenter les indications et propositions y relatives dans les projets.
 
-Art. 55
+Art. 5521
 
-Péréquation financière
+Contribution des cantons et des communes à l’exécution des tâches
 
-1 Des contributions cantonales à affectation spéciale, échelonnées en fonction de la
+1 Le canton soutient les communes dans l’exécution de leurs tâches en leur allouant,
 
-capacité financière des communes, ainsi que des contributions générales en faveur
-des communes à faible capacité financière sont allouées conformément à la loi en
-vue d’atténuer les différences de charge fiscale entre les communes et de soutenir ces
-dernières dans l’accomplissement de leurs tâches. Ces contributions sont prélevées
-sur le produit des impôts cantonaux ou sont mises directement à la charge des communes à forte capacité financière.
-2 La
+dans le cadre des dispositions légales prévues, des indemnités et des aides financières à affectation spéciale.
+2 La loi peut obliger les communes à fournir des prestations en espèces ou en nature
 
-loi peut obliger les communes à verser des contributions pour financer
-l’exécution de tâches d’intérêt commun du canton ou des communes.
+pour financer l’exécution de tâches d’intérêt commun du canton ou des communes.
 
 18
 19
 20
+21
 
 Accepté par la landsgemeinde du 3 mai 2009. Garanti par l’Ass. féd. le 8 juin 2010
 (FF 2010 3977 art. 1 ch. 1 1957).
@@ -734,12 +730,20 @@ Accepté par la landsgemeinde du 2 mai 2004. Garanti par l’Ass. féd. le 6 oct
 (FF 2005 5625 art. 1 ch. 1 2715).
 Accepté par la landsgemeinde du 7 mai 2006. Garanti par l’Ass. féd. le 18 juin 2007
 (FF 2007 4689 art. 1 ch. 3 581).
+Accepté par la landsgemeinde du 2 mai 2010. Garanti par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
 
 11
 
 131.217
+Art. 55a22
 
 Constitutions cantonales
+
+Péréquation financière
+
+La péréquation financière comprend la péréquation des ressources et la compensation des charges. Les communes financent la péréquation des ressources, le canton
+finance la compensation des charges. La loi règle les détails.
 
 Chapitre 3
 Section 1
@@ -753,7 +757,7 @@ Conditions du droit de vote
 
 1 Ont le droit de vote dans le canton et dans la commune tous les citoyens suisses qui
 
-y sont domiciliés et qui ont atteint l’âge de 16 ans révolus.21
+y sont domiciliés et qui ont atteint l’âge de 16 ans révolus.23
 2 Est exclu du droit de vote celui qui est interdit pour cause de maladie mentale ou de
 
 faiblesse d’esprit.
@@ -766,7 +770,7 @@ Etendue du droit de vote
 
 1 En matière cantonale, tout citoyen actif a le droit:
 
-a.22 de prendre part, en tant qu’électeur et, à partir de l'âge de 18 ans, en tant que
+a.24 de prendre part, en tant qu’électeur et, à partir de l'âge de 18 ans, en tant que
 candidat, aux élections qui ont lieu à la Landsgemeinde ou par la voie des
 urnes;
 b.
@@ -784,12 +788,32 @@ canton de Glaris et des cantons voisins.
 
 2 En matière communale, tout citoyen actif a le droit:
 
-a.23 de participer, en tant qu’électeur et, à partir de l'âge de 18 ans, en tant que
+a.25 de participer, en tant qu’électeur et, à partir de l'âge de 18 ans, en tant que
 candidat, aux élections qui ont lieu à l’assemblée communale ou par la voie
 des urnes;
 b.
 
+22
+23
+24
+25
+
+12
+
 de faire des propositions à l’intention de l’assemblée communale;
+
+Accepté par la landsgemeinde du 2 mai 2010. Garanti par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
+Accepté par la landsgemeinde du 6 mai 2007. Garanti par l’Ass. féd. le 12 juin 2008
+(FF 2008 5263 art. 1 ch. 2 1265).
+Acceptée par la landsgemeinde du 6 mai 2007. Garantie par l’Ass. féd. le 12 juin 2008
+(FF 2008 5263 art. 1 ch. 2 1265).
+Acceptée par la landsgemeinde du 6 mai 2007. Garantie par l’Ass. féd. le 12 juin 2008
+(FF 2008 5263 art. 1 ch. 2 1265).
+
+Glaris
+
+131.217
 
 c.
 
@@ -803,27 +827,7 @@ Initiatives («Memorialsanträge»)
 1 Tout citoyen actif a le droit, seul ou en commun avec d’autres citoyens actifs, de
 
 déposer des initiatives («Memorialsanträge») à l’intention de la Landsgemeinde. Les
-communes et leurs organes directeurs disposent du même droit.24
-21
-22
-23
-24
-
-12
-
-Accepté par la landsgemeinde du 6 mai 2007. Garanti par l’Ass. féd. le 12 juin 2008
-(FF 2008 5263 art. 1 ch. 2 1265).
-Acceptée par la landsgemeinde du 6 mai 2007. Garantie par l’Ass. féd. le 12 juin 2008
-(FF 2008 5263 art. 1 ch. 2 1265).
-Acceptée par la landsgemeinde du 6 mai 2007. Garantie par l’Ass. féd. le 12 juin 2008
-(FF 2008 5263 art. 1 ch. 2 1265).
-Accepté par la landsgemeinde du 6 mai 2007. Garanti par l’Ass. féd. le 12 juin 2008
-(FF 2008 5263 art. 1 ch. 2 1265).
-
-131.217
-
-Glaris
-
+communes et leurs organes directeurs disposent du même droit.26
 2 Une initiative peut concerner tout objet qui relève de la compétence de la landsge-
 
 meinde; elle ne doit rien contenir qui soit contraire au droit fédéral ou, à moins
@@ -852,7 +856,7 @@ déposées avec son avis concernant leur recevabilité juridique.
 
 nence; sont pertinentes les initiatives recevables qui recueillent au moins dix voix. Il
 n’existe pas de voie de recours cantonale contre les décisions du Grand Conseil
-concernant la recevabilité juridique.25
+concernant la recevabilité juridique.27
 3 Le Grand Conseil soumet les initiatives au plus tard à la seconde landsgemeinde
 
 suivant la décision relative à leur pertinence.
@@ -869,6 +873,20 @@ Droit de pétition
 2 L’autorité à laquelle la pétition ou la requête est adressée est tenue d’y répondre
 dans le cadre de sa compétence ou de la transmettre à l’autorité compétente.
 
+26
+27
+
+Accepté par la landsgemeinde du 6 mai 2007. Garanti par l’Ass. féd. le 12 juin 2008
+(FF 2008 5263 art. 1 ch. 2 1265).
+Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 1 981).
+
+13
+
+131.217
+
+Constitutions cantonales
+
 Section 2
 
 La landsgemeinde
@@ -879,18 +897,7 @@ Rôle de la landsgemeinde
 
 La landsgemeinde est l’assemblée des citoyens actifs du canton. Elle constitue
 l’organe suprême du canton.
-
-25
-
-Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 1 981).
-
-13
-
-131.217
 Art. 62
-
-Constitutions cantonales
 
 Mémorial de la landsgemeinde
 
@@ -939,6 +946,13 @@ ancien en fonction.
 2 Le landamman ouvre la landsgemeinde par une allocution. Les participants qui
 
 possèdent le droit de vote sont ensuite assermentés.
+
+14
+
+131.217
+
+Glaris
+
 Art. 65
 
 Débats
@@ -949,13 +963,6 @@ forment la base des débats; les débats ne peuvent pas porter sur d’autres ob
 2 Chaque participant habilité à voter a le droit de proposer, de soutenir, de modifier,
 
 de rejeter, de reporter ou de renvoyer des projets.
-
-14
-
-131.217
-
-Glaris
-
 3 Les propositions de modification doivent avoir un lien de connexité matérielle avec
 
 l’objet en discussion.
@@ -997,15 +1004,25 @@ a.
 
 pour élire le landamman et le landesstatthalter;
 
-b.26
-
-pour élire les présidents des tribunaux et les autres juges;
-
+b.28 pour élire les présidents des tribunaux et les autres juges;
 c.
 
-pour élire le procureur et le juge d’instruction.
+28
+29
 
-Art. 6927
+... 29
+
+Acceptée par la landsgemeinde du 2 mai 2004. Garantie par l’Ass. féd. le 6 oct. 2005
+(FF 2005 5625 art. 1 ch. 1 2715).
+Abrogée par la landsgemeinde du 2 mai 2010. Garantie par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
+
+15
+
+131.217
+Art. 6930
+
+Constitutions cantonales
 
 Attributions législatives et autres compétences
 
@@ -1017,22 +1034,8 @@ importantes.
 
 a.
 
-26
-27
-
 pour approuver les concordats et les autres traités, lorsque ceux-ci concernent
 un objet relevant de la constitution ou de la loi ou entraînant une dépense selon la let. b;
-
-Acceptée par la landsgemeinde du 2 mai 2004. Garantie par l’Ass. féd. le 6 oct. 2005
-(FF 2005 5625 art. 1 ch. 1 2715).
-Accepté par la landsgemeinde du 5 mai 2002. Garanti par l’Ass. féd. le 24 sept. 2003
-(FF 2003 6299 art. 1 ch. 3 2999).
-
-15
-
-131.217
-
-Constitutions cantonales
 
 b.
 
@@ -1084,6 +1087,17 @@ Conseil des Etats
 Les citoyens actifs élisent les deux membres du Conseil des Etats par la voie des
 urnes, au système majoritaire.
 
+30
+
+16
+
+Accepté par la landsgemeinde du 5 mai 2002. Garanti par l’Ass. féd. le 24 sept. 2003
+(FF 2003 6299 art. 1 ch. 3 2999).
+
+131.217
+
+Glaris
+
 Chapitre 4
 
 Dispositions générales applicables aux autorités
@@ -1093,21 +1107,14 @@ Art. 73
 Séparation des pouvoirs
 
 Les pouvoirs législatif, exécutif et judiciaire sont, quant au principe, séparés.
-
-16
-
-131.217
-
-Glaris
-
-Art. 7428
+Art. 7431
 
 Eligibilité
 
 1 Tout citoyen actif est éligible comme député au Grand Conseil, comme conseiller
 
 d’Etat ou comme juge, comme député au Conseil des Etats ou comme membre
-d’autres autorités cantonales ou communales à partir de l’âge de 18 ans.29
+d’autres autorités cantonales ou communales à partir de l’âge de 18 ans.32
 2 Pour certaines autorités, la loi peut prévoir d’autres conditions d’éligibilité.
 3 La loi ou une ordonnance du Grand Conseil peut autoriser des personnes ne dispo-
 
@@ -1118,16 +1125,17 @@ Incompatibilités
 
 1 Les membres du Conseil d’Etat, des tribunaux ainsi que les employés cantonaux
 
-désignés dans la loi ne peuvent pas faire partie du Grand Conseil.30
+désignés dans la loi ne peuvent pas faire partie du Grand Conseil.33
 2 Un conseiller d’Etat ne peut être membre d’un tribunal. Il ne peut pas non plus être
+
 membre d’une autorité communale, des Chambres fédérales, ni être employé ou
-enseignant du canton ou d’une commune.31
+enseignant du canton ou d’une commune.34
 3 Un juge administratif ne peut ni faire partie d’une autre autorité cantonale ni être
 
-employé du canton. Il ne peut pas non plus être membre d’une autorité communale.32
+employé du canton. Il ne peut pas non plus être membre d’une autorité communale.35
 4 Un membre d’une commission administrative ne peut être employé du canton. La
 
-loi peut prévoir d’autres incompatibilités pour certaines commissions de recours.33
+loi peut prévoir d’autres incompatibilités pour certaines commissions de recours.36
 5 La loi détermine quelles sont les activités qui ne sont pas compatibles avec les
 
 tâches d’une autorité judiciaire ou d’une autorité chargée de la poursuite pénale.
@@ -1139,16 +1147,13 @@ Exclusion pour cause de parenté
 
 liées par un partenariat enregistré, des grands-parents et leurs petits-enfants, des
 beaux-frères ou des belles-sœurs, ainsi que des beaux-parents et leurs beaux-fils et
-leurs belles-filles ne peuvent faire partie de la même autorité cantonale ou communale.34
-2 Cette prescription ne s’applique pas au Grand Conseil.
 
-28
-29
-30
 31
 32
 33
 34
+35
+36
 
 Accepté par la landsgemeinde du 2 mai 2004. Garanti par l’Ass. féd. le 6 oct. 2005
 (FF 2005 5625 art. 1 ch. 1 2715).
@@ -1162,15 +1167,17 @@ Accepté par la landsgemeinde du 2 mai 2004. Garanti par l’Ass. féd. le 6 oct
 (FF 2005 5625 art. 1 ch. 1 2715).
 Accepté par la landsgemeinde du 2 mai 2004. Garanti par l’Ass. féd. le 6 oct. 2005
 (FF 2005 5625 art. 1 ch. 1 2715).
-Accepté par la landsgemeinde du 7 mai 2006. Garanti par l’Ass. féd. le 18 juin 2007
-(FF 2007 4689 art. 1 ch. 3 581).
 
 17
 
 131.217
-Art. 77
 
 Constitutions cantonales
+
+leurs belles-filles ne peuvent faire partie de la même autorité cantonale ou communale.37
+2 Cette prescription ne s’applique pas au Grand Conseil.
+
+Art. 77
 
 Récusation - Obligation de se retirer
 
@@ -1179,26 +1186,27 @@ Récusation - Obligation de se retirer
 peuvent pas participer à la décision.
 2 Les prescriptions légales plus strictes sont réservées.
 
-Art. 7835
+Art. 7838
 
 Période de fonction et reconduction
 
 1 La période de fonction applicable aux membres des autorités et aux fonctionnaires
 
 du canton et des communes est de quatre ans.
-2 Elle commence le 1er juillet, sous réserve des exceptions suivantes: pour le Grand
+2 Elle [la période de fonction] commence le 1er juillet, sous réserve des exceptions
 
-Conseil, elle commence lors de la séance constitutive, pour les autres membres du
-Conseil d’Etat ainsi que pour les juges, lors de la landsgemeinde. La période de
-fonction des députés au Conseil des Etats commence lors de la séance constitutive
-qui suit le renouvellement intégral du Conseil national.
+suivantes: pour le Grand Conseil, elle commence lors de la séance constitutive, pour
+les membres du Conseil d’Etat, lors de la landsgemeinde. La période de fonction des
+députés au Conseil des Etats commence lors de la séance constitutive qui suit le
+renouvellement intégral du Conseil national. 39
 3 La reconduction est possible à l’expiration de la période de fonction.
 4 Sont réservées les prescriptions relatives au landamman, au landesstatthalter, au
 
 président et au vice-président du Grand Conseil.
 5 Les membres du Conseil d’Etat, les deux députés au Conseil des Etats ainsi que les
 
-présidents de tribunal et les juges doivent quitter leurs fonctions pour la landsgemeinde qui suit le jour où ils atteignent l’âge de 65 ans révolus.
+présidents de tribunal et les autres juges doivent quitter leurs fonctions pour la landsgemeinde ou pour la fin du mois de juin qui suit le jour où ils atteignent l’âge de 65
+ans. 40
 Art. 79
 
 Quorum
@@ -1215,6 +1223,26 @@ Information du public
 Les autorités informent à temps le corps électoral sur les objets soumis à votation,
 régulièrement sur les questions de fond, et suffisamment tôt sur les problèmes et les
 projets importants.
+37
+38
+39
+40
+
+18
+
+Accepté par la landsgemeinde du 7 mai 2006. Garanti par l’Ass. féd. le 18 juin 2007
+(FF 2007 4689 art. 1 ch. 3 581).
+Accepté par la landsgemeinde du 2 mai 2004. Garanti par l’Ass. féd. le 6 oct. 2005
+(FF 2005 5625 art. 1 ch. 1 2715).
+Accepté par la landsgemeinde du 2 mai 2010. Garantie par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
+Accepté par la landsgemeinde du 2 mai 2010. Garantie par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
+
+131.217
+
+Glaris
+
 Art. 81
 
 Droit d’urgence
@@ -1224,18 +1252,6 @@ Droit d’urgence
 nement ou de graves pénuries auxquelles l’économie ne peut pas remédier ellemême, ainsi qu’en cas de catastrophe ou de guerre, la loi peut accorder au Grand
 Conseil ou au Conseil d’Etat, pour une durée limitée, des attributions qui dérogent
 aux règles de la présente constitution.
-
-35
-
-18
-
-Accepté par la landsgemeinde du 2 mai 2004. Garanti par l’Ass. féd. le 6 oct. 2005
-(FF 2005 5625 art. 1 ch. 1 2715).
-
-131.217
-
-Glaris
-
 2 Aussitôt que les circonstances le permettent, le Conseil d’Etat fait rapport au Grand
 
 Conseil sur les mesures prises et celui-ci fait, de son côté, rapport à la landsgemeinde.
@@ -1250,7 +1266,7 @@ Art. 82
 
 Rôle et mission du Grand Conseil
 
-1 Le Grand Conseil est le parlement du canton. Il compte 60 membres.36
+1 Le Grand Conseil est le parlement du canton. Il compte 60 membres.41
 2 Il
 
 est la plus haute autorité de surveillance du canton sur le gouvernement,
@@ -1262,7 +1278,7 @@ autres décisions de cette dernière.
 4 Il édicté des ordonnances, prend des décisions dans les domaines administratif et
 
 financier et statue sur les planifications importantes ou de portée générale.
-Art. 8337
+Art. 8342
 
 Bureau du Grand Conseil
 
@@ -1286,9 +1302,8 @@ Séances
 3 Des séances à huis clos ne peuvent avoir lieu que si deux tiers des membres pré-
 
 sents le décident par un vote secret.
-
-36
-37
+41
+42
 
 Accepté par la landsgemeinde du 4 mai 2008.
 Accepté par la landsgemeinde du 1er mai 2005. Garanti par l’Ass. féd. le 12 juin 2006
@@ -1301,18 +1316,18 @@ Art. 86
 
 Constitutions cantonales
 
-Ordonnance du Grand Conseil38
+Ordonnance du Grand Conseil43
 
 1 Le Grand Conseil règle par ordonnance son organisation, ses séances, la procédure
 
 de délibération, l’élection et l’organisation des commissions ainsi que les droits et les
-obligations des membres du Grand Conseil.39
+obligations des membres du Grand Conseil.44
 2 Les modifications constitutionnelles, les lois et les ordonnances font l’objet d’une
 
 deuxième lecture.
 3 Les députés au Grand Conseil délibèrent et votent sans instructions.
 
-Art. 86a40
+Art. 86a45
 
 Droit à l'information
 
@@ -1320,13 +1335,13 @@ Droit à l'information
 
 taires, d’exiger des départements, de la chancellerie d’Etat, des autres autorités
 responsables de tâches administratives et des tribunaux des informations concernant
-les questions juridiques ou techniques qui ne tombent pas sous le secret de fonction.41
+les questions juridiques ou techniques qui ne tombent pas sous le secret de fonction.46
 2 Les commissions du Grand Conseil obtiennent des renseignements sur les dossiers
 
 ou y ont accès lorsque l’exécution de leurs tâches l’exige. Dans des cas motivés, le
 Conseil d’Etat peut délier du secret de fonction l’un de ses membres, un employé
 cantonal ou un enseignant du canton. De même, la commission de gestion des tribunaux peut, dans des cas motivés, délier du secret de fonction un membre ou un
-employé d’un tribunal pour des questions relevant de l’administration de la justice.42
+employé d’un tribunal pour des questions relevant de l’administration de la justice.47
 3 Lorsque le Grand Conseil, afin de faire la lumière sur des événements importants,
 
 institue une commission d’enquête, celle-ci peut obtenir toutes les informations
@@ -1334,19 +1349,19 @@ nécessaires du Conseil d’Etat, des tribunaux – pour les questions relevant 
 l’administration de la justice – et des autorités communales – pour les questions
 relevant de la collaboration entre canton et communes. Les membres des autorités
 ainsi que les employés et enseignants du canton et des communes sont tenus de la
-renseigner, même sur des constatations qui relèvent du secret de fonction. Les particuliers peuvent être entendus conformément à la loi sur la juridiction administrative.43
+renseigner, même sur des constatations qui relèvent du secret de fonction. Les particuliers peuvent être entendus conformément à la loi sur la juridiction administrative.48
 Art. 87
 
 Participation du Conseil d’Etat
 
 Les membres du Conseil d’Etat participent avec voix consultative aux séances du
 Grand Conseil et, selon les besoins, aux séances de ses commissions.
-38
-39
-40
-41
-42
 43
+44
+45
+46
+47
+48
 
 20
 
@@ -1374,10 +1389,11 @@ Attributions en matière électorale
 1 Le Grand Conseil élit les membres des autorités et des commissions ainsi que les
 
 employés de l’Etat dans la mesure où la législation le prévoit; en outre, il nomme les
-commandants des bataillons cantonaux.44
-2 Il est de plus compétent pour élire l’avocat des mineurs et les défenseurs d’office.45
+commandants des bataillons cantonaux.49
+2 Il [le Grand Conseil] est de plus compétent pour élire les procureurs, les avocats
 
-Art. 8946
+des mineurs et les défenseurs d’office. Il nomme ensuite le procureur général. 50
+Art. 8951
 
 Législation
 
@@ -1419,14 +1435,14 @@ a.
 d’établir le budget, d’examiner et d’approuver les comptes de l’Etat ainsi que
 d’approuver le plan financier;
 
-b.47 de statuer sur toutes les dépenses uniques, non déterminées et relatives au
+b.52 de statuer sur toutes les dépenses uniques, non déterminées et relatives au
 même objet, qui ne dépassent pas 1 million de francs, ainsi que sur toutes les
 dépenses périodiques non déterminées et relatives au même objet, qui ne dépassent pas 200 000 francs par année;
 
-44
-45
-46
-47
+49
+50
+51
+52
 
 c.
 
@@ -1440,8 +1456,8 @@ de statuer sur la souscription ou le renouvellement d’emprunts à long terme.
 
 Accepté par la landsgemeinde du 5 mai 2002. Garanti par l’Ass. féd. le 24 sept. 2003
 (FF 2003 6299 art. 1 ch. 3 2999).
-Acceptée par la landsgemeinde du 2 mai 2004. Garanti par l’Ass. féd. le 6 oct. 2005
-(FF 2005 5625 art. 1 ch. 1 2715).
+Accepté par la landsgemeinde du 2 mai 2010. Garantie par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
 Accepté par la landsgemeinde du 5 mai 2002. Garanti par l’Ass. féd. le 24 sept. 2003
 (FF 2003 6299 art. 1 ch. 3 2999).
 Acceptée par la landsgemeinde du 5 mai 2002. Garantie par l’Ass. féd. le 24 sept. 2003
@@ -1480,7 +1496,7 @@ e.
 
 d’octroyer les concessions dans la mesure où la loi n’en dispose pas autrement;
 
-f.48 de fixer les traitements et les indemnités journalières ainsi que les prestations
+f.53 de fixer les traitements et les indemnités journalières ainsi que les prestations
 sociales versés aux membres des autorités, aux employés du canton ainsi
 qu’aux enseignants du canton et des communes;
 g.
@@ -1496,8 +1512,10 @@ i.
 d’ordonner la mise sur pied des troupes cantonales lorsque l’ordre public est
 troublé dans le canton ou lorsqu’il y a un danger extérieur;
 
-k.49 d’approuver les comptes et les rapports d’activité de l’Assurance de choses
-cantonale.
+k.
+
+... 54
+
 Art. 92
 
 Participation à la vie politique fédérale
@@ -1524,15 +1542,15 @@ Le Grand Conseil peut déléguer ses attributions au Conseil d’Etat à conditi
 l’habilitation se limite à un domaine déterminé et que son but et son étendue soient
 définis de façon précise.
 
-48
-49
+53
+54
 
 22
 
 Acceptée par la landsgemeinde du 5 mai 2002. Garantie par l’Ass. féd. le 24 sept. 2003
 (FF 2003 6299 art. 1 ch. 3 2999).
-Accepté par la landsgemeinde du 3 mai 2009. Garanti par l’Ass. féd. le 8 juin 2010
-(FF 2010 3977 art. 1 ch. 1 1957).
+Abrogée par la landsgemeinde du 2 mai 2010. Garantie par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
 
 131.217
 
@@ -1542,7 +1560,7 @@ Section 2
 Conseil d’Etat et administration cantonale
 Sous-section 1
 Conseil d’Etat
-Art. 9450
+Art. 9455
 
 Rôle et mission du Conseil d’Etat
 
@@ -1560,7 +1578,7 @@ de la Confédération, assume des responsabilités dans les domaines de l’exé
 lois et de la justice administrative, surveille conformément à la loi les communes
 ainsi que les autres titulaires de tâches publiques et veille à ce que soit assurée la
 liaison entre les autorités et le public.
-Art. 9551
+Art. 9556
 
 Système collégial et départemental
 
@@ -1580,7 +1598,7 @@ d’Etat.
 2 Il dirige la planification, la coordination et l’information au sein du Conseil d’Etat.
 3 Le landesstatthalter est le remplaçant du landamman.
 
-Art. 9752
+Art. 9757
 
 Election du landamman et du landesstatthalter
 
@@ -1589,9 +1607,9 @@ Election du landamman et du landesstatthalter
 qui les choisit parmi les membres du Conseil d’Etat. Leur période de fonction débute
 avec la landsgemeinde.
 
-50
-51
-52
+55
+56
+57
 
 Accepté par la landsgemeinde du 2 mai 2004. Garanti par l’Ass. féd. le 6 oct. 2005
 (FF 2005 5625 art. 1 ch. 1 2715).
@@ -1610,7 +1628,7 @@ Constitutions cantonales
 3 Au bout de deux ans, le landamman sortant ne peut être ni réélu landamman, ni élu
 
 landesstatthalter et le landesstatthalter sortant ne peut être élu que landamman.
-Art. 9853
+Art. 9858
 
 Compétences en matière de nominations
 
@@ -1628,7 +1646,7 @@ a.
 pour élaborer des projets d’actes législatifs et de décisions à l’intention du
 Grand Conseil et de la landsgemeinde ainsi que pour procéder aux consultations au sujet de ces projets;
 
-b.54 pour édicter des ordonnances d’exécution et des ordonnances administratives, et pour édicter les ordonnances que la landsgemeinde ou le Grand
+b.59 pour édicter des ordonnances d’exécution et des ordonnances administratives, et pour édicter les ordonnances que la landsgemeinde ou le Grand
 Conseil l’habilite à prendre;
 c.
 
@@ -1653,14 +1671,14 @@ a.
 d’élaborer le projet de budget, de tenir les comptes de l’Etat et d’établir le
 plan financier;
 
-b.55 de statuer sur toutes les dépenses uniques, non déterminées et relatives au
+b.60 de statuer sur toutes les dépenses uniques, non déterminées et relatives au
 même objet, qui ne dépassent pas 200 000 francs, et sur toutes les dépenses
 périodiques non déterminées et relatives au même objet, qui ne dépassent pas
 40 000 francs par année;
 
-53
-54
-55
+58
+59
+60
 
 24
 
@@ -1694,15 +1712,15 @@ Art. 101
 Autres compétences
 
 Il incombe au Conseil d’Etat:
-a.56 d’appliquer la constitution, d’exécuter les lois, les ordonnances et les traités,
+a.61 d’appliquer la constitution, d’exécuter les lois, les ordonnances et les traités,
 pour autant que cela ne relève pas de la compétence d’autres organes;
-b.57 d’exécuter les décisions, arrêts et jugements d’autres autorités cantonales
+b.62 d’exécuter les décisions, arrêts et jugements d’autres autorités cantonales
 dans la mesure où des organes spéciaux ne sont pas compétents à cet effet;
 c.
 
 de diriger et de surveiller les services publics cantonaux;
 
-d.58 de statuer sur les recours de droit administratif, pour autant que la législation
+d.63 de statuer sur les recours de droit administratif, pour autant que la législation
 le prévoie;
 e.
 
@@ -1736,9 +1754,9 @@ mun et en veillant à ce que son action soit conforme au droit, efficace et éco
 
 procédure administrative et la procédure de recours en matière administrative.
 
-56
-57
-58
+61
+62
+63
 
 Acceptée par la landsgemeinde du 2 mai 2004. Garantie par l’Ass. féd. le 6 oct. 2005
 (FF 2005 5625 art. 1 ch. 1 2715).
@@ -1750,7 +1768,7 @@ Acceptée par la landsgemeinde du 2 mai 2004. Garantie par l’Ass. féd. le 6 o
 25
 
 131.217
-Art. 10359
+Art. 10364
 
 Constitutions cantonales
 
@@ -1773,7 +1791,7 @@ indépendante.
 
 sonnes de droit public ou de droit privé, pour autant que la protection juridique et la
 surveillance par le canton soient garanties.
-Art. 10460
+Art. 10465
 
 Commissions
 
@@ -1785,7 +1803,7 @@ questions spéciales.
 2 Seule une loi ou une ordonnance du Grand Conseil peut transférer à une commis-
 
 sion des compétences de décision ou de surveillance.
-Art. 10561
+Art. 10566
 
 Droit de la fonction publique
 
@@ -1797,22 +1815,9 @@ canton ainsi que des enseignants du canton et des communes.
 règle en particulier les conditions de nomination et les incompatibilités
 concernant les employés cantonaux et les enseignants.
 
-Section 3
-
-Tribunaux
-
-Art. 106
-
-Indépendance des juges
-
-1 Les tribunaux sont indépendants et ne sont liés que par le droit et par la loi.
-2 Ils doivent refuser d’appliquer les actes normatifs contraires au droit fédéral, à la
-
-constitution cantonale ou aux lois cantonales.
-
-59
-60
-61
+64
+65
+66
 
 26
 
@@ -1827,19 +1832,25 @@ Accepté par la landsgemeinde du 5 mai 2002. Garanti par l’Ass. féd. le 24 se
 
 Glaris
 
-Art. 107
+Section 3
+Justice67
+Sous-section 168 Tribunaux
+Art. 106
 
-Médiation
+Indépendance des juges
 
-La loi désigne les litiges civils que les parties doivent porter devant le médiateur en
-vue d’un règlement amiable. Elle détermine comment les cercles de médiation doivent être délimités.
+1 Les tribunaux sont indépendants et ne sont liés que par le droit et par la loi.
+2 Ils doivent refuser d’appliquer les actes normatifs contraires au droit fédéral, à la
+
+constitution cantonale ou aux lois cantonales.
+Art. 10769
 Art. 108
 
 Tribunal cantonal
 
-1 Le Tribunal cantonal statue en matière civile et pénale comme juridiction de pre-
+1 Le Tribunal cantonal statue en matière de justice civile, de justice pénale et de
 
-mière instance ou comme juridiction unique par le truchement:
+justice pénale des mineurs comme juridiction de première instance par le truchement:
 a.
 
 de deux Chambres civiles, composées chacune d’un président et de quatre
@@ -1852,58 +1863,57 @@ de la Chambre pénale, composée du président et de quatre membres;
 c.
 
 de la Commission judiciaire pénale, composée du président ainsi que de deux
-membres de la Chambre pénale;
-
-d.
-
-des présidents de tribunal fonctionnant comme juges uniques.
+membres de la Chambre pénale. 70
 
 2 Le Tribunal cantonal a deux présidents à plein temps qui fonctionnent comme
 
 présidents des Chambres et de la Commission judiciaire pénale ainsi que comme
 juges uniques.
-Art. 109
+3 Les présidents et les membres du Tribunal cantonal fonctionnent comme juges
+uniques dans les cas prévus par la loi. 71
 
-Juridiction arbitrale
+Art. 10972
 
-1 La juridiction arbitrale dans les litiges relatifs à des droits privés est reconnue.
-2 Les sentences des tribunaux arbitraux peuvent, conformément à la loi, faire l’objet
+67
+68
+69
+70
+71
+72
 
-d’un recours devant un tribunal ordinaire.
-Art. 11062
-
-Justice pénale des mineurs
-
-L’avocat des mineurs administre comme autorité de première instance la justice
-pénale des mineurs. L’autorité de recours est la commission judiciaire pénale du
-Tribunal cantonal.
-Art. 111
-
-Autorités chargées de la poursuite pénale
-
-1 La poursuite pénale incombe aux juges d’instruction et au procureur.
-2 La loi règle les tâches judiciaires des autorités chargées de la poursuite pénale ainsi
-que la compétence des autorités cantonales, des services administratifs cantonaux et
-des autorités communales d’infliger des amendes.
-
-62
-
-Accepté par la landsgemeinde du 4 mai 2003. Garanti par l’Ass. féd. le 10 mars 2004
-(FF 2004 1273 art. 1 ch. 2, 2003 7377).
+Accepté par la landsgemeinde du 2 mai 2010. Garanti par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
+Acceptée par la landsgemeinde du 2 mai 2010. Garantie par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
+Abrogé par la landsgemeinde du 2 mai 2010. Garanti par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
+Accepté par la landsgemeinde du 2 mai 2010. Garanti par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
+Accepté par la landsgemeinde du 2 mai 2010. Garanti par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
+Abrogé par la landsgemeinde du 2 mai 2010. Garanti par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
 
 27
 
 131.217
-Art. 11263
+Art. 11073
 
 Constitutions cantonales
 
 Tribunal supérieur
 
-Le Tribunal supérieur statue comme juridiction de dernière instance en matière civile
-et pénale, dans les affaires civiles comme juridiction cantonale unique également. Il
-est constitué du président et de six membres.
-Art. 113
+1 Le Tribunal supérieur statue en matière de justice civile, de justice pénale et de
+
+justice pénale des mineurs comme juridiction cantonale de dernière instance ou
+comme juridiction cantonale unique.
+2 Le Tribunal supérieur se compose du président et de sept membres; la loi règle la
+
+composition du collège des juges.
+3 Le président du Tribunal supérieur statue comme juge unique dans les cas prévus
+
+par la loi.
+Art. 11174
 
 Tribunal administratif
 
@@ -1911,12 +1921,12 @@ Tribunal administratif
 
 Tribunal administratif connaît, comme juridiction de première instance ou
 comme juridiction de recours, de litiges relevant du droit administratif ou d’autres
-litiges relevant du droit public. Il se compose du président et de huit juges, qui forment deux chambres.64
+litiges relevant du droit public. Il se compose du président et de huit juges, qui forment deux chambres.
 
 2 La loi peut instituer des commissions de recours indépendantes de l’administration
 
 pour juger des litiges administratifs spéciaux.
-Art. 114
+Art. 11275
 
 Administration et organisation
 
@@ -1928,14 +1938,45 @@ judiciaire.
 pléances en cas de récusation et d’empêchement.
 3 Le Tribunal supérieur exerce la surveillance sur la gestion du Tribunal cantonal, le
 
-Tribunal administratif sur celle des commissions de recours, le Conseil d’Etat sur
-celle des autorités administrant la justice pénale des mineurs. Les autorités chargées
-de la poursuite pénale sont subordonnées à la Chambre pénale du Tribunal cantonal.
+Tribunal administratif sur celle des commissions de recours.
 4 La Commission administrative des tribunaux se compose des présidents du Tribu-
 
 nal supérieur, du Tribunal administratif et du Tribunal cantonal. Elle nomme et
-surveille conformément à la loi les employés des tribunaux et des autorités chargées
-de la poursuite pénale.65
+surveille les employés des tribunaux conformément à la loi.
+
+73
+74
+75
+
+28
+
+Accepté par la landsgemeinde du 2 mai 2010. Garanti par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
+Accepté par la landsgemeinde du 2 mai 2010. Garanti par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
+Accepté par la landsgemeinde du 2 mai 2010. Garanti par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
+
+131.217
+
+Glaris
+
+Sous-section 276 Poursuite pénale
+Art. 113
+
+Ministère public et ministère public des mineurs
+
+La poursuite pénale incombe au ministère public et au ministère public des mineurs.
+Art. 114
+
+Organisation et surveillance
+
+1 La loi règle l’organisation et les compétences du ministère public et du ministère
+
+public des mineurs, ainsi que la compétence des services administratifs et des autorités communales d’infliger des amendes.
+2 Le Conseil d’Etat exerce la surveillance sur la poursuite pénale; il ne peut toutefois
+
+intervenir par des directives dans les procédures.
 
 Chapitre 6
 Section 1
@@ -1950,24 +1991,6 @@ Existence et autonomie
 1 Les communes et les syndicats de communes sont des corporations autonomes de
 
 droit public.
-
-63
-64
-65
-
-28
-
-Accepté par la landsgemeinde du 4 mai 2003. Garanti par l’Ass. féd. le 10 mars 2004
-(FF 2004 1273 art. 1 ch. 2, 2003 7377).
-Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 1 981).
-Accepté par la landsgemeinde du 5 mai 2002. Garanti par l’Ass. féd. le 24 sept. 2003
-(FF 2003 6299 art. 1 ch. 3 2999).
-
-131.217
-
-Glaris
-
 2 L’existence des communes et des syndicats de communes ainsi que leur droit de
 
 régler leurs affaires de manière autonome sont garantis dans les limites de la constitution et de la loi.
@@ -1981,12 +2004,28 @@ res à celui-ci, des syndicats pour exécuter des tâches déterminées.
 2 La convention relative à la fondation du syndicat et les statuts de ce dernier ainsi
 
 que les modifications apportées à ces deux textes doivent recevoir l’accord des
-communes concernées et être approuvés par le Conseil d’Etat.
+communes concernées et être approuvées par le Conseil d’Etat. Dans le cas des
+syndicats intercantonaux, le Conseil d’Etat peut également approuver ces modifications s’il est prévu qu’elles puissent être acceptées à la majorité. 77
 3 Le Conseil d’Etat peut, pour de justes motifs, créer des syndicats de communes et
 
 déterminer le contenu des conventions relatives à leur fondation et de leurs statuts ou
 obliger les communes à adhérer à un syndicat de communes. Les communes concernées peuvent former recours dans les 30 jours, devant le Grand Conseil, contre la
 décision du Conseil d’Etat.
+
+76
+77
+
+Acceptée par la landsgemeinde du 2 mai 2010. Garantie par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
+Accepté par la landsgemeinde du 2 mai 2010. Garanti par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
+
+29
+
+131.217
+
+Constitutions cantonales
+
 4 La loi règle l’organisation des syndicats de communes et définit les droits des
 
 citoyens actifs ainsi que des autorités des communes qui y sont rattachées.
@@ -1999,9 +2038,9 @@ Collaboration
 
 ou syndicats de communes dans l’accomplissement de toutes les tâches qui sont
 d’intérêt commun.
-3 …66
+3 …78
 
-Art. 11867
+Art. 11879
 
 Modifications d’effectif et de limites
 
@@ -2018,26 +2057,11 @@ Autonomie communale
 1 Les communes s’occupent de toutes les affaires locales qui ne relèvent ni de la
 
 Confédération, ni du canton.
-
-66
-67
-
-Abrogé par la landsgemeinde du 7 mai 2006. Garantie de l’Ass. féd. le 18 juin 2007
-(FF 2007 4689 art. 1 ch. 3 581).
-Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 1 981).
-
-29
-
-131.217
-
-Constitutions cantonales
-
 2 Pour autant que la constitution et la loi n’en disposent pas autrement, elles détermi-
 
 nent elles-mêmes leur organisation en édictant un règlement communal, élisent leurs
 autorités, nomment leurs employés ainsi que leurs enseignants et exécutent leurs
-tâches comme elles l’estiment opportun.68
+tâches comme elles l’estiment opportun.80
 Art. 120
 
 Surveillance
@@ -2055,6 +2079,23 @@ graves, il peut limiter ou supprimer le droit des communes de s’administrer el
 4 Les communes concernées peuvent former recours dans les 30 jours, devant le
 
 Tribunal administratif, contre la décision du Conseil d’Etat.
+78
+79
+80
+
+30
+
+Abrogé par la landsgemeinde du 7 mai 2006. Garantie de l’Ass. féd. le 18 juin 2007
+(FF 2007 4689 art. 1 ch. 3 581).
+Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 1 981).
+Accepté par la landsgemeinde du 5 mai 2002. Garanti par l’Ass. féd. le 24 sept. 2003
+(FF 2003 6299 art. 1 ch. 3 2999).
+
+131.217
+
+Glaris
+
 Art. 121
 
 Protection juridique
@@ -2063,48 +2104,27 @@ Protection juridique
 
 cours dans le délai légal, devant le Conseil d’Etat ou devant un département, contre
 les décisions, les arrêtés et les actes normatifs pris en dernière instance par les organes des communes et des syndicats de communes. Les deux parties peuvent attaquer
-la décision sur recours devant le Tribunal administratif conformément à la loi.69
+la décision sur recours devant le Tribunal administratif conformément à la loi.81
 2 En matière d’élections et de votations, tout citoyen actif a qualité pour recourir sous
 
 réserve des exceptions prévues par la loi.
 
 Section 2
 
-Formes de communes70
+Formes de communes82
 
-Art. 12271
+Art. 12283
 
 Commune unifiée
 
 1 Les communes assument toutes les tâches publiques qui ne relèvent ni de la Confé-
 
 dération ni des cantons ni des paroisses (communes unifiées).
-
-68
-69
-70
-71
-
-30
-
-Accepté par la landsgemeinde du 5 mai 2002. Garanti par l’Ass. féd. le 24 sept. 2003
-(FF 2003 6299 art. 1 ch. 3 2999).
-Accepté par la landsgemeinde du 2 mai 2004. Garanti par l’Ass. féd. le 6 oct. 2005
-(FF 2005 5625 art. 1 ch. 1 2715).
-Accepté par la landsgemeinde du 7 mai 2006. Garanti par l’Ass. féd. le 18 juin 2007
-(FF 2007 4689 art. 1 ch. 3 581).
-Accepté par la landsgemeinde du 7 mai 2006. Garanti par l’Ass. féd. le 18 juin 2007
-(FF 2007 4689 art. 1 ch. 3 581).
-
-131.217
-
-Glaris
-
 2 La commune comprend les personnes domiciliées sur son territoire.
 3 A moins que la loi n’en dispose autrement, la commune s’occupe notamment de
 toutes les affaires scolaires.
 
-Art. 123 à 126a72
+Art. 123 à 126a84
 Art. 127
 
 Paroisse
@@ -2118,6 +2138,26 @@ tions de son Eglise, les affaires relevant de sa confession sur le territoire de
 3 L’organisation et l’administration de la paroisse doivent être conformes aux princi-
 
 pes fixés dans la constitution cantonale et dans la législation sur les communes.
+
+81
+82
+83
+84
+
+Accepté par la landsgemeinde du 2 mai 2004. Garanti par l’Ass. féd. le 6 oct. 2005
+(FF 2005 5625 art. 1 ch. 1 2715).
+Accepté par la landsgemeinde du 7 mai 2006. Garanti par l’Ass. féd. le 18 juin 2007
+(FF 2007 4689 art. 1 ch. 3 581).
+Accepté par la landsgemeinde du 7 mai 2006. Garanti par l’Ass. féd. le 18 juin 2007
+(FF 2007 4689 art. 1 ch. 3 581).
+Abrogés par la landsgemeinde du 7 mai 2006. Garantie de l’Ass. féd. le 18 juin 2007
+(FF 2007 4689 art. 1 ch. 3 581).
+
+31
+
+131.217
+
+Constitutions cantonales
 
 Section 3
 
@@ -2133,48 +2173,22 @@ a.
 
 le corps électoral;
 
-b.73
-
-l’organe directeur;
-
-c.74 La commission de gestion de la commune ou un organe de vérification des
+b.85 l’organe directeur;
+c.86 La commission de gestion de la commune ou un organe de vérification des
 comptes d’une paroisse.
 2 Dans la commune municipale, l’organe directeur est le conseil communal; dans la
-paroisse, c’est le conseil de paroisse.75
+paroisse, c’est le conseil de paroisse.87
 3 Les communes peuvent instaurer un parlement communal. Il compte au moins 20
 
-membres et se constitue lui-même dans le cadre de la loi et du règlement communal.76
-
-72
-73
-74
-75
-76
-
-Abrogés par la landsgemeinde du 7 mai 2006. Garantie de l’Ass. féd. le 18 juin 2007
-(FF 2007 4689 art. 1 ch. 3 581).
-Acceptée par la landsgemeinde du 4 mai 2008. Garantie par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 1 981).
-Acceptée par la landsgemeinde du 4 mai 2008. Garantie par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 1 981).
-Accepté par la landsgemeinde du 7 mai 2006. Garanti par l’Ass. féd. le 18 juin 2007
-(FF 2007 4689 art. 1 ch. 3 581).
-Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 1 981).
-
-31
-
-131.217
+membres et se constitue lui-même dans le cadre de la loi et du règlement communal.88
 Art. 129
-
-Constitutions cantonales
 
 Droit de proposition
 
 1 Tout citoyen actif a le droit de présenter en tout temps à l’organe directeur, à
 
 l’intention du corps électoral, des propositions relatives à des objets qui relèvent de
-la compétence de cet organe.77
+la compétence de cet organe.89
 2 La loi règle la recevabilité et la forme des propositions ainsi que la manière de les
 
 traiter.
@@ -2184,11 +2198,40 @@ Assemblée communale, élection et votation par la voie des urnes
 
 1 Les citoyens actifs exercent en principe leur droit de vote à l’assemblée communa-
 
-le; celle-ci se réunit selon les besoins, mais au moins une fois par année.78
+le; celle-ci se réunit selon les besoins, mais au moins une fois par année.90
 2 Une
 
 assemblée communale extraordinaire a lieu lorsque l’organe directeur le
-décide, lorsque le nombre de citoyens actifs fixé dans la loi le demandent en indiquant les affaires à traiter ou lorsque le Conseil d’État l’ordonne.79
+décide, lorsque le nombre de citoyens actifs fixé dans la loi le demandent en indiquant les affaires à traiter ou lorsque le Conseil d’Etat l’ordonne.91
+
+85
+86
+87
+88
+89
+90
+91
+
+32
+
+Acceptée par la landsgemeinde du 4 mai 2008. Garantie par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 1 981).
+Acceptée par la landsgemeinde du 4 mai 2008. Garantie par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 1 981).
+Accepté par la landsgemeinde du 7 mai 2006. Garanti par l’Ass. féd. le 18 juin 2007
+(FF 2007 4689 art. 1 ch. 3 581).
+Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 1 981).
+Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 1 981).
+Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 1 981).
+Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 1 981).
+
+131.217
+
+Glaris
 
 3 La loi ou le règlement communal peuvent, pour des affaires déterminées, prévoir
 
@@ -2197,53 +2240,23 @@ qu’une élection ou une votation par la voie des urnes aura lieu exceptionnell
 dans d’autres cas également.
 4 Les membres du parlement communal sont élus par la voie des urnes, au scrutin
 
-proportionnel; la loi règle les circonscriptions électorales.80
+proportionnel; la loi règle les circonscriptions électorales.92
 5 Le maire et les membres du conseil de la commune municipale sont élus par la voie
 
-des urnes, au scrutin majoritaire.81
+des urnes, au scrutin majoritaire.93
 6 La loi fixe les compétences et les procédures électorales concernant les autres
 
-élections.82
+élections.94
 Art. 131
 
 Compétences du corps électoral
 
 1 Le corps électoral est compétent en particulier:
 
-a.83 Pour élire le président et les membres de l’organe directeur;
-
-77
-78
-79
-80
-81
-82
-83
-
-32
-
-Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 1 981).
-Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 1 981).
-Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 1 981).
-Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 1 981).
-Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 1 981).
-Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 1 981).
-Acceptée par la landsgemeinde du 4 mai 2008. Garantie par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 1 981).
-
-131.217
-
-Glaris
-
-b.84 Pour élire le président et les membres de la commission de gestion ou de
+a.95 Pour élire le président et les membres de l’organe directeur;
+b.96 Pour élire le président et les membres de la commission de gestion ou de
 l’organe de vérification des comptes;
-c.85 pour élire les membres des autres autorités communales et des commissions
+c.97 pour élire les membres des autres autorités communales et des commissions
 ainsi que pour nommer les employés, à moins que cette compétence n’ait été
 déléguée à l’organe directeur;
 d.
@@ -2258,14 +2271,43 @@ f.
 
 pour établir le budget;
 
-g.86 pour approuver les comptes de la commune et les rapports y relatifs de la
+g.98 pour approuver les comptes de la commune et les rapports y relatifs de la
 commission de gestion ou de l’organe de vérification des comptes;
 h.
+
+92
+93
+94
+95
+96
+97
+98
 
 pour statuer sur les dépenses et pour décider l’acquisition et l’aliénation
 d’immeubles ainsi que l’octroi de droits réels limités sur des immeubles, à
 moins que, selon le règlement communal, cette compétence appartienne à
 l’organe directeur;
+
+Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 1 981).
+Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 1 981).
+Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 1 981).
+Acceptée par la landsgemeinde du 4 mai 2008. Garantie par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 1 981).
+Acceptée par la landsgemeinde du 4 mai 2008. Garantie par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 1 981).
+Acceptée par la landsgemeinde du 5 mai 2002. Garantie par l’Ass. féd. le 24 sept. 2003
+(FF 2003 6299 art. 1 ch. 3 2999).
+Acceptée par la landsgemeinde du 4 mai 2008. Garantie par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 1 981).
+
+33
+
+131.217
+
+Constitutions cantonales
 
 i.
 
@@ -2287,12 +2329,6 @@ m. pour statuer sur d’autres points qui lui sont soumis par l’organe directe
 
 les communes possédant un parlement communal, le corps électoral est
 obligatoirement compétent:
-
-84
-85
-86
-87
-
 a.
 
 Pour élire les membres du parlement communal;
@@ -2308,23 +2344,9 @@ Pour édicter le règlement communal;
 d.
 
 Pour prendre les décisions prévues à l’al. 1, let. h dans le cadre du règlement
-communal ainsi que les décisions prévues à l’al. 1, let. i, k et l.87
+communal ainsi que les décisions prévues à l’al. 1, let. i, k et l.99
 
-Acceptée par la landsgemeinde du 4 mai 2008. Garantie par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 1 981).
-Acceptée par la landsgemeinde du 5 mai 2002. Garantie par l’Ass. féd. le 24 sept. 2003
-(FF 2003 6299 art. 1 ch. 3 2999).
-Acceptée par la landsgemeinde du 4 mai 2008. Garantie par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 1 981).
-Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 1 981).
-
-33
-
-131.217
-Art. 13288
-
-Constitutions cantonales
+Art. 132100
 
 Décision urgente
 
@@ -2335,13 +2357,16 @@ prise à la majorité absolue, fait objet d’un avis public et pour autant que 
 de citoyens actifs fixé dans la loi ne demande pas ensuite, dans le délai imparti,
 qu’elle soit soumise au vote comme proposition lors de la prochaine assemblée
 communale ou de la prochaine votation.
-Art. 13389
+Art. 133101
 
 Référendum facultatif
 
 1 Les communes possédant une assemblée communale peuvent, dans leur règlement,
 
 prévoir que l’organe directeur est compétent:
+
+99
+
 a.
 
 Pour édicter des actes normatifs communaux déterminés selon l’art. 131,
@@ -2355,6 +2380,20 @@ al. 1, let. h;
 c.
 
 Pour conclure certains contrats conformément à l’art. 131, al. 1, let. l.
+
+Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 1 981).
+Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 1 981).
+101 Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
+(FF 2009 4309 art. 1 ch. 1 981).
+100
+
+34
+
+131.217
+
+Glaris
 
 2 Ces actes normatifs et ces décisions sont sujets au référendum facultatif; la loi fixe
 
@@ -2370,28 +2409,11 @@ Corporations
 Art. 134
 1 La création de nouvelles corporations et les modifications de l’effectif des corpora-
 
-tions doivent être approuvées par le Conseil d’Etat ou par un département.90
+tions doivent être approuvées par le Conseil d’Etat ou par un département.102
 2 Les corporations peuvent administrer leur fortune et jouir de cette dernière de
 
 manière autonome, pour autant que la loi n’en dispose pas autrement.
 3 Elles sont placées sous la surveillance du Conseil d’Etat.
-
-88
-89
-90
-
-34
-
-Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 1 981).
-Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
-(FF 2009 4309 art. 1 ch. 1 981).
-Accepté par la landsgemeinde du 2 mai 2004. Garanti par l’Ass. féd. le 6 oct. 2005
-(FF 2005 5625 art. 1 ch. 1 2715).
-
-131.217
-
-Glaris
 
 Chapitre 7
 
@@ -2427,6 +2449,18 @@ ni le droit fédéral, ni le droit cantonal.
 4 Il peut être formé recours devant le Tribunal administratif, conformément à la loi et
 
 aux prescriptions ecclésiastiques, contre les décisions, les arrêtés et les actes normatifs des autorités ecclésiastiques.
+
+102
+
+Accepté par la landsgemeinde du 2 mai 2004. Garanti par l’Ass. féd. le 6 oct. 2005
+(FF 2005 5625 art. 1 ch. 1 2715).
+
+35
+
+131.217
+
+Constitutions cantonales
+
 5 Les obligations de l’Etat et des communes reposant sur des titres juridiques histori-
 
 ques subsistent.
@@ -2453,13 +2487,6 @@ Conditions
 2 Une révision constitutionnelle ne doit pas être contraire au droit fédéral ou irréali-
 
 sable.
-
-35
-
-131.217
-
-Constitutions cantonales
-
 3 Tout citoyen actif ainsi que les communes et leurs organes directeurs ont le droit de
 
 déposer, à l’intention de la landsgemeinde, des initiatives demandant la révision de la
@@ -2493,6 +2520,12 @@ une initiative présentée.
 3 Si le projet est rejeté, la landsgemeinde doit décider s’il y a lieu de poursuivre la
 révision.
 
+36
+
+131.217
+
+Glaris
+
 Chapitre 9
 
 Dispositions finales
@@ -2520,12 +2553,6 @@ Maintien en vigueur pour une durée limitée
 
 la présente constitution ou par une autorité qui n’est plus compétente, restent en
 vigueur jusqu’à ce qu’elles soient modifiées ou abrogées.
-36
-
-131.217
-
-Glaris
-
 2 Il en va de même pour les conventions ou les planifications décidées selon une
 
 procédure qui n’est plus admise ou par une autorité qui n’est plus compétente.
@@ -2555,7 +2582,13 @@ jusqu’à ce qu’une nouvelle réglementation légale ait été édictée.
 5 L’art. 78, al. 4, est applicable pour la première fois pour la période de fonction qui
 
 vade 1986 à 1990.
+
+37
+
+131.217
 Art. 145
+
+Constitutions cantonales
 
 Législation sur les communes
 
@@ -2570,7 +2603,7 @@ restent en vigueur jusqu’à ce qu’une nouvelle réglementation légale ait �
 ans qui suivent l’entrée en vigueur de la présente constitution quelles communes ou
 quels syndicats de communes reprennent les tâches des communes électorales et
 quels sont les autorités et services administratifs prévus à cet effet.
-3 …91
+3 …103
 
 Art. 146
 
@@ -2584,26 +2617,16 @@ cette tâche doit être exécutée sans retard.
 
 de l’entrée en vigueur de la constitution, un aperçu des dispositions législatives qui
 doivent être édictées.
-91
 
-Abrogé par la landsgemeinde du 7 mai 2006. Garantie de l’Ass. féd. le 18 juin 2007
-(FF 2007 4689 art. 1 ch. 3 581).
-
-37
-
-131.217
-
-Constitutions cantonales
-
-Dispositions finales et transitoires de la modification du 7 mai 200692
+Dispositions finales et transitoires de la modification du 7 mai 2006104
 Art. 147
 
 Entrée en vigueur de la modification du 7 mai 2006
 
 1 Les modifications du 7 mai 2006 entrent en vigueur le 1er janvier 2011.
-2 Le Conseil d’Etat peut anticiper93 l’entrée en vigueur de dispositions isolées ou de
-
+2 Le Conseil d’Etat peut anticiper105 l’entrée en vigueur de dispositions isolées ou de
 groupes de dispositions.
+
 Art. 148
 
 Fusion de communes
@@ -2614,7 +2637,23 @@ nes suivantes, en la forme de communes réunies (réunion de la commune municipa
 Bilten, Mühlehorn, Obstalden, Filzbach, Niederurnen, Oberurnen, Näfels et
 Mollis;
 Netstal, Riedern, Glarus et Ennenda;
-Mitlödi, Sool, Schwändi, Schwanden, Haslen94, Luchsingen, Betschwanden,
+
+103
+
+Abrogé par la landsgemeinde du 7 mai 2006. Garantie de l’Ass. féd. le 18 juin 2007
+(FF 2007 4689 art. 1 ch. 3 581).
+Acceptées par la landsgemeinde du 7 mai 2006. Garanties par l’Ass. féd. le 18 juin 2007
+(FF 2007 4689 art. 1 ch. 3 581).
+105 La traduction publiée dans la FF 2007 581 a été rectifiée.
+104
+
+38
+
+131.217
+
+Glaris
+
+Mitlödi, Sool, Schwändi, Schwanden, Haslen106, Luchsingen, Betschwanden,
 Rüti, Braunwald, Linthal, Matt, Engi et Elm.
 2 D’autres fusions volontaires sont réservées.
 3 Les électeurs des communes fusionnées décident du nom de la nouvelle commune.
@@ -2632,25 +2671,6 @@ Réunion des communes scolaires et des communes municipales
 
 Dans l’hypothèse où les communes scolaires et les communes municipales correspondantes n’auraient pas été réunies d’ici le 31 décembre 2010, la réunion en communes unifiées au sens de l’art. 148, al. 1, serait effective dès le 1er janvier 2011 sans
 qu’une décision soit encore nécessaire.
-
-92
-93
-94
-
-38
-
-Acceptées par la landsgemeinde du 7 mai 2006. Garanties par l’Ass. féd. le 18 juin 2007
-(FF 2007 4689 art. 1 ch. 3 581).
-La traduction publiée dans la FF 2007 581 a été rectifiée.
-La fusion des communes municipales de Nidfurn, de Leuggelbach et de Haslen entrant en
-vigueur le 1er juillet 2006, il se justifie que le Conseil d’Etat anticipe cette décision dans le
-cadre de la révision en cours; «Haslen» comprend également les communes de Nidfurn, de
-Leuggelbach et de Haslen.
-
-131.217
-
-Glaris
-
 Art. 150
 
 Réunion des Tagwen et des communes municipales
@@ -2667,9 +2687,23 @@ supprimer les communes d’assistance encore existantes. Le Conseil d’Etat peu
 prévoir que le canton reprend la commune d’assistance, par commune et par étape.
 Cette reprise de tâches a pour conséquence que les fonds d’assistance reviennent au
 canton lequel est lié par les buts de leur affectation; si, le 20 septembre 2005, il
-n’existait plus de commune d’assistance indépendante ou si sa réunion avec la commune municipale95 était déjà en force, la commune est libérée de l’obligation de
+n’existait plus de commune d’assistance indépendante ou si sa réunion avec la commune municipale107 était déjà en force, la commune est libérée de l’obligation de
 transférer les fonds d’assistance au canton. La loi règle les détails.
+
+106
+
+La fusion des communes municipales de Nidfurn, de Leuggelbach et de Haslen entrant en
+vigueur le 1er juillet 2006, il se justifie que le Conseil d’Etat anticipe cette décision dans le
+cadre de la révision en cours; «Haslen» comprend également les communes de Nidfurn, de
+Leuggelbach et de Haslen.
+107 La traduction publiée dans la FF 2007 581 a été rectifiée.
+
+39
+
+131.217
 Art. 152
+
+Constitutions cantonales
 
 Tutelle
 
@@ -2697,17 +2731,7 @@ autres communes.
 3 La présente disposition entre en vigueur le jour de son adoption par la landsge-
 
 meinde.
-
-95
-
-La traduction publiée dans la FF 2007 581 a été rectifiée.
-
-39
-
-131.217
-Art. 15496
-
-Constitutions cantonales
+Art. 154108
 
 Compétences des nouveaux organes directeurs
 
@@ -2728,22 +2752,38 @@ communes qui fusionnent, au titre de compensation des rapports patrimoniaux.
 2 Elle peut transférer ses compétences au Grand Conseil, en particulier dans la mesu-
 
 re où il s’agit d’adapter les contributions arrêtées en 2006 à la situation au 31 décembre 2010.
-3 La présente disposition entre en vigueur le jour de son adoption par la landsge-
 
-meinde.
-
-96
+108
 
 40
 
 Accepté par la landsgemeinde du 4 mai 2008. Garanti par l’Ass. féd. le 28 mai 2009
 (FF 2009 4309 art. 1 ch. 1 981).
 
-131.217
-
 Glaris
 
-Annexe97
+131.217
+
+3 La présente disposition entre en vigueur le jour de son adoption par la landsge-
+
+meinde.
+
+Disposition transitoire concernant la modification du 2 mai 2010109
+Le procureur, les deux juges d’instruction et le procureur des mineurs actuels restent
+en fonction au-delà de leur période de fonction, jusqu’au 31 décembre 2010.
+
+109
+
+Acceptée par la landsgemeinde du 2 mai 2010. Garantie par l’Ass. féd. le 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 4 4149).
+
+41
+
+131.217
+
+Constitutions cantonales
+
+Annexe110
 
 Liste des Communes
 Glarus Nord
@@ -2772,7 +2812,9 @@ Niederurnen
 Oberurnen
 Näfels
 
-97
+110
+
+42
 
 Netstal
 Glarus-Riedern-Ennenda
@@ -2780,11 +2822,9 @@ Glarner Hinterland-Sernftal
 
 Etat le: le 8 juin 2010, en vigueur depuis le 1er janvier 2011.
 
-41
-
 131.217
 
-Constitutions cantonales
+Glaris
 
 Index des matières
 Les chiffres renvoient aux articles et divisions d’articles de la constitution
@@ -2803,10 +2843,10 @@ Assemblée fédérale
 – convocation 92
 Assurance immobilière 481
 Autorités
-– administration 102ff.
+– administration 102 ss.
 – autorités communales de tutelle 152
-– Conseil d’Etat 94 ff.
-– Grand Conseil 82ff., 155
+– Conseil d’Etat 94 ss.
+– Grand Conseil 82ss., 155
 – des communes 119, 131
 – droit de la fonction publique 105
 – élection 88, 131
@@ -2819,7 +2859,7 @@ Autorités
 – reconduction 78
 – récusation 77
 – séparation des pouvoirs 73
-– tribunaux 106ff.
+– tribunaux 106, 108, 110 à 112
 Autorités tutélaires 152, 153
 Avocat des mineurs
 – élection 88
@@ -2833,9 +2873,7 @@ Choses (publiques) cf. Constructions
 Circonscriptions électorales 70
 Commission judiciaire pénale 108
 Commissions 84, 88, 104, 131
-Commissions de recours 113, 114
-
-42
+Commissions de recours 75, 111, 112
 
 Communes
 – assemblée du parlement 130, 132
@@ -2844,7 +2882,7 @@ Communes
 – budget 131
 – collaboration 117
 – commune d’assistance 151, 153
-– commune municipale 148ff.
+– commune municipale 148ss.
 – commune scolaire 148, 149
 – commune unifiée 122, 148, 149
 – compte 131
@@ -2854,17 +2892,17 @@ Communes
 – droit de vote 57, 129–132
 – effectif et de limites 115, 118, 131
 – élections 130, 131
-– formes et tâches 122ff.
+– formes et tâches 122ss.
 – limites 118
 – organes 128
-– organisation 128ff.
+– organisation 128ss.
 – parlement 1283
 – paroisse 127, 128
 – protection juridique 121
 – quotité de l’impôt 131
 – referendum, facultatif 133
-– réunion des communes 148 ff.
-– rôle 115ff.
+– réunion des communes 148 ss.
+– rôle 115ss.
 – surveillance 120
 – syndicats de communes v. ci-dessous
 – Tagwen 150
@@ -2889,8 +2927,9 @@ Conseil d’Etat
 – incompatibilités 75
 – landamman v. ci-dessous
 
-Glaris
+43
 
+131.217
 – landesstatthalter v. ci-dessous
 – législation 99
 – participation au Grand Conseil 87
@@ -2934,7 +2973,7 @@ Droit d’urgence 81, 89, 99
 Droit pénal
 – garanties de procédure 16
 – tribunaux v. ci-dessous
-Droits fondamentaux 2ff.
+Droits fondamentaux 2ss.
 – champ d’application 2
 – fin légitime et un intérêt public prépondérant 2, 17
 – limites, restrictions 2
@@ -2942,7 +2981,10 @@ Droits politiques
 – convocation de la landsgemeinde 63
 – convocation de l’assemblée communale 130
 
-131.217
+44
+
+Constitutions cantonales
+
 – convocation de l’Assemblée fédérale
 92
 – droit de pétition 60
@@ -2998,9 +3040,7 @@ Employés
 – période de fonction et reconduction 78
 – secret de fonction 86a
 
-43
-
-131.217
+Glaris
 
 Encouragent la création et les activités
 culturelles 40
@@ -3022,7 +3062,7 @@ Financement, décision de 155
 Finances
 – assujettissement 51
 – budget et compte 53, 62, 90, 100
-– compensation des situations financières 55, 155
+– compensation des situations financières 55, 55a 155
 – contributions 50
 – émoluments 50
 – état 52
@@ -3055,9 +3095,7 @@ Grand Conseil
 – rôle et mission 82
 – séances 85, 87
 
-44
-
-Constitutions cantonales
+131.217
 
 Groupes 84
 Hôpital cantonal 33
@@ -3071,9 +3109,6 @@ Juge
 – élection 68
 – incompatibilités 75
 – période de fonction et reconduction 78
-Juge d’instruction
-– élection 68
-– tâches 111
 Juge unique 108
 Justice administrative
 – par le Conseil d’Etat 94, 101
@@ -3112,20 +3147,22 @@ Liberté d’association et de réunion 12
 Liberté de croyance et de conscience 6
 Liberté de la culture et liberté de l’art
 10
-
-Glaris
-
 Liberté de l’enseignement 11
 Liberté des médias 9
+
+45
+
+131.217
+
 Liberté d’établissement 13
 Liberté d’opinion 8
 Liberté économique 15
 Liberté personnelle 5
 Liberté religieuse et de culte 7
-Médiation 107
 Militaire
 – compétences du Grand Conseil 88, 91
 – élection des commandants des bataillons cantonaux 88
+Ministère public 113
 Modification des limites, des communes
 118
 Musique
@@ -3153,6 +3190,7 @@ Perquisition 16
 Personnes âgées, établissements de soins
 332
 Planification financière 52, 90a, 100a
+Poursuite pénale 113 114
 Pouvoir
 – exercice 1
 – responsabilité 18
@@ -3161,15 +3199,14 @@ Pouvoir
 Procédures électorales
 – commune 130
 – canton 70–72
-Procureur
-– élection 68
-– tâches 111
-
-131.217
-
 Protection de l’environnement 22
 Protection juridique
 – accès à la justice gratuit 16
+
+46
+
+Constitutions cantonales
+
 – contre les décisions, les arrêtés et les
 actes normatifs pris en dernière instance par les organes des communes et
 des syndicats de communes 121
@@ -3204,7 +3241,7 @@ d’éducation 39
 – œuvres sociales 26
 – santé publique 32
 – du Conseil d’Etat à:
-– autorités administrant la justice pénale des mineurs 114
+– poursuite pénale 114
 – administration 94, 101
 – communes 94, 120, 153
 – services publics 101
@@ -3214,29 +3251,23 @@ d’éducation 39
 91
 – gouvernement 82, 91
 – tribunaux 82
-– du Tribunal administratif à:
-– commissions de recours 114
-– du Tribunal supérieur à:
-– Tribunal cantonal 114
 Syndicats de communes 116, 131
 – collaboration 117
-
-45
-
-131.217
 – existence et autonomie 115
 – protection juridique 121
-– rôle 115ff.
+– rôle 115ss.
 – surveillance 120
+Syndicats intercantonaux 116
 Tagwen 150
 Taux de l’impôt (fixation)
 – par la landsgemeinde 69
+
+Glaris
+
 Transports publics cf. Economie
 Tribunal arbitral 109
 
-46
-
-Constitutions cantonales
+131.217
 
 Tribunaux
 – commission administrative 114
@@ -3244,9 +3275,16 @@ Tribunaux
 – indépendance des juges 106
 – juridiction arbitrale 109
 – justice pénale des mineurs 110
-– médiation 107
 – poursuite pénale 111
-– tribunal administratif 113, 120
+– tribunal administratif 111, 120
 – tribunal cantonal 108
-– tribunal supérieur 112
+– tribunal supérieur 110, 112
 Troupes cantonales 91
+
+47
+
+131.217
+
+48
+
+Constitutions cantonales
