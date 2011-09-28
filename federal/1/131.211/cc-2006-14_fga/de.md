@@ -4,8 +4,8 @@ sr: "131.211"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/14_fga"
 title: "Verfassung des Kantons Zürich, vom 27. Februar 2005"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-14_fga-20060101-de-pdf-a.pdf"
+version: "2011-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/14_fga/20110929/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-14_fga-20110929-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Zürich
 
 131.211
 
-vom 27. Februar 2005 (Stand am 10. Januar 2006)
+vom 27. Februar 2005 (Stand am 29. September 2011)
 
 Präambel
 Wir, das Volk des Kantons Zürich,
@@ -51,16 +51,10 @@ Grundsätze
 hältnismässig sein.
 3 Behörden und Private handeln nach Treu und Glauben.
 
-Art. 3
-Gewaltenteilung
-
-1 Der Aufbau des Staates und die Ausübung staatlicher Macht beruhen
-
-auf dem Grundsatz der Gewaltenteilung.
 °
 
 Angenommen in der Volksabstimmung vom 27. Febr. 2005. Gewährleistungsbeschluss vom
-15. Dez. 2005 (BBl 2006 141 Art. 1, 2005 5239).
+15. Dez. 2005 (BBl 2006 341 Art. 1, 2005 5239).
 
 1
 
@@ -68,6 +62,12 @@ Angenommen in der Volksabstimmung vom 27. Febr. 2005. Gewährleistungsbeschluss 
 
 Kantonsverfassungen
 
+Art. 3
+Gewaltenteilung
+
+1 Der Aufbau des Staates und die Ausübung staatlicher Macht beruhen
+
+auf dem Grundsatz der Gewaltenteilung.
 2 Niemand darf staatliche Macht unkontrolliert oder unbegrenzt aus-
 
 üben.
@@ -109,23 +109,23 @@ Art. 8
 
 Innovation
 
+2
+
 Kanton und Gemeinden schaffen günstige Rahmenbedingungen für
 wirtschaftliche, kulturelle, soziale und ökologische Innovation.
+
+131.211
+
+Zürich
 
 2. Kapitel: Grundrechte
 Art. 9
 Schutz der
 Menschenwürde
 
-2
-
 Die Würde des Menschen ist unantastbar.
-
-131.211
-
-Zürich
-
 Art. 10
+
 Gewährleistung
 der Grundrechte
 
@@ -154,11 +154,9 @@ chen Zugang zu Bildungseinrichtungen und Ämtern, auf gleiche
 Ausbildung sowie auf gleichen Lohn für gleichwertige Arbeit. Kanton
 und Gemeinden fördern die tatsächliche Gleichstellung von Frau und
 Mann in allen Lebensbereichen.
-4 Menschen
+4 Menschen mit Behinderungen haben Anspruch auf Zugang zu öf-
 
-mit Behinderungen haben Anspruch auf Zugang zu
-öffentlichen Bauten, Anlagen, Einrichtungen und Leistungen. Entsprechende Massnahmen müssen wirtschaftlich zumutbar sein.
-
+fentlichen Bauten, Anlagen, Einrichtungen und Leistungen. Entsprechende Massnahmen müssen wirtschaftlich zumutbar sein.
 5 Um die tatsächliche Gleichstellung zu erreichen, sind Fördermass-
 
 nahmen zu Gunsten von Benachteiligten zulässig.
@@ -171,19 +169,8 @@ Art. 13
 Formen des
 Zusammenlebens
 
-Jeder Mensch hat das Recht, die Form des partnerschaftlichen
-Zusammenlebens frei zu wählen. Der Staat kann neben der Ehe auch
+Jeder Mensch hat das Recht, die Form des partnerschaftlichen Zusammenlebens frei zu wählen. Der Staat kann neben der Ehe auch
 andere Formen des Zusammenlebens anerkennen.
-
-Recht auf
-Bildung
-
-1 Das Recht auf Bildung ist gewährleistet.
-
-Art. 14
-2 Es umfasst auch den gleichberechtigten Zugang zu den Bildungsein-
-
-richtungen.
 °
 
 1
@@ -196,6 +183,14 @@ SR 101
 
 Kantonsverfassungen
 
+Art. 14
+Recht auf
+Bildung
+
+1 Das Recht auf Bildung ist gewährleistet.
+2 Es umfasst auch den gleichberechtigten Zugang zu den Bildungsein-
+
+richtungen.
 Art. 15
 Schulfreiheit
 
@@ -214,12 +209,12 @@ Dokumenten
 
 Jede Person hat das Recht auf Zugang zu amtlichen Dokumenten,
 soweit nicht überwiegende öffentliche oder private Interessen entgegenstehen.
-Art. 18
 
 Verfahrensgarantien
 
 1 Jede Person hat vor Gerichts- und Verwaltungsinstanzen Anspruch
 
+Art. 18
 auf rasche und wohlfeile Erledigung des Verfahrens.
 2 Parteien
 
@@ -237,9 +232,18 @@ Kantons und der Gemeinden.
 
 2 Kanton und Gemeinden setzen sich im Weiteren dafür ein, dass
 
+°
+
+2
+
+4
+
+SR 101
+
 a.
 
-Eltern vor und nach der Geburt eines Kindes nicht in eine Notlage geraten;
+Eltern vor und nach der Geburt eines Kindes nicht in eine
+Notlage geraten;
 
 b.
 
@@ -252,6 +256,10 @@ c.
 gestalten und an der gesellschaftlichen Entwicklung teilhaben
 können.
 
+131.211
+
+Zürich
+
 3 Kanton und Gemeinden streben die Verwirklichung der Sozialziele im
 
 Rahmen ihrer Zuständigkeiten und ihrer verfügbaren Mittel an.
@@ -259,18 +267,6 @@ Rahmen ihrer Zuständigkeiten und ihrer verfügbaren Mittel an.
 
 den Sozialzielen können keine unmittelbaren Ansprüche auf
 staatliche Leistungen abgeleitet werden.
-
-°
-
-2
-
-4
-
-SR 101
-
-131.211
-
-Zürich
 
 4. Kapitel: Bürgerrecht
 Art. 20
@@ -316,8 +312,13 @@ Wahlrecht
 
 Das Stimm- und Wahlrecht und die weiteren politischen Rechte in
 Kantons- und Gemeindeangelegenheiten stehen allen Schweizerinnen
-und Schweizern zu, die im Kanton wohnen, das 18. Lebensjahr
-zurückgelegt haben und in eidgenössischen Angelegenheiten stimmberechtigt sind.
+und Schweizern zu, die im Kanton wohnen, das 18. Lebensjahr zurückgelegt haben und in eidgenössischen Angelegenheiten stimmberechtigt sind.
+
+5
+
+131.211
+
+Kantonsverfassungen
 
 B. Initiativrecht
 Art. 23
@@ -328,12 +329,6 @@ Mit einer Initiative kann jederzeit verlangt werden:
 a.
 
 die Total- oder die Teilrevision der Verfassung (Verfassungsinitiative);
-
-5
-
-131.211
-
-Kantonsverfassungen
 
 b.
 
@@ -391,24 +386,24 @@ Art. 26
 Vorprüfung der
 Volksinitiative
 
-Eine Volksinitiative wird vor Beginn der Unterschriftensammlung auf
-Einhaltung der Formvorschriften geprüft.
-Art. 27
-
-Zustandekommen der
-Volksinitiative
-
 6
 
-Die Volksinitiative kommt zustande, wenn sie innert sechs Monaten
-nach Abschluss der Vorprüfung mit den erforderlichen Unterschriften
-eingereicht wird.
+Eine Volksinitiative wird vor Beginn der Unterschriftensammlung auf
+Einhaltung der Formvorschriften geprüft.
 
 131.211
 
 Zürich
 
+Art. 27
+Zustandekommen der
+Volksinitiative
+
+Die Volksinitiative kommt zustande, wenn sie innert sechs Monaten
+nach Abschluss der Vorprüfung mit den erforderlichen Unterschriften
+eingereicht wird.
 Art. 28
+
 Gültigkeit
 
 1 Eine Initiative ist gültig, wenn sie:
@@ -524,8 +519,7 @@ der Erlass, die Änderung oder die Aufhebung von Gesetzen;
 
 b.
 
-interkantonale und internationale Verträge, deren Inhalt
-Gesetzesrang hat;
+interkantonale und internationale Verträge, deren Inhalt Gesetzesrang hat;
 
 c.
 
@@ -553,15 +547,15 @@ und auf Bundesebene nicht dem Referendum unterstellt sind.
 
 2 Eine Volksabstimmung können verlangen:
 
-a.
-
 8
-
-3000 Stimmberechtigte (Volksreferendum);
 
 131.211
 
 Zürich
+
+a.
+
+3000 Stimmberechtigte (Volksreferendum);
 
 b.
 
@@ -617,9 +611,7 @@ Art. 36
 Konkurrierende
 Vorlagen
 
-Gelangen zwei Vorlagen zur Abstimmung, die sich gegenseitig
-ausschliessen, so können die Stimmberechtigten beiden Vorlagen
-zustimmen und angeben, welche sie bevorzugen.
+Gelangen zwei Vorlagen zur Abstimmung, die sich gegenseitig ausschliessen, so können die Stimmberechtigten beiden Vorlagen zustimmen und angeben, welche sie bevorzugen.
 
 Dringlichkeitsrecht
 
@@ -631,15 +623,16 @@ Mitglieder sofort in Kraft gesetzt werden.
 2 Wird das Referendum ergriffen, so findet die Volksabstimmung innert
 
 sechs Monaten nach Inkrafttreten des Gesetzes statt.
-3 Wird das Gesetz abgelehnt, so tritt es unmittelbar nach der Volks-
-
-abstimmung ausser Kraft.
 
 9
 
 131.211
 
 Kantonsverfassungen
+
+3 Wird das Gesetz abgelehnt, so tritt es unmittelbar nach der Volks-
+
+abstimmung ausser Kraft.
 
 D. Rechtsetzung
 Art. 38
@@ -906,7 +899,7 @@ der Aufgaben- und Finanzplanung.
 2 Er beschliesst über die Grundzüge der räumlichen Entwicklung.
 
 Art. 56
-Fnanzbefugnisse
+Finanzbefugnisse
 
 1 Der Kantonsrat beschliesst mit einfachem Mehr über:
 
@@ -1063,8 +1056,7 @@ gegenüber
 dem Kantonsrat
 
 Die Mitglieder des Regierungsrates haben in den Verhandlungen des
-Kantonsrates und seiner Kommissionen beratende Stimme und
-Antragsrecht.
+Kantonsrates und seiner Kommissionen beratende Stimme und Antragsrecht.
 
 Organisation
 
@@ -1174,13 +1166,13 @@ c.
 
 vertritt den Kanton nach innen und aussen;
 
-d.
-
-nimmt die ihm übertragenen Wahlen vor;
-
 131.211
 
 Zürich
+
+d.
+
+nimmt die ihm übertragenen Wahlen vor;
 
 e.
 
@@ -1235,24 +1227,30 @@ der Gerichtsorganisation
 Gerichtsorganisation und das Verfahren gewährleisten eine
 verlässliche und rasche Rechtsprechung.
 
-2 Die
+2 Die obersten kantonalen Gerichte sind das Obergericht, das Verwal-
 
-obersten kantonalen Gerichte sind das Kassationsgericht, das
-Obergericht, das Verwaltungsgericht und das Sozialversicherungsgericht.
-Art. 75
+tungsgericht und das Sozialversicherungsgericht.3
 
-Wahl
+°
 
-1 Der Kantonsrat wählt die Mitglieder und die Ersatzmitglieder der für
+3
 
-das gesamte Kantonsgebiet zuständigen Gerichte. Eine vom Kantonsrat
-bestimmte Kommission prüft die Kandidaturen.
+Angenommen in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
+vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 1 4467).
+
 17
 
 131.211
 
 Kantonsverfassungen
 
+Art. 75
+1 Der Kantonsrat wählt die Mitglieder und die Ersatzmitglieder der für
+
+Wahl
+
+das gesamte Kantonsgebiet zuständigen Gerichte. Eine vom Kantonsrat
+bestimmte Kommission prüft die Kandidaturen.
 2 Die Mitglieder der übrigen Gerichte werden vom Volk, die Ersatz-
 
 mitglieder von der übergeordneten Gerichtsinstanz gewählt.
@@ -1262,23 +1260,22 @@ Zivil- und Strafrechtspflege
 1 Für
 
 Zivil- und Strafverfahren sieht das Gesetz zwei gerichtliche
-Instanzen vor.
+Instanzen vor. Das Gesetz sieht in begründeten Fällen Ausnahmen vor,
+wenn das Bundesrecht die Beurteilung durch eine einzige kantonale
+Instanz zulässt.4
 
 2 Die zweite Instanz prüft umfassend, ob die Vorinstanz das Recht
 
 richtig angewandt hat. Sie muss bezüglich der Feststellung des Sachverhaltes mindestens offensichtliche Fehler richtig stellen können.
-3 Ist der Weiterzug an ein eidgenössisches Gericht nicht möglich, so
+3 …5
 
-kann das Gesetz eine dritte Instanz vorsehen. Diese überprüft die
-Entscheide auf Willkür und schwere Verfahrensmängel.
 Art. 77
 Verwaltungsrechtspflege
 
 1 Für
 
 Anordnungen, die im Verwaltungsverfahren ergangen sind,
-gewährleistet das Gesetz die wirksame Überprüfung durch eine
-Rekursinstanz sowie den Weiterzug an ein Gericht. Das Gesetz sieht in
+gewährleistet das Gesetz die wirksame Überprüfung durch eine Rekursinstanz sowie den Weiterzug an ein Gericht. Das Gesetz sieht in
 begründeten Fällen Ausnahmen vor.
 
 2 In besonderen Fällen kann das Gesetz vorsehen, dass öffentlichrecht-
@@ -1302,16 +1299,26 @@ Gerichte und die vom Volk gewählten kantonalen Behörden
 wenden Bestimmungen, die gegen übergeordnetes Recht verstossen,
 nicht an.
 
-2 Kantonale Erlasse mit Ausnahme der Verfassung und der Gesetze
+°
 
-können bei einem vom Gesetz bezeichneten obersten Gericht angefochten werden, wenn geltend gemacht wird, dass sie gegen übergeordnetes Recht verstossen.
-3 Die Anfechtbarkeit kommunaler Erlasse regelt das Gesetz.
+4
+5
 
 18
+
+Angenommen in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
+vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 1 4467).
+Aufgehoben in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss vom
+29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 1 4467).
 
 131.211
 
 Zürich
+
+2 Kantonale Erlasse mit Ausnahme der Verfassung und der Gesetze
+
+können bei einem vom Gesetz bezeichneten obersten Gericht angefochten werden, wenn geltend gemacht wird, dass sie gegen übergeordnetes Recht verstossen.
+3 Die Anfechtbarkeit kommunaler Erlasse regelt das Gesetz.
 
 E. Weitere Behörden
 Art. 80
@@ -1437,8 +1444,7 @@ vor.
 
 a.
 
-Ausgaben, die einen in der Gemeindeordnung festgelegten
-Betrag übersteigen;
+Ausgaben, die einen in der Gemeindeordnung festgelegten Betrag übersteigen;
 
 b.
 
@@ -1707,7 +1713,6 @@ Verkehr
 1 Kanton und Gemeinden sorgen für eine sichere, wirtschaftliche und
 
 umweltgerechte Ordnung des gesamten Verkehrs und für ein leistungsfähiges Verkehrsnetz.
-2 Der Kanton übt die Hoheit über die Staatsstrassen aus.
 
 24
 
@@ -1715,6 +1720,7 @@ umweltgerechte Ordnung des gesamten Verkehrs und für ein leistungsfähiges Verk
 
 Zürich
 
+2 Der Kanton übt die Hoheit über die Staatsstrassen aus.
 3 Kanton und Gemeinden fördern den öffentlichen Personenverkehr im
 
 ganzen Kantonsgebiet.
@@ -1748,12 +1754,10 @@ und mittlerer Unternehmen sowie die Sozialpartnerschaft.
 2 Sie fördern in Zusammenarbeit mit Privaten die Vereinbarkeit von
 
 Erwerbsarbeit und Betreuungsaufgaben.
-3 Sie
+3 Sie schaffen günstige Rahmenbedingungen für ein vielfältiges Ar-
 
-schaffen günstige Rahmenbedingungen für ein vielfältiges
-Arbeitsplatz- und Lehrstellenangebot.
+beitsplatz- und Lehrstellenangebot.
 Art. 108
-
 Land- und
 Forstwirtschaft
 
@@ -1895,8 +1899,7 @@ Grundsätze
 2 Kanton,
 
 Gemeinden und andere Organisationen des öffentlichen
-Rechts führen ihren Finanzhaushalt nach den Grundsätzen der
-Gesetzmässigkeit, der Sparsamkeit und der Wirtschaftlichkeit.
+Rechts führen ihren Finanzhaushalt nach den Grundsätzen der Gesetzmässigkeit, der Sparsamkeit und der Wirtschaftlichkeit.
 
 3 Budget und Rechnung richten sich nach den Grundsätzen der Trans-
 
@@ -1946,8 +1949,7 @@ meinheit, der Gleichmässigkeit sowie der Besteuerung nach der wirtschaftlichen 
 
 a.
 
-die Gesamtbelastung der Steuerpflichtigen mit Abgaben
-berücksichtigen;
+die Gesamtbelastung der Steuerpflichtigen mit Abgaben berücksichtigen;
 
 b.
 
@@ -1984,15 +1986,15 @@ Abgaben
 fest.
 2 Es bestimmt insbesondere:
 
-a.
-
 28
-
-die Art und den Gegenstand der Abgabe;
 
 131.211
 
 Zürich
+
+a.
+
+die Art und den Gegenstand der Abgabe;
 
 b.
 
@@ -2059,15 +2061,15 @@ a.
 
 die evangelisch-reformierte Landeskirche und ihre Kirchgemeinden;
 
-b.
-
-die römisch-katholische Körperschaft und ihre Kirchgemeinden;
-
 29
 
 131.211
 
 Kantonsverfassungen
+
+b.
+
+die römisch-katholische Körperschaft und ihre Kirchgemeinden;
 
 c.
 
@@ -2080,8 +2082,7 @@ des kantonalen Rechts autonom. Sie regeln:
 a.
 
 das Stimm- und Wahlrecht in ihren eigenen Angelegenheiten
-nach rechtsstaatlichen und demokratischen Grundsätzen in
-einem Erlass, welcher dem obligatorischen Referendum untersteht;
+nach rechtsstaatlichen und demokratischen Grundsätzen in einem Erlass, welcher dem obligatorischen Referendum untersteht;
 
 b.
 
@@ -2200,15 +2201,17 @@ Rechtspflegeverfahren
 
 Art. 138
 Verfassung die Vorkehrungen, um
-a.
 
-die Grundrechte gemäss den Artikel 11 Absatz 4, 14 und 17 zu
-gewährleisten;
 31
 
 131.211
 
 Kantonsverfassungen
+
+a.
+
+die Grundrechte gemäss den Artikel 11 Absatz 4, 14 und 17 zu
+gewährleisten;
 
 b.
 
@@ -2262,10 +2265,6 @@ Gemeinden
 
 nach dessen Vorschriften innert vier Jahren nach Inkrafttreten dieser
 Verfassung mit ihrer politischen Gemeinde vereinigt.
-2 Die Gemeinden legen innert vier Jahren nach Inkrafttreten dieser
-
-Verfassung fest, ab welchem Betrag ein Ausgabenbeschluss der
-Urnenabstimmung unterliegt (Art. 86 Abs. 2).
 
 32
 
@@ -2273,18 +2272,21 @@ Urnenabstimmung unterliegt (Art. 86 Abs. 2).
 
 Zürich
 
+2 Die Gemeinden legen innert vier Jahren nach Inkrafttreten dieser
+
+Verfassung fest, ab welchem Betrag ein Ausgabenbeschluss der Urnenabstimmung unterliegt (Art. 86 Abs. 2).
 Art. 144
 Zweckverbände
 
 Die Zweckverbände regeln innert vier Jahren nach Inkrafttreten dieser
 Verfassung in ihren Verbandsstatuten das Initiativ- und das Referendumsrecht nach Artikel 93 Absatz 2. Bis zu dieser Anpassung gilt für
 Abstimmungen in Zweckverbänden die bisherige Rechts- und Statutenordnung.
-Art. 145
 
 Kirchen
 
 1 Die auf historischen Rechtstiteln beruhenden Leistungen des Staates
 
+Art. 145
 an die kirchlichen Körperschaften bleiben bis zur gesetzlichen Neuregelung garantiert. Die Neuregelung dieser Leistungen orientiert sich an
 deren bisherigem Gesamtumfang.
 2 Bis zur Neuregelung des kirchlichen Stimm- und Wahlrechts gelten
@@ -2308,7 +2310,7 @@ Abgaben 125, 126
 – Bemessungsrundlagen 122 4
 – gesetzliche Grundlage 38 1d
 – Gesamtbelastung mit 125 3a
-– Grundsätze für die 126 1
+– Grundsätze 125, 126
 Abstimmung 32, 33, 71 1b, 144
 – Urnenabstimmung 21 1, 86 4, 143 2
 – Volksabstimmung 29, 30, 33, 34, 36,
@@ -2317,9 +2319,9 @@ Abstimmung 32, 33, 71 1b, 144
 Alter 112
 – als verbotenes Kriterium der
 Diskriminierung 11 2
-– als Voraussetzung zur bürgerlichen
-Handlungsfähigkeit, des Stimmrechts
-und der Wählbarkeit 22
+– als Voraussetzung für das Stimm- und
+Wahlrecht und die weiteren politischen
+Rechte 22
 Amt
 – amtliche Dokumente 17
 – amtliche Veröffentlichungen 33 3, 35 1
@@ -2339,6 +2341,7 @@ Aufsicht (Oberaufsicht) 94
 98 4e, 99 1
 – der Bezirksbehörden 80 3
 – des Regierungsrates 70 3
+– parlamentarische Kontrolle 57
 – über die kirchlichen Körperschaften
 130 5
 – über die Privatschulen 117 1
@@ -2351,10 +2354,10 @@ Ausgaben
 der Gemeinde 86 2a, 143 2
 – Kompetenz des Kantonsrates 56 2
 – Kompetenz des Regierungsrates 68 2
-Ausländer Integration 114
 
 34
 
+Ausländer Integration 114
 Ausstand 43
 Bankwesen
 – Kantonalbank 109
@@ -2403,12 +2406,13 @@ Bildung
 – Wahrnehmung durch Schulgemeinde
 83 2
 – Weiterbildung 111 2, 119 2
-Budget 56 1a, 68 2, 122 3
 
 Zürich
 
+Budget 56 1a, 68 2, 122 3
 – Budgetberatung 56 2c
 – Budgetentwurf 68 1
+– Haushaltsgleichgewicht 123
 Bund
 – Bundesebene, fakultatives Referendum
 59 1a
@@ -2424,21 +2428,21 @@ bei der 59 1b
 – Zusammenarbeit mit dem 4
 – Zuständigkeit des 83 1
 Bürger
-– Bürgerfreundlichkeit 70 2
 – Bürgerrecht
 – Gemeindebürgerrecht 20, 21
 – Kantonsbürgerrecht 20
 – Voraussetzungen 20
-– Zuständigkeit für die Erteilung 20
+– Zuständigkeit für die Erteilung 21
 – Einbürgerung 20
 Demokratie
 – als Grundwert in Schulen 116 2
 – als Grundsatz
 – in den Landeskirchen 130 2a
 – in den weiteren Religionsgemeinschaften 131 2
-– Demokratisches Engagement 39
 – in Zweckverbänden 93
+– Demokratisches Engagement 39
 Dialog 7
+Diskriminierung 11 2
 Dringlichkeitsrecht 37
 Ehe
 – staatliche Anerkennung 13
@@ -2457,11 +2461,11 @@ Finanzen 122-129
 Finanzplanung 123
 Finanzreferendum fakultatives 33 1d
 Forstwirtschaft 108
-Fortbildungsschulen 62
-Frau
-– Gleichberechtigung mit Mann 11 3
 
 131.211
+
+Frau
+– Gleichberechtigung mit Mann 11 3
 – Gleichstellung mit Mann 11 3
 Freiheit Präambel
 – freiheitliche Wirtschaft 107 1
@@ -2472,22 +2476,22 @@ Gegenvorschlag
 30
 – Referendum mit 35
 Gemeinde 83-94, 143
-– Cultusgemeinde, Israelitische 131 1
 – Gemeindeangelegenheiten 22
 – Gemeindeautonomie 85
 – Gemeindebürgerrecht
 – Voraussetzungen 20
 – Zuständigkeit 21
-– Gemeindegesetz 145 3
 – Gemeindeordnung 21 1, 81 4, 86 2, 89
 – Gemeindeorganisation 87
 – Gemeindeparlament 87 2, 140 2
 – Gemeindepersonal 47
 – Gemeindereferendum 33 2b, 4, 140 2
 – Gemeindesteuerfüsse 127 2b
-– Gemeindeversammlung 21 1, 86 3, 87 2
+– Gemeindeversammlung 21 1, 86 3, 87 2,
+140 2
 – Gemeindevorstand 87 1b
-– Jüdische Liberale 131 1
+– Israelitische Cultusgemeinde 131 1
+– Jüdische Liberale Gemeinde 131 1
 – Kirchgemeinden 130, 145 3
 – politische Gemeinden 83, 87 2, 143 1
 – Schulgemeinden 83, 84 2
@@ -2498,12 +2502,12 @@ Gemeinde 83-94, 143
 – untereinander 90-93
 Gericht
 – Aufgaben und Stellung 73
-– eidgenössisches 76 3
-– Gerichtsinstanzen 18 1, 73 2
+– Gerichtsinstanzen 18 1
 – Gerichtsorganisation 74
 – Immunität 44 3
 – Normenkontrolle 79
 – Parlamentarische Kontrolle 57 1
+– Unabhängigkeit 73 2
 – Unvereinbarkeit 42 1
 – Wahl 75
 – Wählbarkeit 40 1
@@ -2515,20 +2519,20 @@ Gesetz
 – Gemeindegesetz 145 3
 – Gesetzesinitiative 23 b
 – Gesetzesrang 33 1b
-– Gesetzgebung 50 1, 54 1b, 98 1
+– Gesetzgebung 38, 50 1, 54 1b, 98 1
 – gesetzliche Grundlage 72 1
-– gesetzliche Neuregelung 145 1
-– gesetzlich vorgegebene Ziele 98 4c
-– Gesetzmässigkeit 122
 
 35
 
 131.211
-– Gleichheit vor dem Gesetz 11 2
+– gesetzliche Neuregelung 145 1
+– gesetzlich vorgegebene Ziele 98 4c
+– Gesetzmässigkeit 122
+– Gleichheit vor dem Gesetz 11 1
 – Rahmen des 70 1, 98
 – Steuergesetze 32 f
 – Vollziehung 38 2, 60 2, 67 2, 71 2
-Gesundheit 133
+Gesundheit 113
 Gewaltenteilung 3
 – Unabhängigkeit der Gerichte 73 2
 Gebärdensprache 12
@@ -2551,6 +2555,7 @@ Initiative
 – Standesinitiative 23 d, 59 1b
 – Urheber 24
 – Verfassungsinitiative 23 a
+– Vertragsinitiative 23 e
 – Volksinitiative 24 a, 139
 – Gegenvorschlag 30
 – Obligatorisches Referendum 32
@@ -2565,39 +2570,39 @@ Integration 114
 Kanton
 – Einteilung in Bezirke 96 1
 – interkantonale Verträge 23 e, 32 b,
-33 1b,
-54 1c, 69 1
+33 1b, 54 1c, 69 1
 – Kantonalbank 109
 – Kantonsbürgerrecht 20, 21 2
-– Kantonsrat 50–59
+Kantonsrat 50–59
 – Amtsdauer 41 1
 – Immunität 44
 – Kantonsratsreferendum 33 2c, 3
 – Kompetenz bei Initiativen 25 4,
 28 2, 3, 29 2, 30, 31
-– Kompetenz bei Volksabstimmungen
-32 c-e, 33 1c-f, 34, 35, 37 1
-– Kompetenz bei Totalrevision der
-Verfassung 134
-– Unvereinbarkeiten 42 1
 
 36
 
 Kantonsverfassungen
 
+– Kompetenz bei Volksabstimmungen
+32 c-e, 33 1c-f, 34, 35, 37 1
+– Kompetenz bei Totalrevision der
+Verfassung 134
+– Unvereinbarkeiten 42 1
+– Wahl 51
 – Wahl der Ombudsperson 81 1
 – Wahl von Gerichten 75 1
 – Wählbarkeit in den 40 1
 – Stellung des Regierungsrates gegenüber dem 64
-Kassationsgericht 74 2
-Kausalhaftung von Privaten die öffentliche Aufgaben erfüllen 46 2, 141
-Kirche 145
+Kirchen
 – Kirchgemeinde 130 1, 2, 145 3
 – kirchliche Körperschaften 130, 145 1
 – kirchliches Stimm- und Wahlrecht
 130 2a, 145 2
 – Landeskirche 130 1a, 2
+– Übergangsrecht 145
 – Wahl der Pfarrer 130 3d
+– weitere Religionsgemeinschaften 131
 Kommissionen
 – Vertretung beider Geschlechter 40 2
 – des Kantonsrates 64, 69 2, 75 1
@@ -2619,12 +2624,17 @@ Obergericht 74 2
 – von Budget und Rechnung 122 3
 Ombudsstelle 81
 Parlamentarische Kontrolle 57
+Partnerschaft Anerkennung durch den
+Staat 13
 Petitionsrecht 16
 Planung
 – des Kantonsrates 55
 – des Regierungsrates 66
 Privatschulen 117
 Raumplanung 101
+
+Zürich
+
 Recht
 – Rechte
 – Bürgerrecht 20, 21
@@ -2635,9 +2645,6 @@ Zusammenlebens 13
 – auf Zugang zu amtlichen
 Dokumenten 17
 – Petitionsrecht 16
-
-Zürich
-
 – Rechtsgleichheit 11
 – Schulfreiheit 15
 – Schutz der Menschenwürde 9
@@ -2656,7 +2663,8 @@ Zürich
 93 2, 144
 – Stimm- und Wahlrecht 22, 130 2a,
 145 2
-– Rechtsetzung 38, 54, 67, 98 4c
+– Rechtsetzung 38, 54, 67, 98 4c, s. auch
+Gesetz
 – Rechtsmittelbelehrung 18 2
 – Rechtspflege 73-79
 – der Bezirksbehörden 80 3
@@ -2684,6 +2692,8 @@ Regierungsrat 60-72
 – Genehmigung
 – der Gemeindeordnungen 89 3
 – der Statuten der Zweckverbände 92 4
+
+131.211
 – Immunität 44 1,3
 – Kompetenz bei Behörden- und
 Einzelinitiativen 31
@@ -2695,16 +2705,15 @@ Revision der Kantonsverfassung
 – Teilrevision 23 a, 133
 – Totalrevision 23 a, 25 1, 134
 Richter, Amtsdauer der 41 2
-
-131.211
 Schule
-– Hochschule 118
+– Bildung s. Bildung
 – Privatschule 117
 – Schulfreiheit 15
 – Schulgemeinde 83 2, 3, 84 2
 – Öffentliche Volksschule 116, 117 1
 – Umschulung 111 2
-Schweizer
+– Universitäten und Hochschulen 118
+Schweizer, Schweizerin
 – Stimm- und Wahlrecht 22
 – Wählbarkeit für Ständerat 82 3
 Sicherheit, öffentliche 100
@@ -2735,12 +2744,17 @@ Regierungsrat 68 1
 Kantonsrat 56 1c
 – Staatssteuer 56 1b
 – Staatsstrassen 104 2
-– Staatswesen 116 2
 Ständerat
 – Wahl 82
 – Wählbarkeit 40 1
 Statthalter 80 1a
+
+37
+
+131.211
+
 Steuern 125
+– Grundsätze 125
 – Kirchensteuer 130 3b
 – Steuerbelastung 32 f
 – Steuergesetz 32 f
@@ -2752,10 +2766,6 @@ Stimmrecht 22
 – Ausübung der Staatsgewalt 1 3
 – der verfassungs- und
 gesetzgebenden Gewalt 50 1
-
-37
-
-131.211
 – Erteilung des Gemeindebürgerrechts
 21 1
 – Volksinitiative 24 a
@@ -2778,8 +2788,10 @@ Umweltschutz 102
 Unvereinbarkeit 42
 Urteile, vollstreckbare
 – Vollzug durch Regierungsrat 71 e
-Verantwortlichkeit gegenüber Kanton
-und Gemeinde 47 2
+Verantwortlichkeit
+– gegenüber Kanton und Gemeinde 47 2
+– Kausalhaftung von Privaten die öffentliche Aufgaben erfüllen 46 2, 141
+– Staatshaftung 46
 Verfassung
 – Änderung der Kantonsverfassung 23 a,
 25 1, 32 a, 54 a, 132-134
@@ -2790,9 +2802,14 @@ Verhältniswahl des Kantonsrates 51
 Verkehr 104
 Veröffentlichung der Vorlagen und
 gesetzgeberischer Akte 33 3, 35 1
+
+38
+
+Kantonsverfassungen
+
 Verwaltung
 – durch Bezirksbehörden 80 3
-– Leitung der 70
+– Leitung und Organisation der 70
 – Parlamentarische Kontrolle 57 1
 – Vermittlung durch Ombudsstelle 81 2
 – Verwaltungseinheiten 65 4
@@ -2800,11 +2817,6 @@ Verwaltung
 – Verwaltungsinstanzen 18 1
 – Verwaltungsrechtspflege 77
 – Verwaltungsverfahren 77
-
-38
-
-Kantonsverfassungen
-
 Volk
 – Volksrechte 22-39, 54 2
 – Volksabstimmung 29 2, 30, 32-37,
@@ -2812,7 +2824,7 @@ Volk
 – Volksinitiative 24 a, 26, 27, 28 2, 29,
 30, 134 1, 139
 – in der Gemeinde 86, 93 2
-– Volksschule 117 1
+– Volksschule 116
 – Wahl vom 51 1, 62 1, 75 2, 79 1, 82 1,
 134 2
 Vollzug
@@ -2844,3 +2856,4 @@ Wasser 105
 Weiterbildung 119 2
 Wohnen 110
 Zivilgemeinden 143 1
+Zivilrechtspflege 77
