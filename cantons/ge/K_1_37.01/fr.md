@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 37.01"
 title: "Règlement d'exécution de la convention intercantonale relative aux institutions sociales"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/179212/fr"
+version: "2011-09-29"
+source: "https://www.lexfind.ch/tolv/179213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31780"
 format: "pdf"
 ---
@@ -86,9 +86,9 @@ Art. 10 Conditions spécifiques au domaine C – institutions résidentielles de
 1 Les institutions à caractère résidentiel de thérapie et réhabilitation dans le domaine de la dépendance sont, par analogie avec les institutions du domaine B, soumises aux dispositions
 des chapitres IV, section 2, VIII et IX de la loi sur l’intégration des personnes handicapées, du 16 mai 2003.
 2 Les institutions du domaine C appliquent en outre le système qualité « QuaThéDA » (Qualité Thérapie Drogue Alcool) de l'Office fédéral de la santé publique.
-Art. 11 Conditions spécifiques au domaine D – institutions de formation scolaire spéciale en externat
-Les institutions fournissant des prestations de formation scolaire en externat sont autorisées par l'office de la jeunesse, en vertu du règlement relatif à la reprise des mesures de
-formation scolaire spéciale de l'assurance-invalidité, du 10 décembre 2007.
+Art. 11(2) Conditions spécifiques au domaine D – institutions de formation scolaire spéciale en externat
+Les institutions fournissant des prestations de formation scolaire en externat sont autorisées par l'office de la jeunesse en vertu du règlement sur l'intégration des enfants et des jeunes
+à besoins éducatifs particuliers ou handicapés, du 21 septembre 2011.
 Art. 12 Contrôle et sanction
 1 Le département de la solidarité et de l’emploi et le département de l’instruction publique, de la culture et du sport (1) vérifient régulièrement, chacun dans son domaine de
 compétence, le respect des conditions posées par les articles 7 à 11.
@@ -139,8 +139,11 @@ Entrée en vigueur
 14.02.2008
 
 18.05.2010
+21.09.2011
 
 18.05.2010
+29.09.2011
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2/2, 6/1b, 7/3, 12/1)
+2. n.t. : 11
