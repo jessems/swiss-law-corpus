@@ -4,8 +4,8 @@ sr: "131.214"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga"
 title: "Verfassung des Kantons Uri, vom 28. Oktober 1984"
 lang: "de"
-version: "2008-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20080306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20080306-de-pdf-a.pdf"
+version: "2011-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20110929/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20110929-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,14 +14,14 @@ des Kantons Uri
 
 131.214
 
-vom 28. Oktober 1984 (Stand am 6. März 2008)
+vom 28. Oktober 1984 (Stand am 29. September 2011)
 
 Im Namen Gottes!
 Das Volk von Uri,
 das sich in seiner grossen Mehrheit zum christlichen Glauben bekennt, gibt sich,
 in der Absicht, Freiheit und Recht auf den Grundlagen einer demokratischen Staatsordnung zu schützen, die Wohlfahrt aller zu fördern, Uri in seiner hergebrachten
 Selbständigkeit als Stand der Eidgenossenschaft zu stärken,
-die folgende Verfassung:1
+die folgende Verfassung:
 
 1. Kapitel: Grundsätze
 Art. 1
@@ -58,15 +58,13 @@ Bürgerrecht
 1 Kantons- und Gemeindebürgerrecht sind untrennbar miteinander verbunden.
 2 Die Gesetzgebung regelt die Erteilung des Gemeinde- und Kantonsbürgerrechts.
 
-RB 1.1101
-1
-Angenommen in der Volksabstimmung vom 28. Okt. 1984, in Kraft seit 1. Jan. 1985.
-Gewährleistungsbeschluss vom 3. Okt. 1985 (BBl 1985 II 1343 Art. 1, 621).
+Angenommen in der Volksabstimmung vom 28. Okt. 1984, in Kraft seit 1. Jan. 1985. (Urner
+Rechtsbuch, RB 1.1101). Gewährleistungsbeschluss vom 3. Okt. 1985 (BBl 1985 II 1343
+Art. 1, 621).
 
 1
 
 131.214
-
 Art. 4
 
 Kantonsverfassungen
@@ -210,7 +208,6 @@ einen Entscheid innert angemessener Frist.
 3
 
 131.214
-
 Art. 14
 
 Kantonsverfassungen
@@ -252,7 +249,7 @@ a. allgemein
 1 Stimmberechtigt sind alle Schweizerinnen und Schweizer, die das 18. Altersjahr
 
 zurückgelegt haben, im Kanton Uri wohnen und nicht wegen Geisteskrankheit oder
-Geistesschwäche entmündigt sind.2
+Geistesschwäche entmündigt sind.1
 2 In kirchlichen Angelegenheiten sind nur die Kirchenangehörigen und in Angele-
 
 genheiten der Ortsbürgergemeinde nur die Ortsbürger stimmberechtigt.
@@ -271,12 +268,12 @@ b. Ausdehnung
 chen Angelegenheiten Stimmberechtigten ausdehnen.
 2 Die Landeskirchen können diese Befugnis den Kirchgemeinden übertragen.
 
-2
+1
 
 4
 
 Angenommen in der Volksabstimmung vom 5. März 1989. Gewährleistungsbeschluss
-vom 4. Dez. 1989 (BBl 1989 III 1720 719).
+vom 4. Dez. 1989 (BBl 1989 III 1720 Art. 1 Ziff. 1 719).
 
 131.214
 
@@ -311,7 +308,7 @@ den Regierungsrat;
 
 c.
 
-den Landammann und den Landesstatthhalter;
+den Landammann und den Landesstatthalter;
 
 d.
 
@@ -324,7 +321,7 @@ b. bezirksweise
 
 Die Stimmberechtigten des Gerichtsbezirks Uri wählen das Landgericht Uri, jene
 des Gerichtsbezirks Ursern das Landgericht Ursern.
-Art. 233
+Art. 232
 
 Obligatorische Volkswahl.
 c. in der Gemeinde
@@ -339,7 +336,7 @@ Obligatorische Volksabstimmung des Kantons
 Der kantonalen Volksabstimmung unterliegen:
 a.
 
-3
+2
 
 die Verfassungsänderungen;
 
@@ -349,15 +346,14 @@ vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
 5
 
 131.214
-
 b.
 
 Kantonsverfassungen
 
 die kantonalen Gesetze;
 
-c.4 neue Ausgaben des Kantons von mehr als einer Million Franken;
-d.5 neue Ausgaben des Kantons von mehr als hunderttausend Franken, wenn sie
+c.3 neue Ausgaben des Kantons von mehr als einer Million Franken;
+d.4 neue Ausgaben des Kantons von mehr als hunderttausend Franken, wenn sie
 während mindestens zehn Jahren wiederkehrend sind;
 e.
 
@@ -379,7 +375,7 @@ Fakultative Volksabstimmung des Kantons
 
 1 Volksreferenden unterliegen der kantonalen Volksabstimmung, wenn sie von min-
 
-destens vierhundertfünfzig Stimmberechtigten unterzeichnet sind, deren Stimmberechtigung amtlich beglaubigt ist.6
+destens vierhundertfünfzig Stimmberechtigten unterzeichnet sind, deren Stimmberechtigung amtlich beglaubigt ist.5
 2 Volksreferenden sind zulässig gegen:
 
 a.
@@ -390,8 +386,8 @@ b.
 
 Konkordate des Landrates;
 
-c.7 neue Ausgaben des Kantons von mehr als fünfhunderttausend Franken;
-d.8 neue Ausgaben des Kantons von mehr als fünfzigtausend Franken, wenn sie
+c.6 neue Ausgaben des Kantons von mehr als fünfhunderttausend Franken;
+d.7 neue Ausgaben des Kantons von mehr als fünfzigtausend Franken, wenn sie
 während mindestens zehn Jahren wiederkehrend sind;
 e.
 
@@ -411,11 +407,11 @@ Volksabstimmung der Gemeinde
 
 welche gemeindlichen Geschäfte offen und welche an der Urne zu beschliessen sind.
 
+3
 4
 5
 6
 7
-8
 
 6
 
@@ -459,7 +455,7 @@ in der Form der allgemeinen Anregung zulässig.
 2 Kantonale Volksinitiativen müssen sich auf einen einheitlichen Regelungsbereich
 
 beschränken und dürfen weder übergeordnetem Recht widersprechen noch aus tatsächlichen Gründen unmöglich oder inhaltlich unbestimmt sein. Sie müssen von
-mindestens sechshundert Stimmberechtigten unterzeichnet sein, deren Stimmberechtigung amtlich beglaubigt ist.9
+mindestens sechshundert Stimmberechtigten unterzeichnet sein, deren Stimmberechtigung amtlich beglaubigt ist.8
 3 Kantonale Volksinitiativen sind spätestens anderthalb Jahre nach ihrer Einreichung
 
 dem Volk zur Abstimmung vorzulegen. Der Landrat kann der Volksinitiative einen
@@ -481,7 +477,7 @@ Abstimmung vorzulegen.
 
 3 Im Übrigen gelten die Bestimmungen für kantonale Volksinitiativen.
 
-9
+8
 
 Angenommen in der Volksabstimmung vom 8. Juni 1997. Gewährleistungsbeschluss vom
 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
@@ -503,7 +499,7 @@ Urne getroffen.
 2 Wahlen und Abstimmungen der Gemeinden werden durch die Gemeindeversamm-
 
 lung mit Handmehr getroffen, sofern die Gemeindesatzung nichts anderes bestimmt.
-Landratswahlen nach dem Verhältniswahlsystem erfolgen an der Urne.10
+Landratswahlen nach dem Verhältniswahlsystem erfolgen an der Urne.9
 3 Die offene Gemeindeversammlung ist spätestens acht Tage vor ihrem Zusammen-
 
 tritt mit Bezeichnung der Verhandlungsgegenstände öffentlich auszukünden. für Abstimmungen, die an der Urne getroffen werden, bleibt die Gesetzgebung vorbehalten.
@@ -535,7 +531,7 @@ Art. 33
 Der Kanton und die Gemeinden schaffen geeignete Voraussetzungen, damit alle
 Kinder und Jugendlichen ihren Anlagen entsprechend an öffentlichen Volks-, Mittel- und Berufsschulen unterrichtet werden können.
 
-10
+9
 
 8
 
@@ -546,7 +542,7 @@ vom 14. Dez. 1990 (BBl 1990 III 1799 Art. 1 Ziff. 2 II 473).
 
 Uri
 
-Art. 3411
+Art. 3410
 
 Volksschulen.
 a. Schulbesuch
@@ -567,7 +563,7 @@ Volksschulen.
 c. Sonderschulen
 
 Der Kanton führt oder unterstützt Sonderschulen und Heime. Er kann die Gemeinden zu angemessenen Leistungen beiziehen.
-Art. 3712
+Art. 3711
 
 Kindergärten
 
@@ -597,8 +593,8 @@ Erwachsenenbildung und Freizeitbeschäftigung
 Der Kanton und die Gemeinden können die Erwachsenenbildung und Bestrebungen
 für eine sinnvolle Freizeitgestaltung unterstützen.
 
+10
 11
-12
 
 Angenommen in der Volksabstimmung vom 2. März 1997. Gewährleistungsbeschluss
 vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
@@ -608,7 +604,6 @@ vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
 9
 
 131.214
-
 Art. 42
 
 Kantonsverfassungen
@@ -729,8 +724,7 @@ Tätigkeiten.
 11
 
 131.214
-
-Art. 5413
+Art. 5412
 
 Kantonsverfassungen
 
@@ -788,13 +782,14 @@ Mittelbeschaffung
 1 Der Kanton und die Gemeinden beschaffen sich die notwendigen Mittel durch
 
 a.
-13
+12
 
 12
 
 die Erhebung von Steuern, Gebühren und Beiträgen;
 
-Angenommen in der Volksabstimmung vom 2. Dezember 2001. Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 2, 2002 6686).
+Angenommen in der Volksabstimmung vom 2. Dez. 2001. Gewährleistungsbeschluss
+vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 2, 2002 6686).
 
 131.214
 
@@ -1039,10 +1034,10 @@ b.
 
 dem Engeren Rat einer Korporation anzugehören;
 
-c.14 vollamtlicher Angestellter des Kantons oder einer Gemeinde zu sein;
+c.13 vollamtlicher Angestellter des Kantons oder einer Gemeinde zu sein;
 d.
 
-14
+13
 
 16
 
@@ -1057,7 +1052,7 @@ Uri
 
 3 Vollamtlichen Angestellten des Kantons ist es untersagt, dem Landrat als Mitglied
 
-anzugehören.15
+anzugehören.14
 Übergangsbestimmung
 Die durch diese Verfassung geschaffenen Unvereinbarkeiten sind auf Ende der laufenden Amtsdauer zu beheben.
 Art. 77
@@ -1077,11 +1072,11 @@ Verwandte im ersten und zweiten Grad;
 c.
 
 Ehegatten von Verwandten im ersten und zweiten Grad, eingetragene Partnerinnen oder Partner von Verwandten im ersten und zweiten Grad sowie
-Personen, die mit Verwandten im ersten und zweiten Grad in dauernder Lebensgemeinschaft leben.16
+Personen, die mit Verwandten im ersten und zweiten Grad in dauernder Lebensgemeinschaft leben.15
 
 2 Diese Bestimmung gilt nicht für den Landrat.
 
-Art. 7817
+Art. 7816
 
 Ausstand
 
@@ -1104,12 +1099,12 @@ Beschlussfähigkeit
 Mitglieder anwesend sind.
 2 Vorbehalten bleiben die Bestimmungen des Gerichtsorganisationsgesetzes und die
 
-Fälle des gesetzlichen Ausstandes.18
+Fälle des gesetzlichen Ausstandes.17
 
+14
 15
 16
 17
-18
 
 Angenommen in der Volksabstimmung vom 21. Mai 2000. Gewährleistungsbeschluss
 vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
@@ -1123,7 +1118,6 @@ vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
 17
 
 131.214
-
 Art. 81
 
 Kantonsverfassungen
@@ -1136,7 +1130,7 @@ Gültigkeit der absoluten Mehrheit der Stimmenden.
 2 Die Präsidenten stimmen nicht, ausser bei Wahlen. Sie geben den Stichentscheid.
 
 Bei Wahlen entscheidet das Los.
-Art. 8219
+Art. 8218
 
 Vereidigung
 
@@ -1149,12 +1143,12 @@ Amtsdauer
 
 mann und den Landesstatthalter zwei Jahre. Für Angestellte des Kantons, die vom
 Volk gewählt werden, gilt ebenfalls die vierjährige Amtsdauer, soweit der Landrat
-nicht abweichende Bestimmungen dazu erlässt.20
+nicht abweichende Bestimmungen dazu erlässt.19
 2 Für
 
 Behörden und Angestellte der Gemeinden gilt die zweijährige Amtsdauer,
 wenn die Gemeindesatzung nichts anderes bestimmt. Diese kann für bestimmte
-Angestelltengruppen insbesondere auf die periodische Wiederwahl verzichten.21
+Angestelltengruppen insbesondere auf die periodische Wiederwahl verzichten.20
 
 3 Disziplinarmassnahmen bleiben vorbehalten.
 
@@ -1183,9 +1177,9 @@ Information der Öffentlichkeit
 
 Die Behörden unterrichten die Öffentlichkeit über wichtige Probleme, Vorhaben und
 Beschlüsse, sofern nicht entgegenstehende Interessen überwiegen.
+18
 19
 20
-21
 
 18
 
@@ -1218,7 +1212,7 @@ Wahl
 1 Jede Einwohnergemeinde wählt so viele Landräte, als ihr zustehen. für Gemeinden,
 
 denen drei oder mehr Landräte zustehen, gilt das System der Verhältniswahl, für die
-übrigen das System der Mehrheitswahl. Das Nähere regelt das Gesetz.22
+übrigen das System der Mehrheitswahl. Das Nähere regelt das Gesetz.21
 2 Die 64 Sitze verteilen sich auf die Einwohnergemeinden nach ihrer schweizeri-
 
 schen Wohnbevölkerung gemäss jeweils neuester eidgenössischer Volkszählung. Es
@@ -1251,7 +1245,7 @@ Vizepräsidenten.
 
 teil.
 
-22
+21
 
 Angenommen in der Volksabstimmung vom 24. Sept. 1989. Gewährleistungsbeschluss
 vom 14. Dez. 1990 (BBl 1990 III 1799 Art. 1 Ziff. 2 II 473).
@@ -1259,7 +1253,6 @@ vom 14. Dez. 1990 (BBl 1990 III 1799 Art. 1 Ziff. 2 II 473).
 19
 
 131.214
-
 Art. 90
 
 Kantonsverfassungen
@@ -1310,15 +1303,15 @@ den Erziehungsrat, ausser dem Präsidenten;
 
 c.
 
-...23
+…22
 
 d.
 
 den Kommandanten des Urner Bataillons nach den Bundesvorschriften;
 
-e.24 die Angestellten des Kantons, soweit deren Wahl nicht dem Regierungsrat
+e.23 die Angestellten des Kantons, soweit deren Wahl nicht dem Regierungsrat
 vorbehalten ist;
-f.25 den Bankrat.
+f.24 den Bankrat.
 Art. 93
 
 Zuständigkeiten.
@@ -1327,9 +1320,9 @@ d. weitere Zuständigkeiten
 Der Landrat
 a.
 
+22
 23
 24
-25
 
 20
 
@@ -1339,7 +1332,8 @@ Aufgehoben in der Volksabstimmung vom 21. Mai 2000. Gewährleistungsbeschluss vo
 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
 Angenommen in der Volksabstimmung vom 21. Mai 2000. Gewährleistungsbeschluss
 vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
-Angenommen in der Volksabstimmung vom 2. Dezember 2001. Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 2, 2002 6686).
+Angenommen in der Volksabstimmung vom 2. Dez. 2001. Gewährleistungsbeschluss
+vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 2, 2002 6686).
 
 131.214
 
@@ -1351,7 +1345,7 @@ genehmigt die Rechenschaftsberichte des Regierungsrates und des Obergerichtes;
 
 c.
 
-übt die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89bis und 93 Bundesverfassung26);
+übt die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89bis und 93 Bundesverfassung25);
 
 d.
 
@@ -1408,16 +1402,15 @@ c. Organisation
 des Bundes und des Kantons werden Direktionen geschaffen, die im Rahmen ihrer
 Zuständigkeit selbständig entscheiden.
 
-26
+25
 
 [BS 1 3; AS 1949 1511, 1977 807 2228]. Den genannten Bestimmungen entsprechen
-heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 1999 (SR
-101).
+heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 1999
+(SR 101).
 
 21
 
 131.214
-
 Art. 97
 
 Kantonsverfassungen
@@ -1518,7 +1511,7 @@ cher Aufgaben betraut werden, sofern die Mitwirkungsrechte und der Rechtsschutz
 der Bürger sowie die Aufsicht durch den Regierungsrat sichergestellt sind.
 
 3. Unterabschnitt: Die richterlichen Behörden
-Art. 10227
+Art. 10226
 
 Grundsatz
 
@@ -1534,43 +1527,41 @@ Uri.
 3 Die Verwaltungsbehörden erfüllen Aufgaben der Rechtsprechung soweit die Ge-
 
 setzgebung ihnen solche überträgt.
-Art. 10328
+Art. 10327
 
 Organisation, Aufgaben und Verfahren
 
 1 Das Gesetz regelt die Organisation und die Zusammensetzung der richterlichen
 
 Behörden. Es kann für einzelne Gerichte Abteilungen und Kommissionen vorsehen.
-2 Soweit die Gesetzgebung nicht anderes vorsieht, bestimmt die Verordnung die Zu-
+2 Soweit die Gesetzgebung nichts anderes vorsieht, sind die Zuständigkeiten und
 
-ständigkeit der richterlichen Behörden und das Verfahren vor diesen. Hiefür erlässt
-der Landrat namentlich die Zivilprozessordnung, die Strafprozessordnung und die
-Verordnung über die Verwaltungsrechtspflege.
+Verfahren in einer Verordnung zu regeln.28
 Art. 10429
 
 Zivilgerichtsbarkeit
 
 1 Die Zivilgerichtsbarkeit wird ausgeübt durch:
 
+26
 27
 28
 29
 
 a.
 
-die Vermittler;
+die Schlichtungsbehörde;
 
 b.
 
-die Landgerichtspräsidenten Uri und Ursern;
+die Landgerichtspräsidien Uri und Ursern;
 
-c.
-
-die Landgerichte Uri und Ursern;
 Angenommen in der Volksabstimmung vom 17. Mai 1992. Gewährleistungsbeschluss
 vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
 Angenommen in der Volksabstimmung vom 17. Mai 1992. Gewährleistungsbeschluss
 vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+Angenommen in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
+vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
 Angenommen in der Volksabstimmung vom 17. Mai 1992. Gewährleistungsbeschluss
 vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
 
@@ -1578,19 +1569,22 @@ vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
 
 131.214
 
-d.
-
 Kantonsverfassungen
 
-das Obergericht.
+c.
+
+die Landgerichte Uri und Ursern;
+
+d.
+
+das Obergericht.30
 
 2 Die Gesetzgebung kann bestimmte Zivilstreitigkeiten besonderen Organen zuwei-
 
 sen.
-3 Die Schiedsgerichtsbarkeit in Rechtssachen, über die die Parteien frei verfügen
+3 …31
 
-können, wird anerkannt. Die Gesetzgebung ordnet den Weiterzug von Schiedsurteilen an die Zivilgerichte.
-Art. 10530
+Art. 10532
 
 Strafgerichtsbarkeit
 
@@ -1598,15 +1592,23 @@ Strafgerichtsbarkeit
 
 a.
 
-den Staatsanwalt im Strafbefehlsverfahren;
+die Staatsanwaltschaft im Strafbefehlsverfahren;
 
 b.
 
-die Landgerichte Uri und Ursern;
+das Landgerichtsvizepräsidium Uri;
 
 c.
 
-das Obergericht.
+das Landgerichtspräsidium Ursern;
+
+d.
+
+die Landgerichte Uri und Ursern;
+
+e.
+
+das Obergericht.33
 
 2 Organe der Jugendstrafrechtspflege sind:
 
@@ -1626,11 +1628,20 @@ die Jugendgerichtskommission des Obergerichts.
 
 stellen ermächtigen, geringfügige Bussen auszufällen. Der Weiterzug an ein Gericht
 bleibt gewährleistet.
-Art. 105a31
+Art. 105a34
 
 Verwaltungsgerichtsbarkeit
 
 Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
+
+30
+31
+32
+33
+34
+
+24
+
 a.
 
 das Obergericht;
@@ -1638,6 +1649,21 @@ das Obergericht;
 b.
 
 weitere Behörden und Organe, denen die Gesetzgebung Aufgaben der Verwaltungsrechtsprechung überträgt.
+
+Angenommen in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
+vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
+Aufgehoben in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
+vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
+Angenommen in der Volksabstimmung vom 17. Mai 1992. Gewährleistungsbeschluss
+vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+Angenommen in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
+vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
+Angenommen in der Volksabstimmung vom 17. Mai 1992. Gewährleistungsbeschluss
+vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+
+131.214
+
+Uri
 
 3. Abschnitt: Die Gemeinden
 1. Unterabschnitt: Allgemeine Bestimmungen
@@ -1648,23 +1674,8 @@ Selbständigkeit
 1 Im Rahmen der Verfassung und der Gesetzgebung sind die Gemeinden befugt, sich
 
 selber zu organisieren, ihre Behörden und Angestellten zu wählen, ihre Aufgaben
-
-30
-31
-
-24
-
-Angenommen in der Volksabstimmung vom 17. Mai 1992. Gewährleistungsbeschluss
-vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
-Angenommen in der Volksabstimmung vom 17. Mai 1992. Gewährleistungsbeschluss
-vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
-
-131.214
-
-Uri
-
 nach eigenem Ermessen zu erfüllen und ihre öffentlichen Sachen selbständig zu
-verwalten.32
+verwalten.35
 2 Der Regierungsrat übt die Aufsicht über die Gemeinden aus.
 
 Art. 107
@@ -1709,27 +1720,24 @@ berechtigten an.
 2 Jede Einwohnergemeinde hat einen Gemeinderat, jede Kirchgemeinde einen Kir-
 
 chenrat und jede Ortsbürgergemeinde einen Ortsbürgerrat zu wählen. Für besondere
-Aufgaben können weitere Behörden, insbesondere ein Schulrat und ein Sozialrat,
-gewählt werden.33
-3 Die Organisation der Korporationsbürgergemeinden richtet sich nach dem Recht
 
-der Korporationen.
-
-32
-33
+35
 
 Angenommen in der Volksabstimmung vom 21. Mai 2000. Gewährleistungsbeschluss
 vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
-Angenommen in der Volksabstimmung vom 28. Sept. 1997. Gewährleistungsbeschluss
-vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
 
 25
 
 131.214
 
-Art. 109
-
 Kantonsverfassungen
+
+Aufgaben können weitere Behörden, insbesondere ein Schulrat und ein Sozialrat,
+gewählt werden.36
+3 Die Organisation der Korporationsbürgergemeinden richtet sich nach dem Recht
+
+der Korporationen.
+Art. 109
 
 Zuständigkeit
 
@@ -1760,7 +1768,7 @@ d.
 
 das Gemeindebürgerrecht zu erteilen;
 
-e.34 die Landräte, den Gemeinderat, den Schulrat und den Sozialrat und, sofern
+e.37 die Landräte, den Gemeinderat, den Schulrat und den Sozialrat und, sofern
 keine Kirchgemeinde besteht, den Ortspfarrer zu wählen;
 f.
 
@@ -1779,16 +1787,29 @@ Art. 111
 
 Gemeinderat
 
-1 Der Gemeinderat besteht aus dem Präsidenten, dem Vizepräsidenten, dem Verwal-
+1 Der Gemeinderat besteht aus dem Präsidenten, dem Vizepräsidenten, dem Ver-
 
-ter, der Sozialvorsteherin oder dem Sozialvorsteher und einem bis drei Mitgliedern.35
-2 Er leitet und verwaltet die Gemeinde und vertritt sie nach aussen.
-3 Er hat namentlich
+walter, der Sozialvorsteherin oder dem Sozialvorsteher und einem bis drei Mitgliedern.38
 
-34
-35
+36
+37
+38
 
 26
+
+Angenommen in der Volksabstimmung vom 28. Sept. 1997. Gewährleistungsbeschluss
+vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
+Angenommen in der Volksabstimmung vom 28. Sept. 1997. Gewährleistungsbeschluss
+vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
+Angenommen in der Volksabstimmung vom 28. Sept. 1997. Gewährleistungsbeschluss
+vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
+
+131.214
+
+Uri
+
+2 Er leitet und verwaltet die Gemeinde und vertritt sie nach aussen.
+3 Er hat namentlich
 
 a.
 
@@ -1805,15 +1826,6 @@ die Geschäfte der Gemeindeversammlung vorzubereiten und zu vollziehen;
 d.
 
 die Aufträge des Regierungsrates zu erfüllen;
-
-Angenommen in der Volksabstimmung vom 28. Sept. 1997. Gewährleistungsbeschluss
-vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
-Angenommen in der Volksabstimmung vom 28. Sept. 1997. Gewährleistungsbeschluss
-vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
-
-131.214
-
-Uri
 
 e.
 
@@ -1847,7 +1859,7 @@ d.
 
 die Geschäfte der Gemeindeversammlung über das Schulwesen vorzubereiten.
 
-Art. 11336
+Art. 11339
 
 Sozialrat
 
@@ -1855,6 +1867,8 @@ Sozialrat
 
 und zwei bis vier Mitgliedern.
 2 Er hat namentlich
+
+39
 
 a.
 
@@ -1873,6 +1887,15 @@ d.
 
 die Geschäfte der Gemeindeversammlung über die Sozialhilfe vorzubereiten.
 
+Angenommen in der Volksabstimmung vom 28. Sept. 1997. Gewährleistungsbeschluss
+vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
+
+27
+
+131.214
+
+Kantonsverfassungen
+
 3. Unterabschnitt: Die Kirchgemeinde
 Art. 114
 
@@ -1890,18 +1913,6 @@ Kirchenrat
 1 Der Kirchenrat besteht aus dem Präsidenten, dem Vizepräsidenten, dem Verwalter
 
 und mindestens zwei Mitgliedern.
-
-36
-
-Angenommen in der Volksabstimmung vom 28. Sept. 1997. Gewährleistungsbeschluss
-vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
-
-27
-
-131.214
-
-Kantonsverfassungen
-
 2 Er erfüllt die ihm durch das Organisationsstatut zugewiesenen Aufgaben.
 
 4. Unterabschnitt: Die Ortsbürgergemeinde
@@ -1939,6 +1950,13 @@ Art. 119
 Grundsatz
 
 Die Verfassung kann jederzeit ganz oder teilweise revidiert werden.
+
+28
+
+131.214
+
+Uri
+
 Art. 120
 
 Teilrevision
@@ -1954,12 +1972,6 @@ Totalrevision
 1 Der Landrat oder auf Volksinitiative hin das Volk können die Totalrevision der
 
 Kantonsverfassung beschliessen.
-28
-
-131.214
-
-Uri
-
 2 Die Totalrevision wird von einem Verfassungsrat vorgenommen, der vom Volk
 
 nach den Bestimmungen über die Landratswahlen gewählt wird. Mitglieder des
@@ -1973,7 +1985,7 @@ Art. 122
 
 Aufhebung bisherigen Rechts
 
-Die Verfassung des Kantons Uri vom 6. Mai 188837 wird aufgehoben.
+Die Verfassung des Kantons Uri vom 6. Mai 188840 wird aufgehoben.
 Art. 123
 
 Inkrafttreten
@@ -2001,18 +2013,9 @@ Amtsdauer, längstens bis zum 31. Dezember 1988, im Amt.
 2 Bestehende Behörden, die sich nicht mehr auf eine Verfassungsgrundlage stützen
 
 können, werden auf das Ende der laufenden Amtsdauer aufgelöst.
-
-Übergangsbestimmung zu den revidierten Artikeln 30 Absatz 2
-und 88 Absatz 138
-Das Gesetz ist dem Volk innert zwei Jahren seit der Annahme dieser Verfassungsänderung zur Abstimmung vorzulegen. Bis zum Inkrafttreten dieses Gesetzes wird der
-Landrat nach dem System der Mehrheitswahl gewählt.
-
-37
-38
+40
 
 [AB 1888 nach 108]
-Angenommen in der Volksabstimmung vom 24. Sept. 1989. Gewährleistungsbeschluss
-vom 14. Dez. 1990 (BBl 1990 III 1799 Art. 1 Ziff. 2 II 473).
 
 29
 
@@ -2020,12 +2023,29 @@ vom 14. Dez. 1990 (BBl 1990 III 1799 Art. 1 Ziff. 2 II 473).
 
 Kantonsverfassungen
 
+Übergangsbestimmung zu den revidierten Artikeln 30 Absatz 2
+und 88 Absatz 141
+Das Gesetz ist dem Volk innert zwei Jahren seit der Annahme dieser Verfassungsänderung zur Abstimmung vorzulegen. Bis zum Inkrafttreten dieses Gesetzes wird der
+Landrat nach dem System der Mehrheitswahl gewählt.
+
+41
+
+30
+
+Angenommen in der Volksabstimmung vom 24. Sept. 1989. Gewährleistungsbeschluss
+vom 14. Dez. 1990 (BBl 1990 III 1799 Art. 1 Ziff. 2 II 473).
+
+131.214
+
+Uri
+
 Sachregister
 Die Zahlen verweisen auf die Artikel und Artikelteile der Verfassung
 
 Abstimmungen s. Volksabstimmungen
 Abstimmungsordnung 30
-Allmendbürgergemeinde s. Ortsbürgergemeinde
+Allmendbürgergemeinde s. Gemeinden,
+Korporationen
 Alter als Voraussetzung der Stimmberechtigung 171
 Amtsantritt 84
 Amtsdauer 83
@@ -2033,13 +2053,14 @@ Amtszwang 85
 Angestellte
 – Amtsdauer 831, 2
 – Ausstand 78
-– Unvereinbarkeiten 76
+– Unvereinbarkeiten 76, 77
 – Vereidigung 82
-– Wahl durch den Landrat 92 e
-– Wahl durch die Gemeinde 23, 106 1
+– Wahl durch den Landrat 92e
+– Wahl durch die Gemeinde 23, 1061
 Anleihen Zuständigkeit des Landrates
 93b
-Armenwesen s. Sozialhilfe
+Ausbildung s. Bildungswesen
+Ausstand 78
 Bauwesen 48
 Begnadigung Zuständigkeit des Landrates 93e
 Behörden
@@ -2050,12 +2071,11 @@ Behörden
 – Beschlussfähigkeit 80
 – Beschlussfassung 81
 – Informationspflicht 86
+– Unvereinbarkeiten 76, 77
 – Vereidigung 82
-– Verwandtenausschluss 77
 s. auch Verwaltung
 Berufsschulen 38
-Bildungswesen und Kulturpflege 33–43
-Bisheriges Recht Weitergeltung 124
+Bildungswesen 33–43
 Budget s. Voranschlag
 Bundesstaatliche Mitwirkungsrechte
 Ausübung durch den Landrat 93c
@@ -2066,8 +2086,6 @@ Bürgerrecht
 Einwohnergemeinde
 – Aufgaben 1071
 – Begriff 641a
-
-30
 
 – Gemeinderat 111
 – Gemeindeversammlung 110
@@ -2086,32 +2104,41 @@ Erziehungsrat
 Finanzausgleich 61
 Finanzhaushalt und Finanzplan
 – Allgemeines 58
+– Beschlüsse 91
 – Mittelbeschaffung 59
 s. auch Steuererhebung
 Freiheitsrechte 12
 s. auch Grundrechte
 Gemeinden
+– Allmendbürgergemeinde s. Korporationen
+– Amtsantritt 842
+– Amtsdauer 832
 – Arten 64
 – Aufgaben 107
 – Gebietsveränderungen 66
-– Gemeindebehörden
-– Amtsantritt 842
-– Amtsdauer 832
-– Verwandtenausschluss 771
+– Gemeindebehörden 108–113
 – Gemeindeverbände 71
 – Organisation 108
 – Rechtsnatur 65
 – Selbständigkeit 106
-– Vermögensübertragung 107
-Übergangsbest.
+– Unvereinbarkeiten 76, 77
+– Vermögensübertragung 107, Übergangsbest.
 – Zuständigkeit 109
 s. auch Einwohnergemeinden, Kirchgemeinde, Korporationsbürgergemeinde,
 Ortsbürgergemeinde
 Gerichte
 – Amtsantritt der Mitglieder 841
 – Aufgaben 103
+– Beschlussfähigkeit 80, 81
 – Grundsatz 102
+– Landgerichte / Gerichte erster Instanz
+22, 104
+– Obergericht s. Obergericht
 – Öffentlichkeit der Verhandlungen 79
+
+31
+
+131.214
 – Organisation 103
 – Sitze 632
 – Strafgerichtsbarkeit 105
@@ -2119,14 +2146,13 @@ Gerichte
 – Verfahren 103
 – Verwaltungsgerichtsbarkeit 105a
 – Zivilgerichtsbarkeit 104
-
-Uri
-
+Gesetzgebung 90
 Gesundheitswesen
 – Aufgaben des Kantons 46
 – Grundsatz 45
 Gewaltentrennung 75
-Gewässer s. Wasserkräfte
+Gewässer 501, s. auch Grundwasser,
+Wasserkräfte
 Grundrechte 10–16
 – Schranken 14
 – Verwirklichung 15
@@ -2141,11 +2167,13 @@ Kanton
 – Gliederung in Einwohnergemeinden
 67
 – Hauptort 631
+s. auch Verwaltung
 Kantonalbank 54
 – Bankrat. Wahl 92f
 Kantonsspital Betrieb 462
 Kindergärten 37
 Kirche
+– Kirchgemeinden s. Kirchgemeinden
 – Landeskirchen 7
 – Organisationsstatut 83
 – Selbständigkeit 8
@@ -2163,6 +2191,11 @@ Konkordate
 – Abschluss durch den Regierungsrat
 972d
 – Genehmigung durch den Landrat 93a
+
+32
+
+Kantonsverfassungen
+
 Korporationen
 – Rechtsnatur 72
 – Selbständigkeit 118
@@ -2174,9 +2207,6 @@ Korporationsbürgergemeinde
 – Bildung und Organisation 662, 70,
 1083
 Kulturpflege durch Kanton und Gemeinden 42
-
-131.214
-
 Landammann
 – Amtsdauer 831
 – Volkswahl 21
@@ -2187,6 +2217,7 @@ Landesstatthalter
 Landgerichte s. Gerichte
 Landrat
 – Amtsantritt 841
+– Beschlussfähigkeit 80, 81
 – Oberaufsicht über die Regierungs- und
 Verwaltungstätigkeit 972g
 – Öffentlichkeit der Verhandlungen 791
@@ -2195,7 +2226,7 @@ Verwaltungstätigkeit 972g
 – Unvereinbarkeit 761
 – Verfahrensordnung 89
 – Wahl des 302, 881, UeB
-– Zuständigkeit
+– Zuständigkeiten
 – Gesetzgebung 90
 – Finanzbeschlüsse 91
 – Wahlen 92
@@ -2216,6 +2247,9 @@ Obergericht
 Ortsbürgergemeinde
 – Aufgaben 1073
 – Ausscheidung 69
+
+Uri
+
 – Begriff 641c
 – Gemeindeversammlung 116
 – Organisation 1082
@@ -2227,19 +2261,17 @@ Pflichterfüllung gesetzliche 16
 Politische Rechte und Pflichten 17–30
 Privatschulen 39
 Raumplanung 47
+Recht, Weitergeltung des bisherigen
+Rechts 124
 Rechtsgleichheit 11
 Rechtsschutz 13
-
-31
-
-131.214
-
 Regalrechte
 – Begriff 55
 – Bergregal 57
 – Salz-, Jagd- und Fischereiregal 56
 Regierungsrat
 – Amtsantritt 841
+– Beschlussfähigkeit 80, 81
 – Befugnisse und Tätigkeiten 97
 – Leitung der Verwaltung 99
 – Organisation, Kollegialbehörde 96
@@ -2247,25 +2279,29 @@ Regierungsrat
 – Sitz 632
 – Stellung und Zusammensetzung 94
 – Unvereinbarkeit 76
-– Volkswahl 21
 – Vertretung des Kantons nach innen
 und aussen 972a
-– Wahl 95
+– Wahl 21, 95
 Religion s. Kirchen
 Revision der Verfassung s. Verfassung
-Schulen 33–39
+Schlichtungsbehörde 1041a
+Schulen 33–39, 112
 Schulrat 112
 Sozialrat
-– Wahl 108 2, 110 1e
-– Zusammensetzung 113 1
-– Aufgaben 113 2
+– Wahl 1082, 1101e
+– Zusammensetzung 1131
+– Aufgaben 1132
 Souveränität 1
 Sozialhilfe
 – Aufgabenteilung 441
 – Schaffung von Sozialversicherungseinrichtungen 442, 3
 Spitäler 462
 s. auch Gesundheitswesen
+Staatsanwaltschaft 1051a
 Staatshaftung 4
+
+131.214
+
 Staatsrechnung
 – Abnahme durch den Landrat 91c
 – Vorlage durch den Regierungsrat 972g
@@ -2286,30 +2322,29 @@ Stimm- und Wahlrecht
 – im Kanton 301
 Stipendien und Darlehen 40
 Suchtgefahren Bekämpfung 452
-
-32
-
-Kantonsverfassungen
-
 Umweltschutz 49
+Unvereinbarkeiten 76–78
 Urnenwahlen 301
 Verantwortlichkeit der Organe 5
 s. auch Staatshaftung
+Vereidigung 82
 Verfassung
 – Revision
 – Grundsatz 119
 – Teilrevision 120
 – Totalrevision 121
-Verkehrswege Bau und Unterhalt 482
+Verkehrswege Bau, Unterhalt und
+Schutz 482
 Verwaltung
 – Gliederung 101
 – Leitung 99
 – Übertragung von Verwaltungsaufgaben an privatrechtliche Organisationen
 1013
-– Verantwortlichkeit der Organe 5
+– Verantwortlichkeit 4, 5
 – Verwaltungsbeschwerden, Entscheid
 993
 Volksabstimmungen
+– Abstimmungsordnung 30
 – fakultative 25
 – in der Gemeinde 26
 – obligatorische 24
@@ -2318,6 +2353,11 @@ Volksinitiative (Volksbegehren)
 – Gegenstand 27
 – Form und Verfahren 28
 – in der Gemeinde 29
+
+33
+
+131.214
+
 Volksschulen
 – Grundsätze in Gesetzen 43
 – Schulbesuch 34
@@ -2325,9 +2365,17 @@ Volksschulen
 – Trägerschaft, Aufsicht 35
 Volkswahlen s. Wahlen
 Voranschlag (Budget)
-– Beschliessung durch den Landrat 91h
+– Beschliessung durch den Landrat 91b
 – Vorlage durch den Regierungsrat 972g
+Vormundschaftswesen s. Sozialhilfe
+Wählbarkeit 17–19
+
+34
+
+Kantonsverfassungen
+
 Wahlen
+– Abstimmungsordnung 30
 – im Bezirk 22
 – in der Gemeinde 23
 – im Kanton 21
