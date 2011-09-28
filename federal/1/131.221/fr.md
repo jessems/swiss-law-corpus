@@ -4,8 +4,8 @@ sr: "131.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga"
 title: "Constitution du canton de Soleure, du 8 juin 1986"
 lang: "fr"
-version: "2006-06-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20060612/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20060612-fr-pdf-a.pdf"
+version: "2011-09-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20110929/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20110929-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduction1
 
 Constitution
 du canton de Soleure
-du 8 juin 1986 (Etat le 11 juillet 2006)
+du 8 juin 1986 (Etat le 29 septembre 2011)
 
 Le peuple du canton de Soleure,
 conscient d’être responsable devant Dieu de l’être humain, de la communauté et du
@@ -47,9 +47,8 @@ Relations avec les autres cantons
 1 Le canton de Soleure collabore avec les autres cantons et s’engage activement dans
 
 la recherche de solutions communes.
-2 I1 se considère comme un médiateur entre les communautés culturelles de la Suis-
+2 I1 se considère comme un médiateur entre les communautés culturelles de la Suisse.
 
-se.
 Art. 3
 
 Relations avec les communes
@@ -57,8 +56,8 @@ Relations avec les communes
 1 Le canton reconnaît l’autonomie des communes.
 2 La législation leur octroie une vaste latitude dans leur organisation.
 
-Acceptée en votation populaire du 8 juin 1986, en vigueur depuis le 1er janv. 1988. Garantie par
-l’Ass. féd. le 21 sept. 1987 (FF 1987 III 261 art. 1, II 626).
+Acceptée en votation populaire du 8 juin 1986, en vigueur depuis le 1er janv. 1988. Garantie de
+l’Ass. féd. du 21 sept. 1987 (FF 1987 III 261 art. 1, II 626).
 1
 Le texte original est publié, sous le même chiffre, dans l’édition allemande du présent
 recueil.
@@ -78,7 +77,7 @@ Art. 5
 
 Respect de la Constitution et de la loi
 
-1 celui qui assume des tâches publiques est lié par la Constitution et par la loi. Il agit
+1 Celui qui assume des tâches publiques est lié par la Constitution et par la loi. Il agit
 
 exclusivement dans l’intérêt public et respecte, dans tous les domaines, les principes
 de l’égalité de traitement et de la proportionnalité.
@@ -121,6 +120,13 @@ Art. 10
 Liberté de croyance, de conscience et de culte
 
 La liberté de croyance et de conscience, ainsi que la liberté de culte sont intangibles.
+
+2
+
+131.221
+
+Soleure
+
 Art. 11
 
 Liberté d’opinion et d’information
@@ -128,12 +134,6 @@ Liberté d’opinion et d’information
 1 Chacun peut librement former son opinion, l’exprimer et la répandre par la parole,
 
 l’écrit, l’image ou de toute autre manière et recevoir librement les opinions exprimées par d’autres.
-2
-
-131.221
-
-Soleure
-
 2 Chacun a le droit d’utiliser les sources d’informations accessibles à tous.
 3 Chacun a le droit d’accéder aux documents officiels. La loi définit ce droit.2
 
@@ -187,8 +187,8 @@ lutte légitimes dans les conflits qui les opposent.
 
 2
 
-Accepté en votation populaire du 2 déc. 2001. Garantie par l’Ass. féd. le 23 sept. 2002
-(FF 2002 6133 art. 1 ch. 4 3304).
+Accepté en votation populaire du 2 déc. 2001. Garantie de l’Ass. féd. du 23 sept. 2002
+(FF 2002 6133 art. 1 ch. 4, 3304).
 
 3
 
@@ -253,7 +253,7 @@ l’exige l’intérêt public particulier qui a justifié l’établissement de
 
 4
 
-Accepté en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Accepté en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
 
 131.221
@@ -306,7 +306,7 @@ Art. 25
 le canton.4
 4
 
-Accepté en votation populaire du 2 juin 1991. Garantie par l’Ass. féd. le 3 oct. 1991
+Accepté en votation populaire du 2 juin 1991. Garantie de l’Ass. féd. du 3 oct. 1991
 (FF 1991 IV 196 art. 1 ch. 2, III 1113).
 
 5
@@ -355,27 +355,27 @@ b. les membres du Conseil d’Etat;
 
 dans des organes de district ou d’arrondissement:
 a.5 les présidents des tribunaux de district,
-b. ... 6
+b. ...6
 c. les juges de district et leurs suppléants,
-d. ... 7
-e. ... 8
+d. ...7
+e. ...8
 
 4.
 
 dans des organes de communes:
 a. les membres du conseil communal,
-b. 9 le maire.
+b.9 le maire.
 
-Acceptée en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Acceptée en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Abrogée en votation populaire du 4 mars 2001. Garantie par l’Ass. féd. le 11 déc. 2001
-(FF 2001 6542 art. 1 ch. 4 4879).
-Abrogée en votation populaire du 4 mars 2001. Garantie par l’Ass. féd. le 11 déc. 2001
-(FF 2001 6542 art. 1 ch. 4 4879).
-Abrogée en votation populaire du 4 mars 2001. Garantie par l’Ass. féd. le 11 déc. 2001
-(FF 2001 6542 art. 1 ch. 4 4879).
-Acceptée en votation populaire du 25 sept. 2005. Garantie par l’Ass. féd. le 12 juin 2006
-(FF 2006 5853 art. 1 ch. 2 2725).
+Abrogée en votation populaire du 4 mars 2001. Garantie de l’Ass. féd. du 11 déc. 2001
+(FF 2001 6542 art. 1 ch. 4, 4879).
+Abrogée en votation populaire du 4 mars 2001. Garantie de l’Ass. féd. du 11 déc. 2001
+(FF 2001 6542 art. 1 ch. 4, 4879).
+Abrogée en votation populaire du 4 mars 2001. Garantie de l’Ass. féd. du 11 déc. 2001
+(FF 2001 6542 art. 1 ch. 4, 4879).
+Acceptée en votation populaire du 25 sept. 2005. Garantie de l’Ass. féd. du 12 juin 2006
+(FF 2006 5853 art. 1 ch. 2, 2725).
 
 131.221
 
@@ -439,11 +439,11 @@ l’examen de la Chancellerie d’Etat; son avis ne lie pas les auteurs de l’i
 11
 12
 
-Accepté en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Accepté en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Acceptée en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Acceptée en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Accepté en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Accepté en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
 
 7
@@ -475,7 +475,7 @@ est soumise dans le délai d’une année au vote du peuple. Lorsque le Grand Co
 ou le peuple approuve l’initiative, le Grand Conseil présente, dans les deux ans qui
 suivent l’acceptation de l’initiative, un texte qui réalise cette dernière. Ce texte est
 soumis, en même temps qu’un contre-projet éventuel, à la décision du peuple.
-L’initiative en matière d’enveloppe budgétaire est régie par l’art. 33a. 14
+L’initiative en matière d’enveloppe budgétaire est régie par l’art. 33a.14
 Art. 33
 
 Votation portant sur plusieurs objets
@@ -504,11 +504,11 @@ officielle du texte de l’initiative.
 
 8
 
-Phrase acceptée en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars
-2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Phrase acceptée en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars
-2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Accepté en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Phrase acceptée en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du
+14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
+Phrase acceptée en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du
+14 mars 2005 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
+Accepté en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
 
 131.221
@@ -553,28 +553,22 @@ d.18 les lois ainsi que les traités internationaux et concordats dont le conten
 lieu de loi, quand ils ont été adoptés par moins des deux tiers des membres
 présents du Grand Conseil;
 e.19 les arrêtés du Grand Conseil qui portent sur des dépenses nouvelles et uniques dont le montant excède 5 millions de francs ou sur des dépenses annuellement renouvelables dont le montant excède 500 000 francs;
+f.
 
 16
 17
 18
 19
 
-f.
-
 les initiatives constitutionnelles et législatives présentées sous forme de projet rédigé et les contreprojets qui leur sont opposés;
 
-g.
-
-les initiatives conçues en termes généraux auxquelles le Grand Conseil
-n’entend pas donner suite;
-
-Accepté en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Accepté en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Acceptée en votation populaire du 29 nov. 1998. Garantie par l’Ass. féd. le 21 déc. 1999
+Acceptée en votation populaire du 29 nov. 1998. Garantie de l’Ass. féd. du 21 déc. 1999
 (FF 2000 127 art. 1 ch. 3, 1999 4957).
-Acceptée en votation populaire du 29 nov. 1998. Garantie par l’Ass. féd. le 21 déc. 1999
+Acceptée en votation populaire du 29 nov. 1998. Garantie de l’Ass. féd. du 21 déc. 1999
 (FF 2000 127 art. 1 ch. 3, 1999 4957).
-Acceptée en votation populaire du 29 nov. 1998. Garantie par l’Ass. féd. le 21 déc. 1999
+Acceptée en votation populaire du 29 nov. 1998. Garantie de l’Ass. féd. du 21 déc. 1999
 (FF 2000 127 art. 1 ch. 3, 1999 4957).
 
 9
@@ -582,6 +576,11 @@ Acceptée en votation populaire du 29 nov. 1998. Garantie par l’Ass. féd. le 
 131.221
 
 Constitutions cantonales
+
+g.
+
+les initiatives conçues en termes généraux auxquelles le Grand Conseil
+n’entend pas donner suite;
 
 h.
 
@@ -642,13 +641,25 @@ les arrêtés sur les mandats populaires visés à l’art. 34;
 
 bbis.22 les arrêtés de planification visés à l’art. 73;
 c.23 les arrêtés visés à l’art. 74;
-
 20
 21
 22
 23
 
 10
+
+Acceptée en votation populaire du 29 nov. 1998. Garantie de l’Ass. féd. du 21 déc. 1999
+(FF 2000 127 art. 1 ch. 3, 1999 4957).
+Acceptée en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
+(FF 2005 2209 art. 1 ch. 2, 2004 5287).
+Acceptée en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
+(FF 2005 2209 art. 1 ch. 2, 2004 5287).
+Acceptée en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
+(FF 2005 2209 art. 1 ch. 2, 2004 5287).
+
+131.221
+
+Soleure
 
 d.
 
@@ -657,18 +668,6 @@ les arrêtés en matière d’élections et de nominations selon l’art. 75;
 e.
 
 les arrêtés selon l’art. 76, al. 1.
-Acceptée en votation populaire du 29 nov. 1998. Garantie par l’Ass. féd. le 21 déc. 1999
-(FF 2000 127 art. 1 ch. 3, 1999 4957).
-Acceptée en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
-(FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Acceptée en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
-(FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Acceptée en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
-(FF 2005 2209 art. 1 ch. 2, 2004 5287).
-
-131.221
-
-Soleure
 
 2 La loi sur l’exercice des droits populaires peut prévoir d’autres exceptions concer-
 
@@ -793,11 +792,11 @@ corporations autonomes de droit public.
 
 12
 
-Accepté en votation populaire du 8 fév. 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Accepté en votation populaire du 8 fév. 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Accepté en votation populaire du 3 mars 2002. Garantie par l’Ass. féd. le 12 mars 2003
+Accepté en votation populaire du 3 mars 2002. Garantie de l’Ass. féd. du 12 mars 2003
 (FF 2003 2572 art. 1 ch. 4, 2002 6213).
-Accepté en votation populaire du 8 fév. 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Accepté en votation populaire du 8 fév. 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
 
 131.221
@@ -815,7 +814,7 @@ Art. 46
 
 Impôts communaux
 
-1 sur la base de la taxation concernant l’impôt d’Etat, les communes politiques
+1 Sur la base de la taxation concernant l’impôt d’Etat, les communes politiques
 
 perçoivent des impôts sur le revenu et la fortune des personnes physiques, ainsi que
 sur le bénéfice et le capital des personnes morales.
@@ -886,7 +885,7 @@ La commune bourgeoise se compose de toutes les personnes qui possèdent le droit
 de cité dans la commune, indépendamment de leur lieu de domicile.
 Art. 52
 
-Taches
+Tâches
 
 La commune bourgeoise a en particulier les tâches suivantes:
 a.
@@ -895,7 +894,7 @@ l’octroi du droit de cité communal;
 
 b.
 
-... 27
+...27
 
 c.
 
@@ -928,7 +927,7 @@ comme étant de droit public.
 
 14
 
-Abrogée en votation populaire du 29 janv. 1995. Garantie par l’Ass. féd. le 14 mars 1996
+Abrogée en votation populaire du 29 janv. 1995. Garantie de l’Ass. féd. du 14 mars 1996
 (FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
 
 131.221
@@ -964,16 +963,18 @@ Synodes
 1 Les synodes veillent aux intérêts généraux de leur communauté religieuse et règlent
 
 les affaires communes des paroisses.
-2 La paroisse peut accorder le droit de vote aux étrangers établis.
+2 Leurs statuts doivent être approuvés par le Conseil d’Etat.
 
 Art. 57
 
 Rapports avec le canton
 
-1 Les synodes veillent aux intérêts généraux de leur communauté religieuse et règlent
+1 Le canton exerce la surveillance sur les paroisses et la haute surveillance sur les
 
-les affaires communes des paroisses.
-2 Leurs statuts doivent être approuvés par le Conseil d’Etat.
+synodes. L’autonomie interne des Eglises est garantie.
+2 La législation de même que les traités internationaux et les concordats sont réser-
+
+vés.
 
 Section 5
 Autorités cantonales
@@ -1060,8 +1061,8 @@ autorités, des fonctionnaires et des employés.
 
 16
 
-Accepté en votation populaire du 4 mars 2001. Garantie par l’Ass. féd. le 11 déc. 2001
-(FF 2001 6542 art. 1 ch. 4 4879).
+Accepté en votation populaire du 4 mars 2001. Garantie de l’Ass. féd. du 11 déc. 2001
+(FF 2001 6542 art. 1 ch. 4, 4879).
 
 131.221
 
@@ -1120,13 +1121,13 @@ justifiés.32
 31
 32
 
-Phrase acceptée en votation populaire du 3 mars 2002. Garantie par l’Ass. féd. le 12 mars
-2003 (FF 2003 2572 art. 1 ch. 4, 2002 6213).
-Accepté en votation populaire du 3 mars 2002. Garantie par l’Ass. féd. le 12 mars 2003
+Phrase acceptée en votation populaire du 3 mars 2002. Garantie de l’Ass. féd. du
+12 mars 2003 (FF 2003 2572 art. 1 ch. 4, 2002 6213).
+Accepté en votation populaire du 3 mars 2002. Garantie de l’Ass. féd. du 12 mars 2003
 (FF 2003 2572 art. 1 ch. 4, 2002 6213).
-Accepté en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Accepté en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Accepté en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Accepté en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
 
 17
@@ -1190,11 +1191,11 @@ d’accomplir une tâche étatique dans une direction déterminée.
 
 18
 
-Accepté en votation populaire du 28 nov. 2004. Garantie par l’Ass. féd. le 6 oct. 2005
-(FF 2005 5625 art. 1 ch. 2 2715).
-Accepté en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Accepté en votation populaire du 28 nov. 2004. Garantie de l’Ass. féd. du 6 oct. 2005
+(FF 2005 5625 art. 1 ch. 2, 2715).
+Accepté en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Accepté en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Accepté en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
 
 131.221
@@ -1257,21 +1258,21 @@ postes qui doivent être mis au concours.
 42
 43
 
-Accepté en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Accepté en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Acceptée en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Acceptée en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Acceptée en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Acceptée en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Accepté en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Accepté en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Accepté en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Accepté en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Acceptée en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Acceptée en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Acceptée en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Acceptée en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Acceptée en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Acceptée en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
 
 19
@@ -1296,7 +1297,7 @@ d’experts consultatives;
 
 c.
 
-... 44
+...44
 
 d.
 
@@ -1351,11 +1352,11 @@ et coordonne les activités de l’Etat.
 
 20
 
-Abrogée en votation populaire du 6 juin 1993. Garantie par l’Ass. féd. le 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 1; 1993 IV 473).
+Abrogée en votation populaire du 6 juin 1993. Garantie de l’Ass. féd. du 9 juin 1994
+(FF 1994 III 334 art. 1 ch. 1, 1993 IV 473).
 [RS 1 3; RO 1949 614, 1977 807 2228]. Aux dispositions mentionnées correspondent
-actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Constitution du 18 avril
-1999 (RS 101).
+actuellement les art. 45, 136, 140, 141, 151, 159, 160 et 165 de la Cst. du 18 avril 1999
+(RS 101).
 
 131.221
 
@@ -1405,12 +1406,10 @@ Art. 81
 
 Direction de l’administration
 
-1 Le
+1 Le Conseil d’Etat détermine, conformément à la Constitution et à la loi, l’organisa-
 
-Conseil d’Etat détermine, conformément à la Constitution et à la loi,
-l’organisation judicieuse de l’administration. Il veille à assurer un service public
-conforme au droit et axé sur l’efficacité.48
-
+tion judicieuse de l’administration. Il veille à assurer un service public conforme au
+droit et axé sur l’efficacité.48
 2 I1 statue dans la mesure prévue par la loi sur les recours administratifs. L’art. 88,
 
 al. 3, est applicable par analogie.
@@ -1418,11 +1417,11 @@ al. 3, est applicable par analogie.
 47
 48
 
-Acceptée en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Acceptée en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Accepté en votation populaire du 29 juin 2003. Garantie par l’Ass. féd. le 10 mars 2004
+Accepté en votation populaire du 29 juin 2003. Garantie de l’Ass. féd. du 10 mars 2004
 (FF 2004 1273 art. 1 ch. 3, 2003 7377).
-Accepté en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Accepté en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
 
 21
@@ -1432,7 +1431,7 @@ Art. 82
 
 Constitutions cantonales
 
-Antres attributions
+Autres attributions
 
 1 Le Conseil d’Etat
 
@@ -1499,7 +1498,7 @@ c.
 
 déléguer des tâches administratives à des unités administratives autonomes, à
 des organisations intercantonales ou intercommunales, à des entreprises
-d’économie mixte ou à des organisations de droit privé.
+d’économie mixte ou, exceptionnellement, à des privés ou à des organisations de droit privé.
 
 2 La protection juridique des citoyens et la surveillance par le Conseil d’Etat doivent
 
@@ -1508,8 +1507,8 @@ d’économie mixte ou à des organisations de droit privé.
 
 22
 
-Acceptée en votation populaire du 6 juin 1993. Garantie par l’Ass. féd. le 9 juin 1994
-(FF 1994 III 334 art. 1 ch. 1; 1993 IV 473).
+Acceptée en votation populaire du 6 juin 1993. Garantie de l’Ass. féd. du 9 juin 1994
+(FF 1994 III 334 art. 1 ch. 1, 1993 IV 473).
 
 131.221
 
@@ -1571,20 +1570,30 @@ les tribunaux de district;
 
 d.
 
-les tribunaux de prud’hommes;
+...51
 
 e.
 
-le Tribunal cantonal.
+le Tribunal cantonal;
+
+f.52
+
+d’autres tribunaux et autorités de conciliation, dans les limites prévues par la
+loi.
 
 2 Les litiges peuvent être jugés par des tribunaux arbitraux dans les limites fixées par
 
 la législation.
-
 50
+51
+52
 
-Acceptée en votation populaire du 4 mars 2001. Garantie par l’Ass. féd. le 11 déc. 2001
-(FF 2001 6542 art. 1 ch. 4 4879).
+Acceptée en votation populaire du 4 mars 2001. Garantie de l’Ass. féd. du 11 déc. 2001
+(FF 2001 6542 art. 1 ch. 4, 4879).
+Abrogée en votation populaire du 26 sept. 2010. Garantie de l’Ass. féd. du 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 5, 4149).
+Acceptée en votation populaire du 26 sept. 2010. Garantie de l’Ass. féd. du 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 5, 4149).
 
 23
 
@@ -1597,16 +1606,15 @@ Juridiction pénale
 
 1 La juridiction pénale est exercée par
 
-a.
-
-les juges de paix;
-
-b.51 les avocats des mineurs;
+a. et b. ...53
 c.
 
 les présidents des tribunaux des mineurs;
 
-d.52 le tribunal des mineurs;
+d.54
+
+le tribunal des mineurs;
+
 e.
 
 les présidents des tribunaux de district;
@@ -1619,31 +1627,35 @@ g.
 
 le Tribunal cantonal;
 
-h.53 le juge de l’arrestation;
-... 54.
+h.55
+
+le juge de l’arrestation.
 
 i.
 
-2 Les autorités chargées de la justice pénale sont le ministère public, le ministère
+...56
 
-public des mineurs et la police.55
+2 Les autorités chargées de la poursuite pénale sont le ministère public, le ministère
+
+public des mineurs, la police et les juges de paix.57
 3 La loi règle, en matière de décisions pénales, les compétences du procureur princi-
 
-pal, des procureurs, des avocats des mineurs et des fonctionnaires de l’instruction
-ainsi que la compétence des autorités administratives d’infliger des amendes.56
+pal, des procureurs, des avocats des mineurs, des fonctionnaires de l’instruction et
+des juges de paix ainsi que la compétence des autorités administratives d’infliger des
+peines.58
 Art. 91
 
 Juridiction administrative
 
 La juridiction administrative est exercée par
 
-51
-52
 53
 54
 55
 56
 57
+58
+59
 
 24
 
@@ -1665,32 +1677,32 @@ la Commission d’estimation;
 
 e.
 
-... 57
+...59
 
 f.
 
 d’autres tribunaux spéciaux dans la mesure où ils sont prévus par la loi.
 
-Acceptée en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Abrogées en votation populaire du 26 sept. 2010. Garantie de l’Ass. féd. du 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 5, 4149).
+Acceptée en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Acceptée en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Acceptée en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Acceptée en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
+Abrogée en votation populaire du 16 mai 2004. Garantie de l’Ass. féd. du 14 mars 2005
 (FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Abrogée en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
-(FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Accepté en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
-(FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Accepté en votation populaire du 16 mai 2004. Garantie par l’Ass. féd. le 14 mars 2005
-(FF 2005 2209 art. 1 ch. 2, 2004 5287).
-Abrogée en votation populaire du 28 nov. 2004. Garantie par l’Ass. féd. le 6 oct. 2005
-(FF 2005 5625 art. 1 ch. 2 2715).
+Accepté en votation populaire du 26 sept. 2010. Garantie de l’Ass. féd. du 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 5, 4149).
+Accepté en votation populaire du 26 sept. 2010. Garantie de l’Ass. féd. du 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 5, 4149).
+Abrogée en votation populaire du 28 nov. 2004. Garantie de l’Ass. féd. du 6 oct. 2005
+(FF 2005 5625 art. 1 ch. 2, 2715).
 
 131.221
 
 Soleure
 
-Art. 91bis 58
+Art. 91bis 60
 
 Administration judiciaire
 
@@ -1698,9 +1710,9 @@ Administration judiciaire
 2 Le président de la Cour suprême représente les tribunaux dans les rapports avec les
 
 autres autorités.
-3 La loi règle les principes de l’organisation et de la procédure devant le Tribunal
+3 La loi règle les principes de l’organisation et de la procédure de l’administration
 
-administratif.
+judiciaire.
 
 Section 6
 Tâches de l’Etat
@@ -1745,10 +1757,10 @@ Art. 96
 Etrangers
 
 Le canton et les communes favorisent, en collaboration avec les organisations privées, le bien-être et l’intégration des étrangers.
-58
+60
 
-Accepté en votation populaire du 28 nov. 2004. Garantie par l’Ass. féd. le 6 oct. 2005
-(FF 2005 5625 art. 1 ch. 2 2715).
+Accepté en votation populaire du 28 nov. 2004. Garantie de l’Ass. féd. du 6 oct. 2005
+(FF 2005 5625 art. 1 ch. 2, 2715).
 
 25
 
@@ -1863,9 +1875,9 @@ Art. 105
 
 Ecoles publiques
 
-1 Les communes politiques créent et gèrent les écoles primaires. Le canton participe
+1 Les communes politiques créent et gèrent les écoles primaires; les écoles enfantines
 
-aux frais.
+font partie des écoles primaires.61
 2 Le canton crée et gère les autres écoles publiques.
 3 Le canton exerce la surveillance sur toutes les écoles publiques.
 
@@ -1890,6 +1902,10 @@ Collaboration avec d’autres cantons ou corporations
 2 I1 peut, avec d’autres cantons ou corporations, créer et gérer des établissements de
 
 formation.
+61
+
+Accepté en votation populaire du 26 sept. 2010. Garantie de l’Ass. féd. du 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 5, 4149).
 
 27
 
@@ -1920,16 +1936,7 @@ Art. 110
 Subsides de formation
 
 Le canton accorde des subsides de formation.
-Art. 111
-
-Ecoles enfantines
-
-1 Les communes politiques créent la possibilité de fréquenter gratuitement l’école
-
-enfantine.
-2 Elles suppriment ou atténuent les difficultés de fréquentation dues aux particulari-
-
-tés géographiques.
+Art. 11162
 Art. 112
 
 Instruction civique
@@ -1957,15 +1964,20 @@ frais.
 3 Le canton et les communes politiques garantissent une élimination des déchets qui
 
 ménage l’environnement. Celui qui produit les déchets assume la même responsabilité.
+4 Le canton encourage l’utilisation de technologies respectueuses de l’environnement
+
+ainsi que le recyclage des matériaux usagés et des déchets.
+62
+
 28
+
+Abrogé en votation populaire du 26 sept. 2010. Garantie de l’Ass. féd. du 29 sept. 2011
+(FF 2011 7019 art. 1 ch. 5, 4149).
 
 131.221
 
 Soleure
 
-4 Le canton encourage l’utilisation de technologies respectueuses de l’environnement
-
-ainsi que le recyclage des matériaux usagés et des déchets.
 Art. 115
 
 Protection de la nature et du paysage
@@ -1997,8 +2009,7 @@ Art. 119
 
 Construction
 
-Le canton réglemente les constructions en vue de protéger l’homme et
-l’environnement.
+Le canton réglemente les constructions en vue de protéger l’homme et l’environnement.
 Art. 120
 
 Transports
@@ -2019,6 +2030,9 @@ Buts de la politique économique cantonale
 1 Le canton crée des conditions générales favorables à une économie productive et au
 
 maintien de l’emploi au plus haut niveau possible.
+2 Il encourage un développement de l’économie équilibré du point de vue structurel
+
+et régional.
 
 29
 
@@ -2026,9 +2040,6 @@ maintien de l’emploi au plus haut niveau possible.
 
 Constitutions cantonales
 
-2 Il encourage un développement de l’économie équilibré du point de vue structurel
-
-et régional.
 3 Les impératifs de la protection de l’environnement et de l’aménagement du territoi-
 
 re les intérêts de l’agriculture ainsi que la paix sociale doivent être pris en considération.
@@ -2079,20 +2090,23 @@ Les droits privés sont réservés.
 2 Les régales assurent au canton le droit exclusif à l’activité et à l’exploitation éco-
 
 nomiques. Il peut exercer lui-même ces droits ou les transférer à des tiers.
-
-30
-
-131.221
-
-Soleure
-
-Art. 12759
+Art. 12763
 Art. 128
 
 Prescriptions de police économique
 
 Le canton et les communes politiques peuvent édicter des prescriptions afin
 d’assurer un exercice rationnel des activités économiques.
+63
+
+30
+
+Abrogé en votation populaire du 4 déc. 1994. Garantie de l’Ass. féd. du 14 mars 1996
+(FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
+
+131.221
+
+Soleure
 
 Section 7
 
@@ -2153,18 +2167,7 @@ d’autres recettes éventuelles.
 
 membres ainsi que par des émoluments et des subventions. Ils ne perçoivent pas
 d’impôt.
-
-59
-
-Abrogé en votation populaire du 4 déc. 1994. Garantie par l’Ass. féd. le 14 mars 1996
-(FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
-
-31
-
-131.221
 Art. 132
-
-Constitutions cantonales
 
 Impôts cantonaux
 
@@ -2197,6 +2200,11 @@ les droits de mutation;
 g.
 
 l’impôt et la taxe sur les successions;
+31
+
+131.221
+
+Constitutions cantonales
 
 h.
 
@@ -2226,31 +2234,16 @@ Principes régissant la perception des impôts
 1 Tous les contribuables sont tenus de participer aux dépenses du canton en propor-
 
 tion de leurs moyens. Les revenus extraordinaires et non périodiques peuvent être
-imposés séparément.60 Il convient de préserver la volonté d’entreprendre chez
+imposés séparément.64 Il convient de préserver la volonté d’entreprendre chez
 l’individu et le dynamisme de l’économie.
-2 Les impôts des personnes physiques doivent être calculés de façon à qu'aucune
+2 Les impôts des personnes physiques doivent être calculés de façon à qu’aucune
 
 charge supplémentaire importante ne soit entraînée par le mariage; les allégements
-fiscaux selon l'art. 134 sont réservés.61
+fiscaux selon l’art. 134 sont réservés.65
 3 Le principe de la progressivité doit être équitablement appliqué lors de l’imposition
 
 du revenu et de la fortune. Ce principe peut aussi être appliqué à d’autres formes
 d’impôt. La progression à froid doit être périodiquement compensée.
-
-60
-61
-
-32
-
-Nouvelle teneur de la phrase acceptée en votation populaire du 12 juin 1994. Garantie par
-l’Ass. féd. le 12 juin 1995 (FF 1995 III 560 art. 1 ch. 2, I 957).
-Accepté en votation populaire du 25 sept. 1988. Garantie par l’Ass. féd. le 21 juin 1989
-(FF 1989 II 882 art. 1 ch. 4, I 545).
-
-131.221
-
-Soleure
-
 Art. 134
 
 Dégrèvements fiscaux
@@ -2283,6 +2276,21 @@ Temps de crise
 
 En temps de crise, le canton peut déroger aux principes ordinaires de la perception
 des impôts afin d’accomplir les tâches extraordinaires qui lui incombent; ces dérogations doivent toutefois être limitées dans le temps et reposer sur une base légale.
+
+64
+65
+
+32
+
+Nouvelle teneur de la phrase acceptée en votation populaire du 12 juin 1994. Garantie de
+l’Ass. féd. du 12 juin 1995 (FF 1995 III 560 art. 1 ch. 2, I 957).
+Accepté en votation populaire du 25 sept. 1988. Garantie de l’Ass. féd. du 21 juin 1989
+(FF 1989 II 882 art. 1 ch. 4, I 545).
+
+131.221
+
+Soleure
+
 Art. 136
 
 Péréquation financière
@@ -2317,13 +2325,7 @@ organisées à un mois au moins d’intervalle.
 
 principe en lui proposant ou non des variantes. Il peut simultanément soumettre au
 vote populaire le projet en entier ou par parties, avec ou sans variantes.
-
-33
-
-131.221
 Art. 139
-
-Constitutions cantonales
 
 Révision totale
 
@@ -2344,14 +2346,19 @@ populaire ou l’arrêté du Grand Conseil.
 2 Lorsque le peuple décide de confier la révision totale de la Constitution cantonale à
 
 une assemblée constituante, celle-ci est élue immédiatement selon les prescriptions
-régissant l’élection du Grand Conseil, à l’exclusion toutefois des règles sur
-l’incompatibilité des fonctions.
+régissant l’élection du Grand Conseil, à l’exclusion toutefois des règles sur l’incompatibilité des fonctions.
 3 L’autorité chargée de la révision peut soumettre au vote du peuple des questions de
 
 principe, assorties ou non de variantes; elle est alors liée par le résultat de ces votations lors de l’élaboration de la Constitution.
 4 L’autorité chargée de la révision soumet, après en avoir délibéré à deux reprises, à
 
 un mois au moins d’intervalle, le projet de Constitution totalement révisée au peuple.
+33
+
+131.221
+
+Constitutions cantonales
+
 Elle peut demander au peuple de se prononcer sur la Constitution dans son ensemble
 ou par parties, assortie ou non de variantes.
 5 Lorsque le peuple rejette la Constitution ou une partie de celle-ci, l’autorité chargée
@@ -2369,24 +2376,13 @@ Art. 141
 
 Abrogation de dispositions en vigueur
 
-1 La Constitution du canton de Soleure, du 23 octobre 188762, est abrogée. Ses art.
+1 La Constitution du canton de Soleure, du 23 octobre 188766, est abrogée. Ses
 
-24, 26, 27 et 28 demeurent toutefois en vigueur jusqu’au renouvellement complet du
-Grand Conseil, soit au plus tard jusqu’en 1993.
+art. 24, 26, 27 et 28 demeurent toutefois en vigueur jusqu’au renouvellement complet
+du Grand Conseil, soit au plus tard jusqu’en 1993.
 2 Les dispositions du droit en vigueur dont le contenu est contraire à la présente
 
 Constitution sont abrogées.
-
-62
-
-34
-
-Recueil officiel des lois et ordonnances du canton de Soleure [GS 60 47]
-
-131.221
-
-Soleure
-
 Art. 142
 
 Maintien en vigueur limité de dispositions existantes
@@ -2420,20 +2416,29 @@ l’exercice de ces derniers est régi par une ordonnance du Grand Conseil.
 2 Les formes d’interventions populaires admises par la Constitution du 23 octobre
 
 1887 peuvent encore être utilisées jusqu’au 30 juin 1989.
+66
+
+34
+
+Recueil officiel des lois et ordonnances du canton de Soleure [GS 60 47]
+
+131.221
+
+Soleure
+
 Art. 145
 
 Périodes administratives
 
-Les demandes d’octroi du droit de cité présentées par des citoyens suisses et qui sont
-en suspens lors de l’entrée en vigueur de la présente Constitution sont traitées par le
-Conseil d’Etat.
+Les périodes administratives concernant les autorités et les fonctionnaires du canton
+et des communes sont régies par le droit actuel jusqu’en 1997 au plus tard.
 Art. 146
 
 Demandes d’octroi du droit de cité
 
-Les demandes d'octroi du droit de cité présentées par des citoyens suisses et qui sont
-en suspens lors de l'entrée en vigueur de la présente Constitution sont traitées par le
-Conseil d'Etat.
+Les demandes d’octroi du droit de cité présentées par des citoyens suisses et qui sont
+en suspens lors de l’entrée en vigueur de la présente Constitution sont traitées par le
+Conseil d’Etat.
 Art. 147
 
 Cour criminelle
@@ -2448,13 +2453,7 @@ les dispositions légales aient été adaptées.
 3 Les procédures pénales pendantes devant la Cour d’assises au 1er janvier 1988, sont
 
 régies par le droit antérieur.
-
-35
-
-131.221
 Art. 148
-
-Constitutions cantonales
 
 Incompatibilité pour les juges
 
@@ -2467,283 +2466,587 @@ jusqu’au troisième degré y compris;
 
 b.
 
-les époux, ainsi que les conjoints des frères et soeurs.
+les époux, ainsi que les conjoints des frères et sœurs.
 
-Art. 14963
+Art. 14967
 
 Privatisation de la Banque cantonale
 
 1 La Banque cantonale soleuroise est transformée en une société anonyme de droit
 
-privé, dont le canton ne peut être qu'un actionnaire minoritaire. Le Conseil d'Etat
+privé, dont le canton ne peut être qu’un actionnaire minoritaire. Le Conseil d’Etat
 prend toutes les décisions nécessaires; celles-ci sont définitives.
-2 Le Conseil d'Etat peut déléguer certaines décisions au Conseil de banque extraordinaire de la Banque cantonale soleuroise sous réserve de son droit d'approbation.
+2 Le Conseil d’Etat peut déléguer certaines décisions au Conseil de banque extraor-
 
-63
+dinaire de la Banque cantonale soleuroise sous réserve de son droit d’approbation.
+
+67
+
+Accepté en votation populaire du 4 déc. 1994. Garantie de l’Ass. féd. du 14 mars 1996
+(FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
+
+35
+
+Index des matières
+Les chiffres renvoient aux articles et divisions d’articles de la constitution
+Action de l’Etat 5, 182
+Administration, cantonale 84
+– efficacité 34, 371b, bbis, c, 701, 713, 73,
+741b, c, 2, 782, 811
+– direction 81
+– organisation 86
+– procédure 86
+Agriculture 122
+Aide sociale 95
+Alimentation, médicale 1001
+Aménagement du territoire 118
+Amnistie 761d
+Approvisionnement en eau 116
+Approvisionnement en énergie 117
+Arrondissements 43, 44
+Assermentation 62
+Assistance médicales 1002
+Assurance immobilière soleuroise 993
+Assurance-maladie et accidents 992
+Assurances 99
+Autonomie des communes 3, 452
+Autonomie des Eglises 571
+Autorités cantonales 58 ss.
+Autorités de conciliation 891f
+Banque cantonale 149
+Bâtiments
+– Assurance immobilière soleuroise 993
+Bonne foi 52
+Budget 291c, 3, 303, 322, 33a, 741b
+Buts sociaux 22, 94
+Canton
+– autorités 58 ss.
+– collaboration avec d’autres 21, 107
+– en tant qu’Etat membre de la Confédération 1
+– territoire du canton 41
+Catastrophes 93
+Censure 122
+Cercles électoraux 43
+Chancellerie d’Etat 83
+Chef-lieu 42
+Commission d’estimation 91d
+Communautés culturelles
+– canton comme médiateur 22
+
+Communautés religieuses
+– reconnaissance de droit public 532
+– organisation des paroisses 541
+Communes
+– autonomie des communes 3, 452
+– comme corporations autonomes de
+droit public 451
+– compétence fiscale 46
+– droit des communes de régler leurs
+affaires de manière autonome 32, 452
+– élection des organes de communes 274
+– transfert de tâches, nécessite des bases
+légales 453
+– impôts communaux 46
+– modifications de l’effectif 471
+– modification du territoire 472
+– collaboration 481
+– syndicats 483
+Communes bourgeoises
+– appartenance 51
+– tâches 52
+– v. Communes
+Communes politiques
+– appartenance 491
+– souveraineté territoriale 491
+– tâches 50
+– v. Communes
+Compétence des autorités administratives
+d’infliger des peines 903
+Concordats et traités 72
+Conciliation 89
+Conseil d’Etat
+– rôle 77
+– tâches 78
+– législation 79
+– compétences financières 80
+– direction de l’administration 81
+– rapports avec le Grand Conseil 70
+– éligibilité 591
+– autres attributions
+– la sécurité publics 821a
+– représentation du canton 821b
+– conclusion de traités, accords 821c
+– prononciation sur les projets des
+autorités fédérales 821d
+– élections 821e
+– droit de cité cantonal 821f
+– approbation des rectifications de
+frontière 413
+– approbation des statuts des Synodes
+562
 
 36
 
-Accepté en votation populaire du 4 déc. 1994. Garantie par l’Ass. féd. le 14 mars 1996
-(FF 1996 I 1307 art. 1 ch. 5, 1995 III 1349).
+Soleure
+
+– surveillance sur les autres institutions assumant des tâches publiques
+852
+Constitution
+– révision partielle 137, 138
+– révision totale 137, 139
+– entrée en vigueur 140
+– abrogation de dispositions en vigueur
+141
+– maintien en vigueur limité de dispositions existantes 142
+Construction 119
+Consultations 39
+– droit de donner son avis 392
+– accessibilité 393
+Contre-projet 33
+Contributions 1311a
+Corporations, autonomes 851a
+Cour suprême 891e, 901g
+– Participation du président aux séances
+du Conseil d’Etat 70bis
+Crise, temps de
+– impôts afin d’accomplir les tâches
+extraordinaires 135
+Culture 102
+Décision, motivée
+– droit à 182
+Délégation
+– délégation financière 402, 743
+– limites dans la législation 401
+Délibérations du Grand Conseil
+– publicité 63
+Départements 84, 86a
+Dépendance, rapport spécial 213
+Dépenses
+– annuellement renouvelables 351e
+– nouvelles et uniques 351e, 402
+Dignité humaine, protection 6
+Districts 43, 44
+Division du canton 41 ss.
+Dommages-intérêts 83
+Données personnelles, protection 82
+Droit, nouvel 143
+Droit à la vie 81
+Droit d’accéder aux documents officiels
+113
+Droit de cité 24, 821f, 146
+Droit de consulter les dossiers officiels
+632
+Droit d’être entendu 182
 
 131.221
 
-Soleure
-
-Table des matières
-Section 1: Principes généraux
-I. Généralités
-Le canton en tant qu’Etat membre de la Confédération .................Art. 1
-Relations avec les autres cantons....................................................Art. 2
-Relations avec les communes .........................................................Art. 3
-Ordre fondamental démocratique ...................................................Art. 4
-Respect de la Constitution et de la loi ............................................Art. 5
-
-II. Droits fondamentaux
-Protection de la dignité humaine ....................................................Art. 6
-Egalité .............................................................................................Art. 7
-Liberté personnelle et sauvegarde de la sphère privée ...................Art. 8
-Droit au mariage et à la famille ......................................................Art. 9
-Liberté de croyance, de conscience et de culte.............................Art. 10
-Liberté d’opinion et d’information ...............................................Art. 11
-Liberté des médias ........................................................................Art. 12
-Liberté de réunion et d’association...............................................Art. 13
-Liberté de la science et de l’art .....................................................Art. 14
-Liberté d’établissement ................................................................Art. 15
-Garantie de la propriété ................................................................Art. 16
-Liberté économique ......................................................................Art. 17
-Garanties de procédure .................................................................Art. 18
-Garanties accordées en cas de privation de liberté .......................Art. 19
-Respect des droits fondamentaux .................................................Art. 20
-Limite des droits fondamentaux ...................................................Art. 21
-
-III. Buts sociaux
-......................................................................................................Art. 22
-
-IV. Devoirs personnels
-......................................................................................................Art. 23
-
-Section 2: Droits populaires
-I. Droit de cité
-......................................................................................................Art. 24
+Droit de vote 25
+– aux étrangers établis aux paroisses 553
+Droit régissant les rapports de service
+du personnel de l’Etat 86b
+Droits fondamentaux
+– dignité humaine 6
+– égalité 5, 7
+– liberté personnelle, droit à la vie 8
+– sphère privée 8
+– mariage et famille 9
+– liberté de croyance, de conscience et
+de culte 10
+– liberté d’opinion 11
+– liberté d’information 11
+– liberté des médias 12
+– liberté de réunion et d’association 13
+– liberté de la science et de l’art 14
+– liberté d’établissement 15
+– garantie de la propriété 16
+– liberté économique 17
+– protection juridique 18
+– droit d’être entendu 182
+– garanties accordées en cas de privation
+de liberté 19
+– respect des droits fondamentaux 20
+– limites 21
+effet envers des tiers 202, 3
+– limitation 21
+– base légale 212
+– intérêt public 211
+– personnes qui sont liées au canton
+par un rapport spécial de dépendance 213
+– proportionnalité 5
+– droit de pétition 27
+– droit à une formation 1042
+Droits politiques 24 ss.
+– sauvegarde 40
+– exercice 144
+Devoirs personnels 23
+Eau, approvisionnement 116
+Ecoles
+– facilitation de la fréquentation de
+l’école 109
+– privées 108
+– publiques 105
+– système scolaire 104
+Ecoles enfantines 1051
+Economie
+– forestière 123
+– politique 121
+– police économique 128
+Egalité 5, 7
+Eglise et Etat 53 ss.
+Eglises
 
 37
 
 131.221
-
-Constitutions cantonales
-
-II. Droit de vote
-..................................................................................................... Art. 25
-
-III. Droit de pétition
-..................................................................................................... Art. 26
-
-IV. Elections populaires et révocation
-Compétence ................................................................................. Art. 27
-Droit de révocation ...................................................................... Art. 28
-
-V. Interventions populaires (initiative et mandat
-populaire)
-Contenu et forme de l’initiative ................................................... Art. 29
-Dépôt............................................................................................ Art. 30
-Recevabilité ................................................................................. Art. 31
-Traitement .................................................................................... Art. 32
-Votation portant sur plusieurs objets ........................................... Art. 33
-Initiative en matière d’enveloppe budgétaire ............................ Art. 33a
-Mandat populaire ......................................................................... Art. 34
-
-VI. Votations populaires (référendum)
-Votations populaires obligatoires ................................................ Art. 35
-Votations populaires facultatives ................................................. Art. 36
-Exclusion de la votation populaire facultative............................. Art. 37
-
-VII. Participation à la formation de l’opinion
-Partis politiques ........................................................................... Art. 38
-Consultations ............................................................................... Art. 39
-
-VIII. Sauvegarde des droits populaires
-..................................................................................................... Art. 40
-
-Section 3: Structure du canton
-I. Territoire du canton et chef-lieu
-Territoire du canton ..................................................................... Art. 41
-Chef-lieu ...................................................................................... Art. 42
-
-II. Districts, arrondissements, cercles électoraux
-Districts, arrondissements, cercles électoraux ............................. Art. 43
-Organes des districts et des arrondissements ............................... Art. 44
+– autonomie interne 571
+– comme corporations de droit public 53
+– reconnaissance 532
+– sortie d’une communauté 552
+Elections
+– populaires 27
+– par le Grand Conseil 75
+– droit des étrangers aux paroisses 553
+Eligibilité 59
+Emploi, liberté de choisir librement sa
+profession et son emploi 172
+Emprunts 1311d, 802
+Energie, approvisionnement 117
+Enseignement v. Formation, Ecoles
+Entreprises, d’économie mixte 851b
+Environnement, protection 114
+– principe pollueur-payeur 1142
+– recyclage des déchets 1144
+Établissements 851a
+Etat et Eglise 53 ss.
+– autonomie interne des Eglises 571
+– haute surveillance sur les synodes 571
+– surveillance sur les paroisses 571
+– traités internationaux et concordats
+réservés 572
+Etrangers 96
+Exécution
+– des peines et des mesures 97
+Expropriation 162
+– indemnité 162
+Famille, droit à la 9
+Finances
+– bien / patrimoine de l’Etat 1292, 803
+– compétences financières
+– du Conseil d’Etat 80
+– du Grand Conseil 74
+– initiative en matière d’enveloppe
+budgétaire 291c, 3, 303, 322, 33a
+– plan des finances 782, 1302
+– politique financière, principes 130
+– régime financier 129 ss.
+Financière/s
+– compétences financières v. Finances
+– délégation financière 402
+Fonctionnaires de l’instruction 903
+Fonctions, attribution des fonctions 60
+Fondations de droit public autonomes 851a
+Forêts 123
+Formation
+– droit à une formation 1042
+– écoles v. Ecoles
 
 38
 
-131.221
+Constitutions cantonales
+
+– formation professionnelle et perfectionnement 106
+– instruction civique 112
+– subsides 110
+Foyers 101
+Frontière, rectifications 413
+Garantie de la propriété 16
+Grâce 761d
+Grand Conseil
+– éligibilité 591
+– délibérations, séances 63
+– rôle 66
+– élection 671
+– répartition des sièges 672
+– indépendance 681
+– relations d’intérêts 682
+– organisation et procédure 69
+– rapports avec le Conseil d’Etat 70
+– compétences
+– législation 71
+– traités internationaux et concordats
+72
+– planification politique 73
+– finances 74
+– élections 75
+– haute surveillance 761a
+– droit d’amnistie et de grâce 761d
+– recours 761e
+– conflits de compétences 761f
+– droits de participation que la Constitution fédérale 761g
+– droit de se prononcer 761h
+– concessions 763
+– déclaration de la recevabilité des
+initiatives 31
+– recommandation de vote 32
+– mandat populaire 34
+– approbations des modifications de
+l’effectif des communes 47
+– reconnaissance des communautés
+religieuses 532
+Grève, mesures de lutte 173
+Hôpitaux 101
+Immunité 65
+Impôts 1311a
+– des communes 46
+– cantonales 132
+– types 1321
+– nécessité d’une base constitutionnelle
+1323
+– perception des impôts, principes 133
+– progressivité 1333
+– dégrèvements fiscaux 134
+Incompatibilités 582, 3, 148
+Indemnité 83
 
 Soleure
 
-III. Communes et syndicats de communes
-Rôle et autonomie des communes ................................................Art. 45
-Impôts communaux ......................................................................Art. 46
-Modifications de l’effectif, du territoire ou des limites des
-communes .....................................................................................Art. 47
-Collaboration, syndicats de communes ........................................Art. 48
+Information, sources 112
+Initiative
+– contenu et forme 29
+– dépôt 30
+– recevabilité 31
+– traitement 32
+– contre-projet 33
+– en matière d’enveloppe budgétaire 33a
+– parlementaire 713
+Institutions assumant des tâches publiques 85
+Instruction civique 112
+Intérêt public 51
+Inviolabilité v. Protection
+Juge de l’arrestation 901h
+Juge de paix 891a
+Juges
+– élection 27 ch. 3
+– incompatibilité 148
+Juridiction administrative 91
+– Tribunal administratif 91a
+– Tribunal des Assurances 91b
+– Tribunal des impôts 91c
+– Commission d’estimation 91d
+– tribunaux spéciaux 91f
+Juridiction civile 17
+Juridiction pénale 90
+Légale, base 191, 212, 452, 462, 483
+Légalité, principe 51, 212
+Législation 71, 72, 351a, d, 79
+Législature, programme 782
+Liberté
+– d’association 13
+– de conscience 10
+– de croyance 10
+– de culte 10
+– de l’art 14
+– de la science 14
+– d’établissement 15
+– de réunion 13
+– des médias 12
+– d’information 112
+– d’opinion 111
+– économique 17
+– personnelle 81
+– privation de liberté, garanties 19
+Limitation des droits fondamentaux 83,
+212
+Lois v. Législation
+Maire, élection 274b
+Mandat, libre
+– du Grand Conseil 681
 
-IV. Communes politiques
-Appartenance, souveraineté territoriale ........................................Art. 49
-Tâches ...........................................................................................Art. 50
+131.221
 
-V. Communes bourgeoises
-Appartenance ................................................................................Art. 51
-Taches ...........................................................................................Art. 52
-
-Section 4: Etat et Eglise
-Principe .........................................................................................Art. 53
-Organisation .................................................................................Art. 54
-Paroisses .......................................................................................Art. 55
-Synodes.........................................................................................Art. 56
-Rapports avec le canton ................................................................Art. 57
-
-Section 5: Autorités cantonales
-I. Dispositions générales
-Séparation des pouvoirs ................................................................Art. 58
-Eligibilité ......................................................................................Art. 59
-Attribution des fonctions ..............................................................Art. 60
-Période administrative ..................................................................Art. 61
-Assermentation .............................................................................Art. 62
-Publicité ........................................................................................Art. 63
-Responsabilité...............................................................................Art. 64
-Immunité.......................................................................................Art. 65
-
-II. Le Grand Conseil
-Rôle...............................................................................................Art. 66
-Election et répartition des sièges ..................................................Art. 67
-Indépendance ................................................................................Art. 68
-Organisation et procédure.............................................................Art. 69
-Rapports avec le Conseil d’Etat ...................................................Art. 70
+Mandat populaire 34
+Manifestations sur le domaine public 132
+Mariage, droit au 9
+Médias 103
+Nature, protection 115
+Oberamt (office de district) 441
+Opinion, participation à la formation de l’
+38 ss.
+Ordonnances
+– compétence du Conseil d’Etat 792
+– droit d’ opposition du Grand Conseil
+793
+– loi d’urgence 794
+Ordre, publique v. Sécurité
+Ordre juridique
+– devoirs personnels 23
+– respect des droits fondamentaux 201
+Organes
+– organes cantonales 27 ch. 2
+– organes de la Confédération 27 ch. 1
+– organes des communes 27 ch. 4, 452
+– organes des districts et des arrondissements 27 ch. 3, 44
+Paix du travail 173
+Paroisses
+– comme corporations autonomes de
+droit public 451
+– d’une organe d’une communauté
+religieuse reconnue 551
+– tâches 551
+– droit de vote aux étrangers 553
+– synodes 542, 56
+– v. Communes
+Partis, politiques
+– reconnaissance du rôle 381
+– soutiens 382
+Patrimoine de l’Etat, utilisation 129
+Paysage, protection 115
+Pénale, justice pénale 193, 273a, 751c-e, 90
+– autorités chargées de la poursuite
+pénale 902
+– exécution des peines et des mesures 97
+Péréquation financière 136
+Perfectionnement 106
+Période administrative 61, 145
+Pétition, droit de 26
+– au Grand Conseil 761e
+Plan des finances 782, 1302
+Planification politique 73
+Police 902, 158
 
 39
 
 131.221
 
-Constitutions cantonales
+Politique économique 121
+Politique financière, principes 130
+Pouvoir de l’Etat 4
+Présidents des tribunaux de
+district 27 ch. 3, 891b, 901e
+Prêts 1311d
+Prévoyance en matière de crise 124
+Principe de la légalité 51, 212
+Privation de liberté, garanties 19
+Privé/e/s
+– sphère 82
+Procureur 902, 3
+Profession, liberté de choisir librement sa
+profession et son emploi 172
+Proportionnalité 5
+Proportionnel répartition des sièges du
+Grand Conseil 67
+Propriété, garantie 16
+Protection
+– catastrophes 92
+– de la dignité humaine 6
+– de l’environnement, de la nature et du
+paysage 114, 115
+– des données personnelles 82
+– inviolabilité du domicile 82
+– juridique 18, 19, 852
+Public/-que
+– choses publiques 125
+– délibérations du Grand Conseil
+– droit d’accéder aux documents officiels
+113
+– écoles publiques 105
+– intérêt public 51
+– ordre et sécurité v. Sécurité
+Rapport de gestion 741c
+Recours, droit de faire une décision l’objet
+d’un recours 843
+Rectifications de frontière 413
+Référendum
+– obligatoire 35
+– facultative 36
+– cas exclus 37
+Régales 126
+Régime financier v. Finances
+Relations des membres du Grand Conseil
+avec des entreprises et des groupements
+de défense d’intérêts 682
+Renseignements juridiques 98
+Responsabilité 64
+Ressources, provenance 131
 
-Participation du président de la Cour suprême ......................... Art. 70bis
-Législation ................................................................................... Art. 71
-Traités internationaux et concordats ............................................ Art. 72
-Planification politique .................................................................. Art. 73
-Gestion des prestations et des finances ........................................ Art. 74
-Elections ...................................................................................... Art. 75
-Autres compétences ..................................................................... Art. 76
-
-III. Conseil d’Etat et administration
-Rôle .............................................................................................. Art. 77
-Tâches gouvernementales ............................................................ Art. 78
-Législation ................................................................................... Art. 79
-Compétences financières ............................................................. Art. 80
-Direction de l’administration ....................................................... Art. 81
-Antres attributions ....................................................................... Art. 82
-Chancellerie d’Etat ...................................................................... Art. 83
-Administration cantonale ............................................................. Art. 84
-Autres institutions assumant des tâches publiques ...................... Art. 85
-Organisation et procédure ............................................................ Art. 86
-
-IV. Les tribunaux
-Organes ........................................................................................ Art. 87
-Principe ........................................................................................ Art. 88
-Juridiction civile .......................................................................... Art. 89
-Juridiction pénale ......................................................................... Art. 90
-Juridiction administrative ............................................................ Art. 91
-Administration judiciaire ...................................................... Art. 91bis
-
-Section 6: Tâches de l’Etat
-I. Sécurité publique
-Ordre et sécurité ........................................................................... Art. 92
-Précautions en prévision de catastrophes ou de guerre ............... Art. 93
-
-II. Sécurité sociale
-Réalisation des objectifs sociaux ................................................. Art. 94
-Aide sociale ................................................................................. Art. 95
-Etrangers ...................................................................................... Art. 96
-Exécution des peines et des mesures ........................................... Art. 97
-Renseignements juridiques .......................................................... Art. 98
-Assurances ................................................................................... Art. 99
 40
 
-131.221
+Constitutions cantonales
+
+Révocation, droit de révocation 28
+Santé publique 100
+Science, liberté 14
+Secrétariats de district 441
+Secret de la correspondance et des télécommunications 82
+Sécurité, publique
+– compétence 821a
+– restrictions lors des réunions et les
+manifestations 132
+– loi d’urgence 794
+– garantie 92
+Séparation des pouvoirs
+– fonctionnelle 581
+– personnelle 582, 3
+Sources d’informations 112
+Sphère privée 82
+Subsides de formation 110
+Surveillance 761a
+Syndicats
+– des communes 48
+– obligation à former y adhérer 483
+Synodes
+– statuts 56 2
+– tâches 561
+Tâches, publiques
+– bonne foi 52
+– choses publiques 125
+– extraordinaires 135
+– intérêt public 51
+– lié par la Constitution et par la loi 51
+Télécommunications, secret 82
+Territoire du canton 41
+– limites 411
+– modifications 412
+– rectifications 413
+Traités 72
+Transports 120
+Tribunal administratif 91a
+Tribunal de conciliation 89
+Tribunal des Assurances 91b
+Tribunal des impôts 91c
+Tribunal des mineurs 901d, 901c, 2, 3
+Tribunaux
+– Cour suprême v. Cour suprême
+– élection des juges 75
+– organes 87
+– principe 88
+– contrôle des actes normatifs 883
+– juridiction civile 89
 
 Soleure
 
-III. Santé
-Santé publique ............................................................................Art. 100
-Hôpitaux et foyer ........................................................................Art. 101
+– juridiction pénale 90
+– juridiction administrative 91
+– tribunaux spéciaux 91f
+– administration judiciaire 91bis
+Tribunaux arbitraux 892
+Tribunaux de district 27 ch. 3, 44, 891c,
+901f
 
-IV. Culture, enseignement et formation
-Culture ........................................................................................Art. 102
-Médias ........................................................................................Art. 103
-Principes concernant le système scolaire ...................................Art. 104
-Ecoles publiques .........................................................................Art. 105
-Formation professionnelle et perfectionnement .........................Art. 106
-Collaboration avec d’autres cantons ou corporations .................Art. 107
-Ecoles privées .............................................................................Art. 108
-Facilitation de la fréquentation de l’école ..................................Art. 109
-Subsides de formation ................................................................Art. 110
-Ecoles enfantines ........................................................................Art. 111
-Instruction civique ......................................................................Art. 112
-Aménagement du temps libre .....................................................Art. 113
+131.221
 
-V. Environnement et énergie
-Protection de l’environnement....................................................Art. 114
-Protection de la nature et du paysage .........................................Art. 115
-Approvisionnement en eau .........................................................Art. 116
-Approvisionnement en énergie ...................................................Art. 117
-
-VI. Aménagement da territoire et transports
-Aménagement du territoire .........................................................Art. 118
-Construction ...............................................................................Art. 119
-Transports ...................................................................................Art. 120
-
-VII. Economie
-Buts de la politique économique cantonale ................................Art. 121
-Agriculture ..................................................................................Art. 122
-Economie forestière ....................................................................Art. 123
-Prévoyance en matière de crise ..................................................Art. 124
-Choses publiques ........................................................................Art. 125
-Régales .......................................................................................Art. 126
-....................................................................................................Art. 127
-Prescriptions de police économique ...........................................Art. 128
+Votations populaires (référendum) 35, 36,
+37, 412, 138, 139
+– soumettre au vote des dispositions
+particulières 352
+– variante 352
+– votation portant sur plusieurs objets 33
+Vote, droit de 25
 
 41
 
 131.221
 
-Constitutions cantonales
-
-Section 7: Régime financier
-Utilisation du patrimoine de l’Etat ............................................ Art. 129
-Principes de la politique financière............................................ Art. 130
-Provenance des ressources ......................................................... Art. 131
-Impôts cantonaux ....................................................................... Art. 132
-Principes régissant la perception des impôts ............................. Art. 133
-Dégrèvements fiscaux ................................................................ Art. 134
-Temps de crise ........................................................................... Art. 135
-Péréquation financière ............................................................... Art. 136
-
-Section 8: Dispositions concernant la révision de la
-Constitution et dispositions transitoires
-I. Dispositions concernant la révision
-Principe ...................................................................................... Art. 137
-Révision partielle ....................................................................... Art. 138
-Révision totale ........................................................................... Art. 139
-
-II. Dispositions transitoires
-Entrée en vigueur ....................................................................... Art. 140
-Abrogation de dispositions en vigueur ...................................... Art. 141
-Maintien en vigueur limité de dispositions existantes ............... Art. 142
-Elaboration de nouvelles dispositions ....................................... Art. 143
-Exercice des droits populaires ................................................... Art. 144
-Périodes administratives ............................................................ Art. 145
-Demandes d’octroi du droit de cité ............................................ Art. 146
-Cour criminelle .......................................................................... Art. 147
-Incompatibilité pour les juges .................................................... Art. 148
-Privatisation de la Banque cantonale ......................................... Art. 149
-
 42
+
+Constitutions cantonales
