@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Stromversorgungsverordnung vom 14. März 2008 (StromVV)"
 short: "StromVV"
 lang: "de"
-version: "2011-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20110315/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20110315-de-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20111001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Stromversorgungsverordnung
 734.71
 
 (StromVV)
-vom 14. März 2008 (Stand am 15. März 2011)
+vom 14. März 2008 (Stand am 1. Oktober 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 30 Absatz 2 des Stromversorgungsgesetzes vom 23. März 20071
@@ -33,9 +33,9 @@ festen Endverbraucher keinen Anspruch auf Netzzugang nach Artikel 13 Absatz 1
 StromVG haben.
 2 Das mit der Frequenz 16,7 Hz und auf der Spannungsebene 132 kV betriebene
 
-Übertragungsnetz der schweizerischen Eisenbahnen untersteht dem StromVG, soweit dieses bezweckt, die Voraussetzungen für eine sichere Elektrizitätsversorgung
-zu schaffen. Anwendbar sind insbesondere Artikel 4 Absatz 1 Buchstaben a und b,
-8, 9 und 11 StromVG.
+Übertragungsnetz der schweizerischen Eisenbahnen untersteht dem StromVG,
+soweit dieses bezweckt, die Voraussetzungen für eine sichere Elektrizitätsversorgung zu schaffen. Anwendbar sind insbesondere Artikel 4 Absatz 1 Buchstaben a
+und b, 8, 9 und 11 StromVG.
 3 Das mit der Frequenz 16,7 Hz und auf der Spannungsebene 132 kV betriebene
 
 Übertragungsnetz der schweizerischen Eisenbahnen gilt als Endverbraucher im
@@ -59,7 +59,8 @@ bzw. den Bezug von elektrischer Energie in einem bestimmten Zeitraum;
 b.
 
 Ausgleichsenergie: Elektrizität, die zum Ausgleich der Differenz zwischen
-dem effektiven Bezug bzw. der Lieferung einer Bilanzgruppe und deren Bezug bzw. deren Lieferung nach Fahrplan in Rechnung gestellt wird;
+dem effektiven Bezug bzw. der Lieferung einer Bilanzgruppe und deren
+Bezug bzw. deren Lieferung nach Fahrplan in Rechnung gestellt wird;
 
 AS 2008 1223
 1
@@ -77,8 +78,11 @@ Ein- bzw. Ausspeisepunkt: Netzpunkt, an welchem ein eingehender bzw. ausgehender
 
 d.
 
-Bilanzmanagement: Gesamtheit der technischen, organisatorischen und abrechnungstechnischen Massnahmen zur ständigen Aufrechterhaltung der
-elektrischen Energie- und Leistungsbilanz im Elektrizitätssystem; dazu gehören insbesondere Fahrplanmanagement, Messdatenmanagement und Bilanzausgleichsmanagement;
+Bilanzmanagement: Gesamtheit der technischen, organisatorischen und
+abrechnungstechnischen Massnahmen zur ständigen Aufrechterhaltung der
+elektrischen Energie- und Leistungsbilanz im Elektrizitätssystem; dazu
+gehören insbesondere Fahrplanmanagement, Messdatenmanagement und
+Bilanzausgleichsmanagement;
 
 e.
 
@@ -119,9 +123,11 @@ Netzanschluss
 Zuordnung von Endverbrauchern, Elektrizitätserzeugern und Netzbetreibern zu einer
 bestimmten Netzebene sowie für die minimale Qualität der Elektrizitätslieferung pro
 Netzebene fest.
-2 Sie legen entsprechende Richtlinien für die Abgeltung beim Wechsel von An-
+2 Sie
 
-schlüssen fest.
+legen entsprechende Richtlinien für die Abgeltung beim Wechsel von
+Anschlüssen fest.
+
 3 Über Streitfälle betreffend die Zuordnung von Endverbrauchern, Elektrizitätser-
 
 zeugern und Netzbetreibern sowie die Abgeltung beim Wechsel von Anschlüssen
@@ -170,7 +176,8 @@ Fall einer Gefährdung des stabilen Netzbetriebs.
 eine Vereinbarung nach Absatz 2 abzuschliessen, so verfügt die ElCom den Vertragsabschluss.
 4 Bei einer Gefährdung des stabilen Netzbetriebs hat die nationale Netzgesellschaft
 
-von Gesetzes wegen alle Massnahmen zu treffen oder anzuordnen, die für die Gewährleistung der Netzsicherheit notwendig sind (Artikel 20 Absatz 2 Buchstabe c
+von Gesetzes wegen alle Massnahmen zu treffen oder anzuordnen, die für die
+Gewährleistung der Netzsicherheit notwendig sind (Artikel 20 Absatz 2 Buchstabe c
 StromVG). Wird eine Anordnung der nationalen Netzgesellschaft nicht befolgt, so
 kann diese auf Kosten des Adressaten der Anordnung eine Ersatzmassnahme treffen.
 5 Pflichten aus Vereinbarungen nach den Absätzen 2 und 3 und die Überbindung
@@ -409,9 +416,11 @@ Art. 12
 
 Anrechenbare Betriebskosten
 
-1 Als anrechenbare Betriebskosten gelten zusätzlich zu jenen nach Artikel 15 Ab-
+1 Als
 
-satz 2 StromVG die Entgelte an Dritte für Dienstbarkeiten.
+anrechenbare Betriebskosten gelten zusätzlich zu jenen nach Artikel 15
+Absatz 2 StromVG die Entgelte an Dritte für Dienstbarkeiten.
+
 2 Die Netzbetreiber legen transparente, einheitliche und diskriminierungsfreie Richt-
 
 linien für die Ermittlung der Betriebskosten fest.
@@ -422,11 +431,11 @@ Anrechenbare Kapitalkosten
 1 Die Netzbetreiber legen in transparenten und diskriminierungsfreien Richtlinien
 
 für die verschiedenen Anlagen und Anlageteile einheitliche und sachgerechte Nutzungsdauern fest.
-2 Die jährlichen kalkulatorischen Abschreibungen berechnen sich aufgrund der An-
+2 Die
 
-schaffungs- bzw. Herstellkosten der bestehenden Anlagen bei linearer Abschreibung
-über eine festgelegte Nutzungsdauer auf den Restwert Null. Als Anschaffungs- bzw.
-Herstellkosten gelten nur die Baukosten der betreffenden Anlagen.
+jährlichen kalkulatorischen Abschreibungen berechnen sich aufgrund der
+Anschaffungs- bzw. Herstellkosten der bestehenden Anlagen bei linearer Abschreibung über eine festgelegte Nutzungsdauer auf den Restwert Null. Als Anschaffungsbzw. Herstellkosten gelten nur die Baukosten der betreffenden Anlagen.
+
 3 Für die jährliche Verzinsung der für den Betrieb der Netze notwendigen Vermö-
 
 genswerte gilt:
@@ -434,7 +443,8 @@ a.
 
 Als betriebsnotwendige Vermögenswerte dürfen höchstens berechnet werden:
 1. die Anschaffungs- bzw. Herstellrestwerte der bestehenden Anlagen, die
-sich aufgrund der Abschreibungen nach Absatz 2 per Ende des Geschäftsjahres ergeben; und
+sich aufgrund der Abschreibungen nach Absatz 2 per Ende des
+Geschäftsjahres ergeben; und
 2. das betriebsnotwendige Nettoumlaufvermögen.
 
 b.
@@ -482,7 +492,8 @@ StromVG verursachten Kosten bleiben internationale Regelungen vorbehalten.
 2 Die Einnahmen aus der grenzüberschreitenden Nutzung des Übertragungsnetzes
 
 im Zusammenhang mit dem Ausgleich zwischen europäischen Übertragungsnetzbetreibern («Inter-Transmission System Operator-Compensation», ITC) sind nach
-Abzug der Aufsichtsabgabe nach Artikel 28 StromVG vollumfänglich für die Deckung der anrechenbaren Kosten des Übertragungsnetzes zu verwenden.
+Abzug der Aufsichtsabgabe nach Artikel 28 StromVG vollumfänglich für die
+Deckung der anrechenbaren Kosten des Übertragungsnetzes zu verwenden.
 3 Bei der Berechnung der Einnahmen nach Absatz 2 können nur jene Mindererlöse
 
 abgezogen werden, welche nicht einem bestimmten Verursacher zugeordnet werden
@@ -550,8 +561,8 @@ Netzebenen angeschlossenen Endverbrauchern bezogen wurde;
 
 b.
 
-zu 60 Prozent entsprechend dem jährlichen Mittelwert der tatsächlichen monatlichen Höchstleistungen, die jeder direkt angeschlossene Endverbraucher
-und jedes Netz der tieferen Netzebene vom Übertragungsnetz beansprucht;
+zu 60 Prozent entsprechend dem jährlichen Mittelwert der tatsächlichen
+monatlichen Höchstleistungen, die jeder direkt angeschlossene Endverbraucher und jedes Netz der tieferen Netzebene vom Übertragungsnetz beansprucht;
 
 c.
 
@@ -574,8 +585,9 @@ Netzebenen angeschlossenen Endverbrauchern bezogen wurde;
 
 b.
 
-zu 70 Prozent entsprechend dem jährlichen Mittelwert der tatsächlichen monatlichen Höchstleistungen, welche direkt angeschlossene Endverbraucher
-und die Netze der tieferen Netzebene vom Netz der höheren Netzebene beanspruchen.
+zu 70 Prozent entsprechend dem jährlichen Mittelwert der tatsächlichen
+monatlichen Höchstleistungen, welche direkt angeschlossene Endverbraucher und die Netze der tieferen Netzebene vom Netz der höheren Netzebene
+beanspruchen.
 
 2 Das Entgelt für die Netznutzung darf pro Netzebene die anrechenbaren Kosten
 
@@ -669,11 +681,12 @@ nationale Netzgesellschaft beschafft die Systemdienstleistungen in einem
 marktorientierten, diskriminierungsfreien und transparenten Verfahren, sofern sie
 diese nicht selber erbringt.
 
-2 Sie legt die Preise für die Systemdienstleistungen so fest, dass deren Kosten ge-
+2 Sie
 
-deckt werden. Resultiert aus dem Verkauf von Systemdienstleistungen ein Gewinn
-oder ein Verlust, so ist er mit den Kosten nach Artikel 15 Absatz 2 Buchstabe a zu
-verrechnen.
+legt die Preise für die Systemdienstleistungen so fest, dass deren Kosten
+gedeckt werden. Resultiert aus dem Verkauf von Systemdienstleistungen ein
+Gewinn oder ein Verlust, so ist er mit den Kosten nach Artikel 15 Absatz 2 Buchstabe a zu verrechnen.
+
 3 Die Netzverstärkungen, welche durch Einspeisungen von Erzeugern von Energie
 
 nach Artikel 7, 7a und 7b des Energiegesetzes vom 26. Juni 199811 notwendig
@@ -707,16 +720,19 @@ berücksichtigt dabei die Anliegen von kleinen Bilanzgruppen.
 gruppe gegenüber der nationalen Netzgesellschaft und Dritten vertritt (Bilanzgruppenverantwortlicher).
 5 Die Bilanzgruppen sind verpflichtet, der Bilanzgruppe für erneuerbare Energien
 
-für Elektrizität, die nach Artikel 7a des Energiegesetzes vom 26. Juni 199812 abgenommen wird, den Marktpreis nach Artikel 3j Absatz 2 der Energieverordnung vom
-7. Dezember 199813 zu vergüten.
+für Elektrizität, die nach Artikel 7a des Energiegesetzes vom 26. Juni 199812 abgenommen wird, den Marktpreis nach Artikel 3f Absatz 3 der Energieverordnung vom
+7. Dezember 199813 14 zu vergüten.
 
 11
 12
 13
+14
 
 SR 730.0
 SR 730.0
 SR 730.01
+Ausdruck gemäss Ziff. III der V vom 17. Aug. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4067). Diese Änd. ist im ganzen Erlass berücksichtigt.
 
 11
 
@@ -733,10 +749,10 @@ wortlichen der Bilanzgruppe für erneuerbare Energien.
 2 Der Verantwortliche der Bilanzgruppe für erneuerbare Energien legt in Richtlinien
 
 transparente und diskriminierungsfreie Regeln für die Einspeisung von Elektrizität
-nach Artikel 7a des Energiegesetzes vom 26. Juni 199814 fest. Diese Richtlinien
+nach Artikel 7a des Energiegesetzes vom 26. Juni 199815 fest. Diese Richtlinien
 müssen vom BFE genehmigt werden. Der Verantwortliche der Bilanzgruppe für
 erneuerbare Energien kann für Technologien mit steuerbarer Produktion fahrplanorientierte Vergütungen festlegen. Der Jahresmittelpreis muss jedoch mindestens
-den Vergütungen nach den Anhängen 1.1–1.5 der Energieverordnung vom 7. Dezember 199815 entsprechen.
+den Vergütungen nach den Anhängen 1.1–1.5 der Energieverordnung vom 7. Dezember 199816 entsprechen.
 3 Er kann die Vergütung der gemäss Artikel 7a des Energiegesetzes vom 26. Juni
 
 1998 abgenommenen Elektrizität verweigern, solange der Erzeuger die benötigten
@@ -746,13 +762,14 @@ Informationen nicht fristgerecht einreicht oder die Regeln missachtet.
 Netzgesellschaft zu.
 5 Die Bilanzgruppen sind verpflichtet, die Elektrizität der Bilanzgruppe für erneuer-
 
-bare Energien gemäss Fahrplan anteilsmässig entsprechend der bezogenen elektrischen Energie von ihnen zugeordneten Endverbrauchern abzunehmen und der Bilanzgruppe für erneuerbare Energien den Marktpreis nach Artikel 3j Absatz 2 der
+bare Energien gemäss Fahrplan anteilsmässig entsprechend der bezogenen elektrischen Energie von ihnen zugeordneten Endverbrauchern abzunehmen und der
+Bilanzgruppe für erneuerbare Energien den Marktpreis nach Artikel 3f Absatz 3 der
 Energieverordnung vom 7. Dezember 1998 zu vergüten. Bei einer neu gegründeten
 Bilanzgruppe wird die bezogene elektrische Energie der Endverbraucher geschätzt.
 6 Der Verantwortliche der Bilanzgruppe für erneuerbare Energien fordert die Diffe-
 
 renz zwischen den Einspeisevergütungen nach Artikel 7a des Energiegesetzes vom
-26. Juni 1998 und dem Marktpreis nach Artikel 3j Absatz 2 der Energieverordnung
+26. Juni 1998 und dem Marktpreis nach Artikel 3f Absatz 3 der Energieverordnung
 vom 7. Dezember 1998, die Kosten für die Ausgleichsenergie seiner Bilanzgruppe
 und seine Vollzugskosten bei der nationalen Netzgesellschaft ein.
 Art. 25
@@ -761,7 +778,7 @@ Zuordnung der Einspeisepunkte
 
 1 Einspeisepunkte mit einer Anschlussleistung von höchstens 30 kVA, über welche
 
-Elektrizität nach Artikel 7a des Energiegesetzes vom 26. Juni 199816 abgenommen
+Elektrizität nach Artikel 7a des Energiegesetzes vom 26. Juni 199817 abgenommen
 wird und die nicht mit einer Lastgangmessung mit automatischer Datenübermittlung
 ausgestattet sind, sowie Einspeisepunkte, über welche Elektrizität nach Artikel 28a
 des Energiegesetzes vom 26. Juni 1998 abgenommen wird, sind in diesem Umfang
@@ -770,9 +787,9 @@ der Bilanzgruppe zugeordnet, welche die festen Endverbraucher in diesem Netzgebi
 26. Juni 1998 abgenommen wird und die mit einer Lastgangmessung mit automatischer Datenübermittlung ausgestattet sind, sind in diesem Umfang der Bilanzgruppe
 für erneuerbare Energien zugeordnet.
 
-14
 15
 16
+17
 
 12
 
@@ -798,33 +815,40 @@ Elektrizität aus erneuerbarer Energie ein.
 
 dass ein Anreiz für einen gesamtschweizerisch effizienten Einsatz von Regelenergie
 und Regelleistungsvorhaltung besteht und Missbräuche verhindert werden. Die
-Preise für Ausgleichsenergie orientieren sich an den Kosten für Regelenergie. Resultiert aus dem Verkauf von Ausgleichsenergie ein Gewinn, ist er mit den Kosten
-nach Artikel 15 Absatz 2 Buchstabe a zu verrechnen.
+Preise für Ausgleichsenergie orientieren sich an den Kosten für Regelenergie.
+Resultiert aus dem Verkauf von Ausgleichsenergie ein Gewinn, ist er mit den Kosten nach Artikel 15 Absatz 2 Buchstabe a zu verrechnen.
 
 5. Kapitel: Schlussbestimmungen
 1. Abschnitt: Vollzug
 Art. 27
-1 Das BFE vollzieht die Verordnung, soweit der Vollzug nicht einer anderen Be-
+1 Das
 
-hörde zugewiesen ist.
+BFE vollzieht die Verordnung, soweit der Vollzug nicht einer anderen
+Behörde zugewiesen ist.
+
 2 Es erlässt die notwendigen technischen und administrativen Vorschriften.
-3 Es erstattet dem Bundesrat regelmässig, erstmals spätestens vier Jahre nach Inkrafttreten der Verordnung, Bericht über die Zweckmässigkeit, Wirksamkeit und
+3 Es
+
+erstattet dem Bundesrat regelmässig, erstmals spätestens vier Jahre nach
+Inkrafttreten der Verordnung, Bericht über die Zweckmässigkeit, Wirksamkeit und
 Wirtschaftlichkeit der Massnahmen des StromVG und der Verordnung.
+
 4 Die Netzbetreiber konsultieren vor dem Erlass von Richtlinien nach Artikel 3
 
-Absätze 1 und 2, 7 Absatz 2, 8 Absatz 2, 12 Absatz 2, 13 Absatz 1, 17 und 23 Absatz 2 insbesondere die Vertreter der Endverbraucher und der Erzeuger. Sie veröffentlichen die Richtlinien über eine einzige frei zugängliche Adresse im Internet.
-Können sich die Netzbetreiber nicht innert nützlicher Frist auf diese Richtlinien
+Absätze 1 und 2, 7 Absatz 2, 8 Absatz 2, 12 Absatz 2, 13 Absatz 1, 17 und 23
+Absatz 2 insbesondere die Vertreter der Endverbraucher und der Erzeuger. Sie
+veröffentlichen die Richtlinien über eine einzige frei zugängliche Adresse im Internet. Können sich die Netzbetreiber nicht innert nützlicher Frist auf diese Richtlinien
 einigen oder sind diese nicht sachgerecht, so kann das BFE in diesen Bereichen
 Ausführungsbestimmungen erlassen.
 5 Für den Beizug von privaten Organisationen gelten die Artikel 23–25 der Energie-
 
-verordnung vom 7. Dezember 199817 sinngemäss.
+verordnung vom 7. Dezember 199818 sinngemäss.
 
 2. Abschnitt: Änderung bisherigen Rechts
 Art. 28
 Die Änderungen bisherigen Rechts werden im Anhang geregelt.
 
-17
+18
 
 SR 730.01
 
@@ -840,7 +864,7 @@ Art. 29
 Lastgangmessung mit automatischer Datenübermittlung
 
 Erzeuger mit Anschlussbedingungen nach Artikel 28a des Energiegesetzes vom
-26. Juni 199818 sind unabhängig von ihrer Anschlussleistung von der Pflicht zur
+26. Juni 199819 sind unabhängig von ihrer Anschlussleistung von der Pflicht zur
 Installation einer Lastgangmessung mit automatischer Datenübermittlung nach
 Artikel 8 Absatz 5 befreit.
 Art. 30
@@ -862,7 +886,7 @@ Die Verwendung von Einnahmen aus marktorientierten Zuteilungsverfahren gemäss
 Artikel 32 StromVG bedarf einer Bewilligung der ElCom. Der Antrag nach Artikel 20 Absatz 1 an die ElCom muss die weiteren Kosten im Übertragungsnetz ausweisen und darlegen, inwiefern diese nicht durch das Netznutzungsentgelt gedeckt
 sind.
 
-4. Abschnitt:19
+4. Abschnitt:20
 Übergangsbestimmungen zur Änderung vom 12. Dezember 2008
 Art. 31a
 
@@ -881,8 +905,8 @@ wurde, oder die über eine nach Artikel 13 Absatz 1 festgelegte, einheitliche un
 sachgerechte Nutzungsdauer oder über einen längeren Zeitraum linear abgeschrieben wurden, können bei der ElCom beantragen, dass für diese Anlagen der Zinssatz
 ohne die Reduktion nach Absatz 1 verrechnet werden darf.
 
-18
 19
+20
 
 14
 
@@ -894,9 +918,9 @@ Stromversorgungsverordnung
 
 734.71
 
-3
+3 Ist das Netznutzungsentgelt für das Jahr 2009 kleiner als das ausgewiesene Netz-
 
-Ist das Netznutzungsentgelt für das Jahr 2009 kleiner als das ausgewiesene Netznutzungsentgelt für das Jahr 2008, so kann die ElCom für das Jahr 2009 die Anwendung des Netznutzungsentgelts des Jahres 2008 genehmigen.
+nutzungsentgelt für das Jahr 2008, so kann die ElCom für das Jahr 2009 die Anwendung des Netznutzungsentgelts des Jahres 2008 genehmigen.
 Art. 31b
 
 Systemdienstleistungen
@@ -939,18 +963,18 @@ auf Antrag oder von Amtes wegen an die Artikel 13 Absatz 4, 15 Absatz 2 Buchstab
 
 Energie
 
-5. Abschnitt: Inkrafttreten20
+5. Abschnitt: Inkrafttreten21
 Art. 32
 
-…21
+…22
 
 1 Diese Verordnung tritt unter Vorbehalt der Absätze 2–4 am 1. April 2008 in Kraft.
 2 Artikel 11 Absätze 1 und 4 tritt am 1. Januar 2009 in Kraft.
 3 Artikel 2 Absatz 2 Buchstabe d tritt am 1. Januar 2010 in Kraft.
 4 Anhang Ziff. 2 (Energieverordnung) tritt wie folgt in Kraft:
 
-20
 21
+22
 
 16
 
@@ -960,7 +984,8 @@ Artikel 1d Absätze 1 und 5 und Anhang 2.1 treten am 1. April 2008 in Kraft.
 
 b.
 
-Artikel 3b, 3f–3i, 3j Absätze 1 und 2, 5 Absatz 1, 17c Absatz 1 und 29 Absätze 4 und 5 treten am 1. Mai 2008 in Kraft.
+Artikel 3b, 3f–3i, 3j Absätze 1 und 2, 5 Absatz 1, 17c Absatz 1 und 29
+Absätze 4 und 5 treten am 1. Mai 2008 in Kraft.
 
 c.
 
@@ -980,9 +1005,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…22
+…23
 
-22
+23
 
 Die Änderungen können unter AS 2008 1223 konsultiert werden.
 

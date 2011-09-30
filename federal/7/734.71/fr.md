@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordonnance du 14 mars 2008 sur l'approvisionnement en électricité (OApEl)"
 short: "OApEl"
 lang: "fr"
-version: "2011-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20110315/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20110315-fr-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20111001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’approvisionnement en électricité
 734.71
 
 (OApEl)
-du 14 mars 2008 (Etat le 15 mars 2011)
+du 14 mars 2008 (Etat le 1er octobre 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 30, al. 2, de la loi fédérale du 23 mars 2007 sur l’approvisionnement en
@@ -208,7 +208,7 @@ civile.
 
 nistratives minimales concernant un réseau sûr, performant et efficace; il peut décla2
 
-Nouvelle teneur selon le ch. I de l'O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6467).
 
 3
@@ -363,7 +363,7 @@ réseau fournissent des données et informations supplémentaires aux responsabl
 6
 
 RS 730.0
-Introduit par le ch. I de l'O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6467).
 RS 730.0
 RS 730.01
@@ -472,8 +472,7 @@ a.
 
 Peuvent compter comme valeurs patrimoniales nécessaires à l’exploitation
 des réseaux, au maximum:
-1. les valeurs résiduelles à l’achat ou à la fabrication des installations existantes résultant des amortissements au sens de l’al. 2 à la fin de
-l’exercice; et
+1. les valeurs résiduelles à l’achat ou à la fabrication des installations existantes résultant des amortissements au sens de l’al. 2 à la fin de l’exercice; et
 2. le capital de roulement net nécessaire à l’exploitation.
 
 b.
@@ -487,8 +486,7 @@ l’environnement, des transports, de l’énergie et de la communication
 l’ElCom.
 
 Nouvelle teneur de la phrase selon l’art. 1 de l’O du DETEC du 1er mars 2011 concernant
-l’indemnité de risque pour les valeurs patrimoniales nécessaires à l’exploitation des
-réseaux, en vigueur depuis le 15 mars 2011 (RO 2011 839).
+l’indemnité de risque pour les valeurs patrimoniales nécessaires à l’exploitation des réseaux, en vigueur depuis le 15 mars 2011 (RO 2011 839).
 
 7
 
@@ -554,7 +552,7 @@ les consommateurs finaux:
 
 8
 
-Nouvelle teneur selon le ch. I de l'O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6467).
 
 Approvisionnement en électricité. O
@@ -623,7 +621,7 @@ fournies aux collectivités publiques de ce niveau de réseau.
 9
 10
 
-Nouvelle teneur selon le ch. I de l'O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6467).
 RS 730.0
 
@@ -764,9 +762,9 @@ tiers.
 5 Pour
 
 l’électricité reprise au sens de l’art. 7a de la loi du 26 juin 1998 sur
-l’énergie12 les groupes-bilan sont tenus de payer le prix usuel sur le marché selon
-l’art. 3j, al. 2, de l’ordonnance du 7 décembre 1998 sur l’énergie13 au groupe-bilan
-pour les énergies renouvelables.
+l’énergie12 les groupes-bilan sont tenus de payer le prix du marché selon l’art. 3f, al.
+3, de l’ordonnance du 7 décembre 1998 sur l’énergie13 14 au groupe-bilan pour les
+énergies renouvelables.
 Art. 24
 
 Groupe-bilan pour les énergies renouvelables
@@ -777,11 +775,11 @@ après consultation de la société nationale du réseau de transport.
 2 Le responsable du groupe-bilan pour les énergies renouvelables édicte des direc-
 
 tives transparentes et non discriminatoires régissant l’injection d’électricité au sens
-de l’art. 7a de la loi du 26 juin 1998 sur l’énergie14. Ces directives sont soumises à
+de l’art. 7a de la loi du 26 juin 1998 sur l’énergie15. Ces directives sont soumises à
 l’approbation de l’OFEN. Pour les systèmes dont la production peut être contrôlée,
 le responsable du groupe-bilan pour les énergies renouvelables peut prévoir des
 rémunérations axées sur le programme prévisionnel. Cependant, le prix moyen sur
-l’année doit correspondre au moins aux rémunérations fixées dans les appendices 1.1 à 1.5 de l’ordonnance du 7 décembre 1998 sur l’énergie15.
+l’année doit correspondre au moins aux rémunérations fixées dans les appendices 1.1 à 1.5 de l’ordonnance du 7 décembre 1998 sur l’énergie16.
 3 Le responsable du groupe-bilan pour les énergies renouvelables peut refuser de
 
 rétribuer l’électricité reprise en vertu de l’art. 7a de la loi du 26 juin 1998 sur
@@ -793,37 +791,45 @@ bilan et à la société nationale du réseau de transport.
 
 énergies renouvelables conformément au programme prévisionnel et au prorata de
 l’énergie électrique soutirée par les consommateurs finaux qui leur sont attribués, et
-de payer au groupe-bilan pour les énergies renouvelables le prix du marché au sens
-de l’art. 3j, al. 2, de l’ordonnance du 7 décembre 1998 sur l’énergie. Pour un groupebilan nouvellement créé, l’énergie électrique soutirée par les consommateurs finaux
+de payer au groupe-bilan pour les énergies renouvelables le prix du marché visé à
+l’art. 3f, al. 3, de l’ordonnance du 7 décembre 1998 sur l’énergie17. Pour un groupebilan nouvellement créé, l’énergie électrique soutirée par les consommateurs finaux
 fait l’objet d’une évaluation.
 6 Le responsable du groupe-bilan pour les énergies renouvelables demande à la
 
 société nationale du réseau de transport de prendre en charge la différence entre les
 rétributions pour l’injection au sens de l’art. 7a de la loi du 26 juin 1998 sur
-l’énergie et le prix du marché au sens de l’art. 3j, al. 2, de l’ordonnance du 7 décembre 1998 sur l’énergie, ainsi que les coûts de l’énergie d’ajustement de son groupebilan et ses coûts d’exécution.
 12
 13
 14
 15
+16
+17
 
 12
 
 RS 730.0
 RS 730.01
+Nouvelle expression selon le ch. III de l’O du 17 août 2011, en vigueur depuis le
+1er oct. 2011 (RO 2011 4067).
 RS 730.0
 RS 730.01
+Nouvelle expression selon le ch. III de l’O du 17 août 2011, en vigueur depuis le
+1er oct. 2011 (RO 2011 4067).
 
 Approvisionnement en électricité. O
 
-Art. 25
-
 734.71
+
+l’énergie et le prix du marché visé à l’art. 3f, al. 3, de l’ordonnance du 7 décembre
+1998 sur l’énergie, ainsi que les coûts de l’énergie d’ajustement de son groupe-bilan
+et ses coûts d’exécution.
+Art. 25
 
 Attribution des points d’injection
 
 1 Les points d’injection dont la puissance de raccordement ne dépasse pas 30 kVA,
 
-où le courant est repris au sens de l’art. 7a de la loi du 26 juin 1998 sur l’énergie16 et
+où le courant est repris au sens de l’art. 7a de la loi du 26 juin 1998 sur l’énergie18 et
 qui ne sont pas équipés d’un dispositif de mesure de la courbe de charge avec transmission automatique des données ainsi que les points d’injection où le courant est
 repris au sens de l’art. 28a de ladite loi sont attribués dans une mesure équivalente
 au groupe-bilan qui alimente les consommateurs finaux de l’aire de réseau correspondante.
@@ -863,11 +869,8 @@ autre autorité.
 2 Il édicte les prescriptions techniques et administratives nécessaires.
 3 Il fait rapport au Conseil fédéral à intervalles réguliers, mais au plus tard quatre ans
 après l’entrée en vigueur de l’ordonnance, sur l’opportunité, l’efficacité et le caractère économique des mesures prévues dans la LApEl et dans l’ordonnance.
-4 Avant d’édicter des directives au sens des art. 3, al. 1 et 2, 7, al. 2, 8, al. 2, 12, al. 2,
 
-13, al. 1, 17 et 23, al. 2, les gestionnaires de réseau consultent en particulier les
-représentants des consommateurs finaux et des producteurs. Ils publient les directives sur un site internet unique librement accessible. S’ils ne peuvent pas s’entendre
-16
+18
 
 RS 730.0
 
@@ -877,9 +880,13 @@ RS 730.0
 
 Energie
 
+4 Avant d’édicter des directives au sens des art. 3, al. 1 et 2, 7, al. 2, 8, al. 2, 12, al. 2,
+
+13, al. 1, 17 et 23, al. 2, les gestionnaires de réseau consultent en particulier les
+représentants des consommateurs finaux et des producteurs. Ils publient les directives sur un site internet unique librement accessible. S’ils ne peuvent pas s’entendre
 en temps utile sur les directives à adopter ou si celles-ci ne sont pas appropriées,
 l’OFEN peut fixer des dispositions d’exécution dans les domaines concernés.
-5 Les art. 23 à 25 de l’ordonnance du 7 décembre 1998 sur l’énergie17 sont applica3F
+5 Les art. 23 à 25 de l’ordonnance du 7 décembre 1998 sur l’énergie19 sont applica3F
 
 bles par analogie à la collaboration d’organisations privées.
 
@@ -900,7 +907,7 @@ Mesure de la courbe de charge avec transmission automatique des
 données
 
 Les producteurs ayant des conditions de raccordement selon l’art. 28a de la loi du
-26 juin 1998 sur l’énergie18 sont libérés de l’obligation d’installer un système de
+26 juin 1998 sur l’énergie20 sont libérés de l’obligation d’installer un système de
 mesure de la courbe de charge avec transmission automatique des données au sens
 de l’art. 8, al. 5, quelle que soit leur puissance de raccordement.
 Art. 30
@@ -925,9 +932,8 @@ du marché au sens de l’art. 32 LApEl est soumise à l’autorisation de l’E
 proposition visée à l’art. 20, al. 1, doit faire état des autres coûts à assumer sur le
 réseau de transport et expliquer dans quelle mesure ils ne sont pas couverts par la
 rémunération perçue pour l’utilisation du réseau.
-
-17
-18
+19
+20
 
 14
 
@@ -938,7 +944,7 @@ Approvisionnement en électricité. O
 
 734.71
 
-Section 419
+Section 421
 Dispositions transitoires relatives à la modification 12 décembre 2008
 Art. 31a
 
@@ -984,9 +990,9 @@ Application des nouveaux tarifs, publication et remboursement
 prévisionnels sur la base des art. 13, 31a et 31b.
 2 Ils publient ces tarifs conformément à l’art. 10 au plus tard le 1er avril 2009.
 
-19
+21
 
-Introduite par le ch. I de l'O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+Introduite par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6467).
 
 15
@@ -1015,11 +1021,11 @@ prime l’intérêt privé au maintien de la décision.
 
 Section 5
 
-Entrée en vigueur20
+Entrée en vigueur22
 
 Art. 32
 
-...21
+...23
 
 1 La présente ordonnance entre en vigueur le 1er avril 2008, sous réserve des al. 2 à 4
 
@@ -1028,8 +1034,8 @@ ci-après.
 3 L’art. 2, al. 2, let. d, entre en vigueur le 1er janvier 2010.
 4 Le ch. 2 de l’annexe (ordonnance sur l’énergie) entre en vigueur comme suit:
 
-20
-21
+22
+23
 
 16
 
@@ -1047,9 +1053,9 @@ c.
 les autres dispositions du ch. 2 de l’annexe entrent en vigueur le 1er janvier
 2009.
 
-Introduit par le ch. I de l'O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
+Introduit par le ch. I de l’O du 12 déc. 2008, en vigueur depuis le 1er janv. 2009
 (RO 2008 6467).
-Abrogé par le ch. I de l'O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6467).
+Abrogé par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6467).
 
 Approvisionnement en électricité. O
 
@@ -1059,9 +1065,9 @@ Annexe
 
 Modification du droit actuel
 Les actes législatifs fédéraux ci-après sont modifiés comme suit:
-...22
+...24
 
-22
+24
 
 Les modifications peuvent être consultées au RO 2008 1223.
 
