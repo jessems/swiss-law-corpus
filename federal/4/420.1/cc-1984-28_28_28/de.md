@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/28_28_28"
 title: "Bundesgesetz vom 7. Oktober 1983 über die Förderung der Forschung und der Innovation (Forschungs- und Innovationsförderungsgesetz, FIFG)"
 short: "FIFG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/28_28_28/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-28_28_28-20110101-de-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/28_28_28/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-28_28_28-20111001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und der Innovation
 420.1
 
 (Forschungs- und Innovationsförderungsgesetz, FIFG)1
-vom 7. Oktober 1983 (Stand am 1. Januar 2011)
+vom 7. Oktober 1983 (Stand am 1. Oktober 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 64 der Bundesverfassung2, 3
@@ -117,10 +117,9 @@ Geltungsbereich
 1 Dieses Gesetz gilt für die Forschungsorgane, soweit sie für die Forschung und
 
 Innovation Bundesmittel verwenden.
-2 Die
+2 Die Bestimmungen über die Förderung der Innovation gelten auch für Hochschu-
 
-Bestimmungen über die Förderung der Innovation gelten auch für Hochschulen, die nicht Forschungsorgane im Sinne von Artikel 5 sind, und für nicht
-kommerziell ausgerichtete Forschungsstätten, soweit sie im Rahmen der Innovationsförderung Bundesmittel erhalten.
+len, die nicht Forschungsorgane im Sinne von Artikel 5 sind, und für nicht kommerziell ausgerichtete Forschungsstätten, soweit sie im Rahmen der Innovationsförderung Bundesmittel erhalten.
 
 7
 8
@@ -967,9 +966,88 @@ Forschungs- und Innovationsförderungsgesetz
 
 420.1
 
+6. Abschnitt:56
+Ausgleichszahlung für Teilnehmer an internationalen
+Forschungsprogrammen
+Art. 16k
+1 Teilnehmern an internationalen Forschungsprogrammen, die im Rahmen dieses
+
+Gesetzes unterstützt werden, kann auf Gesuch hin ein Beitrag zur Abfederung eines
+ausserordentlichen Wechselkursverlustes gewährt werden.
+2 Gesuchsberechtigt sind Institutionen, Forscher sowie Unternehmen:
+
+a.
+
+die Fördergelder erhalten aus:
+1. den 7. EU-Forschungsrahmenprogrammen,
+2. Programmen der Europäischen Weltraumorganisation (ESA), oder
+3. weiteren internationalen Forschungsprogrammen, sofern der Empfänger
+beziehungsweise die arbeitgebende Institution eine vom Bund gemäss
+Artikel 16 unterstützte Institution ist;
+
+b.
+
+die in der Schweiz Forschung betreiben im Rahmen von Forschungsförderverträgen, die nicht mit Schweizerfranken rechnen; und
+
+c.
+
+denen aus ihren Forschungsförderverträgen Zahlungen zustehen, die aufgrund von Währungsentwicklungen im Jahr 2011 im Vergleich zum Zeitpunkt des Vertragsabschlusses und des damals geltenden Wechselkurses
+kaufkraftbereinigt mehr als 15 Prozent geringer ausfallen (Schwellenwert).
+
+3 Für die Gesuchseinreichung ist die arbeitgebende Institution zuständig. Pro Insti-
+
+tution kann nur ein Gesuch eingereicht werden. Ein Gesuch kann Anträge zur Abfederung des Wechselkursverlustes aus Forschungsförderverträgen umfassen für Beiträge:
+a.
+
+an einzelne Forscher;
+
+b.
+
+an Forschergruppen;
+
+c.
+
+an Unternehmen und Forscher, die mit Forschern oder Forschergruppen
+gemäss den Buchstaben a und b am selben Projekt arbeiten.
+
+4 Unternehmen und Forscher, die nicht unter Absatz 3 fallen, reichen die Gesuche
+
+direkt ein; dies gilt auch für Unternehmen mit Verträgen aus Programmen der ESA.
+5 Die Gesuche müssen bis zum 30. Oktober 2011 beim Staatssekretariat für Bildung
+
+und Forschung (Staatssekretariat) eingereicht werden.
+6 Das Staatssekretariat prüft die Gesuche. Es beurteilt dabei:
+
+a.
+
+56
+
+die Gesuchsberechtigung;
+
+Eingefügt durch Ziff. I 1 des BG vom 30. Sept. 2011 über Massnahmen zur Abfederung
+der Frankenstärke und zur Verbesserung der Wettbewerbsfähigkeit, in Kraft vom 1. Okt.
+2011 bis zum 30. Sept. 2012 (AS 2011 4497; BBl 2011 6749).
+
+15
+
+420.1
+
+Wissenschaft und Forschung
+
+b.
+
+den entstandenen Wechselkursverlust und berücksichtigt dabei allfällig
+getätigte Risikoabsicherungen beim Vertragsabschluss oder allfällige Ausgleichszahlungen anderer öffentlicher Stellen.
+
+7 Gestützt auf die Prüfung verfügt das Staatssekretariat im Rahmen der zur Verfü-
+
+gung stehenden Mittel und unter Abzug des Schwellenwertes (Abs. 2 Bst. c) den
+Ausgleichsbeitrag.
+8 Die Zahlungen erfolgen einmalig und vor dem 20. Dezember 2011.
+
 3. Kapitel: Zusammenarbeit der Forschungsorgane
 1. Abschnitt: Selbstkoordination
-Art. 17 56
+Art. 17 57
 
 Koordination innerhalb der Forschungsorgane
 
@@ -985,27 +1063,23 @@ und Zusammenarbeit.
 2 Sie berücksichtigen dabei die Bedürfnisse der Lehre, die ohne Bundeshilfe durch-
 
 geführte Forschung, die Forschung im Ausland sowie die Koordination nach dem
-Bundesgesetz vom 28. Juni 196857 über die Hochschulförderung.
+Bundesgesetz vom 28. Juni 196858 über die Hochschulförderung.
 
 2. Abschnitt: Koordination durch den Bundesrat
 Art. 19
 1 Der Bundesrat wacht darüber, dass die Bundesmittel für die Forschung und die
 
-Innovation koordiniert und wirksam verwendet werden.58
+Innovation koordiniert und wirksam verwendet werden.59
 2 Lässt sich die Zusammenarbeit nicht durch Selbstkoordination verwirklichen, trifft
 
 der Bundesrat die erforderlichen Massnahmen. Er kann zu diesem Zweck insbesondere bestehenden Kommissionen bestimmte Koordinationsaufträge erteilen oder
 besondere Kommissionen einsetzen.
-3 Der Bund stellt die Information über die Forschungs- und Entwicklungsprojekte
 
-der Bundesverwaltung und des ETH-Bereichs nach Artikel 1 ETH-Gesetz vom
-4. Oktober 199159 sicher. Er führt dazu eine Datenbank.60
-
-56
 57
 58
 59
-60
+
+16
 
 Fassung gemäss Ziff. I des BG vom 25. Sept. 2009, in Kraft seit 1. Jan. 2011
 (AS 2010 651; BBl 2009 469).
@@ -1013,15 +1087,15 @@ Fassung gemäss Ziff. I des BG vom 25. Sept. 2009, in Kraft seit 1. Jan. 2011
 Art. 20]. Siehe heute: das Universitätsförderungsgesetz vom 8. Okt. 1999 (SR 414.20).
 Fassung gemäss Ziff. I des BG vom 25. Sept. 2009, in Kraft seit 1. Jan. 2011
 (AS 2010 651; BBl 2009 469).
-SR 414.110
-Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2000
-(AS 2000 1858; BBl 1999 297).
 
-15
+Forschungs- und Innovationsförderungsgesetz
 
 420.1
 
-Wissenschaft und Forschung
+3 Der Bund stellt die Information über die Forschungs- und Entwicklungsprojekte
+
+der Bundesverwaltung und des ETH-Bereichs nach Artikel 1 ETH-Gesetz vom
+4. Oktober 199160 sicher. Er führt dazu eine Datenbank.61
 
 3. Abschnitt: Forschungspolitische Planung
 Art. 20
@@ -1064,7 +1138,7 @@ Art. 22
 
 Ausarbeitung der Ziele
 
-1 Der Schweizerische Wissenschafts- und Technologierat61 arbeitet unter Beizug der
+1 Der Schweizerische Wissenschafts- und Technologierat62 arbeitet unter Beizug der
 
 interessierten Kreise zuhanden des Bundesrates Vorschläge für die Ziele aus.
 2 Der Bundesrat legt die Ziele nach Anhören der Schweizerischen Hochschulkonfe-
@@ -1079,27 +1153,31 @@ Mehrjahresprogramme
 1 Die Mehrjahresprogramme geben Aufschluss über die forschungs- und die inno-
 
 vationspolitischen Absichten der Forschungsorgane und über die mittelfristigen
-Dringlichkeiten und Schwerpunkte ihrer Tätigkeiten.62
-2 Sie dienen der Koordination und der Zusammenarbeit unter den Forschungsinstan-
-
-zen und enthalten die für eine Botschaft nach Artikel 10 Absatz 1, für die Richtlinien
-der Regierungspolitik und für die Finanzplanung des Bundes erforderlichen Angaben.
-
+Dringlichkeiten und Schwerpunkte ihrer Tätigkeiten.63
+60
 61
 62
+63
 
-16
-
+SR 414.110
+Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2000
+(AS 2000 1858; BBl 1999 297).
 Ausdruck gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2000
 (AS 2000 1858; BBl 1999 297). Diese Änd. ist im ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. I des BG vom 25. Sept. 2009, in Kraft seit 1. Jan. 2011
 (AS 2010 651; BBl 2009 469).
 
-Forschungs- und Innovationsförderungsgesetz
-
-Art. 24
+17
 
 420.1
+
+Wissenschaft und Forschung
+
+2 Sie dienen der Koordination und der Zusammenarbeit unter den Forschungsinstan-
+
+zen und enthalten die für eine Botschaft nach Artikel 10 Absatz 1, für die Richtlinien
+der Regierungspolitik und für die Finanzplanung des Bundes erforderlichen Angaben.
+Art. 24
 
 Pflicht zur Ausarbeitung
 
@@ -1113,12 +1191,12 @@ b.
 
 die Eidgenössischen Technischen Hochschulen und die Annexanstalten;
 
-c.63 die vom Bundesrat bezeichneten Stellen der Bundesverwaltung;
-d.64 die KTI.
+c.64 die vom Bundesrat bezeichneten Stellen der Bundesverwaltung;
+d.65 die KTI.
 2 Die Empfänger von Hochschulsubventionen liefern die erforderlichen Informatio-
 
 nen über ihre Forschung im Rahmen der nach dem Bundesgesetz vom 28. Juni
-196865 über die Hochschulförderung zu erstellenden Planung.
+196866 über die Hochschulförderung zu erstellenden Planung.
 Art. 25
 
 Verfahren
@@ -1154,19 +1232,14 @@ die vom Bunde vorzusehenden Mittel für die Forschungsorgane.
 
 2 Er berücksichtigt dabei:
 
-63
+a.
 64
 65
+66
 
-a.
+18
 
 die Ziele;
-
-b.
-
-die vom Bund und den Kantonen vorgesehenen Massnahmen für Lehre und
-Forschung im Hochschulbereich;
-
 Fassung gemäss Ziff. I des BG vom 25. Sept. 2009, in Kraft seit 1. Jan. 2011
 (AS 2010 651; BBl 2009 469).
 Eingefügt durch Ziff. I des BG vom 25. Sept. 2009, in Kraft seit 1. Jan. 2011
@@ -1174,11 +1247,14 @@ Eingefügt durch Ziff. I des BG vom 25. Sept. 2009, in Kraft seit 1. Jan. 2011
 [AS 1968 1585, 1972 779, 1985 660 Ziff. I 24, 1991 857 Anhang Ziff. 5. AS 1992 1027
 Art. 20]. Siehe heute: das Universitätsförderungsgesetz vom 8. Okt. 1999 (SR 414.20).
 
-17
+Forschungs- und Innovationsförderungsgesetz
+
+b.
 
 420.1
 
-Wissenschaft und Forschung
+die vom Bund und den Kantonen vorgesehenen Massnahmen für Lehre und
+Forschung im Hochschulbereich;
 
 c.
 
@@ -1203,21 +1279,21 @@ wollen.
 2 Die Institutionen der Forschungsförderung erstellen einen jährlichen Verteilungs-
 
 plan und unterbreiten ihn dem Eidgenössischen Departement des Innern zur Genehmigung. Das Departement kann die Genehmigungskompetenz einem Bundesamt
-übertragen.66
+übertragen.67
 
 4. Abschnitt: Gemeinsame Bestimmungen für die Forschungsorgane
 Art. 28
 
 Veröffentlichung, Auswertung und Verwertung
-der Forschungsergebnisse67
+der Forschungsergebnisse68
 
 1 Die Forschungsorgane sorgen dafür, dass die Forschungsergebnisse der Öffentlich-
 
 keit zugänglich sind, soweit keine Interessen der Geheimhaltung oder vertragliche
 Verpflichtungen der Veröffentlichung entgegenstehen.
-2 Sie fördern überdies die Auswertung und die Verwertung von Forschungsarbeiten.68
+2 Sie fördern überdies die Auswertung und die Verwertung von Forschungsarbeiten.69
 
-Art. 28a69
+Art. 28a70
 
 Umsetzung der Forschungsergebnisse
 
@@ -1225,12 +1301,10 @@ Umsetzung der Forschungsergebnisse
 
 dass:
 
-66
 67
 68
 69
-
-18
+70
 
 a.
 
@@ -1241,8 +1315,7 @@ werden;
 b.
 
 die betreffenden Institutionen Massnahmen treffen, um die Verwertung der
-Forschungsergebnisse, insbesondere deren wirtschaftliche Nutzung zu fördern und die Schöpfer des geistigen Eigentums an den Erträgen angemessen
-zu beteiligen;
+Forschungsergebnisse, insbesondere deren wirtschaftliche Nutzung zu för-
 
 Fassung gemäss Ziff. I des BG vom 23. Juni 1995, in Kraft seit 1. Jan. 1996
 (AS 1996 99; BBl 1995 I 845).
@@ -1253,11 +1326,15 @@ Fassung gemäss Ziff. I des BG vom 25. Sept. 2009, in Kraft seit 1. Jan. 2011
 Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2000
 (AS 2000 1858; BBl 1999 297).
 
-Forschungs- und Innovationsförderungsgesetz
+19
 
 420.1
 
-c.70 die Forschungs- und die Umsetzungspartner eine Regelung des geistigen Eigentums und der Nutzungsrechte vorlegen.
+Wissenschaft und Forschung
+
+dern und die Schöpfer des geistigen Eigentums an den Erträgen angemessen
+zu beteiligen;
+c.71 die Forschungs- und die Umsetzungspartner eine Regelung des geistigen Eigentums und der Nutzungsrechte vorlegen.
 2 Wenn die betreffenden Institutionen die Massnahmen nach Absatz 1 Buchstabe b
 
 versäumen, können die Schöpfer die Rückübertragung des geistigen Eigentums oder
@@ -1280,7 +1357,7 @@ schen Erhebungen an.
 2 Er hört vorher die betroffenen Forschungsorgane und, soweit diese Erhebungen
 
 Empfänger von Hochschulsubventionen betreffen, die Schweizerische Hochschulkonferenz an.
-3 …71
+3 …72
 
 Art. 31
 
@@ -1289,22 +1366,23 @@ Berichterstattung
 1 Die Forschungsorgane berichten dem Bundesrat periodisch über ihre Tätigkeit und
 
 über die Durchführung der Mehrjahresprogramme; die Empfänger von Hochschulsubventionen berichten über ihre mit Bundesmitteln finanzierte Forschung nach
-Artikel 20 des Bundesgesetzes vom 28. Juni 196872 über die Hochschulförderung.
+Artikel 20 des Bundesgesetzes vom 28. Juni 196873 über die Hochschulförderung.
 2 Der Bundesrat regelt Art, Umfang und Zeitpunkt der Berichterstattung und orien-
 
 tiert seinerseits die Bundesversammlung.
-Art. 31a73
+Art. 31a74
 
 Leistungsvereinbarungen
 
 Die Departemente können mit den Empfängern von Bundesmitteln Vereinbarungen
 über die mit diesen Mitteln zu erbringenden Leistungen abschliessen. Sie können
 diese Kompetenz an ein Bundesamt übertragen.
-
-70
 71
 72
 73
+74
+
+20
 
 Eingefügt durch Ziff. I des BG vom 25. Sept. 2009, in Kraft seit 1. Jan. 2011
 (AS 2010 651; BBl 2009 469).
@@ -1315,11 +1393,9 @@ Art. 20]. Siehe heute: das Universitätsförderungsgesetz vom 8. Okt. 1999 (SR 4
 Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2000
 (AS 2000 1858; BBl 1999 297).
 
-19
+Forschungs- und Innovationsförderungsgesetz
 
 420.1
-
-Wissenschaft und Forschung
 
 4. Kapitel: Schlussbestimmungen
 Art. 32
@@ -1331,7 +1407,7 @@ Vollzug
 Forschungsorgane an.
 2 Der Schweizerische Wissenschafts- und Technologierat berät den Bundesrat beim
 
-Vollzug dieses Gesetzes.74
+Vollzug dieses Gesetzes.75
 Art. 33
 
 Referendum und Inkrafttreten
@@ -1339,9 +1415,15 @@ Referendum und Inkrafttreten
 1 Das Gesetz untersteht dem fakultativen Referendum.
 2 Es tritt am 1. Januar 1984 in Kraft.
 
-74
-
-20
+75
 
 Fassung gemäss Art. 19 des BG vom 22. März 1991 über die Hochschulförderung,
 in Kraft seit 1. Jan. 1992 (AS 1992 1027; BBl 1988 II 1333).
+
+21
+
+420.1
+
+22
+
+Wissenschaft und Forschung

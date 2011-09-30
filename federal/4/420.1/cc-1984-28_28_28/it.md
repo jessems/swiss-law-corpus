@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/28_28_28"
 title: "Legge federale del 7 ottobre 1983 sulla promozione della ricerca e dell'innovazione (LPRI)"
 short: "LPRI"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/28_28_28/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-28_28_28-20110101-it-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/28_28_28/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1984-28_28_28-20111001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla promozione della ricerca e dell’innovazione
 420.1
 
 (LPRI)1
-del 7 ottobre 1983 (Stato 1° gennaio 2011)
+del 7 ottobre 1983 (Stato 1° ottobre 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 64 della Costituzione federale2,3
@@ -424,11 +424,6 @@ b.
 si adoperano affinché chi acquisisce o applica le conoscenze scientifiche sia
 consapevole della propria responsabilità etica e si comporti di conseguenza;
 
-c.
-
-contribuiscono in modo sostanziale al dialogo tra la scienza e la società al
-fine di promuovere la comprensione reciproca, segnatamente mediante studi
-
 Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 25 feb. 2008
 (RU 2008 433; FF 2007 1131).
 Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 25 feb. 2008
@@ -436,10 +431,15 @@ Nuovo testo giusta il n. I della LF del 5 ott. 2007, in vigore dal 25 feb. 2008
 
 Promozione della ricerca e dell’innovazione
 
+c.
+
 420.1
 
+contribuiscono in modo sostanziale al dialogo tra la scienza e la società al
+fine di promuovere la comprensione reciproca, segnatamente mediante studi
 per valutare le conseguenze delle scelte tecnologiche e mediante adeguate
 manifestazioni informative e aperte al dialogo con il pubblico.
+
 2 Le
 
 Accademie svizzere delle scienze coordinano le loro attività promozionali
@@ -492,7 +492,6 @@ mossa sia eseguita secondo le regole della buona prassi scientifica.
 infrazioni alla buona prassi scientifica in relazione all’acquisizione o all’impiego dei
 loro contributi. Rientrano segnatamente nelle sanzioni di diritto amministrativo e
 possono essere applicate singolarmente o cumulativamente le seguenti misure:
-
 35
 36
 
@@ -884,9 +883,7 @@ gue le decisioni. Tratta direttamente con le parti interessate, i terzi e le aut
 2 Il Consiglio federale designa il direttore della segreteria. La presidenza della CTI
 
 designa i quadri. Il direttore designa il personale rimanente.
-3 I rapporti di servizio sono retti dalla legislazione sul personale della Confedera-
 
-zione.
 53
 54
 
@@ -899,6 +896,9 @@ Promozione della ricerca e dell’innovazione
 
 420.1
 
+3 I rapporti di servizio sono retti dalla legislazione sul personale della Confedera-
+
+zione.
 4 Il presidente della CTI vigila sull’attività della segreteria.
 
 Art. 16h
@@ -930,6 +930,11 @@ scientifica internazionale nel campo della ricerca e dell’innovazione.
 2 La competenza del Consiglio federale di concludere trattati internazionali com-
 
 prende anche gli accordi concernenti:
+
+55
+56
+57
+
 a.
 
 il controllo finanziario e gli audit;
@@ -956,14 +961,6 @@ f.
 le attività di controllo esercitate dai rappresentanti di Paesi terzi e di organizzazioni internazionali in istituzioni di ricerca e in altri organi della ricerca
 privati o pubblici.
 
-3 Se gli accordi tangono i loro compiti, gli organi della ricerca e la Conferenza uni-
-
-versitaria svizzera sono previamente consultati.
-
-55
-56
-57
-
 RS 616.1
 RS 313.0
 Introdotta dal n. I della LF del 25 set. 2009, in vigore dal 1° mar. 2010 (RU 2010 651;
@@ -975,9 +972,96 @@ FF 2009 413).
 
 Scienza e ricerca
 
+3 Se gli accordi tangono i loro compiti, gli organi della ricerca e la Conferenza uni-
+
+versitaria svizzera sono previamente consultati.
+
+Sezione 6:58
+Indennità di compensazione per i partecipanti a programmi
+internazionali di ricerca
+Art. 16k
+1 Ai partecipanti a programmi internazionali di ricerca sostenuti in virtù della presen-
+
+te legge può essere accordato, su domanda, un contributo per ridurre le perdite straordinarie dovute ai tassi di cambio.
+2 Possono presentare domanda le istituzioni, i ricercatori e le imprese che:
+
+a.
+
+ricevono stanziamenti nel quadro:
+1. dei Settimi programmi quadro di ricerca dell’UE,
+2. dei programmi dell’Agenzia spaziale europea (ESA), o
+3. di altri programmi internazionali di ricerca, sempreché il beneficiario o
+l’istituzione per la quale lavora riceva contributi dalla Confederazione
+conformemente all’articolo 16;
+
+b.
+
+svolgono attività di ricerca in Svizzera nell’ambito di contratti di promozione
+della ricerca espressi in una valuta diversa dal franco svizzero; e
+
+c.
+
+in virtù dei loro contratti di promozione della ricerca, hanno diritto a pagamenti che, per effetto dell’evoluzione dei tassi di cambio nel corso del 2011,
+risultano, al netto del potere d’acquisto, di oltre il 15 per cento (valore soglia)
+inferiori all’importo stabilito al momento della stipula del contratto e al tasso
+di cambio valido in quel momento.
+
+3 La presentazione della domanda compete all’istituzione per la quale il beneficiario
+
+lavora. Ogni istituzione può presentare al massimo una domanda. In ogni domanda
+possono figurare richieste di riduzione delle perdite dovute ai tassi di cambio applicati ai contratti di promozione della ricerca, per i contributi versati a:
+a.
+
+singoli ricercatori;
+
+b.
+
+gruppi di ricercatori;
+
+c.
+
+imprese e ricercatori che collaborano allo stesso progetto con ricercatori o
+gruppi di ricercatori secondo le lettere a e b.
+
+4 Le imprese e i ricercatori non contemplati nel capoverso 3 presentano direttamente
+la domanda; ciò vale anche per le imprese con contratti conclusi nel quadro di programmi dell’ESA.
+
+58
+
+14
+
+Introdotta dal n. I 1 della LF del 30 set. 2011 sulle misure per attenuare la forza del franco
+e migliorare la competitività, in vigore dal 1° ott. 2011 al 30 set. 2012 (RU 2011 4497; FF
+2011 6005).
+
+Promozione della ricerca e dell’innovazione
+
+420.1
+
+5 Le domande devono essere presentate alla Segreteria di Stato per l’educazione e la
+
+ricerca (Segreteria di Stato) entro il 30 ottobre 2011.
+6 La Segreteria di Stato esamina le domande. Accerta in particolare:
+
+a.
+
+la legittimità della domanda;
+
+b.
+
+la perdita dovuta al tasso di cambio, tenendo conto di eventuali garanzie contro i rischi previste in sede di stipula del contratto o di eventuali indennità di
+compensazione versate da altri servizi pubblici.
+
+7 In base all’esame svolto, la Segreteria di Stato stabilisce, nel quadro delle risorse
+
+disponibili e dedotto il valore soglia (cpv. 2 lett. c), l’importo dell’indennità di compensazione.
+8 Le indennità di compensazione sono versamenti unici effettuati entro il 20 dicem-
+
+bre 2011.
+
 Capitolo 3: Collaborazione tra gli organi della ricerca
 Sezione 1: Autocoordinamento
-Art. 1758
+Art. 1759
 
 Coordinamento in seno agli organi della ricerca
 
@@ -993,13 +1077,31 @@ collaborazione tempestive.
 2 All’uopo, tengono conto delle esigenze dell’insegnamento, della ricerca attuata
 
 senza l’aiuto della Confederazione, della ricerca all’estero nonché del coordinamento
-giusta la legge federale del 28 giugno 196859 sull’aiuto alle università.
+giusta la legge federale del 28 giugno 196860 sull’aiuto alle università.
 
 Sezione 2: Coordinamento da parte del Consiglio federale
 Art. 19
 1 Il Consiglio federale vigila su un impiego efficace e coordinato dei mezzi finanziari
 
-che assegna alla ricerca e all’innovazione.60
+che assegna alla ricerca e all’innovazione.61
+
+59
+60
+61
+
+Nuovo testo giusta il n. I della LF del 25 set. 2009, in vigore dal 1° gen. 2011
+(RU 2010 651; FF 2009 413).
+[RU 1968 1553, 1972 711, 1985 I 24 660, 1991 857 all. n. 5. RU 1992 1927 art. 20].
+Vedi ora la LF dell’8 ott. 1999 sull’aiuto alle università (RS 414.20).
+Nuovo testo giusta il n. I della LF del 25 set. 2009, in vigore dal 1° gen. 2011
+(RU 2010 651; FF 2009 413).
+
+15
+
+420.1
+
+Scienza e ricerca
+
 2 Esso
 
 prende i provvedimenti necessari ove l’autocoordinamento non basti per
@@ -1008,7 +1110,7 @@ garantire la cooperazione tra gli organi della ricerca. Esso può, segnatamente,
 3 La Confederazione garantisce l’informazione sui progetti di ricerca e di sviluppo
 
 dell’amministrazione federale e del settore dei PF secondo l’articolo 1 della legge del
-4 ottobre 199161 sui PF. Gestisce a tal fine una banca dati.62
+4 ottobre 199162 sui PF. Gestisce a tal fine una banca dati.63
 
 Sezione 3: Politica di ricerca, pianificazione
 Art. 20
@@ -1017,28 +1119,8 @@ Elementi pianificatori
 
 Sono elementi pianificatori:
 a.
-58
-59
-60
-61
-62
-
-14
 
 le finalità per una politica nazionale della ricerca;
-Nuovo testo giusta il n. I della LF del 25 set. 2009, in vigore dal 1° gen. 2011
-(RU 2010 651; FF 2009 413).
-[RU 1968 1553, 1972 711, 1985 I 24 660, 1991 857 all. n. 5. RU 1992 1927 art. 20].
-Vedi ora la LF dell’8 ott. 1999 sull’aiuto alle università (RS 414.20).
-Nuovo testo giusta il n. I della LF del 25 set. 2009, in vigore dal 1° gen. 2011
-(RU 2010 651; FF 2009 413).
-RS 414.110
-Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000 (RU 2000 1858;
-FF 1999 243).
-
-Promozione della ricerca e dell’innovazione
-
-420.1
 
 b.
 
@@ -1068,7 +1150,7 @@ Art. 22
 
 Elaborazione delle finalità
 
-1 Il Consiglio svizzero della scienza e della tecnologia63 elabora, di concerto con le
+1 Il Consiglio svizzero della scienza e della tecnologia64 elabora, di concerto con le
 
 cerchie interessate, le proposte per il Consiglio federale riguardanti le finalità.
 2 Il Consiglio federale, uditi la Conferenza universitaria svizzera, gli organi della
@@ -1076,14 +1158,31 @@ cerchie interessate, le proposte per il Consiglio federale riguardanti le finali
 ricerca e altri interessati, definisce le finalità.
 3 Esso adegua le finalità alle circostanze.
 
+62
+63
+64
+
+16
+
+RS 414.110
+Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000 (RU 2000 1858;
+FF 1999 243).
+Nuova espressione giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000
+(RU 2000 1858; FF 1999 243). Di detta modifica è stato tenuto conto in tutto il
+presente testo.
+
+Promozione della ricerca e dell’innovazione
+
 Art. 23
+
+420.1
 
 Programmi pluriennali
 
 1 I programmi pluriennali informano in merito agli intenti degli organi della ricerca
 
 in materia di politica di ricerca e innovazione, nonché in merito alle priorità a medio
-termine e ai punti nodali.64
+termine e ai punti nodali.65
 2 Essi servono al coordinamento e alla collaborazione fra gli organi della ricerca e
 
 recano le informazioni necessarie all’allestimento del messaggio sul decreto di cui in
@@ -1094,10 +1193,6 @@ Obbligo d’allestimento dei programmi pluriennali
 
 1 Devono allestire programmi pluriennali:
 
-63
-
-64
-
 a.
 
 le istituzioni di promozione della ricerca;
@@ -1106,21 +1201,9 @@ b.
 
 i Politecnici federali e gli istituti annessi;
 
-Nuova espressione giusta il n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000
-(RU 2000 1858; FF 1999 243). Di detta modifica è stato tenuto conto in tutto il
-presente testo.
-Nuovo testo giusta il n. I della LF del 25 set. 2009, in vigore dal 1° gen. 2011
-(RU 2010 651; FF 2009 413).
-
-15
-
-420.1
-
-Scienza e ricerca
-
-c.65 gli organi dell’amministrazione federale designati dal Consiglio federale;
-d.66 la CTI.
-2 I beneficiari dei sussidi disposti dalla legge federale del 28 giugno 196867 sull’aiuto
+c.66 gli organi dell’amministrazione federale designati dal Consiglio federale;
+d.67 la CTI.
+2 I beneficiari dei sussidi disposti dalla legge federale del 28 giugno 196868 sull’aiuto
 
 alle università forniscono le necessarie informazioni riguardanti le loro ricerche,
 nell’ambito della pianificazione prevista da detta legge.
@@ -1140,7 +1223,27 @@ l’articolo 10, un rapporto sui programmi pluriennali di cui all’articolo 24.
 4 Esso stabilisce le esigenze formali cui devono rispondere i programmi pluriennali.
 5 I programmi pluriennali devono essere adeguati alle circostanze.
 
+65
+66
+67
+68
+
+Nuovo testo giusta il n. I della LF del 25 set. 2009, in vigore dal 1° gen. 2011
+(RU 2010 651; FF 2009 413).
+Nuovo testo giusta il n. I della LF del 25 set. 2009, in vigore dal 1° gen. 2011
+(RU 2010 651; FF 2009 413).
+Introdotta dal n. I della LF del 25 set. 2009, in vigore dal 1° gen. 2011 (RU 2010 651;
+FF 2009 413).
+[RU 1968 1553, 1972 711, 1985 I 24 660, 1991 857 all. n. 5. RU 1992 1927 art. 20].
+Vedi ora la LF dell’8 ott. 1999 sull’aiuto alle università (RS 414.20).
+
+17
+
+420.1
+
 Art. 26
+
+Scienza e ricerca
 
 Linee direttive della politica di governo e pianificazione finanziaria
 della Confederazione
@@ -1159,12 +1262,6 @@ organi della ricerca.
 
 2 Esso tiene conto:
 
-65
-66
-67
-
-16
-
 a.
 
 delle finalità;
@@ -1182,18 +1279,7 @@ d.
 
 dei provvedimenti nel campo della ricerca, in applicazione di leggi speciali.
 
-Nuovo testo giusta il n. I della LF del 25 set. 2009, in vigore dal 1° gen. 2011
-(RU 2010 651; FF 2009 413).
-Introdotta dal n. I della LF del 25 set. 2009, in vigore dal 1° gen. 2011 (RU 2010 651;
-FF 2009 413).
-[RU 1968 1553, 1972 711, 1985 I 24 660, 1991 857 all. n. 5. RU 1992 1927 art. 20].
-Vedi ora la LF dell’8 ott. 1999 sull’aiuto alle università (RS 414.20).
-
-Promozione della ricerca e dell’innovazione
-
 Art. 27
-
-420.1
 
 Pianificazione annua
 
@@ -1203,21 +1289,38 @@ domande di crediti, come intendano impiegare, nell’anno successivo, i mezzi fi
 2 Le istituzioni di promozione della ricerca elaborano un piano di ripartizione annua-
 
 le e lo sottopongono all’approvazione del Dipartimento federale dell’interno. Il
-Dipartimento può delegarne l’approvazione ad un ufficio federale.68
+Dipartimento può delegarne l’approvazione ad un ufficio federale.69
 
 Sezione 4: Disposizioni comuni per gli organi della ricerca
 Art. 28
 
 Pubblicazione, sfruttamento e valorizzazione dei risultati della
-ricerca69
+ricerca70
 
 1 Gli organi della ricerca provvedono affinché i risultati della ricerca siano accessibili
 
 al pubblico, in quanto la tutela del segreto od obblighi contrattuali non ostino alla
 divulgazione.
-2 Essi promuovono inoltre lo sfruttamento e la valorizzazione dei lavori di ricerca.70
+2 Essi promuovono inoltre lo sfruttamento e la valorizzazione dei lavori di ricerca.71
 
-Art. 28a71
+69
+70
+71
+
+18
+
+Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
+(RU 1996 99; FF 1995 I 673).
+Nuovo testo giusta il n. I della LF del 25 set. 2009, in vigore dal 1° gen. 2011
+(RU 2010 651; FF 2009 413).
+Nuovo testo giusta il n. I della LF del 25 set. 2009, in vigore dal 1° gen. 2011
+(RU 2010 651; FF 2009 413).
+
+Promozione della ricerca e dell’innovazione
+
+Art. 28a72
+
+420.1
 
 Valorizzazione dei risultati della ricerca
 
@@ -1234,36 +1337,13 @@ l’istituto interessato prenda provvedimenti in vista della valorizzazione di
 questi risultati, in particolare per promuoverne l’utilizzazione commerciale, e
 faccia partecipare in modo equo gli inventori ai redditi che ne derivano;
 
-c.72 il partner di ricerca e il partner che assicura la valorizzazione del progetto
+c.73 il partner di ricerca e il partner che assicura la valorizzazione del progetto
 presentino una regolamentazione concernente la proprietà intellettuale e i diritti di utilizzazione.
 2 Se l’istituto interessato omette di prendere i provvedimenti di cui al capoverso 1
 
 lettera b, gli inventori possono chiedere il ritrasferimento della proprietà intellettuale
 o dei diritti di utilizzazione.
-68
-69
-70
-71
-72
-
-Nuovo testo giusta il n. I della LF del 23 giu. 1995, in vigore dal 1° gen. 1996
-(RU 1996 99; FF 1995 I 673).
-Nuovo testo giusta il n. I della LF del 25 set. 2009, in vigore dal 1° gen. 2011
-(RU 2010 651; FF 2009 413).
-Nuovo testo giusta il n. I della LF del 25 set. 2009, in vigore dal 1° gen. 2011
-(RU 2010 651; FF 2009 413).
-Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000 (RU 2000 1858;
-FF 1999 243).
-Introdotta dal n. I della LF del 25 set. 2009, in vigore dal 1° gen. 2011 (RU 2010 651;
-FF 2009 413).
-
-17
-
-420.1
-
 Art. 29
-
-Scienza e ricerca
 
 Controllo
 
@@ -1280,7 +1360,7 @@ presente legge.
 2 Esso sente dapprima gli organi della ricerca interessati e, per quanto tali rilevamenti
 
 concernano i beneficiari di sussidi alle università, la Conferenza universitaria svizzera.
-3 ...73
+3 ...74
 
 Art. 31
 
@@ -1289,11 +1369,31 @@ Rapporti
 1 Gli organi della ricerca fanno periodicamente rapporto al Consiglio federale in
 
 merito alla loro attività e all’esecuzione dei programmi pluriennali; i beneficiari di
-sussidi alle università fanno rapporto, in merito alle ricerche sussidiate, giusta l’articolo 20 della legge federale del 28 giugno 196874 sull’aiuto alle università.
+sussidi alle università fanno rapporto, in merito alle ricerche sussidiate, giusta l’articolo 20 della legge federale del 28 giugno 196875 sull’aiuto alle università.
+72
+73
+74
+75
+
+Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000 (RU 2000 1858;
+FF 1999 243).
+Introdotta dal n. I della LF del 25 set. 2009, in vigore dal 1° gen. 2011 (RU 2010 651;
+FF 2009 413).
+Abrogato dal n. 9 dell’all. alla LF del 9 ott. 1992 sulla statistica federale (RU 1993 2080;
+FF 1992 I 321).
+[RU 1968 1553, 1972 711, 1985 I 24 660, 1991 857 all. n. 5. RU 1992 1927 art. 20].
+Vedi ora la LF dell’8 ott. 1999 sull’aiuto alle università (RS 414.20).
+
+19
+
+420.1
+
+Scienza e ricerca
+
 2 Il Consiglio federale definisce la modalità e la tematica dei rapporti, nonché il
 
 momento della presentazione, e ne informa l’Assemblea federale.
-Art. 31a75
+Art. 31a76
 
 Esecuzione
 
@@ -1310,38 +1410,20 @@ Esecuzione
 d’esecuzione.
 2 Il Consiglio svizzero della scienza e della tecnologia è l’organo consultivo del
 
-Consiglio federale per l’esecuzione della presente legge.76
-73
-74
-75
-76
-
-18
-
-Abrogato dal n. 9 dell’all. alla LF del 9 ott. 1992 sulla statistica federale (RU 1993 2080;
-FF 1992 I 321).
-[RU 1968 1553, 1972 711, 1985 I 24 660, 1991 857 all. n. 5. RU 1992 1927 art. 20].
-Vedi ora la LF dell’8 ott. 1999 sull’aiuto alle università (RS 414.20).
-Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000 (RU 2000 1858;
-FF 1999 243).
-Nuovo testo giusta l’art. 19 della LF del 22 mar. 1991 sull’aiuto alle università, in vigore
-dal 1° gen. 1992 (RU 1992 1927; FF 1988 II 1149).
-
-Promozione della ricerca e dell’innovazione
-
+Consiglio federale per l’esecuzione della presente legge.77
 Art. 33
-
-420.1
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Essa entra in vigore il 1° gennaio 1984.
 
-19
-
-420.1
+76
+77
 
 20
 
-Scienza e ricerca
+Introdotto dal n. I della LF dell’8 ott. 1999, in vigore dal 1° ago. 2000 (RU 2000 1858;
+FF 1999 243).
+Nuovo testo giusta l’art. 19 della LF del 22 mar. 1991 sull’aiuto alle università, in vigore
+dal 1° gen. 1992 (RU 1992 1927; FF 1988 II 1149).
