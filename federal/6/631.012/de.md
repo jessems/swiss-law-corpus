@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20110901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20110901-de-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20111001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. September 2011)
+vom 4. April 2007 (Stand am 1. Oktober 2011)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -711,17 +711,15 @@ EFD vom 17. Juli 2009 (AS 2009 3731), Ziff. I der V der OZD vom 29. Juli (AS 200
 3945), vom 28. Aug. 2009 (AS 2009 4551), vom 29. Okt. 2009 (AS 2009 5691), vom 25.
 Nov. 2009 (AS 2009 6509), vom 23. Dez. 2009 (AS 2010 67), vom 29. Jan. 2010 (AS
 2010 531), vom 23. Febr. 2010 (AS 2010 881), vom 30. März 2010 (AS 2010 1497), vom
-28. April 2010 (AS 2010 2053), vom 26. Mai 2010 (AS 2010 2211), der V des EFD vom
-26. Mai 2010 (AS 2010 2307), der OZD vom 29. Juni 2010 (AS 2010 2961), vom 29. Juli
-2010 (AS 2010 3443), Ziff. II der V des EFD vom 4. Aug. 2010 (AS 2010 3503), Ziff. I
-der V der OZD vom 30. Aug. 2010 (AS 2010 3979), vom 28. Sept. 2010 (AS 2010 4479),
-der V des EFD vom 14. Okt. 2010 (AS 2010 4607), der V der OZD vom 28. Okt. 2010
-(AS 2010 5015), vom 26. Nov. 2010 (AS 2010 5831), der V des EFD vom 13. Dez. 2010
-(AS 2010 6389), der V der OZD vom 29. Dez. 2010 (AS 2011 111), vom 31. Jan. 2011
-(AS 2011 489), vom 24. Febr. 2011 (AS 2011 837), vom 29. März 2011 (AS 2011 1243),
-vom 28. April 2011 (AS 2011 1749), vom 27. Mai 2011(AS 2011 2353), vom 29. Juni
-2011 (AS 2011 3329), vom 27. Juli 2011 (AS 2011 3717) und der V des EFD vom 11.
-Aug. 2011, in Kraft seit 1. Sept. 2011 (AS 2011 3895).
+26. Mai 2010 (AS 2010 2211), der V des EFD vom 26. Mai 2010 (AS 2010 2307), der
+OZD vom 29. Juni 2010 (AS 2010 2961), Ziff. II der V des EFD vom 4. Aug. 2010 (AS
+2010 3503), Ziff. I der V der OZD vom 30. Aug. 2010 (AS 2010 3979), vom 28. Sept.
+2010 (AS 2010 4479), der V des EFD vom 14. Okt. 2010 (AS 2010 4607), der V der
+OZD vom 28. Okt. 2010 (AS 2010 5015), vom 26. Nov. 2010 (AS 2010 5831), der V des
+EFD vom 13. Dez. 2010 (AS 2010 6389), der V der OZD vom 29. Dez. 2010 (AS 2011
+111), vom 31. Jan. 2011 (AS 2011 489), vom 27. Mai 2011(AS 2011 2353), vom 27. Juli
+2011 (AS 2011 3717), der V des EFD vom 11. Aug. 2011 (AS 2011 3895) und der V des
+OZD vom 28. Sept. 2011, in Kraft seit 1. Okt. 2011 (AS 2011 4501).
 SR 632.10 Anhang
 
 631.012
@@ -1207,8 +1205,8 @@ frei
 2.50
 frei
 4.––
-7.––
-6.50
+6.––
+5.50
 20.—
 20.—
 20.—
@@ -1517,7 +1515,7 @@ Futtermittelanfall
 
 1.—
 10.—
-12.—
+10.20
 10.—
 10.—
 26.13
