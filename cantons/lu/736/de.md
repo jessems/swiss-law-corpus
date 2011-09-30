@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "736"
 title: "Planungs- und Bauverordnung"
 lang: "de"
-version: "2011-02-15"
-source: "https://www.lexfind.ch/tolv/60116/de"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/60117/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11374"
 format: "pdf"
 ---
 
 Nr. 736
 Planungs- und Bauverordnung
-vom 27. November 2001* (Stand 15. Februar 2011)
+vom 27. November 2001* (Stand 1. Oktober 2011)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 52 Absatz 3 des Rohrleitungsgesetzes vom 4. Oktober 1963 1, Artikel 28 der Rohrleitungsverordnung vom 2. Februar 2000 2 sowie die §§ 12 Absatz 1, 19
@@ -257,7 +257,6 @@ Eingefügt durch Änderung vom 28. Oktober 2008, in Kraft seit dem 1. Januar 200
 Nr. 736
 
 3
-
 Soweit die in Absatz 1a und b erwähnten Flächen 10 Prozent der vermessenen Grundstücksfläche (ohne Wälder und Gewässer und ohne die Flächen gemäss Absatz 2) nicht
 übersteigen, dürfen sie für die anrechenbare Grundstücksfläche berücksichtigt werden.
 Dies gilt im gleichen Ausmass für Flächen, die seit dem 1. Januar 1971 nachweisbar für
@@ -515,6 +514,7 @@ neuen massgebenden Zonenplanung wieder in Übereinstimmung zu bringen.
 
 Im kommunalen Erschliessungsrichtplan ist anzugeben, welche Erschliessungsleistungen die Gemeinde oder die besonders bezeichneten Erschliessungsträger innerhalb von 5
 Jahren, von 10 Jahren oder von 15 Jahren erbringen.
+
 3
 
 Die mutmasslichen Kosten für die durch die Gemeinde oder die besonders bezeichneten Erschliessungsträger zu erbringenden Erschliessungsleistungen sind gestützt auf Erfahrungswerte und Kostenschätzungen in Pauschalen anzugeben.
@@ -693,7 +693,6 @@ Gegen den Kostenverteiler kann innert 30 Tagen seit Mitteilung schriftlich und b
 
 Die Gemeinde entscheidet über die Einsprachen, wenn sie nicht gütlich erledigt werden
 können. 32
-
 6
 
 Die Kostenbeiträge werden 30 Tage nach ihrer rechtskräftigen Festsetzung fällig; sie
@@ -905,6 +904,7 @@ Begriffe
 1
 
 Als Neubauten im Sinn von § 164 Absatz 1 PBG gelten auch Anbauten und neubauähnliche Änderungen an bestehenden Bauten.
+
 2
 Als erheblich im Sinn von § 164 Absatz 2 PBG gelten Änderungen an bestehenden
 Bauten,
@@ -1016,6 +1016,7 @@ Erschliessung
 1
 
 Als Erschliessungsanlagen für den öffentlichen und den privaten Verkehr sind insbesondere verkehrsgerechte Zu- und Wegfahrten für alle Verkehrsteilnehmer sowie hinreichende Stauräume vorzusehen.
+
 2
 Die Zahl der Abstellplätze für Motorfahrzeuge ist gestützt auf die Schweizer Norm
 SN 640 290 über das Parkieren (Grenzbedarf, reduzierter Bedarf, Angebot) und nach
@@ -1194,13 +1195,14 @@ Baubewilligungsfreie Bauten und Anlagen
 
 Von der Baubewilligungspflicht ausgenommen sind Bauten und Anlagen oder Änderungen derselben, für die nach dem gewöhnlichen Lauf der Dinge kein Interesse der Öffentlichkeit oder der Nachbarn besteht, die Übereinstimmung mit den öffentlichrechtlichen Bau- und Nutzungsvorschriften vorgängig zu kontrollieren.
 2
+
 Keiner Baubewilligung bedürfen in der Regel
 a. der Gebäudehülle und der Umgebung angepasste Parabolantennen bis zu 0,6 m
 Durchmesser sowie den gleichen Anforderungen genügende, nicht reflektierende
-Solaranlagen bis zu 10 m2 Fläche, ausser in ortsbildgeschützten Gebieten oder an
-inventarisierten, schützenswerten Gebäuden,
-b. direkt auf dem Boden aufgestellte Parabolantennen und Solaranlagen bis zu 10 m2
-Fläche,
+Solaranlagen bis zu 20 m2 Fläche, ausser in ortsbildgeschützten Gebieten oder an
+inventarisierten, schützenswerten Gebäuden, 52
+b. direkt auf dem Boden aufgestellte Parabolantennen bis zu 10 m2 und Solaranlagen
+bis zu 20 m2 Fläche, 53
 c. bis zu zwei höchstens je 0,8 m2 grosse Dachflächenfenster pro Hauptdachfläche,
 ausser in ortsbildgeschützten Gebieten oder an inventarisierten, schützenswerten
 Gebäuden,
@@ -1210,25 +1212,27 @@ künstlerische Plastiken, Fahnenmasten, Ställe oder Gehege für einzelne Kleint
 e. Mauern und Einfriedungen bis 1,5 m Höhe ab gewachsenem Terrain,
 f. Terrainveränderungen wie Böschungen, Abgrabungen und Aufschüttungen bis
 1,5 m Höhe ab gewachsenem Terrain, welche nicht mehr als 150 m3 umfassen, innerhalb der Bauzonen,
-g. Kleinstbauvorhaben wie Treib- und Gartenhäuschen mit maximal 4 m2 Grundfläche,
-Werkzeugtruhen, einzelne Automaten,
-h. Fahrnisbauten wie Festhütten, Zirkuszelte, Tribünen sowie Materiallager bis zu einer Dauer von höchstens einem Monat,
+
+52
+53
+
+Fassung gemäss Änderung vom 23. August 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 233).
+Fassung gemäss Änderung vom 23. August 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 233).
 
 24
 
 Nr. 736
 
-i.
-
-das Abstellen einzelner Wohnmobile, Wohnwagen oder Boote während der Nichtbetriebszeit auf bestehenden privaten Abstellflächen oder die anderweitige ähnliche
+g. Kleinstbauvorhaben wie Treib- und Gartenhäuschen mit maximal 4 m2 Grundfläche,
+Werkzeugtruhen, einzelne Automaten,
+h. Fahrnisbauten wie Festhütten, Zirkuszelte, Tribünen sowie Materiallager bis zu einer Dauer von höchstens einem Monat,
+i. das Abstellen einzelner Wohnmobile, Wohnwagen oder Boote während der Nichtbetriebszeit auf bestehenden privaten Abstellflächen oder die anderweitige ähnliche
 Nutzung solcher Abstellflächen, sofern und solange ausreichend Abstellplätze für
 Motorfahrzeuge übrig bleiben und weder Umgebung noch Aussenbereiche erheblich
 beeinträchtigt werden.
-das Aufstellen von Reklamen für örtliche Veranstaltungen sowie für Wahlen und
+j. das Aufstellen von Reklamen für örtliche Veranstaltungen sowie für Wahlen und
 Abstimmungen, die gemäss § 6 Unterabsätze d und e der Reklameverordnung vom
-3. Juni 1997 52 keiner Bewilligung bedürfen 53.
-
-j.
+3. Juni 1997 54 keiner Bewilligung bedürfen 55.
 
 2. Baubewilligungsverfahren
 § 62
@@ -1250,13 +1254,10 @@ d. die Pläne mit den erforderlichen Angaben über die künstlichen Belüftungen
 von § 153 Absatz 3 PBG,
 e. detaillierte Berechnungen mit den entsprechenden Grundrissschemas und Aussenflächen der Untergeschosse zum Nachweis der Einhaltung der vorgeschriebenen
 Bauziffern,
-f. der Nachweis des genügenden Wärmeschutzes nach § 52b (Systemanforderung)
-oder nach § 52c (Einzelanforderungen) und die dazu erforderlichen Angaben für die
-Berechnung des Wärmeschutzes; liegen diese Unterlagen, welche den Vorgaben der
 1
 
-52
-53
+54
+55
 
 SRL Nr. 739
 Eingefügt durch Änderung vom 1. Februar 2011, in Kraft seit dem 15. Februar 2011 (G 2011 74).
@@ -1265,7 +1266,12 @@ Nr. 736
 
 25
 
-Dienststelle Umwelt und Energie zu entsprechen haben, noch nicht vor, sind sie spätestens vor Baubeginn nachzureichen, 54
+f.
+
+der Nachweis des genügenden Wärmeschutzes nach § 52b (Systemanforderung)
+oder nach § 52c (Einzelanforderungen) und die dazu erforderlichen Angaben für die
+Berechnung des Wärmeschutzes; liegen diese Unterlagen, welche den Vorgaben der
+Dienststelle Umwelt und Energie zu entsprechen haben, noch nicht vor, sind sie spätestens vor Baubeginn nachzureichen, 56
 g. die Pläne für die Abwasseranlagen im Massstab 1:100 mit Vermassung, Höhenkoten
 und Gefällsangaben,
 h. ein Übersichtsplan im Massstab 1:500 bis 1:2000 mit der weiteren Umgebung, ein
@@ -1273,7 +1279,7 @@ Modell und ein Schattenwurfdiagramm bei Hochhäusern gemäss § 166 Absatz 1
 PBG.
 2
 
-Die Gemeinde kann weitere für die Prüfung und Beurteilung des Bauvorhabens notwendige Unterlagen (Fotografien, Grundbuchauszüge, Modelle usw.) einverlangen. 55
+Die Gemeinde kann weitere für die Prüfung und Beurteilung des Bauvorhabens notwendige Unterlagen (Fotografien, Grundbuchauszüge, Modelle usw.) einverlangen. 57
 3
 
 Bei Um-, An- und Ausbauten oder anderen Änderungen sind bestehende Bauteile
@@ -1317,8 +1323,8 @@ Kantonale Leit- oder Entscheidsbehörde
 
 Ist der Regierungsrat Leitbehörde, handelt das Bau-, Umwelt- und Wirtschaftsdepartement als Instruktionsinstanz.
 
-54
-55
+56
+57
 
 Fassung gemäss Änderung vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 335).
 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
@@ -1357,7 +1363,6 @@ sowie der kommunalen Baubewilligung mit dem kantonalen Entscheid hin, der alle i
 der gleichen Sache erforderlichen Bewilligungen und Verfügungen umfasst.
 
 3
-
 Bei Streitigkeiten über die Notwendigkeit, die Baubewilligung mit weiteren Bewilligungen und Verfügungen in der gleichen Sache zu koordinieren, trifft die Leitbehörde
 einen verfahrensleitenden Entscheid. Wenn über die inhaltliche Ausgestaltung des kantonalen Entscheids, der alle in der gleichen Sache erforderlichen Bewilligungen und
 Verfügungen umfasst, unter den mitwirkenden kantonalen Behörden Uneinigkeit besteht
@@ -1385,9 +1390,9 @@ Geoinformation in der jeweils verlangten Anzahl, mindestens aber dreifach zuzust
 2
 
 Die Gemeinde verweist die Einsprecherinnen und Einsprecher mit privatrechtlichen
-Einsprachen an den Zivilrichter. 56
+Einsprachen an den Zivilrichter. 58
 
-§ 67 57
+§ 67 59
 
 Berechnung des Wärmeschutzes
 
@@ -1415,8 +1420,8 @@ Sistierungen nicht mitzurechnen.
 Werden die in den Absätzen 1 und 2 vorgegebenen Erreichungsgrade unterschritten,
 sind organisatorische Massnahmen vorzusehen.
 
-56
-57
+58
+59
 
 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
 Fassung gemäss Änderung vom 28. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 395).
@@ -1435,19 +1440,20 @@ Einsprachen
 Bei einer Kostenpflicht nach § 212 Absatz 2 PBG betragen die Spruchgebühren im
 erstinstanzlichen Baubewilligungs- und Gestaltungsplanverfahren in der Regel höchstens 2000 Franken pro Einsprache. Sie können auf maximal 5000 Franken erhöht werden, wenn ausserordentliche Umstände, namentlich komplexe Bauvorhaben oder einen
 besonders hohen Aufwand verursachende Einsprachen, dies rechtfertigen.
+
 2
 Die amtlichen Kosten können erlassen oder angemessen reduziert werden, wenn die
 Einsprache zurückgezogen wird.
 3
 
 Im Übrigen gilt für die Kostenfreiheit und -ermässigung § 200 des Gesetzes über die
-Verwaltungsrechtspflege vom 3. Juli 1972 58.
+Verwaltungsrechtspflege vom 3. Juli 1972 60.
 
 § 70
 
 Gebühren
 Die kantonalen Behörden erheben für Vorabklärungen, Stellungnahmen und Auskünfte
-in Bau- und Planungssachen Gebühren gemäss § 2 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982 59.
+in Bau- und Planungssachen Gebühren gemäss § 2 des Gebührentarifs und der Kostenverordnung für die Staatsverwaltung vom 28. Mai 1982 61.
 1
 
 2
@@ -1456,12 +1462,12 @@ Verfahrenskoordination und des Projektmanagements erheben die kantonalen Behörd
 Gebühren nach Zeitaufwand. Diese betragen pro Stunde 50 bis 250 Franken.
 
 VII. Schlussbestimmungen
-§ 71 60
+§ 71 62
 
 Schweizer Normen
 
 Die Gemeinden legen die folgenden Schweizer Normen zur ständigen Einsichtnahme
-auf: 61
+auf: 63
 – SIA-Norm 358 über Geländer und Brüstungen,
 – SIA-Norm 380/1 über thermische Energie im Hochbau,
 – Schweizer Norm SN 521 500 über behindertengerechtes Bauen,
@@ -1469,15 +1475,15 @@ auf: 61
 Bedarfsermittlung),
 – Schweizer Norm SN 640 290 über das Parkieren (Grenzbedarf, reduzierter Bedarf,
 Angebot).
-58
+60
 
 SRL Nr. 40
 SRL Nr. 681
 Fassung gemäss Änderung vom 11. Juni 2004, in Kraft seit dem 1. Juli 2004 (G 2004 335).
-61
+63
 Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-59
-60
+61
+62
 
 Nr. 736
 
@@ -1488,64 +1494,64 @@ Aufhebung von Erlassen
 
 Folgende Erlasse werden aufgehoben:
 a. Vollzugsverordnung zum Planungs- und Baugesetz (Planungs- und Bauverordnung)
-vom 3. Januar 1990 62,
-b. Verordnung über das Campingwesen vom 21. Dezember 1970 63.
+vom 3. Januar 1990 64,
+b. Verordnung über das Campingwesen vom 21. Dezember 1970 65.
 
 § 73
 
 Änderung von Erlassen
-Folgende Erlasse werden gemäss Anhang 64 geändert:
-a. Umweltschutzverordnung vom 15. Dezember 1998 65,
+Folgende Erlasse werden gemäss Anhang 66 geändert:
+a. Umweltschutzverordnung vom 15. Dezember 1998 67,
 b. Vollzugsverordnung zum Einführungsgesetz zum Bundesgesetz über den Schutz der
-Gewässer (Kantonale Gewässerschutzverordnung) vom 23. September 1997 66,
+Gewässer (Kantonale Gewässerschutzverordnung) vom 23. September 1997 68,
 c. Verordnung zum Schutz des Baldegger- und des Hallwilersees und ihrer Ufer vom
-24. Januar 1992 67,
-d. Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw vom 23. April 1996 68,
-e. Verordnung zum Schutz der Wässermatten an der Rot in den Gemeinden Grossdietwil, Altbüron und Pfaffnau vom 11. Juni 1996 69,
-f. Verordnung zum Schutz der Moore vom 2. November 1999 70,
+24. Januar 1992 69,
+d. Verordnung zum Schutz des Steinibachriedes in der Gemeinde Horw vom 23. April 1996 70,
+e. Verordnung zum Schutz der Wässermatten an der Rot in den Gemeinden Grossdietwil, Altbüron und Pfaffnau vom 11. Juni 1996 71,
+f. Verordnung zum Schutz der Moore vom 2. November 1999 72,
 g. Verordnung zum Schutz des Mettlenmooses in der Gemeinde Eschenbach vom
-21. Juni 1996 71,
+21. Juni 1996 73,
 h. Verordnung zum Schutz der Weiherlandschaft im Uffikoner-Buchser Moos vom
-2. Mai 1995 72,
-i. Reklameverordnung vom 3. Juni 1997 73,
-j. Vollzugsverordnung zum Strassengesetz (Strassenverordnung, StrV) vom 19. Januar 1996 74,
-k. Verordnung zum Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 17. Dezember 1996 75,
-62
+2. Mai 1995 74,
+i. Reklameverordnung vom 3. Juni 1997 75,
+j. Vollzugsverordnung zum Strassengesetz (Strassenverordnung, StrV) vom 19. Januar 1996 76,
+k. Verordnung zum Gesetz über den öffentlichen Verkehr und den schienengebundenen Güterverkehr vom 17. Dezember 1996 77,
+64
 
 G 1990 59 (SRL Nr. 736)
 V XVII 1026 (SRL Nr. 738)
 Die Erlassänderungen, die der Regierungsrat am 27. November 2001 zusammen mit der Planungsund Bauverordnung beschlossen hat, bilden gemäss § 73 einen Bestandteil dieser Verordnung. Sie wurden in einem Anhang wiedergegeben, der am 8. Dezember 2001 in der Gesetzessammlung veröffentlicht wurde (G 2001 411). Bei der vorliegenden Ausgabe wird auf die Wiedergabe dieses Anhangs mit
 den Erlassänderungen verzichtet.
-65
-SRL Nr. 701
-66
-SRL Nr. 703
 67
-SRL Nr. 711
+SRL Nr. 701
 68
-SRL Nr. 712
+SRL Nr. 703
 69
-SRL Nr. 712b
+SRL Nr. 711
 70
-SRL Nr. 712c
+SRL Nr. 712
 71
-SRL Nr. 712d
+SRL Nr. 712b
 72
-SRL Nr. 713a
+SRL Nr. 712c
 73
-SRL Nr. 739
+SRL Nr. 712d
 74
-SRL Nr. 756
+SRL Nr. 713a
 75
+SRL Nr. 739
+76
+SRL Nr. 756
+77
 SRL Nr. 775a
-63
-64
+65
+66
 
 30
 l.
 
 Nr. 736
-Kantonale Waldverordnung vom 24. August 1999 76.
+Kantonale Waldverordnung vom 24. August 1999 78.
 
 § 74
 
@@ -1558,41 +1564,41 @@ Im Namen des Regierungsrates
 Der Schultheiss: Anton Schwingruber
 Der Staatsschreiber: Viktor Baumeler
 
-76
+78
 
 SRL Nr. 946
 
 Nr. 736
 
 31
-Anhang 1 77
+Anhang 1 79
 
 U-Wert-Grenzwerte bei Neubauten
 
-77
+79
 
 Eingefügt durch Änderung vom 28. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 395).
 
 32
 
 Nr. 736
-Anhang 2 78
+Anhang 2 80
 
 U-Wert-Grenzwerte bei Umbauten und
 Umnutzungen
 
-78
+80
 
 Eingefügt durch Änderung vom 28. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 395).
 
 Nr. 736
 
 33
-Anhang 3 79
+Anhang 3 81
 
 Grenzwerte für den Heizwärmebedarf pro Jahr
 (bei 8,5°C Jahresmitteltemperatur)
 
-79
+81
 
 Eingefügt durch Änderung vom 28. Oktober 2008, in Kraft seit dem 1. Januar 2009 (G 2008 395).
