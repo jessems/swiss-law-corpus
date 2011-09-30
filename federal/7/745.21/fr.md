@@ -1,0 +1,326 @@
+---
+jurisdiction: "CH"
+sr: "745.21"
+eli: "https://fedlex.data.admin.ch/eli/cc/2011/566"
+title: "Ordonnance du 17 août 2011 sur les organes de sécurité des entreprises de transports publics (OOST)"
+short: "OOST"
+lang: "fr"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/566/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-566-20111001-fr-pdf-a.pdf"
+format: "pdf"
+---
+
+Ordonnance
+sur les organes de sécurité des entreprises
+de transports publics
+
+745.21
+
+(OOST)
+du 17 août 2011 (Etat le 1er octobre 2011)
+
+Le Conseil fédéral suisse,
+vu les art. 2, al. 7, et 7, al. 6, de la loi fédérale du 18 juin 2010 sur les organes
+de sécurité des entreprises de transport publics (LOST)1,
+arrête:
+Art. 1
+
+Objet
+
+La présente ordonnance règle les conditions préalables au service des organes de
+sécurité des entreprises de transports publics, à la formation et à la formation
+continue, à l’équipement, à l’armement et à la collaboration de ces organes avec les
+autorités de police ainsi que leur surveillance par l’Office fédéral des transports
+(OFT).
+Art. 2
+
+Définitions
+
+Dans la présente ordonnance, on entend par:
+a.
+
+entreprise de sécurité: une organisation privée au sens de l’art. 5, al. 3,
+LOST;
+
+b.
+
+personnel de sécurité: le personnel du service de sécurité ou de la police des
+transports chargé de missions de protection.
+
+Art. 3
+
+Droit applicable
+
+La loi du 20 mars 2008 sur l’usage de la contrainte2 et l’ordonnance du 12 novembre
+2008 sur l’usage de la contrainte3 sont applicables à l’usage de la force physique, de
+moyens auxiliaires et d’armes.
+Art. 4
+
+Moyens auxiliaires et armes admissibles
+
+1 Le personnel de sécurité peut utiliser les moyens auxiliaires suivants:
+
+a.
+
+les liens;
+
+b.
+
+les préparations naturelles ou synthétiques au poivre;
+
+RO 2011 3967
+1
+RS 745.2
+2
+RS 364
+3
+RS 364.3
+
+1
+
+745.21
+
+Transport de voyageurs
+
+c.
+
+les chiens de service;
+
+d.
+
+les matraques et les bâtons de défense.
+
+2 La police des transports peut aussi utiliser des armes à feu.
+
+Art. 5
+
+Fourniture de sûretés
+
+1 Si une personne dont le comportement est contraire aux prescriptions ne peut
+
+justifier, d’une manière digne de foi, de sa personne et de son domicile, ou si elle n’a
+pas de domicile fixe en Suisse, le personnel de sécurité peut lui demander de fournir
+une sûreté.
+2 Le montant de la sûreté dépend de l’amende prévue, des frais de procédure et du
+
+dédommagement des dégâts et des frais qui en découlent.
+3 La sûreté peut consister en un paiement en espèces, par carte bancaire ou de crédit,
+
+en la remise d’un objet de valeur, ou être fournie par une banque ou une assurance
+établie en Suisse.
+4 Le personnel de sécurité accuse réception des sûretés au moyen d’un récépissé.
+5 En cas de dénonciation, la sûreté perçue est transmise à l’autorité pénale avec la
+
+dénonciation. Le reliquat éventuel est remboursé.
+Art. 6
+
+Coûts de la police des transports
+
+1 La police des transports publie les prix de ses prestations dans un catalogue de
+
+prestations.
+2 Les
+
+entreprises de transport tiennent les comptes de la police des transports
+moyennant une unité comptable distincte.
+
+3 Elles offrent aux autres entreprises de transport les prestations de leur police des
+
+transports à des conditions comparables.
+Art. 7
+
+Délégation de tâches des services de sécurité à une entreprise
+de sécurité
+
+1 L’OFT autorise la délégation de tâches du service de sécurité à une entreprise de
+
+sécurité si l’entreprise de transport atteste que l’entreprise de sécurité remplit les
+conditions visées à l’art. 5, al. 1, de l’ordonnance du 31 octobre 2007 sur l’engagement d’entreprises de sécurité4 et qu’elle est agréée selon le droit cantonal en tant
+qu’entreprise de sécurité, dans la mesure où le droit cantonal prévoit un tel agrément.
+2 L’entreprise de transport conclut une convention écrite avec l’entreprise de sécurité
+sur la délégation des missions de protection. La convention doit être approuvée par
+l’OFT.
+
+4
+
+2
+
+RS 124
+
+Organes de sécurité des entreprises de transports publics. O
+
+745.21
+
+3 La convention engage l’entreprise de sécurité à:
+
+a.
+
+fournir des renseignements concernant les tâches déléguées sur demande de
+l’entreprise de transport ou de l’OFT;
+
+b.
+
+communiquer à l’entreprise de transport et à l’OFT l’identité du personnel
+de son service de sécurité;
+
+c.
+
+remplacer immédiatement le personnel de son service de sécurité qui ne
+dispose pas des connaissances nécessaires ou qui entrave l’exécution des
+tâches;
+
+d.
+
+communiquer immédiatement à l’entreprise de transport et aux organes de
+police concernés toute circonstance susceptible d’entraver l’exécution des
+tâches;
+
+e.
+
+communiquer immédiatement à l’entreprise de transport, le cas échéant, que
+les exigences concernant l’entreprise de sécurité et la formation ne sont plus
+respectées;
+
+f.
+
+former le personnel de son service de sécurité selon l’art. 8, al. 1.
+
+4 L’entreprise de transport s’assure que l’entreprise de sécurité accomplit de manière
+
+réglementaire les tâches visées à l’al. 3 et celles qui lui sont déléguées.
+Art. 8
+
+Formation
+
+1 L’entreprise de transport ou l’entreprise de sécurité veille à ce que le personnel de
+
+sécurité remplisse les exigences visées à l’art. 6 de l’ordonnance du 31 octobre 2007
+sur l’engagement d’entreprises de sécurité5.
+2 Les personnes engagées dans la police des transports et chargées de missions de
+
+protection doivent être titulaires d’un brevet fédéral de policier.
+3 L’entreprise de transport ou l’entreprise de sécurité s’assure que le personnel de
+
+sécurité puisse suivre des cours de formation continue spécialisés.
+Art. 9
+
+Identification
+
+1 L’entreprise de transport veille à ce que le personnel de la police des transports
+
+chargé de missions de protection soit identifiable dans l’exercice de sa fonction et ne
+puisse être confondu avec le personnel d’une autorité de police.
+2 L’entreprise de transport ou l’entreprise de sécurité s’assure que le personnel du
+
+service de sécurité chargé de missions de protection soit identifiable dans l’exercice
+de sa fonction et ne puisse être confondu avec le personnel de la police des transports ou d’une autorité de police.
+
+5
+
+RS 124
+
+3
+
+745.21
+Art. 10
+
+Transport de voyageurs
+
+Convention avec les autorités de police
+
+Les entreprises de transport ou les entreprises de sécurité règlent leur collaboration
+avec les autorités de police communales ou cantonales par une convention écrite.
+Elles remettent une copie de cette convention à l’OFT.
+Art. 11
+
+Renseignements et déclarations à l’OFT
+
+1 L’entreprise de transport ou l’entreprise de sécurité remet à l’OFT:
+
+a.
+
+les instructions de service du personnel de sécurité;
+
+b.
+
+les autres documents et renseignements dont il a besoin pour exercer sa
+surveillance.
+
+2 L’entreprise de transport ou l’entreprise de sécurité adressent un rapport annuel
+
+avant la fin mars à l’OFT sur les activités des organes de sécurité au cours de
+l’année précédente. L’annexe indique les prescriptions relatives à ces rapports.
+3 L’entreprise de transport ou l’entreprise de sécurité déclarent immédiatement à
+l’OFT les circonstances qui entravent considérablement l’accomplissement de leurs
+tâches.
+
+Art. 12
+
+Disposition transitoire
+
+1 L’OFT peut autoriser des exceptions aux exigences en matière de formation (art. 8)
+
+pour le personnel qui a accompli les tâches de la police des chemins de fer selon
+l’ancien droit.
+2 D’ici au 30 juin 2012, les entreprises de transport:
+
+a.
+
+délèguent les tâches de la police des chemins de fer accomplies selon
+l’ancien droit par des entreprises privées à une police des transports au sens
+de la présente ordonnance;
+
+b.
+
+délèguent les tâches de la police des chemins de fer accomplies selon
+l’ancien droit par le personnel de l’entreprise ferroviaire au personnel de
+sécurité au sens de la présente ordonnance;
+
+c.
+
+adaptent les conventions conclues selon l’ancien droit avec les entreprises de
+sécurité à la présente ordonnance.
+
+Art. 13
+
+Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er octobre 2011.
+
+4
+
+745.21
+
+Organes de sécurité des entreprises de transports publics. O
+
+Annexe
+(art. 11, al. 2)
+
+Prescriptions concernant les rapports d’activité
+Les rapports d’activité contiennent les indications suivantes:
+1.
+
+Rapport:
+a. Points forts et défis de l’année sous revue;
+b. Collaboration entre les entreprises de transport, les autorités de police et
+les autres organes de sécurité;
+c. Appréciation d’ensemble.
+
+2.
+
+Statistique:
+a. Effectif du personnel engagé pour les organes de sécurité;
+b. Niveau de formation du personnel engagé;
+c. Fluctuations du personnel;
+d. Nombre et types d’interventions/de cas;
+e. Nombre et types de dénonciations;
+f. Nombre et types de recours aux moyens auxiliaires et aux armes;
+g. Nombre de remises aux autorités de police.
+
+5
+
+745.21
+
+6
+
+Transport de voyageurs
