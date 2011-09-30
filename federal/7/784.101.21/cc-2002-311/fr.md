@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordonnance de l'Office fédéral de la communication du 14 juin 2002 sur les installations de télécommunication"
 lang: "fr"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20110501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20110501-fr-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20111001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur les installations de télécommunication
 
 784.101.21
 
-du 14 juin 2002 (Etat le 1er mai 2011)
+du 14 juin 2002 (Etat le 1er octobre 2011)
 
 L’Office fédéral de la communication,
 vu l’art. 31, al. 2 et 5, de la loi du 30 avril 1997 sur les télécommunications (LTC)1,
@@ -158,10 +158,10 @@ Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 30 nov. 2007, en vigueur depuis le
 1er janv. 2008 (RO 2007 7081).
 Nouveau terme selon le ch. I de l’O de l’OFCOM du 6 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 5839). Il a été tenu compte de cette modification dans tout le
-présent texte.
+1er janv. 2010 (RO 2009 5839). Il a été tenu compte de cette mod. dans tout le présent
+texte.
 
-Installations de télécommunication - O de l’OFCOM
+Installations de télécommunication. O de l’OFCOM
 
 784.101.21
 
@@ -314,7 +314,7 @@ Introduit par le ch. I de l’O de l’OFCOM du 7 avril 2011, en vigueur depuis 
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 17 août 2009, en vigueur depuis le
 1er sept. 2009 (RO 2009 4229).
 
-Installations de télécommunication - O de l’OFCOM
+Installations de télécommunication. O de l’OFCOM
 
 784.101.21
 
@@ -423,7 +423,7 @@ Introduit par le ch. I de l’O de l’OFCOM du 28 avril 2008 (RO 2008 1907).
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 7 avril 2011, en vigueur depuis le
 1er mai 2011 (RO 2011 1391).
 
-Installations de télécommunication - O de l’OFCOM
+Installations de télécommunication. O de l’OFCOM
 
 784.101.21
 Annexe 125
@@ -578,7 +578,7 @@ Radiorepérage
 8
 10
 6
-13
+14
 9
 5
 5
@@ -608,15 +608,15 @@ Radiorepérage
 Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 5 déc. 2008 (RO 2008 6471). Mise
 à jour selon le ch. II de l’O de l’OFCOM du 17 août 2009 (RO 2009 4229), le ch. I des
 O de l’OFCOM du 30 nov. 2009 (RO 2009 6543), du 15 mars 2010 (RO 2010 959), du
-16 août 2010 (RO 2010 3549), du 1er nov. 2010 (RO 2010 5067) et le ch. II de l’O de
-l’OFCOM du 7 avril 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1391).
+16 août 2010 (RO 2010 3549), du 1er nov. 2010 (RO 2010 5067), le ch. II des O de
+l’OFCOM du 7 avril 2011 (RO 2011 1391) et du 5 sept. 2011, en vigueur depuis le
+1er oct. 2011 (RO 2011 4339).
 Les interfaces prescrites peuvent être obtenues auprès de l’Office fédéral de la
 communication, 44, rue de l’Avenir, case postale, 2501 Bienne ou à l’adresse Internet
-suivante: www.ofcom.ch, sous «L’OFCOM», puis «Bases légales», puis «Pratique en
-matière d’exécution», puis «Appareils et installations», puis «Prescriptions techniques
-d’interface (RIR) ».
+suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique en matière
+d’exécution > Appareils et installations > Prescriptions techniques d’interface (RIR).
 
-Installations de télécommunication - O de l’OFCOM
+Installations de télécommunication. O de l’OFCOM
 
 784.101.21
 
@@ -649,9 +649,9 @@ Applications sans fil dans le domaine de la santé
 Télécommandes de modèles réduits
 4
 Applications à courte portée non spécifiques
-8
+9
 Microphones sans fil
-13
+14
 Systèmes de transmission de données à large bande
 9
 7
@@ -667,7 +667,7 @@ Applications à bande ultra-large (UWB)
 7
 Equipements radioamateurs
 Equipements radio CB
-3
+4
 Radiolocalisation (civil)
 3
 
@@ -699,7 +699,7 @@ plus tard le 31 décembre 2007.
 
 Introduite par le ch. II de l’O de l’OFCOM du 9 mars 2007 (RO 2007 1001).
 
-Installations de télécommunication - O de l’OFCOM
+Installations de télécommunication. O de l’OFCOM
 
 784.101.21
 Annexe 430
@@ -762,6 +762,5 @@ Introduit par le ch. II de l’O de l’OFCOM du 6 nov. 2009, en vigueur depuis 
 1er janv. 2010 (RO 2009 5839).
 Ces prescriptions techniques et administratives peuvent être obtenues auprès de l’Office
 fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne ou à l’adresse
-Internet suivante: www.ofcom.ch, sous «L’OFCOM», puis «Bases légales», puis
-«Pratique en matière d’exécution», puis «Appareils et installations», puis «Prescriptions
-techniques et administratives».
+Internet suivante: www.ofcom.ch > L’OFCOM > Bases légales > Pratique en matière
+d’exécution > Appareils et installations > Prescriptions techniques et administratives.

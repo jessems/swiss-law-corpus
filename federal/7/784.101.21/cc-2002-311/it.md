@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20110501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20110501-it-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20111001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 1° maggio 2011)
+del 14 giugno 2002 (Stato 1° ottobre 2011)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
@@ -144,9 +144,6 @@ Informazioni all’utente
 1 Gli impianti di telecomunicazione devono essere accompagnati dalle informazioni
 
 riguardanti l’uso cui essi sono destinati.
-2 Le informazioni che accompagnano gli impianti di radiocomunicazione devono
-
-inoltre indicare:
 
 8
 9
@@ -163,9 +160,12 @@ Nuova espr. giusta il n. I dell’O dell’UFCOM del 6 nov. 2009, in vigore dal 
 
 Impianti di telecomunicazione. O dell’UFCOM
 
-a.
-
 784.101.21
+
+2 Le informazioni che accompagnano gli impianti di radiocomunicazione devono
+
+inoltre indicare:
+a.
 
 almeno sull’imballaggio:
 1. che l’impianto può essere esercitato in Svizzera,
@@ -217,8 +217,7 @@ Numero d’identificazione
 1 Per la procedura del controllo di fabbricazione interno, più prove specifiche (alle-
 
 gato III OIT), a condizione che le serie di prove radio essenziali siano state scelte
-dall’organismo, per la procedura del dossier tecnico di fabbricazione (allegato IV
-OIT) e per la procedura della garanzia qualità totale (allegato V OIT), la rappresen11
+11
 12
 13
 14
@@ -238,7 +237,8 @@ Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 ago. 2009, in vigore dal
 
 Telecomunicazioni
 
-tazione grafica del numero d’identificazione dell’organo responsabile della valutazione della conformità è:
+dall’organismo, per la procedura del dossier tecnico di fabbricazione (allegato IV
+OIT) e per la procedura della garanzia qualità totale (allegato V OIT), la rappresentazione grafica del numero d’identificazione dell’organo responsabile della valutazione della conformità è:
 a.
 
 per l’UFCOM:
@@ -290,8 +290,6 @@ Consegna di impianti di telecomunicazione
 
 essere ceduti solo contro ricevuta ad autorità militari, a organismi addetti alla protezione civile o ad altri organismi operanti in situazioni eccezionali (art. 31 cpv. 5
 LTC).
-2 I trasmettitori per radioamatori disponibili in commercio, nuovi o usati, possono
-essere ceduti unicamente:
 
 16
 17
@@ -305,6 +303,9 @@ Introdotto dal n. I dell'O dell'UFCOM del 7 apr. 2011, in vigore dal 1° mag. 20
 Impianti di telecomunicazione. O dell’UFCOM
 
 784.101.21
+
+2 I trasmettitori per radioamatori disponibili in commercio, nuovi o usati, possono
+essere ceduti unicamente:
 
 a.18 ai titolari di una concessione per radioamatori ai sensi dell’articolo 30
 dell’ordinanza del 9 marzo 200719 sulla gestione delle frequenze e sulle
@@ -345,10 +346,7 @@ un anno.
 conformità alle esigenze fondamentali, gli impianti di telecomunicazione la cui
 procedura di valutazione della conformità secondo l’allegato III OIT si basa su
 questa norma non possono più essere offerti né immessi in commercio.
-3 Dalla data in cui una norma tecnica definita cessa di dar luogo alla presunzione di
 
-conformità alle esigenze fondamentali, gli impianti di telecomunicazione che rientrano nel campo d’applicazione di questa norma, ma la cui procedura di valutazione
-della conformità si basa su una norma tecnica che non dà luogo a tale presunzione
 18
 19
 20
@@ -370,6 +368,10 @@ Nuovo testo giusta il n. I dell'O dell'UFCOM del 7 apr. 2011, in vigore dal 1° 
 
 Telecomunicazioni
 
+3 Dalla data in cui una norma tecnica definita cessa di dar luogo alla presunzione di
+
+conformità alle esigenze fondamentali, gli impianti di telecomunicazione che rientrano nel campo d’applicazione di questa norma, ma la cui procedura di valutazione
+della conformità si basa su una norma tecnica che non dà luogo a tale presunzione
 (allegato IV OIT), non possono più essere offerti né immessi in commercio, a meno
 che la valutazione della conformità si sia svolta dopo la data dalla quale la nuova
 versione della norma tecnica definita dà luogo alla presunzione di conformità alle
@@ -540,7 +542,6 @@ RIR1001
 RIR1002
 RIR1003
 RIR1004
-RIR1005
 
 Prescrizioni tecniche d’interfacce: documento di base
 5
@@ -559,7 +560,7 @@ Impianti ausiliari di radiodiffusione (ENG/OB e SAP/SAB)
 6
 Ponti radio punto a multipunto
 Ponti radio punto a punto
-13
+14
 Telefonia digitale cellulare
 9
 Telefoni senza filo
@@ -597,8 +598,6 @@ Ricerca, seguito ed acquisizione di dati
 6
 Radiodeterminazione
 10
-Applicazioni induttive
-7
 
 27
 
@@ -611,8 +610,9 @@ Edizione
 Nuovo testo giusta il n. II dell’O dell’UFCOM del 5 dic. 2008 (RU 2008 6471).
 Aggiornato dal n. II dell’O dell’UFCOM del 17 ago. 2009 (RU 2009 4229), dai n. I delle
 O dell'UFCOM del 30 nov. 2009 (RU 2009 6543), del 15 mar. 2010 (RU 2010 959),
-del 16 ago. 2010 (RU 2010 3549), del 1° nov. 2010 (RU 2010 5067) e dal n. II dell'O
-dell'UFCOM del 7 apr. 2011, in vigore dal 1° mag. 2011 (RU 2011 1391).
+del 16 ago. 2010 (RU 2010 3549), del 1° nov. 2010 (RU 2010 5067), dai n. II delle O
+dell'UFCOM del 7 apr. 2011 (RU 2011 1391) e del 5 set. 2011, in vigore dal 1° ott. 2011
+(RU 2011 4339).
 Le prescrizioni relative alle interfacce sono ottenibili presso l’Ufficio federale delle
 comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure sul sito Internet
 «www.ufcom.ch» alla rubrica «L’UFCOM», e in seguito «Basi legali», «Prassi
@@ -628,6 +628,7 @@ Titolo del documento
 
 Edizione
 
+RIR1005
 RIR1006
 RIR1007
 RIR1008
@@ -643,6 +644,7 @@ RIR1101
 RIR1102
 RIR1108
 
+Applicazioni induttive
 Applicazioni senza filo nel settore sanitario
 Telecomandi di modelli ridotti
 Applicazioni non specifiche a corta portata
@@ -658,10 +660,11 @@ Impianti per radioamatori
 Impianti di radiocomunicazione CB
 Radiolocalizzazione (civile)
 
+7
 6
 4
-8
-13
+9
+14
 9
 7
 5
@@ -669,7 +672,7 @@ Radiolocalizzazione (civile)
 6
 4
 7
-3
+4
 3
 
 9
