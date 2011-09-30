@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/28"
 title: "Ordonnance du 7 décembre 1998 sur l'énergie (OEne)"
 short: "OEne"
 lang: "fr"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20110801-fr-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/28/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-28-20111001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance sur l’énergie
 730.01
 
 (OEne)
-du 7 décembre 1998 (Etat le 1er août 2011)
+du 7 décembre 1998 (Etat le 1er octobre 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 16, al. 1, de la loi du 26 juin 1998 sur l’énergie (loi, LEne)1,
@@ -100,26 +100,26 @@ Marquage et attestation du type de production et
 de l’origine de l’électricité
 Section 1
 Marquage de l’électricité
-Art. 1a
+Art. 1a9
 
 Obligation de marquage
 
 1 Toute entreprise qui fournit en Suisse des consommateurs finaux en électricité
 
 (entreprise soumise à l’obligation de marquage) doit communiquer au moins une
-fois par an à ses consommateurs finaux, s’agissant du volume total d’électricité qui
-leur est fourni, les informations suivantes:
+fois par an à ses consommateurs finaux les informations suivantes:
 
 6
 7
 8
+9
 
 2
 
 a.
 
-part en pour-cent des agents énergétiques utilisés sur le volume d’électricité
-fourni (mix de fournisseurs);
+part en pour-cent des agents énergétiques utilisés sur la quantité d’électricité
+fournie;
 
 b.
 
@@ -131,7 +131,7 @@ année de référence;
 
 d.
 
-nom de l’entreprise soumise à l’obligation de marquage et service de cette
+noms de l’entreprise soumise à l’obligation de marquage et service de cette
 entreprise à contacter.
 
 Introduite par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
@@ -140,24 +140,38 @@ Introduite par le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1er janv.
 (RO 2009 3473).
 Introduit par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4709).
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
 
 730.01
 
 Ordonnance
 
-2 L’entreprise soumise à l’obligation de marquage doit tenir une comptabilité élec-
+2 Les données visées à l’al. 1, let. a à c, sont indiquées soit pour l’ensemble de
 
-trique pour saisir les données nécessaires aux informations selon l’al. 1, let. a à c.
+l’électricité fournie à tous les consommateurs finaux (mix du fournisseur), soit pour
+chaque consommateur final uniquement pour l’électricité qui lui a été fournie (mix
+du produit). L’entreprise soumise à l’obligation de marquage doit appliquer l’option
+choisie pour tous ses consommateurs finaux.
+3 Elle doit tenir une comptabilité électrique pour saisir les données nécessaires aux
+
+informations selon l’al. 1, let. a à c.
+4 Les entreprises soumises à l’obligation de marquage, qu’elles aient opté pour le
+
+mix du fournisseur ou le mix du produit, publient ensemble leur mix du fournisseur
+respectif, au plus tard à la fin de l’année civile suivante, notamment par le biais
+d’une adresse Internet unique librement accessible.
 Art. 1b
 
 Obligation d’information
 
-1 Toute entreprise qui livre de l’électricité à des entreprises soumises à l’obligation
+1 Toute entreprise (producteurs compris) qui livre de l’électricité à des entreprises
 
-de marquage ou à des fournisseurs d’entreprises soumises à l’obligation de marquage doit leur communiquer les informations suivantes:
+soumises à l’obligation de marquage ou à des fournisseurs d’entreprises soumises à
+l’obligation de marquage doit leur communiquer les informations suivantes: 10
 a.
 
-volume d’électricité fourni;
+quantité d’électricité11 fournie;
 
 b.
 
@@ -174,31 +188,53 @@ civile au plus tard à la fin du mois d’avril de l’année suivante. Les acco
 
 soumise à l’obligation d’information doit tenir une comptabilité
 électrique pour saisir les données nécessaires aux informations selon l’al. 1.
-Art. 1c
+Art. 1c12
 
-Exigences relatives au marquage et à la comptabilité électrique
+Exigences concernant la comptabilité électrique et
+le marquage de l’électricité
 
-Les exigences relatives au marquage et à la comptabilité électrique figurent à
-l’appendice 4.
+1 Les exigences concernant la comptabilité électrique et le marquage de l’électricité
+
+figurent à l’appendice 4.
+2 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
+
+communication (DETEC) peut les adapter aux normes internationales et notamment
+à celles de l’Union européenne.
+
+10
+11
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Nouvelle expression selon le ch. I de l’O du 17 août 2011, en vigueur depuis le
+1er oct. 2011 (RO 2011 4067). Il a été tenu compte de cette modification dans tout le
+présent texte.
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+
+3
+
+730.01
+
+Energie
 
 Section 2
 Attestation du type de production et de l’origine de l’électricité
-Art. 1d9
+Art. 1d13
 
-Attestation d’origine
+Garantie d’origine
 
-1 Quiconque produit de l’électricité et l’injecte dans le réseau peut faire procéder au
+1 Quiconque produit de l’électricité et l’injecte dans le réseau peut faire procéder,
 
-relevé du courant injecté par un laboratoire d’évaluation de la conformité accrédité
-pour ce domaine (émetteur) et faire établir des attestations d’origine par ce laboratoire.
-2 Quiconque produit de l’électricité et l’injecte dans le réseau en vertu de l’art. 7a de
+par le laboratoire d’évaluation de la conformité accrédité pour ce domaine (émetteur), à l’enregistrement de l’installation de production ainsi qu’à l’enregistrement
+régulier du courant injecté et se faire délivrer des garanties d’origine pour l’électricité injectée.
+2 Pour les installations de production dont la puissance de raccordement est supé-
 
-la loi ou en vertu de conventions entre producteurs et gestionnaires de réseau au titre
-des augmentations de capacités visées à l’art. 7b, al. 1, de la loi est tenu de charger
-un émetteur de faire le relevé du courant injecté.
-3 Les émetteurs établissent une attestation d’origine concernant notamment:
-
-9
+rieure à 30 kVA, l’enregistrement de l’installation de production, du courant injecté
+ainsi que la garantie d’origine sont obligatoires.
+3 L’émetteur délivre une garantie d’origine concernant notamment:
 
 a.
 
@@ -211,22 +247,8 @@ les agents énergétiques utilisés pour produire cette électricité;
 c.
 
 la période et le lieu de la production.
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
-en électricité, en vigueur depuis le 1er janv. 2009, à l’exception des al. 1 et 5 qui entrent
-en vigueur le 1er avril 2008 (RS RO 2008 1223).
 
-3
-
-730.01
-
-Energie
-
-4 L’attestation
-
-d’origine établie pour l’électricité issue d’énergies renouvelables
-visée à l’art. 7a de la loi ne peut pas faire l’objet d’un commerce ni être transmise.
-
-5 L’émetteur doit interdire toute utilisation ultérieure de l’attestation d’origine:
+4 L’émetteur doit annuler la garantie d’origine pour éviter toute utilisation ultérieure:
 
 a.
 
@@ -239,17 +261,18 @@ ou
 
 c.
 
-si elle est retransmise électroniquement à l’étranger.
+si elle est transférée électroniquement à l’étranger.
 
-6 Le Département de l’environnement, des transports, de l’énergie et de la communi-
+5 La
 
-cation (DETEC)10 peut fixer en détail les exigences auxquelles doit répondre
-l’attestation d’origine. Il peut définir des exigences supplémentaires aux fins
-d’harmonisation avec les normes internationales.
-7 Il
+garantie d’origine délivrée pour l’électricité issue d’énergies renouvelables
+visée à l’art. 7a de la loi ne peut pas faire l’objet d’un commerce ni être transférée.
 
-est possible d’utiliser l’attestation d’origine pour satisfaire à l’obligation
-d’informer prévue à l’art. 1b.
+6 Le DETEC peut fixer en détail les exigences auxquelles doit répondre la garantie
+d’origine et sa durée de validité. Il peut par ailleurs exclure de l’obligation visée à
+l’al. 2 certains types d’installations de production qui devraient sinon faire face à des
+coûts disproportionnés; il peut également définir des exigences supplémentaires aux
+fins d’harmonisation avec les normes internationales.
 
 Art. 1e
 
@@ -257,10 +280,25 @@ Procédure d’essai
 
 1 La procédure d’essai doit être transparente et fiable, de manière à éviter notamment
 
-que le même volume d’électricité soit saisi deux fois.
-2 Le DETEC fixe la procédure d’essai.
+que la même quantité d’électricité soit saisie deux fois.
+2 Le DETEC14 fixe la procédure d’essai.
 
-Art. 1f11
+13
+14
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Nouvelle expression selon le ch. I de l’O du 17 août 2011, en vigueur depuis le
+1er oct. 2011 (RO 2011 4067). Il a été tenu compte de cette modification dans tout le
+présent texte.
+
+730.01
+
+Ordonnance
+
+Art. 1f15
 
 Obligation d’annoncer
 
@@ -268,19 +306,11 @@ Obligation d’annoncer
 
 producteur d’énergie visé à l’art. 7a de la loi au responsable du groupe-bilan pour les
 énergies renouvelables visé à l’art. 24, al. 1, de l’ordonnance du 14 mars 2008 sur
-l’approvisionnement en électricité (OApEl)12.
+l’approvisionnement en électricité (OApEl)16.
 2 Pour les installations des producteurs d’électricité visés à l’art. 7a de la loi qui ne
 
 doivent pas être munies d’un dispositif de mesure de la courbe de charge avec
 transmission automatique des données en vertu de l’art. 8, al. 5, OApEl, les gestionnaires de réseau sont dans l’obligation d’annoncer à l’émetteur:
-
-10
-
-11
-12
-
-4
-
 a.
 
 les données de l’installation au moment de sa mise en service;
@@ -289,26 +319,21 @@ b.
 
 chaque trimestre, la quantité d’électricité produite.
 
-Nouvelle expression selon le ch. I de l’O du 10 juin 2011, en vigueur depuis le
-1er août 2011 (RO 2011 3477). Il a été tenu compte de cette mod. dans tout le
-présent texte.
-Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
-RS 734.71
+Art. 1g17
 
-730.01
+Obligation de faire rapport et évaluation
 
-Ordonnance
+1 L’émetteur
 
-Art. 1g13
+est tenu de communiquer trimestriellement à l’Office fédéral de
+l’énergie (OFEN) en particulier les quantités d’électricité enregistrées en vertu de
+l’art. 1d en les ventilant par technique de production, par catégorie et par classe de
+puissance.
+2 L’OFEN évalue ces données. Il peut publier les résultats concernant les données
 
-Compte-rendu
+visées à l’art. 1d, al. 3, sous une forme générale et anonyme.
 
-L’émetteur est tenu de communiquer trimestriellement à l’Office fédéral de l’énergie
-(OFEN)14 en particulier les volumes d’électricité relevés en vertu de l’art. 1d, al. 2,
-en les ventilant par technique de production, par catégorie et par classe de puissance.
-
-Chapitre 215
+Chapitre 218
 Conditions de raccordement pour les énergies fossiles et les énergies
 renouvelables visées à l’art. 7 de la loi
 Art. 2
@@ -325,6 +350,27 @@ lieu.
 3 L’électricité injectée doit être relevée à l’aide d’un instrument de mesure étalonné.
 
 Les coûts de l’instrument de mesure et de la mise à disposition des données mesurées sont à la charge du producteur.
+
+15
+16
+17
+
+18
+
+Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
+RS 734.71
+Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
+électricité (RO 2008 1223). Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011 (RO 2011 4067).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
+en électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
+
+5
+
+730.01
+
+Energie
+
 4 Les producteurs visés à l’art. 7 de la loi sont tenus de prendre à leurs frais les
 
 mesures nécessaires pour éviter les effets perturbateurs d’ordre technique au point
@@ -335,7 +381,7 @@ tenus de relier l’installation de production d’énergie du producteur visé 
 la loi avec le point d’injection le plus avantageux techniquement et économiquement, de manière à garantir l’injection et le prélèvement d’énergie. Les coûts de
 mise en place des lignes de desserte nécessaires jusqu’au point d’injection et les
 éventuels coûts de transformation requis sont à la charge du producteur. La compensation des coûts du renforcement nécessaire du réseau est régie par l’art. 22, al. 3,
-OApEl16.
+OApEl19.
 Art. 2a
 
 Electricité produite régulièrement et utilisation de la chaleur produite
@@ -344,28 +390,6 @@ Electricité produite régulièrement et utilisation de la chaleur produite
 
 produite régulièrement lorsque la quantité d’énergie, la période et la durée de
 l’injection
-
-13
-14
-
-15
-16
-
-Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
-Nouvelle expression selon le ch. I de l’O du 10 juin 2011, en vigueur depuis le
-1er août 2011 (RO 2011 3477). Il a été tenu compte de cette mod. dans tout le
-présent texte.
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
-en électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
-RS 734.71
-
-5
-
-730.01
-
-Energie
-
 a.
 
 sont prévisibles dans une plage appropriée, ou
@@ -400,64 +424,116 @@ Centrales hydroélectriques
 
 La limite de puissance de 10 MW pour les centrales hydroélectriques visées à
 l’art. 7, al. 1, de la loi se rapporte à la puissance brute. L’art. 51 de la loi du
-22 décembre 1916 sur l’utilisation des forces hydrauliques17 s’applique à son calcul.
+22 décembre 1916 sur l’utilisation des forces hydrauliques20 s’applique à son calcul.
 
-Chapitre 2a18
-Conditions de raccordement pour l’électricité provenant d’énergies
-renouvelables visée à l’art. 7a de la loi
-Section 1
-Dispositions générales, installations notablement agrandies ou rénovées
-Art. 3
-
-Dispositions générales
-
-Les exigences générales fixées à l’art. 2 et la limite de puissance pour les centrales
-définie à l’art. 2c s’appliquent par analogie aux conditions de raccordement de
-l’électricité provenant d’énergies renouvelables visée à l’art. 7a de la loi.
-Art. 3a
-
-Installations notablement agrandies ou rénovées
-
-Une installation est réputée notablement agrandie ou rénovée:
-17
-18
+19
+20
 
 6
 
+RS 734.71
 RS 721.80
-Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009, à l’exception des art. 3b, 3f à 3i, 3j al. 1 et
-2 et 5 al. 1 qui entrent en vigueur le 1er mai 2008. (RO 2008 1223).
 
 730.01
 
 Ordonnance
 
+Chapitre 2a21
+Conditions de raccordement pour l’électricité provenant d’énergies
+renouvelables visée à l’art. 7a de la loi
+Section 1
+Dispositions générales, installations notablement agrandies ou rénovées
+Art. 322
+
+Dispositions générales
+
+Les exigences générales fixées à l’art. 2 et la limite de puissance pour les centrales
+définie à l’art. 2c s’appliquent par analogie aux conditions de raccordement de
+l’électricité provenant d’énergies renouvelables visée à l’art. 7a de la loi (rétribution
+à prix coûtant).
+Art. 3a23
+
+Installations notablement agrandies ou rénovées
+
+1 Une installation est réputée notablement agrandie ou rénovée lorsque:
+
 a.
 
-lorsque les nouveaux investissements atteignent au moins 50 % des montants requis pour une installation neuve, que l’installation produit au moins
-autant d’électricité que par le passé, déduction faite des restrictions de production découlant des obligations officielles, et que sa durée d’amortissement calculée selon les appendices 1.1 à 1.5 est écoulée aux deux tiers (les
-investissements des cinq dernières années avant la mise en service peuvent
-être pris en compte); ou
+les nouveaux investissements réalisés au cours des cinq dernières années
+précédant la mise en service représentent au moins 50 % des investissements
+nécessaires pour une nouvelle installation;
 
 b.
 
-lorsque la production d’électricité répondant aux exigences définies dans les
-appendices 1.1 à 1.5 est accrue.
+l’installation, déduction faite des réductions de la production résultant des
+conditions posées par les pouvoirs publics, produit au moins autant d’électricité qu’auparavant, et que
+
+c.
+
+la durée d’utilisation est écoulée aux deux tiers de la durée qui a été prévue
+comme durée de rétribution par les appendices 1.1 à 1.5.
+
+2 Une installation est également réputée notablement agrandie ou rénovée lorsque la
+
+production d’électricité ou le taux d’utilisation de l’électricité augmente par rapport
+à la moyenne des cinq dernières années d’exploitation complètes précédant le
+1er janvier 2010 conformément aux exigences des appendices 1.1 à 1.5. Le DETEC
+peut redéfinir dans les appendices la date de référence déterminante pour la période
+de comparaison.
+3 Une installation n’est pas réputée notablement agrandie ou rénovée lorsqu’elle
+
+passe des combustibles fossiles aux combustibles renouvelables, sans qu’il y ait de
+nouveaux investissements selon l’al. 1, let. a.
+
+21
+
+22
+23
+
+Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
+électricité, en vigueur depuis le 1er janv. 2009, à l’exception des art. 3b, 3f à 3i, 3j al. 1 et
+2 et 5 al. 1 qui entrent en vigueur le 1er mai 2008. (RO 2008 1223).
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+
+7
+
+730.01
+Art. 3abis24
+
+Energie
+
+Site
+
+L’OFEN fixe dans des recommandations les critères permettant d’apprécier si un
+site est adapté conformément à l’art. 7a, al. 1, de la loi, notamment pour la petite
+hydraulique et l’énergie éolienne. Il élabore ces recommandations en collaboration
+avec l’Office fédéral de l’environnement (OFEV) et l’Office fédéral du développement territorial (ARE) et consulte les cantons.
 
 Section 2
 Rétribution, plus-value écologique, augmentations de capacité,
 procédures
 Art. 3b
 
-Coûts de revient des installations de référence
+Coûts de revient des installations de référence et rétribution25
 
 1 Le calcul des coûts de revient et la rétribution s’appuient sur les installations de
 
 référence définies dans les appendices 1.1 à 1.5.
-2 La rétribution est payée pour la quantité d’électricité mesurée par l’émetteur au
+1bis Le taux de rétribution pour une installation donnée se calcule selon les modalités
 
-point d’injection.
+en vigueur l’année de la construction. Il reste inchangé pendant toute la durée de
+rétribution; concernant les installations visées aux appendices 1.1 et 1.5, il peut subir
+des variations annuelles en fonction de la puissance équivalente ou du taux
+d’utilisation de la chaleur. Des adaptations selon l’art. 3e, al. 3, et selon l’appendice
+1.3, ch. 3.3, sont réservées. 26
+2 La
+
+rétribution se calcule en multipliant le taux de rétribution par la quantité
+d’électricité mesurée au point d’injection et enregistrée par l’émetteur. 27
+
 3 L’année de construction est celle de la mise en service effective de l’installation.
 4 Est réputée technologie la plus efficace celle qui, outre un rendement énergétique
 
@@ -476,26 +552,47 @@ plus-value écologique
 
 responsable du groupe-bilan pour les énergies renouvelables les attestations
 d’origine relevées.
-2 La rémunération comprend la plus-value écologique.
+24
+25
+26
+27
 
-Art. 3d
+8
 
-Réduction annuelle et durée de rétribution
-
-1 La réduction annuelle de la rétribution pour les nouvelles installations est régie par
-
-les appendices 1.1 à 1.5.
-2 La durée de rétribution se définit en fonction de la durée d’amortissement de
-
-l’installation de référence concernée, conformément aux appendices 1.1 à 1.5.
-
-7
+Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
 
 730.01
 
-Energie
+Ordonnance
 
-Art. 3e19
+2 La rémunération comprend la plus-value écologique.
+
+Art. 3d28
+
+Réduction annuelle et durée de rétribution
+
+1 La réduction annuelle et la durée de rétribution sont régies par les appendices 1.1 à
+
+1.5.
+2 Le taux de rétribution pour une installation dont l’année de mise en service est
+
+postérieure à l’année d’entrée en vigueur des modalités est réduit de la réduction
+cumulée jusqu’à l’année de mise en service. Ce taux de rétribution réduit reste
+inchangé pendant toute la durée de rétribution, sous réserve de toute modification
+selon l’art. 3b, al. 1bis.
+3 La durée de rétribution commence avec la mise en service effective et se termine le
+
+31 décembre de la dernière année de rétribution. Elle court également, sans rétribution, lorsque l’installation se trouve sur la liste d’attente. Elle n’est pas interrompue,
+pas même en cas d’abandon provisoire selon l’art. 6 ou suite à un retour après
+extinction anticipée du droit à la rétribution conformément à l’art. 3iquinquies.
+Art. 3e29
 
 Adaptation de la rétribution
 
@@ -510,21 +607,52 @@ des marchés financiers et, pour les installations à couplage chaleur-force, ce
 prix de l’énergie de chauffage. La rentabilité à long terme est mesurée sur la base du
 potentiel commercial à long terme et peut être prise en compte au moyen d’une
 correction du montant de la rétribution ou de la réduction annuelle.
-Art. 3f
+3 Le DETEC peut aussi prévoir dans les appendices une adaptation du calcul des
+
+coûts de revient et de la rétribution, pour les producteurs percevant déjà une rétribution ou ayant reçu une décision positive, notamment afin d’éviter des gains excessifs, des pertes excessives ou des effets pervers.
+4 Il peut également procéder à des adaptations selon les al. 1 et 3 au cours de
+
+l’année. Si suite à une telle adaptation, des modalités divergentes s’appliquent au
+calcul pendant une même année civile, les nouvelles installations sont soumises aux
+modalités déterminantes au moment de la mise en service.
+5 Si le DETEC procède à des adaptations et qu’il ne prévoit aucune disposition
+
+contraire, ce sont les nouvelles modalités, et non la réduction, qui s’appliquent aux
+installations pour lesquelles le producteur n’a pas encore reçu de décision positive.
+A partir de l’année suivante, le taux de rétribution nouvellement calculé subira à
+nouveau une réduction annuelle.
+28
+29
+
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+
+9
+
+730.01
+
+Energie
+
+Art. 3f30
 
 Augmentation périodique de capacité pour les installations
 photovoltaïques
 
-1 L’OFEN20 fixe chaque année l’augmentation de capacité pour les installations
+1 L’OFEN fixe chaque année l’augmentation de capacité pour les installations pho-
 
-photovoltaïques en vue d’un accroissement continu. Il évalue l’évolution des coûts,
-les hausses supplémentaires de coûts liées aux augmentations de capacité et la
-différence par rapport au montant maximal du supplément visé à l’art. 7a, al. 4,
-let. b, de la loi.
-2 Les coûts non couverts au sens de l’art. 7a, al. 4, let. b, de la loi correspondent à la
-différence entre les coûts de revient des nouvelles installations et le prix du marché
-de l’électricité selon l’art. 3j, al. 2.
+tovoltaïques en vue d’un accroissement continu. Il évalue l’évolution des coûts, les
+hausses supplémentaires de coûts liées aux augmentations de capacité et la différence par rapport au montant maximal du supplément visé à l’art. 7a, al. 4, let. b, de la
+loi.
+2 Les coûts non couverts visés à l’art. 7a, al. 4, let. b, de la loi correspondent à la
 
+différence entre les coûts de production des nouvelles installations et le prix du
+marché.
+3 Le prix du marché est la moyenne, pondérée en fonction des quantités, des prix
+
+spot de l’électricité négociés quotidiennement en bourse pour le marché suisse.
+L’OFEN le calcule et le publie tous les trois mois, sur la base des données du trimestre correspondant.
 Art. 3g
 
 Procédures d’annonce et de décision auprès de la société nationale
@@ -543,29 +671,14 @@ pour la rénovation et l’agrandissement d’installations existantes, les donn
 prévues à l’art. 3a.
 
 2 La date du jour où l’annonce complète est déposée à La Poste Suisse fait foi.
-3 En se basant sur le prix du marché défini à l’art. 3j, al. 2, qui est déterminant au
+3 En se basant sur le prix du marché déterminant au moment de sa décision, la socié-
 
-moment de sa décision, la société nationale du réseau de transport examine si le
-projet peut s’intégrer dans l’augmentation de capacité visée à l’art. 7a, al. 2, let. d de
-la loi, ou dans la somme maximale des suppléments visés à l’art. 7a, al. 4, de la loi.
-La société nationale du réseau de transport notifie le résultat de son examen au
-requérant au moyen d’une décision.
-
-19
-20
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 10 déc. 2010, en vigueur depuis le 1er janv. 2011
-(RO 2010 6125).
-Nouvelle expression selon le ch. I de de l’O du 10 juin 2011, en vigueur depuis le
-1er août 2011 (RO 2011 3477). Il a été tenu compte de cette mod. dans tout le
-présent texte.
-
-730.01
-
-Ordonnance
-
+té nationale du réseau de transport examine si le projet peut s’intégrer dans
+l’augmentation de capacité visée à l’art. 7a, al. 2, let. d, de la loi, ou dans la somme
+maximale des suppléments visés à l’art. 7a, al. 4, de la loi. Elle notifie le résultat de
+son examen au requérant au moyen d’une décision. Cette décision n’a aucun effet
+préjudiciel sur les procédures d’autorisation et d’octroi de concession nécessaires
+pour le projet. Cet élément doit être précisé dans la décision. 31
 4 S’il
 
 apparaît que la somme des rémunérations va vraisemblablement atteindre
@@ -577,6 +690,21 @@ société nationale du réseau de transport qu’elle ne doit plus rendre de dé
 projets annoncés un même jour ne peuvent être pris en compte, la société nationale
 du réseau de transport choisit prioritairement ceux qui présentent la puissance la plus
 importante.
+
+30
+31
+
+10
+
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+
+730.01
+
+Ordonnance
+
 6 Les projets non pris en compte sont inscrits dans une liste d’attente, établie selon
 
 leur date d’annonce.
@@ -584,30 +712,79 @@ leur date d’annonce.
 
 modifie, la société nationale du réseau de transport prend d’abord en compte les
 projets inscrits sur la liste d’attente, en fonction de leur date d’annonce.
-Art. 3h
+Art. 3h32
 
-Notification obligatoire, mise en service
+Notification, mise en service
 
 1 Le requérant doit communiquer l’avancement du projet à la société nationale du
 
 réseau de transport dans les délais prévus par les appendices 1.1 à 1.5.
 2 Il doit mettre l’installation en service dans les délais prévus par les appendices 1.1
 
-à 1.5, en aviser la société nationale du réseau de transport et l’informer que
-l’émetteur a enregistré l’installation.
+à 1.5, en aviser la société nationale du réseau de transport dans un délai d’un mois et
+l’informer que l’émetteur a enregistré l’installation.
 3 La société nationale du réseau de transport communique le taux de rétribution au
 
-requérant.
-4 Si le requérant ne respecte pas les délais prévus aux al. 1 et 2 ou si le projet
+requérant (art. 3b, al. 1bis).
+4 Si le requérant transfère l’installation à un nouveau propriétaire, il doit immédia-
 
-s’écarte, au moment de la mise en service, des données fournies dans l’annonce, la
-décision perd son caractère obligatoire; elle est alors révoquée par la société nationale du réseau de transport. Il est fait exception à cette règle en cas de circonstances
-indépendantes de la volonté du requérant. Sur demande, la société nationale du
-réseau de transport prolonge le délai.
-5 Si le requérant transfère l’installation à un nouveau propriétaire, il doit en informer
+tement en informer la société nationale du réseau de transport. A défaut, la rétribution est versée à l’ancien propriétaire.
+Art. 3hbis33
 
-la société nationale du réseau de transport immédiatement. A défaut, la rétribution
-est versée à l’ancien propriétaire.
+Non-respect de l’obligation de notifier et divergences par rapport
+aux données fournies dans l’annonce
+
+1 La décision perd son caractère obligatoire lorsque:
+
+a.
+
+le requérant ne respecte pas le délai de notification de l’avancement du projet ou de mise en service;
+
+b.
+
+la technique de production a changé par rapport à l’annonce;
+
+c.
+
+les exigences relatives aux installations notablement agrandies ou rénovées
+visées à l’art. 3a, al. 1, let. a ou c, ne sont pas respectées;
+
+d.
+
+l’emplacement de l’installation varie considérablement par rapport aux données fournies dans l’annonce;
+
+e.
+
+la dérogation maximale autorisée selon l’al. 4 est dépassée.
+
+2 La société nationale du réseau de transport révoque alors la décision, sauf s’il
+
+existe dans le cas de l’al. 1, let. a, c ou d, des circonstances qui ne sont pas imputables au requérant. Si un délai (al. 1, let. a) ne peut pas être respecté pour des raisons
+du même ordre, la société nationale du réseau de transport peut le prolonger sur
+demande.
+3 Le DETEC examine si et dans quelle mesure les projets s’écartent, au moment de
+
+la mise en service, des données fournies dans l’annonce.
+
+32
+33
+
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+
+11
+
+730.01
+
+Energie
+
+4 S’il s’avère que les exigences visées à l’art. 7a, al. 4, de la loi (plafonds partiels) ne
+peuvent plus être respectées ou que le supplément prélevé ne suffit plus, le DETEC
+peut fixer les dérogations maximales autorisées pour chaque technologie, pour les
+installations qui seront nouvellement annoncées.
+
 Art. 3i
 
 Annonce du projet au gestionnaire de réseau
@@ -618,63 +795,215 @@ moment de l’annonce visée à l’art. 3g, al. 1. Les gestionnaires de réseau
 dans les 30 jours si les conditions techniques permettant d’injecter l’électricité
 produite par la nouvelle installation sont remplies, ou dans quel délai elles le seront
 vraisemblablement.
+Art. 3ibis34
 
-9
+Versement de la rétribution
+
+1 Le
+
+responsable du groupe-bilan pour les énergies renouvelables verse chaque
+trimestre aux producteurs la rétribution qui leur revient, quelle que soit leur puissance de raccordement. Si les moyens financiers du fonds visé à l’art. 3k et le produit de la rétribution au prix du marché par les groupes-bilan ne suffisent pas au
+versement des rétributions, la rétribution est versée au prorata durant l’année en
+cours. La différence est versée l’année suivante.
+2 Si le montant de la rétribution ne concorde pas avec la production effective, le
+
+montant correspondant est réclamé au producteur ou bonifié au cours de la période
+de paiement subséquente.
+Art. 3iter35
+
+Respect d’exigences minimales
+
+1 Les exigences minimales sont régies par les appendices 1.1 à 1.5.
+2 Si elles ne sont pas respectées, la rétribution est provisoirement supprimée. La
+
+production de l’installation est alors rétribuée au prix du marché correspondant
+(art. 3f, al. 3), avec effet rétroactif pour la période d’évaluation concernée. La rétribution perçue en trop doit être remboursée.
+3 Lorsque les exigences minimales sont à nouveau respectées, la rétribution due est
+
+versée à la fin de l’année civile sans intérêt.
+4 En cas de circonstances qui ne lui sont pas imputables, le producteur peut exposer
+
+à la société nationale du réseau de transport les mesures qu’il entend prendre pour
+que les exigences minimales soient à nouveau respectées. La société nationale du
+réseau de transport peut lui accorder un délai approprié pour prendre des mesures,
+assorti, le cas échéant, de charges. Jusqu’à l’expiration de ce délai, le droit à la
+rétribution demeure, dans la mesure où les charges sont observées.
+
+34
+35
+
+12
+
+Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+
+730.01
+
+Ordonnance
+
+5 Si, après l’expiration du délai accordé, les exigences minimales ne sont pas respec-
+
+tées pendant toute une période d’évaluation, la production de l’installation est rétribuée au prix du marché correspondant, avec effet rétroactif pour la période suivant
+l’expiration du délai. La rétribution perçue en trop doit être remboursée.
+Art. 3iquater36 Exigences relatives aux installations notablement agrandies
+ou rénovées
+1 Si les exigences relatives aux installations notablement agrandies ou rénovées
+visées à l’art. 3a, al. 1, let. b, ou 2, ne sont pas respectées pendant une année civile,
+l’art. 3iter, al. 2 et 3, s’applique par analogie.
+2 En cas de circonstances qui ne sont pas imputables au producteur et lorsque des
+
+mesures sont possibles pour que les exigences soient à nouveau respectées,
+l’art. 3iter, al. 4 et 5, s’applique par analogie.
+3 Dans de tels cas et si aucune mesure ne peut être prise, la société nationale du
+réseau de transport peut continuer de verser la rétribution pendant une durée appropriée; cette durée ne peut se monter qu’à un cinquième au plus de la durée de rétribution. La production de l’installation est ensuite rétribuée au prix du marché pour la
+durée pendant laquelle les exigences ne sont pas respectées.
+
+Art. 3iquinquies37
+
+Extinction anticipée du droit à la rétribution
+
+1 Le droit à la rétribution prend fin de manière anticipée lorsque:
+
+a.
+
+les exigences minimales ne sont pas respectées à plusieurs reprises et que
+par là la production de l’installation a été rétribuée au prix du marché
+pendant trois années civiles consécutives pour au moins une période
+d’évaluation;
+
+b.
+
+les exigences minimales ne sont pas respectées un an après l’expiration du
+délai accordé selon l’art. 3iter, al. 4;
+
+c.
+
+les exigences relatives aux installations notablement agrandies ou rénovées
+visées à l’art. 3a, al. 1, let. b, ou 2, ne sont pas respectées à compter de la
+mise en service pendant au moins deux des quatre premières années civiles.
+
+2 La société nationale du réseau de transport révoque la décision.
+3 Lorsqu’un producteur dont le droit à la rétribution a pris fin veut faire une nouvelle
+
+annonce pour son installation, il doit démontrer lors de l’annonce que les exigences
+minimales et les exigences relatives aux installations notablement agrandies ou
+rénovées peuvent être respectées de manière durable.
+
+36
+37
+
+Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+
+13
 
 730.01
 
 Energie
 
-Section 3
+Art. 3isexies38
 
-Supplément pour la prise en charge d’électricité
+Modifications après la mise en service
 
-Art. 3j
+1 Un producteur dont l’installation a été mise en service conformément à l’art. 3h et
 
-Détermination du montant, prélèvement et versement du supplément
+qui perçoit une rétribution ou qui a été inscrit sur la liste d’attente doit annoncer à la
+société nationale du réseau de transport tout agrandissement et toute rénovation au
+plus tard un mois avant la mise en service. Il doit indiquer toutes les modifications
+devant être apportées à l’installation existante.
+2 La rétribution sera adaptée à la nouvelle puissance globale à partir de la mise en
 
-1 L’OFEN fixe chaque année, à l’avance:
-
+service de l’agrandissement ou de la rénovation. Elle se calcule comme suit:
 a.
 
-le supplément sur les coûts de transport des réseaux à haute tension pour les
-coûts non couverts visés à l’art. 15b, al. 1, let. a, de la loi. Il prend en compte
-la part vraisemblablement non couverte par les prix du marché des rétributions à verser aux producteurs en vertu des art. 7a et 28a de la loi, de même
-que les coûts d’exécution;
+photovoltaïque: sur la base de la moyenne, pondérée en fonction de la puissance, des taux de rétribution déterminants lors de la première mise en service et de la mise en service de l’agrandissement ou de la rénovation;
 
 b.
 
-la répartition des suppléments au sens de l’art. 15b, al. 4, de la loi entre les
-coûts visés à l’art. 15b, al. 1, let. b et c de la loi, les coûts visés à l’art. 28a de
-la loi ainsi que les coûts d’exécution.
+autres techniques de production: sur la base du taux de rétribution déterminant lors de la première mise en service, conformément à l’art. 3d, al. 1bis.
 
-2 Le prix du marché est la moyenne, pondérée en fonction des volumes, des prix spot
+3 La durée de rétribution n’est pas prolongée.
+4 Si une installation est agrandie ou rénovée par le biais de nouveaux investisse-
 
-de l’électricité négociés quotidiennement en bourse pour le marché suisse. L’OFEN
-le calcule et le publie tous les trois mois pour le trimestre en cours, sur la base des
-données du trimestre précédent.
-3 La société nationale d’exploitation du réseau prélève le supplément auprès des
+ments et que ces derniers dépassent le seuil visé à l’art. 3a, al. 1, let. a, et la durée
+d’utilisation visée à l’art. 3a, al. 1, let. c, le producteur peut choisir:
+a.
 
-gestionnaires de réseau au moins une fois par trimestre.
-4 Le
+de demander une rétribution selon l’al. 2, ou
 
-responsable du groupe-bilan pour les énergies renouvelables verse chaque
-trimestre aux producteurs la rétribution qui leur revient, quelle que soit leur puissance de raccordement. Si les moyens financiers du fonds visé à l’art. 3k et le produit de
-la rétribution au prix du marché par les groupes-bilan ne suffisent pas au versement
-des rétributions, on procède à un versement partiel au prorata durant l’année en
-cours. La différence est versée l’année suivante.
-5 Si le montant de la rétribution ne concorde pas avec la production effective ou avec
+b.
 
-les exigences fixées dans les appendices 1.1 à 1.5, le montant correspondant est
-réclamé au producteur ou bonifié au cours de la période de paiement subséquente.
+de faire une nouvelle annonce pour le projet.
+
+Art. 3isepties39 Nouvelle annonce
+1 Si le producteur choisit de faire une nouvelle annonce pour le projet et qu’il reçoit
+
+une décision positive, la rétribution est adaptée à la nouvelle puissance globale. Le
+taux de rétribution appliqué lors de la mise en service de l’agrandissement ou de la
+rénovation est déterminant. A compter de la date de cette mise en service, la durée
+de rétribution recommence à courir pour l’ensemble de l’installation.
+2 Si, dans un premier temps, le producteur ne reçoit pas de décision positive, le
+
+projet est inscrit sur la liste d’attente sans droit de priorité. Pendant que le projet
+figure sur la liste d’attente, la rétribution est calculée selon l’art. 3isexies, al. 2.
+
+38
+39
+
+14
+
+Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+
+730.01
+
+Ordonnance
+
+Section 3
+
+Supplément visé à l’art. 15b de la loi40
+
+Art. 3j41
+
+Montant, redéfinition et prélèvement
+
+1 Le supplément visé à l’art. 15b, al. 1, de la loi s’élève globalement à 0,45 ct. par
+
+kWh.
+2 Le DETEC demande au Conseil fédéral de redéfinir le supplément lorsque les
+
+calculs pour ces différentes catégories révèlent qu’il est nécessaire de l’adapter
+globalement d’au moins 0,05 ct. par kWh. Il doit indiquer dans la demande la répartition attendue du supplément entre chaque catégorie d’affectation.
+3 Pour calculer les coûts non couverts visés à l’art. 15b, al. 1, let. a, de la loi, il
+
+convient de tenir compte de la part des rétributions à verser aux producteurs en vertu
+des art. 7a et 28a de la loi qui ne sera vraisemblablement pas couverte par les prix
+du marché, de même que des coûts d’exécution.
+4 Pour calculer les coûts correspondant aux appels d’offres publics et les pertes liées
+
+aux cautions, il convient de tenir compte des art. 5 et 17c. La part du supplément
+pour l’indemnisation du propriétaire d’une centrale hydraulique est régie par
+l’art. 17e.
+5 La société nationale du réseau de transport prélève le supplément visé à l’al. 1
+
+auprès des gestionnaires de réseau au moins une fois par trimestre pour toutes les
+catégories d’affectation.
 Art. 3k
 
 Fonds alimenté par les suppléments
 
-1 La société nationale du réseau de transport tient un compte séparé pour les supplé-
+1 La société nationale du réseau de transport tient un compte séparé pour chaque
 
-ments.
-2 Les moyens financiers déposés sur ce compte sont porteurs d’intérêts aux conditions usuelles du marché pour les placements sans risque.
+catégorie d’affectation du supplément. 42
+2 Les moyens financiers déposés sur ce compte sont porteurs d’intérêts aux condi-
+
+tions usuelles du marché pour les placements sans risque.
 
 Section 4
 
@@ -690,18 +1019,26 @@ Demande de restitution
 restitution de la part du supplément qui dépasse 3 % de ses coûts d’électricité.
 2 La demande doit comporter au moins les indications ci-après:
 
-10
+40
+41
+42
+
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+
+15
 
 730.01
 
-Ordonnance
+Energie
 
-a.
-
-le montant de la valeur ajoutée brute d’après les comptes du dernier exercice
-plein; ces comptes doivent correspondre aux principes des recommandations
-Swiss GAAP RPC21 ou d’une norme de comptabilité internationale reconnue;
-
+a. 43 le montant de la valeur ajoutée brute d’après les comptes du dernier exercice
+plein; ces comptes doivent correspondre aux recommandations Swiss GAAP
+RPC44, à leurs principes fondamentaux ou à une norme de comptabilité internationale reconnue;
 b.
 
 l’attestation, par un réviseur agréé, que la valeur ajoutée brute a été calculée
@@ -718,12 +1055,12 @@ la quantité d’électricité soutirée pendant cette période et le montant du
 
 3 Les gros consommateurs qui ne répondent pas aux exigences de la révision ordi-
 
-naire selon l’art. 727, al. 1, ch. 1, du code des obligations22 peuvent calculer la
+naire selon l’art. 727, al. 1, ch. 1, du code des obligations45 peuvent calculer la
 valeur ajoutée brute d’après les déclarations de la taxe sur la valeur ajoutée relatives
 au dernier exercice plein. La confirmation d’un expert agréé n’est pas requise.
-4 La demande de restitution doit être présentée à l’OFEN pour le 30 juin de l’année
+4 La demande de restitution doit être présentée à l’OFEN dans les six mois qui
 
-suivante.
+suivent la clôture de l’exercice concerné. 46
 Art. 3m
 
 Valeur ajoutée brute, coûts d’électricité
@@ -744,38 +1081,47 @@ déterminent la valeur ajoutée brute.
 
 pour l’utilisation du réseau, pour la fourniture de courant ainsi que pour les redevances et prestations fournies aux collectivités publiques, sans le supplément visé à
 l’art. 15b, al. 3, de la loi et sans la taxe sur la valeur ajoutée.
-Art. 3n
 
-Cas de rigueur
+43
+44
 
-Tout consommateur final dont les coûts d’électricité atteignent au moins 8 % de la
-valeur ajoutée brute est assimilé à un gros consommateur s’il établit:
+45
+46
 
-21
-22
+16
 
-a.
-
-qu’il est soumis à la concurrence; et
-
-b.
-
-que son lieu d’implantation le désavantage par rapport à ses concurrents
-directs en Suisse dont les suppléments sont limités, ou par rapport à la
-
-Version du 1er janvier 2007; Verlag SKV, Hans-Huber-Strasse 4, case postale 687,
-8027 Zurich; verlagskv@kvschweiz.ch
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Version du 1er janv. 2007; elle peut être commandée auprès de la maison d’édition Verlag
+SKV, Hans-Huber-Strasse 4, case postale 687, 8027 Zurich;
+verlagskv@kvschweiz.ch
 RS 220
-
-11
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
 
 730.01
 
-Energie
+Ordonnance
 
-concurrence étrangère; dans ce dernier cas, le désavantage lié au lieu
-d’implantation devra ressortir des prix du courant équivalent indiqués à titre
-de référence.
+Art. 3n47
+
+Cas de rigueur
+
+1 Les consommateurs finaux dont les coûts d’électricité atteignent plus de 8 % de la
+
+valeur ajoutée brute sont assimilés à des gros consommateurs s’ils établissent:
+a.
+
+qu’ils sont soumis à la concurrence, et
+
+b.
+
+qu’ils sont désavantagés par rapport à leurs concurrents directs en Suisse qui
+bénéficient d’une restitution, ou par rapport à la concurrence étrangère.
+
+2 La preuve du désavantage par rapport à la concurrence étrangère devra ressortir
+
+des prix du courant équivalent indiqués à titre de référence.
 Art. 3o
 
 Décompte et intérêts
@@ -787,7 +1133,7 @@ l’exercice.
 
 Section 5
 
-Obligation d’annoncer et de faire rapport
+Obligation d’annoncer et de faire rapport, évaluation48
 
 Art. 3p
 
@@ -814,83 +1160,243 @@ c.
 
 les coûts d’exécution.
 
-Section 6
-Appels d’offres publics soumis aux règles de la concurrence
-Art. 4
+Art. 3r49
 
-Appels d’offres
+Evaluation
 
-1
+1 L’OFEN évalue les données annoncées sur la base des art. 1g et 3p et celles de
 
-L’OFEN lance chaque année des appels d’offres publics pour la mise en œuvre de
-mesures d’efficacité temporaires; les organismes privés ou publics qui proposent des
-programmes d’efficacité peuvent y participer.
+l’annonce, notamment concernant:
+a.
+47
+48
+49
 
-2 Les mesures d’efficacité doivent avoir pour but de réduire, avec le meilleur rapport
-coût-utilité possible, en particulier la consommation d’électricité des bâtiments, des
-véhicules et des appareils ou celle des entreprises industrielles et de services, tout en
-contribuant au mieux à accélérer le délai de commercialisation des nouvelles technologies.
-3 L’OFEN peut associer les cantons et des organisations privées à l’exécution.
+le nombre d’installations par technologie et par canton;
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
 
-12
-
-730.01
-
-Ordonnance
-
-Art. 5
-
-Détermination du supplément destiné à financer les coûts visés à
-l’art. 15b, al. 1, let. b, de la loi
-
-1 L’OFEN fixe à l’avance chaque année le supplément aux coûts de transport des
-
-réseaux à haute tension destiné au financement des coûts visés à l’art. 15b, al. 1,
-let. b, de la loi. Il prend en compte les coûts prévisibles du subventionnement de
-projets et les coûts d’exécution.
-2 La société nationale du réseau de transport perçoit au moins une fois par trimestre
-
-le supplément auprès des gestionnaires de réseau.
-3 Elle tient un compte séparé pour les suppléments. Les moyens financiers qui y sont
-
-déposés portent intérêts au taux usuel du marché pour les placements sans risque.
-
-Chapitre 2b23
-Passage au modèle visé à l’art. 7a de la loi et abandon de ce modèle
-Art. 6
-1 Le groupe-bilan pour les énergies renouvelables est tenu de reprendre et de rétri-
-
-buer, à partir du début de l’année civile, l’électricité des producteurs qui adoptent,
-avec une installation existante, le modèle visé à l’art. 7a de la loi (modèle de rétribution du courant injecté).
-2 Les producteurs qui entendent adopter le modèle de rétribution du courant injecté
-
-doivent s’annoncer au plus tard trois mois avant la fin de l’année civile auprès de la
-société nationale du réseau de transport. Celle-ci leur notifie sa décision au moins
-deux mois avant la fin de l’année civile. Pour le reste, les dispositions des art. 3g et
-3h, al. 3, s’appliquent par analogie à la procédure.
-3 Les producteurs visés à l’art. 7a de la loi peuvent abandonner le modèle de rétribu-
-
-tion du courant injecté au terme de l’année civile en respectant un délai de résiliation
-d’un mois.
-4 Les producteurs communiquent le changement au moins un mois avant la fin de
-
-l’année civile aux groupes-bilan concernés.
-5 En ce qui concerne les installations des producteurs visés à l’al. 1, la rétribution
-
-s’appuie sur les coûts de revient au cours de l’année de construction.
-
-23
-
-Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
-
-13
+17
 
 730.01
 
 Energie
 
-Chapitre 2c24
+b.
+
+la puissance globale et la production annuelle;
+
+c.
+
+les rétributions par classe de puissance concernée par la rétribution;
+
+d.
+
+les catégories de producteurs et leur part à l’ensemble des rétributions
+versées;
+
+e.
+
+les noms des producteurs avec la rétribution et l’emplacement de leur installation;
+
+f.
+
+les coûts d’exécution.
+
+2 Il peut aussi intégrer des projets figurant sur la liste d’attente dans les évaluations.
+3 Il publie régulièrement les résultats. Les projets figurant sur la liste d’attente en
+
+sont exclus.
+Art. 3s50
+
+Renseignements
+
+1 Les dispositions sur le principe de la transparence et sur la protection des données
+
+s’appliquent aux renseignements individuels.
+2 Des renseignements concernant les projets figurant sur la liste d’attente sont com-
+
+muniqués:
+a.
+
+aux requérants s’agissant de la position de leur projet sur la liste d’attente;
+
+b.
+
+aux cantons concernés.
+
+3 Les renseignements fournis aux cantons peuvent porter sur un projet précis ou sur
+
+tous les projets réalisés sur leur territoire.
+4 Les
+
+cantons traitent les données reçues de manière confidentielle. Ils ne sont
+notamment pas autorisés à s’en servir pour planifier des installations qu’ils veulent
+réaliser eux-mêmes ou qu’un de leurs établissements ou une société à laquelle ils
+participent veut réaliser.
+
+5 Des émoluments sont perçus pour les renseignements donnés.
+
+Section 6
+Appels d’offres publics soumis aux règles de la concurrence
+Art. 451
+
+Appels d’offres
+
+1 L’OFEN
+
+lance chaque année des appels d’offres publics pour des mesures
+d’efficacité temporaires concernant la consommation.
+
+50
+51
+
+18
+
+Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+
+730.01
+
+Ordonnance
+
+2 Les mesures d’efficacité doivent viser la réduction, avec un rapport coûts-utilité
+
+aussi bon que possible, de la consommation d’électricité, notamment des bâtiments,
+des véhicules, des appareils ou des entreprises industrielles et de services ainsi
+qu’une accélération de la mise sur le marché de nouvelles technologies.
+3 Les projets ou les programmes peuvent être soumis par des organismes privés ou
+
+publics.
+4 Seuls des projets ou des programmes qui ne seraient pas réalisés sans aide sont pris
+
+en compte. L’aide n’est pas renouvelable.
+Art. 4bis52
+
+Conduite et procédure
+
+1 L’OFEN fixe chaque année les points essentiels de l’aide et les conditions de
+
+participation à la procédure d’appel d’offres. Il peut exclure de l’aide certains
+domaines et certaines applications. Par ailleurs, il peut notamment limiter le montant
+de l’aide par projet ou par programme et exclure de la participation des projets de la
+Confédération.
+2 Il
+
+peut faire appel aux cantons et à des organismes privés dans le cadre de
+l’exécution.
+
+3 L’art. 3g, al. 3, s’applique par analogie pour la procédure de décision.
+
+Art. 4ter53
+
+Mise en œuvre des mesures et versement
+
+1 L’aide est versée une fois que les mesures d’efficacité ont été mises en œuvre. Si
+
+elles ne l’ont pas été à la date envisagée, l’aide est réduite de manière appropriée, en
+règle générale en fonction du gain d’efficacité effectivement atteint par rapport à
+celui qui était visé.
+2 Dans le cas de projets prévus sur une longue durée et de programmes, des verse-
+
+ments peuvent déjà avoir lieu avant que les mesures aient été intégralement mises en
+œuvre. La condition est néanmoins que les objectifs intermédiaires préalablement
+fixés soient atteints. Si un objectif intermédiaire n’est pas atteint, des aides supplémentaires peuvent être refusées.
+3 Tout bénéficiaire d’une aide doit mettre à la disposition de l’OFEN et des orga-
+
+nismes chargés de l’exécution les données nécessaires à la vérification du gain
+d’efficacité et garantir l’accès aux installations concernées.
+Art. 4quater54
+
+Evaluation
+
+1 L’OFEN procède à des évaluations, notamment concernant:
+
+a.
+52
+53
+54
+
+les responsables de projet et de programme;
+Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+
+19
+
+730.01
+
+Energie
+
+b.
+
+la brève description des projets et des programmes;
+
+c.
+
+les économies d’électricité attendues et réalisées;
+
+d.
+
+l’efficacité des coûts (aide par kWh économisé).
+
+2 Il publie les résultats chaque année.
+
+Art. 555
+
+Supplément
+
+Le calcul du supplément visé à l’art. 15b, al. 1, let. b, de la loi prend en compte les
+coûts prévisibles des aides et les coûts d’exécution.
+
+Chapitre 2b56
+Renonciation et réadhésion au modèle de rétribution visé à
+l’art. 7a de la loi
+Art. 6
+1 Les producteurs visés à l’art. 7a de la loi peuvent renoncer pour la fin d’une année
+civile au modèle de rétribution du courant injecté. Ils doivent pour ce faire respecter
+un délai de résiliation d’un mois.
+2 Ils ont la possibilité de réadhérer à ce modèle de rétribution par la suite. Le groupe-
+
+bilan pour les énergies renouvelables est tenu de reprendre et de rétribuer
+l’électricité, à partir du début de l’année civile.
+3 Les producteurs qui entendent réadhérer au modèle de rétribution prévu à l’art. 7a
+
+de la loi doivent s’annoncer à nouveau au plus tard trois mois avant la fin d’une
+année civile auprès de la société nationale du réseau de transport. Celle-ci leur
+notifie sa décision au moins deux mois avant la fin de l’année civile. Pour le reste,
+les dispositions des art. 3g et 3h, al. 3, s’appliquent par analogie à la procédure.
+4 Les producteurs doivent informer le groupe-bilan concerné de leur réadhésion au
+
+moins un mois avant la fin de l’année civile.
+5 En ce qui concerne les installations des producteurs visés à l’al. 2, la rétribution
+
+s’appuie sur les coûts de revient au cours de l’année de construction.
+
+55
+56
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
+électricité (RO 2008 1223). Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011 (RO 2011 4067).
+
+730.01
+
+Ordonnance
+
+Chapitre 2c57
 
 Commission
 
@@ -912,10 +1418,10 @@ Procédure d’expertise énergétique
 
 1 Les installations, véhicules et appareils fabriqués en série figurant dans les appen-
 
-dices et dont la consommation d’énergie n’est pas négligeable sont soumis à la procédure d’expertise énergétique.25
+dices et dont la consommation d’énergie n’est pas négligeable sont soumis à la procédure d’expertise énergétique.58
 2 Le DETEC peut, en se conformant aux normes internationales harmonisées, et, le
 
-cas échéant, aux normes nationales, et après consultation des organismes professionnels reconnus, fixer:26
+cas échéant, aux normes nationales, et après consultation des organismes professionnels reconnus, fixer:59
 a.
 
 les valeurs de consommation à déterminer pour chaque mode de fonctionnement;
@@ -945,11 +1451,9 @@ les contrôles incombant aux autorités cantonales et fédérales.
 
 l’adresse du requérant.
 
-24
-25
-26
-
-14
+57
+58
+59
 
 Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
@@ -957,12 +1461,14 @@ Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
 Nouvelle teneur selon le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4709).
 
+21
+
 730.01
 
-Ordonnance
+Energie
 
-Art. 827
-Art. 928
+Art. 860
+Art. 961
 Art. 10
 
 Exigences applicables à la mise en circulation
@@ -970,11 +1476,11 @@ Exigences applicables à la mise en circulation
 1 Les
 
 exigences relatives à l’efficacité énergétique et à la mise en circulation
-d’installations et d’appareils sont fixées dans les appendices 2.1 à 2.11.29
+d’installations et d’appareils sont fixées dans les appendices 2.1 à 2.11.62
 
 2 Quiconque
 
-met en circulation les installations et appareils visés aux appendices 2.1 à 2.11 doit:30
+met en circulation les installations et appareils visés aux appendices 2.1 à 2.11 doit:63
 a.
 
 pouvoir présenter une déclaration de conformité attestant que les exigences
@@ -993,7 +1499,7 @@ donnés dans une langue officielle ou en anglais.
 présentées pendant une période de dix ans suivant la production de l’installation ou
 de l’appareil. En cas de fabrication en série, le délai commence à courir au moment
 de la production du dernier exemplaire.
-Art. 1131
+Art. 1164
 
 Indications sur la consommation de carburant, les émissions de CO2,
 l’information sur le filtre à particules et les propriétés des appareils
@@ -1003,11 +1509,13 @@ l’information sur le filtre à particules et les propriétés des appareils
 reils soumis à la procédure d’expertise énergétique en vertu de l’art. 7, al. 1, doit en
 indiquer la consommation d’énergie. Doivent être indiqués en outre:
 
-27
-28
-29
-30
-31
+60
+61
+62
+63
+64
+
+22
 
 a.
 
@@ -1037,11 +1545,9 @@ Nouvelle teneur selon le ch. I de l’O du 24 juin 2009, en vigueur depuis le 1e
 (RO 2009 3473).
 Nouvelle teneur selon le ch. I de l’O du 9 juin 2006 (RO 2006 2411).
 
-15
-
 730.01
 
-Energie
+Ordonnance
 
 2 Les
 
@@ -1053,7 +1559,7 @@ mode de fonctionnement. Les valeurs indiquées sont réputées comparables lorsq
 
 avec celles qui proviennent de Suisse (art. 21a, al. 2).
 
-Chapitre 3a32
+Chapitre 3a65
 
 Bâtiment
 
@@ -1084,7 +1590,7 @@ le décompte est effectué par bâtiment et que l’enveloppe d’un ou de plusi
 
 Chapitre 4
 Promotion, couverture des risques et indemnisation de mesures
-d’assainissement dans le cas de centrales hydroélectriques33
+d’assainissement dans le cas de centrales hydroélectriques66
 Section 1
 Mesures
 Art. 12
@@ -1096,19 +1602,19 @@ Information et conseils
 lorsqu’ils organisent des manifestations et élaborent des publications dans un but
 d’information et de conseil. Ce soutien implique que les efforts s’inscrivent dans la
 ligne de la politique énergétique de la Confédération et des cantons.
-32
-33
-
-16
+65
+66
 
 Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
 1er juin 2011 (RO 2011 1955).
 
+23
+
 730.01
 
-Ordonnance
+Energie
 
 Conjointement avec les cantons et les organisations privées concernées, l’OFEN
 élabore des instruments d’exécution de la loi et de la présente ordonnance, notamment des recommandations précisant:
@@ -1120,7 +1626,7 @@ al. 1 et 2, 7a, al. 2, et 28a, al. 1, LEne);
 b.
 
 les conditions de raccordement des producteurs d’énergie visés aux art. 7, 7a
-et 28a de la loi.34
+et 28a de la loi.67
 
 Art. 13
 
@@ -1168,13 +1674,15 @@ Recherche, développement et démonstration
 
 1 L’encouragement de la recherche fondamentale, de la recherche appliquée et du
 
-développement initial de nouvelles technologies dans le cadre de programmes pluriannuels est régi par les art. 23 à 25 de la loi du 7 octobre 1983 sur la recherche35.
+développement initial de nouvelles technologies dans le cadre de programmes pluriannuels est régi par les art. 23 à 25 de la loi du 7 octobre 1983 sur la recherche68.
 2 Les installations pilotes et de démonstration ainsi que les projets pilotes et de
 
 démonstration dans le domaine de l’énergie bénéficient, après consultation du canton concerné, d’un soutien:
 
-34
-35
+67
+68
+
+24
 
 a.
 
@@ -1190,11 +1698,9 @@ Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’ap
 en électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 RS 420.1
 
-17
-
 730.01
 
-Energie
+Ordonnance
 
 c.
 
@@ -1249,7 +1755,8 @@ n’est pas rentable sans soutien.
 
 3 Le soutien en faveur de l’utilisation de la force hydraulique se limite aux centrales
 
-hydrauliques ayant une puissance brute inférieure ou égale à 1 MW (art. 5, al. 1).
+hydrauliques ayant une puissance théorique moyenne mécanique allant jusqu’à 10
+MW. 69
 4 L’utilisation de bois à des fins énergétiques fait l’objet d’un soutien à la prépara-
 
 tion, au stockage et à l’exploitation du bois des forêts, des déchets de bois, du bois
@@ -1258,6 +1765,17 @@ de récupération et du bois des prairies.
 
 font l’objet d’un soutien financier pour toutes les installations techniques nécessaires, mais non pour les éléments de système ou d’installation requis par les procédés
 eux-mêmes.
+
+69
+
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+
+25
+
+730.01
+
+Energie
 
 Section 2
 
@@ -1271,22 +1789,105 @@ Les aides financières liées à un objet sont accordées pour des mesures selon
 de la loi lorsqu’un projet répond aux exigences de l’art. 15 et:
 a.
 
-18
-
 que sa réalisation est d’intérêt national et d’une grande importance pour la
 politique énergétique de la Confédération, ou
-
-730.01
-
-Ordonnance
 
 b.
 
 qu’il est situé sur le territoire de plusieurs cantons.
 
+Art. 16a70
+
+Contributions globales pour les informations et les conseils,
+ainsi que pour la formation et le perfectionnement
+
+1 Des contributions globales sont accordées en faveur des programmes des cantons
+
+visant à soutenir les mesures conformes aux art. 10 et 11 de la loi, lorsque le canton
+en question:
+a.
+
+possède une base légale pour le soutien d’au moins une mesure conforme
+aux art. 10 et 11 de la loi;
+
+b.
+
+dispose d’un programme cantonal et libère un crédit financier correspondant,
+et
+
+c.
+
+ne perçoit pas de contributions globales conformément à l’art. 15 de la loi
+pour des programmes portant sur des mesures de ce genre.
+
+2 Des contributions globales peuvent notamment être accordées pour:
+
+a.
+
+la documentation, le travail de relations publiques;
+
+b.
+
+les expositions, les manifestations, les concours;
+
+c.
+
+les cours et les formations;
+
+d.
+
+les conseils relatifs à des objets et des processus, les analyses.
+
+3 Les projets individuels des cantons ne reçoivent un soutien que dans des cas excep-
+
+tionnels.
+4 Des
+
+contributions globales sont également accordées aux programmes réalisés
+conjointement par plusieurs cantons.
+
+5 Les contributions globales ne peuvent dépasser le crédit libéré par le canton.
+
+70
+
+26
+
+Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+
+730.01
+
+Ordonnance
+
+Art. 16b71
+
+Remboursement des soldes des contributions globales et
+obligation de faire rapport
+
+1 Les fonds qui n’ont pas été utilisés dans l’année doivent être remboursés à la
+
+Confédération. L’OFEN peut toutefois accepter leur report sur le programme de
+l’année suivante.
+2 Les cantons adressent à l’OFEN, pour le 31 mars de l’année suivante, un rapport
+
+relatif à l’exécution de leur programme, qui donne des renseignements appropriés
+sur:
+a.
+
+le nombre et la nature des mesures réalisées ainsi que les moyens financiers
+engagés dans ce cadre;
+
+b.
+
+les moyens financiers non utilisés ainsi que le solde éventuel de la contribution fédérale à reporter sur l’année suivante.
+
+3 Si l’OFEN le demande, la documentation relative au rapport doit être mise à sa
+
+disposition.
 Art. 17
 
-Contributions globales
+Contributions globales pour l’utilisation de l’énergie et des rejets de
+chaleur72
 
 1 Des contributions globales sont accordées en faveur des programmes des cantons
 
@@ -1305,19 +1906,41 @@ c.
 
 ne soumet pas l’autorisation des mesures selon l’art. 13 de la loi à des conditions exagérément sévères.
 
-2 …36
-3 Des contributions globales sont également accordées aux cantons qui s’associent à
+2 …73
+3 Des
 
-d’autres dans l’exécution d’un programme commun.
+contributions globales sont également accordées aux programmes réalisés
+conjointement par plusieurs cantons. 74
+
 4 Les cantons adressent à l’OFEN, pour le 31 mars de l’année suivante, un rapport
 
 relatif à l’exécution de leur programme, qui donne des renseignements appropriés
-sur:37
+sur:75
 a.
+
+71
+72
+73
+74
+75
 
 les économies d’énergie attendues et réalisées grâce au programme ainsi que
 la part des énergies renouvelables et de la récupération de chaleur dans la
 consommation d’énergie;
+Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Abrogé par le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
+
+27
+
+730.01
+
+Energie
 
 b.
 
@@ -1336,7 +1959,7 @@ les moyens financiers non utilisés ainsi que le solde éventuel de la contribut
 
 5 Si l’OFEN le demande, la documentation relative au rapport doit être mise à sa disposition.
 
-Section 2a38 Couverture des risques
+Section 2a76 Couverture des risques
 Art. 17a
 
 Principe
@@ -1344,22 +1967,6 @@ Principe
 1 Une caution peut être accordée pour la couverture des risques d’une installation
 
 géothermique si celle-ci remplit les exigences fixées dans l’appendice 1.6.
-36
-37
-38
-
-Abrogé par le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
-Introduite par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité en vigueur depuis le 1er janv. 2009 , à l’exception de l’art. 17c al. 1 qui entre en
-vigueur le 1er mai 2008 (RO 2008 1223).
-
-19
-
-730.01
-
-Energie
-
 2 La société nationale du réseau de transport verse la caution si les forages et les
 
 essais visés à l’appendice 1.6 sont qualifiés d’échec total ou partiel.
@@ -1377,33 +1984,38 @@ auprès de la société nationale du réseau de transport.
 
 société nationale du réseau de transport et pour accompagner le projet. Le groupe
 peut faire appel à d’autres experts pour l’exécution de ses tâches.
-3 Les
+3 Les exigences relatives à la requête, à la procédure, aux tâches du groupe d’experts
 
-exigences relatives à la requête, à la procédure et aux tâches du groupe
-d’experts sont régies par l’appendice 1.6.
-
+et à une éventuelle restitution sont régies par l’appendice 1.6. 77
 4 La société nationale du réseau de transport est tenue d’annoncer immédiatement à
 
 l’OFEN les demandes d’octroi d’une caution pour la couverture des risques, les
 obligations et les pertes nées de tels cautionnements ainsi que les installations réalisées.
-Art. 17c
 
-Supplément pour pertes liées aux cautions
+76
 
-1 L’OFEN fixe chaque année à l’avance le supplément sur les coûts de transport des
+77
 
-réseaux à haute tension perçu en vertu de l’art. 15b, al. 1, let. c, de la loi. Il prend en
-compte les installations prévues ou réalisées pour l’exploitation de la géothermie
-ainsi que les coûts d’exécution.
-2 La société nationale du réseau de transport perçoit le supplément auprès des ges-
+28
 
-tionnaires de réseau au moins une fois par trimestre.
-3 Elle tient un compte séparé des suppléments. Les moyens financiers qui s’y trou-
+Introduite par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
+électricité en vigueur depuis le 1er janv. 2009 , à l’exception de l’art. 17c al. 1 qui entre en
+vigueur le 1er mai 2008 (RO 2008 1223).
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
 
-vent sont porteurs d’intérêts aux conditions usuelles du marché pour les placements
-sans risque.
+730.01
 
-Section 2b39
+Ordonnance
+
+Art. 17c78
+
+Supplément pour pertes résultant de cautions
+
+Le calcul du supplément visé à l’art. 15b, al. 1, let. c, de la loi doit prendre en compte les installations prévues et réalisées pour l’exploitation de la géothermie ainsi que
+les coûts d’exécution.
+
+Section 2b79
 Indemnisation de mesures d’assainissement dans le cas de centrales
 hydroélectriques
 Art. 17d
@@ -1412,26 +2024,11 @@ Procédure
 
 1 Pour des mesures prises en vertu de l’art. 83a de la loi fédérale du 24 janvier 1991
 
-sur la protection des eaux (LEaux)40 ou selon l’art. 10 de la loi fédérale du 21 juin
-1991 sur la pêche (LFSP)41, le détenteur d’une centrale hydroélectrique peut adres39
-40
-41
-
-20
-
-Introduite par le ch. 2 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
-1er juin 2011 (RO 2011 1955).
-RS 814.20
-RS 923.0
-
-730.01
-
-Ordonnance
-
-ser une demande de remboursement des coûts à l’autorité cantonale compétente.
+sur la protection des eaux (LEaux)80 ou selon l’art. 10 de la loi fédérale du 21 juin
+1991 sur la pêche (LFSP)81, le détenteur d’une centrale hydroélectrique peut adresser une demande de remboursement des coûts à l’autorité cantonale compétente.
 Cette demande doit être présentée avant le début des travaux de construction ou la
 préparation d’acquisitions d’une certaine importance (art. 26, al. 1, de la LF du
-5 oct. 1990 sur les aides financières et les indemnités, LSu42). Les conditions requises sont régies par l’appendice 1.7, ch. 1.
+5 oct. 1990 sur les aides financières et les indemnités, LSu82). Les conditions requises sont régies par l’appendice 1.7, ch. 1.
 2 L’autorité cantonale transmet la demande, assortie de son avis, à l’Office fédéral
 
 de l’environnement (OFEV). L’OFEV établit, d’entente avec l’autorité cantonale,
@@ -1452,36 +2049,40 @@ mesures. Les coûts imputables sont régis par l’appendice 1.7, ch. 3.
 cantonale compétente évalue la liste des coûts effectifs quant à
 l’imputabilité des coûts faisant l’objet de la demande d’indemnisation et la transmet,
 assortie de son avis, à l’OFEV. L’OFEV examine la liste des coûts et établit,
-d’entente avec l’autorité cantonale compétente, une proposition concernant le montant de l’indemnisation, qu’il adresse à la société nationale du réseau de transport.
 
-7 La société nationale du réseau de transport notifie au détenteur de la centrale par
-une décision le montant de l’indemnité basé sur les coûts imputables.
-8 Au surplus, c’est le chapitre 3 de la LSu qui s’applique.
+78
+79
+80
+81
+82
 
-Art. 17e
-
-Supplément pour l’indemnisation du détenteur
-d’une centrale hydroélectrique
-
-1 Le supplément au sens de l’art. 15b, al. 1, let. d, de la loi se monte à 0,1 ct./kWh.
-Le produit du supplément, après déduction des frais d’exécution, sert à l’indemnisation du détenteur d’une centrale hydroélectrique.
-2 La société nationale du réseau de transport prélève le supplément au moins chaque
-
-trimestre auprès des exploitants du réseau.
-3 Elle tient un compte séparé des suppléments. Les moyens financiers qui s’y trou-
-
-vent sont porteurs d’intérêts aux conditions usuelles du marché pour les placements
-sans risque.
-
-42
-
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Introduite par le ch. 2 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
+1er juin 2011 (RO 2011 1955).
+RS 814.20
+RS 923.0
 RS 616.1
 
-21
+29
 
 730.01
 
 Energie
+
+d’entente avec l’autorité cantonale compétente, une proposition concernant le montant de l’indemnisation, qu’il adresse à la société nationale du réseau de transport.
+7 La société nationale du réseau de transport notifie au détenteur de la centrale par
+une décision le montant de l’indemnité basé sur les coûts imputables.
+8 Au surplus, c’est le chapitre 3 de la LSu qui s’applique.
+
+Art. 17e83
+
+Supplément pour l’indemnisation du détenteur
+d’une centrale hydroélectrique
+
+Le supplément au sens de l’art. 15b, al. 1, let. d, de la loi se monte à 0,1 ct./kWh. Le
+produit du supplément, après déduction des frais d’exécution, sert à l’indemnisation
+du détenteur d’une centrale hydroélectrique.
 
 Section 3
 
@@ -1514,25 +2115,18 @@ d.
 les coûts, avec indication des apports de tiers et des contributions attendues
 de la Confédération.
 
-2 Les requêtes des cantons relatives aux contributions globales doivent contenir tou-
+2 Les requêtes des cantons relatives aux contributions globales doivent contenir
 
-tes les données et tous les documents nécessaires à l’examen des conditions légales,
-en particulier:
+toutes les données et tous les documents nécessaires à l’examen des conditions
+légales, en particulier:
 a.
 
 une description du programme promotionnel cantonal et l’indication des
 bases légales correspondantes;
 
-b.43 le montant du crédit cantonal accordé ou proposé et de la contribution globale attendue de la Confédération;
-c.
+b.
 
-le cercle des bénéficiaires des aides financières et la part des aides financières réservées aux mesures privées;
-
-d.
-
-une brève description des effets attendus du programme dans les domaines
-énergétique et économique (économies d’énergie, production d’énergie,
-investissements, etc.)
+le montant du crédit cantonal accordé ou proposé. 84
 
 Art. 19
 
@@ -1541,8 +2135,22 @@ Dépôt des requêtes et avis des cantons
 1 Les requêtes financières liées à un objet doivent être présentées à l’OFEN au moins
 
 deux mois avant la mise en chantier ou l’exécution du projet.
-2 Les requêtes relatives aux contributions globales sont à adresser à l’OFEN au plus
 
+83
+84
+
+30
+
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+
+730.01
+
+Ordonnance
+
+2 Les requêtes relatives aux contributions globales sont à adresser à l’OFEN au plus
 tard pour le 31 octobre de l’année précédente.
 3 Lorsqu’une requête financière liée à un objet revêt une certaine signification politi-
 
@@ -1555,16 +2163,6 @@ Décision
 
 liées à un objet et sur les requêtes relatives aux contributions globales dans un délai
 de deux mois après réception des documents complets. Il n’existe aucun droit subjectif à une aide financière liée à un objet ni à une contribution globale.
-43
-
-22
-
-Nouvelle teneur selon le ch. I de l’O du 7 déc. 2001 (RO 2002 181).
-
-730.01
-
-Ordonnance
-
 2 Pour l’examen des requêtes d’aides financières liées à un objet et des requêtes
 
 relatives aux contributions globales, l’OFEN peut créer une commission consultative
@@ -1589,27 +2187,39 @@ Art. 21
 
 Exécution
 
-1 Les cantons exécutent l’art. 11a avec l’assistance de l’OFEN.44
-2
+1 Les cantons exécutent l’art. 11a avec l’assistance de l’OFEN.85
+2 L’OFEN exécute les autres dispositions de la présente ordonnance. Dans la mesure
 
-L’OFEN exécute les autres dispositions de la présente ordonnance. Dans la mesure
 du possible, l’exécution des art. 7 à 11 est intégrée aux procédures d’expertise et aux
 mesures exigées pour la commercialisation des installations, des véhicules et des
 appareils. Ce sont en particulier les dispositions relatives aux gaz d’échappement des
 installations et des véhicules.
-
 3 Les cantons et l’OFEN coordonnent l’exécution.
 
-Art. 21a45
+Art. 21a86
 
 Laboratoires d’essai et d’évaluation de la conformité
 
 1 Les laboratoires d’essai et d’évaluation de la conformité qui élaborent des rapports
 
 ou des attestations doivent:
+85
+86
+
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
+en électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
+Introduit par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
+(RO 2004 4709).
+
+31
+
+730.01
+
+Energie
+
 a.
 
-être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation46;
+être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation87;
 
 b.
 
@@ -1622,50 +2232,32 @@ c.
 2 Quiconque se fonde sur des documents émanant d’un laboratoire autre que ceux
 
 visés à l’al. 1 doit rendre vraisemblable que les méthodes appliquées par ledit laboratoire et ses qualifications satisfont aux exigences suisses (art. 18, al. 2, LETC).
-
-44
-45
-46
-
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
-en électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
-Introduit par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
-(RO 2004 4709).
-RS 946.512
-
-23
-
-730.01
 Art. 22
-
-Energie
 
 Contrôles subséquents et mesures
 
-1
+1 L’OFEN contrôle si le marquage de l’électricité, le calcul, le remboursement et
 
-L’OFEN contrôle si le marquage de l’électricité, le calcul, le remboursement et
 le report des coûts, de même que les installations et appareils mis en circulation,
 sont conformes à la présente ordonnance. A cet effet, il effectue des contrôles par
 échantillonnage et il examine la situation lorsqu’il y a des présomptions fondées
-d’irrégularités.47
-
+d’irrégularités.88
 2 L’OFEN est habilité en particulier à exiger les documents et informations nécessai-
 
 res ainsi qu’à prélever des échantillons et à organiser des contrôles en vue d’établir
 la preuve de la conformité, de contrôler les conditions de raccordement fixées pour
 les énergies fossiles et les énergies renouvelables ainsi que pour l’électricité issue
 d’agents renouvelables, et de vérifier les appels d’offres publics et la couverture des
-risques.48
+risques.89
 3 Au cas où la personne qui met en circulation les installations ou les appareils ne
 
 présenterait pas, ou ne présenterait pas dans leur intégralité, les documents exigés au
 terme du délai imparti par l’OFEN, ce dernier peut ordonner une expertise énergétique. La personne qui a mis en circulation l’objet en cause supporte les coûts de
 l’expertise.
-4 Lorsqu’il ressort des contrôles ou de l’expertise que les prescriptions de la présente ordonnance ont été violées, l’OFEN décide des mesures appropriées. Il peut
-interdire d’autres mises en circulation, ordonner le retrait, la mise sous séquestre ou
-la confiscation et publier les mesures ordonnées.
+4 Lorsqu’il ressort des contrôles ou de l’expertise que les prescriptions de la présente
 
+ordonnance ont été violées, l’OFEN décide des mesures appropriées. Il peut interdire
+d’autres mises en circulation, ordonner le retrait, la mise sous séquestre ou la confiscation et publier les mesures ordonnées.
 Art. 23
 
 Organisations privées
@@ -1673,21 +2265,15 @@ Organisations privées
 Lorsque la présente ordonnance n’en dispose pas autrement, les organisations privées auxquelles il est fait appel en vertu de la loi et de la présente ordonnance doivent se financer elles-mêmes. Dans le cadre de ses compétences d’exécution,
 l’OFEN peut assumer entièrement ou partiellement les coûts de certaines tâches
 convenues. Il applique les tarifs établis par la Confédération pour les experts et les
-mandataires.49
-2 La collaboration avec des organisations privées doit apporter à la Confédération et
+mandataires.90
+87
+88
+89
+90
 
-aux cantons des avantages techniques et financiers de même qu’un gain de temps,
-par rapport à une exécution conventionnelle.
-3 L’OFEN exerce la surveillance; il coordonne les activités des organisations privées
+32
 
-au bénéfice d’un mandat.
-
-47
-48
-49
-
-24
-
+RS 946.512
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
 en électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
@@ -1699,6 +2285,13 @@ en électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 
 Ordonnance
 
+2 La collaboration avec des organisations privées doit apporter à la Confédération et
+
+aux cantons des avantages techniques et financiers de même qu’un gain de temps,
+par rapport à une exécution conventionnelle.
+3 L’OFEN exerce la surveillance; il coordonne les activités des organisations privées
+
+au bénéfice d’un mandat.
 Art. 24
 
 Contenu du mandat de prestations
@@ -1759,70 +2352,63 @@ l’al. 2.
 
 nisations privées mandatées, les objectifs du mandat de prestations ne peuvent pas
 être atteints dans les délais, il peut résilier avec effet immédiat le contrat de prestations après un avertissement écrit resté sans effet.
-Art. 26
 
-Analyse des effets
-
-1 …50
-2 L’OFEN peut attribuer des mandats à des tiers dans le cadre de l’analyse des effets
-
-des mesures prévues par la loi et ses dispositions d’exécution.
-
-50
-
-Abrogé par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité, avec effet au 1er janv. 2009 (RO 2008 1223).
-
-25
+33
 
 730.01
 
 Energie
 
+Art. 26
+
+Analyse des effets
+
+1 …91
+2 L’OFEN peut attribuer des mandats à des tiers dans le cadre de l’analyse des effets
+
+des mesures prévues par la loi et ses dispositions d’exécution.
 3 Les cantons, les communes et les autres intéressés libèrent les données et les
 
 documents nécessaires à cette analyse.
 
 Chapitre 6
 
-Dispositions pénales51
+Dispositions pénales92
 
-Art. 2752
-Art. 2853
+Art. 2793
+Art. 2894
 
-…54
+…95
 
 Sera puni conformément à l’art. 28 de la loi quiconque aura, intentionnellement ou
-par négligence:55
+par négligence:96
 a.
 
 mis en circulation de façon illicite des installations et des appareils (art. 10);
 
-b.56 négligé d’indiquer ou indiqué de façon illicite (art. 11):
+b.97 négligé d’indiquer ou indiqué de façon illicite (art. 11):
 1. pour les installations, les véhicules et les appareils, la consommation
 d’énergie,
 2. pour les automobiles, en sus du ch. 1, les émissions de CO2 et les données concernant le filtre à particules pour le carburant diesel,
 3. pour les appareils mentionnés à l’art. 11, al. 1, let. b à d, en sus du ch. 1,
 les effets qui y sont mentionnés;
-c.57 négligé de remplir l’obligation de marquage (art. 1a);
-d.58 négligé de remplir l’obligation d’information (art. 1b);
-e.59 violé les prescriptions relatives à l’attestation d’origine (art. 1d);
-f.60 fourni, lors de la procédure d’annonce ou de décision, des indications incorrectes ou incomplètes qui étaient essentielles pour l’évaluation du projet
-(art. 3g et 17b);
+c.98 négligé de remplir l’obligation de marquage (art. 1a);
+d.99 négligé de remplir l’obligation d’information (art. 1b);
 
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
+91
+92
+93
+94
+95
+96
+97
+98
+99
 
-26
+34
 
+Abrogé par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
+électricité, avec effet au 1er janv. 2009 (RO 2008 1223).
 Nouvelle teneur selon le ch. 2 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments de
 l’OFEN, en vigueur depuis le 1er janv. 2007 (RO 2006 4889).
 Abrogé par le ch. 2 de l’annexe 2 à l’O du 22 nov. 2006 sur les émoluments de l’OFEN,
@@ -1837,17 +2423,16 @@ Introduite par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv.
 (RO 2004 4709).
 Introduite par le ch. I de l’O du 10 nov. 2004, en vigueur depuis le 1er janv. 2005
 (RO 2004 4709).
-Introduite par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
-Introduite par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 
 730.01
 
 Ordonnance
 
-g.61 violé une obligation d’annoncer (art. 1f, 3p et art. 17b, al. 4).
-Art. 28a62
+e.100 violé les prescriptions relatives à la garantie d’origine101 (art. 1d);
+f.102 fourni, lors de la procédure d’annonce ou de décision, des indications incorrectes ou incomplètes qui étaient essentielles pour l’évaluation du projet
+(art. 3g et 17b);
+g.103 violé une obligation d’annoncer (art. 1f, 3p et art. 17b, al. 4).
+Art. 28a104
 
 Modification des appendices 1.1 à 1.6
 
@@ -1857,15 +2442,15 @@ Chapitre 7
 
 Dispositions finales
 
-Art. 2963
+Art. 29105
 
 Dispositions transitoires concernant la modification du 14 mars 2008
 
-1 Les art. 1, let. a à f et h, 2 à 5 et 5a, al. 1, de l’ordonnance sur l’énergie, dans sa
+1 Les art. 1, let. a à f et h, 2 à 5 et 5a, al. 1, de l’ordonnance sur l’énergie dans sa
 
-version du 7 décembre 199864, ainsi que les art. 1d, al. 2, 6 et 7, 1g, 3b, al. 2, 3k
-et 3q de la présente ordonnance s’appliquent par analogie aux contrats existants
-visés à l’art. 28a, al. 1, de la loi.
+version du 7 décembre 1998106, ainsi que les art. 1d, al. 1, 5 et 6, 1g, 3b, al. 2, 3k, 3q
+et 22 de la présente ordonnance s’appliquent par analogie aux contrats existants
+visés à l’art. 28a, al. 1, de la loi. 107
 2 Pour les installations visées à l’art. 28a, al. 1, de la loi, la société nationale du
 
 réseau de transport rembourse chaque trimestre aux gestionnaires de réseau les
@@ -1874,6 +2459,42 @@ surcoûts visés à l’art. 5a, al. 1, de l’ordonnance sur l’énergie, dans
 l’art. 12, al. 2 de la présente ordonnance. Si les moyens financiers du fonds mentionné à l’art. 3k de la présente ordonnance ne suffisent pas pour rembourser les
 surcoûts, on procède à un versement partiel durant l’année en cours. La différence
 est versée l’année suivante.
+
+100
+101
+
+102
+103
+104
+105
+
+106
+107
+
+Introduite par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
+Nouvelle expression selon le ch. I de l’O du 17 août 2011, en vigueur depuis le
+1er oct. 2011 (RO 2011 4067). Il a été tenu compte de cette modification dans tout le
+présent texte.
+Introduite par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
+Introduite par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
+Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
+électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
+en électricité, en vigueur depuis le 1er janv. 2009, à l’exception des al. 4 et 5 qui entrent
+en vigueur le 1er mai 2008 (RO 2008 1223).
+RO 1999 207
+Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+
+35
+
+730.01
+
+Energie
+
 3 Les conditions prévues aux art. 3 à 3q et à l’art. 6 de la présente ordonnance
 
 s’appliquent aux installations au bénéfice de contrats existants au sens de l’art. 2,
@@ -1897,40 +2518,28 @@ positive pourra vraisemblablement être prise d’ici au 31 décembre 2008.
 
 bre 2008 le supplément sur les coûts de transport des réseaux à haute tension visé à
 l’art. 3j, al. 1, l’art. 5, al. 1, et l’art. 17c, al. 1.
-61
-62
-63
-
-64
-
-Introduite par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
-Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
-Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement
-en électricité, en vigueur depuis le 1er janv. 2009, à l’exception des al. 4 et 5 qui entrent
-en vigueur le 1er mai 2008 (RO 2008 1223).
-RO 1999 207
-
-27
-
-730.01
-
-Energie
-
 6 La Commission de l’électricité prévue à l’art. 21 de la loi du 23 mars 2007 sur
 
-l’approvisionnement en électricité65 statue sur les litiges relatifs aux conditions de
+l’approvisionnement en électricité108 statue sur les litiges relatifs aux conditions de
 raccordement pour les installations de production d’énergie et aux suppléments sur
 les coûts de transport visés à l’art. 7 de la loi, dans sa version du 26 juin 1998, au
 sujet desquels aucune autorité cantonale de première instance n’aura encore statué
 au premier janvier 2009.
-Art. 29a66
+Art. 29a109
 
 Disposition transitoire concernant la modification du 4 mai 2011
 
 Le supplément sur les coûts de transport des réseaux à haute tension au sens de
 l’art. 17e sera prélevé à partir de 2012.
+Art. 29b110
+
+Dispositions transitoires concernant la modification du 17 août 2011
+
+Pour l’électricité qui n’a pas été injectée conformément à l’art. 7a de la loi ou sur la
+base de contrats entre producteurs et gestionnaires de réseau dans le cadre de
+l’augmentation des capacités selon l’art. 7b de la loi, l’obligation visée à l’art. 1d,
+al. 2, concernant l’enregistrement et la garantie d’origine ne s’applique qu’à compter
+du 1er janvier 2013.
 Art. 30
 
 Abrogation du droit en vigueur
@@ -1938,14 +2547,30 @@ Abrogation du droit en vigueur
 Sont abrogées:
 a.
 
-l’ordonnance du 22 janvier 1992 sur l’énergie67;
+108
+109
+
+l’ordonnance du 22 janvier 1992 sur l’énergie111;
+
+RS 734.7
+Introduit par le ch. 2 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
+1er juin 2011 (RO 2011 1955).
+110 Introduit par le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+111 [RO 1992 397, 1993 818 2366, 1994 1168 1839, 1995 2760, 1996 2243 ch. I 64]
+
+36
+
+730.01
+
+Ordonnance
 
 b.
 
 l’ordonnance du 18 décembre 1995 sur la réduction de la consommation
-spécifique de carburant des automobiles68;
+spécifique de carburant des automobiles112;
 
-c.69 l’appendice 3.3, au 31 décembre 2008.
+c.113 l’appendice 3.3, au 31 décembre 2008.
 Art. 31
 
 Entrée en vigueur
@@ -1955,37 +2580,28 @@ Entrée en vigueur
 1999.
 2 L’art. 17 entre en vigueur le 1er janvier 2000.
 
-65
-66
-67
-68
-69
+112
+113
 
-28
-
-RS 734.7
-Introduit par le ch. 2 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
-1er juin 2011 (RO 2011 1955).
-[RO 1992 397, 1993 818 2366, 1994 1168 1839, 1995 2760, 1996 2243 ch. I 64]
 [RO 1996 108, 1998 1796 art. 1 ch. 10]
 Introduite par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
 
+37
+
 730.01
 
-Ordonnance
+Energie
 
-Appendice 1.170
+Appendice 1.1114
 (art. 3, 3a, 3b, 3d, 3g, 3h et 22, al. 2)
 
 Conditions de raccordement pour les petites centrales
 hydrauliques
 1
-
-Définition des installations
-
 1.1
 
+Définition des installations
 Dispositions générales
 Petite centrale hydraulique: tout aménagement technique autonome destiné à
 produire de l’électricité à partir de la force hydraulique en un lieu déterminé,
@@ -1994,46 +2610,24 @@ Les centrales de dotation sont considérées comme des installations indépendan
 
 1.2
 
-Installations rénovées ou considérablement agrandies
+Installations notablement agrandies ou rénovées
 
 1.2.1
 
-Sont réputées rénovées ou considérablement agrandies au sens de l’art. 3a,
-let. b, les installations:
-a. qui augmentent leur production d’électricité d’au moins 20 % par rapport à la moyenne des deux dernières années d’exploitation complètes
-précédant le 1er janvier 2006; ou
-b. qui ont cessé d’être exploitées avant le 1er janvier 2006 et qui, lorsqu’elles reprennent leur activité, augmentent leur production d’électricité d’au moins 10 % par rapport aux deux dernières années
-d’exploitation complètes ayant précédé la cessation de leur exploitation.
+L’augmentation de la production d’électricité selon l’art. 3a, al. 2, doit
+atteindre au moins 20 %.
 
 1.2.2
 
-Les mesures prises en vertu de l’art. 83a LEaux71 ou de l’art. 10 LFSP72 ne
-sont pas considérées comme de nouveaux investissements au sens de
-l’art. 3a, let. a.
+Les mesures visées à l’art. 83a LEaux115 ou à l’art. 10 LFSP116 n’ont pas
+valeur de nouveaux investissements au sens de l’art. 3a, al, 1, let. a.
 
 1.3
 
 Exigences minimales
-L’OFEN peut définir des exigences écologiques et énergétiques minimales
-par voie de directive.
-
-70
-
-71
-72
-
-Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité (RO 2008 1223). Nouvelle teneur selon le ch. I de l’O du DETEC
-du 2 fév. 2010 (RO 2010 809). Mise à jour selon le ch. 2 de l’annexe à l’O du 4 mai 2011,
-en vigueur depuis le 1er juin 2011 (RO 2011 1955).
-RS 814.20
-RS 923.0
-
-29
-
-730.01
-
-Energie
+L’OFEN peut définir des exigences écologiques minimales et des exigences
+énergétiques minimales par voie de directive. La période d’évaluation est de
+trois mois pour les premières et d’une année civile pour les dernières.
 
 2
 
@@ -2042,13 +2636,27 @@ Catégories
 Les catégories sont intégrées dans le calcul selon le ch. 3.
 
 3
-
-Calcul de la rétribution
-
 3.1
 
-La rétribution se compose d’une rétribution de base et de bonus. Plusieurs
-bonus peuvent être alloués.
+114
+
+Calcul de la rétribution
+Le taux de rétribution se compose d’une rétribution de base et de bonus.
+Plusieurs bonus peuvent être alloués.
+
+Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
+électricité (RO 2008 1223). Nouvelle teneur selon le ch. I de l’O du DETEC
+du 2 fév. 2010 (RO 2010 809). Mise à jour selon le ch. 2 de l’annexe à l’O du 4 mai 2011,
+(RO 2011 1955) et le ch. II de l’O du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
+115 RS 814.20
+116 RS 923.0
+
+38
+
+730.01
+
+Ordonnance
 
 3.2
 
@@ -2062,8 +2670,6 @@ tranches suivantes:
 3.3
 
 3.4
-
-30
 
 Classe de puissance
 (kW)
@@ -2110,17 +2716,18 @@ n’existe aucun droit à un bonus d’aménagement des eaux. Si cette part est
 supérieure à 50 %, le droit au bonus complet est donné. Entre 20 % et 50 %,
 le calcul repose sur une interpolation linéaire selon le graphique ci-dessous.
 Le bonus est calculé selon une pondération sur la base des tranches au sens
-
-730.01
-
-Ordonnance
-
 du ch. 3.2. L’OFEN précise dans une directive quelles mesures donnent droit
 à un bonus d’aménagement des eaux. Les mesures selon l’art. 83a LEaux ou
 selon l’art. 10 LFSP ne sont pas imputables pour le bonus.
 Les centrales de dotation n’ont pas droit à ce bonus.
 
+39
+
+730.01
+
 Droit à un bonus d’aménagement des eaux [en %]
+
+Energie
 
 100
 90
@@ -2176,29 +2783,23 @@ des eaux (ct./kWh)
 3
 2,5
 
-La rétribution effective est fixée par année civile en fonction de l’électricité
-enregistrée au point d’injection. La quantité d’électricité (production nette) à
-enregistrer correspond à la différence entre l’électricité produite directement
-à la génératrice (production brute) et la consommation propre de l’installation produisant l’énergie (alimentation auxiliaire). L’enregistrement se fait
-en mesurant directement la quantité d’électricité ou en la calculant à l’aide
-de valeurs mesurées.
-Les points suivants sont déterminants pour fixer la rétribution effective:
-a. jusqu’à la fin de la première année civile complète d’exploitation de
-l’installation, la rétribution effective est fixée en fonction de la production d’électricité attendue visée au ch. 5.1, let. c;
-b. lors des années civiles suivantes, la rétribution effective est fixée en
-fonction de la production effective de l’année précédente.
+Le taux de rétribution est fixé par année civile sur la base de la puissance
+équivalente selon les ch. 3.1 à 3.4 et 3.6.
+La quantité d’électricité (production nette) à enregistrer correspond à la
+différence entre l’électricité produite directement à la génératrice (production brute) et la consommation propre de l’installation produisant l’énergie
+(alimentation auxiliaire). L’enregistrement se fait en mesurant directement la
+quantité d’électricité ou en la calculant à l’aide de valeurs mesurées.
+Le décompte relatif à la rétribution se fait à la fin de l’année civile sur la
+base du taux de rétribution pour l’année concernée et de l’électricité enregistrée. Les éventuels versements partiels préalables sont effectués sur la base
+du taux de rétribution de l’année précédente, et pour les installations qui ne
+sont pas en service depuis une année civile complète sur la base des valeurs
+de planification du ch. 5.1.
 
 3.6
 
-La rétribution maximale, bonus compris, est de 35 ct./kWh.
-
-31
-
-730.01
-
 4
 
-Energie
+Le taux de rétribution maximum, bonus compris, est de 35 ct./kWh.
 
 Réduction annuelle, durée de rétribution
 
@@ -2208,9 +2809,13 @@ La réduction annuelle est de 0 %.
 
 4.2
 
-La durée d’amortissement et la durée de rétribution sont de 25 ans. La durée
-de rétribution débute à la mise en service de l’installation et se termine au
-31 décembre suivant la fin de la durée d’amortissement.
+La durée de rétribution est de 25 ans.
+
+40
+
+730.01
+
+Ordonnance
 
 5
 5.1
@@ -2233,33 +2838,19 @@ i. coûts d’investissement totaux du projet, ventilés selon les principales
 composantes; il faut en particulier présenter séparément les coûts
 d’investissement de l’aménagement des eaux (y compris les conduites
 sous pression);
-j. emplacement de l’installation.
+j. emplacement de l’installation;
+k. catégorie de producteur.
 
 5.2
 
 Communication de l’avancement du projet
-Quatre ans au plus tard après l’annonce, l’avancement du projet doit faire
-l’objet d’une communication. Celle-ci comprend au minimum les éléments
-suivants:
-a. permis de construire, concession;
-b. prise de position du gestionnaire de réseau concernant l’annonce visée à
-l’art. 3i;
-c. modifications éventuelles par rapport au ch. 5.1;
-d. date prévue de mise en service.
-
-32
-
-730.01
-
-Ordonnance
+Quatre ans au plus tard après la notification de la décision positive, l’avancement du projet doit faire l’objet d’une communication. Celle-ci comprend
+au minimum les éléments suivants:
 
 5.3
 
 Avis de mise en service
-L’avis de mise en service est transmis au plus tard six ans après l’annonce. Il
-comprend au moins les éléments suivants:
-a. date de mise en service;
-b. modifications éventuelles par rapport au ch. 5.1.
+L’avis de mise en service est transmis au plus tard six ans après la notification de la décision positive. Il comprend au moins les éléments suivants:
 
 6
 
@@ -2275,14 +2866,13 @@ du 2 février 2010
 L’exploitant qui a reçu avant le 1er janvier 2010 une rétribution selon le présent
 appendice ou une décision positive concernant l’installation doit enregistrer la
 production nette visée au ch. 3.5 à partir du 1er janvier 2011 seulement.
-
-33
+41
 
 730.01
 
 Energie
 
-Appendice 1.273
+Appendice 1.2117
 (art. 3a, 3b, 3d, 3g, 3h, et 22, al. 2)
 
 Conditions de raccordement pour le photovoltaïque
@@ -2299,9 +2889,9 @@ autonomes en ce qui concerne la rétribution.
 
 1.2
 
-Installations rénovées ou considérablement agrandies
-Sont réputées rénovées ou considérablement agrandies au sens de l’art. 3a,
-let. b, les installations qui, par rapport aux cinq dernières années d’exploitation complètes, augmentent d’au moins 50 % leur production d’électricité.
+Installations notablement agrandies ou rénovées
+L’augmentation de la production d’électricité selon l’art. 3a, al. 2, doit
+atteindre au moins 50 %.
 
 2
 2.1.
@@ -2326,13 +2916,15 @@ Installations intégrées dans les constructions et qui remplissent une double
 fonction, par exemple modules photovoltaïques substitués à des tuiles ou des
 éléments de façade, modules intégrés dans les murs anti-bruit.
 
-73
+117
 
-34
+42
 
 Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité (RO 2008 1223). Nouvelle teneur selon le ch. I de l’O du DETEC
-du 2 fév. 2010 (RO 2010 809). Mise à jour selon le ch. II de l’O du 10 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6125).
+du 2 fév. 2010 (RO 2010 809). Mise à jour selon le ch. II des O du 10 déc. 2010
+(RO 2010 6125) et du 17 août 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4067).
 
 730.01
 
@@ -2465,7 +3057,7 @@ Les taux de rétribution pour 2010 s’appliquent aussi aux installations pour
 lesquelles les exploitants ont reçu une décision positive avant le 1er février
 2010. Par ailleurs, le taux de réduction selon le ch. 4.1 s’applique.
 
-35
+43
 
 730.01
 
@@ -2481,8 +3073,7 @@ Les taux de rétribution visés aux ch. 3.1 et 3.2 pour les nouvelles installati
 
 4.2
 
-La durée d’amortissement et de rétribution est de 25 ans. La durée de rétribution débute à la mise en service de l’installation et se termine au
-31 décembre suivant la fin de la durée d’amortissement.
+La durée de rétribution est de 25 ans.
 
 5
 5.1
@@ -2495,28 +3086,27 @@ b. puissance nominale;
 c. production annuelle attendue;
 d. accord des propriétaires fonciers;
 e. date prévue de mise en service;
-f. emplacement de l’installation.
+f. emplacement de l’installation;
+g. catégorie de producteur.
 
 5.2
 
 Communication de l’avancement du projet
-Six mois au plus tard après l’annonce, l’avancement du projet doit faire
-l’objet d’une communication. Celle-ci comprend au minimum les éléments
-suivants:
-a. permis de construire, si nécessaire;
-b. prise de position du gestionnaire de réseau concernant l’annonce visée à
-l’art. 3i;
-c. modifications éventuelles par rapport au ch. 5.1.
+Douze mois au plus tard après la notification de la décision positive,
+l’avancement du projet doit faire l’objet d’une communication. Celle-ci
+comprend au minimum les éléments suivants:
 
 5.3
 
 Avis de mise en service
-L’avis de mise en service est transmis dans un délai maximal de 24 mois à
-compter de l’annonce, pour les installations intégrées, et dans un délai
-maximal de 15 mois à compter de l’annonce pour toutes les autres installations. Cet avis comprend au minimum les éléments suivants:
+L’avis de mise en service est transmis dans un délai maximal de 24 mois
+après la notification de la décision positive. Cet avis comprend au minimum
+les éléments suivants:
 a. date de mise en service;
 b. procès-verbal de reprise, comprenant un descriptif technique détaillé;
-c. modifications éventuelles par rapport au ch. 5.1.
+c. modifications éventuelles par rapport au ch. 5.1;
+d. pour les installations intégrées: photos du générateur solaire sur lesquelles, d’une part, la surface globale et, d’autre part, les bordures latérales
+sont visibles.
 
 6
 
@@ -2525,7 +3115,7 @@ Données d’exploitation
 L’exploitant de l’installation doit fournir à l’OFEN, sur demande, la possibilité de
 consulter les données d’exploitation de l’installation.
 
-36
+44
 
 730.01
 
@@ -2540,13 +3130,13 @@ L’exploitant ayant déjà reçu avant le 1er janvier 2010 une rétribution sel
 appendice ou une décision positive concernant son installation doit enregistrer la
 production nette conformément au ch. 3.4 seulement à partir du 1er janvier 2011.
 
-37
+45
 
 730.01
 
 Energie
 
-Appendice 1.374
+Appendice 1.3118
 (art. 3a, 3b, 3d, 3g, 3h, et 22, al. 2)
 
 Conditions de raccordement pour l’énergie éolienne
@@ -2561,11 +3151,9 @@ est réputée installation autonome.
 
 1.2
 
-Installations rénovées ou considérablement agrandies
-Sont réputées rénovées ou considérablement agrandies au sens de l’art. 3a,
-let. b, les installations qui, comparées à la moyenne des deux dernières
-années d’exploitation complètes précédant le 1er janvier 2006, augmentent
-leur production d’électricité d’au moins 20 %.
+Installations notablement agrandies ou rénovées
+L’augmentation de la production d’électricité selon l’art. 3a, al. 2, doit
+atteindre au moins 20 %.
 
 2
 2.1
@@ -2587,13 +3175,13 @@ Calcul de la rétribution
 
 3.1
 
-La rétribution de l’électricité produite par les petites éoliennes est de
+Le taux de rétribution de l’électricité produite par les petites éoliennes est de
 20 ct./kWh pendant toute la durée de rétribution.
 
 3.2
 
-La rétribution de l’électricité produite par les grandes éoliennes est de
-20 ct./kWh pendant cinq ans à dater de leur mise en service régulière.
+Le taux de rétribution de l’électricité produite par les grandes éoliennes est
+de 20 ct./kWh pendant cinq ans à dater de leur mise en service régulière.
 
 3.3
 
@@ -2601,13 +3189,14 @@ Au terme de ces cinq ans, la production d’électricité moyenne (rendement
 effectif) est comparée de la manière suivante au rendement de référence de
 ces installations tel que défini au ch. 3.4:
 
-74
+118
 
-38
+46
 
 Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité (RO 2008 1223). Nouvelle teneur selon le ch. I de l’O du DETEC
-du 2 fév. 2010, en vigueur depuis le 1er janv. 2010 (RO 2010 809).
+du 2 fév. 2010 (RO 2010 809). Mise à jour selon le ch. II de l’O du 17 août 2011,
+en vigueur depuis le 1er oct. 2011 (RO 2011 4067).
 
 Ordonnance
 
@@ -2615,10 +3204,12 @@ Ordonnance
 
 a.
 
-si le rendement effectif atteint ou dépasse 150 % du rendement de référence, la rétribution est immédiatement abaissée à 17 ct./kWh jusqu’à la
-fin de la durée de rétribution;
-si le rendement effectif est inférieur à 150 % du rendement de référence, la rétribution de 20 ct./kWh est prolongée de deux mois par tranche de 0,75 % de l’écart entre le rendement effectif et 150 % du rendement de référence; la rétribution est ensuite de 17 ct./kWh jusqu’à la fin
-de la durée de rétribution.
+si le rendement effectif atteint ou dépasse 150 % du rendement de référence, le taux de rétribution est immédiatement abaissé à 17 ct./kWh
+jusqu’à la fin de la durée de rétribution;
+si le rendement effectif est inférieur à 150 % du rendement de référence, la rétribution de 20 ct./kWh est prolongée de deux mois par tranche
+de 0,75 % de l’écart entre le rendement effectif et 150 % du rendement
+de référence; le taux de rétribution est ensuite de 17 ct./kWh jusqu’à la
+fin de la durée de rétribution.
 
 b.
 
@@ -2648,14 +3239,11 @@ Réduction annuelle, durée de rétribution
 
 4.1
 
-Les taux de rétribution des nouvelles installations visées aux ch. 3.1, 3.2 et
-3.3 diminuent à partir de 2013 de 1,5 % par an.
+La réduction annuelle est de 0 %.
 
 4.2
 
-La durée d’amortissement et la durée de rétribution sont de 20 ans. La durée
-de rétribution débute à la mise en service de l’installation et se termine au
-31 décembre suivant la fin de la durée d’amortissement.
+La durée de rétribution est de 20 ans.
 
 5
 5.1
@@ -2667,24 +3255,20 @@ a. site de l’installation, y compris l’indication de son altitude au-dessus 
 niveau de la mer;
 b. accord des propriétaires fonciers;
 c. puissance nominale;
+d. production annuelle attendue;
+e. date prévue de mise en service;
+f. catégorie de producteur.
 
-39
+47
 
 730.01
+5.2
 
 Energie
 
-d.
-e.
-5.2
-
-production annuelle attendue;
-date prévue de mise en service.
-
 Communication de l’avancement du projet
-Quatre ans au plus tard après l’annonce, l’avancement du projet doit faire
-l’objet d’une communication. Celle-ci comprend au minimum les éléments
-suivants:
+Quatre ans au plus tard après la notification de la décision positive, l’avancement du projet doit faire l’objet d’une communication. Celle-ci comprend
+au minimum les éléments suivants:
 a. permis de construire;
 b. prise de position du gestionnaire de réseau concernant l’annonce visée à
 l’art. 3i;
@@ -2693,8 +3277,7 @@ c. modifications éventuelles par rapport au ch. 5.1.
 5.3
 
 Avis de mise en service
-L’avis de mise en service est transmis au plus tard sept ans après l’annonce.
-Il comprend au moins les éléments suivants:
+L’avis de mise en service est transmis au plus tard sept ans après la notification de la décision positive. Il comprend au moins les éléments suivants:
 a. désignation du type d’installation;
 b. puissance électrique nominale;
 c. hauteur du moyeu;
@@ -2717,13 +3300,13 @@ L’exploitant ayant déjà reçu avant le 1er janvier 2010 une rétribution sel
 appendice ou une décision positive concernant son installation doit enregistrer la
 production nette conformément au ch. 3.5 seulement à partir du 1er janvier 2011.
 
-40
+48
 
 730.01
 
 Ordonnance
 
-Appendice 1.475
+Appendice 1.4119
 (art. 3a, 3b, 3d, 3g, 3h, et 22, al. 2)
 
 Conditions de raccordement pour les installations géothermiques
@@ -2746,7 +3329,8 @@ l’énergie.
 1.3
 
 Les installations géothermiques doivent présenter les taux d’utilisation
-globaux minimaux indiqués dans le graphique suivant:
+globaux minimaux indiqués dans le graphique suivant au plus tard à compter
+du début de la troisième année civile complète suivant la mise en service:
 Exigence minimale quant au taux d'utilisation annuel
 
 Taux d'utilisation de la chaleur [%]
@@ -2774,38 +3358,32 @@ Taux d'utilisation de la chaleur [%]
 
 Taux d'utilisation de l'électricité [%]
 
-Le taux d’utilisation global se rapporte à l’énergie mesurée en une année à la
-tête de forage.
+La période d’évaluation déterminante pour établir le taux d’utilisation global
+est l’année civile complète; il se rapporte à l’énergie mesurée en une année à
+la tête de forage.
 Taux d’utilisation de la chaleur = chaleur utilisée totale/énergie à la tête de
 forage
 Taux d’utilisation de l’électricité = électricité utilisée totale/énergie à la tête
 de forage
 
-75
+119
 
 Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité (RO 2008 1223). Nouvelle teneur selon le ch. I de l’O du DETEC
-du 2 fév. 2010, en vigueur depuis le 1er janv. 2010 (RO 2010 809).
+du 2 fév. 2010 (RO 2010 809). Mise à jour selon le ch. II de l’O du 17 août 2011,
+en vigueur depuis le 1er oct. 2011 (RO 2011 4067).
 
-41
+49
 
 730.01
+1.4
 
 Energie
 
-Si l’installation présente, pendant une année civile ou pendant deux années
-civiles consécutives, un taux d’utilisation global inférieur de plus de 20 % au
-taux d’utilisation global requis dans des conditions d’exploitation normales,
-le droit à une rétribution couvrant les coûts s’éteint jusqu’à ce que le taux
-d’utilisation global minimal soit de nouveau atteint pendant une année civile.
-1.4
-
-Installations rénovées ou considérablement agrandies
-Sont réputées rénovées ou considérablement agrandies au sens de l’art. 3a,
-let. b, les installations qui, comparées à la moyenne des deux dernières
-années d’exploitation complètes précédant le 1er janvier 2006, augmentent
-leur production d’électricité de 25 % au minimum tout en maintenant au
-moins le même taux d’utilisation de la chaleur.
+Installations notablement agrandies ou rénovées
+L’augmentation de la production d’électricité selon l’art. 3a, al. 2, doit
+atteindre au moins 25 %, tout en maintenant au moins le même taux
+d’utilisation de la chaleur.
 
 2
 2.1
@@ -2845,20 +3423,11 @@ Réduction annuelle, durée de rétribution
 
 3.1
 
-Les taux de rétribution des nouvelles installations visés aux ch. 2.1 et 2.2
-diminueront de 0,5 % par an à partir de 2018.
+La réduction annuelle est de 0 %.
 
 3.2
 
-La durée d’amortissement et la durée de rétribution sont de 20 ans. La durée
-de rétribution débute à la mise en service de l’installation et se termine au
-31 décembre suivant la fin de la durée d’amortissement.
-
-42
-
-730.01
-
-Ordonnance
+La durée de rétribution est de 20 ans.
 
 4
 4.1
@@ -2872,14 +3441,23 @@ c. puissance électrique et thermique nominale;
 d. production brute et nette annuelle attendue (électrique et thermique);
 e. utilisation projetée de la chaleur et accord des acheteurs de chaleur prévisibles;
 f. moyen de refroidissement;
-g. date prévue de mise en service.
+g. date prévue de mise en service;
 
+50
+
+730.01
+
+Ordonnance
+
+h.
 4.2
 
+catégorie de producteur.
+
 Communication de l’avancement du projet
-Trois ans au plus tard après l’annonce, l’avancement du projet doit faire
-l’objet d’une communication. Celle-ci comprend au minimum les éléments
-suivants:
+Trois ans au plus tard après la notification de la décision positive,
+l’avancement du projet doit faire l’objet d’une communication. Celle-ci
+comprend au minimum les éléments suivants:
 a. permis de construire;
 b. prise de position du gestionnaire de réseau concernant l’annonce visée à
 l’art. 3i;
@@ -2889,8 +3467,7 @@ d. modifications éventuelles par rapport au ch. 4.1.
 4.3
 
 Avis de mise en service
-L’avis de mise en service est transmis au plus tard six ans après l’annonce. Il
-comprend au moins les éléments suivants:
+L’avis de mise en service est transmis au plus tard six ans après la notification de la décision positive. Il comprend au moins les éléments suivants:
 a. date de mise en service;
 b. modifications éventuelles par rapport au ch. 4.1.
 
@@ -2908,13 +3485,13 @@ du 2 février 2010
 L’exploitant qui a reçu avant le 1er janvier 2010 une rétribution selon le présent
 appendice ou une décision positive concernant l’installation doit enregistrer la production nette visée au ch. 2.2 à partir du 1er janvier 2011 seulement.
 
-43
+51
 
 730.01
 
 Energie
 
-Appendice 1.576
+Appendice 1.5120
 (art. 3a, 3b, 3d, 3g, 3h, et 22, al. 2)
 
 Conditions de raccordement pour les installations de biomasse
@@ -2939,11 +3516,11 @@ Gaz biogène: gaz produit à partir de la biomasse selon le ch. 1.1.
 2
 2.1
 
-Définition des installations
+Catégories
 Usines d’incinération des ordures ménagères (UIOM)
 Installations destinées à la valorisation thermique des déchets urbains issus
 des ménages, des arts et métiers et de l’industrie au sens de l’art. 3, al. 1, de
-l’ordonnance du 10 décembre 1990 sur le traitement des déchets77.
+l’ordonnance du 10 décembre 1990 sur le traitement des déchets121.
 
 2.2
 
@@ -2964,25 +3541,25 @@ Tout dispositif technique autonome destiné à produire de l’électricité à 
 de la biomasse. Généralement, les installations destinées à produire de
 l’énergie à partir de la biomasse opèrent selon des processus à plusieurs
 niveaux, qui comprennent notamment les stades suivants:
-a. réception et traitement préalable du combustible ou du substrat;
 
-76
-
-77
-
-44
+120
 
 Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
 électricité (RO 2008 1223). Nouvelle teneur selon le ch. I de l’O du DETEC
-du 2 fév. 2010, en vigueur depuis le 1er janv. 2010 (RO 2010 809 2941).
-RS 814.600
+du 2 fév. 2010 (RO 2010 809 2941). Mise à jour selon le ch. II de l’O du 17 août 2011,
+en vigueur depuis le 1er oct. 2011 (RO 2011 4067).
+121 RS 814.600
+
+52
 
 Ordonnance
 
 730.01
 
+a.
 b.
 
+réception et traitement préalable du combustible ou du substrat;
 premier niveau de conversion (transformation de la biomasse en un
 produit intermédiaire par des procédés thermochimiques, physicochimiques ou biologiques);
 deuxième niveau de conversion (transformation du produit intermédiaire en électricité et en chaleur au moyen d’une installation de couplage
@@ -3001,12 +3578,10 @@ d’installations.
 3.1
 
 UIOM
-Installations rénovées ou considérablement agrandies
-Sont réputées rénovées ou considérablement agrandies au sens de l’art. 3a,
-let. b, les installations qui, par rapport à la moyenne des deux dernières
-années d’exploitation complètes précédant le 1er janvier 2006, augmentent
-d’au moins 25 % leur taux d’utilisation de l’électricité tout en conservant au
-moins le même taux d’utilisation de la chaleur.
+Installations notablement agrandies ou rénovées
+L’augmentation du taux d’utilisation de l’électricité selon l’art. 3a, al. 2, doit
+atteindre au moins 25 %, tout en maintenant au moins le même taux
+d’utilisation de la chaleur.
 
 3.2
 
@@ -3014,7 +3589,8 @@ Part renouvelable
 50 % de la quantité d’énergie produite est comptabilisée comme renouvelable.
 Exigences minimales en termes d’énergie
 Le taux d’utilisation énergétique global doit satisfaire aux valeurs minimales
-indiquées dans le graphique suivant:
+indiquées dans le graphique suivant au plus tard à compter du début de la
+troisième année civile complète suivant la mise en service:
 
 Taux d'utilisation de la chaleur [%]
 
@@ -3052,19 +3628,14 @@ Taux d'utilisation énergétique global minimal
 
 Taux d'utilisation de l'électricité [%]
 
-45
+La période d’évaluation déterminante pour établir les taux d’utilisation est
+l’année civile complète.
+53
 
 730.01
 
 Energie
 
-Si le taux d’utilisation de la chaleur est inférieur au taux d’utilisation de la
-chaleur requis, soit de plus de 20 % pendant une année civile, soit pendant
-plus de deux années consécutives, le droit à la rétribution couvrant les coûts
-disparaît jusqu’à ce que le taux minimal d’utilisation énergétique global soit
-de nouveau atteint pendant une année civile.
-Les taux d’utilisation sont toujours déterminés pour l’ensemble d’une année
-civile.
 Calcul du taux d’utilisation de l’électricité: la production électrique totale (à
 partir du générateur) est divisée par la quantité d’énergie introduite dans la
 chaudière. La teneur énergétique des ordures se calcule à partir des quantités
@@ -3076,45 +3647,41 @@ quantités de vapeur et des paramètres de celle-ci.
 
 Exigences écologiques minimales
 L’OFEN peut définir des exigences écologiques minimales par voie de
-directives.
+directives. La période d’évaluation est de trois mois.
 
 3.5
 
 Rétribution
-La rétribution pour la partie renouvelable est fixée chaque année pour
-l’année suivante sur la base des valeurs moyennes des taux d’utilisation de la
-chaleur de l’année écoulée.
+Le taux de rétribution pour la partie renouvelable est fixé par année civile
+sur la base des valeurs moyennes du taux d’utilisation de la chaleur de
+l’année écoulée.
 Taux d’utilisation
 de la chaleur
 
-Coûts de revient de
-l’électricité (ct./kWh)
+Taux de rétribution
+(ct./kWh)
 
-0– 15 %
-65–100 %
+0 à 15 %
+65 à 100 %
 
 11,4
 14,2
 
-Entre 15 % et 65 %, les coûts de revient de l’électricité pour les autres taux
-d’utilisation de la chaleur sont déterminés par interpolation linéaire.
+Pour les taux d’utilisation de la chaleur entre 15 et 65 %, le taux de rétribution est interpolé linéairement.
 La quantité d’électricité (production nette) à enregistrer correspond à la
 différence entre l’électricité produite directement à la génératrice (production brute) et la consommation propre de l’installation produisant l’énergie
 (alimentation auxiliaire). L’enregistrement se fait en mesurant directement la
 quantité d’électricité ou en la calculant à l’aide de valeurs mesurées.
+Le décompte relatif à la rétribution se fait à la fin de l’année civile sur la
+base du taux de rétribution pour l’année concernée et de l’électricité enregistrée. Les éventuels versements partiels préalables sont effectués sur la
+base du taux de rétribution de l’année précédente, et pour les installations
+qui ne sont pas en service depuis une année civile complète sur la base des
+valeurs de planification selon le ch. 3.7.1.
 3.6
 
-46
-
-Réduction annuelle, durée de rétribution:
-– la réduction annuelle est de 0 %;
-– la durée d’amortissement et la durée de rétribution sont de 20 ans. La
-durée de rétribution débute à la mise en exploitation de l’installation et
-se termine au 31 décembre suivant la fin de la durée d’amortissement.
-
-730.01
-
-Ordonnance
+Réduction annuelle, durée de rétribution
+– la réduction annuelle est de 0 %.
+– la durée de rétribution est de 20 ans.
 
 3.7
 
@@ -3126,19 +3693,36 @@ Annonce
 L’annonce doit contenir au minimum les éléments suivants:
 a. projet montrant si les conditions prévues à l’art. 3a et au ch. 3 sont
 remplies;
-b. volumes de combustibles introduits;
-c. puissance électrique installée (en kWel);
-d. production brute d’électricité et de chaleur attendue (en kWh), électricité attendue enregistrée au point d’injection et utilisation attendue de la
-chaleur interne et externe par année civile;
-e. date prévue de mise en service;
-f. emplacement de l’installation;
-g. accord des propriétaires fonciers.
 
+54
+
+Ordonnance
+
+730.01
+
+b.
+c.
+d.
+
+volumes de combustibles introduits;
+puissance électrique installée (en kWel);
+production brute d’électricité et de chaleur attendue (en kWh), électricité attendue enregistrée au point d’injection et utilisation attendue de la
+chaleur interne et externe par année civile;
+date prévue de mise en service;
+emplacement de l’installation;
+accord des propriétaires fonciers;
+catégorie de producteur.
+
+e.
+f.
+g.
+h.
 3.7.2
 
 Communication de l’avancement du projet
-Au plus tard deux ans après l’annonce, l’avancement du projet doit faire
-l’objet d’une communication. Celle-ci comprend au moins les éléments suivants:
+Au plus tard trois ans après la notification de la décision positive,
+l’avancement du projet doit faire l’objet d’une communication. Celle-ci
+comprend au moins les éléments suivants:
 a. permis de construire;
 b. prise de position du gestionnaire de réseau concernant l’annonce visée à
 l’art. 3i;
@@ -3148,8 +3732,7 @@ d. date de mise en service.
 3.7.3
 
 Avis de mise en service
-L’avis de mise en service est transmis au plus tard quatre ans après
-l’annonce. Il comprend au moins les éléments suivants:
+L’avis de mise en service est transmis au plus tard six ans après la notification de la décision positive. Il comprend au moins les éléments suivants:
 a. modifications éventuelles par rapport au ch. 3.7.1;
 b. date de mise en service.
 
@@ -3160,24 +3743,15 @@ L’exploitant de l’installation est tenu de donner à l’OFEN, sur demande, 
 possibilité de consulter les données d’exploitation de l’installation.
 
 4
-
-Installations d’incinération des boues
-
 4.1
 
-Installations rénovées ou considérablement agrandies
-Sont réputées considérablement agrandies ou rénovées au sens de l’art. 3a,
-let. b, les installations qui, par rapport à la moyenne des deux dernières
-années d’exploitation complètes précédant le 1er janvier 2006, augmentent
-d’au moins 25 % leur taux d’utilisation de l’électricité tout en conservant au
-moins le même taux d’utilisation de la chaleur.
+Installations d’incinération des boues
+Installations notablement agrandies ou rénovées
+L’augmentation du taux d’utilisation de l’électricité selon l’art. 3a, al. 2, doit
+atteindre au moins 25 %, tout en maintenant au moins le même taux
+d’utilisation de la chaleur.
 
-47
-
-730.01
 4.2
-
-Energie
 
 Exigences posées aux boues et à la combustion
 Seules des boues déshydratées ou des boues asséchées à l’aide d’énergies
@@ -3188,43 +3762,49 @@ Seuls des combustibles additionnels renouvelables sont autorisés.
 
 Exigences énergétiques minimales
 Les exigences visées au ch. 3.3 s’appliquent.
+55
 
+730.01
 4.4
+
+Energie
 
 Exigences écologiques minimales
 L’OFEN peut définir des exigences écologiques minimales par voie de
-directive.
+directives. La période d’évaluation est de trois mois.
 
 4.5
 
 Rétribution
-La rétribution est fixée chaque année pour l’année suivante sur la base des
-valeurs annuelles moyennes du taux d’utilisation de la chaleur durant
-l’année écoulée.
+Le taux de rétribution est fixé par année civile sur la base des valeurs
+moyennes du taux d’utilisation de la chaleur de l’année écoulée.
 Taux d’utilisation
 de la chaleur
 
-Rétribution (ct./kWh)
+Taux de rétribution
+(ct./kWh)
 
-0– 15 %
-65–100 %
+0 à 15 %
+65 à 100 %
 
 11,4
 14,2
 
-Entre 15 % et 65 %, les rétributions pour les autres taux d’utilisation de la
-chaleur sontdéterminées par interpolation.
+Pour les taux d’utilisation de la chaleur entre 15 et 65 %, le taux de rétribution est interpolé linéairement.
 La quantité d’électricité (production nette) à enregistrer correspond à la
 différence entre l’électricité produite directement à la génératrice (production brute) et la consommation propre de l’installation produisant l’énergie
 (alimentation auxiliaire). L’enregistrement se fait en mesurant directement la
 quantité d’électricité ou en la calculant à l’aide de valeurs mesurées.
+Le décompte relatif à la rétribution se fait à la fin de l’année civile sur la
+base du taux de rétribution pour l’année concernée et de l’électricité enregistrée. Les éventuels versements partiels préalables sont effectués sur la
+base du taux de rétribution de l’année précédente, et pour les installations
+qui ne sont pas en service depuis une année civile complète sur la base des
+valeurs de planification selon les ch. 4.7 et 3.7.1.
 4.6
 
 Réduction annuelle, durée de rétribution
-– La réduction annuelle est de 0 %.
-– La durée d’amortissement et la durée de rétribution sont de 20 ans. La
-durée de rétribution débute à la mise en service de l’installation et se
-termine au 31 décembre suivant la fin de la durée d’amortissement.
+– la réduction annuelle est de 0 %.
+– la durée de rétribution est de 20 ans.
 
 4.7
 
@@ -3236,47 +3816,45 @@ Les exigences visées au ch. 3.7 s’appliquent.
 Données d’exploitation
 Les exigences visées au ch. 3.8 s’appliquent.
 
-48
-
-730.01
-
-Ordonnance
-
 5
 5.1
 
 Installation au gaz d’épuration et au gaz de décharge
-Installations rénovées ou considérablement agrandies
-Sont réputées considérablement agrandies ou rénovées au sens de l’art. 3a,
-let. b, les installations qui, par rapport à la moyenne des deux dernières
-années d’exploitation complètes précédant le 1er janvier 2006, augmentent
-d’au moins 25 % leur taux d’utilisation de l’électricité.
+Installations notablement agrandies ou rénovées
+L’augmentation de la production d’électricité selon l’art. 3a, al. 2, doit
+atteindre au moins 25 %.
+
+56
+
+730.01
+
+Ordonnance
 
 5.2
 
 Exigences énergétiques minimales
 Le chauffage du bassin de fermentation doit être assuré par les rejets de
 chaleur.
-L’installation CCF doit atteindre un rendement électrique minimal correspondant au graphique suivant:
+L’installation CCF doit atteindre un rendement électrique minimal correspondant au graphique suivant au plus tard à compter du début de la troisième
+année civile complète suivant la mise en service:
 40
+
 252 kW, 38%
 
+Rendemen é lectriqu [%]
+
 38
-
-Rendementélectrique[%]
-
 36
 34
-32
-
 Rendementélectrique minimal
 
+32
 30
 28
 26
-0 kW, 24%
-
 24
+
+0 kW, 24%
 0
 
 200
@@ -3284,20 +3862,17 @@ Rendementélectrique minimal
 400
 
 600
-
-800
-
 1000
+800
+Puissance électrique CCF [ kw ]
 
 1200
 
 1400
 
-Puissance électrique CETE [kw]
-
 La valeur doit être atteinte selon les données du producteur pour le gaz
 d’épuration et dans le respect des exigences visées à l’annexe 2, ch. 82, de
-l’ordonnance du 16 décembre 1985 sur la protection de l’air78.
+l’ordonnance du 16 décembre 1985 sur la protection de l’air122.
 5.3
 
 S’agissant de l’exploitation énergétique de cosubstrats, l’OFEN peut définir
@@ -3306,16 +3881,21 @@ des exigences écologiques supplémentaires par voie de directive.
 5.4
 
 Rétribution pour le gaz d’épuration
-La rétribution se calcule annuellement pour l’année suivante sur la base de la
-quantité d’électricité enregistrée l’année précédente et selon la formule suivante:
-Rétribution en ct./kWh = 55.431 x-0,2046 (x = puissance équivalente)
-La rétribution maximale est de 24 ct./kWh.
+Le taux de rétribution se calcule selon la formule suivante:
+Taux de rétribution en ct./kWh = 55,431 x-0.2046 (x = puissance équivalente)
+Le taux de rétribution maximum est de 24 ct./kWh.
+Il est fixé par année civile sur la base de la quantité d’électricité effectivement enregistrée au point d’injection.
+Le décompte relatif à la rétribution se fait à la fin de l’année civile sur la
+base du taux de rétribution pour l’année concernée et de l’électricité enregistrée. Les éventuels versements partiels préalables sont effectués sur la
+base du taux de rétribution de l’année précédente, et pour les installations
+qui ne sont pas en service depuis une année civile complète sur la base des
+valeurs de planification selon le ch. 5.9.1.
 
-78
+122
 
 RS 814.318.142.1
 
-49
+57
 
 730.01
 5.5
@@ -3323,10 +3903,10 @@ RS 814.318.142.1
 Energie
 
 Rétribution pour le gaz de décharge
-La rétribution se calcule selon la formule suivante:
-Rétribution en ct./kWh = 60,673 x-0,2853 (x = puissance électrique, en kW, de
-la centrale à énergie totale équipée, ou CETE)
-La rétribution maximale est de 20 ct./kWh.
+Le taux de rétribution se calcule selon la formule suivante:
+Taux de rétribution en ct./kWh = 60,673 x-0.2853 (x = puissance électrique, en
+kW, de l’installation CCF)
+Le taux de rétribution maximum est de 20 ct./kWh.
 
 5.6
 
@@ -3347,9 +3927,7 @@ produit, la rétribution est régie par les dispositions du ch. 6.6.
 
 Réduction annuelle, durée de rétribution
 – La réduction annuelle est de 0 %.
-– La durée d’amortissement et la durée de rétribution sont de 20 ans. La
-durée de rétribution débute à la mise en service de l’installation et se
-termine au 31 décembre suivant la fin de la durée d’amortissement.
+– La durée de rétribution est de 20 ans.
 
 5.9
 
@@ -3368,34 +3946,34 @@ civile;
 e. date prévue de mise en service;
 f. équivalents-habitants de l’installation d’épuration;
 g. emplacement de l’installation;
-h. accord des propriétaires fonciers.
+h. accord des propriétaires fonciers;
+i. catégorie de producteur.
 
 5.9.2
 
 Communication de l’avancement du projet
-Deux ans au plus tard après l’annonce, l’avancement du projet doit faire
-l’objet d’une communication. Celle-ci comprend au minimum les éléments
-suivants:
+Au plus tard trois ans après la notification de la décision positive,
+l’avancement du projet doit faire l’objet d’une communication. Celle-ci
+comprend au moins les éléments suivants:
 a. permis de construire;
 b. prise de position du gestionnaire de réseau concernant l’annonce visée à
 l’art. 3i;
+c. modifications éventuelles par rapport au ch. 5.9.1;
 
-50
+58
 
 730.01
 
 Ordonnance
 
-c.
 d.
 5.9.3
 
-modifications éventuelles par rapport au ch. 5.9.1;
 date prévue de mise en service.
 
 Avis de mise en service
-L’avis de mise en service est transmis au plus tard quatre ans après
-l’annonce. Il comprend au minimum les éléments suivants:
+L’avis de mise en service est transmis au plus tard six ans après la notification de la décision positive. Il comprend au minimum les éléments
+suivants:
 a. modifications éventuelles par rapport au ch. 5.9.1;
 b. date de mise en service.
 
@@ -3406,24 +3984,16 @@ L’exploitant de l’installation est tenu de donner à l’OFEN, sur demande, 
 possibilité de consulter les données d’exploitation de l’installation.
 
 6
-
-Autres installations de biomasse
-
 6.1
 
-Installations rénovées ou considérablement agrandies
-Sont réputées considérablement agrandies ou rénovées au sens de l’art. 3a,
-let. b, les installations qui, tout en conservant au moins le même taux
-d’utilisation de la chaleur, évoluent comme suit par rapport à la moyenne des
-deux dernières années d’exploitation complètes précédant le 1er janvier
-2006:
-a. cycle vapeur:
-augmentation du taux d’utilisation électrique moyen d’au moins 25 %;
-b. autres installations de couplage chaleur-force:
-augmentation de la production d’électricité d’au moins 25 %.
-Les installations qui passent des combustibles fossiles aux combustibles
-renouvelables sans que des investissements soient effectués au sens de
-l’art. 3a, let. a, ne sont pas réputées notablement agrandies ou rénovées.
+Autres installations de biomasse
+Installations notablement agrandies ou rénovées
+Les augmentations selon l’art. 3a, al. 2, doivent atteindre:
+a. pour les cycles vapeur:
+au moins 25 % du taux d’utilisation de l’électricité, tout en maintenant
+au moins le même taux d’utilisation de la chaleur;
+b. pour les autres installations de couplage chaleur-force:
+au moins 25 % de la production d’électricité.
 
 6.2
 
@@ -3441,22 +4011,27 @@ les UIOM,
 5. textiles,
 6. gaz de décharge,
 7. gaz d’épuration, boues brutes de STEP.
+c. La période d’évaluation est de trois mois.
 
-51
+6.3
+
+Exigences énergétiques minimales
+Les exigences énergétiques minimales doivent être respectées au plus tard à
+compter du début de la troisième année civile complète suivant la mise en
+service. La période d’évaluation est l’année civile complète.
+
+59
 
 730.01
-6.3
 
 Energie
 
-Exigences énergétiques minimales
-Si le taux d’utilisation énergétique global est inférieur de plus de 20 %,
-pendant une année civile ou pendant deux années civiles consécutives, au
-taux d’utilisation énergétique global requis, le droit à une rétribution couvrant les coûts s’éteint jusqu’à ce que le taux d’utilisation énergétique global
-minimal soit de nouveau atteint pendant une année civile.
-a. Cycles vapeur
+a.
+
+Cycles vapeur:
 1. Les cycles vapeur, en particulier les installations ORC («organic
-Rankine cycle»), les turbines à vapeur et les moteurs à vapeur doivent présenter un taux d’utilisation énergétique global minimal
+Rankine cycle»), les turbines à vapeur et les moteurs à vapeur
+doivent présenter un taux d’utilisation énergétique global minimal
 correspondant au graphique suivant:
 Exigence minimale quant au taux d'utilisation annuel
 
@@ -3495,13 +4070,15 @@ Taux d'utilisation de l'électricité [%]
 
 b.
 
-52
+60
 
 Le calcul du taux d’utilisation énergétique global se rapporte au
-pouvoir calorifique inférieur du combustible introduit.
-Calcul du taux d’utilisation de l’électricité: production totale
-d’électricité divisée par la quantité d’énergie introduite.
-Calcul du taux d’utilisation de la chaleur: quantité de chaleur utilisée divisée par la quantité d’énergie introduite.
+pouvoir calorifique inférieur Hu du combustible introduit.
+Calcul du taux d’utilisation de l’électricité: la production totale
+d’électricité, mesurée au générateur d’électricité, est divisée par la
+quantité d’énergie introduite.
+Calcul du taux d’utilisation de la chaleur: la quantité de chaleur
+utilisée est divisée par la quantité d’énergie introduite.
 Autres installations de couplage chaleur-force, en particulier les centrales à énergie totale équipée, les turbines à gaz (y compris microturbines), les piles à combustibles et les moteurs Stirling
 1. Installations valorisant en majeure partie des déchets biogènes, des
 substances résiduaires, des engrais de ferme et des résidus de
@@ -3512,16 +4089,7 @@ répondre aux exigences prévues au ch. 5.2;
 (p. ex. chauffage des digesteurs) doit être couvert par les
 rejets de chaleur de l’installation CCF ou par le recours à
 d’autres énergies renouvelables.
-
-730.01
-
-Ordonnance
-
-2.
-
-6.4
-
-Autres installations:
+2. Autres installations:
 – le taux d’efficacité électrique de l’installation CCF doit
 répondre aux exigences prévues au ch. 5.2;
 – la part de la chaleur utilisée en externe (c’est-à-dire sans
@@ -3529,22 +4097,33 @@ consommation propre de l’installation productrice d’énergie)
 doit être d’au moins 50 % par rapport à la production brute de
 chaleur.
 
+730.01
+
+Ordonnance
+
+6.4
+
 Exigences écologiques minimales
 L’OFEN peut définir des exigences écologiques minimales par voie de
-directive.
+directive. La période d’évaluation est de trois mois.
 
 6.5
 
-Calcul de la rétribution
-a. La puissance déterminante pour fixer la rétribution est la puissance
-équivalente. Elle correspond au quotient de la quantité d’énergie électrique (en kWh) à reprendre pendant l’année civile considérée (par la
-somme des heures de cette même année civile, dont on déduit les heures pleines précédant la mise en service ou suivant la mise hors exploitation de l’installation.
+Taux de rétribution
+a. Le taux de rétribution se compose d’une rétribution de base et de bonus.
+Plusieurs bonus peuvent être alloués.
+abis. Le taux de rétribution est fixé par année civile sur la base de la puissance équivalente. Celle-ci correspond au quotient de la quantité
+d’énergie électrique (en kWh) à reprendre pendant l’année civile considérée par la somme des heures de cette même année civile, dont on
+déduit les heures pleines précédant la mise en service ou suivant la mise
+hors exploitation de l’installation.
 b. L’électricité enregistrée au point d’injection est déterminante pour calculer la puissance équivalente, qui sert quant à elle au calcul de la rétribution de base.
 c. La rétribution de base est déterminée selon une pondération sur la base
 des tranches suivantes:
 
 d.
 e.
+
+f.
 
 Classe de puissance
 
@@ -3568,20 +4147,18 @@ Un bonus pour la biomasse issue de l’agriculture est alloué:
 l’élevage) avec des résidus de récolte et des substances résiduaires
 provenant de la production agricole ou des excédents et des produits agricoles déclassés; et
 2. si la proportion de cosubstrats non agricoles et de plantes énergétiques est inférieure ou égale à 20 % (de la masse de matière fraîche).
+Le bonus agricole est déterminé selon une pondération sur la base des
+tranches suivantes:
 
-53
+61
 
 730.01
 
 Energie
 
-f.
-
 g.
 h.
 
-Le bonus agricole est déterminé selon une pondération sur la base des
-tranches suivantes:
 Classe de puissance
 
 Bonus pour la biomasse agricole
@@ -3616,30 +4193,22 @@ et l’utilisation visée.
 
 6.7
 
-Rétribution effective
-La rétribution effective est fixée par année civile en fonction de l’électricité
-effectivement enregistrée au point d’injection. La quantité d’électricité (production nette) à enregistrer correspond à la différence entre l’électricité produite directement à la génératrice (production brute) et la consommation
-propre de l’installation produisant l’énergie (alimentation auxiliaire).
-L’enregistrement se fait en mesurant directement la quantité d’électricité ou
-en la calculant à l’aide de valeurs mesurées.
-Les points suivants sont déterminants pour fixer la rétribution effective:
-a. jusqu’à la fin de la première année civile complète pendant laquelle
-l’installation est en exploitation, la rétribution effective est fixée sur la
-base des valeurs de planification selon le ch. 6.9.1, let. c;
-b. lors des années civiles suivantes, la rétribution effective est fixée en
-fonction de la production effective de l’année précédente.
+Rétribution
+La quantité d’électricité (production nette) à enregistrer correspond à la
+différence entre l’électricité produite directement à la génératrice (production brute) et la consommation propre de l’installation produisant l’énergie
+(alimentation auxiliaire). L’enregistrement se fait en mesurant directement la
+quantité d’électricité ou en la calculant à l’aide de valeurs mesurées.
+Le décompte relatif à la rétribution se fait à la fin de l’année civile sur la
+base du taux de rétribution pour l’année concernée et de l’électricité enregistrée. Les éventuels versements partiels préalables sont effectués sur la
+base du taux de rétribution de l’année précédente, et pour les installations
+qui ne sont pas en service depuis une année civile complète sur la base des
+valeurs de planification selon le ch. 6.9.1.
 
 6.8
 
-54
-
 Réduction annuelle, durée de rétribution
-a. La réduction annuelle est de 0 %.
-b. La durée d’amortissement et la durée de rétribution sont de 20 ans. La
-durée de rétribution débute à la mise en service de l’installation et se
-termine au 31 décembre suivant la fin de la durée d’amortissement.
-
-Ordonnance
+– La réduction annuelle est de 0 %.
+– La durée de rétribution est de 20 ans.
 
 6.9
 
@@ -3648,27 +4217,41 @@ Procédure d’annonce et de décision
 6.9.1
 
 Annonce
-
-730.01
-
 L’annonce comprend au minimum les éléments suivants:
 a. projet montrant si les conditions visées à l’art. 3a et aux ch. 6.2 à 6.4
 sont remplies;
 b. puissance nominale électrique et thermique;
-c. production brute d’électricité et de chaleur attendue (en kWh), quantité
+
+62
+
+Ordonnance
+
+730.01
+
+c.
+
+production brute d’électricité et de chaleur attendue (en kWh), quantité
 d’électricité attendue enregistrée au point d’injection et utilisation
 externe de chaleur attendue par année civile;
-d. types et quantités des biomasses utilisées pour la production énergétique;
-e. type, quantité et pouvoir calorifique inférieur moyen du produit intermédiaire;
-f. date prévue de mise en service;
-g. emplacement de l’installation;
-h. accord des propriétaires fonciers.
+types et quantités des biomasses utilisées pour la production énergétique;
+type, quantité et pouvoir calorifique inférieur moyen du produit intermédiaire;
+date prévue de mise en service;
+emplacement de l’installation;
+accord des propriétaires fonciers;
+catégorie de producteur.
+
+d.
+e.
+f.
+g.
+h.
+i.
 6.9.2
 
 Communication de l’avancement du projet
-Deux ans au plus tard après l’annonce, l’avancement du projet doit faire
-l’objet d’une communication. Celle-ci comprend au minimum les éléments
-suivants:
+Au plus tard trois ans après la notification de la décision positive,
+l’avancement du projet doit faire l’objet d’une communication. Celle-ci
+comprend au minimum les éléments suivants:
 a. permis de construire;
 b. prise de position du gestionnaire de réseau concernant l’annonce visée à
 l’art. 3i;
@@ -3678,8 +4261,7 @@ d. date prévue de mise en service.
 6.9.3
 
 Avis de mise en service
-L’avis de mise en service est transmis au plus tard quatre ans après
-l’annonce. Il comprend au moins les éléments suivants:
+L’avis de mise en service est transmis au plus tard six ans après la notification de la décision positive. Il comprend au moins les éléments suivants:
 a. modifications éventuelles par rapport au ch. 6.9.1;
 b. date de mise en service.
 
@@ -3688,12 +4270,6 @@ b. date de mise en service.
 Données d’exploitation
 L’exploitant de l’installation est tenu de donner à l’OFEN, sur demande, la
 possibilité de consulter les données d’exploitation de l’installation.
-
-55
-
-730.01
-
-Energie
 
 7
 
@@ -3711,16 +4287,23 @@ partir du 1er janvier 2011 seulement.
 
 S’il a reçu avant le 1er janvier 2010 une rétribution selon le présent appendice ou une décision positive, l’exploitant d’une UIOM selon le ch. 3, d’une
 installation d’incinération des boues selon le ch. 4 ou d’une installation au
+
+63
+
+730.01
+
+Energie
+
 gaz d’épuration selon le ch. 5 peut revendiquer d’ici au 31 décembre 2011
 au plus tard une rétribution selon les dispositions spécifiques de son installation dans la version du 14 mars 2008.
 
-56
+64
 
 730.01
 
 Ordonnance
 
-Appendice 1.679
+Appendice 1.6123
 (art. 17a et 17b)
 
 Couverture des risques pour les installations géothermiques
@@ -3768,12 +4351,13 @@ f. les tests de circulation;
 g. les analyses chimiques;
 h. l’accompagnement géologique.
 
-79
+123
 
 Introduit par le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
+électricité (RO 2008 1223). Mise à jour selon selon le ch. II de l’O du 17 août 2011,
+en vigueur depuis le 1er oct. 2011 (RO 2011 4067).
 
-57
+65
 
 730.01
 
@@ -3805,7 +4389,7 @@ le développement et pendant l’exploitation.
 
 3.2
 
-58
+66
 
 Traitement de la demande
 a. La société nationale du réseau de transport annonce la réception de la
@@ -3823,21 +4407,26 @@ une recommandation quant à l’octroi ou au refus de la demande. En cas
 d’évaluation positive de la demande, il donne à la société nationale du
 réseau de transport une recommandation quant aux critères de succès,
 de succès partiel ou d’échec à adopter (taux de production, température
-et minéralisation du fluide) et au montant de la caution à accorder.
-e. La société nationale du réseau de transport examine si le projet peut
-s’intégrer dans le montant maximal des suppléments prévus à l’art. 7a,
-al. 4, de la loi.
+et minéralisation du fluide), aux délais pour les étapes du projet et au
+montant de la caution à accorder.
 
 Ordonnance
 
 730.01
 
-f.
+e.
 
+La société nationale du réseau de transport examine si le projet peut
+s’intégrer dans le montant maximal des suppléments prévus à l’art. 15b,
+al. 4, de la loi pour les cautions en cours et les pertes résultant de
+cautions.
 Elle donne au requérant une décision de principe contraignante quant à
-l’octroi d’une caution en cas d’échec complet ou partiel et lui indique
-quel serait le montant de celle-ci selon le cas.
+l’octroi d’une caution en cas de succès partiel ou d’échec et lui indique
+quels sont les délais à respecter et quel serait le montant de la caution
+selon le cas. Elle peut prolonger les délais.
 Elle notifie cette décision à l’OFEN.
+
+f.
 
 g.
 3.3
@@ -3850,25 +4439,48 @@ L’accompagnateur du projet suit le projet durant la phase des forages et
 des tests. Il surveille les travaux de forage, de stimulation et les tests. Il
 évalue les résultats des tests et il établit un rapport pour le groupe
 d’experts.
-c. Au terme des travaux, le groupe d’experts examine les résultats des
+c. Si les délais selon le ch. 3.2, let. f, ne sont pas respectés, la caution
+prend fin. La société nationale du réseau de transport en informe par
+voie de décision.
+d. Au terme des travaux, le groupe d’experts examine les résultats des
 forages et des tests et évalue ces derniers sous l’angle du succès, du
 succès partiel ou de l’échec.
-d. La société nationale du réseau de transport communique le résultat de
+e. La société nationale du réseau de transport communique le résultat de
 l’évaluation au responsable du projet par une décision contraignante;
 elle lui notifie en particulier le succès, le succès partiel ou l’échec ainsi
-que le montant de la caution à verser.
+que le montant à verser sur la base de la caution.
 
 3.4
 
 Le groupe d’experts est habilité à recourir à d’autres spécialistes.
 
-59
+4
+
+Restitution
+
+4.1 Si après un succès partiel ou un échec, un montant a été versé sur la base d’une
+caution et si les trous de forage sont quand même utilisés ou aliénés par la suite,
+la société nationale du réseau de transport doit en être informée. Il convient
+notamment d’indiquer:
+a. le genre d’utilisation;
+b. le propriétaire et le responsable;
+c. si et dans quelle mesure des gains sont réalisés.
+4.2
+
+124
+
+L’art. 29 de la loi du 5 octobre 1990 sur les subventions124 s’applique pour
+les restitutions du montant versé sur la base de la caution.
+
+RS 616.1
+
+67
 
 730.01
 
 Energie
 
-Appendice 1.780
+Appendice 1.7125
 (art. 17d)
 
 Indemnisation du détenteur d’une centrale hydroélectrique
@@ -3921,16 +4533,12 @@ Critères d’évaluation de la demande
 L’autorité cantonale compétente et l’OFEV évaluent la demande en fonction des
 critères suivants:
 
-80
-81
-82
-
-60
+125
 
 a.
 
-le respect des exigences selon les art. 39a et 43a LEaux81 et selon l’art. 10
-LFSP82;
+le respect des exigences selon les art. 39a et 43a LEaux126 et selon l’art. 10
+LFSP127;
 
 b.
 
@@ -3938,8 +4546,10 @@ le caractère économique des mesures.
 
 Introduit par le ch. 2 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
 (RO 2011 1955).
-RS 814.20
-RS 923.0
+126 RS 814.20
+127 RS 923.0
+
+68
 
 730.01
 
@@ -3978,13 +4588,13 @@ f. les coûts de mesures pour lesquelles le détenteur d’une centrale hydroél
 Le DETEC règle les détails concernant le calcul des coûts imputables pour
 les mesures d’exploitation.
 
-61
+69
 
 730.01
 
 Energie
 
-Appendice 2.183
+Appendice 2.1128
 (art. 7, al. 1, 10, al. 1 à 4, 11, al. 1 et 3, 21a, al. 1, let. c)
 
 Exigences applicables à la commercialisation des chauffe-eau,
@@ -4017,9 +4627,9 @@ aucune procédure d’expertise énergétique.
 2.
 2.1
 
-83
+128
 
-62
+70
 
 Exigences applicables à la mise en circulation
 Les installations et appareils mentionnés au ch. 1.1 et 1.2 ne peuvent être
@@ -4145,7 +4755,7 @@ c. descriptions et explications nécessaires pour comprendre les croquis et
 plans ainsi que le fonctionnement du produit;
 d. liste des normes entièrement ou partiellement appliquées et description
 des solutions adoptées pour satisfaire aux exigences du ch. 2;
-63
+71
 
 730.01
 
@@ -4184,14 +4794,14 @@ e. fait en sorte que les données dignes de protection restent secrètes.
 
 Disposition transitoire
 Les installations et appareils commercialisés avant l’entrée en vigueur de la
-présente ordonnance doivent répondre aux exigences et procédures prescrites par l’ordonnance du 22 janvier 1992 sur l’énergie84.
+présente ordonnance doivent répondre aux exigences et procédures prescrites par l’ordonnance du 22 janvier 1992 sur l’énergie129.
 L’art. 10, al. 2, ne s’applique pas aux installations et appareils mentionnés au
 ch. 1.1 pour lesquels a été délivrée une admission conforme à l’ordonnance
 du 22 janvier 1992 sur l’énergie.
 
-84
+129
 
-64
+72
 
 [RO 1992 397, 1993 818 2366, 1994 1168 1839, 1995 2760, 1996 2243 ch. I 64]
 
@@ -4199,7 +4809,7 @@ du 22 janvier 1992 sur l’énergie.
 
 Ordonnance
 
-Appendice 2.285
+Appendice 2.2130
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences relatives à l’efficacité énergétique des réfrigérateurs,
@@ -4229,7 +4839,7 @@ Exigences applicables à la mise en circulation
 Les appareils visés au ch. 1.1 peuvent être mis en circulation s’ils remplissent au moins les exigences de la directive 94/2/CE de la Commission, du
 21 janvier 1994, portant modalités d’application de la directive 92/75/CEE
 du Conseil en ce qui concerne l’indication de la consommation d’énergie des
-réfrigérateurs, des congélateurs et des appareils combinés électriques86.
+réfrigérateurs, des congélateurs et des appareils combinés électriques131.
 
 2.2
 
@@ -4241,29 +4851,25 @@ d’efficacité A+ à partir du 1er janvier 2011.
 Procédure d’expertise énergétique
 
 La consommation d’énergie et les autres caractéristiques des appareils visés au ch. 1
-sont mesurées selon la norme européenne EN 15387.
+sont mesurées selon la norme européenne EN 153132.
 
-85
-
-86
-
-87
+130
 
 Anciennement appendice 1.2. Introduit par le ch. II al. 1 de l’O du 7 déc. 2001
 (RO 2002 181). Nouvelle teneur selon le ch. II al. 2 de l’O du 24 juin 2009
 (RO 2009 3473). Mise à jour selon le ch. I de l’O du 4 déc. 2009 (RO 2009 6837) et le
 ch. II de l’O du 10 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6125).
-JO L 45 du 17 fév. 1994, p. 1, modifiée pour la dernière fois par la directive 2006/80/CE
+131 JO L 45 du 17 fév. 1994, p. 1, modifiée pour la dernière fois par la directive 2006/80/CE
 de la Commission du 23 oct. 2006, JO L 362 du 20 déc. 2006, p. 67.
 Le texte des directives s’obtient aux conditions fixées dans l’O du 23 nov. 2005 sur les
 émoluments des publications (RS 172.041.11) auprès de l’OFCL, Vente des publications
 fédérales, 3003 Berne ou auprès du Centre suisse d’information pour les règles techniques
 (switec), Bürglistrasse 29, 8400 Winterthour, Internet: www.snv.ch.
-Le texte de cette norme EN s’obtient auprès d’association pour l’électrotechnique, les
+132 Le texte de cette norme EN s’obtient auprès d’association pour l’électrotechnique, les
 technologies de l’énergie et de l’information (electrosuisse), Luppmenstr. 1,
 8320 Fehraltorf, Internet: www.electrosuisse.ch.
 
-65
+73
 
 730.01
 
@@ -4314,7 +4920,7 @@ le mode d’emploi;
 d.
 
 les résultats des tests de consommation d’énergie effectués selon la norme
-européenne EN 153 et la classification correspondante en vertu de la directive 94/2/CE88;
+européenne EN 153 et la classification correspondante en vertu de la directive 94/2/CE133;
 
 e.
 
@@ -4326,9 +4932,9 @@ Organisme d’essai
 
 L’OFEN reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
 
-88
+133
 
-66
+74
 
 a.
 
@@ -4368,8 +4974,8 @@ marquage
 Les indications relatives à la consommation d’énergie et le marquage doivent être conformes:
 a. à la directive 92/75/CEE du Conseil du 22 septembre 1992 concernant
 l’indication de la consommation des appareils domestiques en énergie
-et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits89, et
-b. à la directive 94/2/CE90.
+et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits134, et
+b. à la directive 94/2/CE135.
 
 7.2
 
@@ -4384,24 +4990,23 @@ Disposition transitoire
 
 Les appareils se trouvant en stock en Suisse au 31 décembre 2009 peuvent être mis
 en circulation jusqu’au 31 décembre 2011 conformément aux exigences en vigueur
-au 31 décembre 2009 du présent appendice91.
+au 31 décembre 2009 du présent appendice136.
 
-89
-90
-91
+134
+135
 
 JO L 297 du 13 oct. 1992, p. 16.
 JO L 45 du 17 fév. 1994, p. 1, modifiée pour la dernière fois par la directive 2006/80/CE
 de la Commission du 23 oct. 2006, JO L 362 du 20 déc. 2006, p. 67.
-RO 2002 181, 2003 4747, 2004 4709, 2006 2411, 2008 1223
+136 RO 2002 181, 2003 4747, 2004 4709, 2006 2411, 2008 1223
 
-67
+75
 
 730.01
 
 Energie
 
-Appendice 2.392
+Appendice 2.3137
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences relatives à l’efficacité énergétique
@@ -4439,21 +5044,19 @@ s’applique.
 
 Les exigences énoncées au ch. 2.4 ne s’appliquent pas aux lampes visées à
 l’art. 1, let. a à g, du règlement (CE) no 244/2009 de la Commission du
-18 mars 2009 mettant en œuvre la directive 2005/32/CE du Parlement européen et du Conseil en ce qui concerne les exigences relatives à l’écoconception des lampes à usage domestique non dirigées93.
+18 mars 2009 mettant en œuvre la directive 2005/32/CE du Parlement européen et du Conseil en ce qui concerne les exigences relatives à l’écoconception des lampes à usage domestique non dirigées138.
 
-92
-
-93
-
-68
+137
 
 Nouvelle teneur selon le ch. II al. 2 de l’O du 24 juin 2009 (RO 2009 3473). ). Mise à jour
 selon le ch. I de l’O du 4 déc. 2009 (RO 2009 6837) et le ch. II de l’O du 10 déc. 2010,
 en vigueur depuis le 1er janv. 2011 (RO 2010 6125).
-JO L 76 du 24 mars 2009, p. 3.
+138 JO L 76 du 24 mars 2009, p. 3.
 Le texte des directives et règlements s’obtient aux conditions fixées dans
 l’O du 23 nov. 2005 sur les émoluments des publications (RS 172.041.11) auprès de
 l’OFCL, Vente des publications fédérales, 3003 Berne, ou auprès de switec.
+
+76
 
 730.01
 
@@ -4468,7 +5071,7 @@ Exigences applicables à la mise en circulation
 Les lampes visées au ch. 1.1 peuvent être mises en circulation si elles remplissent au moins les exigences de la classe d’efficacité E au sens de la
 directive 98/11/CE de la Commission du 27 janvier 1998 portant modalités
 d’application de la directive 92/75/CEE du Conseil en ce qui concerne
-l’indication de la consommation d’énergie des lampes domestiques94, ou les
+l’indication de la consommation d’énergie des lampes domestiques139, ou les
 exigences énoncées au ch. 2.4 du présent appendice. Cette disposition
 s’applique jusqu’au 31 août 2010.
 
@@ -4477,9 +5080,9 @@ s’applique jusqu’au 31 août 2010.
 Les exigences visées au ch. 2.1 ne s’appliquent pas:
 a. aux lampes faisant partie d’un appareil dont la fonction principale n’est
 pas de produire de la lumière;
-b. aux ampoules décoratives95 dont la consommation ne dépasse pas 60 W
-(nombre de pièces par modèle limité à 10 000 par an);
-c. aux lampes spéciales96 en nombre réduit;
+b. aux ampoules décoratives140 dont la consommation ne dépasse pas
+60 W (nombre de pièces par modèle limité à 10 000 par an);
+c. aux lampes spéciales141 en nombre réduit;
 d. aux lampes soffite aux fins de remplacement.
 
 2.3
@@ -4491,34 +5094,30 @@ de lampes soffite.
 
 2.4
 
-Les lampes visées au ch. 1.1 peuvent être mises en circulation si elles remplissent au moins les exigences du règlement (CE) no 244/200997. Cette disposition s’applique à partir du 1er septembre 2010.
+Les lampes visées au ch. 1.1 peuvent être mises en circulation si elles remplissent au moins les exigences du règlement (CE) no 244/2009142. Cette
+disposition s’applique à partir du 1er septembre 2010.
 
 3
 
 Procédure d’expertise énergétique
 
 La consommation énergétique et les autres propriétés des lampes mentionnées au
-ch. 1.1 sont mesurées selon la norme européenne EN 5028598.
+ch. 1.1 sont mesurées selon la norme européenne EN 50285143.
 
-94
-95
-
-96
-
-97
-98
+139
+140
 
 JO L 71 du 10 mars 1998, p. 1.
 On entend par ampoule décorative les ampoules dotées d’un filament incandescent visible
 et décoratif, les ampoules de couleur et les ampoules dont la forme est
 spécialement décorative.
-Les lampes spéciales visées par cette exception sont les lampes destinées à des usages
+141 Les lampes spéciales visées par cette exception sont les lampes destinées à des usages
 spéciaux pour lesquelles il n’existe pas d’ampoule au sens du ch. 2.1 vu leur nombre
 limité.
-JO L 76 du 24 mars 2009, p. 3.
-Le texte de cette norme EN s’obtient auprès d’electrosuisse.
+142 JO L 76 du 24 mars 2009, p. 3.
+143 Le texte de cette norme EN s’obtient auprès d’electrosuisse.
 
-69
+77
 
 730.01
 
@@ -4583,7 +5182,7 @@ Organisme d’essai
 
 L’OFEN reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
 
-70
+78
 
 a.
 
@@ -4617,8 +5216,8 @@ Indications et marquage
 7.1
 
 Les indications relatives à la consommation d’énergie et le marquage doivent être conformes:
-a. à la directive 92/75/CEE99, et
-b. à la directive 95/12/CE100.
+a. à la directive 92/75/CEE144, et
+b. à la directive 95/12/CE145.
 
 7.2
 
@@ -4632,23 +5231,23 @@ Disposition transitoire
 
 Les appareils se trouvant en stock en Suisse au 31 décembre 2009 peuvent être mis
 en circulation jusqu’au 31 décembre 2011 conformément aux exigences en vigueur
-au 31 décembre 2009 du présent appendice101.
+au 31 décembre 2009 du présent appendice146.
 
-99
-100
-101
+144
+145
+146
 
 JO L 297 du 13 oct. 1992, p. 16.
 JO L 71 du 10 mars 1998, p. 1.
 RO 2008 1223
 
-71
+79
 
 730.01
 
 Energie
 
-Appendice 2.4102
+Appendice 2.4147
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences relatives à l’efficacité énergétique des machines
@@ -4678,28 +5277,28 @@ Les appareils visés au ch. 1.1 peuvent être mis en circulation s’ils remplis
 moins les exigences de la classe d’efficacité A au sens de la directive 95/12/CE de la
 Commission, du 23 mai 1995, portant modalités d’application de la directive
 92/75/CEE du Conseil en ce qui concerne l’indication de la consommation d’énergie
-des machines à laver le linge domestiques103.
+des machines à laver le linge domestiques148.
 
 3
 
 Procédure d’expertise énergétique
 
 La consommation d’énergie et d’autres caractéristiques des appareils visés au ch. 1
-sont mesurées selon la norme européenne EN 60456104.
+sont mesurées selon la norme européenne EN 60456149.
 
-102
+147
 
 Anciennement appendice 3.1. Introduit par le ch. II al. 1 de l’O du 7 déc. 2001
 (RO 2002 181). Nouvelle teneur selon le ch. II al. 2 de l’O du 24 juin 2009
 (RO 2009 3473). Mise à jour selon le ch. I de l’O du 4 déc. 2009 (RO 2009 6837) et le
 ch. II de l’O du 10 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6125).
-103 JO L 136 du 21 juin 1995, p. 1.
+148 JO L 136 du 21 juin 1995, p. 1.
 Le texte des directives s’obtient aux conditions fixées dans l’O du 23 nov. 2005 sur les
 émoluments des publications (RS 172.041.11) auprès de l’OFCL, Vente des publications
 fédérales, 3003 Berne, ou auprès de switec.
-104 Le texte de cette norme EN s’obtient auprès d’electrosuisse.
+149 Le texte de cette norme EN s’obtient auprès d’electrosuisse.
 
-72
+80
 
 730.01
 
@@ -4751,7 +5350,7 @@ d.
 
 les résultats des tests de consommation d’énergie effectués selon la norme
 européenne EN 60456 et la classification correspondante en vertu de la
-directive 95/12/CE105;
+directive 95/12/CE150;
 
 e.
 
@@ -4763,7 +5362,7 @@ Organisme d’essai
 
 L’OFEN reconnaît un organisme d’essai lorsque celui-ci (art. 21a, al. 1, let. c):
 
-105
+150
 
 a.
 
@@ -4788,7 +5387,7 @@ fait en sorte que les données dignes de protection restent secrètes.
 
 JO L 136 du 21 juin 1995, p. 1.
 
-73
+81
 
 730.01
 
@@ -4802,8 +5401,8 @@ Indications et marquage
 
 Les indications relatives à la consommation d’énergie, à l’efficacité de
 lavage et à l’effet d’essorage ainsi que le marquage doivent être conformes:
-a. à la directive 92/75/CEE106, et
-b. à la directive 95/12/CE107.
+a. à la directive 92/75/CEE151, et
+b. à la directive 95/12/CE152.
 
 7.2
 
@@ -4824,10 +5423,10 @@ Les appareils se trouvant en stock en Suisse au 31 décembre 2009 et qui ne sont
 conformes aux exigences visées au ch. 2 du présent appendice peuvent être mis en
 circulation jusqu’au 31 décembre 2011.
 
-106
-107
+151
+152
 
-74
+82
 
 JO L 297 du 13 oct. 1992, p. 16.
 JO L 136 du 21 juin 1995, p. 1
@@ -4836,7 +5435,7 @@ JO L 136 du 21 juin 1995, p. 1
 
 Ordonnance
 
-Appendice 2.5108
+Appendice 2.5153
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences relatives à l’efficacité énergétique
@@ -4863,27 +5462,27 @@ Les appareils visés au ch. 1.1 peuvent être mis en circulation s’ils remplis
 moins les exigences de la classe d’efficacité A au sens de la directive 95/13/CE de la
 Commission, du 23 mai 1995, portant modalités d’application de la directive
 92/75/CEE du Conseil en ce qui concerne l’indication de la consommation d’énergie
-des sèche-linge à tambour109.
+des sèche-linge à tambour154.
 
 3
 
 Procédure d’expertise énergétique
 
 La consommation d’énergie et d’autres caractéristiques des appareils visés au ch. 1
-sont mesurées selon la norme européenne EN 61121110.
+sont mesurées selon la norme européenne EN 61121155.
 
-108
+153
 
 Anciennement appendice 3.2. Introduit par le ch. II al. 1 de l’O du 7 déc. 2001
 (RO 2002 181). Nouvelle teneur selon le ch. II al. 2 de l’O du 24 juin 2009, en vigueur
 depuis le 1er janv. 2010 (RO 2009 3473).
-109 JO L 136 du 21 juin 1995, p. 28.
+154 JO L 136 du 21 juin 1995, p. 28.
 Le texte des directives s’obtient aux conditions fixées dans l’O du 23 nov. 2005 sur les
 émoluments des publications (RS 172.041.11) auprès de l’OFCL, Vente des publications
 fédérales, 3003 Berne, ou auprès de switec.
-110 Le texte de cette norme EN s’obtient auprès d’electrosuisse.
+155 Le texte de cette norme EN s’obtient auprès d’electrosuisse.
 
-75
+83
 
 730.01
 
@@ -4935,7 +5534,7 @@ d.
 
 les résultats des tests de consommation d’énergie effectués selon la norme
 européenne EN 61121 et la classification correspondante en vertu de la
-directive 95/13/CE111;
+directive 95/13/CE156;
 
 e.
 
@@ -4947,9 +5546,9 @@ Organisme d’essai
 
 L’OFEN reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
 
-111
+156
 
-76
+84
 
 a.
 
@@ -4986,8 +5585,8 @@ marquage
 7.1
 
 Les indications relatives à la consommation d’énergie et le marquage doivent être conformes:
-a. à la directive 92/75/CEE112, et
-b. à la directive 95/13/CE113.
+a. à la directive 92/75/CEE157, et
+b. à la directive 95/13/CE158.
 
 7.2
 
@@ -5001,19 +5600,19 @@ Disposition transitoire
 Les appareils non conformes aux exigences visées au ch. 2 du présent appendice
 peuvent être mis en circulation jusqu’au 31 décembre 2011 au plus tard.
 
-112
-113
+157
+158
 
 JO L 297 du 13 oct. 1992, p. 16.
 JO L 136 du 21 juin 1995, p. 1
 
-77
+85
 
 730.01
 
 Energie
 
-Appendice 2.6114
+Appendice 2.6159
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences relatives à l’efficacité énergétique
@@ -5038,27 +5637,27 @@ Exigences applicables à la mise en circulation
 Les appareils visés au ch. 1.1 peuvent être mis en circulation s’ils remplissent au moins les exigences de la classe d’efficacité C au sens de la directive
 96/60/CE de la Commission du 19 septembre 1996 portant modalités
 d’application de la directive 92/75/CEE du Conseil en ce qui concerne
-l’indication de la consommation d’énergie des lavantes-séchantes domestiques combinées115.
+l’indication de la consommation d’énergie des lavantes-séchantes domestiques combinées160.
 
 3
 
 Procédure d’expertise énergétique
 La consommation d’énergie et d’autres caractéristiques des appareils visés
-au ch. 1 sont mesurées selon la norme européenne EN 50229116.
+au ch. 1 sont mesurées selon la norme européenne EN 50229161.
 
-114
+159
 
 Anciennement appendice 3.5. Introduit par le ch. II al. 1 de l’O du 7 déc. 2001
 (RO 2002 181). Nouvelle teneur selon le ch. II al. 2 de l’O du 24 juin 2009
 (RO 2009 3473). Mise à jour selon le ch. I de l’O du 4 déc. 2009 (RO 2009 6837)
 et le ch. II de l’O du 10 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6125).
-115 JO L 266 du 18 oct. 1996, p. 1.
+160 JO L 266 du 18 oct. 1996, p. 1.
 Le texte des directives s’obtient aux conditions fixées dans l’O du 23 nov. 2005 sur les
 émoluments des publications (RS 172.041.11) auprès de l’OFCL, Vente des publications
 fédérales, 3003 Berne, ou auprès de switec.
-116 Le texte de cette norme EN s’obtient auprès d’electrosuisse.
+161 Le texte de cette norme EN s’obtient auprès d’electrosuisse.
 
-78
+86
 
 730.01
 
@@ -5097,7 +5696,7 @@ d.
 
 les résultats des tests de consommation d’énergie effectués selon la norme
 européenne EN 50229 et la classification correspondante en vertu de la
-directive 96/60/CE117;
+directive 96/60/CE162;
 
 e.
 
@@ -5109,7 +5708,7 @@ Organisme d’essai
 
 L’OFEN reconnaît un organisme d’essai lorsque celui-ci (art. 21a, al. 1, let. c):
 
-117
+162
 
 a.
 
@@ -5134,7 +5733,7 @@ fait en sorte que les données dignes de protection restent secrètes.
 
 JO L 266 du 18 oct. 1996, p. 1.
 
-79
+87
 
 730.01
 
@@ -5148,8 +5747,8 @@ Indications et marquage
 
 Les indications relatives à la consommation d’énergie et à l’efficacité de
 lavage ainsi que le marquage doivent être conformes:
-a. à la directive 92/75/CEE118, et
-b à la directive 96/60/CE119.
+a. à la directive 92/75/CEE163, et
+b à la directive 96/60/CE164.
 
 7.2
 
@@ -5165,10 +5764,10 @@ Les appareils se trouvant en stock en Suisse au 31 décembre 2009 et qui ne sont
 conformes aux exigences visées au ch. 2 du présent appendice peuvent être mis en
 circulation jusqu’au 31 décembre 2011.
 
-118
-119
+163
+164
 
-80
+88
 
 JO L 297 du 13 oct. 1992, p. 16.
 JO L 266 du 18 oct. 1996, p. 1.
@@ -5177,7 +5776,7 @@ JO L 266 du 18 oct. 1996, p. 1.
 
 Ordonnance
 
-Appendice 2.7120
+Appendice 2.7165
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences relatives à l’efficacité énergétique des fours
@@ -5205,28 +5804,28 @@ Les appareils visés au ch. 1.1 peuvent être mis en circulation s’ils remplis
 moins les exigences de la classe d’efficacité B au sens de la directive 2002/40/CE de
 la Commission du 8 mai 2002 portant modalités d’application de la directive
 92/75/CEE du Conseil en ce qui concerne l’indication de la consommation d’énergie
-des fours électriques à usage domestique121.
+des fours électriques à usage domestique166.
 
 3
 
 Procédure d’expertise énergétique
 
 La consommation d’énergie et d’autres caractéristiques des appareils visés au ch. 1
-sont mesurées selon la norme européenne EN 50304122.
+sont mesurées selon la norme européenne EN 50304167.
 
-120
+165
 
 Anciennement appendice 3.7. Introduit par le ch. I al. 2 de l’O du 19 nov. 2003
 (RO 2003 4747). Nouvelle teneur selon le ch. II al. 2 de l’O du 24 juin 2009
 (RO 2009 3473). Mise à jour selon le ch. I de l’O du 4 déc. 2009 (RO 2009 6837)
 et le ch. II de l’O du 10 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6125).
-121 JO L 128 du 15 mai 2002, p. 45.
+166 JO L 128 du 15 mai 2002, p. 45.
 Le texte des directives s’obtient aux conditions fixées dans l’O du 23 nov. 2005 sur les
 émoluments des publications (RS 172.041.11) auprès de l’OFCL, Vente des publications
 fédérales, 3003 Berne, ou auprès de switec.
-122 Le texte de cette norme EN s’obtient auprès d’electrosuisse.
+167 Le texte de cette norme EN s’obtient auprès d’electrosuisse.
 
-81
+89
 
 730.01
 
@@ -5278,7 +5877,7 @@ d.
 
 les résultats des tests de consommation d’énergie effectués selon la norme
 européenne EN 50304 et la classification correspondante en vertu de la
-directive 2002/40/CE123;
+directive 2002/40/CE168;
 
 e.
 
@@ -5290,9 +5889,9 @@ Organisme d’essai
 
 L’OFEN reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
 
-123
+168
 
-82
+90
 
 a.
 
@@ -5329,8 +5928,8 @@ marquage
 7.1
 
 Les indications relatives à la consommation d’énergie et le marquage doivent être conformes:
-a. à la directive 92/75/CEE124, et
-b. à la directive 2002/40/CE125.
+a. à la directive 92/75/CEE169, et
+b. à la directive 2002/40/CE170.
 
 7.2
 
@@ -5347,19 +5946,19 @@ Les appareils se trouvant en stock en Suisse au 31 décembre 2009 et qui ne sont
 conformes aux exigences visées au ch. 2 du présent appendice peuvent être mis en
 circulation jusqu’au 31 décembre 2011.
 
-124
-125
+169
+170
 
 JO L 297 du 13 oct. 1992, p. 16.
 JO L 128 du 15 mai 2002, p. 45.
 
-83
+91
 
 730.01
 
 Energie
 
-Appendice 2.8126
+Appendice 2.8171
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences relatives à l’efficacité énergétique en mode veille et
@@ -5374,7 +5973,7 @@ Le présent appendice s’applique, conformément au règlement (CE)
 no 1275/2008 de la Commission du 17 décembre 2008 portant application de
 la directive 2005/32/CE du Parlement européen et du Conseil en ce qui
 concerne les exigences d’écoconception relatives à la consommation d’électricité en mode veille et en mode arrêt des équipements ménagers et de
-bureau électriques et électroniques127, aux équipements ménagers et de
+bureau électriques et électroniques172, aux équipements ménagers et de
 bureau électriques et électroniques qui sont produits en série et qui doivent
 être alimentés par le secteur pour fonctionner normalement.
 
@@ -5382,7 +5981,7 @@ bureau électriques et électroniques qui sont produits en série et qui doivent
 
 Ne tombent pas dans le champ d’application:
 a. les équipements de traitement de l’information qui ne font pas partie de
-la classe B définie par la norme EN 55022:2006128;
+la classe B définie par la norme EN 55022:2006173;
 b. les équipements qui sont produits en très petite série et ne font pas
 l’objet d’une commercialisation à grande échelle.
 
@@ -5392,7 +5991,7 @@ Exigences applicables à la mise en circulation
 
 2.1
 
-Les appareils visés au ch. 1.1 peuvent être mis en circulation s’ils remplissent les exigences du règlement (CE) no 1275/2008129.
+Les appareils visés au ch. 1.1 peuvent être mis en circulation s’ils remplissent les exigences du règlement (CE) no 1275/2008174.
 
 2.2
 
@@ -5400,19 +5999,19 @@ Ces appareils doivent remplir les exigences figurant à l’annexe II, ch. 1, du
 règlement (CE) no 1275/2008 à partir du 1er janvier 2010 et les exigences
 énoncées au ch. 2 de la même annexe à partir du 1er janvier 2013.
 
-126
+171
 
 Introduit par le ch. II al. 3 de l’O du 24 juin 2009 (RO 2009 3473). Mise à jour selon le
 ch. I de l’O du 4 déc. 2009 (RO 2009 6837) et le ch. II de l’O du 10 déc. 2010, en vigueur
 depuis le 1er janv. 2011 (RO 2010 6125).
-127 JO L 339 du 18 déc. 2008, p. 45.
+172 JO L 339 du 18 déc. 2008, p. 45.
 Le texte des directives et règlements s’obtient aux conditions fixées dans l’O du
 23 nov. 2005 sur les émoluments des publications (RS 172.041.11) auprès de l’OFCL,
 Vente des publications fédérales, 3003 Berne, ou auprès de switec.
-128 Le texte des normes EN et IEC s’obtient auprès d’electrosuisse.
-129 JO L 339 du 18 déc. 2008, p. 45.
+173 Le texte des normes EN et IEC s’obtient auprès d’electrosuisse.
+174 JO L 339 du 18 déc. 2008, p. 45.
 
-84
+92
 
 730.01
 
@@ -5423,7 +6022,7 @@ Ordonnance
 Procédure d’expertise énergétique
 
 La puissance absorbée et d’autres caractéristiques des appareils visés au ch. 1 sont
-mesurées selon le ch. 5 de la norme IEC 62087130 de la Commission électrotechnique internationale.
+mesurées selon le ch. 5 de la norme IEC 62087175 de la Commission électrotechnique internationale.
 
 4
 
@@ -5482,7 +6081,7 @@ Organisme d’essai
 
 L’OFEN reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
 
-130
+175
 
 a.
 
@@ -5497,22 +6096,23 @@ c.
 
 dispose de locaux et d’équipements appropriés;
 
+Le texte des normes EN et IEC s’obtient auprès d’electrosuisse.
+
+93
+
+730.01
+
+Energie
+
 d.
 
 entretient un système de documentation approprié;
 
-Le texte des normes EN et IEC s’obtient auprès d’electrosuisse.
-
-85
-
-730.01
 e.
 
-7
-
-Energie
-
 fait en sorte que les données dignes de protection restent secrètes.
+
+7
 
 Disposition transitoire
 
@@ -5536,13 +6136,13 @@ b. les équipements ménagers non conformes aux exigences visées au ch. 2
 peuvent être mis en circulation jusqu’au 31 décembre 2011 s’ils se
 trouvent en stock en Suisse au 31 décembre 2010.
 
-86
+94
 
 730.01
 
 Ordonnance
 
-Appendice 2.9131
+Appendice 2.9176
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let c)
 
 Exigences relatives à l’efficacité énergétique des décodeurs
@@ -5576,7 +6176,7 @@ Les appareils visés au ch. 1.1 peuvent être mis en circulation s’ils satisfo
 aux critères ci-après.
 Puissance absorbée maximale
 
-131
+176
 
 Mode
 
@@ -5624,7 +6224,7 @@ Introduit par le ch. II al. 3 de l’O du 24 juin 2009 (RO 2009 3473). Mise à j
 ch. I de l’O du 4 déc. 2009 (RO 2009 6837) et le ch. II de l’O du 10 déc. 2010, en vigueur
 depuis le 1er janv. 2011 (RO 2010 6125).
 
-87
+95
 
 730.01
 2.2
@@ -5698,7 +6298,7 @@ réseau électrique sans exécuter les fonctions principales pour lesquelles il 
 conçu, mais dans lequel il peut recevoir des données externes et être commuté vers un autre mode par télécommande ou par un signal interne ou
 externe.
 
-88
+96
 
 730.01
 
@@ -5709,7 +6309,7 @@ Ordonnance
 Procédure d’expertise énergétique
 
 La puissance absorbée et d’autres caractéristiques des appareils visés au ch. 1 sont
-mesurées selon la norme IEC 62087132 de la Commission électrotechnique internationale.
+mesurées selon la norme IEC 62087177 de la Commission électrotechnique internationale.
 
 4
 
@@ -5767,7 +6367,7 @@ Organisme d’essai
 
 L’OFEN reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
 
-132
+177
 
 a.
 
@@ -5784,7 +6384,7 @@ dispose de locaux et d’équipements appropriés;
 
 Le texte de cette norme IEC s’obtient auprès d’electrosuisse.
 
-89
+97
 
 730.01
 
@@ -5806,13 +6406,13 @@ Les appareils se trouvant en stock en Suisse au 31 décembre 2009 et qui ne sont
 conformes aux exigences visées au ch. 2 du présent appendice peuvent être mis en
 circulation jusqu’au 31 décembre 2011.
 
-90
+98
 
 730.01
 
 Ordonnance
 
-Appendice 2.10133
+Appendice 2.10178
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences relatives à l’efficacité énergétique
@@ -5833,7 +6433,7 @@ cage (moteur asynchrone), une tension nominale jusqu’à 1000 V, une puissance 
 Ne tombent pas dans le champ d’application:
 a. les moteurs utilisés dans les zones exposées aux explosions;
 b. les moteurs spéciaux pour fonctionnement avec variateur de fréquence
-selon la norme IEC 60034-25134 de la Commission électrotechnique
+selon la norme IEC 60034-25179 de la Commission électrotechnique
 internationale, et
 c. les moteurs complètement intégrés dans les machines (pompes, ventilateurs, compresseurs).
 
@@ -5859,14 +6459,14 @@ Procédure d’expertise énergétique
 Le rendement et d’autres caractéristiques des moteurs standard visés au ch. 1.1 sont
 mesurés selon la norme IEC 60034-30 de la Commission électrotechnique internationale.
 
-133
+178
 
 Introduit par le ch. II al. 3 de l’O du 24 juin 2009 (RO 2009 3473). Mise à jour selon le
 ch. I de l’O du 4 déc. 2009 (RO 2009 6837) et le ch. II de l’O du 10 déc. 2010, en vigueur
 depuis le 1er janv. 2011 (RO 2010 6125).
-134 Le texte des normes IEC s’obtient auprès d’electrosuisse.
+179 Le texte des normes IEC s’obtient auprès d’electrosuisse.
 
-91
+99
 
 730.01
 
@@ -5928,9 +6528,6 @@ les rapports d’expertise propres ou rédigés par des tiers.
 Organisme d’essai
 
 L’OFEN reconnaît un organisme d’essai quand celui-ci (art. 21a, al. 1, let. c):
-
-92
-
 a.
 
 est franc de tout intérêt commercial, financier ou autre qui pourrait nuire aux
@@ -5951,6 +6548,8 @@ entretient un système de documentation approprié;
 e.
 
 fait en sorte que les données dignes de protection restent secrètes.
+
+100
 
 730.01
 
@@ -5973,13 +6572,13 @@ Les appareils se trouvant en stock en Suisse au 31 décembre 2009 et qui ne sont
 conformes aux exigences visées au ch. 2 du présent appendice peuvent être mis en
 circulation jusqu’au 31 décembre 2011.
 
-93
+101
 
 730.01
 
 Energie
 
-Appendice 2.11135
+Appendice 2.11180
 (art. 7, al. 1 et 2, 10, al. 1 à 4, 11, al. 1, 21a, al. 1, let. c)
 
 Exigences relatives à l’efficacité énergétique
@@ -6015,24 +6614,24 @@ Les appareils visés au ch. 1.1 peuvent être mis en circulation s’ils remplis
 6 avril 2009 portant application de la directive 2005/32/CE du Parlement
 européen et du Conseil en ce qui concerne les exigences d’écoconception
 relatives à la consommation d’électricité hors charge et au rendement moyen
-en mode actif des sources d’alimentation externes136.
+en mode actif des sources d’alimentation externes181.
 
 2.2
 
 Ces appareils doivent remplir les exigences figurant à l’annexe I, ch. 1,
 let. a, du règlement (CE) no 278/2009 à partir du 1er janvier 2010 et les exigences figurant au ch. 1, let. b, de la même annexe à partir du 1er mai 2011.
 
-135
+180
 
 Introduit par le ch. II al. 3 de l’O du 24 juin 2009 (RO 2009 3473). Mise à jour selon le
 ch. I de l’O du 4 déc. 2009 (RO 2009 6837) et le ch. II de l’O du 10 déc. 2010, en vigueur
 depuis le 1er janv. 2011 (RO 2010 6125).
-136 JO L 93 du 7 avril 2009, p. 3.
+181 JO L 93 du 7 avril 2009, p. 3.
 Le texte des directives et règlements s’obtient aux conditions fixées dans l’O du
 23 nov. 2005 sur les émoluments des publications (RS 172.041.11) auprès de l’OFCL,
 Vente des publications fédérales, 3003 Berne, ou auprès de switec.
 
-94
+102
 
 730.01
 
@@ -6043,7 +6642,7 @@ Ordonnance
 Procédure d’expertise énergétique
 
 La puissance absorbée et d’autres caractéristiques des appareils visés au ch. 1.1 sont
-mesurées selon la norme IEC 62301137 de la Commission électrotechnique internationale.
+mesurées selon la norme IEC 62301182 de la Commission électrotechnique internationale.
 
 4
 
@@ -6101,7 +6700,7 @@ Organisme d’essai
 
 L’OFEN reconnaît un organisme d’essai lorsque celui-ci (art. 21a, al. 1, let. c):
 
-137
+182
 
 a.
 
@@ -6116,22 +6715,23 @@ c.
 
 dispose de locaux et d’équipements appropriés;
 
+Le texte de cette norme IEC s’obtient auprès d’electrosuisse.
+
+103
+
+730.01
+
+Energie
+
 d.
 
 entretient un système de documentation approprié;
 
-Le texte de cette norme IEC s’obtient auprès d’electrosuisse.
-
-95
-
-730.01
 e.
 
-7
-
-Energie
-
 fait en sorte que les données dignes de protection restent secrètes.
+
+7
 
 Disposition transitoire
 
@@ -6139,28 +6739,28 @@ Les appareils se trouvant en stock en Suisse au 31 décembre 2009 et qui ne sont
 conformes aux exigences visées au ch. 2 du présent appendice peuvent être mis en
 circulation jusqu’au 31 décembre 2011.
 
-96
+104
 
 Ordonnance
 
 730.01
-Appendices 3.1 et 3.2138
+Appendices 3.1 et 3.2183
 
-138
+183
 
 Actuellement appendices 2.4 et 2.5.
 
-97
+105
 
 730.01
 
 Energie
 
-Appendice 3.3139
+Appendice 3.3184
 
-139
+184
 
-98
+106
 
 Introduit par le ch. II al. 1 de l’O du 7 déc. 2001 (RO 2002 181). Abrogé par l’art. 30
 let. c, ci- devant.
@@ -6169,7 +6769,7 @@ let. c, ci- devant.
 
 Ordonnance
 
-Appendice 3.4140
+Appendice 3.4185
 (art. 7, al. 1 et 2, 11, al. 1)
 
 Indications relatives à la consommation d’énergie et
@@ -6197,12 +6797,12 @@ Indications et marquage
 Les indications relatives à la consommation d’énergie et aux effets de nettoyage et de séchage ainsi que le marquage sont conformes à:
 a. la directive 92/75/CEE du Conseil du 22 septembre 1992 concernant
 l’indication de la consommation des appareils domestiques en énergie
-et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits141; et
+et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits186; et
 b. la directive 97/17/CE de la Commission, du 16 avril 1997, portant
 modalités d’application de la directive 92/75/CEE du Conseil en ce qui
 concerne l’indication de la consommation d’énergie des lave-vaisselle
-domestiques142, modifiée par la directive 1999/9/CE de la Commission
-du 26 février 1999143.
+domestiques187, modifiée par la directive 1999/9/CE de la Commission
+du 26 février 1999188.
 
 2.2
 
@@ -6210,18 +6810,18 @@ Quiconque met en circulation des lave-vaisselle domestiques doit veiller à ce
 que l’étiquette énergétique figure sur les modèles d’exposition desdits appareils, sur l’emballage et sur les documents de vente (prospectus, mode
 d’emploi, etc.).
 
-140
+185
 
 Introduit par le ch. II al. 1 de l’O du 7 déc. 2001 (RO 2002 181). Mis à jour selon
 le ch. I al. 1 de l’O du 19 nov. 2003 (RO 2003 4747) et le ch. II al. 1 de l’O du
 9 juin 2006 (RO 2006 2411).
-141 JO L 297 du 13/10/1992, p. 16
-142 JO L 118 du 07/05/1997, p. 1
-143 JO L 056 du 04/03/1999, p. 46
+186 JO L 297 du 13/10/1992, p. 16
+187 JO L 118 du 07/05/1997, p. 1
+188 JO L 056 du 04/03/1999, p. 46
 Le texte des directives s’obtient aux conditions fixées dans l’O du 23 nov. 2005
 sur les émoluments des publications (RS 172.041.11) auprès de l’OFCL, Vente des publications fédérales, 3003 Berne, ou auprès de switec.
 
-99
+107
 
 730.01
 
@@ -6238,24 +6838,24 @@ Disposition transitoire
 Les appareils non conformes au présent appendice devront être retirés du
 marché le 31 décembre 2002 au plus tard.
 
-100
+108
 
 Ordonnance
 
 730.01
-Appendice 3.5144
+Appendice 3.5189
 
-144
+189
 
 Actuellement appendice 2.6.
 
-101
+109
 
 730.01
 
 Energie
 
-Appendice 3.6145
+Appendice 3.6190
 (art. 7, al. 1 et 2, 11, al. 1 et 2)
 
 Indication sur la consommation d’énergie et des émissions
@@ -6266,7 +6866,7 @@ Champ d’application
 
 Le présent appendice s’applique aux voitures de tourisme neuves produites en série
 au sens de l’art. 11, al. 2, let. a, de l’ordonnance du 19 juin 1995 concernant les
-exigences techniques requises pour les véhicules routiers (OETV)146 qui n’ont pas
+exigences techniques requises pour les véhicules routiers (OETV)191 qui n’ont pas
 encore été immatriculées et dont le kilométrage ne dépasse pas 2000 km.
 
 2
@@ -6290,7 +6890,7 @@ voiture de tourisme est proposée à la vente.
 2.2
 2.2.1
 
-145
+190
 
 Contenu de l’étiquette-énergie
 L’étiquette-énergie doit comporter les indications suivantes:
@@ -6300,16 +6900,16 @@ c. le type de boîte de vitesses, le nombre de vitesses ou de séquences et le
 mode de passage;
 d. le poids à vide selon l’art. 7, al. 1, OETV;
 e. la classification selon les niveaux d’émission Euro conformément à la
-directive 70/220/CEE147 du Conseil, du 20 mars 1970, concernant le
+directive 70/220/CEE192 du Conseil, du 20 mars 1970, concernant le
 rapprochement des législations des Etats membres relatives aux mesures à prendre contre la pollution de l’air par le gaz provenant des moteurs à allumage commandé équipant les véhicules à moteur et au rè-
 
 Introduit par le ch. II al. 2 de l’O du 4 sept. 2002 (RO 2002 3005). Nouvelle teneur selon
 le ch. II de l’O du 10 juin 2011, en vigueur depuis le 1er août 2011 (RO 2011 3477).
-146 RS 741.41
-147 JO L 76 du 6.4.1970, p. 1; modifiée en dernier lieu par la directive 2006/96/CE, JO L 363
+191 RS 741.41
+192 JO L 76 du 6.4.1970, p. 1; modifiée en dernier lieu par la directive 2006/96/CE, JO L 363
 du 20.12.2006, p. 81.
 
-102
+110
 
 730.01
 
@@ -6321,7 +6921,7 @@ h.
 i.
 j.
 
-glement (CE) no 715/2007148 du Parlement européen et du Conseil du
+glement (CE) no 715/2007193 du Parlement européen et du Conseil du
 20 juin 2007 relatif à la réception des véhicules à moteur au regard des
 émissions des véhicules particuliers et utilitaires légers (Euro 5 et Euro
 6) et aux informations sur la réparation et l’entretien des véhicules;
@@ -6345,7 +6945,7 @@ tous les carburants dans le cas des moteurs fonctionnant avec plusieurs types
 de carburants, il convient de se procurer les informations nécessaires pour
 les indications figurant sur l’étiquette-énergie auprès de l’organe d’expertise
 compétent conformément à l’annexe 2 de l’ordonnance du 19 juin 1995 sur
-la réception par type des véhicules routiers (ORT)149.
+la réception par type des véhicules routiers (ORT)194.
 
 2.2.4
 
@@ -6366,19 +6966,19 @@ Méthode de mesure
 
 La consommation d’énergie et les émissions de CO2 des voitures de tourisme doivent être mesurées conformément à l’art. 97, al. 5, OETV.
 
-148
+193
 
 JO L 171 du 29.6.2007, p. 1; modifiée en dernier lieu par le règlement (CE) no 595/2009,
 JO L 188 du 18.07.2009, p. 1.
-149 RS 741.511
+194 RS 741.511
 
-103
+111
 
 730.01
 
-Energie
-
 2.5
+
+Energie
 
 Consommation d’énergie
 
@@ -6438,11 +7038,17 @@ L’indice se calcule pour 70 % à partir de la consommation d’énergie absolu
 et pour 30 % à partir de l’efficacité énergétique relative. La consommation
 d’énergie absolue se réfère à l’énergie primaire et est indiquée en équivalents essence d’énergie primaire. L’efficacité énergétique relative est le quotient de la consommation d’énergie absolue par le poids à vide.
 
+112
+
+730.01
+
+Ordonnance
+
 2.7.3
 
 L’indice (BWZ) se calcule selon la formule suivante:
 
-BWZi  (1  r )  Ei 'r  EEi '  5 100
+BWZi  (1  r )  Ei ' r  EEi '  5 100
 où:
 
 r:
@@ -6450,11 +7056,6 @@ r:
 facteur de relativisation de 0,30;
 
 E i ' : consommation d’énergie absolue normée du véhicule i en
-104
-
-730.01
-
-Ordonnance
 
 litres d’équivalent essence d’énergie primaire aux 100 km;
 
@@ -6484,10 +7085,13 @@ E
 1 n
 1 n
 2
-Ei et  E   ( Ei  E ) 2
-
+E
+
+
+( Ei  E ) 2
+ i et E n 
 n i 1
-n i 1
+i 1
 
 , où
 
@@ -6531,33 +7135,30 @@ sous le même numéro de réception par type et le même type de boîte de
 vitesses, l’efficacité énergétique est déterminée sur la base du modèle présentant le poids à vide le plus élevé.
 
 2.8
+2.8.1
 
 Voitures de tourisme fonctionnant avec plusieurs agents
 énergétiques
-
-2.8.1
-
 Pour les voitures de tourisme fonctionnant avec plusieurs types de carburants dont la réception par type spécifie qu’elles peuvent rouler avec différents agents énergétiques disponibles sur tout le territoire suisse, l’indication
-des émissions de CO2 et le calcul de l’équivalent essence et de l’efficacité
-énergétique doivent se faire en fonction de l’agent énergétique qui présente
-l’équivalent essence d’énergie primaire le plus faible.
 
-2.8.2
-
-Pour les voitures de tourisme dont la réception par type spécifie qu’elles sont
-à propulsion partiellement électrique et dont les batteries peuvent être
-rechargées sur le secteur, l’équivalent essence et l’efficacité énergétique sont
-
-105
+113
 
 730.01
 
 Energie
 
-calculés sur la base de la somme de la consommation de courant et de
-carburant.
+des émissions de CO2 et le calcul de l’équivalent essence et de l’efficacité
+énergétique doivent se faire en fonction de l’agent énergétique qui présente
+l’équivalent essence d’énergie primaire le plus faible.
+2.8.2
 
 2.9
+
+Pour les voitures de tourisme dont la réception par type spécifie qu’elles sont
+à propulsion partiellement électrique et dont les batteries peuvent être
+rechargées sur le secteur, l’équivalent essence et l’efficacité énergétique sont
+calculés sur la base de la somme de la consommation de courant et de
+carburant.
 
 Classement des voitures de tourisme
 dans les catégories d’efficacité énergétique
@@ -6607,7 +7208,16 @@ Les indications figurant sur l’étiquette-énergie doivent être présentées 
 le code couleur suivant:
 a. texte noir sur fond blanc ou dans des barres horizontales en blanc sur
 fond gris;
-b. catégories d’efficacité énergétique A à G: A vert foncé (code CMYK
+
+114
+
+Ordonnance
+
+730.01
+
+b.
+
+catégories d’efficacité énergétique A à G: A vert foncé (code CMYK
 X0X0); B vert clair (code CMYK 70X0); C vert jaune (code CMYK
 30X0); D jaune (code CMYK 00X0); E jaune orangé (code CMYK
 03X0); F orange (code CMYK 07X0); G rouge (code CMYK 0XX0).
@@ -6617,72 +7227,72 @@ X0X0); B vert clair (code CMYK 70X0); C vert jaune (code CMYK
 Les autres indications doivent être présentées selon les figures 1 à 6 en
 fonction du type de véhicule.
 
-106
-
-Ordonnance
-
-730.01
-Figure 1
-
-Véhicules à essence
-
-107
+115
 
 730.01
 
 Energie
 
+Figure 1
+
+Véhicules à essence
+
+116
+
+Ordonnance
+
+730.01
 Figure 2
 
 Véhicules diesel ou véhicules pouvant rouler avec du
 gaz de pétrole liquéfié (GPL)
 
-108
-
-Ordonnance
+117
 
 730.01
+
+Energie
+
 Figure 3
 
 Véhicules à gaz
 
-109
-
-730.01
-
-Energie
-
-Figure 4
-
-Véhicules pouvant rouler avec du carburant E85
-
-110
+118
 
 Ordonnance
 
 730.01
-Figure 5
+Figure 4
 
-Véhicules à propulsion exclusivement électrique
+Véhicules pouvant rouler avec du carburant E85
 
-111
+119
 
 730.01
 
 Energie
 
+Figure 5
+
+Véhicules à propulsion exclusivement électrique
+
+120
+
+Ordonnance
+
+730.01
 Figure 6
 
 Véhicules à propulsion partiellement électrique et
 dont les batteries peuvent être rechargées sur le secteur
 
-112
+121
 
 730.01
 
-Ordonnance
-
 3.2
+
+Energie
 
 Variante simplifiée (figures 7 à 12)
 
@@ -6694,72 +7304,72 @@ L’étiquette-énergie doit être présentée au format 140 mm × 180 mm.
 
 Pour le reste, la variante simplifiée se présente comme la variante de base.
 
-113
+122
+
+Ordonnance
+
+730.01
+Figure 7
+
+Véhicules à essence
+
+123
 
 730.01
 
 Energie
 
-Figure 7
-
-Véhicules à essence
-
-114
-
-Ordonnance
-
-730.01
 Figure 8
 
 Véhicules diesel ou pouvant rouler avec du gaz de
 pétrole liquéfié (GPL)
 
-115
+124
+
+Ordonnance
 
 730.01
-
-Energie
-
 Figure 9
 
 Véhicules à gaz
 
-116
-
-Ordonnance
-
-730.01
-Figure 10
-
-Véhicules pouvant rouler avec du carburant E85
-
-117
+125
 
 730.01
 
 Energie
 
-Figure 11
+Figure 10
 
-Véhicules à propulsion exclusivement électrique
+Véhicules pouvant rouler avec du carburant E85
 
-118
+126
 
 Ordonnance
 
 730.01
+Figure 11
+
+Véhicules à propulsion exclusivement électrique
+
+127
+
+730.01
+
+Energie
+
 Figure 12
 
 Véhicules à propulsion partiellement électrique et
 dont les batteries peuvent être rechargées sur le secteur
 
-119
+128
 
 730.01
 
-3.3
+Ordonnance
 
-Energie
+3.3
 
 Présentation sous forme électronique
 
@@ -6816,16 +7426,16 @@ pour qu’elles puissent être lues.
 4.1
 4.1.1
 
-120
-
 Adaptation et information
 Adaptation
 Le DETEC adapte chaque année les catégories d’efficacité énergétique A à
 G de l’étiquette-énergie en fonction des types de véhicules sur le marché.
 
+129
+
 730.01
 
-Ordonnance
+Energie
 
 4.1.2
 
@@ -6878,7 +7488,7 @@ Etablissement et remise de listes
 L’OFEN crée des bases de données et établit des listes comportant les indications visées au ch. 2.2.1, let. f à h, pour toutes les voitures de tourisme
 neuves mises sur le marché. Il établit notamment des classements en fonction du critère de la consommation d’énergie et des émissions de CO2. Les
 listes sont établies sur le modèle de l’annexe II de la directive 1999/94/CE
-du Parlement européen et du Conseil du 13 décembre 1999150 concernant la
+du Parlement européen et du Conseil du 13 décembre 1999195 concernant la
 disponibilité d’informations sur la consommation de carburant et les émissions de CO2 à l’intention des consommateurs lors de la commercialisation
 des voitures particulières neuves.
 
@@ -6892,47 +7502,48 @@ gratuitement sur demande.
 
 L’OFEN peut confier ces tâches à des tiers.
 
-150
+195
+
+130
 
 JO L 12 du 18.1.2000, p. 16.
 
-121
-
 730.01
 
-5
+Ordonnance
 
-Energie
+5
 
 Disposition transitoire
 
 Les vendeurs de voitures de tourisme neuves devront marquer les voitures au moyen
 de l’étiquette-énergie conformément au présent appendice au plus tard à partir du
 1er janvier 2012. Jusqu’à cette date, l’étiquette-énergie peut être réalisée conformément aux dispositions du présent appendice ou à celles de l’appendice 3.6 dans la
-version de l’ordonnance du 9 juin 2006151.
+version de l’ordonnance du 9 juin 2006196.
 
-151
-
-122
+196
 
 RO 2006 2411
 
-Ordonnance
-
-730.01
-Appendice 3.7152
-
-152
-
-Actuellement appendice 2.7.
-
-123
+131
 
 730.01
 
 Energie
 
-Appendice 3.8153
+Appendice 3.7197
+
+197
+
+132
+
+Actuellement appendice 2.7.
+
+730.01
+
+Ordonnance
+
+Appendice 3.8198
 (art. 7, al. 1 et 2, 11, al. 1 et 2)
 
 Indication de la consommation d’énergie des climatiseurs
@@ -6961,9 +7572,9 @@ Indication de la consommation d’énergie et marquage
 La consommation d’énergie est indiquée conformément :
 a. à la directive 92/75/CEE du Conseil du 22 septembre 1992 concernant
 l’indication de la consommation des appareils domestiques en énergie
-et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits154, et
+et en autres ressources par voie d’étiquetage et d’informations uniformes relatives aux produits199, et
 b. à la directive 2002/31/CE de la Commission du 22 mars 2002 sur
-l’application de la directive 92/75/CEE du Conseil concernant l’étiquetage énergétique des appareils de climatisation155.
+l’application de la directive 92/75/CEE du Conseil concernant l’étiquetage énergétique des appareils de climatisation200.
 
 2.2
 
@@ -6978,11 +7589,9 @@ Procédure d’expertise énergétique
 La consommation d’énergie et les autres propriétés des appareils mentionnés au
 ch. 1 sont mesurées conformément à la norme européenne NE 14511.
 
-153
-154
-155
-
-124
+198
+199
+200
 
 Introduit par le ch. II al. 3 de l’O du 9 juin 2006 (RO 2006 2411).
 JOCE L 297 du 13.10.1992, p. 16
@@ -6990,24 +7599,26 @@ JOCE. L 86 du 3.04.2002, p. 26
 Le texte des directives s’obtient aux conditions fixées dans l’O du 23 nov. 2005
 sur les émoluments des publications (RS 172.041.11) auprès de l’OFCL, Vente des publications fédérales, 3003 Berne, ou auprès de switec.
 
+133
+
 730.01
 
-Ordonnance
-
 4
+
+Energie
 
 Disposition transitoire
 
 Les appareils ne répondant pas aux exigences du présent appendice doivent être
 retirés du marché d’ici au 31 décembre 2006.
 
-125
+134
 
 730.01
 
-Energie
+Ordonnance
 
-Appendice 4156
+Appendice 4201
 (art. 1c)
 
 Exigences concernant la comptabilité électrique et le marquage
@@ -7040,7 +7651,7 @@ Energie solaire
 Energie éolienne
 Biomassea
 Géothermie
-Courant au bénéfice de mesures
+– Courant au bénéfice de mesures
 d’encouragementb
 Energies non renouvelables
 – Energie nucléaire
@@ -7054,42 +7665,55 @@ a
 b
 c
 
-156
-
-126
+201
 
 Biomasse solide et liquide ainsi que biogaz
-Selon art. 7a de la loi
+Selon art. 7a de la loi (rétribution à prix coûtant)
 Déchets dans les usines d’incinération des ordures ménagères et les décharges
 
 Introduit par le ch. II al. 2 de l’O du 10 nov. 2004 (RO 2004 4709). Nouvelle teneur selon
-le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en
-électricité, en vigueur depuis le 1er janv. 2009 (RO 2008 1223).
+le ch. 2 de l’annexe à l’O du 14 mars 2008 sur l’approvisionnement en électricité
+(RO 2008 1223). Mise à jour selon le ch. II de l’O du 17 août 2011, en vigueur depuis le
+1er oct. 2011 (RO 2011 4067).
 
-Ordonnance
+135
 
 730.01
+
+Energie
 
 1.4
 
 Si des agents énergétiques doivent être comptabilisés dans les catégories
 principales «Autres énergies renouvelables» et «Energies fossiles», toutes
-les sous-catégories afférentes doivent être mentionnées.
+les sous-catégories afférentes dont la valeur est supérieure à zéro doivent
+être mentionnées.
 
 1.5
 
-L’affectation à une catégorie se fonde sur l’attestation correspondante, c’està-dire le contrat, l’attestation selon l’art. 1d, l’attestation d’origine, le certificat ou l’indication de consommation du compteur de l’installation de production. L’attestation doit pouvoir être présentée lors de contrôles subséquents.
+L’affectation à une catégorie se fonde sur l’attestation correspondante,
+notamment la garantie d’origine selon l’art. 1d, une garantie d’origine
+reconnue internationalement, comme la garantie d’origine selon l’art. 15 de
+la directive 2009/28/CE202, le certificat, l’indication de consommation du
+compteur de l’installation de production ou le contrat. L’attestation doit
+pouvoir être présentée lors de contrôles subséquents.
+Toutes les garanties et attestations existantes doivent être enregistrées dans
+la comptabilité électrique. Elles doivent également être utilisées pour répondre à l’obligation de marquage et d’information; celles qui sont visées à
+l’art. 1d ainsi que les garanties et attestations d’origine doivent être prises en
+compte en premier, avant d’éventuelles autres attestations.
 
 1.6
 
 La quantité d’électricité visée à l’art. 7a de la loi est affectée à la catégorie
-principale «Courant au bénéfice de mesures d’encouragement». La part respective des agents énergétique dont cette électricité est issue doit être indiquée dans une note.
+principale «Courant au bénéfice de mesures d’encouragement» au sein de la
+catégorie principale «Energies renouvelables». La part respective des agents
+énergétiques dont cette électricité est issue doit être indiquée dans une note.
 
 1.7
 
 En l’absence d’attestation ou si le type de production et l’origine ne peuvent
-être établis exactement, le volume d’électricité concerné doit être affecté à la
-catégorie principale «Agents énergétiques non vérifiables».
+être établis exactement, la quantité d’électricité concernée doit être affectée à
+la catégorie principale «Agents énergétiques non vérifiables».
 
 1.8
 
@@ -7105,18 +7729,31 @@ d’exécution visé au ch. 1.11.
 1.10
 
 L’électricité que l’entreprise ne fournit pas directement à ses propres
-consommateurs finaux doit être déduite du calcul du mix de fournisseurs.
-Cela s’applique notamment aux livraisons d’électricité convenues par
-contrat, concernant une ou plusieurs catégories d’agents énergétiques, à des
-revendeurs suisses ou étrangers ou encore à des consommateurs finaux
-étrangers.
+consommateurs finaux doit être déduite du calcul du mix du fournisseur et
+du produit conformément à l’art. 1a, al. 2. Cela s’applique notamment aux
+livraisons d’électricité convenues par contrat, concernant une ou plusieurs
+catégories d’agents énergétiques, à des revendeurs suisses ou étrangers ou
+encore à des consommateurs finaux étrangers.
 
 1.11
 
 En collaboration avec les entreprises du secteur de l’électricité, l’OFEN
 élabore un instrument d’exécution de la comptabilité électrique.
 
+202
+
+136
+
+Directive 2009/28/CE du Parlement européen et du Conseil du 23 avril 2009 relative à la
+promotion de l’utilisation de l’énergie produite à partir de sources renouvelables et
+modifiant puis abrogeant les directives 2001/77/CE et 2003/30/CE, JO L. 140 du
+5.6.2009, p. 16.
+
+Ordonnance
+
 2
+
+730.01
 
 Marquage pour les entreprises soumises à l’obligation de
 marquage
@@ -7137,294 +7774,178 @@ par une autre entreprise.
 
 Le marquage doit faire référence à partir du 1er juillet au plus tard aux données de l’année civile précédente.
 
-127
+2.4
+
+Le marquage se fait au moyen d’un tableau (exemple: fig. 1 ou 2). Sa taille
+doit être de 10 × 7 cm minimum.
+
+2.5
+
+Si le tableau indique le mix du produit visé à l’art. 1a, al. 2, (exemple:
+fig. 2), il convient aussi de mentionner le lieu de publication commune visé à
+l’art. 1a, al. 4.
+
+137
 
 730.01
 
 Energie
 
-2.4
-
-Le marquage se fait au moyen d’un tableau (exemple: fig. 1). Sa taille doit
-être de 10 × 7 cm minimum.
-
-2.5
-
-Le tableau peut être complété par des graphiques (exemple: fig. 2) ou
-d’autres informations telles que les produits électriques livrés à certaines
-catégories de clients (exemple: fig. 3), pour autant que le tableau reste compréhensible et lisible.
 Exemple d’un tableau de marquage de l’électricité répondant aux exigences
-minimales.
+minimales pour l’indication du mix du fournisseur:
 Figure 1
-
-10 cm
-
-Marquage de l'électricité
-Votre fournisseur de courant:
-Contact:
-
-EAE ABC
-www.EAE-ABC.ch; tél.: 044 111 22 33
-
-Année de référence:
-
-2006
-
-Le courant fourni à nos clients à été produit à partir de:
-(en %)
-
-Total
-
-En Suisse
-
-Energies renouvelables
-
-50.0%
-
-40.0%
-
-Energie hydraulique
-
-50.0%
-
-40.0%
-
-7 cm
-
-Autres énergies renouvelables
-
-0.0%
-
-0.0%
-
-1.0%
-
-1.0%
-
-Energies non renouvelables
-
-44.0%
-
-29.0%
-
-Energie nucléaire
-
-44.0%
-
-29.0%
-
-Energies fossiles
-
-0.0%
-
-0.0%
-
-Déchets
-
-2.0%
-
-2.0%
-
-Courant au bénéfice de mesures d'encouragement
-
-1
-
-Agents énergétiques non vérifiables
-
-3.0%
-
-Total
-
-100.0%
-
-72.0%
-
-1
-
-Courant au bénéfice de mesures d'encouragement: 45% d'énergie hydraulique, 7% d'énergie
-solaire, 20% d'énergie éolienne, 25% de biomasse et de déchets issus de la biomasse, 3% de
-géothermie
-
-Exemple d’un tableau de marquage de l’électricité complété par un graphique.
-Figure 2
-
-10 cm
-Marquage de l'électricité
-
-7 cm
-
+Marquage de l’électricité
 Votre fournisseur de courant:
 Contact:
 Année de référence:
-Le courant fourni à nos clients à été produit à partir de:
-(en %)
+
+EAE ABC
+www.eae-abc.ch,
+tél. 099 999 99 99
+2010
+
+L’ensemble du courant fourni à nos clients a été produit
+à partir de:
+en %
+
+Total
+
+en Suisse
+
 Energies renouvelables
 Energie hydraulique
 Autres énergies renouvelables
-1
+Courant au bénéfice de mesures
+d’encouragement1
 
-Courant au bénéfice de mesures d'encouragement
+51,0 %
+50,0 %
+0,0 %
+1,0 %
+
+41.0 %
+40,0 %
+0,0 %
+1,0 %
+
 Energies non renouvelables
 Energie nucléaire
 Energies fossiles
+
+44,0 %
+44,0 %
+0,0 %
+
+29,0 %
+29,0 %
+0,0 %
+
 Déchets
+
+2,0 %
+
+2,0 %
+
 Agents énergétiques non vérifiables
 
-Total
-
-EAE ABC
-www.EAE-ABC.ch; tél.: 044 111 22 33
-2006
-
-Déchets
-2%
-
-Agents
-énergétiques non
-vérifiables
-3%
-
-En Suisse
+3,0 %
 
 Total
-50.0%
-50.0%
-0.0%
-
-40.0%
-40.0%
-0.0%
-
-1.0%
-44.0%
-44.0%
-0.0%
-2.0%
-3.0%
-
-1.0%
-29.0%
-29.0%
-0.0%
-2.0%
-
-100.0%
-
-72.0%
-
-Energies non
-renouvelables
-44%
-
-Energies
-renouvelables
-51%
-
 1
-Courant au bénéfice de mesures d'encouragement: 45% d'énergie hydraulique, 7% d'énergie solaire, 20% d'énergie éolienne, 25% de biomasse et
-de déchets issus de la biomasse, 3% de géothermie
 
-128
+138
+
+100,0 %
+
+72,0 %
+
+Courant au bénéfice de mesures d’encouragement: 45 % d’énergie hydraulique, 7 % d’énergie solaire, 20 % d’énergie éolienne, 25 % de biomasse et
+de déchets issus de la biomasse, 3 % de géothermie
 
 730.01
 
 Ordonnance
 
-Exemple d’un tableau de marquage de l’électricité comportant des informations supplémentaires sur un produit électrique fourni à une catégorie de
-clients donnée.
-Figure 3
-10 cm
-Marquage de l'électricité
+Exemple d’un tableau de marquage de l’électricité répondant aux exigences
+minimales pour l’indication du mix du produit:
+Figure 2
+Marquage de l’électricité
 Votre fournisseur de courant:
 Contact:
 Année de référence:
 
 EAE ABC
-www.EAE-ABC.ch; tél.: 044 111 22 33
-2006
+www.eae-abc.ch,
+tél. 099 999 99 99
+2010
 
-Produit:
+Le courant que nous vous avons fourni (produit XYZ)
+a été produit à partir de:
+en %
 
-Le courant fourni à nos clients à été produit à partir de:
+Total
 
-7 cm
+en Suisse
 
-(en %)
 Energies renouvelables
 Energie hydraulique
 Autres énergies renouvelables
-Courant au bénéfice de mesures d'encouragement1
+Energie solaire
+Energie éolienne
+Biomasse
+Courant au bénéfice de mesures
+d’encouragement1
+
+98,0 %
+94,0 %
+3,0 %
+0,5 %
+2,0 %
+0,5 %
+1,0 %
+
+96,0 %
+94,0 %
+1,0 %
+0,5 %
+0,0 %
+0,5 %
+1,0 %
+
 Energies non renouvelables
 Energie nucléaire
 Energies fossiles
+
+0,0 %
+0,0 %
+0,0 %
+
+0,0 %
+0,0 %
+0,0 %
+
 Déchets
+
+2,0 %
+
+2,0 %
+
 Agents énergétiques non vérifiables
-
 Total
-En Suisse
-50.0%
-50.0%
-0.0%
-1.0%
-44.0%
-44.0%
-0.0%
-2.0%
-3.0%
-
-40.0%
-40.0%
-0.0%
-1.0%
-29.0%
-29.0%
-0.0%
-2.0%
-
-Total
-
-100.0%
-
-72.0%
-
-ABC-Hydro
-
-Votre produit "ABCHydro" a été produit à
-partir de:
-Total
-En Suisse
-99.0%
-99.0%
-99.0%
-99.0%
-0.0%
-0.0%
-1.0%
-1.0%
-0.0%
-0.0%
-0.0%
-0.0%
-0.0%
-0.0%
-0.0%
-0.0%
-0.0%
--
-
-100.0%
-
-100.0%
-
 1
 
-Courant au bénéfice de mesures d'encouragement: 45% d'énergie hydraulique, 7% d'énergie solaire, 20% d'énergie éolienne, 25% de
-biomasse et de déchets issus de la biomasse, 3% de géothermie
+0,0 %
+100,0 %
 
-129
+98,0 %
+
+Courant au bénéfice de mesures d’encouragement: 45 % d’énergie hydraulique, 7 % d’énergie solaire, 20 % d’énergie éolienne, 25 % de biomasse et
+de déchets issus de la biomasse, 3 % de géothermie
+
+139
 
 730.01
 
-130
+140
 
 Energie
