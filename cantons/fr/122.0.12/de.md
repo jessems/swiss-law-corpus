@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/18747/de"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/18749/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "pdf"
 ---
@@ -38,6 +38,7 @@ Direktion für Erziehung, Kultur und Sport
 Der Zuständigkeitsbereich der Direktion für Erziehung, Kultur und Sport
 umfasst:
 a) die obligatorische Schule;
+b) die Allgemeinbildung auf der Sekundarstufe 2;
 
 1
 
@@ -45,7 +46,6 @@ Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
 122.0.12
 
-b) die Allgemeinbildung auf der Sekundarstufe 2;
 c) den beruflichen Unterricht auf der Tertiärstufe für die Berufe auf dem
 Gebiet der Gesundheit und der sozialen Arbeit;
 d) die Berufsausbildung der Lehrpersonen;
@@ -60,7 +60,9 @@ l) die Erhaltung der archäologischen Stätten und der Kulturgüter;
 m) den Sportunterricht und die Sportförderung,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 3
+
 Sicherheits- und Justizdirektion
+
 Der Zuständigkeitsbereich der Sicherheits- und Justizdirektion umfasst:
 a) die öffentliche Sicherheit und Ordnung;
 b) die Organisation im Katastrophenfall;
@@ -78,6 +80,7 @@ kbis)die Mediation in Zivil- und Strafsachen;
 l) den Vollzug und die Vollstreckung der strafrechtlichen Sanktionen;
 lbis) die Bewährungshilfe;
 m) die Advokatur und das Notariat;
+
 2
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
@@ -90,7 +93,9 @@ o) …
 p) …
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 4
+
 Direktion der Institutionen und der Land- und Forstwirtschaft
+
 Der Zuständigkeitsbereich der Direktion der Institutionen und der Landund Forstwirtschaft umfasst:
 a) die Verfassung und die Institutionen;
 b) die Sprachenpolitik;
@@ -114,9 +119,12 @@ Wild;
 q) die Staatsreben,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 5
+
 Volkswirtschaftsdirektion
+
 Der Zuständigkeitsbereich der Volkswirtschaftsdirektion umfasst:
 a) die Wirtschaftsförderung;
+
 3
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
@@ -151,7 +159,9 @@ o) die politischen und wirtschaftlichen Beziehungen zu den Post- und
 Telekommunikationsunternehmen,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 6
+
 Direktion für Gesundheit und Soziales
+
 Der Zuständigkeitsbereich der Direktion für Gesundheit und Soziales
 umfasst:
 a) die Gesundheitsförderung und -vorsorge;
@@ -173,15 +183,20 @@ Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 k) das Wohl betagter Personen;
 l) die Integration behinderter Personen;
 m) die Unterhaltsbeiträge;
-n) den Jugendschutz und die Einrichtungen zur Betreuung von Kindern
-im Vorschulalter;
+n) den
+Jugendschutz
+und
+die
+familienergänzenden
+Tagesbetreuungseinrichtungen;
 o) die Opferhilfe;
 p) die Gleichstellung von Frau und Mann und die Familie;
-q) die Aufnahme und die Betreuung von Asylsuchenden und
-Flüchtlingen,
+q) die Aufnahme und die Betreuung von Asylsuchenden und Flüchtlingen,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 7
+
 Finanzdirektion
+
 Der Zuständigkeitsbereich der Finanzdirektion umfasst:
 a) die Finanzplanung, den Voranschlag und die Rechnung des Staates;
 b) das Inkasso- und Zahlungswesen sowie die Buchhaltung;
@@ -211,10 +226,12 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 
 Zuständigkeitsbereiche der Direktionen und der Staatskanzlei – V
 
+Art. 8
+
 122.0.12
 
-Art. 8
 Raumplanungs-, Umwelt- und Baudirektion
+
 Der Zuständigkeitsbereich der Raumplanungs-, Umwelt- und Baudirektion
 umfasst:
 a) die Raumplanung;
@@ -237,7 +254,9 @@ n) die Wahrnehmung der Aktionärsrechte bei den Unternehmen des
 öffentlichen Verkehrs,
 und die weiteren Aufgaben, die ihr zugewiesen werden.
 Art. 9
+
 Staatskanzlei
+
 Der Zuständigkeitsbereich der Staatskanzlei umfasst:
 a) das Sekretariat des Staatsrates;
 b) die Beziehungen zwischen dem Staatsrat und dem Grossen Rat, in
@@ -267,14 +286,17 @@ Der Beschluss vom 11. Dezember 2001 über die provisorische Festlegung
 der Zuständigkeitsbereiche und Benennungen der Direktionen (SGF
 122.0.12) wird aufgehoben.
 Art. 11
+
 Vollzug
+
 Die Finanzdirektion wird zusammen mit der Konferenz
 Generalsekretäre mit dem Vollzug dieser Verordnung beauftragt.
+Art. 12
 
 der
 
-Art. 12
 Inkrafttreten
+
 Diese Verordnung tritt am 1. Januar 2003 in Kraft.
 
 7
