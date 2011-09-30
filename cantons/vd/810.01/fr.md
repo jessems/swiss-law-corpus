@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "810.01"
 title: "LOI sur la planification et le financement des établissements sanitaires d'intérêt public"
 lang: "fr"
-version: "2008-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/c5741639-9daf-48ac-87ad-e1383ec0c5b7/html"
+version: "2011-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b86aaee5-b0a8-4493-b40b-79a99677a426/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20738"
 format: "portal-html"
 ---
@@ -50,20 +50,29 @@ décrète
 
 <sup>2</sup> Les trois catégories mentionnées sous chiffres 1, 2 et 3 constituent le réseau des établissements sanitaires reconnus d'intérêt public (ci-après: «les établissements sanitaires d'intérêt public»).
 
-<sup>3</sup> Les établissements sanitaires nommés sous chiffre 4 ne sont pas soumis à la présente loi, sous réserve des dispositions des articles 2a, 22, chiffres 8 et 9, 25, alinéa 1 et 32b.
+<sup>3</sup> Les établissements sanitaires nommés sous chiffre 4 ne bénéficient pas de subventions de l'Etat et ne sont pas soumis à la présente loi, sous réserve des dispositions des articles 2a, 22, chiffres 8 et 9, 23a, 25, alinéa 1, 26g et 32b.
 
 ###### Art. 3a Types d'établissements[^6]
 
 <sup>1</sup> En regard de leurs missions, les types d'établissements sanitaires sont les suivants :
 
 - Hôpitaux
-  - Les hôpitaux sont des établissements sanitaires qui exploitent des lits des types A, B et C, avec ou sans caractère universitaire. Les règlements relevant de la planification cantonale des établissements sanitaires (ci-après : la planification cantonale, art. 18ss) précisent leurs missions.
-- Etablissements médico-sociaux (EMS)
-  - Les établissements médico-sociaux sont des établissements sanitaires qui exploitent des lits de type C. Ils sont également des lieux de vie où les résidents peuvent maintenir ou développer une vie sociale satisfaisante.
-  - Ils peuvent également fournir leurs prestations à des personnes non hébergées.
-  - Dans la mesure où ils exploitent des divisions de lits de type C (divisions C), les hôpitaux sont, pour ces divisions, assimilés à des EMS au sens de la présente loi.
 
-###### Art. 3b Types de lits[^7]
+Les hôpitaux sont des établissements sanitaires qui exploitent des lits des types A, B et C, avec ou sans caractère universitaire. Les règlements relevant de la planification cantonale des établissements sanitaires (ci-après : la planification cantonale, art.18ss) précisent leurs missions.
+
+- Etablissements médico-sociaux (EMS)
+
+Les établissements médico-sociaux sont des établissements sanitaires qui exploitent des lits de type C. Ils sont également des lieux de vie où les résidents peuvent maintenir ou développer une vie sociale satisfaisante.
+
+Les EMS peuvent fournir des "soins aigus et de transition" au sens de la législation fédérale sur l'assurance-maladie[^7] et de la loi sur la santé publique[^3] dans les limites prévues par la planification cantonale et le mandat de prestations établi conformément aux articles 18 et suivants.
+
+Ils peuvent également fournir leurs prestations à des personnes non hébergées.
+
+Dans la mesure où ils exploitent des divisions de lits de type C (divisions C), les hôpitaux sont, pour ces divisions, assimilés à des EMS au sens de la présente loi.
+
+<sup>2</sup> Les établissements sanitaires peuvent s'organiser entre eux sur une base volontaire sous la forme d'établissements de soins intégrés pour assumer plusieurs des missions définies dans l'alinéa premier.
+
+###### Art. 3b Types de lits[^8]
 
 <sup>1</sup> Les types de lits sont les suivants :
 
@@ -78,11 +87,11 @@ décrète
   - Le séjour peut être de courte ou de longue durée.
   - Les établissements médico-sociaux doivent assurer la qualité de la vie quotidienne aux pensionnaires hébergés pour une longue durée.
 
-###### Art. 4 Reconnaissance du caractère d'intérêt public[^8]
+###### Art. 4 Reconnaissance du caractère d'intérêt public[^9]
 
 <sup>1</sup> Pour être reconnu d'intérêt public, un établissement sanitaire privé doit remplir cumulativement les conditions suivantes :
 
-- a. être reconnu indispensable à la couverture des besoins de santé pour l'hébergement ou pour l'hospitalisation en division commune au sens de la loi fédérale sur l'assurance-maladie[^9] ;
+- a. être reconnu indispensable à la couverture des besoins de santé pour l'hébergement ou pour l'hospitalisation en division commune au sens de la loi fédérale sur l'assurance-maladie[^7] ;
 - b. accepter, pour l'hébergement ou pour l'hospitalisation en division commune, tout malade que son équipement et sa mission lui permettent de soigner ;
 - c. se soumettre à la présente loi et aux règlements relevant de la planification cantonale et du financement, notamment à leurs exigences en matière de restructuration de l'offre hospitalière et d'hébergement, et de qualité ;
 - d. recourir à un prestataire de services informatiques agréé par le Département de la santé et de l'action sociale (ci-après : le département) pour la gestion de son système d'information;
@@ -96,7 +105,8 @@ décrète
 - a. se soumettre aux conventions tarifaires applicables aux prestations de soins et socio-hôtelières ou, à défaut, aux tarifs arrêtés par le Conseil d'Etat ; les prestations socio-hôtelières sont fixées dans le standard officiel établi par le Conseil d'Etat, après consultation des associations faîtières, et qui constitue la base du tarif journalier ;
 - b. appliquer un contrat d'hébergement établi conformément à l'article 4e ;
 - c. respecter les dispositions édictées par le Conseil d'Etat , après consultation des associations faîtières, sur les catégories et les prix maximaux de prestations supplémentaires à usage personnel non comprises dans le standard des prestations socio-hôtelières ;
-- d. créer une structure juridique indépendante pour la fourniture de prestations non couvertes par la présente loi conformément à l'article 4f.
+- d. créer une structure juridique indépendante pour la fourniture de prestations non couvertes par la présente loi conformément à l'article 4f ;
+- e. se soumettre aux dispositions prévues par l'article 4g en matière de sous-traitance d'activité.
 
 <sup>2</sup> La reconnaissance d'intérêt public fonde le droit de l'établissement à la contribution financière de l'Etat.
 
@@ -148,7 +158,19 @@ décrète
 
 <sup>3</sup> Le département peut accorder des dérogations à l'obligation prévue à l'alinéa 1, sur la base d'une demande motivée de l'EMS.
 
-###### Art. 5 Les partenaires de l'Etat[^13]
+###### Art. 4g Sous-traitance[^13]
+
+<sup>1</sup> Le recours par un EMS reconnu d'intérêt public à une société tierce pour fournir des prestations relevant de sa mission (ci-après : sous-traitance) ne peut excéder en moyenne annuelle 25% du total des charges d'exploitation de l'établissement concerné.
+
+<sup>2</sup> Le département peut accorder des dérogations à la règle posée par l'alinéa premier sur la base d'une demande d'un EMS qui fait valoir que la sous-traitance permet à plusieurs EMS d'organiser en commun leurs achats de biens ou de services ou qu'elle constitue d'une manière générale une solution novatrice permettant d'obtenir la meilleure économicité possible ou encore qu'elle est indispensable pour des raisons indépendantes des choix de gestion de l'EMS.
+
+<sup>3</sup> Dans tous les cas, la société de sous-traitance doit appliquer les mêmes conditions de travail que celles applicables aux EMS ou les conditions de travail de la branche concernée.
+
+<sup>4</sup> La sous-traitance doit être conforme au principe d'économicité prévu à l'article 4c de la présente loi. La surveillance financière du département prévue à l'article 32a porte également sur le respect de ce principe. A cette fin, la sous-traitance fait l'objet d'un contrat écrit garantissant l'application de la présente loi et détaillant la nature et le volume des prestations fournies, ainsi que les prix facturés.
+
+<sup>5</sup> La sous-traitance et l'octroi de mandats commerciaux sont interdits lorsqu'ils placent la direction ou l'organe suprême dans un conflit d'intérêts préjudiciable à la bonne gestion de l'EMS. Le Conseil d'Etat règle les modalités d'application en tenant compte notamment de l'avis et des recommandations des associations faîtières.
+
+###### Art. 5 Les partenaires de l'Etat[^14]
 
 <sup>1</sup> On entend par partenaires de l'Etat au sens de la présente loi (ci-après: «les partenaires»):
 
@@ -163,7 +185,7 @@ décrète
 
 <sup>2</sup> Le Conseil d'Etat peut compléter la liste ci-dessus.
 
-###### Art. 6 Répartition des compétences :[^14] – a) Etat
+###### Art. 6 Répartition des compétences :[^15] – a) Etat
 
 <sup>1</sup> Pour atteindre le but défini à l'article premier, l'Etat exerce les compétences suivantes :
 
@@ -179,29 +201,29 @@ décrète
 
 <sup>3</sup> Il veille à ce que les structures de financement, en particulier la répartition entre sa participation et celle des assureurs, incitent à une prise en charge économique de la population.
 
-###### Art. 6a b) Etablissements sanitaires d'intérêt public[^15]
+###### Art. 6a b) Etablissements sanitaires d'intérêt public[^16]
 
 <sup>1</sup> Les établissements sanitaires d'intérêt public sont responsables de leur gestion.
 
 <sup>2</sup> Ils doivent se conformer à la présente loi et aux règlements relevant de la planification cantonale et du financement.
 
-<sup>3</sup> La loi sur les Hospices cantonaux[^16] est réservée.
+<sup>3</sup> La loi sur les Hospices cantonaux[^17] est réservée.
 
-###### Art. 6b Informations statistiques[^17]
+###### Art. 6b Informations statistiques[^18]
 
 <sup>1</sup> Tous les établissements sanitaires définis à l'article 3 doivent fournir au département les informations statistiques nécessaires à la définition de la politique sanitaire du canton, à l'information de la population et à la négociation et au contrôle des contrats de prestations.
 
 # Chapitre II Autorités et commissions: compétences
 
-###### Art. 7 Le Grand Conseil[^18]
+###### Art. 7 Le Grand Conseil[^19]
 
 <sup>1</sup> Le Grand Conseil se prononce sur la planification et le financement du réseau des établissements sanitaires d'intérêt public :
 
 | 1. | en accordant, par voie de décret, les crédits d'ouvrage aux établissements sanitaires constituant une institution de droit public et aux établissements sanitaires cantonaux ; |
 |---|---|
-| 2. | en décidant, par voie de décret, d'octroyer la garantie de l'Etat et les moyens nécessaires au financement des investissements des établissements sanitaires privés reconnus d'intérêt public, dans les limites que les articles 31, 34 et 35 de la loi sur les finances <sup>[^19]</sup> prévoient pour les crédits d'investissement, les crédits d'étude et les crédits additionnels ; |
+| 2. | en déterminant chaque année, par voie de décret, le montant maximum des garanties que le Conseil d'Etat peut octroyer au nom de l'Etat pour les emprunts contractés par des établissements sanitaires privés reconnus d'intérêt public afin de financer leurs investissements, le total des engagements de l'Etat sous cette forme ne pouvant dépasser 650 millions de francs ; |
 | 2bis. | en accordant, par voie de décret, les moyens nécessaires à la prise en charge des investissements périodiques et des investissements informatiques des hôpitaux privés reconnus d'intérêt public, conformément à l'article 26e ; |
-| 3. | en accordant, par la voie du budget ordinaire, les moyens destinés à financer les intérêts et amortissements des emprunts contractés par les établissements sanitaires privés reconnus d'intérêt public avant l'entrée en vigueur de la présente loi, sous réserve de conventions contraires ; |
+| 3. | en accordant, par la voie du budget ordinaire, les moyens destinés à assurer la participation de l'Etat au financement des investissements des établissements sanitaires privés reconnus d'intérêt public ; |
 | 4. | en accordant, par la voie du budget ordinaire, les moyens destinés à financer la participation de l'Etat aux dépenses d'exploitation résultant de l'hospitalisation en division commune dans les hôpitaux d'intérêt public, ainsi qu'aux dépenses de formation et de recherche ; |
 | 5. | ... |
 | 6. | ... |
@@ -216,12 +238,16 @@ décrète
 | 1. | édicte les règlements d'application de la présente loi, après consultation des partenaires, de la Faculté de médecine et des communes intéressées ; |
 |---|---|
 | 2. | élabore et tient à jour le programme des investissements sanitaires ; |
-| 2bis. | décide de l'octroi des moyens nécessaires au financement des investissements des établissements sanitaires privés reconnus d'intérêt public dans les autres cas que ceux prévus à l'article 7, alinéa 1, chiffre 2. Il peut déléguer cette compétence en fonction de limites financières ou de la nature des investissements ; |
+| 2bis. | décide, dans les limites fixées par le Grand Conseil conformément à l'article 7, alinéa 1, chiffre 2 de la présente loi, de l'octroi de la garantie de l'Etat pour les emprunts contractés par des établissements sanitaires privés reconnus d'intérêt public pour financer leurs investissements, une telle garantie ne pouvant être accordée que si elle porte sur un emprunt d'un montant égal ou supérieur aux seuils de compétence du Grand Conseil prévus par les articles 31, 34 et 35 de la loi sur les finances <sup>[^21]</sup> pour les crédits d'investissement, respectivement les crédits d'études et les crédits additionnels ; |
+| 2ter. | décide, dans la limite des moyens alloués par le Grand Conseil, de la participation de l'Etat au financement des investissements des établissements privés reconnus d'intérêt public ; |
 | 3. | ... |
-| 4. | promulgue les listes des hôpitaux et des EMS, conformément à l'article 39 LAMal ; |
+| 4. | promulgue les listes des hôpitaux et des EMS, conformément à l'article 39 LAMal <sup>[^7]</sup> ; |
 | 5. | fixe le budget global, au sens de l'article 27a. |
+| 6. | fixe la part du coût des soins des EMS à la charge des résidents et des pouvoirs publics conformément à l'article 26g. |
 
-###### Art. 9 Le département[^21]
+<sup>2</sup> Les décisions relevant de l'alinéa 1, chiffres 2bis et 2ter sont prises par le Conseil d'Etat sur préavis de la Commission des finances et de la Commission thématique du Grand Conseil en charge de la santé publique.
+
+###### Art. 9 Le département[^22]
 
 <sup>1</sup> Le département ou le département chargé de l'action sociale lorsqu'il s'agit d'établissements sanitaires relevant de sa compétence, si ces départements sont distincts :
 
@@ -231,15 +257,15 @@ décrète
 - 4. passe les contrats de prestations avec les établissements sanitaires d'intérêt public ;
 - 5. prend les dispositions nécessaires pour assurer l'information de la population.
 
-###### Art. 10 Commission cantonale de politique sanitaire[^22]
+###### Art. 10 Commission cantonale de politique sanitaire[^23]
 
-<sup>1</sup> La Commission cantonale de politique sanitaire (ci-après: «la Commission de politique sanitaire») est une commission permanente au sens de l'article 54 de la loi sur l'organisation du Conseil d'Etat[^23] .
+<sup>1</sup> La Commission cantonale de politique sanitaire (ci-après: «la Commission de politique sanitaire») est une commission permanente au sens de l'article 54 de la loi sur l'organisation du Conseil d'Etat[^24] .
 
-###### Art. 11 Procédure de nomination[^24]
+###### Art. 11 Procédure de nomination[^25]
 
 <sup>1</sup> Les membres de la Commission de politique sanitaire sont nommés pour cinq ans par le Conseil d'Etat sur proposition du département qui consulte les partenaires de l'Etat pour la désignation de leurs représentants.
 
-###### Art. 12 Composition[^25]
+###### Art. 12 Composition[^26]
 
 <sup>1</sup> La Commission de politique sanitaire comprend :
 
@@ -273,7 +299,7 @@ décrète
 
 <sup>5</sup> Le secrétariat de la Commission de politique sanitaire est assuré par le département.
 
-###### Art. 13 Rôle de la commission de politique sanitaire[^26]
+###### Art. 13 Rôle de la commission de politique sanitaire[^27]
 
 <sup>1</sup> La Commission de politique sanitaire:
 
@@ -285,17 +311,17 @@ décrète
 
 <sup>3</sup> La Commission de politique sanitaire, ou les partenaires qui y sont représentés, peuvent être chargés de tâches particulières liées à l'application de la présente loi, notamment en ce qui concerne la répartition des ressources consacrées à l'exploitation et à l'investissement des hôpitaux d'intérêt public et des réseaux de soins, ainsi que la préparation et la diffusion de l'information à la population.
 
-###### Art. 14 …[^27]
+###### Art. 14 …[^28]
 
-###### Art. 15 …[^28]
+###### Art. 15 …[^29]
 
-###### Art. 16 …[^29]
+###### Art. 16 …[^30]
 
-###### Art. 17 …[^30]
+###### Art. 17 …[^31]
 
 # Chapitre III Planification
 
-###### Art. 18 But[^31]
+###### Art. 18 But[^32]
 
 <sup>1</sup> La planification cantonale a pour but d'organiser l'offre hospitalière et d'hébergement nécessaire à la couverture des besoins en soins de la population.
 
@@ -303,13 +329,13 @@ décrète
 
 <sup>3</sup> Elle est élaborée sous la forme de règlements d'application de la présente loi, conformément à l'article 22.
 
-###### Art. 19 …[^32]
+###### Art. 19 …[^33]
 
-###### Art. 20 …[^33]
+###### Art. 20 …[^34]
 
-###### Art. 21 …[^34]
+###### Art. 21 …[^35]
 
-###### Art. 22 Portée[^35]
+###### Art. 22 Portée[^36]
 
 <sup>1</sup> Les règlements constituant la planification cantonale portent notamment sur :
 
@@ -320,11 +346,11 @@ décrète
 - 5. la procédure de construction ;
 - 6. les programmes d'économie et de restructuration du réseau des établissements sanitaires d'intérêt public ;
 - 7. les modalités types des plans stratégiques de développement ;
-- 8. les dispositions d'application relatives à l'admission sur les listes au sens de l'article 39 LAMal[^9] ;
+- 8. les dispositions d'application relatives à l'admission sur les listes au sens de l'article 39 LAMal[^7] ;
 - 9. les exigences en matière de promotion et de contrôle de la qualité ;
 - 10. les modalités d'encadrement de l'offre et des dépenses du secteur d'intérêt public.
 
-###### Art. 23 Missions des hôpitaux d'intérêt public[^36]
+###### Art. 23 Missions des hôpitaux d'intérêt public[^37]
 
 <sup>1</sup> Les différentes missions des hôpitaux d'intérêt public sont définies en application du principe de la décentralisation des actes médicaux courants et de la centralisation des actes médicaux spécialisés. L'application de ce principe tient compte:
 
@@ -336,15 +362,26 @@ décrète
 - des besoins régionaux et de la situation géographique;
 - de la situation existante à l'entrée en vigueur de la présente loi.
 
-###### Art. 24 …[^37]
+###### Art. 23a Mandat des EMS d'intérêt public[^38]
+
+<sup>1</sup> Le mandat qui peut être attribué à un EMS est le suivant :
+
+- gériatrie
+- psychiatrie de l'âge avancé
+- psychiatrie
+- toute pathologie nécessitant un hébergement et la mise en place d'un suivi médical et infirmier.
+
+<sup>2</sup> Le mandat porte également sur la possibilité pour l'EMS de fournir des "soins aigus et de transition" au sens de la législation fédérale sur l'assurance-maladie[^7] et de la loi sur la santé publique[^3] .
+
+###### Art. 24 …[^39]
 
 # Chapitre IV Financement
 
 ## Section I Dispositions générales
 
-###### Art. 25 Principes[^38]
+###### Art. 25 Principes[^40]
 
-<sup>1</sup> L'Etat prend en charge les investissements des établissements sanitaires d'intérêt public et participe au financement des dépenses d'exploitation des hôpitaux d'intérêt public conformément aux dispositions de la LAMal[^9] .
+<sup>1</sup> L'Etat prend en charge les investissements des établissements sanitaires d'intérêt public et participe au financement des dépenses d'exploitation des hôpitaux d'intérêt public conformément aux dispositions de la LAMal[^7] .
 
 <sup>1bis</sup> …
 
@@ -356,7 +393,7 @@ décrète
 
 <sup>4</sup> La participation financière versée par l'Etat est en principe acquise aux établissements sanitaires d'intérêt public et aux réseaux de soins. L'article 32f est réservé.
 
-###### Art. 25a Modalités[^39]
+###### Art. 25a Modalités[^41]
 
 <sup>1</sup> Les modalités de la participation financière de l'Etat sont définies par des règlements d'application de la présente loi. Elles sont précisées par un contrat de prestations.
 
@@ -367,17 +404,17 @@ décrète
 - 3. les modalités types des contrats de prestations ;
 - 4. les instructions relatives à l'information statistique nécessaire à la négociation et au contrôle des contrats de prestations.
 
-###### Art. 25b …[^40]
+###### Art. 25b …[^42]
 
-###### Art. 25c …[^41]
+###### Art. 25c …[^43]
 
-###### Art. 25d …[^42]
+###### Art. 25d …[^44]
 
-###### Art. 25e …[^43]
+###### Art. 25e …[^45]
 
 ## Section II Dépenses d'investissement
 
-###### Art. 26 Principes[^44]
+###### Art. 26 Principes[^46]
 
 <sup>1</sup> L'Etat décide d'octroyer sa garantie et supporte, sous forme de subventions, les investissements nécessaires à la rénovation, à la construction et à l'équipement des établissements sanitaires privés reconnus d'intérêt public, à l'exception des dépenses d'équipement des EMS d'intérêt public intégrées dans les charges d'exploitation conformément à l'article 26f.
 
@@ -391,15 +428,15 @@ décrète
 
 <sup>6</sup> L'article 26e est réservé.
 
-###### Art. 26a …[^45]
+###### Art. 26a …[^47]
 
-###### Art. 26b …[^46]
+###### Art. 26b …[^48]
 
-###### Art. 26c …[^47]
+###### Art. 26c …[^49]
 
-###### Art. 26d …[^48]
+###### Art. 26d …[^50]
 
-###### Art. 26e Investissements périodiques des hôpitaux privés reconnus d'intérêt public[^49]
+###### Art. 26e Investissements périodiques des hôpitaux privés reconnus d'intérêt public[^51]
 
 <sup>1</sup> Les dépenses supportées par l'Etat au titre de la prise en charge des investissements périodiques et des investissements informatiques des hôpitaux privés reconnus d'intérêt public sont considérées comme des dépenses d'investissement au sens de l'article 24 de la loi sur les finances. Elles sont inscrites au budget d'investissement.
 
@@ -407,13 +444,54 @@ décrète
 
 <sup>3</sup> Le Conseil d'Etat peut prévoir des exceptions au régime qui précède pour les investissements périodiques et des investissements informatiques des hôpitaux privés reconnus d'intérêt public au bénéfice d'une convention avec les Hospices cantonaux.
 
-###### Art. 26f Charges d'entretien et mobilières des EMS[^50]
+###### Art. 26f Charges d'entretien et mobilières des EMS[^52]
 
 <sup>1</sup> Au sens de la présente loi, les charges d'entretien et mobilières des EMS d'intérêt public ne sont pas considérées comme des charges d'investissements. Elles sont intégrées dans les charges d'exploitation et financées conformément aux conventions tarifaires applicables aux prestations socio-hôtelières ou, à défaut, aux tarifs arrêtés par le Conseil d'Etat.
 
 <sup>2</sup> Le Conseil d'Etat définit les modalités d'intégration des charges d'entretien et mobilières dans les conventions ou les tarifs, ainsi que les modalités d'utilisation et d'affectation des revenus y relatifs.
 
-###### Art. 27 Dépenses d'exploitation[^51]
+###### Art. 26g Coûts des soins[^53]
+
+<sup>1</sup> La part du coût des soins fournis par les EMS à la charge de l'assurance-maladie est déterminée conformément à la loi fédérale sur l'assurance-maladie et à ses dispositions d'application[^54] .
+
+<sup>2</sup> Le Conseil d'Etat détermine annuellement, par voie d'arrêté :
+
+- a. la part du coût des soins à la charge du résident, cette part ne pouvant pas dépasser le 10% de la contribution maximale de l'assurance-maladie ;
+- b. le financement résiduel à la charge de l'Etat et des régimes sociaux, compte tenu du nombre de journées effectuées, de l'évaluation des soins requis et des normes en matière de dotation.
+
+<sup>3</sup> Les EMS non reconnus d'intérêt public peuvent également prétendre au financement résiduel mentionnée à l'alinéa 2, lettre b), ci-dessus à condition qu'ils :
+
+- a. répondent à la couverture des besoins et figurent sur la liste LAMal ;
+- b. respectent les conditions énumérées à l'article 4, à l'exception de celles posées par l'alinéa 1, lettres b) et g), par l'alinéa 1bis lettres c) et d), ainsi que, pour ce qui concerne leurs résidents ne relevant pas des régimes sociaux, par l'alinéa 1bis, lettre a) ;
+- c. se soumettent à la surveillance financière du département conformément à l'article 32a et lui fournissent à cet effet les informations requises des EMS reconnus d'intérêt public en application de l'article 32b.
+
+<sup>4</sup> Les "soins aigus et de transition" fournis par un EMS dans le cadre de son mandat sont financés par l'Etat et les assureurs-maladie conformément à la législation fédérale sur l'assurance-maladie et aux dispositions de la présente loi relatives au financement hospitalier, qui s'appliquent par analogie.
+
+###### Art. 26h Structures de soins de jour ou de nuit[^55]
+
+<sup>1</sup> L'article 26g, alinéas 1 à 3 s'applique par analogie au financement des soins fournis par des EMS ou des organisation de soins à domicile dans des "structures de soins de jour ou de nuit" au sens de la LAMal[^7] .
+
+<sup>2</sup> Par "structure de soins de jour ou de nuit", on entend :
+
+- a. les unités d'accueil temporaire au sens de la loi d'aide aux personnes recourant à l'action médico-sociale[^56]
+- b. les lieux qui permettent aux patients:
+  - de résider durablement et en communauté
+  - de disposer de soins en tout temps, immédiatement et sur appel et
+  - de bénéficier de soins assimilables, par leur fréquence et leur intensité, à ceux qui seraient fournis en EMS.
+
+<sup>3</sup> Le département tient à jour la liste des structures de soins de jour ou de nuit.
+
+###### Art. 26i Coûts socio-hôteliers[^57]
+
+<sup>1</sup> Les coûts des prestations socio-hôtelières fournies par les EMS reconnus d'intérêt public sont couverts conformément aux conventions tarifaires applicables en la matière ou, à défaut, au tarif édicté par le Conseil d'Etat sur la base de l'article 4, alinéa 1bis, lettre a).
+
+###### Art. 26j Charges exceptionnelles d'exploitation[^58]
+
+<sup>1</sup> Le département peut allouer aux EMS reconnus d'intérêt public une subvention à l'exploitation destinée à couvrir des charges exceptionnelles d'exploitation non comprises dans les tarifs.
+
+<sup>2</sup> Cette subvention est versée sur la base d'une demande motivée de l'EMS.
+
+###### Art. 27 Dépenses d'exploitation[^59]
 
 <sup>1</sup> L'Etat participe au financement des dépenses d'exploitation résultant de l'hospitalisation en division commune des établissements sanitaires privés reconnus d'intérêt public qui ont adhéré à une convention où l'Etat et ses partenaires sont parties.
 
@@ -434,24 +512,17 @@ décrète
 
 <sup>3</sup> Le calcul du budget des frais variables tient compte notamment du volume et du type d'activité prévisibles. Le montant alloué à ce titre peut donner lieu à une correction en fin d'exercice en fonction de l'activité réelle. A cet effet, les établissements sanitaires privés reconnus d'intérêt public doivent fournir à la Commission de planification toutes les pièces nécessaires à la compréhension de la gestion, qui doit être organisée selon un plan comptable approuvé par le département.
 
-###### Art. 29b Subvention à l'exploitation des EMS[^52]
+###### Art. 29b …[^60]
 
-<sup>1</sup> L'Etat peut allouer aux EMS reconnus d'intérêt public une subvention à l'exploitation destinée à :
-
-- a. couvrir la part du coût des soins non pris en charge par l'assurance-maladie ;
-- b. couvrir des charges exceptionnelles d'exploitation non comprises dans les tarifs.
-
-<sup>2</sup> Ces montants sont inscrits au budget de fonctionnement du département.
-
-###### Art. 30 Responsabilité[^53]
+###### Art. 30 Responsabilité[^61]
 
 <sup>1</sup> Les hôpitaux d'intérêt public sont responsables de leur gestion et doivent s'en tenir aux ressources attribuées pour l'hospitalisation en division commune et les tâches particulières. Un bénéfice d'exploitation est acquis à l'établissement ; un déficit engage sa seule responsabilité.
 
 <sup>2</sup> …
 
-<sup>3</sup> L'article 25b et la loi sur les Hospices cantonaux[^16] sont réservés.
+<sup>3</sup> L'article 25b et la loi sur les Hospices cantonaux[^17] sont réservés.
 
-###### Art. 31 Dons, legs, autres recettes[^54]
+###### Art. 31 Dons, legs, autres recettes[^62]
 
 <sup>1</sup> Les dons, legs et autres recettes (ventes, collectes, tombolas, loteries, etc.) sont acquis aux établissements sanitaires privés reconnus d'intérêt public. La direction de l'établissement en dispose librement.
 
@@ -459,7 +530,7 @@ décrète
 
 <sup>3</sup> …
 
-###### Art. 32 …[^55]
+###### Art. 32 …[^63]
 
 # Chapitre IVbis Surveillance et sanctions
 
@@ -469,7 +540,7 @@ décrète
 
 <sup>1</sup> Le département contrôle que les établissements sanitaires d'intérêt public et les réseaux de soins utilisent les ressources allouées conformément à l'affectation prévue.
 
-<sup>2</sup> Le Conseil d'Etat, après évaluations faites lors des contrôles antérieurs, détermine la portée et les modalités de ce contrôle, y compris en ce qui concerne les sous-traitants qui délivrent régulièrement des prestations couvertes par la présente loi. Le règlement[^56] définit les modalités, en particulier les principes comptables à respecter et les règles relatives à la mission, à la qualification et à l'indépendance des organes de révision.
+<sup>2</sup> Le Conseil d'Etat, après évaluations faites lors des contrôles antérieurs, détermine la portée et les modalités de ce contrôle, y compris en ce qui concerne les sous-traitants qui délivrent régulièrement des prestations couvertes par la présente loi. Le règlement[^64] définit les modalités, en particulier les principes comptables à respecter et les règles relatives à la mission, à la qualification et à l'indépendance des organes de révision.
 
 ###### Art. 32b Informations requises et qualité
 
@@ -504,7 +575,7 @@ décrète
 
 <sup>2</sup> L'amende est cumulable avec les autres sanctions.
 
-###### Art. 32f Sanction financière et obligation de restitution[^57]
+###### Art. 32f Sanction financière et obligation de restitution[^65]
 
 <sup>1</sup> Le département peut exiger la restitution de tout ou partie de la participation financière accordée à un établissement sanitaire d'intérêt public ou à un réseau de soins dans les cas suivants :
 
@@ -513,23 +584,23 @@ décrète
 
 <sup>2</sup> Dans les cas particulièrement graves de violation de la loi, de ses dispositions d'application ou d'autres dispositions légales auxquelles l'établissement sanitaire d'intérêt public ou le réseau de soins est soumis, le département peut suspendre tout ou partie du versement de sa participation financière.
 
-<sup>3</sup> Le montant et les modalités de la suspension ou de la restitution font l'objet d'une décision prise par le département. La décision de restitution est définitive et exécutoire et vaut titre de mainlevée au sens de la législation sur la poursuite pour dettes et la faillite[^58] .
+<sup>3</sup> Le montant et les modalités de la suspension ou de la restitution font l'objet d'une décision prise par le département. La décision de restitution est définitive et exécutoire et vaut titre de mainlevée au sens de la législation sur la poursuite pour dettes et la faillite[^66] .
 
-<sup>4</sup> La loi sur les Hospices cantonaux[^16] est réservée.
+<sup>4</sup> La loi sur les Hospices cantonaux[^17] est réservée.
 
 # Chapitre V Dispositions finales
 
-###### Art. 33 …[^59]
+###### Art. 33 …[^67]
 
-###### Art. 34 …[^60]
+###### Art. 34 …[^68]
 
-###### Art. 35 Rétribution[^61]
+###### Art. 35 Rétribution[^69]
 
-<sup>1</sup> La rétribution des membres de la Commission de politique sanitaire, en dérogation aux dispositions de l'article 57 de la loi sur l'organisation du Conseil d'Etat[^23] , est à la charge des organismes ou institutions qu'ils représentent.
+<sup>1</sup> La rétribution des membres de la Commission de politique sanitaire, en dérogation aux dispositions de l'article 57 de la loi sur l'organisation du Conseil d'Etat[^24] , est à la charge des organismes ou institutions qu'ils représentent.
 
 # Chapitre VI Dispositions transitoires et finales
 
-###### Art. 35a Contribution des communes[^62]
+###### Art. 35a Contribution des communes[^70]
 
 <sup>1</sup> Les contributions des communes dues en vertu des articles 26a et 26b de la présente loi ne sont pas remises en cause par l'abrogation de ces dispositions. En particulier, les droits de superficie octroyés à titre gratuit demeurent et les contributions financières non encore payées doivent l'être en totalité.
 
@@ -543,65 +614,71 @@ décrète
 [^2]: Historique: Modif. 2 du 11.09.1989 (Modification Art. 2; entrée en vigueur au 01.12.1989) / Modif. 4 du 11.12.1991 (Abrogation Al. 2; entrée en vigueur au 01.01.1992)
 [^3]: Loi du 29.05.1985 sur la santé publique (BLV 800.01)
 [^4]: Historique: Modif. 6 du 10.11.1997 (Introduction Art. 2a; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Abrogation Art. 2a; entrée en vigueur au 01.01.2008)
-[^5]: Historique: Modif. 6 du 10.11.1997 (Modification Art. 3; entrée en vigueur au 01.04.1998) / Modif. 14 du 17.05.2011 (Modification Al. 3; entrée en vigueur au 01.10.2011; Introduction Art. 3a, Al. 2; entrée en vigueur au 01.10.2011; Introduction Art. 4, Al. 1bis e; entrée en vigueur au 01.10.2011; Introduction Art. 4g; entrée en vigueur au 01.10.2011; Introduction Art. 8, Al. 1 ch.2ter,ch.6,2; entrée en vigueur au 01.10.2011; Introduction Art. 23a; entrée en vigueur au 01.10.2011; Introduction Art. 26g; entrée en vigueur au 01.10.2011; Introduction Art. 26h; entrée en vigueur au 01.10.2011; Introduction Art. 26i; entrée en vigueur au 01.10.2011; Introduction Art. 26j; entrée en vigueur au 01.10.2011) / Modif. 21 du 03.06.2025 (Modification Al. 3; entrée en vigueur au 01.09.2025; Introduction Art. 9, Al. 1, 6; entrée en vigueur au 01.09.2025; Introduction Art. 9, Al. 2-3; entrée en vigueur au 01.09.2025)
-[^6]: Historique: Modif. 4 du 11.12.1991 (Introduction Art. 3a; entrée en vigueur au 01.01.1992) / Modif. 6 du 10.11.1997 (Modification Al. 1,2; entrée en vigueur au 01.04.1998) / Modif. 14 du 17.05.2011 (Modification Al. 1; entrée en vigueur au 01.10.2011; Introduction Al. 2; entrée en vigueur au 01.10.2011; Introduction Art. 4, Al. 1bis e; entrée en vigueur au 01.10.2011; Introduction Art. 4g; entrée en vigueur au 01.10.2011; Introduction Art. 8, Al. 1 ch.2ter,ch.6,2; entrée en vigueur au 01.10.2011; Introduction Art. 23a; entrée en vigueur au 01.10.2011; Introduction Art. 26g; entrée en vigueur au 01.10.2011; Introduction Art. 26h; entrée en vigueur au 01.10.2011; Introduction Art. 26i; entrée en vigueur au 01.10.2011; Introduction Art. 26j; entrée en vigueur au 01.10.2011) / Modif. 18 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 12, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 26i, Al. 2; entrée en vigueur au 01.01.2018)
-[^7]: Historique: Modif. 4 du 11.12.1991 (Introduction Art. 3b; entrée en vigueur au 01.01.1992)
-[^8]: Historique: Modif. 4 du 11.12.1991 (Modification Art. 4; entrée en vigueur au 01.01.1992) / Modif. 6 du 10.11.1997 (Modification Al. 1,2; entrée en vigueur au 01.04.1998; Introduction Al. 3-5; entrée en vigueur au 01.04.1998) / Modif. 9 du 16.12.2003 (Modification Al. 1,3; entrée en vigueur au 01.01.2004; Introduction Al. 6,7; entrée en vigueur au 01.01.2004) / Modif. 13 du 30.01.2007 (Modification Al. 1 a; entrée en vigueur au 01.01.2008; Introduction Al. 1 h; entrée en vigueur au 01.01.2008; Abrogation Al. 5; entrée en vigueur au 01.01.2008) / Modif. 14 du 17.05.2011 (Introduction Art. 3a, Al. 2; entrée en vigueur au 01.10.2011; Introduction Al. 1bis e; entrée en vigueur au 01.10.2011; Introduction Art. 4g; entrée en vigueur au 01.10.2011; Introduction Art. 8, Al. 1 ch.2ter,ch.6,2; entrée en vigueur au 01.10.2011; Introduction Art. 23a; entrée en vigueur au 01.10.2011; Introduction Art. 26g; entrée en vigueur au 01.10.2011; Introduction Art. 26h; entrée en vigueur au 01.10.2011; Introduction Art. 26i; entrée en vigueur au 01.10.2011; Introduction Art. 26j; entrée en vigueur au 01.10.2011) / Modif. 15 du 29.11.2011 (Modification Al. 1 a,b; entrée en vigueur au 01.01.2012; Abrogation Al. 1 f; entrée en vigueur au 01.01.2012; Introduction Al. 1ter; entrée en vigueur au 01.01.2012; Introduction Art. 4h; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 5; entrée en vigueur au 01.01.2012; Introduction Art. 32f, Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 18 du 07.11.2017 (Modification Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 12, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 26i, Al. 2; entrée en vigueur au 01.01.2018)
-[^9]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[^5]: Historique: Modif. 6 du 10.11.1997 (Modification Art. 3; entrée en vigueur au 01.04.1998) / Modif. 14 du 17.05.2011 (Modification Al. 3; entrée en vigueur au 01.10.2011) / Modif. 21 du 03.06.2025 (Modification Al. 3; entrée en vigueur au 01.09.2025; Introduction Art. 9, Al. 1, 6; entrée en vigueur au 01.09.2025; Introduction Art. 9, Al. 2-3; entrée en vigueur au 01.09.2025)
+[^6]: Historique: Modif. 4 du 11.12.1991 (Introduction Art. 3a; entrée en vigueur au 01.01.1992) / Modif. 6 du 10.11.1997 (Modification Al. 1,2; entrée en vigueur au 01.04.1998) / Modif. 14 du 17.05.2011 (Modification Al. 1; entrée en vigueur au 01.10.2011; Introduction Al. 2; entrée en vigueur au 01.10.2011) / Modif. 18 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 12, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 26i, Al. 2; entrée en vigueur au 01.01.2018)
+[^7]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[^8]: Historique: Modif. 4 du 11.12.1991 (Introduction Art. 3b; entrée en vigueur au 01.01.1992)
+[^9]: Historique: Modif. 4 du 11.12.1991 (Modification Art. 4; entrée en vigueur au 01.01.1992) / Modif. 6 du 10.11.1997 (Modification Al. 1,2; entrée en vigueur au 01.04.1998; Introduction Al. 3-5; entrée en vigueur au 01.04.1998) / Modif. 9 du 16.12.2003 (Modification Al. 1,3; entrée en vigueur au 01.01.2004; Introduction Al. 6,7; entrée en vigueur au 01.01.2004) / Modif. 13 du 30.01.2007 (Modification Al. 1 a; entrée en vigueur au 01.01.2008; Introduction Al. 1 h; entrée en vigueur au 01.01.2008; Abrogation Al. 5; entrée en vigueur au 01.01.2008) / Modif. 14 du 17.05.2011 (Introduction Al. 1bis e; entrée en vigueur au 01.10.2011) / Modif. 15 du 29.11.2011 (Modification Al. 1 a,b; entrée en vigueur au 01.01.2012; Abrogation Al. 1 f; entrée en vigueur au 01.01.2012; Introduction Al. 1ter; entrée en vigueur au 01.01.2012; Introduction Art. 4h; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 5; entrée en vigueur au 01.01.2012; Introduction Art. 32f, Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 18 du 07.11.2017 (Modification Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 12, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 26i, Al. 2; entrée en vigueur au 01.01.2018)
 [^10]: Historique: Modif. 6 du 10.11.1997 (Introduction Art. 4a; entrée en vigueur au 01.04.1998)
 [^11]: Voir la section BLV 726
 [^12]: Voir contrat-type d'hébergement (FAO 27.03.2018)
-[^13]: Historique: Modif. 6 du 10.11.1997 (Modification Al. 1; entrée en vigueur au 01.04.1998; Introduction Al. 2; entrée en vigueur au 01.04.1998)
-[^14]: Historique: Modif. 6 du 10.11.1997 (Modification Al. 1 ch.1-3; entrée en vigueur au 01.04.1998; Introduction Al. 1 ch.4-7,2,3; entrée en vigueur au 01.04.1998) / Modif. 12 du 14.11.2006 (Modification Al. 1 ch.1; entrée en vigueur au 01.01.2007) / Modif. 13 du 30.01.2007 (Abrogation Al. 1 ch.3,2; entrée en vigueur au 01.01.2008; Modification Al. 1 ch 4-5; entrée en vigueur au 01.01.2008) / Modif. 15 du 29.11.2011 (Introduction Art. 4, Al. 1ter; entrée en vigueur au 01.01.2012; Introduction Art. 4h; entrée en vigueur au 01.01.2012; Modification Al. 1 ch.1; entrée en vigueur au 01.01.2012; Abrogation Al. 1 ch.2; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 5; entrée en vigueur au 01.01.2012; Introduction Art. 32f, Al. 1bis; entrée en vigueur au 01.01.2012)
-[^15]: Historique: Modif. 6 du 10.11.1997 (Introduction Art. 6a; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Modification Al. t,1; entrée en vigueur au 01.01.2008)
-[^16]: Loi du 16.11.1993 sur les Hospices cantonaux (BLV 810.11)
-[^17]: Historique: Modif. 6 du 10.11.1997 (Introduction Art. 6b; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008)
-[^18]: Historique: Modif. 5 du 23.09.1997 (Modification Al. 1 ch.2; entrée en vigueur au 21.11.1997) / Modif. 6 du 10.11.1997 (Modification Al. 1 ch.3; entrée en vigueur au 01.04.1998; Introduction Al. 1 ch.4-7,2; entrée en vigueur au 01.04.1998) / Modif. 7 du 17.12.2002 (Introduction Al. 1 ch.2bis; entrée en vigueur au 01.01.2003) / Modif. 9 du 16.12.2003 (Modification Al. 1 ch. 2bis; entrée en vigueur au 01.01.2004) / Modif. 12 du 14.11.2006 (Modification Al. 1 ch.2; entrée en vigueur au 01.01.2007) / Modif. 13 du 30.01.2007 (Abrogation Al. 1 ch.5-6; entrée en vigueur au 01.01.2008; Modification Al. 1-2; entrée en vigueur au 01.01.2008) / Modif. 14 du 17.05.2011 (Introduction Art. 3a, Al. 2; entrée en vigueur au 01.10.2011; Introduction Art. 4, Al. 1bis e; entrée en vigueur au 01.10.2011; Introduction Art. 4g; entrée en vigueur au 01.10.2011; Modification Al. 1 ch.2,ch.3; entrée en vigueur au 01.10.2011; Introduction Art. 8, Al. 1 ch.2ter,ch.6,2; entrée en vigueur au 01.10.2011; Introduction Art. 23a; entrée en vigueur au 01.10.2011; Introduction Art. 26g; entrée en vigueur au 01.10.2011; Introduction Art. 26h; entrée en vigueur au 01.10.2011; Introduction Art. 26i; entrée en vigueur au 01.10.2011; Introduction Art. 26j; entrée en vigueur au 01.10.2011) / Modif. 15 du 29.11.2011 (Introduction Art. 4, Al. 1ter; entrée en vigueur au 01.01.2012; Introduction Art. 4h; entrée en vigueur au 01.01.2012; Modification Al. 1 ch.1, ch.3; entrée en vigueur au 01.01.2012; Abrogation Al. 1 ch.2bis, ch.4; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 5; entrée en vigueur au 01.01.2012; Introduction Art. 32f, Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 17 du 08.12.2015 (Modification Al. 1 ch.2; entrée en vigueur au 01.01.2016) / Modif. 20 du 11.12.2018 (Modification Al. 1, 2; entrée en vigueur au 01.01.2019) / Modif. 22 du 17.12.2025 (Modification Al. 1, b; entrée en vigueur au 01.01.2026)
-[^19]: Loi du 20.09.2005 sur les finances (BLV 610.11)
-[^20]: Historique: Modif. 5 du 23.09.1997 (Modification Al. 1 ch.2bis; entrée en vigueur au 21.11.1997) / Modif. 6 du 10.11.1997 (Modification Al. 1 ch.1, ch. 3; entrée en vigueur au 01.04.1998; Introduction Al. 1 ch.4, ch.5; entrée en vigueur au 01.04.1998) / Modif. 12 du 14.11.2006 (Introduction Al. 1.ch 2bis; entrée en vigueur au 01.01.2007) / Modif. 13 du 30.01.2007 (Abrogation Al. 1 ch.3; entrée en vigueur au 01.01.2008) / Modif. 14 du 17.05.2011 (Introduction Art. 3a, Al. 2; entrée en vigueur au 01.10.2011; Introduction Art. 4, Al. 1bis e; entrée en vigueur au 01.10.2011; Introduction Art. 4g; entrée en vigueur au 01.10.2011; Modification Al. 1 ch.2bis; entrée en vigueur au 01.10.2011; Introduction Al. 1 ch.2ter,ch.6,2; entrée en vigueur au 01.10.2011; Introduction Art. 23a; entrée en vigueur au 01.10.2011; Introduction Art. 26g; entrée en vigueur au 01.10.2011; Introduction Art. 26h; entrée en vigueur au 01.10.2011; Introduction Art. 26i; entrée en vigueur au 01.10.2011; Introduction Art. 26j; entrée en vigueur au 01.10.2011) / Modif. 15 du 29.11.2011 (Introduction Art. 4, Al. 1ter; entrée en vigueur au 01.01.2012; Introduction Art. 4h; entrée en vigueur au 01.01.2012; Modification Al. 1 ch.2, ch.2ter; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 5; entrée en vigueur au 01.01.2012; Introduction Art. 32f, Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 16 du 11.12.2012 (Modification Al. 2; entrée en vigueur au 01.01.2013)
-[^21]: Historique: Modif. 6 du 10.11.1997 (Modification Al. 1 ch.1; entrée en vigueur au 01.04.1998; Introduction Al. 1 ch.3-5; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Modification Al. 1 ch.3-4; entrée en vigueur au 01.01.2008) / Modif. 21 du 03.06.2025 (Introduction Al. 1, 6; entrée en vigueur au 01.09.2025; Introduction Al. 2-3; entrée en vigueur au 01.09.2025)
-[^22]: Historique: Modif. 6 du 10.11.1997 (Modification Art. 10; entrée en vigueur au 01.04.1998)
-[^23]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
-[^24]: Historique: Modif. 6 du 10.11.1997 (Modification Art. 11; entrée en vigueur au 01.04.1998) / Modif. 11 du 21.03.2006 (Modification Art. 11; entrée en vigueur au 01.07.2006)
-[^25]: Historique: Modif. 6 du 10.11.1997 (Abrogation Al. 2, 3; entrée en vigueur au 01.04.1998; Modification Al. 1; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 18 du 07.11.2017 (Introduction Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 26i, Al. 2; entrée en vigueur au 01.01.2018)
-[^26]: Historique: Modif. 6 du 10.11.1997 (Modification Al. 1; entrée en vigueur au 01.04.1998; Abrogation Al. 2; entrée en vigueur au 01.04.1998; Introduction Al. 3; entrée en vigueur au 01.04.1998)
-[^27]: Historique: Modif. 1 du 17.11.1986 (Abrogation Art. 14; entrée en vigueur au 20.01.1987)
-[^28]: Historique: Modif. 1 du 17.11.1986 (Abrogation Art. 15; entrée en vigueur au 20.01.1987)
-[^29]: Historique: Modif. 1 du 17.11.1986 (Abrogation Art. 16; entrée en vigueur au 20.01.1987)
-[^30]: Historique: Modif. 1 du 17.11.1986 (Abrogation Art. 17; entrée en vigueur au 20.01.1987)
-[^31]: Historique: Modif. 6 du 10.11.1997 (Modification Al. 1,2; entrée en vigueur au 01.04.1998; Introduction Al. 3; entrée en vigueur au 01.04.1998)
-[^32]: Historique: Modif. 6 du 10.11.1997 (Abrogation Art. 19; entrée en vigueur au 01.04.1998)
-[^33]: Historique: Modif. 6 du 10.11.1997 (Abrogation Art. 20; entrée en vigueur au 01.04.1998)
-[^34]: Historique: Modif. 2 du 11.09.1989 (Modification Art. 21; entrée en vigueur au 01.12.1989) / Modif. 6 du 10.11.1997 (Abrogation Art. 21; entrée en vigueur au 01.04.1998)
-[^35]: Historique: Modif. 6 du 10.11.1997 (Modification Al. 1, ch.1,ch.2,ch.4-6; entrée en vigueur au 01.04.1998; Abrogation Al. 1, ch.3; entrée en vigueur au 01.04.1998; Introduction Al. 1 ch.7-10; entrée en vigueur au 01.04.1998)
-[^36]: Historique: Modif. 6 du 10.11.1997 (Modification Art. 23; entrée en vigueur au 01.04.1998)
-[^37]: Historique: Modif. 6 du 10.11.1997 (Abrogation Art. 24; entrée en vigueur au 01.04.1998)
-[^38]: Historique: Modif. 6 du 10.11.1997 (Modification Al. 1,2; entrée en vigueur au 01.04.1998; Introduction Al. 3; entrée en vigueur au 01.04.1998) / Modif. 12 du 14.11.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007; Introduction Al. 1bis, 1ter; entrée en vigueur au 01.01.2007) / Modif. 13 du 30.01.2007 (Modification Al. 1,1ter; entrée en vigueur au 01.01.2008; Abrogation Al. 1bis; entrée en vigueur au 01.01.2008) / Modif. 15 du 29.11.2011 (Introduction Art. 4, Al. 1ter; entrée en vigueur au 01.01.2012; Introduction Art. 4h; entrée en vigueur au 01.01.2012; Modification Al. 1, 4; entrée en vigueur au 01.01.2012; Introduction Al. 5; entrée en vigueur au 01.01.2012; Introduction Art. 32f, Al. 1bis; entrée en vigueur au 01.01.2012)
-[^39]: Historique: Modif. 6 du 10.11.1997 (Introduction Art. 25a; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Modification Al. 1, 2 ch.1; entrée en vigueur au 01.01.2008)
-[^40]: Historique: Modif. 6 du 10.11.1997 (Introduction Art. 25b; entrée en vigueur au 01.04.1998) / Modif. 8 du 11.02.2003 (Modification Art. 25b; entrée en vigueur au 01.01.2004) / Modif. 13 du 30.01.2007 (Abrogation Al. 3; entrée en vigueur au 01.01.2008)
-[^41]: Historique: Modif. 6 du 10.11.1997 (Introduction Art. 25c; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Abrogation Art. 25c; entrée en vigueur au 01.01.2008)
-[^42]: Historique: Modif. 6 du 10.11.1997 (Introduction Art. 25d; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Abrogation Art. 25d; entrée en vigueur au 01.01.2008)
-[^43]: Historique: Modif. 6 du 10.11.1997 (Introduction Art. 25e; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Abrogation Art. 25e; entrée en vigueur au 01.01.2008)
-[^44]: Historique: Modif. 4 du 11.12.1991 (Modification Art. 26; entrée en vigueur au 01.01.1992) / Modif. 5 du 23.09.1997 (Modification Art. 26; entrée en vigueur au 21.11.1997) / Modif. 6 du 10.11.1997 (Modification Al. 2,4; entrée en vigueur au 01.04.1998; Introduction Al. 5; entrée en vigueur au 01.04.1998) / Modif. 7 du 17.12.2002 (Introduction Al. 2; entrée en vigueur au 01.01.2003) / Modif. 12 du 14.11.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 15 du 29.11.2011 (Introduction Art. 4, Al. 1ter; entrée en vigueur au 01.01.2012; Introduction Art. 4h; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 5; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012; Abrogation Al. 4-6; entrée en vigueur au 01.01.2012; Introduction Art. 32f, Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 18 du 07.11.2017 (Introduction Art. 12, Al. 1bis; entrée en vigueur au 01.01.2018; Modification Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 26i, Al. 2; entrée en vigueur au 01.01.2018)
-[^45]: Historique: Modif. 2 du 11.09.1989 (Introduction Art. 26a; entrée en vigueur au 01.12.1989) / Modif. 6 du 10.11.1997 (Modification Al. 1; entrée en vigueur au 01.04.1998) / Modif. 8 du 11.02.2003 (Abrogation Art. 26a; entrée en vigueur au 01.01.2004)
-[^46]: Historique: Modif. 2 du 11.09.1989 (Introduction Art. 26b; entrée en vigueur au 01.12.1989) / Modif. 6 du 10.11.1997 (Modification Art. 26b; entrée en vigueur au 01.04.1998) / Modif. 8 du 11.02.2003 (Abrogation Art. 26b; entrée en vigueur au 01.01.2004)
-[^47]: Historique: Modif. 2 du 11.09.1989 (Introduction Art. 26c; entrée en vigueur au 01.12.1989) / Modif. 6 du 10.11.1997 (Modification Art. 26c; entrée en vigueur au 01.04.1998) / Modif. 8 du 11.02.2003 (Abrogation Art. 26c; entrée en vigueur au 01.01.2004)
-[^48]: Historique: Modif. 2 du 11.09.1989 (Introduction Art. 26d; entrée en vigueur au 01.12.1989) / Modif. 6 du 10.11.1997 (Modification Art. 26d; entrée en vigueur au 01.04.1998) / Modif. 8 du 11.02.2003 (Abrogation Art. 26d; entrée en vigueur au 01.01.2004)
-[^49]: Historique: Modif. 7 du 17.12.2002 (Introduction Art. 26e; entrée en vigueur au 01.01.2003) / Modif. 9 du 16.12.2003 (Modification Al. 1,3; entrée en vigueur au 01.01.2004) / Modif. 15 du 29.11.2011 (Introduction Art. 4, Al. 1ter; entrée en vigueur au 01.01.2012; Introduction Art. 4h; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 5; entrée en vigueur au 01.01.2012; Abrogation Art. 26e; entrée en vigueur au 01.01.2012; Introduction Art. 32f, Al. 1bis; entrée en vigueur au 01.01.2012)
-[^50]: Historique: Modif. 12 du 14.11.2006 (Introduction Art. 26f; entrée en vigueur au 01.01.2007)
-[^51]: Historique: Modif. 4 du 11.12.1991 (Abrogation Al. 2; entrée en vigueur au 01.01.1992)
-[^52]: Historique: Modif. 14 du 17.05.2011 (Introduction Art. 3a, Al. 2; entrée en vigueur au 01.10.2011; Introduction Art. 4, Al. 1bis e; entrée en vigueur au 01.10.2011; Introduction Art. 4g; entrée en vigueur au 01.10.2011; Introduction Art. 8, Al. 1 ch.2ter,ch.6,2; entrée en vigueur au 01.10.2011; Introduction Art. 23a; entrée en vigueur au 01.10.2011; Introduction Art. 26g; entrée en vigueur au 01.10.2011; Introduction Art. 26h; entrée en vigueur au 01.10.2011; Introduction Art. 26i; entrée en vigueur au 01.10.2011; Introduction Art. 26j; entrée en vigueur au 01.10.2011; Abrogation Art. 29b; entrée en vigueur au 01.10.2011)
-[^53]: Historique: Modif. 6 du 10.11.1997 (Modification Al. 1-2,3; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Abrogation Al. 2; entrée en vigueur au 01.01.2008)
-[^54]: Historique: Modif. 6 du 10.11.1997 (Modification Al. 1,2; entrée en vigueur au 01.04.1998; Introduction Al. 3; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Abrogation Al. 3; entrée en vigueur au 01.01.2008)
-[^55]: Historique: Modif. 6 du 10.11.1997 (Abrogation Art. 32; entrée en vigueur au 01.04.1998)
-[^56]: Règlement du 07.10.1998 sur le Fonds d'innovation et d'appui à la constitution des réseaux de soins ( BLV 810.01.5). Abrogé le 01.01.2008
-[^57]: Historique: Modif. 15 du 29.11.2011 (Introduction Art. 4, Al. 1ter; entrée en vigueur au 01.01.2012; Introduction Art. 4h; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 5; entrée en vigueur au 01.01.2012; Introduction Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 19 du 13.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Al. 5; entrée en vigueur au 01.01.2018) / Modif. 20 du 11.12.2018 (Modification Al. 1bis; entrée en vigueur au 01.01.2019)
-[^58]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-[^59]: Historique: Modif. 6 du 10.11.1997 (Abrogation Art. 33; entrée en vigueur au 01.04.1998)
-[^60]: Historique: Modif. 3 du 27.02.1991 (Abrogation Art. 34; entrée en vigueur au 01.07.1991)
-[^61]: Historique: Modif. 1 du 17.11.1986 (Modification Art. 35; entrée en vigueur au 20.01.1987) / Modif. 6 du 10.11.1997 (Modification Art. 35; entrée en vigueur au 01.04.1998)
-[^62]: Historique: Modif. 8 du 11.02.2003 (Introduction Art. 35a; entrée en vigueur au 01.01.2004)
-[^63]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( BLV 850.11)
-[^64]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
-[^65]: Voir RS section 832
-[^66]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^13]: Historique: Modif. 14 du 17.05.2011 (Introduction Art. 4g; entrée en vigueur au 01.10.2011)
+[^14]: Historique: Modif. 6 du 10.11.1997 (Modification Al. 1; entrée en vigueur au 01.04.1998; Introduction Al. 2; entrée en vigueur au 01.04.1998)
+[^15]: Historique: Modif. 6 du 10.11.1997 (Modification Al. 1 ch.1-3; entrée en vigueur au 01.04.1998; Introduction Al. 1 ch.4-7,2,3; entrée en vigueur au 01.04.1998) / Modif. 12 du 14.11.2006 (Modification Al. 1 ch.1; entrée en vigueur au 01.01.2007) / Modif. 13 du 30.01.2007 (Abrogation Al. 1 ch.3,2; entrée en vigueur au 01.01.2008; Modification Al. 1 ch 4-5; entrée en vigueur au 01.01.2008) / Modif. 15 du 29.11.2011 (Introduction Art. 4, Al. 1ter; entrée en vigueur au 01.01.2012; Introduction Art. 4h; entrée en vigueur au 01.01.2012; Modification Al. 1 ch.1; entrée en vigueur au 01.01.2012; Abrogation Al. 1 ch.2; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 5; entrée en vigueur au 01.01.2012; Introduction Art. 32f, Al. 1bis; entrée en vigueur au 01.01.2012)
+[^16]: Historique: Modif. 6 du 10.11.1997 (Introduction Art. 6a; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Modification Al. t,1; entrée en vigueur au 01.01.2008)
+[^17]: Loi du 16.11.1993 sur les Hospices cantonaux (BLV 810.11)
+[^18]: Historique: Modif. 6 du 10.11.1997 (Introduction Art. 6b; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008)
+[^19]: Historique: Modif. 5 du 23.09.1997 (Modification Al. 1 ch.2; entrée en vigueur au 21.11.1997) / Modif. 6 du 10.11.1997 (Modification Al. 1 ch.3; entrée en vigueur au 01.04.1998; Introduction Al. 1 ch.4-7,2; entrée en vigueur au 01.04.1998) / Modif. 7 du 17.12.2002 (Introduction Al. 1 ch.2bis; entrée en vigueur au 01.01.2003) / Modif. 9 du 16.12.2003 (Modification Al. 1 ch. 2bis; entrée en vigueur au 01.01.2004) / Modif. 12 du 14.11.2006 (Modification Al. 1 ch.2; entrée en vigueur au 01.01.2007) / Modif. 13 du 30.01.2007 (Abrogation Al. 1 ch.5-6; entrée en vigueur au 01.01.2008; Modification Al. 1-2; entrée en vigueur au 01.01.2008) / Modif. 14 du 17.05.2011 (Modification Al. 1 ch.2,ch.3; entrée en vigueur au 01.10.2011) / Modif. 15 du 29.11.2011 (Introduction Art. 4, Al. 1ter; entrée en vigueur au 01.01.2012; Introduction Art. 4h; entrée en vigueur au 01.01.2012; Modification Al. 1 ch.1, ch.3; entrée en vigueur au 01.01.2012; Abrogation Al. 1 ch.2bis, ch.4; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 5; entrée en vigueur au 01.01.2012; Introduction Art. 32f, Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 17 du 08.12.2015 (Modification Al. 1 ch.2; entrée en vigueur au 01.01.2016) / Modif. 20 du 11.12.2018 (Modification Al. 1, 2; entrée en vigueur au 01.01.2019) / Modif. 22 du 17.12.2025 (Modification Al. 1, b; entrée en vigueur au 01.01.2026)
+[^20]: Historique: Modif. 5 du 23.09.1997 (Modification Al. 1 ch.2bis; entrée en vigueur au 21.11.1997) / Modif. 6 du 10.11.1997 (Modification Al. 1 ch.1, ch. 3; entrée en vigueur au 01.04.1998; Introduction Al. 1 ch.4, ch.5; entrée en vigueur au 01.04.1998) / Modif. 12 du 14.11.2006 (Introduction Al. 1.ch 2bis; entrée en vigueur au 01.01.2007) / Modif. 13 du 30.01.2007 (Abrogation Al. 1 ch.3; entrée en vigueur au 01.01.2008) / Modif. 14 du 17.05.2011 (Modification Al. 1 ch.2bis; entrée en vigueur au 01.10.2011; Introduction Al. 1 ch.2ter,ch.6,2; entrée en vigueur au 01.10.2011) / Modif. 15 du 29.11.2011 (Introduction Art. 4, Al. 1ter; entrée en vigueur au 01.01.2012; Introduction Art. 4h; entrée en vigueur au 01.01.2012; Modification Al. 1 ch.2, ch.2ter; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 5; entrée en vigueur au 01.01.2012; Introduction Art. 32f, Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 16 du 11.12.2012 (Modification Al. 2; entrée en vigueur au 01.01.2013)
+[^21]: Loi du 20.09.2005 sur les finances (BLV 610.11)
+[^22]: Historique: Modif. 6 du 10.11.1997 (Modification Al. 1 ch.1; entrée en vigueur au 01.04.1998; Introduction Al. 1 ch.3-5; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Modification Al. 1 ch.3-4; entrée en vigueur au 01.01.2008) / Modif. 21 du 03.06.2025 (Introduction Al. 1, 6; entrée en vigueur au 01.09.2025; Introduction Al. 2-3; entrée en vigueur au 01.09.2025)
+[^23]: Historique: Modif. 6 du 10.11.1997 (Modification Art. 10; entrée en vigueur au 01.04.1998)
+[^24]: Loi du 11.02.1970 sur l'organisation du Conseil d’Etat (BLV 172.115)
+[^25]: Historique: Modif. 6 du 10.11.1997 (Modification Art. 11; entrée en vigueur au 01.04.1998) / Modif. 11 du 21.03.2006 (Modification Art. 11; entrée en vigueur au 01.07.2006)
+[^26]: Historique: Modif. 6 du 10.11.1997 (Abrogation Al. 2, 3; entrée en vigueur au 01.04.1998; Modification Al. 1; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008) / Modif. 18 du 07.11.2017 (Introduction Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 26i, Al. 2; entrée en vigueur au 01.01.2018)
+[^27]: Historique: Modif. 6 du 10.11.1997 (Modification Al. 1; entrée en vigueur au 01.04.1998; Abrogation Al. 2; entrée en vigueur au 01.04.1998; Introduction Al. 3; entrée en vigueur au 01.04.1998)
+[^28]: Historique: Modif. 1 du 17.11.1986 (Abrogation Art. 14; entrée en vigueur au 20.01.1987)
+[^29]: Historique: Modif. 1 du 17.11.1986 (Abrogation Art. 15; entrée en vigueur au 20.01.1987)
+[^30]: Historique: Modif. 1 du 17.11.1986 (Abrogation Art. 16; entrée en vigueur au 20.01.1987)
+[^31]: Historique: Modif. 1 du 17.11.1986 (Abrogation Art. 17; entrée en vigueur au 20.01.1987)
+[^32]: Historique: Modif. 6 du 10.11.1997 (Modification Al. 1,2; entrée en vigueur au 01.04.1998; Introduction Al. 3; entrée en vigueur au 01.04.1998)
+[^33]: Historique: Modif. 6 du 10.11.1997 (Abrogation Art. 19; entrée en vigueur au 01.04.1998)
+[^34]: Historique: Modif. 6 du 10.11.1997 (Abrogation Art. 20; entrée en vigueur au 01.04.1998)
+[^35]: Historique: Modif. 2 du 11.09.1989 (Modification Art. 21; entrée en vigueur au 01.12.1989) / Modif. 6 du 10.11.1997 (Abrogation Art. 21; entrée en vigueur au 01.04.1998)
+[^36]: Historique: Modif. 6 du 10.11.1997 (Modification Al. 1, ch.1,ch.2,ch.4-6; entrée en vigueur au 01.04.1998; Abrogation Al. 1, ch.3; entrée en vigueur au 01.04.1998; Introduction Al. 1 ch.7-10; entrée en vigueur au 01.04.1998)
+[^37]: Historique: Modif. 6 du 10.11.1997 (Modification Art. 23; entrée en vigueur au 01.04.1998)
+[^38]: Historique: Modif. 14 du 17.05.2011 (Introduction Art. 23a; entrée en vigueur au 01.10.2011)
+[^39]: Historique: Modif. 6 du 10.11.1997 (Abrogation Art. 24; entrée en vigueur au 01.04.1998)
+[^40]: Historique: Modif. 6 du 10.11.1997 (Modification Al. 1,2; entrée en vigueur au 01.04.1998; Introduction Al. 3; entrée en vigueur au 01.04.1998) / Modif. 12 du 14.11.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007; Introduction Al. 1bis, 1ter; entrée en vigueur au 01.01.2007) / Modif. 13 du 30.01.2007 (Modification Al. 1,1ter; entrée en vigueur au 01.01.2008; Abrogation Al. 1bis; entrée en vigueur au 01.01.2008) / Modif. 15 du 29.11.2011 (Introduction Art. 4, Al. 1ter; entrée en vigueur au 01.01.2012; Introduction Art. 4h; entrée en vigueur au 01.01.2012; Modification Al. 1, 4; entrée en vigueur au 01.01.2012; Introduction Al. 5; entrée en vigueur au 01.01.2012; Introduction Art. 32f, Al. 1bis; entrée en vigueur au 01.01.2012)
+[^41]: Historique: Modif. 6 du 10.11.1997 (Introduction Art. 25a; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Modification Al. 1, 2 ch.1; entrée en vigueur au 01.01.2008)
+[^42]: Historique: Modif. 6 du 10.11.1997 (Introduction Art. 25b; entrée en vigueur au 01.04.1998) / Modif. 8 du 11.02.2003 (Modification Art. 25b; entrée en vigueur au 01.01.2004) / Modif. 13 du 30.01.2007 (Abrogation Al. 3; entrée en vigueur au 01.01.2008)
+[^43]: Historique: Modif. 6 du 10.11.1997 (Introduction Art. 25c; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Abrogation Art. 25c; entrée en vigueur au 01.01.2008)
+[^44]: Historique: Modif. 6 du 10.11.1997 (Introduction Art. 25d; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Abrogation Art. 25d; entrée en vigueur au 01.01.2008)
+[^45]: Historique: Modif. 6 du 10.11.1997 (Introduction Art. 25e; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Abrogation Art. 25e; entrée en vigueur au 01.01.2008)
+[^46]: Historique: Modif. 4 du 11.12.1991 (Modification Art. 26; entrée en vigueur au 01.01.1992) / Modif. 5 du 23.09.1997 (Modification Art. 26; entrée en vigueur au 21.11.1997) / Modif. 6 du 10.11.1997 (Modification Al. 2,4; entrée en vigueur au 01.04.1998; Introduction Al. 5; entrée en vigueur au 01.04.1998) / Modif. 7 du 17.12.2002 (Introduction Al. 2; entrée en vigueur au 01.01.2003) / Modif. 12 du 14.11.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 15 du 29.11.2011 (Introduction Art. 4, Al. 1ter; entrée en vigueur au 01.01.2012; Introduction Art. 4h; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 5; entrée en vigueur au 01.01.2012; Modification Al. 1; entrée en vigueur au 01.01.2012; Abrogation Al. 4-6; entrée en vigueur au 01.01.2012; Introduction Art. 32f, Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 18 du 07.11.2017 (Introduction Art. 12, Al. 1bis; entrée en vigueur au 01.01.2018; Modification Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 26i, Al. 2; entrée en vigueur au 01.01.2018)
+[^47]: Historique: Modif. 2 du 11.09.1989 (Introduction Art. 26a; entrée en vigueur au 01.12.1989) / Modif. 6 du 10.11.1997 (Modification Al. 1; entrée en vigueur au 01.04.1998) / Modif. 8 du 11.02.2003 (Abrogation Art. 26a; entrée en vigueur au 01.01.2004)
+[^48]: Historique: Modif. 2 du 11.09.1989 (Introduction Art. 26b; entrée en vigueur au 01.12.1989) / Modif. 6 du 10.11.1997 (Modification Art. 26b; entrée en vigueur au 01.04.1998) / Modif. 8 du 11.02.2003 (Abrogation Art. 26b; entrée en vigueur au 01.01.2004)
+[^49]: Historique: Modif. 2 du 11.09.1989 (Introduction Art. 26c; entrée en vigueur au 01.12.1989) / Modif. 6 du 10.11.1997 (Modification Art. 26c; entrée en vigueur au 01.04.1998) / Modif. 8 du 11.02.2003 (Abrogation Art. 26c; entrée en vigueur au 01.01.2004)
+[^50]: Historique: Modif. 2 du 11.09.1989 (Introduction Art. 26d; entrée en vigueur au 01.12.1989) / Modif. 6 du 10.11.1997 (Modification Art. 26d; entrée en vigueur au 01.04.1998) / Modif. 8 du 11.02.2003 (Abrogation Art. 26d; entrée en vigueur au 01.01.2004)
+[^51]: Historique: Modif. 7 du 17.12.2002 (Introduction Art. 26e; entrée en vigueur au 01.01.2003) / Modif. 9 du 16.12.2003 (Modification Al. 1,3; entrée en vigueur au 01.01.2004) / Modif. 15 du 29.11.2011 (Introduction Art. 4, Al. 1ter; entrée en vigueur au 01.01.2012; Introduction Art. 4h; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 5; entrée en vigueur au 01.01.2012; Abrogation Art. 26e; entrée en vigueur au 01.01.2012; Introduction Art. 32f, Al. 1bis; entrée en vigueur au 01.01.2012)
+[^52]: Historique: Modif. 12 du 14.11.2006 (Introduction Art. 26f; entrée en vigueur au 01.01.2007)
+[^53]: Historique: Modif. 14 du 17.05.2011 (Introduction Art. 26g; entrée en vigueur au 01.10.2011) / Modif. 20 du 11.12.2018 (Modification Al. 2, a; entrée en vigueur au 01.01.2019)
+[^54]: Voir RS section 832
+[^55]: Historique: Modif. 14 du 17.05.2011 (Introduction Art. 26h; entrée en vigueur au 01.10.2011) / Modif. 18 du 07.11.2017 (Introduction Art. 12, Al. 1bis; entrée en vigueur au 01.01.2018; Modification Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 26i, Al. 2; entrée en vigueur au 01.01.2018)
+[^56]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( BLV 850.11)
+[^57]: Historique: Modif. 14 du 17.05.2011 (Introduction Art. 26i; entrée en vigueur au 01.10.2011) / Modif. 18 du 07.11.2017 (Introduction Art. 12, Al. 1bis; entrée en vigueur au 01.01.2018; Modification Al. t; entrée en vigueur au 01.01.2018; Introduction Al. 2; entrée en vigueur au 01.01.2018)
+[^58]: Historique: Modif. 14 du 17.05.2011 (Introduction Art. 26j; entrée en vigueur au 01.10.2011)
+[^59]: Historique: Modif. 4 du 11.12.1991 (Abrogation Al. 2; entrée en vigueur au 01.01.1992)
+[^60]: Historique: Modif. 14 du 17.05.2011 (Abrogation Art. 29b; entrée en vigueur au 01.10.2011)
+[^61]: Historique: Modif. 6 du 10.11.1997 (Modification Al. 1-2,3; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Abrogation Al. 2; entrée en vigueur au 01.01.2008)
+[^62]: Historique: Modif. 6 du 10.11.1997 (Modification Al. 1,2; entrée en vigueur au 01.04.1998; Introduction Al. 3; entrée en vigueur au 01.04.1998) / Modif. 13 du 30.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2008; Abrogation Al. 3; entrée en vigueur au 01.01.2008)
+[^63]: Historique: Modif. 6 du 10.11.1997 (Abrogation Art. 32; entrée en vigueur au 01.04.1998)
+[^64]: Règlement du 07.10.1998 sur le Fonds d'innovation et d'appui à la constitution des réseaux de soins ( BLV 810.01.5). Abrogé le 01.01.2008
+[^65]: Historique: Modif. 15 du 29.11.2011 (Introduction Art. 4, Al. 1ter; entrée en vigueur au 01.01.2012; Introduction Art. 4h; entrée en vigueur au 01.01.2012; Introduction Art. 25, Al. 5; entrée en vigueur au 01.01.2012; Introduction Al. 1bis; entrée en vigueur au 01.01.2012) / Modif. 19 du 13.12.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Al. 5; entrée en vigueur au 01.01.2018) / Modif. 20 du 11.12.2018 (Modification Al. 1bis; entrée en vigueur au 01.01.2019)
+[^66]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^67]: Historique: Modif. 6 du 10.11.1997 (Abrogation Art. 33; entrée en vigueur au 01.04.1998)
+[^68]: Historique: Modif. 3 du 27.02.1991 (Abrogation Art. 34; entrée en vigueur au 01.07.1991)
+[^69]: Historique: Modif. 1 du 17.11.1986 (Modification Art. 35; entrée en vigueur au 20.01.1987) / Modif. 6 du 10.11.1997 (Modification Art. 35; entrée en vigueur au 01.04.1998)
+[^70]: Historique: Modif. 8 du 11.02.2003 (Introduction Art. 35a; entrée en vigueur au 01.01.2004)
+[^71]: Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
+[^72]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
