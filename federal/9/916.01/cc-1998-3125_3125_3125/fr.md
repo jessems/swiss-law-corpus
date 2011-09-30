@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20110901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20110901-fr-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20111001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er septembre 2011)
+du 7 décembre 1998 (Etat le 1er octobre 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -195,8 +195,8 @@ Les prix-seuils sont fixés dans l’annexe 2.
 Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
 (RO 2010 2323).
 Nouvelle expression selon le ch. I de l’O du 18 nov. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 5871). Il a été tenu compte de cette modification dans tout le
-présent texte.
+1er janv. 2010 (RO 2009 5871). Il a été tenu compte de cette mod. dans tout le présent
+texte.
 Introduit par le ch. I de l’O du 25 juin 2008, en vigueur du 1er oct. 2008 au 30 juin 2013
 (RO 2008 3559). L’al. 5 entre en vigueur le 1er juillet 2009.
 Nouvelle teneur selon le ch. I de l’O du 12 mai 2010, en vigueur depuis le 1er juillet 2010
@@ -1279,17 +1279,17 @@ le ch. I de l’O du 13 déc. 1999 (RO 1999 3622), le ch. II al. 1 de l’O du 1
 (RO 2000 2838), le ch. 14 de l’annexe à l’O du 3 juillet 2001 (RO 2001 2091), le ch. I de
 l’O du 26 juin 2002 (RO 2002 2506), le ch. 6 de l’annexe à l’O du 26 fév. 2003
 (RO 2003 529), le ch. II al. 1 des O du 26 nov. 2003 (RO 2003 5397), du 23 juin 2004
-(RO 2004 3055), le ch. 5 de l’annexe à l’O du 22 déc. 2004 sur la modification du tarif
-des douanes annexé à la loi sur le tarif des douanes ainsi que d’autres actes législatifs en
-relation avec l’accord du 26 oct. 2004 entre la Suisse et la CE sur les produits agricoles
+(RO 2004 3055), le ch. 5 de l’annexe à l’O du 22 déc. 2004 sur la mod. du tarif des
+douanes annexé à la loi sur le tarif des douanes ainsi que d’autres actes législatifs en
+relation avec l’ac. du 26 oct. 2004 entre la Suisse et la CE sur les produits agricoles
 transformés (RO 2005 503), le ch. I de l’O du 1er mars 2006 (RO 2006 889), le ch. II al. 1
 de l’O du 9 juin 2006 (RO 2006 2507), le ch. II 11 de l’annexe 4 à l’O du 28 juin 2006
 (RO 2006 2995), le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. III al. 1 de
 l’O du 14 nov. 2007 (RO 2007 6225), le ch. IV al. 1 de l’O du 25 juin 2008
 (RO 2008 3559), le ch. I de l’O du 6 mai 2009 (RO 2009 2585), le ch. I des O du DFE du
-23 nov. 2010 (RO 2010 5539), du 23 mars 2011 (RO 2011 1209), de l’O du 25 mai 2011
-(RO 2011 2395), de l’O du DFE du 21 juin 2011 (RO 2011 2923) et de l’O de l’OFAG du
-23 août 2011, en vigueur depuis le 1er sept 2011 (RO 2011 3977).
+23 nov. 2010 (RO 2010 5539), de l’O du 25 mai 2011 (RO 2011 2395), de l’O de
+l’OFAG du 20 sept. 2011 (RO 2011 4389) et de l’O du DFE du 21 sept. 2011, en vigueur
+depuis le 1er oct. 2011 (RO 2011 4463).
 
 19
 
@@ -2593,7 +2593,6 @@ du tarif
 1008.1040
 1008.3010
 1008.9014
-1008.9061
 
 6.00
 5.00
@@ -2627,7 +2626,6 @@ du tarif
 0.15
 0.95
 28.35
-13.00
 
 0508.0091
 0708.9010
@@ -2661,7 +2659,6 @@ du tarif
 1008.2010
 1008.3030
 1008.9033
-1008.9071
 
 30
 
@@ -2687,21 +2684,20 @@ douane
 0.00
 0.00
 5.00
-13.00
-13.00
-12.00
-6.00
-12.00
+11.00 *
+11.00 *
+10.00 *
+4.50 *
+9.00 *
 0.00
 43.00
-12.00 *
+12.00
 0.95
 3.35
 0.10
 0.95
 8.00
-14.00
-0.40
+12.00 *
 
 Numéro
 du tarif
@@ -2738,14 +2734,13 @@ du tarif
 1008.2030
 1008.3040
 1008.9034
-1101.0051
 
 Droit de
 douane
 [1]
 
 0.00
-12.00 *
+12.00
 1.25
 0.70
 6.00
@@ -2762,21 +2757,20 @@ douane
 2.00
 5.00
 0.00
-1.30
-1.30
-1.20
-0.35
-1.80
+1.10 *
+1.10 *
+1.00 *
+0.25 *
+1.35 *
 45.90
 0.85
-1.20 *
+1.20
 0.00
 0.00
 0.95
 0.00
 0.25
-1.40
-18.00
+1.20 *
 
 Numéro
 du tarif
@@ -2813,14 +2807,13 @@ du tarif
 1008.2040
 1008.9013
 1008.9041
-1101.0059
 
 Droit de
 douane
 [1]
 
 5.00
-12.00 *
+12.00
 7.00
 0.35
 0.60
@@ -2840,10 +2833,10 @@ douane
 40.00
 55.00
 51.50
-2.75
+2.05 *
 42.00
 0.00
-3.00 *
+3.00
 0.95
 3.35
 0.95
@@ -2851,7 +2844,6 @@ douane
 0.00
 57.00
 0.95
-15.00
 
 916.01
 
@@ -2860,13 +2852,7 @@ Importations agricoles
 Numéro
 du tarif
 
-Droit de
-douane
-[1]
-
-Numéro
-du tarif
-
+1008.9061
 1102.1051
 1102.9052
 1103.1191
@@ -2921,9 +2907,13 @@ du tarif
 1209.9912
 1212.9911
 1213.0099
-1404.9010
 
-17.00
+Droit de
+douane
+[1]
+
+11.00 *
+15.00 *
 3.00
 38.00
 38.00
@@ -2977,8 +2967,11 @@ du tarif
 1.50
 11.00
 1.00
-0.00
 
+Numéro
+du tarif
+
+1008.9071
 1102.1059
 1102.9062
 1103.1192
@@ -3033,24 +3026,24 @@ du tarif
 1209.9991
 1212.9922
 1214.1010
-1501.0012
 
 Droit de
 douane
 [1]
 
-15.00
-18.00
-18.00
-18.00
+0.35 *
+13.00 *
+16.00 *
+16.00 *
+16.00 *
 1.00
-18.00
-20.00
-18.00
-24.00
-17.00 *
+16.00 *
+18.00 *
+16.00 *
+22.00 *
+11.00 *
 2.00
-23.00
+21.00 *
 0.00
 1.00
 0.00
@@ -3092,12 +3085,12 @@ douane
 8.00
 16.00
 0.00
-4.00 *
-0.00
+4.00
 
 Numéro
 du tarif
 
+1101.0051
 1102.2020
 1103.1111
 1103.1310
@@ -3152,13 +3145,13 @@ du tarif
 1212.2010
 1212.9991
 1214.9011
-1501.0013
 
 Droit de
 douane
 [1]
 
-14.00 *
+16.00 *
+14.00
 4.85
 4.85
 10.35
@@ -3212,11 +3205,11 @@ douane
 4.00
 0.00
 0.00
-0.00
 
 Numéro
 du tarif
 
+1101.0059
 1102.9013
 1103.1112
 1103.1320
@@ -3271,23 +3264,23 @@ du tarif
 1212.9110
 1213.0091
 1214.9019
-1501.0022
 
 Droit de
 douane
 [1]
 
+13.00 *
+15.00 *
+16.00 *
 17.00
-18.00
-17.00 *
 9.00
-20.00
-18.00
+18.00 *
+16.00 *
 12.00
-20.00
+17.00 *
 12.00
-17.00
-20.00
+15.00 *
+17.00 *
 4.00
 12.00
 0.00
@@ -3330,8 +3323,7 @@ douane
 15.00
 7.00
 0.00
-2.00 *
-0.00
+2.00
 
 31
 
@@ -3340,6 +3332,7 @@ douane
 Numéro
 du tarif
 
+1404.9010
 1501.0023
 1503.0010
 1505.0011
@@ -3375,6 +3368,7 @@ Droit de
 douane
 [1]
 
+0.00
 12.00
 7.00
 0.00
@@ -3391,13 +3385,13 @@ douane
 0.00
 0.00
 0.00
-0.00 *
 0.00
 0.00
-6.00 *
 0.00
-0.00 *
-5.00 *
+6.00
+0.00
+0.00
+2.00 *
 13.00
 10.00
 0.00
@@ -3407,6 +3401,7 @@ douane
 Numéro
 du tarif
 
+1501.0012
 1502.0011
 1504.1091
 1505.0091
@@ -3440,6 +3435,7 @@ Droit de
 douane
 [1]
 
+0.00
 2.00
 0.00
 12.00
@@ -3460,12 +3456,12 @@ douane
 10.00
 0.00
 0.00
-13.00 *
+11.00 *
 1.00
-5.00 *
+2.00 *
 2.00
-10.00 *
-162.55 *
+10.00
+162.35 *
 13.00
 0.00
 
@@ -3476,6 +3472,7 @@ Droit de
 douane
 [1]
 
+1501.0013
 1502.0012
 1504.2010
 1506.0011
@@ -3507,6 +3504,7 @@ douane
 0.00
 0.00
 0.00
+0.00
 35.00
 16.00
 0.00
@@ -3522,19 +3520,20 @@ douane
 0.00
 0.00
 17.00
-6.00 *
+6.00
 0.00
-3.00 *
+3.00
 0.00
 0.00
 4.00
-1.00 *
-8.55 *
+1.00
+7.05 *
 19.00
 
 Numéro
 du tarif
 
+1501.0022
 1502.0019
 1504.3010
 1506.0012
@@ -3570,6 +3569,7 @@ douane
 0.00
 0.00
 0.00
+0.00
 9.00
 0.00
 0.00
@@ -3585,14 +3585,14 @@ douane
 3.00
 0.00
 19.00
-10.00 *
+10.00
 9.00
 0.00
 0.00
 6.00
 0.00
-8.55 *
-8.55 *
+7.05 *
+7.05 *
 0.00
 
 [1] Les droits de douane modifiés sont signalés par un «*»
@@ -3617,7 +3617,6 @@ douane
 1103.1931
 1103.2091
 1104.1991
-1104.2921
 
 32
 
@@ -3640,7 +3639,6 @@ douane
 1103.1991
 1104.1210
 1104.2210
-1104.2931
 
 0713.1092
 0713.3112
@@ -3661,7 +3659,6 @@ douane
 1103.2011
 1104.1911
 1104.2310
-1104.2991
 
 0713.2012
 0713.3113
@@ -3682,27 +3679,30 @@ douane
 1103.2021
 1104.1921
 1104.2911
-1104.3091
 
 916.01
 
 Importations agricoles
 
+1104.2921
 1107.1011
 1108.1110
 1108.1911
 1209.2912
 
+1104.2931
 1107.1091
 1108.1210
 1108.1991
 1209.9912
 
+1104.2991
 1107.2011
 1108.1310
 1108.2010
 1213.0091
 
+1104.3091
 1107.2091
 1108.1410
 1201.0091
@@ -3721,8 +3721,7 @@ Texte complémentaire
 
 (Fr.)
 
-1001. 1032
-9032
+1001. 9032
 1002. 0032
 1007. 0021
 1008. 1021
@@ -3766,50 +3765,49 @@ Texte complémentaire
 1093
 2012
 
-1.00
-14.10
-14.10
-14.10
-14.10
-14.10
-14.10
-14.10
-53.90
-43.70
-43.70
+19.30
+19.30
+19.30
+19.30
+19.30
+19.30
+19.30
+63.80
+50.70
+50.70
 23.60
-43.70
+50.70
 25.60
-43.70
+50.70
 23.40
-43.70
+50.70
 25.00
-43.70
+50.70
 21.80
 26.10
-43.70
-43.70
-43.70
-43.70
-43.70
+50.70
+50.70
+50.70
+50.70
+50.70
 21.80
-43.70
+50.70
 25.90
-43.70
-43.70
+50.70
+50.70
 21.70
 26.90
-45.40
-43.70
-43.70
+52.90
+50.70
+50.70
 25.90
-43.70
-43.70
-43.70
-43.70
-43.70
-43.70
-43.70
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
 
 Pas de PGI exigé
 Pas de PGI exigé
@@ -3839,7 +3837,7 @@ Pas de PGI exigé
 Pas de PGI exigé
 Pas de PGI exigé
 Pas de PGI exigé
-Pas de PGI exigév
+Pas de PGI exigé
 Pas de PGI exigé
 Pas de PGI exigé
 Pas de PGI exigé
@@ -3864,7 +3862,7 @@ Texte complémentaire
 
 (Fr.)
 
-1107 2092
+2092
 2093
 2099
 1201. 0099
@@ -3905,9 +3903,9 @@ Texte complémentaire
 1212. 9190
 9919
 
-43.70
-43.70
-43.70
+50.70
+50.70
+50.70
 –.10
 –.10
 –.10
@@ -6067,19 +6065,19 @@ du 10 janv. 2001 (RO 2001 299), le ch. 14 de l’annexe à l’O du 3 juillet 20
 2091), le ch. II al. 1 de l’O du 21 sept. 2001 (RO 2001 2583), le ch. I de l’O du 8 mars
 2002 (RO 2002 1482), le ch. II des O du 26 juin 2002 (RO 2002 1789), du 16 oct. 2002
 (RO 2002 3486), le ch. II al. 1 de l’O du 26 nov. 2003 (RO 2003 5397), le ch. 5 de
-l’annexe à l’O du 22 déc. 2004 sur la modification du tarif des douanes annexé à la loi
-sur le tarif des douanes ainsi que d’autres actes législatifs en relation avec l’accord du
-26 oct. 2004 entre la Suisse et la CE sur les produits agricoles transformés (RO 2005 503,
-2006 1665), le ch. 5 de l’annexe à l’O du 1er mars 2006 modifiant les annexes de la loi
-sur le tarif des douanes et d’autres actes législatifs en relation avec la suppression de la
-dénaturation de blé panifiable (RO 2006 867), le ch. II 11 de l’annexe 4 à l’O
-du 28 juin 2006 (RO 2006 2995), le ch. I al. 1 de l’O du 8 nov. 2006 (RO 2006 4845),
-le ch. II al. 1 de l’O du 16 mai 2007 (RO 2007 2327), le ch. I de l’O du DFE
-du 17 oct. 2007 (RO 2007 4971), le ch. III 2 de l’O du 27 juin 2007 (RO 2007 3417),
-le ch. III al. 1 de l’O du 14 nov. 2007 (RO 2007 6225), le ch. IV al. 1 de l’O du
-25 juin 2008 (RO 2008 3559), le ch. II al. 1 de l’O du 18 nov. 2009 (RO 2009 5871),
-le ch. I de l’O du 18 août 2010 (RO 2010 3565) et le ch. I de l’O de l'OFAG du
-26 avril 2011, en vigueur depuis le 9 mai 2011 (RO 2011 1671).
+l’annexe à l’O du 22 déc. 2004 sur la mod. du tarif des douanes annexé à la loi sur le tarif
+des douanes ainsi que d’autres actes législatifs en relation avec l’ac. du 26 oct. 2004 entre
+la Suisse et la CE sur les produits agricoles transformés (RO 2005 503, 2006 1665),
+le ch. 5 de l’annexe à l’O du 1er mars 2006 modifiant les annexes de la loi sur le tarif des
+douanes et d’autres actes législatifs en relation avec la suppression de la dénaturation de
+blé panifiable (RO 2006 867), le ch. II 11 de l’annexe 4 à l’O du 28 juin 2006
+(RO 2006 2995), le ch. I al. 1 de l’O du 8 nov. 2006 (RO 2006 4845), le ch. II al. 1 de l’O
+du 16 mai 2007 (RO 2007 2327), le ch. I de l’O du DFE du 17 oct. 2007 (RO 2007 4971),
+le ch. III 2 de l’O du 27 juin 2007 (RO 2007 3417), le ch. III al. 1 de l’O du 14 nov. 2007
+(RO 2007 6225), le ch. IV al. 1 de l’O du 25 juin 2008 (RO 2008 3559), le ch. II al. 1 de
+l’O du 18 nov. 2009 (RO 2009 5871), le ch. I de l’O du 18 août 2010 (RO 2010 3565) et
+le ch. I de l’O de l'OFAG du 26 avril 2011, en vigueur depuis le 9 mai 2011
+(RO 2011 1671).
 
 916.01
 
