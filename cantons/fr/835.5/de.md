@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "835.5"
 title: "Jugendgesetz"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/29974/de"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/29976/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6257"
 format: "pdf"
 ---
@@ -26,12 +26,16 @@ auf Antrag dieser Behörde,
 beschliesst:
 1. KAPITEL
 Allgemeine Grundsätze
-Geltungsbereich
 Art. 1
+
+Geltungsbereich
+
 Dieses Gesetz gilt für Kinder und Jugendliche mit Wohnsitz im Kanton
 Freiburg.
 Art. 2
+
 Zweck des Gesetzes
+
 Das Gesetz bezweckt:
 a) günstige Voraussetzungen für eine harmonische Entwicklung der
 Kinder und Jugendlichen zu fördern;
@@ -42,11 +46,12 @@ c) Projekte, die die Kinder und Jugendlichen interessieren oder von ihnen
 konzipiert werden, zu koordinieren und zu unterstützen;
 d) Situationen und Faktoren zu verhüten, die Kinder und Jugendliche
 gefährden können;
+
 1
 
-Jugendgesetz
-
 835.5
+
+Jugendgesetz
 
 e) die in oder ausserhalb der Familie lebenden Kinder, die in ihrer
 physischen, intellektuellen und psychischen Unversehrtheit bedroht
@@ -56,8 +61,12 @@ Umfeld Kindern, Jugendlichen, ihren Eltern und weiteren Akteurinnen
 und Akteuren Hilfe und Unterstützung gewährt wird, zu koordinieren
 und namentlich durch finanzielle Mittel zu unterstützen.
 Art. 3
+
 Höheres Interesse des Kindes
-1 Jede Massnahme muss im Sinne von Artikel 3 des UNOÜbereinkommens über die Rechte des Kindes zum Wohle des Kindes
+
+1
+
+Jede Massnahme muss im Sinne von Artikel 3 des UNOÜbereinkommens über die Rechte des Kindes zum Wohle des Kindes
 erfolgen, wobei der Grundsatz der Subsidiarität zu wahren ist.
 2 Sie muss ausserdem die Grundrechte aller betroffenen Personen wahren.
 Art. 4
@@ -72,43 +81,41 @@ Verantwortung gegenüber Kindern und Jugendlichen
 fördern, nehmen die Eltern, die Gemeinden und der Staat die
 Verantwortung wahr, die ihnen vom Gesetz her zukommt.
 2 Die zivile Gesellschaft, u. a. die soziokulturellen Vereine und die
-Sportvereine, bemüht sich, zur Verwirklichung dieses Ziels beizutragen
-und sich daran zu beteiligen.
+Sportvereine, bemüht sich, zur Verwirklichung dieses Ziels beizutragen und
+sich daran zu beteiligen.
 Art. 6
 Verantwortung der Kinder und Jugendlichen
-Die Kinder und Jugendlichen müssen bei den Massnahmen, die
-beschlossen wurden, um die Ziele der Gesetzgebung zu erreichen,
-mitarbeiten und sie befolgen.
+Die Kinder und Jugendlichen müssen bei den Massnahmen, die beschlossen
+wurden, um die Ziele der Gesetzgebung zu erreichen, mitarbeiten und sie
+befolgen.
 Art. 7
-Verantwortung der Eltern
-1 Verantwortlich für die Pflege, die Erziehung, den Unterhalt und den
-Schutz des Kindes sind in erster Linie Vater und Mutter.
 
+Verantwortung der Eltern
+
+1
+
+Verantwortlich für die Pflege, die Erziehung, den Unterhalt und den
+Schutz des Kindes sind in erster Linie Vater und Mutter.
+2 Diese sind gehalten, die Entwicklung des Kindes sicherzustellen und
+hierfür in geeigneter Weise mit den öffentlichen und gemeinnützigen
+Institutionen, insbesondere mit der Schule, zusammenzuarbeiten.
 2
 
 835.5
 
 Jugendgesetz
-2
-
-Diese sind gehalten, die Entwicklung des Kindes sicherzustellen und
-hierfür in geeigneter Weise mit den öffentlichen und gemeinnützigen
-Institutionen, insbesondere mit der Schule, zusammenzuarbeiten.
 
 Art. 8
+
 Verantwortung der Gemeinden
+
 1 Die Gemeinden sind verantwortlich für die Entwicklung der allgemeinen
+
 Aktivitäten für die auf ihrem Gebiet wohnenden Kinder und Jugendlichen.
 Für die Wahrnehmung dieser Aufgaben können sie auf regionaler Ebene
 zusammenarbeiten.
-2 Sie arbeiten mit dem Staat und Privaten in der Organisation der
-Betreuung im Vorschulalter gemäss den Bestimmungen der
-Spezialgesetzgebung zusammen und beteiligen sich an der Zuteilung von
-Mitteln auf diesem Gebiet.
-3 Je nach den Bedürfnissen ihrer Bevölkerung errichten und unterstützen
-sie in Zusammenarbeit mit dem Staat und Privaten eine ausserschulische
-Betreuung. Die übrigen von der Schulgesetzgebung vorgesehenen
-Aufgaben sind vorbehalten.
+2…
+3…
 Art. 9
 Verantwortung des Staates
 1 Der Staat trägt die Verantwortung für den Jugendschutz.
@@ -130,14 +137,10 @@ Jugendlichen Schutz, Erziehung und Bildung zu gewährleisten.
 ihre eigenen Fähigkeiten zu entwickeln, sich der Welt zu öffnen und
 selbständige und verantwortungsbewusste Menschen zu werden.
 Art. 11
+
 Mittel
+
 Die Jugendpolitik stützt sich auf:
-3
-
-Jugendgesetz
-
-835.5
-
 a) die aktive Unterstützung der Entwicklung der Familienpolitik;
 b) das Angebot von Möglichkeiten ausserschulischer Bildung, die
 sämtliches Lernen ausserhalb der von den Gemeinwesen geschaffenen
@@ -147,24 +150,43 @@ d) die systematische Anwendung der Grundsätze der Bundesgesetzgebung
 über die Förderung der ausserschulischen Jugendarbeit;
 e) die Erteilung von Verwaltungssubventionen durch Staat und
 Gemeinden an die Jugendorganisationen, damit diese über Mittel für
+
+3
+
+835.5
+
+Jugendgesetz
+
+f)
+g)
+h)
+
+i)
+j)
+k)
+
 Sekretariatsführung und Kommunikation verfügen, sowie von
 Subventionen für die Durchführung von geplanten Tätigkeiten;
-f) die Einführung von Strategien der Information, deren Kanäle anerkannt
+die Einführung von Strategien der Information, deren Kanäle anerkannt
 und unterstützt werden müssen;
-g) die Evaluation der eingesetzten Mittel;
-h) den Einbezug der Kinder und Jugendlichen in Entscheidungsprozesse
+die Evaluation der eingesetzten Mittel;
+den Einbezug der Kinder und Jugendlichen in Entscheidungsprozesse
 durch die Einsetzung von Organen, die die Anhörung und die
 Partnerschaft namentlich auf dem Weg über Kommissionen, Räte oder
 Parlamente ermöglichen;
-i) die Entwicklung des interdisziplinären Ansatzes auf der Ebene der
+die Entwicklung des interdisziplinären Ansatzes auf der Ebene der
 Gemeinwesen;
-j) die Anregung der Kinder und Jugendlichen zu Kreativität und
+die Anregung der Kinder und Jugendlichen zu Kreativität und
 innovativem Denken und Handeln;
-k) die Entwicklung von sozialen Kompetenzen und die Sensibilisierung
+die Entwicklung von sozialen Kompetenzen und die Sensibilisierung
 für ein verantwortungsvolles Verhalten gegenüber der Gemeinschaft.
+
 Art. 12
+
 Organisation
+
 1 Der Staatsrat hat die Oberaufsicht über die Organisation und den Betrieb
+
 der öffentlichen Institutionen, die mit der Anwendung dieses Gesetzes
 betraut sind.
 2 In Zusammenarbeit mit den übrigen Gemeinwesen und privaten
@@ -177,24 +199,26 @@ Kommission für Jugendfragen
 a) Zusammensetzung und Zweck
 1 Der Staatsrat ernennt eine Kommission für Jugendfragen (die
 Kommission), die aus elf Mitgliedern besteht.
-4
-
-Jugendgesetz
-
-835.5
-
-2
-
-Die Kommission vertritt alle interessierten Kreise, namentlich die
+2 Die Kommission vertritt alle interessierten Kreise, namentlich die
 betroffenen Direktionen, die Gemeinden, die Jugendlichen und die die
 Kinder und Jugendlichen vertretenden Verbände und Organe sowie die
 Akteurinnen und Akteure vor Ort.
-
 Art. 14
+
 b) Aufgaben
+
 1 Die Kommission soll es den Kindern und Jugendlichen ermöglichen, ihre
+
 Anliegen geltend zu machen.
+
+4
+
+835.5
+
+Jugendgesetz
+
 2 Sie prüft die Fragen im Zusammenhang mit Kindern und Jugendlichen,
+
 unterbreitet dem Staatsrat Realisierungsvorschläge und erlässt
 Empfehlungen zuhanden der Gemeinden.
 3 Sie macht Vorschläge für die Koordination der Aktionen zugunsten der
@@ -211,7 +235,9 @@ zugewiesen.
 1) Heute : Direktion der Institutionen, der Land- und Forstwirtschaft.
 
 Art. 16
+
 b) Zusammensetzung
+
 Der Rat setzt sich aus fünfzehn bis dreissig Mitgliedern zusammen, die die
 verschiedenen Berufs- und Schulkreise, die verschiedenen Regionen des
 Kantons sowie die beiden Sprachgemeinschaften vertreten.
@@ -225,13 +251,6 @@ Kommission mit.
 3 Mit Zustimmung der Direktion, der er zugewiesen ist, kann er konkrete
 Aktionen unternehmen, um für die Anliegen der Jugend zu sensibilisieren.
 4 Die Direktion regelt die Organisation des Rates.
-
-5
-
-835.5
-
-Jugendgesetz
-
 Art. 18
 
 Jugendbeauftragte/r
@@ -243,15 +262,24 @@ spezifischen Finanzmittel für die Wahrnehmung dieses Auftrags erteilt.
 Sprachgemeinschaften besetzt.
 1) Heute : Direktion für Gesundheit und Soziales.
 
+5
+
+835.5
+
+Jugendgesetz
+
 Art. 19
+
 b) Aufgaben
+
 1 Die Jugendbeauftragten:
+
 a) nehmen von Amtes wegen mit beratender Stimme an den Sitzungen der
 Kommission für Jugendfragen teil;
 b) stützen sich auf die vom Staatsrat angenommenen Vorschläge der
 Kommission;
-c) koordinieren die Projekte von Organisationen, die sich mit Kindern
-und Jugendlichen befassen;
+c) koordinieren die Projekte von Organisationen, die sich mit Kindern und
+Jugendlichen befassen;
 d) schlagen kantonale Projekte zugunsten der Jugend vor und können bei
 ihrer Ausarbeitung mitwirken;
 e) können bei der Errichtung von Strukturen für Kinder und Jugendliche
@@ -272,15 +300,7 @@ Grundsätze des Schutzes
 Entwicklung einzelner Kinder oder Jugendlicher bedroht, so müssen die
 nötigen Schutzmassnahmen unverzüglich ergriffen werden, wenn möglich
 in Zusammenarbeit mit den Eltern.
-
-6
-
-Jugendgesetz
-
-835.5
-
 2 Diese Massnahmen, die so frühzeitig wie möglich angewendet werden
-
 müssen, zielen darauf hin, der Gefährdung von Kindern oder Jugendlichen
 vorzubeugen, die Gefahren zu mindern oder auszuschalten.
 1. Organisation
@@ -289,15 +309,27 @@ Staatsrat und zuständige Direktion
 1 Der Staatsrat übt die kantonale Oberaufsicht über den Jugendschutz aus.
 2 Die gesetzlichen Aufgaben des Staates auf dem Gebiet des
 Jugendschutzes werden der Verantwortung der zuständigen Direktion 1)(die
+
+6
+
+835.5
+
+Jugendgesetz
+
 Direktion) unterstellt; diese verfügt hierfür über eine spezialisierte
 Dienststelle.
 1) Heute : Direktion für Gesundheit und Soziales.
 
 Art. 22
+
 Spezialisierte Dienststelle
+
 1 Die mit dem Jugendschutz beauftragte Dienststelle 1) (die Dienststelle) ist
+
 das Ausführungsorgan der Direktion.
+
 2 Als solches nimmt sie insbesondere die folgenden Aufgaben wahr:
+
 a) Im Einvernehmen mit den Eltern oder der gesetzlichen Vertretung setzt
 sie die nötige sozialpädagogische Betreuung für Kinder, die in ihrer
 Entwicklung gefährdet sind, und für junge Erwachsene ein.
@@ -317,13 +349,6 @@ f) Sie informiert in Koordination mit den Jugendbeauftragten die ganze
 Bevölkerung über die Mittel der Hilfe an Kinder und Jugendliche.
 3 Die Dienststelle übt ausserdem die Kompetenzen aus, die ihr durch dieses
 Gesetzes übertragen werden.
-
-7
-
-Jugendgesetz
-
-835.5
-
 4 Der Staatsrat regelt die Organisation der Dienststelle.
 1) Heute : Jugendamt.
 
@@ -331,11 +356,18 @@ Jugendgesetz
 Art. 23
 Begriff
 1 Als sozialpädagogische Betreuung gilt jede Beratung, Unterstützung und
-Hilfe, die Kindern und Jugendlichen in Schwierigkeiten und ihren
-Familien erteilt wird. Es kann sich um eine soziale, psychosoziale und
-erzieherische Unterstützung im offenen Umfeld, um eine Unterbringung
-von Kindern oder Jugendlichen ausserhalb der Familie oder um jede
-weitere zweckmässige Massnahme handeln.
+Hilfe, die Kindern und Jugendlichen in Schwierigkeiten und ihren Familien
+erteilt wird. Es kann sich um eine soziale, psychosoziale und erzieherische
+Unterstützung im offenen Umfeld, um eine Unterbringung von Kindern
+
+7
+
+835.5
+
+Jugendgesetz
+
+oder Jugendlichen ausserhalb der Familie oder um jede weitere
+zweckmässige Massnahme handeln.
 2
 Die sozialpädagogische Betreuung kann ohne Auftrag einer
 Vormundschafts- oder Gerichtsbehörde oder gestützt auf einen Entscheid
@@ -343,32 +375,33 @@ einer dieser Instanzen erfolgen.
 3 Die Massnahmen der sozialpädagogischen Betreuung werden von
 öffentlichen Institutionen oder privaten Organisationen erteilt.
 Art. 24
+
 Koordination in Situationen
+
 Unter Vorbehalt der Zuständigkeit von Vormundschafts- oder
 Gerichtsbehörden sorgt die Direktion für die Koordination der von den
 verschiedenen Akteurinnen und Akteuren durchgeführten Massnahmen.
 Art. 25
+
 Regelmässige Beurteilung
+
 Die für ein Kind oder eine jugendliche Person eingeführte
 sozialpädagogische Betreuung wird entweder von Amtes wegen oder auf
 Verlangen der urteilsfähigen Kinder oder Jugendlichen oder ihrer Eltern
 regelmässig beurteilt.
 Art. 26
+
 Junge Erwachsene
-1 Die Direktion kann die sozialpädagogische Betreuung für junge
+
+1
+
+Die Direktion kann die sozialpädagogische Betreuung für junge
 Erwachsene unter folgenden Voraussetzungen verlängern:
 a) Die sozialpädagogische Betreuung muss spätestens im Jahr vor
 Erreichen der Volljährigkeit eingesetzt haben.
 b) In den drei Monaten vor Erreichen der Volljährigkeit muss eine
 Beurteilung erweisen, dass die Verlängerung der sozialpädagogischen
 Betreuung nötig ist.
-
-8
-
-Jugendgesetz
-
-835.5
-
 c) Die oder der betroffene junge Erwachsene muss schriftlich in die
 Verlängerung einwilligen.
 2 Die sozialpädagogische Betreuung kann bis zum Ende der Erstausbildung
@@ -378,13 +411,23 @@ müssen nicht zurückerstattet werden.
 Massnahmen nach der eidgenössischen oder kantonalen Gesetzgebung für
 junge Erwachsene, namentlich auf dem Gebiet des Jugendstrafrechts,
 koordiniert.
+
+8
+
+835.5
+
+Jugendgesetz
+
 Art. 27
+
 Finanzielle Unterstützung
-1 Der Staat kann private Organisationen und Institutionen, die
-Massnahmen der sozialpädagogischen Betreuung im Familienumfeld des
-Kindes oder der jungen Person erteilen, finanziell unterstützen.
-2 Die Direktion schliesst mit den privaten Organisationen und
-Institutionen, die diese Massnahmen erteilen, Leistungsaufträge ab.
+
+1 Der Staat kann private Organisationen und Institutionen, die Massnahmen
+
+der sozialpädagogischen Betreuung im Familienumfeld des Kindes oder der
+jungen Person erteilen, finanziell unterstützen.
+2 Die Direktion schliesst mit den privaten Organisationen und Institutionen,
+die diese Massnahmen erteilen, Leistungsaufträge ab.
 3. Zivil- und strafrechtliche Schutzmassnahmen
 Art. 28
 Begriff
@@ -392,26 +435,25 @@ Der Vollzug der zivil- und strafrechtlichen Schutzmassnahmen für Kinder
 und Jugendliche richtet sich nach der eidgenössischen und kantonalen
 Spezialgesetzgebung.
 Art. 29
+
 Anzahl Mandate
+
 Um die Anwendung wirksamer Schutzmassnahmen zu gewährleisten, sorgt
 die Direktion dafür, dass die Akteurinnen und Akteure eine angemessene
 Anzahl Mandate wahrnehmen.
 Art. 30
+
 Finanzierung der Schutzmassnahmen
+
 1 Die Vorschriften über die Unterhaltspflicht von Vater und Mutter bleiben
+
 vorbehalten.
 2 Wenn der Unterhalt von Kindern oder Jugendlichen nach den
-Grundsätzen der Sozialhilfe vom Gemeinwesen übernommen werden
-muss, geht die Unterhaltsforderung gegenüber Vater und Mutter an das
+Grundsätzen der Sozialhilfe vom Gemeinwesen übernommen werden muss,
+geht die Unterhaltsforderung gegenüber Vater und Mutter an das
 Gemeinwesen über.
-
-9
-
-Jugendgesetz
-
-835.5
-
 4. Familienexterne Betreuung
+
 Art. 31
 Begriff
 Die eidgenössische und die kantonale Gesetzgebung über die Aufnahme
@@ -422,19 +464,29 @@ Pflegefamilien
 a) Professionelle Pflegefamilien
 Die Stellung und die Anerkennung von professionellen Pflegefamilien
 werden durch die Spezialgesetzgebung geregelt.
+
+9
+
+835.5
+
+Jugendgesetz
+
 Art. 33
+
 b) Nicht professionelle Pflegefamilien
-Der Staat errichtet ein kantonales Netz nicht
-Pflegefamilien, indem er:
+
+Der Staat errichtet ein kantonales Netz nicht professioneller Pflegefamilien,
+indem er:
 a) Informations- und Ausbildungskurse organisiert;
 b) Tarife für die Bezahlung dieser Pflegefamilien erlässt;
 c) Regeln für die Übernahme der Nebenkosten festsetzt.
-
-professioneller
-
 Art. 34
+
 Nationale Adoption
-1 Unter Vorbehalt der Bundesgesetzgebung bestimmt der Staatsrat die
+
+1
+
+Unter Vorbehalt der Bundesgesetzgebung bestimmt der Staatsrat die
 Grundsätze für die Betreuung von Kindern, die auf Kantonsgebiet geboren
 und zur Adoption freigegeben worden sind.
 2 Zu diesem Zweck unterstützt er durch Leistungsaufträge die auf diesem
@@ -445,13 +497,6 @@ Begriff
 Die Betreuung von Kindern und Jugendlichen, die Opfer von Straftaten
 gegen ihre physische, psychische oder sexuelle Integrität sind, richtet sich
 nach der Spezialgesetzgebung.
-
-10
-
-Jugendgesetz
-
-835.5
-
 5. KAPITEL
 Schlussbestimmungen
 Art. 36
@@ -464,13 +509,23 @@ Zivilgesetzbuch für den Kanton Freiburg (SGF 210.1) wird wie folgt
 geändert:
 …
 Art. 37
+
 b) Gesetz über die Organisation des Vormundschaftswesens
+
 Das Gesetz vom 23. November 1949 über die Organisation des
 Vormundschaftswesens (SGF 212.5.1) wird wie folgt geändert:
 …
 Art. 38
+
 Inkrafttreten
+
 Der Staatsrat setzt das Inkrafttreten dieses Gesetzes fest. 1)
+10
+
+Jugendgesetz
+
+835.5
+
 1) Datum des Inkrafttretens: 1. Januar 2007 (StRB 4.7.2006).
 
 11
