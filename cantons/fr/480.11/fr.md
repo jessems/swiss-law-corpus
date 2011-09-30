@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "480.11"
 title: "Reglement über die kulturellen Angelegenheiten"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/27745/fr"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/27746/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5946"
 format: "pdf"
 ---
@@ -25,12 +25,18 @@ CHAPITRE PREMIER
 Dispositions générales relatives aux affaires culturelles
 1. Responsabilités des communes
 Art. 1
+
 Animation culturelle communale
+
 La commune exerce un rôle prioritaire dans le soutien aux animations
 culturelles qui se déroulent sur son territoire.
 Art. 2
+
 Coopération intercommunale
-1 Les communes coopèrent entre elles lors d’animations culturelles
+
+1
+
+Les communes coopèrent entre elles lors d’animations culturelles
 d’importance régionale.
 2 Elles coopèrent également lors de la création et dans la gestion
 d’institutions culturelles telles que bibliothèques de lecture publique,
@@ -39,14 +45,17 @@ ludothèques ou salles de spectacles d’importance régionale.
 Art. 3
 Création
 L’Etat exerce un rôle prioritaire en matière d’aide à la création.
+
 1
 
 Affaires culturelles – R
 
+Art. 4
+
 480.11
 
-Art. 4
 Animation culturelle
+
 L’Etat peut encourager une animation culturelle lorsque son rayonnement
 est supralocal et que des personnes privées et les collectivités publiques
 concernées la soutiennent.
@@ -60,7 +69,9 @@ d’importance régionale.
 concertation et la coopération intercommunales.
 4. Protection du patrimoine
 Art. 6
+
 Principe
+
 La commune, l’Etat et le préfet contribuent, dans les limites de leurs
 compétences, à la protection du patrimoine culturel, conformément à la loi
 sur la protection des biens culturels et à sa réglementation d’exécution.
@@ -76,18 +87,20 @@ peut être pluriannuelle.
 prestations.
 3 Le présent règlement ne confère pas de droit à l’obtention d’une
 subvention.
+Art. 8
 
+Procédure et compétence
+
+1 Toute demande de subvention doit être adressée au Service de la culture
+
+(ci-après : le Service), accompagnée d’une présentation de l’activité
+envisagée, d’un budget détaillé et d’un plan de financement. Le requérant
 2
 
 Affaires culturelles – R
 
 480.11
 
-Art. 8
-Procédure et compétence
-1 Toute demande de subvention doit être adressée au Service de la culture
-(ci-après : le Service), accompagnée d’une présentation de l’activité
-envisagée, d’un budget détaillé et d’un plan de financement. Le requérant
 ou la requérante a l’obligation de fournir, sur demande, tous les autres
 renseignements et pièces justificatives nécessaires.
 2 La Direction de l’instruction publique, de la culture et du sport (ci-après :
@@ -99,20 +112,22 @@ d’octroi de subventions sous la forme de directives.
 3 L’octroi d’une subvention dont le montant est supérieur à 50 000 francs
 relève du Conseil d’Etat.
 Art. 9
+
 Délais
+
 1 Les demandes de subventions doivent être adressées au Service au moins
+
 trois mois avant le début de l’activité envisagée.
 2 Le Service peut refuser d’entrer en matière sur la demande si le délai
 prescrit à l’alinéa 1 n’est pas respecté.
-3 Une demande de subvention concernant une activité culturelle qui est
-déjà réalisée ou qui est en cours au moment où la requête est déposée est
+3 Une demande de subvention concernant une activité culturelle qui est déjà
+réalisée ou qui est en cours au moment où la requête est déposée est
 irrecevable.
-4 Le Service peut fixer un délai particulier pour certains types de
-demandes.
+4 Le Service peut fixer un délai particulier pour certains types de demandes.
 2. Types de subventions
 Art. 10
 Subvention ordinaire
-Une subvention ordinaire consiste en une aide financière annuelle
+1 Une subvention ordinaire consiste en une aide financière annuelle
 destinée à contribuer aux frais administratifs courants d’une association,
 d’une société ou d’un groupe culturel.
 2 Elle est octroyée aux conditions suivantes :
@@ -120,24 +135,25 @@ a) le requérant ou la requérante exerce une activité jugée prioritaire pour
 la vie culturelle du canton ;
 b) le requérant ou la requérante peut justifier d’une activité régulière de
 plusieurs années.
-1
+Art. 11
 
+Subvention extraordinaire
+
+1 Une subvention extraordinaire consiste en une aide financière destinée à
+
+soutenir une manifestation ou une animation.
+2 Elle peut consister également en une garantie de déficit pour un montant
+déterminé.
+3 Elle est octroyée aux conditions suivantes :
 3
 
 Affaires culturelles – R
 
 480.11
 
-Art. 11
-Subvention extraordinaire
-1 Une subvention extraordinaire consiste en une aide financière destinée à
-soutenir une manifestation ou une animation.
-2 Elle peut consister également en une garantie de déficit pour un montant
-déterminé.
-3 Elle est octroyée aux conditions suivantes :
 a) le requérant ou la requérante est une personne de droit privé ; ce peut
-être une personne de droit public lorsque la Direction participe avec
-elle à une opération de décentralisation ou d’échange culturels ;
+être une personne de droit public lorsque la Direction participe avec elle
+à une opération de décentralisation ou d’échange culturels ;
 b) la manifestation ou l’animation envisagée a lieu sur le territoire
 cantonal, à moins qu’il ne s’agisse d’une opération de décentralisation
 ou d’échange culturels organisée sous l’égide de la Direction ;
@@ -168,28 +184,31 @@ a) le requérant ou la requérante a son domicile légal dans le canton ; si tel
 n’est pas le cas, le projet doit avoir une relation étroite avec la vie
 culturelle du canton ;
 b) le projet envisagé est jugé digne d’intérêt ;
-
-4
-
-Affaires culturelles – R
-
-480.11
-
 c) le requérant ou la requérante doit justifier d’une formation
 professionnelle achevée et exercer une part prépondérante de son
 activité professionnelle dans le domaine d’expression concerné ;
 d) le requérant ou la requérante doit être en mesure de financer au
 minimum la moitié du coût total du projet de création.
 Art. 13
+
 Aide pluriannuelle à la création
-1 Une aide pluriannuelle à la création consiste en une aide financière
+
+1
+
+Une aide pluriannuelle à la création consiste en une aide financière
 destinée à :
+4
+
+Affaires culturelles – R
+
+480.11
+
 a) un groupe de créateurs ou créatrices professionnels ;
 b) un opérateur culturel ou une opératrice culturelle dont l’activité
 principale consiste à produire des créations professionnelles originales.
-2 Le ou la bénéficiaire ne peut revendiquer l’obtention d’une autre forme
-de subvention. Sont réservées les opérations de décentralisation ou
-d’échange culturels organisées sous l’égide de la Direction.
+2 Le ou la bénéficiaire ne peut revendiquer l’obtention d’une autre forme de
+subvention. Sont réservées les opérations de décentralisation ou d’échange
+culturels organisées sous l’égide de la Direction.
 3 En plus des conditions mentionnées à l’article 12 al. 2, les conditions
 suivantes doivent être remplies :
 a) le requérant ou la requérante doit justifier de trois années consécutives
@@ -199,25 +218,22 @@ b) l’activité du requérant ou de la requérante est jugée prioritaire pour 
 vie culturelle du canton ;
 c) le support juridique du requérant ou de la requérante doit être une
 personne morale ;
-d) le requérant ou la requérante doit posséder une organisation artistique
-et administrative permanente ;
+d) le requérant ou la requérante doit posséder une organisation artistique et
+administrative permanente ;
 e) les recettes propres et les apports de tiers doivent constituer plus de la
 moitié des recettes totales annuelles.
 3. Achats et commandes
 Art. 14
+
 Conditions
-1 La Direction peut procéder à des achats ou à des commandes à titre
-d’aide à la création.
+
+1 La Direction peut procéder à des achats ou à des commandes à titre d’aide
+
+à la création.
 2 La décision relative à un achat ou à une commande dont le montant est
 supérieur à 50 000 francs relève du Conseil d’Etat.
-
-5
-
-Affaires culturelles – R
-
-480.11
-
 4. Fonds cantonal de la culture
+
 Art. 15
 Buts
 Le Fonds cantonal de la culture (ci-après : le Fonds) a pour buts :
@@ -225,13 +241,20 @@ a) de financer des achats ou des commandes d’œuvres, conformément à
 l’article 14 ;
 b) de subventionner des manifestations ou animations culturelles,
 conformément à l’article 16 al. 2 ;
+
+5
+
+Affaires culturelles – R
+
+480.11
+
 c) de contribuer au financement de manifestations culturelles qui revêtent
 un caractère extraordinaire ou qui sont organisées par l’Etat ;
-d) de contribuer en particulier à l’acquisition, à la rénovation ou au
-remplacement d’installations de salles de spectacles d’importance
-régionale sises à l’extérieur des communes de l’association Coriolis
-Infrastructures, dans les limites des contributions allouées par les
-maisons de jeu.
+d) de contribuer en particulier aux programmes culturels ainsi qu’à
+l’acquisition, à la rénovation ou au remplacement d’installations de
+salles de spectacles d’importance régionale sises à l’extérieur des
+communes de l’association Coriolis Infrastructures, dans les limites des
+contributions allouées par les maisons de jeu.
 Art. 16
 
 Ressources
@@ -242,11 +265,13 @@ a) les dons consentis en sa faveur en vertu de l’article 34a de la loi du 6
 juin 2000 sur les impôts cantonaux directs ;
 b) le produit de la fortune du Fonds ;
 c) toutes les autres ressources qui peuvent lui être affectées.
-2 Le Fonds peut, sous réserve de l’accord de la Direction qui prend l’avis
-de la Commission des affaires culturelles, recevoir des libéralités dont
+2 Le Fonds peut, sous réserve de l’accord de la Direction qui prend l’avis de
+la Commission des affaires culturelles, recevoir des libéralités dont
 l’affectation est proposée par le donateur ou la donatrice.
 Art. 17
+
 Fonctionnement
+
 La Direction décide de l’utilisation du Fonds. L’attribution d’un montant
 supérieur à 50 000 francs relève du Conseil d’Etat.
 Art. 18
@@ -261,21 +286,24 @@ font partie d’office.
 2 Le conseiller d’Etat-Directeur ou la conseillère d’Etat-Directrice en
 charge de la sécurité et de la justice est associé-e aux décisions relatives
 aux aides financées au moyen de la contribution des maisons de jeu.
-6
-
-Affaires culturelles – R
-
-480.11
-
 5. Commission des affaires culturelles
 Art. 19
 Composition
 La composition de la Commission des affaires culturelles (ci-après : la
 Commission), telle qu’elle est prévue à l’article 15 al. 2 LAC, respecte la
-diversité des identités culturelles régionales, favorisant ainsi la
-concertation et la coopération entre régions.
+diversité des identités culturelles régionales, favorisant ainsi la concertation
+et la coopération entre régions.
+
+6
+
+Affaires culturelles – R
+
 Art. 20
+
+480.11
+
 Fonctionnement
+
 1 Le secrétariat de la Commission est assuré par le Service.
 2 La Commission se réunit au moins deux fois par an et aussi souvent que
 son président ou sa présidente l’estime nécessaire. Elle doit être convoquée
@@ -285,54 +313,58 @@ présente. Les délibérations font l’objet d’un procès-verbal.
 4 Elle prend ses décisions à la majorité des membres présents. Le président
 ou la présidente peut voter ; en cas d’égalité des voix, il ou elle départage.
 A la demande d’un membre, le vote a lieu au bulletin secret.
-5 La Commission statue sur dossier. Elle peut, à titre exceptionnel,
-entendre un requérant ou une requérante.
+5 La Commission statue sur dossier. Elle peut, à titre exceptionnel, entendre
+un requérant ou une requérante.
 6 Elle peut, avec l’accord de la Direction, consulter une ou plusieurs
 personnes expertes. La Direction décide d’une éventuelle rétribution de
 l’expert ou de l’experte.
+
 6. Bourse d’encouragement à la création littéraire
 Art. 21
 Définition et but
 1 Dans le but d’encourager la création littéraire dans le canton de Fribourg,
 la Direction octroie, tous les deux ans, une bourse d’encouragement à la
 création littéraire (ci-après : la bourse d’encouragement).
-2 La bourse d’encouragement doit permettre à son ou à sa bénéficiaire de
-se consacrer exclusivement, durant quelques mois, à un projet de création
+2 La bourse d’encouragement doit permettre à son ou à sa bénéficiaire de se
+consacrer exclusivement, durant quelques mois, à un projet de création
 littéraire.
 Art. 22
+
 Candidatures
+
 1 Les candidats et candidates à la bourse d’encouragement doivent avoir
+
 leur domicile légal depuis au moins trois ans dans le canton de Fribourg.
-
-7
-
-Affaires culturelles – R
-
-480.11
-
 2 La mise au concours de la bourse ainsi que les conditions et le délai de
-
 dépôt des dossiers sont annoncés dans la presse locale.
 
 Art. 23
 Genre d’œuvres
 1 La bourse est accordée à un projet de création littéraire dans l’un des
-genres suivants : roman, conte, nouvelle, recueil de poésie, pièce de
-théâtre, livret d’opéra, scénario de film.
+genres suivants : roman, conte, nouvelle, recueil de poésie, pièce de théâtre,
+livret d’opéra, scénario de film.
 2 Le choix du sujet est libre. La création ainsi que le projet doivent être
 écrits en français ou en allemand.
+
+7
+
+Affaires culturelles – R
+
 Art. 24
+
+480.11
+
 Désignation du ou de la bénéficiaire
-Le choix du ou de la bénéficiaire relève de la Direction, sur la
-proposition de la Commission.
+
+1 Le choix du ou de la bénéficiaire relève de la Direction, sur la proposition
+
+de la Commission.
 2 La Direction peut exceptionnellement procéder par appel direct ou
 renoncer à attribuer une bourse d’encouragement. Elle peut également
 consulter des experts ou expertes.
-1
-
 Art. 25
 Edition de l'œuvre
-Une aide à l’édition peut être accordée aux conditions cumulatives
+1 Une aide à l’édition peut être accordée aux conditions cumulatives
 suivantes :
 a) l’auteur-e de l’œuvre éditée a son domicile dans le canton ; si tel n’est
 pas le cas, l’œuvre doit entretenir une relation étroite avec le canton ;
@@ -341,30 +373,21 @@ cas, son thème doit entretenir une relation étroite avec la culture ou le
 patrimoine fribourgeois.
 2 Est exclu l’octroi d’une subvention en faveur d’une publication à compte
 d’auteur-e.
-1
-
 7. Prix culturel de l’Etat de Fribourg
 Art. 26
+
 Définition et organisation
+
 1 Le Conseil d’Etat décerne, sur la proposition de la Commission, un « Prix
+
 culturel de l’Etat de Fribourg » destiné :
 a) à honorer une personne ou un groupe de personnes qui s’est distingué
 par son engagement dans le domaine culturel,
 b) ou à récompenser un créateur ou une créatrice pour l’ensemble de son
 œuvre.
-
-8
-
-Affaires culturelles – R
-
-480.11
-
-2 Le Prix est attribué à un lauréat ou une lauréate d’origine fribourgeoise
-
-ou ayant son domicile dans le canton.
-
+2 Le Prix est attribué à un lauréat ou une lauréate d’origine fribourgeoise ou
+ayant son domicile dans le canton.
 3 L’organisation du Prix incombe au Service.
-
 Art. 27
 
 Fréquence et montant
@@ -372,18 +395,23 @@ Fréquence et montant
 1 Le Prix est décerné en principe tous les deux ans.
 2 Il consiste en l’attribution d’un montant de 20 000 francs au maximum.
 
+8
+
+Affaires culturelles – R
+
 Art. 28
+
+480.11
+
 Autres contributions
+
 En plus du Prix, la Direction peut, sur la proposition de la Commission,
 contribuer au financement d’une publication ou d’une manifestation
 artistique consacrée au lauréat ou à la lauréate.
 8. Animation artistique des bâtiments
 Art. 29
-
 Principes
-
 1 Lorsque l’Etat fait construire un bâtiment ou fait procéder à des travaux
-
 de rénovation dont le montant est supérieur à 1 million de francs dans l’un
 de ses immeubles, il réserve au plus 1 % du coût des travaux à l’animation
 artistique.
@@ -402,27 +430,26 @@ b) une personne déléguée par le Service des bâtiments ;
 c) une personne déléguée par le Service de la culture ;
 d) l’architecte mandaté-e.
 2 Le secrétariat du groupe est assuré par le maître de l’ouvrage.
+Art. 31
+
+b) Concours
+
+1 Lorsqu’un concours est organisé, le Conseil d’Etat désigne un jury. En
+
+plus des personnes mentionnées à l’article 30 al. 1, le jury est complété par
+trois professionnels du domaine des arts visuels.
+2 Les frais du concours sont compris dans le crédit réservé à l’animation
+artistique.
+Art. 32
+c) Décision
+1 La Direction décide du choix de l’animation artistique en adoptant ou non
+la recommandation du groupe de référence ou du jury.
 
 9
 
 Affaires culturelles – R
 
 480.11
-
-Art. 31
-b) Concours
-1 Lorsqu’un concours est organisé, le Conseil d’Etat désigne un jury. En
-plus des personnes mentionnées à l’article 30 al. 1, le jury est complété par
-trois professionnels du domaine des arts visuels.
-2 Les frais du concours sont compris dans le crédit réservé à l’animation
-artistique.
-Art. 32
-
-c) Décision
-
-1 La Direction décide du choix de l’animation artistique en adoptant ou
-
-non la recommandation du groupe de référence ou du jury.
 
 2 La décision relative au choix d’une animation artistique dont le coût est
 
@@ -446,25 +473,30 @@ au choix de l’œuvre destinée à l’animation artistique ;
 e) la requérante s’engage à prendre à sa charge la moitié du crédit destiné
 à l’animation artistique.
 Art. 34
+
 b) Procédure
+
 1 La demande doit être adressée à la Direction, accompagnée d’un projet et
+
 d’un devis.
 2 L’article 31 est applicable par analogie.
+CHAPITRE III
+Dispositions finales
+
+Art. 35
+Abrogation
+Le règlement du 14 août 1992 d’exécution de la loi sur les affaires
+culturelles (RELAC) (RSF 480.11) est abrogé.
+Art. 36
+
+Entrée en vigueur
+
+Le présent règlement entre en vigueur le 1er janvier 2008.
 
 10
 
 Affaires culturelles – R
 
 480.11
-
-CHAPITRE III
-Dispositions finales
-Art. 35
-Abrogation
-Le règlement du 14 août 1992 d’exécution de la loi sur les affaires
-culturelles (RELAC) (RSF 480.11) est abrogé.
-Art. 36
-Entrée en vigueur
-Le présent règlement entre en vigueur le 1er janvier 2008.
 
 11
