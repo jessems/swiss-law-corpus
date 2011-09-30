@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/226"
 title: "Ordinanza del 14 marzo 2008 sull'approvvigionamento elettrico (OAEl)"
 short: "OAEl"
 lang: "it"
-version: "2011-03-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20110315/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20110315-it-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/226/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-226-20111001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’approvvigionamento elettrico
 734.71
 
 (OAEl)
-del 14 marzo 2008 (Stato 15 marzo 2011)
+del 14 marzo 2008 (Stato 1° ottobre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 30 capoverso 2 della legge del 23 marzo 20071
@@ -33,7 +33,8 @@ Oggetto e campo d’applicazione
 tricità, durante la quale i consumatori fissi finali non hanno diritto d’accesso alla rete
 ai sensi dell’articolo 13 capoverso 1 LAEl.
 2 La rete di trasporto delle ferrovie svizzere, gestita con una frequenza di 16,7 Hz e
-un livello di tensione di 132 kV, sottostà alla LAEl nella misura in cui questa intende creare le condizioni per garantire un approvvigionamento di energia elettrica
+un livello di tensione di 132 kV, sottostà alla LAEl nella misura in cui questa
+intende creare le condizioni per garantire un approvvigionamento di energia elettrica
 sicuro. Si applicano in particolare gli articoli 4 capoverso 1 lettere a e b, 8, 9 e 11
 LAEl.
 3 La rete di trasporto delle ferrovie svizzere, gestita con una frequenza di 16,7 Hz e
@@ -693,12 +694,9 @@ sistema della società nazionale di rete.
 4 Le rimunerazioni per i potenziamenti necessari della rete di cui al capoverso 3
 
 necessitano dell’approvazione della ElCom.
-5 La
+5 La società nazionale di rete retribuisce al gestore di rete, sulla base dell’appro-
 
-società nazionale di rete retribuisce al gestore di rete, sulla base
-dell’approvazione della ElCom, i costi per i necessari potenziamenti della rete di cui
-al capoverso 3.
-
+vazione della ElCom, i costi per i necessari potenziamenti della rete di cui al capoverso 3.
 6 Riferisce annualmente alla ElCom sulla fornitura effettiva e sull’attribuzione dei
 
 costi delle prestazioni di servizio relative al sistema.
@@ -718,24 +716,23 @@ degli interessi di piccoli gruppi di bilancio.
 4 Ogni gruppo di bilancio designa un partecipante che rappresenti il gruppo di bilan-
 
 cio dinanzi alla società nazionale di rete e a terzi (responsabile del gruppo di bilancio).
-5 I gruppi di bilancio sono tenuti a pagare al gruppo di bilancio per le energie
 
-rinnovabili l’elettricità ritirata secondo l’articolo 7a della legge del 26 giugno 199812
-sull’energia in base al prezzo di mercato di cui all’articolo 3j capoverso 2 dell’ordinanza del 7 dicembre 199813 sull’energia.
 11
-12
-13
 
 RS 730.0
-RS 730.0
-RS 730.01
 
 11
 
 734.71
-Art. 24
 
 Energia
+
+5 I gruppi di bilancio sono tenuti a pagare al gruppo di bilancio per le energie
+
+rinnovabili l’elettricità ritirata secondo l’articolo 7a della legge del 26 giugno 199812
+sull’energia in base al prezzo di mercato secondo l’articolo 3f capoverso 3
+dell’ordinanza del 7 dicembre 199813 sull’energia14.
+Art. 24
 
 Gruppo di bilancio per le energie rinnovabili
 
@@ -745,9 +742,9 @@ dopo aver consultato la società nazionale di rete.
 2 Il responsabile del gruppo di bilancio per le energie rinnovabili fissa in direttive
 
 regole trasparenti e non discriminatorie per l’immissione di elettricità ai sensi
-dell’articolo 7a della legge del 26 giugno 199814 sull’energia. Tali direttive necessitano dell’approvazione dell’UFE. Il responsabile del gruppo di bilancio per le energie rinnovabili può stabilire rimunerazioni basate sul piano previsionale per le tecnologie a produzione comandabile. Il prezzo medio annuo deve tuttavia corrispondere
+dell’articolo 7a della legge del 26 giugno 199815 sull’energia. Tali direttive necessitano dell’approvazione dell’UFE. Il responsabile del gruppo di bilancio per le energie rinnovabili può stabilire rimunerazioni basate sul piano previsionale per le tecnologie a produzione comandabile. Il prezzo medio annuo deve tuttavia corrispondere
 almeno alle rimunerazioni secondo le appendici 1.1 fino a 1.5 dell’ordinanza del
-7 dicembre 199815 sull’energia.
+7 dicembre 199816 sull’energia.
 3 Può rifiutarsi di rimunerare l’elettricità ritirata ai sensi degli articoli 7a della legge
 del 26 giugno 1998 sull’energia, se il produttore non presenta in tempo utile le
 informazioni richieste o se infrange le regole.
@@ -766,7 +763,7 @@ gruppo di bilancio, viene valutata l’energia elettrica ricevuta dai consumator
 
 nazionale di rete la differenza tra le rimunerazioni per l’immissione di elettricità ai
 sensi dell’articolo 7a della legge del 26 giugno 1998 sull’energia e il prezzo di
-mercato ai sensi dell’articolo 3j capoverso 2 dell’ordinanza del 7 dicembre 1998
+mercato secondo l’articolo 3f capoverso 3 dell’ordinanza del 7 dicembre 199817
 sull’energia, i costi per l’energia di compensazione del suo gruppo di bilancio e i
 costi di esecuzione.
 Art. 25
@@ -776,28 +773,33 @@ Attribuzione dei punti d’immissione
 1 I punti di immissione con una potenza di allacciamento di non oltre 30 kVA,
 
 mediante i quali viene ritirata elettricità ai sensi dell’articolo 7a della legge del 26
-giugno 199816 sull’energia e che non sono muniti di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati, nonché i punti di
-immissione, mediante i quali viene ritirata elettricità ai sensi dell’articolo 28a della
-legge del 26 giugno 1998 sull’energia, sono attribuiti in misura equivalente al gruppo di bilancio che rifornisce i consumatori finali fissi in questo comprensorio.
-2 I punti di immissione, mediante i quali viene ritirata elettricità ai sensi dell’arti-
-
-colo 7a della legge del 26 giugno 1998 sull’energia e che sono muniti di un disposi-
-
+12
+13
 14
 15
 16
+17
 
 12
 
 RS 730.0
 RS 730.01
+Nuova espr. giusta n. III dall'O del 17 ago. 2011, in vigore dal 1° ott. 2011 (RU 2011
+4067). Di detta mod. é tenuto conto in tutto il presente testo.
 RS 730.0
+RS 730.01
+RS 730.01
 
 Approvvigionamento elettrico. O
 
 734.71
 
-tivo per la misurazione del profilo di carico con trasmissione automatica dei dati,
+giugno 199818 sull’energia e che non sono muniti di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati, nonché i punti di
+immissione, mediante i quali viene ritirata elettricità ai sensi dell’articolo 28a della
+legge del 26 giugno 1998 sull’energia, sono attribuiti in misura equivalente al gruppo di bilancio che rifornisce i consumatori finali fissi in questo comprensorio.
+2 I punti di immissione, mediante i quali viene ritirata elettricità ai sensi dell’arti-
+
+colo 7a della legge del 26 giugno 1998 sull’energia e che sono muniti di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati,
 sono attribuiti in misura equivalente al gruppo di bilancio per le energie rinnovabili.
 Art. 26
 
@@ -836,19 +838,19 @@ consultano in particolare i rappresentanti dei consumatori finali e dei produtto
 Pubblicano le direttive su un unico sito Internet liberamente accessibile. Se non
 riescono ad accordarsi su queste direttive in tempo utile o se queste non sono adeguate, l’UFE può emanare disposizioni di esecuzione in questi settori.
 
-5 Per il ricorso a organizzazioni private si applicano per analogia gli articoli 23–25
+18
 
-dell’ordinanza del 7 dicembre 199817 sull’energia.
-
-17
-
-RS 730.01
+RS 730.0
 
 13
 
 734.71
 
 Energia
+
+5 Per il ricorso a organizzazioni private si applicano per analogia gli articoli 23–25
+
+dell’ordinanza del 7 dicembre 199819 sull’energia.
 
 Sezione 2: Modifica del diritto vigente
 Art. 28
@@ -861,7 +863,7 @@ Misurazione del profilo di carico con trasmissione automatica
 dei dati
 
 I produttori con condizioni di raccordo di cui all’articolo 28a della legge del
-26 giugno 199818 sull’energia sono esentati dall’obbligo di installazione di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati di
+26 giugno 199820 sull’energia sono esentati dall’obbligo di installazione di un dispositivo per la misurazione del profilo di carico con trasmissione automatica dei dati di
 cui all’articolo 8 capoverso 5, indipendentemente dalla loro potenza di allacciamento.
 Art. 30
 
@@ -884,8 +886,20 @@ ElCom secondo l’articolo 20 capoverso 1 deve riportare gli altri costi nella r
 trasporto e illustrare in che modo questi non sono coperti dal corrispettivo per
 l’utilizzazione della rete.
 
-Sezione 4:19 Disposizioni transitorie della modifica del 12 dicembre
-2008
+19
+20
+
+14
+
+RS 730.01
+RS 730.0
+
+Approvvigionamento elettrico. O
+
+734.71
+
+Sezione 4:21
+Disposizioni transitorie della modifica del 12 dicembre 2008
 Art. 31a
 
 Tasso d’interesse per i beni patrimoniali necessari all’esercizio e
@@ -894,21 +908,7 @@ fattore di correzione
 1 Il tasso d’interesse per i beni patrimoniali necessari all’esercizio relativi ad impian-
 
 ti messi in esercizio prima del 1° gennaio 2004 è, nel periodo 2009–2013, inferiore
-di un punto percentuale al tasso d’interesse di cui all’articolo 13 capoverso 3 lette-
-
-18
-19
-
-14
-
-RS 730.0
-Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
-
-Approvvigionamento elettrico. O
-
-734.71
-
-ra b. Agli investimenti effettuati per questi impianti dopo il 31 dicembre 2003 si
+di un punto percentuale al tasso d’interesse di cui all’articolo 13 capoverso 3 lettera b. Agli investimenti effettuati per questi impianti dopo il 31 dicembre 2003 si
 applica il tasso d’interesse di cui all’articolo 13 capoverso 3 lettera b.
 2 I gestori di impianti di cui al capoverso 1, che non sono stati oggetto di una nuova
 valutazione o che sono stati ammortizzati in modo lineare durante una durata di
@@ -949,6 +949,17 @@ probabili tariffe risultanti dagli articoli 13, 31a e 31b.
 3 Rimborsano al più presto la differenza rispetto alle tariffe fatturate fino alla fine di
 
 marzo 2009, al più tardi nel conteggio definitivo successivo al 1° luglio 2009.
+
+21
+
+Introdotta dal n. I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6467).
+
+15
+
+734.71
+
+Energia
+
 Art. 31d
 
 Diritto transitorio
@@ -962,24 +973,18 @@ agli organi giudiziari.
 possono essere adeguate agli articoli 13 capoverso 4, 15 capoverso 2 lettera a, 31a–
 31c, se l’interesse pubblico per l’applicazione di queste disposizioni prevale sull’interesse privato per l’attuazione della decisione.
 
-15
-
-734.71
-
-Energia
-
-Sezione 5: Entrata in vigore20
+Sezione 5: Entrata in vigore22
 Art. 32
 
-...21
+…23
 
 1 Fatti salvi i capoversi 2–4, la presente ordinanza entra in vigore il 1° aprile 2008.
 2 L’articolo 11 capoversi 1 e 4 entra in vigore il 1° gennaio 2009.
 3 L’articolo 2 capoverso 2 lettera d entra in vigore il 1° gennaio 2010.
 4 Il numero 2 dell’allegato (ordinanza sull’energia) entra in vigore come segue:
 
-20
-21
+22
+23
 
 16
 
@@ -1008,11 +1013,11 @@ Allegato
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…22
+…24
 
-22
+24
 
-Le modifiche possono essere consultate alla RU 2008 1223.
+Le mod. possono essere consultate alla RU 2008 1223.
 
 17
 
