@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.102"
 title: "Arrêté réglant les modalités de validation et de rémunération du service de piquet dans l'administration cantonale"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/64080/fr"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/64082/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12252"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ juin
 Arrêté
 réglant les modalités de validation et de rémunération du
 service de piquet dans l'administration cantonale
+
+Etat au
+er
+1 octobre 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -42,8 +46,11 @@ disposition.
 Champ
 d'application
 
-Art. 2 Le présent arrêté s'applique aux services et offices de l'administration
-cantonale, à l'exception de la police neuchâteloise.
+Art. 23) 1Le présent arrêté s'applique aux services et offices de
+l'administration cantonale, à l'exception de la police neuchâteloise et des
+titulaires de fonctions publiques concernés par le règlement concernant les
+conditions de travail du personnel du garage de l'Etat, du personnel du garage
+du centre d'entretien routier N 5 et des cantonniers de l'Etat, du 14 juillet 1982.
 
 Définition
 
@@ -60,12 +67,6 @@ risques identifiant un indice de gravité conformément au tableau I annexé.
 
 Un service de piquet peut être organisé dès que l’indice de gravité mentionné
 à l’alinéa 2 atteint 10 points.
-Indemnisation du
-service de piquet
-
-Art. 4 1L'indemnisation des membres du personnel de l’administration
-cantonale astreints à un service de piquet est fonction de sa valorisation en
-point conformément au tableau II annexé.
 o
 
 FO 2010 N 27
@@ -73,10 +74,19 @@ FO 2010 N 27
 RSN 152.510
 2)
 RSN 152.511.10
+3)
+er
+Teneur selon A du 6 septembre 2011 (FO 2011 N° 36) avec effet au 1 octobre 2011
 
 1
 
 152.511.102
+Indemnisation du
+service de piquet
+
+Art. 4 1L'indemnisation des membres du personnel de l’administration
+cantonale astreints à un service de piquet est fonction de sa valorisation en
+point conformément au tableau II annexé.
 2
 
 La valeur du point est fixée à Fr. 25.-.
@@ -131,10 +141,10 @@ Tableau I:
 
 Identification de l'indice de gravité
 
-Indice de probabilité (IP): Probabilité de la survenance d'un événement nécessitant
-une intervention rapide en dehors des heures de travail ordinaire
-Indice d'impact (II): Impact de l'événement si aucune intervention d'urgence n'est
-prévue ou organisée
+Indice de probabilité (IP): Probabilité de la survenance d'un événement
+nécessitant une intervention rapide en dehors des heures de travail ordinaire
+Indice d'impact (II): Impact de l'événement si aucune intervention d'urgence
+n'est prévue ou organisée
 Indice de gravité (IG): IG = IP x II
 Indice de probabilité (IP)
 
@@ -180,7 +190,8 @@ Mort d'homme ou perte > 1'000'000.-
 
 4
 
-Dysfonctionnement de l'Etat ou prestations de base pas assurées
+Dysfonctionnement de l'Etat ou prestations de base pas
+assurées
 
 5
 
@@ -188,11 +199,12 @@ Tableau II:
 
 Valorisation en points du service de piquet
 
-Moment de l'astreinte (MA): Période durant laquelle le service de piquet a été
-assumé
-Urgence des interventions (UI): Délai dans lequel l'intervention doit être effectuée
-Fréquence des astreintes (FA): Nombre de services de piquet à assumer par
-année civile
+Moment de l'astreinte (MA): Période durant laquelle le service de piquet a
+été assumé
+Urgence des interventions (UI): Délai dans lequel l'intervention doit être
+effectuée
+Fréquence des astreintes (FA): Nombre de services de piquet à assumer
+par année civile
 Valorisation totale (VT): VT = MA + UI + FA
 Moment de l'astreinte (MA)
 
@@ -234,6 +246,12 @@ Fréquence des astreintes (FA)
 
 Points
 
+3
+
+152.511.102
+
+4
+
 Jusqu'à 5 services par année
 
 1
@@ -245,5 +263,3 @@ Jusqu'à 5 services par année
 12 services par année et plus
 
 4
-
-3
