@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/680"
 title: "Loi du 20 mars 2009 sur le transport de voyageurs (LTV)"
 short: "LTV"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20100101-fr-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/680/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-680-20111001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le transport de voyageurs
 745.1
 
 (LTV)
-du 20 mars 2009 1 (Etat le 1er janvier 2010)
+du 20 mars 2009 1 (Etat le 1er octobre 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 87, 92, 95, al. 1, et 122 de la Constitution2,
@@ -773,6 +773,10 @@ Répartition financière
 1 La part de l’indemnité prise en charge par la Confédération pour les offres com-
 
 mandées par la Confédération et les cantons pour le trafic régional est de 50 %.
+1bis Dans le cadre de programmes de soutien à l’économie, la Confédération peut
+
+verser une indemnité supplémentaire. Les conventions d’offre déjà conclues peuvent
+être adaptées en conséquence. 5
 2 Le Conseil fédéral fixe au moins tous les quatre ans les parts respectives de la
 
 Confédération et de chacun des cantons dans l’indemnisation. Il consulte les cantons
@@ -796,10 +800,11 @@ Aides financières
 la Confédération peut accorder un cautionnement pour autant que cette opération
 serve les intérêts des commanditaires. L’OFT règle la forme et les conditions du
 cautionnement.
-2 La Confédération peut, dans des cas particuliers, notamment pour promouvoir des
+5
 
-solutions innovantes, accorder des contributions pour l’acquisition de véhicules et
-l’aménagement d’installations et d’équipements et octroyer des prêts sans intérêt.
+Introduit par le ch. I 2 de la LF du 30 sept. 2011 sur les mesures visant à atténuer les
+effets du franc fort et à améliorer la compétitivité, en vigueur du 1er oct. 2011 au
+30 sept. 2012 (RO 2011 4497; FF 2011 6217).
 
 11
 
@@ -807,6 +812,10 @@ l’aménagement d’installations et d’équipements et octroyer des prêts sa
 
 Transport de voyageurs
 
+2 La Confédération peut, dans des cas particuliers, notamment pour promouvoir des
+
+solutions innovantes, accorder des contributions pour l’acquisition de véhicules et
+l’aménagement d’installations et d’équipements et octroyer des prêts sans intérêt.
 3 Pour financer les investissements permettant de renouveler et de moderniser le
 
 matériel dans le domaine des transports, la Confédération peut transformer les prêts
@@ -824,12 +833,12 @@ Principes
 1 Après consultation du Département fédéral des finances et des cantons, le DETEC
 
 règle, par voie d’ordonnance, la présentation des comptes des entreprises concessionnaires au sens de l’art. 6 de la présente loi ou de l’art. 5 de la loi fédérale du
-20 décembre 1957 sur les chemins de fer5.
+20 décembre 1957 sur les chemins de fer6.
 2 Le DETEC peut édicter d’autres dispositions, notamment sur la comptabilisation,
 
 l’inscription au bilan et les amortissements, ainsi que sur les réserves, le compte de
 construction, la subdivision en secteurs, le compte de résultats par ligne et l’obligation de renseigner la Confédération et les cantons.
-3 Les dispositions du code des obligations6 sur la comptabilité commerciale sont en
+3 Les dispositions du code des obligations7 sur la comptabilité commerciale sont en
 
 outre applicables.
 Art. 36
@@ -855,11 +864,8 @@ d’indemnités, elle doit dissoudre la réserve spéciale.
 4 Si le produit d’un secteur relevant de la concession et ne bénéficiant pas d’indem-
 
 nités dépasse les dépenses globales de ce secteur, l’entreprise peut disposer librement de l’excédent. Elle peut le provisionner en tout ou en partie pour couvrir de
-futurs déficits du même secteur. Si elle cesse son activité dans le secteur relevant de
-la concession, elle doit libérer la provision.
-
-5
 6
+7
 
 12
 
@@ -870,6 +876,8 @@ RS 220
 
 Loi
 
+futurs déficits du même secteur. Si elle cesse son activité dans le secteur relevant de
+la concession, elle doit libérer la provision.
 Art. 37
 
 Vérification par l’autorité de surveillance
@@ -907,7 +915,7 @@ Art. 39
 Organe de révision
 
 Quelle que soit sa forme juridique, l’entreprise désigne un organe de révision
-conformément aux dispositions du code des obligations7 sur la révision dans les
+conformément aux dispositions du code des obligations8 sur la révision dans les
 sociétés anonymes.
 
 Section 8
@@ -920,8 +928,7 @@ Sauf dispositions contraires de la présente loi et sauf conventions contraires 
 intéressés, les prestations particulières des entreprises en faveur de la Confédération,
 des cantons, des communes et des autres collectivités de droit public, ainsi que de
 leurs établissements et services doivent être indemnisées selon les principes généralement admis dans le commerce.
-
-7
+8
 
 RS 220
 
@@ -1086,12 +1093,12 @@ Section 10
 Responsabilité extracontractuelle
 
 Art. 51
-1 Les art. 40b à 40f de la loi fédérale du 20 décembre 1957 sur les chemins de fer8
+1 Les art. 40b à 40f de la loi fédérale du 20 décembre 1957 sur les chemins de fer9
 
 s’appliquent à la responsabilité extracontractuelle des entreprises concessionnaires.
-2 Les dispositions de la loi du 19 décembre 1958 sur la circulation routière9 relatives
+2 Les dispositions de la loi du 19 décembre 1958 sur la circulation routière10 relati-
 
-à la responsabilité civile s’appliquent aux véhicules à moteur.
+ves à la responsabilité civile s’appliquent aux véhicules à moteur.
 
 Section 11
 
@@ -1134,8 +1141,8 @@ conditions de travail.
 
 5 Le Conseil fédéral règle les modalités, notamment la forme de la publication.
 
-8
 9
+10
 
 16
 
@@ -1153,7 +1160,7 @@ Traitement des données par les concessionnaires
 1 Pour leurs activités relevant de la concession et de l’autorisation, les entreprises
 
 sont soumises aux art. 16 à 25bis de la loi fédérale du 19 juin 1992 sur la protection
-des données (LPD)10. Si elles agissent selon le droit privé, elles sont assujetties aux
+des données (LPD)11. Si elles agissent selon le droit privé, elles sont assujetties aux
 art. 12 à 15 LPD.
 2 Les entreprises peuvent traiter des données sensibles et des profils de la personna-
 
@@ -1201,9 +1208,9 @@ Voies de droit
 juridiction civile.
 2 Les autres litiges sont soumis aux dispositions générales sur la procédure adminis-
 
-trative fédérale.11
-10
+trative fédérale.12
 11
+12
 
 RS 235.1
 RO 2010 3621
@@ -1271,7 +1278,7 @@ Art. 59
 
 Poursuite d’office
 
-Les infractions prévues par le code pénal12 sont poursuivies d’office lorsqu’elles
+Les infractions prévues par le code pénal13 sont poursuivies d’office lorsqu’elles
 sont commises contre les personnes suivantes dans l’exercice de leurs fonctions:
 a.
 
@@ -1293,9 +1300,9 @@ de la compétence des cantons.
 la compétence de l’OFT.
 3 La procédure est régie par la loi fédérale du 22 mars 1974 sur le droit pénal admi-
 
-nistratif13.
-12
+nistratif14.
 13
+14
 
 18
 
@@ -1365,9 +1372,9 @@ Art. 64
 
 Abrogation du droit en vigueur
 
-La loi du 18 juin 1993 sur le transport de voyageurs14 est abrogée.
+La loi du 18 juin 1993 sur le transport de voyageurs15 est abrogée.
 
-14
+15
 
 [RO 1993 3128, 1997 2452 appendice ch. 6, 1998 2859, 2000 2877 ch. I 2, 2006 5753
 annexe ch. 2]
@@ -1385,9 +1392,9 @@ Les membres de conseils d’administration ou d’organes comparables qui ne rem
 jusqu’à trois ans après l’entrée en vigueur de la présente loi, sans que l’entreprise
 perde son droit à l’indemnisation.
 Date de l’entrée en vigueur: 1er janvier 2010
-Art. 29, al. 1, let. d: 1er janvier 201215
+Art. 29, al. 1, let. d: 1er janvier 201216
 
-15
+16
 
 20
 
