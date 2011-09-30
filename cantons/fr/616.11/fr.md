@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "616.11"
 title: "Subventionsreglement"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/23006/fr"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/23008/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5232"
 format: "pdf"
 ---
@@ -39,19 +39,22 @@ b) les contributions financées par les fonds provenant de la répartition de
 la dîme de l’alcool ;
 c) les contributions pour la formation professionnelle continue financées
 par le produit des taxes d’exploitation des établissements publics ;
-d) les contributions pour l’Etablissement d’assurance des animaux de
-rente financées par le produit des patentes de commerce de bétail ;
+d) les contributions pour l’Etablissement d’assurance des animaux de rente
+financées par le produit des patentes de commerce de bétail ;
 e) les contributions financées par le fonds spécial pour la protection des
 mineurs ;
+f) les contributions financées par le fonds de la faune.
+
 1
 
 Subventions – R
 
+Art. 3
+
 616.11
 
-f) les contributions financées par le fonds de la faune.
-Art. 3
 Participation imposée par le droit fédéral (art. 6 let. b LSub)
+
 Une contribution prévue par le droit fédéral est considérée comme une
 participation imposée lorsque l’Etat ne dispose d’aucune liberté
 d’appréciation quant aux modalités d’octroi et à la détermination des
@@ -80,10 +83,21 @@ Les limites fixées à l’article 9 al. 2 de la loi se réfèrent au total des
 montants octroyés en une année au titre d’aides financières instituées par la
 même disposition réglementaire.
 Art. 7
+
 Prêts à conditions préférentielles (art. 15 al. 1 LSub)
+
 Les prêts à conditions préférentielles sont des prêts octroyés sans intérêts
 ou à des conditions plus avantageuses que celles qui sont habituellement
 pratiquées sur le marché.
+Art. 8
+
+Capacité financière du requérant (art. 16 al. 1 LSub)
+
+1 La
+
+capacité financière du requérant est déterminée sur la base de sa
+situation au moment où l’autorité statue sur la demande de subvention, sous
+réserve de la législation spéciale concernant les contributions individuelles.
 
 2
 
@@ -91,16 +105,12 @@ Subventions – R
 
 616.11
 
-Art. 8
-Capacité financière du requérant (art. 16 al. 1 LSub)
-1 La capacité financière du requérant est déterminée sur la base de sa
-situation au moment où l’autorité statue sur la demande de subvention,
-sous réserve de la législation spéciale concernant les contributions
-individuelles.
-2 La capacité financière des personnes physiques est appréciée
+2
+
+La capacité financière des personnes physiques est appréciée
 principalement sur la base de leur revenu, de leur fortune et de leurs
-charges, notamment familiales. Il est tenu compte également du potentiel
-de ressources et d’économies exploitables.
+charges, notamment familiales. Il est tenu compte également du potentiel de
+ressources et d’économies exploitables.
 3 S’agissant des communes, la capacité financière se détermine par leur
 indice du potentiel fiscal.
 4 La capacité financière des autres personnes morales est appréciée
@@ -121,15 +131,20 @@ loi ;
 b) des participations communales et fédérales au financement des
 subventions ;
 c) des restitutions et récupérations de subventions versées ;
-d) des prélèvements sur des fonds financés par des tiers, dans la mesure
-où ces prélèvements financent des subventions de fonctionnement.
+d) des prélèvements sur des fonds financés par des tiers, dans la mesure où
+ces prélèvements financent des subventions de fonctionnement.
 2 Elles s’obtiennent par l’addition des montants figurant aux positions
 3622.600, 3632, 3634, 3635, 3636 et 3637 du plan comptable de l’Etat,
 déduction faite des positions budgétaires correspondant à l’alinéa 1 let. a à
 d.
 3…
-4 Le produit de la fiscalité cantonale correspond au montant figurant sous
-la classe 40 du plan comptable de l’Etat.
+4 Le produit de la fiscalité cantonale correspond au montant figurant sous la
+
+classe 40 du plan comptable de l’Etat.
+5 Lorsque le budget de l’Etat prévoit le dépassement du seuil fixé à l’article
+21 al. 2 de la loi, le Conseil d’Etat propose au Grand Conseil des
+modifications législatives en matière de subventionnement avant la fin de
+l’année qui suit celle du budget en question.
 
 3
 
@@ -137,12 +152,8 @@ Subventions – R
 
 616.11
 
-5 Lorsque le budget de l’Etat prévoit le dépassement du seuil fixé à l’article
-
-21 al. 2 de la loi, le Conseil d’Etat propose au Grand Conseil des
-modifications législatives en matière de subventionnement avant la fin de
-l’année qui suit celle du budget en question.
 4. Conditions d’octroi et gestion des subventions
+Art. 11
 
 Révision et présentation des comptes (art. 29 al. 2 et 31 al. 2
 LSub)
@@ -151,8 +162,6 @@ organe durant plus de six ans. Un cahier des charges, fixant les travaux de
 contrôle de l’organe de révision, peut être imposé.
 2 Les comptes présentés doivent refléter la situation financière de manière
 exhaustive. Un plan comptable type peut être imposé.
-Art. 11
-
 Art. 12
 
 Observation du droit régissant les marchés publics (art. 30
@@ -161,14 +170,18 @@ Lorsque le montant des subventions cantonales octroyées est inférieur à
 25 000 francs, l’application du droit régissant les marchés publics n’est pas
 une condition spéciale d’octroi des subventions.
 Art. 13
+
 Ordre de priorité (art. 32 al. 2 LSub)
+
 L’ordre de priorité régissant le traitement des demandes de subventions est
 établi en se référant aux objectifs fixés dans la législation spéciale.
 Art. 14
+
 Taux d’intérêt (art. 33 al. 3 et 37 al. 3 LSub)
+
 Les taux d’intérêt au sens des articles 33 et 37 de la loi correspondent au
-taux d’intérêt moratoire fixé dans l’ordonnance de la Direction des
-finances relative à la perception des créances fiscales.
+taux d’intérêt moratoire fixé dans l’ordonnance de la Direction des finances
+relative à la perception des créances fiscales.
 Art. 15
 
 Acomptes (art. 34 LSub)
@@ -178,21 +191,24 @@ périodiques est effectué à des intervalles réguliers fixés à l’avance en
 fonction des dépenses effectives présumées.
 2 Le solde est versé après présentation et adoption des comptes ou,
 exceptionnellement, sur la base d’un décompte provisoire de fin d’année.
+Art. 16
 
+b) Subventions d’investissement
+
+1
+
+Le versement d’acomptes sur les subventions d’investissement est
+effectué après présentation d’un décompte partiel.
+2 Le montant de l’acompte est proportionnel au rapport entre les dépenses
+subventionnables d’après le décompte partiel et le total des dépenses
+subventionnables d’après le devis approuvé.
+3 Le solde est versé après présentation et adoption du décompte final.
 4
 
 Subventions – R
 
 616.11
 
-Art. 16
-b) Subventions d’investissement
-1 Le versement d’acomptes sur les subventions d’investissement est
-effectué après présentation d’un décompte partiel.
-2 Le montant de l’acompte est proportionnel au rapport entre les dépenses
-subventionnables d’après le décompte partiel et le total des dépenses
-subventionnables d’après le devis approuvé.
-3 Le solde est versé après présentation et adoption du décompte final.
 5. Organisation des examens périodiques des subventions (art. 35
 LSub)
 Art. 17
@@ -200,9 +216,8 @@ Conseil d’Etat
 1 Le Conseil d’Etat institue et nomme une Commission de coordination des
 examens périodiques des subventions (ci-après : la Commission). Celle-ci
 est rattachée administrativement à la Direction des finances.
-2 Il adopte la planification des examens proposée par la Commission et
-fixe, sur la proposition de la Direction des finances, les objectifs à
-atteindre.
+2 Il adopte la planification des examens proposée par la Commission et fixe,
+sur la proposition de la Direction des finances, les objectifs à atteindre.
 Art. 18
 
 Directions concernées
@@ -210,8 +225,10 @@ Directions concernées
 1 Les Directions concernées sont chargées d’exécuter les examens dans les
 
 délais fixés par la planification.
+
 2 Elles mettent en place à cet effet une organisation appropriée.
 3 Elles présentent à la Commission un rapport sur chaque examen effectué
+
 (rapport d’examen).
 Art. 19
 
@@ -224,15 +241,10 @@ b) un délégué de chaque Direction concernée, coordinateur des examens
 au niveau de la Direction ;
 c) un représentant de l’Administration des finances ;
 d) un représentant du Service des communes.
-
-5
-
-Subventions – R
-
-616.11
-
 Art. 20
+
 b) Attributions
+
 La Commission :
 a) propose les instructions concernant l’exécution des examens et la
 présentation des rapports d’examen ;
@@ -241,12 +253,22 @@ instructions ;
 c) propose chaque année au Conseil d’Etat un plan actualisé des examens
 portant sur quatre ans et indiquant la liste des subventions à examiner,
 le degré d’approfondissement et le calendrier des examens ;
+
+5
+
+Subventions – R
+
+616.11
+
 d) présente au Conseil d’Etat, par le biais de la Direction des finances, ses
 propositions de mesures ainsi qu’un rapport annuel sur les résultats des
 examens effectués.
 Art. 21
+
 Administration des finances
+
 1 L’Administration des finances :
+
 a) assume le secrétariat de la Commission ;
 b) fournit aux Directions un support méthodologique pour l’exécution des
 examens ;
@@ -257,28 +279,33 @@ un appui conceptuel et méthodologique et pour l’exécution de certaines
 analyses.
 6. Dispositions finales
 Art. 22
+
 Dispositions transitoires (art. 42 al. 2 LSub)
+
 1 La Direction des finances établit la liste exhaustive et détaillée de toutes
+
 les subventions versées durant l’exercice 1999.
-2 Sur le préavis de la Direction des finances et des Directions concernées,
-le Conseil d’Etat détermine les subventions qui ne disposent pas d’une
-base légale suffisante et celles d’entre elles qu’il convient de maintenir.
+2 Sur le préavis de la Direction des finances et des Directions concernées, le
+Conseil d’Etat détermine les subventions qui ne disposent pas d’une base
+légale suffisante et celles d’entre elles qu’il convient de maintenir.
 3 Les Directions concernées sont chargées de préparer la création des bases
 légales des subventions dont le maintien a été admis par le Conseil d’Etat.
 Art. 23
+
 Entrée en vigueur et publication
+
 1 Ce règlement entre en vigueur le 1er janvier 2001.
+2 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
+
+ANNEXE
+Inventaire des subventions (art. 4 RSub)
+(Subventions groupées par actes législatifs, dans l’ordre systématique)
 6
 
 Subventions – R
 
 616.11
 
-2 Il est publié dans la Feuille officielle et inséré dans le Bulletin des lois.
-
-ANNEXE
-Inventaire des subventions (art. 4 RSub)
-(Subventions groupées par actes législatifs, dans l’ordre systématique)
 Catégories de subventions
 AF : aide financière
 I:
@@ -296,15 +323,18 @@ contribution individuelle
 141.1.1
 210.1
 
+411.0.1
+
+412.0.1
+
 …
 Loi du 22 juin 2001 sur la participation de l’Etat aux
 frais de campagne électorale (LPFC)
 Art. 2 : contributions aux frais de campagne électorale
 Loi du 6 septembre 2006 sur le Grand Conseil
-Art. 26 al. 4 et 169 ainsi que la lettre C de son
-annexe : contribution à la couverture des frais de
-secrétariat et de fonctionnement des groupes
-parlementaires
+Art. 26 al. 4 et 169 ainsi que la lettre C de son annexe :
+contribution à la couverture des frais de secrétariat et
+de fonctionnement des groupes parlementaires
 Loi du 8 octobre 1992 d’application de la législation
 fédérale sur l’aide aux victimes d’infractions
 Art. 6 al. 1 et 2 : prise en charge des frais des
@@ -315,6 +345,16 @@ Loi du 22 novembre 1911 d’application du code civil
 suisse pour le canton de Fribourg
 Art. 55 : subventions aux offices de consultation
 conjugale ou familiale
+Art. 86 al. 3 : subventions pour la surveillance des
+placements d’enfants
+Loi du 23 mai 1985 sur l’école enfantine, l’école
+primaire et l’école du cycle d’orientation (loi scolaire)
+Art. 108 al. 2 : subventions aux communes pour les
+frais afférents aux services de psychologie scolaire, de
+logopédie et de psychomotricité
+Loi du 11 avril 1991 sur l’enseignement secondaire
+supérieur
+Art. 71 al. 1 : subventions aux écoles privées
 
 AF
 
@@ -323,13 +363,15 @@ I
 I
 
 AF
+I
+
+I
+
+AF
+
 7
 
 Subventions – R
-
-411.0.1
-
-412.0.1
 
 414.4
 
@@ -338,17 +380,10 @@ Subventions – R
 
 44.1
 
-Art. 86 al. 3 : subventions pour la surveillance des
-placements d’enfants
-Loi du 23 mai 1985 sur l’école enfantine, l’école
-primaire et l’école du cycle d’orientation (loi
-scolaire)
-Art. 108 al. 2 : subventions aux communes pour les
-frais afférents aux services de psychologie scolaire, de
-logopédie et de psychomotricité
-Loi du 11 avril 1991 sur l’enseignement secondaire
-supérieur
-Art. 71 al. 1 : subventions aux écoles privées
+45.1
+
+460.1
+
 Loi du 11 octobre 2005 relative aux subventions pour
 les constructions d’écoles enfantines, primaires et du
 cycle d’orientation
@@ -374,42 +409,6 @@ Loi du 14 février 2008 sur les bourses et les prêts
 d’études
 Art. 1 : bourses et prêts d’études pour les personnes en
 formation dont les ressources sont limitées
-
-616.11
-I
-
-I
-
-AF
-
-I
-
-AF
-
-I
-I
-
-AF
-
-CI
-
-8
-
-Subventions – R
-
-45.1
-
-460.1
-
-461.11
-480.1
-
-481.0.1
-
-482.1
-
-482.43
-
 Loi du 21 novembre 1997 sur la formation des adultes
 (LFAd)
 Art. 6 al. 1 et art. 7 al. 1 : subventions pour la
@@ -422,6 +421,46 @@ des jeunes sportifs appartenant à un cadre régional ou
 national
 Art. 8 : soutien de l’Etat à des constructions sportives
 de niveau cantonal ou national
+
+616.11
+
+I
+
+AF
+
+I
+I
+
+AF
+
+CI
+
+AF
+
+AF
+
+CI
+AF
+8
+
+Subventions – R
+
+461.11
+480.1
+
+481.0.1
+
+482.1
+
+482.43
+
+514.2
+
+52.1
+616.12
+
+741.1
+
 Art. 9 : soutien de l’Etat à des manifestations sportives
 d’importance
 intercantonale,
@@ -449,44 +488,6 @@ Art. 42 : subventions pour les fouilles archéologiques
 effectuées par des tiers
 Arrêté du 10 avril 1990 relatif à la conservation du
 patrimoine architectural alpestre
-
-616.11
-
-AF
-
-AF
-
-CI
-AF
-
-AF
-
-AF
-
-AF
-
-I
-AF
-
-I
-AF
-
-9
-
-Subventions – R
-
-514.2
-
-52.1
-616.12
-
-741.1
-
-743.0.1
-770.1
-
-780.1
-
 Art. 8 : subventions de l’Etat pour les frais de
 conservation des chalets d’alpage protégés
 Loi du 31 décembre 1913 sur la subvention des
@@ -499,6 +500,39 @@ Art. 1 : aides financières de moindre importance
 Loi du 15 décembre 1967 sur les routes
 Art. 136 al. 1 : subventions pour les travaux
 d’assainissement des passages à niveau dangereux
+
+616.11
+
+AF
+
+AF
+
+AF
+
+I
+AF
+
+I
+AF
+
+AF
+
+AF
+
+AF
+
+AF
+9
+
+Subventions – R
+
+743.0.1
+770.1
+
+780.1
+
+812.1
+
 …
 Loi du 9 juin 2000 sur l’énergie
 Art. 23 al. 2 : subventions pour les mesures permettant
@@ -507,10 +541,9 @@ recours aux énergies renouvelables
 Art. 24 al. 1 et 2 : subventions pour la recherche et le
 développement en matière d’énergie
 Loi du 20 septembre 1994 sur les transports
-Art. 35 let. a : contributions financières pour les
-études nécessaires à l’élaboration des projets généraux
-et à la réalisation des investissements en matière de
-transport
+Art. 35 let. a : contributions financières pour les études
+nécessaires à l’élaboration des projets généraux et à la
+réalisation des investissements en matière de transport
 Art. 36 : contributions financières pour les
 investissements des entreprises de transport assurant le
 trafic régional
@@ -523,15 +556,24 @@ assurant le trafic régional
 Art. 41 al. 1 : contributions financières pour les frais
 d’exploitation des entreprises de transport mandatées
 par une communauté régionale
+Art. 42 al. 1 : contributions financières aux
+communautés tarifaires intercantonales
+Art. 43 al. 1 : contributions financières pour
+l’acquisition de véhicules spéciaux pour le transport de
+personnes handicapées
+Loi du 18 décembre 2009 sur les eaux (LCEaux)
+Art. 16 al. 3 : indemnités pour les mesures prises
+par l’agriculture pour la protection des eaux
+I
+Art. 47 al. 1 : subventions pour l’aménagement,
+la réfection et l’entretien des cours d’eau
+AF
+Art. 48 : subventions complémentaires en
+montagne ou lors de travaux d’améliorations
+foncières
+AF
 
 616.11
-AF
-
-AF
-
-AF
-
-AF
 
 AF
 AF
@@ -545,12 +587,13 @@ AF
 I
 
 AF
+AF
+
+AF
 
 10
 
 Subventions – R
-
-812.1
 
 812.18
 821.0.1
@@ -560,23 +603,10 @@ Subventions – R
 
 831.0.1
 
-Art. 42 al. 1 : contributions financières aux
-communautés tarifaires intercantonales
-Art. 43 al. 1 : contributions financières pour
-l’acquisition de véhicules spéciaux pour le transport
-de personnes handicapées
-Loi du 18 décembre 2009 sur les eaux (LCEaux)
-Art. 16 al. 3 : indemnités pour les mesures
-prises par l’agriculture pour la protection des
-eaux
-I
-Art. 47 al. 1 : subventions pour l’aménagement,
-la réfection et l’entretien des cours d’eau
-AF
-Art. 48 : subventions complémentaires en
-montagne ou lors de travaux d’améliorations
-foncières
-AF
+834.1.2
+
+834.2.1
+
 Art. 49 : subventions complémentaires pour la
 revitalisation et pour l’entretien des cours d’eau AF
 Art. 54 : subventions pour les ouvrages pour la
@@ -587,8 +617,8 @@ Loi du 16 novembre 1999 sur la santé
 Art. 28 al. 2 : subventions pour les projets et les
 institutions de promotion de la santé et de prévention
 Art. 98 al. 1 : subventions pour les écoles et les
-programmes de formation ou de perfectionnement
-dans le domaine de la santé
+programmes de formation ou de perfectionnement dans
+le domaine de la santé
 …
 Loi du 8 septembre 2005 sur l’aide et les soins à
 domicile (LASD)
@@ -599,11 +629,21 @@ maintien à domicile
 Loi du 14 novembre 1991 sur l’aide sociale
 Art. 32 : subventions aux communes pour l’aide
 sociale des personnes domiciliées dans le canton
+Art. 32a let. a et b : subventions aux communes pour
+les mesures d’insertion sociale
+Art. 32a let. d : subventions pour les frais des services
+sociaux spécialisés ayant reçu le mandat d’octroyer
+l’aide sociale à certains groupes de personnes
+Art. 33 : aide sociale des personnes sans domicile dans
+le canton
+Loi du 20 mai 1986 d’aide aux institutions spécialisées
+pour personnes handicapées ou inadaptées
+Art. 7 al. 1 : contributions aux frais d’exploitation des
+institutions spécialisées pour personnes handicapées ou
+inadaptées et des familles d’accueil professionnelles
+Loi du 23 mars 2000 sur les établissements médicosociaux pour personnes âgées (LEMS)
 
 616.11
-AF
-
-AF
 
 AF
 
@@ -613,14 +653,16 @@ I
 AF
 
 I
+I
+
+I
+CI
+
+AF
 
 11
 
 Subventions – R
-
-834.1.2
-
-834.2.1
 
 834.2.2
 835.1
@@ -631,29 +673,23 @@ Subventions – R
 
 836.3
 
-Art. 32a let. a et b : subventions aux communes pour
-les mesures d’insertion sociale
-Art. 32a let. d : subventions pour les frais des services
-sociaux spécialisés ayant reçu le mandat d’octroyer
-l’aide sociale à certains groupes de personnes
-Art. 33 : aide sociale des personnes sans domicile dans
-le canton
-Loi du 20 mai 1986 d’aide aux institutions
-spécialisées pour personnes handicapées ou
-inadaptées
-Art. 7 al. 1 : contributions aux frais d’exploitation des
-institutions spécialisées pour personnes handicapées
-ou inadaptées et des familles d’accueil professionnelles
-Loi du 23 mars 2000 sur les établissements médicosociaux pour personnes âgées (LEMS)
+841.3.1
+
+842.1.1
+
 Art. 22 al. 1 : contributions pour les frais
 d’accompagnement dans les établissements médicosociaux
 Art. 27 al. 3 : aides financières pour les foyers de jour
 ...
-Loi du 28 septembre 1995 sur les structures d’accueil
-de la petite enfance
-Art. 3 al. 3 : subventions pour la formation du
-personnel éducatif des structures d’accueil de la petite
-enfance
+Loi du 9 juin 2011 sur les structures d’accueil
+extrafamilial de jour (LStE)
+Art. 9 al. 1 : soutien financier en faveur des structures
+d’accueil préscolaire
+Art. 13 al. 1 et 2 : soutien financier à l’encadrement
+particulier
+Art. 14 al. 1 et 15 al. 1 : subventions pour la formation
+de base et pour le perfectionnement du personnel
+éducatif des structures d’accueil extrafamilial de jour
 Loi du 12 mai 2006 sur l’enfance et la jeunesse (LEJ)
 Art. 11 let. e : subventions aux organisations de
 jeunesse
@@ -665,32 +701,41 @@ Art. 24 al. 1 : allocations familiales en faveur des
 personnes sans activité lucrative de condition modeste
 Loi du 9 septembre 2010 sur les allocations de
 maternité (LAMat)
+Art. 2 : allocations de maternité complémentaires
+Art. 6 : allocations de maternité en faveur des femmes
+dans une situation économique modeste
+Loi du 16 novembre 1965 sur les prestations
+complémentaires à l’assurance-vieillesse, survivants et
+invalidité
+Art. 15 al. 1 : contribution de l’Etat aux prestations
+complémentaires à l’assurance-vieillesse, survivants et
+invalidité
+Loi du 24 novembre 1995 d’application de la loi
+fédérale sur l’assurance-maladie (LALAMal)
 
 616.11
-I
-
-I
-CI
-
-AF
 
 CI
 AF
 
-I
+AF
+AF
+
+AF
 
 AF
 AF
+
+CI
+
+CI
+CI
 
 CI
 
 12
 
 Subventions – R
-
-841.3.1
-
-842.1.1
 
 842.2.4
 866.1.1
@@ -700,17 +745,10 @@ Subventions – R
 
 900.1
 
-Art. 2 : allocations de maternité complémentaires
-Art. 6 : allocations de maternité en faveur des femmes
-dans une situation économique modeste
-Loi du 16 novembre 1965 sur les prestations
-complémentaires à l’assurance-vieillesse, survivants
-et invalidité
-Art. 15 al. 1 : contribution de l’Etat aux prestations
-complémentaires à l’assurance-vieillesse, survivants et
-invalidité
-Loi du 24 novembre 1995 d’application de la loi
-fédérale sur l’assurance-maladie (LALAMal)
+900.3
+
+901.1
+
 Art. 10 al.1 : subventions pour la réduction des primes
 de l’assurance-maladie
 …
@@ -737,61 +775,67 @@ renforcer l’attractivité régionale
 Art. 15 al. 2 : contributions pour l’acquisition et
 l’équipement de terrains, pour l’acquisition, la
 construction et la mise à disposition de bâtiments
-
-616.11
-CI
-CI
-
-CI
-
-CI
-
-AF
-
-AF
-
-AF
-AF
-AF
-
-AF
-13
-
-Subventions – R
-
 …
 Art. 19b al. 2 : contributions financières en faveur
 d’initiatives, de programmes et de projets pour
 l’innovation régionale
-900.3
-Décret du 20 novembre 1997 relatif à
-l’encouragement de la réalisation de centres
-régionaux de création d’entreprises
+Décret du 20 novembre 1997 relatif à l’encouragement
+de la réalisation de centres régionaux de création
+d’entreprises
 Art. 1 al. 1 : contributions de l’Etat pour la réalisation
 de centres régionaux de création d’entreprises
-901.1
 …
+
+616.11
+CI
+
+AF
+
+AF
+
+AF
+AF
+AF
+
+AF
+
+AF
+
+AF
+
+13
+
+Subventions – R
+
 910.1
+
+910.11
+914.10.6
+
+914.20.1
+
+917.1
+
+921.1
+
 Loi du 3 octobre 2006 sur l’agriculture (LAgri)
 Art. 16ss : Fonds rural
 Art. 23ss : promotion et développement économique
 Art. 30ss : contributions d’estivage
 Art. 35ss : méthodes et techniques culturales
 Art. 39 : aide aux exploitations paysannes en difficulté
-910.11
 Règlement du 27 mars 2007 sur l’agriculture (RAgri)
 Art. 5 : Allégement du marché
-914.10.6 Loi du 22 mai 1997 d’application de la législation
+Loi du 22 mai 1997 d’application de la législation
 fédérale sur l’élimination des déchets animaux
 Art. 14 al. 1 : participation de l’Etat aux frais
 d’infrastructure, d’exploitation et d’élimination des
 déchets animaux
-914.20.1 Loi du 13 février 2003 sur l’assurance des animaux de
+Loi du 13 février 2003 sur l’assurance des animaux de
 rente (LAAR)
 Art. 21 al. 2 : contribution de l’Etat aux frais de lutte
 contre les épizooties et aux indemnités versées ainsi
 qu’aux frais administratifs de Sanima
-917.1
 Loi du 30 mai 1990 sur les améliorations foncières
 Art. 179 al. 1 : subventions ordinaires pour les
 améliorations foncières librement décidées
@@ -799,14 +843,14 @@ Art. 179 al. 1 : subventions ordinaires pour les
 améliorations foncières imposées
 Art. 179 al. 1 : subventions pour les ouvrages servant
 au stockage des engrais de ferme
+Art. 188 : subventions par le Fonds des améliorations
+foncières
+Loi du 2 mars 1999 sur les forêts et la protection contre
+les catastrophes naturelles (LFCN)
 
 616.11
 
 AF
-
-AF
-
-AF
 AF
 AF
 AF
@@ -820,12 +864,11 @@ I
 AF
 I
 I
+AF
 
 14
 
 Subventions – R
-
-921.1
 
 923.1
 
@@ -833,10 +876,6 @@ Subventions – R
 
 951.1
 
-Art. 188 : subventions par le Fonds des améliorations
-foncières
-Loi du 2 mars 1999 sur les forêts et la protection contre
-les catastrophes naturelles (LFCN)
 Art. 64 : subventions cantonales pour la régénération et
 les soins aux jeunes forêts, la fonction d’accueil du
 public dans les forêts, la protection des nappes
@@ -873,7 +912,6 @@ Art. 48 al. 1 : contribution annuelle de l’Etat au Fonds
 d’équipement touristique
 
 616.11
-AF
 
 AF
 I
