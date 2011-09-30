@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Verordnung vom 18. Mai 2011 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2011-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110924/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110924-de-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20111001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 18. Mai 2011 (Stand am 24. September 2011)
+vom 18. Mai 2011 (Stand am 1. Oktober 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -96,6 +96,20 @@ haben.
 
 indirekt Finanzmittel oder finanzielle Unterstützung, einschliesslich Finanzderivate,
 sowie Versicherungen und Rückversicherungen bereitzustellen.
+3 Es ist verboten, syrischen Personen oder Organisationen, die an der Exploration,
+
+Förderung oder Raffination von Erdöl beteiligt sind, Darlehen oder Kredite zu
+gewähren.3
+4 Es ist verboten, Beteiligungen an syrischen Personen oder Organisationen, die
+
+Tätigkeiten nach Absatz 3 ausführen, zu erwerben oder auszubauen und mit ihnen
+Jointventures zu gründen.4
+Art. 1b5
+
+Verbote betreffend Banknoten und Münzen
+
+Es ist verboten, auf die syrische Landeswährung lautende neue Banknoten und
+Münzen, die in der Schweiz gedruckt beziehungsweise geprägt wurden, der syrischen Zentralbank zu liefern, zu verkaufen oder ihr sonst wie zukommen zu lassen.
 Art. 2
 
 Sperrung von Geldern und wirtschaftlichen Ressourcen
@@ -108,6 +122,27 @@ befinden, sind gesperrt.
 
 nehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
 Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
+
+2
+3
+4
+5
+
+2
+
+Eingefügt durch Ziff. I der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
+(AS 2011 4483).
+Eingefügt durch Ziff. I der V vom 30. Sept. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4515).
+Eingefügt durch Ziff. I der V vom 30. Sept. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4515).
+Eingefügt durch Ziff. I der V vom 30. Sept. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4515).
+
+Massnahmen gegenüber Syrien
+
+946.231.172.7
+
 3 In Ausnahmefällen kann das SECO nach Rücksprache mit den zuständigen Stellen
 
 des EDA und des Eidgenössischen Finanzdepartements (EFD) Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe
@@ -131,25 +166,15 @@ Begriffsbestimmungen
 In dieser Verordnung bedeuten:
 a.
 
-2
-
-2
-
 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
 Geldforderungen, Wechsel, Geldanweisungen oder andere Zahlungsmittel,
 Guthaben, Schulden und Schuldenverpflichtungen, Wertpapiere und Schuldtitel, Wertpapierzertifikate, Obligationen, Schuldscheine, Optionsscheine,
 Pfandbriefe, Derivate; Zinserträge, Dividenden oder andere Einkünfte oder
 Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf Verrechnung,
 Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen;
-Eingefügt durch Ziff. I der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
-(AS 2011 4483).
-
-Massnahmen gegenüber Syrien
-
-946.231.172.7
-
 Akkreditive, Konnossemente, Sicherungsübereignungen, Dokumente zur
 Verbriefung von Anteilen an Fondsvermögen oder anderen Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
+
 b.
 
 Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
@@ -165,29 +190,31 @@ d.
 Sperrung wirtschaftlicher Ressourcen: die Verhinderung der Verwendung
 von wirtschaftlichen Ressourcen zum Erwerb von Geldern, Waren oder
 Dienstleistungen, einschliesslich des Verkaufs, des Vermietens oder des
-Verpfändens solcher Ressourcen.
+Verpfändens solcher Ressourcen;
 
-Art. 3a3
+e.6 syrische Person oder Organisation:
+1. der syrische Staat sowie jede Behörde dieses Staates,
+2. jede natürliche Person mit Aufenthaltsort oder Wohnsitz in Syrien,
+3. jede juristische Person oder Organisation mit Sitz in Syrien,
+4. jede juristische Person oder Organisation innerhalb oder ausserhalb Syriens, die sich im Eigentum oder unter der direkten oder indirekten
+Kontrolle einer oder mehrerer der vorgenannten Personen oder Organisationen befindet.
+
+6
+
+Eingefügt durch Ziff. I der V vom 30. Sept. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4515).
+
+3
+
+946.231.172.7
+Art. 3a7
+
+Aussenhandel
 
 Verbot der Erfüllung bestimmter Forderungen
 
-Es ist verboten, Forderungen der folgenden Personen, Unternehmen und Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückgehen, dessen
-Durchführung direkt oder indirekt durch Massnahmen nach dieser Verordnung
-verhindert oder beeinträchtigt wurde:
-a.
-
-des syrischen Staates sowie jeder Behörde dieses Staates;
-
-b.
-
-natürlicher Personen, Unternehmen und Organisationen nach Anhang 2;
-
-c.
-
-natürlicher Personen, Unternehmen und Organisationen, die im Auftrag oder
-zugunsten einer Person, eines Unternehmens oder einer Organisation nach
-Buchstabe a oder b handeln.
-
+Es ist verboten, Forderungen von syrischen Personen oder Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückgehen, dessen Durchführung direkt oder indirekt durch Massnahmen nach dieser Verordnung verhindert
+oder beeinträchtigt wurde.
 Art. 4
 
 Ein- und Durchreiseverbot
@@ -196,8 +223,6 @@ Ein- und Durchreiseverbot
 
 Anhang 2 aufgeführten natürlichen Personen verboten.
 2 Das Bundesamt für Migration (BFM) kann Ausnahmen gewähren:
-
-3
 
 a.
 
@@ -211,15 +236,6 @@ c.
 
 zur Wahrung schweizerischer Interessen.
 
-Eingefügt durch Ziff. I der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
-(AS 2011 4483).
-
-3
-
-946.231.172.7
-
-Aussenhandel
-
 2. Abschnitt: Vollzug und Strafbestimmungen
 Art. 5
 
@@ -227,7 +243,7 @@ Kontrolle und Vollzug
 
 1 Das SECO überwacht den Vollzug der Zwangsmassnahmen nach den Artikeln 1,
 
-1a, 2 und 3a.4
+1a, 1b, 2 und 3a.8
 2 Das BFM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 4.
 3 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 4 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
@@ -245,39 +261,38 @@ nach Artikel 2 Absatz 1 fallen, müssen dies dem SECO unverzüglich melden.
 2 Die Meldungen müssen die Namen der Begünstigten sowie Gegenstand und Wert
 
 der gesperrten Gelder und wirtschaftlichen Ressourcen enthalten.
-3 Verträge nach Artikel 7a müssen dem SECO unverzüglich gemeldet werden.5
+3 Verträge nach Artikel 7a müssen dem SECO unverzüglich gemeldet werden.9
+7
+8
+9
+
+4
+
+Eingefügt durch Ziff. I der V vom 23. Sept. 2011 (AS 2011 4483). Fassung gemäss Ziff. I
+der V vom 30. Sept. 2011, in Kraft seit 1. Okt. 2011 (AS 2011 4515).
+Fassung gemäss Ziff. I der V vom 30. Sept. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4515).
+Eingefügt durch Ziff. I der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
+(AS 2011 4483).
+
+Massnahmen gegenüber Syrien
 
 Art. 7
 
+946.231.172.7
+
 Strafbestimmungen
 
-1 Wer gegen Artikel 1, 1a, 2, 3a oder 4 verstösst, wird nach Artikel 9 EmbG be-
+1 Wer gegen Artikel 1, 1a, 1b, 2, 3a oder 4 verstösst, wird nach Artikel 9 EmbG
 
-straft.6
+bestraft.10
 2 Wer gegen Artikel 6 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
 beurteilt; dieses kann Beschlagnahmungen oder Einziehungen anordnen.
 
-4
-5
-6
-
-4
-
-Fassung gemäss Ziff. I der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
-(AS 2011 4483).
-Eingefügt durch Ziff. I der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
-(AS 2011 4483).
-Fassung gemäss Ziff. I der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
-(AS 2011 4483).
-
-Massnahmen gegenüber Syrien
-
-946.231.172.7
-
-3. Abschnitt: Schlussbestimmungen7
-Art. 7a8
+3. Abschnitt: Schlussbestimmungen11
+Art. 7a12
 
 Übergangsbestimmungen zur Änderung vom 23. September 2011
 
@@ -288,22 +303,34 @@ Art. 7a8
 2 Sie gelten ebenfalls nicht für den Kauf von Erdöl und Erdölprodukten, die vor dem
 
 24. September 2011 aus Syrien ausgeführt wurden.
+Art. 7b13
+
+Übergangsbestimmung zur Änderung vom 30. September 2011
+
+Die Verbote nach Artikel 1a Absätze 3 und 4 gelten nicht für Verträge, die vor dem
+1. Oktober 2011 abgeschlossen wurden.
 
 3. Abschnitt: Inkrafttreten
 Art. 8
 
-Inkrafttreten9
+Inkrafttreten14
 
 Diese Verordnung tritt am 19. Mai 2011 in Kraft.
 
-7
-8
-9
+10
+11
+12
+13
+14
 
+Fassung gemäss Ziff. I der V vom 30. Sept. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4515).
 Fassung gemäss Ziff. I der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
 (AS 2011 4483).
 Eingefügt durch Ziff. I der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
 (AS 2011 4483).
+Eingefügt durch Ziff. I der V vom 30. Sept. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4515).
 Eingefügt durch Ziff. I der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
 (AS 2011 4483).
 
@@ -319,7 +346,7 @@ Anhang 1
 Güter, die zur internen Repression verwendet werden können
 1
 
-Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199810 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 199711 (GKV) erfasst werden.
+Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 199815 (KMV) und nicht von Anhang 3 der Güterkontrollverordnung vom 25. Juni 199716 (GKV) erfasst werden.
 
 2
 
@@ -358,8 +385,8 @@ Ausgenommen sind Geräte und Ausrüstung, die in industriellen
 Produkten zur Anwendung kommen, zum Beispiel Anzünder für
 Airbags.
 
-10
-11
+15
+16
 
 6
 
@@ -492,11 +519,11 @@ in dieser Liste aufgeführten Güter.
 
 Massnahmen gegenüber Syrien
 
-Anhang 212
-(Art. 2 Abs. 1, 3a Bst. b und 4 Abs. 1)
+Anhang 217
+(Art. 2 Abs. 1 und 4 Abs. 1)
 
 Natürliche Personen, Unternehmen und Organisationen, gegen
-die sich die Massnahmen nach den Artikeln 2, 3a und 4 richten
+die sich die Massnahmen nach den Artikeln 2 und 4 richten
 A. Natürliche Personen
 Name
 (und ggf. Aliasname)
@@ -581,9 +608,11 @@ Hafiz Makhluf
 (alias Hafez
 Makhlouf)
 
-12
+17
 
-Fassung gemäss Ziff. I der V des EVD vom 9. Sept. 2011 (AS 2011 4353). Bereinigt gemäss Ziff. II der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011 (AS 2011 4483).
+Fassung gemäss Ziff. I der V des EVD vom 9. Sept. 2011 (AS 2011 4353).
+Bereinigt gemäss Ziff. II der V vom 23. Sept. 2011 (AS 2011 4483) und Ziff. II der V
+vom 30. Sept. 2011, in Kraft seit 1. Okt. 2011 (AS 2011 4515).
 
 9
 
@@ -1223,7 +1252,7 @@ unterstützt.
 Massnahmen gegenüber Syrien
 
 946.231.172.7
-Anhang 313
+Anhang 318
 (Art. 1a Abs. 1)
 
 Erdöl und Erdölprodukte
@@ -1268,7 +1297,7 @@ Bituminöse Mischungen auf der Grundlage von Naturasphalt oder
 Naturbitumen, Bitumen aus Erdöl, Mineralteer oder Mineralteerpech
 (z.B. Asphaltmastix, Verschnittbitumen)
 
-13
+18
 
 Eingefügt durch Ziff. III der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
 (AS 2011 4483).

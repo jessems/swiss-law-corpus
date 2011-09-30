@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Ordinanza del 18 maggio 2011 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2011-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110924/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110924-it-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20111001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-del 18 maggio 2011 (Stato 24 settembre 2011)
+del 18 maggio 2011 (Stato 1° ottobre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -90,6 +90,18 @@ l’acquisto, qualora si trovino in Siria o siano originari della Siria;
 
 fornire sostegno finanziario, inclusi derivati, assicurazioni o riassicurazioni,
 concernenti le attività di cui al capoverso 1.
+3 È vietato concedere prestiti o crediti a persone od organizzazioni siriane che parte-
+
+cipano alla prospezione, all’estrazione o alla raffinazione di petrolio.3
+4 È vietato acquisire o aumentare partecipazioni in persone od organizzazioni siriane
+
+che effettuano attività di cui al capoverso 3 e costituire joint venture con esse.4
+Art. 1b5
+
+Divieti concernenti banconote e monete
+
+È vietato fornire, vendere o far pervenire in altro modo alla Banca centrale della
+Siria nuove banconote e monete siriane che sono stampate o coniate in Svizzera.
 Art. 2
 
 Blocco degli averi e delle risorse economiche
@@ -105,6 +117,14 @@ sottostanno al blocco, oppure mettere a loro disposizione, direttamente o indire
 finanze (DFF), la SECO può eccezionalmente autorizzare prelievi da conti bloccati,
 trasferimenti di valori patrimoniali bloccati e la liberazione di risorse economiche
 bloccate per:
+
+2
+3
+4
+5
+
+2
+
 a.
 
 prevenire casi di rigore;
@@ -117,29 +137,27 @@ c.
 
 tutelare interessi svizzeri.
 
+Introdotto dal n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
+Introdotto dal n. I dell'O del 30 set. 2011, in vigore dal 1° ott. 2011 (RU 2011 4515).
+Introdotto dal n. I dell'O del 30 set. 2011, in vigore dal 1° ott. 2011 (RU 2011 4515).
+Introdotto dal n. I dell'O del 30 set. 2011, in vigore dal 1° ott. 2011 (RU 2011 4515).
+
+Provvedimenti nei confronti della Siria
+
 Art. 3
+
+946.231.172.7
 
 Definizioni
 
 Nella presente ordinanza s’intende per:
 a.
 
-2
-
-2
-
 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
 dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
-diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, contratti di assicurazione, documenti di tito-
-
-Introdotto dal n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
-
-Provvedimenti nei confronti della Siria
-
-946.231.172.7
-
-larizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro
+diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari; accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro
 strumento di finanziamento delle esportazioni;
+
 b.
 
 blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
@@ -156,29 +174,21 @@ d.
 
 blocco delle risorse economiche: l’impedimento dell’impiego di tali risorse
 per acquisire averi, merci o servizi, comprese la vendita, la locazione o la
-costituzione in pegno delle risorse medesime.
+costituzione in pegno delle risorse medesime;
 
-Art. 3a3
+e.6 persona od organizzazione siriana:
+1. lo Stato siriano e qualsiasi autorità di questo Stato,
+2. qualsiasi persona fisica ubicata o residente in Siria,
+3. qualsiasi persona giuridica od organizzazione con sede in Siria,
+4. qualsiasi persona giuridica od organizzazione, ubicata in o fuori della
+Siria, di proprietà di o controllata direttamente o indirettamente da una
+o più delle citate persone od organizzazioni.
+Art. 3a7
 
 Divieto di soddisfare determinati crediti
 
-È vietato soddisfare crediti delle seguenti persone, imprese e organizzazioni se vi è
-correlazione tra queste e un contratto o un’attività la cui esecuzione viene
-direttamente o indirettamente impedita o pregiudicata da provvedimenti previsti
-dalla presente ordinanza:
-a.
-
-lo Stato siriano e qualsiasi ente pubblico della Siria;
-
-b.
-
-le persone fisiche, le imprese e le organizzazioni di cui all'allegato 2;
-
-c.
-
-le persone fisiche, le imprese e le organizzazioni che operano su incarico o a
-favore di una persona, impresa od organizzazione di cui alla lettera a o b.
-
+È vietato adempiere a richieste di persone od organizzazioni siriane se vi è correlazione tra queste e un contratto o un’attività la cui esecuzione viene direttamente o
+indirettamente impedita o pregiudicata da misure previste dalla presente ordinanza.
 Art. 4
 
 Divieto di entrata e di transito
@@ -189,8 +199,19 @@ fisiche elencate nell’allegato 2.
 2 L’Ufficio federale della migrazione (UFM) può concedere deroghe:
 
 a.
+6
+7
 
 per motivi umanitari documentati;
+Introdotta dal n. I dell'O del 30 set. 2011, in vigore dal 1° ott. 2011 (RU 2011 4515).
+Introdotto dal n. I dell'O del 23 set. 2011 (RU 2011 4483). Nuovo testo giusta il n. I dell'O
+del 30 set. 2011, in vigore dal 1° ott. 2011 (RU 2011 4515).
+
+3
+
+946.231.172.7
+
+Commercio con l'estero
 
 b.
 
@@ -205,22 +226,9 @@ Art. 5
 
 Controllo ed esecuzione
 
-1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1, 1a, 2
+1 La SECO sorveglia l’esecuzione delle misure coercitive di cui agli articoli 1, 1a,
 
-e 3a.4
-3
-4
-
-Introdotto dal n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
-Nuovo testo giusta il n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011
-(RU 2011 4483).
-
-3
-
-946.231.172.7
-
-Commercio con l'estero
-
+1b, 2 e 3a.8
 2 L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
 colo 4.
@@ -243,15 +251,15 @@ senza indugio alla SECO.
 2 Le dichiarazioni devono indicare i nomi dei beneficiari, l’oggetto e il valore degli
 
 averi e delle risorse economiche bloccati.
-3 I contratti di cui all’articolo 7a devono essere dichiarati senza indugio alla SECO.5
+3 I contratti di cui all’articolo 7a devono essere dichiarati senza indugio alla SECO.9
 
 Art. 7
 
 Disposizioni penali
 
-1 Chiunque viola gli articoli 1, 1a, 2, 3a o 4 della presente ordinanza è punito
+1 Chiunque viola gli articoli 1, 1a, 1b, 2, 3a o 4 è punito conformemente all’arti-
 
-conformemente all’articolo 9 LEmb.6
+colo 9 LEmb.10
 2 Chiunque
 
 viola l’articolo 6 della presente ordinanza è punito conformemente
@@ -261,8 +269,24 @@ all’articolo 10 LEmb.
 
 SECO; essa può ordinare sequestri o confische.
 
-Sezione 3: Disposizioni finali7
-Art. 7a8
+8
+9
+10
+
+4
+
+Nuovo testo giusta il n. I dell'O del 30 set. 2011, in vigore dal 1° ott. 2011
+(RU 2011 4515).
+Introdotto dal n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
+Nuovo testo giusta il n. I dell'O del 30 set. 2011, in vigore dal 1° ott. 2011
+(RU 2011 4515).
+
+Provvedimenti nei confronti della Siria
+
+946.231.172.7
+
+Sezione 3: Disposizioni finali11
+Art. 7a12
 
 Disposizioni transitorie relative alla modifica del 23 settembre 2011
 
@@ -273,33 +297,27 @@ settembre 2011, purché il contratto in questione venga eseguito entro il 15 nov
 2 Tali divieti non si applicano nemmeno all’acquisto di petrolio e prodotti petroliferi
 
 esportati dalla Siria prima del 24 settembre 2011.
+Art. 7b13
 
-5
-6
-7
-8
+Disposizione transitoria relativa alla modifica del 30 settembre 2011
 
-4
-
-Introdotto dal n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
-Nuovo testo giusta il n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011
-(RU 2011 4483).
-Nuovo testo giusta il n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011
-(RU 2011 4483).
-Introdotto dal n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
-
-Provvedimenti nei confronti della Siria
-
+I divieti di cui all’articolo 1a capoversi 3 e 4 non valgono per i contratti stipulati
+prima del 1° ottobre 2011.
 Art. 8
 
-946.231.172.7
-
-Entrata in vigore9
+Entrata in vigore14
 
 La presente ordinanza entra in vigore il 19 maggio 2011.
 
-9
+11
+12
+13
+14
 
+Nuovo testo giusta il n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011
+(RU 2011 4483).
+Introdotto dal n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
+Introdotto dal n. I dell'O del 30 set. 2011, in vigore dal 1° ott. 2011 (RU 2011 4515).
 Introdotta dal n. I dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
 
 5
@@ -315,7 +333,7 @@ Beni che possono essere utilizzati per la repressione interna
 1
 
 Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del
-25 febbraio 199810 sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 25 giugno 199711 sul controllo dei beni a duplice impiego (OBDI).
+25 febbraio 199815 sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 25 giugno 199716 sul controllo dei beni a duplice impiego (OBDI).
 
 2
 
@@ -358,8 +376,8 @@ d. tetranitrato di pentaeritrite (PETN);
 e. cloruro di picrile;
 f. 2,4,6 trinitrotoluene (TNT).
 
-10
-11
+15
+16
 
 RS 514.511
 RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente sito Internet:
@@ -475,11 +493,11 @@ degli articoli di cui al presente elenco.
 
 Provvedimenti nei confronti della Siria
 
-Allegato 212
-(art. 2 cpv. 1, 3a lett. b e 4 cpv. 1)
+Allegato 217
+(art. 2 cpv. 1 e 4 cpv. 1)
 
-Persone fisiche, imprese e organizzazioni alle quali si applicano i
-provvedimenti di cui agli articoli 2, 3a e 4
+Persone fisiche, imprese e organizzazioni alle quali si applicano
+i provvedimenti di cui agli articoli 2 e 4
 A. Persone fisiche
 Nome (ed eventuali
 pseudonimi)
@@ -579,10 +597,11 @@ Nato il 20.5.1951 a Damasco;
 passaporto diplomatico n.
 D 000 00 13 00
 
-12
+17
 
-Nuovo testo giusta il n. I dell'O del DFE del 9 set. 2011 (RU 2011 4353). Aggiornato dal
-n. II dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
+Nuovo testo giusta il n. I dell'O del DFE del 9 set. 2011 (RU 2011 4353). Aggiornato dai
+n. II delle O del 23 set. 2011 (RU 2011 4483) e del 30 set. 2011, in vigore dal 1° ott. 2011
+(RU 2011 4515).
 
 9
 
@@ -1212,7 +1231,7 @@ sostiene finanziariamente il regime.
 Provvedimenti nei confronti della Siria
 
 946.231.172.7
-Allegato 313
+Allegato 318
 (art. 1a cpv. 1)
 
 Petrolio e prodotti petroliferi
@@ -1257,7 +1276,7 @@ Miscele bituminose a base di asfalto o di bitume naturali, di bitume
 di petrolio, di catrame minerale o di pece di catrame minerale
 (ad esempio: mastici bituminosi, «cut-backs»).
 
-13
+18
 
 Introdotto dal n. III dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
 
