@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.01"
 title: "LOI sur l'organisation et le financement de la politique sociale"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/97daa796-3b94-4a2e-88bb-a3a4fd98de8c/html"
+version: "2011-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/72b09a10-9213-4762-8f29-bf4398ad6c1f/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22343"
 format: "portal-html"
 ---
@@ -35,7 +35,7 @@ décrète
 - b. de définir les types de dépenses faisant partie de la répartition financière entre l'Etat et les communes ;
 - c. de régler les modalités de financement de ces coûts.
 
-###### Art. 2 Champ d'application[^1]
+###### Art. 2[^1]
 
 <sup>1</sup> La présente loi s'applique à la législation suivante :
 
@@ -54,7 +54,8 @@ décrète
 - m. ...
 - n. loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA)[^10] ;
 - o. loi du 29 mai 1985 sur la santé publique (LSP)[^11] ;
-- p. loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle (LAEF)[^12] .
+- p. loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle (LAEF)[^12] ;
+- q. loi du 23 novembre 2010 sur lesprestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont (LPCFam).
 
 ###### Art. 3 Catégorisation des prestations
 
