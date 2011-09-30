@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.051"
 title: "LOI sur l'action sociale vaudoise"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/114285/fr"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/114290/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21037"
 format: "pdf"
 ---
 
-Adopté le 02.12.2003, entrée en vigueur le 01.01.2006 - Etat au 01.01.2010 (en vigueur)
+Adopté le 02.12.2003, entrée en vigueur le 01.01.2006 - Etat au 01.10.2011 (en vigueur)
 
 LOI
 sur l'action sociale vaudoise
@@ -420,19 +420,29 @@ SECTION I
 PRESTATION FINANCIÈRE
 
 Art. 31
-Définition 3, 6
+Définition 3, 6, 9
 1
 La prestation financière est composée d'un montant forfaitaire et d'un supplément correspondant au loyer effectif dans les
 limites fixées par le règlement A.
 1bis
 
-S'agissant du loyer, le barème peut prévoir des limites spécifiques aux jeunes âgés de 18 à 25 ans, vivant seuls, sans
-formation achevée, sans charge de famille et sans activité lucrative.
+…
+
 2
 
 La prestation financière est accordée dans les limites d'un barème établi par le règlement, après déduction des ressources
 du requérant, de son conjoint ou partenaire enregistré ou de la personne qui mène de fait une vie de couple avec lui et de
 ses enfants à charge.
+2bis
+
+Le barème peut prévoir des limites inférieures s'agissant du loyer effectif et du montant forfaitaire alloués aux jeunes
+adultes âgés de 18 à 25 ans révolus, vivant seuls, sans charge de famille et sans activité lucrative. Le montant forfaitaire ne
+peut toutefois être inférieur au forfait pour l'entretien recommandé par la Conférence suisse des institutions d'action sociale
+(CSIAS).
+2ter
+
+Le barème peut prévoir un supplément forfaitaire lorsque le jeune adulte visé par l’alinéa 2bis est inscrit à l'ORP ou
+effectue une mesure d'insertion sociale ou professionnelle, ou un stage non rémunéré.
 3
 
 Une franchise est prise en compte lors de la déduction de ces ressources lorsque celles-ci proviennent d'une activité
@@ -453,6 +463,11 @@ Bénéficiaires
 1
 La prestation financière est accordée à toute personne qui se trouve dépourvue des moyens nécessaires pour satisfaire les
 besoins vitaux et d'autres besoins personnels spécifiques importants.
+
+850.051
+
+L. action sociale vaudoise
+
 Art. 34a
 Loyer inférieur au barème 6
 1
@@ -464,10 +479,6 @@ b.
 
 les franchises et participations aux frais médicaux ;
 les frais dentaires.
-
-850.051
-
-L. action sociale vaudoise
 
 Art. 35
 Dessaisissement
@@ -585,6 +596,11 @@ L'autorité compétente réclame, par voie de décision, le remboursement des pr
 
 La décision entrée en force est assimilée à un jugement exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite
 pour dettes et la faillite A.
+Art. 43a
+Compensation 9
+1
+L'autorité compétente peut compenser les montants indûment perçus avec les prestations futures en prélevant chaque mois
+un montant équivalent à 15% de la prestation financière allouée.
 Art. 44
 Prescription
 1
@@ -610,12 +626,12 @@ Effet suspensif 7
 1
 Les sanctions administratives au sens de l'article 45 sont directement exécutoires. Les recours n'ont pas d'effet suspensif.
 Art. 46
-Subrogation
+Subrogation 9
 1
 Le bénéficiaire qui a déposé ou qui dépose une demande de prestations d'assurances sociales ou privées ou d'avances sur
-pensions alimentaires en informe sans délai l'autorité compétente. Si ces prestations d'assurance sont octroyées
-rétroactivement, le bénéficiaire est tenu de restituer les montants reçus au titre de prestations du RI (y compris les frais
-particuliers ou circonstanciels).
+pensions alimentaires ou de bourses d'études en informe sans délai l'autorité compétente. Si ces prestations d'assurance sont
+octroyées rétroactivement, le bénéficiaire est tenu de restituer les montants reçus au titre de prestations du RI (y compris les
+frais particuliers ou circonstanciels).
 2
 
 L'autorité ayant octroyé le RI est subrogée dans les droits du bénéficiaire à concurrence des montants versés par elle.
@@ -640,15 +656,15 @@ c. des mesures de formation et des mesures visant à recouvrer l'aptitude au pla
 
 Le Conseil d'Etat peut mettre sur pied d'autres mesures propres à favoriser l'insertion sociale des bénéficiaires du RI,
 adaptées à de nouveaux besoins. Le département peut conduire des expériences pilotes.
-Art. 48
-But
-1
-Les mesures d'insertion sociale visent à éviter l'exclusion sociale des bénéficiaires et/ou à favoriser leur réinsertion.
 
 850.051
 
 L. action sociale vaudoise
 
+Art. 48
+But
+1
+Les mesures d'insertion sociale visent à éviter l'exclusion sociale des bénéficiaires et/ou à favoriser leur réinsertion.
 Art. 49
 Compétences
 1
@@ -952,7 +968,7 @@ Tableau des modifications ( LASV )
 850.051
 
 en vigueur
-Etat au 01.01.2010
+Etat au 01.10.2011
 
 Loi sur l'action sociale vaudoise (LASV)
 du 02.12.2003
