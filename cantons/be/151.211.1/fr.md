@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.211.1"
 title: "Geschäftsordnung für den Grossen Rat"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/128681/fr"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/128685/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22922"
 format: "pdf"
 ---
@@ -198,12 +198,12 @@ Jetons de présence
 1 Les députés touchent un jeton de présence pour leur participation aux séances du Grand Conseil, des
 
 organes du Grand Conseil, des sections, des délégations des relations extérieures et de leur groupe. Le
-jeton de présence s’élève à 170 francs pour une séance simple, à 270 francs pour une séance double et à
+jeton de présence s'élève à 170 francs pour une séance simple, à 270 francs pour une séance double et à
 370 francs pour une séance triple. [Teneur du 13. 6. 2005]
-2 Si la durée ordinaire d’une séance est dépassée de trente minutes, les jetons de présence passent au
+2 Si la durée ordinaire d'une séance est dépassée de trente minutes, les jetons de présence passent au
 
-tarif d’une séance double, quand c’est une séance simple, ou à celui d’une séance triple, quand c’est
-d’une séance double qu’il s’agit. [Teneur du 19. 1. 2009]
+tarif d'une séance double, quand c'est une séance simple, ou à celui d'une séance triple, quand c'est d'une
+séance double qu'il s'agit. [Teneur du 19. 1. 2009]
 3 Les séances des organes et des groupes parlementaires durant les sessions sont indemnisées si elles
 
 durent plus de trente minutes et qu'elles ont lieu en dehors des heures de séances du Grand Conseil.
@@ -211,9 +211,12 @@ durent plus de trente minutes et qu'elles ont lieu en dehors des heures de séan
 4 Les députés chargés par le Grand Conseil d'assister à une manifestation sont indemnisés selon les
 
 mêmes principes. [Anciens alinéas 2 et 3]
-5 Les députés qui ne sont membres d'aucun groupe touchent un forfait annuel de 3400 francs pour les
+5 Les membres des commissions permanentes touchent un jeton de présence de 470 francs pour une
 
-travaux préparatoires qu'ils ou elles accomplissent. [Anciens alinéas 2 et 3]
+séance quadruple. [Teneur du 5. 9. 2011]
+6 Les députés qui ne sont membres d'aucun groupe touchent un forfait annuel de 3400 francs pour les
+
+travaux préparatoires qu'ils ou elles accomplissent. [Ancien alinéa 5]
 Art. 13
 Indemnité de déplacement et de logement
 1 L'indemnité de déplacement versée aux députés s'élève à 70 [Teneur du 19. 1. 2009] centimes par
@@ -274,7 +277,6 @@ indemnités particulières peuvent être fixées d'entente avec le président ou
 3 Les indemnités sont virées une fois par trimestre au minimum.
 
 6. Sessions et séances
-
 Art. 16
 Sessions
 1 ... [Abrogé le 15. 3. 1994]
@@ -1632,3 +1634,5 @@ ROB 08–46; D sur l'adaptation à la loi sur le Tribunal fédéral de décrets 
 en vigueur dès le 1. 1. 2009
 19.1.2009 R
 ROB 09–87; en vigueur dès le 1. 6. 2010 et le 1. 1. 2011 (art. 21 et 99)
+5.9.2011 R
+ROB 11–98; en vigueur dès le 1. 10. 2011
