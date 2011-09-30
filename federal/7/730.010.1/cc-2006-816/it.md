@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/816"
 title: "Ordinanza del DATEC del 24 novembre 2006 sulla prova del metodo di produzione e dell'origine dell'elettricità (Ordinanza sulla garanzia di origine, OGO)"
 short: "OGO"
 lang: "it"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/816/20100101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-816-20100101-it-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/816/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-816-20111001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,12 +16,13 @@ e dell’origine dell’elettricità
 
 730.010.1
 
-del 24 novembre 2006 (Stato 1° gennaio 2010)
+(Ordinanza sulla garanzia di origine, OGO)1
+del 24 novembre 2006 (Stato 1° ottobre 2011)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia
 e delle comunicazioni,
 visti gli articoli 1d capoverso 2 e 1e capoverso 2 dell’ordinanza del
-7 dicembre 19981 sull’energia (OEn),
+7 dicembre 19982 sull’energia (OEn),
 ordina:
 Art. 1
 
@@ -30,17 +31,17 @@ Oggetto
 1 La presente ordinanza fissa i requisiti concernenti la prova del metodo di produ-
 
 zione e dell’origine dell’elettricità (garanzia di origine).
-2 Essa disciplina inoltre la procedura di registrazione, di rilascio, di sorveglianza
+2 Essa disciplina inoltre la procedura di registrazione, di rilascio, di sorveglianza del
 
-della trasmissione e di blocco della garanzia d’origine.2
+trasferimento e di annullamento della garanzia di origine.3
 Art. 2
 
 Garanzia di origine
 
-1 ...3
+1 ...4
 2 Il periodo di produzione determinante per la registrazione dell’elettricità prodotta e
 
-immessa in rete è pari a un mese civile, un trimestre o un anno civile.4
+immessa in rete è pari a un mese civile, un trimestre o un anno civile.5
 3 La garanzia di origine comprende, in particolare:
 
 a.
@@ -62,6 +63,26 @@ i dati per l’identificazione dell’impianto di produzione, in particolare la
 denominazione, l’ubicazione, la data di entrata in servizio, la data di rilascio
 dell’ultima concessione nel caso di un impianto idroelettrico, il nome e indirizzo dell’esercente;
 
+RU 2006 5361
+1
+Introdotto dal n. I dell’O del DATEC del 17 ago. 2011, in vigore dal 1° ott. 2011
+(RU 2011 4103).
+2
+RS 730.01
+3
+Nuovo testo giusta il n. I dell’O del DATEC del 17 ago. 2011, in vigore dal 1° ott. 2011
+(RU 2011 4103).
+4
+Abrogato dal n. I dell’O del DATEC del 18 mar. 2008 (RU 2008 1221).
+5
+Nuovo testo giusta il n. I dell’O del DATEC del 18 mar. 2008 (RU 2008 1221).
+
+1
+
+730.010.1
+
+Energia
+
 e.
 
 i dati tecnici dell’impianto di produzione, in particolare il tipo di impianto, la
@@ -69,31 +90,21 @@ potenza elettrica e, nel caso di un impianto idroelettrico, l’indicazione se s
 tratta di una centrale ad acqua fluente o ad accumulazione, con o senza
 pompaggio;
 
-RU 2006 5361
-1
-RS 730.01
-2
-Nuovo testo giusta il n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
-3
-Abrogato dal n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
-4
-Nuovo testo giusta il n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
-
-1
-
-730.010.1
 f.
-
-Energia
 
 i dati per l’identificazione del luogo in cui l’elettricità è immessa in rete dal
 produttore e misurata (punto di misurazione), in particolare l’esercente e il
 controllo ufficiale del punto di misurazione, il numero d’identificazione,
 l’ubicazione, l’esercente della rete alimentata attraverso tale punto di misurazione.
 
-4 L’Ufficio federale dell’energia (UFE) emana direttive concernenti la forma delle
+4 Una garanzia di origine che non viene annullata entro 12 mesi dalla fine del rispet-
 
-garanzie di origine; a tal fine sente dapprima gli ambienti interessati.
+tivo periodo di produzione perde di validità. Una garanzia di origine il cui periodo di
+produzione coincide con i mesi di gennaio, febbraio, marzo o aprile oppure con il
+primo trimestre perde la sua validità solo a fine maggio dell’anno seguente.6
+5 L’Ufficio federale dell’energia (UFE) emana direttive concernenti la forma delle
+
+garanzie di origine; a tal fine sente dapprima gli ambienti interessati.7
 Art. 3
 
 Dati dell’impianto
@@ -104,24 +115,44 @@ fare registrare il corrispondente impianto di produzione dall’organismo di ril
 2 La base per la registrazione dell’impianto è costituita dai dati di cui all’articolo 2
 
 capoverso 3 lettere c–f. I dati devono essere certificati da un organismo di valutazione della conformità (auditor) accreditato per questo settore. Per gli impianti
-con una potenza di allacciamento inferiore a 30 kVA e per gli impianti che dispongono di un contratto ai sensi dell’articolo 28a della legge del 26 giugno 19985
+con una potenza di allacciamento inferiore a 30 kVA e per gli impianti che dispongono di un contratto ai sensi dell’articolo 28a della legge del 26 giugno 19988
 sull’energia, è sufficiente una certificazione da parte dell’esercente del punto di
-misurazione, a condizione che sia giuridicamente distinto dal produttore.6
+misurazione, a condizione che sia giuridicamente distinto dal produttore.9
 3 Il
 
 produttore deve comunicare immediatamente all’organismo di rilascio ogni
 variazione relativa ai dati dell’impianto di produzione in questione.
-Art. 4
+Art. 410
 
 Dati di produzione
 
 1 I dati di cui all’articolo 2 capoverso 3 lettere a e b (dati di produzione) devono
 
-essere rilevati al punto di misurazione (punto di immissione). La quantità di elettricità (produzione netta) da rilevare corrisponde alla differenza tra l’elettricità prodotta direttamente dal generatore (produzione lorda) e il consumo proprio
-dell’impianto di produzione di energia (alimentazione ausiliaria). Il rilevamento
-deve avvenire mediante misurazione diretta o mediante calcolo basato su valori di
-misurazione. La comunicazione dei dati di produzione all’organismo di rilascio deve
-avvenire su incarico del produttore:7
+essere rilevati al punto di misurazione (punto di immissione) oppure a un punto di
+misurazione virtuale. La quantità di elettricità (produzione netta) da rilevare corrisponde alla differenza tra l’elettricità prodotta direttamente dal generatore (produzione lorda) e il consumo proprio dell’impianto di produzione di energia (alimentazione ausiliaria). Il rilevamento deve avvenire mediante misurazione diretta o
+6
+7
+8
+9
+10
+
+2
+
+Nuovo testo giusta il n. I dell’O del DATEC del 17 ago. 2011, in vigore dal 1° ott. 2011
+(RU 2011 4103).
+Introdotto dal n. I dell’O del DATEC del 17 ago. 2011, in vigore dal 1° ott. 2011
+(RU 2011 4103).
+RS 730.0
+Nuovo testo giusta il n. I dell’O del DATEC del 18 mar. 2008 (RU 2008 1221).
+Nuovo testo giusta il n. I dell’O del DATEC del 17 ago. 2011, in vigore dal 1° ott. 2011
+(RU 2011 4103).
+
+Prova del metodo di produzione e dell’origine dell’elettricità
+
+730.010.1
+
+mediante calcolo basato su valori di misurazione. I dati di produzione devono essere
+comunicati all’organismo di rilascio su incarico del produttore:
 a.
 
 attraverso una procedura automatizzata, direttamente dal punto di misurazione;
@@ -134,25 +165,9 @@ c.
 
 da parte dell’auditor.
 
-2 ...8
+2 Nei casi di cui alle lettere b e c la comunicazione deve avvenire tramite il portale
 
-5
-6
-7
-8
-
-2
-
-RS 730.0
-Nuovo testo giusta il n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
-Nuovo testo giusta il n. II dell'O del DATEC del 2 feb. 2010, in vigore dal 1° gen. 2010
-(RU 2010 809).
-Abrogato dal n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
-
-Prova del metodo di produzione e dell’origine dell’elettricità
-
-730.010.1
-
+delle garanzie di origine dell’organismo di rilascio.
 3 Nel caso di impianti che, per la produzione di elettricità, utilizzano diversi vettori
 
 energetici (impianti ibridi), devono essere comunicate anche le quote dei diversi
@@ -163,8 +178,14 @@ a.
 
 entro la fine del mese successivo, in caso di rilevamento mensile;
 
-b.9 entro la fine del trimestre successivo, in caso di rilevamento trimestrale;
-c.10 entro la fine di aprile dell’anno successivo, in caso di rilevamento annuale.
+b.
+
+entro la fine del mese successivo, in caso di rilevamento trimestrale;
+
+c.
+
+entro la fine di marzo dell’anno successivo, in caso di rilevamento annuale.
+
 Art. 4a11
 
 Determinazione della quantità di elettricità prodotta nel caso
@@ -195,24 +216,10 @@ Organismo di rilascio
 1 L’organismo di rilascio rileva e gestisce i dati necessari per la registrazione e il
 
 rilascio delle garanzie di origine.
-2 Amministra una banca dati con tutti i dati necessari per il rilevamento e la gestione
 
-dei dati, nonché per la registrazione, il rilascio, la sorveglianza della trasmissione e il
-blocco delle garanzie d’origine.12
-3 Per ogni kWh, registra nella banca dati una garanzia di origine.
-4 Su richiesta, rilascia garanzie di origine come documento scritto o elettronico con
-
-firma elettronica.
-
-9
-10
 11
-12
 
-Nuovo testo giusta il n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
-Introdotta dal n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
-Introdotto dal n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
-Nuovo testo giusta il n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
+Introdotto dal n. I dell’O del DATEC del 18 mar. 2008 (RU 2008 1221).
 
 3
 
@@ -220,11 +227,21 @@ Nuovo testo giusta il n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
 
 Energia
 
+2 Amministra una banca dati con tutti i dati necessari per il rilevamento e la gestione
+dei dati, nonché per la registrazione, il rilascio, la sorveglianza del trasferimento e
+l’annullamento delle garanzie di origine.12
+3 Per ogni kWh, registra nella banca dati una garanzia di origine.
+4 Su richiesta, rilascia garanzie di origine come documento scritto o elettronico con
+
+firma elettronica.
 5 Sorveglia la trasmissione in Svizzera delle garanzie di origine da esso registrate.
 6 Assicura che per ciascuna quantità di elettricità certificata con una determinata
 
 garanzia di origine non siano rilasciate altre garanzie di origine.
-7 e 8 ...13
+7 Preleva i costi per il rilevamento soltanto se questi superano i 10 franchi per anno e
+
+impianto.13
+8 ...14
 9 Svolge tutte queste attività a costi ragionevoli e in modo trasparente. L’UFE sorve-
 
 glia e controlla queste attività nonché i costi che esse generano. L’organismo di
@@ -243,8 +260,14 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 20 dicembre 2006.
 
+12
 13
+14
 
 4
 
-Abrogati dal n. I dell'O del DATEC del 18 mar. 2008 (RU 2008 1221).
+Nuovo testo giusta il n. I dell’O del DATEC del 17 ago. 2011, in vigore dal 1° ott. 2011
+(RU 2011 4103).
+Nuovo testo giusta il n. I dell’O del DATEC del 17 ago. 2011, in vigore dal 1° ott. 2011
+(RU 2011 4103).
+Abrogato dal n. I dell’O del DATEC del 18 mar. 2008 (RU 2008 1221).
