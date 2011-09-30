@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "800.01"
 title: "LOI sur la santé publique"
 lang: "fr"
-version: "2011-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1215dce1-9023-416b-970b-638e2be55b70/html"
+version: "2011-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a95c255d-027d-4fa3-b418-848ea8aad5a7/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20836"
 format: "portal-html"
 ---
@@ -1771,6 +1771,14 @@ la santé mentale.
 
 <sup>2</sup> Ces soins et ces prestations comprennent notamment les soins de base, les soins infirmiers, la physiothérapie, l'ergothérapie, ainsi que des activités de conseil et de prévention.
 
+<sup>3</sup> Une organisation de soins à domicile peut également fournir des "soins aigus et de transition" au sens de la législation fédérale sur l'assurance-maladie[^147] si elle dispose d'un mandat du département et si les conditions cumulatives suivantes sont remplies :
+
+- a. les problèmes de santé aigus du patient sont connus et stabilisés. Des prestations diagnostiques et thérapeutiques dans un hôpital de soins aigus ne sont plus nécessaires ;
+- b. le patient a besoin provisoirement d'un encadrement professionnel qualifié, en particulier par du personnel soignant ;
+- c. un séjour dans un centre de traitement et de réadaptation ou dans une unité de gériatrie d'un hôpital n'est pas indiqué ;
+- d. l'objectif de la prise en charge est que le patient puisse de nouveau exploiter dans son environnement habituel les aptitudes disponibles avant le séjour hospitalier ;
+- e. un plan de soins avec les mesures en vue d'atteindre les objectifs conformes à la lettre d. est établi.
+
 ###### Art. 143g Conditions d'exploitation[^224]
 
 <sup>1</sup> L'organisation de soins à domicile doit disposer:
@@ -1791,9 +1799,19 @@ d'un système d'évaluation et d'amélioration de la qualité agréé par le dé
 
 ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose.
 
+<sup>2</sup> Pour être admis à pratiquer à la charge de l'assurance obligatoire des soins et bénéficier du versement par l'Etat de subventions destinées à couvrir la part résiduelle du coût des soins en application de la législation fédérale, une organisation de soins à domicile doit respecter par analogie les conditions posées par l'article 4, alinéa 1, lettres a, b, e et h, ainsi que par les articles 32a et suivants de la loi sur la planification et le financement des établissements sanitaires[^225] . Elle doit en outre bénéficier d'un mandat accordé par le département, sur la base des conditions suivantes :
+
+- a. capacité de répondre à la couverture des besoins, notamment du point de vue des soins, du champ géographique d'intervention et du type de patientèle ;
+- b. présence d'un dispositif d'admission, d'évaluation et de suivi des cas ;
+- c. mise en place d'une permanence en fonction des besoins ;
+- d. élaboration de modalités de collaboration avec les Centres médico-sociaux rattachés à l'Association vaudoise d'aide et de soins à domicile ainsi qu'avec les réseaux de soins ;
+- e. engagement à fournir des informations permettant à l'Etat de vérifier le respect de la législation, notamment concernant l'affectation conforme des ressources allouées et l'édiction de règles comptables et financières ;
+- f. engagement à autoriser l'Etat à s'assurer de la qualité de la prise en charge des personnes ;
+- g. capacité à fournir des "soins aigus et de transition" au sens de l'article143f.
+
 ## Section III Organisations d'ergothérapie
 
-###### Art. 143h Conditions d'exploitation[^225]
+###### Art. 143h Conditions d'exploitation[^226]
 
 <sup>1</sup> L'organisation d'ergothérapie doit être dirigée par un ergothérapeute au bénéfice d'une autorisation de pratiquer à titre dépendant ou indépendant.
 
@@ -1805,7 +1823,7 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 # Chapitre VIII Etablissements sanitaires
 
-###### Art. 144 Définition[^226]
+###### Art. 144 Définition[^227]
 
 <sup>1</sup> Sont considérées comme établissements sanitaires les installations servant à l'hébergement des personnes en vue de la conservation, de l'amélioration ou du rétablissement de leur santé, ainsi que les institutions dans lesquelles des soins sont dispensés à des personnes non hospitalisées, dans la mesure où le caractère thérapeutique des prestations fournies l'emporte sur tout autre aspect.
 
@@ -1817,9 +1835,9 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 ###### Art. 145 Autorisation de construire et de transformer
 
-<sup>1</sup> La construction, la reconstruction, la transformation ou l'agrandissement d'un établissement sanitaire doit faire l'objet d'une autorisation préalable du département; un règlement du Conseil d'Etat fixe les conditions[^227] . Demeure réservée la législation sur les constructions et l'aménagement du territoire[^228] .
+<sup>1</sup> La construction, la reconstruction, la transformation ou l'agrandissement d'un établissement sanitaire doit faire l'objet d'une autorisation préalable du département; un règlement du Conseil d'Etat fixe les conditions[^228] . Demeure réservée la législation sur les constructions et l'aménagement du territoire[^229] .
 
-###### Art. 146 Autorisation d'exploiter[^229]
+###### Art. 146 Autorisation d'exploiter[^230]
 
 <sup>1</sup> L'exploitation d'un établissement sanitaire est soumise à l'autorisation préalable du département.
 
@@ -1827,7 +1845,7 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>3</sup> Lorsque le requérant n'entend pas diriger lui-même l'établissement, il désigne un responsable de l'exploitation. Il en va de même lorsque le requérant est une personne morale.
 
-###### Art. 147 Conditions[^230]
+###### Art. 147 Conditions[^231]
 
 <sup>1</sup> Pour obtenir une autorisation d'exploiter, le requérant doit démontrer que :
 
@@ -1841,9 +1859,9 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>2</sup> Le requérant qui répond aux conditions susmentionnées reçoit une autorisation d'exploiter un établissement sanitaire de la part du département.
 
-<sup>3</sup> Le Conseil d'Etat[^227] règle les conditions d'octroi et d'exercice de l'autorisation.
+<sup>3</sup> Le Conseil d'Etat[^228] règle les conditions d'octroi et d'exercice de l'autorisation.
 
-###### Art. 148 Responsable de l'exploitation[^231]
+###### Art. 148 Responsable de l'exploitation[^232]
 
 <sup>1</sup> Le responsable de l'exploitation doit :
 
@@ -1860,19 +1878,19 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>4</sup> Le responsable d'exploitation qui répond aux conditions précitées reçoit une autorisation de diriger un établissement sanitaire.
 
-<sup>5</sup> Le Conseil d'Etat[^227] règle les conditions d'octroi et d'exercice de l'autorisation.
+<sup>5</sup> Le Conseil d'Etat[^228] règle les conditions d'octroi et d'exercice de l'autorisation.
 
 <sup>6</sup> L'autorisation peut être refusée si le requérant a été frappé d'interdiction de pratiquer pour manquements à ses devoirs professionnels.
 
-###### Art. 149[^232]
+###### Art. 149[^233]
 
 <sup>1</sup> Le responsable de l'exploitation dirige, personnellement et en fait, l'établissement sanitaire. Il met en place des conditions cadres permettant d'assurer la qualité et la sécurité des soins. Il veille au respect des exigences légales.
 
 <sup>2</sup> En collaboration avec le médecin responsable, il est tenu d'annoncer au médecin cantonal tout décès ou événement grave intervenu dans le cadre de l'établissement et susceptible d'engager sa responsabilité ou celle d'une personne exerçant ou ayant exercé une profession de la présente loi.
 
-<sup>3</sup> Le Conseil d'Etat[^227] précise les conditions d'application de cette disposition.
+<sup>3</sup> Le Conseil d'Etat[^228] précise les conditions d'application de cette disposition.
 
-###### Art. 149a Responsabilité médicale[^233]
+###### Art. 149a Responsabilité médicale[^234]
 
 <sup>1</sup> La responsabilité médicale de l'établissement sanitaire est assumée par un médecin autorisé à pratiquer dans le canton de Vaud et choisi parmi les médecins ayant une activité régulière dans l'établissement.
 
@@ -1888,7 +1906,7 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>7</sup> Le règlement précise les exigences en matière de formation et les conditions d'exercice de la fonction.
 
-###### Art. 149b Responsabilité infirmière[^234]
+###### Art. 149b Responsabilité infirmière[^235]
 
 <sup>1</sup> Les soins infirmiers délivrés dans les établissements sanitaires sont placés sous la responsabilité d'une infirmière responsable qui organise le service infirmier et veille à ce que l'activité infirmière soit conforme à la législation et aux bonnes pratiques. Elle garantit la qualité, la coordination et le développement des soins dispensés dans l'établissement.
 
@@ -1898,11 +1916,11 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>4</sup> Le règlement précise les exigences en matière de formation et les conditions d'exercice de la fonction.
 
-###### Art. 150 Publicité[^235]
+###### Art. 150 Publicité[^236]
 
-<sup>1</sup> Le Conseil d'Etat[^227] réglemente la publicité directe ou indirecte des établissements sanitaires dans le sens prévu à l'article 82, alinéas 1 et 2.
+<sup>1</sup> Le Conseil d'Etat[^228] réglemente la publicité directe ou indirecte des établissements sanitaires dans le sens prévu à l'article 82, alinéas 1 et 2.
 
-###### Art. 151 Surveillance et inspection[^236]
+###### Art. 151 Surveillance et inspection[^237]
 
 <sup>1</sup> Le département est habilité à procéder, avec ou sans préavis, à l'inspection des établissements, notamment pour contrôler la qualité et la sécurité des prestations fournies aux patients et aux résidents.
 
@@ -1910,7 +1928,7 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>3</sup> Elles peuvent entendre le personnel ainsi que les patients ou résidents. Elles ont accès aux dossiers de ces derniers sous réserve de leur consentement lorsqu'ils ont leur capacité de discernement.
 
-###### Art. 151a Retrait de l'autorisation[^237]
+###### Art. 151a Retrait de l'autorisation[^238]
 
 <sup>1</sup> L'autorisation d'exploiter ou de diriger peut être retirée, en partie ou en totalité, pour une durée déterminée ou indéterminée, ou encore assortie de conditions, si une ou plusieurs conditions requises pour son octroi ne sont pas ou plus remplies.
 
@@ -1918,15 +1936,15 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>3</sup> Les articles 184 et suivants sont réservés.
 
-###### Art. 151b …[^238]
+###### Art. 151b …[^239]
 
-###### Art. 151c[^239]
+###### Art. 151c[^240]
 
 <sup>1</sup> Le Conseil d'Etat réglemente la procédure des mesures prévues aux articles 151, 151a et 151b.
 
 ## Section II Etablissements apparentés de droit privé
 
-###### Art. 152 Définition[^240]
+###### Art. 152 Définition[^241]
 
 <sup>1</sup> Sont considérées comme apparentées aux établissements sanitaires les institutions dans lesquelles des prestations à caractère médical sans effet thérapeutique direct ou des prescriptions d'hygiène préventive sont dispensées ou sont effectuées notamment les laboratoires d'analyses médicales humaines et vétérinaires ainsi que les instituts de radiologie.
 
@@ -1934,11 +1952,11 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>3</sup> Le Conseil d'Etat établit la liste des établissements apparentés.
 
-###### Art. 153[^241]
+###### Art. 153[^242]
 
-<sup>1</sup> La création, l'exploitation, l'agrandissement et la transformation d'un établissement apparenté sont soumis à l'autorisation du département. Le règlement[^242] fixe les conditions qui régissent la création et l'exploitation de l'établissement apparenté.
+<sup>1</sup> La création, l'exploitation, l'agrandissement et la transformation d'un établissement apparenté sont soumis à l'autorisation du département. Le règlement[^243] fixe les conditions qui régissent la création et l'exploitation de l'établissement apparenté.
 
-###### Art. 153a[^243]
+###### Art. 153a[^244]
 
 <sup>1</sup> Sont considérés comme laboratoires indépendants d'analyses pour la médecine humaine les laboratoires mandatés par d'autres fournisseurs de prestations et qui font d'autres analyses que celles effectuées dans le cadre des soins de base au sens de la législation fédérale sur l'assurance-maladie.
 
@@ -1948,13 +1966,13 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>4</sup> Le directeur peut diriger plus d'un laboratoire, mais au maximum trois. Dans ce cas, il désigne un remplaçant dans chaque laboratoire.
 
-###### Art. 154 Sanctions[^244]
+###### Art. 154 Sanctions[^245]
 
 <sup>1</sup> Les articles 151, 151a et 151b sont applicables par analogie.
 
-## Section III Etablissements et instituts sanitaires cantonaux[^245]
+## Section III Etablissements et instituts sanitaires cantonaux[^246]
 
-###### Art. 155 Définition[^246]
+###### Art. 155 Définition[^247]
 
 <sup>1</sup> Les établissements et instituts sanitaires cantonaux sont des établissements sanitaires, au sens des articles 144 et 152, ainsi que des instituts scientifiques créés et exploités par l'Etat. Ils sont placés sous l'autorité du département.
 
@@ -1968,39 +1986,39 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>1</sup> Le Conseil d'Etat peut conclure avec des institutions publiques ou privées des conventions portant sur l'enseignement, la recherche, les soins ou d'autres prestations.
 
-###### Art. 158 …[^247]
+###### Art. 158 …[^248]
 
-###### Art. 159 …[^248]
+###### Art. 159 …[^249]
 
-# Chapitre IX ...[^249]
+# Chapitre IX ...[^250]
 
-###### Art. 160 …[^250]
+###### Art. 160 …[^251]
 
-###### Art. 161 …[^251]
+###### Art. 161 …[^252]
 
-###### Art. 162 …[^252]
+###### Art. 162 …[^253]
 
-###### Art. 163 …[^253]
+###### Art. 163 …[^254]
 
-###### Art. 164 …[^254]
+###### Art. 164 …[^255]
 
-###### Art. 165 …[^255]
+###### Art. 165 …[^256]
 
-# Chapitre X Produits thérapeutiques[^256]
+# Chapitre X Produits thérapeutiques[^257]
 
-###### Art. 166 …[^257]
+###### Art. 166 …[^258]
 
-###### Art. 166a Produits thérapeutiques[^258]
+###### Art. 166a Produits thérapeutiques[^259]
 
-<sup>1</sup> La législation fédérale[^259] sur les produits thérapeutiques est applicable.
+<sup>1</sup> La législation fédérale[^260] sur les produits thérapeutiques est applicable.
 
-###### Art. 167 …[^260]
+###### Art. 167 …[^261]
 
-###### Art. 168 …[^261]
+###### Art. 168 …[^262]
 
-###### Art. 169 Autorisation de fabrication[^262]
+###### Art. 169 Autorisation de fabrication[^263]
 
-<sup>1</sup> La fabrication de médicaments dans une pharmacie pour sa propre clientèle dans les limites fixées par la législation fédérale[^259] est soumise à autorisation du département.
+<sup>1</sup> La fabrication de médicaments dans une pharmacie pour sa propre clientèle dans les limites fixées par la législation fédérale[^260] est soumise à autorisation du département.
 
 <sup>2</sup> …
 
@@ -2010,25 +2028,25 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>5</sup> Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation.
 
-###### Art. 169a Sang et produits sanguins[^263]
+###### Art. 169a Sang et produits sanguins[^264]
 
 <sup>1</sup> Le stockage de sang et des produits sanguins est soumis à autorisation du département.
 
 <sup>2</sup> Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation.
 
-###### Art. 169b Surveillance et inspections[^264]
+###### Art. 169b Surveillance et inspections[^265]
 
 <sup>1</sup> Le service en charge de la santé publique est chargé de la surveillance et des inspections.
 
-###### Art. 169c Commerce de moyens et appareils thérapeutiques[^265]
+###### Art. 169c Commerce de moyens et appareils thérapeutiques[^266]
 
 <sup>1</sup> Le commerce de moyens et appareils thérapeutiques et diagnostic peut être soumis à autorisation du département.
 
 <sup>2</sup> Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation.
 
-###### Art. 170 …[^266]
+###### Art. 170 …[^267]
 
-###### Art. 171 Autorisation de mise sur le marché[^267]
+###### Art. 171 Autorisation de mise sur le marché[^268]
 
 <sup>1</sup> Les médicaments fabriqués dans une pharmacie ou une droguerie pour leur propre clientèle dans les limites fixées par la législation fédérale et cantonale conformément à l'article 169, alinéa 1 doivent obtenir une autorisation de mise sur le marché du département.
 
@@ -2038,23 +2056,23 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>4</sup> Le Conseil d'Etat fixe les conditions d'octroi et la procédure d'autorisation de mise sur le marché.
 
-###### Art. 172 …[^268]
+###### Art. 172 …[^269]
 
-###### Art. 173 …[^269]
+###### Art. 173 …[^270]
 
-###### Art. 174 …[^270]
+###### Art. 174 …[^271]
 
-###### Art. 175 Mise dans le commerce[^271]
+###### Art. 175 Mise dans le commerce[^272]
 
 <sup>1</sup> …
 
 <sup>2</sup> Lorsqu'un motif de santé publique le justifie, le département peut limiter ou interdire la mise dans le commerce de médicaments ou d'associations de médicaments, ainsi que leur prescription.
 
-###### Art. 176[^272]
+###### Art. 176[^273]
 
-<sup>1</sup> Le Conseil d'Etat réglemente[^273] la remise des médicaments vétérinaires par les médecins-vétérinaires.
+<sup>1</sup> Le Conseil d'Etat réglemente[^274] la remise des médicaments vétérinaires par les médecins-vétérinaires.
 
-###### Art. 177[^274]
+###### Art. 177[^275]
 
 <sup>1</sup> Lorsque les circonstances locales rendent l'approvisionnement en médicaments particulièrement difficile, le département peut accorder, à titre temporaire, à un médecin l'autorisation de dispenser des médicaments.
 
@@ -2068,13 +2086,13 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>1</sup> Lorsque cette mesure s'impose dans l'intérêt général de la santé publique, notamment en cas d'épidémie ou d'épizootie, ou de danger d'épidémie ou d'épizootie, le département peut, sur décision du Conseil d'Etat et après avoir requis le préavis du Conseil de santé, se procurer directement auprès des fabricants, des grossistes ou des pharmaciens, et distribuer en vue de leur application les vaccins, sérums et médicaments. Le département, sur préavis du Conseil de santé, décide dans chaque cas particulier des modalités d'exécution.
 
-###### Art. 179 Revente[^275]
+###### Art. 179 Revente[^276]
 
-<sup>1</sup> Il est interdit aux fabricants ou grossistes, aux pharmaciens et aux droguistes de fournir à un revendeur les médicaments ou appareils thérapeutiques que ce dernier n'a pas le droit de revendre aux termes de la présente loi ou de la législation fédérale sur les produits thérapeutiques[^259] .
+<sup>1</sup> Il est interdit aux fabricants ou grossistes, aux pharmaciens et aux droguistes de fournir à un revendeur les médicaments ou appareils thérapeutiques que ce dernier n'a pas le droit de revendre aux termes de la présente loi ou de la législation fédérale sur les produits thérapeutiques[^260] .
 
 # Chapitre XI Mesures préparatoires et mesures sanitaires d'urgence
 
-###### Art. 180 Principes généraux[^276]
+###### Art. 180 Principes généraux[^277]
 
 <sup>1</sup> Le Conseil d'Etat prend les mesures préparatoires nécessaires pour faire face à des événements exceptionnels exigeant notamment l'engagement de moyens extraordinaires sur le plan sanitaire.
 
@@ -2082,9 +2100,9 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>3</sup> Tout organisateur de manifestation importante comportant des risques sanitaires doit mettre en place, à ses frais, une infrastructure adéquate et prendre les mesures nécessaires à la sécurité sanitaire de l'événement. Ces mesures doivent être validées par le service en charge de la santé publique qui en fixe les conditions.
 
-###### Art. 181 …[^277]
+###### Art. 181 …[^278]
 
-###### Art. 182 Application[^278]
+###### Art. 182 Application[^279]
 
 <sup>1</sup> Pour l'application du service sanitaire arrêté dans le cadre du concept protection de la population, le Conseil d'Etat peut notamment :
 
@@ -2092,37 +2110,37 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 - b. suspendre le libre choix du médecin et de l'établissement sanitaire ;
 - c. contraindre les établissements sanitaires de droit public et de droit privé à mettre en place un dispositif propre à accueillir et à traiter les patients qui leur sont confiés par des organes de conduite.
 
-###### Art. 183 Prise en charge des urgences préhospitalières[^279]
+###### Art. 183 Prise en charge des urgences préhospitalières[^280]
 
 <sup>1</sup> Le Conseil d'Etat réglemente l'organisation et l'exploitation des services assurant la prise en charge des urgences préhospitalières[^200] . Ces dernières sont gérées par une Centrale d'appels sanitaires d'urgence.
 
 <sup>2</sup> Il met en place un dispositif cantonal dont les modalités de fonctionnement sont fixées dans le règlement. L'Etat participe à son financement.
 
-###### Art. 183a Service de garde[^280]
+###### Art. 183a Service de garde[^281]
 
 <sup>1</sup> Le département vérifie qu'une garde assurée par les professions médicales est mise en place. Il peut en confier l'organisation à des instances privées.
 
 # Chapitre XII Dispositions pénales et mesures d'exécution
 
-###### Art. 184 Infractions[^281]
+###### Art. 184 Infractions[^282]
 
 <sup>1</sup> Quiconque enfreint la présente loi ou une de ses dispositions d'exécution est passible d'une amende de Fr. 500.- à Fr. 200'000.-.
 
-###### Art. 185 Usage indu d'un titre[^282]
+###### Art. 185 Usage indu d'un titre[^283]
 
 <sup>1</sup> Est passible d'une amende de Fr. 500.- à Fr. 100'000.- quiconque se donne indûment pour titulaire de l'une des professions relevant de la présente loi ou porte à cet égard un titre de nature à induire le public en erreur.
 
-###### Art. 186 Exercice illégal d'une profession de la santé[^283]
+###### Art. 186 Exercice illégal d'une profession de la santé[^284]
 
 <sup>1</sup> Est passible d'une amende de Fr. 500.- à Fr. 200'000.- quiconque, sans droit, fait acte de médecin, de médecin-vétérinaire, de médecin-dentiste, de pharmacien ou exerce l'une des autres professions relevant de la présente loi.
 
 <sup>2</sup> Lorsque le prévenu aura agi en cédant à un mobile honorable et que son acte n'aura produit aucun résultat dommageable, il pourra être exempté de toute peine.
 
-###### Art. 187 Complicité, tentative et instigation[^284]
+###### Art. 187 Complicité, tentative et instigation[^285]
 
 <sup>1</sup> La complicité, la tentative et l'instigation d'une infraction à la présente loi ou à l'une de ses dispositions d'exécution sont punissables.
 
-###### Art. 188 Mesures spéciales[^285]
+###### Art. 188 Mesures spéciales[^286]
 
 <sup>1</sup> Indépendamment des peines prévues aux articles qui précèdent, l'autorité saisie d'une infraction peut ordonner toute mesure propre à faire cesser l'état de fait contraire au droit ; elle peut notamment ordonner le séquestre, la confiscation ou même la destruction des choses qui font l'objet de l'infraction ou qui ont servi à la commettre. Elle peut ordonner la publication du prononcé ou du jugement aux frais de la personne condamnée.
 
@@ -2134,9 +2152,9 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 ###### Art. 190 Procédure
 
-<sup>1</sup> La poursuite et la répression des contraventions à la présente loi, ainsi qu'aux arrêtés et règlements d'application, ont lieu conformément à la loi sur les contraventions[^286] .
+<sup>1</sup> La poursuite et la répression des contraventions à la présente loi, ainsi qu'aux arrêtés et règlements d'application, ont lieu conformément à la loi sur les contraventions[^287] .
 
-###### Art. 191 Sanctions administratives[^287]
+###### Art. 191 Sanctions administratives[^288]
 
 <sup>1</sup> Lorsqu'une personne n'observe pas la présente loi ou ses dispositions d'application, lorsqu'elle a fait l'objet d'une condamnation pour un crime ou un délit, lorsqu'elle est convaincue d'immoralité ou de procédés frauduleux ou lorsqu'elle fait preuve dans l'exercice de sa profession de négligence, de résistance aux ordres de l'autorité ou d'incapacité, le département peut lui infliger les sanctions administratives suivantes :
 
@@ -2153,7 +2171,7 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>4</sup> Le droit fédéral est réservé.
 
-###### Art. 191a Mesures provisionnelles[^288]
+###### Art. 191a Mesures provisionnelles[^289]
 
 <sup>1</sup> En cas d'urgence, le département peut en tout temps prendre les mesures propres à prévenir ou faire cesser un état de fait contraire à la présente loi ou menaçant la sécurité des patients ou le respect de leurs droits fondamentaux. Il peut notamment suspendre ou retirer provisoirement à son titulaire une autorisation de pratiquer, de diriger ou d'exploiter ou la qualité de responsable.
 
@@ -2161,11 +2179,11 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>3</sup> En cas de besoin, le département peut requérir l'intervention de la force publique.
 
-###### Art. 191b[^289]
+###### Art. 191b[^290]
 
-<sup>1</sup> Le Conseil d'Etat[^290] réglemente la procédure des mesures prévues aux articles 191 et 191a.
+<sup>1</sup> Le Conseil d'Etat[^291] réglemente la procédure des mesures prévues aux articles 191 et 191a.
 
-###### Art. 192 Procédure[^291]
+###### Art. 192 Procédure[^292]
 
 <sup>1</sup> La poursuite conduisant au prononcé d'une sanction administrative se prescrit par 2 ans à compter de la date à laquelle le département a eu connaissance des faits incriminés.
 
@@ -2175,11 +2193,11 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>4</sup> Si le fait incriminé constitue un acte réprimé par le droit pénal le délai de prescription plus long prévu par le droit pénal s'applique.
 
-###### Art. 192a Expropriation[^292]
+###### Art. 192a Expropriation[^293]
 
 <sup>1</sup> Les droits nécessaires à la construction et à l'exploitation rationnelle d'un établissement sanitaire d'intérêt public peuvent être acquis par voie d'expropriation.
 
-###### Art. 193 …[^293]
+###### Art. 193 …[^294]
 
 # Chapitre XIII Dispositions transitoires et finales
 
@@ -2189,11 +2207,11 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 <sup>2</sup> Elles n'en sont pas moins tenues de se conformer aux autres exigences de la présente loi ainsi qu'à ses dispositions d'application. Exceptionnellement, le département peut accorder un délai à qui en établit la nécessité.
 
-###### Art. 195 …[^294]
+###### Art. 195 …[^295]
 
-###### Art. 196 …[^295]
+###### Art. 196 …[^296]
 
-###### Art. 197[^296]
+###### Art. 197[^297]
 
 <sup>1</sup> Les opticiens exerçant leur profession conformément au droit applicable avant l'entrée en vigueur de la présente loi peuvent assumer ou continuer d'assumer la responsabilité d'un commerce d'optique sans être au bénéfice de la formation prévue par l'article 135.
 
@@ -2215,7 +2233,7 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 
 ###### Art. 199
 
-<sup>1</sup> Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les arrêtés ou règlements édictés par le Conseil d'Etat en application des lois du 4 septembre 1928[^297] et du 9 décembre 1952 sur l'organisation sanitaire[^298] demeureront en vigueur jusqu'à leur remplacement par de nouvelles dispositions.
+<sup>1</sup> Pour autant qu'ils n'entrent pas en conflit avec la présente loi, les arrêtés ou règlements édictés par le Conseil d'Etat en application des lois du 4 septembre 1928[^298] et du 9 décembre 1952 sur l'organisation sanitaire[^299] demeureront en vigueur jusqu'à leur remplacement par de nouvelles dispositions.
 
 ###### Art. 200
 
@@ -2445,89 +2463,89 @@ ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose
 [^220]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143c; entrée en vigueur au 01.01.1998) / Modif. 33 du 14.11.2017 (Introduction Art. 5a; entrée en vigueur au 01.02.2018; Introduction Art. 7, Al. 3,4; entrée en vigueur au 01.02.2018; Introduction Art. 10, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 13, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 70b; entrée en vigueur au 01.02.2018; Introduction Art. 72a; entrée en vigueur au 01.02.2018; Introduction Art. 75, Al. 3bis, 3 ter; entrée en vigueur au 01.02.2018; Introduction Art. 76, Al. 4bis; entrée en vigueur au 01.02.2018; Introduction Art. 82, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 84, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 86, Al. 4bis, 4ter; entrée en vigueur au 01.02.2018; Introduction Art. 93, Al. 1bis, 2bis, 3bis, 3ter; entrée en vigueur au 01.02.2018; Introduction Art. 110, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 113, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 117a; entrée en vigueur au 01.02.2018; Introduction Art. 122c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122e, Al. 7,8; entrée en vigueur au 01.02.2018; Introduction Art. 122h, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122i, Al. 5; entrée en vigueur au 01.02.2018; Introduction Art. 123a, Al. 9; entrée en vigueur au 01.02.2018; Introduction Art. 124, Al. 5,6; entrée en vigueur au 01.02.2018; Introduction Art. 124b; entrée en vigueur au 01.02.2018; Introduction Art. 125a, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 127, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 129a; entrée en vigueur au 01.02.2018; Introduction Art. 134, Al. 3bis; entrée en vigueur au 01.02.2018; Introduction Art. 143b, Al. 2; entrée en vigueur au 01.02.2018; Modification Al. 1; entrée en vigueur au 01.02.2018; Introduction Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 143i; entrée en vigueur au 01.02.2018; Introduction Art. 143j; entrée en vigueur au 01.02.2018; Introduction Art. 152, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 155a; entrée en vigueur au 01.02.2018; Introduction Art. 183, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 191, Al. 1bis, 3bis, 5; entrée en vigueur au 01.02.2018; Introduction Art. 191a, Al. 4-6; entrée en vigueur au 01.02.2018; Introduction Art. 199b; entrée en vigueur au 01.02.2018)
 [^221]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143d; entrée en vigueur au 01.01.1998)
 [^222]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143e; entrée en vigueur au 01.01.1998)
-[^223]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143f; entrée en vigueur au 01.01.1998) / Modif. 28 du 17.05.2011 (Introduction Al. 3; entrée en vigueur au 01.10.2011; Introduction Art. 143g, Al. 2; entrée en vigueur au 01.10.2011)
-[^224]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143g; entrée en vigueur au 01.01.1998) / Modif. 28 du 17.05.2011 (Introduction Art. 143f, Al. 3; entrée en vigueur au 01.10.2011; Introduction Al. 2; entrée en vigueur au 01.10.2011)
-[^225]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143h; entrée en vigueur au 01.01.1998) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
-[^226]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 144; entrée en vigueur au 01.01.1988) / Modif. 5 du 11.12.1991 (Abrogation Al. 2; entrée en vigueur au 01.01.1992) / Modif. 26 du 17.03.2009 (Introduction Al. 3; entrée en vigueur au 01.06.2009)
-[^227]: Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés de droit privé dans le Canton de Vaud ( BLV 810.03.1)
-[^228]: Voir art. 103 ss de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11) et le règlement d'application du 19.09.1986 (BLV 700.11.1)
-[^229]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1,3; entrée en vigueur au 01.06.2009)
-[^230]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1 d; entrée en vigueur au 01.01.2003; Introduction Al. 3; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Introduction Al. 2-3; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Introduction Art. 15a, Al. 8bis; entrée en vigueur au 01.01.2015; Introduction Art. 15g, Al. 3bis, 3ter; entrée en vigueur au 01.01.2015; Introduction Art. 75a; entrée en vigueur au 01.01.2015; Introduction Art. 76, Al. 6; entrée en vigueur au 01.01.2015; Introduction Art. 76a; entrée en vigueur au 01.07.2015; Introduction Art. 78a; entrée en vigueur au 01.01.2015; Introduction Art. 91a, Al. 2-7; entrée en vigueur au 01.01.2015; Introduction Art. 91b; entrée en vigueur au 01.01.2015; Introduction Art. 111, Al. 2,3; entrée en vigueur au 01.01.2015; Introduction Al. 1 bbis; entrée en vigueur au 01.01.2015; Introduction Art. 199a; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Introduction Art. 5a; entrée en vigueur au 01.02.2018; Introduction Art. 7, Al. 3,4; entrée en vigueur au 01.02.2018; Introduction Art. 10, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 13, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 70b; entrée en vigueur au 01.02.2018; Introduction Art. 72a; entrée en vigueur au 01.02.2018; Introduction Art. 75, Al. 3bis, 3 ter; entrée en vigueur au 01.02.2018; Introduction Art. 76, Al. 4bis; entrée en vigueur au 01.02.2018; Introduction Art. 82, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 84, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 86, Al. 4bis, 4ter; entrée en vigueur au 01.02.2018; Introduction Art. 93, Al. 1bis, 2bis, 3bis, 3ter; entrée en vigueur au 01.02.2018; Introduction Art. 110, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 113, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 117a; entrée en vigueur au 01.02.2018; Introduction Art. 122c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122e, Al. 7,8; entrée en vigueur au 01.02.2018; Introduction Art. 122h, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122i, Al. 5; entrée en vigueur au 01.02.2018; Introduction Art. 123a, Al. 9; entrée en vigueur au 01.02.2018; Introduction Art. 124, Al. 5,6; entrée en vigueur au 01.02.2018; Introduction Art. 124b; entrée en vigueur au 01.02.2018; Introduction Art. 125a, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 127, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 129a; entrée en vigueur au 01.02.2018; Introduction Art. 134, Al. 3bis; entrée en vigueur au 01.02.2018; Introduction Art. 143b, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 143c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 143i; entrée en vigueur au 01.02.2018; Introduction Art. 143j; entrée en vigueur au 01.02.2018; Modification Al. 1; entrée en vigueur au 01.02.2018; Introduction Art. 152, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 155a; entrée en vigueur au 01.02.2018; Introduction Art. 183, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 191, Al. 1bis, 3bis, 5; entrée en vigueur au 01.02.2018; Introduction Art. 191a, Al. 4-6; entrée en vigueur au 01.02.2018; Introduction Art. 199b; entrée en vigueur au 01.02.2018)
-[^231]: Historique: Modif. 13 du 19.03.2002 (Introduction Al. 3,4; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-2,4; entrée en vigueur au 01.06.2009; Abrogation Al. 3; entrée en vigueur au 01.06.2009; Introduction Al. 5-6; entrée en vigueur au 01.06.2009)
-[^232]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Introduction Al. 2-3; entrée en vigueur au 01.06.2009)
-[^233]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 149a; entrée en vigueur au 01.01.2003)
-[^234]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 149b; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-3; entrée en vigueur au 01.06.2009; Introduction Al. 4; entrée en vigueur au 01.06.2009)
-[^235]: Historique: Modif. 4 du 21.05.1991 (Modification Art. 150; entrée en vigueur au 26.07.1991) / Modif. 26 du 17.03.2009 (Modification Art. 150; entrée en vigueur au 01.06.2009)
-[^236]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 151; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Art. 151; entrée en vigueur au 01.06.2009)
-[^237]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 151a; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Art. 151a; entrée en vigueur au 01.06.2009)
-[^238]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 151b; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Abrogation Art. 151b; entrée en vigueur au 01.06.2009)
-[^239]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 151c; entrée en vigueur au 01.01.2003)
-[^240]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1,3; entrée en vigueur au 01.01.1988) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Introduction Art. 5a; entrée en vigueur au 01.02.2018; Introduction Art. 7, Al. 3,4; entrée en vigueur au 01.02.2018; Introduction Art. 10, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 13, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 70b; entrée en vigueur au 01.02.2018; Introduction Art. 72a; entrée en vigueur au 01.02.2018; Introduction Art. 75, Al. 3bis, 3 ter; entrée en vigueur au 01.02.2018; Introduction Art. 76, Al. 4bis; entrée en vigueur au 01.02.2018; Introduction Art. 82, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 84, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 86, Al. 4bis, 4ter; entrée en vigueur au 01.02.2018; Introduction Art. 93, Al. 1bis, 2bis, 3bis, 3ter; entrée en vigueur au 01.02.2018; Introduction Art. 110, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 113, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 117a; entrée en vigueur au 01.02.2018; Introduction Art. 122c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122e, Al. 7,8; entrée en vigueur au 01.02.2018; Introduction Art. 122h, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122i, Al. 5; entrée en vigueur au 01.02.2018; Introduction Art. 123a, Al. 9; entrée en vigueur au 01.02.2018; Introduction Art. 124, Al. 5,6; entrée en vigueur au 01.02.2018; Introduction Art. 124b; entrée en vigueur au 01.02.2018; Introduction Art. 125a, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 127, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 129a; entrée en vigueur au 01.02.2018; Introduction Art. 134, Al. 3bis; entrée en vigueur au 01.02.2018; Introduction Art. 143b, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 143c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 143i; entrée en vigueur au 01.02.2018; Introduction Art. 143j; entrée en vigueur au 01.02.2018; Introduction Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 155a; entrée en vigueur au 01.02.2018; Introduction Art. 183, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 191, Al. 1bis, 3bis, 5; entrée en vigueur au 01.02.2018; Introduction Art. 191a, Al. 4-6; entrée en vigueur au 01.02.2018; Introduction Art. 199b; entrée en vigueur au 01.02.2018)
-[^241]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 153; entrée en vigueur au 01.01.1988)
-[^242]: Voir règlement du 05.03.1986 sur les laboratoires d'analyses pour la médecine humaine (BLV 812.05.1)
-[^243]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 153a; entrée en vigueur au 01.01.2003)
-[^244]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 154; entrée en vigueur au 01.01.2003)
-[^245]: Historique: Modif. 33 du 14.11.2017 (Modification ; entrée en vigueur au 01.02.2018)
-[^246]: Historique: Modif. 6 du 16.11.1993 (Abrogation Al. 2; entrée en vigueur au 01.01.1995) / Modif. 33 du 14.11.2017 (Introduction Art. 5a; entrée en vigueur au 01.02.2018; Introduction Art. 7, Al. 3,4; entrée en vigueur au 01.02.2018; Introduction Art. 10, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 13, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 70b; entrée en vigueur au 01.02.2018; Introduction Art. 72a; entrée en vigueur au 01.02.2018; Introduction Art. 75, Al. 3bis, 3 ter; entrée en vigueur au 01.02.2018; Introduction Art. 76, Al. 4bis; entrée en vigueur au 01.02.2018; Introduction Art. 82, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 84, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 86, Al. 4bis, 4ter; entrée en vigueur au 01.02.2018; Introduction Art. 93, Al. 1bis, 2bis, 3bis, 3ter; entrée en vigueur au 01.02.2018; Introduction Art. 110, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 113, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 117a; entrée en vigueur au 01.02.2018; Introduction Art. 122c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122e, Al. 7,8; entrée en vigueur au 01.02.2018; Introduction Art. 122h, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122i, Al. 5; entrée en vigueur au 01.02.2018; Introduction Art. 123a, Al. 9; entrée en vigueur au 01.02.2018; Introduction Art. 124, Al. 5,6; entrée en vigueur au 01.02.2018; Introduction Art. 124b; entrée en vigueur au 01.02.2018; Introduction Art. 125a, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 127, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 129a; entrée en vigueur au 01.02.2018; Introduction Art. 134, Al. 3bis; entrée en vigueur au 01.02.2018; Introduction Art. 143b, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 143c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 143i; entrée en vigueur au 01.02.2018; Introduction Art. 143j; entrée en vigueur au 01.02.2018; Introduction Art. 152, Al. 2bis; entrée en vigueur au 01.02.2018; Modification Al. t; entrée en vigueur au 01.02.2018; Introduction Art. 155a; entrée en vigueur au 01.02.2018; Introduction Art. 183, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 191, Al. 1bis, 3bis, 5; entrée en vigueur au 01.02.2018; Introduction Art. 191a, Al. 4-6; entrée en vigueur au 01.02.2018; Introduction Art. 199b; entrée en vigueur au 01.02.2018)
-[^247]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 2; entrée en vigueur au 01.01.1988) / Modif. 4 du 21.05.1991 (Modification Al. 1; entrée en vigueur au 26.07.1991) / Modif. 6 du 16.11.1993 (Abrogation Art. 158; entrée en vigueur au 01.01.1995)
-[^248]: Historique: Modif. 6 du 16.11.1993 (Abrogation Art. 159; entrée en vigueur au 01.01.1995)
-[^249]: Historique: Modif. 26 du 17.03.2009 (Abrogation ; entrée en vigueur au 01.06.2009)
-[^250]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 160; entrée en vigueur au 01.06.2009)
-[^251]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 161; entrée en vigueur au 01.06.2009)
-[^252]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 162; entrée en vigueur au 01.06.2009)
-[^253]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 163; entrée en vigueur au 01.06.2009)
-[^254]: Historique: Modif. 24 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 26 du 17.03.2009 (Abrogation Art. 164; entrée en vigueur au 01.06.2009)
-[^255]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 165; entrée en vigueur au 01.06.2009)
-[^256]: Historique: Modif. 26 du 17.03.2009 (Modification ; entrée en vigueur au 01.06.2009)
-[^257]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 166; entrée en vigueur au 01.06.2009)
-[^258]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 166a; entrée en vigueur au 01.06.2009)
-[^259]: Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-[^260]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 167; entrée en vigueur au 01.06.2009)
-[^261]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 168; entrée en vigueur au 01.06.2009)
-[^262]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009; Introduction Al. 3-5; entrée en vigueur au 01.06.2009)
-[^263]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 169a; entrée en vigueur au 01.06.2009)
-[^264]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 169b; entrée en vigueur au 01.06.2009)
-[^265]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 169c; entrée en vigueur au 01.06.2009)
-[^266]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 170; entrée en vigueur au 01.06.2009)
-[^267]: Historique: Modif. 4 du 21.05.1991 (Abrogation Al. 3; entrée en vigueur au 26.07.1991) / Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009; Introduction Al. 4; entrée en vigueur au 01.06.2009)
-[^268]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 172; entrée en vigueur au 01.06.2009)
-[^269]: Historique: Modif. 13 du 19.03.2002 (Abrogation Art. 173; entrée en vigueur au 01.01.2003)
-[^270]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 174; entrée en vigueur au 01.06.2009)
-[^271]: Historique: Modif. 9 du 20.05.1997 (Modification Art. 175; entrée en vigueur au 22.07.1997) / Modif. 24 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 26 du 17.03.2009 (Modification Al. t,2; entrée en vigueur au 01.06.2009; Abrogation Al. 1; entrée en vigueur au 01.06.2009)
-[^272]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 176; entrée en vigueur au 01.06.2009)
-[^273]: Règlement du 12.05.2010 sur la remise des médicaments vétérinaires ( BLV 812.07.1)
-[^274]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Introduction Al. 3-4; entrée en vigueur au 01.06.2009)
-[^275]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 179; entrée en vigueur au 01.06.2009)
-[^276]: Historique: Modif. 16 du 23.11.2004 (Modification Al. 2; entrée en vigueur au 01.02.2005) / Modif. 26 du 17.03.2009 (Introduction Al. 3; entrée en vigueur au 01.06.2009)
-[^277]: Historique: Modif. 16 du 23.11.2004 (Abrogation Art. 181; entrée en vigueur au 01.02.2005)
-[^278]: Historique: Modif. 16 du 23.11.2004 (Modification Al. 1 a; entrée en vigueur au 01.02.2005) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
-[^279]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 183; entrée en vigueur au 01.09.2002) / Modif. 33 du 14.11.2017 (Introduction Art. 5a; entrée en vigueur au 01.02.2018; Introduction Art. 7, Al. 3,4; entrée en vigueur au 01.02.2018; Introduction Art. 10, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 13, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 70b; entrée en vigueur au 01.02.2018; Introduction Art. 72a; entrée en vigueur au 01.02.2018; Introduction Art. 75, Al. 3bis, 3 ter; entrée en vigueur au 01.02.2018; Introduction Art. 76, Al. 4bis; entrée en vigueur au 01.02.2018; Introduction Art. 82, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 84, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 86, Al. 4bis, 4ter; entrée en vigueur au 01.02.2018; Introduction Art. 93, Al. 1bis, 2bis, 3bis, 3ter; entrée en vigueur au 01.02.2018; Introduction Art. 110, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 113, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 117a; entrée en vigueur au 01.02.2018; Introduction Art. 122c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122e, Al. 7,8; entrée en vigueur au 01.02.2018; Introduction Art. 122h, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122i, Al. 5; entrée en vigueur au 01.02.2018; Introduction Art. 123a, Al. 9; entrée en vigueur au 01.02.2018; Introduction Art. 124, Al. 5,6; entrée en vigueur au 01.02.2018; Introduction Art. 124b; entrée en vigueur au 01.02.2018; Introduction Art. 125a, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 127, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 129a; entrée en vigueur au 01.02.2018; Introduction Art. 134, Al. 3bis; entrée en vigueur au 01.02.2018; Introduction Art. 143b, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 143c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 143i; entrée en vigueur au 01.02.2018; Introduction Art. 143j; entrée en vigueur au 01.02.2018; Introduction Art. 152, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 155a; entrée en vigueur au 01.02.2018; Modification Al. t,1,2; entrée en vigueur au 01.02.2018; Introduction Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 191, Al. 1bis, 3bis, 5; entrée en vigueur au 01.02.2018; Introduction Art. 191a, Al. 4-6; entrée en vigueur au 01.02.2018; Introduction Art. 199b; entrée en vigueur au 01.02.2018)
-[^280]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 183a; entrée en vigueur au 01.01.2003) / Modif. 31 du 03.06.2014 (Introduction Art. 15a, Al. 8bis; entrée en vigueur au 01.01.2015; Introduction Art. 15g, Al. 3bis, 3ter; entrée en vigueur au 01.01.2015; Introduction Art. 75a; entrée en vigueur au 01.01.2015; Introduction Art. 76, Al. 6; entrée en vigueur au 01.01.2015; Introduction Art. 76a; entrée en vigueur au 01.07.2015; Introduction Art. 78a; entrée en vigueur au 01.01.2015; Introduction Art. 91a, Al. 2-7; entrée en vigueur au 01.01.2015; Introduction Art. 91b; entrée en vigueur au 01.01.2015; Introduction Art. 111, Al. 2,3; entrée en vigueur au 01.01.2015; Introduction Art. 147, Al. 1 bbis; entrée en vigueur au 01.01.2015; Abrogation Art. 183a; entrée en vigueur au 01.01.2015; Introduction Art. 199a; entrée en vigueur au 01.01.2015)
-[^281]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1 a; entrée en vigueur au 01.01.1988) / Modif. 4 du 21.05.1991 (Modification Al. 1 a; entrée en vigueur au 26.07.1991) / Modif. 13 du 19.03.2002 (Modification Al. 1 a,c; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Art. 184; entrée en vigueur au 01.06.2009)
-[^282]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 185; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. t; entrée en vigueur au 01.06.2009)
-[^283]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 20 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
-[^284]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 187; entrée en vigueur au 01.06.2009)
-[^285]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
-[^286]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^287]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1,3; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. t,1-3; entrée en vigueur au 01.06.2009; Introduction Al. 4; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Introduction Art. 15a, Al. 8bis; entrée en vigueur au 01.01.2015; Introduction Art. 15g, Al. 3bis, 3ter; entrée en vigueur au 01.01.2015; Introduction Art. 75a; entrée en vigueur au 01.01.2015; Introduction Art. 76, Al. 6; entrée en vigueur au 01.01.2015; Introduction Art. 76a; entrée en vigueur au 01.07.2015; Introduction Art. 78a; entrée en vigueur au 01.01.2015; Introduction Art. 91a, Al. 2-7; entrée en vigueur au 01.01.2015; Introduction Art. 91b; entrée en vigueur au 01.01.2015; Introduction Art. 111, Al. 2,3; entrée en vigueur au 01.01.2015; Introduction Art. 147, Al. 1 bbis; entrée en vigueur au 01.01.2015; Modification Al. 4; entrée en vigueur au 01.01.2015; Introduction Art. 199a; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Introduction Art. 5a; entrée en vigueur au 01.02.2018; Introduction Art. 7, Al. 3,4; entrée en vigueur au 01.02.2018; Introduction Art. 10, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 13, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 70b; entrée en vigueur au 01.02.2018; Introduction Art. 72a; entrée en vigueur au 01.02.2018; Introduction Art. 75, Al. 3bis, 3 ter; entrée en vigueur au 01.02.2018; Introduction Art. 76, Al. 4bis; entrée en vigueur au 01.02.2018; Introduction Art. 82, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 84, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 86, Al. 4bis, 4ter; entrée en vigueur au 01.02.2018; Introduction Art. 93, Al. 1bis, 2bis, 3bis, 3ter; entrée en vigueur au 01.02.2018; Introduction Art. 110, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 113, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 117a; entrée en vigueur au 01.02.2018; Introduction Art. 122c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122e, Al. 7,8; entrée en vigueur au 01.02.2018; Introduction Art. 122h, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122i, Al. 5; entrée en vigueur au 01.02.2018; Introduction Art. 123a, Al. 9; entrée en vigueur au 01.02.2018; Introduction Art. 124, Al. 5,6; entrée en vigueur au 01.02.2018; Introduction Art. 124b; entrée en vigueur au 01.02.2018; Introduction Art. 125a, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 127, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 129a; entrée en vigueur au 01.02.2018; Introduction Art. 134, Al. 3bis; entrée en vigueur au 01.02.2018; Introduction Art. 143b, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 143c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 143i; entrée en vigueur au 01.02.2018; Introduction Art. 143j; entrée en vigueur au 01.02.2018; Introduction Art. 152, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 155a; entrée en vigueur au 01.02.2018; Introduction Art. 183, Al. 3; entrée en vigueur au 01.02.2018; Modification Al. 1,3; entrée en vigueur au 01.02.2018; Introduction Al. 1bis, 3bis, 5; entrée en vigueur au 01.02.2018; Introduction Art. 191a, Al. 4-6; entrée en vigueur au 01.02.2018; Introduction Art. 199b; entrée en vigueur au 01.02.2018)
-[^288]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 191a; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Introduction Art. 5a; entrée en vigueur au 01.02.2018; Introduction Art. 7, Al. 3,4; entrée en vigueur au 01.02.2018; Introduction Art. 10, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 13, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 70b; entrée en vigueur au 01.02.2018; Introduction Art. 72a; entrée en vigueur au 01.02.2018; Introduction Art. 75, Al. 3bis, 3 ter; entrée en vigueur au 01.02.2018; Introduction Art. 76, Al. 4bis; entrée en vigueur au 01.02.2018; Introduction Art. 82, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 84, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 86, Al. 4bis, 4ter; entrée en vigueur au 01.02.2018; Introduction Art. 93, Al. 1bis, 2bis, 3bis, 3ter; entrée en vigueur au 01.02.2018; Introduction Art. 110, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 113, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 117a; entrée en vigueur au 01.02.2018; Introduction Art. 122c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122e, Al. 7,8; entrée en vigueur au 01.02.2018; Introduction Art. 122h, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122i, Al. 5; entrée en vigueur au 01.02.2018; Introduction Art. 123a, Al. 9; entrée en vigueur au 01.02.2018; Introduction Art. 124, Al. 5,6; entrée en vigueur au 01.02.2018; Introduction Art. 124b; entrée en vigueur au 01.02.2018; Introduction Art. 125a, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 127, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 129a; entrée en vigueur au 01.02.2018; Introduction Art. 134, Al. 3bis; entrée en vigueur au 01.02.2018; Introduction Art. 143b, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 143c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 143i; entrée en vigueur au 01.02.2018; Introduction Art. 143j; entrée en vigueur au 01.02.2018; Introduction Art. 152, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 155a; entrée en vigueur au 01.02.2018; Introduction Art. 183, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 191, Al. 1bis, 3bis, 5; entrée en vigueur au 01.02.2018; Introduction Al. 4-6; entrée en vigueur au 01.02.2018; Introduction Art. 199b; entrée en vigueur au 01.02.2018)
-[^289]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 191b; entrée en vigueur au 01.06.2009)
-[^290]: Pas encore adopté par le Conseil d'Etat
-[^291]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1,2; entrée en vigueur au 01.06.2009; Introduction Al. 3-4; entrée en vigueur au 01.06.2009)
-[^292]: Historique: Modif. 4 du 21.05.1991 (Introduction Art. 192a; entrée en vigueur au 26.07.1991)
-[^293]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1,5; entrée en vigueur au 01.01.1988) / Modif. 3 du 27.02.1991 (Abrogation Al. 1-4; entrée en vigueur au 01.07.1991) / Modif. 13 du 19.03.2002 (Abrogation Art. 193; entrée en vigueur au 01.01.2003)
-[^294]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 195; entrée en vigueur au 01.06.2009)
-[^295]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 196; entrée en vigueur au 01.06.2009)
-[^296]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 3; entrée en vigueur au 01.01.2003)
-[^297]: RA 1928 78
-[^298]: RA 1952 815
-[^299]: Voir loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
-[^300]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
-[^301]: Règlement du 12.09.2012 sur les décès, les sépultures et les pompes funèbres ( BLV 818.41.1)
-[^302]: Voir art. 360 et ss modification du 19.12.2008, en vigueur au 01.01.2013 - RO 2011, 725
-[^303]: Loi fédérale du 23.06.2006 sur les professions médicales universitaires (RS 811.11)
-[^304]: Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
-[^305]: Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
+[^223]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143f; entrée en vigueur au 01.01.1998) / Modif. 28 du 17.05.2011 (Introduction Al. 3; entrée en vigueur au 01.10.2011)
+[^224]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143g; entrée en vigueur au 01.01.1998) / Modif. 28 du 17.05.2011 (Introduction Al. 2; entrée en vigueur au 01.10.2011)
+[^225]: Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
+[^226]: Historique: Modif. 10 du 17.12.1997 (Introduction Art. 143h; entrée en vigueur au 01.01.1998) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
+[^227]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 144; entrée en vigueur au 01.01.1988) / Modif. 5 du 11.12.1991 (Abrogation Al. 2; entrée en vigueur au 01.01.1992) / Modif. 26 du 17.03.2009 (Introduction Al. 3; entrée en vigueur au 01.06.2009)
+[^228]: Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés de droit privé dans le Canton de Vaud ( BLV 810.03.1)
+[^229]: Voir art. 103 ss de la loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11) et le règlement d'application du 19.09.1986 (BLV 700.11.1)
+[^230]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1,3; entrée en vigueur au 01.06.2009)
+[^231]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1 d; entrée en vigueur au 01.01.2003; Introduction Al. 3; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Introduction Al. 2-3; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Introduction Art. 15a, Al. 8bis; entrée en vigueur au 01.01.2015; Introduction Art. 15g, Al. 3bis, 3ter; entrée en vigueur au 01.01.2015; Introduction Art. 75a; entrée en vigueur au 01.01.2015; Introduction Art. 76, Al. 6; entrée en vigueur au 01.01.2015; Introduction Art. 76a; entrée en vigueur au 01.07.2015; Introduction Art. 78a; entrée en vigueur au 01.01.2015; Introduction Art. 91a, Al. 2-7; entrée en vigueur au 01.01.2015; Introduction Art. 91b; entrée en vigueur au 01.01.2015; Introduction Art. 111, Al. 2,3; entrée en vigueur au 01.01.2015; Introduction Al. 1 bbis; entrée en vigueur au 01.01.2015; Introduction Art. 199a; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Introduction Art. 5a; entrée en vigueur au 01.02.2018; Introduction Art. 7, Al. 3,4; entrée en vigueur au 01.02.2018; Introduction Art. 10, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 13, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 70b; entrée en vigueur au 01.02.2018; Introduction Art. 72a; entrée en vigueur au 01.02.2018; Introduction Art. 75, Al. 3bis, 3 ter; entrée en vigueur au 01.02.2018; Introduction Art. 76, Al. 4bis; entrée en vigueur au 01.02.2018; Introduction Art. 82, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 84, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 86, Al. 4bis, 4ter; entrée en vigueur au 01.02.2018; Introduction Art. 93, Al. 1bis, 2bis, 3bis, 3ter; entrée en vigueur au 01.02.2018; Introduction Art. 110, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 113, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 117a; entrée en vigueur au 01.02.2018; Introduction Art. 122c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122e, Al. 7,8; entrée en vigueur au 01.02.2018; Introduction Art. 122h, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122i, Al. 5; entrée en vigueur au 01.02.2018; Introduction Art. 123a, Al. 9; entrée en vigueur au 01.02.2018; Introduction Art. 124, Al. 5,6; entrée en vigueur au 01.02.2018; Introduction Art. 124b; entrée en vigueur au 01.02.2018; Introduction Art. 125a, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 127, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 129a; entrée en vigueur au 01.02.2018; Introduction Art. 134, Al. 3bis; entrée en vigueur au 01.02.2018; Introduction Art. 143b, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 143c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 143i; entrée en vigueur au 01.02.2018; Introduction Art. 143j; entrée en vigueur au 01.02.2018; Modification Al. 1; entrée en vigueur au 01.02.2018; Introduction Art. 152, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 155a; entrée en vigueur au 01.02.2018; Introduction Art. 183, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 191, Al. 1bis, 3bis, 5; entrée en vigueur au 01.02.2018; Introduction Art. 191a, Al. 4-6; entrée en vigueur au 01.02.2018; Introduction Art. 199b; entrée en vigueur au 01.02.2018)
+[^232]: Historique: Modif. 13 du 19.03.2002 (Introduction Al. 3,4; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-2,4; entrée en vigueur au 01.06.2009; Abrogation Al. 3; entrée en vigueur au 01.06.2009; Introduction Al. 5-6; entrée en vigueur au 01.06.2009)
+[^233]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Introduction Al. 2-3; entrée en vigueur au 01.06.2009)
+[^234]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 149a; entrée en vigueur au 01.01.2003)
+[^235]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 149b; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. 1-3; entrée en vigueur au 01.06.2009; Introduction Al. 4; entrée en vigueur au 01.06.2009)
+[^236]: Historique: Modif. 4 du 21.05.1991 (Modification Art. 150; entrée en vigueur au 26.07.1991) / Modif. 26 du 17.03.2009 (Modification Art. 150; entrée en vigueur au 01.06.2009)
+[^237]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 151; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Art. 151; entrée en vigueur au 01.06.2009)
+[^238]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 151a; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Art. 151a; entrée en vigueur au 01.06.2009)
+[^239]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 151b; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Abrogation Art. 151b; entrée en vigueur au 01.06.2009)
+[^240]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 151c; entrée en vigueur au 01.01.2003)
+[^241]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1,3; entrée en vigueur au 01.01.1988) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Introduction Art. 5a; entrée en vigueur au 01.02.2018; Introduction Art. 7, Al. 3,4; entrée en vigueur au 01.02.2018; Introduction Art. 10, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 13, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 70b; entrée en vigueur au 01.02.2018; Introduction Art. 72a; entrée en vigueur au 01.02.2018; Introduction Art. 75, Al. 3bis, 3 ter; entrée en vigueur au 01.02.2018; Introduction Art. 76, Al. 4bis; entrée en vigueur au 01.02.2018; Introduction Art. 82, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 84, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 86, Al. 4bis, 4ter; entrée en vigueur au 01.02.2018; Introduction Art. 93, Al. 1bis, 2bis, 3bis, 3ter; entrée en vigueur au 01.02.2018; Introduction Art. 110, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 113, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 117a; entrée en vigueur au 01.02.2018; Introduction Art. 122c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122e, Al. 7,8; entrée en vigueur au 01.02.2018; Introduction Art. 122h, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122i, Al. 5; entrée en vigueur au 01.02.2018; Introduction Art. 123a, Al. 9; entrée en vigueur au 01.02.2018; Introduction Art. 124, Al. 5,6; entrée en vigueur au 01.02.2018; Introduction Art. 124b; entrée en vigueur au 01.02.2018; Introduction Art. 125a, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 127, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 129a; entrée en vigueur au 01.02.2018; Introduction Art. 134, Al. 3bis; entrée en vigueur au 01.02.2018; Introduction Art. 143b, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 143c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 143i; entrée en vigueur au 01.02.2018; Introduction Art. 143j; entrée en vigueur au 01.02.2018; Introduction Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 155a; entrée en vigueur au 01.02.2018; Introduction Art. 183, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 191, Al. 1bis, 3bis, 5; entrée en vigueur au 01.02.2018; Introduction Art. 191a, Al. 4-6; entrée en vigueur au 01.02.2018; Introduction Art. 199b; entrée en vigueur au 01.02.2018)
+[^242]: Historique: Modif. 2 du 25.11.1987 (Modification Art. 153; entrée en vigueur au 01.01.1988)
+[^243]: Voir règlement du 05.03.1986 sur les laboratoires d'analyses pour la médecine humaine (BLV 812.05.1)
+[^244]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 153a; entrée en vigueur au 01.01.2003)
+[^245]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 154; entrée en vigueur au 01.01.2003)
+[^246]: Historique: Modif. 33 du 14.11.2017 (Modification ; entrée en vigueur au 01.02.2018)
+[^247]: Historique: Modif. 6 du 16.11.1993 (Abrogation Al. 2; entrée en vigueur au 01.01.1995) / Modif. 33 du 14.11.2017 (Introduction Art. 5a; entrée en vigueur au 01.02.2018; Introduction Art. 7, Al. 3,4; entrée en vigueur au 01.02.2018; Introduction Art. 10, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 13, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 70b; entrée en vigueur au 01.02.2018; Introduction Art. 72a; entrée en vigueur au 01.02.2018; Introduction Art. 75, Al. 3bis, 3 ter; entrée en vigueur au 01.02.2018; Introduction Art. 76, Al. 4bis; entrée en vigueur au 01.02.2018; Introduction Art. 82, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 84, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 86, Al. 4bis, 4ter; entrée en vigueur au 01.02.2018; Introduction Art. 93, Al. 1bis, 2bis, 3bis, 3ter; entrée en vigueur au 01.02.2018; Introduction Art. 110, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 113, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 117a; entrée en vigueur au 01.02.2018; Introduction Art. 122c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122e, Al. 7,8; entrée en vigueur au 01.02.2018; Introduction Art. 122h, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122i, Al. 5; entrée en vigueur au 01.02.2018; Introduction Art. 123a, Al. 9; entrée en vigueur au 01.02.2018; Introduction Art. 124, Al. 5,6; entrée en vigueur au 01.02.2018; Introduction Art. 124b; entrée en vigueur au 01.02.2018; Introduction Art. 125a, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 127, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 129a; entrée en vigueur au 01.02.2018; Introduction Art. 134, Al. 3bis; entrée en vigueur au 01.02.2018; Introduction Art. 143b, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 143c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 143i; entrée en vigueur au 01.02.2018; Introduction Art. 143j; entrée en vigueur au 01.02.2018; Introduction Art. 152, Al. 2bis; entrée en vigueur au 01.02.2018; Modification Al. t; entrée en vigueur au 01.02.2018; Introduction Art. 155a; entrée en vigueur au 01.02.2018; Introduction Art. 183, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 191, Al. 1bis, 3bis, 5; entrée en vigueur au 01.02.2018; Introduction Art. 191a, Al. 4-6; entrée en vigueur au 01.02.2018; Introduction Art. 199b; entrée en vigueur au 01.02.2018)
+[^248]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 2; entrée en vigueur au 01.01.1988) / Modif. 4 du 21.05.1991 (Modification Al. 1; entrée en vigueur au 26.07.1991) / Modif. 6 du 16.11.1993 (Abrogation Art. 158; entrée en vigueur au 01.01.1995)
+[^249]: Historique: Modif. 6 du 16.11.1993 (Abrogation Art. 159; entrée en vigueur au 01.01.1995)
+[^250]: Historique: Modif. 26 du 17.03.2009 (Abrogation ; entrée en vigueur au 01.06.2009)
+[^251]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 160; entrée en vigueur au 01.06.2009)
+[^252]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 161; entrée en vigueur au 01.06.2009)
+[^253]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 162; entrée en vigueur au 01.06.2009)
+[^254]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 163; entrée en vigueur au 01.06.2009)
+[^255]: Historique: Modif. 24 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 26 du 17.03.2009 (Abrogation Art. 164; entrée en vigueur au 01.06.2009)
+[^256]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 165; entrée en vigueur au 01.06.2009)
+[^257]: Historique: Modif. 26 du 17.03.2009 (Modification ; entrée en vigueur au 01.06.2009)
+[^258]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 166; entrée en vigueur au 01.06.2009)
+[^259]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 166a; entrée en vigueur au 01.06.2009)
+[^260]: Loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+[^261]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 167; entrée en vigueur au 01.06.2009)
+[^262]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 168; entrée en vigueur au 01.06.2009)
+[^263]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009; Introduction Al. 3-5; entrée en vigueur au 01.06.2009)
+[^264]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 169a; entrée en vigueur au 01.06.2009)
+[^265]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 169b; entrée en vigueur au 01.06.2009)
+[^266]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 169c; entrée en vigueur au 01.06.2009)
+[^267]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 170; entrée en vigueur au 01.06.2009)
+[^268]: Historique: Modif. 4 du 21.05.1991 (Abrogation Al. 3; entrée en vigueur au 26.07.1991) / Modif. 26 du 17.03.2009 (Modification Al. t,1; entrée en vigueur au 01.06.2009; Abrogation Al. 2; entrée en vigueur au 01.06.2009; Introduction Al. 4; entrée en vigueur au 01.06.2009)
+[^269]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 172; entrée en vigueur au 01.06.2009)
+[^270]: Historique: Modif. 13 du 19.03.2002 (Abrogation Art. 173; entrée en vigueur au 01.01.2003)
+[^271]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 174; entrée en vigueur au 01.06.2009)
+[^272]: Historique: Modif. 9 du 20.05.1997 (Modification Art. 175; entrée en vigueur au 22.07.1997) / Modif. 24 du 06.05.2008 (Modification Al. 2; entrée en vigueur au 01.01.2009) / Modif. 26 du 17.03.2009 (Modification Al. t,2; entrée en vigueur au 01.06.2009; Abrogation Al. 1; entrée en vigueur au 01.06.2009)
+[^273]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 176; entrée en vigueur au 01.06.2009)
+[^274]: Règlement du 12.05.2010 sur la remise des médicaments vétérinaires ( BLV 812.07.1)
+[^275]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009; Introduction Al. 3-4; entrée en vigueur au 01.06.2009)
+[^276]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 179; entrée en vigueur au 01.06.2009)
+[^277]: Historique: Modif. 16 du 23.11.2004 (Modification Al. 2; entrée en vigueur au 01.02.2005) / Modif. 26 du 17.03.2009 (Introduction Al. 3; entrée en vigueur au 01.06.2009)
+[^278]: Historique: Modif. 16 du 23.11.2004 (Abrogation Art. 181; entrée en vigueur au 01.02.2005)
+[^279]: Historique: Modif. 16 du 23.11.2004 (Modification Al. 1 a; entrée en vigueur au 01.02.2005) / Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
+[^280]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 183; entrée en vigueur au 01.09.2002) / Modif. 33 du 14.11.2017 (Introduction Art. 5a; entrée en vigueur au 01.02.2018; Introduction Art. 7, Al. 3,4; entrée en vigueur au 01.02.2018; Introduction Art. 10, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 13, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 70b; entrée en vigueur au 01.02.2018; Introduction Art. 72a; entrée en vigueur au 01.02.2018; Introduction Art. 75, Al. 3bis, 3 ter; entrée en vigueur au 01.02.2018; Introduction Art. 76, Al. 4bis; entrée en vigueur au 01.02.2018; Introduction Art. 82, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 84, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 86, Al. 4bis, 4ter; entrée en vigueur au 01.02.2018; Introduction Art. 93, Al. 1bis, 2bis, 3bis, 3ter; entrée en vigueur au 01.02.2018; Introduction Art. 110, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 113, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 117a; entrée en vigueur au 01.02.2018; Introduction Art. 122c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122e, Al. 7,8; entrée en vigueur au 01.02.2018; Introduction Art. 122h, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122i, Al. 5; entrée en vigueur au 01.02.2018; Introduction Art. 123a, Al. 9; entrée en vigueur au 01.02.2018; Introduction Art. 124, Al. 5,6; entrée en vigueur au 01.02.2018; Introduction Art. 124b; entrée en vigueur au 01.02.2018; Introduction Art. 125a, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 127, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 129a; entrée en vigueur au 01.02.2018; Introduction Art. 134, Al. 3bis; entrée en vigueur au 01.02.2018; Introduction Art. 143b, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 143c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 143i; entrée en vigueur au 01.02.2018; Introduction Art. 143j; entrée en vigueur au 01.02.2018; Introduction Art. 152, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 155a; entrée en vigueur au 01.02.2018; Modification Al. t,1,2; entrée en vigueur au 01.02.2018; Introduction Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 191, Al. 1bis, 3bis, 5; entrée en vigueur au 01.02.2018; Introduction Art. 191a, Al. 4-6; entrée en vigueur au 01.02.2018; Introduction Art. 199b; entrée en vigueur au 01.02.2018)
+[^281]: Historique: Modif. 13 du 19.03.2002 (Introduction Art. 183a; entrée en vigueur au 01.01.2003) / Modif. 31 du 03.06.2014 (Introduction Art. 15a, Al. 8bis; entrée en vigueur au 01.01.2015; Introduction Art. 15g, Al. 3bis, 3ter; entrée en vigueur au 01.01.2015; Introduction Art. 75a; entrée en vigueur au 01.01.2015; Introduction Art. 76, Al. 6; entrée en vigueur au 01.01.2015; Introduction Art. 76a; entrée en vigueur au 01.07.2015; Introduction Art. 78a; entrée en vigueur au 01.01.2015; Introduction Art. 91a, Al. 2-7; entrée en vigueur au 01.01.2015; Introduction Art. 91b; entrée en vigueur au 01.01.2015; Introduction Art. 111, Al. 2,3; entrée en vigueur au 01.01.2015; Introduction Art. 147, Al. 1 bbis; entrée en vigueur au 01.01.2015; Abrogation Art. 183a; entrée en vigueur au 01.01.2015; Introduction Art. 199a; entrée en vigueur au 01.01.2015)
+[^282]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1 a; entrée en vigueur au 01.01.1988) / Modif. 4 du 21.05.1991 (Modification Al. 1 a; entrée en vigueur au 26.07.1991) / Modif. 13 du 19.03.2002 (Modification Al. 1 a,c; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Art. 184; entrée en vigueur au 01.06.2009)
+[^283]: Historique: Modif. 13 du 19.03.2002 (Modification Art. 185; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. t; entrée en vigueur au 01.06.2009)
+[^284]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1; entrée en vigueur au 01.01.2003) / Modif. 20 du 04.07.2006 (Modification Al. 1; entrée en vigueur au 01.01.2007)
+[^285]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 187; entrée en vigueur au 01.06.2009)
+[^286]: Historique: Modif. 26 du 17.03.2009 (Modification Al. 1; entrée en vigueur au 01.06.2009)
+[^287]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^288]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 1,3; entrée en vigueur au 01.01.2003) / Modif. 26 du 17.03.2009 (Modification Al. t,1-3; entrée en vigueur au 01.06.2009; Introduction Al. 4; entrée en vigueur au 01.06.2009) / Modif. 31 du 03.06.2014 (Introduction Art. 15a, Al. 8bis; entrée en vigueur au 01.01.2015; Introduction Art. 15g, Al. 3bis, 3ter; entrée en vigueur au 01.01.2015; Introduction Art. 75a; entrée en vigueur au 01.01.2015; Introduction Art. 76, Al. 6; entrée en vigueur au 01.01.2015; Introduction Art. 76a; entrée en vigueur au 01.07.2015; Introduction Art. 78a; entrée en vigueur au 01.01.2015; Introduction Art. 91a, Al. 2-7; entrée en vigueur au 01.01.2015; Introduction Art. 91b; entrée en vigueur au 01.01.2015; Introduction Art. 111, Al. 2,3; entrée en vigueur au 01.01.2015; Introduction Art. 147, Al. 1 bbis; entrée en vigueur au 01.01.2015; Modification Al. 4; entrée en vigueur au 01.01.2015; Introduction Art. 199a; entrée en vigueur au 01.01.2015) / Modif. 33 du 14.11.2017 (Introduction Art. 5a; entrée en vigueur au 01.02.2018; Introduction Art. 7, Al. 3,4; entrée en vigueur au 01.02.2018; Introduction Art. 10, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 13, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 70b; entrée en vigueur au 01.02.2018; Introduction Art. 72a; entrée en vigueur au 01.02.2018; Introduction Art. 75, Al. 3bis, 3 ter; entrée en vigueur au 01.02.2018; Introduction Art. 76, Al. 4bis; entrée en vigueur au 01.02.2018; Introduction Art. 82, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 84, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 86, Al. 4bis, 4ter; entrée en vigueur au 01.02.2018; Introduction Art. 93, Al. 1bis, 2bis, 3bis, 3ter; entrée en vigueur au 01.02.2018; Introduction Art. 110, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 113, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 117a; entrée en vigueur au 01.02.2018; Introduction Art. 122c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122e, Al. 7,8; entrée en vigueur au 01.02.2018; Introduction Art. 122h, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122i, Al. 5; entrée en vigueur au 01.02.2018; Introduction Art. 123a, Al. 9; entrée en vigueur au 01.02.2018; Introduction Art. 124, Al. 5,6; entrée en vigueur au 01.02.2018; Introduction Art. 124b; entrée en vigueur au 01.02.2018; Introduction Art. 125a, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 127, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 129a; entrée en vigueur au 01.02.2018; Introduction Art. 134, Al. 3bis; entrée en vigueur au 01.02.2018; Introduction Art. 143b, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 143c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 143i; entrée en vigueur au 01.02.2018; Introduction Art. 143j; entrée en vigueur au 01.02.2018; Introduction Art. 152, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 155a; entrée en vigueur au 01.02.2018; Introduction Art. 183, Al. 3; entrée en vigueur au 01.02.2018; Modification Al. 1,3; entrée en vigueur au 01.02.2018; Introduction Al. 1bis, 3bis, 5; entrée en vigueur au 01.02.2018; Introduction Art. 191a, Al. 4-6; entrée en vigueur au 01.02.2018; Introduction Art. 199b; entrée en vigueur au 01.02.2018)
+[^289]: Historique: Modif. 26 du 17.03.2009 (Modification Art. 191a; entrée en vigueur au 01.06.2009) / Modif. 33 du 14.11.2017 (Introduction Art. 5a; entrée en vigueur au 01.02.2018; Introduction Art. 7, Al. 3,4; entrée en vigueur au 01.02.2018; Introduction Art. 10, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 13, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 70b; entrée en vigueur au 01.02.2018; Introduction Art. 72a; entrée en vigueur au 01.02.2018; Introduction Art. 75, Al. 3bis, 3 ter; entrée en vigueur au 01.02.2018; Introduction Art. 76, Al. 4bis; entrée en vigueur au 01.02.2018; Introduction Art. 82, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 84, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 86, Al. 4bis, 4ter; entrée en vigueur au 01.02.2018; Introduction Art. 93, Al. 1bis, 2bis, 3bis, 3ter; entrée en vigueur au 01.02.2018; Introduction Art. 110, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 113, Al. 2,3; entrée en vigueur au 01.02.2018; Introduction Art. 117a; entrée en vigueur au 01.02.2018; Introduction Art. 122c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122e, Al. 7,8; entrée en vigueur au 01.02.2018; Introduction Art. 122h, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 122i, Al. 5; entrée en vigueur au 01.02.2018; Introduction Art. 123a, Al. 9; entrée en vigueur au 01.02.2018; Introduction Art. 124, Al. 5,6; entrée en vigueur au 01.02.2018; Introduction Art. 124b; entrée en vigueur au 01.02.2018; Introduction Art. 125a, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 127, Al. 4; entrée en vigueur au 01.02.2018; Introduction Art. 129a; entrée en vigueur au 01.02.2018; Introduction Art. 134, Al. 3bis; entrée en vigueur au 01.02.2018; Introduction Art. 143b, Al. 2; entrée en vigueur au 01.02.2018; Introduction Art. 143c, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 143i; entrée en vigueur au 01.02.2018; Introduction Art. 143j; entrée en vigueur au 01.02.2018; Introduction Art. 152, Al. 2bis; entrée en vigueur au 01.02.2018; Introduction Art. 155a; entrée en vigueur au 01.02.2018; Introduction Art. 183, Al. 3; entrée en vigueur au 01.02.2018; Introduction Art. 191, Al. 1bis, 3bis, 5; entrée en vigueur au 01.02.2018; Introduction Al. 4-6; entrée en vigueur au 01.02.2018; Introduction Art. 199b; entrée en vigueur au 01.02.2018)
+[^290]: Historique: Modif. 26 du 17.03.2009 (Introduction Art. 191b; entrée en vigueur au 01.06.2009)
+[^291]: Pas encore adopté par le Conseil d'Etat
+[^292]: Historique: Modif. 26 du 17.03.2009 (Modification Al. t,1,2; entrée en vigueur au 01.06.2009; Introduction Al. 3-4; entrée en vigueur au 01.06.2009)
+[^293]: Historique: Modif. 4 du 21.05.1991 (Introduction Art. 192a; entrée en vigueur au 26.07.1991)
+[^294]: Historique: Modif. 2 du 25.11.1987 (Modification Al. 1,5; entrée en vigueur au 01.01.1988) / Modif. 3 du 27.02.1991 (Abrogation Al. 1-4; entrée en vigueur au 01.07.1991) / Modif. 13 du 19.03.2002 (Abrogation Art. 193; entrée en vigueur au 01.01.2003)
+[^295]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 195; entrée en vigueur au 01.06.2009)
+[^296]: Historique: Modif. 26 du 17.03.2009 (Abrogation Art. 196; entrée en vigueur au 01.06.2009)
+[^297]: Historique: Modif. 13 du 19.03.2002 (Modification Al. 3; entrée en vigueur au 01.01.2003)
+[^298]: RA 1928 78
+[^299]: RA 1952 815
+[^300]: Voir loi fédérale du 15.12.2000 sur les médicaments et les dispositifs médicaux (RS 812.21)
+[^301]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
+[^302]: Règlement du 12.09.2012 sur les décès, les sépultures et les pompes funèbres ( BLV 818.41.1)
+[^303]: Voir art. 360 et ss modification du 19.12.2008, en vigueur au 01.01.2013 - RO 2011, 725
+[^304]: Loi fédérale du 23.06.2006 sur les professions médicales universitaires (RS 811.11)
+[^305]: Loi fédérale du 20.03.1981 sur l'assurance-accidents (RS 832.20)
 [^306]: Loi du 30.01.2007 sur les réseaux de soins (BLV 810.02)
 [^307]: Voir l'ensemble de la section BLV 419.900
 [^308]: Voir l'organigramme de l'Etat de Vaud
