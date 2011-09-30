@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "521.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/521.1/versions/255/show_as_json"
+version: "2011-10-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/521.1/versions/621/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2096"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Polizeigesetz
 
-vom 13.05.2002 (Stand 01.01.2011)
+vom 13.05.2002 (Stand 01.10.2011)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 
@@ -154,13 +154,13 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Für die Ausweisung aus der gemeinsamen Wohnung im Sinne von Art. 28b Abs. 4 ZGB[^8] ist die Kantonspolizei zuständig. \*
 
-<sup>2</sup> Die Kantonspolizei reicht dem zuständigen Mitglied des Verwaltungsgerichts innert 24 Stunden eine Kopie der Verfügung ein.
+<sup>2</sup> Die Kantonspolizei reicht dem zuständigen Mitglied des Obergerichtes innert 24 Stunden eine Kopie der Verfügung ein. \*
 
 ###### Art. 17a \* Stalking
 
 <sup>1</sup> Die Kantonspolizei kann eine Wegweisung, ein Rückkehr-, ein Annäherungs- und ein Kontaktverbot gegen eine Person aussprechen, welche einer anderen Person nachstellt oder sie bedroht.
 
-<sup>2</sup> Die Kantonspolizei reicht dem zuständigen Mitglied des Verwaltungsgerichtes innert 24 Stunden eine Kopie der Verfügung ein.
+<sup>2</sup> Die Kantonspolizei reicht dem zuständigen Mitglied des Obergerichtes innert 24 Stunden eine Kopie der Verfügung ein. \*
 
 ###### Art. 18 Verlängerung
 
@@ -176,7 +176,7 @@ beschliesst:
 
 ###### Art. 20 Rechtsschutz
 
-<sup>1</sup> Während der Dauer der Massnahmen nach Art. 17 und 17a kann die Verfügung beim zuständigen Mitglied des Verwaltungsgerichts schriftlich angefochten werden. Es eröffnet den Entscheid den Betroffenen spätestens drei Arbeitstage nach Eingang des Antrags. \*
+<sup>1</sup> Während der Dauer der Massnahmen nach Art. 17 und 17a kann die Verfügung beim zuständigen Mitglied des Obergerichtes schriftlich angefochten werden. Es eröffnet den Entscheid den Betroffenen spätestens drei Arbeitstage nach Eingang des Antrags. \*
 
 <sup>2</sup> Die Anfechtung hat keine aufschiebende Wirkung.
 
@@ -220,7 +220,7 @@ beschliesst:
 
 <sup>1</sup> Bei einer mündlichen Wegweisung und Fernhaltung kann innert fünf Tagen eine schriftliche Verfügung verlangt werden.
 
-<sup>2</sup> Die schriftlichen Verfügungen können beim zuständigen Mitglied des Verwaltungsgerichtes angefochten werden.
+<sup>2</sup> Die schriftlichen Verfügungen können beim zuständigen Mitglied des Obergerichtes angefochten werden. \*
 
 <sup>3</sup> Die Anfechtung hat keine aufschiebende Wirkung.
 
@@ -318,11 +318,19 @@ beschliesst:
 
 <sup>2</sup> Namentlich an polizeiliche Analysestellen darf die Weitergabe von Daten institutionalisiert und systematisch erfolgen.
 
+###### Art. 31a \* ViCLAS-Konkordat
+
+<sup>1</sup> Die Kantonspolizei vollzieht die Interkantonale Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten[^13].
+
+<sup>2</sup> Über die Löschungsfristen in Fällen erheblicher Wiederholungsgefahr im Sinne von Art. 13 Abs. 1 lit. b ViCLAS-Konkordat entscheidet das Zwangsmassnahmengericht.
+
+<sup>3</sup> Der Regierungsrat bestimmt die Behörden, die für die Meldung der löschungspflichtigen Daten bzw. des Fristenstillstands während des Vollzugs einer Freiheitsstrafe oder einer Massnahme zuständig sind (Art. 13 Abs. 3 ViCLAS-Konkordat).
+
 # (6.) VI. Präventiver Bundesstaatsschutz
 
 ###### Art. 32 Aufträge
 
-<sup>1</sup> Die Erfüllung von Aufgaben im Bereich des präventiven Bundesstaatsschutzes richtet sich nach Bundesrecht.[^13]
+<sup>1</sup> Die Erfüllung von Aufgaben im Bereich des präventiven Bundesstaatsschutzes richtet sich nach Bundesrecht.[^14]
 
 <sup>2</sup> Organisatorische Einzelheiten regelt die Verordnung.
 
@@ -386,7 +394,7 @@ beschliesst:
 
 <sup>1</sup> Für Polizeiangehörige gelten die Bestimmungen des Personalgesetzes und dessen Ausführungsbestimmungen, soweit dieses Gesetz und die dazugehörenden Ausführungsbestimmungen keine abweichenden Regelungen enthalten. \*
 
-<sup>1<sup>bis</sup></sup> Die Polizeiangehörigen werden zum Zweck der Spurenaussonderung erkennungsdienstlich behandelt. Dazu gehören namentlich die daktyloskopischen und fotografischen Aufnahmen sowie Proben zur DNA-Analyse im Rahmen von Art. 3 Abs. 1 DNA-Profil-Gesetz[^14]. Die Daten sind beim Ausscheiden aus dem Polizeidienst zu vernichten. \*
+<sup>1<sup>bis</sup></sup> Die Polizeiangehörigen werden zum Zweck der Spurenaussonderung erkennungsdienstlich behandelt. Dazu gehören namentlich die daktyloskopischen und fotografischen Aufnahmen sowie Proben zur DNA-Analyse im Rahmen von Art. 3 Abs. 1 DNA-Profil-Gesetz[^15]. Die Daten sind beim Ausscheiden aus dem Polizeidienst zu vernichten. \*
 
 <sup>2</sup> Gegen Polizeiangehörige, die eine erhebliche Pflicht verletzen, werden Disziplinarmassnahmen angeordnet. Als schwerste Massnahme ist die fristlose Entlassung vorzusehen.
 
@@ -396,7 +404,7 @@ beschliesst:
 
 <sup>1</sup> Die Kantonspolizei betreibt Haftzellen. \*
 
-<sup>2</sup> Der Betrieb des kantonalen Gefängnisses steht unter der Aufsicht des Departements Sicherheit und Justiz und wird in einer eigenen Verordnung[^15] geregelt.
+<sup>2</sup> Der Betrieb des kantonalen Gefängnisses steht unter der Aufsicht des Departements Sicherheit und Justiz und wird in einer eigenen Verordnung[^16] geregelt.
 
 ###### Art. 42 Transportwesen
 
@@ -445,7 +453,7 @@ beschliesst:
 
 ###### Art. 46 Gebühren
 
-<sup>1</sup> Für die Aufwendungen der Kantonspolizei können nach Massgabe des Gesetzes über die Gebühren in Verwaltungssachen[^16] Gebühren erhoben werden.
+<sup>1</sup> Für die Aufwendungen der Kantonspolizei können nach Massgabe des Gesetzes über die Gebühren in Verwaltungssachen[^17] Gebühren erhoben werden.
 
 <sup>2</sup> In Abweichung von Art. 3 des Gesetzes über die Gebühren in Verwaltungssachen werden für Verfügungen, Bewilligungen, Genehmigungen und andere Verrichtungen Gebühren nach folgenden Ansätzen erhoben:
 
@@ -468,20 +476,20 @@ beschliesst:
 
 <sup>1</sup> Die nachfolgenden Erlasse werden aufgehoben:
 
-- a) Gesetz vom 25. April 1971 über das Polizeiwesen[^17]
-- b) Verordnung vom 25. Oktober 1971 zum Gesetz vom 25. April 1971 über das Polizeiwesen[^18]
-- c) Dienstreglement der Kantonspolizei vom 2. Januar 1979[^19]
+- a) Gesetz vom 25. April 1971 über das Polizeiwesen[^18]
+- b) Verordnung vom 25. Oktober 1971 zum Gesetz vom 25. April 1971 über das Polizeiwesen[^19]
+- c) Dienstreglement der Kantonspolizei vom 2. Januar 1979[^20]
 
-<sup>2</sup> Die nachfolgenden Erlasse werden geändert:[^20]
+<sup>2</sup> Die nachfolgenden Erlasse werden geändert:[^21]
 
-- a) Gesetz vom 30. April 1978 über den Strafprozess[^21]
-- b) Bussenkatalog vom 1. März 1988 für die Bussenerhebung auf der Stelle durch die Kantonspolizei[^22]
+- a) Gesetz vom 30. April 1978 über den Strafprozess[^22]
+- b) Bussenkatalog vom 1. März 1988 für die Bussenerhebung auf der Stelle durch die Kantonspolizei[^23]
 
 ###### Art. 49 Referendum und Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^23]
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.[^24]
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^24]
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^25]
 
 Lf. Nr. / Abl. 774
 
@@ -490,7 +498,7 @@ Lf. Nr. / Abl. 774
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 13.05.2002 | 01.01.2003 | Erlass | Erstfassung | 774 |
-| 24.10.2005 | 01.01.2008 | Art. 40 Abs. 1 | geändert | 1034 |
+| 24.10.2005 | 01.01.2008 | Art. 40 Abs. 1 | geändert | 1034 / 2005, S. 1016 |
 | 14.09.2009 | 15.03.2010 | Art. 10 Abs. 1 | geändert | 1144 / 2009, S. 1226 |
 | 14.09.2009 | 15.03.2010 | Art. 13 Abs. 1<sup>bis</sup> | eingefügt | 1144 / 2009, S. 1226 |
 | 14.09.2009 | 15.03.2010 | Art. 15a | eingefügt | 1144 / 2009, S. 1226 |
@@ -517,6 +525,11 @@ Lf. Nr. / Abl. 774
 | 14.09.2009 | 15.03.2010 | Art. 41 Abs. 1 | geändert | 1144 / 2009, S. 1226 |
 | 14.09.2009 | 15.03.2010 | Art. 42a | eingefügt | 1144 / 2009, S. 1226 |
 | 13.09.2010 | 01.01.2011 | Art. 2 Abs. 1, c) | geändert | 1173 / 2010, S. 1124 |
+| 06.06.2011 | 01.10.2011 | Art. 17 Abs. 2 | geändert | 1191/ 2011, S. 238 |
+| 06.06.2011 | 01.10.2011 | Art. 17a Abs. 2 | geändert | 1191/ 2011, S. 238 |
+| 06.06.2011 | 01.10.2011 | Art. 20 Abs. 1 | geändert | 1191/ 2011, S. 238 |
+| 06.06.2011 | 01.10.2011 | Art. 22b Abs. 2 | geändert | 1191/ 2011, S. 238 |
+| 06.06.2011 | 01.10.2011 | Art. 31a | eingefügt | 1191/ 2011, S. 238 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -533,19 +546,24 @@ Lf. Nr. / Abl. 774
 | Art. 17 | 14.09.2009 | 15.03.2010 | Titel geändert | 1144 / 2009, S. 1226 |
 | Art. 17 Abs. 1 | 14.09.2009 | 15.03.2010 | geändert | 1144 / 2009, S. 1226 |
 | Art. 17 Abs. 1<sup>bis</sup> | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
+| Art. 17 Abs. 2 | 06.06.2011 | 01.10.2011 | geändert | 1191/ 2011, S. 238 |
 | Art. 17a | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
+| Art. 17a Abs. 2 | 06.06.2011 | 01.10.2011 | geändert | 1191/ 2011, S. 238 |
 | Art. 18 Abs. 1 | 14.09.2009 | 15.03.2010 | geändert | 1144 / 2009, S. 1226 |
 | Art. 18 Abs. 2 | 14.09.2009 | 15.03.2010 | geändert | 1144 / 2009, S. 1226 |
 | Art. 20 Abs. 1 | 14.09.2009 | 15.03.2010 | geändert | 1144 / 2009, S. 1226 |
+| Art. 20 Abs. 1 | 06.06.2011 | 01.10.2011 | geändert | 1191/ 2011, S. 238 |
 | Art. 22 Abs. 1, d) | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 22 Abs. 3 | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 22a | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 22b | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
+| Art. 22b Abs. 2 | 06.06.2011 | 01.10.2011 | geändert | 1191/ 2011, S. 238 |
 | Art. 24a | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 28a | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
+| Art. 31a | 06.06.2011 | 01.10.2011 | eingefügt | 1191/ 2011, S. 238 |
 | Art. 37 Abs. 1 | 14.09.2009 | 15.03.2010 | geändert | 1144 / 2009, S. 1226 |
 | Art. 37 Abs. 4 | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
-| Art. 40 Abs. 1 | 24.10.2005 | 01.01.2008 | geändert | 1034 |
+| Art. 40 Abs. 1 | 24.10.2005 | 01.01.2008 | geändert | 1034 / 2005, S. 1016 |
 | Art. 40 Abs. 1<sup>bis</sup> | 14.09.2009 | 15.03.2010 | eingefügt | 1144 / 2009, S. 1226 |
 | Art. 41 | 14.09.2009 | 15.03.2010 | Titel geändert | 1144 / 2009, S. 1226 |
 | Art. 41 Abs. 1 | 14.09.2009 | 15.03.2010 | geändert | 1144 / 2009, S. 1226 |
@@ -563,15 +581,16 @@ Lf. Nr. / Abl. 774
 [^10]: Vgl. Bussenkatalog für die Bussenerhebung auf der Stelle durch die Kantonspolizei (bGS 323.1)
 [^11]: Art. 4 ff. Konkordat über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen (bGS 521.4)
 [^12]: bGS 321.1
-[^13]: BG über Massnahmen zur Wahrung der inneren Sicherheit (BWIS; SR 120)
-[^14]: BG über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (SR 363)
-[^15]: bGS 325.1
-[^16]: bGS 233.2
-[^17]: Polizeigesetz (bGS 521.1; aGS IV/553)
-[^18]: Polizeiverordnung (bGS 521.11; aGS IV/563)
-[^19]: bGS 521.111 (lf. Nr. 686)
-[^20]: Die Änderungen wurden in den betroffenen Erlassen eingefügt
-[^21]: Strafprozessordnung (bGS 321.1)
-[^22]: bGS 323.1
-[^23]: Die Referendumsfrist ist am 23. Juli 2002 unbenützt abgelaufen (vgl. RRB vom 13. August 2002).
-[^24]: 1. Januar 2003 (RRB vom 10. Dezember 2002).
+[^13]: ViCLAS-Konkordat (bGS 522.2)
+[^14]: BG über Massnahmen zur Wahrung der inneren Sicherheit (BWIS; SR 120)
+[^15]: BG über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (SR 363)
+[^16]: bGS 325.1
+[^17]: bGS 233.2
+[^18]: Polizeigesetz (bGS 521.1; aGS IV/553)
+[^19]: Polizeiverordnung (bGS 521.11; aGS IV/563)
+[^20]: bGS 521.111 (lf. Nr. 686)
+[^21]: Die Änderungen wurden in den betroffenen Erlassen eingefügt
+[^22]: Strafprozessordnung (bGS 321.1)
+[^23]: bGS 323.1
+[^24]: Die Referendumsfrist ist am 23. Juli 2002 unbenützt abgelaufen (vgl. RRB vom 13. August 2002).
+[^25]: 1. Januar 2003 (RRB vom 10. Dezember 2002).
