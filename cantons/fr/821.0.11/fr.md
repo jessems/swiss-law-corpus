@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.0.11"
 title: "Reglement über Gesundheitsförderung und Prävention"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/28039/fr"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/28041/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5992"
 format: "pdf"
 ---
@@ -23,8 +23,12 @@ Sur la proposition de la Direction de la santé et des affaires sociales,
 Arrête :
 1. Disposition générale
 Art. 1
+
 Objet
-1 Le présent règlement a pour objet la garantie de l’exécution des
+
+1
+
+Le présent règlement a pour objet la garantie de l’exécution des
 dispositions de la loi sur la santé en matière de promotion de la santé et de
 prévention.
 2 Il règle en particulier :
@@ -32,10 +36,10 @@ a) les compétences, la composition et l’organisation de la Commission de
 promotion de la santé et de prévention ;
 b) le contrôle et l’évaluation des projets de promotion de la santé et de
 prévention ainsi que des institutions actives dans ce domaine et
-subventionnées par la Direction de la santé et des affaires sociales (ciaprès : la Direction) ; il détermine également les critères et modalités
-du subventionnement de ces projets et institutions ;
-c) l’organisation de la promotion de la santé et de la prévention auprès
-des enfants et des jeunes, en particulier la médecine scolaire, et
+subventionnées par la Direction de la santé et des affaires sociales (ciaprès : la Direction) ; il détermine également les critères et modalités du
+subventionnement de ces projets et institutions ;
+c) l’organisation de la promotion de la santé et de la prévention auprès des
+enfants et des jeunes, en particulier la médecine scolaire, et
 d) les autres tâches prévues par la loi en matière de promotion de la santé
 et de prévention, notamment l’organisation de programmes de
 vaccinations.
@@ -56,17 +60,21 @@ a) elle prépare le plan cantonal de promotion de la santé et de prévention
 (ci-après : le plan de promotion de la santé) ;
 b) elle détermine les besoins en matière de promotion de la santé et de
 prévention compte tenu de l’évaluation de la santé de la population ;
-c) au besoin, elle propose à la Direction la réalisation d’enquêtes sur la
-santé, dont elle définit le cadre et les objectifs ;
+c) au besoin, elle propose à la Direction la réalisation de rapports en lien
+avec les priorités cantonales de promotion de la santé et de prévention,
+en précisant le cadre et les objectifs ;
 d) elle veille à la diffusion du plan de promotion de la santé de manière à
 susciter des projets et à encourager les institutions et les professionnels
 de la santé à y contribuer ;
 e) à la demande des Directions concernées, elle émet des préavis sur les
 projets de promotion de la santé et de prévention ainsi que sur les
-demandes d’autorisation d’exploiter des institutions de promotion de la
-santé et de prévention ou sur les mandats qui sont confiés à ces
-institutions ;
-f) elle présente au Conseil d’Etat des propositions et des suggestions.
+mandats de prestations qui sont confiés aux institutions de promotion de
+la santé et de prévention ;
+f) elle présente au Conseil d’Etat des propositions et des suggestions ;
+g) elle veille à ce que les aspects de la promotion de la santé et de la
+prévention soient pris en compte dans le cadre des activités des
+pouvoirs publics, en favorisant l’échange d’informations, en particulier
+avec les Directions.
 3 Dans l’accomplissement de ses tâches, elle collabore avec le Service du
 médecin cantonal, le Service de la santé publique et les autres services et
 organismes concernés, fédéraux, cantonaux et communaux.
@@ -74,29 +82,38 @@ Art. 3
 
 Composition
 
-1 La Commission est composée de douze membres nommés par le Conseil
+1 La Commission est composée de douze membres, dont :
 
-d’Etat, dont cinq personnes reconnues pour leurs compétences
-scientifiques ou leur expérience dans les domaines de la promotion de la
-santé et de la prévention, de la pédagogie et de la communication. Les
-assureurs sont également représentés. Les autres membres représentent les
-Directions concernées en matière de formation, à raison de :
-a) deux personnes représentant la Direction de la santé et des affaires
-sociales ;
-b) deux personnes représentant la Direction de l’instruction publique, de
-la culture et du sport ;
-c) une personne représentant la Direction de l’économie et de l’emploi ;
-
+a) cinq personnes reconnues pour leurs compétences scientifiques ou leur
+expérience dans les domaines de la promotion de la santé et de la
+prévention, notamment de la lutte contre les addictions (avec ou sans
+substances) ;
+b) sept personnes représentant les Directions du Conseil d’Etat ; ces
+personnes assurent la transmission des informations entre leur Direction
+et la Commission.
 2
 
 Santé, promotion et prévention – R
 
 821.0.11
 
-d) une personne représentant la Direction des institutions, de l’agriculture
-et des forêts ;
-e) une personne représentant la Direction de l’aménagement, de
-l’environnement et des constructions.
+1bis
+
+Peuvent participer aux séances de la Commission de cas en cas et
+ponctuellement, avec voix consultative, des membres invités, soit :
+a) le ou la médecin cantonal-e ;
+b) le ou la chef-fe du Service de la santé publique ;
+c) la personne responsable du Fonds pour la lutte contre les toxicomanies ;
+d) le coordinateur ou la coordinatrice de la politique familiale ;
+e) la personne responsable du développement durable ;
+f) la personne déléguée à l’enfance et à la jeunesse ;
+g) la personne déléguée à l’intégration des migrants ;
+h) une personne représentant l’Inspection cantonale du travail ou la
+Commission permanente pour la sécurité et la protection de la santé au
+travail dans l’administration cantonale ;
+i) une personne représentant la médecine scolaire ;
+j) une personne représentant l’hôpital fribourgeois ;
+k) une personne représentant les assureurs-maladie.
 2 Au besoin, la Commission peut faire appel à des experts ou expertes
 externes et à des personnes représentant les milieux concernés.
 3 Le président ou la présidente est désigné-e par le Conseil d’Etat parmi les
@@ -104,51 +121,42 @@ membres de la Commission.
 4 Le secrétariat de la Commission est assuré par le Service du médecin
 cantonal.
 Art. 4
-
-Séances
-
-1 Le président ou la présidente convoque les membres chaque fois que les
-
-affaires l’exigent, mais au moins deux fois par année.
-En outre, les membres se réunissent à la demande écrite de trois
-membres.
-
-2
-
+Organisation
+L’organisation de la Commission est régie par le règlement du 31 octobre
+2005 sur l’organisation et le fonctionnement des commissions de l’Etat.
 Art. 5
+…
 
 Fonctionnement
 
-1 A défaut de consensus, les décisions de la Commission sont prises à la
-
-majorité des membres présents. Ces décisions doivent inclure un résumé
-des avis minoritaires.
-2 En cas d’égalité, le président ou la présidente tranche.
-3 Exceptionnellement, en dehors des séances ordinaires, les membres
-peuvent être consultés par voie de circulation.
-4 Les membres de la Commission sont tenus au secret de fonction.
 Art. 6
+
 Indemnités
+
 Les membres de la Commission sont indemnisés conformément aux
 dispositions de l’arrêté du 28 novembre 1983 sur les indemnités dues aux
 membres des commissions de l’Etat.
-3. Subventionnement et contrôle des projets et des institutions
-Art. 7
-Principe
-La Direction encourage les mesures de promotion de la santé et de
-prévention dans la limite des crédits budgétaires et afin d’assurer la mise
-en œuvre du plan de promotion de la santé. Elle stimule en particulier la
+
 3
 
 Santé, promotion et prévention – R
 
 821.0.11
 
+3. Subventionnement et contrôle des projets et des institutions
+Art. 7
+Principe
+La Direction encourage les mesures de promotion de la santé et de
+prévention dans la limite des crédits budgétaires et afin d’assurer la mise en
+œuvre du plan de promotion de la santé. Elle stimule en particulier la
 recherche en la matière et peut apporter son soutien à des projets
 spécifiques.
 Art. 8
+
 Procédure d’agrément
+
 1 Les projets destinés aux enfants et aux jeunes et mis en œuvre sur les
+
 lieux de formation de ceux-ci doivent être agréés par toutes les Directions
 concernées lorsqu’ils relèvent :
 a) de l’éducation sexuelle et de la prévention des abus sexuels et du SIDA
@@ -159,9 +167,9 @@ contenu, les moyens pédagogiques et les compétences des intervenants et
 intervenantes.
 Art. 9
 Subvention de projets
-Toute demande de subvention d’un projet doit être adressée à la
-Direction. La documentation fournie doit être conforme aux directives
-établies par la Direction et préciser en particulier les éléments suivants :
+1 Toute demande de subvention d’un projet doit être adressée à la Direction.
+La documentation fournie doit être conforme aux directives établies par la
+Direction et préciser en particulier les éléments suivants :
 a) les buts et les objectifs ;
 b) les responsables ;
 c) le public visé ;
@@ -174,12 +182,6 @@ h) le budget et les sources de financement.
 a) relève d’un des principaux domaines de promotion de la santé et de
 prévention au sens de la loi sur la santé ou
 b) correspond aux priorités fixées dans le plan de promotion de la santé.
-Le cas échéant, il doit être agréé conformément à l’article 8 du présent
-règlement.
-3 La Direction peut toutefois subventionner un projet particulièrement
-novateur et intéressant du point de vue de la promotion de la santé et de la
-prévention pour une période limitée à la phase de démarrage du projet.
-1
 
 4
 
@@ -187,8 +189,12 @@ Santé, promotion et prévention – R
 
 821.0.11
 
+Le cas échéant, il doit être agréé conformément à l’article 8 du présent
+règlement.
+3 La Direction peut toutefois subventionner un projet particulièrement
+novateur et intéressant du point de vue de la promotion de la santé et de la
+prévention pour une période limitée à la phase de démarrage du projet.
 4 Les subventions sont en principe octroyées pour une durée de trois ans.
-
 Leurs bénéficiaires doivent présenter chaque année à la Direction un
 rapport d’activité présentant les résultats de la procédure d’évaluation et
 permettant, notamment, de juger de l’avancement des projets par rapport
@@ -196,8 +202,8 @@ aux buts et aux objectifs fixés. La Direction assure le suivi des subventions
 versées dans ce cadre.
 5 Compte tenu des moyens financiers disponibles, les subventions sont
 allouées en premier lieu aux projets qui, dans le cadre des priorités fixées
-dans le plan de promotion de la santé, permettent de couvrir l’ensemble
-des domaines principaux de promotion de la santé et de prévention.
+dans le plan de promotion de la santé, permettent de couvrir l’ensemble des
+domaines principaux de promotion de la santé et de prévention.
 Art. 10
 
 Subvention de prestations d’institutions
@@ -217,30 +223,29 @@ c) l’élaboration de concepts généraux et de projets spécifiques ;
 d) la collaboration avec d’autres partenaires pour la conception, la
 réalisation et/ou l’évaluation de projets spécifiques ;
 e) la diffusion de l’information.
-3 Les prestations fixées dans le mandat qui sont destinées aux enfants et
-aux jeunes et mises en œuvre sur leurs lieux de formation doivent être
-agréées par toutes les Directions concernées lorsqu’ils relèvent :
+3 Les prestations fixées dans le mandat qui sont destinées aux enfants et aux
+jeunes et mises en œuvre sur leurs lieux de formation doivent être agréées
+par toutes les Directions concernées lorsqu’ils relèvent :
 a) de l’éducation sexuelle et de la prévention des abus sexuels et du SIDA
 ou
 b) de la prévention des comportements de dépendance.
-Art. 11
 
-Contrôle
-
-1 La Direction assure, par le Service du médecin cantonal et le Service de
-
-la santé publique, le contrôle des projets de promotion de la santé et de
-prévention ainsi que des institutions qui les conçoivent, les réalisent et/ou
-les évaluent.
 5
 
 Santé, promotion et prévention – R
 
+Art. 11
+
 821.0.11
 
-2
+Contrôle
 
-Elle peut soumettre à condition, suspendre ou interdire les projets
+1 La Direction assure, par le Service du médecin cantonal et le Service de la
+
+santé publique, le contrôle des projets de promotion de la santé et de
+prévention ainsi que des institutions qui les conçoivent, les réalisent et/ou
+les évaluent.
+2 Elle peut soumettre à condition, suspendre ou interdire les projets
 susceptibles de porter atteinte à l’autonomie individuelle ou de mettre en
 danger la santé des individus et de la population, notamment en
 encourageant des comportements et des conditions de vie propres à
@@ -250,8 +255,8 @@ gravité.
 jeunes
 Art. 12
 But
-La promotion de la santé et la prévention dans les structures d’accueil de la
-petite enfance et les écoles enfantines, primaires, du cycle d’orientation,
+La promotion de la santé et la prévention dans les structures d’accueil
+extrafamilial et les écoles enfantines, primaires, du cycle d’orientation,
 d’enseignement supérieur et professionnelles ont pour but de contribuer à
 l’équilibre, à l’épanouissement et à l’insertion sociale des enfants et des
 jeunes ainsi qu’au maintien et à l’amélioration de leur santé.
@@ -264,17 +269,24 @@ Organisation et compétences
 tous les partenaires de l’école : autorités communales, commissions
 scolaires, comités et directions d’écoles, corps enseignant et personnel de
 l’école, parents, médecins scolaires, infirmiers et infirmières scolaires,
-chargé-e-s de promotion de la santé et de prévention, personnel des
-services spécialisés. Chacun contribue, selon les besoins, à l’organisation
-et à l’élaboration d’actions de promotion de la santé et de prévention,
+chargé-e-s de promotion de la santé et de prévention, personnel des services
+spécialisés. Chacun contribue, selon les besoins, à l’organisation et à
+l’élaboration d’actions de promotion de la santé et de prévention,
 notamment sous forme de projets d’école.
 2 Les responsables des structures d’accueil de la petite enfance, les
 inspecteurs et inspectrices des écoles enfantines et primaires, les directions
-des cycles d’orientation et les directions des établissements
-d’enseignement supérieur et professionnel organisent régulièrement des
-actions de promotion de la santé et de prévention dans le cadre du plan de
-promotion de la santé.
+des cycles d’orientation et les directions des établissements d’enseignement
+supérieur et professionnel organisent régulièrement des actions de
+promotion de la santé et de prévention dans le cadre du plan de promotion
+de la santé.
+
+6
+
+Santé, promotion et prévention – R
+
 Art. 14
+
+821.0.11
 
 Programmes
 
@@ -284,17 +296,11 @@ programme de la promotion de la santé et de la prévention auprès des
 enfants et des jeunes, compte tenu des différents types d’écoles.
 2 L’éducation sexuelle et la prévention des abus sexuels et du SIDA ainsi
 que la prévention des comportements de dépendance doivent
-obligatoirement être traitées selon les programmes établis par les
-6
-
-Santé, promotion et prévention – R
-
-821.0.11
-
-Directions concernées. Les autorités scolaires peuvent, pour ces domaines,
-faire appel à des intervenants et intervenantes extérieurs, dont les projets
-doivent avoir été agréés par les Directions concernées. D’autres mesures
-préventives peuvent être rendues obligatoires.
+obligatoirement être traitées selon les programmes établis par les Directions
+concernées. Les autorités scolaires peuvent, pour ces domaines, faire appel
+à des intervenants et intervenantes extérieurs, dont les projets doivent avoir
+été agréés par les Directions concernées. D’autres mesures préventives
+peuvent être rendues obligatoires.
 3 Les actions organisées dans le cadre d’un programme doivent être
 conformes au plan de promotion de la santé et peuvent être subventionnées
 conformément aux articles 9 et 10 du présent règlement, un
@@ -315,11 +321,8 @@ prévention, des animateurs et animatrices de santé).
 autorités scolaires des médecins scolaires. Les autorités scolaires informent
 sans délai la Direction de leur choix.
 Art. 16
-
 Tâches
-
 1 Les médecins scolaires ont en particulier pour tâches :
-
 a) de procéder au dépistage des troubles de la santé physique et psychique
 et de s’assurer, en collaboration avec les parents, que les enfants et les
 jeunes souffrant de troubles soient pris en charge par leurs médecins
@@ -330,50 +333,46 @@ identifiés ou qui ont été identifiés par les médiateurs et médiatrices
 scolaires, le personnel enseignant ou les membres des directions
 d’écoles, lorsque les médecins traitants habituels ne peuvent pas être
 sollicités ;
-c) d’appliquer, sur ordre du Service du médecin cantonal, les mesures de
-protection en cas de maladies transmissibles ;
-d) de procéder aux vaccinations selon le programme établi par la
-Direction ;
-e) d’apprécier, d’office ou sur requête des autorités scolaires des
-différents degrés, l’hygiène et l’ergonomie des locaux et du matériel.
 7
 
 Santé, promotion et prévention – R
 
 821.0.11
 
+c) d’appliquer, sur ordre du Service du médecin cantonal, les mesures de
+protection en cas de maladies transmissibles ;
+d) de procéder aux vaccinations selon le programme établi par la
+Direction ;
+e) d’apprécier, d’office ou sur requête des autorités scolaires des différents
+degrés, l’hygiène et l’ergonomie des locaux et du matériel.
 2 L’organisation de la médecine scolaire et les mesures à prendre dans ce
-
 cadre sont fixées par voie d’ordonnance, pour chaque niveau scolaire.
-
 3 Les élèves de l’école enfantine ainsi que les élèves de l’école primaire
-
 sont soumis à une visite médicale obligatoire.
-
 Art. 17
+
 Financement
+
+1
+
 Sous réserve des prestations couvertes par l’assurance-maladie
 obligatoire, le financement des tâches énumérées à l’article 16 du présent
 règlement est à la charge des communes.
 2 La rétribution des médecins scolaires est fixée conventionnellement entre
 la Direction et les médecins scolaires. Le travail administratif est facturé
 selon les directives établies à cet effet par la Direction.
-1
-
 5. Vaccinations
 Art. 18
 Généralités
-En cas d’épidémie, le Conseil d’Etat peut décréter l’obligation de
-vacciner ou de revacciner tout ou partie de la population du canton ou
-d’une région donnée. La Direction, par le Service du médecin cantonal,
-prend alors toutes les mesures utiles pour que ces vaccinations et
-revaccinations soient faites sans tarder. La Direction se charge en
-particulier de l’information du public et désigne les médecins vaccinateurs.
+1 En cas d’épidémie, le Conseil d’Etat peut décréter l’obligation de vacciner
+ou de revacciner tout ou partie de la population du canton ou d’une région
+donnée. La Direction, par le Service du médecin cantonal, prend alors
+toutes les mesures utiles pour que ces vaccinations et revaccinations soient
+faites sans tarder. La Direction se charge en particulier de l’information du
+public et désigne les médecins vaccinateurs.
 2 Le Conseil d’Etat encourage également la population à se faire vacciner
 conformément au plan de vaccination de routine établi par la
 Confédération.
-1
-
 Art. 19 à 21
 …
 Art. 22
@@ -382,11 +381,6 @@ Vaccinations facultatives et gratuites
 a) Principe
 1 Le Service du médecin cantonal organise, dans les écoles enfantines et
 primaires, les vaccinations facultatives et gratuites contre la diphtérie, le
-tétanos, la coqueluche, la poliomyélite ainsi que contre la rubéole, les
-oreillons et la rougeole.
-2 Le Service du médecin cantonal organise également, dans les cycles
-d’orientation, les vaccinations facultatives et gratuites contre la diphtérie,
-le tétanos, la rubéole, les oreillons, la rougeole ainsi que l’hépatite B.
 
 8
 
@@ -394,6 +388,11 @@ Santé, promotion et prévention – R
 
 821.0.11
 
+tétanos, la coqueluche, la poliomyélite ainsi que contre la rubéole, les
+oreillons et la rougeole.
+2 Le Service du médecin cantonal organise également, dans les cycles
+d’orientation, les vaccinations facultatives et gratuites contre la diphtérie, le
+tétanos, la rubéole, les oreillons, la rougeole ainsi que l’hépatite B.
 Art. 23
 b) Organisation
 1 Le Service du médecin cantonal charge les médecins scolaires de
@@ -411,27 +410,27 @@ des certificats de vaccination des enfants et des jeunes scolarisés aux
 niveaux primaire et du cycle d’orientation dans le but de définir le taux de
 protection de la population.
 Art. 24
+
 Financement
+
+1
+
 Sous réserve des prestations couvertes par l’assurance-maladie
 obligatoire, les programmes de vaccination organisés dans les écoles sont
 financés par le canton.
 2 La rétribution des médecins scolaires est fixée conventionnellement entre
 la Direction et les médecins scolaires. Le travail administratif est facturé
 selon les directives établies à cet effet par la Direction.
-1
-
 6. Dispositions finales
 Art. 25
+
 Abrogations
+
 Sont abrogés à l’entrée en vigueur du présent règlement :
 a) l’arrêté du 3 janvier 1948 concernant la visite sanitaire des écoles
 primaires (RSF 411.22.71) ;
-b) le règlement du 3 janvier 1948 de la visite sanitaire des écoles
-primaires du canton de Fribourg (RSF 411.22.72) ;
-c) l’arrêté du 17 novembre 1997 instituant la Commission cantonale des
-toxicodépendances (RSF 821.44.13) ;
-d) l’arrêté du 20 novembre 1978 concernant les vaccinations obligatoires
-et facultatives (RSF 821.41.21) ;
+b) le règlement du 3 janvier 1948 de la visite sanitaire des écoles primaires
+du canton de Fribourg (RSF 411.22.72) ;
 
 9
 
@@ -439,12 +438,19 @@ Santé, promotion et prévention – R
 
 821.0.11
 
+c) l’arrêté du 17 novembre 1997 instituant la Commission cantonale des
+toxicodépendances (RSF 821.44.13) ;
+d) l’arrêté du 20 novembre 1978 concernant les vaccinations obligatoires
+et facultatives (RSF 821.41.21) ;
 e) l’arrêté du 31 août 1999 concernant la vaccination contre l’hépatite B
 (RSF 821.41.22).
 Art. 26
+
 Entrée en vigueur
+
 1 Le présent règlement entre en vigueur le 1er septembre 2004.
 2 Toutefois, les articles 2 à 6 entrent en vigueur avec effet rétroactif au 1er
+
 juin 2004.
 
 10
