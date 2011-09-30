@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/28_28_28"
 title: "Loi du 7 octobre 1983 sur l'encouragement de la recherche et de l'innovation (LERI)"
 short: "LERI"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/28_28_28/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-28_28_28-20110101-fr-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/28_28_28/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1984-28_28_28-20111001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ et de l’innovation
 420.1
 
 (LERI)1
-du 7 octobre 1983 (Etat le 1er janvier 2011)
+du 7 octobre 1983 (Etat le 1er octobre 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu 64 de la constitution2,3
@@ -989,13 +989,99 @@ d’autres organes de recherche privés ou publics impliqués.
 
 consultés lorsqu’un accord touche des tâches qui leur incombent.
 
+Section 656
+Paiements compensatoires destinés aux participants à des programmes
+de recherche internationaux
+Art. 16k
+1 Une contribution visant à atténuer une perte de change extraordinaire peut être
+
+allouée, sur demande, aux participants à des programmes de recherche internationaux qui sont soutenus au titre de la présente loi.
+2 Sont habilités à déposer une demande les institutions, chercheurs et entreprises qui
+
+remplissent les conditions suivantes:
+
+56
+
+14
+
+a.
+
+ils touchent des subventions d’une des provenances suivantes:
+1. 7e programme-cadre de recherche de l’UE,
+2. programmes de l’Agence spatiale européenne (ESA),
+3. autres programmes internationaux de recherche, dans la mesure où le
+bénéficiaire ou l’institution employeuse est une institution soutenue par
+la Confédération conformément à l’art. 16;
+
+b.
+
+ils font de la recherche en Suisse dans le cadre de contrats d’encouragement
+de la recherche qui ne sont pas libellés en francs suisses;
+
+c.
+
+à la suite de l’évolution du cours du franc en 2011, la valeur des versements
+auxquels ils ont droit au titre de leurs contrats d’encouragement de la recherche est réduite de plus de 15 % (valeur seuil) en parité de pouvoir d’achat
+par rapport au taux de change en vigueur à la date de la conclusion du
+contrat.
+
+Introduite par le ch. I 1 de la LF du 30 sept. 2011 sur les mesures visant à atténuer les
+effets du franc fort et à améliorer la compétitivité, en vigueur du 1er oct. 2011 au
+30 sept. 2012 (RO 2011 4497; FF 2011 6217).
+
+Encouragement de la recherche et de l’innovation
+
+420.1
+
+3 L’institution employeuse est chargée du dépôt de la demande. Une seule demande
+
+peut être déposée par institution. La demande peut inclure des propositions visant à
+atténuer une perte de change concernant des contributions versées:
+a.
+
+à des chercheurs à titre individuel;
+
+b.
+
+à des groupes de chercheurs;
+
+c.
+
+à des entreprises et à des chercheurs qui travaillent à un même projet que les
+chercheurs visés aux let. a et b.
+
+4 Les entreprises et les chercheurs qui ne sont pas visés à l’al. 3 déposent leur
+
+demande directement de même que les entreprises ayant conclu des contrats dans le
+cadre des programmes de l’ESA.
+5 Les demandes doivent être déposées auprès du Secrétariat d’Etat à l’éducation et à
+
+la recherche d’ici au 30 octobre 2011.
+6 Le Secrétariat d’Etat à l’éducation et à la recherche examine les demandes. Les
+
+critères retenus sont:
+a.
+
+la qualité pour déposer une demande;
+
+b.
+
+la perte de change effective compte tenu des clauses de garantie des risques
+figurant le cas échéant dans le contrat ou d’éventuels paiements compensatoires versés par d’autres entités publiques.
+
+7 Il fixe, sur la base des résultats de l’examen, le montant du paiement compensa-
+
+toire après déduction de la valeur seuil (al. 2, let. c) et dans les limites des moyens
+disponibles.
+8 Le versement se fait en une tranche avant le 20 décembre 2011.
+
 Chapitre 3
 Section 1
 
 Coopération entre les organes de recherche
 Coordination autonome
 
-Art. 1756
+Art. 1757
 
 Coordination au sein de chaque organe de recherche
 
@@ -1008,10 +1094,22 @@ Coordination entre les organes de recherche
 1 Les organes de recherche coordonnent leurs activités en temps utile en échangeant
 
 des informations et en coopérant.
+
+57
+
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419).
+
+15
+
+420.1
+
+Science et recherche
+
 2 Ce faisant, ils tiennent compte des exigences de l’enseignement, de la recherche
 
 exécutée sans l’aide de la Confédération, des recherches exécutées à l’étranger, ainsi
-que de la coordination au sens de la loi fédérale du 28 juin 1968 sur l’aide aux universités57.
+que de la coordination au sens de la loi fédérale du 28 juin 1968 sur l’aide aux universités58.
 
 Section 2
 
@@ -1019,25 +1117,7 @@ Coordination par le Conseil fédéral
 
 Art. 19
 1 Le Conseil fédéral veille à l’utilisation efficace et concertée des fonds fédéraux
-alloués à la recherche et à l’innovation. 58
-
-56
-57
-58
-
-14
-
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
-1er janv. 2011 (RO 2010 651; FF 2009 419).
-[RO 1968 1633, 1972 787, 1985 660 ch. I 24, 1991 857 appendice ch. 5. RO 1992 1027
-art. 20]. Voir actuellement la loi du 8 oct. 1999 (RS 414.20).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
-1er janv. 2011 (RO 2010 651; FF 2009 419).
-
-Encouragement de la recherche et de l’innovation
-
-420.1
-
+alloués à la recherche et à l’innovation. 59
 2 Il prend les mesures nécessaires lorsque la coordination autonome ne suffit pas à
 
 assurer la coopération entre les organes de recherche. A cet effet, il peut notamment
@@ -1045,7 +1125,7 @@ confier certaines tâches de coordination à des commissions existantes ou à de
 3 La Confédération assure l’information sur les projets de recherche et de dévelop-
 
 pement de l’administration fédérale et du domaine des EPF au sens de l’art. 1 de la
-loi du 4 octobre 1991 sur les EPF59. Elle gère une banque de données.60
+loi du 4 octobre 1991 sur les EPF60. Elle gère une banque de données.61
 
 Section 3
 
@@ -1079,6 +1159,26 @@ Objectifs
 1 Les objectifs indiquent les priorités et les tâches essentielles de la politique suisse
 
 de la recherche.
+
+58
+59
+60
+61
+
+16
+
+[RO 1968 1633, 1972 787, 1985 660 ch. I 24, 1991 857 appendice ch. 5. RO 1992 1027
+art. 20]. Voir actuellement la loi du 8 oct. 1999 (RS 414.20).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419).
+RS 414.110
+Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
+(RO 2000 1858; FF 1999 271).
+
+Encouragement de la recherche et de l’innovation
+
+420.1
+
 2 Ils tiennent compte des besoins principaux du pays en matière de recherche, des
 
 tâches des organes de recherche, et des mesures à prendre dans le domaine de la
@@ -1089,30 +1189,13 @@ Art. 22
 
 Formulation des objectifs
 
-1 Le Conseil suisse de la science et de la technologie61 élabore, avec le concours des
+1 Le Conseil suisse de la science et de la technologie62 élabore, avec le concours des
 
 milieux intéressés, des propositions relatives aux objectifs à l’intention du Conseil
 fédéral.
 2 Celui-ci fixe les objectifs après avoir consulté la Conférence universitaire suisse,
 les organes de recherche et les autres milieux concernés.
 3 Il adapte les objectifs aux circonstances.
-
-59
-60
-61
-
-RS 414.110
-Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
-(RO 2000 1858; FF 1999 271).
-Nouvelle dénomination selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le
-1er août 2000 (RO 2000 1858; FF 1999 271). Il a été tenu compte de cette
-modification dans tout le présent texte.
-
-15
-
-420.1
-
-Science et recherche
 
 Art. 23
 
@@ -1121,7 +1204,7 @@ Programmes pluriannuels
 1 Les programmes pluriannuels renseignent sur la politique envisagée par les orga-
 
 nes de recherche en matière de recherche et d’innovation, ainsi que sur les priorités
-et les tâches à moyen terme qu’ils se sont fixées. 62
+et les tâches à moyen terme qu’ils se sont fixées. 63
 2 Ils servent à la coordination et à la collaboration entre les organes de recherche et
 
 contiennent les informations nécessaires à la présentation d’un message selon
@@ -1141,10 +1224,33 @@ b.
 
 les Ecoles polytechniques fédérales et leurs établissements annexes;
 
-c.63 les organes de l’administration fédérale désignés par le Conseil fédéral;
-d.64 la CTI.
+c.64 les organes de l’administration fédérale désignés par le Conseil fédéral;
+d.65 la CTI.
+
+62
+
+63
+64
+65
+
+Nouvelle dénomination selon le ch. I de la LF du 8 oct. 1999, en vigueur depuis le
+1er août 2000 (RO 2000 1858; FF 1999 271). Il a été tenu compte de cette
+modification dans tout le présent texte.
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419).
+Introduite par le ch. I de la LF du 25 sept. 2009, en vigueur depuis le 1er janv. 2011
+(RO 2010 651; FF 2009 419).
+
+17
+
+420.1
+
+Science et recherche
+
 2 Les bénéficiaires de subventions versées en vertu de la loi fédérale du 28 juin 1968
-sur l’aide aux universités65 fournissent les informations nécessaires sur leurs recherches dans le cadre de la planification prévue par cette loi.
+sur l’aide aux universités66 fournissent les informations nécessaires sur leurs recherches dans le cadre de la planification prévue par cette loi.
 
 Art. 25
 
@@ -1164,27 +1270,7 @@ semblée fédérale un rapport sur les programmes pluriannuels selon l’art. 24
 nuels quant à la forme.
 5 Ceux-ci doivent être adaptés aux circonstances.
 
-62
-63
-64
-65
-
-16
-
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
-1er janv. 2011 (RO 2010 651; FF 2009 419).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
-1er janv. 2011 (RO 2010 651; FF 2009 419).
-Introduite par le ch. I de la LF du 25 sept. 2009, en vigueur depuis le 1er janv. 2011
-(RO 2010 651; FF 2009 419).
-[RO 1968 1633, 1972 787, 1985 660 ch. I 24, 1991 857 appendice ch. 5. RO 1992 1027
-art. 20]. Voir actuellement la loi du 8 oct. 1999 (RS 414.20).
-
-Encouragement de la recherche et de l’innovation
-
 Art. 26
-
-420.1
 
 Grandes lignes de la politique gouvernementale et planification
 financière de la Confédération
@@ -1229,43 +1315,37 @@ Planification annuelle
 
 annexes indiquent, dans leurs demandes de crédits, comment ils envisagent d’utiliser
 l’année suivante les crédits prévus dans les programmes pluriannuels.
+
+66
+
+18
+
+[RO 1968 1633, 1972 787, 1985 660 ch. I 24, 1991 857 appendice ch. 5. RO 1992 1027
+art. 20]. Voir actuellement la loi du 8 oct. 1999 (RS 414.20).
+
+Encouragement de la recherche et de l’innovation
+
+420.1
+
 2 Les institutions chargées d’encourager la recherche établissent un plan de réparti-
 
 tion annuel qu’elles soumettent à l’approbation du Département fédéral de
-l’intérieur; celui-ci peut déléguer cette compétence à un office fédéral.66
+l’intérieur; celui-ci peut déléguer cette compétence à un office fédéral.67
 
 Section 4
 Dispositions générales concernant les organes de recherche
 Art. 28
 
 Publication, exploitation et mise en valeur des résultats
-de la recherche67
+de la recherche68
 
 1 Les organes de recherche veillent à ce que les résultats de la recherche soient
 
 accessibles au public, à moins que le maintien du secret ou des obligations contractuelles ne s’opposent à leur diffusion.
 2 Ils encouragent en outre l’exploitation et la mise en valeur des résultats de la
 
-recherche. 68
-
-66
-67
-68
-
-Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
-1er janv. 1996 (RO 1996 99; FF 1995 I 821).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
-1er janv. 2011 (RO 2010 651; FF 2009 419).
-Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
-1er janv. 2011 (RO 2010 651; FF 2009 419).
-
-17
-
-420.1
-
-Science et recherche
-
-Art. 28a69
+recherche. 69
+Art. 28a70
 
 Transfert des résultats de recherches
 
@@ -1281,14 +1361,37 @@ l’institution prend les mesures propres à encourager la mise en valeur des
 résultats, notamment leur exploitation commerciale, et garantit aux inventeurs une part équitable des revenus générés par l’exploitation commerciale
 des résultats;
 
-c.70 le partenaire chargé de la recherche et le partenaire chargé de la mise en
+c.71 le partenaire chargé de la recherche et le partenaire chargé de la mise en
 valeur présentent une réglementation concernant la propriété intellectuelle et
 la titularité des droits.
 2 Si l’institution concernée omet d’entreprendre les démarches prévues à l’al. 1,
 
 let. b, les inventeurs peuvent exiger d’être réinvestis de la propriété intellectuelle ou
 de la titularité des droits.
+
+67
+68
+69
+70
+71
+
+Nouvelle teneur selon le ch. I de la LF du 23 juin 1995, en vigueur depuis le
+1er janv. 1996 (RO 1996 99; FF 1995 I 821).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419).
+Nouvelle teneur selon le ch. I de la LF du 25 sept. 2009, en vigueur depuis le
+1er janv. 2011 (RO 2010 651; FF 2009 419).
+Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
+(RO 2000 1858; FF 1999 271).
+Introduite par le ch. I de la LF du 25 sept. 2009, en vigueur depuis le 1er janv. 2011
+(RO 2010 651; FF 2009 419).
+
+19
+
+420.1
 Art. 29
+
+Science et recherche
 
 Contrôle
 
@@ -1306,7 +1409,7 @@ présente loi.
 
 universitaire suisse, lorsque ces relevés concernent des bénéficiaires de subventions
 au titre de l’aide aux universités.
-3 ...71
+3 ...72
 
 Art. 31
 
@@ -1317,31 +1420,11 @@ Rapports
 activité et l’exécution des programmes pluriannuels; les bénéficiaires de subventions
 au titre de l’aide aux universités font rapport sur les recherches qu’ils effectuent au
 moyen de ces subventions, selon l’art. 20 de la loi fédérale du 28 juin 1968 sur l’aide
-aux universités72.
-69
-70
-71
-72
-
-18
-
-Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
-(RO 2000 1858; FF 1999 271).
-Introduite par le ch. I de la LF du 25 sept. 2009, en vigueur depuis le 1er janv. 2011
-(RO 2010 651; FF 2009 419).
-Abrogé par le ch. 9 de l’annexe à la loi du 9 oct. 1992 sur la statistique fédérale
-(RS 1993 2080; FF 1992 I 353).
-[RO 1968 1633, 1972 787, 1985 660 ch. I 24, 1991 857 appendice ch. 5. RO 1992 1027
-art. 20]. Voir actuellement la loi du 8 oct. 1999 (RS 414.20).
-
-Encouragement de la recherche et de l’innovation
-
-420.1
-
+aux universités73.
 2 Le Conseil fédéral règle la forme et le contenu des rapports, fixe le moment de leur
 
 présentation et en informe l’Assemblée fédérale.
-Art. 31a73
+Art. 31a74
 
 Contrats de prestations
 
@@ -1359,9 +1442,27 @@ Exécution
 1 Le Conseil fédéral édicte les dispositions d’exécution après avoir entendu les orga-
 
 nes de recherche concernés.
+
+72
+73
+74
+
+20
+
+Abrogé par le ch. 9 de l’annexe à la loi du 9 oct. 1992 sur la statistique fédérale
+(RS 1993 2080; FF 1992 I 353).
+[RO 1968 1633, 1972 787, 1985 660 ch. I 24, 1991 857 appendice ch. 5. RO 1992 1027
+art. 20]. Voir actuellement la loi du 8 oct. 1999 (RS 414.20).
+Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
+(RO 2000 1858; FF 1999 271).
+
+Encouragement de la recherche et de l’innovation
+
+420.1
+
 2 Le Conseil suisse de la science et de la technologie est l’organe consultatif du Con-
 
-seil fédéral pour l’exécution de la présente loi.74
+seil fédéral pour l’exécution de la présente loi.75
 Art. 33
 
 Référendum et entrée en vigueur
@@ -1369,18 +1470,15 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Elle entre en vigueur le 1er janvier 1984.
 
-73
-74
+75
 
-Introduit par le ch. I de la LF du 8 oct. 1999, en vigueur depuis le 1er août 2000
-(RO 2000 1858; FF 1999 271).
 Nouvelle teneur selon l’art. 19 de la loi du 22 mars 1991 sur l’aide aux universités,
 en vigueur depuis le 1er janv. 1992 (RO 1992 1027; FF 1988 II 1293).
 
-19
+21
 
 420.1
 
-20
+22
 
 Science et recherche
