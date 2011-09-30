@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.113"
 title: "Reglement über die Maturitätsprüfungen"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/83848/de"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/83850/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16979"
 format: "pdf-layout"
 ---
@@ -101,7 +101,7 @@ Schwerpunktfächer
 
 Auflagen bei der Wahl des Schwerpunkt- und Ergänzungsfaches
 
-<sup>5</sup> Eine Sprache die als Grundlagenfach belegt wird, kann nicht gleichzeitig als Schwerpunktfach gewählt werden. Ebenso ist die gleichzeitige Wahl eines Faches als Schwerpunkt- und Ergänzungsfach ausgeschlossen. Die Wahl von Musik, Bildnerischem Gestalten, oder Musik und Bildnerisches Gestalten als Schwerpunktfach schliesst die Wahl von Musik, Bildnerischem Gestalten oder Sport als Ergänzungsfach aus (Art. 9 Abs. 5 MAR).
+<sup>5</sup> Eine Sprache, die als Grundlagenfach belegt wird, kann nicht gleichzeitig als Schwerpunktfach belegt werden.
 
 Zusatzfächer
 
@@ -158,15 +158,13 @@ Zuständig für den Vollzug der eidgenössischen und kantonalen Vorschriften üb
 
 <sup>7</sup> Die Maturitätskommission bezeichnet auf Antrag der Maturitätsschulen die zulässigen Hilfsmittel bei den schriftlichen Prüfungen.
 
-<sup>8</sup> Die Maturitätskommission hat dem Erziehungsrat über die Feststellungen bei den Visitationen Bericht zu erstatten.
+<sup>8</sup> Die Maturitätskommission ist befugt, einen angemeldeten Schüler aus schwer wiegenden Gründen von den Prüfungen auszuschliessen oder wegzuweisen. Einer hingegen an den Regierungsrat gerichteten Beschwerde wird die aufschiebende Wirkung versagt.
 
-<sup>9</sup> Die Maturitätskommission ist befugt, einen angemeldeten Schüler aus schwer wiegenden Gründen von den Prüfungen auszuschliessen oder wegzuweisen. Einer hingegen an den Regierungsrat gerichteten Beschwerde wird die aufschiebende Wirkung versagt.
+<sup>9</sup> Die Mitglieder beziehen die in der Verordnung über die Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionen festgesetzten Vergütungen.
 
-<sup>10</sup> Die Mitglieder beziehen die in der Verordnung über die Entschädigung der nebenamtlichen Richter, Erziehungsräte und ausserparlamentarischen Kommissionen festgesetzten Vergütungen.
+<sup>10</sup> Der Rektor und die Fachlehrpersonen, welche Maturitätsnoten erteilen, sowie die anwesenden Vertreter der Maturitätskommission bilden die Zensurkonferenz, an welcher allfällige Differenzen beglichen und die endgültigen Maturitätsnoten festgesetzt werden. Es wird ein Beschluss-Protokoll geführt.
 
-<sup>11</sup> Der Rektor und die Fachlehrpersonen, welche Maturitätsnoten erteilen, sowie die anwesenden Vertreter der Maturitätskommission bilden die Zensurkonferenz, an welcher allfällige Differenzen beglichen und die endgültigen Maturitätsnoten festgesetzt werden. Es wird ein Beschluss-Protokoll geführt.
-
-<sup>12</sup> Die Maturitätskommission ist auch Prüfungskommission für die Abschlussprüfungen an den übrigen Mittelschultypen.
+<sup>11</sup> Die Maturitätskommission ist auch Prüfungskommission für die Abschlussprüfungen an den übrigen Mittelschultypen.
 
 ###### § 9 Erziehungsrat
 
@@ -235,7 +233,7 @@ Zur Maturitätsprüfung wird zugelassen:
 - 4. Schwerpunktfach
 - 5. Englisch / Latein oder das Ergänzungsfach
 
-<sup>2</sup> Das fünfte Prüfungsfach wird jährlich innerhalb der zur Wahl stehenden Fächer durch die einzelne Maturitätsschule bestimmt. Die Maturitätsschulen teilen dem Erziehungsdepartement rechtzeitig mit, welche Fächer geprüft werden.
+<sup>2</sup> Das fünfte Prüfungsfach wird jährlich innerhalb der zur Wahl stehenden Fächer durch die einzelne Maturitätsschule bestimmt. Die Maturitätsschulen teilen dem Amt für Mittel- und Hochschulen rechtzeitig mit, welche Fächer geprüft werden.
 
 <sup>3</sup> Die schriftliche Prüfung in den musischen Schwerpunkt- und Ergänzungsfächern (Musik, Bildnerisches Gestalten) sowie im Ergänzungsfach Sport kann praktische Teilbereiche enthalten.
 
@@ -271,7 +269,7 @@ Prüfungsfächer Zusätzliche
 
 ###### § 20[^16] b) durch die Maturitätskommission
 
-<sup>1</sup> Die Rektorate der Maturitätsschulen haben sämtliche schriftlichen Prüfungen mindestens vierzehn Tage vor der mündlichen Prüfung den vom Erziehungsdepartement bestimmten Mitgliedern der Maturitätskommission zur Durchsicht zuzustellen.
+<sup>1</sup> Die Rektorate der Maturitätsschulen haben sämtliche schriftlichen Prüfungen mindestens vierzehn Tage vor der mündlichen Prüfung den vom Amt für Mittel- und Hochschulen bestimmten Mitgliedern der Maturitätskommission zur Durchsicht zuzustellen.
 
 <sup>2</sup> Die Kommissionsmitglieder haben die kontrollierten Prüfungen spätestens zwei Tage vor der mündlichen Prüfung an das Rektorat der betreffenden Maturitätsschule zurückzusenden.
 
@@ -354,9 +352,7 @@ Auf- oder Abrundung
 
 <sup>2</sup> Ist die Prüfungsnote identisch mit der Jahresnote, so wird die Maturitätsnote auf die nächste halbe oder ganze Zahl aufgerundet.
 
-<sup>3</sup> Ergibt sich bei denjenigen Fächern, in denen keine Maturitätsprüfung stattfindet und somit gemäss § 28 Abs. 1 Bst. b) die Durchschnittsnote der Schulzeugnisse der letzten beiden Semester relevant ist, ein Bruch, der zwischen zwei halben Zahlen liegt, so wird als Rundungskriterium der nicht gerundete Durchschnitt der einzelnen Semesterzeugnisse herangezogen.
-
-<sup>4</sup> Ist auch diese Note eine Viertelnote, so wird sie auf die nächste halbe oder ganze Zahl aufgerundet.
+<sup>3</sup> Ergibt sich bei denjenigen Fächern, in denen keine Maturitätsprüfung stattfindet und somit gemäss § 28 Abs. 1 Bst. b) die Durchschnittsnote der Schulzeugnisse der letzten beiden Semester relevant ist, ein Bruch, der zwischen zwei halben Zahlen liegt, so wird auf die nächste halbe oder ganze Zahl aufgerundet.
 
 Anerkennung von nicht an der Schule erworbenen Fächernoten
 
@@ -400,7 +396,9 @@ Zusatzfächer:
 - 14. Wirtschaft und Recht
 - 15. Philosophie
 - 16. Sport
-- 17. Weitere Fächer Bestehensnormen
+- 17. Weitere Fächer
+
+Bestehensnormen
 
 <sup>2</sup> Das Maturitätszeugnis kann nicht ausgestellt werden, wenn unter den Maturitätsnoten der dreizehn Maturitätsfächer gemäss Abs. 1 dieses Paragrafen
 
@@ -438,7 +436,8 @@ Der Maturitätsausweis muss enthalten:
 - e) die Noten der Maturitätsfächer sowie der zusätzlichen Fächer gemäss § 31 Abs. 1;
 - f) das Thema der Maturaarbeit;
 - g) gegebenenfalls einen Hinweis auf die Zweisprachigkeit der Maturität mit Angabe der zweiten Sprache;
-- h) die Unterschrift des Vorstehers des Bildungsdepartements, des Präsidenten der Maturitätskommission sowie des Rektors der Schule.
+
+### h) die Unterschrift des Vorstehers des Bildungsdepartements, des Präsidenten der Maturitätskommission sowie des Rektors der Schule.
 
 ###### § 35 Beschwerdeverfahren
 
@@ -464,30 +463,30 @@ Das Reglement über die Maturitätsprüfungen vom 16. Dezember 1987[^26] und die
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 19-336 mit Änderungen vom 25. Mai 2000 (GS 19-612), vom 18. Februar 2005 (GS 21-10), vom 14. Februar 2008 (GS 22-11) und vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75b).
+[^1]: GS 19-336 mit Änderungen vom 25. Mai 2000 (GS 19-612), vom 18. Februar 2005 (GS 21-10), vom 14. Februar 2008 (GS 22-11), vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75b) und vom 6. Juli 2011 (GS 23-9).
 [^2]: Ingress in der Fassung vom 11. September 2009.
 [^3]: Abs. 1 in der Fassung vom 11. September 2009.
-[^4]: Abs. 1, 2, 4 und 6 (neu) in der Fassung vom 14. Februar 2008.
+[^4]: Abs. 1, 2, 4 und 6 (neu) in der Fassung vom 14. Februar 2008 und Abs. 5 in der Fassung vom 6. Juli 2011.
 [^5]: Abs. 1 und 3 in der Fassung vom 14. Februar 2008.
 [^6]: Abs. 1 und 2 in der Fassung vom 11. September 2009.
 [^7]: Fassung vom 11. September 2009.
-[^8]: Abs. 1, 11 und 12 in der Fassung vom 14. Februar 2008; Abs. 6 Bst. c aufgehoben am 11. September 2009; bisheriger Bst. d wird zu Bst. c.
+[^8]: Abs. 1, 11 und 12 in der Fassung vom 14. Februar 2008; Abs. 6 Bst. c aufgehoben am 11. September 2009, bisheriger Bst. d wird zu Bst. c; Abs. 8 aufgehoben am 6. Juli 2011, bisherige Abs. 9 bis 12 werden zu Abs. 8 bis 11.
 [^9]: Fassung vom 14. Februar 2008.
 [^10]: Bst. a und b aufgehoben am 11. September 2009; bisherige Bst. c und d werden zu Bst. a und b.
 [^11]: Abs. 1 und 2 in der Fassung vom 11. September 2009.
 [^12]: Abs. 2 in der Fassung vom 11. September 2009.
-[^13]: Abs. 3 neu eingefügt am 18. Februar 2005; bisheriger Abs. 3 wird zu Abs. 4.
+[^13]: Abs. 2 in der Fassung vom 6. Juli 2011; Abs. 3 neu eingefügt am 18. Februar 2005; bisheriger Abs. 3 wird zu Abs. 4.
 [^14]: Abs. 1 in der Fassung vom 11. September 2009.
 [^15]: Abs. 1 in der Fassung vom 14. Februar 2008; Überschrift und Abs. 2 in der Fassung vom 11. September 2009.
-[^16]: Abs. 1 in der Fassung vom und Abs. 2 aufgehoben am 18. Februar 2005; bisherige Abs. 3 und 4 werden zu Abs. 2 und 3.
+[^16]: Abs. 1 in der Fassung vom 6. Juli 2011; Abs. 2 aufgehoben am 18. Februar 2005, bisherige Abs. 3 und 4 werden zu Abs. 2 und 3.
 [^17]: Abs. 2 in der Fassung vom 11. September 2009; Abs. 3 neu eingefügt am 18. Februar 2005; bisheriger Abs. 3 wird zu Abs. 4.
 [^18]: Fassung vom 11. September 2009.
 [^19]: Abs. 4 in der Fassung vom 14. Februar 2008.
 [^20]: Fassung vom 14. Februar 2008.
-[^21]: Abs. 1, 3 und 4 in der Fassung vom 14. Februar 2008; Abs. 2 in der Fassung vom 11. September 2009.
+[^21]: Abs. 1 in der Fassung vom 14. Februar 2008; Abs. 2 in der Fassung vom 11. September 2009; Abs. 3 in der Fassung vom und Abs. 4 aufgehoben am 6. Juli 2011.
 [^22]: Abs. 1 und 2 in der Fassung vom 14. Februar 2008.
 [^23]: Abs. 1 bis 3 in der Fassung vom 14. Februar 2008.
 [^24]: Bst, e, f und h in der Fassung vom 14. Februar 2008.
 [^25]: Abs. 1 und 2 in der Fassung vom 14. Februar 2008; Abs. 3 neu eingefügt am 11. September 2009.
 [^26]: GS 17-751.
-[^27]: Änderungen vom 25. Mai 2000 sind am 25. Mai 2000 (Abl 2000 958), vom 18. Februar 2005 am 1. März 2005 (Abl 2005 346), vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1271) und vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200) in Kraft getreten.
+[^27]: Änderungen vom 25. Mai 2000 sind am 25. Mai 2000 (Abl 2000 958), vom 18. Februar 2005 am 1. März 2005 (Abl 2005 346), vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1271), vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200) und vom 6. Juli 2011 am 1. Oktober 2011 (Abl 2011 1587) in Kraft getreten.
