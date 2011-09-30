@@ -1,196 +1,208 @@
 ---
 jurisdiction: "ZH"
 number: "415.425"
-title: "Verordnung über den Studiengang und die Organisation des Executive Master of Business Administration Programms (Executive MBA) der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
+title: "Verordnung über den Weiterbildungsstudiengang Executive Master of Business Administration (Executive MBA) an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2004-07-01"
-source: "https://zh.odat.ch/cc/415.425-045.html"
+version: "2011-10-01"
+source: "https://zh.odat.ch/cc/415.425-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22701"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über den Studiengang und die Organisation des Executive Master of Business Administration Programms (Executive MBA) der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich
+Verordnung über den Weiterbildungsstudiengang Executive Master of Business Administration (Executive MBA) an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich
 
-(vom 29. September 2003)[^1]
+(vom 27. Juni 2011)[^1][^2]
 
 Der Universitätsrat beschliesst:
 
-# I. Allgemein
+# I. Grundlagen
 
-###### § 1 Trägerschaft
+###### § 1 Anwendungsbereich
 
-Die Wirtschaftswissenschaftliche Fakultät der Universität Zürich ist Trägerin des Executive MBA Programms der Universität Zürich. Den erfolgreichen Kandidatinnen und Kandidaten des Programms wird der Titel «Executive MBA der Universität Zürich» verliehen.
+Diese Verordnung regelt die Durchführung und die Organisation des Weiterbildungsstudienganges Executive MBA an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich. Der Leitende Ausschuss erlässt ausführende Bestimmungen.
 
-###### § 2 Zielsetzung
+###### § 2 Trägerschaft und verliehener Titel
 
-Das Executive MBA Programm ist eine berufsbegleitende universitäre Weiterbildung mit dem Zweck, die Voraussetzungen und Fähigkeiten zur Gesamtführung von Unternehmen zu vermitteln. Es verbindet akademische Lehre und Forschung mit unternehmerischer Praxis.
+Die Trägerschaft obliegt der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich. Den erfolgreichen Absolventinnen und Absolventen wird der Abschluss «Executive MBA UZH» verliehen.
 
-In seinen Kursen orientiert es sich an folgenden Zielen:
+###### § 3 Zielsetzung
 
-- 1. Wissenserweiterung, d. h. die Vermittlung von neuen Kenntnissen zur Gesamtführung von Unternehmen,
-- 2. Wissensvertiefung, d. h. die Analyse des neuen Wissens aus der Sicht der praktischen Anwendung,
-- 3. Wissensverwertung, d. h. die Behandlung von aktuellen Problemstellungen der Führungskräfte auf dem Gebiete des Managements.
+<sup>1</sup> Der Studiengang ist eine berufsbegleitende universitäre Weiterbildung mit dem Zweck, die Voraussetzungen und Fähigkeiten zur Gesamtführung von Unternehmen zu vermitteln. Er richtet sich an Führungskräfte, die sich für ihre aktuelle oder künftige Tätigkeit profunde Kenntnisse in der Gesamtführung von Unternehmen erarbeiten wollen.
 
-###### § 3 Teilnehmerinnen und Teilnehmer
+<sup>2</sup> Der Studiengang verbindet akademische Lehre und Forschung mit unternehmerischer Praxis und fördert gleichzeitig fachliche, methodische sowie soziale Kompetenzen.
 
-Das Executive MBA Programm richtet sich generell an Führungskräfte, die sich für ihre aktuelle oder künftige Tätigkeit profunde Kenntnisse in der Gesamtführung von Unternehmen erarbeiten wollen.
+###### § 4 Zulassung zum Studiengang
 
-Die Teilnehmerinnen und Teilnehmer verfügen über einen Hochschulabschluss oder ausnahmsweise über eine äquivalente Ausbildung. Zudem werden gute wirtschaftliche Grundkenntnisse und eine mehrjährige Erfahrung in der Managementpraxis sowie ein einwandfreier Leumund vorausgesetzt.
+<sup>1</sup> Die Studierenden verfügen über einen Hochschulabschluss auf Masterstufe sowie gute wirtschaftliche Grundkenntnisse und mehrjährige Managementerfahrung. In Ausnahmefällen können Personen mit einem Hochschulbachelor sowie langjähriger Managementerfahrung oder mit einer gleichwertigen Qualifikation zugelassen werden. Über die Gleichwertigkeit entscheidet der Leitende Ausschuss «sur dossier» und abschliessend.
 
-Pro Studiengang werden in der Regel nicht mehr als 50 Teilnehmerinnen und Teilnehmer zugelassen.
+<sup>2</sup> Für Studienbewerberinnen und -bewerber, welche aufgrund eines Hochschulbachelors oder einer gleichwertigen Qualifikation zugelassen werden sollen, kann die Zulassung von einer erfolgreichen schriftlichen Aufnahmeprüfung abhängig gemacht werden. Diese kann beliebig oft wiederholt werden.
 
-Der Leitende Ausschuss erlässt eine Richtlinie, welche das Aufnahmeverfahren regelt.
+<sup>3</sup> Pro Studiengang werden in der Regel maximal 50 Studierende zugelassen. Diese werden an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich immatrikuliert.
+
+<sup>4</sup> Es besteht kein Anspruch auf Zulassung.
 
 # II. Organisation
 
-###### § 4 a) Fakultät
+###### § 5 Wirtschaftswissenschaftliche Fakultät
 
-Die Wirtschaftswissenschaftliche Fakultät übt die Aufsicht über das Executive MBA Programm aus.
+<sup>1</sup> Die Wirtschaftswissenschaftliche Fakultät übt die Aufsicht über den Studiengang aus. Der Studiengang unterliegt den Qualitätsanforderungen der Universität Zürich.
 
-Auf Antrag des Leitenden Ausschusses wählt sie die Präsidentin oder den Präsidenten und die Mitglieder des Leitenden Ausschusses sowie die Direktorin oder den Direktor des Executive MBA Programms.
+<sup>2</sup> Die Fakultät wählt auf Antrag des Leitenden Ausschusses die Präsidentin oder den Präsidenten und die Mitglieder des Leitenden Ausschusses sowie die Direktorin oder den Direktor.
 
-Sie genehmigt das Lehrkonzept und verleiht den Titel «Executive MBA der Universität Zürich».
+<sup>3</sup> Die Wirtschaftswissenschaftliche Fakultät verleiht den Titel «Executive MBA UZH».
 
-###### § 5 b) Leitender Ausschuss
+###### § 6 Leitender Ausschuss
 
-Der Leitende Ausschuss besteht aus acht bis zwölf Mitgliedern.
+<sup>1</sup> Der Leitende Ausschuss besteht aus acht bis zwölf Mitgliedern sowie zusätzlich einer Präsidentin oder einem Präsidenten. Die Direktorin oder der Direktor nimmt an den Sitzungen mit beratender Stimme teil.
 
-In der Regel sind mindestens die Hälfte der Mitglieder ordentliche oder ausserordentliche Professorinnen oder Professoren der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich. Hinzu kommt mindestens ein Mitglied aus dem Kreis der ehemaligen Absolventinnen und Absolventen. Die übrigen Mitglieder sind Persönlichkeiten aus Wissenschaft, Wirtschaft und Politik.
+<sup>2</sup> Mindestens die Hälfte der Mitglieder sind Professorinnen oder Professoren der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich. Hinzu kommt mindestens ein Mitglied aus dem Kreis der ehemaligen Absolventinnen und Absolventen. Die übrigen Mitglieder sind Persönlichkeiten aus Wissenschaft, Wirtschaft und Politik.
 
-Die Mitglieder werden auf vier Jahre gewählt. Wiederwahl ist zulässig.
+<sup>3</sup> Die Mitglieder werden von der Fakultät auf vier Jahre gewählt. Wiederwahl ist zulässig.
 
-Er hat insbesondere folgende Aufgaben:
+<sup>4</sup> Die Präsidentin oder der Präsident wird auf Antrag des Leitenden Ausschusses von der Fakultät gewählt. Sie oder er hat bei Stimmengleichheit den Stichentscheid.
 
-- 1. Planung und Entwicklung von Lehrkonzepten,
-- 2. Entscheid über das Lehrprogramm und über die zuzulassenden Teilnehmerinnen und Teilnehmer,
-- 3. Regelung der Qualitätssicherung, insbesondere durch die Festlegung von Zulassungsprinzipien, von Auswahlkriterien und von zu erreichenden Prüfungsleistungen bzw. Kreditpunkten,
-- 4. Genehmigung des Budgets, der Kursgelder, der Dozentenhonorare und der Jahresrechnung sowie Bewilligung von Ausgaben ausserhalb des Budgets,
-- 5. Entscheid über die Entgegennahme von Geldern aus der Wirtschaft, vorbehältlich § 13 des Finanzreglements der Universität Zürich[^2],
-- 6. Vorschläge an die Wirtschaftswissenschaftliche Fakultät für die Bestellung der Mitglieder des Leitenden Ausschusses und von dessen Präsidium und zur Wahl des Direktors oder der Direktorin,
-- 7. Antrag an die Wirtschaftswissenschaftliche Fakultät zur Verleihung des «Executive MBA der Universität Zürich». Der Leitende Ausschuss ist für alle Bereiche zuständig, soweit diese nicht in die Zuständigkeit anderer Organe fallen.
+<sup>5</sup> Der Leitende Ausschuss hat insbesondere folgende Aufgaben:
 
-###### § 6 c) Direktorin oder Direktor
+- a. Strategische Ausrichtung und Weiterentwicklung des Programms,
+- b. Entscheid über das Lehrprogramm und die Zuordnung von ECTS Credits,
+- c. Entscheid über die Anrechnung von Kreditpunkten aus äquivalenten in- oder ausländischen Programmen,
+- d. Entscheid über die Zulassung von Studierenden auf Antrag der Direktorin oder des Direktors,
+- e. Entscheid über eine abzulegende Aufnahmeprüfung,
+- f. Genehmigung des Budgets, der Studiengebühren, der Dozierendenhonorare und der Jahresrechnung sowie Bewilligung von Ausgaben ausserhalb des Budgets,
+- g. Entscheid über die Annahme von Geldern aus der Wirtschaft, vorbehältlich des Finanzreglements der Universität Zürich[^3],
+- h. Entscheid über die Annahme und die Vergabe von privaten Institutionen gestifteter Stipendien unter Berücksichtigung der Leitlinien der Stipendiengeber,
+- i. Genehmigung des jährlichen Rechenschaftsberichts,
+- j. Antrag an die Wirtschaftswissenschaftliche Fakultät zur Verleihung des Titels «Executive MBA UZH»,
+- k. Vorschläge an die Fakultät für die Bestellung der Mitglieder des Leitenden Ausschusses und dessen Präsidium sowie zur Wahl des Direktors oder der Direktorin.
 
-Die Direktorin oder der Direktor des Executive MBA Programms ist Mitglied der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich.
+<sup>6</sup> Der Leitende Ausschuss ist für alle Bereiche zuständig, soweit diese nicht in die Zuständigkeit anderer Organe fallen.
 
-Sie oder er ist verantwortlich für die operationelle Führung. Zusammen mit der Präsidentin oder dem Präsidenten des Leitenden Ausschusses vertritt sie oder er das Executive MBA Programm nach aussen.
+###### § 7 Direktorin oder Direktor
 
-Der Direktorin oder dem Direktor kommen insbesondere folgende Verantwortlichkeiten zu:
+<sup>1</sup> Die Direktorin oder der Direktor ist für die operative Führung des Studienganges verantwortlich. Sie oder er ist ein Mitglied der Wirtschaftswissenschaftlichen Fakultät und vertritt zusammen mit der Präsidentin oder dem Präsidenten des Leitenden Ausschusses den Studiengang nach aussen.
 
-- 1. Pflege des Kontaktes mit den gegenwärtigen und künftigen Dozentinnen und Dozenten und Erteilung der erforderlichen Lehraufträge,
-- 2. Förderung der Zusammenarbeit zwischen den Dozentinnen und Dozenten,
-- 3. Anstellung und Führung der Mitarbeiterinnen und Mitarbeiter,
-- 4. Antrag an den Leitenden Ausschuss über die zuzulassenden Teilnehmerinnen und Teilnehmer,
-- 5. Marktforschung und Ausarbeitung von Vorschlägen für Lehrprogramme und Lehrkonzepte und zur Qualitätssicherung,
-- 6. Organisation des Kreditpunktesystems und administrative Führung der Kreditpunkte,
-- 7. Betreuung und Bewertung der Abschlussarbeiten,
-- 8. Antragstellung auf die Verleihung des Titels «Executive MBA der Universität Zürich» zuhanden der Wirtschaftswissenschaftlichen Fakultät,
-- 9. Erstellung des Budgets und der Rechnungen pro Jahr und Programm sowie eines jährlichen Rechenschaftsberichtes,
-- 10. Regelmässige Beurteilung der Kurstätigkeit,
-- 11. Pflege des Kontaktes zu den Ehemaligen und der internationalen Kontakte auf dem Gebiete des Executive MBA.
+<sup>2</sup> Die Direktorin oder der Direktor ist insbesondere verantwortlich für:
 
-###### § 7 d) Lehrkörper
+- a. Wahl der Dozierenden und Erteilung der erforderlichen Aufträge,
+- b. Pflege des Kontaktes mit den gegenwärtigen und künftigen Dozierenden sowie Förderung der Zusammenarbeit,
+- c. Anstellung und Führung der Mitarbeiterinnen und Mitarbeiter des Studienganges,
+- d. Beratung der Studierenden in Bezug auf den Studiengang und die damit verbundenen Studienleistungen,
+- e. Antrag an den Leitenden Ausschuss über die Zulassung von Studierenden,
+- f. Marktforschung und Ausarbeitung von Vorschlägen für Studienprogramme, Studiengebühren und zur Qualitätssicherung,
+- g. Regelung der Qualitätssicherung, insbesondere Bestimmung der Evaluationskriterien und der zu erreichenden Leistungsnachweise bzw. Festlegung der Kreditpunkte für die einzelnen Module,
+- h. Organisation und Führung des Kreditpunktesystems (ECTS),
+- i. Entscheid über die Anerkennung von erbrachten Leistungsnachweisen,
+- j. Erstellung des Budgets und der Rechnungen pro Jahr und Studiengang,
+- k. Erstellung eines jährlichen Rechenschaftsberichtes,
+- l. Evaluation der einzelnen Module sowie des gesamten Studienganges,
+- m. Pflege des Kontaktes zu den Ehemaligen der Weiterbildung sowie mit der Wirtschaft und den entsprechenden Verbänden.
 
-Der Lehrkörper besteht aus Dozentinnen und Dozenten der Universität Zürich sowie aus beigezogenen Referentinnen und Referenten, die als Dozentinnen und Dozenten an anderen Universitäten und Hochschulen oder in der Praxis tätig sind.
+###### § 8 Lehrkörper
 
-Der Lehrkörper wird für seine Tätigkeit separat entschädigt.
+<sup>1</sup> Der Lehrkörper besteht aus Dozierenden der Universität Zürich sowie aus beigezogenen Referentinnen und Referenten anderer Hochschulen und weiteren Fachpersonen aus dem Managementbereich. Die Kernthemen werden vorwiegend von Dozierenden der Universität Zürich übernommen. Die Auswahl des Lehrkörpers gewährleistet die inhaltliche Verbindung mit der wirtschaftswissenschaftlichen Forschung an der Universität Zürich.
 
-Für die Dozentinnen und Dozenten der Universität Zürich besteht keine Verpflichtung zur Mitwirkung am Executive MBA.
+<sup>2</sup> Der Lehrkörper wird für seine Tätigkeit separat entschädigt.
 
-# III. Studiengang
+<sup>3</sup> Für die Dozierenden der Universität Zürich besteht weder ein Anspruch noch eine Verpflichtung zur Mitwirkung am Studiengang.
 
-###### § 8 a) Programm
+# III. Module, Leistungsnachweise und ECTS Credits
 
-Das Programm umfasst 80 bis 110 Kurstage und dauert zwei Jahre. Teile des Programms können an einer ausländischen Universität durchgeführt werden.
+###### § 9 Kreditpunktesystem
 
-Der Stoff gliedert sich in inhaltlich und zeitlich kohärente Module. Die Inhalte der Module werden in der jeweiligen Kursausschreibung beschrieben.
+<sup>1</sup> Die Studienleistungen werden gemäss dem europäischen Kreditpunktesystem (ECTS) bemessen.
 
-###### § 9 b) Kreditpunkte
+<sup>2</sup> Der Stoff gliedert sich in inhaltlich und zeitlich kohärente Module. Die Ziele und die Inhalte der Module werden in der Ausschreibung des Studienganges beschrieben. Der Leitende Ausschuss kann Teile des Studienganges an ausländischen Universitäten und Partnerinstitutionen durchführen.
 
-Für den Titel «Executive MBA» müssen mindestens 80 Kreditpunkte gemäss ECTS-Richtlinien erworben werden. Ein Punkt entspricht dabei einer Arbeitsleistung von 30 Stunden.
+<sup>3</sup> ECTS Credits werden für bestandene Module sowie für die angenommene Abschlussarbeit vergeben.
 
-In Einzelfällen entscheidet der Leitende Ausschuss auf Antrag über die Anrechnung von maximal 18 Kreditpunkten aus anderen äquivalenten in- oder ausländischen Programmen.
+<sup>4</sup> Ein ECTS Credit entspricht einer Arbeitsleistung von etwa 30 Stunden.
 
-###### § 10 c) Leistungsnachweis
+<sup>5</sup> Auf Antrag entscheidet der Leitende Ausschuss über die Anrechnung von maximal 18 ECTS Credits aus einem äquivalenten in- oder ausländischen Programm.
 
-Ein Modul gilt dann als bestanden, wenn der zugehörige Leistungsnachweis mindestens als genügend bewertet wird.
+###### § 10 Leistungsnachweise
 
-Ein Leistungsnachweis besteht in der Regel aus einer mündlichen oder schriftlichen Prüfung oder einer schriftlichen Arbeit.
+<sup>1</sup> Ein Modul gilt dann als bestanden, wenn der dazugehörige Leistungsnachweis mit Erfolg erbracht worden ist. Ein Leistungsnachweis besteht insbesondere aus:
 
-Ein ungenügender Leistungsnachweis muss innert zweier Monate ab Kenntnis des Nichtbestehens am nächstmöglichen Termin wiederholt werden. Ansonsten gilt er als definitiv nicht bestanden.
+- a. Mündlichen oder schriftlichen Prüfungen über den Stoff eines Moduls,
+- b. Referaten im Rahmen eines Moduls,
+- c. Schriftlichen Arbeiten im Rahmen eines Moduls,
+- d. Nachweisen von im Selbststudium erbrachten Studienleistungen.
 
-###### § 11 d) Abmeldung von Leistungsnachweisen oder vom Kolloquium
+<sup>2</sup> Die jeweilige Form des Leistungsnachweises wird von der Direktorin oder dem Direktor in Absprache mit der zuständigen Dozentin oder dem zuständigen Dozenten festgelegt.
 
-Tritt vor Beginn oder während der Durchführung eines Leistungsnachweises oder des Kolloquiums ein zwingender, unvorhersehbarer und unabwendbarer Verhinderungsgrund ein, ist der Direktorin oder dem Direktor unverzüglich ein schriftliches, begründetes und mit einer entsprechenden Bestätigung (insbesondere ärztliches Zeugnis) versehenes Abmeldegesuch einzureichen.
+<sup>3</sup> Die Bewertung der Leistungsnachweise erfolgt durch die Dozierenden, welche die entsprechende Veranstaltung durchgeführt haben.
 
-Wird das Abmeldegesuch von der Direktorin oder vom Direktor nicht bewilligt, gilt der Leistungsnachweis oder das Kolloquium als nicht bestanden.
+<sup>4</sup> Ein ungenügender Leistungsnachweis kann einmal am nächstmöglichen Termin, spätestens nach zwei Monaten ab Kenntnis des Nichtbestehens, wiederholt werden. Andernfalls gilt er als definitiv nicht bestanden.
 
-Bleibt eine Teilnehmerin oder ein Teilnehmer einem Leistungsnachweis oder dem Kolloquium unabgemeldet fern, gilt dieser oder dieses als nicht erbracht.
+<sup>5</sup> Die Studierenden erhalten nach jeweils einem Semester eine Aufstellung über die bisher erworbenen ECTS Credits. Gegen die Aufstellung kann innert einer Frist von 30 Tagen Einsprache beim Leitenden Ausschuss gemacht werden. Gegen den Entscheid des Leitenden Ausschusses ist in Bezug auf die neu in der Aufstellung aufgeführten Leistungen ein Rekurs an die Rekurskommission der Zürcher Hochschulen innert 30 Tagen möglich.
 
-###### § 12 e) Betrugshandlungen
+###### § 11 Abmeldung
 
-Bei Betrugshandlungen, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, sich während der Durchführung eines Leistungsnachweises unerlaubterweise unterhält, die Abschlussarbeit nicht selbstständig verfasst oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, erklärt der Leitende Ausschuss den Leistungsnachweis oder die Abschlussarbeit als nicht bestanden oder einen ausgestellten Ausweis als ungültig.
+<sup>1</sup> Tritt vor oder während der Erbringung eines Leistungsnachweises ein zwingender, unvorhersehbarer und unabwendbarer Verhinderungsgrund ein, ist der Direktorin oder dem Direktor unverzüglich ein schriftliches, begründetes und mit einer entsprechenden Bestätigung (insbesondere einem ärztlichem Zeugnis) versehenes Abmeldegesuch einzureichen. Im Zweifelsfall kann eine vertrauensärztliche Abklärung verlangt werden.
 
-Wurde der Grad bereits verliehen, so wird dieser auf Grund eines Fakultätsbeschlusses aberkannt; allfällige Urkunden werden eingezogen.
+<sup>2</sup> Wird das Abmeldegesuch von der Direktorin oder vom Direktor abgelehnt, gilt der Leistungsnachweis als nicht bestanden.
 
-###### § 13 f) Benotung
+<sup>3</sup> Die verspätete Geltendmachung von Abmeldungsgründen, die sich auf einen bereits abgelegten Leistungsnachweis beziehen, ist ausgeschlossen.
 
-Die Leistungsnachweise, die Abschlussarbeit sowie das Kolloquium werden mit den Noten 1–6 bewertet. Halbe Noten sind zulässig. Noten unter 4 sind ungenügend.
+<sup>4</sup> Bleibt eine Studentin oder ein Student der Erbringung eines Leistungsnachweises unabgemeldet fern, gilt dieser als nicht bestanden.
 
-Zusätzlich wird eine Note nach ECTS-Bewertungsskala vergeben.
+###### § 12 Benotung
 
-###### § 14 g) Abschlussarbeit und Kolloquium
+<sup>1</sup> Die Leistungsnachweise sowie die Abschlussarbeit werden in der Regel mit den Noten 1 bis 6 bewertet. Viertelnoten sind zulässig. Noten unter 4 sind ungenügend. Nicht benotete Leistungsnachweise werden mit «bestanden» oder «nicht bestanden» bewertet.
 
-Die Teilnehmerinnen und Teilnehmer haben in Gruppen eine Abschlussarbeit zu verfassen. Die einzelnen Mitglieder der Gruppe erhalten die gleiche Benotung.
+<sup>2</sup> Die Schlussnote errechnet sich aus dem gewichteten Mittel der Noten der bestandenen Module.
 
-Die eingereichte Abschlussarbeit wird entweder angenommen oder, falls sie ungenügend ist, zur einmaligen Verbesserung innerhalb von maximal zwei Monaten zurückgewiesen. Eine wiederum als ungenügend qualifizierte Arbeit wird definitiv abgelehnt.
+###### § 13 Diploma Supplement
 
-Jede angenommene Abschlussarbeit wird im Rahmen eines maximal eine Stunde dauernden Kolloquiums präsentiert. Dabei hat jedes Mitglied einzeln über seinen Anteil zu berichten.
+Zu jedem Abschluss wird ein Diploma Supplement (Diplomzusatz) in deutscher und englischer Sprache ausgestellt.
 
-Eine ungenügende Präsentation kann innerhalb von maximal zwei Monaten einmal wiederholt werden. Wird sie wiederum als ungenügend qualifiziert, wird sie definitiv abgelehnt.
+###### § 14 Betrugshandlungen
 
-###### § 15 h) Titel «Executive MBA Universität Zürich»
+<sup>1</sup> Bei Betrugshandlungen, insbesondere wenn jemand unerlaubte Hilfsmittel mitbringt oder verwendet, sich bei der Durchführung des Leistungsnachweises unerlaubterweise unterhält, bei Plagiaten oder bei unrichtigen oder unvollständigen Angaben zur Zulassung, erklärt die Direktorin oder der Direktor den Leistungsnachweis oder die entsprechende Arbeit als nicht bestanden oder einen ausgestellten Ausweis als ungültig.
 
-Der Titel eines «Executive MBA der Universität Zürich» wird verliehen, wenn mindestens 80 Kreditpunkte erzielt wurden sowie die Abschlussarbeit angenommen und mit Erfolg im Kolloquium präsentiert wurde.
+<sup>2</sup> Wurde aufgrund eines ungültig erklärten Leistungsnachweises oder einer Abschlussarbeit ein Titel bzw. ein Abschluss gemäss § 2 verliehen, so wird dieser aufgrund eines Fakultätsbeschlusses aberkannt; allfällig bereits ausgestellte Urkunden werden eingezogen.
 
-Die Schlussnote errechnet sich aus dem mit den jeweiligen Kreditpunkten gewichteten Mittel der Einzelnoten.
+# IV. Studienabschluss
 
-Die Schlussnote bestimmt das Prädikat wie folgt:
+###### § 15 Executive MBA UZH (EMBA UZH)
 
-ab 5,5 summa cum laude (vorzüglich),
+<sup>1</sup> Der EMBA-Studiengang umfasst 70 bis 110 Studientage und dauert 3 Semester.
 
-ab 5 magna cum laude (sehr gut),
+<sup>2</sup> Der EMBA-Titel wird verliehen, wenn mindestens 80 ECTS Credits erworben sind, die Abschlussarbeit mit Erfolg bestanden wurde und die Studiengebühren vollumfänglich geleistet wurden.
 
-ab 4,5 cum laude (gut),
+<sup>3</sup> Studierende, denen der Titel nicht verliehen wird, erhalten einen Nachweis über die erbrachten Leistungen.
 
-ab 4 rite (genügend).
+###### § 16 Abschlussarbeit
 
-Zusätzlich wird eine Note nach ECTS-Bewertungsskala vergeben.
+<sup>1</sup> Die Abschlussarbeit besteht in der Regel aus einer wissenschaftlichen Abhandlung eines Themas aus dem wirtschaftswissenschaftlichen Bereich. Sie ergibt 10 ECTS Credits.
 
-Studierende, welche am Ende des Programms weniger als 80 Kreditpunkte erzielt haben oder bei denen die Abschlussarbeit oder das Kolloquium als ungenügend qualifiziert wurde, erhalten einen Nachweis über die erzielten Leistungen.
+<sup>2</sup> Die Abschlussarbeit wird in Gruppen verfasst. Die einzelnen Mitglieder der Gruppe erhalten die gleiche Benotung.
 
-# IV. Finanzen
+<sup>3</sup> Die Abschlussarbeit wird entweder angenommen oder kann, falls sie ungenügend ist, einmal innerhalb von maximal drei Monaten wiederholt werden. Eine wiederum als ungenügend qualifizierte Arbeit wird definitiv abgelehnt.
 
-###### § 16
+<sup>4</sup> Die Abschlussarbeit wird von einer Dozentin oder einem Dozenten betreut.
 
-Das Executive MBA Programm ist kostendeckend durchzuführen.
+# V. Finanzen
 
-Das Kursgeld für das gesamte Programm beträgt zwischen 65 000 und 100 000 Franken.
+###### § 17 Studiengebühren
 
-Im Kursgeld sind die Prüfungsgebühren eingeschlossen.
+<sup>1</sup> Der Studiengang ist kostendeckend durchzuführen. Der Leitende Ausschuss setzt zur Erreichung der Kostendeckung die minimal erforderliche Zahl der Studierenden fest.
 
-Die Rechnungsführung richtet sich nach dem Finanzreglement der Universität Zürich[^2].
+<sup>2</sup> Die Kosten werden von den Studierenden sowie von allfälligen Sponsoren getragen.
 
-Nach Erhalt der Aufnahmebestätigung kann innerhalb von 10 Tagen vom Programm ohne Kostenfolge zurückgetreten werden. Danach gelten die gesamten Studiengebühren als geschuldet. Bei einem späteren Rücktritt werden die Studiengebühren nicht zurückerstattet.
+<sup>3</sup> Die Studiengebühren für den EMBA-Studiengang betragen zwischen Fr. 65 000 und 100 000.
 
-# V. Schluss- und Übergangsbestimmungen
+<sup>4</sup> Es besteht kein Anspruch auf Reduktion der Studiengebühren bei einer genehmigten Teildispensation aufgrund der Anrechnung von Studienleistungen aus äquivalenten in- oder ausländischen Ausbildungen.
 
-###### § 17 Inkrafttreten
+<sup>5</sup> In den Studiengebühren sind mit Ausnahme der nicht während des Studiengangs abgegebenen Lehrmittel sämtliche Gebühren eingeschlossen.
 
-Die vorliegende Verordnung tritt auf den 1. Juli 2004 in Kraft und gilt für alle Teilnehmerinnen oder Teilnehmer, die ab diesem Zeitpunkt in das Programm aufgenommen werden.
+<sup>6</sup> Die Rechnungsführung richtet sich nach dem Finanzreglement der Universität Zürich[^3].
 
-Für die Teilnehmerinnen und Teilnehmer, die vor dem 1. Juli 2004 in das Programm aufgenommen worden sind, gilt die Verordnung über den Studiengang und die Organisation der Management Weiterbildung an der Wirtschaftswissenschaftlichen Fakultät der Universität Zürich vom 25. September 2000.
+###### § 18 Rücktritt
 
-[^1]: OS 58, 220.
-[^2]: 415.112.
+Nach Erhalt der Aufnahmebestätigung kann innerhalb von 10 Tagen ohne Kostenfolge vom Studiengang zurückgetreten werden. Danach gelten die gesamten Studiengebühren als geschuldet. Bei einem späteren Rücktritt werden die Studiengebühren nicht zurückerstattet. In Härtefällen entscheidet die Direktorin oder der Direktor.
+
+[^1]: OS 66, 555; Begründung siehe ABl 2011, 1962.
+[^2]: Inkrafttreten: 1. Oktober 2011.
+[^3]: LS 415.112.
