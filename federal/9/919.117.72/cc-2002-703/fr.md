@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/703"
 title: "Ordonnance du 30 octobre 2002 sur l'extension des mesures d'entraide des interprofessions et des organisations de producteurs (Ordonnance sur les interprofessions et les organisations de producteurs, OIOP)"
 short: "OIOP"
 lang: "fr"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20110701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20110701-fr-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/703/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-703-20111001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’extension des mesures d’entraide
 des interprofessions et des organisations de producteurs
 (Ordonnance sur les interprofessions
 et les organisations de producteurs, OIOP)
-du 30 octobre 2002 (Etat le 1er juillet 2011)
+du 30 octobre 2002 (Etat le 1er octobre 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 9 et 177, al. 1, de la loi du 29 avril 1998 sur l’agriculture (LAgr)1,
@@ -483,14 +483,14 @@ Taxation
 2.3. Les montants sont versés à la Confédération après déduction des frais d’encaissement.
 3. Informations concernant les autres fromages fabriqués
 dans les fromageries produisant du Gruyère
-En cas de procédure juridique, les fabricants de Gruyère communiquent sur demande à l’Interprofession du Gruyère les quantités d’autres fromages fabriqués, le nom
-de l’acheteur et la dénomination sous laquelle le produit est vendu.
+En cas de procédure juridique, les fabricants de Gruyère communiquent sur
+demande à l’Interprofession du Gruyère les quantités d’autres fromages fabriqués, le
+nom de l’acheteur et la dénomination sous laquelle le produit est vendu.
 
 8
 
-Mise à jour selon le ch. I de l’O du 26 nov. 2003 (RO 2003 4983), le ch. II al. 1 de l’O
-du 23 nov. 2005 (RO 2005 5581), le ch. I des O du 14 nov. 2007 (RO 2007 6465) et du
-17 fév. 2010, en vigueur depuis le 1er mars. 2010 (RO 2010 677).
+Mise à jour selon le ch. II de l’O du 14 nov. 2007 (RO 2007 6465) et le ch. I de l’O du
+du 31 août 2011, en vigueur du 1er oct. 2011 au 30 avril 2013 (RO 2011 4347).
 
 7
 
@@ -531,64 +531,110 @@ Les mesures sont applicables jusqu’au 31 décembre 2011.
 
 B. Interprofession du lait
 1. Champ d’application
-Les présentes dispositions s’appliquent aux:
+Les dispositions concernant les contrats-types s’appliquent aux producteurs de lait,
+organisations de producteurs, groupements de producteurs, marchands de lait et
+utilisateurs de lait non-membres de l’interprofession du lait (IP Lait).
+2. Définitions
+
+2
+3
+
+8
+
 a.
 
-transformateurs de lait de centrale qui achètent au moins 5 millions de kilos
-de lait issu d’une production conventionnelle (lait non biologique) avec affouragement d’ensilage, du lait de régulation provenant des fromageries ou
-du lait biologique en excédent mis en valeur comme lait conventionnel, pour
-le transformer en produits laitiers;
+Organisation de producteurs: organisation au sens de l’art. 4 de l’ordonnance du 10 novembre 2004 sur l’exemption du contingentement laitier2, en
+vigueur jusqu’au 30 avril 2009;
 
 b.
 
-organisations de producteurs, organisations de producteurs-utilisateur, fromageries, marchands de lait et producteurs de lait qui vendent du lait aux
-transformateurs de lait de centrale visés à la let. a (fournisseurs de lait).
+Groupement de producteurs: regroupement de producteurs qui achètent et
+revendent du lait cru;
 
-2. Principe
-Les transformateurs de lait de centrale non affiliés à l’Interprofession du lait
-(IP Lait) et leurs fournisseurs de lait non affiliés à l’IP Lait doivent observer la
-gestion quantitative de l’IP Lait édictée pour le lait de centrale.
-3. Définitions
-Quantité de lait contractuel: la quantité de lait contractuel est la quantité de lait qui
-peut être fixée par un contrat entre un transformateur de lait de centrale et ses fournisseurs de lait, et qui répond aux exigences visées au ch. 4.
-8
+c.
+
+Marchand de lait: personne naturelle ou morale qui achète et revend du lait
+cru;
+
+d.
+
+Utilisateur de lait: Utilisateur de lait au sens de l’art. 4 de l’ordonnance du
+7 décembre 1998 sur la terminologie agricole3.
+
+RO 2004 4915, 2006 895, 2008 373
+RS 910.91
 
 Interprofessions et organisations de producteurs
 
 919.117.72
 
-Lait de bourse: lait qui ne peut pas être commercialisée comme lait contractuel au
-sens du ch. 4.
-Indice des quantités de lait contractuel: l’indice des quantités de lait contractuel est
-une valeur de référence fixée par l’IP Lait, l’indice 100 équivalant à la quantité de
-lait contractuel 2009.
-Quantité additionnelle: la quantité additionnelle est la quantité de lait commercialisé
-au cours de l’année laitière 2008/09 (du 1er mai 2008 au 30 avril 2009) diminuée de
-la quantité de base de l’année laitière 2008/09 et des contingents supplémentaires
-attribués pour l’année laitière 2008/09.
-4. Echelon «lait contractuel»
-4.1 Le contrat conclu entre le transformateur de lait de centrale et ses fournisseurs
-de lait doit comprendre un accord sur la quantité de lait contractuel et sur les prix.
-4.2 La quantité de lait contractuel doit être fixée pour une année civile.
-4.3 L’IP Lait gère la quantité de lait en adaptant l’indice des quantités de lait
-contractuel. Les transformateurs de lait de centrale et leurs fournisseurs doivent
-adapter leur quantité de lait contractuel en fonction de l’indice des quantités de lait
-contractuel fixé trimestriellement par l’IP Lait. Toute réduction de l’indice est répercutée à 80 % (en kg de lait) sur la quantité additionnelle incluse dans la quantité de
-lait contractuel et à 20 % (en kg de lait) sur le reste de la quantité de lait contractuel.
-4.4 Le transformateur de lait de centrale peut, avec l’accord de tous ses fournisseurs, déroger aux dispositions du ch. 4.3. L’adaptation de la quantité de lait contractuel décidée par l’IP Lait doit être respectée dans tous les cas.
-5. Echelon «lait de bourse»
-5.1 Le lait qui ne peut pas être écoulé à l’échelon «lait contractuel» doit être commercialisé en passant par la bourse du lait (plate-forme commerciale).
-5.2 Les transformateurs de lait de centrale et leurs fournisseurs doivent commercialiser le lait de bourse sur la plate-forme commerciale gérée par l’IP Lait, en respectant le règlement de bourse de l’IP Lait du 27 novembre 20099.
-5.3 Les transformateurs de lait de centrale peuvent directement acheter le lait de
-bourse aux organisations de producteurs-utilisateur, aux fromageries, aux producteurs de lait, aux fournisseurs de lait bio destiné à une utilisation conventionnelle,
-ainsi qu’aux autres transformateurs de lait de centrale, à condition qu’ils paient le
-prix moyen fixé par la plate-forme commerciale durant la semaine de livraison du
-lait. Si ce prix moyen fait défaut, c’est le dernier prix moyen fixé par la plate-forme
-qui doit être payé.
+3. Contrat d’achat de lait
+3.1 Les contrats d’achat de lait au sens de l’art. 36b, al. 2 de la loi du 29 avril 1998
+sur l’agriculture (LAgr)9 conclus par les producteurs de lait avec un utilisateur de
+lait, une organisation de producteurs ou un groupement de producteurs doivent:
+a.
+
+être validés sous forme écrite; et
+
+b.
+
+segmenter la quantité de lait selon la clé suivante:
+Segment
+
+Valorisation du lait
+
+A
+
+– Produits laitiers à haute valeur ajoutée (protégés ou soutenus)
+
+B
+
+– Produits laitiers à faible valeur ajoutée ou soumis à une plus
+forte concurrence (ni protégés ni soutenus, y compris le lait
+transformé en fromage pour des projets spécifiques)
+
+C
+
+– Produits de régulation ou produits de dégagement sans soutien
+
+3.2 Les utilisateurs de lait doivent passer un contrat sous forme écrite avec les
+marchands de lait, les organisations de producteurs et les groupements de producteurs. Le contrat doit:
+a.
+
+contenir une clause sur la quantité de lait et les prix du lait, et
+
+b.
+
+segmenter la quantité de lait selon la clé suivante:
+Segment
+
+Valorisation du lait
+
+A
+
+– Produits laitiers à haute valeur ajoutée (protégés ou soutenus)
+
+B
+
+– Produits laitiers à faible valeur ajoutée ou soumis à une plus
+forte concurrence (ni protégés, ni soutenus, y compris le lait
+transformé en fromage pour des projets spécifiques)
+
+C
+
+– Produits de régulation ou produits de dégagement sans soutien
+
+4. Statuts ou règlements
+4.1 La conclusion d’un contrat d’achat de lait individuel n’est pas nécessaire si les
+exigences visées aux ch. 3.1 ou 3.2 résultent des statuts ou des règlements d’une
+partie contractante.
+4.2 Concernant le ch. 3.2, les statuts ou les règlements doivent garantir aussi la
+livraison ou la prise en charge obligatoire pour la durée minimale d’un an en cas de
+sortie ou d’exclusion d’une organisation, pour autant que leur exécution ne représente pas une charge disproportionnée après la sortie ou l’exclusion.
 
 9
 
-Le règlement de bourse peut être consulté sous: www.milchclick.ch
+RS 910.1
 
 9
 
@@ -596,57 +642,55 @@ Le règlement de bourse peut être consulté sous: www.milchclick.ch
 
 Agriculture
 
-6. Taxe pour le lait de bourse vendu au-dessous du prix seuil
-6.1 Les transformateurs de lait de centrale doivent verser une taxe de 20 centimes/kg de lait pour le lait commercialisé au-dessous du prix seuil fixé par l’IP Lait.
-6.2 Le prix seuil est fixé par l’IP Lait selon le règlement de bourse de l’IP Lait du
-27 novembre 2009.
-6.3 Les montants sont versés en faveur de la Confédération, après déduction des
-frais d’encaissement.
-7. Annonces obligatoires
-7.1 Les transformateurs de lait de centrale et leurs fournisseurs doivent annoncer à
-la TSM:
+5. Obligation d’annoncer à l’IP Lait
+Toute partie contractante, avec une quantité contractuelle excédant 10 millions de kg
+par an, doit annoncer à la gérance de l’IP Lait les quantités de lait passées sous
+contrat, par segment de valorisation et par trimestre, au plus tard le 20 du premier
+mois qui suit la fin du trimestre. Les dispositions de l’art. 43, al. 3, LAgr sont réservées.
+6. Obligation d’informer
+6.1 L’utilisateur de lait doit, sur demande, informer le vendeur de lait sur l’affectation du lait que celui-ci a fourni, par segment de valorisation et par produit fabriqué.
+6.2 L’utilisateur de lait doit, sur demande, informer ses vendeurs de lait sur l’affectation du volume total fourni par tous les vendeurs de lait, par segment de valorisation et par produit fabriqué.
+6.3 Le vendeur de lait doit, sur demande, informer l’acheteur de lait sur la quantité
+de lait livrée aux différents acheteurs de lait, par segment de valorisation.
+7. Application
+Les dispositions sur les contrats d’achat de lait doivent être appliquées immédiatement dans les contrats nouvellement passés et au prochain délai de résiliation dans
+les contrats en cours.
+8. Catalogue des sanctions
+8.1 Les parties contractantes qui ne remplissent pas leur obligation d’annoncer visée
+au ch. 5 sont enjoints, par avertissement écrit et pour chaque annonce omise, à
+régulariser leur situation et à verser le montant ci-après dans le délai suivant:
 a.
 
-le 1er mars au plus tard, la quantité de lait contractuel pour l’année civile en
-cours ainsi que la durée du contrat;
+premier avertissement: délai de 30 jours et 200 francs;
 
 b.
 
-dans les deux mois suivant l’entrée en vigueur d’une modification de
-l’indice des quantités de lait contractuel, les adaptations de la quantité de lait
-contractuel;
+deuxième avertissement: délai de 30 jours et 500 francs;
 
 c.
 
-chaque mois ou dans les deux mois suivant la fin d’un trimestre, les achats et
-ventes de lait contractuel effectivement réalisés par les parties contractantes;
+troisième avertissement: délai de 30 jours, 20 000 francs et au maximum
+20 centimes par kilogramme de lait faisant l’objet de l’avertissement.
 
-d.
+8.2 Sur demande d’une ou de plusieurs parties contractantes, les acheteurs ou les
+vendeurs de lait qui contreviennent au ch. 3.1, let. a ou b, ou au ch. 3.2, sont invités
+par écrit à appliquer un contrat conforme au droit en vigueur dans le délai suivant et
+à verser le montant ci-après:
+a.
 
-chaque mois ou dans les deux mois suivant la fin d’un trimestre, les achats et
-ventes de lait de bourse effectivement réalisés;
+premier avertissement: délai de 30 jours et 200 francs;
 
-e.
+b.
 
-chaque mois ou dans les deux mois suivant la fin d’un trimestre, les achats et
-ventes effectivement réalisés au-dessous du prix seuil fixé par l’IP Lait.
+deuxième avertissement: délai de 30 jours et 500 francs;
 
-7.2 Les producteurs de lait ne sont pas soumis aux annonces obligatoires visées au
-ch. 7.1.
-7.3 La TSM rend accessible à l’IP Lait les quantités de lait contractuel ainsi que les
-achats et ventes de lait contractuel et de lait de bourse effectivement réalisés, sous
-une forme ne permettant pas d’en déduire des informations concernant des entreprises ou des organisations particulières.
-7.4 La TSM peut accorder à une commission d’arbitrage de l’IP Lait, indépendante
-de celle-ci et tenue au devoir de confidentialité, l’accès aux données relatives à des
-entreprises ou organisations de non-membres; ladite commission est constituée de
-personnes qui ne sont pas actives sur le marché du lait.
-8. Catalogue des sanctions
-8.1 Seule la quantité de lait qui déroge aux dispositions est prise en compte pour la
-sanction.
-8.2 Les transformateurs de lait de centrale et leurs fournisseurs qui ne remplissent
-pas les exigences portant sur les contrats visées aux ch. 4.1 et 4.2 sont invités par
-écrit à régulariser la situation dans un délai de 30 jours et à payer un montant de
-500 francs. Passé ce délai, le lait est considéré comme du lait de bourse.
+c.
+
+troisième avertissement: délai de 30 jours, 20 000 francs et au maximum
+20 centimes par kilogramme de lait faisant l’objet de l’avertissement.
+
+8.3 Les sanctions sont prises par l’IP Lait.
+8.4 Les montants sont versés à la Confédération.
 
 10
 
@@ -654,46 +698,9 @@ Interprofessions et organisations de producteurs
 
 919.117.72
 
-8.3 Les transformateurs de lait de centrale et leurs fournisseurs qui ne respectent pas
-les adaptations des quantités de lait contractuel visées aux ch. 4.3 et 4.4 doivent
-chacun payer un montant de 10 centimes/kg de lait. La première infraction aux
-dispositions entraîne un avertissement consigné par écrit.
-8.4 Les transformateurs de lait de centrale et leurs fournisseurs qui ne respectent pas
-les dispositions concernant le lait de bourse visées au ch. 5 doivent chacun payer un
-montant de 10 centimes/kg de lait. La première infraction contre les dispositions
-entraîne un avertissement consigné par écrit.
-8.5 Les transformateurs de lait de centrale et leurs fournisseurs qui ne se conforment
-pas à l’obligation d’annoncer visée au ch. 7 sont, pour chaque annonce omise, enjoints par voie d’avertissement écrit à régulariser la situation dans les délais ci-après
-et à payer les montants ci-après:
-a.
-
-premier avertissement avec un délai de 30 jours: 200 francs;
-
-b.
-
-deuxième avertissement avec un délai de 20 jours: 500 francs;
-
-c.
-
-troisième avertissement avec un délai de 10 jours: 20 000 francs.
-
-8.6 Les sanctions sont prises par l’IP Lait.
-8.7 Les montants sont versés à la Confédération, après déduction des frais d’encaissement.
-9. Transmission des données
-L’office transmet sur demande les données suivantes à l’IP Lait:
-a.
-
-la quantité de base, la quantité de contingent supplémentaire et la quantité
-supplémentaire pour l’année laitière 2008/09 par organisation de producteurs
-et par organisation de producteurs-utilisateur;
-
-b.
-
-la quantité de lait commercialisée pendant l’année laitière 2008/09 par organisation de producteurs et par organisation de producteurs-utilisateur.
-
-10. Durée de validité
-L’obligation de participer à la gestion des quantités est applicable jusqu’au
-31 décembre 2010.
+9. Durée de validité
+L’obligation des non-membres de respecter les dispositions est applicable jusqu’au
+30 avril 2013.
 
 11
 
@@ -730,7 +737,8 @@ l’intervention pour la promotion des ventes de beurre destiné à une utilisat
 
 c.
 
-l’intervention pour la vente de crème destinée à la fabrication de glaces comestibles;
+l’intervention pour la vente de crème destinée à la fabrication de glaces
+comestibles;
 
 d.
 
@@ -755,11 +763,10 @@ l’administration, dans le rapport annuel visé à l’art. 13.
 
 12
 
-Nouvelle teneur selon le ch. II al. 2 de l’O du 23 nov. 2005 (RO 2005 5581). Mise à jour
-selon le ch. I de l'O du 12 sept. 2007 (RO 2007 4665), le ch. II de l'O du 14 nov. 2007
-(RO 2007 6465), le ch. I des O du 25 fév. 2009 (RO 2009 883), du 18 nov. 2009
-(RO 2009 5883), du 17 fév. 2010 (RO 2010 677) et du 25 mai 2011, en vigueur depuis le
-1er juillet 2011 (RO 2011 2417).
+Mise à jour selon le ch. II de l’O du 14 nov. 2007 (RO 2007 6465), le ch. I des O du 25
+fév. 2009 (RO 2009 883), du 18 nov. 2009 (RO 2009 5883), du 25 mai 2011
+(RO 2011 2417) et du 31 août 2011, en vigueur du 1er oct. 2011 au 30 avril 2013
+(RO 2011 4347).
 
 Interprofessions et organisations de producteurs
 
@@ -1027,7 +1034,30 @@ Interprofessions et organisations de producteurs
 
 919.117.72
 
-F. …
+F. Interprofession du lait
+1. Montant des contributions
+Les producteurs de lait non-membres, doivent payer 1 centime/kg de lait commercialisé à l’interprofession du lait (IP Lait), en sa qualité d’interprofession au sens de
+l’art. 2, al. 1, OIOP.
+2. Utilisation des contributions
+Les contributions visées au ch. 1 doivent être utilisées pour encourager l’écoulement
+limité dans le temps de beurre, de poudre de lait entier, de crème et de lait (avec plus
+de 3 % de matière grasse).
+3. Transmission des données
+Sur demande, la TSM fiduciaire Sàrl transmet les données suivantes à l’IP Lait:
+a.
+
+les adresses des utilisateurs de lait et des vendeurs sans intermédiaire;
+
+b.
+
+la quantité de lait vendue aux utilisateurs par les producteurs.
+
+4. Contrôle
+La mise en œuvre des mesures visées au ch. 2 est contrôlée par une instance indépendante de l’IP Lait.
+5. Durée de validité
+L’obligation des non-membres de payer des contributions s’applique jusqu’au
+30 avril 2013.
+
 G. Organisation de producteurs Producteurs suisses
 de bétail bovin PSBB
 1. Montant de la contribution
@@ -1041,6 +1071,13 @@ bovine et le canton prend à sa charge la contribution requise.
 2. Utilisations des contributions
 Les contributions versées conformément au ch. 1 doivent être utilisées pour l’éradication de la diarrhée virale bovine (DVB). Au terme d’une année les moyens non
 utilisés peuvent être reportés sur l’année suivante pour les mêmes mesures.
+
+17
+
+919.117.72
+
+Agriculture
+
 3. Transmission des données
 L’exploitant de la banque de données sur le trafic des animaux transmet sur
 demande aux PSBB les données suivantes:
@@ -1057,56 +1094,7 @@ bétail bovin du 1er mai 2010 au 30 avril 2011.
 L’obligation des non-membres de payer des contributions s’applique jusqu’au
 31 décembre 2011.
 
-H. Interprofession du lait
-1. Montant des contributions
-Les non-membres doivent fournir les contributions suivantes à l’IP Lait en tant
-qu’interprofession au sens de l’art. 2, al. 1:
-a.
-
-fabricants de beurre qui ont produit plus de 5 tonnes de beurre au cours de
-l’année civile 2009: 1 franc/kg de matière grasse contenue dans la crème qui
-a été transformée en beurre;
-
-b.
-
-producteurs de lait: 1 centime/kg de lait commercialisé.
-
-17
-
-919.117.72
-
-Agriculture
-
-2. Utilisation des contributions
-Les contributions versées selon le ch. 1 doivent être utilisées pour la promotion
-limitée dans le temps des ventes de beurre.
-3. Transmission des données
-Sur demande, la TSM transmet les données suivantes à l’IP Lait:
-a.
-
-les adresses des utilisateurs de lait, des vendeurs sans intermédiaire et des
-fabricants de beurre;
-
-b.
-
-la quantité de lait que les producteurs ont vendue aux utilisateurs de lait au
-cours de la période allant jusqu’au 30 avril 2010;
-
-c.
-
-la quantité de beurre produite par les producteurs de beurre en 2009 et entre
-le 1er mai 2010 et le 31 août 2010.
-
-4. Durée de validité
-L’obligation des non-membres de payer des contributions s’applique:
-a.
-
-à la contribution au sens du ch. 1, let. a, du 1er mai 2010 au 31 août 2010;
-
-b.
-
-à la contribution au sens du ch. 1, let. b, jusqu’au 30 avril 2010.
-
+H. ...
 I. Interprofession de la vigne et des vins suisses IVVS
 1. Montant des contributions
 1.1 Les producteurs non-membres versent, par mètre carré de surface inscrit au
@@ -1124,7 +1112,11 @@ en faveur de la promotion auprès de tous les acteurs et prend à sa charge la c
 1.5 Les producteurs qui cultivent une surface totale égale ou inférieur à 400 m2 et
 les encaveurs qui transforment un volume de raisin total inférieur ou égal à 500 kg
 sont exemptés du versement de la contribution selon les points 1.1 et 1.2.
-
+2. Mesure d’entraide
+La contribution requise conformément au ch. 1 ne peut être utilisée que pour la
+campagne de promotion des vins suisses 2011. Les moyens non utilisés au terme de
+l’année 2011 peuvent être reportés à compte nouveau pour financer les mêmes
+mesures.
 12
 
 18
@@ -1135,11 +1127,6 @@ Interprofessions et organisations de producteurs
 
 919.117.72
 
-2. Mesure d’entraide
-La contribution requise conformément au ch. 1 ne peut être utilisée que pour la
-campagne de promotion des vins suisses 2011. Les moyens non utilisés au terme de
-l’année 2011 peuvent être reportés à compte nouveau pour financer les mêmes
-mesures.
 3. Transmission des données
 3.1 Les organes cantonaux en charge de la vitiviniculture et du contrôle de la vendange transmettent sur demande à l’IVVS ou aux interprofessions cantonales ou
 supra-cantonales membres de l’IVVS, les données concernant les surfaces et la
