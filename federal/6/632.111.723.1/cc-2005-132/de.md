@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Verordnung des EFD vom 27. Januar 2005 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20110901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20110901-de-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20111001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 27. Januar 2005 (Stand am 1. September 2011)
+vom 27. Januar 2005 (Stand am 1. Oktober 2011)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 4 Absatz 1 und 6 Absätze 1 und 2 der Ausfuhrbeitragsverordnung vom 22. Dezember 20041
@@ -136,28 +136,28 @@ Kurzbezeichnung
 
 Preisunterschied
 Schweiz – EU
-(Fr./100 kg)6
+Fr./100 kg6
 
 Preisunterschied
 Schweiz –
 andere Länder
-(Fr./100 kg)
+Fr./100 kg
 
 Inlandbeihilfe
-(Fr./100 kg)
+Fr./100 kg
 
 Summe
 Preisunterschied
 Schweiz – EU und
 Inlandbeihilfe
-(Fr./100 kg)
+Fr./100 kg
 
 Summe
 Preisunterschied
 Schweiz – andere
 Länder und
 Inlandbeihilfe
-(Fr./100 kg)
+Fr./100 kg
 
 MMP
 VMP
@@ -167,17 +167,17 @@ BUT
 249.15
 575.05
 
-135.50
-286.60
-642.50
+160.10
+309.30
+685.50
 
 131.35
 249.15
 575.05
 
-135.50
-286.60
-642.50
+160.10
+309.30
+685.50
 
 EU
 
@@ -193,8 +193,8 @@ EU
 
 2
 
-Bereinigt gemäss Ziff. I der V des EFD vom 9. Sept. 2011, in Kraft seit 1. Sept. 2011
-(AS 2011 4457).
+Bereinigt gemäss Ziff. I der V des EFD vom 9. Sept. 2011 (AS 2011 4457) vom
+14. Okt. 2011, in Kraft seit 1. Okt. 2011 (AS 2011 4791).
 SR 632.10 Anhang
 Die Preisunterschiede Schweiz – EU entsprechen den Preisdifferenzen für
 Magermilchpulver, Vollmilchpulver und Butter gemäss Prot. Nr. 2 über bestimmte landwirtschaftliche Verarbeitungserzeugnisse vom 22. Juli 1972 (SR 0.632.401.2).
@@ -246,6 +246,7 @@ Ansatz Milchfett Welt 
 
 Ansatz in
 Fr. je 100 kg
+
 MMP
 MMP
 e VMP
@@ -268,11 +269,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-728.50
+746.80
 
 =
 
-388.70
+460.50
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -350,11 +351,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-779.40
+831.40
 
 =
 
-335.80
+372.50
 
 5. Die berechneten Ausfuhrbeitragsansätze werden um die Inlandbeihilfen reduziert.
 6. Abweichend von den Ziffern 3–5 gelten für die nachstehend genannten Milchgrundstoffe folgende Ansätze, sofern das verarbeitete Landwirtschaftsprodukt einen
@@ -401,8 +402,7 @@ ex 1104. 1919
 2913
 ex
 2918
-ex
-3089
+
 ex
 
 Ansatz in Fr. je 100 kg
@@ -424,21 +424,19 @@ nach anderen Ländern
 42.50c
 42.50c
 42.50c
-28.80e
 
 215.15a
 82.95a, b
 156.73a
 43.23a
-45.90d
-45.90d
-45.90d
-45.90d
-45.90d
-45.90d
-45.90d
-45.90d
-28.80e
+51.35d
+51.35d
+51.35d
+51.35d
+51.35d
+51.35d
+51.35d
+51.35d
 
 ?
 
@@ -458,69 +456,41 @@ Ansatz in Fr. je 100 kg
 Für Ausfuhren
 nach EU-Mitgliedstaaten
 
-1701. 1200
-9999
-1702. 1100/1900
-2010
-2020
-3029
-3032
-3038
-3042
-3048
-4019
-4021
-4029
-6010
-6021
-6028
-9019
-1702. 9022
-9023
-9028
-9031
-9032
-9033
-9034
-9038
-1703. 1010
-1090
-9010
-9099
-
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-0.00
-
 Für Ausfuhren
 nach anderen Ländern
 
+28.80e
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+
+28.80e
 0.00
 0.00
 14.65f, g
@@ -550,18 +520,41 @@ nach anderen Ländern
 10.50f
 53.55f
 10.50f
-Ansatz
+
+ex
+
+3089
+1701. 1200
+9999
+1702. 1100/1900
+2010
+2020
+3029
+3032
+3038
+3042
+3048
+4019
+4021
+4029
+6010
+6021
+6028
+9019
+9022
+9023
+9028
+9031
+9032
+9033
+9034
+9038
+1703. 1010
+1090
+9010
+9099
 
 a
-b
-c
-
-d
-e
-
-f
-
-g
 
 Der Ausfuhrbeitragsansatz basiert auf dem Zollansatz für
 Verarbeitungseier.
@@ -578,6 +571,18 @@ worden sind, entspricht der Ausfuhrbeitragsansatz dem
 reduzierten Zollansatz.
 In Sirupform
 15.95
+
+Ansatz
+
+b
+c
+
+d
+e
+
+f
+
+g
 
 5
 

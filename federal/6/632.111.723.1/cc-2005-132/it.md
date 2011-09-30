@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20110901-it-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20111001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° settembre 2011)
+del 27 gennaio 2005 (Stato 1° ottobre 2011)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -152,9 +152,9 @@ BUT
 249.15
 575.05
 
-135.50
-286.60
-642.50
+160.10
+309.30
+685.50
 
 d 
 
@@ -179,9 +179,9 @@ Paesi + aiuto interno
 249.15
 575.05
 
-135.50
-286.60
-642.50
+160.10
+309.30
+685.50
 
 0.00
 0.00
@@ -195,12 +195,13 @@ Paesi + aiuto interno
 
 2
 
-Aggiornato dal n. I dell'O del DFF del 9 set. 2011, in vigore dal 1° set. 2011
-(RU 2011 4457).
+Aggiornato dai n. I delle O del DFF del 9 set. 2011 (RU 2011 4457) e del 14 ott. 2011, in
+vigore dal 1° ott. 2011 (RU 2011 4791).
 RS 632.10 all.
 Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo per
-il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 del 22 lug.
-1972 riguardante taluni prodotti agricoli trasformati (RS 0.632.401.2).
+il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 riguardante
+taluni prodotti agricoli trasformati dell’Acc. di libero scambio del 22 lug. 1972 tra la
+Confederazione Svizzera e la Comunità economica europea (RS 0.632.401.2).
 
 Contributi all’esportazione dei prodotti agricoli di base
 
@@ -269,11 +270,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-728.50
+746.80
 
 =
 
-388.70
+460.50
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
@@ -337,14 +338,14 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-779.40
+831.40
 
 =
 
-335.80
+372.50
 
-Fatto salvo l’art. 2 cpv. 2.
-Fatto salvo l’art. 2 cpv. 2.
+Fatto salvo l’art. 2 n. 2.
+Fatto salvo l’art. 2 n. 2.
 
 3
 
@@ -457,14 +458,14 @@ verso altri Paesi
 82.95a, b
 156.73a
 43.23a
-45.90d
-45.90d
-45.90d
-45.90d
-45.90d
-45.90d
-45.90d
-45.90d
+51.35d
+51.35d
+51.35d
+51.35d
+51.35d
+51.35d
+51.35d
+51.35d
 28.80e
 0.00
 0.00
@@ -492,7 +493,7 @@ gli Stati membri dell’UE
 4029
 6010
 6021
-1702. 6028
+6028
 9019
 9022
 9023
@@ -558,8 +559,8 @@ e
 f
 g
 
-L’aliquota dei contributi all’esportazione si basa sul dazio per
-le uova di trasformazione destinate all’industria alimentare.
+L’aliquota dei contributi all’esportazione si basa sul del dazio
+per le uova di trasformazione destinate all’industria alimentare.
 Per la fabbricazione di prodotti della voce
 1.05
 di tariffa 2103.9000
