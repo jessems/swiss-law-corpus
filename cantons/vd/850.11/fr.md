@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.11"
 title: "LOI d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2010-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/51ea6fdf-1a4d-4bd6-8537-a255bc8441fe/html"
+version: "2011-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4861ff78-79dd-4287-add6-6df7e062fb33/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22652"
 format: "portal-html"
 ---
@@ -73,13 +73,13 @@ décrète
 
 ###### Art. 7 Contrôle et surveillance[^12]
 
-<sup>1</sup> Le département a notamment pour mission d'assurer le contrôle de la gestion et la surveillance des fournisseurs de prestations et organismes soumis à la loi.
+<sup>1</sup> Le département a notamment pour mission d'assurer le contrôle de la gestion et la surveillance des fournisseurs de prestations et organismes soumis à la loi, et de surveiller l'activité des organismes et établissements qu'il subventionne.
 
-<sup>2</sup> Ceux-ci sont tenus de fournir toutes les informations nécessaires concernant leur activité, notamment comptables, financières et statistiques. Le département contrôle en particulier que les ressources allouées soient utilisées conformément à l'affectation prévue.
+<sup>2</sup> Ceux-ci sont tenus de fournir toutes les informations nécessaires concernant leur activité, notamment comptables, financières et statistiques. Les organismes et établissements subventionnés sont en outre tenus de communiquer sans délai tout changement de nature à modifier les subventions. Le département contrôle en particulier que les ressources allouées soient utilisées conformément à l'affectation prévue.
 
 <sup>3</sup> Pour les établissements médico-sociaux et les homes non médicalisés, le département, par la Coordination interservices des visites en EMS au sens de la réglementation sur les établissements sanitaires, s'assure de la qualité de prise en charge sociale des personnes accueillies et peut visiter les établissements en tout temps.
 
-<sup>4</sup> Le département surveille l'activité des organismes qu'il subventionne. Ceux-ci sont tenus de lui communiquer sans délai tout changement de nature à modifier les subventions.
+<sup>4</sup> …
 
 <sup>5</sup> Le règlement[^9] précise la portée et les modalités relatives à la surveillance, au contrôle et aux informations requises.
 
@@ -138,7 +138,7 @@ décrète
 
 ###### Art. 13 Définition[^16]
 
-<sup>1</sup> Une Unité d'accueil temporaire (ci-après : UAT), est une structure reconnue d'intérêt public assurant, en coordination avec un établissement médico-social ou un organisme favorisant le maintien à domicile, une prise en charge pour personnes âgées ou handicapées vivant à domicile.
+<sup>1</sup> Une Unité d'accueil temporaire (ci-après : UAT) est une "structure de soins de jour ou de nuit", au sens de l'article 26h LPFES[^2] , reconnue d'intérêt public et assurant, en coordination avec un établissement médico-social ou un organisme favorisant le maintien à domicile, une prise en charge pour personnes âgées ou handicapées vivant à domicile.
 
 <sup>2</sup> L'accueil temporaire est limité à une durée maximale de 48 heures consécutives.
 
@@ -152,7 +152,7 @@ décrète
 
 <sup>1</sup> Une aide financière individuelle peut être octroyée aux bénéficiaires des prestations dispensées dans une UAT partie à une convention tarifaire.
 
-<sup>2</sup> Les modalités de financement, notamment par les subventions fédérales ou cantonales, ainsi que par les personnes accueillies, sont fixées dans le règlement.
+<sup>2</sup> Les modalités de financement, notamment par subvention cantonale ainsi que par les personnes accueillies, sont fixées à l'article 20a de la loi et dans le règlement[^18] .
 
 ### Section III Logement protégé[^20]
 
@@ -195,7 +195,7 @@ décrète
 
 ## Chapitre II Subventions aux organismes favorisant le maintien à domicile
 
-###### Art. 20 Principes de subventionnement[^25]
+###### Art. 20 Subventions aux organismes favorisant le maintien à domicile[^25]
 
 <sup>1</sup> Le département peut accorder une subvention aux organismes favorisant le maintien à domicile qui mettent en oeuvre des programmes permettant de réaliser les prestations prévues à l'article 10, alinéa 2, lettre b.
 
@@ -209,19 +209,36 @@ décrète
 
 <sup>3</sup> Le règlement[^18] précise les modalités.
 
+###### Art. 20a Subventions aux établissements médico-sociaux pour les prestations de maintien à domicile[^26]
+
+<sup>1</sup> Le département peut accorder une subvention :
+
+- a. aux établissements médico-sociaux et aux Associations/Fondation régionales d'aide et de soins à domicile au sens de la loi du 6 octobre 2009 sur l'Association vaudoise d'aide et de soins à domicile[^4] , pour les prestations d'accueil temporaire au sens de l'article 13 ;
+- b. aux établissements médico-sociaux pour les prestations de court séjour au sens de l'article 18 de la loi.
+
+<sup>2</sup> La contribution de l'Etat est inscrite au budget du département et fait l'objet d'une convention entre le département et les EMS, respectivement les Associations/Fondation régionales, qui porte notamment sur :
+
+- a. les montants permettant de compenser les coûts administratifs induits par la prise en charge des résidents en court séjour ;
+- b. les montants permettant de contribuer au financement des charges fixes et du personnel d'encadrement pour les prestations en unité d'accueil temporaire ;
+- c. les montants permettant de compenser la part non prise en charge par les assureurs- maladie, au sens de l'article 26g, lettre b LPFES[^2] , pour les prestations en unité d'accueil temporaire ;
+- d. la garantie des prestations de qualité et de mise à disposition de personnel qualifié ;
+- e. l'évaluation, le suivi et le contrôle.
+
+<sup>3</sup> Le règlement[^9] précise les modalités.
+
 # Titre III Hébergement
 
 ## Chapitre I Dispositions générales
 
-###### Art. 21 Etablissement médico-social[^26]
+###### Art. 21 Etablissement médico-social[^27]
 
-<sup>1</sup> Un établissement médico-social, au sens de la présente loi, est l'établissement médico-social reconnu d'intérêt public sur la base de la LPFES[^27] .
+<sup>1</sup> Un établissement médico-social, au sens de la présente loi, est l'établissement médico-social reconnu d'intérêt public sur la base de la LPFES[^28] .
 
-###### Art. 22 Home non médicalisé[^28]
+###### Art. 22 Home non médicalisé[^29]
 
 <sup>1</sup> Un home non médicalisé est un home au bénéfice d'une autorisation d'exploiter au sens de l'article 23 et qui accueille au minimum six personnes, qui ne peuvent se suffire à elles-mêmes et ne nécessitent pas de soins continus.
 
-###### Art. 23 Autorisation d'exploiter d'un home non médicalisé[^29]
+###### Art. 23 Autorisation d'exploiter d'un home non médicalisé[^30]
 
 <sup>1</sup> Pour obtenir une autorisation d'exploiter, un home non médicalisé doit répondre aux conditions cumulatives suivantes :
 
@@ -235,7 +252,7 @@ décrète
 
 <sup>3</sup> Le règlement précise les modalités et les conditions de l'autorisation d'exploiter.
 
-###### Art. 24 Soutien administratif aux résidents[^30]
+###### Art. 24 Soutien administratif aux résidents[^31]
 
 <sup>1</sup> Les établissements médico-sociaux et les homes non médicalisés fournissent toutes informations utiles à leurs résidents et s'assurent que les démarches administratives nécessaires dans le cadre de l'hébergement soient accomplies, en particulier pour l'obtention de toutes les prestations sociales auxquelles ils peuvent prétendre.
 
@@ -243,7 +260,7 @@ décrète
 
 ## Chapitre II Prestations
 
-###### Art. 25 Long séjour[^31]
+###### Art. 25 Long séjour[^32]
 
 <sup>1</sup> Le long séjour est un hébergement de durée indéterminée en établissement médico-social ou en home non médicalisé.
 
@@ -257,7 +274,7 @@ décrète
 
 ## Chapitre III Aides individuelles
 
-###### Art. 28 Aide individuelle en cas de long séjour[^32]
+###### Art. 28 Aide individuelle en cas de long séjour[^33]
 
 <sup>1</sup> L'Etat accorde une aide financière aux personnes dont les ressources sont insuffisantes pour couvrir les frais dus à leur hébergement. Il verse le montant de l'aide à l'établissement dans lequel séjourne le bénéficiaire.
 
@@ -275,7 +292,7 @@ décrète
 
 <sup>2</sup> Le règlement[^9] fixe les modalités.
 
-###### Art. 31 Contribution de tiers en cas de libéralités[^33]
+###### Art. 31 Contribution de tiers en cas de libéralités[^34]
 
 <sup>1</sup> En cas de donation et lorsque le résident donateur est déjà au bénéfice d'une aide financière individuelle pour cas de rigueur, ou qu'il n'est pas en mesure d'obtenir par lui-même le remboursement de la donation, le département peut exiger du donataire une contribution au coût de l'hébergement, en application de l'article 328 CCS.
 
@@ -283,13 +300,13 @@ décrète
 
 <sup>3</sup> Le règlement fixe les modalités.
 
-###### Art. 32 Avances en attente de prestations[^34]
+###### Art. 32 Avances en attente de prestations[^35]
 
 <sup>1</sup> Le département peut octroyer une avance aux résidents en attente de prestations d'assurances sociales. Cette avance est remboursable dans tous les cas. Elle peut être compensée avec une aide octroyée en vertu de la présente loi.
 
 <sup>2</sup> L'Etat est subrogé dans les droits du bénéficiaire à concurrence des montants versés.
 
-###### Art. 33 Avances à des propriétaires d'avoirs non-réalisables[^35]
+###### Art. 33 Avances à des propriétaires d'avoirs non-réalisables[^36]
 
 <sup>1</sup> L'aide individuelle peut exceptionnellement être octroyée à des personnes propriétaires de biens immobiliers ou d'autres valeurs dont on ne peut exiger la réalisation.
 
@@ -299,13 +316,13 @@ décrète
 
 # Titre IV Voies de droit
 
-###### Art. 34 Réclamation et recours[^36]
+###### Art. 34 Réclamation et recours[^37]
 
 <sup>1</sup> Les décisions du département peuvent faire l'objet d'une réclamation. Les décisions de l'AVASAD fondées sur l'article 4 bis peuvent faire l'objet d'un recours auprès du Service en charge des assurances sociales et de l'hébergement.
 
-<sup>2</sup> La loi sur la procédure administrative[^37] est applicable.
+<sup>2</sup> La loi sur la procédure administrative[^38] est applicable.
 
-###### Art. 35 Recours[^38]
+###### Art. 35 Recours[^39]
 
 <sup>1</sup> Les décisions rendues sur réclamation et sur recours peuvent faire l'objet d'un recours au Tribunal cantonal.
 
@@ -323,7 +340,7 @@ décrète
 
 <sup>2</sup> La demande de remise doit être motivée et adressée par écrit au département dans les 30 jours dès la notification de la décision de restitution. La décision de remise est prise par le chef du département et notifiée à la personne ayant présenté la demande.
 
-###### Art. 38 Prescription[^39]
+###### Art. 38 Prescription[^40]
 
 <sup>1</sup> Le droit d'exiger la restitution d'une subvention ou d'une aide individuelle se prescrit par une année à compter du jour où l'Etat a eu connaissance du fait qu'elles ont été perçues indûment, mais au plus tard par cinq ans à compter du jour où la dernière subvention ou aide individuelle a été versée.
 
@@ -331,7 +348,7 @@ décrète
 
 # Titre V Sanctions administratives et dispositions pénales
 
-###### Art. 39 Sanction administrative[^40]
+###### Art. 39 Sanction administrative[^41]
 
 <sup>1</sup> Celui qui exerce sans autorisation d'exploiter ou qui ne remplit pas les conditions légales fixées par la présente loi est passible d'une sanction administrative.
 
@@ -349,7 +366,7 @@ décrète
 
 <sup>1</sup> Celui qui, pour se procurer ou procurer à un tiers une aide financière individuelle ou une subvention au sens de la loi aura sciemment trompé l'autorité par des déclarations inexactes, aura omis de lui fournir les informations indispensables, n'aura pas requis l'autorisation nécessaire ou aura gravement failli à ses obligations, est passible d'une amende de Fr. 500.- à Fr. 50'000.-.
 
-<sup>2</sup> La procédure est régie par la loi sur les contraventions[^41] .
+<sup>2</sup> La procédure est régie par la loi sur les contraventions[^42] .
 
 # Titre VI Dispositions transitoires et finales
 
@@ -372,43 +389,44 @@ décrète
 [^9]: Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11.1)
 [^10]: Historique: Modif. 3 du 06.10.2009 (Introduction Art. 4a; entrée en vigueur au 01.01.2010) / Modif. 4 du 09.11.2010 (Modification Al. 2; entrée en vigueur au 01.01.2013) / Modif. 15 du 21.11.2023 (Introduction Art. 4, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Modification Al. 1; entrée en vigueur au 01.07.2023; Introduction Art. 7, Al. 3bis; entrée en vigueur au 01.07.2023; Introduction Art. 12a; entrée en vigueur au 01.07.2023; Introduction Art. 16, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 16a; entrée en vigueur au 01.07.2023; Introduction Art. 16b; entrée en vigueur au 01.07.2023)
 [^11]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018) / Modif. 15 du 21.11.2023 (Introduction Art. 4, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Modification Al. 2; entrée en vigueur au 01.07.2023; Introduction Art. 7, Al. 3bis; entrée en vigueur au 01.07.2023; Introduction Art. 12a; entrée en vigueur au 01.07.2023; Introduction Art. 16, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 16a; entrée en vigueur au 01.07.2023; Introduction Art. 16b; entrée en vigueur au 01.07.2023)
-[^12]: Historique: Modif. 5 du 17.05.2011 (Modification Al. 1,2; entrée en vigueur au 01.10.2011; Abrogation Al. 4; entrée en vigueur au 01.10.2011; Introduction Art. 20a; entrée en vigueur au 01.10.2011) / Modif. 11 du 07.11.2017 (Modification Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018) / Modif. 15 du 21.11.2023 (Introduction Art. 4, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Al. 3bis; entrée en vigueur au 01.07.2023; Introduction Art. 12a; entrée en vigueur au 01.07.2023; Introduction Art. 16, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 16a; entrée en vigueur au 01.07.2023; Introduction Art. 16b; entrée en vigueur au 01.07.2023)
+[^12]: Historique: Modif. 5 du 17.05.2011 (Modification Al. 1,2; entrée en vigueur au 01.10.2011; Abrogation Al. 4; entrée en vigueur au 01.10.2011) / Modif. 11 du 07.11.2017 (Modification Al. 3; entrée en vigueur au 01.01.2018; Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018) / Modif. 15 du 21.11.2023 (Introduction Art. 4, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Al. 3bis; entrée en vigueur au 01.07.2023; Introduction Art. 12a; entrée en vigueur au 01.07.2023; Introduction Art. 16, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 16a; entrée en vigueur au 01.07.2023; Introduction Art. 16b; entrée en vigueur au 01.07.2023)
 [^13]: Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale (BLV 850.01)
 [^14]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018)
 [^15]: Historique: Modif. 11 du 07.11.2017 (Modification ; entrée en vigueur au 01.01.2018)
-[^16]: Historique: Modif. 5 du 17.05.2011 (Modification Al. 1; entrée en vigueur au 01.10.2011; Introduction Art. 20a; entrée en vigueur au 01.10.2011) / Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018)
+[^16]: Historique: Modif. 5 du 17.05.2011 (Modification Al. 1; entrée en vigueur au 01.10.2011) / Modif. 11 du 07.11.2017 (Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018)
 [^17]: Historique: Modif. 11 du 07.11.2017 (Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018)
 [^18]: Règlement du 10.07.1992 d’application de la loi du 11.12.1991 d'aide aux personnes recourant à l'hébergement médico-social (BLV 850.11.1)
-[^19]: Historique: Modif. 5 du 17.05.2011 (Modification Al. 2; entrée en vigueur au 01.10.2011; Introduction Art. 20a; entrée en vigueur au 01.10.2011) / Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018)
+[^19]: Historique: Modif. 5 du 17.05.2011 (Modification Al. 2; entrée en vigueur au 01.10.2011) / Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018)
 [^20]: Historique: Modif. 15 du 21.11.2023 (Modification ; entrée en vigueur au 01.07.2023)
 [^21]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018) / Modif. 15 du 21.11.2023 (Introduction Art. 4, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 7, Al. 3bis; entrée en vigueur au 01.07.2023; Introduction Art. 12a; entrée en vigueur au 01.07.2023; Modification Al. 1,2,2bis; entrée en vigueur au 01.07.2023; Introduction Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 16a; entrée en vigueur au 01.07.2023; Introduction Art. 16b; entrée en vigueur au 01.07.2023)
 [^22]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018) / Modif. 15 du 21.11.2023 (Introduction Art. 4, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 7, Al. 3bis; entrée en vigueur au 01.07.2023; Introduction Art. 12a; entrée en vigueur au 01.07.2023; Introduction Art. 16, Al. 2quater,2ter; entrée en vigueur au 01.07.2023; Introduction Art. 16a; entrée en vigueur au 01.07.2023; Introduction Art. 16b; entrée en vigueur au 01.07.2023; Modification Al. 1; entrée en vigueur au 01.07.2023; Modification Al. 1, a-b; entrée en vigueur au 01.07.2023; Modification Al. 2; entrée en vigueur au 01.07.2023)
 [^23]: Règlement du 10.07.1992 d’application de la loi du 11 décembre 1991 d'aide aux personnes recourant à l'hébergement médico-social (BLV 850.11.1)
 [^24]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018)
-[^25]: Historique: Modif. 5 du 17.05.2011 (Modification Al. t; entrée en vigueur au 01.10.2011; Introduction Art. 20a; entrée en vigueur au 01.10.2011)
-[^26]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Modification Al. t; entrée en vigueur au 01.01.2018; Introduction Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018) / Modif. 16 du 03.06.2025 (Modification Al. 1; entrée en vigueur au 01.09.2025)
-[^27]: Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
-[^28]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018)
-[^29]: Historique: Modif. 10 du 08.12.2015 (Introduction Al. 1 f; entrée en vigueur au 01.01.2016) / Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Modification Al. t,1; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018) / Modif. 12 du 11.12.2018 (Introduction Art. 6a; entrée en vigueur au 01.03.2019; Introduction Art. 6b; entrée en vigueur au 01.03.2019; Introduction Art. 6c; entrée en vigueur au 01.03.2019; Introduction Art. 6d; entrée en vigueur au 01.03.2019; Introduction Art. 13a; entrée en vigueur au 01.03.2019; Introduction Al. 1, g-i; entrée en vigueur au 01.03.2019; Introduction Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 29a; entrée en vigueur au 01.03.2019; Introduction Art. 36a; entrée en vigueur au 01.03.2019; Introduction Art. 37a; entrée en vigueur au 01.03.2019; Introduction Art. 38a; entrée en vigueur au 01.03.2019)
-[^30]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018)
+[^25]: Historique: Modif. 5 du 17.05.2011 (Modification Al. t; entrée en vigueur au 01.10.2011)
+[^26]: Historique: Modif. 5 du 17.05.2011 (Introduction Art. 20a; entrée en vigueur au 01.10.2011)
+[^27]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Modification Al. t; entrée en vigueur au 01.01.2018; Introduction Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018) / Modif. 16 du 03.06.2025 (Modification Al. 1; entrée en vigueur au 01.09.2025)
+[^28]: Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public et des réseaux de soins (BLV 810.01)
+[^29]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018)
+[^30]: Historique: Modif. 10 du 08.12.2015 (Introduction Al. 1 f; entrée en vigueur au 01.01.2016) / Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Modification Al. t,1; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018) / Modif. 12 du 11.12.2018 (Introduction Art. 6a; entrée en vigueur au 01.03.2019; Introduction Art. 6b; entrée en vigueur au 01.03.2019; Introduction Art. 6c; entrée en vigueur au 01.03.2019; Introduction Art. 6d; entrée en vigueur au 01.03.2019; Introduction Art. 13a; entrée en vigueur au 01.03.2019; Introduction Al. 1, g-i; entrée en vigueur au 01.03.2019; Introduction Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 29a; entrée en vigueur au 01.03.2019; Introduction Art. 36a; entrée en vigueur au 01.03.2019; Introduction Art. 37a; entrée en vigueur au 01.03.2019; Introduction Art. 38a; entrée en vigueur au 01.03.2019)
 [^31]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018)
-[^32]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Modification Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018)
-[^33]: Historique: Modif. 9 du 10.12.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2014) / Modif. 12 du 11.12.2018 (Introduction Art. 6a; entrée en vigueur au 01.03.2019; Introduction Art. 6b; entrée en vigueur au 01.03.2019; Introduction Art. 6c; entrée en vigueur au 01.03.2019; Introduction Art. 6d; entrée en vigueur au 01.03.2019; Introduction Art. 13a; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 1, g-i; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 29a; entrée en vigueur au 01.03.2019; Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1-3; entrée en vigueur au 01.03.2019; Introduction Art. 36a; entrée en vigueur au 01.03.2019; Introduction Art. 37a; entrée en vigueur au 01.03.2019; Introduction Art. 38a; entrée en vigueur au 01.03.2019)
-[^34]: Historique: Modif. 12 du 11.12.2018 (Introduction Art. 6a; entrée en vigueur au 01.03.2019; Introduction Art. 6b; entrée en vigueur au 01.03.2019; Introduction Art. 6c; entrée en vigueur au 01.03.2019; Introduction Art. 6d; entrée en vigueur au 01.03.2019; Introduction Art. 13a; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 1, g-i; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 29a; entrée en vigueur au 01.03.2019; Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1-2; entrée en vigueur au 01.03.2019; Introduction Art. 36a; entrée en vigueur au 01.03.2019; Introduction Art. 37a; entrée en vigueur au 01.03.2019; Introduction Art. 38a; entrée en vigueur au 01.03.2019)
-[^35]: Historique: Modif. 12 du 11.12.2018 (Introduction Art. 6a; entrée en vigueur au 01.03.2019; Introduction Art. 6b; entrée en vigueur au 01.03.2019; Introduction Art. 6c; entrée en vigueur au 01.03.2019; Introduction Art. 6d; entrée en vigueur au 01.03.2019; Introduction Art. 13a; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 1, g-i; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 29a; entrée en vigueur au 01.03.2019; Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1-3; entrée en vigueur au 01.03.2019; Introduction Art. 36a; entrée en vigueur au 01.03.2019; Introduction Art. 37a; entrée en vigueur au 01.03.2019; Introduction Art. 38a; entrée en vigueur au 01.03.2019)
-[^36]: Historique: Modif. 2 du 28.10.2008 (Modification Art. 34; entrée en vigueur au 01.01.2009) / Modif. 3 du 06.10.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010)
-[^37]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-[^38]: Historique: Modif. 1 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009) / Modif. 3 du 06.10.2009 (Modification Art. 35; entrée en vigueur au 01.01.2010)
-[^39]: Historique: Modif. 17 du 17.12.2025 (Introduction Art. 6e; entrée en vigueur au 01.03.2026; Modification Al. 1-2; entrée en vigueur au 01.03.2026)
-[^40]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 4; entrée en vigueur au 01.01.2018)
-[^41]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
-[^42]: Voir l'organigramme de l'Etat de Vaud
-[^43]: Loi du 24.04.2012 sur le financement résiduel des soins de longue durée en EMS (BLV 810.04)
-[^44]: Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie ( BLV 832.01)
-[^45]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
-[^46]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-[^47]: Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées ( BLV 850.61)
-[^48]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[^49]: Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV 211.255)
-[^50]: Correspond à l'article 2 de la loi modifiante du 07.11.2017
-[^51]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+[^32]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Modification Al. 1; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018)
+[^33]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Modification Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Introduction Art. 39, Al. 4; entrée en vigueur au 01.01.2018)
+[^34]: Historique: Modif. 9 du 10.12.2013 (Modification Al. 1,2; entrée en vigueur au 01.01.2014) / Modif. 12 du 11.12.2018 (Introduction Art. 6a; entrée en vigueur au 01.03.2019; Introduction Art. 6b; entrée en vigueur au 01.03.2019; Introduction Art. 6c; entrée en vigueur au 01.03.2019; Introduction Art. 6d; entrée en vigueur au 01.03.2019; Introduction Art. 13a; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 1, g-i; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 29a; entrée en vigueur au 01.03.2019; Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1-3; entrée en vigueur au 01.03.2019; Introduction Art. 36a; entrée en vigueur au 01.03.2019; Introduction Art. 37a; entrée en vigueur au 01.03.2019; Introduction Art. 38a; entrée en vigueur au 01.03.2019)
+[^35]: Historique: Modif. 12 du 11.12.2018 (Introduction Art. 6a; entrée en vigueur au 01.03.2019; Introduction Art. 6b; entrée en vigueur au 01.03.2019; Introduction Art. 6c; entrée en vigueur au 01.03.2019; Introduction Art. 6d; entrée en vigueur au 01.03.2019; Introduction Art. 13a; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 1, g-i; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 29a; entrée en vigueur au 01.03.2019; Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1-2; entrée en vigueur au 01.03.2019; Introduction Art. 36a; entrée en vigueur au 01.03.2019; Introduction Art. 37a; entrée en vigueur au 01.03.2019; Introduction Art. 38a; entrée en vigueur au 01.03.2019)
+[^36]: Historique: Modif. 12 du 11.12.2018 (Introduction Art. 6a; entrée en vigueur au 01.03.2019; Introduction Art. 6b; entrée en vigueur au 01.03.2019; Introduction Art. 6c; entrée en vigueur au 01.03.2019; Introduction Art. 6d; entrée en vigueur au 01.03.2019; Introduction Art. 13a; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 1, g-i; entrée en vigueur au 01.03.2019; Introduction Art. 23, Al. 4; entrée en vigueur au 01.03.2019; Introduction Art. 29a; entrée en vigueur au 01.03.2019; Abrogation tArt; entrée en vigueur au 01.03.2019; Abrogation Al. 1-3; entrée en vigueur au 01.03.2019; Introduction Art. 36a; entrée en vigueur au 01.03.2019; Introduction Art. 37a; entrée en vigueur au 01.03.2019; Introduction Art. 38a; entrée en vigueur au 01.03.2019)
+[^37]: Historique: Modif. 2 du 28.10.2008 (Modification Art. 34; entrée en vigueur au 01.01.2009) / Modif. 3 du 06.10.2009 (Modification Al. 1; entrée en vigueur au 01.01.2010)
+[^38]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^39]: Historique: Modif. 1 du 06.05.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009; Abrogation Al. 2; entrée en vigueur au 01.01.2009) / Modif. 3 du 06.10.2009 (Modification Art. 35; entrée en vigueur au 01.01.2010)
+[^40]: Historique: Modif. 17 du 17.12.2025 (Introduction Art. 6e; entrée en vigueur au 01.03.2026; Modification Al. 1-2; entrée en vigueur au 01.03.2026)
+[^41]: Historique: Modif. 11 du 07.11.2017 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.01.2018; Introduction Art. 16, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 18, Al. 2bis; entrée en vigueur au 01.01.2018; Introduction Art. 21, Al. 2; entrée en vigueur au 01.01.2018; Introduction Art. 21a; entrée en vigueur au 01.01.2018; Introduction Art. 26a; entrée en vigueur au 01.01.2018; Introduction Art. 28a; entrée en vigueur au 01.01.2018; Modification Al. 1,2; entrée en vigueur au 01.01.2018; Introduction Al. 4; entrée en vigueur au 01.01.2018)
+[^42]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^43]: Voir l'organigramme de l'Etat de Vaud
+[^44]: Loi du 24.04.2012 sur le financement résiduel des soins de longue durée en EMS (BLV 810.04)
+[^45]: Loi du 25.06.1996 d'application vaudoise de la loi fédérale sur l'assurance-maladie ( BLV 832.01)
+[^46]: Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises (BLV 850.03)
+[^47]: Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[^48]: Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées ( BLV 850.61)
+[^49]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^50]: Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (BLV 211.255)
+[^51]: Correspond à l'article 2 de la loi modifiante du 07.11.2017
+[^52]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
