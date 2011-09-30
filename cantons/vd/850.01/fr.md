@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.01"
 title: "LOI sur l'organisation et le financement de la politique sociale"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/124448/fr"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/124451/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22343"
 format: "pdf"
 ---
 
-Adopté le 24.11.2003, entrée en vigueur le 01.01.2005 - Etat au 01.01.2011 (en vigueur)
+Adopté le 24.11.2003, entrée en vigueur le 01.01.2005 - Etat au 01.10.2011 (en vigueur)
 
 LOI
 sur l'organisation et le financement de la politique sociale
@@ -39,12 +39,17 @@ Buts
 1
 La présente loi a pour but d'assurer la participation des communes à l'organisation et au financement de la politique
 sociale et en particulier :
-a. d'instituer un Conseil de politique sociale;
-b. de définir les types de dépenses faisant partie de la répartition financière entre l'Etat et les communes;
-c. de régler les modalités de financement de ces coûts.
-Art. 2
-Champ d'application 3, 4, 5, 6, 7
+a.
+b.
+c.
+
+d'instituer un Conseil de politique sociale ;
+de définir les types de dépenses faisant partie de la répartition financière entre l'Etat et les communes ;
+de régler les modalités de financement de ces coûts.
+
+Art. 2 3, 4, 5, 6, 7, 8
 1
+
 La présente loi s'applique à la législation suivante :
 loi du 2 décembre 2003 sur l'action sociale vaudoise (LASV) A;
 loi du 10 février 2004 sur les mesures d'aide et d'intégration pour personnes handicapées (LAIH) B ;
@@ -64,7 +69,9 @@ l. ...
 m. ...
 n. loi du 7 mars 2006 sur l'aide aux requérants d'asile et à certaines catégories d'étrangers (LARA) J ;
 o. loi du 29 mai 1985 sur la santé publique (LSP) K ;
-p. loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle (LAEF) L.
+p. loi du 11 septembre 1973 sur l'aide aux études et à la formation professionnelle (LAEF) L;
+q. loi du 23 novembre 2010 sur lesprestations complémentaires cantonales pour familles et les prestations
+cantonales de la rente-pont (LPCFam).
 a.
 b.
 c.
@@ -75,23 +82,26 @@ Catégorisation des prestations
 1
 Les prestations sociales prévues par les lois citées à l'article 2 peuvent être classées en trois catégories :
 a.
+b.
+c.
 
 prestations absolues
 Ces prestations sont obligatoires. Elles sont définies et octroyées selon des normes cantonales identiques pour
 l'ensemble du territoire cantonal ;
-b. prestations relatives
+prestations relatives
 Ces prestations sont obligatoires. Les autorités d'application en déterminent le volume requis en faveur de
 chaque bénéficiaire ;
-c. prestations optionnelles
+prestations optionnelles
 Ces prestations sont facultatives. Les autorités d'application décident de leur attribution.
-2
-Les prestations relatives et optionnelles définies par la loi font l'objet d'un catalogue, élaboré par le Conseil de politique
-sociale en vertu de l'article 10, lettre f de la présente loi.
 
 850.01
 
 L. organisation et financement politique sociale
 
+2
+
+Les prestations relatives et optionnelles définies par la loi font l'objet d'un catalogue, élaboré par le Conseil de politique
+sociale en vertu de l'article 10, lettre f de la présente loi.
 Art. 4
 Prestations prévues par la loi sur l'action sociale vaudoise
 1
@@ -193,15 +203,15 @@ des contrats de prestations ou conventions avec les associations régionales;
 j. propose ses bons offices en vue de prévenir et régler les conflits entre l'Etat et les communes en matière
 d'application des lois énumérées à l'article 2 de la présente loi;
 k. sert de lieu d'information et d'échange réciproques entre l'Etat et les communes sur la politique sociale.
-2
-
-Dans tous les cas énumérés aux lettres a, b, c et i du présent article, l'autorité compétente, à l'exception du Grand Conseil,
-fait mention de l'avis du Conseil dans sa décision. Si elle s'en écarte, elle la motive brièvement.
 
 Politique et organisation sociale
 
 850.01
 
+2
+
+Dans tous les cas énumérés aux lettres a, b, c et i du présent article, l'autorité compétente, à l'exception du Grand Conseil,
+fait mention de l'avis du Conseil dans sa décision. Si elle s'en écarte, elle la motive brièvement.
 Art. 11
 Evaluation
 1
@@ -372,7 +382,7 @@ Tableau des modifications ( LOF )
 850.01
 
 en vigueur
-Etat au 01.01.2011
+Etat au 01.10.2011
 
 Loi sur l'organisation et le financement de la politique sociale (LOF)
 du 24.11.2003
