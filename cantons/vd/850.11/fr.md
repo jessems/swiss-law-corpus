@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.11"
 title: "LOI d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/126750/fr"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/126759/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22652"
 format: "pdf"
 ---
 
-Adopté le 24.01.2006, entrée en vigueur le 01.05.2006 - Etat au 01.01.2010 (en vigueur)
+Adopté le 24.01.2006, entrée en vigueur le 01.05.2006 - Etat au 01.10.2011 (en vigueur)
 
 LOI
 d'aide aux personnes recourant à l'action médico-sociale
@@ -115,15 +115,16 @@ particulier aux PC AVS/AI ainsi qu'aux autres ressources du requérant
 Les subventions accordées aux organismes favorisant le maintien à domicile au sens de la loi sont subsidiaires aux
 subventions fédérales en vigueur.
 Art. 7
-Contrôle et surveillance
+Contrôle et surveillance 4
 1
 Le département a notamment pour mission d'assurer le contrôle de la gestion et la surveillance des fournisseurs de
-prestations et organismes soumis à la loi.
+prestations et organismes soumis à la loi, et de surveiller l’activité des organismes et établissements qu’il subventionne.
 2
 
 Ceux-ci sont tenus de fournir toutes les informations nécessaires concernant leur activité, notamment comptables,
-financières et statistiques. Le département contrôle en particulier que les ressources allouées soient utilisées conformément
-à l'affectation prévue.
+financières et statistiques. Les organismes et établissements subventionnés sont en outre tenus de communiquer sans délai
+tout changement de nature à modifier les subventions. Le département contrôle en particulier que les ressources allouées
+soient utilisées conformément à l’affectation prévue.
 3
 
 Pour les établissements médico-sociaux et les homes non médicalisés, le département, par la Coordination interservices
@@ -131,8 +132,8 @@ des visites en EMS au sens de la réglementation sur les établissements sanitai
 sociale des personnes accueillies et peut visiter les établissements en tout temps.
 4
 
-Le département surveille l'activité des organismes qu'il subventionne. Ceux-ci sont tenus de lui communiquer sans délai
-tout changement de nature à modifier les subventions.
+…
+
 5
 
 Le règlement Aprécise la portée et les modalités relatives à la surveillance, au contrôle et aux informations requises.
@@ -230,11 +231,11 @@ SECTION II
 UNITÉ D'ACCUEIL TEMPORAIRE
 
 Art. 13
-Définition
+Définition 4
 1
-Une Unité d'accueil temporaire (ci-après : UAT), est une structure reconnue d'intérêt public assurant, en coordination avec
-un établissement médico-social ou un organisme favorisant le maintien à domicile, une prise en charge pour personnes
-âgées ou handicapées vivant à domicile.
+Une Unité d'accueil temporaire (ci-après : UAT) est une "structure de soins de jour ou de nuit", au sens de l’article 26h
+LPFES A , reconnue d’intérêt public et assurant, en coordination avec un établissement médico-social ou un
+organisme favorisant le maintien à domicile, une prise en charge pour personnes âgées ou handicapées vivant à domicile.
 2
 
 L'accueil temporaire est limité à une durée maximale de 48 heures consécutives.
@@ -248,14 +249,14 @@ L'UAT dispense notamment des prestations socio-hôtelières, de transport et d'a
 Le règlement Adéfinit le catalogue détaillé des prestations dispensées en UAT.
 
 Art. 15
-Aide individuelle
+Aide individuelle 4
 1
 Une aide financière individuelle peut être octroyée aux bénéficiaires des prestations dispensées dans une UAT partie à une
 convention tarifaire.
 2
 
-Les modalités de financement, notamment par les subventions fédérales ou cantonales, ainsi que par les personnes
-accueillies, sont fixées dans le règlement.
+Les modalités de financement, notamment par subvention cantonale ainsi que par les personnes accueillies, sont fixées à
+l’article 20a de la loi et dans le règlement A.
 
 SECTION III
 
@@ -328,7 +329,7 @@ Chapitre II
 Subventions aux organismes favorisant le maintien à domicile
 
 Art. 20
-Principes de subventionnement
+Subventions aux organismes favorisant le maintien à domicile 4
 1
 Le département peut accorder une subvention aux organismes favorisant le maintien à domicile qui mettent en oeuvre des
 programmes permettant de réaliser les prestations prévues à l'article 10, alinéa 2, lettre b.
@@ -344,6 +345,32 @@ e. passer une convention avec le département.
 3
 
 Le règlement Aprécise les modalités.
+
+Art. 20a
+Subventions aux établissements médico-sociaux pour les prestations de maintien à domicile 4
+1
+Le département peut accorder une subvention :
+a.
+
+aux établissements médico-sociaux et aux Associations/Fondation régionales d’aide et de soins à domicile au
+sens de la loi du 6 octobre 2009 sur l’Association vaudoise d’aide et de soins à domicile A, pour les prestations
+d’accueil temporaire au sens de l’article 13 ;
+b. aux établissements médico-sociaux pour les prestations de court séjour au sens de l’article 18 de la loi.
+2
+La contribution de l’Etat est inscrite au budget du département et fait l’objet d’une convention entre le département et les
+EMS, respectivement les Associations/Fondation régionales, qui porte notamment sur :
+a.
+
+les montants permettant de compenser les coûts administratifs induits par la prise en charge des résidents en
+court séjour ;
+b. les montants permettant de contribuer au financement des charges fixes et du personnel d’encadrement pour les
+prestations en unité d’accueil temporaire ;
+c. les montants permettant de compenser la part non prise en charge par les assureurs- maladie, au sens de
+l’article 26g, lettre b LPFES B, pour les prestations en unité d’accueil temporaire ;
+d. la garantie des prestations de qualité et de mise à disposition de personnel qualifié ;
+e. l’évaluation, le suivi et le contrôle.
+3
+Le règlement Cprécise les modalités.
 
 TITRE III
 
@@ -363,6 +390,11 @@ Home non médicalisé
 1
 Un home non médicalisé est un home au bénéfice d'une autorisation d'exploiter au sens de l'article 23 et qui accueille au
 minimum six personnes, qui ne peuvent se suffire à elles-mêmes et ne nécessitent pas de soins continus.
+
+Politique et action médico-sociale
+
+850.11
+
 Art. 23
 Autorisation d'exploiter d'un home non médicalisé
 1
@@ -399,11 +431,6 @@ Art. 25
 Long séjour
 1
 Le long séjour est un hébergement de durée indéterminée en établissement médico-social ou en home non médicalisé.
-
-Politique et action médico-sociale
-
-850.11
-
 Art. 26
 Prestations socio-hôtelières
 1
@@ -465,7 +492,11 @@ Avances en attente de prestations
 1
 Le département peut octroyer une avance aux résidents en attente de prestations d'assurances sociales. Cette avance est
 remboursable dans tous les cas. Elle peut être compensée avec une aide octroyée en vertu de la présente loi.
+
+850.11
 2
+
+L.personnes recourant à l'action médico-sociale
 
 L'Etat est subrogé dans les droits du bénéficiaire à concurrence des montants versés.
 
@@ -499,11 +530,6 @@ Art. 35
 Recours 1, 3
 1
 Les décisions rendues sur réclamation et sur recours peuvent faire l'objet d'un recours au Tribunal cantonal.
-
-850.11
-
-L.personnes recourant à l'action médico-sociale
-
 2
 
 …
@@ -571,7 +597,11 @@ pas requis l'autorisation nécessaire ou aura gravement failli à ses obligation
 
 La procédure est régie par la loi sur les contraventions A.
 
+Politique et action médico-sociale
+
 TITRE VI
+
+850.11
 
 DISPOSITIONS TRANSITOIRES ET FINALES
 
@@ -591,7 +621,7 @@ Tableau des modifications ( LAPRAMS )
 850.11
 
 en vigueur
-Etat au 01.01.2010
+Etat au 01.10.2011
 
 Loi d'aide aux personnes recourant à l'action médicosociale (LAPRAMS)
 EMPL :
@@ -761,28 +791,40 @@ lien vers acte en vigueur
 
 Loi d'aide aux personnes recourant à l'action médico-sociale (LAPRAMS)
 du 24.01.2006
-Art. 1 lien vers article
-Comm. A : Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public
-et des réseaux de soins ( RSV 810.01)
-Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt public
-( RSV 810.01)
+Art. 1
+
+lien vers article
+
+Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissements sanitaires d'intérêt
+public et des réseaux de soins ( RSV 810.01)
+Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt
+public ( RSV 810.01)
 Comm. B : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
 Comm. C : Loi du 06.10.2009 sur l'Association vaudoise d'aide et de soins à domicile ( RSV 801.11)
 Comm. D : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour les personnes handicapées ( RSV
 417.51)
 
-Art. 4 lien vers article
+Art. 4
+
+lien vers article
+
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 l'action médico-sociale ( RSV 850.11.1)
 
 Art. 4a lien vers article
 Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
-Art. 7 lien vers article
+Art. 7
+
+lien vers article
+
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 l'action médico-sociale ( RSV 850.11.1)
 
-Art. 8 lien vers article
+Art. 8
+
+lien vers article
+
 Comm. A : Loi du 24.11.2003 sur l'organisation et le financement de la politique sociale ( RSV 850.01)
 
 Art. 10 lien vers article
@@ -800,7 +842,15 @@ Art. 12 lien vers article
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 l'action médico-sociale ( RSV 850.11.1)
 
+Art. 13 lien vers article
+Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt
+public ( RSV 810.01)
+
 Art. 14 lien vers article
+Comm. A : Règlement du 10.07.1992 d’application de la loi du 11.12.1991 d'aide aux personnes recourant à
+l'hébergement médico-social ( RSV 850.11.1)
+
+Art. 15 lien vers article
 Comm. A : Règlement du 10.07.1992 d’application de la loi du 11.12.1991 d'aide aux personnes recourant à
 l'hébergement médico-social ( RSV 850.11.1)
 
@@ -824,11 +874,19 @@ Art. 20 lien vers article
 Comm. A : Règlement du 10.07.1992 d’application de la loi du 11.12.1991 d'aide aux personnes recourant à
 l'hébergement médico-social ( RSV 850.11.1)
 
+Art. 20a lien vers article
+Comm. A : Loi du 06.10.2009 sur l'Association vaudoise d'aide et de soins à domicile ( RSV 801.11)
+Comm. B : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissement sanitaires d'intérêt
+public ( RSV 810.01)
+Comm. C : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
+l'action médico-sociale ( RSV 850.11.1)
+
 Art. 21 lien vers article
-Comm. A : Loi du 05.12.1978 sur la planification et le financement des établissements sanitaires d'intérêt public
-et des réseaux de soins ( RSV 810.01)
+Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissements sanitaires d'intérêt
+public et des réseaux de soins ( RSV 810.01)
 
 Art. 23 lien vers article
+
 Comm. A : Règlement du 28.06.2006 d'application de la loi du 24.01.2006 d'aide aux personnes recourant à
 l'action médico-sociale ( RSV 850.11.1)
 
