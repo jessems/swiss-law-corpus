@@ -3,17 +3,18 @@ jurisdiction: "BL"
 number: "854.13"
 title: "Verordnung über die Pflegeheimliste"
 lang: "de"
-version: "2008-03-01"
-source: "https://www.lexfind.ch/tolv/14137/de"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/14138/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3408"
 format: "pdf"
 ---
 
-1
 Erlasstitel
 
 Verordnung
 über die Pflegeheimliste
+
+1
 
 SGS-Nr.
 
@@ -22,6 +23,9 @@ SGS-Nr.
 GS-Nr.
 
 32.345
+
+Verordnung
+über die Pflegeheimliste
 
 Erlass-Datum
 
@@ -34,18 +38,14 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. März 2008
-
-Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
+1. Oktober 2011
 
 854.13
 
-Verordnung
-über die Pflegeheimliste
 Vom 5. Dezember 1995
 
 GS 32.345
-
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 Der Regierungsrat, gestützt auf § 2 Absatz 3 des Spitalgesetzes vom 24. Juni
 1976 1 beschliesst:
 §1
@@ -74,7 +74,7 @@ GS 26.187, SGS 930
 SR 832.10, AS 1995 1328
 Fassung vom 16. Dezember 2003 (GS 34.1349), in Kraft seit 1. Januar 2004.
 
-81 - 1.9.2008
+88 - 1.1.2012
 
 2
 
@@ -82,102 +82,123 @@ Fassung vom 16. Dezember 2003 (GS 34.1349), in Kraft seit 1. Januar 2004.
 
 Anhang I1
 Alters- und Pflegeheime
-Alterszentrum im Brüel, Aesch
-Alterszentrum am Bachgraben, Allschwil
-APH Landruhe, Arlesheim
-APH zur Obesunne, Arlesheim
-APH Langmatten, Binningen
-Verein Pflegewohnung, Binningen
-APH zur Hard, Birsfelden
+Alterszentrum Im Brüel, Aesch
+Alterszentrum Am Bachgraben, Allschwil
+Stiftung Landruhe, Arlesheim
+Stiftung Obesunne, Arlesheim
+Langmatten und Schlossacker - Zentrum für W ohnen und
+Pflege, Binningen
+Verein Pflegewohnungen, Binningen
+Alterszentrum, Birsfelden
 W ohn- und Pflegeheim am W eiher, Bubendorf
-Stiftung Eben-Ezer, Frenkendorf
+Stiftung Eben-Ezer, begleitet wohnen im Alter, Frenkendorf
 APH Schönthal, Füllinsdorf
-APH Bürgergemeinde, Gelterkinden
-APH Rosengarten, Laufen
-APH Rosengarten, Laufen – Standort Zentrum Passwang,
-Breitenbach
+Altersheimstiftung Bürgergemeinde, Gelterkinden
+Seniorenzentrum Rosengarten, Laufen
+Seniorenzentrum Rosengarten, - Standort Zentrum Passwang, Breitenbach
 APH Homburg, Läufelfingen
 APH Brunnmatt, Liestal
 APH Frenkenbündten, Liestal
 APH Hofmatt, Münchenstein
 APH zum Park, Muttenz
 APH Käppeli, Muttenz
-Pflegewohnungen Birshöhe, Muttenz
-APH zum Gritt, Niederdorf
-APH Drei Linden, Oberwil
+SPITEX Muttenz Pflegewohnungen Birshöhe und Seminarstrasse, Muttenz
+Gritt Seniorenzentrum W aldenburgertal, Niederdorf
+Drei Linden, Leben und Wohnen im Alter, Oberwil
 APH Johanneshaus, Oberwil
-APH Ergolz, Ormalingen
+Zentrum Ergolz, Ormalingen
 APH Madle, Pratteln
 Naegelin-Stiftung, Pratteln
 APH Moosmatt, Reigoldswil
-APH Aumatt, Reinach
-APH Mülimatt, Sissach
-APH Blumenrain, Therwil
-APH Jakobushaus, Thürnen
-Total
-
 1
+2
+3
+4
+5
+6
+7
+8
 
-Fassung vom 19. Februar 2008 (GS 36.526), in Kraft seit 1. März 2006.
+Anzahl Betten
+1262
+200
+30
+93
+1033
+35
+139
+20
+36
+85
+76
+774
+30
 
 3
 
 854.13
 
-Anhang II1
-Anzahl Betten
-110
-199
-28
-93
-103
-32
-121
-20
-36
-82
-73
-79
-30
+Seniorenzentrum Aumatt, Reinach
+Mülimatt Zentrum für Pflege und Betreuung, Sissach
+Stiftung Blumenrain, Therwil
+APH Jakobushaus, Thürnen
+Total
 
+Anhang II3
 Kliniken / Spitäler / Kantonales Altersheim
-Kant. Psychiatrische Dienste, Liestal (Kantonale Psychiatrische Klinik und Kantonales Altersheim)
+Kant. Psychiatrische Dienste, Liestal
+(Kantonale Psychiatrische Klinik und Kantonales Altersheim)
 Kantonsspital Liestal
 Kantonsspital Bruderholz
 Kantonsspital Laufen
 Hospiz im Park, Arlesheim
 Total
 
-54
-40
-137
+545
+41
+136
 124
-114
-68
-10
-107
-100
+112
+67
+236
+105
+116
 32
-72
-113
-43
-68
-134
-79
+1077
+115
+438
+67
+
+Fassung vom 23. August 2011 (GS 37.633), in Kraft seit 1. Oktober 2011.
+2011: 121 Betten in Betrieb
+2011: 102 Betten in Betrieb
+2011: Schliessung Anbau mit 6 Wohnungen und Zumietung Aussenwohnung mit 11 Plätzen per 10.2011 (Summe: 77
+Betten)
+2011: 53 Betten in Betrieb
+inkl. 13 Betten nach Betriebnahme 6.2011
+inkl. 35 Betten nach Betriebnahme 9.2011
+2011: 34 Betten in Betrieb (Bettenreduktion während Sanierung Bau)
+
+1701
+1452
 139
 57
-2'497
+2'703
 
 1
+2
+3
 
-Fassung vom 19. Februar 2008 (GS 36.526), in Kraft seit 1. März 2006.
+inkl. 36 Betten nach Betriebnahme 12.2011
+2011: 142 Betten in Betrieb
+Fassung vom 23. August 2011 (GS 37.633), in Kraft seit 1. Oktober 2011.
 
-81 - 1.9.2008
+88 - 1.1.2012
 
 Anzahl Betten
-84
+71
 13
 4
 4
-4
-109
+3
+95
