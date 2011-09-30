@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20110501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20110501-de-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20111001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 1. Mai 2011)
+vom 14. Juni 2002 (Stand am 1. Oktober 2011)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
@@ -296,9 +296,9 @@ Andere Anlagen:
 
 Keine
 
-2 Die Identifikationsnummer muss das Konformitätskennzeichen begleiten und die
+2 Die Identifikation der Anlagenklasse muss das Konformitätskennzeichen begleiten
 
-gleiche Höhe aufweisen.16
+und die gleiche Höhe aufweisen.16
 
 15
 16
@@ -306,8 +306,9 @@ gleiche Höhe aufweisen.16
 4
 
 Fassung gemäss Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1907).
-Eingefügt durch Ziff. I der V des BAKOM vom 7. April 2011, in Kraft seit 1. Mai 2011
-(AS 2011 1391).
+Eingefügt durch Ziff. I der V des BAKOM vom 7. April 2011 (AS 2011 1391). Fassung
+gemäss Ziff. I der V des BAKOM vom 5. Sept. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4339).
 
 Fernmeldeanlagen. V des BAKOM
 
@@ -416,9 +417,8 @@ Art. 9a23
 
 Übergangsbestimmung zur Änderung vom 7. April 2011
 
-Fernmeldeanlagen, deren Kennzeichnung oder Benutzerinformationen eine Identifikationsnummer mit einer anderen Höhe als die des Konformitätskennzeichens
-aufweisen, können bis zum 31. Dezember 2011 angeboten und in Verkehr gebracht
-werden.
+Fernmeldeanlagen, deren Kennzeichnung oder Benutzerinformationen eine Identifikation der Anlagenklasse mit einer anderen Höhe als die des Konformitätskennzeichens aufweisen, können bis zum 31. Dezember 2011 angeboten und in Verkehr
+gebracht werden.
 Art. 10
 
 Inkrafttreten
@@ -431,8 +431,8 @@ Diese Verordnung tritt am 1. Juli 2002 in Kraft.
 
 [AS 1998 485, 2000 1077 3017, 2001 968 2881]
 Eingefügt durch Ziff. I der V des BAKOM vom 28. April 2008 (AS 2008 1907). Fassung
-gemäss Ziff. I der V des BAKOM vom 7. April 2011, in Kraft seit 1. Mai 2011
-(AS 2011 1391).
+gemäss Ziff. I der V des BAKOM vom 5. Sept. 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 4339).
 
 Fernmeldeanlagen. V des BAKOM
 
@@ -557,7 +557,6 @@ RIR1001
 RIR1002
 RIR1003
 RIR1004
-RIR1005
 
 Technische Schnittstellenanforderungen: Basisdokument
 Flugfunk
@@ -587,7 +586,6 @@ Alarmanlagen
 Eisenbahnanwendungen
 Suchen, Verfolgen und Erfassen von Daten
 Funkortung
-Induktive Anwendungen
 
 5
 5
@@ -597,7 +595,7 @@ Induktive Anwendungen
 8
 10
 6
-13
+14
 9
 5
 5
@@ -617,7 +615,6 @@ Induktive Anwendungen
 6
 6
 10
-7
 
 27
 
@@ -629,10 +626,11 @@ Fassung gemäss Ziff. I der V des BAKOM vom 5. Dez 2008 (AS 2008 6471). Bereinig
 gemäss Ziff. II der V des BAKOM vom 17. Aug. 2009 (AS 2009 4229), Ziff. I der V des
 BAKOM vom 30. Nov. 2009 (AS 2009 6543), vom 15. März 2010 (AS 2010 959), vom
 16. Aug. 2010 (AS 2010 3549), vom 1. Nov. 2010 (AS 2010 5067) und Ziff. II der V des
-BAKOM vom 7. April 2011, in Kraft seit 1. Mai 2011 (AS 2011 1391).
-Die vorgeschriebene Schnittstellen können beim Bundesamt für Kommunikation,
-Zukunftstrasse 44, Postfach, 2501 Biel oder unter www.bakom.ch, «Das BAKOM»,
-«Rechtliche Grundlagen», «Vollzugspraxis», «Geräte & Anlagen», «Technische Schnittstellenanforderungen (RIR)» bezogen werden.
+BAKOM vom 7. April 2011 (AS 2011 1391) und vom 5. Sept. 2011, in Kraft seit
+1. Okt. 2011 (AS 2011 4339).
+Die vorgeschriebenen Schnittstellen können beim Bundesamt für Kommunikation,
+Zukunftstrasse 44, Postfach, 2501 Biel, oder unter www.bakom.ch > Das BAKOM >
+Rechtliche Grundlagen > Vollzugspraxis > Geräte & Anlagen > Technische Schnittstellenanforderungen (RIR) bezogen werden.
 
 Fernmeldeanlagen. V des BAKOM
 
@@ -644,6 +642,7 @@ Titel der technischen Anforderung
 
 Ausgabe
 
+RIR1005
 RIR1006
 RIR1007
 RIR1008
@@ -654,6 +653,7 @@ RIR1012
 RIR1013
 RIR1021
 
+Induktive Anwendungen
 Drahtlose Anwendungen im Gesundheitswesen
 Modell-Fernsteuerungen
 Allgemeiner Kurzstreckenfunk
@@ -670,10 +670,11 @@ Amateurfunkanlagen
 CB-Funkanlagen
 Funkortung (zivil)
 
+7
 6
 4
-8
-13
+9
+14
 9
 7
 5
@@ -688,7 +689,7 @@ RIR1108
 
 4
 7
-3
+4
 3
 
 9
