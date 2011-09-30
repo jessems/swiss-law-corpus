@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Ordonnance du 18 mai 2011 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2011-09-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20110924/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20110924-fr-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20111001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 18 mai 2011 (Etat le 24 septembre 2011)
+du 18 mai 2011 (Etat le 1er octobre 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -94,6 +94,19 @@ trouvent en Syrie ou sont originaires de Syrie.
 
 financière, y compris des produits financiers dérivés, ainsi que des produits
 d’assurance et de réassurance, en lien avec les activités visées à l’al. 1.
+3 Il est interdit d’octroyer des prêts ou des crédits à toute personne ou entité syrienne
+
+exerçant des activités d’exploration, de production ou de raffinage de pétrole brut.3
+4 Il est interdit d’acquérir ou d’augmenter une participation dans toute personne ou
+
+entité syrienne exerçant des activités mentionnées à l’al. 3 et de créer une coentreprise avec elles. 4
+Art. 1b5
+
+Interdictions concernant les pièces et les billets
+
+Il est interdit de fournir, de vendre ou de faire parvenir d’une autre manière à la
+Banque centrale de Syrie des pièces et des billets neufs libellés en monnaie syrienne,
+frappées ou imprimés en Suisse.
 Art. 2
 
 Gel des avoirs et des ressources économiques
@@ -108,6 +121,24 @@ visées par le gel des avoirs ou de mettre à leur disposition, directement ou i
 
 du DFAE et du Département fédéral des finances (DFF) autoriser des versements
 prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées afin:
+2
+3
+4
+5
+
+2
+
+Introduit par le ch. I de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
+(RO 2011 4483).
+Introduit par le ch. I de l’O du 30 sept. 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4515).
+Introduit par le ch. I de l’O du 30 sept. 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4515).
+Introduit par le ch. I de l’O du 30 sept. 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4515).
+
+Mesures à l’encontre de la Syrie
+
 a.
 
 d’éviter des cas de rigueur;
@@ -122,14 +153,12 @@ de sauvegarder les intérêts de la Suisse.
 
 Art. 3
 
+946.231.172.7
+
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
 a.
-
-2
-
-2
 
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
@@ -137,16 +166,10 @@ paiement, les dépôts, les créances et reconnaissances de dette, les titres et
 titres de dette, les certificats de titres, les obligations, les titres de créances,
 les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
 les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les
-Introduit par le ch. I de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
-(RO 2011 4483).
-
-Mesures à l’encontre de la Syrie
-
-946.231.172.7
-
 connaissements, les contrats d’assurance, les documents de titrisation de
 parts à des fonds ou à d’autres ressources financières et tout autre instrument
 de financement des exportations;
+
 b.
 
 gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
@@ -161,29 +184,37 @@ d.
 
 gel des ressources économiques: toute action visant à empêcher l’utilisation
 de ressources économiques afin d’obtenir des avoirs, des biens ou des services de quelque manière que ce soit, y compris par leur vente, leur location
-ou leur hypothèque.
+ou leur hypothèque;
 
-Art. 3a3
+e. 6 personne ou entité syrienne:
+1. l’Etat syrien ou toute autorité publique de cet Etat,
+2. toute personne physique résidant ou domiciliée en Syrie,
+3. toute personne morale ou toute entité ayant son siège en Syrie,
+4. toute personne morale ou toute entité à l’intérieur ou à l’extérieur de la
+Syrie, détenue ou contrôlée directement ou indirectement par une ou
+plusieurs des personnes ou des entités susmentionnées.
+Art. 3a7
 
 Interdiction d’honorer certaines créances
 
-Il est interdit d’honorer les créances des personnes physiques, entreprises et entités
-suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont
-l’exécution a été empêchée ou affectée directement ou indirectement par des mesures imposées par la présente ordonnance:
-a.
+Il est interdit d’honorer les créances de personnes ou entités syriennes lorsque ces
+créances se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou
+6
+7
 
-l’Etat syrien et toute autorité publique de cet Etat;
+Introduite par le ch. I de l’O du 30 sept. 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4515).
+Introduit par le ch. I de l’O du 23 sept. 2011 (RO 2011 4483). Nouvelle teneur le ch. I de
+l’O du 30 sept. 2011, en vigueur depuis le 1er oct. 2011 (RO 2011 4515).
 
-b.
+3
 
-les personnes physiques, entreprises et entités citées à l’annexe 2;
+946.231.172.7
 
-c.
+Commerce extérieur
 
-les personnes physiques, entreprises et entités agissant selon les instructions
-ou pour le compte d’une personne physique, d’une entreprise et d’une entité
-visée à la let. a ou b.
-
+affectée directement ou indirectement par des mesures imposées par la présente
+ordonnance.
 Art. 4
 
 Interdiction d’entrée en Suisse et de transit par la Suisse
@@ -192,8 +223,6 @@ Interdiction d’entrée en Suisse et de transit par la Suisse
 
 citées à l’annexe 2.
 2 L’Office fédéral des migrations (ODM) peut accorder des exceptions:
-
-3
 
 a.
 
@@ -207,15 +236,6 @@ c.
 
 si la sauvegarde d’intérêts suisses l’exige.
 
-Introduit par le ch. I de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
-(RO 2011 4483).
-
-3
-
-946.231.172.7
-
-Commerce extérieur
-
 Section 2
 
 Exécution et dispositions pénales
@@ -224,9 +244,9 @@ Art. 5
 
 Contrôle et exécution
 
-1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1, 1a, 2
+1 Le SECO surveille l’exécution des mesures de coercition prévues aux art. 1, 1a,
 
-et 3a.4
+1b, 2 et 3a. 8
 2 L’ODM
 
 surveille l’exécution de l’interdiction d’entrée et de transit prévue à
@@ -248,15 +268,31 @@ coup du gel des avoirs prévu à l’art. 2, al. 1, doivent le déclarer sans d�
 2 La déclaration doit mentionner le nom du bénéficiaire, l’objet et la valeur des
 
 avoirs et des ressources économiques gelés.
-3 Les contrats visés à l’art. 7a doivent être déclarés sans délai au SECO.5
+3 Les contrats visés à l’art. 7a doivent être déclarés sans délai au SECO.9
+
+8
+9
+
+4
+
+Nouvelle teneur le ch. I de l’O du 30 sept. 2011, en vigueur depuis le 1er oct. 2011 (RO
+2011 4515).
+Introduit par le ch. I de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
+(RO 2011 4483).
+
+Mesures à l’encontre de la Syrie
 
 Art. 7
 
+946.231.172.7
+
 Dispositions pénales
 
-1 Quiconque viole les dispositions des art. 1, 1a, 2, 3a ou 4 est puni conformément à
+1
 
-l’art. 9 LEmb.6
+Quiconque contrevient aux dispositions des art. 1, 1a, 1b, 2, 3a ou 4 est puni
+conformément à l’art. 9 LEmb. 10
+
 2 Quiconque viole les dispositions de l’art. 6 est puni conformément à l’art. 10
 
 LEmb.
@@ -264,31 +300,14 @@ LEmb.
 
 ordonner des saisies ou des confiscations.
 
-4
-5
-6
-
-4
-
-Nouvelle teneur selon le ch. I de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
-(RO 2011 4483).
-Introduit par le ch. I de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
-(RO 2011 4483).
-Nouvelle teneur selon le ch. I de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
-(RO 2011 4483).
-
-Mesures à l’encontre de la Syrie
-
 Section 3
 
-Dispositions finales7
+Dispositions finales11
 
-Art. 7a8
+Art. 7a12
 
 Dispositions transitoires concernant la modification
 du 23 septembre 2011
-
-946.231.172.7
 
 1 Les interdictions prévues à l’art. 1a ne s’appliquent pas aux contrats conclus avant
 
@@ -297,20 +316,32 @@ le 24 septembre 2011 pour autant que le contrat visé soit exécuté jusqu’au
 2 Elles ne s’appliquent pas non plus à l’achat de pétrole et de produits pétroliers
 
 exportés de Syrie avant le 24 septembre 2011.
+Art. 7b13
+
+Disposition transitoire de la modification du 30 septembre 2011
+
+Les interdictions prévues à l’art. 1a, al. 3 et 4, ne s’appliquent pas aux contrats
+conclus avant le 1er octobre 2011.
 Art. 8
 
-Entrée en vigueur9
+Entrée en vigueur14
 
 La présente ordonnance entre en vigueur le 19 mai 2011.
 
-7
-8
-9
+10
+11
+12
+13
+14
 
+Nouvelle teneur le ch. I de l’O du 30 sept. 2011, en vigueur depuis le 1er oct. 2011 (RO
+2011 4515).
 Nouvelle teneur selon le ch. I de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
 (RO 2011 4483).
 Introduit par le ch. I de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
 (RO 2011 4483).
+Introduit par le ch. I de l’O du 30 sept. 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 4515).
 Introduit par le ch. I de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
 (RO 2011 4483).
 
@@ -327,8 +358,8 @@ Biens susceptibles d’être utilisés à des fins de répression interne
 1
 
 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance
-du 25 février 1998 sur le matériel de guerre (OMG)10 et dans l’annexe 3 de
-l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)11.
+du 25 février 1998 sur le matériel de guerre (OMG)15 et dans l’annexe 3 de
+l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)16.
 
 2
 
@@ -373,8 +404,8 @@ d. pentaérythritol tétranitrate (PETN),
 e. chlorure de picryle,
 f. 2,4,6-trinitrotoluène (TNT).
 
-10
-11
+15
+16
 
 6
 
@@ -501,11 +532,11 @@ l’utilisation des biens cités dans la présente liste.
 
 Mesures à l’encontre de la Syrie
 
-Annexe 212
-(art. 2, al. 1, 3a, let. b, et 4, al. 1)
+Annexe 217
+(art. 2, al. 1 et 4, al. 1)
 
 Personnes physiques, entreprises et entités soumises aux mesures
-prévues aux art. 2, 3a et 4
+prévues aux art. 2 et 4
 A. Personnes physiques
 Nom (et alias éventuels)
 
@@ -575,7 +606,7 @@ contre les manifestants.
 
 6.
 
-12
+17
 
 Hafiz Makhluf
 (ou Hafez Makhlouf)
@@ -598,9 +629,9 @@ proche de Mahir Al-Assad;
 impliqué dans la répression
 contre les manifestants.
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 9 sept. 2011, en vigueur depuis le
-13 sept. 2011 (RO 2011 4353). Mise à jour selon le ch. II de l’O du 23 sept. 2011,
-en vigueur depuis le 24 sept. 2011 (RO 2011 4483).
+Nouvelle teneur selon le ch. I de l’O du DFE du 9 sept. 2011 (RO 2011 4353). Mise à
+jour selon le ch. II des O du 23 sept. 2011 (RO 2011 4483) et du 30 sept. 2011, en vigueur
+depuis le 1er oct. 2011 (RO 2011 4515).
 
 9
 
@@ -1390,7 +1421,7 @@ financier au régime.
 
 Commerce extérieur
 
-Annexe 313
+Annexe 318
 (art. 1a, al. 1)
 
 Pétrole et produits pétroliers
@@ -1434,7 +1465,7 @@ Mélanges bitumineux à base d’asphalte ou de bitume naturels, de
 bitume de pétrole, de goudron minéral ou de brai de goudron minéral
 (mastics bitumineux, cut-backs, par exemple)
 
-13
+18
 
 18
 
