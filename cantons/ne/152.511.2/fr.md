@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.2"
 title: "Règlement concernant les indemnités versées aux titulaires de fonctions publiques"
 lang: "fr"
-version: "2008-11-12"
-source: "https://www.lexfind.ch/tolv/61958/fr"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/61962/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11709"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant les indemnités versées
 aux titulaires de fonctions publiques
 
 Etat au
-12 novembre 2008
+er
+1 octobre 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -67,7 +68,9 @@ domicile par obligation de service.
 
 Lorsque l'Etat organise l'hébergement à ses frais ou en cas de travail de nuit
 régulier, l'indemnité n'est pas due.
-FO 2002 No 97
+o
+
+FO 2002 N 97
 1)
 RSN 152.510
 2)
@@ -118,13 +121,10 @@ permet de couvrir le prix d'un abonnement demi-tarif, les titulaires de fonction
 publiques doivent en faire l'acquisition, puis le renouveler avec l'accord de leur
 cheffe ou de leur chef de service, aux frais de l'Etat.
 c) utilisation des
-Art. 5
-véhicules privés
+Art. 5 Les titulaires de fonctions publiques autorisé-e-s à utiliser pour le
+véhicules privés service un véhicule à moteur privé reçoivent une indemnité fixée par arrêté du
 
-Les titulaires de fonctions publiques autorisé-e-s à utiliser pour le
-service un véhicule à moteur privé reçoivent une indemnité fixée par arrêté du
 Conseil d'Etat.
-
 d) frais spéciaux
 
 Art. 6 Selon les circonstances, la cheffe ou le chef de service peut autoriser
@@ -177,14 +177,16 @@ b) facultatifs
 aa)dont les frais
 ne sont pas
 remboursés
+
+Art. 105)
+
 bb)dont les frais
 sont
 remboursés
 
-Art. 105)
-Art. 116)
-
 Art. 127)
+
+Art. 116)
 
 TITRE II
 Autres indemnités
@@ -242,14 +244,13 @@ de cantonnement appelé-e-s à se déplacer fréquemment dans le terrain avec
 6)
 7)
 8)
-
 9)
 
 Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
 Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
 Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
-Introduit par A du 9 mars 2005 (FO 2005 N° 20) avec effet rétroactif au
-1er janvier 2005
+er
+Introduit par A du 9 mars 2005 (FO 2005 N° 20) avec effet rétroactif au 1 janvier 2005
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 
 3
@@ -284,11 +285,11 @@ Service des ponts et chaussées
 Indemnités
 spéciales
 
-Art. 1910) Sous réserve de l'approbation de la cheffe ou du chef de service, le
+Art. 1910) 1Sous réserve de l'approbation de la cheffe ou du chef de service, le
 chef ou la cheffe du garage de l'Etat et les voyers-chefs ou voyères-cheffes
-peuvent accorder une indemnité supplémentaire de 20 francs par jour au ou à
-la responsable d'une équipe ainsi qu'aux personnes affectées à des travaux
-acrobatiques.
+peuvent accorder une indemnité supplémentaire de 20 francs par jour, mais au
+maximum de 200 francs par mois, au ou à la responsable d'une équipe, et de
+20 francs par jour aux personnes affectées à des travaux acrobatiques.
 2
 
 Abrogé
@@ -313,9 +314,11 @@ une indemnité de 80 francs par an pour l'entretien de son uniforme.
 
 10)
 
-Teneur selon A du 9 mars 2005 (FO 2005 N° 20) avec effet rétroactif au
 er
-1 janvier 2005
+
+Teneur selon A du 9 mars 2005 (FO 2005 N° 20) avec effet rétroactif au 1 janvier 2005 et A
+er
+du 6 septembre 2011 (FO 2011 N° 36) avec effet au 1 octobre 2011
 11)
 Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
 12)
