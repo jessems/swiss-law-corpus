@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "317.122"
 title: "Aufnahmereglement der Pädagogischen Hochschule Zentralschweiz"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/66076/de"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/66077/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12810"
 format: "pdf"
 ---
@@ -84,12 +84,13 @@ AUFNAHMEVORAUSSETZUNGEN
 
 Art. 8
 
-Aufnahmevoraussetzungen Studiengang Kindergarten/Unterstufe und Primarstufe 7
+Aufnahmevoraussetzungen Studiengang
+Kindergarten / Unterstufe und Primarstufe 7
 
 1 Die Aufnahme in die Ausbildung zur Lehrperson für Kindergarten / Unterstufe und für die Primarstufe setzt eine
 gymnasiale Maturität, ein von der EDK anerkanntes Lehrdiplom, den Abschluss einer Fachhochschule, eine anerkannte
-Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Passerellenreglement der EDK oder eine anerkannte
 
+Berufsmaturität mit einer Ergänzungsprüfung gemäss dem Passerellenreglement der EDK oder eine anerkannte
 Fachmaturität für das Berufsfeld Pädagogik voraus.
 2 Bewerberinnen und Bewerber, die über
 
@@ -104,7 +105,7 @@ ein Diplom einer dreijährigen anerkannten Diplommittelschule (DMS),
 
 c.
 
-einen anerkannten Fachmittelschulausweis mit mindestens dreijähriger Arbeitserfahrung,
+einen anerkannten Fachmittelschulausweis mit mindestens zweijähriger Arbeits- und Berufserfahrung, 8
 
 d.
 
@@ -112,14 +113,13 @@ eine Berufsmaturität,
 
 e.
 
-ein Diplom einer anerkannten Handelsmittelschule mit mindestens dreijähriger Berufserfahrung,
+ein Diplom einer anerkannten Handelsmittelschule mit mindestens zweijähriger Arbeits- und Berufserfahrung, 8
 
 f.
 
-einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens dreijähriger
-Berufserfahrung verfügen,
+einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens zweijähriger Arbeitsund Berufserfahrung verfügen, 8
 
-werden zur Ausbildung zur Lehrperson für Kindergarten/Unterstufe und für die Primarstufe zugelassen, sofern sie vor
+werden zur Ausbildung zur Lehrperson für Kindergarten / Unterstufe und für die Primarstufe zugelassen, sofern sie vor
 Studienbeginn ein erweitertes Aufnahmeverfahren gemäss Art. 14 bis 18 mit einer Eintrittsprüfung als
 Äquivalenzausweis zur Fachmaturität für das Berufsfeld Pädagogik bestehen.
 3 Die Aufnahme in ein Diplomerweiterungsstudium für die Primarstufe setzt ein von der EDK anerkanntes Lehrdiplom
@@ -143,7 +143,7 @@ eine Fachmaturität,
 
 b.
 
-einen anerkannten Fachmittelschulausweis mit mindestens dreijähriger Arbeitserfahrung,
+einen anerkannten Fachmittelschulausweis mit mindestens zweijähriger Arbeits- und Berufserfahrung, 8
 
 c.
 
@@ -156,8 +156,7 @@ oder
 
 e.
 
-einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens dreijähriger
-Berufserfahrung verfügen,
+einen Abschluss einer mindestens dreijährigen anerkannten Berufsausbildung mit mindestens zweijähriger Arbeitsund Berufserfahrung verfügen, 8
 
 werden zur Ausbildung zur Lehrperson für die Sekundarstufe I zugelassen, wenn sie ein erweitertes Aufnahmeverfahren
 gemäss Art. 14 bis 18 bestehen und damit einen Allgemeinwissensstand auf gymnasialem Maturitätsniveau mittels
@@ -186,10 +185,11 @@ c.
 
 im Teilzeitstudium eine Bestätigung über ein bereits bestehendes Anstellungsverhältnis oder eine Absichtserklärung
 über ein ab Studienbeginn geplantes Anstellungsverhältnis im heilpädagogischen Bereich.
-2 Bewerberinnen oder Bewerber ohne anerkanntes Diplom für den Unterricht an Regelklassen der Vor- oder
 
+2 Bewerberinnen oder Bewerber ohne anerkanntes Diplom für den Unterricht an Regelklassen der Vor- oder
 Volksschulstufe werden mit Auflagen gemäss Absatz 3 zur Ausbildung als Lehrperson in Schulischer Heilpädagogik
 zugelassen, wenn sie die beiden folgenden Bedingungen erfüllen:
+
 a.
 
 Sie verfügen über einen Abschluss in einem verwandten Studienbereich, welcher zumindest der Bachelor-Stufe
@@ -206,7 +206,7 @@ Unterrichtserfahrung im Umfang von jährlich mindestens 50 Prozent Beschäftigun
 3 Die Zulassung von Bewerberinnen und Bewerber ohne anerkanntes Diplom für den Unterricht an Regelklassen
 erfolgt mit Auflagen. Bis zum Studienabschluss müssen Zusatzleistungen im Umfang von 30 bis 60 ECTS-Punkten
 erbracht werden, die der Befähigung zum Unterricht an Regelklassen dienen. Sie umfassen mindestens 10 Kreditpunkte
-im Bereich der Didaktiken und mindestens 10 Kreditpunkte in begleiteter Unterrichtspaxis. Die übrigen Inhalte der
+im Bereich der Didaktiken und mindestens 10 Kreditpunkte in begleiteter Unterrichtspraxis. Die übrigen Inhalte der
 Zusatzleistungen (Allgemeine Pädagogik, Pädagogische Psychologie, Erziehungswissenschaften) werden individuell,
 sur Dossier festgelegt.
 
@@ -238,7 +238,8 @@ Art. 14
 
 Ablauf und Inhalte
 
-Das erweiterte Aufnahmeverfahren beinhaltet:
+1 Das erweiterte Aufnahmeverfahren beinhaltet:
+
 a.
 
 ein Beratungs- und Zuweisungsgespräch zur Abklärung der Vorleistungen und der Massnahmen zur Ergänzung der
@@ -251,12 +252,14 @@ gewählten Studiengangs erforderlich ist,
 
 c.
 
-den Besuch der festgelegten Module im Rahmen des Vorbereitungskurses und
+… 8
 
 d.
 
 das erfolgreiche Absolvieren einer Eintrittsprüfung.
+2 Die Aufnahmevoraussetzungen gemäss den Artikeln 8 und 9 müssen bei dem für die Eintrittsprüfung vorgesehenen
 
+Anmeldetermin erfüllt sein. 8
 Art. 15
 
 Beratungs- und Zuweisungsgespräch
@@ -277,24 +280,22 @@ in welchen Fachbereichen eine Eintrittsprüfung zu absolvieren ist und
 
 c.
 
-welcher Vorbereitungskurs zu besuchen ist.
+… 8
+
 3 Die Direktionskonferenz erlässt unter Einbezug der Abgeberschulen verbindliche Richtlinien über die Anerkennung
 
 der Vorleistungen in einzelnen Fachbereichen. 6
-
 Art. 16
 
-Vorbereitungskurse
+Vorbereitungskurse 8
 
 1 Der Vorbereitungskurs dient der Vorbereitung auf die Eintrittsprüfung.
-2 Der Besuch des Vorbereitungskurses und das Ablegen der im Kurs verlangten Leistungsnachweise ist in denjenigen
-Fachbereichen, in denen eine Eintrittsprüfung absolviert werden muss, zwingend.
-3 Die Teilschulen sind verantwortlich für die Durchführung der Vorberetungskurse. 6
-4 Ein Vorbereitungskurs, der bis zu einem Monat nach Beginn abgebrochen wird, gilt als nicht besucht und kann
-wiederholt werden. Wird ein Vorbereitungskurs zu einem späteren Zeitpunkt abgebrochen, gilt er als nicht bestanden
-und kann nicht mehr wiederholt werden. Bei wichtigen Gründen (z.B. Mutterschaft oder Krankheit) kann die Rektorin
-oder der Rektor der Teilschule Ausnahmen bewilligen. Die Kursgebühr wird in keinem Fall zurückerstattet. 6
-5 Ein nicht bestandener Vorbereitungskurs kann nicht wiederholt werden.
+2 Der Besuch des Vorbereitungskurses ist freiwillig.
+3 Die Anmeldung für den Vorbereitungskurs ist verbindlich und verpflichtet zur Einhaltung der für den Kurs geltenden
+Richtlinien und Weisungen.
+4 Bei wiederholter Missachtung dieser Richtlinien und Weisungen kann eine Kursteilnehmerin oder ein Kursteilnehmer
+von der Kursleitung vom Kurs ausgeschlossen werden. Die Teilnahmegebühren werden nicht zurückerstattet.
+5 Die Teilschulen sind verantwortlich für die Durchführung der Vorbereitungskurse.
 
 Art. 17
 
@@ -302,20 +303,12 @@ Eintrittsprüfung
 
 1 Im Rahmen der Eintrittsprüfung wird überprüft, ob der Stand der Allgemeinbildung den in den Artikeln 8 Absatz 2 und
 9 Absatz 2 statuierten Voraussetzungen entspricht.
-2 Voraussetzungen für die Zulassung zur Eintrittsprüfung sind:
+2… 8
+3 Die Eintrittsprüfung umfasst: 8
 
 a.
 
-der Besuch der notwendigen Module im Vorbereitungskurs und
-
-b.
-
-das Ablegen der verlangten Leistungsnachweise.
-3 Die Eintrittsprüfung umfasst:
-
-a.
-
-in jedem Fall: die Überprüfung der Kenntnisse in den Fachbereichen Deutsch und Mathematik und
+in jedem Fall: die Überprüfung der Kenntnisse in den Fachbereichen Deutsch und Mathematik,
 
 b.
 
@@ -326,7 +319,7 @@ in einer Fremdsprache: Französisch oder Englisch,
 
 b.b.
 
-in zwei Fächern aus dem Fachbereich Naturwissenschaften
+in zwei Fächern aus dem Fachbereich Naturwissenschaften,
 
 b.c.
 
@@ -334,21 +327,45 @@ in zwei Fächern aus dem Fachbereich Gesellschaftswissenschaften sowie
 
 b.d.
 
-in zwei Fächern aus den Fachbereichen Gestaltung, Musik, Bewegung und Sport.
+in zwei Fächern aus den Fachbereichen Gestaltung, Musik, Bewegung und Sport und
+
+c.
+
+beim erweiterten Aufnahmeverfahren für die Sekundarstufe I das Verfassen von zwei Vertiefungsarbeiten
+gemäss den Richtlinien der Direktionskonferenz.
 
 4 Die Eintrittsprüfung ist innerhalb eines Jahres zu absolvieren. Vorbehalten bleibt die Wiederholung einer nicht
 bestandenen Teilprüfung.
 
 Art. 18
 
-Bestehen des erweiterten Aufnahmeverfahrens
+Bestehen des erweiterten Eintrittsprüfung 8
 
-1 Das erweiterte Aufnahmeverfahren ist bestanden, wenn die Eintrittsprüfung mit mindestens genügenden Ergebnissen
-absolviert wurde.
-2 Die Eintrittsprüfung kann wiederholen, wer in den Fächern gemäss Artikel 17 Absatz 3 litera a sowie literae ba und bb
-maximal zwei Fächer beziehungsweise von der Gesamtprüfung maximal drei Fächer nicht bestanden hat. Die
-Wiederholung muss spätestens im darauf folgenden Jahr absolviert werden. Eine zweite Wiederholung ist nicht möglich.
-3 Eine allfällige Prüfungsabmeldung muss begründet und bis spätestens vier Wochen vor der Prüfung erfolgen. Bleibt
+1 Die Eintrittsprüfung ist bestanden, wenn folgende Bedingungen erfüllt sind:
+
+a.
+
+b.
+
+Der ungerundete Durchschnitt aller Prüfungsfächer muss mindestens 4.0 betragen, wobei
+a.a.
+
+die Fächer Deutsch und Mathematik zwingend mit mindestens der Note 4.0 abgeschlossen werden müssen
+und
+
+a.b.
+
+in den übrigen Fächern maximal eine Note ungenügend sein kann, diese jedoch nicht unter 3.5 liegen darf.
+
+Zusätzlich müssen im erweiterten Aufnahmeverfahren für die Sekundarstufe I die beiden Vertiefungsarbeiten mit
+mindestens der Note 4.0 abgeschlossen werden.
+
+2 Die Eintrittsprüfung kann einmal wiederholt werden. Die Wiederholung muss spätestens im darauf folgenden Jahr
+absolviert werden, wobei Bewerberinnen und Bewerber, die maximal drei Fächer nicht bestanden haben, die Prüfungen
+noch im selben Jahr vor Studienbeginn wiederholen können. Eine zweite Wiederholung ist nicht möglich.
+3 Die Wiederholung der Eintrittsprüfung umfasst diejenigen Teilprüfungen und Vertiefungsarbeiten, welche mit einer
+Note unter 4 bewertet worden sind.
+4 Eine allfällige Prüfungsabmeldung muss begründet und bis spätestens vier Wochen vor der Prüfung erfolgen. Bleibt
 eine Bewerberin oder ein Bewerber ohne rechtzeitige Angabe wichtiger Gründe einem Prüfungstermin fern, gilt die
 ganze Prüfung als nicht bestanden. Wird die Abmeldung mit einer Krankheit begründet, ist ein Arztzeugnis vorzulegen.
 
@@ -361,7 +378,7 @@ Art. 19
 Immatrikulation an einer Teilschule
 
 1 Der Aufnahmeentscheid berechtigt grundsätzlich zur Immatrikulation an allen Teilschulen der PHZ.
-2 ... 6
+2… 6
 3 Melden sich an einer Teilschule mehr Studierende an, als dort Studienplätze zur Verfügung stehen, kann die
 Direktorin oder der Direktor auf Antrag der betroffenen Teilschule eine Zuweisung zu einer anderen Teilschule verfügen.
 Die Auswahl der umzuteilenden Studierenden erfolgt in einem zweistufigen Verfahren:
@@ -369,8 +386,8 @@ Die Auswahl der umzuteilenden Studierenden erfolgt in einem zweistufigen Verfahr
 –
 
 Alle neu eintretenden Studierenden der betroffenen Teilschule werden über die Notwendigkeit einer Umteilung
-
 informiert und zu einem freiwilligen Wechsel aufgefordert.
+
 –
 
 Melden sich nicht genügend Freiwillige, werden jene einer andern Teilschule zugeteilt, für die eine Umverteilung
@@ -385,6 +402,7 @@ Art. 20
 Rechtsmittel
 
 1 Gegen Entscheide im Zusammenhang mit diesem Reglement kann nach den Vorschriften des Gesetzes über die
+
 Verwaltungsrechtspflege des Kantons Luzern vom 3. Juli 1972 (VRG) 4 beim Bildungsdepartement des Kantons Luzern
 schriftlich und begründet Verwaltungsbeschwerde geführt werden.
 2 Die Beschwerdefrist beträgt 30 Tage. 5
@@ -401,10 +419,9 @@ Inkrafttreten
 2 Mit dem Inkrafttreten dieses Reglements wird das Aufnahmereglement der Pädagogischen Hochschule
 Zentralschweiz vom 13. September 2002 aufgehoben.
 
-Art. 22
+Übergangsbestimmung für die Änderung vom 16. Dezember 2010 6
 
-Übergangsbestimmung für die Änderung vom
-16. Dezember 2010 6
+Art. 22
 
 Am 1. Januar 2011 bereits laufende Aufnahmeverfahren werden nach altem Recht durchgeführt.
 Endnoten
@@ -426,12 +443,16 @@ SRL 040
 
 5
 
-Fassung gemäss Beschluss des Konkordatsrats vom 2. April 2009, A 2009, 1245
+Fassung gemäss Beschluss des Konkordatsrats vom 2. April 2009, A 2009, 1245; in Kraft seit 3. April 2009
 
 6
 
-Fassung gemäss Beschluss des Konkordatsrats vom 16. Dezember 2010, A 2011, 105
+Fassung gemäss Beschluss des Konkordatsrats vom 16. Dezember 2010, A 2011, 105; in Kraft seit 1. Januar 2011
 
 7
 
 Fassung gemäss Beschluss des Konkordatsrats vom 10. Februar 2011, A 2011, 327; in Kraft seit 1. März 2011
+
+8
+
+Fassung gemäss Beschluss des Konkordatsrats vom 15. September 2011, A 2011, 1253; in Kraft seit 1. Oktober 2011
