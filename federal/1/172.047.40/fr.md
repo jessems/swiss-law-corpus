@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/786"
 title: "Ordonnance du 7 novembre 2007 régissant les émoluments de l'Office fédéral des routes (Ordonnance sur les émoluments de l'OFROU, OEmol-OFROU)"
 short: "OEmol-OFRO"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20100701-fr-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20111001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des routes
 172.047.40
 
 (Ordonnance sur les émoluments de l’OFROU, OEmol-OFROU)
-du 7 novembre 2007 (Etat le 1er juillet 2010)
+du 7 novembre 2007 (Etat le 1er octobre 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -84,7 +84,7 @@ Renonciation aux émoluments
 
 1 Les données extraites du système d’information pour la gestion des routes et du
 
-trafic sont remises gratuitement si elles sont destinées à l’usage privé. Cette disposition ne s'applique pas aux exploitations spéciales faisant l’objet d’une commande.
+trafic sont remises gratuitement si elles sont destinées à l’usage privé. Cette disposition ne s’applique pas aux exploitations spéciales faisant l’objet d’une commande.
 2 Aucun émolument n’est perçu pour la transmission des données de l’inventaire
 fédéral visé à l’art. 3, al. 1, de l’ordonnance du 14 avril 2010 concernant l’inventaire
 fédéral des voies de communication historiques de la Suisse4.5
@@ -104,7 +104,7 @@ Encaissement
 
 contre remboursement.
 2 L’OFROU peut confier le recouvrement à d’autres services fédéraux.
-3 L'émolument pour l’établissement d’une autorisation est dû même si l’autorisation
+3 L’émolument pour l’établissement d’une autorisation est dû même si l’autorisation
 
 n’a pas été utilisée.
 Art. 8
@@ -158,7 +158,7 @@ La présente ordonnance entre en vigueur le 1er janvier 2008.
 
 Emoluments et frais perçus selon la législation fédérale
 
-Annexe
+Annexe7
 (art. 4)
 
 Emoluments pour prestations et autorisations spéciales
@@ -169,7 +169,7 @@ francs
 Octroi ou refus d’autorisations pour l’importation ou le transit
 transfrontalier avec un véhicule spécial ou un chargement
 indivisible (art. 78, al. 2, et 79, al. 1 et 5, de l’ordonnance du
-13 nov. 1962 sur les règles de la circulation routière, OCR7)
+13 nov. 1962 sur les règles de la circulation routière, OCR8)
 
 1.1
 
@@ -178,12 +178,12 @@ Autorisation unique:
 1.1.1
 
 Pour des dépassements de dimensions et de poids compris
-dans les valeurs fixées à l'art. 79, al. 2 et 3, OCR
+dans les valeurs fixées à l’art. 79, al. 2 et 3, OCR
 
 1.1.2
 
 Pour des dépassements de dimensions et de poids au-delà
-des valeurs fixées à l'art. 79, al. 2 et 3, OCR
+des valeurs fixées à l’art. 79, al. 2 et 3, OCR
 émolument de base
 examens complémentaires nécessaires, par ex. examen
 de l’itinéraire
@@ -267,12 +267,15 @@ d’évaluation sur support de données électronique
 2100
 
 7
+8
 
 4
 
-RS 741.11
-
 400
+
+Mise à jour selon le ch. I de l’O du 29 juin 2011, en vigueur depuis le 1er oct. 2011
+(RO 2011 3893).
+RS 741.11
 
 Ordonnance sur les émoluments de l’OFROU
 
@@ -308,29 +311,48 @@ liste) sur l’état des mises en circulation, par véhicule
 
 4
 
-Emission de cartes pour tachygraphe (part de l’OFROU)
+Emission de cartes pour tachygraphe
 
 4.1
 
-Carte de conducteur
+Carte de conducteur, commande en ligne
+
+70
+
+4.11
+
+Carte de conducteur, demande sur papier
+
+85
 
 4.2
 
-Carte d’atelier
+Carte d’atelier, commande en ligne
 
 70
 
 4.3
 
-Carte d’entreprise
+Carte d’entreprise, commande en ligne
 
-65
+70
+
+4.31
+
+Carte d’entreprise, demande sur papier
+
+85
 
 4.4
 
-Carte de contrôle
+Carte de contrôle, commande en ligne
 
-65
+45
+
+4.5
+
+Cartes de remplacement: le prix est fixé en fonction
+de la durée de validité restante
 
 5
 
@@ -341,9 +363,7 @@ nationales
 
 Autorisation pour des installations destinées au ravitaillement
 et à la restauration sur les aires de repos
-(art. 7 de l’ordonnance du 7 nov. 2007 sur les routes nationales8)
-
-65
+(art. 7 de l’ordonnance du 7 nov. 2007 sur les routes nationales9)
 
 300
 
@@ -363,7 +383,7 @@ routière: en fonction du temps consacré
 jusqu’à
 5000
 
-8
+9
 
 RS 725.111
 

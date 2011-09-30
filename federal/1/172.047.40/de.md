@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/786"
 title: "Verordnung vom 7. November 2007 über die Gebühren des Bundesamtes für Strassen (Gebührenverordnung ASTRA, GebV-ASTRA)"
 short: "GebV-ASTRA"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20100701-de-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20111001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Gebühren des Bundesamtes für Strassen
 (Gebührenverordnung ASTRA, GebV-ASTRA)
-vom 7. November 2007 (Stand am 1. Juli 2010)
+vom 7. November 2007 (Stand am 1. Oktober 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
@@ -90,8 +90,7 @@ Art. 6
 
 Gebührenzuschlag
 
-Für Verfügungen und Dienstleistungen von aussergewöhnlichem Umfang, besonderer Schwierigkeit oder Dringlichkeit können Zuschläge bis zu 50 Prozent der
-ordentlichen Gebühr erhoben werden.
+Für Verfügungen und Dienstleistungen von aussergewöhnlichem Umfang, besonderer Schwierigkeit oder Dringlichkeit können Zuschläge bis zu 50 Prozent der ordentlichen Gebühr erhoben werden.
 Art. 7
 
 Inkasso
@@ -139,7 +138,7 @@ Eingefügt durch Anhang Ziff. 1 der V über das Bundesinventar der historischen 
 Gebührenverordnung ASTRA
 
 172.047.40
-Anhang
+Anhang7
 (Art. 4)
 
 Gebühren für besondere Dienstleistungen und Bewilligungen
@@ -149,7 +148,7 @@ Franken
 
 Erteilung oder Verweigerung von Bewilligungen für Importund grenzüberschreitende Transitfahrten mit einem Ausnahmefahrzeug oder mit unteilbarem Ladegut (Art. 78 Abs. 2
 und 79 Abs. 1 und 5 der Verkehrsregelnverordnung vom
-13. Nov. 19627, VRV)
+13. Nov. 19628, VRV)
 
 1.1
 
@@ -230,21 +229,18 @@ Fahrzeugrückruf aus Sicherheitsgründen, pro Sicherheitsmangel
 
 2500
 
-Standardauswertung ab Auswertungsdatenbank auf
-elektronischem Datenträger (Rohdaten), pro Auswertung
-
-2100
-
 3.5
 3.6
-3.7
 
 7
+8
 
 400
 
 2
 
+Bereinigt gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Okt. 2011
+(AS 2011 3893).
 SR 741.11
 
 3
@@ -254,6 +250,13 @@ SR 741.11
 Gemäss Bundesgesetzgebung erhobene Gebühren und Kosten
 
 Franken
+
+3.7
+
+Standardauswertung ab Auswertungsdatenbank auf
+elektronischem Datenträger (Rohdaten), pro Auswertung
+
+2100
 
 3.8
 
@@ -285,31 +288,47 @@ ab Datenbank, pro Fahrzeug
 
 4
 
-Herausgabe von Fahrtschreiberkarten (Anteil des ASTRA)
+Herausgabe von Fahrtschreiberkarten
 
 4.1
 
-Fahrerkarte
+Fahrerkarte, Online-Bestellung
 
-65
+70
+
+4.11
+
+Fahrerkarte, Papiergesuch
+
+85
 
 4.2
 
-Werkstattkarte
+Werkstattkarte, Online-Bestellung
 
 70
 
 4.3
 
-Unternehmenskarte
+Unternehmenskarte, Online-Bestellung
 
-65
+70
+
+4.31
+
+Unternehmenskarte, Papiergesuch
+
+85
 
 4.4
 
-Kontrollkarte
+Kontrollkarte, Online-Bestellung
 
-65
+45
+
+4.5
+
+Ersatzkarten: Der Preis bemisst sich nach der Restgültigkeit
 
 5
 
@@ -319,7 +338,7 @@ der Nationalstrassen
 5.1
 
 Bewilligungen für Versorgungs- und Verpflegungseinrichtungen auf Rastplätzen (Art. 7 der Nationalstrassenverordnung
-vom 7. Nov. 20078, NSV)
+vom 7. Nov. 20079, NSV)
 
 300
 
@@ -336,7 +355,7 @@ nach Zeitaufwand
 
 bis 5000
 
-8
+9
 
 4
 
