@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "810.01"
 title: "LOI sur la planification et le financement des établissements sanitaires d'intérêt public"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/111552/fr"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/111558/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20738"
 format: "pdf"
 ---
 
-Adopté le 05.12.1978, entrée en vigueur le 06.02.1979 - Etat au 01.01.2008 (en vigueur)
+Adopté le 05.12.1978, entrée en vigueur le 06.02.1979 - Etat au 01.10.2011 (en vigueur)
 
 LOI
 810.01
@@ -49,7 +49,7 @@ Art. 2a 6, 14
 …
 
 Art. 3
-Catégories d'établissements sanitaires 6, 13
+Catégories d'établissements sanitaires 6, 13, 15
 1
 Les établissements sanitaires se divisent en quatre catégories:
 1. les établissements sanitaires cantonaux exploités directement par l'Etat;
@@ -62,39 +62,32 @@ Les trois catégories mentionnées sous chiffres 1, 2 et 3 constituent le résea
 d'intérêt public (ci-après: «les établissements sanitaires d'intérêt public»).
 3
 
-Les établissements sanitaires nommés sous chiffre 4 ne sont pas soumis à la présente loi, sous réserve des dispositions des
-articles 2a, 22, chiffres 8 et 9, 25, alinéa 1 et 32b.
+Les établissements sanitaires nommés sous chiffre 4 ne bénéficient pas de subventions de l’Etat et ne sont pas soumis à la
+présente loi, sous réserve des dispositions des articles 2a, 22, chiffres 8 et 9, 23a, 25, alinéa 1, 26g et 32b.
 Art. 3a
-Types d'établissements 4, 6, 13
+Types d'établissements 4, 6, 13, 15
 1
 En regard de leurs missions, les types d'établissements sanitaires sont les suivants :
-–
-
-–
-
-Hôpitaux
+- Hôpitaux
 – Les hôpitaux sont des établissements sanitaires qui exploitent des lits des types A, B et C, avec ou sans
 caractère universitaire. Les règlements relevant de la planification cantonale des établissements sanitaires
-(ci-après : la planification cantonale, art. 18ss) précisent leurs missions.
-Etablissements médico-sociaux (EMS)
-– Les établissements médico-sociaux sont des établissements sanitaires qui exploitent des lits de type C. Ils
-sont également des lieux de vie où les résidents peuvent maintenir ou développer une vie sociale
-satisfaisante.
+(ci-après : la planification cantonale, art.18ss) précisent leurs missions.
+- Etablissements médico-sociaux (EMS)
+– Les établissements médico-sociaux sont des établissements sanitaires qui exploitent des lits de type C. Ils sont
+également des lieux de vie où les résidents peuvent maintenir ou développer une vie sociale satisfaisante.
+– Les EMS peuvent fournir des "soins aigus et de transition" au sens de la législation fédérale sur
+l’assurance-maladie A et de la loi sur la santé publique B dans les limites prévues par la planification cantonale
+et le mandat de prestations établi conformément aux articles 18 et suivants.
 – Ils peuvent également fournir leurs prestations à des personnes non hébergées.
 – Dans la mesure où ils exploitent des divisions de lits de type C (divisions C), les hôpitaux sont, pour ces
-divisions, assimilés à des EMS au sens de la présente loi.
-
+divisions, assimilés à des EMSau sens de la présente loi.
+2
+Les établissements sanitaires peuvent s'organiser entre eux sur une base volontaire sous la forme d'établissements de soins
+intégrés pour assumer plusieurs des missions définies dans l'alinéa premier.
 Art. 3b
 Types de lits 4
 1
 Les types de lits sont les suivants :
-–
-
-Type A
-– Lits destinés à des personnes atteintes d'affections aiguës nécessitant la mise en oeuvre de mesures
-médicales continues et intensives. Les moyens d'investigation, d'intervention et de traitement qui en
-découlent sont importants en termes d'équipement et de personnel.
-– Le séjour est en règle générale de courte durée.
 
 810.01
 
@@ -102,6 +95,11 @@ L. établissements sanitaires d'intérêt public
 
 –
 
+Type A
+– Lits destinés à des personnes atteintes d'affections aiguës nécessitant la mise en oeuvre de mesures
+médicales continues et intensives. Les moyens d'investigation, d'intervention et de traitement qui en
+découlent sont importants en termes d'équipement et de personnel.
+– Le séjour est en règle générale de courte durée.
 Type B
 – Lits destinés à des personnes atteintes d'affections aiguës ou non stabilisées, nécessitant la mise en oeuvre
 de traitements médicaux, de mesures de réadaptation ou de soins palliatifs. Les moyens d'investigation et
@@ -118,8 +116,10 @@ hébergés pour une longue durée.
 
 –
 
+–
+
 Art. 4
-Reconnaissance du caractère d'intérêt public 4, 6, 9, 13, 14
+Reconnaissance du caractère d'intérêt public 4, 6, 9, 13, 14, 15
 1
 Pour être reconnu d'intérêt public, un établissement sanitaire privé doit remplir cumulativement les conditions suivantes :
 a.
@@ -150,7 +150,8 @@ c. respecter les dispositions édictées par le Conseil d'Etat B, après consult
 catégories et les prix maximaux de prestations supplémentaires à usage personnel non comprises dans le
 standard des prestations socio-hôtelières ;
 d. créer une structure juridique indépendante pour la fourniture de prestations non couvertes par la présente loi
-conformément à l'article 4f.
+conformément à l'article 4f ;
+e. se soumettre aux dispositions prévues par l'article 4g en matière de sous-traitance d'activité.
 2
 La reconnaissance d'intérêt public fonde le droit de l'établissement à la contribution financière de l'Etat.
 3
@@ -184,16 +185,16 @@ Conditions d'engagement et de travail 13
 En l'absence de conventions collectives de travail de force obligatoire, le Conseil d'Etat peut poser des exigences en
 matière de conditions d'engagement et de travail pour l'ensemble du personnel travaillant dans les établissements sanitaires
 d'intérêt public.
-2
-
-Dans tous les cas, après consultation des associations faîtières, il fixe un barème de rémunération pour les fonctions
-directoriales et administratives de ces établissements, qui tient compte de leurs spécificités, en particulier de leur taille, de
-leurs missions et des responsabilités dévolues à ces fonctions.
 
 Établissements sanitaires en général
 
 810.01
 
+2
+
+Dans tous les cas, après consultation des associations faîtières, il fixe un barème de rémunération pour les fonctions
+directoriales et administratives de ces établissements, qui tient compte de leurs spécificités, en particulier de leur taille, de
+leurs missions et des responsabilités dévolues à ces fonctions.
 Art. 4c
 Achat de biens et de services 13
 1
@@ -246,6 +247,38 @@ approbation.
 
 Le département peut accorder des dérogations à l'obligation prévue à l'alinéa 1, sur la base d'une demande motivée de
 l'EMS.
+Art. 4g
+Sous-traitance 15
+1
+Le recours par un EMS reconnu d’intérêt public à une société tierce pour fournir des prestations relevant de sa mission
+(ci-après : sous-traitance) ne peut excéder en moyenne annuelle 25% du total des charges d’exploitation de l’établissement
+concerné.
+2
+
+Le département peut accorder des dérogations à la règle posée par l’alinéa premier sur la base d’une demande d’un
+EMS qui fait valoir que la sous-traitance permet à plusieurs EMS d’organiser en commun leurs achats de biens ou de
+services ou qu’elle constitue d’une manière générale une solution novatrice permettant d’obtenir la meilleure économicité
+possible ou encore qu’elle est indispensable pour des raisons indépendantes des choix de gestion de l’EMS.
+3
+
+Dans tous les cas, la société de sous-traitance doit appliquer les mêmes conditions de travail que celles applicables aux
+EMS ou les conditions de travail de la branche concernée.
+4
+
+La sous-traitance doit être conforme au principe d’économicité prévu à l’article 4c de la présente loi. La surveillance
+financière du département prévue à l’article 32a porte également sur le respect de ce principe. A cette fin, la sous-traitance
+fait l’objet d’un contrat écrit garantissant l’application de la présente loi et détaillant la nature et le volume des prestations
+fournies, ainsi que les prix facturés.
+5
+
+La sous-traitance et l’octroi de mandats commerciaux sont interdits lorsqu’ils placent la direction ou l’organe
+suprême dans un conflit d’intérêts préjudiciable à la bonne gestion de l’EMS. Le Conseil d’Etat règle les modalités
+d’application en tenant compte notamment de l’avis et des recommandations des associations faîtières.
+
+810.01
+
+L. établissements sanitaires d'intérêt public
+
 Art. 5
 Les partenaires de l'Etat 6
 1
@@ -289,10 +322,6 @@ il garantit la fourniture d'une information suffisante à la population ;
 il établit la planification cantonale sous la forme de règlements d'application de la présente loi et promulgue les
 listes des hôpitaux et des EMS, conformément à l'article 39 LAMal.
 
-810.01
-
-L. établissements sanitaires d'intérêt public
-
 2
 
 …
@@ -320,12 +349,16 @@ Tous les établissements sanitaires définis à l’article 3 doivent fournir au
 nécessaires à la définition de la politique sanitaire du canton, à l’information de la population et à la négociation et au
 contrôle des contrats de prestations.
 
+Établissements sanitaires en général
+
 Chapitre II
+
+810.01
 
 Autorités et commissions: compétences
 
 Art. 7
-Le Grand Conseil 5, 6, 7, 9, 12, 14
+Le Grand Conseil 5, 6, 7, 9, 12, 14, 15
 1
 Le Grand Conseil se prononce sur la planification et le financement du réseau des établissements sanitaires d'intérêt
 public :
@@ -334,19 +367,18 @@ en accordant, par voie de décret, les crédits d'ouvrage aux établissements sa
 constituant une institution de droit public et aux établissements sanitaires
 cantonaux ;
 2.
-en décidant, par voie de décret, d'octroyer la garantie de l'Etat et les moyens
-nécessaires au financement des investissements des établissements sanitaires privés
-reconnus d'intérêt public, dans les limites que les articles 31, 34 et 35 de la loi sur
-les finances Aprévoient pour les crédits d'investissement, les crédits d'étude et les
-crédits additionnels ;
+en déterminant chaque année, par voie de décret, le montant maximum des
+garanties que le Conseil d’Etat peut octroyer au nom de l’Etat pour les emprunts
+contractés par des établissements sanitaires privés reconnus d’intérêt public afin de
+financer leurs investissements, le total des engagements de l’Etat sous cette
+forme ne pouvant dépasser 650 millions de francs ;
 2bis. en accordant, par voie de décret, les moyens nécessaires à la prise en charge des
 investissements périodiques et des investissements informatiques des hôpitaux
 privés reconnus d'intérêt public, conformément à l'article 26e ;
 3.
-en accordant, par la voie du budget ordinaire, les moyens destinés à financer les
-intérêts et amortissements des emprunts contractés par les établissements sanitaires
-privés reconnus d'intérêt public avant l'entrée en vigueur de la présente loi, sous
-réserve de conventions contraires ;
+en accordant, par la voie du budget ordinaire, les moyens destinés à assurer la
+participation de l’Etat au financement des investissements des établissements
+sanitaires privés reconnus d'intérêt public ;
 4.
 en accordant, par la voie du budget ordinaire, les moyens destinés à financer la
 participation de l'Etat aux dépenses d'exploitation résultant de l'hospitalisation en
@@ -363,7 +395,7 @@ en accordant les moyens destinés au financement de programmes particuliers.
 Les contrats de prestations passés avec les établissements sanitaires d’intérêt public ainsi que les plans stratégiques de
 développement sont présentés au Grand Conseil à l’appui des demandes de subventions.
 Art. 8
-Le Conseil d'Etat 5, 6, 12, 14
+Le Conseil d'Etat 5, 6, 12, 14, 15
 1
 Le Conseil d'Etat, sur préavis du département :
 1.
@@ -371,42 +403,54 @@ Le Conseil d'Etat, sur préavis du département :
 des partenaires, de la Faculté de médecine et des communes intéressées ;
 2.
 élabore et tient à jour le programme des investissements sanitaires ;
-2bis. décide de l'octroi des moyens nécessaires au financement des
-investissements des établissements sanitaires privés reconnus d'intérêt
-public dans les autres cas que ceux prévus à l'article 7, alinéa 1, chiffre 2.
-Il peut déléguer cette compétence en fonction de limites financières ou de
-la nature des investissements ;
+2bis. décide, dans les limites fixées par le Grand Conseil conformément à
+l’article 7, alinéa 1, chiffre 2 de la présente loi, de l’octroi de la garantie
+de l’Etat pour les emprunts contractés par des établissements sanitaires
+privés reconnus d’intérêt public pour financer leurs investissements, une
+telle garantie ne pouvant être accordée que si elle porte sur un emprunt
+d’un montant égal ou supérieur aux seuils de compétence du Grand
+Conseil prévus par les articles 31, 34 et 35 de la loi sur les finances A pour
+les crédits d’investissement, respectivement les crédits d’études et les
+crédits additionnels ;
+2ter. décide, dans la limite des moyens alloués par le Grand Conseil, de la
+participation de l’Etat au financement des investissements des
+établissements privés reconnus d’intérêt public ;
 3.
 ...
 4.
 promulgue les listes des hôpitaux et des EMS, conformément à
-l'article 39 LAMal A ;
+l'article 39 LAMal B ;
 5.
 fixe le budget global, au sens de l'article 27a.
+6.
+fixe la part du coût des soins des EMS à la charge des résidents et des
+pouvoirs publics conformément à l’article 26g.
+2
+
+Les décisions relevant de l’alinéa 1, chiffres 2bis et 2ter sont prises par le Conseil d’Etat sur préavis de la Commission des
+finances et de la Commission thématique du Grand Conseil en charge de la santé publique.
 Art. 9
 Le département 6, 14
 1
 Le département ou le département chargé de l'action sociale lorsqu'il s'agit d'établissements sanitaires relevant de sa
 compétence, si ces départements sont distincts :
 1.
-
-assure l'exécution de la présente loi et des règlements d'application qui en découlent et veille au respect de ces
-derniers, en particulier de ceux relevant de la planification cantonale et du financement ; il peut, à cet effet,
-
-Établissements sanitaires en général
-
 2.
 3.
 4.
 5.
 
-810.01
-
+assure l'exécution de la présente loi et des règlements d'application qui en découlent et veille au respect de ces
+derniers, en particulier de ceux relevant de la planification cantonale et du financement ; il peut, à cet effet,
 ordonner des expertises financières des établissements sanitaires privés reconnus d'intérêt public ;
 exploite les établissements sanitaires cantonaux ;
 répartit le budget global entre les hôpitaux d'intérêt public ;
 passe les contrats de prestations avec les établissements sanitaires d'intérêt public ;
 prend les dispositions nécessaires pour assurer l'information de la population.
+
+810.01
+
+L. établissements sanitaires d'intérêt public
 
 Art. 10
 Commission cantonale de politique sanitaire 6
@@ -501,9 +545,7 @@ particulières liées à l'application de la présente loi, notamment en ce qui 
 l'exploitation et à l'investissement des hôpitaux d'intérêt public et des réseaux de soins, ainsi que la préparation et la
 diffusion de l'information à la population.
 
-810.01
-
-L. établissements sanitaires d'intérêt public
+Établissements sanitaires en général
 
 Art. 14 1
 
@@ -522,6 +564,8 @@ Art. 17 1
 …
 
 Chapitre III
+
+810.01
 
 Planification
 
@@ -581,7 +625,22 @@ actes médicaux courants et de la centralisation des actes médicaux spécialis�
 – des possibilités de collaboration dans le cadre d'un réseau de soins;
 – des besoins régionaux et de la situation géographique;
 – de la situation existante à l'entrée en vigueur de la présente loi.
+Art. 23a
+Mandat des EMS d’intérêt public 15
+1
+Le mandat qui peut être attribué à un EMS est le suivant :
+– gériatrie
+– psychiatrie de l'âge avancé
+– psychiatrie
+– toute pathologie nécessitant un hébergement et la mise en place d’un suivi médical et infirmier.
+2
+Le mandat porte également sur la possibilité pour l’EMS de fournir des "soins aigus et de transition" au sens de la
+législation fédérale sur l’assurance-maladie A et de la loi sur la santé publique B.
+
+810.01
 Art. 24 6
+
+L. établissements sanitaires d'intérêt public
 
 …
 
@@ -607,11 +666,6 @@ dépenses d’exploitation des hôpitaux d’intérêt public conformément aux 
 Sa participation s’étend au financement des prestations dont un établissement sanitaire d’intérêt public délègue la
 fourniture, avec l’accord du département, à un établissement sanitaire privé qui ne bénéficie pas de la reconnaissance
 d’intérêt public ; cette participation s’inscrit dans le cadre de l’exécution du contrat de prestations passé avec l’Etat.
-
-Établissements sanitaires en général
-
-810.01
-
 2
 
 L'Etat subordonne sa participation financière à l'application des dispositions de la présente loi et des règlements relevant
@@ -688,6 +742,10 @@ s'appliquent par analogie.
 
 L'article 26e est réservé.
 
+Établissements sanitaires en général
+
+810.01
+
 Art. 26a 2, 6, 8 …
 Art. 26b 2, 6, 8 …
 Art. 26c 2, 6, 8 …
@@ -702,11 +760,6 @@ de l'article 24 de la loi sur les finances A. Elles sont inscrites au budget d'i
 
 Constituent des investissements périodiques les investissements annuels d'un montant par objet compris entre Fr. 15'000.et Fr. 1'000'000.- et qui portent sur des objets techniques (non médicaux) et médico-techniques nécessaires pour assurer la
 continuité et la sécurité des soins et la poursuite des activités des hôpitaux dans le cadre de leur mission.
-
-810.01
-
-L. établissements sanitaires d'intérêt public
-
 3
 
 Le Conseil d'Etat peut prévoir des exceptions au régime qui précède pour les investissements périodiques et des
@@ -722,6 +775,75 @@ conventions tarifaires applicables aux prestations socio-hôtelières ou, à dé
 
 Le Conseil d'Etat définit les modalités d'intégration des charges d'entretien et mobilières dans les conventions ou les tarifs,
 ainsi que les modalités d'utilisation et d'affectation des revenus y relatifs.
+Art. 26g
+Coûts des soins 15
+1
+La part du coût des soins fournis par les EMS à la charge de l’assurance-maladie est déterminée conformément à la loi
+fédérale sur l’assurance-maladie et à ses dispositions d’application A.
+2
+
+Le Conseil d’Etat détermine annuellement, par voie d’arrêté :
+a.
+
+la part du coût des soins à la charge du résident, cette part ne pouvant pas dépasser le 10% de la contribution
+maximale de l’assurance-maladie ;
+b. le financement résiduel à la charge de l’Etat et des régimes sociaux, compte tenu du nombre de journées
+effectuées, de l’évaluation des soins requis et des normes en matière de dotation.
+3
+Les EMS non reconnus d’intérêt public peuvent également prétendre au financement résiduel mentionnée à l’alinéa 2,
+lettre b), ci-dessus à condition qu’ils :
+répondent à la couverture des besoins et figurent sur la liste LAMal B ;
+respectent les conditions énumérées à l’article 4, à l’exception de celles posées par l’alinéa 1, lettres b) et g),
+par l’alinéa 1bis lettres c) et d), ainsi que, pour ce qui concerne leurs résidents ne relevant pas des
+régimes sociaux, par l’alinéa 1bis, lettre a) ;
+c. se soumettent à la surveillance financière du département conformément à l’article 32a et lui fournissent à cet
+effet les informations requises des EMS reconnus d’intérêt public en application de l’article 32b.
+4
+Les "soins aigus et de transition" fournis par un EMS dans le cadre de son mandat sont financés par l’Etat et les
+assureurs-maladie conformément à la législation fédérale sur l’assurance-maladie et aux dispositions de la présente loi
+relatives au financement hospitalier, qui s’appliquent par analogie.
+a.
+b.
+
+Art. 26h
+Structures de soins de jour ou de nuit 15
+1
+L’article 26g, alinéas 1 à 3 s’applique par analogie au financement des soins fournis par des EMS ou des organisation de
+soins à domicile dans des "structures de soins de jour ou de nuit" au sens de la LAMal A.
+2
+
+Par "structure de soins de jour ou de nuit", on entend :
+
+les unités d’accueil temporaire au sens de la loi d’aide aux personnes recourant à l’action médico-sociale B
+les lieux qui permettent aux patients:
+– de résider durablement et en communauté
+– de disposer de soins en tout temps, immédiatement et sur appel et
+– de bénéficier de soins assimilables, par leur fréquence et leur intensité, à ceux qui seraient fournis en
+EMS.
+3
+Le département tient à jour la liste des structures de soins de jour ou de nuit.
+a.
+b.
+
+810.01
+
+L. établissements sanitaires d'intérêt public
+
+Art. 26i
+Coûts socio-hôteliers 15
+1
+Les coûts des prestations socio-hôtelières fournies par les EMS reconnus d’intérêt public sont couverts conformément aux
+conventions tarifaires applicables en la matière ou, à défaut, au tarif édicté par le Conseil d’Etat sur la base de l’article 4,
+alinéa 1bis, lettre a).
+Art. 26j
+Charges exceptionnelles d’exploitation 15
+1
+Le département peut allouer aux EMS reconnus d'intérêt public une subvention à l'exploitation destinée à couvrir des
+charges exceptionnelles d'exploitation non comprises dans les tarifs.
+2
+
+Cette subvention est versée sur la base d’une demande motivée de l’EMS.
+
 Art. 27
 Dépenses d'exploitation 4
 1
@@ -761,14 +883,7 @@ Le calcul du budget des frais variables tient compte notamment du volume et du t
 alloué à ce titre peut donner lieu à une correction en fin d'exercice en fonction de l'activité réelle. A cet effet, les
 établissements sanitaires privés reconnus d'intérêt public doivent fournir à la Commission de planification toutes les pièces
 nécessaires à la compréhension de la gestion, qui doit être organisée selon un plan comptable approuvé par le département.
-Art. 29b
-Subvention à l'exploitation des EMS 13
-1
-L'Etat peut allouer aux EMS reconnus d'intérêt public une subvention à l'exploitation destinée à :
-a. couvrir la part du coût des soins non pris en charge par l'assurance-maladie ;
-b. couvrir des charges exceptionnelles d'exploitation non comprises dans les tarifs.
-2
-Ces montants sont inscrits au budget de fonctionnement du département.
+Art. 29b 13, 15 …
 Art. 30
 Responsabilité 6, 14
 1
@@ -956,7 +1071,7 @@ Tableau des modifications ( LPFES )
 810.01
 
 en vigueur
-Etat au 01.01.2008
+Etat au 01.10.2011
 
 Loi sur la planification et le financement des établissements
 sanitaires d'intérêt public (LPFES)
@@ -2061,6 +2176,10 @@ lien vers article
 
 Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
 
+Art. 3a lien vers article
+Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+Comm. B : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+
 Art. 4
 
 lien vers article
@@ -2092,20 +2211,34 @@ Art. 8
 
 lien vers article
 
+Comm. A : Loi du 20.09.2005 sur les finances ( RSV 610.11)
 Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+Comm. B : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 10 lien vers article
 Comm. A : Loi du 11.02.1970 sur l'organisation du Conseil d’Etat ( RSV 172.115)
 
 Art. 22 lien vers article
+
 Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+
+Art. 23a lien vers article
+Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+Comm. B : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
 
 Art. 25 lien vers article
 Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 26e lien vers article
-
 Comm. A : Loi du 20.09.2005 sur les finances ( RSV 610.11)
+
+Art. 26g lien vers article
+Comm. A : Voir RS section 832
+Comm. B : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+
+Art. 26h lien vers article
+Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+Comm. B : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
 
 Art. 30 lien vers article
 Comm. A : Loi du 16.11.1993 sur les Hospices cantonaux ( RSV 810.11)
