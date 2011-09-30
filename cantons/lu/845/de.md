@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "845"
 title: "Vollzugsverordnung zum Bundesgesetz über Tierseuchen"
 lang: "de"
-version: "2011-02-01"
-source: "https://www.lexfind.ch/tolv/58592/de"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/58593/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11077"
 format: "pdf"
 ---
@@ -13,11 +13,11 @@ Nr. 845
 Vollzugsverordnung
 zum Bundesgesetz über Tierseuchen
 (Kantonale Tierseuchenverordnung)
-vom 14. Dezember 1999* (Stand 1. Februar 2011)
+vom 14. Dezember 1999* (Stand 1. Oktober 2011)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf Artikel 59 des Tierseuchengesetzes vom 1. Juli 1966 1, § 32 des Viehhandelskonkordats vom 13. September 19432 und auf die §§ 4–6 des Gesetzes über die
-Tierseuchenkasse vom 26. November 19683,
+gestützt auf Artikel 59 des Tierseuchengesetzes vom 1. Juli 1966 1, § 32 des Viehhandelskonkordats vom 13. September 1943 2 und auf die §§ 4–6 des Gesetzes über die
+Tierseuchenkasse vom 26. November 1968 3,
 auf Antrag des Gesundheits- und Sozialdepartementes,
 beschliesst:
 
@@ -25,6 +25,7 @@ I. Organisation
 §1
 
 Regierungsrat
+
 Der Regierungsrat
 a. übt die Oberaufsicht über den Vollzug der Tierseuchengesetzgebung aus,
 b. wählt die Kantonstierärztin oder den Kantonstierarzt sowie die Amtstierärztinnen
@@ -60,9 +61,11 @@ d. bezeichnet die regionalen Sammelstellen, von denen die gefährlichen tierisch
 § 34
 
 Dienststelle Lebensmittelkontrolle und Veterinärwesen
+
+1
+
 Die Dienststelle Lebensmittelkontrolle und Veterinärwesen vollzieht die eidgenössische und die kantonale Tierseuchengesetzgebung, soweit Gesetz oder Verordnung nicht
 eine andere Stelle als zuständig erklären.
-1
 
 2
 
@@ -86,10 +89,11 @@ den Embryotransfer.
 §4
 
 Amtstierärztinnen und -ärzte
-Die Amtstierärztinnen und -ärzte unterstützen die Dienststelle Lebensmittelkontrolle
-und Veterinärwesen6 in seuchenpolizeilichen Belangen und sorgen als amtliche Tierärz-
 
 1
+
+Die Amtstierärztinnen und -ärzte unterstützen die Dienststelle Lebensmittelkontrolle
+und Veterinärwesen 6 in seuchenpolizeilichen Belangen und sorgen als amtliche Tierärz-
 
 4
 5
@@ -104,15 +108,20 @@ Nr. 845
 tinnen und -ärzte gemäss der Tierseuchengesetzgebung und den Weisungen der Dienststelle Lebensmittelkontrolle und Veterinärwesen in ihren Ämtern für den Vollzug der
 Vorschriften über die Bekämpfung von Tierseuchen.
 2
+
 Sie können von der Dienststelle Lebensmittelkontrolle und Veterinärwesen zur Erledigung weiterer Aufgaben im Bereich der Fleischkontrolle beigezogen werden.
 
 §5
+
 Veterinärkommission
+
 Die Kantonstierärztin oder der Kantonstierarzt und die Amtstierärztinnen und -ärzte bilden zusammen die Veterinärkommission. Sie kann bei Bedarf zur Beratung seuchenpolizeilicher Fragen einberufen werden. Die Kantonstierärztin oder der Kantonstierarzt
 präsidiert die Kommission.
+
 §6
 
 Gemeinde 7
+
 Die Gemeinde 8
 a. wählt, beaufsichtigt und entschädigt die Wasenmeisterinnen und -meister und deren
 Stellvertretung; die Wahlen sind der Dienststelle Lebensmittelkontrolle und Veterinärwesen mitzuteilen,
@@ -148,7 +157,6 @@ Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 200
 Nr. 845
 
 2
-
 Als Kontrolltierärztinnen und -ärzte werden in der Regel die Bestandestierärztinnen
 und -ärzte bestimmt. Gesuche für einen Wechsel werden in der Regel bloss auf Ende
 Jahr bewilligt.
@@ -156,6 +164,7 @@ Jahr bewilligt.
 §8
 
 Fleischkontrolleurinnen und -kontrolleure
+
 Die Fleischkontrolleurinnen und -kontrolleure erfüllen die ihnen von der Tierseuchengesetzgebung übertragenen Aufgaben. Sie haben insbesondere
 a. darüber zu entscheiden, ob Fleischabfälle, die bei der Fleischuntersuchung beanstandet wurden, als Futterkonserven oder als Futter für Fleischfresser verwendet
 werden dürfen,
@@ -168,24 +177,28 @@ ersten Massnahmen zu treffen,
 d. bei der Entnahme der Proben in den Schlachtanlagen mitzuhelfen.
 
 §9
+
 Markt- und Schautierärztinnen und -ärzte
+
 Die Markt- und Schautierärztinnen und -ärzte besorgen die seuchenpolizeiliche Überwachung von Viehmärkten, Viehausstellungen und ähnlichen Veranstaltungen nach den
 Weisungen der Dienststelle Lebensmittelkontrolle und Veterinärwesen.
+
 § 10
+
 Schatzungsexpertinnen und -experten
 Die Schatzungsexpertinnen und -experten legen im Rahmen der §§ 25 ff. die Entschädigung für Tierverluste fest.
 
 Nr. 845
 
-5
-
 § 11
 
+5
 Bieneninspektorinnen und -inspektoren
-Die Ämter Luzern, Hochdorf, Sursee, Willisau und Entlebuch bilden je einen Bieneninspektionskreis. Für jeden Bieneninspektionskreis wird ein Bieneninspektor oder eine
-Bieneninspektorin gewählt.
+
 1
 
+Die Ämter Luzern, Hochdorf, Sursee, Willisau und Entlebuch bilden je einen Bieneninspektionskreis. Für jeden Bieneninspektionskreis wird ein Bieneninspektor oder eine
+Bieneninspektorin gewählt.
 2
 
 Die Bieneninspektorinnen und -inspektoren vollziehen unter der Leitung der Dienststelle Lebensmittelkontrolle und Veterinärwesen die Vorschriften zur Bekämpfung von
@@ -199,6 +212,7 @@ als Hilfskräfte beiziehen. Diese sind berechtigt, in ihrem Auftrag Bienenständ
 § 12
 
 Wasenmeisterinnen und -meister
+
 Die Wasenmeisterinnen und -meister betreuen die Sammelstellen für tierische Abfälle.
 Sie sorgen für das ordnungsgemässe Einsammeln, Zwischenlagern, Transportieren und
 gegebenenfalls für das Vergraben dieser Abfälle. Sie machen Aufzeichnungen über
@@ -208,9 +222,10 @@ II. Tierverkehr
 § 13
 
 Kennzeichnung und Registrierung der Tiere
-Wer Klauentiere hält, hat diese nach den technischen Weisungen des Bundes zu kennzeichnen.
+
 1
 
+Wer Klauentiere hält, hat diese nach den technischen Weisungen des Bundes zu kennzeichnen.
 2
 
 Die Dienststelle Landwirtschaft und Wald 9 erhebt gemäss der eidgenössischen Tierseuchengesetzgebung alle für die Seuchenbekämpfung notwendigen Daten über Klauentiere und gibt sie dem Bundesamt und der Dienststelle Lebensmittelkontrolle und Veterinärwesen bekannt.
@@ -222,15 +237,15 @@ der Staatskanzlei sowie die Gliederung der Departemente in Dienststellen, in Kra
 
 6
 
-Nr. 845
-
 § 14
 
+Nr. 845
 Begleitdokumente und Tierverzeichnisse
-Die Dienststelle Lebensmittelkontrolle und Veterinärwesen ist für die Verteilung des
-Formulars «Begleitdokument für Klauentiere» verantwortlich.
+
 1
 
+Die Dienststelle Lebensmittelkontrolle und Veterinärwesen ist für die Verteilung des
+Formulars «Begleitdokument für Klauentiere» verantwortlich.
 2
 
 Sie überwacht die Führung der Tierverzeichnisse und die Ausstellung der vorgeschriebenen Dokumente gemäss den Vorgaben des Bundes.
@@ -238,6 +253,7 @@ Sie überwacht die Führung der Tierverzeichnisse und die Ausstellung der vorges
 § 15
 
 Tierverkehrsdatenbank
+
 Die Tierhalterinnen und -halter haben alle Zu- und Abgänge von Tieren der Gattungen
 Rinder, Schafe, Ziegen und Schweine direkt der Tierverkehrsdatenbank AG in Bern
 (zentrale Datenbank) zu melden.
@@ -245,6 +261,9 @@ Rinder, Schafe, Ziegen und Schweine direkt der Tierverkehrsdatenbank AG in Bern
 § 16
 
 Viehhandelsgebühren
+
+1
+
 Für ein Viehhandelspatent (Haupt- oder Nebenpatent) sind pro Jahr folgende Gebühren
 zu entrichten:
 a. Grundgebühr
@@ -267,8 +286,6 @@ Fr.
 – für ein Schwein
 Fr.
 –.40
-1
-
 2
 
 Alle Gebühren, inklusive des Abonnementsbetrags für die «Mitteilungen des Bundesamtes für Veterinärwesen», die Kanzleigebühr und die Gebühr für die durch den Vorort
@@ -285,16 +302,20 @@ Nr. 845
 
 III. Entsorgung tierischer Abfälle
 § 17
+
 Grundsatz
+
 Die Entsorgung tierischer Abfälle richtet sich nach der Verordnung über die Entsorgung
 tierischer Abfälle (VETA) vom 3. Februar 1993 10.
+
 § 18
 
 Regionale Sammelstellen
-Die Gemeinden errichten und unterhalten die regionalen Sammelstellen, wo die tierischen Abfälle abzuliefern sind und bis zum Abtransport und zur unschädlichen Beseitigung einwandfrei aufbewahrt werden können. Zusammenarbeitsverträge der Gemeinden
-sind der Dienststelle Lebensmittelkontrolle und Veterinärwesen zu melden.
+
 1
 
+Die Gemeinden errichten und unterhalten die regionalen Sammelstellen, wo die tierischen Abfälle abzuliefern sind und bis zum Abtransport und zur unschädlichen Beseitigung einwandfrei aufbewahrt werden können. Zusammenarbeitsverträge der Gemeinden
+sind der Dienststelle Lebensmittelkontrolle und Veterinärwesen zu melden.
 2
 
 Die Gemeinden beschaffen die für die Zwischenlagerung geeigneten Behälter.
@@ -302,7 +323,7 @@ Die Gemeinden beschaffen die für die Zwischenlagerung geeigneten Behälter.
 3
 
 Pläne und Baubeschrieb für regionale Sammelstellen bedürfen der Genehmigung der
-Dienststelle Lebensmittelkontrolle und Veterinärwesen. Im Übrigen finden die Vorschriften zum Baubewilligungsverfahren in den §§ 188 ff. des Planungs- und Baugesetzes vom 7. März 198911 Anwendung. 12
+Dienststelle Lebensmittelkontrolle und Veterinärwesen. Im Übrigen finden die Vorschriften zum Baubewilligungsverfahren in den §§ 188 ff. des Planungs- und Baugesetzes vom 7. März 1989 11 Anwendung. 12
 
 4
 
@@ -313,15 +334,12 @@ werden.
 § 19
 
 Entsorgung
-
-1
-
 Tierkörper und weitere gefährliche tierische Abfälle sind bei der regionalen Sammelstelle abzuliefern, soweit nichts anderes bestimmt ist. Sie sind von den Gemeinden dem
 zentralen Sammeldienst der vom Regierungsrat bezeichneten Entsorgungsbetriebe zu
 übergeben.
+1
 
 2
-
 Tierkörper von Grossvieh über 200 kg oder grössere Mengen Tierkörper von Kleinvieh
 über 300 kg sind dem zentralen Sammeldienst der Entsorgungsbetriebe zur direkten Abholung zu melden und diesem zu übergeben.
 3
@@ -346,15 +364,15 @@ Nr. 845
 § 20
 
 Finanzierung
-Die Erstellungskosten für die regionalen Sammelstellen und die Beschaffung der Behälter, der Unterhalt und die Organisation der Sammelstelle sowie die einwandfreie
-Aufbewahrung der Abfälle gehen zulasten der Gemeinden, soweit nichts anderes vorgesehen ist.
+
 1
 
-2
+Die Erstellungskosten für die regionalen Sammelstellen und die Beschaffung der Behälter, der Unterhalt und die Organisation der Sammelstelle sowie die einwandfreie
+Aufbewahrung der Abfälle gehen zulasten der Gemeinden, soweit nichts anderes vorgesehen ist.
 
+2
 Die Inhaberinnen und Inhaber von Schlachtanlagen und Metzgereien sowie Direktvermarkterinnen und -vermarkter haben die Kosten für die Entsorgung und die von ihnen
 benützten Behälter zu tragen.
-
 3
 Die Gemeinden können für das Verbringen von tierischen Abfällen in die Sammelstelle
 sowie für spezielle Aufwendungen bei der Annahme und Entsorgung von Tierkörpern
@@ -365,14 +383,16 @@ Der Transport gefährlicher tierischer Abfälle, einschliesslich Teilen von Schl
 der Tierkörper nach § 19 Absatz 2, werden aus der Tierseuchenkasse bezahlt.
 
 § 21
+
 Wasenplätze
+
 Wasenplätze zum Vergraben von Tierkörpern müssen den Anforderungen der Tierseuchenverordnung und der VETA genügen.
 
 IV. Tierseuchenkasse
 § 22
 
 Beiträge
-Die gemäss § 4 Absatz 1 und § 5 des Gesetzes über die Tierseuchenkasse vom 26. November 196813 an die Tierseuchenkasse zu leistenden Beiträge werden wie folgt festgesetzt:
+Die gemäss § 4 Absatz 1 und § 5 des Gesetzes über die Tierseuchenkasse vom 26. November 1968 13 an die Tierseuchenkasse zu leistenden Beiträge werden wie folgt festgesetzt:
 a.
 Beitrag des Kantons
 Fr. 2.–
@@ -383,7 +403,7 @@ Fr. 2.–
 je Einwohnerin und Einwohner
 c.
 Beitrag für Tiere der Rindergattung,
-Fr. 7.–
+Fr. 4.–
 je Tier, Bestand am Stichtag 14
 inkl. Büffel, Bisons usw.
 1
@@ -392,7 +412,7 @@ inkl. Büffel, Bisons usw.
 14
 
 SRL Nr. 847
-Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 451).
+Fassung gemäss Änderung vom 9. September 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 270).
 
 Nr. 845
 d.
@@ -426,7 +446,7 @@ und -hähne, Legehennen, Mastpoulets und Truthühner,
 Bestände ab 100 Stück
 
 Fr. 2.–
-Fr. 4.–
+Fr. 1.–
 Fr. 1.–
 Fr. 5.–
 
@@ -450,29 +470,32 @@ je Tier, Bestand am Stichtag
 je Tier, Durchschnittsbestand in
 den letzten 12 Monaten vor dem
 Stichtag
-je Tier, Bestand am Stichtag16
+je Tier, Bestand am Stichtag 16
 
 Die Beiträge sind am 30. Juni des laufenden Jahres zur Zahlung fällig.
 
 3
 
 Die Beiträge der Einwohnergemeinden werden jeweils aufgrund der ständigen Wohnbevölkerung des Vorjahres, jene der Tierhalterinnen und -halter aufgrund der aktuellen
-Viehzählung festgesetzt. Beiträge unter Fr. 5.– werden nicht eingezogen.
+Viehzählung festgesetzt. Beiträge unter Fr. 30.– werden nicht eingezogen. 17
 4
 
 Wird die Angabe der Tierzahlen anlässlich der ordentlichen Erhebung der Tierzahlen
-verweigert, werden die Kosten für den dadurch verursachten Zusatzaufwand zur Erhebung der Tierzahlen der Tierhalterin oder dem Tierhalter überbunden. 17
+verweigert, werden die Kosten für den dadurch verursachten Zusatzaufwand zur Erhebung der Tierzahlen der Tierhalterin oder dem Tierhalter überbunden. 18
 
 § 23
 
 Inkasso
+
 Die Dienststelle Lebensmittelkontrolle und Veterinärwesen sorgt für den Einzug der
 Beiträge.
 
 15
 
-Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 451).
+Fassung gemäss Änderung vom 9. September 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 270).
 Fassung gemäss Änderung vom 29. Juni 2004, in Kraft seit dem 1. Januar 2006 (G 2004 361).
+Fassung gemäss Änderung vom 9. September 2011, in Kraft seit dem 1. Oktober 2011 (G 2011 270).
+18
 Gemäss Änderung vom 19. November 2002, in Kraft seit dem 1. Januar 2003 (G 2002 534), wurde
 Absatz 1 neu gefasst und Absatz 4 eingefügt.
 16
@@ -480,14 +503,15 @@ Absatz 1 neu gefasst und Absatz 4 eingefügt.
 
 10
 
-Nr. 845
-
 § 24
 
+Nr. 845
 Beiträge der Bienenhalterinnen und -halter
+
+1
+
 Die Bienenhalterinnen und -halter leisten für jedes Volk einen jährlichen Beitrag von
 Fr. 1.–.
-1
 
 2
 
@@ -499,26 +523,25 @@ V. Tierentschädigungen und Bekämpfungskosten
 
 Höhe und Voraussetzungen der Tierentschädigungen
 Die Entschädigungen für Tierverluste infolge hoch ansteckender Seuchen werden gemäss der Tierseuchenverordnung vom Bund geleistet.
-
 1
 
 2
 
-Für Tierverluste gemäss Artikel 32 des Tierseuchengesetzes 18 gelten folgende Entschädigungen:
+Für Tierverluste gemäss Artikel 32 des Tierseuchengesetzes 19 gelten folgende Entschädigungen:
 a. 90% des Schatzungswertes bei Milzbrand, Tollwut, Brucellose, Rickettsiose, Tuberkulose, enzootischer Leukose der Rinder, IBR-IPV, BSE und Traberkrankheit, infektiöser Agalaktie der Schafe und Ziegen, Capriner Arthritis-Enzephalitis (CAE),
 Aujeszkyscher Krankheit, bösartiger Faulbrut und Sauerbrut der Bienen,
 b. 80% des Schatzungswertes bei Enzootischer Pneumonie (EP), Actinobacillose
-(APP) und Blauzungenkrankheit (BT), 19
+(APP) und Blauzungenkrankheit (BT), 20
 c. 60% des Schatzungswertes bei Beschälseuche, Encephalomyelitis, infektiöser Anämie oder Rotz und bei den übrigen Seuchen nach Artikel 4 und 5 der Tierseuchenverordnung, soweit dies vorgesehen ist,
-d. Fr. 300.– zusätzlich zum Schlachterlös bei Boviner Virus-Diarrhoe (BVD). In Härtefällen kann der Kantonstierarzt eine höhere Entschädigung festlegen. 20
+d. Fr. 300.– zusätzlich zum Schlachterlös bei Boviner Virus-Diarrhoe (BVD). In Härtefällen kann der Kantonstierarzt eine höhere Entschädigung festlegen. 21
 3
 Entschädigungen werden nicht geleistet oder bei leichtem Verschulden herabgesetzt,
 wenn eine Geschädigte oder ein Geschädigter die Seuche mitverschuldet, diese nicht
 oder zu spät gemeldet oder sonstwie die seuchenpolizeilichen Vorschriften und Anordnungen nicht in allen Teilen befolgt hat.
 
-18
 19
 20
+21
 
 SR 916.40
 Fassung gemäss Änderung vom 27. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 451).
@@ -526,11 +549,11 @@ Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 1. Februar 2008
 
 Nr. 845
 
-11
-
 § 26
 
+11
 Entschädigungen bei andern seuchenhaft auftretenden Krankheiten
+
 Tierverluste wegen anderer seuchenhaft auftretender Krankheiten können auf Gesuch
 hin bis zu höchstens 50 Prozent des Schatzungswertes entschädigt werden, sofern keine
 Viehversicherung besteht und innert kurzer Zeit mehrere Tiere betroffen sind oder ein
@@ -539,11 +562,11 @@ anderer Härtefall vorliegt. In besonders schwerwiegenden Fällen entscheidet de
 § 27
 
 Schatzung
-Wird die Schlachtung oder Tötung und Entsorgung von höchstens zwei Tieren angeordnet, ist die Schatzung durch eine Schatzungsexpertin oder einen Schatzungsexperten
-vorzunehmen. Ab drei Tieren ist die Schatzung durch mindestens zwei Schatzungsexpertinnen oder -experten vorzunehmen.
 
 1
 
+Wird die Schlachtung oder Tötung und Entsorgung von höchstens zwei Tieren angeordnet, ist die Schatzung durch eine Schatzungsexpertin oder einen Schatzungsexperten
+vorzunehmen. Ab drei Tieren ist die Schatzung durch mindestens zwei Schatzungsexpertinnen oder -experten vorzunehmen.
 2
 
 Bienenvölker und zu vernichtendes Wabenmaterial sind durch eine Bieneninspektorin
@@ -552,24 +575,29 @@ oder einen Bieneninspektor zu schätzen.
 § 28
 
 Kosten für seuchenpolizeiliche Massnahmen
+
+1
+
 Die von der Dienststelle Lebensmittelkontrolle und Veterinärwesen angeordneten seuchenpolizeilichen Massnahmen wie Probenentnahmen, Untersuchungen, Transporte,
 sowie die Entschädigung der amtlichen Tierärztinnen und -ärzte, der Bieneninspektorinnen und -inspektoren und von deren Hilfskräften, der Schatzungsexpertinnen und
 -experten sowie der Markt- und Schautierärztinnen und -ärzten und anderer von der
 Dienststelle Lebensmittelkontrolle und Veterinärwesen zugezogener Fachleute und
 Hilfskräfte werden von der Tierseuchenkasse übernommen.
-1
-
 2
 
 In besonderen Fällen wie Quarantänierung aus dem Ausland eingeführter Tiere, bei
 Behinderung der seuchenpolizeilichen Organe oder vorschriftswidrigem Verhalten können die Kosten der seuchenpolizeilichen Massnahmen der Tierhalterin oder dem Tierhalter überbunden werden.
 
 § 29
+
 Kosten für Material
 Die Kosten für Impfstoffe, Heilmittel und anderes zur Bekämpfung von Tierseuchen
 notwendiges Material können ganz oder teilweise von der Tierseuchenkasse übernommen werden.
+
 § 30
+
 Kosten für Reinigung und Desinfektion
+
 An den Kosten für Reinigungen und Desinfektionen nach Auftreten von Seuchen können die Tierhalterinnen und -halter mit maximal 50 Prozent beteiligt werden.
 
 12
@@ -580,9 +608,10 @@ VI. Straf- und Schlussbestimmungen
 § 31
 
 Strafbarkeit
+
 Die Strafbarkeit richtet sich nach den Artikeln 47–52 des Tierseuchengesetzes.
 
-§ 3221
+§ 32 22
 
 Meldung an die Dienststelle Lebensmittelkontrolle und Veterinärwesen
 Die Staatsanwaltschaft und die Gerichte melden der Dienststelle Lebensmittelkontrolle
@@ -592,7 +621,7 @@ Fleischkontrolle.
 § 33
 
 Aufhebung eines Erlasses
-Die Verordnung über die Bekämpfung von Tierseuchen (Kantonale Tierseuchenverordnung) vom 23. November 197022 wird aufgehoben.
+Die Verordnung über die Bekämpfung von Tierseuchen (Kantonale Tierseuchenverordnung) vom 23. November 1970 23 wird aufgehoben.
 
 § 34
 
@@ -604,8 +633,8 @@ Im Namen des Regierungsrates
 Der Schultheiss: Kurt Meyer
 Der Staatsschreiber: Viktor Baumeler
 
-21
 22
+23
 
 Fassung gemäss Änderung vom 14. Dezember 2010, in Kraft seit dem 1. Januar 2011 (G 2010 358).
 V XVII 958 (SRL Nr. 845)
