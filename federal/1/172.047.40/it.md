@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/786"
 title: "Ordinanza del 7 novembre 2007 concernente gli emolumenti dell'Ufficio federale delle strade (Ordinanza sugli emolumenti USTRA, OEmo-USTRA)"
 short: "OEmo-USTRA"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20100701-it-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/786/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-786-20111001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle strade
 172.047.40
 
 (Ordinanza sugli emolumenti USTRA, OEmo-USTRA)
-del 7 novembre 2007 (Stato 1° luglio 2010)
+del 7 novembre 2007 (Stato 1° ottobre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 46a della legge del 21 marzo 19971 sull’organizzazione del Governo
@@ -60,9 +60,9 @@ c.
 
 secondo il dispendio negli altri casi.
 
-2 Se l’emolumento è stabilito secondo il dispendio, si applica un’indennità oraria
+2 Se l’emolumento è stabilito secondo il dispendio, si applica un’indennità oraria di
 
-di 100–300 franchi, a dipendenza delle conoscenze tecniche necessarie.
+100–300 franchi, a dipendenza delle conoscenze tecniche necessarie.
 3 Si computano soltanto le mezze ore e le ore lavorative intere.
 
 RU 2007 5773
@@ -94,8 +94,8 @@ Art. 6
 
 Supplemento
 
-Per decisioni e prestazioni di entità eccezionale, particolarmente complesse o urgenti, può essere riscosso un supplemento pari fino al 50 per cento dell’emolumento
-ordinario.
+Per decisioni e prestazioni di entità eccezionale, particolarmente complesse o
+urgenti, può essere riscosso un supplemento pari fino al 50 per cento dell’emolumento ordinario.
 Art. 7
 
 Incasso
@@ -137,8 +137,8 @@ ordinanza.
 RS 451.13
 Introdotto dal n. 1 dell’all. all’O del 14 apr. 2010 riguardante l’inventario federale delle
 vie di comunicazione storiche della Svizzera, in vigore dal 1° lug. 2010 (RU 2010 1593).
-[RU 1995 3991, 1998 1796 art. 1 n. 3, 2002 4212 art. 29 cpv. 2 n. 3, 2003 3369, 2006
-1673 4705 n. II 61]
+[RU 1995 3991, 1998 1796 art. 1 n. 3, 2002 4212 art. 29 cpv. 2 n. 3, 2003 3369,
+2006 1673 4705 n. II 61]
 
 Ordinanza sugli emolumenti USTRA
 
@@ -156,7 +156,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2008.
 
 Tasse e spese riscosse secondo il diritto federale
 
-Allegato
+Allegato7
 (art. 4)
 
 Emolumenti per prestazioni e autorizzazioni speciali
@@ -167,7 +167,7 @@ Franchi
 Conferimento o diniego di autorizzazioni per le corse
 d’importazione e le corse di transito transfrontaliero con
 un veicolo speciale o con un carico di merce indivisibile
-(art. 78 cpv. 2 e 79 cpv. 1 e 5 dell’O del 13 nov. 19627 sulle
+(art. 78 cpv. 2 e 79 cpv. 1 e 5 dell’O del 13 nov. 19628 sulle
 norme della circolazione stradale, ONC)
 
 1.1
@@ -260,22 +260,24 @@ manchevolezza
 
 2500
 
+7
+8
+
+4
+
+Aggiornato dal n. I dell’O del 29 giu. 2011, in vigore dal 1° ott. 2011 (RU 2011 3893).
+RS 741.11
+
+Ordinanza sugli emolumenti USTRA
+
+172.047.40
+
 3.7
 
 Valutazione standard da banca dati delle valutazioni su
 supporto elettronico (dati generici), per valutazione
 
 2100
-
-7
-
-4
-
-RS 741.11
-
-Ordinanza sugli emolumenti USTRA
-
-172.047.40
 
 3.8
 
@@ -307,33 +309,50 @@ di messa in circolazione, per veicolo
 
 4
 
-Consegna di carte per l’odocronografo (quota dell’USTRA)
+Consegna di carte per l’odocronografo
 
 Franchi
 
 4.1
 
-Carta del conducente
+Carta del conducente, ordinazione online
 
-65
+70
+
+4.11
+
+Carta del conducente, richiesta cartacea
+
+85
 
 4.2
 
-Carta dell’officina
+Carta dell’officina, ordinazione online
 
 70
 
 4.3
 
-Carta dell’azienda
+Carta dell’azienda, ordinazione online
 
-65
+70
+
+4.31
+
+Carta dell’azienda, richiesta cartacea
+
+85
 
 4.4
 
-Carta di controllo
+Carta di controllo, ordinazione online
 
-65
+45
+
+4.5
+
+Carte di sostituzione: il prezzo è calcolato in funzione
+della validità residua
 
 5
 
@@ -343,7 +362,7 @@ strade nazionali
 5.1
 
 Autorizzazioni per impianti di rifornimento e di vitto nelle
-aree di sosta (art. 7 dell’O del 7 nov. 20078 sulle strade
+aree di sosta (art. 7 dell’O del 7 nov. 20079 sulle strade
 nazionali, OSN)
 
 300
@@ -355,7 +374,7 @@ secondo il dispendio
 
 fino a 5000
 
-8
+9
 
 RS 725.111
 
