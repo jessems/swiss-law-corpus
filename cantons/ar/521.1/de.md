@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "521.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/7643/de"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/7646/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2096"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 521.1
 
 Polizeigesetz
-vom 13. Mai 2002 (Stand 1. Januar 2011)
+vom 13. Mai 2002 (Stand 1. Oktober 2011)
 
 Der Kantonsrat des Kantons Appenzell A.Rh.,
 gestützt auf Art. 28 Abs. 1 und Art. 74 Abs. 2 der Verfassung des Kantons
@@ -48,7 +48,8 @@ c) *
 Sie ergreift Massnahmen, um unmittelbar drohende Gefahren für die
 öffentliche Sicherheit und Ordnung sowie für Mensch, Tier, Sachen
 und Umwelt abzuwehren und eingetretene Störungen zu beseitigen.
-Sie nimmt die Aufgaben der Sicherheits-, Kriminal- und Verkehrspolizei wahr.
+Sie nimmt die Aufgaben der Sicherheits-, Kriminal- und Verkehrspolizei
+wahr.
 Sie erfüllt die Aufgaben der Strafverfolgung nach den Vorschriften der
 Schweizerischen Strafprozessordnung2) und der Schweizerischen Jugendstrafprozessordnung3).
 
@@ -58,9 +59,9 @@ KV (bGS 111.1)
 Strafprozessordnung (StPO; SR 312.0)
 3)
 Jugendstrafprozessordnung (JStPO; SR 312.1)
-2)
-
+* vgl. Änderungstabelle am Schluss des Erlasses
 774
+2)
 
 1
 
@@ -268,7 +269,7 @@ Art. 15a * Notsuche
 1
 
 Zuständige Behörde für die Anordnung der Überwachung des Post- und
-Fernmeldeverkehrs, um eine vermisste Person zu finden, ist der Kommandant oder die Kommandantin der Kantonspolizei.1) Die Notsuche kann an
+Fernmeldeverkehrs, um eine vermisste Person zu finden, ist der Kommandant oder die Kommandantin der Kantonspolizei. 1) Die Notsuche kann an
 das Kommandopikett delegiert werden.
 Art. 16
 
@@ -314,7 +315,7 @@ Jugendliche können anstelle von Polizeigewahrsam den Erziehungsberechtigten am 
 4
 
 Vorbehalten bleibt der Polizeigewahrsam nach Art. 8 f. des Konkordates
-über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen1).
+über Massnahmen gegen Gewalt anlässlich von Sportveranstaltungen 1).
 Über dessen Anordnung entscheidet die Kantonspolizei. *
 Art. 17
 
@@ -328,11 +329,11 @@ Annäherungsverbot aussprechen. Das Annäherungsverbot ist räumlich zu
 begrenzen. Zudem kann der Kontakt zur gefährdeten Person verboten werden. *
 1bis
 
-Für die Ausweisung aus der gemeinsamen Wohnung im Sinne von Art.
-28b Abs. 4 ZGB2) ist die Kantonspolizei zuständig. *
+Für die Ausweisung aus der gemeinsamen Wohnung im Sinne von
+Art. 28b Abs. 4 ZGB2) ist die Kantonspolizei zuständig. *
 2
 
-Die Kantonspolizei reicht dem zuständigen Mitglied des Verwaltungsgerichts innert 24 Stunden eine Kopie der Verfügung ein.
+Die Kantonspolizei reicht dem zuständigen Mitglied des Obergerichtes innert 24 Stunden eine Kopie der Verfügung ein. *
 Art. 17a * Stalking
 1
 
@@ -340,7 +341,7 @@ Die Kantonspolizei kann eine Wegweisung, ein Rückkehr-, ein Annäherungs- und e
 anderen Person nachstellt oder sie bedroht.
 2
 
-Die Kantonspolizei reicht dem zuständigen Mitglied des Verwaltungsgerichtes innert 24 Stunden eine Kopie der Verfügung ein.
+Die Kantonspolizei reicht dem zuständigen Mitglied des Obergerichtes innert 24 Stunden eine Kopie der Verfügung ein. *
 
 1)
 2)
@@ -378,15 +379,16 @@ der angeordneten Massnahmen. Sie informiert die Gewaltbetroffenen namentlich üb
 Beratungs- und Therapieangebote.
 2
 
-Kommen vormundschaftliche Massnahmen in Betracht, meldet die Kantonspolizei die Wegweisung so bald als möglich der Vormundschaftsbehörde des Wohnortes oder bei Dringlichkeit des Aufenthaltsortes der betroffenen Person.
+Kommen vormundschaftliche Massnahmen in Betracht, meldet die
+Kantonspolizei die Wegweisung so bald als möglich der Vormundschaftsbehörde des Wohnortes oder bei Dringlichkeit des Aufenthaltsortes der betroffenen Person.
 Art. 20
 
 Rechtsschutz
 
 1
 
-Während der Dauer der Massnahmen nach Art. 17 und 17a kann die Verfügung beim zuständigen Mitglied des Verwaltungsgerichts schriftlich angefochten werden. Es eröffnet den Entscheid den Betroffenen spätestens drei
-Arbeitstage nach Eingang des Antrags. *
+Während der Dauer der Massnahmen nach Art. 17 und 17a kann die Verfügung beim zuständigen Mitglied des Obergerichtes schriftlich angefochten
+werden. Es eröffnet den Entscheid den Betroffenen spätestens drei Arbeitstage nach Eingang des Antrags. *
 2
 
 Die Anfechtung hat keine aufschiebende Wirkung.
@@ -495,7 +497,7 @@ Bei einer mündlichen Wegweisung und Fernhaltung kann innert fünf Tagen
 eine schriftliche Verfügung verlangt werden.
 2
 
-Die schriftlichen Verfügungen können beim zuständigen Mitglied des Verwaltungsgerichtes angefochten werden.
+Die schriftlichen Verfügungen können beim zuständigen Mitglied des Obergerichtes angefochten werden. *
 3
 
 Die Anfechtung hat keine aufschiebende Wirkung.
@@ -719,6 +721,19 @@ Polizeigüter dient.
 
 Namentlich an polizeiliche Analysestellen darf die Weitergabe von Daten
 institutionalisiert und systematisch erfolgen.
+Art. 31a * ViCLAS-Konkordat
+1
+
+Die Kantonspolizei vollzieht die Interkantonale Vereinbarung über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten1).
+2
+
+Über die Löschungsfristen in Fällen erheblicher Wiederholungsgefahr im
+Sinne von Art. 13 Abs. 1 lit. b ViCLAS-Konkordat entscheidet das Zwangsmassnahmengericht.
+3
+
+Der Regierungsrat bestimmt die Behörden, die für die Meldung der löschungspflichtigen Daten bzw. des Fristenstillstands während des Vollzugs
+einer Freiheitsstrafe oder einer Massnahme zuständig sind (Art. 13 Abs. 3
+ViCLAS-Konkordat).
 
 VI. Präventiver Bundesstaatsschutz
 Art. 32
@@ -729,10 +744,23 @@ Aufträge
 
 1
 
-Die Erfüllung von Aufgaben im Bereich des präventiven Bundesstaatsschutzes richtet sich nach Bundesrecht.1)
+Die Erfüllung von Aufgaben im Bereich des präventiven Bundesstaatsschutzes richtet sich nach Bundesrecht.2)
 2
 
 Organisatorische Einzelheiten regelt die Verordnung.
+
+1)
+
+ViCLAS-Konkordat (bGS 522.2)
+BG über Massnahmen zur Wahrung der inneren Sicherheit (BWIS; SR 120)
+
+2)
+
+13
+
+521.1
+
+Ausserrhodische Gesetzessammlung
 
 VII. Zusammenarbeit mit den Gemeinden
 Art. 33
@@ -757,16 +785,6 @@ Anstellung, Besoldung und allfällige Uniformierung der gemeindepolizeilichen Or
 
 Das Departement Sicherheit und Justiz regelt mit der Gemeinde den Aufgabenbereich und die Strafkompetenz dieser Organe und stellt diesen einen
 entsprechenden Ausweis aus.
-
-1)
-
-BG über Massnahmen zur Wahrung der inneren Sicherheit (BWIS; SR 120)
-
-13
-
-521.1
-
-Ausserrhodische Gesetzessammlung
 
 VIII. Organisation und Dienstrecht
 Art. 35
@@ -800,7 +818,13 @@ Den Polizeiangehörigen stehen bei der Erfüllung ihrer Aufgaben die gesetzlich 
 
 Verwaltungsangestellte können überall dort eingesetzt werden, wo keine
 polizeiliche Ausbildung notwendig ist oder keine polizeilichen Vollzugsmassnahmen anzuordnen oder auszuführen sind.
+14
+
+Ausserrhodische Gesetzessammlung
+
 Art. 37
+
+521.1
 
 Aufnahmebedingungen
 
@@ -819,14 +843,7 @@ Personen mit besonderen Fachkenntnissen können auch ohne Absolvierung der Poliz
 
 Ausnahmsweise kann das Departement Sicherheit und Justiz bei Spezialistinnen und Spezialisten auf das Erfordernis des Schweizer Bürgerrechts
 verzichten. *
-
-14
-
-Ausserrhodische Gesetzessammlung
-
 Art. 38
-
-521.1
 
 Aus- und Weiterbildung
 
@@ -858,7 +875,13 @@ hat die Wohnsitznahme im Dienstbereich zu erfolgen.
 
 Das Departement Sicherheit und Justiz kann Ausnahmen bewilligen, wobei
 sie insbesondere die persönlichen Verhältnisse der gesuchstellenden Person und die Bedürfnisse des Polizeikommandos berücksichtigt.
+
+15
+
+521.1
 Art. 40
+
+Ausserrhodische Gesetzessammlung
 
 Dienstrecht
 
@@ -878,18 +901,8 @@ Disziplinarmassnahmen angeordnet. Als schwerste Massnahme ist die fristlose Entl
 
 Die Verordnung regelt das Nähere.
 
-1)
-
-BG über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung
-von unbekannten oder vermissten Personen (SR 363)
-
-15
-
-521.1
 Art. 41
 1
-
-Ausserrhodische Gesetzessammlung
 
 Kantonales Gefängnis, Haftzellen *
 
@@ -897,7 +910,7 @@ Die Kantonspolizei betreibt Haftzellen. *
 
 2
 
-Der Betrieb des kantonalen Gefängnisses steht unter der Aufsicht des Departements Sicherheit und Justiz und wird in einer eigenen Verordnung 1) geregelt.
+Der Betrieb des kantonalen Gefängnisses steht unter der Aufsicht des Departements Sicherheit und Justiz und wird in einer eigenen Verordnung2) geregelt.
 Art. 42
 
 Transportwesen
@@ -915,9 +928,22 @@ Der Kanton betreibt eine Notrufzentrale und ein Funknetz. Er kann mit anderen Ka
 
 Einzelheiten regelt die Verordnung.
 
+1)
+
+BG über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung
+von unbekannten oder vermissten Personen (SR 363)
+bGS 325.1
+
+2)
+
+16
+
+Ausserrhodische Gesetzessammlung
+
 IX. Gefahrenabwehr durch Private
 Art. 43
 
+521.1
 (9.)
 
 Private Grossveranstaltungen
@@ -937,17 +963,7 @@ Die Veranstalterinnen oder Veranstalter können zudem zu einem angemessenen Ordn
 
 Einzelheiten regelt die Verordnung.
 
-1)
-
-bGS 325.1
-
-16
-
-Ausserrhodische Gesetzessammlung
-
 Art. 44
-
-521.1
 
 Private Sicherheitsdienste
 
@@ -984,6 +1000,12 @@ Schadenersatz
 
 Personen, die der Kantonspolizei bei der Erfüllung ihrer Aufgaben Hilfe
 leisten, haben Anspruch auf Ersatz des Schadens, den sie in Ausübung dieser Tätigkeit erlitten haben.
+17
+
+521.1
+
+Ausserrhodische Gesetzessammlung
+
 2
 
 Ansprüche gegenüber allfälligen Schadenverursacherinnen oder Schadenverursachern gehen im Umfang des geleisteten Schadenersatzes an den
@@ -998,18 +1020,7 @@ Gebühren
 
 1
 
-Für die Aufwendungen der Kantonspolizei können nach Massgabe des Gesetzes über die Gebühren in Verwaltungssachen1) Gebühren erhoben werden.
-
-1)
-
-bGS 233.2
-
-17
-
-521.1
-
-Ausserrhodische Gesetzessammlung
-
+Für die Aufwendungen der Kantonspolizei können nach Massgabe des Gesetzes über die Gebühren in Verwaltungssachen 1) Gebühren erhoben werden.
 2
 
 In Abweichung von Art. 3 des Gesetzes über die Gebühren in Verwaltungssachen werden für Verfügungen, Bewilligungen, Genehmigungen und andere Verrichtungen Gebühren nach folgenden Ansätzen erhoben:
@@ -1047,64 +1058,67 @@ Art. 48
 Die nachfolgenden Erlasse werden aufgehoben:
 
 a)
+
+1)
+2)
+
+18
+
+Änderung bisherigen Rechts
+
+Gesetz vom 25. April 1971 über das Polizeiwesen2)
+
+bGS 233.2
+Polizeigesetz (bGS 521.1; aGS IV/553)
+
+Ausserrhodische Gesetzessammlung
+
 b)
 c)
 2
 
-Gesetz vom 25. April 1971 über das Polizeiwesen1)
-Verordnung vom 25. Oktober 1971 zum Gesetz vom 25. April 1971
-über das Polizeiwesen2)
-Dienstreglement der Kantonspolizei vom 2. Januar 19793)
+521.1
 
-Die nachfolgenden Erlasse werden geändert:4)
+Verordnung vom 25. Oktober 1971 zum Gesetz vom 25. April 1971
+über das Polizeiwesen1)
+Dienstreglement der Kantonspolizei vom 2. Januar 19792)
+
+Die nachfolgenden Erlasse werden geändert:3)
 
 a)
 b)
 
-1)
-
-Änderung bisherigen Rechts
-
-Gesetz vom 30. April 1978 über den Strafprozess5)
+Gesetz vom 30. April 1978 über den Strafprozess4)
 Bussenkatalog vom 1. März 1988 für die Bussenerhebung auf der
-Stelle durch die Kantonspolizei6)
-
-Polizeigesetz (bGS 521.1; aGS IV/553)
-Polizeiverordnung (bGS 521.11; aGS IV/563)
-bGS 521.111 (lf. Nr. 686)
-4)
-Die Änderungen wurden in den betroffenen Erlassen eingefügt
-5)
-Strafprozessordnung (bGS 321.1)
-6)
-bGS 323.1
-2)
-3)
-
-18
-
-Ausserrhodische Gesetzessammlung
+Stelle durch die Kantonspolizei5)
 
 Art. 49
-
-521.1
 
 Referendum und Inkrafttreten
 
 1
 
-Dieses Gesetz untersteht dem fakultativen Referendum.1)
+Dieses Gesetz untersteht dem fakultativen Referendum.6)
 
 2
 
-Der Regierungsrat bestimmt das Inkrafttreten.2)
+Der Regierungsrat bestimmt das Inkrafttreten.7)
 
 1)
 
+Polizeiverordnung (bGS 521.11; aGS IV/563)
+bGS 521.111 (lf. Nr. 686)
+3)
+Die Änderungen wurden in den betroffenen Erlassen eingefügt
+4)
+Strafprozessordnung (bGS 321.1)
+5)
+bGS 323.1
+6)
 Die Referendumsfrist ist am 23. Juli 2002 unbenützt abgelaufen (vgl. RRB vom 13.
 August 2002).
+7)
 1. Januar 2003 (RRB vom 10. Dezember 2002).
-
 2)
 
 19
@@ -1116,15 +1130,23 @@ Ausserrhodische Gesetzessammlung
 Änderungstabelle - Nach Beschluss
 Beschluss
 24.10.2005
-14.09.2009
 
 Inkrafttreten
 01.01.2008
-15.03.2010
 
 Element
 Art. 40 Abs. 1
+
+Änderung
+geändert
+
+14.09.2009
+
+15.03.2010
+
 Art. 10 Abs. 1
+
+geändert
 
 14.09.2009
 
@@ -1270,28 +1292,15 @@ Art. 37 Abs. 1
 
 geändert
 
-14.09.2009
-
-15.03.2010
-
-Art. 37 Abs. 4
-
-eingefügt
-
 20
 
-Änderung
-geändert
-geändert
-
 eingefügt
 
 eingefügt
 
-Fundstelle
-1034
-1144 / Abl.
-2009, S. 1226
+Lf. Nr. / Abl.
+1034 / Abl.
+2005, S. 1016
 1144 / Abl.
 2009, S. 1226
 1144 / Abl.
@@ -1342,7 +1351,15 @@ Inkrafttreten
 15.03.2010
 
 Element
+Art. 37 Abs. 4
+
 Änderung
+eingefügt
+
+14.09.2009
+
+15.03.2010
+
 Art. 40 Abs. 1bis eingefügt
 
 14.09.2009
@@ -1375,8 +1392,50 @@ eingefügt
 
 Art. 2 Abs. 1, c) geändert
 
+06.06.2011
+
+01.10.2011
+
+Art. 17 Abs. 2
+
+geändert
+
+06.06.2011
+
+01.10.2011
+
+Art. 17a Abs. 2
+
+geändert
+
+06.06.2011
+
+01.10.2011
+
+Art. 20 Abs. 1
+
+geändert
+
+06.06.2011
+
+01.10.2011
+
+Art. 22b Abs. 2
+
+geändert
+
+06.06.2011
+
+01.10.2011
+
+Art. 31a
+
+eingefügt
+
 521.1
-Fundstelle
+Lf. Nr. / Abl.
+1144 / Abl.
+2009, S. 1226
 1144 / Abl.
 2009, S. 1226
 1144 / Abl.
@@ -1387,6 +1446,16 @@ Fundstelle
 2009, S. 1226
 1173 / Abl.
 2010, S. 1124
+1191/ Abl.
+2011, S. 238
+1191/ Abl.
+2011, S. 238
+1191/ Abl.
+2011, S. 238
+1191/ Abl.
+2011, S. 238
+1191/ Abl.
+2011, S. 238
 
 21
 
@@ -1473,6 +1542,14 @@ Art. 17 Abs. 1bis 14.09.2009
 
 eingefügt
 
+Art. 17 Abs. 2
+
+06.06.2011
+
+01.10.2011
+
+geändert
+
 Art. 17a
 
 14.09.2009
@@ -1480,6 +1557,14 @@ Art. 17a
 15.03.2010
 
 eingefügt
+
+Art. 17a Abs. 2
+
+06.06.2011
+
+01.10.2011
+
+geändert
 
 Art. 18 Abs. 1
 
@@ -1502,6 +1587,14 @@ Art. 20 Abs. 1
 14.09.2009
 
 15.03.2010
+
+geändert
+
+Art. 20 Abs. 1
+
+06.06.2011
+
+01.10.2011
 
 geändert
 
@@ -1537,41 +1630,9 @@ Art. 22b
 
 eingefügt
 
-Art. 24a
-
-14.09.2009
-
-15.03.2010
-
-eingefügt
-
-Art. 28a
-
-14.09.2009
-
-15.03.2010
-
-eingefügt
-
-Art. 37 Abs. 1
-
-14.09.2009
-
-15.03.2010
-
-geändert
-
-Art. 37 Abs. 4
-
-14.09.2009
-
-15.03.2010
-
-eingefügt
-
 22
 
-Fundstelle
+Lf. Nr. / Abl.
 1173 / Abl.
 2010, S. 1124
 1144 / Abl.
@@ -1592,6 +1653,20 @@ Fundstelle
 2009, S. 1226
 1144 / Abl.
 2009, S. 1226
+1191/ Abl.
+2011, S. 238
+1144 / Abl.
+2009, S. 1226
+1191/ Abl.
+2011, S. 238
+1144 / Abl.
+2009, S. 1226
+1144 / Abl.
+2009, S. 1226
+1144 / Abl.
+2009, S. 1226
+1191/ Abl.
+2011, S. 238
 1144 / Abl.
 2009, S. 1226
 1144 / Abl.
@@ -1600,40 +1675,73 @@ Fundstelle
 2009, S. 1226
 1144 / Abl.
 2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
-2009, S. 1226
-1144 / Abl.
 
 Ausserrhodische Gesetzessammlung
 
 Element
+Art. 22b Abs. 2
 
 Beschluss
+06.06.2011
 
 Inkrafttreten
+01.10.2011
 
 Änderung
+geändert
 
-Art. 40 Abs. 1
-24.10.2005
-Art. 40 Abs. 1bis 14.09.2009
+Art. 24a
 
-01.01.2008
+14.09.2009
+
+15.03.2010
+
+eingefügt
+
+Art. 28a
+
+14.09.2009
+
+15.03.2010
+
+eingefügt
+
+Art. 31a
+
+06.06.2011
+
+01.10.2011
+
+eingefügt
+
+Art. 37 Abs. 1
+
+14.09.2009
+
 15.03.2010
 
 geändert
+
+Art. 37 Abs. 4
+
+14.09.2009
+
+15.03.2010
+
+eingefügt
+
+Art. 40 Abs. 1
+
+24.10.2005
+
+01.01.2008
+
+geändert
+
+Art. 40 Abs. 1bis 14.09.2009
+
+15.03.2010
+
 eingefügt
 
 Art. 41
@@ -1661,9 +1769,21 @@ Art. 42a
 eingefügt
 
 521.1
-Fundstelle
+Lf. Nr. / Abl.
+1191/ Abl.
+2011, S. 238
+1144 / Abl.
 2009, S. 1226
-1034
+1144 / Abl.
+2009, S. 1226
+1191/ Abl.
+2011, S. 238
+1144 / Abl.
+2009, S. 1226
+1144 / Abl.
+2009, S. 1226
+1034 / Abl.
+2005, S. 1016
 1144 / Abl.
 2009, S. 1226
 1144 / Abl.
