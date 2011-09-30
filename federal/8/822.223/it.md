@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/267"
 title: "Ordinanza del 29 marzo 2006 sul registro delle carte per l'odocronografo (ORECO)"
 short: "ORECO"
 lang: "it"
-version: "2006-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/267/20061101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-267-20061101-it-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/267/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-267-20111001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul registro delle carte per l’odocronografo
 822.223
 
 (ORECO)
-del 29 marzo 2006 (Stato 9 maggio 2006)
+del 29 marzo 2006 (Stato 1° ottobre 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 56 e 106 della legge federale del 19 dicembre 19581
@@ -24,6 +24,7 @@ sulla circolazione stradale (LCStr);
 visti gli articoli 7 capoverso 2, 16 capoverso 2 e 36 capoverso 1 della legge
 federale del 19 giugno 19922 sulla protezione dei dati (LPD),
 ordina:
+
 Art. 1
 
 Oggetto
@@ -50,19 +51,18 @@ b.
 
 sullo stato delle carte per l’odocronografo.
 
-3 Il richiedente della carta può domandare che siano inseriti dati supplementari oltre
+3 …3
 
-a quelli di cui nell’allegato.
 Art. 3
 
 Competenze e responsabilità
 
-1 L’Ufficio federale delle strade (Ufficio federale) è competente per:
+1 L’Ufficio federale delle strade (USTRA) è competente per:
 
 a.
 
-la tenuta del RECO in collaborazione con i Cantoni e l’Amministrazione
-federale delle dogane (AFD);
+la tenuta del RECO in collaborazione con l’Amministrazione federale delle
+dogane (AFD);
 
 b.
 
@@ -73,22 +73,33 @@ RU 2006 1703
 RS 741.01
 2
 RS 235.1
+3
+Abrogato dal n. I dell'O del 29 giu. 2011, con effetto dal 1° ott. 2011 (RU 2011 3911).
 
 1
 
 822.223
-c.
 
 Tutela dei lavoratori
 
+c.
+
 la sorveglianza del sistema di sicurezza conformemente ai principi stabiliti
-nel regolamento (CE) n. 2135/98 del Consiglio del 24 settembre 19983 che
-modifica il regolamento (CEE) n. 3821/85 relativo all’apparecchio di controllo nel settore dei trasporti su strada e la direttiva 88/599/CEE concernente l’applicazione dei regolamenti (CEE) n. 3820/85 e (CEE) n. 3821/85.
+nel regolamento (CE) n. 2135/984;
 
-2 Le autorità cantonali sono competenti per la verifica, la registrazione e la mutazio-
+d.
 
-ne dei dati per le carte del conducente, dell’azienda e del controllo (n. 1, 2, 6, 7, 8
-e 9 dell’allegato).
+la verifica, la registrazione e la mutazione dei dati delle carte del conducente
+e dell’azienda (n. 1, 2, 6, 7 e 10 dell’allegato);
+
+e.
+
+la conferma delle informazioni concernenti lo stato trasmesse da autorità
+nazionali e internazionali nel quadro di procedure automatiche.5
+
+2 Le autorità federali e cantonali sono competenti per la verifica, la registrazione e la
+
+mutazione dei dati per le carte di controllo (n. 8, 9 e 10 dell’allegato).6
 3 L’AFD è competente per la verifica, la registrazione e la mutazione dei dati per le
 
 carte dell’officina (n. 3, 4 e 5 dell’allegato).
@@ -105,7 +116,7 @@ la realizzazione tecnica e l’amministrazione dei diritti d’accesso;
 c.
 
 la manutenzione tecnica del sistema in considerazione dei requisiti di sicurezza e della protezione dei dati conformemente all’ordinanza del 14 giugno
-19934 (OLPD) relativa alla legge federale del 19 giugno 19925 sulla protezione dei dati;
+19937 (OLPD) relativa alla legge federale sulla protezione dei dati;
 
 d.
 
@@ -127,14 +138,18 @@ Art. 4
 
 Autorizzazione di accesso nella consultazione dei dati
 
-1 Hanno accesso ai dati completi soltanto l’Ufficio federale nonché le autorità prepo-
+1 Hanno accesso ai dati completi soltanto l’USTRA8 nonché le autorità preposte al
 
-ste al perseguimento penale e le autorità giudiziarie penali nell’ambito di procedimenti per giudicare le infrazioni della legislazione sulla circolazione stradale, vale a
-dire secondo i seguenti criteri di consultazione:
+perseguimento penale e le autorità giudiziarie penali nell’ambito di procedimenti per
+giudicare le infrazioni della legislazione sulla circolazione stradale, vale a dire
+secondo i seguenti criteri di consultazione:
 
-3
 4
+
 5
+6
+7
+8
 
 2
 
@@ -145,6 +160,19 @@ numero di identificazione personale (NIP);
 b.
 
 identificazione del registro;
+
+Regolamento (CE) n. 2135/98 del Consiglio, del 24 set. 1998, che modifica il regolamento (CEE) n. 3821/85 relativo all’apparecchio di controllo nel settore dei trasporti su
+strada e la direttiva 88/599/CEE concernente l’applicazione dei regolamenti (CEE)
+n. 3820/85 e (CEE) n. 3821/85, GU L 274 del 9.10.1998, pag. 1.
+Nuovo testo giusta il n. I dell'O del 29 giu. 2011, in vigore dal 1° ott. 2011
+(RU 2011 3911).
+Nuovo testo giusta il n. I dell'O del 29 giu. 2011, in vigore dal 1° ott. 2011
+(RU 2011 3911).
+RS 235.11
+Nuova espr. giusta il n. I dell'O del 29 giu. 2011, in vigore dal 1° ott. 2011
+(RU 2011 3911). Di detta mod. é tenuto conto in tutto il presente testo.
+
+Registro delle carte per l’odocronografo
 
 c.
 
@@ -161,12 +189,6 @@ cognome;
 f.
 
 cognome e data di nascita;
-
-GU n. L 274 del 9.10.1998, pag. 1.
-RS 235.11
-RS 235.1
-
-Registro delle carte per l’odocronografo
 
 g.
 
@@ -195,8 +217,8 @@ cognome e domicilio.
 a.
 
 le polizie stradali e gli organi doganali hanno accesso ai dati necessari per
-l’adempimento dei loro compiti di controllo secondo l’ordinanza del 19 giugno 19956 sulla durata del lavoro e di riposo dei conducenti professionali di
-veicoli a motore (OLR 1) e secondo l’ordinanza del 6 maggio 19817 sulla
+l’adempimento dei loro compiti di controllo secondo l’ordinanza del 19 giugno 19959 sulla durata del lavoro e di riposo dei conducenti professionali di
+veicoli a motore (OLR 1) e secondo l’ordinanza del 6 maggio 198110 sulla
 durata del lavoro e del riposo dei conducenti professionali di veicoli leggeri
 per il trasporto di persone e di automobili pesanti (OLR 2);
 
@@ -204,7 +226,7 @@ b.
 
 l’AFD, nonché le autorità cantonali hanno accesso ai dati di cui sono responsabili per quanto attiene alla registrazione e alla mutazione secondo
 l’articolo 3 capoversi 2 e 3 o che sono necessari per l’adempimento dei loro
-obblighi di controllo secondo l’OLR 1 e l’OLR 2 oppure secondo l’articolo 102 capoverso 1 dell’ordinanza del 19 giugno 19958 concernente le esigenze tecniche per i veicoli stradali (OETV), e precisamente suddivisi
+obblighi di controllo secondo l’OLR 1 e l’OLR 2 oppure secondo l’articolo 102 capoverso 1 dell’ordinanza del 19 giugno 199511 concernente le esigenze tecniche per i veicoli stradali (OETV), e precisamente suddivisi
 secondo le seguente aree di dati:
 1. conducente (n. 1 e 2 dell’allegato),
 2. officina (n. 3, 4 e 5 dell’allegato),
@@ -216,9 +238,9 @@ secondo le seguente aree di dati:
 di carte del conducente, nonché per i controlli relativi alla durata del lavoro e del
 riposo, e precisamente secondo i seguenti criteri:
 
-6
-7
-8
+9
+10
+11
 
 a.
 
@@ -240,13 +262,6 @@ e.
 
 Paese di rilascio, cognome, nome(i), data di nascita, luogo di origine/luogo
 di nascita;
-
-f.
-
-Paese di rilascio, cognome, nome(i), data di nascita, luogo di origine/luogo
-di nascita, numero della licenza di condurre, Paese di rilascio della licenza di
-condurre.
-
 RS 822.221
 RS 822.222
 RS 741.41
@@ -254,26 +269,32 @@ RS 741.41
 3
 
 822.223
-Art. 5
+f.
 
 Tutela dei lavoratori
+
+Paese di rilascio, cognome, nome(i), data di nascita, luogo di origine/luogo
+di nascita, numero della licenza di condurre, Paese di rilascio della licenza di
+condurre.
+
+Art. 5
 
 Scambio di dati con le autorità estere
 
 1 Per la verifica dell’unicità della carta del conducente secondo l’articolo 13b capo-
 
-verso 4 OLR 19 è ammesso lo scambio di dati con le competenti autorità estere. I
+verso 4 OLR 112 è ammesso lo scambio di dati con le competenti autorità estere. I
 dati personali possono essere scambiati soltanto nella misura in cui sia necessario
 per la verifica dell’unicità.
 2 Le notifiche automatiche delle autorità estere riguardanti ritiro, danneggiamento,
 
-cattivo funzionamento, smarrimento o furto di una carta svizzera per l’odocronografo devono essere confermate dall’Ufficio federale nel RECO.
+cattivo funzionamento, smarrimento o furto di una carta svizzera per l’odocronografo devono essere confermate dall’USTRA nel RECO.
 Art. 6
 
 Ripresa di dati dal registro delle autorizzazioni a condurre
 
 Per il rilascio della carta del conducente, il RECO fa capo ai dati del registro automatizzato delle autorizzazioni a condurre (FABER) nell’ambito degli articoli 5
-capoverso 1 e 5a capoverso 2 dell’ordinanza del 23 agosto 200010 concernente il
+capoverso 1 e 5a capoverso 2 dell’ordinanza del 23 agosto 200013 concernente il
 registro delle autorizzazioni a condurre. Le modifiche di dati in FABER vengono
 riprese automaticamente nel RECO.
 Art. 7
@@ -295,7 +316,7 @@ inesatti o incompleti che la riguardano vengano corretti, completati o rimossi d
 RECO. Esse devono presentare la richiesta per iscritto all’autorità competente.
 4 Le domande d’informazione e le richieste di correzione inoltrate da privati, offici-
 
-ne o aziende domiciliati o con sede all’estero sono trasmesse dall’Ufficio federale
+ne o aziende domiciliati o con sede all’estero sono trasmesse dall’USTRA
 all’autorità che ha eseguito l’ultima mutazione nel RECO.
 Art. 8
 
@@ -304,14 +325,9 @@ Memorizzazione e rimozione di dati, archiviazione
 1 I dati sono disponibili nel RECO ancora per tre anni dalla scadenza di una carta per
 
 l’odocronografo. Successivamente vengono rimossi dal RECO.
-2 Se una persona o un’azienda rinuncia volontariamente a una carta per l’odocrono-
 
-grafo o se l’autorità competente notifica lo scioglimento di un’azienda, i relativi dati
-vengono contrassegnati nel RECO dalle autorità competenti per la mutazione dei
-dati del rispettivo tipo di carta. Le carte scadono al momento della dichiarazione di
-
-9
-10
+12
+13
 
 4
 
@@ -322,10 +338,13 @@ Registro delle carte per l’odocronografo
 
 822.223
 
-rinuncia o della notifica. I dati restano disponibili ancora per tre anni. Successivamente vengono rimossi dal RECO.
-3 L’Ufficio federale provvede affinché i dati rimossi siano archiviati per altri cinque
+2 Se una persona o un’azienda rinuncia volontariamente a una carta per l’odocrono-
 
-anni.
+grafo o se l’autorità competente notifica lo scioglimento di un’azienda, i relativi dati
+vengono contrassegnati nel RECO dalle autorità competenti per la mutazione dei
+dati del rispettivo tipo di carta. Le carte scadono al momento della dichiarazione di
+rinuncia o della notifica. I dati restano disponibili ancora per tre anni. Successivamente vengono rimossi dal RECO.
+3 L’USTRA provvede affinché i dati rimossi siano archiviati per altri cinque anni.
 4 I dati e gli atti non più necessari o destinati ad essere cancellati o distrutti vengono
 
 offerti per archiviazione all’Archivio federale.
@@ -335,8 +354,8 @@ Sicurezza dei dati e aggiornamento
 
 1 Per garantire la sicurezza dei dati, le autorità svizzere con diritto d’accesso osser-
 
-vano le disposizioni dell’OLPD11 e quelle della sezione riguardante la sicurezza
-informatica dell’ordinanza del 26 settembre 200312 concernente l’informatica e la
+vano le disposizioni dell’OLPD14 e quelle della sezione riguardante la sicurezza
+informatica dell’ordinanza del 26 settembre 200315 concernente l’informatica e la
 telecomunicazione nell’Amministrazione federale.
 2 Nell’ambito del trattamento e dell’adeguamento dei dati con FABER, il sistema
 
@@ -352,18 +371,18 @@ Art. 11
 Comunicazione di dati a fini statistici o di ricerca
 
 La comunicazione dei dati raccolti nel RECO a fini statistici o di ricerca si basa sulle
-disposizioni della LPD, dell’OLPD13 nonché della legge federale del 9 ottobre
-199214 sulla statistica federale.
+disposizioni della LPD, dell’OLPD16 nonché della legge federale del 9 ottobre
+199217 sulla statistica federale.
 Art. 12
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° novembre 2006.
 
-11
-12
-13
 14
+15
+16
+17
 
 RS 235.11
 RS 172.010.58
@@ -376,7 +395,7 @@ RS 431.01
 
 Tutela dei lavoratori
 
-Allegato
+Allegato18
 (art. 2 cpv. 2)
 
 Contenuto del RECO
@@ -398,7 +417,7 @@ Numero di identificazione personale (NIP) in base a FABER
 
 113
 
-Autorità di rilascio (Cantone)
+Autorità di rilascio (USTRA)
 
 12
 
@@ -480,6 +499,15 @@ Data dell’ultima mutazione
 
 Identificazione dell’utente (ID) che ha effettuato l’ultima mutazione
 
+18
+
+6
+
+Aggiornato dal n. II dell'O del 29 giu. 2011, in vigore dal 1° ott. 2011
+(RU 2011 3911).
+
+Registro delle carte per l’odocronografo
+
 2
 
 Dati relativi alla carta del conducente
@@ -498,15 +526,9 @@ Numero di identificazione personale (NIP) in base a FABER
 
 213
 
-Autorità di rilascio (Cantone)
-
-6
-
-Registro delle carte per l’odocronografo
+Autorità di rilascio (USTRA)
 
 22
-
-822.223
 
 Dati relativi alla carta
 
@@ -517,6 +539,8 @@ Stato della carta
 222
 
 Lingua in cui è stata rilasciata la carta del conducente
+
+822.223
 
 223
 
@@ -611,6 +635,12 @@ Autorità di rilascio (AFD)
 
 Identificazione del registro
 
+7
+
+822.223
+
+Tutela dei lavoratori
+
 32
 
 Dati di base
@@ -619,23 +649,17 @@ Dati di base
 
 Nome e sede dell’officina, del fabbricante dell’odocronografo o del veicolo
 
-7
-
-822.223
-
-Tutela dei lavoratori
-
 33
 
 Dati relativi al permesso
 
 331
 
-Dati relativi al permesso di immatricolazione (art. 102 OETV15)
+Dati relativi al permesso di immatricolazione (art. 102 OETV19)
 
 332
 
-Dati relativi al certificato di esame (O del 17 dic. 198416 sulle verificazioni)
+Dati relativi al certificato di esame (O del 17 dic. 198420 sulle verificazioni)
 
 34
 
@@ -726,6 +750,18 @@ Dati relativi al permesso
 
 Data dell’ultimo corso per tecnico
 
+19
+20
+
+8
+
+RS 741.41
+[RU 1985 56, 1996 987 art. 20 cpv. 2, 1997 2761 n. II lett. b, 1999 133 n. III 1.
+RU 2006 1453 art. 36]. Vedi ora l’O del 15 feb. 2006 sugli strumenti di misurazione
+(RS 941.210).
+
+Registro delle carte per l’odocronografo
+
 44
 
 Dati relativi all’indirizzo
@@ -734,18 +770,6 @@ Dati relativi all’indirizzo
 
 Indirizzo attuale del tecnico
 
-15
-16
-
-8
-
-RS 741.41
-[RU 1985 56, 1996 987 art. 20 cpv. 2, 1997 2761 n. II lett. b, 1999 133 n. III 1.
-RU 2006 1453 art. 36]. Vedi ora l’O del 15 feb. 2006 sugli strumenti di misurazion
-(RS 941.210).
-
-Registro delle carte per l’odocronografo
-
 45
 
 Informazioni di controllo
@@ -753,6 +777,8 @@ Informazioni di controllo
 451
 
 Data della registrazione
+
+822.223
 
 452
 
@@ -769,8 +795,6 @@ Identificazione dell’utente (ID) che ha effettuato l’ultima mutazione
 5
 
 Dati relativi alla carta dell’officina
-
-822.223
 
 51
 
@@ -857,6 +881,12 @@ Data dell’ultima mutazione
 
 Identificazione dell’utente (ID) che ha effettuato l’ultima mutazione
 
+9
+
+822.223
+
+Tutela dei lavoratori
+
 6
 
 Dati relativi all’azienda
@@ -871,14 +901,11 @@ Numero di identificazione dell’azienda assegnato dal sistema
 
 612
 
-Autorità di rilascio (Cantone)
+Autorità di rilascio (USTRA)
 
 613
 
 Identificazione del registro
-9
-
-822.223
 
 62
 
@@ -899,8 +926,6 @@ Dati relativi all’indirizzo
 641
 
 Indirizzo attuale dell’azienda
-
-Tutela dei lavoratori
 
 65
 
@@ -940,7 +965,7 @@ Numero di identificazione dell’azienda
 
 713
 
-Autorità di rilascio (Cantone)
+Autorità di rilascio (USTRA)
 
 72
 
@@ -987,6 +1012,10 @@ Numero di identificazione del certificato della carta
 
 Data della richiesta
 
+10
+
+Registro delle carte per l’odocronografo
+
 747
 
 Data di ricezione
@@ -1002,10 +1031,6 @@ Valevole da
 7410
 
 Valevole fino a
-
-10
-
-Registro delle carte per l’odocronografo
 
 75
 
@@ -1031,11 +1056,11 @@ Identificazione dell’utente (ID) che ha effettuato l’ultima mutazione
 
 Dati relativi all’autorità di controllo
 
-822.223
-
 81
 
 Dati di identificazione
+
+822.223
 
 811
 
@@ -1112,6 +1137,11 @@ Dati relativi alla carta
 921
 
 Stato della carta
+11
+
+822.223
+
+Tutela dei lavoratori
 
 922
 
@@ -1134,10 +1164,6 @@ Numero di identificazione del certificato della carta
 
 Data della richiesta
 
-11
-
-822.223
-
 927
 
 Data di ricezione
@@ -1158,8 +1184,6 @@ Valevole fino a
 
 Informazioni di controllo
 
-Tutela dei lavoratori
-
 931
 
 Data della registrazione
@@ -1175,5 +1199,21 @@ Data dell’ultima mutazione
 934
 
 Identificazione dell’utente (ID) che ha effettuato l’ultima mutazione
+
+10
+
+Dati relativi alla richiesta
+
+1011
+
+Indirizzo di posta elettronica del richiedente
+
+1012
+
+Numero di telefono del richiedente
+
+1013
+
+Numero di fax del richiedente
 
 12
