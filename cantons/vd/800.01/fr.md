@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "800.01"
 title: "LOI sur la santé publique"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/112621/fr"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/112640/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20836"
 format: "pdf"
 ---
 
-Adopté le 29.05.1985, entrée en vigueur le 01.01.1986 - Etat au 01.01.2011 (en vigueur)
+Adopté le 29.05.1985, entrée en vigueur le 01.01.1986 - Etat au 01.01.2013 (en vigueur)
 
 LOI
 sur la santé publique
@@ -384,7 +384,7 @@ médiation et attire l'attention du plaignant sur la possibilité de saisir la C
 une autre instance.
 6
 
-Le Bureau de la médiation exerce également les compétences que lui attribue la LAIH B.
+Le Bureau de la médiation exerce également les compétences que lui attribue la LAIH C.
 
 7
 
@@ -716,8 +716,7 @@ L'article 23, alinéa 4 n'est pas applicable aux collections de matériel biolog
 recherche ultérieure du consentement des personnes concernées implique des difficultés et des démarches
 disproportionnées. Si le consentement ne peut être obtenu, la conservation de la collection à des fins de recherche est
 annoncée à la Commission d'éthique de la recherche désignée par le département.
-b) Directives anticipées - Principes 13
-Art. 23a
+Art. 23a 13 b) Directives anticipées - Principes 13
 1
 Toute personne capable de discernement peut rédiger des directives anticipées sur le type de soins qu'elle désire recevoir
 ou non dans des situations données où elle ne serait plus en mesure d'exprimer sa volonté. Elle doit les rendre facilement
@@ -1657,7 +1656,7 @@ sanction administrative (art. 191) est réservé.
 Art. 73b
 Règles et usages professionnels 2, 26
 1
-Le Conseil d'Etat soumet les entreprises de pompes funèbres à des règles et usages professionnels A.
+Le Conseil d'Etat soumet les entreprises de pompes funèbres à des règles et usages professionnels.
 2
 
 …
@@ -2078,14 +2077,12 @@ L'article 76 est réservé.
 Art. 98
 Déclarations au médecin cantonal
 1
-Le médecin déclare sans délai au médecin cantonal:
-a. tous les cas de maladies soumis à déclaration obligatoire en vertu de la législation fédérale A;
-b. les cas d'intoxications alimentaires;
+Le médecin déclare sans délai au médecin cantonal :
+a. tous les cas de maladies soumis à déclaration obligatoire en vertu de la législation fédérale A ;
+b. les cas d'intoxications alimentaires ;
 c. les atteintes à la santé causées par des radiations ionisantes.
 2
-
 Il peut agir de même dans les cas de pharmaco-dépendance et autres toxico-dépendances.
-
 3
 
 Il avise également le médecin cantonal de toute intoxication dont la cause peut mettre en danger des tiers.
@@ -2994,7 +2991,7 @@ SECTION II
 ORGANISATIONS DE SOINS À DOMICILE
 
 Art. 143f
-Définition 10
+Définition 10, 28
 1
 L'organisation de soins à domicile fournit ambulatoirement ou au domicile du patient les soins et les prestations destinées
 à:
@@ -3004,8 +3001,29 @@ b. éviter, différer ou raccourcir le séjour dans un établissement sanitaire.
 
 Ces soins et ces prestations comprennent notamment les soins de base, les soins infirmiers, la physiothérapie,
 l'ergothérapie, ainsi que des activités de conseil et de prévention.
+3
+
+Une organisation de soins à domicile peut également fournir des "soins aigus et de transition" au sens de la législation
+fédérale sur l’assurance-maladie Asi elle dispose d’un mandat du département et si les conditions cumulatives suivantes sont
+remplies :
+a.
+b.
+c.
+d.
+e.
+
+les problèmes de santé aigus du patient sont connus et stabilisés. Des prestations diagnostiques et
+thérapeutiques dans un hôpital de soins aigus ne sont plus nécessaires ;
+le patient a besoin provisoirement d’un encadrement professionnel qualifié, en particulier par du personnel
+soignant ;
+un séjour dans un centre de traitement et de réadaptation ou dans une unité de gériatrie d’un hôpital n’est pas
+indiqué ;
+l’objectif de la prise en charge est que le patient puisse de nouveau exploiter dans son environnement habituel
+les aptitudes disponibles avant le séjour hospitalier ;
+un plan de soins avec les mesures en vue d’atteindre les objectifs conformes à la lettre d. est établi.
+
 Art. 143g
-Conditions d'exploitation 10
+Conditions d'exploitation 10, 28
 1
 L'organisation de soins à domicile doit disposer:
 a. d'un directeur répondant aux exigences des articles 147 à 149;
@@ -3016,6 +3034,31 @@ e. d'une structure permettant de répondre aux demandes de soins;
 f. d'un système d'information permettant de fournir au département les renseignements statistiques nécessaires;
 g. d'un système d'évaluation et d'amélioration de la qualité agréé par le département;
 ou dépendre par contrat de prestations d'une structure sanitaire qui en dispose.
+2
+
+Pour être admis à pratiquer à la charge de l’assurance obligatoire des soins et bénéficier du versement par l’Etat de
+subventions destinées à couvrir la part résiduelle du coût des soins en application de la législation fédérale, une
+organisation de soins à domicile doit respecter par analogie les conditions posées par l’article 4, alinéa 1, lettres a, b, e et h,
+ainsi que par les articles 32a et suivants de la loi sur la planification et le financement des établissements sanitaires A. Elle
+doit en outre bénéficier d’un mandat accordé par le département, sur la base des conditions suivantes :
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+
+capacité de répondre à la couverture des besoins, notamment du point de vue des soins, du champ géographique
+d’intervention et du type de patientèle ;
+présence d’un dispositif d’admission, d’évaluation et de suivi des cas ;
+mise en place d’une permanence en fonction des besoins ;
+élaboration de modalités de collaboration avec les Centres médico-sociaux rattachés à l’Association vaudoise
+d’aide et de soins à domicile ainsi qu’avec les réseaux de soins ;
+engagement à fournir des informations permettant à l’Etat de vérifier le respect de la législation, notamment
+concernant l’affectation conforme des ressources allouées et l’édiction de règles comptables et financières ;
+engagement à autoriser l’Etat à s’assurer de la qualité de la prise en charge des personnes ;
+capacité à fournir des "soins aigus et de transition" au sens de l’article143f.
 
 SECTION III
 
@@ -3033,7 +3076,11 @@ a. du personnel et des équipements nécessaires à la fourniture des traitement
 b. d'un système d'information permettant de fournir au département les renseignements statistiques nécessaires;
 c. d'un système d'évaluation et d'amélioration de la qualité agréé par le département.
 
+Organisation de la santé en général
+
 Chapitre VIII
+
+800.01
 
 Etablissements sanitaires
 
@@ -3081,22 +3128,16 @@ Pour obtenir une autorisation d'exploiter, le requérant doit démontrer que :
 a.
 b.
 c.
+d.
+e.
+f.
+g.
 
 l'établissement est dirigé par un responsable d'exploitation répondant aux conditions énumérées à
 l'article 148 de la présente loi ;
 l'établissement dispose d'un responsable médical (art. 149a) voire d'un responsable infirmier (art. 149b), ainsi
 que du personnel qualifié en nombre suffisant ;
 son organisation est adéquate et respecte les droits des patients au sens de la présente loi ;
-
-Organisation de la santé en général
-
-d.
-e.
-f.
-g.
-
-800.01
-
 la localisation de l'établissement, ses accès sont adéquats et son environnement ne présente pas d'inconvénient
 au sens de la présente loi ;
 l'établissement dispose des locaux et de l'équipement nécessaire répondant aux exigences d'hygiène et de
@@ -3139,13 +3180,17 @@ Le département prend l'avis des associations concernées pour fixer les exigenc
 Le responsable d'exploitation qui répond aux conditions précitées reçoit une autorisation de diriger un établissement
 sanitaire.
 5
+6
 
 Le Conseil d'Etat Arègle les conditions d'octroi et d'exercice de l'autorisation.
 
-6
-
 L'autorisation peut être refusée si le requérant a été frappé d'interdiction de pratiquer pour manquements à ses devoirs
 professionnels.
+
+800.01
+
+L. santé publique
+
 Art. 149 26
 1
 
@@ -3203,11 +3248,6 @@ bonnes pratiques. Elle garantit la qualité, la coordination et le développemen
 Les hôpitaux et les cliniques comportant plusieurs départements ou sites disposent, en plus, d'une personne assumant la
 direction des soins. Celle-ci veille notamment au développement d'une philosophie et d'une pratique commune des soins
 entre les sites.
-
-800.01
-
-L. santé publique
-
 3
 
 Ces responsables collaborent avec les directions médicale et administrative, ainsi qu'avec le responsable de la surveillance
@@ -3247,6 +3287,10 @@ déterminer.
 3
 
 Les articles 184 et suivants sont réservés.
+
+Organisation de la santé en général
+
+800.01
 
 Art. 151b 13, 26…
 Art. 151c 13
@@ -3302,11 +3346,7 @@ Sanctions 13
 1
 Les articles 151, 151a et 151b sont applicables par analogie.
 
-Organisation de la santé en général
-
 SECTION III
-
-800.01
 
 ETABLISSEMENTS ET INSTITUTS SANITAIRES CANTONAUX
 
@@ -3329,6 +3369,11 @@ Conventions
 1
 Le Conseil d'Etat peut conclure avec des institutions publiques ou privées des conventions portant sur l'enseignement, la
 recherche, les soins ou d'autres prestations.
+
+800.01
+
+L. santé publique
+
 Art. 158 2, 4, 6 …
 Art. 159 6
 
@@ -3410,11 +3455,6 @@ Art. 169b
 Surveillance et inspections 26
 1
 Le service en charge de la santé publique est chargé de la surveillance et des inspections.
-
-800.01
-
-L. santé publique
-
 Art. 169c
 Commerce de moyens et appareils thérapeutiques 26
 1
@@ -3445,6 +3485,8 @@ marché du département.
 
 Le Conseil d’Etat fixe les conditions d’octroi et la procédure d’autorisation de mise sur le marché.
 
+Organisation de la santé en général
+
 Art. 172 26
 
 …
@@ -3462,6 +3504,8 @@ Art. 175
 …
 
 Mise dans le commerce 9, 24, 26
+
+800.01
 
 2
 
@@ -3522,12 +3566,7 @@ réglementaire.
 Tout organisateur de manifestation importante comportant des risques sanitaires doit mettre en place, à ses frais, une
 infrastructure adéquate et prendre les mesures nécessaires à la sécurité sanitaire de l'événement. Ces mesures doivent être
 validées par le service en charge de la santé publique qui en fixe les conditions.
-
-Organisation de la santé en général
-
 Art. 181 16
-
-800.01
 
 …
 
@@ -3551,6 +3590,11 @@ Prise en charge des urgences préhospitalières 13
 1
 Le Conseil d'Etat réglemente l'organisation et l'exploitation des services assurant la prise en charge des urgences
 préhospitalières A. Ces dernières sont gérées par une Centrale d'appels sanitaires d'urgence.
+
+800.01
+
+L. santé publique
+
 2
 
 Il met en place un dispositif cantonal dont les modalités de fonctionnement sont fixées dans le règlement. L'Etat participe
@@ -3612,11 +3656,6 @@ Procédure
 1
 La poursuite et la répression des contraventions à la présente loi, ainsi qu'aux arrêtés et règlements d'application, ont lieu
 conformément à la loi sur les contraventions A.
-
-800.01
-
-L. santé publique
-
 Art. 191
 Sanctions administratives 13, 26
 1
@@ -3645,6 +3684,10 @@ exécutoire.
 4
 
 Le droit fédéral est réservé.
+
+Organisation de la santé en général
+
+800.01
 
 Art. 191a
 Mesures provisionnelles 26
@@ -3704,9 +3747,6 @@ soumise actuellement à ladite loi demeurent au bénéfice de cette autorisation
 
 Elles n'en sont pas moins tenues de se conformer aux autres exigences de la présente loi ainsi qu'à ses dispositions
 d'application. Exceptionnellement, le département peut accorder un délai à qui en établit la nécessité.
-
-Organisation de la santé en général
-
 Art. 195 26
 
 …
@@ -3714,8 +3754,6 @@ Art. 195 26
 Art. 196 26
 
 …
-
-800.01
 
 Art. 197 13
 1
@@ -3752,6 +3790,11 @@ la loi du 12 décembre 1949 sur le traitement des alcooliques ;
 la loi du 1er septembre 1952 sur la Chambre des médecins ;
 la loi du 9 décembre 1952 sur l'organisation sanitaire ;
 le décret du 8 septembre 1965 autorisant le subventionnement des centres officiels régionaux d'ambulances et
+
+800.01
+
+L. santé publique
+
 de premiers secours.
 
 Art. 199
@@ -3776,7 +3819,7 @@ Tableau des modifications ( LSP )
 800.01
 
 en vigueur
-Etat au 01.01.2011
+Etat au 01.01.2013
 
 Loi sur la santé publique (LSP)
 du 29.05.1985
@@ -6150,13 +6193,165 @@ Alinéa(s)
 3
 2
 
+800.01-29
+
 En vigueur le
+
+modif. en
 
 Etat
 Introduction
 Introduction
 
+(RA/FAO 26.06.2012)
+
 historique
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 21.08.2012)
+
+bloc le 29.05.2012
+Actes liés
+Art.
+C5
+15a
+15b
+15b
+15c
+15d
+15d
+21
+23
+23a
+23b
+23b
+23c
+23c
+23d
+23d
+23e
+23e
+56
+56a
+56b
+56c
+57
+57
+58
+59
+60
+61
+62
+63
+64
+66
+67
+68
+69
+
+Alinéa(s)
+2,2bis,3
+1
+2
+5
+4d
+7
+4
+3
+t,1-3
+4-5
+t,1
+2
+1-2
+3
+t,1-3
+4
+1
+
+t,1
+2-4
+
+En vigueur le
+
+Etat
+Modification
+Modification
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Introduction
+Modification
+Abrogation
+Modification
+Introduction
+Modification
+Abrogation
+Modification
+Abrogation
+Modification
+Introduction
+Modification
+Abrogation
+Abrogation
+Modification
+Modification
+Introduction
+Modification
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+Abrogation
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+70
+
+Abrogation
+
 historique
 
 Tableau des commentaires (LSP)
@@ -6179,16 +6374,17 @@ Art. 10
 
 lien vers article
 
-Comm. A : Voir loi fédérale du 01.07.1996 sur les épizooties (RS 916.40) et ordonnance du 27.06.1995 sur
-les épizooties (RS 916.401) ainsi que loi du 25.05.1970 d'application de la législation fédérale sur
-les épizooties ( RSV 916.41) et son règlement du 15.06.1970 ( RSV 916.41.1)
+Comm. A : Loi du 01.07.1966 sur les épizooties (RS 916.40), ordonnance du 27.06.1995 sur les épizooties
+(RS 916.401), loi du 25.05.1970 d'application de la législation fédérale sur les épizooties ( RSV
+916.41) et règlement du 15.06.1970 d'exécution de la législation fédérale sur les épizooties (
+RSV 916.41.1)
 Comm. B : Voir loi fédérale du 09.10.1992 sur les denrées alimentaires et les objets usuels (RS 817.0) et
 ordonnance du 23.11.2005 sur les denrées alimentaires et les objets usuels (RS 817.02) ainsi
 que loi du 12.12.1994 relative à l'exécution de la loi précitée ( RSV 817.01), Ordonnance du DFE
 du 23.11.2005 concernant l’hygiène lors de l’abattage d’animaux (RS 817.190.1) et règlement du
 12.07.1995 sur les abattoirs et les contrôles en relation avec l'abattage ( RSV 814.05.1)
-Comm. C : Voir loi fédérale du 09.03.1978 sur la protection des animaux (RS 455) et ordonnance du
-27.05.1981 sur la protection des animaux (RS 455.1) ainsi que règlement du 02.06.1982 sur la
+Comm. C : Loi fédérale du 16.12.2005 sur la protection des animaux (RS 455), ordonnance
+du 23.04.2008 sur la protection des animaux (RS 455.1) et règlement du 02.06.1982 sur la
 protection des animaux ( RSV 922.05.1)
 
 Art. 13
@@ -6196,6 +6392,7 @@ Art. 13
 lien vers article
 
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
+
 Art. 15
 
 lien vers article
@@ -6204,8 +6401,14 @@ Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
 
 Art. 15a lien vers article
 Comm. A : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
-Comm. B : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
+Comm. B : Voir art. 360 et ss modification du 19.12.2008, en vigueur au 01.01.2013 - RO 2011, 725
+Comm. C : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
 RSV 850.61)
+
+Art. 15b lien vers article
+Comm. A : Voir art. 360 et ss modification du 19.12.2008, en vigueur au 01.01.2013 - RO 2011, 725
+Comm. B : Loi du 29.05.2012 d'application du droit fédéral de la protection de l'adulte et de l'enfant (
+RSV 211.251)
 
 Art. 15d lien vers article
 Comm. A : Loi du 10.02.2004 sur les mesures d'aide et d'intégration pour personnes handicapées (
@@ -6213,6 +6416,7 @@ RSV 850.61)
 
 Art. 15f lien vers article
 Comm. A : Actuellement Service des assurances sociale et de l'hébergement
+
 Comm. B : Service de prévoyance et d'aide sociales
 
 Art. 16
@@ -6231,6 +6435,16 @@ constructions ( RSV 700.11) et art. 25 ss du règlement d'application du 19.09.1
 l'aménagement du territoire et les constructions ( RSV 700.11.1)
 
 Art. 18a lien vers article
+Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
+
+Art. 21
+
+lien vers article
+
+Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissements sanitaires d'intérêt
+public et des réseaux de soins ( RSV 810.01)
+
+Art. 23b lien vers article
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
 
 Art. 27c lien vers article
@@ -6288,7 +6502,6 @@ Comm. A : Voir loi fédérale du 13.03.1964 sur le travail dans l’industrie, l
 
 Art. 55a lien vers article
 Comm. A : Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
-
 Art. 56
 
 lien vers article
@@ -6297,6 +6510,12 @@ Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 56b lien vers article
 Comm. A : Code pénal suisse du 21.12.1937 (RS 311.0)
+
+Art. 56
+
+lien vers article
+
+Comm. A : Code civil suisse du 10.12.1907 (RS 210)
 
 Art. 57
 
@@ -6321,12 +6540,8 @@ Art. 73
 
 lien vers article
 
-Comm. A : Voir règlement du 05.12.1986 sur les inhumations, les incinérations et les interventions
-médicales pratiquées sur des cadavres ( RSV 818.41.1)
-
-Art. 73b lien vers article
-Comm. A : Voir règlement du 12.03.1986 sur les règles et usages professionnels pour les entreprises de
-pompes funèbres du Canton de Vaud ( RSV 818.41.2)
+Comm. A : Actuellement règlement du 12.09.2012 sur les décès, les sépultures et les pompes funèbres (
+RSV 818.41.1)
 
 Art. 74
 
@@ -6353,7 +6568,7 @@ Art. 98
 
 lien vers article
 
-Comm. A : Voir loi fédérale du 18.12.1970 sur la lutte contre les maladies transmissibles de l'homme (RS
+Comm. A : Loi fédérale du 18.12.1970 sur la lutte contre les maladies transmissibles de l’homme (RS
 818.101)
 
 Art. 100 lien vers article
@@ -6365,6 +6580,13 @@ Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 Art. 129 lien vers article
 Comm. A : Règlement du 26.01.2011 sur les urgences préhospitalières et le transport des patients (
 RSV 810.81.1)
+
+Art. 143f lien vers article
+Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+
+Art. 143g lien vers article
+Comm. A : Loi du 05.12.1978 sur la planiﬁcation et le ﬁnancement des établissements sanitaires d'intérêt
+public et des réseaux de soins ( RSV 810.01)
 
 Art. 145 lien vers article
 Comm. A : Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés de
@@ -6385,6 +6607,7 @@ Comm. A : Règlement du 26.01.2011 sur les établissements sanitaires et les ét
 droit privé dans le Canton de Vaud ( RSV 810.03.1)
 
 Art. 150 lien vers article
+
 Comm. A : Règlement du 26.01.2011 sur les établissements sanitaires et les établissements apparentés de
 droit privé dans le Canton de Vaud ( RSV 810.03.1)
 
