@@ -4,8 +4,8 @@ sr: "747.224.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/467"
 title: "Verordnung des UVEK vom 11. Juni 2010 über die Inkraftsetzung der Verordnung über das Schiffspersonal auf dem Rhein"
 lang: "de"
-version: "2011-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20110701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20110701-de-pdf-a.pdf"
+version: "2011-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/467/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-467-20111001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des UVEK
 
 747.224.121
 
-vom 11. Juni 2010 (Stand am 1. Juli 2011)
+vom 11. Juni 2010 (Stand am 1. Oktober 2011)
 
 Das Eidgenössische Departement für Umwelt, Verkehr, Energie und
 Kommunikation (UVEK),
@@ -25,7 +25,7 @@ in Ausführung des Beschlusses 2010-I-8 der Zentralkommission für
 die Rheinschifffahrt,
 verordnet:
 Art. 1
-Die Verordnung über das Schiffspersonal auf dem Rhein wird in der von der Zentralkommission für die Rheinschifffahrt am 2. Juni 2010 beschlossenen Fassung2 auf
+Die Verordnung über das Schiffspersonal auf dem Rhein wird in der von der Zentralkommission für die Rheinschifffahrt am 2. Juni 20102 beschlossenen Fassung auf
 der Rheinstrecke von der schweizerischen Landesgrenze bis zur Mittleren Rheinbrücke in Basel auf den 1. Juli 2011 in Kraft gesetzt.
 Art. 2
 1 Der Kanton Basel-Stadt, vertreten durch die Schweizerischen Rheinhäfen, ist mit
@@ -41,7 +41,7 @@ AS 2010 3403
 SR 747.201
 2
 Dieser Erlass und seine Änderungen werden weder in der AS noch in der SR veröffentlicht. Separatdrucke sind beim BBL, Verkauf Bundespublikationen, 3003 Bern erhältlich
-(siehe AS 2011 1255).
+(siehe AS 2011 3653 3655).
 
 1
 
