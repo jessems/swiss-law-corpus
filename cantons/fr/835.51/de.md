@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "835.51"
 title: "Jugendreglement"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/30531/de"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/30535/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6339"
 format: "pdf"
 ---
@@ -34,20 +34,20 @@ d) die Aufgaben der Fachstelle für Kinder- und Jugendförderung (die
 Fachstelle);
 e) die Gewährung finanzieller Mittel zugunsten der Jugendpolitik und
 deren Verwendung im Einzelnen;
-f) die Organisation des Jugendamtes (das Amt) und der
-Hilfemassnahmen.
+f) die Organisation des Jugendamtes (das Amt) und der Hilfemassnahmen.
 Art. 2
 Jugendpolitik
 1 Die Jugendpolitik umfasst die folgenden vier Handlungsfelder:
 a) Jugendförderung;
 b) Jugendschutz;
-1
+c) bereichsübergreifende Massnahmen zugunsten der Jugend;
 
-Jugendreglement
+1
 
 835.51
 
-c) bereichsübergreifende Massnahmen zugunsten der Jugend;
+Jugendreglement
+
 d) Betreuung von Kindern im Vorschulalter und ausserschulische
 Betreuung.
 2 Die Jugendpolitik besteht im Wesentlichen darin, die Mitwirkung und die
@@ -67,39 +67,40 @@ soziokulturellen Jugendanimation;
 c) sämtliche Formen der Unterstützung der Jugendarbeit, die von und mit
 Kindern und Jugendlichen und für sie konzipiert wird.
 2 Die Jugendförderung zielt darauf hin, die Mitwirkung von Kindern und
-Jugendlichen sowie den Dialog zwischen der Jugend und den
-Gemeinwesen zu verstärken, um die Ressourcen und Kompetenzen der
-jungen Menschen zu entwickeln und ihre Sozialisierung und ihr
-Wohlbefinden zu fördern.
+Jugendlichen sowie den Dialog zwischen der Jugend und den Gemeinwesen
+zu verstärken, um die Ressourcen und Kompetenzen der jungen Menschen
+zu entwickeln und ihre Sozialisierung und ihr Wohlbefinden zu fördern.
 Art. 4
 Jugendschutz
 Der Jugendschutz umfasst alle gesetzlichen und institutionellen
-Massnahmen, die darauf hinzielen, die Rechte der Kinder und
-Jugendlichen nach dem Übereinkommen der Vereinten Nationen über die
-Rechte des Kindes zu gewährleisten, zu schützen und wiederherzustellen,
-insbesondere das Recht auf physische, psychische und sexuelle
-Unversehrtheit sowie das Recht auf Schutz vor jeder Form von
-Misshandlung, Gewalt oder Vernachlässigung.
+Massnahmen, die darauf hinzielen, die Rechte der Kinder und Jugendlichen
+nach dem Übereinkommen der Vereinten Nationen über die Rechte des
+Kindes zu gewährleisten, zu schützen und wiederherzustellen, insbesondere
+das Recht auf physische, psychische und sexuelle Unversehrtheit sowie das
+Recht auf Schutz vor jeder Form von Misshandlung, Gewalt oder
+Vernachlässigung.
 Art. 5
+
 Bereichsübergreifende Massnahmen zugunsten der Jugend
+
+1
+
 Die bereichsübergreifenden Massnahmen zugunsten der Jugend sind
 multisektoriell. Sie werden von den Direktionen des Staatrats koordiniert
 eingesetzt.
 2 Sie haben zum Ziel, die Interessen und Rechte der Kinder und
-Jugendlichen in allen Sparten der staatlichen Politik zu berücksichtigen
-und Lebensbedingungen zu schaffen, die ihrer Entfaltung förderlich sind.
-1
-
-2
-
-835.51
-
-Jugendreglement
-
+Jugendlichen in allen Sparten der staatlichen Politik zu berücksichtigen und
+Lebensbedingungen zu schaffen, die ihrer Entfaltung förderlich sind.
 Art. 6
+
 Betreuung von Kindern im Vorschulalter
-Die Betreuung von Kindern im Vorschulalter
+
+Die Betreuung von Kindern
 Spezialgesetzgebung geregelt.
+
+im
+
+Vorschulalter
 
 wird
 
@@ -107,62 +108,16 @@ in
 
 der
 
-2. KAPITEL
-Ausserschulische Betreuung
-Art. 7
-Begriff
-1 Als ausserschulische Betreuung gelten sämtliche Angebote eines
-Gemeinwesens, einer Vereinigung oder von Privatpersonen, die es
-ausserhalb der Unterrichtszeit morgens, mittags oder nachmittags
-ermöglichen, Kinder im Kindergarten- und Primarschulalter zu betreuen.
-2 Die Einrichtungen für die Aufnahme von Kindern im Vorschulalter
-können eine Betreuung für Kinder anbieten, die den Kindergarten
-besuchen.
-Art. 8
-Aufgaben der Gemeinden
-Die Gemeinden errichten und unterstützen Tagesstrukturen für die
-ausserschulische Betreuung.
-Art. 9
-Bewilligung und Aufsicht
-Die ausserschulischen Betreuungsangebote von Gemeinwesen,
-Vereinigungen oder Privatpersonen bedürfen der Bewilligung des Amtes
-nach der eidgenössischen und kantonalen Gesetzgebung über die
-Aufnahme von Kindern.
-2 Das Amt übt die gesetzliche Aufsicht über die ausserschulischen
-Betreuungsangebote aus, sofern es nicht der Direktion für Gesundheit und
-Soziales (die Direktion) beantragt, die Aufsicht nach den Voraussetzungen
-der Gesetzgebung zu delegieren.
-3 Private oder Tagesbetreuungsstätten, die eine ausserschulische Betreuung
-anbieten, müssen sich beim Amt melden, damit dieses seine gesetzliche
-Aufsichtspflicht wahrnehmen kann.
-1
-
-Art. 10
-Betreuungsnormen
-Die Direktion erlässt auf Antrag des Amtes die für die Betreuung
-geltenden Normen, auf deren Grundlage die Betreuungsangebote bewilligt
-und beaufsichtigt werden.
-
-3
+2
 
 Jugendreglement
 
 835.51
 
-Art. 11
-Bedarfsermittlung und Koordination
-1 Die Gemeinden ermitteln regelmässig den Bedarf ihrer Bevölkerung an
-ausserschulischer Betreuung und übermitteln ihre Daten dem Amt.
-2 Das Amt entwickelt standardisierte Instrumente für die Bedarfsermittlung
-und stellt sie den Gemeinden zur Verfügung. Es führt eine aktualisierte
-Datenbank über den erfassten Bedarf und koordiniert die Umsetzung der
-Projekte in Übereinstimmung mit dem gesetzlichen Rahmen über die
-Aufnahme von Kindern.
-3
-Werden Betreuungsangebote von Privatpersonen oder von
-Tagesbetreuungsstätten organisiert, so informiert das Amt die
-Wohngemeinden der betreuten Kinder, damit die betreffenden Gemeinden
-diese Angebote in ihrer Bedarfsermittlung berücksichtigen können.
+2. KAPITEL
+Ausserschulische Betreuung
+Art. 7–11
+…
 3. KAPITEL
 Kommission für Jugendfragen – Jugendbeauftragte
 Art. 12
@@ -190,13 +145,6 @@ Umfragen.
 c) Sie erarbeitet eine kantonale Strategie (der kantonale Aktionsplan);
 diese umfasst Aktionen, Programme und Projekte die den ganzen
 Kanton abdecken.
-
-4
-
-Jugendreglement
-
-835.51
-
 d) Sie wirkt mit bei der Umsetzung der kantonsweiten Aktionen,
 Programme und Projekte, die im Rahmen des kantonalen Aktionsplans
 gutgeheissen worden sind.
@@ -206,17 +154,16 @@ verschiedenen kantonalen Dienststellen, Schulen, Privatorganisationen,
 Leiterinnen und Leiter von Jugendvereinen, Sozialerzieherinnen und
 Sozialerzieher und Privatpersonen anzuregen, zu solchen Projekten
 beizutragen.
+3
+
+Jugendreglement
+
+835.51
+
 f) Sie erarbeitet Empfehlungen für die Umsetzung des kantonalen
 Aktionsplans und zu den Prioritäten in der Jugendpolitik.
-g) Sie wertet regelmässig den Fortschritt in der Umsetzung des
-kantonalen
-Aktionsplans
-aus
-und
-schlägt
-die
-nötigen
-Korrekturmassnahmen vor.
+g) Sie wertet regelmässig den Fortschritt in der Umsetzung des kantonalen
+Aktionsplans aus und schlägt die nötigen Korrekturmassnahmen vor.
 h) Sie kann an der Organisation kantonaler Jugendtage mitwirken; sie regt
 dazu an, dass in den Gemeinden und Bezirken entsprechende Anlässe
 durchgeführt werden.
@@ -227,8 +174,11 @@ j) Sie verfasst am Ende jeder Legislaturperiode einen Bericht über ihre
 Tätigkeiten und über die Situation der Jugendpolitik im Kanton
 Freiburg; diesen Bericht ergänzt sie mit Entwicklungsvorschlägen.
 Art. 14
+
 c) Zusammensetzung
+
 1 Der Staatsrat bezeichnet auf Vorschlag der Direktion die elf Mitglieder
+
 der Kommission nach ihren wissenschaftlichen Kompetenzen oder ihrer
 Erfahrung im Bereich der Jugendpolitik.
 2 Die Mitglieder vertreten unter anderem die Direktionen, die Gemeinden,
@@ -246,13 +196,6 @@ den
 Kommissionsmitgliedern ernannt.
 4 Die Jugendbeauftragten nehmen mit beratender Stimme an den
 Kommissionssitzungen teil.
-
-5
-
-Jugendreglement
-
-835.51
-
 Art. 15
 d) Verfahren
 Jede Person, insbesondere Kinder und Jugendliche, kann der Kommission
@@ -264,10 +207,21 @@ a) Stellung
 Die Jugendbeauftragten sind in das Amt integriert. Sie organisieren sich in
 der Fachstelle für Kinder- und Jugendförderung.
 Art. 17
+
 b) Aufgaben
-1 Die Fachstelle ist das kantonale Kompetenzzentrum im Bereich der
+
+1
+
+Die Fachstelle ist das kantonale Kompetenzzentrum im Bereich der
 Jugendpolitik.
+4
+
+Jugendreglement
+
+835.51
+
 2 In dieser Funktion nimmt sie namentlich die folgenden Aufgaben wahr:
+
 a) Sie führt das Sekretariat der Kommission, koordiniert namentlich die
 Massnahmen der im Rahmen des kantonalen Aktionsplans
 beschlossenen Jugendförderung und setzt sie um.
@@ -289,13 +243,6 @@ Art. 18
 Betriebsbudget der Kommission und der Fachstelle
 Die Aufwendungen der Kommission und der Fachstelle werden in den
 Voranschlag des Amtes eingetragen.
-
-6
-
-Jugendreglement
-
-835.51
-
 Art. 19
 
 Allgemeine Tätigkeiten für die Jugend
@@ -313,15 +260,21 @@ b) Begriff
 Als allgemeine Tätigkeiten gelten namentlich die Erteilung des
 Mitspracherechts an Kinder und Jugendliche auf örtlicher Ebene, das
 Angebot einer offenen Jugendanimation, die Unterstützung von
-Jugendprojekten sowie die Information der Jugendlichen und ihrer
-Familien über diese Angebote und eine Umweltgestaltung, die den
-Bedürfnissen der Kinder und Jugendlichen gerecht wird.
+5
+
+Jugendreglement
+
+835.51
+
+Jugendprojekten sowie die Information der Jugendlichen und ihrer Familien
+über diese Angebote und eine Umweltgestaltung, die den Bedürfnissen der
+Kinder und Jugendlichen gerecht wird.
 Art. 21
 
 Finanzielle Hilfe des Staates
 a) Voraussetzungen
-1 In der Regel kann nur eine Trägerschaft mit juristischer Persönlichkeit
-ein Gesuch um finanzielle Hilfe einreichen.
+1 In der Regel kann nur eine Trägerschaft mit juristischer Persönlichkeit ein
+Gesuch um finanzielle Hilfe einreichen.
 2 Das Gesuch enthält mindestens eine Beschreibung des Projekts, seiner
 Organisation und seines Zwecks sowie Angaben zu den verantwortlichen
 Personen und einen Voranschlag.
@@ -330,18 +283,14 @@ erfolgten Tätigkeiten ab und erstellt eine Abrechnung über das
 subventionierte Projekt.
 4 Es besteht kein Rechtsanspruch auf eine finanzielle Hilfe.
 Art. 22
+
 b) Zuteilungskriterien
+
 1 Eine finanzielle Hilfe kann für Jugendprojekte gesprochen werden, die:
+
 a) die Organisation von Tätigkeiten und des Austauschs Jugendlicher
 unter den verschiedenen Regionen des Kantons, der Schweiz und auf
 internationaler Ebene vorsehen;
-
-7
-
-Jugendreglement
-
-835.51
-
 b) Massnahmen für die Verbesserung der Koordination unter den
 verschiedenen Jugendorganisationen oder Organisationen, die sich mit
 der Jugend befassen, enthalten;
@@ -357,12 +306,23 @@ Interesse sein können, umfassen.
 finanziellen Beiträge gewährt.
 3 Nicht berücksichtigt werden gewinnorientierte Projekte oder Projekte, die
 von einer gewinnorientierten Trägerschaft vorgeschlagen werden.
+
+6
+
+Jugendreglement
+
+835.51
+
 4 Projekte, die schon aufgrund anderer Gesetzesbestimmungen vom Staat
+
 finanziell unterstützt werden, können keine finanzielle Hilfe nach diesem
 Reglement beanspruchen.
 Art. 23
+
 c) Beträge
+
 1 Die Beträge werden bemessen nach:
+
 a) der Art und dem Umfang des Projekts;
 b) der Eigenfinanzierung durch die betreffende Organisation und der
 Unterstützung durch Dritte;
@@ -370,18 +330,13 @@ c) der Anzahl begünstigter Personen.
 2 In der Regel beträgt die finanzielle Hilfe höchstens 10 000 Franken je
 Fall.
 3 In der Regel ist die finanzielle Hilfe des Staates höchstens gleich hoch
-wie derjenige der betroffenen Gemeinden.
+wie diejenige der betroffenen Gemeinden.
 Art. 24
+
 d) Zuständigkeit für die Erteilung
+
 Die Direktion entscheidet auf Stellungnahme der Kommission über die
 finanziellen Hilfen für Projekte im Interesse der Jugend.
-
-8
-
-Jugendreglement
-
-835.51
-
 5. KAPITEL
 Organisation des Jugendschutzes
 Art. 25
@@ -401,7 +356,14 @@ Jugendpolitik gewünschten Ziele.
 5 Es stützt sich auf sämtliche in den Sektoren entwickelten Kompetenzen
 und arbeitet mit den Netzwerken zusammen, um der Bevölkerung die
 Information in Jugendbelangen anzubieten.
+
+7
+
+Jugendreglement
+
 Art. 26
+
+835.51
 
 b) Arbeitsweise
 
@@ -414,24 +376,19 @@ Ausführung der Jugendschutzmandate können regionale Teams gebildet
 werden. Sie unterstehen der Verantwortung der Sektorleiterin oder des
 Sektorleiters.
 Art. 27
+
 c) Besondere Kompetenzen
+
 1 Die Amtsvorsteherin oder der Amtsvorsteher leitet das Amt. Sie oder er
+
 unterzeichnet die das Amt verpflichtenden Entscheide über:
-a) die Verzeigungen bei der Strafbehörde im Rahmen des
-Jugendschutzes;
+a) die Verzeigungen bei der Strafbehörde im Rahmen des Jugendschutzes;
 b) die Ausführung der Gesetzgebung über die Betreuungseinrichtungen.
 2 Sie oder er erlässt Amtsrichtlinien und kontrolliert deren Anwendung.
 Diese Richtlinien sollen es ermöglichen, die Interventionen der
 verschiedenen Sektoren durchzuführen und dabei die gesetzlichen
 Grundlagen und den Grundsatz der Gleichbehandlung einzuhalten.
-9
-
-Jugendreglement
-
-835.51
-
 3 Die Amtsrichtlinien werden der Direktion zur Genehmigung unterbreitet.
-
 Art. 28
 
 Präsenz- und Pikettdienst
@@ -440,32 +397,40 @@ Präsenz- und Pikettdienst
 
 Pikettdienst ausserhalb der Öffnungszeiten der Verwaltung.
 2 Der Pikettdienst wird ausschliesslich von der Kantonspolizei und nur in
-
 Fällen aktiviert, in denen Gefahr im Verzug ist. Eine Richtlinie legt die
 Arbeitsweise des Pikettdienstes fest.
 Art. 29
+
 Sozialpädagogische Betreuung
-Das Amt koordiniert die Massnahmen sozialpädagogischer Betreuung
-von Kindern und Jugendlichen.
+
+1 Das Amt koordiniert die Massnahmen sozialpädagogischer Betreuung von
+
+Kindern und Jugendlichen.
 2
 Es wirkt mit an direktionsübergreifenden Projekten für die
 sozialpädagogische Betreuung von Kindern und Jugendlichen.
 3 Es erstellt zuhanden der Direktion das Verzeichnis der privaten
 Organisationen und Institutionen, die sich mit der sozialpädagogischen
 Betreuung nach dem Jugendgesetz befassen.
+Art. 30
+
+Leistungsaufträge
+
 1
 
-Art. 30
-Leistungsaufträge
 Der Leistungsauftrag gemäss Artikel 27 JuG legt namentlich die
-Aufgaben der beauftragten Institution oder Organisation, das
-Zielpublikum, die erwarteten Leistungen, die Finanzierungsquellen, die
-berücksichtigten Ausgaben und das Evaluationsverfahren fest.
+Aufgaben der beauftragten Institution oder Organisation, das Zielpublikum,
+8
+
+Jugendreglement
+
+835.51
+
+die erwarteten Leistungen, die Finanzierungsquellen, die berücksichtigten
+Ausgaben und das Evaluationsverfahren fest.
 2 Er wird für längstens drei Jahren abgeschlossen und kann erneuert
 werden.
 3 Am Ende der Gültigkeitsdauer erfolgt eine Evaluation.
-1
-
 Art. 31
 
 Zivil- und strafrechtliche Schutzmassnahmen
@@ -479,16 +444,9 @@ und Mitarbeiter der Sektoren betreut werden.
 3 Die Direktion wacht darüber, dass die Zahl der Leistungsaufträge je
 Mitarbeiterin oder Mitarbeiter so bemessen ist, dass eine gute Betreuung
 gewährleistet bleibt.
-
-10
-
-Jugendreglement
-
-835.51
-
 6. KAPITEL
 Inkrafttreten
 Art. 32
 Dieses Reglement tritt am 1. April 2009 in Kraft.
 
-11
+9
