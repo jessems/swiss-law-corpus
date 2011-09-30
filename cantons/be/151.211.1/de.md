@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "151.211.1"
 title: "Geschäftsordnung für den Grossen Rat"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/128681/de"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/128685/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22922"
 format: "pdf"
 ---
@@ -212,11 +212,13 @@ Sitzungszeiten des Grossen Rates stattfinden, wird ein Sitzungsgeld ausgezahlt, 
 als dreissig Minuten dauert. [Fassung vom 19. 1. 2009]
 4 Bei Abordnungen durch den Grossen Rat beziehen Ratsmitglieder nach den gleichen Grundsätzen ein
 
-Sitzungsgeld. [Die Absätze 4 und 5 entsprechen den bisherigen Absätzen 2 und 3]
-5 Ratsmitglieder, die keiner Fraktion angehören, beziehen eine Jahrespauschale von 3400 Franken
+Sitzungsgeld. [Entspricht dem bisherigen Absatz 2]
+5 Die Mitglieder der ständigen Kommissionen beziehen ein Sitzungsgeld von 470 Franken für
 
-[Fassung vom 13. 6. 2005] für ihre Vorbereitungsarbeiten. [Die Absätze 4 und 5 entsprechen den bisherigen
-Absätzen 2 und 3]
+Vierfachsitzungen. [Fassung vom 5. 9. 2011]
+6 Ratsmitglieder, die keiner Fraktion angehören, beziehen eine Jahrespauschale von 3400 Franken
+
+[Fassung vom 13. 6. 2005] für ihre Vorbereitungsarbeiten. [Entspricht dem bisherigen Absatz 5]
 
 Art. 13
 Reise- und Übernachtungsentschädigung
@@ -637,7 +639,6 @@ o
 weitere Geschäfte, die ihr der Grosse Rat zuweist.
 
 4. Deputation [Titel Fassung vom 15. 3. 1994]
-
 Art. 33 [Fassung vom 9. 2. 2004]
 Zusammensetzung
 Die Ratsmitglieder des Berner Jura und die französischsprachigen Ratsmitglieder des Wahlkreises BielSeeland bilden eine Deputation.
@@ -692,10 +693,10 @@ Präsidentinnen oder Präsidenten die Durchführung der Sitzungen zu bestimmen.
 
 entspricht das Beratungsverfahren sinngemäss demjenigen im Grossen Rat. Auf eine Redebeschränkung
 wird verzichtet.
+
 Art. 37a [Eingefügt am 2. 9. 1996]
 Ausstand
 1 Die Ausstandsbestimmungen für den Grossen Rat haben auch für die Kommissionen Geltung.
-
 2 In streitigen Fällen entscheidet die Kommission.
 
 Art. 38
@@ -756,13 +757,13 @@ wieder. [Fassung vom 2. 9. 1996]
 2 Von den Kommissionsberatungen eines Erlasses sind Tonaufnahmen zu machen. Die Tonaufnahmen
 
 werden gelöscht, sobald der Erlass in Kraft getreten ist. [Fassung vom 15. 3. 1994]
+
 3 In besonderen Fällen kann die Kommission ein erweitertes Beschlussprotokoll [Fassung vom 9. 2. 2004]
 
 oder ein Wortlautprotokoll erstellen lassen. [Fassung vom 15. 3. 1994]
 4 Die ständigen Kommissionen lassen ein Protokoll gemäss Absatz 1 oder ein erweitertes
 
 Beschlussprotokoll [Fassung vom 9. 2. 2004] erstellen. Das erweiterte Beschlussprotokoll [Fassung vom 9.
-
 2. 2004] führt mindestens die Namen der An- und Abwesenden, die Anträge, eine Zusammenfassung der
 Beratungen und die Beschlüsse auf. [Fassung vom 2. 9. 1996]
 5 Die Kommission genehmigt das Protokoll stillschweigend oder ausdrücklich. [Entspricht dem bisherigen
@@ -876,13 +877,13 @@ Staatsschreiberin oder Staatsschreiber
 
 Regierungsrates in der Koordination der Aufgaben und sorgt für die administrative Vorbereitung und
 Durchführung der Sessionen.
+
 2 Die Staatsschreiberin oder der Staatsschreiber führt in der Regel das Beschlussprotokoll [Fassung vom
 
 9. 2. 2004] und sorgt für die Erledigung der Kanzleigeschäfte des Grossen Rates.
 
 Art. 56 [Fassung vom 9. 2. 2004]
 Ratssekretariat
-
 1 Das Ratssekretariat führt die Sekretariate der ständigen Kommissionen.
 2 Es berät Ratsmitglieder, besondere Kommissionen und weitere Grossratsorgane in Sach-, Verfahrens-
 
@@ -960,6 +961,7 @@ oder eines Ratsorganes, bevor diese dem Grossen Rat unterbreitet werden.
 2 Die Redaktionskommission überprüft das Ergebnis der ersten Lesung und die Anträge der
 
 vorberatenden Kommission und des Regierungsrates für die zweite Lesung.
+
 3 Nach der zweiten Lesung entscheidet der Grosse Rat, ob die Vorlage vor der Schlussabstimmung
 
 nochmals der Redaktionskommission zu unterbreiten ist.
@@ -967,7 +969,6 @@ nochmals der Redaktionskommission zu unterbreiten ist.
 
 Ratsmitglieder. [Eingefügt am 9. 2. 2004]
 IV. Beratungsgegenstände
-
 1. Auftrag [Titel Fassung vom 9. 2. 2004]
 Art. 60 [Fassung vom 9. 2. 2004]
 Einreichung, Zuweisung [Fassung vom 9. 2. 2004]
@@ -1032,6 +1033,7 @@ das Begehren nicht Gegenstand eines Vorstosses sein kann.
 4 Die Urheberin oder der Urheber eines zurückgewiesenen Vorstosses kann beim Büro schriftlich gegen
 
 die Rückweisung Einsprache erheben. [Eingefügt am 9. 2. 2004]
+
 5 Der Grosse Rat entscheidet über einen Rekurs gegen den Einspracheentscheid des Büros. [Eingefügt
 
 am 9. 2. 2004]
@@ -1040,7 +1042,6 @@ Art. 62
 Vorstösse zu ratseigenen Geschäften
 Beschlägt ein Vorstoss ein ratseigenes Geschäft, überweist ihn das Büro zur Beantwortung an das als
 zuständig erachtete Organ des Grossen Rates. Die Artikel 61 und 63–69 gelten sinngemäss.
-
 Art. 63
 Dringliche Behandlung
 1 Ein parlamentarischer Vorstoss kann als dringlich erklärt werden, wenn dazu eine Begründung vorliegt
@@ -1098,6 +1099,7 @@ oder das Postulat mit der Überweisung gleichzeitig als erfüllt abgeschrieben w
 4 Am Schluss der Beratung ist über die Erheblicherklärung abzustimmen.
 
 Art. 67
+
 Vollzugsfristen
 1 Der erheblich erklärte Vorstoss wird zum Vollzug an den Regierungsrat oder an eine Kommission
 
@@ -1106,7 +1108,6 @@ Vollzugsfristen
 
 Vollzugsfrist um längstens zwei Jahre verlängern.
 Art. 68
-
 Berichterstattung, Abschreibung
 1 Der Regierungsrat erstattet jährlich Bericht über den Stand der Bearbeitung und des Vollzuges.
 2 Beinhaltet der Vorstoss einen Dauerauftrag, ist nach spätestens zwei Jahren über den Stand des
@@ -1164,6 +1165,7 @@ Rat über Rückweisung oder Entgegennahme.
 parlamentarische Initiative vorläufig unterstützt wird. [Fassung vom 15. 3. 1994]
 Art. 72
 Vorberatung
+
 1 Die zur Vorberatung der Initiative eingesetzte Kommission kann den Entwurf vorgängig durch
 
 Sachverständige begutachten lassen. Bei der Vorberatung kann sie Änderungen beantragen oder einen
@@ -1175,7 +1177,6 @@ Vorschriften des Regierungsrats über das Vernehmlassungsverfahren gelten sinnge
 3 Ist das Ratsmitglied, welches die parlamentarische Initiative eingereicht hat, nicht Mitglied der
 
 Kommission, so wird es von ihr angehört.
-
 4 Die Kommission stellt dem Grossen Rat spätestens zwei Jahre nach Einreichung der parlamentarischen
 
 Initiative Antrag.
@@ -1226,6 +1227,7 @@ Wortmeldung
 1 Ratsmitglieder, die zu einem in Beratung stehenden Geschäft sprechen wollen, melden sich bei der
 
 Ratspräsidentin oder beim Ratspräsidenten.
+
 2 Kein Ratsmitglied spricht mehr als zweimal zum selben Gegenstand. Die Ratspräsidentin oder der
 
 Ratspräsident kann für die Sprecherinnen oder Sprecher der Fraktionen Ausnahmen machen. Dem
@@ -1235,7 +1237,6 @@ Kommission ist zu Berichtigungen jederzeit das Wort zu erteilen.
 
 Kenntnis. Während des Votums übernimmt ein anderes Mitglied des Präsidiums den Vorsitz.
 Art. 78
-
 Worterteilung
 1 Zuerst werden die Berichte und Anträge der Kommission von den Berichterstatterinnen und
 
@@ -1294,6 +1295,7 @@ Mehrheit der Kommission sowie für die Mitglieder des Regierungsrats acht Minute
 Fraktionssprecherinnen und Fraktionssprecher, die Antragsstellerinnen und Antragssteller sowie die
 Sprecherinnen und Sprecher der Minderheiten von Fraktionen und Kommissionen vier Minuten.
 Fraktionslose Ratsmitglieder haben eine Redezeit von zwei Minuten.
+
 Art. 80
 Disziplin
 1 Wer sich vom Gegenstand der Beratung entfernt oder den parlamentarischen Anstand verletzt, wird von
@@ -1302,7 +1304,6 @@ der Ratspräsidentin oder vom Ratspräsidenten zur Ordnung gerufen.
 2 Die Ratspräsidentin oder der Ratspräsident entzieht einem Ratsmitglied das Wort, wenn dieses die
 
 parlamentarische Ordnung fortgesetzt beeinträchtigt.
-
 3 Erhebt die Rednerin oder der Redner Einsprache gegen den Wortentzug, so entscheidet der Grosse Rat
 
 ohne weitere Diskussion.
@@ -1357,6 +1358,7 @@ Eintreten
 2 Tritt der Grosse Rat auf ein Geschäft nicht ein, wird es als abgeschrieben von der Traktandenliste
 
 gestrichen.
+
 3 Eintreten ist obligatorisch bei Geschäften, deren Behandlung die Verfassung oder ein Gesetz
 
 vorschreibt.
@@ -1422,6 +1424,7 @@ Beschlussfähigkeit
 1 Zu Verhandlungen und Beschlüssen des Grossen Rates ist die Anwesenheit der Mehrheit sämtlicher
 
 Ratsmitglieder erforderlich.
+
 2 Die Ratspräsidentin oder der Ratspräsident vergewissert sich über die Beschlussfähigkeit.
 
 Art. 91
@@ -1480,13 +1483,13 @@ gezählt.
 4 ... [Aufgehoben am 15. 3. 1994]
 
 Art. 96 [Fassung vom 15. 3. 1994]
+
 Feststellung des Ergebnisses
 1 Die Ratspräsidentin oder der Ratspräsident gibt das Gesamtergebnis (Ja, Nein, Enthaltungen) bekannt.
 2 ... [Aufgehoben am 9. 2. 2004]
 3 Das Gesamtergebnis wird im Beschlussprotokoll [Fassung vom 9. 2. 2004] und im Tagblatt des Grossen
 
 Rates festgehalten.
-
 Art. 97
 ... [Aufgehoben am 15. 3. 1994]
 Art. 98 [Fassung vom 15. 3. 1994]
@@ -1552,7 +1555,6 @@ zu Grossratsbeschlüssen und Fragen. [Fassung vom 19. 1. 2009]
 3 Das Beschlussprotokoll [Fassung vom 9. 2. 2004] ist erst nach der Genehmigung gültig. Vorher sind
 
 Ausfertigungen, Abschriften oder Auszüge unzulässig und entfalten keine rechtsverbindliche Wirkung.
-
 Art. 104
 Unterzeichnung und Genehmigung
 1 Die protokollführende Person bestätigt auf dem Beschlussprotokoll [Fassung vom 9. 2. 2004] mit ihrer
@@ -1602,14 +1604,15 @@ Art. 108
 Inkrafttreten
 Diese Geschäftsordnung tritt auf den 1. Juni 1990 in Kraft.
 Bern, 9. Mai 1989
+
 Im Namen des Grossen Rates
 Der Präsident: Schmidlin
 Der Staatsschreiber: Nuspliger
+
 Anhang
 9.5.1989 GO
 GS 1989/188, in Kraft am 1. 6. 1990
 Änderungen
-
 15.3.1994 GO
 BAG 94–33, in Kraft am 1. 6. 1994
 II.
@@ -1658,3 +1661,6 @@ BAG 05–138, in Kraft am 1. 6. 2006
 BAG 08–46, in Kraft am 1. 1. 2009
 19.1.2009 GO
 BAG 09–87, in Kraft am 1. 6. 2010 bzw. 1. 1. 2011 (Art. 21 und Art. 99)
+
+5.9.2011 GO
+BAG 11–98, in Kraft am 1. 10. 2011
