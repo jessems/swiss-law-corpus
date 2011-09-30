@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.050"
 title: "Verordnung über das Gymnasium"
 lang: "rm"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/47371/rm"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/47373/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8894"
 format: "pdf"
 ---
@@ -54,19 +54,18 @@ las linguas chantunalas.
 3
 Scolaras e scolars che vulan cuntanscher ina maturitad bilingua
 frequentan – ultra da l'instrucziun da lingua en las linguas elegidas per la
-
 1) versiun tenor CR dals 2 da settember 2008; entrà en vigur il 1. d'avust 2009
 2) CUL 1995, 3359
 3) CUL 1995, 3359
 4) CUL 1995, 3359
 
-1-1-2010
+1-1-2012
 
 1
 
 425.050
 
-Ordinaziun davart il gimnasi
+Ordinaziun davart il gimnasi en il chantun Grischun
 maturitad bilingua – almain anc mintgamai dus roms fundamentals en
 questas linguas.
 4
@@ -129,9 +128,9 @@ In depurtament che na cuntenta betg vegn circumscrit cun «na cuntenta
 betg adina» u «blasmabel».
 1
 
-1-1-2010
+1-1-2012
 
-Ordinaziun davart il gimnasi
+Ordinaziun davart il gimnasi en il chantun Grischun
 
 425.050
 
@@ -141,11 +140,11 @@ e la nota 4.
 Art. 10
 1
 Sco basa da calculaziun per la promoziun al gimnasi vegnan duvradas Basa da
-calculaziun, nota
+calculaziun,
 las notas da l'emprim e dal segund attestat.
-da promoziun
+nota da
 2
-La nota da promoziun per rom vegn calculada sco media (betg
+La nota da promoziun per rom vegn calculada sco media (betg promoziun
 arrundada) da la nota da l'emprim e da la nota dal segund attestat.
 Art. 10a 1)
 1
@@ -173,42 +172,31 @@ en quels onns da scola, en ils quals quests roms vegnan instruids.
 En il segund attestat da semester da la sisavla classa dal gimnasi
 (12avel onn da scola) quinta la nota da la lavur da maturitad sco nota da
 promoziun supplementara.
-Art. 11a 4)
-1
-Las scolaras ed ils scolars da la segunda classa gimnasiala absolvan Examen da
-l'examen d'admissiun en la terza classa gimnasiala sco examen da cumparegliaziun
-en la segunda
-cumparegliaziun.
-classa
-2
-La media ch'è vegnida cuntanschida en quest examen e ch'è vegnida
-arrundada sin ina mesa nota fa part da l'attestat sco ulteriura nota da
-promoziun.
+Art.
 
+11a 4)
+
+Art. 12
+Sch'il dubel da la summa da tut las divergenzas da las notas da promoziun Cundiziuns da
+sut 4 n'è – al gimnasi – betg pli gronda che la summa da tut las promoziun
+divergenzas da las notas da promoziun sur 4 e sch'i n'existan betg dapli
+che quatter notas sut 4 (al gimnasi inferiur trais notas sut 4) en il segund
+attestat è la scolara u il scolar promovì.
 1) integraziun tenor CR dals 7 da fanadur 2009; entrà en vigur il 1. d'avust 2009
 2) versiun tenor CR dals 7 da fanadur 2009; entrà en vigur il 1. d'avust 2009
 3) integraziun tenor CR dals 22 da zercladur 2004; entrà en vigur il 1. d'avust 2004
-4) integraziun tenor CR dals 2 da settember 2008; entrà en vigur il 1. d'avust 2009
+4) abolì tenor CR dals 20 da settember 2011; entrà en vigur il 1. d'october 2011
 
-1-1-2010
+1-1-2012
 
 3
 
 425.050
 
-Cundiziuns da
-promoziun
-
 Repetiziun
 
-Ordinaziun davart il gimnasi
+Ordinaziun davart il gimnasi en il chantun Grischun
 
-Art. 12
-Sch'il dubel da la summa da tut las divergenzas da las notas da promoziun
-sut 4 n'è – al gimnasi – betg pli gronda che la summa da tut las
-divergenzas da las notas da promoziun sur 4 e sch'i n'existan betg dapli
-che quatter notas sut 4 (al gimnasi inferiur trais notas sut 4) en il segund
-attestat è la scolara u il scolar promovì.
 Art. 13
 1 1)
 Tgi che na vegn betg promovì duas giadas fin tar la classa finala, vegn
@@ -252,36 +240,38 @@ Las scolaras ed ils scolars ston far sulets u en ina gruppa ina lavur da
 maturitad independenta che correspunda a las disposiziuns dal reglament
 per renconuscher la maturitad 5), che vegn fatga en scrit u cun in
 commentar en scrit e ch'els ston preschentar a bucca.
+2 6)
+En connex cun la lavur da maturitad vegnan giuditgadas las prestaziuns
+prestaziuns en scrit ed a bucca cun ina nota che vegn arrundada sin mesas
+notas.
+3
+… 7)
 1) versiun tenor CR dal 1. da mars 2005; entrà en vigur il 1. da mars 2005
 2) integraziun tenor CR dal 1. da mars 2005; entrà en vigur il 1. da mars 2005
 3) integraziun tenor CR dals 2 da settember 2008; entrà en vigur il 1. d'avust 2009
 4) versiun tenor CR dals 7 da fanadur 2009; entrà en vigur il 1. d'avust 2009
 5) CUL 1995, 3359
+6) versiun tenor CR dals 2 da settember 2008; entrà en vigur il 1. d'avust 2009
+7) versiun tenor CR dals 2 da settember 2008; entrà en vigur il 1. d'avust 2009
 
 4
 
-1-1-2010
+1-1-2012
 
-Ordinaziun davart il gimnasi
+Ordinaziun davart il gimnasi en il chantun Grischun
 
 425.050
 
-2 1)
-
-En connex cun la lavur da maturitad vegnan giuditgadas las prestaziuns
-en scrit ed a bucca cun ina nota che vegn arrundada sin mesas notas.
-3
-… 2)
 Art. 17
 Ils roms da maturitad sa drizzan tenor las disposiziuns dal reglament per Roms da
 maturitad
-renconuscher la maturitad 3) e da questa ordinaziun.
+renconuscher la maturitad 1) e da questa ordinaziun.
 Art. 18
 1
 Examinads en scrit vegnan l'emprima lingua, la segunda lingua Roms d'examen
 naziunala, matematica, il rom d'accent ed in ulteriur rom fundamental che
 na sa cruscha betg cun ils auters roms d'examen en scrit.
-2 4)
+2 2)
 Il tschintgavel rom examinà en scrit vegn fixà da l'uffizi sin proposta
 da la direcziun da la scola e po vegnir terminà en il rom d'in examen
 preliminar da maturitad.
@@ -289,7 +279,7 @@ preliminar da maturitad.
 Examinads a bucca vegnan l'emprima lingua, la segunda lingua
 naziunala, matematica, il rom d'accent ed il rom cumplementar.
 Art. 19
-1 5)
+1 3)
 Per survegliar ils examens numna il departament en emprima lingia Expertas ed
 experts
 expertas ed experts spezialisads.
@@ -303,7 +293,7 @@ ed els pon prender part als examens en scrit.
 4
 Las expertas ed ils experts rapportan en scrit al departament suenter ils
 examens.
-Art. 20 6)
+Art. 20 4)
 1
 Meds d'agid
 A l'examen èn admess meds d'agid.
@@ -311,22 +301,34 @@ A l'examen èn admess meds d'agid.
 L'uffizi determinescha ils meds d'agid ch'èn admess als examens. La
 direcziun da la scola infurmescha las candidatas ed ils candidats
 correspundentamain.
-
-1) versiun tenor CR dals 2 da settember 2008; entrà en vigur il 1. d'avust 2009
+Art. 21
+1
+Durant l'examen en scrit vegnan las candidatas ed ils candidats per regla Realisaziun da
+l'examen
+survegliads da persunas d'instrucziun.
+2
+Las lavurs d'examen en scrit vegnan curregidas e valitadas da las
+persunas d'instrucziun. Avant ils examens a bucca trametta la direcziun da
+la scola las lavurs d'examen curregidas e valitadas a las expertas ed als
+experts.
+1) CUL 1995, 3359
 2) versiun tenor CR dals 2 da settember 2008; entrà en vigur il 1. d'avust 2009
-3) CUL 1995, 3359
-4) versiun tenor CR dals 2 da settember 2008; entrà en vigur il 1. d'avust 2009
-5) versiun tenor CR dals 10 d'avust 2004; entrà en vigur ils 15 d'avust 2004
-6) versiun tenor CR dals 7 da fanadur 2009; entrà en vigur il 1. d'avust 2009
+3) versiun tenor CR dals 10 d'avust 2004; entrà en vigur ils 15 d'avust 2004
+4) versiun tenor CR dals 7 da fanadur 2009; entrà en vigur il 1. d'avust 2009
 
-1-1-2010
+1-1-2012
 
 5
 
 425.050
 
-Realisaziun da
-l'examen
+Ordinaziun davart il gimnasi en il chantun Grischun
+1)A scolas che han pliras classas finalas che vegnan manadas en moda
+parallela ston ils examens en scrit vegnir fatgs sco examens da chasa
+unitars. Per l'examen en scrit dal rom d'accent po l'uffizi permetter
+incumbensas differentas en secturs parzials.
+
+3
 
 Malonestadad
 
@@ -345,30 +347,15 @@ d'examen
 Repetiziun da
 l'examen
 
-Ordinaziun davart il gimnasi
-
-Art. 21
-1
-Durant l'examen en scrit vegnan las candidatas ed ils candidats per regla
-survegliads da persunas d'instrucziun.
-2
-Las lavurs d'examen en scrit vegnan curregidas e valitadas da las
-persunas d'instrucziun. Avant ils examens a bucca trametta la direcziun da
-la scola las lavurs d'examen curregidas e valitadas a las expertas ed als
-experts.
-3 1)
-A scolas che han pliras classas finalas che vegnan manadas en moda
-parallela ston ils examens en scrit vegnir fatgs sco examens da chasa
-unitars. Per l'examen en scrit dal rom d'accent po l'uffizi permetter
-incumbensas differentas en secturs parzials.
 Art. 22
-1
 Il diever da meds d'agid scumandads sco er mintga malonestadad ha per
 consequenza l'exclusiun da l'examen. Examens parzials ch'èn gia vegnids
 fatgs na vegnan betg valitads e l'examen vala sco na reussì.
 2
 Questa disposiziun vegn communitgada verbalmain a las candidatas ed
 als candidats avant il cumenzament da l'examen.
+1
+
 Art. 23
 La decleranza da maturitad vegn fatga sin basa da las prestaziuns durant il
 temp da scola e dals examens da maturitad.
@@ -386,34 +373,34 @@ Art. 27
 1 4)
 Candidatas e candidats che n'han betg reussì l'examen vegnan admess
 ad in segund examen la fin da l'onn da scola che suonda.
+2
+… 5)
+3 6)
+La valitaziun da la lavur da maturitad vegn surpigliada.
+
 1) integraziun tenor CR dals 2 da settember 2008; entrà en vigur il 1. d'avust 2009
 2) CUL 1995, 3359
 3) CUL 1995, 3359
 4) versiun tenor CR dal 1. da mars 2005; entrà en vigur il 1. da mars 2005
+5) versiun tenor CR dals 2 da settember 2008; entrà en vigur il 1. d'avust 2009
+6) versiun tenor CR dals 2 da settember 2008; entrà en vigur il 1. d'avust 2009
 
 6
 
-1-1-2010
+1-1-2012
 
-Ordinaziun davart il gimnasi
-
-2
-
-425.050
-
-… 1)
-La valitaziun da la lavur da maturitad vegn surpigliada.
-
-3 2)
+Ordinaziun davart il gimnasi en il chantun Grischun
 
 Art.
 
-28 3)
+28 1)
 
 Art. 29
-I valan las disposiziuns dal reglament per renconuscher la maturitad 4).
+I valan las disposiziuns dal reglament per renconuscher la maturitad 2).
 
 IV.
+
+425.050
 
 Concepziun da
 l'attestat da
@@ -424,17 +411,15 @@ Disposiziun finala
 Art. 31
 1
 Questa ordinaziun entra en vigur il 1. d'avust 1999.
-2 5)
+2 3)
 L'execuziun da questa ordinaziun è chaussa da l'uffizi.
 
 Entrada en vigur
 
-1) versiun tenor CR dals 2 da settember 2008; entrà en vigur il 1. d'avust 2009
-2) versiun tenor CR dals 2 da settember 2008; entrà en vigur il 1. d'avust 2009
-3) abolì tenor CR dals 10 d'avust 2004; entrà en vigur ils 15 d'avust 2004
-4) CUL 1995, 3359
-5) versiun tenor CR dals 7 da fanadur 2009; entrà en vigur il 1. d'avust 2009
+1) abolì tenor CR dals 10 d'avust 2004; entrà en vigur ils 15 d'avust 2004
+2) CUL 1995, 3359
+3) versiun tenor CR dals 7 da fanadur 2009; entrà en vigur il 1. d'avust 2009
 
-1-1-2010
+1-1-2012
 
 7

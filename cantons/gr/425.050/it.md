@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "425.050"
 title: "Verordnung über das Gymnasium"
 lang: "it"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/47371/it"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/47373/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8894"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ Le allieve e gli allievi che intendono conseguire la maturità bilingue frequent
 2) AGS 1995, 3359
 3) AGS 1995, 3359
 
-1.1.2010
+1.1.2012
 
 1
 
@@ -119,7 +119,7 @@ rispettiva classe prende una relativa decisione.
 Una condotta insoddisfacente è descritta con «non sempre soddisfacente» oppure «riprovevole».
 Art. 9
 Quali punti negativi valgono le differenze tra le note di prestazioni inferiori al 4 rispetto alla nota 4.
-1.1.2010
+1.1.2012
 
 Ordinanza sul liceo (Olic)
 
@@ -157,37 +157,33 @@ latino, negli anni scolastici nei quali queste materie vengono insegnate.
 3 3)
 La nota del lavoro di maturità conta come nota di promozione supplementare nella pagella del secondo semestre della sesta classe del liceo
 (12° anno scolastico).
-Art. 11a 4)
-1
-Le allieve e gli allievi della seconda classe di liceo svolgono l'esame di Esame
-comparativo in
-ammissione alla terza classe di liceo quale esame comparativo.
-seconda classe
-2
-La media ottenuta in questi esami, arrotondata a una mezza nota, viene
-inserita nella pagella quale nota di promozione supplementare.
+Art.
+
+11a 4)
+
 Art. 12
 L'allieva o l'allievo è promosso se al liceo il doppio della somma di tutte Condizioni di
 le note che mancano per arrivare alla nota di promozione del 4 nelle note promozione
 insufficienti sia al massimo uguale alla somma semplice dei punti che
 vanno oltre il 4 nelle altre note di promozione e nella seconda pagella non
+figurino più di quattro note inferiori al 4 (al liceo inferiore tre note
+inferiori al 4).
+
 1) Introduzione giusta DG del 7 luglio 2009; entrata in vigore il 1° agosto 2009
 2) Testo giusta DG del 7 luglio 2009; entrato in vigore il 1° agosto 2009
 3) Introduzione giusta DG del 22 giugno 2004; entra in vigore il 1° agosto 2004
-4) Introduzione giusta DG del 2 settembre 2008; entrata in vigore il 1° agosto
+4) Abrogazione giusta DG del 20 settembre 2011; entrata in vigore il 1° ottobre
 
-2009
-1.1.2010
+2011
+1.1.2012
 
 3
 
 425.050
 
-Ordinanza sul liceo (Olic)
-figurino più di quattro note inferiori al 4 (al liceo inferiore tre note
-inferiori al 4).
-
 Ripetizione
+
+Ordinanza sul liceo (Olic)
 
 Art. 13
 1 1)
@@ -239,7 +235,7 @@ autonomo di una certa importanza, scritto o commentato per iscritto e presentato
 
 4
 
-1.1.2010
+1.1.2012
 
 Ordinanza sul liceo (Olic)
 
@@ -293,7 +289,7 @@ L'Ufficio stabilisce i mezzi ausiliari ammessi durante gli esami. La direzione s
 5) Testo giusta DG del 10 agosto 2004; entra in vigore il 15 agosto 2004
 6) Testo giusta DG del 7 luglio 2009; entrato in vigore il 1° agosto 2009
 
-1.1.2010
+1.1.2012
 
 5
 
@@ -356,7 +352,7 @@ degli esperti nonché delle insegnanti e degli insegnanti esaminanti.
 
 6
 
-1.1.2010
+1.1.2012
 
 Ordinanza sul liceo (Olic)
 
@@ -402,6 +398,6 @@ Entrata in vigore
 5) AGS 1995, 3359
 6) Testo giusta DG del 7 luglio 2009; entrato in vigore il 1° agosto 2009
 
-1.1.2010
+1.1.2012
 
 7
