@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "211.61.1"
 title: "RÈGLEMENT fixant le tarif des émoluments du registre foncier"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/132951/fr"
+version: "2011-10-01"
+source: "https://www.lexfind.ch/tolv/132965/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23683"
 format: "pdf"
 ---
 
-Adopté le 17.12.1993, entrée en vigueur le 01.01.1994 - Etat au 01.09.2009 (en vigueur)
+Adopté le 17.12.1993, entrée en vigueur le 01.01.1994 - Etat au 01.10.2011 (en vigueur)
 
 RÈGLEMENT
 fixant le tarif des émoluments du registre foncier
@@ -59,51 +59,64 @@ des immeubles ayant la plus forte estimation fiscale.
 Le certificat d'héritier, la déclaration écrite ou les avis obligatoires font, en revanche, l'objet d'un émolument distinct par
 district.
 
+211.61.1
 Chapitre II
+
+R. émoluments du registre foncier
 
 Emoluments
 
 Art. 2
-Propriété 1
+Propriété 1, 4
 1
-Il est perçu:
+Il est perçu :
 Fr.
-a. pour toute inscription relative à la propriété (y compris
-succession): 1,5°/oo du prix ou de la valeur fixé dans l'acte, à
-ce défaut, du montant de l'estimation fiscale; la valeur du
-mobilier ou des accessoires n'est pas déduite;
+pour toute inscription relative à la propriété : 1,5°/oo du prix ou
+de la valeur fixé dans l'acte, à ce défaut, du montant de
+l'estimation fiscale ; la valeur du mobilier ou des accessoires
+n'est pas déduite ;
 en cas d'échange, l'émolument est calculé sur l'objet échangé
-ayant la plus grande valeur;
+ayant la plus grande valeur ;
 en cas d'acte portant sur une part, divise ou indivise,
-d'immeuble, l'émolument est proportionnel;
+d'immeuble, l'émolument est proportionnel ;
 minimum pour une opération
-maximum
-b. pour une division ou une réunion d'immeubles, expropriation,
-modification de limite, par parcelle (épurations des servitudes
-comprises);
-c. pour une simple modification du nom ou de la raison sociale
-d'un propriétaire, sans qu'il se produise un transfert;
-d. pour une modification de nature dans l'état descriptif (bâtiment
-exonéré, voir 8e);
-e. pour l'inscription d'un acte constitutif de propriété par étages ou
-d'une copropriété avec règlement d'usage;
-pour l'inscription d'un acte modificatif;
-par feuillet ouvert ou modifié (lot ou quote-part)
-f. pour l'immatriculation d'un droit distinct et permanent :
+100.maximum
+20'000.abis. pour toute inscription relative à une succession (y compris legs
+et partage successoral) ou découlant d'une fusion, d'une scission
+ou d'un transfert de patrimoine au sens de la LFus (à l'exception
+de la transformation), un émolument fixé à 0,75‰ du prix ou de
+la valeur fixé dans l'acte, à ce défaut, du montant de l'estimation
+fiscale
+minimum pour une opération
+100.maximum
+20'000.b.
+pour une division ou une réunion d'immeubles, expropriation,
+50.modification de limite, par parcelle (épurations des servitudes
+comprises) ;
+c.
+pour une simple modification du nom ou de la raison sociale
+50.d'un propriétaire, sans qu'il se produise un transfert ;
+d.
+pour une modification de nature dans l'état descriptif (bâtiment
+50.exonéré, voir 8e) ;
+e.
+pour l'inscription d'un acte constitutif de propriété par étages ou
+200.d'une copropriété avec règlement d'usage ;
+pour l'inscription d'un acte modificatif ;
+100.par feuillet ouvert ou modifié (lot ou quote-part)
+50.f.
+pour l'immatriculation d'un droit distinct et permanent :
 1. de superficie : 1.5°/oo de la valeur du droit (à défaut d'autre
 indication, cette valeur est égale à 20 fois la redevance
 annuelle) ; si un bâtiment est intégré dans le droit de
-superficie, l'émolument de l'article 2, lettre a est ajouté
-selon la valeur du bâtiment;
+superficie, l'émolument de l'article 2, lettre a est ajouté selon
+la valeur du bâtiment ;
 2. de concession ou de source ou autre...
-
-20.50'000.20.20.20.200.100.20.-
-
-100.-
+100.a.
 
 211.61.1
 
-R. émoluments du registre foncier
+Registre foncier, mensuration cadastrale
 
 Art. 3
 Gages immobiliers 1, 2
@@ -182,9 +195,9 @@ g. pour la gestion des utilisateurs Internet (p.e. mutation)
 
 20.20.20.à 200.20.à 200.100,50.50.-
 
-Registre foncier, mensuration cadastrale
-
 211.61.1
+
+R. émoluments du registre foncier
 
 Art. 8
 Exonérations 2
@@ -232,7 +245,7 @@ Tableau des modifications ( RE-RF )
 211.61.1
 
 en vigueur
-Etat au 01.09.2009
+Etat au 01.10.2011
 
 Règlement fixant le tarif des émoluments du registre foncier (RE-RF)
 
@@ -327,15 +340,41 @@ Art.
 7
 
 Alinéa(s)
-1e
 
 En vigueur le
+
+1e
+
+211.61.1-04
+
+modif. en
 
 Etat
 Modification
 Modification
 
+(RA/FAO 30.09.2011)
+
 historique
+historique
+
+ev le 01.10.2011
+
+(RA/FAO 30.09.2011)
+
+bloc le 21.09.2011
+Actes liés
+Art.
+2
+
+Alinéa(s)
+1
+
+En vigueur le
+
+Etat
+Modification
+
 historique
 
 Tableau des commentaires (RE-RF)
@@ -349,6 +388,8 @@ Préambule
 Comm. A :
 
 Art. 8
+
+Actuellement loi du 09.10.2012 sur le registre foncier ( RSV 211.61)
 
 lien vers article
 
