@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.25"
 title: "Reglement über die Entschädigungen an Mitglieder und Beauftragte landeskirchlicher Behörden und Kommissionen"
 lang: "de"
-version: "2007-06-15"
-source: "https://zh.odat.ch/cc/181.25-057.html"
+version: "2011-10-01"
+source: "https://zh.odat.ch/cc/181.25-074.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22696"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -14,11 +14,11 @@ Reglement über die Entschädigungen an Mitglieder und Beauftragte landeskirchli
 
 (vom 20. März 2007)[^1]
 
-Erlassen von der Kirchensynode,
+Die Kirchensynode,
 
-gestützt auf § 3 Ziff. 3 und 4 des Reglements über das Finanzwesen der evangelisch-reformierten Landeskirche des Kantons Zürich (Finanzreglement) vom 26. August 1980[^2], §§ 35–37 der Geschäftsordnung der evangelisch-reformierten Kirchensynode des Kantons Zürich vom 29. November 2005[^3]
+gestützt auf Art. 214 lit. h der Kirchenordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich vom 17. März 2009[^2] und § 65 Abs. 2 der Personalverordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich vom 11. Mai 2010 (PVO)[^3][^4]
 
-und den Regierungsratsbeschluss Nr. 2426 vom 1. Juli 1981 über die Pauschalierung staatlicher Leistungen an die evangelisch-reformierte Landeskirche.
+beschliesst:
 
 # 1. Allgemeines
 
@@ -26,17 +26,18 @@ und den Regierungsratsbeschluss Nr. 2426 vom 1. Juli 1981 über die Pauschalieru
 
 Die Entschädigungen für Sitzungen, Abordnungen, Beauftragungen und Reisekosten betragen, soweit dieses Reglement keine Abweichungen enthält:
 
-- a. Sitzungen:
-  - für eine Ganztagessitzung Fr. 240
-  - für eine Sitzung bis 6 Stunden Fr. 200
-  - für eine Sitzung bis 4 Stunden / Halbtagessitzung Fr. 150
-  - für eine Sitzung bis 2 Stunden Fr. 100
-- b. spezielle Funktionen:
-  - für die Protokollführung durch ein Kommissions- oder Behördenmitglied oder durch aussenstehende Personen, sofern sie nicht Angestellte der Gesamtkirchlichen Dienste der Landeskirche sind, pro Protokoll doppeltes Sitzungsgeld
-  - für die Leitung der Sitzung einschliesslich Vorbereitungsarbeit (nicht bei Subkommissionen) pro Sitzung doppeltes Sitzungsgeld
-- c. Spesen:
-  - für Übernachtung mit Frühstück Fr. 125
-  - als Reiseentschädigung die Reisekosten 2. Klasse für die Benützung öffentlicher Verkehrsmittel
+| a. Sitzungen: |  |
+|---|---|
+| – für eine Ganztagessitzung | Fr. 240 |
+| – für eine Sitzung bis 6 Stunden | Fr. 200 |
+| – für eine Sitzung bis 4 Stunden / Halbtagessitzung | Fr. 150 |
+| – für eine Sitzung bis 2 Stunden b. spezielle Funktionen: | Fr. 100 |
+
+- für die Protokollführung durch ein Kommissions- oder Behördenmitglied oder durch aussenstehende Personen, sofern sie nicht Angestellte der Gesamtkirchlichen Dienste der Landeskirche sind, pro Protokoll doppeltes Sitzungsgeld
+- für die Leitung der Sitzung einschliesslich Vorbereitungsarbeit (nicht bei Subkommissionen) pro Sitzung doppeltes Sitzungsgeld
+  - c. Spesen:
+- für Übernachtung mit Frühstück Fr. 125
+- als Reiseentschädigung die Reisekosten 2. Klasse für die Benützung öffentlicher Verkehrsmittel
 
 ###### § 2 Abrechnungen – a. Grundsatz
 
@@ -110,28 +111,21 @@ Fraktionspräsidentinnen und Fraktionspräsidenten erhalten für ihre Arbeit sow
 
 Mitglieder der landeskirchlichen Rekurskommission erhalten neben den Entschädigungen gemäss § 1:
 
-| – Zulage für die persönliche Vorbereitungsarbeit (Aktenstudium), pro Fall | Fr. 135 |
-|---|---|
-| – Referatsentschädigung | Fr. 440 |
-| – Sitzungsprotokoll und Ausfertigung des Rekursentscheids | Fr. 330 |
+- Zulage für die persönliche Vorbereitungsarbeit (Aktenstudium), pro Fall Fr. 135
+- Referatsentschädigung Fr. 440
+- Sitzungsprotokoll und Ausfertigung des Rekursentscheids Fr. 330
 
 # 4. Kirchenrat
 
-###### § 13 Kirchenratspräsidentin oder -präsident, Kirchenratsschreiberin oder -schreiber
+###### § 13[^4] Mitglieder des Kirchenrates
 
-<sup>1</sup> Die Kirchenratspräsidentin oder der Kirchenratspräsident und die Kirchenratsschreiberin oder der Kirchenratsschreiber beziehen einen Lohn gemäss Vollzugsverordnung zum Personalgesetz[^4].
+<sup>1</sup> Die Mitglieder des Kirchenrates beziehen einen Lohn gemäss § 65 Abs. 1 PVO[^3].
 
-<sup>2</sup> Der Kirchenrat kann für die Abgeltung von Spesen eine Pauschale festlegen.
+<sup>2</sup> Der Lohn des Kirchenratspräsidenten oder der Kirchenratspräsidentin entspricht dem Maximum des oberen Bereichs der Lohnklasse 21, jener der weiteren Mitglieder des Kirchenrates dem Maximum des oberen Bereichs der Lohnklasse 19.
 
-###### § 14 Nebenamtliche Mitglieder
+<sup>3</sup> Der Kirchenrat kann für die Abgeltung von Spesen eine Pauschale festlegen.
 
-<sup>1</sup> Der Kirchenrat regelt die Entschädigung seiner nebenamtlichen Mitglieder. Diese setzt sich zusammen aus einer Sitzungspauschale und einem Lohnanteil gemäss Vollzugsverordnung zum Personalgesetz[^4].
-
-<sup>2</sup> Der Kirchenrat kann für die Abgeltung von Spesen eine Pauschale festlegen.
-
-###### § 15 Kirchenratsvikariat
-
-Staatliche Leistungen für das Kirchenratsvikariat werden dem Konto des Kirchenrates gutgeschrieben.
+§§ 14 und 15.[^5]
 
 ###### § 16 Kirchenrätliche Kommissionen
 
@@ -152,7 +146,7 @@ Die Mitglieder kirchenrätlicher Kommissionen erhalten die Entschädigungen gem�
 
 ###### § 18 b. Auslagenersatz
 
-Ausgewiesene Auslagen, namentlich für Büromaterialien und Telefonspesen, werden auf Grund jährlicher Abrechnungen vergütet.
+Ausgewiesene Auslagen, namentlich für Büromaterialien und Telefonspesen, werden aufgrund jährlicher Abrechnungen vergütet.
 
 ###### § 19 Dekanat, Diakonatskapitelspräsidium
 
@@ -169,6 +163,7 @@ Der Kirchenrat regelt die Entschädigungen und den Auslagenersatz für Dekaninne
 Dieses Reglement tritt auf den 15. Juni 2007 in Kraft und ersetzt das Entschädigungsreglement vom 31. März 1992.
 
 [^1]: OS 62, 110.
-[^2]: LS 181.13.
-[^3]: LS 181.21.
-[^4]: LS 177.111.
+[^2]: LS 181.10.
+[^3]: LS 181.40.
+[^4]: Fassung gemäss B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft seit 1. Oktober 2011.
+[^5]: Aufgehoben durch B vom 14. Juni 2011 (OS 66, 497; ABl 2011, 1834). In Kraft seit 1. Oktober 2011.
