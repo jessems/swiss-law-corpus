@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Verordnung vom 18. Mai 2011 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20111001-de-pdf-a.pdf"
+version: "2011-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20111004/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20111004-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 18. Mai 2011 (Stand am 1. Oktober 2011)
+vom 18. Mai 2011 (Stand am 4. Oktober 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -522,8 +522,9 @@ Massnahmen gegenüber Syrien
 Anhang 217
 (Art. 2 Abs. 1 und 4 Abs. 1)
 
-Natürliche Personen, Unternehmen und Organisationen, gegen
-die sich die Massnahmen nach den Artikeln 2 und 4 richten
+Natürliche Personen, Unternehmen und
+Organisationen, gegen die sich die Massnahmen nach
+den Artikeln 2 und 4 richten
 A. Natürliche Personen
 Name
 (und ggf. Aliasname)
@@ -560,7 +561,7 @@ Ali Mamluk
 4.
 
 Muhammad
-Ibrahim Al- Sha’ar
+Ibrahim Al-Sha’ar
 (alias Mohammad
 Ibrahim Al-Chaar)
 Atej (alias Atef,
@@ -610,9 +611,8 @@ Makhlouf)
 
 17
 
-Fassung gemäss Ziff. I der V des EVD vom 9. Sept. 2011 (AS 2011 4353).
-Bereinigt gemäss Ziff. II der V vom 23. Sept. 2011 (AS 2011 4483) und Ziff. II der V
-vom 30. Sept. 2011, in Kraft seit 1. Okt. 2011 (AS 2011 4515).
+Fassung gemäss Ziff. I der V des EVD vom 30. Sept. 2011, in Kraft seit 4. Okt. 2011
+(AS 2011 4517).
 
 9
 
@@ -846,7 +846,8 @@ Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
 
 27. Qasem Soleimani
-(alias Qasim Soleimany)
+(alias Qasim
+Soleimany)
 
 28. Hossein Taeb (alias
 Taeb, Hassan; alias
@@ -1062,10 +1063,22 @@ Massnahmen gegenüber Syrien
 Name
 (und ggf. Aliasname)
 
+51. Fares Chehabi
+
+52. Emad Ghraiwati
+
+53. Tarif Akhras
+
+54. Issam Anbouba
+
+55. Tayseer Qala
+Awwad
+
+56. Dr. Adnan Hassan
+Mahmoud
+
 Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
-
-51. Fares Chehabi
 
 Funktion bzw. Gründe
 
@@ -1083,12 +1096,14 @@ Präsident von Issam Anbouba Est.
 (Agrarindustrie). Unterstützt das
 syrische Regime in wirtschaftlicher
 Hinsicht.
-
-52. Emad Ghraiwati
-
-53. Tarif Akhras
-
-54. Issam Anbouba
+geboren 1943 in Damaskus Justizminister. Verbindungen zum
+syrischen Regime, unterstützt u.a.
+dessen Politik und Praxis der
+willkürlichen Festnahme und
+Inhaftierung.
+geboren 1966 in Tartus
+Informationsminister. Verbindungen zum syrischen Regime, unterstützt und fördert u.a. dessen
+Informationspolitik.
 
 B. Unternehmen und Organisationen
 Name
@@ -1110,31 +1125,16 @@ Group)
 
 3.
 
-4.
-
-Military Housing
-Establishment
-(alias Milihouse)
-
-5.
-
-Direktion für
-politische Sicherheit
-Direktion für
-allgemeinen Nachrichtendienst
-
-6.
-
 Adresse
 
 Postfach 108, Damaskus
-Tel.: 963 112110059 /
-963 112110043
-Fax: 963 933333149
+Tel.: (+963) 11 2110059,
+(+963) 11 2110043;
+Fax: (+963) 933 333149
 Bagdad-Strasse, Postfach
-8254, Damaskus
-Tel.: 963 112316675
-Fax: 963 112318875
+8254, Damaskus;
+Tel.: (+963) 11 2316675;
+Fax: (+963) 11 2318875;
 Website:
 www.hamshointl.com
 E-Mail:
@@ -1152,32 +1152,41 @@ Kontrolliert von Mohamed
 Hamcho bzw. Hamsho;
 finanziert das Regime.
 
-Unternehmen für öffentliche
-Arbeiten, kontrolliert von Riyad
-Chaliche und dem Verteidigungsministerium; finanziert das
-Regime.
-Unmittelbar an der Repression
-beteiligte staatliche Stelle Syriens.
-Unmittelbar an der Repression
-beteiligte staatliche Stelle Syriens.
-
 15
 
 946.231.172.7
 
 Name
 
-7.
-8.
-9.
+Aussenhandel
 
+Adresse
+
+4.
+
+Military Housing
+Establishment
+(alias Milihouse)
+
+5.
+
+Direktion für
+politische Sicherheit
+Direktion für
+allgemeinen Nachrichtendienst
 Direktion für
 militärischen
 Nachrichtendienst
 Nachrichtendienst
 der Luftwaffe
 Qods-Einheit des
+Teheran (Iran)
 IRGC (alias QudsEinheit)
+
+6.
+7.
+8.
+9.
 
 10. Mada Transport
 
@@ -1188,27 +1197,16 @@ Group
 
 16
 
-Aussenhandel
-
-Adresse
-
-Gründe
-
-Unmittelbar an der Repression
-beteiligte staatliche Stelle Syriens.
-
-Teheran (Iran)
-
 Tochterunternehmen der
-Cham - Holding (Sehanya
-daraa Highway, PO Box
-9525, Tel.: 00 963 11 99
-62)
+Cham – Holding
+(Sehanya daraa Highway,
+PO Box 9525;
+Tel.: (+963) 11 9962
 Tochterunternehmen der
-Cham - Holding (Sehanya
-daraa Highway, PO Box
-9525, Tel.: 00 963 11 99
-62)
+Cham - Holding
+(Sehanya daraa Highway,
+PO Box 9525;
+Tel.: (+963) 11 9962
 Insurance Bldg. Yousef
 Al-azmeh sqr., Damaskus,
 P.O.Box: 2337 Damaskus,
@@ -1222,6 +1220,18 @@ E-Mail-Adresse der Bank
 Publicrelations@reb.sy;
 Website: www.reb.sy
 
+Gründe
+
+Unternehmen für öffentliche
+Arbeiten, kontrolliert von Riyad
+Chaliche und dem Verteidigungsministerium; finanziert das
+Regime.
+Unmittelbar an der Repression
+beteiligte staatliche Stelle Syriens.
+Unmittelbar an der Repression
+beteiligte staatliche Stelle Syriens.
+Unmittelbar an der Repression
+beteiligte staatliche Stelle Syriens.
 Unmittelbar an der Repression
 beteiligte staatliche Stelle Syriens.
 Die Qods- bzw. Quds-Einheit ist
@@ -1249,9 +1259,102 @@ Im staatlichen Eigentum stehende
 Bank, die das Regime finanziell
 unterstützt.
 
+946.231.172.7
+
 Massnahmen gegenüber Syrien
 
+Name
+
+13. Addounia TV (alias
+Dounia TV)
+
+Adresse
+
+Tel.: (+963) 11 5667274,
+(+963) 11 5667271;
+Fax: (+963) 11 5667272;
+Website:
+http://www.addounia.tv
+14. Cham Holding
+Cham Holding, Building
+Daraa Highway, Ashrafiyat Sahnaya Rif Dimashq,
+Syrien, P.O Box 9525.
+Tel.: (+963) 11 9962,
+(+963) 11 66814000,
+(+963) 11 6731044;
+Fax: (+963) 11 673274;
+E-Mail:
+info@chamholding.sy
+www.chamholding.sy
+15. El-Tel Co. (alias El- Anschrift: Dair Ali Jordan
+Tel Middle East
+Highway, P.O. Box 13052,
+Company)
+Damaskus, Syrien.
+Tel.: (+963) 11 2212345;
+Fax: (+963) 11 44694450;
+E-Mail:
+sales@eltelme.com Website: www.eltelme.com
+16. Ramak ConstructiAnschrift: Daa'ra Highons Co.
+way, Damaskus, Syrien;
+Tel.: (+963) 11 6858111;
+Mobiltel.:
+(+963) 933 240231
+17. Souruh Company
+Anschrift: Adra Free Zone
+(alias Soroh Al
+Area Damaskus, Syrien;
+Cham Company)
+Tel.: (+963) 11 5327266;
+Mobiltel:
+(+963) 933 526812,
+(+963) 932 878282;
+Fax: (+963) 11 5316396;
+E-Mail:
+sorohco@gmail.com;
+Website:
+http://sites.google.com/
+site/sorohco
+18. Syriatel
+Thawra Street,
+Ste Building 6. Etage,
+P.O. Box 2900;
+Tel.: (+963) 11 6126270;
+Fax: (+963) 11 23739719
+E-Mail:
+info@syriatel.com.sy;
+Website: http://syriatel.sy/
+
+Gründe
+
+Aufstachelung zur Gewalt gegen
+die Zivilbevölkerung in Syrien.
+
+Unter der Kontrolle von Rami
+Makhlouf; größte Holdinggesellschaft Syriens, zieht Nutzen aus
+dem Regime und unterstützt es.
+
+Herstellung und Lieferung von
+Telekommunikationsausrüstung für
+das Militär.
+
+Bau von Kasernen, Grenzposten
+und anderen Gebäuden für militärische Zwecke.
+Investitionen in örtliche Rüstungsprojekte, Herstellung von Waffenteilen und dazugehörigen Erzeugnissen; zu 100 % im Eigentum von
+Rami Makhlouf.
+
+Unter der Kontrolle von Rami
+Makhlouf; unterstützt das Regime
+finanziell: zahlt im Rahmen seines
+Lizenzvertrags 50 % seines
+Gewinns an die Regierung.
+
+17
+
 946.231.172.7
+
+Aussenhandel
+
 Anhang 318
 (Art. 1a Abs. 1)
 
@@ -1299,13 +1402,7 @@ Naturbitumen, Bitumen aus Erdöl, Mineralteer oder Mineralteerpech
 
 18
 
-Eingefügt durch Ziff. III der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
-(AS 2011 4483).
-
-17
-
-946.231.172.7
-
 18
 
-Aussenhandel
+Eingefügt durch Ziff. III der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
+(AS 2011 4483).

@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Ordinanza del 18 maggio 2011 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20111001-it-pdf-a.pdf"
+version: "2011-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20111004/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20111004-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-del 18 maggio 2011 (Stato 1° ottobre 2011)
+del 18 maggio 2011 (Stato 4 ottobre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -594,14 +594,13 @@ Mohammed Dib
 Zeitoun)
 
 Nato il 20.5.1951 a Damasco;
-passaporto diplomatico n.
-D 000 00 13 00
+passaporto diplomatico
+n. D 000 00 13 00
 
 17
 
-Nuovo testo giusta il n. I dell'O del DFE del 9 set. 2011 (RU 2011 4353). Aggiornato dai
-n. II delle O del 23 set. 2011 (RU 2011 4483) e del 30 set. 2011, in vigore dal 1° ott. 2011
-(RU 2011 4515).
+Nuovo testo giusta il n. I dell'O del DFE del 30 set. 2011, in vigore dal 4 ott. 2011
+(RU 2011 4517).
 
 9
 
@@ -937,7 +936,7 @@ di passaporto/carta d’identità)
 (Jami Jami)
 
 41. Hassan Bin-Ali
-Al- Turkmani
+Al-Turkmani
 42. Muhammad Said
 Bukhaytan
 
@@ -975,7 +974,7 @@ Segretario regionale aggiunto del
 partito socialista arabo Baath dal
 2005; direttore della sicurezza
 nazionale del partito Baath a livello
-regionale 2000-2005. Ex governatore di Hama (1998-2000). Stretto
+regionale 2000–2005. Ex governatore di Hama (1998–2000). Stretto
 collaboratore del presidente Bashar
 Al-Assad e di Maher Al-Assad.
 Alto responsabile del regime nella
@@ -984,7 +983,8 @@ civile.
 Responsabile del massacro di
 Hama nel 1980, è stato richiamato
 a Damasco come consigliere
-speciale del presidente Bashar AlAssad.
+speciale del presidente Bashar
+Al-Assad.
 Brigadiere generale. Capo dipartimento dell’intelligence militare
 siriana a Idlib. Direttamente coinvolto nella repressione e nelle
 violenze perpetrate contro la
@@ -1053,7 +1053,7 @@ nella repressione e nelle violenze
 perpetrate contro la popolazione
 civile in Siria.
 Milizia Shabiha. Collaboratore di
-Maher Al- Assad in ordine alla
+Maher Al-Assad in ordine alla
 milizia shabiha. Direttamente
 coinvolto nella repressione e nelle
 violenze perpetrate contro la
@@ -1078,6 +1078,36 @@ economicamente il regime siriano.
 946.231.172.7
 
 Provvedimenti nei confronti della Siria
+
+Nome (ed eventuali
+pseudonimi)
+
+Informazioni sull’identità
+(data e luogo di nascita, numero
+di passaporto/carta d’identità)
+
+Funzione o motivi
+
+55. Tayseer Qala
+Awwad
+
+data di nascita: 1943;
+luogo di nascita: Damasco
+
+56. Dr. Adnan Hassan
+Mahmoud
+
+data di nascita: 1966;
+luogo di nascita: Tartous
+
+Ministro della giustizia. Associato
+al regime siriano, anche sostenendo
+le politiche e le pratiche
+dell’arresto e della detenzione
+arbitrari del regime.
+Ministro dell’informazione. Associato al regime siriano, anche
+sostenendo e promuovendo la
+politica d’informazione del regime.
 
 B. Imprese e organizzazioni
 Nome
@@ -1122,31 +1152,24 @@ Direzione delle
 informazioni
 dell’aeronautica
 militare
-Forza Qods
-dell’IRGC (alias:
-Forza Quds)
 
 7.
 8.
 
-9.
-
-10. Mada Transport
-
 Indirizzo
 
 Casella postale 108,
-Damasco
-Tel.: 963 112110059 /
-963112110043
-Fax: 963 933333149
+Damasco;
+Tel.: (+963) 11 2110059,
+(+963) 11 2110043;
+Fax: (+963) 933 333149
 Bagdad Street,
 casella postale 8254,
 Damasco;
-Tel.: 963 112316675
-Fax: 963 112318875
+Tel.: (+963) 11 2316675;
+Fax: (+963) 11 2318875;
 Sito Internet:
-www.hamshointl. com
+www.hamshointl.com
 E-mail:
 info@hamshointl.com;
 hamshogroup@yahoo.com
@@ -1171,6 +1194,23 @@ Servizio dello Stato siriano direttamente coinvolto nella repressione.
 Servizio dello Stato siriano direttamente coinvolto nella repressione.
 Servizio dello Stato siriano direttamente coinvolto nella repressione.
 Servizio dello Stato siriano direttamente coinvolto nella repressione.
+
+15
+
+946.231.172.7
+
+9.
+
+Nome
+
+Indirizzo
+
+Motivi
+
+Forza Qods
+dell’IRGC (alias:
+Forza Quds)
+
 Teheran (Iran)
 
 La forza Qods (o Quds) è un
@@ -1184,34 +1224,32 @@ Siria. La forza Qods dell’IRGC ha
 fornito assistenza tecnica, materiale
 e sostegno ai servizi di sicurezza
 siriani nella repressione dei movimenti di protesta civili.
-Filiale della Holding Cham Entità economica che finanzia il
-(Sehanya daraa Highway,
+Entità economica che finanzia il
 regime.
-PO Box 9525, tel: 00 963
-11 99 62)
 
-15
-
-946.231.172.7
-
-Nome
+10. Mada Transport
 
 11. Cham Investment
 Group
 12. Real Estate Bank
 
+13. Addounia TV
+(altrimenti detta
+Dounia TV)
+14. Cham Holding
+
 16
 
 Commercio con l'estero
 
-Indirizzo
-
-Motivi
-
-Filiale della Holding Cham
-(Sehanya daraa Highway,
-PO Box 9525, tel: 00 963
-11 99 62)
+Filiale della Holding
+Cham, Sehanya daraa
+Highway, PO Box 9525;
+Tel.: (+963) 11 9962
+Filiale della Holding
+Cham, Sehanya daraa
+Highway, PO Box 9525;
+Tel.: (+963) 11 9962
 Insurance Bldg. Yousef
 Al-azmeh sqr. Damascus,
 P.O.Box: 2337, Damasco,
@@ -1222,15 +1260,110 @@ Fax: (+963) 11 2237938 e
 2211186;
 E-mail della banca: Publicrelations@reb.sy;
 Sito web: www.reb.sy
+Tel.: (+963) 11 5667274,
+(+963) 11 5667271;
+Fax: (+963) 11 5667272;
+Sito web:
+http://www.addounia.tv
+Cham Holding Building
+Daraa Highway - Ashrafiyat Sahnaya Rif Dimashq,
+Siria, C.P. 9525;
+Tel.: (+963) 11 9962,
+(+963) 11 668 14000,
+(+963) 11 673 1044;
+Fax: (+963) 11 6731274;
+Email:
+info@chamholding.sy
+www.chamholding.sy
 
 Entità economica che finanzia il
 regime.
 Banca di proprietà dello Stato che
 sostiene finanziariamente il regime.
 
-Provvedimenti nei confronti della Siria
+Addounia TV ha istigato alla
+violenza contro la popolazione
+civile della Siria.
+Sotto il controllo di Rami Makhlouf; la maggiore società siriana
+che trae vantaggio dal regime e che
+lo sostiene.
 
 946.231.172.7
+
+Provvedimenti nei confronti della Siria
+
+Nome
+
+15. El-Tel Co. (altrimenti detta El-Tel
+Middle East
+Company)
+
+16. Ramak Constructions Co.
+17. Souruh Company
+(altrimenti detta
+Soroh Al Cham
+Company)
+
+18. Syriatel
+
+Indirizzo
+
+Motivi
+
+Indirizzo: Dair Ali Jordan
+Highway, C.P.3052,
+Damasco, Siria;
+Tel.: (+963) 11 2212345;
+Fax: (+963) 11 44694450;
+Email: sales@eltelme.com
+Sito web:
+www.eltelme.com
+Indirizzo: Daa’ra
+Highway, Damasco, Siria;
+Tel.: (+963) 11 6858111;
+Cell.: (+963) 933 240231
+Indirizzo: Adra Free Zone
+Area Damasco, Siria;
+Tel.: (+963) 11 5327266;
+Cell.: (+963) 933 526812,
+(+963) 932 878282;
+Fax: (+963) 11 5316396;
+Email:
+sorohco@gmail.com Sito
+web:
+http://sites.google.com/
+site/sorohco
+Thawra Street, Ste
+Building, 6 o piano, C.P.
+2900;
+Tel.: (+963) 11 6126270;
+Fax: (+963) 11 23739719;
+Email:
+info@syriatel.com.sy;
+Sito web: http://syriatel.sy/
+
+Produzione e fornitura di apparecchiature di telecomunicazione per
+l’esercito.
+
+Costruzione di caserme, baraccamenti ai posti di frontiera e di altri
+edifici per le esigenze dell’esercito.
+Investimenti in progetti industriali,
+militari locali, fabbricazione di
+pezzi di armamenti e di prodotti
+connessi. Il 100 % della società è di
+proprietà di Rami Makhlouf.
+
+Sotto il controllo di Rami Makhlouf; fonte di finanziamenti per il
+regime: mediante il contratto di
+licenza versa il 50 % dei suoi utili
+al governo.
+
+17
+
+946.231.172.7
+
+Commercio con l'estero
+
 Allegato 318
 (art. 1a cpv. 1)
 
@@ -1278,12 +1411,6 @@ di petrolio, di catrame minerale o di pece di catrame minerale
 
 18
 
-Introdotto dal n. III dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
-
-17
-
-946.231.172.7
-
 18
 
-Commercio con l'estero
+Introdotto dal n. III dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
