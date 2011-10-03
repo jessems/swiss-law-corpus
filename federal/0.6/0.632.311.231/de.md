@@ -4,8 +4,8 @@ sr: "0.632.311.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/685"
 title: "Freihandelsabkommen vom 17. Dezember 2009 zwischen den EFTA-Staaten und der Republik Albanien (mit Anhängen und Prot.)"
 lang: "de"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/685/20101101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-685-20101101-de-pdf-a.pdf"
+version: "2011-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/685/20111004/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-685-20111004-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 15. März 20102
 Schweizerische Ratifikationsurkunde hinterlegt am 15. April 2010
 In Kraft getreten für die Schweiz am 1. November 2010
 
-(Stand am 1. November 2010)
+(Stand am 4. Oktober 2011)
 
 Präambel
 Island, das Fürstentum Liechtenstein, das Königreich Norwegen und
@@ -33,16 +33,16 @@ die Republik Albanien
 andererseits,
 nachfolgend jeder einzelne Staat als «Vertragspartei» und gemeinsam als «die
 Vertragsparteien» bezeichnet:
-in Anerkennung des gemeinsamen Wunsches, die Bande zwischen den EFTAStaaten einerseits und Albanien andererseits durch die Errichtung enger und dauerhafter Beziehungen zu festigen;
+in Anerkennung des gemeinsamen Wunsches, die Bande zwischen den EFTAStaaten einerseits und Albanien andererseits durch die Errichtung enger und dauerhafter Beziehungen zu festigen,
 eingedenk ihrer Absicht, sich am Prozess der wirtschaftlichen Integration innerhalb
 der Region Euro-Mittelmeer aktiv zu beteiligen, und ihre Bereitschaft ausdrückend,
-bei der Suche nach Mitteln und Wegen zur Festigung dieses Prozesses zusammenzuarbeiten;
+bei der Suche nach Mitteln und Wegen zur Festigung dieses Prozesses zusammenzuarbeiten,
 in Bekräftigung ihres Bekenntnisses zur Demokratie, zu den Menschenrechten und
 Grundfreiheiten und zu den politischen und wirtschaftlichen Freiheiten im Einklang
-mit ihren völkerrechtlichen Verpflichtungen, einschliesslich der Charta der Vereinten Nationen3 und der Allgemeinen Erklärung der Menschenrechte;
+mit ihren völkerrechtlichen Verpflichtungen, einschliesslich der Charta der Vereinten Nationen3 und der Allgemeinen Erklärung der Menschenrechte,
 in Bekräftigung ihres Bekenntnisses zu wirtschaftlicher und sozialer Entwicklung,
 dem Schutz von Gesundheit und Sicherheit und zur Einhaltung der grundlegenden
-Rechte der Arbeiter, einschliesslich der Grundsätze der massgeblichen Übereinkommen der Internationalen Arbeitsorganisationen (IAO)4;
+Rechte der Arbeiter, einschliesslich der Grundsätze der massgeblichen Übereinkommen der Internationalen Arbeitsorganisationen (IAO)4,
 
 AS 2010 4805; BBl 2010 479
 1
@@ -60,30 +60,30 @@ SR 0.820.1
 
 Zollbehandlung EFTA
 
-mit dem Ziel, in ihren jeweiligen Hoheitsgebieten neue Beschäftigungsmöglichkeiten zu schaffen und die Gesundheits- und Lebensbedingungen zu verbessern;
+mit dem Ziel, in ihren jeweiligen Hoheitsgebieten neue Beschäftigungsmöglichkeiten zu schaffen und die Gesundheits- und Lebensbedingungen zu verbessern,
 mit dem Wunsch, günstige Voraussetzungen für die Entwicklung und Diversifizierung des gegenseitigen Handels zu schaffen und die handels- und wirtschaftspolitische Zusammenarbeit in Bereichen von gemeinsamem Interesse auf der Grundlage
 der Gleichberechtigung, des beiderseitigen Nutzens, der Nichtdiskriminierung und
-des Völkerrechts zu fördern;
+des Völkerrechts zu fördern,
 entschlossen, auf ihren jeweiligen Rechten und Pflichten aus dem Abkommen von
 Marrakesch zur Errichtung der Welthandelsorganisation5 (nachfolgend als «WTOAbkommen» bezeichnet) und den anderen darunter fallenden Abkommen aufbauend
-das multilaterale Handelssystem zu fördern und zu stärken und damit zur harmonischen Entwicklung und Ausweitung des Welthandels beizutragen;
+das multilaterale Handelssystem zu fördern und zu stärken und damit zur harmonischen Entwicklung und Ausweitung des Welthandels beizutragen,
 in Erwägung, dass keine Bestimmung dieses Abkommens dahingehend ausgelegt
 werden kann, dass sie die Vertragsparteien von ihren Pflichten aus anderen internationalen Verträgen, insbesondere dem Abkommen von Marrakesch zur Errichtung
-der WTO und den anderen darunter fallenden Abkommen, entbindet;
+der WTO und den anderen darunter fallenden Abkommen, entbindet,
 entschlossen, dieses Abkommen mit dem Ziel zu verwirklichen, die Umwelt zu
 erhalten und zu schützen und die Nutzung der natürlichen Ressourcen im Einklang
-mit dem Grundsatz der nachhaltigen Entwicklung sicherzustellen;
+mit dem Grundsatz der nachhaltigen Entwicklung sicherzustellen,
 in Bekräftigung ihres Bekenntnisses zur Rechtsstaatlichkeit, zur Verhinderung und
-Bekämpfung von Korruption in internationalem Handel und internationalen Investitionen und zur Förderung der Grundsätze von Transparenz und guter Regierungsführung;
+Bekämpfung von Korruption in internationalem Handel und internationalen Investitionen und zur Förderung der Grundsätze von Transparenz und guter Regierungsführung,
 in Anerkennung der Bedeutung von verantwortungsvollem Unternehmensverhalten
 und dessen Beitrags zur nachhaltigen Wirtschaftsentwicklung und in Bekräftigung
 ihrer Unterstützung für Bemühungen zur Förderung einschlägiger internationaler
-Normen;
+Normen,
 ihre Bereitschaft bekundend, die Möglichkeiten zur Entwicklung und Vertiefung
 ihrer Wirtschaftsbeziehungen zu prüfen, um sie auf Bereiche auszudehnen, die nicht
-unter dieses Abkommen fallen;
+unter dieses Abkommen fallen,
 überzeugt, dass dieses Abkommen die Wettbewerbsfähigkeit ihrer Unternehmen auf
-den Weltmärkten verbessern und Bedingungen schaffen wird, die für die Wirtschafts-, Handels- und Investitionsbeziehungen zwischen ihnen förderlich sind;
+den Weltmärkten verbessern und Bedingungen schaffen wird, die für die Wirtschafts-, Handels- und Investitionsbeziehungen zwischen ihnen förderlich sind,
 haben zur Erreichung dieser Ziele folgendes Abkommen (nachfolgend als «dieses
 Abkommen» bezeichnet) abgeschlossen:
 
@@ -102,13 +102,11 @@ Art. 1
 
 Ziele
 
-1. Albanien und die EFTA-Staaten errichten mit diesem Abkommen und den
-Zusatzabkommen über den Handel mit landwirtschaftlichen Erzeugnissen, die
-gleichzeitig zwischen Albanien und jedem einzelnen EFTA-Staat abgeschlossen
-werden, eine Freihandelszone, um den Wohlstand und die wirtschaftliche Entwicklung in ihren Hoheitsgebieten zu fördern.
+1. Albanien und die EFTA-Staaten errichten mit diesem Abkommen und den Zusatzabkommen über den Handel mit landwirtschaftlichen Erzeugnissen, die gleichzeitig zwischen Albanien und jedem einzelnen EFTA-Staat abgeschlossen werden,
+eine Freihandelszone, um den Wohlstand und die wirtschaftliche Entwicklung in
+ihren Hoheitsgebieten zu fördern.
 2. Die Ziele dieses Abkommens, das auf den Handelsbeziehungen zwischen marktwirtschaftlich orientierten Ländern und dem Respekt der demokratischen Grundsätze und der Menschenrechte beruht, sind:
-(a) den Warenverkehr im Einklang mit Artikel XXIV des Allgemeinen Zollund Handelsabkommens6 (nachfolgend als «GATT 1994» bezeichnet) zu
-liberalisieren;
+(a) den Warenverkehr im Einklang mit Artikel XXIV des Allgemeinen Zollund Handelsabkommens6 (nachfolgend als «GATT 1994» bezeichnet) zu liberalisieren;
 (b) die gegenseitige Ausweitung von Investitionsmöglichkeiten zwischen den
 Vertragsparteien und die schrittweise Schaffung eines für die Zunahme des
 Dienstleistungshandels förderlichen Rahmens;
@@ -191,8 +189,8 @@ Freihandelsabkommen zwischen den EFTA-Staaten und Albanien
 0.632.311.231
 
 2. Albanien und jeder EFTA-Staat haben bilateral ein Abkommen über den Handel
-mit landwirtschaftlichen Erzeugnissen geschlossen. Diese Abkommen bilden
-Bestandteil der Instrumente zur Errichtung einer Freihandelszone zwischen Albanien und den EFTA-Staaten.
+mit landwirtschaftlichen Erzeugnissen geschlossen. Diese Abkommen bilden Bestandteil der Instrumente zur Errichtung einer Freihandelszone zwischen Albanien
+und den EFTA-Staaten.
 Art. 7
 
 Ursprungsregeln und Methoden der administrativen Zusammenarbeit
@@ -267,8 +265,7 @@ Zur Erleichterung des Handels zwischen Albanien und den EFTA-Staaten und in
 Warenverkehr und die damit verbundenen Dienstleistungen;
 (b) fördern die Vertragsparteien die Zusammenarbeit untereinander, um ihre
 Teilnahme an der Entwicklung und Umsetzung von internationalen Konventionen und Empfehlungen zur Handelserleichterung zu verstärken; und
-(c) arbeiten die Vertragsparteien innerhalb des Gemischten Ausschusses im
-Bereich der Handelserleichterung zusammen.
+(c) arbeiten die Vertragsparteien innerhalb des Gemischten Ausschusses im Bereich der Handelserleichterung zusammen.
 Art. 14
 
 Unterausschuss über Ursprungsregeln, Zollverfahren und
@@ -547,13 +544,11 @@ Art. 25
 
 Dienstleistungshandel
 
-1. Die Vertragsparteien streben in Übereinstimmung mit dem Allgemeinen
-Abkommen über den Handel mit Dienstleistungen25 (nachfolgend als «GATS»
-bezeichnet) und unter Berücksichtigung der laufenden Arbeiten im Rahmen der
-WTO eine schrittweise Liberalisierung und Öffnung ihrer Märkte für den Dienstleistungshandel an.
-2. Gewährt eine Vertragspartei einer Nicht-Partei nach Inkrafttreten dieses
-Abkommens zusätzliche Vorteile für den Zugang zu ihren Dienstleistungsmärkten,
-so bietet sie angemessene Verhandlungsgelegenheit, um diese Vorteile auf Grundlage der Gegenseitigkeit auf eine andere Vertragspartei auszudehnen.
+1. Die Vertragsparteien streben in Übereinstimmung mit dem Allgemeinen Abkommen über den Handel mit Dienstleistungen25 (nachfolgend als «GATS» bezeichnet) und unter Berücksichtigung der laufenden Arbeiten im Rahmen der WTO
+eine schrittweise Liberalisierung und Öffnung ihrer Märkte für den Dienstleistungshandel an.
+2. Gewährt eine Vertragspartei einer Nicht-Partei nach Inkrafttreten dieses Abkommens zusätzliche Vorteile für den Zugang zu ihren Dienstleistungsmärkten, so
+bietet sie angemessene Verhandlungsgelegenheit, um diese Vorteile auf Grundlage
+der Gegenseitigkeit auf eine andere Vertragspartei auszudehnen.
 3. Die Vertragsparteien verpflichten sich, die Absätze 1 und 2 laufend zu prüfen,
 um in Übereinstimmung mit Artikel V GATS ein Abkommen zur Liberalisierung
 des Dienstleistungshandels zwischen ihnen zu schaffen.
@@ -639,9 +634,7 @@ Gemischter Ausschuss
 1. Die Vertragsparteien setzen hiermit den Gemischten Ausschuss Albanien-EFTA
 ein. Er besteht aus Vertretern der Vertragsparteien, die von Ministern oder zu diesem Zweck von diesen delegierten hohen Beamten angeführt werden.
 2. Der Gemischte Ausschuss:
-(a) beaufsichtigt und überprüft die Umsetzung dieses Abkommens unter anderem durch eine Gesamtprüfung der Anwendung der Vorschriften dieses
-Abkommens, unter Beachtung spezifischer Überprüfungsklauseln dieses
-Abkommens;
+(a) beaufsichtigt und überprüft die Umsetzung dieses Abkommens unter anderem durch eine Gesamtprüfung der Anwendung der Vorschriften dieses Abkommens, unter Beachtung spezifischer Überprüfungsklauseln dieses Abkommens;
 (b) prüft die Möglichkeit der Beseitigung weiterer Handelsschranken und anderer den Handel zwischen Albanien und den EFTA-Staaten einschränkenden
 Massnahmen;
 (c) beaufsichtigt die weitere Entwicklung dieses Abkommens;
@@ -679,9 +672,7 @@ das Inkrafttreten solcher Beschlüsse festlegen.
 8. Hat ein Vertreter einer Vertragspartei im Gemischten Ausschluss einen Beschluss
 unter dem Vorbehalt der Erfüllung verfassungsrechtlicher Bestimmungen angenommen, so tritt der Beschluss zum Zeitpunkt in Kraft, an dem die letzte Vertragspartei dem Depositar notifiziert, dass ihre innerstaatlichen Vorschriften erfüllt worden sind, sofern der Beschluss selbst keinen späteren Zeitpunkt bestimmt. Der
 Gemischte Ausschuss kann beschliessen, dass der Beschluss für diejenigen Vertragsparteien in Kraft tritt, die ihre innerstaatlichen Vorschriften erfüllt haben, sofern
-Albanien unter diesen Vertragsparteien ist. Eine Vertragspartei kann einen
-Beschluss des Gemischten Ausschusses bis zu dessen Inkrafttreten für diese Vertragspartei unter Vorbehalt ihrer verfassungsrechtlichen Bestimmungen vorläufig
-anwenden.
+Albanien unter diesen Vertragsparteien ist. Eine Vertragspartei kann einen Beschluss des Gemischten Ausschusses bis zu dessen Inkrafttreten für diese Vertragspartei unter Vorbehalt ihrer verfassungsrechtlichen Bestimmungen vorläufig anwenden.
 
 7. Kapitel: Streitbeilegung
 Art. 32
@@ -737,8 +728,7 @@ noch hat es seinen ständigen Wohnsitz im Hoheitsgebiet einer Vertragspartei. Da
 ernannte Mitglied präsidiert das Schiedsgericht.
 6. Sind nicht innert 60 Tagen nach Erhalt der Notifikation nach Absatz 1 alle drei
 Mitglieder bezeichnet oder ernannt, kann jede Streitpartei den Generalsekretär des
-Ständigen Schiedshofes in Den Haag ersuchen, eine Ernennungsbehörde zu
-bezeichnen.
+Ständigen Schiedshofes in Den Haag ersuchen, eine Ernennungsbehörde zu bezeichnen.
 7. Das Schiedsgericht untersucht die ihm im Antrag auf Einsetzung eines Schiedsgerichts unterbreitete Angelegenheit im Lichte der Bestimmungen dieses Abkommens, angewendet und ausgelegt in Übereinstimmung mit den Auslegungsregeln des
 Völkerrechts. Das Urteil des Schiedsgerichts ist endgültig und für die Streitparteien
 bindend.
@@ -789,14 +779,12 @@ Art. 35
 
 Einhaltung von Verpflichtungen
 
-Die Vertragsparteien treffen zur Einhaltung von Verpflichtungen aus diesem
-Abkommen alle erforderlichen Massnahmen allgemeiner oder besonderer Art.
+Die Vertragsparteien treffen zur Einhaltung von Verpflichtungen aus diesem Abkommen alle erforderlichen Massnahmen allgemeiner oder besonderer Art.
 Art. 36
 
 Anhänge und Protokolle
 
-Die Anhänge und Protokolle zu diesem Abkommen sind einschliesslich ihrer
-Appendizes Bestandteile dieses Abkommens.
+Die Anhänge und Protokolle zu diesem Abkommen sind einschliesslich ihrer Appendizes Bestandteile dieses Abkommens.
 Art. 37
 
 Entwicklungsklausel
@@ -870,10 +858,7 @@ Inkrafttreten
 Übereinstimmung mit den jeweiligen verfassungsrechtlichen Bestimmungen der
 Vertragsparteien. Die Ratifikations-, Annahme- oder Genehmigungsurkunden werden beim Depositar hinterlegt.
 2. Dieses Abkommen tritt am 1. April 2010 für diejenigen Vertragsparteien in
-Kraft, die mindestens zwei Monate vor diesem Zeitpunkt ihre Ratifikations-,
-Annahme- oder Genehmigungsurkunden beim Depositar hinterlegt oder ihm die
-vorläufige Anwendung notifiziert haben, vorausgesetzt, Albanien gehöre zu diesen
-Vertragsparteien.
+Kraft, die mindestens zwei Monate vor diesem Zeitpunkt ihre Ratifikations-, Annahme- oder Genehmigungsurkunden beim Depositar hinterlegt oder ihm die vorläufige Anwendung notifiziert haben, vorausgesetzt, Albanien gehöre zu diesen Vertragsparteien.
 3. Falls dieses Abkommen nicht am 1. April 2010 in Kraft tritt, so tritt es am ersten
 Tag des dritten Monats in Kraft, nachdem Albanien und mindestens ein EFTA-Staat
 ihre Ratifikations-, Annahme- oder Genehmigungsurkunden beim Depositar hinterlegt oder diesem die vorläufige Anwendung notifiziert haben.
@@ -1028,57 +1013,65 @@ Referred to in Paragraph 2 of Article 14 – Mandate of the Sub-Committee on
 rules of origin, customs procedures and trade facilitation
 Referred to in Article 23 – Protection of intellectual property
 Referred to in Subparagraph 1 (b) of Article 6 – Processed agricultural products
-Table 1 of Protocol A
-Tariff concessions by Albania
-Table 2 of Protocol A
-Tariff concessions by EFTA
+Table 1 of Protocol A – Tariff concessions by Albania
+Table 2 of Protocol A – Tariff concessions by EFTA
 Referred to in Article 7 – Concept of «originating products» and methods of
 administrative co-operation
-Appendix 1 to Protocol B
-Introductory notes to the list in Appendix 2
-Appendix 2 to Protocol B
-List of working or processing required to be
-carried out on non-originating materials in order
-that the product manufactured can obtain originating status
-Appendix 3A to Protocol B Specimens of movement Certificate EUR.1 and
+Appendix 1 to Protocol B – Introductory notes to the list in Appendix 2
+Appendix 2 to Protocol B – List of working or processing required to be carried
+out on non-originating materials in order that the product manufactured can
+obtain originating status
+Appendix 3A to Protocol B – Specimens of movement Certificate EUR.1 and
 Application for a Movement Certificate EUR.1
-Appendix 3B to Protocol B Specimens of Movement certificate EUR-MED
-and application for a movement certificate EURMED
-Appendix 4A to Protocol B Text of the invoice declaration
-Appendix 4B to Protocol B Text of the invoice declaration EUR-MED
-Appendix 5 to Protocol B
-List of countries or territories participating in the
-Euro-Mediterranean Partnership based on the
-Barcelona Declaration
+Appendix 3B to Protocol B – Specimens of Movement certificate EUR-MED
+and application for a movement certificate EUR-MED
+Appendix 4A to Protocol B – Text of the invoice declaration
+Appendix 4B to Protocol B – Text of the invoice declaration EUR-MED
+Appendix 5 to Protocol B – List of countries or territories participating in the
+Euro-Mediterranean Partnership based on the Barcelona Declaration
 
-Geltungsbereich am 1. November 2010
+Geltungsbereich am 4. Oktober 201130
 Vertragsstaaten
 
 Ratifikation
 
 Albanien
+Island
 Liechtenstein
+Norwegen
 Schweiz
 
 25. August
+20. Juli
 31. Mai
+26. Mai
 15. April
 
 29
+
+30
 
 22
 
 Inkrafttreten
 
 2010
+2011
 2010
+2011
 2010
 
 1. November 2010
+1. Oktober
+2011
 1. November 2010
+1. August
+2011
 1. November 2010
 
 Diese Dokumente werden weder in der AS noch der SR veröffentlicht. Sie sind nur in
 englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite
 der EFTA unter folgender Adresse:
-http://www.efta.int/legal-texts/free-trade-relations/albania/
+http://www.efta.int/free-trade/free-trade-agreements/albania/
+AS 2010 4826 und 2011 4561. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).

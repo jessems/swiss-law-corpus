@@ -4,8 +4,8 @@ sr: "0.632.311.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/685"
 title: "Accordo di libero scambio del 17 dicembre 2009 tra gli Stati dell'AELS e la Repubblica di Albania (con all. e prot.)"
 lang: "it"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/685/20101101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-685-20101101-it-pdf-a.pdf"
+version: "2011-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/685/20111004/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-685-20111004-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 15 marzo 20102
 Strumento di ratifica depositato dalla Svizzera il 15 aprile 2010
 Entrato in vigore per la Svizzera il 1° novembre 2010
 
-(Stato 1° novembre 2010)
+(Stato 4 ottobre 2011)
 
 Preambolo
 L’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e
@@ -33,17 +33,17 @@ la Repubblica di Albania
 dall’altra,
 qui di seguito denominati singolarmente «Parte» o collettivamente «Parti»:
 riconoscendo il desiderio comune di consolidare i legami tra gli Stati dell’AELS, da
-una parte, e l’Albania, dall’altra, instaurando a tal fine rapporti stretti e duraturi;
+una parte, e l’Albania, dall’altra, instaurando a tal fine rapporti stretti e duraturi,
 richiamando il loro intento di partecipare attivamente al processo euro-mediterraneo
-di integrazione economica ed esprimendo la loro disponibilità a cooperare per cercare modi e mezzi atti a rafforzare questo processo;
+di integrazione economica ed esprimendo la loro disponibilità a cooperare per cercare modi e mezzi atti a rafforzare questo processo,
 riaffermando il loro impegno per la democrazia, i diritti dell’uomo e le libertà fondamentali, e per la libertà politica ed economica, nel rispetto dei loro obblighi di
 diritto internazionale, inclusi lo Statuto delle Nazioni Unite3 e la Dichiarazione
-universale dei diritti dell’uomo;
+universale dei diritti dell’uomo,
 riaffermando il loro impegno per lo sviluppo economico e sociale, la protezione
 della salute e della sicurezza e il rispetto per i diritti fondamentali dei lavoratori,
-inclusi i principi stabiliti nelle relative Convenzioni dell’Organizzazione internazionale del lavoro4 (OIL);
+inclusi i principi stabiliti nelle relative Convenzioni dell’Organizzazione internazionale del lavoro4 (OIL),
 intenzionati a creare nuovi impieghi, migliorare le condizioni di salute e il livello di
-vita nei rispettivi territori;
+vita nei rispettivi territori,
 animati dal desiderio di realizzare condizioni favorevoli allo sviluppo e alla diversificazione dei loro scambi commerciali nonché alla promozione della cooperazione
 RU 2010 4805; FF 2010 393
 1
@@ -63,28 +63,28 @@ Ordinamento tariffale AELS
 
 commerciale ed economica in settori di comune interesse, sulla base dei principi di
 uguaglianza, reciproco vantaggio e non discriminazione e sulla base del diritto
-internazionale;
+internazionale,
 decisi a promuovere e a rafforzare ulteriormente il sistema di scambi multilaterale
 basandosi sui rispettivi diritti e obblighi derivanti dall’Accordo di Marrakech che
 istituisce l’Organizzazione mondiale del commercio5 (in seguito denominato «Accordo sull’OMC») e dagli altri accordi negoziati in questo ambito, contribuendo in
-tal modo allo sviluppo armonioso e all’espansione del commercio mondiale;
+tal modo allo sviluppo armonioso e all’espansione del commercio mondiale,
 considerando che nessuna disposizione del presente Accordo può essere interpretata
 nel senso da esentare le Parti dai loro obblighi derivanti da altri accordi internazionali, e in particolare dall’Accordo di Marrakech che istituisce l’OMC e dagli altri
-accordi negoziati in questo ambito;
+accordi negoziati in questo ambito,
 decisi ad attuare il presente Accordo con l’obiettivo di preservare e proteggere
 l’ambiente e di assicurare un impiego ottimale delle risorse naturali in virtù del
-principio dello sviluppo sostenibile;
+principio dello sviluppo sostenibile,
 affermando il loro impegno per lo stato di diritto, per prevenire e combattere la
 corruzione nel commercio internazionale e negli investimenti e per promuovere i
-principi della trasparenza e del buon governo;
+principi della trasparenza e del buon governo,
 riconoscendo il significato del comportamento societario responsabile e il suo contributo allo sviluppo economico sostenibile e affermando il loro sostegno agli sforzi
-per la promozione di norme internazionali pertinenti;
+per la promozione di norme internazionali pertinenti,
 dichiarandosi disposti a esaminare la possibilità di sviluppare e di approfondire le
 loro relazioni economiche al fine di estenderle a settori non contemplati nel presente
-Accordo;
+Accordo,
 convinti che il presente Accordo migliorerà la competitività delle loro imprese nei
 mercati globali e istituirà condizioni atte a incoraggiare le loro relazioni nei settori
-dell’economia, del commercio e degli investimenti;
+dell’economia, del commercio e degli investimenti,
 hanno deciso, nell’intento di conseguire gli obiettivi sopra elencati, di concludere il
 presente Accordo di libero scambio (in seguito denominato «presente Accordo»):
 
@@ -111,8 +111,7 @@ Acc. con l’Albania
 
 2. Il presente Accordo, che si fonda su relazioni commerciali tra economie di mercato e sul rispetto dei principi democratici e dei diritti umani, si prefigge di:
 (a) liberalizzare gli scambi di merci, conformemente all’articolo XXIV
-dell’Accordo generale sulle tariffe doganali e il commercio6 (in seguito
-denominato «GATT 1994»);
+dell’Accordo generale sulle tariffe doganali e il commercio6 (in seguito denominato «GATT 1994»);
 (b) aumentare reciprocamente le possibilità d’investimento tra le Parti e sviluppare gradualmente un contesto favorevole all’incremento degli scambi di
 servizi;
 (c) prevedere condizioni di concorrenza leale negli scambi tra le Parti e garantire una protezione adeguata ed efficace dei diritti di proprietà intellettuale;
@@ -181,8 +180,7 @@ Campo d’applicazione
 
 1. Il presente capitolo si applica ai seguenti prodotti originari dell’Albania o di uno
 Stato dell’AELS:
-(a) tutti i prodotti contemplati nei capitoli 25–97 del Sistema armonizzato di
-designazione e di codificazione delle merci7 (SA), esclusi i prodotti elencati
+(a) tutti i prodotti contemplati nei capitoli 25–97 del Sistema armonizzato di designazione e di codificazione delle merci7 (SA), esclusi i prodotti elencati
 nell’Allegato I;
 (b) i prodotti agricoli trasformati menzionati nel Protocollo A, nel rispetto delle
 disposizioni previste dallo stesso Protocollo; e
@@ -349,8 +347,7 @@ possano ostacolare gli scambi tra l’Albania e uno Stato dell’AELS:
 (a) gli accordi tra imprese, le decisioni di associazioni di imprese e le pratiche
 concordate tra imprese che hanno lo scopo o l’effetto di impedire, ridurre o
 falsare la concorrenza; e
-(b) lo sfruttamento abusivo da parte di una o più imprese di una posizione
-dominante sulla totalità o su una parte essenziale del territorio di una Parte.
+(b) lo sfruttamento abusivo da parte di una o più imprese di una posizione dominante sulla totalità o su una parte essenziale del territorio di una Parte.
 2. Le disposizioni del paragrafo 1 si applicano alle attività di imprese pubbliche e di
 imprese alle quali le Parti concedono privilegi speciali o esclusivi, a condizione che
 l’applicazione di tali disposizioni non ostacoli, di diritto o di fatto, la realizzazione
@@ -394,11 +391,10 @@ Misure di salvaguardia bilaterali
 1. Se, in seguito alla riduzione o all’eliminazione di dazi doganali in virtù del presente Accordo, un prodotto originario di una Parte è importato nel territorio di
 un’altra Parte in quantità talmente elevate, in termini assoluti o in relazione alla
 produzione nazionale, e in condizioni tali da provocare o minacciare di provocare un
-grave danno all’industria nazionale che produce prodotti simili o direttamente
-concorrenziali nel territorio della Parte importatrice, quest’ultima può adottare
-misure di salvaguardia bilaterali unicamente nelle proporzioni minime richieste per
-prevenire o porre rimedio al danno conformemente alle disposizioni previste nei
-paragrafi 2–10.
+grave danno all’industria nazionale che produce prodotti simili o direttamente concorrenziali nel territorio della Parte importatrice, quest’ultima può adottare misure di
+salvaguardia bilaterali unicamente nelle proporzioni minime richieste per prevenire
+o porre rimedio al danno conformemente alle disposizioni previste nei paragrafi 2–
+10.
 2. Le misure di salvaguardia bilaterali sono adottate soltanto se, in seguito a
 un’inchiesta condotta conformemente alla procedura stabilita dall’Accordo
 dell’OMC sulle misure di salvaguardia21, sia dimostrato chiaramente che l’aumento
@@ -1023,61 +1019,70 @@ Referred to in Paragraph 2 of Article 14 – Mandate of the Sub-Committee on
 rules of origin, customs procedures and trade facilitation
 Referred to in Article 23 – Protection of intellectual property
 Referred to in Subparagraph 1 (b) of Article 6 – Processed agricultural products
-Table 1 of Protocol A
-Tariff concessions by Albania
-Table 2 of Protocol A
-Tariff concessions by EFTA
+Table 1 of Protocol A – Tariff concessions by Albania
+Table 2 of Protocol A – Tariff concessions by EFTA
 Referred to in Article 7 – Concept of «originating products» and methods of
 administrative co-operation
-Appendix 1 to Protocol B
-Introductory notes to the list in Appendix 2
-Appendix 2 to Protocol B
-List of working or processing required to be
-carried out on non-originating materials in order
-that the product manufactured can obtain originating status
-Appendix 3A to Protocol B Specimens of movement Certificate EUR.1 and
+Appendix 1 to Protocol B – Introductory notes to the list in Appendix 2
+Appendix 2 to Protocol B – List of working or processing required to be carried
+out on non-originating materials in order that the product manufactured can
+obtain originating status
+Appendix 3A to Protocol B – Specimens of movement Certificate EUR.1 and
 Application for a Movement Certificate EUR.1
-Appendix 3B to Protocol B Specimens of Movement certificate EUR-MED
-and application for a movement certificate EURMED
-Appendix 4A to Protocol B Text of the invoice declaration
-Appendix 4B to Protocol B Text of the invoice declaration EUR-MED
-Appendix 5 to Protocol B
-List of countries or territories participating in the
-Euro-Mediterranean Partnership based on the
-Barcelona Declaration
+Appendix 3B to Protocol B – Specimens of Movement certificate EUR-MED
+and application for a movement certificate EUR-MED
+Appendix 4A to Protocol B – Text of the invoice declaration
+Appendix 4B to Protocol B – Text of the invoice declaration EUR-MED
+Appendix 5 to Protocol B – List of countries or territories participating in the
+Euro-Mediterranean Partnership based on the Barcelona Declaration
 
-Campo d’applicazione il 1° novembre 2010
+Campo d’applicazione il 4 ottobre 201130
 Stati parte
 
 Ratifica
 
 Albania
+Islanda
 Liechtenstein
+Norvegia
 Svizzera
 
 25 agosto
+20 luglio
 31 maggio
+26 maggio
 15 aprile
 
 29
 
+30
+
 Entrata in vigore
 
 2010
+2011
 2010
+2011
 2010
 
 1° novembre
+1° ottobre
 1° novembre
+1° agosto
 1° novembre
 
 2010
+2011
 2010
+2011
 2010
 
 Questi doc. non sono pubblicati nella RU né nella RS. Sono disponibili solo in inglese e
 possono essere consultati sul sito Internet dell’AELS, all’indirizzo seguente:
-http://www.efta.int/legal-texts/free-trade-relations/albania/
+http://www.efta.int/free-trade/free-trade-agreements/albania/
+RU 2010 4825 e 2011 4561.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 21
 
