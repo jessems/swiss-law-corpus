@@ -4,8 +4,8 @@ sr: "0.632.311.231"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/685"
 title: "Accord de libre-échange du 17 décembre 2009 entre les États de l'AELE et la République d'Albanie (avec annexes et prot.)"
 lang: "fr"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/685/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-685-20101101-fr-pdf-a.pdf"
+version: "2011-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/685/20111004/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-685-20111004-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 15 mars 20102
 Instrument de ratification déposé par la Suisse le 15 avril 2010
 Entré en vigueur pour la Suisse le 1er novembre 2010
 
-(Etat le 1er novembre 2010)
+(Etat le 4 octobre 2011)
 
 Préambule
 L’Islande, la Principauté de Liechtenstein, le Royaume de Norvège,
@@ -183,11 +183,8 @@ Champ d’application
 
 1. Le présent chapitre s’applique aux produits suivants originaires d’un Etat de
 l’AELE ou d’Albanie:
-(a) tous les produits couverts par les chap. 25 à 97 du Système harmonisé de
-désignation et de codification des marchandises7 (SH), à l’exclusion des
-produits énumérés à l’Annexe I;
-(b) les produits agricoles transformés figurant dans le Protocole A, compte
-dûment tenu des arrangements prévus dans ce Protocole; et
+(a) tous les produits couverts par les chap. 25 à 97 du Système harmonisé de désignation et de codification des marchandises7 (SH), à l’exclusion des produits énumérés à l’Annexe I;
+(b) les produits agricoles transformés figurant dans le Protocole A, compte dûment tenu des arrangements prévus dans ce Protocole; et
 (c) le poisson et les autres produits de la mer, selon les dispositions de
 l’Annexe II.
 2. L’Albanie et chaque Etat de l’AELE ont conclu bilatéralement des accords sur le
@@ -219,8 +216,8 @@ Droits de douane
 
 1. Dès l’entrée en vigueur du présent Accord, les Parties abolissent tous les droits de
 douane sur les importations et les exportations des produits originaires d’Albanie ou
-d’un Etat de l’AELE couverts par l’art. 6, al. 1, sauf disposition contraire des
-annexes et protocoles correspondants. Aucun nouveau droit de douane n’est introduit ni aucun droit de douane déjà appliqué dans les échanges commerciaux entre les
+d’un Etat de l’AELE couverts par l’art. 6, al. 1, sauf disposition contraire des annexes et protocoles correspondants. Aucun nouveau droit de douane n’est introduit
+ni aucun droit de douane déjà appliqué dans les échanges commerciaux entre les
 Parties n’est augmenté, sauf disposition contraire de l’art. 1 du Protocole A.
 2. Les droits de douane comprennent tout droit ou taxe, quelle que soit sa nature, y
 compris toute forme de surtaxe ou de surcoût imposé en relation avec l’importation
@@ -285,8 +282,7 @@ Facilitation du commerce
 Conformément aux dispositions prévues à l’Annexe III visant à faciliter le commerce entre l’Albanie et les Etats de l’AELE, les Parties:
 (a) simplifient, dans toute la mesure possible, les procédures pour le commerce
 des marchandises et des services qui leur sont liés;
-(b) encouragent entre elles la coopération dans le but de renforcer leur participation au développement et à la mise en œuvre des conventions et des
-recommandations internationales en matière de facilitation du commerce; et
+(b) encouragent entre elles la coopération dans le but de renforcer leur participation au développement et à la mise en œuvre des conventions et des recommandations internationales en matière de facilitation du commerce; et
 (c) coopèrent à la facilitation du commerce dans le cadre du Comité mixte.
 Art. 14
 
@@ -393,11 +389,9 @@ Art. 20
 
 Mesures de sauvegarde bilatérales
 
-1. Si la réduction ou l’élimination des droits de douane prévues par le présent
-Accord cause un accroissement si important des importations d’un quelconque
-produit originaire d’une Partie sur le territoire d’une autre Partie, en volumes absolus
-ou relativement à la production domestique, et ce dans des conditions telles qu’il
-constitue une cause substantielle ou une menace de préjudice sérieux pour l’industrie
+1. Si la réduction ou l’élimination des droits de douane prévues par le présent Accord cause un accroissement si important des importations d’un quelconque produit
+originaire d’une Partie sur le territoire d’une autre Partie, en volumes absolus ou
+relativement à la production domestique, et ce dans des conditions telles qu’il constitue une cause substantielle ou une menace de préjudice sérieux pour l’industrie
 domestique qui produit ces mêmes marchandises ou des produits directement
 concurrents sur le territoire de la Partie importatrice, celle-ci peut prendre des mesures de sauvegarde bilatérales dans les proportions minimales requises pour remédier
 au préjudice ou pour le prévenir, tout en respectant les conditions fixées aux al. 2 à
@@ -1074,56 +1068,68 @@ Referred to in Paragraph 2 of Article 14 – Mandate of the Sub-Committee on
 rules of origin, customs procedures and trade facilitation
 Referred to in Article 23 – Protection of intellectual property
 Referred to in Subparagraph 1 (b) of Article 6 – Processed agricultural products
-Table 1 of Protocol A
-Tariff concessions by Albania
-Table 2 of Protocol A
-Tariff concessions by EFTA
+Table 1 of Protocol A – Tariff concessions by Albania
+Table 2 of Protocol A – Tariff concessions by EFTA
 Referred to in Article 7 – Concept of «originating products» and methods of
 administrative co-operation
-Appendix 1 to Protocol B
-Introductory notes to the list in Appendix 2
-Appendix 2 to Protocol B
-List of working or processing required to be
-carried out on non-originating materials in order
-that the product manufactured can obtain originating status
-Appendix 3A to Protocol B Specimens of movement Certificate EUR.1 and
+Appendix 1 to Protocol B – Introductory notes to the list in Appendix 2
+Appendix 2 to Protocol B – List of working or processing required to be carried
+out on non-originating materials in order that the product manufactured can
+obtain originating status
+Appendix 3A to Protocol B – Specimens of movement Certificate EUR.1 and
 Application for a Movement Certificate EUR.1
-Appendix 3B to Protocol B Specimens of Movement certificate EUR-MED
-and application for a movement certificate EURMED
-Appendix 4A to Protocol B Text of the invoice declaration
-Appendix 4B to Protocol B Text of the invoice declaration EUR-MED
-Appendix 5 to Protocol B
-List of countries or territories participating in the
-Euro-Mediterranean Partnership based on the
-Barcelona Declaration
+Appendix 3B to Protocol B – Specimens of Movement certificate EUR-MED
+and application for a movement certificate EUR-MED
+Appendix 4A to Protocol B – Text of the invoice declaration
+Appendix 4B to Protocol B – Text of the invoice declaration EUR-MED
+Appendix 5 to Protocol B – List of countries or territories participating in the
+Euro-Mediterranean Partnership based on the Barcelona Declaration
 
-Champ d’application le 1er novembre 2010
+Champ d’application le 4 octobre 201130
 Etats parties
 
 Ratification
 
 Albanie
+Islande
 Liechtenstein
+Norvège
 Suisse
 
 25 août
+20 juillet
 31 mai
+26 mai
 15 avril
 
 29
+
+30
 
 22
 
 Entrée en vigueur
 
 2010
+2011
 2010
+2011
 2010
 
-1er novembre 2010
-1er novembre 2010
-1er novembre 2010
+1er novembre
+1er octobre
+1er novembre
+1er août
+1er novembre
+
+2010
+2011
+2010
+2011
+2010
 
 Ces documents ne sont publiés ni au RO ni au RS. Ils ne sont disponibles qu’en anglais et
 peuvent être consultés sur le site Internet de l’AELE, à l’adresse suivante:
-http://www.efta.int/legal-texts/free-trade-relations/albania/
+www.efta.int/free-trade/free-trade-agreements/albania/
+RO 2010 4826 et 2011 4561. Une version du champ d’application mise à jour est publiée
+sur le site web du DFAE (www.dfae.admin.ch/traites).
