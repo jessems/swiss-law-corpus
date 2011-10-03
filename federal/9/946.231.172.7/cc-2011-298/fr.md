@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Ordonnance du 18 mai 2011 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20111001-fr-pdf-a.pdf"
+version: "2011-10-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20111004/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20111004-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 18 mai 2011 (Etat le 1er octobre 2011)
+du 18 mai 2011 (Etat le 4 octobre 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -412,7 +412,7 @@ f. 2,4,6-trinitrotoluène (TNT).
 RS 514.511
 RS 946.202.1. L’annexe 3 peut être consultée sur le site internet suivant:
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à
-l’exportation > Produits industriels> Bases légales/listes des biens
+l’exportation > Produits industriels > Bases légales et listes des biens
 
 Mesures à l’encontre de la Syrie
 
@@ -535,8 +535,8 @@ Mesures à l’encontre de la Syrie
 Annexe 217
 (art. 2, al. 1 et 4, al. 1)
 
-Personnes physiques, entreprises et entités soumises aux mesures
-prévues aux art. 2 et 4
+Personnes physiques, entreprises et entités soumises
+aux mesures prévues aux art. 2 et 4
 A. Personnes physiques
 Nom (et alias éventuels)
 
@@ -550,7 +550,7 @@ Fonction resp. motifs
 
 Bashar Al-Assad
 
-né le 11.9.1965 à Damas;
+Né le 11.9.1965 à Damas;
 passeport diplomatique
 no D1903
 
@@ -559,7 +559,7 @@ no D1903
 Mahir (ou Maher)
 Al-Assad
 
-né le 8.12.1967;
+Né le 8.12.1967;
 passeport diplomatique
 no 4138
 
@@ -568,7 +568,7 @@ no 4138
 Ali Mamluk
 (ou Mamlouk)
 
-né le 19.2.1946 à Damas;
+Né le 19.2.1946 à Damas;
 passeport diplomatique
 no 983
 
@@ -611,7 +611,7 @@ contre les manifestants.
 Hafiz Makhluf
 (ou Hafez Makhlouf)
 
-né le 2.4.1971 à Damas;
+Né le 2.4.1971 à Damas;
 passeport diplomatique
 no 2246
 
@@ -623,15 +623,14 @@ impliqué dans la répression
 contre les manifestants.
 Colonel dirigeant l’unité de
 Damas au sein de la direction
-des renseignements
-généraux; cousin du président Bashar Al-Assad;
-proche de Mahir Al-Assad;
-impliqué dans la répression
-contre les manifestants.
+des renseignements généraux; cousin du président
+Bashar Al-Assad; proche de
+Mahir Al-Assad; impliqué
+dans la répression contre les
+manifestants.
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 9 sept. 2011 (RO 2011 4353). Mise à
-jour selon le ch. II des O du 23 sept. 2011 (RO 2011 4483) et du 30 sept. 2011, en vigueur
-depuis le 1er oct. 2011 (RO 2011 4515).
+Nouvelle teneur selon le ch. I de l’O du DFE du 30 sept. 2011, en vigueur depuis
+le 4 oct. 2011 (RO 2011 4517).
 
 9
 
@@ -648,7 +647,7 @@ de passeport/carte d’identité)
 7.
 
 Muhammad Dib
-né le 20.5.1951 à Damas;
+Né le 20.5.1951 à Damas;
 Zaytun (ou Mohammed passeport diplomatique
 Dib Zeitoun)
 no D 000 00 13 00
@@ -661,7 +660,7 @@ Amjad Al-Abbas
 
 Rami Makhlouf
 
-né le 10.7.1969 à Damas;
+Né le 10.7.1969 à Damas;
 passeport no 454224
 
 10.
@@ -669,7 +668,7 @@ passeport no 454224
 Abd Al-Fatah
 Qudsiyah
 
-né en 1953 à Hama;
+Né en 1953 à Hama;
 passeport diplomatique
 no D0005788
 
@@ -681,7 +680,7 @@ Jamil Hassan
 
 Rustum Ghazali
 
-né le 3.5.1953 à Deraa;
+Né le 3.5.1953 à Deraa;
 passeport diplomatique
 no D 000 000 887
 
@@ -689,14 +688,14 @@ no D 000 000 887
 
 Fawwaz Al-Assad
 
-né le 18.6.1962 à Kerdala;
+Né le 18.6.1962 à Kerdala;
 passeport no 88238
 
 14.
 
 Munzir Al-Assad
 
-né le 1.3.1961 à Lattaquié;
+Né le 1.3.1961 à Lattaquié;
 passeports no 86449 ou
 no 842781
 
@@ -712,13 +711,13 @@ gouvernorat de Tartous
 
 Hisham Ikhtiyar
 
-né en 1941
+Né en 1941
 
 17.
 
-Faruq Al Shar
+Faruq Al Shar’
 
-né le 10.12.1938
+Né le 10.12.1938
 
 10
 
@@ -740,10 +739,9 @@ contre les manifestants.
 Chef du service de renseignement militaire syrien;
 impliqué dans la répression
 contre la population civile.
-Chef du service de renseignement de l’armée de
-l’air syrienne; impliqué dans
-la répression contre la
-population civile.
+Chef du service de renseignement de l’armée de l’air
+syrienne; impliqué dans la
+répression contre la population civile.
 Chef du service de renseignement militaire pour
 le gouvernorat de Damas;
 impliqué dans la répression
@@ -786,7 +784,7 @@ Fonction resp. motifs
 Muhammad Nasif
 Khayrbik
 
-né le 10.4.1937 ou le
+Né le 10.4.1937 ou le
 20.5.1937 à Hama;
 passeport diplomatique
 no 0002250
@@ -795,7 +793,7 @@ no 0002250
 
 Mohamed Hamcho
 
-né le 20.5.1966;
+Né le 20.5.1966;
 passeport no 002954347
 
 20.
@@ -803,7 +801,7 @@ passeport no 002954347
 Iyad (ou Eyad)
 Makhlouf
 
-né le 21.1.1973 à Damas;
+Né le 21.1.1973 à Damas;
 passeport no 001820740.
 
 21.
@@ -819,7 +817,7 @@ Dawud Rajiha
 Ihab (ou Ehab ou
 Iehab) Makhlouf
 
-né le 21.1.1973 à Damas;
+Né le 21.1.1973 à Damas;
 passeport no 002848852
 
 24.
@@ -951,8 +949,7 @@ Né à Latakia.
 12
 
 Date de naissance: 1963;
-Lieu de naissannce:
-Téhéran, Iran.
+Lieu de naissannce: Téhéran, Iran.
 
 Fonction resp. motifs
 
@@ -1088,8 +1085,8 @@ ministre de la défense,
 envoyé spécial du président
 Bashar Al-Assad.
 
-Date de naissance: 1935, à
-Alep
+Date de naissance: 1935,
+à Alep
 
 13
 
@@ -1138,13 +1135,14 @@ socialiste arabe Baas, de
 2000 à 2005, directeur
 régional du parti Baas pour la
 sécurité nationale. Ancien
-gouverneur de Hama (19982000). Proche associé du
-président Bashar Al-Assad et
-de Maher Al-Assad. Haut
-responsable du régime
-responsable de la répression
-à l’encontre de la population
-civile.
+gouverneur de Hama
+(1998–2000). Proche associé
+du président Bashar
+Al-Assad et de Maher
+Al-Assad. Haut responsable
+du régime responsable de la
+répression à l’encontre de la
+population civile.
 Responsable du massacre de
 Hama en 1980, a été rappelé
 à Damas en qualité de
@@ -1164,12 +1162,11 @@ commises par ceux-ci à
 l’encontre de la population
 civile.
 Général de brigade. Chef de
-section d’Homs des renseignements militaires
-syriens (SMI). Directement
-impliqué dans la répression
-et les violences à l’encontre
-de la population civile à
-Homs.
+section d’Homs des renseignements militaires syriens
+(SMI). Directement impliqué
+dans la répression et les
+violences à l’encontre de la
+population civile à Homs.
 Lieutenant général. Chef
 d’état major adjoint, opérations et formation de l’armée
 syrienne. Directement
@@ -1218,6 +1215,10 @@ Tarif Akhras
 
 Issam Anbouba
 
+55.
+
+Tayseer Qala Awwad
+
 Général de brigade. Chef de
 la section Information du
 directorat des renseignements généraux (GID).
@@ -1257,12 +1258,41 @@ régime syrien.
 Président du Issam Anbouba
 Est. for agro-industry.
 Apporte un soutien économique au régime syrien.
+Date de naissance: 1943;
+Ministre de la justice. Assolieu de naissance: Damas
+cié au régime syrien, dont il a
+notamment soutenu les
+politiques et les pratiques
+d’arrestation et de détention
+arbitraires.
 
 15
 
 946.231.172.7
 
+56.
+
 Commerce extérieur
+
+Nom (et alias éventuels)
+
+Informations d’identification
+(date et lieu de naissance, numéro
+de passeport/carte d’identité)
+
+Fonction resp. motifs
+
+Dr. Adnan Hassan
+Mahmoud
+
+Date de naissance: 1966;
+lieu de naissance: Tartous
+
+Ministre de l’information.
+Associé au régime syrien,
+notamment par le soutien et
+la contribution qu’il a apportés à la politique de
+l’information de celui-ci.
 
 B. Entreprises et entités
 Nom
@@ -1278,24 +1308,48 @@ Investment Fund
 (AMIF) (alias
 Sunduq Al Mashrek
 Al Istithmari)
-Hamcho International (alias Hamsho
-International
+Hamcho International (alias Hamsho International
 Group)
 
 3.
 
+4.
+
+Military Housing
+Establishment
+(alias Milihouse)
+
+5.
+
+Directorat de la
+sécurité politique
+Directorat des
+renseignements
+généraux
+Directorat des
+renseignements
+militaires
+Service des renseignements de
+l’Armée de l’air
+
+6.
+7.
+8.
+
+16
+
 Adresse
 
 P.O. Box 108, Damas
-Tél.: 963 112110059 /
-963 112110043
-Fax: 963 933333149
+Tél.: (+ 963) 11 2110059,
+(+963) 11 2110043
+Fax: +963 93 3333149
 Baghdad Street,
-P.O. Box 8254, Damas
-Tél.: 963 112316675
-Fax: 963 112318875
+P.O. Box 8254, Damas;
+Tél.: (+963) 11 2316675;
+Fax: (+963) 11 2318875;
 Site Internet:
-www.hamshointl. com
+www.hamshointl. com;
 Adresse électronique:
 info@hamshointl.com;
 hamshogroup@yahoo.com
@@ -1312,55 +1366,48 @@ Sous le contrôle de Mohamed
 Hamcho ou Hamsho; source de
 financement pour le régime.
 
-4.
-
-Military Housing
-Establishment
-(alias Milihouse)
-
 Société de travaux publics sous le
 contrôle de Riyad Chaliche et du
 ministère de la défense; source de
 financement pour le régime.
+Service de l’Etat syrien participant
+directement à la répression.
+Service de l’Etat syrien participant
+directement à la répression.
+Service de l’Etat syrien participant
+directement à la répression.
+Service de l’Etat syrien participant
+directement à la répression.
 
-5.
+946.231.172.7
 
-Directorat de la
-sécurité politique
+Mesures à l’encontre de la Syrie
 
-Service de l’Etat syrien participant directement à la répression.
+9.
 
-6.
+Nom
 
-Directorat des
-renseignements
-généraux
-Directorat des
-renseignements
-militaires
-Service des renseignements de
-l’Armée de l’air
+Adresse
+
 Forces Qods du
 Corps des gardiens
 de la révolution
 (IRGC)
 
-Service de l’Etat syrien participant
-directement à la répression.
-
-7.
-8.
-9.
+Teheran (Iran)
 
 10. Mada Transport
 
-16
+11. Cham Investment
+Group
+12. Real Estate Bank
 
-Service de l’Etat syrien participant
-directement à la répression.
-Service de l’Etat syrien participant
-directement à la répression.
-Teheran (Iran)
+13. Addounia TV (alias
+Dounia TV)
+
+14. Cham Holding
+
+Motifs
 
 Les forces Qods sont des forces
 spéciales du Corps des gardiens de
@@ -1375,52 +1422,127 @@ un soutien pour les aider à réprimer
 les mouvements de contestation
 civils.
 Filiale de la Holding Cham Entité économique finançant le
-(Sehanya daraa Highway,
 régime.
-PO Box 9525, tél.: 00 963
-11 99 62)
-
-946.231.172.7
-
-Mesures à l’encontre de la Syrie
-
-Nom
-
-11. Cham Investment
-Group
-12. Real Estate Bank
-
-Adresse
-
-Motifs
-
-Filiale de la Holding Cham
 (Sehanya daraa Highway,
-PO Box 9525, tél.: 00 963
-11 99 62)
+PO Box 9525;
+Tél.: (+963) 11 9962
+Filiale de la Holding Cham Entité économique finançant le
+régime.
+(Sehanya daraa Highway,
+PO Box 9525;
+Tél.: (+963) 11 9962
 Insurance Bldg. Yousef
+Banque d’État apportant un soutien
 Al-azmeh sqr. Damascus,
+financier au régime.
 PO Box: 2337 Damascus,
-Syrian Arab Republic.
+Syrian Arab Republic;
 Tél.: (+963) 11 2456777 et
 2218602;
 Fax: (+963) 11 2237938 et
 2211186;
-Adresse électronique de la
-banque: Publicrelations@reb.sy;
+Adresse électronique
+de la banque:
+Publicrelations@reb.sy;
 Site web: www.reb.sy
-
-Entité économique finançant le
-régime.
-Banque d’Etat apportant un soutien
-financier au régime.
+Addounia TV a incité à la violence
+Tél.: (+963) 11 5667274,
+contre la population civile en Syrie.
+(+963) 11 5667271;
+Fax:+963-11-5667272
+Site web:
+http://www.addounia.tv
+Contrôlée par Rami Makhlouf;
+Cham Holding Building
+Daraa Highway, Ashrafiy- première société holding de Syrie,
+profite des politiques du régime et
+at Sahnaya Rif Dimashq,
+les soutient.
+Syria, P.O Box 9525;
+Tél.: (+963) 11 9962,
+(+963) 11 66814000,
+(+963) 11 6731044;
+Fax: (+963) 11 6731274
+Courriel:
+info@chamholding.sy
+www.chamholding.sy
 
 17
 
 946.231.172.7
 
+Nom
+
 Commerce extérieur
 
+Adresse
+
+15. El-Tel Co. (alias El- Adresse: Dair Ali Jordan
+Tel Middle East
+Highway, P.O. Box 13052,
+Company)
+Damas, Syrie;
+Tél.: (+963) 11 2212345;
+Fax: (+963) 11 44694450;
+Courriel:
+sales@eltelme.com Site
+web: www.eltelme.com
+16. Ramak ConstructiAdresse: Daa’ra Highway,
+ons Co.
+Damas, Syrie;
+Tél.: (+963) 11 6858111;
+Mobile:
+(+963) 933 240231
+17. Souruh Company
+Adresse: Adra Free Zone
+(alias Soroh Al
+Area Damas, Syrie
+Cham Company)
+Tél.: +963 11 5327266;
+Mobile:
+(+963) 933 526812,
+(+963) 932 878282;
+Fax: +963 11 5316396;
+Courriel:
+sorohco@gmail.com;
+Site web:
+http://sites.google.com/
+site/sorohco
+18. Syriatel
+Thawra Street, Ste Building 6ème étage, BP 2900;
+Tél.: (+963) 11 6126270;
+Fax: (+963) 11 23739719;
+Courriel:
+info@syriatel.com.sy;
+Site web: http://syriatel.sy/
+
+18
+
+Motifs
+
+Fabrication et fourniture
+d’appareils de télécommunication
+pour le compte de l’armée.
+
+Construction de casernes militaires,
+de postes-frontières et d’autres
+bâtiments pour les besoins de
+l’armée.
+Investissements dans des projets
+liés à l’industrie militaire nationale,
+fabrication de pièces détachées et
+d’articles connexes destinés à
+l’armement; société détenue à
+100 % par Rami Makhlouf.
+
+Contrôlée par Rami Makhlouf;
+apporte un soutien financier au
+régime; verse 50 % de ses bénéfices au gouvernement par le biais de
+son contrat de licence.
+
+Mesures à l’encontre de la Syrie
+
+946.231.172.7
 Annexe 318
 (art. 1a, al. 1)
 
@@ -1467,7 +1589,13 @@ bitume de pétrole, de goudron minéral ou de brai de goudron minéral
 
 18
 
-18
-
 Introduite par le ch. III de l’O du 23 sept. 2011, en vigueur depuis le 24 sept. 2011
 (RO 2011 4483).
+
+19
+
+946.231.172.7
+
+20
+
+Commerce extérieur
