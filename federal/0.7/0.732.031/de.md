@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Übereinkommen vom 26. Oktober 1979 über den physischen Schutz von Kernmaterial und Kernanlagen (mit Anhängen)"
 lang: "de"
-version: "2009-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20090611/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20090611-de-pdf-a.pdf"
+version: "2011-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20111005/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20111005-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ format: "pdf"
 
 Übereinkommen
 über den physischen Schutz von Kernmaterial
-Abgeschlossen in Wien am 26. Oktober 1979
+Abgeschlossen in Wien am 3. März 1980
 Von der Bundesversammlung genehmigt am 30. September 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Januar 1987
 In Kraft getreten für die Schweiz am 8. Februar 1987
 
-(Stand am 11. Juni 2009)
+(Stand am 5. Oktober 2011)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des Rechts aller Staaten auf Entwicklung und Anwendung der
@@ -615,7 +615,7 @@ als 100 rad/h beträgt.
 
 Physischer Schutz von Kernmaterial
 
-Geltungsbereich am 11. Juni 20093
+Geltungsbereich am 5. Oktober 20113
 Vertragsstaaten
 
 Ratifikation
@@ -635,6 +635,7 @@ Armenien
 Aserbaidschan*
 Australien
 Bahamas
+Bahrain
 Bangladesch
 Belarus*
 Belgien**
@@ -660,7 +661,6 @@ Europäische Atomgemeinschaft
 Fidschi
 Finnland**
 Frankreich* **
-Gabun
 
 12. September 2003 B
 5. März
@@ -681,6 +681,8 @@ Gabun
 22. September 1987
 21. Mai
 2008 B
+10. Mai
+2010 B
 11. Mai
 2005 B
 9. September 1993 N
@@ -734,6 +736,8 @@ Gabun
 1987
 20. Juni
 2008
+9. Juni
+2010
 10. Juni
 2005
 14. Juni
@@ -779,14 +783,11 @@ Gabun
 2008 B
 22. September 1989
 6. September 1991
-19. Februar
-2008 B
 
 6. Oktober
 22. Juni
 22. Oktober
 6. Oktober
-20. März
 
 3
 
@@ -794,10 +795,10 @@ Gabun
 2008
 1989
 1991
-2008
 
+AS 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709 und 2011 4903.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -813,6 +814,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Gabun
 Georgien
 Ghana
 Grenada
@@ -831,6 +833,7 @@ Italien* **
 Jamaika
 Japan
 Jemen
+Jordanien*
 Kambodscha
 Kamerun
 Kanada
@@ -845,6 +848,8 @@ Korea (Süd-)*
 Kroatien
 Kuba*
 Kuwait*
+Laos
+Lesotho
 Lettland
 Libanon
 Libyen
@@ -853,10 +858,9 @@ Litauen
 Luxemburg**
 Madagaskar
 Mali
-Malta
-Marokko
-Marshallinseln
 
+19. Februar
+2008 B
 7. September 2006 B
 16. Oktober
 2002 B
@@ -886,6 +890,7 @@ Marshallinseln
 1988 B
 31. Mai
 2007 B
+7. September 2009 B
 4. August
 2006 B
 29. Juni
@@ -910,6 +915,8 @@ Marshallinseln
 26. September 1997 B
 23. April
 2004 B
+29. September 2010 B
+29. September 2010 B
 6. November 2002 B
 16. Dezember 1997 B
 18. Oktober
@@ -921,13 +928,9 @@ Marshallinseln
 2003 B
 7. Mai
 2002 B
-16. Oktober
-2003 B
-23. August
-2002
-7. Februar
-2003 B
 
+20. März
+2008
 7. Oktober
 2006
 15. November 2002
@@ -959,6 +962,8 @@ Marshallinseln
 27. November 1988
 30. Juni
 2007
+7. Oktober
+2009
 3. September 2006
 29. Juli
 2004
@@ -986,6 +991,9 @@ Marshallinseln
 1997
 23. Mai
 2004
+29. September 2010
+29. Oktober
+2010
 6. Dezember 2002
 15. Januar
 1998
@@ -999,10 +1007,6 @@ Marshallinseln
 27. November 2003
 6. Juni
 2002
-15. November 2003
-22. September 2002
-9. März
-2003
 
 14
 
@@ -1018,6 +1022,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Malta
+Marokko
+Marshallinseln
 Mauretanien
 Mazedonien
 Mexiko
@@ -1033,6 +1040,7 @@ Nicaragua
 Niederlande* **
 Niger
 Nigeria
+Niue
 Norwegen**
 Oman*
 Österreich**
@@ -1057,11 +1065,13 @@ Slowakei
 Slowenien
 Spanien* **
 Südafrika*
-Sudan
-Swasiland
-Tadschikistan
-Tansania
 
+16. Oktober
+2003 B
+23. August
+2002
+7. Februar
+2003 B
 29. Januar
 2008 B
 20. September 1996 N
@@ -1088,6 +1098,8 @@ Tansania
 2004
 4. April
 2007 B
+19. Juni
+2009 B
 15. August
 1985
 11. Juni
@@ -1128,15 +1140,11 @@ Tansania
 1992 N
 6. September 1991
 17. September 2007
-18. Mai
-2000 B
-17. April
-2003 B
-11. Juli
-1996 B
-24. Mai
-2006 B
 
+15. November 2003
+22. September 2002
+9. März
+2003
 28. Februar
 2008
 17. November 1991
@@ -1162,6 +1170,8 @@ Tansania
 18. September 2004
 4. Mai
 2007
+19. Juli
+2009
 8. Februar
 1987
 11. Juli
@@ -1206,14 +1216,6 @@ Tansania
 1991
 17. Oktober
 2007
-17. Juni
-2000
-17. Mai
-2003
-10. August
-1996
-23. Juni
-2006
 
 15
 
@@ -1229,6 +1231,10 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Sudan
+Swasiland
+Tadschikistan
+Tansania
 Togo
 Tonga
 Trinidad und Tobago
@@ -1250,6 +1256,14 @@ Jersey
 Zentralafrikanische Republik
 Zypern*
 
+18. Mai
+2000 B
+17. April
+2003 B
+11. Juli
+1996 B
+24. Mai
+2006 B
 7. Juni
 2006 B
 24. Januar
@@ -1285,6 +1299,14 @@ Zypern*
 23. Juli
 1998 B
 
+17. Juni
+2000
+17. Mai
+2003
+10. August
+1996
+23. Juni
+2006
 7. Juli
 2006
 23. Februar
@@ -1323,12 +1345,15 @@ Zypern*
 22. August
 1998
 
-* Vorbehalte und Erklärungen
-** Einwendungen
+*
+**
 
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit
-Ausnahme jener der Schweiz. Der englische Text kann auf der Internetseite der Internationalen Atomenergie Agentur (IAEA): www.iaea.org eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Vorbehalte und Erklärungen.
+Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen, mit Ausnahme jene der Schweiz werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der
+International Atomic Energy Agency (IAEA) http://ola.iaea.org/OLA/treaties/multi.asp
+eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
+bezogen werden.
 
 Einwendung der Schweiz
 Die schweizerische Regierung hat die Erklärung aufmerksam geprüft, welche die
@@ -1337,16 +1362,15 @@ physischen Schutz von Kernmaterial zu dessen Artikel 2 Absatz 2 abgab.
 Die Bezeichnung einer Stellungnahme, durch die die Rechtswirkung gewisser Vertragsbestimmungen ausgeschlossen oder geändert wird, berührt ihre Eigenschaft als
 Vorbehalt zum Übereinkommen nicht. Die schweizerische Regierung ist der Auffassung, dass die Erklärung der Regierung der Islamischen Republik Pakistan ihrem
 Inhalt nach einen Vorbehalt darstellt.
-Gemäss Völkerrecht sind Vorbehalte, die nicht mit Ziel und Zweck des Vertrags
-vereinbar sind, unzulässig. Nach Ansicht der schweizerischen Regierung lässt dieser
-Vorbehalt Zweifel an der Verpflichtung der Islamischen Republik Pakistan in Bezug
-
 16
 
 Physischer Schutz von Kernmaterial
 
 0.732.031
 
+Gemäss Völkerrecht sind Vorbehalte, die nicht mit Ziel und Zweck des Vertrags
+vereinbar sind, unzulässig. Nach Ansicht der schweizerischen Regierung lässt dieser
+Vorbehalt Zweifel an der Verpflichtung der Islamischen Republik Pakistan in Bezug
 auf Ziel und Zweck des Übereinkommens aufkommen. Die schweizerische Regierung erhebt deshalb Einspruch gegen diesen Vorbehalt.
 Der Einspruch steht dem Inkrafttreten des Übereinkommens zwischen der Schweiz
 und der Islamischen Republik Pakistan nicht entgegen. Das Übereinkommen tritt
