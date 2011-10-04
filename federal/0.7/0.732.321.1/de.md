@@ -4,8 +4,8 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Übereinkommen vom 26. September 1986 über die frühzeitige Benachrichtigung bei nuklearen Unfällen"
 lang: "de"
-version: "2010-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20100414/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20100414-de-pdf-a.pdf"
+version: "2011-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20111005/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20111005-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 3. März 19882
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Mai 1988
 In Kraft getreten für die Schweiz am 1. Juli 1988
 
-(Stand am 14. April 2010)
+(Stand am 5. Oktober 2011)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Bewusstsein, dass in einer Reihe von Staaten nukleare Tätigkeiten durchgeführt
@@ -45,10 +45,6 @@ genannten Anlagen oder Tätigkeiten eines Vertragsstaats oder seiner Hoheitsgewa
 oder Kontrolle unterstehender natürlicher Personen oder anderer Rechtsträger betrifft, bei dem radioaktive Stoffe freigesetzt werden oder werden können und der zu
 einer internationalen grenzüberschreitenden Freisetzung geführt hat oder führen
 kann, die für die Sicherheit eines anderen Staates vor Strahlungsfolgen von Bedeutung sein könnte.
-(2) Die in Absatz 1 genannten Anlagen und Tätigkeiten sind folgende:
-a)
-
-jeder Kernreaktor, unabhängig von seinem Standort;
 
 AS 1988 1360; BBl 1987 III 105
 1
@@ -62,6 +58,11 @@ AS 1988 1359
 0.732.321.1
 
 Energie
+
+(2) Die in Absatz 1 genannten Anlagen und Tätigkeiten sind folgende:
+a)
+
+jeder Kernreaktor, unabhängig von seinem Standort;
 
 b)
 
@@ -389,7 +390,7 @@ Angenommen von der Generalkonferenz der Internationalen Atomenergie-Organisation
 
 Energie
 
-Geltungsbereich am 14. April 2010, Nachtrag4
+Geltungsbereich am 5. Oktober 20114
 Vertragsstaaten
 
 Ratifikation
@@ -412,6 +413,8 @@ Armenien
 24. August
 Australien*
 22. September
+Bahrain
+5. Mai
 Bangladesch*
 7. Januar
 Belarus*
@@ -436,6 +439,8 @@ Dänemark
 26. September
 Deutschland*
 14. September
+Dominikanische Republik
+29. April
 El Salvador*
 26. Januar
 Estland
@@ -451,6 +456,8 @@ Frankreich*
 6. März
 Gabun
 19. Februar
+Georgien
+6. Oktober
 Griechenland
 6. Juni
 Guatemala
@@ -461,14 +468,6 @@ Indonesien*
 12. November
 Irak*
 21. Juli
-Iran*
-9. Oktober
-Irland
-13. September
-Island
-27. September
-Israel*
-25. Mai
 4
 
 8
@@ -482,6 +481,7 @@ Inkrafttreten
 1990 B
 1993 B
 1987
+2011 B
 1988 B
 1987
 1999
@@ -494,6 +494,7 @@ Inkrafttreten
 1991
 1986 U
 1989
+2010 B
 2005 B
 1994 B
 
@@ -510,6 +511,8 @@ Inkrafttreten
 24. September 1993
 23. Oktober
 1987
+4. Juni
+2011
 7. Februar
 1988
 26. Februar
@@ -532,6 +535,8 @@ Inkrafttreten
 1986
 15. Oktober
 1989
+29. Mai
+2010
 26. Februar
 2005
 9. Juni
@@ -547,21 +552,19 @@ Inkrafttreten
 1990 B
 1989
 2008 B
+2010 B
 1991
 1988
 1988
 1993
 1988
-2000
-1991
-1989
-1989
 
 19. November 1990
 6. April
 1989
 20. März
 2008
+5. November 2010
 7. Juli
 1991
 8. September 1988
@@ -570,16 +573,9 @@ Inkrafttreten
 13. Dezember 1993
 21. August
 1988
-9. November 2000
-14. Oktober
-1991
-28. Oktober
-1989
-25. Juni
-1989
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (http://www.eda.admin.ch/vertraege).
+AS 1988 1367, 1989 398, 1990 1622, 1991 2218, 2005 1849, 2007 3595, 2010 1629 und
+2012 383. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.732.321.1
 
@@ -593,11 +589,16 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Iran*
+Irland
+Island
+Israel*
 Italien*
 Japan
 Jordanien
 Kamerun
 Kanada
+Kasachstan
 Katar
 Kolumbien
 Korea (Süd-)
@@ -631,17 +632,17 @@ Oman
 Österreich
 Pakistan*
 Panama
-Peru*
-Philippinen
-Polen
-Portugal
-Rumänien*
 
+9. Oktober
+13. September
+27. September
+25. Mai
 8. Februar
 9. Juni
 11. Dezember
 17. Januar
 18. Januar
+10. März
 4. November
 28. März
 8. Juni
@@ -675,19 +676,19 @@ Rumänien*
 18. Februar
 11. September
 1. April
-17. Juli
-5. Mai
-24. März
-30. April
-12. Juni
 
 Inkrafttreten
 
+2000
+1991
+1989
+1989
 1990
 1987
 1987
 2006
 1990
+2010 B
 2005 B
 2003 B
 1990 B
@@ -721,12 +722,14 @@ Inkrafttreten
 1988
 1989 B
 1999
-1995 B
-1997 B
-1988
-1993
-1990 B
 
+9. November 2000
+14. Oktober
+1991
+28. Oktober
+1989
+25. Juni
+1989
 11. März
 1990
 10. Juli
@@ -737,6 +740,8 @@ Inkrafttreten
 2006
 18. Februar
 1990
+9. April
+2010
 4. Dezember 2005
 28. April
 2003
@@ -794,16 +799,6 @@ Inkrafttreten
 1989
 2. Mai
 1999
-17. August
-1995
-5. Juni
-1997
-24. April
-1988
-31. Mai
-1993
-13. Juli
-1990
 9
 
 0.732.321.1
@@ -818,6 +813,11 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
+Peru*
+Philippinen
+Polen
+Portugal
+Rumänien*
 Russland*
 Saudi-Arabien*
 Schweden
@@ -831,6 +831,7 @@ Spanien*
 Sri Lanka*
 St. Vincent und die Grenadinen
 Südafrika*
+Tadschikistan
 Tansania
 Thailand*
 Tschechische Republik
@@ -849,6 +850,11 @@ Weltorganisation für
 Meteorologie (WMO)*
 Zypern
 
+17. Juli
+5. Mai
+24. März
+30. April
+12. Juni
 23. Dezember
 3. November
 27. Februar
@@ -862,6 +868,7 @@ Zypern
 11. Januar
 18. September
 10. August
+1. September
 27. Januar
 21. März
 24. März
@@ -875,6 +882,11 @@ Zypern
 9. Februar
 29. September
 
+1995 B
+1997 B
+1988
+1993
+1990 B
 1968
 1989 B
 1987
@@ -888,6 +900,7 @@ Zypern
 1991 B
 2001 B
 1987
+2011 B
 2005 B
 1989
 1993 N
@@ -901,6 +914,16 @@ Zypern
 1990
 1987 B
 
+17. August
+1995
+5. Juni
+1997
+24. April
+1988
+31. Mai
+1993
+13. Juli
+1990
 24. Januar
 1987
 4. Dezember 1989
@@ -925,6 +948,8 @@ Zypern
 19. Oktober
 2001
 10. September 1987
+1. Oktober
+2011
 26. Februar
 2005
 21. April
@@ -976,4 +1001,5 @@ Inkrafttreten
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Der englische
 Text kann auf der Internetseite der Internationalen Atomenergie Agentur (IAEA):
-www.iaea.org (http://ola.iaea.org/OLA) eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+http://ola.iaea.org/OLA eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
