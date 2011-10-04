@@ -4,8 +4,8 @@ sr: "0.732.031"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/505_505_505"
 title: "Convention du 26 octobre 1979 sur la protection physique des matières nucléaires et des installations nucléaires (avec annexes)"
 lang: "fr"
-version: "2009-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20090611/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20090611-fr-pdf-a.pdf"
+version: "2011-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/505_505_505/20111005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-505_505_505-20111005-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 30 septembre 19861
 Instrument de ratification déposé par la Suisse le 9 janvier 1987
 Entrée en vigueur pour la Suisse le 8 février 1987
 
-(Etat le 11 juin 2009)
+(Etat le 5 octobre 2011)
 
 Les Etats parties à la présente Convention,
 reconnaissant le droit de tous les Etats à développer les applications de l’énergie
@@ -100,7 +100,7 @@ transport nucléaire international conformément aux niveaux énoncés à l’an
 
 2
 
-Protection physique des matières nucléaires – Conv.
+Protection physique des matières nucléaires. Conv.
 
 0.732.031
 
@@ -203,7 +203,7 @@ e)
 
 La menace:
 
-Protection physique des matières nucléaires – Conv.
+Protection physique des matières nucléaires. Conv.
 
 i)
 ii)
@@ -299,7 +299,7 @@ judiciaire en matière pénale.
 
 6
 
-Protection physique des matières nucléaires – Conv.
+Protection physique des matières nucléaires. Conv.
 
 0.732.031
 
@@ -389,7 +389,7 @@ d’acceptation ou d’approbation.
 
 8
 
-Protection physique des matières nucléaires – Conv.
+Protection physique des matières nucléaires. Conv.
 
 0.732.031
 
@@ -464,7 +464,7 @@ ouverte à la signature à Vienne et à New York le 3 mars 1980.
 
 10
 
-Protection physique des matières nucléaires – Conv.
+Protection physique des matières nucléaires. Conv.
 
 0.732.031
 Annexe I
@@ -636,9 +636,9 @@ rads/h à 1 mètre de distance sans écran.
 
 0.732.031
 
-Protection physique des matières nucléaires – Conv.
+Protection physique des matières nucléaires. Conv.
 
-Champ d’application le 11 juin 20092
+Champ d’application le 5 octobre 20112
 Etats parties
 
 Ratification
@@ -660,6 +660,7 @@ Australie
 Autriche**
 Azerbaïdjan*
 Bahamas
+Bahreïn
 Bangladesh
 Bélarus*
 Belgique**
@@ -683,7 +684,6 @@ de l’énergie atomique
 Comores
 Congo (Kinshasa)
 Corée (Sud)*
-Costa Rica
 
 12 septembre
 17 septembre
@@ -699,6 +699,7 @@ Costa Rica
 22 décembre
 19 janvier
 21 mai
+10 mai
 11 mai
 9 septembre
 6 septembre
@@ -731,6 +732,7 @@ Costa Rica
 1988
 2004 A
 2008 A
+2010 A
 2005 A
 1993 S
 1991
@@ -763,6 +765,7 @@ Costa Rica
 21 janvier
 18 février
 20 juin
+9 juin
 10 juin
 14 juin
 6 octobre
@@ -795,6 +798,7 @@ Costa Rica
 1989
 2004
 2008
+2010
 2005
 1993
 1991
@@ -817,32 +821,29 @@ Costa Rica
 18 mai
 21 septembre
 7 avril
-2 mai
 
 1991
 2007 A
 2004 A
 1982
-2003 A
 
 6 octobre
 17 juin
 21 octobre
 8 février
-1er juin
 
 1991
 2007
 2004
 1987
-2003
 
 2
 
 Entrée en vigueur
 
+RO 2005 1225, 2007 3933 5429, 2008 4493, 2009 3709 et 2011 4903.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 13
 
@@ -857,6 +858,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Costa Rica
 Croatie
 Cuba*
 Danemark*
@@ -892,16 +894,16 @@ Israël*
 Italie* **
 Jamaïque
 Japon
+Jordanie*
 Kazakhstan
 Kenya
 Koweït*
+Laos
+Lesotho
 Lettonie
 Liban
-Libye
-Liechtenstein
-Lituanie
-Luxembourg**
 
+2 mai
 29 septembre
 26 septembre
 6 septembre
@@ -937,20 +939,20 @@ Luxembourg**
 6 septembre
 16 août
 28 octobre
+7 septembre
 2 septembre
 11 février
 23 avril
+29 septembre
+29 septembre
 6 novembre
 16 décembre
-18 octobre
-25 novembre
-7 décembre
-6 septembre
 
 14
 
 Entrée en vigueur
 
+2003 A
 1992 S
 1997 A
 1991
@@ -986,16 +988,16 @@ Entrée en vigueur
 1991
 2005 A
 1988 A
+2009 A
 2005 A
 2002 A
 2004 A
+2010 A
+2010 A
 2002 A
 1997 A
-2000 A
-1986
-1993 A
-1991
 
+1er juin
 8 octobre
 26 octobre
 6 octobre
@@ -1031,16 +1033,16 @@ Entrée en vigueur
 6 octobre
 15 septembre
 27 novembre
+7 octobre
 2 octobre
 13 mars
 23 mai
+29 septembre
+29 octobre
 6 décembre
 15 janvier
-17 novembre
-8 février
-6 janvier
-6 octobre
 
+2003
 1991
 1997
 1991
@@ -1076,19 +1078,18 @@ Entrée en vigueur
 1991
 2005
 1988
+2009
 2005
 2002
 2004
+2010
+2010
 2002
 1998
-2000
-1987
-1994
-1991
 
 0.732.031
 
-Protection physique des matières nucléaires – Conv.
+Protection physique des matières nucléaires. Conv.
 
 Etats parties
 
@@ -1097,6 +1098,10 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Libye
+Liechtenstein
+Lituanie
+Luxembourg**
 Macédoine
 Madagascar
 Mali
@@ -1114,6 +1119,7 @@ Nauru
 Nicaragua
 Niger
 Nigéria
+Nioué
 Norvège**
 Nouvelle-Zélande
 Oman*
@@ -1136,12 +1142,11 @@ Roumanie*
 Royaume-Uni* **
 Guernesey
 Ile de Man
-Jersey
-Russie*
-Saint-Kitts-et-Nevis
-Sénégal
-Serbie
 
+18 octobre
+25 novembre
+7 décembre
+6 septembre
 20 septembre
 28 octobre
 7 mai
@@ -1159,6 +1164,7 @@ Serbie
 10 décembre
 19 août
 4 avril
+19 juin
 15 août
 19 décembre
 11 juin
@@ -1181,14 +1187,13 @@ Serbie
 6 septembre
 11 décembre
 11 décembre
-11 décembre
-25 mai
-29 août
-3 novembre
-5 février
 
 Entrée en vigueur
 
+2000 A
+1986
+1993 A
+1991
 1996 S
 2003 A
 2002 A
@@ -1206,6 +1211,7 @@ Entrée en vigueur
 2004 A
 2004
 2007 A
+2009 A
 1985
 2003 A
 2003 A
@@ -1228,12 +1234,14 @@ Entrée en vigueur
 1991
 1991
 1991
-1991
-1983
-2008 A
-2003 A
-2002 S
 
+17 novembre 2000
+8 février
+1987
+6 janvier
+1994
+6 octobre
+1991
 17 novembre 1991
 27 novembre 2003
 6 juin
@@ -1260,6 +1268,8 @@ Entrée en vigueur
 18 septembre 2004
 4 mai
 2007
+19 juillet
+2009
 8 février
 1987
 18 janvier
@@ -1303,14 +1313,6 @@ Entrée en vigueur
 1991
 6 octobre
 1991
-6 octobre
-1991
-8 février
-1987
-28 septembre 2008
-3 décembre 2003
-27 avril
-1992
 15
 
 0.732.031
@@ -1324,6 +1326,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Jersey
+Russie*
+Saint-Kitts-et-Nevis
+Sénégal
+Serbie
 Seychelles
 Slovaquie
 Slovénie
@@ -1343,6 +1350,11 @@ Ukraine
 Uruguay
 Yémen
 
+11 décembre
+25 mai
+29 août
+3 novembre
+5 février
 13 août
 10 février
 7 juillet
@@ -1367,6 +1379,11 @@ Yémen
 
 Entrée en vigueur
 
+1991
+1983
+2008 A
+2003 A
+2002 S
 2003 A
 1993 S
 1992 S
@@ -1386,6 +1403,11 @@ Entrée en vigueur
 2003 A
 2007 A
 
+6 octobre
+8 février
+28 septembre
+3 décembre
+27 avril
 12 septembre
 1er janvier
 25 juin
@@ -1405,6 +1427,11 @@ Entrée en vigueur
 23 novembre
 30 juin
 
+1991
+1987
+2008
+2003
+1992
 2003
 1993
 1991
@@ -1426,13 +1453,13 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Objections.
-Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas
-publiées au RO. Le texte en anglais peut être consulté à l’adresse du site Internet de
-l’Agence internationale de l’énergie atomique (AIEA): www.iaea.org ou obtenus à la
-Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+Les réserves, déclarations et objections, à l’exception de celle de la Suisse, ne sont pas
+publiées au RO. Les textes en anglais pourront être consultés à l’adresse du site Internet
+de l’Agence internationale de l’énergie atomique (AIEA)
+http://ola.iaea.org/OLA/treaties/multi.asp ou obtenus à la Direction du droit international
+public (DDIP), Section des traités internationaux, 3003 Berne.
 
-Objections de la Suisse
+Objection de la Suisse
 Le Gouvernement suisse a examiné attentivement la déclaration faite par le Gouvernement de la République islamique du Pakistan lors de son adhésion à la Convention
 sur la protection physique des matières nucléaires en ce qui concerne l’art. 2, par. 2
 de ladite convention.
@@ -1441,15 +1468,15 @@ certaines dispositions d’un traité n’est pas ce qui détermine s’il s’a
 réserve au traité.
 Le Gouvernement suisse estime que la déclaration faite par le Gouvernement de la
 République islamique du Pakistan constitue en substance une réserve.
-En vertu du droit international, une réserve incompatible avec l’objet et le but du
-traité n’est pas autorisée. Le Gouvernement suisse est d’avis que la réserve susmentionnée fait naître des doutes quant à l’attachement de la République islamique du
-Pakistan à l’objet et au but de la Convention.
 16
 
-Protection physique des matières nucléaires – Conv.
+Protection physique des matières nucléaires. Conv.
 
 0.732.031
 
+En vertu du droit international, une réserve incompatible avec l’objet et le but du
+traité n’est pas autorisée. Le Gouvernement suisse est d’avis que la réserve susmentionnée fait naître des doutes quant à l’attachement de la République islamique du
+Pakistan à l’objet et au but de la Convention.
 Le Gouvernement suisse élève donc une objection contre cette réserve.
 Cette objection n’empêche pas l’entrée en vigueur de la Convention entre la Suisse
 et la République islamique du Pakistan. Celle-ci entrera donc en vigueur intégralement entre les deux Etats, sans que la République islamique du Pakistan puisse se
