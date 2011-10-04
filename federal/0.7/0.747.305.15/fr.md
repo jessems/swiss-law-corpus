@@ -4,8 +4,8 @@ sr: "0.747.305.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/416"
 title: "Convention des Nations Unies du 10 décembre 1982 sur le droit de la mer (avec annexes)"
 lang: "fr"
-version: "2009-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20090531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-416-20090531-fr-pdf-a.pdf"
+version: "2011-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20111005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-416-20111005-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 19 décembre 20081
 Instrument de ratification déposé par la Suisse le 1er mai 2009
 Entrée en vigueur pour la Suisse le 31 mai 2009
 
-(Etat le 31 mai 2009)
+(Etat le 5 octobre 2011)
 
 Les Etats Parties à la Convention,
 animés du désir de régler, dans un esprit de compréhension et de coopération
@@ -10369,7 +10369,7 @@ dénonciation prend effet immédiatement.
 
 Convention des Nations Unies sur le droit de la mer
 
-Champ d’application le 25 mai 20096
+Champ d’application le 5 octobre 20116
 Etats parties
 
 Ratification
@@ -10409,12 +10409,12 @@ Cap-Vert*
 Chili*
 Chine*
 Chypre
-Communauté européenne
-(CE/UE/CEE)*
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)*
+Costa Rica*
+Côte d’Ivoire
 
 23 décembre
 23 juin
@@ -10448,6 +10448,16 @@ Corée (Sud)*
 25 août
 7 juin
 12 décembre
+21 juin
+9 juillet
+17 février
+29 janvier
+21 septembre
+26 mars
+
+6
+
+Entrée en vigueur
 
 1997
 2003 A
@@ -10481,6 +10491,12 @@ Corée (Sud)*
 1997
 1996
 1988
+1994
+2008
+1989
+1996
+1992
+1984
 
 22 janvier
 23 juillet
@@ -10514,6 +10530,12 @@ Corée (Sud)*
 24 septembre
 7 juillet
 16 novembre
+16 novembre
+8 août
+16 novembre
+28 février
+16 novembre
+16 novembre
 
 1998
 2003
@@ -10547,37 +10569,16 @@ Corée (Sud)*
 1997
 1996
 1994
-
-1er avril
-21 juin
-9 juillet
-17 février
-29 janvier
-
-1998
-1994
-2008
-1989
-1996
-
-1er mai
-16 novembre
-8 août
-16 novembre
-28 février
-
-1998
 1994
 2008
 1994
 1996
+1994
+1994
 
-6
-
-Entrée en vigueur
-
+RO 2009 3397, 2011 4625.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(/www.dfae.admin.ch/traites).
 
 189
 
@@ -10592,8 +10593,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Costa Rica*
-Côte d’Ivoire
 Croatie*
 Cuba*
 Danemark*
@@ -10608,7 +10607,7 @@ France*
 Gabon*
 Gambie
 Géorgie
-Ghana
+Ghana*
 Grèce
 Grenade
 Guatemala*
@@ -10616,6 +10615,7 @@ Guinée
 Guinée équatoriale*
 Guinée-Bissau*
 Guyana
+Haïti
 Honduras*
 Hongrie*
 Iles Cook
@@ -10635,9 +10635,8 @@ Kiribati*
 Koweït
 Laos
 Lesotho
+Lettonie*
 
-21 septembre
-26 mars
 5 avril
 15 août
 16 novembre
@@ -10660,6 +10659,7 @@ Lesotho
 21 juillet
 25 août
 16 novembre
+31 juillet
 5 octobre
 5 février
 15 février
@@ -10679,13 +10679,12 @@ Lesotho
 2 mai
 5 juin
 31 mai
+23 décembre
 
 190
 
 Entrée en vigueur
 
-1992
-1984
 1995 S
 1984
 2004
@@ -10708,6 +10707,7 @@ Entrée en vigueur
 1997
 1986
 1993
+1996
 1993
 2002
 1995
@@ -10727,9 +10727,8 @@ Entrée en vigueur
 1986
 1998
 2007
+2004 A
 
-16 novembre
-16 novembre
 16 novembre
 16 novembre
 16 décembre
@@ -10752,6 +10751,7 @@ Entrée en vigueur
 20 août
 16 novembre
 16 novembre
+30 août
 16 novembre
 7 mars
 17 mars
@@ -10771,9 +10771,8 @@ Entrée en vigueur
 16 novembre
 5 juillet
 30 juin
+22 janvier
 
-1994
-1994
 1994
 1994
 2004
@@ -10796,6 +10795,7 @@ Entrée en vigueur
 1997
 1994
 1994
+1996
 1994
 2002
 1995
@@ -10815,6 +10815,7 @@ Entrée en vigueur
 1994
 1998
 2007
+2005
 
 0.747.305.15
 
@@ -10827,7 +10828,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Lettonie*
+Entrée en vigueur
+
 Liban
 Libéria
 Lituanie*
@@ -10835,11 +10837,13 @@ Luxembourg*
 Macédoine
 Madagascar
 Malaisie*
+Malawi
 Maldives
 Mali*
 Malte*
 Maroc*
 Maurice
+Mauritanie
 Mexique*
 Micronésie
 Moldova*
@@ -10864,14 +10868,12 @@ Panama*
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas* ** a
-Antilles néerlandaises*
+Curaçao*
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)*
+Sint Maarten*
 Philippines*
-Pologne
-Portugal*
-Qatar
-République tchèque
 
-23 décembre
 5 janvier
 25 septembre
 12 novembre
@@ -10879,11 +10881,13 @@ République tchèque
 19 août
 22 août
 14 octobre
+28 septembre
 7 septembre
 16 juillet
 20 mai
 31 mai
 4 novembre
+17 juillet
 18 mars
 29 avril
 6 février
@@ -10909,15 +10913,7 @@ République tchèque
 26 septembre
 28 juin
 13 février
-8 mai
-13 novembre
-3 novembre
-9 décembre
-21 juin
 
-Entrée en vigueur
-
-2004 A
 1995
 2008
 2003 A
@@ -10925,11 +10921,13 @@ Entrée en vigueur
 1994 S
 2001
 1996
+2010
 2000
 1985
 1993
 2007
 1994
+1996
 1983
 1991 A
 2007 A
@@ -10955,13 +10953,7 @@ Entrée en vigueur
 1986
 1996
 2009
-1984
-1998
-1997
-2002
-1996
 
-22 janvier
 4 février
 25 octobre
 12 décembre
@@ -10969,11 +10961,13 @@ Entrée en vigueur
 17 novembre
 21 septembre
 13 novembre
+28 octobre
 7 octobre
 16 novembre
 16 novembre
 30 juin
 4 décembre
+16 août
 16 novembre
 16 novembre
 8 mars
@@ -10999,13 +10993,7 @@ Entrée en vigueur
 16 novembre
 28 juillet
 13 février
-16 novembre
-13 décembre
-3 décembre
-8 janvier
-21 juillet
 
-2005
 1995
 2008
 2003
@@ -11013,11 +11001,13 @@ Entrée en vigueur
 1991
 2001
 1996
+2010
 2000
 1994
 1994
 2007
 1994
+1996
 1994
 1994
 2007
@@ -11043,11 +11033,22 @@ Entrée en vigueur
 1994
 1996
 2009
+
+13 février
+13 février
+8 mai
+
+2009
+2009
+1984
+
+13 février
+13 février
+16 novembre
+
+2009
+2009
 1994
-1998
-1997
-2003
-1996
 
 191
 
@@ -11062,6 +11063,16 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Pologne
+13 novembre
+Portugal*
+3 novembre
+Qatar
+9 décembre
+République dominicaine
+10 juillet
+République tchèque
+21 juin
 Roumanie*
 17 décembre
 Royaume-Uni*
@@ -11107,8 +11118,7 @@ Sainte-Lucie
 27 mars
 Saint-Kitts-et-Nevis
 7 janvier
-Saint-Vincent-et-les Grenadines
-1er octobre
+Saint-Vincent-et-les Grenadines* 1er octobre
 Samoa
 14 août
 Sao Tomé-et-Principe*
@@ -11129,23 +11139,18 @@ Slovénie*
 16 juin
 Somalie
 24 juillet
-23 janvier
 Soudan*
-Sri Lanka*
-19 juillet
-Suède*
-25 juin
-1er mai
-Suisse*
-Suriname
-9 juillet
-Tanzanie*
-30 septembre
+23 janvier
 
 192
 
 Entrée en vigueur
 
+1998
+1997
+2002
+2009
+1996
 1996
 1997 A
 1997
@@ -11155,6 +11160,11 @@ Entrée en vigueur
 1997
 1997
 
+13 décembre
+3 décembre
+8 janvier
+10 août
+21 juillet
 16 janvier
 24 août
 24 août
@@ -11164,6 +11174,11 @@ Entrée en vigueur
 24 août
 24 août
 
+1998
+1997
+2003
+2009
+1996
 1997
 1997
 1997
@@ -11222,11 +11237,6 @@ Entrée en vigueur
 1995 S
 1989
 1985
-1994
-1996
-2009
-1998
-1985
 
 24 août
 11 avril
@@ -11244,11 +11254,6 @@ Entrée en vigueur
 16 novembre
 16 novembre
 16 novembre
-16 novembre
-25 juillet
-31 mai
-8 août
-16 novembre
 
 1997
 1997
@@ -11266,11 +11271,6 @@ Entrée en vigueur
 1994
 1994
 1994
-1994
-1996
-2009
-1998
-1994
 
 0.747.305.15
 
@@ -11283,12 +11283,20 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Sri Lanka*
+Suède*
+Suisse*
+Suriname
+Tanzanie*
+Tchad
+Thaïlande*
 Togo
 Tonga
 Trinité-et-Tobago*
 Tunisie*
 Tuvalu
 Ukraine* **
+Union européenne*
 Uruguay*
 Vanuatu
 Vietnam*
@@ -11296,12 +11304,20 @@ Yémen*
 Zambie
 Zimbabwe
 
+19 juillet
+25 juin
+1er mai
+9 juillet
+30 septembre
+14 août
+15 mai
 16 avril
 2 août
 25 avril
 24 avril
 9 décembre
 26 juillet
+1er avril
 10 décembre
 10 août
 25 juillet
@@ -11316,12 +11332,20 @@ a
 
 Entrée en vigueur
 
+1994
+1996
+2009
+1998
+1985
+2009
+2011
 1985
 1995 A
 1986
 1985
 2002
 1999
+1998
 1992
 1999
 1994
@@ -11330,11 +11354,19 @@ Entrée en vigueur
 1993
 
 16 novembre
+25 juillet
+31 mai
+8 août
+16 novembre
+13 septembre
+14 juin
+16 novembre
 1er septembre
 16 novembre
 16 novembre
 8 janvier
 25 août
+1er mai
 16 novembre
 9 septembre
 16 novembre
@@ -11343,11 +11375,19 @@ Entrée en vigueur
 16 novembre
 
 1994
+1996
+2009
+1998
+1994
+2009
+2011
+1994
 1995
 1994
 1994
 2003
 1999
+1998
 1994
 1999
 1994
