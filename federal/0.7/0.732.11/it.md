@@ -4,8 +4,8 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Convenzione comune del 5 settembre 1997 sulla sicurezza dello smaltimento di combustibile esaurito e sulla sicurezza dello smaltimento di rifiuti radioattivi"
 lang: "it"
-version: "2010-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20100414/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20100414-it-pdf-a.pdf"
+version: "2011-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20111005/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20111005-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 14 dicembre 19992
 Strumento di ratifica depositato dalla Svizzera il 5 aprile 2000
 Entrata in vigore per la Svizzera il 18 giugno 2001
 
-(Stato 14 aprile 2010)
+(Stato 5 ottobre 2011)
 
 Preambolo
 Le Parti contraenti,
@@ -1340,12 +1340,14 @@ Fatto a Vienna il 5 settembre 1997.
 Sicurezza dello smaltimento
 di combustibile esaurito e dei rifiuti radioattivi
 
-Campo di applicazione il 14 aprile 20109
+Campo di applicazione il 5 ottobre 20119
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Albania
+Arabia Saudita
 Argentina
 Australia
 Austria
@@ -1366,26 +1368,25 @@ Emirati Arabi Uniti
 Estonia
 Finlandia
 Francia
+Gabon
 Georgia
 Germania
+Ghana
 Giappone*
 Grecia
+Indonesia
 Irlanda
 Islanda
 Italia
+Kazakistan
 Kirghizistan
 Lettonia
 Lituania
 Lussemburgo
 Macedonia
-Marocco
-Moldova*
-Nigeria
-Norvegia
-Paesi Bassic
-Polonia
-Portogallo
 
+29 giugno
+19 settembre
 14 novembre
 5 ottobre
 13 giugno
@@ -1399,6 +1400,8 @@ Portogallo
 21 ottobre
 4 ottobre
 
+2011 A
+2011 A
 2000
 2003
 2001
@@ -1412,6 +1415,8 @@ Portogallo
 2009 A
 2005 A
 
+27 settembre
+18 dicembre
 18 giugno
 3 novembre
 11 settembre
@@ -1425,6 +1430,8 @@ Portogallo
 19 gennaio
 2 gennaio
 
+2011
+2011
 2001
 2003
 2001
@@ -1445,25 +1452,22 @@ Portogallo
 3 febbraio
 10 febbraio
 27 aprile
+29 aprile
 22 luglio
 13 ottobre
+1° giugno
 26 agosto
 18 luglio
+1° aprile
 20 marzo
 27 gennaio
 8 febbraio
+10 marzo
 18 dicembre
 27 marzo
 16 marzo
 21 agosto
 31 dicembre
-23 luglio
-23 febbraio
-4 aprile
-12 gennaio
-26 aprile
-5 maggio
-15 maggio
 
 2002
 1999
@@ -1472,24 +1476,21 @@ Portogallo
 2006
 2000
 2000
+2010 A
 2009 A
 1998
+2011 A
 2003 A
 2000
+2011
 2001
 2006 A
 2006
+2010
 2006 A
 2000
 2004
 2001
-2009 A
-1999
-2010 A
-2007 A
-1998
-2000
-2000
 2009 A
 
 15 dicembre
@@ -1499,25 +1500,22 @@ Portogallo
 4 maggio
 18 giugno
 18 giugno
+28 luglio
 20 ottobre
 18 giugno
+30 agosto
 24 novembre
 18 giugno
+30 giugno
 18 giugno
 27 aprile
 9 maggio
+8 giugno
 18 marzo
 18 giugno
 14 giugno
 19 novembre
 31 marzo
-18 giugno
-24 maggio
-3 luglio
-18 giugno
-18 giugno
-18 giugno
-13 agosto
 
 2002
 2001
@@ -1526,32 +1524,30 @@ Portogallo
 2006
 2001
 2001
+2010
 2009
 2001
+2011
 2003
 2001
+2011
 2001
 2006
 2006
+2010
 2007
 2001
 2004
 2001
 2010
-2001
-2010
-2007
-2001
-2001
-2001
-2009
 
 9
 
 Entrata in vigore
 
+RU 2005 56, 2007 3935, 2010 1627 e 2011 4905.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 23
 
@@ -1564,6 +1560,15 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Marocco
+Mauritania
+Moldova*
+Montenegro
+Nigeria
+Norvegia
+Paesi Bassic
+Polonia
+Portogallo
 Regno Unito
 Romania
 Russia
@@ -1581,6 +1586,15 @@ Ungheria
 Uruguay
 Uzbekistan
 
+23 luglio
+19 settembre
+23 febbraio
+9 agosto
+4 aprile
+12 gennaio
+26 aprile
+5 maggio
+15 maggio
 12 marzo
 6 settembre
 19 gennaio
@@ -1600,6 +1614,15 @@ Uzbekistan
 
 Entrata in vigore
 
+1999
+2011 A
+2010 A
+2010 A
+2007 A
+1998
+2000
+2000
+2009 A
 2001
 1999
 2006
@@ -1618,6 +1641,15 @@ Entrata in vigore
 2009 A
 
 18 giugno
+18 dicembre
+24 maggio
+7 novembre
+3 luglio
+18 giugno
+18 giugno
+18 giugno
+13 agosto
+18 giugno
 18 giugno
 19 aprile
 24 marzo
@@ -1634,6 +1666,15 @@ Entrata in vigore
 28 marzo
 19 aprile
 
+2001
+2011
+2010
+2010
+2007
+2001
+2001
+2001
+2009
 2001
 2001
 2006
@@ -1654,7 +1695,7 @@ Entrata in vigore
 * Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere
 consultato sul sito Internet dell’Agenzia internazionale dell’energia atomica (AIEA):
-www.iaea.org (http://ola.iaea.org/OLA) oppure ottenuto presso la Direzione del diritto
+http://ola.iaea.org/OLA/treaties/multi.asp oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a Per il Regno in Europa.
 b Non vale per la Regione amministrativa speciale (RAS) Macao della Repubblica Popolare
