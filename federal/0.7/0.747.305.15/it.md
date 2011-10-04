@@ -4,8 +4,8 @@ sr: "0.747.305.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/416"
 title: "Convenzione delle Nazioni Unite del 10 dicembre 1982 sul diritto del mare (con allegati)"
 lang: "it"
-version: "2009-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20090531/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-416-20090531-it-pdf-a.pdf"
+version: "2011-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20111005/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-416-20111005-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 19 dicembre 20082
 Strumento di ratifica depositato dalla Svizzera il 1° maggio 2009
 Entrata in vigore per la Svizzera il 31 maggio 2009
 
-(Stato 31 maggio 2009)
+(Stato 5 ottobre 2011)
 
 Gli Stati contraenti della presente Convenzione,
 animati dal desiderio di disciplinare, in uno spirito di mutua comprensione e cooperazione, tutti i problemi relativi al diritto del mare e coscienti della portata storica
@@ -10110,7 +10110,7 @@ immediatamente.
 
 Navigazione marittima
 
-Campo d’applicazione il 25 maggio 20097
+Campo d’applicazione il 5 ottobre 20117
 Stati partecipanti
 
 Ratifica
@@ -10127,14 +10127,14 @@ Argentina*
 Armenia
 Australia* **
 Austria*
-Bahama
+Bahamas
 Bahrein
 Bangladesh*
 Barbados
+Belarus* **
 Belgio*
 Belize**
 Benin
-Bielorussia* **
 Bolivia*
 Bosnia ed Erzegovina
 Botswana
@@ -10146,16 +10146,16 @@ Camerun
 Canada*
 Capo Verde*
 Ceca, Repubblica
+Ciad
 Cile*
 Cina*
 Cipro
 Comore
-Comunità europea (CE/UE/CEE)*
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corea del Sud*
-Costa d’Avorio
+Corea (Sud)*
 Costa Rica*
+Côte d’Ivoire
 Croazia*
 
 23 giugno
@@ -10171,10 +10171,10 @@ Croazia*
 30 maggio
 27 luglio
 12 ottobre
+30 agosto
 13 novembre
 13 agosto
 16 ottobre
-30 agosto
 28 aprile
 12 gennaio
 2 maggio
@@ -10186,16 +10186,16 @@ Croazia*
 7 novembre
 10 agosto
 21 giugno
+14 agosto
 25 agosto
 7 giugno
 12 dicembre
 21 giugno
-1° aprile
 9 luglio
 17 febbraio
 29 gennaio
-26 marzo
 21 settembre
+26 marzo
 5 aprile
 
 7
@@ -10217,10 +10217,10 @@ Entrata in vigore
 1985
 2001
 1993
+2006
 1998
 1983
 1997
-2006
 1995
 1994 S
 1990
@@ -10232,16 +10232,16 @@ Entrata in vigore
 2003
 1987
 1996
+2009
 1997
 1996
 1988
 1994
-1998
 2008
 1989
 1996
-1984
 1992
+1984
 1995 S
 
 23 luglio
@@ -10257,10 +10257,10 @@ Entrata in vigore
 16 novembre
 26 agosto
 16 novembre
+29 settembre
 13 dicembre
 16 novembre
 15 novembre
-29 settembre
 28 maggio
 16 novembre
 16 novembre
@@ -10272,20 +10272,17 @@ Entrata in vigore
 7 dicembre
 16 novembre
 21 luglio
+13 settembre
 24 settembre
 7 luglio
 16 novembre
 16 novembre
-1° maggio
 8 agosto
 16 novembre
 28 febbraio
 16 novembre
 16 novembre
 16 novembre
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
 
 2003
 1996
@@ -10300,10 +10297,10 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1994
 2001
 1994
+2006
 1998
 1994
 1997
-2006
 1995
 1994
 1994
@@ -10315,17 +10312,19 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2003
 1994
 1996
+2009
 1997
 1996
 1994
 1994
-1998
 2008
 1994
 1996
 1994
 1994
 1994
+
+RU 2009 3396 e 2011 4625. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (http://www.dfae.admin.ch/trattati).
 
 0.747.305.15
 
@@ -10340,6 +10339,7 @@ successione (S)
 
 Cuba*
 Danimarca*
+Dominica
 Dominicana, Repubblica
 Egitto*
 Estonia*
@@ -10349,10 +10349,10 @@ Finlandia*
 Francia*
 Gabon*
 Gambia
-Gana
 Georgia
 Germania*
-Giamaggioca
+Ghana*
+Giamaica
 Giappone*
 Gibuti
 Giordania
@@ -10360,9 +10360,10 @@ Grecia
 Grenada
 Guatemala*
 Guinea
-Guinea Equatoriale*
+Guinea equatoriale*
 Guinea-Bissau*
 Guyana
+Haiti
 Honduras*
 India*
 Indonesia
@@ -10379,12 +10380,11 @@ Lesotho
 Lettonia*
 Libano
 Liberia
-Lituania*
-Lussemburgo*
 
 15 agosto
 16 novembre
-24 ottobre
+28 marzo
+10 luglio
 26 agosto
 26 agosto
 10 dicembre
@@ -10393,10 +10393,10 @@ Lussemburgo*
 11 aprile
 11 marzo
 22 maggio
-7 giugno
 21 marzo
 14 ottobre
-21 marzo
+7 giugno
+10 dicembre
 20 giugno
 8 ottobre
 27 novembre
@@ -10407,6 +10407,7 @@ Lussemburgo*
 21 luglio
 25 agosto
 16 novembre
+31 luglio
 5 ottobre
 29 giugno
 3 febbraio
@@ -10423,14 +10424,13 @@ Lussemburgo*
 23 dicembre
 5 gennaio
 25 settembre
-12 novembre
-5 ottobre
 
 Entrata in vigore
 
 1984
 2004
-1991
+1983
+2009
 1983
 2005 A
 1982
@@ -10439,10 +10439,10 @@ Entrata in vigore
 1996
 1998
 1984
-1983
 1996
 1994 A
 1983
+1982
 1996
 1991
 1995 A
@@ -10453,6 +10453,7 @@ Entrata in vigore
 1997
 1986
 1993
+1996
 1993
 1995
 1986
@@ -10469,12 +10470,11 @@ Entrata in vigore
 2004 A
 1995
 2008
-2003 A
-2000
 
 16 novembre
 16 dicembre
 16 novembre
+10 agosto
 16 novembre
 25 settembre
 16 novembre
@@ -10483,10 +10483,10 @@ Entrata in vigore
 11 maggio
 10 aprile
 16 novembre
-16 novembre
 20 aprile
 16 novembre
 16 novembre
+21 marzo
 20 luglio
 16 novembre
 27 dicembre
@@ -10497,6 +10497,7 @@ Entrata in vigore
 20 agosto
 16 novembre
 16 novembre
+30 agosto
 16 novembre
 29 luglio
 16 novembre
@@ -10513,12 +10514,11 @@ Entrata in vigore
 22 gennaio
 4 febbraio
 25 ottobre
-12 dicembre
-4 novembre
 
 1994
 2004
 1994
+2009
 1994
 2005
 1994
@@ -10527,10 +10527,10 @@ Entrata in vigore
 1996
 1998
 1994
-1994
 1996
 1994
 1994
+1983
 1996
 1994
 1995
@@ -10541,6 +10541,7 @@ Entrata in vigore
 1997
 1994
 1994
+1996
 1994
 1995
 1994
@@ -10557,8 +10558,6 @@ Entrata in vigore
 2005
 1995
 2008
-2003
-2000
 
 189
 
@@ -10573,14 +10572,18 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Lituania*
+Lussemburgo*
 Macedonia
 Madagascar
+Malawi
 Malaysia*
 Maldive
 Mali*
 Malta*
 Marocco*
 Marshall, Isole
+Mauritania
 Maurizio
 Messico*
 Micronesia
@@ -10599,8 +10602,11 @@ Niue
 Norvegia*
 Nuova Zelanda
 Oman*
-Paesi Bassi* ** a
-Antille olandesi*
+Peasi Bassi * **
+Curaçao*
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)*
+Sint Maarten*
 Pakistan*
 Palau*
 Panama*
@@ -10609,22 +10615,19 @@ Paraguay
 Polonia
 Portogallo*
 Qatar
-Regno Unito*
-Anguilla
-Bermuda
-Caimane, Isole
-Gibilterra
-Guernesey
-Isole Falkland e dipendenze
 
+12 novembre
+5 ottobre
 19 agosto
 22 agosto
+28 settembre
 14 ottobre
 7 settembre
 16 luglio
 20 maggio
 31 maggio
 9 agosto
+17 luglio
 4 novembre
 18 marzo
 29 aprile
@@ -10645,34 +10648,19 @@ Isole Falkland e dipendenze
 17 agosto
 28 giugno
 13 febbraio
-26 febbraio
-30 settembre
-1° luglio
-14 gennaio
-26 settembre
-13 novembre
-3 novembre
-9 dicembre
-25 luglio
-25 luglio
-25 luglio
-25 luglio
-25 luglio
-25 luglio
-25 luglio
 
-190
-
-Entrata in vigore
-
+2003 A
+2000
 1994 S
 2001
+2010
 1996
 2000
 1985
 1993
 2007
 1991 A
+1996
 1994
 1983
 1991 A
@@ -10693,30 +10681,19 @@ Entrata in vigore
 1989
 1996
 2009
-1997
-1996 A
-1996
-1997
-1986
-1998
-1997
-2002
-1997 A
-1997
-1997
-1997
-1997
-1997
-1997
 
+12 dicembre
+4 novembre
 17 novembre
 21 settembre
+28 ottobre
 13 novembre
 7 ottobre
 16 novembre
 16 novembre
 30 giugno
 16 novembre
+16 agosto
 4 dicembre
 16 novembre
 16 novembre
@@ -10737,30 +10714,19 @@ Entrata in vigore
 16 novembre
 28 luglio
 13 febbraio
-28 marzo
-30 ottobre
-31 luglio
-13 febbraio
-16 novembre
-13 dicembre
-3 dicembre
-8 gennaio
-24 agosto
-24 agosto
-24 agosto
-24 agosto
-24 agosto
-24 agosto
-24 agosto
 
+2003
+2000
 1991
 2001
+2010
 1996
 2000
 1994
 1994
 2007
 1994
+1996
 1994
 1994
 1994
@@ -10781,6 +10747,42 @@ Entrata in vigore
 1994
 1996
 2009
+
+13 febbraio
+13 febbraio
+26 febbraio
+30 settembre
+1° luglio
+14 gennaio
+26 settembre
+13 novembre
+3 novembre
+9 dicembre
+
+2009
+2009
+1997
+1996 A
+1996
+1997
+1986
+1998
+1997
+2002
+
+13 febbraio
+13 febbraio
+28 marzo
+30 ottobre
+31 luglio
+13 febbraio
+16 novembre
+13 dicembre
+3 dicembre
+8 gennaio
+
+2009
+2009
 1997
 1996
 1996
@@ -10789,13 +10791,10 @@ Entrata in vigore
 1998
 1997
 2003
-1997
-1997
-1997
-1997
-1997
-1997
-1997
+
+190
+
+Entrata in vigore
 
 0.747.305.15
 
@@ -10803,6 +10802,20 @@ Diritto del mare. Conv. delle Nazioni Unite
 
 Stati partecipanti
 
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Entrata in vigore
+
+Regno Unito*
+Anguilla
+Bermuda
+Caimane, Isole
+Gibilterra
+Guernesey
+Isole Falkland e dipendenze
 (Georgia del Sud e isole
 Sandwich del Sud)
 Isola di Man
@@ -10821,7 +10834,7 @@ Vergini Britanniche, Isole
 Romania*
 Russia* **
 Saint Kitts e Nevis
-Saint Vincent e Grenadine
+Saint Vincent e Grenadine*
 Salomone, Isole
 Samoa
 Santa Lucia
@@ -10839,25 +10852,17 @@ Sri Lanka*
 Sudafrica*
 Sudan*
 Suriname
-Svezia*
-Svizzera*
-Tanzania*
-Togo
-Tonga
-Trinidad e Tobago*
-Tunisia*
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
-Entrata in vigore
 
 25 luglio
 25 luglio
 25 luglio
+25 luglio
+25 luglio
+25 luglio
 
+1997 A
+1997
+1997
 1997
 1997
 1997
@@ -10865,7 +10870,33 @@ Entrata in vigore
 24 agosto
 24 agosto
 24 agosto
+24 agosto
+24 agosto
+24 agosto
 
+1997
+1997
+1997
+1997
+1997
+1997
+
+25 luglio
+25 luglio
+25 luglio
+25 luglio
+
+1997
+1997
+1997
+1997
+
+24 agosto
+24 agosto
+24 agosto
+24 agosto
+
+1997
 1997
 1997
 1997
@@ -10914,13 +10945,6 @@ Entrata in vigore
 23 dicembre
 23 gennaio
 9 luglio
-25 giugno
-1° maggio
-30 settembre
-16 aprile
-2 agosto
-25 aprile
-24 aprile
 
 1997
 1997
@@ -10946,13 +10970,6 @@ Entrata in vigore
 1997
 1985
 1998
-1996
-2009
-1985
-1985
-1995 A
-1986
-1985
 
 24 agosto
 24 agosto
@@ -10978,13 +10995,6 @@ Entrata in vigore
 22 gennaio
 16 novembre
 8 agosto
-25 luglio
-31 maggio
-16 novembre
-16 novembre
-1° settembre
-16 novembre
-16 novembre
 
 1997
 1997
@@ -11010,13 +11020,6 @@ Entrata in vigore
 1998
 1994
 1998
-1996
-2009
-1994
-1994
-1995
-1994
-1994
 
 191
 
@@ -11031,10 +11034,19 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Svezia*
+Svizzera*
+Tanzania*
+Thailandia*
+Togo
+Tonga
+Trinidad e Tobago*
+Tunisia*
 Tuvalu
 Ucraina* **
 Uganda
 Ungheria*
+Unione europea (CE/UE/CEE)*
 Uruguay*
 Vanuatu
 Vietnam*
@@ -11042,10 +11054,19 @@ Yemen*
 Zambia
 Zimbabwe
 
+25 giugno
+1° maggio
+30 settembre
+15 maggio
+16 aprile
+2 agosto
+25 aprile
+24 aprile
 9 dicembre
 26 luglio
 9 novembre
 5 febbraio
+1° aprile
 10 dicembre
 10 agosto
 25 luglio
@@ -11056,14 +11077,21 @@ Zimbabwe
 *
 **
 
-a
-
 Entrata in vigore
 
+1996
+2009
+1985
+2011
+1985
+1995 A
+1986
+1985
 2002
 1999
 1990
 2002
+1998
 1992
 1999
 1994
@@ -11071,10 +11099,19 @@ Entrata in vigore
 1983
 1993
 
+25 luglio
+31 maggio
+16 novembre
+14 giugno
+16 novembre
+1° settembre
+16 novembre
+16 novembre
 8 gennaio
 25 agosto
 16 novembre
 7 marzo
+1° maggio
 16 novembre
 9 settembre
 16 novembre
@@ -11082,10 +11119,19 @@ Entrata in vigore
 16 novembre
 16 novembre
 
+1996
+2009
+1994
+2011
+1994
+1995
+1994
+1994
 2003
 1999
 1994
 2002
+1998
 1994
 1999
 1994
@@ -11095,11 +11141,10 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, obiezioni e dichiarazioni , ad eccezione di quelle della Svizzera, non sono
-pubblicate nella RU. I testi in francese e in inglese possono essere consultati sul sito
-Internet delle Nazioni Unite: http://treaties.un.org/ oppure ottenuti presso la Direzione del
-diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-Per il Regno Unito in Europa.
+Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
 Riserve e dichiarazioni
 Svizzera
