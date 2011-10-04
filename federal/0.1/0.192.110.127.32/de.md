@@ -4,8 +4,8 @@ sr: "0.192.110.127.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/116_118_118"
 title: "Vereinbarung vom 1. Juli 1959 über die Privilegien und Immunitäten der Internationalen Atomenergie-Agentur"
 lang: "de"
-version: "2007-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20070606/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20070606-de-pdf-a.pdf"
+version: "2011-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20111005/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20111005-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,12 @@ format: "pdf"
 Vereinbarung
 über die Privilegien und Immunitäten der Internationalen
 Atomenergie-Agentur
-(Vom 1. Juli 1959)
 Vom Direktionskomitee genehmigt am 1. Juli 1959
 Von der Bundesversammlung genehmigt am 18. Juni 19692
 Schweizerische Annahmeurkunde hinterlegt am 16. September 1969
 In Kraft getreten für die Schweiz am 16. September 1969
 
-(Stand am 6. Juni 2007)
+(Stand am 5. Oktober 2011)
 
 In der Erwägung, dass Artikel XV.C. des Statuts der Internationalen Atomenergie-Agentur3 bestimmt, dass die Rechtsfähigkeit und die Privilegien und Immunitäten, die in dem genannten Artikel erwähnt sind, gesondert in einer oder mehreren
 Vereinbarungen zwischen der Agentur, die zu diesem Zwecke von dem nach den
@@ -112,7 +111,7 @@ sie nicht in einem Einzelfall darauf ausdrücklich verzichtet. Der Verzicht kann
 jedoch nicht auf Vollstreckungsmassnahrnen erstrecken.
 Abschnitt 4
 Die Räumlichkeiten der Agentur sind unverletzbar. Ihre Vermögenswerte und Guthaben sind ohne Rücksicht darauf, wo und in wessen Verwahrung sie sich befinden,
-von jeder Untersuchungs-, Requisitions-, Beschlagnahme-, Enteignungs- oder
+von jeder Untersuchungs-, Requisitions-, Beschlagnahme-, Enteignungs- oder ir-
 
 2
 
@@ -121,7 +120,7 @@ Internationalen Atomenergie-Agentur
 
 0.192.110.127.32
 
-irgendeiner Zwangsmassnahme vollziehenden, administrativen, gerichtlichen oder
+gendeiner Zwangsmassnahme vollziehenden, administrativen, gerichtlichen oder
 gesetzgeberischen Charakters befreit.
 Abschnitt 5
 Die Archive der Agentur und ganz allgemein sämtliche ihr gehörenden oder von ihr
@@ -146,8 +145,8 @@ Abschnitt 8
 Die Agentur, ihre Guthaben, Einkünfte und anderen Vermögenswerte sind befreit:
 a)
 
-von jeder direkten Steuer; es versteht sich indessen, dass die Agentur die
-Befreiung von Abgaben, die nicht mehr als eine Entschädigung für öffentliche Dienste sind, nicht beanspruchen wird;
+von jeder direkten Steuer; es versteht sich indessen, dass die Agentur die Befreiung von Abgaben, die nicht mehr als eine Entschädigung für öffentliche
+Dienste sind, nicht beanspruchen wird;
 
 b)
 
@@ -264,8 +263,7 @@ Immunität verhindern würde, dass der Gerechtigkeit Genüge geschieht, und ihre
 Aufhebung erfolgen kann, ohne dass der Zweck beeinträchtigt wird, für den sie
 gewährt wurde.
 Abschnitt 16
-Die Bestimmungen der Abschnitte 12, 13 und 14 können nicht gegenüber den
-Behörden des Staates geltend gemacht werden, dem die betreffende Person angehört
+Die Bestimmungen der Abschnitte 12, 13 und 14 können nicht gegenüber den Behörden des Staates geltend gemacht werden, dem die betreffende Person angehört
 oder dessen Vertreter sie ist oder war.
 Art. VI
 
@@ -280,8 +278,7 @@ a) Die Beamten der Agentur:
 i)
 
 sind in bezug auf Handlungen in dienstlicher Eigenschaft (einschliesslich
-ihrer mündlichen und schriftlichen Äusserungen) von der Gerichtsbarkeit
-befreit;
+ihrer mündlichen und schriftlichen Äusserungen) von der Gerichtsbarkeit befreit;
 5
 
 0.192.110.127.32
@@ -299,14 +296,12 @@ iv) geniessen mit Bezug auf die Erleichterungen des Geldwechsels die gleichen
 Vorrechte, wie sie den in vergleichbarem Rang stehenden Mitgliedern diplomatischer Vertretungen zustehen;
 v)
 
-geniessen, ebenso wie ihre Ehegatten und die auf ihre Kosten lebenden
-Familienangehörigen, in Zeiten einer internationalen Krise mit Bezug auf die
+geniessen, ebenso wie ihre Ehegatten und die auf ihre Kosten lebenden Familienangehörigen, in Zeiten einer internationalen Krise mit Bezug auf die
 Heimkehr die gleichen Erleichterungen, wie sie den in vergleichbarem Rang
 stehenden Mitgliedern diplomatischer Vertretungen zustehen;
 
 vi) geniessen das Recht, ihr Mobiliar und ihre Effekten bei ihrem ersten Dienstantritt im betreffenden Land zollfrei einzuführen.
-b) Die Beamten der Agentur, die gemäss Artikel XII des Statuts der Agentur
-Inspektionsaufgaben erfüllen oder gemäss Artikel XI des genannten Statuts mit der
+b) Die Beamten der Agentur, die gemäss Artikel XII des Statuts der Agentur Inspektionsaufgaben erfüllen oder gemäss Artikel XI des genannten Statuts mit der
 Prüfung eines Projekts beauftragt sind, geniessen in Erfüllung ihrer Aufgaben und
 im Verlaufe ihrer Dienstreisen alle übrigen in Artikel VII dieser Vereinbarung
 aufgeführten Privilegien und Immunitäten, soweit dies zur wirksamen Erfüllung der
@@ -351,10 +346,8 @@ Art. VII
 Mit Missionen beauftragte Experten der Agentur
 
 Abschnitt 23
-Die Experten (andere als die in Artikel VI bezeichneten Beamten), die in Kommissionen der Agentur tätig sind oder für die Agentur Aufträge mit Einschluss der
-Inspektionsaufgaben gemäss Artikel XII des Statuts der Agentur und Projektprüfungen gemäss Artikel XI des Statuts ausführen, geniessen, auch auf Dienstreisen in
-Verbindung mit solchen Kommissionen oder Aufträgen, folgende Privilegien und
-Immunitäten, soweit dies für die wirksame Erfüllung ihrer Aufgaben nötig ist:
+Die Experten (andere als die in Artikel VI bezeichneten Beamten), die in Kommissionen der Agentur tätig sind oder für die Agentur Aufträge mit Einschluss der Inspektionsaufgaben gemäss Artikel XII des Statuts der Agentur und Projektprüfungen
+gemäss Artikel XI des Statuts ausführen, geniessen, auch auf Dienstreisen in Verbindung mit solchen Kommissionen oder Aufträgen, folgende Privilegien und Immunitäten, soweit dies für die wirksame Erfüllung ihrer Aufgaben nötig ist:
 a)
 
 Befreiung von Verhaftung oder Zurückhaltung und Beschlagnahme ihres
@@ -439,8 +432,7 @@ b)
 
 im Falle eines Beamten, auf den Abschnitt 20 nicht anwendbar ist, darf eine
 Ausweisungsverfügung durch die Landesbehörden nicht ohne Genehmigung
-des Aussenministers des betreffenden Landes getroffen werden; diese
-Genehmigung darf erst nach einer Konsultation mit dem Generaldirektor der
+des Aussenministers des betreffenden Landes getroffen werden; diese Genehmigung darf erst nach einer Konsultation mit dem Generaldirektor der
 Agentur erteilt werden; wird gegen einen Beamten ein Ausweisungsverfahren eingeleitet, so hat der Generaldirektor der Agentur das Recht, die davon
 betroffene Person in diesem Verfahren zu vertreten.
 
@@ -539,8 +531,7 @@ Schlussbestimmungen
 
 Abschnitt 38
 Diese Vereinbarung wird allen Mitgliedern der Agentur zur Annahme übermittelt.
-Die Annahme erfolgt durch Hinterlegung einer Annahmeurkunde beim Generaldirektor; die Vereinbarung tritt für jedes Mitglied mit der Hinterlegung seiner
-Annahmeurkunde in Kraft. Es wird unterstellt, dass ein Staat, in dessen Namen eine
+Die Annahme erfolgt durch Hinterlegung einer Annahmeurkunde beim Generaldirektor; die Vereinbarung tritt für jedes Mitglied mit der Hinterlegung seiner Annahmeurkunde in Kraft. Es wird unterstellt, dass ein Staat, in dessen Namen eine
 Annahmeurkunde hinterlegt wird, in der Lage sein muss, die Bestimmungen dieser
 Vereinbarung auf Grund seiner Gesetzgebung anzuwenden. Der Generaldirektor
 übermittelt der Regierung jedes Staates, der Mitglied der Agentur ist oder wird, eine
@@ -549,8 +540,7 @@ Hinterlegung jeder Annahmeurkunde sowie von jeder Kündigungsmitteilung gemäss
 Abschnitt 39.
 Jedes Mitglied der Agentur kann Vorbehalte zu dieser Vereinbarung machen. Es
 kann dies nur bei der Hinterlegung der Annahmeurkunde tun; der Generaldirektor
-gibt den Wortlaut der Vorbehalte unverzüglich allen Mitgliedern der Agentur
-bekannt.
+gibt den Wortlaut der Vorbehalte unverzüglich allen Mitgliedern der Agentur bekannt.
 Abschnitt 39
 Diese Vereinbarung bleibt zwischen der Agentur und jedem Mitglied, das eine
 Annahmeurkunde hinterlegt hat, so lange in Kraft, als dieses Mitglied Agenturmitglied bleibt oder bis das Direktionskomitee eine revidierte Vereinbarung genehmigt
@@ -570,12 +560,12 @@ Abschnitt 38 vorgesehenen Verfahren angenommen worden sind.
 
 Internationale Organisationen
 
-Geltungsbereich am 6. Juni 20076
+Geltungsbereich am 5. Oktober 20116
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -587,6 +577,7 @@ Belarus*
 Belgien*
 Benin
 Bolivien
+Bosnien und Herzegowina*
 Brasilien
 Bulgarien*
 Chile*
@@ -615,9 +606,6 @@ Kasachstan
 Kolumbien
 Kongo (Kinshasa)
 Korea (Süd-)*
-Kroatien
-Kuba*
-Kuwait
 
 12. Februar
 1963
@@ -634,6 +622,8 @@ Kuwait
 0203
 10. April
 1968
+11. Juni
+2009
 13. Juni
 1966
 17. Juni
@@ -684,11 +674,6 @@ Kuwait
 2003
 17. Januar
 1962
-12. Februar
-1993
-24. August
-1982
-15. September 1998
 
 12. Februar
 1963
@@ -705,6 +690,8 @@ Kuwait
 2003
 10. April
 1968
+11. Juni
+2009
 13. Juni
 1966
 17. Juni
@@ -755,18 +742,15 @@ Kuwait
 2003
 17. Januar
 1962
-12. Februar
-1993
-24. August
-1982
-15. September 1998
 
 6
 
 12
 
+AS 1970 128, 1974 263, 1982 1287 2089, 1984 198, 1985 500, 1986 177, 1987 469,
+1988 1748, 1990 560 1601, 2004 2979, 2007 4391 und 2011 4883.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (www.eda.admin.ch/vertraege).
 
 0.192.110.127.32
 
@@ -776,27 +760,36 @@ Internationalen Atomenergie-Agentur
 Vertragsstaaten
 
 Ratifikation
-Nachfolgeerklärung
-(N)
+Beitritt (B)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kroatien
+Kuba*
+Kuwait
 Lettland
 Litauen
 Luxemburg*
 Marokko*
 Mauritius
 Mexiko*
+Moldau*
 Mongolei
 Montenegro
+Mosambik
 Neuseeland
 Nicaragua
 Niederlande*
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Norwegen
+Oman
 Pakistan*
 Philippinen
 Polen*
@@ -813,16 +806,14 @@ Slowenien
 Spanien
 Südafrika
 Syrien
+Tadschikistan
 Thailand*
-Tschechische Republik
-Tunesien
-Türkei*
-Ukraine*
-Ungarn*
-Vereinigtes Königreich
-Vietnam
-Zypern
 
+12. Februar
+1993
+24. August
+1982
+15. September 1998
 5. Januar
 2000
 28. Februar
@@ -835,18 +826,61 @@ Zypern
 1975
 19. Oktober
 1983
+22. Dezember 2008
 12. Januar
 1976
 21. März
 2007 N
+15. März
+2011
 22. Juni
 1961
 17. Oktober
 1977
 29. August
 1963
-1. Januar
-1986
+29. August
+1963
+29. August
+1963
+
+12. Februar
+1993
+24. August
+1982
+15. September 1998
+5. Januar
+2000
+28. Februar
+2001
+24. März
+1972
+30. März
+1977
+7. April
+1975
+19. Oktober
+1983
+22. Dezember 2008
+12. Januar
+1976
+30. Oktober
+2006
+15. März
+2011
+22. Juni
+1961
+17. Oktober
+1977
+29. August
+1963
+29. August
+1963
+29. August
+1963
+
+29. August
+1963
 29. August
 1963
 17. Juni
@@ -855,6 +889,8 @@ Zypern
 2007
 10. Oktober
 1961
+3. August
+2010 B
 16. April
 1963
 17. Dezember 1962
@@ -880,47 +916,13 @@ Zypern
 1984
 13. September 2002
 18. Dezember 1989
+11. Mai
+2009
 15. Mai
 1962
-24. März
-1994 N
-28. Dezember 1967
-26. Juni
-1978
-5. Oktober
-1966
-14. Juli
-1967
-19. September 1961
-31. Juli
-1969
-27. Juli
-1983
 
-5. Januar
-2000
-28. Februar
-2001
-24. März
-1972
-30. März
-1977
-7. April
-1975
-19. Oktober
-1983
-12. Januar
-1976
-30. Oktober
-2006
-22. Juni
-1961
-17. Oktober
-1977
 29. August
 1963
-1. Januar
-1986
 29. August
 1963
 17. Juni
@@ -929,6 +931,8 @@ Zypern
 2007
 10. Oktober
 1961
+3. August
+2010
 16. April
 1963
 17. Dezember 1962
@@ -952,8 +956,48 @@ Zypern
 1984
 13. September 2002
 18. Dezember 1989
+11. Mai
+2009
 15. Mai
 1962
+13
+
+0.192.110.127.32
+
+Internationale Organisationen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Tschechische Republik
+Tunesien
+Türkei*
+Ukraine*
+Ungarn*
+Vereinigtes Königreich
+Vietnam
+Zypern
+
+24. März
+1994 N
+28. Dezember 1967
+26. Juni
+1978
+5. Oktober
+1966
+14. Juli
+1967
+19. September 1961
+31. Juli
+1969
+27. Juli
+1983
+
 27. September 1993
 28. Dezember 1967
 26. Juni
@@ -970,217 +1014,20 @@ Zypern
 
 *
 
-Vorbehalte und Erklärungen siehe hiernach.
-
-13
-
-0.192.110.127.32
-
-Internationale Organisationen
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die englischen Texte können auf der Internetseite der International
+Atomic Energy Agency (IAEA) http://ola.iaea.org/OLA/treaties/multi.asp eingesehen
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
+werden.
 
 Vorbehalte und Erklärungen
-Belarus
-Gleicher Vorbehalt wie Russland.
-Belgien
-Gemäss Artikel XII Abschnitt 38 der am 1. Juli 1959 vom Direktionskomitee in
-Wien genehmigten Vereinbarung über die Privilegien und Immunitäten der Internationalen Atomenergie-Agentur erklärt die Regierung des Königreichs Belgien,
-dass sie Artikel VI Abschnitt 20 Satz 2 von der Anwendung der Vereinbarung
-ausschliesst.
-Bulgarien
-Gleicher Vorbehalt wie Russland.
-Chile
-a) Die chilenische Regierung bringt einen Vorbehalt an, nach welchem die den
-Beamten der Internationalen Atomenergie-Agentur gewährten Privilegien und
-Immunitäten nicht auf chilenische Staatsangehörige angewendet werden, die in
-Chile eine Tätigkeit als Beamte der Agentur ausüben.
-b) Die chilenische Regierung bringt einen Vorbehalt zu den Bestimmungen von
-Abschnitt 4 in dem Sinn an, dass gemäss der chilenischen Verfassungspraxis und
-dem chilenischen Landesrecht die Vermögenswerte und Guthaben der Internationalen Atomenergie-Agentur aufgrund eines allgemeinen oder speziellen Gesetzes, das
-zur Enteignung aus Gründen öffentlicher Bedeutung oder nationalen Interesses, die
-durch den Gesetzgeber bestimmt werden, ermächtigt, enteignet werden können.
-China
-China bringt in seiner Urkunde einen Vorbehalt zu den Abschnitten 26 und 34 an,
-welche vereinbaren, dass die Streitigkeiten vor den Internationalen Gerichtshof
-gebracht werden und dass die Entscheidung des Gerichtes von den Parteien als
-bindend anerkannt wird.
-(Eine Erklärung zu diesen Vorbehalten hat folgenden Wortlaut:
-Die Vorbehalte, auf die in der besagten Urkunde verwiesen wird, beziehen sich nicht
-auf die Gesamtheit der Bestimmungen in Abschnitt 26 der Vereinbarung, sondern
-lediglich auf diejenigen, welche die Streitigkeiten an den Internationalen Gerichtshof
-verweisen und die Bindungswirkung der Gerichtsentscheide betreffen.)
-
-Dänemark
-Die Dänische Regierung behält sich ungeachtet der Abschnitte 20 und 32 das Recht
-vor, die dänischen Rechtsvorschriften über Zölle und Verbrauchssteuern auf dänische Bürger anzuwenden sowie auf andere Personen insoweit, als sie private
-Geschäfte in Dänemark betreiben.
-
-14
-
-Privilegien und Immunitäten der
-Internationalen Atomenergie-Agentur
-
-0.192.110.127.32
-
-Deutschland
-Zu Artikel VI Abschnitt 18 Buchstabe a (ii) der Vereinbarung macht die Bundesrepublik Deutschland den Vorbehalt, dass die Bundesrepublik Deutschland sich das
-Besteuerungsrecht hinsichtlich ihrer eigenen Staatsangehörigen vorbehält, soweit sie
-darauf nicht bereits in ihren Doppelbesteuerungsabkommen verzichtet hat.
-Indonesien
-Artikel II Abschnitt 2 b)
-Die Internationale Atomenergie-Agentur übt ihre Fähigkeit, unbewegliche Vermögenswerte zu erwerben und über sie zu verfügen, unter gebührlicher Beachtung
-der nationalen Gesetze und Regelungen aus.
-Art. X Abschnitt 34
-Was die Zuständigkeit des Internationalen Gerichtshofs betreffend Streitigkeiten, die
-sich auf die Auslegung oder die Anwendung der Vereinbarung beziehen, angeht, so
-behält sich die indonesische Regierung das Recht vor, weiter darauf
-zu beharren, dass, soll der Gerichtshof entscheiden, in jedem einzelnen Fall die
-Zustimmung der Streitparteien hiezu nötig ist.
-Art. VI Abschnitt 18
-Indonesische Staatsangehörige, die als Beamte der Agentur in Indonesien tätig sind,
-geniessen lediglich jene den Beamten der Agentur laut Vereinbarung gewährten
-Vorteile und Privilegien, welche sich auch aus Artikel XV des Statuts ergeben, wie
-die Befreiung von der Gerichtsbarkeit in bezug auf Handlungen, die sie in dienstlicher Eigenschaft vorgenommen haben (einschliesslich ihrer mündlichen und
-schriftlichen Äusserungen).
-Italien
-1. Hinsichtlich der in Artikel VI Abschnitt 18 Buchstabe a Ziffer ii der Vereinbarung genannten Steuerbefreiungen behält sich die italienische Regierung das
-Recht vor, den Gesamtbetrag der Gehälter und sonstigen Bezüge italienischer
-Bediensteter der Agentur, die ihren Aufenthalt in Italien haben, sowie anderer
-Bediensteter der Agentur, die ihren ständigen Aufenthalt in Italien haben, für die
-Zwecke einer möglichen Besteuerung von Einkommen aus anderen Quellen in
-Italien zu berücksichtigen.
-2. Die in Artikel III Abschnitt 3, Artikel V Abschnitt 12 Buchstabe a, Artikel VI
-Abschnitt 18 Buchstabe a Ziffer i und Artikel VII Abschnitt 23 Buchstaben a und b
-der Vereinbarung genannte Befreiung von der Gerichtsbarkeit gilt weder im Fall
-eines von einem Dritten angestrengten Zivilverfahrens wegen Schäden infolge eines
-durch ein Kraftfahrzeug, das einem Bediensteten der Agentur, einem Vertreter eines
-Mitglieds auf den von der Agentur einberufenen Sitzungen oder einem im Auftrag
-der Agentur tätigen Sachverständigen gehört, verursachten Unfalls noch im Fall von
-Verstössen gegen die Strassenverkehrsvorschriften, an denen die genannten Fahrzeuge beteiligt sind.
-15
-
-0.192.110.127.32
-
-Internationale Organisationen
-
-Jordanien
-Die auf Grund dieser Vereinbarung anerkannten Privilegien und Immunitäten werden sich nicht auf Beamte der Internationalen Atomenergie-Agentur erstrecken, die
-jordanische Staatsangehörige sind, wenn sie in Jordanien selbst für die Agentur tätig
-sind.
-Kanada
-Die Befreiung von in Kanada gesetzlich vorgeschriebenen Steuern oder Zöllen
-erstreckt sich nicht auf kanadische Staatsangehörige, die ihren ordentlichen oder
-gewöhnlichen Aufenthalt in Kanada haben.
-Korea (Süd-)
-Lokalangestellte, die auf Grund der Vereinbarung als Beamte der Agentur gelten,
-geniessen nicht die in Abschnitt 18 Absätze ii, iii, iv, v und vi sowie in Abschnitt 19
-genannten Privilegien und Immunitäten.
-Kuba
-Die Republik Kuba betrachtet sich durch die Bestimmungen der Abschnitte 26 und
-34 der Artikel VIII und X der Vereinbarung nicht als gebunden, welche die obligatorische Gerichtsbarkeit des Internationalen Gerichtshofs für Streitigkeiten über die
-Auslegung und Anwendung der Vereinbarung begründen. Was die Zuständigkeit des
-Internationalen Gerichtshofs anbelangt, vertritt Kuba die Auffassung, dass in jedem
-Einzelfall die Zustimmung aller Streitparteien nötig ist, um die Streitigkeit dem
-Gerichtshof zu unterbreiten.
-Luxemburg
-In Anwendung der Bestimmungen von Artikel XII Abschnitt 38 der Vereinbarung
-wird Luxemburg den letzten Satz von Artikel VI Abschnitt 20 der erwähnten Vereinbarung nicht anwenden.
-Marokko
-Die IAEA muss beim Erwerb von und bei der Nutzniessung an unbeweglichen
-Vermögenswerten in Marokko die nationalen Gesetze und Regelungen beachten.
-In Marokko eingesetzte IAEA-Beamte marokkanischer Staatsangehörigkeit kommen
-nicht auch in den Genuss der von der Vereinbarung anerkannten Privilegien und
-Immunitäten.
-Im Streitfall muss jedes Rekursverfahren vor dem Internationalen Gerichtshof aufgrund einer Zustimmung aller interessierten Parteien eingeleitet werden.
-Mexiko
-1. Beim Beitritt zu der Vereinbarung erklärt die mexikanische Regierung, dass die
-Rechtsfähigkeit Immobilien zu erwerben und darüber zu verfügen, erwähnt in
-Abschnitt 2 des Artikels II der Vereinbarung, der gültigen nationalen Gesetzgebung
-unterstellt ist.
-
-16
-
-Privilegien und Immunitäten der
-Internationalen Atomenergie-Agentur
-
-0.192.110.127.32
-
-2. Die Funktionäre und die Experten mexikanischer Nationalität der Agentur
-geniessen bei der Ausübung ihrer Funktionen auf mexikanischem Territorium keine
-anderen Privilegien, als ihnen je nach Fall durch Absatz i), iii) und vi) des
-Abschnitts 18 und durch die Absätze a), b), c), d) und f) des Abschnitts 23 gewährt
-werden. Es versteht sich, dass die Unverletzbarkeit gemäss Absatz c) des Abschnitts
-23 nur für die offiziellen Papiere und Dokumente gewährt wird.
-3. Die Vorschriften betreffend der Beschlagnahmung von Geldern, Gold oder
-Devisen jeglicher Natur sowie Konten in irgendeiner Währung, den Transfer oder
-die Konvertibilität dieser Gelder sind auf mexikanischem Territorium den für diesen
-Bereich geltenden Rechtsvorschriften unterworfen.
-(Die mexikanische Regierung interpretiert diesen Vorbehalt dahingehend, dass die
-einschlägigen Rechtsvorschriften so angewendet werden, dass die wirksame Ausführung der technischen Hilfs- und Kooperationsprogramme, an denen sich Mexiko
-beteiligt, nicht verunmöglicht oder behindert wird.)
-Niederlande
-Unter dem Ausdruck «Land» in Artikel III Abschnitt 6 Buchstabe b und Abschnitt 8
-Buchstabe b sowie in Artikel VI Abschnitt 18 Buchstabe a vi soll jedes der Länder
-des Königsreichs (d.h. die Niederlande, Surinam und die Niederländischen Antillen)
-verstanden werden. In Artikel VIII Abschnitt 27 bezeichnet der Ausdruck « Land »
-jedoch das Königreich der Niederlande.
-Pakistan
-Die den Beamten der Agentur in der Vereinbarung gewährten Privilegien und
-Immunitäten mit Ausnahme derjenigen, die sich auch aus Artikel XV des Statuts
-ergeben, z. B. die Immunität von der Gerichtsbarkeit für Handlungen, die sie in
-dienstlicher Eigenschaft vorgenommen haben (einschliesslich ihrer mündlichen und
-schriftlichen Äusserungen), sollen nicht für pakistanische Staatsangehörige gelten,
-die als Beamte der Agentur in Pakistan tätig sind.
-Polen
-Polen hat zu den Abschnitten 26 und 34 der Vereinbarung den Vorbehalt gemacht,
-dass Streitigkeiten über die Auslegung und die Anwendung der Vereinbarung nur
-mit Zustimmung aller Streitparteien beim Internationalen Gerichtshof anhängig
-gemacht werden und dass sich Polen das Recht vorbehält, das Gutachten des Internationalen Gerichtshofes als nicht bindend zu betrachten.
-Rumänien
-Materiell gleicher Vorbehalt wie derjenige Polens.
-Russland
-Die Union der Sozialistischen Sowjetrepubliken betrachtet sich nicht als gebunden
-durch die Bestimmungen der Abschnitte 26 und 34 der Vereinbarung, welche die
-Zuständigkeit des Internationalen Gerichtshofs obligatorisch festsetzen. In der Frage
-der Zuweisung von Streitigkeiten über die Auslegung oder Anwendung der Verein17
-
-0.192.110.127.32
-
-Internationale Organisationen
-
-barung an den Internationalen Gerichtshof beharrt die UdSSR nach wie vor auf dem
-Standpunkt, dass in jedem Einzelfall die Zustimmung aller Streitparteien eingeholt
-werden muss, bevor die Streitigkeit beim Internationalen Gerichtshof anhängig
-gemacht werden kann. Dieser Vorbehalt gilt auch für die Bestimmung des Abschnittes 34, wonach das Gutachten des Gerichtshofs als bindend anzuerkennen ist.
 Schweiz7
-(Artikel VI Abschnitt 19 Absatz 2). Die Schweiz behält sich die Möglichkeit vor,
-Gesuchen der Agentur um Aufschiebung der Aufbietung nicht stattzugeben, wobei
-es die Meinung hat, dass die zuständigen Bundesbehörden diese Gesuche mit
-Wohlwollen prüfen werden.
-Singapur
-Die Beamten der Agentur, die singapurische Staatsangehörige sind, werden von der
-Besteuerung der ihnen von der Agentur bezahlten Gehälter nicht ausgenommen
-werden.
-Thailand
-Beamte der Agentur, denen auf Grund dieser Vereinbarung Privilegien und Immunitäten zustehen, werden, wenn sie die thailändische Staatsangehörigkeit besitzen, von
-der Verpflichtung zur nationalen Dienstleistung nicht befreit.
-Türkei
-Was den Aufschub der Aufbietung zu nationalen Dienstleistungen nach Abschnitt 19
-der Vereinbarung betrifft, so gelten für türkische Bürger, die von der Internationalen
-Atomenergie-Agentur beschäftigt werden, die diesbezüglichen Bestimmungen des
-türkischen Gesetzes.
-Die Beamten türkischer Staatsangehörigkeit, welche die Internationale Atomenergie-Agentur in offizieller Mission in die Türkei schickt, müssen die Steuern bezahlen, die für türkische Bürger erhoben werden. Sie füllen jedes Jahr ihre Steuererklärung aus, wie dies die Bestimmungen von Abschnitt 2, Teil 4 des Gesetzes über die
-Einkommenssteuer, Nr. 5421, verlangen.
-Ukraine
-Materiell gleicher Vorbehalt wie Russland.
-Ungarn
-Die Ungarische Volksrepublik nimmt die Abschnitte 26 und 34 der Vereinbarung
-mit dem Vorbehalt an, dass Streitigkeiten über die Auslegung und Anwendung der
-Vereinbarung nur mit Zustimmung aller an einer Streitigkeit beteiligten Parteien
-dem Internationalen Gerichtshof unterbreitet werden können. Die Ungarische Volksrepublik macht ferner einen Vorbehalt zu der Bestimmung des Abschnittes 34,
-wonach das Gutachten des Gerichtshofs in gewissen Fällen bindend ist.
+Artikel VI Abschnitt 19 Absatz 2
+Die Schweiz behält sich die Möglichkeit vor, Gesuchen der Agentur um Aufschiebung der Aufbietung nicht stattzugeben, wobei es die Meinung hat, dass die zuständigen Bundesbehörden diese Gesuche mit Wohlwollen prüfen werden.
 
 7
 
-18
+14
 
 Art. 2 des BB vom 18. Juni 1969 (AS 1970 114)

@@ -4,8 +4,8 @@ sr: "0.192.110.127.32"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/116_118_118"
 title: "Accord du 1<sup>er</sup> juillet 1959 sur les privilèges et immunités de l'Agence internationale de l'énergie atomique"
 lang: "fr"
-version: "2007-06-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20070606/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20070606-fr-pdf-a.pdf"
+version: "2011-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/116_118_118/20111005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1970-116_118_118-20111005-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,13 +16,14 @@ Texte original
 Accord
 sur les privilèges et immunités de l’Agence internationale
 de l’énergie atomique
-(Du 1er juillet 1959)
 Approuvé par le Conseil des Gouverneurs le 1er juillet 1959
 Approuvé par l’Assemblée fédérale le 18 juin 19691
 Instrument d’acceptation déposé par la Suisse le 16 septembre 1969
 Entré en vigueur pour la Suisse le 16 septembre 1969
 
-(Etat le 6 juin 2007)
+(Etat le 5
+
+octobre 2011)
 
 Attendu que le par. C de l’Art. XV du Statut de l’Agence internationale de l’énergie
 atomique2 dispose que la capacité juridique et les privilèges et immunités mentionnés dans ledit Article doivent être définis dans un accord ou des accords distincts qui
@@ -42,10 +43,11 @@ privilèges et immunités des institutions spécialisées;
 propos, à l’accepter.
 
 RO 1970 118; FF 1969 I 217
-1
 RO 1970 117
-2
 RS 0.732.011
+
+1
+2
 
 1
 
@@ -104,7 +106,7 @@ administrative, judiciaire ou législative.
 2
 
 Privilèges et immunités de l’Agence internationale
-de l’énergie atomique
+de l’énergie atomique. Ac.
 
 0.192.110.127.32
 
@@ -219,7 +221,7 @@ que celles qui sont accordées aux représentants de gouvernements étrangers
 en mission officielle temporaire;
 
 Privilèges et immunités de l’Agence internationale
-de l’énergie atomique
+de l’énergie atomique. Ac.
 
 f)
 
@@ -310,7 +312,7 @@ lever l’immunité accordée à un fonctionnaire dans tous les cas où, à son 
 6
 
 Privilèges et immunités de l’Agence internationale
-de l’énergie atomique
+de l’énergie atomique. Ac.
 
 0.192.110.127.32
 
@@ -420,7 +422,7 @@ approbation qui ne sera donnée qu’après consultation avec le Directeur gén�
 cette procédure pour la personne contre laquelle elle est intentée.
 
 Privilèges et immunités de l’Agence internationale
-de l’énergie atomique
+de l’énergie atomique. Ac.
 
 Art. IX
 
@@ -525,7 +527,7 @@ RS 0.193.501
 RS 0.120
 
 Privilèges et immunités de l’Agence internationale
-de l’énergie atomique
+de l’énergie atomique. Ac.
 
 0.192.110.127.32
 
@@ -554,10 +556,11 @@ conformément à la procédure prévue à la section 38.
 
 Organisations internationales
 
-Champ d'application le 6 juin 20075
+Champ d’application le 5 octobre 20115
 Etats parties
 
 Ratification
+Adhésion (A)
 Déclaration de
 succession (S)
 
@@ -570,6 +573,7 @@ Bélarus*
 Belgique*
 Bénin
 Bolivie
+Bosnie et Herzégovine*
 Brésil
 Bulgarie*
 Cameroun
@@ -597,9 +601,6 @@ Iran
 Iraq
 Irlande
 Islande
-Italie*
-Jamaïque
-Japon
 
 13 septembre
 10 avril
@@ -610,6 +611,7 @@ Japon
 26 octobre
 30 janvier
 10 avril
+11 juin
 13 juin
 17 juin
 22 septembre
@@ -637,9 +639,6 @@ Japon
 23 novembre
 29 février
 19 mars
-20 juin
-5 septembre
-18 avril
 
 5
 
@@ -656,6 +655,7 @@ Entrée en vigueur
 1965
 0203
 1968
+2009
 1966
 1968
 1988
@@ -683,9 +683,6 @@ Entrée en vigueur
 1960
 1972
 2007
-1985
-1967
-1963
 
 13 septembre
 10 avril
@@ -696,6 +693,7 @@ Entrée en vigueur
 26 octobre
 30 janvier
 10 avril
+11 juin
 13 juin
 17 juin
 22 septembre
@@ -723,9 +721,6 @@ Entrée en vigueur
 23 novembre
 29 février
 19 mars
-20 juin
-5 septembre
-18 avril
 
 2002
 2003
@@ -736,6 +731,7 @@ Entrée en vigueur
 1965
 2003
 1968
+2009
 1966
 1968
 1988
@@ -763,24 +759,29 @@ Entrée en vigueur
 1960
 1972
 2007
-1985
-1967
-1963
 
-Une version du champ d'application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+RO 1970 129, 1974 263, 1982 1287 2089, 1984 198, 1985 500, 1986 177, 1987 469, 1988
+1748, 1990 560 1601, 2004 2979, 2007 4391 et 2011 4883.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 0.192.110.127.32
 
 Privilèges et immunités de l’Agence internationale
-de l’énergie atomique
+de l’énergie atomique. Ac.
 
 Etats parties
 
 Ratification
+Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Italie*
+Jamaïque
+Japon
 Jordanie*
 Kazakhstan
 Koweït
@@ -790,17 +791,23 @@ Luxembourg*
 Maroc*
 Maurice
 Mexique*
+Moldova*
 Mongolie
 Monténégro
+Mozambique
 Nicaragua
 Niger
 Nigéria
 Norvège
 Nouvelle-Zélande
+Oman
 Pakistan*
 Pays-Bas*
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Philippines
 Pologne*
 Portugal
@@ -815,14 +822,10 @@ Singapour*
 Slovaquie
 Slovénie
 Suède
-Suisse*
-Syrie
-Thaïlande*
-Tunisie
-Turquie*
-Ukraine*
-Vietnam
 
+20 juin
+5 septembre
+18 avril
 27 octobre
 9 avril
 15 septembre
@@ -832,17 +835,104 @@ Vietnam
 30 mars
 7 avril
 19 octobre
+22 décembre
 12 janvier
 21 mars
+15 mars
 17 octobre
 17 juin
 4 avril
 10 octobre
 22 juin
+3 août
 16 avril
 29 août
 29 août
-1er janvier
+29 août
+
+1985
+1967
+1963
+1982
+1998
+1998
+2000
+2001
+1972
+1977
+1975
+1983
+2008
+1976
+2007 S
+2011
+1977
+1969
+2007
+1961
+1961
+2010 A
+1963
+1963
+1963
+1963
+
+20 juin
+5 septembre
+18 avril
+27 octobre
+9 avril
+15 septembre
+5 janvier
+28 février
+24 mars
+30 mars
+7 avril
+19 octobre
+22 décembre
+12 janvier
+30 octobre
+15 mars
+17 octobre
+17 juin
+4 avril
+10 octobre
+22 juin
+3 août
+16 avril
+29 août
+29 août
+29 août
+
+1985
+1967
+1963
+1982
+1998
+1998
+2000
+2001
+1972
+1977
+1975
+1983
+2008
+1976
+2006
+2011
+1977
+1969
+2007
+1961
+1961
+2010
+1963
+1963
+1963
+1963
+
+29 août
+29 août
 17 décembre
 24 juillet
 27 novembre
@@ -857,38 +947,9 @@ Vietnam
 10 février
 7 juillet
 8 septembre
-16 septembre
-18 décembre
-15 mai
-28 décembre
-26 juin
-5 octobre
-31 juillet
 
-*
-
-Entrée en vigueur
-
-1982
-1998
-1998
-2000
-2001
-1972
-1977
-1975
-1983
-1976
-2007 S
-1977
-1969
-2007
-1961
-1961
 1963
 1963
-1963
-1986
 1962
 1970
 2006
@@ -903,34 +964,9 @@ Entrée en vigueur
 1993 S
 1992 S
 1961
-1969
-1989
-1962
-1967
-1978
-1966
-1969
 
-27 octobre
-9 avril
-15 septembre
-5 janvier
-28 février
-24 mars
-30 mars
-7 avril
-19 octobre
-12 janvier
-30 octobre
-17 octobre
-17 juin
-4 avril
-10 octobre
-22 juin
-16 avril
 29 août
 29 août
-1er janvier
 17 décembre
 24 juillet
 27 novembre
@@ -945,34 +981,9 @@ Entrée en vigueur
 27 septembre
 21 septembre
 8 septembre
-16 septembre
-18 décembre
-15 mai
-28 décembre
-26 juin
-5 octobre
-31 juillet
 
-1982
-1998
-1998
-2000
-2001
-1972
-1977
-1975
-1983
-1976
-2006
-1977
-1969
-2007
-1961
-1961
 1963
 1963
-1963
-1986
 1962
 1970
 2006
@@ -987,199 +998,81 @@ Entrée en vigueur
 1993
 1992
 1961
-1969
-1989
-1962
-1967
-1978
-1966
-1969
-
-Réserves et déclarations, voir ci-après.
-
 13
 
 0.192.110.127.32
 
 Organisations internationales
 
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Suisse*
+Syrie
+Tadjikistan
+Thaïlande*
+Tunisie
+Turquie*
+Ukraine*
+Vietnam
+
+16 septembre
+18 décembre
+11 mai
+15 mai
+28 décembre
+26 juin
+5 octobre
+31 juillet
+
+Entrée en vigueur
+
+1969
+1989
+2009
+1962
+1967
+1978
+1966
+1969
+
+16 septembre
+18 décembre
+11 mai
+15 mai
+28 décembre
+26 juin
+5 octobre
+31 juillet
+
+1969
+1989
+2009
+1962
+1967
+1978
+1966
+1969
+
+* Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en anglais peuvent être consultés à l’adresse du site Internet de l’Agence
+internationale de l’énergie atomique (AIEA): www.aiea.org ou obtenus à la Direction du
+droit international public (DDIP), Section des traités internationaux, 3003 Berne.
+
 Réserves et déclarations
-Allemagne
-Concernant l’art. VI, section 18, let. a (ii), de l’Accord, la République Fédérale
-d’Allemagne se réserve le droit d’imposer les nationaux de la RF d’Allemagne pour
-autant qu’elle n’a pas renoncé à ce droit en vertu de traités sur la double imposition.
-Belgique
-Conformément à l’art. XII, section 38, de l’Accord sur les privilèges et immunités de
-l’Agence internationale de l’énergie atomique, approuvé par le Conseil des Gouverneurs à Vienne, le 1er juillet 1959, le Gouvernement du Royaume de Belgique
-déclare exclure de l’application dudit Accord les dispositions contenues dans la dernière phrase de la section 20 de l’art. VI.
-Bélarus
-Même réserve que celle de la Russie.
-Bulgarie
-En substance, même réserve que celle de la Russie.
-Canada
-L’exonération d’impôts ou de droits de douane exigés par des lois en vigueur au
-Canada ne s’applique pas aux citoyens canadiens résidant au Canada ou y ayant leur
-résidence habituelle.
-Chili
-a) Le Gouvernement chilien fait une réserve en vertu de laquelle les privilèges et
-immunités conférés aux fonctionnaires de l’Agence internationale de l’énergie atomique ne seront pas appliqués aux ressortissants chiliens exerçant une activité au
-Chili en qualité de fonctionnaires de l’Agence.
-b) Le Gouvernement chilien fait une réserve quant aux dispositions de la section 4
-dans le sens que, conformément à la pratique constitutionnelle et au droit national
-chiliens, les biens et avoirs de l’Agence internationale de l’énergie atomique peuvent
-être expropriés en vertu d’une loi générale ou spéciale autorisant l’expropriation
-pour des motifs d’importance publique ou d’intérêt national déterminés par le législateur.
-Chine
-La Chine émet des réserves au sujet des sections 26 et 34, qui stipulent que les différends seront portés devant la Cour internationale de Justice et que l’avis de la Cour
-sera accepté par les parties comme décisif.
-(Une note expliquant ces réserves est libellée comme suit:
-Les réserves auxquelles il est fait référence dans ledit instrument ne visent pas la totalité des dispositions de la section 26 de l’accord, mais seulement celles qui concernent
-le renvoi des différends devant la Cour internationale de Justice et le caractère décisif
-des avis de la Cour.)
-
-14
-
-Privilèges et immunités de l’Agence internationale
-de l’énergie atomique
-
-0.192.110.127.32
-
-Corée (Sud)
-Les membres du personnel recrutés sur place qui, en vertu de l’Accord, sont considérés comme fonctionnaires de l’Agence, ne jouissent pas des privilèges et immunités définis aux alinéas ii, iii, iv, v et vi de la section 18 et à la section 19.
-Cuba
-La République de Cuba ne se considère pas liée par les dispositions des sections 26
-et 34 des art. 8 et 10 de l’accord, en vertu desquelles la Cour internationale de Justice a juridiction obligatoire pour les différends portant sur l’interprétation ou sur
-l’application de l’accord. S’agissant de la compétence de la Cour internationale de
-Justice pour de tels différends, Cuba soutient que, pour soumettre un différend à la
-Cour, il faut obtenir dans chaque cas particulier le consentement de toutes les parties
-au différend.
-Danemark
-Nonobstant les dispositions des sections 20 et 32, le Gouvernement danois se réserve
-le droit d’appliquer la législation danoise sur les impôts directs et indirects aux ressortissants danois ainsi qu’aux personnes exerçant une activité commerciale au
-Danemark.
-Hongrie
-La République populaire hongroise accepte les sections 26 et 34 de l’Accord sous
-réserve que les différends portant sur l’interprétation ou l’application de l’Accord ne
-seront portés devant la Cour internationale de justice qu’avec le consentement de
-toutes les parties impliquées dans le différend. La République populaire hongroise
-fait également une réserve à l’égard de la disposition de la section 34, selon laquelle
-l’avis de la Cour sera, dans certains cas, accepté par les parties comme décisif.
-Indonésie
-Art. II, section 2b). L’Agence internationale de l’énergie atomique exerce sa capacité d’acquérir des biens immobiliers et d’en disposer en tenant dûment compte des
-lois et règlements nationaux.
-Art. X, section 34. En ce qui concerne la compétence de la Cour internationale de
-Justice en matière de différends portant sur l’interprétation ou l’application de
-l’accord, le Gouvernement indonésien se réserve le droit de maintenir que, dans chaque cas particulier, l’assentiment des parties au différend est nécessaire pour que la
-Cour statue.
-Art. VI, section 18. Les avantages et privilèges conférés par l’accord aux fonctionnaires de l’Agence, autres que ceux qui découlent également de l’Art. XV du Statut,
-tels que l’immunité de juridiction pour les actes accomplis par eux en leur qualité
-officielle (y compris leurs paroles et écrits), ne seront pas appliqués aux ressortissants indonésiens exerçant une activité en Indonésie en qualité de fonctionnaires de
-l’Agence.
-
-15
-
-0.192.110.127.32
-
-Organisations internationales
-
-Italie
-1. Se référant aux exonérations d’impôt prévues à la section 18, let. a), ii) de
-l’art. VI de l’accord, le Gouvernement italien se réserve le droit de prendre en considération le montant global des traitements et émoluments perçus par les fonctionnaires italiens de l’Agence résidant en Italie et par les autres fonctionnaires de l’Agence
-résidents permanents en Italie, aux fins de la taxation éventuelle des revenus découlant d’autres sources en Italie.
-2. L’immunité de juridiction prévue à l’art. III, section 3, à l’art. V, section 12, a), à
-l’art. VI, section 18, a), i) et à l’art. VII, section 23, a) et b), de l’accord ne
-s’applique pas en cas d’action civile intentée par un tiers pour les dommages résultant d’un accident causé par un véhicule automoteur appartenant à un fonctionnaire
-de l’Agence, à un représentant d’un membre aux réunions convoquées par l’Agence
-ou à un expert en mission pour l’Agence, ni en cas d’infraction à la réglementation
-de la circulation automobile intéressant les véhicules précités.
-Jordanie
-Les privilèges et immunités reconnus aux termes de cet accord ne seront pas étendus
-aux fonctionnaires de l’AIEA qui sont ressortissants jordaniens s’ils sont en poste en
-Jordanie même.
-Luxembourg
-En application des dispositions de l’art. XII, section 38, de l’accord, le Luxembourg
-ne donnera pas effet à la dernière phrase de la section 20 de l’art. VI dudit accord.
-Maroc
-L’AIEA doit tenir compte des lois et règlements nationaux dans l’acquisition et la
-jouissance de biens immobiliers au Maroc.
-Les privilèges et immunités reconnus par l’accord ne s’étendent pas aux fonctionnaires de l’AIEA de nationalité marocaine en service au Maroc.
-En cas de litige, tout recours devant la Cour internationale de Justice doit se faire sur
-la base d’un consentement de toutes les parties intéressées.
-Mexique
-1. En adhérant à l’accord, le Gouvernement mexicain déclare que la capacité
-d’acquérir et de disposer de biens immobiliers, mentionnée à la section 2 de l’art. II
-de l’accord, est soumise à la législation nationale en vigueur.
-2. Les fonctionnaires et les experts de l’Agence de nationalité mexicaine ne jouissent, dans l’exercice de leurs fonctions sur le territoire mexicain, que des privilèges
-qui leur sont conférés, suivant le cas, par les al. i), iii) et vi) de la section 18 et les
-par. a), b), c), d) et f) de la section 23, étant entendu que l’inviolabilité mentionnée
-au par. c) de la section 23 n’est accordée que pour les papiers et documents officiels.
-
-16
-
-Privilèges et immunités de l’Agence internationale
-de l’énergie atomique
-
-0.192.110.127.32
-
-3. Les dispositions relatives à la détention de fonds, d’or ou de devises de toute
-nature ainsi que de comptes dans une monnaie quelconque, et au transfert et à la
-convertibilité de telles monnaies sur le territoire mexicain sont soumises aux dispositions légales en vigueur dans ce domaine.
-(Le Gouvernement mexicain interprète cette réserve dans le sens que les dispositions
-légales pertinentes seront appliquées de manière à ne pas empêcher ni gêner
-l’exécution efficace des programmes d’assistance et de coopération techniques auxquels le Mexique participe.)
-Pakistan
-Les avantages et privilèges conférés par l’Accord aux fonctionnaires de l’Agence,
-autres que ceux qui découlent également de l’art. XV du statut, tels que l’immunité
-de juridiction pour les actes accomplis par eux en leur qualité officielle (y compris
-leurs paroles et écrits), ne seront pas appliqués aux ressortissants pakistanais exerçant une activité au Pakistan en qualité de fonctionnaire de l’Agence.
-Pays-Bas
-Le terme pays, aux sections 6 b et 8 b de l’art. III, et à la section 18 a vi de l’art. VI,
-doit être interprété comme signifiant l’un quelconque des pays du Royaume (c’est-àdire les Pays-Bas, le Surinam et les Antilles néerlandaises). Toutefois, à la section 27
-de l’art. VIII, le terme pays signifie le Royaume des Pays-Bas.
-Pologne
-La Pologne a fait la réserve aux sections 26 et 34 de l’accord que les différends
-concernant l’interprétation et l’application de l’accord ne seront portés devant la
-Cour internationale de justice qu’avec l’accord de toutes les parties au différend et
-que la République populaire de Pologne se réserve le droit de ne pas accepter l’avis
-consultatif de la Cour internationale de justice comme décisif.
-Roumanie
-Mêmes réserves que celles de la Pologne.
-Russie
-La Russie ne se considère pas comme liée par les dispositions des sections 26 et 34
-de l’Accord, qui prévoient la compétence obligatoire de la Cour internationale de
-Justice. En ce qui concerne la soumission à la Cour internationale de Justice des différends suscités par l’interprétation ou l’application de l’Accord, la Russie s’en tient
-à la position qu’elle a adoptée jusqu’à présent, à savoir que le consentement de toutes les parties à un différend est nécessaire dans chaque cas particulier pour porter ce
-différend devant la Cour internationale de Justice. Cette réserve s’applique également à la disposition de la section 34 prévoyant que l’avis consultatif de la Cour doit
-être accepté comme décisif.
-
-17
-
-0.192.110.127.32
-
-Organisations internationales
-
-Singapour
-Les fonctionnaires de l’Agence qui sont ressortissants singapouriens ne seront pas
-exemptés de l’imposition sur les traitements et salaires qui leur sont versés par
-l’Agence.
 Suisse6
-(art. VI, section 12, al. 2). La Suisse se réserve la faculté de ne pas accorder les sursis d’appel demandés par l’Agence, étant entendu que ces demandes feront l’objet
-d’un examen bienveillant de la part des autorités fédérales compétentes.
-Thaïlande
-Le Gouvernement thaïlandais accepte l’Accord avec la réserve que les fonctionnaires de l’Agence, bénéficiaires de privilèges et immunités en vertu dudit Accord, qui
-sont de nationalité thaïlandaise, ne sont pas exempts du service national obligatoire.
-Turquie
-En ce qui concerne les sursis d’appel au service national visés à la section 19 de
-l’accord, les dispositions pertinentes de la loi turque s’appliquent aux ressortissants
-turcs recrutés par l’Agence internationale de l’énergie atomique.
-Les fonctionnaires de nationalité turque que l’Agence internationale de l’énergie
-atomique envoie en mission en Turquie sont assujettis aux impôts perçus sur les ressortissants turcs. Ils établissent chaque année une déclaration de leurs revenus salariaux, conformément aux dispositions de la section 2 de la partie 4 de la Loi sur
-l’imposition des revenus no 5421.
-Ukraine
-En substance, même réserve que celle de la Russie.
+Art. VI, section 12, al. 2
+La Suisse se réserve la faculté de ne pas accorder les sursis d’appel demandés par
+l’Agence, étant entendu que ces demandes feront l’objet d’un examen bienveillant
+de la part des autorités fédérales compétentes.
 
 6
 
-18
+14
 
 Art. 2 de l’AF du 18 juin 1969 (RO 1970 117)
