@@ -4,8 +4,8 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Convention commune du 5 septembre 1997 sur la sûreté de la gestion du combustible usé et sur la sûreté de la gestion des déchets radioactifs"
 lang: "fr"
-version: "2010-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20100414/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20100414-fr-pdf-a.pdf"
+version: "2011-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20111005/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20111005-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvée par l’Assemblée fédérale le 14 décembre 19991
 Instrument de ratification déposé par la Suisse le 5 avril 2000
 Entrée en vigueur pour la Suisse le 18 juin 2001
 
-(Etat le 14
+(Etat le 5
 
-avril 2010)
+octobre 2011)
 
 Préambule
 Les Parties contractantes –
@@ -1290,14 +1290,22 @@ En foi de quoi, les soussignés, à ce dûment habilités, ont signé la présen
 Fait à Vienne, le 5 septembre 1997.
 (Suivent les signatures)
 
-Champ d'application le 14 avril 20108
+23
+
+0.732.11
+
+Energie
+
+Champ d’application le 5 octobre 20118
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Afrique du Sud
+Albanie
 Allemagne
+Arabie Saoudite
 Argentine
 Australie
 Autriche
@@ -1313,17 +1321,30 @@ de l'énergie atomique
 (CEEA/EURATOM)*
 Corée (Sud)
 Croatie
-Danemarkb
+Danemark b
 Emirats arabes unis
 Espagne
 Estonie
 Etats-Unis
 Finlande
 France
+Gabon
 Géorgie
+Ghana
+Grèce
+Hongrie
+Indonésie
+Irlande
+Islande
+Italie
+Japon*
+Kazakhstan
+Kirghizistan
 
 15 novembre
+29 juin
 13 octobre
+19 septembre
 14 novembre
 5 octobre
 13 juin
@@ -1336,7 +1357,9 @@ Géorgie
 21 octobre
 
 2006 A
+2011 A
 1998
+2011 A
 2000
 2003
 2001
@@ -1349,7 +1372,9 @@ Géorgie
 2009 A
 
 13 février
+27 septembre
 18 juin
+18 décembre
 18 juin
 3 novembre
 11 septembre
@@ -1362,7 +1387,9 @@ Géorgie
 19 janvier
 
 2007
+2011
 2001
+2011
 2001
 2003
 2001
@@ -1384,7 +1411,18 @@ Géorgie
 15 avril
 10 février
 27 avril
+29 avril
 22 juillet
+1er juin
+18 juillet
+2 juin
+1er avril
+20 mars
+27 janvier
+8 février
+26 août
+10 mars
+18 décembre
 
 2005 A
 2002
@@ -1396,7 +1434,18 @@ Géorgie
 2003
 2000
 2000
+2010 A
 2009 A
+2011 A
+2000
+1998
+2011
+2001
+2006 A
+2006
+2003 A
+2010
+2006 A
 
 2 janvier
 15 décembre
@@ -1408,7 +1457,18 @@ Géorgie
 14 juillet
 18 juin
 18 juin
+28 juillet
 20 octobre
+30 août
+18 juin
+18 juin
+30 juin
+18 juin
+27 avril
+9 mai
+24 novembre
+8 juin
+18 mars
 
 2006
 2002
@@ -1420,43 +1480,49 @@ Géorgie
 2003
 2001
 2001
+2010
 2009
+2011
+2001
+2001
+2011
+2001
+2006
+2006
+2003
+2010
+2007
 
 8
 
+24
+
 Entrée en vigueur
 
+La présente publication complète celles qui figurent au RO 2005 56, 2007 3935,
+2010 1627 et 2011 4905.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
-23
-
-0.732.11
-
-Energie
+Sûreté de la gestion du combustible usé et des déchets radioactifs
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Grèce
-Hongrie
-Irlande
-Islande
-Italie
-Japon*
-Kirghizistan
 Lettonie
 Lituanie
 Luxembourg
 Macédoine
 Maroc
+Mauritanie
 Moldova*
+Monténégro
 Nigéria
 Norvège
 Ouzbékistan
-Pays-Basc
+Pays-Bas c
 Pologne
 Portugal
 République tchèque
@@ -1472,19 +1538,14 @@ Tadjikistan
 Ukraine
 Uruguay
 
-18 juillet
-2 juin
-20 mars
-27 janvier
-8 février
-26 août
-18 décembre
 27 mars
 16 mars
 21 août
 31 décembre
 23 juillet
+19 septembre
 23 février
+9 août
 4 avril
 12 janvier
 19 juillet
@@ -1505,28 +1566,22 @@ Uruguay
 28 décembre
 
 *
-*
 
 a
 b
 c
 
-24
+0.732.11
 
 Entrée en vigueur
 
-2000
-1998
-2001
-2006 A
-2006
-2003 A
-2006 A
 2000
 2004
 2001
 2009 A
 1999
+2011 A
+2010 A
 2010 A
 2007 A
 1998
@@ -1548,18 +1603,13 @@ Entrée en vigueur
 2005 A
 
 18 juin
-18 juin
-18 juin
-27 avril
-9 mai
-24 novembre
-18 mars
-18 juin
 14 juin
 19 novembre
 31 mars
 18 juin
+18 décembre
 24 mai
+7 novembre
 3 juillet
 18 juin
 19 avril
@@ -1580,17 +1630,12 @@ Entrée en vigueur
 28 mars
 
 2001
-2001
-2001
-2006
-2006
-2003
-2007
-2001
 2004
 2001
 2010
 2001
+2011
+2010
 2010
 2007
 2001
@@ -1614,10 +1659,17 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Le texte en anglais peut être
 consulté à l’adresse du site Internet de l’Agence internationale de l’énergie atomique
-(AIEA): www.iaea.org (http://ola.iaea.org/OLA/treaties/multi.asp) ou obtenus
-à la Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+(AIEA): http://ola.iaea.org/OLA/treaties/multi.asp ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 La Convention ne s'applique pas à la Région administrative spéciale (RAS) Macao de la
 République populaire de Chine.
 La Convention ne s'applique pas aux îles Féroé et au Groenland.
 Pour le Royaume en Europe.
+
+25
+
+0.732.11
+
+26
+
+Energie

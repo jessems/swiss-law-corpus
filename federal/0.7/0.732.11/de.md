@@ -4,8 +4,8 @@ sr: "0.732.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/12"
 title: "Gemeinsames Übereinkommen vom 5. September 1997 über die Sicherheit der Behandlung abgebrannter Brennelemente und über die Sicherheit der Behandlung radioaktiver Abfälle"
 lang: "de"
-version: "2010-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20100414/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20100414-de-pdf-a.pdf"
+version: "2011-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/12/20111005/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-12-20111005-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 19992
 Schweizerische Ratifikationsurkunde hinterlegt am 5. April 2000
 In Kraft getreten für die Schweiz am 18. Juni 2001
 
-(Stand am 14. April 2010)
+(Stand am 5. Oktober 2010)
 
 Präambel
 Die Vertragsparteien,
@@ -885,22 +885,22 @@ Vorbereitungstagung
 
 (1) Eine Vorbereitungstagung der Vertragsparteien findet spätestens sechs Monate
 nach Inkrafttreten dieses Übereinkommens statt.
-
 (2) Auf dieser Tagung wird von den Vertragsparteien
 i)
 
 der Zeitpunkt für die in Artikel 30 bezeichnete erste Überprüfungstagung
 festgelegt. Diese Überprüfungstagung findet so bald wie möglich statt, spätestens jedoch dreissig Monate nach Inkrafttreten dieses Übereinkommens;
 
-17
-
-0.732.11
 ii)
-
-Energie
 
 eine Geschäftsordnung und Finanzregeln ausgearbeitet und durch Konsens
 angenommen;
+
+17
+
+0.732.11
+
+Energie
 
 iii) insbesondere und in Übereinstimmung mit der Geschäftsordnung Folgendes
 festgelegt:
@@ -1141,7 +1141,6 @@ iii) Wird eine solche Organisation Vertragspartei dieses Übereinkommens, so
 der sie angibt, welche Staaten Mitglieder der Organisation sind, welche Artikel dieses Übereinkommens auf sie anwendbar sind und welches der Umfang ihrer Zuständigkeit in dem von diesen Artikeln geregelten Bereich ist.
 iv) Eine solche Organisation besitzt keine zusätzliche Stimme neben den Stimmen ihrer Mitgliedstaaten.
 (5) Die Ratifikations-, Annahme-, Genehmigungs-, Beitritts- oder Bestätigungsurkunden werden beim Depositar hinterlegt.
-
 Art. 40
 
 Inkrafttreten
@@ -1153,19 +1152,18 @@ Charakter, die dieses Übereinkommen nach Hinterlegung der letzten zur Erfüllun
 der in Absatz 1 genannten Bedingungen notwendigen Urkunde ratifizieren, annehmen, genehmigen, ihm beitreten oder es bestätigen, tritt dieses Übereinkommen am
 neunzigsten Tag nach Hinterlegung der entsprechenden Urkunde beim Depositar
 durch diesen Staat oder diese Organisation in Kraft.
-
-22
-
-Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle
-
 Art. 41
-
-0.732.11
 
 Änderungen des Übereinkommens
 
 (1) Jede Vertragspartei kann Änderungen dieses Übereinkommens vorschlagen.
 Änderungsvorschläge werden auf einer Überprüfungstagung oder einer ausserordentlichen Tagung geprüft.
+22
+
+Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle
+
+0.732.11
+
 (2) Der Wortlaut jedes Änderungsvorschlags und die Begründung dafür werden
 dem Depositar vorgelegt, der den Vertragsparteien den Vorschlag spätestens neunzig Tage vor der Tagung, auf der er geprüft werden soll, übermittelt. Alle zu einem
 solchen Vorschlag eingelangten Stellungnahmen werden den Vertragsparteien vom
@@ -1199,13 +1197,6 @@ Depositar
 
 (1) Der Generaldirektor der Organisation ist Depositar dieses Übereinkommens.
 (2) Der Depositar unterrichtet die Vertragsparteien
-
-23
-
-0.732.11
-
-Energie
-
 i)
 
 von der Unterzeichnung dieses Übereinkommens und der Hinterlegung der
@@ -1217,6 +1208,12 @@ von dem Inkrafttreten dieses Übereinkommens nach Artikel 40;
 
 iii) von den nach Artikel 42 erfolgten Notifikationen der Kündigung dieses
 Übereinkommens und dem Zeitpunkt der Kündigung;
+23
+
+0.732.11
+
+Energie
+
 iv) von den von Vertragsparteien vorgelegten Änderungsvorschlägen zu diesem
 Übereinkommen und den auf der entsprechenden diplomatischen Konferenz
 oder der Tagung der Vertragsparteien angenommenen Änderungen sowie
@@ -1240,7 +1237,7 @@ Sicherheit der Behandlung abgebrannter Brennelemente und radioaktiver Abfälle
 
 0.732.11
 
-Geltungsbereich am 14. April 201011
+Geltungsbereich am 5. Oktober 201111
 Vertragsstaaten
 
 Ratifikation
@@ -1248,6 +1245,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Albanien
 Argentinien
 Australien
 Belarus
@@ -1262,13 +1260,17 @@ Europäische Atomgemeinschaft
 (EURATOM)*
 Finnland
 Frankreich
+Gabun
 Georgien
+Ghana
 Griechenland
+Indonesien
 Irland
 Island
 Italien
 Japan*
 Kanada
+Kasachstan
 Kirgisistan
 Korea (Süd-)
 Kroatien
@@ -1276,19 +1278,13 @@ Lettland
 Litauen
 Luxemburg
 Marokko
+Mauretanien
 Mazedonien
 Moldau*
-Niederlandec
-Nigeria
-Norwegen
-Österreich
-Polen
-Portugal
-Rumänien
-Russland
-Schweden
-Schweiz
+Montenegro
 
+29. Juni
+2011 B
 14. November 2000
 5. Oktober
 2003
@@ -1305,6 +1301,7 @@ Schweiz
 3. Februar
 2006
 
+27. September 2011
 18. Juni
 2001
 3. November 2003
@@ -1329,10 +1326,16 @@ Schweiz
 2000
 27. April
 2000
+29. April
+2010 B
 22. Juli
 2009 B
+1. Juni
+2011 B
 18. Juli
 2000
+1. April
+2011
 20. März
 2001
 27. Januar
@@ -1343,6 +1346,8 @@ Schweiz
 2003 B
 7. Mai
 1998
+10. März
+2010
 18. Dezember 2006 B
 16. November 2002
 10. Mai
@@ -1355,28 +1360,12 @@ Schweiz
 2001
 23. Juli
 1999
+19. September 2011 B
 31. Dezember 2009 B
 23. Februar
 2010 B
-26. April
-2000
-4. April
-2007 B
-12. Januar
-1998
-13. Juni
-2001
-5. Mai
-2000
-15. Mai
-2009 B
-6. September 1999
-19. Januar
-2006
-29. Juli
-1999
-5. April
-2000
+9. August
+2010 B
 
 2. Januar
 2006
@@ -1384,10 +1373,16 @@ Schweiz
 2001
 18. Juni
 2001
+28. Juli
+2010
 20. Oktober
 2009
+30. August
+2011
 18. Juni
 2001
+30. Juni
+2011
 18. Juni
 2001
 27. April
@@ -1397,6 +1392,8 @@ Schweiz
 24. November 2003
 18. Juni
 2001
+8. Juni
+2010
 18. März
 2007
 15. Dezember 2002
@@ -1409,34 +1406,18 @@ Schweiz
 19. November 2001
 18. Juni
 2001
+18. Dezember 2011
 31. März
 2010
 24. Mai
 2010
-18. Juni
-2001
-3. Juli
-2007
-18. Juni
-2001
-11. September 2001
-18. Juni
-2001
-13. August
-2009
-18. Juni
-2001
-19. April
-2006
-18. Juni
-2001
-18. Juni
-2001
+7. November 2010
 
 11
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (http://www.eda.admin.ch/vertraege).
+AS 2005 57, 2007 3935, 2010 1627 und 2011 4905. Eine aktualisierte Fassung des
+Geltungsbereiches findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
 
 25
 
@@ -1451,6 +1432,17 @@ Beitritt (B)
 
 Inkrafttreten
 
+Niederlandec
+Nigeria
+Norwegen
+Österreich
+Polen
+Portugal
+Rumänien
+Russland
+Saudi-Arabien
+Schweden
+Schweiz
 Senegal
 Slowakei
 Slowenien
@@ -1467,6 +1459,26 @@ Vereinigte Staaten
 Vereinigtes Königreich
 Zypern
 
+26. April
+2000
+4. April
+2007 B
+12. Januar
+1998
+13. Juni
+2001
+5. Mai
+2000
+15. Mai
+2009 B
+6. September 1999
+19. Januar
+2006
+19. September 2011 B
+29. Juli
+1999
+5. April
+2000
 24. Dezember 2008 B
 6. Oktober
 1998
@@ -1494,21 +1506,56 @@ Zypern
 21. Oktober
 2009 B
 
-24. März
 18. Juni
+2001
+3. Juli
+2007
 18. Juni
+2001
+11. September 2001
 18. Juni
-13. Februar
-11. März
+2001
+13. August
+2009
 18. Juni
-18. Juni
-18. Juni
-28. März
+2001
 19. April
-29. Oktober
-14. Juli
+2006
+18. Dezember 2011
 18. Juni
+2001
+18. Juni
+2001
+24. März
+2009
+18. Juni
+2001
+18. Juni
+2001
+18. Juni
+2001
+13. Februar
+2007
+11. März
+2008
+18. Juni
+2001
+18. Juni
+2001
+18. Juni
+2001
+28. März
+2006
+19. April
+2009
+29. Oktober
+2009
+14. Juli
+2003
+18. Juni
+2001
 19. Januar
+2010
 
 *
 
@@ -1518,26 +1565,10 @@ c
 
 26
 
-2009
-2001
-2001
-2001
-2007
-2008
-2001
-2001
-2001
-2006
-2009
-2009
-2003
-2001
-2010
-
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Der englische
 Text kann auf der Internetseite der Internationalen Atomenergie Agentur (IAEA):
-www.iaea.org (http://ola.iaea.org/OLA) eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+http://ola.iaea.org/OLA/treaties/multi.asp eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereinkommen gilt nicht für die Besondere Verwaltungsregion (SAR) Macau der
 Volksrepublik China
 Das Übereinkommen gilt nicht für die Färöer und Grönland.
