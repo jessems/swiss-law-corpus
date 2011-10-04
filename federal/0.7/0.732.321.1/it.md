@@ -4,8 +4,8 @@ sr: "0.732.321.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360"
 title: "Convenzione del 26 settembre 1986 sulla tempestiva notifica di un incidente nucleare"
 lang: "it"
-version: "2010-04-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20100414/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20100414-it-pdf-a.pdf"
+version: "2011-10-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1360_1360_1360/20111005/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1360_1360_1360-20111005-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 3 marzo 19882
 Istrumenti di ratificazione depositati dalla Svizzera il 31 maggio 1988
 Entrata in vigore per la Svizzera il 1° luglio 1988
 
-(Stato 14 aprile 2010)
+(Stato 5 ottobre 2011)
 
 Gli Stati Parte alla presente Convenzione,
 essendo a conoscenza che in un certo numero di Stati vengono svolte attività nucleari;
@@ -142,7 +142,7 @@ a)
 il momento, la localizzazione esatta se del caso, e la natura dell’incidente
 nucleare;
 
-Notifica di un incidente nucleare. Conv.
+Notifica di un incidente nucleare
 
 0.732.321.1
 
@@ -264,7 +264,7 @@ per il quale questa dichiarazione sia in vigore.
 
 RS 0.732.011
 
-Notifica di un incidente nucleare. Conv.
+Notifica di un incidente nucleare
 
 0.732.321.1
 
@@ -348,9 +348,6 @@ Depositario
 1. Il Direttore generale dell’Agenzia sarà il depositario della presente Convenzione.
 2. Il Direttore generale dell’Agenzia notificherà tempestivamente agli Stati Parte ed
 a tutti gli altri Stati:
-
-6
-
 a)
 
 ogni firma della presente Convenzione o di ogni Protocollo di emendamento;
@@ -378,16 +375,18 @@ f)
 
 ogni denuncia, effettuata in conformità dell’articolo 15.
 
-Notifica di un incidente nucleare. Conv.
-
 Art. 17
-
-0.732.321.1
 
 Testi autentici e copie autenticate
 
 L’originale della presente Convenzione, le cui versioni araba, cinese, francese,
 inglese, russa e spagnola fanno ugualmente fede, sarà depositato presso il Direttore
+6
+
+Notifica di un incidente nucleare
+
+0.732.321.1
+
 generale dell’Agenzia Internazionale dell’Energia Atomica che ne farà pervenire
 copie autentiche agli Stati Parte ed a tutti gli altri Stati.
 In fede di che i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione, aperta alla firma in conformità alle disposizioni del paragrafo 1
@@ -395,18 +394,13 @@ dell’articolo 12.
 Adottata dalla Conferenza generale dell’Agenzia Internazionale per l’Energia Atomica, riunita in sessione straordinaria a Vienna il 26 settembre 1986.
 (Seguono le firme)
 
-Campo di applicazione il 14 aprile 20104
-4
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
-
 7
 
 0.732.321.1
 
 Energia
 
+Campo di applicazione il 5 ottobre 20114
 Stati partecipanti
 
 Ratifica
@@ -424,6 +418,7 @@ Argentina*
 Armenia
 Australia*
 Austria
+Bahrein
 Bangladesh*
 Belarus*
 Belgio
@@ -445,12 +440,10 @@ Costa Rica
 Croazia
 Cuba*
 Danimarca
+Dominicana, Repubblica
 Egitto*
 El Salvador*
 Emirati Arabi Uniti*
-Estonia
-Filippine
-Finlandia
 
 30 settembre
 15 gennaio
@@ -460,6 +453,7 @@ Finlandia
 24 agosto
 22 settembre
 18 febbraio
+5 maggio
 7 gennaio
 26 gennaio
 4 gennaio
@@ -484,6 +478,7 @@ Finlandia
 1993 A
 1987
 1988
+2011 A
 1988 A
 1987
 1999
@@ -508,6 +503,7 @@ Finlandia
 24 settembre
 23 ottobre
 20 marzo
+4 giugno
 7 febbraio
 26 febbraio
 4 febbraio
@@ -532,6 +528,7 @@ Finlandia
 1993
 1987
 1988
+2011
 1988
 1987
 1999
@@ -553,86 +550,54 @@ Finlandia
 29 settembre
 8 gennaio
 26 settembre
+29 aprile
 6 luglio
 26 gennaio
 2 ottobre
-9 maggio
-5 maggio
-11 dicembre
 
 1990 A
 1991
 1992 S
 1991
 1986 F
+2010 A
 1988
 2005 A
 1987 A
-1994 A
-1997 A
-1986
 
 9 luglio
 17 ottobre
 8 ottobre
 8 febbraio
 27 ottobre
+29 maggio
 6 agosto
 26 febbraio
 2 novembre
-9 giugno
-5 giugno
-11 gennaio
 
 1990
 1991
 1991
 1991
 1986
+2010
 1988
 2005
 1987
-1994
-1997
-1987
 
-Francia*
-Gabon
-Germania*
-Giappone
-Giordania
-
-6 marzo
-19 febbraio
-14 settembre
-9 giugno
-11 dicembre
-
-1989
-2008
-1989
-1987
-1987
-
-6 aprile
-20 marzo
-15 ottobre
-10 luglio
-11 gennaio
-
-1989
-2008
-1989
-1987
-1988
+4
 
 8
 
 Entrata in vigore
 
+RU 1988 1367, 1989 398, 1990 1622, 1991 2218, 2005 1849, 2007 3595, 2010 1629 e
+2012 383. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
+
 0.732.321.1
 
-Notifica di un incidente nucleare. Conv.
+Notifica di un incidente nucleare
 
 Stati partecipanti
 
@@ -643,64 +608,223 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Estonia
+Filippine
+Finlandia
+Francia*
+Gabon
+Georgia
+Germania*
+Giappone
+Giordania
 Grecia
-6 giugno
 Guatemala
-8 agosto
 India*
-28 gennaio
 Indonesia*
-12 novembre
 Iran*
-9 ottobre
 Iraq*
-21 luglio
 Irlanda
-13 settembre
 Islanda
-27 settembre
 Israele*
-25 maggio
 Italia*
-8 febbraio
+Kazakistan
 Kuwait
-13 maggio
 Lettonia
-28 dicembre
 Libano
-17 aprile
 Libia
-13 agosto
 Liechtenstein
-19 aprile
 Lituania
-16 novembre
 Lussemburgo
-26 settembre
 Macedonia
-20 settembre
 Malaysia*
-1° settembre
 Mali
-1° ottobre
 Marocco
-7 ottobre
 Maurizio*
-17 agosto
 Messico
-10 maggio
 Moldova
-7 maggio
 Monaco*
-19 luglio
 Mongolia
-11 giugno
 Montenegro
-21 marzo
 Mozambico
-30 ottobre
 Myanmar*
+
+9 maggio
+5 maggio
+11 dicembre
+6 marzo
+19 febbraio
+6 ottobre
+14 settembre
+9 giugno
+11 dicembre
+6 giugno
+8 agosto
+28 gennaio
+12 novembre
+9 ottobre
+21 luglio
+13 settembre
+27 settembre
+25 maggio
+8 febbraio
+10 marzo
+13 maggio
+28 dicembre
+17 aprile
+13 agosto
+19 aprile
+16 novembre
+26 settembre
+20 settembre
+1° settembre
+1° ottobre
+7 ottobre
+17 agosto
+10 maggio
+7 maggio
+19 luglio
+11 giugno
+21 marzo
+30 ottobre
 18 dicembre
+
+Entrata in vigore
+
+1994 A
+1997 A
+1986
+1989
+2008
+2010 A
+1989
+1987
+1987
+1991
+1988
+1988
+1993
+2000
+1988
+1991
+1989
+1989
+1990
+2010 A
+2003 A
+1992 A
+1997
+2009 A
+1994
+1994 A
+2000
+1996 S
+1987 F
+2007
+1993
+1992 A
+1988
+1998 A
+1989
+1987
+2007 S
+2009 A
+1997 A
+
+9 giugno
+5 giugno
+11 gennaio
+6 aprile
+20 marzo
+5 novembre
+15 ottobre
+10 luglio
+11 gennaio
+7 luglio
+8 settembre
+28 febbraio
+13 dicembre
+9 novembre
+21 agosto
+14 ottobre
+28 ottobre
+25 giugno
+11 marzo
+9 aprile
+13 giugno
+28 gennaio
+18 maggio
+12 settembre
+20 maggio
+17 dicembre
+27 ottobre
+17 settembre
+2 ottobre
+30 ottobre
+7 novembre
+17 settembre
+10 giugno
+7 giugno
+19 agosto
+12 luglio
+3 giugno
+29 novembre
+18 gennaio
+
+1994
+1997
+1987
+1989
+2008
+2010
+1989
+1987
+1988
+1991
+1988
+1988
+1993
+2000
+1988
+1991
+1989
+1989
+1990
+2010
+2003
+1993
+1997
+2009
+1994
+1994
+2000
+1991
+1987
+2007
+1993
+1992
+1988
+1998
+1989
+1987
+2006
+2009
+1998
+
+9
+
+0.732.321.1
+
+Stati partecipanti
+
+Energia
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
+
 Nicaragua*
 11 novembre
 Nigeria
@@ -721,38 +845,63 @@ Organizzazione mondiale della
 sanità (PMS)*
 Paesi Bassi
 23 settembre
+Pakistan*
+11 settembre
+Panama
+1° aprile
+Perù*
+17 luglio
+Polonia
+24 marzo
+Portogallo
+30 aprile
+Qatar
+4 novembre
+Regno Unito*
+9 febbraio
+Romania*
+12 giugno
+Russia*
+23 dicembre
+Saint Vincent e Grenadine
+18 settembre
+Senegal
+24 dicembre
+Serbia
+5 febbraio
+Singapore
+15 dicembre
+Slovacchia*
+10 febbraio
+Slovenia
+7 luglio
+Spagna*
+13 settembre
+Sri Lanka*
+11 gennaio
+Stati Uniti*
+19 settembre
+Sudafrica*
+10 agosto
+Svezia
+27 febbraio
+Svizzera
+31 maggio
+Tagikistan
+1° settembre
+Tanzania
+27 gennaio
+Thailandia*
+21 marzo
+Tunisia
+24 febbraio
+Turchia*
+3 gennaio
+
+10
 
 Entrata in vigore
 
-1991
-1988
-1988
-1993
-2000
-1988
-1991
-1989
-1989
-1990
-2003 A
-1992 A
-1997
-2009 A
-1994
-1994 A
-2000
-1996 S
-1987 F
-2007
-1993
-1992 A
-1988
-1998 A
-1989
-1987
-2007 S
-2009 A
-1997 A
 1993 A
 1990
 1986 F
@@ -760,35 +909,6 @@ Entrata in vigore
 2009 A
 1990 A
 
-7 luglio
-8 settembre
-28 febbraio
-13 dicembre
-9 novembre
-21 agosto
-14 ottobre
-28 ottobre
-25 giugno
-11 marzo
-13 giugno
-28 gennaio
-18 maggio
-12 settembre
-20 maggio
-17 dicembre
-27 ottobre
-17 settembre
-2 ottobre
-30 ottobre
-7 novembre
-17 settembre
-10 giugno
-7 giugno
-19 agosto
-12 luglio
-3 giugno
-29 novembre
-18 gennaio
 12 dicembre
 10 settembre
 27 ottobre
@@ -796,35 +916,6 @@ Entrata in vigore
 8 agosto
 19 novembre
 
-1991
-1988
-1988
-1993
-2000
-1988
-1991
-1989
-1989
-1990
-2003
-1993
-1997
-2009
-1994
-1994
-2000
-1991
-1987
-2007
-1993
-1992
-1988
-1998
-1989
-1987
-2006
-2009
-1998
 1993
 1990
 1986
@@ -845,91 +936,6 @@ Entrata in vigore
 1988
 
 1991
-
-24 ottobre
-
-1991
-9
-
-0.732.321.1
-
-Energia
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-Firmato senza riserva
-di ratificazione (F)
-
-Pakistan*
-Panama
-Perù*
-Polonia
-Portogallo
-Qatar
-Regno Unito*
-Romania*
-Russia*
-Saint Vincent e Grenadine
-Senegal
-Serbia
-Singapore
-Slovacchia*
-Slovenia
-Spagna*
-Sri Lanka*
-Stati Uniti*
-Sudafrica*
-Svezia
-Svizzera
-Tanzania
-Thailandia*
-Tunisia
-Turchia*
-Ucraina*
-Ungheria
-Uruguay
-Vietnam*
-
-11 settembre
-1° aprile
-17 luglio
-24 marzo
-30 aprile
-4 novembre
-9 febbraio
-12 giugno
-23 dicembre
-18 settembre
-24 dicembre
-5 febbraio
-15 dicembre
-10 febbraio
-7 luglio
-13 settembre
-11 gennaio
-19 settembre
-10 agosto
-27 febbraio
-31 maggio
-27 gennaio
-21 marzo
-24 febbraio
-3 gennaio
-26 gennaio
-10 marzo
-21 dicembre
-29 settembre
-
-*
-
-10
-
-Entrata in vigore
-
 1989 A
 1999
 1995 A
@@ -951,15 +957,13 @@ Entrata in vigore
 1987
 1987
 1988
+2011 A
 2005 A
 1989
 1989
 1991
-1987
-1987
-1989 A
-1987 A
 
+24 ottobre
 12 ottobre
 2 maggio
 17 agosto
@@ -981,15 +985,13 @@ Entrata in vigore
 10 settembre
 30 marzo
 1° luglio
+1° ottobre
 26 febbraio
 21 aprile
 27 marzo
 3 febbraio
-26 febbraio
-10 aprile
-21 gennaio
-30 ottobre
 
+1991
 1989
 1999
 1995
@@ -1011,10 +1013,49 @@ Entrata in vigore
 1987
 1987
 1988
+2011
 2005
 1989
 1989
 1991
+
+0.732.321.1
+
+Notifica di un incidente nucleare
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+Firmato senza riserva
+di ratificazione (F)
+
+Ucraina*
+Ungheria
+Uruguay
+Vietnam*
+
+26 gennaio
+10 marzo
+21 dicembre
+29 settembre
+
+*
+
+Entrata in vigore
+
+1987
+1987
+1989 A
+1987 A
+
+26 febbraio
+10 aprile
+21 gennaio
+30 ottobre
+
 1987
 1987
 1990
@@ -1023,5 +1064,13 @@ Entrata in vigore
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi inglesi possono essere
 consultati sul sito Internet dell'Agenzia Internazionale per l’Energia Atomica (IAEA)
-http://www.iaea.org, oppure ottenuti presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+www.iaea.org/Publications/Documents/Infcircs/, oppure ottenuti presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+
+11
+
+0.732.321.1
+
+12
+
+Energia
