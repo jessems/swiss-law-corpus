@@ -4,8 +4,8 @@ sr: "0.747.305.151"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/417"
 title: "Übereinkommen vom 28. Juli 1994 zur Durchführung des Teiles XI des Seerechtsübereinkommens der Vereinten Nationen vom 10. Dezember 1982 (mit Anlage)"
 lang: "de"
-version: "2009-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/417/20090531/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-417-20090531-de-pdf-a.pdf"
+version: "2011-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/417/20111006/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-417-20111006-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 19. Dezember 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Mai 2009
 In Kraft getreten für die Schweiz am 31. Mai 2009
 
-(Stand am 31. Mai 2009)
+(Stand am 6. Oktober 2011)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Anerkennung des bedeutenden Beitrags, den das Seerechtsübereinkommen der
@@ -1001,7 +1001,7 @@ Durchführung des Teiles XI des Seerechtsübereinkommens. Übereink.
 
 0.747.305.151
 
-Geltungsbereich am 25. Mai 20094
+Geltungsbereich am 6. Oktober 20114
 Vertragsstaaten
 
 Ratifikation
@@ -1013,6 +1013,7 @@ Inkrafttreten
 
 Albanien
 Algerien
+Angola
 Äquatorialguinea
 Argentinien
 Armenien
@@ -1037,9 +1038,9 @@ Costa Rica
 Côte d’Ivoire
 Dänemark
 Deutschland
+Dominikanische Republik
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)
+Europäische Union
 Fidschi
 Finnland
 Frankreich
@@ -1047,14 +1048,12 @@ Gabun
 Georgien
 Grenada
 Griechenland
-Guatemala
-Guinea
-Guyana
 
 23. Juni
 2003
 11. Juni
 1996
+7. September 2010 B
 21. Juli
 1997
 1. Dezember 1995
@@ -1097,13 +1096,33 @@ Guyana
 16. November 2004
 14. Oktober
 1994
+10. Juli
+2009
 26. August
 2005 B
+1. April
+1998
+28. Juli
+1995
+21. Juni
+1996
+11. April
+1996
+11. März
+1998
+21. März
+1996
+28. Juli
+1995
+21. Juli
+1995
 
 23. Juli
 2003
 28. Juli
 1996
+7. Oktober
+2010
 20. August
 1997
 28. Juli
@@ -1145,58 +1164,30 @@ Guyana
 16. Dezember 2004
 28. Juli
 1996
+10. August
+2008
 25. September 2005
-
-1. April
-1998
-28. Juli
-1995
-21. Juni
-1996
-11. April
-1996
-11. März
-1998
-21. März
-1996
-28. Juli
-1995
-21. Juli
-1995
-11. Februar
-1997
-28. Juli
-1995
-25. September 2008 B
-
 1. Mai
+1998
 28. Juli
+1996
 28. Juli
+1996
 28. Juli
+1996
 10. April
+1998
 28. Juli
+1996
 28. Juli
+1996
 28. Juli
-13. März
-28. Juli
-25. Oktober
+1996
 
 4
 
-1998
-1996
-1996
-1996
-1998
-1996
-1996
-1996
-1997
-1996
-2008
-
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2009 3431 und 2011 5147. Eine aktualisierte Fassung des Geltungsbereichs findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 21
 
@@ -1213,6 +1204,9 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Guatemala
+Guinea
+Guyana
 Haiti
 Honduras
 Indien
@@ -1242,6 +1236,7 @@ Liberia
 Litauen
 Luxemburg
 Madagaskar
+Malawi
 Malaysia
 Malediven
 Malta
@@ -1251,12 +1246,12 @@ Mauritius
 Mazedonien
 Mexiko
 Mikronesien
-Moldau
-Monaco
-Mongolei
-Montenegro
-Mosambik
 
+11. Februar
+1997
+28. Juli
+1995
+25. September 2008 B
 31. Juli
 1996 B
 28. Juli
@@ -1309,6 +1304,7 @@ Mosambik
 2000
 22. August
 2001
+28. September 2010
 14. Oktober
 1996
 7. September 2000
@@ -1324,17 +1320,13 @@ Mosambik
 10. April
 2003 B
 6. September 1995
-6. Februar
-2007
-20. März
-1996
-13. August
-1996
-23. Oktober
-2006 N
-13. März
-1997 B
 
+13. März
+1997
+28. Juli
+1996
+25. Oktober
+2008
 30. August
 1996
 27. August
@@ -1386,6 +1378,8 @@ Mosambik
 12. Dezember 2003
 4. November 2000
 21. September 2001
+28. Oktober
+2010
 13. November 1996
 7. Oktober
 2000
@@ -1403,15 +1397,6 @@ Mosambik
 2003
 28. Juli
 1996
-8. März
-2007
-28. Juli
-1996
-12. September 1996
-3. Juni
-2006
-12. April
-1997
 
 22
 
@@ -1428,19 +1413,29 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Moldau
+Monaco
+Mongolei
+Montenegro
+Mosambik
 Myanmar
 Namibia
 Nauru
 Nepal
+Neuseeland
 Nicaragua
 Niederlandea
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Nigeria
 Niue
 Norwegen
 Oman
 Österreich*
 Pakistan
+Panama
 Papua-Neuguinea
 Paraguay
 Philippinen
@@ -1459,19 +1454,17 @@ Serbien
 Seychellen
 Sierra Leone
 Simbabwe
-Singapur
-Slowakei
-Slowenien
-Spanien
-Sri Lanka
-Südafrika
-Suriname
-Tansania
-Togo
-Tonga
-Trinidad und Tobago
-Tschechische Republik
 
+6. Februar
+2007
+20. März
+1996
+13. August
+1996
+23. Oktober
+2006 N
+13. März
+1997 B
 21. Mai
 1996 B
 28. Juli
@@ -1479,10 +1472,42 @@ Tschechische Republik
 23. Januar
 1996
 2. November 1998
+19. Juli
+1996
 3. Mai
 2000
 28. Juni
 1996
+13. Februar
+2009
+
+8. März
+2007
+28. Juli
+1996
+12. September 1996
+3. Juni
+2006
+12. April
+1997
+28. Juli
+1996
+28. Juli
+1996
+28. Juli
+1996
+2. Dezember 1998
+18. August
+1996
+2. Juni
+2000
+28. Juli
+1996
+13. Februar
+2009
+
+13. Februar
+2009
 13. Februar
 2009
 28. Juli
@@ -1497,6 +1522,8 @@ Tschechische Republik
 1995
 26. Februar
 1997
+1. Juli
+1996 B
 14. Januar
 1997
 10. Juli
@@ -1528,40 +1555,9 @@ Tschechische Republik
 12. Dezember 1994
 28. Juli
 1995
-17. November 1994
-8. Mai
-1996
-16. Juni
-1995
-15. Januar
-1997
-28. Juli
-1995
-23. Dezember 1997
-9. Juli
-1998
-25. Juni
-1998
-28. Juli
-1995
-2. August
-1995
-28. Juli
-1995
-21. Juni
-1996
 
-28. Juli
-1996
-28. Juli
-1996
-28. Juli
-1996
-2. Dezember 1998
-2. Juni
-2000
-28. Juli
-1996
+13. Februar
+2009
 13. Februar
 2009
 28. Juli
@@ -1575,6 +1571,8 @@ Tschechische Republik
 1996
 28. März
 1997
+31. Juli
+1996
 13. Februar
 1997
 28. Juli
@@ -1609,30 +1607,6 @@ Tschechische Republik
 1996
 28. Juli
 1996
-28. Juli
-1996
-28. Juli
-1996
-28. Juli
-1996
-14. Februar
-1997
-28. Juli
-1996
-22. Januar
-1998
-8. August
-1998
-25. Juli
-1998
-28. Juli
-1996
-28. Juli
-1996
-28. Juli
-1996
-28. Juli
-1996
 
 23
 
@@ -1649,6 +1623,20 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Singapur
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+Südafrika
+Suriname
+Tansania
+Thailand
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republik
 Tunesien
 Tuvalu
 Uganda
@@ -1677,10 +1665,33 @@ Henderson und Pitcairn)
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
-Turks- und Caicosinseln
-Vietnam
-Zypern
 
+17. November 1994
+8. Mai
+1996
+16. Juni
+1995
+15. Januar
+1997
+28. Juli
+1995
+23. Dezember 1997
+9. Juli
+1998
+25. Juni
+1998
+15. Mai
+2011 B
+28. Juli
+1995
+2. August
+1995
+28. Juli
+1995
+14. August
+2009
+21. Juni
+1996
 24. Mai
 2002
 9. Dezember 2002
@@ -1705,6 +1716,33 @@ Zypern
 25. Juli
 1997
 
+28. Juli
+1996
+28. Juli
+1996
+28. Juli
+1996
+14. Februar
+1997
+28. Juli
+1996
+22. Januar
+1998
+8. August
+1998
+25. Juli
+1998
+14. Juni
+2011
+28. Juli
+1996
+28. Juli
+1996
+28. Juli
+1996
+13. September 2009
+28. Juli
+1996
 23. Juni
 2002
 8. Januar
@@ -1777,33 +1815,61 @@ Zypern
 1997
 
 25. Juli
+
+1997
+
+24. August
+
+1997
+
+24
+
+Durchführung des Teiles XI des Seerechtsübereinkommens. Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung
+(N)
+
+Turks- und Caicosinseln
+Vietnam
+Zypern
+
 25. Juli
 27. April
 27. Juli
-
-1997
-1997
-2006 B
-1995
-
-24. August
-24. August
-26. Mai
-28. Juli
-
-1997
-1997
-2006
-1996
 
 *
 
 a
 
-24
+0.747.305.151
+
+Inkrafttreten
+
+1997
+2006 B
+1995
+
+24. August
+26. Mai
+28. Juli
+
+1997
+2006
+1996
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internet-Seite der Vereinten Nationen:
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich in Europa.
+
+25
+
+0.747.305.151
+
+26
+
+Schifffahrt
