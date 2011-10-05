@@ -4,8 +4,8 @@ sr: "0.747.305.151"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/417"
 title: "Accordo del 28 luglio 1994 relativo all'attuazione della Parte XI della Convenzione delle Nazioni Unite sul diritto del mare del 10 dicembre 1982 (con allegato)"
 lang: "it"
-version: "2009-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/417/20090531/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-417-20090531-it-pdf-a.pdf"
+version: "2011-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/417/20111006/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-417-20111006-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 19 dicembre 20082
 Strumento di ratifica depositato dalla Svizzera il 1° maggio 2009
 Entrato in vigore per la Svizzera il 31 maggio 2009
 
-(Stato 31 maggio 2009)
+(Stato 6 ottobre 2011)
 
 Gli Stati contraenti del presente Accordo,
 riconoscendo l’importante contributo della Convenzione delle Nazioni Unite sul
@@ -1015,7 +1015,7 @@ sono adottate per consenso.
 
 Navigazione marittima
 
-Campo d’applicazione il 25 maggio 20094
+Campo d’applicazione il 6 ottobre 20114
 Stati partecipanti
 
 Ratifica
@@ -1025,18 +1025,19 @@ successione (S)
 
 Albania
 Algeria
+Angola
 Arabia Saudita
 Argentina
 Armenia
 Australia
-Austria
-Bahama
+Austria*
+Bahamas
 Bangladesh
 Barbados
+Bielarus
 Belgio*
 Belize
 Benin
-Bielorussia
 Bolivia
 Botswana
 Brasile
@@ -1047,24 +1048,21 @@ Camerun
 Canada
 Capo Verde
 Ceca, Repubblica
+Ciad
 Cile
 Cina
 Cipro
-Comunità europea (CE/UE/CEE)
 Congo (Brazzaville)
-Corea del Sud
-Costa d’Avorio
+Corea (Sud)
 Costa Rica
+Côte d’Ivoire
 Croazia
 Cuba
 Danimarca
-Estonia
-Figi
-Filippine
-Finlandia
 
 23 giugno
 11 giugno
+7 settembre
 24 aprile
 1° dicembre
 9 dicembre
@@ -1073,10 +1071,10 @@ Finlandia
 28 luglio
 27 luglio
 28 luglio
+30 agosto
 13 novembre
 21 ottobre
 16 ottobre
-30 agosto
 28 aprile
 31 gennaio
 25 ottobre
@@ -1087,21 +1085,17 @@ Finlandia
 7 novembre
 23 aprile
 21 giugno
+14 agosto
 25 agosto
 7 giugno
 27 luglio
-1° aprile
 9 luglio
 29 gennaio
-28 luglio
 20 settembre
+28 luglio
 5 aprile
 17 ottobre
 16 novembre
-26 agosto
-28 luglio
-23 luglio
-21 giugno
 
 4
 
@@ -1111,6 +1105,7 @@ Entrata in vigore
 
 2003
 1996
+2010 A
 1996
 1995
 2002 A
@@ -1119,10 +1114,10 @@ Entrata in vigore
 1995
 2001 A
 1995
+2006 A
 1998
 1994
 1997
-2006 A
 1995
 2005 A
 2007
@@ -1133,24 +1128,21 @@ Entrata in vigore
 2003
 2008
 1996
+2009
 1997 A
 1996
 1995
-1998
 2008
 1996
-1995
 2001 A
+1995
 1995
 2002 A
 2004
-2005 A
-1995
-1997
-1996
 
 23 luglio
 28 luglio
+7 ottobre
 28 luglio
 28 luglio
 8 gennaio
@@ -1159,10 +1151,10 @@ Entrata in vigore
 28 luglio
 26 agosto
 28 luglio
+29 settembre
 13 dicembre
 28 luglio
 15 novembre
-29 settembre
 28 luglio
 2 marzo
 24 novembre
@@ -1173,27 +1165,25 @@ Entrata in vigore
 7 dicembre
 23 maggio
 28 luglio
+13 settembre
 24 settembre
 28 luglio
 28 luglio
-1° maggio
 8 agosto
-28 luglio
 28 luglio
 20 ottobre
 28 luglio
+28 luglio
 16 novembre
 16 dicembre
-25 settembre
-28 luglio
-22 agosto
-28 luglio
 
+RU 2009 3430 e 2011 5147
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 2003
 1996
+2010
 1996
 1996
 2003
@@ -1202,10 +1192,10 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1996
 2001
 1996
+2006
 1998
 1996
 1997
-2006
 1996
 2005
 2007
@@ -1216,21 +1206,17 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2003
 2008
 1996
+2009
 1997
 1996
 1996
-1998
 2008
-1996
 1996
 2001
 1996
+1996
 2002
 2004
-2005
-1996
-1997
-1996
 
 Diritto del mare. Acc. d'attuazione della parte XI della Conv.
 delle Nazioni Unite
@@ -1242,6 +1228,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Dominicana, Repubblica
+Estonia
+Figi
+Filippine
+Finlandia
 Francia
 Gabon
 Georgia
@@ -1275,17 +1266,15 @@ Lituania
 Lussemburgo
 Macedonia
 Madagascar
+Malawi
 Maldive
 Malesia
-Malta
-Marocco
-Mauritania
-Maurizio
-Messico
-Micronesia
-Moldova
-Monaco
 
+10 luglio
+26 agosto
+28 luglio
+23 luglio
+21 giugno
 11 aprile
 11 marzo
 21 marzo
@@ -1319,21 +1308,19 @@ Monaco
 5 ottobre
 19 agosto
 22 agosto
+28 settembre
 7 settembre
 14 ottobre
-26 giugno
-31 maggio
-17 luglio
-4 novembre
-10 aprile
-6 settembre
-6 febbraio
-20 marzo
 
 0.747.305.151
 
 Entrata in vigore
 
+2009
+2005 A
+1995
+1997
+1996
 1996
 1998
 1996
@@ -1367,17 +1354,15 @@ Entrata in vigore
 2000
 1994
 2001
+2010
 2000
 1996
-1996
-2007
-1996
-1994
-2003 A
-1995
-2007
-1996
 
+10 agosto
+25 settembre
+28 luglio
+22 agosto
+28 luglio
 28 luglio
 10 aprile
 28 luglio
@@ -1411,17 +1396,15 @@ Entrata in vigore
 4 novembre
 28 luglio
 21 settembre
+28 ottobre
 7 ottobre
 13 novembre
-26 luglio
-30 giugno
-16 agosto
-28 luglio
-10 maggio
-28 luglio
-8 marzo
-28 luglio
 
+2008
+2005
+1996
+1997
+1996
 1996
 1998
 1996
@@ -1455,8 +1438,136 @@ Entrata in vigore
 2000
 1996
 2001
+2010
 2000
 1996
+
+21
+
+0.747.305.151
+
+Navigazione marittima
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Malta
+Marocco
+Mauritania
+Maurizio
+Messico
+Micronesia
+Moldova
+Monaco
+Mongolia
+Montenegro
+Mozambico
+Myanmar
+Namibia
+Nauru
+Nepal
+Nicaragua
+Nigeria
+Niue
+Norvegia
+Nuova Zelanda
+Oman
+Paesi Bassia
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
+Pakistan
+Panama
+Papua Nuova Guinea
+Paraguay
+Polonia
+Portogallo
+Qatar
+Regno Unito
+Anguilla
+Bermuda
+Caimane, Isole
+Gibilterra
+Guernesey
+Isola di Man
+
+26 giugno
+31 maggio
+17 luglio
+4 novembre
+10 aprile
+6 settembre
+6 febbraio
+20 marzo
+13 agosto
+23 ottobre
+13 marzo
+21 maggio
+28 luglio
+23 gennaio
+2 novembre
+3 maggio
+28 luglio
+11 ottobre
+24 giugno
+19 luglio
+26 febbraio
+28 giugno
+13 febbraio
+
+1996
+2007
+1996
+1994
+2003 A
+1995
+2007
+1996
+1996
+2006 S
+1997 A
+1996 A
+1995
+1996
+1998
+2000
+1995
+2006
+1996 A
+1996
+1997 A
+1996
+2009
+
+26 luglio
+30 giugno
+16 agosto
+28 luglio
+10 maggio
+28 luglio
+8 marzo
+28 luglio
+12 settembre
+3 giugno
+12 aprile
+28 luglio
+28 luglio
+28 luglio
+2 dicembre
+2 giugno
+28 luglio
+10 novembre
+28 luglio
+18 agosto
+28 marzo
+28 luglio
+13 febbraio
+
 1996
 2007
 1996
@@ -1465,73 +1576,104 @@ Entrata in vigore
 1996
 2007
 1996
-21
+1996
+2006
+1997
+1996
+1996
+1996
+1998
+2000
+1996
+2006
+1996
+1996
+1997
+1996
+2009
 
-0.747.305.151
+13 febbraio
+13 febbraio
+26 febbraio
+1° luglio
+14 gennaio
+10 luglio
+13 novembre
+3 novembre
+9 dicembre
+25 luglio
+25 luglio
+25 luglio
+25 luglio
+25 luglio
+25 luglio
+25 luglio
+
+2009
+2009
+1997
+1996 A
+1997
+1995
+1998
+1997
+2002
+1997
+1997
+1997
+1997
+1997
+1997
+1997
+
+13 febbraio
+13 febbraio
+28 marzo
+31 luglio
+13 febbraio
+28 luglio
+13 dicembre
+3 dicembre
+8 gennaio
+24 agosto
+24 agosto
+24 agosto
+24 agosto
+24 agosto
+24 agosto
+24 agosto
+
+2009
+2009
+1997
+1996
+1997
+1996
+1998
+1997
+2003
+1997
+1997
+1997
+1997
+1997
+1997
+1997
+
+22
+
+Entrata in vigore
+
+Diritto del mare. Acc. d'attuazione della parte XI della Conv.
+delle Nazioni Unite
 
 Stati partecipanti
-
-Navigazione marittima
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
-Mongolia
-13 agosto
-Montenegro
-23 ottobre
-Mozambico
-13 marzo
-Myanmar
-21 maggio
-Namibia
-28 luglio
-Nauru
-23 gennaio
-Nepal
-2 novembre
-Nicaragua
-3 maggio
-Nigeria
-28 luglio
-Niue
-11 ottobre
-Norvegia
-24 giugno
-Oman
-26 febbraio
-Paesi Bassia
-28 giugno
-Antille olandesi
-13 febbraio
-Pakistan
-26 febbraio
-Papua Nuova Guinea
-14 gennaio
-Paraguay
-10 luglio
-Polonia
-13 novembre
-Portogallo
-3 novembre
-Qatar
-9 dicembre
-Regno Unito
-25 luglio
-Anguilla
-25 luglio
-Bermuda
-25 luglio
-Caimane, Isole
-25 luglio
-Gibilterra
-25 luglio
-Guernesey
-25 luglio
-Isola di Man
-25 luglio
 Isole Falkland e dipendenze
 (Georgia del Sud e isole
 Sandwich del Sud)
@@ -1558,219 +1700,92 @@ Romania
 17 dicembre
 Russia*
 12 marzo
-
-22
-
-Entrata in vigore
-
-1996
-2006 S
-1997 A
-1996 A
-1995
-1996
-1998
-2000
-1995
-2006
-1996 A
-1997 A
-1996
-2009
-1997
-1997
-1995
-1998
-1997
-2002
-1997
-1997
-1997
-1997
-1997
-1997
-1997
-
-12 settembre
-3 giugno
-12 aprile
-28 luglio
-28 luglio
-28 luglio
-2 dicembre
-2 giugno
-28 luglio
-10 novembre
-28 luglio
-28 marzo
-28 luglio
-13 febbraio
-28 marzo
-13 febbraio
-28 luglio
-13 dicembre
-3 dicembre
-8 gennaio
-24 agosto
-24 agosto
-24 agosto
-24 agosto
-24 agosto
-24 agosto
-24 agosto
-
-1996
-2006
-1997
-1996
-1996
-1996
-1998
-2000
-1996
-2006
-1996
-1997
-1996
-2009
-1997
-1997
-1996
-1998
-1997
-2003
-1997
-1997
-1997
-1997
-1997
-1997
-1997
-
-1997
-1997
-1997
-
-24 agosto
-24 agosto
-24 agosto
-
-1997
-1997
-1997
-
-1997
-
-24 agosto
-
-1997
-
-1997
-
-24 agosto
-
-1997
-
-1997
-1997
-1997
-1997
-1996 A
-1997 A
-
-24 agosto
-24 agosto
-24 agosto
-24 agosto
-16 gennaio
-11 aprile
-
-1997
-1997
-1997
-1997
-1997
-1997
-
-Diritto del mare. Acc. d'attuazione della parte XI della Conv.
-delle Nazioni Unite
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
 Salomone, Isole
-Samoa
-Seicelle
-Senegal
-Serbia
-Sierra Leone
-Singapore
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Sudafrica
-Suriname
-Svezia
-Svizzera
-Tanzania
-Togo
-Tonga
-Trinidad e Tobago
-Tunisie
-Tuvalu
-Ucraine*
-Uganda
-Ungheria
-Uruguay
-Vanuatu
-Vietnam
-Zambia
-Zimbabwe
-
 23 giugno
+Samoa
 14 agosto
+Seicelle
 15 dicembre
+Senegal
 25 luglio
+Serbia
 28 luglio
+Sierra Leone
 12 dicembre
+Singapore
 17 novembre
+Slovacchia
 8 maggio
+Slovenia
 16 giugno
+Spagna
 15 gennaio
+Sri Lanka
 28 luglio
+Sudafrica
 23 dicembre
+Suriname
 9 luglio
+Svezia
 25 giugno
+Svizzera
 1° maggio
+Tanzania
 25 giugno
+Thailandia
+15 maggio
+Togo
 28 luglio
+Tonga
 2 agosto
+Trinidad e Tobago
 28 luglio
+Tunisia
 24 maggio
+Tuvalu
 9 dicembre
+Ucraina*
 26 luglio
+Uganda
 28 luglio
+Ungheria
 5 febbraio
-7 agosto
-10 agosto
-27 aprile
-28 luglio
-28 luglio
-
-*
-
-a
 
 0.747.305.151
 
 Entrata in vigore
 
 1997
+1997
+1997
+
+24 agosto
+24 agosto
+24 agosto
+
+1997
+1997
+1997
+
+1997
+
+24 agosto
+
+1997
+
+1997
+
+24 agosto
+
+1997
+
+1997
+1997
+1997
+1997
+1996 A
+1997 A
+1997
 1995
 1994
 1995
@@ -1786,6 +1801,7 @@ Entrata in vigore
 1996
 2009
 1998
+2011 A
 1995
 1995
 1995
@@ -1794,12 +1810,13 @@ Entrata in vigore
 1999
 1995
 2002 A
-2007
-1999
-2006 A
-1995
-1995
 
+24 agosto
+24 agosto
+24 agosto
+24 agosto
+16 gennaio
+11 aprile
 23 luglio
 28 luglio
 28 luglio
@@ -1816,6 +1833,7 @@ Entrata in vigore
 28 luglio
 31 maggio
 25 luglio
+14 giugno
 28 luglio
 28 luglio
 28 luglio
@@ -1824,12 +1842,13 @@ Entrata in vigore
 25 agosto
 28 luglio
 7 marzo
-6 settembre
-9 settembre
-26 maggio
-28 luglio
-28 luglio
 
+1997
+1997
+1997
+1997
+1997
+1997
 1997
 1996
 1996
@@ -1846,6 +1865,7 @@ Entrata in vigore
 1996
 2009
 1998
+2011
 1996
 1996
 1996
@@ -1854,6 +1874,57 @@ Entrata in vigore
 1999
 1996
 2002
+
+23
+
+0.747.305.151
+
+Navigazione marittima
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Unione europea
+Uruguay
+Vanuatu
+Vietnam
+Zambia
+Zimbabwe
+
+1° aprile
+7 agosto
+10 agosto
+27 aprile
+28 luglio
+28 luglio
+
+*
+
+a
+
+24
+
+Entrata in vigore
+
+1998
+2007
+1999
+2006 A
+1995
+1995
+
+1° maggio
+6 settembre
+9 settembre
+26 maggio
+28 luglio
+28 luglio
+
+1998
 2007
 1999
 2006
@@ -1866,11 +1937,3 @@ inglese possono essere consultati sul sito Internet delle Nazioni Unite:
 http://treaties.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Per il Regno Unito in Europa.
-
-23
-
-0.747.305.151
-
-24
-
-Navigazione marittima
