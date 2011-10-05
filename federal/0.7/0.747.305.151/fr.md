@@ -4,8 +4,8 @@ sr: "0.747.305.151"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/417"
 title: "Accord du 28 juillet 1994 relatif à l'application de la partie XI de la Convention des Nations Unies sur le droit de la mer du 10 décembre 1982 (avec annexe)"
 lang: "fr"
-version: "2009-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/417/20090531/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-417-20090531-fr-pdf-a.pdf"
+version: "2011-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/417/20111006/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-417-20111006-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 19 décembre 20081
 Instrument de ratification déposé par la Suisse le 1er mai 2009
 Entré en vigueur pour la Suisse le 31 mai 2009
 
-(Etat le 31 mai 2009)
+(Etat le 6 octobre 2011)
 
 Les Etats Parties au présent Accord,
 reconnaissant que la Convention des Nations Unies sur le droit de la mer du
@@ -119,7 +119,7 @@ au dépositaire avant cette date qu’il ne souhaite pas se prévaloir de la pro
 simplifiée prévue par le présent article.
 2
 
-Application de la partie XI de la Convention des Nations Unies
+Application de la partie XI de la Conv. des Nations Unies
 sur le droit de la mer. Ac.
 
 0.747.305.151
@@ -210,7 +210,7 @@ Fait à New York, le vingt-huit juillet mil neuf cent quatre-vingt-quatorze.
 
 4
 
-Application de la partie XI de la Convention des Nations Unies
+Application de la partie XI de la Conv. des Nations Unies
 sur le droit de la mer. Ac.
 
 0.747.305.151
@@ -327,7 +327,7 @@ répondre aux conditions financières et techniques de qualification auxquelles 
 
 6
 
-Application de la partie XI de la Convention des Nations Unies
+Application de la partie XI de la Conv. des Nations Unies
 sur le droit de la mer. Ac.
 
 0.747.305.151
@@ -416,7 +416,7 @@ l’Etat ou de l’entité intéressé, proroger son statut de membre à titre p
 dépassant pas deux ans au total s’il considère que ledit Etat ou ladite entité
 s’est efforcé de bonne foi de devenir partie à l’Accord et à la Convention.
 
-Application de la partie XI de la Convention des Nations Unies
+Application de la partie XI de la Conv. des Nations Unies
 sur le droit de la mer. Ac.
 
 0.747.305.151
@@ -527,7 +527,7 @@ a)
 
 suivre et étudier les tendances et l’évolution touchant les activités d’exploitation des ressources des fonds marins, notamment en analysant régulièrement la situation du marché mondial des métaux ainsi que les cours des métaux et les tendances et les perspectives en la matière;
 
-Application de la partie XI de la Convention des Nations Unies
+Application de la partie XI de la Conv. des Nations Unies
 sur le droit de la mer. Ac.
 
 0.747.305.151
@@ -635,7 +635,7 @@ applicables.
 Chaque groupe d’Etats élus conformément au par. 15, let. a) à c) est considéré comme une chambre pour les votes au Conseil. Les Etats en développement élus conformément au par. 15, let. d) et e) sont considérés comme une
 seule chambre pour les votes au Conseil.
 
-Application de la partie XI de la Convention des Nations Unies
+Application de la partie XI de la Conv. des Nations Unies
 sur le droit de la mer. Ac.
 
 b)
@@ -685,6 +685,7 @@ devant être extraits de la Zone ont dépassé, au cours des cinq dernières ann
 mondial de la consommation ou des importations de ces produits de base, à
 condition que, parmi les quatre membres, figurent un Etat de la région de
 l’Europe orientale qui a l’économie la plus importante de la région en termes
+de produit intérieur brut et l’Etat qui, au moment de l’entrée en vigueur de la
 
 13
 
@@ -692,7 +693,6 @@ l’Europe orientale qui a l’économie la plus importante de la région en ter
 
 Navigation
 
-de produit intérieur brut et l’Etat qui, au moment de l’entrée en vigueur de la
 Convention, a l’économie la plus importante en termes de produit intérieur
 brut, si lesdits Etats souhaitent être représentés dans ce groupe;
 b)
@@ -734,20 +734,19 @@ XI sont soumis aux procédures prévues aux art. 314, 315 et 316 de la Conventio
 de la Convention doivent être maintenus et que les droits visés au par. 5 dudit article
 ne doivent pas être affectés.
 
+14
+
+Application de la partie XI de la Conv. des Nations Unies
+sur le droit de la mer. Ac.
+
 Section 5
+
+0.747.305.151
 
 Transfert des techniques
 
 1. Le transfert des techniques, aux fins de la partie XI, est régi par les dispositions
 de l’art. 144 de la Convention et par les principes suivants:
-
-14
-
-Application de la partie XI de la Convention des Nations Unies
-sur le droit de la mer. Ac.
-
-0.747.305.151
-
 a)
 
 L’Entreprise et les Etats en développement désireux d’obtenir des techniques
@@ -800,22 +799,19 @@ sauf dans la mesure où les accords visés à la let. b) l’autorisent. Aux fin
 présents principes, les subventions sont définies comme dans les accords
 visés à la let. b).
 
+15
+
+0.747.305.151
+
+Navigation
+
 d)
 
 Il n’est pas fait de discrimination entre les minéraux extraits de la Zone et
 ceux provenant d’autres sources. Ces minéraux et les importations de produits de base obtenus à partir de ces minéraux ne bénéficient d’aucun accès
 préférentiel aux marchés, en particulier:
-
-15
-
-0.747.305.151
-i)
-ii)
-
-Navigation
-
-par l’utilisation de barrières tarifaires ou non tarifaires; et
-par l’octroi par les Etats Parties d’un traitement préférentiel à ces minéraux ou aux produits de base obtenus à partir de ces minéraux par leurs
+i) par l’utilisation de barrières tarifaires ou non tarifaires; et
+ii) par l’octroi par les Etats Parties d’un traitement préférentiel à ces minéraux ou aux produits de base obtenus à partir de ces minéraux par leurs
 entreprises d’Etat ou par des personnes physiques ou morales qui ont
 leur nationalité ou qui sont contrôlées par eux ou leurs ressortissants;
 
@@ -854,18 +850,19 @@ différends conformément aux let. f) ou g) du par. 1.
 5. Les Etats Parties peuvent à tout moment porter à l’attention du Conseil des activités qu’ils jugent incompatibles avec les dispositions des let. b) à d) du par. 1.
 6. L’Autorité élabore des règles, règlements et procédures propres à assurer
 l’application des dispositions de la présente section, et notamment des règles, règlements et procédures régissant l’approbation des plans de travail.
+
+16
+
+Application de la partie XI de la Conv. des Nations Unies
+sur le droit de la mer. Ac.
+
+0.747.305.151
+
 7. Les dispositions de l’art. 151, par. 1 à 7 et par. 9, de l’art. 162, par. 2, let. q), de
 l’art. 165, par. 2, let. n), ainsi que de l’art. 6, par. 5, et de l’art. 7 de l’annexe III de la
 Convention ne sont pas applicables.
 
-16
-
-Application de la partie XI de la Convention des Nations Unies
-sur le droit de la mer. Ac.
-
 Section 7
-
-0.747.305.151
 
 Assistance économique
 
@@ -907,7 +904,13 @@ d’assistance économique prévues au par. 1. L’art. 160, par. 2, let. l), l�
 par. 2, let. n), l’art. 164, par. 2, let. d), l’art. 171, let. f) et l’art. 173, par. 2, let. c) de
 la Convention sont interprétés en conséquence.
 
+17
+
+0.747.305.151
+
 Section 8
+
+Navigation
 
 Clauses financières des contrats
 
@@ -917,12 +920,6 @@ a)
 
 Le système de paiements à l’Autorité doit être équitable tant pour le contractant que pour l’Autorité et prévoir des moyens adéquats pour déterminer que
 le contractant s’y conforme.
-
-17
-
-0.747.305.151
-
-Navigation
 
 b)
 
@@ -966,7 +963,14 @@ pas applicables.
 travail limité à une seule phase, qu’il s’agisse de l’exploration ou de l’exploitation,
 est de 250 000 dollars des Etats-Unis.
 
+18
+
+Application de la partie XI de la Conv. des Nations Unies
+sur le droit de la mer. Ac.
+
 Section 9
+
+0.747.305.151
 
 La Commission des finances
 
@@ -979,13 +983,6 @@ même Etat Partie.
 dûment tenu de la nécessité d’assurer une répartition géographique équitable ainsi
 que la représentation des intérêts spéciaux. Chacun des groupes d’Etats visés à la
 section 3, par. 15, let. a), b), c) et d) de la présente annexe est représenté à la Commission des finances par au moins un membre. Jusqu’à ce que l’Autorité dispose de
-18
-
-Application de la partie XI de la Convention des Nations Unies
-sur le droit de la mer. Ac.
-
-0.747.305.151
-
 ressources suffisantes provenant de sources autres que les contributions pour faire
 face à ses dépenses d’administration, la Commission doit comprendre un représentant de chacun des cinq Etats versant les contributions les plus importantes au budget
 d’administration de l’Autorité. Par la suite, l’élection d’un membre de chaque groupe se fait sur la base des candidatures présentées par les membres de ce groupe, sans
@@ -1019,6 +1016,12 @@ d)
 
 le budget d’administration;
 
+19
+
+0.747.305.151
+
+Navigation
+
 e)
 
 les obligations financières découlant pour les Etats Parties de l’application
@@ -1035,18 +1038,18 @@ menées dans la Zone ainsi que les décisions à prendre à ce sujet.
 8. Les décisions de la Commission des finances sur les questions de procédure sont
 prises à la majorité des membres présents et votants. Les décisions sur les questions
 de fond sont prises par consensus.
-
-19
-
-0.747.305.151
-
-Navigation
-
 9. Les dispositions de l’art. 162, par. 2, let. y) de la Convention prévoyant la création d’un organe subsidiaire chargé des questions financières sont réputées avoir
 reçu effet par la création de la Commission des finances conformément à la présente
 section.
 
-Champ d’application le 25 mai 20093
+20
+
+0.747.305.151
+
+Application de la partie XI de la Conv. des Nations Unies
+sur le droit de la mer. Ac.
+
+Champ d’application le 6 octobre 20113
 Etats parties
 
 Ratification
@@ -1058,6 +1061,7 @@ Afrique du Sud
 Albanie
 Algérie
 Allemagne
+Angola
 Arabie Saoudite
 Argentine
 Arménie
@@ -1082,14 +1086,21 @@ Cap-Vert
 Chili
 Chine
 Chypre
-Communauté européenne
-(CE/UE/CEE)
 Congo (Brazzaville)
+Corée (Sud)
+Costa Rica
+Côte d’Ivoire
+Croatie
+Cuba
+Danemark
+Espagne
+Estonie
 
 23 décembre
 23 juin
 11 juin
 14 octobre
+7 septembre
 24 avril
 1er décembre
 9 décembre
@@ -1114,11 +1125,25 @@ Congo (Brazzaville)
 25 août
 7 juin
 27 juillet
+9 juillet
+29 janvier
+20 septembre
+28 juillet
+5 avril
+17 octobre
+16 novembre
+15 janvier
+26 août
+
+3
+
+Entrée en vigueur
 
 1997
 2003
 1996
 1994
+2010 A
 1996
 1995
 2002 A
@@ -1143,11 +1168,21 @@ Congo (Brazzaville)
 1997 A
 1996
 1995
+2008
+1996
+2001 A
+1995
+1995
+2002 A
+2004
+1997
+2005 A
 
 22 janvier
 23 juillet
 28 juillet
 28 juillet
+7 octobre
 28 juillet
 28 juillet
 8 janvier
@@ -1172,11 +1207,21 @@ Congo (Brazzaville)
 24 septembre
 28 juillet
 28 juillet
+8 août
+28 juillet
+20 octobre
+28 juillet
+28 juillet
+16 novembre
+16 décembre
+14 février
+25 septembre
 
 1998
 2003
 1996
 1996
+2010
 1996
 1996
 2003
@@ -1201,30 +1246,24 @@ Congo (Brazzaville)
 1997
 1996
 1996
-
-1er avril
-9 juillet
-
-1998
 2008
+1996
+2001
+1996
+1996
+2002
+2004
+1997
+2005
 
-1er mai
-8 août
+RO 2009 3430, 2011 5147. Une version du champ d’application mise à jour est publiée
+sur le site web du DFAE (www.dfae.admin.ch/traites).
 
-1998
-2008
+21
 
-3
+0.747.305.151
 
-20
-
-Entrée en vigueur
-
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-Application de la partie XI de la Convention des Nations Unies
-sur le droit de la mer. Ac.
+Navigation
 
 Etats parties
 
@@ -1233,14 +1272,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Corée (Sud)
-Costa Rica
-Côte d’Ivoire
-Croatie
-Cuba
-Danemark
-Espagne
-Estonie
 Fidji
 Finlande
 France
@@ -1274,15 +1305,17 @@ Lettonie
 Liban
 Libéria
 Lituanie
+Luxembourg
+Macédoine
+Madagascar
+Malaisie
+Malawi
+Maldives
+Malte
+Maroc
+Maurice
+Mauritanie
 
-29 janvier
-20 septembre
-28 juillet
-5 avril
-17 octobre
-16 novembre
-15 janvier
-26 août
 28 juillet
 21 juin
 11 avril
@@ -1316,19 +1349,21 @@ Lituanie
 5 janvier
 25 septembre
 12 novembre
+5 octobre
+19 août
+22 août
+14 octobre
+28 septembre
+7 septembre
+26 juin
+31 mai
+4 novembre
+17 juillet
 
-0.747.305.151
+22
 
 Entrée en vigueur
 
-1996
-2001 A
-1995
-1995
-2002 A
-2004
-1997
-2005 A
 1995
 1996
 1996
@@ -1362,15 +1397,17 @@ Entrée en vigueur
 1995
 2008
 2003 A
+2000
+1994
+2001
+1996
+2010
+2000
+1996
+2007
+1994
+1996
 
-28 juillet
-20 octobre
-28 juillet
-28 juillet
-16 novembre
-16 décembre
-14 février
-25 septembre
 28 juillet
 28 juillet
 28 juillet
@@ -1404,15 +1441,17 @@ Entrée en vigueur
 28 juillet
 25 octobre
 12 décembre
+4 novembre
+28 juillet
+21 septembre
+13 novembre
+28 octobre
+7 octobre
+26 juillet
+30 juin
+28 juillet
+16 août
 
-1996
-2001
-1996
-1996
-2002
-2004
-1997
-2005
 1996
 1996
 1996
@@ -1446,12 +1485,21 @@ Entrée en vigueur
 1996
 2008
 2003
-
-21
+2000
+1996
+2001
+1996
+2010
+2000
+1996
+2007
+1996
+1996
 
 0.747.305.151
 
-Navigation
+Application de la partie XI de la Conv. des Nations Unies
+sur le droit de la mer. Ac.
 
 Etats parties
 
@@ -1460,15 +1508,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Luxembourg
-Macédoine
-Madagascar
-Malaisie
-Maldives
-Malte
-Maroc
-Maurice
-Mauritanie
+Entrée en vigueur
+
 Mexique
 Micronésie
 Moldova
@@ -1484,33 +1525,33 @@ Nicaragua
 Nigéria
 Nioué
 Norvège
+Nouvelle-Zélande
 Oman
 Ouganda
 Pakistan
+Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
-Pays-Basa
-Antilles néerlandaises
+Pays-Bas a
+Curaçao
+Partie caraïbe (Bonaire, Sint
+Eustatius et Saba)
+Sint Maarten
 Philippines
 Pologne
 Portugal
 Qatar
+République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
 Anguilla
 Bermudes
 Gibraltar
+Guernesey
+Ile de Man
+Iles Cayman
 
-5 octobre
-19 août
-22 août
-14 octobre
-7 septembre
-26 juin
-31 mai
-4 novembre
-17 juillet
 10 avril
 6 septembre
 6 février
@@ -1526,37 +1567,16 @@ Gibraltar
 28 juillet
 11 octobre
 24 juin
+19 juillet
 26 février
 28 juillet
 26 février
+1er juillet
 14 janvier
 10 juillet
 28 juin
 13 février
-23 juillet
-13 novembre
-3 novembre
-9 décembre
-21 juin
-17 décembre
-25 juillet
-25 juillet
-25 juillet
-25 juillet
 
-22
-
-Entrée en vigueur
-
-2000
-1994
-2001
-1996
-2000
-1996
-2007
-1994
-1996
 2003 A
 1995
 2007
@@ -1572,33 +1592,16 @@ Entrée en vigueur
 1995
 2006
 1996 A
+1996
 1997 A
 1995
 1997
+1996 A
 1997
 1995
 1996
 2009
-1997
-1998
-1997
-2002
-1996
-1996 A
-1997
-1997
-1997
-1997
 
-4 novembre
-28 juillet
-21 septembre
-13 novembre
-7 octobre
-26 juillet
-30 juin
-28 juillet
-16 août
 10 mai
 28 juillet
 8 mars
@@ -1614,86 +1617,126 @@ Entrée en vigueur
 28 juillet
 10 novembre
 28 juillet
+18 août
 28 mars
 28 juillet
 28 mars
+31 juillet
 13 février
 28 juillet
 28 juillet
+13 février
+
+2003
+1996
+2007
+1996
+1996
+2006
+1997
+1996
+1996
+1996
+1998
+2000
+1996
+2006
+1996
+1996
+1997
+1996
+1997
+1996
+1997
+1996
+1996
+2009
+
+13 février
+13 février
+23 juillet
+13 novembre
+3 novembre
+9 décembre
+10 juillet
+21 juin
+17 décembre
+25 juillet
+25 juillet
+25 juillet
+25 juillet
+25 juillet
+25 juillet
+25 juillet
+
+2009
+2009
+1997
+1998
+1997
+2002
+2009
+1996
+1996 A
+1997
+1997
+1997
+1997
+1997
+1997
+1997
+
+13 février
 13 février
 22 août
 13 décembre
 3 décembre
 8 janvier
+10 août
 28 juillet
 16 janvier
 24 août
 24 août
 24 août
 24 août
+24 août
+24 août
+24 août
 
-2000
-1996
-2001
-1996
-2000
-1996
-2007
-1996
-1996
-2003
-1996
-2007
-1996
-1996
-2006
-1997
-1996
-1996
-1996
-1998
-2000
-1996
-2006
-1996
-1997
-1996
-1997
-1997
-1996
-1996
+2009
 2009
 1997
 1998
 1997
 2003
+2008
 1996
 1997
 1997
 1997
 1997
 1997
+1997
+1997
+1997
 
-Application de la partie XI de la Convention des Nations Unies
-sur le droit de la mer. Ac.
+23
+
+0.747.305.151
 
 Etats parties
+
+Navigation
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
-Guernesey
-25 juillet
-Ile de Man
-25 juillet
-Iles Cayman
-25 juillet
 Iles Falkland et dépendances
 (Géorgie du Sud et îles
-25 juillet
 Sandwich du Sud)
+25 juillet
 Iles Pitcairn (Ducie, Oeno,
 Henderson et Pitcairn)
 25 juillet
@@ -1741,6 +1784,10 @@ Suriname
 9 juillet
 Tanzanie
 25 juin
+Tchad
+14 août
+Thaïlande
+15 mai
 Togo
 28 juillet
 Tonga
@@ -1753,28 +1800,21 @@ Tuvalu
 9 décembre
 Ukraine*
 26 juillet
+Union européenne
+(CE/UE/CEE)
+1er avril
 Uruguay
 7 août
 Vanuatu
 10 août
 Vietnam
 27 avril
+Zambie
+28 juillet
 
-0.747.305.151
+24
 
 Entrée en vigueur
-
-1997
-1997
-1997
-
-24 août
-24 août
-24 août
-
-1997
-1997
-1997
 
 1997
 
@@ -1824,15 +1864,14 @@ Entrée en vigueur
 2009
 1998
 1998
+2009
+2011 A
 1995
 1995
 1995
 2002
 2002
 1999
-2007
-1999
-2006 A
 
 24 août
 11 avril
@@ -1849,15 +1888,14 @@ Entrée en vigueur
 31 mai
 8 août
 25 juillet
+13 septembre
+14 juin
 28 juillet
 28 juillet
 28 juillet
 23 juin
 8 janvier
 25 août
-6 septembre
-9 septembre
-26 mai
 
 1997
 1997
@@ -1874,21 +1912,37 @@ Entrée en vigueur
 2009
 1998
 1998
+2009
+2011
 1996
 1996
 1996
 2002
 2003
 1999
+
+1998
+2007
+1999
+2006 A
+1995
+
+1er mai
+6 septembre
+9 septembre
+26 mai
+28 juillet
+
+1998
 2007
 1999
 2006
-
-23
+1996
 
 0.747.305.151
 
-Navigation
+Application de la partie XI de la Conv. des Nations Unies
+sur le droit de la mer. Ac.
 
 Etats parties
 
@@ -1897,25 +1951,21 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Zambie
 Zimbabwe
 
-28 juillet
 28 juillet
 
 *
 
 a
 
-24
-
 Entrée en vigueur
 
 1995
-1995
 
 28 juillet
-28 juillet
+
+1996
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
@@ -1924,5 +1974,10 @@ http://treaties.un.org/ ou obtenus à la Direction du droit international public
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
 
-1996
-1996
+25
+
+0.747.305.151
+
+26
+
+Navigation
