@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Convention du 1<sup>er</sup> mars 1991 sur le marquage des explosifs plastiques et en feuilles aux fins de détection (avec annexe)"
 lang: "fr"
-version: "2009-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20090319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20090319-fr-pdf-a.pdf"
+version: "2011-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20111006/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20111006-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 14 juin 19941
 Instrument de ratification déposé par la Suisse le 3 avril 1995
 Entrée en vigueur pour la Suisse le 21 juin 1998
 
-(Etat le 6 mai 2009)
+(Etat le 6 octobre 2011)
 
 Les Etats parties à la présente Convention,
 conscients des incidences des actes de terrorisme sur la sécurité dans le monde,
@@ -450,46 +450,57 @@ Marquage des explosifs plastiques et en feuilles aux fins de détection
 Tout explosif qui, de par sa composition naturelle, contient un des agents de détection désignés à une concentration égale ou supérieure à la concentration minimale
 requise, est considéré comme étant marqué.
 
-Champ d’application le 6 mai 20094
+9
+
+0.748.710.4
+
+Aviation
+
+Champ d’application le 6 octobre 20114
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Afghanistana
-Afrique du Sudb
-Albaniea
+Afghanistan a
+Afrique du Sud b
+Albanie a
 Algérie* a
-Allemagneb
+Allemagne b
 Andorre* a
-Arabie Saoudite*a
-Argentineb
+Antigua-et-Barbuda a
+Arabie Saoudite* a
+Argentine b
 Arménie* a
-Australieb
-Autricheb
-Azerbaïdjana
+Australie b
+Autriche b
+Azerbaïdjan a
 Bahamas* a
-Bahreïna
-Bangladesha
-Barbadea
-Belgiquea
-Bélarusa
-Bénina
-Bhoutana
-Boliviea
-Bosnie et Herzégovineb
-Botswanaa
-Brésil*b
-Bulgarieb
-Burkina Fasoa
-Camerouna
-Canadab
-Cap-Verta
-Chilia
+Bahreïn a
+Bangladesh a
+Barbade a
+Belgique a
+Bélarus a
+Bénin a
+Bhoutan a
+Bolivie a
+Bosnie et Herzégovine b
+Botswana a
+Brésil* b
+Brunéi a
+Bulgarie b
+Burkina Faso a
+Cameroun a
+Canada b
+Cap-Vert a
+Chili a
 Chine
-Hong Konga c
-Chyprea
+Hong Kong a c
+Chypre a
 Corée (Sud)* b
+Costa Rica a
+Croatie a
+Cuba* a
 
 1er octobre
 1er décembre
@@ -497,6 +508,7 @@ Corée (Sud)* b
 14 novembre
 17 décembre
 17 mai
+17 janvier
 11 juillet
 8 mars
 22 juillet
@@ -515,6 +527,7 @@ Corée (Sud)* b
 3 mai
 19 septembre
 4 octobre
+9 juillet
 8 septembre
 7 juillet
 3 juin
@@ -522,16 +535,13 @@ Corée (Sud)* b
 4 novembre
 2 août
 
-4
-
-Entrée en vigueur
-
 2003
 1999 A
 2004 A
 1996 A
 1998
 2006 A
+2011 A
 1996 A
 1999
 2005 A
@@ -550,6 +560,7 @@ Entrée en vigueur
 2004 A
 2000 A
 2001
+2009 A
 1999
 2004 A
 1998 A
@@ -563,6 +574,7 @@ Entrée en vigueur
 21 juin
 15 février
 16 juillet
+18 mars
 21 juin
 7 mai
 20 septembre
@@ -581,6 +593,7 @@ Entrée en vigueur
 2 juillet
 18 novembre
 3 décembre
+7 septembre
 7 novembre
 5 septembre
 2 août
@@ -594,6 +607,7 @@ Entrée en vigueur
 1998
 1999
 2006
+2011
 1998
 1999
 2005
@@ -612,6 +626,7 @@ Entrée en vigueur
 2004
 2000
 2001
+2009
 1999
 2004
 1998
@@ -620,82 +635,96 @@ Entrée en vigueur
 2000
 
 22 mars
-2001
-20 septembre 2002 A
+20 septembre
 2 janvier
+17 juillet
+24 février
+30 novembre
+
+2001
+2002 A
 2002
+2005
+2005 A
+2001 A
 
 1er juillet
 19 novembre
 3 mars
+10 septembre
+25 avril
+29 janvier
 
 1997
 2002
 2002
+2005
+2005
+2002
 
+4
+
+10
+
+Entrée en vigueur
+
+RO 2002 3555, 2004 1183, 2005 1615 5005, 2006 3581, 2008 21, 2009 2551 et 2012 395.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
-9
-
-0.748.710.4
-
-Aviation
+Marquage des explosifs plastiques et en feuilles aux fins de détection
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Costa Ricaa
-Croatiea
-Cuba*a
-Danemarka d
-Djiboutia
-Egyptea
-El Salvadora
-Emirats arabes unisa
-Equateura
-Erythréea
-Espagneb
-Estoniea
-Etats-Unisb
-Fidjia
-Finlandeb
-Franceb
-Gambiea
-Géorgiea
-Ghanaa
-Grèceb
-Grenadea
-Guatemalaa
-Guinéea
-Guyanaa
+Danemark a d
+Djibouti a
+Egypte a
+El Salvador a
+Emirats arabes unis a
+Equateur a
+Erythrée a
+Espagne b
+Estonie a
+Etats-Unis b
+Fidji a
+Finlande b
+France b
+Gambie a
+Géorgie a
+Ghana a
+Grèce b
+Grenade a
+Guatemala a
+Guinée a
+Guyana a
 Honduras* a
-Hongriea
-Iles Marshalla
-Inde*b
-Irlandea
-Islandea
-Italiea
-Jamaïquea
-Japonb
-Jordaniea
-Kazakhstana
-Kenyaa
-Kirghizistana
-Koweïta
-Lettoniea
-Libana
-Libyea
-Liechtensteina
-Lituaniea
-Luxembourga
-Macédoinea
+Hongrie a
+Iles Marshall a
+Inde* b
+Irlande a
+Islande a
+Italie a
+Jamaïque a
+Japon b
+Jordanie a
+Kazakhstan a
+Kenya a
+Kirghizistan a
+Koweït a
+Lesotho a
+Lettonie a
+Liban a
+Libye a
+Liechtenstein a
+Lituanie a
+Luxembourg a
+Macédoine a
+Madagascar a
+Malaisie* a
 
-17 juillet
-24 février
-30 novembre
 5 octobre
 11 juin
 19 juillet
@@ -731,6 +760,7 @@ Macédoinea
 22 octobre
 14 juillet
 18 mars
+10 novembre
 17 août
 26 novembre
 10 octobre
@@ -738,14 +768,13 @@ Macédoinea
 21 novembre
 6 novembre
 21 septembre
+23 décembre
+27 novembre
 
-10
+0.748.710.4
 
 Entrée en vigueur
 
-2005
-2005 A
-2001 A
 1998
 2004 A
 1993
@@ -781,6 +810,7 @@ Entrée en vigueur
 2002 A
 2000 A
 1996
+2009 A
 1999 A
 1997
 2002 A
@@ -788,10 +818,9 @@ Entrée en vigueur
 1996 A
 2006 A
 1998 A
+2003
+2007 A
 
-10 septembre
-25 avril
-29 janvier
 4 décembre
 10 août
 21 juin
@@ -827,6 +856,7 @@ Entrée en vigueur
 21 décembre
 12 septembre
 21 juin
+9 janvier
 16 octobre
 21 juin
 9 décembre
@@ -834,10 +864,9 @@ Entrée en vigueur
 21 juin
 5 janvier
 20 novembre
+21 février
+26 janvier
 
-2005
-2005
-2002
 1998
 2004
 1998
@@ -873,6 +902,7 @@ Entrée en vigueur
 2002
 2000
 1998
+2010
 1999
 1998
 2002
@@ -880,10 +910,13 @@ Entrée en vigueur
 1998
 2007
 1998
-
-Marquage des explosifs plastiques et en feuilles aux fins de détection
+2004
+2008
+11
 
 0.748.710.4
+
+Aviation
 
 Etats parties
 
@@ -892,39 +925,43 @@ Adhésion (A)
 
 Entrée en vigueur
 
-Madagascara
-Malaisie* a
-Maldivesa
-Malia
-Maltea
-Maroca
-Mexiquea
-Moldovaa
-Monacoa
-Mongoliea
+Maldives a
+Mali a
+Malte a
+Maroc a
+Mauritanie a
+Mexique a
+Moldova a
+Monaco a
+Mongolie a
 Mozambique* a
 Myanmar* a
-Naurua
-Nicaraguaa
-Nigera
-Nigériaa
-Norvègeb
-Nouvelle-Zélandea e
-Omana
-Ougandaa
-Ouzbékistana
-Palaosa
-Panamaa
+Nauru a
+Nicaragua a
+Niger a
+Nigéria a
+Nioué a
+Norvège b
+Nouvelle-Zélande a e
+Oman a
+Ouganda a
+Ouzbékistan a
+Palaos a
+Panama a
 Paraguay
-Pays-Basa
+Pays-Bas a f
+Aruba
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pérou*
-Philippinesa
-Pologneb
-Portugala
-Qatara
-République tchèqueb
-Roumaniea
-Royaume-Unib
+Philippines a
+Pologne b
+Portugal a
+Qatar a
+République dominicaine a
+République tchèque b
+Roumanie a
+Royaume-Uni b
 Guernesey
 Ile de Man
 Iles Cayman
@@ -932,20 +969,16 @@ Iles Falkland
 Iles Vierges britanniques
 Jersey
 Montserrat
-Russieb
-Saint-Kitts-et-Nevisa
-Samoaa
-Sénégala
-Serbiea
+Russie b
 
-23 décembre 2003
-27 novembre 2007 A
 22 mars
 1999 A
 28 septembre 2000
 15 novembre 1994 A
 26 mai
 1999 A
+24 mai
+2011 A
 9 avril
 1992
 1er décembre 1997 A
@@ -963,6 +996,7 @@ Serbiea
 2009 A
 10 mai
 2002 A
+1er décembre 2009 A
 9 juillet
 1992
 19 décembre 2003
@@ -978,47 +1012,13 @@ Serbiea
 2004 A
 4 mai
 1998
-7 février
-1996
-17 décembre 2003
-26 septembre 2006 A
-9 octobre
-2002 A
-9 novembre 1998 A
-25 mars
-1993 S
-21 septembre 1998 A
-28 avril
-1997
-31 août
-1999
-31 août
-1999
-31 août
-1999
-31 août
-1999
-27 novembre 2000
-31 août
-1999
-31 août
-1999
-19 septembre 2007
-9 mai
-2002 A
-9 juillet
-1998 A
-11 février
-2004
-22 juin
-2006 A
+30 novembre 2005
 
-21 février
-26 janvier
 21 mai
 27 novembre
 21 juin
 25 juillet
+22 juillet
 21 juin
 21 juin
 13 juillet
@@ -1029,6 +1029,7 @@ Serbiea
 11 mars
 6 mai
 9 juillet
+30 janvier
 21 juin
 17 février
 11 février
@@ -1038,11 +1039,61 @@ Serbiea
 21 juin
 14 décembre
 3 juillet
+30 novembre
+
+1999
+2000
+1998
+1999
+2011
+1998
+1998
+1998
+1999
+2006
+2004
+2006
+2006
+2009
+2002
+2010
+1998
+2004
+2002
+2004
+1999
+2002
+1998
+2004
+1998
+2005
+
+10 octobre
+7 février
+17 décembre
+26 septembre
+9 octobre
+9 novembre
+9 mai
+25 mars
+21 septembre
+28 avril
+31 août
+31 août
+31 août
+31 août
+27 novembre
+31 août
+31 août
+19 septembre
+
+10 octobre
 21 juin
 15 février
 25 novembre
 8 décembre
 8 janvier
+7 juillet
 21 juin
 20 novembre
 21 juin
@@ -1054,41 +1105,14 @@ Serbiea
 30 octobre
 30 octobre
 18 novembre
-8 juillet
-7 septembre
-11 avril
-21 août
 
-2004
-2008
-1999
-2000
-1998
-1999
-1998
-1998
-1998
-1999
-2006
-2004
-2006
-2006
-2009
-2002
-1998
-2004
-2002
-2004
-1999
-2002
-1998
-2004
-1998
+2010
 1998
 2004
 2006
 2002
 1999
+2011
 1998
 1998
 1998
@@ -1100,47 +1124,71 @@ Serbiea
 1999
 1999
 2007
-2002
-1998
-2004
-2006
-11
 
-0.748.710.4
+12
 
-Aviation
+2010
+1996
+2003
+2006 A
+2002 A
+1998 A
+2011 A
+1993 S
+1998 A
+1997
+1999
+1999
+1999
+1999
+2000
+1999
+1999
+2007
+
+Marquage des explosifs plastiques et en feuilles aux fins de détection
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Seychellesa
-Singapoura
-Slovaquieb
-Slovéniea
-Soudana
-Sri Lankaa
-Suèdeb
-Suissea
-Surinamea
-Swazilanda
-Syrie*a
-Tadjikistana
-Tanzaniea
+Saint-Kitts-et-Nevis a
+Saint-Vincent-et-les Grenadines* a
+Samoa a
+Sénégal a
+Serbie a
+Seychelles a
+Singapour a
+Slovaquie b
+Slovénie a
+Soudan a
+Sri Lanka a
+Suède b
+Suisse a
+Suriname a
+Swaziland a
+Syrie* a
+Tadjikistan a
+Tanzanie a
 Thaïlande* a
-Togoa
-Tongaa
-Trinité-et-Tobagoa
-Tunisiea
-Turkménistana
+Togo a
+Tonga a
+Trinité-et-Tobago a
+Tunisie a
+Turkménistan a
 Turquie*
-Ukrainea
-Uruguaya
-Vanuatua
+Ukraine a
+Uruguay a
+Vanuatu a
 Yémen* a
-Zambieb
+Zambie b
 
+9 mai
+14 juillet
+9 juillet
+11 février
+22 juin
 14 août
 20 janvier
 20 mars
@@ -1175,11 +1223,17 @@ c
 
 d
 e
+f
 
-12
+0.748.710.4
 
 Entrée en vigueur
 
+2002 A
+2010 A
+1998 A
+2004
+2006 A
 2003 A
 2003 A
 1995 S
@@ -1206,6 +1260,11 @@ Entrée en vigueur
 2007 A
 1995 A
 
+8 juillet
+12 septembre
+7 septembre
+11 avril
+21 août
 13 octobre
 21 mars
 21 juin
@@ -1232,6 +1291,11 @@ Entrée en vigueur
 2 septembre
 21 juin
 
+2002
+2010
+1998
+2004
+2006
 2003
 2003
 1998
@@ -1261,9 +1325,9 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
 être consultés à l’adresse du site internet de l’Organisation de l’aviation civile
-internationale (OACI): http://www.icao.int/icao/fr/leb/treaty_f.htm ou obtenus à la
-Direction du droit international public (DDIP), Section des traités internationaux,
-3003 Berne.
+internationale (OACI): www.icao.int/secretariat/legal/pages/fr/individualStates_FR.aspx
+ou obtenus à la Direction du droit international public (DDIP), Section des traités
+internationaux, 3003 Berne.
 Cet Etat partie déclare, conformément au par. 2 de l’art. XIII de la Convention, qu’il n’est
 pas un Etat producteur.
 Cet Etat partie déclare, conformément au par. 2 de l’art. XIII de la Convention, qu’il est
@@ -1273,3 +1337,12 @@ convention est applicable à la Région administrative spéciale (RAS) de Hong K
 partir du 1er juillet 1997.
 La Convention n'est pas applicable aux Iles Féroé.
 La Convention n'est pas applicable aux Tokélaou.
+Pour le Royaume en Europe.
+
+13
+
+0.748.710.4
+
+14
+
+Aviation

@@ -4,8 +4,8 @@ sr: "0.748.710.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/532"
 title: "Übereinkommen vom 1. März 1991 über die Markierung von Plastiksprengstoffen zum Zweck des Aufspürens (mit Anhang)"
 lang: "de"
-version: "2009-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20090319/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20090319-de-pdf-a.pdf"
+version: "2011-10-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/532/20111006/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-532-20111006-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 14. Juni 19942
 Ratifikationsurkunde von der Schweiz hinterlegt am 3. April 1995
 In Kraft getreten für die Schweiz am 21. Juni 1998
 
-(Stand am 6. Mai 2009)
+(Stand am 6. Oktober 2011)
 
 Die Vertragsstaaten dieses Übereinkommens,
 im Bewusstsein der Folgen terroristischer Handlungen für die internationale Sicherheit,
@@ -83,9 +83,7 @@ bedeutet «Herstellung» jedes Verfahren, das Sprengstoffe erzeugt, einschliessl
 
 5.
 
-umfasst der Begriff «ordnungsgemäss genehmigte militärische Vorrichtungen», ohne darauf beschränkt zu sein, Geschosse, Bomben, Projektile,
-Minen, Flugkörper, Raketen, Hohlladungen, Granaten und Perforationsladungen, die nach den Gesetzen und sonstigen Vorschriften des betroffenen
-Vertragsstaats ausschliesslich für militärische oder polizeiliche Zwecke hergestellt werden;
+umfasst der Begriff «ordnungsgemäss genehmigte militärische Vorrichtungen», ohne darauf beschränkt zu sein, Geschosse, Bomben, Projektile, Minen, Flugkörper, Raketen, Hohlladungen, Granaten und Perforationsladungen, die nach den Gesetzen und sonstigen Vorschriften des betroffenen Vertragsstaats ausschliesslich für militärische oder polizeiliche Zwecke hergestellt werden;
 
 6.
 
@@ -125,8 +123,9 @@ befinden, vernichtet oder für Zwecke verwendet werden, die den Zielen des Über
 innerhalb von fünfzehn Jahren nach Inkrafttreten dieses Übereinkommens für diesen
 Staat alle Vorräte der in Absatz 1 bezeichneten Sprengstoffe, die sich im Besitz
 seiner militärische oder polizeiliche Aufgaben wahrnehmenden Behörden befinden
-und die nicht als Bestandteil in ordnungsgemäss genehmigten militärischen Vorrichtungen enthalten sind, vernichtet oder für Zwecke verwendet werden, die den Zielen
-des Übereinkommens nicht entgegenstehen, oder markiert oder für immer unwirksam gemacht werden.
+und die nicht als Bestandteil in ordnungsgemäss genehmigten militärischen Vorrichtungen enthalten sind, vernichtet oder für Zwecke verwendet werden, die den
+Zielen des Übereinkommens nicht entgegenstehen, oder markiert oder für immer
+unwirksam gemacht werden.
 4. Jeder Vertragsstaat trifft die notwendigen Massnahmen, um sicherzustellen, dass
 in den Absätzen 1, 2 und 3 nicht bezeichnete nicht markierte Sprengstoffe, die in
 seinem Hoheitsgebiet entdeckt werden und bei denen es sich zum Zeitpunkt des
@@ -235,8 +234,8 @@ Mit Ausnahme des in Artikel XI vorgesehenen Falles sind Vorbehalte zu diesem
 Übereinkommen nicht zulässig.
 Art. XIII
 1. Dieses Übereinkommen liegt am 1. März 1991 in Montreal für die Teilnehmerstaaten der vom 12. Februar bis 1. März 1991 in Montreal abgehaltenen Internationalen Luftrechtskonferenz zur Unterzeichnung auf. Nach dem 1. März 1991 liegt das
-Übereinkommen für alle Staaten am Sitz der Internationalen ZivilluftfahrtOrganisation in Montreal zur Unterzeichnung auf, bis es nach Absatz 3 in Kraft tritt.
-Ein Staat, der das Übereinkommen nicht unterzeichnet, kann ihm jederzeit beitreten.
+Übereinkommen für alle Staaten am Sitz der Internationalen Zivilluftfahrt-Organisation in Montreal zur Unterzeichnung auf, bis es nach Absatz 3 in Kraft tritt. Ein
+Staat, der das Übereinkommen nicht unterzeichnet, kann ihm jederzeit beitreten.
 2. Dieses Übereinkommen bedarf der Ratifikation, der Annahme, der Genehmigung
 oder des Beitritts durch die Staaten. Die Ratifikations-, Annahme-, Genehmigungsoder Beitrittsurkunden werden bei der Internationalen Zivilluftfahrt-Organisation
 hinterlegt, die hiermit zum Depositar bestimmt wird. Bei der Hinterlegung seiner
@@ -337,24 +336,22 @@ Zwecke in Besitz gehalten oder verwendet werden oder im nachstehenden Sinne als
 Bestandteil enthalten bleiben, nämlich solche Sprengstoffe,
 a)
 
-die in begrenzten Mengen ausschliesslich zur Verwendung in ordnungsgemäss genehmigter Forschung, Entwicklung oder Erprobung neuer oder
-modifizierter Sprengstoffe hergestellt oder in Besitz gehalten werden;
+die in begrenzten Mengen ausschliesslich zur Verwendung in ordnungsgemäss genehmigter Forschung, Entwicklung oder Erprobung neuer oder modifizierter Sprengstoffe hergestellt oder in Besitz gehalten werden;
 
 b)
 
-die in begrenzten Mengen ausschliesslich zur Verwendung in ordnungsgemäss genehmigter Ausbildung auf dem Gebiet des Aufspürens von
-Sprengstoffen und/oder der Entwicklung oder Erprobung von Geräten zum
-Aufspüren von Sprengstoffen hergestellt oder in Besitz gehalten werden;
+die in begrenzten Mengen ausschliesslich zur Verwendung in ordnungsgemäss genehmigter Ausbildung auf dem Gebiet des Aufspürens von Sprengstoffen und/oder der Entwicklung oder Erprobung von Geräten zum Aufspüren von Sprengstoffen hergestellt oder in Besitz gehalten werden;
 
 c)
 
-die in begrenzten Mengen ausschliesslich zur Verwendung für ordnungsgemäss genehmigte Zwecke der forensischen Wissenschaften hergestellt
-oder in Besitz gehalten werden oder
+die in begrenzten Mengen ausschliesslich zur Verwendung für ordnungsgemäss genehmigte Zwecke der forensischen Wissenschaften hergestellt oder
+in Besitz gehalten werden oder
 
 d)
 
 die im Hoheitsgebiet des Herstellerstaats innerhalb von drei Jahren nach Inkrafttreten dieses Übereinkommens für diesen Staat dazu bestimmt sind, Bestandteile ordnungsgemäss genehmigter militärischer Vorrichtungen zu sein,
-oder als solche darin enthalten sind. Solche innerhalb dieses Dreijahreszeitraums hergestellten Vorrichtungen gelten als ordnungsgemäss genehmigte militärische Vorrichtungen im Sinne des Artikels IV Absatz 4.
+oder als solche darin enthalten sind. Solche innerhalb dieses Dreijahreszeitraums hergestellten Vorrichtungen gelten als ordnungsgemäss genehmigte
+militärische Vorrichtungen im Sinne des Artikels IV Absatz 4.
 
 III. In diesem Teil
 –
@@ -436,7 +433,7 @@ Jeder Sprengstoff, der als Ergebnis seiner üblichen Herstellung einen der aufge
 
 Luftfahrt
 
-Geltungsbereich am 6. Mai 20095
+Geltungsbereich am 6. Oktober 20115
 Vertragsstaaten
 
 Ratifikation
@@ -449,6 +446,7 @@ Afghanistana
 Albaniena
 Algerien* a
 Andorra* a
+Antigua und Barbudaa
 Argentinienb
 Armenien* a
 Aserbaidschana
@@ -465,6 +463,7 @@ Boliviena
 Bosnien und Herzegowinab
 Botswanaa
 Brasilien* b
+Bruneia
 Bulgarienb
 Burkina Fasoa
 Chilea
@@ -473,16 +472,13 @@ Hongkonga c
 Costa Ricaa
 Dänemarka d
 Deutschlandb
+Dominikanische Republika
 Dschibutia
 Ecuadora
 El Salvadora
 Eritreaa
 Estlanda
 Fidschia
-Finnlandb
-Frankreichb
-Gambiaa
-Georgiena
 
 1. Oktober 2003
 19. Juli
@@ -491,6 +487,8 @@ Georgiena
 14. November 1996 B
 17. Mai
 2006 B
+17. Januar
+2011 B
 8. März
 1999
 22. Juli
@@ -517,9 +515,11 @@ Georgiena
 1. Februar
 2002
 3. Mai
-2004 B
+2004
 19. September 2000 B
 4. Oktober 2001
+9. Juli
+2009 B
 8. September 1999
 7. Juli
 2004 B
@@ -534,6 +534,8 @@ Georgiena
 1998
 16. Juli
 2006
+18. März
+2011
 7. Mai
 1999
 20. September 2005
@@ -561,6 +563,7 @@ Georgiena
 2004
 18. November 2000
 3. Dezember 2001
+7. September 2009
 7. November 1999
 5. September 2004
 1. Oktober
@@ -572,6 +575,8 @@ Georgiena
 2005
 5. Oktober 1998
 17. Dezember 1998
+9. Mai
+2011 B
 11. Juni
 2004 B
 15. Dezember 1995
@@ -582,13 +587,6 @@ Georgiena
 1996 B
 11. Juli
 2008 B
-5. Dezember 2001
-21. Mai
-1997
-20. Juni
-2000 B
-25. April
-2000 B
 
 1. Juli
 1997
@@ -596,6 +594,8 @@ Georgiena
 4. Dezember 1998
 15. Februar
 1999
+7. Juli
+2011
 10. August
 2004
 21. Juni
@@ -607,21 +607,14 @@ Georgiena
 21. Juni
 1998
 10. September 2008
-3. Februar
-2002
-21. Juni
-1998
-19. August
-2000
-24. Juni
-2000
 
 5
 
 10
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2002 3555, 2004 1183, 2005 1615 5005, 2006 3581, 2008 21, 2009 2551 und 2012
+395. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 0.748.710.4
 
@@ -634,6 +627,10 @@ Beitritt (B)
 
 Inkrafttreten
 
+Finnlandb
+Frankreichb
+Gambiaa
+Georgiena
 Ghanaa
 Grenadaa
 Griechenlandb
@@ -660,6 +657,7 @@ Korea (Süd-)* b
 Kroatiena
 Kuba* a
 Kuwaita
+Lesothoa
 Lettlanda
 Libanona
 Libyena
@@ -673,13 +671,15 @@ Malia
 Maltaa
 Marokkoa
 Marshallinselna
-Mazedoniena
-Mexikoa
-Moldaua
-Monacoa
-Mongoleia
-Mosambik* a
+Mauretaniena
 
+5. Dezember 2001
+21. Mai
+1997
+20. Juni
+2000 B
+25. April
+2000 B
 22. April
 1998
 15. Januar
@@ -721,6 +721,7 @@ Mosambik* a
 30. November 2001 B
 18. März
 1996
+10. November 2009 B
 17. August
 1999 B
 26. November 1997
@@ -738,16 +739,17 @@ Mosambik* a
 1999 B
 6. Februar
 2003 B
-21. September 1998 B
-9. April
-1992
-1. Dezember 1997 B
-14. Mai
-1998 B
-22. September 1999 B
-15. März
-2006 B
+24. Mai
+2011 B
 
+3. Februar
+2002
+21. Juni
+1998
+19. August
+2000
+24. Juni
+2000
 21. Juni
 1998
 16. März
@@ -795,6 +797,8 @@ Mosambik* a
 2002
 21. Juni
 1998
+9. Januar
+2010
 16. Oktober
 1999
 21. Juni
@@ -819,16 +823,8 @@ Mosambik* a
 1999
 7. April
 2003
-20. November 1998
-21. Juni
-1998
-21. Juni
-1998
-13. Juli
-1998
-21. November 1999
-14. Mai
-2006
+22. Juli
+2011
 11
 
 0.748.710.4
@@ -842,13 +838,23 @@ Beitritt (B)
 
 Inkrafttreten
 
+Mazedoniena
+Mexikoa
+Moldaua
+Monacoa
+Mongoleia
+Mosambik* a
 Myanmar* a
 Naurua
 Neuseelanda e
 Nicaraguaa
-Niederlandea
+Niederlandea f
+Aruba
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Nigera
 Nigeriaa
+Niuea
 Norwegenb
 Omana
 Österreichb
@@ -862,6 +868,7 @@ Portugala
 Rumäniena
 Russlandb
 St. Kitts und Nevisa
+St. Vincent und die Grenadinen* a
 Sambiaa
 Samoaa
 Saudi-Arabien* a
@@ -876,18 +883,16 @@ Südafrikab
 Sudana
 Surinamea
 Slowakeib
-Sloweniena
-Spanienb
-Swasilanda
-Syrien* a
-Tadschikistana
-Tansaniaa
-Thailand* a
-Togoa
-Tongaa
-Trinidad und Tobagoa
-Tschechische Republikb
 
+21. September 1998 B
+9. April
+1992
+1. Dezember 1997 B
+14. Mai
+1998 B
+22. September 1999 B
+15. März
+2006 B
 1. September 2004 B
 3. April
 2006 B
@@ -896,10 +901,37 @@ Tschechische Republikb
 2006
 4. Mai
 1998
+30. November 2005
+
+20. November 1998
+21. Juni
+1998
+21. Juni
+1998
+13. Juli
+1998
+21. November 1999
+14. Mai
+2006
+31. Oktober
+2004
+2. Juni
+2006
+17. Februar
+2004
+11. März
+2006
+3. Juli
+1998
+30. November 2005
+
+10. Oktober
+2010
 6. März
 2009 B
 10. Mai
 2002 B
+1. Dezember 2009 B
 9. Juli
 1992
 13. Dezember 2001 B
@@ -918,6 +950,8 @@ Tschechische Republikb
 19. September 2007
 9. Mai
 2002 B
+14. Juli
+2010 B
 31. Mai
 1995 B
 9. Juli
@@ -944,41 +978,15 @@ Tschechische Republikb
 2003 B
 20. März
 1995 N
-5. Juni
-2000 B
-31. Mai
-1994
-13. Mai
-2003 B
-29. September 2004 B
-18. Juli
-2006 B
-11. Februar
-2003 B
-25. Januar
-2006 B
-22. Juli
-2003
-10. Dezember 2002 B
-3. April
-2001 B
-25. März
-1993 N
 
-31. Oktober
-2004
-2. Juni
-2006
-17. Februar
-2004
-11. März
-2006
-3. Juli
-1998
+10. Oktober
+2010
 6. Mai
 2009
 9. Juli
 2002
+30. Januar
+2010
 21. Juni
 1998
 11. Februar
@@ -1000,6 +1008,7 @@ Tschechische Republikb
 18. November 2007
 8. Juli
 2002
+12. September 2010
 21. Juni
 1998
 7. September 1998
@@ -1026,25 +1035,6 @@ Tschechische Republikb
 2003
 21. Juni
 1998
-4. August
-2000
-21. Juni
-1998
-12. Juli
-2003
-28. November 2004
-16. September 2006
-12. April
-2003
-26. März
-2006
-20. September 2003
-8. Februar
-2003
-2. Juni
-2001
-21. Juni
-1998
 
 12
 
@@ -1059,6 +1049,17 @@ Beitritt (B)
 
 Inkrafttreten
 
+Sloweniena
+Spanienb
+Swasilanda
+Syrien* a
+Tadschikistana
+Tansaniaa
+Thailand* a
+Togoa
+Tongaa
+Trinidad und Tobagoa
+Tschechische Republikb
 Tunesiena
 Türkei*
 Turkmenistana
@@ -1080,6 +1081,26 @@ Kaimaninseln
 Montserrat
 Zyperna
 
+5. Juni
+2000 B
+31. Mai
+1994
+13. Mai
+2003 B
+29. September 2004 B
+18. Juli
+2006 B
+11. Februar
+2003 B
+25. Januar
+2006 B
+22. Juli
+2003
+10. Dezember 2002 B
+3. April
+2001 B
+25. März
+1993 N
 28. Mai
 1997 B
 14. Dezember 1994
@@ -1117,6 +1138,25 @@ Zyperna
 1999
 20. September 2002 B
 
+4. August
+2000
+21. Juni
+1998
+12. Juli
+2003
+28. November 2004
+16. September 2006
+12. April
+2003
+26. März
+2006
+20. September 2003
+8. Februar
+2003
+2. Juni
+2001
+21. Juni
+1998
 21. Juni
 1998
 21. Juni
@@ -1164,12 +1204,13 @@ b
 c
 d
 e
+f
 
 Vorbehalte und Erklärungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die englischen Texte können auf der Internet-Seite der Internationalen
-Zivilluftfahrtsorganisation: http://www.icao.int/icao/fr/leb/treaty_f.htm eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
+und französischen Texte können auf der Internetseite der Internationalen Zivilluftfahrtsorganisation: www.icao.int/Secretariat/Legal/Pages/TreatyCollection.aspx eingesehen
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen
+werden
 Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereink., dass er nicht ein
 Herstellerstaat ist.
 Dieser Vertragsstaat erklärt gemäss Artikel XIII Absatz 2 des Übereink., dass er ein
@@ -1178,6 +1219,7 @@ Aufgrund einer Erklärung der Volksrepublik China vom 22. März 2001 ist das Üb
 seit dem 1. Juli 1997 auf die Besondere Verwaltungsregion (SAR) Hongkong anwendbar.
 Das Übereink. gilt nicht für die Färöer.
 Das Übereink. gilt nicht für Tokelau.
+Für das Königreich in Europa.
 
 13
 
