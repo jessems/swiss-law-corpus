@@ -4,8 +4,8 @@ sr: "0.672.942.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/845_845_845"
 title: "Abkommen vom 2. November 1994 zwischen der Schweizerischen Eidgenossenschaft und der Republik Indien zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen (mit Prot. und Verständigungsvereinbarung)"
 lang: "de"
-version: "2003-12-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/845_845_845/20031218/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-845_845_845-20031218-de-pdf-a.pdf"
+version: "2011-10-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/845_845_845/20111007/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-845_845_845-20111007-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 2. November 1994
 Von der Bundesversammlung genehmigt am 15. Dezember 19941
 In Kraft getreten durch Notenaustausch am 29. Dezember 1994
 
-(Stand am 4. Mai 2004)
+(Stand am 7. Oktober 2011)
 
 Der Schweizerische Bundesrat
 und
@@ -50,7 +50,7 @@ b)
 in der Schweiz:
 die von Bund, Kantonen und Gemeinden erhobenen Steuern vom Einkommen (Gesamteinkommen, Erwerbseinkommen, Vermögensertrag, Geschäftsertrag, Kapitalgewinn und andere Einkünfte).
 
-2. Das Abkommen gilt auch für alle Steuern gleicher oder im wesentlichen ähnlicher Art, die nach der Unterzeichnung dieses Abkommens neben den in Absatz 1
+2. Das Abkommen gilt auch für alle Steuern gleicher oder im Wesentlichen ähnlicher Art, die nach der Unterzeichnung dieses Abkommens neben den in Absatz 1
 aufgeführten Steuern oder an deren Stelle von den Vertragsstaaten erhoben werden.
 3. In diesem Abkommen bedeutet der Ausdruck «indische Steuer» eine von Indien
 erhobene Steuer, für die dieses Abkommen gilt, der Ausdruck «schweizerische
@@ -69,7 +69,7 @@ AS 1995 844
 Doppelbesteuerung
 
 Recht eines Vertragsstaats im Zusammenhang mit Steuern, für die dieses Abkommen gilt, erhoben werden.
-4. Die zuständigen Behörden der Vertragsstaaten teilen einander die in ihren Steuergesetzen eingetretenen wesentliche Änderungen mit.
+4. Die zuständigen Behörden der Vertragsstaaten teilen einander die in ihren Steuergesetzen eingetretenen wesentlichen Änderungen mit.
 Art. 3
 
 Allgemeine Begriffsbestimmungen
@@ -81,6 +81,7 @@ Meeresgebiet, in dem Indien nach eigenem Recht und in Übereinstimmung
 mit dem Völkerrecht, einschliesslich des Seerechtübereinkommens der Vereinten Nationen, hoheitliche und sonstige Rechte ausüben darf und die Gerichtshoheit hat;
 
 2
+3
 
 2
 
@@ -120,19 +121,21 @@ bedeutet der Ausdruck «Staatsangehörige» alle natürlichen Personen, die die
 Staatsangehörigkeit eines Vertragsstaats besitzen und alle juristischen Personen, Personengesellschaften oder Personenvereinigungen, die nach dem in
 einem Vertragsstaat geltenden Recht errichtet worden sind;
 
-i)
+i)3
 
-bedeutet der Ausdruck «internationaler Verkehr» jede Beförderung mit
-einem Luftfahrzeug, das von einem Unternehmen eines Vertragsstaats betrieben wird, es sei denn, das Luftfahrzeug wird ausschliesslich zwischen
-Orten im anderen Vertragsstaat betrieben;
+bedeutet der Ausdruck «internationaler Verkehr» jede Beförderung mit einem Seeschiff oder Luftfahrzeug, das von einem Unternehmen eines Ver-
 
-Fassung gemäss Art. 1 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt am
+Fassung gemäss Art. 1 des Prot. vom 16. Febr. 2000, von der BVers genehmigt am
 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+Fassung gemäss Art. 1 des Prot. vom 30. Aug. 2010, von der BVers genehmigt am
+17. Juni 2011, in Kraft seit 7. Okt. 2011 (AS 2011 4617 4615; BBl 2010 8827).
 
-Vermeidung auf dem Gebiet der Steuern vom Einkommen – Abk. mit Indien
+Vermeidung auf dem Gebiet der Steuern vom Einkommen. Abk. mit Indien
 
 0.672.942.31
 
+tragsstaats betrieben wird, es sei denn, das Seeschiff oder Luftfahrzeug wird
+ausschliesslich zwischen Orten im anderen Vertragsstaat betrieben;
 j)
 
 bedeutet der Ausdruck «Betrieb eines Luftfahrzeugs» jede gewerbliche Beförderung von Fahrgästen, Post, Vieh oder Gütern auf dem Luftweg durch
@@ -247,30 +250,29 @@ von Bodenschätzen länger als 90 Tage verwendet wird; und
 
 die Erbringung von technischen Dienstleistungen durch Angestellte oder
 sonstiges Personal eines Unternehmens in einem Vertragsstaat, soweit es
-sich nicht um Dienstleistungen gemäss Artikel 12 handelt, sofern:3
+sich nicht um Dienstleistungen gemäss Artikel 12 handelt, sofern:4
 (i) die entsprechenden Tätigkeiten in diesem Staat innerhalb eines Zeitraumes von zwölf Monaten insgesamt länger als 90 Tage dauern; oder
 (ii) die Dienstleistungen in diesem Staat zugunsten eines verbundenen Unternehmens (im Sinne von Artikel 9 Absatz 1) innerhalb eines Zeitraumes von zwölf Monaten während insgesamt länger als 30 Tagen erbracht werden.
 
 3. Als Betriebstätten gelten nicht:
 
-3
+4
 
 4
 
 a)
 
-Einrichtungen, die ausschliesslich zur Lagerung oder Ausstellung von
-Gütern oder Waren des Unternehmens benutzt werden;
+Einrichtungen, die ausschliesslich zur Lagerung oder Ausstellung von Gütern oder Waren des Unternehmens benutzt werden;
 
 b)
 
 Bestände von Gütern oder Waren des Unternehmens, die ausschliesslich zur
 Lagerung oder Ausstellung unterhalten werden;
 
-Fassung gemäss Art. 2 Ziff. 1 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+Fassung gemäss Art. 2 Ziff. 1 des Prot. vom 16. Febr. 2000, von der BVers genehmigt am
+11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
 
-Vermeidung auf dem Gebiet der Steuern vom Einkommen – Abk. mit Indien
+Vermeidung auf dem Gebiet der Steuern vom Einkommen. Abk. mit Indien
 
 0.672.942.31
 
@@ -287,38 +289,37 @@ eine feste Geschäftseinrichtung, die ausschliesslich zu dem Zweck unterhalten w
 e)
 
 eine feste Geschäftseinrichtung, die ausschliesslich zu dem Zweck unterhalten wird, für das Unternehmen zu werben, Informationen zu erteilen oder
-wissenschaftliche Forschung zu betreiben, wenn diese Tätigkeiten in bezug
+wissenschaftliche Forschung zu betreiben, wenn diese Tätigkeiten in Bezug
 auf die Geschäftstätigkeit des Unternehmens vorbereitender Art sind oder
 eine Hilfstätigkeit darstellen;
 
-f)4 eine feste Geschäftseinrichtung, die ausschliesslich zu dem Zweck unterhalten wird, mehrere der unter den Unterabsätzen a) bis e) genannten Tätigkeiten auszuüben, vorausgesetzt, dass die sich daraus ergebende Gesamttätigkeit der festen Geschäftseinrichtung vorbereitender Art ist oder eine
+f)5 eine feste Geschäftseinrichtung, die ausschliesslich zu dem Zweck unterhalten wird, mehrere der unter den Unterabsätzen a) bis e) genannten Tätigkeiten auszuüben, vorausgesetzt, dass die sich daraus ergebende Gesamttätigkeit der festen Geschäftseinrichtung vorbereitender Art ist oder eine
 Hilfstätigkeit darstellt.
 4. Ungeachtet der vorangehenden Bestimmungen dieses Artikels hat eine Versicherungsgesellschaft eines Vertragsstaats mit Ausnahme des Rückversicherungsgeschäfts im anderen Vertragsstaat dann eine Betriebstätte, wenn sie auf dem Gebiet
 dieses anderen Staates Prämien einkassiert oder dort sich befindliche Risiken durch
 eine Person, mit Ausnahme eines unabhängigen Vertreters im Sinne des Absatzes 6,
-versichern lässt.5
+versichern lässt.6
 5. Ist eine Person – mit Ausnahme eines unabhängigen Vertreters im Sinne des
-Absatzes 66 – in einem Vertragsstaat für oder im Namen eines Unternehmens des
+Absatzes 67 – in einem Vertragsstaat für oder im Namen eines Unternehmens des
 anderen Vertragsstaats tätig, so gilt eine im erstgenannten Staat gelegene Betriebstätte dieses Unternehmens als gegeben, wenn
 (i) die Person die Vollmacht hat, für oder im Namen des Unternehmens
 Verträge auszuhandeln und abzuschliessen und die Vollmacht in diesem Staat gewöhnlich ausübt, es sei denn, dass sich ihre Tätigkeit auf
 den Einkauf von Gütern oder Waren für das Unternehmen beschränkt;
 oder
 (ii) die Person im erstgenannten Vertragsstaat gewöhnlich Bestände von
-Gütern oder Waren unterhält und daraus regelmässig für oder im
-Namen des Unternehmens Güter oder Waren ausliefert; oder
+Gütern oder Waren unterhält und daraus regelmässig für oder im Namen des Unternehmens Güter oder Waren ausliefert; oder
 
-4
 5
 6
+7
 
-Eingefügt durch Art. 2 Ziff. 2 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
-Eingefügt durch Art. 2 Ziff. 3 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
-Fassung des Satzteils gemäss Art. 2 Ziff. 5 des Prot. vom 16. Febr. 2000, von der BVers.
-genehmigt am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000
-5527).
+Eingefügt durch Art. 2 Ziff. 2 des Prot. vom 16. Febr. 2000, von der BVers genehmigt am
+11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+Eingefügt durch Art. 2 Ziff. 3 des Prot. vom 16. Febr. 2000, von der BVers genehmigt am
+11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+Fassung des Satzteils gemäss Art. 2 Ziff. 5 des Prot. vom 16. Febr. 2000, von der BVers
+genehmigt am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476;
+BBl 2000 5527).
 
 5
 
@@ -327,23 +328,23 @@ genehmigt am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 
 Doppelbesteuerung
 
 (iii) die Person in diesem Staat für das Unternehmen Güter oder Waren herstellt oder verarbeitet, die dem Unternehmen gehören, wobei diese Bestimmung nur auf diejenigen Güter oder Waren Anwendung findet, die
-so hergestellt oder verarbeitet werden.7
+so hergestellt oder verarbeitet werden.8
 6. Ein Unternehmen eines Vertragsstaats wird nicht schon deshalb so behandelt, als
 habe es eine Betriebstätte in einem Vertragsstaat, weil es dort seine Tätigkeit durch
 einen Makler, Kommissionär oder einen anderen unabhängigen Vertreter ausübt,
 sofern diese Personen im Rahmen ihrer ordentlichen Geschäftstätigkeit handeln. Als
 unabhängiger Vertreter im Sinne dieses Absatzes gilt jedoch nicht, wer ausschliesslich oder hauptsächlich für dieses Unternehmen oder für das und mehrere damit
-verbundene Unternehmen tätig ist.8
+verbundene Unternehmen tätig ist.9
 7. Allein dadurch, dass eine in einem Vertragsstaat ansässige Gesellschaft eine
 Gesellschaft beherrscht oder von einer Gesellschaft beherrscht wird, die im anderen
 Vertragsstaat ansässig ist oder dort (entweder durch eine Betriebstätte oder auf
-andere Weise) ihre Tätigkeit ausübt, wird keine der beiden Gesellschaften zur Betriebstätte der anderen.9
+andere Weise) ihre Tätigkeit ausübt, wird keine der beiden Gesellschaften zur Betriebstätte der anderen.10
 Art. 6
 
 Einkünfte aus unbeweglichem Vermögen
 
 1. Einkünfte aus unbeweglichem Vermögen können auch in dem Vertragsstaat
-besteuert werden, in dem dieses Vermögen liegt.10
+besteuert werden, in dem dieses Vermögen liegt.11
 2. Der Ausdruck «unbewegliches Vermögen» bestimmt sich nach dem Recht des
 Vertragsstaats, in dem das Vermögen liegt. Der Ausdruck umfasst in jedem Fall die
 Zugehör zum unbeweglichen Vermögen, das lebende und tote Inventar land- und
@@ -355,32 +356,32 @@ Verpachtung sowie jeder anderen Art der Nutzung unbeweglichen Vermögens.
 4. Die Absätze 1 und 3 gelten auch für Einkünfte aus unbeweglichem Vermögen
 eines Unternehmens und für Einkünfte aus unbeweglichem Vermögen, das der
 Ausübung eines freien Berufes dient.
-Art. 7
 
-Unternehmensgewinne
-
-1. Gewinne eines Unternehmens eines Vertragsstaats, die nicht aus dem Betrieb von
-Seeschiffen im internationalen Verkehr erzielt werden, können nur in diesem Staat
-besteuert werden, es sei denn, das Unternehmen übt seine Tätigkeit im anderen
-7
 8
 9
 10
+11
 
 6
 
 Ursprünglich Abs. 4
 Ursprünglich Abs. 5
 Ursprünglich Abs. 6
-Fassung gemäss Art. 3 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt am
+Fassung gemäss Art. 3 des Prot. vom 16. Febr. 2000, von der BVers genehmigt am
 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
 
-Vermeidung auf dem Gebiet der Steuern vom Einkommen – Abk. mit Indien
+Vermeidung auf dem Gebiet der Steuern vom Einkommen. Abk. mit Indien
+
+Art. 7
 
 0.672.942.31
 
+Unternehmensgewinne
+
+1. Gewinne eines Unternehmens eines Vertragsstaats können nur in diesem Staat
+besteuert werden, es sei denn, das Unternehmen übt seine Tätigkeit im anderen
 Vertragsstaat durch eine dort gelegene Betriebstätte aus. Übt das Unternehmen seine
-Tätigkeit auf diese Weise aus, so können die Gewinne des Unternehmens im anderen Staat besteuert werden, jedoch nur insoweit, als sie dieser Betriebstätte (unmittelbar oder mittelbar) zugerechnet werden können.
+Tätigkeit auf diese Weise aus, so können die Gewinne des Unternehmens im anderen Staat besteuert werden, jedoch nur insoweit, als sie dieser Betriebstätte zugerechnet werden können.12
 2. Übt ein Unternehmen eines Vertragsstaats seine Tätigkeit im anderen Vertragsstaat durch eine dort gelegene Betriebstätte aus, so sind in jedem Vertragsstaat dieser
 Betriebstätte die Gewinne zuzurechnen, die sie hätte erzielen können, wenn sie eine
 gleiche oder ähnliche Tätigkeit unter gleichen oder ähnlichen Bedingungen als
@@ -399,17 +400,21 @@ dieses Artikels übereinstimmt.
 wird einer Betriebstätte kein Gewinn zugerechnet.
 6. Gehören zu den Gewinnen Einkünfte, die in anderen Artikeln dieses Abkommens
 behandelt werden, so werden die Bestimmungen jener Artikel durch die Bestimmungen dieses Artikels nicht berührt.
-Art. 8
+Art. 813
 
-Luftfahrt
+Seeschifffahrt und Luftfahrt
 
-1. Gewinne eines Unternehmens eines Vertragsstaats aus dem Betrieb von Luftfahrzeugen im internationalen Verkehr können nur in diesem Staat besteuert werden.11
+1. Gewinne eines Unternehmens eines Vertragsstaats aus dem Betrieb von Seeschiffen oder Luftfahrzeugen im internationalen Verkehr können nur in diesem Staat
+besteuert werden.
 2. Absatz 1 gilt auch für Gewinne aus der Beteiligung an einem Pool, einer Betriebsgemeinschaft oder einer internationalen Betriebsstelle.
 
-11
+12
+13
 
-Fassung gemäss Art. 4 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt am
-11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+Fassung gemäss Art. 2 des Prot. vom 30. Aug. 2010, von der BVers genehmigt am
+17. Juni 2011, in Kraft seit 7. Okt. 2011 (AS 2011 4617 4615; BBl 2010 8827).
+Fassung gemäss Art. 3 des Prot. vom 30. Aug. 2010, von der BVers genehmigt am
+17. Juni 2011, in Kraft seit 7. Okt. 2011 (AS 2011 4617 4615; BBl 2010 8827).
 
 7
 
@@ -444,7 +449,7 @@ Staates erzielt hätte, wenn die zwischen den beiden Unternehmen vereinbarten
 Bedingungen die gleichen gewesen wären, die unabhängige Unternehmen miteinander vereinbaren würden, so nimmt der andere Staat eine entsprechende Änderung
 der dort von diesen Gewinnen erhobenen Steuer vor. Bei dieser Änderung sind die
 übrigen Bestimmungen dieses Abkommens zu berücksichtigen; erforderlichenfalls
-werden die zuständigen Behörden der Vertragsstaaten einander konsultieren.12
+werden die zuständigen Behörden der Vertragsstaaten einander konsultieren.14
 Art. 10
 
 Dividenden
@@ -452,22 +457,23 @@ Dividenden
 1. Dividenden, die eine in einem Vertragsstaat ansässige Gesellschaft an eine im
 anderen Vertragsstaat ansässige Person zahlt, können im anderen Staat besteuert
 werden.
-2. Diese Dividenden können jedoch auch in dem Vertragsstaat, in dem die die Dividenden zahlende Gesellschaft ansässig ist, nach dem Recht dieses Staates besteuert
-werden; die Steuer darf aber, wenn der Nutzungsberechtigte der Dividenden im
-anderen Vertragsstaat ansässig ist, 10 vom Hundert des Bruttobetrags der Dividenden nicht übersteigen.13
-Dieser Absatz berührt nicht die Besteuerung der Gesellschaft in bezug auf die Gewinne, aus denen die Dividenden gezahlt werden.
+2. Diese Dividenden können jedoch auch in dem Vertragsstaat, in dem die die
+Dividenden zahlende Gesellschaft ansässig ist, nach dem Recht dieses Staates besteuert werden; die Steuer darf aber, wenn der Nutzungsberechtigte der Dividenden
+im anderen Vertragsstaat ansässig ist, 10 vom Hundert des Bruttobetrags der Dividenden nicht übersteigen.15
+Dieser Absatz berührt nicht die Besteuerung der Gesellschaft in Bezug auf die
+Gewinne, aus denen die Dividenden gezahlt werden.
 
-12
-13
+14
+15
 
 8
 
-Eingefügt durch Art. 5 Ziff. 2 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
-Fassung gemäss Art. 6 Ziff. 1 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+Eingefügt durch Art. 5 Ziff. 2 des Prot. vom 16. Febr. 2000, von der BVers genehmigt am
+11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+Fassung gemäss Art. 6 Ziff. 1 des Prot. vom 16. Febr. 2000, von der BVers genehmigt am
+11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
 
-Vermeidung auf dem Gebiet der Steuern vom Einkommen – Abk. mit Indien
+Vermeidung auf dem Gebiet der Steuern vom Einkommen. Abk. mit Indien
 
 0.672.942.31
 
@@ -481,12 +487,12 @@ ansässige Nutzungsberechtigte im anderen Vertragsstaat, in dem die die Dividend
 zahlende Gesellschaft ansässig ist, eine gewerbliche Tätigkeit durch eine dort gelegene Betriebstätte oder eine selbstständige Arbeit durch eine dort gelegene feste
 Einrichtung ausübt und die Beteiligung, für die die Dividenden gezahlt werden,
 tatsächlich zu dieser Betriebstätte oder festen Einrichtung gehört. In diesem Fall ist
-Artikel 7 beziehungsweise Artikel 14 anzuwenden.14
+Artikel 7 beziehungsweise Artikel 14 anzuwenden.16
 5. Bezieht eine in einem Vertragsstaat ansässige Gesellschaft Gewinne oder Einkünfte aus dem anderen Vertragsstaat, so darf dieser andere Staat weder die von der
 Gesellschaft gezahlten Dividenden besteuern, es sei denn, dass diese Dividenden an
 eine im anderen Staat ansässige Person gezahlt werden oder dass die Beteiligung, für
 die die Dividenden gezahlt werden, tatsächlich zu einer im anderen Staat gelegenen
-Betriebstätte oder festen Einrichtung15 gehört, noch Gewinne der Gesellschaft einer
+Betriebstätte oder festen Einrichtung17 gehört, noch Gewinne der Gesellschaft einer
 Steuer für nichtausgeschüttete Gewinne unterwerfen, selbst wenn die gezahlten
 Dividenden oder die nichtausgeschütteten Gewinne ganz oder teilweise aus im
 anderen Staat erzielten Gewinnen oder Einkünften bestehen.
@@ -498,24 +504,23 @@ Zinsen
 2. Diese Zinsen können jedoch auch in dem Vertragsstaat, aus dem sie stammen,
 nach dem Recht dieses Staates besteuert werden; die Steuer darf aber, wenn der
 Nutzungsberechtigte der Zinsen im anderen Vertragsstaat ansässig ist, 10 vom
-Hundert des Bruttobetrags der Zinsen nicht übersteigen.16
-...17
-
-14
-15
+Hundert des Bruttobetrags der Zinsen nicht übersteigen.18
+…19
 
 16
 17
 
-Fassung gemäss Art. 6 Ziff. 2 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
-Ausdruck eingefügt durch Art. 6 Ziff. 3 des Prot. vom 16. Febr. 2000, von der BVers.
-genehmigt am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000
-5527).
-Fassung gemäss Art. 7 Ziff. 1 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
-Abs. aufgehoben durch Art. 7 Ziff. 2 des Prot. vom 16. Febr. 2000, von der BVers.
-genehmigt am 11. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+18
+19
+
+Fassung gemäss Art. 6 Ziff. 2 des Prot. vom 16. Febr. 2000, von der BVers genehmigt am
+11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+Ausdruck eingefügt durch Art. 6 Ziff. 3 des Prot. vom 16. Febr. 2000, von der BVers
+genehmigt am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476;
+BBl 2000 5527).
+Fassung gemäss Art. 7 Ziff. 1 des Prot. vom 16. Febr. 2000, von der BVers genehmigt am
+11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+Abs. aufgehoben durch Art. 7 Ziff. 2 des Prot. vom 16. Febr. 2000, von der BVers genehmigt am 11. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
 
 9
 
@@ -523,8 +528,8 @@ genehmigt am 11. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
 
 Doppelbesteuerung
 
-3. Ungeachtet des Absatzes 2,18
-a)19 können Zinsen, die aus der Schweiz stammen und an eine in Indien ansässige Person gezahlt werden, nur in Indien besteuert werden, wenn sie für ein
+3. Ungeachtet des Absatzes 2,20
+a)21 können Zinsen, die aus der Schweiz stammen und an eine in Indien ansässige Person gezahlt werden, nur in Indien besteuert werden, wenn sie für ein
 von der Regierung Indiens, einer ihrer politischen Unterabteilungen oder lokalen Körperschaften, einem ihrer Organe des öffentlichen Rechts oder von
 der Export-Import Bank of India, der Reserve Bank of India, der Industrial
 Finance Corporation of India, der Industrial Development Bank of India, der
@@ -538,46 +543,49 @@ können Zinsen, die aus Indien stammen und an eine in der Schweiz ansässige Per
 ein auf Grund der schweizerischen Bestimmungen über die Export- oder Investitionsrisikogarantie oder von einer in einem Briefwechsel zwischen den
 zuständigen Behörden der Vertragsstaaten einvernehmlich bezeichneten Anstalt, gewährtes, garantiertes oder versichertes Darlehen oder einen genehmigten, garantierten oder versicherten Kredit gezahlt werden;
 
-c)
-
-können Zinsen, die aus einem Vertragsstaat stammen und an eine im anderen
-Vertragsstaat ansässige Person, die Luftfahrzeuge im internationalen Verkehr betreibt, gezahlt werden, nur im anderen Vertragsstaat besteuert werden, wenn die Zinsen mit diesem Betrieb im Zusammenhang stehen;
-
+c)22 können Zinsen, die aus einem Vertragsstaat stammen und an eine im anderen
+Vertragsstaat ansässige Person, die Seeschiffe oder Luftfahrzeuge im internationalen Verkehr betreibt, gezahlt werden, nur im anderen Vertragsstaat
+besteuert werden, wenn die Zinsen mit diesem Betrieb im Zusammenhang
+stehen;
 d)
 
 sind Zinsen, die aus Indien stammen und einer in der Schweiz ansässigen
 Person gezahlt werden, von der indischen Steuer befreit, wenn das Darlehen
-oder die andere Verbindlichkeit, für die die Zinsen gezahlt werden, ein genehmigtes Darlehen ist. Der Ausdruck «genehmigtes Darlehen» umfasst jedes Darlehen und jede andere Verbindlichkeit, die von der indischen Regierung in diesem Zusammenhang genehmigt wurden.20
+oder die andere Verbindlichkeit, für die die Zinsen gezahlt werden, ein genehmigtes Darlehen ist. Der Ausdruck «genehmigtes Darlehen» umfasst jedes Darlehen und jede andere Verbindlichkeit, die von der indischen Regierung in diesem Zusammenhang genehmigt wurden.23
 
 4. Der in diesem Artikel verwendete Ausdruck «Zinsen» bedeutet Einkünfte aus
 Forderungen jeder Art, auch wenn die Forderungen durch Pfandrechte an Grundstücken gesichert oder mit einer Beteiligung am Gewinn des Schuldners ausgestattet
 sind, und insbesondere Einkünfte aus öffentlichen Anleihen und aus Obligationen
 einschliesslich der damit verbundenen Aufgelder und der Gewinne aus Losanleihen.
-Zuschläge für verspätete Zahlung gelten nicht als Zinsen im Sinne dieses Artikels.21
-5. Die Absätze 1 und 2 sind nicht anzuwenden, wenn der in einem Vertragsstaat
-ansässige Nutzungsberechtigte im anderen Vertragsstaat, aus dem die Zinsen stammen, eine gewerbliche Tätigkeit durch eine dort gelegene Betriebstätte oder eine
-selbstständige Arbeit durch eine dort gelegene feste Einrichtung ausübt und die
-18
-19
+Zuschläge für verspätete Zahlung gelten nicht als Zinsen im Sinne dieses Artikels.24
+
 20
 21
+22
+23
+24
 
 10
 
-Fassung gemäss Art. 7 Ziff. 4 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
-Fassung gemäss Art. 7 Ziff. 4 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+Fassung gemäss Art. 7 Ziff. 4 des Prot. vom 16. Febr. 2000, von der BVers genehmigt am
+11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+Fassung gemäss Art. 7 Ziff. 4 des Prot. vom 16. Febr. 2000, von der BVers genehmigt am
+11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+Fassung gemäss Art. 4 des Prot. vom 30. Aug. 2010, von der BVers genehmigt am
+17. Juni 2011, in Kraft seit 7. Okt. 2011 (AS 2011 4617 4615; BBl 2010 8827).
 Ursprünglich Abs. 4
 Ursprünglich Abs. 5
 
-Vermeidung auf dem Gebiet der Steuern vom Einkommen – Abk. mit Indien
+Vermeidung auf dem Gebiet der Steuern vom Einkommen. Abk. mit Indien
 
 0.672.942.31
 
+5. Die Absätze 1 und 2 sind nicht anzuwenden, wenn der in einem Vertragsstaat
+ansässige Nutzungsberechtigte im anderen Vertragsstaat, aus dem die Zinsen stammen, eine gewerbliche Tätigkeit durch eine dort gelegene Betriebstätte oder eine
+selbstständige Arbeit durch eine dort gelegene feste Einrichtung ausübt und die
 Forderung, für die die Zinsen gezahlt werden, tatsächlich zu dieser Betriebstätte oder
 festen Einrichtung gehört. In diesem Fall ist Artikel 7 beziehungsweise Artikel 14
-anzuwenden.22
+anzuwenden.25
 6. Zinsen gelten dann als aus einem Vertragsstaat stammend, wenn der Schuldner
 dieser Staat selbst, eine seiner politischen Unterabteilungen oder lokalen Körperschaften oder eine in diesem Staat ansässige Person ist. Hat aber der Schuldner der
 Zinsen, ohne Rücksicht darauf, ob er in einem Vertragsstaat ansässig ist oder nicht,
@@ -585,44 +593,40 @@ in einem Vertragsstaat eine Betriebstätte oder eine feste Einrichtung und ist d
 Schuld, für die die Zinsen gezahlt werden, für Zwecke der Betriebstätte oder der
 festen Einrichtung eingegangen worden und trägt die Betriebstätte oder die feste
 Einrichtung die Zinsen, so gelten die Zinsen als aus dem Staat stammend, in dem die
-Betriebstätte oder die feste Einrichtung liegt.23
+Betriebstätte oder die feste Einrichtung liegt.26
 7. Bestehen zwischen dem Schuldner und dem Nutzungsberechtigten oder zwischen
 jedem von ihnen und einem Dritten besondere Beziehungen und übersteigen deshalb
 die Zinsen, gemessen an der zugrundeliegenden Forderung, den Betrag, den Schuldner und Nutzungsberechtigter ohne diese Beziehungen vereinbart hätten, so wird
 dieser Artikel nur auf den letzteren Betrag angewendet. In diesem Fall kann der
-übersteigende Betrag nach dem Recht eines jeden Vertragsstaats und unter Berücksichtigung der anderen Bestimmungen dieses Abkommens besteuert werden.24
-Art. 1225
+übersteigende Betrag nach dem Recht eines jeden Vertragsstaats und unter Berücksichtigung der anderen Bestimmungen dieses Abkommens besteuert werden.27
+Art. 1228
 
 Lizenzgebühren und Vergütungen für technische Dienstleistungen
 
-1. Lizenzgebühren und Vergütungen für technische Dienstleistungen, die aus
-einem Vertragsstaat stammen und an eine im anderen Vertragsstaat ansässige Person
-gezahlt werden, können im anderen Staat besteuert werden.
+1. Lizenzgebühren und Vergütungen für technische Dienstleistungen, die aus einem
+Vertragsstaat stammen und an eine im anderen Vertragsstaat ansässige Person gezahlt werden, können im anderen Staat besteuert werden.
 2. Diese Lizenzgebühren und Vergütungen für technische Dienstleistungen können
 jedoch auch in dem Vertragsstaat, aus dem sie stammen, nach dem Recht dieses
 Staates besteuert werden; die Steuer darf aber, wenn der Nutzungsberechtigte der
 Lizenzgebühren oder Vergütungen für technische Dienstleistungen im anderen
 Vertragsstaat ansässig ist, 10 vom Hundert des Bruttobetrags der Lizenzgebühren
 oder Vergütungen für technische Dienstleistungen nicht übersteigen.
-3. Der in diesem Artikel verwendete Ausdruck «Lizenzgebühren» bedeutet Vergütungen jeder Art, die für die Benutzung oder für das Recht auf Benutzung von Urheberrechten an literarischen, künstlerischen oder wissenschaftlichen Werken, einschliesslich kinematografischer Filme oder Filmwerke, Bandaufzeichnungen und
-anderer Aufzeichnungen für Radio und Fernsehen, von Patenten, Marken, Mustern
-oder Modellen, Plänen, geheimen Formeln oder Verfahren oder für die Benutzung
-22
+3. Der in diesem Artikel verwendete Ausdruck «Lizenzgebühren» bedeutet Vergütungen jeder Art, die für die Benutzung oder für das Recht auf Benutzung von Urheberrechten an literarischen, künstlerischen oder wissenschaftlichen Werken, ein25
 
-23
+26
 
-24
-25
+27
+28
 
 Ursprünglich Abs. 6. Fassung gemäss Art. Art. 7 Ziff. 6 des Prot. vom 16. Febr. 2000,
-von der BVers. genehmigt am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477
-1476; BBl 2000 5527).
+von der BVers genehmigt am 11. Dez. 2000, in Kraft seit 20. Dez. 2000
+(AS 2001 1477 1476; BBl 2000 5527).
 Ursprünglich Abs. 7. Fassung gemäss Art. Art. 7 Ziff. 6 des Prot. vom 16. Febr. 2000,
-von der BVers. genehmigt am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477
-1476; BBl 2000 5527).
+von der BVers genehmigt am 11. Dez. 2000, in Kraft seit 20. Dez. 2000
+(AS 2001 1477 1476; BBl 2000 5527).
 Ursprünglich Abs. 8
-Fassung gemäss Art. 8 Ziff. 1 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+Fassung gemäss Art. 8 Ziff. 1 des Prot. vom 16. Febr. 2000, von der BVers genehmigt am
+11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
 
 11
 
@@ -630,6 +634,9 @@ am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527)
 
 Doppelbesteuerung
 
+schliesslich kinematografischer Filme oder Filmwerke, Bandaufzeichnungen und
+anderer Aufzeichnungen für Radio und Fernsehen, von Patenten, Marken, Mustern
+oder Modellen, Plänen, geheimen Formeln oder Verfahren oder für die Benutzung
 oder das Recht auf Benutzung gewerblicher, kaufmännischer oder wissenschaftlicher Ausrüstungen oder für die Mitteilung gewerblicher, kaufmännischer oder
 wissenschaftlicher Erfahrungen gezahlt werden.
 4. Zum Zweck dieses Artikels bedeutet der Ausdruck «Vergütungen für technische
@@ -653,8 +660,8 @@ Dienstleistungen im anderen Vertragsstaat, aus dem die Lizenzgebühren oder Verg
 eine dort gelegene Betriebstätte oder eine selbstständige Arbeit durch eine dort
 gelegene feste Einrichtung ausübt und der Vertrag, auf Grund dessen die Lizenzgebühren oder Vergütungen für technische Dienstleistungen gezahlt werden, tatsächlich dieser Betriebstätte oder festen Einrichtung zuzuschreiben ist. In diesem Fall ist
 Artikel 7 beziehungsweise Artikel 14 anzuwenden.
-7. Lizenzgebühren und Vergütungen für technische Dienstleistungen gelten dann
-als aus einem Vertragsstaat stammend, wenn der Schuldner dieser Staat selbst, eine
+7. Lizenzgebühren und Vergütungen für technische Dienstleistungen gelten dann als
+aus einem Vertragsstaat stammend, wenn der Schuldner dieser Staat selbst, eine
 seiner politischen Unterabteilungen, eine seiner lokalen Körperschaften oder eine in
 diesem Staat ansässige Person ist. Hat aber der Schuldner der Lizenzgebühren oder
 Vergütungen für technische Dienstleistungen, ohne Rücksicht darauf, ob er in einem
@@ -673,7 +680,7 @@ wird dieser Artikel nur auf den letzteren Betrag angewendet. In diesem Fall kann
 
 12
 
-Vermeidung auf dem Gebiet der Steuern vom Einkommen – Abk. mit Indien
+Vermeidung auf dem Gebiet der Steuern vom Einkommen. Abk. mit Indien
 
 Art. 13
 
@@ -686,14 +693,13 @@ unbeweglichen Vermögens im Sinne des Art.s 6 bezieht, das im anderen Vertragsst
 2. Gewinne aus der Veräusserung beweglichen Vermögens, das Betriebsvermögen
 einer Betriebstätte ist, die ein Unternehmen eines Vertragsstaats im anderen Vertragsstaat hat, oder das zu einer festen Einrichtung gehört, die einer in einem Vertragsstaat ansässigen Person für die Ausübung einer selbstständigen Arbeit im anderen Vertragsstaat zur Verfügung steht, einschliesslich derartiger Gewinne, die bei
 der Veräusserung einer solchen Betriebstätte (allein oder mit dem übrigen Unternehmen) oder einer solchen festen Einrichtung erzielt werden, können im anderen
-Staat besteuert werden.26
-3. Gewinne aus der Veräusserung von Seeschiffen oder Luftfahrzeugen, die im
-internationalen Verkehr betrieben werden, oder von beweglichem Vermögen, das
-dem Betrieb dieser Schiffe oder Luftfahrzeuge dient, können nur in dem Vertragsstaat besteuert werden, in dem sich der Ort der tatsächlichen Geschäftsleitung des
-Unternehmens befindet.
+Staat besteuert werden.29
+3. Gewinne eines Unternehmens eines Vertragsstaats aus der Veräusserung von
+Seeschiffen oder Luftfahrzeugen, die im internationalen Verkehr betrieben werden,
+oder von beweglichem Vermögen, das dem Betrieb dieser Schiffe oder Luftfahrzeuge dient, können nur in diesem Staat besteuert werden.30
 4. Gewinne aus der Veräusserung von Aktien einer Gesellschaft, deren Vermögen
 hauptsächlich aus unbeweglichem Vermögen besteht, das in einem Vertragsstaat
-liegt, können in diesem Staat besteuert werden.27
+liegt, können in diesem Staat besteuert werden.31
 5. Gewinne aus der Veräusserung von Aktien (mit Ausnahme der in Absatz 4 erwähnten Aktien) einer Gesellschaft, die in einem Vertragsstaat ansässig ist, können:
 a)
 
@@ -704,36 +710,36 @@ b)
 
 ungeachtet des Unterabsatzes a), wenn es sich um Gewinne aus der Veräusserung von Aktien einer in Indien ansässigen Gesellschaft handelt, in Indien
 besteuert werden.
-In diesem Fall ist Artikel 23 Absatz 1 Unterabsatz b) anzuwenden.28
+In diesem Fall ist Artikel 23 Absatz 1 Unterabsatz b) anzuwenden.32
 
 6. Gewinne aus der Veräusserung des in den Absätzen 1, 2, 3, 4 und 5 nicht genannten Vermögens können nur in dem Vertragsstaat besteuert werden, in dem der Veräusserer ansässig ist.
-Art. 1429
+
+29
+30
+31
+32
+
+Fassung gemäss Art. 9 Ziff. 1 des Prot. vom 16. Febr. 2000, von der BVers genehmigt am
+11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+Fassung gemäss Art. 5 des Prot. vom 30. Aug. 2010, von der BVers genehmigt am
+17. Juni 2011, in Kraft seit 7. Okt. 2011 (AS 2011 4617 4615; BBl 2010 8827).
+Fassung gemäss Notenaustausch vom 6./16. Nov. 2000 (AS 2003 289).
+Fassung gemäss Art. 9 Ziff. 2 des Prot. vom 16. Febr. 2000, von der BVers genehmigt am
+11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+Siehe dazu Ziff. 5 des Prot. am Schluss dieses Erlasses.
+
+13
+
+0.672.942.31
+Art. 1433
+
+Doppelbesteuerung
 
 Selbstständige Arbeit
 
 1. Einkünfte, die eine in einem Vertragsstaat ansässige Person aus einem freien
 Beruf oder aus sonstiger selbstständiger Tätigkeit bezieht, können nur in diesem
 Staat besteuert werden; in Fällen, in denen die nachstehenden Voraussetzungen
-26
-27
-28
-
-29
-
-Fassung gemäss Art. 9 Ziff. 1 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
-Fassung gemäss Notenaustausch vom 6./16. Nov. 2000 (AS 2003 289).
-Fassung gemäss Art. 9 Ziff. 2 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527). Siehe dazu Ziff. 5 des Prot. am Schluss dieses Erlasses.
-Eingefügt durch Art. 10 Ziff. 1 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
-
-13
-
-0.672.942.31
-
-Doppelbesteuerung
-
 erfüllt sind, dürfen solche Einkünfte auch im anderen Vertragsstaat besteuert werden:
 a)
 
@@ -749,8 +755,10 @@ nur derjenige Teil der Einkünfte besteuert werden, der aus der in diesem
 Staat ausgeübten Tätigkeit stammt.
 
 2. Der Ausdruck «freier Beruf» umfasst insbesondere die selbstständig ausgeübte
-wissenschaftliche, literarische, künstlerische, erzieherische oder unterrichtende Tätigkeit sowie die selbstständige Tätigkeit der Ärzte, Rechtsanwälte, Ingenieure, Architekten, Chirurgen, Zahnärzte und Buchsachverständigen.
-Art. 15 30
+wissenschaftliche, literarische, künstlerische, erzieherische oder unterrichtende
+Tätigkeit sowie die selbstständige Tätigkeit der Ärzte, Rechtsanwälte, Ingenieure,
+Architekten, Chirurgen, Zahnärzte und Buchsachverständigen.
+Art. 15 34
 
 Unselbstständige Arbeit
 
@@ -768,63 +776,64 @@ b) die Vergütungen von einem Arbeitgeber oder für einen Arbeitgeber gezahlt
 werden, der nicht im anderen Staat ansässig ist, und
 c) die Vergütungen nicht von einer Betriebstätte oder einer festen Einrichtung
 getragen werden, die der Arbeitgeber im anderen Staat hat.
-3.
-Ungeachtet der vorstehenden Bestimmungen dieses Artikels können Vergütungen für unselbstständige Arbeit, die an Bord eines Seeschiffes oder Luftfahrzeuges, das von einem Unternehmen eines Vertragsstaats im internationalen Verkehr
-betrieben wird, ausgeübt wird, in diesem Staat besteuert werden.
 
-30
+33
+34
 
 14
 
+Eingefügt durch Art. 10 Ziff. 1 des Prot. vom 16. Febr. 2000, von der BVers genehmigt
+am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
 Ursprünglich Art. 14. Fassung gemäss Art. 10 Ziff. 2 des Prot. vom 16. Febr. 2000, von
-der BVers. genehmigt am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476;
+der BVers genehmigt am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476;
 BBl 2000 5527).
 
-Vermeidung auf dem Gebiet der Steuern vom Einkommen – Abk. mit Indien
-
-Art. 1631
+Vermeidung auf dem Gebiet der Steuern vom Einkommen. Abk. mit Indien
 
 0.672.942.31
+
+3. Ungeachtet der vorstehenden Bestimmungen dieses Artikels können Vergütungen
+für unselbstständige Arbeit, die an Bord eines Seeschiffes oder Luftfahrzeuges, das
+von einem Unternehmen eines Vertragsstaats im internationalen Verkehr betrieben
+wird, ausgeübt wird, in diesem Staat besteuert werden.
+Art. 1635
 
 Aufsichtsrats- und Verwaltungsratsvergütungen
 
 Aufsichtsrats- oder Verwaltungsratsvergütungen und andere ähnliche Zahlungen, die
 eine in einem Vertragsstaat ansässige Person in ihrer Eigenschaft als Mitglied des
 Aufsichts- oder Verwaltungsrats einer Gesellschaft bezieht, die im anderen Vertragsstaat ansässig ist, können nur im anderen Staat besteuert werden.
-Art. 1732
+Art. 1736
 
 Künstler und Sportler
 
-1. Ungeachtet der Artikel 7, 14 und 15 können Einkünfte, die Künstler (wie
-Bühnen-, Film-, Rundfunk- und Fernsehkünstler sowie Musiker) oder Sportler aus
-ihrer persönlich ausgeübten Tätigkeit beziehen, nur in dem Vertragsstaat besteuert
-werden, in dem die Tätigkeit ausgeübt wird.33
+1. Ungeachtet der Artikel 7, 14 und 15 können Einkünfte, die Künstler (wie Bühnen-, Film-, Rundfunk- und Fernsehkünstler sowie Musiker) oder Sportler aus ihrer
+persönlich ausgeübten Tätigkeit beziehen, nur in dem Vertragsstaat besteuert werden, in dem die Tätigkeit ausgeübt wird.37
 2. Fliessen Einkünfte aus einer von einem Künstler oder Sportler in dieser Eigenschaft persönlich in einem Vertragsstaat ausgeübten Tätigkeit nicht dem Künstler
 oder Sportler selbst, sondern einer anderen Person zu, so können diese Einkünfte
-ungeachtet der Artikel 7, 14 und 15 in diesem Vertragsstaat besteuert werden.34
+ungeachtet der Artikel 7, 14 und 15 in diesem Vertragsstaat besteuert werden.38
 3. Die Absätze 1 und 2 gelten nicht, wenn der Besuch eines Künstlers oder Sportlers
 in einem Vertragsstaat unmittelbar oder mittelbar ganz oder in erheblichem Umfange aus öffentlichen Mitteln des anderen Vertragsstaats, seiner politischen Unterabteilungen, lokalen Körperschaften oder öffentlich-rechtlichen Anstalten unterstützt
 wird.
-Art. 1835
+Art. 1839
 
 Ruhegehälter und Renten
 
 1. Ruhegehälter (ausgenommen die in Artikel 19 genannten Ruhegehälter) oder
 Renten, die eine in einem Vertragsstaat ansässige Person bezieht, können nur in
-diesem Staat besteuert werden.36
+diesem Staat besteuert werden.40
 2. Der Ausdruck «Ruhegehälter» bedeutet periodische Vergütungen für frühere
 unselbständige Arbeit oder zum Ausgleich von körperlichen Nachteilen, die beim
 Leisten von Diensten erlitten wurden.
 3. Der Ausdruck «Renten» bedeutet bestimmte Summen, die periodisch an festen
 Terminen, auf Lebenszeit oder während einer bestimmten oder bestimmbaren Dauer
 als Gegenleistung für eine angemessene und volle Vergütung in Geld oder Geldeswert gezahlt werden.
-
-31
-32
-33
-34
 35
 36
+37
+38
+39
+40
 
 Ursprünglich Art. 15
 Ursprünglich Art. 16
@@ -836,7 +845,7 @@ Fassung gemäss Notenaustausch vom 8. Mai/18. Dez. 2003 (AS 2004 2217).
 15
 
 0.672.942.31
-Art. 1937
+Art. 1941
 
 Doppelbesteuerung
 
@@ -853,9 +862,9 @@ Dienstleistungen, die im Zusammenhang mit einer gewinnbringenden, gewerblichen
 Tätigkeit einer Behörde eines Vertragsstaats erbracht werden.
 4. Im Sinne dieses Artikels umfasst der Ausdruck «Behörde» die Behörden der
 Gliedstaaten, Kantone oder der lokalen und öffentlich-rechtlichen Körperschaften
-eines Vertragsstaats und im besonderen die «Reserve Bank of India» und die
+eines Vertragsstaats und im Besonderen die «Reserve Bank of India» und die
 Schweizerische Nationalbank.
-Art. 2038
+Art. 2042
 
 Studenten und Lehrlinge
 
@@ -868,7 +877,7 @@ Quellen ausserhalb dieses Staates stammen.
 Studiums oder seiner Ausbildung für Stipendien und Vergütungen für unselbständige Arbeit, die nicht unter Absatz 1 fallen, die gleichen steuerlichen Befreiungen,
 Vergünstigungen und Abzüge in Anspruch nehmen, wie ein Ansässiger des Staates,
 in dem er sich aufhält.
-Art. 2139
+Art. 2143
 
 Professoren, Lehrer und Forscher
 
@@ -879,9 +888,9 @@ auf den Einkünften aus ihrer Lehr- oder Forschungstätigkeit befreit.
 2. Dieser Artikel gilt nicht für Einkünfte aus Forschungstätigkeit, sofern diese
 Tätigkeit vornehmlich im eigenen Interesse einer bestimmten Person oder bestimmter Personen unternommen wird.
 
-37
-38
-39
+41
+42
+43
 
 16
 
@@ -889,9 +898,9 @@ Ursprünglich Art. 18
 Ursprünglich Art. 19
 Ursprünglich Art. 20
 
-Vermeidung auf dem Gebiet der Steuern vom Einkommen – Abk. mit Indien
+Vermeidung auf dem Gebiet der Steuern vom Einkommen. Abk. mit Indien
 
-Art. 2240
+Art. 2244
 
 0.672.942.31
 
@@ -910,7 +919,7 @@ ansässige Person aus Quellen innerhalb des anderen Vertragsstaats in Form von
 Lotterien, Kreuzworträtseln, Rennen einschliesslich Pferderennen, Kartenspielen
 und anderen Spielen jeder Art oder Glücksspielen oder Wetten jeglicher Art bezieht,
 im anderen Vertragsstaat besteuert werden.
-Art. 2341
+Art. 2345
 
 Vermeidung der Doppelbesteuerung
 
@@ -918,9 +927,8 @@ Vermeidung der Doppelbesteuerung
 
 Bezieht eine in Indien ansässige Person Einkünfte, die nach diesem Abkommen in der Schweiz besteuert werden können, so rechnet Indien, nach
 Massgabe der zur gegebenen Zeit in Rechtskraft stehenden indischen Gesetzgebung über die Entlastung von Steuern, die ausserhalb Indiens bezahlt
-werden, auf die vom Einkommen dieser Person zu erhebende Steuer den Betrag an, der der in der Schweiz unmittelbar oder auf dem Abzugsweg
-gezahlten Steuer vom Einkommen entspricht. Der anzurechnende Betrag
-darf jedoch den Teil der (vor der Anrechnung ermittelten) Steuer vom Einkommen nicht übersteigen, der auf die Einkünfte, die in der Schweiz besteuert werden, entfällt.
+werden, auf die vom Einkommen dieser Person zu erhebende Steuer den Betrag an, der der in der Schweiz unmittelbar oder auf dem Abzugsweg gezahlten Steuer vom Einkommen entspricht. Der anzurechnende Betrag darf jedoch den Teil der (vor der Anrechnung ermittelten) Steuer vom Einkommen
+nicht übersteigen, der auf die Einkünfte, die in der Schweiz besteuert werden, entfällt.
 
 b)
 
@@ -933,17 +941,18 @@ wurde, nicht übersteigen.
 
 Bezieht eine in der Schweiz ansässige Person Einkünfte und können diese
 Einkünfte nach diesem Abkommen in Indien besteuert werden, so nimmt die
-Schweiz, vorbehaltlich der Unterabsätze b), c) ...42 diese Einkünfte von der
+Schweiz, vorbehaltlich der Unterabsätze b), c) …46 diese Einkünfte von der
 Besteuerung aus; sie kann aber bei der Festsetzung der Steuer für das übrige
 
-40
-41
-42
+44
+45
+46
 
 Eingefügt durch Art. 11 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt am
 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
 Ursprünglich Art. 21
-Aufgehoben durch Art. 12 Ziff. 4 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt am 11. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+Aufgehoben durch Art. 12 Ziff. 4 des Prot. vom 16. Febr. 2000, von der BVers.
+genehmigt am 11. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
 
 17
 
@@ -956,7 +965,7 @@ ausgenommen wären. Die Befreiung gilt für Gewinne gemäss Artikel 13
 Absatz 4 nur dann, wenn die Besteuerung dieser Gewinne in Indien nachgewiesen wird.
 b)
 
-Bezieht eine in der Schweiz ansässige Person Dividenden, Zinsen, Lizenzgebühren oder Vergütungen für technische Dienstleistungen43, die nach den
+Bezieht eine in der Schweiz ansässige Person Dividenden, Zinsen, Lizenzgebühren oder Vergütungen für technische Dienstleistungen47, die nach den
 Artikeln 10, 11 oder 12 in Indien besteuert werden können, so gewährt die
 Schweiz dieser ansässigen Person auf Antrag eine Entlastung. Die Entlastung besteht:
 (i) in der Anrechnung der nach den Artikeln 10, 11 und 12 in Indien erhobenen Steuer auf die vom Einkommen dieser ansässigen Person geschuldete schweizerische Steuer; der anzurechnende Betrag darf jedoch
@@ -964,8 +973,7 @@ den Teil der vor der Anrechnung ermittelten schweizerischen Steuer
 nicht übersteigen, der auf die Einkünfte entfällt, die in Indien besteuert
 werden können; oder
 (ii) in einer pauschalen Ermässigung der schweizerischen Steuer; oder
-(iii) in einer teilweisen Befreiung der betreffenden Dividenden, Zinsen,
-Lizenzgebühren oder Vergütungen für technische Dienstleistungen von
+(iii) in einer teilweisen Befreiung der betreffenden Dividenden, Zinsen, Lizenzgebühren oder Vergütungen für technische Dienstleistungen von
 der schweizerischen Steuer, mindestens aber im Abzug der in Indien
 erhobenen Steuer vom Bruttobetrag der Dividenden, Zinsen, Lizenzgebühren oder Vergütungen für technische Dienstleistungen.
 Die Schweiz wird gemäss den schweizerischen Vorschriften über die
@@ -973,36 +981,12 @@ Durchführung von zwischenstaatlichen Abkommen des Bundes zur
 Vermeidung der Doppelbesteuerung die Art der Entlastung bestimmen
 und das Verfahren ordnen.
 
-... 44
-c)45 Bezieht eine in der Schweiz ansässige Person Zinsen, auf die sich die Artikel
-10 Absatz 4, 10 Absatz 4B, 10 Absatz 15 Unterabsatz iv) und Artikel 80L
-des «Indian Income Tax Act» von 1961 (43 von 1961) beziehen und auf die
-in Artikel 11 Absatz 3 Unterabsatz d) hingewiesen wird, gewährt die
-Schweiz dieser ansässigen Person, auf Antrag eine Entlastung im Betrage
-von 10 vom Hundert des Bruttobetrags der Zinsen.
+…48
+c)
 
-43
+…49.
 
-44
-45
-
-18
-
-Fassung des Ausdrucks gemäss Art. 12 Ziff. 3 des Prot. vom 16. Febr. 2000, von der
-BVers. genehmigt am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476;
-BBl 2000 5527). Die hiernach aufgeführte Änd. ist im ganzen Unterabsatz b
-berücksichtigt.
-Aufgehoben durch Art. 12 Ziff. 2 des Prot. vom 16. Febr. 2000, von der BVers.
-genehmigt am 11. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
-Ursprünglich Unterabs. d. Fassung gemäss Art. 12 Ziff. 5 des Prot. vom 16. Febr. 2000,
-von der BVers. genehmigt am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477
-1476; BBl 2000 5527).
-
-Vermeidung auf dem Gebiet der Steuern vom Einkommen – Abk. mit Indien
-
-Art. 2446
-
-0.672.942.31
+Art. 2450
 
 Gleichbehandlung
 
@@ -1010,23 +994,51 @@ Gleichbehandlung
 Besteuerung oder damit zusammenhängenden Verpflichtung unterworfen werden,
 die anders oder belastender ist als die Besteuerung und die damit zusammenhängenden Verpflichtungen, denen Staatsangehörige des anderen Staates unter gleichen
 Verhältnissen und unter gleichen Bedingungen unterworfen sind oder unterworfen
+47
+
+48
+49
+
+50
+
+18
+
+Fassung des Ausdrucks gemäss Art. 12 Ziff. 3 des Prot. vom 16. Febr. 2000, von der
+BVers genehmigt am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476;
+BBl 2000 5527). Die hiernach aufgeführte Änd. ist im ganzen Unterabsatz b
+berücksichtigt.
+Unterabs. aufgehoben durch Art. 12 Ziff. 2 des Prot. vom 16. Febr. 2000, von der BVers
+genehmigt am 11. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+Ursprünglich d. Aufgehoben durch Art. 6 des Prot. vom 30. Aug. 2010, von der BVers
+genehmigt am 17. Juni 2011, mit Wirkung seit 7. Okt. 2011 (AS 2011 4617 4615;
+BBl 2010 8827).
+Ursprünglich Art. 22
+
+Vermeidung auf dem Gebiet der Steuern vom Einkommen. Abk. mit Indien
+
+0.672.942.31
+
 werden können. Diese Bestimmung gilt ungeachtet des Artikels 1 auch für Personen,
-die in keinem Vertragsstaat ansässig sind.47
-2. Dieser Artikel verpflichtet einen Vertragsstaat nicht, Personen, die nicht in diesem Staat ansässig sind, steuerliche Freibeträge, Vergünstigungen und Abzüge zu
-gewähren, die von Gesetzes wegen nur in diesem Staat ansässigen Personen zustehen.
+die in keinem Vertragsstaat ansässig sind.51
+2. Die Besteuerung einer Betriebstätte, die ein Unternehmen eines Vertragsstaats im
+anderen Vertragsstaat hat, darf im anderen Staat nicht ungünstiger sein als die Besteuerung von Unternehmen des anderen Staates, die die gleiche Tätigkeit ausüben.
+Diese Bestimmung ist nicht so auszulegen, als verpflichte es einen Vertragsstaat,
+den im anderen Vertragsstaat ansässigen Personen Steuerfreibeträge, -vergünstigungen und -ermässigungen aufgrund des Personenstandes oder der Familienlasten
+zu gewähren, die er seinen ansässigen Personen gewährt.52
 3. Sofern nicht Artikel 9, Artikel 11 Absatz 7 oder Artikel 12 Absatz 8 anzuwenden
 ist, sind Zinsen, Lizenzgebühren und andere Entgelte, die ein Unternehmen eines
-Vertragsstaats an eine im anderen Vertragsstaat ansässige Person zahlt, bei der Ermittlung der steuerpflichtigen Gewinne dieses Unternehmens unter den gleichen
+Vertragsstaats an eine im anderen Vertragsstaat ansässige Person zahlt, bei der
+Ermittlung der steuerpflichtigen Gewinne dieses Unternehmens unter den gleichen
 Bedingungen wie Zahlungen an eine im erstgenannten Staat ansässige Person zum
-Abzug zuzulassen.48
+Abzug zuzulassen.53
 4. Unternehmen eines Vertragsstaats, deren Kapital ganz oder teilweise unmittelbar
 oder mittelbar einer im anderen Vertragsstaat ansässigen Person oder mehreren
 solchen Personen gehört oder ihrer Kontrolle unterliegt, dürfen im erstgenannten
 Staat keiner Besteuerung oder damit zusammenhängenden Verpflichtung unterworfen werden, die anders oder belastender ist als die Besteuerung und die damit zusammenhängenden Verpflichtungen, denen andere ähnliche Unternehmen des erstgenannten Vertragsstaats unter gleichen Verhältnissen und unter gleichen
-Bedingungen unterworfen sind oder unterworfen werden können.49
+Bedingungen unterworfen sind oder unterworfen werden können.54
 5. In diesem Artikel umfasst der Ausdruck «Besteuerung» Steuern, für die dieses
-Abkommen gilt.50
-Art. 25 51
+Abkommen gilt.55
+Art. 2556
 
 Verständigungsverfahren
 
@@ -1034,19 +1046,20 @@ Verständigungsverfahren
 führen oder führen werden, die diesem Abkommen nicht entspricht, so kann sie
 unbeschadet der nach dem innerstaatlichen Recht dieser Staaten vorgesehenen
 Rechtsmittel ihren Fall der zuständigen Behörde des Vertragsstaats unterbreiten, in
-dem sie ansässig ist. Der Fall muss innerhalb von drei Jahren nach der ersten Mittei-
+dem sie ansässig ist. Der Fall muss innerhalb von drei Jahren nach der ersten Mitteilung der Massnahme unterbreitet werden, die zu einer dem Abkommen nicht entsprechenden Besteuerung führt.
 
-46
-47
-48
-49
-50
 51
+52
+53
+54
+55
+56
 
-Ursprünglich Art. 22
-Fassung gemäss Art. 12 Ziff. 2 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
+Fassung gemäss Art. 12 Ziff. 2 des Prot. vom 16. Febr. 2000, von der BVers genehmigt
 am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
-Fassung gemäss Art. 13 Ziff. 3 des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
+Fassung gemäss Art. 7 des Prot. vom 30. Aug. 2010, von der BVers genehmigt am
+17. Juni 2011, in Kraft seit 7. Okt. 2011 (AS 2011 4617 4615; BBl 2010 8827).
+Fassung gemäss Art. 13 Ziff. 3 des Prot. vom 16. Febr. 2000, von der BVers genehmigt
 am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
 Ursprünglich Abs. 3
 Ursprünglich Abs. 4
@@ -1058,7 +1071,6 @@ Ursprünglich Art. 23
 
 Doppelbesteuerung
 
-lung der Massnahme unterbreitet werden, die zu einer dem Abkommen nicht entsprechenden Besteuerung führt.
 2. Hält die zuständige Behörde die Einwendung für begründet und ist sie selbst
 nicht in der Lage, eine befriedigende Lösung herbeizuführen, so wird sie sich bemühen, den Fall durch Verständigung mit der zuständigen Behörde des anderen Vertragsstaats so zu regeln, dass eine dem Abkommen nicht entsprechende Besteuerung
 vermieden wird.
@@ -1072,39 +1084,77 @@ Einigung im Sinne der vorstehenden Absätze unmittelbar miteinander verkehren.
 Erscheint ein mündlicher Meinungsaustausch für die Herbeiführung der Einigung
 zweckmässig, so kann ein solcher Meinungsaustausch in einer Kommission durchgeführt werden, die aus Vertretern der zuständigen Behörden der Vertragsstaaten
 besteht.
-Art. 26 52
+Art. 2657
 
 Informationsaustausch
 
-1. Die zuständigen Behörden der Vertragsstaaten werden unter sich diejenigen
-(gemäss den Steuergesetzgebungen der Vertragsstaaten im Rahmen der normalen
-Verwaltungspraxis erhältlichen) Auskünfte austauschen, die notwendig sind für die
-Durchführung dieses Abkommens mit Bezug auf die Gegenstand dieses Abkommens bildenden Steuern. Jede auf diese Weise ausgetauschte Auskunft soll geheimgehalten und niemandem zugänglich gemacht werden, der sich nicht mit der Veranlagung oder dem Bezug der Gegenstand dieses Abkommens bildenden Steuern
-befasst. Auskünfte, die irgendein Handels- oder Geschäfts-, gewerbliches oder
-Berufsgeheimnis oder ein Geschäftsverfahren offenbaren würden, dürfen nicht
-ausgetauscht werden.
-2. Die Bestimmungen dieses Artikels dürfen auf keinen Fall dahin ausgelegt werden, dass sie einem der Vertragsstaaten die Verpflichtung auferlegen, Verwaltungsmassnahmen durchzuführen, die von seinen Vorschriften oder von seiner Verwaltungspraxis abweichen, oder die seiner Souveränität, Sicherheit oder dem Ordre
-public widersprechen, oder Angaben zu vermitteln, die nicht auf Grund seiner eigenen und auf Grund der Gesetzgebung des ersuchenden Staates beschafft werden
-können.
+1. Die zuständigen Behörden der Vertragsstaaten tauschen die Informationen aus,
+die zur Durchführung dieses Abkommens oder zur Anwendung oder Durchsetzung
+des innerstaatlichen Rechts betreffend die unter das Abkommen fallenden Steuern
+voraussichtlich erheblich sind, soweit die diesem Recht entsprechende Besteuerung
+nicht dem Abkommen widerspricht. Der Informationsaustausch ist durch Artikel 1
+nicht eingeschränkt.
+2. Alle Informationen, die ein Vertragsstaat nach Absatz 1 erhalten hat, sind ebenso
+geheim zu halten wie die aufgrund des innerstaatlichen Rechts dieses Staates beschafften Informationen und dürfen nur den Personen oder Behörden (einschliesslich
+der Gerichte und der Verwaltungsbehörden) zugänglich gemacht werden, die mit der
+Veranlagung oder der Erhebung, der Vollstreckung oder Strafverfolgung oder mit
+der Entscheidung von Rechtsmitteln hinsichtlich der in Absatz 1 genannten Steuern
+oder mit der Aufsicht darüber befasst sind. Diese Personen oder Behörden dürfen die
+Informationen nur für diese Zwecke verwenden. Sie dürfen die Informationen in
+einem öffentlichen Gerichtsverfahren oder in einer Gerichtsentscheidung offenlegen.
+Ungeachtet der vorstehenden Bestimmungen kann ein Vertragsstaat die erhaltenen
+Informationen für andere Zwecke verwenden, wenn solche Informationen nach dem
+Recht beider Staaten für solche andere Zwecke verwendet werden dürfen und die
+zuständige Behörde desjenigen Staates, der die Informationen erteilt hat, dieser
+anderen Verwendung zustimmt.
 
-52
+57
 
 20
 
-Ursprünglich Art. 24
+Ursprünglich Art. 24. Fassung gemäss Art. 8 des Prot. vom 30. Aug. 2010, von der BVers
+genehmigt am 17. Juni 2011, in Kraft seit 7. Okt. 2011 (AS 2011 4617 4615;
+BBl 2010 8827).
 
-Vermeidung auf dem Gebiet der Steuern vom Einkommen – Abk. mit Indien
-
-Art. 2753
+Vermeidung auf dem Gebiet der Steuern vom Einkommen. Abk. mit Indien
 
 0.672.942.31
+
+3. Die Absätze 1 und 2 sind nicht so auszulegen, als verpflichteten sie einen Vertragsstaat:
+a)
+
+Verwaltungsmassnahmen durchzuführen, die von den Gesetzen und der
+Verwaltungspraxis dieses oder des anderen Vertragsstaats abweichen;
+
+b)
+
+Informationen zu erteilen, die nach den Gesetzen oder im üblichen Verwaltungsverfahren dieses oder des anderen Vertragsstaats nicht beschafft werden können;
+
+c)
+
+Informationen zu erteilen, die ein Handels-, Geschäfts-, Industrie-, Gewerbeoder Berufsgeheimnis oder ein Geschäftsverfahren preisgeben würden oder
+deren Erteilung dem Ordre public widerspräche.
+
+4. Ersucht ein Vertragsstaat gemäss diesem Artikel um Informationen, so nutzt der
+andere Vertragsstaat die ihm zur Verfügung stehenden Möglichkeiten zur Beschaffung der erbetenen Informationen, selbst wenn dieser andere Staat diese Informationen für seine eigenen steuerlichen Zwecke nicht benötigt. Die im vorhergehenden
+Satz enthaltene Verpflichtung unterliegt den Beschränkungen nach Absatz 3, wobei
+diese jedoch nicht so auszulegen sind, dass ein Vertragsstaat die Erteilung von
+Informationen nur deshalb ablehnen kann, weil er kein innerstaatliches steuerliches
+Interesse an solchen Informationen hat.
+5. Absatz 3 ist in keinem Fall so auszulegen, als erlaube er einem Vertragsstaat, die
+Erteilung von Informationen nur deshalb abzulehnen, weil sich die Informationen
+bei einer Bank, einem sonstigen Finanzinstitut, einem Bevollmächtigten, Beauftragten oder Treuhänder befinden oder weil sie sich auf Beteiligungen an einer Person
+beziehen. Ungeachtet des Absatzes 3 oder entgegenstehender Bestimmungen des
+innerstaatlichen Rechts verfügen die Steuerbehörden des ersuchten Vertragsstaats
+damit über die Befugnis, die Offenlegung der in diesem Absatz genannten Informationen durchzusetzen.
+Art. 2758
 
 Diplomaten und Konsularbeamte
 
 Dieses Abkommen berührt nicht die steuerlichen Vorrechte, die den diplomatischen
 und konsularischen Beamten nach den allgemeinen Regeln des Völkerrechts oder
 auf Grund besonderer Vereinbarungen zustehen.
-Art. 2854
+Art. 2859
 
 Inkrafttreten
 
@@ -1113,6 +1163,19 @@ Wege einander mitgeteilt haben, dass alle rechtlichen Erfordernisse und Verfahre
 für das Inkrafttreten dieses Abkommens erfüllt und abgeschlossen sind.
 2. Das Abkommen tritt am Tage dieser Mitteilung in Kraft und seine Bestimmungen
 finden Anwendung:
+
+58
+59
+
+Ursprünglich Art. 25
+Ursprünglich Art. 26
+
+21
+
+0.672.942.31
+
+Doppelbesteuerung
+
 a)
 
 in Indien, auf Einkommen, das in den Steuerjahren entsteht, die am oder
@@ -1124,24 +1187,18 @@ in der Schweiz, auf Einkommen, das in den Steuerjahren entsteht, die am
 oder nach dem 1. Januar des auf das Inkrafttreten des Abkommens folgenden
 Kalenderjahres beginnen.
 
-3. Die am 28. August 195855 in New Delhi unterzeichnete Vereinbarung zwischen
+3. Die am 28. August 195860 in New Delhi unterzeichnete Vereinbarung zwischen
 der Regierung Indiens und dem Schweizerischen Bundesrat betreffend die Doppelbesteuerung von Unternehmungen der Luftfahrt (in diesem Artikel als Abkommen
 von 1958 bezeichnet) verliert für die darunter fallenden Steuern ihre Gültigkeit,
 wenn nach Absatz 2 die Bestimmungen dieses Abkommens Anwendung finden.
 4. Das Abkommen von 1958 endet nach Ablauf des letzten Tages, an dem es nach
 den vorstehenden Absätzen dieses Artikels Anwendung findet.
-Art. 2956
+Art. 2961
 
 Kündigung
 
 Dieses Abkommen bleibt auf unbestimmte Zeit in Kraft, jedoch kann jeder der
 Vertragsstaaten am oder vor dem 30. Juni eines jeden Kalenderjahres das Abkommen gegenüber der anderen Partei kündigen, und in diesem Fall findet dieses Abkommen nicht mehr Anwendung:
-
-53
-54
-55
-56
-
 a)
 
 in Indien, auf Einkommen, das in den Steuerjahren entsteht, die am oder
@@ -1152,17 +1209,6 @@ b)
 in der Schweiz, auf Einkommen, das in den Steuerjahren entsteht, die am
 oder nach dem 1. Januar des auf die Kündigung folgenden Kalenderjahres
 beginnen.
-
-Ursprünglich Art. 25
-Ursprünglich Art. 26
-[AS 1958 765]
-Ursprünglich Art. 27
-
-21
-
-0.672.942.31
-
-Doppelbesteuerung
 
 Zu Urkund dessen haben die hierzu gehörig bevollmächtigten Unterzeichneten
 dieses Abkommen unterschrieben.
@@ -1179,53 +1225,58 @@ Jean-Pierre Zehnder
 
 T. S. Srinivasan
 
+60
+61
+
 22
 
-Vermeidung auf dem Gebiet der Steuern vom Einkommen – Abk. mit Indien
+[AS 1958 765]
+Ursprünglich Art. 27
+
+Vermeidung auf dem Gebiet der Steuern vom Einkommen. Abk. mit Indien
 
 0.672.942.31
 
-Protokoll
+Protokoll62
 Bei der Unterzeichnung des heute zwischen dem Schweizerischen Bundesrat und der
 Regierung der Republik Indien abgeschlossenen Abkommens zur Vermeidung der
 Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen haben sich die
 Unterzeichneten auf die folgenden zusätzlichen, einen integrierenden Bestandteil des
 Abkommens bildenden, Bestimmungen geeinigt.
-1. Zu Artikel 5
+1. Zu Artikel 4
+Es besteht Einvernehmen darüber, dass in Artikel 4 Absatz 1 der Ausdruck «eine in
+einem Vertragsstaat ansässige Person» eine anerkannte Pensionskasse oder eine
+Vorsorgeeinrichtung in diesem Vertragsstaat umfasst. Zudem besteht Einvernehmen
+darüber, dass als anerkannte Pensionskassen oder Vorsorgeeinrichtungen eines
+Vertragsstaates alle Pensionskassen oder Vorsorgeeinrichtungen gelten, die nach den
+Vorschriften dieses Staates anerkannt und kontrolliert sind, deren Einkünfte in
+diesem Staat in der Regel nicht besteuert werden und die grundsätzlich das Ziel
+verfolgen, Ruhegelder oder Rentenleistungen zu verwalten oder auszurichten.
+2. Zu Artikel 5
 Es besteht Einvernehmen darüber, dass Vergütungen für Dienstleistungen, die unter
-Absatz 2 Unterabsatz 1) fallen, gemäss Artikel 7 oder auf Antrag des Unternehmens
-nach den in Artikel 12 Absatz 257 vorgesehenen Sätzen besteuert werden können.
+Absatz 2 Unterabsatz l) fallen, gemäss Artikel 7 oder auf Antrag des Unternehmens
+nach den in Artikel 12 Absatz 2 vorgesehenen Sätzen besteuert werden können.
 Hinsichtlich von Artikel 5 Absatz 3 besteht Einvernehmen darüber, dass Bestände
 von Gütern oder Waren, die zur Auslieferung dienen, oder Einrichtungen, die zur
 Auslieferung von Gütern oder Waren benutzt werden, keine Betriebstätte begründen,
 solange die Voraussetzungen der Absätze 2 oder 4 des gleichen Artikels nicht erfüllt
 sind.
-Hinsichtlich von Artikel 5 Absatz 558 besteht Einvernehmen darüber, dass eine
-Person, die in einem Vertragsstaat ausschliesslich oder fast ausschliesslich für ein
+Hinsichtlich von Artikel 5 Absatz 5 besteht Einvernehmen darüber, dass eine Person, die in einem Vertragsstaat ausschliesslich oder fast ausschliesslich für ein
 Unternehmen regelmässig Bestellungen entgegennimmt, eine Betriebstätte dieses
-Unternehmens nur dann begründet, wenn sie dein Besteller der Güter oder Waren
+Unternehmens nur dann begründet, wenn sie dem Besteller der Güter oder Waren
 gegenüber gewöhnlich durchblicken lässt, dass die Annahme der Bestellung durch
 diese Person der Zustimmung des Unternehmens gleichkommt, die Güter oder
 Waren zu den in der Bestellung genannten Bedingungen zu liefern.
-2. Zu Artikel 7
-Hinsichtlich von Artikel 7 Absatz 1 besteht Einvernehmen darüber, dass der Ausdruck «unmittelbar oder mittelbar» im Sinne dieses Artikels folgendes bedeutet: Ist
-eine Betriebstätte aktiv an der Aushandlung, dem Abschluss oder der Ausführung
-von Verträgen eines Unternehmens beteiligt, so kann ihr ungeachtet des Umstandes,
-dass auch andere Unternehmensteile an diesen Geschäften mitgewirkt haben, jener
-Teil der sich aus den Verträgen ergebenden Unternehmensgewinne zugerechnet
-werden, der dem Verhältnis des Beitrags der Betriebstätte an diesen Geschäften zu
-jenem des Gesamtunternehmens entspricht. Es besteht Einvernehmen darüber, dass
-Gewinne auch dann als der Betriebstätte im obigen Umfang zurechenbar gelten,
-wenn die fraglichen Verträge direkt mit dem Hauptsitz des Unternehmens und nicht
-mit der Betriebstätte abgeschlossen werden.
+3. Zu Artikel 7
+Bei Verträgen über die Planung, Lieferung oder Montage oder den Bau gewerblicher, kaufmännischer oder wissenschaftlicher Ausrüstungen oder Anlagen oder
+öffentlicher Einrichtungen, die ein Unternehmen mit einer Betriebstätte ausführt,
+werden die Geschäftsgewinne dieser Betriebstätte nicht auf Grund der gesamten
+Summe des Vertrages ermittelt, sondern nur auf Grund des Vertragsteils, der tat62
 
-57
-58
-
-Verweis gemäss Art. 15 Bst. A des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
-Verweis gemäss Art. 15 Bst. B des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
+Bereinigt gemäss Art. 15 des Prot. vom 16. Febr. 2000, von der BVers genehmigt am
+11. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527) und Art. 9–13 des Prot. vom
+30. Aug. 2010, von der BVers genehmigt am 17. Juni 2011, in Kraft seit 7. Okt. 2011
+(AS 2011 4617 4615; BBl 2010 8827).
 
 23
 
@@ -1233,63 +1284,126 @@ am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527)
 
 Doppelbesteuerung
 
-Bei Verträgen über die Planung, Lieferung oder Montage oder den Bau gewerblicher, kaufmännischer oder wissenschaftlicher Ausrüstungen oder Anlagen oder
-öffentlicher Einrichtungen, die ein Unternehmen mit einer Betriebstätte ausführt,
-werden die Geschäftsgewinne dieser Betriebstätte nicht auf Grund der gesamten
-Summe des Vertrages ermittelt, sondern nur auf Grund des Vertragsteils, der tatsächlich durch die Betriebstätte in dem Staat, in dem sie liegt, erfüllt wird; die Gewinne, die auf jenen Teil des Vertrages entfallen, der durch den Hauptsitz des Unternehmens ausserhalb dieses Vertragsstaats erfüllt wird, können nur in dem Staat
+sächlich durch die Betriebstätte in dem Staat, in dem sie liegt, erfüllt wird; die Gewinne, die auf jenen Teil des Vertrages entfallen, der durch den Hauptsitz des Unternehmens ausserhalb dieses Vertragsstaats erfüllt wird, können nur in dem Staat
 besteuert werden, in dem das Unternehmen ansässig ist, es sei denn der gezahlte
 Betrag falle unter Artikel 12.
-3.59 Zu Artikel 9 Absatz 2
+4. Zu Artikel 9 Absatz 2
 Es besteht Einvernehmen darüber, dass die Schweiz eine entsprechende Berichtigung nur nach Beratungen mit den zuständigen Behörden Indiens und nach dem
 Erreichen einer Einigung über die Gewinnberichtigungen in beiden Vertragsstaaten
-vornehmen wird.»
-4.60 Zu den Artikeln 10, 11 und 12
-Sollte Indien nach der Unterzeichnung des Protokolls vom 16. Februar 2000 in
-einem Abkommen oder Protokoll mit einem Drittstaat, der Mitglied der OECD ist,
-tiefere Quellensteuersätze für Dividenden, Zinsen, Lizenzgebühren oder Vergütungen für technische Dienstleistungen als in diesem Abkommen oder einen eingeschränkteren Geltungsbereich für die Quellenbesteuerung von diesen Einkünften
-vereinbaren, sind zwischen der Schweiz und Indien unverzüglich Verhandlungen mit
-dem Ziel aufzunehmen, der Schweiz die gleichen Vorteile zukommen zu lassen wie
-dem Drittstaat.
-5.61 Zu Artikel 13 Absatz 5 Unterabsatz b)
-Es besteht Einvernehmen darüber, dass, sollte die Schweiz zu einem späteren Zeitpunkt eine Kapitalgewinnsteuer auf der Veräusserung von Aktien einer anderen als
-der in Absatz 4 erwähnten schweizerischen Gesellschaft einführen, Artikel 13 Absatz 5 durch folgende Bestimmung ersetzt wird:
-«5. Gewinne aus der Veräusserung von anderen als den in Absatz 4 erwähnten Aktien einer Gesellschaft, die in einem Vertragsstaat ansässig ist, können in diesem
-Staat besteuert werden.
-In diesem Fall wird Artikel 23 Absatz 1 Unterabsatz b) des Abkommens aufgehoben.»
-
-59
-60
-
-61
-
+vornehmen wird.
+5. Zu den Artikeln 10, 11, 12 und 22
+Die Bestimmungen der Artikel 10, 11, 12 und 22 werden nicht auf Dividenden,
+Zinsen, Lizenzgebühren, Vergütungen für technische Dienstleistungen oder sonstige
+Einkünfte angewandt, die im Rahmen oder als Teil einer Gewinndurchlaufregelung
+gezahlt werden. Der Ausdruck «Gewinndurchlaufregelung» bedeutet ein Geschäft
+oder eine Abfolge von Geschäften, das oder die so ausgestaltet ist, dass eine in
+einem Vertragsstaat ansässige, abkommensberechtigte Person Einkünfte aus dem
+anderen Vertragsstaat bezieht und diese Einkünfte ganz oder nahezu ganz (zu irgendeinem Zeitpunkt oder in irgendeiner Form) unmittelbar oder mittelbar an eine
+andere Person zahlt, die in keinem der Vertragsstaaten ansässig ist, und diese andere
+Person, wenn sie die Einkünfte unmittelbar aus dem anderen Vertragsstaat erhielte,
+nicht nach einem Doppelbesteuerungsabkommen zwischen ihrem Ansässigkeitsstaat
+und dem Staat, aus dem die Einkünfte stammen, oder auf andere Weise zu Vorteilen
+mit Bezug auf diese Einkünfte berechtigt wäre, die gleichwertig oder günstiger sind
+als die einer in einem Vertragsstaat ansässigen Person nach dem vorliegenden Abkommen zustehenden Vorteile, und der Hauptzweck der gewählten Ausgestaltung
+im Erlangen der Vorteile nach diesem Abkommen besteht.
+Zu den Artikeln 10 (Dividenden), 11 (Zinsen) und 12 (Lizenzgebühren und Vergütungen für technische Dienstleistungen): Sollte Indien in einem nach der Unterzeichnung des Änderungsprotokolls vom 30. August 2010 abgeschlossenen Übereinkommen, Abkommen oder Protokoll mit einem Drittstaat, der Mitglied der
+OECD ist, niedrigere Quellensteuersätze für Dividenden, Zinsen, Lizenzgebühren
+oder Vergütungen für technische Dienstleistungen als in diesem Abkommen für die
+erwähnten Einkünfte anwenden, so gelten die gleichen Sätze, die im Übereinkommen, Abkommen oder Protokoll für die erwähnten Einkünfte vorgesehen sind, ab
+dem Inkrafttreten des Übereinkommens, Abkommens oder Protokolls auch für beide
+Vertragsstaaten dieses Abkommens.
+Sollte Indien nach der Unterzeichnung des Änderungsprotokolls vom 30. August
+2010 in einem Übereinkommen, Abkommen oder Protokoll mit einem Drittstaat, der
+Mitglied der OECD ist, einen eingeschränkteren Geltungsbereich für Lizenzgebühren oder Vergütungen für technische Dienstleistungen gewähren als in Artikel 12
+dieses Abkommens vorgesehen, so sind zwischen der Schweiz und Indien unverzüglich Verhandlungen mit dem Ziel aufzunehmen, der Schweiz die gleiche Behandlung zukommen zu lassen wie dem Drittstaat.
 24
 
-Eingefügt durch Art. 15 Bst. C des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
-Ursprünglich Ziff. 3. Fassung gemäss Art. 15 Bst. D des Prot. vom 16. Febr. 2000, von
-der BVers. genehmigt am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476;
-BBl 2000 5527).
-Eingefügt durch Art. 15 Bst. E des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
-
-Vermeidung auf dem Gebiet der Steuern vom Einkommen – Abk. mit Indien
+Vermeidung auf dem Gebiet der Steuern vom Einkommen. Abk. mit Indien
 
 0.672.942.31
 
-6.62 Zu Artikel 12
+6. Zu Artikel 13 Absatz 5 Unterabsatz b)
+Es besteht Einvernehmen darüber, dass, sollte die Schweiz zu einem späteren Zeitpunkt eine Kapitalgewinnsteuer auf der Veräusserung von Aktien einer anderen als
+der in Absatz 4 erwähnten schweizerischen Gesellschaft einführen, Artikel 13 Absatz 5 durch folgende Bestimmung ersetzt wird:
+«5. Gewinne aus der Veräusserung von anderen als den in Absatz 4 erwähnten
+Aktien einer Gesellschaft, die in einem Vertragsstaat ansässig ist, können in diesem
+Staat besteuert werden.
+In diesem Fall wird Artikel 23 Absatz 1 Unterabsatz b) des Abkommens aufgehoben.»
+7. Zu Artikel 12
 Es besteht Einvernehmen darüber, dass Gewinne aus der Veräusserung von Rechten
 oder Vermögenswerten, die unter Artikel 12 Absatz 3 fallen, nach Artikel 7 oder
 Artikel 13 besteuert werden können. Indessen können Gewinne aus der Veräusserung von solchen Rechten oder Vermögenswerten nach Artikel 12 besteuert werden,
 wenn sie vom Gewinn oder Ertrag aus diesen Rechten oder Vermögenswerten oder
 von deren Verwendung abhängig sind.
-7.63 Zu Artikel 24 Absatz 4
-Es besteht Einvernehmen darüber, dass diese Bestimmung weder so auszulegen ist,
-als hindere sie einen Vertragsstaat, auf die Gewinne einer Betriebstätte, die eine
-Gesellschaft des anderen Vertragsstaats unterhält, einen höheren Steuersatz anzuwenden als den Satz, mit dem die Gewinne einer vergleichbaren Gesellschaft des
-erstgenannten Staates belastet werden, noch so, als widerspreche sie den Bestimmungen von Artikel 7 Absatz 3 des Abkommens.
-8.64 Zu Artikel 2565
+8. Zu Artikel 24 Absatz 2
+Es besteht Einvernehmen darüber, dass die Bestimmungen von Artikel 24 Absatz 2
+weder so auszulegen sind, als hinderten sie einen Vertragsstaat, auf die Gewinne
+einer Betriebstätte, die eine Gesellschaft des anderen Vertragsstaat im erstgenannten
+Vertragsstaat unterhält, einen höheren Steuersatz anzuwenden als den Satz, mit dem
+die Gewinne einer vergleichbaren Gesellschaft des erstgenannten Staates belastet
+werden, noch so, als widerspreche sie den Bestimmungen von Artikel 7 Absatz 3.
+Die Differenz des Steuersatzes darf jedoch höchstens 10 Prozentpunkte betragen.
+9. Zu Artikel 25
 Hinsichtlich des Absatzes 2 besteht Einvernehmen darüber, dass eine Verständigungsregelung ungeachtet der Fristen des innerstaatlichen Rechts eines Vertragsstaats durchzuführen ist, wenn das Verständigungsverfahren innert 5 Jahren seit
 Rechtskraft der Veranlagungsverfügung eingeleitet worden ist.
+10. Zu Artikel 26
+a)
+
+Es besteht Einvernehmen darüber, dass der ersuchende Vertragsstaat ein Begehren um Austausch von Informationen erst dann stellt, wenn er alle in seinem innerstaatlichen Steuerverfahren vorgesehenen üblichen Verfahren zur
+Beschaffung der Informationen ausgeschöpft hat.
+
+b)
+
+Es besteht Einvernehmen darüber, dass die zuständigen Behörden des ersuchenden Staates bei der Stellung eines Amtshilfebegehrens nach Artikel 26
+des Abkommens den zuständigen Behörden des ersuchten Staates die nachstehenden Angaben zu liefern haben:
+
+25
+
+0.672.942.31
+
+Doppelbesteuerung
+
+(i)
+
+den Namen der in eine Überprüfung oder Untersuchung einbezogenen
+Person(en) und, sofern verfügbar, weitere Angaben welche die Identifikation dieser Person erleichtern, wie die Adresse, das Geburtsdatum,
+den Zivilstand oder die Steuernummer;
+(ii) die Zeitperiode, für welche die Informationen verlangt werden;
+(iii) eine Beschreibung der verlangten Informationen sowie Angaben hinsichtlich der Form, in der der ersuchende Staat diese Informationen
+vom ersuchten Staat zu erhalten wünscht;
+(iv) den Steuerzweck, für den die Informationen verlangt werden;
+(v) den Namen und, sofern verfügbar, die Adresse des mutmasslichen Inhabers der verlangten Informationen.
+
+26
+
+c)
+
+Falls von den zuständigen Behörden des ersuchenden Vertragsstaats ausdrücklich verlangt, erteilt die zuständige Behörde des ersuchten Vertragsstaats die Informationen in der Form von beglaubigten Kopien der Dokumente.
+
+d)
+
+Die Bezugnahme auf Informationen, die voraussichtlich erheblich sind, bezweckt einen möglichst weit gehenden Informationsaustausch in Steuerbelangen ohne es den Vertragsstaaten zu erlauben, «fishing expeditions» zu
+betreiben oder Informationen anzufordern, deren Erheblichkeit hinsichtlich
+der Steuerbelange einer steuerpflichtigen Person unwahrscheinlich ist. Während Absatz 10 Buchstabe b) wichtige verfahrenstechnische Anforderungen
+enthält, die «fishing expeditions» vermeiden sollen, sind die Unterabsätze
+(i)‒(v) so auszulegen, dass sie einen wirksamen Informationsaustausch nicht
+behindern.
+
+e)
+
+Es besteht im Weiteren Einvernehmen darüber, dass Artikel 26 des Abkommens die Vertragsstaaten nicht dazu verpflichtet, Informationen auf automatischer oder spontaner Basis auszutauschen.
+
+f)
+
+Es besteht Einvernehmen darüber, dass im Falle des Austauschs von Informationen die im ersuchten Staat geltenden Bestimmungen des Verwaltungsverfahrensrechts über die Rechte der Steuerpflichtigen vorbehalten bleiben,
+bevor die Informationen an den ersuchenden Staat übermittelt werden. Es
+besteht im Weiteren Einvernehmen darüber, dass diese Bestimmung dazu
+dient, der steuerpflichtigen Person ein ordnungsgemässes Verfahren zu gewähren und nicht bezweckt, den wirksamen Informationsaustausch zu verhindern oder übermässig zu verzögern.
+
+Vermeidung auf dem Gebiet der Steuern vom Einkommen. Abk. mit Indien
+
+0.672.942.31
+
 Zu Urkund dessen haben die hierzu gehörig bevollmächtigten Unterzeichneten
 dieses Protokoll unterschrieben.
 Geschehen zu New Delhi am 2. November 1994 im Doppel in deutscher, Hindi und
@@ -1305,22 +1419,38 @@ Jean-Pierre Zehnder
 
 T. S. Srinivasan
 
-62
-63
-64
-65
-
-Ursprünglich Ziff. 4
-Eingefügt durch Art. 15 Bst. G des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
-Ursprünglich Ziff. 5
-Fassung gemäss Art. 15 Bst. H des Prot. vom 16. Febr. 2000, von der BVers. genehmigt
-am 11. Dez. 2000, in Kraft seit 20. Dez. 2000 (AS 2001 1477 1476; BBl 2000 5527).
-
-25
+27
 
 0.672.942.31
 
-26
-
 Doppelbesteuerung
+
+Artiktel 14 Ziffer 2 und 3 des Protokolls vom 30. August 201063
+2. Das Änderungsprotokoll, das einen integrierenden Teil des Abkommens bildet,
+tritt am Tag der späteren der in Absatz 1 genannten Notifikationen in Kraft und seine
+Bestimmungen finden Anwendung:
+a)
+
+in Indien,
+in Bezug auf Einkommen, das in Steuerjahren entsteht, die am oder nach
+dem 1. April des auf das Inkrafttreten des Änderungsprotokolls folgenden
+Kalenderjahres beginnen;
+
+b)
+
+in der Schweiz,
+in Bezug auf Einkommen, das in Steuerjahren entsteht, die am oder nach
+dem 1. Januar des auf das Inkrafttreten des Änderungsprotokolls folgenden
+Kalenderjahres beginnen.
+
+3. Ungeachtet des Absatzes 2 dieses Artikels findet hinsichtlich Artikel 26 des
+Abkommens der im Änderungsprotokoll vorgesehene Informationsaustausch auf
+Informationen Anwendung, die sich auf Steuerjahre beziehen, die am oder nach dem
+1. Januar des auf die Unterzeichnung dieses Änderungsprotokolls folgenden Jahres
+beginnen.
+
+63
+
+28
+
+AS 2011 4617 4615; BBl 2010 8827
