@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Convenzione del 5 ottobre 1961 che sopprime la legalizzazione degli atti pubblici esteri (con. all. e elenchi)"
 lang: "it"
-version: "2010-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20100210/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20100210-it-pdf-a.pdf"
+version: "2011-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20111010/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20111010-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 27 aprile 19722
 Istrumento di ratificazione depositato dalla Svizzera il 10 gennaio 1973
 Entrata in vigore per la Svizzera l’11 marzo 1973
 
-(Stato 10 febbraio 2010)
+(Stato 10 ottobre 2011)
 
 Gli Stati firmatari della presente Convenzione,
 desiderosi di sopprimere la legalizzazione diplomatica o consolare degli atti pubblici
@@ -358,13 +358,13 @@ L’elenco delle autorità estere non è pubblicato nella RU. Gli elenchi in fra
 si possono consultare sul sito Internet della Conferenza dell’Aja:
 http://hcch.e-vision.nl/index_fr.php?act=conventions.authorities&cid=41 od ottenere
 presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
-internazionali, 3003 Berna (RU 2006 619).
+internazionali, 3003 Berna (RU 2006 619, 2011 4609).
 
 0.172.030.4
 
 Abolizione degli atti pubblici esteri
 
-Campo d’applicazione il 10 febbraio 20104
+Campo d’applicazione il 10 ottobre 20114
 Stati partecipanti
 
 Ratifica
@@ -377,7 +377,7 @@ Andorra
 Antigua e Barbuda
 Argentina*
 Armenia
-Australia
+Australia*
 Austria
 Azerbaigian b
 Bahamas
@@ -385,7 +385,7 @@ Barbados
 Belarus
 Belgio
 Belize
-Bosnia e Erzegovina
+Bosnia e Erzegovina*
 Botswana
 Brunei
 Bulgaria
@@ -401,16 +401,13 @@ Croazia
 Danimarca e
 Dominica
 Dominicana, Repubblicaf
-Ecuador
+Ecuador*
 El Salvador
 Estonia
 Figi
 Finlandia
 Francia
 Comore g
-Guadalupa
-Guayana francese
-Isole Wallis e Futuna
 
 3 settembre
 15 aprile
@@ -502,9 +499,6 @@ Isole Wallis e Futuna
 27 giugno
 25 novembre
 25 novembre
-25 novembre
-25 novembre
-25 novembre
 
 1985
 1999
@@ -522,9 +516,6 @@ Isole Wallis e Futuna
 1985
 1964
 1964
-1964
-1964
-1964
 
 1° luglio
 20 dicembre
@@ -540,9 +531,6 @@ Isole Wallis e Futuna
 30 settembre
 10 ottobre
 26 agosto
-24 gennaio
-24 gennaio
-24 gennaio
 24 gennaio
 24 gennaio
 
@@ -566,10 +554,10 @@ Entrata in vigore
 1985
 1965
 1965
-1965
-1965
-1965
 
+RU 1973 354, 1976 477, 1977 765, 1978 210 1718, 1980 669, 1982 154, 1983 1175,
+1986 175, 1987 317, 1988 1177, 1993 973, 1998 2318, 2003 2401, 2006 619, 2007 3345,
+2010 783 e 2011 4609.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -586,6 +574,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Guadalupa
+Guayana francese
+Isole Wallis e Futuna
 Martinica
 Nuova Caledonia
 Nuove Ebridi (Condominio
@@ -597,23 +588,24 @@ Territori della Costa francese
 dei Somali (anche territori
 francesi degli Afari e degli
 Issa o Gibuti)
-Georgiah
+Georgia h *
 Germania
 Giappone
 Grecia
 Grenada
 Honduras
-Indiai
+India i
 Irlanda
 Islanda
 Isole Cook
 Isole Marshall
 Israele
 Italia
-Kazakstan
+Kazakistan*
+Kirghizistan j
 Lesotho
 Lettonia
-Liberia j
+Liberia k
 Liechtenstein
 Lituania
 Lussemburgo
@@ -622,24 +614,32 @@ Malawi
 Malta
 Maurizio
 Messico
-Moldova k
+Moldova l
 Monaco
-Mongoliad
+Mongolia m
 Montenegro
-Namibia
-Niue
-Norvegia
-Nuova Zelanda*
 
+25 novembre
+25 novembre
+25 novembre
 25 novembre
 25 novembre
 
 1964
 1964
+1964
+1964
+1964
 
 24 gennaio
 24 gennaio
+24 gennaio
+24 gennaio
+24 gennaio
 
+1965
+1965
+1965
 1965
 1965
 
@@ -678,6 +678,7 @@ Nuova Zelanda*
 11 novembre
 13 dicembre
 5 aprile
+15 novembre
 24 aprile
 11 maggio
 24 maggio
@@ -693,10 +694,6 @@ Nuova Zelanda*
 24 aprile
 2 aprile
 30 gennaio
-25 aprile
-10 giugno
-30 maggio
-7 febbraio
 
 1964
 2006 A
@@ -713,6 +710,7 @@ Nuova Zelanda*
 1977 A
 1977
 2000 A
+2010 A
 1972 S
 1995 A
 1995 A
@@ -728,10 +726,6 @@ Nuova Zelanda*
 2002 A
 2009 A
 2007 S
-2000 A
-1998 A
-1983
-2001 A
 
 24 gennaio
 1965
@@ -761,6 +755,8 @@ Nuova Zelanda*
 1978
 30 gennaio
 2001
+31 luglio
+2011
 4 ottobre
 1966
 30 gennaio
@@ -786,13 +782,6 @@ Nuova Zelanda*
 31 dicembre 2009
 3 giugno
 2006
-30 gennaio
-2001
-2 marzo
-1999
-29 luglio
-1983
-22 novembre 2001
 
 10
 
@@ -811,23 +800,32 @@ successione (S)
 
 Entrata in vigore
 
+Namibia
+Niue
+Norvegia
+Nuova Zelanda*
 Paesi Bassi
 Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Panama
+Perùh
 Polonia
 Portogallo
 Territori portoghesi
 Regno Unito
 Anguilla
 Bermuda
-Gibilterra k
+Gibilterra o
 Guernesey
 Guiana britannica g
 Isola di Man
 Isole Caimane
 Isole Falkland
-Isole Gilbert e Ellice (Tuvalu) g
+Isole Gilbert e Ellice g
 Isole Salomone britanniche g
 Isole Turche e Caicos
 Isole Vergini britanniche
@@ -846,20 +844,47 @@ Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Samoa
-San Marino
-São Tomé e Príncipe
-Seicelle
-Serbia
-Slovacchia
-Slovenia
-Spagna
-Stati Uniti*
-Sudafrica
 
+25 aprile
+10 giugno
+30 maggio
+7 febbraio
 9 agosto
 1° marzo
 1° marzo
+1° marzo
+
+2000 A
+1998 A
+1983
+2001 A
+1965
+1967 A
+1967 A
+1967 A
+
+30 gennaio
+2 marzo
+29 luglio
+22 novembre
+8 ottobre
+30 aprile
+30 aprile
+30 aprile
+
+2001
+1999
+1983
+2001
+1965
+1967
+1967
+1967
+
+1° marzo
+1° marzo
 30 ottobre
+13 gennaio
 17 novembre
 6 dicembre
 22 ottobre
@@ -879,10 +904,10 @@ Sudafrica
 21 agosto
 24 febbraio
 
-1965
 1967 A
 1967 A
 1990 A
+2010 A
 2004 A
 1968
 1969 A
@@ -902,10 +927,10 @@ Sudafrica
 1964 A
 1965 A
 
-8 ottobre
 30 aprile
 30 aprile
 4 agosto
+30 settembre
 14 agosto
 4 febbraio
 21 dicembre
@@ -925,10 +950,10 @@ Sudafrica
 24 gennaio
 25 aprile
 
-1965
 1967
 1967
 1991
+2010
 2005
 1969
 1969
@@ -968,15 +993,6 @@ Sudafrica
 5 dicembre
 2 maggio
 18 gennaio
-26 maggio
-19 dicembre
-9 giugno
-26 aprile
-6 giugno
-8 giugno
-27 luglio
-24 dicembre
-3 agosto
 
 1965 A
 1965 A
@@ -986,15 +1002,6 @@ Sudafrica
 2001 A
 2002 S
 1999 A
-1994 A
-2007 A
-1978 A
-2001 S
-2001 A
-1992 S
-1978
-1980 A
-1994 A
 
 25 aprile
 25 aprile
@@ -1004,15 +1011,6 @@ Sudafrica
 7 aprile
 25 aprile
 13 settembre
-13 febbraio
-13 settembre
-31 marzo
-24 gennaio
-18 febbraio
-25 giugno
-25 settembre
-15 ottobre
-30 aprile
 
 1965
 1965
@@ -1022,15 +1020,6 @@ Sudafrica
 2002
 1965
 1999
-1995
-2008
-1979
-1965
-2002
-1991
-1978
-1981
-1995
 11
 
 0.172.030.4
@@ -1044,18 +1033,36 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+San Marino
+São Tomé e Príncipe
+Seicelle
+Serbia
+Slovacchia
+Slovenia
+Spagna*
+Stati Uniti*
+Sudafrica
 Suriname
 Svezia
 Svizzera
 Swaziland
-Tonga
+Tonga*
 Trinidad e Tobago
 Turchia
-Ucraina l
+Ucraina
 Ungheria*
 Vanuatu
 Venezuela
 
+26 maggio
+19 dicembre
+9 giugno
+26 aprile
+6 giugno
+8 giugno
+27 luglio
+24 dicembre
+3 agosto
 11 novembre
 2 marzo
 10 gennaio
@@ -1080,18 +1087,19 @@ e
 f
 g
 
-h
-i
-j
-k
-l
-m
-n
-
 12
 
 Entrata in vigore
 
+1994 A
+2007 A
+1978 A
+2001 S
+2001 A
+1992 S
+1978
+1980 A
+1994 A
 1976 S
 1999
 1973
@@ -1104,6 +1112,15 @@ Entrata in vigore
 2008 S
 1998 A
 
+13 febbraio
+13 settembre
+31 marzo
+24 gennaio
+18 febbraio
+25 giugno
+25 settembre
+15 ottobre
+30 aprile
 25 novembre
 1° maggio
 11 marzo
@@ -1116,6 +1133,15 @@ Entrata in vigore
 30 luglio
 16 marzo
 
+1995
+2008
+1979
+1965
+2002
+1991
+1978
+1981
+1995
 1975
 1999
 1973
@@ -1129,13 +1155,13 @@ Entrata in vigore
 1999
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese si
+Le riserve e dichiarazione non sono pubblicate nella RU. I testi francesi e inglesi si
 possono consultare sul sito Internet della Conferenza dell’Aja:
 http://hcch.e-vision.nl/index_fr.php od ottenere presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-L’adesione dell’Albania non è stata accettata dalla Germania, dal Belgio, dalla Spagna,
-dalla Grecia e dall’Italia.
-L’adesione dell’Azerbaigian non è stata accettata dalla Germania e dai Paesi Bassi.
+L’adesione dell’Albania non è stata accettata dalla Germania, dal Belgio, dalla Spagna e
+dalla Grecia.
+L’adesione dell’Azerbaigian non è stata accettata dalla Germania.
 Sino al 30 giu. 1997 la Conv. era applicabile anche a Hong Kong sulla base di una
 dichiarazione de estensione territoriale del Regno Unito. Dal 1° lug. 1997 Hong Kong è
 divenuta una Regione amministrativa speciale (RAS) della Repubblica popolare di Cina.
@@ -1156,11 +1182,44 @@ diventata le Isole Salomone (7 lug. 1978); le Isole Gilbert ed Ellice sono diven
 Kiribati (12 lug. 1979), rispettivamente Tuvalu (1° ott. 1978); le Nuove Ebridi sono
 diventate Repubblica di Vanuatu (30 lug. 1980); la Rhodesia del Sud é diventata la
 Repubblica dello Zimbabwe (18 apr. 1980).
+
+0.172.030.4
+
+Abolizione degli atti pubblici esteri
+
+Stati partecipanti
+
+h
+i
+j
+k
+l
+m
+n
+o
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Entrata in vigore
+
 L’adesione della Georgia non è stata accettata dalla Grecia.
 L’adesione dell’India non è stata accettata dalla Germania.
+L’adesione del Kirghizistan non è stata accettata dal Belgio, dalla Germania, dall’Austria
+e dalla Grecia.
 La Germania, il Belgio e gli Stati Uniti non hanno accettato l’adesione della Liberia.
 L’adesione della Moldova non è stata accettata dalla Germania.
 L’adesione della Mongolia non è stata accettata dalla Germania, dall’Austria, dal Belgio,
 dalla Finlandia e dalla Grecia.
+L’adesione del Perù non è stata accettata dalla Germania e dalla Grecia.
 L’adesione di Gibilterra non è stata accettata dalla Spagna.
-L’adesione dell’Ukraina non è stata accettata dalla Germania.
+
+13
+
+0.172.030.4
+
+14
+
+Legalizzazioni

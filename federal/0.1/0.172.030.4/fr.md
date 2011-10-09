@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Convention du 5 octobre 1961 supprimant l'exigence de la légalisation des actes publics étrangers (avec annexe et listes)"
 lang: "fr"
-version: "2010-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20100210/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20100210-fr-pdf-a.pdf"
+version: "2011-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20111010/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20111010-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 27 avril 19721
 Instrument de ratification déposé par la Suisse le 10 janvier 1973
 Entrée en vigueur pour la Suisse le 11 mars 1973
 
-(Etat le 10 février 2010)
+(Etat le 10 octobre 2011)
 
 Les Etats signataires de la présente Convention,
 Désirant supprimer l’exigence de la légalisation diplomatique ou consulaire des
@@ -372,7 +372,7 @@ Direction du droit international public (DDIP), Section des traités internation
 
 Suppression pour les actes publics étrangers
 
-Champ d’application le 10 février 20103
+Champ d’application le 10 octobre 20113
 Etats parties
 
 Ratification
@@ -381,7 +381,7 @@ Déclaration de
 succession (S)
 
 Afrique du Sud
-Albaniea
+Albanie a
 Allemagne
 Andorre
 Antigua-et-Barbuda
@@ -389,29 +389,29 @@ Argentine*
 Arménie
 Australie
 Autriche
-Azerbaïdjanb
+Azerbaïdjan b
 Bahamas
 Barbade
 Bélarus
 Belgique
 Belize
-Bosnie et Herzégovine
+Bosnie et Herzégovine*
 Botswana
 Brunéi
 Bulgarie
 Cap-Vert
 Chine
 Hong Kong* c
-Macaod
+Macao d
 Chypre
 Colombie*
 Corée (Sud)
 Croatie
-Danemarke
+Danemark e
 Dominique
 El Salvador
-Equateur
-Espagne
+Equateur*
+Espagne*
 Estonie
 Etats-Unis*
 Fidji
@@ -569,16 +569,19 @@ Finlande
 
 Entrée en vigueur
 
+RO 1973 352, 1976 477, 1977 765, 1978 210 1718, 1980 669, 1982 154, 1983 1175, 1986
+175, 1987 317, 1988 1177, 1993 973, 1998 2318, 2003 2401, 2006 619, 2007 3345,
+2010 4609, 2010 783 et 2011 4609.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 9
 
 0.172.030.4
 
-Légalisation
-
 Etats parties
+
+Légalisation
 
 Ratification
 Adhésion (A)
@@ -586,84 +589,115 @@ Déclaration de
 succession (S)
 
 France
-Comoresf
+25 novembre
+Comores f
+25 novembre
 Guadeloupe
+25 novembre
 Guyana (française)
+25 novembre
 Iles de Wallis-et-Futuna
+25 novembre
 Martinique
+25 novembre
 Nouvelle-Calédonie
-Nouvelles Hébridesf
+25 novembre
+Nouvelles Hébrides f
 (condominium
 franco-britannique)
-Polynésie française
-Réunion
-Saint-Pierre-et-Miquelon
-Territoire de la Côte
-française des Somalis (aussi
-territoire français des Afars et
-des Issas ou Djibouti)
-Géorgie* g
-Grèce
-Grenade
-Honduras
-Hongrie*
-Iles Cook
-Iles Marshall
-Indeh
-Irlande
-Islande
-Israël
-Italie
-Japon
-Kazakhstan
-Lesotho
-Lettonie
-Libériai
-Liechtenstein
-Lituanie
-Luxembourg
-Macédoine
-Malawi
-Malte
-Maurice
-Mexique
-
-25 novembre
-25 novembre
-25 novembre
-25 novembre
-25 novembre
-25 novembre
-25 novembre
-
-1964
-1964
-1964
-1964
-1964
-1964
-1964
-
-24 janvier
-24 janvier
-24 janvier
-24 janvier
-24 janvier
-24 janvier
-24 janvier
-
-1965
-1965
-1965
-1965
-1965
-1965
-1965
-
 17 décembre
+Polynésie française
 25 novembre
+Réunion
 25 novembre
+Saint-Pierre-et-Miquelon
 25 novembre
+Territoire de la Côte
+française des Somalis
+(aussi territoire français des Afars
+et des Issas ou Djibouti)
+25 novembre
+Géorgie* g
+21 août
+Grèce
+19 mars
+Grenade
+17 juillet
+Honduras
+20 janvier
+Hongrie*
+18 avril
+Iles Cook
+13 juillet
+Iles Marshall
+18 novembre
+Inde h
+26 octobre
+Irlande
+8 janvier
+Islande
+28 septembre
+Israël
+11 novembre
+Italie
+13 décembre
+Japon
+28 mai
+Kazakhstan*
+5 avril
+Kirghizistan i
+15 novembre
+Lesotho
+24 avril
+Lettonie
+11 mai
+Libéria j
+24 mai
+Liechtenstein
+19 juillet
+Lituanie
+5 novembre
+Luxembourg
+4 avril
+Macédoine
+23 septembre
+Malawi
+24 février
+Malte
+12 juin
+Maurice
+20 décembre
+Mexique
+1er décembre
+Moldova k
+19 juin
+10
+
+Entrée en vigueur
+
+1964
+1964
+1964
+1964
+1964
+1964
+1964
+
+24 janvier
+24 janvier
+24 janvier
+24 janvier
+24 janvier
+24 janvier
+24 janvier
+
+1965
+1965
+1965
+1965
+1965
+1965
+1965
 
 1965 A
 1964
@@ -680,33 +714,6 @@ Mexique
 1965
 1965
 
-25 novembre
-21 août
-19 mars
-17 juillet
-20 janvier
-18 avril
-13 juillet
-18 novembre
-26 octobre
-8 janvier
-28 septembre
-11 novembre
-13 décembre
-28 mai
-5 avril
-24 avril
-11 mai
-24 mai
-19 juillet
-5 novembre
-4 avril
-23 septembre
-24 février
-12 juin
-20 décembre
-1er décembre
-
 1964
 2006 A
 1985
@@ -722,6 +729,7 @@ Mexique
 1977
 1970
 2000 A
+2010 A
 1972 S
 1995 A
 1995 A
@@ -733,6 +741,7 @@ Mexique
 1967 A
 1968 S
 1994 A
+2006 A
 
 24 janvier
 14 mai
@@ -749,6 +758,7 @@ Mexique
 11 février
 27 juillet
 30 janvier
+31 juillet
 4 octobre
 30 janvier
 8 février
@@ -760,6 +770,7 @@ Mexique
 3 mars
 12 mars
 14 août
+16 mars
 
 1965
 2007
@@ -776,6 +787,7 @@ Mexique
 1978
 1970
 2001
+2011
 1966
 1996
 1996
@@ -787,10 +799,7 @@ Mexique
 1968
 1968
 1995
-
-10
-
-Entrée en vigueur
+2007
 
 0.172.030.4
 
@@ -805,9 +814,8 @@ succession (S)
 
 Entrée en vigueur
 
-Moldova j
 Monaco
-Mongoliek
+Mongolie l
 Monténégro
 Namibie
 Nioué
@@ -815,42 +823,42 @@ Norvège
 Nouvelle-Zélande*
 Panama
 Pays-Bas
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
+Pérou m
 Pologne
 Portugal
 Territoires portugais
-République dominicainel
+République dominicaine n
 République tchèque
 Roumanie
 Royaume-Uni
 Anguilla
 Bermudes
-Gibraltarm
+Gibraltar o
 Guernesey
-Guyane britanniquef
+Guyane britannique f
 Ile de Man
 Iles Cayman
 Iles Falkland
-Iles Gilbert et Ellicef
-Iles Salomon britanniquesf
+Iles Gilbert et Ellice f
+Iles Salomon britanniques f
 Iles Turques et Caïques
 Iles Vierges britanniques
 Jersey
 Montserrat
-Nouvelles-Hébridesf
+Nouvelles-Hébrides f
 (condominium
 franco-britannique)
-Rhodésie du Sudf
-Sainte-Hélène et
-dépendances (Ascension
-et Tristan da Cunha)
+Rhodésie du Sud f
+Sainte-Hélène et dépendances
+(Ascension et Tristan da Cunha)
 Territoire antarctique
 britannique
-Russie
-Saint-Kitts-et-Nevis
 
-19 juin
 24 avril
 2 avril
 30 janvier
@@ -862,6 +870,46 @@ Saint-Kitts-et-Nevis
 9 août
 1er mars
 1er mars
+
+2002 A
+2009 A
+2007 S
+2000 A
+1998 A
+1983
+2001 A
+1990 A
+1965
+1967 A
+1967 A
+
+1er novembre
+31 décembre
+3 juin
+30 janvier
+2 mars
+29 juillet
+22 novembre
+4 août
+8 octobre
+30 avril
+30 avril
+
+2002
+2009
+2006
+2001
+1999
+1983
+2001
+1991
+1965
+1967
+1967
+
+1er mars
+1er mars
+13 janvier
 17 novembre
 6 décembre
 22 octobre
@@ -884,18 +932,9 @@ Saint-Kitts-et-Nevis
 21 août
 24 février
 
-2006 A
-2002 A
-2009 A
-2007 S
-2000 A
-1998 A
-1983
-2001 A
-1990 A
-1965
 1967 A
 1967 A
+2010 A
 2004 A
 1968
 1969 A
@@ -918,18 +957,9 @@ Saint-Kitts-et-Nevis
 1964 A
 1965 A
 
-16 mars
-1er novembre
-31 décembre
-3 juin
-30 janvier
-2 mars
-29 juillet
-22 novembre
-4 août
-8 octobre
 30 avril
 30 avril
+30 septembre
 14 août
 4 février
 21 décembre
@@ -952,18 +982,9 @@ Saint-Kitts-et-Nevis
 24 janvier
 25 avril
 
-2007
-2002
-2009
-2006
-2001
-1999
-1983
-2001
-1991
-1965
 1967
 1967
+2010
 2005
 1969
 1969
@@ -1006,20 +1027,13 @@ Saint-Kitts-et-Nevis
 
 1965
 
+24 février
+
+1965 A
+
 25 avril
-31 mai
-14 décembre
 
 1965
-1992
-1994
-
-24 février
-1965 A
-4 septembre 1991 A
-26 février
-1994 A
-
 11
 
 0.172.030.4
@@ -1033,6 +1047,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Russie
+Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Vincent-et-les Grenadines
 Sainte-Lucie
@@ -1046,13 +1062,15 @@ Suède
 Suisse
 Suriname
 Swaziland
-Tonga
+Tonga*
 Trinité-et-Tobago
 Turquie
-Ukrainen
+Ukraine
 Vanuatu
 Venezuela
 
+4 septembre
+26 février
 26 mai
 2 mai
 5 décembre
@@ -1082,12 +1100,13 @@ c
 d
 
 e
-f
 
 12
 
 Entrée en vigueur
 
+1991 A
+1994 A
 1994 A
 2002 S
 2001 A
@@ -1108,6 +1127,8 @@ Entrée en vigueur
 2008 S
 1998 A
 
+31 mai
+14 décembre
 13 février
 25 avril
 7 avril
@@ -1128,6 +1149,8 @@ Entrée en vigueur
 30 juillet
 16 mars
 
+1992
+1994
 1995
 1965
 2002
@@ -1153,9 +1176,9 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes en franç
 anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
 http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
-L’adhésion de l’Albanie n’a pas été acceptée par l’Allemagne, la Belgique, l’Espagne,
-la Grèce et l’Italie.
-L’adhésion de l’Azerbaïdjan n’a pas été acceptée par l’Allemagne et les Pays-Bas.
+L’adhésion de l’Albanie n’a pas été acceptée par l’Allemagne, la Belgique, l’Espagne et
+la Grèce.
+L’adhésion de l’Azerbaïdjan n’a pas été acceptée par l’Allemagne.
 Du 25 avril 1965 jusqu’au 30 juin 1997, la Convention était applicable à Hong Kong sur
 la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir du
 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la
@@ -1168,27 +1191,22 @@ de Chine. En vertu d’une déclaration de la République populaire de Chine du 
 1999, la Convention est applicable à la Région administrative spéciale (RAS) de Macao à
 partir du 20 déc. 1999.
 La Convention ne s’applique pas au Groeland ni aux Iles Féroé.
-Ce pays est devenu indépendant. Aucune déclaration n’a été faite sur le maintien en
-vigueur de la Convention. Date de l’indépendance: la Guyane britannique est devenue la
-République du Guyana (26 mai 1966); les Iles Salomon britanniques sont devenues les
-Iles Salomon (7 Juillet 1978); les Iles Gilbert et Ellice sont devenues respectivement
-Kiribati (12 juillet 1979) et Tuvalu (1er oct. 1978); les Nouvelles Hébrides sont devenues
-la République de Vanuatu (30 juillet 1980); Sainte-Lucie (22 février 1979); la Rhodésie
-du Sud est devenue la République du Zimbabwe (18 avril 1980).
 
 Suppression pour les actes publics étrangers
 
 Etats parties
 
+f
+
 g
 h
 i
-
 j
 k
 l
 m
 n
+o
 
 Ratification
 Adhésion (A)
@@ -1199,17 +1217,26 @@ succession (S)
 
 Entrée en vigueur
 
+Ce pays est devenu indépendant. Aucune déclaration n’a été faite sur le maintien en
+vigueur de la Convention. Date de l’indépendance: la Guyane britannique est devenue la
+République du Guyana (26 mai 1966); les Iles Salomon britanniques sont devenues les
+Iles Salomon (7 Juillet 1978); les Iles Gilbert et Ellice sont devenues respectivement
+Kiribati (12 juillet 1979) et Tuvalu (1er oct. 1978); les Nouvelles Hébrides sont devenues
+la République de Vanuatu (30 juillet 1980); Sainte-Lucie (22 février 1979); la Rhodésie
+du Sud est devenue la République du Zimbabwe (18 avril 1980).
 L’adhésion de la Géorgie n’a pas été acceptée par la Grèce.
 L’adhésion de l’Inde n’a pas été acceptée par l’Allemagne.
+L’adhésion du Kirghizistan n’a pas été acceptée par la Belgique, l’Allemagne, l’Autriche
+et la Grèce.
 L’adhésion du Libéria n’a pas été acceptée par l’Allemagne, la Belgique et les
 Etats-Unis.
 L’adhésion de la Moldova n’a pas été acceptée par l’Allemagne.
 L’adhésion de la Mongolie n’a pas été acceptée par l’Allemagne, l’Autriche, la Belgique,
 la Finlande et la Grèce.
+L’adhésion du Pérou n’a pas été acceptée par l’Allemagne et la Grèce.
 L’adhésion de la République dominicaine n’a pas été acceptée par l’Allemagne,
 l’Autriche, la Belgique et les Pays-Bas.
 L’adhésion de Gibraltar n’a pas été acceptée par l’Espagne.
-L’adhésion de l’Ukraine n’a pas été acceptée par l’Allemagne.
 
 13
 
