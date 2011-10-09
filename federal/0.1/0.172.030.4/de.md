@@ -4,8 +4,8 @@ sr: "0.172.030.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/348_347_349"
 title: "Übereinkommen vom 5. Oktober 1961 zur Befreiung ausländischer öffentlicher Urkunden von der Beglaubigung (mit Anlage und Verzeichnissen)"
 lang: "de"
-version: "2010-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20100210/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20100210-de-pdf-a.pdf"
+version: "2011-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/348_347_349/20111010/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-348_347_349-20111010-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 27. April 19722
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Januar 1973
 In Kraft getreten für die Schweiz am 11. März 1973
 
-(Stand am 10. Februar 2010)
+(Stand am 10. Oktober 2011)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 vom Wunsche geleitet, ausländische öffentliche Urkunden von der diplomatischen
@@ -383,15 +383,17 @@ des Übereinkommens auszustellen3
 
 8
 
-Die Übersicht über die ausländischen Behörden wird in der AS nicht veröffentlicht.
-Die französische und englische Übersicht kann auf der Internetseite der Haager
-Konferenz: http://www.hcch.net/index_fr.php eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die Übersicht über die ausländischen Behörden wird weder in der AS noch der SR
+veröffentlicht (s. AS 2011 4609).
+Die französische und englische Übersicht kann auf der Internetseite der Haager Konferenz:
+http://hcch.e-vision.nl/index_fr.php?act=conventions.authorities&cid=41 eingesehen oder
+bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 0.172.030.4
 
 Befreiung ausländischer öffentlicher Urkunden
 
-Geltungsbereich am 10. Februar 20104
+Geltungsbereich am 10. Oktober 20114
 Vertragsstaaten
 
 Ratifikation
@@ -406,13 +408,13 @@ Antigua und Barbuda
 Argentinien*
 Armenien
 Aserbaidschanb
-Australien
+Australien*
 Bahamas
 Barbados
 Belarus
 Belgien
 Belize
-Bosnien und Herzegowina
+Bosnien und Herzegowina*
 Botsuana
 Brunei
 Bulgarien
@@ -424,7 +426,7 @@ Dänemarke
 Deutschland
 Dominica
 Dominikanische Republikf
-Ecuador
+Ecuador*
 El Salvador
 Estland
 Fidschi
@@ -435,10 +437,6 @@ Französisch Polynesien
 Guadeloupe
 Komoreng
 Martinique
-Neue Hebriden (Kondominium
-Frankreichs und des
-Vereinigten Königreichs)g
-Neukaledonien
 
 3. September 2003 B
 15. April
@@ -556,34 +554,23 @@ Neukaledonien
 24. Januar
 1965
 
-17. Dezember 1965 B
-25. November 1964
-
-15. Februar
-24. Januar
-
 4
 
-1966
-1965
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (http://www.eda.admin.ch/vertraege).
+AS 1973 354, 1976 477, 1977 765, 1978 210 1718, 1980 669, 1982 154, 1983 1175,
+1986 175, 1987 317, 1988 1177, 1993 973, 1998 2318, 2003 2401, 2006 619, 2007 3345,
+2010 783 und 2011 4609. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 9
 
 0.172.030.4
 
-Beglaubigung
-
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
+Neue Hebriden (Kondominium
+Frankreichs und des
+Vereinigten Königreichs)g
+Neukaledonien
 Réunion
 St. Pierre und Miquelon
 Territorium Französische
@@ -592,7 +579,7 @@ Französisches Afar- und
 Issa-Territorium oder
 Dschibuti)
 Wallis und Futuna
-Georgienh
+Georgienh *
 Grenada
 Griechenland
 Honduras
@@ -603,13 +590,14 @@ Israel
 Italien
 Japan
 Kap Verde
-Kasachstan
+Kasachstan*
+Kirgisistanj
 Kolumbien*
 Korea (Süd-)
 Kroatien
 Lesotho
 Lettland
-Liberiaj
+Liberiak
 Liechtenstein
 Litauen
 Luxemburg
@@ -619,19 +607,27 @@ Marshallinseln
 Mauritius
 Mazedonien
 Mexiko
-Moldauk
+Moldaul
 Monaco
-Mongoleil
+Mongoleim
 Montenegro
-Namibia
-Neuseeland*
-Niederlande
-Aruba
-Niederländische Antillen
+10
 
+Beglaubigung
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+17. Dezember 1965 B
 25. November 1964
 25. November 1964
+25. November 1964
 
+15. Februar
+24. Januar
 24. Januar
 24. Januar
 
@@ -658,6 +654,7 @@ Niederländische Antillen
 2009 B
 5. April
 2000 B
+15. November 2010 B
 27. April
 2000 B
 25. Oktober
@@ -691,16 +688,6 @@ Niederländische Antillen
 2009 B
 30. Januar
 2007 N
-25. April
-2000 B
-7. Februar
-2001 B
-9. August
-1965
-1. März
-1967 B
-1. März
-1967 B
 
 24. Januar
 1965
@@ -728,6 +715,8 @@ Niederländische Antillen
 2010
 30. Januar
 2001
+31. Juli
+2011
 30. Januar
 2001
 14. Juli
@@ -761,18 +750,9 @@ Niederländische Antillen
 31. Dezember 2009
 3. Juni
 2006
-30. Januar
-2001
-22. November 2001
-8. Oktober
+
+1966
 1965
-30. April
-1967
-30. April
-1967
-
-10
-
 1965
 1965
 
@@ -786,12 +766,19 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Inkrafttreten
-
+Namibia
+Neuseeland*
+Niederlande
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niue
 Norwegen
 Österreich
 Panama
+Perun
 Polen
 Portugal
 Portugiesische Gebiete
@@ -806,32 +793,51 @@ Serbien
 Seychellen
 Slowakei
 Slowenien
-Spanien
+Spanien*
 St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Suriname
 Swasiland
-Tonga
+Tonga*
 Trinidad und Tobago
 Tschechische Republik
 Türkei
-Ukrainem
+Ukraine
 Ungarn*
 Vanuatu
 Venezuela
 Vereinigte Staaten*
-Vereinigtes Königreich
-Anguilla
-Bermudas
-Britische Jungferninseln
-Britische Salomon-Inselng
-Britisches Antarktis-Territorium
-Britisch-Guayanag
-Falklandinseln
-Gibraltarn
 
+25. April
+7. Februar
+9. August
+1. März
+1. März
+
+Inkrafttreten
+
+2000 B
+2001 B
+1965
+1967 B
+1967 B
+
+30. Januar
+2001
+22. November 2001
+8. Oktober
+1965
+30. April
+1967
+30. April
+1967
+
+1. März
+1967 B
+1. März
+1967 B
 10. Juni
 1998 B
 30. Mai
@@ -839,6 +845,8 @@ Gibraltarn
 14. November 1967
 30. Oktober
 1990 B
+13. Januar
+2010 B
 17. November 2004 B
 6. Dezember 1968
 22. Oktober
@@ -892,25 +900,11 @@ Gibraltarn
 1. Juli
 1998 B
 24. Dezember 1980 B
-21. August
-1964
-24. Februar
-1965 B
-24. Februar
-1965 B
-24. Februar
-1965 B
-24. Februar
-1965 B
-24. Februar
-1965 B
-24. Februar
-1965 B
-24. Februar
-1965 B
-24. Februar
-1965 B
 
+30. April
+1967
+30. April
+1967
 2. März
 1999
 29. Juli
@@ -919,6 +913,7 @@ Gibraltarn
 1968
 4. August
 1991
+30. September 2010
 14. August
 2005
 4. Februar
@@ -970,24 +965,6 @@ Gibraltarn
 1999
 15. Oktober
 1981
-24. Januar
-1965
-25. April
-1965
-25. April
-1965
-25. April
-1965
-25. April
-1965
-25. April
-1965
-25. April
-1965
-25. April
-1965
-25. April
-1965
 
 11
 
@@ -1001,6 +978,15 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Vereinigtes Königreich
+Anguilla
+Bermudas
+Britische Jungferninseln
+Britische Salomon-Inselng
+Britisches Antarktis-Territorium
+Britisch-Guayanag
+Falklandinseln
+Gibraltaro
 Gilbert- und Ellice-Inselng
 Guernsey
 Insel Man
@@ -1017,6 +1003,15 @@ Süd-Rhodesieng
 Turks- und Caicosinseln
 Zypern
 
+21. August
+24. Februar
+24. Februar
+24. Februar
+24. Februar
+24. Februar
+24. Februar
+24. Februar
+24. Februar
 24. Februar
 21. August
 21. August
@@ -1024,6 +1019,15 @@ Zypern
 24. Februar
 24. Februar
 
+1964
+1965 B
+1965 B
+1965 B
+1965 B
+1965 B
+1965 B
+1965 B
+1965 B
 1965 B
 1964 B
 1964 B
@@ -1031,6 +1035,15 @@ Zypern
 1965 B
 1965 B
 
+24. Januar
+25. April
+25. April
+25. April
+25. April
+25. April
+25. April
+25. April
+25. April
 25. April
 24. Januar
 24. Januar
@@ -1038,6 +1051,15 @@ Zypern
 25. April
 25. April
 
+1965
+1965
+1965
+1965
+1965
+1965
+1965
+1965
+1965
 1965
 1965
 1965
@@ -1083,11 +1105,6 @@ d
 
 e
 f
-g
-
-h
-i
-j
 
 12
 
@@ -1096,11 +1113,11 @@ Inkrafttreten
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Haager Konferenz:
-http://www.hcch.net/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
-Sektion Staatsverträge, 3003 Bern bezogen werden.
-Der Beitritt Albaniens wurde durch Belgien, Deutschland, Griechenland, Italien und
-Spanien nicht angenommen.
-Der Beitritt Aserbaidschans wurde durch Deutschland und die Niederlande nicht angenommen.
+http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Der Beitritt Albaniens wurde durch Belgien, Deutschland, Griechenland und Spanien nicht
+angenommen.
+Der Beitritt Aserbaidschans wurde durch Deutschland nicht angenommen.
 Vom 25. April 1965 bis zum 30. Juni 1997 war das Übereinkommen aufgrund einer
 Ausdehnungserklärung Grossbritanniens in Hong Kong anwendbar. Seit dem 1. Juli 1997
 bildet Hong Kong eine besondere Verwaltungsregion (SAR) der Volksrepublik China.
@@ -1114,6 +1131,30 @@ dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
 Das Übereinkommen gilt nicht für die Färöer-Insel und Grönland.
 Der Beitritt der Dominikanischen Republik wurde durch Belgien, Deutschland, den
 Niederlanden und Österreich nicht angenommen.
+
+0.172.030.4
+
+Befreiung ausländischer öffentlicher Urkunden
+
+Vertragsstaaten
+
+g
+
+h
+i
+j
+k
+l
+m
+n
+o
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
 Dieses Land ist unabhängig geworden. Es wurde keine Erklärung zu der Frage abgegeben,
 ob das Übereinkommen auch weiterhin in Kraft bleibt. Datum der Unabhängigkeitserklärung: Britisch-Guyana wurde zur Republik Guyana (26. Mai 1966); die britischen
 Salomon-Inseln wurden zu den Salomon-Inseln (7. Juli 1978); die Gilbert- und ElliceInseln wurden zur Republik Kiribati (12. Juli 1979) beziehungsweise zu Tuvalu
@@ -1122,30 +1163,14 @@ Gebiete*) wurden zur Republik Vanuatu (30. Juli 1980); St. Lucia (22. Februar 19
 Süd-Rhodesien wurde zur Republik Zimbabwe (18. April 1980).
 Der Beitritt Georgiens wurde durch Griechenland nicht angenommen.
 Der Beitritt Indiens wurde durch Deutschland nicht angenommen.
+Der Beitritt Kirgisistans wurde durch Belgien, Deutschland, Österreich und Griechenland
+nicht angenommen
 Der Beitritt Liberias wurde durch Belgien, Deutschland und die Vereinigten Staaten nicht
 angenommen.
-
-0.172.030.4
-
-Befreiung ausländischer öffentlicher Urkunden
-
-Vertragsstaaten
-
-k
-l
-m
-n
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
 Der Beitritt Moldaus wurde durch Deutschland nicht angenommen.
 Der Beitritt der Mongolei wurde durch Österreich, Belgien, Deutschland, Finnland und
 Griechenland nicht angenommen.
-Der Beitritt der Ukraine wurde durch Deutschland nicht angenommen.
+Der Beitritt Perus wurde durch Deutschland und Griechenland nicht angenommen.
 Der Beitritt Gibraltars wurde durch Spanien nicht angenommen.
 
 13
