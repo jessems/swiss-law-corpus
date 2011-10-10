@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Internationales Übereinkommen vom 9. Dezember 1999 zur Bekämpfung der Finanzierung des Terrorismus (mit Anlage)"
 lang: "de"
-version: "2009-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20090925/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20090925-de-pdf-a.pdf"
+version: "2011-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20111011/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20111011-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 12. März 20032
 Schweizerische Ratifikationsurkunde hinterlegt am 23. September 2003
 Für die Schweiz in Kraft getreten am 23. Oktober 2003
 
-(Stand am 25. September 2009)
+(Stand am 11. Oktober 2011)
 
 Präambel
 Die Vertragsstaaten dieses Übereinkommens,
@@ -720,7 +720,7 @@ SR 0.353.21
 
 Auslieferung
 
-Geltungsbereich am 25. September 200913
+Geltungsbereich am 11. Oktober 201113
 Vertragsstaaten
 
 Ratifikation
@@ -733,18 +733,20 @@ Afghanistan
 Albanien
 Algerien*
 Andorra*
+Angola
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien*
 Armenien
 Aserbaidschan
-Australien
+Australien**
 Bahamas*
 Bahrain*
 Bangladesch*
 Barbados
 Belarus*
 Belgien* **
+Belize
 Benin
 Bhutan
 Bolivien
@@ -764,8 +766,6 @@ Côte d’Ivoire
 Dänemark* ** a
 Deutschland**
 Dominica
-Dominikanische Republik
-Dschibuti
 
 24. September 2003 B
 1. März
@@ -775,6 +775,8 @@ Dschibuti
 8. November 2001
 22. Oktober
 2008
+9. Juni
+2011 B
 11. März
 2002 B
 7. Februar
@@ -795,6 +797,7 @@ Dschibuti
 2004
 17. Mai
 2004
+1. Dezember 2003
 30. August
 2004
 22. März
@@ -828,9 +831,6 @@ Dschibuti
 17. Juni
 2004
 24. September 2004 B
-4. September 2008
-13. März
-2006
 
 24. Oktober
 2003
@@ -841,6 +841,8 @@ Dschibuti
 10. April
 2002
 21. November 2008
+9. Juli
+2011
 10. April
 2002
 9. März
@@ -861,6 +863,7 @@ Dschibuti
 5. November 2004
 16. Juni
 2004
+31. Dezember 2003
 29. September 2004
 21. April
 2004
@@ -897,17 +900,13 @@ Dschibuti
 2004
 24. Oktober
 2004
-4. Oktober
-2008
-12. April
-2006
 
 13
 
 16
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2004 2550, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665 und
+2011 4611. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
 
 0.353.22
 
@@ -920,6 +919,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Dominikanische Republik
+Dschibuti
 Ecuador*
 El Salvador*
 Estland**
@@ -935,6 +936,7 @@ Guatemala*
 Guinea
 Guinea-Bissau
 Guyana
+Haiti
 Honduras
 Indien
 Indonesien*
@@ -943,7 +945,8 @@ Island*
 Israel*
 Italien**
 Jamaika
-Japan**
+Japan* **
+Jemen*
 Jordanien*
 Kambodscha
 Kamerun
@@ -959,13 +962,12 @@ Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Süd-)
+Kroatien*
 Kuba*
-Laos
-Lesotho
-Lettland* **
-Liberia
-Libyen
 
+4. September 2008
+13. März
+2006
 9. Dezember 2003
 15. Mai
 2003 B
@@ -990,6 +992,8 @@ Libyen
 2003
 19. September 2008
 12. September 2007 B
+13. Januar
+2010 B
 25. März
 2003
 22. April
@@ -1007,6 +1011,8 @@ Libyen
 16. September 2005
 11. Juni
 2002
+3. März
+2010 B
 28. August
 2003
 12. Dezember 2005
@@ -1033,15 +1039,13 @@ Libyen
 2005
 17. Februar
 2004
+1. Dezember 2003
 15. November 2001
-29. September 2008 B
-12. November 2001
-14. November 2002
-5. März
-2003 B
-9. Juli
-2002
 
+4. Oktober
+2008
+12. April
+2006
 8. Januar
 2004
 14. Juni
@@ -1072,6 +1076,8 @@ Libyen
 2008
 12. Oktober
 2007
+12. Februar
+2010
 24. April
 2003
 22. Mai
@@ -1090,6 +1096,8 @@ Libyen
 2005
 11. Juli
 2002
+2. April
+2010
 27. September 2003
 11. Januar
 2006
@@ -1117,16 +1125,8 @@ Libyen
 27. November 2005
 18. März
 2004
+31. Dezember 2003
 10. April
-2002
-29. Oktober
-2008
-10. April
-2002
-14. Dezember 2002
-4. April
-2003
-8. August
 2002
 17
 
@@ -1141,6 +1141,11 @@ Beitritt (B)
 
 Inkrafttreten
 
+Laos
+Lesotho
+Lettland* **
+Liberia
+Libyen
 Liechtenstein
 Litauen*
 Luxemburg*
@@ -1168,6 +1173,10 @@ Neuseeland* b
 Nicaragua*
 Niederlande* ** c
 Aruba
+Curaçao*
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)*
+Sint Maarten*
 Niger
 Nigeria
 Niue
@@ -1177,15 +1186,14 @@ Pakistan*
 Palau
 Panama
 Papua-Neuguinea
-Paraguay
-Peru
-Philippinen*
-Polen**
-Portugal**
-Ruanda
-Rumänien*
-Russland*
 
+29. September 2008 B
+12. November 2001
+14. November 2002
+5. März
+2003 B
+9. Juli
+2002
 9. Juli
 2003
 20. Februar
@@ -1231,34 +1239,18 @@ Russland*
 2002
 23. März
 2005
-30. September 2004 B
-16. Juni
-2003
-22. Juni
-2009 B
-15. Juli
-2002
-15. April
-2002
-17. Juni
-2009 B
-14. November 2001 B
-3. Juli
-2002
-30. September 2003 B
-30. November 2004
-10. November 2001
-7. Januar
-2004
-26. September 2003
-18. Oktober
-2002
-13. Mai
-2002
-9. Januar
-2003
-27. November 2002
+22. März
+2010
 
+29. Oktober
+2008
+10. April
+2002
+14. Dezember 2002
+4. April
+2003
+8. August
+2002
 8. August
 2003
 22. März
@@ -1306,39 +1298,54 @@ Russland*
 2002
 23. März
 2005
+22. März
+2010
+
+22. März
+2010
+22. März
+2010
+30. September 2004 B
+16. Juni
+2003
+22. Juni
+2009 B
+15. Juli
+2002
+15. April
+2002
+17. Juni
+2009 B
+14. November 2001 B
+3. Juli
+2002
+30. September 2003 B
+
+22. März
+22. März
 30. Oktober
-2004
 16. Juli
-2003
 22. Juli
-2009
 14. August
-2002
 15. Mai
-2002
 17. Juli
-2009
 10. April
-2002
 2. August
-2002
 30. Oktober
-2003
-30. Dezember 2004
-10. April
-2002
-6. Februar
-2004
-26. Oktober
-2003
-17. November 2002
-12. Juni
-2002
-8. Februar
-2003
-27. Dezember 2002
 
 18
+
+2010
+2010
+2004
+2003
+2009
+2002
+2002
+2009
+2002
+2002
+2003
 
 0.353.22
 
@@ -1351,9 +1358,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+Paraguay
+Peru
+Philippinen*
+Polen**
+Portugal**
+Ruanda
+Rumänien*
+Russland*
 São Tomé und Príncipe
-St. Kitts und Nevis
-St. Vincent und die Grenadinen*
 Salomoninseln
 Samoa
 San Marino
@@ -1365,10 +1378,12 @@ Serbien
 Seychellen
 Sierra Leone
 Singapur*
-Slowakei*
+Slowakei* **
 Slowenien
 Spanien* **
 Sri Lanka
+St. Kitts und Nevis
+St. Vincent und die Grenadinen*
 Südafrika
 Sudan
 Swasiland
@@ -1379,7 +1394,7 @@ Thailand*
 Togo
 Tonga
 Trinidad und Tobago*
-Tschechische Republik
+Tschechische Republik**
 Tunesien*
 Türkei*
 Turkmenistan
@@ -1388,20 +1403,21 @@ Ukraine
 Ungarn* **
 Uruguay
 Usbekistan
-Vanuatu
-Venezuela*
-Vereinigte Arabische Emirate*
-Vereinigte Staaten* **
-Vereinigtes Königreich
-Guernsey
-Insel Man
-Jersey
 
+30. November 2004
+10. November 2001
+7. Januar
+2004
+26. September 2003
+18. Oktober
+2002
+13. Mai
+2002
+9. Januar
+2003
+27. November 2002
 12. April
 2006 B
-16. November 2001
-28. März
-2002
 24. September 2009 B
 27. September 2002
 12. März
@@ -1423,6 +1439,9 @@ Jersey
 9. April
 2002
 8. September 2000
+16. November 2001
+28. März
+2002
 1. Mai
 2003
 5. Mai
@@ -1455,19 +1474,22 @@ Jersey
 2004
 9. Juli
 2001
-31. Oktober
-2005 B
-23. September 2003
-23. September 2005 B
-26. Juni
-2002
 
-12. Mai
-2006
+30. Dezember 2004
 10. April
 2002
-27. April
+6. Februar
+2004
+26. Oktober
+2003
+17. November 2002
+12. Juni
 2002
+8. Februar
+2003
+27. Dezember 2002
+12. Mai
+2006
 24. Oktober
 2009
 27. Oktober
@@ -1495,6 +1517,10 @@ Jersey
 9. Mai
 2002
 10. April
+2002
+10. April
+2002
+27. April
 2002
 31. Mai
 2003
@@ -1532,21 +1558,6 @@ Jersey
 2004
 10. April
 2002
-30. November 2005
-23. Oktober
-2003
-23. Oktober
-2005
-26. Juli
-2002
-
-25. September 2008
-25. September 2008
-25. September 2008
-
-25. September 2008
-25. September 2008
-25. September 2008
 19
 
 0.353.22
@@ -1560,34 +1571,68 @@ Beitritt (B)
 
 Inkrafttreten
 
+Vanuatu
+Venezuela*
+Vereinigte Arabische Emirate*
+Vereinigte Staaten* **
+Vereinigtes Königreich**
+Guernsey
+Insel Man
+Jersey
 Vietnam*
 Zentralafrikanische Republik
 Zypern*
 
+31. Oktober
+2005 B
+23. September 2003
+23. September 2005 B
+26. Juni
+2002
+7. März
+2001
+25. September 2008
+25. September 2008
+25. September 2008
 25. September 2002 B
 19. Februar
 2008
 30. November 2001
 
-25. Oktober
-20. März
+30. November 2005
+23. Oktober
+2003
+23. Oktober
+2005
+26. Juli
+2002
 10. April
+2002
+25. September 2008
+25. September 2008
+25. September 2008
+25. Oktober
+2002
+20. März
+2008
+10. April
+2002
 
 *
+**
 
 a
 b
+c
 
 20
 
-2002
-2008
-2002
-
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://treaties.un.org/ eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Einwendungen.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten
+Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereink. gilt nicht für die Färöer und für Grönland.
 Das Übereink. gilt nicht für Tokelau.
+Für das Königreich in Europa.
