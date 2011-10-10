@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Loi fédérale du 16 décembre 2005 sur les étrangers et l'intégration (LEI)"
 short: "LEI"
 lang: "fr"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20111001-fr-pdf-a.pdf"
+version: "2011-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20111011/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-758-20111011-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les étrangers
 142.20
 
 (LEtr)
-du 16 décembre 2005 (Etat le 1er octobre 2011)
+du 16 décembre 2005 (Etat le 11 octobre 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 121, al. 1, de la Constitution1,
@@ -2014,12 +2014,9 @@ b.
 
 l’organisation du voyage de retour;
 
-c.
-
-la coordination entre les cantons concernés et avec le Département fédéral
-des affaires étrangères.
-
-Art. 71a60
+c. 60 la coordination entre les cantons concernés et avec le Département fédéral
+des affaires étrangères (DFAE).
+Art. 71a61
 
 Contrôle du renvoi ou de l’expulsion
 
@@ -2029,7 +2026,7 @@ de contrôle du renvoi ou de l’expulsion.
 2 Il peut confier des tâches de contrôle de l’exécution du renvoi ou de l’expulsion à
 
 des tiers.
-Art. 7261
+Art. 7262
 
 Section 5
 
@@ -2043,6 +2040,15 @@ Rétention
 
 la rétention de personnes dépourvues d’autorisation de courte durée, de séjour ou
 d’établissement afin:
+
+60
+
+61
+
+62
+
+28
+
 a.
 
 de leur notifier une décision relative à leur statut de séjour;
@@ -2051,20 +2057,10 @@ b.
 
 d’établir leur identité et leur nationalité, pour autant qu’elles aient l’obligation de collaborer à cet effet.
 
-2 La rétention selon l’al. 1 dure le temps nécessaire pour garantir la collaboration de
-
-la personne concernée ou pour permettre son interrogatoire et, le cas échéant, son
-transport; elle ne peut toutefois excéder trois jours.
-3 Toute personne faisant l’objet d’une rétention:
-
-a.
-60
-
-61
-
-28
-
-doit être informée du motif de sa rétention;
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 11 déc. 2009 portant approbation et mise
+en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise du règlement
+et de la décision relatifs au système d’information sur les visas (VIS), en vigueur depuis le
+11 oct. 2011 (RO 2010 2063, 2011 4449; FF 2009 3769).
 Introduit par l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en œuvre
 de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive CE sur
 le retour (directive 2008/115/CE), en vigueur depuis le 1er janv. 2011 (RO 2010 5925;
@@ -2075,6 +2071,16 @@ Abrogé par le ch. IV 2 de la L du 16 déc. 2005, avec effet au 1er janv. 2008
 142.20
 
 Etrangers. LF
+
+2 La rétention selon l’al. 1 dure le temps nécessaire pour garantir la collaboration de
+
+la personne concernée ou pour permettre son interrogatoire et, le cas échéant, son
+transport; elle ne peut toutefois excéder trois jours.
+3 Toute personne faisant l’objet d’une rétention:
+
+a.
+
+doit être informée du motif de sa rétention;
 
 b.
 
@@ -2116,7 +2122,7 @@ le territoire;
 
 c.
 
-l’exécution du renvoi ou de l’expulsion a été reportée (art. 69, al. 3). 62
+l’exécution du renvoi ou de l’expulsion a été reportée (art. 69, al. 3). 63
 
 2 La compétence d’ordonner ces mesures incombe au canton qui exécute le renvoi
 
@@ -2125,16 +2131,8 @@ prononcée par le canton dans lequel est située cette région.
 3 Ces mesures peuvent faire l’objet d’un recours auprès d’une autorité judiciaire
 
 cantonale. Le recours n’a pas d’effet suspensif.
-Art. 75
 
-Détention en phase préparatoire
-
-1 Afin d’assurer l’exécution d’une procédure de renvoi, l’autorité cantonale compé-
-
-tente peut ordonner la détention pendant la préparation de la décision sur le séjour,
-pour une durée de six mois au plus, d’un étranger qui n’est pas titulaire d’une autorisation de courte durée, de séjour ou d’établissement, pour l’une des raisons suivantes:
-
-62
+63
 
 Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en
 œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
@@ -2144,9 +2142,16 @@ CE sur le retour (directive 2008/115/CE), en vigueur depuis le 1er janv. 2011
 29
 
 142.20
+Art. 75
 
 Droit de cité. Etablissement. Séjour
 
+Détention en phase préparatoire
+
+1 Afin d’assurer l’exécution d’une procédure de renvoi, l’autorité cantonale compé-
+
+tente peut ordonner la détention pendant la préparation de la décision sur le séjour,
+pour une durée de six mois au plus, d’un étranger qui n’est pas titulaire d’une autorisation de courte durée, de séjour ou d’établissement, pour l’une des raisons suivantes:
 a.
 
 la personne refuse de décliner son identité lors de la procédure d’asile ou de
@@ -2198,17 +2203,56 @@ détention visée à l’al. 1 peut également être ordonnée à l’encontre d
 l’étranger qui nie devant l’autorité compétente posséder ou avoir possédé un titre de
 séjour ou un visa délivré par un Etat lié par l’un des accords d’association à Dublin
 ou y avoir déposé une demande d’asile. La détention peut être ordonnée à condition
-que cet Etat ait approuvé la demande de transfert de la personne concernée conformément aux art. 19 et 20 du règlement (CE) no 343/200363 ou qu’une telle demande
-ait été déposée suite à un résultat positif dans Eurodac. 64
+que cet Etat ait approuvé la demande de transfert de la personne concernée confor-
+
+30
+
+142.20
+
+Etrangers. LF
+
+mément aux art. 19 et 20 du règlement (CE) no 343/200364 ou qu’une telle demande
+ait été déposée suite à un résultat positif dans Eurodac. 65
 2 L’autorité compétente prend sans délai une décision quant au droit de séjour de la
 
 personne mise en détention.
+Art. 76
 
-63
+Détention en vue du renvoi ou de l’expulsion
+
+1 Lorsqu’une décision de renvoi ou d’expulsion de première instance a été notifiée,
+
+l’autorité compétente peut, afin d’en assurer l’exécution, prendre les mesures
+ci-après:
 
 64
 
-30
+65
+
+66
+
+67
+
+68
+69
+
+a.
+
+maintenir en détention la personne concernée lorsque celle-ci est déjà détenue en vertu de l’art. 75;
+
+b.
+
+mettre en détention la personne concernée: 66
+1.67 pour les motifs cités à l’art. 75, al. 1, let. b, c, g ou h, ou 1bis,
+2. si l’office a prononcé une décision de non-entrée en matière au sens de
+l’art. 32, al. 2, let. a à c, ou de l’art. 33 LAsi68,
+3. si des éléments concrets font craindre que la personne concernée entende se soustraire au renvoi ou à l’expulsion, en particulier parce qu’elle
+ne se soumet pas à son obligation de collaborer en vertu de l’art. 90 de
+la présente loi ou de l’art. 8, al. 1, let. a, ou al. 4, LAsi,
+4. si son comportement permet de conclure qu’elle se refuse à obtempérer
+aux instructions des autorités,
+5.69 si la décision de renvoi prise en vertu des art. 32 à 35a LAsi est notifiée
+dans un centre d’enregistrement et que l’exécution du renvoi est imminente,
 
 Règlement (CE) no 343/2003 du Conseil du 18 fév. 2003 établissant les critères et
 mécanismes de détermination de l’Etat membre responsable de l’examen d’une demande
@@ -2218,55 +2262,6 @@ Introduit par l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et 
 de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive CE sur
 le retour (directive 2008/115/CE), en vigueur depuis le 1er janv. 2011 (RO 2010 5925;
 FF 2009 8043).
-
-142.20
-
-Etrangers. LF
-
-Art. 76
-
-Détention en vue du renvoi ou de l’expulsion
-
-1 Lorsqu’une décision de renvoi ou d’expulsion de première instance a été notifiée,
-
-l’autorité compétente peut, afin d’en assurer l’exécution, prendre les mesures
-ci-après:
-a.
-
-maintenir en détention la personne concernée lorsque celle-ci est déjà détenue en vertu de l’art. 75;
-
-b.
-
-mettre en détention la personne concernée: 65
-1.66 pour les motifs cités à l’art. 75, al. 1, let. b, c, g ou h, ou 1bis,
-2. si l’office a prononcé une décision de non-entrée en matière au sens de
-l’art. 32, al. 2, let. a à c, ou de l’art. 33 LAsi67,
-3. si des éléments concrets font craindre que la personne concernée entende se soustraire au renvoi ou à l’expulsion, en particulier parce qu’elle
-ne se soumet pas à son obligation de collaborer en vertu de l’art. 90 de
-la présente loi ou de l’art. 8, al. 1, let. a, ou al. 4, LAsi,
-4. si son comportement permet de conclure qu’elle se refuse à obtempérer
-aux instructions des autorités,
-5.68 si la décision de renvoi prise en vertu des art. 32 à 35a LAsi est notifiée
-dans un centre d’enregistrement et que l’exécution du renvoi est imminente,
-6.69 si la décision de renvoi au sens de l’art. 34, al. 2, let. d, LAsi ou de l’art.
-64a, al. 1, a été notifiée dans le canton et que l’exécution du renvoi est
-imminente.
-
-2 La durée de la détention visée à l’al. 1, let. b, ch. 5 et 6, ne peut excéder 30 jours.
-
-Le nombre de jours de détention doit être comptabilisé dans la durée maximale de
-détention visée à l’art. 79.70
-
-65
-
-66
-
-67
-68
-69
-
-70
-
 Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en
 œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
 CE sur le retour (directive 2008/115/CE), en vigueur depuis le 1er janv. 2011
@@ -2278,14 +2273,6 @@ CE sur le retour (directive 2008/115/CE), en vigueur depuis le 1er janv. 2011
 RS 142.31
 Nouvelle teneur selon le ch. IV 2 de la L du 16 déc. 2005, en vigueur depuis le
 1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
-Introduit par l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en œuvre
-de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive CE sur
-le retour (directive 2008/115/CE), en vigueur depuis le 1er janv. 2011 (RO 2010 5925;
-FF 2009 8043).
-Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en
-œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
-CE sur le retour (directive 2008/115/CE), en vigueur depuis le 1er janv. 2011
-(RO 2010 5925; FF 2009 8043).
 
 31
 
@@ -2293,7 +2280,14 @@ CE sur le retour (directive 2008/115/CE), en vigueur depuis le 1er janv. 2011
 
 Droit de cité. Etablissement. Séjour
 
-3 …71
+6.70 si la décision de renvoi au sens de l’art. 34, al. 2, let. d, LAsi ou de l’art.
+64a, al. 1, a été notifiée dans le canton et que l’exécution du renvoi est
+imminente.
+2 La durée de la détention visée à l’al. 1, let. b, ch. 5 et 6, ne peut excéder 30 jours.
+
+Le nombre de jours de détention doit être comptabilisé dans la durée maximale de
+détention visée à l’art. 79.71
+3 …72
 4 Les démarches nécessaires à l’exécution du renvoi ou de l’expulsion doivent être
 entreprises sans tarder.
 
@@ -2333,11 +2327,37 @@ en raison de son comportement, il peut être placé en détention afin de garant
 quittera effectivement le pays, pour autant que les conditions de la détention en vue
 du renvoi ou de l’expulsion ne soient pas remplies et qu’il n’existe pas d’autre
 mesure moins contraignante susceptible de conduire à l’objectif visé.
+
+70
+
+71
+
+72
+
+32
+
+Introduit par l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en œuvre
+de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive CE sur
+le retour (directive 2008/115/CE), en vigueur depuis le 1er janv. 2011 (RO 2010 5925;
+FF 2009 8043).
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en
+œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
+CE sur le retour (directive 2008/115/CE), en vigueur depuis le 1er janv. 2011
+(RO 2010 5925; FF 2009 8043).
+Abrogé par l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en œuvre de
+l’échange de notes entre la Suisse et la CE concernant la reprise de la directive CE sur le
+retour (directive 2008/115/CE), avec effet au 1er janv. 2011 (RO 2010 5925;
+FF 2009 8043).
+
+142.20
+
+Etrangers. LF
+
 2 La détention peut être ordonnée pour une période d’un mois. Moyennant le consen-
 
 tement de l’autorité judiciaire cantonale et dans la mesure où l’étranger n’est pas
 disposé à modifier son comportement et à quitter le pays, elle peut être prolongée de
-deux mois en deux mois. L’art. 79 demeure réservé.72
+deux mois en deux mois. L’art. 79 demeure réservé.73
 3 La détention et sa prolongation sont ordonnées par l’autorité du canton qui exécute
 
 le renvoi ou l’expulsion. Lorsque l’étranger se trouve déjà en détention en vertu des
@@ -2348,25 +2368,6 @@ soient remplies.
 autorité judiciaire au terme d’une procédure orale. A la demande de l’étranger détenu, la prolongation de la détention doit être examinée dans un délai de huit jours
 ouvrables par une autorité judiciaire au terme d’une procédure orale. Le pouvoir
 d’examen est régi par l’art. 80, al. 2 et 4.
-71
-
-72
-
-32
-
-Abrogé par l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en œuvre de
-l’échange de notes entre la Suisse et la CE concernant la reprise de la directive CE sur le
-retour (directive 2008/115/CE), avec effet au 1er janv. 2011 (RO 2010 5925;
-FF 2009 8043).
-Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en
-œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
-CE sur le retour (directive 2008/115/CE), en vigueur depuis le 1er janv. 2011
-(RO 2010 5925; FF 2009 8043).
-
-142.20
-
-Etrangers. LF
-
 5 Les conditions de détention sont régies par l’art. 81.
 6 La détention est levée dans les cas suivants:
 
@@ -2387,7 +2388,7 @@ d.
 
 une demande de levée de la détention est déposée et approuvée.
 
-Art. 7973
+Art. 7974
 
 Durée maximale de la détention
 
@@ -2399,6 +2400,11 @@ ne peuvent excéder six mois au total.
 
 cantonale, être prolongée de douze mois au plus et, pour les mineurs âgés de 15 à
 18 ans, de six mois au plus, dans les cas suivants:
+
+73
+
+74
+
 a.
 
 la personne concernée ne coopère pas avec l’autorité compétente;
@@ -2407,30 +2413,6 @@ b.
 
 l’obtention des documents nécessaires au départ auprès d’un Etat qui ne fait
 pas partie des Etats Schengen prend du retard.
-
-Art. 80
-
-Décision et examen de la détention
-
-1 La
-
-détention est ordonnée par l’autorité du canton qui exécute le renvoi ou
-l’expulsion. S’agissant des cas prévus à l’art. 76, al. 1, let. b, ch. 5, la détention est
-ordonnée par l’office.
-
-2 La légalité et l’adéquation de la détention doivent être examinées dans un délai de
-
-96 heures par une autorité judiciaire au terme d’une procédure orale. Si la détention
-en vue du renvoi ou de l’expulsion au sens de l’art. 77 a été ordonnée, la procédure
-d’examen se déroule par écrit.74
-2bis En cas de détention au sens de l’art. 76, al. 1, let. b, ch. 6, la légalité et
-l’adéquation de la détention sont examinées, sur demande de la personne détenue,
-par une autorité judiciaire au terme d’une procédure écrite. Cet examen peut être
-demandé à tout moment. En cas de détention au sens de l’art. 76, al. 1, let. b, ch. 5,
-
-73
-
-74
 
 Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en
 œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
@@ -2447,8 +2429,27 @@ CE sur le retour (directive 2008/115/CE), en vigueur depuis le 1er janv. 2011
 
 Droit de cité. Etablissement. Séjour
 
+Art. 80
+
+Décision et examen de la détention
+
+1 La
+
+détention est ordonnée par l’autorité du canton qui exécute le renvoi ou
+l’expulsion. S’agissant des cas prévus à l’art. 76, al. 1, let. b, ch. 5, la détention est
+ordonnée par l’office.
+
+2 La légalité et l’adéquation de la détention doivent être examinées dans un délai de
+
+96 heures par une autorité judiciaire au terme d’une procédure orale. Si la détention
+en vue du renvoi ou de l’expulsion au sens de l’art. 77 a été ordonnée, la procédure
+d’examen se déroule par écrit.75
+2bis En cas de détention au sens de l’art. 76, al. 1, let. b, ch. 6, la légalité et
+l’adéquation de la détention sont examinées, sur demande de la personne détenue,
+par une autorité judiciaire au terme d’une procédure écrite. Cet examen peut être
+demandé à tout moment. En cas de détention au sens de l’art. 76, al. 1, let. b, ch. 5,
 la procédure tendant à examiner la légalité et l’adéquation de la détention et la
-compétence en la matière sont régies par les art. 105, al. 1, 108, 109 et 111 LAsi75.76
+compétence en la matière sont régies par les art. 105, al. 1, 108, 109 et 111 LAsi76.77
 3 L’autorité
 
 judiciaire peut renoncer à la procédure orale lorsque le renvoi ou
@@ -2470,6 +2471,13 @@ si la personne est détenue en vertu de l’art. 75, ou de deux mois si elle est
 vertu de l’art. 76.
 6 La détention est levée dans les cas suivants:
 
+75
+
+76
+77
+
+34
+
 a.
 
 le motif de la détention n’existe plus ou l’exécution du renvoi ou de
@@ -2482,8 +2490,21 @@ la demande de levée de détention est admise;
 c.
 
 la personne détenue doit subir une peine ou une mesure privative de liberté.
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en
+œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
+CE sur le retour (directive 2008/115/CE), en vigueur depuis le 1er janv. 2011
+(RO 2010 5925; FF 2009 8043).
+RS 142.31
+Introduit par l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en œuvre
+de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive CE sur
+le retour (directive 2008/115/CE), en vigueur depuis le 1er janv. 2011 (RO 2010 5925;
+FF 2009 8043).
 
-Art. 8177
+142.20
+
+Etrangers. LF
+
+Art. 8178
 
 Conditions de détention
 
@@ -2499,29 +2520,8 @@ doivent pouvoir, dans la mesure du possible, s’occuper de manière appropriée
 des mineurs non accompagnés et des familles accompagnées d’enfants. Au surplus,
 les conditions de détention sont régies par les art. 16, al. 3, et 17 de la directive
 2008/115/CE du Parlement européen et du Conseil du 16 décembre 2008 relative
-75
-76
-
-77
-
-34
-
-RS 142.31
-Introduit par l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en œuvre
-de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive CE sur
-le retour (directive 2008/115/CE), en vigueur depuis le 1er janv. 2011 (RO 2010 5925;
-FF 2009 8043).
-Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en
-œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
-CE sur le retour (directive 2008/115/CE), en vigueur depuis le 1er janv. 2011
-(RO 2010 5925; FF 2009 8043).
-
-142.20
-
-Etrangers. LF
-
 aux normes et procédures communes applicables dans les Etats membres au retour
-des ressortissants de pays tiers en séjour irrégulier78.
+des ressortissants de pays tiers en séjour irrégulier79.
 Art. 82
 
 Financement par la Confédération
@@ -2546,7 +2546,7 @@ de renvoi de l’office;
 
 d.
 
-les réfugiés qui sont expulsés en vertu de l’art. 65 LAsi79.
+les réfugiés qui sont expulsés en vertu de l’art. 65 LAsi80.
 
 Chapitre 11 Admission provisoire
 Art. 83
@@ -2560,27 +2560,17 @@ l’expulsion n’est pas possible, n’est pas licite ou ne peut être raisonna
 
 son Etat d’origine, son Etat de provenance ou un Etat tiers, ni être renvoyé dans un
 de ces Etats.
-3 L’exécution n’est pas licite lorsque le renvoi de l’étranger dans son Etat d’origine,
-
-dans son Etat de provenance ou dans un Etat tiers est contraire aux engagements de
-la Suisse relevant du droit international.
-4 L’exécution de la décision peut ne pas être raisonnablement exigée si le renvoi ou
-
-l’expulsion de l’étranger dans son pays d’origine ou de provenance le met concrètement en danger, par exemple en cas de guerre, de guerre civile, de violence généralisée ou de nécessité médicale.
-5 …80
-6 L’admission provisoire peut être proposée par les autorités cantonales.
-7 L’admission provisoire visée aux al. 2 et 4 n’est pas ordonnée dans les cas sui-
-
-vants:
-
 78
+
 79
 80
 
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en
+œuvre de l’échange de notes entre la Suisse et la CE concernant la reprise de la directive
+CE sur le retour (directive 2008/115/CE), en vigueur depuis le 1er janv. 2011
+(RO 2010 5925; FF 2009 8043).
 JO L 348 du 24.12.2008, p. 98.
 RS 142.31
-Abrogé par le ch. IV 2 de la L du 16 déc. 2005, avec effet au 1er janv. 2008
-(RO 2006 4745, 2007 5573; FF 2002 6359).
 
 35
 
@@ -2588,11 +2578,23 @@ Abrogé par le ch. IV 2 de la L du 16 déc. 2005, avec effet au 1er janv. 2008
 
 Droit de cité. Etablissement. Séjour
 
+3 L’exécution n’est pas licite lorsque le renvoi de l’étranger dans son Etat d’origine,
+
+dans son Etat de provenance ou dans un Etat tiers est contraire aux engagements de
+la Suisse relevant du droit international.
+4 L’exécution de la décision peut ne pas être raisonnablement exigée si le renvoi ou
+
+l’expulsion de l’étranger dans son pays d’origine ou de provenance le met concrètement en danger, par exemple en cas de guerre, de guerre civile, de violence généralisée ou de nécessité médicale.
+5 …81
+6 L’admission provisoire peut être proposée par les autorités cantonales.
+7 L’admission provisoire visée aux al. 2 et 4 n’est pas ordonnée dans les cas sui-
+
+vants:
 a.
 
 l’étranger a été condamné à une peine privative de liberté de longue durée en
 Suisse ou à l’étranger ou a fait l’objet d’une mesure pénale au sens des
-art. 64 ou 61 du code pénal81;
+art. 64 ou 61 du code pénal82;
 
 b.
 
@@ -2604,7 +2606,7 @@ c.
 l’impossibilité d’exécuter le renvoi ou l’expulsion est due au comportement
 de l’étranger.
 
-8 Le réfugié auquel l’asile n’est pas accordé en vertu des art. 53 ou 54 LAsi82 est
+8 Le réfugié auquel l’asile n’est pas accordé en vertu des art. 53 ou 54 LAsi83 est
 
 admis provisoirement.
 Art. 84
@@ -2620,10 +2622,30 @@ renvoi ou de l’expulsion.
 3 Si les motifs visés à l’art. 83, al. 7, sont réunis et qu’une autorité cantonale, fedpol
 
 ou le SRC en fait la demande, l’office peut lever l’admission provisoire accordée en
-vertu de l’art. 83, al. 2 et 4, et ordonner l’exécution du renvoi.83
+vertu de l’art. 83, al. 2 et 4, et ordonner l’exécution du renvoi.84
 4 L’admission provisoire prend fin lorsque l’intéressé quitte définitivement la Suisse
 
 ou obtient une autorisation de séjour.
+
+81
+82
+83
+84
+
+36
+
+Abrogé par le ch. IV 2 de la L du 16 déc. 2005, avec effet au 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+RS 311.0
+RS 142.31
+Nouvelle teneur selon le ch. I 2 de l’O du 12 déc. 2008 sur l’adaptation des dispositions
+légales suite au transfert des unités de renseignements du Service d’analyse et de
+prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+
+142.20
+
+Etrangers. LF
+
 5 Les demandes d’autorisation de séjour déposées par un étranger admis provisoire-
 
 ment et résidant en Suisse depuis plus de cinq ans sont examinées de manière approfondie en fonction de son niveau d’intégration, de sa situation familiale et de
@@ -2636,31 +2658,11 @@ Réglementation de l’admission provisoire
 
 le canton de séjour; à des fins de contrôle, il est établi pour douze mois au plus et sa
 durée de validité est prolongée sous réserve de l’art. 84.
-2 L’art. 27 LAsi84 s’applique par analogie à la répartition des étrangers admis à titre
+2 L’art. 27 LAsi85 s’applique par analogie à la répartition des étrangers admis à titre
 provisoire.
 3 L’étranger admis à titre provisoire qui souhaite changer de canton soumet sa de-
 
 mande à l’office. Celui-ci rend une décision définitive après avoir entendu les cantons concernés, sous réserve de l’al. 4.
-
-81
-82
-83
-
-84
-
-36
-
-RS 311.0
-RS 142.31
-Nouvelle teneur selon le ch. I 2 de l’O du 12 déc. 2008 sur l’adaptation des dispositions
-légales suite au transfert des unités de renseignements du Service d’analyse et de
-prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
-RS 142.31
-
-142.20
-
-Etrangers. LF
-
 4 La décision relative au changement de canton ne peut faire l’objet d’un recours que
 
 si elle viole le principe de l’unité de la famille.
@@ -2695,28 +2697,38 @@ Aide sociale et assurance-maladie
 1 Les
 
 cantons règlent la fixation et le versement de l’aide sociale et de l’aide
-d’urgence destinées aux personnes admises provisoirement. Les art. 80 à 84 LAsi85
+d’urgence destinées aux personnes admises provisoirement. Les art. 80 à 84 LAsi86
 concernant les requérants d’asile sont applicables. En ce qui concerne l’aide sociale,
 les réfugiés admis provisoirement sont soumis aux mêmes dispositions que les
 réfugiés auxquels la Suisse a accordé l’asile.
 2 L’assurance-maladie obligatoire pour les personnes admises provisoirement est
 
 régie par les dispositions de la LAsi et de la loi fédérale du 18 mars 1994 sur
-l’assurance-maladie86 applicables aux requérants d’asile.
+l’assurance-maladie87 applicables aux requérants d’asile.
+85
+86
+87
+
+RS 142.31
+RS 142.31
+RS 832.10
+
+37
+
+142.20
+
+Droit de cité. Etablissement. Séjour
+
 Art. 87
 
 Contributions fédérales
 
 1 La Confédération verse aux cantons:
 
-85
-86
-87
-
 a.
 
 pour chaque personne admise provisoirement, une indemnité forfaitaire au
-sens des art. 88, al. 1 et 2, et 89 LAsi87, ainsi qu’une contribution visant à faciliter son intégration sociale et son indépendance économique; cette indemnité d’intégration peut dépendre de la réalisation d’objectifs socio-politiques
+sens des art. 88, al. 1 et 2, et 89 LAsi88, ainsi qu’une contribution visant à faciliter son intégration sociale et son indépendance économique; cette indemnité d’intégration peut dépendre de la réalisation d’objectifs socio-politiques
 et être limitée à certaines catégories de personnes; le Conseil fédéral en fixe
 le montant;
 
@@ -2725,17 +2737,7 @@ b.
 pour chaque réfugié admis provisoirement, une indemnité forfaitaire au sens
 des art. 88, al. 3, et 89 LAsi;
 
-RS 142.31
-RS 832.10
-RS 142.31
-
-37
-
-142.20
-
-Droit de cité. Etablissement. Séjour
-
-c.88 pour chaque personne dont l’admission provisoire a été levée par une décision exécutoire, une indemnité forfaitaire au sens de l’art. 88, al. 4, LAsi,
+c.89 pour chaque personne dont l’admission provisoire a été levée par une décision exécutoire, une indemnité forfaitaire au sens de l’art. 88, al. 4, LAsi,
 pour autant qu’elle n’ait pas été versée précédemment.
 2 La prise en charge des frais de départ et le versement d’une aide au retour sont
 
@@ -2743,11 +2745,11 @@ régis par les art. 92 et 93 LAsi.
 3 Les indemnités forfaitaires visées à l’al. 1 sont versées au plus pendant sept ans à
 
 compter de l’entrée en Suisse.
-Art. 8889
+Art. 8890
 
 Obligation de verser la taxe spéciale
 
-Tout étranger admis à titre provisoire est soumis à la taxe spéciale et à une éventuelle saisie de valeurs patrimoniales en vertu des art. 86 et 87 LAsi90. La section 2 du
+Tout étranger admis à titre provisoire est soumis à la taxe spéciale et à une éventuelle saisie de valeurs patrimoniales en vertu des art. 86 et 87 LAsi91. La section 2 du
 chap. 5 et le chap. 10 LAsi sont applicables.
 
 Chapitre 12 Obligations
@@ -2766,12 +2768,23 @@ Obligation de collaborer
 L’étranger et les tiers participant à une procédure prévue par la présente loi doivent
 collaborer à la constatation des faits déterminants pour son application. Ils doivent
 en particulier:
-
 88
 89
 90
+91
 
 38
+
+RS 142.31
+Introduite par le ch. IV 2 de la L du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+Nouvelle teneur selon le ch. IV 2 de la L du 16 déc. 2005, en vigueur depuis le
+1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
+RS 142.31
+
+142.20
+
+Etrangers. LF
 
 a.
 
@@ -2786,16 +2799,6 @@ procurer dans un délai raisonnable;
 c.
 
 se procurer une pièce de légitimation (art. 89) ou collaborer avec les autorités pour en obtenir une.
-
-Introduite par le ch. IV 2 de la L du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
-(RO 2006 4745, 2007 5573; FF 2002 6359).
-Nouvelle teneur selon le ch. IV 2 de la L du 16 déc. 2005, en vigueur depuis le
-1er janv. 2008 (RO 2006 4745, 2007 5573; FF 2002 6359).
-RS 142.31
-
-142.20
-
-Etrangers. LF
 
 Art. 91
 
@@ -2816,7 +2819,7 @@ Section 2
 
 Obligations des entreprises de transport
 
-Art. 9291
+Art. 9292
 
 Diligence et assistance des autorités
 
@@ -2832,7 +2835,7 @@ port aérien, routier ou fluvial.
 
 de transport aérien, routier ou fluvial. Les modalités de la collaboration sont fixées
 dans la concession ou dans un accord entre l’office compétent et l’entreprise.
-Art. 9392
+Art. 9393
 
 Prise en charge et couverture des frais
 
@@ -2843,22 +2846,11 @@ Suisse est refusée.
 2 La prise en charge comprend:
 
 a.
+92
+93
 
 le transport immédiat de la Suisse vers l’Etat de provenance, vers l’Etat qui a
 délivré le document de voyage ou vers un Etat où l’admission est garantie;
-
-b.
-
-le financement des frais d’escorte non couverts et des frais courants de subsistance et d’assistance jusqu’au moment du départ de Suisse ou de l’entrée
-en Suisse.
-
-3 Si l’entreprise de transport aérien, routier ou fluvial ne peut pas prouver qu’elle a
-
-rempli son devoir de diligence, elle doit également supporter:
-
-91
-92
-
 Nouvelle teneur selon l’art. 127 ci-après, en vigueur depuis le 12 déc. 2008
 (RO 2008 5405 art. 2 let. a).
 Nouvelle teneur selon l’art. 127 ci-après, en vigueur depuis le 12 déc. 2008
@@ -2867,9 +2859,16 @@ Nouvelle teneur selon l’art. 127 ci-après, en vigueur depuis le 12 déc. 2008
 39
 
 142.20
+b.
 
 Droit de cité. Etablissement. Séjour
 
+le financement des frais d’escorte non couverts et des frais courants de subsistance et d’assistance jusqu’au moment du départ de Suisse ou de l’entrée
+en Suisse.
+
+3 Si l’entreprise de transport aérien, routier ou fluvial ne peut pas prouver qu’elle a
+
+rempli son devoir de diligence, elle doit également supporter:
 a.
 
 les frais non couverts de subsistance et d’assistance supportés par les autorités fédérales ou cantonales, pour un séjour de six mois au plus, y compris les
@@ -2885,13 +2884,13 @@ les frais de renvoi ou d’expulsion.
 
 4 L’al. 3 n’est pas applicable lorsque l’entrée en Suisse a été autorisée conformément
 
-à l’art. 22 LAsi93. Le Conseil fédéral peut prévoir d’autres exceptions, notamment en
-cas de situation extraordinaire, telles une guerre ou une catastrophe naturelle.94
+à l’art. 22 LAsi94. Le Conseil fédéral peut prévoir d’autres exceptions, notamment en
+cas de situation extraordinaire, telles une guerre ou une catastrophe naturelle.95
 5 Le Conseil fédéral peut fixer un forfait sur la base des frais probables.
 6 Des sûretés peuvent être exigées.
 
-Art. 9495
-Art. 9596
+Art. 9496
+Art. 9597
 
 Autres entreprises de transport
 
@@ -2914,12 +2913,12 @@ mesure serait justifiée, mais qu’elle n’est pas adéquate, l’autorité
 compétente peut donner un simple avertissement à la personne concernée en lui
 adressant un avis comminatoire.
 
-93
 94
-
 95
 
 96
+
+97
 
 40
 
@@ -2940,7 +2939,7 @@ Etrangers. LF
 
 Art. 97
 
-Assistance administrative et communication de données97
+Assistance administrative et communication de données98
 
 1 Les autorités chargées de l’exécution de la présente loi s’assistent mutuellement
 
@@ -2979,11 +2978,11 @@ d’autres autorités fédérales ou aux autorités cantonales.
 2 Le Conseil fédéral règle l’entrée en Suisse, la sortie de Suisse, l’admission et le
 
 séjour des personnes bénéficiaires de privilèges, d’immunités et de facilités visées à
-l’art. 2, al. 2, de la loi du 22 juin 2007 sur l’Etat hôte98.99
+l’art. 2, al. 2, de la loi du 22 juin 2007 sur l’Etat hôte99.100
 3 Les cantons désignent les autorités compétentes pour les tâches qui leur sont attri-
 
 buées.
-Art. 98a100
+Art. 98a101
 
 Usage de la contrainte et de mesures policières par les autorités
 chargés de l’exécution
@@ -2991,20 +2990,19 @@ chargés de l’exécution
 Les personnes chargées de l’exécution de la présente loi peuvent, si leur mandat
 l’exige et dans la mesure où les intérêts à protéger le justifient, faire usage de la
 contrainte et de mesures policières. La loi du 20 mars 2008 sur l’usage de la
-contrainte101 est applicable.
+contrainte102 est applicable.
 
-97
+98
 
 Pour les données concernant le travail au noir, les art. 11 et 12 de LF du 17 juin 2005 sur
 le travail au noir sont applicables (RS 822.41).
-98
-RS 192.12
 99
-Nouvelle teneur selon l’art. 35 de la loi du 22 juin 2007 sur l’Etat hôte, en vigueur depuis
+RS 192.12
+100 Nouvelle teneur selon l’art. 35 de la loi du 22 juin 2007 sur l’Etat hôte, en vigueur depuis
 le 1er janv. 2007 (RO 2007 6637; FF 2006 7603).
-100 Introduit par le ch. 2 de l’annexe à la loi du 20 mars 2008 sur l’usage de la contrainte,
+101 Introduit par le ch. 2 de l’annexe à la loi du 20 mars 2008 sur l’usage de la contrainte,
 en vigueur depuis le 1er janv. 2009 ( RO 2008 5463; FF 2006 2429).
-101 RS 364
+102 RS 364
 
 41
 
@@ -3012,7 +3010,7 @@ en vigueur depuis le 1er janv. 2009 ( RO 2008 5463; FF 2006 2429).
 
 Droit de cité. Etablissement. Séjour
 
-Art. 98b102
+Art. 98b103
 
 Délégation à des tiers de tâches en matière de visas
 
@@ -3054,7 +3052,7 @@ de séjour ou d’établissement, ainsi que les décisions préalables des autor
 refuser son approbation ou limiter la portée de la décision cantonale.
 Art. 100
 
-Traités internationaux103
+Traités internationaux104
 
 1 Le
 
@@ -3065,9 +3063,9 @@ illégale et ses conséquences négatives.
 
 2 Le Conseil fédéral peut conclure avec des Etats étrangers ou des organisations
 
-internationales des accords sur:104
+internationales des accords sur:105
 
-102
+103
 
 a.
 
@@ -3081,10 +3079,10 @@ Introduit par l’art. 2 ch. 1 de l’AF du 11 déc. 2009 portant approbation et
 des échanges de notes entre la Suisse et l’UE concernant la reprise du règlement et de la
 décision relatifs au système d’information sur les visas (VIS), en vigueur depuis le
 1er janv. 2011 (RO 2010 2063 5761; FF 2009 3769).
-103 Nouvelle teneur selon le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le
+104 Nouvelle teneur selon le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le
 cadre de la mise en œuvre des accords d’association à Schengen et à Dublin), en vigueur
 depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
-104 Nouvelle teneur selon le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le
+105 Nouvelle teneur selon le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le
 cadre de la mise en œuvre des accords d’association à Schengen et à Dublin), en vigueur
 depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
 
@@ -3124,17 +3122,17 @@ le statut juridique des personnes mentionnées à l’art. 98, al. 2.
 
 les limites de ses compétences, accorder ou retirer le bénéfice de prestations ou
 d’avantages. Il tient compte des obligations de droit international de la Suisse ainsi
-que de l’ensemble des relations existant entre la Suisse et l’Etat concerné.105
+que de l’ensemble des relations existant entre la Suisse et l’Etat concerné.106
 4 Les départements compétents peuvent conclure avec des autorités étrangères ou
 
 des organisations internationales des arrangements sur l’application technique des
-accords visés à l’al. 2.106
+accords visés à l’al. 2.107
 5 Jusqu’à la conclusion d’un accord de réadmission au sens de l’al. 2, let. b, le Dé-
 
 partement fédéral de justice et police peut, en accord avec le Département fédéral
 des affaires étrangères, conclure avec les autorités étrangères compétentes des arrangements réglant les questions organisationnelles relatives au retour d’étrangers dans
-leur pays d’origine, à l’aide au retour, ainsi qu’à la réinsertion.107
-Art. 100a108
+leur pays d’origine, à l’aide au retour, ainsi qu’à la réinsertion.108
+Art. 100a109
 
 Recours aux services de conseillers en matière de documents
 
@@ -3151,18 +3149,18 @@ relevant de la puissance publique.
 
 recours aux services de conseillers en matière de documents.
 
-105
+106
 
 Nouvelle teneur selon le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le
 cadre de la mise en œuvre des accords d’association à Schengen et à Dublin), en vigueur
 depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
-106 Nouvelle teneur selon le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le
+107 Nouvelle teneur selon le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le
 cadre de la mise en œuvre des accords d’association à Schengen et à Dublin), en vigueur
 depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
-107 Introduit par le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le cadre de la
+108 Introduit par le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le cadre de la
 mise en œuvre des accords d’association à Schengen et à Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
-108 Introduit par le ch. I de la LF du 18 juin 2010 (Contrôle automatisé aux frontières,
+109 Introduit par le ch. I de la LF du 18 juin 2010 (Contrôle automatisé aux frontières,
 conseillers en matière de documents, système d’information MIDES), en vigueur depuis
 le 1er janv. 2011 (RO 2010 5755; FF 2009 8043).
 
@@ -3172,8 +3170,10 @@ le 1er janv. 2011 (RO 2010 5755; FF 2009 8043).
 
 Droit de cité. Etablissement. Séjour
 
-Chapitre 14 Protection des données
-Art. 101109
+Chapitre 14
+Protection des données, traitement des données et systèmes
+d’information110
+Art. 101111
 
 Traitement des données
 
@@ -3192,7 +3192,7 @@ afin d’établir son identité et en enregistrer les données lors de l’exame
 2 Le Conseil fédéral détermine quelles sont les données biométriques à relever et
 
 règle l’accès à ces dernières.
-Art. 102a110
+Art. 102a112
 
 Données biométriques pour titres de séjour
 
@@ -3208,26 +3208,18 @@ l’exige.
 3 Les autorités cantonales de migration peuvent utiliser les données enregistrées et
 
 conservées pour renouveler un titre de séjour.
-Art. 102b111
 
-Contrôle de l’identité du détenteur d’un titre de séjour biométrique
+110
 
-1 Les autorités suivantes sont autorisées à procéder à la lecture des données enregis-
-
-trées sur la puce du titre de séjour pour vérifier l’identité du titulaire ou l’authenticité
-du document:
-
-109
-
-Nouvelle teneur selon le ch. I 1 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
+Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 11 déc. 2009 portant approbation et mise
+en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise du règlement
+et de la décision relatifs au système d’information sur les visas (VIS), en vigueur depuis le
+11 oct. 2011 (RO 2010 2063, 2011 4449; FF 2009 3769).
+111 Nouvelle teneur selon le ch. I 1 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
 l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
 sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2008 (RO 2006 5599;
 FF 2006 7351).
-110 Introduit par l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en œuvre
-de l’échange de notes entre la Suisse et la CE concernant l’introduction des
-données biométriques dans les titres de séjour pour étrangers, en vigueur depuis le
-24 janv. 2011 (RO 2011 175; FF 2010 51).
-111 Introduit par l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en œuvre
+112 Introduit par l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en œuvre
 de l’échange de notes entre la Suisse et la CE concernant l’introduction des
 données biométriques dans les titres de séjour pour étrangers, en vigueur depuis le
 24 janv. 2011 (RO 2011 175; FF 2010 51).
@@ -3238,6 +3230,14 @@ données biométriques dans les titres de séjour pour étrangers, en vigueur de
 
 Etrangers. LF
 
+Art. 102b113
+
+Contrôle de l’identité du détenteur d’un titre de séjour biométrique
+
+1 Les autorités suivantes sont autorisées à procéder à la lecture des données enregis-
+
+trées sur la puce du titre de séjour pour vérifier l’identité du titulaire ou l’authenticité
+du document:
 a.
 
 le Corps des gardes-frontière;
@@ -3261,7 +3261,7 @@ Surveillance de l’arrivée à l’aéroport
 1 L’arrivée des passagers à l’aéroport peut être surveillée par des moyens techniques
 
 de reconnaissance. Les autorités chargées du contrôle à la frontière (art. 7 et 9)
-utilisent les données recueillies dans les buts suivants:112
+utilisent les données recueillies dans les buts suivants:114
 a.
 
 établir quelle entreprise de transport aérien a transporté l’étranger qui ne
@@ -3276,7 +3276,7 @@ données enregistrées dans les systèmes de recherche.
 
 selon l’al. 1, elles constatent qu’un étranger représente une menace concrète pour la
 sécurité intérieure et extérieure de la Suisse. Elles sont autorisées à transmettre les
-données pertinentes.113
+données pertinentes.115
 3 Les données recueillies sont effacées dans les 30 jours. Le Conseil fédéral peut
 
 prévoir un délai plus long pour les données utilisées dans une procédure pendante
@@ -3285,19 +3285,16 @@ relevant du droit pénal, du droit des étrangers ou du droit d’asile.
 
 aéroport international des contributions à la couverture des frais de surveillance au
 sens de l’al. 1.
-5 Le Conseil fédéral détermine les spécificités indispensables à un système de recon-
 
-naissance des visages, fixe les détails de la procédure de surveillance et arrête les
-modalités de transmission des informations au SRC.114
+113
 
-112
-
-Nouvelle teneur de la phrase selon l’art. 127 ci-après, en vigueur depuis le 12 déc. 2008
+Introduit par l’art. 2 ch. 1 de l’AF du 18 juin 2010 portant approbation et mise en œuvre
+de l’échange de notes entre la Suisse et la CE concernant l’introduction des
+données biométriques dans les titres de séjour pour étrangers, en vigueur depuis le
+24 janv. 2011 (RO 2011 175; FF 2010 51).
+114 Nouvelle teneur de la phrase selon l’art. 127 ci-après, en vigueur depuis le 12 déc. 2008
 (RO 2008 5405 art. 2 let. a).
-113 Nouvelle teneur selon le ch. I 2 de l’O du 12 déc. 2008 sur l’adaptation des dispositions
-légales suite au transfert des unités de renseignements du Service d’analyse et de
-prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
-114 Nouvelle teneur selon le ch. I 2 de l’O du 12 déc. 2008 sur l’adaptation des dispositions
+115 Nouvelle teneur selon le ch. I 2 de l’O du 12 déc. 2008 sur l’adaptation des dispositions
 légales suite au transfert des unités de renseignements du Service d’analyse et de
 prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 
@@ -3307,7 +3304,11 @@ prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
 
 Droit de cité. Etablissement. Séjour
 
-Art. 103a115
+5 Le Conseil fédéral détermine les spécificités indispensables à un système de recon-
+
+naissance des visages, fixe les détails de la procédure de surveillance et arrête les
+modalités de transmission des informations au SRC.116
+Art. 103a117
 
 Contrôle automatisé à la frontière dans les aéroports
 
@@ -3324,8 +3325,8 @@ qui ont la nationalité suisse;
 b.
 
 qui peuvent faire valoir l’accord du 21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses Etats membres, d’autre
-part, sur la libre circulation des personnes116 ou la Convention du 4 janvier
-1960 instituant l’Association Européenne de Libre-Echange117.
+part, sur la libre circulation des personnes118 ou la Convention du 4 janvier
+1960 instituant l’Association Européenne de Libre-Echange119.
 
 3 La participation au contrôle automatisé requiert un passeport biométrique ou une
 
@@ -3349,7 +3350,25 @@ Conseil fédéral détermine la procédure d’enregistrement, les conditions de
 participation à la procédure de contrôle automatisé, l’organisation et la gestion du
 système d’information ainsi que le catalogue des données personnelles traitées dans
 le système d’information.
-Art. 104118
+
+116
+
+Nouvelle teneur selon le ch. I 2 de l’O du 12 déc. 2008 sur l’adaptation des dispositions
+légales suite au transfert des unités de renseignements du Service d’analyse et de
+prévention au DDPS, en vigueur depuis le 1er janv. 2009 (RO 2008 6261).
+117 Introduit par le ch. I de la LF du 18 juin 2010 (Contrôle automatisé aux frontières,
+conseillers en matière de documents, système d’information MIDES), en vigueur depuis
+le 1er janv. 2011 (RO 2010 5755; FF 2009 8043).
+118 RS 0.142.112.681
+119 RS 0.632.31
+
+46
+
+142.20
+
+Etrangers. LF
+
+Art. 104120
 
 Obligation des entreprises de transport aérien de communiquer
 des données personnelles
@@ -3359,27 +3378,10 @@ des données personnelles
 l’entrée et le transit illégaux d’étrangers, l’office définit, après consultation des entreprises de transport aérien, les vols pour lesquels celles-ci sont tenues de communiquer,
 dès que l’enregistrement est terminé, les données personnelles relatives aux passagers.
 L’office désigne l’organe auquel les données doivent être transmises.
-115
-
-Introduit par le ch. I de la LF du 18 juin 2010 (Contrôle automatisé aux frontières,
-conseillers en matière de documents, système d’information MIDES), en vigueur depuis
-le 1er janv. 2011 (RO 2010 5755; FF 2009 8043).
-116 RS 0.142.112.681
-117 RS 0.632.31
-118 Nouvelle teneur selon le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le
-cadre de la mise en œuvre des accords d’association à Schengen et à Dublin), en vigueur
-depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
-
-46
-
-142.20
-
-Etrangers. LF
-
 2 Les catégories de données suivantes doivent être communiquées:
 
-a.119 l’identité (nom, prénoms, sexe, date de naissance, nationalité);
-b.120 le numéro, l’Etat émetteur et le type du document de voyage utilisé;
+a.121 l’identité (nom, prénoms, sexe, date de naissance, nationalité);
+b.122 le numéro, l’Etat émetteur et le type du document de voyage utilisé;
 c.
 
 l’aéroport de destination en Suisse;
@@ -3418,6 +3420,25 @@ responsables du contrôle aux frontières dans les aéroports. Il efface ces don
 les 24 heures qui suivent leur réception, à moins qu’elles ne soient directement
 nécessaires à l’exécution d’une procédure relevant du droit des étrangers, du droit de
 l’asile, du droit pénal ou, sous forme anonyme, à des fins statistiques.
+
+120
+
+Nouvelle teneur selon le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le
+cadre de la mise en œuvre des accords d’association à Schengen et à Dublin), en vigueur
+depuis le 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
+121 Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 portant sur l’adaptation de
+dispositions relatives à la saisie de données dans le domaine migratoire, en vigueur depuis
+le 24 janv. 2011 (RO 2011 95; FF 2010 51).
+122 Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 portant sur l’adaptation de
+dispositions relatives à la saisie de données dans le domaine migratoire, en vigueur depuis
+le 24 janv. 2011 (RO 2011 95; FF 2010 51).
+
+47
+
+142.20
+
+Droit de cité. Etablissement. Séjour
+
 Art. 105
 
 Communication de données personnelles à l’étranger
@@ -3440,21 +3461,6 @@ connue dans l’Etat d’origine ou de provenance);
 b.
 
 des indications relatives au passeport ou à d’autres pièces d’identité;
-
-119
-
-Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 portant sur l’adaptation de
-dispositions relatives à la saisie de données dans le domaine migratoire, en vigueur depuis
-le 24 janv. 2011 (RO 2011 95; FF 2010 51).
-120 Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 portant sur l’adaptation de
-dispositions relatives à la saisie de données dans le domaine migratoire, en vigueur depuis
-le 24 janv. 2011 (RO 2011 95; FF 2010 51).
-
-47
-
-142.20
-
-Droit de cité. Etablissement. Séjour
 
 c.
 
@@ -3490,6 +3496,9 @@ ou de provenance
 L’autorité chargée d’organiser le départ n’est autorisée à communiquer les données
 personnelles suivantes à l’autorité compétente de l’Etat d’origine ou de provenance
 en vue de l’exécution du renvoi ou de l’expulsion dans cet Etat que si cette démarche ne constitue pas une menace pour l’étranger et ses proches:
+
+48
+
 a.
 
 l’identité de l’étranger et, si nécessaire, de ses proches (nom, prénom, noms
@@ -3518,6 +3527,10 @@ f.
 les données nécessaires pour assurer l’entrée dans l’Etat de destination et la
 sécurité des agents d’escorte.
 
+142.20
+
+Etrangers. LF
+
 Art. 107
 
 Communication de données personnelles dans le cadre des accords
@@ -3529,9 +3542,6 @@ personnelles nécessaires à des Etats qui ne garantissent pas une protection de
 2 Peuvent être communiquées à l’autre Etat contractant, en vue de la réadmission
 
 d’un de ses propres ressortissants, les données suivantes:
-
-48
-
 a.
 
 l’identité de l’étranger et, si nécessaire, de ses proches (nom, prénom, noms
@@ -3545,10 +3555,6 @@ des indications relatives au passeport ou à d’autres pièces d’identité;
 c.
 
 des données biométriques;
-
-142.20
-
-Etrangers. LF
 
 d.
 
@@ -3570,7 +3576,7 @@ des indications sur des procédures pénales pour autant que, dans le cas
 d’espèce, la procédure de réadmission et le maintien de la sécurité et de
 l’ordre publics dans l’Etat d’origine l’exigent et qu’il n’en découle aucun
 danger pour la personne concernée; l’art. 2 de la loi du 20 mars 1981 sur
-l’entraide pénale internationale121 est applicable par analogie.
+l’entraide pénale internationale123 est applicable par analogie.
 
 3 Les données suivantes peuvent être communiquées à l’autre Etat contractant en vue
 
@@ -3590,8 +3596,169 @@ des indications sur les autorisations et les visas accordés.
 4 L’accord de réadmission ou de transit doit mentionner le but de l’utilisation des
 
 données, les mesures de sécurité à prendre le cas échéant et les autorités compétentes.
-Art. 108 et 109122
-Art. 110123
+
+123
+
+RS 351.1
+
+49
+
+142.20
+
+Droit de cité. Etablissement. Séjour
+
+Art. 108 et 109124
+Art. 109a125
+
+Consultation des données du système central d’information
+sur les visas
+
+1 Le système central d’information sur les visas (C-VIS) contient les données relati-
+
+ves aux visas recueillies par tous les Etats dans lesquels le règlement (CE)
+no 767/2008126 est en vigueur.
+2 Les autorités suivantes ont accès en ligne aux données du C-VIS:
+
+a.
+
+l’office, les représentations suisses à l’étranger et les missions, les autorités
+cantonales migratoires compétentes en matière de visas, le Secrétariat d’Etat
+et la Direction politique du DFAE ainsi que le Corps des gardes-frontière et
+les postes frontière des polices cantonales: dans le cadre de la procédure
+d’octroi de visas;
+
+b.
+
+l’office: afin de déterminer l’Etat responsable de l’examen d’une demande
+d’asile en application du règlement (CE) no 343/2003127 et dans le cadre de
+l’examen d’une demande d’asile lorsque la Suisse est compétente pour traiter la demande;
+
+c.
+
+le Corps des gardes-frontière et les autorités cantonales de police chargées
+du contrôle aux frontières extérieures à Schengen: afin de mener les contrôles aux points de passage aux frontières extérieures et sur le territoire suisse;
+
+d.
+
+le Corps des gardes-frontière et les autorités cantonales de police procédant à
+des contrôles d’identité: afin d’identifier toute personne qui ne remplit pas
+ou plus les conditions d’entrée ou de séjour sur le territoire suisse.
+
+3 Les autorités suivantes peuvent demander au point d’accès central visé à l’al. 4
+
+certaines données du C-VIS au sens de la décision 2008/633/JAI128 dans le but de
+prévenir et de détecter les infractions terroristes ou d’autres infractions pénales
+graves, et d’investiguer en la matière:
+
+124
+125
+
+Voir art. 126 al. 6 ci-après.
+Introduit par l’art. 2 ch. 1 de l’AF du 11 déc. 2009 portant approbation et mise en œuvre
+des échanges de notes entre la Suisse et l’UE concernant la reprise du règlement et de la
+décision relatifs au système d’information sur les visas (VIS), en vigueur depuis le
+11 oct. 2011 (RO 2010 2063, 2011 4449; FF 2009 3769).
+126 Règlement (CE) no 767/2008 du Parlement européen et du Conseil du 9 juillet 2008
+concernant le système d’information sur les visas (VIS) et l’échange de données entre les
+Etats membres sur les visas de court séjour (règlement VIS); JO L 218 du 13.8.2008,
+p. 60.
+127 Règlement (CE) no 343/2003 du Conseil du 18 fév. 2003 établissant les critères et mécanismes de détermination de l’Etat membre responsable de l’examen d’une demande
+d’asile présentée dans l’un des Etats membres par un ressortissant d’un pays tiers;
+JO L 50 du 25.2.2003, p. 1.
+128 Décision 2008/633/JAI du Conseil du 23 juin 2008 concernant l’accès en consultation au
+système d’information sur les visas (VIS) par les autorités désignées des Etats membres et
+par l’Office européen de police (Europol) aux fins de la prévention et de la détection des
+infractions terroristes et des autres infractions pénales graves, ainsi qu’aux fins des
+enquêtes en la matière (décision du Conseil); JO L 218 du 13.8.2008, p. 129.
+
+50
+
+142.20
+
+Etrangers. LF
+
+a.
+
+fedpol;
+
+b.
+
+le SRC;
+
+c.
+
+le Ministère public de la Confédération;
+
+d.
+
+les autorités cantonales de police et de poursuite pénale, de même que les
+autorités de police des villes de Zurich, de Winterthour, de Lausanne, de
+Chiasso et de Lugano.
+
+4 La centrale d’engagement de fedpol constitue le point d’accès central au sens de
+
+l’art. 3, al. 3, de la décision 2008/633/JAI.
+Art. 109b129
+Art. 109c130
+
+Dispositions d’exécution relatives au C-VIS
+
+Le Conseil fédéral:
+a.
+
+désigne pour chacune des autorités visées à l’art. 109a, al. 2 et 3, les unités
+auxquelles incombent les tâches mentionnées;
+
+b.
+
+règle la procédure d’obtention des données du C-VIS par les autorités mentionnées à l’art. 109a, al. 3;
+
+c.
+
+précise les données du C-VIS auxquelles les autorités ont accès;
+
+d.
+
+règle la procédure d’échange d’informations au sens de l’art. 109d;
+
+e.
+
+établit le catalogue des infractions pénales au sens de l’art. 109a, al. 3.
+
+Art. 109d131
+
+Echange d’informations avec les Etats membres de l’UE
+pour lesquels le règlement (CE) no 767/2008 n’est pas encore
+entré en vigueur
+
+Tout Etat membre de l’Union européenne dans lequel le règlement (CE)
+no 767/2008132 n’est pas encore en vigueur peut adresser des demandes
+d’information aux autorités visées à l’art. 109a, al. 3.
+
+129
+130
+
+Pas encore en vigueur.
+Introduit par l’art. 2 ch. 1 de l’AF du 11 déc. 2009 portant approbation et mise en œuvre
+des échanges de notes entre la Suisse et l’UE concernant la reprise du règlement et de la
+décision relatifs au système d’information sur les visas (VIS), en vigueur depuis le
+11 oct. 2011 (RO 2010 2063, 2011 4449; FF 2009 3769).
+131 Introduit par l’art. 2 ch. 1 de l’AF du 11 déc. 2009 portant approbation et mise en œuvre
+des échanges de notes entre la Suisse et l’UE concernant la reprise du règlement et de la
+décision relatifs au système d’information sur les visas (VIS), en vigueur depuis le
+11 oct. 2011 (RO 2010 2063, 2011 4449; FF 2009 3769).
+132 Règlement (CE) no 767/2008 du Parlement européen et du Conseil du 9 juillet 2008
+concernant le système d’information sur les visas (VIS) et l’échange de données entre les
+Etats membres sur les visas de court séjour (règlement VIS); JO L 218 du 13.8.2008,
+p. 60.
+
+51
+
+142.20
+
+Droit de cité. Etablissement. Séjour
+
+Art. 110133
 
 Système de gestion des dossiers personnels et de la documentation
 
@@ -3602,32 +3769,10 @@ Systèmes d’information sur les documents de voyage
 
 1 L’office exploite un système d’information en vue de l’établissement des docu-
 
-ments de voyage suisses et des autorisations de retour pour étrangers (ISR).124
+ments de voyage suisses et des autorisations de retour pour étrangers (ISR).134
+2 Ce système contient les données suivantes:135
 
-121
-122
-123
-
-RS 351.1
-Voir art. 126 al. 6 ci-après.
-Nouvelle teneur selon le ch. I 1 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
-l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
-sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2008 (RO 2006 5599;
-FF 2006 7351).
-124 Nouvelle teneur selon l’art. 2 ch. 2 de l’AF du 13 juin 2008 portant approbation et mise en
-œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la
-reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er oct. 2011 (RO 2009 5521, 2011 4033;
-FF 2007 4893).
-
-49
-
-142.20
-
-Droit de cité. Etablissement. Séjour
-
-2 Ce système contient les données suivantes:125
-
-a.126 nom, prénoms, sexe, date et lieu de naissance, nationalité, adresse, taille,
+a.136 nom, prénoms, sexe, date et lieu de naissance, nationalité, adresse, taille,
 photographie, empreintes digitales, noms – de naissance et d’alliance – et
 prénoms des parents, signature, numéro du dossier et numéro personnel;
 b.
@@ -3656,15 +3801,38 @@ les données relatives aux documents perdus.
 3 Pour vérifier si l’étranger fait l’objet d’un signalement en raison d’un crime ou
 
 d’un délit, une recherche est automatiquement lancée dans le système RIPOL.
+
+133
+
+Nouvelle teneur selon le ch. I 1 de l’O de l’Ass. féd. du 20 déc. 2006 concernant
+l’adaptation d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi
+sur le Tribunal administratif fédéral, en vigueur depuis le 1er janv. 2008 (RO 2006 5599;
+FF 2006 7351).
+134 Nouvelle teneur selon l’art. 2 ch. 2 de l’AF du 13 juin 2008 portant approbation et mise en
+œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la
+reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er oct. 2011 (RO 2009 5521, 2011 4033;
+FF 2007 4893).
+135 Nouvelle teneur selon l’art. 2 ch. 2 de l’AF du 13 juin 2008 portant approbation et mise en
+œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la
+reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er oct. 2011 (RO 2009 5521, 2011 4033;
+FF 2007 4893).
+136 Nouvelle teneur selon l’art. 2 ch. 2 de l’AF du 13 juin 2008 portant approbation et mise en
+œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la
+reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er oct. 2011 (RO 2009 5521, 2011 4033;
+FF 2007 4893).
+
+52
+
+142.20
+
+Etrangers. LF
+
 4 Les collaborateurs de l’office chargés d’établir les documents de voyage suisses et
 
-les autorisations de retour traitent les données saisies en vertu de l’al. 2.127
+les autorisations de retour traitent les données saisies en vertu de l’al. 2.137
 5 Dans la mesure où l’accomplissement de leurs tâches l’exige, l’office peut accorder
 
 aux autorités et aux services mentionnés ci-après l’accès en ligne aux données saisies en vertu de l’al. 2:
-
-125
-
 a.
 
 le centre chargé de produire les documents de voyage;
@@ -3673,34 +3841,15 @@ b.
 
 les postes-frontière des autorités cantonales de police et le Corps des gardesfrontière, pour le contrôle des personnes;
 
-Nouvelle teneur selon l’art. 2 ch. 2 de l’AF du 13 juin 2008 portant approbation et mise en
-œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la
-reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er oct. 2011 (RO 2009 5521, 2011 4033;
-FF 2007 4893).
-126 Nouvelle teneur selon l’art. 2 ch. 2 de l’AF du 13 juin 2008 portant approbation et mise en
-œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la
-reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er oct. 2011 (RO 2009 5521, 2011 4033;
-FF 2007 4893).
-127 Nouvelle teneur selon l’art. 2 ch. 2 de l’AF du 13 juin 2008 portant approbation et mise en
-œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la
-reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er oct. 2011 (RO 2009 5521, 2011 4033;
-FF 2007 4893).
-
-50
-
-142.20
-
-Etrangers. LF
-
 c.
 
 les services de police désignés par les cantons, pour les vérifications
 d’identité et l’enregistrement des déclarations de perte de documents de
-voyage.128
+voyage.138
 
 6 Le Conseil fédéral édicte les dispositions d’exécution.
 
-Chapitre 14bis 129
+Chapitre 14bis 139
 Protection des données dans le cadre des accords d’association
 à Schengen
 Art. 111a
@@ -3726,6 +3875,25 @@ a.
 la représentation diplomatique ou consulaire auprès de laquelle la demande
 de visa a été introduite;
 
+137
+
+Nouvelle teneur selon l’art. 2 ch. 2 de l’AF du 13 juin 2008 portant approbation et mise en
+œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la
+reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er oct. 2011 (RO 2009 5521, 2011 4033;
+FF 2007 4893).
+138 Nouvelle teneur selon l’art. 2 ch. 2 de l’AF du 13 juin 2008 portant approbation et mise en
+œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la
+reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er oct. 2011 (RO 2009 5521, 2011 4033;
+FF 2007 4893).
+139 Introduit par l’art. 127 ci-après, en vigueur depuis le 12 déc. 2008 (RO 2008 5405 art. 2
+let. a).
+
+53
+
+142.20
+
+Droit de cité. Etablissement. Séjour
+
 b.
 
 l’identité de la personne concernée (nom, prénoms, date et lieu de naissance,
@@ -3746,22 +3914,6 @@ l’accomplissement des tâches relevant de la coopération consulaire au niveau
 notamment des informations sur l’utilisation de documents faux ou falsifiés et les
 filières d’immigration clandestine, ainsi que les catégories de données mentionnées à
 l’al. 2.
-
-128
-
-Nouvelle teneur selon l’art. 2 ch. 2 de l’AF du 13 juin 2008 portant approbation et mise en
-œuvre de l’échange de notes entre la Suisse et la Communauté européenne concernant la
-reprise du Règlement (CE) no 2252/2004 relatif aux passeports biométriques et aux documents de voyage, en vigueur depuis le 1er oct. 2011 (RO 2009 5521, 2011 4033;
-FF 2007 4893).
-129 Introduit par l’art. 127 ci-après, en vigueur depuis le 12 déc. 2008 (RO 2008 5405 art. 2
-let. a).
-
-51
-
-142.20
-
-Droit de cité. Etablissement. Séjour
-
 4 Le Conseil fédéral peut adapter les catégories de données personnelles mention-
 
 nées à l’al. 2 en fonction du développement de l’acquis de Schengen. Il consulte le
@@ -3777,7 +3929,7 @@ diligence visé à l’art. 92 et à la prise en charge de passagers au sens de 
 2 A ce titre, elles peuvent communiquer et recevoir notamment les données person-
 
 nelles visées à l’art. 111b, al. 2, let. b à d.
-3 Les art. 111a, 111d et 111f sont applicables par analogie.130
+3 Les art. 111a, 111d et 111f sont applicables par analogie.140
 
 Art. 111d
 
@@ -3789,6 +3941,11 @@ n’assure pas un niveau adéquat de protection des données.
 2 Des données personnelles peuvent être communiquées à un Etat tiers en dépit de
 
 l’absence d’un niveau adéquat de protection des données dans les cas suivants:
+
+140
+
+54
+
 a.
 
 la personne concernée a indubitablement donné son consentement; s’il s’agit
@@ -3804,17 +3961,6 @@ c.
 
 la communication est indispensable à la sauvegarde d’un intérêt public prépondérant ou à la constatation, à l’exercice ou à la défense d’un droit en justice.
 
-3 Des données personnelles peuvent être communiquées en dehors des cas visés à
-
-l’al. 2 lorsque des garanties suffisantes permettent d’assurer, dans des cas particuliers, une protection adéquate de la personne concernée.
-4 Le Conseil fédéral fixe l’étendue des garanties à fournir et les modalités selon
-
-lesquelles elles doivent être fournies.
-
-130
-
-52
-
 Nouvelle teneur selon le ch. 1 de la LF du 19 mars 2010 portant mise en œuvre de la
 décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel
 traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
@@ -3823,17 +3969,23 @@ traitées dans le cadre de la coopération policière et judiciaire en matière 
 
 Etrangers. LF
 
-Art. 111e131
+3 Des données personnelles peuvent être communiquées en dehors des cas visés à
+
+l’al. 2 lorsque des garanties suffisantes permettent d’assurer, dans des cas particuliers, une protection adéquate de la personne concernée.
+4 Le Conseil fédéral fixe l’étendue des garanties à fournir et les modalités selon
+
+lesquelles elles doivent être fournies.
+Art. 111e141
 Art. 111f
 
 Droit d’accès
 
 Le droit d’accès est régi par les dispositions fédérales ou cantonales de protection
-des données.132 En outre, le maître du fichier fournit les informations dont il dispose
+des données.142 En outre, le maître du fichier fournit les informations dont il dispose
 concernant l’origine des données.
-Art. 111g et 111h133
+Art. 111g et 111h143
 
-Chapitre 14ter 134
+Chapitre 14ter 144
 
 Eurodac
 
@@ -3865,35 +4017,34 @@ e.
 
 la date à laquelle les données ont été transmises à l’unité centrale.
 
+141
+
+Abrogé par le ch. 1 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
+2008/977/JAI relative à la protection des données à caractère personnel traitées dans le
+cadre de la coopération policière et judiciaire en matière pénale, avec effet au
+1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
+142 Nouvelle teneur selon le ch. 1 de la LF du 19 mars 2010 portant mise en œuvre de la
+décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel
+traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
+143 Abrogés par le ch. 1 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
+2008/977/JAI relative à la protection des données à caractère personnel traitées dans le
+cadre de la coopération policière et judiciaire en matière pénale, avec effet au
+1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
+144 Introduit par l’art. 127 ci-après, en vigueur depuis le 12 déc. 2008 (RO 2008 5405 art. 2
+let. a).
+
+55
+
+142.20
+
+Droit de cité. Etablissement. Séjour
+
 3 Les postes frontière, les autorités cantonales et communales de police et celles
 
 compétentes dans le domaine des étrangers peuvent relever les empreintes digitales
 de tous les doigts des étrangers de plus de 14 ans qui séjournent illégalement en
 Suisse afin de contrôler s’ils ont déjà déposé une demande d’asile dans un autre Etat
 lié par un des accords d’association à Dublin.
-
-131
-
-Abrogé par le ch. 1 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
-2008/977/JAI relative à la protection des données à caractère personnel traitées dans le
-cadre de la coopération policière et judiciaire en matière pénale, avec effet au
-1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
-132 Nouvelle teneur selon le ch. 1 de la LF du 19 mars 2010 portant mise en œuvre de la
-décision-cadre 2008/977/JAI relative à la protection des données à caractère personnel
-traitées dans le cadre de la coopération policière et judiciaire en matière pénale, en vigueur depuis le 1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
-133 Abrogés par le ch. 1 de la LF du 19 mars 2010 portant mise en œuvre de la décision-cadre
-2008/977/JAI relative à la protection des données à caractère personnel traitées dans le
-cadre de la coopération policière et judiciaire en matière pénale, avec effet au
-1er déc. 2010 (RO 2010 3387 3418; FF 2009 6091).
-134 Introduit par l’art. 127 ci-après, en vigueur depuis le 12 déc. 2008 (RO 2008 5405 art. 2
-let. a).
-
-53
-
-142.20
-
-Droit de cité. Etablissement. Séjour
-
 4 Les données relevées conformément aux al. 2 et 3 sont communiquées à l’office en
 
 vue de leur transmission à l’unité centrale.
@@ -3915,12 +4066,12 @@ c.
 
 a acquis la nationalité d’un Etat lié par un des accords d’association à Dublin.
 
-6 Les art. 102b à 102g LAsi135 sont applicables aux procédures définies aux al. 1 à 5.
+6 Les art. 102b à 102g LAsi145 sont applicables aux procédures définies aux al. 1 à 5.
 
 Chapitre 15 Voies de droit
 Art. 112
 
-…136
+…146
 
 1 La procédure des autorités fédérales est régie par les dispositions générales sur la
 
@@ -3928,7 +4079,25 @@ procédure fédérale.
 2 Les dispositions sur la suspension des délais ne sont pas applicables aux procédu-
 
 res prévues aux art. 65 et 76, al. 1, let. b, ch. 5.
-Art. 113 et 114 137
+Art. 113 et 114 147
+
+145
+146
+
+RS 142.31
+Abrogé par le ch. I 1 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation d’actes
+législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le Tribunal
+administratif fédéral, avec effet au 1er janv. 2008 (RO 2006 5599; FF 2006 7351).
+147 Abrogés par le ch. I 1 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation
+d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le
+Tribunal administratif fédéral, avec effet au 1er janv. 2008 (RO 2006 5599;
+FF 2006 7351).
+
+56
+
+142.20
+
+Etrangers. LF
 
 Chapitre 16 Dispositions pénales et sanctions administratives
 Art. 115
@@ -3941,25 +4110,7 @@ autorisation
 quiconque:
 a.
 
-135
-136
-
 contrevient aux dispositions sur l’entrée en Suisse (art. 5);
-
-RS 142.31
-Abrogé par le ch. I 1 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation d’actes
-législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le Tribunal
-administratif fédéral, avec effet au 1er janv. 2008 (RO 2006 5599; FF 2006 7351).
-137 Abrogés par le ch. I 1 de l’O de l’Ass. féd. du 20 déc. 2006 concernant l’adaptation
-d’actes législatifs aux dispositions de la loi sur le Tribunal fédéral et de la loi sur le
-Tribunal administratif fédéral, avec effet au 1er janv. 2008 (RO 2006 5599;
-FF 2006 7351).
-
-54
-
-142.20
-
-Etrangers. LF
 
 b.
 
@@ -3997,7 +4148,7 @@ a.
 en Suisse ou à l’étranger, facilite l’entrée, la sortie ou le séjour illégal d’un
 étranger ou participe à des préparatifs dans ce but;
 
-abis.138facilite, depuis la Suisse, l’entrée, le transit, la sortie ou le séjour illégal
+abis.148facilite, depuis la Suisse, l’entrée, le transit, la sortie ou le séjour illégal
 d’un étranger dans un Etat Schengen ou participe à des préparatifs dans ce
 but;
 b.
@@ -4012,9 +4163,22 @@ de transit d’un aéroport suisse, en violation des dispositions sur l’entré
 le pays applicables dans cet Etat.
 
 2 Dans les cas de peu de gravité, la peine peut consister en une simple amende.
+
+148
+
+Introduite par le ch. I de la LF du 18 juin 2010 (Contrôle automatisé aux frontières,
+conseillers en matière de documents, système d’information MIDES), en vigueur depuis
+le 1er janv. 2011 (RO 2010 5755; FF 2009 8043).
+
+57
+
+142.20
+
+Droit de cité. Etablissement. Séjour
+
 3 La peine encourue est une peine privative de liberté de cinq ans au plus additionnée
 
-d’une peine pécuniaire ou une peine pécuniaire si:139
+d’une peine pécuniaire ou une peine pécuniaire si:149
 a.
 
 l’auteur agit pour se procurer ou procurer à un tiers un enrichissement illégitime;
@@ -4023,20 +4187,6 @@ b.
 
 l’auteur agit dans le cadre d’un groupe ou d’une association de personnes,
 formé dans le but de commettre de tels actes de manière suivie.
-
-138
-
-Introduite par le ch. I de la LF du 18 juin 2010 (Contrôle automatisé aux frontières,
-conseillers en matière de documents, système d’information MIDES), en vigueur depuis
-le
-1er janv. 2011 (RO 2010 5755; FF 2009 8043).
-139 RO 2009 3541
-
-55
-
-142.20
-
-Droit de cité. Etablissement. Séjour
 
 Art. 117
 
@@ -4072,7 +4222,13 @@ facilite ou le rend possible, est puni d’une peine privative de liberté de tr
 plus ou d’une peine pécuniaire.
 3 La peine encourue est une peine privative de liberté de cinq ans au plus additionnée
 
-d’une peine pécuniaire ou une peine pécuniaire si: 140
+d’une peine pécuniaire ou une peine pécuniaire si: 150
+
+149
+150
+
+58
+
 a.
 
 l’auteur agit pour se procurer ou procurer à un tiers un enrichissement illégitime;
@@ -4081,6 +4237,13 @@ b.
 
 l’auteur agit dans le cadre d’un groupe ou d’une association de personnes,
 formé dans le but de commettre de tels actes de manière suivie.
+
+RO 2009 3541
+RO 2009 3541
+
+142.20
+
+Etrangers. LF
 
 Art. 119
 
@@ -4094,11 +4257,6 @@ liberté de trois ans au plus ou d’une peine pécuniaire.
 2 Le juge peut renoncer à poursuivre l’étranger, à le renvoyer devant le tribunal ou à
 
 lui infliger une peine:
-
-140
-
-56
-
 a.
 
 si le renvoi ou l’expulsion peut être exécuté immédiatement;
@@ -4107,12 +4265,6 @@ b.
 
 s’il a été placé en détention en phase préparatoire ou en vue du renvoi ou de
 l’expulsion.
-
-RO 2009 3541
-
-142.20
-
-Etrangers. LF
 
 Art. 120
 
@@ -4145,7 +4297,7 @@ ne collabore pas à l’obtention de documents de voyage (art. 90, al. 1, let. c
 2 Le Conseil fédéral peut prévoir une amende de 5000 francs au plus pour les infrac-
 
 tions aux dispositions d’exécution de la présente loi.
-Art. 120a141
+Art. 120a151
 
 Violation du devoir de diligence des entreprises de transport
 
@@ -4171,34 +4323,30 @@ l’entreprise de transport a été contrainte de transporter une personne;
 d.
 
 l’entrée en Suisse de la personne transportée a été autorisée conformément à
-l’art. 22 LAsi142;
+l’art. 22 LAsi152;
 
-e.
-
-le Conseil fédéral a prévu d’autres exceptions, notamment en cas de guerre
-ou de catastrophe naturelle.
-
-3 Dans les cas de peu de gravité, il est possible de renoncer à infliger une amende.143
-4 S’il existe un accord de collaboration au sens de l’art. 92, al. 3, il en est tenu comp-
-
-te pour fixer le montant de l’amende.
-
-141
+151
 
 Introduit par le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le cadre de la
 mise en œuvre des accords d’association à Schengen et à Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
-142 RS 142.31
-143 Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 portant sur l’adaptation de
-dispositions relatives à la saisie de données dans le domaine migratoire, en vigueur depuis
-le 24 janv. 2011 (RO 2011 95; FF 2010 51).
+152 RS 142.31
 
-57
+59
 
 142.20
-Art. 120b144
+e.
 
 Droit de cité. Etablissement. Séjour
+
+le Conseil fédéral a prévu d’autres exceptions, notamment en cas de guerre
+ou de catastrophe naturelle.
+
+3 Dans les cas de peu de gravité, il est possible de renoncer à infliger une amende.153
+4 S’il existe un accord de collaboration au sens de l’art. 92, al. 3, il en est tenu comp-
+
+te pour fixer le montant de l’amende.
+Art. 120b154
 
 Violation de l’obligation des entreprises de transport aérien
 de communiquer des données personnelles
@@ -4216,60 +4364,56 @@ violation de l’obligation d’annonce.
 4 S’il existe un accord de collaboration au sens de l’art. 92, al. 3, il en est tenu comp-
 
 te pour fixer le montant de l’amende.
-Art. 120c145
+Art. 120c155
 
 Dispositions communes relatives aux sanctions prises à l’encontre
 des entreprises de transport
 
 1 La violation du devoir de diligence (art. 120a) ou de l’obligation d’annonce
 (art. 120b) est également poursuivie si elle est commise à l’étranger. L’art. 6, al. 3
-et 4, du code pénal146 est applicable par analogie.
+et 4, du code pénal156 est applicable par analogie.
 2 La représentation de l’entreprise de transport est régie par l’art. 102a du code
 
 pénal.
 3 La poursuite pénale se prescrit par sept ans, la peine par cinq ans.
 
-Art. 120d147
+153
 
-Poursuite pénale
-
-1 La poursuite et le jugement des infractions prévues aux art. 115 à 120 relèvent de
-
-la compétence des cantons. Lorsqu’une infraction a été commise dans plusieurs
-cantons, le canton compétent pour exercer les poursuites est le premier qui les a
-engagées.
-2 L’office est compétent, en première instance, pour la poursuite et le jugement des
-
-infractions prévues aux art. 120a et 120b. La loi fédérale du 22 mars 1974 sur le
-droit pénal administratif148 est applicable sauf dispositions contraires de la présente
-loi.
-
-144
-
-145
-
-146
-147
-
-148
-
-58
-
-Introduit par le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le cadre de la
+Nouvelle teneur selon le ch. I 1 de la LF du 18 juin 2010 portant sur l’adaptation de
+dispositions relatives à la saisie de données dans le domaine migratoire, en vigueur depuis
+le 24 janv. 2011 (RO 2011 95; FF 2010 51).
+154 Introduit par le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le cadre de la
 mise en œuvre des accords d’association à Schengen et à Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
-Introduit par le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le cadre de la
+155 Introduit par le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le cadre de la
 mise en œuvre des accords d’association à Schengen et à Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
-RS 311.0
-Introduit par le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le cadre de la
-mise en œuvre des accords d’association à Schengen et à Dublin), en vigueur depuis le
-12 déc. 2008 (RO 2008 5407 5405 art. 2 let. c; FF 2007 7449).
-RS 313.0
+156 RS 311.0
+
+60
 
 142.20
 
 Etrangers. LF
+
+Art. 120d157
+
+Traitement illicite de données personnelles dans le C-VIS
+
+Est puni d’une amende quiconque traite des données personnelles du C-VIS dans un
+but autre que ceux prévus à l’art. 109a.
+Art. 120e158
+
+Poursuite pénale
+
+1 La poursuite et le jugement des infractions prévues aux art. 115 à 120 et 120d
+
+relèvent de la compétence des cantons. Lorsqu’une infraction a été commise dans
+plusieurs cantons, le canton compétent pour exercer les poursuites est le premier qui
+les a engagées.
+2 L’office est compétent, en première instance, pour la poursuite et le jugement des
+infractions prévues aux art. 120a et 120b. La loi fédérale du 22 mars 1974 sur le droit
+pénal administratif159 est applicable sauf dispositions contraires de la présente loi.
 
 Art. 121
 
@@ -4291,6 +4435,25 @@ peut rejeter entièrement ou partiellement ses demandes d’admission de travail
 travailleur étranger qui n’a pas été autorisé à exercer une activité lucrative,
 d’éventuels accidents ou maladies ou son voyage de retour sont à la charge de
 l’employeur qui l’a engagé ou en a eu l’intention.
+
+157
+
+Introduit par le ch. I de la LF du 13 juin 2008 (Compléments apportés dans le cadre de la
+mise en œuvre des accords d’association à Schengen et à Dublin) (RO 2008 5407;
+FF 2007 7449). Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 11 déc. 2009 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la
+reprise du règlement et de la décision relatifs au système d’information sur les visas
+(VIS), en vigueur depuis le 11 oct. 2011 (RO 2010 2063, 2011 4449; FF 2009 3769).
+158 Introduit par l’art. 2 ch. 1 de l’AF du 11 déc. 2009 portant approbation et mise en œuvre
+des échanges de notes entre la Suisse et l’UE concernant la reprise du règlement et de la
+décision relatifs au système d’information sur les visas (VIS), en vigueur depuis le
+11 oct. 2011 (RO 2010 2063, 2011 4449; FF 2009 3769).
+159 RS 313.0
+
+61
+
+142.20
+
+Droit de cité. Etablissement. Séjour
 
 Chapitre 17 Emoluments
 Art. 123
@@ -4318,13 +4481,7 @@ Art. 125
 Abrogation et modification du droit en vigueur
 
 L’abrogation et la modification du droit en vigueur sont réglées en annexe.
-
-59
-
-142.20
 Art. 126
-
-Droit de cité. Etablissement. Séjour
 
 Dispositions transitoires
 
@@ -4344,16 +4501,26 @@ avant son entrée en vigueur lorsqu’elles sont plus favorables à leur auteur.
 le 1er mars 1999.
 6 A l’entrée en vigueur de la loi fédérale du 20 juin 2003 sur le système d’informa-
 
-tion commun aux domaines des étrangers et de l’asile149, les art. 108 et 109 sont
+tion commun aux domaines des étrangers et de l’asile160, les art. 108 et 109 sont
 abrogés.
-Art. 126a150
 
-Dispositions transitoires relatives à la modification de la LAsi151
+160
+
+62
+
+RS 142.51
+
+Etrangers. LF
+
+Art. 126a161
+
+142.20
+Dispositions transitoires relatives à la modification de la LAsi162
 du 16 décembre 2005
 
 1 Si une raison de procéder à un décompte intermédiaire ou au décompte final en
 
-vertu de l’art. 87 LAsi dans sa version du 26 juin 1998152 apparaît avant l’entrée en
+vertu de l’art. 87 LAsi dans sa version du 26 juin 1998163 apparaît avant l’entrée en
 vigueur de la modification du 16 décembre 2005 de la loi sur l’asile, le décompte
 intermédiaire ou final et la liquidation du compte seront effectués selon l’ancien
 droit.
@@ -4374,22 +4541,6 @@ pendantes au moment de l’entrée en vigueur de la modification du 16 décembre
 vigueur de la modification du 16 décembre 2005 LAsi et de la présente loi seront
 soumises au nouveau droit. Toute admission provisoire prononcée en vertu de
 l’art. 44, al. 3, LAsi restera valable.
-
-149
-150
-
-RS 142.51
-Introduit par le ch. IV 2 de la L du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
-(RO 2006 4745, 2007 5573; FF 2002 6359).
-151 RS 142.31
-152 RO 1999 2262
-
-60
-
-142.20
-
-Etrangers. LF
-
 5 La Confédération verse aux cantons un forfait au sens des art. 88, al. 1 et 2, et 89
 
 LAsi pour chaque personne admise à titre provisoire avant l’entrée en vigueur de la
@@ -4402,20 +4553,42 @@ professionnelle. Le Conseil fédéral en fixe le montant.
 6 Les procédures pendantes en vertu de l’art. 20, al. 1, let. b, de la loi fédérale du
 
 26 mars 1931 sur le séjour et l’établissement des étrangers (LSEE) dans sa version
-du 19 décembre 2003153 au moment de l’entrée en vigueur de la modification du
+du 19 décembre 2003164 au moment de l’entrée en vigueur de la modification du
 16 décembre 2005 LAsi sont soumises au droit applicable jusque-là.
 7 La Confédération verse aux cantons une indemnité unique de 15 000 francs pour
 
 chaque personne dont la protection provisoire est levée par une décision exécutoire
 avant l’entrée en vigueur de la modification du 16 décembre 2005 LAsi, pour autant
 que cette personne n’ait pas encore quitté la Suisse.
+
+161
+
+Introduit par le ch. IV 2 de la L du 16 déc. 2005, en vigueur depuis le 1er janv. 2008
+(RO 2006 4745, 2007 5573; FF 2002 6359).
+162 RS 142.31
+163 RO 1999 2262
+164 RO 2004 1633
+
+63
+
+142.20
+Art. 126b165
+
+Droit de cité. Etablissement. Séjour
+
+Dispositions transitoires relatives à la modification
+du 11 décembre 2009
+
+Jusqu’à l’entrée en vigueur du système national d’information sur les visas, les
+art. 109c et 120d ont la teneur suivante:
+...166
 Art. 127
 
 Coordination avec les accords d’association à Schengen
 
 A l’entrée en vigueur des accords d’association à Schengen, les articles suivants de
 la présente loi sont modifiés comme suit:
-…154
+…167
 Art. 128
 
 Référendum et entrée en vigueur
@@ -4423,51 +4596,55 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:155 1er janvier 2008
-Les art. 92 à 95 et 127: 12 décembre 2008156
+Date de l’entrée en vigueur:168 1er janvier 2008
+Les art. 92 à 95 et 127: 12 décembre 2008169
 
-153
-154
-155
-156
+165
 
-RO 2004 1633
+166
+167
+168
+169
+
+64
+
+Introduit par l’art. 2 ch. 1 de l’AF du 11 déc. 2009 portant approbation et mise en œuvre
+des échanges de notes entre la Suisse et l’UE concernant la reprise du règlement et de la
+décision relatifs au système d’information sur les visas (VIS), en vigueur depuis le
+11 oct. 2011 (RO 2010 2063, 2011 4449; FF 2009 3769).
+Les modifications peuvent être consultées au RO 2010 2063.
 Les modifications peuvent être consultées au RO 2007 5437.
 ACF du 24 oct. 2007
 Art. 2 let. a de l’O du 26 nov. 2008 (RO 2008 5405)
 
-61
-
 142.20
 
-Droit de cité. Etablissement. Séjour
+Etrangers. LF
 
-Annexe 1157
+Annexe 1170
 (art. 2, al. 4, et 64a, al. 4)
 
 1. Accords d’association à Schengen
 Les accords d’association à Schengen comprennent les accords suivants:
 
-157
+170
 
-158
-159
-160
-161
-162
-
-62
+171
+172
+173
+174
+175
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de
-Schengen (AAS)158;
+Schengen (AAS)171;
 
 b.
 
 Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil
 de l’Union européenne et la Confédération suisse concernant les Comités qui
-assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs159;
+assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs172;
 
 c.
 
@@ -4475,12 +4652,12 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège160;
+d’asile introduite en Suisse, en Islande ou en Norvège173;
 
 d.
 
 Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties
-de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne161;
+de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne174;
 
 e.
 
@@ -4488,7 +4665,7 @@ Protocole du 28 février 2008 entre l’Union européenne, la Communauté europ�
 la Principauté du Liechtenstein à l’accord entre la Confédération suisse,
 l’Union européenne et la Communauté européenne sur l’association de la
 Confédération suisse à la mise en œuvre, à l’application et au développement
-de l’acquis de Schengen162.
+de l’acquis de Schengen175.
 
 Introduite par le ch. III al. 1 de la LF du 13 juin 2008 (Compléments apportés dans le
 cadre de la mise en œuvre des accords d’association à Schengen et à Dublin), en vigueur
@@ -4499,24 +4676,28 @@ RS 0.362.32
 RS 0.362.33
 RS 0.362.311
 
-Etrangers. LF
+65
 
 142.20
+
+Droit de cité. Etablissement. Séjour
 
 2. Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-163
-164
-165
-166
+176
+177
+178
+179
+
+66
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)163;
+Etat membre ou en Suisse (AAD)176;
 
 b.
 
@@ -4524,46 +4705,43 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège164;
+d’asile introduite en Suisse, en Islande ou en Norvège177;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse165;
+présentée dans un Etat membre ou en Suisse178;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
 responsable de l’examen d’une demande d’asile présentée dans un Etat
-Membre ou en Suisse166.
+Membre ou en Suisse179.
 
 RS 0.142.392.68
 RS 0.362.32
 RS 0.142.393.141
 RS 0.142.395.141
 
-63
+Etrangers. LF
 
 142.20
-
-Droit de cité. Etablissement. Séjour
-
-Annexe 2167
+Annexe 2180
 (art. 125)
 
 Abrogation et modification du droit en vigueur
 I
-La loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers168 est
+La loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers181 est
 abrogée.
 II
 Les lois mentionnées ci-après sont modifiées comme suit:
-…169
+…182
 
-167
-168
+180
+181
 
 Anciennement annexe.
 [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11
@@ -4571,6 +4749,12 @@ Anciennement annexe.
 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655
 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3
 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1]
-169 Les modifications peuvent être consultées au RO 2007 5437
+182 Les modifications peuvent être consultées au RO 2007 5437
 
-64
+67
+
+142.20
+
+68
+
+Droit de cité. Etablissement. Séjour
