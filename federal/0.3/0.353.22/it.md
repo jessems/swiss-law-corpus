@@ -4,8 +4,8 @@ sr: "0.353.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/303"
 title: "Convenzione internazionale del 9 dicembre 1999 per la repressione del finanziamento del terrorismo (con all.)"
 lang: "it"
-version: "2009-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20090925/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20090925-it-pdf-a.pdf"
+version: "2011-10-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/303/20111011/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-303-20111011-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 12 marzo 20032
 Strumento di ratifica depositato dalla Svizzera il 23 settembre 2003
 Entrata in vigore per la Svizzera il 23 ottobre 2003
 
-(Stato 25 settembre 2009)
+(Stato 11 ottobre 2011)
 
 Preambolo
 Gli Stati Parte della presente Convenzione,
@@ -725,7 +725,7 @@ RS 0.353.21
 
 Repressione del finanziamento del terrorismo
 
-Campo d’applicazione il 25 settembre 200813
+Campo d’applicazione l’11 ottobre 201113
 Stati partecipanti
 
 Ratifica
@@ -735,11 +735,12 @@ Afghanistan
 Albania
 Algeria*
 Andorra*
+Angola
 Antigua e Barbuda
 Arabia Saudita*
 Argentina*
 Armenia
-Australia
+Australia**
 Austria**
 Azerbaigian
 Bahamas*
@@ -748,6 +749,7 @@ Bangladesh*
 Barbados
 Belarus*
 Belgio* **
+Belize
 Benin
 Bhutan
 Bolivia
@@ -761,19 +763,18 @@ Cambogia
 Camerun
 Canada**
 Capo Verde
-Ceca, Repubblica
+Ceca, Repubblica**a
 Cile*
 Cina*
 Hong Kong*
 Macao*
 Cipro*
-Colombia*
-Comore
 
 24 settembre
 10 aprile
 8 novembre
 22 ottobre
+9 giugno
 11 marzo
 23 agosto
 22 agosto
@@ -787,6 +788,7 @@ Comore
 18 settembre
 6 ottobre
 17 maggio
+1° dicembre
 30 agosto
 22 marzo
 7 gennaio
@@ -806,8 +808,6 @@ Comore
 19 aprile
 19 aprile
 30 novembre
-14 settembre
-25 settembre
 
 13
 
@@ -817,6 +817,7 @@ Entrata in vigore
 2002
 2001
 2008
+2011 A
 2002 A
 2007
 2005
@@ -830,6 +831,7 @@ Entrata in vigore
 2002
 2004
 2004
+2003
 2004
 2004
 2002
@@ -849,13 +851,12 @@ Entrata in vigore
 2006
 2006
 2001
-2004
-2003
 
 24 ottobre
 10 maggio
 10 aprile
 21 novembre
+9 luglio
 10 aprile
 22 settembre
 21 settembre
@@ -869,6 +870,7 @@ Entrata in vigore
 18 ottobre
 5 novembre
 16 giugno
+31 dicembre
 29 settembre
 21 aprile
 10 aprile
@@ -888,13 +890,12 @@ Entrata in vigore
 19 maggio
 19 maggio
 10 aprile
-14 ottobre
-25 ottobre
 
 2003
 2002
 2002
 2008
+2011
 2002
 2007
 2005
@@ -908,6 +909,7 @@ Entrata in vigore
 2002
 2004
 2004
+2003
 2004
 2004
 2002
@@ -927,9 +929,9 @@ Entrata in vigore
 2006
 2006
 2002
-2004
-2003
 
+RU 2004 2549, 2005 2333, 2006 783 3263, 2007 1391, 2008 2169, 2009 5665 e
+2011 4611
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
 del DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -944,11 +946,14 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Colombia*
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
 Côte d’Ivoire
+Croazia*
 Cuba*
 Danimarca* ** a
 Dominica
@@ -967,7 +972,7 @@ Georgia*
 Germania**
 Ghana
 Giamaica
-Giappone**
+Giappone* **
 Gibuti
 Giordania*
 Grecia
@@ -977,6 +982,7 @@ Guinea
 Guinea equatoriale
 Guinea-Bissau
 Guyana
+Haiti
 Honduras
 India
 Indonesia*
@@ -985,14 +991,15 @@ Islanda*
 Isole Cook*
 Isole Marshall
 Israele*
-Italia**
-Kazakstan*
 
+14 settembre
+25 settembre
 20 aprile
 28 ottobre
 17 febbraio
 24 gennaio
 13 marzo
+1° dicembre
 15 novembre
 27 agosto
 24 settembre
@@ -1021,6 +1028,7 @@ Kazakstan*
 7 febbraio
 19 settembre
 12 settembre
+13 gennaio
 25 marzo
 22 aprile
 29 giugno
@@ -1029,18 +1037,19 @@ Kazakstan*
 4 marzo
 27 gennaio
 10 febbraio
-27 marzo
-24 febbraio
 
 16
 
 Entrata in vigore
 
+2004
+2003
 2007
 2005
 2004
 2003
 2002 A
+2003
 2001
 2002
 2004 A
@@ -1069,6 +1078,7 @@ Entrata in vigore
 2003 A
 2008
 2007 A
+2010 A
 2003
 2003
 2006
@@ -1077,14 +1087,15 @@ Entrata in vigore
 2004
 2003 A
 2003
-2003
-2003 A
 
+14 ottobre
+25 ottobre
 20 maggio
 27 novembre
 18 marzo
 23 febbraio
 12 aprile
+31 dicembre
 10 aprile
 26 settembre
 24 ottobre
@@ -1113,6 +1124,7 @@ Entrata in vigore
 9 marzo
 19 ottobre
 12 ottobre
+12 febbraio
 24 aprile
 22 maggio
 29 luglio
@@ -1121,14 +1133,15 @@ Entrata in vigore
 3 aprile
 26 febbraio
 12 marzo
-26 aprile
-26 marzo
 
+2004
+2003
 2007
 2005
 2004
 2003
 2002
+2003
 2002
 2002
 2004
@@ -1157,14 +1170,13 @@ Entrata in vigore
 2003
 2008
 2007
+2010
 2003
 2003
 2006
 2005
 2002
 2004
-2003
-2003
 2003
 2003
 
@@ -1177,6 +1189,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
+Italia**
+Kazakstan*
 Kenya
 Kirghizistan
 Kiribati
@@ -1213,14 +1229,16 @@ Nigeria
 Niue
 Norvegia* **
 Nuova Zelanda* b
-Paesi Bassi* ** c
-Aruba
+Paesi Bassi c
+Curaçao*
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)*
+Sint Maarten*
 Pakistan*
 Palau
-Panama
-Papua Nuova Guinea
-Paraguay
 
+27 marzo
+24 febbraio
 27 giugno
 2 ottobre
 15 settembre
@@ -1257,16 +1275,9 @@ Paraguay
 22 giugno
 15 luglio
 4 novembre
-7 febbraio
-23 marzo
-17 giugno
-14 novembre
-3 luglio
-30 settembre
-30 novembre
 
-Entrata in vigore
-
+2003
+2003 A
 2003
 2003 A
 2005
@@ -1303,14 +1314,9 @@ Entrata in vigore
 2009 A
 2002
 2002
-2002
-2005
-2009 A
-2001 A
-2002
-2003 A
-2004
 
+26 aprile
+26 marzo
 27 luglio
 1° novembre
 15 ottobre
@@ -1347,14 +1353,9 @@ Entrata in vigore
 22 luglio
 14 agosto
 4 dicembre
-10 aprile
-23 marzo
-17 luglio
-10 aprile
-2 agosto
-30 ottobre
-30 dicembre
 
+2003
+2003
 2003
 2003
 2005
@@ -1391,14 +1392,34 @@ Entrata in vigore
 2009
 2002
 2002
-2002
-2005
+
+22 marzo
+
+2010
+
+22 marzo
+
+2010
+
+22 marzo
+22 marzo
+17 giugno
+14 novembre
+
+2010
+2010
+2009 A
+2001 A
+
+22 marzo
+22 marzo
+17 luglio
+10 aprile
+
+2010
+2010
 2009
 2002
-2002
-2003
-2004
-
 17
 
 0.353.22
@@ -1410,6 +1431,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Panama
+Papua Nuova Guinea
+Paraguay
 Perù
 Polonia**
 Portogallo**
@@ -1434,7 +1458,7 @@ Serbia
 Sierra Leone
 Singapore*
 Siria*
-Slovacchia*
+Slovacchia* **a
 Slovenia
 Spagna* **
 Sri Lanka
@@ -1452,8 +1476,10 @@ Tonga
 Trinidad e Tobago*
 Tunisia*
 Turchia*
-Turkmenistan
 
+3 luglio
+30 settembre
+30 novembre
 10 novembre
 26 settembre
 18 ottobre
@@ -1496,12 +1522,14 @@ Turkmenistan
 23 settembre
 10 giugno
 28 giugno
-7 gennaio
 
 18
 
 Entrata in vigore
 
+2002
+2003 A
+2004
 2001
 2003
 2002
@@ -1544,8 +1572,10 @@ Entrata in vigore
 2009 A
 2003
 2002
-2005 A
 
+2 agosto
+30 ottobre
+30 dicembre
 10 aprile
 26 ottobre
 17 novembre
@@ -1588,8 +1618,10 @@ Entrata in vigore
 23 ottobre
 10 luglio
 28 luglio
-6 febbraio
 
+2002
+2003
+2004
 2002
 2003
 2002
@@ -1632,7 +1664,6 @@ Entrata in vigore
 2009
 2003
 2002
-2005
 
 0.353.22
 
@@ -1643,6 +1674,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Turkmenistan
 Ucraina
 Uganda
 Ungheria* **
@@ -1651,7 +1683,9 @@ Uzbekistan
 Vanuatu
 Venezuela*
 Vietnam*
+Yemen*
 
+7 gennaio
 6 dicembre
 5 novembre
 14 ottobre
@@ -1660,9 +1694,11 @@ Vietnam*
 31 ottobre
 23 settembre
 25 settembre
+3 marzo
 
 Entrata in vigore
 
+2005 A
 2002
 2003
 2002
@@ -1671,7 +1707,9 @@ Entrata in vigore
 2005 A
 2003
 2002 A
+2010 A
 
+6 febbraio
 5 gennaio
 5 dicembre
 13 novembre
@@ -1680,7 +1718,9 @@ Entrata in vigore
 30 novembre
 23 ottobre
 25 ottobre
+2 aprile
 
+2005
 2003
 2003
 2002
@@ -1689,11 +1729,12 @@ Entrata in vigore
 2005
 2003
 2002
+2010
 
 * Riserve e dichiarazioni.
 ** Obiezioni
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, in francese e
-inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. Il testo, in francese
+e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
 http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
 pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 a
