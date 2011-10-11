@@ -4,8 +4,8 @@ sr: "0.353.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/90"
 title: "Internationales Übereinkommen vom 13. April 2005 zur Bekämpfung nuklearterroristischer Handlungen"
 lang: "de"
-version: "2010-07-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20100722/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20100722-de-pdf-a.pdf"
+version: "2011-10-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/90/20111012/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-90-20111012-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20083
 Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 In Kraft getreten für die Schweiz am 14. November 2008
 
-(Stand am 22. Juli 2010)
+(Stand am 12. Oktober 2011)
 
 Die Vertragsstaaten dieses Übereinkommens,
 eingedenk der Ziele und Grundsätze der Charta4 der Vereinten Nationen5 betreffend
@@ -740,7 +740,7 @@ A, D: hier und im ganzen Artikel «Verwahrer».
 
 Auslieferung
 
-Geltungsbereich am 22. Juli 201021
+Geltungsbereich am 12. Oktober 201121
 Vertragsstaaten
 
 Ratifikation
@@ -748,7 +748,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Algerien*
 Antigua und Barbuda
+Armenien**
 Aserbaidschan*
 Bahrain*
 Bangladesch*
@@ -756,8 +758,11 @@ Belarus
 Belgien*
 Brasilien
 Burundi
+Chile
+China*
+Macau
 Dänemarka
-Deutschland*
+Deutschland
 Dominikanische Republik
 El Salvador*
 Fidschi
@@ -772,24 +777,14 @@ Kenia
 Kirgisistan
 Kiribati
 Komoren
+Kongo (Kinshasa)
 Kroatien
 Kuba*
-Lettland
-Libanon
-Litauen
-Luxemburg
-Libyen
-Liechtenstein
-Malawi
-Mali
-Marokko*
-Mauretanien
-Mazedonien
-Mexiko
-Moldau*
-Mongolei
 
+3. März
+2011 B
 1. Dezember 2009 B
+22. September 2010
 28. Januar
 2009
 4. Mai
@@ -798,10 +793,12 @@ Mongolei
 2007 B
 13. März
 2007
-2. Oktober
-2009
+2. Oktober 2009
 25. September 2009
 24. September 2008
+27. September 2010
+8. November 2010
+8. November 2010
 20. März
 2007
 8. Februar
@@ -813,8 +810,7 @@ Mongolei
 2008 B
 13. Januar
 2009
-1. Oktober
-2007
+1. Oktober 2007
 23. April
 2010 B
 6. August
@@ -826,41 +822,20 @@ Mongolei
 2008
 13. April
 2006
-2. Oktober
-2007
+2. Oktober 2007
 26. September 2008
 12. März
 2007 B
+23. September 2010 B
 30. Mai
 2007
 17. Juni
 2009 B
-25. Juli
-2006
-13. November 2006
-19. Juli
-2007
-2. Oktober
-2008
-22. Dezember 2008
-25. September 2009
-7. Oktober
-2009 B
-5. November 2009 B
-31. März
-2010
-28. April
-2008 B
-19. März
-2007
-27. Juni
-2006
-18. April
-2008
-6. Oktober
-2006
 
+2. April
+2011
 31. Dezember 2009
+22. Oktober 2010
 27. Februar
 2009
 3. Juni
@@ -872,6 +847,9 @@ Mongolei
 1. November 2009
 25. Oktober 2009
 24. Oktober 2008
+27. Oktober 2010
+8. Dezember 2010
+8. Dezember 2010
 7. Juli
 2007
 9. März
@@ -899,41 +877,19 @@ Mongolei
 26. Oktober 2008
 7. Juli
 2007
+23. Oktober 2010
 7. Juli
 2007
 17. Juli
 2009
-7. Juli
-2007
-7. Juli
-2007
-18. August
-2007
-1. November 2008
-21. Januar
-2009
-25. Oktober 2009
-6. November 2009
-5. Dezember 2009
-30. April
-2010
-28. Mai
-2008
-7. Juli
-2007
-7. Juli
-2007
-18. Mai
-2008
-7. Juli
-2007
 
 21
 
 16
 
-AS 2009 508 5667 und 2010 3525. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 2009 508, 2009 5667, 2010 3525 und 2011 4613.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (http://www.eda.admin.ch/vertraege).
 
 Bekämpfung nuklearterroristischer Handlungen. Internationales Übereink.
 
@@ -946,6 +902,22 @@ Beitritt (B)
 
 Inkrafttreten
 
+Lesotho
+Lettland
+Libanon
+Libyen
+Liechtenstein
+Litauen
+Luxemburg
+Malawi
+Mali
+Marokko*
+Mauretanien
+Mazedonien
+Mexiko
+Moldau*
+Mongolei
+Nauru
 Nicaragua
 Niederlandeb
 Niger
@@ -967,15 +939,36 @@ Sri Lanka
 St. Vincent und die Grenadinen*
 Südafrika
 Tschechische Republik
+Tunesien
 Turkmenistan
 Ukraine
 Ungarn
 Usbekistan*
-Vereinigte Arabische Emirate*
-Vereinigtes Königreich
-Zentralafrikanische Republik
-Zypern
 
+22. September 2010
+25. Juli
+2006
+13. November 2006
+22. Dezember 2008
+25. September 2009
+19. Juli
+2007
+2. Oktober 2008
+7. Oktober 2009 B
+5. November 2009 B
+31. März
+2010
+28. April
+2008 B
+19. März
+2007
+27. Juni
+2006
+18. April
+2008
+6. Oktober 2006
+24. August
+2010 B
 25. Februar
 2009
 30. Juni
@@ -997,8 +990,7 @@ Zypern
 2007
 24. September 2009 B
 7. Dezember 2007
-15. Oktober
-2008
+15. Oktober 2008
 26. September 2006
 23. März
 2006
@@ -1012,6 +1004,7 @@ Zypern
 2007
 25. Juli
 2006
+28. September 2010 B
 28. März
 2008 B
 25. September 2007
@@ -1019,14 +1012,33 @@ Zypern
 2007
 29. April
 2008 B
-10. Januar
-2008 B
-24. September 2009
-19. Februar
-2008 B
-28. Januar
-2008
 
+22. Oktober 2010
+7. Juli
+2007
+7. Juli
+2007
+21. Januar
+2009
+25. Oktober 2009
+18. August
+2007
+1. November 2008
+6. November 2009
+5. Dezember 2009
+30. April
+2010
+28. Mai
+2008
+7. Juli
+2007
+7. Juli
+2007
+18. Mai
+2008
+7. Juli
+2007
+23. September 2010
 27. März
 2009
 30. Juli
@@ -1066,6 +1078,7 @@ Zypern
 2007
 7. Juli
 2007
+28. Oktober 2010
 27. April
 2008
 25. Oktober 2007
@@ -1073,38 +1086,63 @@ Zypern
 2007
 29. Mai
 2008
-9. Februar
-2008
-24. Oktober 2009
-20. März
-2008
-27. Februar
-2008
-
-*
-
-a
-b
-
-Vorbehalte und Erklärungen
-(Die * im oben erwähnten Geltungsbereich umfassen nicht die Erklärungen aller Vertragsparteien (siehe Artikel 7 Absatz 4) zur Bezeichnung der zuständigen Behörden und
-Verbindungsstellen, die für die Übermittlung und den Empfang der in Artikel 7 genannten Informationen verantwortlich sind.
-Die * im oben erwähnten Geltungsbereich umfassen auch nicht die Erklärungen aller
-Vertragsparteien (siehe Artikel 9 Absatz 3), die in Übereinstimmung mit Artikel 9
-Absatz 2 zur Begründung der Gerichtsbarkeit eines Staates nach innerstaatlichem Recht
-abgegeben wurden.)
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Das Übereinkommen ist nicht auf die Färöer Inseln und auf Grönland anwendbar.
-Für das Königreich in Europa.
 
 17
 
 0.353.23
 
 Auslieferung
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Vereinigte Arabische Emirate*
+Vereinigtes Königreich
+Zentralafrikanische Republik
+Zypern
+
+10. Januar
+2008 B
+24. September 2009
+19. Februar
+2008 B
+28. Januar
+2008
+
+9. Februar
+24. Oktober
+20. März
+27. Februar
+
+*
+**
+
+a
+b
+
+2008
+2009
+2008
+2008
+
+Vorbehalte und Erklärungen.
+Einwendungen.
+Die * im oben erwähnten Geltungsbereich umfassen nicht die Erklärungen aller Vertragsparteien (siehe Art. 7 Abs. 4) zur Bezeichnung der zuständigen Behörden und Verbindungsstellen, die für die Übermittlung und den Empfang der in Artikel 7
+genannten Informationen verantwortlich sind.
+Die * im oben erwähnten Geltungsbereich umfassen auch nicht die Erklärungen aller
+Vertragsparteien (siehe Art. 9 Abs. 3), die in Übereinstimmung mit Artikel 9 Absatz 2 zur
+Begründung der Gerichtsbarkeit eines Staates nach innerstaatlichem Recht abgegeben
+wurden.
+Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
+mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf
+der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei
+der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Das Übereinkommen ist nicht auf die Färöer Inseln und auf Grönland anwendbar.
+Für das Königreich in Europa.
 
 Erklärungen der Schweiz
 Gemäss Artikel 7 Absatz 4 des Internationalen Übereinkommens zur Bekämpfung
