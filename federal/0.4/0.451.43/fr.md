@@ -4,8 +4,8 @@ sr: "0.451.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408"
 title: "Convention du 5 juin 1992 sur la diversité biologique (avec annexes)"
 lang: "fr"
-version: "2007-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20070320/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20070320-fr-pdf-a.pdf"
+version: "2011-10-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20111013/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20111013-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 28 septembre 19941
 Instrument de ratification déposé par la Suisse le 21 novembre 1994
 Entrée en vigueur pour la Suisse le 19 février 1995
 
-(Etat le 20 mars 2007)
+(Etat le 13 octobre 2011)
 
 Préambule
 Les Parties contractantes,
@@ -37,7 +37,8 @@ diversité biologique et de l’utilisation durable de leurs ressources biologiq
 Préoccupées par le fait que la diversité biologique s’appauvrit considérablement par
 suite de certaines des activités de l’homme,
 Conscientes du fait que les renseignements et les connaissances sur la diversité biologique font généralement défaut et qu’il est nécessaire de développer d’urgence les
-moyens scientifiques, techniques et institutionnels propres à assurer le savoir fondamental nécessaire à la conception des mesures appropriées et à leur mise en œuvre,
+moyens scientifiques, techniques et institutionnels propres à assurer le savoir fondamental nécessaire à la conception des mesures appropriées et à leur mise en
+œuvre,
 Notant qu’il importe au plus haut point d’anticiper et de prévenir les causes de la
 réduction ou de la perte sensible de la diversité biologique à la source et de s’y attaquer,
 Notant également que lorsqu’il existe une menace de réduction sensible ou de perte
@@ -362,8 +363,7 @@ d)
 
 Réglemente et gère la collecte des ressources biologiques dans les habitats
 naturels aux fins de la conservation ex situ de manière à éviter que soient
-menacés les écosystèmes et les populations d’espèces in situ, excepté lorsque des mesures ex situ particulières sont temporairement nécessaires,
-conformément à l’al. c) ci-dessus;
+menacés les écosystèmes et les populations d’espèces in situ, excepté lorsque des mesures ex situ particulières sont temporairement nécessaires, conformément à l’al. c) ci-dessus;
 
 e)
 
@@ -443,10 +443,9 @@ Education et sensibilisation du public
 Les Parties contractantes:
 a)
 
-Favorisent et encouragent une prise de conscience de l’importance de la
-conservation de la diversité biologique et des mesures nécessaires à cet effet
-et en assurent la promotion par les médias, ainsi que la prise en compte de
-ces questions dans les programmes d’enseignement;
+Favorisent et encouragent une prise de conscience de l’importance de la conservation de la diversité biologique et des mesures nécessaires à cet effet et
+en assurent la promotion par les médias, ainsi que la prise en compte de ces
+questions dans les programmes d’enseignement;
 
 b)
 
@@ -553,8 +552,8 @@ ressources génétiques sans causer de dommages sensibles à l’environnement, 
 transfert desdites technologies.
 2. L’accès à la technologie et le transfert de celle-ci, tels que visés au par. 1 cidessus, sont assurés et/ou facilités pour ce qui concerne les pays en développement à
 des conditions justes et les plus favorables, y compris à des conditions de faveur et
-préférentielles s’il en est ainsi mutuellement convenu, et selon que de besoin
-conformément aux mécanismes financiers établis aux termes des art. 20 et 21. Lorsque les technologies font l’objet de brevets et autres droits de propriété intellectuelle,
+préférentielles s’il en est ainsi mutuellement convenu, et selon que de besoin conformément aux mécanismes financiers établis aux termes des art. 20 et 21. Lorsque
+les technologies font l’objet de brevets et autres droits de propriété intellectuelle,
 l’accès et le transfert sont assurés selon des modalités qui reconnaissent les droits de
 propriété intellectuelle et sont compatibles avec leur protection adéquate et effective.
 L’application du présent paragraphe sera conforme aux dispositions des par. 3, 4 et 5
@@ -726,8 +725,7 @@ après consultation avec la structure institutionnelle à laquelle aura été co
 fonctionnement du mécanisme de financement.
 3. La Conférence des Parties examine l’efficacité du mécanisme de financement
 créé par le présent article, notamment les critères et les lignes directrices visés au
-par. 2 ci-dessus, au plus tôt deux ans après l’entrée en vigueur de la présente
-Convention et ensuite de façon régulière. Sur la base de cet examen, elle prend des
+par. 2 ci-dessus, au plus tôt deux ans après l’entrée en vigueur de la présente Convention et ensuite de façon régulière. Sur la base de cet examen, elle prend des
 mesures appropriées pour rendre le mécanisme plus efficace si nécessaire.
 4. Les Parties contractantes envisagent de renforcer les institutions financières
 existantes pour qu’elles fournissent des ressources financières en vue de la conservation et de l’utilisation durable de la diversité biologique.
@@ -1336,7 +1334,7 @@ celle-ci décide si elle est ou non compétente.
 
 Protection de la nature et du paysage
 
-Champ d’application le 20 mars 20072
+Champ d’application le 13 octobre 20112
 Etats parties
 
 Ratification
@@ -1368,6 +1366,7 @@ Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
+Brunéi
 Bulgarie
 Burkina Faso
 Burundi
@@ -1377,11 +1376,9 @@ Canada
 Cap-Vert
 Chili*
 Chine
+Hong Kong
 Macao
 Chypre
-Colombie
-Communauté européenne
-(CE/UE/CEE)*
 
 19 septembre
 2 novembre
@@ -1409,6 +1406,7 @@ Communauté européenne
 26 août
 12 octobre
 28 février
+28 avril
 17 avril
 2 septembre
 15 avril
@@ -1418,9 +1416,15 @@ Communauté européenne
 29 mars
 9 septembre
 5 janvier
+9 mai
 15 décembre
 10 juillet
-28 novembre
+
+2
+
+28
+
+Entrée en vigueur
 
 2002
 1995
@@ -1448,6 +1452,7 @@ Communauté européenne
 2002 A
 1995
 1994
+2008 A
 1996
 1993
 1997
@@ -1457,9 +1462,9 @@ Communauté européenne
 1995
 1994
 1993
+2011
 1999
 1996
-1994
 
 18 décembre 2002
 31 janvier
@@ -1500,6 +1505,8 @@ Communauté européenne
 1996
 29 mai
 1994
+27 juillet
+2008
 16 juillet
 1996
 29 décembre 1993
@@ -1514,28 +1521,15 @@ Communauté européenne
 1995
 8 décembre 1994
 29 décembre 1993
+9 mai
+2011
 20 décembre 1999
 8 octobre
 1996
-26 février
-1995
 
-21 décembre
-
-1993
-
-21 mars
-
-2
-
-28
-
-Entrée en vigueur
-
-1994
-
+RO 1995 1435, 2003 3787, 2007 1399 et 2011 4885.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/traites).
 
 0.451.43
 
@@ -1548,6 +1542,7 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Colombie
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -1590,13 +1585,13 @@ Iles Marshall
 Inde
 Indonésie
 Iran
+Iraq
 Irlande*
-Islande
-Israël
 
+28 novembre 1994
 29 septembre 1994
-1996
 1er août
+1996
 3 décembre 1994
 26 octobre
 1994
@@ -1669,12 +1664,12 @@ Israël
 1994
 6 août
 1996
+28 juillet
+2009 A
 22 mars
 1996
-12 septembre 1994
-7 août
-1995
 
+26 février
 28 décembre
 30 octobre
 3 mars
@@ -1717,10 +1712,10 @@ Israël
 19 mai
 21 novembre
 4 novembre
+26 octobre
 20 juin
-11 décembre
-5 novembre
 
+1995
 1994
 1996
 1995
@@ -1763,9 +1758,8 @@ Israël
 1994
 1994
 1996
+2009
 1996
-1994
-1995
 29
 
 0.451.43
@@ -1777,6 +1771,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Islande
+Israël
 Italie*
 Jamaïque
 Japon
@@ -1820,9 +1816,9 @@ Nicaragua
 Niger
 Nigéria
 Nioué
-Norvège
-Nouvelle-Zélande
 
+12 septembre
+7 août
 15 avril
 6 janvier
 28 mai
@@ -1866,13 +1862,13 @@ Nouvelle-Zélande
 25 juillet
 29 août
 28 février
-9 juillet
-16 septembre
 
 30
 
 Entrée en vigueur
 
+1994
+1995
 1994
 1995
 1993
@@ -1916,9 +1912,9 @@ Entrée en vigueur
 1995
 1994
 1996 A
-1993
-1993
 
+11 décembre
+5 novembre
 14 juillet
 6 avril
 29 décembre
@@ -1962,9 +1958,9 @@ Entrée en vigueur
 23 octobre
 27 novembre
 27 mai
-29 décembre
-29 décembre
 
+1994
+1995
 1994
 1995
 1993
@@ -2008,8 +2004,6 @@ Entrée en vigueur
 1995
 1994
 1996
-1993
-1993
 
 0.451.43
 
@@ -2022,6 +2016,8 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Norvège
+Nouvelle-Zélande
 Oman
 Ouganda
 Ouzbékistan
@@ -2031,8 +2027,11 @@ Panama
 Papouasie-Nouvelle-Guinée*
 Paraguay
 Pays-Bas
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines
 Pologne
@@ -2062,12 +2061,9 @@ Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
-Sierra Leone
-Singapour
-Slovaquie
-Slovénie
-Soudan*
 
+9 juillet
+16 septembre
 8 février
 8 septembre
 19 juillet
@@ -2077,6 +2073,37 @@ Soudan*
 16 mars
 24 février
 12 juillet
+4 juin
+4 juin
+
+1993
+1993
+1995
+1993
+1995 A
+1994
+1999 A
+1995
+1993
+1994
+1994
+1999
+1999
+
+29 décembre
+29 décembre
+9 mai
+29 décembre
+17 octobre
+24 octobre
+6 avril
+17 avril
+29 décembre
+25 mai
+10 octobre
+4 juin
+4 juin
+
 4 juin
 4 juin
 7 juin
@@ -2094,15 +2121,6 @@ Soudan*
 3 juin
 3 juin
 
-1995
-1993
-1995 A
-1994
-1999 A
-1995
-1993
-1994
-1994
 1999
 1999
 1993
@@ -2120,22 +2138,6 @@ Soudan*
 1994
 1994
 
-9 mai
-1995
-29 décembre 1993
-17 octobre
-1995
-24 octobre
-1994
-6 avril
-1999
-17 avril
-1995
-29 décembre 1993
-25 mai
-1994
-10 octobre
-1994
 4 juin
 1999
 4 juin
@@ -2174,11 +2176,6 @@ Soudan*
 17 octobre
 1er mars
 22 septembre
-12 décembre
-21 décembre
-25 août
-9 juillet
-30 octobre
 
 1994
 1995
@@ -2193,11 +2190,6 @@ Soudan*
 1994
 2002
 1992
-1994 A
-1995
-1994
-1996
-1995
 
 1er septembre 1994
 4 juillet
@@ -2219,15 +2211,21 @@ Soudan*
 30 mai
 2002
 29 décembre 1993
-12 mars
+
+1993
+1993
 1995
-20 mars
-1996
-23 novembre 1994
-7 octobre
-1996
-28 janvier
-1996
+1993
+1995
+1994
+1999
+1995
+1993
+1994
+1994
+1999
+1999
+
 31
 
 0.451.43
@@ -2239,6 +2237,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
+Somalie
+Soudan*
 Sri Lanka
 Suède
 Suisse*
@@ -2258,6 +2262,8 @@ Turkménistan
 Turquie
 Tuvalu
 Ukraine
+Union européenne
+(CE/UE/CEE)*
 Uruguay
 Vanuatu
 Venezuela
@@ -2266,6 +2272,12 @@ Yémen
 Zambie
 Zimbabwe
 
+12 décembre
+21 décembre
+25 août
+9 juillet
+11 septembre
+30 octobre
 23 mars
 16 décembre
 21 novembre
@@ -2285,20 +2297,13 @@ Zimbabwe
 14 février
 20 décembre
 7 février
-5 novembre
-25 mars
-13 septembre
-16 novembre
-21 février
-28 mai
-11 novembre
 
-*
-
-32
-
-Entrée en vigueur
-
+1994 A
+1995
+1994
+1996
+2009 A
+1995
 1994
 1993
 1994
@@ -2318,14 +2323,13 @@ Entrée en vigueur
 1997
 2002
 1995
-1993
-1993
-1994
-1994
-1996
-1993
-1994
 
+12 mars
+20 mars
+23 novembre
+7 octobre
+10 décembre
+28 janvier
 21 juin
 16 mars
 19 février
@@ -2345,14 +2349,13 @@ Entrée en vigueur
 15 mai
 20 mars
 8 mai
-29 novembre
-29 décembre
-12 décembre
-14 février
-21 mai
-29 décembre
-9 février
 
+1995
+1996
+1994
+1996
+2009
+1996
 1994
 1994
 1995
@@ -2372,6 +2375,35 @@ Entrée en vigueur
 1997
 2003
 1995
+
+21 décembre
+5 novembre
+25 mars
+13 septembre
+16 novembre
+21 février
+28 mai
+11 novembre
+
+1993
+1993
+1993
+1994
+1994
+1996
+1993
+1994
+
+21 mars
+29 novembre
+29 décembre
+12 décembre
+14 février
+21 mai
+29 décembre
+9 février
+
+1994
 1993
 1993
 1994
@@ -2379,6 +2411,12 @@ Entrée en vigueur
 1996
 1993
 1995
+
+*
+
+32
+
+Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au

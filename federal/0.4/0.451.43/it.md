@@ -4,8 +4,8 @@ sr: "0.451.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408"
 title: "Convenzione del 5 giugno 1992 sulla diversità biologica (con All.)"
 lang: "it"
-version: "2007-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20070320/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20070320-it-pdf-a.pdf"
+version: "2011-10-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20111013/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20111013-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 28 settembre 19942
 Istrumento di ratificazione depositato dalla Svizzera il 21 novembre 1994
 Entrata in vigore per la Svizzera il 19 febbraio 1995
 
-(Stato 20 marzo 2007)
+(Stato 13 ottobre 2011)
 
 Preambolo
 Le Parti contraenti,
@@ -175,9 +175,6 @@ Portata
 Fatti salvi i diritti degli altri Stati e salvo quanto diversamente stabilito nella presente
 Convenzione, le disposizioni della presente Convenzione si applicano a ciascuna
 Parte contraente:
-
-4
-
 a)
 
 nel caso di componenti della diversità biologica di zone entro i limiti della
@@ -188,16 +185,18 @@ b)
 nel caso di procedimenti ed attività realizzate sotto la sua giurisdizione o sotto il suo controllo, sia all’interno della zona dipendente dalla sua giurisdizione nazionale, sia fuori dai limiti della sua giurisdizione nazionale, a
 prescindere dal luogo dove gli effetti di tali attività e procedimenti si manifestano.
 
-Diversità biologica
-
 Art. 5
-
-0.451.43
 
 Cooperazione
 
 Ciascuna Parte contraente, nella misura del possibile e come opportuno, coopererà
 con le altre Parti contraenti, direttamente o se del caso tramite le Organizzazioni
+4
+
+Diversità biologica
+
+0.451.43
+
 internazionali competenti nei settori che non dipendono dalla sua giurisdizione
 nazionale ed in altri settori di interesse reciproco, in vista della conservazione e
 dell’uso durevole della diversità biologica.
@@ -249,18 +248,17 @@ conserverà ed organizzerà, mediante un sistema di elaborazione dati, le
 informazioni derivanti dalle attività di identificazione e di monitoraggio
 secondo i sotto-paragrafi a), b) e c) di cui sopra.
 
-5
-
-0.451.43
 Art. 8
-
-Protezione della natura e del paesaggio
 
 Conservazione in situ
 
 Ciascuna Parte contraente, nella misura del possibile e come appropriato:
 
-6
+5
+
+0.451.43
+
+Protezione della natura e del paesaggio
 
 a)
 
@@ -328,13 +326,16 @@ l)
 qualora sia stato determinato secondo l’articolo 7 un effetto negativo rilevante per la diversità biologica, regola o gestisce i relativi procedimenti e
 categorie di attività;
 
-Diversità biologica
-
-0.451.43
-
 m) coopererà nel fornire un sostegno finanziario o di altro genere per la conservazione in situ descritta nei sotto-paragrafi a) a 1) precedenti, in particolare
 per i Paesi in via di sviluppo.
+
+6
+
+Diversità biologica
+
 Art. 9
+
+0.451.43
 
 Conservazione ex-situ
 
@@ -393,19 +394,20 @@ e)
 
 incoraggerà la cooperazione tra le sue autorità governative ed il settore privato per elaborare metodi favorevoli ad un uso durevole delle risorse biologiche.
 
-7
-
-0.451.43
 Art. 11
-
-Protezione della natura e del paesaggio
 
 Incentivi
 
 Ciascuna Parte contraente, nella misura del possibile e come appropriato, adotterà
 misure razionali dal punto di vista economico e sociale che agiscano come incentivi
 per la conservazione e l’uso durevole dei componenti della diversità biologica.
+
+7
+
+0.451.43
 Art. 12
+
+Protezione della natura e del paesaggio
 
 Ricerca e formazione
 
@@ -451,18 +453,15 @@ Art. 14
 Valutazione dell’impatto e minimizzazione degli impatti nocivi
 
 1. Ciascuna Parte contraente, nella misura del possibile e come opportuno:
-a)
 
 8
+
+a)
 
 adotterà procedure appropriate ai fini dell’ottenimento di valutazioni degli
 impatti sull’ambiente dei progetti da essa proposti e che sono suscettibili di
 avere effetti negativi rilevanti sulla diversità biologica, al fine di evitare o
 minimizzare questi effetti e, se del caso, consentirà una partecipazione pubblica a queste procedure;
-
-Diversità biologica
-
-0.451.43
 
 b)
 
@@ -472,9 +471,13 @@ maniera rilevante alla diversità biologica;
 c)
 
 incoraggia, su base di reciprocità, la notifica, lo scambio di informazioni e le
-consultazioni su attività sotto la sua giurisdizione o il suo controllo suscettibili di pregiudicare in maniera significativa la diversità biologica di altri Stati o di zone situate fuori dai limiti della sua giurisdizione nazionale, incentivando la conclusione di accordi bilaterali, regionali o multilaterali, come
-appropriato;
+consultazioni su attività sotto la sua giurisdizione o il suo controllo suscettibili di pregiudicare in maniera significativa la diversità biologica di altri Stati o di zone situate fuori dai limiti della sua giurisdizione nazionale, incenti-
 
+Diversità biologica
+
+0.451.43
+
+vando la conclusione di accordi bilaterali, regionali o multilaterali, come appropriato;
 d)
 
 in caso di pericolo o di danno grave o imminente che abbia origine sotto la
@@ -510,13 +513,6 @@ presente Convenzione.
 dalle Parti che hanno acquisito tali risorse in conformità con la presente Convenzione.
 4. L’accesso, quando autorizzato, sarà praticato secondo termini reciprocamente
 convenuti e sarà soggetto alle disposizioni del presente Articolo.
-
-9
-
-0.451.43
-
-Protezione della natura e del paesaggio
-
 5. L’accesso alle risorse genetiche sarà soggetto al consenso preventivo, concesso in
 cognizione di causa della Parte contraente che fornisce tali risorse, salvo se diversamente determinato da detta Parte.
 6. Ciascuna Parte contraente farà ogni sforzo per sviluppare e svolgere una ricerca
@@ -524,6 +520,12 @@ scientifica basata sulle risorse genetiche fornite dalle altre Parti contraenti 
 piena partecipazione di dette Parti e, se possibile, sul loro territorio.
 7. Ciascuna Parte contraente adotterà misure legislative, amministrative o di politica
 generale, come appropriato ed in conformità con gli Articoli 16 e 19 e, se del caso,
+9
+
+0.451.43
+
+Protezione della natura e del paesaggio
+
 mediante il meccanismo di finanziamento stabilito dagli Articoli 20 e 21 in vista di
 ripartire in maniera giusta ed equa i risultati della ricerca e dello sviluppo, nonché i
 benefici derivanti dall’utilizzazione commerciale e di altra natura delle risorse genetiche con la Parte contraente che fornisce tali risorse. Tale ripartizione sarà effettuata
@@ -551,19 +553,19 @@ ed in conformità con il diritto internazionale e compatibilmente con i paragraf
 in appresso.
 4. Ciascuna Parte contraente adotterà provvedimenti di natura legislativa, amministrativa o di politica generale, come appropriato, affinché il settore privato agevoli
 l’accesso alla tecnologia di cui al paragrafo 1 precedente, la sua elaborazione congiunta ed il suo trasferimento a vantaggio sia degli enti governativi che del settore
-
-10
-
-Diversità biologica
-
-0.451.43
-
 privato dei Paesi in via di sviluppo, ed al riguardo si atterrà agli obblighi di cui ai
 paragrafi 1, 2 e 3 di cui sopra.
 5. Le Parti contraenti, riconoscendo che i brevetti ed altri diritti di proprietà intellettuale possono avere un’influenza sull’attuazione della presente Convenzione,
 coopereranno al riguardo con riserva della legislazione nazionale e del diritto internazionale, al fine di assicurare che tali diritti siano favorevoli e non contrari ai suoi
 obiettivi.
+
+10
+
+Diversità biologica
+
 Art. 17
+
+0.451.43
 
 Scambio di informazioni
 
@@ -594,13 +596,7 @@ per la formazione di personale e lo scambio di esperti.
 5. Le Parti contraenti, sotto riserva di un accordo reciproco, promuoveranno
 l’istituzione di programmi di ricerca comune e di joint ventures per lo sviluppo di
 tecnologie rilevanti ai fini della presente Convenzione.
-
-11
-
-0.451.43
 Art. 19
-
-Protezione della natura e del paesaggio
 
 Gestione della bio-tecnologia e distribuzione dei suoi benefici
 
@@ -610,6 +606,12 @@ sviluppo che forniscono risorse genetiche per tale ricerca, attività che dovran
 svolgersi se possibile in dette Parti contraenti.
 2. Ciascuna Parte contraente adotta ogni provvedimento possibile al fine di promuovere e favorire l’accesso prioritario delle Parti contraenti su una base equa e
 giusta, in particolare i Paesi in via di sviluppo, ai risultati ed ai vantaggi derivanti
+11
+
+0.451.43
+
+Protezione della natura e del paesaggio
+
 dalle biotecnologie basate sulle risorse genetiche fornite da tali Parti contraenti. Alle
 Parti contraenti sarà consentito l’accesso a condizioni stabilite di comune accordo.
 3. Le Parti esamineranno l’opportunità di adottare misure e di stabilirne le modalità,
@@ -644,19 +646,20 @@ fase di transizione verso l’economia di mercato, potranno volontariamente assu
 gli obblighi delle Parti che sono Paesi progrediti. Ai fini del presente Articolo, la
 Conferenza delle Parti stabilisce nella sua prima riunione la lista delle Parti che sono
 Paesi progrediti e delle altre Parti che si assumono volontariamente gli obblighi delle
-Parti dei Paesi progrediti. La Conferenza delle Parti passa periodicamente in rasse12
-
-Diversità biologica
-
-0.451.43
-
-gna questa lista e se necessario la modifica. Saranno inoltre incoraggiati contributi a
+Parti dei Paesi progrediti. La Conferenza delle Parti passa periodicamente in rassegna questa lista e se necessario la modifica. Saranno inoltre incoraggiati contributi a
 titolo volontario dagli altri Paesi e da altre fonti. Ai fini della pratica attuazione di
 tali impegni, si terrà conto della necessità di fare in modo che il flusso dei fondi sia
 adeguato, prevedibile e puntuale, nonché dell’importanza di una ripartizione degli
 oneri tra le Parti contribuenti incluse nella lista di cui sopra.
 3. Le parti che sono Paesi progrediti possono anche fornire, a favore delle Parti che
 sono Paesi in via di sviluppo, risorse finanziarie connesse all’applicazione della presente Convenzione mediante canali bilaterali, regionali e multilaterali.
+
+12
+
+Diversità biologica
+
+0.451.43
+
 4. L’adempimento da parte dei Paesi in via di sviluppo degli obblighi che incombono loro in virtù della Convenzione dipenderà dalla effettiva attuazione da parte dei
 Paesi progrediti dei loro impegni in base alla presente Convenzione per quanto
 riguarda le risorse finanziarie ed il trasferimento di tecnologia, laddove questi ultimi
@@ -686,13 +689,6 @@ Conferenza delle Parti e con l’ammontare della ripartizione degli oneri tra le
 contribuenti figuranti nella lista di cui all’Articolo 20, paragrafo 2. Le Parti che sono
 Paesi sviluppati nonché gli altri Paesi e le altre fonti possono anche versare contributi volontari. Il meccanismo opererà secondo un sistema amministrativo democratico
 e trasparente.
-
-13
-
-0.451.43
-
-Protezione della natura e del paesaggio
-
 2. In conformità con gli obiettivi della presente Convenzione, la Conferenza delle
 Parti nella sua prima riunione determina la politica generale, la strategia e le priorità
 programmatiche, nonché criteri e linee direttive dettagliate per definire i criteri per
@@ -700,6 +696,13 @@ l’accesso delle risorse finanziarie e la loro utilizzazione, compreso il contr
 una regolare valutazione di tale utilizzazione. La Conferenza delle Parti stabilirà le
 disposizioni necessarie che daranno effetto al paragrafo 1 precedente, previa consultazione con la struttura istituzionale incaricata del funzionamento del meccanismo
 finanziario.
+
+13
+
+0.451.43
+
+Protezione della natura e del paesaggio
+
 3. La Conferenza delle Parti esamina l’efficacia del meccanismo istituito in base al
 presente Articolo, compresi i criteri e le direttive di cui al paragrafo 2 precedente,
 entro due anni dall’entrata in vigore della presente Convenzione e successivamente
@@ -733,14 +736,10 @@ un terzo delle Parti.
 3. La Conferenza delle Parti stabilisce ed adotta mediante consenso il suo regolamento interno, nonché quello di ogni organo sussidiario che potrà istituire, come
 pure il regolamento finanziario che regola il finanziamento del Segretariato. In ciascuna riunione ordinaria, essa adotta il bilancio preventivo per l’esercizio finanziario
 corrente fino alla successiva riunione ordinaria.
+4. La Conferenza delle Parti tiene sotto controllo l’attuazione della presente Convenzione, ed a tal fine:
 
 14
 
-Diversità biologica
-
-0.451.43
-
-4. La Conferenza delle Parti tiene sotto controllo l’attuazione della presente Convenzione, ed a tal fine:
 a)
 
 stabilisce la forma e la frequenza della comunicazione delle informazioni
@@ -754,6 +753,10 @@ esamina i pareri scientifici, tecnici e tecnologici sulla diversità biologica f
 c)
 
 esamina ed adotta, se del caso, protocolli in conformità con l’Articolo 28;
+
+Diversità biologica
+
+0.451.43
 
 d)
 
@@ -813,12 +816,6 @@ c)
 predisporre rapporti sull’esecuzione delle sue funzioni in base alla presente
 Convenzione e presentarli alla Conferenza delle Parti;
 
-15
-
-0.451.43
-
-Protezione della natura e del paesaggio
-
 d)
 
 effettuare il coordinamento con altri organi internazionali pertinenti, ed in
@@ -830,6 +827,13 @@ e)
 esercitare ogni altra funzione determinata dalla Conferenza delle Parti.
 
 2. Nella sua prima riunione ordinaria, la Conferenza delle Parti designerà il Segretariato tra quelle Organizzazioni internazionali esistenti competenti che hanno manifestato il loro desiderio di svolgere funzioni di segretariato in base alla presente Convenzione.
+
+15
+
+0.451.43
+
+Protezione della natura e del paesaggio
+
 Art. 25
 
 Organo Sussidiario di Consulenza Scientifica, Tecnica e Tecnologica
@@ -873,14 +877,7 @@ Ciascuna Parte contraente, ad intervalli che saranno determinati dalla Conferenz
 delle Parti, presenterà alla Conferenza delle Parti rapporti sui provvedimenti che ha
 adottato in vista dell’attuazione delle disposizioni della presente Convenzione e sulla
 loro efficacia nel perseguire gli obiettivi della presente Convenzione.
-
-16
-
-Diversità biologica
-
 Art. 27
-
-0.451.43
 
 Soluzione delle controversie
 
@@ -890,7 +887,13 @@ soluzione mediante negoziazione.
 2. Se le Parti interessate non possono raggiungere un accordo mediante negoziazione, esse possono di comune accordo richiedere i buoni uffizi, o la mediazione di
 una terza parte.
 3. Nel ratificare, accettare o approvare o aderire alla presente Convenzione, o in
-qualsiasi momento successivo, uno Stato o un’organizzazione di integrazione economica regionale possono dichiarare per iscritto al Depositario che per una controversia non risolta in conformità con il paragrafo 1 o il paragrafo 2 di cui sopra, esse
+qualsiasi momento successivo, uno Stato o un’organizzazione di integrazione eco16
+
+Diversità biologica
+
+0.451.43
+
+nomica regionale possono dichiarare per iscritto al Depositario che per una controversia non risolta in conformità con il paragrafo 1 o il paragrafo 2 di cui sopra, esse
 riconoscono come obbligatorio uno o entrambi i seguenti mezzi di soluzione delle
 controversie:
 a)
@@ -929,12 +932,6 @@ ad una riunione delle Parti al protocollo in questione. Il testo di ogni propost
 emendamento alla presente Convenzione o a qualsiasi Protocollo, tranne se diversamente previsto in tale Protocollo, sarà comunicato alle Parti allo strumento in questione dal Segretariato almeno sei mesi prima della riunione durante la quale sarà
 proposto per adozione. Il Segretariato comunicherà le proposte di emendamento ai
 firmatari della presente Convenzione per informazione.
-17
-
-0.451.43
-
-Protezione della natura e del paesaggio
-
 3. Le Parti faranno ogni sforzo per raggiungere un accordo mediante consenso su
 qualsiasi proposta di emendamento alla presente Convenzione o su ogni Protocollo.
 Qualora siano stati esperiti tutti i mezzi per ottenere un consenso e nessun accordo
@@ -943,6 +940,12 @@ riunione, e sarà sottoposto dal Depositario a tutte le Parti per ratifica, acce
 approvazione.
 4. La ratifica, l’accettazione l’approvazione degli emendamenti sarà notificata per
 iscritto al Depositario. Gli emendamenti adottati in conformità con il paragrafo 3 di
+17
+
+0.451.43
+
+Protezione della natura e del paesaggio
+
 cui sopra entreranno in vigore tra le Parti che li hanno accettati il novantesimo
 giorno dopo il deposito degli strumenti di ratifica, di accettazione o di approvazione
 di almeno due terzi delle Parti contraenti alla Convenzione o delle Parti al Protocollo
@@ -961,9 +964,6 @@ della Convenzione o di qualsiasi protocollo, a seconda dei casi, salvo se divers
 riservati a questioni procedurali, scientifiche, tecniche e di natura amministrativa.
 2. Salvo se diversamente previsto in qualsiasi protocollo per quanto riguarda i suoi
 annessi, alla proposta, adozione ed entrata in vigore di annessi addizionali alla presente Convenzione o agli annessi ad ogni protocollo, sarà applicata la seguente procedura:
-
-18
-
 a)
 
 saranno proposti ed adottati annessi alla presente Convenzione o ad ogni
@@ -984,17 +984,20 @@ del Depositario, l’annesso entrerà in vigore per tutte le Parti alla presente
 Convenzione o a qualsiasi Protocollo interessato che non hanno inviato una
 notifica in conformità con le disposizioni del capoverso b) sopra.
 
-Diversità biologica
-
-0.451.43
-
 3. La proposta, l’adozione e l’entrata in vigore degli emendamenti agli annessi alla
 presente Convenzione o a un Protocollo, saranno soggette alla stessa procedura di
 quella per la proposta, l’adozione e l’entrata in vigore degli annessi alla Convenzione o degli annessi a qualsiasi Protocollo.
 4. Se un annesso addizionale o un emendamento ad un annesso è connesso ad un
 emendamento alla presente Convenzione o a un Protocollo, l’annesso addizionale o
 l’emendamento non entreranno in vigore fino a quando l’emendamento alla Convenzione o al Protocollo interessato non è entrato in vigore.
+
+18
+
+Diversità biologica
+
 Art. 31
+
+0.451.43
 
 Diritto di voto
 
@@ -1034,19 +1037,21 @@ alla presente Convenzione o ad un Protocollo senza che nessuno degli Stati membr
 che la compongono ne sia Parte contraente, sarà vincolata da tutti gli obblighi in
 base alla Convenzione o al protocollo a seconda dei casi. In caso di organizzazioni,
 in cui uno o più Stati membri sono Parti contraenti alla presente Convenzione o al
-19
-
-0.451.43
-
-Protezione della natura e del paesaggio
-
 protocollo in questione, l’organizzazione ed i suoi Stati membri decideranno in
 merito alle loro rispettive responsabilità per quanto riguarda l’adempimento dei loro
 obblighi in base alla Convenzione o al protocollo, a seconda dei casi. In questi casi,
 l’Organizzazione e gli Stati membri non avranno diritto ad esercitare contemporaneamente i loro diritti in base alla Convenzione o al Protocollo pertinente.
 3. Nei loro strumenti di ratifica, di accettazione o di approvazione, le organizzazioni
 di cui al paragrafo 1 di cui sopra dichiareranno la portata della loro competenza per
-quanto riguarda le questioni regolamentate dalla Convenzione o dal protocollo pertinente. Queste organizzazioni informeranno il Depositario di ogni rilevante modifica della portata della loro competenza.
+quanto riguarda le questioni regolamentate dalla Convenzione o dal protocollo per-
+
+19
+
+0.451.43
+
+Protezione della natura e del paesaggio
+
+tinente. Queste organizzazioni informeranno il Depositario di ogni rilevante modifica della portata della loro competenza.
 Art. 35
 
 Adesione
@@ -1081,13 +1086,6 @@ accettazione, di approvazione o di adesione.
 una Parte contraente che ratifica, accetta o approva quel Protocollo o vi aderisce
 dopo la sua entrata in vigore in conformità con il paragrafo 2 precedente, il novantesimo giorno dopo la data alla quale quella Parte contraente ha depositato il suo
 strumento di ratifica, di accettazione, di approvazione o di adesione, oppure alla data
-
-20
-
-Diversità biologica
-
-0.451.43
-
 alla quale questa Convenzione entra in vigore per quella Parte contraente, a seconda
 di quale sia la più recente.
 5. Ai fini dei paragrafi 1 e 2 di cui sopra, ogni strumento depositato da un’organizzazione di integrazione economica regionale non sarà considerato come addizionale
@@ -1097,7 +1095,14 @@ Art. 37
 Riserve
 
 Nessuna riserva sarà effettuata alla presente Convenzione.
+
+20
+
+Diversità biologica
+
 Art. 38
+
+0.451.43
 
 Recessi
 
@@ -1132,13 +1137,7 @@ Depositario
 
 Il Segretario Generale delle Nazioni Unite assumerà le funzioni di Depositario della
 presente Convenzione e di qualsiasi suo protocollo.
-
-21
-
-0.451.43
 Art. 42
-
-Protezione della natura e del paesaggio
 
 Testi autentici
 
@@ -1146,9 +1145,15 @@ L’originale della presente Convenzione i cui testi in lingua araba, cinese, fr
 inglese, russa e spagnola sono parimenti autentici, saranno depositati presso il Segretario Generale delle Nazioni Unite.
 In fede di che i sottoscritti, debitamente autorizzati a tal fine, hanno firmato la presente Convenzione.
 Fatto a Rio de Janeiro il 5 giugno milienovecentonovantadue.
+
+21
+
+0.451.43
 (Seguono le firme)
 
 22
+
+Protezione della natura e del paesaggio
 
 Diversità biologica
 
@@ -1312,7 +1317,7 @@ Ogni disaccordo sul fatto che la Commissione di conciliazione abbia o meno compe
 
 Protezione della natura e del paesaggio
 
-Campo d’applicazione il 20 marzo 20073
+Campo d’applicazione il 13 ottobre 20113
 Stati partecipanti
 
 Ratifica
@@ -1342,6 +1347,7 @@ Bolivia
 Bosnia e Erzegovina
 Botswana
 Brasile
+Brunei
 Bulgaria
 Burkina Faso
 Burundi
@@ -1353,11 +1359,9 @@ Ceca, Repubblica
 Ciad
 Cile*
 Cina
+Hong Kong
 Macao
 Cipro
-Colombia
-Comore
-Comunità europea (CE/UE/CEE)*
 
 19 settembre
 5 gennaio
@@ -1383,6 +1387,7 @@ Comunità europea (CE/UE/CEE)*
 26 agosto
 12 ottobre
 28 febbraio
+28 aprile
 17 aprile
 2 settembre
 15 aprile
@@ -1394,11 +1399,9 @@ Comunità europea (CE/UE/CEE)*
 7 giugno
 9 settembre
 5 gennaio
+9 maggio
 15 dicembre
 10 luglio
-28 novembre
-29 settembre
-21 dicembre
 
 3
 
@@ -1430,6 +1433,7 @@ Entrata in vigore
 2002 A
 1995
 1994
+2008 A
 1996
 1993
 1997
@@ -1441,11 +1445,9 @@ Entrata in vigore
 1994
 1994
 1993
+2011
 1999
 1996
-1994
-1994
-1993
 
 18 dicembre 2002
 5 aprile
@@ -1480,6 +1482,8 @@ Entrata in vigore
 1996
 29 maggio
 1994
+27 luglio
+2008
 16 luglio
 1996
 29 dicembre 1993
@@ -1497,17 +1501,15 @@ Entrata in vigore
 5 settembre 1994
 8 dicembre 1994
 29 dicembre 1993
+9 maggio
+2011
 20 dicembre 1999
 8 ottobre
 1996
-26 febbraio
-1995
-28 dicembre 1994
-21 marzo
-1994
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+RU 1995 1435, 2003 3787, 2007 1399 e 2011 4885.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.451.43
 
@@ -1518,6 +1520,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Colombia
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
@@ -1561,9 +1565,9 @@ Honduras
 India
 Indonesia
 Iran
-Irlanda*
-Islanda
 
+28 novembre
+29 settembre
 1° agosto
 3 dicembre
 26 ottobre
@@ -1607,11 +1611,11 @@ Islanda
 18 febbraio
 23 agosto
 6 agosto
-22 marzo
-12 settembre
 
 Entrata in vigore
 
+1994
+1994
 1996
 1994
 1994
@@ -1655,9 +1659,9 @@ Entrata in vigore
 1994
 1994
 1996
-1996
-1994
 
+26 febbraio
+28 dicembre
 30 ottobre
 3 marzo
 24 gennaio
@@ -1701,9 +1705,9 @@ Entrata in vigore
 19 maggio
 21 novembre
 4 novembre
-20 giugno
-11 dicembre
 
+1995
+1994
 1996
 1995
 1995
@@ -1747,8 +1751,6 @@ Entrata in vigore
 1994
 1994
 1996
-1996
-1994
 29
 
 0.451.43
@@ -1760,6 +1762,9 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Iraq
+Irlanda*
+Islanda
 Isole Cook
 Isole Marshall
 Israele
@@ -1802,10 +1807,10 @@ Nepal
 Nicaragua
 Niger
 Nigeria
-Niue
-Norvegia
-Nuova Zelanda
 
+28 luglio
+22 marzo
+12 settembre
 20 aprile
 8 ottobre
 7 agosto
@@ -1848,14 +1853,14 @@ Nuova Zelanda
 20 novembre
 25 luglio
 29 agosto
-28 febbraio
-9 luglio
-16 settembre
 
 30
 
 Entrata in vigore
 
+2009 A
+1996
+1994
 1993
 1992
 1995
@@ -1898,10 +1903,10 @@ Entrata in vigore
 1995
 1995
 1994
-1996 A
-1993
-1993
 
+26 ottobre
+20 giugno
+11 dicembre
 29 dicembre
 29 dicembre
 5 novembre
@@ -1944,10 +1949,10 @@ Entrata in vigore
 18 febbraio
 23 ottobre
 27 novembre
-27 maggio
-29 dicembre
-29 dicembre
 
+2009
+1996
+1994
 1993
 1993
 1995
@@ -1990,9 +1995,6 @@ Entrata in vigore
 1996
 1995
 1994
-1996
-1993
-1993
 
 0.451.43
 
@@ -2003,13 +2005,24 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Niue
+28 febbraio
+Norvegia
+9 luglio
+Nuova Zelanda
+16 settembre
 Oman
 8 febbraio
 Paesi Bassi
 12 luglio
-Antille olandesi
-4 giugno
 Aruba
+4 giugno
+Curaçao
+4 giugno
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+4 giugno
+Sint Maarten
 4 giugno
 Pakistan
 26 luglio
@@ -2079,23 +2092,33 @@ Slovacchia
 25 agosto
 Slovenia
 9 luglio
-Spagna
-21 dicembre
-Sri Lanka
-23 marzo
-Sudafrica
-2 novembre
-Sudan*
-30 ottobre
-Suriname
-12 gennaio
-Svezia
-16 dicembre
 
 Entrata in vigore
 
+1996 A
+1993
+1993
 1995
 1994
+1999
+1999
+
+27 maggio
+29 dicembre
+29 dicembre
+9 maggio
+10 ottobre
+4 giugno
+4 giugno
+
+1996
+1993
+1993
+1995
+1994
+1999
+1999
+
 1999
 1999
 1994
@@ -2113,8 +2136,6 @@ Entrata in vigore
 1994
 1994
 
-9 maggio
-10 ottobre
 4 giugno
 4 giugno
 24 ottobre
@@ -2132,8 +2153,6 @@ Entrata in vigore
 1° settembre
 1° settembre
 
-1995
-1994
 1999
 1999
 1994
@@ -2171,12 +2190,6 @@ Entrata in vigore
 1996
 1994
 1996
-1993
-1994
-1995
-1995
-1996
-1993
 
 1° settembre
 13 luglio
@@ -2198,12 +2211,6 @@ Entrata in vigore
 3 aprile
 23 novembre
 7 ottobre
-21 marzo
-21 giugno
-31 gennaio
-28 gennaio
-11 aprile
-16 marzo
 
 1994
 1995
@@ -2225,12 +2232,6 @@ Entrata in vigore
 1996
 1994
 1996
-1994
-1994
-1996
-1996
-1996
-1994
 31
 
 0.451.43
@@ -2242,6 +2243,13 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Somalia
+Spagna
+Sri Lanka
+Sudafrica
+Sudan*
+Suriname
+Svezia
 Svizzera*
 Swaziland
 Tagikistan
@@ -2258,6 +2266,7 @@ Tuvalu
 Ucraina
 Uganda
 Ungheria
+Unione europea (UE/CE/CEE)*
 Uruguay
 Uzbekistan
 Vanuatu
@@ -2267,6 +2276,13 @@ Yemen
 Zambia
 Zimbabwe
 
+11 settembre
+21 dicembre
+23 marzo
+2 novembre
+30 ottobre
+12 gennaio
+16 dicembre
 21 novembre
 9 novembre
 29 ottobre
@@ -2283,6 +2299,7 @@ Zimbabwe
 7 febbraio
 8 settembre
 24 febbraio
+21 dicembre
 5 novembre
 19 luglio
 25 marzo
@@ -2294,8 +2311,17 @@ Zimbabwe
 
 *
 
+32
+
 Entrata in vigore
 
+2009 A
+1993
+1994
+1995
+1995
+1996
+1993
 1994
 1994
 1997 A
@@ -2313,6 +2339,7 @@ Entrata in vigore
 1993
 1994
 1993
+1993
 1995 A
 1993
 1994
@@ -2321,6 +2348,13 @@ Entrata in vigore
 1993
 1994
 
+10 dicembre
+21 marzo
+21 giugno
+31 gennaio
+28 gennaio
+11 aprile
+16 marzo
 19 febbraio
 7 febbraio
 27 gennaio
@@ -2337,6 +2371,7 @@ Entrata in vigore
 8 maggio
 29 dicembre
 25 maggio
+21 marzo
 29 novembre
 17 ottobre
 29 dicembre
@@ -2346,6 +2381,13 @@ Entrata in vigore
 29 dicembre
 9 febbraio
 
+2009
+1994
+1994
+1996
+1996
+1996
+1994
 1995
 1995
 1998
@@ -2362,6 +2404,7 @@ Entrata in vigore
 1995
 1993
 1994
+1994
 1993
 1995
 1993
@@ -2376,6 +2419,10 @@ nella RU. I testi francese e inglese possono essere consultati sul sito Internet
 dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ o richiesti alla Direzione
 del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
+Diversità biologica
+
+0.451.43
+
 Dichiarazioni
 Svizzera4
 La Svizzera desidera ribadire l’importanza che attribuisce al trasferimento di tecnologia e alla biotecnologia allo scopo di garantire la protezione e l’uso durevole della
@@ -2384,21 +2431,15 @@ co-investimento.
 Per la Svizzera il trasferimento di tecnologia e l’accesso alla biotecnologia, quali
 sono stati definiti nel testo della Convenzione sulla diversità biologica, si effettuano
 conformemente all’articolo 16 della suddetta Convenzione e nel rispetto dei principi
-4
-
-32
-
-Art. 1 cpv. 2 del DF del 28 set. 1994 (RU 1995 1407).
-
-Diversità biologica
-
-0.451.43
-
 e delle regole di protezione della proprietà intellettuale, segnatamente degli accordi
 multilaterali e bilaterali firmati o negoziati dalle Parti contraenti della presente Convenzione.
 La Svizzera incentiva il ricorso al meccanismo di finanziamento stabilito dalla Convenzione per promuovere il trasferimento volontario dei diritti di proprietà intellettuale detenuti dagli operatori svizzeri, segnatamente per quanto riguarda il rilascio di
 licenze, mediante decisioni e meccanismi commerciali classici, assicurando in ogni
 caso una protezione appropriata ed efficace dei diritti di proprietà.
+
+4
+
+Art. 1 cpv. 2 del DF del 28 set. 1994 (RU 1995 1407).
 
 33
 
