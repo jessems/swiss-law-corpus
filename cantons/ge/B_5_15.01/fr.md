@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2011-03-24"
-source: "https://www.lexfind.ch/tolv/171020/fr"
+version: "2011-10-13"
+source: "https://www.lexfind.ch/tolv/171021/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -221,18 +221,23 @@ Versement et calcul du 13 e salaire
 7 A titre transitoire durant les années 2009 et 2010, le 13 e salaire est versé en deux mensualités, la moitié avec le traitement de juin et l’autre moitié avec le traitement de décembre.
 ANNEXE (24)
 Liste des fonctions de cadres supérieurs, classe 27 et plus, avec responsabilités hiérarchiques
+
 N°
+
 1.
+
+Fonction /
 
 UO libellé
 
-Fonction
+libellé du poste (33)
 
 Classe de
 fonction
 
 Grand Conseil
 1.1
+1.2
 
 2.
 
@@ -240,14 +245,24 @@ Secrétariat général – GC
 
 Secrétaire générale du Grand Conseil
 
+Secrétariat général – GC
+
+Directeur
+
 32
+27(33)
 
 Pouvoir judiciaire
 2.1
 2.2
 2.3
+2.4
+2.5
+2.6
 
 3.
+
+30
 
 Secrétariat général – PJ
 
@@ -261,26 +276,29 @@ Direction des systèmes d’informations
 
 Directeur des systèmes d'informations – PJ
 
-30
-27
-27
+Secrétariat général – PJ
 
-Chancellerie
-3.1
-3.2
-3.3
-3.4
-3.5
-3.6
-3.7
+Directrice générale des greffes
 
-4.
+27(33)
 
-32(31)
+Secrétariat général – PJ
+
+Directrice
+
+27(33)
+
+Secrétariat général – PJ
+
+Directrice RH
+
+27(33)
 
 Secrétariat général – CHA
 
 Vice-chancelier
+
+32(31)
 
 Service du protocole
 
@@ -311,6 +329,20 @@ Préposé à la protection des données et à la transparence
 31(29)
 
 27
+27
+
+Chancellerie
+3.1
+3.2
+3.3
+3.4
+3.5
+3.6
+3.7
+
+4.
+
+27
 29
 27(31)
 27
@@ -320,12 +352,6 @@ Département des finances
 4.2
 4.3
 4.4
-4.5
-4.6
-4.7
-4.8
-
-32
 
 Secrétariat général – DF
 
@@ -342,6 +368,31 @@ Directeur développement RH OPE
 OPE – Direction administration et finances
 
 Directeur financier – OPE
+
+32
+27
+27
+28
+
+4.5
+4.6
+4.7
+4.8
+4.9
+4.10
+4.11
+4.12
+4.13
+4.14
+4.15
+4.16
+4.17
+4.18
+4.19
+4.20
+4.21
+4.22
+5.
 
 AFC – Contrôle
 
@@ -366,26 +417,6 @@ DGFE – Direction du budget
 Directeur du budget de l'Etat – DGFE
 
 27(31)
-
-27
-27
-28
-
-4.9
-4.10
-4.11
-4.12
-4.13
-4.14
-4.15
-4.16
-4.17
-4.18
-4.19
-4.20
-4.21
-4.22
-5.
 
 Office cantonal de la statistique
 
@@ -485,9 +516,15 @@ Département de l'instruction publique, de la culture et du sport (28)
 5.10
 5.11
 5.12
+
 5.13
 5.14
 5.15
+5.16
+5.17
+5.18
+5.19
+6.
 
 Secrétariat général – DIP
 
@@ -550,11 +587,7 @@ Secrétariat général du DIP
 
 Directeur logistique
 
-5.16 Direction générale de l'enseignement primaire
-5.17
-5.18
-5.19
-6.
+Direction générale de l'enseignement primaire
 
 Directrice générale ordre d’enseignement
 
@@ -582,6 +615,7 @@ Secrétaire adjoint 3
 28(31)
 30
 30
+
 27
 32
 27
@@ -595,12 +629,6 @@ Département de la sécurité, de la police et de l’environnement (28)
 6.2
 6.3
 6.4
-6.5
-6.6
-6.7
-6.8
-
-32
 
 Secrétariat général – DSPE
 
@@ -618,7 +646,30 @@ Corps de police
 
 Commandant de gendarmerie
 
+32
+33
+27
 29(28)
+
+6.5
+6.6
+6.7
+6.8
+6.9
+6.10
+6.11
+6.12
+6.13
+6.14
+6.15
+6.16
+6.17
+6.18
+6.19
+6.20
+6.21
+6.22
+7.
 
 Section gardiens de prison
 
@@ -643,25 +694,6 @@ Systèmes d'information et logistique
 Directeur des systèmes d'information – DSPE
 
 27(28)
-
-33
-27
-
-6.9
-6.10
-6.11
-6.12
-6.13
-6.14
-6.15
-6.16
-6.17
-6.18
-6.19
-6.20
-6.21
-6.22
-7.
 
 Corps de police
 
@@ -869,8 +901,6 @@ Directeur-trice
 7.22
 7.23
 7.24
-7.25
-8.
 
 27(28)
 27(28)
@@ -911,15 +941,40 @@ Directeur du projet administration en ligne (AeL)
 
 27(28)
 
+7.25
+7.26
+8.
+
 Secrétariat général
 
 Directeur
 
 27(31)
 
+Office de l'urbanisme
+
+Directrice générale
+
+30(33)
+
 Département de l’intérieur et de la mobilité (28)
 8.1
 8.2
+8.3
+8.4
+8.5
+8.6
+8.7
+8.8
+8.9
+
+8.10
+8.11
+8.12
+8.13
+9.
+
+32
 
 Secrétariat général – DIM
 
@@ -929,21 +984,7 @@ Mobilité
 
 Directeur général de la mobilité
 
-32
 30(28)
-
-8.3
-8.4
-8.5
-8.6
-8.7
-8.8
-8.9
-8.10
-8.11
-8.12
-8.13
-9.
 
 Mobilité
 
@@ -981,8 +1022,6 @@ Directeur du service d’organisation et des systèmes d’information
 
 27(28)
 
-DGI – Service de la mensuration officielle
-
 Directeur du service de la mensuration officielle
 
 27(28)
@@ -1010,6 +1049,8 @@ Service de la sécurité civile
 Directeur de la sécurité civile
 
 28(31)
+
+DGI – Service de la mensuration officielle
 
 Département de la solidarité et de l’emploi
 9.1
@@ -1039,11 +1080,6 @@ Département de la solidarité et de l’emploi
 10.12
 10.13
 10.14
-11.
-11.1
-11.2
-11.3
-11.4
 
 Secrétariat général – DSE
 
@@ -1177,42 +1213,21 @@ Directeur du service des affaires extérieures
 
 28(31)
 
-Université
-
-Secrétaire général Université
-
-28(28)
-
-Université
-
-Directeur technologies info et communication
-
-Université
-
-Directeur ressources humaines UNI
-
-28(27)
-
-Université
-
-Directeur financier Université
-
-28(27)
-
 31
 29
 28
 31(31)
 27(31)
 
-Université
+10.15
+11.
+11.1
 
-27
-
+11.2
+11.3
+11.4
 11.5
-
 11.6
-
 11.7
 12.
 12.1
@@ -1249,32 +1264,55 @@ Université
 17.7
 17.8
 17.9
-17.10
-17.11
+
+Service de la planification et du réseau de soins
+
 17.12
-17.13
-17.14
-17.15
-17.16
-17.17
-17.18
+
+27(33)
+
+Université
+28(28)
+
+Université
+
+Secrétaire général Université
+
+Université
+
+Directeur technologies info et communication
+
+Université
+
+Directeur ressources humaines UNI
+
+28(27)
+
+Université
+
+Directeur financier Université
+
+28(27)
 
 Université
 
 Directeur de la promotion et de la communication de l'université
 
+27(27)
+
 Université
 
 Directeur des affaires juridiques université
+
+27(29)
 
 Université
 
 Directeur de la division des étudiants et de la formation
 
-27(27)
-27(29)
-
 28(31)
+
+27
 
 HES
 Haute école spécialisée
@@ -1426,7 +1464,10 @@ DIG – Direction DIG
 
 Directeur division de l’informatique
 
-DAEF – Direction des affaires économiques et financières
+17.10 DAEF – Direction des affaires économiques et financières
+17.11
+
+Directeur
 
 Directeur du DAEF
 
@@ -1437,30 +1478,6 @@ Directeur des ressources humaines
 DLS – Direction de la logistique des soins
 
 Directrice de la logistique des soins
-
-DEXP – Département d'exploitation
-
-Directeur du département d’exploitation
-
-SG – Service – Gestion antenne BI
-
-Secrétaire général adjoint
-
-DS – Directeur et adjoints
-
-Directeur adjoint des soins
-
-DS – Directeur et adjoints
-
-Directeur adjoint des soins
-
-DSP – Staff secteur privé
-
-Directeur du secteur privé
-
-DRH – Médecine d'entreprise
-
-Chef de service santé du personnel
 
 32
 28
@@ -1474,13 +1491,13 @@ Chef de service santé du personnel
 31
 30
 28
-30
-27
-27
-27
-27
-28
 
+17.13
+17.14
+17.15
+17.16
+17.17
+17.18
 17.19
 17.20
 17.21
@@ -1511,22 +1528,30 @@ Chef de service santé du personnel
 17.46
 17.47
 17.48
-17.49
-17.50
-17.51
-17.52
-17.53
-17.54
-17.55
-17.56
-17.57
-17.58
-17.59
-17.60
-17.61
-17.62
-17.63
-17.64
+
+DEXP – Département d'exploitation
+
+Directeur du département d’exploitation
+
+SG – Service – Gestion antenne BI
+
+Secrétaire général adjoint
+
+DS – Directeur et adjoints
+
+Directeur adjoint des soins
+
+DS – Directeur et adjoints
+
+Directeur adjoint des soins
+
+DSP – Staff secteur privé
+
+Directeur du secteur privé
+
+DRH – Médecine d'entreprise
+
+Chef de service santé du personnel
 
 DRH – gestion centre de formation
 
@@ -1648,7 +1673,16 @@ AP – Secteur chirurgie orthopédique
 
 Médecin adjoint agrégé
 
-CH – Clinique de chirurgie cardio-vasculaire n-c
+17.49 CH – Clinique de chirurgie cardio-vasculaire n-c
+17.50
+17.51
+17.52
+17.53
+17.54
+17.55
+17.56
+17.57
+17.58
 
 Médecin chef de service
 
@@ -1688,30 +1722,12 @@ CH – Administration, centre des admissions et de f
 
 Médecin adj. resp. d’unité (sans privat doc.) / 7
 
-CH – Clinique d'orthopédie n-c
-
-Médecin adjoint agrégé
-
-CH – Clinique d'orthopédie n-c
-
-Médecin adjoint agrégé
-
-CH – Unité de chirurgie thoracique n-c
-
-Médecin adjoint agrégé
-
-CH – Clinique de chirurgie viscérale n-c
-
-Médecin adjoint agrégé
-
-CH – Clinique de chirurgie viscérale n-c
-
-Médecin adjoint agrégé
-
-CH – Unité de transplantation n-c
-
-Médecin adjoint agrégé
-
+30
+27
+27
+27
+27
+28
 30
 27
 28
@@ -1752,13 +1768,13 @@ Médecin adjoint agrégé
 28
 27
 27
-27
-27
-27
-27
-27
-27
 
+17.59
+17.60
+17.61
+17.62
+17.63
+17.64
 17.65
 17.66
 17.67
@@ -1780,6 +1796,7 @@ Médecin adjoint agrégé
 17.83
 17.84
 17.85
+
 17.86
 17.87
 17.88
@@ -1799,12 +1816,30 @@ Médecin adjoint agrégé
 17.102
 17.103
 17.104
-17.105
-17.106
-17.107
-17.108
-17.109
-17.110
+
+CH – Clinique d'orthopédie n-c
+
+Médecin adjoint agrégé
+
+CH – Clinique d'orthopédie n-c
+
+Médecin adjoint agrégé
+
+CH – Unité de chirurgie thoracique n-c
+
+Médecin adjoint agrégé
+
+CH – Clinique de chirurgie viscérale n-c
+
+Médecin adjoint agrégé
+
+CH – Clinique de chirurgie viscérale n-c
+
+Médecin adjoint agrégé
+
+CH – Unité de transplantation n-c
+
+Médecin adjoint agrégé
 
 CH – Gestion service de chirurgie maxillo-faciale
 
@@ -1966,6 +2001,102 @@ PE – Unités d'endocrinologie et diabétologie pédia
 
 Médecin adj. resp. d’unité (sans privat doc.) / 7
 
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+
+28
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+
+17.105
+17.106
+17.107
+17.108
+17.109
+17.110
+17.111
+17.112
+17.113
+17.114
+17.115
+17.116
+17.117
+
+17.118
+17.119
+17.120
+17.121
+17.122
+17.123
+17.124
+17.125
+17.126
+17.127
+17.128
+17.129
+17.130
+17.131
+17.132
+17.133
+17.134
+17.135
+17.136
+17.137
+17.138
+17.139
+17.140
+17.141
+17.142
+17.143
+17.144
+17.145
+17.146
+17.147
+17.148
+17.149
+17.150
+
 PE – Gestion psychiatrie enfant / adolescent
 
 Médecin adjoint agrégé
@@ -1989,55 +2120,6 @@ Médecin adj. resp. d’unité (sans privat doc.) / 7
 GO – Service d'obstétrique NC
 
 Médecin chef de service
-
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-
-17.111
 
 GO – Service de gynécologie NC
 
@@ -2087,55 +2169,9 @@ RA – Radiologie générale et oncologique
 
 Médecin adjoint agrégé resp. d’unité
 
-17.123 RA – Radiologie générale et oncologique
+RA – Radiologie générale et oncologique
 
 Médecin adjoint agrégé resp. d’unité
-
-17.112
-17.113
-17.114
-17.115
-17.116
-17.117
-17.118
-17.119
-17.120
-17.121
-17.122
-
-17.124
-17.125
-17.126
-17.127
-17.128
-17.129
-17.130
-17.131
-17.132
-17.133
-17.134
-17.135
-17.136
-17.137
-17.138
-17.139
-17.140
-17.141
-17.142
-17.143
-17.144
-17.145
-17.146
-17.147
-17.148
-17.149
-17.150
-17.151
-17.152
-17.153
-17.154
-17.155
-17.156
 
 RA – Radio-pédiatrie
 
@@ -2245,6 +2281,57 @@ ME – Service d'oncologie
 
 Médecin chef de service
 
+27
+27
+27
+27
+27
+28
+28
+28
+28
+27
+27
+27
+28
+
+28
+28
+28
+28
+28
+28
+28
+27
+28
+28
+28
+28
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+
+17.151
+17.152
+
 ME – Service d'immunologie et d'allergologie
 
 Médecin chef de service
@@ -2253,69 +2340,10 @@ ME – Unité d'électrophysiologie cardiaque
 
 Médecin adjoint agrégé resp. d’unité
 
-ME – Service d'angiologie et d'hémostase non-conso
-
-Médecin adjoint agrégé
-
-ME – Unité d'électrophysiologie cardiaque
-
-Médecin adjoint agrégé
-
-ME – Hématologie
-
-Médecin adjoint agrégé
-
-ME – Service d'oncologie
-
-Médecin adjoint agrégé
-
-28
-28
-28
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-27
-28
-28
-28
-28
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-
+17.153 ME – Service d'angiologie et d'hémostase non-conso
+17.154
+17.155
+17.156
 17.157
 17.158
 17.159
@@ -2350,18 +2378,27 @@ Médecin adjoint agrégé
 17.188
 17.189
 17.190
+
 17.191
 17.192
 17.193
 17.194
 17.195
 17.196
-17.197
-17.198
-17.199
-17.200
-17.201
-17.202
+
+Médecin adjoint agrégé
+
+ME – Unité d'électrophysiologie cardiaque
+
+Médecin adjoint agrégé
+
+ME – Hématologie
+
+Médecin adjoint agrégé
+
+ME – Service d'oncologie
+
+Médecin adjoint agrégé
 
 ME – Service de gastro-entérologie et d'hépatologie
 
@@ -2523,6 +2560,89 @@ PS – Gestion psychiatrie adulte
 
 Médecin adjoint agrégé
 
+28
+28
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+27
+28
+28
+28
+28
+28
+28
+28
+28
+28
+28
+27
+27
+27
+27
+27
+28
+28
+
+28
+28
+28
+28
+28
+28
+
+17.197
+17.198
+17.199
+17.200
+17.201
+17.202
+17.203
+17.204
+17.205
+17.206
+17.207
+17.208
+17.209
+17.210
+17.211
+17.212
+18.
+18.1
+19.
+19.1
+20.
+20.1
+20.2
+20.3
+20.4
+20.5
+20.6
+21.
+21.1
+21.2
+22.
+22.1
+
+28
+
 PS – Gestion service abus de substances
 
 Médecin chef de service
@@ -2546,79 +2666,6 @@ Médecin adjoint agrégé
 PS – Gestion secteur Servette
 
 Médecin adj. resp. d’unité (sans privat doc.) / 7
-
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-27
-28
-28
-28
-28
-28
-28
-28
-28
-28
-28
-27
-27
-27
-27
-
-17.203
-17.204
-17.205
-17.206
-17.207
-17.208
-17.209
-18.
-18.1
-19.
-19.1
-20.
-20.1
-20.2
-20.3
-20.4
-20.5
-20.6
-21.
-21.1
-21.2
-22.
-22.1
-
-27
 
 PS – Programme bipolaire
 
@@ -2658,6 +2705,30 @@ Médecin adjoint responsable d'unité
 
 27(27)
 
+Direction de la communication et du marketing
+
+Directrice de la communication et du marketing
+
+29(33)
+
+Direction de l'analyse médico-économique
+
+Directrice de l'analyse médico-économique
+
+30(33)
+
+Direction de la direction des opérations
+
+Directrice de la direction des opérations
+
+30(33)
+
+28
+27
+27
+27
+27
+27
 27
 
 Clinique de Joli-Mont
@@ -2707,8 +2778,6 @@ Directrice des ressources humaines
 27
 
 Fondation pour les terrains industriels de Genève
-31
-
 Direction
 
 Directeur
@@ -2717,14 +2786,15 @@ Finances, contrôle interne, ressources humaines et communication
 
 Responsable financier et administratif
 
+31
 27(28)
+
+Fondation pour l'animation socioculturelle(31)
+FASe
 
 Secrétaire général
 
 27(31)
-
-Fondation pour l'animation socioculturelle(31)
-FASe
 
 RSG
 
@@ -2824,8 +2894,10 @@ vigueur
 10.03.2011
 
 16.03.2011
+05.10.2011
 
 24.03.2011
+13.10.2011
 
 Modifications et commentaire :
 1. n. : 13A-13F, 14/2;
@@ -2876,3 +2948,5 @@ a. : annexe (3.8, 4.5 ( d. : 4.6-4.13 >>
 4.5-4.12), 4.14 (d. : 4.15-4.23 >>
 4.13-4.21), 10.5-10.6 (d. : 10.7-10.16 >> 10.5-10.14), 14.2)
 32. n. : 11D
+33. n. : annexe (1.2, 2.4, 2.5, 2.6, 7.26, 10.15, 17.210, 17.211, 17.212);
+n.t. : annexe (barre de titre)
