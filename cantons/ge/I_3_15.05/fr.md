@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 3 15.05"
 title: "Règlement relatif à la répartition des bénéfices de la Loterie romande"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/179556/fr"
+version: "2011-10-13"
+source: "https://www.lexfind.ch/tolv/179557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31833"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 23 novembre 2009
 (Entrée en vigueur : 1 er décembre 2009)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur les loteries et les paris professionnels, du 8 juin 1923 (ci-après : la loi fédérale), et son ordonnance d'exécution, du 27 mai 1924;
 vu la convention intercantonale sur la surveillance, l'autorisation et la répartition du bénéfice de loteries et paris exploités sur le plan intercantonal ou sur l'ensemble de la Suisse, du 7
 janvier 2005 (ci-après : la convention intercantonale);
@@ -42,7 +42,10 @@ Le fonds est géré par un organe de répartition des bénéfices de la Loterie 
 10 à 15 du présent règlement.
 Art. 4 Revenus et charges
 1 Le fonds est crédité des sommes revenant au canton en application des articles 9 et 10 de la convention romande.
-2 Il est débité des attributions effectuées conformément aux articles 13 à 15 du présent règlement, ainsi que des frais liés à la gestion du fonds.
+2 Il est également crédité des montants restitués par une institution bénéficiaire. (3)
+3 Les liquidités et flux de trésorerie sont gérés de manière à ce que les fonds soient disponibles au moment où ils sont nécessaires aux décaissements. Le fonds doit être en mesure de
+couvrir les décaissements résultant de futures attributions.(3)
+4 Il est débité des attributions effectuées conformément aux articles 13 à 15 du présent règlement, ainsi que des frais liés à la gestion du fonds. (3)
 Art. 5 Liquidités
 1 Les liquidités du fonds sont déposées auprès de la trésorerie générale de l'Etat.
 2 Les conditions relatives au dépôt ainsi qu'à la rémunération des avoirs du fonds sont définies au préalable par convention avec le département des finances.
@@ -79,14 +82,17 @@ attribués au canton de Genève;
 b) de statuer sur les propositions d'attributions à des bénéficiaires actifs dans plusieurs cantons (art. 10, al. 4, de la convention romande et art. 10 des conditions-cadres
 romandes);
 c) de veiller à une utilisation des dons accordés conforme aux projets présentés;
-d) de mettre en place et maintenir le système de contrôle interne;
-e) d'assurer la gestion du fonds et l'établissement des états financiers;
-f) d'engager et de licencier le personnel éventuel du fonds, soumis par analogie à la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des
-établissements publics médicaux(2),du 4 décembre 1997;
-g) d'établir un règlement de fonctionnement qui doit être soumis à la ratification du département;
-h) d'établir et de publier un rapport annuel, conformément à l'article 9 du présent règlement.
+d) de formuler les propositions de révocation de dons; (3)
+e) d'assurer le versement des dons et le recouvrement des montants devant être restitués; (3)
+f) de mettre en place et maintenir le système de contrôle interne; (3)
+g) d'assurer la gestion du fonds et l'établissement des états financiers; (3)
+h) d'engager et de licencier le personnel éventuel du fonds, soumis par analogie à la loi générale relative au personnel de l'administration cantonale, du pouvoir judiciaire et des
+établissements publics médicaux(2),du 4 décembre 1997; (3)
+i) d'établir un règlement de fonctionnement qui doit être soumis à la ratification du département; (3)
+j) d'établir et de publier un rapport annuel, conformément à l'article 9 du présent règlement. (3)
 Art. 14 Critères de répartition
 1 Dans l'élaboration de ses propositions d'attributions des bénéfices de la Loterie romande, l'organe de répartition applique les conditions-cadres intercantonales, ainsi que les critères
+
 du présent règlement.
 2 Les bénéfices ne peuvent être attribués qu'en faveur de la bienfaisance ou de l'utilité publique; ils ne peuvent être destinés à assurer l'exécution d'obligations légales, de droit public,
 au sens de l'article 5 de la loi fédérale.
@@ -94,13 +100,25 @@ au sens de l'article 5 de la loi fédérale.
 les domaines de la vie culturelle ou artistique, de la santé, du handicap et du sport, de l'aide sociale, de la formation et de la recherche, de la conservation des monuments et des sites
 ainsi que dans la protection de la nature et de l'environnement.
 4 Vise un but de bienfaisance toute activité destinée à améliorer la situation matérielle d'un nombre déterminé de personnes dans le besoin.
-
 5 Nul ne peut se prévaloir d'un droit à l'attribution de montants en provenance du fonds.
+Art. 14A(3) Révocation
+1 Une attribution peut être révoquée, en tout ou partie, lorsque, notamment :
+a) les indications nécessaires au versement du don n'ont pas été communiquées dans un délai de 3 mois suivant la notification d'attribution;
+b) l'institution bénéficiaire n'a pas utilisé le don conformément aux conditions ayant conduit à son attribution;
+c) l'institution bénéficiaire a réalisé un bénéfice dans le cadre de l'exécution de son projet;
+d) le projet faisant l'objet du don a été sensiblement modifié, dans sa nature ou dans son ampleur, sans l'aval explicite de l'organe de répartition;
+e) l'institution bénéficiaire a occulté des éléments importants sur elle‑même ou sur son projet de manière à induire en erreur l'organe de répartition;
+f) l'institution bénéficiaire ne fournit pas dans les délais convenus les documents permettant d'attester l'utilisation conforme du don;
+g) le projet faisant l'objet du don n'a pas été réalisé dans un délai d'au maximum 36 mois suivant la notification d'attribution.
+2 Le montant ayant fait l'objet de la révocation doit être restitué au fonds.
+Art. 14B(3) Renonciation
+Lorsqu'une institution bénéficiaire renonce en tout ou partie à l'attribution accordée, elle restitue au fonds le montant en cause.
 Art. 15 Compétences du Conseil d'Etat
-1 Le Conseil d'Etat décide les attributions au vu des propositions de l'organe de répartition.
-2 Il désigne, en plus des membres constituant l'organe de répartition, une personne représentant le canton pour siéger au conseil d'administration de la Loterie romande (art. 21 des
-statuts de la Société de la Loterie romande).
-3 Les décisions du Conseil d'Etat ne sont pas susceptibles de recours.
+1 Le Conseil d'Etat décide les attributions et les révocations au vu des propositions de l'organe de répartition. (3)
+2 Le Conseil d'Etat prend acte des restitutions. (3)
+3 Il désigne, en plus des membres constituant l'organe de répartition, une personne représentant le canton pour siéger au conseil d'administration de la Loterie romande (art. 21 des
+statuts de la Société de la Loterie romande).(3)
+4 Les décisions du Conseil d'Etat ne sont pas susceptibles de recours. (3)
 
 Chapitre III Dispositions finales et transitoires
 Art. 16 Clause abrogatoire
@@ -131,10 +149,14 @@ Entrée en vigueur
 
 10.03.2010
 31.08.2010
+05.10.2011
 
 01.06.2010
 31.08.2010
+13.10.2011
 
 Modifications :
 1. n.t. : 11; a. : 12
 2. n.t. : rectification selon 7C/1, B 2 05 (13/f)
+3. n. : (d. : 4/2 >> 4/4) 4/2-3, ( d. : 13/d-h >> 13/f-j) 13/d-e, 14A, 14B, ( d. : 15/2-3 >> 15/3-4) 15/2;
+n.t. : 15/1
