@@ -4,8 +4,8 @@ sr: "0.451.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408"
 title: "Übereinkommen vom 5. Juni 1992 über die Biologische Vielfalt (mit Anhängen)"
 lang: "de"
-version: "2007-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20070320/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20070320-de-pdf-a.pdf"
+version: "2011-10-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1408_1408_1408/20111013/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1408_1408_1408-20111013-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 28. September 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 21. November 1994
 In Kraft getreten für die Schweiz am 19. Februar 1995
 
-(Stand am 20. März 2007)
+(Stand am 13. Oktober 2011)
 
 Präambel
 Die Vertragsparteien –
@@ -60,8 +60,7 @@ droht, das Fehlen einer völligen wissenschaftlichen Gewissheit nicht als Grund 
 das Aufschieben von Massnahmen zur Vermeidung oder weitestgehenden Verringerung einer solchen Bedrohung dienen sollte,
 ferner in Anbetracht dessen, dass die Grundvoraussetzung für die Erhaltung der
 biologischen Vielfalt darin besteht, die Ökosysteme und natürlichen Lebensräume in
-situ zu erhalten und lebensfähige Populationen von Arten in ihrer natürlichen
-Umgebung zu bewahren und wiederherzustellen,
+situ zu erhalten und lebensfähige Populationen von Arten in ihrer natürlichen Umgebung zu bewahren und wiederherzustellen,
 ferner in Anbetracht dessen, dass Ex-situ-Massnahmen, vorzugsweise im Ursprungsland, ebenfalls eine wichtige Rolle spielen,
 in Anerkennung der unmittelbaren und traditionellen Abhängigkeit vieler eingeborener und ortsansässiger Gemeinschaften mit traditionellen Lebensformen von biologischen Ressourcen sowie in Anerkennung dessen, dass eine gerechte Aufteilung der
 Vorteile aus der Anwendung traditioneller Kenntnisse, Innovationen und Gebräuche
@@ -145,15 +144,13 @@ bedeutet «genetische Ressourcen» genetisches Material von tatsächlichem oder
 potentiellem Wert;
 bedeutet «genetische Ressourcen zur Verfügung stellendes Land» das Land, das
 genetische Ressourcen bereitstellt, die aus In-situ-Quellen gewonnen werden, einschliesslich Populationen sowohl wildlebender als auch domestizierter Arten, oder
-die aus Ex-situ-Quellen entnommen werden, unabhängig davon, ob sie ihren
-Ursprung in diesem Land haben oder nicht;
+die aus Ex-situ-Quellen entnommen werden, unabhängig davon, ob sie ihren Ursprung in diesem Land haben oder nicht;
 bedeutet «genetisches Material» jedes Material pflanzlichen, tierischen, mikrobiellen
 oder sonstigen Ursprungs, das funktionale Erbeinheiten enthält;
 bedeutet «In-situ-Bedingungen» die Bedingungen, unter denen genetische Ressourcen in Ökosystemen und natürlichen Lebensräumen und – im Fall domestizierter
 oder gezüchteter Arten – in der Umgebung, in der sie ihre besonderen Eigenschaften
 entwickelt haben, leben,
-bedeutet «In-situ-Erhaltung» die Erhaltung von Ökosystemen und natürlichen
-Lebensräumen sowie die Bewahrung und Wiederherstellung lebensfähiger Populationen von Arten in ihrer natürlichen Umgebung und – im Fall domestizierter oder
+bedeutet «In-situ-Erhaltung» die Erhaltung von Ökosystemen und natürlichen Lebensräumen sowie die Bewahrung und Wiederherstellung lebensfähiger Populationen von Arten in ihrer natürlichen Umgebung und – im Fall domestizierter oder
 gezüchteter Arten – in der Umgebung, in der sie ihre besonderen Eigenschaften
 entwickelt haben;
 bedeutet «Lebensraum» den Ort oder den Gebietstyp, an beziehungsweise in dem
@@ -203,9 +200,8 @@ nationalen Hoheitsbereichs liegen;
 b)
 
 auf Verfahren und Tätigkeiten, die unter ihrer Hoheitsgewalt oder Kontrolle
-entweder innerhalb ihres nationalen Hoheitsbereichs oder ausserhalb der
-nationalen Hoheitsbereiche durchgeführt werden, unabhängig davon, wo
-diese Verfahren und Tätigkeiten sich auswirken.
+entweder innerhalb ihres nationalen Hoheitsbereichs oder ausserhalb der nationalen Hoheitsbereiche durchgeführt werden, unabhängig davon, wo diese
+Verfahren und Tätigkeiten sich auswirken.
 
 Art. 5
 
@@ -223,8 +219,7 @@ a)
 
 nationale Strategien, Pläne oder Programme zur Erhaltung und nachhaltigen
 Nutzung der biologischen Vielfalt entwickeln oder zu diesem Zweck ihre
-bestehenden Strategien, Pläne und Programme anpassen, in denen unter
-anderem die in diesem Übereinkommen vorgesehenen Massnahmen, die für
+bestehenden Strategien, Pläne und Programme anpassen, in denen unter anderem die in diesem Übereinkommen vorgesehenen Massnahmen, die für
 die jeweilige Vertragspartei von Belang sind, zum Ausdruck kommen;
 
 b)
@@ -285,8 +280,7 @@ ein System von Schutzgebieten oder Gebieten, in denen besondere Massnahmen zur E
 b)
 
 erforderlichenfalls Leitlinien für die Auswahl, Einrichtung und Verwaltung
-von Schutzgebieten oder Gebieten, in denen besondere Massnahmen zur
-Erhaltung der biologischen Vielfalt notwendig sind, entwickeln;
+von Schutzgebieten oder Gebieten, in denen besondere Massnahmen zur Erhaltung der biologischen Vielfalt notwendig sind, entwickeln;
 
 c)
 
@@ -296,9 +290,7 @@ verwalten, um ihre Erhaltung und nachhaltige Nutzung zu gewährleisten;
 
 d)
 
-den Schutz von Ökosystemen und natürlichen Lebensräumen sowie die
-Bewahrung lebensfähiger Populationen von Arten in ihrer natürlichen
-Umgebung fördern;
+den Schutz von Ökosystemen und natürlichen Lebensräumen sowie die Bewahrung lebensfähiger Populationen von Arten in ihrer natürlichen Umgebung fördern;
 
 e)
 
@@ -316,8 +308,7 @@ Mittel zur Regelung, Bewältigung oder Kontrolle der Risiken einführen oder
 beibehalten, die mit der Nutzung und Freisetzung der durch Biotechnologie
 hervorgebrachten lebenden modifizierten Organismen zusammenhängen, die
 nachteilige Umweltauswirkungen haben können, welche die Erhaltung und
-nachhaltige Nutzung der biologischen Vielfalt beeinträchtigen könnten,
-wobei auch die Risiken für die menschliche Gesundheit zu berücksichtigen
+nachhaltige Nutzung der biologischen Vielfalt beeinträchtigen könnten, wobei auch die Risiken für die menschliche Gesundheit zu berücksichtigen
 sind;
 
 Biologische Vielfalt
@@ -344,8 +335,7 @@ entstehenden Vorteile fördern;
 
 k)
 
-notwendige Rechtsvorschriften oder sonstige Regelungen zum Schutz
-bedrohter Arten und Populationen ausarbeiten oder beibehalten;
+notwendige Rechtsvorschriften oder sonstige Regelungen zum Schutz bedrohter Arten und Populationen ausarbeiten oder beibehalten;
 
 l)
 
@@ -444,8 +434,7 @@ a)
 
 Programme der wissenschaftlichen und technischen Bildung und Ausbildung
 in der Bestimmung, Erhaltung und nachhaltigen Nutzung der biologischen
-Vielfalt und ihrer Bestandteile einrichten beziehungsweise weiterführen
-sowie Unterstützung für solche Bildung und Ausbildung für die besonderen
+Vielfalt und ihrer Bestandteile einrichten beziehungsweise weiterführen sowie Unterstützung für solche Bildung und Ausbildung für die besonderen
 Bedürfnisse der Entwicklungsländer gewähren;
 
 b)
@@ -490,8 +479,7 @@ a)
 geeignete Verfahren einführen, die eine Umweltverträglichkeitsprüfung ihrer
 geplanten Vorhaben, die wahrscheinlich erhebliche nachteilige Auswirkungen auf die biologische Vielfalt haben, vorschreiben, mit dem Ziel, diese
 Auswirkungen zu vermeiden oder auf ein Mindestmass zu beschränken, und
-gegebenenfalls die Beteiligung der Öffentlichkeit an diesen Verfahren
-ermöglichen;
+gegebenenfalls die Beteiligung der Öffentlichkeit an diesen Verfahren ermöglichen;
 
 b)
 
@@ -555,8 +543,8 @@ Bedingungen und vorbehaltlich dieses Artikels.
 (5) Der Zugang zu genetischen Ressourcen bedarf der auf Kenntnis der Sachlage
 gegründeten vorherigen Zustimmung der Vertragspartei, die diese Ressourcen zur
 Verfügung stellt, sofern diese Vertragspartei nichts anderes bestimmt hat.
-(6) Jede Vertragspartei bemüht sich, wissenschaftliche Forschung auf der Grundlage genetischer Ressourcen, die von anderen Vertragsparteien zur Verfügung
-gestellt wurden unter voller Beteiligung dieser Vertragsparteien und nach Möglichkeit in deren Hoheitsgebiet zu planen und durchzuführen.
+(6) Jede Vertragspartei bemüht sich, wissenschaftliche Forschung auf der Grundlage genetischer Ressourcen, die von anderen Vertragsparteien zur Verfügung gestellt wurden unter voller Beteiligung dieser Vertragsparteien und nach Möglichkeit
+in deren Hoheitsgebiet zu planen und durchzuführen.
 (7) Jede Vertragspartei ergreift, sofern angebracht, in Übereinstimmung mit den
 Artikeln 16 und 19 Gesetzgebungs-, Verwaltungs- oder politische Massnahmen,
 erforderlichenfalls durch den in den Artikeln 20 und 21 festgelegten Finanzierungsmechanismus, mit dem Ziel, die Ergebnisse der Forschung und Entwicklung und die
@@ -594,8 +582,7 @@ Weitergabe von Technologie, die diese Ressourcen nutzt, einschliesslich Technolo
 gewähren, erforderlichenfalls über die Bestimmungen der Artikel 20 und 21, und
 zwar in Übereinstimmung mit dem Völkerrecht und im Einklang mit den Absätzen 4
 und 5 dieses Artikels.
-(4) Jede Vertragspartei ergreift, sofern angebracht, Gesetzgebungs-, Verwaltungsoder politische Massnahmen, um dafür zu sorgen, dass der private Sektor den
-Zugang zu der in Absatz 1 bezeichneten Technologie, ihre gemeinsame Entwicklung
+(4) Jede Vertragspartei ergreift, sofern angebracht, Gesetzgebungs-, Verwaltungsoder politische Massnahmen, um dafür zu sorgen, dass der private Sektor den Zugang zu der in Absatz 1 bezeichneten Technologie, ihre gemeinsame Entwicklung
 sowie ihre Weitergabe zum Nutzen sowohl der Regierungsinstitutionen als auch des
 privaten Sektors von Entwicklungsländern erleichtert, und beachtet dabei die in den
 Absätzen 1, 2 und 3 enthaltenen Verpflichtungen.
@@ -616,8 +603,7 @@ Informationsaustausch
 Natur- und Heimatschutz
 
 über Ausbildungs- und Überwachungsprogramme, Fachwissen, indigenes Wissen
-und traditionelle Kenntnisse an sich und in Verbindung mit den in Artikel 16 Absatz
-1 bezeichneten Technologien. Er umfasst auch, soweit durchführbar, die Rückführung von Informationen.
+und traditionelle Kenntnisse an sich und in Verbindung mit den in Artikel 16 Absatz 1 bezeichneten Technologien. Er umfasst auch, soweit durchführbar, die Rückführung von Informationen.
 Art. 18
 
 Technische und wissenschaftliche Zusammenarbeit
@@ -637,8 +623,7 @@ Entwicklung und Nutzung von Technologien, einschliesslich indigener und traditio
 diesem Zweck fördern die Vertragsparteien auch die Zusammenarbeit bei der Ausbildung von Personal und dem Austausch von Sachverständigen.
 (5) Die Vertragsparteien fördern im gegenseitigen Einvernehmen die Einrichtung
 von gemeinsamen Forschungsprogrammen und Gemeinschaftsunternehmen zur
-Entwicklung der Technologien, die für die Ziele dieses Übereinkommens von
-Belang sind.
+Entwicklung der Technologien, die für die Ziele dieses Übereinkommens von Belang sind.
 Art. 19
 
 Umgang mit Biotechnologie und Verteilung der daraus entstehenden
@@ -666,9 +651,7 @@ Handhabung und Verwendung der durch Biotechnologie hervorgebrachten lebenden
 modifizierten Organismen, die nachteilige Auswirkungen auf die Erhaltung und
 nachhaltige Nutzung der biologischen Vielfalt haben können.
 (4) Jede Vertragspartei übermittelt selbst alle verfügbaren Informationen über die
-Nutzung und die von ihr vorgeschriebenen Sicherheitsbestimmungen für den
-Umgang mit diesen Organismen sowie alle verfügbaren Informationen über die
-möglichen nachteiligen Auswirkungen der einzelnen betroffenen Organismen für die
+Nutzung und die von ihr vorgeschriebenen Sicherheitsbestimmungen für den Umgang mit diesen Organismen sowie alle verfügbaren Informationen über die möglichen nachteiligen Auswirkungen der einzelnen betroffenen Organismen für die
 Vertragspartei, in die diese Organismen eingebracht werden sollen, oder verpflichtet
 jede natürliche oder juristische Person in ihrem Hoheitsbereich, welche die in Absatz 3 bezeichneten Organismen zur Verfügung stellt, solche Informationen zu
 übermitteln.
@@ -746,8 +729,7 @@ zum Zugang zu den finanziellen Mitteln und zu ihrer Verwendung, wozu auch eine
 regelmässige Überwachung und Bewertung dieser Verwendung gehört. Die Konferenz der Vertragsparteien beschliesst Vorkehrungen zur Durchführung des Absatzes
 1 nach Konsultationen mit der Einrichtung, der die Erfüllung der Aufgaben des
 Finanzierungsmechanismus anvertraut ist.
-(3) Die Konferenz der Vertragsparteien überprüft spätestens zwei Jahre nach
-Inkrafttreten dieses Übereinkommens und danach in regelmässigen Abständen die
+(3) Die Konferenz der Vertragsparteien überprüft spätestens zwei Jahre nach Inkrafttreten dieses Übereinkommens und danach in regelmässigen Abständen die
 Wirksamkeit des nach diesem Artikel eingerichteten Mechanismus einschliesslich
 der in Absatz 2 genannten Kriterien und Leitlinien. Auf der Grundlage dieser Überprüfung ergreift die Konferenz der Vertragsparteien erforderlichenfalls geeignete
 Massnahmen, um die Wirksamkeit des Mechanismus zu verbessern.
@@ -785,8 +767,7 @@ Natur- und Heimatschutz
 
 a)
 
-legt sie die Form und die Zeitabstände für die Übermittlung der nach Artikel 26 vorzulegenden Informationen fest und prüft diese Informationen
-sowie die von Nebenorganen vorgelegten Berichte;
+legt sie die Form und die Zeitabstände für die Übermittlung der nach Artikel 26 vorzulegenden Informationen fest und prüft diese Informationen sowie die von Nebenorganen vorgelegten Berichte;
 
 b)
 
@@ -818,7 +799,8 @@ setzt sie die zur Durchführung des Übereinkommens für notwendig erachteten Ne
 
 h)
 
-nimmt sie über das Sekretariat Verbindung zu den Exekutivorganen von Übereinkünften auf, die sich mit Angelegenheiten im Rahmen des Übereinkommens befassen, um geeignete Formen der Zusammenarbeit mit ihnen
+nimmt sie über das Sekretariat Verbindung zu den Exekutivorganen von
+Übereinkünften auf, die sich mit Angelegenheiten im Rahmen des Übereinkommens befassen, um geeignete Formen der Zusammenarbeit mit ihnen
 festzulegen;
 
 i)
@@ -900,15 +882,13 @@ aufzeigen;
 
 d)
 
-Gutachten zu wissenschaftlichen Programmen und zur internationalen
-Zusammenarbeit bei der Forschung und Entwicklung im Zusammenhang mit
+Gutachten zu wissenschaftlichen Programmen und zur internationalen Zusammenarbeit bei der Forschung und Entwicklung im Zusammenhang mit
 der Erhaltung und nachhaltigen Nutzung der biologischen Vielfalt abgeben;
 
 e)
 
 wissenschaftliche, technische, technologische und methodologische Fragen
-beantworten, die ihm von der Konferenz der Vertragsparteien und ihren
-Nebenorganen vorgelegt werden.
+beantworten, die ihm von der Konferenz der Vertragsparteien und ihren Nebenorganen vorgelegt werden.
 
 (3) Die weiteren Einzelheiten der Aufgaben, des Mandats, der Organisation und der
 Arbeitsweise dieses Organs können von der Konferenz der Vertragsparteien festgelegt werden.
@@ -933,8 +913,7 @@ Beilegung von Streitigkeiten
 Anwendung dieses Übereinkommens bemühen sich die betroffenen Parteien um eine
 Lösung durch Verhandlungen.
 (2) Können die betroffenen Parteien eine Einigung durch Verhandlungen nicht
-erreichen, so können sie gemeinsam die guten Dienste einer dritten Partei in
-Anspruch nehmen oder um deren Vermittlung ersuchen.
+erreichen, so können sie gemeinsam die guten Dienste einer dritten Partei in Anspruch nehmen oder um deren Vermittlung ersuchen.
 (3) Bei der Ratifikation, der Annahme oder der Genehmigung dieses Übereinkommens oder beim Beitritt zum Übereinkommen oder jederzeit danach können ein
 Staat oder eine Organisation der regionalen Wirtschaftsintegration gegenüber dem
 Depositar schriftlich erklären, dass sie für eine Streitigkeit, die nicht nach Absatz 1
@@ -957,8 +936,7 @@ Beschlussfassung über Protokolle
 
 (1) Die Vertragsparteien arbeiten bei der Ausarbeitung von Protokollen zu diesem
 Übereinkommen und der Beschlussfassung darüber zusammen.
-(2) Protokolle werden auf einer Tagung der Konferenz der Vertragsparteien
-beschlossen.
+(2) Protokolle werden auf einer Tagung der Konferenz der Vertragsparteien beschlossen.
 (3) Der Wortlaut eines vorgeschlagenen Protokolls wird den Vertragsparteien
 mindestens sechs Monate vor der betreffenden Tagung vom Sekretariat übermittelt.
 Art. 29
@@ -978,12 +956,10 @@ Biologische Vielfalt
 Tagung der Vertragsparteien des betreffenden Protokolls beschlossen. Der Wortlaut
 einer vorgeschlagenen Änderung des Übereinkommens oder, sofern in einem Protokoll nichts anderes vorgesehen ist, des betreffenden Protokolls wird den Vertragsparteien der betreffenden Übereinkunft mindestens sechs Monate vor der Tagung,
 auf der die Änderung zur Beschlussfassung vorgeschlagen wird, vom Sekretariat
-übermittelt. Das Sekretariat übermittelt vorgeschlagene Änderungen auch den
-Unterzeichnern des Übereinkommens zur Kenntnisnahme.
+übermittelt. Das Sekretariat übermittelt vorgeschlagene Änderungen auch den Unterzeichnern des Übereinkommens zur Kenntnisnahme.
 (3) Die Vertragsparteien bemühen sich nach Kräften um eine Einigung durch Konsens über eine vorgeschlagene Änderung dieses Übereinkommens oder eines Protokolls. Sind alle Bemühungen um einen Konsens erschöpft und wird keine Einigung
 erzielt, so wird als letztes Mittel die Änderung mit Zweidrittelmehrheit der auf der
-Sitzung anwesenden und abstimmenden Vertragsparteien der betreffenden Übereinkunft beschlossen und vom Depositar allen Vertragsparteien zur Ratifikation,
-Annahme oder Genehmigung vorgelegt.
+Sitzung anwesenden und abstimmenden Vertragsparteien der betreffenden Übereinkunft beschlossen und vom Depositar allen Vertragsparteien zur Ratifikation, Annahme oder Genehmigung vorgelegt.
 (4) Die Ratifikation, Annahme oder Genehmigung von Änderungen wird dem
 Depositar schriftlich notifiziert. Nach Absatz 3 beschlossene Änderungen treten
 zwischen den Vertragsparteien, die sie angenommen haben, am neunzigsten Tag
@@ -1225,9 +1201,8 @@ Weise besetzt.
 Art. 3
 (1) Ist der Präsident des Schiedsgerichts innerhalb von zwei Monaten nach der
 Bestellung des zweiten Schiedsrichters nicht ernannt, so ernennt ihn der Generalsekretär der Vereinten Nationen auf Ersuchen einer der Parteien innerhalb einer weiteren Frist von zwei Monaten.
-(2) Hat eine der Streitparteien innerhalb von zwei Monaten nach Eingang des
-Antrags einen Schiedsrichter nicht bestellt, so kann die andere Partei den Generalsekretär davon in Kenntnis setzen, der die Ernennung innerhalb einer weiteren Frist
-von zwei Monaten vornimmt.
+(2) Hat eine der Streitparteien innerhalb von zwei Monaten nach Eingang des Antrags einen Schiedsrichter nicht bestellt, so kann die andere Partei den Generalsekretär davon in Kenntnis setzen, der die Ernennung innerhalb einer weiteren Frist von
+zwei Monaten vornimmt.
 Art. 4
 Das Schiedsgericht fällt seine Entscheidungen in Übereinstimmung mit diesem
 Übereinkommen, den betreffenden Protokollen sowie dem Völkerrecht.
@@ -1304,9 +1279,7 @@ Durchführung der endgültigen Entscheidung können von jeder Partei dem Schieds
 Teil 2
 Vergleich
 Art. 1
-Auf Antrag einer der Streitparteien wird eine Vergleichskommission gebildet.
-Sofern die Parteien nichts anderes vereinbaren, besteht die Kommission aus fünf
-Mitgliedern, zwei von jeder beteiligten Partei bestellten Mitgliedern und einem von
+Auf Antrag einer der Streitparteien wird eine Vergleichskommission gebildet. Sofern die Parteien nichts anderes vereinbaren, besteht die Kommission aus fünf Mitgliedern, zwei von jeder beteiligten Partei bestellten Mitgliedern und einem von
 diesen Mitgliedern einvemehmlich gewählten Präsidenten.
 
 27
@@ -1317,8 +1290,7 @@ Natur- und Heimatschutz
 
 Art. 2
 Bei Streitigkeiten zwischen mehr als zwei Parteien bestellen die Parteien mit demselben Interesse ihre Mitglieder für die Kommission einvernehmlich. Sind zwei oder
-mehr Parteien mit unterschiedlichen Interessen vorhanden oder besteht Unstimmigkeit darüber, ob sie dasselbe Interesse haben, so bestellen sie ihre Mitglieder
-getrennt.
+mehr Parteien mit unterschiedlichen Interessen vorhanden oder besteht Unstimmigkeit darüber, ob sie dasselbe Interesse haben, so bestellen sie ihre Mitglieder getrennt.
 Art. 3
 Sind innerhalb von zwei Monaten nach dem Antrag auf Bildung einer Vergleichskommission nicht alle Mitglieder der Kommission von den Parteien bestellt worden,
 so nimmt der Generalsekretär der Vereinten Nationen auf Ersuchen der Partei, die
@@ -1344,7 +1316,7 @@ Kommission.
 
 Biologische Vielfalt
 
-Geltungsbereich am 20. März 20073
+Geltungsbereich am 13. Oktober 20113
 Vertragsstaaten
 
 Ratifikation
@@ -1375,21 +1347,17 @@ Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien
+Brunei
 Bulgarien
 Burkina Faso
 Burundi
 Chile*
 China
+Hongkong
 Macau
 Cook-Inseln
 Costa Rica
 Côte d’Ivoire
-Dänemark
-Deutschland
-Dominica
-Dominikanische Republik
-Dschibuti
-Ecuador
 
 19. September
 2. Juni
@@ -1416,21 +1384,17 @@ Ecuador
 26. August
 12. Oktober
 28. Februar
+28. April
 17. April
 2. September
 15. April
 9. September
 5. Januar
+9. Mai
 15. Dezember
 20. April
 26. August
 29. November
-21. Dezember
-21. Dezember
-6. April
-25. November
-1. September
-23. Februar
 
 3
 
@@ -1461,21 +1425,17 @@ Inkrafttreten
 2002 B
 1995
 1994
+2008 B
 1996
 1993
 1997
 1994
 1993
+2011
 1999
 1993
 1994
 1994
-1993
-1993
-1994 B
-1996
-1994
-1993
 
 18. Dezember
 31. August
@@ -1502,21 +1462,17 @@ Inkrafttreten
 24. November
 10. Januar
 29. Mai
+27. Juli
 16. Juli
 29. Dezember
 14. Juli
 8. Dezember
 29. Dezember
+9. Mai
 20. Dezember
 29. Dezember
 24. November
 27. Februar
-21. März
-21. März
-5. Juli
-23. Februar
-30. November
-29. Dezember
 
 2002
 1994
@@ -1543,24 +1499,21 @@ Inkrafttreten
 2002
 1996
 1994
+2008
 1996
 1993
 1997
 1994
 1993
+2011
 1999
 1993
 1994
 1995
-1994
-1994
-1994
-1997
-1994
-1993
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 1995 1435, 2003 3787, 2007 1399 und 2011 4485. Eine aktualisierte Fassung des
+Geltungsbereiches findet sich auf der Internetseite des EDA
+(www.eda.admin.ch/vertraege).
 
 29
 
@@ -1573,11 +1526,16 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Dänemark
+Deutschland
+Dominica
+Dominikanische Republik
+Dschibuti
+Ecuador
 El Salvador
 Eritrea
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)*
+Europäische Union*
 Fidschi
 Finnland
 Frankreich*
@@ -1595,6 +1553,7 @@ Haiti
 Honduras
 Indien
 Indonesien
+Irak
 Iran
 Irland*
 Island
@@ -1611,30 +1570,16 @@ Kap Verde
 Kasachstan
 Katar
 Kenia
-Kirgisistan
-Kiribati
-Kolumbien
-Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Nord-)
 
+21. Dezember
+21. Dezember
+6. April
+25. November
+1. September
+23. Februar
 8. September
 21. März
 27. Juli
-
-1994
-1996 B
-1994
-
-7. Dezember
-19. Juni
-25. Oktober
-
-1994
-1996
-1994
-
 21. Dezember
 25. Februar
 27. Juli
@@ -1653,6 +1598,7 @@ Korea (Nord-)
 31. Juli
 18. Februar
 23. August
+28. Juli
 6. August
 22. März
 12. September
@@ -1669,14 +1615,20 @@ Korea (Nord-)
 6. September
 21. August
 26. Juli
-6. August
-16. August
-28. November
-29. September
-1. August
-3. Dezember
-26. Oktober
 
+30
+
+Inkrafttreten
+
+1993
+1993
+1994 B
+1996
+1994
+1993
+1994
+1996 B
+1994
 1993
 1993
 1994
@@ -1695,6 +1647,7 @@ Korea (Nord-)
 1995
 1994
 1994
+2009 B
 1996
 1996
 1994
@@ -1711,14 +1664,16 @@ Korea (Nord-)
 1994
 1996
 1994
-1996 B
-1994 B
-1994
-1994
-1996
-1994
-1994
 
+21. März
+21. März
+5. Juli
+23. Februar
+30. November
+29. Dezember
+7. Dezember
+19. Juni
+25. Oktober
 21. März
 29. Dezember
 25. Oktober
@@ -1737,6 +1692,7 @@ Korea (Nord-)
 29. Oktober
 19. Mai
 21. November
+26. Oktober
 4. November
 20. Juni
 11. Dezember
@@ -1753,14 +1709,16 @@ Korea (Nord-)
 5. Dezember
 19. November
 24. Oktober
-4. November
-14. November
-26. Februar
-28. Dezember
-30. Oktober
-3. März
-24. Januar
 
+1994
+1994
+1994
+1997
+1994
+1993
+1994
+1996
+1994
 1994
 1993
 1994
@@ -1779,6 +1737,7 @@ Korea (Nord-)
 1995
 1994
 1994
+2009
 1996
 1996
 1994
@@ -1795,17 +1754,6 @@ Korea (Nord-)
 1994
 1996
 1994
-1996
-1994
-1995
-1994
-1996
-1995
-1995
-
-30
-
-Inkrafttreten
 
 0.451.43
 
@@ -1816,6 +1764,13 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Kirgisistan
+Kiribati
+Kolumbien
+Komoren
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Nord-)
 Korea (Süd-)
 Kroatien
 Kuba*
@@ -1853,15 +1808,14 @@ Nauru
 Nepal
 Neuseeland
 Nicaragua
-Niederlande
-Aruba
-Niederländische Antillen
-Niger
-Nigeria
-Niue
-Norwegen
-Oman
 
+6. August
+16. August
+28. November
+29. September
+1. August
+3. Dezember
+26. Oktober
 3. Oktober
 7. Oktober
 8. März
@@ -1899,17 +1853,16 @@ Oman
 23. November
 16. September
 20. November
-12. Juli
-4. Juni
-4. Juni
-25. Juli
-29. August
-28. Februar
-9. Juli
-8. Februar
 
 Inkrafttreten
 
+1996 B
+1994 B
+1994
+1994
+1996
+1994
+1994
 1994
 1996
 1994
@@ -1947,15 +1900,14 @@ Inkrafttreten
 1993
 1993
 1995
-1994
-1999
-1999
-1995
-1994
-1996 B
-1993
-1995
 
+4. November
+14. November
+26. Februar
+28. Dezember
+30. Oktober
+3. März
+24. Januar
 1. Januar
 5. Januar
 6. Juni
@@ -1993,15 +1945,14 @@ Inkrafttreten
 29. Dezember
 29. Dezember
 18. Februar
-10. Oktober
-4. Juni
-4. Juni
-23. Oktober
-27. November
-27. Mai
-29. Dezember
-9. Mai
 
+1996
+1994
+1995
+1994
+1996
+1995
+1995
 1995
 1997
 1994
@@ -2039,118 +1990,129 @@ Inkrafttreten
 1993
 1993
 1996
-1994
-1999
-1999
-1995
-1994
-1996
-1993
-1995
+
 31
 
 0.451.43
 
-Vertragsstaaten
-
 Natur- und Heimatschutz
+
+Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+Niederlande
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
+Niger
+Nigeria
+Niue
+Norwegen
+Oman
 Österreich*
-18. August
 Pakistan
-26. Juli
 Palau
-6. Januar
 Panama
-17. Januar
 Papua-Neuguinea*
-16. März
 Paraguay
-24. Februar
 Peru
-7. Juni
 Philippinen
-8. Oktober
 Polen
-18. Januar
 Portugal*
-21. Dezember
 Ruanda
-29. Mai
 Rumänien
-17. August
 Russland
-5. April
 Salomoninseln
-3. Oktober
 Sambia
-28. Mai
 Samoa
-9. Februar
 San Marino
-28. Oktober
 São Tomé und Príncipe
-29. September
 Saudi-Arabien
-3. Oktober
 Schweden
-16. Dezember
 Schweiz*
-21. November
 Senegal
-17. Oktober
 Serbien
-1. März
 Seychellen
-22. September
 Sierra Leone
-12. Dezember
 Simbabwe
-11. November
 Singapur
-21. Dezember
 Slowakei
-25. August
 Slowenien
-9. Juli
+Somalia
 Spanien
-21. Dezember
 Sri Lanka
-23. März
 St. Kitts und Nevis
-7. Januar
 St. Lucia
-28. Juli
-St. Vincent und die Grenadinen 3. Juni
-Südafrika
-2. November
-Sudan*
-30. Oktober
-Suriname
-12. Januar
-Swasiland
-9. November
-Syrien
-4. Januar
-Tadschikistan
-29. Oktober
-Tansania
-8. März
-Thailand
-31. Oktober
-Timor-Leste
+
+12. Juli
+4. Juni
+4. Juni
+
+1994
+1999
+1999
+
 10. Oktober
-Togo
-4. Oktober
-Tonga
-19. Mai
-32
+4. Juni
+4. Juni
 
-Inkrafttreten
+1994
+1999
+1999
 
+4. Juni
+4. Juni
+25. Juli
+29. August
+28. Februar
+9. Juli
+8. Februar
+18. August
+26. Juli
+6. Januar
+17. Januar
+16. März
+24. Februar
+7. Juni
+8. Oktober
+18. Januar
+21. Dezember
+29. Mai
+17. August
+5. April
+3. Oktober
+28. Mai
+9. Februar
+28. Oktober
+29. September
+3. Oktober
+16. Dezember
+21. November
+17. Oktober
+1. März
+22. September
+12. Dezember
+11. November
+21. Dezember
+25. August
+9. Juli
+11. September
+21. Dezember
+23. März
+7. Januar
+28. Juli
+
+1999
+1999
+1995
+1994
+1996 B
+1993
+1995
 1994
 1994
 1999 B
@@ -2180,23 +2142,19 @@ Inkrafttreten
 1995
 1994
 1996
+2009 B
 1993
 1994
 1993
 1993 B
-1996 B
-1995
-1995
-1996
-1994
-1996
-1997 B
-1996
-2003
-2006
-1995
-1998 B
 
+4. Juni
+4. Juni
+23. Oktober
+27. November
+27. Mai
+29. Dezember
+9. Mai
 16. November
 24. Oktober
 6. April
@@ -2226,23 +2184,19 @@ Inkrafttreten
 20. März
 23. November
 7. Oktober
+10. Dezember
 21. März
 21. Juni
 29. Dezember
 29. Dezember
-1. September
-31. Januar
-28. Januar
-11. April
-7. Februar
-3. April
-27. Januar
-6. Juni
-29. Januar
-8. Januar
-2. Januar
-17. August
 
+1999
+1999
+1995
+1994
+1996
+1993
+1995
 1994
 1994
 1999
@@ -2272,84 +2226,111 @@ Inkrafttreten
 1996
 1994
 1996
+2009
 1994
 1994
 1993
 1993
-1996
-1996
-1996
-1996
-1995
-1996
-1998
-1996
-2004
-2007
-1996
-1998
+
+32
+
+Inkrafttreten
 
 0.451.43
 
 Biologische Vielfalt
+
+Inkrafttreten
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 
+St. Vincent und die Grenadinen
+Südafrika
+Sudan*
+Suriname
+Swasiland
+Syrien
+Tadschikistan
+Tansania
+Thailand
+Timor-Leste
+Togo
+Tonga
 Trinidad und Tobago
-1. August
 Tschad
-7. Juni
 Tschechische Republik
-3. Dezember
 Tunesien
-15. Juli
 Türkei
-14. Februar
 Turkmenistan
-18. September
 Tuvalu
-20. Dezember
 Uganda
-8. September
 Ukraine
-7. Februar
 Ungarn
-24. Februar
 Uruguay
-5. November
 Usbekistan
-19. Juli
 Vanuatu
-25. März
 Venezuela
-13. September
-Vereinigte Arabische Emirate 10. Februar
+Vereinigte Arabische Emirate
 Vereinigtes Königreich*
-3. Juni
 Britische Jungferninseln
-3. Juni
 Gibraltar
-3. Juni
 Jersey
-3. Juni
 Kaimaninseln
-3. Juni
 St. Helena und Nebengebiete
 (Ascension und Tristan da
 Cunha)
-3. Juni
 Vietnam
-16. November
-Zentralafrikanische Republik 15. März
+Zentralafrikanische Republik
 Zypern
-10. Juli
-*
 
-Inkrafttreten
+3. Juni
+2. November
+30. Oktober
+12. Januar
+9. November
+4. Januar
+29. Oktober
+8. März
+31. Oktober
+10. Oktober
+4. Oktober
+19. Mai
+1. August
+7. Juni
+3. Dezember
+15. Juli
+14. Februar
+18. September
+20. Dezember
+8. September
+7. Februar
+24. Februar
+5. November
+19. Juli
+25. März
+13. September
+10. Februar
+3. Juni
+3. Juni
+3. Juni
+3. Juni
+3. Juni
 
+1996 B
+1995
+1995
+1996
+1994
+1996
+1997 B
+1996
+2003
+2006
+1995
+1998 B
 1996
 1994
 1993
@@ -2371,6 +2352,18 @@ Inkrafttreten
 1994
 1994
 
+1. September
+31. Januar
+28. Januar
+11. April
+7. Februar
+3. April
+27. Januar
+6. Juni
+29. Januar
+8. Januar
+2. Januar
+17. August
 30. Oktober
 5. September
 3. März
@@ -2393,6 +2386,18 @@ Inkrafttreten
 1. September
 
 1996
+1996
+1996
+1996
+1995
+1996
+1998
+1996
+2004
+2007
+1996
+1998
+1996
 1994
 1994
 1993
@@ -2413,6 +2418,11 @@ Inkrafttreten
 1994
 1994
 
+3. Juni
+16. November
+15. März
+10. Juli
+
 1994
 1994
 1995
@@ -2428,9 +2438,11 @@ Inkrafttreten
 1995
 1996
 
+*
+
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz.
-Die französischen und englischen Texte können auf der Internet-Seite der Vereinten
+Die französischen und englischen Texte können auf der Internetseite der Vereinten
 Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
 Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
