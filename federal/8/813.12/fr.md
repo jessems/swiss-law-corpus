@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/468"
 title: "Ordonnance du 18 mai 2005 concernant la mise sur le marché et l'utilisation des produits biocides (Ordonnance sur les produits biocides, OPBio)"
 short: "OPBio"
 lang: "fr"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20110501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20110501-fr-pdf-a.pdf"
+version: "2011-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/468/20111015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-468-20111015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des produits biocides
 813.12
 
 (Ordonnance sur les produits biocides, OPBio)
-du 18 mai 2005 (Etat le 1er mai 2011)
+du 18 mai 2005 (Etat le 15 octobre 2011)
 
 Le Conseil fédéral suisse,
 vu la loi du 15 décembre 2000 sur les produits chimiques (LChim)1,
@@ -224,7 +224,7 @@ c.
 
 type de produits 23 (lutte contre d’autres vertébrés).
 
-Introduit par le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Introduit par le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 RS 814.912
 RS 814.911
@@ -398,12 +398,13 @@ d. autorisation AL, autorisation AnL et
 enregistrement octroyés en relation
 avec une formulation-cadre:
 
-e. autorisation AE:
-
 aussi longtemps que l’autorisation ou
 l’enregistrement du produit biocide sur
 lequel repose la formulation-cadre
 (produit-mère) est valable;
+
+e. autorisation AE:
+
 4 mois.
 
 1bis Dans les cas visés à l’al. 1, let. c, ch. 1 et 3, les produits biocides peuvent être
@@ -414,7 +415,7 @@ remis aux utilisateurs finaux pendant 12 mois encore après l’inscription de l
 enregistrement en lieu et place d’une autorisation AN ou AC peuvent être remis aux
 utilisateurs finaux ou être employés à titre professionnel ou commercial avec
 l’ancienne étiquette pendant douze mois à compter de l’obtention de l’autorisation
-AL ou de l’enregistrement. 19
+AL ou de l’enregistrement.19
 
 2 Le renouvellement d’une autorisation, d’un enregistrement ou d’une reconnais-
 
@@ -429,11 +430,11 @@ sance est régi par l’art. 26.
 
 Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1759).
-Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 Introduit par le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1759).
-Introduit par le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Introduit par le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 
 813.12
@@ -450,7 +451,7 @@ Listes des substances actives
 
 1 Pour l’autorisation, l’enregistrement ou la reconnaissance font foi, conformément à
 
-la directive 98/8/CE20, les listes de substances actives suivantes: 21
+la directive 98/8/CE20, les listes de substances actives suivantes:21
 a.
 
 liste I des substances actives et exigences y relatives pour inclusion dans les
@@ -498,9 +499,9 @@ Directive 98/8/CE du Parlement européen et du Conseil du 16 fév. 1998 concerna
 mise sur le marché des produits biocides, JO L 123 du 24.4.1998, p. 1, modifiée en
 dernier lieu par la directive 2010/51/UE, JO L 211 du 12.8.2010, p. 14. Ce texte peut être
 consulté à l’adresse suivante: www.cheminfo.ch.
-Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
-Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 Règlement (CE) no 1451/2007 de la Commission du 7 déc. 2007 concernant la seconde
 phase du programme de travail de dix ans visé à l’art. 16, par. 2, de la directive 98/8/CE
@@ -530,7 +531,7 @@ Mise sur le marché de substances actives
 
 rent dans la liste des substances actives notifiées et dont l’inscription à la liste I ou
 IA n’a pas été refusée sur la base d’une décision de l’UE peuvent être mises sur le
-marché pour inclusion dans des produits biocides. 28
+marché pour inclusion dans des produits biocides.28
 2 Toute personne qui entend mettre pour la première fois sur le marché une autre
 
 substance active en la destinant à l’inclusion dans des produits biocides doit présenter à l’ON des informations relatives à la substance active et à au moins un produit
@@ -574,10 +575,10 @@ conforme à l’usage prévu, ledit produit biocide:
 
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
 (RO 2007 851).
-Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 RS 813.11
-Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 RS 814.912
 
@@ -651,7 +652,7 @@ l’étiquetage soit modifié conformément à l’art. 38:
 33
 
 RS 814.911
-Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1759).
 
 9
@@ -728,9 +729,9 @@ après coup.
 Introduit par le ch. 3 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans
 l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 RS 814.911
-Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1759).
-Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1759).
 
 813.12
@@ -819,7 +820,7 @@ délai approprié pour compléter ledit dossier.
 39
 40
 
-Introduite par le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+Introduite par le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1759).
 RS 814.911
 Nouvelle teneur selon le ch. 3 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
@@ -899,7 +900,7 @@ b.44 pour un enregistrement:
 RS 814.911
 Nouvelle teneur selon le ch. 3 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
 dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
-Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1759).
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
 (RO 2007 851).
@@ -1084,16 +1085,16 @@ Inscription d’une substance active notifiée à la liste I ou IA
 1 Lorsqu’une substance active notifiée est inscrite sur la liste I ou IA, l’ON le com-
 
 munique au moment de la publication de la liste à tout titulaire d’une autorisation
-AN ou AC pour un produit biocide contenant cette substance active. 51
+AN ou AC pour un produit biocide contenant cette substance active.51
 
 50
 51
 
 14
 
-Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1759).
-Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 
 813.12
@@ -1103,7 +1104,7 @@ Produits biocides
 2 Lorsque toutes les substances actives notifiées d’un produit biocide sont inscrites
 
 sur la liste I ou IA, le titulaire de l’autorisation de ce produit biocide doit remettre à
-l’ON, au plus tard au moment de l’inscription de la dernière substance active: 52
+l’ON, au plus tard au moment de l’inscription de la dernière substance active:52
 a.
 
 une demande d’autorisation AL ou d’enregistrement, ou
@@ -1172,7 +1173,7 @@ b.
 si les conditions pour l’autorisation, l’enregistrement ou la reconnaissance
 du produit biocide ne sont plus remplies;
 
-Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 
 15
@@ -1250,7 +1251,7 @@ en vertu de l’art. 19, al. 2.53
 
 6 Les autorisations A
 
-nL accordées sur la base d’une évaluation et d’une recommandation émanant d’un Etat membre de l’UE ou de l’AELE ne sont pas renouvelables. 54
+nL accordées sur la base d’une évaluation et d’une recommandation émanant d’un Etat membre de l’UE ou de l’AELE ne sont pas renouvelables.54
 
 53
 54
@@ -1322,7 +1323,7 @@ bénéfice d’une autorisation AL ou AnL, d’un enregistrement ou d’une reco
 biocide, à compter de son autorisation ou de son enregistrement dans un Etat
 membre de l’UE ou de l’AELE;
 
-Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 
 17
@@ -1366,7 +1367,7 @@ Art. 30
 1 L’ON peut déroger aux dispositions des art. 4 et 5 et des sections 2 à 4, et autoriser
 
 certains produits biocides pour un emploi limité et contrôlé (autorisation AE), s’il
-n’y a pas d’autres moyens pour maîtriser un danger imprévu. 58
+n’y a pas d’autres moyens pour maîtriser un danger imprévu.58
 2 Les produits biocides doivent remplir les conditions prévues à l’art. 11, al. 1.
 3 L’autorisation AE est exclue pour les produits biocides consistant en des microorganismes génétiquement modifiés ou contenant de tels microorganismes.
 
@@ -1376,10 +1377,10 @@ n’y a pas d’autres moyens pour maîtriser un danger imprévu. 58
 
 18
 
-Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 RS 813.11
-Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 
 813.12
@@ -1594,7 +1595,7 @@ aux informations figurant sur la fiche de données de sécurité.
 
 2 La publication de données non confidentielles concernant des produits biocides est
 
-régie par l’art. 85, al. 6, OChim. 63
+régie par l’art. 85, al. 6, OChim.63
 
 Chapitre 5
 Classification, emballage, dénaturation, étiquetage et fiche de données
@@ -1612,16 +1613,16 @@ l’autorisation, de l’enregistrement ou de la reconnaissance.
 nées à être incorporées dans les produits biocides.
 3 En plus de la classification selon les al. 1 et 2, les produits biocides et les substan-
 
-ces actives peuvent être classés selon l’art. 56c OChim. 65
+ces actives peuvent être classés selon l’art. 56c OChim.65
 
 63
 64
 65
 
-Introduit par le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Introduit par le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 RS 813.11
-Introduit par le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Introduit par le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 
 21
@@ -1639,7 +1640,7 @@ biocides et des substances actives destinées à être incorporées dans les pro
 biocides et l’art. 56d, al. 1, OChim à celui des produits biocides et des substances
 actives classés selon l’art. 35, al. 3. Lorsque l’OChim parle de substances et de
 préparations dangereuses, il faut entendre tous les produits biocides et les substances
-actives destinées à être incorporées dans les produits biocides. 67
+actives destinées à être incorporées dans les produits biocides.67
 2 Les produits biocides susceptibles d’être confondus avec des denrées alimentaires
 
 au sens de la loi du 9 octobre 1992 sur les denrées alimentaires68 ou avec des aliments pour animaux au sens de l’art. 2, al. 1, de l’ordonnance du 26 mai 1999 sur les
@@ -1664,11 +1665,11 @@ l’usage prévu du produit biocide.
 2 Les art. 39 à 49 OChim70 s’appliquent par analogie à l’étiquetage des produits
 
 biocides et l’art. 56d OChim à celui des produits biocides classés selon l’art. 35,
-al. 3. Lorsque l’OChim parle de fabricant, il faut entendre le titulaire. 71
+al. 3. Lorsque l’OChim parle de fabricant, il faut entendre le titulaire.71
 3 En
 
 sus des données visées aux art. 39, 40 et, le cas échéant, 56d OChim,
-l’étiquetage doit porter les indications suivantes: 72
+l’étiquetage doit porter les indications suivantes:72
 
 66
 67
@@ -1697,14 +1698,14 @@ d.
 les usages pour lesquels le produit biocide est autorisé, enregistré ou reconnu;
 
 RS 813.11
-Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 RS 817.0
 RS 916.307
 RS 813.11
-Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
-Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 
 Produits biocides
@@ -1784,7 +1785,7 @@ l’emballage ou dans une notice explicative jointe à l’emballage.74
 74
 
 JOCE no L 262 du 17.10.2000, p. 21
-Nouvelle teneur selon le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+Nouvelle teneur selon le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1759).
 
 23
@@ -1799,7 +1800,7 @@ l’al. 4, let. b, doivent figurer sur l’étiquette.75
 6 Les art. 39 à 49 OChim s’appliquent par analogie à l’étiquetage des substances
 
 actives destinées à être incorporées dans les produits biocides, l’art. 56d OChim à
-celui des substances actives classées selon l’art. 35, al. 3. 76
+celui des substances actives classées selon l’art. 35, al. 3.76
 Art. 39
 
 Déclaration des microorganismes génétiquement modifiés
@@ -1850,9 +1851,9 @@ des produits biocides ainsi que les spécimens et les échantillons doivent êtr
 
 24
 
-Introduit par le ch. I de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+Introduit par le ch. I de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1759).
-Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 Nouvelle teneur selon le ch. 3 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
 dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
@@ -1923,7 +1924,7 @@ s’appliquent à la remise des produits biocides.88
 87
 88
 
-Introduit par le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Introduit par le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 RS 813.11
 Règlement (CE) no 1272/2008 du Parlement européen et du Conseil du 16 déc. 2008
@@ -2000,7 +2001,7 @@ art. 4 à 6 ORRChim95.
 
 RS 814.81
 RS 813.11
-Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 Nouvelle teneur selon le ch. 3 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
 dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
@@ -2043,7 +2044,7 @@ b.
 «Avant toute utilisation, lisez l’étiquette et les informations concernant le
 produit».
 
-4 L’art. 83 OChim97 s’applique par analogie aux échantillons. 98
+4 L’art. 83 OChim97 s’applique par analogie aux échantillons.98
 
 Chapitre 7
 Section 1
@@ -2089,7 +2090,7 @@ e.
 l’Office vétérinaire fédéral (OVF), pour la santé animale.
 RS 814.81
 RS 813.11
-Nouvelle teneur selon le ch. 1 de l'appendice à l'O du 10 nov. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 1 de l’appendice à l’O du 10 nov. 2010, en vigueur depuis le
 1er déc. 2010 (RO 2010 5223).
 RS 813.11
 
@@ -2357,33 +2358,126 @@ Introduit par le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril
 
 31
 
+813.12
+
+Produits chimiques
+
 Annexe 1108
 (art. 9, al. 1, let. a)
 
-813.12
+Liste I: substances actives et exigences y afférentes pour inclusion dans des produits biocides
+Explications
+1 La colonne «Date d’inscription» indique la date à laquelle l’inscription de la substance active entre en vigueur.
+2 Les substances actives évaluées par l’UE et inscrites dans cette liste sont énumérées d’après les critères suivants: symbole, chiffre par ordre
 
-Acide borique
-No CE: 233-139-2
-No CAS: 10043-35-3
+croissant et lettre par ordre alphabétique.
+Nom commun
 
-Acide borique
-
-Date d’expiration
-de l’inscription
-
-31 août 2021
-
-Date d’inscription
-
-1er septembre
-2011
+Dénomination de l’UICPA109
+Numéros d’identification
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
 
+977 g/kg
+Acétate de (Z,E)- (9Z,12E)-Acétate de
+tétradéca-9,12- tétradéca-9,12-diényle-1diényle
+yl
+No CE: sans objet
+No CAS: 30507-70-1
+
+108
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières110
+de
+produit
+
+1er février 2013
+
+31 janvier 2023
+
+19
+
+Lorsqu’ils examinent une demande d’autorisation d’un
+produit conformément aux art. 11 et 17 OPBio, les OE
+étudient, si cela est pertinent pour le produit en question, les utilisations ou les scénarios d’exposition et les
+risques pesant sur les populations et les milieux n’ayant
+pas été pris en considération de manière représentative
+dans l’évaluation des risques réalisée au niveau de
+l’UE.
+
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 2 nov. 2009 (RO 2009 5401). Mise à jour selon le ch. I des O de l’OFSP du 28 avril 2010 (RO 2010 1863),
+du 26 oct. 2010 (RO 2010 4925), du 4 avril 2011 (RO 2011 1403) et du 16 sept. 2011, en vigueur depuis le 15 oct. 2011 (RO 2011 4383 4533).
+109 Union internationale de chimie pure et appliquée/International Union of Pure and Applied Chemistry (IUPAC).
+110 Pour la mise en œuvre des principes communs de l’annexe VI de la directive 98/8/CE du Parlement européen et du Conseil du 16 février 1998 concernant
+la mise sur le marché des produits biocides, le contenu et les conclusions des rapports d’évaluation sont disponibles sur le site de la Commission européenne:
+http://ec.europa.eu/comm/environment/biocides/index.htm
+
+32
+
+813.12
+
+Produits biocides
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
+Les autorisations sont soumises à la condition suivante:
+les étiquettes des produits biocides contenant de
+l’acétate de (Z,E)-tétradéca-9,12-diényle doivent
+indiquer que ces produits ne doivent pas être utilisés
+dans des espaces où sont conservés des produits non
+emballés destinés à l’alimentation humaine ou animale.
+Acide nonanoï- Acide nonanoïque
+que, acide
+No CE: 203-931-2
+pélargonique
+No CAS: 112-05-0
+
+896 g/kg
+
+1er février 2013 31 janvier 2023
+
+19
+
+Lorsqu’ils examinent une demande d’autorisation d’un
+produit conformément aux art. 11 et 17 OPBio, les OE
+étudient, si cela est pertinent pour le produit en question, les utilisations ou les scénarios d’exposition et les
+risques pesant sur les populations et les milieux n’ayant
+pas été pris en considération de manière représentative
+dans l’évaluation des risques réalisée au niveau de
+l’UE.
+
+Acide borique
+
 990 g/kg
+
+1er septembre
+2011
+
 8
 
 Lorsqu’ils examinent une demande d’autorisation d’un
@@ -2396,42 +2490,25 @@ niveau de l’UE.
 Avant que l’ON accorde l’autorisation du produit, les
 OE évaluent les risques et veillent ensuite à ce que des
 mesures appropriées soient prises ou des conditions
-
-Type Dispositions particulières109
-de
-produit
-
-32
-
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 2 nov. 2009 (RO 2009 5401). Mise à jour selon le ch. I des O de l'OFSP du 28 avril 2010 (RO 2010 1863),
-du 26 oct. 2010 (RO 2010 4925) et du 4 avril 2011, en vigueur depuis le 1er mai 2011 (RO 2011 1403).
-109 Pour la mise en œuvre des principes communs de l’annexe VI de la directive 98/8/CE du Parlement européen et du Conseil du 16 fév. 1998 concernant
-la mise sur le marché des produits biocides, le contenu et les conclusions des rapports d’évaluation sont disponibles sur le site web de la Commission européenne: http://ec.europa.eu/comm/environment/biocides/index.htm
-
-108
-
-Dénomination de l’UICPA
-Numéros d’identification
-
-Nom commun
-
-croissant et lettre par ordre alphabétique.
-
-2 Les substances actives évaluées par l’UE et inscrites dans cette liste sont énumérées d’après les critères suivants: symbole, chiffre par ordre
-
-1 La colonne «Date d’inscription» indique la date à laquelle l’inscription de la substance active entre en vigueur.
-
-Explications
-
-Liste I: substances actives et exigences y afférentes pour inclusion dans des produits biocides
-
-Produits chimiques
+spécifiques imposées en vue d’atténuer les risques mis
+en évidence.
+L’autorisation du produit ne peut être accordée que
+lorsque la demande apporte la preuve que les risques
+peuvent être ramenés à un niveau acceptable.
 
 33
 
-Nom commun
+Acide borique
+No CE: 233-139-2
+No CAS: 10043-35-3
 
-Produits biocides
+31 août 2021
+
+813.12
+
+Produits chimiques
+
+Nom commun
 
 Dénomination de l’UICPA
 Numéros d’identification
@@ -2440,16 +2517,16 @@ Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
+
 Date d’inscription
 
 Date d’expiration
 de l’inscription
 
-spécifiques imposées en vue d’atténuer les risques mis
-en évidence.
-L’autorisation du produit ne peut être accordée que
-lorsque la demande apporte la preuve que les risques
-peuvent être ramenés à un niveau acceptable.
+Type Dispositions particulières
+de
+produit
+
 Les autorisations sont soumises aux conditions suivantes:
 1. les produits autorisés pour les usages industriels et
 professionnels doivent être utilisés avec un équipement de protection individuelle approprié, à moins
@@ -2465,64 +2542,69 @@ données de sécurité des produits autorisés pour une
 utilisation industrielle indiquent que le bois, après
 traitement, doit être stocké sous abri ou sur une surface en dur imperméable pour éviter des pertes
 directes dans le sol ou dans les eaux, et que les pertes doivent être récupérées en vue de leur réutilisation ou de leur élimination.
-
-Type Dispositions particulières
-de
-produit
-
-813.12
-
-Acrylaldéhyde
-No CE: 203-453-4
-No CAS: 107-02-8
-
-Acroléine
+Acide nonanoï- Acide nonanoïque
+que, acide
+N° CE: 203-931-2
+pélargonique
+N° CAS: 112-05-0
 
 34
 
-Alphachloralose (R)-1,2-O-(2,2,2trichloroéthylidène)α-D-glucofurannose
-No CE: 240-016-7
-No CAS: 15879-93-3
+896 g/kg
 
-Dénomination de l’UICPA
-Numéros d’identification
+1er février 2013
+
+31 janvier 2023
+
+19
+
+Lorsqu’ils examinent une demande d’autorisation d’un
+produit conformément aux art. 11 et 17 OPBio, les OE
+étudient, si cela est pertinent pour le produit en question, les utilisations ou les scénarios d’exposition et les
+
+813.12
+
+Produits biocides
 
 Nom commun
 
-Produits chimiques
-
-Date d’expiration
-de l’inscription
-
-31 août 2020
-
-30 juin 2021
-
-Date d’inscription
-
-1er septembre
-2010
-
-1er juillet 2011
-
-913 g/kg
-
-825 g/kg
+Dénomination de l’UICPA
+Numéros d’identification
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
 
-14
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
+risques pesant sur les populations et les milieux n’ayant
+pas été pris en considération de manière représentative
+dans l’évaluation des risques réalisée au niveau de
+l'UE.
+Acroléine
+
+35
+
+Acrylaldéhyde
+No CE: 203-453-4
+No CAS: 107-02-8
+
+913 g/kg
+
+1er septembre
+2010
+
+31 août 2020
 
 12
-
-Lorsqu’ils examinent une demande d’autorisation d’un
-produit conformément aux art. 11 et 17 OPBio, les OE
-étudient, si cela est pertinent pour le produit en question,
-les populations susceptibles d’être exposées au produit et
-les utilisations ou scénarios d’exposition n’ayant pas été
 
 Lorsqu’ils examinent une demande d’autorisation d’un
 produit conformément aux art. 11 et 17 OPBio, les OE
@@ -2535,8 +2617,7 @@ conditions suivantes:
 1. les eaux usées contenant de l’acroléine sont contrôlées avant d’être rejetées, à moins qu’il ne puisse
 être prouvé que les risques pour l’environnement
 peuvent être réduits par d’autres moyens. Si cela
-s’avère nécessaire au regard des risques pour le
-milieu marin, les eaux usées sont stockées dans des
+s’avère nécessaire au regard des risques pour le milieu marin, les eaux usées sont stockées dans des
 citernes ou des réservoirs ou traitées de manière
 appropriée avant d’être rejetées,
 2. les produits autorisés à des fins industrielles ou
@@ -2548,54 +2629,43 @@ pour les utilisateurs industriels ou professionnels
 peuvent être ramenés à un niveau acceptable par
 d’autres moyens.
 
-Type Dispositions particulières
-de
-produit
-
 813.12
 
-Trioxyde de dibore
-No CE: 215-125-8
-No CAS: 1303-86-2
-
-Anhydride
-borique
-
-35
-
-Dénomination de l’UICPA
-Numéros d’identification
+Produits chimiques
 
 Nom commun
-
-Produits biocides
-
-Date d’expiration
-de l’inscription
-
-31 août 2021
-
-Date d’inscription
-
-1er septembre
-2011
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
 
-975 g/kg
+Date d’inscription
 
-8
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
+Alphachloralose (R)-1,2-O-(2,2,2trichloroéthylidène)α-D-glucofurannose
+No CE: 240-016-7
+No CAS: 15879-93-3
+
+825 g/kg
+
+1er juillet 2011
+
+30 juin 2021
+
+14
 
 Lorsqu’ils examinent une demande d’autorisation d’un
 produit conformément aux art. 11 et 17 OPBio, les OE
-étudient, si cela est pertinent pour le produit en question, les populations susceptibles d’être exposées au
-produit et les utilisations ou scénarios d’exposition
-n’ayant pas été pris en considération de manière
-représentative dans l’évaluation des risques réalisée au
-
+étudient, si cela est pertinent pour le produit en question,
+les populations susceptibles d’être exposées au produit et
+les utilisations ou scénarios d’exposition n’ayant pas été
 pris en considération de manière représentative dans
 l’évaluation des risques réalisée au niveau de l’UE.
 Avant que l’ON accorde l’autorisation du produit, les
@@ -2621,30 +2691,60 @@ aversion et un colorant,
 3. seuls les produits destinés à être utilisés dans des
 caisses d’appâts inviolables et scellées sont autorisés.
 
-Type Dispositions particulières
-de
-produit
+Anhydride
+borique
+
+975 g/kg
+
+1er septembre
+2011
+
+31 août 2021
+
+8
+
+Lorsqu’ils examinent une demande d’autorisation d’un
+produit conformément aux art. 11 et 17 OPBio, les OE
+
+36
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Trioxyde de dibore
+No CE: 215-125-8
 
 813.12
 
-36
+Produits biocides
 
 Nom commun
 
 Dénomination de l’UICPA
 Numéros d’identification
 
-Produits chimiques
+No CAS: 1303-86-2
+
+37
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
+
 Date d’inscription
 
 Date d’expiration
 de l’inscription
 
+Type Dispositions particulières
+de
+produit
+
+étudient, si cela est pertinent pour le produit en question, les populations susceptibles d’être exposées au
+produit et les utilisations ou scénarios d’exposition
+n’ayant pas été pris en considération de manière
+représentative dans l’évaluation des risques réalisée au
 niveau de l’UE.
 Avant que l’ON accorde l’autorisation du produit, les
 OE évaluent les risques et veillent ensuite à ce que des
@@ -2668,49 +2768,51 @@ intempéries, à moins que n’aient été fournies des
 données démontrant que les produits rempliront les
 exigences des art. 11 et 17 OPBio, le cas échéant
 grâce à l’application de mesures appropriées
-visant à atténuer les risques. En particulier, les
-étiquettes ou les fiches de données de sécurité des
-produits autorisés pour une utilisation industrielle
-indiquent que le bois, après traitement, doit être
-stocké sous abri ou sur une surface en dur imper-
-
-Type Dispositions particulières
-de
-produit
 
 813.12
 
-Azote
-No CE: 231-783-9
-No CAS: 7727-37-9
-
-Azote
-
-37
-
-Dénomination de l’UICPA
-Numéros d’identification
+Produits chimiques
 
 Nom commun
 
-Produits biocides
-
-Date d’expiration
-de l’inscription
-
-31 août 2021
-
-Date d’inscription
-
-1er septembre
-2011
+Dénomination de l’UICPA
+Numéros d’identification
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
 
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
+visant à atténuer les risques. En particulier, les
+étiquettes ou les fiches de données de sécurité des
+produits autorisés pour une utilisation industrielle
+indiquent que le bois, après traitement, doit être
+stocké sous abri ou sur une surface en dur imperméable pour éviter des pertes directes dans le sol ou
+dans les eaux, et que les pertes doivent être récupérées en vue de leur réutilisation ou de leur élimination.
+Azote
+
+38
+
+Azote
+No CE: 231-783-9
+No CAS: 7727-37-9
+
 999 g/kg
+
+1er septembre
+2011
+
+31 août 2021
+
 18
 
 Lorsqu’ils examinent une demande d’autorisation d’un
@@ -2733,61 +2835,176 @@ Les autorisations sont soumises aux conditions suivantes:
 ces professionnels,
 2. des pratiques professionnelles et des méthodes de
 travail sûres doivent être appliquées pour réduire les
-risques au minimum, y compris la mise à disposition
-d’équipements de protection individuelle si nécessaire.
-
-méable pour éviter des pertes directes dans le sol ou
-dans les eaux, et que les pertes doivent être récupérées en vue de leur réutilisation ou de leur élimination.
-
-Type Dispositions particulières
-de
-produit
 
 813.12
 
-38
+Produits biocides
 
-3-[3-(4′-bromo[1,1′biphényl]-4-yl)-3- hydroxy-1-phénylpropyl]4-hydroxy-2H-1benzopyrane-2-one
-No CE: 249-205-9
-No CAS: 28772-56-7
+Nom commun
 
-Bromadiolone
-
-969 g/kg
-
-3-[3-(4’-bromobiphényl- 950 g/kg
-4-yl)-1,2,3,4- tétrahydro-1-naphtyl]- 4hydroxycoumarine
-No CE: 259-980-5
-No CAS: 56073-10-0
-
-Brodifacoum
+Dénomination de l’UICPA
+Numéros d’identification
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
 
-Dénomination de l’UICPA
-Numéros d’identification
-
-Nom commun
-
-Produits chimiques
+Date d’inscription
 
 Date d’expiration
 de l’inscription
 
-31 janvier 2017
+Type Dispositions particulières
+de
+produit
 
-30 juin 2016
+risques au minimum, y compris la mise à disposition
+d’équipements de protection individuelle si nécessaire.
+Bifenthrine
+
+39
+
+2-méthylbiphényl-3911 g/kg
+ylméthyl (1RS)- cis-3[(Z)-2-chloro-3,3,3trifluoroprop-1-enyl]-2,2diméthylcyclopropanecarboxylate
+No CE: sans objet
+No CAS: 82657-04-3
+
+1er février 2013
+
+31 janvier 2023
+
+8
+
+Lorsqu’ils examinent une demande d’autorisation d’un
+produit conformément aux art. 11 et 17 OPBio, les OE
+étudient, si cela est pertinent pour le produit en question, les utilisations ou les scénarios d’exposition et les
+risques pesant sur les populations et les milieux n’ayant
+pas été pris en considération de manière représentative
+dans l’évaluation des risques réalisée au niveau de
+l’UE.
+Les autorisations sont soumises aux conditions suivantes:
+1. les produits sont autorisés uniquement à des fins
+industrielles ou professionnelles, à moins qu’il ne
+soit démontré, dans la demande d’autorisation du
+produit, que les risques pour les utilisateurs non professionnels peuvent être ramenés à un niveau acceptable, conformément aux art. 11 et 17 OPBio,
+2. les produits autorisés à des fins industrielles ou
+professionnelles doivent être utilisés avec un équipement de protection individuelle approprié, à
+moins qu’il ne puisse être démontré, dans la demande d’autorisation du produit, que les risques pour les
+utilisateurs industriels ou professionnels peuvent
+être ramenés à un niveau acceptable par d’autres
+moyens,
+3. des mesures appropriées d’atténuation des risques
+doivent être prises pour protéger les sols et les eaux.
+En particulier, les étiquettes et, le cas échéant, les
+fiches de données de sécurité des produits autorisés
+
+813.12
+
+Produits chimiques
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
 
 Date d’inscription
 
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
+doivent indiquer que le bois fraîchement traité doit,
+après traitement, être stocké sous abri ou sur une
+surface en dur imperméable pour éviter des pertes
+directes dans le sol ou les eaux et que les quantités
+perdues lors de l’application du produit doivent être
+récupérées en vue de leur réutilisation ou de leur
+élimination,
+4. les produits ne doivent pas être autorisés pour le
+traitement in situ du bois à l’extérieur ni pour le bois
+qui sera exposé en permanence aux intempéries ou
+protégé des intempéries, mais souvent exposé à
+l’humidité, à moins que ne soient fournies des données démontrant que le produit remplira les exigences des art. 11 et 17 OPBio, le cas échéant grâce à
+des mesures appropriées d’atténuation des risques.
+Brodifacoum
+
+40
+
+3-[3-(4’-bromobiphényl- 950 g/kg
+4-yl)-1,2,3,4- tétrahydro-1-naphtyl]- 4hydroxycoumarine
+No CE: 259-980-5
+No CAS: 56073-10-0
+
 1er février 2012
+
+31 janvier 2017
+
+14
+
+Les autorisations sont soumises aux conditions suivantes:
+1. la concentration nominale de la substance active
+dans les produits n’excède pas 50 mg/ kg et seuls les
+produits prêts à l’emploi sont autorisés,
+2. les produits doivent contenir un agent provoquant
+une aversion et, s’il y a lieu, un colorant,
+3. les produits ne doivent pas être utilisés comme
+poison de piste,
+4. l’exposition directe et indirecte de l’homme, des
+animaux non visés et de l’environnement est minimisée par l’examen et l’application de toutes les
+mesures d’atténuation des risques disponibles et
+appropriées. Celles-ci incluent notamment la restriction du produit au seul usage professionnel, la fixation d’une limite maximale applicable à la taille du
+
+813.12
+
+Produits biocides
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
+conditionnement et l’obligation d’utiliser des caisses
+d’appâts inviolables et scellées.
+Bromadiolone
+
+3-[3-(4′-bromo[1,1′biphényl]-4-yl)-3- hydroxy-1-phénylpropyl]4-hydroxy-2H-1benzopyrane-2-one
+No CE: 249-205-9
+No CAS: 28772-56-7
+
+Chlorophacinone Chlorophacinone
+No CE: 223-003-0
+No CAS: 3691-35-8
+
+41
+
+969 g/kg
 
 1er juillet 2011
 
-14
+30 juin 2016
 
 14
 
@@ -2802,57 +3019,18 @@ poison de piste,
 4. l’exposition tant directe qu’indirecte de l’homme,
 des animaux non cibles et de l’environnement est
 réduite au minimum par l’examen et l’application de
-toutes les mesures d’atténuation des risques dispo-
+toutes les mesures d’atténuation des risques disponibles et appropriées. Celles-ci incluent notamment
+la restriction du produit au seul usage professionnel,
+la fixation d’une limite maximale applicable à la
+taille du conditionnement et l’obligation d’utiliser
+des caisses d’appâts inviolables et scellées.
 
-Les autorisations sont soumises aux conditions suivantes:
-1. la concentration nominale de la substance active
-dans les produits n’excède pas 50 mg/ kg et seuls les
-produits prêts à l’emploi sont autorisés,
-2. les produits doivent contenir un agent provoquant
-une aversion et, s’il y a lieu, un colorant,
-3. les produits ne doivent pas être utilisés comme
-poison de piste,
-4. l’exposition directe et indirecte de l’homme, des
-animaux non visés et de l’environnement est minimisée par l’examen et l’application de toutes les
-mesures d’atténuation des risques disponibles et
-appropriées. Celles-ci incluent notamment la restriction du produit au seul usage professionnel, la fixation d’une limite maximale applicable à la taille du
-conditionnement et l’obligation d’utiliser des caisses
-d’appâts inviolables et scellées.
-
-Type Dispositions particulières
-de
-produit
-
-813.12
-
-Dénomination de l’UICPA
-Numéros d’identification
-
-39
-
-Chlorophacinone Chlorophacinone
-No CE: 223-003-0
-No CAS: 3691-35-8
-
-Nom commun
-
-Produits biocides
-
-Date d’expiration
-de l’inscription
-
-30 juin 2016
-
-Date d’inscription
+978 g/kg
 
 1er juillet 2011
 
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
+30 juin 2016
 
-978 g/kg
 14
 
 Les autorisations sont soumises aux conditions suivantes:
@@ -2863,6 +3041,30 @@ l’emploi sont autorisés,
 2. les produits utilisés comme poison de piste sont mis
 sur le marché uniquement à destination des professionnels dûment formés,
 3. les produits contiennent un agent provoquant une
+
+813.12
+
+Produits chimiques
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
 aversion et, s’il y a lieu, un colorant,
 4. l’exposition tant directe qu’indirecte de l’homme,
 des animaux non cibles et de l’environnement est
@@ -2872,48 +3074,19 @@ la restriction du produit au seul usage professionnel,
 la fixation d’une limite maximale applicable à la
 taille du conditionnement et l’obligation d’utiliser
 des caisses d’appâts inviolables et scellées.
+Clothianidine
 
-nibles et appropriées. Celles-ci incluent notamment
-la restriction du produit au seul usage professionnel,
-la fixation d’une limite maximale applicable à la
-taille du conditionnement et l’obligation d’utiliser
-des caisses d’appâts inviolables et scellées.
-
-Type Dispositions particulières
-de
-produit
-
-813.12
-
-40
+42
 
 950 g/kg
 (E)-1-(2-chloro-1,3thiazole-5-ylméthyl)-3méthyl-2-nitroguanidine
 No CE: 433-460-1
 No CAS: 210880-92-5
 
-Clothianidine
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
-
-Dénomination de l’UICPA
-Numéros d’identification
-
-Nom commun
-
-Produits chimiques
-
-Date d’expiration
-de l’inscription
+1er février 2010
 
 31 janvier 2020
 
-Date d’inscription
-
-1er février 2010
 8
 
 Lorsque les OE examinent une demande d’autorisation d’un produit conformément aux art. 11 et 17
@@ -2930,9 +3103,34 @@ identifiés.
 L’autorisation ne peut être accordée que lorsque la
 demande apporte la preuve que les risques peuvent être
 réduits à un niveau acceptable.
-Les autorisations sont soumises aux conditions suivantes:
+Les autorisations sont soumises aux conditions
+suivantes:
 1. compte tenu des risques identifiés en ce qui concerne le sol, les eaux de surface et les eaux souterraines, les produits ne peuvent être autorisés
 pour le traitement de bois destiné à un usage
+
+813.12
+
+Produits biocides
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
 extérieur, à moins que des données ne soient fournies indiquant que les produits rempliront les
 exigences des art. 11 et 17 OPBio, le cas échéant
 grâce à des mesures d’atténuation des risques
@@ -2943,69 +3141,26 @@ industrielle doivent indiquer notamment que le bois
 traité doit être stocké après son traitement sur une
 surface en dur imperméable pour éviter des pertes
 directes dans le sol et que les pertes doivent être
+récupérées en vue de leur réutilisation ou de leur
+élimination.
+Coumatétralyl
 
-Type Dispositions particulières
-de
-produit
-
-813.12
-
-41
-
-31 juillet 2022
-
-1er août 2012
-
-tétrahydro-3,5-diméthyl- 960 g/kg
-1,3,5-thiadiazine-2thione
-No CE: 208-576-7
-No CAS: 533-74-4
-
-Dazomet
-
-30 juin 2016
-
-1er juillet 2011
-
-980 g/kg
+43
 
 Coumatétralyl
 No CE: 227-424-0
 No CAS: 5836-29-3
 
-Coumatétralyl
+980 g/kg
 
-Date d’expiration
-de l’inscription
+1er juillet 2011
 
-Date d’inscription
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
-
-Dénomination de l’UICPA
-Numéros d’identification
-
-Nom commun
-
-Produits biocides
-
-8
+30 juin 2016
 
 14
 
-Lorsqu’ils examinent une demande d’autorisation d’un
-produit conformément aux art. 11 et 17 OPBio, les OE
-étudient, si cela est pertinent pour le produit en question, les utilisations ou scénarios d’exposition ainsi que
-les risques pesant sur les populations et les milieux
-n’ayant pas été pris en considération de manière
-représentative dans l’évaluation des risques réalisée au
-niveau de l’UE. En particulier, les OE évaluent, le cas
-échéant, les risques liés à un usage autre que l’utilisation professionnelle à l’extérieur pour le traitement
-
-Les autorisations sont soumises aux conditions suivantes:
+Les autorisations sont soumises aux conditions
+suivantes:
 1. la concentration nominale de la substance active
 dans les produits autres que le poison de piste
 n’excède pas 375 mg/kg et seuls les produits prêts à
@@ -3023,60 +3178,54 @@ applicable à la taille du conditionnement et
 l’obligation d’utiliser des caisses d’appâts
 inviolables et scellées.
 
-récupérées en vue de leur réutilisation ou de leur
-élimination.
-
-Type Dispositions particulières
-de
-produit
-
 813.12
 
-42
+Produits chimiques
 
-N(dichlorofluoromethyl- > 96 % p/p
-thio)-N’,N’-diméhylNphénylsulfamide
-No CE: 214-118-7
-No CAS: 1085-98-9
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Dazomet
 
 Dichlofluanide
+
+44
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
 
-Dénomination de l’UICPA
-Numéros d’identification
-
-Nom commun
-
-Produits chimiques
+Date d’inscription
 
 Date d’expiration
 de l’inscription
 
-28 février 2019
+Type Dispositions particulières
+de
+produit
 
-Date d’inscription
+tétrahydro-3,5-diméthyl- 960 g/kg
+1,3,5-thiadiazine-2thione
+No CE: 208-576-7
+No CAS: 533-74-4
 
-1er mars 2009
+1er août 2012
+
+31 juillet 2022
+
 8
 
-Les autorisations sont soumises aux conditions suivantes:
-1. les produits autorisés à des fins industrielles ou
-professionnelles doivent être utilisés avec un équipement de protection personnel approprié,
-2. compte tenu des risques observés pour le sol, des
-mesures appropriées visant à atténuer les risques
-doivent être prises pour protéger le sol,
-3. les étiquettes ou les fiches de données de sécurité
-des produits autorisés pour une utilisation
-industrielle doivent indiquer que le bois traité doit
-être stocké après son traitement sur une surface en
-dur imperméable pour éviter des pertes directes dans
-le sol et que les pertes doivent être récupérées en
-vue de leur réutilisation ou de leur élimination.
-
+Lorsqu’ils examinent une demande d’autorisation d’un
+produit conformément aux art. 11 et 17 OPBio, les OE
+étudient, si cela est pertinent pour le produit en question, les utilisations ou scénarios d’exposition ainsi que
+les risques pesant sur les populations et les milieux
+n’ayant pas été pris en considération de manière
+représentative dans l’évaluation des risques réalisée au
+niveau de l’UE. En particulier, les OE évaluent, le cas
+échéant, les risques liés à un usage autre que l’utilisation professionnelle à l’extérieur pour le traitement
 curatif des poteaux de bois par injection de granulés.
 Les autorisations sont soumises à la condition suivante:
 les produits autorisés à des fins industrielles ou professionnelles doivent être utilisés avec un équipement de
@@ -3086,40 +3235,34 @@ que les risques pour les utilisateurs industriels ou
 professionnels peuvent être ramenés à un niveau
 acceptable par d’autres moyens.
 
-Type Dispositions particulières
-de
-produit
+N(dichlorofluoromethyl- > 96 % p/p
+thio)-N’,N’-diméhylNphénylsulfamide
+No CE: 214-118-7
+No CAS: 1085-98-9
+
+1er mars 2009
+
+28 février 2019
+
+8
+
+Les autorisations sont soumises aux conditions
+suivantes:
+1. les produits autorisés à des fins industrielles ou
+professionnelles doivent être utilisés avec un équipement de protection personnel approprié,
+2. compte tenu des risques observés pour le sol, des
+mesures appropriées visant à atténuer les risques
+doivent être prises pour protéger le sol,
+3. les étiquettes ou les fiches de données de sécurité
+des produits autorisés pour une utilisation
+industrielle doivent indiquer que le bois traité doit
+être stocké après son traitement sur une surface en
 
 813.12
 
-31 mars 2015
+Produits biocides
 
-1er avril 2010
-
-960 g/kg
-
-Difenacoum
-
-43
-
-31 juillet 2022
-
-1er août 2012
-
-970 g/kg
-
-N,N-diéthylN,N-diéthyl-mméta-toluamide toluamide
-No CE: 205-149-7
-No CAS: 134-62-3
-
-3-(3-biphényl-4-yl1,2,3,4-tétrahydro-1naphtyl)-4hydroxycoumarine
-No CE: 259-978-4
-No CAS: 56073-07-5
-
-Date d’expiration
-de l’inscription
-
-Date d’inscription
+Nom commun
 
 Dénomination de l’UICPA
 Numéros d’identification
@@ -3129,13 +3272,31 @@ de la substance active
 dans le produit biocide
 mis sur le marché
 
-Nom commun
+Date d’inscription
 
-Produits biocides
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
+dur imperméable pour éviter des pertes directes dans
+le sol et que les pertes doivent être récupérées en
+vue de leur réutilisation ou de leur élimination.
+Difenacoum
+
+3-(3-biphényl-4-yl1,2,3,4-tétrahydro-1naphtyl)-4hydroxycoumarine
+No CE: 259-978-4
+No CAS: 56073-07-5
+
+960 g/kg
+
+1er avril 2010
+
+31 mars 2015
 
 14
-
-19
 
 Les autorisations sont soumises aux conditions
 suivantes:
@@ -3144,45 +3305,16 @@ dans les produits n’excède pas 75 mg/kg, et seuls les
 produits prêts à l’emploi sont autorisés,
 2. les produits doivent contenir un agent provoquant
 une aversion et, s’il y a lieu, un colorant,
-3. ils ne doivent pas être utilisés comme poudre
-de piste,
+3. ils ne doivent pas être utilisés comme poudre de piste,
 4. l’exposition tant directe qu’indirecte de l’homme,
 des animaux non cibles et de l’environnement est
 minimisée par l’examen et l’application de toutes les
+mesures d’atténuation des risques disponibles et
+appropriées. Celles-ci incluent notamment la restriction du produit au seul usage professionnel, la
+fixation d’une limite maximale applicable aux dimensions du conditionnement et l’obligation
+d’utiliser des caisses d’appâts inviolables et scellées.
 
-Les autorisations sont soumises aux conditions suivantes:
-1. il convient de réduire au minimum le risque de base
-pour l’homme par l’étude et la mise en œuvre de
-mesures d’atténuation des risques appropriées,
-notamment, le cas échéant, la mention de consignes
-relatives à la quantité recommandée et à la fréquence d’application du produit sur la peau humaine,
-2. les étiquettes des produits destinés à l’application
-sur la peau humaine, les cheveux ou les vêtements
-doivent indiquer que le produit ne peut faire l’objet
-que d’une utilisation restreinte chez l’enfant de 2 à
-12 ans et qu’il ne peut être utilisé chez l’enfant de
-moins de 2 ans, sauf s’il est démontré dans la
-demande d’autorisation du produit que celui-ci satisfait aux conditions requises aux art. 11 et 17 OPBio
-en dehors de l’application de telles mesures,
-3. les produits doivent contenir des répulsifs pour
-prévenir leur ingestion.
-
-Type Dispositions particulières
-de
-produit
-
-813.12
-
-44
-
-dioxyde de carbone
-No CE: 204-696-9
-No CAS: 124-38-9
-
-Dioxyde
-de carbone
-
-990 ml/l
+Diféthialone
 
 3-[3-(4’-bromo
 976 g/kg
@@ -3190,46 +3322,13 @@ de carbone
 No CE: sans objet
 No CAS: 104653-34-1
 
-Diféthialone
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
-
-Dénomination de l’UICPA
-Numéros d’identification
-
-Nom commun
-
-Produits chimiques
-
-Date d’expiration
-de l’inscription
+1er novembre
+2009
 
 31 octobre
 2014
 
-31 octobre
-2019
-
-Date d’inscription
-
-1er novembre
-2009
-
-1er novembre
-2009
-
 14
-
-14
-
-Lorsqu’ils examinent une demande d’autorisation d’un
-produit conformément aux art. 11 et 17 OPBio,
-les OE évaluent les utilisations ou les scénarios
-d’exposition ainsi que les populations susceptibles
-d’être exposées au produit qui n’ont pas été pris en
 
 Les autorisations sont soumises aux conditions suivantes:
 1. la concentration nominale de la substance active
@@ -3240,6 +3339,32 @@ une aversion et, s’il y a lieu, un colorant,
 3. ils ne doivent pas être utilisés comme poudre de
 piste,
 4. l’exposition directe et indirecte de l’homme, des
+
+45
+
+813.12
+
+Produits chimiques
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
 animaux non cibles et de l’environnement doit être
 minimisée par l’examen et l’application de toutes les
 mesures d’atténuation des risques disponibles et
@@ -3247,62 +3372,35 @@ appropriées. Celles-ci incluent notamment la restriction du produit au seul usa
 l’établissement d’une limite maximale applicable
 aux dimensions du conditionnement et l’obligation
 d’utiliser des caisses d’appâts inviolables et scellées.
+Dioxyde
+de carbone
 
-mesures d’atténuation des risques disponibles et
-appropriées. Celles-ci incluent notamment la
-restriction du produit au seul usage professionnel, la
-fixation d’une limite maximale applicable aux
-dimensions du conditionnement et l’obligation
-d’utiliser des caisses d’appâts inviolables et
-scellées.
+dioxyde de carbone
+No CE: 204-696-9
+No CAS: 124-38-9
 
-Type Dispositions particulières
-de
-produit
-
-813.12
+Dioxyde de
+carbone
 
 990 ml/l
 
-dioxyde de
-carbone
+46
 
-45
-
-Dénomination de l’UICPA
-Numéros d’identification
-
-Nom commun
-
-Produits biocides
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
-
-31 octobre 2022 18
+990 ml/l
 
 1er novembre
-2012
+2009
 
-Lorsque les OE examinent une demande d’autorisation
-d’un produit conformément aux art. 11 et 17 OPBio, ils
-étudient, si cela est pertinent pour le produit en question, les utilisations ou les scénarios d’exposition ainsi
-que les risques pesant sur les populations et les milieux
-n’ayant pas été pris en considération de manière
-représentative dans l’évaluation des risques réalisée au
-niveau de l’UE.
-Avant que l’ON accorde l’autorisation du produit, les
-OE évaluent les risques et veillent ensuite à ce que des
-mesures appropriées soient prises ou des conditions
-spécifiques imposées en vue de réduire les risques mis
-en évidence.
-Les autorisations sont soumises aux conditions suivantes:
-1. le produit ne peut être vendu qu’à des professionnels
-formés à son utilisation, et son usage est réservé à
-ces professionnels.
+31 octobre
+2019
 
+14
+
+Lorsqu’ils examinent une demande d’autorisation d’un
+produit conformément aux art. 11 et 17 OPBio,
+les OE évaluent les utilisations ou les scénarios
+d’exposition ainsi que les populations susceptibles
+d’être exposées au produit qui n’ont pas été pris en
 considération de façon représentative dans l’évaluation
 des risques au niveau de l’UE.
 Avant que l’ON accorde l’autorisation du produit, les
@@ -3314,55 +3412,73 @@ accordée que si la demande d’autorisation démontre
 que les risques peuvent être ramenés à un niveau
 acceptable.
 
-Type Dispositions particulières
-de
-produit
+1er novembre
+2012
 
-Date d’expiration
-de l’inscription
+31 octobre 2022 18
 
-Date d’inscription
+Lorsque les OE examinent une demande d’autorisation
+d’un produit conformément aux art. 11 et 17 OPBio, ils
+étudient, si cela est pertinent pour le produit en question, les utilisations ou les scénarios d’exposition ainsi
+que les risques pesant sur les populations et les milieux
+n’ayant pas été pris en considération de manière
+représentative dans l’évaluation des risques réalisée au
 
 813.12
 
-46
+Produits biocides
 
-éther 3-phénoxybenzy- 970 g/kg
-lique de 2-(4 éthoxyphényl)-2-méthylpropyle
-No CE: 407-980-2
-No CAS: 80844-07-1
+Nom commun
 
-Etofenprox
+Dénomination de l’UICPA
+Numéros d’identification
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
 
-Dénomination de l’UICPA
-Numéros d’identification
-
-Nom commun
-
-Produits chimiques
+Date d’inscription
 
 Date d’expiration
 de l’inscription
 
-31 janvier 2020
+Type Dispositions particulières
+de
+produit
 
-Date d’inscription
-
-1er février 2010
-8
-
+niveau de l’UE.
+Avant que l’ON accorde l’autorisation du produit, les
+OE évaluent les risques et veillent ensuite à ce que des
+mesures appropriées soient prises ou des conditions
+spécifiques imposées en vue de réduire les risques mis
+en évidence.
+Les autorisations sont soumises aux conditions
+suivantes:
+1. le produit ne peut être vendu qu’à des professionnels
+formés à son utilisation, et son usage est réservé à
+ces professionnels.
 2. des mesures appropriées sont prises pour protéger
 les opérateurs afin de réduire les risques au minimum, y compris la mise à disposition d’équipements
 de protection individuelle si nécessaire.
 3. des mesures appropriées sont prises pour protéger
 les personnes présentes, par exemple l’exclusion de
-ces personnes de la zone de traitement durant la
-fumigation.
+ces personnes de la zone de traitement durant la fumigation.
+Etofenprox
+
+47
+
+éther 3-phénoxybenzy- 970 g/kg
+lique de 2-(4 éthoxyphényl)-2-méthylpropyle
+No CE: 407-980-2
+No CAS: 80844-07-1
+
+1er février 2010
+
+31 janvier 2020
+
+8
+
 Lorsque les OE examinent une demande d’autorisation
 d’un produit conformément aux art. 11 et 17 OPBio, ils
 étudient les utilisations ou les scénarios d’exposition
@@ -3374,6 +3490,30 @@ du produit, les OE évaluent les risques. L’ON veille
 ensuite à l’aide de conditions ou charges spécifiques
 imposées à ce que des mesures appropriées soient
 prises en vue d’atténuer les risques identifiés.
+
+813.12
+
+Produits chimiques
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
 L’autorisation pour un produit ne peut être accordée
 que lorsque la demande apporte la preuve que les
 risques peuvent être réduits à un niveau acceptable.
@@ -3385,40 +3525,82 @@ utilisés tout au long de l’année sans que des données
 relatives à l’absorption par voie cutanée soient
 fournies afin de démontrer qu’il n’existe pas de
 risque lié à l’exposition chronique,
+2. les produits destinés à un usage industriel doivent
+être utilisés avec un équipement de protection
+individuelle approprié.
+Fénoxycarbe
 
-Type Dispositions particulières
-de
-produit
+48
+
+Ethyl 2-(4- phénoxyphé- 960 g/kg
+noxy) éthylcarbamate
+No CE: 276-696-7
+No CAS: 72490-01-8
+
+1er février 2013
+
+31 janvier 2023
+
+8
+
+Lorsqu’ils examinent une demande d’autorisation d’un
+produit conformément aux art. 11 et 17 OPBio, les OE
+étudient, si cela est pertinent pour le produit en question, les utilisations ou les scénarios d’exposition et les
+risques pesant sur les populations et les milieux
+n’ayantpas été pris en considération de manière représentative dans l’évaluation des risques réalisée au
+niveau de l’UE. Les autorisations sont soumises aux
+conditions suivantes:
+1. des mesures appropriées d’atténuation des risques
+doivent être prises pour protéger les sols et les eaux.
+En particulier, les étiquettes et, le cas échéant, les
+fiches de données de sécurité des produits autorisés
+indiquent que le bois fraîchement traité doit être
+stocké sous abri et/ou sur une surface en dur imperméable pour éviter des pertes directes dans le sol ou
+dans les eaux et que les quantités perdues en raison
 
 813.12
 
-Dénomination de l’UICPA
-Numéros d’identification
-
-47
-
-Fenpropimorphe (+/–)-cis-4-[3-(p-tertbutylphényl)-2méthylpropyl]- 2,6diméthylmorpholine
-No CE: 266-719-9
-No CAS: 67564-91-4
+Produits biocides
 
 Nom commun
 
-Produits biocides
-
-930 g/kg
+Dénomination de l’UICPA
+Numéros d’identification
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
-Date d’expiration
-de l’inscription
-
-30 juin 2021
 
 Date d’inscription
 
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
+de l’application du produit doivent être récupérées
+en vue de leur réutilisation ou de leur élimination,
+2. les produits ne sont pas autorisés pour le traitement
+du bois qui sera utilisé dans les constructions en
+plein air situées à proximité de l’eau ou sur l’eau, à
+moins que ne soient fournies des données démontrant que les produits rempliront les exigences des
+art. 11 et 17 OPBio, le cas échéant grâce à des
+mesures appropriées d’atténuation des risques.
+Fenpropimorphe (+/–)-cis-4-[3-(p-tertbutylphényl)-2méthylpropyl]- 2,6diméthylmorpholine
+No CE: 266-719-9
+No CAS: 67564-91-4
+
+49
+
+930 g/kg
+
 1er juillet 2011
+
+30 juin 2021
+
 8
 
 Lorsqu’ils examinent une demande d’autorisation d’un
@@ -3436,58 +3618,67 @@ en évidence.
 L’autorisation du produit ne peut être accordée que
 lorsque la demande apporte la preuve que les risques
 peuvent être ramenés à un niveau acceptable.
-Les autorisations sont soumises aux conditions suivantes:
+Les autorisations sont soumises aux conditions
+suivantes:
 1. étant donné les hypothèses émises au cours de
 l’évaluation des risques, les produits autorisés à des
 fins industrielles doivent être utilisés avec un
 équipement de protection individuelle approprié, à
-moins qu’il ne puisse être prouvé dans la demande
-d’autorisation du produit que les risques pour les
-utilisateurs industriels peuvent être ramenés à un
-niveau acceptable par d’autres moyens,
-
-2. les produits destinés à un usage industriel doivent
-être utilisés avec un équipement de protection
-individuelle approprié.
-
-Type Dispositions particulières
-de
-produit
 
 813.12
 
-48
+Produits chimiques
 
-4-hydroxy-3955 g/kg
-[(1RS,3RS;1RS,3RS)1,2,3,4-tétrahydro-3[4-(4-trifluorométhylbenzyloxy)phényl]-1naphtyl]coumarine
-No CE: 421-960-0
-No CAS: 90035-08-8
+Nom commun
 
-Flocoumafen
+Dénomination de l’UICPA
+Numéros d’identification
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
 
-Dénomination de l’UICPA
-Numéros d’identification
-
-Nom commun
-
-Produits chimiques
+Date d’inscription
 
 Date d’expiration
 de l’inscription
 
+Type Dispositions particulières
+de
+produit
+
+moins qu’il ne puisse être prouvé dans la demande
+d’autorisation du produit que les risques pour les
+utilisateurs industriels peuvent être ramenés à un
+niveau acceptable par d’autres moyens,
+2. compte tenu des risques mis en évidence pour le sol
+et les eaux, des mesures appropriées visant à
+atténuer les risques doivent être prises pour protéger
+ces milieux. En particulier, les étiquettes ou les
+fiches de données de sécurité des produits autorisés
+pour une utilisation industrielle indiquent que le
+bois, après traitement, doit être stocké sous abri ou
+sur une surface en dur imperméable pour éviter des
+pertes directes dans le sol ou dans les eaux, et que
+les pertes doivent être récupérées en vue de leur
+réutilisation ou de leur élimination.
+Flocoumafen
+
+50
+
+955 g/kg
+4-hydroxy-3[(1RS,3RS;1RS,3RS)1,2,3,4-tétrahydro-3[4-(4-trifluorométhylbenzyloxy)phényl]-1naphtyl]coumarine
+No CE: 421-960-0
+No CAS: 90035-08-8
+
 1er octobre 2011 30 septembre
 2016
 
-Date d’inscription
-
 14
 
-Les autorisations sont soumises aux conditions suivantes:
+Les autorisations sont soumises aux conditions
+suivantes:
 1. la concentration nominale de la substance active
 dans les produits n’excède pas 50 mg/kg et seuls les
 produits prêts à l’emploi sont autorisés,
@@ -3499,89 +3690,50 @@ poison de piste,
 animaux non visés et de l’environnement est minimisée par l’examen et l’application de toutes les
 mesures d’atténuation des risques disponibles et
 appropriées. Celles-ci incluent notamment la restriction du produit au seul usage professionnel, la fixation d’une limite maximale applicable à la taille du
-conditionnement et l’obligation d’utiliser des caisses
-d’appâts inviolables et scellées.
-
-2. compte tenu des risques mis en évidence pour le sol
-et les eaux, des mesures appropriées visant à
-atténuer les risques doivent être prises pour protéger
-ces milieux. En particulier, les étiquettes ou les fiches de données de sécurité des produits autorisés
-pour une utilisation industrielle indiquent que le
-bois, après traitement, doit être stocké sous abri ou
-sur une surface en dur imperméable pour éviter des
-pertes directes dans le sol ou dans les eaux, et que
-les pertes doivent être récupérées en vue de leur réutilisation ou de leur élimination.
-
-Type Dispositions particulières
-de
-produit
 
 813.12
 
-difluorure de sulfuryle
-No CE: 220-281-5
-No CAS: 2699-79-8
-
-difluorure de sulfuryle
-No CE: 220-281-5
-No CAS: 2699-79-8
-
-Fluorure
-de sulfuryle
-
-Fluorure de
-sulfuryle
-
-49
-
-Dénomination de l’UICPA
-Numéros d’identification
+Produits biocides
 
 Nom commun
 
-Produits biocides
-
-Date d’expiration
-de l’inscription
-
-31 décembre
-2018
-
-30 juin 2021
-
-Date d’inscription
-
-1er janvier 2009
-
-1er juillet 2011
+Dénomination de l’UICPA
+Numéros d’identification
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
 
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
+conditionnement et l’obligation d’utiliser des caisses
+d’appâts inviolables et scellées.
+Fluorure
+de sulfuryle
+
+difluorure de sulfuryle
+No CE: 220-281-5
+No CAS: 2699-79-8
+
 > 994 g/kg
 
-994 g/kg
+1er janvier 2009
 
-18
+31 décembre
+2018
 
 8
 
-Les autorisations sont soumises aux conditions suivantes:
-1. les produits ne peuvent être vendus qu’à des professionnels formés à leur utilisation, et leur usage est
-réservé à ces professionnels,
-2. des mesures appropriées doivent être prises pour
-protéger les spécialistes de la fumigation et les personnes présentes durant la fumigation ainsi que pour
-ventiler les bâtiments ou autres espaces clos traités,
-3. les étiquettes ou les fiches de données de sécurité
-des produits indiquent qu’avant la fumigation d’un
-espace clos, il y a lieu d’enlever toute denrée
-alimentaire,
-4. les concentrations de fluorure de sulfuryle dans les
-hautes couches de la troposphère font l’objet d’une
-surveillance,
-
+Les autorisations sont soumises aux conditions
+suivantes:
 1. les produits ne peuvent être vendus qu’à des professionnels formés à leur utilisation, et leur usage est
 réservé à ces professionnels,
 2. des mesures visant à atténuer les risques doivent être
@@ -3593,16 +3745,78 @@ hautes couches de la troposphère doivent être surveillées,
 doivent être transmis tous les cinq ans, à compter
 du 1er janvier 2009, à l’ON.
 
+Fluorure de
+sulfuryle
+
+difluorure de sulfuryle
+No CE: 220-281-5
+No CAS: 2699-79-8
+
+994 g/kg
+
+1er juillet 2011
+
+30 juin 2021
+
+18
+
 Les autorisations sont soumises aux conditions
 suivantes:
+1. les produits ne peuvent être vendus qu’à des professionnels formés à leur utilisation, et leur usage est
+réservé à ces professionnels,
+2. des mesures appropriées doivent être prises pour
+protéger les spécialistes de la fumigation et les personnes présentes durant la fumigation ainsi que pour
+ventiler les bâtiments ou autres espaces clos traités,
+3. les étiquettes ou les fiches de données de sécurité
+des produits indiquent qu’avant la fumigation d’un
+espace clos, il y a lieu d’enlever toute denrée
+alimentaire,
+
+51
+
+813.12
+
+Produits chimiques
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
 
 Type Dispositions particulières
 de
 produit
 
-813.12
+4. les concentrations de fluorure de sulfuryle dans les
+hautes couches de la troposphère font l’objet d’une
+surveillance,
+5. les rapports relatifs à la surveillance visée au point 4
+doivent être transmis tous les cinq ans, au plus tard à
+compter de la cinquième année suivant
+l’autorisation, directement à l’ON. La limite de
+détection de l’analyse est de 0,5 ppt au minimum
+(équivalent à 2,1 ng de fluorure de sulfuryle/m3
+d’air de la troposhère).
+Indoxacarbe
+(masse de
+réaction
+composée des
+énantiomères
+S et R dans un
+rapport S:R
+de 75:25)
 
-50
+52
 
 796 g/kg
 Masse de réaction du
@@ -3617,36 +3831,11 @@ No CAS: 173584-44-6
 185608-75-7
 (énantiomère R)
 
-Indoxacarbe
-(masse de
-réaction
-composée des
-énantiomères
-S et R dans un
-rapport S:R
-de 75:25)
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
-
-Dénomination de l’UICPA
-Numéros d’identification
-
-Nom commun
-
-Produits chimiques
-
-Date d’expiration
-de l’inscription
+1er janvier 2010
 
 31 décembre
 2019
 
-Date d’inscription
-
-1er janvier 2010
 18
 
 Lorsqu’ils examinent une demande d’autorisation d’un
@@ -3664,56 +3853,58 @@ en évidence.
 L’autorisation du produit ne peut être accordée que
 lorsque la demande apporte la preuve que les risques
 peuvent être ramenés à un niveau acceptable.
-Les autorisations sont soumises aux conditions suivantes:
+Les autorisations sont soumises aux conditions
+suivantes:
 Des mesures appropriées visant à atténuer les risques
 doivent être prises afin de réduire au minimum l’exposition potentielle des humains, des espèces non visées et
-de l’environnement aquatique. En particulier, les étiquettes ou les fiches de données de sécurité des produits
-autorisés doivent porter les mentions suivantes:
-
-5. les rapports relatifs à la surveillance visée au point 4
-doivent être transmis tous les cinq ans, au plus tard à
-compter de la cinquième année suivant
-l’autorisation, directement à l’ON. La limite de
-détection de l’analyse est de 0,5 ppt au minimum
-(équivalent à 2,1 ng de fluorure de sulfuryle/m3
-d’air de la troposhère).
-
-Type Dispositions particulières
-de
-produit
+de l’environnement aquatique. En particulier, les étiquet-
 
 813.12
 
-Butylcarbamate de 3iodo-2-propynyle
-No CE: 259-627-5
-No CAS: 55406-53-6
-
-IPBC
-
-51
-
-Dénomination de l’UICPA
-Numéros d’identification
+Produits biocides
 
 Nom commun
 
-Produits biocides
-
-Date d’expiration
-de l’inscription
-
-30 juin 2020
-
-Date d’inscription
-
-1er juillet 2010
+Dénomination de l’UICPA
+Numéros d’identification
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
 
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
+tes ou les fiches de données de sécurité des produits
+autorisés doivent porter les mentions suivantes:
+1. ne pas placer dans des endroits accessibles aux
+enfants ou aux animaux de compagnie,
+2. tenir éloigné des systèmes d’évacuation des eaux,
+3. éliminer correctement les produits non utilisés et ne
+pas les déverser dans les égouts.
+Seuls les produits prêts à l’emploi sont autorisés pour
+les usages non professionnels.
+IPBC
+
+53
+
+Butylcarbamate de 3iodo-2-propynyle
+No CE: 259-627-5
+No CAS: 55406-53-6
+
 980 g/kg
+
+1er juillet 2010
+
+30 juin 2020
+
 8
 
 Les autorisations sont soumises aux conditions
@@ -3721,16 +3912,12 @@ suivantes:
 1. étant donné les risques auxquels peuvent être
 exposés les travailleurs, les produits autorisés à des
 fins industrielles ou professionnelles doivent être
-utilisés avec un équipement de protection
-individuelle approprié, à moins qu’il ne puisse être
-prouvé dans la demande d’autorisation du produit
-que les risques pour les utilisateurs industriels ou
-professionnels peuvent être ramenés à un niveau
-acceptable par d’autres moyens,
+utilisés avec un équipement de protection individuelle approprié, à moins qu’il ne puisse être prouvé
+dans la demande d’autorisation du produit que les
+risques pour les utilisateurs industriels ou professionnels peuvent être ramenés à un niveau acceptable par d’autres moyens,
 2. compte tenu des risques mis en évidence pour le sol
-et les eaux, des mesures appropriées visant à
-atténuer les risques doivent être prises pour protéger
-ces différents milieux. Les étiquettes ou les fiches de
+et les eaux, des mesures appropriées visant à atténuer les risques doivent être prises pour protéger ces
+différents milieux. Les étiquettes ou les fiches de
 données de sécurité des produits autorisés pour une
 utilisation industrielle indiquent notamment que le
 bois, après traitement, doit être stocké sous abri ou
@@ -3739,21 +3926,16 @@ pertes directes dans le sol ou dans les eaux, et que
 les pertes doivent être récupérées en vue de leur
 réutilisation ou de leur élimination.
 
-1. ne pas placer dans des endroits accessibles aux
-enfants ou aux animaux de compagnie,
-2. tenir éloigné des systèmes d’évacuation des eaux,
-3. éliminer correctement les produits non utilisés et ne
-pas les déverser dans les égouts.
-Seuls les produits prêts à l’emploi sont autorisés pour
-les usages non professionnels.
-
-Type Dispositions particulières
-de
-produit
-
 813.12
 
-52
+Produits chimiques
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+K-HDO
 
 1-oxyde de cyclohexyl- 977 g/kg
 hydroxydiazène,
@@ -3764,28 +3946,26 @@ hydratées du K-HDO)
 No CE: Non disponible
 No CAS: 66603-10-9
 
-K-HDO
+54
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
 
-Dénomination de l’UICPA
-Numéros d’identification
-
-Nom commun
-
-Produits chimiques
+Date d’inscription
 
 Date d’expiration
 de l’inscription
 
-30 juin 2020
-
-Date d’inscription
+Type Dispositions particulières
+de
+produit
 
 1er juillet 2010
+
+30 juin 2020
+
 8
 
 Lorsqu’ils examinent une demande d’autorisation d’un
@@ -3814,32 +3994,23 @@ bas âge, les produits ne sont pas utilisés pour le
 traitement du bois pouvant être en contact direct
 avec les enfants en bas âge.
 
-Type Dispositions particulières
-de
-produit
-
 813.12
 
-31 août 2021
+Produits biocides
 
-53
+Nom commun
 
-975 g/kg
+Dénomination de l’UICPA
+Numéros d’identification
 
-1er septembre
-2011
-
-Octaborate de
-Octaborate de disodium
-disodium tétra- tétrahydraté
-No CE: 234-541-0
-hydraté
-No CAS: 12280-03-4
-
-30 avril 2021
+Métofluthrine
 
 Date d’expiration
 de l’inscription
+
+Type Dispositions particulières
+de
+produit
 
 Isomère RTZ:
 La substance active 1er mai 2011
@@ -3862,25 +4033,96 @@ isomères:
 No CE: n.d.
 No CAS: 240494-70-6
 
-Date d’inscription
+30 avril 2021
 
-Métofluthrine
+18
+
+Lorsqu’ils examinent une demande d’autorisation d’un
+produit conformément aux art. 11 et 17 OPBio, les OE
+étudient, si cela est pertinent pour le produit en question, les utilisations ou les scénarios d’exposition ainsi
+que les risques pesant sur les populations et les milieux
+qui n’ont pas été pris en considération de manière
+représentative dans l’évaluation des risques réalisée à
+l’échelle de l’UE.
+
+1er août 2012
+
+31 juillet 2022
+
+19
+
+Les autorisations sont soumises aux conditions suivantes:
+1. il convient de réduire au minimum le risque de base
+pour l’homme par l’étude et la mise en œuvre de
+mesures d’atténuation des risques appropriées,
+notamment, le cas échéant, la mention de consignes
+relatives à la quantité recommandée et à la fréquence d’application du produit sur la peau humaine,
+2. les étiquettes des produits destinés à l’application
+sur la peau humaine, les cheveux ou les vêtements
+doivent indiquer que le produit ne peut faire l’objet
+que d’une utilisation restreinte chez l’enfant de 2 à
+12 ans et qu’il ne peut être utilisé chez l’enfant de
+
+N,N-diéthylN,N-diéthyl-mméta-toluamide toluamide
+No CE: 205-149-7
+No CAS: 134-62-3
+
+55
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
 
-Dénomination de l’UICPA
-Numéros d’identification
+970 g/kg
+
+Date d’inscription
+
+813.12
+
+Produits chimiques
 
 Nom commun
 
-Produits biocides
+Dénomination de l’UICPA
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
+moins de 2 ans, sauf s’il est démontré dans la
+demande d’autorisation du produit que celui-ci satisfait aux conditions requises aux art. 11 et 17 OPBio
+en dehors de l’application de telles mesures,
+3. les produits doivent contenir des répulsifs pour
+prévenir leur ingestion.
+Octaborate de
+Octaborate de disodium
+disodium tétra- tétrahydraté
+No CE: 234-541-0
+hydraté
+No CAS: 12280-03-4
+
+56
+
+975 g/kg
+
+1er septembre
+2011
+
+31 août 2021
 
 8
-
-18
 
 Lorsqu’ils examinent une demande d’autorisation d’un
 produit conformément aux art. 11 et 17 OPBio, les OE
@@ -3894,49 +4136,41 @@ OE évaluent les risques et veillent ensuite à ce que des
 mesures appropriées soient prises ou des conditions
 spécifiques imposées en vue d’atténuer les risques mis
 en évidence.
-
-Lorsqu’ils examinent une demande d’autorisation d’un
-produit conformément aux art. 11 et 17 OPBio, les OE
-étudient, si cela est pertinent pour le produit en question, les utilisations ou les scénarios d’exposition ainsi
-que les risques pesant sur les populations et les milieux
-qui n’ont pas été pris en considération de manière
-représentative dans l’évaluation des risques réalisée à
-l’échelle de l’UE.
-
-Type Dispositions particulières
-de
-produit
-
-813.12
-
-54
-
-Nom commun
-
-Dénomination de l’UICPA
-Numéros d’identification
-
-Produits chimiques
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
-Date d’inscription
-
-Date d’expiration
-de l’inscription
-
 L’autorisation du produit ne peut être accordée que
 lorsque la demande apporte la preuve que les risques
 peuvent être ramenés à un niveau acceptable.
-Les autorisations sont soumises aux conditions suivantes:
+Les autorisations sont soumises aux conditions
+suivantes:
 1. les produits autorisés pour les usages industriels et
 professionnels doivent être utilisés avec un équipement de protection individuelle approprié, à moins
 qu’il ne puisse être prouvé dans la demande
 d’autorisation du produit que les risques pour les
 utilisateurs industriels ou professionnels peuvent
 être ramenés à un niveau acceptable par d’autres
+
+813.12
+
+Produits biocides
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
 moyens,
 2. compte tenu des risques mis en évidence pour le sol
 et les eaux, les produits ne doivent pas être autorisés
@@ -3952,45 +4186,22 @@ sur une surface en dur imperméable pour éviter des
 pertes directes dans le sol ou dans les eaux, et que
 les pertes doivent être récupérées en vue de leur
 réutilisation ou de leur élimination.
-
-Type Dispositions particulières
-de
-produit
-
-813.12
-
-55
-
-Phosphure d’aluminium 830 g/kg
-No CE: 244-088-0
-No CAS: 20859-73-8
-
 Phosphure
 d’aluminium
 libérant de la
 phosphine
 
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
+57
 
-Dénomination de l’UICPA
-Numéros d’identification
-
-Nom commun
-
-Produits biocides
-
-Date d’expiration
-de l’inscription
-
-31 août 2021
-
-Date d’inscription
+Phosphure d’aluminium 830 g/kg
+No CE: 244-088-0
+No CAS: 20859-73-8
 
 1er septembre
 2011
+
+31 août 2021
+
 14
 
 Lorsqu’ils examinent une demande d’autorisation d’un
@@ -4006,6 +4217,30 @@ mesures appropriées soient prises ou des conditions
 spécifiques imposées en vue d’atténuer les risques mis
 en évidence.
 L’autorisation du produit ne peut être accordée que
+
+813.12
+
+Produits chimiques
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
 lorsque la demande apporte la preuve que les risques
 peuvent être ramenés à un niveau acceptable. En
 particulier, les produits ne sont pas autorisés en vue
@@ -4014,52 +4249,62 @@ fournies des données démontrant que les produits
 rempliront les exigences des art. art. 11 et 17 OPBio, le
 cas échéant grâce à des mesures d’atténuation des
 risques appropriées.
-Les autorisations sont soumises aux conditions suivantes:
+Les autorisations sont soumises aux conditions
+suivantes:
 1. les produits ne sont vendus qu’à des professionnels
 spécifiquement formés à leur utilisation, et leur usage est réservé à ces professionnels,
 2. compte tenu des risques mis en évidence pour les
 opérateurs, des mesures appropriées d’atténuation
 des risques doivent être prises, telles que l’utilisation
 d’un équipement de protection individuelle
-approprié, le recours à des applicateurs et la présen-
+approprié, le recours à des applicateurs et la présentation du produit sous une forme conçue pour
+ramener l’exposition de l’opérateur à un niveau
+acceptable,
+3. compte tenu des risques mis en évidence pour les
+espèces terrestres non visées, des mesures appropriées d’atténuation des risques doivent être prises,
+telles que l’absence de traitement pour les zones
+dans lesquelles sont présentes des espèces de mammifères fouisseurs autres que les espèces visées.
 
-Type Dispositions particulières
-de
-produit
+58
 
 813.12
 
-56
+Produits biocides
 
-Phosphure d’aluminium 830 g/kg
-No CE: 244-088-0
-No CAS: 20859-73-8
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
 
 Phosphure
 d’aluminium
 libérant de la
 phosphine
 
+Phosphure d’aluminium 830 g/kg
+No CE: 244-088-0
+No CAS: 20859-73-8
+
+59
+
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
 
-Dénomination de l’UICPA
-Numéros d’identification
-
-Nom commun
-
-Produits chimiques
+Date d’inscription
 
 Date d’expiration
 de l’inscription
 
-31 janvier 2022
-
-Date d’inscription
+Type Dispositions particulières
+de
+produit
 
 1er février 2012
+
+31 janvier 2022
+
 18
 
 Lorsqu’ils examinent une demande d’autorisation d’un
@@ -4082,59 +4327,63 @@ la forme de produits prêts à l’emploi,
 2. compte tenu des risques mis en évidence pour les
 opérateurs, des mesures appropriées d’atténuation
 des risques doivent être prises, telles que l’utilisation
-
-tation du produit sous une forme conçue pour
-ramener l’exposition de l’opérateur à un niveau
-acceptable,
-3. compte tenu des risques mis en évidence pour les
-espèces terrestres non visées, des mesures appropriées d’atténuation des risques doivent être prises,
-telles que l’absence de traitement pour les zones
-dans lesquelles sont présentes des espèces de mammifères fouisseurs autres que les espèces visées.
-
-Type Dispositions particulières
-de
-produit
+d’un équipement de protection individuelle et respiratoire approprié, le recours à des applicateurs et la
+présentation du produit sous une forme conçue pour
+ramener l’exposition des opérateurs à un niveau acceptable. Pour les utilisations en intérieur, ces mesures incluent également la protection des opérateurs
+et des travailleurs durant les fumigations, la protection des travailleurs lors de la réintégration des locaux (après fumigation) et la protection des personnes se trouvant à proximité contre la fuite de gaz,
 
 813.12
 
-57
+Produits chimiques
 
-RS 817.021.23
+Nom commun
 
-880 g/kg
-
-Diphosphure de
-trimagnésium
-No CE: 235-023-7
-No CAS: 12057-74-8
-
-Phosphure de
-magnésium
-libérant de la
-phosphine
-
-110
+Dénomination de l’UICPA
+Numéros d’identification
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
 
-Dénomination de l’UICPA
-Numéros d’identification
-
-Nom commun
-
-Produits biocides
+Date d’inscription
 
 Date d’expiration
 de l’inscription
 
-31 janvier 2022
+Type Dispositions particulières
+de
+produit
 
-Date d’inscription
+3. en ce qui concerne les produits qui contiennent du
+phosphure d’aluminium dont il est possible qu’il
+subsiste des résidus dans les denrées alimentaires,
+les étiquettes ou les fiches de données de sécurité
+des produits autorisés doivent contenir des instructions concernant leur emploi, telles que les périodes
+d’attente à respecter, qui garantissent le respect des
+dispositions de l’ordonnance du 26 juin 1995 sur les
+substances étrangères et les composants (OSEC)111.
+Phosphure de
+magnésium
+libérant de la
+phosphine
+
+111
+
+60
+
+Diphosphure de
+trimagnésium
+No CE: 235-023-7
+No CAS: 12057-74-8
+
+RS 817.021.23
+
+880 g/kg
 
 1er février 2012
+
+31 janvier 2022
 
 18
 
@@ -4145,50 +4394,6 @@ les risques pesant sur les populations et les milieux
 n’ayant pas été pris en considération de manière
 représentative dans l’évaluation des risques réalisée à
 l’échelle de l’UE. En particulier, les OE évaluent le cas
-
-d’un équipement de protection individuelle et respiratoire approprié, le recours à des applicateurs et la
-présentation du produit sous une forme conçue pour
-ramener l’exposition des opérateurs à un
-niveau acceptable. Pour les utilisations en intérieur,
-ces mesures incluent également la protection des
-opérateurs et des travailleurs durant les fumigations,
-la protection des travailleurs lors de la réintégration
-des locaux (après fumigation) et la protection des
-personnes se trouvant à proximité contre la fuite de
-gaz,
-3. en ce qui concerne les produits qui contiennent du
-phosphure d’aluminium dont il est possible qu’il
-subsiste des résidus dans les denrées alimentaires,
-les étiquettes ou les fiches de données de sécurité
-des produits autorisés doivent contenir des instructions concernant leur emploi, telles que les périodes
-d’attente à respecter, qui garantissent le respect des
-dispositions de l’ordonnance du 26 juin 1995 sur les
-substances étrangères et les composants (OSEC)110.
-
-Type Dispositions particulières
-de
-produit
-
-813.12
-
-58
-
-Nom commun
-
-Dénomination de l’UICPA
-Numéros d’identification
-
-Produits chimiques
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
-Date d’inscription
-
-Date d’expiration
-de l’inscription
-
 échéant les risques liés à l’utilisation en extérieur.
 Lorsqu’ils accordent l’autorisation du produit, les OE
 veillent à ce que des essais de résidus appropriés soient
@@ -4199,6 +4404,30 @@ vue d’atténuer les risques identifiés. Les autorisations
 sont soumises aux conditions suivantes:
 1. les produits sont exclusivement fournis à des professionnels dûment formés et utilisés par ceux-ci, sous
 la forme de produits prêts à l’emploi,
+
+813.12
+
+Produits biocides
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
 2. compte tenu des risques mis en évidence pour les
 opérateurs, des mesures appropriées d’atténuation
 des risques doivent être prises, telles que l’utilisation
@@ -4213,42 +4442,19 @@ les étiquettes ou les fiches de données de sécurité
 des produits autorisés doivent contenir des instructions concernant leur emploi, telles que les périodes
 d’attente à respecter, qui garantissent le respect des
 dispositions de l’OSEC.
+Propiconazole
 
-Type Dispositions particulières
-de
-produit
-
-813.12
-
-59
+61
 
 1-[[2-(2,4930 g/kg
 dichlorophényl)-4propyl-1,3-dioxolane-2yl]méthyl]-1H-1,2,4triazole
 No CE: 262-104-4
 No CAS: 60207-90-1
 
-Propiconazole
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
-
-Dénomination de l’UICPA
-Numéros d’identification
-
-Nom commun
-
-Produits biocides
-
-Date d’expiration
-de l’inscription
+1er avril 2010
 
 31 mars 2020
 
-Date d’inscription
-
-1er avril 2010
 8
 
 Les autorisations sont subordonnées aux conditions
@@ -4261,6 +4467,30 @@ individuelle approprié, à moins qu’il ne puisse être
 prouvé dans la demande d’autorisation du produit
 que les risques pour les utilisateurs industriels ou
 professionnels peuvent être ramenés à un niveau
+
+813.12
+
+Produits chimiques
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
 acceptable par d’autres moyens,
 2. compte tenu des risques mis en évidence pour le sol
 et les eaux, des mesures appropriées visant à
@@ -4280,25 +4510,7 @@ des données ne soient fournies indiquant que les
 produits rempliront les exigences des art. 11 et
 17 OPBio, le cas échéant grâce à des mesures
 d’atténuation des risques appropriées.
-
-Type Dispositions particulières
-de
-produit
-
-813.12
-
-60
-
-Spinosyne D
-(2S,3aR,5aS,5bS,9S,13S,
-14R, 16aS,16bR)-2-[(6désoxy-2,3,4-tri- Ométhyl-α-Lmannopyranosyl)oxy]-13[[(2R,5S,6R)-5- (diméthy-
-
-Spinosyne A
-(2R,3aS,5aR,5bS,9S,13S,
-14R, 16aS,16bR)-2-[(6désoxy-2,3,4-tri- Ométhyl-α-Lmannopyranosyl)oxy]-13[[(2R,5S,6R)-5- (diméthylamino)tétrahydro-6méthyl-2H-pyran-2yl]oxy]-9- éthyl2,3,3a,5a,5b,6,9,10,
-11,12,13,14,16a,16btétradécahydro-14méthyl-1H-as-indacéno
-[3,2-d]oxacyclododécin7,15- dione No CAS:
-131929-60-7
+Spinosad
 
 850 g/kg
 No CE: 434-300-1 No
@@ -4306,25 +4518,16 @@ CAS: 168316-95-8 Le
 spinosad est un mélange
 de 50 à 95 % de spinosyne A et de 5 à 50 % de
 spinosyne D.
+Spinosyne A
+(2R,3aS,5aR,5bS,9S,13S,
+14R, 16aS,16bR)-2-[(6désoxy-2,3,4-tri- O-
 
-Spinosad
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
-
-Dénomination de l’UICPA
-Numéros d’identification
-
-Nom commun
-
-Produits chimiques
-
-31 octobre 2022 18
+62
 
 1er novembre
 2012
+
+31 octobre 2022 18
 
 Lorsqu’ils examinent une demande d’autorisation d’un
 produit conformément aux art. 11 et 17 OPBio, les OE
@@ -4336,6 +4539,41 @@ l’échelle de l’UE. Les autorisations sont soumises aux
 conditions suivantes:
 1. les autorisations doivent faire l’objet des mesures
 appropriées d’atténuation des risques. En particulier,
+
+813.12
+
+Produits biocides
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+méthyl-α-Lmannopyranosyl)oxy]-13[[(2R,5S,6R)-5- (diméthylamino)tétrahydro-6méthyl-2H-pyran-2yl]oxy]-9- éthyl2,3,3a,5a,5b,6,9,10,
+11,12,13,14,16a,16btétradécahydro-14méthyl-1H-as-indacéno
+[3,2-d]oxacyclododécin7,15- dione No CAS:
+131929-60-7
+Spinosyne D
+(2S,3aR,5aS,5bS,9S,13S,
+14R, 16aS,16bR)-2-[(6désoxy-2,3,4-tri- Ométhyl-α-Lmannopyranosyl)oxy]-13[[(2R,5S,6R)-5- (diméthylamino)tétrahydro-6méthyl-2H-pyran-2yl]oxy]-9- éthyl2,3,3a,5a,5b,6,9,10,
+11,12,13,14,16a,16btétradécahydro-4,14méthyl-1H-asindacéno[3,2d]oxacyclododécin-7,15dione No CAS: 13192963-0
+
+63
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
 les produits destinés à un usage professionnel par
 pulvérisation doivent être utilisés avec un équipement de protection individuelle approprié, à moins
 qu’il ne puisse être prouvé, dans la demande
@@ -4349,50 +4587,40 @@ concentrations existantes conformément à l’OSEC
 et de prendre toutes les mesures d’atténuation des
 risques appropriées visant à garantir que les concentrations maximales en résidus ne sont pas dépassées.
 
-Type Dispositions particulières
-de
-produit
-
-Date d’expiration
-de l’inscription
-
-Date d’inscription
-
 813.12
 
-61
-
-Tébuconazole
+Produits chimiques
 
 Nom commun
 
-Produits biocides
-
-1-(4-chlorophényl)-4,4diméthyl-3-(1,2,4triazole1-ylméthyl)pentane3-ol
-No CE: 403-640-2
-No CAS: 107534-96-3
-
-lamino)tétrahydro-6méthyl-2H-pyran-2yl]oxy]-9- éthyl2,3,3a,5a,5b,6,9,10,
-11,12,13,14,16a,16btétradécahydro-4,14méthyl-1H-asindacéno[3,2d]oxacyclododécin-7,15dione No CAS: 13192963-0
-
 Dénomination de l’UICPA
 Numéros d’identification
-
-950 g/kg
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
 
-1er avril 2010
-
 Date d’inscription
-
-31 mars 2020
 
 Date d’expiration
 de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
+Tébuconazole
+
+1-(4-chlorophényl)-4,4diméthyl-3-(1,2,4triazole1-ylméthyl)pentane3-ol
+No CE: 403-640-2
+No CAS: 107534-96-3
+
+950 g/kg
+
+1er avril 2010
+
+31 mars 2020
 
 8
 
@@ -4414,13 +4642,8 @@ démontrant que les produits remplissent les exigences des art. 11 et 17 OPBio, 
 des mesures d’atténuationdes risques appropriées,
 sont fournies.
 
-Type Dispositions particulières
-de
-produit
-
-813.12
-
-62
+Tétraborate
+de disodium
 
 Tétraborate de disodium 990 g/kg
 No CE: 215-540-4
@@ -4431,30 +4654,11 @@ No CAS (pentahydrate):
 No CAS (décahydrate):
 1303-96-4
 
-Tétraborate
-de disodium
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
-
-Dénomination de l’UICPA
-Numéros d’identification
-
-Nom commun
-
-Produits chimiques
-
-Date d’expiration
-de l’inscription
+1er septembre
+2011
 
 31 août 2021
 
-Date d’inscription
-
-1er septembre
-2011
 8
 
 Lorsqu’ils examinent une demande d’autorisation d’un
@@ -4467,6 +4671,32 @@ niveau de l’UE.
 Avant que l’ON accorde l’autorisation du produit, les
 OE évaluent les risques et veillent ensuite à ce que des
 mesures appropriées soient prises ou des conditions
+
+64
+
+813.12
+
+Produits biocides
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
 spécifiques imposées en vue d’atténuer les risques mis
 en évidence.
 L’autorisation du produit ne peut être accordée que
@@ -4485,44 +4715,54 @@ et les eaux, les produits ne doivent pas être autorisés
 pour le traitement in situ du bois à l’extérieur ni
 pour le bois destiné à être exposé aux intempéries, à
 moins que n’aient été fournies des données démontrant que les produits rempliront les exigences des
+art. 11 et 17 OPBio, le cas échéant grâce à l’application de mesures appropriées visant à atténuer les
+risques. En particulier, les étiquettes ou les fiches de
+données de sécurité des produits autorisés pour une
+utilisation industrielle indiquent que le bois, après
+traitement, doit être stocké sous abri ou sur une surface en dur imperméable pour éviter des pertes directes dans le sol ou dans les eaux, et que les pertes
+doivent être récupérées en vue de leur réutilisation
+ou de leur élimination.
 
-Type Dispositions particulières
-de
-produit
+65
 
 813.12
 
-2-thiazol-4-yl-1Hbenzoimidazole
-No CE: 205-725-8
-No CAS: 148-79-8
-
-Thiabendazole
-
-63
-
-Dénomination de l’UICPA
-Numéros d’identification
+Produits chimiques
 
 Nom commun
 
-Produits biocides
-
-Date d’expiration
-de l’inscription
-
-30 juin 2020
-
-Date d’inscription
-
-1er juillet 2010
+Dénomination de l’UICPA
+Numéros d’identification
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
 
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
+Thiabendazole
+
+2-thiazol-4-yl-1Hbenzoimidazole
+No CE: 205-725-8
+No CAS: 148-79-8
+
 985 g/kg
+
+1er juillet 2010
+
+30 juin 2020
+
 8
+
+66
 
 Les autorisations sont soumises aux conditions
 suivantes:
@@ -4531,8 +4771,8 @@ l’évaluation des risques, les produits autorisés à des
 fins industrielles ou professionnelles, en ce qui
 concerne les opérations de traitement par double
 vide et par trempage, doivent être utilisés avec un
-équipement de protection individuelle approprié,
-à moins qu’il ne puisse être prouvé dans la demande
+équipement de protection individuelle approprié, à
+moins qu’il ne puisse être prouvé dans la demande
 d’autorisation du produit que les risques pour les
 utilisateurs industriels ou professionnels peuvent
 être ramenés à un niveau acceptable par d’autres
@@ -4544,52 +4784,55 @@ ces milieux; les étiquettes ou les fiches de données
 de sécurité des produits autorisés pour une utilisation industrielle indiquent notamment que le bois,
 après traitement, doit être stocké sous abri ou sur
 une surface en dur imperméable pour éviter des
-
-art. 11 et 17 OPBio, le cas échéant grâce à l’application de mesures appropriées visant à atténuer les
-risques. En particulier, les étiquettes ou les fiches de
-données de sécurité des produits autorisés pour une
-utilisation industrielle indiquent que le bois, après
-traitement, doit être stocké sous abri ou sur une surface en dur imperméable pour éviter des pertes
-directes dans le sol ou dans les eaux, et que les
-pertes doivent être récupérées en vue de leur réutilisation ou de leur élimination.
-
-Type Dispositions particulières
-de
-produit
+pertes directes dans le sol ou dans les eaux, et que
+les pertes doivent être récupérées en vue de leur
+réutilisation ou de leur élimination,
+3. les produits ne sont autorisés pour le traitement in
+situ du bois à l’extérieur et pour le bois qui sera
+exposé aux intempéries que si des données démontrant que les produits remplissent les exigences des
+art. 11 et 17 OPBio, le cas échéant grâce à des
+mesures d’atténuation des risques
+appropriées, sont fournies,.
 
 813.12
 
-(Z)-3-(6-chloro-3pyridylméthyl)1,3-thiazolidine-2ylidenecyanamide
-No CE: sans objet
-No CAS: 111988- 49-9
-
-Thiaclopride
-
-64
-
-Dénomination de l’UICPA
-Numéros d’identification
+Produits biocides
 
 Nom commun
 
-Produits chimiques
-
-975 g/kg
+Dénomination de l’UICPA
+Numéros d’identification
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
+
+Date d’inscription
+
 Date d’expiration
 de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
+Thiaclopride
+
+(Z)-3-(6-chloro-3pyridylméthyl)1,3-thiazolidine-2ylidenecyanamide
+No CE: sans objet
+No CAS: 111988- 49-9
+
+975 g/kg
+
+1er janvier 2010
 
 31 décembre
 2019
 
-Date d’inscription
-
-1er janvier 2010
 8
+
+67
 
 Lorsqu’ils examinent une demande d’autorisation d’un
 produit conformément à aux art. 11 et 17 OPBio, les
@@ -4609,41 +4852,6 @@ lorsque la demande apporte la preuve que les risques
 peuvent être ramenés à un niveau acceptable.
 Les autorisations sont soumises aux conditions
 suivantes:
-
-pertes directes dans le sol ou dans les eaux, et que
-les pertes doivent être récupérées en vue de leur
-réutilisation ou de leur élimination,
-3. les produits ne sont autorisés pour le traitement in
-situ du bois à l’extérieur et pour le bois qui sera
-exposé aux intempéries que si des données démontrant que les produits remplissent les exigences des
-art. 11 et 17 OPBio, le cas échéant grâce à des
-mesures d’atténuation des risques
-appropriées, sont fournies,.
-
-Type Dispositions particulières
-de
-produit
-
-813.12
-
-65
-
-Nom commun
-
-Produits biocides
-
-Dénomination de l’UICPA
-Numéros d’identification
-
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
-Date d’inscription
-
-Date d’expiration
-de l’inscription
-
 1. étant donné les hypothèses émises au cours de
 l’évaluation des risques, les produits autorisés à des
 fins industrielles ou professionnelles doivent être
@@ -4654,6 +4862,30 @@ risques pour les utilisateurs industriels ou professionnels peuvent être ramen�
 et les eaux, des mesures appropriées visant à atténuer les risques doivent être prises pour protéger ces
 milieux. En particulier, les étiquettes ou les fiches de
 données de sécurité des produits autorisés pour une
+
+813.12
+
+Produits chimiques
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
 utilisation industrielle indiquent que le bois après
 traitement doit être stocké sous abri ou sur une surface en dur imperméable pour éviter des pertes directes dans le sol ou dans les eaux, et que les quantités perdues doivent être récupérées en vue de leur
 réutilisation ou de leur élimination;
@@ -4666,40 +4898,18 @@ que n’aient été fournies des données démontrant que
 les produits rempliront les exigences des art. 11 et
 17 OPBio, le cas échéant grâce à des mesures
 d’atténuation des risques appropriées.
-
-Type Dispositions particulières
-de
-produit
-
-813.12
-
-Dénomination de l’UICPA
-Numéros d’identification
-
-66
-
 Thiaméthoxame thiaméthoxame
 No CE: 428-650-4
 No CAS: 153719-23-4
 
-Nom commun
-
-Produits chimiques
+68
 
 980 g/kg
 
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
-Date d’expiration
-de l’inscription
+1er juillet 2010
 
 30 juin 2020
 
-Date d’inscription
-
-1er juillet 2010
 8
 
 Les autorisations sont soumises aux conditions
@@ -4715,7 +4925,32 @@ acceptable par d’autres moyens,
 et les eaux, des mesures appropriées visant à
 atténuer les risques doivent être prises pour protéger
 ces milieux. Les étiquettes ou les fiches de données
-de sécurité des produits autorisés pour une utilisation industrielle indiquent notamment que le bois
+de sécurité des produits autorisés pour une utilisa-
+
+813.12
+
+Produits biocides
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
+tion industrielle indiquent notamment que le bois
 après traitement doit être stocké sous abri ou sur une
 surface en dur imperméable pour éviter des pertes
 directes dans le sol ou dans les eaux, et que les
@@ -4727,57 +4962,21 @@ qui sera exposé aux intempéries, à moins que n’aient
 été fournies des données démontrant que les produits rempliront les exigences des art. 11 et
 17 OPBio, le cas échéant grâce à des mesures
 d’atténuation des risques appropriées.
+Tolylfluanide
 
-Type Dispositions particulières
-de
-produit
-
-813.12
+69
 
 Dichloro-N[(dimethylamino)
 sulphonyl]fluoro-N(p-tolyl)methanesulphenamide
 No CE: 211-986-9
 No CAS: 731-27-1
 
-(RS)-4-hydroxy-3-(3oxo-1-phénylbutyl)
-coumarine
-No CE: 201-377-6
-No CAS: 81-81-2
-
-Tolylfluanide
-
-Warfarine
-
-67
-
-Dénomination de l’UICPA
-Numéros d’identification
-
-Nom commun
-
-Produits biocides
-
-990 g/kg
-
 960 g/kg
 
-Pureté minimale
-de la substance active
-dans le produit biocide
-mis sur le marché
+1er octobre 2011 30 septembre
+2021
 
-14
-
-31 janvier 2017
-
-1er février 2012
-
-Les autorisations sont soumises aux conditions suivantes:
-1. la concentration nominale de la substance active
-n’excède pas 790 mg/kg et seuls les produits prêts à
-l’emploi sont autorisés,
-2. les produits doivent contenir un agent provoquant
-une aversion et, s’il y a lieu, un colorant,
+8
 
 Les produits ne sont pas autorisés pour le traitement in
 situ du bois à l’extérieur et pour le bois qui sera exposé
@@ -4791,59 +4990,50 @@ dans la demande d’autorisation du produit que les
 risques pour les utilisateurs industriels ou professionnels peuvent être ramenés à un niveau acceptable par d’autres moyens,
 2. compte tenu des risques observés pour le sol et les
 eaux, des mesures appropriées visant à atténuer les
-risques doivent être prises pour protéger ces différents milieux. Les étiquettes ou les fiches de données de sécurité des produits autorisés pour une utilisation industrielle ou professionnelle indiquent
-notamment que le bois traité doit être stocké après
-son traitement sous abri ou sur une surface en dur
-imperméable pour éviter des pertes directes dans le
-sol et que les pertes doivent être récupérées en vue
-de leur réutilisation ou de leur élimination.
-
-Type Dispositions particulières
-de
-produit
-
-8
-
-Date d’expiration
-de l’inscription
-
-1er octobre 2011 30 septembre
-2021
-
-Date d’inscription
+risques doivent être prises pour protéger ces différents milieux. Les étiquettes ou les fiches de données de sécurité des produits autorisés pour une uti-
 
 813.12
 
-2-oxo-3-(3-oxo-1phénylbutyl)chromen4-olate de sodium
-No CE: 204-929-4
-No CAS: 129-06-6
-
-Warfarine
-sodique
-
-68
-
-Dénomination de l’UICPA
-Numéros d’identification
+Produits chimiques
 
 Nom commun
 
-Produits chimiques
-
-910 g/kg
+Dénomination de l’UICPA
+Numéros d’identification
 
 Pureté minimale
 de la substance active
 dans le produit biocide
 mis sur le marché
-Date d’expiration
-de l’inscription
-
-31 janvier 2017
 
 Date d’inscription
 
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
+lisation industrielle ou professionnelle indiquent
+notamment que le bois traité doit être stocké après
+son traitement sous abri ou sur une surface en dur
+imperméable pour éviter des pertes directes dans le
+sol et que les pertes doivent être récupérées en vue
+de leur réutilisation ou de leur élimination.
+Warfarine
+
+(RS)-4-hydroxy-3-(3oxo-1-phénylbutyl)
+coumarine
+No CE: 201-377-6
+No CAS: 81-81-2
+
+990 g/kg
+
 1er février 2012
+
+31 janvier 2017
+
 14
 
 Les autorisations sont soumises aux conditions suivantes:
@@ -4860,6 +5050,53 @@ la possibilité de restreindre le produit au seul usage
 professionnel, de fixer une limite maximale applicable à la taille du conditionnement et de rendre obligatoire l’utilisation de caisses d’appâts inviolables et
 scellées.
 
+Warfarine
+sodique
+
+2-oxo-3-(3-oxo-1phénylbutyl)chromen4-olate de sodium
+No CE: 204-929-4
+No CAS: 129-06-6
+
+910 g/kg
+
+1er février 2012
+
+31 janvier 2017
+
+14
+
+Les autorisations sont soumises aux conditions suivantes:
+1. la concentration nominale de la substance active
+n’excède pas 790 mg/kg et seuls les produits prêts à
+l’emploi sont autorisés,
+2. les produits doivent contenir un agent provoquant
+une aversion et, s’il y a lieu, un colorant,
+
+70
+
+813.12
+
+Produits biocides
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières
+de
+produit
+
 3. l’exposition tant directe qu’indirecte de l’homme,
 des animaux non-cibles et de l’environnement est
 réduite au minimum par l’examen et l’application de
@@ -4868,74 +5105,117 @@ la possibilité de restreindre le produit au seul usage
 professionnel, de fixer une limite maximale applicable à la taille du conditionnement et de rendre obligatoire l’utilisation de caisses d’appâts inviolables et
 scellées.
 
+71
+
+813.12
+
+Produits chimiques
+
+Annexe 2112
+(art. 9, al. 1, let. b)
+
+Liste IA: substances actives et exigences y afférentes pour inclusion dans des produits biocides
+à faible risque
+Explications
+1 La colonne «Date d’inscription» indique la date à laquelle l’inscription de la substance active entre en vigueur.
+2 Les substances actives évaluées par la Communauté européenne (CE) et inscrites dans cette liste sont énumérées d’après les critères suivants:
+
+symbole, chiffre par ordre croissant et lettre par ordre alphabétique.
+Nom commun
+
+Dénomination de l’UICPA113
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+977 g/kg
+Acétate de (Z,E)- (9Z,12E)-Acétate de
+tétradéca-9,12- tétradéca-9,12-diényle-1diényle
+yl
+No CE: sans objet
+No CAS: 30507-70-1
+
+112
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
+Type Dispositions particulières114
+de
+produit
+
+1er février 2013
+
+31 janvier 2023
+
+19
+
+Les enregistrements sont soumis aux conditions
+suivantes:
+1. uniquement pour les pièges contenant au maximum
+2 mg d’acétate de (Z,E)-tétradéca-9,12-diényle,
+
+Nouvelle teneur selon le ch. I de l’O de l’OFSP du 21 oct. 2008, en vigueur depuis le 1er nov. 2008 (RO 2008 4759). Mise à jour selon le ch. I de l’O de l’OFSP
+16 sept. 2011, en vigueur depuis le 15 oct. 2011 (RO 2011 4383).
+113 Union internationale de chimie pure et appliquée/International Union of Pure and Applied Chemistry (IUPAC)
+114 Pour la mise en œuvre des principes communs de l’annexe VI de la directive 98/8/CE du Parlement européen et du Conseil du 16 février 1998 concernant
+la mise sur le marché des produits biocides, le contenu et les conclusions des rapports d’évaluation sont disponibles sur le site de la Commission européenne:
+http://ec.europa.eu/comm/environment/biocides/index.htm
+
+72
+
+813.12
+
+Produits biocides
+
+Nom commun
+
+Dénomination de l’UICPA
+Numéros d’identification
+
+Pureté minimale
+de la substance active
+dans le produit biocide
+mis sur le marché
+
+Date d’inscription
+
+Date d’expiration
+de l’inscription
+
 Type Dispositions particulières
 de
 produit
 
-813.12
+2. les étiquettes des produits biocides contenant de
+l’acétate de (Z,E)-tétradéca-9,12-diényle doivent
+indiquer que ces produits ne doivent pas être utilisés
+dans des espaces où sont conservés des produits non
+emballés destinés à l’alimentation humaine ou animale.
+Dioxyde
+de carbone
 
-Annexe 2111
-(art. 9, al. 1, let. b)
+73
 
-813.12
-
-69
+dioxyde de carbone
+No CE: 204-696-9
+No CAS: 124-38-9
 
 990 ml/l
 
 1er novembre
 2009
 
-Pureté minimale
-Date d’inscription
-de la substance active
-dans le produit
-biocide mis sur le marché
-
 31 octobre 2019 14
 
 Uniquement destiné à être utilisé dans des cartouches
 de gaz prêtes à l’emploi fonctionnant en association
 avec un piège.
-
-Date d’expiration de Type Dispositions particulières112
-l’inscription
-de
-produit
-
-Nouvelle teneur selon le ch. I de l’O de l’OFSP du 21 oct. 2008, en vigueur depuis le 1er nov. 2008 (RO 2008 4759).
-Pour la mise en œuvre des principes communs de l’annexe VI de la directive 98/8/CE du Parlement européen et du Conseil du 16 fév. 1998 concernant
-la mise sur le marché des produits biocides, le contenu et les conclusions des rapports d’évaluation sont disponibles sur le site web de la Commission:
-http://ec.europa.eu/comm/environment/biocides/index.htm
-
-dioxyde de carbone
-No CE: 204-696-9
-No CAS: 124-38-9
-
-Dioxyde
-de carbone
-
-111
-112
-
-Numéros d’identification
-Dénomination de l’UICPA
-Nom commun
-
-Nom commun
-
-symbole, chiffre par ordre croissant et lettre par ordre alphabétique.
-
-2 Les substances actives évaluées par la Communauté européenne (CE) et inscrites dans cette liste sont énumérées d’après les critères suivants:
-
-1 La colonne «Date d’inscription» indique la date à laquelle l’inscription de la substance active entre en vigueur.
-
-Explications
-
-Liste IA: substances actives et exigences y afférentes pour inclusion dans des produits biocides
-à faible risque
-
-Produits biocides
 
 813.12
 
@@ -4945,11 +5225,11 @@ Annexe 3
 (art. 6 et 9, al. 1, let. c)
 
 Liste IB: substances de base et exigences y relatives
-Cette liste correspond à l’annexe IB de la directive 98/8/CE113.
+Cette liste correspond à l’annexe IB de la directive 98/8/CE115.
 
-113
+115
 
-70
+74
 
 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
 présente ordonnance peuvent être commandés contre facture ou consultés gratuitement
@@ -4960,20 +5240,20 @@ ils peuvent également être consultés à l’adresse suivante: www.cheminfo.ch
 
 Produits biocides
 
-Annexe 4114
+Annexe 4116
 
-114
+116
 
 Abrogée par le ch. II al. 1 de l’O du 28 fév. 2007, avec effet au 1er avril 2007
 (RO 2007 851).
 
-71
+75
 
 813.12
 
 Produits chimiques
 
-Annexe 5115
+Annexe 5117
 (art. 14, al. 3, let. a)
 
 Demande d’autorisation AL ou AnL
@@ -5002,7 +5282,7 @@ Dispositions générales
 techniques.
 2 Le dossier doit répondre aux exigences fixées dans les annexes de la directive
 
-98/8/CE116, compte tenu de l’état des connaissances scientifiques et techniques les
+98/8/CE118, compte tenu de l’état des connaissances scientifiques et techniques les
 plus récentes.
 
 2.2
@@ -5014,30 +5294,30 @@ Exigences quantitatives et qualitatives
 essais fixés dans les annexes suivantes de la directive 98/8/CE:
 a.
 
-pour le produit: annexe IVB117 ou IIB et, le cas échéant, les parties pertinentes de l’annexe IIIB;
+pour le produit: annexe IVB119 ou IIB et, le cas échéant, les parties pertinentes de l’annexe IIIB;
 
 b.
 
-pour les substances actives: annexe IVA118 ou IIA et, le cas échéant, les parties pertinentes de l’annexe IIIA.
+pour les substances actives: annexe IVA120 ou IIA et, le cas échéant, les parties pertinentes de l’annexe IIIA.
 
 2 Les art. 35 et 38 de la présente ordonnance s’appliquent dans tous les cas où les
 
 annexes IIA et IIB de la directive 98/8/CE renvoient à la législation communautaire
 pour la classification et l’étiquetage.
-115
+117
 
 Mise à jour selon le ch. II al. 2 de l’O du 28 fév. 2007 (RO 2007 851) et le ch. 1 de
-l'appendice à l'O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5223).
-116 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
+l’appendice à l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5223).
+118 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
 présente ordonnance peuvent être commandés contre facture ou consultés gratuitement
 auprès de l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
 ils peuvent également être consultés à l’adresse suivante: www.cheminfo.ch.
-117 Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
+119 Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
 98/8/CE (JOCE no L 142 du 30.05.2006, p. 6).
-118 Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
+120 Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
 98/8/CE (JOCE no L 142 du 30.05.2006, p. 6).
 
-72
+76
 
 813.12
 
@@ -5069,7 +5349,7 @@ Méthodes de détection et d’identification prescrites
 
 1 On appliquera les méthodes de détection et d’identification décrites dans le règle-
 
-ment (CE) no 440/2008119.
+ment (CE) no 440/2008121.
 2 Si une méthode n’est pas adéquate ou qu’elle n’est pas décrite, on se référera
 
 autant que possible à des méthodes internationalement reconnues, en justifiant le
@@ -5080,25 +5360,25 @@ a.
 
 conformément aux dispositions de la directive 86/609/CEE du Conseil, du
 24 novembre 1986, concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives à la protection des animaux utilisés à des fins expérimentales ou à d’autres fins
-scientifiques120, et
+scientifiques122, et
 
 b.
 
-dans le respect des principes et des exigences des bonnes pratiques de laboratoire visées à l’art. 34, al. 4 et 5, OChim121.
+dans le respect des principes et des exigences des bonnes pratiques de laboratoire visées à l’art. 34, al. 4 et 5, OChim123.
 
 4 L’al. 3 ne s’applique pas aux essais mis en oeuvre avant le 1er mars 2000.
 
-119
+121
 
 Règlement (CE) no 440/2008 de la Commission du 30 mai 2008 établissant des méthodes
 d’essai conformément au règlement (CE) no 1907/2006 du Parlement européen et du
 Conseil concernant l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), JO L 142 du
 31.05.2008, p. 1; modifié en dernier lieu par le règlement (CE) no 761/2009, JO L 220 du
 24.8.2009, p. 1. Ce texte peut être consulté à l’adresse suivante: www.cheminfo.ch.
-120 JOCE no L 358 du 18.12.1986, p. 1.
-121 RS 813.11
+122 JOCE no L 358 du 18.12.1986, p. 1.
+123 RS 813.11
 
-73
+77
 
 813.12
 
@@ -5141,13 +5421,13 @@ peut joindre l’évaluation et la recommandation délivrées par l’autorité 
 d’un Etat membre de l’UE ou de l’AELE, conformément à l’art. 11, par. 2, de la
 directive 98/8/CE.
 
-74
+78
 
 813.12
 
 Produits biocides
 
-Annexe 6122
+Annexe 6124
 (art. 14, al. 3, let. b)
 
 Demande d’enregistrement
@@ -5176,7 +5456,7 @@ Dispositions générales
 techniques.
 2 Le dossier doit répondre aux exigences fixées dans les annexes de la directive
 
-98/8/CE123, compte tenu de l’état des connaissances scientifiques et techniques les
+98/8/CE125, compte tenu de l’état des connaissances scientifiques et techniques les
 plus récentes.
 
 2.2
@@ -5195,16 +5475,16 @@ actives,
 4. la composition complète du produit biocide,
 5. les propriétés physico-chimiques du produit biocide,
 
-122
+124
 
 Mise à jour selon le ch. II al. 2 de l’O du 28 fév. 2007 (RO 2007 851) et le ch. 1 de
-l'appendice à l'O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5223).
-123 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
+l’appendice à l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5223).
+125 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
 présente ordonnance peuvent être commandés contre facture ou consultés gratuitement
 auprès de l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
 ils peuvent également être consultés à l’adresse suivante: www.cheminfo.ch.
 
-75
+79
 
 813.12
 
@@ -5224,7 +5504,7 @@ indications concernant l’emballage visées aux art. 35 à 38,
 b.
 
 pour les substances actives: les documents techniques doivent comporter les
-informations et les résultats des essais selon les annexes IVA124 ou IIA et, le
+informations et les résultats des essais selon les annexes IVA126 ou IIA et, le
 cas échéant, selon les parties pertinentes de l’annexe IIIA de la directive
 98/8/CE. Les art. 35 et 38 de la présente ordonnance s’appliquent dans tous
 les cas où l’annexe IIA de la directive 98/8/CE renvoie à la législation communautaire pour la classification et l’étiquetage.
@@ -5255,19 +5535,19 @@ Méthodes de détection et d’identification prescrites
 
 1 Les essais doivent être effectués selon les méthodes de détection et d’identification
 
-décrites dans le règlement (CE) no 440/2008125.
+décrites dans le règlement (CE) no 440/2008127.
 2 Si une méthode n’est pas adéquate ou qu’elle n’est pas décrite, on se référera
 
 autant que possible à des méthodes internationalement reconnues, en justifiant le
 choix de la méthode.
 
-124
+126
 
 Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
 98/8/CE (JOCE no L 142 du 30.05.2006, p. 6).
-125 Voir note relative à l’annexe 5, ch. 2.3.
+127 Voir note relative à l’annexe 5, ch. 2.3.
 
-76
+80
 
 813.12
 
@@ -5279,11 +5559,11 @@ a.
 
 conformément aux dispositions de la directive 86/609/CEE du Conseil, du
 24 novembre 1986, concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives à la protection des animaux utilisés à des fins expérimentales ou à d’autres fins
-scientifiques126, et
+scientifiques128, et
 
 b.
 
-dans le respect des principes et exigences des bonnes pratiques de laboratoire visées à l’art. 34, al. 4 et 5, OChim127.
+dans le respect des principes et exigences des bonnes pratiques de laboratoire visées à l’art. 34, al. 4 et 5, OChim129.
 
 4 L’al. 3 ne s’applique pas aux essais mis en oeuvre avant le 1er mars 2000.
 
@@ -5304,8 +5584,8 @@ Lettre d’accès et référence
 
 Si l’ON est déjà en possession des documents complets selon les ch. 1 et 2, le demandeur peut:
 
-126
-127
+128
+129
 
 a.
 
@@ -5319,13 +5599,13 @@ l’art. 28 est expirée.
 JOCE no L 358 du 18.12.1986, p. 1.
 RS 813.11
 
-77
+81
 
 813.12
 
 Produits chimiques
 
-Annexe 7128
+Annexe 7130
 (art. 14, al. 3, let. c)
 
 Demande de reconnaissance
@@ -5333,9 +5613,9 @@ Demande de reconnaissance
 
 d’un Etat membre de l’EU ou de l’AELE doit être présentée avec les pièces suivantes:
 
-128
+130
 
-78
+82
 
 a.
 
@@ -5373,7 +5653,7 @@ domaine d’utilisation,
 9. le résumé des données concernant l’efficacité,
 10. les méthodes d’analyse.
 
-Mise à jour selon le ch. II al. 1 de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+Mise à jour selon le ch. II al. 1 de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1759).
 
 Produits biocides
@@ -5383,22 +5663,22 @@ Produits biocides
 2 L’ON peut exiger du demandeur, pour la ou les substances actives incorporées
 
 dans le produit biocide, les documents prévus aux annexes IIA et IIIA de la directive
-98/8/CE129.
+98/8/CE131.
 
-129
+131
 
 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
 présente ordonnance peuvent être commandés contre facture ou consultés gratuitement
 auprès de l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
 ils peuvent également être consultés à l’adresse suivante: www.cheminfo.ch.
 
-79
+83
 
 813.12
 
 Produits chimiques
 
-Annexe 7bis130
+Annexe 7bis132
 (art. 14, al. 3, let. f)
 
 Déclaration d’intention concernant la demande
@@ -5438,18 +5718,18 @@ l’ON est habilité à révoquer une autorisation AN ou AC si la demande de rec
 
 te une lettre d’accès, la déclaration d’intention au sens de l’al. 1, let. e, doit comporter en plus une déclaration indiquant que la lettre d’accès est valable en Suisse.
 
-130
+132
 
-80
+84
 
-Introduite par le ch. II al. 2 de l'O du 22 avril 2009, en vigueur depuis le 1er juin 2009
+Introduite par le ch. II al. 2 de l’O du 22 avril 2009, en vigueur depuis le 1er juin 2009
 (RO 2009 1759).
 
 813.12
 
 Produits biocides
 
-Annexe 8131
+Annexe 8133
 (art. 14, al. 3, let. d)
 
 Demande d’autorisation AN
@@ -5515,14 +5795,14 @@ produit biocide est suffisamment efficace pour les usages prévus.
 
 2
 
-131
+133
 
 ...
 
 Mise à jour selon le ch. II al. 2 de l’O du 28 fév. 2007 (RO 2007 851) et le ch. 1 de
-l'appendice à l'O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5223).
+l’appendice à l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010 (RO 2010 5223).
 
-81
+85
 
 813.12
 
@@ -5542,7 +5822,7 @@ document justifiant les données visées au ch. 1;
 b.
 
 les données selon l’annexe II du Règlement (CE) no 1896/2000 de la Commission, du 7 septembre 2000, concernant la première phase du programme
-visé à l’art. 16, par. 2, de la directive 98/8/CE132;
+visé à l’art. 16, par. 2, de la directive 98/8/CE134;
 
 c.
 
@@ -5566,7 +5846,7 @@ Méthodes de détection et d’identification prescrites
 
 1 Les essais doivent être effectués selon les méthodes de détection et d’identification
 
-décrites dans le règlement (CE) no 440/2008133.
+décrites dans le règlement (CE) no 440/2008135.
 2 Si une méthode n’est pas adéquate ou qu’elle n’est pas décrite, on se référera
 
 autant que possible à des méthodes internationalement reconnues, en justifiant le
@@ -5577,20 +5857,20 @@ a.
 
 conformément aux dispositions de la directive 86/609/CEE du Conseil, du
 24 novembre 1986, concernant le rapprochement des dispositions législatives, réglementaires et administratives des États membres relatives à la protection des animaux utilisés à des fins expérimentales ou à d’autres fins
-scientifiques134, et
+scientifiques136, et
 
 b.
 
-dans le respect des principes et exigences des bonnes pratiques de laboratoire visées à l’art. 34, al. 4 et 5, OChim135.
+dans le respect des principes et exigences des bonnes pratiques de laboratoire visées à l’art. 34, al. 4 et 5, OChim137.
 
 4 L’al. 3 ne s’applique pas aux essais mis en oeuvre avant le 1er mars 2000.
 
-132
-133
 134
 135
+136
+137
 
-82
+86
 
 JOCE no L 228 du 8.9.2000, p. 6.
 Voir note relative à l’annexe 5, ch. 2.3.
@@ -5612,20 +5892,20 @@ directive 67/548/CEE, il convient de statuer cas par cas sur la pertinence de ce
 résultats aux fins de la présente ordonnance et sur la nécessité d’effectuer de nouveaux essais conformément à l’annexe V de la directive 67/548/CEE.
 2 Il convient de limiter autant que possible les essais sur les vertébrés.
 
-83
+87
 
 813.12
 
 Produits chimiques
 
-Annexe 9136
+Annexe 9138
 (art. 14, al. 3, let. e)
 
 Demande d’autorisation AC
 La demande d’autorisation AC (confirmation) doit être présentée à l’ON jusqu’au 31
 juillet 2006 avec les pièces suivantes:
 
-136
+138
 
 a.
 
@@ -5654,8 +5934,8 @@ f.
 
 pour une substance active figurant dans la liste I ou IA: une lettre d’accès ou
 les documents complets; si l’ON n’est pas en possession de ces documents,
-ils doivent être présentés conformément aux exigences des annexes IVA137
-ou IIA et, le cas échéant, des parties pertinentes de l’annexe IIIA de la directive 98/8/CE138; les art. 35 et 38 de la présente ordonnance s’appliquent dans
+ils doivent être présentés conformément aux exigences des annexes IVA139
+ou IIA et, le cas échéant, des parties pertinentes de l’annexe IIIA de la directive 98/8/CE140; les art. 35 et 38 de la présente ordonnance s’appliquent dans
 tous les cas où les annexes IIA et IVA de la directive 98/8/CE renvoient à la
 législation communautaire pour la classification et l’étiquetage;
 
@@ -5680,14 +5960,14 @@ le cas échéant, une fiche de données de sécurité conformément à l’art. 
 
 Mise à jour selon le ch. II al. 2 de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
 (RO 2007 851).
-137 Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
+139 Modifiée par la directive 2006/50/CE modifiant les annexes IVA et IVB de la directive
 98/8/CE (JOCE L no 142 du 30.5.2006, p. 6).
-138 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
+140 JOCE no L 123 du 24.4.1998, p. 1. Les actes communautaires mentionnés dans la
 présente ordonnance peuvent être commandés contre facture ou consultés gratuitement
 auprès de l’organe de réception des notifications pour les produits chimiques, 3003 Berne;
 ils peuvent également être consultés à l’adresse Internet suivante: www.cheminfo.ch.
 
-84
+88
 
 813.12
 
@@ -5744,7 +6024,7 @@ Désinfectants pour eau potable
 
 Produits utilisés pour désinfecter l’eau potable (destinée à l’homme et aux animaux).
 
-85
+89
 
 813.12
 
@@ -5808,7 +6088,7 @@ les matériaux, équipements et structures utilisés dans l’industrie, par exe
 bois et la pâte à papier ou les strates de sable poreuses dans l’industrie de
 l’extraction du pétrole.
 
-86
+90
 
 813.12
 
@@ -5861,7 +6141,7 @@ Produits utilisés pour lutter contre les organismes nuisibles (qu’il s’agis
 les attirant, y compris les produits utilisés directement ou indirectement pour
 l’hygiène humaine ou vétérinaire.
 
-87
+91
 
 813.12
 
@@ -5895,4 +6175,4 @@ Lutte contre d’autres vertébrés
 
 Produits utilisés pour lutter contre la vermine.
 
-88
+92
