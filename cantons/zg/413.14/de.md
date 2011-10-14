@@ -3,304 +3,501 @@ jurisdiction: "ZG"
 number: "413.14"
 title: "Reglement über die Höhere Fachschule für Wirtschaft"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/104773/de"
+version: "2011-10-15"
+source: "https://www.lexfind.ch/tolv/104786/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20076"
 format: "pdf"
 ---
+
+Kanton Zug
 
 413.14
 
 Reglement
 über die Höhere Fachschule für Wirtschaft
 (Reglement HFW)
-vom 18. Dezember 20011)
-Die Volkswirtschaftsdirektion des Kantons Zug,
-gestützt auf § 2 Abs. 1 Bst. f des Einführungsgesetzes Berufsbildung vom
-30. August 20012) und § 6 Bst. c der Delegationsverordnung vom 23. November 19993), erlässt folgendes
+Vom 7. Oktober 2011 (Stand 15. Oktober 2011)
 
-REGLEMENT
-1. Abschnitt
-Organisation
-§1
-Kaufmännisches Bildungszentrum Zug
-Die Höhere Fachschule für Wirtschaft (HFW) ist eine Einheit des Kaufmännischen Bildungszentrums Zug (KBZ).
-§2
-Fach- und Prüfungskommission
+Die Volkswirtschaftsdirektion des Kantons Zug,
+gestützt auf § 2 Abs. 1 Bst. f des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung)
+vom 30. August 20011) und § 6 Bst. c der Delegationsverordnung vom
+23. November 19992),
+erlässt folgendes Reglement:
+
+1. Allgemeines
+§ 1
+Die HFW Zug und ihr Angebot
 1
-Die Volkswirtschaftsdirektion wählt auf Amtsdauer eine Fach- und Prüfungskommission, die 7–9 Mitglieder zählt, und bezeichnet deren Präsidentin
-oder Präsidenten. Die Rektorin oder der Rektor des KBZ, die Leiterin oder
-der Leiter der HFW und eine Vertreterin oder ein Vertreter des Amts für Berufsbildung gehören der Kommission von Amtes wegen an.
-GS 27, 305
-BGS 413.11
-3)
-BGS 153.3
+Die Höhere Fachschule für Wirtschaft Zug (HFW Zug) ist eine Einheit des
+Kaufmännischen Bildungszentrums Zug (KBZ).
+2
+Der von der HFW Zug angebotene Ausbildungsgang dipl. Betriebswirtschafterinnen und dipl. Betriebswirtschafter HF richtet sich nach den bundesgesetzlichen Vorgaben.
+§ 2
+Leitung HFW
+1
+Die Leitung HFW kann in Rücksprache mit der vorgesetzten Stelle Leitungsaufgaben an weitere Personen der HFW delegieren.
+
 1)
 2)
 
+BGS 413.11
+BGS 153.3
+
+GS 31, 259
+
 1
-2. A. – 1. 1. 2007 – 0
 
 413.14
-2
-Der Fach- und Prüfungskommission obliegen insbesondere folgende
-Aufgaben:
-a) Beraten und unterstützen der Leitung der HFW und des KBZ in allen Bereichen der HFW;
-b) überprüfen und Anpassen der Lehrpläne und Studienkonzepte;
-c) abklären neuer Ausbildungsbedürfnisse;
-d) einbringen von Vorschlägen zuhanden der Leitung der HFW;
-e) festlegen der Aufnahmebedingungen;
-f) Erlass einer Regelung zur Erstellung und Anerkennung von Projektarbeiten;
-g) überwachen der Teilprüfungen in Zusammenarbeit mit der Leitung der
-HFW;
-h) festlegen und gewichten der Prüfungsfächer, des zeitlichen Umfangs
-(inkl. allfälliger Projektarbeiten), des Zeitpunkts der Durchführung sowie
-der Art der Prüfung;
-i) genehmigen der Zulassung zu den Prüfungen;
-j) genehmigen der von den Lehrpersonen ausgearbeiteten Prüfungsaufgaben für die Teilprüfungen 1–3;
-k) genehmigen der Prüfungsresultate der Teilprüfungen 1–3;
-l) ernennen der Prüfungsexpertinnen und -experten auf Vorschlag der Leitung der HFW.
-3
-Die Kommission kann Ausschüsse bilden und bei Bedarf Fachleute zuziehen.
-
-§3
-Unterricht
+2. Zulassung zum Studium
+§ 3
+Beschränkung der Studienplätze
 1
-Der Unterricht findet in der Regel an einem Wochentag (Nachmittag)
-und am Samstagmorgen statt.
+Übersteigt die Zahl der Bewerberinnen und Bewerber, welche die Aufnahmebedingungen erfüllen, die Zahl der Studienplätze, entscheidet die Leitung
+HFW über die Aufnahme, wobei Personen mit längerer, einschlägiger Praxiserfahrung den Vorzug erhalten.
 2
-Die Unterrichts- und Ferienzeiten richten sich nach jenen des KBZ.
-
-2. Abschnitt
-Aufnahme
-§4
+Bei vergleichbarer Praxiserfahrung ist die Reihenfolge der Anmeldungen
+ausschlaggebend.
+§ 4
 Aufnahmebedingungen
 1
-Für die Aufnahme in die HFW gelten folgende Bedingungen:
-a) mindestens 2 Jahre praktische Erfahrung im kaufmännischen Bereich
-zwischen dem Abschluss der beruflichen Grundausbildung und dem Studienbeginn;
+Für die Aufnahme in die HFW gelten kumulativ folgende Bedingungen:
+a) mindestens zwei Jahre praktische Erfahrung im kaufmännischen Berufsfeld zwischen dem Abschluss der beruflichen Grundbildung und
+dem Studienbeginn;
+b) Berufstätigkeit von mindestens siebzig Prozent, wovon zwanzig Prozent in Form von Familien- oder Freiwilligenarbeit geleistet werden
+kann.
+§ 5
+Prüfungsfreie Aufnahme
+1
+Prüfungsfrei wird zugelassen, wer eine der folgenden Bedingungen erfüllt,
+bzw. eines der nachfolgenden Zeugnisse vorweisen kann:
+a) Fähigkeitszeugnis als Kauffrau/Kaufmann erweiterter Grundbildung
+oder gleichwertiger Abschluss mit einem Notendurchschnitt von 4.7
+oder mehr;
+b) Fähigkeitszeugnis als Kauffrau/Kaufmann erweiterter Grundbildung
+oder gleichwertiger Abschluss mit Einzelnoten über 4.3 in den Fächern Wirtschaft und Gesellschaft bzw. Rechnungswesen sowie in den
+Sprachen Deutsch und Englisch;
+c) Kaufmännisches Berufsmaturitätszeugnis;
+d) Gymnasiales Maturitätszeugnis mit Schwerpunktfach Wirtschaft und
+Recht;
+e) Gymnasiales Maturitätszeugnis ohne Schwerpunktfach Wirtschaft und
+Recht, jedoch mit Kompetenzen im Fach «Finanzielles Rechnungswesen», welche mindestens denjenigen einer/eines Kauffrau/Kaufmanns
+erweiterter Grundbildung entsprechen;
+f)
+Diplom einer höheren Berufsbildung.
+
 2
 
 413.14
-b) Berufstätigkeit von 70 %, wovon 20 % in Form von Familien- oder Freiwilligenarbeit geleistet werden kann.
-2
-Die Zahl der Studienplätze ist beschränkt. Übersteigt die Zahl der Bewerbenden, welche die Aufnahmebedingungen erfüllen, die Zahl der Studienplätze, entscheidet die Leitung der HFW über die Aufnahme, wobei Personen mit längerer Praxiserfahrung den Vorzug erhalten. Bei gleicher Praxiserfahrung ist die Reihenfolge der Anmeldung ausschlaggebend.
-
-§5
+§ 6
 Zulassungsprüfungen
 1
-Es werden jährlich Zulassungsprüfungen durchgeführt.
+Die Leitung HFW führt die Zulassungsprüfungen durch.
 2
-Geprüft werden die Fächer Deutsch, Englisch und Rechnungswesen.
+Die Zulassungsprüfungen finden mindestens einmal jährlich statt.
 3
-Die erfolgreich absolvierte Zulassungsprüfung berechtigt unter Vorbehalt von § 4 Abs. 2 zum Eintritt in das erste Semester der HFW.
+Bewerberinnen und Bewerber werden nur in jenen Fächern geprüft, in denen sie die Voraussetzungen aus § 5 nicht erfüllen.
 4
-Die Leitung der HFW ist für die Durchführung der Zulassungsprüfung
-zuständig.
-§6
-Aufnahmeentscheid/Eintritt
+Die erfolgreich absolvierten Zulassungsprüfungen berechtigen zum Eintritt
+in das erste Semester. Der Eintritt kann nach erfolgreich bestandener Zulassungsprüfung um maximal ein Jahr hinausgeschoben werden.
+5
+Auf Antrag kann die Leitung HFW Bewerberinnen und Bewerber von einer oder mehreren Zulassungsprüfung(en) dispensieren, wenn die erforderlichen Kompetenzen durch andere Ausweise und Diplome nachgewiesen
+sind.
+§ 7
+Gasthörerinnen und Gasthörer
 1
-Über den Entscheid betreffend die Aufnahme an die HFW wird die Bewerberin oder der Bewerber schriftlich informiert.
+Gasthörerinnen und Gasthörer können am Unterricht in einem oder mehreren Fächern teilnehmen, sofern in der betreffenden Klasse genügend Platz
+vorhanden ist. Sie erhalten eine Bestätigung für den besuchten Unterricht.
+Sie sind nicht zu Promotionsprüfungen zugelassen.
 2
-Der Eintritt erfolgt in der Regel im Spätsommer desjenigen Jahres, in
-welchem die Zulassungsprüfung erfolgreich absolviert wurde. Er kann um
-längstens ein Jahr nach der erfolgreich bestandenen Prüfung hinausgeschoben werden.
+Auf Antrag der Bewerberinnen und Bewerber entscheidet die Leitung
+HFW über die Zulassung für jeweils ein Semester. Eintritte können jederzeit erfolgen. Austritte erfolgen jeweils auf das Semesterende.
 3
-Über die Aufnahme von Bewerbenden mit besonderen Vorkenntnissen /Ausbildungen entscheidet die Leitung der HFW.
+Die Leitung HFW bestimmt die Semestergebühren für Gasthörerinnen und
+Gasthörer.
+§ 8
+Ausschluss / vorzeitiger Austritt
+1
+Die Rektorin bzw. der Rektor des KBZ kann auf Antrag der Leitung HFW
+Studentinnen und Studenten aus disziplinarischen Gründen vom Studium
+ausschliessen.
+2
+Seitens der Studentinnen und Studenten kann ein vorzeitiger Austritt nur
+auf Ende eines Semesters erfolgen. Dies ist der Leitung HFW spätestens
+dreissig Tage vor Ende des Semesters schriftlich mitzuteilen.
 
-§7
-Aufnahme in die weiteren Studienjahre
-1
-Studierende können unter Vorbehalt von § 2 nur dann in das zweite bzw.
-dritte Studienjahr eintreten, wenn sie die erste bzw. die erste und die zweite
-Teilprüfung bestanden haben.
-2
-Studierende, die in den Teilprüfungen 1 und 2 nur eine ungenügende
-Note unter 3,0 erzielt und einen Notendurchschnitt von mindestens 4,0 erreicht haben, können auf Gesuch hin das Studium fortsetzen, nach einem Jahr
-die entsprechende Teilprüfung wiederholen und die folgende Teilprüfung ablegen.
 3
-2. A. – 1. 1. 2007 – 0
 
 413.14
-3
-Studierenden, die wegen Unfall, Krankheit oder Todesfall in der Familie
-nicht zu Teilprüfungen antreten können, gestattet die Schulleitung auf begründetes Gesuch hin ausnahmsweise die Fortsetzung des Studiums bis zum
-nächsten Prüfungstermin.
-
-3. Abschnitt
-Hospitierende
-§8
-Grundsätze
+3. Qualifikationsverfahren
+§ 9
+Inhalt und Abschluss
 1
-Hospitierende können am Unterricht in einem oder mehreren Fächern
-teilnehmen, sofern sie auf Grund ausgewiesener Voraussetzungen dem Unterricht zu folgen vermögen und in der betreffenden Klasse genügend Platz vorhanden ist.
-2
-Die Bestimmungen über die Studierenden gelten sinngemäss auch für
-die Hospitierenden. Sie sind verpflichtet, den Unterricht regelmässig zu besuchen, die Prüfungen und Tests mitzumachen, die Hausaufgaben zu erledigen und die für sie festgesetzte Gebühr zu entrichten.
-3
-Die Hospitierenden erhalten bei ordnungsgemässem Besuch eine Bestätigung über den besuchten Unterricht und einen Notenausweis.
-4
-Austritte sind jeweils auf das Semesterende oder nach Abschluss des besuchten Fachs möglich.
-§9
-Semesterzeugnis
-1
-Pro Fach oder Ausbildungsbereich und Semester ist von der Lehrperson
-mindestens eine Lernzielkontrolle durchzuführen.
-2
-Bei Semesterschluss wird den Studierenden ein Zeugnis abgegeben, das
-über die erbrachte Leistung Auskunft gibt.
-§ 10
-Ausschluss/Vorzeitiger Austritt
-1
-Die Rektorin oder der Rektor des KBZ kann auf Antrag der Leitung der
-HFW Studierende aus disziplinarischen Gründen vom Studium ausschliessen.
-2
-Seitens der Studierenden kann ein vorzeitiger Austritt nur auf Ende
-eines Semesters erfolgen. Er ist unter Einhaltung einer einmonatigen Kündigungsfrist der Leitung der HFW schriftlich mitzuteilen.
-4
-
-413.14
-4. Abschnitt
-Vorprüfungen/Diplomprüfungen
-
-§ 11
-Allgemeines
-Die HFW führt am Ende des zweiten, vierten und sechsten Semesters die
-Teilprüfungen 1, 2 und 3 durch.
-
-§ 12
-Zulassung
-1
-Zur ersten Teilprüfung wird zugelassen, wer die ersten beiden Semester
-an der HFW absolviert hat.
-2
-Zur zweiten Teilprüfung wird zugelassen, wer die erste Teilprüfung bestanden und mindestens das dritte und vierte Semester an der HFW absolviert
-hat.
-3
-Zur dritten Teilprüfung wird zugelassen, wer die Teilprüfungen 1 und 2
-bestanden und mindestens das fünfte und sechste Semester an der HFW absolviert hat.
-4
-Die Zulassung zu den Prüfungen kann von der Prüfungskommission auf
-Antrag der Schulleitung wegen ungenügenden Unterrichtsbesuchs verweigert
+Das Qualifikationsverfahren beinhaltet zwei Promotionsprüfungen, eine
+Diplomprüfung und eine projektorientierte Diplomarbeit. Die beiden Promotionsprüfungen und die Diplomprüfung bestehen aus Einzelprüfungen
+(schriftlich oder mündlich), die jeweils mit einer Positionsnote bewertet
 werden.
-5
-Zwischen dem Ablegen der Teilprüfungen muss, vorbehältlich der Ausnahmen gemäss § 7 mindestens ein Jahr liegen. Ausnahmen können durch die
-Fach- und Prüfungskommission gemacht werden.
-6
-Studierende, die Prüfungstermine anlässlich von Teilprüfungen versäumen, haben keinen Anspruch, vor dem nächsten ordentlichen Prüfungstermin
-zu Nachprüfungen antreten zu können.
-7
-Die Prüfungskommission kann auf schriftliches Gesuch hin bewilligen,
-dass Kandidatinnen und Kandidaten, die aus einer anderen Ausbildung in ein
-höheres Semester der HFW eingetreten sind, ausnahmsweise die Teilprüfungen 1 und 2 bzw. 2 und 3 gleichzeitig ablegen können.
+2
+Das Qualifikationsverfahren gilt als bestanden, wenn die beiden Promotionsprüfungen, die Diplomprüfung und die Diplomarbeit bestanden sind.
+§ 10
+Kommission HFW
+1
+Die Volkswirtschaftsdirektion des Kantons Zug bestimmt die Mitglieder
+der Kommission HFW sowie die Präsidentin bzw. den Präsidenten auf eine
+Amtsdauer von vier Jahren.
+2
+Die Kommission HFW besteht aus vier bis zehn Mitgliedern. Die Vorgesetzte oder der Vorgesetzte der Leitung HFW und die Leitung HFW sind
+Mitglieder von Amtes wegen.
+§ 11
+Aufgaben und Kompetenzen der Kommission HFW
+1
+Die Kommission HFW überwacht Organisation und Durchführung des
+Qualifikationsverfahrens der HFW Zug.
+2
+Die Kommission HFW
+a) legt das Qualifikationsverfahren mit den Grundsätzen über das Bestehen und die Art und Dauer der Einzelprüfungen fest, definiert die Positionsnoten, gewichtet die Einzelprüfungen und die Diplomarbeit und
+rechnet die Positionsnoten in Noten für die gemäss Rahmenlehrplan
+HFW vorgeschriebenen Handlungsfelder und Fachgebiete um;
+b) genehmigt die Aufgaben der Einzelprüfungen;
+c) entscheidet über das Bestehen der beiden Promotionsprüfungen, über
+die Diplomarbeit und die Diplomprüfung;
+d) entscheidet über den Ausschluss von Elementen des Qualifikationsverfahrens;
+e) nimmt Stellung zu Einsprachen und Beschwerden;
+f)
+unterstützt die Leitung HFW im Qualifikationsverfahren sowie in weiteren Belangen.
+3
+Die Kommission HFW kann Ausschüsse bilden und Fachleute sowie Gutachterinnen bzw. Gutachter beiziehen.
 
+4
+
+413.14
+§ 12
+Prüfungsleitung
+1
+Die Leitung HFW bestimmt die Prüfungsleitung.
+2
+Die Prüfungsleitung
+a) erstellt den Prüfungsplan;
+b) bestimmt die bei Einzelprüfungen erlaubten Hilfsmittel;
+c) wählt die Fachexpertinnen und Fachexperten aus;
+d) legt spezielle Modalitäten der Notenberechnung fest (z.B. Umrechnungstabellen für externe Prüfungen);
+e) definiert die Vorgaben, wie die Einzelprüfungen zu konzipieren sind
+(z.B. Berücksichtigung einer gemeinsamen Fallstudie);
+f)
+führt das Qualifikationsverfahren durch;
+g) entscheidet über die Zulassung zu den Promotionsprüfungen und zur
+Diplomprüfung;
+h) kann Dritten den Besuch von Einzelprüfungen erlauben;
+i)
+bewahrt die Prüfungsarbeiten zwei Jahre sowie die Prüfungsnoten
+10 Jahre nach Beendigung des Studiums auf.
 § 13
-Umfang
-Die Teilprüfungen bestehen aus schriftlichen und mündlichen Prüfungen.
-5
-2. A. – 1. 1. 2007 – 0
-
-413.14
+Fachexpertinnen und -experten
+1
+Die Fachexpertinnen und Fachexperten
+a) bereiten die Aufgaben der Einzelprüfungen vor;
+b) beurteilen und bewerten die schriftlichen Prüfungen und die Diplomarbeit;
+c) nehmen die mündlichen Prüfungen ab und bewerten sie.
+2
+Die Beurteilung der schriftlichen Prüfungen und die Abnahme der mündlichen Prüfungen nehmen mindestens zwei Expertinnen bzw. Experten vor.
 § 14
-Durchführung
+Anmeldung
 1
-Die Organisation und Durchführung der Teilprüfungen obliegt der Leitung der HFW.
-2
-Die Teilprüfungen werden durch die entsprechenden Dozentinnen und
-Dozenten (Examinatorinnen und Examinatoren) in Absprache mit den zugewiesenen Expertinnen und Experten vorbereitet.
-3
-Die schriftlichen Teilprüfungen werden von mindestens einer Person
-überwacht. Die Fachdozentin oder der Fachdozent ist in der Regel anwesend.
-Die Beurteilung erfolgt durch die Examinatorin oder den Examinator und die
-Expertin oder den Experten.
-4
-Die Examinatorin oder der Examinator und die Expertin oder der Experte nehmen die mündlichen Prüfungen gemeinsam ab.
-5
-Die zulässigen Hilfsmittel werden den Kandidatinnen und Kandidaten
-vor den Prüfungen bekannt gegeben.
-6
-Kandidatinnen und Kandidaten, welche unerlaubte Hilfsmittel benützen
-oder andere Unredlichkeiten begehen, erhalten für das betreffende Fach die
-Note 1. In schweren Fällen entscheidet die Fach- und Prüfungskommission
-über den Ausschluss; damit gilt die gesamte Prüfung als nicht bestanden.
-7
-Die Mitglieder der KBZ-Kommission sowie der Fach- und Prüfungskommission haben Zutritt zu den Prüfungen.
-
+Studentinnen und Studenten im zweiten, vierten und sechsten Semester
+gelten für die jeweilige Promotions- bzw. Diplomprüfung als angemeldet,
+sofern sie nicht bis zwanzig Tage vor Prüfungsbeginn eine schriftliche
+Rücktrittserklärung einreichen.
 § 15
-Prüfungsergebnis
+Anrechnung von bisherigen Lernleistungen
 1
-Für jedes Prüfungsfach wird eine Teilnote ermittelt, die sich in Fächern
-mit einem schriftlichen und einem mündlichen Teil aus dem Durchschnitt beider Teilprüfungen zusammensetzt.
-2
-Die Teilprüfung 3 gilt als bestanden, wenn der Durchschnitt der Fachnoten mindestens 4,0 beträgt. Zudem dürfen nicht mehr als zwei Noten unter
-4,0 und keine Note unter 3,0 liegen.
-3
-Die Teilprüfungen 1 und 2 gelten als bestanden, wenn der Durchschnitt
-der Noten mindestens 4,0 beträgt. Zudem darf nicht mehr als eine Fachnote
-unter 4,0 und keine Fachnote unter 3,0 liegen.
-4
-Die Ergebnisse der drei Teilprüfungen werden in einen Notenausweis
-eingetragen, der von der Leiterin oder vom Leiter der HFW unterzeichnet
-wird.
+Auf Antrag der Bewerberinnen und Bewerber entscheidet die Leitung
+HFW über:
+a) die Anrechnung von bisherigen Lernleistungen vor Eintritt in die
+HFW Zug;
+b) den direkten Eintritt in höhere Studienjahre;
 5
-Absolventinnen und Absolventen, welche die drei Teilprüfungen bestanden haben, erhalten das Diplom Betriebswirtschafterin HF oder Betriebswirtschafter HF. Das Diplom wird von der Leiterin oder dem Leiter der HFW, von
+
+413.14
+c) die Befreiung von einzelnen Elementen des Qualifikationsverfahrens.
+2
+Prüfungsresultate, die an anerkannten Höheren Fachschulen für Wirtschaft
+erzielt wurden, werden angerechnet, soweit die betroffenen Bildungsziele
+vergleichbar sind.
+3
+Prüfungsresultate aus dem Bereich der Höheren Berufsbildung und/oder
+der universitären Bildung können auf Antrag angerechnet werden.
+4
+In Notenausweis und Prüfungszeugnis werden die angerechneten Prüfungsnoten mit Angabe der entsprechenden Bildungsinstitution vermerkt.
+§ 16
+
+Zulassung zu Promotions- und Diplomprüfungen sowie zur
+Diplomarbeit
+1
+Studentinnen und Studenten mit offenen finanziellen Verpflichtungen gegenüber der HFW Zug sowie jene mit weniger als 80 % Unterrichtsanwesenheit sind nicht zu Promotions- bzw. Diplomprüfungen zugelassen. Auf
+Antrag entscheidet die Prüfungsleitung über Ausnahmen, insbesondere bei
+vorbestehenden Qualifikationen.
+2
+Zur ersten Promotionsprüfung wird zugelassen, wer die ersten beiden Semester an der HFW Zug absolviert hat.
+3
+Zur zweiten Promotionsprüfung wird zugelassen, wer
+a) die erste Promotionsprüfung bestanden und
+b) das dritte und vierte Semester an der HFW Zug besucht hat.
+4
+Zur Diplomarbeit wird zugelassen, wer die zweite Promotionsprüfung bestanden hat. Die Prüfungsleitung entscheidet auf Antrag über Ausnahmen.
+5
+Zur Diplomprüfung wird zugelassen, wer
+a) die zweite Promotionsprüfung bestanden und
+b) das fünfte und sechste Semester an der HFW Zug besucht hat.
+6
+Ist eine Studentin bzw. ein Student von Prüfungen befreit oder wurden
+Prüfungserleichterungen gewährt, finden die Absätze 1 bis 5 sinngemäss
+Anwendung.
+7
+Auf Antrag kann die Prüfungsleitung weitere Studentinnen und Studenten
+zu Promotionsprüfungen oder zur Diplomprüfung zulassen, insbesondere
+dann, wenn diese Studentinnen und Studenten an der vorangegangenen Promotionsprüfung aus zwingenden Gründen nicht vollständig teilnehmen
+konnten.
+§ 17
+Schweigepflicht
+1
+Die am Qualifikationsverfahren beteiligten Personen unterstehen bezüglich Qualifikationsverfahren der Schweigepflicht.
 6
 
 413.14
-der Präsidentin oder vom Präsidenten der Fach- und Prüfungskommission der
-HFW sowie von der Vorsteherin oder vom Vorsteher der Volkswirtschaftsdirektion unterzeichnet.
-§ 16
-Prüfungseinsicht
-Kandidatinnen und Kandidaten, die eine Teilprüfung nicht bestanden haben, sind berechtigt, nach der Eröffnung des Prüfungsergebnisses innerhalb
-der Einsprache- oder Beschwerdefrist Einsicht in ihre Prüfungsarbeiten und
-die sie betreffenden Prüfungsunterlagen zu nehmen.
-§ 17
-Wiederholung der Vorprüfung/Diplomprüfung
-Wer eine Teilprüfung nicht bestanden hat, kann sie einmal wiederholen,
-frühestens nach einem Jahr, spätestens nach zwei Jahren. Die Wiederholung
-umfasst in den Teilprüfungen 1 und 2 jene Fächer, in denen die Note schlechter als 4,0 ist, in der Teilprüfung 3 jene Fächer, in denen die Note schlechter
-als 4,5 ist.
+4. Prüfungsrücktritt, -abbruch und -wiederholungen
 § 18
-Urheberrecht für Diplomarbeiten
+Rücktritt von der Prüfung
 1
-Die HFW kann Projektarbeiten in Absprache mit der Diplomandin oder
-dem Diplomanden finanzieren. In diesem Fall gehen die Arbeit und das Urheberrecht an die HFW über.
+Ein Rücktritt von Promotions- und Diplomprüfungen sowie Einzelprüfungen ist bis zwanzig Tage vor Beginn der Prüfung durch schriftliche Rücktrittserklärung ohne weitere Folgen möglich.
 2
-Auch die Ergebnisse von Projektarbeiten, die nicht durch die HFW
-finanziert wurden, können für Unterrichtszwecke verwendet werden. Die
-Regelung des Urheberrechts ist in diesem Fall Angelegenheit zwischen der
-Diplomandin oder dem Diplomanden und der finanzierenden Instanz.
-
-5. Abschnitt
-Schulgeld/Gebühren
+Ein Rücktritt von der Prüfung zu einem späteren Zeitpunkt gilt als Fernbleiben von der Prüfung gemäss § 19.
 § 19
-Schulgeld
+Fernbleiben von der Einzelprüfung
 1
-Das Schulgeld wird durch die Volkswirtschaftsdirektion festgesetzt und
-jeweils für ein Semester in Rechnung gestellt; es ist im Voraus zu bezahlen.
+Studentinnen und Studenten, die wegen Krankheit, Unfall, Todesfall oder
+anderen zwingenden Gründen zu Einzelprüfungen nicht antreten können,
+haben dies der Prüfungsleitung vor dem betreffenden Termin mitzuteilen.
 2
-Eine teilweise Rückerstattung des Schulgelds kann bei vorzeitigem Austritt nur in speziellen und unverschuldeten Fällen erfolgen.
+Die Studentin bzw. der Student hat bis spätestens zehn Tage nach dem
+Prüfungstermin nachzuweisen, dass sie/er nicht prüfungsfähig war.
+3
+Wird der Nachweis nicht erbracht, bewertet die Prüfungsleitung die betreffende Einzelprüfung mit der Note 1.
+§ 20
+Vorzeitiger Abbruch von Einzelprüfungen
+1
+Die Bestimmungen von § 19 gelten sinngemäss auch, wenn eine begonnene Einzelprüfung abgebrochen wird.
+§ 21
+Abbruch von Einzelprüfungen durch die Prüfungsleitung
+1
+Die Prüfungsleitung kann Einzelprüfungen aus wichtigen Gründen abbrechen, insbesondere bei gravierenden Mängeln der Prüfungsaufgaben, bei
+kollektiven Verstössen gegen die Prüfungsbestimmungen oder wenn die
+Einzelprüfungen nicht ordnungsgemäss durchgeführt werden können.
+2
+Nach vorzeitigem Prüfungsabbruch bestimmt die Kommission HFW einen
+neuen Prüfungstermin innerhalb der nächsten zwei Monate.
+§ 22
+Protokollpflicht
+1
+Besondere Vorkommnisse während des Qualifikationsverfahrens sind zu
+protokollieren und der Kommission HFW zu melden.
+
 7
-2. A. – 1. 1. 2007 – 0
 
 413.14
-§ 20
-Prüfungsgebühren
-Die Gebühren für die Teilprüfungen werden von der Leitung der HFW
-festgesetzt.
-§ 21
-Lehrmittel/Schulmaterial
-Die Kosten für die Lehrmittel und das Schulmaterial gehen zulasten der
-Studierenden.
-6. Abschnitt
-Schlussbestimmung
-§ 22
-Inkrafttreten
-Dieses Reglement tritt am 1. Januar 2002 in Kraft und ersetzt das Schulreglement HKG vom 15. Dezember 19981). Für Studierende, welche das Studium vor dem 1. Januar 2001 aufgenommen haben, gilt das Reglement vom
-15. Dezember 1998.
+§ 23
+Verstösse gegen die Prüfungsbestimmungen
+1
+Die Kommission HFW kann bei Widerhandlungen gegen die Prüfungsbestimmungen, auch wenn sie nachträglich festgestellt wurden, folgende
+Massnahmen treffen:
+a) Notenabzüge;
+b) Nichtbewerten von einzelnen Prüfungsfragen;
+c) Note 1 für die Einzelprüfung;
+d) Note 1 für die ganze Promotions-, Diplomprüfung oder Diplomarbeit.
+§ 24
+Wiederholen von Prüfungen bei Nicht-Bestehen
+1
+Falls Promotions- und Diplomprüfungen nicht bestanden wurden, sind die
+Einzelprüfungen mit einer Note unter 4.5 zu wiederholen.
+2
+Wird eine Einzelprüfung wiederholt, so gilt die neue Note.
+3
+Einzelprüfungen können höchstens einmal wiederholt werden.
+4
+Nicht bestandene Promotions- und Diplomprüfungen können erst am
+nächsten ordentlichen Prüfungstermin, spätestens aber nach zwei Jahren,
+wiederholt werden.
+5
+Auf Antrag der Studentin bzw. des Studenten entscheidet die Leitung
+HFW, ob das Studium ohne Wiederholung des Studienjahres weitergeführt
+werden kann, ob also ungenügende oder verpasste Einzelprüfungen zusätzlich am nächsten Prüfungstermin abgelegt werden können. Es gilt dafür folgende Voraussetzung: Der Notenschnitt der absolvierten Promotionsprüfung ist 4.0 oder höher.
 
-1)
+5. Diplomarbeit
+§ 25
+Grundsatz
+1
+Die Studentinnen und Studenten haben während ihres Studiums eine praxisorientierte Diplomarbeit in einem oder mehreren Handlungsfeldern gemäss Rahmenlehrplan HFW zu erstellen.
+2
+Die Kommission HFW erlässt die dazu notwendigen Ausführungsbestimmungen.
 
 8
 
-GS 26, 165
+413.14
+6. Notengebung, Notengewichtung
+§ 26
+Notenwerte
+1
+Die Leistungen werden mit Noten von sechs bis eins bewertet. Sechs ist
+die beste, eins die schlechteste Note.
+2
+Die Note vier und höhere Noten bezeichnen genügende Leistungen, Noten
+unter vier bezeichnen ungenügende Leistungen.
+3
+Es sind nur halbe und ganze Notenwerte erlaubt.
+4
+Die Prüfungsleitung definiert den Notenschlüssel.
+§ 27
+Bestehensnormen
+1
+Die jeweiligen Promotionsprüfungen und die Diplomprüfung sind bestanden,wenn:
+a) der Durchschnitt der jeweiligen Positionsnoten mindestens 4.0 beträgt;
+b) keine Positionsnote unter 3.0 liegt.
+2
+Die Diplomarbeit ist bestanden, wenn sie mit mindestens 4.0 bewertet
+wird.
+§ 28
+Eröffnung der Prüfungsergebnisse
+1
+Ergebnisse der Prüfungen werden schriftlich mit Rechtsmittelbelehrung
+eröffnet.
+2
+Der Notenausweis mit den Resultaten aus den jeweiligen Promotionsprüfungen wird von der Leitung HFW unterschrieben.
+§ 29
+Diplom und Abschlussdokumente
+1
+Studentinnen und Studenten, welche das Qualifikationsverfahren bestanden haben, erhalten ein Diplom, ein Diplomzeugnis und einen ausführlichen
+Anhang.
+2
+Das Diplom bezeugt den erfolgreichen Abschluss des Studiums an der
+HFW Zug.
+3
+Das Diplom wird von der Leitung HFW oder der Präsidentin bzw. dem
+Präsidenten der Kommission HFW und von der Vorsteherin bzw. vom Vorsteher der Volkswirtschaftsdirektion unterschrieben.
+4
+Das Diplomzeugnis und der Anhang werden von der Prüfungsleitung unterschrieben.
+
+9
+
+413.14
+5
+
+Das Diplomzeugnis wird gemäss eidgenössischen Vorgaben erstellt. Der
+Anhang enthält insbesondere die Noten der Handlungsfelder und Fachgebiete, der Diplomarbeit und die Gesamtnote sowie den Titel der Diplomarbeit.
+
+7. Schulgeld und Gebühren
+§ 30
+Semestergebühren
+1
+Die Semestergebühren werden durch die Volkswirtschaftsdirektion festgesetzt und jeweils für ein Semester – im Voraus zahlbar – in Rechnung gestellt.
+§ 31
+Prüfungsgebühren
+1
+Die Gebühren für Prüfungen und Diplomarbeit werden von der Leitung
+HFW festgesetzt.
+§ 32
+Lehrmittel
+1
+Die Kosten für die Lehrmittel gehen zulasten der Studentinnen und Studenten.
+
+8. Rechtsschutz
+§ 33
+Rechtspflege
+1
+Die Rechtspflege richtet sich nach §§ 7 und 8 des EG Berufsbildung1).
+
+9. Übergangs- und Schlussbestimmungen
+§ 34
+Ergänzendes Recht
+1
+In Belangen der Prüfungen, die in diesem Reglement nicht abschliessend
+geregelt sind, entscheidet die Kommission HFW.
+2
+In allen anderen Belangen, die in diesem Reglement nicht abschliessend
+geregelt sind, entscheidet die Leitung HFW im Rahmen ihres Pflichtenhefts
+und nach Absprache mit der Vorgesetzten bzw. dem Vorgesetzten.
+
+1)
+
+10
+
+BGS 413.11
+
+413.14
+§ 35
+Weitergeltung bisherigen Rechts
+1
+Für Studentinnen und Studenten, die bis und mit Herbst 2013 diplomiert
+werden, gelten §§ 11 bis 18 des Reglements über die Höhere Fachschule für
+Wirtschaft (Reglement HFW) vom 18. Dezember 20011) sowie §§ 1, 7, 8,
+11 bis 19 des Reglements über die Diplomprüfung an der Höheren Fachschule für Wirtschaft (Prüfungsreglement HFW) vom 21. Dezember 20022).
+§ 36
+Aufhebung bisherigen Rechts
+1
+Das Reglement über die Höhere Fachschule für Wirtschaft (Reglement
+HFW) vom 18. Dezember 20013) sowie das Reglement über die Diplomprüfung an der Höheren Fachschule für Wirtschaft (Prüfungsreglement HFW)
+vom 21. Dezember 20024) werden mit Abschluss des Bildungsganges am
+30. September 2013 aufgehoben.
+§ 37
+In-Kraft-Treten
+1
+Das vorliegende Reglement tritt am 15. Oktober 2011 in Kraft.
+
+1)
+2)
+3)
+4)
+
+BGS 413.14-A1
+BGS 413.142-A1
+GS 27, 305
+GS 27, 485
+
+11
+
+413.14
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+07.10.2011
+
+12
+
+Inkrafttreten
+15.10.2011
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 31, 259
+
+413.14
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+Beschluss
+07.10.2011
+
+Inkrafttreten
+15.10.2011
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 31, 259
+
+13
