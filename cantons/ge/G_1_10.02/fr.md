@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 1 10.02"
 title: "Règlement d’application des prescriptions fédérales sur le tir hors du service"
 lang: "fr"
-version: "2011-03-24"
-source: "https://www.lexfind.ch/tolv/173367/fr"
+version: "2011-10-15"
+source: "https://www.lexfind.ch/tolv/173368/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31233"
 format: "pdf"
 ---
@@ -156,8 +156,7 @@ a) une copie de l’autorisation définitive de construire délivrée par le dé
 b) un descriptif précis des travaux, devis détaillés et estimatif global des coûts;
 c) un jeu complet de plans;
 d) la prévision des niveaux sonores d’immission;
-e) un rapport d’impact sur l’environnement pour les installations de tir à 300 m de plus de 15 cibles;
-f) le plan financier de l’opération (charge annuelle prévue d’intérêts et d’amortissement).
+e) le plan financier de l’opération (charge annuelle prévue d’intérêts et d’amortissement). (12)
 4 Doivent également être joints les bilans et comptes d’exploitation du requérant pour les 2 dernières années.
 Art. 17 Financement
 1 En vertu des dispositions des articles 13 et 14 du présent règlement, les frais engagés pour l'assainissement, la modernisation et l'entretien courant de ces installations sont – pour la
@@ -251,10 +250,12 @@ Entrée en vigueur
 18.05.2010
 01.01.2011
 16.03.2011
+25.05.2011
 
 18.05.2010
 01.01.2011
 24.03.2011
+15.10.2011
 
 Modifications :
 1. n.t. : 1/1, 2/1, 4, 7/1, 7/2b, 7/2g, 8/2-3, 10, 11/1, 12/3, 14/3, 16/1, 17/2, 18 (note), 18/2a 1°-2°, 18/7, 19/2, 20, 22/2
@@ -270,4 +271,5 @@ n.t. : 14/2c 5°, 17/2a, 17/2b, 18/2b 2°, 19;
 a. : 1/3
 9. n.t. : rectification selon 7C/1, B 2 05 (2 (note), 2/1, 11/2, 22/2)
 10. n.t. : rectification selon 7C/1, B 2 05 (8/3)
-11. n.t. :17/2a
+11. n.t. : 17/2a
+12. a. : 16/3e (d. : 16/3f >> 16/3e)
