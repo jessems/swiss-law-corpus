@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocole de Cartagena du 29 janvier 2000 sur la prévention des risques biotechnologiques relatif à la Convention sur la diversité biologique (avec annexes)"
 lang: "fr"
-version: "2009-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20091002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20091002-fr-pdf-a.pdf"
+version: "2011-10-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20111017/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20111017-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,7 @@ Approuvé par l’Assemblée fédérale le 4 mars 20021
 Instrument de ratification déposé par la Suisse le 26 mars 2003
 Entré en vigueur pour la Suisse le 11 septembre 2003
 
-(Etat le 2
-
-octobre 2009)
+(Etat le 17 octobre 2011)
 
 Les Parties au présent Protocole,
 étant Parties à la Convention du 5 juin 1992 sur la diversité biologique2, ci-après dénommée «la Convention»,
@@ -1326,18 +1324,17 @@ h.
 le milieu récepteur: Information sur l’emplacement et les caractéristiques
 géographiques, climatiques et écologiques du milieu récepteur potentiel probable, y compris information pertinente sur la diversité biologique et les centres d’origine qui s’y trouvent.
 
-Champ d’application le 2 octobre 20093
+Champ d’application le 17 octobre 20113
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
 Afrique du Sud
 Albanie
 Algérie
 Allemagne
+Angola
 Antigua-et-Barbuda
 Arabie Saoudite
 Arménie
@@ -1360,69 +1357,74 @@ Burkina Faso
 Burundi
 Cambodge
 Cameroun
-Cap-Vert
-Chinea
-Chypre
-Colombie
 
 14 août
-2003 A
 8 février
-2005 A
 5 août
-2004
-20 novembre 2003
-10 septembre 2003
+20 novembre
+27 février
+10 septembre
 9 août
-2007 A
 30 avril
-2004 A
 27 août
-2002
 1er avril
-2005 A
 15 janvier
-2004
 5 février
-2004
-6 septembre 2002 A
+6 septembre
 26 août
-2002 A
 15 avril
-2004
 12 février
-2004 A
 2 mars
-2005
 26 août
-2002 A
 22 avril
-2002
 1 octobre
-2009 A
 11 juin
-2002
-24 novembre 2003 A
+24 novembre
 13 octobre
-2000
 4 août
-2003
 2 octobre
-2008 A
-17 septembre 2003 A
+17 septembre
 20 février
+
+3
+
+26
+
+Entrée en vigueur
+
+2003 A
+2005 A
+2004
 2003
-1er novembre 2005 A
-8 juin
+2009 A
+2003
+2007 A
+2004 A
+2002
+2005 A
+2004
+2004
+2002 A
+2002 A
+2004
+2004 A
 2005
-5 décembre 2003 A
-20 mai
+2002 A
+2002
+2009 A
+2002
+2003 A
+2000
+2003
+2008 A
+2003 A
 2003
 
 12 novembre
 9 mai
 3 novembre
 18 février
+28 mai
 9 décembre
 7 novembre
 29 juillet
@@ -1445,19 +1447,12 @@ Colombie
 31 décembre
 16 décembre
 11 septembre
-30 janvier
-6 septembre
-4 mars
-11 septembre
-
-3
-
-26
 
 2003
 2005
 2004
 2004
+2009
 2003
 2007
 2004
@@ -1480,22 +1475,28 @@ Colombie
 2008
 2003
 2003
-2006
-2005
-2004
-2003
 
+RO 2004 606 3713, 2005 2335, 2006 791 4451, 2007 1401, 2008 4121, 2010 17 et 2011
+4887.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-0.451.431
+(www.dfae.admin.ch/traites).
 
 Prévention des risques biotechnologiques - Prot.
 
+0.451.431
+
 Etats parties
 
-Communauté européenne
-(CE/UE/CEE)*
+Ratification
+Adhésion (A)
+
+Entrée en vigueur
+
+Cap-Vert
+Chinea
+Hong Kong
+Chypre
+Colombie
 Comores
 Congo (Brazzaville)
 Congo (Kinshasa)
@@ -1525,6 +1526,7 @@ Grèce
 Grenade
 Guatemala
 Guinée
+Guinée-Bissau
 Guyana
 Honduras
 Hongrie
@@ -1535,106 +1537,90 @@ Iran
 Irlande
 Italie
 Japon
-Jordanie
-Kazakhstan
-Kenya
-Kirghizistan
 
-Ratification
-Adhésion (A)
-
-27 août
+1er novembre 2005 A
+8 juin
+2005
+9 mai
+2011
+5 décembre 2003 A
+20 mai
+2003
 25 mars
-13 juillet
-23 mars
-29 juillet
-3 octobre
-6 février
-29 août
-17 septembre
-27 août
-8 avril
-13 juillet
-23 décembre
-26 septembre
-30 janvier
-10 mars
-16 janvier
-24 mars
-9 octobre
-5 juin
-9 juillet
-7 avril
-2 mai
-9 juin
-4 novembre
-30 mai
-21 mai
-5 février
-28 octobre
-11 décembre
-18 mars
-18 novembre
-13 janvier
-27 janvier
-17 janvier
-3 décembre
-20 novembre
-14 novembre
-24 mars
-21 novembre
-11 novembre
-8 septembre
-24 janvier
-5 octobre
-
-Entrée en vigueur
-
-2002
 2009 A
+13 juillet
 2006
+23 mars
 2005 A
+29 juillet
 2003
+3 octobre
 2007
+6 février
 2007
+29 août
 2002
+17 septembre 2002
+27 août
 2002
-2002
+8 avril
 2002 A
+13 juillet
 2004 A
+23 décembre 2003
+26 septembre 2003
+30 janvier
 2003
-2003
-2003
+10 mars
 2005 A
+16 janvier
 2002
+24 mars
 2004
+9 octobre
 2003
+5 juin
 2001
+9 juillet
 2004
+7 avril
 2003
+2 mai
 2007 A
+9 juin
 2004
-2008 A
+4 novembre 2008 A
+30 mai
 2003 A
+21 mai
 2004
+5 février
 2004
+28 octobre
 2004 A
-2007
+11 décembre 2007
+19 mai
+2010 A
+18 mars
 2008 A
-2008
+18 novembre 2008
+13 janvier
 2004
+27 janvier
 2003 A
+17 janvier
 2003
+3 décembre 2004
+20 novembre 2003
+14 novembre 2003
+24 mars
 2004
-2003
-2003
-2004
-2003 A
-2003
-2008 A
-2002
-2005 A
+21 novembre 2003 A
 
+30 janvier
+6 septembre
+9 mai
+4 mars
 11 septembre
 23 juin
 11 octobre
@@ -1665,6 +1651,7 @@ Entrée en vigueur
 5 mai
 26 janvier
 10 mars
+17 août
 16 juin
 16 février
 12 avril
@@ -1675,11 +1662,11 @@ Entrée en vigueur
 12 février
 22 juin
 19 février
-9 février
-7 décembre
-11 septembre
-3 janvier
 
+2006
+2005
+2011
+2004
 2003
 2009
 2006
@@ -1710,6 +1697,7 @@ Entrée en vigueur
 2004
 2005
 2008
+2010
 2008
 2009
 2004
@@ -1720,10 +1708,6 @@ Entrée en vigueur
 2004
 2004
 2004
-2004
-2008
-2003
-2006
 27
 
 0.451.431
@@ -1735,6 +1719,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Jordanie
+Kazakhstan
+Kenya
+Kirghizistan
 Kiribati
 Laos
 Lesotho
@@ -1746,9 +1734,11 @@ Luxembourg
 Macédoine
 Madagascar
 Malaisie
+Malawi
 Maldives
 Mali
 Malte
+Maroc
 Maurice
 Mauritanie
 Mexique
@@ -1774,13 +1764,11 @@ Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
 Pérou
-Philippines
-Pologne
-Portugal
-Qatar
-République centrafricaine
-République dominicaine
 
+11 novembre
+8 septembre
+24 janvier
+5 octobre
 20 avril
 3 août
 20 septembre
@@ -1792,9 +1780,11 @@ République dominicaine
 14 juin
 24 novembre
 3 septembre
+27 février
 3 septembre
 28 août
 5 janvier
+25 avril
 11 avril
 22 juillet
 27 août
@@ -1820,17 +1810,15 @@ République dominicaine
 10 mars
 8 janvier
 14 avril
-5 octobre
-10 décembre
-30 septembre
-14 mars
-18 novembre
-20 juin
 
 28
 
 Entrée en vigueur
 
+2003
+2008 A
+2002
+2005 A
 2004
 2004 A
 2001 A
@@ -1842,9 +1830,11 @@ Entrée en vigueur
 2005
 2003
 2003
+2009
 2002 A
 2002
 2007 A
+2011
 2002 A
 2005 A
 2002
@@ -1870,13 +1860,13 @@ Entrée en vigueur
 2004
 2002
 2004
-2006
-2003
-2004
-2007 A
-2008
-2006 A
 
+9 février
+2004
+7 décembre 2008
+11 septembre 2003
+3 janvier
+2006
 19 juillet
 2004
 1er novembre 2004
@@ -1892,10 +1882,14 @@ Entrée en vigueur
 22 février
 2004
 2 décembre 2003
+27 mai
+2009
 11 septembre 2003
 11 septembre 2003
 5 avril
 2007
+24 juillet
+2011
 11 septembre 2003
 20 octobre
 2005
@@ -1932,16 +1926,6 @@ Entrée en vigueur
 11 septembre 2003
 13 juillet
 2004
-3 janvier
-2007
-9 mars
-2004
-29 décembre 2004
-12 juin
-2007
-16 février
-2009
-18 septembre 2006
 
 0.451.431
 
@@ -1952,6 +1936,12 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Philippines
+Pologne
+Portugal
+Qatar
+République centrafricaine
+République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
@@ -1966,6 +1956,7 @@ Serbie
 Seychelles
 Slovaquie
 Slovénie
+Somalie
 Soudan
 Sri Lanka
 Suède
@@ -1984,12 +1975,18 @@ Tunisie
 Turkménistan
 Turquie
 Ukraine
+Union européenne*
 Venezuela
 Vietnam
 Yémen
 Zambie
-Zimbabwe
 
+5 octobre
+10 décembre
+30 septembre
+14 mars
+18 novembre
+20 juin
 8 octobre
 30 juin
 19 novembre
@@ -2004,6 +2001,7 @@ Zimbabwe
 13 mai
 24 novembre
 20 novembre
+26 juillet
 13 juin
 28 avril
 8 août
@@ -2022,14 +2020,20 @@ Zimbabwe
 21 août
 24 octobre
 6 décembre
+27 août
 13 mai
 21 janvier
 1er décembre
 27 avril
-25 février
 
 Entrée en vigueur
 
+2006
+2003
+2004
+2007 A
+2008
+2006 A
 2001
 2003
 2003
@@ -2044,6 +2048,7 @@ Entrée en vigueur
 2004
 2003
 2002
+2010 A
 2005 A
 2004
 2002
@@ -2063,11 +2068,17 @@ Entrée en vigueur
 2003
 2002 A
 2002
+2002
 2004 A
 2005 A
 2004 A
-2005
 
+3 janvier
+9 mars
+29 décembre
+12 juin
+16 février
+18 septembre
 11 septembre
 28 septembre
 17 février
@@ -2082,6 +2093,7 @@ Entrée en vigueur
 11 août
 22 février
 11 septembre
+24 octobre
 11 septembre
 26 juillet
 11 septembre
@@ -2101,11 +2113,17 @@ Entrée en vigueur
 24 janvier
 11 septembre
 11 septembre
+11 septembre
 20 avril
 1er mars
 25 juillet
-26 mai
 
+2007
+2004
+2004
+2007
+2009
+2006
 2003
 2003
 2004
@@ -2120,6 +2138,7 @@ Entrée en vigueur
 2004
 2004
 2003
+2010
 2005
 2004
 2003
@@ -2139,9 +2158,32 @@ Entrée en vigueur
 2004
 2003
 2003
+2003
 2004
 2006
 2004
+
+29
+
+0.451.431
+
+Protection de la nature et du paysage
+
+Etats parties
+
+Ratification
+Adhésion (A)
+
+Zimbabwe
+
+25 février
+
+Entrée en vigueur
+
+2005
+
+26 mai
+
 2005
 
 * Réserves et déclarations.
@@ -2154,17 +2196,4 @@ administratives spéciales de Hong Kong et Macao.
 b Exclusion territoriale à l’égard des îles Féroés et Groenland
 c Le Protocole ne s’applique pas aux Tokélaou.
 
-29
-
-0.451.431
-
-Etats parties
-
 30
-
-Protection de la nature et du paysage
-
-Ratification
-Adhésion (A)
-
-Entrée en vigueur
