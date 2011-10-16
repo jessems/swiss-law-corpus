@@ -4,8 +4,8 @@ sr: "0.451.431"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/44"
 title: "Protocollo di Cartagena del 29 gennaio 2000 sulla biosicurezza relativo alla Convenzione sulla diversità biologica (con all.)"
 lang: "it"
-version: "2009-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20091002/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20091002-it-pdf-a.pdf"
+version: "2011-10-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/44/20111017/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-44-20111017-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 4 marzo 20022
 Ratificato tramite strumenti depositati dalla Svizzera il 26 marzo 2003
 Entrato in vigore per la Svizzera l’11 settembre 2003
 
-(Stato 2 ottobre 2009)
+(Stato 17 ottobre 2011)
 
 Le Parti al presente Protocollo,
 essendo Parti alla Convenzione del 5 giugno 19923 sulla diversità biologica, qui di
@@ -48,7 +48,8 @@ noti o presunti, che gli organismi viventi modificati comportano,
 
 RS 2004 579; FF 2001 3658
 1
-l testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
+Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
+presente Raccolta.
 2
 RU 2004 577
 3
@@ -1368,7 +1369,7 @@ all’interno dell’ambiente stesso.
 
 Protezione della natura e del paesaggio
 
-Campo d’applicazione il 2 ottobre 20094
+Campo d’applicazione il 17 ottobre 20114
 Stati partecipanti
 
 Ratifica
@@ -1376,6 +1377,7 @@ Adesione (A)
 
 Albania
 Algeria
+Angola
 Antigua e Barbuda
 Arabia Saudita
 Armenia
@@ -1403,20 +1405,18 @@ Ceca, Repubblica
 Centrafricana, Repubblica
 Ciad
 Cinaa
+Hong Kong
 Cipro
 Colombia
 Comore
-Comunità europea
-(CE/UE/CEE)*
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
-Costa Rica
-Croazia
 
 8 febbraio
 5 agosto
+27 febbraio
 10 settembre
 9 agosto
 30 aprile
@@ -1444,13 +1444,24 @@ Croazia
 18 novembre
 1° novembre
 8 giugno
+9 maggio
 5 dicembre
 20 maggio
 25 marzo
-27 agosto
+13 luglio
+23 marzo
+29 luglio
+3 ottobre
+
+4
+
+26
+
+Entrata in vigore
 
 2005 A
 2004
+2009 A
 2003
 2007 A
 2004 A
@@ -1478,13 +1489,18 @@ Croazia
 2008
 2006
 2005
+2011
 2003 A
 2003
 2009 A
-2002
+2006
+2005 A
+2003
+2007
 
 9 maggio
 3 novembre
+28 maggio
 9 dicembre
 7 novembre
 29 luglio
@@ -1512,81 +1528,57 @@ Croazia
 16 febbraio
 30 gennaio
 6 settembre
+9 maggio
 4 marzo
 11 settembre
 23 giugno
-11 settembre
-
-2005
-2004
-2003
-2007
-2004
-2003
-2005
-2004
-2004
-2003
-2003
-2004
-2004
-2005
-2003
-2003
-2009
-2003
-2004
-2003
-2003
-2008
-2003
-2003
-2006
-
-13 luglio
-23 marzo
-29 luglio
-3 ottobre
-6 febbraio
-29 agosto
-
-2006
-2005 A
-2003
-2007
-2007
-2002
-
 11 ottobre
 21 giugno
 27 ottobre
 1° gennaio
-7 maggio
-11 settembre
 
+2005
+2004
+2009
+2003
+2007
+2004
+2003
+2005
+2004
+2004
+2003
+2003
+2004
+2004
+2005
+2003
+2003
+2009
+2003
+2004
+2003
+2003
+2008
+2003
+2003
+2006
+2009
+2007
+2005
+2011
+2004
+2003
+2009
 2006
 2005
 2003
 2008
-2007
-2003
 
-4
-
-26
-
-Entrata in vigore
-
+RU 2004 604 3713, 2005 2335, 2006 791 4451, 2007 1401, 2008 4121, 2010 17 e 2011
+4887.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
-
-2009
-2007
-2005
-2004
-2003
-2009
-2003
+DFAE (www.dfae.admin.ch/trattati).
 
 0.451.431
 
@@ -1597,6 +1589,8 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Costa Rica
+Croazia
 Cuba
 Danimarcab
 Dominica
@@ -1623,6 +1617,7 @@ Grecia
 Grenada
 Guatemala
 Guinea
+Guinea-Bissau
 Guyana
 Honduras
 India
@@ -1639,10 +1634,9 @@ Laos
 Lesotho
 Lettonia
 Liberia
-Libia
-Lituania
-Lussemburgo
 
+6 febbraio
+29 agosto
 17 settembre
 27 agosto
 13 luglio
@@ -1669,6 +1663,7 @@ Lussemburgo
 5 febbraio
 28 ottobre
 11 dicembre
+19 maggio
 18 marzo
 18 novembre
 17 gennaio
@@ -1685,12 +1680,11 @@ Lussemburgo
 20 settembre
 13 febbraio
 15 febbraio
-14 giugno
-7 novembre
-28 agosto
 
 Entrata in vigore
 
+2007
+2002
 2002
 2002
 2004 A
@@ -1717,6 +1711,7 @@ Entrata in vigore
 2004
 2004 A
 2007
+2010 A
 2008 A
 2008
 2003
@@ -1733,10 +1728,9 @@ Entrata in vigore
 2001 A
 2004 A
 2002 A
-2005 A
-2003
-2002
 
+7 maggio
+11 settembre
 11 settembre
 11 settembre
 11 ottobre
@@ -1763,6 +1757,7 @@ Entrata in vigore
 5 maggio
 26 gennaio
 10 marzo
+17 agosto
 16 giugno
 16 febbraio
 11 settembre
@@ -1779,10 +1774,9 @@ Entrata in vigore
 11 settembre
 13 maggio
 11 settembre
-12 settembre
-5 febbraio
-11 settembre
 
+2007
+2003
 2003
 2003
 2004
@@ -1809,6 +1803,7 @@ Entrata in vigore
 2004
 2005
 2008
+2010
 2008
 2009
 2003
@@ -1823,9 +1818,6 @@ Entrata in vigore
 2004
 2004
 2003
-2004
-2003
-2005
 2004
 2003
 27
@@ -1839,12 +1831,17 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Libia
+Lituania
+Lussemburgo
 Macedonia
 Madagascar
+Malawi
 Malaysia
 Maldive
 Mali
 Malta
+Marocco
 Mauritania
 Maurizio
 Messico
@@ -1879,18 +1876,18 @@ Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
-Samoa
-Seicelle
-Senegal
-Serbia
-Siria
 
 14 giugno
+7 novembre
+28 agosto
+14 giugno
 24 novembre
+27 febbraio
 3 settembre
 3 settembre
 28 agosto
 5 gennaio
+25 aprile
 22 luglio
 11 aprile
 27 agosto
@@ -1925,22 +1922,22 @@ Siria
 16 giugno
 27 agosto
 28 luglio
-30 maggio
-13 maggio
-8 ottobre
-8 febbraio
-1° aprile
 
 28
 
 Entrata in vigore
 
+2005 A
+2003
+2002
 2005
 2003
+2009
 2003
 2002 A
 2002
 2007 A
+2011
 2005 A
 2002 A
 2002
@@ -1975,18 +1972,18 @@ Entrata in vigore
 2005 A
 2003 A
 2004 A
-2002
-2004
-2003
-2006 A
-2004 A
 
 12 settembre
+5 febbraio
+11 settembre
+12 settembre
 22 febbraio
+27 maggio
 2 dicembre
 11 settembre
 11 settembre
 5 aprile
+24 luglio
 20 ottobre
 11 settembre
 11 settembre
@@ -2021,18 +2018,18 @@ Entrata in vigore
 14 settembre
 25 novembre
 26 ottobre
-11 settembre
-11 agosto
-6 gennaio
-9 maggio
-30 giugno
 
 2005
 2004
 2003
+2005
+2004
+2009
+2003
 2003
 2003
 2007
+2011
 2005
 2003
 2003
@@ -2067,11 +2064,6 @@ Entrata in vigore
 2005
 2003
 2004
-2003
-2004
-2004
-2006
-2004
 
 0.451.431
 
@@ -2082,13 +2074,20 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Samoa
+Seicelle
+Senegal
+Serbia
+Siria
 Slovacchia
 Slovenia
+Somalia
 Spagna
 Sri Lanka
 Sudafrica
 Sudan
 Suriname
+Unione europea
 Svezia
 Svizzera
 Swaziland
@@ -2110,13 +2109,20 @@ Yemen
 Zambia
 Zimbabwe
 
+30 maggio
+13 maggio
+8 ottobre
+8 febbraio
+1° aprile
 24 novembre
 20 novembre
+26 luglio
 16 gennaio
 28 aprile
 14 agosto
 13 giugno
 27 marzo
+27 agosto
 8 agosto
 26 marzo
 13 gennaio
@@ -2140,13 +2146,20 @@ Zimbabwe
 
 Entrata in vigore
 
+2002
+2004
+2003
+2006 A
+2004 A
 2003
 2002
+2010 A
 2002
 2004
 2003 A
 2005 A
 2008 A
+2002
 2002
 2002
 2006 A
@@ -2168,13 +2181,20 @@ Entrata in vigore
 2004 A
 2005
 
+11 settembre
+11 agosto
+6 gennaio
+9 maggio
+30 giugno
 22 febbraio
 11 settembre
+24 ottobre
 11 settembre
 26 luglio
 12 novembre
 11 settembre
 25 giugno
+11 settembre
 11 settembre
 11 settembre
 13 aprile
@@ -2196,13 +2216,20 @@ Entrata in vigore
 25 luglio
 26 maggio
 
+2003
+2004
+2004
+2006
+2004
 2004
 2003
+2010
 2003
 2004
 2003
 2005
 2008
+2003
 2003
 2003
 2006
