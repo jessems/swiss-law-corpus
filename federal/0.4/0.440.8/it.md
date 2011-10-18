@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convenzione del 20 ottobre 2005 sulla protezione e la promozione della diversità delle espressioni culturali (con all.)"
 lang: "it"
-version: "2010-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20100209/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20100209-it-pdf-a.pdf"
+version: "2011-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20111019/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20111019-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall'Assemblea federale il 20 marzo 20082
 Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008
 Entrata in vigore per la Svizzera il 16 ottobre 2008
 
-(Stato 9 febbraio 2010)
+(Stato 19 ottobre 2011)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura,
@@ -1034,7 +1034,7 @@ Nel caso di disaccordi riguardanti la competenza della Commissione di conciliazi
 
 Arti. Cultura
 
-Campo di applicazione il 9 febbraio 20106
+Campo di applicazione il 19 ottobre 20116
 Stati partecipanti
 
 Ratifica
@@ -1047,6 +1047,7 @@ Argentina*
 Armenia
 Australia*
 Austria
+Azerbaigian
 Bangladesh
 Belarus
 Benin
@@ -1058,6 +1059,7 @@ Burkina Faso
 Cambogia
 Camerun
 Canada
+Ceca, Repubblica
 Ciad
 Cile*
 Cina
@@ -1065,6 +1067,9 @@ Hong Kong
 Macao
 Cipro
 Congo (Brazzaville)
+Congo (Kinshasa)
+Corea (Sud)
+Costa Rica
 Côte d'Ivoire
 Croazia
 Cuba
@@ -1074,12 +1079,6 @@ Ecuador
 Egitto
 Estonia
 Finlandia
-Francia
-Gabon
-Georgia
-Germania
-Giamaica
-Gibuti
 
 30 marzo
 17 novembre
@@ -1088,6 +1087,7 @@ Gibuti
 27 febbraio
 18 settembre
 18 dicembre
+15 febbraio
 31 maggio
 6 settembre
 20 dicembre
@@ -1099,6 +1099,7 @@ Gibuti
 19 settembre
 22 novembre
 28 novembre
+12 agosto
 17 giugno
 13 marzo
 30 gennaio
@@ -1106,6 +1107,9 @@ Gibuti
 30 gennaio
 19 dicembre
 22 ottobre
+28 settembre
+1° aprile
+15 marzo
 16 aprile
 31 agosto
 29 maggio
@@ -1115,12 +1119,6 @@ Gibuti
 23 agosto
 18 dicembre
 18 dicembre
-18 dicembre
-15 maggio
-1° luglio
-12 marzo
-4 maggio
-9 agosto
 
 6
 
@@ -1135,6 +1133,7 @@ Entrata in vigore
 2007 A
 2009 A
 2006
+2010 A
 2007
 2006
 2007
@@ -1146,6 +1145,7 @@ Entrata in vigore
 2007 A
 2006 A
 2005
+2010 A
 2008
 2007
 2007
@@ -1153,6 +1153,9 @@ Entrata in vigore
 2007
 2006
 2008
+2010
+2010
+2011
 2007
 2006
 2007
@@ -1162,12 +1165,6 @@ Entrata in vigore
 2007
 2006
 2006
-2006 A
-2007
-2008
-2007
-2007
-2006
 
 30 giugno
 18 marzo
@@ -1176,6 +1173,7 @@ Entrata in vigore
 27 maggio
 18 dicembre
 18 marzo
+15 maggio
 31 agosto
 18 marzo
 20 marzo
@@ -1187,6 +1185,7 @@ Entrata in vigore
 19 dicembre
 18 marzo
 18 marzo
+12 novembre
 17 settembre
 13 giugno
 30 aprile
@@ -1194,6 +1193,9 @@ Entrata in vigore
 30 aprile
 19 marzo
 22 febbraio
+28 dicembre
+1° luglio
+15 giugno
 16 luglio
 18 marzo
 29 agosto
@@ -1203,15 +1205,10 @@ Entrata in vigore
 23 novembre
 18 marzo
 18 marzo
-18 marzo
-15 agosto
-1° ottobre
-18 marzo
-4 agosto
-18 marzo
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 2008 4842, 2010 715 e 2012 109.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (http://www.dfae.admin.ch/trattati).
 
 2009
 2007
@@ -1220,6 +1217,7 @@ del DFAE (http://www.dfae.admin.ch/trattati).
 2007
 2009
 2007
+2010
 2007
 2007
 2008
@@ -1231,6 +1229,7 @@ del DFAE (http://www.dfae.admin.ch/trattati).
 2007
 2007
 2007
+2010
 2008
 2007
 2007
@@ -1238,18 +1237,15 @@ del DFAE (http://www.dfae.admin.ch/trattati).
 2007
 2007
 2009
+2010
+2010
+2011
 2007
 2007
 2007
 2007
 2009
 2007
-2007
-2007
-2007
-2007
-2007
-2008
 2007
 2007
 2007
@@ -1263,12 +1259,22 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Francia
+Gabon
+Gambia
+Georgia
+Germania
+Giamaica
+Gibuti
 Giordania
 Grecia
 Grenada
 Guatemala
 Guinea
+Guinea Equatoriale
 Guyana
+Haiti
+Honduras
 India
 Irlanda
 Islanda
@@ -1276,11 +1282,13 @@ Italia
 Kenya
 Kuwait
 Laos
+Lesotho
 Lettonia
 Lituania
 Lussemburgo
 Macedonia
 Madagascar
+Malawi
 Mali
 Malta
 Maurizio
@@ -1296,25 +1304,23 @@ Niger
 Nigeria
 Norvegia
 Nuova Zelanda* a
-Oman
-Paesi Bassi
-Panama
-Paraguay
-Perù
-Polonia
-Portogallo
-Qatar
-Regno Unito
-Romania
-Saint Lucia
-Saint Vincent e Grenadine
 
+18 dicembre
+15 maggio
+26 maggio
+1° luglio
+12 marzo
+4 maggio
+9 agosto
 16 febbraio
 3 gennaio
 15 gennaio
 25 ottobre
 20 febbraio
+17 giugno
 14 dicembre
+8 febbraio
+31 agosto
 15 dicembre
 22 dicembre
 1° febbraio
@@ -1322,11 +1328,13 @@ Saint Vincent e Grenadine
 24 ottobre
 3 agosto
 5 novembre
+18 febbraio
 6 luglio
 18 dicembre
 18 dicembre
 22 maggio
 11 settembre
+16 marzo
 9 novembre
 18 dicembre
 29 marzo
@@ -1342,27 +1350,25 @@ Saint Vincent e Grenadine
 21 gennaio
 17 gennaio
 5 ottobre
-16 marzo
-9 ottobre
-22 gennaio
-30 ottobre
-16 ottobre
-17 agosto
-16 marzo
-21 aprile
-7 dicembre
-20 luglio
-1° febbraio
-25 settembre
 
 Entrata in vigore
 
+2006 A
+2007
+2011
+2008
+2007
+2007
+2006
 2007
 2007
 2009
 2006
 2008
+2010
 2009
+2010
+2010
 2006
 2006
 2007
@@ -1370,11 +1376,13 @@ Entrata in vigore
 2007
 2007 A
 2007 A
+2010 A
 2007 A
 2006 A
 2006
 2007
 2006
+2010
 2006
 2006 A
 2006
@@ -1390,25 +1398,23 @@ Entrata in vigore
 2008
 2007
 2007 A
-2007
-2009 A
-2007
-2007
-2006 A
-2007 A
-2007
-2009 A
-2008
-2006 A
-2007
-2009 A
 
+18 marzo
+15 agosto
+26 agosto
+1° ottobre
+18 marzo
+4 agosto
+18 marzo
 16 maggio
 3 aprile
 15 aprile
 18 marzo
 20 maggio
+17 settembre
 14 marzo
+8 maggio
+30 novembre
 18 marzo
 22 marzo
 1° maggio
@@ -1416,11 +1422,13 @@ Entrata in vigore
 24 gennaio
 3 novembre
 5 febbraio
+18 maggio
 6 ottobre
 18 marzo
 18 marzo
 22 agosto
 18 marzo
+16 giugno
 18 marzo
 18 marzo
 18 marzo
@@ -1436,24 +1444,22 @@ Entrata in vigore
 21 aprile
 17 aprile
 5 gennaio
-16 giugno
-9 gennaio
-22 aprile
-30 gennaio
-18 marzo
-17 novembre
-16 giugno
-21 luglio
-7 marzo
-18 marzo
-1° maggio
-25 dicembre
 
 2007
 2007
+2011
+2008
+2007
+2007
+2007
+2007
+2007
 2009
 2007
 2008
+2010
+2010
+2010
 2010
 2007
 2007
@@ -1462,38 +1468,28 @@ Entrata in vigore
 2008
 2007
 2008
+2010
 2007
 2007
 2007
 2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2008
-2008
-2008
-2007
-2009
-2007
-2008
-2007
-2008
 2007
 2010
 2007
+2007
+2007
+2007
+2007
+2007
+2008
+2008
 2008
 2007
-2007
-2007
 2009
+2007
 2008
 2007
-2007
-2009
+2008
 21
 
 0.440.8
@@ -1505,6 +1501,18 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Oman
+Paesi Bassi
+Panama
+Paraguay
+Perù
+Polonia
+Portogallo
+Qatar
+Regno Unito
+Romania
+Saint Lucia
+Saint Vincent e Grenadine
 Seicelle
 Senegal
 Serbia
@@ -1518,13 +1526,27 @@ Svezia
 Svizzera
 Tagikistan
 Togo
+Trinidad e Tobago
 Tunisia
+Ucraina
 Ungheria
 Unione europea*
 Uruguay
 Vietnam*
 Zimbabwe
 
+16 marzo
+9 ottobre
+22 gennaio
+30 ottobre
+16 ottobre
+17 agosto
+16 marzo
+21 aprile
+7 dicembre
+20 luglio
+1° febbraio
+25 settembre
 20 giugno
 7 novembre
 2 luglio
@@ -1538,7 +1560,9 @@ Zimbabwe
 16 luglio
 24 ottobre
 5 settembre
+26 luglio
 15 febbraio
+10 marzo
 9 maggio
 18 dicembre
 18 gennaio
@@ -1547,6 +1571,18 @@ Zimbabwe
 
 Entrata in vigore
 
+2007
+2009 A
+2007
+2007
+2006 A
+2007 A
+2007
+2009 A
+2008
+2006 A
+2007
+2009 A
 2008
 2006
 2009
@@ -1560,13 +1596,27 @@ Entrata in vigore
 2008
 2007
 2006
+2010
 2007
+2010
 2008
 2006 A
 2007
 2007
 2008
 
+16 giugno
+9 gennaio
+22 aprile
+30 gennaio
+18 marzo
+17 novembre
+16 giugno
+21 luglio
+7 marzo
+18 marzo
+1° maggio
+25 dicembre
 20 settembre
 18 marzo
 2 ottobre
@@ -1580,13 +1630,27 @@ Entrata in vigore
 16 ottobre
 24 gennaio
 18 marzo
+26 ottobre
 15 maggio
+10 giugno
 9 agosto
 18 marzo
 18 aprile
 7 novembre
 15 agosto
 
+2007
+2010
+2007
+2008
+2007
+2007
+2007
+2009
+2008
+2007
+2007
+2009
 2008
 2007
 2009
@@ -1600,7 +1664,9 @@ Entrata in vigore
 2008
 2008
 2007
+2010
 2007
+2010
 2008
 2007
 2007

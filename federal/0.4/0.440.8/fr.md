@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Convention du 20 octobre 2005 sur la protection et la promotion de la diversité des expressions culturelles (avec annexe)"
 lang: "fr"
-version: "2010-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20100209/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20100209-fr-pdf-a.pdf"
+version: "2011-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20111019/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20111019-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,7 @@ Approuvée par l'Assemblée fédérale le 20 mars 20081
 Instrument de ratification suisse déposé le 16 juillet 2008
 Entrée en vigueur pour la Suisse le 16 octobre 2008
 
-(Etat le 9
-
-février 2010)
+(Etat le 19 octobre 2011)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
 la science et la culture,
@@ -1047,7 +1045,7 @@ celle-ci décide si elle est ou non compétente.
 
 Arts. Culture
 
-Champ d’application le 9 février 20105
+Champ d’application le 19 octobre 20115
 Etats parties
 
 Ratification
@@ -1062,6 +1060,7 @@ Argentine*
 Arménie
 Australie*
 Autriche
+Azerbaïdjan
 Bangladesh
 Bélarus
 Bénin
@@ -1079,6 +1078,9 @@ Hong Kong
 Macao
 Chypre
 Congo (Brazzaville)
+Congo (Kinshasa)
+Corée (Sud)
+Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
@@ -1089,10 +1091,6 @@ Equateur
 Espagne
 Estonie
 Finlande
-France
-Gabon
-Géorgie
-Grèce
 
 30 mars
 21 décembre
@@ -1103,6 +1101,7 @@ Grèce
 27 février
 18 septembre
 18 décembre
+15 février
 31 mai
 6 septembre
 20 décembre
@@ -1120,6 +1119,9 @@ Grèce
 30 janvier
 19 décembre
 22 octobre
+28 septembre
+1er avril
+15 mars
 16 avril
 31 août
 29 mai
@@ -1130,10 +1132,6 @@ Grèce
 18 décembre
 18 décembre
 18 décembre
-18 décembre
-15 mai
-1er juillet
-3 janvier
 
 5
 
@@ -1150,6 +1148,7 @@ Entrée en vigueur
 2007 A
 2009 A
 2006
+2010 A
 2007
 2006
 2007
@@ -1167,6 +1166,9 @@ Entrée en vigueur
 2007
 2006
 2008
+2010
+2010
+2011
 2007
 2006
 2007
@@ -1177,10 +1179,6 @@ Entrée en vigueur
 2006
 2006
 2006
-2006 A
-2007
-2008
-2007
 
 30 juin
 21 mars
@@ -1191,6 +1189,7 @@ Entrée en vigueur
 27 mai
 18 décembre
 18 mars
+15 mai
 31 août
 18 mars
 20 mars
@@ -1208,6 +1207,9 @@ Entrée en vigueur
 30 avril
 19 mars
 22 février
+28 décembre
+1er juillet
+15 juin
 16 juillet
 18 mars
 29 août
@@ -1218,10 +1220,6 @@ Entrée en vigueur
 18 mars
 18 mars
 18 mars
-18 mars
-15 août
-1er octobre
-3 avril
 
 2009
 2007
@@ -1232,6 +1230,7 @@ Entrée en vigueur
 2007
 2009
 2007
+2010
 2007
 2007
 2008
@@ -1249,6 +1248,9 @@ Entrée en vigueur
 2007
 2007
 2009
+2010
+2010
+2011
 2007
 2007
 2007
@@ -1258,14 +1260,10 @@ Entrée en vigueur
 2007
 2007
 2007
-2007
-2007
-2007
-2008
 2007
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 2008 4842, 2010 715 et 2012 109. Une version du champ d’application mise à jour
+est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 0.440.8
 
@@ -1276,10 +1274,18 @@ Etats parties
 Ratification
 Adhésion (A)
 
+France
+Gabon
+Gambie
+Géorgie
+Grèce
 Grenade
 Guatemala
 Guinée
+Guinée équatoriale
 Guyana
+Haïti
+Honduras
 Hongrie
 Inde
 Irlande
@@ -1290,11 +1296,13 @@ Jordanie
 Kenya
 Koweït
 Laos
+Lesotho
 Lettonie
 Lituanie
 Luxembourg
 Macédoine
 Madagascar
+Malawi
 Mali
 Malte
 Maurice
@@ -1311,21 +1319,19 @@ Nigéria
 Norvège
 Nouvelle-Zélande* a
 Oman
-Panama
-Paraguay
-Pays-Bas
-Pérou
-Pologne
-Portugal
-Qatar
-République dominicaine
-Roumanie
-Royaume-Uni
 
+18 décembre
+15 mai
+26 mai
+1er juillet
+3 janvier
 15 janvier
 25 octobre
 20 février
+17 juin
 14 décembre
+8 février
+31 août
 9 mai
 15 décembre
 22 décembre
@@ -1336,11 +1342,13 @@ Royaume-Uni
 24 octobre
 3 août
 5 novembre
+18 février
 6 juillet
 18 décembre
 18 décembre
 22 mai
 11 septembre
+16 mars
 9 novembre
 18 décembre
 29 mars
@@ -1357,23 +1365,21 @@ Royaume-Uni
 17 janvier
 5 octobre
 16 mars
-22 janvier
-30 octobre
-9 octobre
-16 octobre
-17 août
-16 mars
-21 avril
-24 septembre
-20 juillet
-7 décembre
 
 Entrée en vigueur
 
+2006 A
+2007
+2011
+2008
+2007
 2009
 2006
 2008
+2010
 2009
+2010
+2010
 2008
 2006
 2006
@@ -1384,11 +1390,13 @@ Entrée en vigueur
 2007
 2007 A
 2007 A
+2010 A
 2007 A
 2006 A
 2006
 2007
 2006
+2010
 2006
 2006 A
 2006
@@ -1405,21 +1413,19 @@ Entrée en vigueur
 2007
 2007 A
 2007
-2007
-2007
-2009 A
-2006 A
-2007 A
-2007
-2009 A
-2009 A
-2006 A
-2008
 
+18 mars
+15 août
+26 août
+1er octobre
+3 avril
 15 avril
 18 mars
 20 mai
+17 septembre
 14 mars
+8 mai
+30 novembre
 9 août
 18 mars
 22 mars
@@ -1430,11 +1436,13 @@ Entrée en vigueur
 24 janvier
 3 novembre
 5 février
+18 mai
 6 octobre
 18 mars
 18 mars
 22 août
 18 mars
+16 juin
 18 mars
 18 mars
 18 mars
@@ -1451,20 +1459,18 @@ Entrée en vigueur
 17 avril
 5 janvier
 16 juin
-22 avril
-30 janvier
-9 janvier
-18 mars
-17 novembre
-16 juin
-21 juillet
-24 décembre
-18 mars
-7 mars
 
+2007
+2007
+2011
+2008
+2007
 2009
 2007
 2008
+2010
+2010
+2010
 2010
 2008
 2007
@@ -1476,37 +1482,29 @@ Entrée en vigueur
 2008
 2007
 2008
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2007
-2008
-2008
-2008
-2007
-2009
-2007
-2008
-2007
-2008
-2007
-2007
-2008
 2010
 2007
 2007
 2007
-2009
+2007
+2007
+2010
+2007
+2007
+2007
+2007
+2007
+2007
+2008
+2008
+2008
+2007
 2009
 2007
 2008
+2007
+2008
+2007
 21
 
 0.440.8
@@ -1518,6 +1516,17 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Panama
+Paraguay
+Pays-Bas
+Pérou
+Pologne
+Portugal
+Qatar
+République dominicaine
+République tchèque
+Roumanie
+Royaume-Uni
 Sainte-Lucie
 Saint-Vincent-et-les Grenadines
 Sénégal
@@ -1532,12 +1541,25 @@ Syrie
 Tadjikistan
 Tchad
 Togo
+Trinité-et-Tobago
 Tunisie
+Ukraine
 Union européenne (UE)*
 Uruguay
 Vietnam*
 Zimbabwe
 
+22 janvier
+30 octobre
+9 octobre
+16 octobre
+17 août
+16 mars
+21 avril
+24 septembre
+12 août
+20 juillet
+7 décembre
 1er février
 25 septembre
 7 novembre
@@ -1552,7 +1574,9 @@ Zimbabwe
 24 octobre
 17 juin
 5 septembre
+26 juillet
 15 février
+10 mars
 18 décembre
 18 janvier
 7 août
@@ -1567,6 +1591,17 @@ a
 Entrée en vigueur
 
 2007
+2007
+2009 A
+2006 A
+2007 A
+2007
+2009 A
+2009 A
+2010 A
+2006 A
+2008
+2007
 2009 A
 2006
 2009
@@ -1580,12 +1615,25 @@ Entrée en vigueur
 2007
 2008
 2006
+2010
 2007
+2010
 2006 A
 2007
 2007
 2008
 
+22 avril
+30 janvier
+9 janvier
+18 mars
+17 novembre
+16 juin
+21 juillet
+24 décembre
+12 novembre
+18 mars
+7 mars
 1er mai
 25 décembre
 18 mars
@@ -1600,13 +1648,26 @@ Entrée en vigueur
 24 janvier
 17 septembre
 18 mars
+26 octobre
 15 mai
+10 juin
 18 mars
 18 avril
 7 novembre
 15 août
 
 2007
+2008
+2010
+2007
+2007
+2007
+2009
+2009
+2010
+2007
+2008
+2007
 2009
 2007
 2009
@@ -1620,7 +1681,9 @@ Entrée en vigueur
 2008
 2008
 2007
+2010
 2007
+2010
 2007
 2007
 2007
