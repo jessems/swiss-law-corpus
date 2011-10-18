@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2011-10-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20111011/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20111011-fr-pdf-a.pdf"
+version: "2011-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20111019/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20111019-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 11 octobre 2011)
+du 16 mai 2007 (Etat le 19 octobre 2011)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -243,10 +243,10 @@ Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010
 à jour selon le ch. I des O de l’OVF du 25 nov. 2010 (RO 2010 5541), du 10 déc. 2010
 (RO 2010 6291), le ch. I al. 1 de l’O de l’OVF du 2 mars 2011 (RO 2011 947), le ch. I
 des O de l’OVF du 4 mars 2011 (RO 2011 955), du 24 mars 2011 (RO 2011 1267), du
-25 mai 2011 (RO 2011 2337), du 15 août 2011 (RO 2011 3799 3803), du 24 août 2011
-(RO 2011 3913), du 3 août 2011 (RO 2011 3729) du 26 sept. 2011 (RO 2011 4471), du
-3 oct. 2011 (RO 2011 4513) et du 7 oct. 2011, en vigueur depuis le 11 oct. 2011
-(RO 2011 4551).
+25 mai 2011 (RO 2011 2337), du 15 août 2011 (RO 2011 3799 3803), du 3 août 2011
+(RO 2011 3729) du 26 sept. 2011 (RO 2011 4471), du 3 oct. 2011 (RO 2011 4513), du
+7 oct. 2011 (RO 2011 4551) et du 17 oct. 2011, en vigueur depuis le 19 oct. 2011
+(RO 2011 4595).
 
 Ordonnance sur les contrôles OITE
 
@@ -290,12 +290,7 @@ les importations d’équidés vivants et de sperme, d’ovules et
 d’embryons de l’espèce équine, et modifiant les décisions
 93/195/CEE et 94/63/CE, JO L 73 du 11.3.2004, p. 1;
 modifiée en dernier lieu par la décision d’exécution
-2011/512/UE de la Commission du 18 août 2011 modifiant
-l’annexe I de la décision 2004/211/CE en ce qui concerne les
-mentions relatives à Bahreïn et au Liban figurant dans la liste
-des pays tiers et des parties de ces pays en provenance desquels
-l’introduction dans l’Union européenne d’équidés vivants et de
-sperme, d’ovules et d’embryons de l’espèce équine est autorisée JO L 214 du 19.8.2011, p. 22.
+2011/686/UE, JO L 269 du 14.10.2011, p. 37.
 Décision 2010/613/UE de la Commission du 8 octobre 2010
 portant dérogation aux décisions 92/260/CEE et 2004/211/CE
 en ce qui concerne l’admission temporaire de certains chevaux
@@ -325,6 +320,8 @@ Décision 2009/494/CE de la Commission du 25 juin 2009
 concernant certaines mesures de protection contre l’influenza
 aviaire hautement pathogène du sous-type H5N1 en Croatie et
 en Suisse, JO L 166 du 27.6.2009, p. 74;
+modifiée en dernier lieu par la décision 2010/734/UE,
+JO L 316 du 2.12.2010, p. 10.
 
 5
 
@@ -336,8 +333,6 @@ Agriculture
 
 Texte législatif de l’UE
 
-modifiée en dernier lieu par la décision 2010/734/UE,
-JO L 316 du 2.12.2010, p. 10.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
@@ -405,6 +400,8 @@ conditions de quarantaine qui leur sont applicables, JO L 84 du
 modifié en dernier lieu par le règlement (UE) no 239/2010 de la
 Commission du 22 mars 2010 modifiant le règlement (CE)
 no 318/2007 fixant les conditions de police sanitaire applicables aux importations de certains oiseaux dans la Communauté
+et les conditions de quarantaine qui leur sont applicables,
+JO L 75 du 23.3.2010, p. 18.
 
 6
 
@@ -416,8 +413,6 @@ Catégorie
 
 Texte législatif de l’UE
 
-et les conditions de quarantaine qui leur sont applicables,
-JO L 75 du 23.3.2010, p. 18.
 Décision 2007/25/CE de la Commission du 22 décembre 2006
 relative à certaines mesures de protection en relation avec
 l’influenza aviaire hautement pathogène et l’introduction dans
@@ -479,6 +474,7 @@ destinés à la consommation humaine et abrogeant le règlement
 (CE) no 1774/2002 (règlement relatif aux sous-produits animaux), JO L 300 du 14.11.2009, p. 1;
 modifié en dernier lieu par la directive 2010/63/UE du Parlement européen et du Conseil du 22 septembre 2010 relative à la
 protection des animaux utilisés à des fins scientifiques,
+JO L 276 du 20.10.2010, p. 33.
 
 7
 
@@ -490,7 +486,6 @@ Agriculture
 
 Texte législatif de l’UE
 
-JO L 276 du 20.10.2010, p. 33.
 Règlement (UE) no 142/2011 de la Commission du
 25 février 2011 portant application du règlement (CE)
 no 1069/2009 du Parlement européen et du Conseil établissant
@@ -550,6 +545,7 @@ modifié en dernier lieu par le règlement (UE) no 350/2011 de la
 Commission du 11 avril 2011 modifiant le règlement (CE)
 no1251/2008 en ce qui concerne les exigences applicables à la
 mise sur le marché de lots d’huîtres creuses du Pacifique
+(Crassostrea gigas) destinés à des États membres ou parties
 
 8
 
@@ -561,7 +557,6 @@ Catégorie
 
 Texte législatif de l’UE
 
-(Crassostrea gigas) destinés à des États membres ou parties
 d’États membres faisant l’objet de mesures nationales concernant l’herpès virus de l’huître 1 μνar (OsHV-1 μνar) approuvées par la décision 2010/221/UE, JO L 97 du 12.4.2011, p. 9.
 Décision 2008/946/CE de la Commission du 12 décembre 2008
 portant application de la directive 2006/88/CE du Conseil en ce
