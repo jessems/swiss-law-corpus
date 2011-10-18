@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Convention du 17 octobre 2003 pour la sauvegarde du patrimoine culturel immatériel"
 lang: "fr"
-version: "2010-07-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20100727/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20100727-fr-pdf-a.pdf"
+version: "2011-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20111019/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20111019-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,7 @@ Approuvée par l'Assemblée fédérale le 20 mars 20081
 Instrument de ratification déposé par la Suisse le 16 juillet 2008
 Entrée en vigueur pour la Suisse le 16 octobre 2008
 
-(Etat le 27
-
-juillet 2010)
+(Etat le 19 octobre 2011)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
 la science et la culture,
@@ -852,7 +850,7 @@ RS 0.120
 
 Arts. Culture
 
-Champ d’application le 27 juillet 20106
+Champ d’application le 19 octobre 20116
 Etats parties
 
 Ratification
@@ -875,6 +873,7 @@ Bolivie
 Bosnie et Herzégovine
 Botswana
 Brésil
+Brunéi
 Bulgarie
 Burkina Faso
 Burundi
@@ -884,6 +883,7 @@ Chine
 Hong Kong
 Chypre
 Colombie*
+Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)
 Costa Rica
@@ -896,7 +896,6 @@ Dominique
 Egypte
 Emirats arabes unis
 Equateur
-Espagne
 
 30 mars
 4 juin
@@ -916,6 +915,7 @@ Espagne
 23 février
 1er avril
 1er mars
+12 août
 10 mars
 21 juillet
 25 août
@@ -925,6 +925,7 @@ Espagne
 6 janvier
 24 février
 19 mars
+28 septembre
 21 novembre
 9 février
 23 février
@@ -937,7 +938,6 @@ Espagne
 3 août
 2 mai
 13 février
-25 octobre
 
 6
 
@@ -963,6 +963,7 @@ Entrée en vigueur
 2009
 2010
 2006
+2011
 2006
 2006
 2006
@@ -972,6 +973,7 @@ Entrée en vigueur
 2005
 2006
 2008
+2010
 2008
 2005
 2007
@@ -984,7 +986,6 @@ Entrée en vigueur
 2005
 2005
 2008
-2006
 
 30 septembre
 4 juillet
@@ -1004,6 +1005,7 @@ Entrée en vigueur
 23 mai
 1er juillet
 1er juin
+12 novembre
 10 juin
 21 octobre
 25 novembre
@@ -1013,6 +1015,7 @@ Entrée en vigueur
 20 avril
 24 mai
 19 juin
+28 décembre
 21 février
 20 avril
 23 mai
@@ -1025,7 +1028,6 @@ Entrée en vigueur
 20 avril
 20 avril
 13 mai
-25 janvier
 
 2009
 2006
@@ -1045,6 +1047,7 @@ Entrée en vigueur
 2009
 2010
 2006
+2011
 2006
 2006
 2006
@@ -1054,6 +1057,7 @@ Entrée en vigueur
 2006
 2006
 2008
+2010
 2009
 2006
 2007
@@ -1066,11 +1070,9 @@ Entrée en vigueur
 2006
 2006
 2008
-2007
 
-RO 2008 4816, 2010 89 et 3527.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 2008 4816, 2010 89 3527 et 2012 107. Une version du champ d’application mise à
+jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 0.440.6
 
@@ -1080,11 +1082,14 @@ Etats parties
 
 Ratification
 
+Erythrée
+Espagne
 Estonie
 Ethiopie
 Fidji
 France
 Gabon
+Gambie
 Géorgie
 Grèce
 Grenade
@@ -1101,6 +1106,7 @@ Iran
 Islande
 Italie
 Japon
+Jamaïque
 Jordanie
 Kenya
 Kirghizistan
@@ -1121,16 +1127,15 @@ Moldova
 Monaco
 Mongolie
 Monténégro
-Mozambique
-Namibie
-Népal
-Nicaragua
 
+7 octobre
+25 octobre
 27 janvier
 24 février
 19 janvier
 11 juillet
 18 juin
+26 mai
 18 mars
 3 janvier
 15 janvier
@@ -1147,6 +1152,7 @@ Nicaragua
 23 novembre
 30 octobre
 15 juin
+27 septembre
 24 mars
 24 octobre
 6 novembre
@@ -1167,18 +1173,17 @@ Nicaragua
 4 juin
 29 juin
 14 septembre
-18 octobre
-19 septembre
-15 juin
-14 février
 
 Entrée en vigueur
 
+2010
+2006
 2006
 2006
 2010
 2006
 2004
+2011
 2008
 2007
 2009
@@ -1195,6 +1200,7 @@ Entrée en vigueur
 2005
 2007
 2004
+2010
 2006
 2007
 2006
@@ -1215,16 +1221,15 @@ Entrée en vigueur
 2007
 2005
 2009
-2007
-2007
-2010
-2006
 
+7 janvier
+25 janvier
 27 avril
 24 mai
 19 avril
 11 octobre
 20 avril
+26 août
 8 juin
 3 avril
 15 avril
@@ -1241,6 +1246,7 @@ Entrée en vigueur
 20 avril
 30 janvier
 20 avril
+27 décembre
 24 juin
 24 janvier
 6 février
@@ -1261,16 +1267,15 @@ Entrée en vigueur
 4 septembre
 20 avril
 14 décembre
-18 janvier
-19 décembre
-15 septembre
-14 mai
 
+2011
+2007
 2006
 2006
 2010
 2006
 2006
+2011
 2008
 2007
 2009
@@ -1287,6 +1292,7 @@ Entrée en vigueur
 2006
 2008
 2006
+2010
 2006
 2008
 2007
@@ -1307,10 +1313,6 @@ Entrée en vigueur
 2007
 2006
 2009
-2008
-2007
-2010
-2006
 17
 
 0.440.6
@@ -1321,6 +1323,14 @@ Arts. Culture
 
 Ratification
 
+Mozambique
+18 octobre
+Namibie
+19 septembre
+Népal
+15 juin
+Nicaragua
+14 février
 Niger
 27 avril
 Nigéria
@@ -1345,6 +1355,8 @@ Pérou
 23 septembre
 Philippines
 18 août
+Pologne
+16 mai
 Portugal
 21 mai
 Qatar
@@ -1376,16 +1388,22 @@ Soudan
 19 juin
 Sri Lanka
 21 avril
+Suède
+26 janvier
 Suisse
 16 juillet
 Syrie*
 11 mars
+Tadjikistan
+17 août
 Tchad
 17 juin
 Togo
 5 février
 Tonga
 26 janvier
+Trinité-et-Tobago
+22 juillet
 Tunisie
 24 juillet
 Turquie
@@ -1394,18 +1412,15 @@ Ukraine
 27 mai
 Uruguay
 18 janvier
-Venezuela
-12 avril
-Vietnam
-20 septembre
-Yémen
-8 octobre
-
 18
 
 Entrée en vigueur
 
 2007
+2007
+2010
+2006
+2007
 2005
 2007
 2005
@@ -1417,6 +1432,7 @@ Entrée en vigueur
 2006
 2005
 2006
+2011
 2008
 2008
 2004
@@ -1433,19 +1449,23 @@ Entrée en vigueur
 2008
 2008
 2008
+2011
 2008
 2005
+2010
 2008
 2009
+2010
 2010
 2006
 2006
 2008
-2007
-2007
-2005
 2007
 
+18 janvier
+19 décembre
+15 septembre
+14 mai
 27 mai
 20 avril
 17 avril
@@ -1458,6 +1478,7 @@ Entrée en vigueur
 14 décembre
 20 avril
 18 novembre
+16 août
 21 août
 1er décembre
 20 avril
@@ -1474,19 +1495,23 @@ Entrée en vigueur
 18 décembre
 19 septembre
 21 juillet
+26 avril
 16 octobre
 20 avril
+17 novembre
 17 septembre
 5 mai
 26 avril
+22 octobre
 24 octobre
 27 juin
 27 août
 18 avril
-12 juillet
-20 avril
-8 janvier
 
+2008
+2007
+2010
+2006
 2007
 2006
 2007
@@ -1499,6 +1524,7 @@ Entrée en vigueur
 2006
 2006
 2006
+2011
 2008
 2008
 2006
@@ -1515,18 +1541,18 @@ Entrée en vigueur
 2008
 2008
 2008
+2011
 2008
 2006
+2010
 2008
 2009
+2010
 2010
 2006
 2006
 2008
 2007
-2007
-2006
-2008
 
 0.440.6
 
@@ -1536,9 +1562,17 @@ Etats parties
 
 Ratification
 
+Vanuatu
+Venezuela
+Vietnam
+Yémen
 Zambie
 Zimbabwe
 
+22 septembre
+12 avril
+20 septembre
+8 octobre
 10 mai
 30 mai
 
@@ -1548,12 +1582,24 @@ a
 
 Entrée en vigueur
 
+2010
+2007
+2005
+2007
 2006
 2006
 
+22 décembre
+12 juillet
+20 avril
+8 janvier
 10 août
 30 août
 
+2010
+2007
+2006
+2008
 2006
 2006
 
