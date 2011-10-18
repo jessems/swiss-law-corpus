@@ -4,8 +4,8 @@ sr: "0.440.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/676"
 title: "Übereinkommen vom 20. Oktober 2005 über den Schutz und die Förderung der Vielfalt kultureller Ausdrucksformen (mit Anlage)"
 lang: "de"
-version: "2010-02-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20100209/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20100209-de-pdf-a.pdf"
+version: "2011-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/676/20111019/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-676-20111019-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 2008
 In Kraft getreten für die Schweiz am 16. Oktober 2008
 
-(Stand am 9. Februar 2010)
+(Stand am 19. Oktober 2011)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen
 für Erziehung, Wissenschaft und Kultur,
@@ -319,12 +319,8 @@ zu schützen und zu fördern;
 b)
 
 Massnahmen, durch die in geeigneter Weise für innerstaatliche kulturelle
-Aktivitäten, Güter und Dienstleistungen im Rahmen der insgesamt im
-Hoheitsgebiet des betreffenden Staates verfügbaren kulturellen Aktivitäten,
-Güter und Dienstleistungen Möglichkeiten hinsichtlich ihrer Schaffung,
-ihrer Herstellung, ihrer Verbreitung, ihres Vertriebs und ihres Genusses
-geschaffen werden, einschliesslich Bestimmungen bezüglich der bei diesen
-Aktivitäten, Gütern und Dienstleistungen verwendeten Sprache;
+Aktivitäten, Güter und Dienstleistungen im Rahmen der insgesamt im Hoheitsgebiet des betreffenden Staates verfügbaren kulturellen Aktivitäten, Güter und Dienstleistungen Möglichkeiten hinsichtlich ihrer Schaffung, ihrer
+Herstellung, ihrer Verbreitung, ihres Vertriebs und ihres Genusses geschaffen werden, einschliesslich Bestimmungen bezüglich der bei diesen Aktivitäten, Gütern und Dienstleistungen verwendeten Sprache;
 
 c)
 
@@ -388,9 +384,8 @@ Art. 8
 Massnahmen zum Schutz kultureller Ausdrucksformen
 
 1. Unbeschadet der Artikel 5 und 6 kann eine Vertragspartei das Vorliegen einer
-besonderen Situation feststellen, in der kulturelle Ausdrucksformen in ihrem
-Hoheitsgebiet von Auslöschung bedroht oder ernsthaft gefährdet sind oder aus
-anderen Gründen dringender Sicherungsmassnahmen bedürfen.
+besonderen Situation feststellen, in der kulturelle Ausdrucksformen in ihrem Hoheitsgebiet von Auslöschung bedroht oder ernsthaft gefährdet sind oder aus anderen
+Gründen dringender Sicherungsmassnahmen bedürfen.
 2. Die Vertragsparteien können alle geeigneten Massnahmen ergreifen, um kulturelle Ausdrucksformen in den in Absatz 1 bezeichneten Situationen in einer Art und
 Weise zu schützen und zu erhalten, die mit diesem Übereinkommen vereinbar ist.
 3. Die Vertragsparteien berichten dem in Artikel 23 bezeichneten Zwischenstaatlichen
@@ -411,8 +406,7 @@ Schutz und Förderung der Vielfalt kultureller Ausdrucksformen
 
 0.440.8
 
-Ausdrucksformen in ihrem Hoheitsgebiet und auf internationaler Ebene
-ergriffenen Massnahmen vor;
+Ausdrucksformen in ihrem Hoheitsgebiet und auf internationaler Ebene ergriffenen Massnahmen vor;
 b)
 
 bezeichnen eine Kontaktstelle, die für den Informationsaustausch in Zusammenhang mit diesem Übereinkommen verantwortlich ist;
@@ -430,9 +424,7 @@ Die Vertragsparteien:
 a)
 
 stärken und fördern das Verständnis für die Bedeutung, die dem Schutz und
-der Förderung der Vielfalt kultureller Ausdrucksformen zukommt, unter
-anderem durch Bildungsprogramme und Programme zur Förderung der
-Bewusstseinsbildung in der Öffentlichkeit;
+der Förderung der Vielfalt kultureller Ausdrucksformen zukommt, unter anderem durch Bildungsprogramme und Programme zur Förderung der Bewusstseinsbildung in der Öffentlichkeit;
 
 b)
 
@@ -469,8 +461,7 @@ den Dialog zwischen den Vertragsparteien über die Kulturpolitik zu erleichtern;
 
 b)
 
-die Planungs- und Managementkapazitäten in Kultureinrichtungen des
-öffentlichen Sektors durch fachliche und internationale Kulturaustauschprogramme und den Austausch bewährter Vorgehensweisen zu verbessern;
+die Planungs- und Managementkapazitäten in Kultureinrichtungen des öffentlichen Sektors durch fachliche und internationale Kulturaustauschprogramme und den Austausch bewährter Vorgehensweisen zu verbessern;
 
 c)
 
@@ -515,8 +506,7 @@ Stärkung der Kulturwirtschaft in Entwicklungsländern, indem:
 i) die Kapazitäten für die Herstellung und den Vertrieb von Kulturgütern
 in Entwicklungsländern geschaffen und verstärkt werden,
 ii) ihren kulturellen Aktivitäten, Gütern und Dienstleistungen ein breiterer
-Zugang zum Weltmarkt und zu den internationalen Vertriebsnetzen
-erleichtert wird,
+Zugang zum Weltmarkt und zu den internationalen Vertriebsnetzen erleichtert wird,
 iii) das Entstehen funktionsfähiger lokaler und regionaler Märkte ermöglicht wird,
 iv) in den entwickelten Ländern, soweit möglich, geeignete Massnahmen
 ergriffen werden, um kulturellen Aktivitäten, Gütern und Dienstleistungen aus den Entwicklungsländern den Zugang zu ihrem Hoheitsgebiet
@@ -548,8 +538,7 @@ d)
 finanzielle Unterstützung durch:
 i) die Errichtung eines Internationalen Fonds für kulturelle Vielfalt, wie in
 Artikel 18 vorgesehen,
-ii) die Gewährung staatlicher Entwicklungshilfe, einschliesslich technischer Hilfe, zur Anregung und Unterstützung der Kreativität, falls
-erforderlich,
+ii) die Gewährung staatlicher Entwicklungshilfe, einschliesslich technischer Hilfe, zur Anregung und Unterstützung der Kreativität, falls erforderlich,
 iii) andere Formen finanzieller Hilfe wie Darlehen mit niedrigem Zinssatz,
 Beihilfen oder andere Finanzierungsmechanismen.
 
@@ -844,8 +833,7 @@ der Zuständigkeit, in diesen Angelegenheiten Verträge zu schliessen.
 
 a)
 
-dieses Übereinkommen liegt auch für Organisationen der regionalen Wirtschaftsintegration zum Beitritt auf, die durch alle Bestimmungen des Übereinkommens in der gleichen Weise wie Vertragsstaaten gebunden sind,
-soweit im Folgenden nichts anderes bestimmt ist;
+dieses Übereinkommen liegt auch für Organisationen der regionalen Wirtschaftsintegration zum Beitritt auf, die durch alle Bestimmungen des Übereinkommens in der gleichen Weise wie Vertragsstaaten gebunden sind, soweit im Folgenden nichts anderes bestimmt ist;
 
 b)
 
@@ -876,18 +864,15 @@ teilt die Organisation der regionalen Wirtschaftsintegration dem Verwahrer jede 
 
 d)
 
-es wird davon ausgegangen, dass Mitgliedstaaten einer Organisation der
-regionalen Wirtschaftsintegration, die Vertragsparteien dieses Übereinkommens werden, die Zuständigkeit über alle Angelegenheiten behalten, die
+es wird davon ausgegangen, dass Mitgliedstaaten einer Organisation der regionalen Wirtschaftsintegration, die Vertragsparteien dieses Übereinkommens werden, die Zuständigkeit über alle Angelegenheiten behalten, die
 nicht Gegenstand einer Übertragung von Zuständigkeiten an die Organisation gewesen sind, die ausdrücklich erklärt oder dem Verwahrer mitgeteilt
 worden ist;
 
 e)
 
 «Organisation der regionalen Wirtschaftsintegration» bedeutet eine von souveränen Staaten, die Mitglieder der Vereinten Nationen oder einer ihrer
-Sonderorganisationen sind, gebildete Organisation, der diese Staaten die
-Zuständigkeit für die durch dieses Übereinkommen erfassten Angelegenheiten übertragen haben und die im Einklang mit ihren internen Verfahren
-ordnungsgemäss ermächtigt ist, Vertragspartei dieses Übereinkommens zu
-werden.
+Sonderorganisationen sind, gebildete Organisation, der diese Staaten die Zuständigkeit für die durch dieses Übereinkommen erfassten Angelegenheiten
+übertragen haben und die im Einklang mit ihren internen Verfahren ordnungsgemäss ermächtigt ist, Vertragspartei dieses Übereinkommens zu werden.
 
 4. Die Beitrittsurkunde wird beim Generaldirektor der UNESCO hinterlegt.
 Art. 28
@@ -1019,17 +1004,14 @@ Art. 1
 
 Vergleichskommission
 
-Auf Antrag einer der Streitparteien wird eine Vergleichskommission gebildet.
-Sofern die Parteien nichts anderes vereinbaren, besteht die Kommission aus fünf
-Mitgliedern, zwei von jeder beteiligten Partei bestellten Mitgliedern und einem von
+Auf Antrag einer der Streitparteien wird eine Vergleichskommission gebildet. Sofern die Parteien nichts anderes vereinbaren, besteht die Kommission aus fünf Mitgliedern, zwei von jeder beteiligten Partei bestellten Mitgliedern und einem von
 diesen Mitgliedern einvernehmlich gewählten Präsidenten.
 Art. 2
 
 Mitglieder der Kommission
 
 Bei Streitigkeiten zwischen mehr als zwei Parteien bestellen die Parteien mit demselben Interesse ihre Mitglieder für die Kommission einvernehmlich. Sind zwei oder
-mehr Parteien mit unterschiedlichen Interessen vorhanden oder besteht Unstimmigkeit darüber, ob sie dasselbe Interesse haben, so bestellen sie ihre Mitglieder
-getrennt.
+mehr Parteien mit unterschiedlichen Interessen vorhanden oder besteht Unstimmigkeit darüber, ob sie dasselbe Interesse haben, so bestellen sie ihre Mitglieder getrennt.
 Art. 3
 
 Bestellungen
@@ -1066,7 +1048,7 @@ Kommission.
 
 Schutz und Förderung der Vielfalt kultureller Ausdrucksformen
 
-Geltungsbereich am 9. Februar 20106
+Geltungsbereich am 19. Oktober 20116
 Vertragsstaaten
 
 Ratifikation
@@ -1078,8 +1060,10 @@ Afghanistan
 Ägypten
 Albanien
 Andorra
+Äquatorialguinea
 Argentinien*
 Armenien
+Aserbaidschan
 Australien*
 Bangladesch
 Belarus
@@ -1093,7 +1077,8 @@ Chile*
 China
 Hongkong
 Macau
-Côte d'Ivoire
+Costa Rica
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominikanische Republik
@@ -1104,16 +1089,13 @@ Europäische Union*
 Finnland
 Frankreich
 Gabun
+Gambia
 Georgien
 Grenada
 Griechenland
 Guatemala
 Guinea
 Guyana
-Indien
-Irland
-Island
-Italien
 
 30. März
 2009
@@ -1122,10 +1104,14 @@ Italien
 17. November 2006 B
 6. Februar
 2007 B
+17. Juni
+2010
 7. Mai
 2008
 27. Februar
 2007 B
+15. Februar
+2010 B
 18. September 2009 B
 31. Mai
 2007
@@ -1147,6 +1133,8 @@ Italien
 2007
 30. Januar
 2007
+15. März
+2011
 16. April
 2007
 18. Dezember 2006
@@ -1162,6 +1150,8 @@ Italien
 18. Dezember 2006 B
 15. Mai
 2007
+26. Mai
+2011
 1. Juli
 2008
 15. Januar
@@ -1173,12 +1163,6 @@ Italien
 20. Februar
 2008
 14. Dezember 2009
-15. Dezember 2006
-22. Dezember 2006
-1. Februar
-2007
-19. Februar
-2007
 
 30. Juni
 2009
@@ -1187,10 +1171,13 @@ Italien
 2007
 6. Mai
 2007
+17. September 2010
 7. August
 2008
 27. Mai
 2007
+15. Mai
+2010
 18. Dezember 2009
 31. August
 2007
@@ -1216,6 +1203,8 @@ Italien
 2007
 30. April
 2007
+15. Juni
+2011
 16. Juli
 2007
 18. März
@@ -1237,6 +1226,8 @@ Italien
 2007
 15. August
 2007
+26. August
+2011
 1. Oktober
 2008
 15. April
@@ -1249,19 +1240,11 @@ Italien
 2008
 14. März
 2010
-18. März
-2007
-22. März
-2007
-1. Mai
-2007
-19. Mai
-2007
 
 6
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2008 4843, 2010 715 und 2012 109. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 21
 
@@ -1276,6 +1259,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Haiti
+Honduras
+Indien
+Irland
+Island
+Italien
 Jamaika
 Jordanien
 Kambodscha
@@ -1284,14 +1273,18 @@ Kanada
 Katar
 Kenia
 Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
 Laos
+Lesotho
 Lettland
 Litauen
 Luxemburg
 Madagaskar
+Malawi
 Mali
 Malta
 Mauritius
@@ -1311,17 +1304,17 @@ Nigeria
 Norwegen
 Oman
 Österreich
-Panama
-Paraguay
-Peru
-Polen
-Portugal
-Rumänien
-Schweden
-Schweiz
-Senegal
-Serbien
 
+8. Februar
+2010
+31. August
+2010
+15. Dezember 2006
+22. Dezember 2006
+1. Februar
+2007
+19. Februar
+2007
 4. Mai
 2007
 16. Februar
@@ -1335,6 +1328,9 @@ Serbien
 2007
 22. Oktober
 2008
+28. September 2010
+1. April
+2010
 31. August
 2006
 29. Mai
@@ -1342,11 +1338,15 @@ Serbien
 3. August
 2007 B
 5. November 2007 B
+18. Februar
+2010 B
 6. Juli
 2007 B
 18. Dezember 2006 B
 18. Dezember 2006
 11. September 2006
+16. März
+2010
 9. November 2006
 18. Dezember 2006 B
 29. März
@@ -1381,25 +1381,18 @@ Serbien
 16. März
 2007
 18. Dezember 2006
-22. Januar
-2007
-30. Oktober
-2007
-16. Oktober
-2006 B
-17. August
-2007 B
-16. März
-2007
-20. Juli
-2006 B
-18. Dezember 2006
-16. Juli
-2008
-7. November 2006
-2. Juli
-2009
 
+8. Mai
+2010
+30. November 2010
+18. März
+2007
+22. März
+2007
+1. Mai
+2007
+19. Mai
+2007
 4. August
 2007
 16. Mai
@@ -1415,6 +1408,9 @@ Serbien
 2008
 22. Februar
 2009
+28. Dezember 2010
+1. Juli
+2010
 18. März
 2007
 29. August
@@ -1422,6 +1418,8 @@ Serbien
 3. November 2007
 5. Februar
 2008
+18. Mai
+2010
 6. Oktober
 2007
 18. März
@@ -1430,6 +1428,8 @@ Serbien
 2007
 18. März
 2007
+16. Juni
+2010
 18. März
 2007
 18. März
@@ -1467,6 +1467,108 @@ Serbien
 2007
 18. März
 2007
+
+22
+
+0.440.8
+
+Schutz und Förderung der Vielfalt kultureller Ausdrucksformen
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Panama
+Paraguay
+Peru
+Polen
+Portugal
+Rumänien
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Simbabwe
+Slowakei
+Slowenien
+Spanien
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Sudan
+Syrien
+Tadschikistan
+Togo
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien
+Ukraine
+Ungarn
+Uruguay
+Vereinigtes Königreich
+Vietnam*
+Zypern
+
+22. Januar
+2007
+30. Oktober
+2007
+16. Oktober
+2006 B
+17. August
+2007 B
+16. März
+2007
+20. Juli
+2006 B
+18. Dezember 2006
+16. Juli
+2008
+7. November 2006
+2. Juli
+2009
+20. Juni
+2008
+15. Mai
+2008
+18. Dezember 2006
+18. Dezember 2006
+18. Dezember 2006
+1. Februar
+2007
+25. September 2009 B
+21. Dezember 2006
+19. Juni
+2008
+5. Februar
+2008 B
+24. Oktober
+2007
+5. September 2006
+26. Juli
+2010
+17. Juni
+2008
+12. August
+2010 B
+15. Februar
+2007
+10. März
+2010
+9. Mai
+2008
+18. Januar
+2007
+7. Dezember 2008
+7. August
+2007
+19. Dezember 2006
+
 22. April
 2007
 30. Januar
@@ -1486,71 +1588,6 @@ Serbien
 2007
 2. Oktober
 2009
-
-22
-
-0.440.8
-
-Schutz und Förderung der Vielfalt kultureller Ausdrucksformen
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Inkrafttreten
-
-Seychellen
-Simbabwe
-Slowakei
-Slowenien
-Spanien
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrika
-Sudan
-Syrien
-Tadschikistan
-Togo
-Tschad
-Tunesien
-Ungarn
-Uruguay
-Vereinigtes Königreich
-Vietnam*
-Zypern
-
-20. Juni
-2008
-15. Mai
-2008
-18. Dezember 2006
-18. Dezember 2006
-18. Dezember 2006
-1. Februar
-2007
-25. September 2009 B
-21. Dezember 2006
-19. Juni
-2008
-5. Februar
-2008 B
-24. Oktober
-2007
-5. September 2006
-17. Juni
-2008
-15. Februar
-2007
-9. Mai
-2008
-18. Januar
-2007
-7. Dezember 2008
-7. August
-2007
-19. Dezember 2006
-
 20. September 2008
 15. August
 2008
@@ -1572,9 +1609,14 @@ Zypern
 2008
 18. März
 2007
+26. Oktober
+2010
 17. September 2008
+12. November 2010
 15. Mai
 2007
+10. Juni
+2010
 9. August
 2008
 18. April
@@ -1593,7 +1635,7 @@ Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten
 Nationen für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org
 (siehe «Textes normatifs») eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern bezogen werden.
+Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereinkommen gilt nicht für Tokelau.
 
 23
