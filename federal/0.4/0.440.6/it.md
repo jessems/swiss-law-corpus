@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Convenzione del 17 ottobre 2003 per la salvaguardia del patrimonio culturale immateriale"
 lang: "it"
-version: "2010-07-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20100727/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20100727-it-pdf-a.pdf"
+version: "2011-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20111019/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20111019-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall'Assemblea federale il 20 marzo 20082
 Strumento di ratifica depositato dalla Svizzera il 16 luglio 2008
 Entrata in vigore per la Svizzera il 16 ottobre 2008
 
-(Stato 27 luglio 2010)
+(Stato 19 ottobre 2011)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’educazione,
 la scienza e la cultura,
@@ -840,7 +840,7 @@ RS 0.120
 
 Arti. Cultura
 
-Campo di applicazione il 27 luglio 20107
+Campo di applicazione il 19 ottobre 20117
 Stati partecipanti
 
 Ratifica
@@ -863,6 +863,7 @@ Bolivia
 Bosnia e Erzegovina
 Botswana
 Brasile
+Brunei
 Bulgaria
 Burkina Faso
 Burundi
@@ -874,6 +875,7 @@ Cina
 Hong Kong
 Cipro
 Colombia*
+Congo (Kinshasa)
 Corea (Nord)
 Corea (Sud)
 Costa Rica
@@ -902,6 +904,7 @@ Dominicana, Repubblica
 23 febbraio
 1° aprile
 1° marzo
+12 agosto
 10 marzo
 21 luglio
 25 agosto
@@ -913,6 +916,7 @@ Dominicana, Repubblica
 6 gennaio
 24 febbraio
 19 marzo
+28 settembre
 21 novembre
 9 febbraio
 23 febbraio
@@ -947,6 +951,7 @@ Entrata in vigore
 2009
 2010
 2006
+2011
 2006
 2006
 2006
@@ -958,6 +963,7 @@ Entrata in vigore
 2005
 2006
 2008
+2010
 2008
 2005
 2007
@@ -986,6 +992,7 @@ Entrata in vigore
 23 maggio
 1° luglio
 1° giugno
+12 novembre
 10 giugno
 21 ottobre
 25 novembre
@@ -997,6 +1004,7 @@ Entrata in vigore
 20 aprile
 24 maggio
 19 giugno
+28 dicembre
 21 febbraio
 20 aprile
 23 maggio
@@ -1007,7 +1015,7 @@ Entrata in vigore
 20 aprile
 2 gennaio
 
-RU 2008 4816, 2010 89 e 3527.
+RU 2008 4816, 2010 89 3527 e 2012 107.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -1029,6 +1037,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2009
 2010
 2006
+2011
 2006
 2006
 2006
@@ -1040,6 +1049,7 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2006
 2006
 2008
+2010
 2009
 2006
 2007
@@ -1061,13 +1071,16 @@ Ratifica
 Ecuador
 Egitto
 Emirati Arabi Uniti
+Eritrea
 Estonia
 Etiopia
 Figi
 Filippine
 Francia
 Gabon
+Gambia
 Georgia
+Giamaica
 Giappone
 Gibuti
 Giordania
@@ -1100,18 +1113,20 @@ Mauritania
 Maurizio
 Messico
 Moldova
-Monaco
 
 13 febbraio
 3 agosto
 2 maggio
+7 ottobre
 27 gennaio
 24 febbraio
 19 gennaio
 18 agosto
 11 luglio
 18 giugno
+26 maggio
 18 marzo
+27 settembre
 15 giugno
 30 agosto
 24 marzo
@@ -1144,20 +1159,22 @@ Monaco
 4 giugno
 14 dicembre
 24 marzo
-4 giugno
 
 Entrata in vigore
 
 2008
 2005
 2005
+2010
 2006
 2006
 2010
 2006
 2006
 2004
+2011
 2008
+2010
 2004
 2007
 2006
@@ -1190,18 +1207,20 @@ Entrata in vigore
 2004
 2005
 2006
-2007
 
 13 maggio
 20 aprile
 20 aprile
+7 gennaio
 27 aprile
 24 maggio
 19 aprile
 18 novembre
 11 ottobre
 20 aprile
+26 agosto
 8 giugno
+27 dicembre
 20 aprile
 30 novembre
 24 giugno
@@ -1234,18 +1253,20 @@ Entrata in vigore
 20 aprile
 20 aprile
 24 giugno
-4 settembre
 
 2008
 2006
 2006
+2011
 2006
 2006
 2010
 2006
 2006
 2006
+2011
 2008
+2010
 2006
 2007
 2006
@@ -1278,8 +1299,6 @@ Entrata in vigore
 2006
 2006
 2006
-2007
-
 17
 
 0.440.6
@@ -1290,6 +1309,7 @@ Stati partecipanti
 
 Ratifica
 
+Monaco
 Mongolia
 Montenegro
 Mozambico
@@ -1305,6 +1325,7 @@ Panama
 Papua Nuova Guinea
 Paraguay
 Perù
+Polonia
 Portogallo
 Qatar
 Rep. Centrafricana
@@ -1321,19 +1342,20 @@ Slovenia
 Spagna
 Sri Lanka
 Sudan
+Svezia
 Svizzera
+Tagikistan
 Togo
 Tonga
+Trinidad e Tobago
 Tunisia
 Turchia
 Ucraina
 Uganda
 Ungheria
 Uruguay
-Uzbekistan
-Venezuela
-Vietnam
 
+4 giugno
 29 giugno
 14 settembre
 18 ottobre
@@ -1349,6 +1371,7 @@ Vietnam
 12 settembre
 14 settembre
 23 settembre
+16 maggio
 21 maggio
 1° settembre
 7 dicembre
@@ -1365,23 +1388,24 @@ Vietnam
 25 ottobre
 21 aprile
 19 giugno
+26 gennaio
 16 luglio
+17 agosto
 5 febbraio
 26 gennaio
+22 luglio
 24 luglio
 27 marzo
 27 maggio
 13 maggio
 17 marzo
 18 gennaio
-29 gennaio
-12 aprile
-20 settembre
 
 18
 
 Entrata in vigore
 
+2007
 2005
 2009
 2007
@@ -1397,6 +1421,7 @@ Entrata in vigore
 2008
 2006
 2005
+2011
 2008
 2008
 2004
@@ -1413,8 +1438,11 @@ Entrata in vigore
 2006
 2008
 2008
+2011
 2008
+2010
 2009
+2010
 2010
 2006
 2006
@@ -1422,10 +1450,8 @@ Entrata in vigore
 2009
 2006
 2007
-2008
-2007
-2005
 
+4 settembre
 20 aprile
 14 dicembre
 18 gennaio
@@ -1441,6 +1467,7 @@ Entrata in vigore
 12 dicembre
 14 dicembre
 20 aprile
+16 agosto
 21 agosto
 1° dicembre
 20 aprile
@@ -1457,19 +1484,20 @@ Entrata in vigore
 25 gennaio
 21 luglio
 19 settembre
+26 aprile
 16 ottobre
+17 novembre
 5 maggio
 26 aprile
+22 ottobre
 24 ottobre
 27 giugno
 27 agosto
 13 agosto
 17 giugno
 18 aprile
-29 aprile
-12 luglio
-20 aprile
 
+2007
 2006
 2009
 2008
@@ -1485,6 +1513,7 @@ Entrata in vigore
 2008
 2006
 2006
+2011
 2008
 2008
 2006
@@ -1501,8 +1530,11 @@ Entrata in vigore
 2007
 2008
 2008
+2011
 2008
+2010
 2009
+2010
 2010
 2006
 2006
@@ -1510,9 +1542,6 @@ Entrata in vigore
 2009
 2006
 2007
-2008
-2007
-2006
 
 0.440.6
 
@@ -1522,24 +1551,44 @@ Stati partecipanti
 
 Ratifica
 
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam
 Yemen
 Zambia
 Zimbabwe
 
+29 gennaio
+22 settembre
+12 aprile
+20 settembre
 8 ottobre
 10 maggio
 30 maggio
 
 Entrata in vigore
 
+2008
+2010
+2007
+2005
 2007
 2006
 2006
 
+29 aprile
+22 dicembre
+12 luglio
+20 aprile
 8 gennaio
 10 agosto
 30 agosto
 
+2008
+2010
+2007
+2006
 2008
 2006
 2006

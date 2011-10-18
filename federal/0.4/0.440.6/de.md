@@ -4,8 +4,8 @@ sr: "0.440.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/674"
 title: "Übereinkommen vom 17. Oktober 2003 zur Bewahrung des immateriellen Kulturerbes"
 lang: "de"
-version: "2010-07-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20100727/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20100727-de-pdf-a.pdf"
+version: "2011-10-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/674/20111019/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-674-20111019-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. März 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Juli 2008
 In Kraft getreten für die Schweiz am 16. Oktober 2008
 
-(Stand am 27. Juli 2010)
+(Stand am 19. Oktober 2011)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Bildung,
 Wissenschaft und Kultur,
@@ -852,7 +852,7 @@ SR 0.120
 
 Bewahrung des immateriellen Kulturerbes
 
-Geltungsbereich am 27. Juli 20107
+Geltungsbereich am 19. Oktober 20117
 Vertragsstaaten
 
 Ratifikation
@@ -878,6 +878,7 @@ Bolivien
 Bosnien und Herzegowina
 Botsuana
 Brasilien
+Brunei
 Bulgarien
 Burkina Faso
 Burundi
@@ -891,13 +892,13 @@ Dominica
 Dominikanische Republik
 Dschibuti
 Ecuador
+Eritrea
 Estland
 Fidschi
 Frankreich
 Gabun
+Gambia
 Georgien
-Grenada
-Griechenland
 
 30. März
 2009
@@ -936,6 +937,8 @@ Griechenland
 2010
 1. März
 2006
+12. August
+2011
 10. März
 2006
 21. Juli
@@ -959,6 +962,8 @@ Griechenland
 2007
 13. Februar
 2008
+7. Oktober
+2010
 27. Januar
 2006
 19. Januar
@@ -967,12 +972,10 @@ Griechenland
 2006
 18. Juni
 2004
+26. Mai
+2011
 18. März
 2008
-15. Januar
-2009
-3. Januar
-2007
 
 30. September 2009
 20. April
@@ -1008,6 +1011,7 @@ Griechenland
 2010
 1. Juni
 2006
+12. November 2011
 10. Juni
 2006
 21. Oktober
@@ -1032,6 +1036,8 @@ Griechenland
 30. November 2007
 13. Mai
 2008
+7. Januar
+2011
 27. April
 2006
 19. April
@@ -1040,17 +1046,14 @@ Griechenland
 2006
 20. April
 2006
+26. August
+2011
 8. Juni
 2008
-15. April
-2009
-3. April
-2007
 
 7
 
-AS 2008 4817, 2010 89 und 3527. Eine aktualisierte Fassung des Geltungsbereiches
-findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 2008 4817, 2010 89 3527 und 2012 107. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 17
 
@@ -1064,6 +1067,8 @@ Ratifikation
 
 Inkrafttreten
 
+Grenada
+Griechenland
 Guatemala
 Guinea
 Haiti
@@ -1074,6 +1079,7 @@ Irak
 Iran
 Island
 Italien
+Jamaika
 Japan
 Jemen
 Jordanien
@@ -1082,6 +1088,7 @@ Katar
 Kenia
 Kirgisistan
 Kolumbien*
+Kongo (Kinshasa)
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
@@ -1104,10 +1111,11 @@ Monaco
 Mongolei
 Montenegro
 Mosambik
-Namibia
-Nepal
-Nicaragua
 
+15. Januar
+2009
+3. Januar
+2007
 25. Oktober
 2006
 20. Februar
@@ -1125,6 +1133,7 @@ Nicaragua
 23. November 2005
 30. Oktober
 2007
+27. September 2010
 15. Juni
 2004
 8. Oktober
@@ -1139,6 +1148,7 @@ Nicaragua
 6. November 2006
 19. März
 2008
+28. September 2010
 21. November 2008
 9. Februar
 2005
@@ -1178,12 +1188,11 @@ Nicaragua
 14. September 2009
 18. Oktober
 2007
-19. September 2007
-15. Juni
-2010
-14. Februar
-2006
 
+15. April
+2009
+3. April
+2007
 25. Januar
 2007
 20. Mai
@@ -1203,6 +1212,7 @@ Nicaragua
 2006
 30. Januar
 2008
+27. Dezember 2010
 20. April
 2006
 8. Januar
@@ -1217,6 +1227,7 @@ Nicaragua
 2007
 19. Juni
 2008
+28. Dezember 2010
 21. Februar
 2009
 20. April
@@ -1258,10 +1269,6 @@ Nicaragua
 14. Dezember 2009
 18. Januar
 2008
-19. Dezember 2007
-15. September 2010
-14. Mai
-2006
 
 18
 
@@ -1275,6 +1282,9 @@ Ratifikation
 
 Inkrafttreten
 
+Namibia
+Nepal
+Nicaragua
 Niger
 Nigeria
 Norwegen
@@ -1286,11 +1296,13 @@ Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
+Polen
 Portugal
 Rumänien
 Sambia
 São Tomé und Príncipe
 Saudi-Arabien*
+Schweden
 Schweiz
 Senegal
 Serbien
@@ -1304,8 +1316,10 @@ St. Lucia
 St. Vincent und die Grenadinen
 Sudan
 Syrien*
+Tadschikistan
 Togo
 Tonga
+Trinidad und Tobago
 Tschad
 Tschechische Republik
 Tunesien
@@ -1313,12 +1327,12 @@ Türkei
 Uganda
 Ukraine
 Ungarn
-Uruguay
-Usbekistan
-Venezuela
-Vereinigte Arabische Emirate
-Vietnam
 
+19. September 2007
+15. Juni
+2010
+14. Februar
+2006
 27. April
 2007
 21. Oktober
@@ -1338,6 +1352,8 @@ Vietnam
 23. September 2005
 18. August
 2006
+16. Mai
+2011
 21. Mai
 2008
 20. Januar
@@ -1348,6 +1364,8 @@ Vietnam
 2006
 10. Januar
 2008
+26. Januar
+2011
 16. Juli
 2008
 5. Januar
@@ -1372,9 +1390,13 @@ Vietnam
 2008
 11. März
 2005
+17. August
+2010
 5. Februar
 2009
 26. Januar
+2010
+22. Juli
 2010
 17. Juni
 2008
@@ -1390,16 +1412,11 @@ Vietnam
 2008
 17. März
 2006
-18. Januar
-2007
-29. Januar
-2008
-12. April
-2007
-2. Mai
-2005
-20. September 2005
 
+19. Dezember 2007
+15. September 2010
+14. Mai
+2006
 27. Mai
 2007
 20. April
@@ -1419,6 +1436,8 @@ Vietnam
 20. April
 2006
 18. November 2006
+16. August
+2011
 21. August
 2008
 20. April
@@ -1429,6 +1448,8 @@ Vietnam
 2006
 10. April
 2008
+26. April
+2011
 16. Oktober
 2008
 20. April
@@ -1451,9 +1472,12 @@ Vietnam
 19. September 2008
 20. April
 2006
+17. November 2010
 5. Mai
 2009
 26. April
+2010
+22. Oktober
 2010
 17. September 2008
 18. Mai
@@ -1468,17 +1492,6 @@ Vietnam
 2008
 17. Juni
 2006
-18. April
-2007
-29. April
-2008
-12. Juli
-2007
-20. April
-2006
-20. April
-2006
-
 19
 
 0.440.6
@@ -1491,24 +1504,50 @@ Ratifikation
 
 Inkrafttreten
 
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vietnam
 Zentralafrikanische Republik
 Zypern
 
+18. Januar
+2007
+29. Januar
+2008
+22. September 2010
+12. April
+2007
+2. Mai
+2005
+20. September 2005
 7. Dezember 2004
 24. Februar
 2006
 
+18. April
+2007
+29. April
+2008
+22. Dezember 2010
+12. Juli
+2007
 20. April
+2006
+20. April
+2006
+20. April
+2006
 24. Mai
+2006
 
 *
 
 a
 
 20
-
-2006
-2006
 
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
