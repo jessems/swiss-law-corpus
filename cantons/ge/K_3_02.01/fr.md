@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 3 02.01"
 title: "Règlement sur les professions de la santé"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/178726/fr"
+version: "2011-10-20"
+source: "https://www.lexfind.ch/tolv/178727/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31734"
 format: "pdf"
 ---
@@ -278,11 +278,10 @@ Art. 30(5) Titre
 2 Une commission désignée par la direction générale de la santé définit les titres et formations jugés équivalents au master en médecine dentaire. Elle émet des préavis non
 contraignants à l'intention du département dans le cadre de l'octroi d'autorisation de pratiquer.
 3 Les membres de la commission sont rémunérés selon les modalités prévues par le règlement sur les commissions officielles, du 10 mars 2010.
-Art. 31 Droits
-1 La profession d'assistant en médecine dentaire ne peut être exercée qu'à titre dépendant dans le cabinet et sous la responsabilité d'un dentiste inscrit. (4)
-2 Les assistants en médecine dentaire n’ont pas le droit de prescrire des médicaments.
-3 Dans les limites de leurs droits et de leurs compétences, les assistants en médecine dentaire peuvent remplacer le dentiste; à ce titre, ils sont soumis à toutes les obligations que la loi
-et le présent règlement imposent aux dentistes. (4)
+Art. 31(7) Droits
+1 La profession d'assistant en médecine dentaire ne peut être exercée qu’à titre dépendant, sous la responsabilité d'un dentiste inscrit au sens de l’article 79, alinéa 1, de la loi et
+seulement dans des établissements de formation reconnus.
+2 Dans les limites de leurs compétences, les assistants en médecine dentaire sont soumis à toutes les obligations que la loi et le présent règlement imposent aux dentistes.
 
 Chapitre IV Assistants en podologie
 Art. 32 Titre
@@ -423,8 +422,8 @@ Art. 58 Droits
 a) d’examiner, d’évaluer et de traiter des patients atteints dans leurs capacités de communication, souffrant de troubles du langage oral et/ou écrit ainsi que des troubles de la
 sphère ORL;
 b) de prévenir ou atténuer les conséquences handicapantes de ces troubles, tant sur le plan personnel et social que scolaire et professionnel.
-
 2 Dans l’exécution des traitements prescrits par les médecins traitants, les logopédistes se conforment aux directives et prescriptions de ces derniers.
+
 Art. 59(4) Lieu de pratique
 Les logopédistes inscrits ont le droit de pratiquer leur profession à titre indépendant, ou dans le cabinet d’un médecin, ou dans une institution de santé au sens de l’article 100 de la loi.
 
@@ -508,8 +507,8 @@ spécialisations visées à l'alinéa 1. Cette commission émet des préavis non
 Art. 72 Droits
 1 Sous réserve des dispositions de la loi et de ses règlements, les psychologues inscrits ont le droit :
 a) de mener des actions de prévention;
-
 b) de procéder à des évaluations à l’aide de tests psychologiques;
+
 c) de traiter les états de souffrance et les troubles psychiques par des méthodes psychologiques.
 2 Les psychologues inscrits n’ont pas le droit :
 a) de formuler un diagnostic médical;
@@ -597,8 +596,8 @@ L’exercice de la profession de technicien en radiologie médicale est réserv�
 reconnus par l’autorité fédérale compétente.
 Art. 83 Droits
 1 La profession de technicien en radiologie médicale ne peut être exercée qu'à titre dépendant sous la responsabilité d’un médecin inscrit. (4)
-
 2 Sous réserve des dispositions de la loi et de ses règlements, et dans les limites des compétences attestées par leur diplôme, les techniciens en radiologie médicale inscrits ont le
+
 droit :
 a) de documenter et de procurer aux médecins les informations nécessaires pour établir un diagnostic (images, acquisition de données anatomophysiologiques diverses);
 b) de réaliser de manière autonome ou en collaboration avec le médecin, les examens et les traitements en radiologie médicale (radiodiagnostic, médecine nucléaire, radiooncologie);
@@ -664,6 +663,7 @@ n.t. : 1/a, 1/b, 3/1a, 5/1, titre II, 18, chap. II du titre II, 20, 21/1, 22, 26
 a. : 3/1e, 4/3, 7, 42, chap. XXV du titre III, 85A, 85B, 85C, 85D, 89
 5. n. : 71/3; n.t. : 29A, 30, 38, 40, 71/2
 6. n.t. : rectification selon 7C/1, B 2 05 (2/2)
+7. n.t. : 31
 
 13.09.2006 21.09.2006
 13.06.2007 01.07.2007
@@ -672,3 +672,4 @@ a. : 3/1e, 4/3, 7, 42, chap. XXV du titre III, 85A, 85B, 85C, 85D, 89
 
 10.03.2010 01.06.2010
 18.05.2010 18.05.2010
+12.10.2011 20.10.2011
