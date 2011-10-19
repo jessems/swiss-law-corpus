@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07.01"
 title: "Règlement sur les agents de la police municipale"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/179601/fr"
+version: "2011-10-20"
+source: "https://www.lexfind.ch/tolv/179602/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31839"
 format: "pdf"
 ---
@@ -74,7 +74,7 @@ Chapitre IV Compétence matérielle
 Art. 8 Droit cantonal
 Les agents de la police municipale sont habilités à faire appliquer les dispositions suivantes de droit cantonal :
 a) loi générale sur les contributions publiques, du 9 novembre 1887, articles 392, 394 à 396;
-b) loi pénale genevoise, du 17 novembre 2006, article 11A;
+b) loi pénale genevoise, du 17 novembre 2006, articles 11A et 11B; (3)
 c) règlement concernant la tranquillité publique, du 8 août 1956;
 d) règlement sur la propreté, la salubrité et la sécurité publiques, du 17 juin 1955;
 e) loi sur les procédés de réclame, du 9 juin 2000, et son règlement d'application;
@@ -91,8 +91,7 @@ o) loi sur la gestion des déchets, du 20 mai 1999, et son règlement d'applicat
 p) loi sur l'énergie, du 18 septembre 1986;
 q) règlement sur la police rurale, du 20 décembre 1955;
 r) règlement d'application de la loi fédérale sur les épizooties, du 30 mai 1969;
-s) loi sur les conditions d'élevage, d'éducation et de détention des chiens, du 1 er octobre 2003, et son règlement d'application, règlement d'exécution sur l'interdiction des chiens
-dangereux, du 23 avril 2008, et règlement de la fourrière cantonale, du 2 mai 1990.
+s) loi sur les chiens, du 18 mars 2011, et son règlement d'application, du 27 juillet 2011, et règlement de la fourrière cantonale, du 2 mai 1990. (2)
 Art. 9 Droit fédéral sur la circulation routière
 1 Les agents de la police municipale sont habilités à infliger les amendes d'ordre figurant dans l'annexe 1 de l'ordonnance sur les amendes d'ordre, du 4 mars 1996, à l'exception de
 celles prévues aux chiffres 100, numéros 4 et 6, 101 à 106, 226, 227, 233, 300, 303, 304, numéros 19 et 24, 327, 328, 400, numéros 2 à 5, et 904 de ladite annexe.
@@ -100,8 +99,8 @@ celles prévues aux chiffres 100, numéros 4 et 6, 101 à 106, 226, 227, 233, 30
 fédérale sur la circulation routière, du 19 décembre 1958, ordonnance sur les règles de la circulation routière, du 13 novembre 1962, ordonnance sur la signalisation routière, du
 5 septembre 1979).
 3 Les agents de la police municipale sont habilités à faire appliquer les articles 18 (arrêt) et 19 (parcage en général) de l'ordonnance sur les règles de la circulation routière, du 13
-
 novembre 1962.
+
 Art. 10 Enlèvement de véhicules
 Les agents de la police municipale peuvent procéder aux enlèvements de véhicules en application des procédures du corps de police.
 Art. 11 Circulation
@@ -152,7 +151,7 @@ Intitulé
 
 F 1 07.01
 
-Règlement sur les agents de la police municipale
+R sur les agents de la police municipale
 
 Date d'adoption
 
@@ -163,8 +162,14 @@ Entrée en vigueur
 01.01.2010
 
 10.03.2010
+27.07.2011
+12.10.2011
 
 01.06.2010
+30.08.2011
+20.10.2011
 
 Modifications :
 1. n.t. : 14/1; a. : 14/3
+2. n.t. : 8/s
+3. n.t. : 8/b
