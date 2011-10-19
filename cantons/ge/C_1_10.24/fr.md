@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.24"
 title: "Règlement de l’enseignement secondaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/172718/fr"
+version: "2011-10-20"
+source: "https://www.lexfind.ch/tolv/172719/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31169"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 14 octobre 1998
 (Entrée en vigueur : 22 octobre 1998)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 2 du concordat intercantonal sur la coordination scolaire, du 29 octobre 1970;
 vu les articles 2 et 8 de l’accord intercantonal sur la reconnaissance des diplômes de fin d’études du 18 février 1993;
 vu la loi sur l’instruction publique, du 6 novembre 1940,
@@ -258,8 +258,9 @@ l’année.(8)
 Art. 22(8) Répétition d’une année
 1 L’orientation des élèves constitue une part importante de la mission de l’école; dans cette optique, la direction d’un établissement, sur proposition de la conférence des maîtres ou
 maîtresses de la classe ou du groupe ou, dans des cas exceptionnels, de sa propre initiative, peut autoriser un élève non promu à répéter l’année. Il est tenu compte des circonstances
-qui ont entraîné l’échec, de la fréquentation régulière des cours et du comportement adopté par l’élève durant l’année. Est réservée l’application de l’article 27, alinéa l.
-2 Un élève ne peut bénéficier de cette mesure ni deux années consécutives ni deux degrés consécutifs.
+qui ont entraîné l’échec, de la fréquentation régulière des cours et du comportement adopté par l’élève durant l’année. Est réservée l’application de l’article 27, alinéa 1.
+2 Un élève ne peut bénéficier de cette mesure ni 2 années consécutives ni 2 degrés consécutifs.
+3 L'année de classe préparatoire ne peut être répétée. (16)
 Art. 23 Essai
 1 Sous réserve des dispositions spécifiques des règlements des filières, un élève peut bénéficier d’un essai pour une période scolaire lors d’une admission par dérogation dans une
 école, lors d’une promotion au degré supérieur ou lors d’un redoublement.(8)
@@ -272,7 +273,10 @@ Art. 23A(8) Transfert
 Art. 24 Elèves quittant l’école
 1 L’école offre aide et conseil à l’élève qui interrompt ses études et quitte l’école dans sa recherche d’une nouvelle intégration scolaire ou professionnelle en collaboration avec les
 services compétents.
+
 2 L'année scolaire de l'élève qui a quitté l'école avant le 31 janvier n'est pas prise en considération dans l'application de l'article 22. (9)
+3 Un élève ne peut bénéficier de l'application du principe prévu à l'alinéa 2 qu'une seule fois durant la scolarité au postobligatoire. (16)
+4 Un élève ne peut bénéficier de l'application du principe prévu à l'alinéa 2 en classe préparatoire. (16)
 
 Section 4 Obtention du certificat ou diplôme final
 Art. 25 Candidat ou candidate aux examens finals
@@ -352,11 +356,11 @@ de discipline.
 Art. 34B(14) Sanctions disciplinaires
 1 Sont de la compétence de la direction d'un établissement ou d'une école (ou d'un centre si celui-ci ne comporte pas de direction d'école) les sanctions suivantes :
 a) une retenue dans l'établissement ou l'école, d’une durée maximum de 4 heures;
+
 b) une activité d'intérêt général hors du temps scolaire et dans le cadre de l'établissement ou de l'école, d’une durée maximum de 2 semaines;
 c) l'exclusion d'un ou de plusieurs cours, d'une durée d'une demi-journée à un maximum de 30 jours scolaires d'affilée.
 2 Est de la compétence de la direction d'un établissement l'exclusion de l'établissement, d'une durée maximum de 30 jours scolaires d'affilée.
 3 Est de la compétence de la direction d'une école (ou d'un centre si celui-ci ne comporte pas de direction d'école) l'exclusion de l'école, d'une durée maximum de 5 jours.
-
 4 Est de la compétence de la direction du centre l'exclusion, d'une durée de plus de 5 jours jusqu'à un maximum de 30 jours scolaires d'affilée.
 5 Sont de la compétence du conseil de discipline :
 a) l'exclusion d'un établissement, d'une école ou d'un centre, de plus de 30 jours scolaires d'affilée;
@@ -440,10 +444,10 @@ Art. 42 Regroupement de plusieurs prix
 un ou plusieurs autres qui poursuivent un but analogue.
 2 Des dispositions internes fixent les modalités relatives à la gestion du prix regroupé et à son contrôle. Ces dispositions ainsi que leurs modifications sont préalablement approuvées
 par la direction générale des services administratifs et financiers du département.
+
 Art. 43 Prix occasionnels
 1 Ces dispositions ne concernent pas les sociétés ou entreprises qui offrent occasionnellement un livre, un objet, un bon d’achat ou un prix en espèces attribués selon les dispositions
 du règlement interne de l’école.
-
 2 La direction de l’école est autorisée à accepter ces prix occasionnels, sous réserve d’en référer au département dans des cas spéciaux.
 
 Titre V Classes d’accueil et d’insertion de la scolarité obligatoire
@@ -546,8 +550,10 @@ Entrée en vigueur
 30.08.2010
 
 01.01.2011
+12.10.2011
 
 01.01.2011
+20.10.2011
 
 Modifications :
 1. n.t. : 29-30, 33/6-7
@@ -568,3 +574,4 @@ a. :16/5-6
 14. n. : 34A, 34B, 34C, 34D, 34E;
 n.t. : 20, 28/1, 29, 30, 31, 32/2, 32/3, 33, 34
 15. n.t. : rectification selon 7C/1, B 2 05 (30 (note), 30, 34E/4)
+16. n. : 22/3, 24/3, 24/4
