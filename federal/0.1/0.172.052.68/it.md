@@ -4,2362 +4,3061 @@ sr: "0.172.052.68"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/296"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità europea su alcuni aspetti relativi agli appalti pubblici (con allegati e atto finale)"
 lang: "it"
-version: "2002-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/296/20020601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-296-20020601-it-pdf-a.pdf"
-format: "pdf"
+version: "2011-10-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/296/20111022/it/xml/fedlex-data-admin-ch-eli-cc-2002-296-20111022-it-xml-2.xml"
+format: "akn"
 ---
+
+0.172.052.68
+
+RU **2002** 1951; FF **1999** 5092
 
 Testo originale
 
-0.172.052.68
+Accordo<br>tra la Confederazione Svizzera e<br>la Comunità europea<br>su alcuni aspetti relativi agli appalti pubblici
 
-Accordo
-tra la Confederazione Svizzera e
-la Comunità europea
-su alcuni aspetti relativi agli appalti pubblici
 Concluso il 21 giugno 1999
-Approvato dall’Assemblea federale l’8 ottobre 19991
+
+Approvato dall’Assemblea federale l’8 ottobre 1999[^1]
+
 Ratificato con strumenti depositati dalla Svizzera il 16 ottobre 2000
+
 Entrato in vigore il 1° giugno 2002
 
-(Stato 23 luglio 2002)
+(Stato 22 ottobre 2011)
 
-la Confederazione Svizzera, (nel seguito denominata la Svizzera),
-da un lato, e
-La Comunità europea, (nel seguito denominata la Comunità),
-dall’altro,
+la Confederazione Svizzera, (nel seguito denominata la Svizzera),<br>da un lato, e<br>La Comunità europea, (nel seguito denominata la Comunità),<br>dall’altro,
+
 entrambe denominate nel seguito «le parti»,
-considerando gli sforzi compiuti e gli impegni assunti dalle parti riguardo alla liberalizzazione dei rispettivi appalti pubblici, segnatamente nell’Accordo relativo agli
-appalti pubblici (AAP) concluso a Marrakech il 15 aprile 19942 ed entrato in vigore
-l’1 gennaio 1996 ed in seguito all’adozione di disposizioni nazionali che prescrivono l’effettiva apertura dei mercati nel campo degli appalti pubblici mediante una
-progressiva liberalizzazione,
+
+considerando gli sforzi compiuti e gli impegni assunti dalle parti riguardo alla liberalizzazione dei rispettivi appalti pubblici, segnatamente nell’Accordo relativo agli appalti pubblici (AAP) concluso a Marrakech il 15 aprile 1994[^2] ed entrato in vigore l’1 gennaio 1996 ed in seguito all’adozione di disposizioni nazionali che prescrivono l’effettiva apertura dei mercati nel campo degli appalti pubblici mediante una progressiva liberalizzazione,
+
 considerando lo scambio di lettere del 25 marzo e del 5 maggio 1994 tra la Commissione CE e l’Ufficio federale dell’economia esterna svizzero,
-considerando l’Accordo concluso il 22 luglio 19723 tra la Svizzera e la Comunità,
-desiderose di migliorare e di ampliare la portata del loro rispettivo allegato I
-dell’AAP,
-desiderose parimenti di proseguire i loro sforzi di liberalizzazione, accordandosi un
-reciproco accesso agli appalti di forniture, lavori e servizi aggiudicati dagli operatori
-di servizi di telecomunicazione e dagli operatori ferroviari, dagli enti che esercitano
-la propria attività nel campo delle energie diverse da quelle elettriche e dagli enti
-privati che assicurano un servizio al pubblico operando in base a diritti esclusivi e
-speciali loro attribuiti da un’autorità competente ed esercitano la propria attività nei
-settori dell’acqua potabile, dell’energia elettrica, dei trasporti urbani, degli aeroporti
-e dei porti fluviali e marittimi,
+
+considerando l’Accordo concluso il 22 luglio 1972[^3] tra la Svizzera e la Comunità,
+
+desiderose di migliorare e di ampliare la portata del loro rispettivo allegato I dell’AAP,
+
+desiderose parimenti di proseguire i loro sforzi di liberalizzazione, accordandosi un reciproco accesso agli appalti di forniture, lavori e servizi aggiudicati dagli operatori di servizi di telecomunicazione e dagli operatori ferroviari, dagli enti che esercitano la propria attività nel campo delle energie diverse da quelle elettriche e dagli enti privati che assicurano un servizio al pubblico operando in base a diritti esclusivi e speciali loro attribuiti da un’autorità competente ed esercitano la propria attività nei settori dell’acqua potabile, dell’energia elettrica, dei trasporti urbani, degli aeroporti e dei porti fluviali e marittimi,
+
 hanno concluso il presente Accordo:
 
-RU 2002 1951; FF 1999 5092
-1
-Art. 1 cpv. 1 lett. b del DF dell’8 ott. 1999 (RU 2002 1527).
-2
-RS 0.632.231.422
-3
-RS 0.632.401
-
-1
-
-0.172.052.68
-
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
-
-Capitolo I
-Ampliamento della portata dell’Accordo relativo agli appalti pubblici
-stipulato nel quadro dell’Organizzazione mondiale del commercio
-Art. 1
-
-Obblighi della Comunità
-
-1. Al fine di completare ed estendere la portata dei suoi impegni nei confronti della
-Svizzera in virtù dell’Accordo relativo agli appalti pubblici (AAP) concluso il
-15 aprile 1994 nel quadro dell’Organizzazione mondiale del commercio (OMC), la
-Comunità s’impegna a modificare i suoi allegati e le note generali dell’Appendice I
-dell’AAP nel modo seguente:
-sopprimere il riferimento a «la Svizzera» al primo trattino della nota generale n. 2
-per permettere ai fornitori e ai prestatori svizzeri di servizi di contestare, conformemente all’articolo XX, l’aggiudicazione di appalti da parte degli enti della Comunità
-enumerati all’allegato 2, paragrafo 2.
-2. La Comunità notificherà questo emendamento al segretariato dell’OMC entro un
-mese a decorrere dalla data di entrata in vigore del presente Accordo.
-Art. 2
-
-Obblighi della Svizzera
-
-1. Al fine di completare e di estendere la portata dei suoi impegni nei confronti
-della Comunità in forza dell’AAP la Svizzera s’impegna a modificare i suoi allegati
-e le note generali dell’Appendice I dell’AAP nel modo seguente:
-inserire all’allegato 2, dopo il punto 2 dell’«Elenco degli enti», il nuovo
-punto seguente:
-«3. Le autorità e gli organismi pubblici a livello di distretti e di comuni».
-2. La Svizzera notificherà questo emendamento al Segretariato dell’OMC entro un
-mese a decorrere dalla data di entrata in vigore del presente Accordo.
-
-Capitolo II
-Appalti aggiudicati da operatori di servizi di telecomunicazione,
-da operatori ferroviari e da alcune società di servizi al pubblico
-Art. 3
-
-Obiettivi, definizioni e portata
-
-1. Il presente Accordo intende assicurare ai fornitori e ai prestatori di servizi delle
-due parti, in modo trasparente e scevro da qualsiasi discriminazione, un accesso reciproco agli appalti di prodotti e servizi, compresi i servizi di costruzione, aggiudicati dagli operatori di servizi di telecomunicazione, dagli operatori ferroviari e dagli
-enti che esercitano la propria attività nel campo delle energie diverse da quella elettrica e dagli enti privati che assicurano un servizio al pubblico delle due parti.
-
-2
-
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
-
-0.172.052.68
-
-2. Ai fini del presente capitolo s’intendono per:
-(a) «operatori di servizi di telecomunicazione» (nel seguito denominati «OT»)
-gli enti che mettono a disposizione o gestiscono reti pubbliche di telecomunicazioni o che forniscono uno o più servizi pubblici di telecomunicazione
-in quanto poteri pubblici o imprese pubbliche, oppure che beneficiano di diritti esclusivi o speciali attribuiti per l’esercizio di questa attività dalla competente autorità di una delle parti;
-(b) «rete pubblica di telecomunicazioni» l’infrastruttura di telecomunicazioni
-accessibile al pubblico che permette il trasporto di segnali tra punti terminali
-definiti della rete stessa mediante fili, onde hertziane, mezzi ottici od altri
-mezzi elettromagnetici;
-(c) «servizi pubblici di telecomunicazioni» i servizi che consistono in tutto o in
-parte nella trasmissione e nell’instradamento di segnali sulla rete pubblica di
-telecomunicazioni mediante procedimenti di telecomunicazione, ad eccezione della radiodiffusione e della televisione;
-(d) «operatori ferroviari» (qui di seguito denominati OF) gli enti che sono poteri
-pubblici o imprese pubbliche, oppure che beneficiano di diritti esclusivi o
-speciali loro attribuiti ai fini dell’esercizio di questa attività dalla competente
-autorità di una delle parti, tra le cui attività rientra la gestione di reti destinate a fornire un servizio pubblico nel campo dei trasporti per ferrovia;
-(e) «enti che esercitano la propria attività nel campo delle energie diverse da
-quella elettrica» gli enti che sono poteri pubblici o imprese pubbliche, oppure che beneficiano di diritti esclusivi o speciali loro attribuiti ai fini
-dell’esercizio di questa attività dalla competente autorità di una delle parti,
-tra le cui attività rientrano una o più di quelle citate ai punti (i) e (ii) qui di
-seguito:
-(i) la messa a disposizione o la gestione di reti fisse destinate a fornire un
-servizio al pubblico nel campo della produzione, del trasporto o della
-distribuzione di gas o di calore o l’approvvigionamento di queste reti in
-gas o calore,
-(ii) lo sfruttamento di un’area geografica per la prospezione o l’estrazione
-di petrolio, gas, carbone o altri combustibili solidi;
-(f) «enti privati che forniscono un servizio al pubblico» gli enti che, pur esulando dall’ambito dell’AAP, beneficiano di diritti esclusivi o speciali loro attribuiti ai fini dell’esercizio di questa attività dalla competente autorità di una
-delle parti, tra le cui attività rientrino una o più di quelle citate ai punti da (i)
-a (v) qui di seguito:
-(i) la messa a disposizione o la gestione di reti fisse destinate a fornire un
-servizio al pubblico nel campo della produzione, del trasporto o della
-distribuzione d’acqua potabile o l’approvvigionamento di queste reti in
-acqua potabile,
-(ii) la messa a disposizione o la gestione di reti fisse destinate a fornire un
-servizio al pubblico nel campo della produzione, del trasporto o della
-
-3
-
-0.172.052.68
-
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
-
-distribuzione di energia elettrica o l’approvvigionamento di queste reti
-in energia elettrica,
-(iii) la messa a disposizione dei vettori aerei di aeroporti o di altri terminali
-di trasporto,
-(iv) la messa a disposizione dei vettori marittimi o fluviali di porti marittimi
-o interni o di altri terminali di trasporto,
-(v) l’utilizzazione di reti destinate a fornire un servizio al pubblico nel
-campo del trasporto urbano su rotaia, dei sistemi automatici, delle
-tramvie, delle filovie, delle linee d’autobus o delle funivie.
-3. Il presente Accordo si applica alle leggi, ai regolamenti e alle pratiche riguardanti
-gli appalti aggiudicati dagli OT e dagli OF delle parti, dagli enti che esercitano la
-propria attività nel campo delle energie diverse da quella elettrica e da altri enti privati che assicurano un servizio al pubblico (qui di seguito denominati «enti interessati») quali sono definiti nel presente articolo e specificati negli allegati da I a IV,
-sia all’aggiudicazione di qualsiasi appalto da parte di detti enti interessati.
-4. Gli articoli 4 e 5 si applicano agli appalti o alle serie di appalti il cui valore stimato, IVA esclusa, è uguale o superiore a:
-(a) nel caso di appalti aggiudicati dagli OT:
-(i) 600 000 EURO o il loro equivalente in DSP per i fornitori e i servizi;
-(ii) 5 000 000 EURO o il loro equivalente in DSP per i lavori;
-(b) nel caso di appalti aggiudicati dagli OF e dagli enti che esercitano la propria
-attività nel campo delle energie diverse da quella elettrica:
-(i) 400 000 EURO o il loro equivalente in DSP per le forniture e i servizi;
-(ii) 5 000 000 EURO o il loro equivalente in DSP per i lavori;
-(c) nel caso di appalti aggiudicati da enti privati che assicurano un servizio al
-pubblico:
-(i) 400 000 DSP o il loro equivalente in EURO per le forniture e i servizi;
-(ii) 5 000 000 DSP o il loro equivalente in EURO per i lavori.
-La conversione degli EURO in DSP viene effettuata secondo le procedure
-previste nell’Accordo sugli appalti pubblici (AAP).
-5. Il presente capitolo non si applica agli appalti aggiudicati dagli OT per i loro acquisti che abbiano lo scopo esclusivo di permettere loro di assicurare uno o più servizi di telecomunicazione quando altri enti siano liberi di offrire gli stessi servizi
-nella stessa area geografica a condizioni sostanzialmente identiche. Ogni parte informa l’altra quanto più rapidamente possibile in merito a tali appalti. Tale disposizione si applicherà alle stesse condizioni anche agli appalti aggiudicati dagli OF,
-dagli enti che operano nel campo delle energie diverse da quella elettrica e dagli enti
-privati che assicurano un servizio al pubblico non appena questi settori saranno stati
-liberalizzati.
-6. Per ciò che riguarda i servizi, compresi quelli di costruzione, il presente Accordo
-si applica a quelli enumerati agli allegati VI e VII del presente Accordo.
-
-4
-
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
-
-0.172.052.68
-
-7. Il presente Accordo non si applica agli enti interessati quando questi soddisfano
-le condizioni enunciate per la Comunità agli art. 2 par. 4, art. 2 par. 5, art. 3, art. 6
-par. 1, art. 7 par. 1, art. 9 par. 1, art. 10, art. 11, art. 12 e art. 13 par. 1 della direttiva
-93/38, quale modificata da ultimo dalla direttiva 98/4 del 16 febbraio 1998 (GU L
-101 del 4 aprile 1998, pag. 1) e per la Svizzera negli allegati VI e VIII.
-Il presente Accordo non si applica neppure agli appalti stipulati dagli OF quando
-questi hanno per oggetto l’acquisto o la locazione di prodotti destinati a rifinanziare
-gli appalti di forniture aggiudicati conformemente alle regole del presente Accordo.
-Art. 4
-
-Procedura di aggiudicazione degli appalti
-
-1. Le parti vigilano affinché le procedure e le pratiche di aggiudicazione degli appalti seguite dagli enti interessati siano conformi ai principi di non discriminazione,
-di trasparenza e di equità. Dette procedure e pratiche devono soddisfare almeno le
-seguenti condizioni:
-(a) l’invito a presentare offerte avverrà mediante pubblicazione di un bando di
-gara d’appalto programmato, di un bando di progetto di gara o di un bando
-riguardante un sistema di qualificazione. Questi bandi, o una ricapitolazione
-dei loro principali elementi, vanno pubblicati in almeno una delle lingue ufficiali dell’AAP, a livello nazionale nel caso della Svizzera, da un lato, e a
-livello comunitario, dall’altro. Essi devono contenere tutte le informazioni
-necessarie sulla gara prevista, compresa se possibile la natura della procedura di aggiudicazione degli appalti che verrà seguita;
-(b) i termini fissati devono essere tali da consentire ai fornitori od ai prestatori
-di servizi di preparare e presentare le loro offerte;
-(c) la documentazione relativa al bando di gara conterrà tutte le informazioni,
-segnatamente le specifiche tecniche, nonché i criteri di selezione e di aggiudicazione degli appalti, di cui gli offerenti hanno bisogno per poter presentare offerte atte ad essere prese in considerazione. Fornitori e prestatori di servizi che ne facciano richiesta dovranno ottenere la relativa documentazione;
-(d) i criteri di selezione devono essere non discriminatori. I sistemi di qualificazione applicati dagli enti interessati devono basarsi su criteri non discriminatori predefiniti, e chi ne faccia richiesta andrà informato circa modalità e
-condizioni di partecipazione a tale fase;
-(e) il criterio di aggiudicazione degli appalti può essere quello dell’offerta economicamente più vantaggiosa, il che implica criteri di valutazione particolari, come la data di consegna o di esecuzione, il rapporto costi/benefici, la
-qualità, il valore tecnico, il servizio post-vendita, le garanzie relative ai pezzi
-di ricambio, ai prezzi, ecc., ovvero quello dell’offerta con il prezzo più basso.
-2. Le parti vigilano affinché le specifiche tecniche fissate dagli enti interessati nella
-documentazione siano definite in funzione delle caratteristiche d’impiego del prodotto piuttosto che della sua concezione o delle sue caratteristiche descrittive. Tali
-specifiche devono basarsi su norme internazionali o, in mancanza di queste, su
-regole tecniche nazionali, norme nazionali riconosciute o norme e regolamenti
-5
-
-0.172.052.68
-
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
-
-costruttivi riconosciuti. E’ vietato adottare od applicare qualsiasi specifica tecnica
-che abbia per oggetto o per effetto di ostacolare senza valide ragioni l’acquisto, da
-parte dell’ente interessato di una delle parti, di beni o servizi provenienti dalla controparte e di ostacolare gli scambi di tali beni o servizi tra le parti.
-Art. 5
-
-Procedure di contestazione
-
-1. Le parti devono definire procedure non discriminatorie, rapide, trasparenti ed efficaci che permettano a fornitori e prestatori di servizi di contestare presunte violazioni dell’Accordo commesse nel quadro dell’aggiudicazione degli appalti in cui essi hanno o hanno avuto un interesse. Sono applicabili le procedure di contestazione
-definite nell’allegato V.
-2. Le parti devono vigilare affinché i rispettivi enti interessati conservino per almeno tre anni tutti i documenti relativi alle procedure d’aggiudicazione degli appalti
-indicati nel presente capitolo.
-3. Le parti devono vigilare affinché le decisioni adottate dagli organi responsabili
-delle procedure di contestazione siano debitamente eseguite.
-
-Capitolo III
-Disposizioni generali e finali
-Art. 6
-
-Non discriminazione
-
-1. Le parti vigilano affinché nelle procedure e pratiche di aggiudicazione degli appalti al di sopra dei valori soglia fissati all’articolo 3, paragrafo 4 gli enti interessati
-stabiliti sul loro territorio:
-(a) non accordino a prodotti, servizi, fornitori e prestatori di servizi della controparte un trattamento meno favorevole rispetto a quello accordato
-(i) ai prodotti, servizi, fornitori e prestatori di servizi nazionali, ovvero
-(ii) ai prodotti, servizi, fornitori e prestatori di servizi di paesi terzi;
-(b) non accordino ad un fornitore o prestatore di servizi stabilito sul territorio
-nazionale un trattamento meno favorevole di quello accordato ad un altro
-fornitore o prestatore di servizi stabilito sul territorio nazionale, in funzione
-del grado in cui persone fisiche o giuridiche della controparte lo controllano
-o ne partecipano al capitale;
-(c) non attuino una discriminazione nei confronti dei fornitori o dei prestatori di
-servizi stabiliti sul territorio nazionale a causa del fatto che il prodotto o servizio fornito è originario della controparte;
-(d) non esigano compensazioni ("offsets") al momento della qualifica e della
-selezione di prodotti, servizi, fornitori e prestatori di servizi, né al momento
-della valutazione delle offerte e dell’aggiudicazione degli appalti.
-2. Le parti si impegnano a non imporre in alcun modo all’autorità competente od
-agli enti interessati un comportamento direttamente o indirettamente discriminatorio.
-
-6
-
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
-
-0.172.052.68
-
-Un elenco che illustra i settori atti a prestarsi a siffatte discriminazioni figura all’allegato X.
-3. Per ciò che riguarda le procedure e le pratiche di aggiudicazione degli appalti al
-di sotto dei valori soglia fissati nell’articolo 3, paragrafo 4 le parti s’impegnano ad
-incoraggiare i rispettivi enti interessati a trattare i fornitori e i prestatori di servizi
-della controparte conformemente alle disposizioni del paragrafo 1. Le parti convengono che entro cinque giorni dall’entrata in vigore del presente Accordo si proceda a
-valutare il funzionamento di questa disposizione alla luce delle esperienze compiute
-nelle reciproche relazioni. A tal fine il Comitato misto elaborerà elenchi che riflettano le situazioni in cui trova applicazione il principio enunciato nel presente articolo 6.
-4. I principi enunciati al paragrafo 1 (in particolare al punto (a) (i)) ed ai paragrafi 2
-e 3 non pregiudicano i provvedimenti resi necessari dal processo d’integrazione
-proprio della CE e dalla realizzazione e del funzionamento del mercato interno,
-nonché dallo sviluppo del mercato interno svizzero. Parimenti questi principi, in
-particolare quelli enunciati al punto (a) (ii), non pregiudicano il trattamento preferenziale accordato in forza d’accordi esistenti o futuri d’integrazione economica regionale. L’applicazione di questa disposizione non deve tuttavia mettere in pericolo
-le basi operative del presente Accordo. I provvedimenti cui può applicarsi questo
-paragrafo sono enumerati all’allegato IX ed ogni parte potrà notificarne altri che ne
-soddisfino le prescrizioni. Ciascuna delle parti ha la facoltà di richiedere che
-nell’ambito del Comitato misto si svolgano consultazioni specificamente finalizzate
-a garantire il buon funzionamento del presente Accordo.
-Art. 7
-
-Scambio d’informazioni
-
-1. Se ed in quanto richiesto dalla corretta applicazione del capitolo II le parti
-s’informano reciprocamente delle modifiche previste nelle loro legislazioni pertinenti che rientrino o possano rientrare nel campo d’applicazione del presente Accordo (proposte di direttive, progetti di legge e di ordinanze e progetti di modifica
-del Concordato intercantonale).
-2. Ogni parte informa l’altra di qualsiasi problema relativo all’interpretazione e
-all’applicazione del presente Accordo.
-3. Le parti si comunicano reciprocamente i nomi e gli indirizzi dei «punti di contatto» incaricati di fornire informazioni sulle regole di diritto che rientrano nel campo d’applicazione del presente Accordo e dell’AAP, anche a livello locale.
-Art. 8
-
-Autorità di vigilanza
-
-1. In ognuna delle parti l’attuazione del presente Accordo è soggetta alla vigilanza
-di un’autorità indipendente. Quest’ultima è competente per ricevere reclami o ricorsi
-circa l’applicazione del presente Accordo. Essa agirà in modo rapido ed efficace.
-2. Entro due anni dall’entrata in vigore del presente Accordo tale autorità avrà anche la competenza per avviare una procedura o intentare azioni amministrative o
-giudiziarie nei confronti degli enti interessati in caso di violazione del presente Accordo nel quadro della procedura di aggiudicazione di un appalto.
-7
-
-0.172.052.68
-
-Art. 9
-
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
-
-Provvedimenti urgenti
-
-1. Allorché una parte ritenga che l’altra non abbia rispettato gli obblighi che le incombono in forza del presente Accordo o che una disposizione legislativa o regolamentare o una pratica della controparte riduca o minacci di ridurre in modo sostanziale i vantaggi che essa trae dal presente Accordo, qualora le parti non possano rapidamente accordarsi per risolvere il contenzioso mediante una compensazione adeguata od in qualche altro modo la parte lesa può, senza pregiudizio degli altri diritti
-ed obblighi che le derivano dal diritto internazionale, sospendere parzialmente, od
-all’occorrenza anche totalmente, l’applicazione del presente Accordo, provvedendo
-a darne immediata notifica all’altra parte. La parte lesa può anche rescindere
-l’Accordo conformemente all’articolo 18, paragrafo 3.
-2. Portata e durata di tali provvedimenti dovranno essere limitate a quanto necessario per risolvere la situazione ed assicurare all’occorrenza un giusto equilibro tra i
-diritti e gli obblighi che derivano dal presente Accordo.
-Art. 10
-
-Composizione delle controversie
-
-Ogni parte contraente può sottoporre qualsiasi contenzioso pertinente all’interpretazione e all’applicazione del presente Accordo al Comitato misto, il quale cerca di risolvere il contenzioso. Al Comitato misto andrà fornito ogni elemento d’informazione utile a permettere l’esame approfondito della situazione, nell’intento di arrivare ad una soluzione accettabile. A tal fine il Comitato misto dovrà esaminare ogni
-possibilità di preservare il buon funzionamento del presente Accordo.
-Art. 11
-
-Comitato misto
-
-1. Viene istituito un Comitato misto, responsabile della gestione e della corretta applicazione del presente Accordo. A tal fine esso procede a scambi di pareri ed informazioni e costituisce la sede delle consultazioni tra le parti.
-2. Il Comitato misto è costituito da rappresentanti delle parti e si pronuncia di comune Accordo. Esso fissa il proprio regolamento interno e può costituire gruppi di
-lavoro incaricati di coadiuvarlo nello svolgimento del suo compito.
-3. Al fine di assicurare il corretto funzionamento del presente Accordo il Comitato
-misto si riunisce almeno una volta all’anno su richiesta di una delle parti.
-4. Il Comitato misto esamina periodicamente gli allegati del presente Accordo. Su
-richiesta di una delle parti esso può apportarvi modifiche.
-Art. 12
-
-Tecnologie dell’informazione
-
-1. Le parti cooperano per garantire che le informazioni relative agli appalti che figurano nelle rispettive banche dati, segnatamente bandi di gara e fascicoli di gara, siano compatibili in termini di qualità e di accessibilità. Esse cooperano anche per garantire che le informazioni scambiate per via elettronica tra gli interessati a scopi
-pertinenti agli appalti pubblici siano compatibili in termini di qualità e di accessibilità.
-
-8
-
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
-
-0.172.052.68
-
-2. Tenendo nel debito conto i problemi d’interoperabilità e d’interconnessione le
-parti, dopo aver convenuto che le informazioni di cui al paragrafo 1 sono comparabili, adottano le misure richieste per dare a fornitori e prestatori di servizi della controparte accesso alle informazioni relative agli appalti, e segnatamente ai bandi di
-gara, che figurano nelle rispettive banche dati. Ogni parte darà ai fornitori e ai prestatori di servizi della controparte accesso ai suoi sistemi elettronici di aggiudicazione degli appalti, e segnatamente ai suoi sistemi elettronici relativi ai bandi di gara.
-Le parti si conformano per altro verso alle disposizioni dell’articolo XXIV, paragrafo 8 dell’AAP.
-Art. 13
-
-Attuazione
-
-1. Le parti adottano ogni provvedimento generale o particolare atto a garantire
-l’esecuzione degli obblighi del presente Accordo.
-2. Esse si astengono da qualsiasi provvedimento potenzialmente pregiudizievole
-alla realizzazione degli obiettivi del presente Accordo.
-Art. 14
-
-Revisione
-
-Allo scopo di migliorare all’occorrenza l’applicazione del presente Accordo le parti
-ne riesaminano il funzionamento entro tre anni a decorrere dalla data della sua entrata in vigore.
-Art. 15
-
-Relazione con gli accordi OMC
-
-Il presente Accordo non influisce sui diritti e sugli obblighi che derivano alle parti
-dagli accordi che esse hanno concluso nel quadro dell’OMC.
-Art. 16
-
-Ambito territoriale di applicazione
-
-Il presente Accordo si applica da un lato ai territori in cui è applicabile il Trattato
-che istituisce la Comunità europea, alle condizioni previste in tale trattato, e
-dall’altro al territorio della Svizzera.
-Art. 17
-
-Allegati
+# Capitolo I Ampliamento della portata dell’Accordo relativo agli appalti pubblici stipulato nel quadro dell’Organizzazione mondiale del commercio
+
+###### Art. 1 Obblighi della Comunità
+
+<sup>1.</sup>
+
+Al fine di completare ed estendere la portata dei suoi impegni nei confronti della Svizzera in virtù dell’Accordo relativo agli appalti pubblici (AAP) concluso il 15 aprile 1994 nel quadro dell’Organizzazione mondiale del commercio (OMC), la Comunità s’impegna a modificare i suoi allegati e le note generali dell’Appendice I dell’AAP nel modo seguente:
+
+- sopprimere il riferimento a «la Svizzera» al primo trattino della nota generale n. 2 per permettere ai fornitori e ai prestatori svizzeri di servizi di contestare, conformemente all’articolo XX, l’aggiudicazione di appalti da parte degli enti della Comunità enumerati all’allegato 2, paragrafo 2.
+
+<sup>2.</sup> La Comunità notificherà questo emendamento al segretariato dell’OMC entro un mese a decorrere dalla data di entrata in vigore del presente Accordo.
+
+###### Art. 2 Obblighi della Svizzera
+
+<sup>1.</sup>
+
+Al fine di completare e di estendere la portata dei suoi impegni nei confronti della Comunità in forza dell’AAP la Svizzera s’impegna a modificare i suoi allegati e le note generali dell’Appendice I dell’AAP nel modo seguente:
+
+- inserire all’allegato 2, dopo il punto 2 dell’«Elenco degli enti», il nuovo punto seguente:
+- «3. Le autorità e gli organismi pubblici a livello di distretti e di comuni».
+
+<sup>2.</sup> La Svizzera notificherà questo emendamento al Segretariato dell’OMC entro un mese a decorrere dalla data di entrata in vigore del presente Accordo.
+
+# Capitolo II Appalti aggiudicati da operatori di servizi di telecomunicazione, da operatori ferroviari e da alcune società di servizi al pubblico
+
+###### Art. 3 Obiettivi, definizioni e portata
+
+<sup>1.</sup> Il presente Accordo intende assicurare ai fornitori e ai prestatori di servizi delle due parti, in modo trasparente e scevro da qualsiasi discriminazione, un accesso reciproco agli appalti di prodotti e servizi, compresi i servizi di costruzione, aggiudicati dagli operatori di servizi di telecomunicazione, dagli operatori ferroviari e dagli enti che esercitano la propria attività nel campo delle energie diverse da quella elettrica e dagli enti privati che assicurano un servizio al pubblico delle due parti.
+
+<sup>2.</sup>
+
+Ai fini del presente capitolo s’intendono per:
+
+- (a) «operatori di servizi di telecomunicazione» (nel seguito denominati «OT») gli enti che mettono a disposizione o gestiscono reti pubbliche di telecomunicazioni o che forniscono uno o più servizi pubblici di telecomunicazione in quanto poteri pubblici o imprese pubbliche, oppure che beneficiano di diritti esclusivi o speciali attribuiti per l’esercizio di questa attività dalla competente autorità di una delle parti;
+- (b) «rete pubblica di telecomunicazioni» l’infrastruttura di telecomunicazioni accessibile al pubblico che permette il trasporto di segnali tra punti terminali definiti della rete stessa mediante fili, onde hertziane, mezzi ottici od altri mezzi elettromagnetici;
+- (c) «servizi pubblici di telecomunicazioni» i servizi che consistono in tutto o in parte nella trasmissione e nell’instradamento di segnali sulla rete pubblica di telecomunicazioni mediante procedimenti di telecomunicazione, ad eccezione della radiodiffusione e della televisione;
+- (d) «operatori ferroviari» (qui di seguito denominati OF) gli enti che sono poteri pubblici o imprese pubbliche, oppure che beneficiano di diritti esclusivi o speciali loro attribuiti ai fini dell’esercizio di questa attività dalla competente autorità di una delle parti, tra le cui attività rientra la gestione di reti destinate a fornire un servizio pubblico nel campo dei trasporti per ferrovia;
+- (e)
+  «enti che esercitano la propria attività nel campo delle energie diverse da quella elettrica» gli enti che sono poteri pubblici o imprese pubbliche, oppure che beneficiano di diritti esclusivi o speciali loro attribuiti ai fini dell’esercizio di questa attività dalla competente autorità di una delle parti, tra le cui attività rientrano una o più di quelle citate ai punti (i) e (ii) qui di seguito:
+  - (i) la messa a disposizione o la gestione di reti fisse destinate a fornire un servizio al pubblico nel campo della produzione, del trasporto o della distribuzione di gas o di calore o l’approvvigionamento di queste reti in gas o calore,
+  - (ii) lo sfruttamento di un’area geografica per la prospezione o l’estrazione di petrolio, gas, carbone o altri combustibili solidi;
+- (f)
+  «enti privati che forniscono un servizio al pubblico» gli enti che, pur esulando dall’ambito dell’AAP, beneficiano di diritti esclusivi o speciali loro attribuiti ai fini dell’esercizio di questa attività dalla competente autorità di una delle parti, tra le cui attività rientrino una o più di quelle citate ai punti da (i) a (v) qui di seguito:
+  - (i) la messa a disposizione o la gestione di reti fisse destinate a fornire un servizio al pubblico nel campo della produzione, del trasporto o della distribuzione d’acqua potabile o l’approvvigionamento di queste reti in acqua potabile,
+  - (ii) la messa a disposizione o la gestione di reti fisse destinate a fornire un servizio al pubblico nel campo della produzione, del trasporto o della distribuzione di energia elettrica o l’approvvigionamento di queste reti in energia elettrica,
+  - (iii) la messa a disposizione dei vettori aerei di aeroporti o di altri terminali di trasporto,
+  - (iv) la messa a disposizione dei vettori marittimi o fluviali di porti marittimi o interni o di altri terminali di trasporto,
+  - (v) l’utilizzazione di reti destinate a fornire un servizio al pubblico nel campo del trasporto urbano su rotaia, dei sistemi automatici, delle tramvie, delle filovie, delle linee d’autobus o delle funivie.
+
+<sup>3.</sup> Il presente Accordo si applica alle leggi, ai regolamenti e alle pratiche riguardanti gli appalti aggiudicati dagli OT e dagli OF delle parti, dagli enti che esercitano la propria attività nel campo delle energie diverse da quella elettrica e da altri enti privati che assicurano un servizio al pubblico (qui di seguito denominati «enti interessati») quali sono definiti nel presente articolo e specificati negli allegati da I a IV, sia all’aggiudicazione di qualsiasi appalto da parte di detti enti interessati.
+
+<sup>4.</sup>
+
+Gli articoli 4 e 5 si applicano agli appalti o alle serie di appalti il cui valore stimato, IVA esclusa, è uguale o superiore a:
+
+- (a)
+  nel caso di appalti aggiudicati dagli OT:
+  - (i) 600 000 EURO o il loro equivalente in DSP per i fornitori e i servizi;
+  - (ii) 5 000 000 EURO o il loro equivalente in DSP per i lavori;
+- (b)
+  nel caso di appalti aggiudicati dagli OF e dagli enti che esercitano la propria attività nel campo delle energie diverse da quella elettrica:
+  - (i) 400 000 EURO o il loro equivalente in DSP per le forniture e i servizi;
+  - (ii) 5 000 000 EURO o il loro equivalente in DSP per i lavori;
+- (c)
+  nel caso di appalti aggiudicati da enti privati che assicurano un servizio al pubblico:
+  - (i) 400 000 DSP o il loro equivalente in EURO per le forniture e i servizi;
+  - (ii) 5 000 000 DSP o il loro equivalente in EURO per i lavori.
+- La conversione degli EURO in DSP viene effettuata secondo le procedure previste nell’Accordo sugli appalti pubblici (AAP).
+
+<sup>5.</sup> Il presente capitolo non si applica agli appalti aggiudicati dagli OT per i loro acquisti che abbiano lo scopo esclusivo di permettere loro di assicurare uno o più servizi di telecomunicazione quando altri enti siano liberi di offrire gli stessi servizi nella stessa area geografica a condizioni sostanzialmente identiche. Ogni parte informa l’altra quanto più rapidamente possibile in merito a tali appalti. Tale disposizione si applicherà alle stesse condizioni anche agli appalti aggiudicati dagli OF, dagli enti che operano nel campo delle energie diverse da quella elettrica e dagli enti privati che assicurano un servizio al pubblico non appena questi settori saranno stati liberalizzati.
+
+<sup>6.</sup> Per ciò che riguarda i servizi, compresi quelli di costruzione, il presente Accordo si applica a quelli enumerati agli allegati VI e VII del presente Accordo.
+
+<sup>7.</sup> Il presente Accordo non si applica agli enti interessati quando questi soddisfano le condizioni enunciate per la Comunità agli art. 2 par. 4, art. 2 par. 5, art. 3, art. 6 par. 1, art. 7 par. 1, art. 9 par. 1, art. 10, art. 11, art. 12 e art. 13 par. 1 della direttiva 93/38, quale modificata da ultimo dalla direttiva 98/4 del 16 febbraio 1998 (GU L 101 del 4 aprile 1998, pag. 1) e per la Svizzera negli allegati VI e VIII.
+
+Il presente Accordo non si applica neppure agli appalti stipulati dagli OF quando questi hanno per oggetto l’acquisto o la locazione di prodotti destinati a rifinanziare gli appalti di forniture aggiudicati conformemente alle regole del presente Accordo.
+
+###### Art. 4 Procedura di aggiudicazione degli appalti
+
+<sup>1.</sup>
+
+Le parti vigilano affinché le procedure e le pratiche di aggiudicazione degli appalti seguite dagli enti interessati siano conformi ai principi di non discriminazione, di trasparenza e di equità. Dette procedure e pratiche devono soddisfare almeno le seguenti condizioni:
+
+- (a) l’invito a presentare offerte avverrà mediante pubblicazione di un bando di gara d’appalto programmato, di un bando di progetto di gara o di un bando riguardante un sistema di qualificazione. Questi bandi, o una ricapitolazione dei loro principali elementi, vanno pubblicati in almeno una delle lingue ufficiali dell’AAP, a livello nazionale nel caso della Svizzera, da un lato, e a livello comunitario, dall’altro. Essi devono contenere tutte le informazioni necessarie sulla gara prevista, compresa se possibile la natura della procedura di aggiudicazione degli appalti che verrà seguita;
+- (b) i termini fissati devono essere tali da consentire ai fornitori od ai prestatori di servizi di preparare e presentare le loro offerte;
+- (c) la documentazione relativa al bando di gara conterrà tutte le informazioni, segnatamente le specifiche tecniche, nonché i criteri di selezione e di aggiudicazione degli appalti, di cui gli offerenti hanno bisogno per poter presentare offerte atte ad essere prese in considerazione. Fornitori e prestatori di servizi che ne facciano richiesta dovranno ottenere la relativa documentazione;
+- (d) i criteri di selezione devono essere non discriminatori. I sistemi di qualificazione applicati dagli enti interessati devono basarsi su criteri non discriminatori predefiniti, e chi ne faccia richiesta andrà informato circa modalità e condizioni di partecipazione a tale fase;
+- (e) il criterio di aggiudicazione degli appalti può essere quello dell’offerta economicamente più vantaggiosa, il che implica criteri di valutazione particolari, come la data di consegna o di esecuzione, il rapporto costi/benefici, la qualità, il valore tecnico, il servizio post-vendita, le garanzie relative ai pezzi di ricambio, ai prezzi, ecc., ovvero quello dell’offerta con il prezzo più basso.
+
+<sup>2.</sup> Le parti vigilano affinché le specifiche tecniche fissate dagli enti interessati nella documentazione siano definite in funzione delle caratteristiche d’impiego del prodotto piuttosto che della sua concezione o delle sue caratteristiche descrittive. Tali specifiche devono basarsi su norme internazionali o, in mancanza di queste, su regole tecniche nazionali, norme nazionali riconosciute o norme e regolamenti costruttivi riconosciuti. E’ vietato adottare od applicare qualsiasi specifica tecnica che abbia per oggetto o per effetto di ostacolare senza valide ragioni l’acquisto, da parte dell’ente interessato di una delle parti, di beni o servizi provenienti dalla controparte e di ostacolare gli scambi di tali beni o servizi tra le parti.
+
+###### Art. 5 Procedure di contestazione
+
+<sup>1.</sup> Le parti devono definire procedure non discriminatorie, rapide, trasparenti ed efficaci che permettano a fornitori e prestatori di servizi di contestare presunte violazioni dell’Accordo commesse nel quadro dell’aggiudicazione degli appalti in cui essi hanno o hanno avuto un interesse. Sono applicabili le procedure di contestazione definite nell’allegato V.
+
+<sup>2.</sup> Le parti devono vigilare affinché i rispettivi enti interessati conservino per almeno tre anni tutti i documenti relativi alle procedure d’aggiudicazione degli appalti indicati nel presente capitolo.
+
+<sup>3.</sup> Le parti devono vigilare affinché le decisioni adottate dagli organi responsabili delle procedure di contestazione siano debitamente eseguite.
+
+# Capitolo III Disposizioni generali e finali
+
+###### Art. 6 Non discriminazione
+
+<sup>1.</sup>
+
+Le parti vigilano affinché nelle procedure e pratiche di aggiudicazione degli appalti al di sopra dei valori soglia fissati all’articolo 3, paragrafo 4 gli enti interessati stabiliti sul loro territorio:
+
+- (a) non accordino a prodotti, servizi, fornitori e prestatori di servizi della controparte un trattamento meno favorevole rispetto a quello accordato
+  - (i) ai prodotti, servizi, fornitori e prestatori di servizi nazionali, ovvero
+  - (ii) ai prodotti, servizi, fornitori e prestatori di servizi di paesi terzi;
+- (b) non accordino ad un fornitore o prestatore di servizi stabilito sul territorio nazionale un trattamento meno favorevole di quello accordato ad un altro fornitore o prestatore di servizi stabilito sul territorio nazionale, in funzione del grado in cui persone fisiche o giuridiche della controparte lo controllano o ne partecipano al capitale;
+- (c) non attuino una discriminazione nei confronti dei fornitori o dei prestatori di servizi stabiliti sul territorio nazionale a causa del fatto che il prodotto o servizio fornito è originario della controparte;
+- (d) non esigano compensazioni ("offsets") al momento della qualifica e della selezione di prodotti, servizi, fornitori e prestatori di servizi, né al momento della valutazione delle offerte e dell’aggiudicazione degli appalti.
+
+<sup>2.</sup> Le parti si impegnano a non imporre in alcun modo all’autorità competente od agli enti interessati un comportamento direttamente o indirettamente discriminatorio. Un elenco che illustra i settori atti a prestarsi a siffatte discriminazioni figura all’allegato X.
+
+<sup>3.</sup> Per ciò che riguarda le procedure e le pratiche di aggiudicazione degli appalti al di sotto dei valori soglia fissati nell’articolo 3, paragrafo 4 le parti s’impegnano ad incoraggiare i rispettivi enti interessati a trattare i fornitori e i prestatori di servizi della controparte conformemente alle disposizioni del paragrafo 1. Le parti convengono che entro cinque giorni dall’entrata in vigore del presente Accordo si proceda a valutare il funzionamento di questa disposizione alla luce delle esperienze compiute nelle reciproche relazioni. A tal fine il Comitato misto elaborerà elenchi che riflettano le situazioni in cui trova applicazione il principio enunciato nel presente articolo 6.
+
+<sup>4.</sup> I principi enunciati al paragrafo 1 (in particolare al punto (a) (i)) ed ai paragrafi 2 e 3 non pregiudicano i provvedimenti resi necessari dal processo d’integrazione proprio della CE e dalla realizzazione e del funzionamento del mercato interno, nonché dallo sviluppo del mercato interno svizzero. Parimenti questi principi, in particolare quelli enunciati al punto (a) (ii), non pregiudicano il trattamento preferenziale accordato in forza d’accordi esistenti o futuri d’integrazione economica regionale. L’applicazione di questa disposizione non deve tuttavia mettere in pericolo le basi operative del presente Accordo. I provvedimenti cui può applicarsi questo paragrafo sono enumerati all’allegato IX ed ogni parte potrà notificarne altri che ne soddisfino le prescrizioni. Ciascuna delle parti ha la facoltà di richiedere che nell’ambito del Comitato misto si svolgano consultazioni specificamente finalizzate a garantire il buon funzionamento del presente Accordo.
+
+###### Art. 7 Scambio d’informazioni
+
+<sup>1.</sup> Se ed in quanto richiesto dalla corretta applicazione del capitolo II le parti s’informano reciprocamente delle modifiche previste nelle loro legislazioni pertinenti che rientrino o possano rientrare nel campo d’applicazione del presente Accordo (proposte di direttive, progetti di legge e di ordinanze e progetti di modifica del Concordato intercantonale).
+
+<sup>2.</sup> Ogni parte informa l’altra di qualsiasi problema relativo all’interpretazione e all’applicazione del presente Accordo.
+
+<sup>3.</sup> Le parti si comunicano reciprocamente i nomi e gli indirizzi dei «punti di contatto» incaricati di fornire informazioni sulle regole di diritto che rientrano nel campo d’applicazione del presente Accordo e dell’AAP, anche a livello locale.
+
+###### Art. 8 Autorità di vigilanza
+
+<sup>1.</sup> In ognuna delle parti l’attuazione del presente Accordo è soggetta alla vigilanza di un’autorità indipendente. Quest’ultima è competente per ricevere reclami o ricorsi circa l’applicazione del presente Accordo. Essa agirà in modo rapido ed efficace.
+
+<sup>2.</sup> Entro due anni dall’entrata in vigore del presente Accordo tale autorità avrà anche la competenza per avviare una procedura o intentare azioni amministrative o giudiziarie nei confronti degli enti interessati in caso di violazione del presente Accordo nel quadro della procedura di aggiudicazione di un appalto.
+
+###### Art. 9 Provvedimenti urgenti
+
+<sup>1.</sup> Allorché una parte ritenga che l’altra non abbia rispettato gli obblighi che le incombono in forza del presente Accordo o che una disposizione legislativa o regolamentare o una pratica della controparte riduca o minacci di ridurre in modo sostanziale i vantaggi che essa trae dal presente Accordo, qualora le parti non possano rapidamente accordarsi per risolvere il contenzioso mediante una compensazione adeguata od in qualche altro modo la parte lesa può, senza pregiudizio degli altri diritti ed obblighi che le derivano dal diritto internazionale, sospendere parzialmente, od all’occorrenza anche totalmente, l’applicazione del presente Accordo, provvedendo a darne immediata notifica all’altra parte. La parte lesa può anche rescindere l’Accordo conformemente all’articolo 18, paragrafo 3.
+
+<sup>2.</sup> Portata e durata di tali provvedimenti dovranno essere limitate a quanto necessario per risolvere la situazione ed assicurare all’occorrenza un giusto equilibro tra i diritti e gli obblighi che derivano dal presente Accordo.
+
+###### Art. 10 Composizione delle controversie
+
+Ogni parte contraente può sottoporre qualsiasi contenzioso pertinente all’interpretazione e all’applicazione del presente Accordo al Comitato misto, il quale cerca di risolvere il contenzioso. Al Comitato misto andrà fornito ogni elemento d’informazione utile a permettere l’esame approfondito della situazione, nell’intento di arrivare ad una soluzione accettabile. A tal fine il Comitato misto dovrà esaminare ogni possibilità di preservare il buon funzionamento del presente Accordo.
+
+###### Art. 11 Comitato misto
+
+<sup>1.</sup> Viene istituito un Comitato misto, responsabile della gestione e della corretta applicazione del presente Accordo. A tal fine esso procede a scambi di pareri ed informazioni e costituisce la sede delle consultazioni tra le parti.
+
+<sup>2.</sup> Il Comitato misto è costituito da rappresentanti delle parti e si pronuncia di comune Accordo. Esso fissa il proprio regolamento interno e può costituire gruppi di lavoro incaricati di coadiuvarlo nello svolgimento del suo compito.
+
+<sup>3.</sup> Al fine di assicurare il corretto funzionamento del presente Accordo il Comitato misto si riunisce almeno una volta all’anno su richiesta di una delle parti.
+
+<sup>4.</sup> Il Comitato misto esamina periodicamente gli allegati del presente Accordo. Su richiesta di una delle parti esso può apportarvi modifiche.
+
+###### Art. 12 Tecnologie dell’informazione
+
+<sup>1.</sup> Le parti cooperano per garantire che le informazioni relative agli appalti che figurano nelle rispettive banche dati, segnatamente bandi di gara e fascicoli di gara, siano compatibili in termini di qualità e di accessibilità. Esse cooperano anche per garantire che le informazioni scambiate per via elettronica tra gli interessati a scopi pertinenti agli appalti pubblici siano compatibili in termini di qualità e di accessibilità.
+
+<sup>2.</sup> Tenendo nel debito conto i problemi d’interoperabilità e d’interconnessione le parti, dopo aver convenuto che le informazioni di cui al paragrafo 1 sono comparabili, adottano le misure richieste per dare a fornitori e prestatori di servizi della controparte accesso alle informazioni relative agli appalti, e segnatamente ai bandi di gara, che figurano nelle rispettive banche dati. Ogni parte darà ai fornitori e ai prestatori di servizi della controparte accesso ai suoi sistemi elettronici di aggiudicazione degli appalti, e segnatamente ai suoi sistemi elettronici relativi ai bandi di gara. Le parti si conformano per altro verso alle disposizioni dell’articolo XXIV, paragrafo 8 dell’AAP.
+
+###### Art. 13 Attuazione
+
+<sup>1.</sup> Le parti adottano ogni provvedimento generale o particolare atto a garantire l’esecuzione degli obblighi del presente Accordo.
+
+<sup>2.</sup> Esse si astengono da qualsiasi provvedimento potenzialmente pregiudizievole alla realizzazione degli obiettivi del presente Accordo.
+
+###### Art. 14 Revisione
+
+Allo scopo di migliorare all’occorrenza l’applicazione del presente Accordo le parti ne riesaminano il funzionamento entro tre anni a decorrere dalla data della sua entrata in vigore.
+
+###### Art. 15 Relazione con gli accordi OMC
+
+Il presente Accordo non influisce sui diritti e sugli obblighi che derivano alle parti dagli accordi che esse hanno concluso nel quadro dell’OMC.
+
+###### Art. 16 Ambito territoriale di applicazione
+
+Il presente Accordo si applica da un lato ai territori in cui è applicabile il Trattato che istituisce la Comunità europea, alle condizioni previste in tale trattato, e dall’altro al territorio della Svizzera.
+
+###### Art. 17 Allegati
 
 Gli allegati del presente Accordo ne costituiscono parte integrante.
-Art. 18
 
-Entrata in vigore e durata
+###### Art. 18 Entrata in vigore e durata
 
-1. Il presente Accordo sarà ratificato o approvato dalle parti secondo le procedure
-che sono ad esse proprie. Esso entrerà in vigore il primo giorno del secondo mese
-successivo all’ultima notifica del deposito degli strumenti di ratifica o di approvazione dei sette accordi seguenti:
-–
+<sup>1.</sup>
 
-Accordo tra la Confederazione Svizzera e la Comunità europea su alcuni
-aspetti relativi agli appalti pubblici
+Il presente Accordo sarà ratificato o approvato dalle parti secondo le procedure che sono ad esse proprie. Esso entrerà in vigore il primo giorno del secondo mese successivo all’ultima notifica del deposito degli strumenti di ratifica o di approvazione dei sette accordi seguenti:
 
-9
+- – Accordo tra la Confederazione Svizzera e la Comunità europea su alcuni aspetti relativi agli appalti pubblici
+- – Accordo sulla libera circolazione delle persone[^4],
+- – Accordo sul trasporto aereo[^5],
+- – Accordo sul trasporto di merci e di passeggeri su strada e per ferrovia[^6],
+- – Accordo sul commercio di prodotti agricoli[^7],
+- – Accordo sul reciproco riconoscimento in materia di valutazione della conformità[^8],
+- – Accordo sulla cooperazione scientifica e tecnologica[^9].
 
-0.172.052.68
+<sup>2.</sup> Il presente Accordo è concluso per un periodo iniziale di sette anni. Esso è rinnovato per una durata indeterminata, a meno che la Comunità o la Svizzera non notifichi alla controparte la propria volontà contraria prima della scadenza del periodo iniziale. Alla notifica si applicano le disposizioni del paragrafo 4.
 
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
+<sup>3.</sup> La Comunità o la Svizzera possono denunciare il presente Accordo notificando la propria decisione all’altra parte. Alla notifica si applicano le disposizioni del paragrafo 4.
 
-–
+<sup>4.</sup> I sette accordi di cui al paragrafo 1 cessano di essere applicabili sei mesi dopo il ricevimento della notifica relativa al mancato rinnovo di cui al paragrafo 2, o alla denuncia al cui al paragrafo 3.
 
-Accordo sulla libera circolazione delle persone4,
+Fatto a Lussemburgo, addì ventun giugno millenovecentonovantanove. Il presente Accordo è redatto, in duplice copia, in lingua danese, finlandese, francese, greca, inglese, italiana, olandese, portoghese, spagnola, svedese e tedesca; ognuno di questi testi fa ugualmente fede.
 
-–
-
-Accordo sul trasporto aereo5,
-
-–
-
-Accordo sul trasporto di merci e di passeggeri su strada e per ferrovia6,
-
-–
-
-Accordo sul commercio di prodotti agricoli7,
-
-–
-
-Accordo sul reciproco riconoscimento in materia di valutazione della conformità8,
-
-–
-
-Accordo sulla cooperazione scientifica e tecnologica9.
-
-2. Il presente Accordo è concluso per un periodo iniziale di sette anni. Esso è rinnovato per una durata indeterminata, a meno che la Comunità o la Svizzera non notifichi alla controparte la propria volontà contraria prima della scadenza del periodo
-iniziale. Alla notifica si applicano le disposizioni del paragrafo 4.
-3. La Comunità o la Svizzera possono denunciare il presente Accordo notificando la
-propria decisione all’altra parte. Alla notifica si applicano le disposizioni del paragrafo 4.
-4. I sette accordi di cui al paragrafo 1 cessano di essere applicabili sei mesi dopo il
-ricevimento della notifica relativa al mancato rinnovo di cui al paragrafo 2, o alla
-denuncia al cui al paragrafo 3.
-Il presente Accordo è redatto, in duplice copia, in lingua danese, finlandese, francese, greca, inglese, italiana, olandese, portoghese, spagnola, svedese e tedesca; ognuno di questi testi fa ugualmente fede.
-
-Fatto a Lussemburgo, addì ventun giugno millenovecentonovantanove.
-
-Per la Confederazione svizzera
-
-Per le Comunità europee
-
-Pascal Couchepin
-Joseph Deiss
-
-Joschka Fischer
-Hans van den Broek
-
-1519
-
-4
-5
-6
-7
-8
-9
-
-10
-
-RS 0.142.112.681
-RS 0.748.127.192.68
-RS 0.740.72
-RS 0.916.026.81
-RS 0.946.526.81
-RS 0.420.513.1
-
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
-
-0.172.052.68
+| Per la Confederazione svizzera Pascal Couchepin<br>Joseph Deiss | Per le Comunità europee Joschka Fischer<br>Hans van den Broek |
+|---|---|
 
 Allegato I
+
 (di cui all’art. 3 par. 1 e 2 da a) a c) e 5 dell’Accordo)
 
-Operatori di servizi di telecomunicazione interessati
-Allegato I A - Comunità
-Belgio
-Danimarca
-Germania
-Grecia
-Spagna
-Francia
-Irlanda
-Italia
-Lussemburgo
-Paesi Bassi
-Austria
-Portogallo
-Finlandia
-Svezia
-Regno Unito
+# Operatori di servizi di telecomunicazione interessati
 
-Belgacom.
-Tele Danmark A/S e consociate.
-Deutsche Bundespost Telekom.
-OTE/Hellenic Telecom Organisation.
-Telefónica de España S.A.
-France Telecom.
-Telecom Eireann.
-Telecom Italia
-Administration des postes et télécommunications.
-Koninklijke PTT Nederland NV e consociate, tranne PTT Post BV.
-Österreichische Post und Telekommunikation (PTT).
-Portugal Telecom e consociate.
-Soneta.
-Telia.
-British Telecommunications; (BT)
-City of Kingston upon Hull.
+Allegato I A
 
-L’Accordo copre questi operatori di servizi di telecomunicazione dato che essi
-rientrano nel campo d’applicazione della direttiva 93/38, modificata da ultimo dalla
-direttiva 98/4 del 16 febbraio 1998 (GU L 101 del 4 aprile 1998, pag. 1).
-Allegato I B - Svizzera
-Indicazione degli enti che esercitano un’attività nel campo delle telecomunicazioni a
-termini dell’articolo 3, paragrafi 1 e 2 a) - c) dell’Accordo
-Enti che forniscono un servizio pubblico di telecomunicazioni in forza di una concessione a norma dell’articolo 66, capoverso 1 della legge federale del 30 aprile
-1997 sulle comunicazioni10.
+- Unione
+
+Gli operatori di telecomunicazione non rientrano più nell’ambito di applicazione dell’Accordo.
+
+Allegato I B
+
+- Svizzera
+
+Indicazione degli enti che esercitano un’attività nel campo delle telecomunicazioni a termini dell’articolo 3, paragrafi 1 e 2 a) - c) dell’Accordo
+
+Enti che forniscono un servizio pubblico di telecomunicazioni in forza di una concessione a norma dell’articolo 66, capoverso 1 della legge federale del 30 aprile 1997 sulle comunicazioni*[^10]*.
+
 Ad esempio: Swisscom.
 
-10
-
-RS 784.10
-
-11
-
-0.172.052.68
-
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
-
 Allegato II
+
 (di cui all’art. 3 par. 1 e 2 d) e 5 dell’Accordo)
 
-Operatori ferroviari interessati
-Allegato II A - Comunità
+# Operatori ferroviari interessati
+
+Allegato II A
+
+– Unione
+
 Belgio
 
-Société nationale des chemins de fer belges / Nationale Maatschappij der Belgische Spoorwegen.
+- – SNCB Holding/NMBS Holding
+- – Société nationale des Chemins de fer belges//Nationale Maatschappij der Belgische Spoorwegen
+- – Infrabel
+
+Bulgaria
+
+- – Национална компания «Железопътна инфраструктура»
+- – «Български държавни железници» ЕАД
+- – «БДЖ – Пътнически превози» ЕООД
+- – «БДЖ – Тягов подвижен състав (Локомотиви)» ЕООД
+- – «БДЖ – Товарни превози» ЕООД
+- – «Българска Железопътна Компания» АД
+- – «Булмаркет – ДМ» ООД
+
+Repubblica ceca
+
+Tutti gli enti aggiudicatori che forniscono servizi ferroviari ai sensi della definizione di cui alla sezione 4, paragrafo 1, lettera f), della legge n. 137/2006 sugli appalti pubblici, e successive modificazioni
+
+Ad esempio:
+
+- – ČD Cargo, a.s.
+- – České dráhy, a.s.
+- – Správa železniční dopravní cesty, státní organizace
 
 Danimarca
 
-Danske Statsbaner (DSB);
-enti gestiti/istituiti a norma della lov nr. 295 af 6. Juni 1984 om privatbanerne, jf. lov nr. 245 af 6. August 1977.
+- – DSB
+- – DSB S-tog A/S
+- – Metroselskabet I/S
 
 Germania
 
-Deutsche Bundesbahn;
-altri enti che forniscono servizi ferroviari al pubblico a norma del
-paragrafo 2, ultimo comma dell’Allgemeines Eisenbahngesetz vom
-29 März 1951.
+- – Deutsche Bahn AG.
+- – Altri enti che forniscono servizi ferroviari pubblici ai sensi dell’articolo 2, paragrafo 1, della Allgemeine Eisenbahngesetz del 27 dicembre 1993, modificata da ultimo il 26 febbraio 2008
 
-Grecia
+Estonia
 
-Ente delle ferrovie greche (OSE)/Οργανισµος
-Σιδηροδροµων Ελλαδος (ΟΣΕ).
-
-Spagna
-
-Red Nacional de los Ferrocarriles Españoles (RENFE);
-Ferrocarriles de Vía Estrecha (FEVE);
-Ferrocarrils de la Generalitat de Catalunya (FGC);
-Eusko Trenbideak (Bilbao);
-Ferrocarriles de la Generalitat Valenciana (FGV).
-
-Francia
-
-Société nationale des chémins de fer français e altre reti ferroviarie
-aperte al pubblico, di cui alla legge relativa ai trasporti interni del
-30 dicembre 1982, titolo II del 1° capitolo del trasporto ferroviario.
+- – Enti che operano ai sensi dell’articolo 10, paragrafo 3, della legge sugli appalti pubblici (RT I 21.2.2007, 15, 76) e dell’articolo 14 delle legge sulla concorrenza (RT I 2001, 56.332)
+- – AS Eesti Raudtee
+- – AS Elektriraudtee
 
 Irlanda
 
-Iarnrod Éireann (Irish Rail).
+- – Iarnród Éireann [Irish Rail]
+- – Railway Procurement Agency
+
+Grecia
+
+- – Ente delle ferrovie greche (OSE)/«Oργανισμός Σιδηροδρόμων Ελλάδος Α.Ε.» («Ο.Σ.Ε. Α.Ε.»), in conformità alla legge n. 2671/98
+- – «ΕΡΓΟΣΕ Α.Ε.» in conformità della legge n. 2366/95
+
+Spagna
+
+- – Ente público Administración de Infraestructuras Ferroviarias (ADIF)
+- – Red Nacional de los Ferrocarriles Españoles (RENFE)
+- – Ferrocarriles de Vía Estrecha (FEVE)
+- – Ferrocarrils de la Generalitat de Catalunya (FGC)
+- – Eusko Trenbideak (Bilbao)
+- – Ferrocarrils de la Generalitat Valenciana. (FGV)
+- – Serveis Ferroviaris de Mallorca (Ferrocarriles de Mallorca)
+- – Ferrocarril de Soller
+- – Funicular de Bulnes
+
+Francia
+
+- – Société nationale des chemins de fer français e altre reti ferroviarie aperte al pubblico, di cui alla Loi d’orientation des transports intérieurs n. 82-1153 del 30 dicembre 1982, titolo II, capo 1
+- – Réseau ferré de France, ente pubblico istituito dalla legge n. 97-135 del 13 febbraio 1997
 
 Italia
 
-Ferrovie dello Stato;
-enti che forniscono servizi ferroviari al pubblico, gestiti in base ad
-una concessione a norma dell’articolo 10 del Regio Decreto n. 1447,
-del 9 maggio 1912, che approva il Testo unico delle disposizioni di
-legge per le ferrovie concesse all’industria privata, le tramvie a trazione meccanica e gli automobili;
-enti gestiti in base ad une concessione accordata dello stato a norma
-dei legge speziale; vedi Titolo XI; Capo II; Sezione Ia del Regio Decreto 9 maggio 1912, n. 1447, che approva il testo unico delle disposizioni di legge per le ferrovie concesse all’industria privata; le
-tramvie a trazione meccanica e gli automobili;
-enti che forniscono servizi ferroviari al pubblico, gestiti in base ad
-una concessione a norma dell’articolo 4 della Legge n. 410, del
-14 giugno 1949, - Concorso dello Stato per la riattivazione dei
-pubblici servizi di trasporto in concessione;
+- – Ferrovie dello Stato S. p. A., comprese le società partecipate
+- – Enti, società e imprese che forniscono servizi ferroviari in base ad una concessione rilasciata ai sensi dell’art. 10 del regio decreto 9 maggio 1912, n. 1447, che approva il testo unico delle disposizioni di legge per le ferrovie concesse all’industria privata, le tramvie a trazione meccanica e gli automobili
+- – Enti, società e imprese che forniscono servizi ferroviari in base a concessione rilasciata a norma dell’articolo 4 della legge 4 giugno 1949, n. 410 – Concorso dello Stato per la riattivazione dei pubblici servizi di trasporto in concessione
+- – Enti, società e imprese o autorità locali che forniscono servizi ferroviari in base a concessione rilasciata a norma dell’articolo 14 della legge 2 agosto 1952, n. 1221 – Provvedimenti per l’esercizio ed il potenziamento di ferrovie e di altre linee di trasporto in regime di concessione
+- – Enti, società e imprese che forniscono servizi di trasporto al pubblico ai sensi degli articoli 8 e 9 del decreto legislativo 19 novembre 1997, n. 422 – Conferimento alle regioni ed agli enti locali di funzioni e compiti in materia di trasporto pubblico locale, a norma dell’articolo 4, comma 4, della legge 15 marzo 1997, n. 9, modificato dal decreto legislativo 20 settembre 1999, n. 400 e dall’articolo 45 della legge 1° agosto 2002, n. 166
 
-12
+Cipro
 
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
+Lettonia
 
-0.172.052.68
+- – Valsts akciju sabiedrība «Latvijas dzelzceļš» ed altre società che forniscono servizi ferroviari e effettuano acquisti in conformità della legge «Par iepirkumu sabiedrisko pakalpojumu sniedzēju vajadzībām»
+- – Valsts akciju sabiedrība «Vaiņodes dzelzceļš»
 
-enti o autorità locali che forniscono servizi ferroviari al pubblico in
-base ad una concessione a norma dell’articolo 14 de la Legge
-n. 1221, del 2 agosto 1952 – Provvedimenti per l’esercizio ed il potenziamento di ferrovie e di altre linee di trasporto in regime di
-concessione.
-Lussemburgo Chemins de fer luxemburgeois (CFL).
+Lituania
+
+- – Akcinė bendrovė «Pasažieru vilciens»
+- – Altri enti conformemente all’articolo 70, paragrafi 1 e 2, della legge sugli appalti pubblici della Repubblica di Lituania (Gazzetta ufficiale n. 84-2000, 1996; n. 4-102, 2006) e che operano nel settore dei servizi ferroviari ai sensi del codice del trasporto ferroviario della Repubblica di Lituania (Gazzetta ufficiale n. 72-2489, 2004)
+
+Lussemburgo
+
+- – Chemins de fer luxembourgeois (CFL)
+
+Ungheria
+
+- – Enti che forniscono servizi di trasporto ferroviario al pubblico ai sensi degli articoli 162–163 della 2003. évi CXXIX. törvény a közbeszerzésekről e della 2005. évi CLXXXIII. törvény a vasúti közlekedésről e sulla base di un’autorizzazione ai sensi del 45/2006. VII 11.) GKM rendelet a vasúti társaságok működésének engedélyezéséről
+
+Per esempio:
+
+- – Magyar Államvasutak (MÁV)
+
+Malta
+
 Paesi Bassi
 
-Nederlandse Spoorwegen NV.
+Enti aggiudicatori nel settore dei servizi ferroviari. Per esempio:
+
+- – Nederlandse Spoorwegen
+- – ProRail
 
 Austria
 
-Enti che forniscono servizi ferroviari al pubblico a norma della Eisenbahngesetz 1957 (BGBl. Nr. 60/1957).
+- – Österreichische Bundesbahn
+- – Schieneninfrastrukturfinanzierungs-Gesellschaft mbH
+- – Enti autorizzati alla fornitura di servizi di trasporto ai sensi della *Eisenb**a**hn**gesetz, BGBl*. n. 60/1957, e successive modificazioni
+
+Polonia
+
+Enti che forniscono servizi di trasporto ferroviario che operano sulla base dell’ustawa o komercjalizacji, restrukturyzacji i prywatyzacji przedsiębiorstwa państwowego «Polskie Koleje Państwowe» z dnia 8 września 2000 r., fra cui:
+
+- – PKP Intercity Sp, z o.o.
+- – PKP Przewozy Regionalne Sp. z o.o.
+- – PKP Polskie Linie Kolejowe S.A.
+- – «Koleje Mazowieckie – KM» Sp. z o.o.
+- – PKP Szybka Kolej Miejska w Trójmieście Sp. z ο.ο.
+- – PKP Warszawska Kolej Dojazdowa Sp. z o.o.
 
 Portogallo
 
-Caminhos de Ferro Portugueses.
+- – CP – Caminhos de Ferro de Portugal, E.P., ai sensi del Decreto-Lei n. 109/77 del 23 marzo 1977
+- – REFER, E.P., ai sensi del Decreto-Lei n. 104/97 del 29 aprile 1997
+- – RAVE, S.A, ai sensi del Decreto-Lei n. 323-H/2000, del 19 dicembre 2000
+- – Fertagus, S.A., ai sensi del Decreto-Lei n. 78/2005 del 13 aprile 2005
+- – Autorità pubbliche e imprese pubbliche che forniscono servizi di trasporto ferroviario ai sensi della Lei 10/90 del 17 marzo 1990
+- – Imprese private che forniscono servizi di trasporto ferroviario ai sensi della *Lei 10/90*, del 17 marzo 1990, allorché sono titolari di diritti speciali o esclusivi
+
+Romania
+
+- – Compania Naţională Căi Ferate – CFR
+- – Societatea Naţională de Transport Feroviar de Marfă «CFR – Marfă»
+- – Societatea Naţională de Transport Feroviar de Călători «CFR – Călători»
+
+Slovenia
+
+| Mat. št. | Naziv | Poštna Št. | Kraj |
+|---|---|---|---|
+| 5142733 | Slovenske železnice, d. o. o. | 1000 | Ljubljana |
+
+Slovacchia
+
+- – Enti che gestiscono ferrovie e funicolari e impianti connessi ai sensi della legge n. 258/1993, modificata dalle leggi n. 152/1997 e n. 259/2001
+- – Enti che sono vettori che forniscono trasporto ferroviario al pubblico ai sensi della legge n. 164/1996, modificata dalle leggi n. 58/1997, n. 260/2001, n. 416/2001 e n. 114/2004, e sulla base del decreto governativo n. 662 del 7 luglio 2004
+
+Per esempio:
+
+- – Železnice Slovenskej republiky, a.s.
+- – Železničná spoločnosť Slovensko, a.s.
 
 Finlandia
 
-Valtionrautatiet/Statsjärnvägarna
+- – VR-Yhtymä Oy/ VR-Group Ab/ VR Group Ltd.
 
 Svezia
 
-Enti pubblici che gestiscono servizi ferroviari in conformità alla
-Förordning (1988:1379) om statens spåranläggningar e della Lag
-(1990:1157) om järnvägssäkerhet;
-enti pubblici regionali e locali che assicurano le comunicazioni ferroviarie regionali o locali a norma della Lag (1978:438) om huvudmannaskap foer viss kollektiv persontrafik;
-enti privati che gestiscono servizi ferroviari in forza di un’autorizzazione concessa a norma della Förordning (1988:1379) om statens
-spaaranlaeggningar, se tali autorizzazioni sono conformi
-all’articolo 2, paragrafo 3 della direttiva.
+- – Enti pubblici che gestiscono servizi ferroviari in conformità della järnvägslagen (2004:519) e della järnvägsförordningen (2004:526)
+- – Enti pubblici regionali e locali che gestiscono trasporti ferroviari regionali o locali ai sensi della lagen (1997:734) om ansvar för viss kollektiv persontrafik
+- – Enti privati che effettuano servizi ferroviari in virtù di una autorizzazione concessa ai sensi del förordningen (1996:734) om statens spåranläggningar, se tali autorizzazioni sono conformi all’articolo 2, paragrafo 3, della direttiva 2004/17/CE
 
 Regno Unito
 
-British Railways Boards;
-Northern Ireland Railways.
+- – Network Rail plc
+- – Eurotunnel plc
+- – Northern Ireland Transport Holding Company
+- – Northern Ireland Railways Company Limited
+- – Fornitori di servizi ferroviari che operano sulla base di diritti speciali o esclusivi concessi dal ministero dei Trasporti o da altra autorità competente
 
-Allegato II B - Svizzera
+Allegato II B
+
+- Svizzera
+
 Indicazione degli enti che assicurano servizi ferroviari a termini dell’articolo 3, paragrafi 1 e 2 d) dell’Accordo
-Chemins de fer fédéraux (CFF)11
-Enti a termini dell’articolo 1, 2° comma e dell’articolo 2, capoverso 1, della legge
-federale del 20 dicembre 195712 sulle ferrovie, se ed in quanto essi forniscono al
-pubblico servizi ferroviari a scartamento normale e ridotto.13
+
+Chemins de fer fédéraux (CFF)[^11]
+
+Enti a termini dell’articolo 1, 2° comma e dell’articolo 2, capoverso 1, della legge federale del 20 dicembre 1957*[^12]* sulle ferrovie, se ed in quanto essi forniscono al pubblico servizi ferroviari a scartamento normale e ridotto.*[^13]*
+
 Ad esempio: BLS, MthB, Chemin de fer du Jura, RhB, FO, GFM.
 
-11
-12
-13
-
-Ad eccezione delle partecipazioni finanziarie e delle imprese che non operano
-direttamente nel settore dei trasporti.
-RS 742.101
-Ad eccezione delle partecipazioni finanziarie e delle imprese che non operano
-direttamente nel settore dei trasporti.
-
-13
-
-0.172.052.68
-
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
-
 Allegato III
+
 (di cui all’art. 3 par. 1 e 2 e) e 5 dell’Accordo)
 
-Enti che esercitano la propria attività nel settore dell’energia
-Allegato III A- Comunità
-a) Trasporto o distribuzione di gas o di calore
+# Enti che esercitano la propria attività nel settore dell’energia
+
+Allegato III A
+
+– Unione
+
+# a) Trasporto o distribuzione di gas o di calore
+
 Belgio
 
-Distrigaz SA, gestito a norma della legge del 20 luglio 1983;
-enti preposti al trasporto di gas a norma di un’autorizzazione o di
-una concessione in conformità della legge del 12 aprile 1965, modificata dalla legge del 28 luglio 1987;
-enti preposti alla distribuzione di gas e gestiti in conformità della
-legge relativa agli enti intercomunali del 22 dicembre 1986;
-autorità locali, o associazioni formate da tali autorità locali, incaricate della distribuzione del calore.
+- – Distrigaz
+- – Società comunali e intercomunali, per questa parte delle loro attività
+- – Fluxys
+
+Bulgaria
+
+Enti titolari di una licenza per la produzione o il trasporto di calore ai sensi dell’articolo 39, paragrafo 1, della Закона за енергетиката (обн., ДВ, бр.107/ 9.12.2003):
+
+- – АЕЦ Козлодуй – ЕАД
+- – Брикел – ЕАД
+- – «Бул Еко Енергия» ЕООД
+- – «ГЕРРАД» АД
+- – Девен АД
+- – ТЕЦ «Марица 3» – АД
+- – «Топлина електроенергия газ екология» ООД
+- – Топлофикация Бургас – ЕАД
+- – Топлофикация Варна – ЕАД
+- – Топлофикация Велико Търново – ЕАД
+- – Топлофикация Враца – ЕАД
+- – Топлофикация Габрово – ЕАД
+- – Топлофикация Казанлък – ЕАД
+- – Топлофикация Лозница – ЕАД
+- – Топлофикация Перник – ЕАД
+- – ЕВН България Топлофикация – Пловдив – ЕАД
+- – Топлофикация Плевен – ЕАД
+- – Топлофикация Правец – ЕАД
+- – Топлофикация Разград – ЕАД
+- – Топлофикация Русе – ЕАД
+- – Топлофикация Сливен – ЕАД
+- – Топлофикация София – ЕАД
+- – Топлофикация Шумен – ЕАД
+- – Топлофикация Ямбол – ЕАД
+
+Enti titolari di una licenza per il trasporto, la distribuzione, l’erogazione pubblica o la fornitura di gas ai sensi dell’articolo 39, paragrafo 1, della Закона за енергетиката (обн., ДВ, бр.107/ 9.12.2003):
+
+- – Булгаргаз ЕАД
+- – Булгартрансгаз ЕАД
+- – Балкангаз 2000 АД
+- – Бургасгаз ЕАД
+- – Варнагаз АД
+- – Велбъждгаз АД
+- – Газо-енергийно дружество-Елин Пелин ООД
+- – Газинженеринг ООД
+- – Газоснабдяване Асеновград АД
+- – Газоснабдяване Бургас ЕАД
+- – Газоснабдяване Враца ЕАД
+- – Газоснабдяване Нова Загора АД
+- – Газоснабдяване Нови Пазар АД
+- – Газоснабдяване Попово АД
+- – Газоснабдяване Първомай АД
+- – Газоснабдяване Разград АД
+- – Газоснабдяване Русе ЕАД
+- – Газоснабдяване Стара Загора ООД
+- – Добруджа газ АД
+- – Дунавгаз АД
+- – Каварна газ ООД
+- – Камено-газ ЕООД
+- – Кнежа газ ООД
+- – Кожухгаз АД
+- – Комекес АД
+- – Консорциум Варна Про Енерджи ООД
+- – Костинбродгаз ООД
+- – Ловечгаз 96 АД
+- – Монтанагаз АД
+- – Овергаз Инк. АД
+- – Павгаз АД
+- – Плевенгаз АД
+- – Правецгаз 1 АД
+- – Примагаз АД
+- – Промишлено газоснабдяване ООД
+- – Раховецгаз 96 АД
+- – Рилагаз АД
+- – Севлиевогаз-2000 АД
+- – Сигаз АД
+- – Ситигаз България АД
+- – Софиягаз ЕАД
+- – Трансгаз Енд Трейд АД
+- – Хебросгаз АД
+- – Централ газ АД
+- – Черноморска технологична компания АД
+- – Ямболгаз 92 АД
+
+Repubblica ceca
+
+Tutti gli enti aggiudicatori che forniscono servizi nel settore del gas e dell’energia termica secondo la definizione di cui all’articolo 4, paragrafo 1, lettere a) e b), della legge n. 137/2006 sugli appalti pubblici, e successive modificazioni
+
+Ad esempio:
+
+- – RWE Transgas Net, s.r.o.
+- – Pražská plynárenská, a.s.
+- – Severomoravská plynárenská, a.s.
+- – Plzeňská teplárenská, a.s.
+- – Pražská teplárenská a.s.
 
 Danimarca
 
-Dansk Olie og Naturgas A/S, gestita in base ad un diritto esclusivo
-concesso a norma del bekendtgoerelse nr. 869 af 18 juni 1979 om
-eneretsbevilling til indfoersel, forhandling, transport og oplagring af
-naturgas;
-enti gestiti a norma della lov nr. 249 af 7 juni 1972 om naturgasforsyning;
-enti preposti alla distribuzione di gas o di calore in base ad
-un’autorizzazione concessa a norma del capitolo IV della lov om
-varmeforsyning, jf lovbekendtgoerelse nr 330 af 29 juni 1983;
-enti preposti al trasporto di gas in base ad un’autorizzazione a norma
-del bekendtgoerelse nr 141 af 13 marts 1974 om roerledningsanlaeg
-paa dansk kontinentalsokkelomraade til transport af kulbrinter
-(installazione di pipelines per il trasporto d’idrocarburi sulla zona
-danese della piattaforma continentale).
+- – Enti di distribuzione del gas o di energia termica in base a un’autorizzazione ai sensi dell’articolo 4 della lov om varmeforsyning, cfr. il regolamento di consolidamento n. 347 del 17 luglio 2005
+- – Enti di trasporto di gas in virtù di una licenza concessa ai sensi dell’articolo 10 della lov om elforsyning, cfr. il regolamento di consolidamento n. 1116 dell’8 maggio 2006
+- – Enti di trasporto di gas in base a un’autorizzazione rilasciata ai sensi del bekendtgørelse nr. 361 om rørledningsanlaeg på dansk kontinentalsokkelområde til transport af kulbrinter del 25 aprile 2006
+- – Energinet Danmark o sue controllate al 100 % ai sensi della lov om Energinet Danmark § 2, stk., cfr. la legge n. 1387 del 20 dicembre 2004
 
 Germania
 
-Enti preposti al trasporto od alla distribuzione di gas a norma
-dell’art. 2, par. 2 della Gesetz zur Foerderung der Energiewirtschaft
-vom 13. Dezember 1935 (Energiewirtschaftsgesetz), modificata da
-ultimo dalla legge del 19 dicembre 1977;
-autorità locali, o associazioni formate da tali autorità locali, preposte
-alla distribuzione del calore.
+Enti locali, organismi di diritto pubblico o consorzi di organismi di diritto pubblico o di imprese pubbliche che forniscono energia ad altre imprese, gestiscono una rete di approvvigionamento energetico o hanno il potere di disporre di una rete di approvvigionamento energetico in virtù della proprietà, ai sensi dell’articolo 3, paragrafo 18, della Gesetz über die Elektrizitäts-und Gasversorgung (Energiewirtschaftsgesetz) del 24 aprile 1998, modificata da ultimo il 9 dicembre 2006
 
-Grecia
+Estonia
 
-DEP preposto al trasporto od alla distribuzione di gas in forza della
-decisione ministeriale 2583/1987 (Anathesi sti Dimosia Epicheirisi
-Petrelaioy armodiotiton schetikon me to fysiko serio) Systasi tis
-DEPA AE (Dimosia Epicheirisi Aerioy, Anonymos Etaireia);
-azienda municipale del gas di Atene SA (DEFA), preposta al trasporto od alla distribuzione di gas.
-
-Spagna
-
-Enti gestiti a norma della Ley no 10 de 15 de junio de 1987.
-
-14
-
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
-
-Francia
-
-0.172.052.68
-
-Société nationale des gaz du Sud-Ouest, preposta al trasporto di gas;
-Gaz de France, istituita e gestita a norma della loi 46/6288 du 8 avril
-1946 sulla nazionalizzazione dell’energia elettrica e del gas;
-enti (a compartecipazione statale o pubblici) preposti alla distribuzione dell’energia elettrica, di cui all’articolo 23 della loi 48/1260
-du 12 août 1948 recante modifica delle lois 46/6288 du 8 avril 1946
-e 46/2298 du 21 octobre 1946 sulla nazionalizzazione dell’energia
-elettrica e del gas;
-Compagnie française du méthane, preposta al trasporto di gas;
-autorità locali, o associazioni formate da tali autorità locali, preposte
-alla distribuzione del calore.
+- – Enti che operano ai sensi dell’articolo 10, paragrafo 3, della legge sugli appalti pubblici (RT I 21.2.2007, 15, 76) e dell’articolo 14 delle legge sulla concorrenza (RT I 2001, 56.332)
+- – AS Kohtla-Järve Soojus
+- – AS Kuressaare Soojus
+- – AS Võru Soojus
 
 Irlanda
 
-Irish Gas Board, che opera a norma del Gas Act 1976 to 1987, e altri
-enti disciplinati da apposite leggi;
-Dublin Corporation, preposta alla distribuzione del calore.
+- – Bord Gáis Éireann
+- – Altri enti che possono ottenere una licenza per l’esercizio dell’attività di distribuzione o trasmissione di gas naturale dalla Commission for Energy Regulation ai sensi delle disposizioni dei Gas Acts 1976 to 2002
+- – Enti titolari di una licenza ai sensi dell’Electricity Regulation Act 1999 che distribuiscono energia termica in qualità di operatori di impianti di cogenerazione
+
+Grecia
+
+- – «Δημόσια Επιχείρηση Αερίου (Δ.ΕΠ.Α.) Α.Ε.», ente per il trasporto e la distribuzione di gas ai sensi della legge n. 2364/95, modificata dalle leggi n. 2528/97, n. 2593/98 e n. 2773/99
+- – Διαχειριστής Εθνικού Συστήματος Φυσικού Αερίου (ΔΕΣΦΑ) Α.Ε.
+
+Spagna
+
+- – Enagas, S.A.
+- – Bahía de Bizkaia Gas, S.L.
+- – Gasoducto Al Andalus, S.A.
+- – Gasoducto de Extremadura, S.A.
+- – Infraestructuras Gasistas de Navarra, S.A.
+- – Regasificadora del Noroeste, S.A.
+- – Sociedad de Gas de Euskadi, S.A.
+- – Transportista Regional de Gas, S.A.
+- – Unión Fenosa de Gas, S.A.
+- – Bilbogas, S.A.
+- – Compañía Española de Gas, S.A.
+- – Distribución y Comercialización de Gas de Extremadura, S.A.
+- – Distribuidora Regional de Gas, S.A.
+- – Donostigas, S.A.
+- – Gas Alicante, S.A.
+- – Gas Andalucía, S.A.
+- – Gas Aragón, S.A.
+- – Gas Asturias, S.A.
+- – Gas Castilla – La Mancha, S.A.
+- – Gas Directo, S.A.
+- – Gas Figueres, S.A.
+- – Gas Galicia SDG, S.A.
+- – Gas Hernani, S.A.
+- – Gas Natural de Cantabria, S.A.
+- – Gas Natural de Castilla y León, S.A.
+- – Gas Natural SDG, S.A.
+- – Gas Natural de Alava, S.A.
+- – Gas Natural de La Coruña, S.A.
+- – Gas Natural de Murcia SDG, S.A.
+- – Gas Navarra, S.A.
+- – Gas Pasaia, S.A.
+- – Gas Rioja, S.A.
+- – Gas y Servicios Mérida, S.L.
+- – Gesa Gas, S.A.
+- – Meridional de Gas, S.A.U.
+- – Sociedad del Gas Euskadi, S.A.
+- – Tolosa Gas, S.A.
+
+Francia
+
+- – Gaz de France, istituita con la Loi no 46-628 sur la nationalisation de l’électricité et du gaz dell’8 aprile 1946, e successive modificazioni
+- – GRT Gaz, gestore della rete di trasporto del gas
+- – Enti per la distribuzione del gas di cui all’articolo 23 della Loi no 46-628 sur la nationalisation de l’électricité et du gaz, dell’8 aprile 1946, e successive modificazioni (imprese di distribuzione a economia mista, régies o servizi simili composti da autorità regionali o locali) (Ad esempio: Gaz de Bordeaux, Gaz de Strasbourg)
+- – Autorità locali, o loro consorzi, per la distribuzione di energia termica
 
 Italia
 
-SNAM, SGM e Montedison, preposte al trasporto di gas;
-enti preposti alla distribuzione di gas in forza del Testo unico delle
-leggi sull’assunzione diretta dei pubblici servizi da parte dei comuni
-e delle province, approvato con Regio Decreto 15 ottobre 1925, n.
-2578, e del decreto presidenziale n. 902 del 4 ottobre 1986;
-enti preposti alla distribuzione del calore a norma dell’articolo 10
-della Legge n 308 del 29 maggio 1982, (norme sul contenimento dei
-consumi energetici, sullo sviluppo delle fonti rinnovabili di energia
-e sull’esercizio di centrali elettriche alimentate con combustibili diversi dagli idrocarburi);
-autorità locali, o associazioni di autorità locali, preposte alla distribuzione del calore.
+- – SNAM Rete Gas SpA, S.G.M. e EDISON T. e S. per il trasporto di gas
+- – Enti per la distribuzione di gas, disciplinati dal testo unico delle leggi sull’assunzione dei pubblici servizi da parte dei comuni e delle province approvato con regio decreto 15 ottobre 1925, n. 2578, dal D.P.R. 4 ottobre 1986, n. 902 e dagli articoli 14 e 15 del decreto legislativo 23 maggio 2000, n. 164
+- – Enti per la distribuzione dell’energia termica al pubblico, richiamati dall’art. 10 della legge 29 maggio 1982, n. 308 – Norme sul contenimento dei consumi energetici, lo sviluppo delle fonti rinnovabili di energia, l’esercizio di centrali elettriche alimentate con combustibili diversi dagli idrocarburi
+- – Enti locali, o loro consorzi, per l’erogazione di energia termica al pubblico
+- – Società di trasporto regionale, le cui tariffe sono state approvate dall’Autorità per l’energia elettrica e il gas
 
-Lussemburgo Société de transport de gaz SOTEG SA;
-Gaswierk Esch-Uelzecht SA;
-Service industriel de la commune de Dudelange;
-Service industriel de la commune de Luxembourg;
-autorità locali, o associazioni di autorità locali, preposte alla distribuzione del calore.
+Cipro
+
+Lettonia
+
+- – «Latvijas gāze»
+- – Enti pubblici di autorità locali che erogano energia termica al pubblico
+
+Lituania
+
+- – Akcinė bendrovė «Lietuvos dujos»
+- – Altri enti di cui all’articolo 70, paragrafi 1 e 2, della legge sugli appalti pubblici della Repubblica di Lituania (Gazzetta ufficiale n. 84-2000, 1996; n. 4‑102, 2006) e che effettuano attività di trasporto, distribuzione o erogazione di gas ai sensi della legge sul gas naturale della Repubblica di Lituania (Gazzetta ufficiale n. 89-2743, 2000; n. 43-1626, 2007)
+- – Enti di cui all’articolo 70, paragrafi 1 e 2, della legge sugli appalti pubblici della Repubblica di Lituania (Gazzetta ufficiale n. 84-2000, 1996; n. 4-102, 2006) e che effettuano attività di erogazione di energia termica ai sensi della legge sull’energia termica della Repubblica di Lituania (Gazzetta ufficiale n. 51-2254, 2003; n. 130-5259, 2007)
+
+Lussemburgo
+
+- – Société de transport de gaz SOTEG S.A.
+- – Gaswierk Esch-Uelzecht S.A.
+- – Service industriel de la Ville de Dudelange.
+- – Service industriel de la Ville de Luxembourg.
+- – Autorità locali, o loro consorzi, per la distribuzione di energia termica
+
+Ungheria
+
+- – Enti per il trasporto o la distribuzione del gas ai sensi degli articoli 162–163 della 2003. évi CXXIX. törvény a közbeszerzésekről e sulla base di un’autorizzazione ai sensi della 2003. évi XLII. törvény a földgázellátásról
+- – Enti per il trasporto o la distribuzione dell’energia termica ai sensi degli articoli 162–163 della 2003. évi CXXIX. törvény a közbeszerzésekről e sulla base di un’autorizzazione ai sensi della 2005. évi XVIII. törvény a földgázellátásról
+
+Malta
+
+- – Korporazzjoni Enemalta (Enemalta Corporation)
+
 Paesi Bassi
 
-NV Nederlandse Gasunie;
-enti preposti al trasporto od alla distribuzione di gas in virtù di una
-licenza (vergunning) concessa dalle autorità locali a norma della
-Gemeentewet;
-enti locali e provinciali preposti al trasporto o della distribuzione di
-gas a norma della Gemeentewet e della Provinciewet;
-autorità locali, o associazioni di autorità locali, preposte alla distribuzione di calore.
+- – Enti operanti nel settore del trasporto o della distribuzione di gas sulla base di una autorizzazione (vergunning) concessa dalle amministrazioni locali ai sensi della Gemeentewet. Per esempio: NV Nederlandse Gasunie
+- – Autorità municipali o provinciali operanti nel settore del trasporto o della distribuzione del gas ai sensi della Gemeentewet o della Provinciewet. Ad esempio: NV Nederlandse Gasunie
+- – Autorità locali, o loro consorzi, per l’erogazione di energia termica al pubblico
 
 Austria
 
-Gas: enti aggiudicatori che trasportano o distribuiscono gas a norma
-dell’Energiewirtschaftsgesetz 1935, dRGBl. I S 1451/1935, modificato dal dRGBl. I S 467/1941;
+- – Enti titolari di autorizzazione per il trasporto o la distribuzione di calore ai sensi della Energiewirtschaftsgesetz, dRGBl. I, pagg. 1451-1935 o della Gaswirtschaftgesetz, BGBl. I No 121/2000, e successive modificazioni
+- – Enti titolari di autorizzazione per il trasporto o la distribuzione di calore ai sensi del Gewerbeordnung, BGBl No 194/1994, e successive modificazioni
 
-15
+Polonia
 
-0.172.052.68
+Società energetiche ai sensi della ustawa z dnia 10 kwietnia 1997 r. Prawo energetyczne, fra cui:
 
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
+- – Dolnośląska Spółka Gazownictwa Sp. z o.o. we Wrocławiu
+- – Europol Gaz S.A Warszawa
+- – Gdańskie Przedsiębiorstwo Energetyki Cieplnej Sp. z o.o.
+- – Górnośląska Spółka Gazownictwa Sp. z o.o., Zabrze
+- – Karpacka Spółka Gazownictwa Sp. z o.o. w Tarnowie
+- – Komunalne Przedsiębiorstwo Energetyki Cieplnej Sp. z o.o., Karczew
+- – Mazowiecka Spółka Gazownictwa Sp. z o.o. Warszawa
+- – Miejskie Przedsiębiorstwo Energetyki Cieplnej S. Α., Tarnów
+- – OPEC Grudziądz Sp. z o.o.
+- – Ostrowski Zakład Ciepłowniczy S.A., Ostrów Wielkopolski
+- – Pomorska Spółka Gazownictwa Sp. z o.o., Gdańsk
+- – Przedsiębiorstwo Energetyki Cieplnej – Gliwice Sp. z o, o.
+- – Przedsiębiorstwo Energetyki Cieplnej w Dąbrowie Górniczej S.A.
+- – Stołeczne Przedsiębiorstwo Energetyki Cieplnej S.A., Warszawa
+- – Wielkopolska Spółka Gazownictwa Sp. z o.o., Poznań
+- – Wojewódzkie Przedsiębiorstwo Energetyki Cieplnej w Legnicy S.A.
+- – Zakład Energetyki Cieplnej w Wołominie Sp. z o.o.
+- – Zespół Elektrociepłowni Bydgoszcz S.A.
+- – Zespół Elektrociepłowni Bytom S.A.
+- – Elektrociepłownia Zabrze S.A.
+- – Ciepłownia Łańcut Sp. z.ο.ο.
 
-calore: enti amministrativi che trasportano o distribuiscono il calore
-in forza di una licenza a norma del codice austriaco del commercio e
-dell’industria (Gewerbeordnung, BGBl. n° 50/1974).
 Portogallo
 
-Petroquímica e Gás de Portugal (EP) in forza del Decreto-Lei no
-346-A/88 de 29 de Setembro de 1988.
+Enti che trasportano o distribuiscono gas ai sensi dei seguenti atti:
+
+- – Decreto-Lei no 30/2006, del 15 febbraio 2006, que estabelece os princípios gerais de organização e funcionamento do Sistema Nacional de Gás Natural (SNGN), bem como o exercício das actividades de recepção, armazenamento, transporte, distribuição e comercialização de gás natural
+- – Decreto-Lei no 140/2006, del 26 luglio 2006, que desenvolve os princípios gerais relativos à organização e funcionamento do SNGN, regulamentando o regime jurídico aplicável ao exercício daquelas actividades
+
+Romania
+
+- – «Societatea Naţională de Transport Gaze Naturale Transgaz – SA Mediaş»
+- – SC Distrigaz Sud SA
+- – E. ON Gaz România SA
+- – E.ON Gaz Distribuţie SA – Societăţi de distribuţie locală
+
+Slovenia
+
+Enti che trasportano o distribuiscono gas ai sensi della Energetski zakon (Uradni list RS, 79/1999) ed enti che trasportano o distribuiscono energia termica ai sensi delle seguenti decisioni adottate dai comuni:
+
+| Mat. št. | Naziv | Poštna Št. | Kraj |
+|---|---|---|---|
+| 5226406 | Javno podjetje Energetika Ljubljana d.o.o. | 1000 | Ljubljana |
+| 5796245 | Podjetje Za Oskrbo Z Energijo Ogrevanje Piran d.o.o. Piran – Pirano | 6330 | Piran |
+| 5926823 | JEKO – IN, javno komunalno podjetje, d.o.o.,Jesenice | 4270 | Jesenice |
+| 1954288 | Geoplin plinovodi d.o.o. | 1000 | Ljubljana |
+| 5034477 | Plinarna Maribor, družba za proizvodnjo, distribucijo <br>energentov, trgovino in storitve d.d. | 2000 | Maribor |
+| 5705754 | Petrol energetika d.o.o. Ravne na Koroškem | 2390 | Ravne na Koroškem |
+| 5789656 | Javno podjetje Plinovod Sevnica | 8290 | Sevnica |
+| 5865379 | Adriaplin podjetje za distribucijo zemeljskega<br>plina d.o.o. Ljubljana | 1000 | Ljubljana |
+| 5872928 | Mestni plinovodi distribucija plina d.o.o. | 6000 | Koper |
+| 5914531 | Energetika Celje javno podjetje d.o.o. | 3000 | Celje |
+| 5015731 | Javno komunalno podjetje Komunala Trbovlje d.o.o. | 1420 | Trbovlje |
+| 5067936 | Komunala d.o.o. javno podjetje Murska Sobota | 9000 | Murska Sobota |
+| 5067804 | Javno komunalno podjetje Komunala Kočevje d.o.o. | 1330 | Kočevje |
+| 1574558 | Oks občinske komunalne storitve d.o.o.<br>Šempeter pri Gorici | 5290 | Šempeter pri Gorici |
+| 1616846 | Energetika Preddvor, energetsko podjetje d.o.o. | 4205 | Preddvor |
+| 5107199 | Javno podjetje Toplotna oskrba, d.o.o. | 2000 | Maribor |
+| 5231787 | Javno podjetje Komunalna energetika Nova Gorica d.o.o. | 5000 | Nova <br>Gorica |
+| 5433215 | Toplarna Železniki, proizvodnja in distribucija toplotne energije d.o.o. | 4228 | Železniki |
+| 5545897 | Toplarna Hrastnik, javno podjetje za proizvodnjo, distribucijo in prodajo toplotne energije, d.o.o. | 1430 | Hrastnik |
+| 5615402 | Spitt d.o.o. Zreče | 3214 | Zreče |
+| 5678170 | Energetika Nazarje d.o.o. | 3331 | Nazarje |
+| 5967678 | Javno podjetje Dom Nazarje, podjetje za oskrbo z energijo in vodo ter upravljanje z mestnimi napravami d.o.o. | 3331 | Nazarje |
+| 5075556 | Loška komunala, oskrba z vodo in plinom, d.d. Škofja Loka | 4220 | Škofja Loka |
+| 5222109 | Komunalno podjetje Velenje d.o.o. izvajanje komunalnih dejavnosti d.o.o. | 3320 | Velenje |
+| 5072107 | Javno komunalno podjetje Slovenj Gradec d.o.o. | 2380 | Slovenj Gradec |
+| 5073162 | Komunala Slovenska Bistrica, podjetje za komunalne in druge storitve, d.o.o. | 2310 | Slovenska Bistrica |
+
+Slovacchia
+
+- – Enti che, sulla base di un’autorizzazione, prestano o gestiscono attività di produzione, distribuzione, trasporto, stoccaggio e fornitura di gas al pubblico ai sensi della legge n. 656/2004 Coll.
+- – Enti che, sulla base di un’autorizzazione, prestano o gestiscono attività di produzione, distribuzione, trasporto, stoccaggio e fornitura di energia termica al pubblico ai sensi della legge n. 657/2004 Coll.
+
+Per esempio:
+
+- – Slovenský plynárenský priemysel, a.s.
 
 Finlandia
 
-Servizi municipali dell’energia o loro associazioni, o altri enti che
-trasportano o distribuiscono gas o calore in forza di una concessione
-rilasciata dalle autorità municipali.
+Enti pubblici o d’altro genere che gestiscono sistemi di trasporto e distribuzione di gas ai sensi del maakaasumarkkinalaki//naturgasmarknadslagen (508/2000) nonché enti pubblici o d’altro genere che forniscono gas a tali sistemi; enti municipali o imprese pubbliche che producono, trasportano o distribuiscono calore o forniscono calore alle reti
 
 Svezia
 
-Enti che trasportano o distribuiscono il gas o il calore in forza di una
-concessione rilasciata a norma della Lag (1978:160) om vissa roerledningar.
+- – Enti di trasporto o distribuzione di gas o energia termica in virtù di una concessione rilasciata ai sensi della lagen (1978:160) om vissa rörledningar
 
 Regno Unito
 
-British Gas PLC e altri enti gestiti a norma del Gas Act 1986;
-autorità locali, o associazioni di autorità locali, preposte alla distribuzione del calore a norma del Local Government (Miscellaneous
-Provisions) Act 1976;
-Electricity Boards, preposti alla distribuzione del calore a norma
-dell’Electricity Act 1947.
+- – Gli enti pubblici di trasporto del gas conformemente all’articolo 7, paragrafo 1, del Gas Act 1986
+- – Le persone riconosciute titolari di un’impresa di fornitura di gas ai sensi dell’articolo 8 del Gas (Northern Ireland) Order 1996
+- – Le autorità locali che forniscono o gestiscono una rete fissa che fornisce o fornirà un servizio al pubblico in relazione alla produzione, al trasporto o alla distribuzione di energia termica
+- – Le persone titolari di una licenza rilasciata ai sensi dell’articolo 6, paragrafo 1, lettera a), dell’Electricity Act 1989 che include le disposizioni di cui all’articolo 10, paragrafo 3, di detta legge
 
-b) Prospezione ed estrazione di petrolio o gas
-Gli enti che beneficiano di un’autorizzazione, di un permesso, di una licenza o di
-una concessione per la prospezione o lo sfruttamento di giacimenti di petrolio e gas
-naturale in forza delle disposizioni legislative seguenti:
+# b) Prospezione ed estrazione di petrolio o gas
+
 Belgio
 
-Loi du 1er mai 1939 complétée par l’arrêté royal no 83 du 28 novembre 1939 sur l’exploration et l’exploitation du pétrole et du gaz;
-Arrêté royal du 15 novembre 1919;
-Arrêté royal du 7 avril 1953;
-Arrêté royal du 15 mars 1960 (legge sulla piattaforma continentale
-del 15 giugno 1969);
-Arrêté de l’exécutif régional wallon du 29 septembre 1982;
-Arrêté de l’exécutif flamand du 30 mai 1984.
+Bulgaria
+
+Enti che effettuano prospezione o estrazione di petrolio o gas in conformità della Закона за подземните богатства (обн., ДВ, бр.23/ 12.3.1999) o della Закона за концесиите (обн., ДВ, бр. 36/02.5.2006):
+
+- – «Дайрект Петролеум България» – ЕООД, София
+- – «Петреко-България» – ЕООД, София
+- – «Проучване и добив на нефт и газ» – АД, София
+- – «Мерлоуз Рисорсиз» – ООД, Люксембург
+- – «Мерлоуз Рисорсиз САРЛ», Люксембург
+- – «ОМВ (България) Извънтериториално проучване» – ООД, Виена, Австрия
+- – «Джей Кей Екс България Лимитид» – Лондон, Англия
+- – «Рамко България Лимитид» – Абърдийн, Шотландия
+- – «Болкан Експлорърс (България) Лимитид» – Дъблин, Ирландия
+- – ОАО «Башкиргеология», Уфа, Руска федерация
+- – «Винтидж Петролеум България, Инк.» – Кайманови острови
+
+Repubblica ceca
+
+Tutti gli enti aggiudicatori nei settori che gestiscono un’area geografica specifica per la prospezione o l’estrazione di petrolio o di gas (ai sensi del punto 4, paragrafo 1, lettera i), della legge n. 137/2006 sugli appalti pubblici, e successive modificazioni)
+
+Ad esempio:
+
+- – Moravské naftové doly, a.s.
 
 Danimarca
 
-Lov nr. 293 af 10 juni 1981 om anvendelse af Danmarks undergrund;
-Lov om kontinentalsoklen, jf lovbekendtgoerelse nr 182 af 1 maj
-1979.
+Enti ai sensi delle seguenti leggi:
+
+- – Lov om Danmarks undergrund, cfr. il regolamento di consolidamento n. 889 del 4 luglio 2007
+- – Lov om kontinentalsoklen, cfr. il regolamento di consolidamento n. 1101 del 18 novembre 2005
 
 Germania
 
-Bundesberggesetz vom 13. August 1980, modificato da ultimo il
-12 febbraio 1990.
+- – Imprese ai sensi della Bundesberggesetz del 13 agosto 1980, modificata da ultimo il 9 dicembre 2006
 
-Grecia
+Estonia
 
-Legge 87/1975 recante istituzione della DEP EKY (Peri idryseos
-Dimosias Epicheiriseos Petrelaioy).
-
-Spagna
-
-Ley sobre Investigación y Explotación de Hidrocarburos de 27 de
-junio de 1974 e suoi decreti d’applicazione.
-
-Francia
-
-Code minier (décret 56-838 du 16 août 1956), modificato dalla loi
-56-1327 du 29 décembre 1956, l’ordonnance 58-1186 du 10 décembre 1958, le décret 60-800 du 2 août 1960, la loi 77-620 du 16 juin
-1977, le décret 80-204 du 11 mars 1980.
-
-16
-
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
-
-0.172.052.68
+- – Enti che operano ai sensi dell’articolo 10, paragrafo 3, della legge sugli appalti pubblici (RT I 21.2.2007, 15, 76) e dell’articolo 14 delle legge sulla concorrenza (RT I 2001, 56.332)
 
 Irlanda
 
-Continental Shelf Act 1960;
-Petroleum and Other Minerals Development Act 1960;
-Ireland Exclusive licensing terms 1975;
-Revised licensing terms 1987;
-Petroleum (Production) Act (NI) 1964.
+Enti titolari di un’autorizzazione, di una licenza, di un permesso o di una concessione per la prospezione o l’estrazione di petrolio e di gas in forza dei seguenti atti:
+
+- – Continental Shelf Act 1968
+- – Petroleum and Other Minerals Development Act 1960
+- – Licensing Terms for Offshore Oil and Gas Exploration and Development 1992
+- – Petroleum (Production) Act (NI) 1964
+
+Grecia
+
+- – «Ελληνικά Πετρέλαια Α.Ε.», ai sensi della legge 2593/98 για την αναδιοργάνωση της Δ.Ε.Π. Α.Ε. και των θυγατρικών της εταιρειών, το καταστατικό αυτής και άλλες διατάξεις
+
+Spagna
+
+- – BG International Limited Quanum, Asesores & Consultores, S.A.
+- – Cambria Europe, Inc.
+- – CNWL oil (España), S.A.
+- – Compañía de investigación y explotaciones petrolíferas, S.A.
+- – Conoco limited
+- – Eastern España, S.A.
+- – Enagas, S.A.
+- – España Canadá resources Inc.
+- – Fugro – Geoteam, S.A.
+- – Galioil, S.A.
+- – Hope petróleos, S.A.
+- – Locs oil compay of Spain, S.A.
+- – Medusa oil Ltd.
+- – Murphy Spain oil company
+- – Onempm España, S.A.
+- – Petroleum oil & gas España, S.A.
+- – Repsol Investigaciones petrolíferas, S.A.
+- – Sociedad de hidrocarburos de Euskadi, S.A.
+- – Taurus petroleum, AN.
+- – Teredo oil limited
+- – Unión Fenosa gas exploración y producción, S.A.
+- – Wintersahll, AG
+- – YCI España, L.C.
+- – Altri enti che operano ai sensi della Ley 34/1998, de 7 de octubre, del Sector de hidrocarburos e della relativa normativa di attuazione
+
+Francia
+
+- – Enti responsabili della prospezione e dell’estrazione di petrolio o di gas in conformità del Code minier e della relativa normativa di attuazione, in particolare il Décret no 95-427 del 19 aprile 1995 e il Décret no 2006-648 del 2 giugno 2006 relatif aux titres miniers et aux titres de stockage souterrain.
 
 Italia
 
-Legge 10 febbraio 1953, n. 136;
-Legge 11 gennaio 1957, n. 6 modificata dalla legge 21 luglio 1967,
-n. 613.
+Enti titolari di un’autorizzazione, di un permesso, di una licenza o di una concessione per la prospezione o l’estrazione di petrolio e di gas o per lo stoccaggio sotterraneo di gas naturale in forza dei seguenti atti:
 
-Lussemburgo –
+- – legge 10 febbraio 1953, n. 136
+- – legge 11 gennaio 1957, n. 6, modificata dalla legge 21 luglio 1967, n. 613
+- – legge 9 gennaio 1991, n. 9
+- – decreto legislativo 25 novembre 1996, n. 625
+- – legge 26 aprile 1974, n. 170, modificata dal decreto legislativo 23 maggio 2000, n. 164
+
+Cipro
+
+Lettonia
+
+Tutte le società che hanno ottenuto la licenza necessaria e hanno avviato attività di prospezione e di estrazione di petrolio o di gas
+
+Lituania
+
+- – Società di capitali ad azionariato diffuso «Geonafta»
+- – Società di capitali ad azionariato chiuso lituano-danese «Minijos nafta»
+- – Società di capitali ad azionariato chiuso lituana-svedese «Genčių nafta»
+- – Società di capitali ad azionariato chiuso «Geobaltic»
+- – Società di capitali ad azionariato chiuso «Manifoldas»
+- – Altri enti che operano conformemente all’articolo 70, paragrafi 1 e 2, della legge sugli appalti pubblici della Repubblica di Lituania (Gazzetta ufficiale n. 84-2000, 1996; n. 4‑102, 2006) e che operano nel settore della prospezione e dell’estrazione di petrolio o di gas ai sensi della legge sullo sfruttamento delle risorse geologiche della Repubblica di Lituania (Gazzetta ufficiale n. 53-1582, 1995; n. 35-1164, 2001)
+
+Lussemburgo
+
+Ungheria
+
+- – Enti che effettuano attività di prospezione o di estrazione di petrolio o di gas sulla base di un’autorizzazione o di una concessione ai sensi della 1993. évi XLVIII. törvény a bányászatról
+
+Malta
+
+- – La Petroleum (Production) Act (Cap. 156) e la relativa normativa secondaria e la Continental Shelf Act (Cap. 194) e la relativa normativa secondaria
+
 Paesi Bassi
 
-Mijnwet nr 285 van 21 april 1810;
-Wet opsporing delfstoffen nr 258 van 3 mei 1967;
-Mijnwet continentaal plat 1965, nr. 428 van 23 september 1965.
+- – Enti ai sensi della Mijnbouwwet (1° gennaio 2003)
 
 Austria
 
-Enti istituiti in forza della Berggesetz 1975 (BGBl. n° 259/1975),
-modificata da ultimo dalla BGBl. n° 193/1993.
+- – Enti autorizzati alla prospezione o all’estrazione di petrolio o gas ai sensi della Mineralrohstoffgesetz, BGBl I n. 38/1999 e successive modificazioni
+
+Polonia
+
+Enti che effettuano attività connesse alla prospezione, alla ricerca o all’estrazione di gas, di petrolio e dei relativi prodotti naturali derivati, lignite, carbone o altri combustibili solidi sulla base dell’ustawa z dnia 4 lutego 1994 r. Prawo geologiczne i górnicze, fra cui:
+
+- – Polskie Górnictwo Naftowe i Gazownictwo S.A.
+- – Petrobaltic S.A.
+- – Zakład Odmetanowienia Kopalń Sp. z.o.o.
+- – Operator Gazociągów Przesyłowych GAZ-SYSTEM Spółka Akcyjna
 
 Portogallo
 
-Zone emerse: Decreto-Lei no 543/74 de 16 de Outubro de 1974, no
-168/77 de 23 de Abril de 1977, no 266/80 de 7 de Agosto de 1980,
-no 174/85 de 21 de Maio de 1985 e Despacho no 22 de 15 de Março
-de 1979;
-zone immerse: Decreto-Lei no 47973 de 30 de Setembro de 1967,
-no 49369 de 11 de Novembro de 1969, no 97/71 de 24 de Março de
-1971, no 96/74 de 13 de Março de 1974, no 266/80 de 7 de Agosto
-de 1980, no 2/81 de 7 de Janeiro de 1981 e no 245/82 de 22 de Junho de 1982.
+Enti titolari di un’autorizzazione, di una licenza o di un contratto di concessione per la ricerca e l’estrazione di petrolio e gas ai sensi dei seguenti atti:
+
+- – Decreto-Lei no 109/94, del 26 aprile 1994; Declaração de rectificação no 64/94, del 31 maggio 1994 e Portaria no 790/94, del 5 settembre 1994
+- – Despacho no 82/94 24 agosto 1994 e Despacho Conjunto no A-87/94-XII, del 17 gennaio 1994
+- – III, no 167, del 21 luglio 1994 e Aviso, DR III no 60, del 12 marzo 2002
+
+Romania
+
+- – Societatea Naţională «Romgaz» S.A. Mediaş
+- – S.C. PETROM S.A
+
+Slovenia
+
+Enti che effettuano la prospezione e l’estrazione di petrolio ai sensi della Zakon o rudarstvu (Uradni list RS, 56/1999)
+
+| Mat. št. | Naziv | Poštna Št. | Kraj |
+|---|---|---|---|
+| 1328255 | Nafta Lendava | 9220 | Lendava |
+
+Slovacchia
+
+- – Enti che effettuano estrazione di gas sulla base dell’autorizzazione concessa ai sensi della legge n. 656/2004 Coll.
+- – Enti che effettuano attività di prospezione geologica o di estrazione dei giacimenti di petrolio sulla base del permesso minerario concesso ai sensi della legge n. 51/1988 Coll., modificata dalle leggi n. 499/1991 Coll., n. 154/1995 Coll., n. 58/1998 Coll., n. 533/2004 Coll., e ai sensi della legge n. 214/2002 Coll.
 
 Finlandia
 
-–
-
 Svezia
 
-Enti beneficiari di una concessione per la prospezione o lo sfruttamento di giacimenti di petrolio o gas in forza della Minerallag
-(1991:45), ovvero che hanno ricevuto un’autorizzazione a norma
-della Lag (1966:314) om kontinentalsockeln.
+Enti titolari di concessione per la prospezione o l’estrazione di petrolio o di gas in virtù della minerallagen (1991:45) o che hanno ottenuto un’autorizzazione ai sensi della lagen (1966:314) om kontinentalsockeln
 
 Regno Unito
 
-Petroleum Production Act 1934, ampliato dal Continental Shelf Act
-1964;
-Petroleum (Production) Act (Northern Ireland) 1964.
+- – Soggetti operanti in virtù di una licenza rilasciata ai sensi del Petroleum Act 1998 o di atto di effetto equivalente
+- – Soggetti titolari di una licenza ai sensi del Petroleum (Production) Act (Northern Ireland) 1964
 
-c) Prospezione ed estrazione del carbone e di altri combustibili solidi
+# c) Prospezione ed estrazione di carbone e di altri combustibili solidi
+
 Belgio
 
-Enti preposti alla prospezione o dell’estrazione del carbone o di altri
-combustibili solidi a norma dell’arrêté du Régent du 22 août 1948 e
-della loi du 22 avril 1980.
+Bulgaria
+
+Enti che effettuano ricerca o estrazione di carbone o altri combustibili solidi in conformità della Закона за подземните богатства (обн., ДВ, бр.23/ 12.3.1999) o della Закона за концесиите (обн., ДВ, бр. 36/02.5.2006):
+
+- – «Балкан МК» – ЕООД
+- – «Въгледобив Бобов дол» – ЕООД
+- – «Въглища Перник» – ООД
+- – «Геология и геотехника» – ООД
+- – «Елшица-99» – АД
+- – «Енемона» – АД
+- – «Карбон Инвест» – ООД
+- – «Каусто-голд» – АД
+- – «Мес Ко ММ5» – ЕООД
+- – «Мина Балкан – 2000» – АД
+- – «Мина Бели брег» – АД
+- – «Мина Открит въгледобив» – АД
+- – «Мина Станянци» – АД
+- – «Мина Черно море – Бургас» – ЕАД
+- – «Мина Чукурово» – АД
+- – «Мининвест» – ООД
+- – «Мини Марица-изток» – ЕАД
+- – «Минно дружество Белоградчик» – АД
+- – «Рекоул» – АД
+- – «Руен Холдинг» – АД
+- – «Фундаментал» – ЕООД
+
+Repubblica ceca
+
+Tutti gli enti aggiudicatori nei settori che gestiscono un’area geografica specifica per la prospezione o l’estrazione di carbone o altri combustibili solidi (ai sensi del punto 4, paragrafo 1, lettera i), della legge n. 137/2006 sugli appalti pubblici, e successive modificazioni)
+
+Ad esempio:
+
+- – Czech Coal Services a.s.
+- – OKD, a.s.
+- – Severočeské doly a.s.
+- – Sokolovská uhelná, právní nástupce, a.s.
 
 Danimarca
 
-Enti preposti alla prospezione o dell’estrazione del carbone o di altri
-combustibili solidi in forza della lovbekendtgoerelse nr 531 af
-10 oktober 1984.
+- – Enti di prospezione o estrazione del carbone o di altri combustibili solidi ai sensi del regolamento di consolidamento n. 784 del 21 giugno 2007
 
 Germania
 
-Enti preposti alla prospezione o dell’estrazione del carbone o di altri
-combustibili solidi a norma della Bundesberggesetz vom 13. August
-1980, modificata da ultimo il 12 febbraio 1990.
+- – Imprese ai sensi della Bundesberggesetz del 13 agosto 1980, modificata da ultimo il 9 dicembre 2006
 
-17
+Estonia
 
-0.172.052.68
-
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
-
-Grecia
-
-Impresa pubblica per l’energia elettrica Dimosia Epicheirisi Ilektrismoy, preposta alla prospezione od all’estrazione del carbone o di
-altri combustibili solidi a norma del codice minerario del 1973,
-modificato dalla legge del 27 aprile 1976.
-
-Spagna
-
-Enti preposti alla prospezione ed all’estrazione del carbone o di altri
-combustibili solidi in forza della Ley 22/1973, de 21 de julio, de
-Minas, modificata dalla Ley 54/1980 de 5 de noviembre e dal Real
-Decreto Legislativo 1303/1986 de 28 de junio.
-
-Francia
-
-Enti preposti alla prospezione ed all’estrazione del carbone o di altri
-combustibili solidi in forza del codice minerario (décret 58-863 du
-16 août 1956), modificato dalla legge 77-620 du 16 juin 1977, dal
-décret 80-204 e dall’arrêté du 11 mars 1980.
+- – AS Eesti Põlevkivi
 
 Irlanda
 
-Bord na Mona;
-Enti preposti alla prospezione od all’estrazione del carbone in virtù
-dei Minerals Development Acts, 1940 to 1970.
+- – Bord na Mona plc. istituita e operante conformemente al Turf Development Act 1946 to 1998
+
+Grecia
+
+- – «Δημόσια Επιχείρηση Ηλεκτρισμού», impresa di prospezione e estrazione di carbone e altri combustibili solidi ai sensi del codice minerario del 1973, modificato dalla legge del 27 aprile 1976
+
+Spagna
+
+- – Alto Bierzo, S.A.
+- – Antracitas de Arlanza, S.A.
+- – Antracitas de Gillon, S.A.
+- – Antracitas de La Granja, S.A.
+- – Antracitas de Tineo, S.A.
+- – Campomanes Hermanos, S.A.
+- – Carbones de Arlanza, S.A.
+- – Carbones de Linares, S.A.
+- – Carbones de Pedraforca, S.A.
+- – Carbones del Puerto, S.A.
+- – Carbones el Túnel, S.L.
+- – Carbones San Isidro y María, S.A.
+- – Carbonífera del Narcea, S.A.
+- – Compañía Minera Jove, S.A.
+- – Compañía General Minera de Teruel, S.A.
+- – Coto minero del Narcea, S.A.
+- – Coto minero del Sil, S.A.
+- – Empresa Nacional Carbonífera del Sur, S.A.
+- – Endesa, S.A.
+- – González y Díez, S.A.
+- – Hijos de Baldomero García, S.A.
+- – Hullas del Coto Cortés, S.A.
+- – Hullera Vasco-leonesa, S.A.
+- – Hulleras del Norte, S.A.
+- – Industrial y Comercial Minera, S.A.
+- – La Carbonífera del Ebro, S.A.
+- – Lignitos de Meirama, S.A.
+- – Malaba, S.A.
+- – Mina Adelina, S.A.
+- – Mina Escobal, S.A.
+- – Mina La Camocha, S.A.
+- – Mina La Sierra, S.A.
+- – Mina Los Compadres, S.A.
+- – Minas de Navaleo, S.A.
+- – Minas del Principado, S.A.
+- – Minas de Valdeloso, S.A.
+- – Minas Escucha, S.A.
+- – Mina Mora primera bis, S.A.
+- – Minas y explotaciones industriales, S.A.
+- – Minas y ferrocarriles de Utrillas, S.A.
+- – Minera del Bajo Segre, S.A.
+- – Minera Martín Aznar, S.A.
+- – Minero Siderúrgica de Ponferrada, S.A.
+- – Muñoz Sole hermanos, S.A.
+- – Promotora de Minas de carbón, S.A.
+- – Sociedad Anónima Minera Catalano-aragonesa
+- – Sociedad minera Santa Bárbara, S.A.
+- – Unión Minera del Norte, S.A.
+- – Union Minera Ebro Segre, S.A.
+- – Viloria Hermanos, S.A.
+- – Virgilio Riesco, S.A.
+- – Altri enti che operano ai sensi della Ley 22/1973, de 21 de julio, de Minas e della relativa normativa di attuazione
+
+Francia
+
+- – Enti responsabili della prospezione e dell’estrazione di carbone o di altri combustibili solidi fossili in conformità del Code minier e della relativa normativa di attuazione, in particolare il Décret n. 95-427 del 19 aprile 1995 e il Décret n. 2006-648 del 2 giugno 2006 relatif aux titres miniers et aux titres de stockage souterrain
 
 Italia
 
-Carbo Sulcis SpA.
+- – Carbosulcis S.p.A.
 
-Lussemburgo –
+Cipro
+
+Lettonia
+
+Lituania
+
+- – Enti conformi ai requisiti di cui all’articolo 70, paragrafi 1 e 2, della legge sugli appalti pubblici della Repubblica di Lituania (Gazzetta ufficiale n. 84‑2000, 1996; n. 4-102, 2006) e che operano nel settore della prospezione e dell’estrazione del carbone e di altri combustibili solidi ai sensi della legge sullo sfruttamento delle risorse geologiche della Repubblica di Lituania (Gazzetta ufficiale n. 63-1582, 1995; n. 35-1164, 2001)
+
+Lussemburgo
+
+Ungheria
+
+- – Enti che effettuano attività di estrazione di carbone o altri combustibili fossili sulla base di un’autorizzazione o di una concessione ai sensi della 1993. évi XLVIII. törvény a bányászatról
+
+Malta
+
 Paesi Bassi
 
-–
+- – Enti ai sensi della Mijnbouwwet (1° gennaio 2003)
 
 Austria
 
-Enti preposti alla prospezione od all’estrazione del carbone o di altri
-combustibili solidi istituiti in virtù della Berggesetz 1975 (BGBl.
-n° 259/1975).
+- – Enti autorizzati alla prospezione o all’estrazione di carbone o altri combustibili fossili solidi ai sensi della Mineralrohstoffgesetz, BGBl. I No 38/1999, e successive modificazioni
+
+Polonia
+
+Enti che effettuano attività connesse alla prospezione, alla ricerca o all’estrazione di gas, di petrolio e dei relativi prodotti naturali derivati, lignite, carbone o altri combustibili solidi sulla base dell’ustawa z dnia 4 lutego 1994 r. Prawo geologiczne i górnicze, fra cui:
+
+- – Kompania Węglowa S.A.
+- – Jastrzębska Spółka Węglowa S.A.
+- – Katowicki Holding Węglowy S.A.
+- – Kopalnia Węgla Kamiennego Sobieski Jaworzno Ш
+- – Lubelski Węgiel Bogdanka S.A.
+- – Kopalnia Węgla Kamiennego Budryk S.A.
+- – Kopalnia Węgla Kamiennego Kazimierz-Juliusz Spółka z o.o.
+- – Kopalnia Węgla Brunatnego Bełchatów S.A.
+- – Kopalnia Węgla Brunatnego Turów S.A.
+- – Kopalnia Węgla Brunatnego «Konin» S.A.
+- – Kopalnia Węgla Brunatnego «Sieniawa» S.A.
+- – Kopalnia Węgla Brunatnego «Adamów» S.A w Turku
+- – Kopalnia Węgla Brunatnego Konin w Kleczewie S.A.
+- – Południowy KoncernWęglowy S.A.
 
 Portogallo
 
-Empresa Carbonífera do Douro;
-Empresa Nacional de Urânio.
+- – Empresa de Desenvolvimento Mineiro, SA, ai sensi dei Decretos-Lei no 90/90 e no 87/90, entrambi del 16 marzo
+
+Romania
+
+- – Compania Naţională a Huilei – SA Petroşani
+- – Societatea Naţională a Lignitului Oltenia – SA
+- – Societatea Naţională a Cărbunelui – SA Ploieşti
+- – Societatea Comercială Minieră «Banat-Anina» SA
+- – Compania Naţională a Uraniului SA Bucureşti
+- – Societatea Comercială Radioactiv Mineral Măgurele
+
+Slovenia
+
+Enti che effettuano la prospezione e l’estrazione di carbone ai sensi della Zakon o rudarstvu (Uradni list RS, 56/1999):
+
+| Mat. št. | Naziv | Poštna Št. | Kraj |
+|---|---|---|---|
+| 5920850 | RTH, Rudnik Trbovlje–Hrastnik, d.o.o. | 1420 | Trbovlje |
+| 5040361 | Premogovnik Velenje | 3320 | Velenje |
+
+Slovacchia
+
+Enti che effettuano attività di esplorazione geologica o di estrazione dei depositi di carbone sulla base del permesso minerario concesso ai sensi della legge n. 51/1988 Coll., modificata dalle leggi n. 499/1991 Coll., n. 154/1995 Coll., n. 58/1998 Coll., n. 533/2004 Coll., e ai sensi della legge n. 214/2002 Coll.
 
 Finlandia
 
-Enti beneficiari di una concessione per la prospezione e l’estrazione
-del carbone o di altri combustibili solidi e che operano in base ai un
-diritto d’esclusività in conformità agli articoli 1 e 2 della Laki
-oikeudesta luovuttaa valtion maaomaisuutta ja tuloatuottavia
-oikeuksia (687/78).
+Enti titolari di concessione speciale per la prospezione o l’estrazione di combustibili solidi ai sensi della laki oikeudesta luovuttaa valtion kiinteistövarallisuutta//lagen om rätt att överlata statlig fastighetsförmögenhet (973/2002)
 
 Svezia
 
-Enti beneficiari di una concessione per la prospezione e l’estrazione
-del carbone o di altri combustibili solidi in virtù della Minerallag
-(1991:45) o della Lag (1985:620) om vissa torvfyndigheter, ovvero
-enti che hanno ricevuto un’autorizzazione in conformità alla Lag
-(1966:314) om kontinentalsockeln.
+Enti titolari di concessione per la prospezione e l’estrazione di carbone o di altri combustibili solidi ai sensi della minerallagen (1991:45) o della lagen (1985:620) om vissa torvfyndigheter o che hanno ottenuto un’autorizzazione ai sensi della lagen (1966:314) om kontinentalsockeln
 
 Regno Unito
 
-British Coal Corporation (BCC), istituita in virtù del Coal Industry
-Nationalization Act 1946;
-enti che beneficiano di una licenza rilasciata dalla BCC a norma del
-Coal Industry Nationalization Act 1946;
-enti preposti alla prospezione od all’estrazione di combustibili solidi
-a norma del Mineral Development Act (Northern Ireland) 1969.
+- – Gli operatori titolari di licenza (ai sensi del Coal Industry Act 1994)
+- – The Department of Enterprise, Trade and Investment (Northern Ireland)
+- – Soggetti operanti in virtù di una licenza di prospezione, una concessione mineraria, una licenza mineraria o un permesso minerario quali definiti dall’articolo 57(1) del Mineral Development Act (Northern Ireland) 1969
 
-18
+Allegato III B
 
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
+- Svizzera
 
-0.172.052.68
+# a) Trasporto o distribuzione di gas o di calore
 
-Allegato III B - Svizzera
-a) Trasporto o distribuzione di gas o di calore
-Enti preposti al trasporto od alla distribuzione di gas in virtù di una concessione a
-norma dell’articolo 2 della legge federale del 4 ottobre 196314 sugli impianti di trasporto in condotta di combustibili e carburanti liquidi o gassosi (RS 741.1)
+Enti preposti al trasporto od alla distribuzione di gas in virtù di una concessione a norma dell’articolo 2 della legge federale del 4 ottobre 1963[^14] sugli impianti di trasporto in condotta di combustibili e carburanti liquidi o gassosi (RS *741.1*)
+
 Enti che si occupano di trasporto o di distribuzione del calore in virtù di una concessione cantonale.
-Ad esempio: SWISSGAS AG, Gaznat SA, Gasverbund Ostschweiz AG, REFUNA
-AG, Cadbar SA.
-b) Prospezione ed estrazione di petrolio o gas
-Enti preposti alla prospezione ed allo sfruttamento di giacimenti di petrolio o di gas
-in conformità del Concordato del 24 settembre 195515 concernente la ricerca e lo
-sfruttamento di giacimenti petroliferi tra i cantoni di Zurigo, Svitto, Glarona, Zugo,
-Sciaffusa, Appenzello esterno, Appenzello interno, San Gallo, Argovia e Turgovia .
+
+Ad esempio: SWISSGAS AG, Gaznat SA, Gasverbund Ostschweiz AG, REFUNA AG, Cadbar SA.
+
+# b) Prospezione ed estrazione di petrolio o gas
+
+Enti preposti alla prospezione ed allo sfruttamento di giacimenti di petrolio o di gas in conformità del Concordato del 24 settembre 1955[^15] concernente la ricerca e lo sfruttamento di giacimenti petroliferi tra i cantoni di Zurigo, Svitto, Glarona, Zugo, Sciaffusa, Appenzello esterno, Appenzello interno, San Gallo, Argovia e Turgovia.
+
 Ad esempio : Seag AG.
-c) Prospezione ed estrazione di carbone e di altri combustibili solidi
+
+# c) Prospezione ed estrazione di carbone e di altri combustibili solidi
+
 In Svizzera non vi sono enti di questo tipo.
 
-14
-15
-
-RS 746.1
-RS 931.1
-
-19
-
-0.172.052.68
-
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
-
 Allegato IV
+
 (di cui all’art. 3 par. 1 e 2 f) e 5 dell’Accordo)
 
-Enti privati interessati che prestano un servizio pubblico
-Allegato IV A - Comunità
-a) Produzione, trasporto o distribuzione di acqua potabile
+# Enti privati interessati che prestano un servizio pubblico
+
+Allegato IV A
+
+– Unione
+
+# a) Produzione, trasporto o distribuzione di acqua potabile
+
 Belgio
 
-Ente istituito con il décret du 2 juillet 1987 de la région wallonne
-érigeant en entreprise régionale de production et d’adduction d’eau
-le service du ministère de la région chargé de la production et du
-grand transport d’eau;
-ente istituito con l’arrêté du 23 avril 1986 portant constitution d’une
-société wallonne de distribution d’eau;
-ente istituito con l’arrêté du 17 juillet 1985 de l’exécutif flamand
-portant fixation des statuts de la société flamande de distribution
-d’eau;
-enti di produzione o di distribuzione idrica istituiti in forza della loi
-relative aux intercommunales du 22 décembre 1986;
-enti di produzione o di distribuzione idrica istituiti in forza del Code
-communal, articoli 147 bis, ter et quater sulle aziende municipali
-(régies communales).
+- – Società comunali e intercomunali, per questa parte delle loro attività
+- – Société Wallonne des Eaux
+- – Vlaams Maatschappij voor Watervoorziening
+
+Bulgaria
+
+- – «Тузлушка гора» – ЕООД, Антоново
+- – «В И К – Батак» – ЕООД, Батак
+- – «В и К – Белово» – ЕООД, Белово
+- – «Водоснабдяване и канализация Берковица» – ЕООД, Берковица
+- – «Водоснабдяване и канализация» – ЕООД, Благоевград
+- – «В и К – Бебреш» – ЕООД, Ботевград
+- – «Инфрастрой» – ЕООД, Брацигово
+- – «Водоснабдяване» – ЕООД, Брезник
+- – «Водоснабдяване и канализация» – ЕАД, Бургас
+- – «Лукойл Нефтохим Бургас» АД, Бургас
+- – «Бързийска вода» – ЕООД, Бързия
+- – «Водоснабдяване и канализация» – ООД, Варна
+- – «ВиК» ООД, к.к. Златни пясъци
+- – «Водоснабдяване и канализация Йовковци» – ООД, Велико Търново
+- – «Водоснабдяване, канализация и териториален водоинженеринг» – ЕООД, Велинград
+- – «ВИК» – ЕООД, Видин
+- – «Водоснабдяване и канализация» – ООД, Враца
+- – «В И К» – ООД, Габрово
+- – «В И К» – ООД, Димитровград
+- – «Водоснабдяване и канализация» – ЕООД, Добрич
+- – «Водоснабдяване и канализация – Дупница» – ЕООД, Дупница
+- – ЧПСОВ, в.с. Елени
+- – «Водоснабдяване и канализация» – ООД, Исперих
+- – «Аспарухов вал» ЕООД, Кнежа
+- – «В И К – Кресна» – ЕООД, Кресна
+- – «Меден кладенец» – ЕООД, Кубрат
+- – «ВИК» – ООД, Кърджали
+- – «Водоснабдяване и канализация» – ООД, Кюстендил
+- – «Водоснабдяване и канализация» – ООД, Ловеч
+- – «В и К – Стримон» – ЕООД, Микрево
+- – «Водоснабдяване и канализация» – ООД, Монтана
+- – «Водоснабдяване и канализация – П» – ЕООД, Панагюрище
+- – «Водоснабдяване и канализация» – ООД, Перник
+- – «В И К» – ЕООД, Петрич
+- – «Водоснабдяване, канализация и строителство» – ЕООД, Пещера
+- – «Водоснабдяване и канализация» – ЕООД, Плевен
+- – «Водоснабдяване и канализация» – ЕООД, Пловдив
+- – «Водоснабдяване–Дунав» – ЕООД, Разград
+- – «ВКТВ» – ЕООД, Ракитово
+- – ЕТ «Ердуван Чакър», Раковски
+- – «Водоснабдяване и канализация» – ООД, Русе
+- – «Екопроект-С» ООД, Русе
+- – «УВЕКС» – ЕООД, Сандански
+- – «ВиК-Паничище» ЕООД, Сапарева баня
+- – «Водоснабдяване и канализация» – ЕАД, Свищов
+- – «Бяла» – ЕООД, Севлиево
+- – «Водоснабдяване и канализация» – ООД, Силистра
+- – «В и К» – ООД, Сливен
+- – «Водоснабдяване и канализация» – ЕООД, Смолян
+- – «Софийска вода» – АД, София
+- – «Водоснабдяване и канализация» – ЕООД, София
+- – «Стамболово» – ЕООД, Стамболово
+- – «Водоснабдяване и канализация» – ЕООД, Стара Загора
+- – «Водоснабдяване и канализация-С» – ЕООД, Стрелча
+- – «Водоснабдяване и канализация – Тетевен» – ЕООД, Тетевен
+- – «В и К – Стенето» – ЕООД, Троян
+- – «Водоснабдяване и канализация» – ООД, Търговище
+- – «Водоснабдяване и канализация» – ЕООД, Хасково
+- – «Водоснабдяване и канализация» – ООД, Шумен
+- – «Водоснабдяване и канализация» – ЕООД, Ямбол
+
+Repubblica ceca
+
+Tutti gli enti aggiudicatori che forniscono servizi nel settore della gestione dell’acqua ai sensi della definizione di cui alla sezione 4, paragrafo 1, lettere d) ed e), della legge n. 137/2006 sugli appalti pubblici
+
+Ad esempio:
+
+- – Veolia Voda Česká Republika, a.s.
+- – Pražské vodovody a kanalizace, a.s.
+- – Severočeská vodárenská společnost a.s.
+- – Severomoravské vodovody a kanalizace Ostrava a.s.
+- – Ostravské vodárny a kanalizace a.s.
 
 Danimarca
 
-Enti di produzione o di distribuzione idrica in forza dell’articolo 3,
-paragrafo 3 del lovbekendtgoerelse om vandforsyning m.v. del
-4 luglio 1985.
+- – Enti fornitori di acqua conformemente all’articolo 3, comma 3, della lov om vandforsyning m.v., cfr. regolamento di consolidamento n. 71 del 17 gennaio 2007
 
 Germania
 
-Enti di produzione o di distribuzione idrica soggetti alle Eigenbetriebsverordnungen o Eigenbetriebsgesetze der Länder
-(Kommunale Eigenbetriebe);
-enti di produzione o di distribuzione idrica soggetti alle Gesetze
-über die Kommunale Gemeinschaftsarbeit oder Zusammenarbeit der
-Länder;
-enti di produzione idrica soggetti alla Gesetz ueber Wasser- und
-Bodenverbaende vom 10. Februar 1937 e alla erste Verordnung über
-Wasser- und Bodenverbaende vom 3. September 1937
-(Regiebetriebe)che producono o distribuiscono acqua in forza delle
-Kommunalgesetze, e in particolare delle Gemeindeordnungen der
-Länder;
-enti istituiti in forza dell’Aktiengesetz vom 6. September 1965, modificata da ultimo il 19 dicembre 1985, o della GmbH-Gesetz vom
-20. Mai 1898, modificata da ultimo il 15 maggio 1986, oppure
-aventi lo statuto giuridico di Kommanditgesellschaft e incaricati
-della produzione o della distribuzione idrica in base ad un contratto
-speciale con la autorità regionali o locali.
+- – Enti per la produzione o distribuzione di acqua ai sensi delle Eigenbetriebsverordnungen o delle Eigenbetriebsgesetze dei Länder (imprese di servizi pubblici)
+- – Enti per la produzione o distribuzione di acqua ai sensi delle Gesetze über die kommunale Gemeinschaftsarbeit oder Zusammenarbeit dei Länder
+- – Enti per la produzione o distribuzione di acqua ai sensi della Gesetz über Wasser- und Bodenverbände del 12 febbraio 1991, modificata da ultimo il 15 maggio 2002
+- – Imprese di servizi pubblici per la produzione o distribuzione di acqua ai sensi delle Kommunalgesetze, in particolare le Gemeindeverordnungen dei Länder
+- – Imprese istituite ai sensi della Aktiengesetz del 6 settembre 1965, modificata da ultimo il 5 gennaio 2007, o della GmbH-Gesetz del 20 aprile 1892, modificata da ultimo il 10 novembre 2006, o con status giuridico di Kommanditgesellschaft (società in accomandita), per la produzione o distribuzione di acqua sulla base di un contratto speciale con autorità regionali o locali
 
-Grecia
+Estonia
 
-Azienda idrica d’Atene (Etaireia Ydrefseos - Apochetefseos Protenoysis), istituita in forza della legge 1068/80 del 23 agosto 1980;
-azienda idrica di Salonicco (Organismos Ydefseos Thessalonikis),
-gestita conformemente al decreto presidenziale 61/1988;
+Enti che operano ai sensi dell’articolo 10, paragrafo 3, della legge sugli appalti pubblici (RT I 21.2.2007, 15, 76) e dell’articolo 14 delle legge sulla concorrenza (RT I 2001, 56.332):
 
-20
-
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
-
-0.172.052.68
-
-azienda idrica di Volos (Etaireia Ydrefseos Voloy), gestita a norma
-della legge 890/1979;
-Aziende municipali (Dimotikes Epicheiriseis ydrefsis-apochetefsis),
-incaricate della produzione o della distribuzione idrica e istituite in
-forza della legge 1069/80 del 23 agosto 1980;
-associazioni delle autorità locali(Syndesmoi ydrefsis) gestite conformemente al codice delle autorità locali (Kodikas Dimon kai Koinotiton) applicato dal decreto presidenziale 76/1985.
-Spagna
-
-Enti per la produzione o distribuzione idrica in forza della Ley no
-7/1985 del 2 aprile 1985. Reguladora de las Bases del Régimen local
-e del Decreto Real no 781/1986 Texto Refundido Régimen local;
-Canal de Isabel II. Ley de la Comunidad Autónoma de Madrid del
-20 dicembre 1984;
-Mancomunidad de los Canales de Taibilla, Ley del 27 aprile 1946.
-
-Francia
-
-Enti preposti alla produzione od alla distribuzione d’acqua in forza
-dei testi seguenti:
-– dispositions générales sur les régies, code des communes da L
-323-1 a L 328-8, da R 323-1 a R 323-6 (dispositions générales
-sur les régies);
-– code des communes L 323-8, R 323-4 [régies directes (ou de
-fait)];
-– décret-loi du 28 décembre 1926, règlement d’administration publique du 17 février 1930;
-– code des communes da L 323-10 a L 323-13, da R 323-75 a 323132 (régies à simple autonomie financière);
-– code des communes L 323-9, da R 323-7 a R 323-74, décret du
-19 octobre 1959 (régies à personnalité morale et à autonomie financière);
-– code des communes da L 324-1 a L 324-6, da R 324-1 a R 324-13
-(gestion déléguée, concession et affermage);
-– jurisprudence administrative, circulaire intérieure du 13 décembre
-1975 (gérance);
-– code des communes R 324-6, circulaire intérieure du 13 décembre
-1975 (régie intéressée);
-– circulaire intérieure du 13 décembre 1975 (exploitation aux risques et périls);
-– décret du 20 mai 1955, loi du 7 juillet 1983 sur les sociétés
-d’économie mixte (participation à une société d’économie mixte);
-– code des communes da L 322-1 a L 322-6, da R 322-1 a R 322-4
-(dispositions communes aux régies, concessions et affermages).
+- – AS Haapsalu Veevärk
+- – AS Kuressaare Veevärk
+- – AS Narva Vesi
+- – AS Paide Vesi
+- – AS Pärnu Vesi
+- – AS Tartu Veevärk
+- – AS Valga Vesi
+- – AS Võru Vesi
 
 Irlanda
 
-Enti preposti alla produzione od alla distribuzione idrica in forza del
-Local Government (Sanitary Services) Act 1878 to 1964.
+Enti di produzione o distribuzione dell’acqua ai sensi del Local Government [Sanitary Services] Act 1878 to 1964
+
+Grecia
+
+- – «Εταιρεία Υδρεύσεως και Αποχετεύσεως Πρωτευούσης Α.Ε.» («Ε.Υ.Δ.Α.Π.» or «Ε.Υ.Δ.Α.Π. Α.Ε.»). Lo status giuridico della società è disciplinato dalla legge di consolidamento 2190/1920, dalla legge 2414/1996 in combinato disposto con le disposizioni della legge 1068/80 e della legge 2744/1999
+- – «Εταιρεία Ύδρευσης και Αποχέτευσης Θεσσαλονίκης Α.Ε.» («Ε.Υ.Α.Θ. Α.Ε.») disciplinata dalle disposizioni della legge n. 2937/2001 (GU greca 169 Α’) e della legge n. 2651/1998 (GU greca 248 Α’)
+- – «Δημοτική Επιχείρηση Ύδρευσης και Αποχέτευσης Μείζονος Περιοχής Βόλου» («ΔΕΥΑΜΒ»), che opera ai sensi della legge 890/1979
+- – «Δημοτικές Επιχειρήσεις Ύδρευσης – Αποχέτευσης» (società municipalizzate per la distribuzione dell’acqua e gli impianti di depurazione), che producono e distribuiscono l’acqua ai sensi della legge n. 1069/80 del 23 agosto 1980
+- – «Σύνδεσμοι Ύδρευσης» (consorzi municipali e comunali per la distribuzione dell’acqua), che operano ai sensi del decreto presidenziale n. 410/1995, in applicazione del Κώδικoς Δήμων και Κοινοτήτων
+- – «Δήμοι και Κοινότητες», (municipalità e comuni) che operano ai sensi del decreto legge n. 410/1995, in applicazione del Κώδικoς Δήμων και Κοινοτήτων
+
+Spagna
+
+- – Mancomunidad de Canales de Taibilla
+- – Aigües de Barcelona S.A., y sociedades filiales
+- – Canal de Isabel II
+- – Agencia Andaluza del Agua
+- – Agencia Balear de Agua y de la Calidad Ambiental
+- – Altri enti pubblici che fanno parte o dipendono dalle «Comunidades Autónomas» e dalle «Corporaciones locales» e che operano nel settore della distribuzione dell’acqua potabile
+- – Altri enti privati che godono di diritti speciali o esclusivi concessi dalle «Corporaciones locales» nel settore della distribuzione dell’acqua potabile
+
+Francia
+
+Autorità territoriali o locali ed organismi pubblici locali che esercitano attività di produzione o di distribuzione di acqua potabile:
+
+- – Régies des eaux (ad esempio: Régie des eaux de Grenoble, Régie des eaux de Megève, Régie municipale des eaux et de l’assainissement de Mont-de-Marsan, Régie des eaux de Venelles)
+- – Organismi responsabili del trasporto, dell’erogazione e della produzione di acqua (ad esempio: Syndicat des eaux d’Ile de France, Syndicat départemental d’alimentation en eau potable de la Vendée, Syndicat des eaux et de l’assainissement du Bas-Rhin, Syndicat intercommunal des eaux de la région grenobloise, Syndicat de l’eau du Var-est, Syndicat des eaux et de l’assainissement du Bas-Rhin)
 
 Italia
 
-Enti per la produzione o la distribuzione idrica in forza del Testo
-unico delle leggi sull’assunzione diretta dei pubblici servizi da parte
-dei comuni e delle province approvato con Regio Decreto 15 ottobre
-1925, n. 2578 e del Decreto del P.R. n. 902 del 4 ottobre 1986;
-21
+- – Soggetti incaricati della gestione del servizio idrico nelle sue varie fasi, ai sensi del testo unico delle leggi sull’assunzione dei pubblici servizi da parte dei comuni e delle province approvato con regio decreto 15 ottobre 1925, n. 2578, del D.P.R. 4 ottobre 1986, n. 902 nonché del decreto legislativo 18 agosto 2000, n. 267 recante il testo unico delle leggi sull’ordinamento degli enti locali, con particolare riferimento agli articoli da 112 a 116
+- – Acquedotto Pugliese S.p.A. (D.lgs. 11.5.1999 n. 141)
+- – Ente acquedotti siciliani istituito dalla legge regionale 4 settembre 1979, n. 2/2 e dalla legge regionale 9 agosto 1980, n. 81, in liquidazione con legge regionale 31 maggio 2004, n. 9 (art. 1)
+- – Ente sardo acquedotti e fognature istituito con legge del 5 luglio 1963, n. 9. Poi ESAF S.p.A. nel 2003 – confluita in ABBANOA S.p.A., ente soppresso il 29.7.2005 e posto in liquidazione con L.R. 21.4.2005 n. 7 (art. 5, comma 1) – legge finanziaria 2005
 
-0.172.052.68
+Cipro
 
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
+- – Τα Συμβούλια Υδατοπρομήθειας, distribuzione dell’acqua in aree comunali e altre aree ai sensi della περί Υδατοπρομήθειας Δημοτικών και Άλλων Περιοχών Νόμου, Κεφ.350
 
-Ente Autonomo Acquedotto Pugliese, istituito in forza del RDL 19
-ottobre 1919, n. 2060;
-Ente Acquedotti Siciliani, istituito in forza delle leggi regionali 4
-settembre 1979, n. 2/2 e 9 agosto 1980, n. 81;
-Ente Sardo Acquedotti e Fognature, istituito in forza della legge del
-5 giugno 1963 n. 9.
-Lussemburgo Servizi delle autorità locali incaricate della distribuzione idrica;
-sindacati intercomunali preposti alla produzione od alla distribuzione idrica ed istituiti in forza della loi du 14 février 1900 concernant
-la création des syndicats de communes telle qu’elle a été modifiée et
-complétée par la loi du 23 décembre 1958 et par la loi du 29 juillet
-1981 et en vertu de la loi du 31 juillet 1962 ayant pour objet le renforcement de l’alimentation en eau potable du grand-duché de
-Luxembourg à partir du réservoir d’Esch-sur-Sûre.
+Lettonia
+
+- – SIA «Rīgas ūdens» e altri soggetti di diritto pubblico e privato che producono, trasportano e distribuiscono acqua potabile a una sistema fisso e che effettuano acquisti in conformità della legge Par iepirkumu sabiedrisko pakalpojumu sniedzēju vajadzībām
+
+Lituania
+
+- – Enti di cui all’articolo 70, paragrafi 1 e 2, della legge sugli appalti pubblici della Repubblica di Lituania (Gazzetta ufficiale n. 84-2000, 1996; n. 4-102, 2006) e che effettuano attività di produzione, trasporto o distribuzione di acqua potabile in conformità della legge sull’acqua potabile e sulla gestione delle acque reflue della Repubblica di Lituania (Gazzetta ufficiale n. 82‑3260, 2006)
+
+Lussemburgo
+
+- – Servizi degli enti locali responsabili della distribuzione dell’acqua
+- – Consorzi di autorità locali di produzione o distribuzione di acqua, istituiti dalla Loi concernant la création des syndicats de communes, del 23 febbraio 2001, modificata e completata dalla legge del 23 dicembre 1958 e dalla legge del 29 luglio 1981 e dalla Loi ayant pour objet le renforcement de l’alimentation en eau potable du Grand-Duché du Luxembourg à partir du réservoir d’Esch-sur-Sûre, del 31 luglio 1962
+- – Syndicat de communes pour la construction, l’exploitation et l’entretien de la conduite d’eau du Sud-Est – SESE
+- – Syndicat des Eaux du Barrage d’Esch-sur-Sûre – SEBES
+- – Syndicat intercommunal pour la distribution d’eau dans la région de l’Est – SIDERE
+- – Syndicat des Eaux du Sud – SES
+- – Syndicat des communes pour la construction, l’exploitation et l’entretien d’une distribution d’eau à Savelborn- Freckeisen
+- – Syndicat pour la distribution d’eau dans les communes de Bous, Dalheim, Remich, Stadtbredimus et Waldbredimus – R
+- – Syndicat de distribution d’eau des Ardennes – DEA
+- – Syndicat de communes pour la construction, l’exploitation et l’entretien d’une distribution d’eau dans les communes de Beaufort, Berdorf et Waldbillig
+- – Syndicat des eaux du Centre – SEC
+
+Ungheria
+
+- – Enti che producono, trasportano o distribuiscono acqua potabile ai sensi degli articoli 162 e 163 della 2003. évi CXXIX. törvény a közbeszerzésekről e della 1995. évi LVII. törvény a villamos energiáról
+
+Malta
+
+- – Korporazzjoni għas-Servizzi ta’ l-Ilma (Società per i servizi idrici)
+- – Korporazzjoni għas-Servizzi ta’ l-Ilma (Servizi di desalinizzazione dell’acqua)
+
 Paesi Bassi
 
-Enti di produzione o distribuzione idrica soggetti alla Waterleidingwet van 6 april 1957, modificata dalle leggi del 30 giugno 1967,
-10 settembre 1975, 23 giugno 1976, 30 settembre 1981, 25 gennaio
-1984, 29 gennaio 1986.
+Enti di produzione o distribuzione dell’acqua ai sensi della Waterleidingwet
 
 Austria
 
-Enti delle autorità locali (Gemeinden) e associazioni delle autorità
-locali (Gemeindeverbände) per la produzione, il trasporto o la distribuzione d’acqua potabile, istituiti in forza delle Wasserversorgungsgesetze dei nove Länder.
+Autorità locali e consorzi di autorità locali che producono, trasportano e distribuiscono acqua potabile ai sensi delle Wasserversorgungsgesetze dei nove Länder federali
+
+Polonia
+
+Società di gestione dell’acqua e delle fognature ai sensi della ustawa z dnia 7 czerwca 2001 r., o zbiorowym zaopatrzeniu w wodę i zbiorowym odprowadzaniu ścieków, che effettuano attività economiche finalizzate alla fornitura di servizi idrici o fognari al pubblico, fra cui:
+
+- – AQUANET S.A., Poznań
+- – Górnośląskie Przedsiębiorstwo Wodociągów S.A. w Katowicach
+- – Miejskie Przedsiębiorstwo Wodociągów i Kanalizacji S.A. w Krakowie
+- – Miejskie Przedsiębiorstwo Wodociągów i Kanalizacji Sp. z o. o. Wrocław
+- – Miejskie Przedsiębiorstwo Wodociągów i Kanalizacji w Lublinie Sp. z o.o.
+- – Miejskie Przedsiębiorstwo Wodociągów i Kanalizacji w m. st. Warszawie S.A.
+- – Rejonowe Przedsiębiorstwo Wodociągów i Kanalizacji w Tychach S.A.
+- – Rejonowe Przedsiębiorstwo Wodociągów i Kanalizacji Sp. z o.o. w Zawierciu
+- – Rejonowe Przedsiębiorstwo Wodociągów i Kanalizacji w Katowicach S.A.
+- – Wodociągi Ustka Sp. z o.o.
+- – Zakład Wodociągów i Kanalizacji Sp. z o.o. Łódź
+- – Zakład Wodociągów i Kanalizacji Sp. z o.o., Szczecin
 
 Portogallo
 
-Empresa Pública das Águas Livres, preposta alla produzione od alla
-distribuzione idrica in forza del Decreto-Lei no 190/81 de 4 de Julho
-de 1981;
-servizi delle autorità locali per la produzione o la distribuzione idrica.
+- – Sistemi intercomunali – Imprese che associano lo Stato o altri soggetti pubblici, con posizione maggioritaria nel capitale sociale, e imprese private ai sensi del Decreto-Lei No 379/93 del 5 novembre 1993, modificato dal Decreto-Lei No 176/99 del 25 ottobre 1999, dal Decreto-Lei No 439-A/1999 del 29 ottobre 1999 e dal Decreto-Lei No 103/2003 del 23 maggio 2003. È consentita l’amministrazione diretta da parte dello Stato
+- – Sistemi municipali – Comuni, associazioni di comuni, servizi municipalizzati, imprese con capitale interamente pubblico o a maggioranza pubblico o imprese private, ai sensi della Lei 53-F/2006, del 29 dicembre 2006, e del Decreto-Lei No 379/93 del 5 novembre 1993, modificato dal Decreto-Lei No 176/1999 del 25 ottobre 1999, del Decreto-Lei No 439-A/1999 del 29 ottobre 1999 e del Decreto-Lei No 103/2003 del 23 maggio 2003.
+
+Romania
+
+Departamente ale autorităților locale și companii care produc, transportă și distribuie apă (dipartimenti degli enti locali e società che producono, trasportano e distribuiscono l’acqua); ad esempio:
+
+- – S.C. APA – C.T.T.A. S.A. Alba Iulia, Alba
+- – S.C. APA – C.T.T.A. S.A. Filiala Alba Iulia S.A., Alba Iulia, Alba
+- – S.C. APA – C.T.T.A. S.A. Filiala Blaj, Blaj, Alba
+- – Compania de Apă Arad
+- – S.C. Aquaterm AG 98 S.A. Curtea de Argeş, Argeş
+- – S.C. APA Canal 2000 S.A. Piteşti, Argeş
+- – S.C. APA Canal S.A. Oneşti, Bacău
+- – Compania de Apă-Canal, Oradea, Bihor
+- – R.A.J.A. Aquabis Bistriţa, Bistriţa-Năsăud
+- – S.C. APA Grup S.A. Botoşani, Botoşani
+- – Compania de Apă, Braşov, Braşov
+- – R.A. APA, Brăila, Brăila
+- – S.C. Ecoaquasa Sucursala Călăraşi, Călăraşi, Călăraşi
+- – S.C. Compania de Apă Someş S.A., Cluj, Cluj-Napoca
+- – S.C. Aquasom S.A. Dej, Cluj
+- – Regia Autonomă Judeţeană de Apă, Constanţa, Constanţa
+- – R.A.G.C. Târgovişte, Dâmboviţa
+- – R.A. APA Craiova, Craiova, Dolj
+- – S.C. Apa-Canal S.A., Baileşti, Dolj
+- – S.C. Apa-Prod S.A. Deva, Hunedoara
+- – R.A.J.A.C. Iaşi, Iaşi
+- – Direcţia Apă-Canal, Paşcani, Iaşi
+- – Societatea Naţională a Apelor Minerale (SNAM)
+
+Slovenia
+
+Enti che producono, trasportano o distribuiscono acqua potabile, in conformità all’atto di concessione ai sensi della Zakon o varstvu okolja (Uradni list RS, 32/93, 1/96) e delle decisioni adottate dai comuni:
+
+| Mat. št. | Naziv | Poštna Št. | Kraj |
+|---|---|---|---|
+| 5015731 | Javno komunalno podjetje Komunala Trbovlje d.o.o. | 1420 | Trbovlje |
+| 5067936 | Komunala d.o.o. javno podjetje Murska Sobota | 9000 | Murska Sobota |
+| 5067804 | Javno Komunalno Podjetje Komunala Kočevje d.o.o. | 1330 | Kočevje |
+| 5075556 | Loška komunala, oskrba z vodo in plinom, d.d. Škofja Loka | 4220 | Škofja Loka |
+| 5222109 | Komunalno podjetje Velenje d.o.o. izvajanje komunalnih dejavnosti d.o.o. | 3320 | Velenje |
+| 5072107 | Javno komunalno podjetje Slovenj Gradec d.o.o. | 2380 | Slovenj Gradec |
+| 1122959 | Komunala javno komunalno podjetje d.o.o. Gornji Grad | 3342 | Gornji Grad |
+| 1332115 | Režijski obrat občine Jezersko | 4206 | Jezersko |
+| 1332155 | Režijski obrat občine Komenda | 1218 | Komenda |
+| 1357883 | Režijski obrat občine Lovrenc na Pohorju | 2344 | Lovrenc <br>Na Pohorju |
+| 1563068 | Komuna, javno komunalno podjetje d.o.o. Beltinci | 9231 | Beltinci |
+| 1637177 | Pindža javno komunalno podjetje d.o.o. Petrovci | 9203 | Petrovci |
+| 1683683 | Javno podjetje EDŠ – ekološka družba, d.o.o. Šentjernej | 8310 | Šentjernej |
+| 5015367 | Javno podjetje Kovod Postojna, vodovod, kanalizacija, d.o.o., Postojna | 6230 | Postojna |
+| 5015707 | Komunalno podjetje Vrhnika proizvodnja in distribucija vode, d.d. | 1360 | Vrhnika |
+| 5016100 | Komunalno podjetje Ilirska Bistrica | 6250 | Ilirska Bistrica |
+| 5046688 | Javno podjetje Vodovod – kanalizacija, d.o.o. Ljubljana | 1000 | Ljubljana |
+| 5062403 | Javno podjetje Komunala Črnomelj d.o.o. | 8340 | Črnomelj |
+| 5063485 | Komunala Radovljica, javno podjetje za komunalno dejavnost, d.o.o. | 4240 | Radovljica |
+| 5067731 | Komunala Kranj, javno podjetje, d.o.o. | 4000 | Kranj |
+| 5067758 | Javno podjetje Komunala Cerknica d.o.o. | 1380 | Cerknica |
+| 5068002 | Javno komunalno podjetje Radlje ob Dravi d.o.o. | 2360 | Radlje Ob Dravi |
+| 5068126 | JKP, javno komunalno podjetje d.o.o. Slovenske Konjice | 3210 | Slovenske Konjice |
+| 5068134 | Javno komunalno podjetje Žalec d.o.o. | 3310 | Žalec |
+| 5073049 | Komunalno podjetje ormož d.o.o. | 2270 | Ormož |
+| 5073103 | Kop javno komunalno podjetje Zagorje ob Savi, d.o.o. | 1410 | Zagorje Ob Savi |
+| 5073120 | Komunala Novo mesto d.o.o., javno podjetje | 8000 | Novo Mesto |
+| 5102103 | Javno komunalno podjetje Log d.o.o. | 2390 | Ravne Na Koroškem |
+| 5111501 | Okp javno podjetje za komunalne storitve Rogaška Slatina d.o.o. | 3250 | Rogaška Slatina |
+| 5112141 | Javno podjetje komunalno stanovanjskopodjetje Litija, d.o.o. | 1270 | Litija |
+| 5144558 | Komunalno podjetje Kamnik d.d. | 1241 | Kamnik |
+| 5144574 | Javno komunalno podjetje Grosuplje d.o.o. | 1290 | Grosuplje |
+| 5144728 | Ksp Hrastnik komunalno – stanovanjsko podjetje d.d. | 1430 | Hrastnik |
+| 5145023 | Komunalno podjetje Tržič d.o.o. | 4290 | Tržič |
+| 5157064 | Komunala Metlika javno podjetje d.o.o. | 8330 | Metlika |
+| 5210461 | Komunalno stanovanjska družba d.o.o. Ajdovščina | 5270 | Ajdovščina |
+| 5213258 | Javno komunalno podjetje Dravograd | 2370 | Dravograd |
+| 5221897 | Javno podjetje Komunala d.o.o. Mozirje | 3330 | Mozirje |
+| 5227739 | Javno komunalno podjetje Prodnik d.o.o. | 1230 | Domžale |
+| 5243858 | Komunala Trebnje d.o.o. | 8210 | Trebnje |
+| 5254965 | Komunala, komunalno podjetje d.o.o., Lendava | 9220 | Lendava – Lendva |
+| 5321387 | Komunalno podjetje Ptuj d.d. | 2250 | Ptuj |
+| 5466016 | Javno komunalno podjetje Šentjur d.o.o. | 3230 | Šentjur |
+| 5475988 | Javno podjetje Komunala Radeče d.o.o. | 1433 | Radeče |
+| 5529522 | Radenska-Ekoss, podjetje za stanovanjsko, komunalno in ekološko dejavnost, Radenci d.o.o. | 9252 | Radenci |
+| 5777372 | Vit-Pro d.o.o. Vitanje; Komunala Vitanje, javno podjetje d.o.o. | 3205 | Vitanje |
+| 5827558 | Komunalno podjetje Logatec d.o.o. | 1370 | Logatec |
+| 5874220 | Režijski obrat občine Osilnica | 1337 | Osilnica |
+| 5874700 | Režijski obrat občine Turnišče | 9224 | Turnišče |
+| 5874726 | Režijski obrat občine Črenšovci | 9232 | Črenšovci |
+| 5874734 | Režijski obrat občine Kobilje | 9223 | Dobrovnik |
+| 5881820 | Režijski obrat občina Kanal ob Soči | 5213 | Kanal |
+| 5883067 | Režijski obrat občina Tišina | 9251 | Tišina |
+| 5883148 | Režijski obrat občina Železniki | 4228 | Železniki |
+| 5883342 | Režijski obrat občine Zreče | 3214 | Zreče |
+| 5883415 | Režijski obrat občina Bohinj | 4264 | Bohinjska Bistrica |
+| 5883679 | Režijski obrat občina Črna na Koroškem | 2393 | Črna Na Koroškem |
+| 5914540 | Vodovod – Kanalizacija javno podjetje d.o.o. Celje | 3000 | Celje |
+| 5926823 | JEKO – IN, javno komunalno podjetje, d.o.o., Jesenice | 4270 | Jesenice |
+| 5945151 | Javno komunalno podjetje Brezovica d.o.o. | 1352 | Preserje |
+| 5156572 | Kostak, komunalno in stavbno podjetje d.d. Krško | 8270 | Krško |
+| 1162431 | Vodokomunalni sistemi izgradnja in vzdrževanje vodokomunalnih sistemov d.o.o. Velike Lašče |  | Velike Lašče |
+| 1314297 | Vodovodna zadruga Golnik, z.o.o. | 4204 | Golnik |
+| 1332198 | Režijski obrat občine Dobrovnik | 9223 | Dobrovnik – Dobronak |
+| 1357409 | Režijski obrat občine Dobje | 3224 | Dobje Pri Planini |
+| 1491083 | Pungrad, javno komunalno podjetje d.o.o. Bodonci | 9265 | Bodonci |
+| 1550144 | Vodovodi in kanalizacija Nova Gorica d.d. | 5000 | Nova<br>Gorica |
+| 1672860 | Vodovod Murska Sobota javno podjetje d.o.o. | 9000 | Murska Sobota |
+| 5067545 | Komunalno stanovanjsko podjetje Brežice d.d. | 8250 | Brežice |
+| 5067782 | Javno podjetje – Azienda publica Rižanski vodovod Koper d.o.o. – S.R.L. | 6000 | Koper – Capodistria |
+| 5067880 | Mariborski vodovod javno podjetje D.D. | 2000 | Maribor |
+| 5068088 | Javno podjetje Komunala d.o.o. Sevnica | 8290 | Sevnica |
+| 5072999 | Kraški vodovod Sežana javno podjetje d.o.o. | 6210 | Sežana |
+| 5073251 | Hydrovod d.o.o. Kočevje | 1330 | Kočevje |
+| 5387647 | Komunalno-stanovanjsko podjetje Ljutomer d.o.o. | 9240 | Ljutomer |
+| 5817978 | Vodovodna zadruga Preddvor, z.b.o. | 4205 | Preddvor |
+| 5874505 | Režijski obrat občina Laško |  | Laško |
+| 5880076 | Režijski obrat občine Cerkno | 5282 | Cerkno |
+| 5883253 | Režijski obrat občine Rače Fram | 2327 | Rače |
+| 5884624 | Vodovodna zadruga Lom, z.o.o. | 4290 | Tržič |
+| 5918375 | Komunala, javno podjetje, Kranjska Gora, d.o.o. | 4280 | Kranjska Gora |
+| 5939208 | Vodovodna zadruga Senično, z.o.o. | 4294 | Križe |
+| 1926764 | Ekoviz d.o.o. | 9000 | Murska Sobota |
+| 5077532 | Komunala Tolmin, javno podjetje d.o.o. | 5220 | Tolmin |
+| 5880289 | Občina Gornja Radgona | 9250 | Gornja Radgona |
+| 1274783 | Wte Wassertechnik Gmbh, podružnica Kranjska Gora | 4280 | Kranjska Gora |
+| 1785966 | Wte Bled d.o.o. | 4260 | Bled |
+| 1806599 | Wte Essen | 3270 | Laško |
+| 5073260 | Komunalno stanovanjsko podjetje d.d. Sežana | 6210 | Sežana |
+| 5227747 | Javno podjetje centralna čistilna naprava Domžale – Kamnik d.o.o. | 1230 | Domžale |
+| 1215027 | Aquasystems gospodarjenje z vodami d.o.o. | 2000 | Maribor |
+| 1534424 | Javno komunalno podjetje d.o.o. Mežica | 2392 | Mežica |
+| 1639285 | Čistilna naprava Lendava d.o.o. | 9220 | Lendava – Lendva |
+| 5066310 | Nigrad javno komunalno Podjetje d.d. | 2000 | Maribor |
+| 5072255 | Javno podjetje-Azienda Pubblica Komunala Koper, d.o.o. – S.R.L. | 6000 | Koper – Capodistria |
+| 5156858 | Javno podjetje Komunala Izola, d.o.o. Azienda Pubblica Komunala Isola, S.R.L. | 6310 | Izola – Isola |
+| 5338271 | Gop gradbena, organizacijska in prodajna dejavnost, d.o.o. | 8233 | Mirna |
+| 5708257 | Stadij, d.o.o., Hruševje | 6225 | Hruševje |
+| 5144647 | Komunala, javno komunalno podjetje Idrija, d.o.o. | 5280 | Idrija |
+| 5105633 | Javno podjetje Okolje Piran | 6330 | Piran – Pirano |
+| 5874327 | Režijski obrat občina Kranjska Gora | 4280 | Kranjska Gora |
+| 1197380 | Čista narava, javno komunalno podjetje d.o.o. Moravske Toplice | 9226 | Moravske Toplice |
+
+Slovacchia
+
+- – Enti che gestiscono sistemi idrici pubblici in relazione alla produzione o al trasporto e alla distribuzione di acqua potabile al pubblico sulla base di una licenza commerciale e di un certificato di competenza professionale per la gestione di sistemi idrici pubblici concessi ai sensi della legge n. 442/2002 Coll., modificata dalle leggi n. 525/2003 Coll., n. 364/2004 Coll., n. 587/2004 Coll. e n. 230/2005 Coll.
+- – Enti gestori di impianti di gestione delle acque nel rispetto delle condizioni di cui alla legge n. 364/2004 Coll., modificata dalle leggi n. 587/2004 Coll. e n. 230/2005 Coll., sulla base dell’autorizzazione rilasciata ai sensi della legge n. 135/1994, modificata dalle leggi n. 52/1982 Coll., n. 595/1990 Coll., n. 128/1991 Coll., n. 238/1993 Coll., n. 416/2001 Coll., n. 533/2001 Coll., e contemporaneamente assicurano il trasporto o la distribuzione di acqua potabile al pubblico ai sensi della legge n. 442/2002 Coll. modificata dalle leggi n. 525/2003 Coll., n. 364/2004 Coll., n. 587/2004 Coll. e n. 230/2005 Coll.
+
+Per esempio:
+
+- – Bratislavská vodárenská spoločnosť, a.s.
+- – Západoslovenská vodárenská spoločnosť, a.s.
+- – Považská vodárenská spoločnosť, a.s.
+- – Severoslovenské vodárne a kanalizácie, a.s.
+- – Stredoslovenská vodárenská spoločnosť, a.s.
+- – Podtatranská vodárenská spoločnosť, a.s.
+- – Východoslovenská vodárenská spoločnosť, a.s.
 
 Finlandia
 
-Enti per la produzione, il trasporto o la distribuzione di acqua potabile in forza dell’articolo 1 della Laki yleisistä vesi- ja viemärilaitoksista (982/77) del 23 dicembre 1977.
+- – Autorità di fornitura dell’acqua rientranti nell’ambito di applicazione dell’articolo 3 della vesihuoltolaki//lagen om vattenjänster (119/2001)
 
 Svezia
 
-Autorità locali e società municipali per la produzione, il trasporto o
-la distribuzione di acqua potabile in forza della Lag (1970:244) om
-allmänna vatten- och avloppsanläggningar.
+Autorità locali e aziende municipalizzate che producono, trasportano o distribuiscono acqua potabile in virtù della lagen (2006:412) om allmänna vatten- och avloppsanläggningar
 
 Regno Unito
 
-Water Companies, preposte alla produzione od alla distribuzione
-idrica in forza dei Water Acts 1945 e 1989;
-Central Scotland Water Development Board, preposto alla produzione idrica e Water Authorities, preposte alla produzione od alla distribuzione idrica in forza del Water (Scotland) Act 1980;
-Department of the Environment for Northern Ireland, preposto alla
-produzione ed alla distribuzione idrica in forza del Water and
-Sewerage (Northern Ireland) Order 1973.
+- – Le imprese designate quali «water undertaker» (impresa responsabile dei servizi idrici) o «sewerage undertaker» (impresa responsabile dei servizi fognari) ai sensi del Water Industry Act 1991
+- – Le autorità responsabili della gestione delle acque e delle fognature istituite dall’articolo 62 del Local Government etc (Scotland) Act 1994
+- – The Department for Regional Development (Northern Ireland)
 
-22
+# b) Produzione, trasporto o distribuzione di energia elettrica
 
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
-
-0.172.052.68
-
-b) Produzione, trasporto o distribuzione di energia elettrica
 Belgio
 
-Enti incaricati della produzione, del trasporto o della distribuzione
-di energia elettrica in forza dell’articolo 5 ’Des régies communales
-et intercommunales’ della loi du 10 mars 1925 sur les distributions
-d’énergie électrique;
-enti incaricati del trasporto o della distribuzione di energia elettrica
-in forza della loi relative aux intercommunales del 22 dicembre
-1986;
-Ebes, Intercom, Unerg e altri enti incaricati della produzione, del
-trasporto o della distribuzione di energia elettrica e titolari di una
-concessione per la distribuzione in forza dell’articolo 8 ’Les concessions communales et intercommunales’ della loi du 10 mars 1925
-sur les distributions d’énergie électrique;
-Société publique de production d’électricité (SPE).
+- – Società comunali e intercomunali, per questa parte delle loro attività
+- – SPE/ Elektriciteitsproductie Maatschappij
+- – Electrabel/ Electrabel
+- – Elia
+
+Bulgaria
+
+Enti titolari di una licenza per la produzione, il trasporto, la distribuzione, l’erogazione o la fornitura al pubblico di elettricità ai sensi dell’articolo 39, paragrafo 1, della Закона за енергетиката (обн., ДВ, бр.107/ 9.12.2003):
+
+- – АЕЦ Козлодуй – ЕАД
+- – Болкан Енерджи АД
+- – Брикел – ЕАД
+- – Българско акционерно дружество Гранитоид АД
+- – Девен АД
+- – ЕВН България Електроразпределение АД
+- – ЕВН България Електроснабдяване АД
+- – ЕЙ И ЕС – 3С Марица Изток 1
+- – Енергийна компания Марица Изток III – АД
+- – Енерго-про България – АД
+- – ЕОН България Мрежи АД
+- – ЕОН България Продажби АД
+- – ЕРП Златни пясъци АД
+- – ЕСО ЕАД
+- – ЕСП «Златни пясъци» АД
+- – Златни пясъци-сервиз АД
+- – Калиакра Уинд Пауър АД
+- – НЕК ЕАД
+- – Петрол АД
+- – Петрол Сторидж АД
+- – Пиринска Бистрица-Енергия АД
+- – Руно-Казанлък АД
+- – Сентрал хидроелектрик дьо Булгари ЕООД
+- – Слънчев бряг АД
+- – ТЕЦ – Бобов Дол ЕАД
+- – ТЕЦ – Варна ЕАД
+- – ТЕЦ «Марица 3» – АД
+- – ТЕЦ Марица Изток 2 – ЕАД
+- – Топлофикация Габрово – ЕАД
+- – Топлофикация Казанлък – ЕАД
+- – Топлофикация Перник – ЕАД
+- – Топлофикация Плевен – ЕАД
+- – ЕВН България Топлофикация – Пловдив – ЕАД
+- – Топлофикация Русе – ЕАД
+- – Топлофикация Сливен – ЕАД
+- – Топлофикация София – ЕАД
+- – Топлофикация Шумен – ЕАД
+- – Хидроенергострой ЕООД
+- – ЧЕЗ България Разпределение АД
+- – ЧЕЗ Електро България АД
+
+Repubblica ceca
+
+Tutti gli enti aggiudicatori che forniscono servizi nel settore dell’elettricità conformemente all’articolo 4, paragrafo 1, lettera c), della legge n. 137/2006 sugli appalti pubblici, e successive modificazioni
+
+Ad esempio:
+
+- – ČEPS, a.s.
+- – ČEZ, a. s.
+- – Dalkia Česká republika, a.s.
+- – PREdistribuce, a.s.
+- – Plzeňská energetika a.s.
+- – Sokolovská uhelná, právní nástupce,a.s.
 
 Danimarca
 
-Enti incaricati della produzione o del trasporto di energia elettrica in
-forza di una licenza concessa conformemente all’art. 3, par. 1, della
-lov nr 54 af 25 februar 1976 om elforsyning, jf bekendtgoerelse nr
-607 af 17 december 1976 om elforsyningslovens anvendelsesomraade;
-enti che distribuiscono energia elettrica conformemente all’art. 3,
-par. 2, della lov nr 54 af 25 februar 1976 om elsorsyning, jf bekendtgoerelse nr 607 af 17 december 1976 om elforsyningslovens
-anvendelsesomraede e (in base ad autorizzazioni d’esproprio) in forza degli articoli da 10 a 15 della lov om electriske staerkstroemsanlaeg, jf lovbekendtgoer else nr 669 af 28 december 1977.
+- – Enti di produzione di energia elettrica in virtù di una licenza concessa ai sensi dell’articolo 10 della lov om elforsyning, cfr. regolamento di consolidamento n. 1115 dell’8 novembre 2006
+- – Enti di trasporto di energia elettrica in virtù di una licenza concessa ai sensi dell’articolo 19 della lov om elforsyning, cfr. regolamento di consolidamento n. 1115 dell’8 novembre 2006
+- – Energinet Danmark o sue controllate al 100% ai sensi della lov om Energinet Danmark § 2, stk. 2 og 3, cfr. il regolamento di consolidamento n. 384 del 20 dicembre 2004
 
 Germania
 
-Enti incaricati della produzione, del trasporto o della distribuzione
-di energia elettrica in forza dell’art. 2, par. 2 della Gesetz zur Foerderung der Energiewirtschaft (Energiewirtschaftsgesetz) del 13 dicembre 1935, modificata da ultimo dalla Gesetz del 19 dicembre
-1977, e produzioni autonome di energia elettrica purché rientranti
-nel campo di applicazione della direttiva, in forza dell’articolo 2, paragrafo 5.
+Autorità locali, organismi di diritto pubblico o consorzi di organismi di diritto pubblico o di imprese pubbliche che forniscono energia ad altre imprese, gestiscono una rete di approvvigionamento energetico o hanno il potere di disporre di una rete di approvvigionamento energetico in virtù della proprietà ai sensi dell’articolo 3, paragrafo 18, della Gesetz über die Elektrizitäts-und Gasversorgung (Energiewirtschaftsgesetz) del 24 aprile 1998, modificata da ultimo il 9 dicembre 2006
 
-Grecia
+Estonia
 
-Dimosia Epicheirisi Ilektrismoy, società pubblica di energia elettrica
-istituita in forza della legge 1468 del 2 agosto 1950 Peri idryseos
-Dimosias Epicheiriseos Ilektrismoy, gestita a norma della legge
-57/85 Domi, rolos kai tropos dioikisis kai leitoyrgias tis koinonikopoiimenis Dimosias Epicheirisis Ilektrismoy.
+Enti che operano ai sensi dell’articolo 10, paragrafo 3, della legge sugli appalti pubblici (RT I 21/02/2007, 15, 76) e dell’articolo 14 delle legge sulla concorrenza (RT I 2001, 56.332):
 
-Spagna
-
-Enti incaricati della produzione, del trasporto o della distribuzione
-di energia elettrica in forza dell’articolo 1 del Decreto de 12 de marzo de 1954, in approvazione del Reglamento de verificaciones
-eléctricas y regularidad en el suministro de Energía et du Decreto
-2617/1966, de 20 de octubre, sull’autorizzazione amministrativa in
-materia di impianti elettrici;
-Red Eléctrica de España SA, istituita in forza del Real Decreto
-91/1985 del 23 gennaio 1985.
-
-23
-
-0.172.052.68
-
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
-
-Francia
-
-Électricité de France, istituita e gestita in forza della loi 46/6288 du
-8 avril 1946 sur la nationalisation de l’électricité et du gaz;
-enti (a compartecipazione statale o pubblici) che distribuiscono
-energia elettrica, contemplati dall’articolo 23 della loi 48/1260 du
-12 agosto 1948 portant modification des lois 46/6288 du 8 avril
-1946 et 46/2298 du 21 octobre 1946 sur la nationalisation de
-l’éléctricité et du gaz;
-Compagnie nationale du Rhône.
+- – AS Eesti Energia
+- – OÜ Jaotusvõrk (Jaotusvõrk LLC)
+- – AS Narva Elektrijaamad
+- – OÜ Põhivõrk
 
 Irlanda
 
-Electricity Supply Board (ESB), istituito e gestito in forza
-dell’Electricity Supply Act 1927.
-
-Italia
-
-Ente nazionale per l’energia elettrica istituito dalla legge n 1643 del
-6 dicembre 1962, approvata dal Decreto n.1720 del 21 dicembre
-1965;
-enti che beneficiano di un’autorizzazione in forza dell’articolo 4, paragrafo 5 o 8 della legge del 6 dicembre 1962, n. 1643 - Istituzione
-dell’Ente nazionale per l’energia elettrica e trasferimento ad esso
-delle imprese esercenti le industrie elettriche;
-enti che beneficiano di una concessione in forza dell’articolo 20 del
-Decreto del Presidente della Repubblica del 18 marzo 1965, n.342 Norme integrative della legge del 6 dicembre 1962, n.1643 e norme
-relative al coordinamento e all’esercizio delle attività elettriche esercitate da enti ed imprese diverse dell’Ente nazionale per l’energia
-elettrica.
-
-Lussemburgo Compagnie grand-ducale d’électricité de Luxembourg, che produce
-o distribuisce energia elettrica in forza della convention du 11 novembre 1927 concernant l’établissement et l’exploitation des
-réseaux de distribution d’énergie électrique dans le grand-duché de
-Luxembourg, approvata con la legge del 4 gennaio 1928;
-Société électrique de l’Our (SEO);
-Syndicat de communes SIDOR.
-Paesi Bassi
-
-Elektriciteitsproduktie Oost-Nederland.
-Elektriciteitsbedrijf Utrecht-Noord-Holland-Amsterdam (UNA);
-Elektriciteitsbedrijf Zuid-Holland (EZH);
-Elektriciteitsproduktiemaatschappij Zuid-Nederland (EPZ);
-Provinciale Zeeuwse Energie Maatschappij (PZEM);
-Samenwerkende Elektriciteitsbedrijven (SEP);
-enti preposti alla distribuzione di energia elettrica in forza di
-un’autorizzazione (vergunning) accordata dalle autorità provinciali a
-norma della Provinciewet.
-
-Austria
-
-Enti che producono, trasportano o distribuiscono in forza della seconda Verstaatlichungsgesetz (BGBl. n° 81/1947) e
-dell’Elektrizitaetswirtschaftsgesetz (BGBl. n° 260/1975), ivi comprese le Elektrizitaetswirtschaftsgesetze dei nove Länder.
-
-Portogallo
-
-Electricidade de Portugal (EDP), istituita in forza del Decreto-Lei no
-502/76 de 30 de Junho de 1976;
-
-24
-
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
-
-0.172.052.68
-
-servizi delle autorità locali che distribuiscono energia elettrica in
-forza dell’articolo 1 del Decreto-Lei no 344-B/82 de 1 de Setembro
-de 1982, modificato dal Decreto-Lei no 297/86 de 19 de Setembro
-de 1986;
-enti preposti alla produzione di energia elettrica in forza del Decreto-Lei no 189/88 de 27 de Maio de 1988;
-produttori indipendenti di energia elettrica in forza del Decreto-Lei
-no 189/88 de 27 de Maio de 1988;
-Empresa de Electricidade dos Açores - EDA, EP, istituita in forza
-del Decreto Regional no 16/80 de 21 de Agosto de 1980;
-Empresa de Electricidade da Madeira, EP, istituita coll Decreto-Lei
-no 12/74 de 17 de Janeiro de 1974 e regionalizzata in forza del Decreto-Lei no 31/79 de 24 de Fevereiro de 1979 e del Decreto-Lei no
-91/79 de 19 de Abril de 1979.
-Finlandia
-
-Enti preposti alla produzione, al trasporto od alla distribuzione di
-energia elettrica in forza di una concessione a norma dell’articolo 27
-della Saehkoelaki (319/79) del 16 marzo 1979.
-
-Svezia
-
-Enti che trasportano o distribuiscono energia elettrica in base ad una
-concessione accordata in forza della Lag (1902:71 s. 1) innefattande
-vissa bestaemmelser om elektriska anlaeggningar.
-
-Regno Unito
-
-Central Electricity Generating Board e Area Electricity Boards, preposti alla produzione, al trasporto od alla distribuzione di energia
-elettrica in forza dell’Electricity Act 1947 e dell’Electricity Act
-1957;
-North of Scotland Hydro-Electricity Board (NSHB), preposto alla
-produzione, al trasporto ed alla distribuzione di energia elettrica in
-forza dell’Electricity (Scotland) Act 1979;
-South of Scotland Electricity Board (SSEB) preposto alla produzione, al trasporto ed alla distribuzione di energia elettrica in forza
-dell’Electricity (Scotland) Act 1979;
-Northern Ireland Electricity Service (NIES), istituito con
-l’Electricity Supply (Northern IRLANDA) Order 1972.
-
-c) Enti aggiudicatori nel campo i servizi di ferrovie urbane, sistemi automatizzati,
-tram, filobus, autobus o trasporti via cavo
-Belgio
-
-Société nationale des chemins de fer vicinaux (SNCV)/Nationale
-Maatschappij van Buurtspoorwegen (NMB);
-enti che prestano servizi di trasporto pubblico in base ad un contratto di concessione con la SNCV in forza degli articoli 16 e 21
-dell’arrêté du 30 décembre 1946 relatif aux transports rémunérés de
-voyageurs par route effectués par autobus et par autocars;
-Société des transports intercommunaux de Bruxelles (STIB);
-Maatschappij van het Intercommunaal Vervoer te Antwerpen
-(MIVA);
-Maatschappij van het Intercommunaal Vervoer te Gent (MIVG);
-Société des transports intercommunaux de Charleroi (STIC);
-
-25
-
-0.172.052.68
-
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
-
-Société des transports intercommunaux de la région liégeoise
-(STIL);
-Société des transports intercommunaux de l’agglomération verviétoise (STIAV), e altri enti istituiti in forza della loi relative à la
-création de sociétés de transport en commun urbains/Wet betreffende de oprichting van maatschappijen voor stedelijk gemeenschappelijk vervoer du 22 février 1962;
-enti che prestano servizi di trasporto pubblico in base ad un contratto con la STIB o con altri enti di trasporto in forza rispettivamente dell’articolo 10 o dell’articolo 11 dell’arrêté royal 140 du
-30 décembre 1982 relatif aux mesures d’assainissement applicables
-à certains organismes d’intérêt public dépendant du ministère des
-communications.
-Danimarca
-
-Danske Statsbaner (DSB);
-enti che forniscono servizi di autobus al pubblico (almindelig rutekoersel) in base ad un’autorizzazione accordata in forza della lov nr.
-115 af 29. marts 1978 om buskoersel.
-
-Germania
-
-Enti autorizzati a fornire al pubblico servizi di trasporto a breve
-distanza (oeffentlichen Personennahverkehr) in forza della
-Personenbefoerderungsgesetz vom 21. Maerz 1961, modificata da
-ultimo il 25 luglio 1989.
+- – The Electricity Supply Board
+- – ESB Independent Energy [ESBIE – fornitura di energia elettrica]
+- – Synergen Ltd. [generazione di energia elettrica]
+- – Viridian Energy Supply Ltd. [fornitura di energia elettrica]
+- – Huntstown Power Ltd. [generazione di energia elettrica]
+- – Bord Gáis Éireann [fornitura di energia elettrica]
+- – Fornitori e produttori di energia elettrica titolari di licenza ai sensi dell’Electricity Regulation Act 1999
+- – EirGrid plc
 
 Grecia
 
-Ilektrokinita Leoforeia Periochis Athinon-Peiraios (Autobus elettrici
-di Atene – regione del Pireo), gestiti a norma del decreto 768/1970 e
-della legge 588/1977;
-Ilektrikoi Sidirodromoi Athinon-Peiraios (Ferrovie elettriche di Atene - Pireo), gestite a norma delle leggi 352/1976 e 588/1977;
-Epicheirisi Astikon Sygkoinonion (Impresa di trasporto urbano),
-gestita a norma della legge 588/1977;
-Koino Tameio Eisprazeos Leoforeion (Fondo comune entrate autobus), gestito a norma del decreto 102/1973;
-RODA (Dimotiky Epicheirisi Leoforeion Rodoy) Roda - (Azienda
-municipale d’autobus di Rodi);
-Organismos Astikon Sygkoinonion Thessalonikis (Organizzazione
-di trasporto urbano di Salonicco), gestita a norma del decreto
-3721/1957 e della legge 716/1980.
+- – «Δημόσια Επιχείρηση Ηλεκτρισμού Α.Ε.», istituita dalla legge 1468/1950 περί ιδρύσεως της ΔΕΗ e operante ai sensi della legge n. 2773/1999 e del decreto presidenziale n. 333/1999
 
 Spagna
 
-Enti che forniscono servizi d’autobus al pubblico, in forza
-dell’articolo 71 della Ley de Régimen local;
-Corporación metropolitana de Madrid;
-Corporación metropolitana de Barcelona;
-enti che forniscono servizi d’autobus al pubblico in forza
-dell’articolo 71 della Ley de Ordenación de Transportes Terrestres
-del 31 luglio 1987;
-enti che forniscono servizi d’autobus urbani o interurbani in forza
-degli articoli da 113 a 118 della Ley de Ordenación de Transportes
-Terrestres del 31 luglio 1987;
+- – Red Eléctrica de España, S.A.
+- – Endesa, S.A.
+- – Iberdrola, S.A.
+- – Unión Fenosa, S.A.
+- – Hidroeléctrica del Cantábrico, S.A.
+- – Electra del Viesgo, S.A.
+- – Altri enti che effettuano la produzione, il trasporto e la distribuzione di elettricità, ai sensi della Ley 54/1997, de 27 de noviembre, del Sector eléctrico e della relativa normativa di attuazione
 
-26
-
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
-
-0.172.052.68
-
-FEVE, RENFE (o Empresa Nacional de Transportes de Viajeros por
-Carretera) che forniscono servizi d’autobus al pubblico in forza
-delle Disposiciones adicionales (Primera) della Ley de Ordenación
-de Transportes Terrestres del 31 luglio 1957;
-enti che forniscono servizi d’autobus al pubblico in forza delle
-Disposiciones Transitorias, Tercera, de la Ley de Ordenación de
-Transportes Terrestres del 31 luglio 1957.
 Francia
 
-Enti che forniscono servizi di trasporto al pubblico in forza
-dell’articolo 7-II della loi 82-1153 du 30 décembre 1982 (transports
-intérieurs, orientation);
-Régie autonome des transports parisiens, Société nationale des
-chemins de fer français, APTR, e altri enti che forniscono servizi di
-trasporto in base ad un’autorizzazione concessa dal sindacato dei
-trasporti parigini a norma dell’ordonnance de 1959 et ses décrets
-d’application relatifs à l’organisation des transports de voyageurs
-dans la région parisienne.
-
-Irlanda
-
-Iarnrod Éireann (Irish Rail);
-Bus Éireann (Irish Bus);
-Bus Átha Cliath (Dublin Bus);
-enti che forniscono servizi di trasporto al pubblico in forza delle disposizioni del Road Transport Act 1932 modificato.
+- – Électricité de France, istituita con la Loi n<sup>o</sup> 46-628 sur la nationalisation de l’électricité et du gaz dell’8 aprile 1946, e successive modificazioni, che ne regola anche il funzionamento
+- – RTE, gestore della rete di trasporto dell’elettricità
+- – Enti per la distribuzione dell’elettricità di cui all’articolo 23 della Loi n<sup>o</sup> 46‑628 sur la nationalisation de l’électricité et du gaz, dell’8 aprile 1946, e successive modificazioni (imprese di distribuzione a economia mista, régies o servizi simili composti da enti regionali o locali) (ad esempio: Gaz de Bordeaux, Gaz de Strasbourg
+- – Compagnie nationale du Rhône
+- – Electricité de Strasbourg
 
 Italia
 
-Enti che forniscono servizi di trasporto al pubblico in base ad una
-concessione accordata in forza della Legge 28 settembre 1939, n
-1822 – Disciplina degli autoservizi di linea (autolinee per viaggiatori, bagagli e pacchi agricoli in regime di concessione all’industria
-privata), articolo 1 modificato dall’articolo 45 del Decreto del Presidente della Repubblica 28 giugno 1955, n. 771;
-enti che forniscono servizi di trasporto al pubblico in base
-all’articolo 1, punto 15 del Regio Decreto 15 ottobre 1925, n. 2578 Approvazione del Testo unico della legge sull’assunzione diretta dei
-pubblici servizi da parte del comuni e delle province;
-enti operanti in base ad una concessione accordata in forza
-dell’articolo 242 o 256 del Regio Decreto 9 maggio 1912, n.1447,
-che approva il Testo unico delle disposizioni di legge per le ferrovie
-concesse all’industria privata, le tramvie a trazione meccanica e le
-automobili;
-enti operanti in base ad una concessione accordata in forza
-dell’articolo 4 della Legge 14 giugno 1949, n. 410, concorso dello
-Stato per la riattivazione dei pubblici servizi di trasporto in concessione;
-enti operanti in base ad una concessione accordata in forza
-dell’articolo 14 della Legge 2 agosto 1952, n. 1221 - Provvedimenti
-per l’esercizio ed il potenziamento di ferrovie e di altre linee di trasporto in regime di concessione.
+- – Società del Gruppo Enel alle quali sono state conferite le attività di produzione, trasmissione e distribuzione di elettricità, ai sensi del decreto legislativo 16 marzo 1999, n. 79 e successive modifiche ed integrazioni
+- – TERNA-Rete elettrica nazionale SpA
+- – Altre imprese operanti sulla base di concessioni ai sensi del decreto legislativo 16 marzo 1999, n. 79
 
-27
+Cipro
 
-0.172.052.68
+- – Η Αρχή Ηλεκτρισμού Κύπρου istituita dalla περί Αναπτύξεως Ηλεκτρισμού Νόμο, Κεφ.171
+- – Διαχειριστής Συστήματος Μεταφοράς istituita ai sensi dell’articolo 57 della Περί Ρύθμισης της Αγοράς Ηλεκτρισμού Νόμου 122(Ι) του 2003
+- – Altri soggetti, enti o imprese che svolgono un’attività di cui all’articolo 3 della direttiva 2004/17/CE e che operano sulla base di una licenza rilasciata ai sensi dell’articolo 34 della περί Ρύθμισης της αγοράς Ηλεκτρισμού Νόμου του 2003 {Ν. 122(Ι)/2003}
 
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
+Lettonia
 
-Lussemburgo Chemins de fer luxembourgeois (CFL);
-Service communal des autobus municipaux de la ville de Luxembourg;
-Transports intercommunaux du canton d’Esch-sur-Alzette (TICE);
-imprese private di autobus, che operano conformemente al règlement grand-ducal du 3 février 1978 concernant les conditions
-d’octroi des autorisations d’établissement et d’exploitation des services de transports routiers réguliers de personnes rémunérées.
+- – VAS «Latvenergo»
+- – AS «Augstsprieguma tīkls»
+- – AS «Sadales tīkls» e altre imprese che producono, trasmettono e distribuiscono elettricità e che effettuano acquisti in conformità della legge «Par iepirkumu sabiedrisko pakalpojumu sniedzēju vajadzībām»
+
+Lituania
+
+- – Impresa statale della centrale nucleare di Ignalina
+- – Akcinė bendrovė «Lietuvos energija»
+- – Akcinė bendrovė «Lietuvos elektrinė»
+- – Akcinė bendrovė Rytų skirstomieji tinklai
+- – Akcinė bendrovė «VST»
+- – Altri enti conformi ai requisiti di cui all’articolo 70, paragrafi 1 e 2, della legge sugli appalti pubblici della Repubblica di Lituania (Gazzetta ufficiale n. 84-2000, 1996; n. 4-102, 2006) e che effettuano attività di produzione, trasporto o distribuzione di elettricità ai sensi della legge sull’elettricità della Repubblica di Lituania (Gazzetta ufficiale n. 66-1984, 2000; n. 107-3964, 2004) e della legge sull’energia nucleare della Repubblica di Lituania (Gazzetta ufficiale n. 119-2771, 1996)
+
+Lussemburgo
+
+- – Compagnie grand-ducale d’électricité de Luxembourg (CEGEDEL), di produzione o distribuzione dell’energia elettrica ai sensi della convenzione dell’11 novembre 1927 concernant l’établissement et l’exploitation des réseaux de distribution d’énergie électrique dans le Grand-Duché du Luxembourg, approvata dalla legge del 4 gennaio 1928
+- – Le autorità locali preposte al trasporto o alla distribuzione dell’energia elettrica
+- – Société électrique de l’Our (SEO)
+- – Syndicat de communes SIDOR
+
+Ungheria
+
+Enti che producono, trasportano o distribuiscono elettricità ai sensi degli articoli 162–163 della 2003. évi CXXIX. törvény a közbeszerzésekről e della 2007. évi LXXXVI. törvény a villamos energiáról
+
+Malta
+
+- – Korporazzjoni Enemalta (Enemalta Corporation)
+
 Paesi Bassi
 
-Enti che forniscono servizi di trasporto al pubblico in forza del capitolo II (Openbaar vervoer) della Wet Personenvervoer van
-12 maart 1987.
+Enti operanti nel settore della distribuzione di elettricità sulla base di una licenza concessa dalle amministrazioni provinciali ai sensi della *Provinciewet*
+
+Ad esempio:
+
+- – Essent
+- – Nuon
 
 Austria
 
-Enti che forniscono servizi di trasporto, istituiti in forza
-dell’Eisenbahngesetz 1957 (BGBl. n° 60/1957) e della Kraftfahrliniengesetz 1952 (BGBl. n° 84/1952).
+Enti gestori di reti di trasmissione o di distribuzione conformemente alla Elektrizitätswirtschafts- und Organisationsgesetz, BGBl. I No 143/1998, e successive modificazioni, o conformemente alla Elektrizitätswirtschafts(wesen)gesetze dei nove Länder
+
+Polonia
+
+Società energetiche ai sensi della ustawa z dnia 10 kwietnia 1997 r. Prawo energetyczne, fra cui:
+
+- – BOT Elektrownia «Opole» S.A., Brzezie
+- – BOT Elektrownia Bełchatów S.A,
+- – BOT Elektrownia Turów S.A., Bogatynia
+- – Elbląskie Zakłady Energetyczne S.A. w Elblągu
+- – Elektrociepłownia Chorzów «ELCHO» Sp. z o.o.
+- – Elektrociepłownia Lublin – Wrotków Sp. z o.o.
+- – Elektrociepłownia Nowa Sarzyna Sp. z o.o.
+- – Elektrociepłownia Rzeszów S.A.
+- – Elektrociepłownie Warszawskie S.A.
+- – Elektrownia «Kozienice» S.A.
+- – Elektrownia «Stalowa Wola» S.A.
+- – Elektrownia Wiatrowa, Sp. z o.o., Kamieńsk
+- – Elektrownie Szczytowo-Pompowe S.A., Warszawa
+- – ENEA S.A., Poznań
+- – Energetyka Sp. z o.o, Lublin
+- – EnergiaPro Koncern Energetyczny S.A., Wrocław
+- – ENION S.A., Kraków
+- – Górnośląski Zakład Elektroenergetyczny S.A., Gliwice
+- – Koncern Energetyczny Energa S.A., Gdańsk
+- – Lubelskie Zakłady Energetyczne S.A.
+- – Łódzki Zakład Energetyczny S.A,
+- – PKP Energetyka Sp. z o.o., Warszawa
+- – Polskie Sieci Elektroenergetyczne S.A., Warszawa
+- – Południowy Koncern Energetyczny S.A., Katowice
+- – Przedsiębiorstwo Energetyczne w Siedlcach Sp. z o.o.
+- – PSE-Operator S.A., Warszawa
+- – Rzeszowski Zakład Energetyczny S.A,
+- – Zakład Elektroenergetyczny «Elsen» Sp. z o.o, Częstochowa
+- – Zakład Energetyczny Białystok S.A.
+- – Zakład Energetyczny Łódź-Teren S.A.
+- – Zakład Energetyczny Toruń S.A.
+- – Zakład Energetyczny Warszawa-Teren
+- – Zakłady Energetyczne Okręgu Radomsko-Kieleckiego S.A.
+- – Zespół Elektrociepłowni Bydgoszcz S.A.
+- – Zespół Elektrowni Dolna Odra S.A., Nowe Czarnowo
+- – Zespół Elektrowni Ostrołęka S.A.
+- – Zespół Elektrowni Pątnów-Adamów-Konin S.A.
+- – Polskie Sieci Elektroenergetyczne S.A.
+- – Przedsiębiorstwo Energetyczne MEGAWAT Sp. Z.ο.ο.
+- – Zespół Elektrowni Wodnych Niedzica S.A.
+- – Energetyka Południe S.A.
 
 Portogallo
 
-Rodoviária Nacional, EP;
-Companhia Carris de Ferro de Lisboa;
-Metropolitano de Lisboa, EP;
-Serviços de Transportes Colectivos do Porto;
-Serviços Municipalizados de Transporte do Bareiro;
-Serviços Municipalizados de Transporte de Aveiro;
-Serviços Municipalizados de Transporte de Braga;
-Serviços Municipalizados de Transporte de Coimbra;
-Serviços Municipalizados de Transporte de Portalegre.
+1. Produzione di energia elettrica
+
+Enti che producono energia elettrica ai sensi dei seguenti atti:
+
+- – Decreto-Lei n<sup>o</sup> 29/2006, del 15 febbraio 2006 que estabelece as bases gerais da organização e o funcionamento dos sistema eléctrico nacional (SEN), e as bases gerais aplicáveis ao exercício das actividades de produção, transporte, distribuição e comercialização de electricidade e à organização dos mercados de electricidade
+- – Decreto-Lei n<sup>o</sup> 172/2006, del 23 agosto 2006, que desenvolve os princípios gerais relativos à organização e ao funcionamento do SEN, regulamentando o diploma a trás referido
+- – Enti che producono energia elettrica con un regime speciale ai sensi del Decreto-Lei no 189/88 del 27 maggio 1988, modificato dai Decretos-Lei no 168/1999, del 18 maggio 1999, no 313/95, del 24 novembre 1995, no 538/1999, del 13 dicembre 1999, no 312/2001 e no 313/2001, entrambi del 10 dicembre 2001, dal Decreto-Lei no 339-C/2001, del 29 dicembre 2001, dal Decreto-Lei no 68/2002, del 25 marzo 2002, dal Decreto-Lei no 33-A/2005, del 16 febbraio 2005, dal Decreto-Lei no 225/2007, del 31 maggio 2007 e dal Decreto-Lei no 363/2007, del 2 novembre 2007
+
+2. Trasporto di energia elettrica
+
+Enti che trasportano energia elettrica ai sensi dei seguenti atti:
+
+- – Decreto-Lei n<sup>o</sup> 29/2006, del 15 febbraio 2006 e Decreto-lei n<sup>o</sup> 172/2006, del 23 agosto 2006
+
+3. Distribuzione di energia elettrica
+
+- – Enti che distribuiscono energia elettrica ai sensi del Decreto-Lei no29/2006, del 15 febbraio 2006, e del Decreto-lei no 172/2006, del 23 agosto 2006
+- – Enti che distribuiscono energia elettrica ai sensi del Decreto-Lei no 184/95, del 27 luglio 1995, modificato dal Decreto-Lei no 56/97, del 14 marzo 1997 e Decreto-Lei no 344-B/82, del 1° settembre 1982, modificato dal Decreto-Lei no 297/86, del 19 settembre 1986, dal Decreto-Lei no 341/90, del 30 ottobre 1990 e dal Decreto-Lei no 17/92, del 5 febbraio 1992
+
+Romania
+
+- – Societatea Comercială de Producere a Energiei Electrice Hidroelectrica-S.A. Bucureşti
+- – Societatea Naţională «Nuclearelectrica» S.A.
+- – Societatea Comercială de Producere a Energiei Electrice şi Termice Termoelectrica S.A.
+- – S.C. Electrocentrale Deva S.A.
+- – S.C. Electrocentrale Bucureşti S.A.
+- – S.C. Electrocentrale Galaţi S.A.
+- – S.C. Electrocentrale Termoelectrica S.A.
+- – S.C. Complexul Energetic Craiova S.A.
+- – S.C. Complexul Energetic Rovinari S.A.
+- – S.C. Complexul Energetic Turceni S.A.
+- – Compania Naţională de Transport a Energiei Electrice Transelectrica S.A. Bucureşti
+- – Societatea Comercială Electrica S.A., Bucureşti
+- – S.C. Filiala de Distribuţie a Energiei Electrice
+- – «Electrica Distribuţie Muntenia Nord» S.A.
+- – S.C. Filiala de Furnizare a Energiei Electrice
+- – «Electrica Furnizare Muntenia Nord» S.A.
+- – S.C. Filiala de Distribuţie şi Furnizare a Energiei Electrice Electrica Muntenia Sud
+- – S.C. Filiala de Distribuţie a Energiei Electrice
+- – «Electrica Distribuţie Transilvania Sud» S.A.
+- – S.C. Filiala de Furnizare a Energiei Electrice
+- – «Electrica Furnizare Transilvania Sud» S.A.
+- – S.C. Filiala de Distribuţie a Energiei Electrice
+- – «Electrica Distribuţie Transilvania Nord» S.A.
+- – S.C. Filiala de Furnizare a Energiei Electrice
+- – «Electrica Furnizare Transilvania Nord» S.A.
+- – Enel Energie
+- – Enel Distribuţie Banat
+- – Enel Distribuţie Dobrogea
+- – E.ON Moldova S.A.
+- – CEZ Distribuţie
+
+Slovenia
+
+Enti che producono, trasportano o distribuiscono energia elettrica ai sensi dell’Energetski zakon (Uradni list RS, 79/1999):
+
+| Mat. št. | Naziv | Poštna Št. | Kraj |
+|---|---|---|---|
+| 1613383 | Borzen d.o.o. | 1000 | Ljubljana |
+| 5175348 | Elektro Gorenjska d.d. | 4000 | Kranj |
+| 5223067 | Elektro Celje d.d. | 3000 | Celje |
+| 5227992 | Elektro Ljubljana d.d. | 1000 | Ljubljana |
+| 5229839 | Elektro Primorska d.d. | 5000 | Nova Gorica |
+| 5231698 | Elektro Maribor d.d. | 2000 | Maribor |
+| 5427223 | Elektro – Slovenija d.o.o. | 1000 | Ljubljana |
+| 5226406 | Javno podjetje Energetika Ljubljana, d.o.o. | 1000 | Ljubljana |
+| 1946510 | Infra d.o.o. | 8290 | Sevnica |
+| 2294389 | Sodo sistemski operater distribucijskega omrežja z električno energijo, d.o.o. | 2000 | Maribor |
+| 5045932 | EGS-RI d.o.o. | 2000 | Maribor |
+
+Slovacchia
+
+Enti che, sulla base di un’autorizzazione, assicurano la produzione, il trasporto mediante un sistema di reti di trasmissione, la distribuzione e la fornitura al pubblico di energia elettrica mediante rete di distribuzione ai sensi della legge n. 656/2004 Coll.
+
+Per esempio:
+
+- – Slovenské elektrárne, a.s.
+- – Slovenská elektrizačná prenosová sústava, a.s.
+- – Západoslovenská energetika, a.s.
+- – Stredoslovenská energetika, a.s.
+- – Východoslovenská energetika, a.s.
 
 Finlandia
 
-Enti pubblici o privati che gestiscono servizi d’autobus conformemente alla Laki (343/91) luvanvaraisesta henkiloeliikenteestae tiellae e al Helsingin kaupungin liikennelaitos/Helsingfors stads trafikverk (Ufficio dei trasporti di Helsinki), che fornisce al pubblico
-servizi di metropolitana e tram.
+Enti municipali e imprese pubbliche che gestiscono sistemi di trasporto e distribuzione di energia elettrica sulla base di una licenza ai sensi della sähkömarkkinalaki/ elmarknadslagen (386/1995) e ai sensi della laki vesi- ja energiahuollon, liikenteen ja postipalvelujen alalla toimivien yksiköiden hankinnoista (349/2007)/lag om upphandling inom sektorerna vatten, energi, transporter och posttjänster (349/2007)
 
 Svezia
 
-Enti che gestiscono servizi ferroviari o di tramvia urbana in forza
-della Lag (1978:438) om huvudmannaskap foer viss kollektiv persontrafik e della Lag (1990:1157) om jaernvaegssaekerhet;
-enti pubblici o privati che gestiscono un servizio di filobus o di autobus in forza della Lag (1978:438) om huvudmannaskap foer viss
-kollektiv persontrafik e della Lag (1983:293) om yrkestrafik.
+Enti di trasporto o di distribuzione di energia elettrica sulla base di una concessione rilasciata ai sensi della ellagen (1997:857)
 
 Regno Unito
 
-Enti che forniscono servizi di autobus al pubblico in forza del London Regional Transport Act 1984;
-Glasgow Underground;
-Greater Manchester Rapid Transit Company;
-Docklands Light Railway;
-London Underground Ltd;
-British Railways Board;
-Tyne and Wear Metro.
+- – Soggetti titolari di una licenza ai sensi dell’articolo 6 dell’Electricity Act 1989
+- – Soggetti titolari di una licenza ai sensi dell’articolo 10, paragrafo 1, dell’Electricity (Northern Ireland) Order 1992
+- – National Grid Electricity Transmission plc
+- – System Operation Northern Irland Ltd
+- – Scottish & Southern Energy plc
+- – SPTransmission plc
 
-28
+# c) Enti aggiudicatori nel campo dei servizi di ferrovie urbane, sistemi automatizzati, tram, filobus, autobus o trasporti via cavo
 
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
-
-0.172.052.68
-
-d) Enti aggiudicatori nel campo degli impianti aeroportuali
 Belgio
 
-Régie des voies aériennes, istituita in forza dell’arrêté-loi du 20 novembre 1946 portant création de la régie des voies aériennes, modifié par l’arrêté royal du 5 octobre 1970 portant refonte du statut de la
-régie des voies aériennes.
+- – Société des Transports intercommunaux de Bruxelles/Maatschappij voor intercommunaal Vervoer van Brussel
+- – Société régionale wallonne du Transport et ses sociétés d’exploitation (TEC Liège–Verviers, TEC Namur–Luxembourg, TEC Brabant wallon, TEC Charleroi, TEC Hainaut)
+- – Vlaamse Vervoermaatschappij (De Lijn)
+- – Società di diritto privato che beneficiano di diritti speciali o esclusivi
+
+Bulgaria
+
+- – «Метрополитен» ЕАД, София
+- – «Столичен електротранспорт» ЕАД, София
+- – «Столичен автотранспорт» ЕАД, София
+- – «Бургасбус» ЕООД, Бургас
+- – «Градски транспорт» ЕАД, Варна
+- – «Тролейбусен транспорт» ЕООД, Враца
+- – «Общински пътнически транспорт» ЕООД, Габрово
+- – «Автобусен транспорт» ЕООД, Добрич
+- – «Тролейбусен транспорт» ЕООД, Добрич
+- – «Тролейбусен транспорт» ЕООД, Пазарджик
+- – «Тролейбусен транспорт» ЕООД, Перник
+- – «Автобусни превози» ЕАД, Плевен
+- – «Тролейбусен транспорт» ЕООД, Плевен
+- – «Градски транспорт Пловдив» ЕАД, Пловдив
+- – «Градски транспорт» ЕООД, Русе
+- – «Пътнически превози» ЕАД, Сливен
+- – «Автобусни превози» ЕООД, Стара Загора
+- – «Тролейбусен транспорт» ЕООД, Хасково
+
+Repubblica ceca
+
+Tutti gli enti aggiudicatori nei settori che forniscono servizi di ferrovia urbana, tranvia, filovia o bus ai sensi della definizione di cui all’articolo 4, paragrafo 1, lettera f), della legge n. 137/2006 sugli appalti pubblici, e successive modificazioni
+
+Ad esempio:
+
+- – Dopravní podnik hl.m. Prahy ,akciová společnost
+- – Dopravní podnik města Brna, a. s.
+- – Dopravní podnik Ostrava a.s.
+- – Plzeňské městské dopravní podniky, a.s.
+- – Dopravní podnik města Olomouce, a.s.
 
 Danimarca
 
-Aeroporti gestiti in base ad un’autorizzazione a norma dell’articolo
-55, par. 1, della lov om luftfart, jf. lovbekendtgoerelse nr. 408 af 11.
-September 1985.
+- – DSB
+- – DSB S-tog A/S
+- – Enti che forniscono servizi pubblici di autobus (servizi ordinari regolari) in base ad autorizzazione rilasciata ai sensi della lov om buskørelse, cfr. il regolamento di consolidamento n. 107 del 19 febbraio 2003
+- – Metroselskabet I/S
 
 Germania
 
-Aeroporti a termini dell’articolo 38, par. 2, numero 1 della Luftverkehrszulassungsordnung vom 13. Maerz 1979, zuletzt geaendert
-durch die Verordnung vom 21. Juli 1986.
+Enti che, sulla base di un’autorizzazione, forniscono servizi pubblici di trasporto su brevi distanze ai sensi della Personenbeförderungsgesetz del 21 marzo 1961, modificata da ultimo il 31 ottobre 2006
 
-Grecia
+Estonia
 
-Aeroporti gestiti a norma della legge 517/1931 recante istituzione
-del servizio d’aviazione civile [(Ypiresia Politikis Aeroporias
-(YPA)];
-aeroporti internazionali gestiti a norma del decreto presidenziale
-647/981.
+Enti che operano ai sensi dell’articolo 10, paragrafo 3, della legge sugli appalti pubblici (RT I 21/02/2007, 15, 76) e dell’articolo 14 delle legge sulla concorrenza (RT I 2001, 56.332)
 
-Spagna
-
-Aeroporti gestiti dalla Aeropuertos Nacionales ed operanti in forza
-del Real Decreto 278/1982 de 15 de octubre de 1982.
-
-Francia
-
-Aéroports de Paris, gestiti in forza del titolo V, articoli da L 251-1 a
-252-1 del code de l’aviation civile;
-Aéroport de Bâle-Mulhouse, istituito in forza della convenzione
-franco-svizzera del 4 luglio 194916;
-aeroporti rispondenti alla definizione dell’articolo L 270-1 del code
-de l’aviation civile;
-aeroporti gestiti in forza del modello di capitolato per concessione
-aeroportuale, décret du 6 mai 1955;
-aeroporti gestiti in base ad una convenzione di utilizzazione in forza
-dell’articolo L/221 del code de l’aviation civile.
+- – AS Tallinna Autobussikoondis
+- – AS Tallinna Trammi- ja Trollibussikoondis
+- – Narva Bussiveod AS
 
 Irlanda
 
-Aeroporti di Dublino, Cork e Shannon, gestiti da Aer Rianta-Irish
-Airports;
-aeroporti operanti in base ad una licenza d’utilizzazione pubblica
-accordata in forza dell’Air Navigation and Transport Act No
-40/1936, del Transport Fuel and Power (Transfer of Departmental
-Administration Functions) Order 1959 (SI No 125 of 1959) e del
-Air Navigation (Aerodromes and Visual Ground Aids) Order 1970
-(SI No 291 of 1970).
+- – Iarnród Éireann [Irish Rail]
+- – Railway Procurement Agency
+- – Luas [Dublin Light Rail]
+- – Bus Éireann [Irish Bus]
+- – Bus Átha Cliath [Dublin Bus]
+- – Enti che forniscono servizi di trasporto pubblico in base alle disposizioni del Road Transport Act 1932, e successive modificazioni
+
+Grecia
+
+- – «Ηλεκτροκίνητα Λεωφορεία Περιοχής Αθηνών – Πειραιώς Α.Ε.» («Η.Λ.Π.Α.Π. Α.Ε.») (Autobus elettrici di Atene – regione del Pireo) impresa istituita e gestita in base al decreto legislativo n. 768/1970 (Α’273), alla legge n. 588/1977 (Α’148) e alla legge n. 2669/1998 (Α’283)
+- – «Ηλεκτρικοί Σιδηρόδρομοι Αθηνών – Πειραιώς» («Η.Σ.Α.Π. Α.Ε.») (Autobus elettrici di Atene – regione del Pireo), impresa istituita e gestita in base alle leggi n. 352/1976 (Α’147) e n. 2669/1998 (Α’283)
+- – «Οργανισμός Αστικών Συγκοινωνιών Αθηνών Α.Ε.» («Ο.Α.ΣΑ. Α.Ε.») (Impresa di trasporto urbano), istituita e gestita ai sensi delle leggi n. 2175/1993 (Α’211) e n. 2669/1998 (Α’283)
+- – «Εταιρεία Θερμικών Λεωφορείων Α.Ε.» («Ε.Θ.Ε.Λ. Α.Ε.») (Impresa di autobus alimentati a gas naturale), istituita e gestita in base alle leggi n. 2175/1993 (Α’211) e n. 2669/1998 (Α’283)
+- – «Αττικό Μετρό Α.Ε.» impresa istituita e gestita in base alla legge n. 1955/1991
+- – «Οργανισμός Αστικών Συγκοινωνιών Θεσσαλονίκης» («Ο.Α.Σ.Θ.») (Organizzazione di trasporto urbano di Salonicco), istituita e gestita ai sensi del decreto n. 3721/1957, del decreto legge n. 716/1970, della legge n. 866/79 e della legge n. 2898/2001 (Α’71)
+- – «Κοινό Ταμείο Είσπραξης Λεωφορείων» («κ.τ.ε.λ.») (Servizi di autocorriere extraurbani), gestiti ai sensi della legge n. 2963/2001 (Α’268)
+- – «Δημοτικές Επιχειρήσεις Λεωφορείων Ρόδου και Κω», denominate rispettivamente «ΡΟΔΑ» e «ΔΕΑΣ ΚΩ» (Aziende municipali di autobus di Rodi e di Kos), gestite ai sensi della legge n. 2963/2001 (Α’268)
+
+Spagna
+
+Enti che forniscono servizi di trasporto pubblico urbano ai sensi della Ley 7/1985 Reguladora de las Bases de Régimen Local del 2 aprile 1985; Real Decreto legislativo 781/1986, de 18 de abril, por el que se aprueba el texto refundido de las disposiciones legales vigentes en materia de régimen local e relativa normativa regionale, ove opportuno
+
+Enti che forniscono servizi pubblici di autobus ai sensi della disposizione transitoria numero tre della Ley 16/1987, de 30 de julio, de Ordenación de los Transportes Terrestres
+
+Ad esempio:
+
+- – Empresa Municipal de Transportes de Madrid
+- – Empresa Municipal de Transportes de Málaga
+- – Empresa Municipal de Transportes Urbanos de Palma de Mallorca
+- – Empresa Municipal de Transportes Públicos de Tarragona
+- – Empresa Municipal de Transportes de Valencia
+- – Transporte Urbano de Sevilla, S.A.M. (TUSSAM)
+- – Transporte Urbano de Zaragoza, S.A. (TUZSA)
+- – Entitat Metropolitana de Transport – AMB
+- – Eusko Trenbideak, S.A.
+- – Ferrocarril Metropolitá de Barcelona, S.A.
+- – Ferrocariles de la Generalitat Valenciana
+- – Consorcio de Transportes de Mallorca
+- – Metro de Madrid
+- – Metro de Málaga, S.A.
+- – Red Nacional de los Ferrocarriles Españoles (Renfe)
+
+Francia
+
+- – Enti che forniscono servizi di trasporto pubblico ai sensi dell’articolo 7-II della Loi d’orientation des transports intérieurs n. 82-1153 del 30 dicembre 1982
+- – Régie des transports de Marseille
+- – RDT 13 Régie départementale des transports des Bouches du Rhône
+- – Régie départementale des transports du Jura
+- – RDTHV Régie départementale des transports de la Haute-Vienne
+- – Régie autonome des transports parisiens, Société nationale des chemins de fer français e altri enti che forniscono servizi di trasporto in base ad autorizzazione rilasciata dal Syndicat des transports d’Ile-de-France in virtù dell’ordonnance n. 59-151 del 7 gennaio 1959, e successive modificazioni, e dei relativi decreti applicativi concernenti l’organizzazione dei trasporti di passeggeri nella regione Ile-de-France
+- – Réseau ferré de France, ente pubblico istituito dalla legge n. 97-135 del 13 febbraio 1997
+- – Autorità regionali o locali o gruppi di autorità regionali o locali che sono autorità organizzative per i trasporti (ad esempio: Communauté urbaine de Lyon)
 
 Italia
 
-Aeroporti nazionali civili (aerodromi civili istituti dallo Stato),
-gestiti a norma del Codice della navigazione, Regio Decreto
-30 marzo 1942, n. 327, articolo 692;
-enti che gestiscono impianti aeroportuali in base ad una concessione
-accordata in forza dell’articolo 694 del Codice della navigazione,
-Regio Decreto 30 marzo 1942, n. 327.
+Enti, società e imprese che forniscono servizi di trasporto pubblico per ferrovia, sistemi automatici, tramvia, filovia e autobus o che gestiscono le relative infrastrutture a livello nazionale, regionale e locale
 
-16
+Ad esempio:
 
-RS 0.748.131.934.92
+- – Enti, società e imprese che forniscono servizi di trasporto pubblico sulla base di un’autorizzazione ai sensi del decreto 1° dicembre 2006, n. 316, del ministero dei Trasporti «Regolamento recante riordino dei servizi automobilistici interregionali di competenza statale»
+- – Enti, società e imprese che forniscono servizi di trasporto al pubblico ai sensi dell’articolo 1, n. 4 o n. 15, del regio decreto 15 ottobre 1925, n. 2578, «Approvazione del testo unico della legge sull’assunzione diretta dei pubblici servizi da parte dei comuni e delle province»
+- – Enti, società e imprese che forniscono servizi di trasporto al pubblico ai sensi del decreto legislativo 19 novembre 1997, n. 422, «Conferimento alle regioni ed agli enti locali di funzioni e compiti in materia di trasporto pubblico locale, a norma dell’articolo 4, comma 4, della legge 15 marzo 1997, n. 59», modificato dal decreto legislativo 20 settembre 1999, n. 400 e dall’articolo 45 della legge 1° agosto 2002, n. 166
+- – Enti, società e imprese che forniscono servizi di trasporto pubblico ai sensi dell’articolo 113 del Testo Unico delle leggi sull’ordinamento degli Enti Locali approvato con legge 18 agosto 2000 n. 267, modificato dall’articolo 35 della legge 28 dicembre 2001, n. 448
+- – Enti, società e imprese che operano in base a concessione rilasciata a norma dell’articolo 242 o 256 del regio decreto 9 maggio 1912, n. 1447, che approva il testo unico delle disposizioni di legge per le ferrovie concesse all’industria privata, le tramvie a trazione meccanica e gli automobili
+- – Enti, società e imprese e autorità locali che operano in base a concessioni rilasciate ai sensi dell’articolo 4 della legge 4 giugno 1949, n. 410, «Concorso dello Stato per la riattivazione dei pubblici servizi di trasporto in concessione»
+- – Enti, società e imprese che operano in base a concessione rilasciata ai sensi dell’articolo 14 della legge 2 agosto 1952, n. 1221, «Provvedimenti per l’esercizio ed il potenziamento di ferrovie e di altre linee di trasporto in regime di concessione»
 
-29
+Cipro
 
-0.172.052.68
+Lettonia
 
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
+SIA «Rīgas satiksme» ed altri soggetti di diritto pubblico e privato che forniscono servizi di trasporto passeggeri con autobus, filovia e/o tranvia almeno nelle seguenti città: Rīga, Jūrmala Liepāja, Daugavpils, Jelgava, Rēzekne e Ventspils
 
-Lussemburgo Aéroport de Findel.
+Lituania
+
+- – Akcinė bendrovė «Autrolis»
+- – Uždaroji akcinė bendrovė «Vilniaus autobusai»
+- – Uždaroji akcinė bendrovė «Kauno autobusai»
+- – Uždaroji akcinė bendrovė «Vilniaus troleibusai»
+- – Altri enti conformi ai requisiti di cui all’articolo 70, paragrafi 1 e 2, della legge sugli appalti pubblici della Repubblica di Lituania (Gazzetta ufficiale n. 84-2000, 1996; n. 4-102, 2006) e che operano nel settore di ferrovia urbana, tranvia, filovia o autobus ai sensi del codice del trasporto ferroviario della Repubblica di Lituania (Gazzetta ufficiale n. 119-2772, 1996)
+
+Lussemburgo
+
+- – Chemins de fer luxembourgeois (CFL)
+- – Service communal des autobus municipaux de la Ville de Luxembourg
+- – Transports intercommunaux du canton d’Esch-sur-Alzette (TICE)
+- – Le imprese di autobus, che operano ai sensi del règlement grand-ducal del 27 settembre 2005 déterminant les conditions d’exécution des dispositions de l’art. 22 de la loi du 29 juin 2004 sur les transports publics
+
+Ungheria
+
+Enti che forniscono servizi di trasporto pubblico con autobus locale e su lunghe distanze ai sensi degli articoli 162 e 163 della 2003. évi CXXIX. törvény a közbeszerzésekről e della 1988. évi I. törvény a közúti közlekedésről.Enti che forniscono servizi di trasporto pubblico nazionale di passeggeri per ferrovia ai sensi degli articoli 162-163 della 2003. évi CXXIX. törvény a közbeszerzésekről e della 2005. évi CLXXXIII. törvény a villamos energiáról
+
+Malta
+
+- – L-Awtorita’ dwar it-Trasport ta’ Malta (Malta Transport Authority)
+
 Paesi Bassi
 
-Aeroporti civili gestiti in base agli articoli 18 e successivi della
-Luchtvaartwet del 15 gennaio 1958 (stbld. 47), modificata il
-7 giugno 1978.
+Enti di trasporto pubblici ai sensi del capo II (Openbaar vervoer) della Wet Personenvervoer
+
+Ad esempio:
+
+- – RET (Rotterdam)
+- – HTM (Den Haag)
+- – GVB (Amsterdam)
 
 Austria
 
-Austro Control GmbH;
-enti rispondenti alle definizioni degli articoli da 60 a 80 della
-Luftfahrtgesetz 1957 (BGBl. n° 253/1957).
+Enti autorizzati alla fornitura di servizi di trasporto ai sensi della Eisenbahngesetz, BGBl. n. 60/1957, e successive modificazioni, o della Kraftfahrliniengesetz, BGBl. I No 203/1999, e successive modificazioni
+
+Polonia
+
+Enti che forniscono servizi di ferrovia urbana e che operano sulla base di una concessione conforme ai requisiti della ustawa z dnia 28 marca 2003 r. o transporcie kolejowym
+
+Enti che forniscono servizi pubblici di trasporto urbano con autobus e che operano sulla base di un’autorizzazione ai sensi della ustawa z dnia 6 września 2001 r. o transporcie drogowym ed enti che forniscono servizi pubblici di trasporto urbano, tra cui:
+
+- – Komunalne Przedsiębiorstwo Komunikacyjne Sp. z o.o, Białystok
+- – Komunalny Zakład Komunikacyjny Sp. z o.o Białystok
+- – Miejski Zakład Komunikacji Sp. z o.o Grudziądz
+- – Miejski Zakład Komunikacji Sp. z o.o w Zamościu
+- – Miejskie Przedsiębiorstwo Komunikacyjne – Łódź Sp. z o.o.
+- – Miejskie Przedsiębiorstwo Komunikacyjne Sp. z o. o. Lublin
+- – Miejskie Przedsiębiorstwo Komunikacyjne S.A., Kraków
+- – Miejskie Przedsiębiorstwo Komunikacyjne SA., Wrocław
+- – Miejskie Przedsiębiorstwo Komunikacyjne Sp. z o.o., Częstochowa
+- – Miejskie Przedsiębiorstwo Komunikacyjne Sp. z ο.ο., Gniezno
+- – Miejskie Przedsiębiorstwo Komunikacyjne Sp. z ο,ο., Olsztyn
+- – Miejskie Przedsiębiorstwo Komunikacyjne Sp. z o.o., Radomsko
+- – Miejskie Przedsiębiorstwo Komunikacyjne Sp. z ο.ο, Wałbrzych
+- – Miejskie Przedsiębiorstwo Komunikacyjne w Poznaniu Sp. z o.o.
+- – Miejskie Przedsiębiorstwo Komunikacyjne Sp. z o. o. w Świdnicy
+- – Miejskie Zakłady Komunikacyjne Sp. z o.o, Bydgoszcz
+- – Miejskie Zakłady Autobusowe Sp. z o.o., Warszawa
+- – Opolskie Przedsiębiorstwo Komunikacji Samochodowej S.A. w Opolu
+- – Polbus – PKS Sp. z o.o., Wrocław
+- – Polskie Koleje Linowe Sp. z o.o Zakopane
+- – Przedsiębiorstwo Komunikacji Miejskiej Sp. z o.o, Gliwice
+- – Przedsiębiorstwo Komunikacji Miejskiej Sp. z o.o. w Sosnowcu
+- – Przedsiębiorstwo Komunikacji Samochodowej Leszno Sp. z o.o.
+- – Przedsiębiorstwo Komunikacji Samochodowej S.A., Kłodzko
+- – Przedsiębiorstwo Komunikacji Samochodowej S.A., Katowice
+- – Przedsiębiorstwo Komunikacji Samochodowej w Brodnicy S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Dzierżoniowie S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Kluczborku Sp. z o.o.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Krośnie S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Raciborzu Sp. z o.o.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Rzeszowie S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Strzelcach Opolskich S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej Wieluń Sp. z o.o.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Kamiennej Górze Sp. z ο.ο.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Białymstoku S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Bielsku Białej S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Bolesławcu Sp. z o.o.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Cieszynie Sp. z ο.ο.
+- – Przedsiębiorstwo Przewozu Towarów Powszechnej Komunikacji Samochodowej S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Bolesławcu Sp. z ο.ο.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Mińsku Mazowieckim S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Siedlcach S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej «SOKOŁÓW» w Sokołowie Podlaskim S.A
+- – Przedsiębiorstwo Komunikacji Samochodowej w Garwolinie S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Lubaniu Sp. z o.o.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Łukowie S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Wadowicach S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Staszowie Sp. z o.o.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Krakowie S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Dębicy S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Zawierciu S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Żyrardowie S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Pszczynie Sp. z o.o.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Płocku S.A.
+- – Przedsiębiorstwo Spedycyjno-Transportowe «Transgór» Sp. z o.o.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Stalowej Woli S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Jarosławiu S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Ciechanowie S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Mławie S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Nysie Sp. z o.o.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Ostrowcu Świętokrzyskim S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Kielcach S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Końskich S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Jędrzejowie Spółka Akcyjna
+- – Przedsiębiorstwo Komunikacji Samochodowej w Oławie Spółka Akcyjna
+- – Przedsiębiorstwo Komunikacji Samochodowej w Wałbrzychu Sp. z o.o.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Busku Zdroju S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Ostrołęce S.A.
+- – Tramwaje Śląskie S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Olkuszu S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Przasnyszu S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Nowym Sączu S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej Radomsko Sp. z o.o.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Myszkowie Sp. z ο.ο.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Lublińcu Sp. z o.o.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Głubczycach Sp. z o.o.
+- – PKS w Suwałkach S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Koninie S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Turku S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Zgorzelcu Sp. z o.o.
+- – PKS Nowa Sól Sp. z o.o
+- – Przedsiębiorstwo Komunikacji Samochodowej Zielona Góra Sp. z o.o.
+- – Przedsiębiorstwo Komunikacji Samochodowej Sp. z o.o, w Przemyślu
+- – Przedsiębiorstwo Państwowej Komunikacji Samochodowej, Koło
+- – Przedsiębiorstwo Państwowej Komunikacji Samochodowej, Biłgoraj
+- – Przedsiębiorstwo Komunikacji Samochodowej Częstochowa S.A
+- – Przedsiębiorstwo Państwowej Komunikacji Samochodowej, Gdańsk
+- – Przedsiębiorstwo Państwowej Komunikacji Samochodowej, Kalisz
+- – Przedsiębiorstwo Państwowej Komunikacji Samochodowej, Konin
+- – Przedsiębiorstwo Państwowej Komunikacji Samochodowej, Nowy Dwór Mazowiecki
+- – Przedsiębiorstwo Państwowej Komunikacji Samochodowej, Starogard Gdański
+- – Przedsiębiorstwo Państwowej Komunikacji Samochodowej, Toruń
+- – Przedsiębiorstwo Państwowej Komunikacji Samochodowej, Warszawa
+- – Przedsiębiorstwo Komunikacji Samochodowej w Białymstoku S.A.
+- – Przedsiębiorstwo Komunikacji Samochodowej w Cieszynie Sp, z o.o.
+- – Przedsiębiorstwo Państwowej Komunikacji Samochodowej w Gnieźnie
+- – Przedsiębiorstwo Państwowej Komunikacji Samochodowej w Krasnymstawie
+- – Przedsiębiorstwo Państwowej Komunikacji Samochodowej w Olsztynie
+- – Przedsiębiorstwo Państwowej Komunikacji Samochodowej w Ostrowie Wlkp.
+- – Przedsiębiorstwo Państwowej Komunikacji Samochodowej w Poznaniu
+- – Przedsiębiorstwo Państwowej Komunikacji Samochodowej w Zgorzelcu Sp. z o.o.
+- – Szczecińsko-Polickie Przedsiębiorstwo Komunikacyjne Sp. z o.o.
+- – Tramwaje Śląskie S.A., Katowice
+- – Tramwaje Warszawskie Sp. z o.o.
+- – Zakład Komunikacji Miejskiej w Gdańsku Sp. z o.o.
 
 Portogallo
 
-Aeroporti gestiti da Aeroportos e Navegaçao Aérea (ANA) EP in
-forza del Decreto-Lei no 246/79;
-aeroporto di Funchal e aeroporto di Porto Santo, regionalizzati con
-Decreto-Lei no 284/81.
+- – Metropolitano de Lisboa, E.P., ai sensi del Decreto-Lei No 439/78 del 30 dicembre 1978
+- – Autorità locali, servizi e imprese delle autorità locali, ai sensi della Lei No 58/98, del 18 agosto 1998, che forniscono servizi di trasporto ai sensi della Lei No 159/99 del 14 settembre 1999
+- – Autorità pubbliche e imprese pubbliche che forniscono servizi di trasporto ferroviario ai sensi della Lei No 10/90 del 17 marzo 1990
+- – Enti che forniscono servizi di trasporto pubblico ai sensi dell’articolo 98 del Regulamento de Transportes em Automóveis (Decreto No 37272 del 31 dicembre 1948)
+- – Enti che forniscono servizi di trasporto pubblico ai sensi della Lei No 688/73 del 21 dicembre 1973
+- – Enti che forniscono servizi di trasporto pubblico ai sensi del Decreto-Lei No 38144 del 31 dicembre 1950
+- – Metro do Porto, S.A, ai sensi del Decreto-Lei No 394-A/98 del 15 dicembre 1998, modificato dal Decreto-Lei No 261/2001 del 26 settembre 2001
+- – Normetro, S.A, ai sensi del Decreto-Lei No 394-A/98 del 15 dicembre 1998, modificato dal Decreto-Lei No 261/2001 del 26 settembre 2001
+- – Metropolitano Ligeiro de Mirandela, S.A, ai sensi del Decreto-Lei No 24/95 dell’8 febbraio 1995
+- – Metro do Mondego, S.A, ai sensi del Decreto-Lei No 10/2002 del 24 gennaio 2002
+- – Metro Transportes do Sul, S.A, ai sensi del Decreto-Lei No 337/1999 del 24 agosto 1999
+- – Autorità locali e imprese di autorità locali che prestano servizi di trasporto ai sensi della Lei No 159/99 del 14 settembre 1999
+
+Romania
+
+- – S.C. de Transport cu Metroul Bucureşti – «Metrorex» S.A
+- – Regii Autonome Locale de Transport Urban de Călători
+
+Slovenia
+
+Società che forniscono servizi pubblici di trasporto urbano con autobus ai sensi della Zakon o prevozih v cestnem prometu (Uradni list RS, 72/94, 54/96, 48/98 in 65/99):
+
+| Mat. št. | Naziv | Poštna Št. | Kraj |
+|---|---|---|---|
+| 1540564 | AVTOBUSNI PREVOZI RIŽANA d.o.o. Dekani | 6271 | Dekani |
+| 5065011 | AVTOBUSNI PROMET Murska Sobota d.d. | 9000 | Murska Sobota |
+| 5097053 | Alpetour potovalna agencija | 4000 | Kranj |
+| 5097061 | ALPETOUR, Špedicija in transport, d.d. Škofja Loka | 4220 | Škofja Loka |
+| 5107717 | INTEGRAL BREBUS Brežice d.o.o. | 8250 | Brežice |
+| 5143233 | IZLETNIK CELJE D.D. Prometno In Turistično Podjetje Celje | 3000 | Celje |
+| 5143373 | AVRIGO DRUŽBA ZA AVTOBUSNI PROMET IN TURIZEM D.D. NOVA GORICA | 5000 | Nova Gorica |
+| 5222966 | JAVNO PODJETJE LJUBLJANSKI POTNIŠKI PROMET D.O.O. | 1000 | Ljubljana |
+| 5263433 | CERTUS AVTOBUSNI PROMET MARIBOR D.D. | 2000 | Maribor |
+| 5352657 | I & I – Avtobusni prevozi d.d. Koper | 6000 | Koper – Capodistria |
+| 5357845 | Meteor Cerklje | 4207 | Cerklje |
+| 5410711 | KORATUR Avtobusni promet in turizem d.d. Prevalje | 2391 | Prevalje |
+| 5465486 | INTEGRAL, Avto. promet Tržič, d.d. | 4290 | TRŽIČ |
+| 5544378 | KAM-BUS družba za prevoz potnikov, turizem in vzdrževanje vozil, d.d. Kamnik | 1241 | Kamnik |
+| 5880190 | MPOV storitve in trgovina d.o.o. Vinica | 8344 | Vinica |
+
+Slovacchia
+
+- – Vettori che effettuano, in base a una licenza, trasporto pubblico di passeggeri con tranvia, filovia, mezzi speciali o funivia ai sensi dell’articolo 23 della legge n. 164/1996 Coll., modificata dalle leggi n. 58/1997 Coll., n. 260/2001 Coll., n. 416/2001 Coll. e n. 114/2004 Coll.
+- – Vettori che effettuano servizi pubblici di trasporto domestico di linea con autobus sul territorio della Repubblica slovacca o anche su parte del territorio di uno Stato estero o su una determinata parte del territorio della Repubblica slovacca sulla base dell’autorizzazione a effettuare servizi di trasporto con autobus e sulla base della licenza di trasporto per itinerari specifici rilasciate ai sensi della legge n. 168/1996 Coll., modificata dalle leggi n. 386/1996 Coll., n. 58/1997 Coll., n. 340/2000 Coll., n. 416/2001 Coll., n. 506/2002 Coll., n. 534/2003 Coll. e n. 114/2004 Coll.
+
+Per esempio:
+
+- – Dopravný podnik Bratislava, a.s.
+- – Dopravný podnik mesta Košice, a.s.
+- – Dopravný podnik mesta Prešov, a.s.
+- – Dopravný podnik mesta Žilina, a.s.
 
 Finlandia
 
-Aeroporti gestiti da "Ilmailulaitos/ Luftfartsverket" in forza della Ilmailulaki (595/64).
+Enti che prestano servizio di trasporto di linea con autocorriere nel quadro di una licenza in virtù della joukkoliikennelaki/ kollektivtrafiklagen (869/2009) e autorità municipali o regionali di trasporto e imprese pubbliche che prestano servizi di trasporto pubblico con autocorriere, ferrovia o ferrovia sotterranea, o che gestiscono una rete per la prestazione di detti servizi di trasporto
 
 Svezia
 
-Aeroporti pubblici gestiti conformemente alla Lag (1957:297) om
-luftfart;
-aeroporti privati operanti in base ad una licenza di utilizzazione
-conformemente alla suddetta legge, ove tale licenza sia conforme al
-criterio dell’articolo 2, paragrafo 3, della direttiva.
-Aeroporti gestiti dalla British Airports Authority plc;
-aeroporti aventi lo statuto di public limited companies e gestiti in
-forza dell’Airports Act 1986.
+Enti che prestano servizi ferroviari o tramviari urbani in virtù della lagen (1997:734) om ansvar för viss kollektiv persontrafik e della lagen (1990:1157) säkerhet vid tunnelbana och spårväg
+
+Enti pubblici o privati che prestano servizi di filovia o di autobus in virtù della lagen (1997:734) om ansvar för viss kollektiv persontrafik and yrkestrafiklagen (1998:490)
 
 Regno Unito
 
-e) Enti aggiudicatori nel campo degli impianti portuali marittimi o interni o altri
-terminali
+- – London Regional Transport
+- – London Underground Limited
+- – Transport for London
+- – Le controllate di Transport for London ai sensi dell’articolo 424(1) del Greater London Authority Act 1999
+- – Strathclyde Passenger Transport Executive
+- – Greater Manchester Passenger Transport Executive
+- – Tyne and Wear Passenger Transport Executive
+- – Brighton Borough Council
+- – South Yorkshire Passenger Transport Executive
+- – South Yorkshire Supertram Limited
+- – Blackpool Transport Services Limited
+- – Conwy County Borough Council
+- – Soggetti che forniscono un servizio locale nell’area di Londra ai sensi dell’articolo 179, paragrafo 1, del Greater London Authority Act 1999 (servizio di autobus) conformemente ad un accordo sottoscritto da Transport for London a norma dell’articolo 156, paragrafo 2, della predetta legge o conformemente ad un accordo di trasporto prestato da controllate quale definito all’articolo 169 della predetta legge
+- – Northern Ireland Transport Holding Company
+- – Soggetti titolari di licenza di servizio stradale ai sensi dell’articolo 4, paragrafo 1, del Transport Act (Northern Ireland) 1967, che li autorizza a fornire un servizio di linea secondo la definizione contenuta nella licenza
+
+# d) Enti aggiudicatori nel settore degli impianti aeroportuali
+
 Belgio
 
-Société anonyme du canal et des installations maritimes de Bruxelles;
-Port autonome de Liège;
-Port autonome de Namur;
-Port autonome de Charleroi;
-Port de la ville de Gand;
-Compagnie des installations maritimes de Bruges - Maatschappij der
-Brugse haveninrichtingen;
-Société intercommunale de la rive gauche de l’Escaut - Intercommunale maatschappij van de linker Scheldeoever (Port d’Anvers);
-Port de Nieuwport;
-Port d’Ostende.
+- – Brussels International Airport Company
+- – Belgocontrol
+- – Luchthaven Antwerpen
+- – Internationale Luchthaven Oostende-Brugge
+- – Société Wallonne des Aéroports
+- – Brussels South Charleroi Airport
+- – Liège Airport
+
+Bulgaria
+
+Главна дирекция «Гражданска въздухоплавателна администрация»
+
+ДП «Ръководство на въздушното движение»
+
+Operatori aeroportuali di aeroporti civili per uso pubblico stabiliti dal Consiglio dei ministri a norma dell’articolo 43, paragrafo 3 della Закона на гражданското въздухоплаване (обн., ДВ, бр.94/ 1.12.1972):
+
+- – «Летище София» ЕАД
+- – «Фрапорт Туин Стар Еърпорт Мениджмънт» АД
+- – «Летище Пловдив» ЕАД
+- – «Летище Русе» ЕООД
+- – «Летище Горна Оряховица» ЕАД
+
+Repubblica ceca
+
+Tutti gli enti aggiudicatori nei settori che gestiscono un’area geografica specifica per la messa a disposizione e la gestione di aeroporti (ai sensi dell’articolo 4, paragrafo 1, lettera i), della legge n. 137/2006 sugli appalti pubblici, e successive modificazioni)
+
+Ad esempio:
+
+- – Česká správa letišť, s.p.
+- – Letiště Karlovy Vary s.r.o.
+- – Letiště Ostrava, a.s.
+- – Správa Letiště Praha, s. p.
 
 Danimarca
 
-Porti a termini dell’articolo 1, par. da I a III del bekendtgoerelse
-nr. 604 af 16. december 1985 om hvilke havne der er omfattet af lov
-om trafikhavne, jf. lov nr. 239 af 12. maj 1976 om trafikhavn.
+- – Aeroporti che operano in base ad autorizzazione rilasciata ai sensi dell’articolo 55, paragrafo 1, della lov om luftfart, cfr. il regolamento di consolidamento n. 731 del 21 giugno 2007
 
 Germania
 
-Porti marittimi appartenenti totalmente o parzialmente alle autorità
-territoriali (Länder, Kreise, Gemeinden);
-porti interni soggetti alla Hafenordnung in forza delle Wassergesetze
-der Länder.
-Porto del Pireo (Organismos – Limenos Peiraios), istituito con la
-legge d’urgenza 1559/1950 e della legge 1630/1951;
+- – Aeroporti quali definiti all’articolo 38, paragrafo 2, punto 1, della Luftverkehrs-Zulassungs-Ordnung del 19 giugno 1964, modificata da ultimo il 5 gennaio 2007
 
-Grecia
+Estonia
 
-30
+Enti che operano ai sensi dell’articolo 10, paragrafo 3, della legge sugli appalti pubblici (RT I 21.2.2007, 15, 76) e dell’articolo 14 delle legge sulla concorrenza (RT I 2001, 56.332):
 
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
-
-0.172.052.68
-
-porto di Salonicco (Organismos Limenos Thessalonikis), istituito
-col decreto NA 2251/1953;
-altri porti disciplinati dal decreto presidenziale 649/1977 M.A.
-649/1977 Epopteia, organosi leitoyrgias kai dioikitikos elenchos
-limenon (sorveglianza, organizzazione del funzionamento e controllo amministrativo dei porti).
-Spagna
-
-Puerto de Huelva, istituito col Decreto de 2 de octubre de 1969,
-no 2380/69. Puertos y Faros. Otorga Régimen de Estatuto de Autonomía al Puerto de Huelva;
-Puerto de Barcelona, istituito col Decreto de 25 de agosto de 1978,
-no 2407/78. Puertos y Faros. Otorga al de Barcelona Régimen de
-Estatuto de Autonomía;
-Puerto de Bilbao, istituito col Decreto de 25 de agosto de 1978,
-no 2408/78. Puertos y Faros. Otorga al de Bilbao Régimen de Estatuto de Autonomía;
-Puerto de Valencia, istituito col Decreto 25 de agosto de 1978,
-no 2409/78. Puertos y Faros. Otorga al de Valencia Régimen de
-Estatuto de Autonomía;
-Juntas de Puertos, gestiti a norma della Ley 27/68 de 20 de junio de
-1968. Puertos y Faros. Juntas de Puertos y Estatutos de Autonomía
-en Decreto de 9 de abril de 1970, n° 1350/70. Juntas de Puertos.
-Reglamento;
-porti gestiti dalla Comisión Administrativa de Grupos de Puertos,
-operanti a norma della Ley 27/68 de 20 de junio de 1968, Decreto
-1958/78 de 23 de junio de 1978 et du Decreto 571/81 de 6 de mayo
-de 1981;
-porti di cui al Real Decreto 989/82 de 14 de mayo de 1982. Puertos.
-Clasificación de los de interés general.
-
-Francia
-
-Port autonome de Paris, istituito con la loi 68/917 du 24 octobre
-1968 relative au port autonome de Paris;
-Port autonome de Strasbourg, istituito con la convention du 20 mai
-1923 entre l’État et la ville de Strasbourg relative à la construction
-du port rhénan de Strasbourg et à l’exécution de travaux d’extension
-de ce port, approuvée par la loi du 26 avril 1924;
-altri porti interni istituiti o gestiti a norma dell’articolo 6 (navigazione interna) del décret 69-140 du 6 février 1969 relatif aux concessions d’outillage public dans les ports maritimes;
-Ports autonomes gestiti a norma degli articoli L 111-1 e successivi
-del code des ports maritimes;
-Ports non autonomes gestiti a norma degli articoli R 121-1 e successivi del code des ports maritimes;
-porti gestiti dalle autorità regionali (départements) o operanti in forza di una concessione da queste accordata) in forza dell’articolo 6
-della loi 86-663 du 22 juillet 1983 complétant la loi 83-8 du 7 janvier 1983 relative à la répartition des compétences entre les communes, départements et l’État.
-
-31
-
-0.172.052.68
-
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
+- – AS Tallinna Lennujaam
+- – Tallinn Airport GH AS
 
 Irlanda
 
-Porti gestiti in forza dei Harbour Acts 1946 to 1976;
-Porto di Dun Laoghaire, gestito in forza dello State Harbours Act
-1924;
-Porto di Rosslare Harbour, gestito in forza del Finguard and Rosslare Railways and Harbours Act 1899.
+- – Aeroporti di Dublino, Cork e Shannon gestiti da Aer Rianta – Irish Airports
+- – Aeroporti che operano in base ad una public use licence rilasciata conformemente all’Irish Aviation Authority Act 1993 modificato dall’Air Navigation and Transport (Amendment) Act, 1998, e nei quali i servizi aerei di linea sono effettuati con aeromobili per il trasporto pubblico di passeggeri, posta e merci
+
+Grecia
+
+- – «Υπηρεσία Πολιτικής Αεροπορίας» («ΥΠΑ») (Servizio di aviazione civile), operante in base al decreto legge n.714/70, modificato dalla legge n. 1340/83, e la cui organizzazione è disciplinata dal decreto presidenziale n. 56/89, e successive modificazioni
+- – La società «Διεθνής Αερολιμένας Αθηνών» (Aeroporto internazionale di Atene) con sede a Spata, operante ai sensi del decreto legislativo n. 2338/95, Κύρωση Σύμβασης Ανάπτυξης του Νέου Διεθνούς Αεροδρομίου της Αθήνας στα Σπάτα, «ίδρυση της εταιρείας Διεθνής Αερολιμένας Αθηνών Α.Ε.» έγκριση περιβαλλοντικών όρων και άλλες διατάξεις
+- – «Φορείς Διαχείρισης» (Enti di gestione) ai sensi del decreto presidenziale n. 158/02, Ίδρυση, κατασκευή, εξοπλισμός, οργάνωση, διοίκηση, λειτουργία και εκμετάλλευση πολιτικών αερολιμένων από φυσικά πρόσωπα, νομικά πρόσωπα ιδιωτικού δικαίου και Οργανισμούς Τοπικής Αυτοδιοίκησης (Gazzetta ufficiale greca Α 137)
+
+Spagna
+
+- – Ente público Aeropuertos Españoles y Navegación Aérea (AENA)
+
+Francia
+
+- – Aeroporti gestiti da enti pubblici in virtù degli articoli L. 251-1, L.260-1 e L. 270-1 del Code de l’aviation civile
+- – Aeroporti gestiti nel quadro di una concessione rilasciata dallo Stato in virtù dell’articolo R.223-2 del Code de l’aviation civile
+- – Aeroporti gestiti in virtù di un arrêté préfectoral portant autorisation d’occupation temporaire
+- – Aeroporti istituiti da un ente pubblico e oggetto di una convenzione contemplata dall’articolo L. 221-1 del Code de l’aviation civile
+
+Aeroporti la cui proprietà è stata trasferita alle autorità regionali o locali o a un gruppo di esse ai sensi della Loi no 2004-809 relative aux libertés et responsabilités locales, del 13 agosto 2004, in particolare l’articolo 28:
+
+- – Aérodrome d’Ajaccio Campo-dell’Oro
+- – Aérodrome d’Avignon
+- – Aérodrome de Bastia-Poretta
+- – Aérodrome de Beauvais-Tillé
+- – Aérodrome de Bergerac-Roumanière
+- – Aérodrome de Biarritz-Anglet-Bayonne
+- – Aérodrome de Brest Bretagne
+- – Aérodrome de Calvi-Sainte-Catherine
+- – Aérodrome de Carcassonne en Pays Cathare
+- – Aérodrome de Dinard-Pleurthuit-Saint-Malo
+- – Aérodrome de Figari-Sud Corse
+- – Aérodrome de Lille-Lesquin
+- – Aérodrome de Metz-Nancy-Lorraine
+- – Aérodrome de Pau-Pyrénées
+- – Aérodrome de Perpignan-Rivesaltes
+- – Aérodrome de Poitiers-Biard
+- – Aérodrome de Rennes-Saint-Jacques
+
+Aeroporti pubblici civili la cui gestione è stata concessa ad una Chambre de commerce et d’industrie (articolo 7 della Loi no 2005-357 relative aux aéroports, del 21 aprile 2005, e Décret no 2007-444 relatif aux aérodromes appartenant à l’Etat, del 23 febbraio 2007):
+
+- – Aérodrome de Marseille-Provence
+- – Aérodrome d’Aix-les-Milles et Marignane-Berre
+- – Aérodrome de Nice Côte-d’Azur et Cannes-Mandelieu
+- – Aérodrome de Strasbourg-Entzheim
+- – Aérodrome de Fort-de France-le Lamentin
+- – Aérodrome de Pointe-à-Pitre-le Raizet
+- – Aérodrome de Saint-Denis-Gillot
+
+Altri aeroporti civili pubblici esclusi dal trasferimento ad autorità regionali e locali ai sensi del Décret no 2005-1070 del 24 agosto 2005, e successive modificazioni:
+
+- – Aérodrome de Saint-Pierre Pointe Blanche
+- – Aérodrome de Nantes Atlantique et Saint-Nazaire-Montoir
+- – Aéroports de Paris (Loi no 2005-357 del 20 aprile 2005 e Décret no 2005-828 del 20 luglio 2005)
 
 Italia
 
-Porti nazionali e altri porti gestiti dalla Capitaneria di Porto a norma
-del Codice della navigazione, Regio Decreto 30 marzo 1942, n. 32;
-porti autonomi (enti portuali) istituiti da leggi speciali a norma
-dell’articolo 19 del Codice della Navigazione, Regio Decreto 30
-marzo 1942, n. 327.
+- – Dal 1° gennaio 1996 il decreto legislativo 25 novembre 1995, n. 497, relativo alla trasformazione dell’Azienda autonoma di assistenza al volo per il traffico aereo generale in ente pubblico economico, denominato ENAV, Ente nazionale di assistenza al volo, ricondotto diverse volte e successivamente trasformato nella legge 21 dicembre 1996, n. 665, ha stabilito la trasformazione dell’ente in società per azioni (S.p.A) a partire dal 1° gennaio 2001
+- – Enti di gestione istituiti da leggi speciali
+- – Enti che gestiscono impianti aeroportuali in base a concessione rilasciata a norma dell’articolo 694 del Codice della navigazione, R.D. 30 marzo 1942, n. 327
+- – Enti aeroportuali, comprese le società di gestione SEA (Milano) e ADR (Fiumicino)
 
-Lussemburgo Port de Mertert, istituito e gestito a norma della loi du 22 juillet
-1963 relative à l’aménagement et à l’exploitation d’un port fluvial
-sur la Moselle.
+Cipro
+
+Lettonia
+
+- – Valsts akciju sabiedrība «Starptautiskā lidosta ‹Rīga›»
+- – SIA «Aviasabiedrība ‹Liepāja›»
+- – SIA «Ventspils lidosta»
+- – SIA «Daugavpils lidosta»
+
+Lituania
+
+- – Impresa statale Aeroporto internazionale di Vilnius
+- – Impresa statale Aeroporto di Kaunas
+- – Impresa statale Aeroporto internazionale di Palanga
+- – Impresa statale «Oro navigacija»
+- – Impresa municipale «Šiaulių oro uostas»
+- – Altri enti conformi ai requisiti di cui all’articolo 70, paragrafi 1 e 2, della legge sugli appalti pubblici della Repubblica di Lituania (Gazzetta ufficiale n. 84-2000, 1996; n. 4-102, 2006) e che operano nel settore degli impianti aeroportuali ai sensi della legge sull’aviazione della Repubblica di Lituania (Gazzetta ufficiale n. 94-2918, 2000)
+
+Lussemburgo
+
+- – Aéroport de Luxembourg
+
+Ungheria
+
+- – Aeroporti che operano ai sensi degli articoli 162 e 163 della 2003. évi CXXIX. törvény a közbeszerzésekről e della 1995. évi XCVII. törvény a légiközlekedésről
+- – Budapest Ferihegy Nemzetközi Repülőtér gestito da Budapest Airport Rt. in base alla 1995. évi XCVII. törvény a légiközlekedésről e al 83/2006. (XII. 13.) GKM rendelet a légiforgalmi irányító szolgálatot ellátó és a légiforgalmi szakszemélyzet képzését végző szervezetről.
+
+Malta
+
+- – L-Ajruport Internazzjonali ta’ Malta (Malta International Airport)
+
 Paesi Bassi
 
-Havenbedrijven, istituiti e gestiti a norma della Gemeentewet van
-29 juni 1851;
-Havenschap Vlissingen, istituita in forza della wet van 10 september
-1970 houdende een gemeenschappelijke regeling tot oprichting van
-het Havenschap Vlissingen;
-Havenschap Terneuzen, istituita in forza della wet van 8 april 1970
-houdende een gemeenschappelijke regeling tot oprichting van het
-Havenschap Terneuzen;
-Havenschap Delfzijl, istituita in forza della wet van 31 juli 1957
-houdende een gemeenschappelijke regeling tot oprichting van het
-Havenschap Delfzijl;
-Industrie- en havenschap Moerdijk, istituita in forza della gemeenschappelijke regeling tot oprichting van het Industrie- en havenschap Moerdijk van 23 oktober 1970, approvata dal Koninklijk
-Besluit nr. 23 van 4 maart 1972;
+Aeroporti civili gestiti a norma degli articoli 18 e seguenti del Luchtvaartwet
+
+Ad esempio:
+
+- – Luchthaven Schiphol
 
 Austria
 
-Porti interni appartenenti totalmente o parzialmente ai Länder e/o
-alle Gemeinden.
+- – Enti autorizzati alla gestione di impianti aeroportuali ai sensi della Luftfahrtgesetz, BGBl. No 253/1957, e successive modificazioni
+
+Polonia
+
+- – Impresa pubblica «Porty Lotnicze» operante in base alla ustawa z dnia 23 października l987 r. o przedsiębiorstwie państwowym «Porty Lotnicze»
+- – Port Lotniczy Bydgoszcz S.A.
+- – Port Lotniczy Gdańsk Sp. z o.o.
+- – Górnośląskie Towarzystwo Lotnicze S.A. Międzynarodowy Port Lotniczy Katowice
+- – Międzynarodowy Port Lotniczy im. Jana Pawła II Kraków – Balice Sp. z o.o
+- – Lotnisko Łódź Lublinek Sp. z o.o.
+- – Port Lotniczy Poznań – Ławica Sp. z o.o.
+- – Port Lotniczy Szczecin – Goleniów Sp. z o. o.
+- – Port Lotniczy Wrocław S.A.
+- – Port Lotniczy im. Fryderyka Chopina w Warszawie
+- – Port Lotniczy Rzeszów – Jasionka
+- – Porty Lotnicze «Mazury- Szczytno» Sp. z o. o. w Szczytnie
+- – Port Lotniczy Zielona Góra – Babimost
 
 Portogallo
 
-Porto de Lisboa, istituito col Decreto Real de 18 de Fevereiro de 1907
-e gestito in forza del Decreto-Lei no 36976 de 20 de Julho de 1948;
-Porto do Douro e Leixões, istituito col Decreto-Lei no 36977 de 20
-de Julho de 1948;
-Porto do Sines istituito col Decreto-Lei no 508/77 de 14 de Dezembro de 1977;
-Portos de Setúbal, Aveiro, Figueira da Foz, Viana do Castelo, Portimao e Faro gestiti a norma del Decreto-Lei no 37754 de 18 de Fevereiro de 195.
+- – ANA – Aeroportos de Portugal, S.A., istituita ai sensi del Decreto-Lei No 404/98 del 18 dicembre 1998
+- – NAV – Empresa Pública de Navegação Aérea de Portugal, E. P., istituita ai sensi del Decreto-Lei No 404/98 del 18 dicembre 1998
+- – ANAM – Aeroportos e Navegação Aérea da Madeira, S.A., istituita ai sensi del Decreto-Lei No 453/91 dell’11 dicembre 1991
+
+Romania
+
+- – Compania Naţională «Aeroporturi Bucureşti» S.A.
+- – Societatea Naţională «Aeroportul Internaţional Mihail Kogălniceanu-Constanţa»
+- – Societatea Naţională «Aeroportul Internaţional Timişoara-Traian Vuia»-S.A.
+- – Regia Autonomă Administraţia Română a Serviciilor de Trafic Aerian ROMAT S.A.
+- – Aeroporturile aflate în subordinea Consiliilor Locale
+- – S.C. Aeroportul Arad S.A.
+- – Regia Autonomă Aeroportul Bacău
+- – Regia Autonomă Aeroportul Baia Mare
+- – Regia Autonomă Aeroportul Cluj Napoca
+- – Regia Autonomă Aeroportul Internaţional Craiova
+- – Regia Autonomă Aeroportul Iaşi
+- – Regia Autonomă Aeroportul Oradea
+- – Regia Autonomă Aeroportul Satu-Mare
+- – Regia Autonomă Aeroportul Sibiu
+- – Regia Autonomă Aeroportul Suceava
+- – Regia Autonomă Aeroportul Târgu Mureş
+- – Regia Autonomă Aeroportul Tulcea
+- – Regia Autonomă Aeroportul Caransebeş
+
+Slovenia
+
+Aeroporti civili pubblici che operano a norma della Zakon o letalstvu (Uradni list RS, 18/01):
+
+| Mat. št. | Naziv | Poštna Št. | Kraj |
+|---|---|---|---|
+| 1589423 | Letalski center Cerklje ob Krki | 8263 | Cerklje ob Krki |
+| 1913301 | Kontrola zračnega prometa d.o.o. | 1000 | Ljubljana |
+| 5142768 | Aerodrom Ljubljana d.d. | 4210 | Brnik-Aerodrom |
+| 5500494 | Aerodrom Portorož, d.o.o. | 6333 | Sečovlje – Sicciole |
+
+Slovacchia
+
+Enti che gestiscono aeroporti in base ad autorizzazione rilasciata dall’autorità pubblica ed enti che forniscono servizi di telecomunicazioni a norma della legge n. 143/1998 Coll., modificata dalle leggi n. 57/2001 Coll., n. 37/2002 Coll., n. 136/2004 Coll. e n. 544/2004 Coll.
+
+Per esempio:
+
+- – Letisko M.R.Štefánika, a.s., Bratislava
+- – Letisko Poprad – Tatry, a.s.
+- – Letisko Košice, a.s.
 
 Finlandia
 
-Porti gestiti a norma della Laki kunnallisista satamajaerjestyksistae
-ja liikennemaksuista (955/76);
-Canale di Saimaa (Saimaan kanavan hoitokunta).
+Aeroporti gestiti da Finavia Plc, o da un’impresa municipale o pubblica conformemente alla ilmailulaki/luftfartslagen (1194/2009) e alla Laki Ilmailulaitoksen muuttamisesta osakeyhtiöksi 2009/877
 
 Svezia
 
-Impianti portuali e terminali conformi alla Lag (1983:293) om inraettande, utvidgning och avlysning av allmän farled och allmän
-hamn, à foerordningen (1983:744) om trafiken paa Göta kanal.
-
-32
-
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
+- – Aeroporti pubblici che operano ai sensi della luftfartslagen (1957:297).
+- – Aeroporti privati che operano in base a licenza di gestione rilasciata ai sensi della suddetta legge se la licenza corrisponde ai criteri dell’articolo 2, paragrafo 3, della direttiva 2004/17/UE
 
 Regno Unito
 
-0.172.052.68
+- – Autorità locali che gestiscono un’area geografica per quanto riguarda gli impianti aeroportuali o altri terminali utilizzati dai vettori aerei
+- – Operatori aeroportuali ai sensi dell’Airports Act 1986 che gestiscono un aeroporto nel rispetto del regolamento economico di cui alla Parte IV del predetto Act
+- – Highland and Islands Airports Limited
+- – Operatori aeroportuali ai sensi dell’Airports (Northern Ireland) Order 1994
+- – BAA Ltd.
 
-Harbour Authorities a termini dell’articolo 57 del Harbours Act
-1964, che concede l’uso delle infrastrutture portuali ai vettori operanti nel campo della navigazione marittima o interna.
+# e) Enti aggiudicatori nel settore degli impianti portuali marittimi o interni o altri terminali
 
-Allegato IV B - Svizzera
+Belgio
+
+- – Gemeentelijk Havenbedrijf van Antwerpen
+- – Havenbedrijf van Gent
+- – Maatschappij der Brugse Zeevaartinrichtigen
+- – Port autonome de Charleroi
+- – Port autonome de Namur
+- – Port autonome de Liège
+- – Port autonome du Centre et de l’Ouest
+- – Société régionale du Port de Bruxelles/Gewestelijk Vennootschap van de Haven van Brussel
+- – Waterwegen en Zeekanaal
+- – De Scheepvaart
+
+Bulgaria
+
+- – ДП «Пристанищна инфраструктура»
+
+Enti che, in virtù di diritti speciali o esclusivi, gestiscono porti per trasporti pubblici di importanza nazionale o relative parti, elencati nell’allegato 1 di cui all’articolo 103*a* della Закона за морските пространства, вътрешните водни пътища и пристанищата на Република България (обн., ДВ, бр.12/ 11.2.2000):
+
+- – «Пристанище Варна» ЕАД
+- – «Порт Балчик» АД
+- – «БМ Порт» АД
+- – «Пристанище Бургас» ЕАД
+- – «Пристанищен комплекс – Русе» ЕАД
+- – «Пристанищен комплекс – Лом» ЕАД
+- – «Пристанище Видин» ЕООД
+- – «Драгажен флот – Истър» АД
+- – «Дунавски индустриален парк» АД
+
+Enti che, in virtù di diritti speciali o esclusivi, gestiscono porti per trasporti pubblici di importanza regionale o relative parti, elencati nell’allegato 2 di cui all’articolo 103*a* della Закона за морските пространства, вътрешните водни пътища и пристанищата на Република България (обн., ДВ, бр.12/ 11.2.2000):
+
+- – «Фиш Порт» АД
+- – Кораборемонтен завод «Порт – Бургас« АД
+- – «Либърти металс груп» АД
+- – «Трансстрой – Бургас» АД
+- – «Одесос ПБМ» АД
+- – «Поддържане чистотата на морските води» АД
+- – «Поларис 8» ООД
+- – «Лесил» АД
+- – «Ромпетрол – България» АД
+- – «Булмаркет – ДМ» ООД
+- – «Свободна зона – Русе» ЕАД
+- – «Дунавски драгажен флот» – АД
+- – «Нарен» ООД
+- – «ТЕЦ Свилоза» АД
+- – НЕК ЕАД – клон «АЕЦ – Белене»
+- – «Нафтекс Петрол» ЕООД
+- – «Фериботен комплекс» АД
+- – «Дунавски драгажен флот Дуним» АД
+- – «ОМВ България» ЕООД
+- – СО МАТ АД – клон Видин
+- – «Свободна зона – Видин» ЕАД
+- – «Дунавски драгажен флот Видин»
+- – «Дунав турс» АД
+- – «Меком» ООД
+- – «Дубъл Ве Ко» ЕООД
+
+Repubblica ceca
+
+Tutti gli enti aggiudicatori nei settori che gestiscono un’area geografica specifica per la messa a disposizione e la gestione di porti marittimi o interni e di altri terminali per vettori aerei, marittimi o fluviali (ai sensi dell’articolo 4, paragrafo 1, lettera i), della legge n. 137/2006 sugli appalti pubblici, e successive modificazioni)
+
+Ad esempio:
+
+- – České přístavy, a.s.
+
+Danimarca
+
+- – Porti, quali definiti all’articolo 1 della lov om havne, cfr. la legge n. 326 del 28 maggio 1999
+
+Germania
+
+- – Porti marittimi appartenenti, interamente o parzialmente, agli enti territoriali (Länder, Kreise, Gemeinden)
+- – Porti interni soggetti alla Hafenordnung in virtù delle Wassergesetze dei Länder
+
+Estonia
+
+Enti operanti ai sensi dell’articolo 10, paragrafo 3, della legge sugli appalti pubblici (RT I 21.2.2007, 15, 76) e dell’articolo 14 delle legge sulla concorrenza (RT I 2001, 56.332):
+
+- – AS Saarte Liinid;
+- – AS Tallinna Sadam
+
+Irlanda
+
+- – Porti disciplinati dagli Harbours Acts 1946 to 2000
+- – Porto di Rosslare Harbour operante conformemente ai Fishguard and Rosslare Railways and Harbours Acts 1899
+
+Grecia
+
+- – «Οργανισμός Λιμένος Βόλου Ανώνυμη Εταιρεία» («Ο.Λ.Β. Α.Ε.») (Ente del porto di Volos), ai sensi della legge n. 2932/01
+- – «Οργανισμός Λιμένος Ελευσίνας Ανώνυμη Εταιρεία» («Ο.Λ.Ε. Α.Ε.») (Ente del porto di Elefsina) , ai sensi della legge n. 2932/01
+- – «Οργανισμός Λιμένος Ηγουμενίτσας Ανώνυμη Εταιρεία» («Ο.Λ.ΗΓ. Α.Ε.») (Ente del porto di Igoumenitsa), ai sensi della legge n. 2932/01
+- – «Οργανισμός Λιμένος Ηρακλείου Ανώνυμη Εταιρεία» («Ο.Λ.Η. Α.Ε.») (Ente del porto di Heraklion), ai sensi della legge n. 2932/01
+- – «Οργανισμός Λιμένος Καβάλας Ανώνυμη Εταιρεία» («Ο.Λ.Κ. Α.Ε.») (Ente del porto di Kavala), ai sensi della legge n. 2932/01
+- – «Οργανισμός Λιμένος Κέρκυρας Ανώνυμη Εταιρεία» («Ο.Λ.ΚΕ. Α.Ε.») (Ente del porto di Corfù), ai sensi della legge n. 2932/01
+- – «Οργανισμός Λιμένος Πατρών Ανώνυμη Εταιρεία» («Ο.Λ.ΠΑ. Α.Ε.») (Ente del porto di Patrasso), ai sensi della legge n. 2932/01
+- – «Οργανισμός Λιμένος Λαυρίου Ανώνυμη Εταιρεία» («Ο.Λ.Λ. Α.Ε.») (Ente del porto di Lavrion), ai sensi della legge n. 2932/01
+- – «Οργανισμός Λιμένος Ραφήνας Ανώνυμη Εταιρεία» («Ο.Λ.Ρ. Α.Ε») (Ente del porto di Rafina), ai sensi della legge n. 2932/01
+- – (Autorità portuali)
+- – Altri porti, Δημοτικά και Νομαρχιακά Ταμεία disciplinati dal decreto presidenziale n. 649/1977, dalla legge n. 2987/02, dal decreto presidenziale n. 362/97 e dalla legge n. 2738/99
+
+Spagna
+
+- – Ente público Puertos del Estado
+- – Autoridad Portuaria de Alicante
+- – Autoridad Portuaria de Almería – Motril
+- – Autoridad Portuaria de Avilés
+- – Autoridad Portuaria de la Bahía de Algeciras
+- – Autoridad Portuaria de la Bahía de Cádiz
+- – Autoridad Portuaria de Baleares
+- – Autoridad Portuaria de Barcelona
+- – Autoridad Portuaria de Bilbao
+- – Autoridad Portuaria de Cartagena
+- – Autoridad Portuaria de Castellón
+- – Autoridad Portuaria de Ceuta
+- – Autoridad Portuaria de Ferrol – San Cibrao
+- – Autoridad Portuaria de Gijón
+- – Autoridad Portuaria de Huelva
+- – Autoridad Portuaria de Las Palmas
+- – Autoridad Portuaria de Málaga
+- – Autoridad Portuaria de Marín y Ría de Pontevedra
+- – Autoridad Portuaria de Melilla
+- – Autoridad Portuaria de Pasajes
+- – Autoridad Portuaria de Santa Cruz de Tenerife
+- – Autoridad Portuaria de Santander
+- – Autoridad Portuaria de Sevilla
+- – Autoridad Portuaria de Tarragona
+- – Autoridad Portuaria de Valencia
+- – Autoridad Portuaria de Vigo
+- – Autoridad Portuaria de Villagarcía de Arousa
+- – Altre autorità portuali delle «Comunidades Autónomas» di Andalucía, Asturias, Baleares, Canarias, Cantabria, Cataluña, Galicia, Murcia, País Vasco y Valencia
+
+Francia
+
+- – Port autonome de Paris istituito dalla Loi no 68-917 relative au port autonome de Paris del 24 ottobre 1968
+- – Port autonome de Strasbourg istituito dalla Convention entre l’État et la ville de Strasbourg relative à la construction du port rhénan de Strasbourg et à l’exécution de travaux d’extension de ce port del 20 maggio 1923, approvata dalla legge del 26 aprile 1924
+
+Porti autonomi dotati di personalità giuridica disciplinati dagli articoli L. 111-1 e seguenti del Code des ports maritimes
+
+- – Port autonome de Bordeaux
+- – Port autonome de Dunkerque
+- – Port autonome de La Rochelle
+- – Port autonome du Havre
+- – Port autonome de Marseille
+- – Port autonome de Nantes-Saint-Nazaire
+- – Port autonome de Pointe-à-Pitre
+- – Port autonome de Rouen
+
+Porti privi di personalità giuridica, di proprietà dello Stato (décret no 2006-330 fixant la liste des ports des départements d’outre-mer exclus du transfert prévu à l’article 30 de la loi du 13 août 2004 relative aux libertés et responsabilités locales, del 20 marzo 2006), la cui gestione è stata concessa alle Chambres de commerce et d’industrie locali:
+
+- – Port de Fort de France (Martinique)
+- – Port de Dégrad des Cannes (Guyane)
+- – Port-Réunion (île de la Réunion)
+- – Ports de Saint-Pierre et Miquelon
+
+Porti privi di personalità giuridica la cui proprietà è stata trasferita alle autorità regionali o locali e la cui gestione è stata affidata alle Chambres de commerce et d’industrie locali (articolo 30 della Loi no 2004-809 relative aux libertés et responsabilités locales, del 13 agosto 2004, modificata dalla Loi no 2006-1771 del 30 dicembre 2006):
+
+- – Port de Calais
+- – Port de Boulogne-sur-Mer
+- – Port de Nice
+- – Port de Bastia
+- – Port de Sète
+- – Port de Lorient
+- – Port de Cannes
+- – Port de Villefranche-sur-Mer
+- – Voies navigables de France, ente pubblico disciplinato dall’articolo 124 della legge n. 90‑1168 del 29 dicembre 1990, e successive modificazioni
+
+Italia
+
+- – Porti statali e altri porti gestiti dalle Capitanerie di Porto a norma del Codice della navigazione, regio decreto 30 marzo 1942, n. 327
+- – Porti autonomi (enti portuali) istituiti con leggi speciali a norma dell’articolo 19 del Codice della navigazione, regio decreto 30 marzo 1942, n. 327
+
+Cipro
+
+Η Αρχή Λιμένων Κύπρου (autorità portuale di Cipro) istituita dalla legge περί Αρχής Λιμένων Κύπρου Νόμο del 1973
+
+Lettonia
+
+Autorità che gestiscono i porti ai sensi della legge Likums par ostām:
+
+- – Rīgas brīvostas pārvalde
+- – Ventspils brīvostas pārvalde
+- – Liepājas speciālas ekonomiskās zona pārvalde
+- – Salacgrīvas ostas pārvalde
+- – Skultes ostas pārvalde
+- – Lielupes ostas pārvalde
+- – Engures ostas pārvalde
+- – Mērsraga ostas pārvalde
+- – Pāvilostas ostas pārvalde
+- – Rojas ostas pārvalde
+- – Altre autorità che effettuano acquisti a norma della legge Par iepirkumu sabiedrisko pakalpojumu sniedzēju vajadzībām e che gestiscono i porti a norma della legge Likumu par ostām
+
+Lituania
+
+- – Impresa statale Direzione del porto marittimo statale di Klaipėda che opera conformemente alla legge della Repubblica di Lituania sulla direzione del porto marittimo statale di Klaipėda (Gazzetta ufficiale n. 53-1245, 1996)
+- – Impresa statale Vidaus vandens kelių direkcija che opera conformemente al Codice del trasporto sulle vie navigabili interne della Repubblica di Lituania (Gazzetta ufficiale n. 105-2393, 1996)
+- – Altri enti di cui all’articolo 70, paragrafi 1 e 2, della legge sugli appalti pubblici della Repubblica di Lituania (Gazzetta ufficiale n. 84-2000, 1996; n. 4-102, 2006) e che operano nel settore dei porti marittimi o interni o di altri terminali ai sensi del Codice del trasporto sulle vie navigabili interne della Repubblica di Lituania
+
+Lussemburgo
+
+- – Porto di Mertert, operativo ai sensi della Loi modifiée du 31 mars 2000 concernant l’administration et l’exploitation du Port de Mertert
+
+Ungheria
+
+- – Porti che operano ai sensi degli articoli 162–163 della 2003. évi CXXIX. törvény a közbeszerzésekről e della 2000. évi XLII. törvény a vízi közlekedésről
+
+Malta
+
+- – L-Awtorita’ Marittima ta’ Malta (Malta Maritime Authority)
+
+Paesi Bassi
+
+Enti aggiudicatori nel settore delle attrezzature per porti marittimi, porti fluviali o altri terminali.
+
+Ad esempio:
+
+- – Havenbedrijf Rotterdam
+
+Austria
+
+- – Porti per la navigazione interna parzialmente o totalmente di proprietà dei Länder e/o delle Gemeinden
+
+Polonia
+
+Enti istituiti sulla base della ustawa z dnia 20 grudnia 1996 r. o portach i przystaniach morskich, fra cui:
+
+- – Zarząd Morskiego Portu Gdańsk S.A.
+- – Zarząd Morskiego Portu Gdynia S.A.
+- – Zarząd Portów Morskich Szczecin i Świnoujście S.A.
+- – Zarząd Portu Morskiego Darłowo Sp. z o.o.
+- – Zarząd Portu Morskiego Elbląg Sp. z o.o.
+- – Zarząd Portu Morskiego Kołobrzeg Sp. z o.o.
+- – Przedsiębiorstwo Państwowe Polska Żegluga Morska
+
+Portogallo
+
+- – APDL – Administração dos Portos do Douro e Leixões, S.A., ai sensi del Decreto-Lei No 335/98 del 3 novembre 1998
+- – APL – Administração do Porto de Lisboa, S.A., ai sensi del Decreto-Lei No 336/98 del 3 novembre 1998
+- – APS – Administração do Porto de Sines, S.A., ai sensi del Decreto-Lei No 337/98 del 3 novembre 1998
+- – APSS – Administração dos Portos de Setúbal e Sesimbra, S.A., ai sensi del Decreto-Lei No 338/98 del 3 novembre 1998
+- – APA – Administração do Porto de Aveiro, S.A., ai sensi del Decreto-Lei No 339/98 del 3 novembre 1998
+- – Instituto Portuário dos Transportes Marítimos, I.P. (IPTM, I.P), ai sensi del Decreto-Lei No 146/2007 del 27 aprile 2007
+
+Romania
+
+- – Compania Naţională «Administraţia Porturilor Maritime» S.A. Constanţa
+- – Compania Naţională «Administraţia Canalelor Navigabile S.A.»
+- – Compania Naţională de Radiocomunicaţii Navale «RADIONAV» S.A.
+- – Regia Autonomă «Administraţia Fluvială a Dunării de Jos»
+- – Compania Naţională «Administraţia Porturilor Dunării Maritime»
+- – Compania Naţională «Administraţia Porturilor Dunării Fluviale» S.A.
+- – Porturile: Sulina, Brăila, Zimnicea şi Turnul-Măgurele
+
+Slovenia
+
+Porti marittimi, totalmente o parzialmente di proprietà dello Stato, che effettuano servizio economico publico a norma della Pomorski Zakonik (Uradni list RS, 56/1999):
+
+| Mat. št. | Naziv | Poštna Št. | Kraj |
+|---|---|---|---|
+| 5144353 | LUKA KOPER D.D | 6000 | Koper – Capodistria |
+| 5655170 | Sirio d.o.o | 6000 | Koper |
+
+Slovacchia
+
+Enti che operano porti interni non pubblici per attività di trasporto fluviale da parte di vettori sulla base dell’autorizzazione rilasciata dall’autorità statale o enti istituiti dall’autorità statale per la gestione di porti fluviali pubblici a norma della legge n. 338/2000 Coll., modificata dalle leggi n. 57/2001 Coll. e n. 580/2003 Coll.
+
+Finlandia
+
+- – Porti operanti ai sensi della laki kunnallisista satamajärjestyksistä ja liikennemaksuista/ lagen om kommunala hamnanordningar och trafikavgifter (955/1976) e porti istituiti su licenza a titolo dell’articolo 3 della laki yksityisistä yleisistä satamista//lagen om privata allmänna hamnar (1156/1994)
+- – Saimaan kanavan hoitokunta/Förvaltningsnämnden för Saima kanal
+
+Svezia
+
+Impianti portuali e terminali ai sensi della lagen (1983:293) om inrättande, utvidgning och avlysning av allmän farled och allmän hamn e del förordningen (1983:744) om trafiken på Göta kanal
+
+Regno Unito
+
+- – Le autorità locali che gestiscono un’area geografica per la messa a disposizione di impianti portuali marittimi o interni o altri terminali utilizzati da vettori per via marittima o via navigabile interna
+- – Le autorità portuali ai sensi dell’articolo 57 del Harbours Act 1964
+- – British Waterways Board
+- – Le autorità portuali ai sensi dell’articolo 38, paragrafo 1, del Harbours Act (Northern Ireland) 1970.
+
+Allegato IV B
+
+- Svizzera
+
 Indicazione degli enti privati a termini dell’articolo 3, paragrafi 1 e 2 f) dell’Accordo
-a) Produzione, trasporto o distribuzione di acqua potabile
-Enti di produzione, trasporto e distribuzione di acqua potabile. Tali enti operano
-conformemente alla legislazione cantonale o locale, oppure in base ad accordi individuali conformi a tale legislazione.
+
+# a) Produzione, trasporto o distribuzione di acqua potabile
+
+Enti di produzione, trasporto e distribuzione di acqua potabile. Tali enti operano conformemente alla legislazione cantonale o locale, oppure in base ad accordi individuali conformi a tale legislazione.
+
 Ad esempio: Wasserversorgung Zug AG, Wasserversorgung Düdingen.
-b) Produzione, trasporto o distribuzione di energia elettrica
-Enti di trasporto e di distribuzione di energia elettrica ai quali può essere accordato
-il diritto di esproprio a norma della legge federale del 24 giugno 190217 concernenti
-gli impianti elettrici a corrente forte e a corrente debole.
-Enti di produzione di energia elettrica a norma della legge federale del 22 dicembre
-191618 sull’utilizzazione delle forze idriche e della legge federale del
-23 dicembre 195919 sull’uso pacifico dell’energia nucleare e la protezione contro le
-radiazioni.
+
+# b) Produzione, trasporto o distribuzione di energia elettrica
+
+Enti di trasporto e di distribuzione di energia elettrica ai quali può essere accordato il diritto di esproprio a norma della legge federale del 24 giugno 1902[^16] concernenti gli impianti elettrici a corrente forte e a corrente debole.
+
+Enti di produzione di energia elettrica a norma della legge federale del 22 dicembre 1916[^17] sull’utilizzazione delle forze idriche e della legge federale del 23 dicembre 1959[^18] sull’uso pacifico dell’energia nucleare e la protezione contro le radiazioni.
+
 Ad esempio: CKW, ATEL, EGL.
-c) Trasporti mediante ferrovia urbana, tramvia, sistemi automatizzati, filovia, linea
-d’autobus o funivia
-Enti che gestiscono servizi di tramvia a norma dell’articolo 2, capoverso 1, della
-legge federale del 20 dicembre 195720 sulle ferrovie.
-Enti che offrono servizi di trasporto pubblico a norma dell’articolo 4, capoverso 1,
-della legge federale del 29 marzo 195021 sulle imprese filoviarie.
-Enti che, a titolo professionale, effettuano percorsi regolari di trasporto di passeggeri
-secondo un orario in forza di una concessione a norma dell’articolo 4 della legge federale del 18 giugno 199322 sul trasporto di viaggiatori e l’accesso alle professioni
-di trasportare su strada qualora le loro linee abbiano una funzione di collegamento a
-termini dell’articolo 5, capoverso 3 dell’ordinanza del 18 dicembre 1995 concernente le indennità, i prestiti e gli aiuti finanziari secondo la legge federale sulle ferrovie23.
 
-17
-18
-19
-20
-21
-22
-23
+# c) Trasporti mediante ferrovia urbana, tramvia, sistemi automatizzati, filovia, linea d’autobus o funivia
 
-RS 734.0
-RS 721.80
-RS 732.0
-RS 742.101
-RS 744.21
-RS 744.10
-RS 742.101.1
+Enti che gestiscono servizi di tramvia a norma dell’articolo 2, capoverso 1, della legge federale del 20 dicembre 1957[^19] sulle ferrovie.
 
-33
+Enti che offrono servizi di trasporto pubblico a norma dell’articolo 4, capoverso 1, della legge federale del 29 marzo 1950[^20] sulle imprese filoviarie.
 
-0.172.052.68
+Enti che, a titolo professionale, effettuano percorsi regolari di trasporto di passeggeri secondo un orario in forza di una concessione a norma dell’articolo 4 della legge federale del 18 giugno 1993[^21] sul trasporto di viaggiatori e l’accesso alle professioni di trasportare su strada qualora le loro linee abbiano una funzione di collegamento a termini dell’articolo 5, capoverso 3 dell’ordinanza del 18 dicembre 1995 concernente le indennità, i prestiti e gli aiuti finanziari secondo la legge federale sulle ferrovie[^22].
 
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
+# d) Aeroporti
 
-d) Aeroporti
-Enti che gestiscono aeroporti in forza di una concessione a norma dell’articolo 7,
-capoverso 1, della legge federale del 21 dicembre 194824 sulla navigazione aerea .
+Enti che gestiscono aeroporti in forza di una concessione a norma dell’articolo 7, capoverso 1, della legge federale del 21 dicembre 1948[^23] sulla navigazione aerea .
+
 Ad esempio: Bern-Belp, Birrfeld, Grenchen, Samedan.
 
-24
-
-34
-
-RS 748.0
-
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
-
-0.172.052.68
-
 Allegato V
+
 (di cui all’articolo 5 dell’Accordo relativo alle procedure di contestazione)
 
-1. Le eventuali contestazioni sono sottoposte a un tribunale o ad un organo d’esame
-imparziale ed indipendente, che non abbia alcun interesse nell’esito della procedura
-d’aggiudicazione dell’appalto ed i cui membri siano al riparo d’influenze esterne, le
-cui decisioni sono giuridicamente vincolanti. Il termine eventualmente stabilito per
-il ricorso dev’essere di almeno dieci giorni e decorrere unicamente dal momento in
-cui la base del ricorso è nota o dovrebbe ragionevolmente esserlo.
+1. Le eventuali contestazioni sono sottoposte a un tribunale o ad un organo d’esame imparziale ed indipendente, che non abbia alcun interesse nell’esito della procedura d’aggiudicazione dell’appalto ed i cui membri siano al riparo d’influenze esterne, le cui decisioni sono giuridicamente vincolanti. Il termine eventualmente stabilito per il ricorso dev’essere di almeno dieci giorni e decorrere unicamente dal momento in cui la base del ricorso è nota o dovrebbe ragionevolmente esserlo.
+
 L’organo d’esame che non sia un tribunale dev’essere soggetto ad un controllo giudiziario oppure applicare procedure che:
-a)
 
-prevedano la possibilità di ascoltare i partecipanti prima che venga presa una
-decisione, li autorizzino a farsi rappresentare ed accompagnare nel corso del
-procedimento ed aprano loro l’accesso a tutte le fasi di quest’ultimo,
+- a) prevedano la possibilità di ascoltare i partecipanti prima che venga presa una decisione, li autorizzino a farsi rappresentare ed accompagnare nel corso del procedimento ed aprano loro l’accesso a tutte le fasi di quest’ultimo,
+- b) autorizzino l’audizione di testimoni ed impongano di trasmettere all’organo d’esame i documenti pertinenti all’appalto in causa che si rivelino necessari per esperire correttamente la procedura,
+- c) prevedano che il procedimento possa essere pubblico ed obblighino a motivare le decisioni ed a deliberare per iscritto.
 
-b)
+2. Le parti garantiscono che i provvedimenti relativi alle procedure di contestazione contengano disposizioni tali da conferire almeno il diritto a:
 
-autorizzino l’audizione di testimoni ed impongano di trasmettere all’organo
-d’esame i documenti pertinenti all’appalto in causa che si rivelino necessari
-per esperire correttamente la procedura,
+- a) prendere quanto più rapidamente possibile provvedimenti provvisori miranti a rimediare alla presunta violazione o ad impedire che le parti interessate subiscano ulteriori pregiudizi, compresi provvedimenti destinati a sospendere o far sospendere la procedura d’aggiudicazione dell’appalto in causa o l’esecuzione di qualsiasi decisione presa dall’ente interessato, nonché
+- b) annullare o far annullare le decisioni illegali, tra l’altro all’occorrenza anche eliminando le specifiche tecniche, economiche o finanziarie discriminatorie che figurino nel bando di gara, nel bando di progetto di gara, nel bando relativo ad un sistema di qualifica od in qualsiasi altro documento che si riferisca alla procedura d’aggiudicazione dell’appalto in causa. Tuttavia i poteri dell’organo responsabile della procedura di contestazione potrebbero venir circoscritti alla concessione del risarcimento di danni ed interessi a chiunque sia stato leso da una violazione qualora gli enti interessati abbiano concluso il contratto;
+- oppure ad esercitare pressioni indirette sugli enti interessati per indurli a riparare ad eventuali infrazioni od impedire loro di commetterne e per impedire effetti pregiudizievoli.
 
-c)
-
-prevedano che il procedimento possa essere pubblico ed obblighino a motivare le decisioni ed a deliberare per iscritto.
-
-2. Le parti garantiscono che i provvedimenti relativi alle procedure di contestazione
-contengano disposizioni tali da conferire almeno il diritto a:
-a)
-
-prendere quanto più rapidamente possibile provvedimenti provvisori miranti
-a rimediare alla presunta violazione o ad impedire che le parti interessate subiscano ulteriori pregiudizi, compresi provvedimenti destinati a sospendere
-o far sospendere la procedura d’aggiudicazione dell’appalto in causa o
-l’esecuzione di qualsiasi decisione presa dall’ente interessato, nonché
-
-b)
-
-annullare o far annullare le decisioni illegali, tra l’altro all’occorrenza anche
-eliminando le specifiche tecniche, economiche o finanziarie discriminatorie
-che figurino nel bando di gara, nel bando di progetto di gara, nel bando relativo ad un sistema di qualifica od in qualsiasi altro documento che si riferisca alla procedura d’aggiudicazione dell’appalto in causa. Tuttavia i poteri
-dell’organo responsabile della procedura di contestazione potrebbero venir
-circoscritti alla concessione del risarcimento di danni ed interessi a chiunque
-sia stato leso da una violazione qualora gli enti interessati abbiano concluso
-il contratto;
-oppure ad esercitare pressioni indirette sugli enti interessati per indurli a riparare ad eventuali infrazioni od impedire loro di commetterne e per impedire effetti pregiudizievoli.
-
-3. Le procedure di contestazione disciplinano parimenti la questione del risarcimento alle vittime di un’infrazione. Qualora i danni subiti siano imputabili all’adozione di una decisione illegale la parte può disporre che la decisione contestata sia
-preventivamente annullata o dichiarata illegale.
-
-35
-
-0.172.052.68
-
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
+3. Le procedure di contestazione disciplinano parimenti la questione del risarcimento alle vittime di un’infrazione. Qualora i danni subiti siano imputabili all’adozione di una decisione illegale la parte può disporre che la decisione contestata sia preventivamente annullata o dichiarata illegale.
 
 Allegato VI
+
 (di cui all’articolo 3, paragrafi 6 e 7 dell’Accordo)
 
-Servizi
+# Servizi
+
 Il presente Accordo si applica ai servizi seguenti, che figurano nella classifica settoriale dei servizi ripresa nel documento MTN.GNS/W/120:
-Oggetto
 
-Numeri di riferimento CPC (classifica centrale dei prodotti)
+| Oggetto | Numeri di riferimento CPC (classifica centrale dei prodotti) |
+|---|---|
+| Servizi di manutenzione e riparazione | 6112, 6122, 633, 886 |
+| Servizi di trasporto terrestre[^24], compresi quelli effettuati con veicoli blindati ed i servizi di corriere, ma esclusi i trasporti di posta | 712 (eccetto 71235) 7512, 87304 |
+| Servizi di trasporto aereo: trasporto di passeggeri e merci, esclusi i trasporti di posta | 73 (eccetto 7321) |
+| Trasporti di posta per via di terra (esclusi i servizi di trasporti per ferrovia) e per via aerea | 71235, 7321 |
+| Servizi di telecomunicazione | 752[^25] (eccetto 7524,<br>7525, 7526) |
+| Servizi finanziari: | ex 81 |
+| a) servizi assicurativi | 812, 814 |
+| b) servizi bancari e d’investimento[^26] |  |
+| Servizi informatici e connessi | 84 |
+| Servizi contabili, di revisione dei conti e di tenuta dei registri contabili | 862 |
+| Servizi di studio di mercato e di sondaggio | 864 |
+| Servizi di consulenza nel campo della gestione e servizi connessi | 865, 866[^27] |
+| Servizi d’architettura; servizi d’ingegneria, anche integrata; servizi d’urbanistica ed architettura del paesaggio, servizi connessi di consultazione scientifica e tecnica; servizi di sperimentazione e di analisi tecnica | 867 |
+| Servizi pubblicitari | 871 |
+| Servizi di pulizia degli edifici e servizi di gestione di proprietà immobiliari | 874, 82201-82206 |
+| Servizi di pubblicazione e di stampa a tariffa o su base contrattuale | 88442 |
+| Servizi di manutenzione delle strade e di rimozione dei rifiuti: servizi di risanamento e servizi affini | 94 |
 
-Servizi di manutenzione e riparazione
+Gli impegni presi dalle parti nel campo dei servizi in forza del presente Accordo, compresi quelli relativi all’edilizia, sono circoscritti agli impegni iniziali specificati nelle offerte finali della Comunità e della Svizzera presentate nell’ambito dell’Accordo generale sugli scambi di servizi.
 
-6112, 6122, 633, 886
-
-Servizi di trasporto terrestre25, compresi quelli effet-
-
-712 (eccetto 71235) 7512,
-87304
-
-tuati con veicoli blindati ed i servizi di corriere, ma
-esclusi i trasporti di posta
-Servizi di trasporto aereo: trasporto di passeggeri e
-merci, esclusi i trasporti di posta
-
-73 (eccetto 7321)
-
-Trasporti di posta per via di terra (esclusi i servizi di
-trasporti per ferrovia) e per via aerea
-
-71235, 7321
-
-Servizi di telecomunicazione
-
-75226 (eccetto 7524,
-7525, 7526)
-
-Servizi finanziari:
-a) servizi assicurativi
-b) servizi bancari e d’investimento27
-
-ex 81
-812, 814
-
-Servizi informatici e connessi
-
-84
-
-Servizi contabili, di revisione dei conti e di tenuta dei
-registri contabili
-
-862
-
-Servizi di studio di mercato e di sondaggio
-
-864
-
-Servizi di consulenza nel campo della gestione e servizi connessi
-
-865, 86628
-
-Servizi d’architettura; servizi d’ingegneria, anche integrata; servizi d’urbanistica ed architettura del paesaggio, servizi connessi di consultazione scientifica e
-tecnica; servizi di sperimentazione e di analisi tecnica
-
-867
-
-Servizi pubblicitari
-
-871
-
-25
-26
-27
-
-28
-
-36
-
-Esclusi i servizi di trasporto per ferrovia.
-Esclusi i servizi di telefonia vocale, di telex, di radiotelefonia, di radioavviso e di
-telecomunicazione via satellite.
-Esclusi gli appalti di servizi finanziari relativi ad emissione, acquisto, vendita e
-trasferimento di titoli o di altri strumenti finanziari, come pure dei servizi forniti dalle
-banche centrali.
-Esclusi i servizi d’arbitraggio e di conciliazione.
-
-0.172.052.68
-
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
-
-Oggetto
-
-Numeri di riferimento CPC (classifica centrale dei prodotti)
-
-Servizi di pulizia degli edifici e servizi di gestione di
-proprietà immobiliari
-
-874, 82201-82206
-
-Servizi di pubblicazione e di stampa a tariffa o su base
-contrattuale
-
-88442
-
-Servizi di manutenzione delle strade e di rimozione
-dei rifiuti: servizi di risanamento e servizi affini
-
-94
-
-Gli impegni presi dalle parti nel campo dei servizi in forza del presente Accordo,
-compresi quelli relativi all’edilizia, sono circoscritti agli impegni iniziali specificati
-nelle offerte finali della Comunità e della Svizzera presentate nell’ambito dell’Accordo generale sugli scambi di servizi.
 Il presente Accordo non si applica:
-1.
 
-agli appalti di servizi aggiudicati a un ente che sia esso stesso un’amministrazione aggiudicatrice a termini del presente Accordo e dell’allegato 1, 2 o
-3 dell’AAP in base ad un diritto esclusivo, di cui tale ente beneficia in forza
-di disposizioni legislative, regolamentari o amministrative pubblicate;
-
-2.
-
-agli appalti di servizi che un ente aggiudicatore attribuisce ad un’impresa
-collegata o che siano attribuiti da una consociata, costituita da più enti aggiudicatori ai fini dello svolgimento delle attività a termini dell’articolo 3 del
-presente Accordo, a uno di tali enti aggiudicatori o ad un’impresa collegata a
-uno di essi, se ed in quanto 80% almeno del fatturato medio realizzato da
-tale impresa nel corso degli ultimi tre anni nel campo dei servizi provenga
-dalla fornitura dei servizi suddetti alle imprese cui essa è collegata. Qualora
-lo stesso servizio o servizi analoghi siano forniti da diverse imprese collegate all’ente aggiudicatore si dovrà tener conto del fatturato globale relativo
-alla fornitura di servizi da parte di tali imprese;
-
-3.
-
-agli appalti di servizi finalizzati, indipendentemente dalle modalità finanziarie, all’acquisizione od all’affitto di terreni, edifici già esistenti ed altri beni
-immobili, ovvero attinenti a diritti relativi ai beni suddetti;
-
-4.
-
-all’appalto di manodopera;
-
-5.
-
-agli appalti riguardanti l’acquisto, lo sviluppo, la produzione o la coproduzione di elementi di programmi da parte di organismi radiotelevisivi ed agli
-appalti relativi alle fasce orarie per le trasmissioni.
-
-37
-
-0.172.052.68
-
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
+- 1. agli appalti di servizi aggiudicati a un ente che sia esso stesso un’amministrazione aggiudicatrice a termini del presente Accordo e dell’allegato 1, 2 o 3 dell’AAP in base ad un diritto esclusivo, di cui tale ente beneficia in forza di disposizioni legislative, regolamentari o amministrative pubblicate;
+- 2. agli appalti di servizi che un ente aggiudicatore attribuisce ad un’impresa collegata o che siano attribuiti da una consociata, costituita da più enti aggiudicatori ai fini dello svolgimento delle attività a termini dell’articolo 3 del presente Accordo, a uno di tali enti aggiudicatori o ad un’impresa collegata a uno di essi, se ed in quanto 80% almeno del fatturato medio realizzato da tale impresa nel corso degli ultimi tre anni nel campo dei servizi provenga dalla fornitura dei servizi suddetti alle imprese cui essa è collegata. Qualora lo stesso servizio o servizi analoghi siano forniti da diverse imprese collegate all’ente aggiudicatore si dovrà tener conto del fatturato globale relativo alla fornitura di servizi da parte di tali imprese;
+- 3. agli appalti di servizi finalizzati, indipendentemente dalle modalità finanziarie, all’acquisizione od all’affitto di terreni, edifici già esistenti ed altri beni immobili, ovvero attinenti a diritti relativi ai beni suddetti;
+- 4. all’appalto di manodopera;
+- 5. agli appalti riguardanti l’acquisto, lo sviluppo, la produzione o la coproduzione di elementi di programmi da parte di organismi radiotelevisivi ed agli appalti relativi alle fasce orarie per le trasmissioni.
 
 Allegato VII
-(di cui all’articolo 3, paragrafo 6 dell’Accordo).
 
-Servizi di costruzione
+(di cui all’articolo 3, paragrafo 6 dell’Accordo)
+
+# Servizi di costruzione
+
 Indicazione precisa dei servizi di costruzione interessati
+
 1. Definizione:
-Un contratto di servizi di costruzione è un contratto il cui oggetto è la realizzazione,
-a prescindere dai mezzi utilizzati, di lavori d’ingegneria civile o d’edilizia a termini
-della divisione 51 della classifica centrale dei prodotti (CPC).
+
+Un contratto di servizi di costruzione è un contratto il cui oggetto è la realizzazione, a prescindere dai mezzi utilizzati, di lavori d’ingegneria civile o d’edilizia a termini della divisione 51 della classifica centrale dei prodotti (CPC).
+
 2. Elenco di servizi pertinenti ex divisione 51 della CPC
-Lavori di preparazione dei siti e cantieri edili
-Lavori di costruzione di edifici
-Lavori di costruzione d’opere d’ingegneria civile
-Montaggio ed installazione di opere prefabbricate
-Lavori svolti da imprese edili specializzate
-Lavori di posa d’impianti
-Lavori di finitura degli edifici
-Altri servizi
 
-511
-512
-513
-514
-515
-516
-517
-518
+Lavori di preparazione dei siti e cantieri edili 511
 
-Gli impegni presi dalle parti nel campo dei servizi in forza del presente Accordo,
-compresi quelli relativi all’edilizia, sono circoscritti agli impegni iniziali specificati
-nelle offerte finali della Comunità e della Svizzera presentate nell’ambito dell’Accordo generale sugli scambi di servizi.
+Lavori di costruzione di edifici 512
 
-38
+Lavori di costruzione d’opere d’ingegneria civile 513
 
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
+Montaggio ed installazione di opere prefabbricate 514
 
-0.172.052.68
+Lavori svolti da imprese edili specializzate 515
+
+Lavori di posa d’impianti 516
+
+Lavori di finitura degli edifici 517
+
+Altri servizi 518
+
+Gli impegni presi dalle parti nel campo dei servizi in forza del presente Accordo, compresi quelli relativi all’edilizia, sono circoscritti agli impegni iniziali specificati nelle offerte finali della Comunità e della Svizzera presentate nell’ambito dell’Accordo generale sugli scambi di servizi.
 
 Allegato VIII
+
 (di cui all’articolo 3, paragrafo 7 dell’Accordo)
 
-Svizzera
+# Svizzera
+
 In Svizzera il presente Accordo non si applica:
-a)
 
-agli appalti che gli enti aggiudicatori attribuiscano per fini diversi dal perseguimento delle loro attività di cui all’articolo 3, paragrafo 2 ed agli allegati
-da I a IV del presente Accordo, ovvero per perseguire le proprie attività al di
-fuori della Svizzera;
-
-b)
-
-agli appalti aggiudicati a fini di rivendita o di affitto a terzi, quando l’ente
-aggiudicatore non goda di diritti speciali od esclusivi a vendere od affittare
-l’oggetto di tali appalti e quando altri enti possano liberamente venderlo od
-affittarlo a condizioni identiche a quelle di cui gode l’ente aggiudicatore;
-
-c)
-
-agli appalti conclusi per l’acquisto d’acqua;
-
-d)
-
-agli appalti conclusi da un ente aggiudicatore, diverso dai poteri pubblici,
-che garantisca l’approvvigionamento d’acqua potabile o di energia elettrica
-delle reti destinate a fornire un servizio al pubblico, quando l’erogazione
-d’acqua potabile o di energia elettrica da parte dell’ente in questione ha luogo poiché il loro consumo è necessario all’esercizio di un’attività diversa da
-quella di cui all’articolo 3, paragrafo 2, lettera f), numeri i) e ii) ed inoltre
-l’alimentazione della rete pubblica dipenda unicamente dal consumo proprio
-dell’ente in questione e non superi il 30% dell’erogazione complessiva d’acqua potabile o d’energia dell’ente stesso, prendendo in considerazione a tal
-fine la media degli ultimi tre anni, compreso quello in corso;
-
-e)
-
-agli appalti conclusi da un ente aggiudicatore, diverso dai poteri pubblici,
-che garantisca l’alimentazione in gas o energia termica delle reti destinate a
-fornire un servizio al pubblico, quando la produzione di gas o calore dall’ente in questione sia risultato inevitabile dell’esercizio di un’attività diversa da
-quella di cui all’articolo 3, paragrafo 2, lettera e), numero i) ed inoltre l’alimentazione della rete pubblica abbia l’unico scopo di sfruttare in modo economico tale produzione e corrisponda al massimo al 20% del fatturato
-dell’ente in questione, prendendo in considerazione a tal fine la media degli
-ultimi tre anni, incluso quello in corso;
-
-f)
-
-agli appalti conclusi per la fornitura d’energia elettrica o di combustibili destinati alla produzione di tale energia;
-
-g)
-
-agli appalti conclusi dagli enti aggiudicatori che garantiscono al pubblico un
-servizio di trasporto per mezzo di autobus, quando altri enti possano liberamente fornire questo servizio sia a titolo generale, sia in una determinata zona geografica, alle stesse condizioni di cui godono detti enti aggiudicatori;
-
-h)
-
-alle acquisizioni compiute dagli enti aggiudicatori che esercitano un’attività
-di cui all’articolo 3, paragrafo 2, lettera d) se ed in quanto tali appalti hanno
-per oggetto la vendita ed il leasing di prodotti destinati a rifinanziare appalti
-di forniture conclusi secondo le regole del presente Accordo;
-39
-
-0.172.052.68
-
-40
-
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
-
-i)
-
-agli appalti conclusi in forza di un Accordo internazionale e riguardanti la
-realizzazione o lo sfruttamento in comune di un’opera da parte delle parti;
-
-j)
-
-agli appalti conclusi in forza della procedura specifica di un’organizzazione
-internazionale;
-
-k)
-
-agli appalti che siano stati dichiarati segreti dalle parti o la cui esecuzione
-debba essere corredati particolari misure di sicurezza, conformemente alle
-disposizioni legislative, regolamentari od amministrative vigenti nei paesi
-firmatari in questione, ovvero quando lo esiga la tutela d’interessi fondamentali attinenti alla sicurezza di tali paesi.
-
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
-
-0.172.052.68
+- a) agli appalti che gli enti aggiudicatori attribuiscano per fini diversi dal perseguimento delle loro attività di cui all’articolo 3, paragrafo 2 ed agli allegati da I a IV del presente Accordo, ovvero per perseguire le proprie attività al di fuori della Svizzera;
+- b) agli appalti aggiudicati a fini di rivendita o di affitto a terzi, quando l’ente aggiudicatore non goda di diritti speciali od esclusivi a vendere od affittare l’oggetto di tali appalti e quando altri enti possano liberamente venderlo od affittarlo a condizioni identiche a quelle di cui gode l’ente aggiudicatore;
+- c) agli appalti conclusi per l’acquisto d’acqua;
+- d) agli appalti conclusi da un ente aggiudicatore, diverso dai poteri pubblici, che garantisca l’approvvigionamento d’acqua potabile o di energia elettrica delle reti destinate a fornire un servizio al pubblico, quando l’erogazione d’acqua potabile o di energia elettrica da parte dell’ente in questione ha luogo poiché il loro consumo è necessario all’esercizio di un’attività diversa da quella di cui all’articolo 3, paragrafo 2, lettera f), numeri i) e ii) ed inoltre l’alimentazione della rete pubblica dipenda unicamente dal consumo proprio dell’ente in questione e non superi il 30% dell’erogazione complessiva d’acqua potabile o d’energia dell’ente stesso, prendendo in considerazione a tal fine la media degli ultimi tre anni, compreso quello in corso;
+- e) agli appalti conclusi da un ente aggiudicatore, diverso dai poteri pubblici, che garantisca l’alimentazione in gas o energia termica delle reti destinate a fornire un servizio al pubblico, quando la produzione di gas o calore dall’ente in questione sia risultato inevitabile dell’esercizio di un’attività diversa da quella di cui all’articolo 3, paragrafo 2, lettera e), numero i) ed inoltre l’alimentazione della rete pubblica abbia l’unico scopo di sfruttare in modo economico tale produzione e corrisponda al massimo al 20% del fatturato dell’ente in questione, prendendo in considerazione a tal fine la media degli ultimi tre anni, incluso quello in corso;
+- f) agli appalti conclusi per la fornitura d’energia elettrica o di combustibili destinati alla produzione di tale energia;
+- g) agli appalti conclusi dagli enti aggiudicatori che garantiscono al pubblico un servizio di trasporto per mezzo di autobus, quando altri enti possano liberamente fornire questo servizio sia a titolo generale, sia in una determinata zona geografica, alle stesse condizioni di cui godono detti enti aggiudicatori;
+- h) alle acquisizioni compiute dagli enti aggiudicatori che esercitano un’attività di cui all’articolo 3, paragrafo 2, lettera d) se ed in quanto tali appalti hanno per oggetto la vendita ed il leasing di prodotti destinati a rifinanziare appalti di forniture conclusi secondo le regole del presente Accordo;
+- i) agli appalti conclusi in forza di un Accordo internazionale e riguardanti la realizzazione o lo sfruttamento in comune di un’opera da parte delle parti;
+- j) agli appalti conclusi in forza della procedura specifica di un’organizzazione internazionale;
+- k) agli appalti che siano stati dichiarati segreti dalle parti o la cui esecuzione debba essere corredati particolari misure di sicurezza, conformemente alle disposizioni legislative, regolamentari od amministrative vigenti nei paesi firmatari in questione, ovvero quando lo esiga la tutela d’interessi fondamentali attinenti alla sicurezza di tali paesi.
 
 Allegato IX
+
 (di cui all’articolo 6, paragrafo 4 dell’Accordo)
 
-Allegato IX A - Provvedimenti notificati dalla Comunità
+Allegato IX A
 
-Allegato IX B - Provvedimenti notificati dalla Svizzera
-–
+- Provvedimenti notificati dalla Comunità
 
-29
+Allegato IX B
 
-I mezzi di ricorso di cui all’articolo 6, paragrafo 4 del presente Accordo introdotti nei cantoni e nei comuni per gli appalti inferiori alle soglie disposte
-dalla legge federale sul mercato interno del 6 ottobre 199529.
+- Provvedimenti notificati dalla Svizzera
 
-RS 943.02
-
-41
-
-0.172.052.68
-
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
+- – I mezzi di ricorso di cui all’articolo 6, paragrafo 4 del presente Accordo introdotti nei cantoni e nei comuni per gli appalti inferiori alle soglie disposte dalla legge federale sul mercato interno del 6 ottobre 1995[^28].
 
 Allegato X
+
 (di cui all’allegato 6, paragrafo 2 dell’Accordo)
 
-Esempio di settori atti a presentare una tale discriminazione
-Qualsiasi regola di diritto, procedura o pratica quale prelievo, preferenza di prezzo,
-condizioni locali quanto al contenuto, agli investimenti od alla produzione, condizioni per il rilascio di licenze o autorizzazioni, diritti di finanziamento o di offerta
-tali da porre in atto una discriminazione o costringere l’ente interessato di una parte
-a discriminare prodotti, servizi, fornitori o prestatori di servizi della controparte
-nell’aggiudicazione di appalti.
+# Esempio di settori atti a presentare una tale discriminazione
 
-42
+Qualsiasi regola di diritto, procedura o pratica quale prelievo, preferenza di prezzo, condizioni locali quanto al contenuto, agli investimenti od alla produzione, condizioni per il rilascio di licenze o autorizzazioni, diritti di finanziamento o di offerta tali da porre in atto una discriminazione o costringere l’ente interessato di una parte a discriminare prodotti, servizi, fornitori o prestatori di servizi della controparte nell’aggiudicazione di appalti.
 
-0.172.052.68
+# Atto finale
 
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
+*I plenipotenziari della**Confederazione Svizzera <br>*e <br>*della**Comunità europea**,*
 
-Atto finale
+riuniti addì ventun giugno millenovecentonovantanove a Lussemburgo per la firma dell’Accordo tra la Comunità europea e la Confederazione svizzera su alcuni aspetti relativi agli appalti pubblici hanno adottato i testi delle dichiarazioni comuni elencate in appresso e acclusi al presente Atto finale:
 
-I plenipotenziari
-della Confederazione Svizzera
-e
-della Comunità europea,
-riuniti addì ventun giugno millenovecentonovantanove a Lussemburgo per la firma
-dell’Accordo tra la Comunità europea e la Confederazione svizzera su alcuni aspetti
-relativi agli appalti pubblici hanno adottato i testi delle dichiarazioni comuni elencate in appresso e acclusi al presente Atto finale:
 Dichiarazione comune sulle procedure di aggiudicazione degli appalti e di contestazione
+
 Dichiarazione comune sulle autorità di vigilanza
+
 Dichiarazione comune sull’aggiornamento degli allegati
+
 Dichiarazione comune in merito a futuri negoziati supplementari.
+
 Hanno altresì preso atto della dichiarazione seguente acclusa al presente Atto finale:
-Dichiarazione della Svizzera relativa al principio di reciprocità nell’apertura degli
-appalti a livello dei distretti e dei comuni ai fornitori e ai prestatori di servizi della
-CE
+
+Dichiarazione della Svizzera relativa al principio di reciprocità nell’apertura degli appalti a livello dei distretti e dei comuni ai fornitori e ai prestatori di servizi della CE
+
 Dichiarazione relativa alla partecipazione della Svizzera ai comitati.
 
 Fatto a Lussemburgo, addì ventun giugno millenovecentonovantanove.
 
-Per la Confederazione svizzera
+| Per la<br>Confederazione svizzera: Pascal Couchepin<br>Joseph Deiss | Per le<br>Comunità europee: Joschka Fischer<br>Hans van den Broek |
+|---|---|
 
-Per le Comunità europee
+# Dichiarazione comune delle parti contraenti sulle procedure di aggiudicazione degli appalti e di contestazione
 
-Pascal Couchepin
-Joseph Deiss
+Le Parti convengono che imponendo, da un lato, agli enti interessati svizzeri il rispetto delle regole dell’Accordo sugli appalti e, dall’altro, agli enti interessati della Comunità e dei suoi Stati membri il rispetto delle regole della direttiva 93/38, modificata da ultimo dalla direttiva 4/98 del 16 febbraio 1998 (GU L 101 dell’1 aprile 1998, pag. 1), nonché della direttiva 92/13 del 25 febbraio 1992 (GU L 76 del 23 marzo 1992, pag. 14), esse adempiono entrambe gli obblighi derivanti dagli articoli 4 e 5 del presente Accordo su alcuni aspetti relativi agli appalti pubblici.
 
-Joschka Fischer
-Hans van den Broek
+# Dichiarazione comune delle parti contraenti sulle Autorità di vigilanza
 
-1519
+Per quanto riguarda la Comunità, l’autorità di vigilanza di cui all’articolo 8 del presente Accordo può essere la Commissione delle CE o l’autorità nazionale indipendente di uno Stato membro, senza che nessuna di queste abbia una competenza esclusiva ad intervenire in forza del presente Accordo. A norma dell’articolo 211 del trattato CE, la Commissione delle Comunità europee ha già i poteri previsti dall’articolo 8, secondo comma.
 
-43
-
-0.172.052.68
-
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
-
-Dichiarazione comune delle parti contraenti sulle procedure di
-aggiudicazione degli appalti e di contestazione
-Le Parti convengono che imponendo, da un lato, agli enti interessati svizzeri il rispetto delle regole dell’Accordo sugli appalti e, dall’altro, agli enti interessati della
-Comunità e dei suoi Stati membri il rispetto delle regole della direttiva 93/38, modificata da ultimo dalla direttiva 4/98 del 16 febbraio 1998 (GU L 101 dell’1 aprile
-1998, pag. 1), nonché della direttiva 92/13 del 25 febbraio 1992 (GU L 76 del 23
-marzo 1992, pag. 14), esse adempiono entrambe gli obblighi derivanti dagli articoli 4
-e 5 del presente Accordo su alcuni aspetti relativi agli appalti pubblici.
-
-Dichiarazione comune delle parti contraenti sulle Autorità di vigilanza
-Per quanto riguarda la Comunità, l’autorità di vigilanza di cui all’articolo 8 del presente Accordo può essere la Commissione delle CE o l’autorità nazionale indipendente di uno Stato membro, senza che nessuna di queste abbia una competenza
-esclusiva ad intervenire in forza del presente Accordo. A norma dell’articolo 211 del
-trattato CE, la Commissione delle Comunità europee ha già i poteri previsti
-dall’articolo 8, secondo comma.
 Per quanto riguarda la Svizzera, l’autorità di vigilanza può essere un’autorità federale (per l’insieme del territorio svizzero) o cantonale (per i settori di sua competenza).
 
-Dichiarazione comune delle parti contraenti in merito
-all’aggiornamento degli allegati
-Le Parti contraenti si impegnano ad aggiornare gli allegati dell’Accordo su alcuni
-aspetti relativi agli appalti pubblici entro un mese dalla sua entrata in vigore.
+# Dichiarazione comune delle parti contraenti in merito all’aggiornamento degli allegati
 
-Dichiarazione comune in merito a futuri negoziati supplementari
-La Comunità europea e la Confederazione svizzera dichiarano che intendono avviare
-negoziati per la conclusione di accordi nei settori di comune interesse quali
-l’aggiornamento del protocollo n. 230 dell’Accordo di libero scambio del 1972 e la
-partecipazione svizzera a determinati programmi comunitari per la formazione, la
-gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati
-rapidamente una volta conclusi i negoziati bilaterali attualmente in corso.
+Le Parti contraenti si impegnano ad aggiornare gli allegati dell’Accordo su alcuni aspetti relativi agli appalti pubblici entro un mese dalla sua entrata in vigore.
 
-30
+# Dichiarazione comune in merito a futuri negoziati supplementari
 
-44
+La Comunità europea e la Confederazione svizzera dichiarano che intendono avviare negoziati per la conclusione di accordi nei settori di comune interesse quali l’aggiornamento del protocollo n. 2[^29] dell’Accordo di libero scambio del 1972 e la partecipazione svizzera a determinati programmi comunitari per la formazione, la gioventù, i media, le statistiche e l’ambiente. I negoziati dovranno essere preparati rapidamente una volta conclusi i negoziati bilaterali attualmente in corso.
 
-RS 0.632.401.2
+# Dichiarazione della Svizzera relativa al principio di reciprocità nell’apertura degli appalti a livello dei distretti e dei Comuni ai fornitori e ai prestatori di servizi della CE
 
-Alcuni aspetti relativi agli appalti pubblici - Acc. con la CE
+Nel rispetto del principio di reciprocità, e nell’intento di limitare l’accesso agli appalti aggiudicati in Svizzera a livello distrettuale e comunale ai fornitori e ai prestatori di servizi della CE, la Svizzera inserirà un nuovo comma nella nota generale sugli allegati all’Accordo, dopo il primo comma della nota generale n. 1 dei suoi allegati all’Accordo su alcuni aspetti relativi agli appalti pubblici (AAP), il secondo comma seguente:
 
-0.172.052.68
+«per quanto riguarda gli appalti aggiudicati dalle entità di cui al numero 3 dell’allegato 2 ai fornitori di prodotti e di servizi del Canada, di Israele, del Giappone, della Corea, della Norvegia, degli Stati Uniti d’America, di Hong Kong (Cina), di Singapore e di Aruba».
 
-Dichiarazione della Svizzera relativa al principio di reciprocità
-nell’apertura degli appalti a livello dei distretti e dei Comuni ai
-fornitori e ai prestatori di servizi della CE
-Nel rispetto del principio di reciprocità, e nell’intento di limitare l’accesso agli appalti aggiudicati in Svizzera a livello distrettuale e comunale ai fornitori e ai prestatori di servizi della CE, la Svizzera inserirà un nuovo comma nella nota generale sugli allegati all’Accordo, dopo il primo comma della nota generale n. 1 dei suoi allegati all’Accordo su alcuni aspetti relativi agli appalti pubblici (AAP), il secondo
-comma seguente:
-«per quanto riguarda gli appalti aggiudicati dalle entità di cui al numero 3 dell’allegato 2 ai fornitori di prodotti e di servizi del Canada, di Israele, del Giappone, della
-Corea, della Norvegia, degli Stati Uniti d’America, di Hong Kong (Cina), di Singapore e di Aruba».
+# Dichiarazione relativa alla partecipazione della Svizzera ai Comitati
 
-Dichiarazione relativa alla partecipazione della Svizzera ai Comitati
-Il Consiglio accetta che i rappresentanti della Svizzera partecipino in veste di osservatori, per i punti che li riguardano, alle riunioni dei seguenti comitati e gruppi di
-esperti:
-–
+Il Consiglio accetta che i rappresentanti della Svizzera partecipino in veste di osservatori, per i punti che li riguardano, alle riunioni dei seguenti comitati e gruppi di esperti:
 
-Comitati dei programmi per la ricerca, compreso il Comitato per la ricerca
-scientifica e tecnica (CREST)
-
-–
-
-Commissione amministrativa per la sicurezza sociale dei lavoratori migranti
-
-–
-
-Gruppo di coordinamento sul reciproco riconoscimento dei diplomi di istruzione superiore
-
-–
-
-Comitati consultivi per le rotte aeree e per l’applicazione delle norme di
-concorrenza nel settore dei trasporti aerei.
+- – Comitati dei programmi per la ricerca, compreso il Comitato per la ricerca scientifica e tecnica (CREST)
+- – Commissione amministrativa per la sicurezza sociale dei lavoratori migranti
+- – Gruppo di coordinamento sul reciproco riconoscimento dei diplomi di istruzione superiore
+- – Comitati consultivi per le rotte aeree e per l’applicazione delle norme di concorrenza nel settore dei trasporti aerei.
 
 I rappresentanti della Svizzera non presenziano alle votazioni dei comitati.
-Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dei presenti Accordi, per i quali la Svizzera ha ripreso l’acquis comunitario o lo applica per
-equivalenza, la Commissione consulterà gli esperti della Svizzera in conformità
-dell’articolo 100 dell’Accordo SEE31.
 
-31
+Per quanto riguarda gli altri comitati che si occupano dei settori contemplati dei presenti Accordi, per i quali la Svizzera ha ripreso l’acquis comunitario o lo applica per equivalenza, la Commissione consulterà gli esperti della Svizzera in conformità dell’articolo 100 dell’Accordo SEE[^30].
 
-FF 1992 IV 481
-
-45
-
-0.172.052.68
-
-46
-
-Legalizzazioni. Responsabilità dello Stato. Appalti pubblici
+[^1]: Art. 1 cpv. 1 lett. b del DF dell’8 ott. 1999 (RU 2002 1527).
+[^2]: RS 0.632.231.422
+[^3]: RS 0.632.401
+[^4]: RS 0.142.112.681
+[^5]: RS 0.748.127.192.68
+[^6]: RS 0.740.72
+[^7]: RS 0.916.026.81
+[^8]: RS 0.946.526.81
+[^9]: RS 0.420.513.1
+[^10]: RS 784.10
+[^11]: Ad eccezione delle partecipazioni finanziarie e delle imprese che non operano direttamente nel settore dei trasporti.
+[^12]: RS 742.101
+[^13]: Ad eccezione delle partecipazioni finanziarie e delle imprese che non operano direttamente nel settore dei trasporti.
+[^14]: RS 746.1
+[^15]: RS 931.1
+[^16]: RS 734.0
+[^17]: RS 721.80
+[^18]: RS 732.0
+[^19]: RS 742.101
+[^20]: RS 744.21
+[^21]: RS 744.10
+[^22]: RS 742.101.1
+[^23]: RS 748.0
+[^24]: Esclusi i servizi di trasporto per ferrovia.
+[^25]: Esclusi i servizi di telefonia vocale, di telex, di radiotelefonia, di radioavviso e di telecomunicazione via satellite.
+[^26]: Esclusi gli appalti di servizi finanziari relativi ad emissione, acquisto, vendita e trasferimento di titoli o di altri strumenti finanziari, come pure dei servizi forniti dalle banche centrali.
+[^27]: Esclusi i servizi d’arbitraggio e di conciliazione.
+[^28]: RS 943.02
+[^29]: RS 0.632.401.2
+[^30]: FF 1992 IV 481
