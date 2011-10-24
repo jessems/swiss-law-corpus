@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.32"
 title: "Beschluss über die Einsetzung einer kantonalen Kommission für schulische Betreuung und Integration der Kinder von Migrantinnen und Migranten"
 lang: "fr"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/22507/fr"
+version: "2011-10-25"
+source: "https://www.lexfind.ch/tolv/22510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5134"
 format: "pdf"
 ---
@@ -35,20 +35,20 @@ Direction de l’instruction publique, de la culture et du sport (ci-après : la
 DICS).
 3 La DICS pourvoit au secrétariat de la Commission.
 Art. 2
-La Commission est composée des membres suivants nommés par le
-Conseil d’Etat :
+La Commission est composée des membres suivants nommés par le Conseil
+d’Etat :
 a) le coordinateur ou la coordinatrice de la scolarisation des enfants de
 migrants de la partie francophone ;
 b) le coordinateur ou la coordinatrice de la scolarisation des enfants de
 migrants de la partie alémanique ;
+c) une personne représentant l’inspection des écoles enfantines et
+primaires ;
 1
 
 Enfants de migrants, Commission de scolarisation – A
 
 411.0.32
 
-c) une personne représentant l’inspection des écoles enfantines et
-primaires ;
 d) une personne représentant les directions des écoles du cycle
 d’orientation ;
 e) une personne représentant les conseillers et conseillères en orientation
@@ -61,7 +61,7 @@ i) une personne représentant les associations de parents d’élèves ;
 j) une personne représentant l’Association fribourgeoise des communes ;
 k) une personne représentant la direction des écoles de la ville de
 Fribourg ;
-l) une personne représentant la Croix-Rouge fribourgeoise ;
+l) une personne représentant ORS Service AG ;
 m) une personne représentant Caritas Suisse ;
 n) une personne représentant le Forum pour l’intégration des migrantes et
 des migrants (FIMM), section fribourgeoise ;
@@ -81,6 +81,8 @@ d) elle propose les mesures adéquates pour renforcer la mise en réseau des
 enseignants et enseignantes des classes d’accueil, des classes de langue
 et des cours de langue ainsi que des personnes s’occupant des enfants
 de migrants ;
+e) elle propose les mesures à mettre en place pour la scolarisation des
+enfants de migrants ;
 
 2
 
@@ -88,8 +90,6 @@ Enfants de migrants, Commission de scolarisation – A
 
 411.0.32
 
-e) elle propose les mesures à mettre en place pour la scolarisation des
-enfants de migrants ;
 f) elle émet des propositions visant à améliorer l’efficacité des mesures
 développées dans le domaine de l’accueil et de la scolarisation des
 enfants de migrants (relations école–famille comprises) ;
@@ -104,6 +104,7 @@ des enfants étrangers (RSF 411.0.32) est abrogé.
 Art. 6
 1 Le présent arrêté entre en vigueur immédiatement.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
 imprimé en livrets.
 
 3

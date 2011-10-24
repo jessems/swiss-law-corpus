@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "411.0.32"
 title: "Beschluss über die Einsetzung einer kantonalen Kommission für schulische Betreuung und Integration der Kinder von Migrantinnen und Migranten"
 lang: "de"
-version: "2007-03-01"
-source: "https://www.lexfind.ch/tolv/22507/de"
+version: "2011-10-25"
+source: "https://www.lexfind.ch/tolv/22510/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5134"
 format: "pdf"
 ---
@@ -29,7 +29,9 @@ auf Antrag der Direktion für Erziehung und kulturelle Angelegenheiten,
 
 beschliesst:
 Art. 1
-1 Es wird eine kantonale Kommission für schulische Betreuung und
+1
+
+Es wird eine kantonale Kommission für schulische Betreuung und
 Integration von Kindern von Migrantinnen und Migranten (die
 Kommission) eingesetzt.
 2 Die Kommission ist ein beratendes Organ, das der Direktion für
@@ -41,14 +43,14 @@ bezeichnet werden:
 a) die Koordinatorin oder der Koordinator der schulischen Betreuung der
 Kinder von Migrantinnen und Migranten für den französischsprachigen
 Kantonsteil;
+b) die Koordinatorin oder der Koordinator der schulischen Betreuung von
+Kindern von Migrantinnen und Migranten für Deutschfreiburg;
 1
 
 Kinder von Migranten, Kommission für schulische Betreuung – B
 
 411.0.32
 
-b) die Koordinatorin oder der Koordinator der schulischen Betreuung von
-Kindern von Migrantinnen und Migranten für Deutschfreiburg;
 c) eine Vertreterin oder ein Vertreter des Kindergarten- und
 Primarschulinspektorats;
 d) eine Vertreterin oder ein Vertreter der Direktionen der
@@ -63,7 +65,7 @@ i) eine Vertreterin oder ein Vertreter der Elternvereine;
 j) eine Vertreterin oder ein Vertreter des Freiburger Gemeindeverbandes;
 k) eine Vertreterin oder ein Vertreter der Schuldirektion der Stadt
 Freiburg;
-l) eine Vertreterin oder ein Vertreter des Freiburgischen Roten Kreuzes;
+l) eine Vertreterin oder ein Vertreter von ORS Service AG;
 m) eine Vertreterin oder ein Vertreter von Caritas Schweiz;
 n) eine Vertreterin oder ein Vertreter des Forums für die Integration der
 Migrantinnen und Migranten (FIMM), Sektion Freiburg;
@@ -81,17 +83,16 @@ Massnahmen vor.
 c) Sie macht Vorschläge für die Grundausbildung und Weiterbildung der
 Lehrpersonen, die mit der schulischen Betreuung der Kinder von
 Migrantinnen und Migranten befasst sind.
-
+d) Sie schlägt geeignete Massnahmen vor für eine stärkere Vernetzung der
+Lehrpersonen der Aufnahme- und Sprachklassen oder Sprachkurse und
+der Personen, die sich mit den Kindern von Migrantinnen und
+Migranten beschäftigen.
 2
 
 Kinder von Migranten, Kommission für schulische Betreuung – B
 
 411.0.32
 
-d) Sie schlägt geeignete Massnahmen vor für eine stärkere Vernetzung
-der Lehrpersonen der Aufnahme- und Sprachklassen oder Sprachkurse
-und der Personen, die sich mit den Kindern von Migrantinnen und
-Migranten beschäftigen.
 e) Sie schlägt Massnahmen für die schulische Betreuung von Kindern von
 Migrantinnen und Migranten vor.
 f) Sie macht Vorschläge für eine bessere Wirksamkeit der Massnahmen
@@ -108,6 +109,7 @@ wird aufgehoben.
 Art. 6
 1 Dieser Beschluss tritt sofort in Kraft.
 2 Er wird im Amtsblatt veröffentlicht, in die Amtliche Gesetzessammlung
+
 aufgenommen und im Sonderdruck herausgegeben.
 
 3
