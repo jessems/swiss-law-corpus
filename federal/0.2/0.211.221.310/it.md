@@ -4,14 +4,13 @@ sr: "0.211.221.310"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/419_419_419"
 title: "Convenzione europea del 24 aprile 1967 sull'adozione dei minori (Elenco)"
 lang: "it"
-version: "2007-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/419_419_419/20070228/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-419_419_419-20070228-it-pdf-a.pdf"
+version: "2011-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/419_419_419/20111025/it/pdf-a/fedlex-data-admin-ch-eli-cc-1973-419_419_419-20111025-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.211.221.310
+Traduzione1
 
 Convenzione europea
 sull’adozione dei minori
@@ -20,7 +19,7 @@ Approvata dall’Assemblea federale il 27 aprile 19722
 Istrumento di ratificazione depositato dalla Svizzera il 29 dicembre 1972
 Entrata in vigore per la Svizzera il 1° aprile 1973
 
-(Stato 28 febbraio 2007)
+(Stato 25 ottobre 2011)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
@@ -29,9 +28,8 @@ stretta fra i propri Membri, segnatamente per favorirne il progresso sociale,
 Considerando che l’istituto dell’adozione, ancorché contemplato dalla legislazione
 di tutti gli Stati membri, lo è in modo divergente sia quanto ai principi sia quanto
 alle procedure ed agli effetti giuridici,
-Considerando che l’accettazione di norme e prassi comuni varrebbe a levare le
-discordanze che difficoltano l’istituto e conseguentemente a promuovere il bene
-degli adottandi,
+Considerando che l’accettazione di norme e prassi comuni varrebbe a levare le discordanze che difficoltano l’istituto e conseguentemente a promuovere il bene degli
+adottandi,
 hanno convenuto quanto segue:
 
 Parte I
@@ -94,7 +92,7 @@ parte d’un unico adottante.
 
 2
 
-Adozione dei minori – Conv. europea
+Adozione dei minori. Conv. europea
 
 0.211.221.310
 
@@ -175,7 +173,7 @@ avere, un figlio legittimo.
 
 4
 
-Adozione dei minori – Conv. europea
+Adozione dei minori. Conv. europea
 
 0.211.221.310
 
@@ -252,7 +250,7 @@ ratifica, accettazione o adesione, designare il o i territori cui s’applica la
 Convenzione.
 6
 
-Adozione dei minori – Conv. europea
+Adozione dei minori. Conv. europea
 
 0.211.221.310
 
@@ -338,7 +336,7 @@ certificata conforme a ciascuno Stato firmatario od aderente.
 
 8
 
-Adozione dei minori – Conv. europea
+Adozione dei minori. Conv. europea
 
 0.211.221.310
 
@@ -377,7 +375,7 @@ Schottenring 24, 1010 Wien.
 
 3
 
-RU 1983 1177, 1984 735, 1987 430, 1989 376, 1994 1347, 2007 1175.
+RU 1983 1177, 1984 735, 1987 430, 1989 376, 1994 1347, 2007 1175 e 2011 6531
 
 9
 
@@ -428,7 +426,7 @@ Fax : +371.735.6464
 E-mail : pasts@bm.gov.lv
 10
 
-Adozione dei minori – Conv. europea
+Adozione dei minori. Conv. europea
 
 0.211.221.310
 
@@ -442,56 +440,6 @@ The Registrar of the Superior Courts
 The Courts of Law
 Republic Street
 Valletta – Malta
-Norvegia
-Fylkesmannen i Oslo og Akershus
-H. Heyerdahlsgt. 1
-Oslo dep.
-Fylkesmannen i Østfold,
-Moss 1500
-Fylkesmannen i Hedmark
-Hamar 2300
-Fylkesmannen i Oppland
-Lillehammer 2600
-Fylkesmannen i Buskerud
-Drammen 3000
-Fylkesmannen i Vestfold
-Tønsberg 3100
-Fylkesmannen i Telemark
-Skien 3700
-Fylkesmannen i Aust-Agder
-Arendal 4800
-Fylkesmannen i Vest-Agder
-Kristiansand 4600
-Fylkesmannen i Rogaland
-Stavanger 4000
-Fylkesmannen i Bergen og Hordaland
-Bergen 5000
-Fylkesmannen i Sogn og Fjordane
-Hermansverk 5840
-Fylkesmannen i Møre og Romsdal
-Molde 6400
-
-11
-
-0.211.221.310
-
-Diritto civile
-
-Fylkesmannen i Sør-Trøndelag
-Trondheim 7000
-Fylkesmannen i Nord-Trøndelag
-Steinkjer 7700
-Fylkesmannen i Nordland
-Bodø 8000
-Fylkesmannen i Troms
-Tromsø 9000
-Fylkesmannen i Finmark
-Vadsø 9800
-Requests may also be sent to the
-Royal Ministry of Justice and Police
-Akersgaten 42
-Oslo dep.
-The Ministry will forward the request to the Country Governor (fylkesmann) concerned.
 Repubblica federale di Germania
 Per il territorio della Renania-Palatinato
 Landesamt für Jugend und Soziales
@@ -515,14 +463,15 @@ e
 Landschaftsverband Westfalen-Lippe
 Landesjugendamt
 Warendorfer Strasse 25
-12
+Postfach 61.25
+4400 Münster
 
-Adozione dei minori – Conv. europea
+11
 
 0.211.221.310
 
-Postfach 61.25
-4400 Münster
+Diritto civile
+
 Per il territorio di Berlino
 Senator für Schule, Jugend und Sport
 Zentrale Adoptionsstelle
@@ -558,27 +507,27 @@ Romania
 Ministero della giustizia
 Boulevard Kogalniceanu 33
 Bucarest
-
-13
-
-0.211.221.310
 Svezia
 Socialstryrelsen
 (Commissione Nazionale della Sanità e dell’Assistenza Sociale)
 S-106 30 Stockholm
+12
+
+Adozione dei minori. Conv. europea
+
+0.211.221.310
+
 Svizzera
 Ufficio federale di Giustizia
 CH-3003 Berna
 
-14
-
-Diritto civile
+13
 
 0.211.221.310
 
-Adozione dei minori – Conv. europea
+Diritto civile
 
-Campo d'applicazione il 28 febbraio 20074
+Campo d’applicazione 25 ottobre 20114
 Stati partecipanti
 
 Ratifica
@@ -593,11 +542,10 @@ Germania
 Grecia*
 Irlanda*
 Italia*
-Lettonia
+Lettonia*
 Liechtenstein
 Macedonia*
 Malta
-Norvegia*
 Polonia*
 Portogallo*
 Regno Unito
@@ -617,7 +565,6 @@ Svizzera
 25 settembre
 15 gennaio
 22 settembre
-13 gennaio
 21 giugno
 23 aprile
 
@@ -632,7 +579,6 @@ Svizzera
 1981
 2003
 1967
-1972
 1996
 1990
 
@@ -647,7 +593,6 @@ Svizzera
 26 dicembre
 16 aprile
 26 aprile
-14 aprile
 22 settembre
 24 luglio
 
@@ -662,7 +607,6 @@ Svizzera
 1981
 2003
 1968
-1972
 1996
 1990
 
@@ -689,20 +633,17 @@ Svizzera
 *
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si
-possono consultare sul sito Internet del Consiglio d’Europa: http://conventions.coe.int od
-ottenere presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati
-internazionali, 3003 Berna.
+Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
+può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
 
 4
 
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+RU 1973 423, 1976 1943, 1977 1298, 1978 802, 1979 1013, 1980 1557, 1981 231,
+1982 255, 1983 23, 1984 735, 1986 70, 1987 430, 1989 376, 1991 903, 1994 1346,
+1996 847, 2007 1175 e 2011 6531.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
-15
-
-0.211.221.310
-
-16
-
-Diritto civile
+14

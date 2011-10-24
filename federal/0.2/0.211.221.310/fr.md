@@ -4,8 +4,8 @@ sr: "0.211.221.310"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/419_419_419"
 title: "Convention européenne du 24 avril 1967 en matière d'adoption des enfants (avec liste)"
 lang: "fr"
-version: "2007-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/419_419_419/20070228/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-419_419_419-20070228-fr-pdf-a.pdf"
+version: "2011-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/419_419_419/20111025/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1973-419_419_419-20111025-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,8 +19,7 @@ Conclue à Strasbourg le 24 avril 1967
 Approuvée par l’Assemblée fédérale le 27 avril 19721
 Instrument de ratification déposé par la Suisse le 29 décembre 1972
 Entrée en vigueur pour la Suisse le 1er avril 1973
-
-(Etat le 28 février 2007)
+(Etat le 25 octobre 2011)
 
 Préambule
 Les Etats membres du Conseil de l’Europe, signataires de la présente Convention,
@@ -46,7 +45,6 @@ Art. 2
 Chaque Partie Contractante s’engage à prendre en considération les dispositions
 énoncées dans la Partie III de la présente Convention et si elle donne effet, ou si,
 après avoir donné effet, elle cesse de donner effet à l’une quelconque de ces dispositions, elle devra le notifier au Secrétaire Général du Conseil de l’Europe.
-
 RO 1973 419; FF 1971 I 1208
 1
 RO 1973 418
@@ -92,7 +90,7 @@ légalement les parents de l’enfant.
 
 2
 
-Adoption des enfants – Convention européenne
+Adoption des enfants. Conv. européenne
 
 0.211.221.310
 
@@ -165,12 +163,12 @@ l’adoptant ou de l’ajouter à son propre patronyme.
 4. Si un parent légitime a le droit de jouissance sur les biens de son enfant, le droit
 de jouissance de l’adoptant sur les biens de l’adopté peut, nonobstant le par. 1 du
 présent article, être limité par la législation.
-5. En matière successorale, dans la mesure où la législation donne à l’enfant légitime un droit dans la succession de son père ou de sa mère, l’enfant adopté est traité
-à cet égard de la même manière que s’il était l’enfant légitime de l’adoptant.
+5. En matière successorale, dans la mesure où la législation donne à l’enfant légitime un droit dans la succession de son père ou de sa mère, l’enfant adopté est traité à
+cet égard de la même manière que s’il était l’enfant légitime de l’adoptant.
 
 4
 
-Adoption des enfants – Convention européenne
+Adoption des enfants. Conv. européenne
 
 0.211.221.310
 
@@ -246,7 +244,7 @@ instrument de ratification ou d’acceptation.
 
 6
 
-Adoption des enfants – Convention européenne
+Adoption des enfants. Conv. européenne
 
 0.211.221.310
 
@@ -314,7 +312,8 @@ Convention en adressant une notification au Secrétaire Général du Conseil de
 l’Europe.
 3. La dénonciation prendra effet six mois après la date de la réception de la notification par le Secrétaire Général.
 Art. 28
-Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du Conseil et à tout Etat ayant adhéré à la présente Convention:
+Le Secrétaire Général du Conseil de l’Europe notifiera aux Etats membres du
+Conseil et à tout Etat ayant adhéré à la présente Convention:
 (a) Toute signature;
 (b) Le dépôt de tout instrument de ratification, d’acceptation ou d’adhésion,
 (c) Toute date d’entrée en vigueur de la présente Convention conformément à
@@ -328,7 +327,7 @@ l’art. 24;
 (h) Toute réserve formulée en application des dispositions du par. 1 de l’art. 25;
 8
 
-Adoption des enfants – Convention européenne
+Adoption des enfants. Conv. européenne
 
 0.211.221.310
 
@@ -403,9 +402,9 @@ Dudweiler Strasse 53
 
 10
 
-RO 1983 1177, 1984 735, 1987 430, 1989 376, 1994 1347, 2007 1175
+RO 1983 1177, 1984 735, 1987 430, 1989 376, 1994 1347, 2007 1175 et 2011 6531.
 
-Adoption des enfants – Convention européenne
+Adoption des enfants. Conv. européenne
 
 0.211.221.310
 
@@ -519,7 +518,7 @@ Tribunaux pour enfants respectivement compétents dans leur juridiction territor
 
 12
 
-Adoption des enfants – Convention européenne
+Adoption des enfants. Conv. européenne
 
 0.211.221.310
 
@@ -541,61 +540,10 @@ The Registrar of the Superior Courts
 The Courts of Law
 Republic Street
 Valletta – Malta
-Norvège
-Fylkesmannen i Oslo og Akershus
-H. Heyerdahlsgt. 1
-Oslo dep.
-Fylkesmannen i Østfold
-Moss 1500
-Fylkesmannen i Hedmark
-Hamar 2300
-Fylkesmannen i Oppland
-Lillehammer 2600
-Fylkesmannen i Buskerud
-Drammen 3000
-Fylkesmannen i Vestfold
-Tønsberg 3100
-Fylkesmannen i Telemark
-Skien 3700
-Fylkesmannen i Aust-Agder
-Arendal 4800
-Fylkesmannen i Vest-Agder
-Kristiansand 4600
-
-13
-
-0.211.221.310
-
-Droit civil
-
-Fylkesmannen i Rogaland
-Stavanger 4000
-Fylkesmannen i Bergen og Hordaland
-Bergen 5000
-Fylkesmannen i Sogn og Fjordane
-Hermansverk 5840
-Fylkesmannen i Møre og Romsdal
-Molde 6400
-Fylkesmannen i Sør-Trøndelag
-Trondheim 7000
-Fylkesmannen i Nord-Trøndelag
-Steinkjer 7700
-Fylkesmannen i Nordland
-Bodø 8000
-Fylkesmannen i Troms
-Tromsø 9000
-Fylkesmannen i Finmark
-Vadsø 9800
-Requests may also be sent to the
-Royal Ministry of Justice and Police
-Akersgaten 42
-Oslo dep.
-The Ministry will forward the request to the Country Governor (fylkesmann) concerned.
 Pologne
 Ministère de la Justice
 Aleje Ujazdowskie 11
-00-950
-Varsovie
+00-950 Varsovie
 République tchèque
 Bureau pour la protection juridique internationale des enfants,
 à Brno,
@@ -604,13 +552,6 @@ Roumanie
 Ministère de la Justice
 Boulevard Kogalniceanu 33
 Bucarest
-
-14
-
-Adoption des enfants – Convention européenne
-
-0.211.221.310
-
 Suède
 Socialstyrelsen
 (Commission Nationale de la Santé et de l’Assistance Sociale)
@@ -619,13 +560,13 @@ Suisse
 Office fédéral de la Justice
 CH-3003 Berne
 
-15
+13
 
 0.211.221.310
 
 Droit civil
 
-Champ d'application le 28 février 20073
+Champ d’application le 25 octobre 20113
 Etats parties
 
 Ratification
@@ -637,11 +578,10 @@ Danemark*
 Grèce*
 Irlande*
 Italie*
-Lettonie
+Lettonie*
 Liechtenstein
 Macédoine*
 Malte
-Norvège*
 Pologne*
 Portugal*
 République tchèque*
@@ -661,7 +601,6 @@ Suisse
 25 septembre
 15 janvier
 22 septembre
-13 janvier
 21 juin
 23 avril
 8 septembre
@@ -673,7 +612,7 @@ a
 
 3
 
-16
+14
 
 Entrée en vigueur
 
@@ -687,7 +626,6 @@ Entrée en vigueur
 1981
 2003
 1967
-1972
 1996
 1990
 2000
@@ -707,7 +645,6 @@ Entrée en vigueur
 26 décembre
 16 avril
 26 avril
-14 avril
 22 septembre
 24 juillet
 9 décembre
@@ -723,7 +660,6 @@ Entrée en vigueur
 1981
 2003
 1968
-1972
 1996
 1990
 2000
@@ -739,7 +675,9 @@ Les réserves et déclarations ne sont pas publiées au RO. Les textes en franç
 anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe:
 http://conventions.coe.int ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
-A l'exclusion de Sercq.
+A l’exclusion de Sercq.
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+RO 1973 428, 1976 1943, 1977 1298, 1978 802, 1979 1013, 1980 1557, 1981 231, 1982
+255, 1983 23, 1984 735, 1986 70, 1987 430, 1989 376, 1991 903, 1994 1346, 1996 847,
+2007 1175 et 2011 6531. Une version du champ d’application mise à jour est publiée sur
+le site web du DFAE (www.dfae.admin.ch/traites).
