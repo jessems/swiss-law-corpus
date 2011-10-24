@@ -4,8 +4,8 @@ sr: "0.211.221.310"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/419_419_419"
 title: "Europäisches Übereinkommen vom 24. April 1967 über die Adoption von Kindern (mit Verzeichnis)"
 lang: "de"
-version: "2007-02-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/419_419_419/20070228/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-419_419_419-20070228-de-pdf-a.pdf"
+version: "2011-10-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/419_419_419/20111025/de/pdf-a/fedlex-data-admin-ch-eli-cc-1973-419_419_419-20111025-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 27. April 19722
 Schweizerische Ratifikationsurkunde hinterlegt am 29. Dezember 1972
 In Kraft getreten für die Schweiz am 1. April 1973
 
-(Stand am 28. Februar 2007)
+(Stand am 25. Oktober 2011)
 
 Präambel
 Die Mitgliedstaaten des Europarates, die dieses Übereinkommen unterzeichnet
@@ -89,7 +89,7 @@ der Geburt, und zwar nach Ablauf einer in der Rechtsordnung vorgeschriebenen
 Frist von mindestens 6 Wochen, erteilt worden ist; ist keine Frist bestimmt, so darf
 2
 
-Adoption von Kindern – Europäisches Übereinkommen
+Adoption von Kindern. Europäisches Übereink.
 
 0.211.221.310
 
@@ -139,8 +139,7 @@ auf folgende Fragen zu erstrecken:
 (a) die Persönlichkeit, den Gesundheitszustand und die wirtschaftlichen Verhältnisse des Annehmenden, sein Familienleben und die Einrichtung seines
 Haushalts sowie seine Eignung zur Erziehung des Kindes;
 (b) die Gründe, aus denen der Annehmende das Kind anzunehmen wünscht;
-(c) wenn von Ehegatten nur einer die Adoption beantragt, die Gründe, aus
-denen sich der andere Ehegatte dem Antrag nicht anschliesst;
+(c) wenn von Ehegatten nur einer die Adoption beantragt, die Gründe, aus denen sich der andere Ehegatte dem Antrag nicht anschliesst;
 (d) die Frage, ob Kind und Annehmender zueinander passen, und die Zeitdauer,
 in der das Kind der Pflege des Annehmenden anvertraut gewesen ist;
 (e) die Persönlichkeit, den Gesundheitszustand und, falls kein rechtliches Verbot entgegensteht, die Herkunft des Kindes;
@@ -150,9 +149,8 @@ in der das Kind der Pflege des Annehmenden anvertraut gewesen ist;
 oder einer Verwaltungsbehörde anerkannte Person oder Stelle zu betrauen. Die
 Ermittlungen sind, soweit möglich, von Fürsorgern durchzuführen, die infolge ihrer
 Ausbildung oder ihrer Erfahrung dazu befähigt sind.
-4. Die Bestimmungen dieses Artikels berühren das Recht und die Pflicht der
-zuständigen Behörde nicht, sich alle für nützlich erachteten Auskünfte und Beweise
-zu beschaffen, auch wenn sie nicht den Gegenstand der obigen Ermittlungen betreffen.
+4. Die Bestimmungen dieses Artikels berühren das Recht und die Pflicht der zuständigen Behörde nicht, sich alle für nützlich erachteten Auskünfte und Beweise zu
+beschaffen, auch wenn sie nicht den Gegenstand der obigen Ermittlungen betreffen.
 Art. 10
 1. Die Adoption verleiht dem Annehmenden gegenüber dem Kind alle Rechte und
 Pflichten, die ein Vater oder eine Mutter einem ehelichen Kind gegenüber hat.
@@ -167,16 +165,15 @@ gewähren, ihm eine Lebensgrundlage zu verschaffen und ihm eine Ausstattung oder
 ein Heiratsgut zu geben, für den Fall aufrechterhalten, dass der Annehmende eine
 dieser Pflichten nicht erfüllt.
 3. In der Regel ist dem Kind zu ermöglichen, den Familiennamen des Annehmenden zu erwerben oder seinem eigenen Familiennamen hinzuzufügen.
-
-4
-
-Adoption von Kindern – Europäisches Übereinkommen
-
-0.211.221.310
-
 4. Hat ein ehelicher Elternteil das Nutzniessungsrecht am Vermögen seines Kindes,
 so kann das Nutzniessungsrecht des Annehmenden am Vermögen des Kindes,
 abweichend vom Absatz 1, durch die Rechtsordnung beschränkt werden.
+4
+
+Adoption von Kindern. Europäisches Übereink.
+
+0.211.221.310
+
 5. Soweit die Rechtsordnung dem ehelichen Kind ein Erbrecht am Nachlass seines
 Vaters oder seiner Mutter zuerkennt, steht das Adoptivkind einem ehelichen Kind
 des Annehmenden gleich.
@@ -205,15 +202,14 @@ im Hoheitsgebiet einer anderen Vertragspartei aufhält oder aufgehalten hat, und
 diese Vertragspartei um Auskünfte ersucht, so hat sie sich zu bemühen, dass die
 Auskünfte unverzüglich erteilt werden. Zu diesem Zweck können die Behörden
 unmittelbar miteinander verkehren.
-
+Art. 15
+Es sind Anordnungen zu treffen, damit jeder ungerechtfertigte Gewinn im Zusammenhang mit der Weggabe eines Kindes zum Zweck der Adoption verhindert werde.
 5
 
 0.211.221.310
 
 Privatrecht
 
-Art. 15
-Es sind Anordnungen zu treffen, damit jeder ungerechtfertigte Gewinn im Zusammenhang mit der Weggabe eines Kindes zum Zweck der Adoption verhindert werde.
 Art. 16
 Die Vertragsparteien behalten das Recht, Bestimmungen zu erlassen, die für das
 Adoptivkind günstiger sind.
@@ -221,10 +217,8 @@ Adoptivkind günstiger sind.
 Teil III
 Zusätzliche Bestimmungen
 Art. 17
-Die Adoption darf nur ausgesprochen werden, wenn das Kind der Pflege der
-Annehmenden während eines Zeitraumes anvertraut gewesen ist, der ausreicht,
-damit die zuständige Behörde die Beziehungen zwischen dem Kind und dem
-Annehmenden im Fall einer Adoption richtig einzuschätzen vermag.
+Die Adoption darf nur ausgesprochen werden, wenn das Kind der Pflege der Annehmenden während eines Zeitraumes anvertraut gewesen ist, der ausreicht, damit
+die zuständige Behörde die Beziehungen zwischen dem Kind und dem Annehmenden im Fall einer Adoption richtig einzuschätzen vermag.
 Art. 18
 Die staatlichen Stellen haben für die Förderung und den einwandfreien Betrieb der
 öffentlichen oder privaten Einrichtungen zu sorgen, die um Rat und Hilfe angehen
@@ -236,8 +230,7 @@ Art. 20
 1. Es sind Anordnungen zu treffen, damit ein Kind angenommen werden kann, ohne
 dass seiner Familie aufgedeckt wird, wer der Annehmende ist.
 2. Es sind Anordnungen zu treffen, die vorschreiben oder gestatten, dass das Verfahren unter Ausschluss der Öffentlichkeit abläuft.
-3. Der Annehmende und das Kind sind zu berechtigen, Auszüge aus den
-Zivilstandsregistern zu erhalten, deren Inhalt die Tatsache, den Tag und den Ort der
+3. Der Annehmende und das Kind sind zu berechtigen, Auszüge aus den Zivilstandsregistern zu erhalten, deren Inhalt die Tatsache, den Tag und den Ort der
 Geburt des Kindes bescheinigt, aber weder die Adoption noch die leiblichen Eltern
 ausdrücklich zu erkennen gibt.
 4. Die Zivilstandsregister sind so zu halten, zumindest aber ist ihr Inhalt so wiederzugeben, dass Personen, die kein berechtigtes Interesse haben, nicht erkennen können, dass jemand angenommen worden ist oder, falls dies bekannt ist, wer seine
@@ -245,7 +238,7 @@ leiblichen Eltern sind.
 
 6
 
-Adoption von Kindern – Europäisches Übereinkommen
+Adoption von Kindern. Europäisches Übereink.
 
 0.211.221.310
 
@@ -253,8 +246,8 @@ Teil IV
 Schlussbestimmungen
 Art. 21
 1. Dieses Übereinkommen liegt für die Mitgliedstaaten des Europarates zur Unterzeichnung auf. Es bedarf der Ratifizierung oder der Annahme. Die Ratifikationsoder die Annahmeurkunden werden beim Generalsekretär des Europarats hinterlegt.
-2. Das Übereinkommen tritt drei Monate nach Hinterlegung der dritten Ratilikations- oder Annahmeurkunde in Kraft.
-3. Für einen Unterzeichnerstaat, der das Übereinkommen später ratifliziert oder
+2. Das Übereinkommen tritt drei Monate nach Hinterlegung der dritten Ratifikations- oder Annahmeurkunde in Kraft.
+3. Für einen Unterzeichnerstaat, der das Übereinkommen später ratifiziert oder
 annimmt, tritt es drei Monate nach Hinterlegung seiner Ratifikations- oder Annahmeurkunde in Kraft.
 Art. 22
 1. Nach Inkrafttreten dieses Übereinkommens kann das Ministerkomitee des Europarats jeden dem Rat nicht angehörenden Staat einladen, dem Übereinkommen
@@ -292,8 +285,7 @@ Art. 25
 Ratifikations-, Annahmeoder Beitrittsurkunden oder bei Abgabe einer Erklärung
 nach dem Artikel 23 Absatz 2 zu den Bestimmungen des Teiles 11 höchstens zwei
 Vorbehalte machen.
-Vorbehalte allgemeiner Art sind nicht zuläsig; jeder Vorbehalt kann nur eine einzige
-Bestimmung zum Gegenstand haben.
+Vorbehalte allgemeiner Art sind nicht zulässig; jeder Vorbehalt kann nur eine einzige Bestimmung zum Gegenstand haben.
 Die Vorbehalte sind fünf Jahre lang wirksam, gerechnet vom Inkrafttreten dieses
 Übereinkommens für die betreffende Vertragspartei. Sie können durch Erklärung
 jeweils für weitere fünf Jahre erneuert werden; die Erklärung ist vor Ablauf der
@@ -319,7 +311,7 @@ jedem anderen Staat, der diesem Übereinkommen beigetreten ist,
 (f) die Erklärungen nach dem Artikel 23 Absätze 2 und 3;
 8
 
-Adoption von Kindern – Europäisches Übereinkommen
+Adoption von Kindern. Europäisches Übereink.
 
 0.211.221.310
 
@@ -391,9 +383,9 @@ Alte-Jakob-Strasse 12–13
 
 10
 
-AS 1983 1177, 1984 735, 1987 430, 1989 376, 1994 1347, 2007 1175
+AS 1983 1177, 1984 735, 1987 430, 1989 376, 1994 1347, 2007 1175, 2011 6531
 
-Adoption von Kindern – Europäisches Übereinkommen
+Adoption von Kindern. Europäisches Übereink.
 
 0.211.221.310
 
@@ -468,57 +460,10 @@ Republic Street
 Valletta – Malta
 Mazedonien
 Ministère du Travail et de la Politique Sociale
-Norwegen
-Fylkesmannen i Oslo og Akershus
-H. Heyerdahlsgt. 1
-Oslo dep.
-Fylkesmannen i Østfold
-Moss 1500
-Fylkesmannen i Hedmark
-Hamar 2300
-Fylkesmannen i Oppland
-Lillehammer 2600
-Fylkesmannen i Buskerud
-Drammen 3000
+Österreich
+
 12
 
-Adoption von Kindern – Europäisches Übereinkommen
-
-0.211.221.310
-
-Fylkesmannen i Vestfold
-Tønsberg 3100
-Fylkesmannen i Telemark
-Skien 3700
-Fylkesmannen i Aust-Agder
-Arendal 4800
-Fylkesmannen i Vest-Agder
-Kristiansand 4600
-Fylkesmannen i Rogaland
-Stavanger 4000
-Fylkesmannen i Bergen og Hordaland
-Bergen 5000
-Fylkesmannen i Sogn og Fjordane
-Hermansverk 5840
-Fylkesmannen i Møre og Romsdal
-Molde 6400
-Fylkesmannen i Sør-Trøndelag
-Trondheim 7000
-Fylkesmannen i Nord-Trøndelag
-Steinkjer 7700
-Fylkesmannen i Nordland
-Bodø 8000
-Fylkesmannen i Troms
-Tromsø 9000
-Fylkesmannen i Finmark
-Vadsø 9800
-Requests may also be sent to the
-Royal Ministry of Justice and Police
-Akersgaten 42
-Oslo dep.
-The Ministry will forward the request to the Country Governor (fylkesmann)
-concerned.
-Österreich
 –
 
 Für das Burgenland:
@@ -531,14 +476,13 @@ Für Kärnten:
 Amt der Kärntner Landesregierung
 Arnulfplatz 2, 9020 Klagenfurt
 
-13
-
-0.211.221.310
 –
 
 Für Niederösterreich:
 Amt der Niederösterreichischen Landesregierung
 Herrengasse 9–13, 1010 Wien
+
+Adoption von Kindern. Europäisches Übereink.
 
 –
 
@@ -577,6 +521,8 @@ Magistrat der Stadt Wien
 Magistratsabteilung 11/Jugendamt
 Schottenring 24, 1010 Wien
 
+0.211.221.310
+
 Polen
 Justizministerium
 Aleje Ujazdowskie 11
@@ -589,15 +535,6 @@ Schweden
 Socialstyrelsen
 (Nationale Gesundheits- und Fürsorgekommission)
 S-106 30 Stockholm
-
-14
-
-Privatrecht
-
-Adoption von Kindern – Europäisches Übereinkommen
-
-0.211.221.310
-
 Schweiz
 Bundesamt für Justiz
 CH-3003 Bern
@@ -606,13 +543,13 @@ Office of International Legal Protection of Children
 Benesova 22
 Brno
 
-15
+13
 
 0.211.221.310
 
 Privatrecht
 
-Geltungsbereich des Übereinkommens am 28. Februar 20074
+Geltungsbereich am 25. Oktober 20114
 Vertragsstaaten
 
 Ratifikation
@@ -625,11 +562,10 @@ Deutschland
 Griechenland*
 Irland*
 Italien*
-Lettland
+Lettland*
 Liechtenstein
 Malta
 Mazedonien*
-Norwegen*
 Österreich*
 Polen*
 Portugal*
@@ -637,8 +573,8 @@ Rumänien*
 Schweiz
 Tschechische Republik*
 Vereinigtes Königreich
--Guernsey
--Jersey
+Guernsey
+Jersey
 
 12. Oktober
 1978
@@ -655,8 +591,6 @@ Vereinigtes Königreich
 22. September 1967
 15. Januar
 2003
-13. Januar
-1972
 28. Mai
 1980
 21. Juni
@@ -685,8 +619,6 @@ Vereinigtes Königreich
 1968
 16. April
 2003
-14. April
-1972
 29. August
 1980
 22. September 1996
@@ -706,94 +638,16 @@ Vereinigtes Königreich
 
 *
 
-Vorbehalte und Erklärungen siehe hiernach.
-
-Vorbehalte und Erklärungen
-Dänemark
-1. Unter Bezugnahme auf die in Artikel 25 gebotene Möglichkeit erklärt die dänische Regierung, dass sie die Bestimmungen von Artikel 6 Absatz 1 und Artikel 12
-Absatz 1 nicht anwenden wird.
-Die Vorbehalte Dänemarks zu Artikel 6 Absatz 1 und Artikel 12 Absatz 1 (AS 1979
-1013) wurden am 13. Januar 1994, dem letzten Tag ihrer Gültigkeit, für weitere fünf
-Jahre erneuert.
-Diese Vorbehalte gelten auch für die Färöer-Inseln.
-2. Ausserdem erklärt die dänische Regierung, dass nach den Bestimmungen von
-Artikel 23 das Übereinkommen nicht für Grönland gilt.
-3. Die nach Artikel 14 zu erteilenden Auskünfte werden gerichtet an das «Familieretsdirektoratet, Holmens Kanal 20, DK-1060 Copenhagen K».
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates:
+http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern bezogen werden.
 
 4
 
-16
+AS 1973 428, 1976 1943, 1977 1298, 1978 802, 1979 1013, 1980 1557, 1981 231,
+1982 255, 1983 23, 1984 735, 1986 70, 1987 430, 1989 376, 1991 903, 1994 1346,
+1996 847, 2007 1175 und 2011 6531. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
-
-Adoption von Kindern – Europäisches Übereinkommen
-
-0.211.221.310
-
-Griechenland
-Gemäss Artikel 25 des Übereinkommens erklärt die griechische Regierung, dass sie
-die Bestimmungen von Artikel 12 Absatz 2 des Übereinkommens nicht anwenden
-wird.
-Nach den Bestimmungen von Artikel 25 Absatz 1 des Übereinkommens hat Griechenland seinen Vorbehalt für einen Zeitraum von fünf Jahren, vom 24. Oktober
-1990 an, verlängert.
-Irland
-Bei der Hinterlegung der Ratifikationsurkunde teilte der ständige Vertreter Irlands
-mit, dass Irland, gemäss den Bestimmungen von Artikel 2, die im Teil III erwähnten
-Bestimmungen anwendet.
-Italien
-1. Die italienische Regierung erklärt, gestützt auf das in Artikel 24 vorgesehene
-Recht, dass sie Absatz 1 jenes Artikels nur auf die mit Gesetz Nr. 184 vom 4. Mai
-1983 in das italienische Recht eingeführte Adoption mit voller Legitimationswirkung anzuwenden beabsichtigt.
-2. Die italienische Regierung erklärt, gestützt auf die in Artikel 25 vorgesehene
-Möglichkeit, dass sie Artikel 12 Absatz 3 nicht anzuwenden beabsichtigt, der es
-jedem gestattet, sein nichteheliches Kind anzunehmen, wenn die Adoption die
-Rechtsstellung des Minderjährigen verbessert.
-Nach den Bestimmungen von Artikel 25 Absatz 1 des Übereinkommens hat Italien
-seine Vorbehalte für einen Zeitraum von fünf Jahren, ab 26. August 1991 erneuert.
-Norwegen
-Bei der Hinterlegung der Ratifikationsurkunde wurde der anlässlich der Unterzeichnung gemachte Vorbehalt, wonach Norwegen durch die Bestimmungen von Artikel
-12 Absatz 3 nicht gebunden ist, bestätigt.
-Nach den Bestimmungen von Artikel 25 Absatz 1 des Übereinkommens hat Norwegen seinen Vorbehalt für einen Zeitraum von fünf Jahren, vom 14. April 1977 an,
-verlängert.
-Österreich
-–
-
-Die Republik Österreich behält sich gemäss Artikel 25 Absatz 1 des Übereinkommens das Recht vor, nicht gemäss Artikel 5 Absatz 4 dieses Übereinkommens vorzuschreiben, dass die Zustimmung der Mutter zur Adoption
-ihres Kindes erst nach Ablauf einer Mindestfrist nach der Geburt oder erst in
-dem Augenblick, in dem sich die Mutter nach Ansicht der zuständigen
-Behörden von den Folgen der Niederkunft hinreichend erholt hat, entgegengenommen werden darf.
-
-17
-
-0.211.221.310
-
-Privatrecht
-
-–
-
-Die Republik Österreich behält sich gemäss Artikel 25 Absatz 1 des Übereinkommens das Recht vor, nicht gemäss Artikel 10 Absatz 2 dieses Übereinkommens das Erlöschen aller Pflichten, die das Kind gegenüber seinem
-Vater und seiner Mutter in unterhaltsrechtlicher und erbrechtlicher Beziehung hat, vorzuschreiben.
-
-–
-
-Nach den Bestimmungen von Artikel 25 Absatz 1 des Übereinkommens
-erneuert die Republik Österreich ihren Vorbehalt, den sie nach Artikel 10
-Absatz 2 gemacht hatte, für einen weiteren Zeitraum von fünf Jahren ab
-29. August 1995.
-
-Portugal
-Portugal betrachtet die in Artikel 5 Absatz 4 für die Zustimmung der Mutter vorgeschriebene Frist nicht als anwendbar.
-Portugal betrachtet sich durch Artikel 10 Absatz 5 nicht als gebunden.
-Gestützt auf das in Artikel 24 vorgesehene Recht ist Portugal der Auffassung, dass
-Artikel 10 Absätze 1 und 2 nur auf die Volladoption Anwendung findet.
-Rumänien
-In Übereinstimmung mit den vom Übereinkommen vorgesehenen Möglichkeiten
-gemäss Artikel 25 Absatz 1, wonach höchstens zwei Vorbehalte zum zweiten Teil
-des Übereinkommens zulässig sind, erklärt Rumänien, Artikel 7 hinsichtlich der
-unteren Altersbegrenzung von 21 Jahren und der oberen von 35 Jahren für die Kindesannahme nicht anzuwenden, da nach rumänischem Recht das minimale Alter
-18 Jahre beträgt und keine obere Grenze kennt.
-In Anwendung von Artikel 2 erklärt Rumänien, die im Teil III enthaltenen Artikel
-18, 19 und 20 anwenden zu wollen.
-
-18
+14
