@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convenzione del 10 dicembre 1984 contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2011-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20110114/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20110114-it-pdf-a.pdf"
+version: "2011-10-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20111026/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20111026-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 6 ottobre 19862
 Istrumento di ratificazione depositato dalla Svizzera il 2 dicembre 1986
 Entrata in vigore per la Svizzera il 26 giugno 1987
 
-(Stato 14 gennaio 2011)
+(Stato 26 ottobre 2011)
 
 Gli Stati Parte della presente Convenzione,
 considerato che, conformemente ai principi proclamati nella Carta delle Nazioni
@@ -595,7 +595,7 @@ copia certificata conforme a tutti gli Stati.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d'applicazione il 14 gennaio 20114
+Campo d'applicazione il 26 ottobre 20114
 Stati partecipanti
 
 Ratifica
@@ -613,13 +613,13 @@ Antigua e Barbuda
 Arabia Saudita*
 Argentina
 Armenia
-Australia
-Austria*
+Australia**
+Austria* **
 Azerbaigian
 Bahrein*
 Bangladesh*
 Belarus
-Belgio
+Belgio**
 Belize
 Benin
 Bolivia
@@ -631,9 +631,9 @@ Burkina Faso
 Burundi
 Cambogia
 Camerun
-Canada
+Canada**
 Capo Verde
-Ceca, Repubblica
+Ceca, Repubblica**
 Ciad
 Cile*
 Cina*
@@ -787,9 +787,9 @@ Entrata in vigore
 1999
 
 RU 1987 1321, 1988 567, 1989 280 2286, 1990 789, 1992 660, 1993 1901, 2004 2735,
-2005 1907, 2006 2967, 2008 647 e 2011 509.
+2005 1907, 2006 2967, 2008 647, 2011 509 e 6529
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 0.105
 
@@ -829,21 +829,23 @@ Ghana*
 Giappone
 Gibuti
 Giordania
-Grecia
+Grecia**
 Guatemala
 Guinea
 Guinea equatoriale*
 Guyana
 Honduras
 Indonesia*
-Irlanda
+Iraq
+Irlanda**
 Islanda
 Israele*
-Italia
+Italia**
 Kazakstan
 Kenya
 Kirghizistan
 Kuwait*
+Lesotho
 
 18 luglio
 8 dicembre
@@ -877,6 +879,7 @@ Kuwait*
 19 maggio
 5 dicembre
 28 ottobre
+7 luglio
 11 aprile
 23 ottobre
 3 ottobre
@@ -885,6 +888,7 @@ Kuwait*
 21 febbraio
 5 settembre
 8 marzo
+12 novembre
 
 Entrata in vigore
 
@@ -920,6 +924,7 @@ Entrata in vigore
 1988
 1996 A
 1998
+2011 A
 2002
 1996
 1991
@@ -928,6 +933,7 @@ Entrata in vigore
 1997 A
 1997 A
 1996 A
+2001 F
 
 17 agosto
 7 gennaio
@@ -961,6 +967,7 @@ Entrata in vigore
 18 giugno
 4 gennaio
 27 novembre
+6 agosto
 11 maggio
 22 novembre
 2 novembre
@@ -969,6 +976,7 @@ Entrata in vigore
 23 marzo
 5 ottobre
 7 aprile
+12 dicembre
 
 1991
 1988
@@ -1002,6 +1010,7 @@ Entrata in vigore
 1988
 1997
 1998
+2011
 2002
 1996
 1991
@@ -1010,7 +1019,7 @@ Entrata in vigore
 1997
 1997
 1996
-
+2001
 15
 
 0.105
@@ -1026,8 +1035,7 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Lesotho
-Lettonia
+Lettonia**
 Libano
 Liberia
 Libia
@@ -1060,16 +1068,16 @@ Nuova Zelanda*
 Paesi Bassi* ** c
 Aruba
 Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Sint Maarten
 Pakistan*
 Panama*
 Paraguay
 Perù
-Polonia
-Portogallo
-Qatar*
+Polonia**
+Portogallo**
 
-12 novembre
 14 aprile
 5 ottobre
 22 settembre
@@ -1103,20 +1111,7 @@ Qatar*
 21 dicembre
 21 dicembre
 21 dicembre
-21 dicembre
-23 giugno
-24 agosto
-12 marzo
-7 luglio
-26 luglio
-9 febbraio
-11 gennaio
 
-16
-
-Entrata in vigore
-
-2001 F
 1992 A
 2000
 2004 A
@@ -1150,16 +1145,7 @@ Entrata in vigore
 1988
 1988
 1988
-1988
-2010
-1987
-1990
-1988
-1989
-1989
-2000 A
 
-12 dicembre
 14 maggio
 4 novembre
 22 ottobre
@@ -1193,16 +1179,7 @@ Entrata in vigore
 20 gennaio
 20 gennaio
 20 gennaio
-20 gennaio
-23 luglio
-23 settembre
-11 aprile
-6 agosto
-25 agosto
-11 marzo
-10 febbraio
 
-2001
 1992
 2000
 2004
@@ -1236,6 +1213,35 @@ Entrata in vigore
 1989
 1989
 1989
+
+21 dicembre
+21 dicembre
+23 giugno
+24 agosto
+12 marzo
+7 luglio
+26 luglio
+9 febbraio
+
+1988
+1988
+2010
+1987
+1990
+1988
+1989
+1989
+
+20 gennaio
+20 gennaio
+23 luglio
+23 settembre
+11 aprile
+6 agosto
+25 agosto
+11 marzo
+
+1989
 1989
 2010
 1987
@@ -1243,7 +1249,10 @@ Entrata in vigore
 1988
 1989
 1989
-2000
+
+16
+
+Entrata in vigore
 
 0.105
 
@@ -1258,7 +1267,9 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
-Regno Unito*
+Qatar*
+11 gennaio
+Regno Unito* **
 8 dicembre
 Anguilla
 8 dicembre
@@ -1309,7 +1320,7 @@ Sierra Leone
 25 aprile
 Siria*
 19 agosto
-Slovacchia
+Slovacchia**
 28 maggio
 Slovenia
 16 luglio
@@ -1319,13 +1330,13 @@ Spagna**
 21 ottobre
 Sri Lanka
 3 gennaio
-Stati Uniti*
+Stati Uniti d’America* **
 21 ottobre
 Sudafrica*
 10 dicembre
 Svezia**
 8 gennaio
-Svizzera
+Svizzera**
 2 dicembre
 Swaziland
 26 marzo
@@ -1337,21 +1348,22 @@ Timor-Leste
 16 aprile
 Togo*
 18 novembre
-Tunisia*
-23 settembre
 
 Entrata in vigore
 
+2000 A
 1988
 1988
 1992
 1988
 
+10 febbraio
 7 gennaio
 7 gennaio
 8 dicembre
 7 gennaio
 
+2000
 1989
 1989
 1992
@@ -1413,7 +1425,6 @@ Entrata in vigore
 2007 A
 2003 A
 1987
-1988
 
 7 gennaio
 1989
@@ -1460,8 +1471,6 @@ Entrata in vigore
 16 maggio
 2003
 18 dicembre 1987
-23 ottobre
-1988
 17
 
 0.105
@@ -1477,17 +1486,20 @@ successione (S)
 Firmato senza riserva
 di ratificazione (F)
 
+Tunisia*
 Turchia*
 Turkmenistan
 Ucraina
 Uganda
-Ungheria
+Ungheria**
 Uruguay
 Uzbekistan
+Vanuatu
 Venezuela
 Yemen
 Zambia
 
+23 settembre
 2 agosto
 25 giugno
 24 febbraio
@@ -1495,6 +1507,7 @@ Zambia
 15 aprile
 24 ottobre
 28 settembre
+12 luglio
 29 luglio
 5 novembre
 7 ottobre
@@ -1513,16 +1526,19 @@ c
 Entrata in vigore
 
 1988
+1988
 1999 A
 1987
 1986 A
 1987
 1986
 1995 A
+2011 A
 1991
 1991 A
 1998 A
 
+23 ottobre
 1° settembre
 25 luglio
 26 giugno
@@ -1530,10 +1546,12 @@ Entrata in vigore
 26 giugno
 26 giugno
 28 ottobre
+11 agosto
 28 agosto
 5 dicembre
 6 novembre
 
+1988
 1988
 1999
 1987
@@ -1541,16 +1559,17 @@ Entrata in vigore
 1987
 1987
 1995
+2011
 1991
 1991
 1998
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,
-può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
-http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve, le dichiarazioni e le obiezioni non sono pubblicate nella RU. Il testo,
+in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle
+Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dall’8 ott. 1992 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a
 una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong
 è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare
@@ -1567,13 +1586,14 @@ Tortura ed altre pene o trattamenti crudeli, inumani o degradanti
 0.105
 
 Stati che hanno dichiarato di riconoscere la competenza del Comitato
-contro la tortura, conformemente agli articoli 21 e 22
-della Convenzione5
+contro la tortura, conformemente agli articoli 21 e 22 della
+Convenzione
 Andorra
 Algeria
 Argentina
 Australia
 Austria
+Kazakstan
 Azerbaigian
 Belgio
 Bolivia
@@ -1602,16 +1622,15 @@ Guatemala
 Irlanda
 Islanda
 Italia
-Kazakstan
 
 5
-6
 
 Liechtenstein
 Lussemburgo
 Malta
 Marocco
 Messico
+Moldova
 Monaco
 Montenegro
 Norvegia
@@ -1632,7 +1651,7 @@ Spagna
 Stati Uniti
 Sudafrica
 Svezia
-Svizzera6
+Svizzera5
 Togo
 Tunisia
 Turchia
@@ -1641,7 +1660,6 @@ Ungheria
 Uruguay
 Venezuela
 
-RU 2011 509
 Art. 1 cpv. 2 del DF del 6 ott. 1986 (RU 1987 1306).
 
 19
