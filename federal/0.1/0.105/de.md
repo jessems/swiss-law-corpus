@@ -4,13 +4,14 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Übereinkommen vom 10. Dezember 1984 gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe"
 lang: "de"
-version: "2011-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20110114/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20110114-de-pdf-a.pdf"
+version: "2011-10-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20111026/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20111026-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.105
 Übersetzung1
+
+0.105
 
 Übereinkommen
 gegen Folter und andere grausame, unmenschliche
@@ -20,7 +21,7 @@ Von der Bundesversammlung genehmigt am 6. Oktober 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 2. Dezember 1986
 In Kraft getreten für die Schweiz am 26. Juni 1987
 
-(Stand am 14. Januar 2011)
+(Stand am 26. Oktober 2011)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -64,15 +65,14 @@ nicht Schmerzen oder Leiden, die sich lediglich aus gesetzlich zulässigen Sankt
 2. Dieser Artikel lässt alle internationalen Übereinkünfte oder innerstaatlichen
 Rechtsvorschriften unberührt, die weitergehende Bestimmungen enthalten.
 Art. 2
-1. Jeder Vertragsstaat trifft wirksame gesetzgeberische, verwaltungsmässige,
-gerichtliche oder sonstige Massnahmen, um Folterungen in allen seiner Hoheitsgewalt unterstehenden Gebieten zu verhindern.
+1. Jeder Vertragsstaat trifft wirksame gesetzgeberische, verwaltungsmässige, gerichtliche oder sonstige Massnahmen, um Folterungen in allen seiner Hoheitsgewalt
+unterstehenden Gebieten zu verhindern.
 2. Aussergewöhnliche Umstände gleich welcher Art, sei es Krieg oder Kriegsgefahr, innenpolitische Instabilität oder ein sonstiger öffentlicher Notstand, dürfen
 nicht als Rechtfertigung für Folter geltend gemacht werden.
 3. Eine von einem Vorgesetzten oder einem Träger öffentlicher Gewalt erteilte
 Weisung darf nicht als Rechtfertigung für Folter geltend gemacht werden.
 Art. 3
-1. Ein Vertragsstaat darf eine Person nicht in einen anderen Staat ausweisen,
-abschieben oder an diesen ausliefern, wenn stichhaltige Gründe für die Annahme
+1. Ein Vertragsstaat darf eine Person nicht in einen anderen Staat ausweisen, abschieben oder an diesen ausliefern, wenn stichhaltige Gründe für die Annahme
 bestehen, dass sie dort Gefahr liefe, gefoltert zu werden.
 2. Bei der Feststellung, ob solche Gründe vorliegen, berücksichtigen die zuständigen Behörden alle massgeblichen Erwägungen einschliesslich des Umstands, dass in
 dem betreffenden Staat eine ständige Praxis grober, offenkundiger oder massenhafter Verletzungen der Menschenrechte herrscht.
@@ -105,8 +105,8 @@ c)
 wenn das Opfer Angehöriger des betreffenden Staates ist, sofern dieser Staat
 es für angebracht hält.
 
-2. Ebenso trifft jeder Vertragsstaat die notwendigen Massnahmen, um seine
-Gerichtsbarkeit über diese Straftaten für den Fall zu begründen, dass der Verdächtige sich in einem der Hoheitsgewalt des betreffenden Staates unterstehenden Gebiet
+2. Ebenso trifft jeder Vertragsstaat die notwendigen Massnahmen, um seine Gerichtsbarkeit über diese Straftaten für den Fall zu begründen, dass der Verdächtige
+sich in einem der Hoheitsgewalt des betreffenden Staates unterstehenden Gebiet
 befindet und er ihn nicht nach Artikel 8 an einen der in Absatz 1 des vorliegenden
 Artikels bezeichneten Staaten ausliefert.
 3. Dieses Übereinkommen schliesst eine Strafgerichtsbarkeit, die nach innerstaatlichem Recht ausgeübt wird, nicht aus.
@@ -143,8 +143,7 @@ seinen zuständigen Behörden zum Zweck der Strafverfolgung.
 einer gemeinrechtlichen Straftat schwerer Art nach dem Recht dieses Staates. In den
 in Artikel 5 Absatz 2 genannten Fällen dürfen für die Strafverfolgung und Verurteilung keine weniger strengen Massstäbe bei der Beweisführung angelegt werden als
 in den in Artikel 5 Absatz 1 genannten Fällen.
-3. Jedem, gegen den ein Verfahren wegen einer der in Artikel 4 genannten Straftaten durchgeführt wird, ist während des gesamten Verfahrens eine gerechte
-Behandlung zu gewährleisten.
+3. Jedem, gegen den ein Verfahren wegen einer der in Artikel 4 genannten Straftaten durchgeführt wird, ist während des gesamten Verfahrens eine gerechte Behandlung zu gewährleisten.
 Art. 8
 1. Die in Artikel 4 genannten Straftaten gelten als in jeden zwischen Vertragsstaaten
 bestehenden Auslieferungsvertrag einbezogene, der Auslieferung unterliegende
@@ -183,9 +182,11 @@ Strafvollzug oder irgendeiner anderen Form der Freiheitsentziehung unterworfen i
 2. Jeder Vertragsstaat nimmt dieses Verbot in die Vorschriften oder Anweisungen
 über die Pflichten und Aufgaben aller dieser Personen auf.
 Art. 11
-Jeder Vertragsstaat unterzieht die für Vernehmungen geltenden Vorschriften,
-Anweisungen, Methoden und Praktiken sowie die Vorkehrungen für den Gewahrsam und die Behandlung von Personen, die der Festnahme, der Haft, dem Strafvollzug oder irgendeiner anderen Form der Freiheitsentziehung unterworfen sind, in
-allen seiner Hoheitsgewalt unterstehenden Gebieten einer regelmässigen systematischen Überprüfung, um jeden Fall von Folter zu verhüten.
+Jeder Vertragsstaat unterzieht die für Vernehmungen geltenden Vorschriften, Anweisungen, Methoden und Praktiken sowie die Vorkehrungen für den Gewahrsam
+und die Behandlung von Personen, die der Festnahme, der Haft, dem Strafvollzug
+oder irgendeiner anderen Form der Freiheitsentziehung unterworfen sind, in allen
+seiner Hoheitsgewalt unterstehenden Gebieten einer regelmässigen systematischen
+Überprüfung, um jeden Fall von Folter zu verhüten.
 Art. 12
 Jeder Vertragsstaat trägt dafür Sorge, dass seine zuständigen Behörden umgehend
 eine unparteiische Untersuchung durchführen, sobald ein hinreichender Grund für
@@ -285,8 +286,7 @@ der Ausschuss fasst seine Beschlüsse mit der Mehrheit der anwesenden Mitglieder
 3. Der Generalsekretär der Vereinten Nationen stellt dem Ausschuss das Personal
 und die Einrichtungen zur Verfügung, die dieser zur wirksamen Durchführung der
 ihm nach diesem Übereinkommen obliegenden Aufgaben benötigt.
-4. Der Generalsekretär der Vereinten Nationen beruft die erste Sitzung des Ausschusses ein. Nach seiner ersten Sitzung tritt der Ausschuss zu den in seiner
-Geschäftsordnung vorgesehenen Zeiten zusammen.
+4. Der Generalsekretär der Vereinten Nationen beruft die erste Sitzung des Ausschusses ein. Nach seiner ersten Sitzung tritt der Ausschuss zu den in seiner Geschäftsordnung vorgesehenen Zeiten zusammen.
 5. Die Vertragsstaaten kommen für die Ausgaben auf, die im Zusammenhang mit
 der Abhaltung von Versammlungen der Vertragsstaaten und Sitzungen des Ausschusses entstehen; dazu gehört auch die Erstattung aller Ausgaben, wie beispielsweise der Kosten für Personal und Einrichtungen, die den Vereinten Nationen nach
 Absatz 3 entstanden sind.
@@ -316,11 +316,9 @@ auf, bei der Prüfung der Informationen mitzuwirken und zu diesem Zweck Stellung
 stehenden einschlägigen Informationen für gerechtfertigt hält, kann er eines oder
 mehrere seiner Mitglieder beauftragen, eine vertrauliche Untersuchung durchzuführen und ihm sofort zu berichten.
 3. Wird eine Untersuchung nach Absatz 2 durchgeführt, so bemüht sich der Ausschuss um die Mitwirkung des betreffenden Vertragsstaats. Im Einvernehmen mit
-diesem Vertragsstaat kann eine solche Untersuchung einen Besuch in dessen
-Hoheitsgebiet einschliessen.
+diesem Vertragsstaat kann eine solche Untersuchung einen Besuch in dessen Hoheitsgebiet einschliessen.
 4. Nachdem der Ausschuss die von seinem Mitglied oder seinen Mitgliedern nach
-Absatz 2 vorgelegten Untersuchungsergebnisse geprüft hat, übermittelt er sie
-zusammen mit allen angesichts der Situation geeignet erscheinenden Bemerkungen
+Absatz 2 vorgelegten Untersuchungsergebnisse geprüft hat, übermittelt er sie zusammen mit allen angesichts der Situation geeignet erscheinenden Bemerkungen
 oder Vorschlägen dem betreffenden Vertragsstaat.
 5. Das gesamte in den Absätzen 1–4 bezeichnete Verfahren des Ausschusses ist
 vertraulich; in jedem Stadium des Verfahrens wird die Mitwirkung des betreffenden
@@ -345,21 +343,18 @@ Artikels behandeln, die einen Vertragsstaat betrifft, der keine derartige Erklä
 abgegeben hat. Auf Mitteilungen, die aufgrund dieses Artikels eingehen, ist folgendes Verfahren anzuwenden:
 a)
 
-Ist ein Vertragsstaat der Auffassung, dass ein anderer Vertragsstaat die
-Bestimmungen dieses Übereinkommens nicht durchführt, so kann er den
-anderen Staat durch eine schriftliche Mitteilung darauf hinweisen. Innerhalb
-von drei Monaten nach Zugang der Mitteilung hat der Empfangsstaat dem
-Staat, der die Mitteilung übersandt hat, in Bezug auf die Sache eine schriftliche Erklärung oder sonstige Stellungnahme zukommen zu lassen, die,
-soweit es möglich und angebracht ist, einen Hinweis auf die in der Sache
-durchgeführten, anhängigen oder zur Verfügung stehenden innerstaatlichen
-Verfahren und Rechtsbehelfe enthalten soll;
+Ist ein Vertragsstaat der Auffassung, dass ein anderer Vertragsstaat die Bestimmungen dieses Übereinkommens nicht durchführt, so kann er den anderen Staat durch eine schriftliche Mitteilung darauf hinweisen. Innerhalb von
+drei Monaten nach Zugang der Mitteilung hat der Empfangsstaat dem Staat,
+der die Mitteilung übersandt hat, in Bezug auf die Sache eine schriftliche
+Erklärung oder sonstige Stellungnahme zukommen zu lassen, die, soweit es
+möglich und angebracht ist, einen Hinweis auf die in der Sache durchgeführten, anhängigen oder zur Verfügung stehenden innerstaatlichen Verfahren
+und Rechtsbehelfe enthalten soll;
 
 b)
 
-wird die Sache nicht innerhalb von sechs Monaten nach Eingang der einleitenden Mitteilung bei dem Empfangsstaat zur Zufriedenheit der beiden
-beteiligten Vertragsstaaten geregelt, so hat jeder der beiden Staaten das
-Recht, die Sache dem Ausschuss zu unterbreiten, indem er diesem und dem
-anderen Staat eine entsprechende Mitteilung macht;
+wird die Sache nicht innerhalb von sechs Monaten nach Eingang der einleitenden Mitteilung bei dem Empfangsstaat zur Zufriedenheit der beiden beteiligten Vertragsstaaten geregelt, so hat jeder der beiden Staaten das Recht,
+die Sache dem Ausschuss zu unterbreiten, indem er diesem und dem anderen
+Staat eine entsprechende Mitteilung macht;
 
 c)
 
@@ -387,8 +382,8 @@ Menschenrechte und Grundfreiheiten
 
 f)
 
-der Ausschuss kann in jeder ihm aufgrund dieses Artikels unterbreiteten
-Sache die unter Buchstabe b genannten beteiligten Vertragsstaaten auffordern, alle erheblichen Angaben beizubringen;
+der Ausschuss kann in jeder ihm aufgrund dieses Artikels unterbreiteten Sache die unter Buchstabe b genannten beteiligten Vertragsstaaten auffordern,
+alle erheblichen Angaben beizubringen;
 
 g)
 
@@ -459,11 +454,10 @@ Einzelperson mit.
 Erklärungen nach Absatz 1 abgegeben haben. Diese Erklärungen werden von den
 Vertragsstaaten beim Generalsekretär der Vereinten Nationen hinterlegt, der den
 anderen Vertragsstaaten Abschriften davon übermittelt. Eine Erklärung kann jederzeit durch eine an den Generalsekretär gerichtete Notifikation zurückgenommen
-werden. Eine solche Zurücknahme berührt nicht die Prüfung einer Sache, die
-Gegenstand einer aufgrund dieses Artikels bereits vorgenommenen Mitteilung ist,
-nach Eingang der Notifikation über die Zurücknahme der Erklärung beim Generalsekretär wird keine weitere von einer Einzelperson oder in deren Namen gemachte
-Mitteilung aufgrund dieses Artikels entgegengenommen, es sei denn, dass der
-betroffene Vertragsstaat eine neue Erklärung abgegeben hat.
+werden. Eine solche Zurücknahme berührt nicht die Prüfung einer Sache, die Gegenstand einer aufgrund dieses Artikels bereits vorgenommenen Mitteilung ist, nach
+Eingang der Notifikation über die Zurücknahme der Erklärung beim Generalsekretär
+wird keine weitere von einer Einzelperson oder in deren Namen gemachte Mitteilung aufgrund dieses Artikels entgegengenommen, es sei denn, dass der betroffene
+Vertragsstaat eine neue Erklärung abgegeben hat.
 Art. 23
 Die Mitglieder des Ausschusses und der Ad-hoc-Vergleichskommissionen, die nach
 Artikel 21 Absatz 1 Buchstabe e bestimmt werden können, haben Anspruch auf die
@@ -587,13 +581,12 @@ Abschriften dieses Übereinkommens.
 
 Folter und andere grausame Behandlung
 
-Geltungsbereich am 14. Januar 20114
+Geltungsbereich am 26. Oktober 20114
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
@@ -610,11 +603,11 @@ Argentinien
 Armenien
 Aserbaidschan
 Äthiopien
-Australien
+Australien**
 Bahrain*
 Bangladesch*
 Belarus
-Belgien
+Belgien**
 Belize
 Benin
 Bolivien
@@ -629,11 +622,10 @@ China*
 Hongkonga
 Macaub
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Dänemark**
 Deutschland* **
 Dschibuti
-Ecuador*
 
 1. April
 1987
@@ -690,8 +682,6 @@ Ecuador*
 1. Oktober
 1990
 5. November 2002 B
-30. März
-1988
 
 26. Juni
 1987
@@ -753,13 +743,13 @@ Ecuador*
 31. Oktober
 1990
 5. Dezember 2002
-29. April
-1988
 
 4
 
 AS 1987 1321, 1988 567, 1989 280 2286, 1990 789, 1992 660, 1993 1901, 2004 2735,
-2005 1907, 2006 2967, 2008 647 und 2011 509. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+2005 1907, 2006 2967, 2008 647, 2011 509 und 2011 6529.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 15
 
@@ -771,13 +761,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Ecuador*
 El Salvador
 Estland
 Finnland**
@@ -785,23 +775,24 @@ Frankreich* **
 Gabun
 Georgien
 Ghana*
-Griechenland*
+Griechenland**
 Guatemala
 Guinea
 Guyana
 Heiliger Stuhl*
 Honduras
 Indonesien*
-Irland
+Irak
+Irland**
 Island
 Israel*
-Italien
+Italien**
 Japan
 Jemen
 Jordanien
 Kambodscha
 Kamerun
-Kanada
+Kanada**
 Kap Verde
 Kasachstan
 Katar*
@@ -815,10 +806,12 @@ Kroatien
 Kuba*
 Kuwait*
 Lesotho
-Lettland
+Lettland**
 Libanon
 Liberia
 
+30. März
+1988
 17. Juni
 1996 B
 21. Oktober
@@ -844,6 +837,8 @@ Liberia
 5. Dezember 1996 B
 28. Oktober
 1998
+7. Juli
+2011 B
 11. April
 2002
 23. Oktober
@@ -890,6 +885,8 @@ Liberia
 2000
 22. September 2004 B
 
+29. April
+1988
 17. Juli
 1996
 20. November 1991
@@ -912,6 +909,8 @@ Liberia
 4. Januar
 1997
 27. November 1998
+6. August
+2011
 11. Mai
 2002
 22. November 1996
@@ -968,114 +967,115 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-Inkrafttreten
-
 Libyen
-Liechtenstein
-Litauen
-Luxemburg* **
-Madagaskar
-Malawi
-Malediven
-Mali
-Malta
-Marokko*
-Mauretanien*
-Mauritius
-Mazedonien
-Mexiko
-Moldau
-Monaco*
-Mongolei
-Montenegro
-Mosambik
-Namibia
-Nauru
-Nepal
-Neuseeland*
-Nicaragua
-Niederlandec * **
-Aruba
-Curaçao
-Sint Maarten
-Niger
-Nigeria
-Norwegen**
-Österreich*
-Pakistan*
-Panama*
-Paraguay
-Peru
-Philippinen
-Polen
-Portugal
-
 16. Mai
 1989 B
+Liechtenstein
 2. November 1990
+Litauen
 1. Februar
 1996 B
+Luxemburg* **
 29. September 1987
+Madagaskar
 13. Dezember 2005
+Malawi
 11. Juni
 1996 B
+Malediven
 20. April
 2004 B
+Mali
 26. Februar
 1999 B
+Malta
 13. September 1990 B
+Marokko*
 21. Juni
 1993
+Mauretanien*
 17. November 2004 B
+Mauritius
 9. Dezember 1992 B
+Mazedonien
 12. Dezember 1994 N
+Mexiko
 23. Januar
 1986
+Moldau
 28. November 1995 B
+Monaco*
 6. Dezember 1991 B
+Mongolei
 24. Januar
 2002 B
+Montenegro
 23. Oktober
 2006 N
+Mosambik
 14. September 1999 B
+Namibia
 28. November 1994 B
+Nauru
 12. November 2001
+Nepal
 14. Mai
 1991 B
+Neuseeland*
 10. Dezember 1989
+Nicaragua
 5. Juli
 2005
+Niederlandec * **
 21. Dezember 1988
+Aruba
 21. Dezember 1988
+Curaçao
 21. Dezember 1988
+Karibische Gebiete (Bonaire, Sint
+Eustatius und Saba)
 21. Dezember 1988
+Sint Maarten
+21. Dezember 1988
+Niger
 5. Oktober
 1998 B
+Nigeria
 28. Juni
 2001
+Norwegen**
 9. Juli
 1986
+Österreich* **
 29. Juli
 1987
+Pakistan*
 23. Juni
 2010
+Panama*
 24. August
 1987
+Paraguay
 12. März
 1990
+Peru
 7. Juli
 1988
+Philippinen
 18. Juni
 1986 B
+Polen**
 26. Juli
 1989
+Portugal**
 9. Februar
 1989
+
+Inkrafttreten
 
 15. Juni
 1989
@@ -1127,6 +1127,8 @@ Portugal
 1989
 20. Januar
 1989
+20. Januar
+1989
 4. November 1998
 28. Juli
 2001
@@ -1158,8 +1160,7 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
@@ -1172,12 +1173,12 @@ Sambia
 San Marino
 Saudi-Arabien*
 Schweden**
-Schweiz
+Schweiz**
 Senegal
 Serbien
 Seychellen*
 Sierra Leone
-Slowakei
+Slowakei**
 Slowenien
 Somalia
 Spanien**
@@ -1191,17 +1192,22 @@ Thailand*
 Timor-Leste
 Togo*
 Tschad
-Tschechische Republik
+Tschechische Republik**
 Tunesien*
 Türkei*
 Turkmenistan
 Uganda
 Ukraine
-Ungarn
+Ungarn**
 Uruguay
 Usbekistan
+Vanuatu
 Venezuela
-Vereinigte Staaten*
+Vereinigte Staaten* **
+Vereinigtes Königreich* **
+Anguilla
+Bermudas
+Britische Jungferninseln
 
 15. Dezember 2008 B
 18. Dezember 1990 B
@@ -1263,10 +1269,16 @@ Vereinigte Staaten*
 24. Oktober
 1986
 28. September 1995 B
+12. Juli
+2011 B
 29. Juli
 1991
 21. Oktober
 1994
+8. Dezember 1988
+8. Dezember 1988
+8. Dezember 1992
+8. Dezember 1988
 
 14. Januar
 2009
@@ -1331,9 +1343,18 @@ Vereinigte Staaten*
 1987
 28. Oktober
 1995
+11. August
+2011
 28. August
 1991
 20. November 1994
+7. Januar
+1989
+7. Januar
+1989
+8. Dezember 1992
+7. Januar
+1989
 
 18
 
@@ -1345,17 +1366,12 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
-Vereinigtes Königreich*
-Anguilla
-Bermudas
-Britische Jungferninseln
 Falklandinseln
 Gibraltar
 Guernsey
@@ -1375,21 +1391,10 @@ Zypern
 8. Dezember 1988
 8. Dezember 1992
 8. Dezember 1988
-8. Dezember 1988
-8. Dezember 1988
-8. Dezember 1992
-8. Dezember 1988
 8. Dezember 1992
 8. Dezember 1988
 8. Dezember 1988
 
-7. Januar
-1989
-7. Januar
-1989
-8. Dezember 1992
-7. Januar
-1989
 7. Januar
 1989
 7. Januar
@@ -1433,15 +1438,16 @@ c
 Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern bezogen werden.
+Die französischen und englischen Texte können auf der Internetseite der Vereinten
+Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Vom 8. Dezember 1992 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereikommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
+1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 Vom 15. Juni 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer
-Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Aufgrund
-der chinesischen Erklärung vom 13. Dezember 1999 ist das Übereinkommen seit dem 20.
-Dezember 1999 auch in der SAR Macau anwendbar.
+Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999
+bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Aufgrund der chinesischen Erklärung vom 13. Dezember 1999 ist das Übereinkommen seit
+dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
 Für das Königreich in Europa.
 
 19
@@ -1494,6 +1500,7 @@ Luxemburg
 Malta
 Marokko
 Mexiko
+Moldau
 Monaco
 Montenegro
 Neuseeland
