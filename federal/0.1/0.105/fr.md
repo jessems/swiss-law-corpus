@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convention du 10 décembre 1984 contre la torture et autres peines ou traitements cruels, inhumains ou dégradants"
 lang: "fr"
-version: "2011-01-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20110114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20110114-fr-pdf-a.pdf"
+version: "2011-10-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20111026/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20111026-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,7 @@ Approuvée par l’Assemblée fédérale le 6 octobre 19861
 Instrument de ratification déposé par la Suisse le 2 décembre 1986
 Entrée en vigueur pour la Suisse le 26 juin 1987
 
-(Etat le 14
-
-janvier 2011)
+(Etat le 26 octobre 2011)
 
 Les Etats parties à la présente Convention,
 Considérant que, conformément aux principes proclamés dans la Charte des Nations
@@ -593,7 +591,7 @@ certifiée conforme de la présente Convention à tous les Etats.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 14 janvier 20113
+Champ d’application le 26 octobre 20113
 Etats parties
 
 Ratification
@@ -614,13 +612,13 @@ Antigua-et-Barbuda
 Arabie Saoudite*
 Argentine
 Arménie
-Australie
-Autriche*
+Australie**
+Autriche* ** a
 Azerbaïdjan
 Bahreïn*
 Bangladesh*
 Bélarus
-Belgique
+Belgique**
 Belize
 Bénin
 Bolivie
@@ -632,13 +630,14 @@ Burkina Faso
 Burundi
 Cambodge
 Cameroun
-Canada
+Canada**
 Cap-Vert
 Chili*
 Chine*
 Hong Konga
 Macaob
 Chypre
+Colombie
 
 1er avril
 10 décembre
@@ -675,6 +674,7 @@ Chypre
 6 juin
 13 décembre
 18 juillet
+8 décembre
 
 3
 
@@ -717,6 +717,7 @@ Entrée en vigueur
 1997
 1999
 1991
+1987
 
 26 juin
 9 janvier
@@ -753,6 +754,7 @@ Entrée en vigueur
 1er juillet
 20 décembre
 17 août
+7 janvier
 
 1987
 1999
@@ -789,11 +791,11 @@ Entrée en vigueur
 1997
 1999
 1991
+1988
 
 RO 1987 1321, 1988 567, 1989 280 2286, 1990 789, 1992 660, 1993 1901, 2004 2735,
-2005 1907, 2006 2967, 2008 647 et 2011 509.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+2005 1907, 2006 2967, 2008 647, 2011 509 et 6529. Une version du champ d’application
+mise à jour est publiée sur le site web du DFAE (http://www.dfae.admin.ch/traites).
 
 0.105
 
@@ -809,7 +811,6 @@ Signature sans
 réserve de
 ratification (Si)
 
-Colombie
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
@@ -824,25 +825,26 @@ El Salvador
 Equateur*
 Espagne**
 Estonie
-Etats-Unis*
+Etats-Unis* **
 Ethiopie
 Finlande**
 France* **
 Gabon
 Géorgie
 Ghana*
-Grèce
+Grèce**
 Guatemala
 Guinée
 Guinée équatoriale*
 Guyana
 Honduras
-Hongrie
+Hongrie**
 Indonésie*
-Irlande
+Iraq
+Irlande**
 Islande
 Israël*
-Italie
+Italie**
 Japon
 Jordanie
 Kazakhstan
@@ -850,9 +852,8 @@ Kenya
 Kirghizistan
 Koweït*
 Lesotho
-Lettonie
+Lettonie**
 
-8 décembre
 30 juillet
 18 mars
 9 janvier
@@ -882,6 +883,7 @@ Lettonie
 5 décembre
 15 avril
 28 octobre
+7 juillet
 11 avril
 23 octobre
 3 octobre
@@ -897,7 +899,6 @@ Lettonie
 
 Entrée en vigueur
 
-1987
 2003 A
 1996 A
 1995 A
@@ -927,6 +928,7 @@ Entrée en vigueur
 1996 A
 1987
 1998
+2011 A
 2002
 1996
 1991
@@ -940,7 +942,6 @@ Entrée en vigueur
 2001 Si
 1992 A
 
-7 janvier
 29 août
 17 avril
 8 février
@@ -970,6 +971,7 @@ Entrée en vigueur
 4 janvier
 26 juin
 27 novembre
+6 août
 11 mai
 22 novembre
 2 novembre
@@ -983,7 +985,6 @@ Entrée en vigueur
 12 décembre
 14 mai
 
-1988
 2003
 1996
 1995
@@ -1013,6 +1014,7 @@ Entrée en vigueur
 1997
 1987
 1998
+2011
 2002
 1996
 1991
@@ -1075,14 +1077,14 @@ Ouzbékistan
 Pakistan*
 Panama*
 Paraguay
-Pays-Bas* ** c
+Pays-Bas* **
 Aruba
 Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Sint Maarten
 Pérou
 Philippines
-Pologne
-Portugal
 
 5 octobre
 22 septembre
@@ -1121,15 +1123,6 @@ Portugal
 21 décembre
 21 décembre
 21 décembre
-21 décembre
-7 juillet
-18 juin
-26 juillet
-9 février
-
-16
-
-Entrée en vigueur
 
 2000
 2004 A
@@ -1168,11 +1161,6 @@ Entrée en vigueur
 1988
 1988
 1988
-1988
-1988
-1986 A
-1989
-1989
 
 4 novembre
 22 octobre
@@ -1211,11 +1199,6 @@ Entrée en vigueur
 20 janvier
 20 janvier
 20 janvier
-20 janvier
-6 août
-26 juin
-25 août
-11 mars
 
 2000
 2004
@@ -1254,11 +1237,30 @@ Entrée en vigueur
 1989
 1989
 1989
+
+21 décembre
+21 décembre
+7 juillet
+18 juin
+
+1988
+1988
+1988
+1986 A
+
+20 janvier
+20 janvier
+6 août
+26 juin
+
+1989
 1989
 1988
 1987
-1989
-1989
+
+16
+
+Entrée en vigueur
 
 0.105
 
@@ -1276,10 +1278,12 @@ ratification (Si)
 
 Entrée en vigueur
 
+Pologne**
+Portugal**
 Qatar*
-République tchèque
+République tchèque**
 Roumanie
-Royaume-Uni*
+Royaume-Uni* **
 Anguilla
 Bermudes
 Gibraltar
@@ -1305,20 +1309,20 @@ Sénégal
 Serbie
 Seychelles*
 Sierra Leone
-Slovaquie
+Slovaquie**
 Slovénie
 Somalie
 Sri Lanka
 Suède**
-Suisse
+Suisse**
 Swaziland
 Syrie*
 Tadjikistan
 Tchad
 Thaïlande*
-Timor-Leste
-Togo*
 
+26 juillet
+9 février
 11 janvier
 22 février
 18 décembre
@@ -1331,6 +1335,8 @@ Togo*
 8 décembre
 8 décembre
 
+1989
+1989
 2000 A
 1993 S
 1990 A
@@ -1343,6 +1349,8 @@ Togo*
 1988
 1988
 
+25 août
+11 mars
 10 février
 1er janvier
 17 janvier
@@ -1355,6 +1363,8 @@ Togo*
 7 janvier
 7 janvier
 
+1989
+1989
 2000
 1993
 1991
@@ -1412,8 +1422,6 @@ Togo*
 11 janvier
 9 juin
 2 octobre
-16 avril
-18 novembre
 
 1988
 1987
@@ -1436,8 +1444,6 @@ Togo*
 1995 A
 1995 A
 2007 A
-2003 A
-1987
 
 7 janvier
 26 juin
@@ -1460,8 +1466,6 @@ Togo*
 10 février
 9 juillet
 1er novembre
-16 mai
-18 décembre
 
 1989
 1987
@@ -1484,8 +1488,6 @@ Togo*
 1995
 1995
 2007
-2003
-1987
 17
 
 0.105
@@ -1502,20 +1504,26 @@ Signature sans
 réserve de
 ratification (Si)
 
+Timor-Leste
+Togo*
 Tunisie*
 Turkménistan
 Turquie*
 Ukraine
 Uruguay
+Vanuatu
 Venezuela
 Yémen
 Zambie
 
+16 avril
+18 novembre
 23 septembre
 25 juin
 2 août
 24 février
 24 octobre
+12 juillet
 29 juillet
 5 novembre
 7 octobre
@@ -1533,29 +1541,38 @@ c
 
 Entrée en vigueur
 
+2003 A
+1987
 1988
 1999 A
 1988
 1987
 1986
+2011 A
 1991
 1991 A
 1998 A
 
+16 mai
+18 décembre
 23 octobre
 25 juillet
 1er septembre
 26 juin
 26 juin
+11 août
 28 août
 5 décembre
 6 novembre
 
+2003
+1987
 1988
 1999
 1988
 1987
 1987
+2011
 1991
 1991
 1998
@@ -1629,6 +1646,7 @@ Luxembourg
 Malte
 Maroc
 Mexique
+Moldova
 Monaco
 Monténégro
 Norvège
