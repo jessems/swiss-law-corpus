@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Patto internazionale del 16 dicembre 1966 relativo ai diritti civili e politici"
 lang: "it"
-version: "2010-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20100416/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20100416-it-pdf-a.pdf"
+version: "2011-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20111027/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20111027-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approvato dall’Assemblea federale il 13 dicembre 19912
 Istrumento d’adesione depositato dalla Svizzera il 18 giugno 1992
 Entrato in vigore per la Svizzera il 18 settembre 1992
 
-(Stato 16 aprile 2010)
+(Stato 27 ottobre 2011)
 
 Gli Stati parti del presente Patto,
 considerato che, in conformità ai principi enunciati nello Statuto delle Nazioni
@@ -892,7 +892,7 @@ egualmente fede, sarà depositato negli archivi delle Nazioni Unite.
 
 Diritti dell’uomo e libertà fondamentali
 
-Campo d'applicazione l'11 dicembre 20096
+Campo d'applicazione il 27 ottobre 20116
 Stati partecipanti
 
 Ratifica
@@ -1096,8 +1096,10 @@ Colombia
 
 Entrata in vigore
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 1993 769 3103, 1996 717, 2003 4079, 2004 1375, 2005 2615, 2007 415 3837,
+2008 645, 2009 7097, 2010 2987 e 2011 6527.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.103.2
 
@@ -1143,8 +1145,9 @@ Giordania
 Grecia**
 Grenada
 Guatemala
-Guinea*
 Guinea equatoriale
+Guinea*
+Guinea-Bissau
 Guyana*
 Haiti
 Honduras
@@ -1208,9 +1211,10 @@ Islanda*
 6 settembre 1991 A
 5 maggio
 1992 A
+25 settembre 1987 A
 24 gennaio
 1978
-25 settembre 1987 A
+1° novembre 2010
 15 febbraio
 1977
 6 febbraio
@@ -1261,8 +1265,9 @@ Islanda*
 5 agosto
 6 dicembre
 5 agosto
-24 aprile
 25 dicembre
+24 aprile
+1° febbraio
 15 maggio
 6 maggio
 25 novembre
@@ -1304,8 +1309,9 @@ Islanda*
 1997
 1991
 1992
-1978
 1987
+1978
+2011
 1977
 1991
 1997
@@ -1353,7 +1359,7 @@ Malta*
 Marocco
 Mauritania*
 Maurizio
-Messico* **
+Messico*
 Moldova
 Monaco*
 Mongolia*
@@ -1366,11 +1372,12 @@ Niger
 Nigeria
 Norvegia* **
 Nuova Zelanda*
-Paesi Bassi* **
-Antille olandesi
+Paesi Bassi
 Aruba
-Panama
-Papua Nuova Guinea
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 
 3 ottobre
 15 settembre
@@ -1411,13 +1418,7 @@ Papua Nuova Guinea
 28 dicembre
 11 dicembre
 11 dicembre
-30 dicembre
-8 marzo
-21 luglio
-
-22
-
-Entrata in vigore
+11 dicembre
 
 1991
 1978
@@ -1458,9 +1459,7 @@ Entrata in vigore
 1978
 1978
 1978
-1985
-1977
-2008 A
+1978
 
 3 gennaio
 15 dicembre
@@ -1501,9 +1500,7 @@ Entrata in vigore
 28 marzo
 11 marzo
 11 marzo
-1° gennaio
-8 giugno
-21 ottobre
+11 marzo
 
 1992
 1978
@@ -1544,9 +1541,23 @@ Entrata in vigore
 1979
 1979
 1979
-1986
-1977
-2008
+1979
+
+11 dicembre
+11 dicembre
+
+1978
+1978
+
+11 marzo
+11 marzo
+
+1979
+1979
+
+22
+
+Entrata in vigore
 
 0.103.2
 
@@ -1561,6 +1572,9 @@ successione (S)
 
 Entrata in vigore
 
+Pakistan* **
+Panama
+Papua Nuova Guinea
 Paraguay
 Perù*
 Polonia* **
@@ -1598,12 +1612,14 @@ Slovenia*
 Somalia
 Spagna* **
 Sri Lanka*
-Stati Uniti*
+Stati Uniti d’America* **
 Sudafrica*
 Sudan
 Suriname
-Svezia* **
 
+23 giugno
+8 marzo
+21 luglio
 10 giugno
 28 aprile
 18 marzo
@@ -1620,6 +1636,9 @@ Svezia* **
 20 maggio
 20 maggio
 
+2010
+1977
+2008 A
 1992 A
 1978
 1977
@@ -1636,6 +1655,9 @@ Svezia* **
 1976
 1976
 
+23 settembre
+8 giugno
+21 ottobre
 10 settembre
 28 luglio
 18 giugno
@@ -1652,6 +1674,9 @@ Svezia* **
 20 agosto
 20 agosto
 
+2010
+1977
+2008
 1992
 1978
 1977
@@ -1698,7 +1723,6 @@ Svezia* **
 10 dicembre
 18 marzo
 28 dicembre
-6 dicembre
 
 1976
 1981 A
@@ -1722,7 +1746,6 @@ Svezia* **
 1998
 1986 A
 1976 A
-1971
 
 20 agosto
 8 agosto
@@ -1746,7 +1769,6 @@ Svezia* **
 10 marzo
 18 giugno
 28 marzo
-23 marzo
 
 1976
 1981
@@ -1770,8 +1792,6 @@ Svezia* **
 1999
 1986
 1977
-1976
-
 23
 
 0.103.2
@@ -1785,7 +1805,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Svizzera*
+Svezia* **
+Svizzera* **
 Swaziland
 Tagikistan
 Tanzania
@@ -1799,7 +1820,7 @@ Turkmenistan
 Ucraina*
 Uganda
 Ungheria* **
-Uruguay
+Uruguay**
 Uzbekistan
 Vanuatu
 Venezuela*
@@ -1808,6 +1829,7 @@ Yemen*
 Zambia
 Zimbabwe*
 
+6 dicembre
 18 giugno
 26 marzo
 4 gennaio
@@ -1836,6 +1858,7 @@ Zimbabwe*
 
 Entrata in vigore
 
+1971
 1992 A
 2004 A
 1999 A
@@ -1859,6 +1882,7 @@ Entrata in vigore
 1984 A
 1991 A
 
+23 marzo
 18 settembre
 26 giugno
 4 aprile
@@ -1882,6 +1906,7 @@ Entrata in vigore
 10 luglio
 13 agosto
 
+1976
 1992
 2004
 1999
@@ -1907,11 +1932,11 @@ Entrata in vigore
 
 Riserve e dichiarazioni.
 Obiezioni.
-Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU, eccetto quelle della
-Svizzera.
-Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
-delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
+Le obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere
+consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/
+oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
 
 Dichiarazioni in merito al riconoscimento della competenza
 del Comitato dei diritti dell’uomo in virtù dell’articolo 41
