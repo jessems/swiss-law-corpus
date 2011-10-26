@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Internationaler Pakt vom 16. Dezember 1966 über bürgerliche und politische Rechte"
 lang: "de"
-version: "2010-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20100416/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20100416-de-pdf-a.pdf"
+version: "2011-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20111027/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20111027-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Dezember 19912
 Schweizerische Beitrittsurkunde hinterlegt am 18. Juni 1992
 In Kraft getreten für die Schweiz am 18. September 1992
 
-(Stand am 16. April 2010)
+(Stand am 27. Oktober 2011)
 
 Die Vertragsstaaten dieses Paktes,
 in der Erwägung, dass nach den in der Charta der Vereinten Nationen3 verkündeten
@@ -856,7 +856,7 @@ bezeichneten Staaten beglaubigte Abschriften dieses Paktes.
 
 Menschenrechte und Grundfreiheiten
 
-Geltungsbereich am 11. Dezember 20096
+Geltungsbereich am 27. Oktober 20116
 Vertragsstaaten
 
 Ratifikation
@@ -901,8 +901,6 @@ Côte d’Ivoire
 Dänemark* **
 Deutschland* **
 Dominica
-Dominikanische Republik
-Dschibuti
 
 24. Januar
 1983 B
@@ -1006,9 +1004,6 @@ Dschibuti
 17. Dezember 1973
 17. Juni
 1993 B
-4. Januar
-1978 B
-5. November 2002 B
 
 1. Juli
 1997
@@ -1022,17 +1017,15 @@ Dschibuti
 23. März
 1976
 17. September 1993
-4. April
-1978
-5. Februar
-2003
 
 6
 
 20
 
+AS 1993 770 3103, 1996 717, 2003 4079, 2004 1375, 2005 2615, 2007 415 3837,
+2008 645, 2009 7097, 2010 2987 und 2011 6527.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 0.103.2
 
@@ -1046,6 +1039,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dominikanische Republik
+Dschibuti
 Ecuador*
 El Salvador
 Eritrea
@@ -1060,6 +1055,7 @@ Grenada
 Griechenland**
 Guatemala
 Guinea*
+Guinea-Bissau
 Guyana*
 Haiti
 Honduras
@@ -1087,9 +1083,10 @@ Kongo (Brazzaville)*
 Kongo (Kinshasa)
 Korea (Nord)
 Korea (Süd-)*
-Kroatien*
-Kuwait*
 
+4. Januar
+1978 B
+5. November 2002 B
 6. März
 1969
 30. November 1979
@@ -1114,6 +1111,7 @@ Kuwait*
 1992 B
 24. Januar
 1978
+1. November 2010
 15. Februar
 1977
 6. Februar
@@ -1164,11 +1162,11 @@ Kuwait*
 14. September 1981 B
 10. April
 1990 B
-12. Oktober
-1992 N
-21. Mai
-1996 B
 
+4. April
+1978
+5. Februar
+2003
 23. März
 1976
 29. Februar
@@ -1195,6 +1193,8 @@ Kuwait*
 1992
 24. April
 1978
+1. Februar
+2011
 15. Mai
 1977
 6. Mai
@@ -1242,11 +1242,6 @@ Kuwait*
 14. Dezember 1981
 10. Juli
 1990
-8. Oktober
-1991
-21. August
-1996
-
 21
 
 0.103.2
@@ -1261,6 +1256,8 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kroatien*
+Kuwait*
 Laos*
 Lesotho
 Lettland**
@@ -1279,7 +1276,7 @@ Marokko
 Mauretanien*
 Mauritius
 Mazedonien
-Mexiko* **
+Mexiko*
 Moldau
 Monaco*
 Mongolei*
@@ -1291,20 +1288,23 @@ Neuseeland*
 Nicaragua
 Niederlande* **
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Norwegen* **
 Österreich* **
+Pakistan* **
 Panama
 Papua-Neuguinea
 Paraguay
-Peru*
-Philippinen*
-Polen* **
-Portugal* **
-Ruanda
 
+12. Oktober
+1992 N
+21. Mai
+1996 B
 25. September 2009
 9. September 1992 B
 14. April
@@ -1348,31 +1348,13 @@ Ruanda
 12. März
 1980 B
 11. Dezember 1978
-30. Dezember 1985
 11. Dezember 1978
-7. März
-1986 B
-29. Juli
-1993 B
-13. September 1972 B
-10. September 1978
-8. März
-1977
-21. Juli
-2008 B
-10. Juni
-1992 B
-28. April
-1978
-23. Oktober
-1986
-18. März
-1977
-15. Juni
-1978
-16. April
-1975 B
+11. Dezember 1978
 
+8. Oktober
+1991
+21. August
+1996
 25. Dezember 2009
 9. Dezember 1992
 14. Juli
@@ -1423,8 +1405,30 @@ Ruanda
 1980
 11. März
 1979
-1. Januar
-1986
+11. März
+1979
+11. März
+1979
+
+11. Dezember 1978
+11. Dezember 1978
+7. März
+1986 B
+29. Juli
+1993 B
+13. September 1972 B
+10. September 1978
+23. Juni
+2010
+8. März
+1977
+21. Juli
+2008 B
+10. Juni
+1992 B
+
+11. März
+1979
 11. März
 1979
 7. Juni
@@ -1434,20 +1438,12 @@ Ruanda
 23. März
 1976
 10. Dezember 1978
+23. September 2010
 8. Juni
 1977
 21. Oktober
 2008
 10. September 1992
-28. Juli
-1978
-23. Januar
-1987
-18. Juni
-1977
-15. September 1978
-23. März
-1976
 
 22
 
@@ -1463,14 +1459,18 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Peru*
+Philippinen*
+Polen* **
+Portugal* **
+Ruanda
 Rumänien*
 Russland*
-St. Vincent und die Grenadinen
 Sambia
 Samoa*
 San Marino
 Schweden* **
-Schweiz*
+Schweiz* **
 Senegal*
 Serbien
 Seychellen
@@ -1481,6 +1481,7 @@ Slowenien*
 Somalia
 Spanien* **
 Sri Lanka*
+St. Vincent und die Grenadinen
 Südafrika*
 Sudan
 Suriname
@@ -1500,16 +1501,22 @@ Türkei*
 Uganda
 Ukraine*
 Ungarn* **
-Uruguay
+Uruguay**
 Usbekistan
-Vanuatu
-Venezuela*
-Vereinigte Staaten*
 
+28. April
+1978
+23. Oktober
+1986
+18. März
+1977
+15. Juni
+1978
+16. April
+1975 B
 9. Dezember 1974
 16. Oktober
 1973
-9. November 1981 B
 10. April
 1984 B
 15. Februar
@@ -1539,6 +1546,7 @@ Vereinigte Staaten*
 1977
 11. Juni
 1980 B
+9. November 1981 B
 10. Dezember 1998
 18. März
 1986 B
@@ -1574,18 +1582,20 @@ Vereinigte Staaten*
 1. April
 1970
 28. September 1995 B
-21. November 2008
-10. Mai
-1978
-8. Juni
-1992
 
+28. Juli
+1978
+23. Januar
+1987
+18. Juni
+1977
+15. September 1978
 23. März
 1976
 23. März
 1976
-9. Februar
-1982
+23. März
+1976
 10. Juli
 1984
 15. Mai
@@ -1613,6 +1623,8 @@ Vereinigte Staaten*
 27. Juli
 1977
 11. September 1980
+9. Februar
+1982
 10. März
 1999
 18. Juni
@@ -1649,12 +1661,6 @@ Vereinigte Staaten*
 23. März
 1976
 28. Dezember 1995
-21. Februar
-2009
-10. August
-1978
-8. September 1992
-
 23
 
 0.103.2
@@ -1667,6 +1673,11 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Vanuatu
+Venezuela*
+Vereinigte Staaten* **
 Vereinigtes Königreich* **
 Bermudas
 Britische Jungferninseln
@@ -1687,62 +1698,66 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern**
 
+21. November 2008
+10. Mai
+1978
+8. Juni
+1992
 20. Mai
+1976
 20. Mai
+1976
 20. Mai
+1976
 20. Mai
+1976
 20. Mai
+1976
 20. Mai
+1976
 20. Mai
+1976
 20. Mai
+1976
 20. Mai
+1976
 20. Mai
-
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-20. August
-
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
-1976
 1976
 
+21. Februar
+2009
+10. August
+1978
+8. September 1992
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+20. August
+1976
+
 20. Mai
 
-1976
-
 20. August
-
-1976
 
 *
 **
 
-Inkrafttreten
+1976
 
 20. Mai
 1976
@@ -1753,6 +1768,8 @@ Inkrafttreten
 1981 B
 2. April
 1969
+
+1976
 
 20. August
 1976
@@ -1766,10 +1783,9 @@ Inkrafttreten
 
 Vorbehalte und Erklärungen.
 Einwendungen.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 Erklärung betreffend Anerkennung der Zuständigkeit
 des Ausschusses für Menschenrechte auf Grund des Artikels 41
