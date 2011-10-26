@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2011-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20110923/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20110923-de-pdf-a.pdf"
+version: "2011-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20111027/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20111027-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.149.82
 
-vom 30. März 2011 (Stand am 23. September 2011)
+vom 30. März 2011 (Stand am 27. Oktober 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -78,30 +78,59 @@ vorübergehende Ausfuhr von Schutzkleidung, einschliesslich kugelsicherer
 Westen und Helme, zur persönlichen Verwendung durch das Personal der Vereinten
 Nationen, der Europäischen Union oder des Bundes, durch Medienvertreter sowie
 durch humanitäres Personal ist von den Verboten der Absätze 1–3 ausgenommen.
-Art. 2
+Art. 22
 
 Sperrung von Geldern und wirtschaftlichen Ressourcen
 
-1 Gelder und wirtschaftliche Ressourcen, die sich im Eigentum oder unter der Kon-
+1 Gesperrt sind Gelder und wirtschaftliche Ressourcen im Eigentum oder unter der
 
-trolle der natürlichen Personen, Unternehmen und Organisationen nach den Anhängen 2 und 3 befinden, sind gesperrt.
-2 Es ist verboten, den von der Sperrung betroffenen natürlichen Personen, Unter-
+Kontrolle:
+a.
 
-nehmen und Organisationen Gelder zu überweisen oder Gelder und wirtschaftliche
+der natürlichen Personen nach Anhang 2 Teil A und Anhang 3 Teil A;
+
+b.
+
+der Unternehmen und Organisationen nach Anhang 2 Teil B, sofern die Gelder und wirtschaftlichen Ressourcen vor dem 17. September 2011 gesperrt
+worden sind;
+
+c.
+
+der Unternehmen und Organisationen nach Anhang 3 Teil B.
+
+2 Es ist verboten, den natürlichen Personen, Unternehmen und Organisationen nach
+
+Absatz 1 Buchstaben a und c Gelder zu überweisen oder Gelder und wirtschaftliche
 Ressourcen sonst wie direkt oder indirekt zur Verfügung zu stellen.
 3 In Ausnahmefällen kann das SECO nach Rücksprache mit den zuständigen Stellen
 
-des EDA und des Eidgenössischen Finanzdepartements (EFD) sowie, soweit anwendbar, nach Meldung an das zuständige Komitee des UNO-Sicherheitsrates und
-in Übereinstimmung mit den Beschlüssen dieses Komitees, Zahlungen aus gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe gesperrter wirtschaftlicher Ressourcen bewilligen zur:
+des EDA und des Eidgenössischen Finanzdepartements (EFD) sowie, soweit
+anwendbar, nach Meldung an das zuständige Komitee des UNO-Sicherheitsrates
+und in Übereinstimmung mit den Beschlüssen dieses Komitees, Zahlungen aus
+gesperrten Konten, Übertragungen gesperrter Vermögenswerte sowie die Freigabe
+gesperrter wirtschaftlicher Ressourcen bewilligen zur:
 a.
 
 Vermeidung von Härtefällen;
 
 b.
 
-Erfüllung bestehender Verträge; oder
+Erfüllung bestehender Verträge;
 
 c.
+
+Erfüllung von Forderungen, die Gegenstand einer bestehenden Entscheidung
+eines Gerichts, einer Verwaltungsstelle oder eines Schiedsgerichts sind;
+
+d.
+
+Deckung humanitärer Bedürfnisse;
+
+e.
+
+Finanzierung von Massnahmen zur Unterstützung des wirtschaftlichen Wiederaufbaus; oder
+
+f
 
 Wahrung schweizerischer Interessen.
 
@@ -110,20 +139,26 @@ Art. 3
 Begriffsbestimmungen
 
 In dieser Verordnung bedeuten:
+a.
 
 2
 
-a.
+2
 
 Gelder: finanzielle Vermögenswerte, einschliesslich Bargeld, Schecks,
 Geldforderungen, Wechsel, Geldanweisungen oder anderer Zahlungsmittel,
 Guthaben, Schulden und Schuldenverpflichtungen, Wertpapieren und
 Schuldtiteln, Wertpapierzertifikaten, Obligationen, Schuldscheinen, Optionsscheinen, Pfandbriefen, Derivaten; Zinserträge, Dividenden oder andere
 Einkünfte oder Wertzuwächse aus Vermögenswerten; Kredite, Rechte auf
+Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011 (AS 2011 4857).
+
+Massnahmen gegenüber Libyen
+
+946.231.149.82
+
 Verrechnung, Bürgschaften, Vertragserfüllungsgarantien oder andere finanzielle Zusagen; Akkreditive, Konnossemente, Sicherungsübereignungen,
 Dokumente zur Verbriefung von Anteilen an Fondsvermögen oder anderen
 Finanzressourcen und jedes andere Finanzierungsinstrument für Exporte;
-
 b.
 
 Sperrung von Geldern: die Verhinderung jeder Handlung, welche die Verwaltung oder die Nutzung der Gelder ermöglicht, mit Ausnahme von normalen Verwaltungshandlungen von Finanzinstituten;
@@ -134,18 +169,15 @@ wirtschaftliche Ressourcen: Vermögenswerte jeder Art, unabhängig davon,
 ob sie materiell oder immateriell, beweglich oder unbeweglich sind, insbesondere Immobilien und Luxusgüter, mit Ausnahme von Geldern nach
 Buchstabe a;
 
-Massnahmen gegenüber Libyen
-
 d.
-
-Art. 4
-
-946.231.149.82
 
 Sperrung wirtschaftlicher Ressourcen: die Verhinderung der Verwendung
 von wirtschaftlichen Ressourcen zum Erwerb von Geldern, Waren oder
 Dienstleistungen, einschliesslich des Verkaufs, des Vermietens oder des
 Verpfändens solcher Ressourcen.
+
+Art. 4
+
 Ein- und Durchreiseverbot
 
 1 Die Einreise in die Schweiz oder die Durchreise durch die Schweiz ist den in den
@@ -169,40 +201,18 @@ c.
 
 zur Wahrung schweizerischer Interessen.
 
-Art. 5
-
-Massnahmen betreffend Luftverkehr
-
-1 Der schweizerische Luftraum ist gesperrt für Luftfahrzeuge, die:
-
-a.
-
-im libyschen Luftfahrzeugregister eingetragen sind; oder
-
-b.
-
-sich im Eigentum befinden oder betrieben werden von:
-1. natürlichen Personen libyscher Staatsangehörigkeit,
-2. juristischen Personen mit Sitz in Libyen.
-
-2 Das
-
-Bundesamt für Zivilluftfahrt (BAZL) kann in Übereinstimmung mit den
-Beschlüssen des zuständigen Komitees des UNO-Sicherheitsrates Ausnahmen
-gewähren.
-
-3 Es kann Notlandungen erlauben.
-
+Art. 53
 Art. 6
 
 Verbot der Erfüllung bestimmter Forderungen
 
 Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen und
 Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung durch Massnahmen nach dieser Verordnung oder
-nach der Verordnung vom 21. Februar 20112 über Massnahmen gegen gewisse
+nach der Verordnung vom 21. Februar 20114 über Massnahmen gegen gewisse
 Personen aus Libyen direkt oder indirekt verhindert oder beeinträchtigt wurde:
 
-2
+3
+4
 
 a.
 
@@ -211,6 +221,9 @@ der Regierung Libyens;
 b.
 
 natürlicher Personen, Unternehmen und Organisationen in Libyen;
+
+Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011
+(AS 2011 4857).
 
 [AS 2011 869 961 1195]
 
@@ -233,7 +246,7 @@ Kontrolle und Vollzug
 
 und 6.
 2 Das BFM überwacht den Vollzug des Ein- und Durchreiseverbots nach Artikel 4.
-3 Das BAZL überwacht die Massnahmen betreffend Luftverkehr nach Artikel 5.
+3 ... 5
 4 Die Kontrolle an der Grenze obliegt der Eidgenössischen Zollverwaltung.
 5 Die zuständigen Behörden ergreifen auf Anweisung des SECO die für die Sper-
 
@@ -254,7 +267,7 @@ Art. 9
 
 Strafbestimmungen
 
-1 Wer gegen Artikel 1, 2, 4, 5 oder 6 verstösst, wird nach Artikel 9 EmbG bestraft.
+1 Wer gegen Artikel 1, 2, 4 oder 6 verstösst, wird nach Artikel 9 EmbG bestraft.6
 2 Wer gegen Artikel 8 verstösst, wird nach Artikel 10 EmbG bestraft.
 3 Verstösse nach den Artikeln 9 und 10 EmbG werden vom SECO verfolgt und
 
@@ -265,12 +278,17 @@ Art. 10
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 21. Februar 20113 über Massnahmen gegen gewisse Personen
+Die Verordnung vom 21. Februar 20117 über Massnahmen gegen gewisse Personen
 aus Libyen wird aufgehoben.
-
-3
+5
+6
+7
 
 4
+
+Aufgehoben durch Ziff. I der V vom 26. Okt. 2011, mit Wirkung seit 27. Okt. 2011
+(AS 2011 4857).
+Fassung gemäss Ziff. I der V vom 26. Okt. 2011, in Kraft seit 27. Okt. 2011 (AS 2011 4857).
 
 [AS 2011 869 961 1195]
 
@@ -282,7 +300,7 @@ Art. 11
 
 Übergangsbestimmung
 
-Wer in Befolgung von Artikel 4 der Verordnung vom 21. Februar 20114 über Massnahmen gegen gewisse Personen aus Libyen der Direktion für Völkerrecht des EDA
+Wer in Befolgung von Artikel 4 der Verordnung vom 21. Februar 20118 über Massnahmen gegen gewisse Personen aus Libyen der Direktion für Völkerrecht des EDA
 eine Meldung erstattet hat, muss dem SECO dieselben Gelder oder wirtschaftlichen
 Ressourcen nicht nach Artikel 8 dieser Verordnung melden.
 Art. 12
@@ -291,7 +309,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 31. März 2011 in Kraft.
 
-4
+8
 
 AS 2011 869
 
@@ -307,8 +325,8 @@ Anhang 1
 Güter, die zur internen Repression verwendet werden können
 1
 
-Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 19985 (KMV) und nicht von Anhang 3 der
-Güterkontrollverordnung vom 25. Juni 19976 (GKV) erfasst werden.
+Bomben und Granaten, die nicht von Anhang 1 der Kriegsmaterialverordnung vom 25. Februar 19989 (KMV) und nicht von Anhang 3 der
+Güterkontrollverordnung vom 25. Juni 199710 (GKV) erfasst werden.
 
 2
 
@@ -352,8 +370,8 @@ a. Amatol;
 b. Nitrocellulose (mit mehr als 12,5 % Stickstoff)
 c. Nitroglykol;
 
-5
-6
+9
+10
 
 6
 
@@ -476,7 +494,7 @@ in dieser Liste aufgeführten Güter.
 
 Massnahmen gegenüber Libyen
 
-Anhang 27
+Anhang 211
 (Art. 2 Abs. 1)
 
 Natürliche Personen, Unternehmen und
@@ -491,8 +509,6 @@ Name
 2.
 
 3.
-
-7
 
 Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
 
@@ -511,6 +527,24 @@ GADDAFI, Khamis Geburtsjahr: 1978
 Moammar
 Geburtsort: Tripolis,
 Libyen
+
+Funktion bzw. Gründe
+
+Tochter von Moammar GADDAFI.
+Eng mit dem Regime verbunden.
+Sohn von Moammar GADDAFI.
+Eng mit dem Regime verbunden.
+
+Sohn von Moammar GADDAFI.
+Eng mit dem Regime verbunden.
+Kommandiert Militäreinheiten, die
+an der Niederschlagung von
+Demonstrationen beteiligt sind.
+Revolutionsführer, Oberkommandierender der Streitkräfte. Verantwortlich für die Anordnung der
+Niederschlagung von Demonstrationen und für Menschenrechtsverletzungen.
+Nationaler Sicherheitsberater. Sohn
+von Moammar GADDAFI. Eng
+mit dem Regime verbunden.
 
 4.
 
@@ -550,26 +584,14 @@ Umar
 JABIR, Abu Bakr
 Yunis
 
+11
+
+Fassung gemäss Ziff. I der V des EVD vom 21. Sept. 2011, in Kraft seit 23. Sept. 2011
+(AS 2011 4473).
+
 Geburtsjahr: 1952
 Geburtsort: Jalo, Libyen
 
-Funktion bzw. Gründe
-
-Tochter von Moammar GADDAFI.
-Eng mit dem Regime verbunden.
-Sohn von Moammar GADDAFI.
-Eng mit dem Regime verbunden.
-
-Sohn von Moammar GADDAFI.
-Eng mit dem Regime verbunden.
-Kommandiert Militäreinheiten, die
-an der Niederschlagung von
-Demonstrationen beteiligt sind.
-Revolutionsführer, Oberkommandierender der Streitkräfte. Verantwortlich für die Anordnung der
-Niederschlagung von Demonstrationen und für Menschenrechtsverletzungen.
-Nationaler Sicherheitsberater. Sohn
-von Moammar GADDAFI. Eng
-mit dem Regime verbunden.
 Direktor, Gaddafi-Stiftung. Sohn
 von Moammar GADDAFI. Eng
 mit dem Regime verbunden.
@@ -582,9 +604,6 @@ Agentur für äussere Sicherheit.
 Generalmajor
 Verteidigungsminister. Gesamtverantwortung für das Vorgehen der
 Streitkräfte.
-
-Fassung gemäss Ziff. I der V des EVD vom 21. Sept. 2011, in Kraft seit 23. Sept. 2011
-(AS 2011 4473).
 
 9
 
@@ -733,7 +752,7 @@ ist eine potenzielle Finanzierungsquelle für sein Regime.
 
 Aussenhandel
 
-Anhang 38
+Anhang 312
 (Art. 2 Abs. 1)
 
 Natürliche Personen, Unternehmen und
@@ -804,14 +823,14 @@ Verantwortlich für die Sicherheit
 des Regimes. Bereits in der Vergangenheit verantwortlich für
 Gewalt gegen Dissidenten.
 
-8
+12
+
+Fassung gemäss Ziff. I der V des EVD vom 21. Sept. 2011, in Kraft seit 23. Sept. 2011
+(AS 2011 4473).
 
 12
 
 Funktion bzw. Gründe
-
-Fassung gemäss Ziff. I der V des EVD vom 21. Sept. 2011, in Kraft seit 23. Sept. 2011
-(AS 2011 4473).
 
 946.231.149.82
 
@@ -1537,7 +1556,7 @@ Söldnern beteiligt.
 
 Massnahmen gegenüber Libyen
 
-Anhang 59
+Anhang 513
 (Art. 4)
 
 Natürliche Personen, gegen die sich die Massnahmen nach
@@ -1545,9 +1564,9 @@ Artikel 4 richten
 Name
 (und ggf. Aliasname)
 
-9
-
 Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
+
+Funktion bzw. Gründe
 
 1.
 
@@ -1599,11 +1618,14 @@ Libyen
 Geburtsjahr: 1946
 Geburtsort: Traghen
 
+13
+
+Fassung gemäss Ziff. I der V des EVD vom 22. Juni 2011, in Kraft seit 24. Juni 2011
+(AS 2011 3163).
+
 Geburtsjahr: 1952
 Geburtsort: Tripolis,
 Libyen
-
-Funktion bzw. Gründe
 
 Oberst
 Dritter Befehlshaber der Streitkräfte. Wichtige Rolle im Militärgeheimdienst.
@@ -1630,9 +1652,6 @@ Ehefrau von Moammar GADDAFI.
 Eng mit dem Regime verbunden.
 Chef des Kabinetts des Revolutionsführers. Eng mit dem Regime
 verbunden.
-
-Fassung gemäss Ziff. I der V des EVD vom 22. Juni 2011, in Kraft seit 24. Juni 2011
-(AS 2011 3163).
 
 21
 

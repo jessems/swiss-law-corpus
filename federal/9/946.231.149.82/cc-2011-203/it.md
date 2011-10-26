@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2011-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20110923/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20110923-it-pdf-a.pdf"
+version: "2011-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20111027/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20111027-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordinanza
 che istituisce provvedimenti nei confronti della Libia
-del 30 marzo 2011 (Stato 23 settembre 2011)
+del 30 marzo 2011 (Stato 27 ottobre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -75,16 +75,29 @@ Commercio con l’estero
 iettile e i caschi, destinati ad un uso individuale da parte del personale delle Nazioni
 Unite, dell’Unione europea o della Confederazione, dei rappresentanti dei media e
 del personale umanitario è esclusa dai divieti di cui ai capoversi 1–3.
-Art. 2
+Art. 22
 
 Blocco degli averi e delle risorse economiche
 
-1 Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo delle
+1 Sono bloccati gli averi e le risorse economiche di proprietà o sotto il controllo:
 
-persone fisiche, delle imprese e delle organizzazioni menzionate negli allegati 2 e 3.
-2 È vietato trasferire averi alle persone fisiche, alle imprese e alle organizzazioni che
+a.
 
-sottostanno al blocco, oppure mettere a loro disposizione, direttamente o indirettamente, averi e risorse economiche.
+delle persone fisiche menzionate nell’allegato 2 parte A e nell’allegato 3
+parte A;
+
+b.
+
+delle imprese e delle organizzazioni menzionate nell’allegato 2 parte B, purché gli averi e le risorse economiche siano state bloccate prima del
+17 settembre 2011;
+
+c.
+
+delle imprese e delle organizzazioni menzionate nell’allegato 3 parte B.
+
+2 È vietato trasferire averi alle persone fisiche, alle imprese e alle organizzazioni
+
+menzionate nel capoverso 1 lettere a e c, oppure mettere a loro disposizione, direttamente o indirettamente, averi e risorse economiche.
 3 D’intesa con gli uffici competenti del DFAE e del Dipartimento federale delle
 
 finanze (DFF), nonché, se del caso, previa notificazione al competente Comitato del
@@ -98,9 +111,21 @@ prevenire casi di rigore;
 
 b.
 
-rispettare contratti esistenti; oppure
+rispettare contratti esistenti;
 
 c.
+
+rispettare crediti ogetto di una sentenza giudiziaria, amministrativa o arbitrale;
+
+d.
+
+soddisfare bisogni umanitari;
+
+e.
+
+finanziare misure di sostegno alla ricostruzione economica; oppure
+
+f.
 
 tutelare interessi svizzeri.
 
@@ -109,16 +134,23 @@ Art. 3
 Definizioni
 
 Nella presente ordinanza s’intende per:
+a.
 
 2
 
-a.
+2
 
 averi: valori patrimoniali, compresi denaro contante, assegni, crediti monetari, cambiali, ordini o altri strumenti di pagamento, depositi, debiti e riconoscimenti di debito, cartevalori e titoli di debito, certificati azionari, obbligazioni, titoli di credito, opzioni, obbligazioni fondiarie, derivati; interessi,
 dividendi o altri redditi o plusvalori generati da valori patrimoniali; crediti,
 diritti a compensazione, garanzie, fideiussioni o altri impegni finanziari;
-accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
+Nuovo testo giusta il n. I dell'O del 26 ott. 2011, in vigore dal 27 ott. 2011
+(RU 2011 4857).
 
+Provvedimenti nei confronti della Libia
+
+946.231.149.82
+
+accrediti, polizze di carico, contratti di assicurazione, documenti di titolarizzazione di quote di fondi o altre risorse finanziarie e qualsiasi altro strumento di finanziamento delle esportazioni;
 b.
 
 blocco degli averi: l’impedimento di ogni atto che permetta la gestione o
@@ -137,11 +169,7 @@ blocco delle risorse economiche: l’impedimento dell’impiego di tali risorse
 per acquisire averi, merci o servizi, comprese la vendita, la locazione o la
 costituzione in pegno delle risorse medesime.
 
-Provvedimenti nei confronti della Libia
-
 Art. 4
-
-946.231.149.82
 
 Divieto di entrata e di transito
 
@@ -166,38 +194,18 @@ c.
 
 se la tutela di interessi svizzeri lo esige.
 
-Art. 5
-
-Provvedimenti concernenti il traffico aereo
-
-1 Lo spazio aereo svizzero è chiuso agli aeromobili che:
-
-a.
-
-sono iscritti nella matricola libica degli aeromobili; oppure
-
-b.
-
-sono di proprietà di o sono gestiti da:
-1. persone fisiche che hanno la cittadinanza libica,
-2. persone giuridiche con sede in Libia.
-
-2 L’Ufficio federale dell’aviazione civile (UFAC) può concedere deroghe in con-
-
-formità delle decisioni del competente Comitato del Consiglio di sicurezza
-dell’ONU.
-3 Esso può autorizzare atterraggi di emergenza.
-
+Art. 53
 Art. 6
 
 Divieto di soddisfare determinati crediti
 
 È vietato soddisfare crediti delle seguenti persone fisiche, imprese e organizzazioni
 se vi è correlazione tra tali crediti e un contratto o un’attività la cui esecuzione viene
-direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza o dall’ordinanza del 21 febbraio 20112 che istituisce provvedimenti nei
+direttamente o indirettamente impedita od ostacolata da misure previste dalla presente ordinanza o dall’ordinanza del 21 febbraio 20114 che istituisce provvedimenti nei
 confronti di talune persone originarie della Libia:
 
-2
+3
+4
 
 a.
 
@@ -212,6 +220,7 @@ c.
 persone fisiche, imprese e organizzazioni che operano su incarico o a favore
 di persone, imprese e organizzazioni di cui alle lettere a e b.
 
+Abrogato dal n. I dell'O del 26 ott. 2011, con effetto dal 27 ott. 2011 (RU 2011 4857).
 [RU 2011 869 961 1195]
 
 3
@@ -229,9 +238,7 @@ Controllo ed esecuzione
 2 L’UFM sorveglia l’esecuzione del divieto di entrata e di transito di cui all’arti-
 
 colo 4.
-3 L’UFAC sorveglia i provvedimenti concernenti il traffico aereo di cui all’arti-
-
-colo 5.
+3 ... 5
 4 Il
 
 controllo al confine è di competenza dell’Amministrazione federale delle
@@ -256,9 +263,9 @@ Art. 9
 
 Disposizioni penali
 
-1 Chiunque viola gli articoli 1, 2, 4, 5 o 6 della presente ordinanza è punito confor-
+1 Chiunque viola gli articoli 1, 2, 4 o 6 della presente ordinanza è punito conforme-
 
-memente all’articolo 9 LEmb.
+mente all’articolo 9 LEmb.6
 2 Chiunque
 
 viola l’articolo 8 della presente ordinanza è punito conformemente
@@ -273,13 +280,17 @@ Art. 10
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 21 febbraio 20113 che istituisce provvedimenti nei confronti di
+L’ordinanza del 21 febbraio 20117 che istituisce provvedimenti nei confronti di
 talune persone originarie della Libia è abrogata.
-
-3
+5
+6
+7
 
 4
 
+Abrogato dal n. I dell'O del 26 ott. 2011, con effetto dal 27 ott. 2011 (RU 2011 4857).
+Nuovo testo giusta il n. I dell'O del 26 ott. 2011, in vigore dal 27 ott. 2011
+(RU 2011 4857).
 [RU 2011 869 961 1195]
 
 Provvedimenti nei confronti della Libia
@@ -290,7 +301,7 @@ Art. 11
 
 Disposizione transitoria
 
-Chiunque, in osservanza dell’articolo 4 dell’ordinanza del 21 febbraio 20114 che
+Chiunque, in osservanza dell’articolo 4 dell’ordinanza del 21 febbraio 20118 che
 istituisce provvedimenti nei confronti di talune persone originarie della Libia ha
 inviato una dichiarazione alla Direzione del diritto internazionale pubblico del
 DFAE, non deve dichiarare alla SECO gli stessi averi o le stesse risorse economiche
@@ -301,7 +312,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 31 marzo 2011.
 
-4
+8
 
 RU 2011 869
 
@@ -318,7 +329,7 @@ Beni che possono essere utilizzati per la repressione interna
 1
 
 Bombe e bombe a mano non menzionate nell’allegato 1 dell’ordinanza del
-25 febbraio 19985 sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 25 giugno 19976 sul controllo dei beni a duplice impiego (OBDI).
+25 febbraio 19989 sul materiale bellico (OMB) e nell’allegato 3 dell’ordinanza del 25 giugno 199710 sul controllo dei beni a duplice impiego (OBDI).
 
 2
 
@@ -361,8 +372,8 @@ d. tetranitrato di pentaeritrite (PETN);
 e. cloruro di picrile;
 f. 2,4,6 trinitrotoluene (TNT).
 
-5
-6
+9
+10
 
 RS 514.511
 RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente sito Internet:
@@ -481,15 +492,12 @@ degli articoli di cui al presente elenco.
 
 Provvedimenti nei confronti della Libia
 
-Allegato 27
+Allegato 211
 (art. 2 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni alle quali si applicano i
 provvedimenti di cui all’articolo 2
 A. Persone fisiche
-
-7
-
 Nome (ed eventuali
 pseudonimi)
 
@@ -568,6 +576,11 @@ Umar
 JABIR, Abu Bakr
 Yunis
 
+11
+
+Nuovo testo giusta il n. I dell'O del DFE del 21 set. 2011, in vigore dal 23 set. 2011
+(RU 2011 4473).
+
 Anno di nascita: 1952
 Luogo di nascita: Jalo,
 Libia
@@ -599,9 +612,6 @@ intelligence esterna.
 Maggiore generale
 Ministro della difesa. Responsabile
 di tutte le azioni delle forze armate.
-
-Nuovo testo giusta il n. I dell'O del DFE del 21 set. 2011, in vigore dal 23 set. 2011
-(RU 2011 4473).
 
 9
 
@@ -764,7 +774,7 @@ del suo regime.
 
 Commercio con l’estero
 
-Allegato 38
+Allegato 312
 (art. 2 cpv. 1)
 
 Persone fisiche, imprese e organizzazioni alle quali
@@ -807,37 +817,6 @@ Libia
 Luogo di nascita: Sirte,
 Libia
 
-6.
-
-AL-BAGHDADI,
-Dr. Abdulqader
-Mohammed
-
-Data di nascita: 1.7.1950
-Passaporto n.: B010574
-
-7.
-
-DIBRI, Abdulqader
-Yusef
-
-Anno di nascita: 1946
-Luogo di nascita: Houn,
-Libia
-
-8.
-
-QADHAF
-AL-DAM, Ahmed
-Mohammed
-
-Anno di nascita: 1952
-Luogo di nascita: Egitto
-
-8
-
-12
-
 Funzione o motivi
 
 Colonnello
@@ -872,8 +851,39 @@ che svolga un ruolo chiave
 nell’Organizzazione per la sicurezza esterna. È stato coinvolto nella
 pianificazione delle operazioni
 
+6.
+
+AL-BAGHDADI,
+Dr. Abdulqader
+Mohammed
+
+Data di nascita: 1.7.1950
+Passaporto n.: B010574
+
+7.
+
+DIBRI, Abdulqader
+Yusef
+
+Anno di nascita: 1946
+Luogo di nascita: Houn,
+Libia
+
+8.
+
+QADHAF
+AL-DAM, Ahmed
+Mohammed
+
+Anno di nascita: 1952
+Luogo di nascita: Egitto
+
+12
+
 Nuovo testo giusta il n. I dell'O del DFE del 21 set. 2011, in vigore dal 23 set. 2011
 (RU 2011 4473).
+
+12
 
 946.231.149.82
 
@@ -1642,7 +1652,7 @@ nel reclutamento di mercenari.
 
 Commercio con l’estero
 
-Allegato 59
+Allegato 513
 (art. 4)
 
 Persone fisiche interessate dai provvedimenti di cui all’articolo 4
@@ -1683,6 +1693,36 @@ Libia
 Luogo di nascita: Sirte,
 Libia
 
+Funzione o motivi
+
+Colonnello
+N. 3 nella linea di comando delle
+forze armate. Ruolo significativo
+nell’Intelligence militare.
+Capo dell’antiterrorismo, Organizzazione per la sicurezza esterna.
+Membro di spicco del Comitato
+rivoluzionario. Stretto collaboratore di Muammar GHEDDAFI.
+Vicecapo dell’Organizzazione per
+la sicurezza esterna. Membro di
+spicco del regime. Cognato di
+Muammar GHEDDAFI.
+Vicedirettore, Intelligence militare.
+Membro di alto livello del regime.
+Capo del movimento dei comitati
+rivoluzionari. I comitati rivoluzionari sono coinvolti nelle violenze
+contro i dimostranti.
+Cugino di Muammar GHEDDAFI.
+Si ritiene che dal 1995 sia al
+comando di un battaglione d’élite
+dell’esercito incaricato della
+sicurezza personale di Gheddafi e
+che svolga un ruolo chiave
+nell’Organizzazione per la sicurezza esterna. È stato coinvolto
+nella pianificazione delle operazioni contro i dissidenti libici
+all’estero e ha partecipato direttamente ad attività terroristiche.
+Moglie di Muammar GHEDDAFI.
+Associazione stretta con il regime.
+
 6.
 
 QADHAF
@@ -1713,47 +1753,18 @@ Luogo di nascita: Traghen
 Anno di nascita: 1946
 Luogo di nascita: Genzur
 
-9
+13
+
+Nuovo testo giusta il n. I dell'O del DFE del 22 giu. 2011, in vigore dal 24 giu. 2011
+(RU 2011 3163).
 
 20
 
-Funzione o motivi
-
-Colonnello
-N. 3 nella linea di comando delle
-forze armate. Ruolo significativo
-nell’Intelligence militare.
-Capo dell’antiterrorismo, Organizzazione per la sicurezza esterna.
-Membro di spicco del Comitato
-rivoluzionario. Stretto collaboratore di Muammar GHEDDAFI.
-Vicecapo dell’Organizzazione per
-la sicurezza esterna. Membro di
-spicco del regime. Cognato di
-Muammar GHEDDAFI.
-Vicedirettore, Intelligence militare.
-Membro di alto livello del regime.
-Capo del movimento dei comitati
-rivoluzionari. I comitati rivoluzionari sono coinvolti nelle violenze
-contro i dimostranti.
-Cugino di Muammar GHEDDAFI.
-Si ritiene che dal 1995 sia al
-comando di un battaglione d’élite
-dell’esercito incaricato della
-sicurezza personale di Gheddafi e
-che svolga un ruolo chiave
-nell’Organizzazione per la sicurezza esterna. È stato coinvolto
-nella pianificazione delle operazioni contro i dissidenti libici
-all’estero e ha partecipato direttamente ad attività terroristiche.
-Moglie di Muammar GHEDDAFI.
-Associazione stretta con il regime.
 Capo del gabinetto del Leader.
 Associazione stretta con il regime.
 Generale. Direttore dell’Ufficio per
 la sicurezza interna. Associazione
 stretta con il regime.
-
-Nuovo testo giusta il n. I dell'O del DFE del 22 giu. 2011, in vigore dal 24 giu. 2011
-(RU 2011 3163).
 
 946.231.149.82
 
