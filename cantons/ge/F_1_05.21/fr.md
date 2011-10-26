@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.21"
 title: "Règlement relatif à la police de la sécurité internationale"
 lang: "fr"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/171722/fr"
+version: "2011-10-27"
+source: "https://www.lexfind.ch/tolv/171723/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31062"
 format: "pdf"
 ---
@@ -78,13 +78,12 @@ e) jouir d’une bonne réputation;
 f) être en bonne condition physique; (2)
 g) être au bénéfice d’un permis de conduire, catégorie B.
 2 Les candidats sont soumis à une visite médicale complète et à des examens destinés à contrôler leurs connaissances et leurs aptitudes.
-Art. 10 Promotions
-1 Les agents qui possèdent les aptitudes et obtiennent les qualifications requises sont promus :
+Art. 10(5) Promotions
+Les agents qui possèdent les aptitudes et obtiennent les qualifications requises sont promus :
 a) dès la sixième année : appointé;
 b) dès la douzième année : caporal;
-c) pour tous les grades supérieurs, le Conseil d’Etat statue en dernier ressort, compte tenu des compétences, qualités, états de service, ancienneté des candidats et en tenant
-compte des besoins du service.
-2 Les sous-officiers supérieurs et les officiers sont choisis parmi le personnel de la police de la sécurité internationale ayant suivi une formation adéquate, à partir du grade de caporal.
+c) pour tous les grades supérieurs, le Conseil d’Etat statue compte tenu des compétences, qualités, états de service, ancienneté des candidats et en tenant compte des besoins
+du service.
 
 Chapitre IV Dispositions finales et transitoires
 Art. 11 Clause abrogatoire
@@ -116,14 +115,17 @@ Entrée en vigueur
 31.10.2007
 18.05.2010
 01.06.2010
+19.10.2011
 
 28.02.2006
 01.11.2007
 18.05.2010
 01.06.2010
+27.10.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (7)
 2. n.t. : 5, 9/1f; a. : 2/h
 3. n.t. : rectification selon 7C/1, B 2 05 (7/3)
 4. a. : 7/2-3 (d. : 7/4 >> 7/2), 8
+5. n.t. : 10
