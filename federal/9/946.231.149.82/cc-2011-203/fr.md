@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye"
 lang: "fr"
-version: "2011-09-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20110923/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20110923-fr-pdf-a.pdf"
+version: "2011-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20111027/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20111027-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordonnance
 instituant des mesures à l’encontre de la Libye
-du 30 mars 2011 (Etat le 23 septembre 2011)
+du 30 mars 2011 (Etat le 27 octobre 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -73,18 +73,34 @@ Commerce extérieur
 raire de vêtements de protection, y compris les gilets et casques pare-balles, par le
 personnel des Nations Unies, de l’Union européenne ou de la Confédération, les
 représentants des médias et les agents humanitaires, pour leur usage personnel.
-Art. 2
+Art. 22
 
 Gel des avoirs et des ressources économiques
 
-1 Les avoirs et les ressources économiques appartenant à ou sous contrôle des per-
+1 Sont gelés les avoirs et les ressources économiques appartenant à ou sous contrôle:
 
-sonnes physiques, entreprises et entités citées aux annexes 2 et 3 sont gelés.
-2 Il est interdit de fournir des avoirs aux personnes physiques, entreprises et entités
+a.
 
-visées par le gel des avoirs ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.
-3 Le SECO peut, exceptionnellement, après avoir consulté les services compétents
+des personnes physiques citées aux annexes 2, partie A, et 3, partie A;
 
+b.
+
+des entreprises et entités citées à l’annexe 2, partie B, pour autant que les
+avoirs et les ressources économiques aient été gelées avant le 17 septembre
+2011;
+
+c.
+
+des entreprises et entités citées à l’annexe 3, partie B.
+
+2
+
+Il est interdit de fournir des avoirs aux personnes physiques, entreprises et entités
+visées à l’al. 1, let. a et c, ou de mettre à leur disposition, directement ou indirectement, des avoirs ou des ressources économiques.
+
+3
+
+Le SECO peut, exceptionnellement, après avoir consulté les services compétents
 du DFAE et du Département fédéral des finances (DFF) et, le cas échéant, après
 notification au comité compétent du Conseil de sécurité de l’ONU et en conformité
 avec les décisions dudit comité, autoriser des versements prélevés sur des comptes
@@ -95,9 +111,23 @@ d’éviter les cas de rigueur;
 
 b.
 
-d’honorer des contrats existants; ou
+d’honorer des contrats existants;
 
 c.
+
+d’honorer des créances en application d’une mesure ou décision judiciaire,
+administrative ou arbitrale;
+
+d.
+
+de répondre à des besoins humanitaires;
+
+e.
+
+de financer des mesures destinées à soutenir la reconstruction économique,
+ou
+
+f.
 
 de sauvegarder les intérêts de la Suisse.
 
@@ -106,21 +136,28 @@ Art. 3
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
+a.
 
 2
 
-a.
+2
 
 avoirs: tous les actifs financiers, y compris le numéraire, les chèques, les
 créances monétaires, les lettres de change, les mandats ou autres moyens de
 paiement, les dépôts, les créances et reconnaissances de dette, les titres et
 titres de dette, les certificats de titres, les obligations, les titres de créances,
 les options, les lettres de gage, les dérivés; les recettes d’intérêts, les dividendes ou autres revenus ou plus-values engendrés par des biens en capital;
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 27 oct. 2011
+(RO 2011 4857).
+
+Mesures à l’encontre de la Libye
+
+946.231.149.82
+
 les crédits, les droits à des compensations, les cautions, les garanties d’exécution de contrats ou autres engagements financiers; les accréditifs, les
 connaissements, les contrats d’assurance, les documents de titrisation de
 parts à des fonds ou à d’autres ressources financières et tout autre instrument
 de financement des exportations;
-
 b.
 
 gel des avoirs: le fait d’empêcher toute action permettant la gestion ou
@@ -131,11 +168,7 @@ c.
 
 ressources économiques: les valeurs de quelque nature que ce soit, corporelles ou incorporelles, mobilières ou immobilières, en particulier les immeubles et les biens de luxe, à l’exception des avoirs au sens de la let. a;
 
-Mesures à l’encontre de la Libye
-
 d.
-
-946.231.149.82
 
 gel des ressources économiques: toute action visant à empêcher l’utilisation
 de ressources économiques afin d’obtenir des avoirs, des biens ou des services de quelque manière que ce soit, y compris par leur vente, leur location
@@ -167,40 +200,19 @@ c.
 
 si la sauvegarde d’intérêts suisses l’exige.
 
-Art. 5
-
-Mesures concernant le trafic aérien
-
-1 L’espace aérien suisse est fermé aux aéronefs:
-
-a.
-
-qui sont immatriculés dans le registre matricule libyen des aéronefs; ou
-
-b.
-
-qui sont:
-1. la propriété de personnes physiques ayant la nationalité libyenne ou qui
-sont exploités par elles,
-2. la propriété de personnes morales ayant leur siège en Libye ou qui sont
-exploités par elles.
-
-2 L’Office fédéral de l’aviation civile (OFAC) peut, en conformité avec les décisions
-
-du comité compétent du Conseil de sécurité de l’ONU, autoriser des exceptions aux
-interdictions prévues.
-3 Il peut autoriser des atterrissages d’urgence.
-
+Art. 53
 Art. 6
 
 Interdiction d’honorer certaines créances
 
 Il est interdit d’honorer les créances des personnes physiques, entreprises et entités
 suivantes lorsque ces créances se fondent sur un contrat ou une affaire dont l’exécution a été empêchée ou affectée directement ou indirectement par des mesures imposées par la présente ordonnance ou l’ordonnance du 21 février 2011 instituant des
-mesures à l’encontre de certaines personnes originaires de la Libye2:
+mesures à l’encontre de certaines personnes originaires de la Libye4:
 
-2
+3
+4
 
+Abrogé par le ch. I de l’O du 26 oct. 2011, avec effet au 27 oct. 2011 (RO 2011 4857).
 [RO 2011 869 961 1195]
 
 3
@@ -237,7 +249,7 @@ Contrôle et exécution
 surveille l’exécution de l’interdiction d’entrée et de transit prévue à
 
 l’art. 4.
-3 L’OFAC surveille les mesures concernant le trafic aérien prévues à l’art. 5.
+3 ...5
 4 Le contrôle à la frontière incombe à l’Administration fédérale des douanes.
 5 Sur instruction du SECO, les autorités compétentes prennent les mesures néces-
 
@@ -258,9 +270,9 @@ Art. 9
 
 Dispositions pénales
 
-1 Quiconque viole les dispositions des art. 1, 2, 4, 5 ou 6 est puni conformément à
+1 Quiconque viole les dispositions des art. 1, 2, 4 ou 6 est puni conformément à
 
-l’art. 9 LEmb.
+l’art. 9 LEmb.6
 2 Quiconque viole les dispositions de l’art. 8 est puni conformément à l’art. 10
 
 LEmb.
@@ -268,7 +280,14 @@ LEmb.
 
 ordonner des saisies ou des confiscations.
 
+5
+6
+
 4
+
+Abrogé par le ch. I de l’O du 26 oct. 2011, avec effet au 27 oct. 2011 (RO 2011 4857).
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 27 oct. 2011
+(RO 2011 4857).
 
 Mesures à l’encontre de la Libye
 
@@ -283,7 +302,7 @@ Abrogation du droit en vigueur
 946.231.149.82
 
 L’ordonnance du 21 février 2011 instituant des mesures à l’encontre de certaines
-personnes originaires de la Libye3 est abrogée.
+personnes originaires de la Libye7 est abrogée.
 Art. 11
 
 Disposition transitoire
@@ -291,7 +310,7 @@ Disposition transitoire
 Quiconque a déclaré des avoirs ou des ressources économiques à la Direction du
 droit international public du DFAE en vertu de l’art. 4 de l’ordonnance du 21 février
 2011 instituant des mesures à l’encontre de certaines personnes originaires de la
-Libye4 n’est pas tenu de les déclarer à nouveau au SECO conformément à l’art. 8 de
+Libye8 n’est pas tenu de les déclarer à nouveau au SECO conformément à l’art. 8 de
 la présente ordonnance.
 Art. 12
 
@@ -299,8 +318,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 31 mars 2011.
 
-3
-4
+7
+8
 
 [RO 2011 869 961 1195]
 RO 2011 869
@@ -318,8 +337,8 @@ Biens susceptibles d’être utilisés à des fins de répression interne
 1
 
 Bombes et grenades autres que celles citées dans l’annexe 1 de l’ordonnance
-du 25 février 1998 sur le matériel de guerre (OMG)5 et dans l’annexe 3 de
-l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)6.
+du 25 février 1998 sur le matériel de guerre (OMG)9 et dans l’annexe 3 de
+l’ordonnance du 25 juin 1997 sur le contrôle des biens (OCB)10.
 
 2
 
@@ -364,8 +383,8 @@ d. pentaérythritol tétranitrate (PETN),
 e. chlorure de picryle,
 f. 2,4,6-trinitrotoluène (TNT).
 
-5
-6
+9
+10
 
 6
 
@@ -493,14 +512,11 @@ l’utilisation des biens cités dans la présente liste.
 
 Mesures à l’encontre de la Libye
 
-Annexe 27
+Annexe 211
 (art. 2, al. 1)
 
 Personnes physiques, entreprises et entités soumises
 aux mesures prévues à l’art. 2
-
-7
-
 Nom (et alias éventuels)
 
 Informations d’identification
@@ -576,6 +592,8 @@ Lieu de naissance: Tripoli
 
 DORDA, Abu Zayd
 Umar
+
+11
 
 Fils de Mouammar
 KADHAFI. Association
@@ -785,7 +803,7 @@ régime.
 
 Commerce extérieur
 
-Annexe 38
+Annexe 312
 (art. 2, al. 1)
 
 Personnes physiques, entreprises et entités soumises
@@ -843,7 +861,7 @@ Année de naissance: 1946
 Lieu de naissance: Houn
 (Libye)
 
-8
+12
 
 12
 
@@ -1764,20 +1782,15 @@ de mercenaires.
 
 Mesures à l’encontre de la Libye
 
-Annexe 59
+Annexe 513
 (art. 4)
 
 Personnes physiques soumises aux mesures prévues à l’art. 4
-
-9
-
 Nom (et alias éventuels)
 
 Informations d’identification
 (date et lieu de naissance, numéro
 de passeport /carte d’identité)
-
-Fonction resp. motifs
 
 1.
 
@@ -1859,6 +1872,10 @@ Epouse de Mouammar
 Lieu de naissance: Al Bayda KADHAFI. Association
 étroite avec le régime.
 (Libye)
+
+13
+
+Fonction resp. motifs
 
 Nouvelle teneur selon le ch. I de l’O du DFE du 22 juin 2011, en vigueur depuis le
 24 juin 2011 (RO 2011 3163).
