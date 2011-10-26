@@ -4,8 +4,8 @@ sr: "0.103.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/750_750_750"
 title: "Pacte international du 16 décembre 1966 relatif aux droits civils et politiques"
 lang: "fr"
-version: "2010-04-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20100416/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20100416-fr-pdf-a.pdf"
+version: "2011-10-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/750_750_750/20111027/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-750_750_750-20111027-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,7 @@ Approuvé par l’Assemblée fédérale le 13 décembre 19911
 Instrument d’adhésion déposé par la Suisse le 18 juin 1992
 Entré en vigueur pour la Suisse le 18 septembre 1992
 
-(Etat le 16
-
-avril 2010)
+(Etat le 27 octobre 2011)
 
 Les Etats parties au présent Pacte,
 considérant que, conformément aux principes énoncés dans la Charte des Nations
@@ -44,8 +42,6 @@ Art. 1
 1. Tous les peuples ont le droit de disposer d’eux-mêmes. En vertu de ce droit, ils
 déterminent librement leur statut politique et assurent librement leur développement
 économique, social et culturel.
-2. Pour atteindre leurs fins, tous les peuples peuvent disposer librement de leurs
-richesses et de leurs ressources naturelles, sans préjudice des obligations qui découlent de la coopération économique internationale, fondée sur le principe de l’intérêt
 
 RO 1993 750; FF 1991 I 1129
 1
@@ -59,6 +55,8 @@ RS 0.120
 
 Droits de l’homme et libertés fondamentales
 
+2. Pour atteindre leurs fins, tous les peuples peuvent disposer librement de leurs
+richesses et de leurs ressources naturelles, sans préjudice des obligations qui découlent de la coopération économique internationale, fondée sur le principe de l’intérêt
 mutuel, et du droit international. En aucun cas, un peuple ne pourra être privé de ses
 propres moyens de subsistance.
 3. Les Etats parties au présent Pacte, y compris ceux qui ont la responsabilité
@@ -98,10 +96,6 @@ Art. 3
 Les Etats parties au présent Pacte s’engagent à assurer le droit égal des hommes et
 des femmes de jouir de tous les droits civils et politiques énoncés dans le présent
 Pacte.
-Art. 4
-1. Dans le cas où un danger public exceptionnel menace l’existence de la nation et
-est proclamé par un acte officiel, les Etats parties au présent Pacte peuvent prendre,
-dans la stricte mesure où la situation l’exige, des mesures dérogeant aux obligations
 
 2
 
@@ -109,6 +103,10 @@ Droits civils et politiques
 
 0.103.2
 
+Art. 4
+1. Dans le cas où un danger public exceptionnel menace l’existence de la nation et
+est proclamé par un acte officiel, les Etats parties au présent Pacte peuvent prendre,
+dans la stricte mesure où la situation l’exige, des mesures dérogeant aux obligations
 prévues dans le présent Pacte, sous réserve que ces mesures ne soient pas incompatibles avec les autres obligations que leur impose le droit international et qu’elles
 n’entraînent pas une discrimination fondée uniquement sur la race, la couleur, le
 sexe, la langue, la religion ou l’origine sociale.
@@ -139,16 +137,15 @@ qu’en vertu d’un jugement définitif rendu par un tribunal compétent.
 3. Lorsque la privation de la vie constitue le crime de génocide, il est entendu
 qu’aucune disposition du présent article n’autorise un Etat partie au présent Pacte à
 déroger d’aucune manière à une obligation quelconque assumée en vertu des dispositions de la Convention pour la prévention et la répression du crime de génocide.
-4. Tout condamné à mort a le droit de solliciter la grâce ou la commutation de la
-peine. L’amnistie, la grâce ou la commutation de la peine de mort peuvent dans tous
-les cas être accordées.
-
 3
 
 0.103.2
 
 Droits de l’homme et libertés fondamentales
 
+4. Tout condamné à mort a le droit de solliciter la grâce ou la commutation de la
+peine. L’amnistie, la grâce ou la commutation de la peine de mort peuvent dans tous
+les cas être accordées.
 5. Une sentence de mort ne peut être imposée pour des crimes commis par des personnes âgées de moins de 18 ans et ne peut être exécutée contre des femmes enceintes.
 6. Aucune disposition du présent article ne peut être invoquée pour retarder ou
 empêcher l’abolition de la peine capitale par un Etat partie au présent Pacte.
@@ -187,9 +184,6 @@ Art. 9
 1. Tout individu a droit à la liberté et à la sécurité de sa personne. Nul ne peut faire
 l’objet d’une arrestation ou d’une détention arbitraires. Nul ne peut être privé de sa
 liberté, si ce n’est pour des motifs et conformément à la procédure prévus par la loi.
-2. Tout individu arrêté sera informé, au moment de son arrestation, des raisons de
-cette arrestation et recevra notification, dans le plus court délai, de toute accusation
-portée contre lui.
 
 4
 
@@ -197,6 +191,9 @@ Droits civils et politiques
 
 0.103.2
 
+2. Tout individu arrêté sera informé, au moment de son arrestation, des raisons de
+cette arrestation et recevra notification, dans le plus court délai, de toute accusation
+portée contre lui.
 3. Tout individu arrêté ou détenu du chef d’une infraction pénale sera traduit dans le
 plus court délai devant un juge ou une autre autorité habilitée par la loi à exercer des
 fonctions judiciaires, et devra être jugé dans un délai raisonnable ou libéré. La
@@ -847,9 +844,6 @@ Pacte.
 3. Lorsque ces amendements entrent en vigueur, ils sont obligatoires pour les Etats
 parties qui les ont acceptés, les autres Etats parties restant liés par les dispositions du
 présent Pacte et par tout amendement antérieur qu’ils ont accepté.
-Art. 52
-Indépendamment des notifications prévues au par. 5 de l’art. 48, le Secrétaire général de l’Organisation des Nations Unies informera tous les Etats visés au par. 1 dudit
-article:
 
 18
 
@@ -857,6 +851,9 @@ Droits civils et politiques
 
 0.103.2
 
+Art. 52
+Indépendamment des notifications prévues au par. 5 de l’art. 48, le Secrétaire général de l’Organisation des Nations Unies informera tous les Etats visés au par. 1 dudit
+article:
 a)
 
 Des signatures apposées au présent Pacte et des instruments de ratification et
@@ -881,7 +878,7 @@ certifiée conforme du présent Pacte à tous les Etats visés à l’art. 48.
 
 Droits de l’homme et libertés fondamentales
 
-Champ d’application le 11 décembre 20095
+Champ d’application le 27 octobre 20115
 Etats parties
 
 Ratification
@@ -927,7 +924,6 @@ Macao*
 Chypre**
 Colombie
 Congo (Brazzaville)*
-Congo (Kinshasa)
 
 24 janvier
 10 décembre
@@ -1066,28 +1062,24 @@ Congo (Kinshasa)
 2 avril
 29 octobre
 5 octobre
-1er novembre
 
 1997
 1999
 1969
 1969
 1983 A
-1976 A
 
 1er juillet
 20 décembre
 23 mars
 23 mars
 5 janvier
-1er février
 
 1997
 1999
 1976
 1976
 1984
-1977
 
 5
 
@@ -1095,8 +1087,9 @@ Congo (Kinshasa)
 
 Entrée en vigueur
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 1993 769 3103, 1996 717, 2003 4079, 2004 1375, 2005 2615, 2007 415 3837, 2008
+645, 2009 7097, 2010 2987 et 2011 6527. Une version du champ d’application mise à
+jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 0.103.2
 
@@ -1109,6 +1102,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)*
 Costa Rica
@@ -1123,7 +1117,7 @@ Equateur*
 Erythrée
 Espagne* **
 Estonie**
-Etats-Unis*
+Etats-Unis* **
 Ethiopie
 Finlande* **
 France* **
@@ -1136,6 +1130,7 @@ Grenade
 Guatemala
 Guinée*
 Guinée équatoriale
+Guinée-Bissau
 Guyana*
 Haïti
 Honduras
@@ -1151,9 +1146,8 @@ Italie* **
 Jamaïque
 Japon*
 Jordanie
-Kazakhstan
-Kenya
 
+1er novembre
 14 septembre
 10 avril
 29 novembre
@@ -1181,6 +1175,7 @@ Kenya
 5 mai
 24 janvier
 25 septembre
+1er novembre
 15 février
 6 février
 25 août
@@ -1196,11 +1191,10 @@ Kenya
 3 octobre
 21 juin
 28 mai
-24 janvier
-1er mai
 
 Entrée en vigueur
 
+1976 A
 1981 A
 1990 A
 1968
@@ -1228,6 +1222,7 @@ Entrée en vigueur
 1992 A
 1978
 1987 A
+2010
 1977
 1991 A
 1997
@@ -1243,9 +1238,8 @@ Entrée en vigueur
 1975
 1979
 1975
-2006
-1972 A
 
+1er février
 14 décembre
 10 juillet
 23 mars
@@ -1273,6 +1267,7 @@ Entrée en vigueur
 5 août
 24 avril
 25 décembre
+1er février
 15 mai
 6 mai
 25 novembre
@@ -1288,9 +1283,8 @@ Entrée en vigueur
 23 mars
 21 septembre
 23 mars
-24 avril
-23 mars
 
+1977
 1981
 1990
 1976
@@ -1318,6 +1312,7 @@ Entrée en vigueur
 1992
 1978
 1987
+2011
 1977
 1991
 1997
@@ -1333,8 +1328,6 @@ Entrée en vigueur
 1976
 1979
 1976
-2006
-1976
 21
 
 0.103.2
@@ -1348,6 +1341,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Kazakhstan
+Kenya
 Kirghizistan
 Koweït*
 Laos*
@@ -1368,7 +1363,7 @@ Malte*
 Maroc
 Maurice
 Mauritanie*
-Mexique* **
+Mexique*
 Moldova
 Monaco*
 Mongolie*
@@ -1383,16 +1378,16 @@ Norvège* **
 Nouvelle-Zélande*
 Ouganda
 Ouzbékistan
+Pakistan* **
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas* **
-Antilles néerlandaises
 Aruba
-Pérou*
-Philippines*
-Pologne* **
+Curaçao
 
+24 janvier
+1er mai
 7 octobre
 21 mai
 25 septembre
@@ -1428,20 +1423,20 @@ Pologne* **
 28 décembre
 21 juin
 28 septembre
+23 juin
 8 mars
 21 juillet
 10 juin
 11 décembre
 11 décembre
-30 décembre
-28 avril
-23 octobre
-18 mars
+11 décembre
 
 22
 
 Entrée en vigueur
 
+2006
+1972 A
 1994 A
 1996 A
 2009
@@ -1477,16 +1472,16 @@ Entrée en vigueur
 1978
 1995 A
 1995 A
+2010
 1977
 2008 A
 1992 A
 1978
 1978
-1985
 1978
-1986
-1977
 
+24 avril
+23 mars
 7 janvier
 21 août
 25 décembre
@@ -1522,16 +1517,16 @@ Entrée en vigueur
 28 mars
 21 septembre
 28 décembre
+23 septembre
 8 juin
 21 octobre
 10 septembre
 11 mars
 11 mars
-1er janvier
-28 juillet
-23 janvier
-18 juin
+11 mars
 
+2006
+1976
 1995
 1996
 2009
@@ -1567,15 +1562,13 @@ Entrée en vigueur
 1979
 1995
 1995
+2010
 1977
 2008
 1992
 1979
 1979
-1986
-1978
-1987
-1977
+1979
 
 0.103.2
 
@@ -1583,13 +1576,12 @@ Droits civils et politiques
 
 Etats parties
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Entrée en vigueur
-
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
+Pérou*
+Philippines*
+Pologne* **
 Portugal* **
 République centrafricaine
 République dominicaine
@@ -1626,15 +1618,21 @@ Somalie
 Soudan
 Sri Lanka*
 Suède* **
-Suisse*
+Suisse* **
 Suriname
-Swaziland
-Syrie*
-Tadjikistan
-Tanzanie
-Tchad
-Thaïlande*
 
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+11 décembre
+11 décembre
+28 avril
+23 octobre
+18 mars
 15 juin
 8 mai
 4 janvier
@@ -1649,6 +1647,11 @@ Thaïlande*
 20 mai
 
 1978
+1978
+1978
+1986
+1977
+1978
 1981 A
 1978 A
 1993 S
@@ -1661,6 +1664,11 @@ Thaïlande*
 1976
 1976
 
+11 mars
+11 mars
+28 juillet
+23 janvier
+18 juin
 15 septembre
 8 août
 4 avril
@@ -1674,6 +1682,11 @@ Thaïlande*
 20 août
 20 août
 
+1979
+1979
+1978
+1987
+1977
 1978
 1981
 1978
@@ -1729,12 +1742,6 @@ Thaïlande*
 6 décembre
 18 juin
 28 décembre
-26 mars
-21 avril
-4 janvier
-11 juin
-9 juin
-29 octobre
 
 1976
 1973
@@ -1754,12 +1761,6 @@ Thaïlande*
 1971
 1992 A
 1976 A
-2004 A
-1969 A
-1999 A
-1976 A
-1995 A
-1996 A
 
 20 août
 23 mars
@@ -1779,12 +1780,6 @@ Thaïlande*
 23 mars
 18 septembre
 28 mars
-26 juin
-23 mars
-4 avril
-11 septembre
-9 septembre
-29 janvier
 
 1976
 1976
@@ -1804,12 +1799,6 @@ Thaïlande*
 1976
 1992
 1977
-2004
-1976
-1999
-1976
-1995
-1997
 23
 
 0.103.2
@@ -1823,6 +1812,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Swaziland
+Syrie*
+Tadjikistan
+Tanzanie
+Tchad
+Thaïlande*
 Timor-Leste
 Togo
 Trinité-et-Tobago*
@@ -1830,7 +1825,7 @@ Tunisie*
 Turkménistan
 Turquie*
 Ukraine*
-Uruguay
+Uruguay**
 Vanuatu
 Venezuela*
 Vietnam*
@@ -1838,6 +1833,12 @@ Yémen*
 Zambie
 Zimbabwe*
 
+26 mars
+21 avril
+4 janvier
+11 juin
+9 juin
+29 octobre
 18 septembre
 24 mai
 21 décembre
@@ -1858,6 +1859,12 @@ Zimbabwe*
 
 Entrée en vigueur
 
+2004 A
+1969 A
+1999 A
+1976 A
+1995 A
+1996 A
 2003 A
 1984 A
 1978 A
@@ -1873,6 +1880,12 @@ Entrée en vigueur
 1984 A
 1991 A
 
+26 juin
+23 mars
+4 avril
+11 septembre
+9 septembre
+29 janvier
 18 décembre
 24 août
 21 mars
@@ -1888,6 +1901,12 @@ Entrée en vigueur
 10 juillet
 13 août
 
+2004
+1976
+1999
+1976
+1995
+1997
 2003
 1984
 1979
@@ -1918,25 +1937,20 @@ La Suisse déclare, en vertu de l’art. 41, qu’elle reconnaît, pour une dur�
 recevoir et examiner des communications dans lesquelles un Etat partie prétend
 qu’un autre Etat partie ne s’acquitte pas de ses obligations au titre du Pacte.
 
-Autres réserves et déclarations
-Suisse7
-Art. 10, par. 2, let. b:
-...8
-
 6
-7
-8
 
 24
 
 RO 2010 2987
-Art. 1 al. 1 de l’AF du 13 déc. 1991 (RO 1993 747)
-RO 2007 3837
 
 Droits civils et politiques
 
 0.103.2
 
+Autres réserves et déclarations
+Suisse7
+Art. 10, par. 2, let. b:
+...8
 Art. 12, par. 1:
 Le droit de circuler et de choisir librement sa résidence est applicable sous réserve
 des dispositions de la législation fédérale sur les étrangers, selon lesquelles les autorisations de séjour et d’établissement ne sont valables que pour le canton qui les a
@@ -1953,9 +1967,13 @@ Art. 26:
 L’égalité de toutes les personnes devant la loi et leur droit à une égale protection de
 la loi sans discrimination ne seront garantis qu’en liaison avec d’autres droits contenus dans le présent Pacte.
 
+7
+8
 9
 10
 
+Art. 1 al. 1 de l’AF du 13 déc. 1991 (RO 1993 747)
+RO 2007 3837
 RO 2007 3837
 RO 2003 4080, 2004 1375
 
