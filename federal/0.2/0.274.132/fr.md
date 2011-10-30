@@ -4,8 +4,8 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Convention du 18 mars 1970 sur l'obtention des preuves à l'étranger en matière civile ou commerciale"
 lang: "fr"
-version: "2005-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20050930/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20050930-fr-pdf-a.pdf"
+version: "2011-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20111031/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20111031-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,12 +20,12 @@ Conclue à La Haye le 18 mars 1970
 Approuvée par l’Assemblée fédérale le 9 juin 19941
 Instrument de ratification déposé par la Suisse le 2 novembre 1994
 Entrée en vigueur pour la Suisse le 1er janvier 1995
-
-(Etat le 15 novembre 2005)
+(Etat le 31 octobre 2011)
 
 Les Etats signataires de la présente Convention,
 Désirant faciliter la transmission et l’exécution des commissions rogatoires et promouvoir le rapprochement des diverses méthodes qu’ils utilisent à ces fins,
-Soucieux d’accroître l’efficacité de la coopération judiciaire mutuelle en matière civile ou commerciale,
+Soucieux d’accroître l’efficacité de la coopération judiciaire mutuelle en matière
+civile ou commerciale,
 Ont résolu de conclure une Convention à ces effets et sont convenus des dispositions
 suivantes:
 
@@ -41,7 +41,10 @@ des moyens de preuves qui ne soient pas destinés à être utilisés dans une pr
 engagée ou future.
 L’expression «autres actes judiciaires» ne vise ni la signification ou la notification
 d’actes judiciaires, ni les mesures conservatoires ou d’exécution.
-
+Art. 2
+Chaque Etat contractant désigne une Autorité centrale qui assume la charge de recevoir les commissions rogatoires émanant d’une autorité judiciaire d’un autre Etat
+contractant et de les transmettre à l’autorité compétente aux fins d’exécution.
+L’Autorité centrale est organisée selon les modalités prévues par l’Etat requis.
 RO 1994 2824, 1995 1085 ; FF 1993 III 1185
 1
 Art. 2 al. 1 de l’ AF du 9 juin 1994 (RO 1994 2807)
@@ -52,10 +55,6 @@ Art. 2 al. 1 de l’ AF du 9 juin 1994 (RO 1994 2807)
 
 Procédure civile
 
-Art. 2
-Chaque Etat contractant désigne une Autorité centrale qui assume la charge de recevoir les commissions rogatoires émanant d’une autorité judiciaire d’un autre Etat
-contractant et de les transmettre à l’autorité compétente aux fins d’exécution.
-L’Autorité centrale est organisée selon les modalités prévues par l’Etat requis.
 Les commissions rogatoires sont transmises à l’Autorité centrale de l’Etat requis
 sans intervention d’une autre autorité de cet Etat.
 Art. 3
@@ -103,14 +102,18 @@ l’art. 9.
 La commission rogatoire mentionne aussi, s’il y a lieu, les renseignements nécessaires à l’application de l’art. 11.
 Aucune légalisation ni formalité analogue ne peut être exigée.
 Art. 4
-La commission rogatoire doit être rédigée dans la langue de l’autorité requise ou accompagnée d’une traduction faite dans cette langue.
+La commission rogatoire doit être rédigée dans la langue de l’autorité requise ou
+accompagnée d’une traduction faite dans cette langue.
 Toutefois, chaque Etat contractant doit accepter la commission rogatoire rédigée en
 langue française ou anglaise, ou accompagnée d’une traduction dans l’une de ces
 langues, à moins qu’il ne s’y soit opposé en faisant la réserve prévue à l’art. 33.
 Tout Etat contractant qui a plusieurs langues officielles et ne peut, pour des raisons
 de droit interne, accepter les commissions rogatoires dans l’une de ces langues pour
 l’ensemble de son territoire, doit faire connaître, au moyen d’une déclaration, la langue dans laquelle la commission rogatoire doit être rédigée ou traduite en vue de son
-exécution dans les parties de son territoire qu’il a déterminées. En cas d’inobserva-
+exécution dans les parties de son territoire qu’il a déterminées. En cas d’inobservation sans justes motifs de l’obligation découlant de cette déclaration, les frais de la
+traduction dans la langue exigée sont à la charge de l’Etat requérant.
+Tout Etat contractant peut, au moyen d’une déclaration, faire connaître la ou les langues autres que celles prévues aux alinéas précédents dans lesquelles la commission
+rogatoire peut être adressée à son Autorité centrale.
 
 2
 
@@ -118,22 +121,21 @@ Obtention des preuves à l'étranger en matière civile ou commerciale
 
 0.274.132
 
-tion sans justes motifs de l’obligation découlant de cette déclaration, les frais de la
-traduction dans la langue exigée sont à la charge de l’Etat requérant.
-Tout Etat contractant peut, au moyen d’une déclaration, faire connaître la ou les langues autres que celles prévues aux alinéas précédents dans lesquelles la commission
-rogatoire peut être adressée à son Autorité centrale.
 Toute traduction annexée à une commission rogatoire doit être certifiée conforme,
 soit par un agent diplomatique ou consulaire, soit par un traducteur assermenté ou
 juré, soit par toute autre personne autorisée à cet effet dans l’un des deux Etats.
 Art. 5
-Si l’Autorité centrale estime que les dispositions de la Convention n’ont pas été respectées, elle en informe immédiatement l’autorité de l’Etat requérant qui lui a transmis la commission rogatoire, en précisant les griefs articulés à l’encontre de la demande.
+Si l’Autorité centrale estime que les dispositions de la Convention n’ont pas été respectées, elle en informe immédiatement l’autorité de l’Etat requérant qui lui a transmis la commission rogatoire, en précisant les griefs articulés à l’encontre de la
+demande.
 Art. 6
 En cas d’incompétence de l’autorité requise, la commission rogatoire est transmise
-d’office et sans retard à l’autorité judiciaire compétente du même Etat suivant les règles établies par la législation de celui-ci.
+d’office et sans retard à l’autorité judiciaire compétente du même Etat suivant les
+règles établies par la législation de celui-ci.
 Art. 7
 L’autorité requérante est, si elle le demande, informée de la date et du lieu où il sera
 procédé à la mesure sollicitée, afin que les parties intéressées et, le cas échéant, leurs
-représentants puissent y assister. Cette communication est adressée directement auxdites parties ou à leurs représentants, lorsque l’autorité requérante en a fait la demande.
+représentants puissent y assister. Cette communication est adressée directement auxdites parties ou à leurs représentants, lorsque l’autorité requérante en a fait la
+demande.
 Art. 8
 Tout Etat contractant peut déclarer que des magistrats de l’autorité requérante d’un
 autre Etat contractant peuvent assister à l’exécution d’une commission rogatoire.
@@ -147,17 +149,17 @@ procédé suivant une forme spéciale, à moins que celle-ci ne soit incompatibl
 loi de l’Etat requis, ou que son application ne soit pas possible, soit en raison des
 usages judiciaires de l’Etat requis, soit de difficultés pratiques.
 La commission rogatoire doit être exécutée d’urgence.
-
+Art. 10
+En exécutant la commission rogatoire, l’autorité requise applique les moyens de
+contrainte appropriés et prévus par sa loi interne dans les cas et dans la même
+mesure où elle y serait obligée pour l’exécution d’une commission des autorités de
+l’Etat requis ou d’une demande formulée à cet effet par une partie intéressée.
 3
 
 0.274.132
 
 Procédure civile
 
-Art. 10
-En exécutant la commission rogatoire, l’autorité requise applique les moyens de
-contrainte appropriés et prévus par sa loi interne dans les cas et dans la même mesure où elle y serait obligée pour l’exécution d’une commission des autorités de
-l’Etat requis ou d’une demande formulée à cet effet par une partie intéressée.
 Art. 11
 La commission rogatoire n’est pas exécutée pour autant que la personne qu’elle vise
 invoque une dispense ou une interdiction de déposer, établies:
@@ -170,8 +172,9 @@ b.
 soit par la loi de l’Etat requérant et spécifiées dans la commission rogatoire
 ou, le cas échéant, attestées par l’autorité requérante à la demande de l’autorité requise.
 
-En outre, tout Etat contractant peut déclarer qu’il reconnaît de telles dispenses et interdictions établies par la loi d’autres Etats que l’Etat requérant et l’Etat requis, dans
-la mesure spécifiée dans cette déclaration.
+En outre, tout Etat contractant peut déclarer qu’il reconnaît de telles dispenses et
+interdictions établies par la loi d’autres Etats que l’Etat requérant et l’Etat requis,
+dans la mesure spécifiée dans cette déclaration.
 Art. 12
 L’exécution de la commission rogatoire ne peut être refusée que dans la mesure où:
 a.
@@ -192,13 +195,6 @@ dernière.
 Lorsque la commission rogatoire n’est pas exécutée en tout ou en partie, l’autorité
 requérante en est informée immédiatement par la même voie et les raisons lui en
 sont communiquées.
-
-4
-
-Obtention des preuves à l'étranger en matière civile ou commerciale
-
-0.274.132
-
 Art. 14
 L’exécution de la commission rogatoire ne peut donner lieu au remboursement de
 taxes ou de frais, de quelque nature que ce soit.
@@ -209,6 +205,12 @@ L’autorité requise, dont la loi laisse aux parties le soin de réunir les pre
 n’est pas en mesure d’exécuter elle-même la commission rogatoire, peut en charger
 une personne habilitée à cet effet, après avoir obtenu le consentement de l’autorité
 requérante. En demandant celui-ci, l’autorité requise indique le montant approximatif des frais qui résulteraient de cette intervention. Le consentement implique pour
+4
+
+Obtention des preuves à l'étranger en matière civile ou commerciale
+
+0.274.132
+
 l’autorité requérante l’obligation de rembourser ces frais. A défaut de celui-ci,
 l’autorité requérante n’est pas redevable de ces frais.
 
@@ -218,7 +220,9 @@ ou consulaires et par des commissaires
 Art. 15
 En matière civile ou commerciale, un agent diplomatique ou consulaire d’un Etat
 contractant peut procéder, sans contrainte, sur le territoire d’un autre Etat contractant
-et dans la circonscription où il exerce ses fonctions, à tout acte d’instruction ne visant que les ressortissants d’un Etat qu’il représente et concernant une procédure engagée devant un tribunal dudit Etat.
+et dans la circonscription où il exerce ses fonctions, à tout acte d’instruction ne
+visant que les ressortissants d’un Etat qu’il représente et concernant une procédure
+engagée devant un tribunal dudit Etat.
 Tout Etat contractant a la faculté de déclarer que cet acte ne peut être effectué que
 moyennant l’autorisation accordée sur demande faite par cet agent ou en son nom
 par l’autorité compétente désignée par l’Etat déclarant.
@@ -236,19 +240,13 @@ b.
 s’il respecte les conditions que l’autorité compétente a fixées dans l’autorisation.
 
 Tout Etat contractant peut déclarer que les actes d’instruction prévus ci-dessus peuvent être accomplis sans son autorisation préalable.
-
-5
-
-0.274.132
-
-Procédure civile
-
 Art. 17
 En matière civile ou commerciale, toute personne régulièrement désignée à cet effet
 comme commissaire peut procéder, sans contrainte, sur le territoire d’un Etat contractant à tout acte d’instruction concernant une procédure engagée devant un tribunal d’un autre Etat contractant:
 a.
 
-si une autorité compétente désignée par l’Etat de l’exécution a donné son autorisation, soit d’une manière générale, soit pour chaque cas particulier; et
+si une autorité compétente désignée par l’Etat de l’exécution a donné son
+autorisation, soit d’une manière générale, soit pour chaque cas particulier; et
 
 b.
 
@@ -256,6 +254,12 @@ si elle respecte les conditions que l’autorité compétente a fixées dans
 l’autorisation.
 
 Tout Etat contractant peut déclarer que les actes d’instruction prévus ci-dessus peuvent être accomplis sans son autorisation préalable.
+5
+
+0.274.132
+
+Procédure civile
+
 Art. 18
 Tout Etat contractant peut déclarer qu’un agent diplomatique ou consulaire ou un
 commissaire, autorisé à procéder à un acte d’instruction conformément aux art. 15,
@@ -274,18 +278,15 @@ Les personnes visées par un acte d’instruction prévu dans ce chapitre peuven
 faire assister par leur conseil.
 Art. 21
 Lorsqu’un agent diplomatique ou consulaire ou un commissaire est autorisé à procéder à un acte d’instruction en vertu des art. 15, 16 et 17:
-a.
 
 6
+
+a.
 
 il peut procéder à tout acte d’instruction qui n’est pas incompatible avec la
 loi de l’Etat de l’exécution ou contraire à l’autorisation accordée en vertu
 desdits articles et recevoir, dans les mêmes conditions, une déposition sous
 serment ou avec affirmation;
-
-Obtention des preuves à l'étranger en matière civile ou commerciale
-
-0.274.132
 
 b.
 
@@ -310,6 +311,10 @@ e.
 
 la personne visée par l’acte d’instruction peut invoquer les dispenses et interdictions prévues à l’art. 11.
 
+Obtention des preuves à l'étranger en matière civile ou commerciale
+
+0.274.132
+
 Art. 22
 Le fait qu’un acte d’instruction n’ait pu être accompli conformément aux dispositions du présent chapitre en raison du refus d’une personne d’y participer,
 n’empêche pas qu’une commission rogatoire soit adressée ultérieurement pour le
@@ -327,13 +332,6 @@ Art. 25
 Tout Etat contractant, dans lequel plusieurs systèmes de droit sont en vigueur, peut
 désigner les autorités de l’un de ces systèmes, qui auront compétence exclusive pour
 l’exécution des commissions rogatoires en application de la présente Convention.
-
-7
-
-0.274.132
-
-Procédure civile
-
 Art. 26
 Tout Etat contractant, s’il y est tenu pour des raisons de droit constitutionnel, peut
 inviter l’Etat requérant à rembourser les frais d’exécution de la commission rogatoire et concernant la signification ou la notification à comparaître, les indemnités
@@ -347,6 +345,12 @@ a.
 
 déclare que des commissions rogatoires peuvent être transmises à ses autorités judiciaires par d’autres voies que celles prévues à l’art. 2;
 
+7
+
+0.274.132
+
+Procédure civile
+
 b.
 
 permette, aux termes de sa loi ou de sa coutume interne, d’exécuter les actes
@@ -359,9 +363,6 @@ permette, aux termes de sa loi ou de sa coutume interne, des méthodes d’obten
 Art. 28
 La présente Convention ne s’oppose pas à ce que des Etats contractants s’entendent
 pour déroger:
-
-8
-
 a.
 
 à l’art. 2, en ce qui concerne la voie de transmission des commissions rogatoires;
@@ -391,19 +392,32 @@ g.
 
 aux dispositions du chap. II.
 
-Obtention des preuves à l'étranger en matière civile ou commerciale
-
-0.274.132
-
 Art. 29
-La présente Convention remplacera, dans les rapports entre les Etats qui l’auront ratifiée, les art. 8 à 16 des Conventions relatives à la procédure civile, respectivement
-signées à La Haye le 17 juillet 19052 et le 1er mars 19543, dans la mesure où lesdits
-Etats sont Parties à l’une ou l’autre de ces Conventions.
+La présente Convention remplacera, dans les rapports entre les Etats qui l’auront
+ratifiée, les art. 8 à 16 des Conventions relatives à la procédure civile, respectivement signées à La Haye le 17 juillet 19052 et le 1er mars 19543, dans la mesure où
+lesdits Etats sont Parties à l’une ou l’autre de ces Conventions.
 Art. 30
 La présente Convention ne porte pas atteinte à l’application de l’arti. 23 de la Convention de 19054, ni de l’art. 24 de celle de 19545.
 Art. 31
 Les accords additionnels aux Conventions de 1905 et de 1954, conclus par les Etats
 contractants, sont considérés comme également applicables à la présente Convention, à moins que les Etats intéressés n’en conviennent autrement.
+
+2
+3
+4
+5
+
+8
+
+[RS 12 249. RO 2009 7101]. Voir actuellement la Conv. du 1er mars 1954 (RS 0.274.12).
+RS 0.274.12
+[RS 12 249. RO 2009 7101]. Voir actuellement la Conv. du 1er mars 1954 (RS 0.274.12).
+RS 0.274.12
+
+Obtention des preuves à l'étranger en matière civile ou commerciale
+
+0.274.132
+
 Art. 32
 Sans préjudice de l’application des art. 29 et 31, la présente Convention ne déroge
 pas aux conventions auxquelles les Etats contractants sont ou seront Parties et qui
@@ -419,23 +433,6 @@ Tout Etat peut à tout moment retirer ou modifier une déclaration.
 Art. 35
 Tout Etat contractant indiquera au Ministère des Affaires Etrangères des Pays-Bas,
 soit au moment du dépôt de son instrument de ratification ou d’adhésion, soit ultérieurement, les autorités prévues aux art. 2, 8, 24 et 25.
-
-2
-3
-4
-5
-
-RS 0.274.11
-RS 0.274.12
-RS 0.274.11
-RS 0.274.12
-
-9
-
-0.274.132
-
-Procédure civile
-
 Il notifiera, le cas échéant, dans les mêmes conditions:
 a.
 
@@ -463,6 +460,13 @@ Les difficultés qui s’élèveraient entre les Etats contractants à l’occas
 Art. 37
 La présente Convention est ouverte à la signature des Etats représentés à la Onzième
 session de la Conférence de La Haye de droit international privé.
+
+9
+
+0.274.132
+
+Procédure civile
+
 Elle sera ratifiée et les instruments de ratification seront déposés auprès du Ministère
 des Affaires Etrangères des Pays-Bas.
 Art. 38
@@ -471,13 +475,26 @@ troisième instrument de ratification prévu par l’art. 37, al. 2.
 La Convention entrera en vigueur, pour chaque Etat signataire ratifiant postérieurement, le soixantième jour après le dépôt de son instrument de ratification.
 Art. 39
 Tout Etat non représenté à la Onzième session de la Conférence de La Haye de droit
-international privé qui est Membre de la Conférence ou de l’Organisation des Nations Unies ou d’une institution spécialisée de celle-ci ou Partie au Statut de la Cour
-internationale de Justice6 pourra adhérer à la présente Convention après son entrée
-en vigueur en vertu de l’art. 38, al. 1.
+international privé qui est Membre de la Conférence ou de l’Organisation des
+Nations Unies ou d’une institution spécialisée de celle-ci ou Partie au Statut de la
+Cour internationale de Justice6 pourra adhérer à la présente Convention après son
+entrée en vigueur en vertu de l’art. 38, al. 1.
 L’instrument d’adhésion sera déposé auprès du Ministère des Affaires Etrangères
 des Pays-Bas.
 La Convention entrera en vigueur, pour l’Etat adhérant, le soixantième jour après le
 dépôt de son instrument d’adhésion.
+L’adhésion n’aura d’effet que dans les rapports entre l’Etat adhérant et les Etats contractants qui auront déclaré accepter cette adhésion. Cette déclaration sera déposée
+auprès du Ministère des Affaires Etrangères des Pays-Bas; celui-ci en enverra, par la
+voie diplomatique, une copie certifiée conforme, à chacun des Etats contractants.
+La Convention entrera en vigueur entre l’Etat adhérant et l’Etat ayant déclaré accepter cette adhésion soixante jours après le dépôt de la déclaration d’acceptation.
+Art. 40
+Tout Etat, au moment de la signature, de la ratification ou de l’adhésion, pourra
+déclarer que la présente Convention s’étendra à l’ensemble des territoires qu’il
+représente sur le plan international, ou à l’un ou plusieurs d’entre eux. Cette déclaration aura effet au moment de l’entrée en vigueur de la Convention pour ledit Etat.
+Par la suite, toute extension de cette nature sera notifiée au Ministère des Affaires
+Etrangères des Pays-Bas.
+La Convention entrera en vigueur, pour les territoires visés par l’extension, le
+soixantième jour après la notification mentionnée à l’alinéa précédent.
 
 6
 
@@ -489,23 +506,13 @@ Obtention des preuves à l'étranger en matière civile ou commerciale
 
 0.274.132
 
-L’adhésion n’aura d’effet que dans les rapports entre l’Etat adhérant et les Etats contractants qui auront déclaré accepter cette adhésion. Cette déclaration sera déposée
-auprès du Ministère des Affaires Etrangères des Pays-Bas; celui-ci en enverra, par la
-voie diplomatique, une copie certifiée conforme, à chacun des Etats contractants.
-La Convention entrera en vigueur entre l’Etat adhérant et l’Etat ayant déclaré accepter cette adhésion soixante jours après le dépôt de la déclaration d’acceptation.
-Art. 40
-Tout Etat, au moment de la signature, de la ratification ou de l’adhésion, pourra déclarer que la présente Convention s’étendra à l’ensemble des territoires qu’il représente sur le plan international, ou à l’un ou plusieurs d’entre eux. Cette déclaration
-aura effet au moment de l’entrée en vigueur de la Convention pour ledit Etat.
-Par la suite, toute extension de cette nature sera notifiée au Ministère des Affaires
-Etrangères des Pays-Bas.
-La Convention entrera en vigueur, pour les territoires visés par l’extension, le
-soixantième jour après la notification mentionnée à l’alinéa précédent.
 Art. 41
 La présente Convention aura une durée de cinq ans à partir de la date de son entrée
 en vigueur, conformément à l’art. 38, al. 1, même pour les Etats qui l’auront ratifiée
 ou y auront adhéré postérieurement.
 La Convention sera renouvelée tacitement de cinq en cinq ans, sauf dénonciation.
-La dénonciation sera, au moins six mois avant l’expiration du délai de cinq ans, notifiée au Ministère des Affaires Etrangères des Pays-Bas.
+La dénonciation sera, au moins six mois avant l’expiration du délai de cinq ans,
+notifiée au Ministère des Affaires Etrangères des Pays-Bas.
 Elle pourra se limiter à certains des territoires auxquels s’applique la Convention.
 La dénonciation n’aura d’effet qu’à l’égard de l’Etat qui l’aura notifiée. La Convention restera en vigueur pour les autres Etats contractants.
 Art. 42
@@ -537,12 +544,6 @@ f.
 
 les dénonciations visées à l’art. 41, al. 3.
 
-11
-
-0.274.132
-
-Procédure civile
-
 En foi de quoi, les soussignés, dûment autorisés, ont signé la présente Convention.
 Fait à La Haye, le 18 mars 1970, en français et en anglais, les deux textes faisant
 également foi, en un seul exemplaire, qui sera déposé dans les archives du Gouvernement des Pays-Bas et dont une copie certifiée conforme sera remise, par la voie
@@ -550,13 +551,13 @@ diplomatique, à chacun des Etats représentés à la Onzième session de la Con
 de La Haye de droit international privé.
 (Suivent les signatures)
 
-12
-
-Obtention des preuves à l'étranger en matière civile ou commerciale
+11
 
 0.274.132
 
-Champ d'application le 30 septembre 2005
+Procédure civile
+
+Champ d’application le 31 octobre 20117
 Etats parties
 
 Ratification
@@ -565,16 +566,20 @@ Déclaration de
 succession (S)
 
 Afrique du Sud* a
+Albanie* a
 Allemagne*
 Argentine* a
 Australie* a
-Barbade* a
+Barbade a
 Bélarus* a
+Bosnie et Herzégovine a
 Bulgarie* a
 Chine* a
 Hong Kong* b
 Macao* c
 Chypre* a
+Croatie* a
+Corée (Sud)* a
 Danemark*
 Espagne*
 Estonie* a
@@ -586,33 +591,34 @@ Finlande*
 France*
 Grèce*
 Hongrie* a
+Inde* a
+Islande* a
 Israël*
 Italie*
-Koweït* a
+Koweït a
 Lettonie* a
+Liechtenstein* a
 Lituanie* a
 Luxembourg*
+Malte* a
+Maroca
 Mexique* a
-Monaco* a
-Norvège*
-Pays-Bas*
-Aruba*
-Pologne* a
-Portugal*
-République tchèque*
-Roumanie* a
 
 8 juillet
+16 juillet
 27 avril
 8 mai
 23 octobre
 5 mars
 7 août
+16 juin
 23 novembre
 8 décembre
 16 juin
 16 décembre
 13 janvier
+1er octobre
+14 décembre
 20 juin
 22 mai
 2 février
@@ -624,35 +630,40 @@ Roumanie* a
 7 août
 18 janvier
 13 juillet
+7 février
+10 novembre
 19 juillet
 22 juin
 8 mai
 28 mars
+12 novembre
 2 août
 26 juillet
+24 février
+24 mars
 27 juillet
-17 janvier
-3 août
-8 avril
-28 mai
-13 février
-12 mars
-28 janvier
-21 août
+
+7
+
+12
 
 Entrée en vigueur
 
 1997 A
+2010 A
 1979
 1987 A
 1992 A
 1981 A
 2001 A
+2008 A
 1999 A
 1997 A
 1997
 1999
 1983 A
+2009 A
+2009 A
 1972
 1987
 1996 A
@@ -664,33 +675,34 @@ Entrée en vigueur
 1974
 2005
 2004 A
+2007 A
+2008 A
 1979
 1982
 2002 A
 1995 A
+2008 A
 2000 A
 1977
+2011 A
+2011 A
 1989 A
-1986 A
-1972
-1981
-1986
-1996 A
-1975
-1993 S
-2003 A
 
 11 juillet
+22 novembre
 26 juin
 13 janvier
 13 janvier
 13 janvier
 12 mars
+23 novembre
 12 mars
 12 mars
 1er juillet
 20 décembre
 13 janvier
+22 novembre
+22 novembre
 7 octobre
 21 juillet
 11 juillet
@@ -702,33 +714,34 @@ Entrée en vigueur
 6 octobre
 19 mars
 11 novembre
+23 novembre
+23 novembre
 17 septembre
 21 août
 11 novembre
 11 juillet
+23 novembre
 12 mars
 24 septembre
+22 novembre
+22 novembre
 13 janvier
-13 janvier
-7 octobre
-7 juin
-27 juillet
-11 juillet
-11 mai
-1er janvier
-11 novembre
 
 1998
+2011
 1979
 1995
 1995
 1995
 2002
+2009
 2002
 2002
 1997
 1999
 1995
+2011
+2011
 1972
 1987
 1998
@@ -740,27 +753,25 @@ Entrée en vigueur
 1974
 2005
 2005
+2009
+2009
 1979
 1982
 2005
 1998
+2009
 2002
 1977
+2011
+2011
 1995
-1995
-1972
-1981
-1986
-1998
-1975
-1993
-2005
 
-13
+RO 2005 1139 4989 et 2012 101. Une version du champ d’application mise à jour est
+publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+
+Obtention des preuves à l'étranger en matière civile ou commerciale
 
 0.274.132
-
-Procédure civile
 
 Etats parties
 
@@ -769,6 +780,14 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Monaco* a
+Norvège*
+Pays-Bas*
+Aruba*
+Pologne* a
+Portugal*
+République tchèque*
+Roumanie* a
 Royaume-Uni*
 Akrotiri et Dhekelia*
 Anguilla*
@@ -780,11 +799,12 @@ Iles Falkland et dépendances
 (Géorgie du Sud et îles
 Sandwich du Sud)*
 Jersey*
-Russiea
+Russie a
+Serbie* a
 Seychelles* a
 Singapour* a
 Slovaquie*
-Slovéniea
+Slovénie a
 Sri Lanka* a
 Suède*
 Suisse*
@@ -792,6 +812,14 @@ Turquie*
 Ukraine* a
 Venezuela* a
 
+17 janvier
+3 août
+8 avril
+28 mai
+13 février
+12 mars
+28 janvier
+21 août
 16 juillet
 25 juin
 3 juillet
@@ -800,10 +828,14 @@ Venezuela* a
 16 avril
 16 septembre
 
-*
-
-Entrée en vigueur
-
+1986 A
+1972
+1981
+1986
+1996 A
+1975
+1993 S
+2003 A
 1976
 1979 A
 1986 A
@@ -812,43 +844,72 @@ Entrée en vigueur
 1980 A
 1980 A
 
-26 novembre 1979 A
-6 janvier
-1987 A
-1er mai
-2001 A
-7 janvier
-2004 A
-27 octobre
-1978 A
-26 avril
-1993 S
-18 septembre 2000 A
-31 août
-2000 A
-2 mai
-1975
-2 novembre 1994
-13 août
-2004
-1er février
-2001 A
-1er novembre 1993 A
-
-14 septembre 1976
+13 janvier
+7 octobre
+7 juin
+27 juillet
+11 juillet
+11 mai
+1er janvier
+11 novembre
+14 septembre
 24 août
-1979
-1er septembre 1986
+1er septembre
 20 janvier
-1979
 18 janvier
-1986
 15 juin
+15 novembre
+
+1995
+1972
+1981
+1986
+1998
+1975
+1993
+2005
+1976
+1979
+1986
+1979
+1986
 1980
-15 novembre 1980
+1980
+
+26 novembre
+6 janvier
+1er mai
+2 juillet
+7 janvier
+27 octobre
+26 avril
+18 septembre
+31 août
+2 mai
+2 novembre
+13 août
+1er février
+1er novembre
+
+1979 A
+1987 A
+2001 A
+2010 A
+2004 A
+1978 A
+1993 S
+2000 A
+2000 A
+1975
+1994
+2004
+2001 A
+1993 A
+
 25 janvier
 7 mars
 12 mars
+22 novembre
 11 novembre
 13 janvier
 1er janvier
@@ -863,6 +924,7 @@ Entrée en vigueur
 1980
 1987
 2002
+2011
 2005
 1995
 1993
@@ -874,33 +936,54 @@ Entrée en vigueur
 2002
 1998
 
+*
+
+a
+b
+
+c
+
+Entrée en vigueur
+
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées
 au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site
 Internet de la Conférence de la Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus à
 la Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
-a L'adhésion est soumise à une procédure d'acceptation. La date d'entrée en vigueur est celle
-entre la Suisse et cet Etat partie ou ce territoire.
-b Jusqu'au 30 juin 1997, la convention était applicable à Hong Kong sur la base d'une
-déclaration d'extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
-Kong est devenue une Région administrative spéciale (RAS) de la République populaire
-de Chine. En vertu de la déclaration sino-britannique due 19 déc. 1984, les accords qui
-étaient applicables à Hong Kong avant sa rétrocession à la République populaire de Chine
-demeurent applicables à la RAS.
-c Suite à une déclaration de la République populaire de Chine du 16 déc. 1999, la convention
-est applicable à la Région administrative spéciale de Macao à partir du 20 déc. 1999.
+L’adhésion est soumise à une procédure d’acceptation. La date d’entrée en vigueur est
+celle entre la Suisse et cet Etat partie ou ce territoire.
+Jusqu’au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une
+déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
+Hong Kong est devenue une Région administrative spéciale (RAS) de la République
+populaire de Chine. En vertu de la déclaration sino-britannique due 19 déc. 1984,
+les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République
+populaire de Chine demeurent applicables à la RAS.
+Suite à une déclaration de la République populaire de Chine du 16 déc. 1999,
 
-14
-
-Obtention des preuves à l'étranger en matière civile ou commerciale
+13
 
 0.274.132
+
+Etats parties
+
+Procédure civile
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+la convention est applicable à la Région administrative spéciale de Macao à partir du
+20 déc. 1999.
 
 Réserves et déclarations
 Suisse
 1. Ad art. 1
-Se référant à l’art. 1, la Suisse estime que la convention s’applique de manière exclusive entre les Etats contractants. En outre, se référant aux conclusions de la
+Se référant à l’art. 1, la Suisse estime que la convention s’applique de manière
+exclusive entre les Etats contractants. En outre, se référant aux conclusions de la
 Commission spéciale réunie à La Haye en avril 1989, elle considère que, quelle que
 soit l’opinion des Etats contractants sur l’application exclusive de la convention,
 priorité doit être donnée en tout état de cause aux procédures prévues par celle-ci
@@ -914,12 +997,13 @@ Berne, qui se chargera de les transmettre aux autorités centrales compétentes.
 3. Ad art. 4, al. 2 et 3
 Conformément aux art. 33 et 35, la Suisse déclare, s’agissant de l’art. 4, al. 2 et 3,
 que les commissions rogatoires et leurs annexes doivent être rédigées dans la langue
-de l’autorité requise, c’est-à-dire en langue allemande, française ou italienne, ou accompagnées d’une traduction dans l’une de ces langues, en fonction de la région de
-Suisse dans laquelle elles doivent être exécutées. Les pièces constatant l’exécution
-seront libellées dans la langue officielle de l’autorité requise (cf. Liste des autorités
-suisses ci-après).
+de l’autorité requise, c’est-à-dire en langue allemande, française ou italienne, ou
+accompagnées d’une traduction dans l’une de ces langues, en fonction de la région
+de Suisse dans laquelle elles doivent être exécutées. Les pièces constatant l’exécution seront libellées dans la langue officielle de l’autorité requise (cf. Liste des
+autorités suisses ci-après).
 4. Ad art. 8
-Conformément à l’art. 35, al. 2, la Suisse déclare, s’agissant de l’art. 8, que les magistrats de l’autorité requérante d’un autre Etat contractant peuvent assister à
+Conformément à l’art. 35, al. 2, la Suisse déclare, s’agissant de l’art. 8, que les
+magistrats de l’autorité requérante d’un autre Etat contractant peuvent assister à
 l’exécution d’une commission rogatoire s’ils ont obtenu l’autorisation préalable de
 l’autorité d’exécution.
 5. Ad art. 15, 16 et 17
@@ -927,12 +1011,11 @@ Conformément à l’art. 35, la Suisse déclare que l’obtention des preuves s
 art. 15, 16 et 17 est subordonnée à une autorisation préalable du Département fédéral
 de justice et police. La demande d’autorisation doit être adressée à l’autorité centrale
 du canton où aura lieu l’acte d’instruction.
+14
 
-15
+Obtention des preuves à l'étranger en matière civile ou commerciale
 
 0.274.132
-
-Procédure civile
 
 6. Ad art. 23
 Conformément à l’art. 23, la Suisse déclare que les commissions rogatoires qui ont
@@ -940,7 +1023,7 @@ pour objet une procédure «pre-trial discovery of documents» ne seront pas ex�
 si:
 a)
 
-la demande n’a aucun rapport direct et nécessaire avec la procédure sous-jacente; ou
+la demande n’a aucun rapport direct et nécessaire avec la procédure sousjacente; ou
 
 b)
 
@@ -961,12 +1044,18 @@ Liste des autorités suisses
 a) Autorités centrales cantonales
 Une liste mise à jour des autorités centrales cantonales avec leurs coordonnées peut
 être consultée en ligne à l’adresse suivante:
-http:/www.ofj.admin.ch/rhf/d/service/recht/Kantonale-Zentralbehoerden.pdf
+www.rhf.admin.ch/rhf/fr/home/zivil/behoerden/zentral.html
 Pour déterminer l’autorité centrale compétente à raison du lieu, on peut consulter en
 ligne la banque de données des localités et tribunaux suisses à l’adresse suivante:
-http:/www.elorge.admin.ch
+www.elorge.admin.ch
 b) Autorités fédérales
 Département fédéral de Justice et Police, DFJP, Office fédéral de la justice,
 3003 Berne.
 
+15
+
+0.274.132
+
 16
+
+Procédure civile

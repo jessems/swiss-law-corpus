@@ -4,8 +4,8 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Übereinkommen vom 18. März 1970 über die Beweisaufnahme im Ausland in Zivil- oder Handelssachen"
 lang: "de"
-version: "2005-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20050930/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20050930-de-pdf-a.pdf"
+version: "2011-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20111031/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20111031-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,10 +21,11 @@ Von der Bundesversammlung genehmigt am 9. Juni 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 2. November 1994
 Inkrafttreten für die Schweiz am 1. Januar 1995
 
-(Stand am 15. November 2005)
+(Stand am 31. Oktober 2011)
 
 Die Unterzeichnerstaaten dieses Übereinkommens
-in dem Wunsch, die Übermittlung und Erledigung von Rechtshilfeersuchen zu erleichtern sowie die Angleichung der verschiedenen dabei angewandten Verfahrensweisen zu fördern,
+in dem Wunsch, die Übermittlung und Erledigung von Rechtshilfeersuchen zu
+erleichtern sowie die Angleichung der verschiedenen dabei angewandten Verfahrensweisen zu fördern,
 in der Absicht, die gegenseitige gerichtliche Zusammenarbeit in Zivil- oder Handelssachen wirksamer zu gestalten,
 haben beschlossen, zu diesem Zweck ein Übereinkommen zu schliessen, und haben
 die folgenden Bestimmungen vereinbart:
@@ -35,7 +36,8 @@ Art. 1
 In Zivil- oder Handelssachen kann die gerichtliche Behörde eines Vertragsstaats
 nach seinen innerstaatlichen Rechtsvorschriften die zuständige Behörde eines anderen Vertragsstaats ersuchen, eine Beweisaufnahme oder eine andere gerichtliche
 Handlung vorzunehmen.
-Um die Aufnahme von Beweisen, die nicht zur Verwendung in einem bereits anhängigen oder künftigen gerichtlichen Verfahren bestimmt sind, darf nicht ersucht werden.
+Um die Aufnahme von Beweisen, die nicht zur Verwendung in einem bereits anhängigen oder künftigen gerichtlichen Verfahren bestimmt sind, darf nicht ersucht
+werden.
 Der Ausdruck «andere gerichtliche Handlung» umfasst weder die Zustellung gerichtlicher Schriftstücke noch Massnahmen der Sicherung oder der Vollstreckung.
 
 AS 1994 2824, 1995 1085; BBl 1993 III 1261
@@ -52,10 +54,11 @@ Art. 2 Abs. 1 des BB vom 9. Juni 1994 (AS 1994 2807)
 Zivilrechtspflege
 
 Art. 2
-Jeder Vertragsstaat bestimmt eine Zentrale Behörde, die von einer gerichtlichen Behörde eines anderen Vertragsstaats ausgehende Rechtshilfeersuchen entgegennimmt
-und sie der zuständigen Behörde zur Erledigung zuleitet. Jeder Staat richtet die
-Zentrale Behörde nach Massgabe seines Rechts ein.
-Rechtshilfeersuchen werden der Zentralen Behörde des ersuchten Staates ohne Beteiligung einer weiteren Behörde dieses Staates übermittelt.
+Jeder Vertragsstaat bestimmt eine Zentrale Behörde, die von einer gerichtlichen
+Behörde eines anderen Vertragsstaats ausgehende Rechtshilfeersuchen entgegennimmt und sie der zuständigen Behörde zur Erledigung zuleitet. Jeder Staat richtet
+die Zentrale Behörde nach Massgabe seines Rechts ein.
+Rechtshilfeersuchen werden der Zentralen Behörde des ersuchten Staates ohne
+Beteiligung einer weiteren Behörde dieses Staates übermittelt.
 Art. 3
 Ein Rechtshilfeersuchen enthält folgende Angaben:
 a)
@@ -103,7 +106,10 @@ Eine Beglaubigung oder eine ähnliche Förmlichkeit darf nicht verlangt werden.
 Art. 4
 Das Rechtshilfeersuchen muss in der Sprache der ersuchten Behörde abgefasst oder
 von einer Übersetzung in diese Sprache begleitet sein.
-Jeder Vertragsstaat muss jedoch, sofern er nicht den Vorbehalt nach Artikel 33 gemacht hat, ein Rechtshilfeersuchen entgegennehmen, das in französischer oder englischer Sprache abgefasst oder von einer Übersetzung in eine dieser Sprachen begleitet ist.
+Jeder Vertragsstaat muss jedoch, sofern er nicht den Vorbehalt nach Artikel 33
+gemacht hat, ein Rechtshilfeersuchen entgegennehmen, das in französischer oder
+englischer Sprache abgefasst oder von einer Übersetzung in eine dieser Sprachen
+begleitet ist.
 Ein Vertragsstaat mit mehreren Amtssprachen, der aus Gründen seines innerstaatlichen Rechts Rechtshilfeersuchen nicht für sein gesamtes Hoheitsgebiet in einer
 dieser Sprachen entgegennehmen kann, muss durch eine Erklärung die Sprache
 bekannt geben, in der ein Rechtshilfeersuchen abgefasst oder in die es übersetzt sein
@@ -115,7 +121,8 @@ Beweisaufnahme im Ausland in Zivil- oder Handelssachen
 0.274.132
 
 muss, je nachdem, in welchem Teil seines Hoheitsgebiets es erledigt werden soll.
-Wird dieser Erklärung ohne hinreichenden Grund nicht entsprochen, so hat der ersuchende Staat die Kosten einer Übersetzung in die geforderte Sprache zu tragen.
+Wird dieser Erklärung ohne hinreichenden Grund nicht entsprochen, so hat der
+ersuchende Staat die Kosten einer Übersetzung in die geforderte Sprache zu tragen.
 Neben den in den Absätzen 1 bis 3 vorgesehenen Sprachen kann jeder Vertragsstaat
 durch eine Erklärung eine oder mehrere weitere Sprachen bekannt geben, in denen
 ein Rechtshilfeersuchen seiner Zentralen Behörde übermittelt werden kann.
@@ -136,7 +143,8 @@ vorzunehmenden Handlung benachrichtigt, damit die beteiligten Parteien und gegeb
 Art. 8
 Jeder Vertragsstaat kann erklären, dass Mitglieder der ersuchenden gerichtlichen
 Behörde eines anderen Vertragsstaats bei der Erledigung eines Rechtshilfeersuchens
-anwesend sein können. Hierfür kann die vorherige Genehmigung durch die vom erklärenden Staat bestimmte zuständige Behörde verlangt werden.
+anwesend sein können. Hierfür kann die vorherige Genehmigung durch die vom
+erklärenden Staat bestimmte zuständige Behörde verlangt werden.
 Art. 9
 Die gerichtliche Behörde verfährt bei der Erledigung eines Rechtshilfeersuchens
 nach den Formen, die ihr Recht vorsieht.
@@ -153,8 +161,9 @@ Zivilrechtspflege
 
 Art. 10
 Bei der Erledigung des Rechtshilfeersuchens wendet die ersuchte Behörde geeignete
-Zwangsmassnahmen in den Fällen und in dem Umfang an, wie sie das Recht des ersuchten Staates für die Erledigung eines Ersuchens inländischer Behörden oder eines
-zum gleichen Zweck gestellten Antrags einer beteiligten Partei vorsieht.
+Zwangsmassnahmen in den Fällen und in dem Umfang an, wie sie das Recht des
+ersuchten Staates für die Erledigung eines Ersuchens inländischer Behörden oder
+eines zum gleichen Zweck gestellten Antrags einer beteiligten Partei vorsieht.
 Art. 11
 Ein Rechtshilfeersuchen wird nicht erledigt, soweit die Person, die es betrifft, sich
 auf ein Recht zur Aussageverweigerung oder auf ein Aussageverbot beruft,
@@ -164,8 +173,7 @@ das nach dem Recht des ersuchten Staates vorgesehen ist oder
 
 b)
 
-das nach dem Recht des ersuchenden Staates vorgesehen und im Rechtshilfeersuchen bezeichnet oder erforderlichenfalls auf Verlangen der ersuchten
-Behörde von der ersuchenden Behörde bestätigt worden ist.
+das nach dem Recht des ersuchenden Staates vorgesehen und im Rechtshilfeersuchen bezeichnet oder erforderlichenfalls auf Verlangen der ersuchten Behörde von der ersuchenden Behörde bestätigt worden ist.
 
 Jeder Vertragsstaat kann erklären, dass er ausserdem Aussageverweigerungsrechte
 und Aussageverbote, die nach dem Recht anderer Staaten als des ersuchenden oder
@@ -190,8 +198,9 @@ Art. 13
 Die ersuchte Behörde leitet die Schriftstücke, aus denen sich die Erledigung eines
 Rechtshilfeersuchens ergibt, der ersuchenden Behörde auf demselben Weg zu, den
 diese für die Übermittlung des Ersuchens benutzt hat.
-Wird das Rechtshilfeersuchen ganz oder teilweise nicht erledigt, so wird dies der ersuchenden Behörde unverzüglich auf demselben Weg unter Angabe der Gründe für
-die Nichterledigung mitgeteilt.
+Wird das Rechtshilfeersuchen ganz oder teilweise nicht erledigt, so wird dies der
+ersuchenden Behörde unverzüglich auf demselben Weg unter Angabe der Gründe
+für die Nichterledigung mitgeteilt.
 Art. 14
 Für die Erledigung eines Rechtshilfeersuchens darf die Erstattung von Gebühren und
 Auslagen irgendwelcher Art nicht verlangt werden.
@@ -218,8 +227,12 @@ Beweisaufnahme durch diplomatische oder konsularische
 Vertreter und durch Beauftragte
 Art. 15
 In Zivil- oder Handelssachen kann ein diplomatischer oder konsularischer Vertreter
-eines Vertragsstaats im Hoheitsgebiet eines anderen Vertragsstaats und in dem Bezirk, in dem er sein Amt ausübt, ohne Anwendung von Zwang Beweis für ein Verfahren aufnehmen, das vor einem Gericht eines von ihm vertretenen Staates anhängig ist, wenn nur Angehörige desselben Staates betroffen sind.
-Jeder Vertragsstaat kann erklären, dass in dieser Art Beweis erst nach Vorliegen einer Genehmigung aufgenommen werden darf, welche die durch den erklärenden
+eines Vertragsstaats im Hoheitsgebiet eines anderen Vertragsstaats und in dem
+Bezirk, in dem er sein Amt ausübt, ohne Anwendung von Zwang Beweis für ein
+Verfahren aufnehmen, das vor einem Gericht eines von ihm vertretenen Staates
+anhängig ist, wenn nur Angehörige desselben Staates betroffen sind.
+Jeder Vertragsstaat kann erklären, dass in dieser Art Beweis erst nach Vorliegen
+einer Genehmigung aufgenommen werden darf, welche die durch den erklärenden
 Staat bestimmte zuständige Behörde auf einen von dem Vertreter oder in seinem
 Namen gestellten Antrag erteilt.
 Art. 16
@@ -280,18 +293,17 @@ a)
 
 so kann er alle Beweise aufnehmen, soweit dies nicht mit dem Recht des
 Staates, in dem Beweis aufgenommen werden soll, unvereinbar ist oder der
-nach den angeführten Artikeln erteilten Genehmigung widerspricht, und
+nach den angeführten Artikeln erteilten Genehmigung widerspricht, und un-
 
 Beweisaufnahme im Ausland in Zivil- oder Handelssachen
 
 0.274.132
 
-unter denselben Bedingungen auch einen Eid abnehmen oder eine Bekräftigung entgegennehmen;
+ter denselben Bedingungen auch einen Eid abnehmen oder eine Bekräftigung entgegennehmen;
 b)
 
-so ist jede Vorladung zum Erscheinen oder zur Mitwirkung an einer Beweisaufnahme in der Sprache des Ortes der Beweisaufnahme abzufassen oder
-eine Übersetzung in diese Sprache beizufügen, es sei denn, dass die durch
-die Beweisaufnahme betroffene Person dem Staat angehört, in dem das Verfahren anhängig ist;
+so ist jede Vorladung zum Erscheinen oder zur Mitwirkung an einer Beweisaufnahme in der Sprache des Ortes der Beweisaufnahme abzufassen oder eine Übersetzung in diese Sprache beizufügen, es sei denn, dass die durch die
+Beweisaufnahme betroffene Person dem Staat angehört, in dem das Verfahren anhängig ist;
 
 c)
 
@@ -341,8 +353,9 @@ diesem Übereinkommen ausschliesslich zuständig sind.
 Art. 26
 Jeder Vertragsstaat kann, wenn sein Verfassungsrecht dies gebietet, vom ersuchenden Staat die Erstattung der Kosten verlangen, die bei der Erledigung eines Rechtshilfeersuchens durch die Zustellung der Vorladung, die Entschädigung der einvernommenen Person und die Anfertigung eines Protokolls über die Beweisaufnahme
 entstehen.
-Hat ein Staat von den Bestimmungen des Absatzes 1 Gebrauch gemacht, so kann jeder andere Vertragsstaat von diesem Staat die Erstattung der entsprechenden Kosten
-verlangen.
+Hat ein Staat von den Bestimmungen des Absatzes 1 Gebrauch gemacht, so kann
+jeder andere Vertragsstaat von diesem Staat die Erstattung der entsprechenden
+Kosten verlangen.
 Art. 27
 Dieses Übereinkommen hindert einen Vertragsstaat nicht,
 a)
@@ -353,8 +366,7 @@ können;
 
 b)
 
-nach seinem innerstaatlichen Recht oder seiner innerstaatlichen Übung zuzulassen, dass Handlungen, auf die dieses Übereinkommen anwendbar ist,
-unter weniger einschränkenden Bedingungen vorgenommen werden;
+nach seinem innerstaatlichen Recht oder seiner innerstaatlichen Übung zuzulassen, dass Handlungen, auf die dieses Übereinkommen anwendbar ist, unter weniger einschränkenden Bedingungen vorgenommen werden;
 
 c)
 
@@ -410,9 +422,11 @@ Art. 31
 Zusatzvereinbarungen zu den Übereinkünften von 1905 und 1954, die Vertragsstaaten geschlossen haben, sind auch auf das vorliegende Übereinkommen anzuwenden, es sei denn, dass die beteiligten Staaten etwas anderes vereinbaren.
 Art. 32
 Unbeschadet der Artikel 29 und 31 berührt dieses Übereinkommen nicht die Übereinkommen, denen die Vertragsstaaten angehören oder angehören werden und die
-Bestimmungen über Rechtsgebiete enthalten, die durch dieses Übereinkommen geregelt sind.
+Bestimmungen über Rechtsgebiete enthalten, die durch dieses Übereinkommen
+geregelt sind.
 Art. 33
-Jeder Staat kann bei der Unterzeichnung, der Ratifikation oder dem Beitritt die Anwendung des Artikels 4 Absatz 2 sowie des Kapitels II ganz oder teilweise ausschliessen. Ein anderer Vorbehalt ist nicht zulässig.
+Jeder Staat kann bei der Unterzeichnung, der Ratifikation oder dem Beitritt die
+Anwendung des Artikels 4 Absatz 2 sowie des Kapitels II ganz oder teilweise ausschliessen. Ein anderer Vorbehalt ist nicht zulässig.
 Jeder Vertragsstaat kann einen Vorbehalt, den er gemacht hat, jederzeit zurücknehmen; der Vorbehalt wird am sechzigsten Tag nach der Notifikation der Rücknahme
 unwirksam.
 Hat ein Staat einen Vorbehalt gemacht, so kann jeder andere Staat, der davon berührt wird, die gleiche Regelung gegenüber dem Staat anwenden, der den Vorbehalt
@@ -425,9 +439,11 @@ Jeder Staat kann eine Erklärung jederzeit zurücknehmen oder ändern.
 5
 6
 
-SR 0.274.11
+[BS 12 277. AS 2009 7101]. Siehe heute: die Internationale Übereinkunft vom
+1. März 1954 (SR 0.274.12).
 SR 0.274.12
-SR 0.274.11
+[BS 12 277. AS 2009 7101]. Siehe heute: die Internationale Übereinkunft vom
+1. März 1954 (SR 0.274.12).
 SR 0.274.12
 
 9
@@ -494,13 +510,14 @@ Vertragsstaaten, die erklären, dass sie diesen Beitritt annehmen. Diese Erklär
 wird beim Ministerium für Auswärtige Angelegenheiten der Niederlande hinterlegt;
 dieses Ministerium übersendet jedem der Vertragsstaaten auf diplomatischem Weg
 eine beglaubigte Abschrift dieser Erklärung.
-Das Übereinkommen tritt zwischen dem beitretenden Staat und einem Staat, der erklärt hat, dass er den Beitritt annimmt, am sechzigsten Tag nach Hinterlegung der
+Das Übereinkommen tritt zwischen dem beitretenden Staat und einem Staat, der
+erklärt hat, dass er den Beitritt annimmt, am sechzigsten Tag nach Hinterlegung der
 Annahmeerklärung in Kraft.
 Art. 40
 Jeder Staat kann bei der Unterzeichnung, der Ratifikation oder dem Beitritt erklären,
-dass sich dieses Übereinkommen auf alle oder auf einzelne der Hoheitsgebiete erstreckt, deren internationale Beziehungen er wahrnimmt. Eine solche Erklärung wird
-wirksam, sobald das Übereinkommen für den Staat in Kraft tritt, der sie abgegeben
-hat.
+dass sich dieses Übereinkommen auf alle oder auf einzelne der Hoheitsgebiete
+erstreckt, deren internationale Beziehungen er wahrnimmt. Eine solche Erklärung
+wird wirksam, sobald das Übereinkommen für den Staat in Kraft tritt, der sie abgegeben hat.
 Jede spätere Erstreckung dieser Art wird dem Ministerium für Auswärtige Angelegenheiten der Niederlande notifiziert.
 Das Übereinkommen tritt für die Hoheitsgebiete, auf die es erstreckt wird, am sechzigsten Tag nach der in Absatz 2 erwähnten Notifikation in Kraft.
 Art. 41
@@ -565,20 +582,21 @@ diplomatischem Weg eine beglaubigte Abschrift übermittelt wird.
 
 Beweisaufnahme im Ausland in Zivil- oder Handelssachen
 
-Geltungsbereich am 30. September 2005
+Geltungsbereich am 31. Oktober 20118
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-In-Kraft-Treten
+Inkrafttreten
 
+Albanien* a
 Argentinien* a
 Australien* a
-Barbados* a
+Barbadosa
 Belarus* a
+Bosnien und Herzegowinaa
 Bulgarien* a
 China* a
 Hongkong* b
@@ -589,12 +607,19 @@ Estland* a
 Finnland*
 Frankreich*
 Griechenland*
+Indien* a
+Island* a
 Israel*
 Italien*
-Kuwait* a
+Korea (Süd-)* a
+Kroatien* a
+Kuwaita
 Lettland* a
+Liechtenstein* a
 Litauen* a
 Luxemburg*
+Malta* a
+Marokkoa
 Mexiko* a
 Monaco* a
 Niederlande*
@@ -605,19 +630,9 @@ Portugal*
 Rumänien* a
 Russlanda
 Schweden*
-Schweiz*
-Seychellen* a
-Singapur* a
-Slowakei*
-Sloweniena
-Spanien*
-Sri Lanka* a
-Südafrika* a
-Tschechische Republik*
-Türkei*
-Ukraine* a
-Ungarn* a
 
+16. Juli
+2010 B
 8. Mai
 1987 B
 23. Oktober
@@ -626,6 +641,8 @@ Ungarn* a
 1981 B
 7. August
 2001 B
+16. Juni
+2008 B
 23. November 1999 B
 8. Dezember 1997 B
 16. Juni
@@ -643,18 +660,29 @@ Ungarn* a
 1974
 18. Januar
 2005
+7. Februar
+2007 B
+10. November 2008 B
 19. Juli
 1979
 22. Juni
 1982
+14. Dezember 2009 B
+1. Oktober
+2009 B
 8. Mai
 2002 B
 28. März
 1995 B
+12. November 2008 B
 2. August
 2000 B
 26. Juli
 1977
+24. Februar
+2011 B
+24. März
+2011 B
 27. Juli
 1989 B
 17. Januar
@@ -675,7 +703,125 @@ Ungarn* a
 2001 B
 2. Mai
 1975
+
+22. November 2011
+13. Januar
+1995
+13. Januar
+1995
+13. Januar
+1995
+12. März
+2002
+23. November 2009
+12. März
+2002
+12. März
+2002
+1. Juli
+1997
+20. Dezember 1999
+7. Oktober
+1972
+26. Juni
+1979
+11. Juli
+1998
+6. Juni
+1976
+6. Oktober
+1974
+19. März
+2005
+23. November 2009
+23. November 2009
+17. September 1979
+21. August
+1982
+22. November 2011
+22. November 2011
+11. November 2005
+11. Juli
+1998
+23. November 2009
+12. März
+2002
+24. September 1977
+22. November 2011
+22. November 2011
+13. Januar
+1995
+13. Januar
+1995
+7. Juni
+1981
+27. Juli
+1986
+7. Oktober
+1972
+11. Juli
+1998
+11. Mai
+1975
+11. November 2005
+12. März
+2002
+1. Juli
+1975
+
+8
+
+AS 2005 1139 4989 und 2012 101. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+13
+
+0.274.132
+
+Zivilrechtspflege
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Schweiz*
+Serbien* a
+Seychellen* a
+Singapur* a
+Slowakei*
+Sloweniena
+Spanien*
+Sri Lanka* a
+Südafrika* a
+Tschechische Republik*
+Türkei*
+Ukraine* a
+Ungarn* a
+Venezuela* a
+Vereinigte Staaten*
+Amerikanische Jungferninseln
+Guam
+Puerto Rico
+Vereinigtes Königreich*
+Akrotiri und Dhekelia*
+Anguilla*
+Falkland-Inseln und abhängige
+Gebiete (Südgeorgien und
+Südliche Sandwich-Inseln)*
+Gibraltar*
+Guernsey*
+Insel Man*
+Jersey*
+Kaimaninseln*
+Zypern* a
+
 2. November 1994
+2. Juli
+2010 B
 7. Januar
 2004 B
 27. Oktober
@@ -697,64 +843,25 @@ Ungarn* a
 2001 B
 13. Juli
 2004 B
-
-13. Januar
-1995
-13. Januar
-1995
-13. Januar
-1995
-12. März
-2002
-12. März
-2002
-12. März
-2002
-1. Juli
-1997
-20. Dezember 1999
-7. Oktober
+1. November 1993 B
+8. August
 1972
-26. Juni
-1979
-11. Juli
-1998
-6. Juni
+9. Februar
+1973 B
+9. Februar
+1973 B
+9. Februar
+1973 B
+16. Juli
 1976
-6. Oktober
-1974
-19. März
-2005
-17. September 1979
-21. August
-1982
-11. November 2005
-11. Juli
-1998
-12. März
-2002
-24. September 1977
-13. Januar
-1995
-13. Januar
-1995
-7. Juni
-1981
-27. Juli
-1986
-7. Oktober
-1972
-11. Juli
-1998
-11. Mai
-1975
-11. November 2005
-12. März
-2002
-1. Juli
-1975
+25. Juni
+1979 B
+3. Juli
+1986 B
+
 1. Januar
 1995
+22. November 2011
 11. November 2005
 13. Januar
 1995
@@ -775,55 +882,6 @@ Ungarn* a
 12. März
 2002
 11. November 2005
-13
-
-0.274.132
-
-Zivilrechtspflege
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-In-Kraft-Treten
-
-Venezuela* a
-Vereinigte Staaten*
-Amerikanische Jungferninseln
-Guam
-Puerto Rico
-Vereinigtes Königreich*
-Akrotiri und Dhekelia*
-Anguilla*
-Falkland-Inseln und abhängige
-Gebiete (Südgeorgien und
-Südliche Sandwich-Inseln)*
-Gibraltar*
-Guernsey*
-Insel Man*
-Jersey*
-Kaimaninseln*
-Zypern* a
-
-1. November 1993 B
-8. August
-1972
-9. Februar
-1973 B
-9. Februar
-1973 B
-9. Februar
-1973 B
-16. Juli
-1976
-25. Juni
-1979 B
-3. Juli
-1986 B
-
 11. Juli
 1998
 7. Oktober
@@ -871,12 +929,14 @@ b
 
 c
 
+14
+
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
 der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-Der Beitritt unterliegt dem Annahmeverfahren. Das Datum des In-Kraft-Tretens ist jenes
+Der Beitritt unterliegt dem Annahmeverfahren. Das Datum des Inkrafttretens ist jenes
 zwischen der Schweiz und diesem Vertragsstaat, bzw. Hoheitsgebiet.
 Bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des
 Vereinigten Königreiches in Hong Kong anwendbar. Seit dem 1. Juli 1997 bildet Hong
@@ -887,6 +947,10 @@ auch in der SAR anwendbar.
 Auf Grund einer Erklärung der Volksrepublik China vom 16. Dez. 1999 ist das Übereink.
 seit dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
 
+Beweisaufnahme im Ausland in Zivil- oder Handelssachen
+
+0.274.132
+
 Vorbehalte und Erklärungen
 Schweiz
 1. Zu Art. 1
@@ -896,12 +960,6 @@ die Schlussfolgerungen der Haager Sonderkommission vom April 1989 der Ansicht,
 dass, ungeachtet der Auffassung der Vertragsstaaten über den ausschliesslichen
 Charakter des Übereinkommens, bei Ersuchen um Beweisaufnahme im Ausland den
 vom Übereinkommen vorgesehenen Verfahren der Vorzug zu geben ist.
-14
-
-Beweisaufnahme im Ausland in Zivil- oder Handelssachen
-
-0.274.132
-
 2. Zu den Art. 2 und 24
 Gemäss Artikel 35 Absatz 1 bezeichnet die Schweiz als Zentralbehörden im Sinne
 von Artikel 2 und 24 des Übereinkommens die nachstehend genannten kantonalen
@@ -923,6 +981,13 @@ Artikel 15, 16 und 17 eine vorherige Genehmigung voraussetzt, die vom Eidgenöss
 Gemäss Artikel 23 erklärt die Schweiz, dass Rechtshilfeersuchen, die ein «pre-trial
 discovery of documents»-Verfahren zum Gegenstand haben, abgelehnt werden,
 wenn:
+
+15
+
+0.274.132
+
+Zivilrechtspflege
+
 a)
 
 das Ersuchen keine direkte und notwendige Beziehung mit dem zugrunde
@@ -936,26 +1001,18 @@ Verfügungsgewalt befinden oder befunden haben; oder
 
 c)
 
-von einer Person verlangt wird, sie solle auch andere als die im Rechtshilfebegehren spezifizierten Urkunden vorlegen, die sich vermutlich in ihrem
-Besitz, ihrem Gewahrsam oder ihrer Verfügungsgewalt befinden; oder
+von einer Person verlangt wird, sie solle auch andere als die im Rechtshilfebegehren spezifizierten Urkunden vorlegen, die sich vermutlich in ihrem Besitz, ihrem Gewahrsam oder ihrer Verfügungsgewalt befinden; oder
 
 d)
 
 schutzwürdige Interessen der Betroffenen gefährdet sind.
 
-15
-
-0.274.132
-
-Zivilrechtspflege
-
 Liste der schweizerischen Behörden
 a) kantonale Zentralbehörden
-Eine aktualisierte Liste der kantonalen Zentralebehörden mit den vollständigen
-Adressen ist im Internet an folgender Adresse abrufbar:
-http:/www.ofj.admin.ch/rhf/d/service/recht/Kantonale-Zentralbehoerden.pdf
+Eine aktualisierte Liste der kantonalen Zentralbehörden mit den vollständigen Adressen ist im Internet an folgender Adresse abrufbar:
+www.rhf.admin.ch/rhf/de/home/zivil/behoerden/zentral.html
 Die örtlich zuständige schweizerische Behörde kann im Internet auf der Orts- und
-Gerichtsdatenbank Schweiz ermittelt werden: http:/www.elorge.admin.ch
+Gerichtsdatenbank Schweiz ermittelt werden: www.elorge.admin.ch
 b) Bundesbehörden
 Eidgenössisches Justiz- und Polizeidepartement, EJPD, Bundesamt für Justiz,
 3003 Bern.

@@ -4,8 +4,8 @@ sr: "0.274.132"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824"
 title: "Convenzione del 18 marzo 1970 sull'assunzione all'estero delle prove in materia civile o commerciale"
 lang: "it"
-version: "2005-09-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20050930/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20050930-it-pdf-a.pdf"
+version: "2011-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/2824_2824_2824/20111031/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-2824_2824_2824-20111031-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 9 giugno 19942
 Istrumento di ratificazione depositato dalla Svizzera il 2 novembre 1994
 Entrata in vigore per la Svizzera il 1° gennaio 1995
 
-(Stato 15 novembre 2005)
+(Stato 31 ottobre 2011)
 
 Gli Stati firmatari della presente Convenzione,
 desiderando facilitare la trasmissione e l’esecuzione delle Commissioni rogatorie
@@ -35,7 +35,8 @@ Capitolo I:
 Commissioni rogatorie
 Art. 1
 L’Autorità giudiziaria di uno Stato contraente può, in materia civile o commerciale,
-conformemente alle disposizioni della propria legislazione, chiedere a mezzo di rogatoria all’autorità competente di un altro Stato contraente di compiere ogni atto
+conformemente alle disposizioni della propria legislazione, chiedere a mezzo di
+rogatoria all’autorità competente di un altro Stato contraente di compiere ogni atto
 d’istruttoria, nonché ogni altro atto giudiziario.
 Non può essere richiesto un atto di istruttoria per permettere alle parti di ottenere
 mezzi di prova che non siano destinati ad essere utilizzati in un procedimento in corso
@@ -111,10 +112,10 @@ Tuttavia, ogni Stato contraente deve accettare l’atto rogatorio redatto in lin
 vi si sia opposto formulando la riserva prevista dall’articolo 33.
 Ogni Stato contraente che abbia più lingue ufficiali e non possa, per motivi di diritto
 interno, accettare le rogatorie in una di tali lingue per il suo intero territorio, deve far
-conoscere, a mezzo di dichiarazione, la lingua in cui l’atto rogatorio deve essere redatto o tradotto in vista della sua esecuzione nelle parti del proprio territorio che abbia
-indicato. In caso di mancata osservanza, senza validi motivi, dell’obbligo derivante da
-tale dichiarazione, le spese di traduzione nella lingua voluta sono a carico dello Stato
-richiedente.
+conoscere, a mezzo di dichiarazione, la lingua in cui l’atto rogatorio deve essere
+redatto o tradotto in vista della sua esecuzione nelle parti del proprio territorio che
+abbia indicato. In caso di mancata osservanza, senza validi motivi, dell’obbligo derivante da tale dichiarazione, le spese di traduzione nella lingua voluta sono a carico
+dello Stato richiedente.
 Ogni Stato contraente può, mediante una dichiarazione in tal senso, far conoscere la
 lingua o le lingue diverse da quelle previste dai precedenti capoversi nelle quali l’atto
 rogatorio può essere inviato alla propria Autorità centrale.
@@ -204,9 +205,7 @@ motivi.
 Art. 14
 L’esecuzione di una rogatoria non può dar luogo al rimborso di tasse o diritti qualunque sia la loro natura.
 Tuttavia, lo Stato richiesto ha il diritto di esigere dallo Stato richiedente il rimborso
-delle indennità pagate agli esperti ed agli interpreti nonché delle spese risultanti
-dall’applicazione di una particolare procedura richiesta dallo Stato richiedente, in
-conformità del comma 2 dell’articolo 9.
+delle indennità pagate agli esperti ed agli interpreti nonché delle spese risultanti dall’applicazione di una particolare procedura richiesta dallo Stato richiedente, in conformità del comma 2 dell’articolo 9.
 L’autorità richiesta, la cui legislazione lasci alle parti la cura di raccogliere le prove e
 che non sia in grado di eseguire essa stessa la rogatoria, può incaricare una persona
 abilitata a tal fine, previo il consenso dell’autorità richiedente. Nel richiedere tale
@@ -281,8 +280,7 @@ adeguati e previsti dal proprio diritto interno.
 Art. 19
 L’autorità competente, nel dare l’autorizzazione di cui agli articoli 15, 16 e 17 o in
 applicazione di quanto previsto dall’articolo 18, può determinare le condizioni che
-essa ritiene convenienti, con particolare riguardo all’ora, alla data e al luogo
-dell’istruttoria. Essa può inoltre richiedere che tale ora, data e luogo le siano notificate
+essa ritiene convenienti, con particolare riguardo all’ora, alla data e al luogo dell’istruttoria. Essa può inoltre richiedere che tale ora, data e luogo le siano notificate
 con notevole anticipo ed in tempo utile; in tal caso, un rappresentante della detta
 autorità, può essere presente all’istruttoria.
 Art. 20
@@ -412,8 +410,7 @@ gli articoli da 8 a 16 delle Convenzioni relative alla procedura civile, firmate
 rispettivamente il 17 luglio 19053 e il 1° marzo 19544, nella misura in cui i detti Stati
 sono Parti dell’una o dell’altra di tali Convenzioni.
 Art. 30
-La presente Convenzione non pregiudica l’applicazione dell’articolo 23 della
-Convenzione del 19055, né dell’articolo 24 di quella del 19546.
+La presente Convenzione non pregiudica l’applicazione dell’articolo 23 della Convenzione del 19055, né dell’articolo 24 di quella del 19546.
 Art. 31
 Gli accordi aggiuntivi alle Convenzioni del 1905 e del 1954, conclusi fra gli Stati
 contraenti sono ritenuti ugualmente applicabili alla presente Convenzione, a meno che
@@ -422,7 +419,6 @@ Art. 32
 Fatta salva l’applicazione degli articoli 29 e 31, la presente Convenzione non deroga
 alle Convenzioni di cui siano o saranno Parti gli Stati contraenti e che contengono
 delle disposizioni sulle materie regolate dalla presente Convenzione.
-
 3
 4
 5
@@ -430,9 +426,11 @@ delle disposizioni sulle materie regolate dalla presente Convenzione.
 
 8
 
-RS 0.274.11
+[CS 12 257. RU 2009 7101]. Vedi ora: Convenzione del 1° marzo 1954 relativa alla
+procedura civile (RS 0.274.12).
 RS 0.274.12
-RS 0.274.11
+[CS 12 257. RU 2009 7101]. Vedi ora: Convenzione del 1° marzo 1954 relativa alla
+procedura civile (RS 0.274.12).
 RS 0.274.12
 
 Assunzione all’estero delle prove in materia civile o commerciale
@@ -499,7 +497,8 @@ delle Nazioni Unite o di una istituzione specializzata di quest’ultima, o Part
 Statuto della Corte internazionale di Giustizia 7 potrà aderire alla presente Convenzione dopo la sua entrata in vigore in base al primo comma dell’articolo 38.
 Lo strumento di adesione sarà depositato presso il Ministero degli Affari Esteri dei
 Paesi Bassi.
-La Convenzione entrerà in vigore, per lo Stato aderente, sessanta giorni dopo il deposito del proprio strumento di adesione.
+La Convenzione entrerà in vigore, per lo Stato aderente, sessanta giorni dopo il
+deposito del proprio strumento di adesione.
 L’adesione non avrà effetto che nei rapporti tra lo Stato aderente e gli Stati contraenti
 che avranno dichiarato di accettare tale adesione. Tale dichiarazione sarà depositata
 presso il Ministero degli Affari Esteri dei Paesi Bassi; detto Ministero ne invierà, per
@@ -537,8 +536,7 @@ Assunzione all’estero delle prove in materia civile o commerciale
 La denuncia non avrà efficacia che nei riguardi dello Stato che l’avrà notificata. La
 Convenzione resterà in vigore per gli altri Stati contraenti.
 Art. 42
-Il Ministero degli Affari Esteri dei Paesi Bassi notificherà agli Stati previsti dall’articolo 37, nonché agli Stati che avranno aderito in conformità delle disposizioni
-dell’articolo 39:
+Il Ministero degli Affari Esteri dei Paesi Bassi notificherà agli Stati previsti dall’articolo 37, nonché agli Stati che avranno aderito in conformità delle disposizioni dell’articolo 39:
 a)
 
 le firme e le ratifiche previste dall’articolo 37;
@@ -577,7 +575,7 @@ sul diritto internazionale privato.
 
 Procedura civile
 
-Campo d’applicazione il 30 settembre 2005
+Campo d’applicazione 31 ottobre 20118
 Stati partecipanti
 
 Ratifica
@@ -585,30 +583,204 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Albania* a
 Argentina* a
 Australia* a
-Barbados* a
+Barbados a
 Belarus* a
+Bosnia ed Erzegovina
 Bulgaria* a
+Ceca, Repubblica*
 Cina* a
 Hong Kong* b
 Macao* c
 Cipro* a
+Corea del Sud* a
+Croazia* a
 Danimarca*
 Estonia* a
 Finlandia*
 Francia*
 Germania*
 Grecia*
+India* a
+Islanda* a
 Israele*
 Italia*
-Kuwait* a
+Kuwait*
 Lettonia* a
+Liechtenstein* a
 Lituania* a
 Lussemburgo*
+Malta* a
+Maroccoa
 Messico* a
 Monaco* a
 Norvegia*
+
+16 luglio
+8 maggio
+23 ottobre
+5 marzo
+7 agosto
+16 giugno
+23 novembre
+28 gennaio
+8 dicembre
+16 giugno
+16 dicembre
+13 gennaio
+14 dicembre
+1° ottobre
+20 giugno
+2 febbraio
+7 aprile
+7 agosto
+27 aprile
+18 gennaio
+7 febbraio
+10 novembre
+19 luglio
+22 giugno
+8 maggio
+28 marzo
+12 novembre
+2 agosto
+26 luglio
+24 febbraio
+24 marzo
+27 luglio
+17 gennaio
+3 agosto
+
+8
+
+12
+
+Entrata in vigore
+
+2010 A
+1987 A
+1992 A
+1981 A
+2001 A
+2008 A
+1999 A
+1993 S
+1997 A
+1997
+1999
+1983 A
+2009 A
+2009 A
+1972
+1996 A
+1976
+1974
+1979
+2005
+2007 A
+2008 A
+1979
+1982
+2002 A
+1995 A
+2008 A
+2000 A
+1977
+2011 A
+2011 A
+1989 A
+1986 A
+1972
+
+22 novembre
+13 gennaio
+13 gennaio
+13 gennaio
+12 marzo
+23 novembre
+12 marzo
+1° gennaio
+12 marzo
+1° luglio
+20 dicembre
+13 gennaio
+22 novembre
+22 novembre
+7 ottobre
+11 luglio
+6 giugno
+6 ottobre
+26 giugno
+19 marzo
+23 novembre
+23 novembre
+17 settembre
+21 agosto
+11 novembre
+11 luglio
+23 novembre
+12 marzo
+24 settembre
+22 novembre
+22 novembre
+13 gennaio
+13 gennaio
+7 ottobre
+
+2011
+1995
+1995
+1995
+2002
+2009
+2002
+1993
+2002
+1997
+1999
+1995
+2011
+2011
+1972
+1998
+1976
+1974
+1979
+2005
+2009
+2009
+1979
+1982
+2005
+1998
+2009
+2002
+1977
+2011
+2011
+1995
+1995
+1972
+
+RU 2005 1139 4989 e 2012 101.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
+
+Assunzione all’estero delle prove in materia civile o commerciale
+
+0.274.132
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Entrata in vigore
+
 Paesi Bassi*
 Aruba*
 Polonia* a
@@ -624,34 +796,26 @@ Isole Falkland e dipendenze
 (Georgia del Sud e
 Isole Sandwich del Sud)*
 Jersey*
-Repubblica Ceca*
 Romania* a
 Russiaa
+Seicelle* a
+Serbia* a
+Singapore* a
+Slovacchia*
+Slovenia a
+Spagna*
+Sri Lanka* a
+Stati Uniti*
+Guam
+Isole Vergini americane
+Portorico
+Sudafrica* a
+Svezia*
+Svizzera*
+Turchia*
+Ucraina* a
+Ungheria* a
 
-8 maggio
-23 ottobre
-5 marzo
-7 agosto
-23 novembre
-8 dicembre
-16 giugno
-16 dicembre
-13 gennaio
-20 giugno
-2 febbraio
-7 aprile
-7 agosto
-27 aprile
-18 gennaio
-19 luglio
-22 giugno
-8 maggio
-28 marzo
-2 agosto
-26 luglio
-27 luglio
-17 gennaio
-3 agosto
 8 aprile
 28 maggio
 13 febbraio
@@ -664,30 +828,6 @@ Russiaa
 16 aprile
 16 settembre
 
-1987 A
-1992 A
-1981 A
-2001 A
-1999 A
-1997 A
-1997
-1999
-1983 A
-1972
-1996 A
-1976
-1974
-1979
-2005
-1979
-1982
-2002 A
-1995 A
-2000 A
-1977
-1989 A
-1986 A
-1972
 1981
 1986
 1996 A
@@ -700,30 +840,6 @@ Russiaa
 1980 A
 1980 A
 
-13 gennaio
-13 gennaio
-13 gennaio
-12 marzo
-12 marzo
-12 marzo
-1° luglio
-20 dicembre
-13 gennaio
-7 ottobre
-11 luglio
-6 giugno
-6 ottobre
-26 giugno
-19 marzo
-17 settembre
-21 agosto
-11 novembre
-11 luglio
-12 marzo
-24 settembre
-13 gennaio
-13 gennaio
-7 ottobre
 7 giugno
 27 luglio
 11 luglio
@@ -736,30 +852,6 @@ Russiaa
 15 giugno
 15 novembre
 
-1995
-1995
-1995
-2002
-2002
-2002
-1997
-1999
-1995
-1972
-1998
-1976
-1974
-1979
-2005
-1979
-1982
-2005
-1998
-2002
-1977
-1995
-1995
-1972
 1981
 1986
 1998
@@ -774,60 +866,10 @@ Russiaa
 
 26 novembre
 6 gennaio
-28 gennaio
 21 agosto
 1° maggio
-
-1979 A
-1987 A
-1993 S
-2003 A
-2001 A
-
-25 gennaio
-7 marzo
-1° gennaio
-11 novembre
-12 marzo
-
-1980
-1987
-1993
-2005
-2002
-
-12
-
-Entrata in vigore
-
-Assunzione all’estero delle prove in materia civile o commerciale
-
-Stati partecipanti
-
-Ratifica
-Adesione (A)
-Dichiarazione di
-successione (S)
-
-Seicelle* a
-Singapore* a
-Slovacchia*
-Sloveniaa
-Spagna*
-Sri Lanka* a
-Stati Uniti*
-Guam
-Isole Vergini americane
-Portorico
-Sudafrica* a
-Svezia*
-Svizzera*
-Turchia*
-Ucraina* a
-Ungheria* a
-Venezuela* a
-
 7 gennaio
+2 luglio
 27 ottobre
 26 aprile
 18 settembre
@@ -843,20 +885,13 @@ Venezuela* a
 13 agosto
 1° febbraio
 13 luglio
-1° novembre
 
-*
-
-a
-b
-
-c
-
-0.274.132
-
-Entrata in vigore
-
+1979 A
+1987 A
+2003 A
+2001 A
 2004 A
+2010 A
 1978 A
 1993 S
 2000 A
@@ -872,9 +907,13 @@ Entrata in vigore
 2004
 2001 A
 2004 A
-1993 A
 
+25 gennaio
+7 marzo
 11 novembre
+12 marzo
+11 novembre
+22 novembre
 13 gennaio
 1° gennaio
 12 marzo
@@ -890,9 +929,13 @@ Entrata in vigore
 12 ottobre
 12 marzo
 11 novembre
-11 luglio
 
+1980
+1987
 2005
+2002
+2005
+2011
 1995
 1993
 2002
@@ -908,57 +951,85 @@ Entrata in vigore
 2004
 2002
 2005
-1998
 
-Riserve e dichiarazioni.
-Le riserve e dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella
-RU. I testi francese e inglese si possono consultare sul Sito Internet della Conferenza
-dell’Aja: http://hcch.e-vision.nl/index_fr.php od ottenere presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-L’adesione è sottoposta a una procedura d’accettazione. La data d’entrata in vigore è quella
-tra la Svizzera e questo Stato parte o questo territorio.
-Fino al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una dichiarazione
-d’estensione territoriale della Gran Bretagna. Dal 1° lug. 1997 Hong Kong è diventata una
-Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
-dichiarazione sino-britannica del 19 dic. 1984 gli accordi che erano applicabili a Hong
-Kong prima della sua retrocessione alla Repubblica Popolare Cinese restano applicabili alla
-RAS.
-In base a una dichiarazione della Repubblica Popolare Cinese del 16 dic. 1999 la
-Conv. è applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
-
-Riserve e dichiarazioni
-Svizzera
-1. Ad art. 1
-Con riferimento all’articolo 1, la Svizzera ritiene che la Convenzione debba applicarsi
-esclusivamente agli Stati contraenti. Inoltre, riferendosi alle conclusioni della Commissione speciale riunitasi all’Aja nell’aprile 1989, ritiene che, indipendentemente
-dall’opinione degli Stati contraenti circa l’applicazione esclusiva della
-Convenzione, comunque dev’essere data priorità alle procedure previste nella stessa
-per le domande di assunzione di prove all’estero.
 13
 
 0.274.132
 
 Procedura civile
 
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Venezuela* a
+
+1° novembre
+
+*
+
+a
+b
+
+c
+
+Entrata in vigore
+
+1993 A
+
+11 luglio
+
+1998
+
+Riserve e dichiarazioni.
+Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU. Il
+testo, in francese e inglese, può essere consultato sul sito Internet della Conferenza
+dell’Aja: http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+L’adesione è sottoposta a una procedura d’accettazione. La data d’entrata in vigore è quella
+tra la Svizzera e questo Stato parte o questo territorio.
+Fino al 30 giu. 1997, la Conv. era applicabile ad Hong Kong in base a une dichiarazione
+d'estensione territoriale della Gran Bretagna. Dal 1° lug. 1997, Hong Kong è diventata una
+Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
+dichiarazione sino-britannica del 19 dic. 1984, gli accordi che erano applicabili ad Hong
+Kong prima della sua retrocessione alle Repubblica Popolare Cinese restano applicabili alla
+RAS.
+In base a una dichiarazione della Repubblica Popolare Cinese del 16 dic. 1999, la Conv. è
+applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
+
+Riserve e dichiarazioni
+Svizzera
+1. Ad art. 1
+Con riferimento all’articolo 1, la Svizzera ritiene che la Convenzione debba applicarsi
+esclusivamente agli Stati contraenti. Inoltre, riferendosi alle conclusioni della Commissione speciale riunitasi all’Aja nell’aprile 1989, ritiene che, indipendentemente
+dall’opinione degli Stati contraenti circa l’applicazione esclusiva della Convenzione,
+comunque dev’essere data priorità alle procedure previste nella stessa per le domande
+di assunzione di prove all’estero.
 2. Ad art. 2 e 24
 Conformemente all’articolo 35 comma 1, la Svizzera designa le autorità cantonali
-enumerate più sotto quali autorità centrali ai sensi degli articoli 2 e 24 della
-Convenzione. Le domande di assunzione di prove o di compimento di qualsiasi altro
-atto giudiziario possono pure essere indirizzate al Dipartimento federale di giustizia e
+enumerate più sotto quali autorità centrali ai sensi degli articoli 2 e 24 della Convenzione. Le domande di assunzione di prove o di compimento di qualsiasi altro atto
+giudiziario possono pure essere indirizzate al Dipartimento federale di giustizia e
 polizia a Berna che si incarica di trasmetterle alle autorità centrali competenti.
 3. Ad art. 4 commi 2 e 3
 Conformemente agli articoli 33 e 35, la Svizzera dichiara che per quanto concerne
-l’articolo 4 commi 2 e 3 le rogatorie ed i loro allegati devono essere redatti nella
-lingua dell’autorità richiesta, vale a dire in tedesco, francese o italiano oppure
-accompagnati da una traduzione in una di queste lingue, a seconda della regione della
+l’articolo 4 commi 2 e 3 le rogatorie ed i loro allegati devono essere redatti nella lingua dell’autorità richiesta, vale a dire in tedesco, francese o italiano oppure accompagnati da una traduzione in una di queste lingue, a seconda della regione della
 Svizzera in cui devono essere eseguite. I documenti che constatano l’esecuzione sono
 redatti nella lingua ufficiale dell’autorità richiesta (cfr. lista delle autorità svizzere più
 sotto).
+
+14
+
+Assunzione all’estero delle prove in materia civile o commerciale
+
+0.274.132
+
 4. Ad art. 8
 Conformemente all’articolo 35 comma 2, la Svizzera dichiara che per quanto riguarda
 l’articolo 8 i magistrati dell’autorità richiedente di un altro Stato contraente possono
-assistere all’esecuzione di una commissione rogatoria se hanno ottenuto
-l’autorizzazione preliminare dell’autorità d’esecuzione.
+assistere all’esecuzione di una commissione rogatoria se hanno ottenuto l’autorizzazione preliminare dell’autorità d’esecuzione.
 5. Ad art. 15, 16 e 17
 Conformemente all’articolo 35, la Svizzera dichiara che l’assunzione di prove
 secondo gli articoli 15, 16 e 17 è subordinata all’autorizzazione preliminare del Dipartimento federale di giustizia e polizia. La domanda di autorizzazione dev’essere
@@ -966,9 +1037,6 @@ indirizzata all’autorità centrale del Cantone in cui ha luogo l’atto istrut
 6. Ad art. 23
 Conformemente all’articolo 23, la Svizzera dichiara che le rogatorie aventi per
 oggetto una procedura di «pre-trial discovery of documents» non sono eseguite se:
-
-14
-
 a)
 
 la domanda non ha un legame diretto e necessario con la procedura di cui si
@@ -990,21 +1058,17 @@ d)
 rischiano di essere compromessi interessi degni di protezione delle persone
 coinvolte.
 
-Assunzione all’estero delle prove in materia civile o commerciale
-
-0.274.132
-
 Lista delle autorità svizzere
 a) Autorità centrali cantonali
 Una lista aggiornata delle autorità centrali cantonali con gli indirizzi completi può
 essere consultata all’indirizzo seguente:
-http:/www.ofj.admin.ch/rhf/d/service/recht/Kantonale-Zentralbehoerden.pdf
+www.rhf.admin.ch/rhf/it/home/zivil/behoerden/zentral.html
 Per determinare l’autorità svizzera competente per luogo si può consultare la banca
 dati delle località e dei tribunali svizzeri all’indirizzo seguente:
-http:/www.elorge.admin.ch
+www.elorge.admin.ch
 b) Autorità federali
-Dipartimento federale di giustizia e polizia, DFGP, Ufficio federale di giustizia, 3003
-Berna.
+Dipartimento federale di giustizia e polizia, DFGP, Ufficio federale di giustizia,
+3003 Berna.
 
 15
 
