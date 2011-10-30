@@ -4,8 +4,8 @@ sr: "946.231.128.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/60"
 title: "Verordnung vom 19. Januar 2011 über Massnahmen gegen gewisse Personen aus Côte d'Ivoire"
 lang: "de"
-version: "2011-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110726/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110726-de-pdf-a.pdf"
+version: "2011-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20111031/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20111031-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ aus Côte d’Ivoire
 
 946.231.128.9
 
-vom 19. Januar 2011 (Stand am 26. Juli 2011)
+vom 19. Januar 2011 (Stand am 31. Oktober 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 184 Absatz 3 der Bundesverfassung1,
@@ -181,8 +181,8 @@ durch Beteiligung an Desinformationskampagnen im Zusammenhang mit den Präsident
 4
 
 Bereinigt gemäss Ziff. I der V des EDA vom 15. Febr. 2011 (AS 2011 659), vom
-31. Mai 2011 (AS 2011 2421) und vom 26. Juli 2011, in Kraft seit 26. Juli 2011
-(AS 2011 3571).
+31. Mai 2011 (AS 2011 2421), vom 26. Juli 2011 (AS 2011 3571) und vom
+27. Okt. 2011, in Kraft seit 31. Okt. 2011 (AS 2011 4855).
 
 Massnahmen gegen gewisse Personen aus Côte d’Ivoire
 
@@ -257,10 +257,7 @@ Generalsekretär der vorgeblichen «Präsidentschaft» von Laurent Gbagbo: Betei
 unrechtmässigen Regierung von Laurent Gbagbo; Ablehnung des Ergebnisses der Präsidentschaftswahlen; Beteiligung an der gewaltsamen Unterdrückung von Volksbewegungen im
 Februar, November und Dezember 2010.
 
-19. Yao N’Dré
-Geb. am 29. Dezember 1956
-Präsident des Verfassungsrates: Blockierung des Friedens- und Aussöhnungsprozesses; Ablehnung des Ergebnisses der Präsidentschaftswahlen; weigert sich, sich der Autorität des demokratisch gewählten Präsidenten zu unterstellen.
-
+19. …
 20. Yanon Yapo
 Vorgeblich Siegelbewahrer, Minister für Justiz und Menschenrechte: Blockierung des Friedens- und Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsidentschaftswahlen
 durch Beteiligung an der unrechtmässigen Regierung von Laurent Gbagbo.
@@ -282,17 +279,17 @@ Geb. am 23. Dezember 1955 in Gagnoa Reisepass-Nr.: 08AA19843 (gültig bis 13. Ok
 Vorgeblich Minister für Wirtschaft und Finanzen: Blockierung des Friedens- und Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsidentschaftswahlen durch Beteiligung
 an der unrechtmässigen Regierung von Laurent Gbagbo.
 
-6
-
-Massnahmen gegen gewisse Personen aus Côte d’Ivoire
-
-946.231.128.9
-
 24. Augustin Kouadio Komoé
 Geb. am 19. September 1961 in Kokomian; Reisepass-Nr.: PD-AE/010GO03 (gültig bis
 14. März 2013)
 Vorgeblich Minister für Bergbau und Energie: Blockierung des Friedens- und Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsidentschaftswahlen durch Beteiligung an der
 unrechtmässigen Regierung von Laurent Gbagbo.
+
+6
+
+Massnahmen gegen gewisse Personen aus Côte d’Ivoire
+
+946.231.128.9
 
 25. Christine Adjobi Nebout (auch: Aya Christine Rosalie Adjobi Geburtsname
 Nebout)
@@ -327,12 +324,6 @@ Geb. am 7. November 1950 in Dabou; Reisepass-Nr.: PD-AE/050GU08 (gültig bis 4. 
 Vorgeblich Ministerin für nationale Bildung: Blockierung des Friedens- und Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsidentschaftswahlen durch Beteiligung an der
 unrechtmässigen Regierung von Laurent Gbagbo.
 
-7
-
-946.231.128.9
-
-Aussenhandel
-
 31. Angèle Gnonsoa (auch: Zon Sahon)
 Geb. am 1. Januar 1940 in Taï; Reisepass-Nr.: PD-AE/040ER05 (gültig bis 28. Mai 2012)
 Vorgeblich Ministerin für den technischen Unterricht: Blockierung des Friedens- und Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsidentschaftswahlen durch Beteiligung
@@ -342,6 +333,12 @@ an der unrechtmässigen Regierung von Laurent Gbagbo.
 Vorgeblich Minister für Umwelt, Wasser- und Forstwirtschaft: Blockierung des Friedens- und
 Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsidentschaftswahlen durch
 Beteiligung an der unrechtmässigen Regierung von Laurent Gbagbo.
+
+7
+
+946.231.128.9
+
+Aussenhandel
 
 33. Elisabeth Badjo Djékouri, Ehefrau von Dagbo Jeannie
 Geb. am 24. Dezember 1971 in Lakota; Reisepass-Nrn.: 08AA15517 (gültig bis 25. November
@@ -371,12 +368,6 @@ Friedens- und Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsident
 Vorgeblich Minister für Kommunikation: Blockierung des Friedens- und Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsidentschaftswahlen durch Beteiligung an der
 unrechtmässigen Regierung von Laurent Gbagbo.
 
-8
-
-Massnahmen gegen gewisse Personen aus Côte d’Ivoire
-
-946.231.128.9
-
 39. Alphonse Voho Sahi
 Geb. am 15. Juni 1958 in Gueyede; Reisepass-Nr.: PD-AE/066FP04 (gültig bis 1. April 2011)
 Vorgeblich Minister für Kultur: Blockierung des Friedens- und Aussöhnungsprozesses und
@@ -387,6 +378,12 @@ Geb. am 1. Januar 1951 in Daloa; Reisepass-Nr.: PD-AE/086FO02 (gültig bis 27. F
 2011)
 Vorgeblich Minister für wissenschaftliche Forschung: Blockierung des Friedens- und Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsidentschaftswahlen durch Beteiligung
 an der unrechtmässigen Regierung von Laurent Gbagbo.
+
+8
+
+Massnahmen gegen gewisse Personen aus Côte d’Ivoire
+
+946.231.128.9
 
 41. Franck Guéi
 Geb. am 20. Februar 1967; Reisepass-Nr.: PD-AE/082GL12 (gültig bis 22. Dezember 2012)
@@ -422,12 +419,6 @@ Hochschulwesen: Blockierung des Friedens- und Aussöhnungsprozesses und Ablehnun
 Ergebnisses der Präsidentschaftswahlen durch Beteiligung an der unrechtmäßigen Regierung
 von Laurent Gbagbo.
 
-9
-
-946.231.128.9
-
-Aussenhandel
-
 48. Lago Daléba Loan Odette
 Geb. am 1. Januar 1955 in Floleu; Reisepass-Nr.: 08AA68945 (gültig bis 29. April 2014)
 Vorgeblich Staatssekretärin, zuständig für Schüler und Studenten: Blockierung des Friedensund Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsidentschaftswahlen durch
@@ -438,6 +429,12 @@ Geb. am 27. August 1953 in Bouaké; Reisepass-Nr.: 08AA59267 (gültig bis 24. M�
 Vorgeblich Staatssekretär, zuständig für die universelle Krankenversicherung: Blockierung des
 Friedens- und Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsidentschaftswahlen durch Beteiligung an der unrechtmässigen Regierung von Laurent Gbagbo
 
+9
+
+946.231.128.9
+
+Aussenhandel
+
 50. Dogo Djéréké Raphaël
 Vorgeblich Staatssekretär, zuständig für Behinderte: Blockierung des Friedens- und Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsidentschaftswahlen durch Beteiligung
 an der unrechtmässigen Regierung von Laurent Gbagbo
@@ -446,46 +443,13 @@ an der unrechtmässigen Regierung von Laurent Gbagbo
 Vorgeblich Staatssekretär, zuständig für Kriegsopfer: Blockierung des Friedens- und Aussöhnungsprozesses und Ablehnung des Ergebnisses der Präsidentschaftswahlen durch Beteiligung
 an der unrechtmässigen Regierung von Laurent Gbagbo
 
-52. Timothée Ahoua N’Guetta
-Geb. am 25. April 1931 in Aboisso; Reisepass-Nr.: PD-AE/084FK10 (gültig bis 20. Oktober
-2013)
-Mitglied des Verfassungsrates: Blockierung des Friedens- und Aussöhnungsprozesses und
-Ablehnung des Ergebnisses der Präsidentschaftswahlen; weigert sich, sich der Autorität des
-demokratisch gewählten Präsidenten zu unterstellen.
-
+52. …
 53. Jacques André Daligou Monoko
 Mitglied des Verfassungsrates: Blockierung des Friedens- und Aussöhnungsprozesses und
 Ablehnung des Ergebnisses der Präsidentschaftswahlen; weigert sich, sich der Autorität des
 demokratisch gewählten Präsidenten zu unterstellen.
 
-54. Bruno Walé Ekpo
-Mitglied des Verfassungsrates: Blockierung des Friedens- und Aussöhnungsprozesses und
-Ablehnung des Ergebnisses der Präsidentschaftswahlen; weigert sich, sich der Autorität des
-demokratisch gewählten Präsidenten zu unterstellen.
-
-55. Félix Tano Kouakou
-Geb. am 12. März 1959 in Ouelle; Reisepass-Nr.: PD-AE/091FD05 (gültig bis 13. Mai 2010)
-Mitglied des Verfassungsrates: Blockierung des Friedens- und Aussöhnungsprozesses und
-Ablehnung des Ergebnisses der Präsidentschaftswahlen; weigert sich, sich der Autorität des
-demokratisch gewählten Präsidenten zu unterstellen.
-
-56. Hortense Kouassi Angoran
-Mitglied des Verfassungsrates: Blockierung des Friedens- und Aussöhnungsprozesses und
-Ablehnung des Ergebnisses der Präsidentschaftswahlen; weigert sich, sich der Autorität des
-demokratisch gewählten Präsidenten zu unterstellen.
-
-10
-
-Massnahmen gegen gewisse Personen aus Côte d’Ivoire
-
-946.231.128.9
-
-57. Joséphine Suzanne Touré
-Geb. am 28. Februar 1972 in Abidjan; Reisepass-Nr.: PD-AE/032GL12 (gültig bis 7. Dezember 2012); 08AA62264 (gültig bis 6. April 2014)
-Mitglied des Verfassungsrates: Blockierung des Friedens- und Aussöhnungsprozesses und
-Ablehnung des Ergebnisses der Präsidentschaftswahlen; weigert sich, sich der Autorität des
-demokratisch gewählten Präsidenten zu unterstellen.
-
+54.–57. …
 58. Konaté Navigué
 Geb. am 4. März 1974 in Tindara; Reisepass-Nr.: PD-AE/076FE06 (gültig bis 5. Juni 2010)
 Präsident der Jugendorganisation der FPI (Front Populaire Ivoirien): Öffentliche Aufstachelung zu Hass und Gewalt.
@@ -510,6 +474,12 @@ Führer der FSCO (Front de sécurisation du Centre-Ouest): Hat sich an Repressio
 beteiligt. Blockierung des Friedens- und Aussöhnungsprozesses durch die Weigerung, die
 Waffen abzugeben, und die Weigerung, sich der Autorität des demokratisch gewählten Präsidenten zu unterstellen.
 
+10
+
+Massnahmen gegen gewisse Personen aus Côte d’Ivoire
+
+946.231.128.9
+
 63. Moussa Touré Zéguen
 Geb. am 9. September 1944; Frühere Reisepass-Nr.: AE/46CR05
 Generalsekretär des GPP (Groupement des Patriotes pour la Paix): Milizenführer. Hat sich
@@ -520,12 +490,6 @@ und die Weigerung, sich der Autorität des demokratisch gewählten Präsidenten 
 Geb. am 13. März 1953 in Grand Alepé; Reisepass-Nr.: PD-AE/072ER06 (gültig bis 6. Juni
 2012)
 Präsidentin der Patriotischen Frauen von Côte d’Ivoire: Blockierung des Friedens- und Aussöhnungsprozesses durch öffentliche Aufstachelung zu Hass und Gewalt.
-
-11
-
-946.231.128.9
-
-Aussenhandel
 
 65. Lorougnon Souhonon Marie Odette Geburtsname Gnabri
 Nationale Sekretärin der Frauenorganisation des FPI (Front Populaire Ivoirien): Blockierung
@@ -551,13 +515,15 @@ Geb. am 1. Januar 1956 in Yamoussoukro; Reisepass-Nr.: 08AA15000 (gültig bis 5.
 Generaldirektor der Zeitung Fraternité Matin: Blockierung des Friedens- und Aussöhnungsprozesses durch öffentliche Aufstachelung zu Hass und Gewalt und durch Beteiligung an
 Desinformationskampagnen im Zusammenhang mit der Präsidentschaftswahl von 2010.
 
-70. Generalleutnant Philippe Mangou
-Generalstabschef: Blockierung des Friedens- und Aussöhnungsprozesses; verantwortlich für
-schwere Verletzungen der Menschenrechte und des humanitären Völkerrechts in Côte d’Ivoire;
-Militär, der sich weigert, sich der Autorität des demokratisch gewählten Präsidenten zu unterstellen.
-
+70. …
 71. General Affro (Gendarmerie)
 Stellvertretender Oberbefehlshaber der Gendarmerie: Blockierung des Friedens- und Aussöhnungsprozesses; verantwortlich für schwere Verletzungen der Menschenrechte und des humanitären Völkerrechts in Côte d’Ivoire; Militär, der sich weigert, sich der Autorität des demokratisch gewählten Präsidenten zu unterstellen.
+
+11
+
+946.231.128.9
+
+Aussenhandel
 
 72. Ottro Laurent Zirignon
 Geb. am 1. Januar 1943 in Gagnoa; Reisepass-Nr.: 08AB47683 (gültig bis 26. Januar 2015);
@@ -570,12 +536,6 @@ unrechtmässigen Regierung von Laurent Gbagbo bei.
 Geb. am 7. Juni 1962 in Man; Reisepass-Nr.: 08AA57836 (gültig bis 1. April 2014)
 Direktor von PETROCI: weigert sich, sich der Autorität des demokratisch gewählten Präsidenten zu unterstellen; trägt zur Finanzierung der unrechtmässigen Regierung von Laurent
 Gbagbo bei.
-
-12
-
-Massnahmen gegen gewisse Personen aus Côte d’Ivoire
-
-946.231.128.9
 
 74. Djédjé Mama Ohoua Simone
 Geb. am 1. Janaur 1957 in Zialegrehoa oder in Gagnoa; Reisepass-Nr.: 08AA23624 (gültig bis
@@ -598,10 +558,7 @@ demokratisch gewählten Präsidenten zu unterstellen.
 77. Thierry Legré
 Mitglied der patriotischen Jugendbewegung: Blockierung des Friedens- und Aussöhnungsprozesses durch öffentliche Aufstachelung zu Hass und Gewalt.
 
-78. Generalleutnant Kassaraté Edouard Tiapé
-Oberbefehlshaber der Gendarmerie: Blockierung des Friedens- und Aussöhnungsprozesses;
-verantwortlich für schwere Verletzungen der Menschenrechte und des humanitären Völkerrechts in Côte d’Ivoire; Militär, der sich weigert, sich der Autorität des demokratisch gewählten Präsidenten zu unterstellen.
-
+78. …
 79. Oberstmajor (Colonel major) Babri Gohourou Hilaire
 Sprecher der Sicherheitskräfte von Côte d’Ivoire: Blockierung des Friedens- und Aussöhnungsprozesses; öffentliche Aufstachelung zu Hass und Gewalt; Militär, der sich weigert, sich
 der Autorität des demokratisch gewählten Präsidenten zu unterstellen.
@@ -615,16 +572,16 @@ weigert, sich der Autorität des demokratisch gewählten Präsidenten zu unterst
 Kommandant der Brigade zur Bekämpfung von Unruhen (Brigade Anti-émeute (BAE)):
 Verantwortlich für schwere Verletzungen der Menschenrechte und des humanitären Völkerrechts in Côte d’Ivoire; Militär, der sich weigert, sich der Autorität des demokratisch gewählten Präsidenten zu unterstellen.
 
+12
+
+Massnahmen gegen gewisse Personen aus Côte d’Ivoire
+
+946.231.128.9
+
 82. Kapitän Guei Badia
 Stützpunkt der Nationalmarine: Verantwortlich für schwere Verletzungen der Menschenrechte
 und des humanitären Völkerrechts in Côte d’Ivoire; Militär, der sich weigert, sich der Autorität
 des demokratisch gewählten Präsidenten zu unterstellen.
-
-13
-
-946.231.128.9
-
-Aussenhandel
 
 83. Leutnant Ourigou Bawa
 Stützpunkt der Nationalmarine: Verantwortlich für schwere Verletzungen der Menschenrechte
@@ -670,24 +627,18 @@ Generaldirektor für Wirtschaft: weigert sich, sich der Autorität des demokrati
 Präsidenten zu unterstellen; trägt zur Finanzierung der unrechtmässigen Regierung von Laurent
 Gbagbo bei.
 
+13
+
+946.231.128.9
+
+Aussenhandel
+
 91. Ossey Eugène Amonkou
 Geb. am 13. Juli 1960 in Akoupé; Reisepass-Nr.: 04LE10026 (gültig bis 19. Juni 2011)
 Generaldirektor der Nationalen Investitionsbank (Banque nationale d’investissement [BNI]):
 weigert sich, sich der Autorität des demokratisch gewählten Präsidenten zu unterstellen; trägt
 zur Finanzierung der unrechtmässigen Regierung von Laurent Gbagbo bei.
 
-14
-
-Massnahmen gegen gewisse Personen aus Côte d’Ivoire
-
-946.231.128.9
-
 B. Juristische Personen, Organisationen und Einrichtungen
 
-15
-
-946.231.128.9
-
-16
-
-Aussenhandel
+14

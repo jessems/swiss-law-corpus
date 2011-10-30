@@ -4,8 +4,8 @@ sr: "946.231.128.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/60"
 title: "Ordinanza del 19 gennaio 2011 che istituisce provvedimenti nei confronti di talune persone originarie della Costa d'Avorio"
 lang: "it"
-version: "2011-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110726/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110726-it-pdf-a.pdf"
+version: "2011-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20111031/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20111031-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 che istituisce provvedimenti nei confronti di talune
 persone originarie della Costa d’Avorio
-del 19 gennaio 2011 (Stato 26 luglio 2011)
+del 19 gennaio 2011 (Stato 31 ottobre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 184 capoverso 3 della Costituzione federale1,
@@ -180,8 +180,9 @@ movimenti repressivi e intimidatori.
 
 4
 
-Aggiornato dai n. I delle O del DFAE del 15 feb. 2011 (RU 2011 659), dal 31 mag. 2011
-(RU 2011 2421) e del 26 lug. 2011, in vigore dal 26 lug. 2011 (RU 2011 3571).
+Aggiornato dai n. I delle O del DFAE del 15 feb. 2011 (RU 2011 659), del 31 mag. 2011
+(RU 2011 2421), del 26 lug. 2011 (RU 2011 3571) e del 27 ott. 2011, in vigore
+dal 31 ott. 2011 (RU 2011 4855).
 
 Provvedimenti nei confronti di talune persone
 originarie della Costa d’Avorio
@@ -254,12 +255,7 @@ Segretario generale della sedicente «presidenza» di Laurent Gbagbo – Coinvol
 governo illegittimo di Laurent Gbagbo, rifiuto di riconoscere l’esito delle elezioni presidenziali. Implicazione nella repressione violenta dei moti popolari di febbraio, novembre e dicembre
 2010.
 
-19. Yao N’Dré
-Nato il 29 dicembre 1956
-Presidente del Consiglio costituzionale – Ostruzione del processo di pace e di riconciliazione,
-rifiuto di riconoscere l’esito delle elezioni presidenziali; rifiuto di riconoscere l’autorità del
-Presidente democraticamente eletto.
-
+19. ...
 20. Yanon Yapo
 Sedicente Guardasigilli, Ministro della giustizia e dei diritti umani – Ostruzione del processo di
 pace e di riconciliazione, e rifiuto di riconoscere l’esito delle elezioni presidenziali, mediante il
@@ -282,18 +278,18 @@ illegittimo di Laurent Gbagbo.
 Nato il 23 dicembre 1955 a Gagnoa; n. di passaporto: 08AA19843 (scadenza 13 ottobre 2013)
 Sedicente Ministro dell’economia e delle finanze – Ostruzione del processo di pace e di riconciliazione, e rifiuto di riconoscere l’esito delle elezioni presidenziali, mediante il coinvolgimento nel governo illegittimo di Laurent Gbagbo.
 
+24. Augustin Kouadio Komoé
+Nato il 19 settembre 1961 a Kokomian; n. di passaporto: PD–AE/010GO03 (scadenza 14
+marzo 2013)
+Sedicente Ministro delle risorse minerarie e dell’energia – Ostruzione del processo di pace e di
+riconciliazione, e rifiuto di riconoscere l’esito delle elezioni presidenziali, mediante il coinvolgimento nel governo illegittimo di Laurent Gbagbo.
+
 6
 
 Provvedimenti nei confronti di talune persone
 originarie della Costa d’Avorio
 
 946.231.128.9
-
-24. Augustin Kouadio Komoé
-Nato il 19 settembre 1961 a Kokomian; n. di passaporto: PD–AE/010GO03 (scadenza 14
-marzo 2013)
-Sedicente Ministro delle risorse minerarie e dell’energia – Ostruzione del processo di pace e di
-riconciliazione, e rifiuto di riconoscere l’esito delle elezioni presidenziali, mediante il coinvolgimento nel governo illegittimo di Laurent Gbagbo.
 
 25. Christine Adjobi Nebout (alias Aya Christine Rosalie Adjobi nata Nebout)
 Nata il 24 luglio 1949 a Grand Bassam; n. di passaporto: PD–AE/017FY12 (scadenza 14
@@ -330,12 +326,6 @@ Nata il 7 novembre 1950 a Dabou; n. di passaporto: PD–AE/050GU08 (scadenza 4 a
 Sedicente Ministro della pubblica istruzione – Ostruzione del processo di pace e di riconciliazione, e rifiuto di riconoscere l’esito delle elezioni presidenziali, mediante il coinvolgimento
 nel governo illegittimo di Laurent Gbagbo.
 
-7
-
-946.231.128.9
-
-Commercio con l'estero
-
 31. Angèle Gnonsoa (alias Zon Sahon)
 Nata il 1° gennaio 1940 a Taï; n. di passaporto: PD–AE/040ER05 (scadenza 28 maggio 2012)
 Sedicente Ministro dell’istruzione tecnica – Ostruzione del processo di pace e di riconciliazione, e rifiuto di riconoscere l’esito delle elezioni presidenziali, mediante il coinvolgimento
@@ -345,6 +335,12 @@ nel governo illegittimo di Laurent Gbagbo.
 Sedicente Ministro dell’ambiente e delle risorse idriche e forestali – Ostruzione del processo di
 pace e di riconciliazione, e rifiuto di riconoscere l’esito delle elezioni presidenziali, mediante il
 coinvolgimento nel governo illegittimo di Laurent Gbagbo.
+
+7
+
+946.231.128.9
+
+Commercio con l'estero
 
 33. Elisabeth Badjo Djékouri Coniugata Dagbo Jeannie
 Nata il 24 dicembre 1971 a Lakota; nn. di passaporto: 08AA15517 (scadenza 25 novembre
@@ -379,13 +375,6 @@ Sedicente Ministro della comunicazione – Ostruzione del processo di pace e di 
 e rifiuto di riconoscere l’esito delle elezioni presidenziali, mediante il coinvolgimento nel
 governo illegittimo di Laurent Gbagbo.
 
-8
-
-Provvedimenti nei confronti di talune persone
-originarie della Costa d’Avorio
-
-946.231.128.9
-
 39. Alphonse Voho Sahi
 Nato il 15 giugno 1958 a Gueyede; n. di passaporto: PD–AE/066FP04 (scadenza 1° aprile
 2011)
@@ -398,6 +387,13 @@ Nato il 1° gennaio 1951 a Daloa; n. di passaporto: PD–AE/086FO02 (scadenza 27
 2011)
 Sedicente Ministro della ricerca scientifica – Ostruzione del processo di pace e di riconciliazione, e rifiuto di riconoscere l’esito delle elezioni presidenziali, mediante il coinvolgimento
 nel governo illegittimo di Laurent Gbagbo.
+
+8
+
+Provvedimenti nei confronti di talune persone
+originarie della Costa d’Avorio
+
+946.231.128.9
 
 41. Franck Guéi
 Nato il 20 febbraio 1967; n. di passaporto: PD–AE/082GL12 (scadenza 22 dicembre 2012)
@@ -427,12 +423,6 @@ riconoscere l’esito delle elezioni presidenziali, mediante il coinvolgimento n
 Sedicente Ministro delegato al bilancio – Ostruzione del processo di pace e di riconciliazione, e
 rifiuto di riconoscere l’esito delle elezioni presidenziali, mediante il coinvolgimento nel governo illegittimo di Laurent Gbagbo.
 
-9
-
-946.231.128.9
-
-Commercio con l'estero
-
 47. N’Guessan Yao Thomas
 Sedicente Ministro delegato presso il ministro della pubblica istruzione, incaricato
 dell’istruzione superiore – Ostruzione del processo di pace e di riconciliazione, e rifiuto di
@@ -450,6 +440,12 @@ Sedicente Sottosegretario di Stato incaricato dell’assistenza medica universal
 processo di pace e di riconciliazione, e rifiuto di riconoscere l’esito delle elezioni presidenziali,
 mediante il coinvolgimento nel governo illegittimo di Laurent Gbagbo.
 
+9
+
+946.231.128.9
+
+Commercio con l'estero
+
 50. Dogo Djéréké Raphaël
 Sedicente Sottosegretario di Stato incaricato delle persone con disabilità – Ostruzione del
 processo di pace e di riconciliazione, e rifiuto di riconoscere l’esito delle elezioni presidenziali,
@@ -460,49 +456,13 @@ Sedicente Sottosegretario di Stato incaricato delle vittime di guerra – Ostruz
 di pace e di riconciliazione, e rifiuto di riconoscere l’esito delle elezioni presidenziali, mediante
 il coinvolgimento nel governo illegittimo di Laurent Gbagbo.
 
-52. Timothée Ahoua N’Guetta
-Nato il 25 aprile 1931 a Aboisso; n. di passaporto: PD–AE/084FK10 (scadenza 20 ottobre
-2013)
-Membro del Consiglio costituzionale – Ostruzione del processo di pace e di riconciliazione,
-rifiuto di riconoscere l’esito delle elezioni presidenziali; rifiuto di riconoscere l’autorità del
-Presidente democraticamente eletto.
-
+52. ...
 53. Jacques André Daligou Monoko
 Membro del Consiglio costituzionale – Ostruzione del processo di pace e di riconciliazione,
 rifiuto di riconoscere l’esito delle elezioni presidenziali; rifiuto di riconoscere l’autorità del
 Presidente democraticamente eletto.
 
-54. Bruno Walé Ekpo
-Membro del Consiglio costituzionale – Ostruzione del processo di pace e di riconciliazione,
-rifiuto di riconoscere l’esito delle elezioni presidenziali; rifiuto di riconoscere l’autorità del
-Presidente democraticamente eletto.
-
-55. Félix Tano Kouakou
-Nato il 12 marzo 1959 a Ouelle; n. di passaporto: PD–AE/091FD05 (scadenza 13 maggio
-2010)
-Membro del Consiglio costituzionale – Ostruzione del processo di pace e di riconciliazione,
-rifiuto di riconoscere l’esito delle elezioni presidenziali; rifiuto di riconoscere l’autorità del
-Presidente democraticamente eletto.
-
-10
-
-Provvedimenti nei confronti di talune persone
-originarie della Costa d’Avorio
-
-946.231.128.9
-
-56. Hortense Kouassi Angoran
-Membro del Consiglio costituzionale – Ostruzione del processo di pace e di riconciliazione,
-rifiuto di riconoscere l’esito delle elezioni presidenziali; rifiuto di riconoscere l’autorità del
-Presidente democraticamente eletto.
-
-57. Joséphine Suzanne Touré
-Nata il 28 febbraio 1972 a Abidjan; n. di passaporto: PD–AE/032GL12 (scadenza 7 dicembre
-2012), 08AA62264 (scadenza 6 aprile 2014)
-Membro del Consiglio costituzionale – Ostruzione del processo di pace e di riconciliazione,
-rifiuto di riconoscere l’esito delle elezioni presidenziali; rifiuto di riconoscere l’autorità del
-Presidente democraticamente eletto.
-
+54. a 57. ....
 58. Konaté Navigué
 Nato il 4 marzo 1974 a Tindara; n. di passaporto: PD–AE/076FE06 (scadenza 5 giugno 2010)
 Presidente della sezione giovanile dell’FPI (Fronte popolare ivoriano) – Istigazione pubblica
@@ -526,18 +486,19 @@ Direttore generale delle dogane – Rifiuto di riconoscere l’autorità del Pre
 Capo dell’FSCO (Fronte per la messa in sicurezza dell’area centro–occidentale) – Partecipazione ad azioni repressive. Ostruzione del processo di pace e di riconciliazione mediante il
 rifiuto di deporre le armi e di riconoscere l’autorità del Presidente democraticamente eletto.
 
+10
+
+Provvedimenti nei confronti di talune persone
+originarie della Costa d’Avorio
+
+946.231.128.9
+
 63. Moussa Touré Zéguen
 Nato il 9 settembre 1944; passaporto scaduto: AE/46CR05
 Segretario generale del GPP (Raggruppamento dei patrioti per la pace) – Responsabile di
 milizia. Partecipazione alla repressione seguita al secondo turno delle elezioni presidenziali.
 Ostruzione del processo di pace e di riconciliazione mediante il rifiuto di deporre le armi e di
 riconoscere l’autorità del Presidente democraticamente eletto.
-
-11
-
-946.231.128.9
-
-Commercio con l'estero
 
 64. Bro Grébé Geneviève nata Yobou
 Nata il 13 marzo 1953 a Grand Alepé; n. di passaporto: PD–AE/072ER06 (scadenza 6 giugno
@@ -568,28 +529,24 @@ Nato il 1° gennaio 1956 a Yamoussoukro; n. di passaporto: 08AA15000 (scadenza 5
 Direttore generale della testata Fraternité Matin – Ostruzione del processo di pace e di riconciliazione mediante istigazione pubblica all’odio e alla violenza ed implicazione in campagne di
 disinformazione sulle elezioni presidenziali del 2010.
 
-70. Generale di corpo d’armata Philippe Mangou
-Capo di Stato maggiore delle forze armate – Ostruzione del processo di pace e di riconciliazione; responsabile di gravi violazioni dei diritti umani e del diritto internazionale umanitario in
-Costa d’Avorio; insubordinazione all’autorità del Presidente democraticamente eletto.
-
+70. ...
 71. Generale Affro (Gendarmeria)
 Aggiunto presso il Comando supremo della Gendarmeria – Ostruzione del processo di pace e
 di riconciliazione; responsabile di gravi violazioni dei diritti umani e del diritto internazionale
 umanitario in Costa d’Avorio; insubordinazione all’autorità del Presidente democraticamente
 eletto.
 
+11
+
+946.231.128.9
+
+Commercio con l'estero
+
 72. Ottro Laurent Zirignon
 Nato il 1° gennaio 1943 a Gagnoa; nn. di passaporto: 08AB47683 (scadenza 26 gennaio 2015),
 PD–AE/062FR06 (scadenza 1° giugno 2011), 97LB96734
 Presidente del consiglio d’amministrazione della Société Ivoirienne de Raffinage (SIR) –
 Rifiuto di riconoscere l’autorità del Presidente democraticamente eletto; concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
-
-12
-
-Provvedimenti nei confronti di talune persone
-originarie della Costa d’Avorio
-
-946.231.128.9
 
 73. Kassoum Fadika
 Nato il 7 giugno 1962 a Man; n. di passaporto: 08AA57836 (scadenza 1° aprile 2014)
@@ -614,10 +571,7 @@ Presidente democraticamente eletto.
 77. Thierry Legré
 Membro del movimento dei giovani patrioti – Ostruzione del processo di pace e di riconciliazione mediante istigazione pubblica all’odio e alla violenza.
 
-78. Generale di corpo d’armata Kassaraté Edouard Tiapé
-Comandante supremo della Gendarmeria – Ostruzione del processo di pace e di riconciliazione; responsabile di gravi violazioni dei diritti umani e del diritto internazionale umanitario in
-Costa d’Avorio; insubordinazione all’autorità del Presidente democraticamente eletto.
-
+78. ...
 79. Colonnello–maggiore Babri Gohourou Hilaire
 Portavoce delle Forze di sicurezza ivoriane – Ostruzione del processo di pace e di riconciliazione; istigazione pubblica all’odio e alla violenza; insubordinazione all’autorità del Presidente
 democraticamente eletto.
@@ -632,16 +586,17 @@ Comandante della brigata antisommossa (BAE) – Responsabile di gravi violazioni
 umani e del diritto internazionale umanitario in Costa d’Avorio; insubordinazione all’autorità
 del Presidente democraticamente eletto.
 
+12
+
+Provvedimenti nei confronti di talune persone
+originarie della Costa d’Avorio
+
+946.231.128.9
+
 82. Capitano Guei Badia
 Base navale, Marina militare – Responsabile di gravi violazioni dei diritti umani e del diritto
 internazionale umanitario in Costa d’Avorio; insubordinazione all’autorità del Presidente
 democraticamente eletto.
-
-13
-
-946.231.128.9
-
-Commercio con l'estero
 
 83. Tenente Ourigou Bawa
 Base navale, Marina militare – Responsabile di gravi violazioni dei diritti umani e del diritto
@@ -684,25 +639,18 @@ Nato il 1° gennaio 1956 a Oumé; nn. di passaporto: PD-AE/016EU09 (scadenza 31 
 2009); 08AA80739 (scadenza 12 luglio 2014)
 Direttore generale dell’Economia: rifiuto di riconoscere l’autorità del presidente democraticamente eletto; concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
 
+13
+
+946.231.128.9
+
+Commercio con l'estero
+
 91. Ossey Eugène Amonkou
 Nato il 13 luglio 1960 a Akoupé; n. di passaporto: 04LE10026 (scadenza 19 giugno 2011)
 Direttore generale della Banque nationale d’investissement (BNI): rifiuto di riconoscere
 l’autorità del presidente democraticamente eletto; concorso nel finanziamento dell’amministrazione illegittima di Laurent Gbagbo.
 
-14
-
-Provvedimenti nei confronti di talune persone
-originarie della Costa d’Avorio
-
-946.231.128.9
-
 B. Persone giuridiche, entità e organismi
 ...
 
-15
-
-946.231.128.9
-
-16
-
-Commercio con l'estero
+14
