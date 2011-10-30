@@ -4,8 +4,8 @@ sr: "946.231.128.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/60"
 title: "Ordonnance du 19 janvier 2011 instituant des mesures à l'encontre de certaines personnes originaires de la Côte d'Ivoire"
 lang: "fr"
-version: "2011-07-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20110726/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20110726-fr-pdf-a.pdf"
+version: "2011-10-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/60/20111031/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-60-20111031-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 instituant des mesures à l’encontre de certaines personnes
 originaires de la Côte d’Ivoire
-du 19 janvier 2011 (Etat le 26 juillet 2011)
+du 19 janvier 2011 (Etat le 31 octobre 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 184, al. 3, de la Constitution1,
@@ -189,9 +189,9 @@ paix et de réconciliation par l’incitation publique à la haine et à la viol
 
 4
 
-Mise à jour selon le ch. I des O du DFAE du 15 fév. 2011 (RO 2011 659),
-du 31 mai 2011 (RO 2011 2421) et du 26 juillet 2011, en vigueur depuis le 26 juillet 2011
-(RO 2011 3571).
+Mise à jour selon le ch. I des O du DFAE du 15 fév. 2011 (RO 2011 659), du 31 mai
+2011 (RO 2011 2421), du 26 juillet 2011(RO 2011 3571) et du 27 oct. 2011, en vigueur
+depuis le 31 oct. 2011 (RU 2011 4855).
 
 Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoire
 
@@ -269,12 +269,7 @@ Secrétaire Général de la prétendue «présidence» de M. Gbagbo: Participati
 illégitime de M. Laurent Gbagbo, refus du résultat de l’élection présidentielle. Impliqué dans
 les répressions violentes des mouvements populaires de février, novembre et décembre 2010.
 
-19. M. Yao N’Dré
-Né le 29 décembre 1956.
-Président du Conseil Constitutionnel: Obstruction aux processus de paix et de réconciliation,
-refus du résultat de l’élection présidentielle; personnalité refusant de se placer sous l’autorité
-du Président démocratiquement élu.
-
+19. ...
 20. M. Yanon Yapo
 Prétendument Garde des Sceaux, ministre de la Justice et des Droits de l’homme: Obstruction
 au processus de paix et de réconciliation et refus du résultat de l’élection présidentielle par la
@@ -299,17 +294,17 @@ Né le 23 décembre 1955 à Gagnoa Numéro de passeport: 08AA19843 (date d’exp
 Prétendument Ministre de l’Economie et des Finances: Obstruction au processus de paix et de
 réconciliation et refus du résultat de l’élection présidentielle par la participation au gouvernement illégitime de M. Laurent Gbagbo.
 
-6
-
-Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoire
-
-946.231.128.9
-
 24. M. Augustin Kouadio Komoé
 Né le 19 septembre 1961 à Kokomian Numéro de passeport: PD-AE/010GO03 (date
 d’expiration 14 mars 2013)
 Prétendument Ministre des Mines et de l’énergie: Obstruction au processus de paix et de
 réconciliation et refus du résultat de l’élection présidentielle par la participation au gouvernement illégitime de M. Laurent Gbagbo
+
+6
+
+Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoire
+
+946.231.128.9
 
 25. Mme Christine Adjobi Nebout ( alias Aya Christine Rosalie Adjobi née
 Nebout)
@@ -353,13 +348,6 @@ réconciliation et refus du résultat de l’élection présidentielle par la pa
 31. Mme Angèle Gnonsoa (alias Zon Sahon)
 Née le 1er janvier 1940 à Taï Numéro de passeport: PD-AE/040ER05 (date d’expiration 28 mai
 2012)
-
-7
-
-946.231.128.9
-
-Commerce extérieur
-
 Prétendument Ministre de l’Enseignement technique: Obstruction au processus de paix et de
 réconciliation et refus du résultat de l’élection présidentielle par la participation au gouvernement illégitime de M. Laurent Gbagbo.
 
@@ -367,6 +355,12 @@ réconciliation et refus du résultat de l’élection présidentielle par la pa
 Prétendument Ministre de l’Environnement, des Eaux et Forêts: Obstruction au processus de
 paix et de réconciliation et refus du résultat de l’élection présidentielle par la participation au
 gouvernement illégitime de M. Laurent Gbagbo.
+
+7
+
+946.231.128.9
+
+Commerce extérieur
 
 33. Mme Elisabeth Badjo Djékouri Epouse Dagbo Jeannie
 Né le 24 décembre 1971 à Lakota Numéro de passeports: 08AA15517 (date d’expiration
@@ -408,17 +402,17 @@ Prétendument Ministre de la Culture: Obstruction au processus de paix et de ré
 refus du résultat de l’élection présidentielle par la participation au gouvernement illégitime de
 M. Laurent Gbagbo
 
-8
-
-Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoire
-
-946.231.128.9
-
 40. M. Kata Kéké (alias Keke Joseph Kata)
 Né le 1er janvier 1951 à Daloa Numéro de passeport: PD-AE/086FO02 (date d’expiration
 27 février 2011)
 Prétendument Ministre de la Recherche scientifique: Obstruction au processus de paix et de
 réconciliation et refus du résultat de l’élection présidentielle par la participation au gouvernement illégitime de M. Laurent Gbagbo
+
+8
+
+Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoire
+
+946.231.128.9
 
 41. M. Franck Guéi
 Né le 20 février 1967 à Numéro de passeport: PD-AE/082GL12 (date d’expiration 22 décembre 2012)
@@ -459,14 +453,13 @@ M. Laurent Gbagbo
 48. Mme Lago Daléba Loan Odette
 Née le 1er janvier 1955 à Floleu Numéro de passeport: 08AA68945 (date d’expiration 29 avril
 2014)
+Prétendument Secrétaire d’Etat chargé de la vie scolaire et estudiantine: Obstruction au processus de paix et de réconciliation et refus du résultat de l’élection présidentielle par la participation au gouvernement illégitime de M. Laurent Gbagbo
 
 9
 
 946.231.128.9
 
 Commerce extérieur
-
-Prétendument Secrétaire d’Etat chargé de la vie scolaire et estudiantine: Obstruction au processus de paix et de réconciliation et refus du résultat de l’élection présidentielle par la participation au gouvernement illégitime de M. Laurent Gbagbo
 
 49. M. Georges Armand Alexis Ouégnin
 Né le 27 août 1953 à Bouaké Numéro de passeport: 08AA59267 (date d’expiration 24 mars
@@ -484,49 +477,13 @@ Prétendument Secrétaire d’Etat chargé des Victimes de Guerre: Obstruction a
 paix et de réconciliation et refus du résultat de l’élection présidentielle par la participation au
 gouvernement illégitime de M. Laurent Gbagbo
 
-52. M. Timothée Ahoua N’Guetta
-Né le 25 avril 1931 à Aboisso Numéro de passeport: PD-AE/084FK10 (date d’expiration
-20 octobre 2013)
-Membre du Conseil constitutionnel: Obstruction aux processus de paix et de réconciliation,
-refus du résultat de l’élection présidentielle; personnalité refusant de se placer sous l’autorité
-du Président démocratiquement élu.
-
+52. ...
 53. M. Jacques André Daligou Monoko
 Membre du Conseil constitutionnel: Obstruction aux processus de paix et de réconciliation,
 refus du résultat de l’élection présidentielle; personnalité refusant de se placer sous l’autorité
 du Président démocratiquement élu.
 
-54. M. Bruno Walé Ekpo
-Membre du Conseil constitutionnel: Obstruction aux processus de paix et de réconciliation,
-refus du résultat de l’élection présidentielle; personnalité refusant de se placer sous l’autorité
-du Président démocratiquement élu.
-
-55. M. Félix Tano Kouakou
-Né le 12 mars 1959 à Ouelle Numéro de passeport: PD-AE/091FD05 (date d’expiration 13 mai
-2010)
-Membre du Conseil constitutionnel: Obstruction aux processus de paix et de réconciliation,
-refus du résultat de l’élection présidentielle; personnalité refusant de se placer sous l’autorité
-du Président démocratiquement élu.
-
-56. Mme Hortense Kouassi Angoran
-Membre du Conseil constitutionnel: Obstruction aux processus de paix et de réconciliation,
-refus du résultat de l’élection présidentielle; personnalité refusant de se placer sous l’autorité
-du Président démocratiquement élu.
-
-57. Mme Joséphine Suzanne Touré
-Née le 28 février 1972 à Abidjan Numéro de passeports: PD-AE/032GL12 (date d’expiration
-7 décembre 2012); 08AA62264 (date d’expiration 6 avril 2014)
-
-10
-
-Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoire
-
-946.231.128.9
-
-Membre du Conseil constitutionnel: Obstruction aux processus de paix et de réconciliation,
-refus du résultat de l’élection présidentielle; personnalité refusant de se placer sous l’autorité
-du Président démocratiquement élu.
-
+54. à 57. ...
 58. M. Konaté Navigué
 Né le 4 mars 1974 à Tindara Numéro de passeport: PD-AE/076FE06 (date d’expiration 5 juin
 2010)
@@ -553,6 +510,12 @@ Directeur Général des Douanes: Personnalité refusant de se placer sous l’au
 démocratiquement élu; contribue au financement de l’administration illégitime de M. Laurent
 Gbagbo.
 
+10
+
+Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoire
+
+946.231.128.9
+
 62. M. Marc Gnatoa
 Chef du FSCO (Front de sécurisation du Centre-Ouest): A participé à des actions de répression.
 Obstruction aux processus de paix et de réconciliation par le non désarmement et le refus de se
@@ -575,12 +538,6 @@ réconciliation par l’incitation publique à la haine et à la violence.
 Secrétaire nationale des femmes du FPI (Front Populaire Ivoirien): Obstruction au processus de
 paix et de réconciliation par l’incitation publique à la haine et à la violence.
 
-11
-
-946.231.128.9
-
-Commerce extérieur
-
 66. M. Felix Nanihio
 Secrétaire Général CNCA (Conseil National de la Communication Audio Visuel): Obstruction
 aux processus de paix et de réconciliation par l’incitation publique à la haine et à la violence et
@@ -602,9 +559,13 @@ Né le 1er janvier 1956 à Yamoussoukro Numéro de passeport: 08AA15000 (date d�
 5 octobre 2013)
 Directeur général du journal Fraternité Matin: Obstruction aux processus de paix et de réconciliation par l’incitation publique à la haine et à la violence et par la participation à des campagnes de désinformation en rapport avec l’élection présidentielle de 2010.
 
-70. Général de Corps d’Armée Philippe Mangou
-Chef d’Etat Major des Armées: Obstruction aux processus de paix et de réconciliation; responsable de violations graves des droits de l’homme et du droit international humanitaire en Côte
-d’Ivoire; personnalité militaire refusant de se placer sous l’autorité du Président démocratiquement élu.
+70. ...
+
+11
+
+946.231.128.9
+
+Commerce extérieur
 
 71. Général Affro (gendarmerie)
 Adjoint au Commandement Supérieur de Gendarmerie: Obstruction aux processus de paix et
@@ -620,12 +581,6 @@ Président du Conseil d’Administration de la Société Ivoirienne de Raffinage
 Né le 7 juin 1962 à Man Numéro de passeport: 08AA57836 (date d’expiration 1er avril 2014)
 Directeur de PETROCI: Personnalité refusant de se placer sous l’autorité du Président démocratiquement élu; contribue au financement de l’administration illégitime de M. Laurent
 Gbagbo.
-
-12
-
-Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoire
-
-946.231.128.9
 
 74. Mme Djédjé Mama Ohoua Simone
 Née le 1er janvier 1957 à Zialegrehoa ou à Gagnoa Numéro de passeport: 08AA23624 (date
@@ -649,10 +604,7 @@ placer sous l’autorité du Président démocratiquement élu.
 Membre de la mouvance de la jeunesse patriotique: Obstruction au processus de paix et de
 réconciliation par l’incitation publique à la haine et à la violence.
 
-78. Général de Corps d’Armée Kassaraté Edouard Tiapé
-Commandant supérieur de la Gendarmerie: Obstruction aux processus de paix et de réconciliation; responsable de violations graves des droits de l’homme et du droit international humanitaire en Côte d’Ivoire; personnalité militaire refusant de se placer sous l’autorité du Président
-démocratiquement élu.
-
+78. ...
 79. Colonel major Babri Gohourou Hilaire
 Porte-parole des Forces de Sécurité de Côte d’Ivoire: Obstruction aux processus de paix et de
 réconciliation; incitation publique à la haine et à la violence; personnalité militaire refusant de
@@ -662,6 +614,12 @@ se placer sous l’autorité du Président démocratiquement élu.
 Directeur des Unités d’Intervention de la Police Nationale: Responsable de violations graves
 des droits de l’homme et du droit international humanitaire en Côte d’Ivoire; personnalité
 militaire refusant de se placer sous l’autorité du Président démocratiquement élu.
+
+12
+
+Mesures à l’encontre de certaines personnes originaires de la Côte d’Ivoire
+
+946.231.128.9
 
 81. Commissaire principal Loba Gnango Emmanuel Patrick
 Commandant de la Brigade Anti-émeute (BAE): Responsable de violations graves des droits de
@@ -677,12 +635,6 @@ sous l’autorité du Président démocratiquement élu.
 Base navale – Marine Nationale: Responsable de violations graves des droits de l’homme et du
 droit international humanitaire en Côte d’Ivoire; personnalité militaire refusant de se placer
 sous l’autorité du Président démocratiquement élu.
-
-13
-
-946.231.128.9
-
-Commerce extérieur
 
 84. Commissaire Principal Joachim Robe Gogo
 Chef des opérations du Centre de Commandement des Opérations de Sécurité (CECOS):
@@ -718,6 +670,12 @@ Né le 8 mai 1952, à Bamako (Mali); numéro de passeports: PD-AE/075FN01 (expir
 Entrepreneur, membre du Conseil économique et social: contribue au financement illégitime de
 M. Laurent Gbagbo.
 
+13
+
+946.231.128.9
+
+Commerce extérieur
+
 90. M. Oussou Kouassi
 Né le 1er janvier 1956, à Oumé; numéro de passeports: PD-AE/016EU09 (expiration 31 août
 2009); 08AA80739 (expiration 12 juillet 2014)
@@ -732,4 +690,5 @@ placer sous l’autorité du Président démocratiquement élu; contribue au fin
 
 B. Personnes morales, entités et organismes
 ...
+
 14
