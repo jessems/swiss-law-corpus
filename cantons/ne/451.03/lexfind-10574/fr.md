@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.03"
 title: "Règlement du fonds pour l'encouragement des activités culturelles et artistiques"
 lang: "fr"
-version: "2010-03-24"
-source: "https://www.lexfind.ch/tolv/56159/fr"
+version: "2011-10-31"
+source: "https://www.lexfind.ch/tolv/56161/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10574"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ août
 1996
 
 Règlement
-du fonds pour l'encouragement
-des activités culturelles et artistiques
+du fonds pour l'encouragement des activités culturelles et
+artistiques
 
 Etat au
-24 mars 2010
+31 octobre 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi portant suppression de divers fonds appartenant à l'Etat, du 22 mai
@@ -41,11 +41,13 @@ procédures de présentation des requêtes.
 
 CHAPITRE 2
 Créations, actions et manifestations culturelles
+3)
+
 Créations, actions
 et manifestations
 culturelles
 
-Art. 23) Les demandes de subvention, de subside ou de garantie de déficit
+Art. 2 Les demandes de subvention, de subside ou de garantie de déficit
 présentées pour des créations, des actions et des manifestations culturelles
 ponctuelles ou pour l'organisation de manifestations ayant un caractère unique
 ou dont l'inscription budgétaire n'a pu être prévue, doivent être déposées au
@@ -131,10 +133,14 @@ un plan de financement de l'acquisition.
 
 En outre, la requête précise le délai dans lequel doit intervenir la décision
 d'achat.
-
 Commission
 
-Art. 75) 1Au début de chaque période administrative, le Conseil d'Etat nomme
+5)
+
+1
+
+Art. 7
+Au début de chaque période administrative, le Conseil d'Etat nomme
 une commission de cinq membres chargée de l'examen:
 – des offres d'achat;
 – des requêtes présentées par les musées et les institutions reconnus du
@@ -197,8 +203,11 @@ indemnités de séance et de déplacement conformément aux dispositions en
 vigueur pour les commissions cantonales.
 
 CHAPITRE 5
-Soutien à la création littéraire et à l'édition
-Art. 126) L'Etat de Neuchâtel soutient la littérature neuchâteloise par:
+Soutien à la création, à l'édition et à la diffusion littéraires6)
+7)
+
+Art. 12 L'Etat de Neuchâtel soutient la littérature, à l'exclusion d'ouvrages
+de nature scientifique tels qu'essais, études critique, etc., par:
 Création littéraire
 
 a) l'octroi de subsides d'aide à la création littéraire, après consultation de la
@@ -215,32 +224,43 @@ canton de Neuchâtel ou en dehors de celui-ci ou d'auteurs suisses ou
 étrangers de langue française, habitant le canton de Neuchâtel depuis 5
 ans au moins et y exerçant une activité;
 
-Cotisations
+Diffusion
 
-c) le paiement de cotisations et subsides versés aux sociétés littéraires.
+c) l'envoi, gratuit, à des bibliothèques suisses et étrangères, d'ouvrages
+d'auteurs répondant aux critères mentionnés ci-dessus (let. a et b) et dans
+les limites budgétaires fixées.
 
+Diffusion
+
+d) Le versement de subsides aux associations littéraires.
+
+6)
+7)
+
+Teneur selon A du 31 octobre 2011 (FO 2011 N° 44)
+Teneur selon A du 22 octobre 2008 (FO 2008 N° 49), A du 24 mars 2010 (FO 2010 N° 12) et
+A du 31 octobre 2011 (FO 2011 N° 44) avec effet immédiat
+
+3
+
+451.03
 CHAPITRE 6
 Musées
 Promotion
 touristique
 
 Art. 13 Un soutien peut être apporté aux initiatives prises par les musées:
-
-6)
-
-Teneur selon A du 22 octobre 2008 (FO 2008 N° 49) e t A du 24 mars 2010 (FO 2010 N° 12)
-
-3
-
-451.03
 – en vue de la création et de la diffusion de documents visant à la promotion
 touristique cantonale des musées;
 – en vue de favoriser la visite des musées du canton.
+
 Cours de
 formation et de
 perfectionnement
 
-Art. 14 1Le fonds peut également être utilisé en faveur de conservateurs,
+1
+
+Art. 14 Le fonds peut également être utilisé en faveur de conservateurs,
 prioritairement ceux des petits musées, qui suivent des cours de formation ou
 de perfectionnement dans le but d'acquérir une compétence supplémentaire
 pour la gestion du patrimoine cantonal.
@@ -255,28 +275,31 @@ Abrogation
 
 Art. 15 Sont abrogés, à partir du 1er janvier 1996:
 – le règlement du fonds destiné à favoriser l'achat et le rapatriement de
-pièces de collection, du 28 octobre 19857);
+8)
+pièces de collection, du 28 octobre 1985 ;
 – le règlement du fonds pour l'encouragement des arts et des lettres, du 8
-janvier 19868).
+9)
+janvier 1986 .
+er
 
 Entrée en vigueur
 et publication
 
-Art. 16 Le présent règlement entre en vigueur avec effet au 1er janvier 1996.
+Art. 16 Le présent règlement entre en vigueur avec effet au 1 janvier 1996.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
 Exécution
 
-Art. 179) Le Département de l'éducation, de la culture et des sports est
+Art. 1710) Le Département de l'éducation, de la culture et des sports est
 chargé de l'application du présent règlement.
 
-7)
 8)
-9)
-
-4
 
 RLN XI 246
 RLN XI 297
+10)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+9)
+
+4
