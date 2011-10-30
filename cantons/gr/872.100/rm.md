@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "872.100"
 title: "Gesetz über den öffentlichen Verkehr im Kanton Graubünden"
 lang: "rm"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/40818/rm"
+version: "2011-10-31"
+source: "https://www.lexfind.ch/tolv/40820/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7850"
 format: "pdf"
 ---
@@ -22,16 +22,15 @@ Champ d'applicaziun ed intent
 
 Art. 1
 A questa lescha èn suttamessas las interpresas da transport ch'èn activas Champ
-en il chantun Grischun sin il champ dal traffic public, e quai d'applicaziun
-independentamain da lur furma giuridica.
+en il chantun Grischun sin il champ dal traffic public, e quai independen- d'applicaziun
+tamain da lur furma giuridica.
 Art. 2
 1
 Il chantun e las vischnancas garanteschan l'avertura areguard il traffic dal Intent
 chantun cun meds da transport publics e creeschan impuls per che quels
 vegnian utilisads pli savens.
 2
-Els promovan il traffic public da persunas ed il traffic da rauba sin la
-viafier cun la finamira da proteger l'uman ses ambient, d'utilisar l'energia a
+Els promovan il traffic public da persunas ed il traffic da rauba sin la viafier cun la finamira da proteger l'uman e ses ambient, d'utilisar l'energia en
 moda spargnusa ed economica e da coordinar il traffic public e privat.
 
 II.
@@ -40,29 +39,27 @@ Viafiers federalas svizras ed interpresas da viafier
 concessiunadas
 
 Art. 3
-Las viafiers federalas svizras e las interpresas da viafier concessiunadas Princip
-garanteschan l'avertura areguard il traffic dal chantun cun meds da
-transport publics en il traffic regiunal e surregiunal.
+Las Viafiers federalas svizras e las interpresas da viafier concessiunadas Princip
+garanteschan l'avertura areguard il traffic dal chantun cun meds da transport publics en il traffic regiunal e surregiunal.
 Art. 4
 1
-Il chantun surpiglia la part chantunala da las contribuziuns che la Interpresas da
-confederaziun conceda a las interpresas da viafier concessiunadas tenor viafier
+Il chantun surpiglia la part chantunala da las contribuziuns che la confe- Interpresas da
+deraziun conceda a las interpresas da viafier concessiunadas tenor las viafier
 concessiunadas
-las disposiziuns da la lescha federala da viafier 3).
+disposiziuns da la lescha federala da viafier 3).
 
 1) en la nova CC art. 82 al. 3; DG 110.100
 2) M dals 10 da zercladur 1992, 191; PCG 1992/93, 311
 3) CS 742.101
 
-1-1-2011
+31-10-2011
 
 1
 
 872.100
 
 Lescha davart il traffic public (LTP)
-La furma, las pretensiuns e las cundiziuns da las contribuziuns
-chantunalas sa drizzan en general tenor ils conclus da la confederaziun.
+La furma, las pretensiuns e las cundiziuns da las contribuziuns chantunalas sa drizzan en general tenor ils conclus da la confederaziun.
 3
 Il chantun po colliar sias contribuziuns cun cundiziuns e cun pretensiuns
 supplementaras u conceder sias contribuziuns a meglras cundiziuns.
@@ -91,9 +88,7 @@ DISPOSIZIUNS GENERALAS
 Art. 7
 Ils servetschs publics da transport sin via garanteschan l'avertura areguard
 il traffic dal chantun cun meds da transport publics en il traffic local, en il
-traffic regiunal ed en cas da basegn en il traffic surregiunal. Sche
-pussaivel pon els vegnir favurisads visavi il traffic privat tras mesiras
-adattadas.
+traffic regiunal ed en cas da basegn en il traffic surregiunal. Sche pussaivel pon els vegnir favurisads visavi il traffic privat tras mesiras adattadas.
 
 Servetschs
 publics da
@@ -107,8 +102,7 @@ b) las interpresas concessiunadas da transport sin via.
 Traffic local
 
 Art. 9
-Sco traffic local valan – cun resalva da l'artitgel 11 alinea 3 – lingias
-entaifer ina vischnanca.
+Sco traffic local valan – cun resalva da l'artitgel 11 alinea 3 – lingias entaifer ina vischnanca.
 
 2.
 Concentraziun da
@@ -131,7 +125,7 @@ realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 
 2
 
-1-1-2011
+31-10-2011
 
 Lescha davart il traffic public (LTP)
 
@@ -158,11 +152,9 @@ Art. 12
 1
 2. avertura da
 L'avertura da basa garantescha la mobilitad minimala.
-basa e
-2
-L'avertura supplementara cuvra il basegn che surpassa la mobilitad supplementara
-minimala. En quest connex resguarda ella er finamiras da la politica dals
-abitadis e da la regiun sco er finamiras economicas e turisticas.
+basa e supple2
+L'avertura supplementara cuvra il basegn che surpassa la mobilitad mini- mentara
+mala. En quest connex resguarda ella er finamiras da la politica dals abitadis e da la regiun sco er finamiras economicas e turisticas.
 3
 La fin d'emna e durant firads vegn la purschida adattada als basegns
 spezials dals intschess correspundents.
@@ -193,7 +185,7 @@ public dad ina u da pliras vischnancas pretenda quai.
 
 realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 1629; entrà en vigur il 1. da schaner 2008
-1-1-2011
+31-10-2011
 
 3
 
@@ -201,10 +193,10 @@ realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 
 Lescha davart il traffic public (LTP)
 Las contribuziuns dal chantun tenor l'alinea 2 importan 20 pertschient fin
-55 pertschient e vegnan calculadas tenor il dumber d'abitants e tenor la
-forza finanziala da las vischnancas cumpigliadas. Quai vala er per la part
-da las vischnancas, sche quellas na fixeschan betg in'autra clav da
-repartiziun.
+55 pertschient e vegnan calculadas tenor il dumber d'abitantas e d'abitants
+e tenor la forza finanziala da las vischnancas cumpigliadas. Quai vala er
+per la part da las vischnancas, sche quellas na fixeschan betg in'autra clav
+da repartiziun.
 
 3
 
@@ -222,17 +214,14 @@ contribuziuns
 chantunalas
 
 Art. 17
-Per prestaziuns da l'economia dal martgà na vegnan pajadas naginas
-contribuziuns. Ellas crodan en il champ da responsabladad dals servetschs
+Per prestaziuns da l'economia dal martgà na vegnan pajadas naginas contribuziuns. Ellas crodan en il champ da responsabladad dals servetschs
 publics da transport sin via. A quels appartegnan particularmain bus per
 skiunzas e skiunzs e prestaziuns che servan primarmain al traffic turistic.
 
 Far cunvegnas
 
 Art. 18
-Il chantun e las vischnancas pon reglar la moda e la dimensiun da
-meglieraziuns da purschida sco er l'indemnisaziun en cunvegnas cun ils
-servetschs publics da transport sin via.
+Il chantun e las vischnancas pon reglar la moda e la dimensiun da meglieraziuns da purschida sco er l'indemnisaziun en cunvegnas cun ils servetschs publics da transport sin via.
 
 IV.
 Mesiras
@@ -258,7 +247,7 @@ g) participaziun a contribuziuns federalas;
 h) mesiras transcunfinalas;
 i) ulteriuras mesiras che faciliteschan l'utilisaziun dals meds da traffic
 publics u che promovan la midada sin quels.
-1-1-2011
+31-10-2011
 
 Lescha davart il traffic public (LTP)
 
@@ -305,9 +294,9 @@ tariffars
 public e furma las premissas per introducir consorzis tariffars.
 1. princip e
 2
-Consorzis tariffars èn cunvegnas tranter interpresas da traffic. Els noziuns
-pussibiliteschan l'utilisaziun d'in singul bigliet per ina tariffa independenta
-dal med da traffic e dal lieu da midada.
+Consorzis tariffars èn cunvegnas tranter interpresas da traffic. Els pussi- noziuns
+biliteschan l'utilisaziun d'in singul bigliet per ina tariffa independenta dal
+med da traffic e dal lieu da midada.
 Art. 24
 Custs imputabels tar consorzis tariffars èn ils custs administrativs e la 2. custs
 cuvrida nunsuffizienta dals custs che resulta tras il consorzi tariffar tar las imputabels
@@ -317,11 +306,10 @@ Art. 25
 En il rom d'in concept chantunal surpiglia il chantun maximalmain 50 3. contribuziuns
 pertschient dals custs imputabels per consorzis tariffars tenor l'artitgel 24. chantunalas
 2
-Per la calculaziun da las contribuziuns communalas èn decisivs
-spezialmain il dumber d'abitants e la forza finanziala, uschenavant che las
-vischnancas na fixeschan betg in'autra clav da repartiziun.
+Per la calculaziun da las contribuziuns communalas èn decisivs spezialmain il dumber d'abitantas e d'abitants e la forza finanziala, uschenavant
+che las vischnancas na fixeschan betg in'autra clav da repartiziun.
 
-1-1-2011
+31-10-2011
 
 5
 
@@ -350,8 +338,7 @@ via
 
 Art. 26
 1
-Tut las interpresas da transport dal traffic public che survegnan
-prestaziuns dal chantun e da las vischnancas sin basa da questa lescha pon
+Tut las interpresas da transport dal traffic public che survegnan prestaziuns dal chantun e da las vischnancas sin basa da questa lescha pon
 vegnir obligadas da collavurar en in consorzi tariffar.
 2
 Sche las vischnancas na vegnan betg da sa cunvegnir davart mesiras da
@@ -376,13 +363,11 @@ relascha naginas disposiziuns divergentas.
 A la construcziun da binaris da colliaziun paja il chantun maximalmain
 30 pertschient dals custs imputabels.
 Art. 29
-Edifizis, implants ed indrizs da traffic per ils servetschs publics da
-transport sin via pon vegnir promovids, sche:
+Edifizis, implants ed indrizs da traffic per ils servetschs publics da transport sin via pon vegnir promovids, sche:
 a) il servetsch da transport vegn meglierà considerablamain tras novas
-mesiras;
+mesiras e
 b) las retschavidras u ils retschaviders da las contribuziuns ed ulteriuras
-persunas interessadas a la mesira prestan in'atgna contribuziun
-adequata.
+persunas interessadas a la mesira prestan in'atgna contribuziun adequata.
 
 1) versiun tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
 
@@ -391,7 +376,7 @@ realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 
 6
 
-1-1-2011
+31-10-2011
 
 Lescha davart il traffic public (LTP)
 
@@ -405,9 +390,9 @@ il chantun sa participar als custs, premess ch'il dretg federal premettia
 prestaziuns dal chantun u da las vischnancas.
 Art. 31
 1
-Mesiras transcunfinalas vegnan promovidas, sche las persunas Mesiras
+Mesiras transcunfinalas vegnan promovidas, sche las persunas interessa- Mesiras
 transcunfinalas
-interessadas ordaifer il chantun sa participeschan finanzialmain.
+das ordaifer il chantun sa participeschan finanzialmain.
 2
 Per trajects curts ordaifer il chantun po excepziunalmain vegnir desistì
 da la participaziun da terzas persunas.
@@ -429,15 +414,15 @@ Vischnancas ed organisaziuns da planisaziun regiunalas coopereschan tar
 l'elavuraziun da concepts e tar la preparaziun da mesiras per promover il
 traffic regiunal e surregiunal.
 Art. 33
-Las contribuziuns chantunalas vegnan finanziadas tras las finanzas Finanziaziun
-generalas dal chantun.
+Las contribuziuns chantunalas vegnan finanziadas tras las finanzas gene- Finanziaziun
+ralas dal chantun.
 Art. 34
 1
 Liberaziun
 ... 2)
 da taglia
 2
-La viafier retica e la viafier Matterhorn-Gottard èn liberadas da tut las
+La Viafier retica e la Viafier Matterhorn-Gottard èn liberadas da tut las
 taglias chantunalas e communalas.
 3
 La liberaziun da taglia da las ulteriuras interpresas publicas da transport
@@ -451,7 +436,7 @@ realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 1629, entrà en vigur il 1. da schaner 2008
 3) DG 720.000
-1-1-2011
+31-10-2011
 
 7
 
@@ -482,8 +467,7 @@ Il referendum da finanzas facultativ u obligatoric tenor la constituziun
 chantunala 1) resta resalvà per:
 a) la construcziun da novas lingias da viafier (art. 5);
 b) mesiras tenor l'artitgel 19 litera i;
-c) edifizis, implants ed indrizs da traffic dals servetschs publics da
-transport sin via (art. 29);
+c) edifizis, implants ed indrizs da traffic dals servetschs publics da transport sin via (art. 29);
 d) la participaziun a contribuziuns federalas (art. 30).
 Art. 36
 1
@@ -520,7 +504,7 @@ da matg 2007
 
 8
 
-1-1-2011
+31-10-2011
 
 Lescha davart il traffic public (LTP)
 
@@ -551,10 +535,10 @@ VII.
 Disposiziun transitorica, aboliziun dal dretg vertent ed
 entrada en vigur
 
-Art.
-
-40 3)
-
+Art. 40 3)
+Per finanziar la part chantunala vi dals custs per renovar il tunnel da Reserva per il
+l'Alvra da la Viafier retica vegn furmada ina reserva en la dimensiun da tunnel da l'Alvra
+40 milliuns francs.
 Art. 41
 Tut ils relaschs e conclus che cuntrafan a questa lescha vegnan abolids il Aboliziun dal
 dretg vertent
@@ -565,19 +549,19 @@ b) la lescha concernent la participaziun dal chantun a la cumplettaziun
 da la rait da viafier a binari stretg dal Grischun dals 20 da zercladur
 1897 5);
 
-1) integraziun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+1) integrà tenor l'agiunta da la lescha davart la giurisdicziun administrativa (LGA);
 
-(LGA); CUL 2006, FUC 3327; entrà en vigur il 1. da schaner 2007
+CUL 2006, FUC 3327; entrà en vigur il 1. da schaner 2007
 2) abolì tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
 
 realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
 1629, entrà en vigur il 1. da schaner 2008
-3) abolì tenor CCG dals 18 d'avrigl 2007, PCG 2006/2007, 981, M pertutgant la
-realisaziun da la NGF-GR dals 9 da schaner 2007, 1937, CUL 2007, FUC 2007,
-1629, entrà en vigur il 1. da schaner 2008
+3) versiun tenor CCG dals 15 da zercladur 2011; quint dal chantun 2010, 65, PCG
+2010/2011, 855; mess en vigur retroactivamain cun CR dals 13 da favrer 2012
+per ils 31 d'october 2011
 4) DG 873.100; CUL 1960, 124; CUL 1977, 242
 5) DG 873.200; vDG 1314
-1-1-2011
+31-10-2011
 
 9
 
@@ -604,4 +588,4 @@ da l'entrada en vigur 3).
 
 10
 
-1-1-2011
+31-10-2011

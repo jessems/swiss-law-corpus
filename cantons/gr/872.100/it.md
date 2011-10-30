@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "872.100"
 title: "Gesetz über den öffentlichen Verkehr im Kanton Graubünden"
 lang: "it"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/40818/it"
+version: "2011-10-31"
+source: "https://www.lexfind.ch/tolv/40820/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7850"
 format: "pdf"
 ---
@@ -51,7 +51,7 @@ sensi delle disposizioni della legge federale sulle ferrovie. 3)
 2) Nella nuova Cost. cant. art. 82 cpv. 3; CSC 110.100
 3) RS 742.101
 
-1.1.2011
+31.10.2011
 
 1
 
@@ -128,7 +128,7 @@ all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 
 2
 
-1.1.2011
+31.10.2011
 
 Legge sui trasporti pubblici
 
@@ -190,7 +190,7 @@ giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
 all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 1656; entrato in vigore il 1° gen. 2008
 
-1.1.2011
+31.10.2011
 
 3
 
@@ -250,7 +250,7 @@ h) misure che oltrepassano i confini;
 i) altre misure che agevolano l'uso dei mezzi pubblici di trasporto o che
 promuovono la scelta di questo genere di mezzi.
 
-1.1.2011
+31.10.2011
 
 Legge sui trasporti pubblici
 
@@ -311,7 +311,7 @@ dei costi computabili per unioni tariffarie in virtù dell'articolo 24.
 2
 Per la commisurazione dei sussidi comunali sono particolarmente determinanti il numero degli abitanti e la capacità finanziaria, per quanto i
 comuni non concordino un'altra chiave di ripartizione.
-1.1.2011
+31.10.2011
 
 5
 
@@ -379,7 +379,7 @@ all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 
 6
 
-1.1.2011
+31.10.2011
 
 Legge sui trasporti pubblici
 
@@ -435,7 +435,7 @@ all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 3) Testo giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
 all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 1656; entrato in vigore il 1° gen. 2008
-1.1.2011
+31.10.2011
 
 7
 
@@ -496,7 +496,7 @@ all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 
 8
 
-1.1.2011
+31.10.2011
 
 Legge sui trasporti pubblici
 
@@ -540,13 +540,12 @@ VII.
 
 Disposizione transitoria, abrogazioni e messa in vigore
 
-Art.
+Art. 40 4)
+Per il finanziamento della quota cantonale ai costi per il rinnovo della Riserva per la
+galleria dell'Albula della Ferrovia Retica viene creata una riserva di 40 galleria
+dell'Albula
+milioni di franchi.
 
-40 4)
-
-Art. 41
-Tutti gli atti legislativi e i decreti in contraddizione con la presente legge Abrogazioni
-vengono abrogati con la sua messa in vigore, segnatamente:
 1) Dal 1° gen. 2008 Ufficio dell'energia e dei trasporti, cfr. DG n. 630 del 22 mag.
 
 2007
@@ -557,32 +556,32 @@ AGS 2006, FUC 3419; entrata in vigore il 1° gen. 2007
 
 all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
 1656; entrata in vigore il 1° gen. 2008
-4) Abrogazione giusta DGC del 18 apr. 2007; PGC 2006/2007, 981; M relativo
-all'attuazione della NPC-GR del 9 gen. 2007, 1937; AGS 2007, FUC 2007,
-1656; entrata in vigore il 1° gen. 2008
-1.1.2011
+4) Testo giusta DGC del 15 giugno 2011; consuntivo 2010, 65, PGC 2010/2011,
+855, posto in vigore con DG del 13 febbraio 2012 con effetto retroattivo al 31
+ottobre 2011
+31.10.2011
 
 9
 
 872.100
 
-Legge sui trasporti pubblici
-a)
-b)
-c)
-d)
+Abrogazioni
 
 Messa in vigore
 
-la legge d'introduzione della legge federale sulle ferrovie del 3 aprile
+Legge sui trasporti pubblici
+
+Art. 41
+Tutti gli atti legislativi e i decreti in contraddizione con la presente legge
+vengono abrogati con la sua messa in vigore, segnatamente:
+a) la legge d'introduzione della legge federale sulle ferrovie del 3 aprile
 1960 1);
-la legge concernente la partecipazione del Cantone al compimento
+b) la legge concernente la partecipazione del Cantone al compimento
 della rete delle ferrovie grigioni a scartamento ridotto del 20 giugno
 1897 2);
-le disposizioni per l'applicazione della legge sulle strade ferrate grigioni del 22 maggio 1902 3);
-la legge sull'imposizione delle ferrovie del Cantone Grigione del 3
+c) le disposizioni per l'applicazione della legge sulle strade ferrate grigioni del 22 maggio 1902 3);
+d) la legge sull'imposizione delle ferrovie del Cantone Grigione del 3
 novembre 1895 4).
-
 Art. 42
 Dopo l'accettazione della presente legge da parte del Popolo il Governo
 fissa la data della messa in vigore. 5)
@@ -595,4 +594,4 @@ fissa la data della messa in vigore. 5)
 
 10
 
-1.1.2011
+31.10.2011
