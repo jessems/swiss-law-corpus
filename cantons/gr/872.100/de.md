@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "872.100"
 title: "Gesetz über den öffentlichen Verkehr im Kanton Graubünden"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/40818/de"
+version: "2011-10-31"
+source: "https://www.lexfind.ch/tolv/40820/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7850"
 format: "pdf"
 ---
@@ -52,13 +52,14 @@ stimmungen des eidgenössischen Eisenbahngesetzes 3) gewährt.
 2) B vom 10. Juni 1992, 191; GRP 1992/93, 311
 3) SR 742.101
 
-1.01.2008
+31.10.2011
 
 1
 
 872.100
 
 Gesetz über den öffentlichen Verkehr (GöV)
+
 Form, Auflagen und Bedingungen der kantonalen Beiträge richten sich
 grundsätzlich nach den Beschlüssen des Bundes.
 3
@@ -120,7 +121,7 @@ Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
 
 2
 
-1.01.2008
+31.10.2011
 
 Gesetz über den öffentlichen Verkehr (GöV)
 
@@ -176,13 +177,14 @@ mehrerer Gemeinden erfordert, an den ungedeckten Kosten beteiligen.
 
 zung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1629; am 1.
 Januar 2008 in Kraft getreten.
-1.01.2008
+31.10.2011
 
 3
 
 872.100
 
 Gesetz über den öffentlichen Verkehr (GöV)
+
 Die Beiträge des Kantons gemäss Absatz 2 betragen 20 Prozent-55 Prozent und bemessen sich nach der Einwohnerzahl und der Finanzkraft der
 beteiligten Gemeinden. Dies gilt auch für den Anteil der Gemeinden,
 sofern diese keinen anderen Verteilungsschlüssel vereinbaren.
@@ -233,13 +235,14 @@ g) Beteiligung an Bundesbeiträgen;
 h) grenzüberschreitende Massnahmen;
 i) weitere Massnahmen, welche die Benützung der öffentlichen Verkehrsmittel erleichtern oder das Umsteigen darauf fördern.
 
-1.01.2008
+31.10.2011
 
 Gesetz über den öffentlichen Verkehr (GöV)
 
 872.100
 
 Art. 20
+1
 Während des Versuchsbetriebs zur Verlängerung bestehender und Ein- Verlängerung beund
 führung neuer Linien oder besonderer Betriebsformen der Strassentrans- stehender
 Einführung neuer
@@ -252,8 +255,6 @@ Versuchsbetrieb den gesamten Fehlbetrag übernehmen.
 3
 Nach Abschluss des Versuchsbetriebes erfolgt die Finanzierung gemäss
 Artikel l5 und Artikel 16.
-1
-
 Art. 21
 1
 Der Kanton kann mit den öffentlichen Transportunternehmen Tarifer- Tarifmassnahmen
@@ -291,13 +292,14 @@ Der Kanton übernimmt im Rahmen eines kantonalen Konzeptes höch- 3.
 stens 50 Prozent der anrechenbaren Kosten für Tarifverbunde nach Arti- Kantonsbeiträge
 kel 24.
 
-1.01.2008
+31.10.2011
 
 5
 
 872.100
 
 Gesetz über den öffentlichen Verkehr (GöV)
+
 Für die Bemessung der Gemeindebeiträge sind insbesondere die Einwohnerzahl und die Finanzkraft massgebend, sofern die Gemeinden keinen anderen Verteilungsschlüssel vereinbaren.
 3
 Kanton und Gemeinden regeln die Entschädigung in Vereinbarungen mit
@@ -354,7 +356,7 @@ Januar 2008 in Kraft getreten.
 
 6
 
-1.01.2008
+31.10.2011
 
 Gesetz über den öffentlichen Verkehr (GöV)
 
@@ -405,13 +407,14 @@ Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
 1629; am 1. Januar 2008 in Kraft getreten.
 3) Fassung gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007, 1629; am 1.
 Januar 2008 in Kraft getreten.
-1.01.2008
+31.10.2011
 
 7
 
 872.100
 
 Gesetz über den öffentlichen Verkehr (GöV)
+
 Die Steuerbefreiung der übrigen öffentlichen Strassentransportunternehmen richtet sich nach dem kantonalen Steuergesetz. 1)
 3
 
@@ -456,13 +459,14 @@ Januar 2008 in Kraft getreten.
 
 8
 
-1.01.2008
+31.10.2011
 
 Gesetz über den öffentlichen Verkehr (GöV)
 
 872.100
 
 Art. 37
+1
 Das zuständige Departement bearbeitet alle Sachfragen im Zusammen- Departement
 hang mit dem öffentlichen Verkehr. Es bezeichnet hiefür eine
 Fachstelle 1).
@@ -473,8 +477,6 @@ trifft Vereinbarungen mit Dritten.
 3
 Vorbehalten bleibt die Zuständigkeit der Regierung im Rahmen der
 kantonalen Finanzordnung.
-1
-
 Art. 37a 2)
 1
 Entscheide des Departements über die Zusicherung oder Verweigerung Rechtsmittel
@@ -501,10 +503,6 @@ VII.
 Übergangsbestimmung, Aufhebung bisherigen Rechts
 und Inkraftsetzung
 
-Art.
-
-40 4)
-
 1) Ab 1. Januar 2008 Amt für Energie und Verkehr, vgl. RB-Nr. 630 vom 22. Mai
 
 2007
@@ -515,42 +513,52 @@ gemäss Anhang zum Gesetz über die Verwaltungsrechtspflege
 3) Aufgehoben gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur
 Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
 1629; am 1. Januar 2008 in Kraft getreten.
-4) Aufgehoben gemäss GRB vom 18. April 2007; GRP 2006/2007, 981; B zur
-Umsetzung des NFA-GR vom 9. Januar 2007, 1937; AGS 2007, KA 2007,
-1629; am 1. Januar 2008 in Kraft getreten.
-1.01.2008
+31.10.2011
 
 9
 
 872.100
+
+Gesetz über den öffentlichen Verkehr (GöV)
+
+Reserve für
+Albulatunnel
+
+Art. 40 1)
+Zur Finanzierung des kantonalen Anteils an den Kosten zur Erneuerung
+des Albulatunnels der Rhätischen Bahn wird eine Reserve im Umfang von
+40 Millionen Franken gebildet.
 
 Aufhebung
 bisherigen Rechts
 
 Inkraftsetzung
 
-Gesetz über den öffentlichen Verkehr (GöV)
-
 Art. 41
 Sämtliche diesem Gesetz widersprechende Erlasse und Beschlüsse werden
 mit der Inkraftsetzung aufgehoben, namentlich:
 a) das Einführungsgesetz zum eidgenössischen Eisenbahngesetz vom 3.
-April 1960 1);
+April 1960 2);
 b) das Gesetz betreffend die Beteiligung des Kantons am Ausbau des
-bündnerischen Schmalspurbahnnetzes vom 20. Juni 1897 2);
+bündnerischen Schmalspurbahnnetzes vom 20. Juni 1897 3);
 c) die Ausführungsbestimmungen des Grossen Rates zum kantonalen
-Eisenbahngesetz vom 22. Mai 1902 3);
-d) das Gesetz über die Besteuerung der Eisenbahnen im Kanton Graubünden vom 3. November 1895 4).
+Eisenbahngesetz vom 22. Mai 1902 4);
+d) das Gesetz über die Besteuerung der Eisenbahnen im Kanton Graubünden vom 3. November 1895 5).
 Art. 42
 Nach Annahme dieses Gesetzes durch das Volk bestimmt die Regierung
-den Zeitpunkt der Inkraftsetzung. 5)
+den Zeitpunkt der Inkraftsetzung. 6)
 
-1) BR 873.100; AGS 1960, 124; AGS 1977, 242
-2) BR 873.200; aRB 1314
-3) BR 873.210; aRB 1317
-4) BR 873.300; aRB 1321
-5) Mit RB vom 17. Mai l993 auf den 1. Januar 1994 in Kraft gesetzt
+1) Fassung
+
+gemäss GRB vom 15. Juni 2011; Staatsrechnung 2010, 65, GRP
+2010/2011, 855, mit RB vom 13. Februar 2012 rückwirkend auf den 31.
+Oktober 2011 in Kraft gesetzt.
+2) BR 873.100; AGS 1960, 124; AGS 1977, 242
+3) BR 873.200; aRB 1314
+4) BR 873.210; aRB 1317
+5) BR 873.300; aRB 1321
+6) Mit RB vom 17. Mai l993 auf den 1. Januar 1994 in Kraft gesetzt
 
 10
 
-1.01.2008
+31.10.2011
