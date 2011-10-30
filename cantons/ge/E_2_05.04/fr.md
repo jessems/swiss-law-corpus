@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05.04"
 title: "Règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile, administrative et pénale"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/174340/fr"
+version: "2011-10-31"
+source: "https://www.lexfind.ch/tolv/174341/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31322"
 format: "pdf"
 ---
@@ -119,7 +119,7 @@ c) chef d'étude
 La TVA est versée en sus.
 2 Seules les heures nécessaires sont retenues. Elles sont appréciées en fonction notamment de la nature, de l'importance, et des difficultés de la cause, de la valeur litigieuse, de la
 qualité du travail fourni et du résultat obtenu.
-3 Au-delà de 5 000 F, l'indemnité est calculée selon un tarif horaire réduit de 15%.
+3 (1)
 Du mandataire professionnellement qualifié
 
 4 L'indemnité due au mandataire professionnellement qualifié est calculée selon un tarif horaire de 125 F. Les alinéas 2 et 3 de l'article 16 sont applicables.
@@ -166,6 +166,33 @@ civile, administrative et pénale
 
 28.07.2010
 
-Modification : néant
+01.01.2011
+
+31.10.2011
+
+31.10.2011
+
+Modification :
+1. a. : 16/3 (ATF 2C_725/2010)
+
+RSG
+
+Intitulé
+
+Date d'adoption Entrée en vigueur
+
+E 2 05.04
+
+R sur l’assistance juridique et l’indemnisation des conseils juridiques et défenseurs d’office en matière
+civile, administrative et pénale
+
+28.07.2010
 
 01.01.2011
+
+31.10.2011
+
+31.10.2011
+
+Modification :
+1. a. : 16/3 (ATF 2C_725/2010)
