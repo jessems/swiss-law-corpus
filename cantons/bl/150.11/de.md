@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.11"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/11975/de"
+version: "2011-11-01"
+source: "https://www.lexfind.ch/tolv/11977/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3049"
 format: "pdf"
 ---
@@ -38,7 +38,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Juli 2011
+1. November 2011
 
 150.11
 
@@ -89,7 +89,7 @@ Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
 Fassung vom 7. Juli 2009 (GS 36.1162), in Kraft seit 1. August 2008.
 Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
 
-87 - 1.9.2011
+88 - 1.1.2012
 
 2
 a.
@@ -219,7 +219,7 @@ Ergänzung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
 Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
 Fassung vom 12. April 2005 (GS 35.520), in Kraft seit 1. Juni 2005.
 
-87 - 1.9.2011
+88 - 1.1.2012
 
 4
 
@@ -322,6 +322,7 @@ den Regierungsrat richten.4
 Nach Ablauf der Bewährungsfrist ist in einem neuerlichen Mitarbeiterinnen- und
 Mitarbeitergespräch festzuhalten, ob der Arbeitsvertrag fortgesetzt oder gekündigt werden soll.
 § 155
+
 III.
 
 Beendigung
@@ -342,11 +343,13 @@ Fassung vom 4. Mai 2010 (GS 37.83), in Kraft seit 1. Juli 2010.
 Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
 Aufgehoben am 4. Dezember 2001 (GS 34.330), mit Wirkung ab 1. Januar 2002.
 
-87 - 1.9.2011
+88 - 1.1.2012
 
 6
 
 150.11
+
+7
 
 § 17
 Fristlose Auflösung
@@ -356,6 +359,9 @@ Auflösung ist mit eingeschriebenem Brief zuzustellen oder gegen schriftliche
 Erhaltsbestätigung zu übergeben.
 2
 Das Personalamt ist vor der fristlosen Auflösung anzuhören.
+
+3
+
 § 18
 Einvernehmliche Auflösung
 Die Auflösung erfolgt in schriftlicher Form.
@@ -394,25 +400,22 @@ Die Anstellungsbehörde, bei Lehrpersonen die Bildungs-, Kultur- und Sportdirekt
 2
 Grundlagen hierfür sind der Einreihungsplan, die Modellumschreibungen und
 der Stelleninhalt. Die Richtlinien des Personalamtes für die Berechnung des
+beruflichen und ausserberuflichen Erfahrungsanteils sind verbindlich.
 1
 2
 
 Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
 Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
 
-7
-
 150.11
 
-beruflichen und ausserberuflichen Erfahrungsanteils sind verbindlich.
 Das Personalamt überprüft regelmässig die durch die Anstellungsbehörde, bei
 Lehrpersonen durch die Bildungs-, Kultur- und Sportdirektion, vorgenommenen
 Einreihungen.
 
-3
-
 § 23
 Funktionsbezogene Zulagen
+1
 Die Anstellungsbehörde, bei Lehrpersonen auf Antrag der Anstellungsbehörde
 die Bildungs,- Kultur- und Sportdirektion, entscheidet über die Zusprechung der
 funktionsbezogenen Zulagen.1
@@ -420,15 +423,12 @@ funktionsbezogenen Zulagen.1
 Das Personalamt überprüft regelmässig die durch die Anstellungsbehörden, für
 Lehrpersonen durch die Bildungs-, Kultur- und Sportdirektion, zugesprochenen
 Zulagen.2
-1
-
 § 243
 § 254
 Familien- und Erziehungszulagen
 Die Anstellungsbehörde, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion, ist zur Feststellung der Anspruchsberechtigung für Familien- und Erziehungszulagen zuständig.
 § 25a 5
 Aufteilung der Erziehungszulagen
-1
 Haben beide Elternteile Anspruch auf eine Erziehungszulage wird ihnen diese
 anhand ihres Pensums und Lohnansatzes ausbezahlt.
 2
@@ -437,15 +437,17 @@ Anspruch auf eine Erziehungszulage wie folgt:
 a. Dem Elternteil mit dem höheren vertraglichen Arbeitspensum wird die Erziehungszulage anhand seines Pensums und Lohnansatzes ausbezahlt.
 b. Die allfällige Differenz zu einem 100% Pensum wird dem zweiten Elternteil
 anhand dessen Pensums und Lohnansatzes ausbezahlt.
+
+1
+
 § 26
 Einreihung in eine andere Lohnklasse
+1
 Für eine Änderung der Lohnklasse in Folge einer Änderung der Funktion ist die
 Anstellungsbehörde, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion
 zuständig.6
 2
 Eine Änderung der Lohnklasse innerhalb der Probezeit ist nicht zulässig.
-
-1
 
 1
 2
@@ -461,7 +463,7 @@ Fassung vom 4. Mai 2010 (GS 37.83), in Kraft seit 1. Juli 2010.
 Ergänzung vom 29. März 2011 (GS 37.480), in Kraft seit 1. Juli 2011.
 Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
 
-87 - 1.9.2011
+88 - 1.1.2012
 
 8
 
@@ -579,7 +581,7 @@ Fassung vom 4. Dezember 2001 (GS 34.330), in Kraft seit 1. Januar 2002.
 Aufgehoben am 3. Dezember 2002 (GS 34.706), mit Wirkung ab 1. Januar 2003.
 Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
 
-87 - 1.9.2011
+88 - 1.1.2012
 
 10
 
@@ -601,30 +603,6 @@ Sie sind für die funktionsbezogene Fortbildung verantwortlich.
 3
 Die Kosten sind durch die Anstellungsbehörde, für Lehrpersonen durch die
 Bildungs-, Kultur- und Sportdirektion, zu budgetieren.1
-
-11
-
-150.11
-
-arbeiterinnen und Mitarbeiter sowie der Inhaberinnen und Inhaber kantonaler
-Nebenämter.
-2
-Für den Besuch nicht angeordneter Fortbildung oder W eiterbildung kann der
-Kanton Beiträge an die Kosten leisten. Zuständig sind die Anstellungsbehörden.
-§ 41
-Inhaberinnen und Inhaber kantonaler Nebenämter
-Entsteht den Inhaberinnen und Inhabern von kantonalen Nebenämtern durch den
-Besuch von Fortbildungsveranstaltungen ein Verdienstausfall, so haben sie
-Anspruch auf ein Taggeld in der Höhe der für das Nebenamt entrichteten Vergütung.
-§ 42
-Pflichten
-Mit der Teilnahme an Fortbildungsveranstaltungen kann die Verpflichtung zu
-mündlicher oder schriftlicher Berichterstattung verbunden werden.
-2
-Mitarbeiterinnen und Mitarbeiter, die dem Besuch angeordneter Fortbildungsveranstaltungen ganz oder teilweise ohne sachlichen Grund, wie ärztlich bestätigte
-Krankheit oder Unfall fern bleiben, haben einen angemessenen Anteil der entstandenen Kosten zurückzuerstatten.
-1
-
 § 37
 Generelle Fortbildung
 1
@@ -654,11 +632,6 @@ Die Verpflichtung der Lehrpersonen aller Schulstufen zur Fort- und W eiterbildun
 4
 Für den Besuch nicht angeordneter Fortbildung oder W eiterbildung kann der
 Kanton Arbeitszeit zur Verfügung stellen. Zuständig sind die Anstellungsbehörden.
-§ 40
-Finanzierung
-Der Kanton trägt die Kosten für die von ihm veranlasste Fortbildung der Mit-
-
-1
 
 1
 2
@@ -666,13 +639,38 @@ Der Kanton trägt die Kosten für die von ihm veranlasste Fortbildung der Mit-
 Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
 Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
 
+11
+
+150.11
+
+§ 40
+Finanzierung
+Der Kanton trägt die Kosten für die von ihm veranlasste Fortbildung der Mitarbeiterinnen und Mitarbeiter sowie der Inhaberinnen und Inhaber kantonaler
+Nebenämter.
+2
+Für den Besuch nicht angeordneter Fortbildung oder W eiterbildung kann der
+Kanton Beiträge an die Kosten leisten. Zuständig sind die Anstellungsbehörden.
+1
+
+§ 41
+Inhaberinnen und Inhaber kantonaler Nebenämter
+Entsteht den Inhaberinnen und Inhabern von kantonalen Nebenämtern durch den
+Besuch von Fortbildungsveranstaltungen ein Verdienstausfall, so haben sie
+Anspruch auf ein Taggeld in der Höhe der für das Nebenamt entrichteten Vergütung.
+§ 42
+Pflichten
+1
+Mit der Teilnahme an Fortbildungsveranstaltungen kann die Verpflichtung zu
+mündlicher oder schriftlicher Berichterstattung verbunden werden.
+2
+Mitarbeiterinnen und Mitarbeiter, die dem Besuch angeordneter Fortbildungsveranstaltungen ganz oder teilweise ohne sachlichen Grund, wie ärztlich bestätigte
+Krankheit oder Unfall fern bleiben, haben einen angemessenen Anteil der entstandenen Kosten zurückzuerstatten.
 § 43 1
 Erfolgskontrolle
 Die Anstellungsbehörde, für Lehrpersonen die Bildungs-, Kultur- und Sportdirektion, können während oder nach Fortbildungsveranstaltungen Erfolgskontrollen
 durchführen.
 § 44
 Weiterbildungskosten
-1
 Mitarbeiterinnen und Mitarbeiter, denen bezahlter Urlaub und/oder Übernahme
 der Kosten für W eiterbildung von insgesamt mehr als 3'000 Fr. für Kurskosten
 und Spesen bewilligt wurde, verpflichten sich grundsätzlich, während maximal
@@ -689,24 +687,22 @@ Der Fristenlauf beginnt mit dem ersten dem Urlaub, dem W eiterbildungsabschluss 
 Die Rückzahlung des 3'000 Fr. übersteigenden Teils der gesamten vom Kanton
 übernommenen Kosten für bezahlten Urlaub, Kurskosten und Spesen beträgt bei
 Auflösung des Arbeitsverhältnisses je nach Nutzen, den der Arbeitgeber aus dem
-bezahlten Urlaub oder der W eiterbildung ziehen kann
+1
 
 1
 
 Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
 
-87 - 1.9.2011
+88 - 1.1.2012
 
 12
-a.
-b.
-c.
 
 150.11
-im ersten Jahr: zwischen 80 und 100%;
-nach einem und bis zu zwei Jahren: zwischen 60 und 80%;
-nach zwei Jahren und bis zu drei Jahren: zwischen 20 und 40%.
 
+bezahlten Urlaub oder der W eiterbildung ziehen kann
+a. im ersten Jahr: zwischen 80 und 100%;
+b. nach einem und bis zu zwei Jahren: zwischen 60 und 80%;
+c. nach zwei Jahren und bis zu drei Jahren: zwischen 20 und 40%.
 5
 
 Der konkrete Umfang der Beschäftigungsverpflichtung und der Rückzahlung ist
@@ -715,28 +711,10 @@ Sportdirektion, und der Mitarbeiterin oder dem Mitarbeiter vertraglich zu regeln
 6
 In Härtefällen kann die Anstellungsbehörde, bei Lehrpersonen die Bildungs-,
 Kultur- und Sportdirektion, auf eine Rückforderung ganz oder teilweise verzichten.2
-
-13
-II.
-
-Bezahlter Kurzurlaub
-
-§ 48
-Anspruch
-1
-Bezahlter Urlaub wird ausser den nebenamtlichen Richterinnen und Richtern
-bewilligt für:1
-a. Hochzeit
-Eigene Hochzeit (inkl. W ohnungsbezug): 3 Arbeitstage;
-Hochzeiten in eigener Familie: 1 Arbeitstag;
-bis
-a.
-Eintragung der Partnerschaft
-2
-
 § 45
 Statistische Aufbereitung
 Das Personalamt führt die Statistik über die Art und Anzahl der Fortbildungstage.
+
 C.
 
 Ferien
@@ -760,6 +738,41 @@ Kürzung des Ferienanspruches im folgenden Kalenderjahr.
 6
 Die Anstellungsbehörde kontrolliert den Ferienbezug.
 
+13
+D.
+I.
+
+Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
+Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
+
+Bezahlter und unbezahlter Urlaub
+Allgemeines
+
+§ 47
+Grundsatz
+Jeder Urlaub bedarf einer Bewilligung.
+2
+Auf die Bedürfnisse des Betriebes oder der Schule ist Rücksicht zu nehmen.
+
+1
+
+II.
+
+Bezahlter Kurzurlaub
+
+§ 48
+Anspruch
+Bezahlter Urlaub wird ausser den nebenamtlichen Richterinnen und Richtern
+bewilligt für:1
+a. Hochzeit
+Eigene Hochzeit (inkl. W ohnungsbezug): 3 Arbeitstage;
+Hochzeiten in eigener Familie: 1 Arbeitstag;
+bis
+a. Eintragung der Partnerschaft
+2
+
+1
+
 b.
 c.
 
@@ -767,35 +780,14 @@ d.
 
 e.
 
-f.
-g.4
-
-D.
-I.
-
-Bezahlter und unbezahlter Urlaub
-Allgemeines
-
-§ 47
-Grundsatz
-1
-Jeder Urlaub bedarf einer Bewilligung.
-2
-Auf die Bedürfnisse des Betriebes oder der Schule ist Rücksicht zu nehmen.
 1
 2
-
-Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
-Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
 
 150.11
-
-h.
 
 1
 2
 3
-4
 
 Eintragung der eigenen Partnerschaft (inkl. W ohnungsbezug): 3 Arbeitstage;
 Eintragungen der Partnerschaft in eigener Familie: 1 Arbeitstag;
@@ -814,6 +806,18 @@ Todesfall in der eigenen Familie oder Tod einer im gleichen Haushalt lebenden Pe
 Beerdigung
 Bei einer gebotenen Teilnahme die effektiv benötigte Zeit, maximal aber 1
 Arbeitstag;
+Fassung vom 13. Februar 2007 (GS 36.16), in Kraft seit 1. März 2007.
+Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
+Aufgehoben am 10. Mai 2005 (GS 35.536), mit Wirkung ab 1. Juli 2005.
+
+88 - 1.1.2012
+
+14
+
+150.11
+
+f.
+
 Eigener W ohnungswechsel
 effektiv benötigte Zeit, maximal aber 1 Arbeitstag;
 Aufgebote im Rahmen des Schweizerischen Militär- oder Zivilschutzdienstes
@@ -821,34 +825,26 @@ Aufgebote im Rahmen des Schweizerischen Militär- oder Zivilschutzdienstes
 wie Orientierungstag, sanitarische Untersuchung, Inspektion, Entlassung aus
 der Dienstpflicht: 1 Arbeitstag;
 Kulturelle und sportliche Anlässe
+Teilnahme an Anlässen von gesamtschweizerischer Bedeutung als Aktive
+oder Chargierte: Insgesamt 2 Arbeitstage jährlich;
+...2
+Dienstjubiläum
+ab dem 25-jährigen Dienstjubiläum im Sinne von § 46 des Personaldekrets
+vom 8. Juni 2000 3 : 1 Arbeitstag.
 
-Fassung vom 13. Februar 2007 (GS 36.16), in Kraft seit 1. März 2007.
-Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
-Aufgehoben am 10. Mai 2005 (GS 35.536), mit Wirkung ab 1. Juli 2005.
-Fassung vom 13. Februar 2007 (GS 36.16), in Kraft seit 1. März 2007.
+g.1
 
-87 - 1.9.2011
-
-14
-
-150.11
+h.
 
 i.
 k.
-
-Teilnahme an Anlässen von gesamtschweizerischer Bedeutung als Aktive
-oder Chargierte: Insgesamt 2 Arbeitstage jährlich;
-...1
-Dienstjubiläum
-ab dem 25-jährigen Dienstjubiläum im Sinne von § 46 des Personaldekrets
-vom 8. Juni 2000 2 : 1 Arbeitstag.
 
 2
 Soweit das Ereignis gemäss Absatz 1 Buchstaben a - i in die Ferien, auf Freioder Feiertage fällt, besteht kein Anspruch auf Nachholung des Urlaubs. Der
 Kurzurlaub gemäss Buchstabe k ist innerhalb eines Jahres nachholbar.
 3
 Für Bewilligungen dieser Kurzurlaube sind die direkten Vorgesetzten und bei
-Lehrpersonen die Schulleitungen zuständig.3
+Lehrpersonen die Schulleitungen zuständig.4
 
 § 49
 Weiterer bezahlter Kurzurlaub
@@ -861,31 +857,19 @@ bis zu 5 Arbeitstage pro Kalenderjahr.
 
 III.
 
-Bezahlter Urlaub
-
-§ 50
-
-Bezahlter Urlaub für mit unbefristetem Arbeitsvertrag
-Beschäftigte
-1
-Frühestens nach Erfüllung von 5 Dienstjahren kann Mitarbeiterinnen bzw.
-Mitarbeitern ein bezahlter Urlaub für insgesamt höchstens 6 Monate bewilligt
-werden, sofern der Urlaubszweck einem im öffentlichen Interesse liegenden
-Bedürfnis entspricht. Ein weiterer bezahlter Urlaub kann jeweils frühestens nach
-Ablauf von 10 Dienstjahren, vom Antritt des letzten Urlaubes an gerechnet,
-gewährt werden.
-2
-Zuständig für die Bewilligung bezahlten Urlaubes sind:
-a.4 die Direktionsvorsteherinnen und Direktionsvorsteher, die Landschreiberin
-oder der Landschreiber, der Ombudsman, die Präsidentin oder der Präsidenten des Kantonsgerichts für Urlaub bis zu 1 Monat innerhalb eines
-Kalenderjahres, für Lehrpersonen innerhalb eines Schuljahres;
-
 15
 
 150.11
 
-b.5 der Regierungsrat, der Ombudsman und die Geschäftsleitung des Kantonsgerichts für Urlaub von mehr als 1 Monat;
-c.2 bei Lehrpersonen im Volksschulbereich auf Antrag der Anstellungsbehörde
+Ablauf von 10 Dienstjahren, vom Antritt des letzten Urlaubes an gerechnet,
+gewährt werden.
+2
+Zuständig für die Bewilligung bezahlten Urlaubes sind:
+a.1 die Direktionsvorsteherinnen und Direktionsvorsteher, die Landschreiberin
+oder der Landschreiber, der Ombudsman, die Präsidentin oder der Präsidenten des Kantonsgerichts für Urlaub bis zu 1 Monat innerhalb eines
+Kalenderjahres, für Lehrpersonen innerhalb eines Schuljahres;
+b.2 der Regierungsrat, der Ombudsman und die Geschäftsleitung des Kantonsgerichts für Urlaub von mehr als 1 Monat;
+c.3 bei Lehrpersonen im Volksschulbereich auf Antrag der Anstellungsbehörde
 das Amt für Volksschulen für Urlaub bis zu 6 Monaten im Rahmen des
 budgetierten Urlaubkontingentes;
 d. bei Lehrpersonen der weiterführenden Schulen auf Antrag der Schulleitung
@@ -905,28 +889,25 @@ bewilligen.
 2
 Zuständig für die Bewilligung unbezahlten Urlaubs ist die Anstellungsbehörde,
 bei Lehrpersonen auf Antrag der Anstellungsbehörde die Bildungs-, Kultur- und
-Sportdirektion.3
+Sportdirektion.4
 3
 Die Leistung von Prämien für Versicherungen (wie Vorsorgeeinrichtung, Unfallversicherungen) ist Sache der Mitarbeiterin und des Mitarbeiters.
 
 1
 
+Bezahlter Urlaub
+
+§ 50
+
 E.
 
-Nebenbeschäftigungen
-
-§ 53
-Entgeltliche Nebenbeschäftigungen
-Entgeltliche Nebenbeschäftigungen sind Tätigkeiten, die nicht zum Arbeitsverhältnis gemäss Stellenbeschrieb gehören und für die eine Vergütung ausgerichtet wird.
-2
-Der Begriff Entgelt umfasst alle geldwerten Leistungen, welche die Auslagen
-überschreiten und nicht von geringem W ert sind.
-
+Bezahlter Urlaub für mit unbefristetem Arbeitsvertrag
+Beschäftigte
 1
-
-§ 54
-Erteilung der Bewilligung
-Mitarbeiterinnen und Mitarbeiter haben Gesuche um Ausübung einer entgeltlichen Nebenbeschäftigung vor deren Übernahme bei der Anstellungsbehörde
+Frühestens nach Erfüllung von 5 Dienstjahren kann Mitarbeiterinnen bzw.
+Mitarbeitern ein bezahlter Urlaub für insgesamt höchstens 6 Monate bewilligt
+werden, sofern der Urlaubszweck einem im öffentlichen Interesse liegenden
+Bedürfnis entspricht. Ein weiterer bezahlter Urlaub kann jeweils frühestens nach
 
 1
 
@@ -935,29 +916,41 @@ Mitarbeiterinnen und Mitarbeiter haben Gesuche um Ausübung einer entgeltlichen 
 3
 4
 
-Aufgehoben am 13. Februar 2007 (GS 36.16), mit Wirkung ab 1. März 2007.
-GS 33.1248, SGS 150.1
-Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
-Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
-
 1
 2
 3
+4
 
+Fassung vom 13. Februar 2007 (GS 36.16), in Kraft seit 1. März 2007.
+Aufgehoben am 13. Februar 2007 (GS 36.16), mit Wirkung ab 1. März 2007.
+GS 33.1248, SGS 150.1
+Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
+
+Nebenbeschäftigungen
+
+§ 53
+Entgeltliche Nebenbeschäftigungen
+Entgeltliche Nebenbeschäftigungen sind Tätigkeiten, die nicht zum Arbeitsverhältnis gemäss Stellenbeschrieb gehören und für die eine Vergütung ausgerichtet wird.
+Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
 Fassung vom 29. Oktober 2002 (GS 34.676), in Kraft seit 1. Dezember 2002.
 Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
 Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
 
-87 - 1.9.2011
+88 - 1.1.2012
 
 16
 
 150.11
 
-17
+2
 
-150.11
+Der Begriff Entgelt umfasst alle geldwerten Leistungen, welche die Auslagen
+überschreiten und nicht von geringem W ert sind.
 
+§ 54
+Erteilung der Bewilligung
+1
+Mitarbeiterinnen und Mitarbeiter haben Gesuche um Ausübung einer entgeltlichen Nebenbeschäftigung vor deren Übernahme bei der Anstellungsbehörde
 einzureichen. Über Gesuche von Lehrpersonen entscheidet die Bildungs-, Kulturund Sportdirektion auf Antrag der Anstellungsbehörde.1
 2
 Führt die Ausübung einer entgeltlichen Nebenbeschäftigung dazu, dass die
@@ -967,28 +960,7 @@ geforderten Mass nachkommt, ist die Bewilligung nach Ansetzung einer Bewährungs
 W erden zur Ausübung der Nebenbeschäftigung Einrichtungen der Anstellungsbehörde in Anspruch genommen, kann diese hierfür eine kostendeckende
 Entschädigung verlangen.
 
-c.
-
 F.
-
-f.
-
-Sozialhilfebehörde
-1. die Vorsteherin oder der Vorsteher des Kantonalen Sozialamtes
-2. die Leiterin oder der Leiter der Abteilung Unterstützungen
-Vormundschaftsbehörde:
-die Generalsekretärin oder der Generalsekretär der Sicherheitsdirektion
-Baubewilligungsbehörde:
-1. die Generalsekretärin oder der Generalsekretär der Bau- und Umweltschutzdirektion
-2. die Vorsteherin oder der Vorsteher des Bauinspektorats
-3. die Leiterinnen und Leiter der Bauabteilungen
-Rechnungsprüfungskommission:
-1. die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion
-2. die Vorsteherin oder der Vorsteher des Statistischen Amtes
-3. die Leiterin oder der Leiter der Abteilung Gemeinderechnungswesen
-Geschäftsprüfungskommission:
-1. die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion
-2. die Leiterin oder der Leiter der Stabsstelle Gemeinden.
 
 Ausübung öffentlicher Ämter
 
@@ -1002,7 +974,41 @@ Möglichkeit vorgängig einzuholen.
 Führt die Ausübung eines öffentlichen Amtes dazu, dass die Mitarbeiterin oder
 der Mitarbeiter den betrieblichen Obliegenheiten im geforderten Mass nicht mehr
 nachkommt, ist die Bewilligung nach Ansetzung einer Bewährungsfrist zu widerrufen oder zu beschränken.
-§ 55a 2
+
+17
+
+150.11
+
+b.1 Schulräte der Volksschulen:
+1. die Generalsekretärin oder der Generalsekretär der Bildungs-, Kultur- und
+Sportdirektion.
+2. die Mitglieder der Dienststellenleitung und der Bereichsleitungen des
+Amtes für Volksschulen
+c. Sozialhilfebehörde
+1. die Vorsteherin oder der Vorsteher des Kantonalen Sozialamtes
+2. die Leiterin oder der Leiter der Abteilung Unterstützungen
+2
+d. Vormundschaftsbehörde:
+die Generalsekretärin oder der Generalsekretär der Sicherheitsdirektion
+e. Baubewilligungsbehörde:
+1. die Generalsekretärin oder der Generalsekretär der Bau- und Umweltschutzdirektion
+2. die Vorsteherin oder der Vorsteher des Bauinspektorats
+3. die Leiterinnen und Leiter der Bauabteilungen
+f. Rechnungsprüfungskommission:
+1. die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion
+2. die Vorsteherin oder der Vorsteher des Statistischen Amtes
+3. die Leiterin oder der Leiter der Abteilung Gemeinderechnungswesen
+g. Geschäftsprüfungskommission:
+1. die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion
+2. die Leiterin oder der Leiter der Stabsstelle Gemeinden.
+
+G.
+
+Geschützte Arbeitsplätze
+
+2
+
+§ 55a
 Unvereinbarkeit mit Gemeindeämtern
 Mitarbeiterinnen und Mitarbeiter des Kantons können nicht in Gemeindebehörden
 oder Kontrollorganen Einsitz nehmen, wenn deren Aufgaben mit den Funktionen
@@ -1012,32 +1018,10 @@ a. Gemeinderat:
 2. die Leiterin oder der Leiter der Stabsstelle Gemeinden
 3. die Vorsteherin oder der Vorsteher des Statistischen Amtes
 4. die Leiterin oder der Leiter der Abteilung Gemeinderechnungswesen
-b.4 Schulräte der Volksschulen:
-1. die Generalsekretärin oder der Generalsekretär der Bildungs-, Kultur- und
-Sportdirektion.
-2. die Mitglieder der Dienststellenleitung und der Bereichsleitungen des
-Amtes für Volksschulen
-1
-2
-3
-4
-
-Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
-Fassung vom 4. Dezember 2001 (GS 34.330), in Kraft seit 1. Januar 2002.
-Fassung vom 4. Mai 2010 (GS 37.83), in Kraft seit 1. Juli 2010.
-Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
-
-d.1
-e.
-
-g.
-
-G.
-
-Geschützte Arbeitsplätze
 
 § 56
 Arbeitsplätze mit beschränkten Leistungsanforderungen
+1
 Der Kanton stellt eine bestimmte Anzahl Arbeitsplätze für Personen zur Verfügung, die aus gesundheitlichen Gründen in ihrer Leistungsfähigkeit eingeschränkt
 sind.
 2
@@ -1045,10 +1029,37 @@ Die Finanzierung erfolgt in der Regel über das Budget des Personalamtes. Das
 Personalamt kann einen der Leistungsfähigkeit des oder der Mitarbeitenden
 entsprechenden Betrag dem sie oder ihn beschäftigenden Betrieb belasten.
 3
-Die Anstellung erfolgt in der Regel befristet auf zwei Jahre in derselben Lohnklasse wie bisher. Im Anschluss daran entscheidet das Personalamt unter Berücksichtigung aller Umstände über den Abschluss eines neuen Arbeitsvertrages.
+Die Anstellung erfolgt in der Regel befristet auf zwei Jahre. Im Anschluss daran
+entscheidet das Personalamt unter Berücksichtigung aller Umstände über den
+Abschluss eines neuen Arbeitsvertrages.3
+
 1
+2
+3
+
+1
+2
+3
+
+Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
+Fassung vom 4. Dezember 2001 (GS 34.330), in Kraft seit 1. Januar 2002.
+Fassung vom 4. Mai 2010 (GS 37.83), in Kraft seit 1. Juli 2010.
+
+Fassung vom 9. März 2004 (GS 35.47), in Kraft seit 1. April 2004.
+Fassung vom 4. Mai 2010 (GS 37.83), in Kraft seit 1. Juli 2010.
+Fassung vom 25. Oktober 2011 (GS 37.660), in Kraft seit 1. November 2011.
+
+88 - 1.1.2012
+
+18
+
+150.11
 
 § 57
+
+19
+
+150.11
 
 Folgen der Teilinvalidsierung bei Mitarbeiterinnen und
 Mitarbeitern
@@ -1056,37 +1067,26 @@ Mitarbeitern
 W ird eine Mitarbeiterin oder ein Mitarbeiter ohne eigenes Verschulden teilinvalid
 und ist sie oder er deswegen in der Leistungsfähigkeit eingeschränkt, erfolgt ab
 Rentenbezug ein Lohnausgleich zum bisherigen Lohn.
-1
-
-Fassung vom 4. Mai 2010 (GS 37.83), in Kraft seit 1. Juli 2010.
-
-87 - 1.9.2011
-
-18
-
-150.11
-
 2
-
 Unter Einschränkung der Leistungsfähigkeit ist einerseits die Änderung des
 Beschäftigungsgrades und anderseits eine Funktionsänderung zu verstehen.
 3
 Die Anstellung erfolgt in der Regel befristet auf zwei Jahre in derselben Lohnklasse wie bisher. Im Anschluss daran entscheidet das Personalamt unter Berücksichtigung aller Umstände über den Abschluss eines neuen Arbeitsvertrages.
 
-19
+§ 62
+Kommissionskosten
+1
+Die der Kommission angehörenden Mitarbeiterinnen und Mitarbeiter des Kantons erhalten die notwendige Arbeitszeit zur Verfügung gestellt.
 2
-
 Mitglieder der Kommission, die nicht Mitarbeiterinnen oder Mitarbeiter des
 Kantons sind, erhalten eine Vergütung für die aufgewendete Zeit gemäss den
 Ansätzen, die für Kommissionssitzungen des Landrates gelten.
 
-II.
 H.
+
+II.
+
 I.
-
-150.11
-
-Aufhebung und Inkrafttreten
 
 Übergangs- und Schlussbestimmungen
 Paritätische Kommission
@@ -1107,18 +1107,6 @@ Die Kommission prüft Beschwerden, die dem Regierungsrat infolge der Überführu
 Die Kommission stellt dem Regierungsrat Antrag, die Beschwerde ganz oder
 teilweise gutzuheissen oder sie abzulehnen. Die Mitarbeiterin oder der Mitarbeiter
 wird über den Antrag der Kommission schriftlich informiert.
-
-§ 63
-Aufhebung bisherigen Rechts
-Es werden aufgehoben:
-a. Die Verordnung vom 17. März 1998 1 zum Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalverordnung);
-b. Reglement vom 22. Januar 19742 über die Vergütung für die gleichzeitige
-Verwendung in verschiedenen Stellen und für die Stellvertretung;
-c. Regierungsratsverordnung vom 7. Februar 1978 3 über die Lohnzahlung bei
-Teilinvalidität;
-d. Regierungsratsbeschluss vom 17. November 1964 4 betreffend die Abgabe
-einer W appenscheibe an Beamte und Lehrer für langjährig geleistete Dienste.
-
 1
 
 § 60
@@ -1132,21 +1120,28 @@ Für die Beschlussfassung müssen mindestens sechs Mitglieder der Kommission anw
 Die Mitglieder der Kommission haben die gesetzlichen Ausstandsvorschriften
 zu befolgen.
 
+§ 61
+Sekretariat
+Das Personalamt ist mit der Erledigung der administrativen Arbeiten der Kommission betraut.
+
+Aufhebung und Inkrafttreten
+
+§ 63
+Aufhebung bisherigen Rechts
+Es werden aufgehoben:
+a. Die Verordnung vom 17. März 1998 1 zum Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalverordnung);
+b. Reglement vom 22. Januar 19742 über die Vergütung für die gleichzeitige
+Verwendung in verschiedenen Stellen und für die Stellvertretung;
+c. Regierungsratsverordnung vom 7. Februar 1978 3 über die Lohnzahlung bei
+Teilinvalidität;
+d. Regierungsratsbeschluss vom 17. November 1964 4 betreffend die Abgabe
+einer W appenscheibe an Beamte und Lehrer für langjährig geleistete Dienste.
 § 64
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2001 in Kraft.
 Anhang:5 Modellumschreibungen
 W ird in der gedruckten Gesetzessammlung nicht publiziert. Der Anhang ist zu
-finden unter www.bl.ch/modellumschreibungen
-
-§ 61
-Sekretariat
-Das Personalamt ist mit der Erledigung der administrativen Arbeiten der Kommission betraut.
-§ 62
-Kommissionskosten
-Die der Kommission angehörenden Mitarbeiterinnen und Mitarbeiter des Kantons erhalten die notwendige Arbeitszeit zur Verfügung gestellt.
-
-1
+finden unter www.bl.ch/modellumschreibungen.
 
 1
 2
@@ -1160,4 +1155,4 @@ GS 26.693, SGS 157.72
 GS 22.727, SGS 157.51
 Ergänzung vom 26. Mai 2009 (GS 36.1107), rückwirkend in Kraft seit 1. April 2009.
 
-87 - 1.9.2011
+88 - 1.1.2012
