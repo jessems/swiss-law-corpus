@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/116"
 title: "Ordinanza del 25 novembre 1998 sugli emolumenti per i trasporti pubblici (OEm-TP)"
 short: "OEm-TP"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-116-20110101-it-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/116/20111101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-116-20111101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,61 +17,24 @@ dell’Ufficio federale dei trasporti
 742.102
 
 (Ordinanza sugli emolumenti dell’UFT, OseUFT)1
-del 25 novembre 1998 (Stato 1° gennaio 2011)
+del 25 novembre 1998 (Stato 1° novembre 2011)
 
 Il Consiglio federale svizzero,
-visto l’articolo 94 della legge federale del 20 dicembre 19572 sulle ferrovie (LFerr);
-visto l’articolo 56 capoverso 1 della legge federale del 3 ottobre 19753
-sulla navigazione interna;
-visto l’articolo 5 capoverso 3 della legge federale del 25 settembre 19174
-concernente la costituzione di pegni sulle imprese di strade ferrate e di navigazione e
-la liquidazione forzata di queste imprese;
-visto l’articolo 21 della legge federale del 18 giugno 19935 sul trasporto
-di viaggiatori e l’accesso alle professioni di trasportatore su strada;
-visto l’articolo 48 della legge federale del 7 ottobre 19836 sulla protezione
-dell’ambiente;
-visto l’articolo 46a della legge federale del 21 marzo 19977 sull’organizzazione del
-Governo e dell’Amministrazione,8
+visto l’articolo 63 capoverso 2 della legge federale del 20 marzo 20092
+sul trasporto di viaggiatori (LTV);
+visto l’articolo 46a della legge del 21 marzo 19973 sull’organizzazione del Governo
+e dell’Amministrazione,4
 ordina:
 
 Sezione 1: Disposizioni generali
-Art. 19
+Art. 15
 
 Campo d’applicazione
 
 La presente ordinanza disciplina:
-a.10 gli emolumenti per le prestazioni di servizi e le decisioni dell’autorità di
+a.6 gli emolumenti per le prestazioni di servizi e le decisioni dell’autorità di
 concessione, di vigilanza e amministrativa nell’ambito della legislazione
 federale sulle ferrovie, automobili, filobus, navigazione, impianti di trasporto a fune e mezzi di trasporto simili;
-
-RU 1999 754
-1
-Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
-2
-RS 742.101
-3
-RS 747.201
-4
-RS 742.211
-5
-RS 744.10
-6
-RS 814.01
-7
-RS 172.010
-8
-Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
-9
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-10
-Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
-
-1
-
-742.102
-
-Ferrovie
-
 b.
 
 gli emolumenti per le prestazioni di servizi fornite e le decisioni prese
@@ -83,12 +46,37 @@ c.
 le tasse annue di vigilanza e le tasse di privativa negli ambiti elencati alla
 lettera a.
 
-Art. 1a11
+Art. 1a7
 
 Applicabilità dell’ordinanza generale sugli emolumenti
 
-Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 200412 sugli emolumenti.
-Art. 213
+Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposizioni dell’ordinanza generale dell’8 settembre 20048 sugli emolumenti.
+
+RU 1999 754
+1
+Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
+2
+RS 745.1
+3
+RS 172.010
+4
+Nuovo testo giusta il n. I dell’O del 16 set. 2011, in vigore dal 1° nov. 2011
+(RU 2011 4509).
+5
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
+6
+Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
+7
+Introdotto dal n. I dell’O del 28 feb. 2007 (RU 2007 617).
+8
+RS 172.041.1
+
+1
+
+742.102
+Art. 29
+
+Ferrovie
 
 Obbligo di pagare gli emolumenti
 
@@ -96,7 +84,7 @@ L’emolumento è dovuto da chi chiede una prestazione o una decisione secondo
 l’articolo 1.
 Art. 3
 
-Esenzione dagli emolumenti e dalle tasse14
+Esenzione dagli emolumenti e dalle tasse10
 
 1 Le autorità e le istituzioni della Confederazione sono esentate dagli emolumenti se
 
@@ -105,48 +93,32 @@ chiedono prestazioni a proprio favore.
 
 stazioni a proprio favore. Gli emolumenti sono invece dovuti quando le stesse chiedono una concessione o un’autorizzazione federale oppure rendono necessaria una
 prestazione in qualità di titolari di una tale concessione o autorizzazione.
-3 …15
-4 Le tasse di privativa non sono riscosse per offerte che beneficiano di indennità
+3 ...11
+4 ...12
 
-statali o che sono contenute nel progetto FERROVIA 2000.16
 Art. 4
 
-Tipi di emolumenti e di tasse17
+Tipi di emolumenti e di tasse13
 
 Nella presente ordinanza s’intendono per:
-a.18 Emolumenti per concessioni o autorizzazioni:
+a.14 Emolumenti per concessioni o autorizzazioni:
 l’emolumento per l’esame delle domande di rilascio, rinnovo, modifica o
 trasferimento di una concessione o di un’autorizzazione, come pure di proroga dei termini fissati in una concessione o in un’autorizzazione.
 b.
 
+9
+10
 11
 12
 13
 14
 15
-16
-17
-18
 
 2
 
 Emolumenti di vigilanza:
 1. L’emolumento per approvazione di piani: l’emolumento per l’esame e
 l’approvazione di piani e modifiche di piani relativi a costruzioni e
-
-Introdotto dal n. I dell’O del 28 feb. 2007 (RU 2007 617).
-RS 172.041.1
-Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-Abrogato dal n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-
-Ordinanza sugli emolumenti dell'UFT
-
-742.102
-
 impianti delle imprese di trasporto concessionarie, compresi le installazioni e gli impianti elettrici, come pure per l’omologazione di elementi
 edilizi, impianti, veicoli o parti di essi;
 2. L’emolumento per autorizzazione d’esercizio: l’emolumento per la prova
@@ -154,60 +126,77 @@ e il collaudo nonché il rilascio e la modifica dell’autorizzazione d’eserci
 impianti elettrici delle imprese di trasporto in concessione, come pure per
 l’autorizzazione di messa in servizio di veicoli trasformati o ripresi da
 altre imprese;
-3. …19
-4.20 L’emolumento per controlli di veicoli: l’emolumento per i controlli
+3. …15
+
+Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
+Abrogato dal n. I dell’O del 16 mar. 2001 (RU 2001 1081).
+Abrogato dal n. I dell’O del 16 set. 2011, con effetto dal 1° nov. 2011 (RU 2011 4509).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
+Abrogato dal n. I dell’O del 16 mar. 2001 (RU 2001 1081).
+
+Ordinanza sugli emolumenti dell’UFT
+
+742.102
+
+4.16 L’emolumento per controlli di veicoli: l’emolumento per i controlli
 periodici tecnici e d’esercizio, per i controlli supplementari nonché per
 le ispezioni dei veicoli delle imprese in concessione di automobili e di
 filobus;
-c.21 Emolumenti amministrativi particolari: gli altri emolumenti per le procedure
+c.17 Emolumenti amministrativi particolari: gli altri emolumenti per le procedure
 amministrative come pure per le altre prestazioni di servizi e decisioni in
 materia di concessioni, autorizzazioni, approvazioni, vigilanza o per altri
 compiti amministrativi, in particolare per obiezioni scritte nelle indagini
 conoscitive, per inchieste, pareri, accertamenti relativi a incidenti, consulenze di ampia portata e visione degli atti;
-d.22 Tassa annua di vigilanza: la tassa forfettaria riscossa annualmente per controlli tecnici, controlli d’esercizio e indagini conoscitive relative a costruzioni, impianti, veicoli e personale rilevante per la sicurezza delle imprese in
+d.18 Tassa annua di vigilanza: la tassa forfettaria riscossa annualmente per controlli tecnici, controlli d’esercizio e indagini conoscitive relative a costruzioni, impianti, veicoli e personale rilevante per la sicurezza delle imprese in
 concessione ferroviarie e di navigazione, nonché per l’esame delle prescrizioni di esercizio delle imprese ferroviarie, per indagini conoscitive effettuate presso le imprese di trasporto, nonché per le informazioni fornite;
-e.23 Le tasse di privativa: la tassa per il diritto di trasporto accordato, rinnovato o
-esteso con la concessione o l’autorizzazione.
-Art. 524
+e.19 Tassa di privativa: la tassa per il diritto di effettuare trasporti regolari di
+viaggiatori a titolo professionale accordato con il rilascio o il rinnovo della
+concessione o dell’autorizzazione.
+Art. 520
 Art. 6
 
-Calcolo degli emolumenti e delle tasse25
+Calcolo degli emolumenti e delle tasse21
 
 1 Gli emolumenti sono calcolati secondo le pertinenti aliquote. Se non è stabilita
 
 alcuna aliquota oppure se è stabilito un margine al posto di un importo forfetario,
 l’emolumento è calcolato in funzione del tempo impiegato, se del caso nei limiti del
-margine stabilito.26
+margine stabilito.22
+2 La tassa di privativa è calcolata per tutta la durata di validità della concessione o
+
+dell’autorizzazione in base alle aliquote annue fissate. Se la durata di validità non
+supera i sei mesi si applica la metà dell’aliquota annua, se è superiore ai sei mesi si
+applica l’aliquota intera.23
+
+16
+17
+18
 19
 20
 21
 22
 23
-24
-25
-26
 
-Abrogato dal n. I dell’O del 16 mar. 2001 (RU 2001 1081).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
 Introdotta dal n. I dell’O del 16 mar. 2001 (RU 2001 1081). Nuovo testo giusta il n. I
 dell’O del 28 feb. 2007 (RU 2007 617).
-Introdotta dal n. I dell’O del 16 mar. 2001 (RU 2001 1081).
+Introdotta dal n. I dell’O del 16 mar. 2001 (RU 2001 1081). Nuovo testo giusta il n. I
+dell’O del 16 set. 2011, in vigore dal 1° nov. 2011 (RU 2011 4509).
 Abrogato dal n. I dell’O del 28 feb. 2007 (RU 2007 617).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
 Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
+Nuovo testo giusta il n. I dell’O del 16 set. 2011, in vigore dal 1° nov. 2011
+(RU 2011 4509).
 
 3
 
 742.102
+Art. 724
 
 Ferrovie
-
-2 La tassa di privativa è calcolata per tutta la durata di validità del diritto di trasporto
-
-concesso, in base alle aliquote annue fissate. Per periodi inferiori a sei mesi si applica la metà dell’aliquota annua, per periodi superiori a sei mesi si applica l’aliquota
-intera.27
-Art. 728
 
 Emolumenti in funzione del tempo impiegato
 
@@ -218,7 +207,7 @@ ogni ora di lavoro.
 
 conoscenze specialistiche richieste e della funzione del personale che esegue il
 lavoro, dell’interesse pubblico nonché dell’interesse o del tornaconto della persona
-tenuta a pagare l’emolumento.29
+tenuta a pagare l’emolumento.25
 Art. 8
 
 Supplemento di emolumento
@@ -229,17 +218,15 @@ normale orario di lavoro, possono essere riscossi supplementi fino al 50 per cen
 dell’emolumento.
 Art. 9
 
-Riduzione o condono di emolumenti e tasse30
+Riduzione o condono di emolumenti e tasse26
 
-1 L’Ufficio
+1 L’Ufficio federale dei trasporti (UFT) può ridurre o condonare gli emolumenti e le
 
-federale dei trasporti (Ufficio federale) può ridurre o condonare gli
-emolumenti e le tasse se vi sono importanti motivi o se l’entità del lavoro è irrilevante. 31
-
+tasse se vi sono importanti motivi o se l’onere di lavoro è esiguo.27
 2 La Confederazione può condonare gli emolumenti e le tasse integralmente o par-
 
 zialmente, se essa stessa richiede il rilascio, la modifica o il trasferimento di una
-concessione e in ragione di un suo interesse fondamentale.32
+concessione e in ragione di un suo interesse fondamentale.28
 3 Di regola, non sono riscossi emolumenti per l’approvazione di atti normativi can-
 
 tonali, per la concessione di contributi finanziari come pure per la trattazione di questioni riguardanti il personale della Confederazione.
@@ -249,37 +236,38 @@ Preventivo
 
 1 Su richiesta, l’assoggettato è informato sugli emolumenti, sulle tasse e sulle spese
 
-presumibili oppure riceve un preventivo scritto.33
+presumibili oppure riceve un preventivo scritto.29
 2 Gli assoggettati che chiedono per la prima volta una prestazione onerosa o legata a
 
 spese particolarmente elevate, oppure presentano richieste palesemente prive di
+qualsiasi possibilità di successo, possono essere informati per scritto circa gli emolumenti, le tasse e le spese presumibili.30
+3 Queste informazioni sono fornite gratuitamente.
+
+24
+25
+26
 27
 28
 29
 30
-31
-32
-33
 
 4
 
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
 Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
 Introdotto dal n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5993).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
+Nuovo testo giusta il n. I dell’O del 16 set. 2011, in vigore dal 1° nov. 2011
+(RU 2011 4509).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
 
-Ordinanza sugli emolumenti dell'UFT
+Ordinanza sugli emolumenti dell’UFT
+
+Art. 1131
 
 742.102
-
-qualsiasi possibilità di successo, possono essere informati per scritto circa gli emolumenti, le tasse e le spese presumibili.34
-3 Queste informazioni sono fornite gratuitamente.
-
-Art. 1135
 
 Riscossione degli emolumenti e delle tasse
 
@@ -289,7 +277,7 @@ emolumenti per concessioni e autorizzazioni precedenti non sono versati, le nuov
 domande non vengono trattate.
 2 Gli emolumenti e le tasse posso essere riscossi in anticipo o contro rimborso.
 
-Art. 1236
+Art. 1232
 
 Rimborso degli emolumenti e delle tasse
 
@@ -297,8 +285,8 @@ Rimborso degli emolumenti e delle tasse
 
 a.
 
-per l’importo che supera le spese dell’Ufficio federale, quando l’assoggettato ritira la sua domanda prima della decisione; la tassa di privativa è, in tal
-caso, rimborsata integralmente;
+per l’importo che supera le spese dell’UFT33, quando l’assoggettato ritira la
+sua domanda prima della decisione; la tassa di privativa è, in tal caso, rimborsata integralmente;
 
 b.
 
@@ -315,34 +303,25 @@ della sua scadenza, la tassa di privativa è, su domanda, rimborsata proporziona
 è revocata o ritirata a causa di un’infrazione alle disposizioni della stessa oppure agli
 obblighi legali.
 
-Art. 1337
+Art. 1334
 
 Decisione sulle tasse
 
 Le tasse sono fissate mediante una decisione. Questa stabilisce le modalità di pagamento.
-
-34
-35
-36
-37
-
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
-
-5
-
-742.102
-
-Ferrovie
-
-Art. 1438
+Art. 1435
 Art. 15
 
 Scadenza
 
-1 La tassa scade:39
+1 La tassa scade:36
+
+31
+32
+33
+34
+35
+
+36
 
 a.
 
@@ -353,9 +332,25 @@ b.
 se la decisione è stata impugnata, quando la decisione sul ricorso è passata in
 giudicato.
 
+Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
+Nuova espr. giusta giusta il n. I dell’O del 16 set. 2011, in vigore dal 1° nov. 2011
+(RU 2011 4509). Di detta mod. é tenuto conto in tutto il presente testo.
+Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
+Abrogato dal n. II 66 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
+effetto dal 1° gen. 2007 (RU 2006 4705).
+Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
+
+5
+
+742.102
+
+Ferrovie
+
 2 Il termine di pagamento è di 30 giorni dalla scadenza.
 
-Art. 1640
+Art. 1637
 
 Prescrizione
 
@@ -364,25 +359,25 @@ Prescrizione
 
 fatto valere presso l’assoggettato.
 
-Sezione 2: Concessioni, autorizzazioni e tasse di privativa41
+Sezione 2: Concessioni, autorizzazioni e tasse di privativa38
 Art. 17
 
 Emolumenti di base per concessione d’infrastruttura ferroviaria,
 concessione unitaria, concessione per il trasporto a fune e concessione per il trasporto di viaggiatori con filobus
 
-L’emolumento di base ammonta per:
+1 L’emolumento di base ammonta per:
 
 franchi
 
 a.
 
-il rilascio e l’estensione della concessione
+il rilascio o l’estensione della concessione
 
 5000
 
 b.
 
-il rinnovo e la modifica della concessione
+il rinnovo o la modifica della concessione
 
 2000
 
@@ -396,23 +391,22 @@ d.
 
 la proroga dei termini fissati nella concessione
 
-500
+500.39
 
-In caso di oneri amministrativi eccezionali, l’emolumento può essere calcolato in
+2 In caso di oneri amministrativi eccezionali, l’emolumento può essere calcolato in
+
 funzione del tempo impiegato.
-Art. 1842
+Art. 1840
 
 Emolumenti di base per la concessione e l’autorizzazione per il
 trasporto di viaggiatori
 
 1 L’emolumento di base ammonta per:
 
+37
 38
-
 39
 40
-41
-42
 
 6
 
@@ -420,106 +414,151 @@ franchi
 
 a.
 
-il rilascio e l’estensione della concessione o autorizzazione
+il rilascio della concessione o dell’autorizzazione
 
-2000
+2300
 
 b.
 
-il rinnovo o la modifica della concessione o autorizzazione
+il rinnovo o la modifica della concessione o dell’autorizzazione
 
-1000
-
-Abrogato dal n. II 66 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con
-effetto dal 1° gen. 2007 (RU 2006 4705).
-Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
-Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
-
-Ordinanza sugli emolumenti dell'UFT
-
-742.102
+1200
 
 c.
 
-il rinnovo o la modifica della concessione o autorizzazione, in caso di 500
-entità di lavoro irrilevante, e il trasferimento della concessione o
-autorizzazione
+il rinnovo o la modifica della concessione o dell’autorizzazione in
+caso di onere di lavoro esiguo
+
+500
 
 d.
 
-la concessione per offerte complementari a tariffa integrata
-sulle linee già in concessione
+il trasferimento della concessione o dell’autorizzazione
 
 500
 
 e.
 
-la revoca di un’autorizzazione e il trattamento di una rinuncia
-all’autorizzazione.
+il ritiro della concessione o dell’autorizzazione
 
 500
+
+f.
+
+la revoca della concessione o dell’autorizzazione
+
+500
+
+g.
+
+l’annullamento della concessione
+
+500
+
+h.
+
+la rinuncia a un’autorizzazione
+
+500.41
+
+Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
+Nuovo testo giusta il n. I dell’O del 16 set. 2011, in vigore dal 1° nov. 2011
+(RU 2011 4509).
+Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
+
+Ordinanza sugli emolumenti dell’UFT
+
+742.102
 
 2 In caso di oneri amministrativi eccezionali, l’emolumento può essere calcolato in
 
 funzione del tempo impiegato.
-Art. 19
+Art. 1942
 
-Tassa di privativa43
+Tassa di privativa
 
-La tassa di privativa è riscossa per il rilascio, l’estensione e il rinnovo della concessione o autorizzazione se questa autorizza il trasporto regolare di persone. Essa
-ammonta per ogni anno di validità della concessione o autorizzazione:44
+1 La tassa di privativa è riscossa per il rilascio e il rinnovo della concessione o
+
+dell’autorizzazione. Essa ammonta per ogni anno di validità della concessione o
+dell’autorizzazione:
 a.
 
-per impianti di trasporto a fune, funicolari incluse, 20 franchi per una capacità di trasporto oraria di 100 persone per direzione;
+per i trasporti a fune, a 20 franchi per una capacità di trasporto oraria di
+100 persone per direzione;
 
 b.
 
-per il traffico transfrontaliero di viaggiatori a lunga distanza, 500 franchi
-forfettari;
+per i trasporti transfrontalieri di viaggiatori su strada a lunga distanza, a
+500 franchi forfettari;
 
 c.
 
-per tutti gli altri mezzi di trasporto, 4 franchi ogni 10 posti a sedere.
+per i trasporti ferroviari, a 4 franchi ogni 10 posti a sedere;
+
+d.
+
+per il trasferimento dagli aeroporti di cui all’articolo 6 lettera e dell’ordinanza del 4 novembre 200943 sul trasporto di viaggiatori, a 100 franchi forfettari.
+
+2 La tassa di privativa non è riscossa per il rilascio e il rinnovo della concessione o
+
+dell’autorizzazione per:
+a.
+
+la navigazione;
+
+b.
+
+i trasporti di viaggiatori su strada che non rientrano nel capoverso 1 lettera b
+o d;
+
+c.
+
+i trasporti ferroviari che forniscono servizi commissionati da enti pubblici o
+che circolano su infrastrutture indennizzate da enti pubblici;
+
+d.
+
+i trasporti ferroviari non aventi scopo di lucro, soprattutto le corse con veicoli d’epoca.
 
 Sezione 3: Ferrovie
 Art. 20
 
 Emolumenti per l’accesso alla rete conformemente all’ordinanza
-del 25 novembre 199845 concernente l’accesso alla rete ferroviaria
+del 25 novembre 199844 concernente l’accesso alla rete ferroviaria
 (OARF)
 
 L’emolumento per il rilascio dell’autorizzazione di accesso alla rete ammonta a
 800–3000 franchi, per il rinnovo a 500–2000 franchi. L’emolumento per il ritiro è
 calcolato in funzione delle spese.
-Art. 21
 
-Emolumento per l’attestato di sicurezza conformemente alla
-OARF46
-
-1 L’emolumento per l’emissione di un attestato di sicurezza di cui all’articolo 7
-
-OARF ammonta a 300–5000 franchi. Esso è calcolato in modo decrescente, a seconda della lunghezza della linea per la quale è richiesto l’attestato di sicurezza,
-come pure in base alla complessità e all’urgenza dell’esame.
-
+41
+42
 43
 44
-45
-46
 
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-RS 742.122
+Nuovo testo giusta il n. I dell’O del 16 set. 2011, in vigore dal 1° nov. 2011
+(RU 2011 4509).
+Nuovo testo giusta il n. I dell’O del 16 set. 2011, in vigore dal 1° nov. 2011
+(RU 2011 4509).
+RS 745.11
 RS 742.122
 
 7
 
 742.102
+Art. 21
 
 Ferrovie
 
+Emolumento per l’attestato di sicurezza conformemente alla
+OARF45
+
+1 L’emolumento per l’emissione di un attestato di sicurezza di cui all’articolo 8
+
+OARF46 ammonta a 300–5000 franchi. Esso è calcolato in modo decrescente, a
+seconda della lunghezza della linea per la quale è richiesto l’attestato di sicurezza,
+come pure in base alla complessità e all’urgenza dell’esame.47
 2 L’emolumento
 
 per il rinnovo dell’attestato di sicurezza ammonta alla metà
@@ -527,7 +566,7 @@ dell’importo riscosso per il rilascio, tuttavia almeno a 300 franchi.
 
 3 L’emolumento per la revoca è calcolato in funzione del tempo impiegato.
 
-Art. 2247
+Art. 2248
 
 Emolumenti per l’ammissione dei macchinisti e per la formazione
 dei periti esaminatori
@@ -538,9 +577,9 @@ franchi
 
 a.
 
-…48
+…49
 
-b.49
+b.50
 
 il primo rilascio del certificato
 
@@ -553,11 +592,11 @@ la modifica o il rinnovo del certificato
 100
 
 1bis Per l’ammissione di categorie speciali è riscosso un emolumento in funzione del
-tempo impiegato.50
-2 …51
+tempo impiegato.51
+2 …52
 3 È riscossa una parte adeguata delle spese per la formazione di periti esaminatori
 
-organizzata dall’Ufficio federale o su suo mandato.
+organizzata dall’UFT o su suo mandato.
 Art. 23
 
 Emolumento per l’approvazione di piani
@@ -566,15 +605,13 @@ Emolumento per l’approvazione di piani
 
 è calcolato in base al tempo impiegato, al genere e all’urgenza della procedura, come
 pure al numero e alla complessità delle opposizioni. Esso ammonta a 500–50 000
-franchi. In caso di procedure particolarmente onerose il limite massimo dell’emolumento può essere portato a 200 000 franchi.52
+franchi. In caso di procedure particolarmente onerose il limite massimo dell’emolumento può essere portato a 200 000 franchi.53
 2 L’emolumento per la determinazione di zone riservate e di allineamenti è calcolato
 
 in base al tempo impiegato, al genere e all’urgenza della procedura, come pure al
-numero e alla complessità delle opposizioni. Esso ammonta a 1000–50 000 franchi.53
-3 L’emolumento per l’approvazione di piani può essere riscosso unitamente a quello
 
-per l’autorizzazione d’esercizio.
-
+45
+46
 47
 48
 49
@@ -585,6 +622,10 @@ per l’autorizzazione d’esercizio.
 
 8
 
+RS 742.122
+RS 742.122
+Nuovo testo giusta il n. I dell’O del 16 set. 2011, in vigore dal 1° nov. 2011
+(RU 2011 4509).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
 Abrogata dal n. I dell’O del 28 feb. 2007 (RU 2007 617).
 Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
@@ -592,52 +633,45 @@ Introdotto dal n. I dell’O del 28 feb. 2007 (RU 2007 617).
 Abrogato dal n. I dell’O del 28 feb. 2007 (RU 2007 617).
 Nuovo testo giusta il n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009
 (RU 2008 5993).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5993).
 
-Ordinanza sugli emolumenti dell'UFT
+Ordinanza sugli emolumenti dell’UFT
 
 742.102
 
+numero e alla complessità delle opposizioni. Esso ammonta a 1000–50 000 franchi.54
+3 L’emolumento per l’approvazione di piani può essere riscosso unitamente a quello
+
+per l’autorizzazione d’esercizio.
 4 Nell’ambito della procedura ordinaria e semplificata d’approvazione dei piani non
 
 sono aggiudicate spese ripetibili. Sono eccettuate le procedure ordinarie per domande che richiedono espropriazioni. In questo caso le spese ripetibili sono disciplinate
-dall’articolo 115 della legge federale del 20 giugno 193054 sull’espropriazione.55
-Art. 2456
+dall’articolo 115 della legge federale del 20 giugno 193055 sull’espropriazione.56
+Art. 2457
 
 Emolumento per autorizzazione d’esercizio
 
-L’emolumento per autorizzazione d’esercizio è calcolato in base al tempo impiegato,
-al genere e all’urgenza della procedura. Esso ammonta a 5000–50 000 franchi. In
-caso di procedure particolarmente onerose il limite massimo dell’emolumento può
-essere portato a 200 000 franchi.
+L’emolumento per l’autorizzazione d’esercizio è calcolato in base al tempo impiegato, al genere e all’urgenza della procedura. Esso ammonta almeno a 500 e al
+massimo a 50 000 franchi. In caso di procedure particolarmente onerose il limite
+massimo dell’emolumento può essere portato a 200 000 franchi.
 Art. 25
 
 Emolumenti per le approvazioni di veicoli, impianti e prescrizioni
-di esercizio deroganti57
+di esercizio deroganti58
 
 1 L’emolumento per l’esame e l’approvazione di elenchi degli oneri e schizzi-tipo
 
 nel caso di veicoli e impianti di sicurezza conformemente all’articolo 18w capoverso
 2 Lferr è calcolato in funzione del tempo impiegato, ma ammonta almeno a
-400 franchi.58
-2 …59
+400 franchi.59
+2 …60
 3
 
 L’emolumento per l’omologazione di tipo di cui all’articolo 7 dell’ordinanza del
-23 novembre 198360 sulle ferrovie è calcolato in funzione del tempo impiegato.
+23 novembre 198361 sulle ferrovie è calcolato in funzione del tempo impiegato.
 
 4 L’emolumento per l’approvazione di una prescrizione d’esercizio derogante alle
 
-prescrizioni di livello superiore è calcolato in funzione del tempo impiegato.61
-Art. 25a62
-
-Emolumento per la registrazione di veicoli
-
-1 L’emolumento riscosso annualmente per la registrazione ammonta a 2,50 franchi
-
-per veicolo.
-2 Esso ammonta almeno a 30 franchi per impresa.
+prescrizioni di livello superiore è calcolato in funzione del tempo impiegato.62
 
 54
 55
@@ -649,11 +683,13 @@ per veicolo.
 61
 62
 
+Nuovo testo giusta il n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5993).
 RS 711
 Nuovo testo giusta l’art. 10 n. 2 dell’O del 2 feb. 2000 sulla procedura d’approvazione dei
 piani di impianti ferroviari (RU 2000 741).
-Nuovo testo giusta il n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5993).
+Nuovo testo giusta il n. I dell’O del 16 set. 2011, in vigore dal 1° nov. 2011
+(RU 2011 4509).
 Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
 Nuovo testo giusta l’art. 10 n. 2 dell’O del 2 feb. 2000 sulla procedura d’approvazione dei
 piani di impianti ferroviari (RU 2000 741).
@@ -661,15 +697,22 @@ Abrogato dall’art. 10 n. 2 dell’O del 2 feb. 2000 sulla procedura d’approv
 di impianti ferroviari (RU 2000 741).
 RS 742.141.1
 Introdotto dal n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-Introdotto dal n. I dell’O del 28 feb. 2007 (RU 2007 617). Nuovo testo giusta il n. I dell’O
-del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5993).
 
 9
 
 742.102
-Art. 2663
+Art. 25a63
 
 Ferrovie
+
+Emolumento per la registrazione di veicoli
+
+1 L’emolumento riscosso annualmente per la registrazione ammonta a 2,50 franchi
+
+per veicolo.
+2 Esso ammonta almeno a 30 franchi per impresa.
+
+Art. 2664
 
 Tassa annua di vigilanza
 
@@ -713,14 +756,13 @@ a partire da
 a partire da
 
 40 km: 80 franchi
+80 km: 53 franchi
 
 81 a 160
 
 10 100
 
 a partire da
-
-80 km: 53 franchi
 
 161 a 1600
 
@@ -749,6 +791,7 @@ L’emolumento per controlli di veicoli che un’impresa titolare della concessi
 franchi
 
 63
+64
 
 10
 
@@ -763,6 +806,16 @@ b.
 autobus
 
 140
+
+Introdotto dal n. I dell’O del 28 feb. 2007 (RU 2007 617). Nuovo testo giusta il n. I dell’O
+del 26 nov. 2008, in vigore dal 1° gen. 2009 (RU 2008 5993).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
+
+742.102
+
+Ordinanza sugli emolumenti dell’UFT
+
+franchi
 
 c.
 
@@ -782,13 +835,7 @@ rimorchio per il trasporto di merci
 
 70
 
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-
-742.102
-
-Ordinanza sugli emolumenti dell'UFT
-
-Art. 27a64
+Art. 27a65
 
 Emolumento per l’ammissione come impresa di trasporti su strada
 
@@ -796,9 +843,7 @@ Gli emolumenti per l’ammissione come impresa di trasporti su strada ammontano
 per:
 franchi
 
-a.
-
-il rilascio dell’autorizzazione di ammissione
+a.66 il rilascio e il ritiro dell’autorizzazione di ammissione
 
 500
 
@@ -834,7 +879,7 @@ Emolumento per approvazione di piani
 1 L’emolumento è compreso tra 500 e 30 000 franchi.
 2 Per i veicoli, l’emolumento è disciplinato dall’articolo 25 capoverso 1.
 
-Art. 2965
+Art. 2967
 
 Emolumento per autorizzazione d’esercizio
 
@@ -846,6 +891,10 @@ Emolumenti per controlli
 1 L’emolumento per il controllo di un veicolo, ad esclusione delle installazioni elet-
 
 triche, ammonta per:
+
+65
+66
+67
 
 franchi
 
@@ -866,6 +915,18 @@ c.
 rimorchio per il trasporto di persone
 
 140
+
+Introdotto dal n. I dell’O del 16 mar. 2001 (RU 2001 1081). Nuovo testo giusta il n. I
+dell’O del 10 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6153).
+Nuovo testo giusta il n. I dell’O del 16 set. 2011, in vigore dal 1° nov. 2011
+(RU 2011 4509).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
+
+11
+
+742.102
+
+Ferrovie
 
 2 L’emolumento per il controllo delle installazioni elettriche di un veicolo ammonta
 
@@ -891,25 +952,10 @@ rimorchio per il trasporto di persone
 
 100
 
-3 …66
-
-64
-65
-66
-
-Introdotto dal n. I dell’O del 16 mar. 2001 (RU 2001 1081). Nuovo testo giusta il n. I
-dell'O del 10 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6153).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-Abrogato dal n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-
-11
-
-742.102
-
-Ferrovie
+3 …68
 
 Sezione 6: Navigazione
-Art. 3167
+Art. 3169
 
 Emolumento per l’approvazione di piani per la navigazione
 
@@ -919,13 +965,14 @@ Emolumento per l’approvazione di piani per la navigazione
 per battelli di nuova costruzione o il collaudo di battelli è calcolato come segue:
 franchi
 
-a.68
-
-emolumento di base per battelli di nuova costruzione
-
-b.69 supplemento per passeggero ammesso
+a.70 emolumento di base per battelli di nuova costruzione
 
 8000
+
+b.71
+
+supplemento per passeggero ammesso
+
 14
 
 c.
@@ -947,23 +994,46 @@ rilascio dell’autorizzazione d’esercizio
 
 250
 
-2bis Per i natanti di costruzione particolare e che richiedono un onere elevato per
+2bis Per i natanti di costruzione particolare o che richiedono un onere elevato per
 
 l’esame, l’emolumento di cui al capoverso 2 può essere aumentato in funzione del
-tempo impiegato.70
+tempo impiegato. In caso di riduzione dell’onere di lavoro, l’emolumento può essere
+diminuito.72
 3 L’emolumento per il collaudo e l’approvazione dei piani di trasformazione come
 
 pure per le revisioni è calcolato in funzione del tempo impiegato.
 4 L’emolumento per la revoca o l’annullamento di un’autorizzazione di esercizio è
 
-calcolato in funzione del tempo impiegato.71
-Art. 3272
+calcolato in funzione del tempo impiegato.73
+
+68
+69
+70
+71
+72
+73
+
+12
+
+Abrogato dal n. I dell’O del 16 mar. 2001 (RU 2001 1081).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
+Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
+Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
+Introdotto dal n. I dell’O del 28 feb. 2007 (RU 2007 617). Nuovo testo giusta il n. I dell’O
+del 16 set. 2011, in vigore dal 1° nov. 2011 (RU 2011 4509).
+Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
+
+Ordinanza sugli emolumenti dell’UFT
+
+Art. 3274
+
+742.102
 
 Emolumento per l’autorizzazione d’esercizio
 
 L’emolumento per l’autorizzazione d’esercizio di cantieri navali e pontili è calcolato
 secondo il tempo impiegato.
-Art. 3373
+Art. 3375
 
 Tassa annua di vigilanza
 
@@ -972,60 +1042,67 @@ Tassa annua di vigilanza
 Essa ammonta a 500 franchi.
 2 La tassa di base ammonta a 400 franchi per battello e a 600 franchi per traghetto; il
 
-supplemento per ogni passeggero autorizzato ammonta a 1.10 franchi.74
-
-67
-68
-69
-70
-71
-72
-73
-74
-
-12
-
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
-Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
-Introdotto dal n. I dell’O del 28 feb. 2007 (RU 2007 617).
-Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
-
-Ordinanza sugli emolumenti dell'UFT
-
-742.102
-
+supplemento per ogni passeggero autorizzato ammonta a 1.10 franchi.76
 3 Per i battelli autorizzati a trasportare un numero diverso di passeggeri secondo la
 
-stagione, la tassa è calcolata in funzione del numero più elevato di passeggeri autorizzati. Negli altri casi si effettua un calcolo pro rata.75
+stagione, la tassa è calcolata in funzione del numero più elevato di passeggeri autorizzati. Negli altri casi si effettua un calcolo pro rata.77
 Art. 34
 
 Oneri amministrativi particolari
 
-1 Gli emolumenti per il rilascio e la modifica di licenze sono calcolati in funzione
+1 Gli emolumenti per il rilascio e la modifica di licenze di navigazione sono calcolati
 
-del tempo impiegato.76
+in funzione del tempo impiegato.78
 2 Per i controlli della produzione di motori di battelli omologati, l’emolumento è
 
 calcolato in funzione del tempo impiegato.
 3 L’emolumento per la procedura di accertamento della non conformità alle prescri-
 
 zioni di motori, imbarcazioni sportive, imbarcazioni incomplete o di loro elementi è
-calcolato in funzione del tempo impiegato.77
-Art. 34a78
+calcolato in funzione del tempo impiegato.79
+Art. 34a80
 
 Emolumenti per gli esami dei conduttori di natanti
 
 Gli emolumenti per gli esami dei conduttori di natanti non impiegati presso imprese
 di navigazione che dispongono di una concessione federale, sono calcolati in funzione del tempo impiegato.
+Art. 34b81
 
-Sezione 7:79 Impianti a fune
-Art. 3580
-L’Ufficio federale riscuote emolumenti calcolati in funzione del tempo impiegato
-nel settore degli impianti di trasporto a fune per:
+Licenze per conduttori di battello
+
+Gli emolumenti per il rilascio e la modifica di licenze per conduttori di battello sono
+calcolati in funzione del tempo impiegato.
+
+74
+75
+76
+77
+78
+79
+80
+81
+
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
+Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
+Introdotto dal n. I dell’O del 28 feb. 2007, in vigore dal 1° gen. 2008 (RU 2007 617).
+Nuovo testo giusta il n. I dell’O del 16 set. 2011, in vigore dal 1° nov. 2011
+(RU 2011 4509).
+Introdotto dal n. I dell’O del 16 mar. 2001 (RU 2001 1081). Nuovo testo giusta il n. I
+dell’O del 28 feb. 2007 (RU 2007 617).
+Introdotto dal n. I dell’O del 28 feb. 2007 (RU 2007 617).
+Introdotto dal n. I dell’O del 16 set. 2011, in vigore dal 1° nov. 2011 (RU 2011 4509).
+
+13
+
+742.102
+
+Ferrovie
+
+Sezione 7:82 Impianti a fune
+Art. 3583
+L’UFT riscuote emolumenti calcolati in funzione del tempo impiegato nel settore
+degli impianti di trasporto a fune per:
 a.
 
 le decisioni;
@@ -1039,31 +1116,7 @@ le prestazioni di servizi.
 cato non è assegnata alcuna indennità per ripetibili. Fanno eccezione le procedure
 ordinarie avviate in base a richieste che comportano espropriazioni. In tal caso le
 indennità per ripetibili sono determinate in base all’articolo 115 della legge federale
-del 20 giugno 193081 sulla espropriazione.
-
-75
-76
-77
-78
-79
-80
-81
-
-Introdotto dal n. I dell’O del 28 feb. 2007, in vigore dal 1° gen. 2008 (RU 2007 617).
-Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
-Introdotto dal n. I dell’O del 16 mar. 2001 (RU 2001 1081). Nuovo testo giusta il n. I
-dell’O del 28 feb. 2007 (RU 2007 617).
-Introdotto dal n. I dell’O del 28 feb. 2007 (RU 2007 617).
-Nuovo testo giusta il n. 1 dell’art. 72 dell’O del 21 dic. 2006 sugli impianti a fune adibiti
-al trasporto di persone (RU 2007 39).
-Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
-RS 711
-
-13
-
-742.102
-
-Ferrovie
+del 20 giugno 193084 sulla espropriazione.
 
 Sezione 8: Altri mezzi di trasporto
 Art. 36
@@ -1079,7 +1132,7 @@ di autorizzazione, le disposizioni corrispondenti della presente ordinanza.
 3 A seconda del caso, l’emolumento può essere ridotto proporzionalmente.
 
 Sezione 9: Emolumenti amministrativi particolari
-Art. 3782
+Art. 3785
 
 Autorizzazioni di trasporto o altri diritti di trasporto secondo i trattati
 internazionali
@@ -1092,6 +1145,23 @@ altri diritti di trasporto.
 2 Gli emolumenti si calcolano secondo la durata di validità e l’estensione territoriale
 
 dell’autorizzazione o degli altri diritti di trasporto, come anche secondo il numero di
+82
+83
+84
+85
+
+14
+
+Nuovo testo giusta il n. 1 dell’art. 72 dell’O del 21 dic. 2006 sugli impianti a fune adibiti
+al trasporto di persone (RU 2007 39).
+Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
+RS 711
+Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
+
+Ordinanza sugli emolumenti dell’UFT
+
+742.102
+
 corse che possono essere effettuate con tale autorizzazione o con tale diritto di trasporto. L’emolumento per un’autorizzazione di trasporto o un altro diritto di trasporto per una corsa di andata e ritorno non può superare 100 franchi.
 L’emolumento per un numero illimitato di corse durante l’anno civile non supera
 1000 franchi.
@@ -1100,7 +1170,7 @@ Art. 38
 Libretto di fogli di viaggio
 
 L’emolumento per ogni libretto di fogli di viaggio per corse pendolari transfrontaliere è fissato a 60 franchi.
-Art. 3983
+Art. 3986
 Art. 40
 
 Protezione dell’ambiente
@@ -1109,18 +1179,6 @@ Protezione dell’ambiente
 
 legislazione federale sulla protezione dell’ambiente nonché le relative ordinanze
 d’esecuzione ammonta a 500–10 000 franchi.
-82
-83
-
-14
-
-Nuovo testo giusta il n. I dell’O del 28 feb. 2007 (RU 2007 617).
-Abrogato dal n. I dell’O del 28 feb. 2007 (RU 2007 617).
-
-Ordinanza sugli emolumenti dell'UFT
-
-742.102
-
 2 Se una prestazione speciale in relazione con l’inquinamento prodotto dalla costru-
 
 zione o dall’esercizio di un’impresa di trasporto è eseguita su richiesta di una terza
@@ -1137,23 +1195,43 @@ Art. 41
 
 Approvazioni
 
-1 …84
+1 …87
 2 L’emolumento per l’approvazione di cui all’articolo 6 capoverso 2 dell’ordinanza
 
-del 26 giugno 199185 sulla procedura d’approvazione dei progetti d’impianti a
+del 26 giugno 199188 sulla procedura d’approvazione dei progetti d’impianti a
 corrente forte ammonta a 100–2000 franchi.
-Art. 4286
+Art. 4289
 
-Esame dei conti
+Verifica dei conti
 
-Per l’esame e l’approvazione dei conti e dei bilanci secondo l’articolo 70 LFerr sono
-riscossi emolumenti in funzione del tempo impiegato.
-Art. 4387
+Per la verifica e l’approvazione dei conti e dei bilanci secondo l’articolo 37 LTV
+sono riscossi emolumenti in funzione del tempo impiegato.
+
+86
+87
+88
+
+89
+
+Abrogato dal n. I dell’O del 28 feb. 2007 (RU 2007 617).
+Abrogato dal n. I dell’O del 28 feb. 2007 (RU 2007 617).
+[RU 1991 1476, 1992 2499 art. 15 n. 2, 1997 1016 all. n. 4, 1998 54 all. n. 3,
+1999 704 II 19 754 all. n. 2. RU 2000 734 art. 18]. Vedi ora l’O del 2 feb. 2000
+(RS 734.25).
+Nuovo testo giusta il n. I dell’O del 16 set. 2011, in vigore dal 1° nov. 2011
+(RU 2011 4509).
+
+15
+
+742.102
+Art. 4390
+
+Ferrovie
 
 Controversie secondo l’articolo 40 LFerr
 
 Per quanto concerne le controversie di cui all’articolo 40 LFerr, i costi e l’obbligo
-d’indennizzo sono disciplinati dall’ordinanza del 10 settembre 196988 sulle tasse e
+d’indennizzo sono disciplinati dall’ordinanza del 10 settembre 196991 sulle tasse e
 spese nella procedura amministrativa.
 Art. 44
 
@@ -1162,36 +1240,25 @@ Binari di raccordo
 1 L’emolumento dovuto dal raccordato per il consenso al piano d’utilizzazione o al
 
 permesso di costruzione di binari di raccordo è calcolato in base al tempo impiegato.
-Esso ammonta a 500–10 000 franchi.89
+Esso ammonta a 500–10 000 franchi.92
 2 L’emolumento per il rilascio dell’autorizzazione d’esercizio e l’approvazione di
 
 prescrizioni di servizio ammonta a 300–5000 franchi.
+Art. 4593
 
-84
-85
+Assunzione di costi amministrativi da parte dei beneficiari
+di garanzie federali, premio di rischio
 
-86
-87
-88
-89
+1 I costi per l’analisi dei rischi, la sorveglianza della solvibilità dei beneficiari di
 
-Abrogato dal n. I dell’O del 28 feb. 2007 (RU 2007 617).
-[RU 1991 1476, 1992 2499 art. 15 n. 2, 1997 1016 all. n. 4, 1998 54 all. n. 3,
-1999 704 II 19 754 all. n. 2. RU 2000 734 art. 18]. Vedi ora l’O del 2 feb. 2000
-(RS 734.25).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-RS 172.041.0
-Nuovo testo giusta il n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009
-(RU 2008 5993).
+garanzie federali e il rischio di perdite da parte della Confederazione sono coperti da
+un emolumento (art. 34 cpv. 1 LTV).
+2 L’emolumento è riscosso alla stipula della garanzia federale per l’intera durata
 
-15
+dell’impegno debitorio.
+3 Esso ammonta all’1 per mille del debito principale, tuttavia almeno a 5000 e al
 
-742.102
-
-Ferrovie
-
-Art. 4590
+massimo a 100 000 franchi.
 Art. 46
 
 Costituzione di pegni sulle imprese ferroviarie, filoviarie
@@ -1211,18 +1278,37 @@ chi.
 grado, dei creditori, della natura della pretesa, nonché nel caso di conversione di
 titoli o di estinzione del diritto di pegno, è riscosso un emolumento compreso tra 200
 e 5000 franchi.
+
+90
+91
+92
+93
+
+16
+
+Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
+RS 172.041.0
+Nuovo testo giusta il n. I dell’O del 26 nov. 2008, in vigore dal 1° gen. 2009
+(RU 2008 5993).
+Abrogato dal n. I dell’O del 16 mar. 2001 (RU 2001 1081). Nuovo testo giusta il n. I
+dell’O del 16 set. 2011, in vigore dal 1° nov. 2011 (RU 2011 4509).
+
+Ordinanza sugli emolumenti dell’UFT
+
+742.102
+
 4 Per gli estratti dal registro dei pegni, per le legalizzazioni e prestazioni analoghe, è
 
 riscosso un emolumento compreso tra 100 e 300 franchi.
-Art. 4791
+Art. 4794
 
-Indagini conoscitive, perizie, inchieste e consulenze di ampia portata
+Contestazioni, perizie e consulenze di ampia portata
 
-Per le obiezioni scritte nelle indagini conoscitive e per le perizie, le inchieste, gli
-accertamenti e le consulenze di ampia portata sono riscossi emolumenti secondo il
-tempo impiegato. Si tiene conto, per questo, dell’entità e dell’importanza della prestazione di servizi, delle conoscenze professionali necessarie, nonché dell’interesse,
-dell’utilità, dell’entità della tassa annua di vigilanza già versata, come pure della
-situazione finanziaria dell’assoggettato.
+Per le contestazioni scritte relative ad audit, ispezioni e controlli d’esercizio come
+pure per le perizie, gli accertamenti, le inchieste e le consulenze di ampia portata
+sono riscossi emolumenti secondo il tempo impiegato. Si tiene conto a tal fine
+dell’entità e dell’importanza della prestazione di servizi, delle conoscenze professionali necessarie nonché dell’interesse, dell’utilità, dell’entità della tassa annua di
+vigilanza già versata come pure della situazione finanziaria dell’assoggettato.
 Art. 48
 
 Fissazione di termini in caso di inosservanza di prescrizioni
@@ -1235,12 +1321,6 @@ Art. 49
 Domande respinte
 
 L’emolumento per la decisione di diniego di domande riguardanti prestazioni soggette a emolumento si calcola come segue:
-
-90
-91
-
-16
-
 a.
 
 in materia di concessioni e autorizzazioni, in funzione del corrispondente
@@ -1250,13 +1330,6 @@ b.
 
 in materia di vigilanza e di altre prestazioni amministrative, in funzione del
 tempo impiegato.
-
-Abrogato dal n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-Nuovo testo giusta il n. I dell’O del 16 mar. 2001 (RU 2001 1081).
-
-Ordinanza sugli emolumenti dell'UFT
-
-742.102
 
 Sezione 10: Disposizioni finali
 Art. 50
@@ -1271,6 +1344,11 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1999.
 
+94
+
+Nuovo testo giusta il n. I dell’O del 16 set. 2011, in vigore dal 1° nov. 2011
+(RU 2011 4509).
+
 17
 
 742.102
@@ -1280,14 +1358,14 @@ Ferrovie
 Allegato
 
 Abrogazione e modifica del diritto vigente:
-1. L’ordinanza del 1° luglio 198792 sugli emolumenti è abrogata.
-2. a 7. …93
+1. L’ordinanza del 1° luglio 198795 sugli emolumenti è abrogata.
+2. a 7. …96
 
-92
-93
+95
+96
 
 18
 
 [RU 1987 1052, 1992 573 art. 25 cpv. 3, 1993 1375 art. 7 2599, 1996 146 n. I3 470
 art. 55 cpv. 3]
-Le modifiche possono essere consultate alla RU 1999 754.
+Le mod. possono essere consultate alla RU 1999 754.
