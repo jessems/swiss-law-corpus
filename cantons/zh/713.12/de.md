@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "713.12"
 title: "SMOG-Verordnung"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/713.12-055.html"
+version: "2011-11-01"
+source: "https://zh.odat.ch/cc/713.12-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23393"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,7 +16,7 @@ SMOG-Verordnung
 
 Der Regierungsrat,
 
-gestützt auf Art. 65 Abs. 1 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 1983[^2] sowie §§ 74 und 75 des Gesetzes über das Gesundheitswesen (Gesundheitsgesetz) vom 4. November 1962[^3],
+gestützt auf Art. 65 Abs. 1 des Umweltschutzgesetzes vom 7. Oktober 1983[^2] und § 53 des Gesundheitsgesetzes vom 2. April 2007[^3][^4]
 
 beschliesst:
 
@@ -47,13 +47,13 @@ Wird einer der Schwellenwerte gemäss nachfolgender Tabelle überschritten und s
 - a. Holzfeuerungen zu betreiben, wenn eine Heizung mit geringeren Schadstoffemissionen zur Verfügung steht; ausgenommen sind Anlagen mit Filtern zur Feinstaubreduktion und solche, die mit dem Qualitätssiegel von Holzenergie Schweiz ausgezeichnet sind,
 - b. Feuer jeder Art im Freien zu entfachen, ausgenommen Grill- und Brauchtumsfeuer.
 
-<sup>2</sup> Ist die Interventionsstufe II erreicht, ist es im belasteten Gebiet zudem verboten, auf Baustellen sowie in der Land- und Forstwirtschaft dieselbetriebene Maschinen, Geräte und Fahrzeuge einzusetzen, die nicht mit einem Partikelfilter ausgerüstet sind.[^4]
+<sup>2</sup> Ist die Interventionsstufe II erreicht, ist es im belasteten Gebiet zudem verboten, auf Baustellen sowie in der Land- und Forstwirtschaft dieselbetriebene Maschinen, Geräte und Fahrzeuge einzusetzen, die nicht mit einem Partikelfilter ausgerüstet sind.[^5]
 
 <sup>3</sup> Die Baudirektion bezeichnet die belasteten Gebiete und informiert die Bevölkerung über die dort geltenden Verbote.
 
 ###### § 5 Verkehrsbeschränkungen
 
-Ist eine der Interventionsstufen erreicht, kann die Baudirektion in Absprache mit der Sicherheitsdirektion Massnahmen nach Art. 3 Abs. 6 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^5] anordnen, insbesondere Geschwindigkeitsbeschränkungen auf zu bezeichnenden Abschnitten von Autobahnen und Autostrassen. Über Art, Standort und Ausführung der Signalisation entscheidet die Sicherheitsdirektion.
+Ist eine der Interventionsstufen erreicht, kann die Baudirektion in Absprache mit der Sicherheitsdirektion Massnahmen nach Art. 3 Abs. 6 des Strassenverkehrsgesetzes vom 19. Dezember 1958[^6] anordnen, insbesondere Geschwindigkeitsbeschränkungen auf zu bezeichnenden Abschnitten von Autobahnen und Autostrassen. Über Art, Standort und Ausführung der Signalisation entscheidet die Sicherheitsdirektion.
 
 ###### § 6 Kontrolle
 
@@ -76,5 +76,6 @@ Die Baudirektion und die Sicherheitsdirektion treffen die Vorbereitungen, damit 
 [^1]: OS 61, 462; Begründung siehe ABl 2006, 1669.
 [^2]: SR 814.01.
 [^3]: LS 810.1.
-[^4]: Inkrafttreten 1. Januar 2010.
-[^5]: SR 741.01.
+[^4]: Fassung gemäss RRB vom 24. August 2011 (OS 66, 618; ABl 2011, 2320). In Kraft seit 1. November 2011.
+[^5]: Inkrafttreten 1. Januar 2010.
+[^6]: SR 741.01.
