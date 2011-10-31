@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Accord du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses États membres, d'autre part, sur la libre circulation des personnes (avec annexes, prot. et acte final)"
 short: "ALCP"
 lang: "fr"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20110601-fr-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20111101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification suisse déposé le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 1er juin 2011)
+(Etat le 1er novembre 2011)
 
 La Confédération suisse,
 d’une part,
@@ -259,10 +259,10 @@ indépendants, qui sont ressortissants de la République tchèque, de la Républ
 d’Estonie, de la République de Hongrie, de la République de Lettonie, de la République de Lituanie, de la République de Pologne, de la République de Slovénie et de
 la République slovaque pour les deux catégories de séjour suivants: pour une durée
 supérieure à quatre mois et inférieure à une année et pour une durée égale ou supérieure à une année. Les séjours inférieurs à quatre mois ne sont pas limités.
-Avant la fin de la période transitoire susmentionnée, le comité mixte examine le
+Avant la fin de la période transitoire susmentionnée, le Comité mixte examine le
 fonctionnement de la période transitoire appliquée aux ressortissants des nouveaux
 Etats membres sur la base d’un rapport de la Suisse. A l’issue de cet examen, et au
-plus tard à la fin de la période susmentionnée, la Suisse notifie au comité mixte si
+plus tard à la fin de la période susmentionnée, la Suisse notifie au Comité mixte si
 elle continuera à appliquer des limites quantitatives aux travailleurs employés en
 Suisse. La Suisse peut continuer à appliquer de telles mesures jusqu’au 31 mai
 20094. En l’absence de notification, la période transitoire prend fin le 31 mai 2007.
@@ -279,10 +279,10 @@ et des indépendants, qui sont ressortissants de la République de Bulgarie et d
 Roumanie, pour les deux catégories de séjour suivantes: pour une durée supérieure à
 quatre mois et inférieure à une année et pour une durée égale ou supérieure à une
 année. Les séjours inférieurs à quatre mois ne sont pas limités.
-Avant la fin de la période susmentionnée, le comité mixte examine, sur la base d’un
+Avant la fin de la période susmentionnée, le Comité mixte examine, sur la base d’un
 rapport établi par la Suisse, le fonctionnement de la période transitoire appliquée aux
 ressortissants des nouveaux Etats membres. A l’issue de cet examen, et au plus tard
-à la fin de la période susmentionnée, la Suisse notifie au comité mixte si elle continuera à appliquer des limites quantitatives aux travailleurs employés en Suisse. La
+à la fin de la période susmentionnée, la Suisse notifie au Comité mixte si elle continuera à appliquer des limites quantitatives aux travailleurs employés en Suisse. La
 Suisse peut continuer à appliquer de telles mesures jusqu’à la fin de la cinquième
 année à compter de l’entrée en vigueur du protocole susmentionné. En l’absence de
 
@@ -315,7 +315,7 @@ limites quantitatives à l’égard des ressortissants suisses pour les mêmes p
 (2) Les parties contractantes peuvent, pendant une période maximale de deux ans,
 maintenir les contrôles de la priorité du travailleur intégré dans le marché régulier du
 travail et des conditions de salaire et de travail pour les ressortissants de l’autre partie contractante, y compris les personnes prestataires de services visées à l’art. 5.
-Avant la fin de la première année, le comité mixte examinera la nécessité du maintien de ces restrictions. Il peut raccourcir la période maximale de deux ans. Les
+Avant la fin de la première année, le Comité mixte examinera la nécessité du maintien de ces restrictions. Il peut raccourcir la période maximale de deux ans. Les
 prestataires de services libéralisés par un accord spécifique relatif à la prestation de
 services entre les parties contractantes (y inclus l’accord sur certains aspects relatifs
 au marchés publics pour autant qu’il couvre la prestation de service) ne sont pas
@@ -364,9 +364,9 @@ Libre circulation des personnes – Ac. avec la CE
 
 titres de séjour d’une durée inférieure à quatre mois9 et pour les personnes prestataires de services dans les quatre secteurs susmentionnés, visés à l’art. 5, par. 1, de
 l’accord.
-Avant le 31 mai 2007, le comité mixte examine le fonctionnement des mesures transitoires prévues dans le présent paragraphe sur la base d’un rapport élaboré par chacune des parties contractantes qui les applique. A l’issue de cet examen, et au plus
+Avant le 31 mai 2007, le Comité mixte examine le fonctionnement des mesures transitoires prévues dans le présent paragraphe sur la base d’un rapport élaboré par chacune des parties contractantes qui les applique. A l’issue de cet examen, et au plus
 tard le 31 mai 2007, la partie contractante qui a appliqué les mesures transitoires
-prévues dans le présent paragraphe et qui a notifié au comité mixte son intention de
+prévues dans le présent paragraphe et qui a notifié au Comité mixte son intention de
 continuer à les appliquer peut continuer à le faire jusqu’au 31 mai 200910. En
 l’absence de notification, la période transitoire prend fin le 31 mai 2007.
 A la fin de la période transitoire définie dans le présent paragraphe, toutes les restrictions visées ci dessus dans le présent paragraphe sont supprimées.
@@ -421,12 +421,11 @@ Amitié. Etablissement et séjour
 
 Dans les deux ans à compter de l’entrée en vigueur du protocole au présent accord
 concernant la participation, en tant que parties contractantes, de la République de
-Bulgarie et de la Roumanie, le comité mixte examine le fonctionnement des mesures
-transitoires prévues au présent paragraphe sur la base d’un rapport établi par
+Bulgarie et de la Roumanie, le Comité mixte examine le fonctionnement des mesures transitoires prévues au présent paragraphe sur la base d’un rapport établi par
 chacune des parties contractantes qui les appliquent. A l’issue de cet examen, et au
 plus tard deux ans après l’entrée en vigueur du protocole susmentionné, la partie
 contractante qui a appliqué les mesures transitoires prévues au présent paragraphe et
-qui a notifié au comité mixte son intention de continuer à les appliquer peut continuer à le faire jusqu’à la fin de la cinquième année à compter de l’entrée en vigueur
+qui a notifié au Comité mixte son intention de continuer à les appliquer peut continuer à le faire jusqu’à la fin de la cinquième année à compter de l’entrée en vigueur
 du protocole susmentionné. En l’absence de notification, la période transitoire prend
 fin au terme de la période de deux ans visée à l’al. 1. 14
 A la fin de la période transitoire définie au présent paragraphe, toutes les restrictions
@@ -578,7 +577,7 @@ les titres de séjour d’une durée supérieure à quatre mois et inférieure �
 jusqu’à 12 années après l’entrée en vigueur de l’accord, les dispositions de l’art. 10,
 par. 4, de l’accord sont applicables.
 En cas de perturbations graves ou de menace de perturbations graves de son marché
-de l’emploi, la Suisse et chacun des nouveaux Etats membres qui a appliqué des mesures transitoires notifient ces circonstances au comité mixte pour le 31 mai 2009.
+de l’emploi, la Suisse et chacun des nouveaux Etats membres qui a appliqué des mesures transitoires notifient ces circonstances au Comité mixte pour le 31 mai 2009.
 Dans ce cas, le pays notifiant peut continuer à appliquer aux travailleurs salariés
 occupant un emploi sur son territoire les mesures décrites aux par. 1a, 2a et 3a
 jusqu’au 30 avril 201120. Dans ce cas, le nombre annuel de titres de séjour visé au
@@ -644,7 +643,7 @@ que de Bulgarie et de la Roumanie, les dispositions de l’art. 10, par. 4, du p
 accord sont applicables aux ressortissants de ces nouveaux Etats membres.
 En cas de perturbations graves ou de menace de perturbations graves de leur marché
 du travail, la Suisse et chacun des nouveaux Etats membres ayant appliqué des
-mesures transitoires notifient ces circonstances au comité mixte avant la fin de la
+mesures transitoires notifient ces circonstances au Comité mixte avant la fin de la
 période transitoire de cinq ans précisée au par. 2b, al. 2. Dans ce cas, le pays notifiant peut continuer à appliquer aux travailleurs salariés occupant un emploi sur son
 territoire les mesures décrites aux par. 1b, 2b et 3b jusqu’à la fin de la septième
 année à compter de l’entrée en vigueur du protocole susmentionné. Dans ce cas, le
@@ -717,8 +716,8 @@ renouvellement de leur titre de séjour; le dépassement des limites quantitativ
 leur est pas opposable. Les titulaires d’un titre de séjour d’une durée égale ou supérieure à un an ont automatiquement droit à la prolongation de leur titre de séjour. En
 conséquence, ces travailleurs salariés et indépendants jouiront, à partir de l’entrée en
 vigueur du protocole susmentionné, des droits liés à la libre circulation des personnes établis dans les dispositions de base du présent accord, et notamment son art. 7.
-(6) La Suisse communique régulièrement et rapidement au comité mixte les statistiques et informations utiles, y compris les mesures de mise en œuvre du par. 2. Chacune des parties contractantes peut demander un examen de la situation au sein du
-comité mixte.
+(6) La Suisse communique régulièrement et rapidement au Comité mixte les statistiques et informations utiles, y compris les mesures de mise en œuvre du par. 2. Chacune des parties contractantes peut demander un examen de la situation au sein du
+Comité mixte.
 (7) Aucune limitation quantitative n’est applicable aux travailleurs frontaliers.
 (8) Les dispositions transitoires concernant la sécurité sociale et la rétrocession des
 cotisations à l’assurance chômage sont réglées dans le Protocole à l’annexe II.
@@ -760,26 +759,25 @@ Art. 14
 
 Comité mixte
 
-(1) Il est établi un comité mixte, composé de représentants des parties contractantes,
-qui est responsable de la gestion et de la bonne application de l’accord. A cet effet, il
-formule des recommandations. Il prend des décisions dans les cas prévus à l’accord.
-Le comité mixte se prononce d’un commun accord.
-(2) En cas de difficultés sérieuses d’ordre économique ou social, le comité mixte se
+(1) Il est établi un Comité mixte, composé de représentants des parties contractantes, qui est responsable de la gestion et de la bonne application de l’accord. A cet
+effet, il formule des recommandations. Il prend des décisions dans les cas prévus à
+l’accord. Le Comité mixte se prononce d’un commun accord.
+(2) En cas de difficultés sérieuses d’ordre économique ou social, le Comité mixte se
 réunit, à la demande d’une des parties contractantes, afin d’examiner les mesures
-appropriées pour remédier à la situation. Le comité mixte peut décider des mesures à
-prendre dans un délai de 60 jours à compter de la date de la demande. Ce délai peut
-être prolongé par le comité mixte. Ces mesures sont limitées, dans leur champ
+appropriées pour remédier à la situation. Le Comité mixte peut décider des mesures
+à prendre dans un délai de 60 jours à compter de la date de la demande. Ce délai
+peut être prolongé par le Comité mixte. Ces mesures sont limitées, dans leur champ
 d’application et leur durée, à ce qui est strictement indispensable pour remédier à la
 situation. Devront être choisies les mesures qui perturbent le moins le fonctionnement du présent accord.
 (3) Aux fins de la bonne exécution de l’accord, les parties contractantes procèdent
 régulièrement à des échanges d’information et, à la demande de l’une d’entre elles,
-se consultent au sein du comité mixte.
-(4) Le comité mixte se réunit en fonction des besoins et au moins une fois par an.
-Chaque partie peut demander la convocation d’une réunion. Le comité mixte se
+se consultent au sein du Comité mixte.
+(4) Le Comité mixte se réunit en fonction des besoins et au moins une fois par an.
+Chaque partie peut demander la convocation d’une réunion. Le Comité mixte se
 réunit dans les 15 jours suivant la demande visée au par. 2.
-(5) Le comité mixte établit son règlement intérieur qui contient, entre autres dispositions, les modalités de convocations des réunions, de désignation de son président
+(5) Le Comité mixte établit son règlement intérieur qui contient, entre autres dispositions, les modalités de convocations des réunions, de désignation de son président
 et de définition du mandat de ce dernier.
-(6) Le comité mixte peut décider de constituer tout groupe de travail ou d’experts
+(6) Le Comité mixte peut décider de constituer tout groupe de travail ou d’experts
 propre à l’assister dans l’accomplissement de ses tâches.
 Art. 15
 
@@ -804,33 +802,34 @@ est fait référence trouvent application dans leurs relations.
 (2) Dans la mesure où l’application du présent accord implique des notions de droit
 communautaire, il sera tenu compte de la jurisprudence pertinente de la Cour de justice des Communautés européennes antérieure à la date de sa signature. La jurisprudence postérieure à la date de la signature du présent accord sera communiquée à la
 Suisse. En vue d’assurer le bon fonctionnement de l’accord, à la demande d’une
-partie contractante, le comité mixte déterminera les implications de cette jurisprudence.
+partie contractante, le Comité mixte déterminera les implications de cette jurisprudence.
 Art. 17
 
 Développement du droit
 
 (1) Dès qu’une partie contractante a entamé le processus d’adoption d’un projet de
-modification de sa législation interne, ou dès qu’il y a un changement dans la jurisprudence des instances dont les décisions ne sont pas susceptibles d’un recours juridictionnel de droit interne dans un domaine régi par le présent accord, la partie contractante concernée en informe l’autre partie par le biais du comité mixte.
-(2) Le comité mixte procède à un échange de vues sur les implications qu’une telle
+modification de sa législation interne, ou dès qu’il y a un changement dans la jurisprudence des instances dont les décisions ne sont pas susceptibles d’un recours juridictionnel de droit interne dans un domaine régi par le présent accord, la partie contractante concernée en informe l’autre partie par le biais du Comité mixte.
+(2) Le Comité mixte procède à un échange de vues sur les implications qu’une telle
 modification entraînerait pour le bon fonctionnement de l’accord.
 Art. 18
 
 Révision
 
 Si une partie contractante désire une révision du présent accord, elle soumet une
-proposition à cet effet au comité mixte. La modification du présent accord entrera en
-vigueur après l’accomplissement des procédures internes respectives, à l’exception
-d’une modification des annexes II et III qui sera décidée par le comité mixte et qui
-pourra entrer en vigueur aussitôt après cette décision.
+proposition à cet effet au Comité mixte. La modification du présent accord entrera
+en vigueur après l’accomplissement des procédures internes respectives, à
+l’exception d’une modification des annexes II et III qui sera décidée par le Comité
+mixte et qui pourra entrer en vigueur aussitôt après cette décision.
 Art. 19
 
 Règlement des différends
 
-(1) Les parties contractantes peuvent soumettre tout différend relatif à l’interprétation ou à l’application du présent accord au comité mixte.
-(2) Le comité mixte peut régler le différend. Tous les éléments d’information utiles
+(1) Les parties contractantes peuvent soumettre tout différend relatif à l’interprétation ou à l’application du présent accord au Comité mixte.
+(2) Le Comité mixte peut régler le différend. Tous les éléments d’information utiles
 pour permettre un examen approfondi de la situation en vue de trouver une solution
-acceptable sont fournis au comité mixte. A cet effet, le comité mixte examine toutes
-les possibilités permettant de maintenir le bon fonctionnement du présent accord.
+acceptable sont fournis au Comité mixte. A cet effet, le Comité mixte examine
+toutes les possibilités permettant de maintenir le bon fonctionnement du présent
+accord.
 Art. 20
 
 Relation avec les accords bilatéraux en matière de sécurité sociale
@@ -839,7 +838,6 @@ Sauf disposition contraire découlant de l’annexe II, les accords de sécurit�
 bilatéraux entre la Suisse et les Etats membres de la Communauté européenne sont
 suspendus dès l’entrée en vigueur du présent accord, dans la mesure où la même
 matière est régie par le présent accord.
-
 14
 
 Libre circulation des personnes – Ac. avec la CE
@@ -1703,7 +1701,7 @@ c. Les agriculteurs indépendants qui sont des ressortissants suisses et qui sou
 s’établir et résider dans la République tchèque ne sont pas soumis aux dispositions
 du point b ni à des procédures autres que celles auxquelles sont soumis les ressortissants de la République tchèque.
 d. Ces mesures transitoires font l’objet d’un réexamen général dans le courant de la
-troisième année suivant l’adhésion de la République tchèque à l’UE. Le comité
+troisième année suivant l’adhésion de la République tchèque à l’UE. Le Comité
 mixte peut décider de raccourcir ou de clôturer la période transitoire indiquée au
 point a.
 e. Si la République tchèque soumet l’acquisition d’immeubles dans la République
@@ -1718,7 +1716,7 @@ Amitié. Etablissement et séjour
 
 f. S’il existe, à l’expiration de la période de transition, des indices suffisants de
 perturbations graves ou de menace de perturbations graves du marché immobilier
-agricole de la République tchèque, le comité mixte, à la demande de la République
+agricole de la République tchèque, le Comité mixte, à la demande de la République
 tchèque, peut décider de proroger la période de transition de trois ans au maximum.
 2. Estonie
 a. L’Estonie peut maintenir en vigueur pendant sept ans à compter de son adhésion
@@ -1735,11 +1733,11 @@ ressortissants de la République d’Estonie.
 c. Ces mesures transitoires font l’objet d’un réexamen général dans le courant de la
 troisième année suivant l’adhésion de la République d’Estonie à l’UE. A cet effet, la
 Commission des Communautés européennes (dénommée ci-après «la Commission»)
-soumet un rapport au comité mixte. Le comité mixte peut décider de raccourcir ou
+soumet un rapport au Comité mixte. Le Comité mixte peut décider de raccourcir ou
 de clôturer la période de transition prévue au point a.
 d. S’il existe, à l’expiration de la période de transition, des indices suffisants de
 perturbations graves ou de menace de perturbations graves du marché immobilier
-agricole estonien, le comité mixte, à la demande de la République d’Estonie, peut
+agricole estonien, le Comité mixte, à la demande de la République d’Estonie, peut
 décider de proroger la période transitoire de trois ans au maximum.
 3. Chypre
 Chypre peut maintenir en vigueur pendant cinq ans à compter de son adhésion à
@@ -1790,9 +1788,9 @@ l’acquisition de terres agricoles et de forêts, moins favorablement qu’à l
 signature du présent protocole, ni être traité d’une manière plus restrictive qu’un ressortissant d’un pays tiers.
 b. Ces mesures transitoires font l’objet d’un réexamen général avant la fin de la
 troisième année suivant l’adhésion de la République de Lettonie à l’UE. A cet effet,
-la Commission soumet un rapport au comité mixte. Le comité mixte peut décider de
-raccourcir ou de clôturer la période transitoire prévue au point a.
-c. S’il existe, à l’expiration de la période transitoire, des indices suffisants de perturbations graves ou de menace de perturbations graves du marché immobilier agricole letton, le comité mixte, à la demande de la Lettonie, peut décider de proroger la
+la Commission soumet un rapport au Comité mixte. Le Comité mixte peut décider
+de raccourcir ou de clôturer la période transitoire prévue au point a.
+c. S’il existe, à l’expiration de la période transitoire, des indices suffisants de perturbations graves ou de menace de perturbations graves du marché immobilier agricole letton, le Comité mixte, à la demande de la Lettonie, peut décider de proroger la
 période transitoire de trois ans au maximum.
 5. Lituanie
 a. La Lituanie peut maintenir en vigueur pendant sept ans à compter de son adhésion à l’UE sa législation en vigueur à la date de signature du présent protocole
@@ -1817,9 +1815,9 @@ b. Les ressortissants suisses qui souhaitent s’établir comme agriculteurs ind
 ressortissants de la République de Lituanie.
 c. Ces mesures transitoires font l’objet d’un réexamen général dans le courant de la
 troisième année suivant l’adhésion de la République de Lituanie à l’UE. A cet effet,
-la Commission soumet un rapport au comité mixte. Le comité mixte peut décider de
-raccourcir ou de clôturer la période transitoire prévue au point a.
-d. S’il existe, à l’expiration de la période transitoire, des indices suffisants de perturbations graves ou de menace de perturbations graves du marché immobilier agricole lituanien, le comité mixte, à la demande de la République de Lituanie, peut
+la Commission soumet un rapport au Comité mixte. Le Comité mixte peut décider
+de raccourcir ou de clôturer la période transitoire prévue au point a.
+d. S’il existe, à l’expiration de la période transitoire, des indices suffisants de perturbations graves ou de menace de perturbations graves du marché immobilier agricole lituanien, le Comité mixte, à la demande de la République de Lituanie, peut
 décider de proroger la période transitoire de trois ans au maximum.
 6. Hongrie
 a. La Hongrie peut maintenir en vigueur pendant cinq ans à compter de son adhésion à l’UE les dispositions de sa loi LV de 1994 sur les terres agricoles concernant
@@ -1838,8 +1836,8 @@ d. Les ressortissants suisses qui souhaitent s’établir comme agriculteurs ind
 point c ni à des règles et procédures autres que celles auxquelles sont soumis les ressortissants de la République de Hongrie.
 e. Ces mesures transitoires font l’objet d’un réexamen général dans le courant de la
 troisième année suivant l’adhésion de la République de Hongrie à l’UE. A cet effet,
-la Commission soumet un rapport au comité mixte. Le comité mixte peut décider de
-raccourcir ou de clôturer la période transitoire prévue au point c.
+la Commission soumet un rapport au Comité mixte. Le Comité mixte peut décider
+de raccourcir ou de clôturer la période transitoire prévue au point c.
 
 34
 
@@ -1850,7 +1848,7 @@ Libre circulation des personnes – Ac. avec la CE
 f. Si la Hongrie applique des procédures d’autorisation pour l’acquisition de résidences secondaires pendant la période transitoire, ces procédures sont fondées sur
 des critères transparents, objectifs, stables et publics. Ces critères sont appliqués de
 manière non discriminatoire.
-g. S’il existe, à l’expiration de la période transitoire, des indices suffisants de perturbations graves ou de menace de perturbations graves du marché immobilier agricole hongrois, le comité mixte, à la demande de la République de Hongrie, peut
+g. S’il existe, à l’expiration de la période transitoire, des indices suffisants de perturbations graves ou de menace de perturbations graves du marché immobilier agricole hongrois, le Comité mixte, à la demande de la République de Hongrie, peut
 décider de proroger la période transitoire de trois ans au maximum.
 7. Malte
 Les acquisitions d’immeubles dans les îles maltaises sont régies par la loi sur la propriété immobilière (acquisitions par des non-résidents) (Cap. 246 de la législation
@@ -1920,8 +1918,8 @@ temps. La procédure de transformation des contrats de location est transparente
 constitue en aucun cas un nouvel obstacle.
 e. Ces mesures transitoires font l’objet d’un réexamen général dans le courant de la
 troisième année suivant l’adhésion de la République de Pologne à l’UE. A cet effet,
-la Commission soumet un rapport au comité mixte. Le comité mixte peut décider de
-raccourcir ou de clôturer la période transitoire prévue au point a.
+la Commission soumet un rapport au Comité mixte. Le Comité mixte peut décider
+de raccourcir ou de clôturer la période transitoire prévue au point a.
 f. Pendant la période transitoire, la Pologne applique une procédure d’autorisation
 prévue par la loi qui assure que l’octroi de l’autorisation pour l’acquisition
 d’immeubles en Pologne est fondé sur des critères transparents, objectifs, stables et
@@ -1936,13 +1934,13 @@ Libre circulation des personnes – Ac. avec la CE
 
 0.142.112.681
 
-b. A la demande de la Slovénie, le comité mixte détermine d’urgence les mesures de
-protection qu’il considère comme nécessaires, en précisant les conditions et modalités de leur mise en œuvre.
+b. A la demande de la Slovénie, le Comité mixte détermine d’urgence les mesures
+de protection qu’il considère comme nécessaires, en précisant les conditions et
+modalités de leur mise en œuvre.
 c. En cas de graves difficultés sur le marché immobilier et à la demande expresse de
-la Slovénie, le comité mixte agit dans les cinq jours ouvrables suivant la réception de
-la demande accompagnée des informations nécessaires. Les mesures ainsi décidées
-sont immédiatement applicables et tiennent compte des intérêts de toutes les parties
-concernées.
+la Slovénie, le Comité mixte agit dans les cinq jours ouvrables suivant la réception
+de la demande accompagnée des informations nécessaires. Les mesures ainsi décidées sont immédiatement applicables et tiennent compte des intérêts de toutes les
+parties concernées.
 d. Les mesures autorisées en vertu du point b peuvent déroger aux règles du présent
 accord dans la mesure et pour la durée strictement nécessaires pour atteindre les
 objectifs visés au point a.
@@ -1959,14 +1957,14 @@ c. Les ressortissants suisses qui souhaitent s’établir comme agriculteurs ind
 point b ni à des règles et procédures autres que celles auxquelles sont soumis les ressortissants de la République slovaque.
 d. Ces mesures transitoires font l’objet d’un réexamen général avant la fin de la
 troisième année suivant l’adhésion. A cet effet, la Commission soumet un rapport au
-comité mixte. Le comité mixte peut décider de raccourcir ou de clôturer la période
+Comité mixte. Le Comité mixte peut décider de raccourcir ou de clôturer la période
 transitoire prévue au point a.
 e. Si la République slovaque soumet l’acquisition d’immeubles en Slovaquie par
 des non-résidents à une procédure d’autorisation pendant la période transitoire, cette
 procédure est fondée sur des critères transparents, objectifs, stables et publics. Ces
 critères sont appliqués d’une manière non discriminatoire et n’établissent pas de distinction entre les ressortissants slovaques et suisses.
 f. S’il existe, à l’expiration de la période transitoire, des indices suffisants de perturbations graves ou de menace de perturbations graves du marché immobilier agricole
-slovaque, le comité mixte, à la demande de la République slovaque, peut décider de
+slovaque, le Comité mixte, à la demande de la République slovaque, peut décider de
 proroger la période transitoire de trois ans au maximum.
 
 37
@@ -4005,45 +4003,44 @@ Libre circulation des personnes – Ac. avec la CE
 Annexe III87
 
 Reconnaissance mutuelle des qualifications professionnelles
-Section A
-Actes auxquels il est fait référence
-A. Système général
-1.
+(Diplômes, certificats et autres titres)
+1. Les parties contractantes conviennent d’appliquer entre elles, dans le domaine de
+la reconnaissance mutuelle des qualifications professionnelles, les actes juridiques et
+communications de l’Union européenne (UE) auxquels il est fait référence à la
+section A de la présente annexe, conformément au champ d’application de l’accord.
+2. Sauf disposition contraire, le terme «Etat(s) membre(s)» figurant dans les actes
+auxquels il est fait référence à la section A de la présente annexe est considéré
+s’appliquer à la Suisse, en plus des Etats couverts par les actes juridiques de l’Union
+européenne en question.
+3. Aux fins de l’application de la présente annexe, les parties contractantes prennent
+acte des actes juridiques de l’Union européenne auxquels il est fait référence à la
+section B de la présente annexe.
 
-389 L 0048: Directive 89/48/CEE du Conseil, du 21 décembre 1988, relative
-à un système général de reconnaissance des diplômes d’enseignement supérieur qui sanctionnent des formations professionnelles d’une durée minimale
-de trois ans (JO no L 19 du 24.1.1989, p. 16), modifiée par:
-– 32001 L 0019: Directive 2001/19/CE du Parlement et du Conseil du
-14 mai 2001 modifiant les directives 89/48/CE et 92/51/CE du Conseil
-concernant le système général de reconnaissance des qualifications professionnelles, et les directives 77/452/CEE, 77/453/CEE, 78/686/CEE,
-78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
-85/384/CEE, 85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil
-concernant les professions d’infirmier responsable des soins généraux,
-de praticien de l’art dentaire, de vétérinaire, de sage-femme,
-d’architecte, de pharmacien et de médecin (JO L 206 du 31.7.2001,
-p. 1).
+Section A:
+Actes auxquels il est fait référence:
+1 a.
 
-2.
-
-392 L 0051: Directive 92/51/CEE du Conseil, du 18 juin 1992, relative à un
-deuxième système général de reconnaissance des formations professionnelles, qui complète la directive 89/58/CEE (JO no L 209 du 24.7.1992, p. 25),
+32005 L 0036: directive 2005/36/CE du Parlement européen et du Conseil
+du 7 septembre 2005 relative à la reconnaissance des qualifications professionnelles (JO L 255 du 30.9.2005, p. 22),
 modifiée par:
-– 394 L 0038: Directive 94/38/CE de la Commission, du 26 juillet 1994,
-modifiant les annexes C et D de la directive 92/51/CEE du Conseil relative à un deuxième système général de reconnaissance des formations
-professionnelles, qui complète la directive 89/48/CEE (JO no L 217 du
-23.8.1994, p. 8).
-– 395 L 0043: Directive 95/43/CE de la Commission, du 20 juillet 1995,
-modifiant les annexes C et D de la directive 92/51/CEE du Conseil relative à un deuxième système général de reconnaissance des formations
-professionnelles, qui complète la directive 89/48/CEE (JO no L 184 du
-3.8.1995, p. 21).
+– la directive 2006/100/CE du Conseil du 20 novembre 2006 portant
+adaptation de certaines directives dans le domaine de la libre circulation
+des personnes, en raison de l’adhésion de la Bulgarie et de la Roumanie
+(JO L 363 du 20.12.2006, p. 141),
+– le règlement (CE) no 1430/2007 de la Commission du 5 décembre 2007
+modifiant les annexes II et III de la directive 2005/36/CE du Parlement
+européen et du Conseil relative à la reconnaissance des qualifications
+professionnelles (JO L 320 du 6.12.2007, p. 3),
+– le règlement (CE) no 755/2008 de la Commission du 31 juillet 2008
+modifiant l’annexe II de la directive 2005/36/CE du Parlement européen et du Conseil relative à la reconnaissance des qualifications professionnelles (JO L 205 du 1.8.2008, p. 10),
 
 87
 
-Nouvelle teneur selon l’art. 1 de la D no 1/2004 du comité mixte UE-Suisse du
-30 avril 2004 (RO 2004 4203). Mise à jour selon l’annexe III du prot. du 26 oct. 2004
-relatif à l’extension de l’accord sur la libre circulation des personnes aux nouveaux Etats
-membres de la CE, approuvé par l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le
-1er avril 2006 (RO 2006 995 979; FF 2004 5523 6187).
+Nouvelle teneur selon l’art. 1 de la D no 2/2011 du Comité mixte UE-Suisse du
+30 sept. 2011, appliqué provisoirement à partir du 1er nov. 2011 (RO 2011 4859). La
+Suisse applique sans restrictions les droits acquis en vertu de la directive 2005/36/CE,
+conformément aux conditions énoncées dans la présente décision et dans son annexe
+(art. 2 de la dite D).
 
 75
 
@@ -4053,185 +4050,258 @@ membres de la CE, approuvé par l’Ass. féd. le 17 déc. 2004 et en vigueur de
 –
 
 –
-
+–
+–
+–
+–
 –
 
-3.
+–
+–
 
-Amitié. Etablissement et séjour
-
-95/1/CE, Euratom, CECA: Décision du Conseil de l’Union européenne du 1er janvier 1995 portant adaptation des instruments relatifs à
-l’adhésion de nouveaux États membres à l’Union européenne (JO L 1
-du 1.1.1995, p. 1).
-397 L 0038: Directive 97/38/CEE de la Commission, du 20 juin 1997,
-modifiant l’annexe C de la directive 92/51/CEE du Conseil relative à un
-deuxième système général de reconnaissance des formations professionnelles, qui complète la directive 89/48/CEE (JO no L 184 du
-3.8.1997, p. 31).
-32000 L 0005: Directive 2000/5/CE de la Commission, du 25 février
-2000, modifiant les annexes C et D de la directive 92/51/CEE du
-Conseil relative à un deuxième système général de reconnaissance des
-formations professionnelles, qui complète la directive 89/48/CEE
-(JO L 54 du 26.2.2000, p. 42).
-32001 L 0019: Directive 2001/19/CE du Parlement et du Conseil du
-14 mai 2001 modifiant les directives 89/48/CE et 92/51/CE du Conseil
-concernant le système général de reconnaissance des qualifications professionnelles, et les directives 77/452/CEE, 77/453/CEE, 78/686/CEE,
-78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
-85/384/CEE, 85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil
-concernant les professions d’infirmier responsable des soins généraux,
-de praticien de l’art dentaire, de vétérinaire, de sage-femme,
-d’architecte, de pharmacien et de médecin (JO L 206 du 31.7.2001,
-p. 1).
-
-399 L 0042: Directive 1999/42/CE du Parlement européen et du Conseil du
-7 juin 1999 instituant un mécanisme de reconnaissance des diplômes pour
-les activités professionnelles couvertes par les directives de libéralisation et
-portant mesures transitoires, et complétant le système général de reconnaissance des diplômes (JO L 201 du 31.7.1999, p. 77, avec le rectificatif
-31999L0042R (01) publié au JO L 23 du 25.1.2002, p. 48).
-
-B. Professions juridiques
-4.
+–
+–
+–
+–
+–
 
 76
 
-377 L 0249: Directive 77/249/CEE du Conseil, du 22 mars 1977, tendant à
-faciliter l’exercice effectif de la libre prestation de services par les avocats
-(JO no L 78 du 26.3.1977, p. 17), modifiée par:
-– 1 79 H: Acte relatif aux conditions d’adhésion et aux adaptations des
-traités – Adhésion aux Communautés européennes de la République
-hellénique (JO no L 291 du 19.11.1979, p. 91),
-– 1 85 I: Acte relatif aux conditions d’adhésion et aux adaptations des
-traités – Adhésion aux Communautés européennes du Royaume
-d’Espagne et de la République portugaise (JO no L 302 du 15.11.1985,
-p. 160),
-– 95/1/CE, Euratom, CECA: Décision du Conseil de l’Union européenne du 1er janvier 1995 portant adaptation des instruments relatifs à
-l’adhésion de nouveaux Etats membres à l’Union européenne (JO L 1
-du 1.1.1995, p. 1).
+Amitié. Etablissement et séjour
+
+le règlement (CE) no 279/2009 de la Commission du 6 avril 2009 modifiant l’annexe II de la directive 2005/36/CE du Parlement européen et
+du Conseil relative à la reconnaissance des qualifications professionnelles (JO L 93 du 7.4.2009, p. 11),
+le règlement (UE) no 213/2011 de la Commission du 3 mars 2001
+modifiant les annexes II et V de la directive 2005/36/CE du Parlement
+européen et du Conseil relative à la reconnaissance des qualifications
+professionnelles (JO L 59 du 4.3.2011, p. 4),
+la notification de titres en architecture (JO C 332 du 30.12.2006, p. 35),
+la notification de titres en architecture (JO C 148 du 24.6.2006, p. 34),
+la notification de titres en architecture (JO C 3 du 6.1.2006, p. 12),
+la communication de la Commission – Notification de titres de spécialiste de l’art dentaire (JO C 165 du 19.7.2007, p. 18),
+la communication de la Commission – Notification de titres pour
+les médecins spécialistes et les médecins généralistes (JO C 165 du
+19.7.2007, p. 13),
+la communication de la Commission – Notification de titres de médecin
+spécialiste, d’infirmier responsable de soins généraux, de praticien de
+l’art dentaire spécialiste, de sage-femme et d’architecte (JO C 137 du
+4.6.2008, p. 8),
+la communication – Notification de titres de formation – Directive
+2005/36/CE relative à la reconnaissance des qualifications professionnelles (annexe V) (JO C 322 du 17.12.2008, p. 3),
+la communication de la Commission – Notification des associations ou
+organisations professionnelles figurant à l’annexe I de la directive
+2005/36/CE qui respectent les conditions fixées à l’art. 3, par. 2 (JO
+C 111 du 15.5.2009, p. 1),
+la communication de la Commission – Notification de titres de formation – Directive 2005/36/CE relative à la reconnaissance des qualifications professionnelles (annexe V) (JO C 114 du 19.5.2009, p. 1),
+la communication de la Commission – Notification de titres de formation – Directive 2005/36/CE relative à la reconnaissance des qualifications professionnelles (annexe V) (JO C 279 du 19.11.2009, p. 1),
+la communication de la Commission – Notification de titres de formation – Directive 2005/36/CE relative à la reconnaissance des qualifications professionnelles (annexe V) (JO C 129 du 19.5.2010, p. 3),
+la communication de la Commission – Notification de titres de formation – Directive 2005/36/CE relative à la reconnaissance des qualifications professionnelles (annexe V) (JO C 337 du 14.12.2010, p. 10),
+le rectificatif à la directive 2005/36/CE du Parlement européen et du
+Conseil du 7 septembre 2005 relative à la reconnaissance des qualifications professionnelles (JO L 271 du 16.10.2007, p. 18),
 
 Libre circulation des personnes – Ac. avec la CE
 
+–
+
+b.
+
 0.142.112.681
 
-Aux fins du présent Accord, la directive est adaptée comme suit:
-à l’art. 1, le par. 2, est complété par le texte suivant:
-«Suisse:
-Avocat
-Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech
-Avvocato.»
-– 398 L 0005: Directive 98/5/CE du Parlement européen et du Conseil,
-du 16 février 1998, visant à faciliter l’exercice permanent de la profession d’avocat dans un Etat membre autre que celui où la qualification a
-été acquise (JO L 77 du 14.3.1998, p. 36),
-Aux fins du présent Accord, la directive est adaptée comme suit:
-à l’art. 1, le par. 2, let. a), est complété par le texte suivant:
-«Suisse:
-Avocat
-Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech
-Avvocato.»
-C. Activités médicales et paramédicales
-6.
+le rectificatif à la directive 2005/36/CE du Parlement européen et du
+Conseil du 7 septembre 2005 relative à la reconnaissance des qualifications professionnelles (JO L 93 du 4.4.2008, p. 28),
 
-381 L 1057: Directive 81/1057/CEE du Conseil, du 14 décembre 1981,
-complétant les directives 75/362/CEE, 77/452/CEE, 78/686/CEE et
-78/1026/CEE concernant la reconnaissance mutuelle des diplômes, certificats et autres titres respectivement de médecin, d’infirmier responsable des
-soins généraux, de praticien de l’art dentaire et de vétérinaire, en ce qui
-concerne les droits acquis (JO no L 385 du 31.12.1981, p. 25).
-
-Médecins
-7.
-
-393 L 0016: Directive 93/16/CEE du Conseil, du 5 avril 1993, visant à
-faciliter la libre circulation des médecins et la reconnaissance mutuelle de
-leurs diplômes, certificats et autres titres (JO no L 165 du 7.7.1993, p. 1),
-modifiée par:
-– 95/1/CE, Euratom, CECA: Décision du Conseil de l’Union européenne du 1er janvier 1995 portant adaptation des instruments relatifs à
-l’adhésion de nouveaux Etats membres à l’Union européenne (JO L 1
-du 1.1.1995, p. 1).
-– 398 L 0021: Directive 98/21/CE de la Commission, du 8 avril 1998,
-modifiant la Directive 93/16/CEE du Conseil visant à faciliter la libre
-circulation des médecins et la reconnaissance mutuelle de leurs diplômes, certificats et autres titres (JO no L 119 du 22.4.1998, p. 15).
-– 398 L 0063: Directive 98/63/CE de la Commission, du 3 septembre
-1998, modifiant la Directive 93/16/CEE du Conseil visant à faciliter la
-libre circulation des médecins et la reconnaissance mutuelle de leurs
-diplômes, certificats et autres titres (JO no L 253 du 15.9.1998, p. 24).
+Aux fins du présent accord, la directive 2005/36/CE est adaptée comme suit:
+1. Les procédures visées aux articles suivants de la directive ne s’appliquent pas entre les parties contractantes:
+– l’art. 3, par. 2, al. 3 – procédure d’actualisation de l’annexe I de la
+directive,
+– l’art. 11, point c) ii, dernière phrase – procédure d’actualisation de
+l’annexe II de la directive,
+– l’art. 13, par. 2, al.3 – procédure d’actualisation de l’annexe III de
+la directive,
+– l’art. 14, par. 2, al. 2 et 3 – procédure applicable en cas de dérogation au droit du migrant de choisir entre une période d’adaptation
+et un test d’aptitude,
+– l’art. 15, par. 2 et 5 – procédure d’adoption ou de révocation des
+plates-formes communes,
+– l’art. 20 – procédure de modification de l’annexe IV de la directive,
+– l’art. 21, par. 6, al. 2 – procédure d’actualisation des connaissances
+et des compétences,
+– l’art. 21, par. 7 – procédure d’actualisation de l’annexe V de la
+directive,
+– l’art. 25, par. 5 – procédure d’actualisation des durées minimales
+de formation de médecin spécialiste,
+– l’art. 26, al. 2 – procédure d’insertion de nouvelles spécialisations
+médicales,
+– l’art. 31, par. 2, al. 2 – procédure d’actualisation de la formation
+d’infirmier responsable de soins généraux,
+– l’art. 34, par. 2, al. 2 – procédure d’actualisation de la formation de
+praticien de l’art dentaire,
+– l’art. 35, par. 2, al. 3 – procédure d’actualisation des durées minimales de formation de praticien de l’art dentaire spécialiste,
+– l’art. 38, par. 1, al. 2 – procédure d’actualisation de la formation de
+vétérinaire,
+– l’art. 40, par. 1, al. 3 – procédure d’actualisation de la formation de
+sage-femme,
+– l’art. 44, par. 2, al. 2 – procédure d’actualisation de la formation de
+pharmacien,
+– l’art. 46, par. 2 – procédure d’actualisation des connaissances et
+des compétences relatives au métier d’architecte,
+– l’art. 61 – clause de dérogation.
+2. A l’art. 56, les par. 3 et 4 sont mis en œuvre comme suit:
+La Commission communique aux Etats membres les informations relatives aux autorités compétentes et au coordonnateur désignés par la
 
 77
 
 0.142.112.681
-–
 
-–
+3.
 
-–
-–
-a)
+4.
+
+c.
 
 Amitié. Etablissement et séjour
 
-399 L 0046: Directive 1999/46/CE de la Commission du 21 mai 1999
-modifiant la directive 93/16/CEE du Conseil visant à faciliter la libre
-circulation des médecins et la reconnaissance mutuelle de leurs diplômes, certificats et autres titres (JO L 139 du 2.6.1999, p. 25).
-32001 L 0019: Directive 2001/19/CE du Parlement et du Conseil du
-14 mai 2001 modifiant les directives 89/48/CE et 92/51/CE du Conseil
-concernant le système général de reconnaissance des qualifications professionnelles, et les directives 77/452/CEE, 77/453/CEE, 78/686/CEE,
-78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
-85/384/CEE, 85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil
-concernant les professions d’infirmier responsable des soins généraux,
-de praticien de l’art dentaire, de vétérinaire, de sage-femme,
-d’architecte, de pharmacien et de médecin (JO L 206 du 31.7.2001,
-p. 1).
-52002 XC 0316 (02): Communication - Notification de titres de médecin spécialiste.
-52002 XC 1128 (01): Notification de titres de médecin spécialiste.
+Suisse dès que cette dernière l’en a informée, en mettant le Comité mixte en copie.
+A l’art. 57, le deuxième alinéa est mis en œuvre comme suit:
+Le coordonnateur désigné par la Suisse informe la Commission en mettant le Comité mixte en copie.
+L’art. 63 ne s’applique pas. Toutefois, le coordonnateur suisse désigné
+par la Suisse conformément à l’art. 56 de la directive 2005/36/CE
+informe la Commission, en mettant le Comité mixte en copie, de la
+législation adoptée sur la base des actes juridiques et des communications visés au point 1 a. Les art. 58 et 64 ne s’appliquent pas.
 
-L’art. 3 est remplacé par l’annexe A sur les diplômes, certificats et autres
-titres de médecin, qui est complétée comme suit:
+L’annexe II, point 1, de la directive est complétée par le texte suivant:
+«en Suisse:
+– Opticien diplômé, diplomierter Augenoptiker, ottico diplomato
+Requiert au minimum 17 ans d’enseignement consistant en au moins
+9 ans d’enseignement général, 4 ans d’éducation et de formation professionnelles dispensées en partie sur le lieu de travail et en partie par
+un établissement professionnel, suivis d’un apprentissage ou d’un stage
+de 4 ans, dont 2 ans peuvent être consacrés à suivre un enseignement
+privé à plein temps, le tout sanctionné par un examen de formation professionnelle supérieure. Le détenteur de ce diplôme est autorisé à adapter des lentilles de contact ou à pratiquer des examens de la vue, soit à
+titre d’indépendant, soit à titre salarié.
+– Audioprothésiste avec brevet fédéral, Hörgeräte-Akustiker mit eidg.
+Fachausweis, audioprotesista con attestato professionale federale
+Requiert au minimum 15 ans d’enseignement consistant en au moins
+9 ans d’enseignement général, au moins 3 ans d’éducation et de formation professionnelles dispensées en partie sur le lieu de travail et en partie par un établissement professionnel, suivis d’un apprentissage ou
+d’un stage de 3 ans, dont un enseignement privé, le tout sanctionné par
+un examen de formation professionnelle. Le détenteur de ce diplôme est
+autorisé à exercer sa profession, soit à titre d’indépendant, soit à titre
+salarié.
+– Bottier-orthopédiste diplômé, diplomierter Orthopädie-Schuhmachermeister, calzolaio ortopedico diplomato
+Requiert au minimum 17 ans d’enseignement consistant en au moins
+9 ans d’enseignement général, 4 ans d’éducation et de formation professionnelles dispensées en partie sur le lieu de travail et en partie par
+un établissement professionnel, suivis d’un apprentissage ou d’un stage
+de 4 ans, dont un enseignement privé, le tout sanctionné par un examen
+de formation professionnelle supérieure. Le détenteur de ce diplôme est
+autorisé à exercer sa profession, soit à titre d’indépendant, soit à titre
+salarié.
+– Technicien dentiste, maître, diplomierter Zahntechnikermeister, odontotecnico, maestro
 
-«Annexe A
-Diplômes, certificats et autres titres de médecin
+78
+
+Libre circulation des personnes – Ac. avec la CE
+
+–
+
+d.
+
+0.142.112.681
+
+Requiert au minimum 18 ans d’enseignement consistant en au moins
+9 ans d’enseignement général, 4 ans d’éducation et de formation professionnelles dispensées en partie sur le lieu de travail et en partie par
+un établissement professionnel, suivis d’un apprentissage ou d’un stage
+de 5 ans, dont un enseignement privé, le tout sanctionné par un examen
+de formation professionnelle supérieure. Le détenteur de ce diplôme est
+autorisé à exercer sa profession, soit à titre d’indépendant, soit à titre
+salarié.
+Orthopédiste diplômé, diplomierter Orthopädist, ortopedista diplomato
+Requiert au minimum 18 ans d’enseignement consistant en au moins
+9 ans d’enseignement général, 4 ans d’éducation et de formation professionnelles dispensées en partie sur le lieu de travail et en partie par
+un établissement professionnel, suivis d’un apprentissage ou d’un stage
+de 5 ans, dont un enseignement privé, le tout sanctionné par un examen
+de formation professionnelle supérieure. Le détenteur de ce diplôme est
+autorisé à exercer sa profession, soit à titre d’indépendant, soit à titre
+salarié.»
+
+L’annexe II, point 4, de la directive est complétée par le texte suivant:
+«en Suisse:
+– Guide de montagne avec brevet fédéral, Bergführer mit eidg. Fachausweis, guida alpina con attestato professionale federale
+Requiert au minimum 13 ans d’enseignement consistant en au moins
+9 ans d’enseignement général, 4 ans de formation professionnelle dispensée sous le contrôle d’un professionnel qualifié, dont un enseignement privé, le tout sanctionné par un examen de formation professionnelle. Le détenteur de ce diplôme est autorisé à exercer sa profession à
+titre d’indépendant.
+– Professeur de sports de neige avec brevet fédéral, Schneesportlehrer mit
+eidg. Fachausweis, Maestro di sport sulla neve con attestato professionale federale
+Requiert au minimum 15 ans d’enseignement consistant en au moins
+9 ans d’enseignement général, 4 ans d’éducation et de formation professionnelles dispensées en partie sur le lieu de travail et en partie par
+un établissement professionnel ou 4 ans d’expérience professionnelle,
+suivis d’un enseignement et d’une expérience d’apprentissage de 2 ans,
+le tout sanctionné par un examen de formation professionnelle. Le
+détenteur de ce diplôme est autorisé à exercer sa profession à titre
+d’indépendant.»
+
+79
+
+0.142.112.681
+e.
+
+Amitié. Etablissement et séjour
+
+L’annexe V, point 5.1.1., de la directive, est complétée par le texte suivant:
+
+«
 Pays
 
-Titre du diplôme
+Titre de formation
 
-Organisme qui délivre le diplôme
+Organisme qui délivre
+le titre de formation
 
 Suisse
 
-Diplôme fédéral de médecin
+Diplôme fédéral
+de médecin
 
-Département fédéral de
+Département
+fédéral de
 l’intérieur
 
-Eidgenössisches Arztdiplom
+Eidgenössisches
+Arztdiplom
 
 Eidgenössisches
-Departement des Innern
+Departement
+des Innern
 
-Diploma federale di medico
+Diploma federale
+di medico
 
-Dipartimento federale
+Dipartimento
+federale
 dell’interno
 
 Certificat qui
 accompagne
-le diplôme
+le titre de formation
 
-…»
-b)
+Date de
+référence
 
-78
+1er juin
+2002
 
-L’art. 5 est remplacé par l’Annexe B sur les diplômes, certificats et autres
-titres de médecin spécialiste, qui est complétée comme suit:
+»
+f.
 
-0.142.112.681
+L’annexe V, point 5.1.2, de la directive, est complétée par le texte suivant:
 
-Libre circulation des personnes – Ac. avec la CE
-
-«Annexe B
-Diplômes, certificats et autres titres de médecin spécialiste
+«
 Pays
 
-Titre du diplôme
+Titre de formation
 
-Organisme qui délivre le diplôme
+Organisme qui délivre
+le titre de formation
+
+Date de
+référence
 
 Suisse
 
@@ -4239,48 +4309,55 @@ Diplôme de médecin
 spécialiste
 
 Département fédéral de
-l’intérieur et Fédération des
-médecins suisses
+l’intérieur et Fédération
+des médecins suisses
+
+1er juin
+2002
 
 Diplom als Facharzt
 
-Eidgenössisches
-Departement des Innern
-und Verbindung der
-Schweizer Ärztinnen und
-Ärzte
+Eidgenössisches Departement des Innern und
+Verbindung der Schweizer
+Ärztinnen und Ärzte
 
-Certificat qui
-accompagne
-le diplôme
+Diploma di medico
+specialista
 
-Diploma di medico specialista Dipartimento federale
+Dipartimento federale
 dell’interno e Federazione
 dei medici svizzeri
-…»
-c)
+»
 
-Les art. 5, par. 3 et 7, par. 2, sont remplacés par l’Annexe C sur les dénominations des formations médicales spécialisées, qui est complétée comme
-suit:
+g.
 
-«Annexe C
-Dénominations des formations médicales spécialisées
+L’annexe V, point 5.1.3 de la directive, est complétée par le texte suivant:
+
+«
 Pays
 
-Titre du diplôme
-
-Organisme qui délivre le diplôme
+Dénomination
 
 Anesthésiologie
 Durée minimale de formation: 3 ans
 Suisse
 
+80
+
 Anesthésiologie
 Anästhesiologie
 Anestesiologia
+
+Libre circulation des personnes – Ac. avec la CE
+
+Pays
+
+0.142.112.681
+
+Dénomination
+
 Chirurgie générale
 Durée minimale de formation: 5 ans
-
 Suisse
 
 Chirurgie
@@ -4289,22 +4366,12 @@ Chirurgia
 Neurochirurgie
 Durée minimale de formation: 5 ans
 
-79
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
-Pays
-
-Titre du diplôme
-
 Suisse
 
 Neurochirurgie
 Neurochirurgie
 Neurochirurgia
-Gynécologie et obstétrique
+Obstétrique et gynécologie
 Durée minimale de formation: 4 ans
 
 Suisse
@@ -4326,7 +4393,7 @@ Durée minimale de formation: 3 ans
 Suisse
 
 Ophtalmologie
-Ophtalmologie
+Ophthalmologie
 Oftalmologia
 Oto-rhino-laryngologie
 Durée minimale de formation: 3 ans
@@ -4336,9 +4403,19 @@ Suisse
 Oto-rhino-laryngologie
 Oto-Rhino-Laryngologie
 Otorinolaringoiatria
+
+81
+
+0.142.112.681
+
+Pays
+
+Amitié. Etablissement et séjour
+
+Dénomination
+
 Pédiatrie
 Durée minimale de formation: 4 ans
-
 Suisse
 
 Pédiatrie
@@ -4363,30 +4440,14 @@ Urologia
 Orthopédie
 Durée minimale de formation: 5 ans
 
-80
-
-Organisme qui délivre le diplôme
-
-Libre circulation des personnes – Ac. avec la CE
-
-Pays
-
-Titre du diplôme
-
 Suisse
 
 Chirurgie orthopédique et traumatologie de l’appareil locomoteur
-Orthopädische Chirurgie und
-Traumatologie des Bewegungsapparates
-Chirurgia ortopedica e traumatologia
-del sistema motorio
-
-0.142.112.681
-
-Organisme qui délivre le diplôme
-
+Orthopädische Chirurgie und Traumatologie des Bewegungsapparates
+Chirurgia ortopedica e traumatologia del sistema motorio
 Anatomie pathologique
 Durée minimale de formation: 4 ans
+
 Suisse
 
 Pathologie
@@ -4397,12 +4458,22 @@ Durée minimale de formation: 4 ans
 
 Suisse
 
+82
+
 Neurologie
 Neurologie
 Neurologia
+
+Libre circulation des personnes – Ac. avec la CE
+
+Pays
+
+0.142.112.681
+
+Dénomination
+
 Psychiatrie
 Durée minimale de formation: 4 ans
-
 Suisse
 
 Psychiatrie et psychothérapie
@@ -4429,34 +4500,17 @@ Durée minimale de formation: 5 ans
 
 Suisse
 
-Chirurgie plastique, reconstructive et
-esthétique
-Plastische, rekonstruktive und
-ästhetische Chirurgie
-Chirurgia plastica, ricostruttiva ed
-estetica
-
-81
-
-0.142.112.681
-
-Pays
-
-Amitié. Etablissement et séjour
-
-Titre du diplôme
-
-Organisme qui délivre le diplôme
-
+Chirurgie plastique, reconstructive et esthétique
+Plastische, Rekonstruktive und Ästhetische Chirurgie
+Chirurgia plastica, ricostruttiva ed estetica
 Chirurgie thoracique
 Durée minimale de formation: 5 ans
+
 Suisse
 
-Chirurgie cardiaque et vasculaire
-thoracique
+Chirurgie cardiaque et vasculaire thoracique
 Herz- und thorakale Gefässchirurgie
-Chirurgia del cuore e dei
-vasi toracici
+Chirurgia del cuore e dei vasi toracici
 Chirurgie pédiatrique
 Durée minimale de formation: 5 ans
 
@@ -4465,9 +4519,19 @@ Suisse
 Chirurgie pédiatrique
 Kinderchirurgie
 Chirurgia pediatrica
+
+83
+
+0.142.112.681
+
+Pays
+
+Amitié. Etablissement et séjour
+
+Dénomination
+
 Cardiologie
 Durée minimale de formation: 4 ans
-
 Suisse
 
 Cardiologie
@@ -4478,7 +4542,7 @@ Durée minimale de formation: 4 ans
 
 Suisse
 
-Gastro-entérologie
+Gastroentérologie
 Gastroenterologie
 Gastroenterologia
 Rhumatologie
@@ -4505,27 +4569,24 @@ Suisse
 Endocrinologie-diabétologie
 Endokrinologie-Diabetologie
 Endocrinologia-diabetologia
-Médecine physique et de réadaptation
+Physiothérapie
 Durée minimale de formation: 3 ans
 
-82
+Suisse
+
+84
+
+Médecine physique et réadaptation
+Physikalische Medizin und Rehabilitation
+Medicina fisica e riabilitazione
 
 Libre circulation des personnes – Ac. avec la CE
 
 Pays
 
-Titre du diplôme
-
-Suisse
-
-Médecine physique et réadaptation
-Physikalische Medizin und
-Rehabilitation
-Medicina fisica e riabilitatzione
-
 0.142.112.681
 
-Organisme qui délivre le diplôme
+Dénomination
 
 Dermato-vénéréologie
 Durée minimale de formation: 3 ans
@@ -4533,28 +4594,23 @@ Suisse
 
 Dermatologie et vénéréologie
 Dermatologie und Venerologie
-Dermatologia e venereologia
+Dermatologia e venerologia
 Médecine tropicale
 Durée minimale de formation: 4 ans
 
 Suisse
 
-Médecine tropicale et médecine des
-voyages
+Médecine tropicale et médecine des voyages
 Tropen- und Reisemedizin
-Medicina tropicale e medicina di
-viaggio
+Medicina tropicale e medicina di viaggio
 Psychiatrie infantile
 Durée minimale de formation: 4 ans
 
 Suisse
 
-Psychiatrie et psychothérapie
-d’enfants et d’adolescents
-Kinder- und Jugendpsychiatrie und
--psychotherapie
-Psichiatria e psicoterapia infantile e
-dell’adolescenza
+Psychiatrie et psychothérapie d’enfants et d’adolescents
+Kinder - und Jugendpsychiatrie und –psychotherapie
+Psichiatria e psicoterapia infantile e dell’adolescenza
 Maladies rénales
 Durée minimale de formation: 4 ans
 
@@ -4562,7 +4618,15 @@ Suisse
 
 Néphrologie
 Nephrologie
-Nefralogia
+Nefrologia
+Maladies contagieuses
+Durée minimale de formation: 4 ans
+
+Suisse
+
+Infectiologie
+Infektiologie
+Malattie infettive
 Santé publique et médecine sociale
 Durée minimale de formation: 4 ans
 
@@ -4571,17 +4635,8 @@ Suisse
 Prévention et santé publique
 Prävention und Gesundheitswesen
 Prevenzione e salute pubblica
-Pharmacologie
-Durée minimale de formation: 4 ans
 
-Suisse
-
-Pharmacologie clinique et
-toxicologie
-Klinische Pharmakologie und
-Toxikologie
-Farmacologia clinica e tossicologia
-83
+85
 
 0.142.112.681
 
@@ -4589,12 +4644,18 @@ Pays
 
 Amitié. Etablissement et séjour
 
-Titre du diplôme
+Dénomination
 
-Organisme qui délivre le diplôme
+Pharmacologie
+Durée minimale de formation: 4 ans
+Suisse
 
+Pharmacologie et toxicologie cliniques
+Klinische Pharmakologie und Toxikologie
+Farmacologia e tossicologia cliniche
 Médecine du travail
 Durée minimale de formation: 4 ans
+
 Suisse
 
 Médecine du travail
@@ -4606,8 +4667,7 @@ Durée minimale de formation: 3 ans
 Suisse
 
 Allergologie et immunologie clinique
-Allergologie und klinische
-Immunologie
+Allergologie und klinische Immunologie
 Allergologia e immunologia clinica
 Médecine nucléaire
 Durée minimale de formation: 4 ans
@@ -4617,265 +4677,206 @@ Suisse
 Médecine nucléaire
 Nuklearmedizin
 Medicina nucleare
-Chirurgie maxillo-faciale (formation de base de médecine)
-Durée minimale de formation: 5 ans
+Chirurgie dentaire, orale et maxillo-faciale
+(formation médicale de base et formation dentaire)
+Durée minimale de formation: 4 ans
 
 Suisse
 
-Chirurgie maxillo-faciale
-Kiefer- und Gesichtschirurgie
-Chirurgia mascello-facciale
-
-...»
-7 (a).
-
-96/C/216/03: Liste des dénominations des diplômes, certificats et autres
-titres de formation et des titres professionnels de médecin généraliste publiée
-conformément à l’art. 41 de la directive 93/16/CEE:
-i) dénominations des diplômes, certificats ou autres titres de formation:
-«diplôme de médecin praticien»
-«Diplom als praktischer Arzt/praktische Ärztin»
-«diploma di medico generico»
-ii) dénominations de titres professionnels:
-«médecin praticien»
-«praktischer Arzt/praktische Ärztin»
-«medico generico»
-
-Infirmiers
-8.
-
-84
-
-377 L 0452: Directive 77/452/CEE du Conseil, du 27 juin 1977, visant à la
-reconnaissance mutuelle des diplômes, certificats et autres titres d’infirmier
-responsable des soins généraux et comportant des mesures destinées à faciliter l’exercice effectif du droit d’établissement et de libre prestation de services (JO no L 176 du 15.7.1977, p. 1), modifiée par:
-
-Libre circulation des personnes – Ac. avec la CE
-
-–
-–
-
-–
-–
-–
-–
-
-–
-
-0.142.112.681
-
-1 79 H: Acte relatif aux conditions d’adhésion et aux adaptations des
-traités – Adhésion aux Communautés européennes de la République
-hellénique (JO no L 291 du 19.11.1979, p. 91),
-1 85 I: Acte relatif aux conditions d’adhésion et aux adaptations des
-traités – Adhésion aux Communautés européennes du Royaume
-d’Espagne et de la République portugaise (JO no L 302 du 15.11.1985,
-p. 160),
-389 L 0594: Directive 89/594/CEE du Conseil, du 30 octobre 1989 (JO
-no L 341 du 23.11.1989, p. 19),
-389 L 0595: Directive 89/595/CEE du Conseil, du 30 octobre 1989 (JO
-no L 341 du 23.11.1989, p. 30),
-390 L 0658: Directive 90/658/CEE du Conseil, du 4 décembre 1990
-(JO no L 353 du 17.12.1990, p. 73),
-95/1/CE, Euratom, CECA: Décision du Conseil de l’Union européenne du 1er janvier 1995 portant adaptation des instruments relatifs à
-l’adhésion de nouveaux Etats membres à l’Union européenne (JO L 1
-du 1.1.1995, p. 1).
-32001 L 0019: Directive 2001/19/CE du Parlement et du Conseil du
-14 mai 2001 modifiant les directives 89/48/CE et 92/51/CE du Conseil
-concernant le système général de reconnaissance des qualifications professionnelles, et les directives 77/452/CEE, 77/453/CEE, 78/686/CEE,
-78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
-85/384/CEE, 85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil
-concernant les professions d’infirmier responsable des soins généraux,
-de praticien de l’art dentaire, de vétérinaire, de sage-femme,
-d’architecte, de pharmacien et de médecin (JO L 206 du 31.7.2001,
-p. 1).
-
-Aux fins du présent Accord, la directive est adaptée comme suit:
-a)
-
-à l’art. 1, le par. 2 est complété par le texte suivant:
-«en Suisse:
-infirmière, infirmier
-Pflegefachfrau, Pflegefachmann
-infermiera, infermiere»
-
-b)
-
-l’art. 3 est remplacé par l’Annexe sur les diplômes, les certificats et autres
-titres d’infirmiers (responsables en soins généraux) qui est complétée comme suit:
-
-85
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
-«Annexe
-Diplômes, certificats et autres titres d’infirmiers (responsables en soins généraux)
-Pays
-
-Titre du diplôme
-
-Organisme qui délivre le diplôme
-
-Suisse
-
-infirmière diplômée et
-infirmier diplômé
-
-Ecoles qui proposent des
-filières de formation
-reconnues par l’Etat
-
-diplomierte Pflegefachfrau,
-diplomierter Pflegefachmann
-
-Schulen, die staatlich
-anerkannte Bildungsgänge
-durchführen
-
-infermiera diplomata e infermiere diplomato
-
-Scuole che propongono dei
-cicli di formazione riconosciuti dallo Stato
-
-Certificat qui
-accompagne
-le diplôme
-
-...»
-9.
-
-377 L 0453: Directive 77/453/CEE du Conseil, du 27 juin 1977, visant à la
-coordination des dispositions législatives, réglementaires et administratives
-concernant les activités de l’infirmier responsable des frais généraux (JO
-no L 176 du 15.7.1977, p. 8), modifiée par:
-–
-
-389 L 0595: Directive 89/595/CEE du Conseil, du 30 octobre 1989 (JO
-no L 341 du 23.11.1989, p. 30).
-
-–
-
-32001 L 0019: Directive 2001/19/CE du Parlement et du Conseil du 14 mai
-2001 modifiant les directives 89/48/CE et 92/51/CE du Conseil concernant
-le système général de reconnaissance des qualifications professionnelles, et
-les directives 77/452/CEE, 77/453/CEE, 78/686/CEE, 78/687/CEE,
-78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE, 85/384/CEE,
-85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil concernant les professions d’infirmier responsable des soins généraux, de praticien de l’art dentaire, de vétérinaire, de sage-femme, d’architecte, de pharmacien et de
-médecin (JO L 26 du 31.7.2001, p. 1).
-
-Praticiens de l’art dentaire
-10.
+Chirurgie orale et maxillo-faciale
+Mund-, Kiefer- und Gesichtschirurgie
+Chirurgia oro-maxillo-facciale
+»
 
 86
 
-378 L 0686: Directive 78/686/CEE du Conseil, du 25 juillet 1978, visant la
-reconnaissance mutuelle des diplômes, certificats et autres titres du praticien
-de l’art dentaire et comportant des mesures destinées à faciliter l’exercice
-effectif du droit d’établissement et de libre prestation de services (JO
-no L 233 du 24.8.1978, p. 1), modifiée par:
-– 1 79 H: Acte relatif aux conditions d’adhésion et aux adaptations des
-traités – Adhésion aux Communautés européennes de la République
-hellénique (JO no L 291 du 19.11.1979, p. 91),
+0.142.112.681
 
 Libre circulation des personnes – Ac. avec la CE
 
-–
+h.
 
-–
-–
-–
+L’annexe V, point 5.1.4, de la directive, est complétée par le texte suivant:
 
-–
+«
+Pays
 
-0.142.112.681
+Titre de formation
 
-1 85 I: Acte relatif aux conditions d’adhésion et aux adaptations des
-traités – Adhésion aux Communautés européennes du Royaume
-d’Espagne et de la République portugaise (JO no L 302 du 15.11.1985,
-p. 160),
-389 L 0594: Directive 89/594/CEE du Conseil, du 30 octobre 1989 (JO
-no L 341 du 23.11.1989, p. 19),
-390 L 0658: Directive 90/658/CEE du Conseil, du 4 décembre 1990
-(JO no L 353 du 17.12.1990, p. 73),
-95/1/CE, Euratom, CECA: Décision du Conseil de l’Union européenne du 1er janvier 1995 portant adaptation des instruments relatifs à
-l’adhésion de nouveaux Etats membres à l’Union européenne (JO L 1
-du 1.1.1995, p. 1).
-32001 L 0019: Directive 2001/19/CE du Parlement et du Conseil du
-14 mai 2001 modifiant les directives 89/48/CE et 92/51/CE du Conseil
-concernant le système général de reconnaissance des qualifications professionnelles, et les directives 77/452/CEE, 77/453/CEE, 78/686/CEE,
-78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
-85/384/CEE, 85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil concernant les professions d’infirmier responsable des soins généraux, de
-praticien de l’art dentaire, de vétérinaire, de sage-femme, d’architecte,
-de pharmacien et de médecin (JO L 206 du 31.7.2001, p. 1).
+Titre professionnel
 
-Aux fins du présent Accord, la directive est adaptée comme suit:
-a)
+Date de
+référence
 
-l’art. 1 est complété par le texte suivant:
-«en Suisse:
-médecin dentiste
-Zahnarzt
-medico-dentista»
+Suisse
 
-b)
+Diplôme de médecin
+praticien
 
-l’art. 3 est remplacé par l’Annexe A sur les diplômes, certificats et autres
-titres de praticien de l’art dentaire, qui est complétée comme suit:
+Médecin praticien
+
+1. Juni
+2002
+
+Diplom als praktischer
+Arzt/praktische Ärztin
+
+Praktischer Arzt
+
+Diploma di medico
+generico
+
+Medico generico
+»
+
+i.
+
+L’annexe V, point 5.2.2, de la directive, est complétée par le texte suivant:
+
+«
+Pays
+
+Titre de formation
+
+Organisme qui délivre
+le titre de formation
+
+Titre professionnel
+
+Date de
+référence
+
+Suisse
+
+Infirmière diplômée et infirmier
+diplômé
+
+Ecoles qui proposent des filières de
+formation reconnues
+par l’Etat
+Schulen, die staatlich anerkannte
+Bildungsgänge
+durchführen
+Scuole che propongono dei cicli di
+formazione riconosciuti dallo Stato
+
+Infirmière,
+infirmier
+
+1er juin
+2002
+
+Ecoles qui proposent des filières
+de formation
+reconnues par
+l’Etat
+Schulen, die staatlich anerkannte
+Bildungsgänge
+durchführen
+Scuole che propongono dei cicli di
+formazione riconosciuti dallo Stato
+
+Infirmière,
+infirmier
+
+1. Diplomierte
+Pflegefachfrau,
+diplomierter
+Pflegefachmann
+Infermiera diplomata e infermiere
+diplomato
+2. Bachelor of
+Science en soins
+infirmiers
+
+Pflegefachfrau,
+Pflegefachmann
+Infermiera,
+infermiere
+
+30 septembre
+2011
+
+Pflegefachfrau,
+Pflegefachmann
+Infermiera,
+infermiere
+
+»
 
 87
 
 0.142.112.681
+j.
 
 Amitié. Etablissement et séjour
 
-«Annexe A
-Diplômes, certificats et autres titres de praticien de l’art dentaire
+L’annexe V, point 5.3.2, de la directive, est complétée par le texte suivant:
+
+«
 Pays
 
-Titre du diplôme
+Titre de formation
 
-Organisme qui délivre le diplôme
+Organisme qui
+délivre le titre
+de formation
 
 Suisse
 
-Diplôme fédéral de médecindentiste
-
-Département fédéral de
-l’intérieur
-
+Diplôme
+fédéral de
+médecindentiste
 Eidgenössisches Zahnarztdiplom
-
-Eidgenössisches
-Departement des Innern
-
-Diploma federale di medicodentista
-
-Dipartimento federale
-dell’interno
+Diploma
+federale di
+medicodentista
 
 Certificat qui
-accompagne
-le diplôme
+accompagne le
+titre de formation
 
-...»
-c)
+Titre
+professionnel
 
-L’art. 5 point 1 est remplacé par l’Annexe B sur les diplômes, certificats et
-autres titres de praticien de l’art dentaire spécialiste, qui est complétée comme suit:
+Date de
+référence
 
-«Annexe B
-Diplômes, certificats et autres titres de l’art dentaire spécialiste
-a)
+Département
+fédéral de
+l’intérieur
 
+Médecindentiste
+
+1er juin
+2002
+
+Eidgenössisches
+Departement
+des Innern
+Dipartimento
+federale
+dell’interno
+
+Zahnarzt
+Medicodentista
+
+»
+k.
+
+L’annexe V, point 5.3.3, de la directive, est complétée par le texte suivant:
+
+«
 Orthodontie
-
 Pays
 
-Titre du diplôme
+Titre de formation
 
-Organisme qui délivre le diplôme
+Organisme qui délivre le titre de
+formation
+
+Date de
+référence
 
 Suisse
 
@@ -4886,786 +4887,540 @@ Département fédéral de
 l’intérieur et Société Suisse
 d’Odonto-stomatologie
 
-Diplom für Kieferorthopädie
+1er juin
+2002
 
-Eidgenössisches
-Departement des Innern und
-Schweizerische ZahnärzteGesellschaft
+Diplom für
+Kieferorthopädie
 
-Diploma di ortodontista
+Eidgenössisches Departement
+des Innern und Schweizerische
+Zahnärzte-Gesellschaft
+
+Diploma di
+ortodontista
 
 Dipartimento federale
-dell’interno e Società
-Svizzera di Odontologia e
-Stomatologia
+dell’interno e Società Svizzera
+di Odontologia e Stomatologia
 
 88
 
-Certificat qui
-accompagne
-le diplôme
+0.142.112.681
 
 Libre circulation des personnes – Ac. avec la CE
 
-b)
-
-0.142.112.681
-
-Chirurgie buccale
-
+Oralchirurgie/Mundchirurgie
 Pays
 
-Titre du diplôme
+Titre de formation
 
-Organisme qui délivre le diplôme
+Organisme qui délivre le titre de formation
+
+Stichtag
 
 Suisse
 
-Diplôme fédéral de
-chirurgie orale
+Diplôme fédéral
+de chirurgie orale
 
 Département fédéral de
 l’intérieur et Société Suisse
 d’Odonto-stomatologie
 
-Diplom für Oralchirurgie
+30 avril
+2004
 
-Eidgenössisches
-Departe-ment des Innern und
-Schweizerische ZahnärzteGesellschaft
+Diplom für
+Oralchirurgie
+Diploma di
+chirurgia orale
 
-Diploma di chirurgia orale
-
+Eidgenössisches Departement
+des Innern und Schweizerische
+Zahnärzte-Gesellschaft
 Dipartimento federale
-dell’interno e Società
-Svizzera di Odontologia e
-Stomatologia
+dell’interno e Società Svizzera
+di Odontologia e Stomatologia
+»
 
-Certificat qui
-accompagne
-le diplôme
+l.
 
-...»
-11.
+L’annexe V, point 5.4.2, de la directive, est complétée par le texte suivant:
 
-378 L 0687: Directive 78/687/CEE du Conseil, du 25 juillet 1978, visant à la
-coordination des dispositions législatives, réglementaires et administratives
-concernant les activités du praticien de l’art dentaire (JO no L 233 du
-24.8.1978, p. 10), modifiée par:
-– 95/1/CE, Euratom, CECA: Décision du Conseil de l’Union européenne du 1er janvier 1995 portant adaptation des instruments relatifs à
-l’adhésion de nouveaux Etats membres à l’Union européenne (JO L 1
-du 1.1.1995, p. 1).
-– 32001 L 0019: Directive 2001/19/CE du Parlement et du Conseil du
-14 mai 2001 modifiant les directives 89/48/CE et 92/51/CE du Conseil
-concernant le système général de reconnaissance des qualifications professionnelles, et les directives 77/452/CEE, 77/453/CEE, 78/686/CEE,
-78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
-85/384/CEE, 85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil
-concernant les professions d’infirmier responsable des soins généraux,
-de praticien de l’art dentaire, de vétérinaire, de sage-femme,
-d’architecte, de pharmacien et de médecin (JO L 206 du 31.7.2001,
-p. 1).
-
-Vétérinaires
-12.
-
-378 L 1026: Directive 78/1026/CEE du Conseil, du 18 décembre 1978,
-visant à la reconnaissance mutuelle des diplômes, certificats et autres titres
-de vétérinaire et comportant des mesures destinées à faciliter l’exercice
-effectif du droit d’établissement et de libre prestation des services (JO no
-L 362 du 23.12.1978, p. 1), modifiée par:
-– 1 79 H: Acte relatif aux conditions d’adhésion et aux adaptations des
-traités – Adhésion aux Communautés européennes de la République
-hellénique (JO no L 291 du 19.11.1979, p. 92),
-89
-
-0.142.112.681
-–
-
-–
-–
-–
-
-–
-
-a)
-
-Amitié. Etablissement et séjour
-
-1 85 I: Acte relatif aux conditions d’adhésion et aux adaptations des
-traités – Adhésion aux Communautés européennes du Royaume
-d’Espagne et de la République portugaise (JO no L 302 du 15.11.1985,
-p. 160),
-389 L 0594: Directive 89/594/CEE du Conseil, du 30 octobre 1989 (JO
-no L 341 du 23.11.1989, p. 19),
-390 L 0658: Directive 90/658/CEE du Conseil, du 4 décembre 1990
-(JO no L 353 du 17.12.1990, p. 73),
-95/1/CE, Euratom, CECA: Décision du Conseil de l’Union européenne du 1er janvier 1995 portant adaptation des instruments relatifs à
-l’adhésion de nouveaux Etats membres à l’Union européenne (JO L 1
-du 1.1.1995, p. 1).
-32001 L 0019: Directive 2001/19/CE du Parlement et du Conseil du
-14 mai 2001 modifiant les directives 89/48/CE et 92/51/CE du Conseil
-concernant le système général de reconnaissance des qualifications professionnelles, et les directives 77/452/CEE, 77/453/CEE, 78/686/CEE,
-78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
-85/384/CEE, 85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil concernant les professions d’infirmier responsable des soins généraux, de
-praticien de l’art dentaire, de vétérinaire, de sage-femme, d’architecte,
-de pharmacien et de médecin (JO L 206 du 31.7.2001, p. 1).
-
-L’art. 3 est remplacé par l’Annexe sur les diplômes, certificats et autres titres
-de vétérinaire, qui est complétée comme suit:
-
-«Annexe
-Diplômes, certificats et autres titres de vétérinaire
+«
 Pays
 
-Titre du diplôme
+Titre de formation
 
-Organisme qui délivre le diplôme
+Organisme qui délivre
+le titre de formation
 
 Suisse
 
-Diplôme fédéral de
-vétérinaire
+Diplôme fédéral
+de vétérinaire
 
-Département fédéral de
+Département
+fédéral de
 l’intérieur
+Eidgenössisches
+Departement des
+Innern
+Dipartimento
+federale
+dell’interno
 
 Eidgenössisches
 Tierarztdiplom
+Diploma federale
+di veterinario
 
+Certificat qui accompagne
+le titre de formation
+
+Date de
+référence
+
+1er juin
+2002
+
+»
+m. L’annexe V, point 5.5.2, de la directive, est complétée par le texte suivant:
+«
+Pays
+
+Titre de formation
+
+Organisme qui délivre
+le titre de formation
+
+Titre professionnel
+
+Date de
+référence
+
+Suisse
+
+Sage-femme
+diplômée
+
+Ecoles qui proposent des filières de
+formation reconnues
+par l’Etat
+Schulen, die staatlich anerkannte
+Bildungsgänge
+durchführen
+Scuole che propongono dei cicli di
+formazione riconosciuti dallo Stato
+
+Sage-femme
+
+1er juin
+2002
+
+Diplomierte
+Hebamme
+Levatrice
+diplomata
+
+Hebamme
+
+Levatrice
+
+»
+89
+
+0.142.112.681
+n.
+
+Amitié. Etablissement et séjour
+
+L’annexe V, point 5.6.2, de la directive, est complétée par le texte suivant:
+
+«
+Pays
+
+Titre
+de formation
+
+Organisme qui délivre
+le titre de formation
+
+Suisse
+
+Diplôme fédéral
+de pharmacien
 Eidgenössisches
-Departement des Innern
+Apothekerdiplom
 
-Diploma federale di
-veterinario
-
+Département fédéral
+de l’intérieur
+Eidgenössisches
+Departement des
+Innern
 Dipartimento federale
 dell’interno
 
-Certificat qui
-accompagne
-le diplôme
+Diploma federale
+di farmacista
 
-...»
-13.
+Certificat qui accompagne
+le titre de formation
+
+Date de
+référence
+
+1er juin
+2002
+
+»
+o.
+
+L’annexe V, point 5.7.1, de la directive, est complétée par le texte suivant:
+
+«
+Pays
+
+Titre de formation
+
+Organisme qui délivre
+le titre de formation
+
+Suisse
+
+Diploma di
+architettura
+(Arch. Dipl. USI)
+
+Accademia di
+Architettura
+dell’Università
+della Svizzera
+Italiana
+
+1996–1997
+
+Master of Arts
+BFH/HES-SO en
+architecture,
+Master of Arts
+BFH/HES-SO
+in Architecture
+
+–
+Haute école
+spécialisée de Suisse
+occidentale (HES-SO)
+zusammen mit der
+Berner Fachhochschule (BFH)
+
+2007–2008
+
+Master of Arts BFH/
+HES-SO in Architektur, Master of Arts
+BFH/HES-SO in
+Architecture
+
+Haute école
+spécialisée de Suisse
+occidentale (HES-SO)
+zusammen mit der
+Berner Fachhochschule (BFH)
+
+2007–2008
+
+Master of Arts FHNW Fachhochschule
+in Architektur
+Nordwestschweiz
+FHNW
+Master of Arts FHZ
+in Architektur
 
 90
 
-378 L 1027: Directive 78/1027/CEE du Conseil, du 18 décembre 1978,
-visant à la coordination des dispositions législatives, réglementaires et administratives concernant les activités du vétérinaire (JO no L 362 du
-23.12.1978, p. 7) modifiée par:
+Fachhochschule Zentralschweiz (FHZ)
 
-Libre circulation des personnes – Ac. avec la CE
+Certificat qui
+accompagne le titre
+de formation
+
+Année
+académique de
+référence
 
 –
+
+2007–2008
+
 –
+
+2007–2008
 
 0.142.112.681
 
-389 L 0594: Directive 89/594/CEE du Conseil, du 30 octobre 1989 (JO
-no L 341 du 23.11.1989, p. 19).
-32001 L 0019: Directive 2001/19/CE du Parlement et du Conseil du
-14 mai 2001 modifiant les directives 89/48/CE et 92/51/CE du Conseil
-concernant le système général de reconnaissance des qualifications professionnelles, et les directives 77/452/CEE, 77/453/CEE, 78/686/CEE,
-78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
-85/384/CEE, 85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil
-concernant les professions d’infirmier responsable des soins généraux,
-de praticien de l’art dentaire, de vétérinaire, de sage-femme,
-d’architecte, de pharmacien et de médecin (JO L 206 du 31.7.2001,
-p. 1).
+Libre circulation des personnes – Ac. avec la CE
 
-Sages-femmes
-14.
+Pays
 
-380 L 0154: Directive 80/154/CEE du Conseil, du 21 janvier 1980, visant la
-reconnaissance mutuelle des diplômes, certificats et autres titres de sagefemme et comportant des mesures destinées à faciliter l’exercice effectif du
-droit d’établissement et de libre prestation des services (JO no L 33 du
-11.2.1980, p. 1), modifiées par:
-– 380 L 1273: Directive 80/1273/CEE du Conseil, du 22 décembre 1980
-(JO no L 375 du 31.12.1980, p. 74),
-– 1 85 I: Acte relatif aux conditions d’adhésion et aux adaptations des
-traités – Adhésion aux Communautés européennes du Royaume
-d’Espagne et de la République portugaise (JO no L 302 du 15.11.1985,
-p. 161),
-– 389 L 0594: Directive 89/594/CEE du Conseil, du 30 octobre 1989 (JO
-no L 341 du 23.11.1989, p. 19),
-– 390 L 0658: Directive 90/658/CEE du Conseil, du 4 décembre 1990
-(JO no L 353 du 17.12.1990, p. 73),
-– 95/1/CE, Euratom, CECA: Décision du Conseil de l’Union européenne du 1er janvier 1995 portant adaptation des instruments relatifs à
-l’adhésion de nouveaux Etats membres à l’Union européenne (JO L 1
-du 1.1.1995, p. 1).
-– 32001 L 0019: Directive 2001/19/CE du Parlement et du Conseil du
-14 mai 2001 modifiant les directives 89/48/CE et 92/51/CE du Conseil
-concernant le système général de reconnaissance des qualifications professionnelles, et les directives 77/452/CEE, 77/453/CEE, 78/686/CEE,
-78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
-85/384/CEE, 85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil
-concernant les professions d’infirmier responsable des soins généraux,
-de praticien de l’art dentaire, de vétérinaire, de sage-femme,
-d’architecte, de pharmacien et de médecin (JO L 206 du 31.7.2001,
-p. 1).
+Titre de formation
+
+Organisme qui délivre
+le titre de formation
+
+Certificat qui
+accompagne le titre
+de formation
+
+Année
+académique de
+référence
+
+Master of Arts ZFH
+in Architektur
+
+Zürcher Fachhochschule (ZFH),
+Zürcher Hochschule
+für Angewandte
+Wissenschaften
+(ZHAW),
+Departement
+Architektur,
+Gestaltung und
+Bauingenieurwesen
+
+–
+
+2007–2008
+
+Master of Science
+MSc in Architecture,
+Architecte (arch.
+dipl. EPF)
+
+Ecole Polytechnique
+Fédérale de Lausanne
+
+2007–2008
+
+Master of Science
+ETH in Architektur,
+«MSc ETH Arch»
+
+Eidgenössische Technische Hochschule Zürich
+
+2007–2008
+
+»
+p.
+
+Le texte suivant est ajouté à l’annexe VI de la directive:
+
+«
+Pays
+
+Titre de formation
+
+Année académique
+de référence
+
+Suisse
+
+1. arch. dipl. EPF,
+
+2004/2005
+
+Dipl. Arch. ETH,
+arch. dipl. PF
+2. Architecte diplômé EAUG
+
+2004/2005
+
+3.Architecte REG A
+
+2004/2005
+
+Architekt REG A
+Architetto REG A
+»
+2 a.
+
+377 L 0249: directive 77/249/CEE du Conseil du 22 mars 1977 tendant à
+faciliter l’exercice effectif de la libre prestation de services par les avocats
+(JO L 78 du 26.3.1977, p. 17),
+modifiée par:
+– 1 79 H: acte relatif aux conditions d’adhésion de la République hellénique et aux adaptations des traités (JO L 291 du 19.11.1979, p. 91),
 
 91
 
 0.142.112.681
+–
+–
+
+–
+
+–
 
 Amitié. Etablissement et séjour
 
-Aux fins du présent Accord, la directive est adaptée comme suit:
-a)
+185 I: acte relatif aux conditions d’adhésion du Royaume d’Espagne et
+de la République portugaise et aux adaptations des traités (JO L 302 du
+15.11.1985, p. 160),
+la décision 95/1/CE, Euratom, CECA, du Conseil de l’Union européenne, du 1er janvier 1995, portant adaptation des instruments relatifs à
+l’adhésion de nouveaux Etats membres à l’Union Européenne (JO L 1
+du 1.1.1995, p. 1),
+1 2003 T: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la
+République de Lettonie, de la République de Lituanie, de la République
+de Hongrie, de la République de Malte, de la République de Pologne,
+de la République de Slovénie et de la République slovaque et aux adaptations des traités qui fondent l’Union européenne (JO L 236 du
+23.9.2003, p. 33),
+la directive 2006/100/CE du Conseil du 20 novembre 2006 portant
+adaptation de certaines directives dans le domaine de la libre circulation
+des personnes, en raison de l’adhésion de la Bulgarie et de la Roumanie
+(JO L 363 du 20.12.2006, p. 141).
 
-l’art. 1 est complété par le texte suivant:
-«en Suisse:
-sage-femme
-Hebamme
-levatrice»
+b.
 
-b)
+Aux fins du présent accord, la directive 77/249/CEE est adaptée comme suit:
+1. Le texte suivant est ajouté à l’art. 1er, par. 2:
+«Suisse:
+Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech
+Avocat
+Avvocato.».
+2. L’art. 8 ne s’applique pas. Toutefois, le coordonnateur suisse désigné
+par la Suisse conformément à l’art. 56 de la directive 2005/36/CE
+informe la Commission, en mettant le Comité mixte en copie, de la
+législation adoptée sur la base de la directive 77/249/CEE.
 
-l’art. 3 est remplacé par l’Annexe sur les diplômes, certificats et autres titres
-de sage-femme, qui est complétée comme suit:
+3 a.
 
-«Annexe
-Diplômes, certificats et autres titres de sage-femme
-Pays
-
-Titre du diplôme
-
-Organisme qui délivre le diplôme
-
-Suisse
-
-Sage-femme diplômée
-
-Ecoles qui proposent des
-filières de formation
-reconnues par l’Etat
-
-Diplomierte Hebamme
-
-Schulen, die staatlich
-anerkannte Bildungsgänge
-durchführen
-
-Levatrice diplomata
-
-Scuole che propongono dei
-cicli di formazione riconosciuti dallo Stato
-
-Certificat qui
-accompagne
-le diplôme
-
-...»
-15.
+398 L 0005: directive 98/5/CE du Parlement européen et du Conseil du
+16 février 1998 visant à faciliter l’exercice permanent de la profession
+d’avocat dans un Etat membre autre que celui où la qualification a été
+acquise (JO L 77 du 14.3.1998, p. 36),
+modifiée par:
+– 1 2003 T: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la
+République de Lettonie, de la République de Lituanie, de la République
+de Hongrie, de la République de Malte, de la République de Pologne,
+de la République de Slovénie et de la République slovaque et aux
+adaptations des traités qui fondent l’Union européenne (JO L 236 du
+23.9.2003, p. 33),
+– la directive 2006/100/CE du Conseil du 20 novembre 2006 portant
+adaptation de certaines directives dans le domaine de la libre circulation
+des personnes, en raison de l’adhésion de la Bulgarie et de la Roumanie
+(JO L 363 du 20.12.2006, p. 141).
 
 92
 
-380 L 0155: Directive 80/155/CEE du Conseil, du 21 janvier 1980, visant la
-coordination des dispositions législatives, réglementaires et administratives
-concernant l’accès aux activités de sage-femme (JO no L 33 du 11.2.1980,
-p. 8), modifiée par:
-– 389 L 0594: Directive 89/594/CEE du Conseil, du 30 octobre 1989 (JO
-no L 341 du 23.11.1989, p. 19.)
-– 32001 L 0019: Directive 2001/19/CE du Parlement et du Conseil du
-14 mai 2001 modifiant les directives 89/48/CE et 92/51/CE du Conseil
-concernant le système général de reconnaissance des qualifications professionnelles, et les directives 77/452/CEE, 77/453/CEE, 78/686/CEE,
-78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
-85/384/CEE, 85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil
-concernant les professions d’infirmier responsable des soins généraux,
-de praticien de l’art dentaire, de vétérinaire, de sage-femme,
-d’architecte, de pharmacien et de médecin (JO L 206 du 31.7.2001,
-p. 1).
-
 Libre circulation des personnes – Ac. avec la CE
 
 0.142.112.681
 
-Pharmacie
-16.
+b.
 
-385 L 0432: Directive 85/432/CEE du Conseil, du 16 septembre 1985,
-visant la coordination des dispositions législatives, réglementaires et administratives concernant certaines activités du domaine de la pharmacie (JO
-no L 253 du 24.9.1985, p. 34), modifiée par:
-– 32001 L 0019: Directive 2001/19/CE du Parlement et du Conseil du
-14 mai 2001 modifiant les directives 89/48/CE et 92/51/CE du Conseil
-concernant le système général de reconnaissance des qualifications professionnelles, et les directives 77/452/CEE, 77/453/CEE, 78/686/CEE,
-78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
-85/384/CEE, 85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil
-concernant les professions d’infirmier responsable des soins généraux,
-de praticien de l’art dentaire, de vétérinaire, de sage-femme,
-d’architecte, de pharmacien et de médecin (JO L 206 du 31.7.2001,
-p. 1).
+Aux fins du présent accord, la directive 98/5/CE est adaptée comme suit:
+1. A l’art. 1, par. 2, le point a) est complété par le texte suivant:
+«Suisse:
+Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech
+Avocat
+Avvocato.».
+2. Les art. 16 et 17 ne s’appliquent pas. Toutefois, le coordonnateur
+suisse désigné par la Suisse conformément à l’art. 56 de la directive
+2005/36/CE informe la Commission, en mettant le Comité mixte en
+copie, de la législation adoptée sur la base de la directive 98/5/CE.
+3. L’art. 14 est mis en œuvre comme suit:
+La Commission communique aux Etats membres les informations relatives aux autorités compétentes désignées par la Suisse dès que cette
+dernière l’en a informée, en mettant le Comité mixte en copie.
 
-17.
+4 a.
 
-385 L 0433: Directive 85/433/CEE du Conseil, du 16 septembre 1985,
-visant à la reconnaissance mutuelle des diplômes, certificats et autres titres
-en pharmacie, et comportant des mesures destinées à faciliter l’exercice
-effectif du droit d’établissement pour certaines activités du domaine de la
-pharmacie (JO no L 253 du 24.9.1985, p. 37) modifiée par:
-– 385 L 0584: Directive 85/584/CEE du Conseil, du 20 décembre 1985
-(JO no L 372 du 31.12.1985, p. 42),
-– 390 L 0658: Directive 90/658/CEE du Conseil, du 4 décembre 1990
-(JO no L 353 du 17.12.1990, p. 73),
-– 95/1/CE, Euratom, CECA: Décision du Conseil de l’Union européenne du 1er janvier 1995 portant adaptation des instruments relatifs à
-l’adhésion de nouveaux États membres à l’Union européenne (JO L 1
-du 1.1.1995, p. 1).
-– 32001 L 0019: Directive 2001/19/CE du Parlement et du Conseil du
-14 mai 2001 modifiant les directives 89/48/CE et 92/51/CE du Conseil
-concernant le système général de reconnaissance des qualifications professionnelles, et les directives 77/452/CEE, 77/453/CEE, 78/686/CEE,
-78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
-85/384/CEE, 85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil
-concernant les professions d’infirmier responsable des soins généraux,
-de praticien de l’art dentaire, de vétérinaire, de sage-femme,
-d’architecte, de pharmacien et de médecin (JO L 206 du 31.7.2001,
-p. 1).
+374 L 0556: directive 74/556/CEE du Conseil du 4 juin 1974 relative aux
+modalités des mesures transitoires dans le domaine des activités relevant du
+commerce et de la distribution des produits toxiques et des activités comportant l’utilisation professionnelle de ces produits, y compris les activités
+d’intermédiaires (JO L 307 du 18.11.1974, p. 1).
 
-Aux fins du présent Accord, la directive est adaptée comme suit:
-l’art. 4 est remplacé par l’Annexe sur les diplômes, certificats et autres titres en
-pharmacie, qui est complétée comme suit:
+b.
 
-93
+Aux fins du présent accord, la directive 74/566/CEE est adaptée comme suit:
+1. A l’art. 4, le par. 3 est mis en œuvre comme suit:
+La Commission communique aux Etats membres les informations relatives aux autorités compétentes désignées par la Suisse dès que cette
+dernière l’en a informée, en mettant le Comité mixte en copie.
+2. L’art. 7 ne s’applique pas. Toutefois, le coordonnateur suisse désigné
+par la Suisse conformément à l’art. 56 de la directive 2005/36/CE
+informe la Commission, en mettant le Comité mixte en copie, de la
+législation adoptée sur la base de la directive 74/566/CEE.
+
+5 a.
+
+374 L 0557: directive 74/557/CEE du Conseil du 4 juin 1974 concernant la
+réalisation de la liberté d’établissement et la libre prestation des services
+pour les activités non salariées et les activités d’intermédiaires relevant
+du commerce et de la distribution des produits toxiques (JO L 307 du
+18.11.1974, p. 5),
+modifiée par:
+– la décision 95/1/CE, Euratom, CECA, du Conseil de l’Union européenne du 1er janvier 1995 portant adaptation des instruments relatifs à
+l’adhésion de nouveaux Etats membres à l’Union Européenne (JO L 1
+du 1.1.1995, p. 1),
+– 1 2003 T: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la
+République de Lettonie, de la République de Lituanie, de la République
+de Hongrie, de la République de Malte, de la République de Pologne,
+de la République de Slovénie et de la République slovaque et aux adap93
 
 0.142.112.681
 
+–
+
 Amitié. Etablissement et séjour
 
-«Annexe
-Diplômes, certificats et autres titres en pharmacie
-Pays
+tations des traités qui fondent l’Union européenne (JO L 236 du
+23.9.2003, p. 33),
+la directive 2006/101/CE du Conseil du 20 novembre 2006 portant
+adaptation des directives 73/239/CEE, 74/557/CEE et 2002/83/CE dans
+le domaine de la libre prestation de services, en raison de l’adhésion de
+la Bulgarie et de la Roumanie (JO L 363 du 20.12.2006, p. 238).
 
-Titre du diplôme
+b.
 
-Organisme qui délivre le diplôme
+Aux fins du présent accord, la directive 74/557/CEE est adaptée comme suit:
+1. en Suisse:
+Tous les produits et substances toxiques visés dans la loi sur les toxiques [compilation classifiée de la législation fédérale (RS 813.1)],
+et notamment ceux figurant dans les ordonnances y afférentes (RS 813)
+et les substances toxiques pour l’environnement (RS 814.812.31,
+814.812.32 et 814.812.33).
+2. A l’art. 7, le par. 5 est mis en œuvre comme suit:
+La Commission communique aux Etats membres les informations relatives aux autorités compétentes désignées par la Suisse dès que cette
+dernière l’en a informée, en mettant le Comité mixte en copie.
+3. L’art. 8 ne s’applique pas. Toutefois, le coordonnateur suisse désigné
+par la Suisse conformément à l’art. 56 de la directive 2005/36/CE
+informe la Commission, en mettant le Comité mixte en copie, de la
+législation adoptée sur la base de la directive 74/557/CEE.
 
-Suisse
+6 a.
 
-Diplôme de pharmacien
+386 L 0653: directive 86/653/CEE du Conseil du 18 décembre 1986 relative
+à la coordination des droits des Etats membres concernant les agents commerciaux indépendants (JO L 382 du 31.12.1986, p. 17).
 
-Département fédéral de
-l’intérieur
+b.
 
-Eidgenössisches
-Apothekerdiplom
+Aux fins du présent accord, la directive 86/653/CEE est adaptée comme suit:
+L’art. 22 ne s’applique pas. Toutefois, le coordonnateur suisse désigné par la
+Suisse conformément à l’art. 56 de la directive 2005/36/CE informe la
+Commission, en mettant le Comité mixte en copie, de la législation adoptée
+sur la base de la directive 86/653/CEE.
 
-Eidgenössisches
-Departement des Innern
-
-Diploma federale di
-farmacista
-
-Dipartimento federale
-dell’interno
-
-Certificat qui
-accompagne
-le diplôme
-
-...»
-D. Architecture
-18.
+Section B:
+Actes dont les parties prennent acte
+Les parties contractantes prennent acte de la teneur de l’acte suivant:
+7.
 
 94
 
-385 L 0384: Directive 85/384/CEE du Conseil, du 10 juin 1985, visant à la
-reconnaissance mutuelle des diplômes, certificats et autres titres du domaine
-de l’architecture et comportant des mesures destinées à faciliter l’exercice
-effectif du droit d’établissement et de libre prestation de services (JO no L
-223 du 21.8.1985, p. 15), modifiée par:
-– 385 L 0614: Directive 85/614/CEE du Conseil, du 20 décembre 1985
-(JO no L 376 du 31.12.1985, p. 1),
-– 386 L 0017: Directive 86/17/CEE du Conseil, du 27 janvier 1986 (JO
-no L 27 du 1.2.1986, p. 71),
-– 390 L 0658: Directive 90/658/CEE du Conseil, du 4 décembre 1990
-(JO no L 353 du 17.12.1990, p. 73),
-– 95/1/CE, Euratom, CECA: Décision du Conseil de l’Union européenne du 1er janvier 1995 portant adaptation des instruments relatifs à
-l’adhésion de nouveaux Etats membres à l’Union européenne (JO L 1
-du 1.1.1995, p. 1).
-– 32001 L 0019: Directive 2001/19/CE du Parlement et du Conseil du
-14 mai 2001 modifiant les directives 89/48/CE et 92/51/CE du Conseil
-concernant le système général de reconnaissance des qualifications professionnelles, et les directives 77/452/CEE, 77/453/CEE, 78/686/CEE,
-78/687/CEE, 78/1026/CEE, 78/1027/CEE, 80/154/CEE, 80/155/CEE,
-85/384/CEE, 85/432/CEE, 85/433/CEE et 93/16/CEE du Conseil
-concernant les professions d’infirmier responsable des soins généraux,
-de praticien de l’art dentaire, de vétérinaire, de sage-femme,
-d’architecte, de pharmacien et de médecin (JO L 206 du 31.7.2001,
-p. 1).
-
-Libre circulation des personnes – Ac. avec la CE
-
-a)
-
-0.142.112.681
-
-l’art. 11 est complété par le texte suivant:
-«en Suisse:
-– les diplômes délivrés par les écoles polytechniques fédérales/Eidgenössische Technische Hochschulen/Politecnici Federali: arch. dipl.
-EPF/dipl. Arch. ETH/arch. dipl. PF,
-– les diplômes délivrés par l’Ecole d’architecture de l’Université de
-Genève: architecte diplômé EAUG,
-– les certificats de la Fondation des registres suisses des ingénieurs, des
-architectes et des techniciens/Stiftung der Schweizerischen Register der
-Ingenieure, der Architekten und der Techniker/Fondazione dei Registri
-svizzeri degli ingegneri, degli architetti e dei tecnici (REG): architecte
-REG A/Architekt REG A / architetto REG A,»
-
-b)
-19.
-
-l’art. 15 n’est pas applicable.
-98/C/217: Diplômes, certificats et autres titres de formation dans le domaine
-de l’architecture, qui font l’objet d’une reconnaissance mutuelle entre Etats
-membres (mise à jour de la communication 96/C 205 du 16 juillet 1996) (JO
-no C 217 du 11.7.1998). (mise à jour par les communications 99/C/351/10
-du 4 décembre 1999, JO C 351 du 4 décembre 1999, 2001 C/333/02 du
-28 novembre 2001, JO C 333 du 28 novembre 2001, 2002/C 214/03 du
-10 septembre 2002, avec le corrigendum publié au JO C 79 du 2 avril 2003
-et 2003/C.
-A la mise a jour 2003/C/294/02 du 4 décembre 2003, JO C 294 du
-4 décembre 2003 (avec corrigendum publié au JO C 297 du 9 décembre
-2003) est insérée, aux fins du présent Accord, le suivant:
-«en Suisse:
-– les diplômes délivrés par l’Accademia di Architettura dell’Università
-della Svizzera Italiana: diploma di architettura (arch. dipl. USI).»
-
-E. Commerce et intermédiaires
-20.
-
-Les directives numéros 364 L 022, 364 L 0223, 364 L 0224, 368 L 0363,
-368 L 0364, 370 L 0522, 370 L 0523 et 375 L 0369 sont abrogées par la
-directive 1999/42/CE du Parlement européen et du Conseil du 7 juin 1999
-instituant un mécanisme de reconnaissances des diplômes pour les activités
-professionnelles couvertes par les directives de libéralisation et portant
-mesures transitoires, et complétant le système général de reconnaissance des
-diplômes (JO no L 201 du 31.7.1999 p. 77, avec le rectificatif 31999L0042R
-(01) publié au JO no L 23 du 25.1.2002, p 48).
-
-Commerce et distribution de produits toxiques
-21.
-
-374 L 0556: Directive 74/556/CEE du Conseil, du 4 juin 1974, relative aux
-modalités des mesures transitoires dans le domaine des activités relevant du
-commerce et de la distribution des produits toxiques et des activités comportant l’utilisation professionnelle de ces produits, y compris les activités
-d’intermédiaires (JO no 307 du 18.11.1974, p. 1).
-
-95
-
-0.142.112.681
-21bis.
-
-Amitié. Etablissement et séjour
-
-374 L 0557: Directive 74/557/CEE du Conseil, du 4 juin 1974, concernant
-la réalisation de la liberté d’établissement et de la libre prestation des services pour les activités non salariées et les activités intermédiaires relevant du
-commerce et de la distribution des produits toxiques (JO no L 307 du
-18.11.1974, p. 5), modifiée par:
-– 95/1/CE, Euratom, CECA: Décision du Conseil de l’Union européenne du 1er janvier 1995 portant adaptation des instruments relatifs à
-l’adhésion de nouveaux États membres à l’Union européenne (JO L 1
-du 1.1.1995, p. 1).
-Aux fins du présent Accord, la directive est adaptée comme suit:
-«en Suisse:
-Tous les substances et produits toxiques visés à l’art. 2 de la loi sur les toxiques [RO 1972 735], notamment ceux figurant dans les listes des toxiques 1,
-2 et 3, conformément à l’art. 3 de l’ordonnance sur les toxiques [RO 1983
-1387].»
-
-Agents commerciaux indépendants
-22.
-
-386 L 0653: Directive 86/653/CEE du Conseil, du 18 décembre 1986, relative à la coordination des droits des États membres concernant les agents
-commerciaux indépendants (JO L 382 du 31.12.1986, p. 17).
-
-F. Industrie et artisanat
-23.
-
-Les directives numéros 364 L 0427, 364 L 0429, 364 L 0428, 366 L 0162,
-368 L 0365, 368 L 0366 et 369 L 0082 sont abrogées par la directive
-1999/42/CE du Parlement européen et du Conseil du 7 juin 1999 instituant
-un mécanisme de reconnaissances des diplômes pour les activités professionnelles couvertes par les directives de libéralisation et portant mesures
-transitoires, et complétant le système général de reconnaissance des diplômes (JO no L 201 du 31.7.1999 p. 77, avec le rectificatif 31999L0042R (01)
-publié au JO no L 23 du 25.1.2002, p. 48).
-
-G. Activités auxiliaires des transports
-24.
-
-La directive numéro 382 L 0470 est abrogée par la directive 1999/42/CE du
-Parlement européen et du Conseil du 7 juin 1999 instituant un mécanisme de
-reconnaissances des diplômes pour les activités professionnelles couvertes
-par les directives de libéralisation et portant mesures transitoires, et complétant le système général de reconnaissance des diplômes (JO no L 201 du
-31.7.1999 p. 77, avec le rectificatif 31999L0042R (01) publié au JO no L 23
-du 25.1.2002, p. 48).
-
-H. Industrie cinématographique
-25.
-
-96
-
-Les directives numéros 363 L 0607, 365 L 0264, 368 L 0369 et 370 L 0451
-sont abrogées par la directive 1999/42/CE du Parlement européen et du
-Conseil du 7 juin 1999 instituant un mécanisme de reconnaissances des
-diplômes pour les activités professionnelles couvertes par les directives de
-libéralisation et portant mesures transitoires, et complétant le système géné-
+389 X 0601: recommandation 89/601/CEE de la Commission, du 8 novembre 1989, concernant la formation des personnels de santé en matière de
+cancer (JO L 346 du 27.11.1989, p. 1).
 
 Libre circulation des personnes – Ac. avec la CE
 
 0.142.112.681
-
-ral de reconnaissance des diplômes (JO no L 201 du 31.7.1999 p. 77, avec le
-rectificatif 31999L0042R (01) publié au JO no L 23 du 25.1.2002, p. 48).
-I. Autres secteurs
-26.
-
-Les directives numéros 367 L 0043, 368 L 0367, 368 L 0368, 375 L 0368 et
-382 L 0489 sont abrogées par la directive 1999/42/CE du Parlement européen et du Conseil du 7 juin 1999 instituant un mécanisme de reconnaissances des diplômes pour les activités professionnelles couvertes par les directives de libéralisation et portant mesures transitoires, et complétant le système
-général de reconnaissance des diplômes (JO no L 201 du 31.7.1999 p. 77,
-avec le rectificatif 31999L0042R (01) publié au JO no L 23 du 25.1.2002,
-p. 48).
-
-J. Agriculture
-27.
-
-Les directives numéros 363 L 0261, 363 L 0262, 365 L 0001, 367 L 0530,
-367 L 0531, 367 L 0532, 367 L 0654, 368 L 0192, 368 L 0415 et 371
-L 0018 sont abrogées par la directive 1999/42/CE du Parlement européen et
-du Conseil du 7 juin 1999 instituant un mécanisme de reconnaissances des
-diplômes pour les activités professionnelles couvertes par les directives de
-libéralisation et portant mesures transitoires, et complétant le système général de reconnaissance des diplômes (JO no L 201 du 31.7.1999 p. 77, avec le
-rectificatif 31999L0042R (01) publié au JO no L 23 du 25.1.2002, p. 48).
-
-K. Divers
-28.
-
-385 D 0368: Décision 85/368/CEE du Conseil, du 16 juillet 1985, concernant la correspondance des qualifications de formation professionnelle entre
-États membres des Communautés européennes (JO no L 199 du 31. 7. 1985,
-p. 56).
-
-Actes tels que modifiés par l’acte d’adhésion de la République tchèque,
-de la République d’Estonie, de la République de Chypre, de la République de
-Lettonie, de la République de Lituanie, de la République de Hongrie,
-de la République de Malte, de la République de Pologne, de la République de
-Slovénie et de la République slovaque (JO L 236 du 23.9.2003):
-A. Système général
-1.
-
-392 L 0051: Directive 92/51/CEE du Conseil, du 18 juin 1992, relative à un
-deuxième système général de reconnaissance des formations professionnelles, qui complète la directive 89/48/CEE (JO L 209 du 24.7.1992, p. 25).
-
-B. Professions juridiques
-2.
-
-377 L 0249: Directive 77/249/CEE du Conseil, du 22 mars 1977, tendant à
-faciliter l’exercice effectif de la libre prestation de services par les avocats
-(JO L 78 du 26.3.1977, p. 17).
-
-97
-
-0.142.112.681
-3.
-
-Amitié. Etablissement et séjour
-
-398 L 0005: Directive 98/5/CE du Parlement européen et du Conseil, du
-16 février 1998, visant à faciliter l’exercice permanent de la profession
-d’avocat dans un Etat membre autre que celui où la qualification a été
-acquise (JO L 77 du 14.3.1998, p. 36).
-
-C. Professions médicales
-Médecins
-4.
-
-393 L 0016: Directive 93/16/CEE du Conseil, du 5 avril 1993, visant à
-faciliter la libre circulation des médecins et la reconnaissance mutuelle de
-leurs diplômes, certificats et autres titres (JO L 165 du 7.7.1993, p. 1).
-
-Infirmiers
-5.
-
-377 L 0452: Directive 77/452/CEE du Conseil, du 27 juin 1977, visant à la
-reconnaissance mutuelle des diplômes, certificats et autres titres d’infirmier
-responsable des soins généraux et comportant des mesures destinées à faciliter l’exercice effectif du droit d’établissement et de libre prestation de services (JO L 176 du 15.7.1977, p. 1).
-
-Praticiens de l’art dentaire
-6.
-
-378 L 0686: Directive 78/686/CEE du Conseil, du 25 juillet 1978, visant la
-reconnaissance mutuelle des diplômes, certificats et autres titres du praticien
-de l’art dentaire et comportant des mesures destinées à faciliter l’exercice
-effectif du droit d’établissement et de libre prestation de services (JO L 233
-du 24.8.1978, p. 1).
-
-7.
-
-378 L 0687: Directive 78/687/CEE du Conseil, du 25 juillet 1978, visant à la
-coordination des dispositions législatives, réglementaires et administratives
-concernant les activités du praticien de l’art dentaire (JO L 233 du
-24.8.1978, p. 10).
-
-Vétérinaires
-8.
-
-378 L 1026: Directive 78/1026/CEE du Conseil, du 18 décembre 1978,
-visant à la reconnaissance mutuelle des diplômes, certificats et autres titres
-de vétérinaire et comportant des mesures destinées à faciliter l’exercice
-effectif du droit d’établissement et de libre prestation des services (JO L 362
-du 23.12.1978, p. 1).
-
-Sages-femmes
-9.
-
-380 L 0154: Directive 80/154/CEE du Conseil, du 21 janvier 1980, visant
-la reconnaissance mutuelle des diplômes, certificats et autres titres de sagefemme et comportant des mesures destinées à faciliter l’exercice effectif du
-droit d’établissement et de libre prestation des services (JO L 33 du
-11.2.1980, p. 1).
-
-Pharmacie
-10.
-
-98
-
-385 L 0433: Directive 85/433/CEE du Conseil, du 16 septembre 1985,
-visant à la reconnaissance mutuelle des diplômes, certificats et autres titres
-en pharmacie, et comportant des mesures destinées à faciliter l’exercice
-
-Libre circulation des personnes – Ac. avec la CE
-
-0.142.112.681
-
-effectif du droit d’établissement pour certaines activités du domaine de la
-pharmacie (JO L 253 du 24.9.1985, p. 37).
-D. Architecture
-11.
-
-385 L 0384: Directive 85/384/CEE du Conseil, du 10 juin 1985, visant à la
-reconnaissance mutuelle des diplômes, certificats et autres titres du domaine
-de l’architecture et comportant des mesures destinées à faciliter l’exercice
-effectif du droit d’établissement et de libre prestation de services (JO L 223
-du 21.8.1985, p. 15).
-
-E. Commerce et distribution de produits toxiques
-12.
-
-374 L 0557: Directive 74/557/CEE du Conseil, du 4 juin 1974, concernant
-la réalisation de la liberté d’établissement et la libre prestation des services
-pour les activités non salariées et les activités d’intermédiaires relevant
-du commerce et de la distribution des produits toxiques (JO L 307 du
-18.11.1974, p. 5).
-
-Déclaration de la Suisse concernant la reconnaissance des diplômes
-de sage-femme et d’infirmier responsable des soins généraux
-La Suisse se réserve le droit de reconnaître les titulaires de diplômes de sage-femme
-et d’infirmier responsable des soins généraux relevant des art. 4ter et 4quater de la
-directive 77/452/CEE et des art. 5bis et 5ter de la directive 80/154/CEE sur les droits
-acquis uniquement après vérification de la conformité de leurs qualifications avec
-les directives 77/453/CEE et 80/155/CEE. A cette fin, la Suisse peut exiger le passage d’un test d’aptitude ou une période d’essai.
-
-Déclaration de la Suisse sur les mesures autonomes à la date
-de la signature
-La Suisse donne provisoirement accès à son marché de l’emploi aux citoyens des
-nouveaux Etats membres, sur la base de sa législation, avant l’entrée en vigueur des
-dispositions transitoires prévues au protocole. A cette fin, la Suisse ouvrira des
-contingents spécifiques pour des permis de travail de courte durée, ainsi que de longue durée, au sens de l’art. 10, par. 1, de l’accord, en faveur de citoyens des nouveaux Etats membres, à compter de la date de signature du protocole. Ces contingents sont de 700 permis de longue durée et de 2 500 permis de courte durée par an.
-De plus, 5000 travailleurs de courte durée par an sont admis pour un séjour inférieur
-à quatre mois.
-
-99
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
-
-Déclaration de la Pologne concernant la reconnaissance des diplômes
-de sage-femme et d’infirmier responsable des soins généraux
-La Pologne a pris note de la déclaration de la Suisse concernant la reconnaissance
-des diplômes d’infirmier responsable des soins généraux et de sage-femme mais
-attend résolument de la Suisse qu’elle adhère pleinement à l’art. 4bis de la directive
-77/452/CEE et à l’art. 5bis de la directive 80/154/CEE, conformément à la formulation du jour de la prise d’effet du protocole à l’accord entre la Communauté européenne et ses Etats membres, d’une part, et la Confédération suisse, d’autre part, sur
-la libre circulation des personnes, à la suite de l’élargissement de l’Union européenne.
-
-Section B
-Actes dont les Parties contractantes prennent acte
-Les Parties contractantes prennent acte de la teneur des actes suivants:
-D’une manière générale
-29.
-
-374 Y 0820(01): Résolution du Conseil, du 6 juin 1974, concernant la reconnaissance mutuelle des diplômes, certificats et autres titres (JO no C 98 du
-20.8.1974, p. 1).
-
-Système général
-30.
-
-389 L 0048: Déclaration du Conseil et de la Commission relative à la directive 89/48/CEE du Conseil, du 21 décembre 1988, relative à un système
-général de reconnaissance des diplômes d’enseignement supérieur qui sanctionnent des formations professionnelles d’une durée minimale de trois ans
-(JO no L 19 du 24.1.1989, p. 23).
-
-Médecins
-31.
-
-375 X 0366: Recommandation 73/366/CEE du Conseil, du 16 juin 1975,
-concernant les ressortissants du Grand-Duché de Luxembourg porteurs d’un
-diplôme de médecin délivré dans un pays tiers (JO no L 167 du 30.6.1975,
-p. 20).
-
-32.
-
-375 X 0367: Recommandation 73/367/CEE du Conseil, du 16 juin 1975,
-relative à la formation clinique du médecin (JO no L 167 du 30.6.1975,
-p. 21).
-
-33.
-
-375 Y 0701(01): Déclarations du Conseil faites à l’occasion de l’adoption
-des textes concernant la liberté d’établissement et la libre prestation de services des médecins dans la Communauté (JO no C 146 du 1.7.1975, p. 1).
-
-34.
-
-386 X 0458: Recommandation 86/458/CEE du Conseil, du 15 septembre
-1986, concernant les ressortissants du Grand-Duché de Luxembourg porteurs d’un diplôme de médecin généraliste délivré dans un Etat tiers (JO no L
-267 du 19.9.1986, p. 30).
-
-100
-
-Libre circulation des personnes – Ac. avec la CE
-
-35.
-
-0.142.112.681
-
-389 X 0601: Recommandation 89/601/CEE de la Commission, du 8 novembre 1989, concernant la formation des personnels de santé en matière de
-cancer (JO no L 346 du 27.11.1989, p. 1).
-
-Praticiens de l’art dentaire
-36.
-
-378 Y 0824(01): Déclaration du Conseil relative à la directive visant à la
-coordination des dispositions législatives, réglementaires et administratives
-concernant les activités de praticien de l’art dentaire (JO no C 202 du
-24.8.1978, p. 1).
-
-Médecine vétérinaire
-37.
-
-378 X 1029: Recommandation 78/1029/CEE du Conseil, du 18 décembre
-1978, concernant les ressortissants du Grand-Duché de Luxembourg porteurs d’un diplôme de vétérinaire délivré dans un Etat tiers (JO no L 362 du
-23.12.1978, p. 12).
-
-38.
-
-378 Y 1223(01): Déclarations du Conseil relatives à la directive visant à la
-reconnaissance mutuelle des diplômes, certificats et autres titres de vétérinaire et comportant des mesures destinées à faciliter l’exercice effectif du
-droit d’établissement et de la libre prestation de services (JO no C 308 du
-23.12.1978, p. 1).
-
-Pharmacie
-39.
-
-385 X 0435: Recommandation 85/435/CEE du Conseil, du 16 septembre
-1985, concernant les ressortissants du Grand-Duché de Luxembourg porteurs d’un diplôme de pharmacien délivré dans un Etat tiers (JO no L 253 du
-24.9.1985, p. 45).
-
-Architecture
-40.
-
-385 X 0386: Recommandation 85/386/CEE du Conseil, du 10 juin 1985,
-concernant les porteurs d’un diplôme du domaine de l’architecture délivré
-dans un pays tiers (JO no L 223 du 21.8.1985, p. 28).
 
 Protocole sur les résidences secondaires au Danemark
 Les Parties contractantes conviennent que le Protocole no 1 du Traité instituant la
@@ -5678,7 +5433,7 @@ Les Parties contractantes conviennent que le Protocole no 2 de l’Acte d’Adh�
 Finlande à l’Union Européenne concernant les îles Åland s’applique également à cet
 accord.
 
-101
+95
 
 0.142.112.681
 
@@ -5710,11 +5465,11 @@ Déclaration de la Suisse sur la politique de migration et d’asile,
 Déclaration de la Suisse sur la reconnaissance des diplômes d’architecte,
 Déclaration de la CE et de ses Etats membres concernant les art. 1 et 17 de
 l’annexe I,
-Déclaration relative à la participation de la Suisse aux comités.
+Déclaration relative à la participation de la Suisse aux Comités.
 Fait à Luxembourg, le vingt et un juin de l’an mil neuf cent quatre-vingt-dix-neuf.
 (Suivent les signatures)
 
-102
+96
 
 Libre circulation des personnes – Ac. avec la CE
 
@@ -5754,7 +5509,7 @@ matière de demandes d’asile et propose l’engagement de négociations pour l
 
 RS 0.632.401.2
 
-103
+97
 
 0.142.112.681
 
@@ -5777,13 +5532,13 @@ l’annexe I de l’accord ne préjugent pas l’acquis communautaire concernant
 conditions de détachement des travailleurs ressortissants d’un pays tiers dans le
 cadre d’une prestation de services transfrontalière.
 
-Déclaration relative à la participation de la Suisse aux comités
+Déclaration relative à la participation de la Suisse aux Comités
 Le Conseil convient que les représentants de la Suisse participent en qualité
-d’observateurs et pour les points qui les concernent aux réunions des comités et
+d’observateurs et pour les points qui les concernent aux réunions des Comités et
 groupe d’experts suivants:
 –
 
-Comités de programmes pour la recherche; y compris comité de recherche
+Comités de programmes pour la recherche; y compris Comité de recherche
 scientifique et technique (CREST)
 
 –
@@ -5800,15 +5555,15 @@ d’enseignement supérieur
 Comités consultatifs sur les routes aériennes et pour l’application des règles
 de la concurrence dans le domaine des transports aériens.
 
-Ces comités se réunissent sans la présence des représentants de la Suisse lors des
+Ces Comités se réunissent sans la présence des représentants de la Suisse lors des
 votes.
-En ce qui concerne les autres comités traitant des domaines couverts par les présents
+En ce qui concerne les autres Comités traitant des domaines couverts par les présents
 accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit
 l’applique par équivalence, la Commission consultera les experts de la Suisse selon
 la formule de l’art. 100 de l’accord EEE89.
 89
 
-104
+98
 
 FF 1992 IV 655
 
@@ -5832,10 +5587,10 @@ durée, au sens de l’art. 10, par. 1, de l’accord, en faveur de citoyens des
 Etats membres, à compter de la date de signature du présent protocole. Ces contingents sont de 282 permis de longue durée et de 1006 permis de courte durée par an.
 En outre, 2011 travailleurs de courte durée sont admis, par an, pour un séjour inférieur à quatre mois.
 
-105
+99
 
 0.142.112.681
 
-106
+100
 
 Amitié. Etablissement et séjour
