@@ -4,8 +4,8 @@ sr: "413.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/210"
 title: "Verordnung vom 7. Dezember 1998 über die schweizerische Maturitätsprüfung"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/210/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-210-20070101-de-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/210/20111101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-210-20111101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 413.12
 
-vom 7. Dezember 1998 (Stand am 5. Dezember 2006)
+vom 7. Dezember 1998 (Stand am 1. November 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 39 Absatz 2 des ETH-Gesetzes vom 4. Oktober 19911,
@@ -48,30 +48,28 @@ Zuständigkeiten
 1 Die Durchführung der Prüfung obliegt der Schweizerischen Maturitätskommission
 
 (Kommission).
-2 Das
 
-Staatssekretariat für Bildung und Forschung (Staatssekretariat)5 führt das
-Prüfungssekretariat und ist für die administrative Leitung der Maturitätsprüfung
-zuständig.
 AS 1999 1414
 1
 SR 414.110
 2
-SR 811.11
+[BS 4 291; AS 2000 1891 Ziff. III 1, 2002 701 Ziff. I 3, 2006 2197 Anhang Ziff. 88.
+AS 2007 4031 Art. 61]. Siehe heute: das BG vom 23. Juni 2006 über die universitären
+Medizinalberufe (SR 811.11).
 3
 BBl 1995 II 318
 4
 SR 413.11
-5
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
-wurde im ganzen Text vorgenommen.
 
 1
 
 413.12
 
 Mittelschule
+
+2 Das Staatssekretariat für Bildung und Forschung (Staatssekretariat)5 führt das
+Prüfungssekretariat und ist für die administrative Leitung der Maturitätsprüfung
+zuständig.
 
 2. Kapitel: Besondere Prüfungsbestimmungen
 1. Abschnitt: Prüfungssessionen, Anmeldung und Zulassung
@@ -116,7 +114,7 @@ die Maturaarbeit nach Artikel 15;
 
 g.
 
-...7
+…7
 
 2 Für die Angaben nach Absatz 1 Buchstaben a, b, d und e sind die Formulare des
 
@@ -128,7 +126,28 @@ Zulassung
 Ergibt die Prüfung der Anmeldeunterlagen, dass die Zulassungsbedingungen erfüllt
 sind, so teilt das Staatssekretariat dies dem Kandidaten oder der Kandidatin unter
 gleichzeitiger Angabe von Ort und Zeit der Prüfung sowie der Frist für die Bezahlung der Anmelde- und der Prüfungsgebühr und der Frist für einen allfälligen Prüfungsrückzug schriftlich mit.
+
+5
+
+6
+7
+8
+
+2
+
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst. Die Anpassung
+wurde im ganzen Text vorgenommen.
+SR 413.11
+Aufgehoben durch Ziff. I der V vom 13. Febr. 2002 (AS 2002 363).
+Fassung gemäss Ziff. I der V vom 13. Febr. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 363).
+
+Schweizerische Maturitätsprüfung
+
 Art. 6
+
+413.12
 
 Hinderungsgrund
 
@@ -137,30 +156,12 @@ im Jahr dieser Prüfung mindestens 18 Jahre alt wird. Liegen besondere Gründe v
 (etwa Zuzug aus dem Ausland mit weiter fortgeschrittener Schulbildung), so können
 mit Bewilligung des Staatssekretariats jüngere Kandidaten und Kandidatinnen
 zugelassen werden.
+Art. 79
 
-6
-7
-8
+Anmelde- und Prüfungsgebühren
 
-2
-
-SR 413.11
-Aufgehoben durch Ziff. I der V vom 13. Febr. 2002 (AS 2002 363).
-Fassung gemäss Ziff. I der V vom 13. Febr. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 363).
-
-Schweizerische Maturitätsprüfung
-
-Art. 7
-
-413.12
-
-Anmelde- und Prüfungsgebühr
-
-1 Die Anmelde- und Prüfungsgebühr richtet sich nach der Verordnung vom 4. Feb-
-
-ruar 19709 über Gebühren und Entschädigungen für die schweizerische Maturitätsprüfung.
-2 ...10
+Die Anmeldegebühr und die Prüfungsgebühren richten sich nach der Verordnung
+vom 3. November 201010 über Gebühren und Entschädigungen für die schweizerische Maturitätsprüfung und die Ergänzungsprüfungen.
 
 2. Abschnitt: Prüfung und Maturitätszeugnis
 Art. 8
@@ -172,21 +173,23 @@ Prüfungszweck
 reife erlangt haben.
 2 Hochschulreife im Sinne von Absatz 1 setzt voraus:
 
+9
+
+10
+
 a.
 
 den sicheren Besitz der für die Sekundarstufe II grundlegenden Kenntnisse;
 
 b.
 
-die Beherrschung einer Landessprache und grundlegende Kenntnisse in
-anderen nationalen und fremden Sprachen; die Fähigkeit, sich klar, treffend
+die Beherrschung einer Landessprache und grundlegende Kenntnisse in anderen nationalen und fremden Sprachen; die Fähigkeit, sich klar, treffend
 und einfühlsam zu äussern sowie den Reichtum und die Besonderheit der
 mit einer Sprache verbundenen Kultur zu erkennen;
 
 c.
 
-geistige Offenheit, ein unabhängiges Urteil, eine entwickelte Intelligenz
-sowie Sensibilität in ethischen und musischen Belangen;
+geistige Offenheit, ein unabhängiges Urteil, eine entwickelte Intelligenz sowie Sensibilität in ethischen und musischen Belangen;
 
 d.
 
@@ -202,7 +205,16 @@ f.
 
 Dialogfähigkeit sowie eine offene und kritische Haltung gegenüber Kommunikation und Information.
 
+Fassung gemäss Art. 11 Abs. 2 Ziff. 1 der V vom 3. Nov. 2010 über Gebühren und Entschädigungen für die schweizerische Maturitätsprüfung und die Ergänzungsprüfungen, in
+Kraft seit 1. Nov. 2011 (AS 2010 5787).
+SR 172.044.13
+
+3
+
+413.12
 Art. 9
+
+Mittelschule
 
 Prüfungsziele und -inhalte
 
@@ -218,19 +230,6 @@ Richtlinien
 1 Die Kommission erlässt in Ergänzung zu dieser Verordnung Richtlinien für die
 
 Prüfungen in der deutschen, französischen und italienischen Schweiz. Diese enthalten:
-
-9
-10
-
-SR 413.121
-Aufgehoben durch Ziff. I der V vom 13. Febr. 2002 (AS 2002 363).
-
-3
-
-413.12
-
-Mittelschule
-
 a.
 
 Einzelheiten über die Zulassungsbedingungen und die Einschreibetermine;
@@ -268,10 +267,8 @@ oder Sessionspräsidentin).
 2 Der Sessionspräsident oder die Sessionspräsidentin vertritt die Kommission im
 
 Prüfungsverfahren und trifft alle für die Durchführung der Prüfung notwendigen
-Anordnungen, soweit sie nicht andern Organen vorbehalten sind. Er oder sie
-bezeichnet die Experten und Expertinnen, die Examinatoren und Examinatorinnen
-sowie die Redaktoren und Redaktorinnen der schriftlichen Prüfungsaufgaben. Er
-oder sie sorgt für ein einheitliches Vorgehen bei der Bewertung der Prüfungsleistungen.
+Anordnungen, soweit sie nicht andern Organen vorbehalten sind. Er oder sie bezeichnet die Experten und Expertinnen, die Examinatoren und Examinatorinnen sowie die Redaktoren und Redaktorinnen der schriftlichen Prüfungsaufgaben. Er oder
+sie sorgt für ein einheitliches Vorgehen bei der Bewertung der Prüfungsleistungen.
 3 Die Sessionspräsidenten und -präsidentinnen treffen sich periodisch untereinander
 
 und mit den durch die Prüfung betroffenen Kreisen. Sie sorgen mit Hilfe der Fachverantwortlichen für die Harmonisierung der Aufgabenstellungen und Prüfungsanforderungen. Sie schlagen der Kommission Änderungen und Anpassungen der
@@ -285,6 +282,13 @@ und Expertinnen
 
 arbeiten. Sie bereiten die mündlichen Prüfungen vor, führen sie durch und bewerten
 die erbrachten Leistungen.
+
+4
+
+Schweizerische Maturitätsprüfung
+
+413.12
+
 2 Die Experten und Expertinnen nehmen an den mündlichen Prüfungen in den ver-
 
 schiedenen Fächern teil und nehmen Einsicht in die schriftlichen Arbeiten. Anhand
@@ -295,14 +299,7 @@ Art. 13
 Zutritt zur Prüfung
 
 Aussenstehenden ist der Zutritt zu den Prüfungen mit Bewilligung der Prüfungsleitung gestattet.
-
-4
-
-Schweizerische Maturitätsprüfung
-
 Art. 14
-
-413.12
 
 Prüfungsfächer, Maturitätsprofil
 
@@ -388,6 +385,14 @@ b.
 
 Chemie;
 
+SR 413.11
+
+5
+
+413.12
+
+Mittelschule
+
 c.
 
 Biologie;
@@ -415,13 +420,6 @@ Wirtschaft und Recht;
 i.
 
 Pädagogik/Psychologie;
-SR 413.11
-
-5
-
-413.12
-
-Mittelschule
 
 j.
 
@@ -472,7 +470,19 @@ Rätoromanisch zusammen mit der Prüfungssprache als Erstsprache geprüft wird.
 2 Beide Fächer werden schriftlich und mündlich geprüft und zu gleichen Teilen zur
 
 Ermittlung der Note des Fachs «Erstsprache» herangezogen.
+
+12
+
+6
+
+Fassung des dritten Satzes gemäss Ziff. I der V vom 8. März 1999, in Kraft
+seit 1. Jan. 2003 (AS 1999 1424).
+
+Schweizerische Maturitätsprüfung
+
 Art. 1713
+
+413.12
 
 Zweisprachige Matur
 
@@ -484,24 +494,10 @@ Sprache ablegen.
 
 a.
 
-12
-13
-
-6
-
 aus dem Kanon der Grundlagenfächer: Geschichte, Geografie, Einführung in
 Wirtschaft und Recht, Biologie, Chemie, Physik;
 
-Fassung des dritten Satzes gemäss Ziff. I der V vom 8. März 1999, in Kraft
-seit 1. Jan. 2003 (AS 1999 1424).
-Fassung gemäss Ziff. I der V vom 13. Febr. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 363).
-
-Schweizerische Maturitätsprüfung
-
 b.
-
-413.12
 
 aus dem Kanon der Ergänzungsfächer: Geschichte, Geografie, Wirtschaft
 und Recht, Biologie, Chemie, Physik, Philosophie, Pädagogik/Psychologie.
@@ -549,6 +545,18 @@ Dauer, Verfahren, Bewertung, Hilfsmittel
 
 Die Dauer der schriftlichen und mündlichen Prüfung, das Prüfungsverfahren, die
 Bewertungskriterien, die erlaubten Hilfsmittel sowie die zur Wahl stehenden literarischen Werke werden in den Richtlinien festgehalten.
+
+13
+
+Fassung gemäss Ziff. I der V vom 13. Febr. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 363).
+
+7
+
+413.12
+
+Mittelschule
+
 Art. 20
 
 Gesamt- und Teilprüfungen
@@ -559,13 +567,6 @@ in einer einzigen Prüfungssession ablegen (Gesamtprüfung) oder sie auf zwei Se
 2 Bei einer Aufteilung der Prüfung auf zwei Sessionen ist mit der ersten Teilprüfung
 
 zu beginnen.
-
-7
-
-413.12
-
-Mittelschule
-
 3 Die erste Teilprüfung umfasst die Grundlagenfächer:
 
 a.
@@ -622,16 +623,26 @@ Musik und im Ergänzungsfach zählen doppelt. Die Noten im Fach Erstsprache, im
 Bereich Naturwissenschaften, im Bereich Geistes- und Sozialwissenschaften, im
 Schwerpunktfach sowie im Grundlagenfach, das auf erweitertem Niveau gewählt
 wurde, zählen dreifach.
-Art. 22
-
-Bestehensnormen
-
-1 Die Prüfung ist bestanden, wenn der Kandidat oder die Kandidatin:
 
 14
 15
 
 8
+
+Eingefügt durch Ziff. I der V vom 13. Febr. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 363).
+Eingefügt durch Ziff. I der V vom 13. Febr. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 363).
+
+Schweizerische Maturitätsprüfung
+
+Art. 22
+
+413.12
+
+Bestehensnormen
+
+1 Die Prüfung ist bestanden, wenn der Kandidat oder die Kandidatin:
 
 a.
 
@@ -641,15 +652,6 @@ b.
 
 zwischen 92 und 114.5 Punkten erreicht, in höchstens drei Fächern ungenügend ist und die Summe der Punkte aus allen Notenabweichungen von 4
 nach unten höchstens 7 Punkte beträgt.
-
-Eingefügt durch Ziff. I der V vom 13. Febr. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 363).
-Eingefügt durch Ziff. I der V vom 13. Febr. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 363).
-
-Schweizerische Maturitätsprüfung
-
-413.12
 
 2 Die Prüfung ist nicht bestanden, wenn der Kandidat oder die Kandidatin:
 
@@ -676,8 +678,7 @@ Sanktionen
 
 1 Das Mitbringen und die Benützung unerlaubter Hilfsmittel sowie andere Unred-
 
-lichkeiten haben die sofortige Zurückweisung von der Prüfung zur Folge. Die
-Zurückweisung wird dem Kandidaten oder der Kandidatin durch den Sessionspräsidenten oder die Sessionspräsidentin eröffnet. In diesem Falle gilt die Prüfung als
+lichkeiten haben die sofortige Zurückweisung von der Prüfung zur Folge. Die Zurückweisung wird dem Kandidaten oder der Kandidatin durch den Sessionspräsidenten oder die Sessionspräsidentin eröffnet. In diesem Falle gilt die Prüfung als
 nicht bestanden.
 2 In besonders schweren Fällen kann die Kommission den Ausschluss der fehlbaren
 
@@ -711,6 +712,12 @@ a.
 den Namen, Vornamen, Heimatort (für Ausländerinnen und Ausländer das
 Herkunftsland) und das Geburtsdatum der Inhaberin oder des Inhabers;
 
+9
+
+413.12
+
+Mittelschule
+
 b.
 
 Datum und Ort der Prüfungssession;
@@ -726,12 +733,6 @@ das Thema und die Bewertung der Maturaarbeit;
 e.
 
 gegebenenfalls den Vermerk «Zweisprachige Matur» mit Angabe der zweiten Sprache;
-
-9
-
-413.12
-
-Mittelschule
 
 f.
 
@@ -807,10 +808,8 @@ nach altem Recht abschliessen. Dabei gilt:
 a.
 
 die schriftlichen Prüfungen der Maturitätstypen A, B, D und E in der zweiten
-und dritten Landessprache, in Englisch, Russisch und Spanisch sowie in
-Mathematik werden nach den Zielen, Inhalten und Verfahren durchgeführt
-und bewertet, wie sie in den Richtlinien für das normale Niveau festgelegt
-sind;
+und dritten Landessprache, in Englisch, Russisch und Spanisch sowie in Mathematik werden nach den Zielen, Inhalten und Verfahren durchgeführt und
+bewertet, wie sie in den Richtlinien für das normale Niveau festgelegt sind;
 
 b.
 

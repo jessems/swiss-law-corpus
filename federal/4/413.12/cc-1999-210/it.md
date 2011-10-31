@@ -4,8 +4,8 @@ sr: "413.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/210"
 title: "Ordinanza del 7 dicembre 1998 sull'esame svizzero di maturità"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/210/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-210-20070101-it-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/210/20111101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-210-20111101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sull’esame svizzero di maturità
 
 413.12
 
-del 7 dicembre 1998 (Stato 5 dicembre 2006)
+del 7 dicembre 1998 (Stato 1° novembre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 39 capoverso 2 della legge federale del 4 ottobre 19911
@@ -54,15 +54,16 @@ RU 1999 1414
 1
 RS 414.110
 2
-RS 811.11
+[CS 4 295; RU 2000 1891 n. III 1, 2002 701 n. I 3, 2006 2197 all. n. 88. RU 2007 4031
+art. 61]. Vedi ora la L del 23 giu. 2006 sulle professioni mediche (RS 811.11).
 3
 FF 1995 II 242
 4
 RS 413.11
 5
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta
-modificazione è stato tenuto conto in tutto il presente testo.
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è tenuto
+conto in tutto il presente testo.
 
 1
 
@@ -140,23 +141,20 @@ giovane può essere ammesso con l’autorizzazione della Segreteria di Stato.
 
 2
 
-[RU 1974 196, 1982 2274, 1986 949, 1990 691]. Ora: l’O del 7 dic. 1998 sull’esame
-svizzero di maturità (RS 413.12).
+RS 413.11
 Abrogata dal n. I dell’O del 13 feb. 2002 (RU 2002 363).
 Nuovo testo giusta il n. I dell’O del 13 feb. 2002, in vigore dal 1° gen. 2003 (RU 2002 363).
 
 Esame svizzero di maturità
 
-Art. 7
+Art. 79
 
 413.12
 
-Tassa d’iscrizione e d’esame
+Tasse d’iscrizione e d’esame
 
-1 Le tasse d’iscrizione e d’esame sono regolate dall’ordinanza del 4 febbraio 19709
-
-sulle tasse e indennità per gli esami federali di maturità.
-2 ...10
+Le tasse d’iscrizione e d’esame sono regolate dall’ordinanza del 3 novembre 201010
+sulle tasse e le indennità per l’esame svizzero di maturità e gli esami complementari.
 
 Sezione 2: Esame e attestato di maturità
 Art. 8
@@ -217,6 +215,7 @@ Direttive
 esami nella Svizzera tedesca, francese e italiana. Esse contengono:
 
 9
+
 10
 
 a.
@@ -230,8 +229,10 @@ gli obiettivi e i programmi delle singole materie;
 c.
 
 le procedure d’esame e i criteri di valutazione;
-RS 413.121
-Abrogato dal n. I dell’O del 13 feb. 2002 (RU 2002 363).
+Nuovo testo giusta l'art. 11 cpv. 2 n. 1 dell'O del 3 nov. 2010 sulle tasse e le indennità
+per l’esame svizzero di maturità e gli esami complementari, in vigore dal 1° nov. 2011
+(RU 2010 5787).
+RS 172.044.13
 
 3
 
