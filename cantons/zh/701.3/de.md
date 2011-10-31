@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "701.3"
 title: "Verordnung über Staatsbeiträge für den Natur- und Heimatschutz und für kommunale Erholungsgebiete"
 lang: "de"
-version: "2006-05-15"
-source: "https://www.lexfind.ch/tolv/121436/de"
+version: "2011-11-01"
+source: "https://www.lexfind.ch/tolv/121440/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21952"
 format: "pdf"
 ---
@@ -18,17 +18,16 @@ Verordnung
 und für kommunale Erholungsgebiete
 (vom 15. Januar 1992)1
 Der Regierungsrat beschliesst:
-§ 1. Der Staat gewährt den Gemeinden aus dem Fonds zur Finan- Beitragszierung von Massnahmen für den Natur- und Heimatschutz und für berechtigung
-A. Gemeinden
-Erholungsgebiete Staatsbeiträge an die Kosten von Massnahmen
+§ 1. Der Kanton7 gewährt den Gemeinden aus dem Fonds zur BeitragsFinanzierung von Massnahmen für den Natur- und Heimatschutz und berechtigung
+für Erholungsgebiete Staatsbeiträge an die Kosten von Massnahmen A. Gemeinden
 a. zum Schutz von Ortsbildern von kantonaler und regionaler Bedeutung,
 b. im Interesse von Objekten des Natur- und Heimatschutzes von
 kommunaler Bedeutung,
 c. zur Sicherung von kommunalen Erholungsgebieten.
-§ 2. Der Staat übernimmt die Kosten der Pflege und des Unter- B. Private
+§ 2. Der Kanton7 übernimmt die Kosten der Pflege und des Unter- B. Private
 halts von Schutzobjekten von kantonaler oder regionaler Bedeutung,
 wenn sich die Eigentümer im Sinne von § 207 Abs. 2 PBG2 mit öffentlichrechtlichem Vertrag verpflichten, eine die allgemeine Unterhaltspflicht übersteigende Betreuung selbst vorzunehmen.
-§ 3. Aus dem Denkmalpflegekredit kann der Staat zusätzlich Subventionen
+§ 3. Aus dem Denkmalpflegefonds7 kann der Kanton7 zusätzlich Subventionen
 Subventionen gewähren.
 § 4. 1 Beitragsberechtigt sind Massnahmen, die dem Schutzzweck Beitragsangemessen sind und fachgemäss ausgeführt werden. Bei Erholungs- berechtigte
 gebieten werden Beiträge nur an die 30 m2/Einwohner übersteigenden, Massnahmen
@@ -39,11 +38,11 @@ Schutzzweckes erforderlichen Bedingungen und Auflagen geknüpft. und Auflagen
 2 Sind Vorkehrungen an Schutzobjekten durch Beiträge unterstützt
 worden, dürfen sie nur mit Zustimmung der Baudirektion aufgehoben
 oder verändert werden. Schutzmassnahmen werden als Anmerkung
-im Grundbuch oder als Personaldienstbarkeit zu Gunsten des Kantons
+im Grundbuch oder als Personaldienstbarkeit zugunsten des Kantons
 gesichert.6
 3 . . .5
 
-1. 10. 06 - 54
+1. 1. 12 - 75
 
 1
 
@@ -54,8 +53,8 @@ I. Allgemein
 
 Verordnung über Staatsbeiträge für den Natur- und Heimatschutz
 
-§ 6. Staatsbeiträge an die Gemeinden gemäss § 1 werden wie
-folgt bemessen:
+§ 6. Staatsbeiträge an die Gemeinden gemäss § 1 werden wie folgt
+bemessen:
 a. Kostenanteile an überkommunale Ortsbilder
 Finanzkraftindex
 
@@ -103,18 +102,19 @@ II. Subventionen
 werden nach der Bedeutung des Objektes wie folgt bemessen:
 – bei kantonaler Bedeutung: 30%
 – bei regionaler Bedeutung: 20%
-2 In besonderen Fällen, namentlich bei hohen Aufwendungen,
-kann eine zusätzliche Subvention bis zu 20% gewährt werden; ausnahmsweise, namentlich in Härtefällen, können die beitragsberechtigten Kosten bis zu ihrer vollen Höhe übernommen werden.
-3 An Schutzobjekte von kommunaler Bedeutung werden keine Subventionen gewährt. Ausnahmsweise können an kommunale Schutzobjekte mit erhöhter Schutzwürdigkeit Subventionen bis höchstens
-20% gewährt werden, wenn die denkmalpflegerisch bedingten Aufwendungen den Eigentümer unverhältnismässig belasten oder die Gemeinde
+2 In besonderen Fällen, namentlich bei hohen Aufwendungen, kann
+eine zusätzliche Subvention bis zu 20% gewährt werden; ausnahmsweise, namentlich in Härtefällen, können die beitragsberechtigten Kosten bis zu ihrer vollen Höhe übernommen werden.
+3 An Schutzobjekte von kommunaler Bedeutung werden keine
+Subventionen gewährt. Ausnahmsweise können an kommunale Schutzobjekte mit erhöhter Schutzwürdigkeit Subventionen bis höchstens 20%
+gewährt werden, wenn die denkmalpflegerisch bedingten Aufwendungen den Eigentümer unverhältnismässig belasten oder die Gemeinde
 finanziell nicht in der Lage ist, eine Subvention zu leisten.
 
 C. Andere
 Empfänger
 
 § 11. Körperschaften, Stiftungen und selbstständigen Anstalten
-des öffentlichen und privaten Rechts, denen aus der Selbstbindung gemäss § 204 PBG2 erhebliche Kosten erwachsen, können Subventionen
-bis zu 50% gewährt werden.
+des öffentlichen und privaten Rechts, denen aus der Selbstbindung
+gemäss § 204 PBG2 erhebliche Kosten erwachsen, können Subventionen bis zu 50% gewährt werden.
 2
 
 Verordnung über Staatsbeiträge für den Natur- und Heimatschutz
@@ -143,8 +143,10 @@ LS 700.1.
 2005.
 6 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 318; ABl 2006, 1062). In Kraft
 seit 15. Mai 2006.
+7 Fassung gemäss RRB vom 24. August 2011 (OS 66, 601; ABl 2011, 2320). In
+Kraft seit 1. November 2011.
 2
 
-1. 10. 06 - 54
+1. 1. 12 - 75
 
 3
