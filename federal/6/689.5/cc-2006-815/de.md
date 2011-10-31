@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/815"
 title: "Verordnung vom 22. November 2006 über die Gebühren der Eidgenössischen Alkoholverwaltung (Gebührenverordnung EAV, GebV-EAV)"
 short: "GebV-EAV"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/815/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-815-20070101-de-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/815/20111101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-815-20111101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Gebühren der Eidgenössischen Alkoholverwaltung
 (Gebührenverordnung EAV, GebV-EAV)
-vom 22. November 2006 (Stand am 19. Dezember 2006)
+vom 22. November 2006 (Stand am 1. November 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 40a und 42 des Alkoholgesetzes vom 21. Juni 19321
@@ -103,11 +103,10 @@ Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
 Gebührenverordnung EAV
 
-Anhang
+Anhang5
 (Art. 3)
 
 Feste Gebührenansätze und Gebührenrahmen
-
 Franken
 
 1.
@@ -189,20 +188,18 @@ Plombieren und Entplombieren von Destillationsanlagen zur Herstellung von äther
 
 2.
 
-Chemische Analysen
+…
 
-2.1
+3.
 
-Ethanol- und Spirituosenanalysen
+Benützung von Anlagen und Material
 
-2.1.1
+3.1
 
-Gas-Chromatogramm quantitativ
-(Inhaltsstoffe SLMB oder Ph. Eur.)
+Benützung von Brückenwaagen
+(Bahn- oder Strassennetz)
 
-2.1.2
-2.1.3
-2.1.4
+5
 
 100
 nach Zeitaufwand,
@@ -214,30 +211,13 @@ je Anlage
 
 45
 
-200
+pro Wägung
 
-Nachweis von Denaturierstoffen
-(GC oder HPLC)
+50
 
-nach Zeitaufwand,
-mindestens
+Bereinigt gemäss Ziff. II 2 der V vom 31. Aug. 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4325).
 
-60
-
-Alkoholgehaltsbestimmung nach SLMB
-(Destillation)
-
-nach Zeitaufwand,
-mindestens
-
-60
-
-Ethanolgehaltsbestimmung (GC oder HPLC)
-
-nach Zeitaufwand,
-mindestens
-
-60
 3
 
 689.5
@@ -245,151 +225,6 @@ mindestens
 Alkoholmonopol
 
 Franken
-
-2.1.5
-
-Ultraviolett-Spektroskopie (Ph. Eur.)
-
-60
-
-2.1.6
-
-Infrarot-Spektroskopie (Ph. Eur.)
-
-60
-
-2.1.7
-
-Bestimmung von Klarheit (Ph. Eur.), Säure
-(Ph. Eur oder SLMB), Brechungsindex
-(Ph. Eur.), Dichte (SLMB), Furfurol (EU)
-
-30
-
-2.1.8
-
-Abdampfrückstand (Ph. Eur. oder SLMB)
-
-40
-
-2.1.9
-
-Wasserbestimmung nach Karl Fischer
-
-50
-
-2.1.10 Höhere Alkohole nach Komarowsky,
-flüchtige Stickstoffbasen (EU)
-
-80
-
-2.1.11 Schwermetalle, Summe halbquantitativ
-(Ph. Eur.)
-
-100
-
-2.1.12 Sinnenprüfung, nach Zeitaufwand
-
-100
-
-2.1.13 Ethylcarbamat in Spirituosen
-(SLMB, ohne Belichtung)
-
-120
-
-2.1.14 Ethylcarbamat in Spirituosen
-(ex. SLMB, mit Belichtung)
-
-150
-
-2.1.15 Ethylcarbamat in Spirituosen
-(ohne und mit Belichtung)
-
-200
-
-2.2
-
-Weinanalysen
-
-2.2.1
-
-Analyse nach den Kriterien der Eidgenössischen
-Alkoholverwaltung
-
-200
-
-2.2.2
-
-Zucker: Saccharose, Glucose, Fructose (HPLC)
-
-100
-
-2.2.3
-
-Alkoholgehaltsbestimmung nach SLMB
-(Destillation)
-
-60
-
-2.2.4
-
-Ethanolgehaltsbestimmung, Glycerin (HPLC)
-
-60
-
-2.3
-
-Alcopopanalyse
-
-2.3.1
-
-Analysen nach den Kriterien der Eidgenössischen Alkoholverwaltung
-
-300
-
-2.3.2
-
-Alkoholgehaltsbestimmung nach SLMB
-(Destillation)
-
-60
-
-2.3.3
-
-Zuckerbestimmung: Saccharose, Glucose,
-Fructose (HPLC)
-
-100
-
-2.3.4
-
-Ethanolgehaltsbestimmung, Glycerin (HPLC)
-
-60
-
-2.3.5
-
-Gas-Chromatogramm quantitativ
-(Inhaltsstoffe SLMB)
-
-200
-
-4
-
-689.5
-
-Gebührenverordnung EAV
-
-Franken
-
-3.
-
-Benützung von Anlagen und Material
-
-3.1
-
-Benützung von Brückenwaagen
-(Bahn- oder Strassennetz)
 
 3.2
 
@@ -400,39 +235,41 @@ für eine Miete von höchstens 15 Kalendertagen
 
 Fass aus rostfreiem Stahl
 
-3.2.2
-3.2.3
-3.2.4
-3.2.5
-
-Boxpaletten
-Swiss-Container
-Kesselwagen – 2-Achs
-Kesselwagen – 4-Achs
-
-pro Wägung
-
-50
-
 pro Behälter/
 Lieferung
 
 9
+
+3.2.2
+
+Boxpaletten
 
 pro Behälter/
 Lieferung
 
 10
 
+3.2.3
+
+Swiss-Container
+
 pro Behälter/
 Lieferung
 
 30
 
+3.2.4
+
+Kesselwagen – 2-Achs
+
 pro Behälter/
 Lieferung
 
 70
+
+3.2.5
+
+Kesselwagen – 4-Achs
 
 pro Behälter/
 Lieferung
@@ -506,34 +343,4 @@ zuzüglich 10 Prozent,
 höchstens
 500
 
-5
-
-689.5
-
-Alkoholmonopol
-
-Franken
-
-4.
-
-Analysenzertifikate
-
-4.1
-
-Ethanol-Analysenzertifikat
-
-40
-
-4.2
-
-Produkte-Analysenzertifikat
-
-40
-
-4.3
-
-Chargen-Analysenzertifikat
-
-150
-
-6
+4

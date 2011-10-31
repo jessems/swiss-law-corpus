@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/815"
 title: "Ordinanza del 22 novembre 2006 sulle tasse della Regìa federale degli alcool (Ordinanza sulle tasse della RFA, OT-RFA)"
 short: "OT-RFA"
 lang: "it"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/815/20070101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-815-20070101-it-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/815/20111101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-815-20111101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle tasse della Regìa federale degli alcool
 689.5
 
 (Ordinanza sulle tasse della RFA, OT-RFA)
-del 22 novembre 2006 (Stato 19 dicembre 2006)
+del 22 novembre 2006 (Stato 1° novembre 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 40a e 42 della legge federale del 21 giugno 19321 sull’alcool;
@@ -110,7 +110,7 @@ La presente ordinanza entra in vigore il 1° gennaio 2007.
 
 O sulle tasse della RFA
 
-Allegato
+Allegato5
 (art. 3)
 
 Aliquote delle tasse fisse e quadro tariffario
@@ -200,210 +200,7 @@ produzione d’oli essenziali estratti dalla canapa
 
 2.
 
-Analisi chimiche
-
-2.1
-
-Analisi d’etanolo e bevande spiritose
-
-2.1.1
-
-Analisi quantitativa per cromatografia
-in fase gassosa (ai sensi del Manuale svizzero
-delle derrate alimentari – MSDA –
-o della Farmacopea europea – Ph. eur. –).
-
-2.1.2
-
-Identificazione delle sostanze denaturanti
-(GC o HPLC)
-
-100
-in funzione del
-tempo impiegato,
-al minimo
-
-100
-
-per alambicco
-
-45
-
-200
-in funzione del
-tempo impiegato,
-al minimo
-
-60
-3
-
-689.5
-
-Monopolio dell'alcool
-
-Franchi
-
-2.1.3
-
-Determinazione del tenore in alcool secondo il
-MSDA (distillazione)
-
-in funzione del
-tempo impiegato,
-al minimo
-
-60
-
-in funzione del
-tempo impiegato,
-al minimo
-
-60
-
-2.1.4
-
-Determinazione del tenore in etanolo
-(GC o HPLC)
-
-2.1.5
-
-Spettroscopia ultravioletta (Ph. eur.)
-
-60
-
-2.1.6
-
-Spettroscopia a raggi infrarossi (Ph. eur.)
-
-60
-
-2.1.7
-
-Determinazione della limpidezza (Ph. eur.),
-acidità (Ph. eur. o MSDA), indice di rifrazione
-(Ph. eur.), densità (MSDA), furfurolo (UE)
-
-30
-
-2.1.8
-
-Residuo secco (Ph. eur. o MSDA)
-
-40
-
-2.1.9
-
-Determinazione dell’acqua secondo il metodo
-Karl Fischer
-
-50
-
-2.1.10 Alcool superiori secondo il metodo Komarowsky, basi azotate volatili (UE)
-
-80
-
-2.1.11 Metalli pesanti, somma semiquantitativa
-(Ph. eur.)
-
-100
-
-2.1.12 Valutazione organolettica, in funzione del
-tempo impiegato
-
-100
-
-2.1.13 Carbamato d’etilene nelle bevande spiritose
-(MSDA, senza esposizione alla luce)
-
-120
-
-2.1.14 Carbamato d’etilene nelle bevande spiritose
-(escl. MSDA, con esposizione alla luce)
-
-150
-
-2.1.15 Carbamato d’etilene nelle bevande spiritose
-(con e senza esposizione alla luce)
-
-200
-
-2.2
-
-Analisi dei vini
-
-2.2.1
-
-Analisi secondo i criteri della Regìa federale
-degli alcool
-
-200
-
-2.2.2
-
-Zuccheri: saccarosio, glucosio, fruttosio (HPLC)
-
-100
-
-2.2.3
-
-Determinazione del tenore in alcool secondo il
-MSDA (distillazione)
-
-60
-
-2.2.4
-
-Determinazione del tenore in etanolo, glicerina
-(HPLC)
-
-60
-
-2.3
-
-Analisi di alcopop
-
-2.3.1
-
-Analisi secondo i criteri della Regìa federale
-degli alcool
-
-4
-
-300
-
-689.5
-
-O sulle tasse della RFA
-
-Franchi
-
-2.3.2
-
-Determinazione del tenore in alcool secondo il
-MSDA (distillazione)
-
-60
-
-2.3.3
-
-Determinazione del tenore in zuccheri:
-saccarosio, glucosio, fruttosio (HPLC)
-
-100
-
-2.3.4
-
-Determinazione del tenore in etanolo, glicerina
-(HPLC)
-
-60
-
-2.3.5
-
-Analisi quantitativa mediante cromatografia
-in fase gassosa (componenti MSDA)
-
-200
+...
 
 3.
 
@@ -416,22 +213,80 @@ Utilizzo di pese a ponte
 
 3.2
 
+5
+
+100
+in funzione del
+tempo impiegato,
+al minimo
+
+100
+
+per alambicco
+
+45
+
+per pesata
+
+50
+
 Locazione di recipienti di trasporto della RFA
 d’una durata massima di 15 giorni
+Aggiornato dal n. II 2 dell'O del 31 ago. 2011, in vigore dal 1° nov. 2011
+(RU 2011 4325).
+
+3
+
+689.5
+
+Monopolio dell'alcool
+
+Franchi
 
 3.2.1
 
 Recipienti in acciaio inox
 
+per recipiente/
+fornitura
+
+9
+
 3.2.2
-3.2.3
-3.2.4
-3.2.5
 
 Box-palette
+
+per recipiente/
+fornitura
+
+10
+
+3.2.3
+
 Swiss-container
+
+per recipiente/
+fornitura
+
+30
+
+3.2.4
+
 Vagoni-cisterna – 2 assi
+
+per recipiente/
+fornitura
+
+70
+
+3.2.5
+
 Vagoni-cisterna – 4 assi
+
+per recipiente/
+fornitura
+
+95
 
 3.3
 
@@ -442,82 +297,53 @@ delle spese di locazione ai sensi del numero 3.2
 
 Recipienti in acciaio inox
 
+per unità e giorno
+di ritardo
+
+9
+
 3.3.2
-3.3.3
-3.3.4
-3.3.5
-3.4
 
 Box-palette
+
+per unità e giorno
+di ritardo
+
+10
+
+3.3.3
+
 Swiss-container
+
+per unità e giorno
+di ritardo
+
+30
+
+3.3.4
+
 Vagoni-cisterna – 2 assi
-Vagoni-cisterna – 4 assi
-Locazione d’altri recipienti di trasporto
-
-per pesata
-
-50
-
-per recipiente/
-fornitura
-
-9
-
-per recipiente/
-fornitura
-
-10
-
-per recipiente/
-fornitura
-
-30
-
-per recipiente/
-fornitura
-
-70
-
-per recipiente/
-fornitura
-
-95
-
-per unità e giorno
-di ritardo
-
-9
-
-per unità e giorno
-di ritardo
-
-10
-
-per unità e giorno
-di ritardo
-
-30
 
 per unità e giorno
 di ritardo
 
 50
-
-per unità e giorno
-di ritardo
-
 75
+
+3.3.5
+
+Vagoni-cisterna – 4 assi
+
+per unità e giorno
+di ritardo
+
+3.4
+
+Locazione d’altri recipienti di trasporto
 
 spese effettive,
 maggiorate del 10 %
 al massimo
-5
-
-689.5
-
-Monopolio dell'alcool
-
-Franchi
 
 3.5
 
@@ -543,24 +369,6 @@ al massimo
 
 4.
 
-Certificati d’analisi
+...
 
-4.1
-
-Certificato d’analisi per l’etanolo
-
-40
-
-4.2
-
-Certificato d’analisi per prodotto
-
-40
-
-4.3
-
-Certificato d’analisi per lotto di merce
-
-150
-
-6
+4
