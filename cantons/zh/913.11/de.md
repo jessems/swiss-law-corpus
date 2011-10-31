@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "913.11"
 title: "Kantonale Bodenverbesserungs-Verordnung"
 lang: "de"
-version: "2006-05-15"
-source: "https://zh.odat.ch/cc/913.11-054.html"
+version: "2011-11-01"
+source: "https://zh.odat.ch/cc/913.11-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22921"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -22,19 +22,11 @@ beschliesst:
 
 # A. Allgemeine Bestimmungen
 
-###### § 1 Zuständige Direktion
+###### § 1[^3] Zuständigkeit
 
-<sup>1</sup> Die Baudirektion[^3] ist die für den Vollzug des Landwirtschaftsgesetzes[^2] zuständige Direktion des Regierungsrates, soweit nichts anderes bestimmt ist.
+Das Amt für Landschaft und Natur (ALN) ist für den Vollzug des Landwirtschaftsgesetzes[^2] zuständig, soweit nichts anderes bestimmt ist.
 
-<sup>2</sup> Für den Bereich der Bodenverbesserungs- und der weiteren Massnahmen zur Verbesserung der Betriebsverhältnisse ist ihr das Amt für Landschaft und Natur beigegeben.[^4]
-
-###### § 2 Beitragszusicherungsverfahren
-
-<sup>1</sup> Die Baudirektion[^3] ordnet das Beitragszusicherungsverfahren für die verschiedenen Verbesserungsmassnahmen.
-
-<sup>2</sup> Sie stellt in einem Vorprüfungsverfahren durch Vorentscheid fest, ob einem Beitragsgesuch grundsätzlich entsprochen werden kann. Sie kann hiemit das zuständige Amt betrauen. Für die Beurteilung der Beitragsgesuche im Berggebiet ist die Bergkommission beizuziehen.
-
-<sup>3</sup> Im Zusicherungsverfahren sind im Übrigen, soweit zweckmässig, die Beratungsdienste beizuziehen, für die Beurteilung genereller Hochbauprojekte grösseren Umfangs die kantonale Siedlungskommission und zur Antragstellung bei Verbesserungsmassnahmen kleineren Umfangs im Berggebiet die Bergkommission.
+###### § 2[^4]
 
 ###### § 3 Zusicherungsentscheid
 
@@ -42,7 +34,7 @@ Die zuständige Behörde genehmigt das Projekt und sichert den Staatsbeitrag zu.
 
 ###### § 4 Pauschalbeitrag
 
-Der Staatsbeitrag kann als Pauschalbeitrag gewährt werden; dieser darf den Höchstbetrag, der sich auf Grund der massgeblichen Ansätze ergibt, nicht überschreiten.
+Der Staatsbeitrag kann als Pauschalbeitrag gewährt werden; dieser darf den Höchstbetrag, der sich aufgrund der massgeblichen Ansätze ergibt, nicht überschreiten.
 
 ###### § 5 Darlehensbetrag
 
@@ -54,7 +46,7 @@ Der Staatsbeitrag kann als Pauschalbeitrag gewährt werden; dieser darf den Höc
 
 ###### § 6 Darlehensbedingungen
 
-<sup>1</sup> Das Darlehen wird auf eine den Verhältnissen des Empfängers entsprechende Dauer gewährt und ist nach deren Ablauf, sofern nicht die Baudirektion[^3] eine Verlängerung schriftlich bewilligt, ohne weiteres zurückzuzahlen.
+<sup>1</sup> Das Darlehen wird auf eine den Verhältnissen des Empfängers entsprechende Dauer gewährt und ist nach deren Ablauf, sofern nicht das ALN[^3] eine Verlängerung schriftlich bewilligt, ohne Weiteres zurückzuzahlen.
 
 <sup>2</sup> Die Rückzahlung des Darlehens infolge Kündigung aus wichtigen Gründen oder wegen Verletzung öffentlichrechtlicher Eigentumsbeschränkungen bleibt vorbehalten.
 
@@ -62,7 +54,7 @@ Der Staatsbeitrag kann als Pauschalbeitrag gewährt werden; dieser darf den Höc
 
 ###### § 7[^5] Darlehenssicherung
 
-Wird ein mit einem Darlehen unterstützter Betrieb ganz oder teilweise veräussert oder verpachtet, so wird eine gemäss den §§ 141–158 des Landwirtschaftsgesetzes sowie § 13 des Staatsbeitragsgesetzes erforderliche Bewilligung grundsätzlich erst nach der Darlehensrückzahlung erteilt.
+Wird ein mit einem Darlehen unterstützter Betrieb ganz oder teilweise veräussert oder verpachtet, so wird eine gemäss den §§ 141– 158 des Landwirtschaftsgesetzes sowie § 13 des Staatsbeitragsgesetzes erforderliche Bewilligung grundsätzlich erst nach der Darlehensrückzahlung erteilt.
 
 ###### § 8[^6] Beitragsbemessung
 
@@ -74,7 +66,7 @@ Wird ohne Bewilligung mit den Ausführungsarbeiten eines geprüften, jedoch noch
 
 ###### § 10 Projektänderungen
 
-Die baulichen Massnahmen sind gemäss den genehmigten Projekten auszuführen. Die Beitragsempfänger sowie die mit der Planung und Ausführung beauftragten Personen sind verpflichtet, jede Projektänderung vor der Ausführung dem zuständigen Amt zur Genehmigung zu unterbreiten.
+Die baulichen Massnahmen sind gemäss den genehmigten Projekten auszuführen. Die Beitragsempfänger sowie die mit der Planung und Ausführung beauftragten Personen sind verpflichtet, jede Projektänderung vor der Ausführung dem ALN[^3] zur Genehmigung zu unterbreiten.
 
 ###### § 11[^5] Beitragszahlungen
 
@@ -82,7 +74,7 @@ Die Leistung von Teilzahlungen setzt eine Bescheinigung des Grundbuchamtes über
 
 ###### § 12 Abrechnung
 
-<sup>1</sup> Die Schlusszahlung des zugesicherten Staatsbeitrags erfolgt auf Grund der Kostenzusammenstellung, der quittierten Belege, des Ausführungsberichtes, der Ausführungspläne und der statistischen Angaben. Vorbehalten bleibt § 21.
+<sup>1</sup> Die Schlusszahlung des zugesicherten Staatsbeitrags erfolgt aufgrund der Kostenzusammenstellung, der quittierten Belege, des Ausführungsberichtes, der Ausführungspläne und der statistischen Angaben. Vorbehalten bleibt § 21.
 
 <sup>2</sup> Die Kostenzusammenstellung mit den zugehörigen Akten ist innert der bei Zusicherung des Staatsbeitrags festgesetzten Frist einzureichen.
 
@@ -94,9 +86,7 @@ Die Leistung von Teilzahlungen setzt eine Bescheinigung des Grundbuchamtes über
 
 Die vertraglich zusammengeschlossenen Grundeigentümer bezeichnen im Vertrag einen Vertreter und regeln dessen Aufgaben.
 
-###### § 14 Gebühren und Kostenauferlegung
-
-Das Landwirtschaftsgericht auferlegt Gebühren und Kosten in sinngemässer Anwendung der entsprechenden Vorschriften der Zivilprozessordnung[^7].
+###### § 14[^4]
 
 # C. Güterzusammenlegungen
 
@@ -104,7 +94,7 @@ Das Landwirtschaftsgericht auferlegt Gebühren und Kosten in sinngemässer Anwen
 
 <sup>1</sup> Nach der Gründung einer Zusammenlegungsgenossenschaft überprüfen die beteiligten Gemeinden ihre Ortsplanung und passen sie nötigenfalls den veränderten Verhältnissen an.
 
-<sup>2</sup> Zur Wahrung der verschiedenen öffentlichen Interessen setzt sich das Amt für Landschaft und Natur mit den zuständigen Stellen in Verbindung.[^4]
+<sup>2</sup> Zur Wahrung der verschiedenen öffentlichen Interessen setzt sich das ALN[^3] mit den zuständigen Stellen in Verbindung.[^7]
 
 <sup>3</sup> Die Zusammenarbeit erfolgt so, dass die Neuordnung des Grundeigentums keine erhebliche Verzögerung erfährt.
 
@@ -144,7 +134,9 @@ Bis zur endgültigen Regelung des Unterhaltes gemäss den §§ 100 ff. des Landw
 
 ###### § 22 Unterhaltsorganisation, Rechnungskontrolle
 
-Der Bezirksrat überprüft alle zwei Jahre die Rechnungsführung der Unterhaltsgenossenschaft und erstattet darüber dem zuständigen Amt Bericht.
+Der Bezirksrat überprüft alle zwei Jahre die Rechnungsführung der Unterhaltsgenossenschaft und erstattet darüber dem ALN[^3]
+
+Bericht.
 
 ###### § 23 Übersichtsplan, Lauf der Rekursfrist
 
@@ -160,13 +152,13 @@ Die Rekursfrist von 30 Tagen[^8] gemäss § 102 Abs. 4 des Landwirtschaftsgesetz
 
 <sup>3</sup> Der Gemeinderat stellt den Aufsichtspersonen einen Ausweis aus und führt sie in geeigneter Weise in ihre Aufgabe ein.
 
-###### § 25 Zwangsbeteiligung
+###### § 25[^3] Zwangsbeteiligung
 
-<sup>1</sup> Verlangen ein oder mehrere Grundeigentümer die Erstellung oder Verbesserung von Wegen, Entwässerungen oder Bewässerungen und beanspruchen sie hiefür eine zwangsweise Beteiligung, ohne dass gemäss § 118 Abs. 1–3 des Landwirtschaftsgesetzes[^2] vorgegangen werden könnte, so haben sie dem Gemeinderat ein schriftliches Gesuch einzureichen. Das zuständige Amt bestimmt das einstweilige Beizugsgebiet. Der Gemeinderat ordnet hierauf unverzüglich eine Versammlung aller Grundeigentümer an, deren Grundstücke in das Unternehmen einbezogen werden sollen.
+<sup>1</sup> Verlangen ein oder mehrere Grundeigentümer die Erstellung oder Verbesserung von Wegen, Entwässerungen oder Bewässerungen und beanspruchen sie hiefür eine zwangsweise Beteiligung, ohne dass gemäss § 118 Abs. 1–3 des Landwirtschaftsgesetzes[^2] vorgegangen werden könnte, so haben sie dem Gemeinderat ein schriftliches Gesuch einzureichen. Das ALN bestimmt das einstweilige Beizugsgebiet. Der Gemeinderat ordnet hierauf unverzüglich eine Versammlung aller Grundeigentümer an, deren Grundstücke in das Unternehmen einbezogen werden sollen.
 
 <sup>2</sup> Die Grundeigentümer beschliessen, ob für die vorgesehenen Massnahmen ein Vorprojekt ausgearbeitet werden soll.
 
-<sup>3</sup> Wird zugestimmt, lässt die Baudirektion[^3] ein Vorprojekt ausarbeiten und klärt ab, in welchem Verfahren die Massnahme zweckmässigerweise durchgeführt wird (§§ 49 bis 68 Landwirtschaftsgesetz[^2]). Sie veranlasst die Einleitung dieses Verfahrens.
+<sup>3</sup> Stimmen sie zu, lässt das ALN ein Vorprojekt ausarbeiten und klärt ab, in welchem Verfahren die Massnahme zweckmässigerweise durchgeführt wird (§§ 49–68 des Landwirtschaftsgesetzes[^2]). Es veranlasst die Einleitung dieses Verfahrens.
 
 # E. Landwirtschaftlicher Hochbau
 
@@ -190,10 +182,10 @@ Die Rekursfrist von 30 Tagen[^8] gemäss § 102 Abs. 4 des Landwirtschaftsgesetz
 
 <sup>1</sup> An die beitragsberechtigten Ausgaben für landwirtschaftliche Hochbauten werden folgende Subventionen ausgerichtet:
 
-| – im Talgebiet<sup>[^12]</sup> | 10–40% |
-|---|---|
-| – im Berggebiet und in der voralpinen Hügelzone sowie bei gemeinschaftlicher Erstellung von Wirtschaftsgebäuden<sup>[^12]</sup> | 10–45% |
-| <sup>2</sup>Die Baudirektion<sup>[^3]</sup> bestimmt die beitragsberechtigten Ausgaben für die Hochbauten und für die Erschliessung. |  |
+- im Talgebiet[^12] 10–40%
+- im Berggebiet und in der voralpinen Hügelzone sowie bei gemeinschaftlicher Erstellung von Wirtschaftsgebäuden[^12] 10–45%
+
+<sup>2</sup> Das ALN[^3] bestimmt die beitragsberechtigten Ausgaben für die Hochbauten und für die Erschliessung.
 
 <sup>3</sup> Die Subventionen sind nach der Vermögenslage der Gesuchsteller abzustufen, wobei der Ertragswert des Betriebs vor Durchführung der Verbesserung mit zu berücksichtigen ist.[^13]
 
@@ -205,7 +197,7 @@ Die Rekursfrist von 30 Tagen[^8] gemäss § 102 Abs. 4 des Landwirtschaftsgesetz
 
 ###### § 30 Unterhaltsgenossenschaften
 
-<sup>1</sup> Eine Unterhaltsgenossenschaft im nicht zusammenlegungsbedürftigen Gebiet im Sinne von § 129 des Landwirtschaftsgesetzes[^2] soll vorbehältlich anderer Anordnungen der Baudirektion[^3] das ganze Gemeindegebiet mit allen Bodenverbesserungsanlagen umfassen.
+<sup>1</sup> Eine Unterhaltsgenossenschaft im nicht zusammenlegungsbedürftigen Gebiet im Sinne von § 129 des Landwirtschaftsgesetzes[^2] soll vorbehältlich anderer Anordnungen des ALN[^3] das ganze Gemeindegebiet mit allen Bodenverbesserungsanlagen umfassen.
 
 <sup>2</sup> Bestehen in einer Gemeinde mehrere öffentlichrechtliche Genossenschaften mit Unterhaltspflichten, können sie sich zusammenschliessen; sie können aber auch den Unterhalt und die Anlagen auf die Gemeinde übertragen und sich auflösen, indem alle Genossenschaften wie die Gemeinde entsprechende Beschlüsse fassen.
 
@@ -229,47 +221,39 @@ Die Rekursfrist von 30 Tagen[^8] gemäss § 102 Abs. 4 des Landwirtschaftsgesetz
 
 ###### § 36 d. Veräusserung des verbesserten Betriebes
 
-<sup>1</sup> Will der Eigentümer den verbesserten Betrieb oder Teile davon veräussern, so hat er ein schriftliches Gesuch an die Baudirektion[^3] zu richten.
+<sup>1</sup> Will der Eigentümer den verbesserten Betrieb oder Teile davon veräussern, reicht er dem ALN ein schriftliches Gesuch ein.[^3]
 
 <sup>2</sup> Der Erwerber hat im Vertrag zu erklären, dass er sich allen an die Beitragsleistung geknüpften Beschränkungen, Bedingungen und Auflagen unterziehe.
 
 <sup>3</sup> Die Bewilligung gemäss § 151 Abs. 2 des Landwirtschaftsgesetzes[^2] muss vor der Anmeldung zur Eigentumsübertragung im Grundbuch vorliegen.
 
-<sup>4</sup> Erteilt die Baudirektion[^3] die Bewilligung, so stellt sie gegebenenfalls dem Regierungsrat Antrag über die Höhe des Selbstkostenpreises und die Rückerstattung von Beiträgen der öffentlichen Hand sowie von Landumlegungskosten.
+<sup>4</sup> Erteilt das ALN die Bewilligung, legt es die Höhe des Selbstkostenpreises fest und entscheidet es über die Rückerstattung von Beiträgen der öffentlichen Hand sowie von Landumlegungskosten.[^3]
 
-###### § 37 e. Kaufrecht des Staates
+###### § 37[^3] e. Kaufrecht des Kantons
 
-Werden die an die Beitragsleistung geknüpften Beschränkungen, Bedingungen und Auflagen trotz schriftlicher Mahnung und entsprechender Androhung innert der angesetzten Frist nicht erfüllt, so stellen die Baudirektion[^3] und die Finanzdirektion dem Regierungsrat Antrag über die Ausübung des Kaufrechtes, über die Höhe des Selbstkostenpreises und für den Fall, dass das Kaufrecht nicht ausgeübt wird, über die Rückerstattung von Beiträgen der öffentlichen Hand sowie von Landumlegungskosten.
+Werden die an die Beitragsleistung geknüpften Beschränkungen, Bedingungen und Auflagen trotz schriftlicher Mahnung und entsprechender Androhung innert der angesetzten Frist nicht erfüllt, entscheidet das ALN über die Ausübung des Kaufrechtes, über die Höhe des Selbstkostenpreises und, für den Fall, dass das Kaufrecht nicht ausgeübt wird, über die Rückerstattung von Beiträgen der öffentlichen Hand sowie von Landumlegungskosten.
 
-###### § 38 f. Heimschlagrecht
+###### § 38[^3] f. Heimschlagrecht
 
-Will der Eigentümer den verbesserten Betrieb dem Staat heimschlagen, so hat er ein schriftliches Gesuch an die Baudirektion[^3] zu richten. Die Volkswirtschaftsdirektion und die Finanzdirektion stellen dem Regierungsrat Antrag über die Annahme des Heimschlages und über die Höhe des Selbstkostenpreises.
+Will der Eigentümer den verbesserten Betrieb dem Kanton heimschlagen, reicht er dem ALN ein schriftliches Gesuch ein. Es entscheidet über die Annahme des Heimschlages und über die Höhe des Selbstkostenpreises.
 
-###### § 39 g. Weiterzug
+###### § 39[^4]
 
-<sup>1</sup> In den Entscheiden des Regierungsrates über die Ausübung des Kaufrechtes des Staates und über die Höhe des Selbstkostenpreises wird dem Eigentümer eine Frist von 20 Tagen zur Einsprache angesetzt.
-
-<sup>2</sup> Erfolgt eine Einsprache, so erhebt der Regierungsrat Klage beim Landwirtschaftsgericht.
-
-###### § 40 h. Gemeinschaftlich durchzuführende Massnahmen
+###### § 40 g. Gemeinschaftlich durchzuführende Massnahmen
 
 Bei gemeinschaftlich durchzuführenden Massnahmen kann ein Zusatzbeitrag nur an den auf den einzelnen Landwirt entfallenden Restkostenanteil geleistet werden.
 
-###### § 41 Verbesserungsmassnahmen kleineren Umfangs
+###### § 41[^4]
 
-<sup>1</sup> Stellt das Amt für Landschaft und Natur[^4] fest, dass die sachlichen Voraussetzungen für die Gewährung eines ordentlichen Beitrags nicht erfüllt sind, jedoch ein Beitrag gemäss § 137 des Landwirtschaftsgesetzes[^2] in Betracht fällt, so überweist es das Gesuch der Bergkommission zur Antragstellung an die Baudirektion[^3].
+###### § 42[^3] Räumlich beschränkte Landumlegung
 
-<sup>2</sup> Gelangt ein solches Gesuch unmittelbar an die Bergkommission, so holt diese vorerst die Stellungnahme des Amtes für Landschaft und Natur[^4] darüber ein, ob nicht ein ordentlicher Beitrag erhältlich sei.
+<sup>1</sup> Erachtet das ALN im Zusammenhang mit der Gewährung von Zusatzbeiträgen eine räumlich beschränkte Landumlegung als angezeigt, hält es dies im Vorentscheid fest.
 
-###### § 42 Landumlegung räumlich beschränkten Umfangs
+<sup>2</sup> Das ALN versucht hernach, den gebotenen Arrondierungsgrad durch freiwilligen Abtausch oder auf dem Weg einer freiwilligen Güterzusammenlegung zu erreichen.
 
-<sup>1</sup> Erachtet die Baudirektion[^3] im Zusammenhang mit der Gewährung von Zusatzbeiträgen eine räumlich beschränkte Landumlegung als angezeigt, hält sie dies im Vorentscheid fest.
+<sup>3</sup> Es entscheidet bei der Projektgenehmigung und Beitragszusicherung auch über die Notwendigkeit der Landumlegung.
 
-<sup>2</sup> Das Amt für Landschaft und Natur[^4] versucht hernach, den gebotenen Arrondierungsgrad durch freiwillige Abtäusche oder auf dem Weg einer freiwilligen Güterzusammenlegung zu erreichen.
-
-<sup>3</sup> Der Regierungsrat entscheidet bei der Projektgenehmigung und Beitragszusicherung auch über die Notwendigkeit der Landumlegung.
-
-<sup>4</sup> Bejaht er sie und führt in der Folge das freiwillige Verfahren nicht zum Erfolg, ordnet er die Landumlegung an.
+<sup>4</sup> Bejaht es die Notwendigkeit und führt in der Folge das freiwillige Verfahren nicht zum Erfolg, ordnet es die Landumlegung an.
 
 # H. Erhaltung der Werke
 
@@ -277,7 +261,7 @@ Bei gemeinschaftlich durchzuführenden Massnahmen kann ein Zusatzbeitrag nur an 
 
 <sup>1</sup> Die öffentlichrechtlichen Eigentumsbeschränkungen sind bei genossenschaftlichen Unternehmen vom Vorstand, bei vertraglich zusammengeschlossenen Grundeigentümern durch deren Vertreter, bei Einzelunternehmen vom Grundeigentümer zur Anmerkung anzumelden.
 
-<sup>2</sup> Über die Anmeldung ist der Baudirektion[^3] eine Bescheinigung des Grundbuchamtes einzureichen.
+<sup>2</sup> Über die Anmeldung ist dem ALN[^3] eine Bescheinigung des Grundbuchamtes einzureichen.
 
 # Schlussbestimmung
 
@@ -287,11 +271,11 @@ Diese Verordnung tritt nach der Genehmigung durch den Bundesrat und der Veröffe
 
 [^1]: OS 47, 329 und GS VII, 72.
 [^2]: LS 910.1.
-[^3]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
-[^4]: Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 647). In Kraft seit 1. August 1998.
+[^3]: Fassung gemäss RRB vom 24. August 2011 (OS 66, 632; ABl 2011, 2320). In Kraft seit 1. November 2011.
+[^4]: Aufgehoben durch RRB vom 24. August 2011 (OS 66, 632; ABl 2011, 2320). In Kraft seit 1. November 2011.
 [^5]: Fassung gemäss RRB vom 19. Dezember 1990 (OS 51, 388). In Kraft seit 1. Januar 1991.
 [^6]: Fassung gemäss RRB vom 11. Juni 2003 (OS 58, 140). In Kraft seit 1. August 2003.
-[^7]: LS 271.
+[^7]: Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 647). In Kraft seit 1. August 1998.
 [^8]: Fassung gemäss RRB vom 22. April 1998 (OS 54, 553).
 [^9]: Aufgehoben durch RRB vom 11. Juni 2003 (OS 58, 140). In Kraft seit 1. August 2003.
 [^10]: Fassung gemäss RRB vom 23. Dezember 1987 (OS 50, 292). In Kraft seit 1. Januar 1988.
@@ -300,4 +284,3 @@ Diese Verordnung tritt nach der Genehmigung durch den Bundesrat und der Veröffe
 [^13]: Fassung gemäss RRB vom 9. Februar 2000 (OS 56, 76). In Kraft seit 1. März 2000.
 [^14]: Aufgehoben durch RRB vom 9. Februar 2000 (OS 56, 76). In Kraft seit 1. März 2000.
 [^15]: Vom Bundesrat genehmigt am 26. Februar 1980. In Kraft seit 1. Januar 1980.
-[^16]: Eingefügt durch RRB vom 23. Dezember 1987 (OS 50, 292). In Kraft seit 1. Januar 1988.
