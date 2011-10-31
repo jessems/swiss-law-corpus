@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.52"
 title: "Lotteriegesetz"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/99661/de"
+version: "2011-11-01"
+source: "https://www.lexfind.ch/tolv/99672/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19483"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 935.52
 4. Mai 1993
 
-Lotteriegesetz
+Lotteriegesetz (LotG) [Titel Fassung vom 4. 4. 2011]
 Der Grosse Rat des Kantons Bern,
 gestützt auf das Bundesgesetz vom 8. Juni 1923 betreffend die Lotterien und die gewerbsmässigen
 Wetten [SR 935.51], [Ingress Fassung vom 25. 6. 2003]
@@ -49,33 +49,26 @@ e
 
 Tombolas und Lottos (Lotterien nach kantonalem Recht).
 
-Art. 3
-Bewilligungspflicht, Bewilligungsbehörden
-1 Die Polizei- und Militärdirektion erteilt die Bewilligung für das Schweizer Zahlenlotto und die Sport-Toto-
-
-Wettbewerbe (Art. 2 Bst. b und c). [Fassung vom 25. 6. 2003]
-2 Veranstaltungen gemäss Artikel 2 Buchstabe d dürfen nur durchgeführt werden, wenn sie von der
-
-zuständigen Stelle der Polizei- und Militärdirektion (im folgenden zuständige Stelle genannt) bewilligt
-worden sind.
-3 ... [Aufgehoben am 28. 3. 2006]
-
+Art. 3 [Fassung vom 4. 4. 2011]
+Bewilligungspflicht, Bewilligungsbehörde
+Der Regierungsrat erteilt auf Antrag der Polizei- und Militärdirektion die Bewilligung gemäss Artikel 2
+Buchstaben b bis d.
 Art. 4
 Aufsicht
-1 Die Bewilligungsbehörde beaufsichtigt die Durchführung der bewilligten Veranstaltungen und die
+1 Die Polizei- und Militärdirektion [Fassung vom 4. 4. 2011] beaufsichtigt die Durchführung der bewilligten
 
-Verwendung der Erträge. Die Bestimmungen über die Verwendung der dem Kanton zufliessenden Erträge
-aus Lotterien bleiben vorbehalten.
+Veranstaltungen und die Verwendung der Erträge. Die Bestimmungen über die Verwendung der dem
+Kanton zufliessenden Erträge aus Lotterien bleiben vorbehalten.
 2 Die Polizeiorgane des Kantons und der Gemeinden üben die unmittelbare Kontrolle aus. Sie können
 
 den Veranstaltern Weisungen erteilen und bei schweren Unregelmässigkeiten den Unterbruch des
 Verkaufs von Losen und den Abbruch von Veranstaltungen verfügen. [Fassung vom 28. 3. 2006]
 2. ... [Titel aufgehoben am 25. 6. 2003]
 Art. 5 und 6
-
 ... [Aufgehoben am 25. 6. 2003]
 3. ... [Titel aufgehoben am 25. 6. 2003]
 Art. 7
+
 ... [Aufgehoben am 25. 6. 2003]
 4. Lotterien nach eidgenössischem Recht [Titel Fassung vom 25. 6. 2003]
 4.1 Begriff
@@ -106,9 +99,10 @@ Weitere Voraussetzungen
 1 Eine Lotterie wird nur für einen bestimmten Zweck bewilligt. Die Gesuchsteller haben nachzuweisen,
 
 dass sie auf die Mittel aus der Lotterie angewiesen sind und angemessene Eigenleistungen erbringen.
-2 Der Gesamtwert der angebotenen Lose (Plansumme) wird durch die zuständige Stelle nach Massgabe
+2 Der Gesamtwert der angebotenen Lose (Plansumme) wird durch die zuständige Stelle der Polizei- und
 
-des nachgewiesenen Bedürfnisses der Gesuchsteller und des öffentlichen Wohls festgesetzt.
+Militärdirektion (nachfolgend zuständige Stelle) nach Massgabe des nachgewiesenen Bedürfnisses der
+Gesuchsteller und des öffentlichen Wohls festgesetzt. [Fassung vom 4. 4. 2011]
 3 Die Plansumme jeder Lotterie sowie die gesamte Plansumme aller in einem Jahr bewilligten Lotterien
 
 nach diesem Kapitel dürfen die vom Regierungsrat festgesetzten Höchstwerte nicht übersteigen.
@@ -147,11 +141,11 @@ Beschränkung der Verkaufsgebiete.
 Art. 11
 Art der Veranstaltungen
 Es werden nur Veranstaltungen bewilligt, bei denen die Teilnahme durch den Kauf eines Loses erfolgt.
-
 Art. 12
 Gewinnsumme
 Die Gewinnsumme hat bei Geldlotterien mindestens 50 Prozent und bei Warenlotterien mindestens 70
 Prozent der Plansumme zu betragen.
+
 Art. 13
 Ergänzende Bestimmungen
 1 Der Regierungsrat erlässt ergänzende Bestimmungen über die Ausgabe von Lotterien.
@@ -164,10 +158,10 @@ Festlegung der Werte von Warengewinnen, den Losverkauf, die Ziehungen und die Ab
 4.3 Durchführung ausserkantonaler Lotterien
 Art. 14
 Durchführungsbewilligung
-1 Die zuständige Stelle kann den Verkauf von Losen einer in einem anderen Kanton ausgegebenen
+1 Die zuständige Stelle kann durch Verfügung den Verkauf von Losen einer in einem anderen Kanton
 
-Lotterie gestatten, wenn die Erträge zu einem angemessenen Teil für Zwecke verwendet werden, die für
-den Kanton Bern von erheblicher Bedeutung sind.
+ausgegebenen Lotterie gestatten, wenn die Einsätze zu einem angemessenen Teil für Zwecke verwendet
+werden, die für den Kanton Bern von erheblicher Bedeutung sind. [Fassung vom 4. 4. 2011]
 2 Die Bestimmungen über die Ausgabe von Lotterien im Kanton Bern sind sinngemäss anwendbar.
 
 Art. 15
@@ -207,6 +201,7 @@ Waren und Dienstleistungen zugelassen.
 
 Höchstwerte festsetzen.
 Art. 20
+
 Gewinnsumme bei Tombolas
 Die Gewinnsumme hat mindestens 70 Prozent der Plansumme zu betragen.
 Art. 21
@@ -254,13 +249,13 @@ zu 50 Prozent an die zuständige Gemeinde.
 
 Plansumme zu verhalten.
 Art. 27
-
 Lottos
 1 Die Veranstalter von Lottos haben eine Abgabe von 50 bis 1000 Franken pro Tag zu leisten.
 2 Diese Abgabe geht zu 50 Prozent an den Kanton und zu 50 Prozent an die zuständige Gemeinde.
 3 Der Regierungsrat bestimmt den Abgabesatz. Dieser wird nach Massgabe des Umfanges der
 
 Veranstaltung festgesetzt.
+
 Art. 28
 Verhältnis zum Steuerrecht
 Die Besteuerung der Veranstalter nach den Bestimmungen der Steuergesetzgebung bleibt vorbehalten.
@@ -312,11 +307,11 @@ Widerhandlung gegen das Bundesgesetz oder dieses Gesetz bestraft wurden, oder di
 festgesetzte Abgaben oder Gebühren nicht bezahlt haben, für mindestens ein Jahr und höchstens fünf
 Jahre von der Erteilung von Bewilligungen nach diesem Gesetz ausschliessen. [Fassung vom 28. 3. 2006]
 III. Verwendung der dem Kanton zufliessenden Erträge aus Lotterien (Lotteriegelder)
-
 1. Gemeinsame Bestimmungen
 1.1 Allgemeines
 Art. 33 [Fassung vom 25. 6. 2003]
 Geltungsbereich
+
 Die Bestimmungen dieses Kapitels gelten für die dem Kanton zufliessenden Reinertragsanteile aus
 Lotterien und Wetten.
 Art. 34
@@ -369,12 +364,12 @@ Zusicherungen von Beiträgen
 2 Zusicherungen von Beiträgen sind zu befristen. Sie können mit Bedingungen und Auflagen verbunden
 
 werden.
-
 3 Der Regierungsrat stellt im Rahmen der Beschlüsse nach Artikel 45 [Fassung vom 11. 3. 1998] sicher,
 
 dass die bestehenden Zusicherungen von Beiträgen eingehalten werden können.
 Art. 39
 Rechnungsablage
+
 1 Der Regierungsrat unterbreitet dem Grossen Rat spätestens im Juni des folgenden Jahres die
 
 Jahresrechnungen der aus Lotteriegeldern gespeisten Fonds zur Genehmigung.
@@ -436,23 +431,23 @@ Regierungsrat erlässt ergänzende Vorschriften.
 2 Werden Auflagen oder Bedingungen verletzt oder subventionierte Anlagen zweckentfremdet, ist der
 
 Beitrag samt Zinsen dem betreffenden Fonds in der Regel ganz oder teilweise zurückzuerstatten.
-
 3 Die Rückerstattung wird durch die zuständige Direktion verfügt. Diese hört vorgängig den
 
 Bernjurassischen Rat an, wenn es sich um einen von ihm ausgerichteten Beitrag handelt. Gegen die
 Verfügung kann nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege
 Verwaltungsgerichtsbeschwerde erhoben werden. [Fassung vom 13. 9. 2004]
-2. Reinertragsanteile von der Interkantonalen Landeslotterie [Titel Fassung von 25. 6. 2003]
+2. Reinertragsanteile von Swisslos [Titel Fassung vom 4. 4. 2011]
+
 Art. 45 [Fassung vom 25. 6. 2003]
 Verteilung
-1 Die von der Interkantonalen Landeslotterie überwiesenen Reinertragsanteile fallen in den Lotteriefonds.
+1 Die von Swisslos [Fassung vom 4. 4. 2011] überwiesenen Reinertragsanteile fallen in den Lotteriefonds.
 2 Aus dem Lotteriefonds werden der Sportfonds und der Fonds für kulturelle Aktionen gespeist.
 3 Der Regierungsrat beschliesst periodisch über die Zuteilungen aus dem Lotteriefonds an den Sportfonds
 
 und den Fonds für kulturelle Aktionen.
-4 Der Beitrag an den Sportfonds beträgt maximal 25 Prozent der pro Jahr überwiesenen
+4 Der Beitrag an den Sportfonds beträgt maximal 35 Prozent [Fassung vom 4. 4. 2011] der pro Jahr
 
-Reinertragsanteile.
+überwiesenen Reinertragsanteile.
 Art. 46
 Lotteriefonds
 1 Der Lotteriefonds wird von der Polizei- und Militärdirektion verwaltet.
@@ -503,6 +498,31 @@ l
 allgemeine regionale Wirtschaftsförderung,
 
 m gemeinnützige und wohltätige Vorhaben, Institutionen und Vereine.
+Art. 46a [Eingefügt am 4. 4. 2011]
+Sportfonds
+1 Der Sportfonds wird von der Polizei- und Militärdirektion verwaltet.
+2 Er ist namentlich für folgende Zwecke zu verwenden:
+
+a
+
+Bau und Sanierung von Sportanlagen,
+
+b
+
+Anschaffung von Sportmaterial,
+
+c
+
+Kurswesen,
+
+d
+
+sportliche Veranstaltungen und Wettkämpfe,
+
+e
+
+besondere Massnahmen zur Förderung des Sports.
+
 Art. 47
 Fonds für kulturelle Aktionen
 1 Der Fonds für kulturelle Aktionen wird von der Erziehungsdirektion verwaltet.
@@ -514,6 +534,7 @@ Grundsätze für die Ausrichtung von Beiträgen
 1 Beiträge aus dem Lotteriefonds und dem Fonds für kulturelle Aktionen werden in der Regel nur
 
 ausgerichtet
+
 a
 
 an Vorhaben im Kanton Bern,
@@ -558,53 +579,29 @@ Art. 49
 Mitwirkung der Polizei- und Militärdirektion
 Der Regierungsrat regelt die Mitwirkung der Polizei- und Militärdirektion bei der Ausrichtung von Beiträgen
 aus dem Fonds für kulturelle Aktionen.
-Art. 50
+Art. 50 [Fassung vom 4. 4. 2011]
 Ergänzende Bestimmungen
-Der Regierungsrat kann ergänzende Bestimmungen über die Verwendung der Reinertragsanteile aus den
-Lotterien [Fassung vom 25. 6. 2003] und dem Schweizer Zahlenlotto erlassen und insbesondere die
-Verwendungszwecke und die Grundsätze für die Ausrichtung von Beiträgen näher umschreiben.
-3. Reinertragsanteile von der Sport-Toto-Gesellschaft [Titel Fassung vom 25. 6. 2003]
-Art. 51
-Verteilung
-Die von der schweizerischen Sport-Toto-Gesellschaft überwiesenen Anteile des Kantons Bern an den
-Reinerträgen und an der Gewinnausgleichsreserve fallen in den Sportfonds.
-Art. 52
-Sportfonds
-1 Der Sportfonds wird von der Polizei- und Militärdirektion verwaltet. [Fassung vom 14. 4. 2003]
-2 Er ist namentlich für folgende Zwecke zu verwenden:
+1 Der Regierungsrat kann nach vorgängiger Anhörung des Bernjurassischen Rates ergänzende
 
-a
+Bestimmungen über die Verwendung der Reinertragsanteile aus den Lotterien und dem Schweizer
+Zahlenlotto erlassen und insbesondere die Verwendungszwecke und die Grundsätze für die Ausrichtung
+von Beiträgen näher umschreiben.
+2 Er kann die Befugnis zur Regelung von Einzelheiten wie Termine zur Gesuchseinreichung und -
 
-Bau und Unterhalt von Sportanlagen,
-
-b
-
-Anschaffung von Sportmaterial,
-
-c
-
-Kurswesen,
-
-d
-
-sportliche Veranstaltungen und Wettkämpfe,
-
-e
-
-besondere Massnahmen zur Förderung des Sports.
-
-Art. 53 [Fassung vom 14. 4. 2003]
-Ergänzende Bestimmungen
-Der Regierungsrat kann ergänzende Bestimmungen über die Verwendung des Sportfonds, insbesondere
-über Voraussetzungen und Umfang von Beiträgen erlassen.
+behandlung sowie die Festlegung der einzelnen Kriterien für die Beitragsbemessung und die Abrechnung
+an die Polizei- und Militärdirektion übertragen. Diese hört den Bernjurassischen Rat vor dem Erlass einer
+allfälligen Direktionsverordnung an.
+3. ... [Aufgehoben am 4. 4. 2011]
+Art. 51 bis 53
+... [Aufgehoben am 4. 4. 2011]
 IV. ... [Titel Aufgehoben am 25. 6. 2003]
-
 1. ... [Titel Aufgehoben am 25. 6. 2003]
 Art. 54 bis 56
 ... [Aufgehoben am 25. 6. 2003]
 2. ... [Titel Aufgehoben am 25. 6. 2003]
 Art. 57 und 58
 ... [Aufgehoben am 25. 6. 2003]
+
 3. ... [Titel Aufgehoben am 25. 6. 2003]
 Art. 59 bis 65
 ... [Aufgehoben am 25. 6. 2003]
@@ -643,13 +640,13 @@ Turn- und Sportkommission), der Fonds für Jugend und Sport der Erziehungsdirekt
 für Sport), der Fonds für Sportanlässe (Verwaltung: Staatskanzlei) und der Fonds für Wehrsport und
 Schiesswesen (Verwaltung: Polizei- und Militärdirektion) werden auf den Zeitpunkt des Inkrafttretens
 dieses Gesetzes aufgelöst und ihre Mittel in den Sportfonds der Erziehungsdirektion überführt.
-
 3. Errichtung der SEVA Lotteriegenossenschaft
 Art. 78
 Übernahmevertrag
 Der vom Regierungsrat abzuschliessende Übernahmevertrag wird vom Grossen Rat zusammen mit der
 Verabschiedung des Lotteriegesetzes genehmigt.
 Art. 79
+
 Konstituierung
 1 Wer Gründungsmitglied der SEVA werden will, hat sich bis zu einem vom Regierungsrat festgesetzten
 
@@ -696,12 +693,12 @@ Im Namen des Grossen Rates
 Die Präsidentin: Zbinden
 Der Staatsschreiber: Nuspliger
 RRB Nr. 3751 vom 20. Oktober 1993:
-
 Inkraftsetzung auf den 1. Januar 1994
 Anhang
 4.5.1993 G
 GS 1993/293, in Kraft am 1. 1. 1994
 Änderungen
+
 11.3.1998 G
 BAG 98–59, in Kraft am 1. 1. 1999
 1.12.1999 G
@@ -734,3 +731,9 @@ Sonderstatutsgesetz, BAG 05–43 (Art. 71), in Kraft am 1. 1. 2006
 über die Verwaltungsrechtspflege, BAG 08–109 (II.), in Kraft am 1. 1. 2009
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
+4.4.2011 G
+BAG 11–94, in Kraft am 1. 11. 2011
+Übergangsbestimmung
+Dem Lotteriefonds wird zulasten der Rechnung des Jahres des Inkrafttretens dieser Änderung ein
+einmaliger Sanierungsbeitrag zugunsten des Sportfonds in der Höhe von 25 Millionen Franken
+entnommen.
