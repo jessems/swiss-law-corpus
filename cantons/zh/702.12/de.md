@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.12"
 title: "Verordnung über den Pflanzenschutz"
 lang: "de"
-version: "2006-05-15"
-source: "https://zh.odat.ch/cc/702.12-054.html"
+version: "2011-11-01"
+source: "https://zh.odat.ch/cc/702.12-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22748"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -14,11 +14,7 @@ Verordnung über den Pflanzenschutz
 
 (vom 3. Dezember 1964)[^1]
 
-Der Regierungsrat,
-
-gestützt auf § 182 Abs. 1 und 2 des Einführungsgesetzes zum Schweizerischen Zivilgesetzbuch[^2],
-
-verordnet:
+Der Regierungsrat beschliesst:[^2]
 
 ###### § 1
 
@@ -46,13 +42,13 @@ Jede Beeinträchtigung oder Verminderung des Bestandes, insbesondere das Ausgrab
 | Daphne | Seidelbast, Zylande |
 | Chimaphila umbellata | Winterlieb |
 | Rhododendron | Alpenrosen |
-
 | Erica carnea | Erica |
-|---|---|
 | Primula Auricula | Aurikel, Fluhblümchen |
 | Primula farinosa | Mehl-Primel |
 | Swertia perennis | Moorenzian |
+
 | Gentiana (ohne G. asclepiadea) | Enziane (ohne Schwalbenwurzenzian) |
+|---|---|
 | Pinguicula | Fettblatt |
 | Arnica montana | Arnika |
 
@@ -115,13 +111,11 @@ Das Abbrennen von dürrem Gras und Streu an Böschungen, an Waldrändern, in Wal
 
 Übertretungen dieser Verordnung werden mit Busse bis Fr. 1000 bestraft. Handelte der Fehlbare mit Bereicherungsabsicht, beträgt die Busse nicht unter Fr. 50.
 
-###### § 10
+###### § 10[^3]
 
-Der Vollzug dieser Verordnung obliegt dem Polizei- und Forstpersonal.
+###### § 11[^4]
 
-###### § 11[^3]
-
-Die Baudirektion[^4] kann in begründeten Einzelfällen Ausnahmen von dieser Verordnung gewähren.
+Das Amt für Landschaft und Natur[^2] kann in begründeten Einzelfällen Ausnahmen von dieser Verordnung gewähren.
 
 ###### § 12
 
@@ -130,6 +124,6 @@ Die Baudirektion[^4] kann in begründeten Einzelfällen Ausnahmen von dieser Ver
 <sup>2</sup> Die Verordnung betreffend den Pflanzenschutz vom 29. Januar 1921 wird auf den gleichen Zeitpunkt aufgehoben.
 
 [^1]: OS 41, 940 und GS V, 182.
-[^2]: LS 230.
-[^3]: Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 634). In Kraft seit 1. August 1998.
-[^4]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
+[^2]: Fassung gemäss RRB vom 24. August 2011 (OS 66, 605; ABl 2011, 2320). In Kraft seit 1. November 2011.
+[^3]: Aufgehoben durch RRB vom 24. August 2011 (OS 66, 605; ABl 2011, 2320). In Kraft seit 1. November 2011.
+[^4]: Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 634). In Kraft seit 1. August 1998.
