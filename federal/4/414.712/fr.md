@@ -4,8 +4,8 @@ sr: "414.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/610"
 title: "Ordonnance du DEFR du 2 septembre 2005 concernant les filières d'études, les études postgrades et les titres dans les hautes écoles spécialisées"
 lang: "fr"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20110201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20110201-fr-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20111101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DFE
 concernant les filières d’études, les études postgrades
 et les titres dans les hautes écoles spécialisées
-du 2 septembre 2005 (Etat le 1er février 2011)
+du 2 septembre 2005 (Etat le 1er novembre 2011)
 
 Le Département fédéral de l’économie,
 vu les art. 7, al. 3, 8, al. 2, let. a et c, et 16, al. 3, de la loi du 11 septembre 1996
@@ -206,6 +206,8 @@ Télécommunications (Telecommunications)
 Systèmes industriels (Systems Engineering)
 Ingénierie de gestion (Engineering and Management)
 Aviation (Aviation)
+Industrial Design Engineering
+Optométrie (Optometry)
 
 b. Architecture, construction
 et planification (Architecture,
@@ -239,8 +241,9 @@ forestière
 Agronomie (Agronomy)
 Foresterie (Forestry)
 
-Nouvelle teneur selon le ch. I de l'O du DFE du 13 janv. 2011, en vigueur depuis le
-1er fév. 2011 (RO 2011 289).
+Nouvelle teneur selon le ch. I de l'O du DFE du 13 janv. 2011 (RO 2011 289). Mise à jour
+selon le ch. I de l’O du DFE du 30 sept. 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4569).
 
 Filières d'études, études postgrades et titres dans les hautes écoles spécialisées
 
@@ -294,6 +297,7 @@ Théâtre (Theatre)
 Arts visuels (Fine Arts)
 Médiation en art et design (Art and Design Communication)
 Cinéma (Cinema)
+Ecriture littéraire (Literary Writing)
 
 j. Psychologie appliquée
 (Applied Psychology)

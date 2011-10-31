@@ -4,8 +4,8 @@ sr: "414.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/610"
 title: "Verordnung des WBF vom 2. September 2005 über Studiengänge, Nachdiplomstudien und Titel an Fachhochschulen"
 lang: "de"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20110201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20110201-de-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20111101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20111101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Titel an Fachhochschulen
 
 414.712
 
-vom 2. September 2005 (Stand am 1. Februar 2011)
+vom 2. September 2005 (Stand am 1. November 2011)
 
 Das Eidgenössische Volkswirtschaftsdepartement,
 gestützt auf die Artikel 7 Absatz 3, 8 Absatz 2 Buchstaben a und c und
@@ -190,6 +190,8 @@ Telekommunikation (Telecommunications)
 Systemtechnik (Systems Engineering)
 Wirtschaftsingenieurwesen (Engineering and Management)
 Aviatik (Aviation)
+Industrial Design Engineering
+Optometrie (Optometry)
 
 b. Architektur, Bau- und
 Planungswesen
@@ -222,8 +224,8 @@ d. Land- und Forstwirtschaft
 Agronomie (Agronomy)
 Forstwirtschaft (Forestry)
 
-Fassung gemäss Ziff. I der V des EVD vom 13. Jan. 2011, in Kraft seit 1. Febr. 2011
-(AS 2011 289).
+Fassung gemäss Ziff. I der V des EVD vom 13. Jan. 2011 (AS 2011 289). Bereinigt
+gemäss Ziff. I der V vom 30. Sept. 2011, in Kraft seit 1. Nov. 2011 (AS 2011 4569).
 
 Studiengänge, Nachdiplomstudien und Titel an Fachhochschulen
 
@@ -275,6 +277,7 @@ bildende Kunst (Fine Arts)
 Vermittlung von Kunst und Design
 (Art and Design Communication)
 Film (Cinema)
+Literarisches Schreiben (Literary Writing)
 
 j. angewandte Psychologie
 (Applied Psychology)
