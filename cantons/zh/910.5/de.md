@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "910.5"
 title: "Verordnung über die Beiträge an die Umstellung von Landwirtschaftsbetrieben auf biologische Bewirtschaftungsweise"
 lang: "de"
-version: "2006-05-15"
-source: "https://www.lexfind.ch/tolv/121485/de"
+version: "2011-11-01"
+source: "https://www.lexfind.ch/tolv/121488/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21960"
 format: "pdf"
 ---
@@ -40,7 +40,7 @@ einem Betriebsbeitrag. Beide werden als Jahresbeiträge ausbezahlt.
 bauflächen, Fr. 2 für Futterbauflächen (Natur- und Kunstwiesen) und
 Fr. 18 für Spezialkulturen. Überschreitet die anrechenbare Betriebsfläche 30 ha oder übersteigt der Tierbestand den Wert von 45 GVE,
 werden die vorstehenden Ansätze gemäss Art. 20 Abs. 1 der Direktzahlungsverordnung (DZV)4 abgestuft.7
-1. 10. 06 - 54
+1. 1. 12 - 75
 
 1
 
@@ -72,11 +72,11 @@ Bewirtschafter
 verfügen und seinen zivilrechtlichen Wohnsitz im Kanton haben.
 
 D. Verfahren
-Zuständigkeit
+Zuständigkeiten
 
-§ 8. 1 Der Vollzug dieser Verordnung obliegt dem Amt für Landschaft und Natur6, soweit durch Gesetz oder Verordnung nichts anderes bestimmt ist.
-2 Die Baudirektion10 kann die in dieser Verordnung umschriebenen
-Aufgaben privaten Organisationen übertragen.
+§ 8.11 1 Der Vollzug dieser Verordnung obliegt dem Amt für Landschaft und Natur (ALN), soweit durch Gesetz oder Verordnung nichts
+anderes bestimmt ist.
+2 Das ALN kann zur Erfüllung der in dieser Verordnung umschriebenen Aufgaben private Organisationen beiziehen.
 
 Beitragsgesuch
 
@@ -84,10 +84,10 @@ Beitragsgesuch
 kantonalen Beratungsstelle für biologischen Landbau an der Landwirtschaftlichen Schule Strickhof (Beratungsstelle) einzureichen. Sie
 legt in Zusammenarbeit mit dem Gesuchsteller und der Zentralstelle
 für Ackerbau ein Betriebsdossier an. Dazu gehören:
-a. ein Verzeichnis der Parzellen und Parzellenteile des Umstellungsbetriebs mit den genauen Flächenangaben und einem Übersichtsplan;
+a. ein Verzeichnis der Parzellen und Parzellenteile des Umstellungsbetriebs mit den genauen Flächenangaben und einem Übersichtsplan,
 b.8 eine vom Gesuchsteller unterzeichnete Erklärung, in der er sich
 verpflichtet, die im Verzeichnis aufgeführten Parzellen und Parzellenteile während mindestens sechs Jahren gemäss Bio-Verordnung zu bewirtschaften und seinen Betrieb durch eine anerkannte
-Zertifizierungsstelle kontrollieren zu lassen;
+Zertifizierungsstelle kontrollieren zu lassen,
 
 2
 
@@ -95,18 +95,16 @@ Biologische Bewirtschaftung, Umstellungsbeiträge – V
 
 910.5
 
-c.8 die Kopien allfälliger Pacht-, Betriebsgemeinschafts- und Tierhaltergemeinschaftsverträge;
+c.8 die Kopien allfälliger Pacht-, Betriebsgemeinschafts- und Tierhaltergemeinschaftsverträge,
 d. der Nachweis des Gesuchstellers über seine Kenntnisse im biologischen Landbau.
 § 10. 1 Nach Prüfung des Gesuchs stellt die Beratungsstelle die Antrag
-Unterlagen mit einem begründeten Antrag dem Amt für Landschaft
-und Natur6 zu.
+Unterlagen mit einem begründeten Antrag dem ALN11 zu.
 2 Die Beitragsverfügung führt die vom Bewirtschafter gemäss § 9
 lit. b eingegangene Verpflichtung als Bedingung auf.
-§ 11. 1 Die Beratungsstelle legt im Einvernehmen mit dem Ge- Umstellungssuchsteller das Datum der Umstellungseinleitung fest. Es fällt in der periode
-Regel mit einem Vegetationsbeginn zusammen.
-2 Dauert die Umstellung länger als zwei Jahre, bestimmt das Amt
-für Landschaft und Natur6 auf Antrag der Beratungsstelle und nach
-Absprache mit dem Gesuchsteller, für welche beiden Jahre die Beiträge ausgerichtet werden.
+§ 11. 1 Die Beratungsstelle legt im Einvernehmen mit dem Gesuch- Umstellungssteller das Datum der Umstellungseinleitung fest. Es fällt in der Regel periode
+mit einem Vegetationsbeginn zusammen.
+2 Dauert die Umstellung länger als zwei Jahre, bestimmt das ALN11
+auf Antrag der Beratungsstelle und nach Absprache mit dem Gesuchsteller, für welche beiden Jahre die Beiträge ausgerichtet werden.
 3 . . .9
 § 12. Die Umstellung wird von der Beratungsstelle begleitet und Kontrollen
 überwacht. Die Vollzugsorgane haben nach der Umstellungseinleitung
@@ -125,18 +123,16 @@ Auflagen kein Verschulden trägt, ganz oder teilweise verzichtet werden.
 E. Schlussbestimmungen
 § 15. 1 Betriebe, welche die Umstellung auf biologischen Land- Übergangsbau zwischen dem 1. Januar 1990 und dem Erlass dieser Verordnung bestimmung
 eingeleitet haben, können bis Ende 1993 ein Beitragsgesuch stellen.
-1. 10. 06 - 54
+2 Nach einer Betriebskontrolle stellt die Beratungsstelle dem ALN11
+begründeten Antrag. Ist die Umstellung bereits abgeschlossen, wird die
+Gesamtsumme der Jahresbeiträge als einmalige Zahlung ausgerichtet.
+1. 1. 12 - 75
 
 3
 
 910.5
 
 Biologische Bewirtschaftung, Umstellungsbeiträge – V
-
-2 Nach einer Betriebskontrolle stellt die Beratungsstelle dem Amt
-für Landschaft und Natur6 begründeten Antrag. Ist die Umstellung
-bereits abgeschlossen, wird die Gesamtsumme der Jahresbeiträge als
-einmalige Zahlung ausgerichtet.
 
 § 16. Diese Verordnung tritt auf den 1. November 1993 in Kraft.
 
@@ -158,6 +154,8 @@ LS 910.1.
 2000.
 10 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft
 seit 15. Mai 2006.
+11 Fassung gemäss RRB vom 24. August 2011 (OS 66, 631; ABl 2011, 2320). In
+Kraft seit 1. November 2011.
 2
 
 4
