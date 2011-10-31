@@ -3,17 +3,17 @@ jurisdiction: "ZH"
 number: "712.11"
 title: "Abfallverordnung"
 lang: "de"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/122048/de"
+version: "2011-11-01"
+source: "https://www.lexfind.ch/tolv/122053/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22034"
 format: "pdf"
 ---
 
-Abfallverordnung
+Abfallverordnung (AbfV)
 
 712.11
 
-Abfallverordnung
+Abfallverordnung (AbfV)6
 (vom 24. November 1999)1, 2
 Der Regierungsrat beschliesst:
 
@@ -21,109 +21,144 @@ I. Allgemeine Bestimmungen
 § 1. Kantonale und kommunale Amtsstellen, Betriebe sowie un- Bindung des
 selbstständige Anstalten beachten bei allen Tätigkeiten die Grund- Gemeinwesens
 sätze der Abfallwirtschaft, insbesondere
-a) bei der Planung, Ausschreibung und Erstellung von Hoch- und
-Tiefbauten sowie von technischen Anlagen,
-b) beim Unterhalt von Bauten und Anlagen, wie Gebäuden, Strassen,
+a. bei der Planung, Ausschreibung und Erstellung von Hoch- und Tiefbauten sowie von technischen Anlagen,
+b. beim Unterhalt von Bauten und Anlagen, wie Gebäuden, Strassen,
 Grünanlagen,
-c) beim Einkauf und der Verwendung von Maschinen, Mobilien,
-Fahrzeugen, Reinigungs- und Verbrauchsmaterialien,
-d) bei der Vergabe von Aufträgen.
-§ 2. Eine kantonale Errichtungsbewilligung und eine kantonale Errichtungsbewilligung
+c. beim Einkauf und der Verwendung von Maschinen, Mobilien, Fahrzeugen, Reinigungs- und Verbrauchsmaterialien,
+d. bei der Vergabe von Aufträgen.
+§ 2.6 1 Eine kantonale Errichtungsbewilligung und eine kantonale Errichtungsbewilligung
 Betriebsbewilligung sind erforderlich für
-und Betriebsa) Deponien,
+und Betriebsa. Deponien,
 bewilligung
-b) Anlagen zur thermischen Behandlung von Abfällen, insbesondere
+b. Anlagen zur thermischen Behandlung von Abfällen, insbesondere
 Verbrennungsanlagen,
-c) weitere Abfallanlagen, sofern sie der Umweltverträglichkeitsprüfung unterstehen.
-Die Baudirektion ist die kantonale Bewilligungsbehörde. Sie legt
-durch Richtlinien oder im Einzelfall fest, welche Angaben und Unterlagen zusammen mit dem Gesuch einzureichen sind.
-Die Betriebsbewilligung wird erteilt, wenn die Bauten und Anlagen erstellt sind. Erfordern wichtige Gründe eine vorzeitige Aufnahme der betrieblichen Tätigkeiten, kann eine vorläufige Betriebsbewilligung erteilt werden, sofern die Massnahmen zum Schutze der
-Umwelt getroffen sind.
-§ 3. Die Gemeinden sorgen für die getrennte Sammlung der Sied- Pflicht zur
-lungsabfälle Glas, Metall und Papier sowie von Altöl aus Haushalten. getrennten
+c. weitere Abfallanlagen, sofern sie der Umweltverträglichkeitsprüfung unterstehen.
+2 Die Betriebsbewilligung wird erteilt, wenn die Bauten und Anlagen erstellt sind. Erfordern wichtige Gründe eine vorzeitige Aufnahme
+der betrieblichen Tätigkeiten, kann eine vorläufige Betriebsbewilligung erteilt werden, sofern die Massnahmen zum Schutze der Umwelt
+getroffen sind.
+§ 3. 1 Die Gemeinden sorgen für die getrennte Sammlung der Pflicht zur
+Siedlungsabfälle Glas, Metall und Papier sowie von Altöl aus Haus- getrennten
 Sammlung
-Die Gemeinden können die getrennte Sammlung weiterer Siedlungsabfälle vorschreiben.
+halten.
+2 Die Gemeinden können die getrennte Sammlung weiterer Siedlungsabfälle vorschreiben.
+3 Die getrennt zu sammelnden Siedlungsabfälle sind von der Inhaberin oder vom Inhaber nach den Vorschriften der Gemeinde der entsprechenden Sammlung zuzuführen.
 
-1.1.01 - 31
+1. 1. 12 - 75
 
 1
 
 712.11
 
-Abfallverordnung
+Abfallverordnung (AbfV)
 
-Die getrennt zu sammelnden Siedlungsabfälle sind von der Inhaberin oder vom Inhaber nach den Vorschriften der Gemeinde der entsprechenden Sammlung zuzuführen.
 Altlasten
 
-§ 4. Für den Vollzug der Bestimmungen über Altlasten ist die
-Baudirektion zuständig.
-Anordnungen über den Vollzug der Bestimmungen über Altlasten
-können im Grundbuch angemerkt werden.
+§ 4.6 Anordnungen über den Vollzug der Bestimmungen über
+Altlasten können im Grundbuch angemerkt werden.
+
+Zuständigkeiten
+
+§ 4 a.5 1 Die Baudirektion ist zuständig für
+a. das Erteilen der Errichtungs- und der Betriebsbewilligung nach
+§ 2,
+b. die Verpflichtung zur Einrichtung eines Bahntransports nach § 22
+des Abfallgesetzes3,
+c. den Erlass von technischen und organisatorischen Richtlinien und
+Weisungen.
+2 Das Amt für Abfall, Wasser, Energie und Luft (AWEL) ist die
+kantonale Fachstelle für Abfallwirtschaft. Es ist zuständig für die übrigen Aufgaben, die gemäss Abfallgesetz3 der zuständigen Direktion des
+Regierungsrates übertragen sind. Insbesondere
+a. überwacht es die Erfüllung der den Gemeinden und den Privaten
+gemäss den eidgenössischen und kantonalen Vorschriften über die
+Abfallwirtschaft auferlegten Verpflichtungen,
+b. berät und informiert es die Gemeinden und Privaten in Fragen der
+Abfallwirtschaft,
+c. beschafft es zusammen mit den Gemeinden die zum Vollzug des
+Abfallgesetzes3 notwendigen Daten,
+d. vollzieht es die Bestimmungen über Altlasten und belastete Bauabfälle,
+e. stellt es die zuständige kantonale Behörde gemäss der Verordnung
+über den Verkehr mit Abfällen vom 22. Juni 20054 dar.
 
 II. Rücknahme- und Ablieferungspflicht von Waren und Verpackungen
 Rücknahmepflichtige
 Hersteller
 und Händler
 
-§ 5. Rücknahmepflichtige Hersteller und Händler sind Produzenten sowie Grosshandels- und Detailhandelsbetriebe mit Betriebsstätten im Kanton Zürich, die Waren und Verpackungen gemäss den
-§§ 6 und 7 an private Endverbraucherinnen und Endverbraucher abgeben.
+§ 5. Rücknahmepflichtige Hersteller und Händler sind Produzenten sowie Grosshandels- und Detailhandelsbetriebe mit Betriebsstätten im Kanton Zürich, die Waren und Verpackungen gemäss den §§ 6
+und 7 an private Endverbraucherinnen und Endverbraucher abgeben.
 
 Waren mit
 Rücknahmepflicht
 
-§ 6. Der Rücknahmepflicht unterliegen folgende Waren und ihre
+§ 6. 1 Der Rücknahmepflicht unterliegen folgende Waren und ihre
 Bestandteile:
-a) Fahrzeuge, wie Autos, Motorräder, Fahrräder,
-b) sperrige Gegenstände, wie Skis, Klaviere, Möbel, Teppiche,
-c) Waren, die zu Sonderabfällen werden, wenn sie nicht mehr bestimmungsgemäss gebraucht werden, wie Farben, Lösungsmittel, Entladungslampen, ausgenommen Altöl.
-Hersteller und Händler sind verpflichtet, Fahrzeuge der von ihnen
-vertriebenen Marken gemäss Abs. 1 lit. a von privaten Endverbraucherinnen und Endverbrauchern zurückzunehmen, wenn sie als Abfall
-anfallen. Ist die Rücknahme mit dem Kauf eines vergleichbaren Fahrzeugs verbunden, sind die Hersteller und Händler verpflichtet, Fahrzeuge jeder Marke zurückzunehmen.
-Hersteller und Händler sind verpflichtet, Gegenstände gemäss Abs.
-1 lit. b von privaten Endverbraucherinnen und Endverbrauchern beim
-Kauf einer vergleichbaren Ware jeder Marke zurückzunehmen.
-Hersteller oder Händler sind verpflichtet, Waren der von ihnen
-vertriebenen Marken gemäss Abs. 1 lit. c von privaten Endverbraucherinnen und Endverbrauchern zurückzunehmen.
-Als sperrig gelten Waren oder Gegenstände, die wegen ihrer Grösse
-oder ihres Gewichts nicht in einen 35-Liter-Kehrichtsack passen.
+a. Fahrzeuge, wie Autos, Motorräder, Fahrräder,
+b. sperrige Gegenstände, wie Skis, Klaviere, Möbel, Teppiche,
+c. Waren, die zu Sonderabfällen werden, wenn sie nicht mehr bestimmungsgemäss gebraucht werden, wie Farben, Lösungsmittel, Entladungslampen, ausgenommen Altöl.
 
-Verpackungen
-mit Rückbehaltepflicht
-
-§ 7. Die unentgeltliche Rückbehaltepflicht besteht, wenn die privaten Endverbraucherinnen und Endverbraucher sich unmittelbar
-beim Erwerb der Ware der Verpackung entledigen.
 2
 
-Abfallverordnung
+Abfallverordnung (AbfV)
 
 712.11
 
-Sperrige Verpackungen, die wegen ihrer Grösse oder ihres Gewichts nicht in einen 35-Liter-Kehrichtsack passen, können auch
-später zurückgegeben werden.
-§ 8. Waren gemäss § 6 Abs. 1 lit. a sind von den Inhaberinnen und Ablieferung
-Inhabern einem rücknahmepflichtigen Hersteller oder Händler abzu- der Ware
-geben.
-Waren gemäss § 6 Abs. 1 lit. b und c können auch an weitere dafür
+2 Hersteller und Händler sind verpflichtet, Fahrzeuge der von ihnen
+vertriebenen Marken gemäss Abs. 1 lit. a von privaten Endverbraucherinnen und Endverbrauchern zurückzunehmen, wenn sie als Abfall
+anfallen. Ist die Rücknahme mit dem Kauf eines vergleichbaren Fahrzeugs verbunden, sind die Hersteller und Händler verpflichtet, Fahrzeuge jeder Marke zurückzunehmen.
+3 Hersteller und Händler sind verpflichtet, Gegenstände gemäss
+Abs. 1 lit. b von privaten Endverbraucherinnen und Endverbrauchern
+beim Kauf einer vergleichbaren Ware jeder Marke zurückzunehmen.
+4 Hersteller oder Händler sind verpflichtet, Waren der von ihnen
+vertriebenen Marken gemäss Abs. 1 lit. c von privaten Endverbraucherinnen und Endverbrauchern zurückzunehmen.
+5 Als sperrig gelten Waren oder Gegenstände, die wegen ihrer
+Grösse oder ihres Gewichts nicht in einen 35-Liter-Kehrichtsack passen.
+
+§ 7. 1 Die unentgeltliche Rückbehaltepflicht besteht, wenn die pri- Verpackungen
+vaten Endverbraucherinnen und Endverbraucher sich unmittelbar beim mit Rückbehaltepflicht
+Erwerb der Ware der Verpackung entledigen.
+2 Sperrige Verpackungen, die wegen ihrer Grösse oder ihres Gewichts nicht in einen 35-Liter-Kehrichtsack passen, können auch später
+zurückgegeben werden.
+§ 8. 1 Waren gemäss § 6 Abs. 1 lit. a sind von den Inhaberinnen Ablieferung
+und Inhabern einem rücknahmepflichtigen Hersteller oder Händler der Ware
+abzugeben.
+2 Waren gemäss § 6 Abs. 1 lit. b und c können auch an weitere dafür
 vorgesehene Stellen, wie an kommunale Sammlungen oder Sammelstellen, abgegeben werden.
-§ 9. Der Hersteller oder Händler darf für die Rücknahme ein Entgelt
+§ 9. 1 Der Hersteller oder Händler darf für die Rücknahme ein Entgelt
 angemessenes Entgelt verlangen, sofern das Bundesrecht dies nicht
 ausschliesst. Das Entgelt kann beim Verkauf oder bei der Rücknahme
 erhoben werden.
-Als angemessen gilt ein Entgelt, das die Kosten für die Sammlung,
+2 Als angemessen gilt ein Entgelt, das die Kosten für die Sammlung,
 die Lagerung, den Transport, die Behandlung der Waren und Verpackungen sowie eine marktübliche Gewinnmarge umfasst.
-Die rücknahmepflichtigen Hersteller und Händler haben der Baudirektion auf Verlangen Auskunft über die Berechnung des Entgelts
-zu geben.
-§ 10. Kleinbetriebe sind zur Rücknahme im Sinne der §§ 6 und 7 Erleichtefür jene Waren und Verpackungen verpflichtet, die sie selbst verkauft rungen für
-haben. Ist die Rücknahme mit dem Kauf einer vergleichbaren Ware Kleinbetriebe
+3 Die rücknahmepflichtigen Hersteller und Händler haben dem
+AWEL auf Verlangen Auskunft über die Berechnung des Entgeltes zu
+geben.6
+
+1. 1. 12 - 75
+
+3
+
+712.11
+Erleichterungen für
+Kleinbetriebe
+
+Abfallverordnung (AbfV)
+
+§ 10. 1 Kleinbetriebe sind zur Rücknahme im Sinne der §§ 6 und 7
+für jene Waren und Verpackungen verpflichtet, die sie selbst verkauft
+haben. Ist die Rücknahme mit dem Kauf einer vergleichbaren Ware
 verbunden, so gilt § 6 uneingeschränkt.
-Als Kleinbetriebe gelten Detailhandelsbetriebe mit einer Verkaufsfläche von weniger als 30 m2 und mit weniger als drei Vollzeitstellen.
+2 Als Kleinbetriebe gelten Detailhandelsbetriebe mit einer Verkaufsfläche von weniger als 30 m2 und mit weniger als drei Vollzeitstellen.
 
 1
-2
 
 OS 56, 341. In Kraft seit 1. Januar 2001 (OS 56, 350).
 Vom Kantonsrat am 5. Juni 2000, vom Bund am 9. August 2000 genehmigt.
+3 LS 712.1.
+4 SR 814.610.
+5 Eingefügt durch RRB vom 24. August 2011 (OS 66, 612; ABl 2011, 2320). In
+Kraft seit 1. November 2011.
+6 Fassung gemäss RRB vom 24. August 2011 (OS 66, 612; ABl 2011, 2320). In
+Kraft seit 1. November 2011.
+2
 
-1.1.01 - 31
-
-3
+4
