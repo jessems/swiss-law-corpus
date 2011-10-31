@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "715.1"
 title: "Verordnung über den Vollzug der Chemikaliengesetzgebung"
 lang: "de"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/131752/de"
+version: "2011-11-01"
+source: "https://www.lexfind.ch/tolv/131756/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23446"
 format: "pdf"
 ---
@@ -18,29 +18,30 @@ Verordnung
 (vom 6. Juni 2007)1
 Der Regierungsrat,
 gestützt auf Art. 32 des Chemikaliengesetzes vom 15. Dezember 2000
-(ChemG)8, Art. 36 des Umweltschutzgesetzes vom 7. Oktober 198311,
-Art. 45 des Gewässerschutzgesetzes vom 24. Januar 199112, Art. 178
-des Landwirtschaftsgesetzes vom 29. April 199814 und auf § 72 des
-Gesundheitsgesetzes vom 4. November 19622,
+(ChemG)7, Art. 45 des Gewässerschutzgesetzes vom 24. Januar 199111
+und Art. 178 Abs. 2 des Landwirtschaftsgesetzes vom 29. April 199813,16
 beschliesst:
 § 1. 1 Diese Verordnung regelt den Vollzug von Bundesrecht im Geltungsbereich
 Bereich gefährlicher Stoffe, Zubereitungen, Gegenstände, Biozidprodukte, Pflanzenschutzmittel und Dünger (Chemikalien).
 2 Für die Kontrollen im Geltungsbereich der Sprengstoffgesetzgebung gilt die Verordnung über den Vollzug des Sprengstoffrechts des
-Bundes3.
-3 Das kantonale Feuerpolizeirecht7 bleibt vorbehalten.
+Bundes2.
+3 Das kantonale Feuerpolizeirecht6 bleibt vorbehalten.
 § 2. 1 Die Direktionen nehmen je in ihrem Zuständigkeitsbereich Zuständigkeiten
-die dem Kanton aus der Chemikaliengesetzgebung erwachsenden a. Grundsätze
-Vollzugsaufgaben wahr, wobei sie soweit nötig andere Fachstellen
-beiziehen können.
+die dem Kanton aus der Chemikaliengesetzgebung erwachsenden Voll- a. Grundsätze
+zugsaufgaben wahr, wobei sie soweit nötig andere Fachstellen beiziehen können.
 2 Für die Überwachung der umweltgerechten Verwendung von
-Chemikalien sowie von diesbezüglichen spezifischen Verwendungsbeschränkungen und -verboten in den Anhängen der ChemikalienRisikoreduktions-Verordnung (ChemRRV)13 ist jede Behörde im
-Rahmen ihres entsprechenden Aufgabengebietes beim Vollzug des
-Umweltschutzrechts zuständig. Vorbehalten bleiben Regelungen über
-kommunale Zuständigkeiten im Bereich der Überwachung der umweltgerechten Verwendung von Chemikalien.
+Chemikalien sowie von diesbezüglichen spezifischen Verwendungsbeschränkungen und -verboten in den Anhängen der ChemikalienRisikoreduktions-Verordnung vom 18. Mai 2005 (ChemRRV)12 ist jede
+Behörde im Rahmen ihres entsprechenden Aufgabengebietes beim
+Vollzug des Umweltschutzrechts zuständig. Vorbehalten bleiben Regelungen über kommunale Zuständigkeiten im Bereich der Überwachung
+der umweltgerechten Verwendung von Chemikalien.16
 3 Die Zuständigkeiten für die besonderen kantonalen Aufgaben
-gemäss den Anhängen der ChemRRV13 sind im Anhang dieser Verordnung aufgeführt.
+gemäss den Anhängen der ChemRRV12 sind im Anhang dieser Verordnung aufgeführt.
+§ 3. 1 Das Kantonale Laboratorium16 Zürich ist die kantonale Fach- b. Fachstelle für
+stelle für Chemikalien. Die Fachstelle ist Ansprechstelle für die Bun- Chemikalien
+desbehörden und sorgt für die Koordination des Vollzugs der Chemikaliengesetzgebung (Art. 31 und 32 ChemG7).
+2 Die Betriebe melden der Fachstelle die Chemikalien-Ansprechperson gemäss Art. 25 Abs. 2 ChemG7.
 
-1. 4. 09 - 64
+1. 1. 12 - 75
 
 1
 
@@ -48,25 +49,21 @@ gemäss den Anhängen der ChemRRV13 sind im Anhang dieser Verordnung aufgeführt
 
 Verordnung über den Vollzug der Chemikaliengesetzgebung
 
-b. Fachstelle für
-Chemikalien
+c. Kantonales
+Laboratorium
 
-§ 3. 1 Das Kantonale Labor Zürich ist die kantonale Fachstelle
-für Chemikalien. Die Fachstelle ist Ansprechstelle für die Bundesbehörden und sorgt für die Koordination des Vollzugs der Chemikaliengesetzgebung (Art. 31 und 32 ChemG8).
-2 Die Betriebe melden der Fachstelle die Chemikalien-Ansprechperson gemäss Art. 25 Abs. 2 ChemG8.
-
-c. Gesundheitsdirektion
-
-§ 4. Die Gesundheitsdirektion
+§ 4. Das Kantonale Laboratorium16
 a. kontrolliert den Markt und führt die daraus erforderlichen Massnahmen durch:
-1. bei Stoffen, Zubereitungen und Gegenständen im Geltungsbereich der Chemikalienverordnung (Art. 100, 101, 102
-ChemV)9, der Biozidprodukteverordnung (Art. 58, 59 VBP)10
-und der Anhänge der Chemikalien-Risikoreduktions-Verordnung (Art. 18, 19 ChemRRV)13, soweit keine andere Zuständigkeit festgelegt ist,
-2. nach der Pflanzenschutzmittelverordnung (Art. 64 PSMV)15,
-3. bei Handelsdüngern nach der Dünger-Verordnung (Art. 29
-DüV)16,
+1. bei Stoffen, Zubereitungen und Gegenständen im Geltungsbereich der Chemikalienverordnung vom 18. Mai 2005 (Art. 100,
+101 und 102 ChemV)8, der Biozidprodukteverordnung vom
+18. Mai 2005 (Art. 58 und 59 VBP)9 und der Anhänge der
+ChemRRV (Art. 18 und 19 ChemRRV)12, soweit keine andere
+Zuständigkeit festgelegt ist,
+2. nach der Pflanzenschutzmittelverordnung vom 12. Mai 2010
+(Art. 64 PSMV)14,
+3. bei Handelsdüngern nach der Dünger-Verordnung vom 10. Januar 2001 (Art. 29 DüV)15,
 b. überwacht die Einhaltung der Vorschriften über den Umgang mit
-Chemikalien (Art. 103 ChemV9, Art. 58 VBP10, Art. 64 PSMV15):
+Chemikalien (Art. 103 ChemV8, Art. 58 VBP9, Art. 64 PSMV14):
 1. bei der Abgabe,
 2. hinsichtlich des Schutzes der Öffentlichkeit,
 3. bezüglich der Verwendungsverbote und -beschränkungen für
@@ -74,8 +71,7 @@ bestimmte Chemikalien, soweit keine andere Zuständigkeit
 festgelegt ist,
 c. kontrolliert die Einhaltung der personenbezogenen Vorschriften in
 den Bereichen:
-1. Sachkenntnis bei der Abgabe von besonders gefährlichen
-Chemikalien,
+1. Sachkenntnis bei der Abgabe von besonders gefährlichen Chemikalien,
 2. Fachbewilligungen bei der Verwendung von
 – Pflanzenschutzmitteln im Gartenbau,
 – Pflanzenschutzmitteln in besonderen Bereichen,
@@ -85,47 +81,54 @@ Chemikalien,
 – bei der Schädlingsbekämpfung mit Begasungsmitteln,
 – bei der Desinfektion von Badewasser in Gemeinschaftsbädern.
 
+d. AWEL und
+ALN
+
+§ 5.16 1 Das Amt für Abfall, Wasser, Energie und Luft (AWEL)
+und das Amt für Landschaft und Natur (ALN)
+a. überwachen und fördern den umweltgerechten Umgang und das
+umweltgerechte Verhalten (Art. 103 ChemV8),
+b. überwachen die vorschriftsgemässe Anwendung, die Anwendungsbeschränkungen und die Verwendungsverbote von Pflanzenschutzmitteln (Art. 80 PSMV14).
 2
 
 Verordnung über den Vollzug der Chemikaliengesetzgebung
 
 715.1
 
-§ 5. Die Baudirektion
-d. Baudirektion
-a. überwacht und fördert den umweltgerechten Umgang und das
-umweltgerechte Verhalten (Art. 103 ChemV9),
-b. kontrolliert die Rücknahme- und Rückgabeverpflichtungen, mit
-Ausnahme der Marktkontrolle (Art. 22 ChemG8, Art. 44 VBP10,
-Art. 51 PSMV15),
-c. bezeichnet eine Stelle, die in Notfällen mit drohender Gefahr für
-die Umwelt Zugriff auf das Produkteregister des Bundes hat
-(Art. 87 ChemV9),
-d. nimmt die Aufgaben bezüglich der Anwendungsbewilligungen für
-Pflanzenschutzmittel und Dünger wahr (Art. 4 ChemRRV13),
-e. vollzieht die Bestimmungen über Fachbewilligungen (Art. 7–11
-ChemRRV13) für die Verwendung von:
-1. Pflanzenschutzmitteln in der Landwirtschaft und im Wald,
-2. Kältemitteln,
-f. überwacht die vorschriftsgemässe Anwendung, die Anwendungsbeschränkungen und die Verwendungsverbote von Pflanzenschutzmitteln (Art. 64 PSMV15),
-g. kontrolliert den Import von pflanzlichem Vermehrungsmaterial
-mit unerlaubten Wirkstoffrückständen (Art. 50 PSMV15),
-h. informiert die Anmeldestelle über Ergebnisse von Erhebungen
-und Abklärungen zur Qualität der Innenraumluft (Art. 87 ChemV9),
-i. unterhält die Stellen für die Fachberatungen für Dünger und Pflanzenschutzmittel und vollzieht die Bestimmungen über die Fachberatung (Art. 20 ChemRRV13).
-§ 6. Die Volkswirtschaftdirektion vollzieht die Massnahmen in e. VolkswirtBetrieben und Bildungsstätten zum Schutz der Beschäftigten (Art. 25 schaftsdirektion
-Abs. 1 ChemG8, Art. 56, 70 Abs. 2, 72, 77 ChemV9, Art. 58 Abs. 2 Bst. e
-und f VBP10, Art. 44 Abs. 2, 45, 46 PSMV15).
-§ 7. Die Sicherheitsdirektion nimmt Meldungen über Diebstahl, f. SicherheitsVerlust und irrtümliche Abgabe von sehr giftigen, giftigen, ätzenden direktion
-oder explosionsgefährlichen Chemikalien entgegen und leitet diese
-weiter (Art. 82 ChemV9, Art. 45 VBP10, Art. 47 PSMV15).
+2
+
+Das AWEL
+a. kontrolliert die Rücknahme- und Rückgabeverpflichtungen, mit
+Ausnahme der Marktkontrolle (Art. 22 ChemG7, Art. 44 VBP9,
+Art. 70 PSMV14),
+b. bezeichnet eine Stelle, die in Notfällen mit drohender Gefahr für
+die Umwelt Zugriff auf das Produkteregister des Bundes hat (Art. 87
+ChemV8),
+c. informiert die Anmeldestelle über Ergebnisse von Erhebungen und
+Abklärungen zur Qualität der Innenraumluft (Art. 87 ChemV8),
+d. vollzieht die Bestimmungen über Fachbewilligungen für die Verwendung von Kältemitteln (Art. 7–11 ChemRRV12).
+3 Das ALN
+a. nimmt die Aufgaben im Zusammenhang mit den Anwendungsbewilligungen für Pflanzenschutzmittel und Dünger wahr (Art. 4
+ChemRRV12),
+b. kontrolliert den Import von pflanzlichem Vermehrungsmaterial
+mit unerlaubten Wirkstoffrückständen (Art. 33 PSMV14),
+c. unterhält die Stellen für die Fachberatungen für Dünger und Pflanzenschutzmittel und vollzieht die Bestimmungen über die Fachberatung (Art. 20 ChemRRV12),
+d. vollzieht die Bestimmungen über Fachbewilligungen für die Verwendung von Pflanzenschutzmitteln in der Landwirtschaft und im
+Wald (Art. 7–11 ChemRRV12).
+§ 6.16 Das Amt für Wirtschaft und Arbeit vollzieht die Massnah- e. Amt für
+men in Betrieben und Bildungsstätten zum Schutz der Beschäftigten Wirtschaft
+(Art. 25 Abs. 1 ChemG7, Art. 56, 70 Abs. 2, 72, 77 ChemV8, Art. 58 und Arbeit
+Abs. 2 Bst. e und f VBP9, Art. 59 Abs. 3, 61 und 63 PSMV14).
+§ 7.16 Die Kantonspolizei nimmt Meldungen über Diebstahl, Ver- f. Kantonslust und irrtümliche Abgabe von sehr giftigen, giftigen, ätzenden oder polizei
+explosionsgefährlichen Chemikalien entgegen und leitet diese weiter
+(Art. 82 ChemV8, Art. 45 VBP9, Art. 65 PSMV14).
 § 8. 1 Die Vollzugshandlungen sind gebührenpflichtig. Die Höhe Gebühren
-der Gebühr richtet sich nach der Gebührenordnung für die Verwaltungsbehörden4.
+der Gebühr richtet sich nach der Gebührenordnung für die Verwaltungsbehörden3.
 2 Nicht gebührenpflichtig sind:
 a. Kontrollen und Untersuchungen, die zu keinen Beanstandungen
 führen,
-
-1. 4. 09 - 64
+b. Auskünfte und Beratungen, die unter den allgemeinen Informations- und Beratungsauftrag fallen, sofern sie nicht mit einem besonderen Aufwand verbunden sind.
+1. 1. 12 - 75
 
 3
 
@@ -133,15 +136,10 @@ führen,
 
 Verordnung über den Vollzug der Chemikaliengesetzgebung
 
-b. Auskünfte und Beratungen, die unter den allgemeinen Informations- und Beratungsauftrag fallen, sofern sie nicht mit einem
-besonderen Aufwand verbunden sind.
-3 Für Kontrollen und Untersuchungen des Kantonalen Labors
-Zürich finden die Tarife der Verfügung über die Gebühren des Kantonalen Laboratoriums6 analog Anwendung.
-4 Die Gebührenordnung zum Vollzug des Umweltrechts5, das
-Reglement der Volkswirtschaftsdirektion vom 1. September 1992
-betreffend Gebührentarif für Arbeitsinspektion und Umweltschutz in
-Industrie und Gewerbe sowie Art. 29 Abs. 4 und 5 DüV16 bleiben
-vorbehalten.
+3 Für Kontrollen und Untersuchungen des Kantonalen Laboratoriums16 Zürich finden die Tarife der Verfügung über die Gebühren des
+Kantonalen Laboratoriums5 analog Anwendung.
+4 Die Gebührenordnung zum Vollzug des Umweltrechts4, das Reglement der Volkswirtschaftsdirektion vom 1. September 1992 betreffend Gebührentarif für Arbeitsinspektion und Umweltschutz in Industrie und Gewerbe sowie Art. 29 Abs. 4 und 5 DüV15 bleiben vorbehalten.
+
 Datenaustausch
 
 § 9. 1 Die für den Vollzug der Chemikaliengesetzgebung zuständigen Behörden sorgen für die gegenseitige Bekanntgabe von Daten,
@@ -160,21 +158,22 @@ Inkrafttreten
 1
 
 OS 62, 169. Begründung siehe ABl 2007, 1022.
-LS 810.1; heute § 45 des Gesundheitsgesetzes vom 2. April 2007.
-3 LS 552.5.
-8 SR 813.1.
-13 SR 814.81.
-4 LS 682.
-9 SR 813.11.
-14 SR 910.1.
-5 LS 710.2.
-10 SR 813.12.
-15 SR 916.161.
-6 LS 817.11.
-11 SR 814.01.
-16 SR 916.171.
-7 LS 861.
-12 SR 814.20.
+LS 552.5.
+3 LS 682.
+4 LS 710.2.
+5 LS 817.11.
+6 LS 861.
+7 SR 813.1.
+8 SR 813.11.
+9 SR 813.12.
+10 SR 814.01.
+11 SR 814.20.
+12 SR 814.81.
+13 SR 910.1.
+14 SR 916.161.
+15 SR 916.171.
+16 Fassung gemäss RRB vom 24. August 2011 (OS 66, 619; ABl 2011, 2320). In
+Kraft seit 1. November 2011.
 2
 
 4
@@ -183,36 +182,36 @@ Verordnung über den Vollzug der Chemikaliengesetzgebung
 
 715.1
 
-Anhang
+Anhang16
 Zuständigkeiten für die speziellen kantonalen Aufgaben gemäss den
-Anhängen der ChemRRV13
+Anhängen der ChemRRV12
 1. Gesundheitsdirektion
 Kontrolle der Information über Batterien und Akkumulatoren an
-Verkaufsstellen (Anhang 2.15 ChemRRV13).
-2. Baudirektion
-2.1 Lösungsmittel (Anhang 2.3 ChemRRV13):
-– Kontrolle der Verwendung in Anlagen zur Oberflächenbehandlung,
-– Kontrolle der Einhaltung des Vermischungsverbotes mit chlorierten Mitteln,
-– Kontrolle der Rücknahmepflicht von halogenierten Lösungsmitteln,
-– Festlegung von Verwertungspflichten.
-2.2 Biozidprodukte (Anhang 2.4 ChemRRV13):
-– Kontrolle der Verwendung von Holzschutzmitteln und Lagerung von behandeltem Holz in Grundwasser-Schutzzonen,
-– Kontrolle der Rücknahme- und Rückgabeverpflichtungen, mit
-Ausnahme der Marktkontrolle.
-2.3 Pflanzenschutzmittel (Anhang 2.5 ChemRRV13):
-– Festlegung von Verwendungseinschränkungen in den Zuströmbereichen Zu und Zo,
-– Kontrolle der Rücknahme- und Rückgabeverpflichtungen, mit
-Ausnahme der Marktkontrolle,
-– Ausnahmebewilligungen für die Verwendung von Pflanzenschutzmitteln im Wald.
-2.4 Dünger (Anhang 2.6 ChemRRV13):
-– Kontrolle der Anforderungen an Kompost, Gärgut, Presswasser,
-– Überwachung von Kompostierungs- und Vergärungsanlagen,
-– Durchführung der Bestimmungen über Klärschlamm,
-– Ausnahmebewilligungen für die Verwendung von Düngern in
-Schutzzonen,
-– Ausnahmebewilligungen für die Verwendung von Düngern im
-Wald.
-1. 4. 09 - 64
+Verkaufsstellen (Anhang 2.15 ChemRRV12).
+2. Amt für Abfall, Wasser, Energie und Luft (AWEL) sowie Amt für
+Landschaft und Natur (ALN)
+2.1 Lösungsmittel (Anhang 2.3 ChemRRV12):
+a. Kontrolle der Verwendung in Anlagen zur Oberflächenbehandlung (AWEL),
+b. Kontrolle der Einhaltung des Vermischungsverbotes mit chlorierten Mitteln (AWEL),
+c. Kontrolle der Rücknahmepflicht von halogenierten Lösungsmitteln (AWEL),
+d. Festlegung von Verwertungspflichten (AWEL).
+2.2 Biozidprodukte (Anhang 2.4 ChemRRV12):
+a. Kontrolle der Verwendung von Holzschutzmitteln und Lagerung
+von behandeltem Holz in Grundwasser-Schutzzonen (AWEL),
+b. Kontrolle der Rücknahme- und Rückgabeverpflichtungen, mit
+Ausnahme der Marktkontrolle (AWEL).
+2.3 Pflanzenschutzmittel (Anhang 2.5 ChemRRV12):
+a. Festlegung von Verwendungseinschränkungen in den Zuströmbereichen Zu und Zo (AWEL),
+b. Kontrolle der Rücknahme- und Rückgabeverpflichtungen, mit
+Ausnahme der Marktkontrolle (AWEL),
+c. Ausnahmebewilligungen für die Verwendung von Pflanzenschutzmitteln im Wald (ALN).
+2.4 Dünger (Anhang 2.6 ChemRRV12):
+a. Kontrolle der Anforderungen an Kompost, Gärgut, Presswasser (AWEL),
+b. Überwachung von Kompostierungs- und Vergärungsanlagen
+(AWEL),
+c. Durchführung der Bestimmungen über Klärschlamm (AWEL),
+
+1. 1. 12 - 75
 
 5
 
@@ -220,18 +219,20 @@ Wald.
 
 Verordnung über den Vollzug der Chemikaliengesetzgebung
 
-2.5 Auftaumittel (Anhang 2.7 ChemRRV13):
-– Festlegung der Verwendung von Auftaumitteln im öffentlichen
-Bereich.
-2.6 Kältemittel (Anhang 2.10 ChemRRV13):
-– Kontrolle der Entsorgungsbetriebe,
-– Erteilung von Bewilligungen für Anlagen mit stabilen Kältemitteln,
-– Überwachung der Vorschriften über Dichtigkeitskontrolle,
-Meldepflichten und Wartungsheft.
-2.7 Brennstoffzusätze (Anhang 2.13 ChemRRV13):
-– Kontrolle der Zusätze.
-2.8 Batterien und Akkumulatoren (Anhang 2.15 ChemRRV13):
-– Kontrolle der Rücknahme- und Rückgabeverpflichtungen, mit
-Ausnahme der Marktkontrolle.
+d. Ausnahmebewilligungen für die Verwendung von Düngern in
+Schutzzonen (AWEL),
+e. Ausnahmebewilligungen für die Verwendung von Düngern im
+Wald (ALN).
+2.5 Auftaumittel (Anhang 2.7 ChemRRV12):
+Festlegung der Verwendung von Auftaumitteln im öffentlichen Bereich (AWEL).
+2.6 Kältemittel (Anhang 2.10 ChemRRV12):
+a. Kontrolle der Entsorgungsbetriebe (AWEL),
+b. Erteilung von Bewilligungen für Anlagen mit stabilen Kältemitteln (AWEL),
+c. Überwachung der Vorschriften über Dichtigkeitskontrolle,
+Meldepflichten und Wartungsheft (AWEL).
+2.7 Brennstoffzusätze (Anhang 2.13 ChemRRV12):
+Kontrolle der Zusätze (AWEL).
+2.8 Batterien und Akkumulatoren (Anhang 2.15 ChemRRV12):
+Kontrolle der Rücknahme- und Rückgabeverpflichtungen, mit Ausnahme der Marktkontrolle (AWEL).
 
 6
