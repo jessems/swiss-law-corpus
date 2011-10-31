@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/525"
 title: "Ordonnance du 26 septembre 2003 sur l'informatique et la télécommunication dans l'administration fédérale (Ordonnance sur l'informatique dans l'administration fédérale, OIAF)"
 short: "OIAF"
 lang: "fr"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/525/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-525-20100301-fr-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/525/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-525-20111101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans l’administration fédérale
 172.010.58
 
 (Ordonnance sur l’informatique dans l’administration fédérale, OIAF)
-du 26 septembre 2003 (Etat le 1er mars 2010)
+du 26 septembre 2003 (Etat le 1er novembre 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 43 et 47 de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -79,7 +79,7 @@ RS 172.010
 172.010.58
 Art. 3
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 Définitions
 
@@ -214,7 +214,7 @@ mesures de sécurité nécessaires.
 172.010.58
 Art. 9
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 Rapports et communication
 
@@ -245,6 +245,39 @@ affectant les infrastructures de l’information.
 
 travail sont définis.
 
+Section 42
+Collaboration avec les cantons dans le domaine des applications
+spécialisées de police
+Art. 10a
+1 Les services de la Confédération qui utilisent des applications spécialisées de
+
+police travaillent avec les cantons à rendre compatibles entre elles les applications
+fédérales et cantonales.
+2 Les modalités de cette collaboration, notamment la création d’organes communs à
+
+la Confédération et aux cantons, sont fixées dans une convention passée avec les
+cantons.
+3 Dans le cadre de la présente ordonnance et de la convention passée avec les
+
+cantons, les départements concernés peuvent conclure des conventions d’exécution
+pour différents projets visant à rendre compatibles entre elles les applications spécialisées de police.
+
+2
+
+4
+
+Introduite par le ch. 1 de l’O du 16 sept. 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4491).
+
+Informatique et télécommunication
+
+172.010.58
+
+4 Ils informent les organes communs des projets en cours et futurs visés à l’al. 3 et
+
+s’assurent que les décisions prises par lesdits organes soient respectées lors du
+développement des applications spécialisées de police.
+
 Chapitre 2 Organisation et compétences
 Section 1
 Conseil de l’informatique, Unité de stratégie informatique et
@@ -253,8 +286,7 @@ Art. 11
 
 Conseil de l’informatique de la Confédération (CI)
 
-Le CI est responsable de la stratégie générale concernant les TIC au sein de
-l’administration fédérale.
+Le CI est responsable de la stratégie générale concernant les TIC au sein de l’administration fédérale.
 Art. 12
 
 Organisation du CI
@@ -273,12 +305,6 @@ le secrétaire général du DFF.
 3 Le CI décide si d’autres unités qui s’engagent à respecter la présente ordonnance
 
 ainsi que les directives et les prescriptions fondées sur celle-ci peuvent aussi déléguer au CI un représentant ayant le droit de vote.
-4
-
-Informatique et télécommunication
-
-172.010.58
-
 4 Il est habilité à prendre une décision lorsque la majorité des membres ayant le droit
 
 de vote sont présents.
@@ -315,8 +341,13 @@ nistration fédérale.
 a.
 
 il fixe les prescriptions informatiques pour l’administration fédérale, surveille leur mise en oeuvre dans les départements et à la Chancellerie fédérale
-et définit les conditions dans lesquelles il peut être dérogé à ces prescriptions;
+5
 
+172.010.58
+
+Organisation de l’administration fédérale
+
+et définit les conditions dans lesquelles il peut être dérogé à ces prescriptions;
 b.
 
 il accorde des dérogations à l’application des prescriptions informatiques;
@@ -359,12 +390,6 @@ il garantit l’exploitation d’une centrale d’enregistrement et d’analyse 
 3 Le CI peut mettre sur pied une conférence des bénéficiaires de prestations visant à
 
 coordonner les besoins en matière de prestations interdépartementales.
-5
-
-172.010.58
-
-Organisation de l'administration fédérale
-
 4 Il édicte des ordonnances administratives dans le cadre de ses tâches.
 5 Il peut déléguer des décisions accessoires, en particulier celles qui concernent des
 
@@ -397,6 +422,8 @@ Unité de stratégie informatique de la Confédération (USIC)
 1 L’USIC est l’organe d’état-major du CI.
 2 L’USIC assume en particulier les tâches suivantes:
 
+6
+
 a.
 
 elle élabore les directives relatives à l’informatique et les soumet au CI;
@@ -404,6 +431,10 @@ elle élabore les directives relatives à l’informatique et les soumet au CI;
 b.
 
 elle coordonne la mise en œuvre des directives informatiques et des décisions du CI;
+
+Informatique et télécommunication
+
+172.010.58
 
 c.
 
@@ -420,18 +451,13 @@ e.
 
 elle dirige des programmes informatiques;
 
-f.2
+f.3
 
 elle gère la Direction opérationnelle de la cyberadministration suisse;
 
-g. 3 elle gère le Service des technologies de l’information dans les marchés
+g.4 elle gère le Service des technologies de l’information dans les marchés
 publics.
 3 Dans le domaine de la sécurité informatique, l’USIC assume les tâches suivantes:
-
-2
-3
-
-6
 
 a.
 
@@ -442,21 +468,12 @@ b.
 elle examine, en tant qu’expert mandaté par un département, la Chancellerie
 fédérale ou le CI, les incidents présumés ou avérés en relation avec la sécurité;
 
-Introduite par le ch. 2 de l'annexe à l'O du 17 fév. 2010 sur l'organisation du Département
-fédéral des finances, en vigueur depuis le 1er mars 2010 (RS 172.215.1).
-Introduite par le ch. 2 de l'annexe à l'O du 17 fév. 2010 sur l'organisation du Département
-fédéral des finances, en vigueur depuis le 1er mars 2010 (RS 172.215.1).
-
-Informatique et télécommunication
-
-172.010.58
-
-c. 4 elle désigne le responsable de la sécurité informatique de la Confédération;
-d. 5 elle gère la Centrale d’enregistrement et d’analyse pour la sûreté de l’information (MELANI) en collaboration avec le service de renseignements de la
+c.5 elle désigne le responsable de la sécurité informatique de la Confédération;
+d.6 elle gère la Centrale d’enregistrement et d’analyse pour la sûreté de l’information (MELANI) en collaboration avec le service de renseignements de la
 Confédération.
 4 L’USIC collabore avec les cantons, des organisations spécialisées, les milieux
 économiques et des partenaires étrangers et représente la Confédération au sein des
-organisations concernées. 6
+organisations concernées.7
 
 Art. 15
 
@@ -473,8 +490,28 @@ matique des départements et de la Chancellerie fédérale.
 2 Les membres du C-SI ayant voix consultative sont les représentants:
 
 a.
+3
+4
+5
+6
+7
 
 du Contrôle fédéral des finances;
+Introduite par le ch. 2 de l’annexe à l’O du 17 fév. 2010 sur l’organisation du
+Département fédéral des finances, en vigueur depuis le 1er mars 2010 (RO 2010 635).
+Introduite par le ch. 2 de l’annexe à l’O du 17 fév. 2010 sur l’organisation du
+Département fédéral des finances, en vigueur depuis le 1er mars 2010 (RO 2010 635).
+Introduite par le ch. 2 de l’annexe à l’O du 17 fév. 2010 sur l’organisation du
+Département fédéral des finances, en vigueur depuis le 1er mars 2010 (RO 2010 635).
+Introduite par le ch. 2 de l’annexe à l’O du 17 fév. 2010 sur l’organisation du Département fédéral des finances, en vigueur depuis le 1er mars 2010 (RO 2010 635).
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 17 fév. 2010 sur l’organisation du
+Département fédéral des finances, en vigueur depuis le 1er mars 2010 (RO 2010 635).
+
+7
+
+172.010.58
+
+Organisation de l’administration fédérale
 
 b.
 
@@ -498,9 +535,9 @@ de l’Office fédéral des constructions et de la logistique (OFCL);
 
 g.
 
-du Préposé fédéral à la protection des données et à la transparence7;
+du Préposé fédéral à la protection des données et à la transparence8;
 
-h.8
+h.9
 
 de l’organe de coordination pour la protection des informations au sein de la
 Confédération.
@@ -513,31 +550,9 @@ courrier électronique).
 5 Les décisions du C-SI sont valables lorsque la majorité des membres participe à la
 
 votation.
+6 Le C-SI prend ses décisions à la majorité simple des membres votants. Le prési-
 
-4
-5
-6
-7
-8
-
-Introduite par le ch. 2 de l'annexe à l'O du 17 fév. 2010 sur l'organisation du Département
-fédéral des finances, en vigueur depuis le 1er mars 2010 (RS 172.215.1).
-Introduite par le ch. 2 de l'annexe à l'O du 17 fév. 2010 sur l'organisation du Département
-fédéral des finances, en vigueur depuis le 1er mars 2010 (RS 172.215.1).
-Nouvelle teneur selon le ch. 2 de l'annexe à l'O du 17 fév. 2010 sur l'organisation du
-Département fédéral des finances, en vigueur depuis le 1er mars 2010 (RS 172.215.1).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Introduite par l’art. 22 al. 2 de l’O du 4 juillet 2007 concernant la protection des
-informations (RS 510.411).
-
-7
-
-172.010.58
-
-Organisation de l'administration fédérale
-
-6 Le C-SI prend ses décisions à la majorité simple des membres votants. Le président ne vote pas. En cas d’égalité des voix, il tranche.
+dent ne vote pas. En cas d’égalité des voix, il tranche.
 7 Tout membre ayant le droit de vote et l’USIC peuvent soumettre des décisions du
 
 C-SI au CI. Ce dernier peut les modifier ou les annuler.
@@ -554,8 +569,23 @@ tique.
 rie fédérale et des unités administratives au sujet de l’attribution de droits et de mandats relevant de la sécurité informatique, en particulier pour ce qui est des pare-feu
 («firewalls»), des droits d’accès et des privilèges.
 3bis Il coordonne son activité avec l’organe de coordination pour la protection des
-informations au sein de la Confédération.9
+informations au sein de la Confédération.10
 4 Il fait part de ses décisions au CI sans délai.
+
+8
+9
+10
+
+8
+
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
+Introduite par l’art. 22 al. 2 de l’O du 4 juillet 2007 concernant la protection des
+informations (RO 2007 3401).
+Introduit par l’art. 22 al. 2 de l’O du 4 juillet 2007 concernant la protection des
+informations (RO 2007 3401).
+
+Informatique et télécommunication
 
 Section 2
 
@@ -564,6 +594,8 @@ Bénéficiaires de prestations
 Art. 18
 
 Principes
+
+172.010.58
 
 1 Les bénéficiaires de prestations sont les unités et les offices mentionnés à l’art. 2,
 
@@ -587,15 +619,6 @@ tations et créent un portefeuille composé de leurs études, projets et applica
 
 disposent en tout temps des informations nécessaires à la gestion et au pilotage.
 
-9
-
-8
-
-Introduit par l’art. 22 al. 2 de l’O du 4 juillet 2007 concernant la protection des
-informations (RS 510.411).
-
-Informatique et télécommunication
-
 Section 3
 
 Fournisseurs internes de prestations
@@ -603,8 +626,6 @@ Fournisseurs internes de prestations
 Art. 20
 
 Principes
-
-172.010.58
 
 1 Chaque département dispose d’un propre fournisseur interne de prestations au plus.
 2 Les fournisseurs internes de prestations sont responsables du respect des directives
@@ -626,7 +647,13 @@ poursuivent un but d’intérêt public.
 4 Les fournisseurs internes de prestations dressent un inventaire des moyens infor-
 
 matiques. Ils le mettent à la disposition de l’USIC.
+
+9
+
+172.010.58
 Art. 22
+
+Organisation de l’administration fédérale
 
 Organisation de la Conférence informatique
 de la Confédération (CIC)
@@ -662,13 +689,6 @@ Art. 23
 Tâches de la CIC
 
 1 La CIC garantit la coordination technique en matière de fourniture des prestations.
-
-9
-
-172.010.58
-
-Organisation de l'administration fédérale
-
 2 Elle coordonne les interfaces d’exploitation, la gestion de la configuration et des
 
 versions des applications interdépartementales ainsi que d’autres aspects en rapport
@@ -683,9 +703,25 @@ Procédure
 
 1 La procédure d’acquisition des prestations externes en TIC est régie par la loi du
 
-16 décembre 1994 sur les marchés publics (LMP)10 et les ordonnances correspondantes ainsi que par l’ordonnance du 14 décembre 1998 concernant la gestion de
-l’immobilier et la logistique de la Confédération (OILC)11. L’OFCL édicte,
+16 décembre 1994 sur les marchés publics (LMP)11 et les ordonnances correspondantes ainsi que par l’ordonnance du 14 décembre 1998 concernant la gestion de
+l’immobilier et la logistique de la Confédération (OILC)12. L’OFCL édicte,
 d’entente avec l’USIC, des directives spécifiques en la matière.
+
+11
+12
+
+10
+
+RS 172.056.1
+[RO 1999 1167, 2000 1227 annexe ch. II 3, 2002 2047, 2003 4501 annexe 2 ch. 1 5047
+annexe ch. II 1, 2004 305 annexe ch. II 2, 2005 481, 2006 5613 art. 30 al. 2 ch. 2,
+2007 2819 5957 annexe 4 ch. II 1. RO 2008 6279 art. 42]. Voir actuellement l’O du
+5 déc. 2008 (RS 172.010.21).
+
+Informatique et télécommunication
+
+172.010.58
+
 2 Les fournisseurs internes de prestations ne sont pas des soumissionnaires au sens
 
 des dispositions légales concernant les marchés publics. Ils peuvent cependant être
@@ -714,19 +750,6 @@ financière de la Confédération.
 
 fédéral des finances l’audit de l’informatique de certains objets.
 
-10
-11
-
-10
-
-RS 172.056.1
-[RO 1999 1167, 2000 1227 annexe ch. II 3, 2002 2047, 2003 4501 annexe 2 ch. 1 5047
-annexe ch. II 1, 2004 305 annexe ch. II 2, 2005 481, 2006 5613 art. 30 al. 2 ch. 2,
-2007 2819 5957 annexe 4 ch. II 1. RO 2008 6279 art. 42]. Voir actuellement l'O du
-5 déc. 2008 (RS 172.010.21).
-
-Informatique et télécommunication
-
 Chapitre 3
 
 Dispositions finales
@@ -734,8 +757,6 @@ Dispositions finales
 Art. 27
 
 Abrogations et modifications du droit en vigueur
-
-172.010.58
 
 Les abrogations et modifications du droit en vigueur figurent dans l’annexe.
 Art. 28
@@ -748,7 +769,7 @@ La présente ordonnance entre en vigueur le 1er octobre 2003.
 
 172.010.58
 
-Organisation de l'administration fédérale
+Organisation de l’administration fédérale
 
 Annexe
 (art. 27)
@@ -760,31 +781,17 @@ Les actes mentionnés ci-après sont abrogés:
 1.
 
 Ordonnance du 23 février 2000 sur l’informatique dans l’administration
-fédérale12;
+fédérale13;
 
 2.
 
 Directives du Conseil fédéral du 23 février 2000 concernant l’informatique
-et la télécommunication dans l’administration fédérale13.
+et la télécommunication dans l’administration fédérale14.
 
 II
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
+…15
 
-1. Ordonnance du 11 décembre 2000 sur l’organisation
-du Département fédéral des finances (Org DFF)14
-Art. 8
-...
-Art. 21
-...
-Art. 22
-...
-
-2. Ordonnance du 30 juin 1993 concernant l’organisation
-de la statistique fédérale15
-Art. 10, al. 2
-...
-
-12
 13
 14
 15
@@ -793,49 +800,4 @@ Art. 10, al. 2
 
 [RO 2000 1227]
 [FF 2000 2708]
-[RO 2001 267, 2003 1801 art. 19 2122, 2007 1409, 2008 2181 ch. II 1 5363 annexe
-ch. 2. RO 2010 635 art. 28].
-RS 431.011. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-
-Informatique et télécommunication
-
-172.010.58
-
-3. Ordonnance du 13 janvier 1999 sur le recensement fédéral
-de la population de l’an 200016
-Art. 25, al. 3
-...
-
-4. Ordonnance du 30 juin 199317 sur le Registre des entreprises
-et des établissements
-Art. 15
-...
-
-5. Ordonnance du 7 décembre 1998 sur les données agricoles18
-Art. 19
-...
-
-6. Ordonnance du 16 mars 1998 sur le Bureau de communication
-en matière de blanchiment d’argent19
-Art. 17, al. 1
-...
-
-16
-17
-18
-19
-
-RS 431.112.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 431.903. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 919.117.71. La modification mentionnée ci-dessous est insérée dans ladite
-ordonnance.
-[RO 1998 905, 2000 1369 art. 30 ch. 2, 2002 96 art. 30 111 art. 19 ch. 2 4362.
-RO 2004 4181 art. 30].
-
-13
-
-172.010.58
-
-14
-
-Organisation de l'administration fédérale
+Les mod. peuvent être consultées au RO 2003 3687.
