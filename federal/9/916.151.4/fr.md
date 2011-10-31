@@ -4,8 +4,8 @@ sr: "916.151.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/480"
 title: "Ordonnance de l'OFAG du 13 juillet 2011 sur l'interdiction d'importer, de mettre en circulation et d'utiliser certaines graines et fèves d'Egypte"
 lang: "fr"
-version: "2011-07-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/480/20110714/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-480-20110714-fr-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/480/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-480-20111101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance de l’OFAG
 sur l’interdiction d’importer, de mettre en circulation et
 d’utiliser certaines graines et fèves d’Egypte
-du 13 juillet 2011 (Etat le 14 juillet 2011)
+du 13 juillet 2011 (Etat le 1er novembre 2011)
 
 L’Office fédéral de l’agriculture (OFAG),
 vu l’art. 3a, al. 1, de l’ordonnance du 7 décembre 1998 sur la production et
@@ -38,14 +38,22 @@ Art. 3
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 14 juillet 2011 et a effet jusqu’au
+1 La présente ordonnance entre en vigueur le 14 juillet 2011 et a effet jusqu’au
+
 31 octobre 2011.
+2 La durée de validité de la présente ordonnance est prorogée jusqu’au 31 mars
+
+2012.3
 
 RO 2011 3543
 1
 RS 916.151
 2
 RS 916.307
+3
+
+Introduit par le ch. I de l’O de l’OFAG du 27 oct. 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4853).
 
 1
 
@@ -53,32 +61,35 @@ RS 916.307
 
 Agriculture
 
-Annexe
+Annexe4
 (art. 1)
 
-Marchandises frappées d’interdiction
-Numéro du tarif douanier
+Marchandises interdites
+Position tarifaire
 
-Description de la marchandise
+Désignation de la marchandise
 
-0708
 0713
+0910.9900
 1201.00
+1207.50
+1207.99
 1209.10
 1209.2100
 1209.9100
-1207.50
-1207.99
-0910.9900
 
-Légumes à cosse, écossés ou non, à l’état frais ou réfrigéré
 Légumes à cosse secs, écossés, même décortiqués ou cassés
-Fèves de soja, même concassées
-Graines de betteraves à sucre
-Graines de luzerne
-Graines de légumes
-Graines de moutarde
-Graines et fruits oléagineux, même concassés
 Graines de fenugrec
+Fèves de soja, même concassées
+Graines de moutarde
+Autres graines et fruits oléagineux, même concassés
+Graines de betteraves à sucre
+Graines fourragères de luzerne
+Graines de légumes
+
+4
 
 2
+
+Nouvelle teneur selon le ch. II de l’O de l’OFAG du 27 oct. 2011, en vigueur depuis le 1er nov.
+2011 (RO 2011 4853).
