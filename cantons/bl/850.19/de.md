@@ -3,19 +3,13 @@ jurisdiction: "BL"
 number: "850.19"
 title: "Kantonale Asylverordnung"
 lang: "de"
-version: "2009-06-01"
-source: "https://www.lexfind.ch/tolv/14220/de"
+version: "2011-11-01"
+source: "https://www.lexfind.ch/tolv/14221/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3422"
 format: "pdf"
 ---
 
-> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-1
-
 Erlasstitel
-
-Kantonale Asylverordnung (kAV)
 
 Kantonale Asylverordnung (kAV)
 
@@ -38,10 +32,15 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Juni 2009
+1. November 2011
+
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
+
+1
 
 850.19
 
+Kantonale Asylverordnung (kAV)
 Vom 16. Oktober 2007
 
 GS 36.0303
@@ -88,7 +87,7 @@ Verordnung.
 GS 29.276, SGS 100
 GS 34.143, SGS 850
 
-83 - 1.9.2009
+88 - 1.1.2012
 
 2
 
@@ -117,6 +116,9 @@ Verordnung. Es ist Kontaktstelle zum Bund und gibt ein Handbuch zum Vollzug
 der Asylgesetzgebung heraus.
 
 3
+
+850.19
+
 d. vier Personen:
 e. fünf Personen:
 f. sechs Personen:
@@ -127,7 +129,6 @@ k. zehn Personen:
 l. elf Personen:
 m. zwölf Personen:
 
-850.19
 1'703 Fr.
 2'022 Fr.
 2'280 Fr.
@@ -200,50 +201,45 @@ b. zwei Personen:
 943 Fr.
 c. drei Personen:
 1'341 Fr.
-83 - 1.9.2009
 
-§ 11
+§ 111
 Kranken- und Unfallversicherung
-Der Kanton schliesst für die Personen gemäss § 1 die obligatorische Krankenund Unfallversicherung ab und trägt bei deren Bedürftigkeit die Prämien, die
-Franchisen und die Selbstbehalte. Vorbehalten bleibt Absatz 2.
-2
-Bei bedürftigen Personen gemäss § 1 Buchstabe b, die länger als sieben Jahre
-seit der Einreise in der Schweiz sind, tragen die Gemeinden die Kosten gemäss
-Absatz 1.
-1
-
+Die Gemeinden schliessen für die Personen gemäss § 1 die obligatorische
+Kranken- und Unfallversicherung bis zur Höhe der regionalen Durchschnittsprämie für Erwachsene, junge Erwachsene und Kinder ab.
 § 12
 Aufwendungen für medizinische Behandlung und Pflege
 Der Kanton gewährt in Ausnahmefällen bedürftigen Personen gemäss § 1
 Unterstützungen an die Aufwendungen für absolut unerlässliche medizinische
-Behandlung und Pflege, die durch die obligatorische Kranken- und Unfallversi-
+Behandlung und Pflege, die durch die obligatorische Kranken- und Unfallversicherung nicht gedeckt sind. Vorbehalten bleibt Absatz 2.
 
 1
 
-83 - 1.9.2009
+1
+
+88 - 1.1.2012
+
+Fassung vom 27. September 2011 (GS 37.645), in Kraft seit 1. November 2011.
+
+88 - 1.1.2012
 
 4
 
 850.19
 
-cherung nicht gedeckt sind. Vorbehalten bleibt Absatz 2.
+2
+
 Bei bedürftigen Personen gemäss § 1 Buchstabe b, die länger als sieben Jahre
 seit der Einreise in der Schweiz sind, tragen die Gemeinden die Kosten gemäss
 Absatz 1.
-
-2
-
 § 13
 Verfahren
+1
 Gesuche um Unterstützung gemäss § 12 sind der Sozialhilfebehörde einzureichen. Diese prüft sie vor und leitet sie mit ihrem Bericht an das Amt weiter.
 2
 Das Amt kann von der gesuchstellenden Person eine Überprüfung durch einen
 Vertrauensarzt seiner W ahl verlangen.
 3
 Der Kanton trägt die Kosten der Überprüfung, sofern sie nicht von der Krankenund Unfallversicherung der gesuchstellenden Person übernommen werden.
-
-1
-
 § 14
 Zahnbehandlungen, Kostenvoranschlag
 1
@@ -273,7 +269,6 @@ Kanton.
 Das Amt leitet den Bericht der zahnärztlichen Person sowie gegebenenfalls des
 Vertrauenszahnarztes an die Sozialhilfebehörde zum Entscheid über das Gesuch
 weiter.3
-
 1
 
 1
@@ -284,7 +279,7 @@ GS 34.262, SGS 850.11
 Fassung vom 26. Mai 2009 (GS 36.1106), in Kraft seit 1. Juni 2009.
 Fassung vom 26. Mai 2009 (GS 36.1106), in Kraft seit 1. Juni 2009.
 
-83 - 1.9.2009
+88 - 1.1.2012
 
 5
 
@@ -339,7 +334,7 @@ Dauer
 Der Kanton richtet die Entschädigungen wie folgt aus:
 a. für Personen gemäss § 1 Buchstabe a längstens bis zum Tag der W egweisung,
 
-83 - 1.9.2009
+88 - 1.1.2012
 
 6
 
@@ -377,4 +372,4 @@ GS 34.262, SGS 850.11
 GS 36.308
 GS 34.49, SGS 850.19
 
-83 - 1.9.2009
+88 - 1.1.2012
