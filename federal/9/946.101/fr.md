@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Ordonnance du 25 octobre 2006 sur l'Assurance suisse contre les risques à l'exportation (OASRE)"
 short: "OASRE"
 lang: "fr"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20090501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20090501-fr-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20111101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’Assurance suisse contre les risques à l’exportation
 (OASRE)
-du 25 octobre 2006 (Etat le 1er mai 2009)
+du 25 octobre 2006 (Etat le 1er novembre 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 11, al. 2, 17, al. 2, 29, al. 5, et 31, al. 5, de la loi fédérale du
@@ -65,8 +65,8 @@ RS 946.10
 2
 RS 946.31
 3
-Nouvelle teneur selon le ch. 3 de l'annexe à l'O du 9 avril 2008 sur l’attestation de
-l’origine non préférentielle des marchandises (RS 946.31).
+Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 9 avril 2008 sur l’attestation de
+l’origine non préférentielle des marchandises (RO 2008 1833).
 
 1
 
@@ -84,10 +84,7 @@ Taux de couverture maximal
 
 1 Le taux de couverture maximal s’élève à 95 % du montant assuré.
 2 ...4
-2bis Pour les assurances du crédit de fabrication visées à l’art. 3, al. 1, de la loi
-fédérale du 20 mars 2009 sur l’extension provisoire des prestations de l’Assurance
-suisse contre les risques à l’exportation5, le taux de couverture maximal s’élève à
-80 pour cent du montant assuré.6
+2bis ...
 3 Le preneur d’assurance ne peut pas racheter de pourcentage de couverture.
 
 Art. 5
@@ -128,35 +125,30 @@ l’ASRE qu’elle donne son accord de principe à la conclusion de l’assuranc
 2 En donnant son accord de principe, l’ASRE garantit qu’elle conclura l’assurance
 
 demandée si la situation de fait et de droit ne change pas de manière notable.
-
-4
-5
-6
-
-2
-
-Cet alinéa n'est pas applicable du 1er mai 2009 au 31 déc. 2011 (ch. II de la mod.
-du 22 avril 2009 - RO 2009 1625).
-RS 946.11
-Introduit par le ch. I de l'O du 22 avril 2009, en vigueur du 1er mai 2009 au 31 déc. 2011
-(RO 2009 1625).
-
-Assurance suisse contre les risques à l'exportation
-
-946.101
-
 3 L’accord de principe est à durée déterminée. L’ASRE peut, sur demande, le pro-
 
 longer.
+
+4
+
+2
+
+Cet alinéa n’est pas applicable du 1er mai 2009 au 31 déc. 2015 (ch. II des mod.
+du 22 avril 2009 - RO 2009 1625 et du 19 oct. 2011 - RO 2011 4601).
+
+Assurance suisse contre les risques à l’exportation
+
 Art. 8
+
+946.101
 
 Devoir d’information et de diligence
 
 Le requérant s’engage:
 a.
 
-à fournir à l’ASRE toutes les informations importantes pour la conclusion
-du contrat d’assurance, notamment en ce qui concerne la corruption et
+à fournir à l’ASRE toutes les informations importantes pour la conclusion du
+contrat d’assurance, notamment en ce qui concerne la corruption et
 l’environnement;
 
 b.
@@ -206,13 +198,7 @@ l’envoi du contrat au preneur d’assurance.
 
 ou de conditions, le preneur d’assurance doit confirmer son acceptation dans le délai
 fixé par l’ASRE. A l’expiration de ce délai, l’ASRE n’est plus liée par sa déclaration.
-
-3
-
-946.101
 Art. 11
-
-Commerce extérieur
 
 Examen des contrats
 
@@ -220,6 +206,13 @@ Examen des contrats
 
 nant l’opération de base assurée qu’exceptionnellement, lorsque les circonstances le
 justifient.
+
+3
+
+946.101
+
+Commerce extérieur
+
 2 Le preneur d’assurance supporte les risques liés aux vices éventuels du contrat
 
 concernant l’opération de base (risque de documentation), au droit applicable et au
@@ -295,9 +288,10 @@ importante des éléments sur lesquels se fonde le contrat d’assurance.
 2 L’art. 10, al. 3 et 4, est applicable par analogie aux rectificatifs et aux adaptations
 
 du contrat d’assurance. Les modalités sont réglées dans les conditions générales.
+
 4
 
-Assurance suisse contre les risques à l'exportation
+Assurance suisse contre les risques à l’exportation
 
 Section 4
 
@@ -401,7 +395,7 @@ conseil d’administration.
 compte de ce profil et veille à la représentation appropriée des intérêts de la Confédération.
 3 La durée de la fonction des membres et leur âge limite sont régis par les art. 15 et
 
-16 de l’ordonnance du 3 juin 1996 sur les commissions7.
+16 de l’ordonnance du 3 juin 1996 sur les commissions5.
 Art. 19
 
 Organe de révision
@@ -438,13 +432,13 @@ la Confédération fixent des exigences minimales.
 2 Les principes d’établissement des comptes, leurs modifications et leurs conséquences ainsi que les renvois à des standards reconnus en la matière et les valeurs de
 référence pour les évaluations sont publiés dans l’annexe des comptes annuels.
 
-7
+5
 
 6
 
-RS 172.31
+[RO 1996 1651, 2000 1157, 2008 5949. RO 2009 6137 ch. II 1]
 
-Assurance suisse contre les risques à l'exportation
+Assurance suisse contre les risques à l’exportation
 
 946.101
 
@@ -557,67 +551,58 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
+6
+7
 8
 9
-10
-11
 
 8
 
 1.
 
 l’ordonnance du 15 juin 1998 sur la garantie contre les risques à
-l’exportation8;
+l’exportation6;
 
 2.
 
 l’ordonnance du DFE du 18 novembre 2002 sur la part minimale de valeur
-ajoutée suisse dans le cadre des garanties contre les risques à l’exportation9;
+ajoutée suisse dans le cadre des garanties contre les risques à l’exportation7;
 
 3.
 
 l’ordonnance du DFE du 1er décembre 1998 sur les monnaies susceptibles de
-donner lieu à une garantie complémentaire lors de marchés conclus en monnaie étrangère10;
+donner lieu à une garantie complémentaire lors de marchés conclus en monnaie étrangère8;
 
 4.
 
 l’ordonnance du DFE du 19 août 2002 concernant le classement de pays
 importateurs dans les catégories de pays établies en relation avec la garantie
-contre les risques à l’exportation11;
+contre les risques à l’exportation9;
 
 [RO 1998 1624, 2000 187 art. 21 ch.10]
 [RO 2002 4347]
 [RO 1999 617]
 [RO 2002 2782, 2004 1269]
 
-Assurance suisse contre les risques à l'exportation
+Assurance suisse contre les risques à l’exportation
 
 946.101
 
 5.
 
 l’ordonnance du DFE du 8 mars 1999 sur la perception, par des organisations économiques, d’émoluments pour la garantie contre les risques à
-l’exportation12;
+l’exportation10;
 
 6.
 
 l’ordonnance du DFE du 8 mars 1999 concernant la perception d’une prime
-minimale pour les garanties contre les risques à l’exportation13.
+minimale pour les garanties contre les risques à l’exportation11.
 
 Art. 30
 
 Modification du droit en vigueur
 
-Les ordonnances suivantes sont modifiées comme suit:
-1. Ordonnance du 14 juin 1999 sur l’organisation du Département fédéral de
-l’économie14:
-Art. 15b15
-...
-2. Ordonnance du 19 décembre 2003 sur les salaires des cadres16:
-Préambule
-…
-Art. 1, let. e
-...
+...12
 Art. 31
 
 Dispositions transitoires
@@ -633,31 +618,9 @@ et dont le terme n’est pas échu à l’entrée en vigueur de la LASRE, l’AS
 sur demande, un contrat d’assurance d’une portée égale à celle de la promesse de
 garantie donnée, dans la mesure où la situation n’a pas changé de manière notable.
 Elle traite ces contrats conformément à la loi fédérale du 26 septembre 1958 sur la
-garantie contre les risques à l’exportation17 si le preneur d’assurance ne demande
+garantie contre les risques à l’exportation13 si le preneur d’assurance ne demande
 pas que le contrat soit conclu selon le nouveau droit.
-
-12
-13
-14
-15
-16
-17
-
-[RO 1999 1542]
-[RO 1999 1543]
-RS 172.216.1. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RO 2006 4703
-RS 172.220.12. Les modifications mentionnées ci-dessous sont insérées dans ladite
-ordonnance.
-[RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444.
-RO 2006 1801 art. 37 al. 1]
-
-9
-
-946.101
 Art. 32
-
-Commerce extérieur
 
 Institution de l’ASRE
 
@@ -675,3 +638,20 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er janvier 2007.
 
 10
+11
+12
+13
+
+[RO 1999 1542]
+[RO 1999 1543]
+Les modifications peuvent être consultées au RO 2006 4403.
+[RO 1959 409, 1973 1024, 1978 1985, 1981 56, 1992 288 annexe ch. 63, 1996 2444.
+RO 2006 1801 art. 37 al. 1]
+
+9
+
+946.101
+
+10
+
+Commerce extérieur
