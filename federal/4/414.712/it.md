@@ -4,8 +4,8 @@ sr: "414.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/610"
 title: "Ordinanza del DEFR del 2 settembre 2005 concernente i cicli di studio, gli studi postdiploma e i titoli delle scuole universitarie professionali"
 lang: "it"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20110201-it-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/610/20111101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-610-20111101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza del DFE
 concernente i cicli di studio, gli studi postdiploma e i titoli
 delle scuole universitarie professionali
-del 2 settembre 2005 (Stato 1° febbraio 2011)
+del 2 settembre 2005 (Stato 1° novembre 2011)
 
 Il Dipartimento federale dell’economia,
 visti gli articoli 7 capoverso 3, 8 capoverso 2 lettere a e c nonché 16 capoverso 3 della
@@ -192,6 +192,8 @@ Telecomunicazioni (Telecommunications)
 Tecnica dei sistemi (Systems Engineering)
 Ingegneria gestionale (Engineering and Management)
 Aviazione (Aviation)
+Industrial Design Engineering
+Optometria (Optometry)
 
 b. Architettura, edilizia e
 progettazione (Architecture,
@@ -229,8 +231,8 @@ Economia forestale (Forestry)
 
 4
 
-Nuovo testo giusta il n. I dell’O del DFE del 13 gen. 2011, in vigore dal 1° feb. 2011
-(RU 2011 289).
+Nuovo testo giusta il n. I dell’O del DFE del 13 gen. 2011 (RU 2011 289). Aggiornato dal
+n. I dell'O del 30 set. 2011, in vigore dal 1° nov. 2011 (RU 2011 4569).
 
 Cicli di studio, studi postdiploma e titoli delle scuole
 universitarie professionali
@@ -285,6 +287,7 @@ Arti figurative (Fine Arts)
 Mediazione in arte e design (Art and Design
 Communication)
 Cinema (Cinema)
+Scrittura letteraria (Literary Writing)
 
 j. Psicologia applicata
 (Applied Psychology)
