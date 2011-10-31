@@ -1,30 +1,28 @@
 ---
 jurisdiction: "ZH"
 number: "702.11"
-title: "Verordnung über den Natur- und Heimatschutz und über kommunale Erholungsflächen"
+title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "de"
-version: "2006-05-15"
-source: "https://www.lexfind.ch/tolv/121841/de"
+version: "2011-11-01"
+source: "https://www.lexfind.ch/tolv/121845/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22008"
 format: "pdf"
 ---
 
-Natur- und Heimatschutzverordnung
+Kantonale Natur- und Heimatschutzverordnung (KNHV)
 
 702.11
 
-Verordnung
-über den Natur- und Heimatschutz
-und über kommunale Erholungsflächen
-(Natur- und Heimatschutzverordnung)
+Kantonale Natur- und Heimatschutzverordnung
+(KNHV)12
 (vom 20. Juli 1977)1
 Der Regierungsrat beschliesst:
 
 I. Allgemeines
 1. Bindung des Gemeinwesens
-§ 1. Die Pflicht, Schutzobjekte zu schonen und zu erhalten, Grundsatz
-besteht gemäss § 204 PBG2 ohne förmliche Unterschutzstellung oder
-Aufnahme in ein Inventar und ist namentlich zu beachten bei Tätigkeiten wie
+§ 1. Die Pflicht, Schutzobjekte zu schonen und zu erhalten, besteht Grundsatz
+gemäss § 204 PBG2 ohne förmliche Unterschutzstellung oder Aufnahme
+in ein Inventar und ist namentlich zu beachten bei Tätigkeiten wie
 – Errichtung, Änderung, Unterhalt und Beseitigung von Bauten und
 Anlagen,
 – Festlegen und Durchführen von Richt- und Nutzungsplanungen,
@@ -32,34 +30,35 @@ Anlagen,
 – Erteilen von Konzessionen,
 – Erteilen von Bewilligungen, soweit der Behörde dabei Ermessensfreiheit zusteht,
 – Gewähren von Beiträgen jeglicher Art.
-§ 2. 1 Der Staat und nach Massgabe des Bedürfnisses auch die Fachstellen und
+§ 2. 1 Der Kanton12 und nach Massgabe des Bedürfnisses auch die Fachstellen und
 Gemeinden bezeichnen zur Erfüllung ihrer Aufgaben auf dem Gebiet Kommissionen
 des Natur- und Heimatschutzes Fachstellen und beratende Kommissionen.
 2 Bei Vorhaben und Geschäften, die Objekte des Natur- und Heimatschutzes berühren, insbesondere bei Tätigkeiten gemäss § 1, lädt
 die verantwortliche Stelle die örtlich und sachlich zuständigen Fachstellen rechtzeitig zur Stellungnahme ein.
-3 Die Zusammensetzung, die Aufgabenzuweisung und die Geschäftsführung der beratenden Kommissionen werden durch den
-Regierungsrat bzw. den Gemeinderat in einem Reglement geordnet.
+3 Die Zusammensetzung, die Aufgabenzuweisung und die Geschäftsführung der beratenden Kommissionen werden durch den Regierungsrat bzw. den Gemeinderat in einem Reglement geordnet.
 
-1. 10. 06 - 54
+1. 1. 12 - 75
 
 1
 
 702.11
 
-Natur- und Heimatschutzverordnung
+Kantonale Natur- und Heimatschutzverordnung (KNHV)
 
 2. Inventare des Bundes
 Bundesinventare
 
-§ 3. Bei Fragen des Natur- und Heimatschutzes sind die entsprechenden Inventare des Bundes (Art. 5 des Bundesgesetzes über
-den Natur- und Heimatschutz)3 beizuziehen.
+§ 3. Bei Fragen des Natur- und Heimatschutzes sind die entsprechenden Inventare des Bundes (Art. 5 des Bundesgesetzes über den
+Natur- und Heimatschutz)3 beizuziehen.
 
 3. Inventare im Sinne von § 209 PBG2
 Zuständigkeiten
 
-§ 4.11 1 Die Baudirektion setzt die überkommunalen Inventare
-und die Gemeinden setzen die kommunalen Inventare fest.
-2 . . .12
+§ 4.12 1 Die überkommunalen Inventare werden festgesetzt:
+a. für das Sachgebiet Naturschutz vom Amt für Landschaft und Natur
+(ALN),
+b. für die Sachgebiete Landschaftsschutz, Denkmalpflege, Archäologie und Ortsbildschutz vom Amt für Raumentwicklung (ARE).
+2 Die Gemeinden setzen die kommunalen Inventare fest.
 
 Bedeutungsklassierung
 
@@ -81,8 +80,7 @@ die für das Ortsbild wichtigen7
 
 Sachgebiete
 
-§ 7.9 Für folgende Sachgebiete werden je separate Inventare
-erstellt:
+§ 7.9 Für folgende Sachgebiete werden je separate Inventare erstellt:
 a. Objekte des Naturschutzes,
 b. Objekte des Landschaftsschutzes,
 c. Objekte des Denkmalschutzes,
@@ -92,23 +90,19 @@ e. Objekte des Ortsbildschutzes.
 
 Nachführung
 
-4. Schutzmassnahmen
-Allgemeines
-
-§ 9. 1 Schutzmassnahmen gemäss § 205 lit. b, c und d PBG2 sind
-anzuordnen, wenn oder soweit planungsrechtliche Massnahmen und
-die Bauvorschriften einen fachgerechten Schutz sowie Pflege und
-Unterhalt nicht sicherstellen.9
 2
 
-Natur- und Heimatschutzverordnung
+Kantonale Natur- und Heimatschutzverordnung (KNHV)
 
 702.11
 
+4. Schutzmassnahmen
+§ 9. 1 Schutzmassnahmen gemäss § 205 lit. b, c und d PBG2 sind Allgemeines
+anzuordnen, wenn oder soweit planungsrechtliche Massnahmen und die
+Bauvorschriften einen fachgerechten Schutz sowie Pflege und Unterhalt nicht sicherstellen.9
 2 Können im Zeitpunkt der Unterschutzstellung Pflege und Unterhalt nicht oder nicht abschliessend geregelt werden, so sind derartige
 Massnahmen vorzubehalten.
-
-§ 9 a.12
+§ 9 a.11
 § 10. 1 Die Schutzmassnahmen haben das Schutzobjekt abzugren- Inhalt
 zen oder zu umschreiben, Art und Umfang des Schutzes festzulegen
 und, soweit dies nach der Natur der Anordnung nötig ist, Pflege und
@@ -119,8 +113,8 @@ werden. Die Markierungen können mit Hinweisen auf Art und Um- Schutzobjekten
 fang der Schutzobjekte und besonderer Schutzmassnahmen versehen
 werden.
 § 11 a.8 Für bewilligungspflichtige Vorhaben, welche förmlich ge- Kantonales
-schützte oder inventarisierte Ortsbild-, Denkmalschutz-, Archäologie-, BewilligungsNatur- und Landschaftsschutzobjekte von überkommunaler Bedeu- verfahren
-tung berühren, findet ein Bewilligungsverfahren gemäss Bauverfahrensverordnung statt.
+schützte oder inventarisierte Ortsbild-, Denkmalschutz-, Archäologie-, BewilligungsNatur- und Landschaftsschutzobjekte von überkommunaler Bedeutung verfahren
+berühren, findet ein Bewilligungsverfahren gemäss Bauverfahrensverordnung statt.
 
 5. Anspruch auf Entscheid gemäss § 213 PBG2
 § 12. 1 Fehlt nach Ansicht des Gemeinwesens das aktuelle Inte- Entscheidungsresse des Grundeigentümers am Entscheid über die Schutzwürdigkeit frist bei fehlenaktuellem
@@ -128,18 +122,18 @@ und den Umfang der Schutzmassnahmen, so ist hierüber innert eines dem
 Interesse
 Monats seit dem Einreichen der erforderlichen Gesuchsunterlagen zu
 entscheiden.
-2 Der Gemeinderat überweist das Gesuch unverzüglich an die
-Baudirektion, sofern das Schutzobjekt in einem überkommunalen
-Inventar enthalten ist. Ist das Objekt noch nicht inventarisiert, entscheidet der Gemeinderat nach Einholung der Zustimmung durch die
-Baudirektion innert zweier Monate.11
+2 Der Gemeinderat überweist das Gesuch unverzüglich an das
+zuständige Amt, sofern das Schutzobjekt in einem überkommunalen
+Inventar enthalten ist. Ist das Objekt noch nicht inventarisiert, entscheidet der Gemeinderat nach Einholung der Zustimmung durch das
+zuständige Amt innert zweier Monate.12
 
-1. 10. 06 - 54
+1. 1. 12 - 75
 
 3
 
 702.11
 
-Natur- und Heimatschutzverordnung
+Kantonale Natur- und Heimatschutzverordnung (KNHV)
 
 II. Naturschutz
 Naturschutzobjekte
@@ -162,8 +156,10 @@ Anordnungen
 
 § 15. 1 Als besondere Anordnungen für Naturschutzobjekte sind,
 soweit die planungsrechtlichen Massnahmen nicht genügen, Vorschriften zu erlassen und Verfügungen zu treffen, welche alle Tätigkeiten,
-Vorkehren und Einrichtungen verbieten, die Pflanzen oder Tiere zerstören, schädigen, gefährden, beeinträchtigen oder sonstwie stören
-oder die Beschaffenheit des Bodens sowie andere natürliche Verhältnisse nachteilig verändern können, ferner solche, die im Landschaftsbild störend in Erscheinung treten.
+Vorkehren und Einrichtungen verbieten, die Pflanzen oder Tiere zerstören, schädigen, gefährden, beeinträchtigen oder sonstwie stören oder
+die Beschaffenheit des Bodens sowie andere natürliche Verhältnisse
+nachteilig verändern können, ferner solche, die im Landschaftsbild
+störend in Erscheinung treten.
 2 Solche Vorschriften und Verfügungen können beispielsweise Verbote enthalten über
 – das Errichten von Bauten und Anlagen aller Art,
 – Geländeveränderungen und Ablagerungen aller Art,
@@ -172,37 +168,38 @@ oder die Beschaffenheit des Bodens sowie andere natürliche Verhältnisse nachte
 – die Beseitigung von Baumgruppen, einzelstehenden Bäumen und
 markanten Einzelsträuchern,
 – die Aufforstung oder die Anlage von Baumbeständen,
-– das Pflücken, Ausgraben oder Zerstören von wildwachsenden
-Pflanzen,
-– das Töten, Verletzen, Fangen oder Stören von wildlebenden Tieren, mit Vorbehalt der Fischerei- und Jagdbestimmungen,
-– das Lagern, Zelten und Kampieren sowie das Überlassen von
-Standplätzen für diesen Zweck,
+– das Pflücken, Ausgraben oder Zerstören von wildwachsenden Pflanzen,
+– das Töten, Verletzen, Fangen oder Stören von wildlebenden Tieren,
+mit Vorbehalt der Fischerei- und Jagdbestimmungen,
 
 4
 
-Natur- und Heimatschutzverordnung
+Kantonale Natur- und Heimatschutzverordnung (KNHV)
 
+–
 –
 –
 
 702.11
 
+das Lagern, Zelten und Kampieren sowie das Überlassen von Standplätzen für diesen Zweck,
 das Laufenlassen von Hunden,
 das Betreten ausserhalb gelb markierter Wege in der Zeit vom
 15. März bis 15. September.
 
 § 16. 1 Ferner sind nötigenfalls Vorschriften zu erlassen und Ver- Pflege
 fügungen zu treffen über Pflege und Unterhalt der Schutzobjekte.
-2 Solche Vorschriften und Verfügungen können insbesondere Gebote enthalten über
+2 Solche Vorschriften und Verfügungen können insbesondere Gebote
+enthalten über
 – Streue- und Grasschnitt,
 – Verhindern der Verbuschung,
 – Wasserhaltung bei Nassstandorten.
 3 Im Rahmen der besonderen Anordnungen können Pflege- und
 Unterhaltsmassnahmen inhaltlich und zeitlich nach Bedarf in einem
 Pflegeplan verfeinert werden.
-§ 17. 1 Um Naturschutzobjekte vor unerwünschten Einwirkun- Umgebungsgen aus der Umgebung zu bewahren, sind geeignete planungsrecht- schutz
-liche Massnahmen und/oder besondere Anordnungen zu treffen. Bei
-Naturschutzgebieten sind dies insbesondere Vorschriften und Verfügungen über
+§ 17. 1 Um Naturschutzobjekte vor unerwünschten Einwirkungen Umgebungsaus der Umgebung zu bewahren, sind geeignete planungsrechtliche schutz
+Massnahmen und/oder besondere Anordnungen zu treffen. Bei Naturschutzgebieten sind dies insbesondere Vorschriften und Verfügungen
+über
 – das Errichten von Bauten und Anlagen aller Art,
 – Geländeveränderungen und Ablagerungen aller Art,
 – Be- und Entwässerungen sowie das Einleiten von Abwässern,
@@ -212,27 +209,24 @@ Naturschutzgebieten sind dies insbesondere Vorschriften und Verfügungen über
 und Mineralien gefunden, so ist der Fund unverzüglich der kantonalen
 Denkmalpflege anzuzeigen. Die Fundsituation darf nicht verändert
 werden.
-§ 18 a.11 Die Baudirektion kann zur Aufsicht in den Naturschutz- Naturschutzgebieten geeignete Personen als Naturschutzaufseher ausbilden. Sie aufsicht
-sind für ihre Tätigkeiten vom Statthalter ins Handgelübde zu nehmen.
+§ 18 a.12 Das ALN kann zur Aufsicht in den Naturschutzgebieten Naturschutzgeeignete Personen als Naturschutzaufseher ausbilden. Sie sind für aufsicht
+ihre Tätigkeiten vom Statthalter ins Handgelübde zu nehmen.
 
-1. 10. 06 - 54
+1. 1. 12 - 75
 
 5
 
 702.11
 
-Natur- und Heimatschutzverordnung
+Kantonale Natur- und Heimatschutzverordnung (KNHV)
 
 III. Landschaftsschutz
 Landschaftsschutzgebiete
 
-§ 19.7 Landschaftsschutzgebiete sind bestimmt abgegrenzte
-Landschaften oder Geländeabschnitte und ihre Bestandteile wie
-schöne oder typische Hügel und Täler, Flüsse und Seen und deren
-Ufer, Moorlandschaften, bedeutende geologische Formationen (z. B.
-Moränen, Drumlins, Giessen, Wasserfälle, Grundwasseraufstösse, aufgeschlossene Gesteinsprofile, erratische Blöcke, Fossilfundstellen),
-kennzeichnende Elemente bestimmter Kulturformen (z. B. Rebberge), Heckenlandschaften, Baumbestände, wertvolle Einzelbäume,
-Parkanlagen oder andere landschaftsprägende Elemente.
+§ 19.7 Landschaftsschutzgebiete sind bestimmt abgegrenzte Landschaften oder Geländeabschnitte und ihre Bestandteile wie schöne oder
+typische Hügel und Täler, Flüsse und Seen und deren Ufer, Moorlandschaften, bedeutende geologische Formationen (z. B. Moränen, Drumlins, Giessen, Wasserfälle, Grundwasseraufstösse, aufgeschlossene Gesteinsprofile, erratische Blöcke, Fossilfundstellen), kennzeichnende
+Elemente bestimmter Kulturformen (z.B. Rebberge), Heckenlandschaften, Baumbestände, wertvolle Einzelbäume, Parkanlagen oder
+andere landschaftsprägende Elemente.
 
 Planungsrechtlicher Schutz
 
@@ -262,7 +256,7 @@ Umgebungsschutz
 
 6
 
-Natur- und Heimatschutzverordnung
+Kantonale Natur- und Heimatschutzverordnung (KNHV)
 
 702.11
 
@@ -276,17 +270,19 @@ Zugehör und
 ortsgebundene
 Gebäudegruppen.
 3 Teile und Zugehör von Gebäuden im Sinne von § 203 lit. c PBG2 Gegenstände
-sind namentlich Brunnen, Skulpturen, Portale, Türen, Treppen, Schilder, Wand- und Deckentäfer, Böden, eingebaute Schrankpartien,
-Gitterwerke, Stukkaturen, Öfen, Inschriften, Wand- und Deckenmalereien sowie andere Gegenstände und Anlagen der Baukunst, seien sie
-vollständig oder nur fragmentarisch vorhanden.
+sind namentlich Brunnen, Skulpturen, Portale, Türen, Treppen, Schilder,
+Wand- und Deckentäfer, Böden, eingebaute Schrankpartien, Gitterwerke, Stukkaturen, Öfen, Inschriften, Wand- und Deckenmalereien
+sowie andere Gegenstände und Anlagen der Baukunst, seien sie vollständig oder nur fragmentarisch vorhanden.
 4 Ortsgebundene Gegenstände im Sinne von § 203 lit. d PBG2 sind
-Zeugnisse menschlicher Tätigkeiten aus früheren Zeiten wie Siedlungs- und Baureste, Gräber, Brandschichten, Werkgruben, Befestigungen, Keramik, Schmuck, Werkzeuge, Textilien und andere archäologische Fundstücke.9
+Zeugnisse menschlicher Tätigkeiten aus früheren Zeiten wie Siedlungsund Baureste, Gräber, Brandschichten, Werkgruben, Befestigungen,
+Keramik, Schmuck, Werkzeuge, Textilien und andere archäologische
+Fundstücke.9
 § 24. 1 Der planungsrechtliche Schutz von Ortsbildern erfolgt in Planungsrechterster Linie durch die Festsetzung von Kern- oder Freihaltezonen und/ licher Schutz
 oder mit Hilfe von Gestaltungsplänen.
 2 . . .6
 § 25. 1 Als besondere Anordnungen, insbesondere zum Schutze Besondere
-von Einzelobjekten, sind Vorschriften zu erlassen und Verfügungen zu Anordnungen
-treffen über die Zulässigkeit von tatsächlichen Veränderungen des
+von Einzelobjekten, sind Vorschriften zu erlassen und Verfügungen Anordnungen
+zu treffen über die Zulässigkeit von tatsächlichen Veränderungen des
 Schutzobjektes, dessen Pflege und Unterhalt und allfälliger Restaurierung, welche die Zerstörung, den Zerfall oder die Beeinträchtigung
 von Denkmalschutzobjekten und ihrer Umgebung verhindern.
 2 Es können insbesondere Vorschriften aufgestellt und Verfügungen getroffen werden über
@@ -301,16 +297,17 @@ Hauszuleitungen, Liftaufbauten, Entlüftungen, Sonnenkollektoren,
 – Pflege und Unterhalt,
 – Restaurierung.
 
-1. 10. 06 - 54
+1. 1. 12 - 75
 
 7
 
 702.11
 Umgebungsschutz
 
-Natur- und Heimatschutzverordnung
+Kantonale Natur- und Heimatschutzverordnung (KNHV)
 
-§ 26. Um Ortsbild- und Denkmalschutzobjekte vor unerwünschten, insbesondere optischen, Einwirkungen aus der Umgebung zu bewahren, sind geeignete planungsrechtliche Massnahmen, wie Einteilung in Freihaltezonen und/oder besondere Anordnungen, zu treffen.
+§ 26. Um Ortsbild- und Denkmalschutzobjekte vor unerwünschten, insbesondere optischen, Einwirkungen aus der Umgebung zu bewahren, sind geeignete planungsrechtliche Massnahmen, wie Einteilung
+in Freihaltezonen und/oder besondere Anordnungen, zu treffen.
 § 27.10
 
 Melde- und Bewilligungspflicht
@@ -323,9 +320,7 @@ Gegenstände, wie Siedlungs- und Baureste, Gräber, Brandschichten,
 Werkgruben, Befestigungen, Keramik, Schmuck, Werkzeuge, Textilien
 und andere archäologische Fundstücke, gefunden, so ist der Fund unverzüglich dem Gemeinderat und der Kantonsarchäologie anzuzeigen.
 Die Fundsituation darf nicht verändert werden.9
-2 Gezielte Nachforschungen, insbesondere archäologische Grabungen, bedürfen der Bewilligung der Baudirektion. Gemeinden mit
-ausgewiesenen Fachstellen können von der Baudirektion ermächtigt
-werden, solche Bewilligungen zu erteilen.
+2 Gezielte Nachforschungen, insbesondere archäologische Grabungen, bedürfen der Bewilligung des ARE. Gemeinden mit ausgewiesenen Fachstellen können vom ARE ermächtigt werden, solche Bewilligungen auszustellen.12
 
 V. Kommunale Erholungsflächen
 Pflicht zur
@@ -338,9 +333,10 @@ Umgebung für die Naherholung der Bevölkerung nicht ausreicht.
 Ausdehnung
 
 § 30. Solche Erholungsflächen, die unter Vorbehalt von § 29 nicht
-unter 45 m2/Einwohner betragen sollen, sind nach der Verordnung
-über die einheitliche Darstellung der Richtplanung zu bezeichnen. Dabei ist ein angemessenes Verhältnis zwischen allgemeinem (25–30 m2/E)
-und besonderem (15–20 m2/E) Erholungsgebiet anzustreben.
+unter 45 m2/Einwohner betragen sollen, sind nach der Verordnung über
+die einheitliche Darstellung der Richtplanung zu bezeichnen. Dabei ist
+ein angemessenes Verhältnis zwischen allgemeinem (25–30 m2/E) und
+besonderem (15–20 m2/E) Erholungsgebiet anzustreben.
 
 Allgemeine
 Erholungsgebiete
@@ -350,7 +346,7 @@ Erholung geeignete Trenngürtel, begleitende Grünzüge von Verkehrsanlagen sowi
 
 8
 
-Natur- und Heimatschutzverordnung
+Kantonale Natur- und Heimatschutzverordnung (KNHV)
 
 702.11
 
@@ -385,12 +381,12 @@ LS 700.1.
 (OS 55, 97).
 10 Aufgehoben durch RRB vom 8. Juli 1998 (OS 55, 95). In Kraft seit 1. März
 1999 (OS 55, 97).
-11 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 319; ABl 2006, 1062). In Kraft
-seit 15. Mai 2006.
-12 Aufgehoben durch RRB vom 19. Juli 2006 (OS 61, 319; ABl 2006, 1062). In
+11 Aufgehoben durch RRB vom 19. Juli 2006 (OS 61, 319; ABl 2006, 1062). In
 Kraft seit 15. Mai 2006.
+12 Fassung gemäss RRB vom 24. August 2011 (OS 66, 602; ABl 2011, 2320). In
+Kraft seit 1. November 2011.
 2
 
-1. 10. 06 - 54
+1. 1. 12 - 75
 
 9
