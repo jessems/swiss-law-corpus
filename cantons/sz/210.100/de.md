@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "210.100"
 title: "Einführungsgesetz zum schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/84110/de"
+version: "2011-11-01"
+source: "https://www.lexfind.ch/tolv/84112/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17030"
 format: "pdf"
 ---
@@ -56,7 +56,7 @@ einer weiteren Frist (Art. 587 ZGB)
 
 1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 1
 
@@ -165,7 +165,7 @@ c) …
 d) Ermächtigung von Geldinstituten und Genossenschaften zur Annahme von
 Viehverpfändung (Art. 885 ZGB).
 
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 3
 
@@ -251,7 +251,7 @@ II. Ausstand
 
 Urkunds- und Beglaubigungspersonen treten in den Ausstand, wenn ein Ausschlussgrund gemäss den Bestimmungen der Schweizerischen Zivilprozessordnung vorliegt.
 § 15 18
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 5
 
@@ -365,7 +365,7 @@ d) Genehmigung von Unterhaltsverträgen (Art. 287 Abs. 1 ZGB)
 e) Massnahmen bei unverheirateten Eltern (Art. 298 Abs. 2 und 298a ZGB)
 f) geeignete Massnahmen zum Kindesschutz (Art. 307 und 315b Abs. 2 ZGB)
 
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 7
 
@@ -487,7 +487,7 @@ zu prüfen.
 
 Für die Versteigerung von beweglichen Sachen (Art. 400 ZGB) und von Grundstücken gelten die Bestimmungen des Obligationenrechtes (Art. 229 ff.) sowie
 der kantonalen Einführungsverordnung zum Obligationenrecht.
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 9
 
@@ -511,6 +511,11 @@ Abs. 1, Art. 405a ZGB).
 2
 Über die Anstaltseinweisung einer psychisch kranken Person entscheidet die
 Vormundschaftsbehörde unter Beizug eines Arztes (Art. 397e Ziffer 5 ZGB).
+3
+Kann die Vormundschaftsbehörde nicht rechtzeitig einberufen werden, so
+entscheidet der Vormundschaftspräsident oder bei dessen Abwesenheit oder
+Verhinderung der Vizepräsident. Solche Verfügungen sind innert 20 Tagen der
+Vormundschaftsbehörde zur Genehmigung zu unterbreiten.
 1
 
 § 36b 29
@@ -605,7 +610,7 @@ wegen und die Eheverträge.
 Sie teilt dem Willensvollstrecker den Auftrag mit.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 11
 
@@ -730,7 +735,7 @@ Bei der Anlage von Gruben zur Gewinnung von Steinen, Kies, Sand und anderen Mate
 1
 2
 
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 13
 
@@ -875,7 +880,7 @@ Das Winterwegrecht berechtigt, über das dienende Grundstück von Martini bis
 V. Reistweg
 
 Das Reistwegrecht gestattet das Reisten von Holz von Martini bis Mitte März.
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 15
 
@@ -999,7 +1004,7 @@ Grundbuch. Sie erlöschen jedoch, wenn sie nicht innerhalb eines Jahres nach
 der Fälligkeit der Forderung eingetragen werden.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 17
 
@@ -1130,7 +1135,7 @@ Die §§ 78f, 78g und 78h gelten auch für diese Bewilligungen.
 § 78d gilt für alle nach dem Inkrafttreten der §§ 78a ff. gewährten Darlehen.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 19
 
@@ -1266,7 +1271,7 @@ der Regierungsrat die erforderlichen Vollzugsvorschriften.
 2
 Der Regierungsrat erlässt die Gebührenordnung.
 
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 21
 
@@ -1389,10 +1394,10 @@ GS 17-79 mit Änderungen vom 20. November 1980 (GS 17-272), vom 30. November 198
 1987 (GS 17-662), vom 26. Oktober 1994 (GS 18-537), vom 26. Oktober 1994 (GS 19-10),
 vom 4. Februar 1998 (GS 19-372), vom 27. Oktober 1999 (GS 19-445), vom 24. Mai 2000 (GS
 19-595), vom 28. Mai 2003 (GS 20-407), vom 17. Dezember 2003 (GS 20-478), vom 16.
-Februar 2005 (GS 21-7), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 2198b), vom 28. Juni 2007 (Polizeiverordnung, GS 21-131a) vom 28. Juni 2007 (GS 21-154) und
-vom 18. November 2009 (Justizverordnung, GS 22-82q).
+Februar 2005 (GS 21-7), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 2198b), vom 28. Juni 2007 (Polizeiverordnung, GS 21-131a) vom 28. Juni 2007 (GS 21-154),
+vom 18. November 2009 (Justizverordnung, GS 22-82q) und vom 14. September 2011 (GS 2314).
 
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 23
 
@@ -1454,7 +1459,7 @@ Fassung vom 30. November 1983.
 27
 Fassung vom 30. November 1983.
 28
-Fassung vom 30. November 1983.
+Abs. 1 und 2 in der Fassung vom 30. November 1983. Abs. 3 neu eingefügt am 14. September 2011 als besondere Übergangsbestimmung gemäss Ziff. IV.
 29
 Fassung vom 30. November 1983.
 30
@@ -1487,15 +1492,15 @@ Neu eingefügt am 28. Juni 2007.
 Neu eingefügt am 28. Juni 2007.
 44
 Neu eingefügt am 28. Juni 2007.
-45
-Neu eingefügt am 28. Juni 2007.
 
 24
 
 210.100
-46
+45
 
+Neu eingefügt am 28. Juni 2007.
 Abs. 3 neu eingefügt am 28. Mai 2003.
+47
 Abs. 3 in der Fassung vom 24. Mai 2000.
 48
 Abs. 1 in der Fassung vom 24. Mai 2000.
@@ -1543,10 +1548,11 @@ Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 4. Februar 1998 am 1. Juli 2
 1. August 2003 (Abl 2003 1284), vom 17. Dezember 2003 am 1. März 2004 (Abl 2004 435),
 vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675), vom 22. November 2006 am 1.
 Januar 2007 (Abl 2007 51), vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569) sowie
-am 1. September 2008 (Abl 2008 1746) und vom 18. November 2009 am 1. Januar 2011 (Abl
-2010 1508).
-47
+am 1. September 2008 (Abl 2008 1746), vom 18. November 2009 am 1. Januar 2011 (Abl
+2010 1508) und § 36a Abs. 3 vom 14. September 2011 am 1. November 2011 (Abl 2011
+2236).
+46
 
-SRSZ 1.2.2011
+SRSZ 1.2.2012
 
 25
