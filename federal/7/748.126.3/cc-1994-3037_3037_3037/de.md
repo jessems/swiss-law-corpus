@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3037_3037_3037"
 title: "Verordnung vom 23. November 1994 über die Untersuchung von Flugunfällen und schweren Vorfällen (VFU)"
 short: "VFU"
 lang: "de"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3037_3037_3037/20031201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3037_3037_3037-20031201-de-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3037_3037_3037/20111101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3037_3037_3037-20111101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,11 +17,11 @@ und schweren Vorfällen
 748.126.3
 
 (VFU)
-vom 23. November 1994 (Stand am 18. November 2003)
+vom 23. November 1994 (Stand am 1. November 2011)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 24–26c des Luftfahrtgesetzes vom 21. Dezember 19481
-(LFG),
+gestützt auf die Artikel 25 Absatz 1, 26 Absatz 6 und 26a Absatz 1
+des Luftfahrtgesetzes vom 21. Dezember 19481 (LFG),2
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -53,13 +53,14 @@ zusammenhängen; Todesfälle und Verletzungen von Personen, die sich unberechtig
 aufhalten; ferner Motorpannen und Schäden, die sich auf nur einen Motor, dessen
 Hilfsaggregate oder auf die Propellerblätter beschränken; Beschädigungen von Verschalung, leichte Verformungen oder kleine Löcher in der Aussenhaut; Schäden an
 den Flügel- oder Rotorblätterenden, Antennen, Reifen oder Bremsen.
-Schwerer Vorfall: Ereignis beim Betrieb eines Luftfahrzeuges, das sich unter
-Umständen zugetragen hat, die beinahe zu einem Flugunfall geführt hätten.
-Erhebliche Verletzung: Verletzung, die eine Person bei einem Flugunfall erleidet
-und die eines der folgenden Merkmale hat:
+Schwerer Vorfall: Ereignis beim Betrieb eines Luftfahrzeuges, das sich unter Umständen zugetragen hat, die beinahe zu einem Flugunfall geführt hätten.
+
 AS 1994 3037
 1
 SR 748.0
+2
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
 
 1
 
@@ -67,6 +68,8 @@ SR 748.0
 
 Luftfahrt
 
+Erhebliche Verletzung: Verletzung, die eine Person bei einem Flugunfall erleidet
+und die eines der folgenden Merkmale hat:
 a.
 
 Sie erfordert eine Spitaleinweisung innert sieben Tagen und von mehr als
@@ -102,6 +105,13 @@ Herstellerstaat: Der Staat oder die Staaten, welche die Lufttüchtigkeit des Pro
 (Baumuster) bescheinigt haben.
 Betreiberstaat: Staat, in dem das Flugbetriebsunternehmen seinen Hauptsitz oder
 seinen ständigen Sitz hat.
+Art. 1a3
+
+Zuständige Stelle
+
+Unfälle und schwere Vorfälle in der Luftfahrt werden von der Schweizerischen
+Unfalluntersuchungsstelle (SUST) nach der Verordnung vom 23. März 20114 über
+die Organisation der Schweizerischen Unfalluntersuchungsstelle untersucht.
 Art. 2
 
 Flugunfälle im Inland
@@ -109,48 +119,45 @@ Flugunfälle im Inland
 1 Die
 
 Verordnung gilt für die Untersuchung aller Flugunfälle, die sich in der
-Schweiz ereignen und deren Untersuchung weder dem Eintragungs- noch dem Herstellerstaat übertragen wird. Von der Untersuchung sind ausgenommen:2
-a.
+Schweiz ereignen und deren Untersuchung weder dem Eintragungs- noch dem Herstellerstaat übertragen wird. Von der Untersuchung sind ausgenommen:5
 
-Flugunfälle schweizerischer Militärluftfahrzeuge, sofern nicht ein ziviles
-Luftfahrzeug am Unfall beteiligt ist;
-
-b.3 Unfälle von Ultraleicht-Flugzeugen, Hängegleitern, Fallschirmen, Drachen,
-Drachenfallschirmen, Fesselballonen;
-c.
-
-Unfälle ausländischer Militärluftfahrzeuge, die sich auf Einladung des Eidgenössischen Departements für Verteidigung, Bevölkerung und Sport4 in der
-Schweiz befinden.
-
-2 ...5
-
-2
 3
 4
 5
 
 2
 
+Eingefügt durch Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+SR 819.21
 Fassung gemäss Ziff. I der V vom 18. Aug. 1999 (AS 1999 2495).
-Fassung gemäss Ziff. I der V vom 18. Aug. 1999 (AS 1999 2495).
-Neue Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-Aufgehoben gemäss Ziff. I der V vom 18. Aug. 1999 (AS 1999 2495).
 
 Untersuchung von Flugunfällen und schweren Vorfällen
 
-Art. 3
+a.
 
 748.126.3
 
+Flugunfälle schweizerischer Militärluftfahrzeuge, sofern nicht ein ziviles
+Luftfahrzeug am Unfall beteiligt ist;
+
+b.6 Unfälle von Ultraleicht-Flugzeugen, Hängegleitern, Fallschirmen, Drachen,
+Drachenfallschirmen, Fesselballonen;
+c.
+
+Unfälle ausländischer Militärluftfahrzeuge, die sich auf Einladung des Eidgenössischen Departements für Verteidigung, Bevölkerung und Sport7 in der
+Schweiz befinden.
+
+2 …8
+
+Art. 39
+
 Schwere Vorfälle im Inland
 
-1 Die Verordnung findet Anwendung auf schwere Vorfälle im Inland, welche sich
+1 Die Verordnung findet Anwendung auf schwere Vorfälle im Inland.
+2 Die SUST veröffentlicht im Luftfahrthandbuch (AIP) der Schweiz10 eine Liste von
 
-beim Betrieb von Grossflugzeugen oder im Verkehr nach Instrumentenflugregeln
-ereignen.
-2 Das Büro für Flugunfalluntersuchungen (Büro) veröffentlicht im Luftfahrthand-
-
-buch (AIP) der Schweiz6 eine Liste von schweren Vorfällen, die nach den Richtlinien der Internationalen Zivilluftfahrtorganisation (ICAO)7 zu untersuchen sind.
+schweren Vorfällen, die nach den Richtlinien der Internationalen Zivilluftfahrtorganisation (ICAO)11 zu untersuchen sind.
 Art. 4
 
 Flugunfälle und schwere Vorfälle im Ausland
@@ -159,7 +166,8 @@ Flugunfälle und schwere Vorfälle im Ausland
 
 oder ständig betriebenen Luftfahrzeuges oder eines in der Schweiz hergestellten
 Luftfahrzeuges in einem fremden Staat durch die ausländische Behörde untersucht,
-so kann das Büro eine bevollmächtigte Person entsenden. Eine bevollmächtigte Person ist zu entsenden, wenn die ausländische Behörde dies verlangt.
+so kann die SUST12 eine bevollmächtigte Person entsenden. Eine bevollmächtigte
+Person ist zu entsenden, wenn die ausländische Behörde dies verlangt.
 2 Das betroffene Flugbetriebsunternehmen oder das Herstellerwerk können Personen
 
 ernennen, die der schweizerischen bevollmächtigten Person zur Beratung zur Seite
@@ -170,13 +178,39 @@ der Schweiz übertragen wurden, werden nach Artikel 3 untersucht, sofern sie als
 schwerer Vorfall betrachtet werden müssen.
 4 Sind bei einem Flugunfall eines ausländischen Luftfahrzeuges in einem fremden
 
-Staat Schweizer Staatsangehörige getötet worden, so kann das Büro Sachverständige
-entsenden.
+Staat Schweizer Staatsangehörige getötet worden, so kann die SUST Sachverständige entsenden.
+
+6
+7
+8
+9
+10
+11
+12
+
+Fassung gemäss Ziff. I der V vom 18. Aug. 1999 (AS 1999 2495).
+Neue Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
+Aufgehoben gemäss Ziff. I der V vom 18. Aug. 1999 (AS 1999 2495).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Dieses Luftfahrthandbuch wird von Skyguide herausgegeben und kann dort
+(www.skyguide.ch) abonniert werden.
+Diese Richtlinien können im Buchhandel oder bei der ICAO (www.icao.int) bestellt oder
+abonniert werden.
+Ausdruck gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+3
+
+748.126.3
+
+Luftfahrt
+
 5 Für die Teilnahme an einer ausländischen Untersuchung und für die Rechte und
 
 Pflichten der bevollmächtigten Person, deren Beraterinnen und Berater sowie der
 Sachverständigen gilt Anhang 13 des Übereinkommens über die Internationale
-Zivilluftfahrt8 (ICAO Annex 13); vorbehalten bleiben die nach Artikel 38 des Übereinkommens über die internationale Zivilluftfahrt gemeldeten Abweichungen.
+Zivilluftfahrt13 (ICAO Annex 13); vorbehalten bleiben die nach Artikel 38 des Übereinkommens über die internationale Zivilluftfahrt gemeldeten Abweichungen.
 Art. 5
 
 Fehlende ausländische Untersuchung
@@ -189,108 +223,55 @@ diese Verordnung sinngemäss anwendbar.
 
 ausserhalb eines staatlichen Hoheitsgebietes und in Fällen, in denen sich keine ausländische Untersuchungsbehörde um die Untersuchung kümmert.
 
-6
-7
-8
+2. Kapitel:14 …
+Art. 6–9
 
-Wird vom Bundesamt (Zentrales AIS) herausgegeben und kann dort abonniert werden.
-Diese Richtlinien können im Buchhandel oder bei der ICAO bestellt oder abonniert
-werden.
-SR 0.748.0
-
-3
-
-748.126.3
-
-Luftfahrt
-
-2. Kapitel: Organisation
-Art. 6
-
-Büro
-
-1 Dem
-
-Büro gehören die hauptamtlichen Untersuchungsleiterinnen und Untersuchungsleiter an. Es kann zusätzlich nebenamtliche Untersuchungsleiterinnen und
-Untersuchungsleiter ernennen.
-
-2 Das Büro ernennt eine Gruppe von Spezialistinnen und Spezialisten, die ihm in
-
-besonderen Fällen für die Untersuchung zur Verfügung stehen.
-Art. 7
-
-Eidgenössische Flugunfallkommission
-
-1 Die Eidgenössische Flugunfallkommission (Kommission) besteht aus fünf Mitglie-
-
-dern. Sie ist mit drei Mitgliedern verhandlungs- und beschlussfähig.
-2 Für Amtszeit und Amtsdauer der Kommission gilt die Verordnung vom 2. März
-
-19779 über ausserparlamentarische Kommissionen, Behörden und Vertretungen des
-Bundes.
-3 Der Kommission dürfen keine Bedienstete des Büros oder des Bundesamtes für
-
-Zivilluftfahrt (Bundesamt) angehören.
-Art. 8
-
-Unabhängigkeit und Unterstellung
-
-1 Das Büro und die Kommission sind in ihrer Tätigkeit unabhängig.
-2 Das
-
-Büro ist dem Generalsekretariat des Eidgenössischen Departements für
-Umwelt, Verkehr, Energie und Kommunikation10 (Departement) angegliedert, die
-Kommission ist administrativ dem Departement zugeordnet.
-Art. 9
-
-Vertretung eines fremden Staates
-
-Die Vertretung eines fremden Staates, seiner Flugbetriebsunternehmen und seiner
-Herstellerwerke von Luftfahrzeugen richten sich bei Untersuchungen des Büros und
-im Verfahren vor der Kommission nach ICAO Annex 1311; vorbehalten bleiben die
-der ICAO gemeldeten Abweichungen.
-
-9
-10
-11
-
-4
-
-[AS 1977 549, 1983 842. AS 1995 5141 Art. 21 Bst. a]. Heute: Kommissionenverordnung
-vom 3. Juni 1996 (SR 172.31).
-Neue Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-SR 0.748.0
-
-Untersuchung von Flugunfällen und schweren Vorfällen
-
-748.126.3
-
-3. Kapitel: Untersuchungsverfahren und Verfahren
-vor der Kommission
+3. Kapitel: Untersuchungsverfahren15
 1. Abschnitt: Erste Massnahmen
 Art. 10
 
 Meldepflicht
 
-1 Flugunfälle sowie schwere Vorfälle im Inland (Art. 3 und 4) sind dem Büro unver-
+1 Flugunfälle sowie schwere Vorfälle im Inland (Art. 3 und 4) sind der SUST unver-
 
 züglich nach den im AIP veröffentlichten Richtlinien telefonisch zu melden.
 2 Meldepflichtig sind die Eigentümerinnen und Eigentümer sowie die Halterinnen
 
 und Halter der Luftfahrzeuge, das beteiligte Flugbetriebsunternehmen, das beteiligte
-Luftfahrtpersonal, die Organe der Flugsicherung und der Flugplätze, die Polizeidienststellen von Kantonen und Gemeinden, die Zollorgane sowie das Bundesamt.
+Luftfahrtpersonal, die Organe der Flugsicherung und der Flugplätze, die Polizeidienststellen von Kantonen und Gemeinden, die Zollorgane sowie das Bundesamt
+für Zivilluftfahrt (BAZL16).
 3 Flugunfälle und schwere Vorfälle von schweizerischen Luftfahrzeugen im Ausland
 
-(Art. 5) sind dem Büro so rasch als möglich zu melden. Die Pflicht zur Meldung an
+(Art. 5) sind der SUST so rasch als möglich zu melden. Die Pflicht zur Meldung an
 die zuständigen ausländischen Behörden richtet sich nach dem ausländischen Recht.
+
+13
+14
+15
+16
+
+4
+
+SR 0.748.0
+Aufgehoben durch Ziff. I der V vom 23. März 2011, mit Wirkung seit 1. Nov. 2011
+(AS 2011 4579).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Ausdruck gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+
+Untersuchung von Flugunfällen und schweren Vorfällen
+
 Art. 11
+
+748.126.3
 
 Bewachungspflicht
 
 1 Die Organe der Polizei oder gegebenenfalls die Ortsbehörden, die Flugplatzleitung
 
-oder die Besatzung sorgen dafür, dass abgesehen von den notwendigen Rettungsarbeiten keine Veränderungen an der Unfallstelle vorgenommen werden. Tote dürfen
-nur im Einverständnis mit der Untersuchungsleitung aus der Endlage entfernt werden.
+oder die Besatzung sorgen dafür, dass abgesehen von den notwendigen Rettungsarbeiten keine Veränderungen an der Unfallstelle vorgenommen werden. Tote dürfen nur im Einverständnis mit der Untersuchungsleitung aus der Endlage entfernt
+werden.
 2 Nach ihrem Eintreffen entscheidet die Untersuchungsleitung über Art und Umfang
 
 der Bewachung der Unfallstelle. Eine besondere Bewachung durch die Organe der
@@ -301,7 +282,7 @@ Vorsorgliche Massnahmen
 
 1 Die Polizei und gegebenenfalls die Flugplatzleitung halten die Namen und Adres-
 
-sen der Zeuginnen und Zeugen fest.
+sen der Personen fest, die sachdienliche Auskünfte geben können.17
 2 Sie ordnen allenfalls die in Artikel 100ter des LFG vorgesehenen Blutproben an.
 
 2. Abschnitt: Untersuchung
@@ -309,21 +290,11 @@ Art. 13
 
 Einleitung
 
-1 Das Büro betraut eine Untersuchungsleiterin oder einen Untersuchungsleiter mit
+1 Die SUST betraut eine Untersuchungsleiterin oder einen Untersuchungsleiter mit
 
-der Untersuchung. Es kann der Untersuchungsleitung in besonderen Fällen weitere
-Mitarbeiterinnen und Mitarbeiter beiordnen.
-2 Untersuchungen von schweren Unfällen von Grossflugzeugen werden in der Regel
-
-von der Chefin oder vom Chef des Büros geleitet; für die Untersuchung werden
-Spezialistinnen und Spezialisten nach Artikel 6 Absatz 2 beigezogen.
-
-5
-
-748.126.3
-
-Luftfahrt
-
+der Untersuchung. Sie kann der Untersuchungsleitung weitere Mitarbeiterinnen und
+Mitarbeiter beiordnen.18
+2 …19
 3 Die Untersuchungsleitung und die Organe der gerichtlichen Polizei koordinieren
 ihre Tätigkeiten.
 4 Bei Unfällen, an denen ein schweizerisches Militärluftfahrzeug mitbeteiligt ist,
@@ -334,33 +305,43 @@ Art. 14
 
 Zutritt zur Unfallstelle
 
-1 Die
+1 Die Untersuchungsleitung entscheidet, wer Zutritt zur Unfallstelle hat. Bis zu ihrem
 
-Untersuchungsleitung entscheidet, wer Zutritt zur Unfallstelle hat. Bis zu
-ihrem Eintreffen entscheiden darüber die Organe der Polizei oder die Flugplatzleitung.
-
+Eintreffen entscheiden darüber die Organe der Polizei oder die Flugplatzleitung.
 2 Die Organe der gerichtlichen Polizei des Bundes und der Kantone haben ohne Ein-
 
 schränkung Zutritt.
-3 Den Mitgliedern der Kommission, dem Bundesamt, der bevollmächtigten Person
+17
+18
+19
 
-eines fremden Staates und ihren Beraterinnen und Beratern sowie weiteren Personen, die ein rechtliches Interesse am Ausgang der Untersuchung glaubhaft machen
-können, hat die Untersuchungsleitung Zutritt zu gewähren, wenn dadurch der Gang
-der Untersuchung nicht gestört wird.
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Aufgehoben durch Ziff. I der V vom 23. März 2011, mit Wirkung seit 1. Nov. 2011
+(AS 2011 4579).
+
+5
+
+748.126.3
+
+Luftfahrt
+
+3 Dem BAZL, der bevollmächtigten Person eines fremden Staates und ihren Berate-
+
+rinnen und Beratern sowie weiteren Personen, die ein rechtliches Interesse am Ausgang der Untersuchung glaubhaft machen können, gewährt die Untersuchungsleitung Zutritt, wenn dadurch der Gang der Untersuchung nicht gestört wird.20
 Art. 15
 
 Untersuchungshandlungen
 
-1 Die
+1 Die Untersuchungsleitung nimmt die notwendigen Untersuchungshandlungen nach
 
-Untersuchungsleitung nimmt die zur Erfüllung des Untersuchungszweckes
-notwendigen Untersuchungshandlungen vor. Die Untersuchung richtet sich nach den
-Normen, Empfehlungen und Handbüchern der ICAO. Insbesondere kann die Untersuchungsleitung Hausdurchsuchungen und Beschlagnahmungen anordnen sowie
-Zeuginnen und Zeugen oder Auskunftspersonen vorladen oder vorführen lassen
-(Art. 26b LFG). Sie kann auf Untersuchungshandlungen verzichten, wenn diese in
-Bezug auf die zu erwartenden Ergebnisse unverhältnismässig hohe Kosten verursachen.
-
-2 Mit Zustimmung des Büros kann die Untersuchungsleitung Aufträge an Sachver-
+Artikel 26 Absatz 2 LFG vor. Die Untersuchung richtet sich nach den Normen,
+Empfehlungen und Handbüchern der ICAO. Die Untersuchungsleitung kann auf
+Untersuchungshandlungen verzichten, wenn diese in Bezug auf die zu erwartenden
+Ergebnisse unverhältnismässig hohe Kosten verursachen.21
+2 Mit Zustimmung der SUST kann die Untersuchungsleitung Aufträge an Sachver-
 
 ständige zur Bearbeitung von besonderen Fachfragen erteilen. Für das Lesen (read
 out, lecture) von Flugschreibern können die Einrichtungen ausländischer Flugunfalluntersuchungsbehörden beigezogen werden.
@@ -373,40 +354,44 @@ einem Institut für Rechtsmedizin eine Autopsie vorgenommen. Die Untersuchungsle
 5 Die Meteorologische Anstalt erstattet für jede Untersuchung einen Bericht über die
 
 Wetterlage und die verfügbaren Wetterunterlagen.
+6 Die
+
+Organe der Flugsicherung erstellen auf Anordnung der SUST schriftliche
+Fassungen von Aufzeichnungen auf elektronischen Datenträgern. Die SUST kann
+auch Kopien der Aufzeichnungen verlangen. Die Originale der Aufzeichnungen sind
+aufzubewahren und dürfen erst mit Bewilligung der SUST gelöscht werden.22
+
+Art. 1623
+
+Behandlung von Eingaben interessierter Personen und Stellen
+
+1 Die SUST würdigt Eingaben interessierter Personen und Stellen, die bestimmte
+
+Untersuchungshandlungen vorschlagen, und ergreift nötigenfalls die entsprechenden
+Massnahmen.
+2 Es besteht kein Anspruch auf bestimmte Untersuchungshandlungen.
+
+20
+21
+22
+23
 
 6
 
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+
 Untersuchung von Flugunfällen und schweren Vorfällen
 
-748.126.3
-
-6 Die Organe der Flugsicherung erstellen auf Anordnung der Untersuchungsleitung
-
-schriftliche Tonbandauszüge und Radarausdrucke. Es können auch Bandkopien
-verlangt werden. Die Originale sind aufzubewahren und dürfen erst mit Bewilligung
-des Büros gelöscht werden.
-Art. 16
-
-Anträge auf Untersuchungshandlungen
-
-1 Beim Büro können die vom Untersuchungsverfahren unmittelbar Betroffenen, das
-
-Bundesamt, die zuständigen Behörden des Bundes und der Kantone, die bevollmächtigte Person des fremden Staates sowie weitere Personen, die ein besonderes
-rechtliches Interesse am Ausgang der Untersuchung glaubhaft machen, Untersuchungshandlungen beantragen. Das Büro kann Anträge auf Untersuchungshandlungen namentlich ablehnen, wenn:
-a.
-
-die Untersuchungshandlung voraussichtlich keinen wesentlichen Beitrag
-zum Erreichen des Untersuchungszweckes leistet;
-
-b.
-
-die voraussichtlichen Kosten der Untersuchungshandlung in einem Missverhältnis zum erwarteten Ergebnis stehen und nicht von der Antragstellerin
-oder vom Antragsteller übernommen werden.
-
-2 Der Entscheid des Büros kann innerhalb von zehn Tagen mit einer Beschwerde bei
-
-der Kommission angefochten werden.
 Art. 17
+
+748.126.3
 
 Trümmerfreigabe
 
@@ -416,48 +401,90 @@ Art. 18
 
 Vor- und Zwischenberichte
 
-1 Sobald der Unfallhergang in den wesentlichen Zügen erkennbar ist, erstattet das
+1 Sobald der Unfallhergang in den wesentlichen Zügen erkennbar ist, erstattet die
 
-Büro einen kurzen Vorbericht. Dieser enthält Angaben über das beteiligte Luftfahrtpersonal, die beteiligten Luftfahrzeuge, den Unfallhergang und den Namen der
+SUST einen kurzen Vorbericht. Dieser enthält Angaben über das beteiligte Luftfahrtpersonal, die beteiligten Luftfahrzeuge, den Unfallhergang und den Namen der
 Untersuchungsleiterin oder des Untersuchungsleiters.
 2 Wesentliche Untersuchungsergebnisse, die für die Flugunfallverhütung von Bedeu-
 
-tung sind und Sofortmassnahmen erfordern, werden dem Bundesamt mit einem
-Zwischenbericht gemeldet, der entsprechende Empfehlungen enthält.
+tung sind und Sofortmassnahmen erfordern, werden dem Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) und dem BAZL
+mit einem Zwischenbericht gemeldet, der entsprechende Empfehlungen enthält.24
 3 Vorberichte werden dem beteiligten Luftfahrtpersonal, den Halterinnen und Hal-
 
 tern, Eigentümerinnen und Eigentümern und Betreiberinnen und Betreibern der
-beteiligten Luftfahrzeuge, dem Bundesamt und dem Kommando der zuständigen
-Kantonspolizei zugestellt.
-4 Die Pflicht des Büros zur Orientierung der zuständigen ausländischen Behörden
+beteiligten Luftfahrzeuge, dem UVEK, dem BAZL und dem Kommando der zuständigen Kantonspolizei zugestellt.25
+4 Die Pflicht der SUST zur Orientierung der zuständigen ausländischen Behörden
 
-und Organisationen richtet sich nach ICAO Annex 1312 und nach den Richtlinien der
+und Organisationen richtet sich nach ICAO Annex 1326 und nach den Richtlinien der
 Europäischen Zivilluftfahrtkonferenz (ECAC).
-12
+Art. 1927
 
+Entwurf des Schlussberichts
+
+1 Die Untersuchungsleitung fasst die Ergebnisse der Untersuchung in einem schrift-
+
+lichen Entwurf des Schlussberichts zusammen und reicht ihn mit den vollständigen
+Akten der SUST ein. Der Entwurf gibt Auskunft über die beteiligten Personen und
+Luftfahrzeuge, die Ergebnisse besonderer Untersuchungshandlungen und Gutachten,
+den Flugverlauf, die Auswertung des Unfallhergangs sowie die Unfallursache. Er
+enthält, wenn notwendig, Sicherheitsempfehlungen, die direkt aus dem Unfall abzuleiten sind.
+2 Die SUST stellt den Entwurf zur Stellungnahme zu:
+
+24
+25
+26
+27
+
+a.
+
+dem UVEK;
+
+b.
+
+dem BAZL;
+
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
 SR 0.748.0
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
 
 7
 
 748.126.3
-Art. 19
 
 Luftfahrt
 
-Untersuchungsbericht
+c.
 
-1 Die Untersuchungsleitung fasst die Ergebnisse der Untersuchung in einem schrift-
+der Flugbesatzung;
 
-lichen Bericht zusammen und reicht ihn mit den vollständigen Akten dem Büro ein.
-2 Der Untersuchungsbericht gibt Auskunft über die beteiligten Personen und Luft-
+d.
 
-fahrzeuge, die Ergebnisse besonderer Untersuchungshandlungen und Gutachten, den
-Flugverlauf, die Auswertung des Unfallhergangs sowie die Unfallursache; er enthält,
-wenn notwendig, Sicherheitsempfehlungen, die direkt aus dem Unfall abzuleiten
-sind.13
-3 Der Untersuchungsbericht wird an die von der Untersuchung direkt Betroffenen
+dem Hersteller des Luftfahrzeuges;
 
-und an dieser direkt Beteiligten, an das Bundesamt und an die beteiligten ausländischen Flugunfalluntersuchungsbehörden versandt.14
+e.
+
+den Herstellern von Teilen, über die sich der Entwurf äussert;
+
+f.
+
+den für die Flugsicherung zuständigen Stellen, wenn der Entwurf sich über
+diese äussert;
+
+g.
+
+den beteiligten ausländischen Flugunfalluntersuchungsbehörden.
+
+3 Sie setzt für die Stellungnahme eine Frist von 60 Tagen.
+
+Art. 19a28
+
+Schlussbericht
+
+Die SUST erstellt den Schlussbericht aufgrund des Entwurfs und unter Berücksichtigung der Stellungnahmen nach Artikel 19 Absatz 2.
 Art. 20
 
 Fristen
@@ -467,17 +494,27 @@ Fristen
 schwerer Unfälle von Grossflugzeugen sind innerhalb von
 18 Monaten abzuschliessen, die übrigen Untersuchungen innerhalb eines Jahres.
 
-2 Kann diese Frist nicht eingehalten werden, so erstattet die Untersuchungsleitung
+2 Kann diese Frist nicht eingehalten werden, so meldet die Untersuchungsleitung
 
-der Chefin oder dem Chef des Büros Meldung und begründet die Verzögerung. Die
-Chefin oder der Chef des Büros setzen eine angemessene Nachfrist.
-Art. 2115
+dies der Direktion der Geschäftsstelle der SUST und begründet die Verzögerung.
+Die Direktion setzt eine angemessene Nachfrist.29
+Art. 2130
 
 Summarische Untersuchung und summarischer Bericht
 
-1 Flugunfälle und schwere Vorfälle von Flugzeugen und Helikoptern unter 5700 kg
+1 Flugunfälle
 
-werden nur summarisch untersucht, ausgenommen wenn:
+und schwere Vorfälle von Flugzeugen und Helikoptern mit einer
+höchstzulässigen Abflugmasse von weniger als 2250 kg werden nur summarisch
+untersucht, ausgenommen wenn:31
+
+28
+29
+30
+31
+
+8
+
 a.
 
 jemand erheblich verletzt oder getötet worden ist;
@@ -494,117 +531,58 @@ Flugzeug oder der Helikopter erheblich beschädigt worden ist;
 d.
 
 die vollständige Untersuchung des Unfalles oder Vorfalles nach Auffassung
-des Büros für die Unfallverhütung besonders nützlich ist;
+der SUST besonders nützlich ist;
 
 e.
 
 bei Unfällen ausländischer Luftfahrzeuge die ausländische Flugunfalluntersuchungsbehörde eine vollständige Untersuchung verlangt.
 
-2 Unfälle von Motorseglern, Segelflugzeugen, Freiballonen und Luftfahrzeugen der
-
-Sonderkategorie Eigenbau werden nur summarisch untersucht, ausser wenn Personen tödlich oder erheblich verletzt worden sind. Das Büro kann die vollständige
-Untersuchung anordnen, wenn sie nach seiner Auffassung für die Unfallverhütung
-besonders nützlich ist.
-
-13
-14
-15
-
-8
-
+Eingefügt durch Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
 Fassung gemäss Ziff. I der V vom 18. Aug. 1999 (AS 1999 2495).
-Fassung gemäss Ziff. I der V vom 22. Okt. 2003, in Kraft seit 1. Dez. 2003
-(AS 2003 4039).
-Fassung gemäss Ziff. I der V vom 18. Aug. 1999 (AS 1999 2495).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
 
 Untersuchung von Flugunfällen und schweren Vorfällen
 
 748.126.3
 
-3 Das Büro erstellt lediglich einen summarischen Bericht, der Auskunft gibt über das
+2 Unfälle von Motorseglern, Segelflugzeugen, Freiballonen und Luftfahrzeugen der
 
-beteiligte Luftfahrtpersonal, die beteiligten Luftfahrzeuge und den Hergang. Der
+Sonderkategorie Eigenbau werden nur summarisch untersucht, ausser wenn Personen tödlich oder erheblich verletzt worden sind. Die SUST kann die vollständige
+Untersuchung anordnen, wenn sie nach seiner Auffassung für die Unfallverhütung
+besonders nützlich ist.
+3 Die SUST erstellt lediglich einen summarischen Bericht, der Auskunft gibt über
+
+das beteiligte Luftfahrtpersonal, die beteiligten Luftfahrzeuge und den Hergang. Der
 Bericht kann sich auf die Angaben der Beteiligten oder der Flugplatzleitung stützen.
-Er wird dem Bundesamt, dem Polizeikommando des zuständigen Kantons, dem
-beteiligten Luftfahrtpersonal, dem Halter, Eigentümer und Betreiber des Luftfahrzeuges und den zuständigen ausländischen Flugunfalluntersuchungs-behörden
-zugestellt.
-4 Der summarische Bericht kann nicht zur Prüfung weitergezogen werden.
+Er wird dem UVEK, dem BAZL, dem Polizeikommando des zuständigen Kantons,
+dem beteiligten Luftfahrtpersonal, dem Halter oder der Halterin, dem Eigentümer
+oder der Eigentümerin und dem Betreiber oder der Betreiberin des Luftfahrzeuges
+sowie den zuständigen ausländischen Flugunfalluntersuchungsbehörden zugestellt.32
+4 …33
 
-3. Abschnitt: Verfahren vor der Kommission
-Art. 22
+3. Abschnitt:34 …
+Art. 22–24
 
-Weiterzug zur Prüfung
-
-1 Das Bundesamt, im Falle der Beteiligung schweizerischer Militärflugzeuge die
-
-Luftwaffe16 und Personen, die ein begründetes Interesse am Untersuchungsergebnis
-nachweisen, können innerhalb von 30 Tagen nach Zustellung des Untersuchungsberichts verlangen, dass der Bericht durch die Kommission auf Vollständigkeit und
-Schlüssigkeit überprüft wird.
-2 Der Antrag auf Prüfung ist bei der Kommission einzureichen und muss begründet
-
-sein. Die Antragstellerin oder der Antragsteller muss aufzeigen, wo der Untersuchungsbericht wesentliche Tatsachen falsch wiedergibt oder unzutreffende
-Schlussfolgerungen zieht. Gegen Sicherheitsempfehlungen ist kein Antrag auf
-Überprüfung möglich.17
-3 Offensichtliche Versehen und nebensächliche Punkte kann die Präsidentin oder der
-
-Präsident der Kommission ohne formelles Verfahren berichtigen.18
-Art. 23
-
-Einleitung
-
-1 Für jeden zur Prüfung eingereichten Untersuchungsbericht bestimmt die Präsiden-
-
-tin oder der Präsident ein Kommissionsmitglied, das die Überprüfung leitet.
-2 Die Eingabe ist dem Büro, dem Bundesamt und den Empfängerinnen und Empfän-
-
-gern des Untersuchungsberichts unter Ansetzung einer angemessenen Frist zur
-Stellungnahme zuzustellen.
-3 Das für die Prüfung zuständige Kommissionsmitglied stellt die Eingabe mit den
-
-eingelangten Stellungnahmen den übrigen Kommissionsmitgliedern zu und referiert
-an der Sitzung der Kommission.
-4 Die Kommission behandelt Eingaben zur Prüfung von Untersuchungsberichten in
-
-der Regel innerhalb von sechs Monaten.
-5 Auf verspätet eingereichte Eingaben tritt die Kommission nicht ein.
-
-16
-17
-18
-
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997.
-Fassung gemäss Ziff. I der V vom 18. Aug. 1999 (AS 1999 2495).
-Fassung gemäss Ziff. I der V vom 18. Aug. 1999 (AS 1999 2495).
-
-9
-
-748.126.3
-Art. 2419
-
-Luftfahrt
-
-Prüfung
-
-1 An der Sitzung überprüft die Kommission den Antrag auf Überprüfung und die
-
-Stellungnahmen zu diesem Antrag, den Untersuchungsbericht und die Untersuchungsakten. Die Überprüfung beschränkt sich auf die im Antrag angefochtenen
-und die mit diesen in direktem Zusammenhang stehenden Punkte. Die Kommission
-hört die Untersuchungsleiterin oder den Untersuchungsleiter sowie das Büro und das
-Bundesamt an. Im Weiteren kann sie die von der Untersuchung direkt Betroffenen
-sowie Zeugen anhören. Sie kann anordnen, dass das Büro ergänzende Untersuchungen vornimmt.
-2 Die Kommission erklärt den Untersuchungsbericht zum Schlussbericht oder erstellt
-
-einen eigenen Schlussbericht.
-3 Die Sitzungen der Kommission sind nicht öffentlich.
-
-4. Abschnitt: Gemeinsame Bestimmungen
+4. Abschnitt: Verfahrensbestimmungen35
 Art. 25
 
 Ausstand
 
-1 Personen, deren Mitwirkung bei der Untersuchung oder in der Kommission vorge-
+1 Personen, deren Mitwirkung bei der Untersuchung vorgesehen ist, treten in den
 
-sehen ist, treten in den Ausstand, wenn sie:
+Ausstand, wenn sie:36
+
+32
+33
+34
+35
+36
+37
+
 a.
 
 in der Sache ein persönliches Interesse haben;
@@ -616,52 +594,52 @@ mit einer anderen am Ausgang des Verfahrens interessierten Person in gerader ode
 
 c.
 
-als nebenamtliche Untersuchungsleiterin oder nebenamtlicher Untersuchungsleiter Mitglied der Kommission sind und der von ihnen untersuchte
-Unfall in der Kommission behandelt wird;
+…37
 
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Aufgehoben durch Ziff. I der V vom 23. März 2011, mit Wirkung seit 1. Nov. 2011
+(AS 2011 4579).
+Aufgehoben durch Ziff. I der V vom 23. März 2011, mit Wirkung seit 1. Nov. 2011
+(AS 2011 4579).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Aufgehoben durch Ziff. I der V vom 23. März 2011, mit Wirkung seit 1. Nov. 2011
+(AS 2011 4579).
+
+9
+
+748.126.3
 d.
+
+Luftfahrt
 
 aus anderen Gründen in der Sache befangen sind.
 
-2 Ist der Ausstand streitig, so entscheidet das Departement.
+2 Ist der Ausstand streitig, so entscheidet das UVEK.38
 
-Art. 26
+Art. 2639
 
-Auskunftspersonen sowie Zeuginnen und Zeugen
+Auskünfte
 
-1 Personen, die an der Entstehung des Unfalles unmittelbar beteiligt waren, dürfen
-
-nicht als Zeuginnen oder Zeugen, sondern nur als Auskunftspersonen einvernommen
-werden; sie sind auf ihr Aussageverweigerungsrecht aufmerksam zu machen.
-2 Zeuginnen und Zeugen sind vor der Einvernahme über das Zeugnisverweigerungs-
-
-recht sowie über die strafrechtlichen Folgen eines falschen Zeugnisses zu belehren.
-
-19
-
-10
-
-Fassung gemäss Ziff. I der V vom 18. Aug. 1999 (AS 1999 2495.)
-
-Untersuchung von Flugunfällen und schweren Vorfällen
-
+Personen, die sachdienliche Auskünfte geben können, sind auf ihr Recht zur Verweigerung der Aussage aufmerksam zu machen.
 Art. 27
-
-748.126.3
 
 Protokoll
 
-1 Die Einvernahmen von Zeuginnen und Zeugen sowie von Auskunftspersonen wer-
+1 Die Anhörungen von Personen, die sachdienliche Auskünfte geben können, wer-
 
-den zusammenfassend protokolliert. Die einvernommenen und die einvernehmenden
-Personen unterschreiben die Protokolle. Unterschreibt eine einvernommene Person
-nicht, so ist der Grund anzugeben.
+den zusammenfassend protokolliert. Die angehörten und die anhörenden Personen
+unterschreiben die Protokolle. Unterschreibt eine angehörte Person nicht, so ist der
+Grund dafür im Protokoll anzumerken.40
 2 Die Aufzeichnung auf Tonträger ist ausnahmsweise zulässig, sofern aufgrund der
 
 Umstände eine schriftliche Protokollierung nicht möglich ist.
-3 Ort, Datum und Zeit der Einvernahme sind auf dem Protokoll oder auf dem Ton-
+3 Ort, Datum und Zeit der Anhörung sind im Protokoll oder auf dem Tonträger
 
-träger festzuhalten.
+festzuhalten.41
 4 Trümmeruntersuchung,
 
 Augenschein, Rekonstruktionsflüge und Flugversuche,
@@ -671,17 +649,24 @@ Art. 28
 
 Akteneinsicht
 
-1 Akteneinsicht können beim Büro die vom Untersuchungsverfahren direkt Betrof-
+1 Akteneinsicht können bei der SUST die vom Untersuchungsverfahren direkt Be-
 
-fenen, das Bundesamt und die bevollmächtigte Person des fremden Staates verlangen. Andere Behörden des Bundes und der Kantone und andere Personen haben nur
+troffenen, das BAZL und die bevollmächtigte Person des fremden Staates verlangen.
+Andere Behörden des Bundes und der Kantone und andere Personen haben nur
 Akteneinsicht, soweit sie ein besonderes rechtliches Interesse am Ausgang der
 Untersuchung glaubhaft machen.
-2 Das Büro darf die Akteneinsicht beschränken, verweigern oder aufschieben:
+2 Die SUST darf die Akteneinsicht beschränken, verweigern oder aufschieben:
+
+38
+39
+40
+41
+
+10
 
 a.
 
-wenn wesentliche öffentliche Interessen des Bundes oder der Kantone, insbesondere die innere und äussere Sicherheit der Eidgenossenschaft, die
-Geheimhaltung erfordern;
+wenn wesentliche öffentliche Interessen des Bundes oder der Kantone, insbesondere die innere und äussere Sicherheit der Eidgenossenschaft, die Geheimhaltung erfordern;
 
 b.
 
@@ -691,163 +676,237 @@ c.
 
 solange das Interesse der Flugunfalluntersuchung oder einer anderen noch
 nicht abgeschlossenen Untersuchung es erfordert.
-
-3 Der Entscheid des Büros kann innerhalb von zehn Tagen mit einer Beschwerde bei
-
-der Kommission angefochten werden.
-4 Das Büro stellt die Akten auf Verlangen den Gerichts- und Verwaltungsbehörden
-
-für ihre Verfahren zur Verfügung, wenn die Untersuchung abgeschlossen ist.
-Art. 29
-
-Aktenaufbewahrung
-
-Das Büro bewahrt die Akten während zehn Jahren nach Untersuchungsabschluss
-auf.
-Art. 30
-
-Zustellung des Schlussberichtes
-
-Der Schlussbericht wird vom Büro dem Departement und denselben Stellen und
-Personen zugestellt, die bereits den Untersuchungsbericht erhalten haben.
-
-11
-
-748.126.3
-Art. 31
-
-Luftfahrt
-
-Kosten
-
-1 Allgemeine polizeiliche Aufgaben im Zusammenhang mit einem Flugunfall gelten
-
-nicht als Untersuchungskosten; ausgenommen sind spezielle Aufgaben, welche die
-Untersuchungsleitung den Polizeiorganen ausdrücklich aufgetragen hat.
-2 Die Kosten für das Verfahren vor der Flugunfallkommission richten sich sinn-
-
-gemäss nach den Vorschriften über das Beschwerdeverfahren nach Verwaltungsverfahrensgesetz20.
-3 Das Departement macht vom gesetzlichen Rückgriffsrecht gegen Personen, die
-
-einen Unfall vorsätzlich oder grobfahrlässig verursacht haben, Gebrauch, sobald ein
-Gericht oder eine Verwaltungsbehörde den Vorsatz oder die Grobfahrlässigkeit
-rechtskräftig festgestellt hat. Das Rückgriffsrecht verjährt ein Jahr nach Kenntnis des
-rechtskräftigen Urteils oder des rechtskräftigen Entscheids.
-Art. 3221
-
-Sicherheitsempfehlungen
-
-Das Bundesamt unterrichtet das Büro innerhalb von sechs Monaten nach der Veröffentlichung des Untersuchungsberichtes über die Massnahmen, die gestützt auf die
-Sicherheitsempfehlungen des Untersuchungsberichtes getroffen werden, oder über
-die Gründe, weshalb auf Massnahmen verzichtet wird.
-Art. 33
-
-Wiederaufnahme
-
-Werden innerhalb von zehn Jahren nach Zustellung des Schlussberichts wesentliche
-neue Tatsachen bekannt, so nimmt das Büro von sich aus oder auf Antrag die Untersuchung wieder auf. Gegen die Ablehnung eines Antrags auf Wiederaufnahme kann
-innerhalb von 30 Tagen Beschwerde bei der Kommission erhoben werden; diese
-entscheidet endgültig.
-
-4. Kapitel: Veröffentlichung
-Art. 3422
-
-Grundsatz
-
-1 Das Büro veröffentlicht die Untersuchungs- und die Schlussberichte.23
-2 Die summarischen Berichte nach Artikel 21 werden halbjährlich in einer Zusam-
-
-menfassung veröffentlicht. Diese muss Angaben über das beteiligte Luftfahrtpersonal, die beteiligten Luftfahrzeuge und den Unfallhergang enthalten.
-
-20
-21
-22
-23
-
-12
-
-SR 172.021
-Fassung gemäss Ziff. I der V vom 22. Okt. 2003, in Kraft seit 1. Dez. 2003
-(AS 2003 4039).
-Fassung gemäss Ziff. I der V vom 18. Aug. 1999 (AS 1999 2495).
-Fassung gemäss Ziff. I der V vom 22. Okt. 2003, in Kraft seit 1. Dez. 2003
-(AS 2003 4039).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
 
 Untersuchung von Flugunfällen und schweren Vorfällen
 
 748.126.3
 
-3 Das Büro veröffentlicht jährlich eine Zusammenfassung der in den Untersuchungs-
+3 …42
+4 Die SUST stellt die Akten auf Verlangen den Gerichts- und Verwaltungsbehörden
 
-berichten enthaltenen Sicherheitsempfehlungen und die Stellungnahmen des Bundesamtes.24
-4 Das Büro kann die Vorberichte, die summarischen Berichte, die Untersuchungs-
+für ihre Verfahren zur Verfügung, wenn die Untersuchung abgeschlossen ist.
+Art. 2943
 
-und die Schlussberichte nach ihrem Erscheinen über elektronische Datenträger veröffentlichen.25
-5 Flugbetriebsunternehmen,
+Aktenaufbewahrung
 
-Flugschulen, Unterhaltsbetriebe, Fluglehrerinnen und
-Fluglehrer, die Organe der Flugsicherung, die Flugplatzleitungen, weitere Personen
-und Organisationen, die sich mit Fragen der Flugsicherheit befassen sowie die
-zuständigen Behörden des Bundes und der Kantone erhalten die Publikationen des
-Büros von Amtes wegen.
+Die Aktenaufbewahrung richtet sich nach dem Archivierungsgesetz vom 26. Juni
+199844.
+Art. 3045
+Art. 3146
 
-6 Im Übrigen werden die Publikationen einzeln oder im Abonnement gegen Entgelt
+Kosten
 
-abgegeben.
-Art. 35
+1 Die
 
-Ausländische Untersuchungsberichte
+Kosten allgemeiner polizeilicher Aufgaben im Zusammenhang mit einem
+Flugunfall gelten nicht als Untersuchungskosten; ausgenommen sind spezielle
+Aufgaben, welche die Untersuchungsleitung den Polizeiorganen ausdrücklich aufgetragen hat.
 
-1 Das Büro leitet ausländische Untersuchungsberichte über Unfälle schweizerischer
+2 Untersuchungskosten werden von der SUST denjenigen Personen auferlegt, die
 
-Luftfahrzeuge weiter an das Bundesamt, die zuständigen Behörden des Bundes
-sowie an alle Personen, die ein rechtliches Interesse glaubhaft gemacht haben.
-2 Diese Berichte werden vom Büro nach den Grundsätzen von Artikel 34 veröffent-
+einen Unfall oder schweren Vorfall vorsätzlich oder grobfahrlässig verursacht haben. Die Kosten können nur innerhalb eines Jahres seit Kenntnis des rechtskräftigen
+Urteils oder Entscheids eines Gerichtes oder einer Verwaltungsbehörde, mit dem der
+Vorsatz oder die Grobfahrlässigkeit festgestellt worden ist, mit Verfügung geltend
+gemacht werden.
+3 Die Untersuchungskosten können der verursachenden Person wie folgt auferlegt
 
-licht.
-Art. 36
+werden:
+a.
 
-Datenschutz
+bei vorsätzlichem Handeln: zu 50–75 Prozent;
 
-In den Veröffentlichungen des Büros werden ausschliesslich die Flugbetriebsunternehmen, Flugschulen, Unterhaltsbetriebe sowie die Herstellerwerke der betroffenen
-Luftfahrzeuge und Luftfahrzeugteile mit Namen genannt.
-Art. 37
+b.
 
-Statistik und Unfalldatenbanken
+bei grobfahrlässigem Handeln: zu 25–50 Prozent.
 
-1 Das Büro veröffentlicht jährlich Statistiken über Flugunfälle und schwere Vorfälle.
-2 Es liefert die Unfalldaten an die ICAO und an die ECAC.
-3 Es vermittelt gegen Entschädigung Personen, die ein fachliches Interesse glaubhaft
+Art. 3247
 
-machen, die bei der ICAO oder anderweitig verfügbaren Unfalldaten. Ausgenommen sind Personendaten.
+Sicherheitsempfehlungen
 
-24
-25
+1 Das UVEK richtet, gestützt auf die Sicherheitsempfehlungen in den Berichten der
 
-Fassung gemäss Ziff. I der V vom 22. Okt. 2003, in Kraft seit 1. Dez. 2003
-(AS 2003 4039).
-Fassung gemäss Ziff. I der V vom 22. Okt. 2003, in Kraft seit 1. Dez. 2003
-(AS 2003 4039).
+SUST sowie in den ausländischen Berichten, Umsetzungsaufträge oder Empfehlungen an das BAZL.
 
-13
+42
+43
+44
+45
+46
+47
+
+Aufgehoben durch Ziff. I der V vom 23. März 2011, mit Wirkung seit 1. Nov. 2011
+(AS 2011 4579).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+SR 152.1
+Aufgehoben durch Ziff. I der V vom 23. März 2011, mit Wirkung seit 1. Nov. 2011
+(AS 2011 4579).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+
+11
 
 748.126.3
 
 Luftfahrt
 
+2 Das BAZL informiert das UVEK periodisch über die Umsetzung der erteilten
+
+Aufträge oder Empfehlungen.
+3 Das UVEK informiert die SUST mindestens zweimal jährlich über den Stand der
+
+Umsetzung beim BAZL.
+Art. 3348
+
+Wiederaufnahme
+
+Werden innerhalb von zehn Jahren nach Zustellung des Schlussberichts wesentliche
+neue Tatsachen bekannt, so nimmt die SUST von sich aus oder auf Antrag die
+Untersuchung wieder auf.
+
+4. Kapitel: Veröffentlichung
+Art. 3449
+
+Veröffentlichungen der SUST
+
+1 Die SUST veröffentlicht die Schlussberichte. Sie stellt den Schlussbericht den
+
+Stellen und Personen zu, die bereits den Entwurf des Schlussberichts erhalten haben.
+2 Sie veröffentlicht periodisch, jedoch mindestens einmal jährlich eine Zusammen-
+
+fassung der summarischen Berichte nach Artikel 21. Die Zusammenfassung enthält
+Angaben über das beteiligte Luftfahrtpersonal, die beteiligten Luftfahrzeuge und den
+Unfallhergang.
+3 Sie
+
+veröffentlicht jährlich eine Zusammenfassung der Sicherheitsempfehlungen
+und Angaben über die vom UVEK erteilten Umsetzungsaufträge.
+
+4 Sie veröffentlicht ihre Berichte und Zusammenfassungen im Internet50.
+5 Sie
+
+stellt ihre Berichte und Zusammenfassungen von Amtes wegen folgenden
+Personen und Stellen zu:
+
+48
+49
+50
+
+12
+
+a.
+
+den Flugbetriebsunternehmen;
+
+b.
+
+den Flugschulen;
+
+c.
+
+den Unterhaltsbetrieben;
+
+d.
+
+den Fluglehrerinnen und Fluglehrern;
+
+e.
+
+den Organen der Flugsicherung;
+
+f.
+
+den Flugplatzleitungen;
+
+g.
+
+weiteren Personen und Organisationen, die sich mit Fragen der Flugsicherheit befassen;
+
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+www.bfu.admin.ch
+
+Untersuchung von Flugunfällen und schweren Vorfällen
+
+h.
+
+748.126.3
+
+den zuständigen Behörden des Bundes und der Kantone.
+
+6 Im Übrigen gibt sie die Publikationen einzeln oder im Abonnement gegen Entgelt
+
+ab.
+Art. 3551
+
+Ausländische Berichte
+
+1 Die SUST leitet ausländische Vor- und Schlussberichte über Unfälle schweizeri-
+
+scher Luftfahrzeuge weiter an das BAZL, die zuständigen Behörden des Bundes
+sowie an alle Personen, die ein rechtliches Interesse glaubhaft gemacht haben.
+2 Für die Veröffentlichung dieser Berichte gilt Artikel 34 sinngemäss.
+
+Art. 36
+
+Datenschutz
+
+In den Veröffentlichungen der SUST werden ausschliesslich die Flugbetriebsunternehmen, Flugschulen, Unterhaltsbetriebe sowie die Herstellerwerke der betroffenen
+Luftfahrzeuge und Luftfahrzeugteile mit Namen genannt.
+Art. 37
+
+Statistik und Unfalldatenbanken
+
+1 Die SUST veröffentlicht jährlich Statistiken über Flugunfälle und schwere Vorfäl-
+
+le.
+2 Es liefert die Unfalldaten an die ICAO und an die ECAC.
+3 Es vermittelt gegen Entschädigung Personen, die ein fachliches Interesse glaubhaft
+
+machen, die bei der ICAO oder anderweitig verfügbaren Unfalldaten. Ausgenommen sind Personendaten.
+Art. 37a52
+
+Unfallverhütung
+
+Die SUST kann gestützt auf ihre Erkenntnisse sachdienliche Informationen zur
+Unfallverhütung erstellen und verbreiten.
+
 5. Kapitel: Übergangs- und Schlussbestimmungen
-Art. 38
+Art. 3853
 
-Übergangsbestimmungen
+51
+52
+53
 
-Untersuchungen, bei denen der Voruntersuchungsbericht vor dem 31. Dezember
-1994 zugestellt worden ist, werden nach der Verordnung vom 20. August 198026
-über die Flugunfalluntersuchungen zu Ende geführt.
+Fassung gemäss Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Eingefügt durch Ziff. I der V vom 23. März 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4579).
+Aufgehoben durch Ziff. I der V vom 23. März 2011, mit Wirkung seit 1. Nov. 2011
+(AS 2011 4579).
+
+13
+
+748.126.3
 Art. 39
+
+Luftfahrt
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. August 198027 über die Flugunfalluntersuchungen wird
+Die Verordnung vom 20. August 198054 über die Flugunfalluntersuchungen wird
 aufgehoben.
 Art. 40
 
@@ -855,10 +914,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1995 in Kraft.
 
-26
-27
+54
 
 14
 
-[AS 1980 1141]
 [AS 1980 1141]
