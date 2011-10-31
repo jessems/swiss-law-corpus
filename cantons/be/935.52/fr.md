@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.52"
 title: "Lotteriegesetz"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/99661/fr"
+version: "2011-11-01"
+source: "https://www.lexfind.ch/tolv/99672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19483"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 4 mai 1993
 
 Loi
-sur les loteries
+sur les loteries (LLot) [Teneur du 4. 4. 2011]
 Le Grand Conseil du canton de Berne,
 vu la loi fédérale du 8 juin 1923 sur les loteries et les paris professionnels [RS 935.51],
 sur proposition du Conseil-exécutif,
@@ -48,34 +48,27 @@ e
 
 les tombolas et les lotos (loteries selon la législation cantonale).
 
-Art. 3
-Régime de l'autorisation, autorités compétentes [Teneur du 11. 3. 1998]
-1 La Direction de la police et des affaires militaires délivre les autorisations pour la Loterie suisse à
-
-numéros et les concours du Sport-Toto (art. 2, lit. b et c). [Teneur du 25. 6. 2003]
-2 L'exploitation des opérations au sens de l'article 2, lettre d est subordonnée à l'octroi d'une autorisation
-
-délivrée par le service compétent de la Direction de la police et des affaires militaires (ci-après le service
-compétent).
-3 ... [Abrogé le 28. 3. 2006]
-
+Art. 3 [Teneur du 4. 4. 2011]
+Régime de l'autorisation, autorité compétente [Teneur du 4. 4. 2011]
+Le Conseil-exécutif délivre, sur proposition de la Direction de la police et des affaires militaires, les
+autorisations pour les loteries visées à l'article 2, lettres b à d.
 Art. 4
 Surveillance
-1 L'autorité ayant délivré l'autorisation surveille l'exploitation des opérations au bénéfice d'une autorisation
+1 La Direction de la police et des affaires militaires [Teneur du 4. 4. 2011] surveille l'exploitation des
 
-ainsi que l'utilisation des bénéfices. Les dispositions régissant l'utilisation des bénéfices des loteries
-attribués au canton sont réservées.
+opérations au bénéfice d'une autorisation ainsi que l'utilisation des bénéfices. Les dispositions régissant
+l'utilisation des bénéfices des loteries attribués au canton sont réservées.
 2 Les organes de police du canton et des communes exercent le contrôle direct. Ils peuvent adresser des
 
 instructions aux organisateurs des opérations et, si de graves irrégularités ont été commises, ordonner
-l’interruption de la vente des billets et l’arrêt de l’opération. [Teneur du 28. 3. 2006]
+l'interruption de la vente des billets et l'arrêt de l'opération. [Teneur du 28. 3. 2006]
 2. ... [Abrogé le 25. 6. 2003]
 Art. 5 et 6
 ... [Abrogés le 25. 6. 2003]
-
 3. ... [Abrogé le 25. 6. 2003]
 Art. 7
 ... [Abrogé le 25. 6. 2003]
+
 4. Loteries au sens de la législation fédérale [Teneur du 25. 6. 2003]
 4.1 Définition
 Art. 8
@@ -105,9 +98,10 @@ Autres conditions
 1 La loterie n'est autorisée que dans un but déterminé. Les requérants doivent prouver qu'ils sont
 
 tributaires des recettes de la loterie et qu'ils fournissent une prestation appropriée.
-2 La valeur totale des billets émis (plan de tirage) est fixée par le service compétent, en fonction des
+2 La valeur totale des billets émis (plan de tirage) est fixée par le service compétent de la Direction de la
 
-besoins attestés du requérant et du bien public.
+police et des affaires militaires (ci-après le service compétent), en fonction des besoins attestés du
+requérant et du bien public. [Teneur du 4. 4. 2011]
 3 Le plan de tirage de chaque loterie et le plan de tirage total de toutes les loteries autorisées
 
 conformément au présent chapitre durant une année ne doivent pas excéder les maxima fixés par le
@@ -147,11 +141,11 @@ Art. 11
 Type d'opérations
 Seules les opérations pour lesquelles la participation consiste à acheter un billet sont autorisées.
 Art. 12
-
 Valeur des lots
 La valeur des lots doit représenter 50 pour cent au moins du plan de tirage s'ils sont en espèces et 70
 pour cent au moins s'ils sont en nature.
 Art. 13
+
 Dispositions
 1 Le Conseil-exécutif édicte des dispositions complémentaires sur l'organisation des loteries.
 2 Il règle notamment le contenu de la demande, la procédure, le contenu des autorisations, la forme des
@@ -163,10 +157,10 @@ en nature, la vente des billets, le tirage et le décompte obligatoire.
 4.3 Exploitation des loteries extracantonales
 Art. 14
 Autorisation d'exploitation
-1 Le service compétent peut autoriser la vente de billets d'une loterie organisée dans un autre canton, si
+1 Le service compétent peut autoriser, par voie de décision, la vente de billets d'une loterie organisée
 
-une part appropriée des recettes est affectée à des buts revêtant une grande importance pour le canton de
-Berne.
+dans un autre canton, si une part appropriée des recettes est affectée à des buts revêtant une importance
+particulière pour le canton de Berne. [Teneur du 4. 4. 2011]
 2 Les dispositions sur l'organisation des loteries dans le canton de Berne sont applicables par analogie.
 
 Art. 15
@@ -204,10 +198,10 @@ dont la nature et la valeur sont précisées.
 2 Le Conseil-exécutif édicte des dispositions complémentaires sur la nature et la valeur des lots. Il peut
 
 fixer des maxima.
-
 Art. 20
 Valeur des lots des tombolas
 La valeur des lots doit représenter 70 pour cent au moins du plan de tirage.
+
 Art. 21
 Exploitation des opérations
 Les organisateurs ne peuvent pas déléguer l'organisation et l'exploitation des opérations à des personnes
@@ -257,11 +251,11 @@ moitié entre le canton et la commune concernée.
 Art. 27
 Lotos
 1 Les organisateurs de lotos versent une redevance comprise entre 50 et 1000 francs par jour.
-
 2 La redevance est partagée par moitié entre le canton et la commune concernée.
 3 Le Conseil-exécutif fixe le tarif des redevances, en fonction de l'ampleur de l'opération.
 
 Art. 28
+
 Rapport avec le droit fiscal
 L'imposition des organisateurs selon les dispositions de la législation fiscale est réservée.
 6.2 Emoluments
@@ -314,11 +308,11 @@ cinq ans au plus par l’autorité compétente. [Teneur du 28. 3. 2006]
 II. Affectation des bénéfices des loteries attribués au canton (recettes de loterie)
 1. Dispositions communes
 1.1 Généralités
-
 Art. 33
 Champ d'application
 Les dispositions du présent chapitre s'appliquent à la part des bénéfices nets des loteries et concours
 attribuée au canton. [Teneur du 25. 6. 2003]
+
 Art. 34
 Principes
 1 L'affectation des recettes de loterie nécessite, quelle qu'elle soit, une base légale dans la présente loi.
@@ -373,12 +367,12 @@ conditions et de charges.
 3 Le Conseil-exécutif garantit le respect des promesses de subvention, dans la limite des arrêtés au sens
 
 de l'article 45 [Teneur du 11. 3. 1998] .
-
 Art. 39
 Présentation des comptes
 1 Le Conseil-exécutif présente les comptes annuels des fonds alimentés par les recettes de loterie au
 
 Grand Conseil, au plus tard en juin de l'année suivant la clôture de l'exercice.
+
 2 Les comptes annuels indiquent
 
 a
@@ -440,14 +434,14 @@ intérêts.
 3 La restitution est décidée par la Direction compétente. Celle-ci entend préalablement le Conseil du Jura
 
 bernois s’il s’agit d’une subvention qu’il a octroyée. La décision de restitution est susceptible de recours de
-
 droit administratif, conformément à la loi sur la procédure et la juridiction administratives. [Teneur du 13. 9.
 2004]
 
-2. Part des bénéfices nets de l'Interkantonale Landeslotterie (ILL) [Teneur du 25. 6. 2003]
+2. Part des bénéfices nets de Swisslos [Teneur du 4. 4. 2011]
 Art. 45
+
 Répartition
-1 La part des bénéfices nets de l'Interkantonale Landeslotterie est versée au Fonds de loterie. [Teneur du
+1 La part des bénéfices nets de Swisslos [Teneur du 4. 4. 2011] est versée au Fonds de loterie. [Teneur du
 
 25. 6. 2003]
 2 Le Fonds du sport et le Fonds pour les actions culturelles sont alimentés par le Fonds de loterie.
@@ -456,9 +450,9 @@ Répartition
 3 Le Conseil-exécutif arrête périodiquement les versements du Fonds de loterie au Fonds du sport et au
 
 Fonds pour les actions culturelles. [Teneur du 25. 6. 2003]
-4 Les versements au Fonds du sport sont limités à 25 pour cent de la part des bénéfices nets reçue
+4 Les versements au Fonds du sport sont limités à 35 pour cent [Teneur du 4. 4. 2011] de la part des
 
-chaque année par le Fonds de loterie. [Introduit le 25. 6. 2003]
+bénéfices nets reçue chaque année par le Fonds de loterie. [Introduit le 25. 6. 2003]
 Art. 46
 Fonds de loterie
 1 Le Fonds de loterie est administré par la Direction de la police et des affaires militaires.
@@ -509,6 +503,31 @@ l
 développement économique régional général,
 
 m projets, institutions et associations d'utilité publique ou de bienfaisance.
+Art. 46a [Introduit le 4. 4. 2011]
+Fonds du sport
+1 Le Fonds du sport est administré par la Direction de la police et des affaires militaires.
+2 Il est notamment affecté aux buts suivants:
+
+a
+
+la construction et la rénovation d'installations sportives,
+
+b
+
+l'acquisition de matériel de sport,
+
+c
+
+les cours de sport,
+
+d
+
+les manifestations et compétitions sportives,
+
+e
+
+les mesures particulières de promotion du sport.
+
 Art. 47
 Fonds pour les actions culturelles
 1 Le Fonds pour les actions culturelles est administré par la Direction de l'instruction publique.
@@ -516,10 +535,11 @@ Fonds pour les actions culturelles
 
 productions culturelles de tous genres.
 Art. 48
-Principes régissant l'octroi des suventions
+Principes régissant l'octroi des subventions
 1 Les subventions financées par le Fonds de loterie et par le Fonds pour les actions culturelles sont
 
 généralement réservées
+
 a
 
 à des projets réalisés dans le canton de Berne;
@@ -561,56 +581,29 @@ Art. 49
 Participation de la Direction de la police et des affaires militaires
 Le Conseil-exécutif règle la participation de la Direction de la police et des affaires militaires à l'octroi des
 subventions financées par le Fonds pour les actions culturelles.
-Art. 50
+Art. 50 [Teneur du 4. 4. 2011]
 Dispositions complémentaires
-Le Conseil-exécutif peut édicter des dispositions complémentaires sur l'affectation de la part des
-bénéfices nets des loteries et de la Loterie suisse à numéros, et préciser notamment les buts d'affectation
-et les principes d'octroi des subventions. [Teneur du 25. 6. 2003]
-3. Part des bénéfices nets de la Société du Sport-Toto [Teneur du 25. 6. 2003]
-Art. 51
-Répartition
-La part des bénéfices nets et du fonds de compensation du bénéfice de la Société du Sport-Toto attribuée
-au canton est versée au Fonds du sport.
-Art. 52
-Fonds du sport
-1 Le Fonds du sport est administré par la Direction de la police et des affaires militaires. [Teneur du 14. 4.
+1 Après consultation du Conseil du Jura bernois, le Conseil-exécutif peut édicter des dispositions
 
-2003]
-2 Il est notamment affecté aux buts suivants:
+complémentaires sur l'affectation de la part des bénéfices nets des loteries et de la Loterie suisse à
+numéros, et préciser notamment les buts d'affectation et les principes d'octroi des subventions.
+2 Il peut déléguer à la Direction de la police et des affaires militaires la compétence de régler des détails
 
-a
-
-construction et entretien d'installations sportives,
-
-b
-
-acquisition de matériel de sport,
-
-c
-
-cours,
-
-d
-
-manifestations et compétitions sportives,
-
-e
-
-mesures particulières de promotion du sport.
-
-Art. 53
-Dispositions complémentaires
-Le Conseil-exécutif peut édicter des dispositions complémentaires sur l'affectation du Fonds du sport, en
-particulier sur les conditions d'octroi et le montant des subventions. [Teneur du 14. 4. 2003]
+tels que les délais de dépôt et de traitement des demandes et les critères pour le calcul de la subvention
+et le décompte final. La Direction de la police et des affaires militaires consulte le Conseil du Jura bernois
+avant d'édicter une éventuelle ordonnance de direction.
+3. ... [Abrogé le 4. 4. 2011]
+Art. 51 à 53
+... [Abrogés le 4. 4. 2011]
 IV. ... [Abrogé le 25. 6. 2003]
 1. ... [Abrogé le 25. 6. 2003]
-
 Art. 54 à 56
 ... [Abrogés le 25. 6. 2003]
 2. ... [Abrogé le 25. 6. 2003]
 Art. 57 et 58
 ... [Abrogés le 25. 6. 2003]
 3. ... [Abrogé le 25. 6. 2003]
+
 Art. 59 à 65
 ... [Abrogés le 25. 6. 2003]
 4. ... [Abrogé le 25. 6. 2003]
@@ -651,7 +644,6 @@ Fonds en faveur des associations de gymnastique et de sport de la Direction de l
 sports de la Direction de l'instruction publique (administré par l'Office du sport), le Fonds des
 manifestations sportives (administré par la Chancellerie d'Etat) et le Fonds du sport militaire et du tir
 (administré par la Direction de la police et des affaires militaires) sont dissous à l'entrée en vigueur de la
-
 présente loi. Leur fortune est versée au Fonds du sport de la Direction de l'instruction publique.
 3. Constitution de la Société coopérative de loterie SEVA
 Art. 78
@@ -659,6 +651,7 @@ Contrat de reprise
 Le contrat de reprise conclu par le Conseil-exécutif est ratifié par le Grand Conseil lors de l'adoption de la
 présente loi.
 Art. 79
+
 Constitution
 1 Quiconque entend devenir membre fondateur de la SEVA en avise la Direction de la police et des
 
@@ -702,7 +695,6 @@ Art. 83
 Entrée en vigueur
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
 Berne, 4 mai 1993
-
 Au nom du Grand Conseil,
 la présidente: Zbinden
 le chancelier: Nuspliger
@@ -711,6 +703,7 @@ entrée en vigueur le 1er janvier 1994
 Appendice
 4.5.1993 L
 BL 1993/311; en vigueur dès le 1. 1. 1994
+
 Modifications
 11.3.1998 L
 ROB 98–59; en vigueur dès le 1. 1. 1999
@@ -746,5 +739,10 @@ ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur d
 10.4.2008 L
 ROB 08–109 (II.); L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
 29.10.2008 O
-ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
+4.4.2011 L
+ROB 11–94; en vigueur dès le 1. 11. 2011
+Disposition transitoire
+Le Fonds de loterie verse au Fonds du sport un montant unique de 25 millions de francs, à titre
+d'assainissement, à prélever sur le compte de l'année d'entrée en vigueur de la présente modification.
