@@ -4,8 +4,8 @@ sr: "413.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/210"
 title: "Ordonnance du 7 décembre 1998 sur l'examen suisse de maturité"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/210/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-210-20070101-fr-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/210/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-210-20111101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ sur l’examen suisse de maturité
 
 413.12
 
-du 7 décembre 1998 (Etat le 5 décembre 2006)
+du 7 décembre 1998 (Etat le 1er novembre 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 39, al. 2, de la loi fédérale du 4 octobre 1991 sur les écoles polytechniques
@@ -53,11 +53,13 @@ de l’examen suisse de maturité.
 
 sable du secrétariat et de la direction administrative de cet examen.
 
-RO 1999 1414
+RO 2007 6139
 1
 RS 414.110
 2
-RS 811.11
+[RS 4 303; RO 2000 1891 ch. III 1, 2002 701 ch. I 3, 2006 2197 annexe ch. 88.
+RO 2007 4031 art. 61]. Voir actuellement la loi du 23 juin 2006 sur les professions
+médicales (RS 811.11).
 3
 FF 1995 II 316
 4
@@ -153,16 +155,15 @@ Nouvelle teneur selon le ch. I de l’O du 13 fév. 2002, en vigueur depuis le 1
 
 Examen suisse de maturité
 
-Art. 7
+Art. 79
 
 413.12
 
-Taxe d’inscription et taxe d’examen
+Taxes d’inscription et d’examen
 
-1 La taxe d’inscription et la taxe d’examen sont fixées par l’ordonnance du 4 février
-
-1970 sur les taxes et indemnités pour les examens fédéraux de maturité9.
-2 ...10
+La taxe d’inscription et les taxes d’examen sont fixées par l’ordonnance du
+3 novembre 2010 sur les taxes et les indemnités pour l’examen suisse de maturité et
+les examens complémentaires10.
 
 Section 2
 
@@ -220,12 +221,14 @@ Directives
 1 La présente ordonnance est complétée par des directives édictées par la commis-
 
 sion pour la Suisse alémanique, la Suisse romande et la Suisse italienne. Elles comprennent:
-
 9
+
 10
 
-RS 413.121
-Abrogé par le ch. I de l’O du 13 fév. 2002 (RO 2002 363).
+Nouvelle teneur selon l'art. 11 al. 2 ch. 1 de l'O du 3 nov. 2010 sur les taxes et les
+indemnités pour l’examen suisse de maturité et les examens complémentaires,
+en vigueur depuis le 1er nov. 2011 (RO 2010 5787).
+RS 172.044.13
 
 3
 
