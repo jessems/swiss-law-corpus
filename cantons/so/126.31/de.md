@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.31"
 title: "Verordnung über das Personalrecht"
 lang: "de"
-version: "2007-09-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/126.31/versions/3531/show_as_json"
+version: "2011-11-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/126.31/versions/3943/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16391"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über das Personalrecht
 
 (Personalrechtsverordnung; PRV)
 
-Vom 25.06.2007 (Stand 01.09.2007)
+Vom 25.06.2007 (Stand 01.11.2011)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -49,7 +49,7 @@ beschliesst:
 
 ###### § 5 Einreihung und Einstufung an Volksschule und Kindergärten
 
-<sup>1</sup> Für die Einreihung an Volkschule und Kindergärten ist das Personalamt zuständig. Es handelt auf Vorschlag des Amtes für Volksschule und Kindergarten.
+<sup>1</sup> Für die Einreihung an Volksschule und Kindergärten ist das Personalamt zuständig. Es handelt auf Vorschlag des Amtes für Volksschule und Kindergarten.
 
 <sup>2</sup> Für die Anwendung der Spezialbestimmungen von §§ 386-394 GAV ist das Amt für Volksschule und Kindergarten zuständig. Im Rahmen dieser Spezialbestimmungen entscheidet es in besonderen, nicht geregelten Fällen auch über die Zuweisung zu einer Lohnklasse.
 
@@ -133,6 +133,8 @@ beschliesst:
 
 <sup>6</sup> Für die Lehrpersonen der Volksschule und der Kindergärten gilt die Spezialgesetzgebung.
 
+<sup>7</sup> Der Chef oder die Chefin der Finanzkontrolle stellen das Personal der Finanzkontrolle an.\*
+
 ###### § 14 Anfangslohn
 
 <sup>1</sup> Das Personalamt kann Richtlinien zur Festsetzung des Anfangslohnes (§ 131 GAV) erlassen.
@@ -154,6 +156,10 @@ beschliesst:
 <sup>2</sup> Die Solothurner Spitäler AG nimmt selbst Stellung und tritt selber vor Gericht auf, wenn die Verfügung über den vermögensrechtlichen Anspruch nicht dem Regierungsrat zusteht.
 
 <sup>3</sup> Die Gemeinden nehmen zu vermögensrechtlichen Ansprüchen der Volksschul- und Kindergartenlehrpersonen Stellung und treten selber vor Gericht auf, wenn die Verfügung über den vermögensrechtlichen Anspruch nicht dem Regierungsrat zusteht.
+
+###### § 16 <sup>bis</sup>\* Aufsichts- und Weisungsrecht
+
+<sup>1</sup> Zur Gewährleistung der einheitlichen Anwendung der personalrechtlichen Bestimmungen hat das Personalamt gegenüber den dezentralen Anstellungsbehörden und den Ämtern ein Aufsichts- und Weisungsrecht.
 
 ## 3.2. Verwaltung und kantonale Anstalten
 
@@ -223,7 +229,7 @@ beschliesst:
 
 ###### § 21 Besondere Anstellungsbedingungen für Chefärzte und Chefärztinnen sowie für Leitende Ärzte und Leitende Ärztinnen
 
-<sup>1</sup> Der Regierungsrat beschliesst die besonderen Anstellungsbedingungen für Chefärzte und Chefärztinnen sowie für Leitende Ärzte und Leitende Ärztinnen in Abweichung vom GAV auf Vorschlag der Solothurner Spitäler AG (§ 2 Abs. 3 und § 45<sup>bis</sup> Abs. 2 StPG).
+<sup>1</sup> Der Regierungsrat beschliesst die besonderen Anstellungsbedingungen für den Direktionspräsidenten oder die Direktionspräsidentin, den ärztlichen Direktor oder die ärztliche Direktorin, die Chefärzte und die Chefärztinnen sowie für Leitende Ärzte und Leitende Ärztinnen in Abweichung vom GAV auf Vorschlag der Solothurner Spitäler AG (§ 2 Abs. 3 und § 45<sup>bis</sup> Abs. 2 StPG).\*
 
 ###### § 22 Prämien für die obligatorische Nichtberufsunfallversicherung
 
@@ -338,12 +344,18 @@ GS 102, 133
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 25.06.2007 | 01.09.2007 | Erlass | Erstfassung | GS 102, 133 |
+| 28.06.2011 | 01.11.2011 | § 13 Abs. 7 | eingefügt | GS 2011, 33 |
+| 28.06.2011 | 01.11.2011 | § 16 <sup>bis</sup> | eingefügt | GS 2011, 33 |
+| 28.06.2011 | 01.11.2011 | § 21 Abs. 1 | geändert | GS 2011, 33 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 25.06.2007 | 01.09.2007 | Erstfassung | GS 102, 133 |
+| § 13 Abs. 7 | 28.06.2011 | 01.11.2011 | eingefügt | GS 2011, 33 |
+| § 16 <sup>bis</sup> | 28.06.2011 | 01.11.2011 | eingefügt | GS 2011, 33 |
+| § 21 Abs. 1 | 28.06.2011 | 01.11.2011 | geändert | GS 2011, 33 |
 
 [^1]: BGS 126.1.
 [^2]: BGS 126.3.
