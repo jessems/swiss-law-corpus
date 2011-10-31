@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Organisationsverordnung vom 17. Februar 2010 für das Eidgenössische Finanzdepartement (OV-EFD)"
 short: "OV-EFD"
 lang: "de"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20110901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20110901-de-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20111101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20111101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für das Eidgenössische Finanzdepartement
 172.215.1
 
 (OV-EFD)
-vom 17. Februar 2010 (Stand am 1. September 2011)
+vom 17. Februar 2010 (Stand am 1. November 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -243,10 +243,9 @@ a.
 Es wahrt in Zusammenarbeit insbesondere mit dem EDA, dem EVD (Aussenwirtschaft), der SNB und der FINMA die Interessen der Schweiz in internationalen Finanz-, Steuer- und Währungsangelegenheiten gegenüber
 dem Ausland.
 
-b.11 Es fördert die internationale Wettbewerbsfähigkeit und die Integrität des
-Finanzplatzes Schweiz sowie den Zutritt zu ausländischen Finanzmärkten
-und die Stabilität des schweizerischen Finanzsektors und trägt, unter Beachtung der internationalen Akzeptanz, zur Verbesserung der steuerlichen
-Standortfaktoren bei.
+b.11 Es fördert die internationale Wettbewerbsfähigkeit und die Integrität des Finanzplatzes Schweiz sowie den Zutritt zu ausländischen Finanzmärkten und
+die Stabilität des schweizerischen Finanzsektors und trägt, unter Beachtung
+der internationalen Akzeptanz, zur Verbesserung der steuerlichen Standortfaktoren bei.
 2 Zur Verfolgung seiner Ziele nimmt das SIF die folgenden Funktionen wahr:
 
 a.
@@ -276,10 +275,8 @@ Organisationsverordnung für das EFD
 
 172.215.1
 
-b.12 Es erarbeitet die Grundlagen der internationalen Finanz-, Steuer- und Währungsangelegenheiten, der Finanzmarktpolitik und der internationalen
-Finanzmarktregulierung.
-c.13 Es erarbeitet die Rechtserlasse im Bereich der internationalen Finanz-,
-Steuer- und Währungsangelegenheiten und der Amtshilfe in Steuersachen.
+b.12 Es erarbeitet die Grundlagen der internationalen Finanz-, Steuer- und Währungsangelegenheiten, der Finanzmarktpolitik und der internationalen Finanzmarktregulierung.
+c.13 Es erarbeitet die Rechtserlasse im Bereich der internationalen Finanz-, Steuer- und Währungsangelegenheiten und der Amtshilfe in Steuersachen.
 d.
 
 Es betreut die internationalen Finanz-, Steuer- und Währungsangelegenheiten federführend und führt die entsprechenden internationalen Verhandlungen.
@@ -936,6 +933,7 @@ wahr:
 
 28
 29
+30
 
 a.
 
@@ -955,11 +953,12 @@ Sie beschafft, lagert und verkauft hochprozentigen Alkohol.
 
 e.
 
-Sie betreibt ein akkreditiertes Labor.
-
+…30
 Eingefügt durch Ziff. I der V vom 17. Aug. 2011, in Kraft seit 1. Sept. 2011
 (AS 2011 3787).
 SR 172.010.58
+Aufgehoben durch Ziff. II 1 der V vom 31. Aug. 2011, mit Wirkung seit 1. Nov. 2011
+(AS 2011 4325).
 
 13
 
@@ -991,13 +990,13 @@ Art. 23
 1 Die FINMA ist die Aufsichtsbehörde des Bundes über den Finanzmarkt.
 2 Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten
 
-sich nach dem FINMAG30.
+sich nach dem FINMAG31.
 
 3. Abschnitt: Pensionskasse des Bundes PUBLICA
 Art. 24
 1 Die Pensionskasse des Bundes PUBLICA führt für die Arbeitgeber nach Artikel 4
 
-des PUBLICA-Gesetzes vom 20. Dezember 200631 die berufliche Vorsorge durch.
+des PUBLICA-Gesetzes vom 20. Dezember 200632 die berufliche Vorsorge durch.
 2 Ihre Stellung, ihre Aufgaben, ihre Zuständigkeiten sowie ihre Organisation richten
 
 sich nach dem PUBLICA-Gesetz.
@@ -1013,8 +1012,8 @@ des Bundes. Sie nimmt ihre Aufgaben im Rahmen der Gesetzgebung selbstständig
 und unabhängig wahr.
 2 Sie unterstützt durch ihre Prüfungen und Beratungen:
 
-30
 31
+32
 
 14
 
@@ -1053,7 +1052,7 @@ Art. 28
 
 Aufhebung bisherigen Rechts
 
-Die Organisationsverordnung vom 11. Dezember 200032 für das Eidgenössische
+Die Organisationsverordnung vom 11. Dezember 200033 für das Eidgenössische
 Finanzdepartement wird aufgehoben.
 Art. 29
 
@@ -1066,7 +1065,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2010 in Kraft.
 
-32
+33
 
 [AS 2001 267, 2003 1801 Art. 19 2122 3687 Anhang Ziff. II 1, 2007 1409, 2008 2181
 Ziff. II 1 5363 Anhang Ziff. 2]
@@ -1082,9 +1081,9 @@ Anhang
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…33
+…34
 
-33
+34
 
 16
 

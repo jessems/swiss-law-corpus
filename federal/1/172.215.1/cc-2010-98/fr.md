@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordonnance du 17 février 2010 sur l'organisation du Département fédéral des finances (Org DFF)"
 short: "Org DFF"
 lang: "fr"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20110901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20110901-fr-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20111101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur l’organisation du Département fédéral des finances
 (Org DFF)
-du 17 février 2010 (Etat le 1er septembre 2011)
+du 17 février 2010 (Etat le 1er novembre 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -221,7 +221,7 @@ Chancellerie fédérale et départements fédéraux
 
 d.6 il fournit des services logistiques et gère en accord avec les offices
 l’utilisation des ressources du département;
-dbis. 7 il accompagne l’élaboration de la législation au niveau du département et
+dbis.7il accompagne l’élaboration de la législation au niveau du département et
 élabore les actes législatifs concernant la réglementation nationale des marchés financiers;
 e.
 
@@ -234,9 +234,9 @@ f.
 il fournit aux unités administratives du DFF des prestations de soutien dans
 le domaine de la traduction;
 
-g. 9 il fournit des prestations administratives au Secrétariat d’Etat aux questions
-financières internationales (SFI) 10 et à l’Unité de stratégie informatique de
-la Confédération.
+g.9 il fournit des prestations administratives au Secrétariat d’Etat aux questions
+financières internationales (SFI)10 et à l’Unité de stratégie informatique de la
+Confédération.
 Art. 611
 
 Section 2
@@ -252,7 +252,7 @@ a.
 il défend, en collaboration notamment avec le DFAE, le DFE (affaires économiques extérieures), la BNS et la FINMA, les intérêts de la Suisse dans
 les affaires financières, fiscales et monétaires internationales;
 
-b. 13 il favorise la compétitivité internationale et l’intégrité de la place financière
+b.13 il favorise la compétitivité internationale et l’intégrité de la place financière
 suisse, facilite l’accès aux marchés financiers internationaux, renforce la
 stabilité du secteur financier suisse et contribue à améliorer la compétitivité
 fiscale en tenant compte du contexte international.
@@ -294,10 +294,10 @@ il soutient le DFF et le Conseil fédéral en matière de coordination et de
 conduite stratégique des affaires financières, fiscales et monétaires internationales ainsi que des affaires douanières internationales, pour autant qu’il ne
 s’agisse pas d’affaires de politique économique extérieure relevant du Secrétariat d’Etat à l’économie (SECO);
 
-b. 14 il prépare les affaires financières, fiscales et monétaires internationales et
+b.14 il prépare les affaires financières, fiscales et monétaires internationales et
 établit les fondements de la politique de promotion de la place financière et
 de la réglementation des marchés financiers internationaux;
-c. 15 il élabore les actes législatifs concernant les affaires financières, les affaires
+c.15 il élabore les actes législatifs concernant les affaires financières, les affaires
 fiscales et les affaires monétaires internationales et ceux concernant l’assistance administrative en matière fiscale;
 d.
 
@@ -314,13 +314,13 @@ f.
 
 il représente la Suisse dans les organisations et organes internationaux chargés des affaires financières, fiscales et monétaires internationales;
 
-g. 16 il entretient au nom de la Confédération des relations avec la BNS en ce qui
+g.16 il entretient au nom de la Confédération des relations avec la BNS en ce qui
 concerne la coopération monétaire internationale et la stabilité des marchés
 financiers et des relations avec la FINMA en ce qui concerne la politique de
 promotion de la place financière et la réglementation des marchés financiers
 internationaux;
-h. 17 il entretient les relations avec les associations professionnelles et les autorités étrangères dans son domaine de compétence;
-i. 18 il informe sur les affaires financières, sur les affaires fiscales et sur les affaires monétaires internationales.
+h.17 il entretient les relations avec les associations professionnelles et les autorités étrangères dans son domaine de compétence;
+i.18 il informe sur les affaires financières, sur les affaires fiscales et sur les affaires monétaires internationales.
 
 14
 15
@@ -404,7 +404,7 @@ d.
 
 elle élabore les actes législatifs dans les domaines:
 1. du droit budgétaire,
-2. 19 du droit monétaire et du droit régissant l’action de la banque nationale,
+2.19 du droit monétaire et du droit régissant l’action de la banque nationale,
 sauf en ce qui concerne la stabilité des marchés financiers;
 
 e.
@@ -453,7 +453,7 @@ elle gère le Centre de services en matière de finances du DFF.
 
 paiements de l’administration fédérale. Elle édicte les directives requises en la
 matière.
-3 Les unités suivantes sont subordonnées à l’AFF: 20
+3 Les unités suivantes sont subordonnées à l’AFF:20
 
 a.
 
@@ -478,7 +478,7 @@ la Monnaie fédérale (Swissmint).
 
 4 Les unités mentionnées à l’al. 3 sont gérées selon les principes de la gestion par
 
-mandat de prestations et enveloppe budgétaire (GMEB). 21
+mandat de prestations et enveloppe budgétaire (GMEB).21
 
 Section 4
 
@@ -510,7 +510,7 @@ Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1
 (RO 2011 3787).
 Nouvelle teneur selon le ch. I de l’O du 17 août 2011, en vigueur depuis le 1er sept. 2011
 (RO 2011 3787).
-Nouvelle teneur selon le ch. II 3 de l'annexe à l'O du 4 juin 2010 sur les langues,
+Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 4 juin 2010 sur les langues,
 en vigueur depuis le 1er juillet 2010 (RO 2010 2653).
 
 7
@@ -594,9 +594,9 @@ b.
 
 le service de médiation pour le personnel de la Confédération.
 
-Nouvelle teneur selon le ch. II 3 de l'annexe à l'O du 4 juin 2010 sur les langues,
+Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 4 juin 2010 sur les langues,
 en vigueur depuis le 1er juillet 2010 (RO 2010 2653).
-Introduite par le ch. II 3 de l'annexe à l'O du 4 juin 2010 sur les langues,
+Introduite par le ch. II 3 de l’annexe à l’O du 4 juin 2010 sur les langues,
 en vigueur depuis le 1er juillet 2010 (RO 2010 2653).
 
 Organisation du Département fédéral des finances
@@ -635,7 +635,7 @@ b.
 elle assure, en collaboration avec les cantons, l’harmonisation formelle des
 impôts directs de la Confédération, des cantons et des communes;
 
-c. 25 elle informe sur les questions fiscales nationales et, en concertation avec le
+c.25 elle informe sur les questions fiscales nationales et, en concertation avec le
 SFI, sur les questions de mise en œuvre du droit fiscal international;
 d.
 
@@ -919,7 +919,7 @@ b.
 il dirige la Commission des achats de la Confédération (CA) et assure son
 secrétariat;
 
-c. 28 il dirige le Centre de compétence des marchés publics;
+c.28 il dirige le Centre de compétence des marchés publics;
 d.
 
 il est l’autorité d’exécution de la Confédération conformément à l’ordonnance du 27 novembre 2000 sur les produits de construction29 et dirige le
@@ -1021,7 +1021,7 @@ elle achète, stocke et vend de l’alcool à haut degré;
 
 e.
 
-elle exploite un laboratoire agréé.
+…32
 
 Art. 22
 
@@ -1054,12 +1054,15 @@ marchés financiers.
 2 Son
 
 rôle, ses tâches, ses compétences et son organisation sont régis par la
-FINMA32.
+FINMA33.
 
 32
+33
 
 14
 
+Abrogée par le ch. II 1 de l’O du 31 août 2011, avec effet au 1er nov. 2011
+(RO 2011 4325).
 RS 956.1
 
 Organisation du Département fédéral des finances
@@ -1074,7 +1077,7 @@ Art. 24
 1 La
 
 Caisse fédérale de pensions PUBLICA gère la prévoyance sociale des
-employeurs visés à l’art. 4 de la loi du 20 décembre 2006 relative à PUBLICA33;
+employeurs visés à l’art. 4 de la loi du 20 décembre 2006 relative à PUBLICA34;
 
 2 Son rôle, ses tâches, ses compétences et son organisation sont régis par la loi
 
@@ -1129,9 +1132,9 @@ Art. 28
 Abrogation du droit en vigueur
 
 L’ordonnance du 11 décembre 2000 sur l’organisation du Département fédéral des
-finances34 est abrogée.
-33
+finances35 est abrogée.
 34
+35
 
 RS 172.222.1
 [RO 2001 267, 2003 1801 art. 19 2122 3687 annexe ch. II 1, 2007 1409, 2008 2181 ch. II
@@ -1162,11 +1165,11 @@ Annexe
 (art. 29)
 
 Modification du droit en vigueur
-…35
+…36
 
-35
+36
 
-Les modifications peuvent être consultées au RO 2010 635.
+Les mod. peuvent être consultées au RO 2010 635.
 
 17
 
