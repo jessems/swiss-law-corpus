@@ -4,8 +4,8 @@ sr: "817.041.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/475"
 title: "Ordinanza del DFI del 13 luglio 2011 concernente il divieto d'importare e d'immettere sul mercato determinati germogli, semi e legumi provenienti dall'Egitto"
 lang: "it"
-version: "2011-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/475/20111019/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-475-20111019-it-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/475/20111101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-475-20111101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ provenienti dall’Egitto
 
 817.041.1
 
-del 13 luglio 2011 (Stato 19 ottobre 2011)
+del 13 luglio 2011 (Stato 1° novembre 2011)
 
 Il Dipartimento federale dell’interno (DFI),
 visto l’articolo 33 della legge del 9 ottobre 19921 sulle derrate alimentari,
@@ -31,12 +31,17 @@ Art. 2
 
 Entrata in vigore
 
-La presente ordinanza entra in vigore il 14 luglio 2011 con effetto sino al 31 ottobre
-2011.
+1 La presente ordinanza entra in vigore il 14 luglio 2011 con effetto sino al 31 otto-
+
+bre 2011.
+2 La durata di validità della presente ordinanza è prorogata sino al 31 marzo 2012.2
 
 RU 2011 3521
 1
 RS 817.0
+2
+Introdotto dal n. I dell'O del DFI del 31 ott. 2011, in vigore dal 1° nov. 2011
+(RU 2011 4849).
 
 1
 
@@ -44,7 +49,7 @@ RS 817.0
 
 Derrate alimentari e oggetti d'uso
 
-Allegato2
+Allegato3
 (art. 1)
 
 Merci interessate dal divieto
@@ -82,7 +87,7 @@ ex 0709.9099
 0910.9900
 ex 0709.9099
 
-2
+3
 
 2
 
