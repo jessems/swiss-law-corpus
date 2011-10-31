@@ -1,18 +1,18 @@
 ---
 jurisdiction: "ZH"
 number: "702.11"
-title: "Verordnung über den Natur- und Heimatschutz und über kommunale Erholungsflächen"
+title: "Kantonale Natur- und Heimatschutzverordnung"
 lang: "de"
-version: "2006-05-15"
-source: "https://zh.odat.ch/cc/702.11-054.html"
+version: "2011-11-01"
+source: "https://zh.odat.ch/cc/702.11-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22008"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über den Natur- und Heimatschutz und über kommunale Erholungsflächen (Natur- und Heimatschutzverordnung)
+Kantonale Natur- und Heimatschutzverordnung (KNHV)[^1]
 
-(vom 20. Juli 1977)[^1]
+(vom 20. Juli 1977)[^2]
 
 Der Regierungsrat beschliesst:
 
@@ -22,7 +22,7 @@ Der Regierungsrat beschliesst:
 
 ###### § 1 Grundsatz
 
-Die Pflicht, Schutzobjekte zu schonen und zu erhalten, besteht gemäss § 204 PBG[^2] ohne förmliche Unterschutzstellung oder Aufnahme in ein Inventar und ist namentlich zu beachten bei Tätigkeiten wie
+Die Pflicht, Schutzobjekte zu schonen und zu erhalten, besteht gemäss § 204 PBG[^3] ohne förmliche Unterschutzstellung oder Aufnahme in ein Inventar und ist namentlich zu beachten bei Tätigkeiten wie
 
 - Errichtung, Änderung, Unterhalt und Beseitigung von Bauten und Anlagen,
 - Festlegen und Durchführen von Richt- und Nutzungsplanungen,
@@ -33,7 +33,7 @@ Die Pflicht, Schutzobjekte zu schonen und zu erhalten, besteht gemäss § 204 PB
 
 ###### § 2 Fachstellen und Kommissionen
 
-<sup>1</sup> Der Staat und nach Massgabe des Bedürfnisses auch die Gemeinden bezeichnen zur Erfüllung ihrer Aufgaben auf dem Gebiet des Natur- und Heimatschutzes Fachstellen und beratende Kommissionen.
+<sup>1</sup> Der Kanton[^1] und nach Massgabe des Bedürfnisses auch die Gemeinden bezeichnen zur Erfüllung ihrer Aufgaben auf dem Gebiet des Natur- und Heimatschutzes Fachstellen und beratende Kommissionen.
 
 <sup>2</sup> Bei Vorhaben und Geschäften, die Objekte des Natur- und Heimatschutzes berühren, insbesondere bei Tätigkeiten gemäss § 1, lädt die verantwortliche Stelle die örtlich und sachlich zuständigen Fachstellen rechtzeitig zur Stellungnahme ein.
 
@@ -43,15 +43,18 @@ Die Pflicht, Schutzobjekte zu schonen und zu erhalten, besteht gemäss § 204 PB
 
 ###### § 3 Bundesinventare
 
-Bei Fragen des Natur- und Heimatschutzes sind die entsprechenden Inventare des Bundes (Art. 5 des Bundesgesetzes über den Natur- und Heimatschutz)[^3] beizuziehen.
+Bei Fragen des Natur- und Heimatschutzes sind die entsprechenden Inventare des Bundes (Art. 5 des Bundesgesetzes über den Natur- und Heimatschutz)[^4] beizuziehen.
 
-## 3. Inventare im Sinne von § 209 PBG[^2]
+## 3. Inventare im Sinne von § 209 PBG[^3]
 
-###### § 4[^4] Zuständigkeiten
+###### § 4[^1] Zuständigkeiten
 
-<sup>1</sup> Die Baudirektion setzt die überkommunalen Inventare und die Gemeinden setzen die kommunalen Inventare fest.
+<sup>1</sup> Die überkommunalen Inventare werden festgesetzt:
 
-<sup>2</sup> ...[^5]
+- a. für das Sachgebiet Naturschutz vom Amt für Landschaft und Natur (ALN),
+- b. für die Sachgebiete Landschaftsschutz, Denkmalpflege, Archäologie und Ortsbildschutz vom Amt für Raumentwicklung (ARE).
+
+<sup>2</sup> Die Gemeinden setzen die kommunalen Inventare fest.
 
 ###### § 5 Bedeutungsklassierung
 
@@ -64,13 +67,13 @@ Im überkommunalen Inventar ist zwischen Objekten von kantonaler und regionaler 
 - bestehende Schutzmassnahmen,
 - Schutzzweck.
 
-<sup>2</sup> Die Inventare der Ortsbilder enthalten zusätzlich Angaben über die für das Ortsbild wichtigen[^6]
+<sup>2</sup> Die Inventare der Ortsbilder enthalten zusätzlich Angaben über die für das Ortsbild wichtigen[^5]
 
 - Einzelobjekte und Gebäudegruppen,
 - Gebäudefluchten und Firstrichtungen,
 - Freiräume und Bäume.
 
-###### § 7[^7] Sachgebiete
+###### § 7[^6] Sachgebiete
 
 Für folgende Sachgebiete werden je separate Inventare erstellt:
 
@@ -88,11 +91,11 @@ Die Inventare sind nach Bedarf nachzuführen.
 
 ###### § 9 Allgemeines
 
-<sup>1</sup> Schutzmassnahmen gemäss § 205 lit. b, c und d PBG[^2] sind anzuordnen, wenn oder soweit planungsrechtliche Massnahmen und die Bauvorschriften einen fachgerechten Schutz sowie Pflege und Unterhalt nicht sicherstellen.[^7]
+<sup>1</sup> Schutzmassnahmen gemäss § 205 lit. b, c und d PBG[^3] sind anzuordnen, wenn oder soweit planungsrechtliche Massnahmen und die Bauvorschriften einen fachgerechten Schutz sowie Pflege und Unterhalt nicht sicherstellen.[^6]
 
 <sup>2</sup> Können im Zeitpunkt der Unterschutzstellung Pflege und Unterhalt nicht oder nicht abschliessend geregelt werden, so sind derartige Massnahmen vorzubehalten.
 
-###### § 9a[^5]
+###### § 9a[^7]
 
 ###### § 10 Inhalt
 
@@ -108,17 +111,17 @@ Schutzobjekte können in geeigneter Form gekennzeichnet werden. Die Markierungen
 
 Für bewilligungspflichtige Vorhaben, welche förmlich geschützte oder inventarisierte Ortsbild-, Denkmalschutz-, Archäologie-, Natur- und Landschaftsschutzobjekte von überkommunaler Bedeutung berühren, findet ein Bewilligungsverfahren gemäss Bauverfahrensverordnung statt.
 
-## 5. Anspruch auf Entscheid gemäss § 213 PBG[^2]
+## 5. Anspruch auf Entscheid gemäss § 213 PBG[^3]
 
 ###### § 12 Entscheidungsfrist bei fehlendem aktuellem Interesse
 
 <sup>1</sup> Fehlt nach Ansicht des Gemeinwesens das aktuelle Interesse des Grundeigentümers am Entscheid über die Schutzwürdigkeit und den Umfang der Schutzmassnahmen, so ist hierüber innert eines Monats seit dem Einreichen der erforderlichen Gesuchsunterlagen zu entscheiden.
 
-<sup>2</sup> Der Gemeinderat überweist das Gesuch unverzüglich an die Baudirektion, sofern das Schutzobjekt in einem überkommunalen Inventar enthalten ist. Ist das Objekt noch nicht inventarisiert, entscheidet der Gemeinderat nach Einholung der Zustimmung durch die Baudirektion innert zweier Monate.[^4]
+<sup>2</sup> Der Gemeinderat überweist das Gesuch unverzüglich an das zuständige Amt, sofern das Schutzobjekt in einem überkommunalen Inventar enthalten ist. Ist das Objekt noch nicht inventarisiert, entscheidet der Gemeinderat nach Einholung der Zustimmung durch das zuständige Amt innert zweier Monate.[^1]
 
 # II. Naturschutz
 
-###### § 13[^6] Naturschutzobjekte
+###### § 13[^5] Naturschutzobjekte
 
 <sup>1</sup> Naturschutzobjekte sind Lebensräume für seltene oder bedrohte Tier- und Pflanzenarten oder -gesellschaften, namentlich Feuchtgebiete, Ufervegetationen, Trockenstandorte, Magerwiesen, wertvolle Bäume und Baumbestände, Hecken, Feldgehölze, Öd- und Waldflächen, ferner Gebäude oder Gebäudeteile, wenn sie als Lebensraum für geschützte Tiere bedeutsam sind.
 
@@ -173,23 +176,23 @@ Der planungsgerechte Schutz erfolgt in erster Linie durch Einteilung in Freihalt
 
 Werden Naturkörper, wie Fossilien, Meteoriten, Skelette und Mineralien gefunden, so ist der Fund unverzüglich der kantonalen Denkmalpflege anzuzeigen. Die Fundsituation darf nicht verändert werden.
 
-###### § 18a[^4] Naturschutzaufsicht
+###### § 18a[^1] Naturschutzaufsicht
 
-Die Baudirektion kann zur Aufsicht in den Naturschutzgebieten geeignete Personen als Naturschutzaufseher ausbilden. Sie sind für ihre Tätigkeiten vom Statthalter ins Handgelübde zu nehmen.
+Das ALN kann zur Aufsicht in den Naturschutzgebieten geeignete Personen als Naturschutzaufseher ausbilden. Sie sind für ihre Tätigkeiten vom Statthalter ins Handgelübde zu nehmen.
 
 # III. Landschaftsschutz
 
-###### § 19[^6] Landschaftsschutzgebiete
+###### § 19[^5] Landschaftsschutzgebiete
 
-Landschaftsschutzgebiete sind bestimmt abgegrenzte Landschaften oder Geländeabschnitte und ihre Bestandteile wie schöne oder typische Hügel und Täler, Flüsse und Seen und deren Ufer, Moorlandschaften, bedeutende geologische Formationen (z. B. Moränen, Drumlins, Giessen, Wasserfälle, Grundwasseraufstösse, aufgeschlossene Gesteinsprofile, erratische Blöcke, Fossilfundstellen), kennzeichnende Elemente bestimmter Kulturformen (z. B. Rebberge), Heckenlandschaften, Baumbestände, wertvolle Einzelbäume, Parkanlagen oder andere landschaftsprägende Elemente.
+Landschaftsschutzgebiete sind bestimmt abgegrenzte Landschaften oder Geländeabschnitte und ihre Bestandteile wie schöne oder typische Hügel und Täler, Flüsse und Seen und deren Ufer, Moorlandschaften, bedeutende geologische Formationen (z.B. Moränen, Drumlins, Giessen, Wasserfälle, Grundwasseraufstösse, aufgeschlossene Gesteinsprofile, erratische Blöcke, Fossilfundstellen), kennzeichnende Elemente bestimmter Kulturformen (z.B. Rebberge), Heckenlandschaften, Baumbestände, wertvolle Einzelbäume, Parkanlagen oder andere landschaftsprägende Elemente.
 
-###### § 20[^6] Planungsrechtlicher Schutz
+###### § 20[^5] Planungsrechtlicher Schutz
 
 Soweit ihre Ausdehnung und ihr Charakter es erlauben und der Schutzzweck es erfordert, werden Landschaftsschutzgebiete zur planungsrechtlichen Sicherung in Freihaltezonen eingeteilt.
 
 ###### § 21 Besondere Anordnungen
 
-<sup>1</sup> Soweit planungsrechtliche Massnahmen nicht genügen, sind für Landschaftsschutzgebiete Vorschriften zu erlassen und Verfügungen zu treffen, die alle Tätigkeiten, Vorkehren und Einrichtungen verbieten, welche das Landschaftsbild beeinträchtigen, insbesondere seine Unberührtheit und Harmonie stören oder seine Eigenart gefährden oder ein schutzwürdiges Einzelobjekt zerstören oder verunstalten können.[^6]
+<sup>1</sup> Soweit planungsrechtliche Massnahmen nicht genügen, sind für Landschaftsschutzgebiete Vorschriften zu erlassen und Verfügungen zu treffen, die alle Tätigkeiten, Vorkehren und Einrichtungen verbieten, welche das Landschaftsbild beeinträchtigen, insbesondere seine Unberührtheit und Harmonie stören oder seine Eigenart gefährden oder ein schutzwürdiges Einzelobjekt zerstören oder verunstalten können.[^5]
 
 <sup>2</sup> Solche Vorschriften und Verfügungen können insbesondere Verbote enthalten über
 
@@ -199,7 +202,7 @@ Soweit ihre Ausdehnung und ihr Charakter es erlauben und der Schutzzweck es erfo
 - die Aufforstung oder die Anlage von Baumbeständen,
 - das Lagern, Zelten, Kampieren sowie das Überlassen von Standplätzen für diesen Zweck.
 
-###### § 22[^6] Umgebungsschutz
+###### § 22[^5] Umgebungsschutz
 
 Um Einzelobjekte des Landschaftsschutzes vor unerwünschten, insbesondere optischen, Einwirkungen aus der Umgebung zu bewahren, sind geeignete Massnahmen gemäss §§ 20 und 21 zu treffen.
 
@@ -207,13 +210,13 @@ Um Einzelobjekte des Landschaftsschutzes vor unerwünschten, insbesondere optisc
 
 ###### § 23 Ortsbild- und Denkmalschutz, Gebäudeteile, Zugehör und ortsgebundene Gegenstände
 
-<sup>1</sup> Objekte des Ortsbildschutzes sind die in § 203 lit. c PBG[^2] genannten, in der Regel grösseren Baugesamtheiten.
+<sup>1</sup> Objekte des Ortsbildschutzes sind die in § 203 lit. c PBG[^3] genannten, in der Regel grösseren Baugesamtheiten.
 
 <sup>2</sup> Objekte des Denkmalschutzes sind Einzelgebäude und kleinere Gebäudegruppen.
 
-<sup>3</sup> Teile und Zugehör von Gebäuden im Sinne von § 203 lit. c PBG[^2] sind namentlich Brunnen, Skulpturen, Portale, Türen, Treppen, Schilder, Wand- und Deckentäfer, Böden, eingebaute Schrankpartien, Gitterwerke, Stukkaturen, Öfen, Inschriften, Wand- und Deckenmalereien sowie andere Gegenstände und Anlagen der Baukunst, seien sie vollständig oder nur fragmentarisch vorhanden.
+<sup>3</sup> Teile und Zugehör von Gebäuden im Sinne von § 203 lit. c PBG[^3] sind namentlich Brunnen, Skulpturen, Portale, Türen, Treppen, Schilder, Wand- und Deckentäfer, Böden, eingebaute Schrankpartien, Gitterwerke, Stukkaturen, Öfen, Inschriften, Wand- und Deckenmalereien sowie andere Gegenstände und Anlagen der Baukunst, seien sie vollständig oder nur fragmentarisch vorhanden.
 
-<sup>4</sup> Ortsgebundene Gegenstände im Sinne von § 203 lit. d PBG[^2] sind Zeugnisse menschlicher Tätigkeiten aus früheren Zeiten wie Siedlungs- und Baureste, Gräber, Brandschichten, Werkgruben, Befestigungen, Keramik, Schmuck, Werkzeuge, Textilien und andere archäologische Fundstücke.[^7]
+<sup>4</sup> Ortsgebundene Gegenstände im Sinne von § 203 lit. d PBG[^3] sind Zeugnisse menschlicher Tätigkeiten aus früheren Zeiten wie Siedlungs- und Baureste, Gräber, Brandschichten, Werkgruben, Befestigungen, Keramik, Schmuck, Werkzeuge, Textilien und andere archäologische Fundstücke.[^6]
 
 ###### § 24 Planungsrechtlicher Schutz
 
@@ -244,9 +247,9 @@ Um Ortsbild- und Denkmalschutzobjekte vor unerwünschten, insbesondere optischen
 
 ###### § 28 Melde- und Bewilligungspflicht
 
-<sup>1</sup> Werden in oder an einer Baute oder Anlage Teile oder Darstellungen entdeckt, denen künstlerischer oder kultur- und kunstgeschichtlicher Wert zukommen könnte, wie Fresken, Riegel, Gebäudekonstruktionen usw., so ist der Fund unverzüglich dem Gemeinderat und der kantonalen Denkmalpflege anzuzeigen. Die Fundsituation darf nicht verändert werden. Werden ortsgebundene archäologische Gegenstände, wie Siedlungs- und Baureste, Gräber, Brandschichten, Werkgruben, Befestigungen, Keramik, Schmuck, Werkzeuge, Textilien und andere archäologische Fundstücke, gefunden, so ist der Fund unverzüglich dem Gemeinderat und der Kantonsarchäologie anzuzeigen. Die Fundsituation darf nicht verändert werden.[^7]
+<sup>1</sup> Werden in oder an einer Baute oder Anlage Teile oder Darstellungen entdeckt, denen künstlerischer oder kultur- und kunstgeschichtlicher Wert zukommen könnte, wie Fresken, Riegel, Gebäudekonstruktionen usw., so ist der Fund unverzüglich dem Gemeinderat und der kantonalen Denkmalpflege anzuzeigen. Die Fundsituation darf nicht verändert werden. Werden ortsgebundene archäologische Gegenstände, wie Siedlungs- und Baureste, Gräber, Brandschichten, Werkgruben, Befestigungen, Keramik, Schmuck, Werkzeuge, Textilien und andere archäologische Fundstücke, gefunden, so ist der Fund unverzüglich dem Gemeinderat und der Kantonsarchäologie anzuzeigen. Die Fundsituation darf nicht verändert werden.[^6]
 
-<sup>2</sup> Gezielte Nachforschungen, insbesondere archäologische Grabungen, bedürfen der Bewilligung der Baudirektion. Gemeinden mit ausgewiesenen Fachstellen können von der Baudirektion ermächtigt werden, solche Bewilligungen zu erteilen.
+<sup>2</sup> Gezielte Nachforschungen, insbesondere archäologische Grabungen, bedürfen der Bewilligung des ARE. Gemeinden mit ausgewiesenen Fachstellen können vom ARE ermächtigt werden, solche Bewilligungen auszustellen.[^1]
 
 # V. Kommunale Erholungsflächen
 
@@ -282,13 +285,13 @@ Solche Erholungsflächen, die unter Vorbehalt von § 29 nicht unter 45 m²
 
 Diese Verordnung tritt nach ihrer Genehmigung durch den Kantonsrat[^11] und nach der Veröffentlichung im Amtsblatt auf den vom Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^12].
 
-[^1]: OS 46, 779 und GS V, 168.
-[^2]: LS 700.1.
-[^3]: SR 451.
-[^4]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 319; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
-[^5]: Aufgehoben durch RRB vom 19. Juli 2006 (OS 61, 319; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
-[^6]: Fassung gemäss RRB vom 15. Januar 1992 (OS 52, 144). In Kraft seit 1. Oktober 1992 (OS 52, 146).
-[^7]: Fassung gemäss RRB vom 8. Juli 1998 (OS 55, 95). In Kraft seit 1. März 1999 (OS 55, 97).
+[^1]: Fassung gemäss RRB vom 24. August 2011 (OS 66, 602; ABl 2011, 2320). In Kraft seit 1. November 2011.
+[^2]: OS 46, 779 und GS V, 168.
+[^3]: LS 700.1.
+[^4]: SR 451.
+[^5]: Fassung gemäss RRB vom 15. Januar 1992 (OS 52, 144). In Kraft seit 1. Oktober 1992 (OS 52, 146).
+[^6]: Fassung gemäss RRB vom 8. Juli 1998 (OS 55, 95). In Kraft seit 1. März 1999 (OS 55, 97).
+[^7]: Aufgehoben durch RRB vom 19. Juli 2006 (OS 61, 319; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
 [^8]: Eingefügt durch RRB vom 8. Juli 1998 (OS 55, 95). In Kraft seit 1. März 1999 (OS 55, 97).
 [^9]: Aufgehoben durch RRB vom 15. Januar 1992 (OS 52, 144). In Kraft seit 1. Oktober 1992 (OS 52, 146).
 [^10]: Aufgehoben durch RRB vom 8. Juli 1998 (OS 55, 95). In Kraft seit 1. März 1999 (OS 55, 97).
