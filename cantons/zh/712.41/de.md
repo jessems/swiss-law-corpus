@@ -1,106 +1,75 @@
 ---
 jurisdiction: "ZH"
 number: "712.41"
-title: "Verordnung über die Gemeindeabgaben für die Entsorgung von Kleinmengen an Sonderabfällen"
+title: "Sonderabfall-Abgabeverordnung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/128890/de"
+version: "2011-11-01"
+source: "https://zh.odat.ch/cc/712.41-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22964"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Sonderabfallabgabeverordnung
+Sonderabfall-Abgabeverordnung[^1]
 
-712.41
+(vom 11. Oktober 1995)[^2]
 
-Verordnung
-über die Gemeindeabgaben für die Entsorgung
-von Kleinmengen an Sonderabfällen
-(Sonderabfallabgabeverordnung)
-(vom 11. Oktober 1995)1
 Der Regierungsrat beschliesst:
-§ 1. Der Staat führt einen Fonds, aus dem die Kosten des Staates Fondszweck
-für die Entsorgung von Kleinmengen an Sonderabfällen finanziert
-werden. Der Fonds wird von der Baudirektion verwaltet.
-§ 2. 1 Die Höhe der Abgaben wird so bemessen, dass die dem Staat Grundsätze für
-bei der Entsorgung von Kleinmengen an Sonderabfällen entstehenden die AbgabenKosten, insbesondere die Betriebskosten, die Kapitalfolgekosten der festlegung
-per 1. Januar jeweils noch nicht abgeschriebenen Investitionsausgaben
-von kantonalen Sonderabfall-Sammelstellen, eine angemessene Entschädigung für die Landbeanspruchung sowie die kantonalen Aufwendungen für Sonderabfall-Sammelaktionen in den Gemeinden gedeckt
-werden.
-2 Die Baudirektion legt das Leistungsangebot für SonderabfallSammelaktionen in den Gemeinden fest.
-3 Für die Finanzierung der langfristigen Aufgaben soll der Fonds
-über einen Reservebestand verfügen. Als Fondsziel darf der Fondsbestand die Hälfte des Wiederbeschaffungswertes der SonderabfallSammelstellen nicht übertreffen. Lebensdauer und mutmasslicher
-Ersatzzeitpunkt werden berücksichtigt.
-§ 3. Die Speisung des Fonds erfolgt über eine jährliche Abgabe Speisung
-der Gemeinden je Einwohnerin und Einwohner. Als massgebende des Fonds
-Einwohnerzahl gilt die Wohnbevölkerung nach zivilrechtlichem
-Wohnsitzbegriff vom 31. Dezember des Vorjahres.
-§ 4. 1 Die jährliche Abgabe der Gemeinden beträgt Fr. 1.204 je Höhe
-der Abgabe,
-Einwohnerin und Einwohner.
-Rechnungs2 Soweit die Abgaben der Mehrwertsteuer unterliegen, wird diese
-stellung
-zusätzlich in Rechnung gestellt.
-3 Die Abgabe ist auf den 30. Juni zur Zahlung fällig.3
-4 Der Regierungsrat kann die Höhe der Abgabe an die dem Staat
-gemäss § 2 entstehenden Kosten anpassen. Über Anpassungen der
-Abgabe für das Folgejahr wird bis 31. Mai Beschluss gefasst.
 
-1. 1. 08 - 59
+###### § 1[^1] Fondszweck
 
-1
+Der Kanton führt einen Fonds, aus dem die ihm anfallenden Kosten für die Entsorgung von Kleinmengen an Sonderabfällen finanziert werden. Der Fonds wird vom Amt für Abfall, Wasser, Energie und Luft (AWEL) verwaltet.
 
-712.41
+###### § 2 Grundsätze für die Abgabenfestlegung
 
-Sonderabfallabgabeverordnung
+<sup>1</sup> Die Höhe der Abgaben wird so bemessen, dass die dem Kanton[^1] bei der Entsorgung von Kleinmengen an Sonderabfällen entstehenden Kosten, insbesondere die Betriebskosten, die Kapitalfolgekosten der per 1. Januar jeweils noch nicht abgeschriebenen Investitionsausgaben von kantonalen Sonderabfall-Sammelstellen, eine angemessene Entschädigung für die Landbeanspruchung sowie die kantonalen Aufwendungen für Sonderabfall-Sammelaktionen in den Gemeinden gedeckt werden.
 
-Verträge
+<sup>2</sup> Das AWEL[^1] legt das Leistungsangebot für Sonderabfall-Sammelaktionen in den Gemeinden fest.
 
-§ 5. Die Baudirektion schliesst mit den Betreibern Verträge über
-den Betrieb der Sonderabfall-Sammelstellen ab, die der Genehmigung
-des Regierungsrates bedürfen. Darin werden insbesondere die Annahmepflicht, die Kostentragung, das Rechnungs- und Berichtswesen
-sowie die Organisation der Leitung und der Aufsicht geregelt.
+<sup>3</sup> Für die Finanzierung der langfristigen Aufgaben soll der Fonds über einen Reservebestand verfügen. Als Fondsziel darf der Fondsbestand die Hälfte des Wiederbeschaffungswertes der Sonderabfall-Sammelstellen nicht übertreffen. Lebensdauer und mutmasslicher Ersatzzeitpunkt werden berücksichtigt.
 
-Annahmetarif
+###### § 3 Speisung des Fonds
 
-§ 6. Die Baudirektion regelt die Tarifgestaltung für die Annahme
-von Kleinmengen an Sonderabfällen bei den kantonalen Sammelstellen. Sie sieht dabei für Kleinstmengen eine kostenlose Annahme vor.
+Die Speisung des Fonds erfolgt über eine jährliche Abgabe der Gemeinden je Einwohnerin und Einwohner. Als massgebende Einwohnerzahl gilt die Wohnbevölkerung nach zivilrechtlichem Wohnsitzbegriff vom 31. Dezember des Vorjahres.
 
-Ausnahmen
+###### § 4 Höhe der Abgabe, Rechnungsstellung
 
-§ 7. 1 Gemeinden, die ihre Siedlungsabfälle über einen ausserkantonalen Zweckverband entsorgen, können auch die Sonderabfallentsorgung über diesen Rechtsträger besorgen. In solchen Fällen
-befreit die Baudirektion die Gemeinden von der Bezahlung der
-Gemeindeabgaben.
-2 Im Falle einer Befreiung werden auch Kleinstmengen an Sonderabfällen aus den betreffenden Gemeinden auf den kantonalen Sammelstellen nicht angenommen. Ferner ist eine Teilnahme an den vom
-Kanton Zürich organisierten Sonderabfall-Sammelaktionen nicht
-möglich.
+<sup>1</sup> Die jährliche Abgabe der Gemeinden beträgt Fr. 1.20[^3] je Einwohnerin und Einwohner.
 
-Aufhebung
-des Fonds
+<sup>2</sup> Soweit die Abgaben der Mehrwertsteuer unterliegen, wird diese zusätzlich in Rechnung gestellt.
 
-§ 8. Der Kantonsrat beschliesst auf Antrag des Regierungsrates
-über die Aufhebung des Fonds und die Rückzahlung an die Gemeinden, wenn für die Erreichung seines Zweckes keine finanziellen Mittel
-mehr nötig sind.
+<sup>3</sup> Die Abgabe ist auf den 30. Juni zur Zahlung fällig.[^4]
 
-Einführungsbestimmungen
+<sup>4</sup> Die Baudirektion kann die Höhe der Abgabe an die dem Kanton gemäss § 2 entstehenden Kosten anpassen. Über Anpassungen der Abgabe wird für das Folgejahr bis 31. Mai entschieden.[^1]
 
-§ 9. Als Kapitalfolgekosten gemäss § 2 werden die am 1. Januar
-1996 noch nicht abgeschriebenen Investitionsausgaben mit berücksichtigt.
+###### § 5[^1] Verträge
 
-Inkraftsetzung
+Das AWEL schliesst mit den Betreibern Verträge über den Betrieb der Sonderabfall-Sammelstellen ab, die der Genehmigung der Baudirektion bedürfen. Darin werden insbesondere die Annahmepflicht, die Kostentragung, das Rechnungs- und Berichtswesen sowie die Organisation der Leitung und der Aufsicht geregelt.
 
-§ 10. Diese Verordnung tritt nach der Genehmigung2 durch den
-Kantonsrat auf den 1. Januar 1996 in Kraft. Auf den gleichen Zeitpunkt wird die Tarifverordnung für Sonderabfälle vom 17. Februar
-1993 aufgehoben.
+###### § 6 Annahmetarif
 
-1
+Das AWEL[^1] regelt die Tarifgestaltung für die Annahme von Kleinmengen an Sonderabfällen bei den kantonalen Sammelstellen. Es sieht dabei für Kleinstmengen eine kostenlose Annahme vor.
 
-OS 53, 334.
-Vom Kantonsrat am 11. März 1996 genehmigt.
-3 Fassung gemäss RRB vom 29. August 2001 (OS 57, 167). In Kraft seit 1. Juli
-2003 (OS 58, 80).
-4 Fassung gemäss RRB vom 30. Mai 2007 (OS 62, 182). In Kraft seit 1. Januar
-2008.
-2
+###### § 7 Ausnahmen
 
-2
+<sup>1</sup> Gemeinden, die ihre Siedlungsabfälle über einen ausserkantonalen Zweckverband entsorgen, können auch die Sonderabfallentsorgung über diesen Rechtsträger besorgen. In solchen Fällen befreit das AWEL[^1] die Gemeinden von der Bezahlung der Gemeindeabgaben.
+
+<sup>2</sup> Im Falle einer Befreiung werden auch Kleinstmengen an Sonderabfällen aus den betreffenden Gemeinden auf den kantonalen Sammelstellen nicht angenommen. Ferner ist eine Teilnahme an den vom Kanton Zürich organisierten Sonderabfall-Sammelaktionen nicht möglich.
+
+###### § 8 Aufhebung des Fonds
+
+Der Kantonsrat beschliesst auf Antrag des Regierungsrates über die Aufhebung des Fonds und die Rückzahlung an die Gemeinden, wenn für die Erreichung seines Zweckes keine finanziellen Mittel mehr nötig sind.
+
+###### § 9 Einführungsbestimmungen
+
+Als Kapitalfolgekosten gemäss § 2 werden die am 1. Januar 1996 noch nicht abgeschriebenen Investitionsausgaben mit berücksichtigt.
+
+###### § 10 Inkraftsetzung
+
+Diese Verordnung tritt nach der Genehmigung[^5] durch den Kantonsrat auf den 1. Januar 1996 in Kraft. Auf den gleichen Zeitpunkt wird die Tarifverordnung für Sonderabfälle vom 17. Februar 1993 aufgehoben.
+
+[^1]: Fassung gemäss RRB vom 24. August 2011 (OS 66, 616; ABl 2011, 2320). In Kraft seit 1. November 2011.
+[^2]: OS 53, 334.
+[^3]: Fassung gemäss RRB vom 30. Mai 2007 (OS 62, 182). In Kraft seit 1. Januar 2008.
+[^4]: Fassung gemäss RRB vom 29. August 2001 (OS 57, 167). In Kraft seit 1. Juli 2003 (OS 58, 80).
+[^5]: Vom Kantonsrat am 11. März 1996 genehmigt.
