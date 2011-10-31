@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/815"
 title: "Ordonnance du 22 novembre 2006 relative aux émoluments de la Régie fédérale des alcools (Ordonnance sur les émoluments de la RFA, OEmol-RFA)"
 short: "OEmol-RFA"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/815/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-815-20070101-fr-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/815/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-815-20111101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,14 @@ format: "pdf"
 Ordonnance
 relative aux émoluments de la Régie fédérale des alcools
 (Ordonnance sur les émoluments de la RFA, OEmol-RFA)
-du 22 novembre 2006 (Etat le 19 décembre 2006)
+du 22 novembre 2006 (Etat le 1er novembre 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 40a et 42 de la loi fédérale du 21 juin 1932 sur l’alcool1,
 vu l’art. 46a de la loi du 21 mars 1997 sur l’organisation du gouvernement et
 de l’administration2,
 arrête:
+
 Art. 1
 
 Objet
@@ -47,6 +48,16 @@ de 60 à 200 francs selon les connaissances requises de la part du personnel ex�
 
 occasionne un travail d’une ampleur inhabituelle, les émoluments sont calculés selon
 l’al. 2.
+Art. 4
+
+Supplément d’émolument
+
+1 Un supplément s’élevant à 100 % au plus de l’émolument de base peut être perçu
+
+pour les décisions et les prestations qui:
+a.
+
+sur demande, sont rendues ou fournies d’urgence, ou
 
 RO 2006 5355
 1
@@ -59,20 +70,9 @@ RS 172.041.1
 1
 
 689.5
-Art. 4
-
-Monopole de l'alcool
-
-Supplément d’émolument
-
-1 Un supplément s’élevant à 100 % au plus de l’émolument de base peut être perçu
-
-pour les décisions et les prestations qui:
-a.
-
-sur demande, sont rendues ou fournies d’urgence, ou
-
 b.
+
+Monopole de l’alcool
 
 occasionnent un travail d’une ampleur inhabituelle.
 
@@ -106,13 +106,12 @@ La présente ordonnance entre en vigueur le 1er janvier 2007.
 
 689.5
 
-Ordonnance sur les émoluments de la RFA
+O sur les émoluments de la RFA
 
-Annexe
+Annexe5
 (art. 3)
 
 Tarifs des émoluments fixes et fourchettes tarifaires
-
 Francs
 
 1.
@@ -122,20 +121,20 @@ Licences de commerce et contrôles
 1.1
 
 Licence pour le commerce de gros des boissons
-distillées
-
 par année
+distillées
 
 500
 
 Autorisation pour le commerce de détail des
 boissons distillées hors des limites du canton
 
-par année
-
 3000
 
 1.2
+
+par année
+
 1.3
 
 Contrôle de la déméthylisation de spiritueux
@@ -149,8 +148,8 @@ au maximum
 
 1.4
 
-Contrôle en cas de perte ou de destruction
-de boissons distillées
+Contrôle en cas de perte ou de destruction de
+boissons distillées
 
 en fonction du temps
 consacré,
@@ -159,22 +158,15 @@ au minimum
 
 1.5
 
-Traitement d’une restitution de charges fiscales
-à la suite d’une erreur de déclaration
-
-1 % du montant à restituer,
+Traitement d’une restitution de charges fiscales 1 % du montant à restià la suite d’une erreur de déclaration
+tuer,
 au minimum
 80
 
 1.6
 
-Octroi d’une autorisation d’exploiter un entrepôt
-fiscal
-
-en fonction du temps
-consacré,
-au minimum
-700
+Octroi d’une autorisation d’exploiter un
+entrepôt fiscal
 
 1.7
 
@@ -188,8 +180,8 @@ Dénaturation sur place chez les clients
 1.9
 
 Plombage et déplombage d’installations de
-distillation pour l’obtention d’huiles essentielles
-tirées du chanvre
+distillation pour l’obtention d’huiles
+essentielles tirées du chanvre
 
 2.
 
@@ -203,197 +195,11 @@ par installation
 
 45
 
-Analyses chimiques
-
-2.1
-
-Analyses d’éthanol et de spiritueux
-
-2.1.1
-
-Analyse quantitative par chromatographie
-en phase gazeuse (composants MSDA ou
-Ph.eur.)
-
-2.1.2
-
-Identification des substances dénaturantes
-(GC ou HPLC)
-
-200
-en fonction du temps
-consacré,
-au minimum
-60
-
-3
-
-689.5
-
-Monopole de l'alcool
-
-Francs
-
-2.1.3
-
-Détermination de la teneur en alcool selon le
-MSDA (distillation)
-
-en fonction du temps
-consacré,
-au minimum
-60
-
-2.1.4
-
-Détermination de la teneur en éthanol
-(GC ou HPLC)
-
-en fonction du temps
-consacré,
-au minimum
-60
-
-2.1.5
-
-Spectroscopie ultraviolet (Ph. eur.)
-
-60
-
-2.1.6
-
-Spectroscopie infrarouge (Ph. eur.)
-
-60
-
-2.1.7
-
-Détermination de la limpidité (Ph. eur.),
-de l’acidité (Ph. eur. ou MSDA), de l’indice
-de réfraction (Ph. eur.), de la densité (MSDA)
-et de la présence de furfurol (UE)
-
-30
-
-2.1.8
-
-Résidu sec (Ph. eur. ou MSDA)
-
-40
-
-2.1.9
-
-Titrage de l’eau selon Karl Fischer
+par pesée
 
 50
 
-2.1.10 Alcools supérieurs selon Komarowsky,
-bases azotées volatiles (UE)
-
-80
-
-2.1.11 Métaux lourds, somme semi-quantitative
-(Ph. eur.)
-
-100
-
-2.1.12 Appréciation organoleptique, en fonction
-du temps consacré
-
-100
-
-2.1.13 Carbamate d’éthyle dans les spiritueux
-(MSDA, sans exposition à la lumière)
-
-120
-
-2.1.14 Carbamate d’éthyle dans les spiritueux
-(ex. MSDA, avec exposition à la lumière)
-
-150
-
-2.1.15 Carbamate d’éthyle dans les spiritueux
-(avec et sans exposition à la lumière)
-
-200
-
-2.2
-
-Analyses des vins
-
-2.2.1
-
-Analyse selon les critères de la Régie fédérale
-des alcools
-
-200
-
-2.2.2
-
-Sucres: saccharose, glucose, fructose (HPLC)
-
-100
-
-2.2.3
-
-Détermination de la teneur en alcool selon le
-MSDA (distillation)
-
-60
-
-2.2.4
-
-Détermination de la teneur en éthanol, glycérine
-(HPLC)
-
-60
-
-2.3
-
-Analyses des alcopops
-
-2.3.1
-
-Analyses selon les critères de la Régie fédérale
-des alcools
-
-4
-
-300
-
-689.5
-
-Ordonnance sur les émoluments de la RFA
-
-Francs
-
-2.3.2
-
-Détermination de la teneur en alcool selon le
-MSDA (distillation)
-
-60
-
-2.3.3
-
-Détermination de la teneur en sucres:
-saccharose, glucose, fructose (HPLC)
-
-100
-
-2.3.4
-
-Détermination de la teneur en éthanol,
-glycérine (HPLC)
-
-60
-
-2.3.5
-
-Analyse quantitative par chromatographie
-en phase gazeuse (composants MSDA)
-
-200
+...
 
 3.
 
@@ -409,104 +215,124 @@ Utilisation de ponts à bascule
 Location de récipients de transport de la RFA
 pour une durée maximale de 15 jours civils
 
+5
+
+en fonction du temps
+consacré,
+au minimum
+700
+
+Mise à jour selon le ch. II 2 de l’O du 31 août 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4325).
+
+3
+
+689.5
+
+Monopole de l’alcool
+
+Francs
+
 3.2.1
 
 Fûts en acier inoxydable
-
-3.2.2
-3.2.3
-3.2.4
-
-Box-palettes
-Swiss-containers
-Wagons-citernes – 2 axes
-
-3.2.5
-
-Wagons-citernes – 4 axes
-
-3.3
-
-Emoluments de retard à partir du 16e jour civil,
-
-par pesée
-
-50
 
 par récipient/
 livraison
 
 9
 
+3.2.2
+
+Box-palettes
+
 par récipient/
 livraison
 
 10
 
+3.2.3
+
+Swiss-containers
+
 par récipient/
 livraison
 
 30
+
+3.2.4
+
+Wagons-citernes – 2 axes
 
 par récipient/
 livraison
 
 70
 
+3.2.5
+
+Wagons-citernes – 4 axes
+
 par récipient/
 livraison
 
 95
+
+3.3
+
+Emoluments de retard à partir du 16e jour civil,
+en plus des frais de location visés au ch. 3.2
+
+3.3.1
+
+Fûts en acier inoxydable
 
 par unité et jour
 civil de retard
 
 9
 
+3.3.2
+
+Box-palettes
+
 par unité et jour
 civil de retard
 
 10
+
+3.3.3
+
+Swiss-containers
 
 par unité et jour
 civil de retard
 
 30
 
+3.3.4
+
+Wagons-citernes – 2 axes
+
 par unité et jour
 civil de retard
 
 50
+
+3.3.5
+
+Wagons-citernes – 4 axes
 
 par unité et jour
 civil de retard
 
 75
 
-en plus des frais de location visés au ch. 3.2
-3.3.1
-3.3.2
-3.3.3
-3.3.4
-3.3.5
 3.4
 
-Fûts en acier inoxydable
-Box-palettes
-Swiss-containers
-Wagons-citernes – 2 axes
-Wagons-citernes – 4 axes
 Location d’autres récipients de transport
 
 frais encourus, augmentés de 10 % au plus
-
-5
-
-689.5
-
-Monopole de l'alcool
-
-Francs
 
 3.5
 
@@ -516,8 +342,8 @@ Réparations
 
 Fournitures de rechange pour les réparations
 
-prix coûtant, augmenté
-de 10 % au plus
+prix coûtant, augmenté de
+10 % au plus
 
 3.5.2
 
@@ -528,26 +354,4 @@ augmentés de 10 %
 au maximum
 500
 
-4.
-
-Certificats d’analyse
-
-4.1
-
-Certificat d’analyse de l’éthanol
-
-40
-
-4.2
-
-Certificat d’analyse du produit
-
-40
-
-4.3
-
-Certificat d’analyse par lot
-
-150
-
-6
+4
