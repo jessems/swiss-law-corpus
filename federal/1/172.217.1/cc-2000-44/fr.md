@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/44"
 title: "Ordonnance du 6 décembre 1999 sur l'organisation du Département fédéral de l'environnement, des transports, de l'énergie et de la communication (Org DETEC)"
 short: "Org DETEC"
 lang: "fr"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20100801-fr-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20111101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ et de la communication
 172.217.1
 
 (Org DETEC)
-du 6 décembre 1999 (Etat le 1er août 2010)
+du 6 décembre 1999 (Etat le 1er novembre 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 43, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -489,7 +489,7 @@ construction, l’entretien et l’exploitation des routes nationales, l’appli
 de la réglementation relative à l’utilisation de la part de l’impôt sur les huiles
 Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5441).
-Nouvelle teneur selon le ch. 5 de l'annexe à l'O du 12 nov. 2008 sur l'Inspection fédérale
+Nouvelle teneur selon le ch. 5 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection fédérale
 de la sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 Introduite par le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5441).
@@ -508,7 +508,7 @@ surveillance sur l’achèvement de leur réseau tel qu’il a été décidé ai
 sur les routes d’importance nationale.
 c.
 
-...20
+…20
 
 4 L’OFROU a qualité pour recourir devant le Tribunal fédéral contre des décisions
 
@@ -632,7 +632,7 @@ concerne l’exploitation durable des ressources naturelles, la protection de
 l’homme contre les dangers naturels et la protection de l’environnement
 contre des nuisances excessives;
 
-Introduite par le ch. II 1 de l'annexe 3 à l'O du 18 nov. 2009 sur la compatibilité électromagnétique, en vigueur depuis le 1er janv. 2010 (RO 2009 6243).
+Introduite par le ch. II 1 de l’annexe 3 à l’O du 18 nov. 2009 sur la compatibilité électromagnétique, en vigueur depuis le 1er janv. 2010 (RO 2009 6243).
 Nouvelle teneur selon le ch. I de l’O du 26 oct. 2005, en vigueur depuis le 1er janv. 2006
 (RO 2005 5441).
 
@@ -735,25 +735,24 @@ il veille conjointement avec les cantons à une application correcte du droit de
 l’aménagement du territoire.
 
 Chapitre 3
-... 26
+… 26
 
 Unités de l’administration fédérale décentralisée
 
 Art. 1327
 
-Organes d’enquête indépendants
+Service d’enquête suisse sur les accidents
 
-Le Bureau d’enquête sur les accidents d’aviation (art. 25 de la LF du 21 déc. 1948
-sur l’aviation28) et le Service d’enquête sur les accidents des transports publics
-(art. 15 de la LF du 20 déc. 1957 sur les chemins de fer29) sont rattachés administrativement au Secrétariat général.
-Art. 13a30
-Art. 1431
+Le Service d’enquête suisse sur les accidents (O du 23 mars 2011 sur l’organisation
+du SESA28) est rattaché administrativement au Secrétariat général.
+Art. 13a29
+Art. 1430
 
 Autorité de régulation postale
 
-L’Autorité de régulation postale (art. 40 de l’O du 26 nov. 2003 sur la poste32) est
+L’Autorité de régulation postale (art. 40 de l’O du 26 nov. 2003 sur la poste31) est
 rattachée administrativement au Secrétariat général.
-Art. 14a33
+Art. 14a32
 
 Inspection fédérale de la sécurité nucléaire
 
@@ -764,27 +763,25 @@ Secrétariat général.
 27
 28
 29
-30
 
+30
 31
 32
-33
 
 10
 
-Abrogé par le ch. 6 de l'annexe 3 à l'O du 30 juin 2010, avec effet au 1er août 2010
+Abrogé par le ch. 6 de l’annexe 3 à l’O du 30 juin 2010, avec effet au 1er août 2010
 (RO 2010 3175).
-Nouvelle teneur selon le ch. 6 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
-1er août 2010 (RO 2010 3175).
-RS 748.0
-RS 742.101
+Nouvelle teneur selon le ch. 2 de l’annexe à l’O du 23 mars 2011 sur l’organisation du
+SESA, en vigueur depuis le 1er nov. 2011 (RO 2011 4589).
+RS 172.217.3
 Introduit par l’art. 46 de l’O du 26 nov. 2003 sur la poste (RO 2003 4753).
-Abrogé par le ch. 6 de l'annexe 3 à l'O du 30 juin 2010, avec effet au 1er août 2010
+Abrogé par le ch. 6 de l’annexe 3 à l’O du 30 juin 2010, avec effet au 1er août 2010
 (RO 2010 3175).
-Nouvelle teneur selon le ch. 6 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 6 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3175).
 RS 783.01
-Introduit par le ch. 5 de l'annexe à l'O du 12 nov. 2008 sur l'Inspection fédérale de la
+Introduit par le ch. 5 de l’annexe à l’O du 12 nov. 2008 sur l’Inspection fédérale de la
 sécurité nucléaire, en vigueur depuis le 1er janv. 2009 (RO 2008 5747).
 
 Organisation du Département fédéral de l’environnement, des transports,
@@ -792,32 +789,32 @@ de l’énergie et de la communication
 
 172.217.1
 
-... 34
-Art. 1535
+… 33
+Art. 1534
 
 Autorité indépendante d’examen des plaintes en matière
 de radio-télévision
 
 L’Autorité indépendante d’examen des plaintes en matière de radio-télévision
-(art. 82 à 85 de la LF du 24 mars 2006 sur la radio et la télévision36) est rattachée
+(art. 82 à 85 de la LF du 24 mars 2006 sur la radio et la télévision35) est rattachée
 administrativement au Secrétariat général.
-Art. 1637
+Art. 1636
 
 Commission de l’électricité
 
-La Commission de l’électricité (art. 21 de la loi du 23 mars 2007 sur l’approvisionnement en électricité38) est rattachée administrativement à l’OFEN.
-Art. 1739
+La Commission de l’électricité (art. 21 de la loi du 23 mars 2007 sur l’approvisionnement en électricité37) est rattachée administrativement à l’OFEN.
+Art. 1738
 
 Commission de la communication
 
 La Commission de la communication (art. 56 de la loi du 30 avril 1997 sur les
-télécommunications40) est rattachée administrativement à l’OFCOM.
-Art. 17a41
+télécommunications39) est rattachée administrativement à l’OFCOM.
+Art. 17a40
 
 Commission d’arbitrage dans le domaine des chemins de fer
 
 La Commission d’arbitrage dans le domaine des chemins de fer (art. 40a de la LF du
-20 déc. 1957 sur les chemins de fer42) est rattachée administrativement à l’OFT.
+20 déc. 1957 sur les chemins de fer41) est rattachée administrativement à l’OFT.
 
 Chapitre 4
 
@@ -834,6 +831,7 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2000.
 
+33
 34
 35
 36
@@ -842,20 +840,19 @@ La présente ordonnance entre en vigueur le 1er janvier 2000.
 39
 40
 41
-42
 
-Abrogé par le ch. 6 de l'annexe 3 à l'O du 30 juin 2010, avec effet au 1er août 2010 (RO
+Abrogé par le ch. 6 de l’annexe 3 à l’O du 30 juin 2010, avec effet au 1er août 2010 (RO
 2010 3175).
-Nouvelle teneur selon le ch. 6 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 6 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3175).
 RS 784.40
-Nouvelle teneur selon le ch. 6 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 6 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3175).
 RS 734.7
-Nouvelle teneur selon le ch. 6 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. 6 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3175).
 RS 784.10
-Introduit par le ch. 6 de l'annexe 3 à l'O du 30 juin 2010, en vigueur depuis le
+Introduit par le ch. 6 de l’annexe 3 à l’O du 30 juin 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3175).
 RS 742.101
 
@@ -870,11 +867,11 @@ Annexe
 
 Abrogation et modification du droit en vigueur
 1. L’ordonnance du 12 juin 1995 sur le service hydrologique et
-géologique national43 est abrogée.
-2. à 13. ...44
+géologique national42 est abrogée.
+2. à 13. …43
 
+42
 43
-44
 
 12
 
