@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "915.11"
 title: "Landwirtschaftliche Bildungsverordnung"
 lang: "de"
-version: "2006-05-15"
-source: "https://zh.odat.ch/cc/915.11-054.html"
+version: "2011-11-01"
+source: "https://zh.odat.ch/cc/915.11-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21787"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -30,30 +30,25 @@ Ausbildung, Weiterbildung und Beratung zielen auf die Entwicklung und Erhaltung 
 
 Eine Zusammenarbeit mit ausserkantonalen Schulen, Beratungsdiensten und Amtsstellen ist anzustreben.
 
-###### § 4 Versuche
+###### § 4[^2] Versuche
 
-Die Baudirektion[^2] kann zum Zweck der Verbesserung der Ausbildung und Beratung zeitlich befristete Schulversuche anordnen und zeitlich befristete oder regional begrenzte neue Beratungskonzepte in Kraft setzen.
+Das Amt für Landschaft und Natur (ALN) kann zum Zweck der Verbesserung der Ausbildung und Beratung zeitlich befristete Schulversuche anordnen und zeitlich befristete oder regional begrenzte neue Beratungskonzepte in Kraft setzen.
 
 # II. Zuständigkeiten und Organisation
 
-###### § 5 Vollzug
+###### § 5[^2] Vollzug
 
-<sup>1</sup> Der Vollzug dieser Verordnung obliegt dem Amt für Landschaft und Natur (Amt), soweit durch Gesetz und Verordnung nichts anderes bestimmt ist.
-
-<sup>2</sup> Der Baudirektion[^2] bleiben vorbehalten:
-
-- a. die Festlegung der Ausbildungsprogramme im Rahmen der Bundesgesetzgebung,
-- b. die Übertragung von Vollzugsaufgaben an Berufsverbände oder andere Organisationen mit landwirtschaftlicher Zielsetzung.
+Der Vollzug dieser Verordnung obliegt dem ALN, soweit durch Gesetz oder Verordnung nichts anderes bestimmt ist.
 
 ###### § 6 Bildungskommission
 
 <sup>1</sup> Der Regierungsrat wählt auf seine Amtsdauer eine aus höchstens 19 Mitgliedern bestehende landwirtschaftliche Bildungskommission und bestimmt den Vorsitz.
 
-<sup>2</sup> Die Kommission ist Beratungs- und Aufsichtsorgan. Sie wird beim Entscheid über grundlegende Berufsbildungs- und Beratungsfragen einbezogen. Aufsichtsschwerpunkte sind die Lehr- und Anlehrverhältnisse und der Schulbetrieb. Im Einzelnen richten sich ihre Aufgaben, Befugnisse und Mitwirkungsrechte nach einem von der Baudirektion[^2] zu erlassenden Reglement.
+<sup>2</sup> Die Kommission ist Beratungs- und Aufsichtsorgan. Sie wird beim Entscheid über grundlegende Berufsbildungs- und Beratungsfragen einbezogen. Aufsichtsschwerpunkte sind die Lehr- und Anlehrverhältnisse und der Schulbetrieb. Im Einzelnen richten sich ihre Aufgaben, Befugnisse und Mitwirkungsrechte nach einem von der Baudirektion[^3] zu erlassenden Reglement.
 
-<sup>3</sup> Der Kommission oder einem Kommissionsausschuss fallen die Aufgaben gemäss Art. 119 Abs. 3 des eidgenössischen Landwirtschaftsgesetzes[^3] zu.
+<sup>3</sup> Der Kommission oder einem Kommissionsausschuss fallen die Aufgaben gemäss Art. 119 Abs. 3 des eidgenössischen Landwirtschaftsgesetzes[^4] zu.
 
-<sup>4</sup> Mit Zustimmung des Amts kann die Kommission für ihre Aufsichtstätigkeit Sachverständige einsetzen.
+<sup>4</sup> Mit Zustimmung des ALN[^2] kann die Kommission für ihre Aufsichtstätigkeit Sachverständige einsetzen.
 
 ###### § 7 Lehrerkonferenz
 
@@ -67,7 +62,7 @@ Hauptlehrerinnen, Hauptlehrer und Lehrbeauftragte können zur Teilnahme an Weite
 
 ###### § 9 Information, Dokumentation und Koordination
 
-Das Amt erteilt Auskünfte über Lehre, Aus- und Weiterbildung und dokumentiert Interessentinnen und Interessenten. Es kann in Volksschulen Informationsveranstaltungen durchführen oder eine Lehrstellenvermittlung betreiben. Es koordiniert seine Tätigkeit mit den nicht landwirtschaftlichen Berufsberatungsstellen.
+Das ALN[^2] erteilt Auskünfte über Lehre, Aus- und Weiterbildung und dokumentiert Interessentinnen und Interessenten. Es kann in Volksschulen Informationsveranstaltungen durchführen oder eine Lehrstellenvermittlung betreiben. Es koordiniert seine Tätigkeit mit den nicht landwirtschaftlichen Berufsberatungsstellen.
 
 # IV. Berufliche Grundausbildung
 
@@ -75,11 +70,11 @@ Das Amt erteilt Auskünfte über Lehre, Aus- und Weiterbildung und dokumentiert 
 
 ###### § 10 Lehrverträge
 
-Lehrverträge sind auf einem von der Baudirektion[^2] genehmigten Formular abzuschliessen.
+Lehrverträge sind auf einem vom ALN[^2] genehmigten Formular abzuschliessen.
 
 ###### § 11 Lehrmeisterkurse
 
-Das Amt führt die Aus- und Weiterbildungskurse für Lehrmeisterinnen und Lehrmeister durch oder beteiligt sich an von Dritten veranstalteten Kursen mit Beiträgen oder anderen Mitteln. Dabei ist eine Zusammenarbeit mit der landwirtschaftlichen Bildungskommission, den Berufsorganisationen und mit ausserkantonalen Behörden oder Verbänden anzustreben.
+Das ALN[^2] führt die Aus- und Weiterbildungskurse für Lehrmeisterinnen und Lehrmeister durch oder beteiligt sich an von Dritten veranstalteten Kursen mit Beiträgen oder anderen Mitteln. Dabei ist eine Zusammenarbeit mit der landwirtschaftlichen Bildungskommission, den Berufsorganisationen und mit ausserkantonalen Behörden oder Verbänden anzustreben.
 
 ###### § 12 Ausbildungsprogramme; Schul- und Hausordnung
 
@@ -89,11 +84,11 @@ Das Amt führt die Aus- und Weiterbildungskurse für Lehrmeisterinnen und Lehrme
 
 ###### § 13 Schuljahr; Schulort
 
-Das Amt legt den Schuljahresbeginn und die Ferientermine fest und bestimmt den Schulort.
+Das ALN[^2] legt den Schuljahresbeginn und die Ferientermine fest und bestimmt den Schulort.
 
 ###### § 14 Aufnahme; Probezeit
 
-<sup>1</sup> Das Amt entscheidet über die Zulassung zu den Lehrgängen. Personen, die die einzelnen Voraussetzungen nicht erfüllen, können als Hospitantin oder Hospitant zugelassen werden.
+<sup>1</sup> Das ALN[^2] entscheidet über die Zulassung zu den Lehrgängen. Personen, die die einzelnen Voraussetzungen nicht erfüllen, können als Hospitantin oder Hospitant zugelassen werden.
 
 <sup>2</sup> Die definitive Zulassung zu einem Lehrgang kann vom Bestehen einer Probezeit abhängig gemacht werden.
 
@@ -123,7 +118,7 @@ Für Personen mit einer abgeschlossenen nicht landwirtschaftlichen Ausbildung k�
 
 ###### § 20 Delegation; Verhältnis zur allgemeinen Berufsrichtung
 
-In den landwirtschaftlichen Spezialberufen kann die Baudirektion[^2]
+In den landwirtschaftlichen Spezialberufen kann das ALN[^2]
 
 Organisation und Durchführung der Berufslehre und der Lehrabschlussprüfungen den entsprechenden Vereinen und Berufsverbänden übertragen.
 
@@ -147,7 +142,7 @@ Die Berufslehre wird auf anerkannten Lehrbetrieben absolviert und durch den Beru
 
 ###### § 23 Schultyp
 
-Es wird eine Berufsmittelschule geführt, die in die Berufs- oder Landwirtschaftsschule integriert sein oder in besonderen Kursen nach der Lehrabschlussprüfung angeboten werden kann. Sie schliesst mit einer eidgenössischen Berufsmaturität ab. Aufnahmebedingungen und Lehrplan richten sich nach Art. 33 ff. der Verordnung über die landwirtschaftliche Berufsbildung vom 13. Dezember 1993[^4].
+Es wird eine Berufsmittelschule geführt, die in die Berufs- oder Landwirtschaftsschule integriert sein oder in besonderen Kursen nach der Lehrabschlussprüfung angeboten werden kann. Sie schliesst mit einer eidgenössischen Berufsmaturität ab. Aufnahmebedingungen und Lehrplan richten sich nach Art. 33 ff. der Verordnung über die landwirtschaftliche Berufsbildung vom 13. Dezember 1993[^5].
 
 # V. Strukturierte Weiterbildung
 
@@ -165,7 +160,7 @@ Nach Massgabe der Nachfrage wird ein möglichst vielfältiges Spektrum von Weite
 
 <sup>1</sup> Die landwirtschaftliche und bäuerlich-hauswirtschaftliche Beratung steht allen in der Landwirtschaft tätigen Personen offen. Sie kann auch von Amtsstellen, landwirtschaftlichen Selbsthilfeorganisationen und weiteren Dritten in Anspruch genommen werden.
 
-<sup>2</sup> Mit Zustimmung der Baudirektion[^2] können Organisation und Durchführung der Beratung privaten Institutionen, Unternehmen oder Einzelpersonen übertragen werden. Die Abteilung sorgt für die Qualitäts- und Effizienzkontrolle.
+<sup>2</sup> Mit Zustimmung der Baudirektion können Organisation und Durchführung der Beratung privaten Institutionen, Unternehmen oder Einzelpersonen übertragen werden. Das ALN sorgt für die Qualitäts- und Effizienzkontrolle.[^2]
 
 ###### § 27 Beratungsformen
 
@@ -178,6 +173,7 @@ Die Beratung wird je nach Zielpublikum und Beratungsinhalt in verschiedenen Form
 Diese Verordnung tritt am 1. Januar 2000 in Kraft. Auf diesen Zeitpunkt wird die Kantonale Verordnung über die landwirtschaftliche Berufsbildung vom 28. November 1979 aufgehoben.
 
 [^1]: OS 55, 583.
-[^2]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
-[^3]: SR 910.1.
-[^4]: SR 915.1.
+[^2]: Fassung gemäss RRB vom 24. August 2011 (OS 66, 635; ABl 2011, 2320). In Kraft seit 1. November 2011.
+[^3]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
+[^4]: SR 910.1.
+[^5]: SR 915.1.
