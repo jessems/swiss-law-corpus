@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Ordinanza del 25 ottobre 2006 concernente l'Assicurazione svizzera contro i rischi delle esportazioni (OARE)"
 short: "OARE"
 lang: "it"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20090501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20090501-it-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20111101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20111101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ contro i rischi delle esportazioni
 946.101
 
 (OARE)1
-del 25 ottobre 2006 (Stato 1° maggio 2008)
+del 25 ottobre 2006 (Stato 1° novembre 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 11 capoverso 2, 17 capoverso 2, 29 capoverso 5 e 31 capoverso 5
@@ -67,27 +67,25 @@ RS 946.10
 RS 946.31
 4
 Nuovo testo giusta il n. 3 dell’all. all’O del 9 apr. 2008 sull’attestazione dell’origine non
-preferenziale delle merci (RS 946.31).
+preferenziale delle merci (RU 2008 1833).
 
 1
 
 946.101
 
-Commercio con l'estero
+Commercio con l’estero
 
-3 Per valore aggiunto s’intende la differenza tra il valore della commessa del contrat-
+3 Per valore aggiunto s’intende la differenza tra il valore della commessa del con-
 
-to di esportazione e le forniture complementari estere nonché le forniture di subappaltatori esteri o prestazioni estere.
+tratto di esportazione e le forniture complementari estere nonché le forniture di
+subappaltatori esteri o prestazioni estere.
 Art. 4
 
 Saggio di garanzia massimo
 
 1 Il saggio di garanzia massimo è pari al 95 per cento dell’importo assicurato.
-2 ...5
-2bis Per l’assicurazione del credito di fabbricazione secondo l’articolo 3 capoverso 1
-
-della legge federale del 20 marzo 20096 che completa temporaneamente le prestazioni assicurative dell’assicurazione svizzera contro i rischi delle esportazioni il
-saggio di garanzia massimo è pari all’80 per cento dell’importo assicurato.7
+2 …5
+2bis …6
 3 Lo stipulante non può acquistare percentuali di garanzia.
 
 Art. 5
@@ -129,27 +127,26 @@ all’ASRE un impegno di massima riguardante l’assicurazione.
 l’impegno di massima, l’ASRE garantisce che, salvo cambiamenti
 importanti delle circostanze di fatto e della situazione giuridica, stipulerà l’assicurazione.
 
-5
-6
-7
-
-2
-
-Non è applicabile dal 1° mag. 2009 sino al 31 dic. 2011 (n. II della mod. del 22 apr. 2009
-- RU 2009 1625).
-RS 946.11
-Introdotto dal n. I dell’O del 22 apr. 2009, in vigore dal 1° mag. 2009 con effetto sino al
-31 dic. 2011 (RU 2009 1625).
-
-Assicurazione svizzera contro i rischi delle esportazioni
-
-946.101
-
 3 L’impegno
 
 di massima concernente l’assicurazione ha una durata limitata.
 L’ASRE può prolungarlo su richiesta.
+
+5
+6
+
+2
+
+Non è applicabile dal 1° mag. 2009 sino al 31 dic. 2015 (n. II delle mod. del 22 apr. 2009
+e del 12 ott. 2011 - RU 2009 1625, 2011 4601).
+Introdotto dal n. I dell’O del 22 apr. 2009 (RU 2009 1625). Abrogato dal n. I dell’O del
+12 ott. 2011, con effetto dal 1° nov. 2011 (RU 2011 4601).
+
+Assicurazione svizzera contro i rischi delle esportazioni
+
 Art. 8
+
+946.101
 
 Obbligo di informazione e di diligenza
 
@@ -209,17 +206,16 @@ Esame dei contratti
 1 Al di fuori di un evento assicurato, l’ASRE esamina i contratti relativi al negozio
 
 di base assicurato soltanto in fondati casi eccezionali.
+2 Lo stipulante sopporta i rischi legati a eventuali carenze del contratto relativo al
+
+negozio di base (rischio documentale), al diritto applicabile e al foro prorogato.
 
 3
 
 946.101
-
-Commercio con l'estero
-
-2 Lo stipulante sopporta i rischi legati a eventuali carenze del contratto relativo al
-negozio di base (rischio documentale), al diritto applicabile e al foro prorogato.
-
 Art. 12
+
+Commercio con l’estero
 
 Valuta
 
@@ -276,9 +272,8 @@ gli obblighi dello stipulante e le conseguenze della loro violazione.
 3 L’ASRE definisce le condizioni generali di contratto applicabili ai propri prodotti
 
 assicurativi. Le condizioni generali costituiscono parte integrante del contratto.
-4 Nel contratto può essere
+4 Nel contratto può essere previsto l’obbligo per lo stipulante di istituire speciali
 
-previsto l’obbligo per lo stipulante di istituire speciali
 misure di sorveglianza per il negozio assicurato e di informare in merito all’andamento del negozio.
 Art. 14
 
@@ -373,7 +368,7 @@ le competenze e gli obblighi relativi all’esercizio dei diritti;
 946.101
 f.
 
-Commercio con l'estero
+Commercio con l’estero
 
 i diritti dell’ASRE relativi all’incasso di crediti assicurati in caso di conversione del debito e di ristrutturazione.
 
@@ -389,7 +384,7 @@ listiche necessarie per la nomina nel consiglio d’amministrazione.
 
 conto del profilo dei requisiti e veglia affinché gli interessi della Confederazione
 siano adeguatamente rappresentati.
-3 Gli articoli 15 e 16 dell’ordinanza del 3 giugno 19968 sulle commissioni si applicano per analogia per quanto riguarda le limitazioni relative alla durata della funzione e l’età limite.
+3 Gli articoli 15 e 16 dell’ordinanza del 3 giugno 19967 sulle commissioni si applicano per analogia per quanto riguarda le limitazioni relative alla durata della funzione e l’età limite.
 
 Art. 19
 
@@ -421,12 +416,12 @@ dell’ASRE. Le pertinenti disposizioni sulle finanze della Confederazione rappr
 2 I singoli principi contabili, i cambiamenti e le conseguenze di tali principi nonché
 
 il riferimento a norme contabili riconosciute e i valori di riferimento per le valutazioni devono essere specificati nell’allegato del conto annuale.
-
-8
+7
 
 6
 
-RS 172.31
+[RU 1996 1651, 2000 1157, 2008 5949. RU 2009 6137 n. II 1]. Vedi ora l’O del 25 nov.
+1998 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010.1).
 
 Assicurazione svizzera contro i rischi delle esportazioni
 
@@ -490,7 +485,7 @@ conversione dei debiti ai sensi dell’articolo 7 capoverso 1 LARE.
 
 946.101
 
-Commercio con l'estero
+Commercio con l’estero
 
 Sezione 9: Vigilanza
 Art. 26
@@ -527,37 +522,37 @@ Abrogazione del diritto previgente
 
 Le seguenti ordinanze sono abrogate:
 
+8
 9
 10
 11
 12
-13
 
 8
 
 1.
 
-ordinanza del 15 giugno 19989 sulla garanzia dei rischi delle esportazioni;
+ordinanza del 15 giugno 19988 sulla garanzia dei rischi delle esportazioni;
 
 2.
 
-ordinanza del DFE del 18 novembre 200210 sulla quota minima di valore
+ordinanza del DFE del 18 novembre 20029 sulla quota minima di valore
 aggiunto svizzero per le garanzie dei rischi delle esportazioni;
 
 3.
 
-ordinanza del DFE del 1° dicembre 199811 sulla designazione di valute per
+ordinanza del DFE del 1° dicembre 199810 sulla designazione di valute per
 una garanzia supplementare di operazioni in valuta estera;
 
 4.
 
-ordinanza del DFE del 19 agosto 200212 concernente la classificazione dei
+ordinanza del DFE del 19 agosto 200211 concernente la classificazione dei
 Paesi importatori nelle categorie di Paesi stabilite in relazione alla garanzia
 dei rischi delle esportazioni;
 
 5.
 
-ordinanza del DFE dell’8 marzo 199913 concernente la riscossione di tasse
+ordinanza del DFE dell’8 marzo 199912 concernente la riscossione di tasse
 per garanzie dei rischi delle esportazioni da parte delle organizzazioni economiche;
 
 [RU 1998 1624, 2000 187 art. 21 n. 10]
@@ -570,25 +565,15 @@ Assicurazione svizzera contro i rischi delle esportazioni
 
 6.
 
-946.101
-
-ordinanza del DFE dell’8 marzo 199914 concernente la riscossione di una
-tassa minima per le garanzie dei rischi delle esportazioni.
-
 Art. 30
 
+946.101
+
+ordinanza del DFE dell’8 marzo 199913 concernente la riscossione di una
+tassa minima per le garanzie dei rischi delle esportazioni.
 Modifica del diritto previgente
 
-Le seguenti ordinanze sono modificate come segue:
-1. Ordinanza del 14 giugno 19991 sull’organizzazione del Dipartimento federale
-dell’economia:
-Art. 15b15
-...
-2. Ordinanza del 19 dicembre 200316 sulla retribuzione dei quadri:
-Ingresso
-…
-Art. 1 lett. e
-...
+…14
 Art. 31
 
 Disposizioni transitorie
@@ -602,7 +587,7 @@ all’ASRE. L’ASRE può accordare aumenti del valore della commessa e altre mo
 il regime del diritto previgente e la cui validità non è ancora scaduta al momento
 dell’entrata in vigore della LARE, contratti di assicurazione di portata corrispondente alle assicurazioni date, sempre che le circostanze non abbiano subito cambiamenti
 importanti. L’ASRE tratta tali contratti secondo la legge federale del 26 settembre
-195817 concernente la garanzia dei rischi delle esportazioni, a meno che lo stipulante
+195815 concernente la garanzia dei rischi delle esportazioni, a meno che lo stipulante
 chieda che sia concluso un contratto conformemente al nuovo diritto.
 Art. 32
 
@@ -614,28 +599,26 @@ lettera a LARE vengono trasmessi all’ASRE con effetto al 1° gennaio 2007.
 2 Entro il 30 settembre 2007, l’ASRE presenta al Consiglio federale il bilancio
 
 iniziale al 1° gennaio 2007.
-
-14
-15
-16
-17
-
-[RU 1999 1543]
-RU 2006 4703
-RS 172.220.12. Le modifiche qui appresso sono inserite nell’O menzionata.
-[RU 1959 385, 1973 1024, 1978 1985, 1981 56, 1992 288 all. n. 63, 1996 2444.
-RU 2006 1801 art. 37 cpv. 1]. Vedi ora la LF del 16 dic. 2005 sull’assicurazione contro i
-rischi delle esportazioni (RS 946.10).
-
-9
-
-946.101
 Art. 33
-
-Commercio con l'estero
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2007.
 
+13
+14
+15
+
+[RU 1999 1543]
+Le mod. possono essere consultate alla RU 2006 4403.
+[RU 1959 385, 1973 1024, 1978 1985, 1981 56, 1992 288 all. n. 63, 1996 2444.
+RU 2006 1801 art. 37 cpv. 1]. Vedi ora la LF del 16 dic. 2005 sull’assicurazione contro i
+rischi delle esportazioni (RU 2006 1801).
+
+9
+
+946.101
+
 10
+
+Commercio con l’estero

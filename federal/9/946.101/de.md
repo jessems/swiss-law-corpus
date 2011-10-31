@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/669"
 title: "Verordnung vom 25. Oktober 2006 über die Schweizerische Exportrisikoversicherung (SERV-V)"
 short: "SERV-V"
 lang: "de"
-version: "2009-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20090501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20090501-de-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/669/20111101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-669-20111101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 946.101
 
 (SERV-V)
-vom 25. Oktober 2006 (Stand am 1. Mai 2009)
+vom 25. Oktober 2006 (Stand am 1. November 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 11 Absatz 2, 17 Absatz 2, 29 Absatz 5 und 31 Absatz 5
@@ -68,7 +68,7 @@ SR 946.10
 SR 946.31
 3
 Fassung gemäss Anhang Ziff. 3 der V vom 9. April 2008 über die Beglaubigung des
-nichtpräferenziellen Ursprungs von Waren (SR 946.31).
+nichtpräferenziellen Ursprungs von Waren (AS 2008 1833).
 
 1
 
@@ -81,9 +81,7 @@ Maximaler Deckungssatz
 
 1 Der maximale Deckungssatz liegt bei 95 Prozent des versicherten Betrags.
 2 …4
-2bis Für Fabrikationskreditversicherungen nach Artikel 3 Absatz 1 des Bundesgesetzes vom 20. März 20095 über die befristete Ergänzung der Versicherungsleistungen
-der Schweizerischen Exportrisikoversicherung liegt der maximale Deckungssatz bei
-80 Prozent des versicherten Betrags.6
+2bis …5
 3 Die Versicherungsnehmerin kann keine Deckungsprozente zukaufen.
 
 Art. 5
@@ -129,17 +127,15 @@ Antrag verlängern.
 
 4
 5
-6
 
 2
 
-Nicht anwendbar vom 1. Mai 2009 bis zum 31. Dez. 2011 (Ziff. II der Änd. vom
-22. April 2009 – AS 2009 1625).
-SR 946.11
-Eingefügt durch Ziff. I der V vom 22. April 2009, in Kraft vom 1. Mai 2009 bis zum
-31. Dez. 2011 (AS 2009 1625).
+Nicht anwendbar vom 1. Mai 2009 bis zum 31. Dez. 2015 (Ziff. II der Änd. vom
+22. April 2009 – AS 2009 1625 und 12. Okt. 2011 – AS 2011 4601).
+Eingefügt durch Ziff. I der V vom 22. April 2009 (AS 2009 1625). Aufgehoben durch
+Ziff. I der V vom 12. Okt. 2011, mit Wirkung seit 1. Nov. 2011 (AS 2011 4601).
 
-Schweizerische Exportrisikoversicherung - V
+Schweizerische Exportrisikoversicherung. V
 
 Art. 8
 
@@ -283,7 +279,7 @@ allgemeinen Geschäftsbedingungen festgelegt.
 
 4
 
-Schweizerische Exportrisikoversicherung - V
+Schweizerische Exportrisikoversicherung. V
 
 946.101
 
@@ -380,7 +376,7 @@ lichen fachlichen Kompetenzen festlegt.
 rungsprofil und sorgt für eine angemessene Vertretung der Bundesinteressen.
 3 Amtszeitbeschränkung und Altersgrenze richten sich sinngemäss nach den Artikeln
 
-15 und 16 der Kommissionenverordnung vom 3. Juni 19967.
+15 und 16 der Kommissionenverordnung vom 3. Juni 19966.
 Art. 19
 
 Revisionsstelle
@@ -420,13 +416,13 @@ in der Vergangenheit beruhen, gebildet.
 pflichtungen führen können, werden durch das Eigenkapital abgedeckt. Die Grundsätze zur Ermittlung des für die Gewährleistung einer nachhaltigen Risikofähigkeit
 der SERV notwendigen Eigenkapitals und die entsprechende Berechnung werden im
 Anhang der Jahresrechnung offen gelegt.
-7
+6
 
 6
 
-SR 172.31
+[AS 1996 1651, 2000 1157, 2008 5945 Ziff. II. AS 2009 6137 Ziff. II 1]
 
-Schweizerische Exportrisikoversicherung - V
+Schweizerische Exportrisikoversicherung. V
 
 Art. 22
 
@@ -512,7 +508,41 @@ Art. 29
 Aufhebung bisherigen Rechts
 
 Folgende Verordnungen werden aufgehoben:
+1.
 
+Verordnung vom 15. Juni 19987 über die Exportrisikogarantie;
+
+2.
+
+Verordnung des EVD vom 18. November 20028 über den Mindestanteil der
+schweizerischen Wertschöpfung für Exportrisikogarantien;
+
+3.
+
+Verordnung des EVD vom 1. Dezember 19989 über die Bezeichnung von
+Währungen für eine zusätzliche Absicherung von Fremdwährungsgeschäften;
+
+4.
+
+Verordnung des EVD vom 19. August 200210 über die Zuteilung von Importländern zu den Länderkategorien für Exportrisikogarantien;
+
+5.
+
+Verordnung des EVD vom 8. März 199911 über die Erhebung von Gebühren
+für Exportrisikogarantien durch Organisationen der Wirtschaft;
+
+6.
+
+Verordnung des EVD vom 8. März 199912 über die Erhebung einer Mindestgebühr für Exportrisikogarantien.
+
+Art. 30
+
+Änderung bisherigen Rechts
+
+Die nachstehenden Verordnungen werden wie folgt geändert:
+…13
+
+7
 8
 9
 10
@@ -522,59 +552,19 @@ Folgende Verordnungen werden aufgehoben:
 
 8
 
-1.
-
-Verordnung vom 15. Juni 19988 über die Exportrisikogarantie;
-
-2.
-
-Verordnung des EVD vom 18. November 20029 über den Mindestanteil der
-schweizerischen Wertschöpfung für Exportrisikogarantien;
-
-3.
-
-Verordnung des EVD vom 1. Dezember 199810 über die Bezeichnung von
-Währungen für eine zusätzliche Absicherung von Fremdwährungsgeschäften;
-
-4.
-
-Verordnung des EVD vom 19. August 200211 über die Zuteilung von Importländern zu den Länderkategorien für Exportrisikogarantien;
-
-5.
-
-Verordnung des EVD vom 8. März 199912 über die Erhebung von Gebühren
-für Exportrisikogarantien durch Organisationen der Wirtschaft;
-
-6.
-
-Verordnung des EVD vom 8. März 199913 über die Erhebung einer Mindestgebühr für Exportrisikogarantien.
-
 [AS 1998 1624, 2000 187 Art. 21 Ziff. 10]
 [AS 2002 4347]
 [AS 1999 617]
 [AS 2002 2782, 2004 1269]
 [AS 1999 1542]
 [AS 1999 1543]
+Die Änderungen können AS 2006 4403 unter konsultiert werden.
 
-Schweizerische Exportrisikoversicherung - V
+Schweizerische Exportrisikoversicherung. V
 
-Art. 30
+Art. 31
 
 946.101
-
-Änderung bisherigen Rechts
-
-Die nachstehenden Verordnungen werden wie folgt geändert:
-1. Organisationsverordnung vom 14. Juni 199914 für das Eidgenössische
-Volkswirtschaftsdepartement:
-Art. 15b15
-…
-2. Kaderlohnverordnung vom 19. Dezember 200316:
-Ingress
-…
-Art. 1 Bst. e
-…
-Art. 31
 
 Übergangsbestimmungen
 
@@ -589,7 +579,7 @@ haltlos abgegeben worden sind und deren Befristung im Zeitpunkt des Inkrafttrete
 des Gesetzes noch nicht abgelaufen ist, auf Antrag einen Versicherungsvertrag im
 Umfang der Zusicherungen ab, sofern die Verhältnisse sich nicht wesentlich geändert
 haben. Sie behandelt diese Verträge gemäss dem Bundesgesetz vom 26. September
-195817 über die Exportrisikogarantie, sofern die Versicherungsnehmerin nicht den
+195814 über die Exportrisikogarantie, sofern die Versicherungsnehmerin nicht den
 Abschluss des Vertrags nach neuem Recht beantragt.
 Art. 32
 
@@ -608,13 +598,7 @@ Inkrafttreten
 Diese Verordnung tritt am 1. Januar 2007 in Kraft.
 
 14
-15
-16
-17
 
-SR 172.216.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-AS 2006 4703
-SR 172.220.12. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
 [AS 1959 391, 1973 1024, 1978 1985, 1981 56, 1992 288 Anhang Ziff. 63, 1996 2444.
 AS 2006 1801 Art. 37 Abs. 1]
 
