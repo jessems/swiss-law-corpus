@@ -4,8 +4,8 @@ sr: "817.041.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/475"
 title: "Ordonnance du DFI du 13 juillet 2011 sur l'interdiction d'importer et de mettre sur le marché certaines pousses, graines et fèves en provenance d'Egypte"
 lang: "fr"
-version: "2011-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/475/20111019/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-475-20111019-fr-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/475/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-475-20111101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DFI
 sur l’interdiction d’importer et de mettre sur le marché
 certaines pousses, graines et fèves en provenance d’Egypte
-du 13 juillet 2011 (Etat le 19 octobre 2011)
+du 13 juillet 2011 (Etat le 1er novembre 2011)
 
 Le Département fédéral de l’intérieur (DFI),
 vu l’art. 33 de la loi du 9 octobre 1992 sur les denrées alimentaires1,
@@ -28,12 +28,20 @@ Art. 2
 
 Entrée en vigueur
 
-La présente ordonnance entre en vigueur le 14 juillet 2011 et a effet jusqu’au
+1 La présente ordonnance entre en vigueur le 14 juillet 2011 et a effet jusqu’au
+
 31 octobre 2011.
+2 La durée de validité de la présente ordonnance est prorogée jusqu’au 31 mars
+
+2012.2
 
 RO 2011 3521
 1
 RS 817.0
+2
+
+Introduit par le ch. I de l’O du DFI du 31 oct. 2011, en vigueur depuis le
+1er nov. 2011 (RO 2011 4849).
 
 1
 
@@ -41,7 +49,7 @@ RS 817.0
 
 Denrées alimentaires et objets usuels
 
-Annexe2
+Annexe3
 (art. 1)
 
 Marchandises interdites
@@ -77,7 +85,7 @@ Graines de betteraves à sucre
 Graines fourragères de luzerne
 Graines de légumes
 
-2
+3
 
 2
 

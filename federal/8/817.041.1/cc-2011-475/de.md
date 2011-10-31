@@ -4,8 +4,8 @@ sr: "817.041.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/475"
 title: "Verordnung des EDI vom 13. Juli 2011 über ein Verbot der Einfuhr und des Inverkehrbringens bestimmter Sprossen, Samen und Bohnen aus Ägypten"
 lang: "de"
-version: "2011-10-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/475/20111019/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-475-20111019-de-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/475/20111101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-475-20111101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung des EDI
 über ein Verbot der Einfuhr und des Inverkehrbringens
 bestimmter Sprossen, Samen und Bohnen aus Ägypten
-vom 13. Juli 2011 (Stand am 19. Oktober 2011)
+vom 13. Juli 2011 (Stand am 1. November 2011)
 
 Das Eidgenössische Departement des Innern (EDI),
 gestützt auf Artikel 33 des Lebensmittelgesetzes vom 9. Oktober 19921,
@@ -29,11 +29,15 @@ Art. 2
 
 Inkrafttreten
 
-Diese Verordnung tritt am 14. Juli 2011 in Kraft und gilt bis zum 31. Oktober 2011.
+1 Diese Verordnung tritt am 14. Juli 2011 in Kraft und gilt bis zum 31. Oktober 2011.
+2 Die Geltungsdauer dieser Verordnung wird bis zum 31. März 2012 verlängert.2
 
 AS 2011 3521
 1
 SR 817.0
+2
+Eingefügt durch Ziff. I der V des EDI vom 31. Okt. 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4849).
 
 1
 
@@ -41,7 +45,7 @@ SR 817.0
 
 Lebensmittel und Gebrauchsgegenstände
 
-Anhang2
+Anhang3
 (Art. 1)
 
 Vom Verbot betroffene Waren
@@ -79,7 +83,7 @@ Samen von Gemüsen
 1209.2100
 1209.9100
 
-2
+3
 
 2
 
