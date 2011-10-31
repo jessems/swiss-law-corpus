@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "724.21"
 title: "Gebührenverordnung zum Wasserwirtschaftsgesetz"
 lang: "de"
-version: "2010-06-01"
-source: "https://www.lexfind.ch/tolv/120908/de"
+version: "2011-11-01"
+source: "https://www.lexfind.ch/tolv/120909/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21879"
 format: "pdf"
 ---
@@ -21,13 +21,13 @@ I. Grundsätze
 § 1. Für die Nutzung von Grundwasser und Wasser aus öffent- Geltungsbereich
 lichen Oberflächengewässern, für Eingriffe in die Grundwasserleiter,
 für die Inanspruchnahme von öffentlichen Oberflächengewässern und
-für Materialentnahmen aus öffentlichen Gewässern erhebt der Staat je
-nach Art der Nutzung einmalige Verleihungsgebühren und wiederkehrende Nutzungsgebühren. Vorbehalten bleibt § 22.
-§ 2. Die erstmalige Festsetzung der Gebühren im Einzelfall erfolgt Zuständigkeiten
-in der Regel mit der Konzessionserteilung oder durch besondere Verfügung der Baudirektion.
-§ 3. Die in dieser Verordnung festgesetzten Gebührentarife werden Teuerungsdurch die Baudirektion der Teuerung angepasst, wenn diese gegen- anpassung
-über der letzten Festsetzung wenigstens 5% beträgt. Massgebend ist
-der zürcherische Index der Konsumentenpreise am 1. April des Vorjahres.
+für Materialentnahmen aus öffentlichen Gewässern erhebt der Kanton13 je nach Art der Nutzung einmalige Verleihungsgebühren und
+wiederkehrende Nutzungsgebühren. Vorbehalten bleibt § 22.
+§ 2.13 Die erstmalige Festsetzung der Gebühren im Einzelfall erfolgt Zuständigkeiten
+in der Regel mit der Konzessionserteilung oder durch besondere Verfügung des Amtes für Abfall, Wasser, Energie und Luft (AWEL).
+§ 3.13 Die in dieser Verordnung festgesetzten Gebührentarife wer- Teuerungsden durch das AWEL der Teuerung angepasst, wenn diese gegenüber anpassung
+der letzten Festsetzung wenigstens 5% beträgt. Massgebend ist der
+Zürcher Städteindex der Konsumentenpreise am 1. April des Vorjahres.
 § 3 a.7 Gebühren sind innert 30 Tagen seit der Zustellung der Verzugszinse
 Rechnung zu bezahlen. Der Gebührenschuldner wird nach Ablauf der
 Zahlungsfrist gemahnt; er schuldet ab dem Datum der Mahnung einen
@@ -42,7 +42,7 @@ Förderleistung nicht erhöht wird.
 § 6. Wer um eine Konzession nachsucht oder über eine solche Unterlagen
 verfügt, hat die für die Festsetzung der Gebühren erforderlichen Unterlagen zur Verfügung zu stellen und die notwendigen Messeinrichtungen auf seine Kosten zu installieren.
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 1
 
@@ -162,7 +162,7 @@ gebühr und eine jährliche Nutzungsgebühr von Fr. 5.80 pro kW maxi- Kälteanla
 mal zulässiger Wärmeentnahme bzw. zulässigem Wärmeeintrag zu
 entrichten.11
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 3
 
@@ -178,11 +178,10 @@ Leistungspreis beträgt Fr. 2.90 pro kW maximal zulässigem Wärmeeintrag. Der A
 Monaten Januar bis März und Oktober bis Dezember des Vorjahres
 eingetragen wurde, bzw. Fr. 290 pro GWh, die in den Monaten April
 bis September des Vorjahres eingetragen wurde.11
-3 Die Baudirektion kann in Sonderfällen die Gebühren pauschal
-festsetzen, wobei die vorstehenden Bemessungsregeln Richtwerte sind.
+3 Das AWEL13 kann in Sonderfällen die Gebühren pauschal festsetzen, wobei die vorstehenden Bemessungsregeln Richtwerte sind.
 4 Findet mit der gleichen Anlage sowohl eine Wärmeentnahme als
-auch ein Wärmeeintrag in das Gewässer statt, so wird für die Gebührenerhebung nur der Sachverhalt berücksichtigt, der die höhere
-Gebühr ergibt.
+auch ein Wärmeeintrag in das Gewässer statt, so wird für die Gebührenerhebung nur der Sachverhalt berücksichtigt, der die höhere Gebühr
+ergibt.
 
 Grundwasserabsenkungen
 
@@ -223,8 +222,8 @@ werden, wenn der Konzessionsinhaber nachweist, dass die Anlage den
 Grundsätzen von § 2 des Gesetzes entspricht.
 
 IV. Gebühren für die Inanspruchnahme von öffentlichen Oberflächengewässern
-§ 16. Für die Gebührenberechnung ist diejenige Fläche mass- Beanspruchte
-gebend, welche faktisch oder aufgrund von Abgrenzungseinrichtungen, Fläche
+§ 16. Für die Gebührenberechnung ist diejenige Fläche massge- Beanspruchte
+bend, welche faktisch oder aufgrund von Abgrenzungseinrichtungen, Fläche
 wie Pfähle, Ketten, schwimmende Balken, Ufermauern, dem Gemeingebrauch weitgehend entzogen wird. Die beanspruchte Fläche wird in
 der Regel in der Konzession planlich festgelegt.
 § 17.12 1 Für bewilligungspflichtige lang dauernde und intensive Lang
@@ -237,18 +236,18 @@ nahmen
 und die Festsetzung der Eigenmietwerte2. Massgebend für die Gebührenberechnung ist
 a. im Allgemeinen der Landwert der entsprechenden Gemeinde für
 die Lageklasse 1, Wohnbauland, unbebaute Grundstücke, Mehrfamilienhäuser und Stockwerkeigentum,
-b. in der Stadt Zürich bei kommerzieller Nutzung der Landwert für die
-Lageklasse 1, Bauland für Geschäftshäuser sowie für industrielle
+b. in der Stadt Zürich bei kommerzieller Nutzung der Landwert für
+die Lageklasse 1, Bauland für Geschäftshäuser sowie für industrielle
 und gewerbliche Bauten, unbebaute Grundstücke, Geschäftshäuser.
 3 Der Zinssatz bestimmt sich nach dem am 1. Januar geltenden
-Referenzzinssatz für Hypotheken gemäss Art. 12 a der Verordnung über
-die Miete und Pacht von Wohn- und Geschäftsräumen vom 9. Mai
+Referenzzinssatz für Hypotheken gemäss Art. 12 a der Verordnung
+über die Miete und Pacht von Wohn- und Geschäftsräumen vom 9. Mai
 19904.
 § 18. Hängt die Intensität der erlaubten Nutzung vom Geschäfts- Gewerbliche
 gang des vom Konzessionär betriebenen Gewerbes ab, können neben Nutzung
 der Grundgebühr für die übliche Nutzung variable Abgaben festgesetzt werden, die in ihrer Höhe von dem die Nutzung beeinflussenden wirtschaftlichen Sachverhalt abhängig sind.
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 5
 
@@ -314,21 +313,22 @@ Gebührenverordnung zum Wasserwirtschaftsgesetz (GebV WWG)
 724.21
 
 VI. Übergangs- und Schlussbestimmungen
-§ 25. 1 Innerhalb dreier Jahre nach Inkrafttreten dieser Ver- Übergangsordnung sind bei bestehenden Nutzungen gemäss § 12 Abs. 1 lit. b Ein- bestimmungen
-richtungen zur Messung des bezogenen Wassers bei den Entnahmevorrichtungen zu installieren. Bis zum Vorliegen der Messergebnisse
-eines vollen Kalenderjahres wird für die Bestimmung der jährlichen
-Nutzungsgebühren ein dauernder Betrieb mit einem Viertel der
-Höchstleistungsfähigkeit der Entnahmevorrichtung angenommen.
-Fehlen bei bestehenden Nutzungen nach vier Jahren seit Inkrafttreten
-dieser Verordnung die Messergebnisse eines vollen Kalenderjahres,
-wird für die Bestimmung der jährlichen Nutzungsgebühren ein Dauerbetrieb mit der Höchstleistungsfähigkeit der Entnahmevorrichtung
-angenommen. Die gleiche Regelung gilt, wenn nach Ablauf eines vollen Kalenderjahres seit der Betriebsaufnahme bei neuen Nutzungen
-keine Messergebnisse vorliegen.
+§ 25. 1 Innerhalb dreier Jahre nach Inkrafttreten dieser Verord- Übergangsnung sind bei bestehenden Nutzungen gemäss § 12 Abs. 1 lit. b Einrich- bestimmungen
+tungen zur Messung des bezogenen Wassers bei den Entnahmevorrichtungen zu installieren. Bis zum Vorliegen der Messergebnisse eines
+vollen Kalenderjahres wird für die Bestimmung der jährlichen Nutzungsgebühren ein dauernder Betrieb mit einem Viertel der Höchstleistungsfähigkeit der Entnahmevorrichtung angenommen. Fehlen bei
+bestehenden Nutzungen nach vier Jahren seit Inkrafttreten dieser Verordnung die Messergebnisse eines vollen Kalenderjahres, wird für die
+Bestimmung der jährlichen Nutzungsgebühren ein Dauerbetrieb mit
+der Höchstleistungsfähigkeit der Entnahmevorrichtung angenommen.
+Die gleiche Regelung gilt, wenn nach Ablauf eines vollen Kalenderjahres seit der Betriebsaufnahme bei neuen Nutzungen keine Messergebnisse vorliegen.
 2 Bei bestehenden Kühlwassereinleitungen gemäss § 13 Abs. 2 sind
 innerhalb dreier Jahre nach Inkrafttreten dieser Verordnung Einrichtungen zur Messung des Wärmeeintrags in das Gewässer zu installieren. Bis zum Vorliegen der Messergebnisse eines vollen Kalenderjahres wird für die Bestimmung der jährlichen Nutzungsgebühren ein
-dauernder Betrieb mit der Hälfte des maximal zulässigen Wärmeeintrags in kW angenommen. Fehlen bei bestehenden Einleitungen
-nach vier Jahren seit Inkrafttreten dieser Verordnung die Messergebnisse eines vollen Kalenderjahres, wird für die Bestimmung der jährlichen Nutzungsgebühren ein Dauerbetrieb mit dem maximal zulässigen Wärmeeintrag in kW angenommen. Die gleiche Regelung gilt,
-wenn nach Ablauf eines vollen Kalenderjahres seit der Betriebsaufnahme bei neuen Nutzungen keine Messergebnisse vorliegen.
+dauernder Betrieb mit der Hälfte des maximal zulässigen Wärmeeintrags in kW angenommen. Fehlen bei bestehenden Einleitungen nach
+vier Jahren seit Inkrafttreten dieser Verordnung die Messergebnisse
+eines vollen Kalenderjahres, wird für die Bestimmung der jährlichen
+Nutzungsgebühren ein Dauerbetrieb mit dem maximal zulässigen
+Wärmeeintrag in kW angenommen. Die gleiche Regelung gilt, wenn
+nach Ablauf eines vollen Kalenderjahres seit der Betriebsaufnahme
+bei neuen Nutzungen keine Messergebnisse vorliegen.
 § 26. Diese Verordnung tritt am 1. Januar 1993 in Kraft. Auf den Inkrafttreten
 gleichen Zeitpunkt werden aufgehoben: . . .5
 
@@ -341,7 +341,7 @@ LS 631.32.
 5 Text siehe OS 52, 269.
 2
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 7
 
@@ -361,5 +361,7 @@ Kraft seit 1. Oktober 2007.
 11 Fassung gemäss Vfg. vom 3. Juli 2008 (OS 63, 574). In Kraft seit 1. Januar 2009.
 12 Fassung gemäss RRB vom 14. April 2010 (OS 65, 235; ABl 2010, 785). In Kraft
 seit 1. Juni 2010.
+13 Fassung gemäss RRB vom 24. August 2011 (OS 66, 624; ABl 2011, 2320). In
+Kraft seit 1. November 2011.
 
 8
