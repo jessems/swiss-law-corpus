@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (mit Anhängen, Prot. und Schlussakte)"
 short: "FZA"
 lang: "de"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20110601-de-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20111101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20111101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 1. Juni 2011)
+(Stand am 1. November 2011)
 
 Die Schweizerische Eidgenossenschaft
 einerseits
@@ -3172,7 +3172,7 @@ S. 17).
 Verwaltungskommission der Europäischen Gemeinschaften für die soziale
 Sicherheit der Wanderarbeitnehmer (ABl. C 96 vom 13.11.1973, S. 2), geändert durch:
 395 D 0512: Beschluss Nr. 159 vom 3. Oktober 1995 (ABl. L 294 vom
-8.12.95, S.38).
+8.12.95, S. 38).
 
 4.9
 
@@ -3496,7 +3496,7 @@ vom 27.12.1996, S. 1).
 
 395 D 512: Beschluss Nr. 159 vom 3. Oktober 1995 zur Änderung des
 Beschlusses Nr. 86 vom 24. September 1973 über die Arbeitsweise und die
-Zusammensetzung des Rechnungsausschusses bei der Verwaltungskommission der Europäischen Gemeinschaften für die soziale Sicherheit der Wanderarbeitnehmer (ABl. L 294 vom 8.12.1995, S.38).
+Zusammensetzung des Rechnungsausschusses bei der Verwaltungskommission der Europäischen Gemeinschaften für die soziale Sicherheit der Wanderarbeitnehmer (ABl. L 294 vom 8.12.1995, S. 38).
 
 4.45
 
@@ -3712,7 +3712,7 @@ Beschluss Nr. 192 vom 29. Oktober 2003 über die Durchführung des Artikels 50 A
 (ABl. L 104 vom 8.4.2004, S. 114)
 «Abschnitt 2 (Freizügigkeit – Soziale Sicherheit) der Verordnung (EG)
 Nr. 1791/2006 des Rates vom 20. November 2006 zur Anpassung einiger
-Verord-nungen, Beschlüsse und Entscheidungen in den Bereichen freier Warenverkehr, Freizügigkeit, Gesellschaftsrecht, Wettbewerbspolitik, Landwirtschaft (einschliesslich des Veterinär- und Pflanzenschutzrechts), Verkehrspolitik, Steuerwesen, Statistik, Energie, Umwelt, Zusammenarbeit in
+Verordnungen, Beschlüsse und Entscheidungen in den Bereichen freier Warenverkehr, Freizügigkeit, Gesellschaftsrecht, Wettbewerbspolitik, Landwirtschaft (einschliesslich des Veterinär- und Pflanzenschutzrechts), Verkehrspolitik, Steuerwesen, Statistik, Energie, Umwelt, Zusammenarbeit in
 den Bereichen Justiz und Inneres, Zollunion, Aussenbeziehungen, Gemeinsame Aussen- und Sicherheitspolitik und Organe anlässlich des Beitritts
 Bulgariens und Rumäniens, sofern die Bestimmungen Rechtsakte der Gemeinschaft betreffen, die in Anhang II dieses Abkommens genannt sind.»
 Der Beschluss gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
@@ -3977,55 +3977,44 @@ Freundschaft. Niederlassung und Aufenthalt
 
 Anhang III89
 
-Anhang III
-Gegenseitige Anerkennung beruflicher Qualifikationen
+Gegenseitige Anerkennung von Berufsqualifikationen
+(Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise)
+1. Die Vertragsparteien kommen überein, die Rechtsakte und Mitteilungen der
+Europäischen Union (EU), die in Abschnitt A dieses Anhangs aufgeführt sind, im
+Bereich der gegenseitigen Anerkennung beruflicher Berufsqualifikationen entsprechend dem Geltungsbereich des Abkommens anzuwenden.
+2. Soweit nicht anderweitig festgelegt, ist der Begriff «Mitgliedstaat(en)» in den in
+Abschnitt A dieses Anhangs aufgeführten Rechtsakten ausser auf die durch die
+betreffenden Rechtsakte der EU erfassten Staaten auch auf die Schweiz anzuwenden.
+3. Für die Zwecke der Anwendung dieses Anhangs nehmen die Vertragsparteien die
+Rechtsakte der EU, die in Abschnitt B dieses Anhangs aufgeführt sind, zur Kenntnis.
+
 Abschnitt A:
-Rechtsakte, auf die Bezug genommen wird:
-A. Allgemeine Regelung
-1.
+Rechtsakte, auf die Bezug genommen wird
+1 a.
 
-389L0048: Richtlinie des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschliessen (89/48/EWG) (ABl. L 19
-vom 24.1.1989, S. 16), geändert durch:
-– 32001L0019: Richtlinie 2001/19/EG des Europäischen Parlaments und
-des Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG
-und 92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien
-77/452/EWG,
-77/453/EWG,
-78/686/EWG,
-78/687/EWG,
-78/1026/EWG,
-78/1027/EWG,
-80/154/EWG,
-80/155/EWG,
-85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG des Rates
-über die Tätigkeiten der Krankenschwester und des Krankenpflegers,
-die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des
-Arztes (ABl. L 206 vom 31.7.2001, S. 1).
-
-2.
-
-392L0051: Richtlinie 92/51/EWG des Rates vom 18. Juni 1992 über eine
-zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/58/EWG (ABl. L 209 vom
-24.7.1992, S. 25), geändert durch:
-– 394L0038: Richtlinie 94/38/EG der Kommission vom 26. Juli 1994 zur
-Änderung der Anhänge C und D der Richtlinie 92/51/EWG des Rates
-über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG (ABl. L
-217 vom 23.8.1994, S. 8).
-– 395L0043: Richtlinie 95/43/EG der Kommission vom 20. Juli 1995 zur
-Änderung der Anhänge C und D der Richtlinie 92/51/EWG des Rates
-über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG (ABl. L
-184 vom 3.8.1995, S. 21).
+32005 L 0036: Richtlinie 2005/36/EG des Europäischen Parlaments und des
+Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 255 vom 30.9.2005, S. 22),
+geändert durch:
+– Richtlinie 2006/100/EG des Rates vom 20. November 2006 zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des
+Beitritts Bulgariens und Rumäniens (ABl. L 363 vom 20.12.2006,
+S. 141),
+– Verordnung (EG) Nr. 1430/2007 der Kommission vom 5. Dezember
+2007 zur Änderung der Anhänge II und III der Richtlinie 2005/36/EG
+des Europäischen Parlaments und des Rates über die Anerkennung von
+Berufsqualifikationen (ABl. L 320 vom 6.12.2007, S. 3),
+– Verordnung (EG) Nr. 755/2008 der Kommission vom 31. Juli 2008 zur
+Änderung des Anhangs II der Richtlinie 2005/36/EG des Europäischen
+Parlaments und des Rates über die Anerkennung von Berufsqualifikationen (ABl. L 205 vom 1.8.2008, S. 10),
 
 89
 
-Fassung gemäss Art. 1 des Beschlusses Nr. 1/2004 des Gemischten Ausschusses
-EG-Schweiz vom 30. April 2004 (AS 2004 4203). Bereinigt gemäss Anhang III des Prot.
-vom 26. Okt. 2004 über die Ausdehnung des Freizügigkeitsabkommens auf die neuen
-EG-Mitgliedstaaten, von der BVers genehmigt am 17. Dez. 2004 und in Kraft seit
-1. April 2006 (AS 2006 995 979; BBl 2004 5891 6565).
-
 78
+
+Fassung gemäss Art. 1 des Beschlusses Nr. 2/2011 des Gemischten Ausschusses
+EU-Schweiz vom 30. Sept. 2011, in Kraft seit 1. Nov. 2011 (AS 2011 4859). Die Schweiz
+wendet die erworbenen Rechte, die in der Richtlinie 2005/36/EG vorgesehen sind, gemäss
+der in diesem Beschluss und seinem Anhang festgelegten Bedingungen uneingeschränkt
+an (Art. 2 des genannten Beschlusses).
 
 Freizügigkeit. Abk. mit der EG
 
@@ -4034,263 +4023,295 @@ Freizügigkeit. Abk. mit der EG
 –
 
 –
-
+–
+–
+–
+–
 –
 
-3.
+–
+–
+
+–
+–
+–
+–
+–
 
 0.142.112.681
 
-95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen
-Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
-den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1
-vom 1.1.1995, S. 1).
-397L0038: Richtlinie 97/38/EG der Kommission vom 20. Juni 1997
-zur Änderung des Anhangs C der Richtlinie 92/51/EWG des Rates über
-eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG (ABl. L 184
-vom 3.8.1997, S. 31).
-32000L0005: Richtlinie 2000/5/EG der Kommission vom 25. Februar
-2000 zur Änderung der Anhänge C und D der Richtlinie 92/51/EWG
-des Rates über eine zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie
-89/48/EWG (ABl. L 54 vom 26.2.2000, S. 42).
-32001L0019: Richtlinie 2001/19/EG des Europäischen Parlaments und
-des Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG
-und 92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien
-77/452/EWG,
-77/453/EWG,
-78/686/EWG,
-78/687/EWG,
-78/1026/EWG,
-78/1027/EWG,
-80/154/EWG,
-80/155/EWG,
-85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG des Rates
-über die Tätigkeiten der Krankenschwester und des Krankenpflegers,
-die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des
-Arztes (ABl. L 206 vom 31.7.2001, S. 1).
-
-399L0042: Richtlinie 1999/42/EG des Europäischen Parlaments und des
-Rates vom 7. Juni 1999 über ein Verfahren zur Anerkennung der Befähigungsnachweise für die unter die Liberalisierungs- und Übergangsrichtlinien
-fallenden Berufstätigkeiten in Ergänzung der allgemeinen Regelung zur Anerkennung der Befähigungsnachweise (ABl. L 201 vom 31.7.1999, S. 77,
-einschliesslich der Berichtigung 31999L0042R(01) in ABl. L 23 vom
-25.1.2002, S. 48).
-
-B. Rechtsberufe
-4.
-
-377L0249: Richtlinie 77/249/EWG des Rates vom 22. März 1977 zur Erleichterung der tatsächlichen Ausübung des freien Dienstleistungsverkehrs
-der Rechtsanwälte (ABl. L 78 vom 26.3.1977, S. 17), geändert durch:
-– 179H: Akte über die Bedingungen des Beitritts der Republik Griechenland und die Anpassungen der Verträge (ABl. L 291 vom 19.11.1979,
-S. 91).
-– 185I: Akte über die Bedingungen des Beitritts des Königreichs Spanien
-und der Portugiesischen Republik und die Anpassungen der Verträge
-(ABl. L 302 vom 15.11.1985, S. 160).
+Verordnung (EG) Nr. 279/2009 der Kommission vom 6. April 2009 zur
+Änderung des Anhangs II der Richtlinie 2005/36/EG des Europäischen
+Parlaments und des Rates über die Anerkennung von Berufsqualifikationen (ABl. L 93 vom 7.4.2009, S. 11),
+Verordnung (EU) Nr. 213/2011 der Kommission vom 3. März 2011 zur
+Änderung der Anhänge II und V der Richtlinie 2005/36/EG des Europäischen Parlaments und des Rates über die Anerkennung von Berufsqualifikationen (ABl. L 59 vom 4.3.2011, S. 4),
+Mitteilung der Bezeichnungen von Architekturdiplomen (ABl. C 332
+vom 30.12.2006, S. 35),
+Mitteilung der Bezeichnungen von Architekturdiplomen (ABl. C 148
+vom 24.6.2006, S. 34),
+Mitteilung der Bezeichnungen von Architekturdiplomen (ABl. C 3 vom
+6.1.2006, S. 12),
+Mitteilung der Kommission – Mitteilung der Bezeichnungen des Zahnarztes (ABl. C 165 vom 19.7.2007, S. 18),
+Mitteilung der Kommission – Mitteilung der Befähigungsnachweise für
+Fachärzte und Allgemeinärzte (ABl. C 165 vom 19.7.2007, S. 13),
+Mitteilung der Kommission – Meldung von Ausbildungsnachweisen
+von Fachärzten, Krankenschwestern/Krankenpflegern für allgemeine
+Pflege, Fachzahnärzten, Hebammen und Architekten (ABl. C 137 vom
+4.6.2008, S. 8),
+Mitteilung – Meldung von Ausbildungsnachweisen – Richtlinie
+2005/36/EG über die Anerkennung von Berufsqualifikationen (Anhang V) (ABl. C 322 vom 17.12.2008, S. 3),
+Mitteilung der Kommission – Bekanntmachung der in Anhang I der
+Richtlinie 2005/36/EG aufgelisteten Berufsverbände oder -organisationen, die die Bedingungen des Artikels 3 Absatz 2 erfüllen (ABl. C 111
+vom 15.5.2009, S. 1),
+Mitteilung der Kommission – Meldung von Ausbildungsnachweisen –
+Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (Anhang V) (ABl. C 114 vom 19.5.2009, S. 1),
+Mitteilung der Kommission – Meldung von Ausbildungsnachweisen –
+Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (Anhang V) (ABl. C 279 vom 19.11.2009, S. 1),
+Mitteilung der Kommission – Meldung von Ausbildungsnachweisen –
+Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (Anhang V) (ABl. C 129 vom 19.5.2010, S. 3),
+Mitteilung der Kommission – Meldung von Ausbildungsnachweisen –
+Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen (Anhang V) (ABl. C 337 vom 14.12.2010, S. 10),
+Berichtigung der Richtlinie 2005/36/EG des Europäischen Parlaments
+und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 271 vom 16.10.2007, S. 18),
 
 79
 
 0.142.112.681
 –
 
-Freundschaft. Niederlassung und Aufenthalt
-
-95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen
-Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
-den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1
-vom 1.1.1995, S. 1).
-
-Die Richtlinie gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
-Artikel 1 Absatz 2 wird wie folgt ergänzt:
-«Schweiz:
-Avocat
-Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech
-Avvocato.»
-– 398L0005: Richtlinie 98/5/EG des Europäischen Parlaments und des
-Rates vom 16. Februar 1998 zur Erleichterung der ständigen Ausübung
-des Rechtsanwaltsberufs in einem anderen Mitgliedstaat als dem, in
-dem die Qualifikation erworben wurde (ABl. L 77 vom 14.3.1998,
-S. 36).
-Die Richtlinie gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
-Artikel 1 Absatz 2 Buchstabe a wird wie folgt ergänzt:
-«Schweiz:
-Avocat
-Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech
-Avvocato.»
-C. Medizinische Berufe und Fachberufe
-6.
-
-381L1057: Richtlinie 81/1057/EWG des Rates vom 14. Dezember 1981 zur
-Ergänzung der Richtlinien 75/362/EWG, 77/452/EWG, 78/686/EWG und
-78/1026/EWG über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Arztes, der Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind, des Zahnarztes und des Tierarztes hinsichtlich der erworbenen
-Rechte (ABl. L 385 vom 31.12.1981, S. 25).
-
-Ärzte
-7.
+b.
 
 80
 
-393L0016: Richtlinie 93/16/EWG des Rates vom 5. April 1993 zur Erleichterung der Freizügigkeit für Ärzte und zur gegenseitigen Anerkennung ihrer
-Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise (ABl.
-L 165 vom 7.7.1993, S. 1), geändert durch:
-– 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen
-Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
-den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1
-vom 1.1.1995, S. 1).
-– 398L0021: Richtlinie 98/21/EG der Kommission vom 8. April 1998 zur
-Änderung der Richtlinie 93/16/EWG des Rates zur Erleichterung der
-Freizügigkeit für Ärzte und zur gegenseitigen Anerkennung ihrer Dip-
+Freundschaft. Niederlassung und Aufenthalt
+
+Berichtigung der Richtlinie 2005/36/EG des Europäischen Parlaments
+und des Rates vom 7. September 2005 über die Anerkennung von Berufsqualifikationen (ABl. L 93 vom 4.4.2008, S. 28).
+
+Die Richtlinie 2005/36/EG gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
+1. Die in den folgenden Artikeln der Richtlinie festgelegten Verfahren
+finden keine Anwendung zwischen den Vertragsparteien:
+– Artikel 3 Absatz 2 Unterabsatz 3 – Verfahren für die Aktualisierung von Anhang I der Richtlinie,
+– Artikel 11 Buchstabe c Ziffer ii letzter Satz – Verfahren für die
+Anpassung von Anhang II der Richtlinie,
+– Artikel 13 Absatz 2 Unterabsatz 3 – Verfahren für die Aktualisierung von Anhang III der Richtlinie,
+– Artikel 14 Absatz 2, Unterabsätze 2 und 3 – Verfahren im Falle
+einer Abweichung von der für die Antragsteller bestehenden
+Wahlmöglichkeit zwischen Anpassungslehrgang und Eignungsprüfung,
+– Artikel 15 Absätze 2 und 5 – Verfahren für die Annahme oder den
+Widerruf gemeinsamer Plattformen,
+– Artikel 20 – Verfahren für die Änderung von Anhang IV der
+Richtlinie,
+– Artikel 21 Absatz 6 Unterabsatz 2 – Verfahren für die Aktualisierung der Kenntnisse und Fähigkeiten,
+– Artikel 21 Absatz 7 – Verfahren für die Aktualisierung von Anhang V der Richtlinie,
+– Artikel 25 Absatz 5 – Verfahren für die Anpassung der Mindestdauer der fachärztlichen Weiterbildung,
+– Artikel 26 Absatz 2 – Verfahren für die Aufnahme neuer medizinischer Fachrichtungen,
+– Artikel 31 Absatz 2 Unterabsatz 2 – Verfahren für die Aktualisierung der Ausbildung zur Krankenschwester und zum Krankenpfleger, die für die allgemeine Pflege verantwortlich sind,
+– Artikel 34 Absatz 2 Unterabsatz 2 – Verfahren für die Aktualisierung der Grundausbildung des Zahnarztes,
+– Artikel 35 Absatz 2 Unterabsatz 3 – Verfahren für die Anpassung
+der Mindestdauer der Ausbildung zum Fachzahnarzt,
+– Artikel 38 Absatz 1 Unterabsatz 2 – Verfahren für die Aktualisierung der Ausbildung des Tierarztes,
+– Artikel 40 Absatz 1 Unterabsatz 3 – Verfahren für die Aktualisierung der Ausbildung der Hebamme,
+– Artikel 44 Absatz 2 Unterabsatz 2 – Verfahren für die Aktualisierung der Ausbildung des Apothekers,
+– Artikel 46 Absatz 2 – Verfahren für die Aktualisierung der Kenntnisse und Fähigkeiten des Architekten,
+– Artikel 61 – Ausnahmebestimmung.
 
 Freizügigkeit. Abk. mit der EG
 
-–
+2.
 
-–
+3.
 
-–
+4.
 
-–
-–
-a)
+c.
 
 0.142.112.681
 
-lome, Prüfungszeugnisse und sonstigen Befähigungsnachweise (ABl.
-L 119 vom 22.4.1998, S. 15).
-398L0063: Richtlinie 98/63/EG der Kommission vom 3. September
-1998 zur Änderung der Richtlinie 93/16/EWG des Rates zur Erleichterung der Freizügigkeit für Ärzte und zur gegenseitigen Anerkennung
-ihrer Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise
-(ABl. L 253 vom 15.9.1998, S. 24).
-399L0046: Richtlinie 1999/46/EG der Kommission vom 21. Mai 1999
-zur Änderung der Richtlinie 93/16/EWG des Rates zur Erleichterung
-der Freizügigkeit für Ärzte und zur gegenseitigen Anerkennung ihrer
-Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise
-(ABl. L 139 vom 2.6.1999, S. 25).
-32001L0019: Richtlinie 2001/19/EG des Europäischen Parlaments und
-des Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG
-und 92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien
-77/452/EWG,
-77/453/EWG,
-78/686/EWG,
-78/687/EWG,
-78/1026/EWG,
-78/1027/EWG,
-80/154/EWG,
-80/155/EWG,
-85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG des Rates
-über die Tätigkeiten der Krankenschwester und des Krankenpflegers,
-die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des
-Arztes (ABl. L 206 vom 31.7.2001, S. 1).
-52002XC0316 (02): Mitteilung der Bezeichnung der fachärztlichen
-Weiterbildungsnachweise (ABl. C 067 vom 16.3.2002, S. 26).
-52002XC1128 (01): Notifizierung der Bezeichnungen der fachärztlichen Weiterbildung.
+Artikel 56 Absätze 3 und 4 werden wie folgt durchgeführt:
+Die Kommission unterrichtet die Mitgliedstaaten über die von der
+Schweiz benannten zuständigen Behörden und den von ihr benannten
+Koordinator, sobald die Schweiz sie hiervon – mit Kopie an den Gemischten Ausschuss – in Kenntnis gesetzt hat.
+Artikel 57 Absatz 2 wird wie folgt durchgeführt:
+Der von der Schweiz benannte Koordinator unterrichtet die Kommission mit Kopie an den Gemischten Ausschuss.
+Artikel 63 findet keine Anwendung. Der Schweizer Koordinator, der
+gemäss Artikel 56 der Richtlinie 2005/36/EG von der Schweiz benannt
+wird, unterrichtet die Kommission mit Kopie an den Gemischten Ausschuss über die Rechtsvorschriften, die auf der Grundlage der unter Abschnitt 1a genannten Rechtsakte und Mitteilungen angenommen wurden. Artikel 58 und 64 finden keine Anwendung.
 
-Artikel 3 wird ersetzt durch Anhang A über die Diplome, Prüfungszeugnisse
-und sonstigen Befähigungsnachweise des Arztes; dieser Anhang wird wie
-folgt ergänzt:
-
-81
+Anhang II Nummer 1 der Richtlinie wird wie folgt ergänzt:
+«in der Schweiz:
+– diplomierter Augenoptiker, Opticien diplômé, ottico diplomato
+Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 17 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung, einer vierjährigen beruflichen Ausbildung, die zum
+Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolviert wird, vier Jahren Lehrausbildung oder Berufspraktikum,
+von denen zwei im Anschluss an eine Privatausbildung auf Vollzeitbasis absolviert werden können, sowie einer höheren Fachprüfung. Das
+Bestehen dieser Prüfung berechtigt den Inhaber des Diploms, als Selbständiger oder abhängig Beschäftigter Kontaktlinsenanpassungen und
+Sehtests durchzuführen.
+– Hörgeräte-Akustiker mit eidg. Fachausweis, Audioprothésiste avec brevet fédéral, audioprotesista con attestato professionale federale
+Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 15 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer dreijährigen beruflichen Ausbildung, die
+zum Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolviert wird, sowie drei Jahren Lehrausbildung oder Berufspraktikum, einschliesslich Privatausbildung, sowie einer Berufsprüfung. Das Bestehen dieser Prüfung berechtigt den Inhaber des
+Fachausweises, diesen Beruf als Selbständiger oder abhängig Beschäftigter auszuüben.
+– diplomierter Orthopädie-Schuhmachermeister, Bottier-orthopédiste
+diplômé, calzolaio ortopedico diplomato
+Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 17 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer vierjährigen beruflichen Ausbildung, die
+zum Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolviert wird, sowie vier Jahren Lehrausbildung oder Be81
 
 0.142.112.681
+
+–
+
+–
+
+d.
 
 Freundschaft. Niederlassung und Aufenthalt
 
-«Anhang A
-Liste der Bezeichnungen der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Arztes
+rufspraktikum, einschliesslich Privatausbildung, sowie einer höheren
+Fachprüfung. Das Bestehen dieser Prüfung berechtigt den Inhaber des
+Diploms, diesen Beruf als Selbständiger oder abhängig Beschäftigter
+auszuüben.
+diplomierter Zahntechnikermeister, Technicien dentiste, maître, odontotecnico, maestro
+Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 18 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer vierjährigen beruflichen Ausbildung, die
+zum Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolviert wird, sowie fünf Jahren Lehrausbildung oder Berufspraktikum, einschliesslich Privatausbildung, sowie einer höheren
+Fachprüfung. Das Bestehen dieser Prüfung berechtigt den Inhaber des
+Diploms, diesen Beruf als Selbständiger oder abhängig Beschäftigter
+auszuüben.
+diplomierter Orthopädist, Orthopédiste diplômé, ortopedista diplomato
+Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 18 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer vierjährigen beruflichen Ausbildung, die
+zum Teil im Unternehmen und zum Teil in einer berufsbildenden Einrichtung absolviert wird, sowie fünf Jahren Lehrausbildung oder Berufspraktikum, einschliesslich Privatausbildung, sowie einer höheren
+Fachprüfung. Das Bestehen dieser Prüfung berechtigt den Inhaber des
+Diploms, diesen Beruf als Selbständiger oder abhängig Beschäftigter
+auszuüben.»
+
+Anhang II Nummer 4 der Richtlinie wird wie folgt ergänzt:
+«in der Schweiz:
+– Bergführer mit eidg. Fachausweis, Guide de montagne avec brevet
+fédéral, guida alpina con attestato professionale federale
+Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 13 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer vierjährigen beruflichen Ausbildung unter
+Aufsicht eines qualifizierten Bergführers, einschliesslich Privatausbildung, sowie einer Berufsprüfung. Das Bestehen dieser Prüfung berechtigt den Inhaber des Fachausweises zur unabhängigen Ausübung dieses
+Berufes.
+– Schneesportlehrer mit eidg. Fachausweis, Professeur de sports de neige
+avec brevet fédéral, Maestro di sport sulla neve con attestato professionale federale
+Erforderlich ist eine Schul- und Ausbildungszeit von insgesamt mindestens 15 Jahren, einschliesslich einer mindestens neunjährigen allgemeinen Schulbildung und einer vierjährigen beruflichen Ausbildung, die
+zum Teil im Unternehmen und zum Teil an einer berufsbildenden Einrichtung absolviert wird, bzw. eine vierjährige Berufserfahrung sowie
+eine zweijährige Lehrausbildung und eine Berufsprüfung. Das Bestehen
+
+82
+
+0.142.112.681
+
+Freizügigkeit. Abk. mit der EG
+
+dieser Prüfung berechtigt den Inhaber des Fachausweises zur unabhängigen Ausübung dieses Berufes.»
+e.
+
+Anhang V Ziffer 5.1.1 der Richtlinie wird wie folgt ergänzt:
+
+«
 Land
 
-Titel des Befähigungsnachweises
+Ausbildungsnachweis
 
 Ausstellende Stelle
 
 Schweiz
 
-Diplôme fédéral de médecin
-
-Département fédéral
-de l’intérieur
-
-Eidgenössisches Arztdiplom
+Eidgenössisches
+Arztdiplom
 
 Eidgenössisches
-Departement des Innern
+Departement
+des Innern
 
-Diploma federale di medico
+Diplôme fédéral
+de médecin
 
-Dipartimento federale
+Département
+fédéral de
+l’intérieur
+
+Diploma federale
+di medico
+
+Dipartimento
+federale
 dell’interno
 
 Zusätzliche
 Bescheinigung
 
-…»
-b)
+Stichtag
 
-Artikel 5 wird ersetzt durch Anhang B über die Diplome, Prüfungszeugnisse
-und sonstigen Befähigungsnachweise; dieser Anhang wird wie folgt ergänzt:
+1. Juni
+2002
 
-«Anhang B
-Liste der Bezeichnungen der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Facharztes
+»
+f.
+
+Anhang V Ziffer 5.1.2 der Richtlinie wird wie folgt ergänzt:
+
+«
 Land
 
-Titel des Befähigungsnachweises
+Ausbildungsnachweis
 
 Ausstellende Stelle
 
+Stichtag
+
 Schweiz
+
+Diplom als Facharzt
+
+Eidgenössisches Departement des Innern und
+Verbindung der Schweizer
+Ärztinnen und Ärzte
+
+1. Juni
+2002
 
 Diplôme de médecin
 spécialiste
 
 Département fédéral de
-l’intérieur et Fédération des
-médecins suisses
+l’intérieur et Fédération
+des médecins suisses
 
-Diplom als Facharzt
+Diploma di medico
+specialista
 
-Eidgenössisches
-Departement des Innern
-und Verbindung der
-Schweizer Ärztinnen und
-Ärzte
-
-Zusätzliche
-Bescheinigung
-
-Diploma di medico specialista Dipartimento federale
+Dipartimento federale
 dell’interno e Federazione
 dei medici svizzeri
-…»
-c)
+»
 
-82
+g.
 
-Artikel 5 Absatz 3 sowie Artikel 7 Absatz 2 werden ersetzt durch Anhang C
-über die Bezeichnungen der fachärztlichen Weiterbildungen; dieser Anhang
-wird wie folgt ergänzt:
+Anhang V Ziffer 5.1.3 der Richtlinie wird wie folgt ergänzt:
 
-0.142.112.681
-
-Freizügigkeit. Abk. mit der EG
-
-«Anhang C
-Liste der Bezeichnungen der fachärztlichen Weiterbildungen
+«
 Land
 
-Titel des Befähigungsnachweises
-
-Ausstellende Stelle
+Bezeichnung
 
 Anästhesiologie
 Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
 Schweiz
 
-Anesthésiologie
 Anästhesiologie
+Anesthésiologie
 Anestesiologia
+83
+
+0.142.112.681
+
+Land
+
+Freundschaft. Niederlassung und Aufenthalt
+
+Bezeichnung
+
 Chirurgie
 Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
-
 Schweiz
 
 Chirurgie
@@ -4304,57 +4325,55 @@ Schweiz
 Neurochirurgie
 Neurochirurgie
 Neurochirurgia
-Frauenheilkunde und Geburtshilfe
+Geburtshilfe und Frauenheilkunde
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 
 Schweiz
 
-Gynécologie et obstétrique
 Gynäkologie und Geburtshilfe
+Gynécologie et obstétrique
 Ginecologia e ostetricia
-Innere Medizin
+Allgemeine (innere) Medizin
 Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
 
 Schweiz
 
-Médecine interne
 Innere Medizin
+Médecine interne
 Medicina interna
 Augenheilkunde
 Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
 
 Schweiz
 
-Ophtalmologie
+Ophthalmologie
 Ophtalmologie
 Oftalmologia
-Hals-Nase-Ohrenheilkunde
+Hals-Nasen-Ohren-Heilkunde
 Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
 
 Schweiz
 
-Oto-rhino-laryngologie
+84
+
 Oto-Rhino-Laryngologie
+Oto-rhino-laryngologie
 Otorinolaringoiatria
 
-83
-
-0.142.112.681
+Freizügigkeit. Abk. mit der EG
 
 Land
 
-Freundschaft. Niederlassung und Aufenthalt
+0.142.112.681
 
-Titel des Befähigungsnachweises
-
-Ausstellende Stelle
+Bezeichnung
 
 Kinderheilkunde
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 Schweiz
 
-Pédiatrie
 Kinder- und Jugendmedizin
+Pédiatrie
 Pediatria
 Lungen- und Bronchialheilkunde
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
@@ -4377,11 +4396,9 @@ Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
 
 Schweiz
 
+Orthopädische Chirurgie und Traumatologie des Bewegungsapparates
 Chirurgie orthopédique et traumatologie de l’appareil locomoteur
-Orthopädische Chirurgie und
-Traumatologie des Bewegungsapparates
-Chirurgia ortopedica e traumatologia
-del sistema motorio
+Chirurgia ortopedica e traumatologia del sistema motorio
 Pathologie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 
@@ -4398,29 +4415,27 @@ Schweiz
 Neurologie
 Neurologie
 Neurologia
-Psychiatrie
-Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 
-Schweiz
-
-84
-
-Psychiatrie et psychothérapie
-Psychiatrie und Psychotherapie
-Psichiatria e psicoterapia
+85
 
 0.142.112.681
 
-Freizügigkeit. Abk. mit der EG
-
 Land
 
-Titel des Befähigungsnachweises
+Freundschaft. Niederlassung und Aufenthalt
 
-Ausstellende Stelle
+Bezeichnung
 
+Psychiatrie
+Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+Schweiz
+
+Psychiatrie und Psychotherapie
+Psychiatrie et psychothérapie
+Psichiatria e psicoterapia
 Diagnostische Radiologie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+
 Schweiz
 
 Radiologie
@@ -4431,191 +4446,91 @@ Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 
 Schweiz
 
-Radio-oncologie/radiothérapie
 Radio-Onkologie/Strahlentherapie
+Radio-oncologie/radiothérapie
 Radio-oncologia/radioterapia
 Plastische Chirurgie
 Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
 
 Schweiz
 
-Chirurgie plastique, reconstructive
-et esthétique
-Plastische, rekonstruktive und
-ästhetische Chirurgie
-Chirurgia plastica, ricostruttiva ed
-estetica
+Plastische, Rekonstruktive und Ästhetische Chirurgie
+Chirurgie plastique, reconstructive et esthétique
+Chirurgia plastica, ricostruttiva ed estetica
 Thoraxchirurgie
 Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
 
 Schweiz
 
-Chirurgie cardiaque et vasculaire
-thoracique
 Herz- und thorakale Gefässchirurgie
+Chirurgie cardiaque et vasculaire thoracique
 Chirurgia del cuore e dei vasi toracici
 Kinderchirurgie
 Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
 
 Schweiz
 
-Chirurgie pédiatrique
+86
+
 Kinderchirurgie
+Chirurgie pédiatrique
 Chirurgia pediatrica
+
+Freizügigkeit. Abk. mit der EG
+
+Land
+
+0.142.112.681
+
+Bezeichnung
+
 Kardiologie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
 Schweiz
 
-Cardiologie
 Kardiologie
+Cardiologie
 Cardiologia
 Gastroenterologie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 
 Schweiz
 
-Gastro-entérologie
 Gastroenterologie
+Gastroentérologie
 Gastroenterologia
-
-85
-
-0.142.112.681
-
-Land
-
-Freundschaft. Niederlassung und Aufenthalt
-
-Titel des Befähigungsnachweises
-
-Ausstellende Stelle
-
 Rheumatologie
 Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+
 Schweiz
 
-Rhumatologie
 Rheumatologie
+Rhumatologie
 Reumatologia
 Allgemeine Hämatologie
 Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
 
 Schweiz
 
-Hématologie
 Hämatologie
+Hématologie
 Ematologia
 Endokrinologie
 Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
 
 Schweiz
 
-Endocrinologie-diabétologie
 Endokrinologie-Diabetologie
+Endocrinologie-diabétologie
 Endocrinologia-diabetologia
 Physiotherapie
 Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
 
 Schweiz
 
+Physikalische Medizin und Rehabilitation
 Médecine physique et réadaptation
-Physikalische Medizin und
-Rehabilitation
-Medicina fisica e riabilitatzione
-Haut- und Geschlechtskrankheiten
-Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
-
-Schweiz
-
-Dermatologie et vénéréologie
-Dermatologie und Venerologie
-Dermatologia e venereologia
-Tropenmedizin
-Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
-Médecine tropicale et médecine des
-voyages
-Tropen- und Reisemedizin
-Medicina tropicale e medicina di
-viaggio
-Kinder- und Jugendpsychiatrie
-Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-86
-
-0.142.112.681
-
-Freizügigkeit. Abk. mit der EG
-
-Land
-
-Titel des Befähigungsnachweises
-
-Schweiz
-
-Psychiatrie et psychothérapie
-d’enfants et d’adolescents
-Kinder- und Jugendpsychiatrie und
--psychotherapie
-Psichiatria e psicoterapia infantile e
-dell’adolescenza
-
-Ausstellende Stelle
-
-Nierenkrankheiten
-Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-Schweiz
-
-Néphrologie
-Nephrologie
-Nefralogia
-Öffentliches Gesundheitswesen und Sozialmedizin
-Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
-Prévention et santé publique
-Prävention und Gesundheitswesen
-Prevenzione e salute pubblica
-Pharmakologie
-Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
-Pharmacologie clinique et
-toxicologie
-Klinische Pharmakologie und
-Toxikologie
-Farmacologia clinica e tossicologia
-Arbeitsmedizin
-Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
-Médecine du travail
-Arbeitsmedizin
-Medicina del lavoro
-Allergologie
-Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
-
-Schweiz
-
-Allergologie et immunologie
-clinique
-Allergologie und klinische
-Immunologie
-Allergologia e immunologia clinica
-Nuklearmedizin
-Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
-
-Schweiz
-
-Médecine nucléaire
-Nuklearmedizin
-Medicina nucleare
+Medicina fisica e riabilitazione
 
 87
 
@@ -4625,275 +4540,302 @@ Land
 
 Freundschaft. Niederlassung und Aufenthalt
 
-Titel des Befähigungsnachweises
+Bezeichnung
 
-Ausstellende Stelle
-
-Kiefer- und Gesichtschirurgie (Grundausbildung des Arztes)
-Mindestdauer der fachärztlichen Weiterbildung: 5 Jahre
+Haut- und Geschlechtskrankheiten
+Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
 Schweiz
 
-Chirurgie maxillo-faciale
-Kiefer- und Gesichtschirurgie
-Chirurgia mascello-facciale
+Dermatologie und Venerologie
+Dermatologie et vénéréologie
+Dermatologia e venerologia
+Tropenmedizin
+Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 
-…»
-7.a)
+Schweiz
 
-96/C/216/03: Liste der Bezeichnungen der Diplome, Prüfungszeugnisse
-oder sonstigen Befähigungsnachweise und Berufsbezeichnungen praktischer
-Ärzte – Veröffentlichung gemäss Artikel 41 der Richtlinie 93/16/EWG
-i) Bezeichnungen der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise
-«diplôme de médecin praticien»
-«Diplom als praktischer Arzt/praktische Ärztin»
-«diploma di medico generico»
-ii) Berufsbezeichnungen
-«médecin praticien»
-«praktischer Arzt/praktische Ärztin»
-«medico generico».
+Tropen- und Reisemedizin
+Médecine tropicale et médecine des voyages
+Medicina tropicale e medicina di viaggio
+Kinder- und Jugendpsychiatrie
+Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 
-Krankenpflegepersonal
-8.
+Schweiz
+
+Kinder - und Jugendpsychiatrie und -psychotherapie
+Psychiatrie et psychothérapie d’enfants et d’adolescents
+Psichiatria e psicoterapia infantile e dell’adolescenza
+Nierenkrankheiten
+Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+
+Schweiz
+
+Nephrologie
+Néphrologie
+Nefrologia
+Ansteckende Krankheiten
+Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+
+Schweiz
+
+Infektiologie
+Infectiologie
+Malattie infettive
+Öffentliches Gesundheitswesen und Sozialmedizin
+Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+
+Schweiz
 
 88
 
-377L0452: Richtlinie 77/452/EWG des Rates vom 27. Juni 1977 über die
-gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen
-Befähigungsnachweise der Krankenschwester und des Krankenpflegers, die
-für die allgemeine Pflege verantwortlich sind, und über Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des
-Rechts auf freien Dienstleistungsverkehr (ABl. L 176 vom 15.7.1977, S. 1),
-geändert durch:
-– 179H: Akte über die Bedingungen des Beitritts der Republik Griechenland und die Anpassungen der Verträge (ABl. L 291 vom 19.11.1979,
-S. 91).
-– 185I: Akte über die Bedingungen des Beitritts des Königreichs Spanien
-und der Portugiesischen Republik und die Anpassungen der Verträge
-(ABl. L 302 vom 15.11.1985, S. 160).
-– 389L0594: Richtlinie 89/594/EWG des Rates vom 30. Oktober 1989
-(ABl. L 341 vom 23.11.1989, S. 19).
-– 389L0595: Richtlinie 89/595/EWG des Rates vom 30. Oktober 1989
-(ABl. L 341 vom 23.11.1989, S. 30).
-– 390L0658: Richtlinie 90/658/EWG des Rates vom 4. Dezember 1990
-(ABl. L 353 vom 17.12.1990, S. 73).
-
-0.142.112.681
+Prävention und Gesundheitswesen
+Prévention et santé publique
+Prevenzione e salute pubblica
 
 Freizügigkeit. Abk. mit der EG
 
-–
-
-–
-
-95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen
-Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
-den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1
-vom 1.1.1995, S. 1).
-32001L0019: Richtlinie 2001/19/EG des Europäischen Parlaments und
-des Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG
-und 92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien
-77/452/EWG,
-77/453/EWG,
-78/686/EWG,
-78/687/EWG,
-78/1026/EWG,
-78/1027/EWG,
-80/154/EWG,
-80/155/EWG,
-85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG des Rates
-über die Tätigkeiten der Krankenschwester und des Krankenpflegers,
-die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des
-Arztes (ABl. L 206 vom 31.7.2001, S. 1).
-
-Die Richtlinie gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
-a)
-
-Artikel 1 Absatz 2 wird wie folgt ergänzt:
-«in der Schweiz:
-infirmière, infirmier
-Pflegefachfrau, Pflegefachmann
-infermiera, infermiere.»
-
-b)
-
-Artikel 3 wird ersetzt durch den Anhang über die Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise der Krankenschwester und
-des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind; dieser Anhang wird wie folgt ergänzt:
-
-«Anhang
-Liste der Bezeichnungen der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise der Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege verantwortlich sind
 Land
 
-Titel des Befähigungsnachweises
+0.142.112.681
 
-Ausstellende Stelle
+Bezeichnung
+
+Pharmakologie
+Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
+Schweiz
+
+Klinische Pharmakologie und Toxikologie
+Pharmacologie et toxicologie cliniques
+Farmacologia e tossicologia cliniche
+Arbeitsmedizin
+Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 
 Schweiz
 
-infirmière diplômée et
-infirmier diplômé
+Arbeitsmedizin
+Médecine du travail
+Medicina del lavoro
+Allergologie
+Mindestdauer der fachärztlichen Weiterbildung: 3 Jahre
 
-Ecoles qui proposent des
-filières de formation
-reconnues par l’ Etat
+Schweiz
 
-diplomierte Pflegefachfrau,
-diplomierter Pflegefachmann
+Allergologie und klinische Immunologie
+Allergologie et immunologie clinique
+Allergologia e immunologia clinica
+Nuklearmedizin
+Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 
-Schulen, die staatlich
-anerkannte Bildungsgänge
-durchführen
+Schweiz
 
-infermiera diplomata e
-infermiere diplomato
+Nuklearmedizin
+Médecine nucléaire
+Medicina nucleare
+Zahn-, Mund-, Kiefer- und Gesichtschirurgie
+(Grundausbildung des Arztes und des Zahnarztes)
+Mindestdauer der fachärztlichen Weiterbildung: 4 Jahre
 
-Scuole che propongono dei
-cicli di formazione
-riconosciuti dallo Stato
+Schweiz
 
-Zusätzliche
-Bescheinigung
+Mund-, Kiefer- und Gesichtschirurgie
+Chirurgie orale et maxillo-faciale
+Chirurgia oro-maxillo-facciale
+»
 
 89
 
 0.142.112.681
+h.
 
 Freundschaft. Niederlassung und Aufenthalt
 
-…»
-9.
+Anhang V Ziffer 5.1.4 der Richtlinie wird wie folgt ergänzt:
 
-377L0453: Richtlinie 77/453/EWG des Rates vom 27. Juni 1977 zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Tätigkeiten der
-Krankenschwester und des Krankenpflegers, die für die allgemeine Pflege
-verantwortlich sind (ABl. L 176 vom 15.7.1977, S. 8), geändert durch:
-– 389L0595: Richtlinie 89/595/EWG des Rates vom 30. Oktober 1989
-(ABl. L 341 vom 23.11.1989, S. 30).
-– 32001L0019: Richtlinie 2001/19/EG des Europäischen Parlaments und
-des Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG
-und 92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien
-77/452/EWG,
-77/453/EWG,
-78/686/EWG,
-78/687/EWG,
-78/1026/EWG,
-78/1027/EWG,
-80/154/EWG,
-80/155/EWG,
-85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG des Rates
-über die Tätigkeiten der Krankenschwester und des Krankenpflegers,
-die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des
-Arztes (ABl. L 206 vom 31.7.2001, S. 1).
+«
+Land
 
-Zahnärzte
-10.
+Ausbildungsnachweis
+
+Berufsbezeichnung
+
+Stichtag
+
+Schweiz
+
+Diplom als praktischer
+Arzt/praktische Ärztin
+
+Praktischer Arzt
+
+1. Juni
+2002
+
+Diplôme de médecin
+praticien
+
+Médecin praticien
+
+Diploma di medico
+generico
+
+Medico generico
+»
+
+i.
+
+Anhang V Ziffer 5.2.2 der Richtlinie wird wie folgt ergänzt:
+
+«
+Land
+
+Ausbildungsnachweis
+
+Ausstellende Stelle
+
+Berufsbezeichnung
+
+Stichtag
+
+Schweiz
+
+1. Diplomierte
+Pflegefachfrau,
+diplomierter
+Pflegefachmann
+Infirmière
+diplômée et infirmier
+diplômé
+
+Schulen, die staatlich anerkannte
+Bildungsgänge
+durchführen
+Ecoles qui proposent des filières de
+formation reconnues
+par l’État
+Scuole che propongono dei cicli di
+formazione riconosciuti dallo Stato
+
+Pflegefachfrau,
+Pflegefachmann
+
+1. Juni
+2002
+
+Schulen, die staatlich anerkannte
+Bildungsgänge
+durchführen
+Ecoles qui proposent des filières
+de formation
+reconnues par
+l’État
+Scuole che propongono dei cicli di
+formazione riconosciuti dallo Stato
+
+Pflegefachfrau,
+Pflegefachmann
+
+Infermiera diplomata e infermiere
+diplomato
+2. Bachelor of
+Science in Pflege
+
+Infirmière,
+infirmier
+Infermiera,
+infermiere
+
+30.
+September 2011
+
+Infirmière,
+infirmier
+
+Infermiera,
+infermiere
+
+»
 
 90
-
-378L0686: Richtlinie 78/686/EWG des Rates vom 25. Juli 1978 für die
-gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen
-Befähigungsnachweise des Zahnarztes und für Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts
-auf freien Dienstleistungsverkehr (ABl. L 233 vom 24.8.1978, S. 1), geändert durch:
-– 179H: Akte über die Bedingungen des Beitritts der Republik Griechenland und die Anpassungen der Verträge (ABl. L 291 vom 19.11.1979,
-S. 91)
-– 185I: Akte über die Bedingungen des Beitritts des Königreichs Spanien
-und der Portugiesischen Republik und die Anpassungen der Verträge
-(ABl. L 302 vom 15.11.1985, S. 160).
-– 389L0594: Richtlinie 89/594/EWG des Rates vom 30. Oktober 1989
-(ABl. L 341 vom 23.11.1989, S. 19).
-– 390L0658: Richtlinie 90/658/EWG des Rates vom 4. Dezember 1990
-(ABl. L 353 vom 17.12.1990, S. 73).
-– 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen
-Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
-den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1
-vom 1.1.1995, S. 1).
-– 32001L0019: Richtlinie 2001/19/EG des Europäischen Parlaments und
-des Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG
-und 92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien
-77/452/EWG,
-77/453/EWG,
-78/686/EWG,
-78/687/EWG,
-78/1026/EWG,
-78/1027/EWG,
-80/154/EWG,
-80/155/EWG,
 
 0.142.112.681
 
 Freizügigkeit. Abk. mit der EG
 
-85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG des Rates
-über die Tätigkeiten der Krankenschwester und des Krankenpflegers,
-die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des
-Arztes (ABl. L 206 vom 31.7.2001, S. 1).
-Die Richtlinie gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
-a)
+j.
 
-Artikel 1 wird wie folgt ergänzt:
-«in der Schweiz:
-médecin dentiste
-Zahnarzt
-medico-dentista.»
+Anhang V Ziffer 5.3.2 der Richtlinie wird wie folgt ergänzt:
 
-b)
-
-Artikel 3 wird ersetzt durch Anhang A über die Diplome, Prüfungszeugnisse
-und sonstigen Befähigungsnachweise des Zahnarztes; dieser Anhang wird
-wie folgt ergänzt:
-
-«Anhang A
-Liste der Bezeichnungen der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Zahnarztes
+«
 Land
 
-Titel des Befähigungsnachweises
+Ausbildungsnachweis
 
-Ausstellende Stelle
+Ausstellende
+Stelle
 
 Schweiz
 
-Diplôme fédéral de médecindentiste
-
-Département fédéral de
-l’intérieur
-
 Eidgenössisches Zahnarztdiplom
-
-Eidgenössisches Departement
-des Innern
-
-Diploma federale di medicodentista
-
-Dipartimento federale
-dell’interno
+Diplôme
+fédéral de
+médecindentiste
+Diploma
+federale di
+medicodentista
 
 Zusätzliche
 Bescheinigung
 
-…»
-c)
+Berufsbezeichnung
 
-Artikel 5 Nummer 1 wird ersetzt durch Anhang B über die Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Fachzahnarztes;
-dieser Anhang wird wie folgt ergänzt:
+Stichtag
 
-91
+Eidgenössisches
+Departement
+des Innern
+Département
+fédéral de
+l’intérieur
 
-0.142.112.681
+Zahnarzt
 
-Freundschaft. Niederlassung und Aufenthalt
+1. Juni
+2002
 
-«Anhang B
-Liste der Bezeichnungen der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Fachzahnarztes
-a)
+Dipartimento
+federale
+dell’interno
 
+Medicodentista
+
+Médecindentiste
+
+»
+k.
+
+Anhang V Ziffer 5.3.3 der Richtlinie wird wie folgt ergänzt:
+
+«
 Kieferorthopädie
-
 Land
 
-Titel des Befähigungsnachweises
+Ausbildungsnachweis
 
 Ausstellende Stelle
 
+Stichtag
+
 Schweiz
+
+Diplom für
+Kieferorthopädie
+
+Eidgenössisches Departement
+des Innern und Schweizerische
+Zahnärzte-Gesellschaft
+
+1. Juni
+2002
 
 Diplôme fédéral
 d’orthodontiste
@@ -4902,846 +4844,523 @@ Département fédéral de
 l’intérieur et Société Suisse
 d’Odonto-stomatologie
 
-Diplom für Kieferorthopädie
-
-Eidgenössisches
-Departement des Innern
-und Schweizerische Zahnärzte-Gesellschaft
-
-Diploma di ortodontista
+Diploma di
+ortodontista
 
 Dipartimento federale
-dell’interno e Società
-Svizzera di Odontologia e
-Stomatologia
+dell’interno e Società Svizzera
+di Odontologia e Stomatologia
 
-b)
+91
 
-Zusätzliche
-Bescheinigung
+0.142.112.681
+
+Freundschaft. Niederlassung und Aufenthalt
 
 Oralchirurgie/Mundchirurgie
-
 Land
 
-Titel des Befähigungsnachweises
+Ausbildungsnachweis
 
 Ausstellende Stelle
 
+Stichtag
+
 Schweiz
 
-Diplôme fédéral de
-chirurgie orale
+Diplom für
+Oralchirurgie
+
+Eidgenössisches Departement
+des Innern und Schweizerische
+Zahnärzte-Gesellschaft
+
+30. April
+2004
+
+Diplôme fédéral
+de chirurgie orale
+Diploma di
+chirurgia orale
 
 Département fédéral de
 l’intérieur et Société Suisse
 d’Odonto-stomatologie
-
-Diplom für Oralchirurgie
-
-Eidgenössisches
-Departement des Innern
-und Schweizerische Zahnärzte-Gesellschaft
-
-Diploma di chirurgia orale
-
 Dipartimento federale
-dell’interno e Società
-Svizzera di Odontologia e
-Stomatologia
+dell’interno e Società Svizzera
+di Odontologia e Stomatologia
+»
 
-Zusätzliche
-Bescheinigung
+l.
 
-…»
-11.
+Anhang V Ziffer 5.4.2 der Richtlinie wird wie folgt ergänzt:
 
-92
-
-378L0687: Richtlinie 78/687/EWG des Rates vom 25. Juli 1978 zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Tätigkeiten des
-Zahnarztes (ABl. L 233 vom 24.8.1978, S. 10), geändert durch:
-– 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen
-Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
-den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1
-vom 1.1.1995, S. 1).
-
-Freizügigkeit. Abk. mit der EG
-
-–
-
-0.142.112.681
-
-32001L0019: Richtlinie 2001/19/EG des Europäischen Parlaments und
-des Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG
-und 92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien
-77/452/EWG,
-77/453/EWG,
-78/686/EWG,
-78/687/EWG,
-78/1026/EWG,
-78/1027/EWG,
-80/154/EWG,
-80/155/EWG,
-85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG des Rates
-über die Tätigkeiten der Krankenschwester und des Krankenpflegers,
-die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des
-Arztes (ABl. L 206 vom 31.7.2001, S. 1).
-
-Tierärzte
-12.
-
-378L1026: Richtlinie 78/1026/EWG des Rates vom 18. Dezember 1978 für
-die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Tierarztes und für Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts
-auf freien Dienstleistungsverkehr (ABl. L 362 vom 23.12.1978, S. 1), geändert durch:
-– 179H: Akte über die Bedingungen des Beitritts der Republik Griechenland und die Anpassungen der Verträge (ABl. L 291 vom 19.11.1979,
-S. 92).
-– 185I: Akte über die Bedingungen des Beitritts des Königreichs Spanien
-und der Portugiesischen Republik und die Anpassungen der Verträge
-(ABl. L 302 vom 15.11.1985, S. 160).
-– 389L0594: Richtlinie 89/594/EWG des Rates vom 30. Oktober 1989
-(ABl. L 341 vom 23.11.1989, S. 19).
-– 390L0658: Richtlinie 90/658/EWG des Rates vom 4. Dezember 1990
-(ABl. L 353 vom 17.12.1990, S. 73).
-– 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen
-Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
-den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1
-vom 1.1.1995, S. 1).
-– 32001L0019: Richtlinie 2001/19/EG des Europäischen Parlaments und
-des Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG
-und 92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien
-77/452/EWG,
-77/453/EWG,
-78/686/EWG,
-78/687/EWG,
-78/1026/EWG,
-78/1027/EWG,
-80/154/EWG,
-80/155/EWG,
-85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG des Rates
-über die Tätigkeiten der Krankenschwester und des Krankenpflegers,
-die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des
-Arztes (ABl. L 206 vom 31.7.2001, S. 1).
-
-93
-
-0.142.112.681
-a)
-
-Freundschaft. Niederlassung und Aufenthalt
-
-Artikel 3 wird ersetzt durch den Anhang über die Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Tierarztes; dieser Anhang
-wird wie folgt ergänzt:
-
-«Anlage
-Liste der Bezeichnungen der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Tierarztes
+«
 Land
 
-Titel des Befähigungsnachweises
+Ausbildungsnachweis
 
-Ausstellende Stelle
+Ausstellende
+Stelle
 
 Schweiz
-
-Diplôme fédéral de
-vétérinaire
-
-Département fédéral de
-l’intérieur
 
 Eidgenössisches
 Tierarztdiplom
 
 Eidgenössisches
-Departement des Innern
-
-Diploma federale di
-veterinario
-
-Dipartimento federale
+Departement des
+Innern
+Département
+fédéral de
+l’intérieur
+Dipartimento
+federale
 dell’interno
+
+Diplôme fédéral
+de vétérinaire
+Diploma federale
+di veterinario
 
 Zusätzliche
 Bescheinigung
 
-…»
-13.
+Stichtag
 
-378L1027: Richtlinie 78/1027/EWG des Rates vom 18. Dezember 1978 zur
-Koordinierung der Rechts- und Verwaltungsvorschriften für die Tätigkeiten
-des Tierarztes (ABl. L 362 vom 23.12.1978, S. 7), geändert durch:
-– 389L0594: Richtlinie 89/594/EWG des Rates vom 30. Oktober 1989
-(ABl. L 341 vom 23.11.1989, S. 19).
-– 32001L0019: Richtlinie 2001/19/EG des Europäischen Parlaments und
-des Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG
-und 92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien
-77/452/EWG,
-77/453/EWG,
-78/686/EWG,
-78/687/EWG,
-78/1026/EWG,
-78/1027/EWG,
-80/154/EWG,
-80/155/EWG,
-85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG des Rates
-über die Tätigkeiten der Krankenschwester und des Krankenpflegers,
-die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des
-Arztes (ABl. L 206 vom 31.7.2001, S. 1).
+1. Juni
+2002
 
-Hebammen/Entbindungspfleger
-14.
+»
+m. Anhang V Ziffer 5.5.2 der Richtlinie wird wie folgt ergänzt:
+«
+Land
+
+Ausbildungsnachweis
+
+Ausstellende
+Stelle
+
+Berufsbezeichnung
+
+Stichtag
+
+Schweiz
+
+Diplomierte
+Hebamme
+
+Schulen, die staatlich anerkannte
+Bildungsgänge
+durchführen
+Ecoles qui proposent des filières de
+formation reconnues
+par l’État
+Scuole che propongono dei cicli di
+formazione riconosciuti dallo Stato
+
+Hebamme
+
+1. Juni
+2002
+
+Sage-femme
+diplômée
+Levatrice
+diplomata
+
+Sage-femme
+
+Levatrice
+
+»
+92
+
+0.142.112.681
+
+Freizügigkeit. Abk. mit der EG
+
+n.
+
+Anhang V Ziffer 5.6.2 der Richtlinie wird wie folgt ergänzt:
+
+«
+Land
+
+Ausbildungsnachweis
+
+Ausstellende
+Stelle
+
+Schweiz
+
+Eidgenössisches
+Apothekerdiplom
+
+Eidgenössisches
+Departement des
+Innern
+Département fédéral
+de l’intérieur
+Dipartimento federale
+dell’interno
+
+Diplôme fédéral
+de pharmacien
+Diploma federale
+di farmacista
+
+Zusätzliche
+Bescheinigung
+
+Stichtag
+
+1. Juni
+2002
+
+»
+o.
+
+Anhang V Ziffer 5.7.1 der Richtlinie wird wie folgt ergänzt:
+
+«
+Land
+
+Ausbildungsnachweis
+
+Ausstellende
+Stelle
+
+Zusätzliche
+Bescheinigung
+
+Akademisches
+Bezugsjahr
+
+Schweiz
+
+Diploma di
+architettura
+(Arch. Dipl. USI)
+
+Accademia di
+Architettura
+dell’Università
+della Svizzera
+Italiana
+
+1996–1997
+
+Master of Arts
+BFH/HES-SO en
+architecture,
+Master of Arts
+BFH/HES-SO
+in Architecture
+
+–
+Haute école
+spécialisée de Suisse
+occidentale (HES-SO)
+zusammen mit der
+Berner Fachhochschule (BFH)
+
+2007–2008
+
+Master of Arts BFH/
+HES-SO in Architektur, Master of Arts
+BFH/HES-SO in
+Architecture
+
+Haute école
+spécialisée de Suisse
+occidentale (HES-SO)
+zusammen mit der
+Berner Fachhochschule (BFH)
+
+2007–2008
+
+Master of Arts FHNW Fachhochschule
+in Architektur
+Nordwestschweiz
+FHNW
+
+–
+
+2007–2008
+
+Master of Arts FHZ
+in Architektur
+
+–
+
+2007–2008
+
+Fachhochschule Zentralschweiz (FHZ)
+
+93
+
+0.142.112.681
+
+Land
+
+Freundschaft. Niederlassung und Aufenthalt
+
+Ausbildungsnachweis
+
+Ausstellende
+Stelle
+
+Zusätzliche
+Bescheinigung
+
+Akademisches
+Bezugsjahr
+
+Master of Arts ZFH
+in Architektur
+
+Zürcher Fachhochschule (ZFH),
+Zürcher Hochschule
+für Angewandte
+Wissenschaften
+(ZHAW),
+Departement
+Architektur,
+Gestaltung und
+Bauingenieurwesen
+
+–
+
+2007–2008
+
+Master of Science
+MSc in Architecture,
+Architecte (arch.
+dipl. EPF)
+
+Ecole Polytechnique
+Fédérale de Lausanne
+
+2007–2008
+
+Master of Science
+ETH in Architektur,
+«MSc ETH Arch»
+
+Eidgenössische Technische Hochschule Zürich
+
+2007–2008
+
+»
+p.
+
+Anhang VI der Richtlinie wird wie folgt ergänzt:
+
+«
+Land
+
+Schweiz
+
+Ausbildungsnachweis
+
+Akademisches
+Bezugsjahr
+
+1. Dipl. Arch. ETH,
+
+2004–2005
+
+arch. dipl. EPF,
+arch. dipl. PF
+2. Architecte diplômé EAUG
+
+2004–2005
+
+3. Architekt REG A
+
+2004–2005
+
+Architecte REG A
+Architetto REG A
+»
+2 a.
+
+377 L 0249: Richtlinie 77/249/EWG des Rates vom 22. März 1977 zur
+Erleichterung der tatsächlichen Ausübung des freien Dienstleistungsverkehrs
+der Rechtsanwälte (ABl. L 78 vom 26.3.1977, S. 17),
+geändert durch:
+– 1 79 H: Akte über die Bedingungen des Beitritts der Republik Griechenland und die Anpassungen der Verträge (ABl. L 291 vom
+19.11.1979, S. 91),
 
 94
-
-380L0154: Richtlinie 80/154/EWG des Rates vom 21. Januar 1980 über die
-gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen
-Befähigungsnachweise für Hebammen und über Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts
-auf freien Dienstleistungsverkehr (ABl. L 33 vom 11.2.1980, S. 11), geändert durch:
-– 380L1273: Richtlinie 80/1273/EWG des Rates vom 22. Dezember
-1980 (ABl. L 375 vom 31.12.1980, S. 74).
 
 Freizügigkeit. Abk. mit der EG
 
 –
 –
-–
+
 –
 
 –
 
 0.142.112.681
 
-185I: Akte über die Bedingungen des Beitritts des Königreichs Spanien
-und der Portugiesischen Republik und die Anpassungen der Verträge
-(ABl. L 302 vom 15.11.1985, S. 161).
-389L0594: Richtlinie 89/594/EWG des Rates vom 30. Oktober 1989
-(ABl. L 341 vom 23.11.1989, S. 19).
-390L0658: Richtlinie 90/658/EWG des Rates vom 4. Dezember 1990
-(ABl. L 353 vom 17.12.1990, S. 73).
-95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen
-Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
-den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1
-vom 1.1.1995, S. 1).
-32001L0019: Richtlinie 2001/19/EG des Europäischen Parlaments und
-des Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG
-und 92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien
-77/452/EWG,
-77/453/EWG,
-78/686/EWG,
-78/687/EWG,
-78/1026/EWG,
-78/1027/EWG,
-80/154/EWG,
-80/155/EWG,
-85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG des Rates
-über die Tätigkeiten der Krankenschwester und des Krankenpflegers,
-die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des
-Arztes (ABl. L 206 vom 31.7.2001, S. 1).
+1 85 I: Akte über die Bedingungen des Beitritts des Königreichs Spanien und der Portugiesischen Republik und die Anpassungen der Verträge (ABl. L 302 vom 15.11.1985, S. 160),
+Beschluss des Rates der Europäischen Union 95/1/EG, Euratom, EGKS
+vom 1. Januar 1995 zur Anpassung der Dokumente betreffend den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom
+1.1.1995, S. 1),
+1 2003 T: Akte über die Bedingungen des Beitritts der Tschechischen
+Republik, der Republik Estland, der Republik Zypern, der Republik
+Lettland, der Republik Litauen, der Republik Ungarn, der Republik
+Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der Verträge auf denen die Europäische Union beruht (ABl. L 236 vom 23.9.2003, S. 33),
+Richtlinie 2006/100/EG des Rates vom 20. November 2006 zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des
+Beitritts Bulgariens und Rumäniens (ABl. L 363 vom 20.12.2006,
+S. 141).
 
-Die Richtlinie gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
-a)
+b.
 
-Artikel 1 wird wie folgt ergänzt:
-«in der Schweiz:
-sage femme
-Hebamme
-levatrice.»
+Die Richtlinie 77/249/EWG gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
+1. In Artikel 1 Absatz 2 wird folgender Wortlaut angefügt:
+«Schweiz:
+Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech
+Avocat
+Avvocato».
+2. Artikel 8 findet keine Anwendung. Der Schweizer Koordinator, der
+gemäss Artikel 56 der Richtlinie 2005/36/EG von der Schweiz benannt
+wird, unterrichtet die Kommission mit Kopie an den Gemischten Ausschuss über die Rechtsvorschriften, die auf der Grundlage der Richtlinie
+77/249/EWG angenommen wurden.
 
-b)
+3 a.
 
-Artikel 3 wird ersetzt durch den Anhang über die Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise der Hebamme; dieser Anhang
-wird wie folgt ergänzt:
-
+398 L 0005: Richtlinie 98/5/EG des Europäischen Parlaments und des Rates
+vom 16. Februar 1998 zur Erleichterung der ständigen Ausübung des
+Rechtsanwaltsberufs in einem anderen Mitgliedstaat als dem, in dem die
+Qualifikation erworben wurde (ABl. L 77 vom 14.3.1998, S. 36),
+geändert durch:
+– 1 2003 T: Akte über die Bedingungen des Beitritts der Tschechischen
+Republik, der Republik Estland, der Republik Zypern, der Republik
+Lettland, der Republik Litauen, der Republik Ungarn, der Republik
+Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der Verträge auf denen die Europäische Union beruht (ABl. L 236 vom 23.09.2003, S. 33),
+– Richtlinie 2006/100/EG des Rates vom 20. November 2006 zur Anpassung bestimmter Richtlinien im Bereich Freizügigkeit anlässlich des
+Beitritts Bulgariens und Rumäniens (ABl. L 363 vom 20.12.2006,
+S. 141).
 95
 
 0.142.112.681
 
 Freundschaft. Niederlassung und Aufenthalt
 
-«Anhang
-Liste der Bezeichnungen der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise der Hebamme
-Land
+b.
 
-Titel des Befähigungsnachweises
+Die Richtlinie 98/5/EG gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
+1. In Artikel 1 Absatz 2 Buchstabe a wird folgender Wortlaut angefügt:
+«Schweiz:
+Advokat, Rechtsanwalt, Anwalt, Fürsprecher, Fürsprech
+Avocat
+Avvocato».
+2. Die Artikel 16 und 17 finden keine Anwendung. Der Schweizer Koordinator, der gemäss Artikel 56 der Richtlinie 2005/36/EG von der
+Schweiz benannt wird, unterrichtet die Kommission mit Kopie an den
+Gemischten Ausschuss über die Rechtsvorschriften, die auf der Grundlage der Richtlinie 98/5/EG angenommen wurden.
+3. Artikel 14 wird wie folgt durchgeführt:
+Die Kommission unterrichtet die Mitgliedstaaten über die von der
+Schweiz benannten zuständigen Behörden, sobald die Schweiz die
+Kommission hiervon – mit Kopie an den Gemischten Ausschuss – in
+Kenntnis gesetzt hat.
 
-Ausstellende Stelle
+4 a.
 
-Schweiz
+374 L 0556: Richtlinie 74/556/EWG des Rates vom 4. Juni 1974 über die
+Einzelheiten der Übergangsmassnahmen auf dem Gebiet der Tätigkeiten des
+Handels mit und der Verteilung von Giftstoffen und der Tätigkeiten, die die
+berufliche Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertätigkeiten in der Fassung von ABl. L 307 vom 18.11.1974, S. 1.
 
-Sage-femme diplômée
+b.
 
-Ecoles qui proposent des
-filières de formation
-reconnues par l’Etat
+Die Richtlinie 74/556/EWG gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
+1. Artikel 4 Absatz 3 wird wie folgt durchgeführt:
+Die Kommission unterrichtet die Mitgliedstaaten über die von der
+Schweiz benannten zuständigen Behörden, sobald die Schweiz die
+Kommission hiervon – mit Kopie an den Gemischten Ausschuss – in
+Kenntnis gesetzt hat.
+2. Artikel 7 findet keine Anwendung. Der Schweizer Koordinator, der
+gemäss Artikel 56 der Richtlinie 2005/36/EG von der Schweiz benannt
+wird, unterrichtet die Kommission mit Kopie an den Gemischten Ausschuss über die Rechtsvorschriften, die auf der Grundlage der Richtlinie
+74/556/EWG angenommen wurden.
 
-Diplomierte Hebamme
+5 a.
 
-Schulen, die staatlich
-anerkannte Bildungsgänge
-durchführen
-
-Levatrice diplomata
-
-Scuole che propongono dei
-cicli di formazione riconosciuti dallo Stato
-
-Zusätzliche
-Bescheinigung
-
-…»
-15.
-
-380L0155: Richtlinie 80/155/EWG des Rates vom 21. Januar 1980 zur
-Koordinierung der Rechts- und Verwaltungsvorschriften betreffend die Aufnahme und Ausübung der Tätigkeiten der Hebamme (ABl. L 33 vom
-11.2.1980, S. 8), geändert durch:
-– 389L0594: Richtlinie 89/594/EWG des Rates vom 30. Oktober 1989
-(ABl. L 341 vom 23.11.1989, S. 19).
-– 32001L0019: Richtlinie 2001/19/EG des Europäischen Parlaments und
-des Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG
-und 92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien
-77/452/EWG,
-77/453/EWG,
-78/686/EWG,
-78/687/EWG,
-78/1026/EWG,
-78/1027/EWG,
-80/154/EWG,
-80/155/EWG,
-85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG des Rates
-über die Tätigkeiten der Krankenschwester und des Krankenpflegers,
-die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des
-Arztes (ABl. L 206 vom 31.7.2001, S. 1).
-
-Apotheker
-16.
+374 L 0557: Richtlinie 74/557/EWG des Rates vom 4. Juni 1974 über die
+Verwirklichung der Niederlassungsfreiheit und des freien Dienstleistungsverkehrs für die selbständigen Tätigkeiten und die Vermittlertätigkeiten des
+Handels mit und der Verteilung von Giftstoffen (ABl. L 307 vom
+18.11.1974, S. 5),
 
 96
-
-385L0432: Richtlinie 85/432/EWG des Rates vom 16. September 1985 zur
-Koordinierung der Rechts- und Verwaltungsvorschriften über bestimmte
-pharmazeutische Tätigkeiten (ABl. L 253 vom 24.9.1985, S. 34), geändert
-durch:
-– 32001L0019: Richtlinie 2001/19/EG des Europäischen Parlaments und
-des Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG
-und 92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien
-77/452/EWG,
-77/453/EWG,
-78/686/EWG,
-78/687/EWG,
 
 Freizügigkeit. Abk. mit der EG
 
 0.142.112.681
 
-78/1026/EWG,
-78/1027/EWG,
-80/154/EWG,
-80/155/EWG,
-85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG des Rates
-über die Tätigkeiten der Krankenschwester und des Krankenpflegers,
-die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des
-Arztes (ABl. L 206 vom 31.7.2001, S. 1).
-17.
-
-385L0433: Richtlinie 85/433/EWG des Rates vom 16. September 1985 über
-die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Apothekers und über Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts für bestimmte pharmazeutische Tätigkeiten (ABl. L 253 vom 24.9.1985, S. 37),
 geändert durch:
-– 385L0584: Richtlinie 85/584/EWG des Rates vom 20. Dezember 1985
-(ABl. L 372 vom 31.12.1985, S. 42).
-– 390L0658: Richtlinie 90/658/EWG des Rates vom 4. Dezember 1990
-(ABl. L 353 vom 17.12.1990, S. 73).
-– 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen
-Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
-den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1
-vom 1.1.1995, S. 1).
-– 32001L0019: Richtlinie 2001/19/EG des Europäischen Parlaments und
-des Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG
-und 92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien
-77/452/EWG,
-77/453/EWG,
-78/686/EWG,
-78/687/EWG,
-78/1026/EWG,
-78/1027/EWG,
-80/154/EWG,
-80/155/EWG,
-85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG des Rates
-über die Tätigkeiten der Krankenschwester und des Krankenpflegers,
-die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des
-Arztes (ABl. L 206 vom 31.7.2001, S. 1).
+– Beschluss des Rates der Europäischen Union 95/1/EG, Euratom, EGKS
+vom 1. Januar 1995 zur Anpassung der Dokumente betreffend den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1 vom
+1.1.1995, S. 1),
+– 1 2003 T: Akte über die Bedingungen des Beitritts der Tschechischen
+Republik, der Republik Estland, der Republik Zypern, der Republik
+Lettland, der Republik Litauen, der Republik Ungarn, der Republik
+Malta, der Republik Polen, der Republik Slowenien und der Slowakischen Republik und die Anpassungen der Verträge, auf denen die Europäische Union beruht (ABl. L 236 vom 23.9.2003, S. 33),
+– Richtlinie 2006/101/EG des Rates vom 20. November 2006 zur Anpassung der Richtlinien 73/239/EWG, 74/557/EWG und 2002/83/EG im
+Bereich freier Dienstleistungsverkehr anlässlich des Beitritts Bulgariens
+und Rumäniens (ABl. L 363 vom 20.12.2006, S. 238).
+b.
 
+Die Richtlinie 74/557/EWG gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
+1. in der Schweiz:
+Alle Giftstoffe und Produkte, die im Chemikaliengesetz aufgeführt sind
+(systematische Sammlung des Bundesrechts (SR 813.1)), insbesondere
+diejenigen, die in den betreffenden Verordnungen (SR 813) und in
+den Verordnungen über umweltgefährdende Stoffe (SR 814.812.31,
+814.812.32 und 814.812.33) aufgeführt sind.
+2. Artikel 7 Absatz 5 wird wie folgt durchgeführt:
+Die Kommission unterrichtet die Mitgliedstaaten über die von der
+Schweiz benannten zuständigen Behörden, sobald die Schweiz die
+Kommission hiervon – mit Kopie an den Gemischten Ausschuss – in
+Kenntnis gesetzt hat.
+3. Artikel 8 findet keine Anwendung. Der Schweizer Koordinator, der
+gemäss Artikel 56 der Richtlinie 2005/36/EG von der Schweiz benannt
+wird, unterrichtet die Kommission mit Kopie an Gemischten Ausschuss
+über die Rechtsvorschriften, die auf der Grundlage der Richtlinie
+75/557/EWG angenommen wurden.
+
+6 a.
+
+386 L 0653: Richtlinie 86/653/EWG des Rates vom 18. Dezember 1986
+zur Koordinierung der Rechtsvorschriften der Mitgliedstaaten betreffend
+die selbständigen Handelsvertreter in der Fassung von ABl. L 382 vom
+31.12.1986, S. 17.
+
+b.
+
+Die Richtlinie 86/653/EWG gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
+Artikel 22 findet keine Anwendung. Der Schweizer Koordinator, der gemäss
+Artikel 56 der Richtlinie 2005/36/EG von der Schweiz benannt wird, unterrichtet die Kommission mit Kopie an den Gemischten Ausschuss über die
+Rechtsvorschriften, die auf der Grundlage der Richtlinie 86/653/EWG angenommen wurden.
 97
 
 0.142.112.681
 
 Freundschaft. Niederlassung und Aufenthalt
 
-Die Richtlinie gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
-Artikel 4 wird ersetzt durch den Anhang über die Diplome, Prüfungszeugnisse und
-sonstigen Befähigungsnachweise des Apothekers; dieser Anhang wird wie folgt
-ergänzt:
-
-«Anhang
-Liste der Bezeichnungen der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise des Apothekers
-Land
-
-Titel des Befähigungsnachweises
-
-Ausstellende Stelle
-
-Schweiz
-
-Diplôme de pharmacien
-
-Département fédéral de
-l’intérieur
-
-Eidgenössisches
-Apothekerdiplom
-
-Eidgenössisches
-Departement des Innern
-
-Diploma federale di
-farmacista
-
-Dipartimento federale
-dell’interno
-
-Zusätzliche
-Bescheinigung
-
-…»
-D. Architektur
-18.
+Abschnitt B:
+Rechtsakte, die die Vertragsparteien zur Kenntnis nehmen
+Die Vertragsparteien nehmen folgenden Rechtsakt zur Kenntnis:
+7.
 
 98
 
-385L0384: Richtlinie 85/384/EWG des Rates vom 10. Juni 1985 für die
-gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen
-Befähigungsnachweise auf dem Gebiet der Architektur und für Massnahmen
-zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und
-des Rechts auf freien Dienstleistungsverkehr (ABl. L 223 vom 21.8.1985,
-S. 15), geändert durch:
-– 385L0614: Richtlinie 85/614/EWG des Rates vom 20. Dezember 1985
-(ABl. L 376 vom 31.12.1985, S. 1).
-– 386L0017: Richtlinie 86/17/EWG des Rates vom 27. Januar 1986
-(ABl. L 27 vom 1.2.1986, S. 71).
-– 390L0658: Richtlinie 90/658/EWG des Rates vom 4. Dezember 1990
-(ABl. L 353 vom 17.12.1990, S. 73).
-– 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen
-Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
-den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1
-vom 1.1.1995, S. 1).
-– 32001L0019: Richtlinie 2001/19/EG des Europäischen Parlaments und
-des Rates vom 14. Mai 2001 zur Änderung der Richtlinien 89/48/EWG
-und 92/51/EWG des Rates über eine allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise und der Richtlinien
-77/452/EWG,
-77/453/EWG,
-78/686/EWG,
-78/687/EWG,
-78/1026/EWG,
-78/1027/EWG,
-80/154/EWG,
-80/155/EWG,
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-85/384/EWG, 85/432/EWG, 85/433/EWG und 93/16/EWG des Rates
-über die Tätigkeiten der Krankenschwester und des Krankenpflegers,
-die für die allgemeine Pflege verantwortlich sind, des Zahnarztes, des
-Tierarztes, der Hebamme, des Architekten, des Apothekers und des
-Arztes (ABl. L 206 vom 31.7.2001, S. 1).
-a)
-
-Artikel 11 wird wie folgt ergänzt:
-«in der Schweiz:
-– die von den Ecoles Polytechniques Fédérales/Eidgenössischen Technischen Hochschulen/Politecnici Federali ausgestellten Diplome: arch.
-dipl. EPF/dipl. Arch. ETH/arch. dipl. PF,
-– die von der Ecole d’architecture de l’Université de Genève ausgestellten Diplome: architecte diplômé EAUG,
-– die Bescheinigungen der Fondation des registres suisses des ingénieurs,
-des architectes et des techniciens/Stiftung der Schweizerischen Register
-der Ingenieure, der Architekten und der Techniker/Fondazione dei Registri svizzeri degli ingegneri, degli architetti e dei tecnici (REG): architecte REG A/Architekt REG A/architetto REG A».
-
-b)
-
-Artikel 15 findet keine Anwendung.
-
-19.
-
-98/C/217: Diplome, Prüfungszeugnisse und sonstige Befähigungsnachweise
-auf dem Gebiet der Architektur, die von den Mitgliedstaaten gegenseitig anerkannt werden (neue Fassung der Mitteilung 96/C 205/05 vom 16. Juli
-1996) (ABl. C 217 vom 11.7.1998) (neu gefasst durch die Mitteilungen
-99/C/351/10 vom 4. Dezember 1999 (ABl. C 351 vom 4. Dezember 1999),
-2001 C/333/02 vom 28. November 2001 (ABl. C 333 vom 28. November
-2001), 2002/C 214/03 vom 10. September 2002 mit der Berichtigung im
-ABl. C 79 vom 2.4.2003 und 2003/C.
-In die neue Fassung 2003/C 294/02 vom 4. Dezember 2003, AB1. C 294
-vom 4. Dezember 2003 (mit der Berichtigung im AB1. C 297 vom
-9. Dezember 2003) wird für die Zwecke dieses Abkommens Folgendes eingefügt:
-«in der Schweiz:
-– die Diplome der Accademia di Architettura dell’Università della Svizzera Italiana: diploma di architettura (arch. dipl. USI).»
-
-E. Handels- und Vermittlungstätigkeiten
-20.
-
-Die Richtlinien 364L022, 364L0223, 364L0224, 368L0363, 368L0364,
-370L0522, 370L0523 und 375L0369 wurden ausser Kraft gesetzt durch die
-Richtlinie 1999/42/EG des Europäischen Parlaments und des Rates vom
-7. Juni 1999 über ein Verfahren zur Anerkennung der Befähigungsnachweise für die unter die Liberalisierungs- und Übergangsrichtlinien fallenden
-Berufstätigkeiten in Ergänzung der allgemeinen Regelung zur Anerkennung
-der Befähigungsnachweise (ABl. L 201 vom 31.7.1999, S. 77, einschliesslich der Berichtigung 31999L0042R(01) in ABl. L 23 vom 25.1.2002,
-S. 48).
-99
-
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
-
-Handel mit und Verteilung von Giftstoffen
-21.
-
-374L0556: Richtlinie 74/556/EWG des Rates vom 4. Juni 1974 über die
-Einzelheiten der Übergangsmassnahmen auf dem Gebiet der Tätigkeiten des
-Handels mit und der Verteilung von Giftstoffen und der Tätigkeiten, die die
-berufliche Verwendung dieser Stoffe umfassen, einschliesslich der Vermittlertätigkeiten (ABl. L 307 vom 18.11.1974, S. 1).
-
-21a.
-
-374L0557: Richtlinie 74/557/EWG des Rates vom 4. Juni 1974 über die
-Verwirklichung der Niederlassungsfreiheit und des freien Dienstleistungsverkehrs für die selbstständigen Tätigkeiten und die Vermittlertätigkeiten
-des Handels mit und der Verteilung von Giftstoffen (ABl. L 307 vom
-18.11.1974, S. 5), geändert durch:
-– 95/1/EG, Euratom, EGKS: Beschluss des Rates der Europäischen
-Union vom 1. Januar 1995 zur Anpassung der Dokumente betreffend
-den Beitritt neuer Mitgliedstaaten zur Europäischen Union (ABl. L 1
-vom 1.1.1995, S. 1).
-Die Richtlinie gilt für die Zwecke dieses Abkommens mit folgenden Anpassungen:
-«in der Schweiz:
-Alle Giftstoffe und Produkte gemäss Artikel 2 des Giftgesetzes (AS 1972
-430), insbesondere diejenigen, die in der Giftliste 1, 2 und 3 gemäss Artikel
-3 der Giftverordnung (AS 1983 1387) aufgeführt sind.»
-
-Selbstständige Handelsvertreter
-22.
-
-386L0653: Richtlinie 86/653/EWG des Rates vom 18. Dezember 1986 zur
-Koordinierung der Rechtsvorschriften der Mitgliedstaaten betreffend die
-selbstständigen Handelsvertreter (ABl. L 382 vom 31.12.1986, S. 17).
-
-F. Industrie und Handwerk
-23.
-
-Die Richtlinien 364L0427, 364L0429, 364L0428, 366L0162, 368L0365,
-368L0366 und 369L0082 wurden ausser Kraft gesetzt durch die Richtlinie
-1999/42/EG des Europäischen Parlaments und des Rates vom 7. Juni 1999
-über ein Verfahren zur Anerkennung der Befähigungsnachweise für die unter die Liberalisierungs- und Übergangsrichtlinien fallenden Berufstätigkeiten in Ergänzung der allgemeinen Regelung zur Anerkennung der Befähigungsnachweise (ABl. L 201 vom 31.7.1999, S. 77, einschliesslich der
-Berichtigung 31999L0042R(01) in ABl. L 23 vom 25.1.2002, S. 48).
-
-G. Hilfsgewerbetreibende des Verkehrs
-24.
-
-100
-
-Die Richtlinie 382L0470 wurde ausser Kraft gesetzt durch die Richtlinie
-1999/42/EG des Europäischen Parlaments und des Rates vom 7. Juni 1999
-über ein Verfahren zur Anerkennung der Befähigungsnachweise für die unter die Liberalisierungs- und Übergangsrichtlinien fallenden Berufstätigkeiten in Ergänzung der allgemeinen Regelung zur Anerkennung der Befähigungsnachweise (ABl. L 201 vom 31.7.1999, S. 77, einschliesslich der
-Berichtigung 31999L0042R(01) in ABl. L 23 vom 25.1.2002, S. 48).
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-H. Filmindustrie
-25.
-
-Die Richtlinien 363L0607, 365L0264, 368L0369 und 370L0451 wurden
-ausser Kraft gesetzt durch die Richtlinie 1999/42/EG des Europäischen Parlaments und des Rates vom 7. Juni 1999 über ein Verfahren zur Anerkennung der Befähigungsnachweise für die unter die Liberalisierungs- und
-Übergangsrichtlinien fallenden Berufstätigkeiten in Ergänzung der allgemeinen Regelung zur Anerkennung der Befähigungsnachweise (ABl.
-L 201 vom 31.7.1999, S. 77, einschliesslich der Berichtigung
-31999L0042R(01) in ABl. L 23 vom 25.1.2002, S. 48).
-
-I. Andere Sektoren
-26.
-
-Die Richtlinien 367L0043, 368L0367, 368L0368, 375L0368 und 382L0489
-wurden ausser Kraft gesetzt durch die Richtlinie 1999/42/EG des Europäischen Parlaments und des Rates vom 7. Juni 1999 über ein Verfahren zur
-Anerkennung der Befähigungsnachweise für die unter die Liberalisierungsund Übergangsrichtlinien fallenden Berufstätigkeiten in Ergänzung der allgemeinen Regelung zur Anerkennung der Befähigungsnachweise (ABl.
-L 201 vom 31.7.1999, S. 77, einschliesslich der Berichtigung
-31999L0042R(01) in ABl. L 23 vom 25.1.2002, S. 48).
-
-J. Landwirtschaft
-27.
-
-Die Richtlinien 363L0261, 363L0262, 365L0001, 367L0530, 367L0531,
-367L0532, 367L0654, 368L0192, 368L0415 und 371L0018 wurden ausser
-Kraft gesetzt durch die Richtlinie 1999/42/EG des Europäischen Parlaments
-und des Rates vom 7. Juni 1999 über ein Verfahren zur Anerkennung der
-Befähigungsnachweise für die unter die Liberalisierungs- und Übergangsrichtlinien fallenden Berufstätigkeiten in Ergänzung der allgemeinen Regelung zur Anerkennung der Befähigungsnachweise (ABl. L 201 vom
-31.7.1999, S. 77, einschliesslich der Berichtigung 31999L0042R(01) in ABl.
-L 23 vom 25.1.2002, S. 48).
-
-K. Sonstiges
-28.
-
-385D0368: 85/368/EWG: Entscheidung des Rates vom 16. Juli 1985 über
-die Entsprechungen der beruflichen Befähigungsnachweise zwischen Mitgliedstaaten der Europäischen Gemeinschaften (ABl. L 199 vom 31.7.1985,
-S. 56).
-
-101
-
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
-
-Rechtsakte, die durch die Akte betreffend den Beitritt der Tschechischen
-Republik, der Republik Estland, der Republik Zypern, der Republik Lettland,
-der Republik Litauen, der Republik Ungarn, der Republik Malta, der Republik
-Polen, der Republik Slowenien und der Slowakischen Republik zur
-Europäischen Union (ABl. L 236 vom 23.9.2003) geändert werden und auf die
-Bezug genommen wird:
-A. Allgemeine Regelung
-1.
-
-392 L 0051: Richtlinie 92/51/EWG des Rates vom 18. Juni 1992 über eine
-zweite allgemeine Regelung zur Anerkennung beruflicher Befähigungsnachweise in Ergänzung zur Richtlinie 89/48/EWG (ABl. L 209 vom
-24.7.1992, S. 25).
-
-B. Rechtsberufe
-2.
-
-377 L 0249: Richtlinie 77/249/EWG des Rates vom 22. März 1977 zur
-Erleichterung der tatsächlichen Ausübung des freien Dienstleistungsverkehrs
-der Rechtsanwälte (ABl. L 78 vom 26.3.1977, S. 17).
-
-3.
-
-398 L 0005: Richtlinie 98/5/EG des Europäischen Parlaments und des Rates
-vom 16. Februar 1998 zur Erleichterung der ständigen Ausübung des
-Rechtsanwaltsberufs in einem anderen Mitgliedstaat als dem, in dem die
-Qualifikation erworben wurde (ABl. L 77 vom 14.3.1998, S. 36).
-
-C. Gesundheitsberufe
-Ärzte
-4.
-
-393 L 0016: Richtlinie 93/16/EWG des Rates vom 5. April 1993 zur Erleichterung der Freizügigkeit für Ärzte und zur gegenseitigen Anerkennung
-ihrer Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise
-(ABl. L 165 vom 7.7.1993, S. 1).
-
-Krankenschwestern und -pfleger
-5.
-
-377 L 0452: Richtlinie 77/452/EWG des Rates vom 27. Juni 1977 über die
-gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen
-Befähigungsnachweise der Krankenschwester und des Krankenpflegers, die
-für die allgemeine Pflege verantwortlich sind, und über Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des
-Rechts auf freien Dienstleistungsverkehr (ABl. L 176 vom 15.7.1977, S. 1).
-
-Zahnärzte
-6.
-
-378 L 0686: Richtlinie 78/686/EWG des Rates vom 25. Juli 1978 für die
-gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen
-Befähigungsnachweise des Zahnarztes und für Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts
-auf freien Dienstleistungsverkehr (ABl. L 233 vom 24.8.1978, S. 1).
-
-7.
-
-378 L 0687: Richtlinie 78/687/EWG des Rates vom 25. Juli 1978 zur Koordinierung der Rechts- und Verwaltungsvorschriften für die Tätigkeiten des
-Zahnarztes (ABl. L 233 vom 24.8.1978, S. 10).
-
-102
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-Tierärzte
-8.
-
-378 L 1026: Richtlinie 78/1026/EWG des Rates vom 18. Dezember 1978
-für die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und
-sonstigen Befähigungsnachweise des Tierarztes und für Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des
-Rechts auf freien Dienstleistungsverkehr (ABl. L 362 vom 23.12.1978, S. 1).
-
-Hebammen
-9.
-
-380 L 154: Richtlinie 80/154/EWG des Rates vom 21. Januar 1980 über die
-gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen
-Befähigungsnachweise für Hebammen und über Massnahmen zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und des Rechts
-auf freien Dienstleistungsverkehr (ABl. L 33 vom 11.2.1980, S. 1).
-
-Apotheker
-10.
-
-385 L 0433: Richtlinie 85/433/EWG des Rates vom 16. September 1985
-über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und
-sonstigen Befähigungsnachweise des Apothekers und über Massnahmen zur
-Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts für bestimmte pharmazeutische Tätigkeiten (ABl. L 253 vom 24.9.1985, S. 37).
-
-D. Architekten
-11.
-
-385 L 0384: Richtlinie 85/384/EWG des Rates vom 10. Juni 1985 für die
-gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen
-Befähigungsnachweise auf dem Gebiet der Architektur und für Massnahmen
-zur Erleichterung der tatsächlichen Ausübung des Niederlassungsrechts und
-des Rechts auf freien Dienstleistungsverkehr (ABl. L 223 vom 21.8.1985,
-S. 15).
-
-E. Handel und Verteilung von Giftstoffen
-12.
-
-374 L 0557: Richtlinie 74/557/EWG des Rates vom 4. Juni 1974 über die
-Verwirklichung der Niederlassungsfreiheit und des freien Dienstleistungsverkehrs für die selbstständigen Tätigkeiten und die Vermittlertätigkeiten
-des Handels mit und der Verteilung von Giftstoffen (ABl. L 307 vom
-18.11.1974, S. 5).
-
-103
-
-0.142.112.681
-
-Freundschaft. Niederlassung und Aufenthalt
-
-Erklärung der Schweiz zur Anerkennung der Diplome von Hebammen
-und Krankenschwestern/Krankenpflegern, die für die allgemeine
-Pflege verantwortlich sind
-Die Schweiz behält sich vor, die unter die Artikel 4b und 4c der Richtlinie
-77/452/EWG und die Artikel 5a und 5b der Richtlinie 80/154/EWG fallenden Diplome von Hebammen und Krankenschwestern/Krankenpflegern, die für die allgemeine Pflege verantwortlich sind, erst nach Prüfung ihrer Übereinstimmung mit den
-Richtlinien 77/453/EWG und 80/155/EWG anzuerkennen. Zu diesem Zweck kann
-die Schweiz die Ablegung einer Eignungsprüfung oder einen Anpassungslehrgang
-verlangen.
-
-Erklärung der Schweiz zu autonomen Massnahmen ab dem Zeitpunkt
-der Unterzeichnung
-Die Schweiz gewährt Staatsbürgern der neuen Mitgliedstaaten auf der Grundlage der
-schweizerischen Rechtsvorschriften vor Inkrafttreten der in dem Protokoll enthaltenen Übergangsregelungen vorläufigen Zugang zu ihrem Arbeitsmarkt. Zu diesem
-Zweck legt die Schweiz gemäss Artikel 10 Absatz 1 für kurzfristige und langfristige
-Arbeitserlaubnisse für die Staatsbürger der neuen Mitgliedstaaten Höchstzahlen fest,
-die ab dem Datum der Unterzeichnung des Protokolls gelten. Es handelt sich um 700
-langfristige Erlaubnisse und 2500 kurzfristige Erlaubnisse jährlich. Darüber hinaus
-werden jährlich 5000 Arbeitnehmer für Aufenthalte von weniger als vier Monaten
-zugelassen.
-
-Erklärung Polens zur Anerkennung der Diplome von
-Krankenschwestern / Krankenpflegern, die für die Allgemeine Pflege
-verantwortlich sind, und von Hebammen
-Polen nimmt die Erklärung der Schweiz zur Anerkennung der Diplome von Krankenschwestern/ Krankenpflegern, die für die allgemeine Pflege verantwortlich sind,
-und Hebammen zur Kenntnis, geht jedoch entschieden davon aus, dass die Schweiz
-Artikel 4 Buchstabe b der Richtlinie 77/452/EWG und Artikel 5 Buchstabe b der
-Richtlinie 80/154/EWG in der Fassung anwendet, die sie am Tag des Wirksamwerdens des Protokolls zum Abkommen zwischen der Europäischen Gemeinschaft und
-ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit im Anschluss an die Erweiterung der Europäischen
-Union haben.
-
-104
-
-Freizügigkeit. Abk. mit der EG
-
-0.142.112.681
-
-Abschnitt B:
-Rechtsakte, die die Vertragsparteien zur Kenntnis nehmen
-Die vertragsschliessenden Parteien nehmen folgende Rechtsakte zur Kenntnis:
-Allgemein
-29.
-
-374Y0820(01): Entschliessung des Rates vom 6. Juni 1974 über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise (ABl. C 98 vom 20.8.1974, S. 1).
-
-Allgemeine Regelung
-30.
-
-389L0048: Erklärung des Rates und der Kommission zur Richtlinie
-89/48/EWG des Rates vom 21. Dezember 1988 über eine allgemeine Regelung zur Anerkennung der Hochschuldiplome, die eine mindestens dreijährige Berufsausbildung abschliessen (ABl. L 19 vom 24.1.1989, S. 23).
-
-Ärzte
-31.
-
-375H0366: 75/366/EWG: Empfehlung des Rates vom 16. Juni 1975 betreffend die Staatsangehörigen des Grossherzogtums Luxemburg, die Inhaber
-eines in einem Drittland ausgestellten ärztlichen Diploms sind (ABl. L 167
-vom 30.6.1975, S. 20).
-
-32.
-
-375H0367: 75/367/EWG: Empfehlung des Rates vom 16. Juni 1975 zur
-klinischen Ausbildung des Arztes (ABl. L 167 vom 30.6.1975, S. 21).
-
-33.
-
-375Y0701(01): Erklärungen des Rates bei der Annahme der Texte über die
-Niederlassungsfreiheit und den freien Dienstleistungsverkehr für Ärzte in
-der Gemeinschaft (ABl. C 146 vom 1.7.1975, S. 1).
-
-34.
-
-386H0458: 86/458/EWG: Empfehlung des Rates vom 15. September 1986
-betreffend die Staatsangehörigen des Grossherzogtums Luxemburg, die Inhaber eines in einem Drittstaat ausgestellten Diploms als praktischer Arzt
-sind (ABl. L 267 vom 19.9.1986, S. 30).
-
-35.
-
-389H0601: 89/601/EWG: Empfehlung der Kommission vom 8. November
+389 X 0601: Empfehlung 89/601/EWG der Kommission vom 8. November
 1989 über die Ausbildung des Gesundheitspersonals in Krebsfragen (ABl.
 L 346 vom 27.11.1989, S. 1).
-
-Zahnärzte
-36.
-
-378Y0824(01): Erklärung zur Richtlinie zur Koordinierung der Rechts- und
-Verwaltungsvorschriften für die Tätigkeit des Zahnarztes (ABl. C 202 vom
-24.8.1978, S. 1).
-
-Tierärzte
-37.
-
-378H1029: 78/1029/EWG: Empfehlung des Rates vom 18. Dezember 1978
-betreffend die Staatsangehörigen des Grossherzogtums Luxemburg, die Inhaber eines in einem Drittstaat ausgestellten tierärztlichen Diploms sind
-(ABl. L 362 vom 23.12.1978, S. 12).
-
-105
-
-0.142.112.681
-38.
-
-Freundschaft. Niederlassung und Aufenthalt
-
-378Y1223(01): Erklärungen zur Richtlinie über die gegenseitige Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise
-des Tierarztes und über Massnahmen zur Erleichterung der tatsächlichen
-Ausübung des Niederlassungsrechts und des Rechts auf freien Dienstleistungsverkehr (ABl. C 308 vom 23.12.1978, S. 1).
-
-Apotheker
-39.
-
-385H0435: 85/435/EWG: Empfehlung des Rates vom 16. September 1985
-betreffend die Staatsangehörigen des Grossherzogtums Luxemburg, die Inhaber eines in einem Drittstaat ausgestellten Apothekerdiploms sind (ABl. L
-253 vom 24.9.1985, S. 45).
-
-Architektur
-40.
-
-385H0386: 85/386/EWG: Empfehlung des Rates vom 10. Juni 1985 betreffend die Inhaber eines in einem Drittland erteilten Diploms auf dem Gebiet
-der Architektur (ABl. L 223 vom 21.8.1985, S. 28).
-
-Protokoll über Zweitwohnungen in Dänemark
-Die Vertragsparteien kommen überein, das Protokoll Nr. 1 des Vertrags zur Gründung der Europäischen Gemeinschaft betreffend den Erwerb von Immobilien in
-Dänemark auch auf dieses Abkommen betreffend den Erwerb von Zweitwohnungen
-in Dänemark durch schweizerische Staatsangehörige anzuwenden.
-
-Protokoll über die Ålandinseln
-Die Vertragsparteien kommen überein, das Protokoll Nr. 2 der Akte über den Beitritt
-Finnlands zur Europäischen Union über die Ålandinseln auch auf dieses Abkommen
-anzuwenden.
-
-106
 
 Freizügigkeit. Abk. mit der EG
 
@@ -5778,7 +5397,7 @@ Erklärung zur Teilnahme der Schweiz an den Ausschüssen.
 Geschehen zu Luxemburg am einundzwanzigsten Juni neunzehnhundertneunundneunzig.
 (Es folgen die Unterschriften)
 
-107
+99
 
 0.142.112.681
 
@@ -5816,7 +5435,7 @@ siebten Jahr der Anwendung des Abkommens ihren Standpunkt zu dessen Verlängerun
 
 90
 
-108
+100
 
 SR 0.632.401.2
 
@@ -5865,7 +5484,7 @@ Beratende Ausschüsse über Flugstrecken und die Anwendung der Wettbewerbsregeln
 
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
 
-109
+101
 
 0.142.112.681
 
@@ -5876,6 +5495,6 @@ EWR-Abkommen91 konsultieren.
 
 91
 
-110
+102
 
 BBl 1992 IV 668
