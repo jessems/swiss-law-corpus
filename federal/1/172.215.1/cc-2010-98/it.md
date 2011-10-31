@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/98"
 title: "Ordinanza del 17 febbraio 2010 sull'organizzazione del Dipartimento federale delle finanze (Org-DFF)"
 short: "Org-DFF"
 lang: "it"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20110901-it-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/98/20111101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-98-20111101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ delle finanze
 172.215.1
 
 (Org-DFF)
-del 17 febbraio 2010 (Stato 1° settembre 2011)
+del 17 febbraio 2010 (Stato 1° novembre 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge federale
@@ -966,17 +966,20 @@ applica le prescrizioni commerciali della legislazione sull’alcol;
 
 d.
 
-acquista, immagazzina e vende alcol ad alta gradazione;
+acquista, immagazzina e vende alcol ad alta gradazione.
 
 e.
 
-gestisce un laboratorio accreditato.
+...29
 
 Art. 22
 
 Disposizioni particolari
 
 1 La RFA adempie i seguenti compiti particolari:
+
+28
+29
 
 a.
 
@@ -986,13 +989,9 @@ b.
 
 versa ai Cantoni la decima dell’alcol per scopi in ambito di prevenzione.
 
-2 Per il commercio dell’alcol ad alta gradazione gestisce il centro di profitto «Alco-
-
-suisse».
-
-28
-
 RS 172.010.58
+Abrogata dal n. II 1 dell’O del 31 ago. 2011, con effetto dal 1° nov. 2011
+(RU 2011 4325).
 
 13
 
@@ -1000,18 +999,22 @@ RS 172.010.58
 
 Cancelleria federale e Dipartimenti federali
 
+2 Per il commercio dell’alcol ad alta gradazione gestisce il centro di profitto «Alco-
+
+suisse».
+
 Sezione 2: Autorità federale di vigilanza sui mercati finanziari
 Art. 23
 1 La FINMA è l’autorità che vigila sui mercati finanziari.
 2 Il suo ruolo, i suoi compiti, le sue competenze e la sua organizzazione sono disci-
 
-plinati nella LFINMA29.
+plinati nella LFINMA30.
 
 Sezione 3: Cassa pensioni della Confederazione PUBLICA
 Art. 24
 1 La Cassa pensioni della Confederazione PUBLICA attua la previdenza professio-
 
-nale per i datori di lavoro di cui all’articolo 4 della legge del 20 dicembre 200630 su
+nale per i datori di lavoro di cui all’articolo 4 della legge del 20 dicembre 200631 su
 PUBLICA.
 2 Il suo ruolo, i suoi compiti, le sue competenze e la sua organizzazione sono disci-
 
@@ -1045,9 +1048,8 @@ Pareri all’attenzione del Consiglio federale
 
 Nell’ambito della procedura di corapporto il CDF può formulare autonomamente
 pareri all’attenzione del Consiglio federale.
-
-29
 30
+31
 
 14
 
@@ -1068,7 +1070,7 @@ Art. 28
 
 Diritto previgente: abrogazione
 
-Ordinanza dell’11 dicembre 200031 sull’organizzazione del Dipartimento federale
+Ordinanza dell’11 dicembre 200032 sull’organizzazione del Dipartimento federale
 delle finanze è abrogata.
 Art. 29
 
@@ -1081,7 +1083,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2010.
 
-31
+32
 
 [RU 2001 267, 2003 1801 art. 19 2122 3687 all. n. II 1, 2007 1409, 2008 2181 n. II 1
 5363 all. n. 2]
@@ -1097,9 +1099,9 @@ Allegato
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…32
+…33
 
-32
+33
 
 16
 
