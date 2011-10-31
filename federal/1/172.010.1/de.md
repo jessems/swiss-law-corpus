@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998 (RVOV)"
 short: "RVOV"
 lang: "de"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110901-de-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20111101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20111101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verwaltungsorganisationsverordnung
 172.010.1
 
 (RVOV)
-vom 25. November 1998 (Stand am 1. September 2011)
+vom 25. November 1998 (Stand am 1. November 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 24, 43, 47 und 57g Absatz 1 des Regierungs- und
@@ -1824,10 +1824,11 @@ menten zuzustellen.52
 
 3. Abschnitt:53 …
 Art. 32
+Aufgehoben
 
 4. Abschnitt:54 …
 Art. 33
-
+Aufgehoben
 48
 49
 50
@@ -1940,8 +1941,9 @@ Wirkt sich die Zuordnung einer Verwaltungseinheit nach Anhang 1 zur dezentralen 
 diese Wirkung erst mit der Änderung der massgebenden Organisationsbestimmungen im
 Spezialgesetz.
 Bereinigt gemäss Ziff. I der V vom 27. Okt. 2010 (AS 2010 5047), Art. 15 der V vom
-20. April 2011 (AS 2011 1631) und Ziff. II der V vom 17. Aug. 2011, in Kraft seit
-1. Sept. 2011 (AS 2011 3787).
+20. April 2011 (AS 2011 1631), Ziff. II der V vom 17. Aug. 2011 (AS 2011 3787) und
+Anhang Ziff. 1 der Organisationsverordnung SUST vom 23. März 2011, in Kraft seit
+1. Nov. 2011 (AS 2011 4589).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
@@ -2543,17 +2545,7 @@ Regierungs- und Verwaltungsorganisationsverordnung
 Verwaltungseinheiten der dezentralen Bundesverwaltung:
 2.1 Organisatorisch verselbstständigte Verwaltungseinheiten
 ohne Rechtspersönlichkeit:
-2.1.1 Büro für Flugunfalluntersuchungen (BFU) und
-Unfalluntersuchungsstelle Bahnen und Schiffe (UUS)
-Bureau d’enquête sur les accidents d’aviation (BEAA) et
-Service d’enquête sur les accidents des transports publics
-(SEA)
-Ufficio d’inchiesta sugli infortuni aeronautici (UIIA) e
-Servizio d’inchiesta sugli infortuni dei trasporti pubblici
-(SII)
-Uffizi d’inquisiziun per accidents d’aviatica (UIIA) e
-Servetsch d’inquisiziun per accidents en il traffic public
-(SEA)
+Keine
 2.2 Rechtlich verselbstständigte Körperschaften, Anstalten und
 Stiftungen:
 2.2.1 Eidgenössisches Nuklearsicherheitsinspektorat (ENSI)
@@ -2616,7 +2608,6 @@ Eidgenössische Fachkommission für biologische Sicherheit
 Eidgenössische Ethikkommission für die Biotechnologie im Ausserhumanbereich
 Eidgenössische Natur- und Heimatschutzkommission
 Eidgenössische Kommission für nukleare Sicherheit
-Fachkommission für Umwelttoxikologie
 
 61
 
@@ -2625,7 +2616,7 @@ Fachkommission für Umwelttoxikologie
 Eingefügt durch die V vom 27. Nov. 2009 (AS 2009 6137). Fassung gemäss Ziff. II
 Abs. 1 der V vom 30. Juni 2010 (AS 2010 3175). Siehe auch die UeB dieser Änd. hievor.
 Bereinigt gemäss Ziff. I der V vom 20. Okt. 2010 (AS 2010 4961), vom 20. April 2011
-(AS 2011 1941) und vom 10. Juni 2011, in Kraft seit 1. Aug. 2011 (AS 2011 3319).
+(AS 2011 1941), vom 10. Juni 2011 (AS 2011 3319) und Anhang Ziff. 1 der Organisationsverordnung SUST vom 23. März 2011, in Kraft seit 1. Nov. 2011 (AS 2011 4589).
 
 Regierungs- und Verwaltungsorganisationsverordnung
 
@@ -2636,8 +2627,10 @@ Departement
 
 Ausserparlamentarische Kommission
 
+Fachkommission für Umwelttoxikologie
 Kommission Nukleare Entsorgung
 Kommission für Anschlussbedingungen für erneuerbare Energien
+Schweizerische Unfalluntersuchungsstelle
 VBS
 VBS
 
