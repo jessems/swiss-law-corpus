@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "221.100"
 title: "Gesetz über die Einführung der Schweizerischen Zivilprozessordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/18371/de"
+version: "2011-11-01"
+source: "https://www.lexfind.ch/tolv/18372/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4295"
 format: "pdf"
 ---
@@ -31,11 +31,9 @@ A. Allgemeine Bestimmungen
 Zweck und Geltungsbereich
 
 Dieses Gesetz regelt die sachliche und funktionelle Zuständigkeit
-der Gerichtsinstanzen für Verfahren nach der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember
-2008.
+der Gerichtsinstanzen für Verfahren nach der Schweizerischen Zivilprozessordnung (Zivilprozessordnung, ZPO) vom 19. Dezember 2008.
 2
-Es enthält weitere Ausführungsbestimmungen zur ZPO, zu deren
-Erlass die Kantone zuständig sind.
+Es enthält weitere Ausführungsbestimmungen zur ZPO, zu deren Erlass die Kantone zuständig sind.
 1
 
 § 2.
@@ -55,6 +53,9 @@ Vorsorgliche Massnahmen
 
 Zuständig zum Erlass vorsorglicher Massnahmen vor Rechtshängigkeit der Hauptsache und bis zur Einreichung der Klage sind die Gerichtspräsidentinnen, Gerichtspräsidenten, Statthalterinnen oder
 Statthalter des in der Hauptsache zuständigen Gerichts.
+2
+Im Übrigen werden vorsorgliche Massnahmen von dem mit der Verfahrensleitung betrauten Gerichtsmitglied erlassen, abgeändert oder
+aufgehoben.
 1
 
 1)
@@ -68,14 +69,9 @@ SG 111.100.
 1
 
 221.100
+§ 4.
 
 Zivilprozess
-
-Im Übrigen werden vorsorgliche Massnahmen von dem mit der Verfahrensleitung betrauten Gerichtsmitglied erlassen, abgeändert oder
-aufgehoben.
-2
-
-§ 4.
 
 Prozessleitende Verfügungen
 
@@ -122,15 +118,7 @@ Gerichts, wenn der Ausstand einer als Mitglied eines Einzelgerichts handelnden G
 die im jeweiligen Verfahren bestellte Kammer ohne die abgelehnte Gerichtsperson, wenn das Ausstandsbegehren erst
 nach erfolgter Bestellung der zum Entscheid berufenen Kammer erfolgt ist;
 4.
-ein anderes Mitglied der Schlichtungsbehörde, wenn der
-Ausstand eines Mitglieds der Schlichtungsbehörde verlangt
-wird.
-
-2
-
-221.100
-
-EG ZPO
+ein anderes Mitglied der Schlichtungsbehörde, wenn der Ausstand eines Mitglieds der Schlichtungsbehörde verlangt wird.
 
 B. Besondere Bestimmungen
 § 8.
@@ -138,11 +126,18 @@ B. Besondere Bestimmungen
 Schlichtungsbehörden
 
 Es bestehen die Schlichtungsbehörden des Zivilgerichts, des Appellationsgerichts, des Sozialversicherungsgerichts und als paritätische
-Schlichtungsbehörden (Art. 200, 201 ZPO) die Staatliche Schlichtungsstelle für Mietstreitigkeiten sowie die Kantonale Schlichtungsstelle für Diskriminierungsfragen; für diese gelten die Vorschriften
-des Einführungsgesetzes zum Bundesgesetz über die Gleichstellung
-von Frau und Mann (EG GlG) sowie des Gesetzes über die Staatliche
+Schlichtungsbehörden (Art. 200, 201 ZPO) die Staatliche Schlichtungsstelle für Mietstreitigkeiten sowie die Kantonale Schlichtungsstelle für Diskriminierungsfragen; für diese gelten die Vorschriften des
+Einführungsgesetzes zum Bundesgesetz über die Gleichstellung von
+Frau und Mann (EG GlG) sowie des Gesetzes über die Staatliche
 Schlichtungsstelle für Mietstreitigkeiten (Schlichtungsstellengesetz).
+1
+
 2
+
+221.100
+
+EG ZPO
+
 Als Schlichtungsbehörde des Zivilgerichts, des Appellationsgerichts
 und des Sozialversicherungsgerichts amten die Gerichtspräsidentinnen und Gerichtspräsidenten, die Statthalterinnen und Statthalter sowie die dafür gewählten Gerichtsschreiberinnen und Gerichtsschreiber des jeweiligen Gerichts.
 3
@@ -155,7 +150,7 @@ die Reglemente des Zivil- und des Sozialversicherungsgerichts bedürfen der Gene
 Diese Reglemente sehen insbesondere vor, dass die Parteien auf die
 Möglichkeit der Mediation durch darin ausgebildete Fachpersonen
 hingewiesen werden.
-1
+2
 
 § 8a.
 In familienrechtlichen Angelegenheiten vermögensrechtlicher und
@@ -182,6 +177,21 @@ a)
 im vereinfachten Verfahren (Art. 243 Abs. 1 ZPO)
 bei einem Streitwert unter 10'000 Franken sowie in
 den Fällen von Art. 243 Abs. 2 Bst. b bis d ZPO unabhängig vom Streitwert;
+b)
+für Rechtsschutz in klaren Fällen (Art. 257 ZPO) bis
+einem Streitwert unter 10'000 Franken und unabhängig vom Streitwert in miet- und pachtrechtlichen
+Ausweisungsverfahren;
+c)
+für alle übrigen summarischen Verfahren unabhängig
+vom Streitwert.
+2.
+das Dreiergericht:
+a)
+im vereinfachten Verfahren bei einem Streitwert ab
+10'000 Franken bis zu einem Streitwert von 30'000
+Franken (Art. 243 Abs. 1 ZPO) sowie in den Fällen
+von Art. 243 Abs. 2 Bst. a und e ZPO unabhängig
+vom Streitwert, soweit nicht das Arbeitsgericht zuständig ist;
 1
 
 3
@@ -192,20 +202,6 @@ Zivilprozess
 
 b)
 
-für Rechtsschutz in klaren Fällen (Art. 257 ZPO) bis
-einem Streitwert unter 10'000 Franken und unabhängig vom Streitwert in miet- und pachtrechtlichen
-Ausweisungsverfahren;
-c)
-für alle übrigen summarischen Verfahren unabhängig vom Streitwert.
-2.
-das Dreiergericht:
-a)
-im vereinfachten Verfahren bei einem Streitwert ab
-10'000 Franken bis zu einem Streitwert von 30'000
-Franken (Art. 243 Abs. 1 ZPO) sowie in den Fällen
-von Art. 243 Abs. 2 Bst. a und e ZPO unabhängig
-vom Streitwert, soweit nicht das Arbeitsgericht zuständig ist;
-b)
 im ordentlichen Verfahren bei einem Streitwert von
 über 30'000 Franken und unter 100'000 Franken sowie den nicht vermögensrechtlichen Streitigkeiten;
 c)
@@ -222,8 +218,8 @@ für sämtliche Streitigkeiten aus dem Arbeitsverhältnis bis zu einem Streitwer
 3
 Für die besonderen eherechtlichen Verfahren (Art. 271ff. ZPO), die
 Kinderbelange in familienrechtlichen Angelegenheiten (Art. 295ff.
-ZPO) sowie die Verfahren bei eingetragener Partnerschaft (Art.
-305ff. ZPO) sind zuständig:
+ZPO) sowie die Verfahren bei eingetragener Partnerschaft (Art. 305ff.
+ZPO) sind zuständig:
 1.
 die Einzelrichterin oder der Einzelrichter:
 a)
@@ -250,19 +246,7 @@ Appellationsgericht
 
 Das Appellationsgericht entscheidet als Rechtsmittelinstanz über
 Berufungen (Art. 308 ff. ZPO) und Beschwerden (Art. 319 ff. ZPO).
-1
-
-4)
-
-4
-
-Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
--ziffern.
-
-221.100
-
-EG ZPO
-
+2
 Sofern in der ersten Instanz eine Kammer des Zivilgerichts geurteilt
 hat, so entscheidet die Kammer, in allen übrigen Fällen ein Ausschuss
 des Appellationsgerichts.
@@ -275,7 +259,18 @@ Streitigkeiten vor Schiedsgerichten (Art. 390, 396 ZPO);
 die Entgegennahme des Schiedsspruchs zur Hinterlegung
 und die Bescheinigung der Vollstreckbarkeit (Art. 356 Abs. 1
 ZPO).
-2
+1
+
+4)
+
+4
+
+Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
+-ziffern.
+
+221.100
+
+EG ZPO
 
 § 11.
 
@@ -290,9 +285,8 @@ Verfahren gemäss Art. 5 ZPO;
 2.
 direkte Klagen beim oberen Gericht gemäss Art. 8 ZPO.
 3
-Für die Zusammensetzung des jeweiligen Gerichts gilt § 9 Abs. 2
-dieses Gesetzes sinngemäss; Entscheide nach Art. 356 Abs. 2 ZPO
-trifft die Einzelrichterin oder der Einzelrichter.
+Für die Zusammensetzung des jeweiligen Gerichts gilt § 9 Abs. 2 dieses Gesetzes sinngemäss; Entscheide nach Art. 356 Abs. 2 ZPO trifft
+die Einzelrichterin oder der Einzelrichter.
 1
 
 § 12.
@@ -314,12 +308,8 @@ Schäden, die beim Abtransport oder bei der Einlagerung entstanden
 sind.
 1
 
-5
-
-221.100
 § 15.
-
-Zivilprozess
+1
 
 Änderung und Aufhebung bisherigen Rechts
 
@@ -331,7 +321,22 @@ von Frau und Mann (EG GIG) vom 26. Juni 1996: 6)
 Gesetz betreffend Wahl und Organisation der Gerichte sowie
 der Arbeitsverhältnisse des Gerichtspersonals und der Staatsanwaltschaft (Gerichtsorganisationsgesetz, GOG) vom 27.
 Juni 1895: 7)
+
+Die Änderungen werden hier nicht abgedruckt.
+SG 140.100.
+7)
+SG 154.100.
+5)
+6)
+
+5
+
+221.100
+
+Zivilprozess
+
 3.
+
 Gesetz über das Sozialversicherungsgericht des Kantons Basel-Stadt und über das Schiedsgericht in Sozialversicherungssachen (Sozialversicherungsgerichtsgesetz, SVGG) vom 9.
 Mai 2001: 8)
 4.
@@ -355,18 +360,12 @@ Gesetz über Enteignung und Impropriation (Enteignungsgesetz) vom 26. Juni 1974:
 2
 Der nachfolgende Erlass wird aufgehoben:
 Die Zivilprozessordnung vom 8. Februar 1875.
-1
 
 Übergangs- und Schlussbestimmung
 Dieses Gesetz ist zu publizieren. Es unterliegt dem Referendum und
 wird nach Eintritt der Rechtskraft gleichzeitig mit der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 wirksam. 17)
 
-Die Änderungen werden hier nicht abgedruckt.
-SG 140.100.
-SG 154.100.
-8)
 SG 154.200.
-9)
 SG 154.800.
 10)
 SG 170.100.
@@ -384,8 +383,7 @@ SG 730.100.
 SG 740.100.
 17)
 Wirksam seit 1. 1. 2011.
-5)
-6)
-7)
+8)
+9)
 
 6
