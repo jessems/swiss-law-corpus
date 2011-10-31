@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/320"
 title: "Ordonnance du 28 juin 2000 sur les déclarations et les enquêtes en cas d'accident ou d'incident grave survenant lors de l'exploitation des transports publics (Ordonnance sur les enquêtes en cas d'accident des transports publics, OEATP)"
 short: "OEATP"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/320/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-320-20070101-fr-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/320/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-320-20111101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,11 +19,13 @@ des transports publics
 
 (Ordonnance sur les enquêtes en cas d’accident des transports publics,
 OEATP)
-du 28 juin 2000 (Etat le 5 décembre 2006)
+du 28 juin 2000 (Etat le 1er novembre 2011)
 
 Le Conseil fédéral suisse,
-vu les art. 15, 95 et 97 de la loi fédérale du 20 décembre 1957 sur les chemins de fer
-(LCdF)1,
+vu les art. 15a, al. 1, 15b, al. 6, 15c et 95 de la loi fédérale du 20 décembre 1957
+sur les chemins de fer (LCdF)1,
+vu l’art. 12, al. 1, de la loi fédérale du 5 octobre 1990 sur les voies de raccordement
+ferroviaires2,3
 arrête:
 
 Chapitre 1
@@ -61,12 +63,30 @@ voies de raccordement.
 
 2 La déclaration et la détermination des circonstances des accidents du travail au
 
-sens de la loi du 20 mars 1981 sur l’assurance-accidents2 sont réservées.
+sens de la loi du 20 mars 1981 sur l’assurance-accidents4 sont réservées.
 Art. 2
 
 Définitions
 
 Au sens de la présente ordonnance, on entend par:
+
+RO 2000 2103
+1
+RS 742.101
+2
+RS 742.141.5
+3
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4575).
+4
+RS 832.20
+
+1
+
+742.161
+
+Chemins de fer
+
 a.
 
 blessure mortelle: une lésion corporelle entraînant la mort du blessé dans les
@@ -76,18 +96,6 @@ b.
 
 blessure grave: une lésion corporelle dont souffre une personne et dont le
 traitement nécessite un séjour hospitalier de plus de 24 heures;
-
-RO 2000 2103
-1
-RS 742.101
-2
-RS 832.20
-
-1
-
-742.161
-
-Chemins de fer
 
 c.
 
@@ -103,7 +111,7 @@ e.
 
 accident: un événement qui entraîne une blessure mortelle ou une blessure
 grave, des dégâts matériels considérables ou un accident majeur au sens de
-l’ordonnance du 27 février 1991 sur les accidents majeurs3;
+l’ordonnance du 27 février 1991 sur les accidents majeurs5;
 
 f.
 
@@ -124,50 +132,33 @@ Chapitre 2
 
 Organisation
 
-Art. 3
+Art. 36
 
-Service d’enquête en cas d’accidents
+Service compétent
 
-1 Le Service d’enquête en cas d’accidents (service d’enquête) est dirigé par un chef à
-
-plein temps. Il comprend encore des enquêteurs, qui travaillent à plein temps ou à
-titre auxiliaire.
-2 Le Département fédéral de l’environnement, des transports, de l’énergie et de la
-
-communication (département) nomme:
-a.
-
-le chef du service d’enquête;
-
-b.
-
-les enquêteurs occupés à plein temps.
-
-3 Le chef du service d’enquête nomme:
-
-a.
-
-les enquêteurs engagés à titre auxiliaire;
-
-b.
-
-les experts disponibles en cas de besoin.
-
-4 Sur le plan administratif, le service d’enquête est rattaché au Secrétariat général du
-département.
-
+Les enquêtes sur les événements mentionnés à l’art. 1 relèvent de la compétence du
+Service d’enquête suisse sur les accidents (SESA) au sens de l’ordonnance du
+23 mars 2011 sur l’organisation du Service d’enquête suisse sur les accidents7.
 Art. 4
 
 Coopération internationale
 
-Le service d’enquête suit l’évolution internationale en matière d’enquêtes sur les
-accidents et y participe dans les limites de ses moyens.
+Le SESA8 suit l’évolution internationale en matière d’enquêtes sur les accidents et y
+participe dans les limites de ses moyens.
 
-3
+5
+6
+7
+8
 
 2
 
 RS 814.012
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4575).
+RS 172.217.3
+Nouvelle expression selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le
+1er nov. 2011 (RO 2011 4575). Il a été tenu compte de cette modification dans tout le présent texte
 
 Enquêtes en cas d'accidents des transports publics
 
@@ -177,9 +168,9 @@ Art. 5
 
 Organe d’alerte
 
-1 Le service d’enquête et l’Office fédéral des transports (office) gèrent un organe
+1 Le SESA et l’Office fédéral des transports (OFT) 9 gèrent un organe d’alerte com-
 
-d’alerte commun auquel doivent être déclarés les événements visés à l’art. 7.
+mun auquel doivent être déclarés les événements visés à l’art. 7.
 2 Il doit être possible de joindre cet organe à tout moment.
 
 Chapitre 3
@@ -229,28 +220,37 @@ Art. 8
 
 Transmission de la déclaration
 
-1 L’organe d’alerte transmet dans les plus brefs délais au service d’enquête et à
+1 L’organe d’alerte transmet dans les plus brefs délais au SESA les événements qui
 
-l’office les événements qui lui sont déclarés immédiatement.
-2 S’il a des raisons de soupçonner une infraction à une loi administrative, le service
+lui sont déclarés immédiatement. 10
+2 S’il a des raisons de soupçonner une infraction à une loi administrative, le SESA
 
-d’enquête avise les autorités de poursuite pénale compétentes.
+avise les autorités de poursuite pénale compétentes.
+
+9
+
+10
+
+Nouvelle expression selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le
+1er nov. 2011 (RO 2011 4575). Il a été tenu compte de cette modification dans tout le présent texte
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4575).
+
+3
+
+742.161
 Art. 9
 
-Déclaration écrite à l’office
+Chemins de fer
 
-1 Toutes les entreprises déclarent par écrit à l’office:
+Déclaration à l’OFT11
+
+1 Toutes les entreprises déclarent à l’OFT: 12
 
 a.
 
 les accidents, les incidents graves, les événements entraînant des blessures
 légères, les perturbations importantes et les événements impliquant une marchandise dangereuse;
-
-3
-
-742.161
-
-Chemins de fer
 
 b.
 
@@ -267,9 +267,9 @@ d.
 
 les événements qui pourraient être imputés à des actes de sabotage.
 
-2 Indépendamment de l’al. 1, les événements suivants doivent être déclarés par écrit
+2 Indépendamment de l’al. 1, les événements suivants doivent être déclarés à l’OFT:
+13
 
-à l’office:
 a.
 
 par les entreprises de chemin de fer:
@@ -296,18 +296,36 @@ ou des obstacles,
 l’arrivée ou au départ, ainsi que les pannes des freins et des dispositifs
 de serrage.
 
-3 L’événement doit être déclaré par écrit dans les 30 jours conformément aux pres-
+3 L’événement doit être déclaré dans les 30 jours conformément aux prescriptions de
 
-criptions de l’office.
+l’OFT. 14
+
+11
+12
+13
+14
+
+4
+
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4575 4573).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4575).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4575).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4575).
+
+Enquêtes en cas d'accidents des transports publics
+
 Art. 10
+
+742.161
 
 Déclarations semestrielles
 
 Tous les six mois seulement, les événements suivants sont déclarés conformément
-aux prescriptions de l’office:
-
-4
-
+aux prescriptions de l’OFT:
 a.
 
 par toutes les entreprises: les suicides et les tentatives de suicide manifestes,
@@ -318,46 +336,40 @@ b.
 par les entreprises de chemin de fer: les déraillements et les collisions qui se
 sont produits dans le service des manœuvres.
 
-Enquêtes en cas d'accidents des transports publics
-
 Art. 11
-
-742.161
 
 Déclaration d’accidents majeurs
 
 Les déclarations prévues par la présente ordonnance ne dispensent pas de l’obligation d’annoncer et de faire rapport prévue à l’art. 11 de l’ordonnance du 27 février
-1991 sur les accidents majeurs4.
+1991 sur les accidents majeurs15.
 Art. 12
 
 Communication d’événements aux services d’enquête étrangers
 
 1 Lorsqu’une entreprise étrangère est impliquée dans un accident ou un incident
 
-grave survenu sur le territoire suisse, le service d’enquête en avise l’autorité de surveillance compétente du pays concerné.
+grave survenu sur le territoire suisse, le SESA en avise l’autorité de surveillance
+compétente du pays concerné.
 2 La communication ne doit pas comporter de données sensibles au sens de l’art. 3
 
-de la loi fédérale du 19 juin 1992 sur la protection des données5.
+de la loi fédérale du 19 juin 1992 sur la protection des données16.
 
 Chapitre 4
 Section 1
 
-Tâches du service d’enquête et procédure
+Tâches du SESA et procédure
 Compétence, objet et but
 
 Art. 13
 
 Compétence
 
-1 Le service d’enquête examine les événements qui doivent être déclarés en vertu de
-
-l’art. 7.
+1 Le SESA examine les événements qui doivent être déclarés en vertu de l’art. 7.
 2 A la demande d’autres autorités ou de personnes concernées, il peut aussi examiner
 
 d’autres événements qui doivent être déclarés en vertu des art. 9 et 10, let. b.
-3 L’appréciation des résultats de l’enquête sur le plan du droit pénal et civil est de la
+3 ... 17
 
-compétence des tribunaux ordinaires.
 Art. 14
 
 Objet et but de l’enquête
@@ -365,6 +377,20 @@ Objet et but de l’enquête
 L’enquête consiste à établir de manière indépendante les causes et les circonstances
 techniques et d’exploitation qui sont à l’origine de l’événement. Elle a pour but de
 prévenir de futurs accidents et incidents graves.
+
+15
+16
+17
+
+RS 814.012
+RS 235.1
+Abrogé par le ch. I de l’O du 23 mars 2011, avec effet au 1er nov. 2011 (RO 2011 4575).
+
+5
+
+742.161
+
+Chemins de fer
 
 Section 2
 
@@ -374,44 +400,29 @@ Art. 15
 
 Ouverture de l’enquête
 
-1 Le service d’enquête décide s’il y a lieu d’enquêter sur un accident.
+1 Le SESA décide s’il y a lieu d’enquêter sur un accident.
 2 Il désigne la personne chargée de l’enquête et décide s’il y a lieu de faire appel à
 
 des experts.
-
-4
-5
-
-RS 814.012
-RS 235.1
-
-5
-
-742.161
 Art. 16
-
-Chemins de fer
 
 Tâches du gestionnaire de l’infrastructure
 
 1 Le gestionnaire de l’infrastructure concerné doit organiser, si nécessaire et selon
 
-ses possibilités, le transport des membres du service d’enquête et des experts, de la
-gare accessible la plus proche au lieu de l’accident.
-2 Il doit mettre gratuitement à la disposition du service d’enquête les moyens techni-
+ses possibilités, le transport des membres du SESA et des experts, de la gare accessible la plus proche au lieu de l’accident.
+2 Il doit mettre gratuitement à la disposition du SESA les moyens techniques et le
+personnel immédiatement nécessaires à l’enquête.
 
-ques et le personnel immédiatement nécessaires à l’enquête.
 Art 17
 
 Coordination avec les autorités de poursuite pénale
 
-1 Les autorités de poursuite pénale et le service d’enquête coordonnent leurs activi-
-
-tés.
+1 Les autorités de poursuite pénale et le SESA coordonnent leurs activités.
 2 Si
 
 aucune autorité de poursuite pénale ne participe à l’enquête, les décisions
-incombent au service d’enquête.
+incombent au SESA.
 Art 18
 
 Mesures conservatoires et obligation de surveiller
@@ -425,50 +436,51 @@ le cas échéant, les autorités locales veillent à ce que rien ne soit modifi�
 de l’accident.
 3 Les morts ne peuvent être déplacés qu’avec l’autorisation de l’autorité de poursuite
 
-pénale compétente. Celle-ci demande au préalable l’accord du service d’enquête.
-Cet accord n’est pas nécessaire en cas de suicide manifeste.
+pénale compétente. Celle-ci demande au préalable l’accord du SESA. Cet accord
+n’est pas nécessaire en cas de suicide manifeste.
 4 Les modifications effectuées sur les lieux de l’accident doivent être attestées par
 
 écrit.
 5 Les responsables des entreprises concernées doivent immédiatement mettre en
 
-sûreté les données et consigner les entretiens et l’état des dispositifs de protection à
-l’intention des organes chargés de l’enquête, lorsque cela pourrait permettre
-d’éclaircir les causes et les circonstances de l’événement.
+sûreté les données et les images et consigner les entretiens et l’état des dispositifs de
+protection à l’intention des organes chargés de l’enquête, lorsque cela pourrait
+permettre d’éclaircir les causes et les circonstances de l’événement. 18
+
+18
+
+6
+
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4575).
+
+Enquêtes en cas d'accidents des transports publics
+
+742.161
+
 6 L’autorité de poursuite pénale compétente décide des mesures conservatoires et
 
 des mesures de surveillance à prendre, ainsi que de la levée de toutes les mesures de
 restriction appliquées au lieu de l’accident. Elle demande au préalable l’accord du
-service d’enquête.6
+SESA.19
 Art. 19
 
 Mesures provisionnelles
 
 Les autorités de poursuite pénale et les responsables de l’entreprise concernée relèvent les noms et adresses des personnes susceptibles de fournir des renseignements
 utiles sur le déroulement de l’événement.
-
-6
-
-6
-
-RO 2000 2845
-
-Enquêtes en cas d'accidents des transports publics
-
 Art. 20
-
-742.161
 
 Accès au lieu de l’accident
 
 1 L’autorité de poursuite pénale compétente désigne les personnes ayant accès au
 
-lieu de l’accident. Elle demande au préalable l’accord du service d’enquête.
+lieu de l’accident. Elle demande au préalable l’accord du SESA.
 2 Les équipes chargées de la sécurité et des secours ainsi que les autorités de pour-
 
 suite pénale de la Confédération, des cantons et des communes ont libre accès au
 lieu de l’accident.
-3 L’accès doit être accordé aux représentants de l’office, aux personnes accréditées
+3 L’accès doit être accordé aux représentants de l’OFT, aux personnes accréditées
 
 d’un Etat étranger, ainsi qu’à toute personne qui rend plausible l’existence d’un
 intérêt juridique à l’issue de l’enquête, à condition que le déroulement de celle-ci
@@ -477,121 +489,122 @@ Art. 21
 
 Mesures d’enquête
 
-1 Le service d’enquête peut renoncer à des mesures d’enquête lorsqu’elles risquent
+1 La personne chargée de l’enquête prend les mesures nécessaires conformément à
 
-d’entraîner des coûts disproportionnés par rapport aux résultats attendus.
+l’art. 15b, al. 2, LCdF. Elle peut renoncer à des mesures d’enquête qui entraîneraient
+des coûts disproportionnés par rapport aux résultats attendus. 20
 2 Il peut confier des mandats en vue de traiter des questions techniques particulières.
 3 Les installations des fabricants, des entreprises de transport, des autorités de pour-
 
 suite pénale fédérales et cantonales ou des autorités d’enquête étrangères peuvent
 être utilisées pour analyser les informations des appareils d’enregistrement.
-4 A la demande du service d’enquête, l’Office fédéral de météorologie et de clima-
+4 A la demande du SESA, l’Office fédéral de météorologie et de climatologie et
 
-tologie et l’Institut fédéral pour l’étude de la neige et des avalanches présentent un
-rapport sur les conditions météorologiques et en matière d’avalanches. Ils sont mandatés sans délai par le service d’enquête.
-5 Sur ordre du service d’enquête, les entreprises de transport transcrivent les entre-
+l’Institut fédéral pour l’étude de la neige et des avalanches présentent un rapport sur
+les conditions météorologiques et en matière d’avalanches. Ils sont mandatés sans
+délai par le SESA.
+5 Sur ordre du SESA, les entreprises de transport transcrivent les entretiens enregis-
 
-tiens enregistrés sur bandes sonores et impriment les données mémorisées dans les
-appareils d’enregistrement. Le service d’enquête peut aussi exiger des copies des
-supports des données, lorsque cela est possible. Les entreprises sont tenues de conserver les originaux.
-6 Les enregistrements originaux ne peuvent être effacés qu’avec l’assentiment de
+trés sur bandes sonores et impriment les données mémorisées dans les appareils
+d’enregistrement. Les images enregistrées doivent être fournies au SESA sur un
 
-l’autorité de poursuite pénale compétente. Celle-ci demande au préalable l’accord du
-service d’enquête.
-Art. 22
+19
+20
 
-Demandes de mesures d’enquête
-
-1 Les personnes directement touchées par l’enquête, l’office, les autorités fédérales
-
-et cantonales compétentes et toute personne qui rend plausible l’existence d’un intérêt juridique particulier à l’issue de l’enquête peuvent demander au service
-d’enquête de prendre des mesures d’enquête.
-2 Le
-
-service d’enquête peut rejeter la demande, notamment lorsque la mesure
-requise:
-a.
-
-ne contribuerait probablement pas de manière notable à atteindre l’objectif
-de l’enquête;
+RO 2000 2845
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4575).
 
 7
 
 742.161
-b.
 
 Chemins de fer
 
-occasionnerait vraisemblablement des frais disproportionnés par rapport au
-résultat attendu.
+support adéquat. Le SESA peut aussi exiger des copies des supports des données,
+lorsque cela est possible. Les entreprises sont tenues de conserver les originaux. 21
+6 Les enregistrements originaux ne peuvent être effacés qu’avec l’assentiment de
 
-3 Le service d’enquête peut néanmoins exécuter ou ordonner des mesures d’enquête
+l’autorité de poursuite pénale compétente. Celle-ci demande au préalable l’accord du
+SESA.
+Art. 2222
 
-qu’il refuserait de prendre en vertu de l’al. 2, let. b, si le requérant en assume les
-frais.
-4 ...7
+Traitement des requêtes formulées par des personnes
+et services concernés
 
+1 Le
+
+SESA tient compte des requêtes formulées par des personnes et services
+concernés proposant des mesures d’enquête spécifiques, et concrétise au besoin ces
+dernières.
+
+2 Aucune prétention ne peut être émise concernant des mesures d’enquête spécifi-
+
+ques.
 Art. 23
 
 Restitution des objets liés à l’accident
 
 L’autorité de poursuite pénale compétente détermine si les objets liés à l’accident ou
 certains de leurs éléments peuvent être restitués. Elle demande au préalable l’accord
-du service d’enquête.
+du SESA.
 Art. 24
 
 Rapport intermédiaire
 
-Le service d’enquête communique sans retard à l’office, sous la forme d’un rapport
-intermédiaire assorti de recommandations, les résultats essentiels de l’enquête qui
-sont pertinents pour la prévention des accidents et qui pourraient exiger des mesures
-immédiates.
+Le SESA communique sans retard à l’OFT, sous la forme d’un rapport intermédiaire
+assorti de recommandations, les résultats essentiels de l’enquête qui sont pertinents
+pour la prévention des accidents et qui pourraient exiger des mesures immédiates.
 Art. 25
 
 Rapport d’enquête et recommandations en matière de sécurité
 
-1 Le service d’enquête récapitule les résultats de l’enquête dans un rapport écrit.
+1 Le SESA récapitule les résultats de l’enquête dans un rapport écrit.
 2 Le rapport d’enquête comprend des renseignements sur les personnes et les entre-
 
 prises en cause, les moyens et infrastructures de transport concernés, le déroulement
 de l’événement, l’ampleur des dommages corporels et matériels ainsi que les résultats des mesures d’enquête, des expertises et de l’analyse des causes.
 3 Il est remis à quiconque est directement touché par l’enquête ou y participe direc-
 
-tement, à l’office ainsi qu’aux personnes et aux services qui rendent plausible
+tement, à l’OFT ainsi qu’aux personnes et aux services qui rendent plausible
 l’existence d’un intérêt digne de protection à l’issue de l’enquête. Le droit de consulter le rapport pendant l’enquête des autorités de poursuite pénale est régi par
 l’art. 32, al. 2.
-4 Le rapport d’enquête ne constitue pas une décision.
-5 Si nécessaire, le service d’enquête adresse à l’office des recommandations en
+4 ... 23
 
-matière de sécurité.
-Art. 26
-
-Clôture sans rapport d’enquête
-
-Le service d’enquête peut interrompre ou clore l’enquête sans établir de rapport si
-les premières mesures d’enquête font apparaître qu’il serait vain de poursuivre. Cette
-décision doit être motivée dans un procès-verbal succinct.
-
-7
+21
+22
+23
 
 8
 
-Abrogé par le ch. II 68 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
-(RO 2006 4705).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4575).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4575).
+Abrogé par le ch. I de l’O du 23 mars 2011, avec effet au 1er nov. 2011 (RO 2011 4575).
 
 Enquêtes en cas d'accidents des transports publics
 
-Art. 27
-
 742.161
+
+5 Si nécessaire, le SESA adresse à l’OFT des recommandations en matière de sécuri-
+
+té.
+Art. 2624
+
+Rapport sommaire
+
+Le SESA peut clore l’enquête avec un rapport sommaire si les premières mesures
+d’enquête font apparaître qu’il serait vain de poursuivre.
+Art. 27
 
 Délais
 
 1 L’enquête doit être close dans un délai de douze mois.
-2 Si ce délai ne peut pas être observé, la personne chargée de l’enquête en avise le
+2 Si le délai ne peut pas être observé, la personne chargée de l’enquête en avise la
 
-service d’enquête en précisant les causes du retard. Le service d’enquête accorde une
-prolongation convenable du délai.
+direction du secrétariat du SESA en précisant les causes du retard. Celle-ci accorde
+une prolongation convenable du délai. 25
 
 Section 3
 
@@ -601,7 +614,7 @@ Art. 28
 
 Récusation et déclaration d’un lien avec l’affaire
 
-1 Les membres du service d’enquête se récusent lorsqu’ils:
+1 Les membres du SESA se récusent lorsqu’ils:
 
 a.
 
@@ -627,59 +640,53 @@ e.
 
 sont impliqués dans l’affaire pour d’autres raisons.
 
-2 Ils doivent aviser le chef du service d’enquête lorsqu’ils ont des intérêts dans une
+2 Ils doivent aviser le SESA lorsqu’ils ont des intérêts dans une entreprise concernée.
+26
+3 ... 27
 
-entreprise concernée, par exemple comme actionnaires ou sociétaires.
-3 ... 8
+24
+25
+26
+27
 
-Art. 29
-
-Témoins et personnes entendues à titre de renseignement
-
-1 Les témoins doivent être informés avant leur audition du droit de refuser le témoi-
-
-gnage prévu par la loi fédérale du 15 juin 1934 sur la procédure pénale9, et des suites
-pénales du faux témoignage.
-2 Les personnes dont l’on peut présumer qu’elles ont été directement impliquées
-
-dans la cause de l’accident ne peuvent être entendues qu’à titre de renseignement et
-non comme témoins; elles sont averties de leur droit de refuser de répondre.
-
-8
-
-9
-
-Abrogé par le ch. II 68 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4575).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4575).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4575).
+Abrogé par le ch. II 68 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
-RS 312.0
 
 9
 
 742.161
+Art. 2928
 
 Chemins de fer
 
-3 Les dispositions du statut des fonctionnaires du 30 juin 192710 et de la loi du
+Renseignements
 
-14 mars 1958 sur la responsabilité11 sont réservées.
-Art. 30
+Les personnes susceptibles de fournir des renseignements pertinents doivent être
+averties de leur droit de refuser de déposer.
+Art. 3029
 
-Procès-verbal de l’audition
+Procès-verbal
 
-1 Les auditions des témoins et des personnes entendues à titre de renseignement sont
+1 Les auditions des personnes susceptibles de fournir des renseignements pertinents
 
-résumées dans un procès-verbal. Les personnes entendues et celles qui ont procédé
-aux auditions signent ce document. Si une personne entendue refuse de signer, la
-raison en est indiquée dans le procès-verbal.
+sont consignées sous forme de résumé dans un procès-verbal. Les personnes auditionnées et celles qui procèdent à l’audition signent ce document. Si une personne
+auditionnée refuse de signer, la raison en est indiquée dans le procès-verbal.
 2 L’audition ne peut faire l’objet d’un enregistrement sonore qu’avec l’accord de la
 
-personne entendue ou lorsque les circonstances empêchent de rédiger un procèsverbal.
+personne auditionnée ou lorsque les circonstances empêchent de rédiger un procèsverbal.
 3 Le procès-verbal ou l’enregistrement sonore doit indiquer le lieu, la date, le début
 
-et la fin de la déposition.
-4 L’enregistrement sonore fait l’objet d’une transcription. Celle-ci est signée par les
+et la fin de l’audition.
+4 L’enregistrement sonore fait l’objet d’une transcription. Celle-ci est signée par la
 
-personnes interrogées et celle qui procède à l’audition. Si la personne entendue
+personne auditionnée et celle qui procède à l’audition. Si la personne auditionnée
 refuse de signer, la raison en est indiquée dans la transcription.
 Art. 31
 
@@ -696,23 +703,32 @@ Art. 32
 
 Consultation du dossier
 
-1 Les personnes directement concernées par l’enquête, l’office, les autorités de pour-
+1 Les personnes directement concernées par l’enquête, l’OFT, les autorités de pour-
 
 suite pénale cantonales, le Ministère public de la Confédération et les personnes
-accréditées d’un Etat étranger concerné peuvent demander au service d’enquête de
-leur laisser consulter le dossier. Les autres personnes ainsi que les autres autorités
-fédérales et cantonales ont accès au dossier si elles rendent plausible l’existence
-d’un intérêt juridique particulier à l’issue de l’enquête.
+accréditées d’un Etat étranger concerné peuvent demander au SESA de leur laisser
+consulter le dossier. Les autres personnes ainsi que les autres autorités fédérales et
+cantonales ont accès au dossier si elles rendent plausible l’existence d’un intérêt
+juridique particulier à l’issue de l’enquête.
 2 Aussi longtemps que les procédures pénales ne sont pas closes, la consultation des
 
 dossiers ne peut être demandée que par l’intermédiaire des autorités d’instruction ou
 des tribunaux.
-3 Le service d’enquête peut restreindre, refuser ou différer la consultation du dossier:
+3 Le SESA peut restreindre, refuser ou différer la consultation du dossier:
+
+28
+29
 
 10
-11
 
-10
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4575).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4575).
+
+Enquêtes en cas d'accidents des transports publics
+
+742.161
 
 a.
 
@@ -722,67 +738,69 @@ b.
 
 si des intérêts privés importants exigent le maintien du secret;
 
-RS 172.221.10
-RS 170.32
-
-Enquêtes en cas d'accidents des transports publics
-
 c.
-
-742.161
 
 aussi longtemps que l’exigent les besoins de l’enquête ou d’une autre
 enquête en cours en rapport avec l’événement.
 
-4 ...12
-5 Dès que l’enquête est close, le service d’enquête met les dossiers à la disposition
+4 ...30
+5 Dès que l’enquête est close, le SESA met les dossiers à la disposition des autorités
 
-des autorités d’instruction, judiciaires et administratives compétentes qui en font la
-demande en vue de leurs procédures liées à l’événement.
+d’instruction, judiciaires et administratives compétentes qui en font la demande en
+vue de leurs procédures liées à l’événement.
 Art. 33
 
 Frais
 
-1 Le service d’enquête facture les frais d’enquête aux personnes ayant causé un évé-
+1 Le SESA facture les frais d’enquête aux personnes ayant causé un événement
 
-nement intentionnellement ou par négligence grave. Le paiement des frais peut être
-exigé par une décision formelle dans l’année qui suit la notification de la décision ou
-du jugement entré en force, rendu par un tribunal ou une autorité administrative et
-par lequel l’intention ou la négligence grave a été établie.
-2 Les frais liés à des mandats spéciaux du service d’enquête entrent dans les frais
-
-d’enquête.
+intentionnellement ou par négligence grave. Le paiement des frais peut être exigé
+par une décision formelle dans l’année qui suit la notification de la décision ou du
+jugement entré en force, rendu par un tribunal ou une autorité administrative et par
+lequel l’intention ou la négligence grave a été établie.
+2 Les frais liés à des mandats spéciaux du SESA entrent dans les frais d’enquête.
 3 Les frais dus aux tâches de police en rapport avec l’événement n’entrent pas dans
 
 les frais d’enquête.
-4 Lorsque des mesures d’enquête ont été exécutées en vertu de l’art. 22, al. 3, le
+4 Les frais d’enquête sont facturés comme suit à la personne ayant causé un événe-
 
-requérant peut être exempté a posteriori des frais qui en découlent si, contre toute
-attente, elles ont contribué de manière déterminante à atteindre l’objectif de
-l’enquête.
+ment:
+a.
+
+s’il y a eu intention, à hauteur de 50 à 75 %;
+
+b.
+
+s’il y a eu négligence grave, à hauteur de 25 à 50 %.31
+
 Art. 34
 
 Recommandations en matière de sécurité
 
 Dans un délai de six mois à compter de l’envoi des recommandations en matière de
-sécurité, l’office renseigne le service d’enquête sur les mesures prises ou sur les raisons pour lesquelles il renonce à en prendre.
+sécurité, l’OFT renseigne le SESA sur les mesures prises ou sur les raisons pour
+lesquelles il renonce à en prendre.
 Art. 35
 
 Réouverture de l’enquête
 
 1 Lorsque de nouveaux faits essentiels apparaissent dans les dix ans à compter de la
 
-remise du rapport d’enquête, le service d’enquête rouvre celle-ci, d’office ou sur
-demande.
-2 ...13
+remise du rapport d’enquête, le SESA rouvre celle-ci, d’office ou sur demande.
+2 ...32
 
-12
+30
 
-13
+31
+32
 
-Abrogé par le ch. II 68 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+Abrogé par le ch. II 68 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
-Abrogé par le ch. II 68 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4575).
+Abrogé par le ch. II 68 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
+Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
 
 11
@@ -799,14 +817,12 @@ Art. 36
 
 Rapport final
 
-1 Sur la base du rapport d’enquête, le service d’enquête établit un rapport final des-
+1 Sur la base du rapport d’enquête, le SESA établit un rapport final destiné à la
 
-tiné à la publication. Seules les entreprises de transport et celles qui sont chargées de
+publication. Seules les entreprises de transport et celles qui sont chargées de
 l’entretien ainsi que les constructeurs des moyens de transport et des éléments
 d’infrastructure concernés y sont mentionnés nommément.
-2 Le service d’enquête publie le rapport final. Il peut le faire sur un support électro-
-
-nique.
+2 Le SESA publie le rapport final. Il peut le faire sur un support électronique.
 3 Les entreprises de chemin de fer, de transport à câbles et de navigation, les entre-
 
 prises chargées de l’entretien, les organisations qui s’occupent des questions de
@@ -816,15 +832,15 @@ Art. 37
 
 Rapports émanant d’autorités étrangères
 
-Le service d’enquête transmet à l’office, aux autres autorités fédérales compétentes
-et à toute personne ou entreprise qui rend plausible l’existence d’un intérêt juridique
-les rapports d’autorités étrangères relatifs aux événements dans lesquels sont impliquées des entreprises suisses de transport.
-Art. 38
+Le SESA transmet à l’OFT, aux autres autorités fédérales compétentes et à toute
+personne ou entreprise qui rend plausible l’existence d’un intérêt juridique les rapports d’autorités étrangères relatifs aux événements dans lesquels sont impliquées
+des entreprises suisses de transport.
+Art. 3833
 
 Conservation des dossiers
 
-Le service d’enquête conserve les dossiers pendant les dix ans qui suivent la clôture
-de l’enquête.
+Les dossiers sont conservés conformément à la loi fédérale du 26 juin 1998 sur
+l’archivage34.
 
 Chapitre 5
 
@@ -835,25 +851,23 @@ Art. 39
 Abrogation et modification du droit en vigueur
 
 L’abrogation et la modification du droit en vigueur figurent en annexe.
-Art. 40
-
-Disposition transitoire
-
-Les enquêtes sur les événements qui se sont produits avant le 1er octobre 2000 sont
-menées selon l’ordonnance du 11 novembre 1925 sur la procédure à suivre en cas
-d’atteinte à la sécurité des chemins de fer et de la navigation ou d’accidents survenus
-au cours de l’exploitation14.
+Art. 4035
 Art. 41
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er octobre 2000.
 
-14
+33
+34
+35
 
 12
 
-[RS 7 111; RO 1976 46]
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4575).
+RS 152.1
+Abrogé par le ch. I de l’O du 23 mars 2011, avec effet au 1er nov. 2011 (RO 2011 4575).
 
 Enquêtes en cas d'accidents des transports publics
 
@@ -865,67 +879,21 @@ Abrogation et modification du droit en vigueur
 I
 L’ordonnance du 11 novembre 1925 sur la procédure à suivre en cas d’atteinte à la
 sécurité des chemins de fer et de la navigation ou d’accidents survenus au cours de
-l’exploitation15 est abrogée.
+l’exploitation36 est abrogée.
 II
 Les ordonnances ci-dessous sont modifiées comme suit:
+...37
 
-1. Ordonnance du 1er décembre 1999 sur la communication16
-Art. 1, ch. 9 et 10
-...
-
-2. Ordonnance du 23 novembre 1983 sur les chemins de fer17
-Art. 9, al. 2
-...
-Art. 15, al. 2
-...
-
-3. Ordonnance du 10 mars 1986 sur les installations de transport
-à câbles18
-Art. 9, al. 2
-...
-
-15
-16
-17
-18
+36
+37
 
 [RS 7 111; RO 1976 46]
-[RO 2000 2 2103 annexe ch. II 1, 2001 3294 ch. II 2]
-RS 742.141.1 Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-[RO 1986 632, 1991 1476 art. 34 ch. 4, 1994 1233 art. 145, 1997 1008 annexe ch. 6,
-1999 754 annexe ch. 5, 2000 2103 annexe ch. II 3 2538 2777, 2005 4957. RO 2007 39
-art. 70 let a]
+Les modifications peuvent être consultées au RO 2000 2103.
 
 13
 
 742.161
 
-Chemins de fer
-
-4. Ordonnance du 14 mars 1994 sur la construction des bateaux19
-Art. 15, al. 2
-...
-
-5. Ordonnance du 25 novembre 1998 sur les concessions
-pour le transport des voyageurs20
-Art. 48, al. 3
-...
-
-6. Ordonnance du 13 décembre 1999 sur la modification de l’arrêté
-du Conseil fédéral concernant l’entrée en vigueur de la modification
-du 20 mars 1998 de la loi sur les chemins de fer21
-Expiration du délai référendaire et entrée en vigueur
-Al. 2
-2 A l’exception de l’art. 15, la présente loi entre en vigueur le 1er janvier 1999.
-
-L’art. 15 entre en vigueur le 1er octobre 2000.
-
-19
-20
-21
-
 14
 
-RS 747.201.7. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RS 744.11. La modification mentionnée ci-dessous est insérée dans ladite ordonnance.
-RO 2000 106
+Chemins de fer
