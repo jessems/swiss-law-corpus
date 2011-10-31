@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.11.1"
 title: "RÈGLEMENT d'application de la loi du 24 janvier 2006 d'aide aux personnes recourant à l'action médico-sociale"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/91406/fr"
+version: "2011-11-01"
+source: "https://www.lexfind.ch/tolv/91409/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18372"
 format: "pdf"
 ---
 
-Adopté le 28.06.2006, entrée en vigueur le 01.05.2006 - Etat au 01.01.2010 (en vigueur)
+Adopté le 28.06.2006, entrée en vigueur le 01.05.2006 - Etat au 01.01.2013 (en vigueur)
 
 RÈGLEMENT
 850.11.1
@@ -57,7 +57,7 @@ d. les sources de financement (participation financière des régimes sociaux, s
 e. les éléments constitutifs du contrôle et de la surveillance;
 f. les modalités de facturation et de remboursement.
 Art. 3
-Objet et exercice du contrôle (Art. 7 loi)
+Objet et exercice du contrôle (Art. 7 loi) 2
 1
 Le SASH contrôle que les aides individuelles octroyées aux bénéficiaires des régimes sociaux, notamment les prestations
 complémentaires à l'AVS/AI (ci-après : PC AVS/AI) et les aides individuelles versées au titre de la loi A, soient bien
@@ -65,8 +65,8 @@ affectées à leurs destinations, soit en cas de maintien à domicile, en Unité
 logements protégés, lors de courts séjours ou d'hébergement.
 2
 
-Il contrôle également l'affectation conforme des subventions octroyées aux organismes de maintien à domicile qui y ont
-droit.
+Il contrôle également l'affectation conforme des subventions octroyées aux organismes de maintien à domicile et aux
+établissements médico-sociaux pour les prestations de maintien à domicile.
 3
 
 Au titre de l'hébergement, le SASH veille à la bonne application du standard des prestations socio-hôtelières, au sens de
@@ -82,10 +82,10 @@ Il peut contrôler la gestion des biens propres et des montants pour dépenses p
 effectuée par les établissements. Il peut procéder à des contrôles ponctuels et plus approfondis auprès des établissements,
 ou mandater des organismes compétents.
 Art. 4
-Objet et exercice de la surveillance (Art. 7 loi)
+Objet et exercice de la surveillance (Art. 7 loi) 2
 1
-La surveillance des établissements médico-sociaux et des homes non médicalisés est exercée par le biais de la
-Coordination interservices des visites en EMS (ci-après : CIVEMS).
+La surveillance des établissements médico-sociaux, des homes non médicalisés et des UAT est exercée par la
+Coordination interservices des visites en EMS (ci-après : CIVEMS), en collaboration avec le SSP.
 
 850.11.1
 
@@ -98,8 +98,8 @@ notamment ce qui concerne le respect de la personnalité et de l'épanouissement
 l'existence de relations significatives à l'intérieur et à l'extérieur des établissements.
 3
 
-Pour exercer sa surveillance, la CIVEMS effectue la visite des établissements médico-sociaux et des homes non
-médicalisés. Elle effectue la visite chaque fois que les circonstances l'exigent, mais en principe au moins une fois par an.
+Pour exercer sa surveillance, la CIVEMS effectue la visite des établissements médico-sociaux, des homes non médicalisés
+et des UAT chaque fois que les circonstances l'exigent, mais en principe au moins une fois tous les deux ans.
 4
 
 Lors de constat de carence, le fournisseur de prestations concerné au sens de l'alinéa précédent, est tenu de prendre les
@@ -247,14 +247,26 @@ journée, pour une nuit ou au cours d'un week-end mais au maximum durant 48 heur
 La liste des UAT fait l'objet d'une directive édictée par le SASH, d'entente avec le SSP.
 
 Art. 17
-Modalités de financement (Art. 15 loi)
+Modalités de financement (Art. 15 loi) 2
 1
-Les prestations dispensées en UAT sont financées par un subventionnement fédéral et cantonal ainsi que par les personnes
+Les prestations dispensées en UAT sont financées par un subventionnement cantonal ainsi que par les personnes
 accueillies, sous réserve de l'alinéa 3.
 2
 
 Les modalités de financement de la subvention font l'objet d'une directive édictée par le SASH, d'entente avec le SSP.
 
+2bis
+
+L'Etat peut participer à la prise en charge du loyer d'une UAT située en dehors du périmètre d'un EMS (UAT extra
+muros). Il peut également participer, de manière ponctuelle, à la couverture des frais de pré-exploitation d'une UAT extra
+muros lors de son ouverture. Les conditions d'octroi et les modalités de la participation de l'Etat sont définies dans la
+directive citée à l'alinéa 2.
+2ter
+
+Le montant de la participation financière de l'Etat pour les prestations socio-hôtelières est défini dans la Convention
+relative aux tarifs mis à la charge des résidents et des régimes sociaux, lors d'hébergement dans les établissements
+médico-sociaux et les divisions pour malades chroniques des hôpitaux et des centres de traitement et de réadaptation,
+reconnus d'intérêt public (ci-après : convention socio-hôtelière), ou, à défaut, par le Conseil d'Etat.
 3
 
 La participation financière des personnes bénéficiaires des PC AVS/AI, du revenu d'insertion au sens de la législation sur
@@ -262,16 +274,21 @@ l'action sociale vaudoise A, ainsi que la participation financière de ces régi
 financière par le SASH, font l'objet d'une convention entre l'Etat - le département- et les établissements ou les organisations
 qui les représentent. A défaut, le Conseil d'Etat fixe ces participations par voie d'arrêté.
 
+850.11.1
+
+R. d'applic. LAPRAMS
+
 SECTION III
 
 LOGEMENT PROTÉGÉ
 
 Art. 18
-Champ d'application (Art. 16 loi)
+Champ d'application (Art. 16 loi) 2
 1
 Le logement protégé est en principe réservé aux personnes dépendantes, qui le nécessitent, sur la base d'une évaluation de
-leur situation par une structure d'orientation agréée (Bureau régional d'information et d'orientation (BRIO) ou centre
-médico-social).
+leur situation par une commission d'attribution et de suivi des locataires composée des partenaires concernés de la région,
+parmi lesquels le Bureau régional d'information et d'orientation (ci-après : BRIO) ou le centre médico-social (ci-après :
+CMS).
 Art. 19
 Prestations (Art. 16 loi)
 1
@@ -281,10 +298,6 @@ domicile (aide au ménage, repas).
 2
 
 L'aide et les soins fournis aux locataires sont dispensés par une OSAD.
-
-850.11.1
-
-R. d'applic. LAPRAMS
 
 3
 
@@ -348,56 +361,76 @@ Le court séjour doit aboutir au retour à domicile de la personne. Lorsqu'un re
 hébergement de longue durée est décidé, le séjour de la personne est considéré comme long séjour, rétroactivement au
 premier jour du séjour.
 Art. 26
-Aide individuelle et financement du court séjour (Art. 19 loi)
+Financement du court séjour (Art. 19 loi) 2
 1
 Pour favoriser le maintien à domicile des personnes et encourager les établissements à mettre à disposition des lits de
 court séjour, l'Etat contribue à son financement.
 2
 
-Les tarifs journaliers du court séjour sont fixés conformément à l'article 29. L'établissement facture à la personne une
-participation forfaitaire de Fr. 60.- par jour et l'Etat assume le solde des coûts. En cas de dépassement de la limite de 30
-jours fixée à l'article 25 et lorsque la personne dispose d'une fortune (titres, placements, avoirs bancaires, numéraires)
-supérieure à Fr.100'000.- au sens de sa dernière taxation fiscale, le SASH ne participe pas à la prise en charge du solde des
-coûts et informe l'établissement qu'il doit alors facturer l'entier du prix de journée.
-3
+Les tarifs journaliers du court séjour incluent :
+a.
+b.
 
-L'Etat verse aux établissements un montant incitatif de base uniforme de Fr. 20.- pour chaque journée de court séjour
-réalisée, afin de compenser les coûts administratifs induits par le mouvement des résidents et la baisse consécutive du taux
-d'occupation. S'y ajoute un montant complémentaire journalier, de Fr. 5.- ou Fr. 10.-, fonction de la proportion des journées
-de court séjour par rapport au total des journées.
-4
-
-L'Etat verse un montant supplémentaire de Fr. 20.- par jour aux établissements qui mettent à disposition un nombre
-significatif de lits strictement dédiés au court séjour et gérés par un BRIO. Une convention tri-partite en fixe les modalités.
-5
-
-L'établissement informe la personne en court séjour ou son répondant, des modalités de facturation du court séjour, en
-particulier sur la disposition de l'article 25, alinéa 2.
+la participation aux charges mobilières et immobilières ;
+les coûts des prestations socio-hôtelières.
 
 Aide à l'hébergement médico-sociale
 
-Chapitre II
-
 850.11.1
 
-Subvention aux organismes favorisant l'aide et le maintien à domicile
+2bis
+
+L'établissement facture à la personne une participation forfaitaire de CHF 60.- par jour et l'Etat assume le solde des
+coûts. En cas de dépassement de la limite de 30 jours fixée à l'article 25 et lorsque la personne dispose d'une fortune notamment titres, placements, avoirs bancaires, numéraires ou tout autre élément de fortune - supérieure à CHF 100'000.au sens de sa dernière décision de taxation fiscale, le SASH ne participe pas à la prise en charge du solde des coûts et
+informe l'établissement qu'il doit alors facturer l'entier du prix de journée.
+3
+
+L'Etat peut verser aux établissements un montant incitatif pour chaque journée de court séjour réalisée, afin de compenser
+les coûts administratifs induits par le mouvement des résidents et la baisse consécutive du taux d'occupation. Le montant du
+subside incitatif est défini dans la convention socio-hôtelière, ou, à défaut, par le Conseil d'Etat.
+4
+
+L'Etat peut verser un montant supplémentaire aux établissements qui mettent à disposition un nombre significatif de lits
+strictement dédiés au court séjour et gérés par un BRIO. Une convention tripartite en fixe les modalités.
+5
+
+Le BRIO et l'établissement informent clairement la personne en court séjour, ou son répondant, des modalités de
+facturation du court séjour, en particulier sur la disposition de l'article 25, alinéa 2.
+
+Chapitre II
+
+Subvention aux organismes favorisant l'aide et le maintien à domicile et aux
+établissements médico-sociaux pour les prestations de maintien à domicile 2
 
 Art. 27
-Conditions (Art. 20 loi)
+Conditions (Art. 20 loi) 2
 1
-Tout organisme fournissant des prestations reconnues au sens de l'article 10 de la loi Aet au bénéfice d'une subvention
+Tout organisme fournissant des prestations reconnues au sens de l'article 10 de la loi {A}et au bénéfice d'une subvention
 cantonale, doit passer une convention avec l'Etat qui définit clairement :
-a. les objectifs de la convention;
-b. les bénéficiaires visés;
-c. les prestations offertes, reconnues par l'article 10, alinéa 2, lettres b) et d) de la loi;
-d. les tarifs des prestations adoptés par l'Etat;
-e. les sources de financement;
-f. les principes et les modalités de calcul et les montants des subventions;
-g. les attentes en matière d'information, de statistique et d'évaluation des résultats;
-h. les exigences en matière de suivi et de contrôle des subventions;
-i. la validité et les modalités de dénonciation ou de renouvellement de la convention.
-2
+a.
+b.
+c.
+d.
+e.
+f.
+g.
+h.
+i.
+j.
 
+les objectifs de la convention ;
+les bénéficiaires visés ;
+les prestations offertes, reconnues par les articles 10, alinéa 2, lettres b) et d), 13 ou 18 de la loi ;
+les tarifs des prestations adoptés par l'Etat ;
+les sources de financement ;
+les principes et les modalités de calcul et les montants des subventions ;
+les attentes en matière d'information, de statistique et d'évaluation des résultats ;
+les exigences en matière de suivi et de contrôle des subventions ;
+la validité et les modalités de dénonciation ou de renouvellement de la convention ;
+les charges induites par l'activité dans le cadre de l'octroi des prestations d'aide et de maintien à domicile,
+notamment celles liées au personnel, aux frais de formation, au loyer ou aux autres frais de fonctionnement
+requis par le SASH.
+2
 Les sanctions en cas de non-respect des obligations incombant aux bénéficiaires de la subvention, figurent aux articles 36,
 39 et 40 de la loi.
 
@@ -448,29 +481,19 @@ Les prestations socio-hôtelières fournies par les établissements médico-soci
 répondre aux besoins physiques, psychiques et sociaux du résident. Elles sont comprises dans un standard socio-hôtelier qui
 concerne les secteurs d'activité des établissements relatifs à l'administration et aux frais généraux, à la buanderie, à la
 cuisine, au service et à l'intendance, aux services techniques ainsi qu'à l'animation.
+
+850.11.1
+
+R. d'applic. LAPRAMS
+
 2
 
 Le standard socio-hôtelier des EMS est distinct de celui des homes non médicalisés; il constitue la base du tarif journalier.
 A cet effet, le SASH édicte une directive qui distingue les prestations comprises dans le standard socio-hôtelier et celles qui
 en sont exclues.
 Art. 30
-Appui social (Art. 27 loi)
-1
-Au sens de l'article 27 de la loi A, le SASH est en particulier compétent pour :
-a. fournir toute information utile en matière d'hébergement médico-social à l'intention du grand public et des
-professionnels concernés, au moyen des médias appropriés;
-b. fournir aux résidents tout renseignement utile à l'obtention des prestations sociales relatives à leur hébergement
-dans un établissement ou dans un home non médicalisé;
-c. coordonner ou effectuer les démarches nécessaires lorsque les résidents ou leurs répondants ne sont
-manifestement pas à même de le faire;
-d. apporter conseil et aide, le cas échéant intervenir, dans les situations de conflit opposant les résidents à leurs
-répondants ou à leur établissement, et qui nuisent à la qualité de l'hébergement;
-e. procurer, dans les situations complexes, un appui individualisé au résident ou à son entourage, par un suivi
-spécifique tenant compte de la globalité des besoins.
 
-850.11.1
-
-R. d'applic. LAPRAMS
+Appui social (Art. 27 loi) 2
 
 Chapitre III
 
@@ -481,11 +504,10 @@ SECTION I
 TARIFS JOURNALIERS
 
 Art. 31
-Tarifs journaliers en établissement médico-social Art. 5 loi
+Tarifs journaliers en établissement médico-social (Art. 5 loi) 2
 1
 Les tarifs journaliers des prestations socio-hôtelières fournies par les établissements médico-sociaux sont fixés dans le
-cadre de la convention relative aux tarifs mis à la charge des résidents et des régimes sociaux (ci-après : convention
-socio-hôtelière) A, passée entre le département et les associations représentant les établissements.
+cadre de la convention socio-hôtelière, passée entre le département et les associations représentant les établissements.
 2
 
 Dans les établissements médico-sociaux non partie à la convention socio-hôtelière, les tarifs journaliers sont fixés par
@@ -537,7 +559,7 @@ En principe, les charges sont déterminées selon leur montant réel.
 Dans les cas dignes d'intérêt ou pour des motifs d'équité, le calcul du revenu déterminant tient compte d'éléments
 financiers et personnels réels qui peuvent s'écarter des critères des alinéas 2 et 3.
 Art. 37
-Aide individuelle couvrant les frais d'hébergement
+Aide individuelle couvrant les frais d'hébergement 2
 1
 L'aide individuelle est versée dans le but de couvrir les frais d'hébergement, subsidiairement à toutes autres prestations des
 assurances sociales ou des régimes sociaux, au sens de l'article 6 de la loi A.
@@ -549,9 +571,14 @@ Le montant de l'aide individuelle est égal au revenu déterminant lorsque les c
 
 N'ont pas droit à l'aide individuelle les requérants dont la fortune nette mobilière et immobilière, pour cette dernière selon
 son estimation vénale, est supérieure à :
-– Fr. 25'000.- pour les personnes seules
-– Fr. 40'000.- pour un couple
-– Fr. 15'000.- pour les orphelins et pour les enfants donnant droit à des rentes pour enfants de l'AVS ou de l'AI.
+a.
+b.
+c.
+
+CHF 37'500.- pour les personnes seules ;
+CHF 60'000.- pour un couple ;
+CHF 15'000.- pour les orphelins et pour les enfants donnant droit à des rentes pour enfants de l'AVS ou de l'AI.
+
 Art. 38
 Affectation conforme
 1
@@ -666,15 +693,15 @@ Fixation de l'aide individuelle
 1
 Le SASH prend pour chaque requérant une décision fixant l'aide individuelle, payable par mensualités aux établissements.
 Art. 48
-Notification de la décision
+Notification de la décision 2
 1
-La décision est communiquée au requérant ou à son représentant légal en l'informant que faute d'opposition écrite
+La décision est communiquée au requérant ou à son représentant légal en l'informant que faute de réclamation écrite
 adressée dans les 30 jours au SASH, sa décision sera définitive. La décision est également communiquée à l'établissement
 dans lequel séjourne le requérant.
 2
 
-Si le requérant a fait opposition en temps utile, le SASH lui notifie une décision motivée avec indication du droit, du délai
-et de l'autorité de recours; il en informe l'établissement.
+Si le requérant a déposé sa réclamation en temps utile, le SASH lui notifie une décision motivée avec indication du droit,
+du délai et de l'autorité de recours ; il en informe l'établissement.
 Art. 49
 Comptes des bénéficiaires
 1
@@ -683,18 +710,12 @@ comptes distincts pour chaque bénéficiaire. L'un pour les montants affectés �
 montants consacrés à ses biens propres, y compris les dépenses personnelles.
 
 TITRE IV
-
-RECOURS ET DISPOSITIONS FINALES
-
 Art. 50
-Recours (Art. 34, 37 loi)
-1
-Le recours contre les décisions définitives du SASH, en application des articles 34 et 37 de la loi A, est formé par écrit, en
-2 exemplaires déposés auprès du Greffe du Tribunal cantonal des assurances, dans les 30 jours suivant la communication
-de la décision contestée. L'enveloppe contenant la décision doit y être jointe.
+
 2
 
-Le recours n'a pas d'effet suspensif.
+RECOURS ET DISPOSITIONS FINALES
+…
 
 Art. 51
 Abrogation
@@ -712,7 +733,7 @@ Tableau des modifications ( RLAPRAMS )
 850.11.1
 
 en vigueur
-Etat au 01.01.2010
+Etat au 01.01.2013
 
 Règlement d'application de la loi du 24 janvier 2006 d'aide aux
 personnes recourant à l'action médico-sociale (RLAPRAMS)
@@ -743,10 +764,109 @@ Art.
 Alinéa(s)
 2-3
 
+850.11.1-02
+
 En vigueur le
+
+modif. en
 
 Etat
 Modification
+
+(RA/FAO 21.10.2011)
+
+historique
+
+ev le 01.11.2011
+
+(RA/FAO 21.10.2011)
+
+bloc le 12.10.2011
+Actes liés
+Art.
+T2, C2
+3
+4
+17
+17
+18
+26
+26
+27
+30
+31
+37
+48
+50
+
+Alinéa(s)
+
+En vigueur le
+
+2
+1,3
+1
+2bis,ter
+1
+t,2-5
+2bis
+1
+1a
+1
+3
+
+850.11.1-03
+
+modif. en
+
+Etat
+Modification
+Modification
+Modification
+Modification
+Introduction
+Modification
+Modification
+Introduction
+Modification
+Modification
+Modification
+Modification
+Modification
+Abrogation
+
+(RA/FAO 19.06.2012)
+
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+historique
+
+ev le 01.01.2013
+
+(RA/FAO 19.06.2012)
+
+bloc le 30.05.2012
+Actes liés
+Art.
+5a
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+Introduction
 
 historique
 
@@ -783,6 +903,16 @@ lien vers article
 Comm. A : Voir règlement du 08.01.2001 ﬁxant les conditions d'exploitation des organisations de soins à
 domicile ( RSV 801.15.1)
 Comm. B : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+
+Art. 5a
+
+lien vers article
+
+Comm. A : Loi du 09.11.2010 sur l'harmonisation et la coordination de l'octroi des prestations sociales et
+d'aide à la formation et au logement cantonales vaudoises ( RSV 850.03)
+Comm. B : Règlement du 30.05.2012 d’application de la loi du 9 novembre 2010 sur l’harmonisation et la
+coordination de l’octroi des prestations sociales et d’aide à la formation et au logement
+cantonales vaudoises ( RSV 850.03.1)
 
 Art. 6
 
