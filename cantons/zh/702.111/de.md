@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.111"
 title: "Verordnung über die Sachverständigenkommissionen gemäss § 216 PBG"
 lang: "de"
-version: "2006-05-15"
-source: "https://zh.odat.ch/cc/702.111-054.html"
+version: "2011-11-01"
+source: "https://zh.odat.ch/cc/702.111-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22270"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -113,15 +113,18 @@ Die Aufwendungen der Kommissionen und ihres Sekretariats werden vollumfänglich 
 
 ###### § 11 Kostentragung
 
-Die Gesuchstellenden tragen die Kosten der Kommissionen für:
+<sup>1</sup> Die Gesuchstellenden tragen die Kosten der Kommissionen für:
 
 - a. die Begutachtung
   - 1. von kantonalen Bauvorhaben,
-  - 2. von kommunalen Bauvorhaben im Bereich von Schutzobjekten ( § 204 PBG[^1]),
-- 3. von privaten Bauvorhaben, sofern die Aufwendungen Privaten weiterverrechnet werden können,
-- 4. im Auftrage von Rechtsmittelinstanzen, sofern die Aufwendungen einer Partei weiterverrechnet werden können,
-- 5. von kantonalen Inventaren.
-  - b. Stellungnahmen zu weiteren Fragen des Natur- und Heimatschutzes. Keine Kosten werden erhoben für die Begutachtung:
+  - 2. von kommunalen Bauvorhaben im Bereich von Schutzobjekten (§ 204 PBG[^1]),
+  - 3. von privaten Bauvorhaben, sofern die Aufwendungen Privaten weiterverrechnet werden können,
+  - 4. im Auftrage von Rechtsmittelinstanzen, sofern die Aufwendungen einer Partei weiterverrechnet werden können,
+  - 5. von kantonalen Inventaren.
+- b. Stellungnahmen zu weiteren Fragen des Natur- und Heimatschutzes.
+
+<sup>2</sup> Keine Kosten werden erhoben für die Begutachtung:
+
 - a. von Schutzobjekten im Zusammenhang mit Schutzmassnahmen, namentlich Verträge, Verfügungen, Verordnungen oder Rettungsgrabungen,
 - b. der Qualifizierung der Schutzobjekte als solche von kantonaler, regionaler oder kommunaler Bedeutung,
 - c. im Zusammenhang mit der Leistung eines Staatsbeitrages an die Erhaltung, den Unterhalt, die Pflege, die Wiederherstellung, den Ersatz, die Restauration oder die Renovation von Schutzobjekten.
@@ -134,13 +137,12 @@ Die Gesuchstellenden tragen die Kosten der Kommissionen für:
 
 <sup>3</sup> Wenn die nach Aufwand berechneten Kosten in einem offensichtlichen Missverhältnis zur Bedeutung des Geschäfts stehen oder wenn ein überwiegendes öffentliches Interesse es rechtfertigt, kann ganz oder teilweise darauf verzichtet werden, die Kosten in Rechnung zu stellen.
 
-###### § 13 Belastung der verbleibenden Aufwendungen
+###### § 13[^6] Belastung der verbleibenden Aufwendungen
 
-Die verbleibenden Aufwendungen der Kommissionen werden im Verhältnis der Zahl der kostenlos erstellten Gutachten den nachfolgenden Amtsstellen belastet:
+Die verbleibenden Aufwendungen der Kommissionen werden im Verhältnis der Zahl der kostenlos erstellten Gutachten den folgenden Amtsstellen belastet:
 
-- a. Amt für Raumordnung und Vermessung für Gutachten im Fachbereich Ortsbildschutz und Landschaftsschutz,
-- b. Hochbauamt für Gutachten in den Fachbereichen Denkmalpflege und Archäologie,
-- c. Amt für Landschaft und Natur für Gutachten im Fachbereich Naturschutz.
+- a. Amt für Raumentwicklung für Gutachten in den Fachbereichen Denkmalpflege, Archäologie, Ortsbild- und Landschaftsschutz,
+- b. Amt für Landschaft und Natur für Gutachten im Fachbereich Naturschutz.
 
 # 4. Schlussbestimmungen
 
@@ -155,3 +157,4 @@ Die verbleibenden Aufwendungen der Kommissionen werden im Verhältnis der Zahl d
 [^3]: LS 702.11.
 [^4]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 320; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
 [^5]: LS 177.111.
+[^6]: Fassung gemäss RRB vom 24. August 2011 (OS 66, 604; ABl 2011, 2320). In Kraft seit 1. November 2011.
