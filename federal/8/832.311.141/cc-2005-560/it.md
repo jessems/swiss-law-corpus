@@ -5,2036 +5,1021 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/560"
 title: "Ordinanza del 29 giugno 2005 sulla sicurezza e la protezione della salute dei lavoratori nei lavori di costruzione (Ordinanza sui lavori di costruzione, OLCostr)"
 short: "OLCostr"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/560/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-560-20100701-it-pdf-a.pdf"
-format: "pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/560/20111101/it/xml/fedlex-data-admin-ch-eli-cc-2005-560-20111101-it-xml-1.xml"
+format: "akn"
 ---
 
 832.311.141
-Ordinanza
-sulla sicurezza e la protezione della salute dei lavoratori
-nei lavori di costruzione
+
+Ordinanza<br>sulla sicurezza e la protezione della salute dei lavoratori<br>nei lavori di costruzione
+
 (Ordinanza sui lavori di costruzione, OLCostr)
-del 29 giugno 2005 (Stato 1° luglio 2010)
+
+del 29 giugno 2005 (Stato 1° novembre 2011) (Stato 1° novembre 2011)
 
 Il Consiglio federale svizzero,
-visto l’articolo 83 capoverso 1 della legge del 20 marzo 19811 sull’assicurazione
-contro gli infortuni (LAINF);
-visto l’articolo 40 della legge del 13 marzo 19642 sul lavoro (LL),
+
+visto l’articolo 83 capoverso 1 della legge del 20 marzo 1981[^1] sull’assicurazione contro gli infortuni (LAINF);<br>visto l’articolo 40 della legge del 13 marzo 1964[^2] sul lavoro (LL),
+
 ordina:
 
-Capitolo 1: Disposizioni generali
-Art. 1
+# Capitolo 1: Disposizioni generali
 
-Oggetto e altro diritto applicabile
+###### Art. 1 Oggetto e altro diritto applicabile
 
-1 La presente ordinanza stabilisce i provvedimenti da adottare per garantire la sicu-
+<sup>1</sup> La presente ordinanza stabilisce i provvedimenti da adottare per garantire la sicurezza e la protezione della salute dei lavoratori nei lavori di costruzione.
 
-rezza e la protezione della salute dei lavoratori nei lavori di costruzione.
-2 Oltre
+<sup>2</sup> Oltre alla presente ordinanza, sono segnatamente applicabili l’ordinanza del 19 dicembre 1983[^3] sulla prevenzione degli infortuni (OPI) e l’ordinanza 3 del 18 agosto 1993[^4] concernente la legge sul lavoro.
 
-alla presente ordinanza, sono segnatamente applicabili l’ordinanza del
-19 dicembre 19833 sulla prevenzione degli infortuni (OPI) e l’ordinanza 3 del
-18 agosto 19934 concernente la legge sul lavoro.
-Art. 2
-
-Definizioni
+###### Art. 2 Definizioni
 
 Ai sensi della presente ordinanza si intende per:
-a.
 
-lavori di costruzione: la realizzazione, la riparazione, la modifica, la manutenzione, il controllo e lo smantellamento o la demolizione di costruzioni,
-compresi i lavori preparatori e finali; sono parimenti considerati lavori di
-costruzione i lavori negli scavi, nei pozzi, negli scavi di fondazione, alle
-canalizzazioni e all’interno delle canalizzazioni, nelle cave di pietra e nelle
-cave di ghiaia, nonché i lavori in sotterraneo e la lavorazione della pietra;
+- a.[^5] *lavori di costruzione:* la realizzazione, la riparazione, la modifica, la manutenzione, il controllo e lo smantellamento o la demolizione di costruzioni, compresi i lavori preparatori e finali; sono parimenti considerati lavori di costruzione i lavori negli scavi, nei pozzi, negli scavi di fondazione, nelle cave di pietra e nelle cave di ghiaia, agli impianti termici e ai camini di fabbrica, alle canalizzazioni e all’interno delle canalizzazioni nonché i lavori in sotterraneo e la lavorazione della pietra;
+- b. *altezza di caduta:*la differenza di altezza tra il bordo della zona che presenta un rischio di cadute e il punto d’impatto più basso; per le superfici di lavoro e le superfici praticabili la cui inclinazione è superiore a 60°, l’altezza di caduta corrisponde alla differenza di altezza tra il luogo più elevato in cui può cominciare la caduta e il punto d’impatto più basso;
+- c.[^6] *..*.
+- d. *superficie resistente alla rottura:*superficie che regge tutti i carichi che possono sollecitarla nel corso dell’esecuzione dei lavori;
+- e. *superficie con resistenza limitata alla rottura:*superficie sulla quale una singola persona può muoversi senza rischio di cedimento;
+- f. *luce:*la distanza più breve fra le pareti di scavo in assenza di puntellature o la distanza più breve fra pareti di sostegno poste l’una di fronte all’altra, oppure la distanza più breve fra la scarpata dello scavo e le parti fisse della costruzione.
 
-b.
+# Capitolo 2: Disposizioni concernenti tutti i lavori di costruzione
 
-altezza di caduta: la differenza di altezza tra il bordo della zona che presenta
-un rischio di cadute e il punto d’impatto più basso; per le superfici di lavoro
-e le superfici praticabili la cui inclinazione è superiore a 60°, l’altezza di
-caduta corrisponde alla differenza di altezza tra il luogo più elevato in cui
-può cominciare la caduta e il punto d’impatto più basso;
+## Sezione 1: In generale
 
-c.
+###### Art. 3 Pianificazione dei lavori di costruzione
 
-altezza di caduta media: la media delle altezze massima e minima di caduta;
+<sup>1</sup> La pianificazione di lavori di costruzione deve ridurre al minimo il rischio d’infortuni professionali, di malattie professionali o di danni alla salute e garantire l’applicazione delle misure di sicurezza necessarie, in particolare durante l’utilizzazione degli attrezzi di lavoro.[^7]
 
-RU 2005 4289
-1
-RS 832.20
-2
-RS 822.11
-3
-RS 832.30
-4
-RS 822.113
+<sup>1bis</sup> Se vi è il sospetto che siano presenti sostanze particolarmente tossiche come l’amianto o i policlorobifenili (PCB), il datore di lavoro deve accertare accuratamente i pericoli e deve valutare i relativi rischi. In base a tali analisi devono essere pianificate le misure necessarie. Se durante i lavori di costruzione si dovessero inaspettatamente rinvenire sostanze particolarmente pericolose, occorre interrompere tali lavori e avvisare il committente.[^8]
 
-1
+<sup>2</sup> Il datore di lavoro che nell’ambito di un contratto di appalto si impegna come imprenditore a eseguire lavori di costruzione deve verificare, prima di concludere il contratto, quali sono le misure necessarie a garantire la sicurezza sul lavoro e la protezione della salute dei lavoratori. Le misure proprie al cantiere non ancora adottate e le misure dipendenti dai risultati della valutazione dei rischi secondo il capoverso 1<sup>bis</sup> devono essere integrate nel contratto d’appalto e specificate nella stessa forma utilizzata per gli altri oggetti. Il contratto di appalto deve menzionare anche le misure già adottate.[^9]
 
-832.311.141
+<sup>3</sup> Sono considerate misure proprie al cantiere le misure di protezione utilizzabili da più imprese come ponteggi, reti di sicurezza, passerelle, misure di sicurezza negli scavi e negli scavi di fondazione nonché le misure per assicurare le cavità nei lavori in sotterraneo.
 
-Prevenzione degli infortuni e delle malattie professionali
+<sup>4</sup> Se il datore di lavoro delega l’esecuzione del contratto d’appalto a un altro datore di lavoro deve assicurasi che esso metta in atto le misure di sicurezza e di protezione della salute previste dal contratto.
 
-d.
+<sup>5</sup> Il datore di lavoro che effettua lavori di costruzione deve provvedere affinché siano disponibili a tempo debito e in quantità sufficiente materiali, impianti e apparecchi adeguati per l’esecuzione dei lavori. Devono trovarsi in perfetto stato di funzionamento e soddisfare le esigenze della sicurezza sul lavoro e della protezione della salute.
 
-superficie resistente alla rottura: superficie che regge tutti i carichi che possono sollecitarla nel corso dell’esecuzione dei lavori;
+###### Art. 4 Organizzazione della sicurezza sul lavoro e della protezione della salute
 
-e.
+<sup>1</sup> Il datore di lavoro deve designare su ogni cantiere una persona competente per la sicurezza sul lavoro e per la protezione della salute; questa persona può dare istruzioni in materia ai lavoratori.
 
-superficie con resistenza limitata alla rottura: superficie sulla quale una singola persona può muoversi senza rischio di cedimento;
+<sup>2</sup> Chi con il suo comportamento o il suo stato espone se stesso o altre persone a un pericolo deve essere allontanato dal cantiere.
 
-f.
+###### Art. 5 Obbligo di portare un casco di protezione
 
-luce: la distanza più breve fra le pareti di scavo in assenza di puntellature o
-la distanza più breve fra pareti di sostegno poste l’una di fronte all’altra,
-oppure la distanza più breve fra la scarpata dello scavo e le parti fisse della
-costruzione.
+<sup>1</sup> I lavoratori devono portare un casco di protezione per tutti i lavori in cui sono esposti al pericolo della caduta di oggetti o di materiali.
 
-Capitolo 2: Disposizioni concernenti tutti i lavori di costruzione
-Sezione 1: In generale
-Art. 3
+<sup>2</sup>
 
-Pianificazione dei lavori di costruzione
+È obbligatorio indossare il casco di protezione:
 
-1 La pianificazione di lavori di costruzione deve ridurre al minimo il rischio d’in-
+- a. nei lavori edili e per ponti fino a quando la costruzione della struttura grezza è terminata;
+- b. nei lavori eseguiti in prossimità di gru, di scavatrici e di macchine speciali del genio civile;
+- c. negli scavi di fossi e di pozzi nonché di fosse di fondazione;
+- d. nei lavori nelle cave di pietra;
+- e. nei lavori in sotterraneo;
+- f. nei lavori con esplosivi;
+- g. durante i lavori di smantellamento e di demolizione;
+- h. nei lavori di costruzione in legno o in metallo;
+- i. nei lavori alle canalizzazioni e all’interno delle canalizzazioni.
 
-fortuni professionali, di malattie professionali o di danni alla salute e garantire l’applicazione delle misure di sicurezza necessarie, in particolare durante l’utilizzazione
-degli attrezzi di lavoro.5
-1bis Se vi è il sospetto che siano presenti sostanze particolarmente tossiche come
-l’amianto o i policlorobifenili (PCB), il datore di lavoro deve accertare accuratamente i pericoli e deve valutare i relativi rischi. In base a tali analisi devono essere
-pianificate le misure necessarie. Se durante i lavori di costruzione si dovessero
-inaspettatamente rinvenire sostanze particolarmente pericolose, occorre interrompere
-tali lavori e avvisare il committente.6
-2 Il datore di lavoro che nell’ambito di un contratto di appalto si impegna come
+###### Art. 6 Indumenti di segnalazione ad alta visibilità
 
-imprenditore a eseguire lavori di costruzione deve verificare, prima di concludere il
-contratto, quali sono le misure necessarie a garantire la sicurezza sul lavoro e la protezione della salute dei lavoratori. Le misure proprie al cantiere non ancora adottate
-e le misure dipendenti dai risultati della valutazione dei rischi secondo il capoverso 1bis devono essere integrate nel contratto d’appalto e specificate nella stessa
-forma utilizzata per gli altri oggetti. Il contratto di appalto deve menzionare anche le
-misure già adottate.7
-3 Sono considerate misure proprie al cantiere le misure di protezione utilizzabili da
+Durante i lavori in prossimità dei mezzi di trasporto occorre portare indumenti di colori vivi. Questi indumenti devono essere muniti di superfici catarifrangenti.
 
-più imprese come ponteggi, reti di sicurezza, passerelle, misure di sicurezza negli
-scavi e negli scavi di fondazione nonché le misure per assicurare le cavità nei lavori
-in sotterraneo.
+###### Art. 7 Salvataggio delle vittime d’infortuni
 
-5
-6
-7
+<sup>1</sup> Deve essere garantito il salvataggio delle vittime di infortuni.
 
-2
+<sup>2</sup> I numeri di telefono d’emergenza dei servizi di soccorso più vicini (p.es. medico, ospedale, ambulanza, polizia, pompieri, elicottero) devono essere comunicati in forma appropriata ai lavoratori.
 
-Nuovo testo giusta il n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009
-(RU 2008 3685).
-Introdotto dal n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 3685).
-Nuovo testo giusta il n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009
-(RU 2008 3685).
+## Sezione 2: Posti di lavoro e vie di passaggio
 
-Lavori di costruzione
+###### Art. 8 Esigenze generali
 
-832.311.141
+<sup>1</sup> I posti di lavoro devono essere sicuri e devono poter essere raggiunti mediante vie di passaggio sicure.
 
-4 Se il datore di lavoro delega l’esecuzione del contratto d’appalto a un altro datore
-di lavoro deve assicurasi che esso metta in atto le misure di sicurezza e di protezione
-della salute previste dal contratto.
+<sup>2</sup>
 
-Il datore di lavoro che effettua lavori di costruzione deve provvedere affinché
-siano disponibili a tempo debito e in quantità sufficiente materiali, impianti e apparecchi adeguati per l’esecuzione dei lavori. Devono trovarsi in perfetto stato di
-funzionamento e soddisfare le esigenze della sicurezza sul lavoro e della protezione
-della salute.
+Per garantire la sicurezza dei posti di lavoro e delle vie di passaggio occorre in particolare provvedere affinché:
 
-5
+- a. siano installate protezioni contro le cadute ai sensi degli articoli 15–19;
+- b. le superfici, le parti di costruzione e i rivestimenti non resistenti alla rottura siano protetti da parapetti o siano prese altre misure per evitare di accedervi inavvertitamente. Occorre eventualmente coprirli con una protezione solida o installarvi una passerella;
+- c. le superfici di resistenza limitata alla rottura siano designate come tali;
+- d. agli accessi alle superfici di resistenza limitata alla rottura o non resistenti alla rottura siano affissi cartelli indicanti, in una lingua compresa dai lavoratori o mediante simboli, il divieto o la limitazione dell’accesso;
+- e. le passerelle e le protezioni abbiano dimensioni corrispondenti alla loro funzione e siano assicurate contro scivolamenti;
+- f. gli oggetti spigolosi e acuminati siano eliminati o coperti. I ferri d’armatura sporgenti vanno curvati in forma di gancio. Se non è possibile, protezioni adeguate devono escludere qualsiasi rischio di ferita;
+- g. tra le parti mobili di impianti e gli ostacoli fissi vi sia un passaggio libero di 0,5 m di larghezza e 2,5 m di altezza. Se la larghezza e l’altezza sono inferiori a queste dimensioni, il passaggio deve essere bloccato o le parti dell’impianto devono essere munite di un rivestimento rigido;
+- h. i posti di lavoro a più di 1 m di profondità vengano necessariamente raggiunti mediante scale a pioli o a gradini, o altri strumenti ausiliari di lavoro equivalenti.
 
-Art. 4
-
-Organizzazione della sicurezza sul lavoro e della protezione
-della salute
-
-1 Il datore di lavoro deve designare su ogni cantiere una persona competente per la
-
-sicurezza sul lavoro e per la protezione della salute; questa persona può dare istruzioni in materia ai lavoratori.
-2 Chi con il suo comportamento o il suo stato espone se stesso o altre persone a un
-
-pericolo deve essere allontanato dal cantiere.
-Art. 5
-
-Obbligo di portare un casco di protezione
-
-1 I lavoratori devono portare un casco di protezione per tutti i lavori in cui sono
-
-esposti al pericolo della caduta di oggetti o di materiali.
-2 È obbligatorio indossare il casco di protezione:
-
-a.
-
-nei lavori edili e per ponti fino a quando la costruzione della struttura grezza
-è terminata;
-
-b.
-
-nei lavori eseguiti in prossimità di gru, di scavatrici e di macchine speciali
-del genio civile;
-
-c.
-
-negli scavi di fossi e di pozzi nonché di fosse di fondazione;
-
-d.
-
-nei lavori nelle cave di pietra;
-
-e.
-
-nei lavori in sotterraneo;
-
-f.
-
-nei lavori con esplosivi;
-
-g.
-
-durante i lavori di smantellamento e di demolizione;
-
-h.
-
-nei lavori di costruzione in legno o in metallo;
-
-i.
-
-nei lavori alle canalizzazioni e all’interno delle canalizzazioni.
-
-Art. 6
-
-Indumenti di segnalazione ad alta visibilità
-
-Durante i lavori in prossimità dei mezzi di trasporto occorre portare indumenti di
-colori vivi. Questi indumenti devono essere muniti di superfici catarifrangenti.
-
-3
-
-832.311.141
-Art. 7
-
-Prevenzione degli infortuni e delle malattie professionali
-
-Salvataggio delle vittime d’infortuni
-
-1 Deve essere garantito il salvataggio delle vittime di infortuni.
-2 I numeri di telefono d’emergenza dei servizi di soccorso più vicini (p.es. medico,
-
-ospedale, ambulanza, polizia, pompieri, elicottero) devono essere comunicati in
-forma appropriata ai lavoratori.
-
-Sezione 2: Posti di lavoro e vie di passaggio
-Art. 8
-
-Esigenze generali
-
-1 I posti di lavoro devono essere sicuri e devono poter essere raggiunti mediante vie
-
-di passaggio sicure.
-2 Per garantire la sicurezza dei posti di lavoro e delle vie di passaggio occorre in
-
-particolare provvedere affinché:
-a.
-
-siano installate protezioni contro le cadute ai sensi degli articoli 15–19;
-
-b.
-
-le superfici, le parti di costruzione e i rivestimenti non resistenti alla rottura
-siano protetti da parapetti o siano prese altre misure per evitare di accedervi
-inavvertitamente. Occorre eventualmente coprirli con una protezione solida
-o installarvi una passerella;
-
-c.
-
-le superfici di resistenza limitata alla rottura siano designate come tali;
-
-d.
-
-agli accessi alle superfici di resistenza limitata alla rottura o non resistenti
-alla rottura siano affissi cartelli indicanti, in una lingua compresa dai lavoratori o mediante simboli, il divieto o la limitazione dell’accesso;
-
-e.
-
-le passerelle e le protezioni abbiano dimensioni corrispondenti alla loro funzione e siano assicurate contro scivolamenti;
-
-f.
-
-gli oggetti spigolosi e acuminati siano eliminati o coperti. I ferri d’armatura
-sporgenti vanno curvati in forma di gancio. Se non è possibile, protezioni
-adeguate devono escludere qualsiasi rischio di ferita;
-
-g.
-
-tra le parti mobili di impianti e gli ostacoli fissi vi sia un passaggio libero di
-0,5 m di larghezza e 2,5 m di altezza. Se la larghezza e l’altezza sono inferiori a queste dimensioni, il passaggio deve essere bloccato o le parti
-dell’impianto devono essere munite di un rivestimento rigido;
-
-h.
-
-i posti di lavoro a più di 1 m di profondità vengano necessariamente raggiunti mediante scale a pioli o a gradini, o altri strumenti ausiliari di lavoro equivalenti.
-
-Art. 9
-
-Esigenze particolari concernenti le vie di passaggio
+###### Art. 9 Esigenze particolari concernenti le vie di passaggio
 
 Per garantire la sicurezza delle vie di passaggio occorre inoltre provvedere a che:
-a.
 
-4
+- a. gli accessi al cantiere abbiano almeno 1 m di larghezza. Le altre vie di passaggio devono avere almeno 60 cm di larghezza;
+- b. le vie di passaggio rimangano libere;
+- c. le vie passaggio su superfici di resistenza limitata alla rottura o non resistenti alla rottura siano collocate su passerelle munite di protezioni laterali dai due lati;
+- d. la sicurezza delle vie di passaggio sia garantita con provvedimenti adeguati in caso di rischio di scivolamento;
+- e. vi sia una protezione antisdrucciolo quando l’inclinazione è superiore al 20 per cento;
+- f. le scale con di più di cinque gradini siano munite di un corrimano.
 
-gli accessi al cantiere abbiano almeno 1 m di larghezza. Le altre vie di passaggio devono avere almeno 60 cm di larghezza;
+###### Art. 10 Vie di circolazione
 
-Lavori di costruzione
+<sup>1</sup> Le vie di circolazione devono resistere ai carichi previsti.
 
-832.311.141
+<sup>2</sup> I terrapieni e le rampe devono essere sistemati e stabilizzati in modo da non crollare. Inoltre la distanza tra la corsia di marcia e il bordo del terrapieno o della rampa deve essere di almeno 1 m. In caso di terreno sfavorevole, questa distanza deve essere aumentata di conseguenza. Se questo non è possibile per ragioni di spazio, occorre prendere provvedimenti tecnici adeguati.
 
-b.
+<sup>3</sup> Occorre adottare provvedimenti per proteggere i lavoratori, segnatamente dalle pietre e da schizzi di fango o acqua.
 
-le vie di passaggio rimangano libere;
+###### Art. 11 Protezione contro la caduta di oggetti e di materiali
 
-c.
+Nel caso di posti di lavoro e di vie di passaggio sovrapposti occorre prendere misure affinché i lavoratori situati ai livelli e sulle vie di passaggio inferiori non siano messi in pericolo da oggetti che cadono, scivolano, rotolano o scorrono dai livelli superiori.
 
-le vie passaggio su superfici di resistenza limitata alla rottura o non resistenti
-alla rottura siano collocate su passerelle munite di protezioni laterali dai due
-lati;
+###### Art. 12 Oggetti e materiali lasciati cadere o gettati
 
-d.
+Si possono gettare o lasciar cadere oggetti e materiali soltanto se l’accesso alla zona di pericolo è bloccato o se questi oggetti o materiali sono instradati su tutta la lunghezza mediante canali, scivoli chiusi o altri mezzi analoghi.
 
-la sicurezza delle vie di passaggio sia garantita con provvedimenti adeguati
-in caso di rischio di scivolamento;
+###### Art. 13 Retromarcia di veicoli da trasporto e macchine edili
 
-e.
+Le tratte in retromarcia dei veicoli da trasporto e delle macchine edili devono essere brevi e, se nelle vicinanze si potrebbero trovare delle persone, le manovre devono essere controllate da personale ausiliario o attraverso mezzi tecnici.
 
-vi sia una protezione antisdrucciolo quando l’inclinazione è superiore al
-20 per cento;
+## Sezione 3: Scale
 
-f.
+###### Art. 14
 
-le scale con di più di cinque gradini siano munite di un corrimano.
+<sup>1</sup> Devono essere utilizzate soltanto scale che garantiscano segnatamente la portata e la stabilità per i lavori progettati.
 
-Art. 10
+<sup>2</sup> Le scale danneggiate non devono essere utilizzate. Esse vanno riparate a regola d’arte o rese inutilizzabili.
 
-Vie di circolazione
+<sup>3</sup> Le scale devono essere disposte su una superficie resistente e essere assicurate in modo da non poter scivolare, ruotare e ribaltarsi.
 
-1 Le vie di circolazione devono resistere ai carichi previsti.
-2 I terrapieni e le rampe devono essere sistemati e stabilizzati in modo da non crolla-
+<sup>4</sup> Le scale devono essere installate soltanto in zone esenti da rischi di caduta d’oggetti o di materiali.
 
-re. Inoltre la distanza tra la corsia di marcia e il bordo del terrapieno o della rampa
-deve essere di almeno 1 m. In caso di terreno sfavorevole, questa distanza deve
-essere aumentata di conseguenza. Se questo non è possibile per ragioni di spazio,
-occorre prendere provvedimenti tecnici adeguati.
-3 Occorre adottare provvedimenti per proteggere i lavoratori, segnatamente dalle
+<sup>5</sup> È lecito salire sui tre gradini superiori delle scale soltanto se al punto d’appoggio superiore vi è una piattaforma e un dispositivo che permetta di tenersi.
 
-pietre e da schizzi di fango o acqua.
-Art. 11
+## Sezione 4: Protezione contro le cadute
 
-Protezione contro la caduta di oggetti e di materiali
+###### Art. 15 Utilizzazione della protezione laterale
 
-Nel caso di posti di lavoro e di vie di passaggio sovrapposti occorre prendere misure
-affinché i lavoratori situati ai livelli e sulle vie di passaggio inferiori non siano messi
-in pericolo da oggetti che cadono, scivolano, rotolano o scorrono dai livelli superiori.
-Art. 12
+<sup>1</sup> I punti non protetti con un’altezza di caduta di oltre 2 m e quelli situati in prossimità di corsi d’acqua e di scarpate devono essere provvisti di una protezione laterale.
 
-Oggetti e materiali lasciati cadere o gettati
+<sup>2</sup> Per le vie di passaggio situate in prossimità di corsi d’acqua e di scarpate è sufficiente un parapetto.
 
-Si possono gettare o lasciar cadere oggetti e materiali soltanto se l’accesso alla zona
-di pericolo è bloccato o se questi oggetti o materiali sono instradati su tutta la lunghezza mediante canali, scivoli chiusi o altri mezzi analoghi.
-Art. 13
+<sup>3</sup> Nei cantieri delle linee di distribuzione è possibile rinunciare alla protezione laterale se non vi è necessità che qualcuno si fermi ai bordi degli scavi e se la segnalazione del cantiere è ben visibile.
 
-Retromarcia di veicoli da trasporto e macchine edili
+###### Art. 16 Protezione laterale
 
-Le tratte in retromarcia dei veicoli da trasporto e delle macchine edili devono essere
-brevi e, se nelle vicinanze si potrebbero trovare delle persone, le manovre devono
-essere controllate da personale ausiliario o attraverso mezzi tecnici.
+<sup>1</sup> La protezione laterale si compone di parapetto, corrente intermedio e tavola fermapiedi.
 
-5
+<sup>2</sup> Il bordo superiore del parapetto deve situarsi tra 95 e 105 cm al di sopra della superficie praticabile, quella del corrente intermedio tra 50 e 60 cm.
 
-832.311.141
+<sup>3</sup> Le tavole fermapiedi devono avere un’altezza di almeno 15 cm a partire dalla superficie praticabile.
 
-Prevenzione degli infortuni e delle malattie professionali
+<sup>4</sup> La distanza tra il parapetto e il corrente intermedio non deve superare 47 cm.
 
-Sezione 3: Scale
-Art. 14
-1 Devono essere utilizzate soltanto scale che garantiscano segnatamente la portata e
+<sup>5</sup> Il parapetto e il corrente intermedio possono essere sostituiti da un telaio o da una griglia che garantisce la stessa protezione.
 
-la stabilità per i lavori progettati.
-2 Le scale danneggiate non devono essere utilizzate. Esse vanno riparate a regola
+<sup>6</sup> La protezione laterale deve essere fissata in modo tale che non possa essere tolta involontariamente o staccarsi.
 
-d’arte o rese inutilizzabili.
-3 Le scale devono essere disposte su una superficie resistente e essere assicurate in
+###### Art. 17 Differenza di livello dei suoli e delle aperture nei suoli
 
-modo da non poter scivolare, ruotare e ribaltarsi.
-4 Le
+<sup>1</sup> All’interno degli edifici deve essere installato un parapetto quando i suoli presentano differenze di livello di oltre 50 cm.
 
-scale devono essere installate soltanto in zone esenti da rischi di caduta
-d’oggetti o di materiali.
+<sup>2</sup> Le aperture nei suoli attraverso le quali è possibile cadere devono essere provviste di una protezione laterale o di una copertura resistente alla rottura e solidamente fissata.
 
-5 È lecito salire sui tre gradini superiori delle scale soltanto se al punto d’appoggio
-superiore vi è una piattaforma e un dispositivo che permetta di tenersi.
+###### Art. 18 Ponteggi
 
-Sezione 4: Protezione contro le cadute
-Art. 15
+Nei lavori di costruzione di edifici occorre installare un ponteggio di facciata se l’altezza di caduta supera i 3 m. Durante tutta la durata dei lavori di costruzione il parapetto superiore del ponteggio deve superare almeno di 80 cm il bordo della zona più elevata che presenta un rischio di caduta.
 
-Utilizzazione della protezione laterale
+###### Art. 19 Altre protezioni contro le cadute
 
-1 I punti non protetti con un’altezza di caduta di oltre 2 m e quelli situati in prossimi-
+<sup>1</sup> Quando tecnicamente non è possibile o risulta troppo pericoloso installare una protezione laterale conformemente all’articolo 16 o un ponteggio conformemente all’articolo 18 devono essere utilizzati ponteggi di ritenuta, reti di sicurezza, funi di sicurezza o altre misure di protezione equivalenti.
 
-tà di corsi d’acqua e di scarpate devono essere provvisti di una protezione laterale.
-2 Per le vie di passaggio situate in prossimità di corsi d’acqua e di scarpate è suffi-
+<sup>2</sup> Per le cadute in una rete di sicurezza l’altezza di caduta non deve superare i 6 m, mentre per quelle su un ponteggio di ritenuta i 3 m.
 
-ciente un parapetto.
-3 Nei cantieri delle linee di distribuzione è possibile rinunciare alla protezione latera-
+## Sezione 5: Installazioni esistenti e condotte di servizio
 
-le se non vi è necessità che qualcuno si fermi ai bordi degli scavi e se la segnalazione del cantiere è ben visibile.
-Art. 16
+###### Art. 20 Installazioni esistenti
 
-Protezione laterale
+<sup>1</sup> Prima dell’inizio dei lavori di costruzione occorre determinare se nella zona di lavoro vi sono installazioni che possono presentare un pericolo per le persone, in particolare impianti elettrici, impianti di trasporto, condotte, canali, pozzi, installazioni che presentano un pericolo di esplosione o contenenti sostanze tossiche.
 
-1 La protezione laterale si compone di parapetto, corrente intermedio e tavola ferma-
+<sup>2</sup> Se vi sono siffatte installazioni, occorre stabilire per scritto con il proprietario o l’esercente le misure di sicurezza necessarie e indicare chi deve applicarle.
 
-piedi.
-2 Il bordo superiore del parapetto deve situarsi tra 95 e 105 cm al di sopra della
+<sup>3</sup> Se l’esistenza di siffatte installazioni è scoperta soltanto dopo l’inizio dei lavori, questi ultimi devono essere immediatamente interrotti e possono essere ripresi solo dopo l’adozione delle misure necessarie.
 
-superficie praticabile, quella del corrente intermedio tra 50 e 60 cm.
-3 Le tavole fermapiedi devono avere un’altezza di almeno 15 cm a partire dalla
+###### Art. 21 Linee elettriche di servizio
 
-superficie praticabile.
-4 La distanza tra il parapetto e il corrente intermedio non deve superare 47 cm.
-5 Il parapetto e il corrente intermedio possono essere sostituiti da un telaio o da una
+<sup>1</sup> Per l’approvvigionamento dei cantieri con energia devono essere osservate le prescrizioni legali e le regole riconosciute della tecnica.
 
-griglia che garantisce la stessa protezione.
-6 La protezione laterale deve essere fissata in modo tale che non possa essere tolta
+<sup>2</sup> Le prese elettriche con corrente di intensità nominale massima di 32 A utilizzate per l’alimentazione di apparecchi mobili devono essere obbligatoriamente equipaggiate di un interruttore a corrente di difetto con corrente nominale massima di scatto di 30 mA.
 
-involontariamente o staccarsi.
+## Sezione 6: Ambiente di lavoro
 
-6
+###### Art. 22 Qualità dell’aria
 
-Lavori di costruzione
+<sup>1</sup> Misure che riducano le emissioni di sostanze tossiche come pure una ventilazione naturale o artificiale devono assicurare che l’aria dei posti di lavoro contenga tra il 19 e il 21 per cento in volume di ossigeno e che non vengano superati i valori limite delle sostanze tossiche presenti nell’aria ai sensi delle direttive sulle concentrazioni massime ammissibili nei posti di lavoro, in conformità all’articolo 50 capoverso 3 OPI[^10].
 
-Art. 17
+<sup>2</sup> Le sostanze tossiche che si producono segnatamente negli scavi, nelle canalizzazioni, nei pozzi, nelle gallerie o all’interno degli edifici devono essere espulse all’aria aperta, senza mettere in pericolo nessuno. La qualità dell’aria deve essere controllata regolarmente.
 
-832.311.141
+<sup>3</sup> Se la qualità dell’aria non può essere assicurata per mezzo delle misure secondo il capoverso 1, devono essere utilizzati apparecchi di protezione delle vie respiratorie.
 
-Differenza di livello dei suoli e delle aperture nei suoli
+<sup>4</sup> Se devono essere utilizzati apparecchi di protezione delle vie respiratorie con apporto artificiale di aria fresca, occorre impiegare lavoratori
 
-1 All’interno degli edifici deve essere installato un parapetto quando i suoli presen-
+- a. idonei; e
+- b. debitamente istruiti all’utilizzazione di questi apparecchi.
 
-tano differenze di livello di oltre 50 cm.
-2 Le aperture nei suoli attraverso le quali è possibile cadere devono essere provviste
+###### Art. 23 Pericolo d’esplosione e d’incendio
 
-di una protezione laterale o di una copertura resistente alla rottura e solidamente
-fissata.
-Art. 18
+<sup>1</sup> I lavori che comportano un pericolo d’incendio devono essere pianificati e eseguiti in modo che i posti di lavoro possano essere evacuati senza rischio in caso d’incendio.
 
-Ponteggi
+<sup>2</sup> Mezzi e impianti di estinzione adattati alle diverse materie combustibili devono essere a disposizione in immediata prossimità.
 
-Nei lavori di costruzione di edifici occorre installare un ponteggio di facciata se
-l’altezza di caduta supera i 3 m. Durante tutta la durata dei lavori di costruzione il
-parapetto superiore del ponteggio deve superare almeno di 80 cm il bordo della zona
-più elevata che presenta un rischio di caduta.
-Art. 19
+<sup>3</sup> Le zone esposte al pericolo d’esplosione devono essere bloccate e segnalate con un cartello triangolare d’avvertimento.
 
-Altre protezioni contro le cadute
+###### Art. 24 Pericolo di annegamento
 
-1 Quando tecnicamente non è possibile o risulta troppo pericoloso installare una
+<sup>1</sup> Si devono indossare giubbotti di salvataggio adeguati quando si lavora vicino, dentro e sopra l’acqua, quando una caduta in acqua potrebbe comportare un pericolo di annegamento e durante i traghettamenti.
 
-protezione laterale conformemente all’articolo 16 o un ponteggio conformemente
-all’articolo 18 devono essere utilizzati ponteggi di ritenuta, reti di sicurezza, funi di
-sicurezza o altre misure di protezione equivalenti.
-2 Per le cadute in una rete di sicurezza l’altezza di caduta non deve superare i 6 m,
+<sup>2</sup> Quando sono effettuati lavori vicino, dentro e sopra l’acqua corrente, occorre assicurarsi che i lavoratori non vengano trascinati via dalle acque, in particolare con dispositivi di ritenuta o imbarcazioni di salvataggio.
 
-mentre per quelle su un ponteggio di ritenuta i 3 m.
+###### Art. 25 Rumore
 
-Sezione 5: Installazioni esistenti e condotte di servizio
-Art. 20
+Se misure tecniche e organizzative si dimostrano insufficienti a portare l’inquinamento fonico al di sotto del valore limite previsto dalle direttive sui valori ammissibili degli agenti fisici nei posti di lavoro, emanate in conformità all’articolo 50 capoverso 3 OPI[^11], devono essere portati adeguati mezzi di protezione auricolari.
 
-Installazioni esistenti
+###### Art. 26 Pericoli straordinari
 
-1 Prima dell’inizio dei lavori di costruzione occorre determinare se nella zona di
+<sup>1</sup> Nelle zone particolarmente esposte ad eventi come valanghe, piene, frane o cadute di pietre i lavori devono essere eseguiti soltanto sotto una sorveglianza appropriata.
 
-lavoro vi sono installazioni che possono presentare un pericolo per le persone, in
-particolare impianti elettrici, impianti di trasporto, condotte, canali, pozzi, installazioni che presentano un pericolo di esplosione o contenenti sostanze tossiche.
-2 Se vi sono siffatte installazioni, occorre stabilire per scritto con il proprietario o
+<sup>2</sup> Occorre creare un’organizzazione che permetta di assicurare in ogni momento il salvataggio dei lavoratori.
 
-l’esercente le misure di sicurezza necessarie e indicare chi deve applicarle.
-3 Se l’esistenza di siffatte installazioni è scoperta soltanto dopo l’inizio dei lavori,
+<sup>3</sup> In caso di pericolo imminente, nessun lavoratore deve trovarsi nella zona di pericolo.
 
-questi ultimi devono essere immediatamente interrotti e possono essere ripresi solo
-dopo l’adozione delle misure necessarie.
-Art. 21
+<sup>4</sup> I lavori devono essere sospesi se le comunicazioni tra il posto di lavoro e il medico o l’ospedale più vicino sono interrotte e se anche l’intervento di un elicottero non è possibile.
 
-Linee elettriche di servizio
+## Sezione 7: Trasporto
 
-1 Per
+###### Art. 27
 
-l’approvvigionamento dei cantieri con energia devono essere osservate le
-prescrizioni legali e le regole riconosciute della tecnica.
+<sup>1</sup> Gli impianti adibiti al trasporto devono essere disposti e mantenuti in modo che gli operatori che li manovrano possano vedere direttamente ogni singolo posto servito. Se questo non è possibile a causa delle condizioni locali, si deve prevedere un sistema di comunicazione affidabile.
 
-2 Le prese elettriche con corrente di intensità nominale massima di 32 A utilizzate
+<sup>2</sup> La zona di pericolo sotto un montacarichi deve essere bloccata o assicurata da posti di segnalazione. Se una persona deve penetrare nella zona di pericolo, l’impianto deve precedentemente essere messo fuori servizio e assicurato.
 
-per l’alimentazione di apparecchi mobili devono essere obbligatoriamente equipaggiate di un interruttore a corrente di difetto con corrente nominale massima di scatto
-di 30 mA.
-7
+<sup>3</sup> Il trasporto di persone deve essere effettuato soltanto per mezzo di impianti e di apparecchi tecnici previsti a questo scopo dal fabbricante.
 
-832.311.141
+<sup>4</sup> L’organo di esecuzione competente può, su domanda scritta, autorizzare deroghe alla norma prescritta nel capoverso 3 per procedimenti di costruzione speciali o in singoli casi fondati.
 
-Prevenzione degli infortuni e delle malattie professionali
+# Capitolo 3: Lavori sui tetti
 
-Sezione 6: Ambiente di lavoro
-Art. 22
+## Sezione 1: Protezione contro le cadute dal bordo del tetto
 
-Qualità dell’aria
+###### Art. 28 In generale
 
-1 Misure che riducano le emissioni di sostanze tossiche come pure una ventilazione
+<sup>1</sup> Ai bordi dei tetti, compresi quelli a due spioventi, devono essere prese misure per evitare le cadute a partire da un’altezza di caduta di 3 m.
 
-naturale o artificiale devono assicurare che l’aria dei posti di lavoro contenga tra il
-19 e il 21 per cento in volume di ossigeno e che non vengano superati i valori limite
-delle sostanze tossiche presenti nell’aria ai sensi delle direttive sulle concentrazioni
-massime ammissibili nei posti di lavoro, in conformità all’articolo 50 capoverso 3
-OPI8.
-2 Le sostanze tossiche che si producono segnatamente negli scavi, nelle canalizza-
+<sup>2</sup> Per i tetti con diverse inclinazioni è determinante per le misure da prendere l’inclinazione del tetto al di sopra della gronda.
 
-zioni, nei pozzi, nelle gallerie o all’interno degli edifici devono essere espulse
-all’aria aperta, senza mettere in pericolo nessuno. La qualità dell’aria deve essere
-controllata regolarmente.
-3 Se la qualità dell’aria non può essere assicurata per mezzo delle misure secondo il
+###### Art. 29 Misure da prendere ai bordi del tetto
 
-capoverso 1, devono essere utilizzati apparecchi di protezione delle vie respiratorie.
-4 Se devono essere utilizzati apparecchi di protezione delle vie respiratorie con
+<sup>1</sup> Per i tetti la cui inclinazione è inferiore o uguale a 60° deve essere istallato un ponte da lattoniere secondo l’articolo 47.
 
-apporto artificiale di aria fresca, occorre impiegare lavoratori
-a.
+<sup>2</sup> Per i tetti con un’inclinazione fino a 10° si può rinunciare al ponte da lattoniere se è installata una protezione laterale continua secondo l’articolo 16 e se tutti i lavori possono essere eseguiti all’interno di questa protezione.
 
-idonei; e
+<sup>3</sup> Sui tetti con un’inclinazione tra 25° e 60° la protezione laterale del ponte da lattoniere deve essere installata come parete di protezione da copritetto conformemente all’articolo 48.
 
-b.
+<sup>4</sup> Sui tetti con un’inclinazione superiore a 60°, indipendentemente dall’altezza della gronda, i lavori possono essere effettuati soltanto a partire da un ponteggio o da piattaforme di lavoro mobili.
 
-debitamente istruiti all’utilizzazione di questi apparecchi.
+<sup>5</sup> Ai bordi del tetto, dal lato dei frontoni, devono essere istallati un parapetto e un corrente intermedio. Si può rinunciare a questo provvedimento se è installato un ponte da lattoniere continuo o se sono state prese misure di protezione equivalenti.
 
-Art. 23
+###### Art. 30 Distanza tra il ponte da lattoniere e la facciata
 
-Pericolo d’esplosione e d’incendio
+Se la distanza tra il piano di calpestio del ponte da lattoniere e la facciata è superiore a 30 cm, devono essere prese misure che permettano di evitare le cadute attraverso questa apertura.
 
-1 I lavori che comportano un pericolo d’incendio devono essere pianificati e eseguiti
+###### Art. 31 Parete di ritenuta sul tetto
 
-in modo che i posti di lavoro possano essere evacuati senza rischio in caso
-d’incendio.
-2 Mezzi e impianti di estinzione adattati alle diverse materie combustibili devono
+<sup>1</sup> Per lavori effettuati su tetti esistenti, al posto di un ponte da lattoniere può essere installata sul tetto una parete di ritenuta.
 
-essere a disposizione in immediata prossimità.
-3 Le zone esposte al pericolo d’esplosione devono essere bloccate e segnalate con un
+<sup>2</sup> La parete di ritenuta sul tetto è un dispositivo di protezione sulle superfici di copertura inclinate destinato a evitare le cadute delle persone che scivolano.
 
-cartello triangolare d’avvertimento.
-Art. 24
+<sup>2bis</sup> La parete di ritenuta sul tetto deve essere misurata in modo da resistere a una certa forza dinamica.[^12]
 
-Pericolo di annegamento
+<sup>3</sup> La parete di ritenuta sul tetto deve essere eretta a diretto contatto con la gronda, in modo da superarla di almeno 80 cm, avere un’altezza di almeno 100 cm ed essere solidamente fissata alla struttura portante.
 
-1 Si devono indossare giubbotti di salvataggio adeguati quando si lavora vicino,
+<sup>4</sup> Per lavori effettuati alla gronda di tetti con un’inclinazione maggiore di 40°, oltre all’installazione della parete di ritenuta vanno applicati ponteggi di ritenuta, reti o funi di sicurezza, oppure adottate altre misure di protezione equivalenti contro le cadute.
 
-dentro e sopra l’acqua, quando una caduta in acqua potrebbe comportare un pericolo
-di annegamento e durante i traghettamenti.
-2 Quando sono effettuati lavori vicino, dentro e sopra l’acqua corrente, occorre
+###### Art. 32 Lavori di esigua entità
 
-assicurarsi che i lavoratori non vengano trascinati via dalle acque, in particolare con
-dispositivi di ritenuta o imbarcazioni di salvataggio.
+<sup>1</sup>
 
-8
+Per lavori su un tetto di un’altezza di caduta superiore a 3 metri e di una durata totale inferiore a due giorni per una persona sono sufficienti le misure seguenti:
 
-8
+- a. per inclinazioni dei tetti fino a 40°: misure secondo l’articolo 19;
+- b. per inclinazioni dei tetti tra 40° e 60°: misure secondo l’articolo 19, inoltre occorre utilizzare scale da copritetto;
+- c. per inclinazioni dei tetti superiori a 60°: devono essere utilizzati ponti mobili o dispositivi di sicurezza equivalenti.[^13]
 
-RS 832.30
+<sup>2</sup> In caso di rischio di scivolamento, siffatte misure devono già essere prese a partire da un’altezza di caduta superiore a 2 m.
 
-Lavori di costruzione
+## Sezione 2: Protezione contro le cadute attraverso il tetto
 
-Art. 25
+###### Art. 33 In generale
 
-832.311.141
+<sup>1</sup>
 
-Rumore
+Occorre esaminare prima dell’inizio dei lavori se le superfici di copertura sono:
 
-Se misure tecniche e organizzative si dimostrano insufficienti a portare l’inquinamento fonico al di sotto del valore limite previsto dalle direttive sui valori ammissibili degli agenti fisici nei posti di lavoro, emanate in conformità all’articolo 50
-capoverso 3 OPI9, devono essere portati adeguati mezzi di protezione auricolari.
-Art. 26
+- a. resistenti alla rottura;
+- b. di resistenza limitata alla rottura;
+- c. non resistenti alla rottura.
 
-Pericoli straordinari
+<sup>2</sup> Se non è possibile dimostrare che le superfici di copertura sono resistenti alla rottura o di limitata resistenza alla rottura, devono essere adottate le corrispondenti misure di cui all’articolo 35.[^14]
 
-1 Nelle zone particolarmente esposte ad eventi come valanghe, piene, frane o cadute
+<sup>3</sup> Indipendentemente dall’altezza della caduta, alle aperture nella superficie di copertura occorre installare contro le cadute protezioni resistenti e solidamente fissate.[^15]
 
-di pietre i lavori devono essere eseguiti soltanto sotto una sorveglianza appropriata.
-2 Occorre creare un’organizzazione che permetta di assicurare in ogni momento il
+###### Art. 34 Superfici di copertura di resistenza limitata alla rottura
 
-salvataggio dei lavoratori.
-3 In caso di pericolo imminente, nessun lavoratore deve trovarsi nella zona di peri-
+<sup>1</sup> È vietato accedere con un salto sulle superfici di copertura di resistenza limitata alla rottura.
 
-colo.
-4 I lavori devono essere sospesi se le comunicazioni tra il posto di lavoro e il medico
+<sup>2</sup> È vietato erigervi scale e posarvi apparecchi e oggetti pesanti.
 
-o l’ospedale più vicino sono interrotte e se anche l’intervento di un elicottero non è
-possibile.
+<sup>3</sup> Queste superfici devono essere munite di passerelle se su di esse sono trasportati carichi pesanti.
 
-Sezione 7: Trasporto
-Art. 27
-1 Gli impianti adibiti al trasporto devono essere disposti e mantenuti in modo che gli
+<sup>4</sup> È vietato accedere a parti di elementi sporgenti della copertura quali lamiere o lastre ondulate.
 
-operatori che li manovrano possano vedere direttamente ogni singolo posto servito.
-Se questo non è possibile a causa delle condizioni locali, si deve prevedere un sistema di comunicazione affidabile.
-2 La zona di pericolo sotto un montacarichi deve essere bloccata o assicurata da posti
+###### Art. 35 Superfici di copertura non resistenti alla rottura
 
-di segnalazione. Se una persona deve penetrare nella zona di pericolo, l’impianto
-deve precedentemente essere messo fuori servizio e assicurato.
-3 Il trasporto di persone deve essere effettuato soltanto per mezzo di impianti e di
+<sup>1</sup> È permesso effettuare lavori su superfici di copertura non resistenti soltanto a partire da passerelle. Se non è tecnicamente possibile o se risulta sproporzionato montare passerelle, devono essere utilizzati ponteggi di ritenuta o reti di sicurezza a partire da un’altezza di caduta di 3 metri.[^16]
 
-apparecchi tecnici previsti a questo scopo dal fabbricante.
-4 L’organo di esecuzione competente può, su domanda scritta, autorizzare deroghe
+<sup>2</sup> Quando devono essere eseguiti lavori in prossimità di superfici di copertura non resistenti alla rottura, queste ultime devono essere isolate dalle zone di lavoro o munite di una copertura resistente alla rottura.
 
-alla norma prescritta nel capoverso 3 per procedimenti di costruzione speciali o in
-singoli casi fondati.
+###### Art. 36[^17] Montaggio di elementi di copertura
 
-9
+<sup>1</sup> Per montare elementi di copertura a partire da un’altezza di caduta di 3 metri devono essere installati ponteggi di ritenuta o reti di sicurezza su tutta la superficie.
 
-RS 832.30
+<sup>2</sup> Si può salire sugli elementi di copertura soltanto se sono fissati.
 
-9
+# Capitolo 4: Ponteggi
 
-832.311.141
+## Sezione 1: Disposizioni generali
 
-Prevenzione degli infortuni e delle malattie professionali
+###### Art. 37 Portata e resistenza
 
-Capitolo 3: Lavori sui tetti
-Sezione 1: Protezione contro le cadute dal bordo del tetto
-Art. 28
+<sup>1</sup> Devono essere utilizzati soltanto i ponteggi e gli elementi di ponteggi che soddisfano i requisiti dell’immissione in commercio secondo la legge federale del 12 giugno 2009[^18] sulla sicurezza dei prodotti.[^19]
 
-In generale
+<sup>2</sup>
 
-1 Ai bordi dei tetti, compresi quelli a due spioventi, devono essere prese misure per
+Devono poter sopportare tutte le forze che possono sollecitarle, anche durante il montaggio, l’adattamento e lo smontaggio, segnatamente:
 
-evitare le cadute a partire da un’altezza di caduta di 3 m.
-2 Per
+- a. il proprio peso;
+- b. i carichi utili;
+- c. le forze del vento;
+- d. il carico dovuto alla neve;
+- e. le forze dinamiche, come quelle che risultano da un salto, da una caduta o da vibrazioni;
+- f. le forze particolari che intervengono durante il montaggio, l’adattamento e lo smontaggio.
 
-i tetti con diverse inclinazioni è determinante per le misure da prendere
-l’inclinazione del tetto al di sopra della gronda.
-Art. 29
+<sup>3</sup> Su domanda, il datore di lavoro deve fornire la prova che le esigenze previste al capoverso 2 sono soddisfatte. A questo scopo può far capo al fabbricante del ponteggio.
 
-Misure da prendere ai bordi del tetto
+###### Art. 38 Elementi dei ponteggi
 
-1 Per i tetti la cui inclinazione è inferiore o uguale a 60° deve essere istallato un
+Gli elementi curvati, piegati, corrosi o danneggiati in altro modo dei ponteggi non devono essere utilizzati.
 
-ponte da lattoniere secondo l’articolo 47.
-2 Per i tetti con un’inclinazione fino a 10° si può rinunciare al ponte da lattoniere se
-
-è installata una protezione laterale continua secondo l’articolo 16 e se tutti i lavori
-possono essere eseguiti all’interno di questa protezione.
-3 Sui tetti con un’inclinazione tra 25° e 60° la protezione laterale del ponte da latto-
-
-niere deve essere installata come parete di protezione da copritetto conformemente
-all’articolo 48.
-4 Sui tetti con un’inclinazione superiore a 60°, indipendentemente dall’altezza della
-gronda, i lavori possono essere effettuati soltanto a partire da un ponteggio o da
-piattaforme di lavoro mobili.
-5 Ai bordi del tetto, dal lato dei frontoni, devono essere istallati un parapetto e un
-corrente intermedio. Si può rinunciare a questo provvedimento se è installato un
-ponte da lattoniere continuo o se sono state prese misure di protezione equivalenti.
-
-Art. 30
-
-Distanza tra il ponte da lattoniere e la facciata
-
-Se la distanza tra il piano di calpestio del ponte da lattoniere e la facciata è superiore
-a 30 cm, devono essere prese misure che permettano di evitare le cadute attraverso
-questa apertura.
-Art. 31
-
-Parete di ritenuta sul tetto
-
-1 Per lavori effettuati su tetti esistenti, al posto di un ponte da lattoniere può essere
-
-installata sul tetto una parete di ritenuta.
-2 La parete di ritenuta sul tetto è un dispositivo di protezione sulle superfici di coper-
-
-tura inclinate destinato a evitare le cadute delle persone che scivolano.
-3 La parete di ritenuta sul tetto deve essere eretta a diretto contatto con la gronda, in
-
-modo da superarla di almeno 80 cm, avere un’altezza di almeno 100 cm ed essere
-solidamente fissata alla struttura portante.
-
-10
-
-Lavori di costruzione
-
-832.311.141
-
-4 Per lavori effettuati alla gronda di tetti con un’inclinazione maggiore di 40°, oltre
-all’installazione della parete di ritenuta vanno applicati ponteggi di ritenuta, reti o
-funi di sicurezza, oppure adottate altre misure di protezione equivalenti contro le
-cadute.
-
-Art. 32
-
-Lavori di esigua entità
-
-1 Per lavori su un tetto di una durata totale inferiore a due giorni per una persona
-
-sono sufficienti le misure seguenti:
-a.
-
-per inclinazioni dei tetti fino a 25° e altezze di caduta superiori a 5 m devono
-essere prese misure di protezione contro le cadute secondo l’articolo 19. Se
-questo non è possibile, devono essere installati un parapetto e un corrente
-intermedio;
-
-b.
-
-per inclinazioni dei tetti tra 25° e 60° e altezze di caduta superiori a 3 m
-devono essere prese misure di protezione contro le cadute secondo l’articolo 19. Se l’inclinazione del tetto è superiore a 40°, occorre inoltre utilizzare scale da copritetto;
-
-c.
-
-per inclinazioni dei tetti superiori a 60° e altezze di caduta superiori a 3 m
-devono essere utilizzate piattaforme mobili o dispositivi di sicurezza equivalenti.
-
-2 In caso di rischio di scivolamento, siffatte misure devono già essere prese a partire
-
-da un’altezza di caduta superiore a 2 m.
-
-Sezione 2: Protezione contro le cadute attraverso il tetto
-Art. 33
-
-In generale
-
-1 Occorre esaminare prima dell’inizio dei lavori se le superfici di copertura sono:
-
-a.
-
-resistenti alla rottura;
-
-b.
-
-di resistenza limitata alla rottura;
-
-c.
-
-non resistenti alla rottura.
-
-2 Protezioni contro le cadute devono essere installate quando l’altezza di caduta
-
-all’interno dell’edificio supera i 5 m.
-3 Alle aperture nella superficie di copertura occorre installare protezioni contro le
-
-cadute, indipendentemente dall’altezza della caduta.
-Art. 34
-
-Superfici di copertura di resistenza limitata alla rottura
-
-1 È vietato accedere con un salto sulle superfici di copertura di resistenza limitata
-
-alla rottura.
-2 È vietato erigervi scale e posarvi apparecchi e oggetti pesanti.
-
-11
-
-832.311.141
-
-Prevenzione degli infortuni e delle malattie professionali
-
-3 Queste superfici devono essere munite di passerelle se su di esse sono trasportati
-
-carichi pesanti.
-4 È vietato accedere a parti di elementi sporgenti della copertura quali lamiere o
-
-lastre ondulate.
-Art. 35
-
-Superfici di copertura non resistenti alla rottura
-
-1 È permesso effettuare lavori su superfici di copertura non resistenti soltanto a
-
-partire da passerelle.
-2 Quando devono essere eseguiti lavori in prossimità di superfici di copertura non
-
-resistenti alla rottura, queste ultime devono essere isolate dalle zone di lavoro o
-munite di una copertura resistente alla rottura.
-Art. 36
-
-Montaggio di elementi di copertura
-
-1 Per montare elementi di copertura è permesso accedere alle superfici di copertura
-
-di resistenza limitata alla rottura o alle superfici di copertura non resistenti alla
-rottura camminando direttamente sugli elementi portanti e senza fare uso di passerelle, se la distanza tra gli elementi portanti non è superiore a 70 cm in una direzione.
-2 Si può salire sugli elementi di copertura soltanto se sono fissati.
-3 Sono considerati elementi portanti gli elementi di costruzione – in particolare
-
-travetti, travi e profilati – che restano stabili e resistenti anche quando vi si cammina
-sopra in un punto sfavorevole. Gli elementi della listonatura non sono considerati
-elementi portanti.
-
-Capitolo 4: Ponteggi
-Sezione 1: Disposizioni generali
-Art. 37
-
-Portata e resistenza
-
-1 Devono essere utilizzati soltanto i ponteggi e gli elementi di ponteggi che soddi-
-
-sfano i requisiti dell’immissione in commercio secondo la legge federale del
-12 giugno 200910 sulla sicurezza dei prodotti.11
-2 Devono poter sopportare tutte le forze che possono sollecitarle, anche durante il
-
-montaggio, l’adattamento e lo smontaggio, segnatamente:
-
-10
-11
-
-12
-
-a.
-
-il proprio peso;
-
-b.
-
-i carichi utili;
-
-c.
-
-le forze del vento;
-RS 930.11
-Nuovo testo giusta il n. II 10 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
-in vigore dal 1° lug. 2010 (RU 2010 2583).
-
-Lavori di costruzione
-
-832.311.141
-
-d.
-
-il carico dovuto alla neve;
-
-e.
-
-le forze dinamiche, come quelle che risultano da un salto, da una caduta o da
-vibrazioni;
-
-f.
-
-le forze particolari che intervengono durante il montaggio, l’adattamento e lo
-smontaggio.
-
-3 Su domanda, il datore di lavoro deve fornire la prova che le esigenze previste al
-
-capoverso 2 sono soddisfatte. A questo scopo può far capo al fabbricante del ponteggio.
-Art. 38
-
-Elementi dei ponteggi
-
-Gli elementi curvati, piegati, corrosi o danneggiati in altro modo dei ponteggi non
-devono essere utilizzati.
-Art. 39
-
-Stabilità
+###### Art. 39 Stabilità
 
 I ponteggi devono essere montati in modo che l’insieme delle componenti sia assicurato contro qualsiasi spostamento involontario.
-Art. 40
 
-Fondazioni
+###### Art. 40 Fondazioni
 
 I ponteggi devono poggiare su superfici resistenti e essere assicurati contro slittamenti. Se necessario devono essere previste costruzioni ausiliarie.
-Art. 41
 
-Ancoraggi
+###### Art. 41 Ancoraggi
 
-1 Il ponteggio deve essere ancorato all’edificio in modo da resistere agli sforzi di
+<sup>1</sup> Il ponteggio deve essere ancorato all’edificio in modo da resistere agli sforzi di trazione e di compressione o fissato in un altro modo adeguato, in particolare mediante il puntellamento e l’ancoraggio con cavi.
 
-trazione e di compressione o fissato in un altro modo adeguato, in particolare
-mediante il puntellamento e l’ancoraggio con cavi.
-2 Gli ancoraggi, i puntelli e i cavi devono essere installati o tolti man mano che è
-montato o smontato il ponteggio.
+<sup>2</sup> Gli ancoraggi, i puntelli e i cavi devono essere installati o tolti man mano che è montato o smontato il ponteggio.
 
-Art. 42
+###### Art. 42 Elementi estranei incorporati o annessi al ponteggio
 
-Elementi estranei incorporati o annessi al ponteggio
+Chiunque voglia incorporare o annettere al ponteggio elementi estranei qualsiasi, come montacarichi, argani o mensole, deve assicurarsi precedentemente che essi presentino una resistenza sufficiente e una stabilità atte a resistere alle forze supplementari prevedibili.
 
-Chiunque voglia incorporare o annettere al ponteggio elementi estranei qualsiasi,
-come montacarichi, argani o mensole, deve assicurarsi precedentemente che essi
-presentino una resistenza sufficiente e una stabilità atte a resistere alle forze supplementari prevedibili.
+## Sezione 2: Ponteggi da lavoro
 
-Sezione 2: Ponteggi da lavoro
-Art. 43
+###### Art. 43 Tipi
 
-Tipi
+<sup>1</sup>
 
-1 I ponteggi da lavoro sono costruzioni che creano superfici di lavoro adiacenti
+I ponteggi da lavoro sono costruzioni che creano superfici di lavoro adiacenti all’opera. Si distinguono i seguenti tipi di ponteggi da lavoro:
 
-all’opera. Si distinguono i seguenti tipi di ponteggi da lavoro:
+- a. ponteggi con tubi in acciaio (art. 50);
+- b. ponteggi standard (art. 51);
+- c. ponteggi in legno (art. 52);
+- d. ponteggi mobili su ruote (art. 53).
 
-13
+<sup>2</sup> È considerato ponteggio da lavoro usuale qualsiasi ponteggio costruito secondo le norme della tecnica e montato secondo le istruzioni del fabbricante.
 
-832.311.141
+<sup>3</sup> Le piattaforme mobili, le centinature e le strutture portanti non sono considerate ponteggi da lavoro.
 
-Prevenzione degli infortuni e delle malattie professionali
+###### Art. 44 Portata e larghezza del piano di calpestio
 
-a.
+Tenuto conto dei lavori da eseguire, vanno utilizzati soltanto ponteggi con la portata e la larghezza del piano di calpestio minime seguenti:
 
-ponteggi con tubi in acciaio (art. 50);
+|  | Carico utile <br>in kN per m<sup>2</sup> | Larghezza minima del piano di calpestio (anche tra i montanti) | Designazione |
+|---|---|---|---|
+| Lavori con materiale leggero, quali i lavori di intonacatura e di pittura | 2,00 | 60 cm | Ponteggio da lavoro leggero (ponteggio per lavori di intonacatura e di pittura) |
+| Lavori con deposito di materiali, quali i lavori da muratore | 3,00 | 90 cm | Ponteggio da lavoro pesante (ponteggio per lavori da muratore) |
+| Lavori con materiale pesante, quali la posa di elementi prefabbricati | 4,50 | 90 cm | Ponteggio da lavoro molto pesante (ponteggio per lavori da scalpellino) |
 
-b.
+###### Art. 45 Accessi ai posti di lavoro
 
-ponteggi standard (art. 51);
+<sup>1</sup> I ponti dei ponteggi devono disporre di accessi sicuri.
 
-c.
+<sup>2</sup> Ogni posto di lavoro deve disporre di un accesso situato a 25 m di distanza al massimo.
 
-ponteggi in legno (art. 52);
+<sup>3</sup> Sui ponteggi con un’altezza superiore a 25 m sono autorizzati soltanto i montacarichi previsti dal fabbricante anche per il trasporto di persone. Il montacarichi non sostituisce gli accessi necessari.
 
-d.
+<sup>4</sup> Le scale sono autorizzate come accessi esterni fino a un’altezza di caduta di 5 m.
 
-ponteggi mobili su ruote (art. 53).
+###### Art. 46 Ponti dei ponteggi
 
-2 È considerato ponteggio da lavoro usuale qualsiasi ponteggio costruito secondo le
-norme della tecnica e montato secondo le istruzioni del fabbricante.
-3 Le piattaforme mobili, le centinature e le strutture portanti non sono considerate
+<sup>1</sup> I ponti dei ponteggi da lavoro devono essere disposti a una distanza verticale massima di 2,3 m.
 
-ponteggi da lavoro.
-Art. 44
+<sup>2</sup> La distanza tra il piano di calpestio e la facciata non deve in alcuna fase di lavoro superare i 30 cm. Se questa condizione non può essere rispettata, occorre prendere misure complementari per evitare una caduta.
 
-Portata e larghezza del piano di calpestio
+###### Art. 47 Ponte di ponteggio al bordo del tetto (ponte da lattoniere)
 
-Tenuto conto dei lavori da eseguire, vanno utilizzati soltanto ponteggi con la portata
-e la larghezza del piano di calpestio minime seguenti:
-Carico utile
-in kN per m2
+<sup>1</sup> Il ponte da lattoniere è un ponte di ponteggio che permette di effettuare in condizioni di sicurezza lavori al bordo dei tetti e che di regola è montato sul ponteggio in modo sporgente.
 
-Larghezza minima Designazione
-del piano di calpestio
-(anche tra i montanti)
+<sup>2</sup> Quando l’altezza di caduta misurata a partire dalla gronda o dal bordo del tetto piano è superiore a 3 m, occorre installare un ponte di ponteggio (ponte da lattoniere) 1 m al massimo al di sotto di questi ultimi.
 
-Lavori con materiale
-leggero, quali i lavori di
-intonacatura e di pittura
+<sup>3</sup> Il piano di calpestio del ponte da lattoniere deve essere dimensionato in modo da resistere a una forza dinamica (caduta dal tetto).
 
-2,00
+<sup>4</sup> La protezione laterale del ponte da lattoniere deve situarsi almeno a 60 cm dalla gronda installata o dallo spigolo esterno del tetto; il suo parapetto superiore deve situarsi almeno 80 cm al di sopra del bordo del tetto.
 
-60 cm
+<sup>5</sup> Le distanze tra il parapetto e il corrente intermedio e la tavola fermapiedi non devono superare i 50 cm.
 
-Ponteggio da lavoro
-leggero (ponteggio per
-lavori di intonacatura e
-di pittura)
+###### Art. 48 Parete di protezione da copritetto
 
-Lavori con deposito di
-materiali, quali i lavori
-da muratore
+<sup>1</sup> La parete di protezione da copritetto è un dispositivo di protezione installato sul ponte da lattoniere per arrestare la caduta dal tetto di persone, oggetti o materiale.
 
-3,00
+<sup>2</sup> La parete di protezione da copritetto può comportare, al di sopra della gronda o del bordo del tetto, aperture fino a un’altezza di 25 cm e, al di sotto della gronda e del bordo del tetto, aperture fino a una superficie di 100 cm<sup>2</sup>.
 
-90 cm
+###### Art. 49 Utilizzazione e manutenzione
 
-Ponteggio da lavoro
-pesante (ponteggio per
-lavori da muratore)
+<sup>1</sup> Il ponteggio deve essere sottoposto ogni giorno ad un controllo visivo da parte dell’utente. Se presenta difetti, non deve essere utilizzato.
 
-Lavori con materiale
-pesante, quali la posa di
-elementi prefabbricati
+<sup>2</sup> I materiali superflui o pericolosi come detriti, neve e ghiaccio devono essere sgomberati dai piani di calpestio e dagli accessi.
 
-4,50
+<sup>3</sup> Il carico utile di un ponteggio da lavoro deve essere indicato in modo ben visibile su un cartello.
 
-90 cm
+###### Art. 50 Ponteggi con tubi in acciaio
 
-Ponteggio da lavoro
-molto pesante
-(ponteggio per lavori da
-scalpellino)
+<sup>1</sup> Devono essere utilizzati tubi d’acciaio con un diametro esterno di 48,3 mm e pareti di 3,2 o 4,0 mm di spessore.
 
-Art. 45
+<sup>2</sup> I montanti vanno disposti su due o più file. I tubi dei montanti devono essere raccordati per mezzo di perni di centraggio e di dispositivi di collegamento.
 
-Accessi ai posti di lavoro
+<sup>3</sup> I tubi orizzontali a una distanza verticale massima di 2 m devono essere fissati a ogni fila di montanti. Devono collegare almeno due campate e i loro raccordi devono essere collocati in modo alternato.
 
-1 I ponti dei ponteggi devono disporre di accessi sicuri.
-2 Ogni posto di lavoro deve disporre di un accesso situato a 25 m di distanza al
+<sup>4</sup> I ponteggi devono essere controventati in modo adeguato su tutta la loro altezza.
 
-massimo.
-3 Sui ponteggi con un’altezza superiore a 25 m sono autorizzati soltanto i montacari-
+<sup>5</sup> Un tubo trasversale fissato al montante deve essere collocato in ogni nodo formato dal montante e dal tubo orizzontale.
 
-chi previsti dal fabbricante anche per il trasporto di persone. Il montacarichi non
-sostituisce gli accessi necessari.
-4 Le scale sono autorizzate come accessi esterni fino a un’altezza di caduta di 5 m.
+<sup>6</sup> I tubi orizzontali e le diagonali devono essere fissati a tutti i montanti.
 
-Art. 46
+<sup>7</sup> Mensole di più di 30 cm di sporgenza possono essere fissate e sostenute soltanto nei nodi.
 
-Ponti dei ponteggi
+<sup>8</sup>
 
-1 I ponti dei ponteggi da lavoro devono essere disposti a una distanza verticale
+I ponteggi usuali con tubi in acciaio possono essere utilizzati come ponteggi per lavori di intonacatura e di pittura fino alle altezze seguenti:
 
-massima di 2,3 m.
+- a. con un solo ponte sporgente, come nel caso del ponte da lattoniere:
 
-14
+| Distanza tra i montanti fino a | Altezza massima (s = spessore della parete) |  |
+|---|---|---|
+|  | tubo s = 3,2 mm | tubo s = 4,0 mm |
+| 1,50 m | 45 m | 55 m |
+| 2,00 m | 35 m | 45 m |
+| 2,25 m | 30 m | 40 m |
+| 2,50 m | 25 m | 35 m |
+| 3,00 m | 20 m | 30 m |
 
-Lavori di costruzione
+- b. con mensole di 30 cm di sporgenza al massimo:
 
-832.311.141
+| Distanza tra i montanti fino a | Altezza massima (s = spessore della parete) |  |
+|---|---|---|
+|  | tubo s = 3,2 mm | tubo s = 4,0 mm |
+| 1,50 m | 20 m | 30 m |
+| 2,00 m | 18 m | 24 m |
+| 2,50 m | 15 m | 18 m |
+| 3,00 m | 12 m | 15 m |
 
-2 La distanza tra il piano di calpestio e la facciata non deve in alcuna fase di lavoro
-superare i 30 cm. Se questa condizione non può essere rispettata, occorre prendere
-misure complementari per evitare una caduta.
+- c. con mensole di 60 cm di sporgenza al massimo:
 
-Art. 47
+| Distanza tra i montanti fino a | Altezza massima (s = spessore della parete) |  |
+|---|---|---|
+|  | tubo s = 3,2 mm | tubo s = 4,0 mm |
+| 1,50 m | 12 m | 15 m |
+| 2,00 m | 8 m | 10 m |
 
-Ponte di ponteggio al bordo del tetto (ponte da lattoniere)
+<sup>9</sup> I ponteggi usuali con tubi d’acciaio possono essere utilizzati come ponteggi per lavori da muratore o da scalpellino con un solo ponte sporgente (p.es. ponte da lattoniere) e fino alle altezze seguenti:
 
-1 Il ponte da lattoniere è un ponte di ponteggio che permette di effettuare in condi-
+| Distanza tra i montanti fino a | Altezza massima (s = spessore della parete) |  |
+|---|---|---|
+|  | tubo s = 3,2 mm | tubo s = 4,0 mm |
+| 1,50 m | 20 m | 25 m |
+| 2,00 m | 17 m | 22 m |
+| 2,25 m | 15 m | 20 m |
+| 2,50 m | 12 m | 17 m |
 
-zioni di sicurezza lavori al bordo dei tetti e che di regola è montato sul ponteggio in
-modo sporgente.
-2 Quando l’altezza di caduta misurata a partire dalla gronda o dal bordo del tetto
+###### Art. 51 Ponteggi standard
 
-piano è superiore a 3 m, occorre installare un ponte di ponteggio (ponte da lattoniere) 1 m al massimo al di sotto di questi ultimi.
-3 Il piano di calpestio del ponte da lattoniere deve essere dimensionato in modo da
+<sup>1</sup> Vanno scrupolosamente osservate le istruzioni di montaggio del fabbricante, in particolare le indicazioni concernenti l’irrigidimento, gli ancoraggi, le congiunzioni di aperture nonché il montaggio del ponteggio negli angoli.
 
-resistere a una forza dinamica (caduta dal tetto).
-4 La protezione laterale del ponte da lattoniere deve situarsi almeno a 60 cm dalla
+<sup>2</sup> I ponteggi standard usuali possono essere montati fino alle altezze seguenti:
 
-gronda installata o dallo spigolo esterno del tetto; il suo parapetto superiore deve
-situarsi almeno 80 cm al di sopra del bordo del tetto.
-5 Le distanze tra il parapetto e il corrente intermedio e la tavola fermapiedi non
+| Telai-montanti<br>di 48,3 mm di diametro esterno<br><br>s = spessore della parete del tubo in mm | Altezza massima in m |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+|  | Ponteggio per lavori di intonacatura o di pittura | Ponteggio per lavori da muratore | Ponteggio per lavori da scalpellino |  |  |  |  |
+|  | con <br>mensola <br>di 60 cm | con <br>mensola <br>di 30 cm | massimo<br>1 mensola | con <br>mensole <br>di 30 cm | massimo<br>1 mensola | con <br>mensole <br>di 30 cm | massimo<br>1 mensola |
+| Acciaio, s = 3,2 | 20 | 30 | 50 | 20 | 30 | 15 | 25 |
+| Alluminio, <br>s = 4,0 | 14 | 20 | 30 | 12 | 20 | 10 | 15 |
 
-devono superare i 50 cm.
-Art. 48
+###### Art. 52 Ponteggi in legno
 
-Parete di protezione da copritetto
+<sup>1</sup> La distanza tra le antenne verticali non deve essere superiore a 3 m.
 
-1 La parete di protezione da copritetto è un dispositivo di protezione installato sul
+<sup>2</sup> Il diametro dell’antenna al livello dell’ultimo ponte deve essere almeno di 8 cm.
 
-ponte da lattoniere per arrestare la caduta dal tetto di persone, oggetti o materiale.
-2 La parete di protezione da copritetto può comportare, al di sopra della gronda o del
+<sup>3</sup> Ogni antenna deve essere fissata in modo da resistere alla trazione e alla compressione.
 
-bordo del tetto, aperture fino a un’altezza di 25 cm e, al di sotto della gronda e del
-bordo del tetto, aperture fino a una superficie di 100 cm2.
-Art. 49
+<sup>4</sup> Ai ponteggi a mensole devono essere applicate longarine orizzontali a intervalli di 6 m al massimo.
 
-Utilizzazione e manutenzione
+<sup>5</sup> Ai ponteggi a barotti deve essere applicata una longarina con un diametro minimo di 12 cm direttamente sotto ogni ponte.
 
-1 Il ponteggio deve essere sottoposto ogni giorno ad un controllo visivo da parte
+<sup>6</sup> Le facciate del ponteggio di più di 8 m di altezza devono essere controventate da diagonali disposte a croce.
 
-dell’utente. Se presenta difetti, non deve essere utilizzato.
-2I
+<sup>7</sup> Come ponteggio per lavori di intonacatura e di pittura è ammesso un ponteggio in legno soltanto fino a un’altezza di 12 m.
 
-materiali superflui o pericolosi come detriti, neve e ghiaccio devono essere
-sgomberati dai piani di calpestio e dagli accessi.
+<sup>8</sup> Come ponteggio per lavori da muratore o da scalpellino può essere montato soltanto un ponteggio in legno fino all’altezza raggiunta con una sola antenna.
 
-3 Il carico utile di un ponteggio da lavoro deve essere indicato in modo ben visibile
+###### Art. 53 Ponteggi mobili su ruote
 
-su un cartello.
-Art. 50
+<sup>1</sup> Prima dell’utilizzazione i ponteggi mobili su ruote devono essere controllati per accertarne la stabilità, tenendo conto del genere di lavori da eseguire e delle condizioni del suolo.
 
-Ponteggi con tubi in acciaio
+<sup>2</sup> Devono essere assicurati contro qualsiasi spostamento involontario. Durante lo spostamento nessuno deve trovarsi sul ponteggio mobile.
 
-1 Devono essere utilizzati tubi d’acciaio con un diametro esterno di 48,3 mm e pareti
+## Sezione 3: Ponteggi di ritenuta
 
-di 3,2 o 4,0 mm di spessore.
-2 I montanti vanno disposti su due o più file. I tubi dei montanti devono essere
+###### Art. 54
 
-raccordati per mezzo di perni di centraggio e di dispositivi di collegamento.
+<sup>1</sup> I ponteggi di ritenuta devono essere installati in modo tale che le persone, gli oggetti o i materiali non possano cadere più in basso di 3 m.
 
-15
+<sup>2</sup> La sporgenza orizzontale minima del ponteggio di ritenuta è in funzione dell’altezza di caduta possibile:
 
-832.311.141
+| Altezza possibile di caduta | Sporgenza orizzontale minima |
+|---|---|
+| fino a 2 m | 1,50 m |
+| fino a 3 m | 1,80 m |
 
-Prevenzione degli infortuni e delle malattie professionali
+<sup>3</sup> Dal lato del vuoto deve essere installata una protezione laterale contro le cadute secondo l’articolo 15.
 
-3 I tubi orizzontali a una distanza verticale massima di 2 m devono essere fissati a
+# Capitolo 5: Lavori di costruzione in scavi, pozzi e scavi di fondazione
 
-ogni fila di montanti. Devono collegare almeno due campate e i loro raccordi devono essere collocati in modo alternato.
-4 I ponteggi devono essere controventati in modo adeguato su tutta la loro altezza.
-5 Un tubo trasversale fissato al montante deve essere collocato in ogni nodo formato
+###### Art. 55 In generale
 
-dal montante e dal tubo orizzontale.
-6 I tubi orizzontali e le diagonali devono essere fissati a tutti i montanti.
-7 Mensole di più di 30 cm di sporgenza possono essere fissate e sostenute soltanto
+<sup>1</sup> Gli scavi, i pozzi e gli scavi di fondazione devono essere configurati in modo tale che nessuno venga messo in pericolo da smottamenti o dalla caduta di materiale.
 
-nei nodi.
-8 I ponteggi usuali con tubi in acciaio possono essere utilizzati come ponteggi per
+<sup>2</sup> Gli scavi, i pozzi e gli scavi di fondazione con oltre 1,5 m di profondità non puntellati devono essere inclinati a scarpata conformemente all’articolo 56 o assicurati da ulteriori provvedimenti adeguati.
 
-lavori di intonacatura e di pittura fino alle altezze seguenti:
-a.
+<sup>3</sup>
 
-con un solo ponte sporgente, come nel caso del ponte da lattoniere:
-Distanza tra i montanti fino a
+Scavi e pozzi devono essere configurati in modo tale che la luce misurata sul fondo consenta di lavorare sicuri. Per la posa delle condutture, la luce dello scavo, se accessibile, deve misurare:
 
-1,50 m
-2,00 m
-2,25 m
-2,50 m
-3,00 m
-b.
+- a. almeno 40 cm più del diametro esterno della conduttura (misura nominale più lo spessore delle pareti); e
+- b. almeno 60 cm, a partire da una profondità di scavo di 1 m.
 
-tubo s = 3,2 mm
+<sup>4</sup> La larghezza del posto di lavoro negli scavi di fondazione deve essere pari ad almeno 60 cm in ogni fase della costruzione.
 
-tubo s = 4,0 mm
+<sup>5</sup> In presenza di una puntellatura, i bordi degli scavi devono essere lasciati liberi orizzontalmente su una larghezza di almeno 0,5 m, mentre in presenza di una scarpata la larghezza dev’essere di almeno 1,0 m.
 
-45 m
-35 m
-30 m
-25 m
-20 m
+<sup>6</sup> I depositi di materiale da costruzione e di sterro devono essere realizzati in modo tale da non costituire un pericolo per nessuno.
 
-55 m
-45 m
-40 m
-35 m
-30 m
+<sup>7</sup> Le scale a pioli e a gradini installate nei pozzi e negli scavi di fondazione devono essere interrotte da pianerottoli intermedi distanti al massimo 5 m in linea verticale. Le scale a pioli devono essere disposte in modo da non continuare mai lungo lo stesso corso.
 
-con mensole di 30 cm di sporgenza al massimo:
-Distanza tra i montanti fino a
+<sup>8</sup> Per evitare di oltrepassare il ciglio di scavi, fosse, pozzi o scarpate, in prossimità delle vie di circolazione e dei punti di scarico dei materiali occorre adottare le misure necessarie, in particolare limitare la velocità e regolare la circolazione in modo adeguato con cartelli, sbarramenti, delimitatori della corsa dei veicoli.
 
-1,50 m
-2,00 m
-2,50 m
-3,00 m
-c.
+###### Art. 56 Scarpate
 
-Altezza massima (s = spessore della parete)
+<sup>1</sup> Le pendenze delle scarpate devono essere adeguate alla stabilità del terreno.
 
-Altezza massima (s = spessore della parete)
-tubo s = 3,2 mm
+<sup>2</sup> Se la stabilità del terreno dovesse essere compromessa da influssi atmosferici quali intense precipitazioni o disgelo si devono prendere provvedimenti adeguati.
 
-tubo s = 4,0 mm
+<sup>3</sup> Tanto nella roccia che richiede l’uso di esplosivo quanto nella roccia omogenea che può essere abbattuta con mezzi meccanici (come l’arenaria o la marna) le pareti possono essere strutturate in verticale.
 
-20 m
-18 m
-15 m
-12 m
+<sup>4</sup>
 
-30 m
-24 m
-18 m
-15 m
+Si deve fornire una prova di sicurezza qualora:
 
-con mensole di 60 cm di sporgenza al massimo:
-Distanza tra i montanti fino a
+- a.
+  non si possano osservare i seguenti rapporti tra verticale ed orizzontale:
+  - 1. al massimo 3 : 1 nei terreni resistenti ben compatti e resistenti;
+  - 2. al massimo 2 : 1 nei terreni mediamente resistenti ma ancora stabili;
+  - 3. al massimo 1 : 1 nei terreni franosi;
+- b. la scarpata sia più alta di 4 m;
+- c. la scarpata debba molto probabilmente essere sollecitata da carichi supplementari quali veicoli, macchine edili o depositi di materiale;
+- d. vi siano infiltrazioni d’acqua pensile oppure se il piede delle scarpate si trova in corrispondenza dell’acqua freatica.
 
-1,50 m
-2,00 m
+###### Art. 57 Puntellature
 
-Altezza massima (s = spessore della parete)
-tubo s = 3,2 mm
+<sup>1</sup> Le puntellature devono resistere ai carichi e alle sollecitazioni prevedibili ed essere realizzate secondo le regole della tecnica.
 
-tubo s = 4,0 mm
+<sup>2</sup> Per quanto riguarda il dimensionamento delle puntellature, si deve tenere conto di eventuali carichi supplementari rappresentati da veicoli, macchine edili e depositi (materiale di sterro, materiali vari, apparecchiature).
 
-12 m
-8m
+<sup>3</sup> Le puntellature devono essere eseguite in modo tale che i tratti di parete vicini non puntellati non costituiscano un pericolo per nessuno.
 
-15 m
-10 m
+<sup>4</sup> La parte inferiore delle pareti dello scavo può anche non essere puntellata fino a 80 cm di altezza, a seconda del tipo di terreno.
 
-9 I ponteggi usuali con tubi d’acciaio possono essere utilizzati come ponteggi per
+<sup>5</sup> In corrispondenza di terreni resistenti gli elementi della puntellatura non devono distare più di 20 cm l’uno dall’altro.
 
-lavori da muratore o da scalpellino con un solo ponte sporgente (p.es. ponte da
-lattoniere) e fino alle altezze seguenti:
+<sup>6</sup> Gli spazi vuoti dietro le pareti di sostegno devono essere immediatamente e accuratamente riempiti.
 
-16
+<sup>7</sup> Le puntellature devono superare di almeno 15 cm il bordo dello scavo.
 
-832.311.141
+<sup>8</sup> Durante il montaggio e lo smontaggio delle puntellature e il riempimento dello scavo nessuno deve trovarsi in zona pericolosa o in spazi non protetti.
 
-Lavori di costruzione
+<sup>9</sup> Gli scavi realizzati verticalmente a un livello inferiore rispetto alla scarpata devono essere puntellati lungo tutta la loro altezza. Fanno eccezione gli scavi realizzati nella roccia di cui all’articolo 56 capoverso 3.[^20]
 
-Distanza tra i montanti fino a
+###### Art. 58 Consolidamento del terreno
 
-Altezza massima (s = spessore della parete)
-tubo s = 3,2 mm
+<sup>1</sup> Il consolidamento del terreno mediante iniezione, stabilizzazione in gunite o calcestruzzo proiettato o congelamento artificiale deve essere eseguito sulla base di un certificato di stabilità.
 
-tubo s = 4,0 mm
+<sup>2</sup> I controlli e le misurazioni necessari devono essere eseguiti secondo le istruzioni di una persona competente, e verificati da quest’ultima.
 
-1,50 m
-2,00 m
-2,25 m
-2,50 m
+###### Art. 59 Sottoscavi
 
-20 m
-17 m
-15 m
-12 m
+<sup>1</sup> Tutto ciò che sporge rispetto alle scarpate o alle pareti di scavo deve essere immediatamente rimosso.
 
-25 m
-22 m
-20 m
-17 m
+<sup>2</sup> Gli elementi rimossi, come parti costruttive, linee elettriche di servizio, cordoni, bordure, parti di manto stradale, massi erratici, pietre libere, alberi, radici, ecc. vanno assicurati.
 
-Art. 51
+# Capitolo 6: Lavori di smantellamento
 
-Ponteggi standard
+###### Art. 60 In generale[^21]
 
-1 Vanno scrupolosamente osservate le istruzioni di montaggio del fabbricante, in
+<sup>1</sup> Prima d’iniziare i lavori occorre valutare i rischi in termini di sicurezza e di salute.
 
-particolare le indicazioni concernenti l’irrigidimento, gli ancoraggi, le congiunzioni
-di aperture nonché il montaggio del ponteggio negli angoli.
-2 I ponteggi standard usuali possono essere montati fino alle altezze seguenti:
-Telai-montanti
-di 48,3 mm di diametro
-esterno
+<sup>2</sup>
 
-Altezza massima in m
-Ponteggio per lavori di intonacatura o Ponteggio per lavori da
-di pittura
-muratore
+Bisogna prendere le misure necessarie per impedire che:
 
-Ponteggio per lavori da
-scalpellino
+- a. i lavoratori possano cadere;
+- b. elementi costruttivi crollino accidentalmente;
+- c. i lavoratori vengano a contatto con materiali quali polvere, asbesto, bifenile policlorato (PCB), gas oppure con sostanze chimiche o radiazioni che possano nuocere alla loro salute;
+- d. i lavoratori vengano colpiti da materiale vagante o staccatosi in seguito a caduta o crollo;
+- e. i lavoratori vengano messi in pericolo dall’instabilità di opere vicine, dagli impianti esistenti, da condutture di servizio danneggiate o dall’improvvisa rottura di funi traenti;
+- f. i lavoratori vengano messi in pericolo da incendi o esplosioni.
 
-con
-mensola
-di 60 cm
+<sup>3</sup> L’accesso alle zone pericolose deve essere impedito con pareti di protezione, sbarramenti o posti di sorveglianza. In particolare, si deve tenere conto dei pericoli legati alla rottura delle funi e agli schizzi di materiale.
 
-con
-mensola
-di 30 cm
+<sup>4</sup> I lavori possono essere eseguiti solo sotto la continua sorveglianza di una persona competente.
 
-massimo
-1 mensola
+###### Art. 60a[^22] Obbligo di annunciare i lavori di risanamento dei materiali di costruzione all’amianto
 
-con
-mensole
-di 30 cm
+<sup>1</sup>
 
-massimo
-1 mensola
+I datori di lavoro sono tenuti ad annunciare all’Istituto nazionale svizzero di assicurazione contro gli infortuni (INSAI), prima della loro esecuzione, i lavori seguenti:
 
-con
-mensole
-di 30 cm
+- a.
+  eliminazione completa o parziale di:
+  - 1. rivestimenti in amianto floccato;
+  - 2. rivestimenti di pavimenti e pareti a base di amianto a partire da una superficie di 5 m<sup>2</sup>;
+  - 3. lastre di materiale leggero da costruzione all’amianto a partire da una superficie di 2 m<sup>2</sup>.
+- b.
+  lavori di demolizione e di trasformazione di costruzioni o parti di costruzioni che presentano:
+  - 1. rivestimenti in amianto floccato;
+  - 2. rivestimenti di pavimenti e pareti a base di amianto a partire da una superficie di 5 m<sup>2</sup>;
+  - 3. lastre di materiale leggero da costruzione all’amianto a partire da una superficie di 2 m<sup>2</sup>.
 
-massimo
-1 mensola
+<sup>2</sup> L’INSAI fissa il termine entro il quale l’avviso dev’essere notificato e ne determina la forma, previa consultazione delle organizzazioni interessate.
 
-Acciaio, s = 3,2
+###### Art. 60b[^23] Ditte riconosciute specializzate in bonifiche da amianto
 
-20
+<sup>1</sup> I lavori nei quali fibre di amianto pericolose per la salute sono liberate in grandi quantità possono essere eseguiti solo da ditte riconosciute specializzate in bonifiche da amianto.
 
-30
+<sup>2</sup>
 
-50
+L’INSAI riconosce tali ditte se queste:
 
-20
+- a. impiegano uno specialista per le bonifiche da amianto secondo l’articolo 60*c* e garantiscono che tale specialista sia presente ai lavori di bonifica da amianto o li sorvegli;
+- b. impiegano lavoratori formati per tali lavori secondo l’articolo 8 capoverso 1 OPI[^24] e annunciati all’INSAI secondo il titolo quarto (prevenzione nel settore della medicina del lavoro) dell’OPI;
+- c. dispongono delle attrezzature di lavoro necessarie e di una pianificazione della loro manutenzione;
+- d. garantiscono l’osservanza del diritto applicabile, segnatamente della presente ordinanza.
 
-30
+<sup>3</sup> Se queste condizioni non sono più soddisfatte, l’INSAI può revocare il riconoscimento.
 
-15
+###### Art. 60c[^25] Qualifiche degli specialisti in bonifiche da amianto
 
-25
+Gli specialisti in bonifiche da amianto devono poter segnatamente provare le loro conoscenze nei seguenti ambiti:
 
-Alluminio,
-s = 4,0
+- a. conoscenze di base in materia di sicurezza sul lavoro e di protezione della salute;
+- b. metodi di eliminazione, con esigua dispersione di polvere, di amianto debolmente agglomerato;
+- c. impiego appropriato dei dispositivi di protezione individuale e altre attrezzature di lavoro;
+- d. elaborazione di un piano di lavoro;
+- e. tenuta di un giornale di cantiere;
+- f. direzione e istruzione dei lavoratori sui cantieri.
 
-14
+# Capitolo 7: Lavori in sotterraneo
 
-20
+###### Art. 61 Obbligo di notifica
 
-30
+<sup>1</sup> I datori di lavoro sono tenuti a notificare all’INSAI tutti i lavori in sotterraneo prima della loro esecuzione.[^26]
 
-12
+<sup>2</sup> Non sono soggetti all’obbligo di notifica i lavori di controllo e di manutenzione delle gallerie esistenti e quelli eseguiti all’interno delle gallerie.
 
-20
+<sup>3</sup> L’INSAI stabilisce la forma e il termine di presentazione dell’avviso dopo aver consultato le organizzazioni interessate.
 
-10
+###### Art. 62 Piano di sicurezza e di protezione della salute
 
-15
+Prima di iniziare i lavori in sotterraneo, il datore di lavoro deve disporre di un piano di sicurezza e di protezione della salute in forma scritta. In questo piano devono essere disciplinate l’organizzazione d’emergenza e l’applicazione degli articoli 63–73.
 
-s = spessore della
-parete del tubo in mm
-
-Art. 52
-
-Ponteggi in legno
-
-1 La distanza tra le antenne verticali non deve essere superiore a 3 m.
-2 Il diametro dell’antenna al livello dell’ultimo ponte deve essere almeno di 8 cm.
-3 Ogni antenna deve essere fissata in modo da resistere alla trazione e alla compressione.
-4 Ai ponteggi a mensole devono essere applicate longarine orizzontali a intervalli di
-
-6 m al massimo.
-5 Ai ponteggi a barotti deve essere applicata una longarina con un diametro minimo
-
-di 12 cm direttamente sotto ogni ponte.
-6 Le facciate del ponteggio di più di 8 m di altezza devono essere controventate da
-
-diagonali disposte a croce.
-7 Come ponteggio per lavori di intonacatura e di pittura è ammesso un ponteggio in
-
-legno soltanto fino a un’altezza di 12 m.
-8 Come ponteggio per lavori da muratore o da scalpellino può essere montato soltan-
-
-to un ponteggio in legno fino all’altezza raggiunta con una sola antenna.
-
-17
-
-832.311.141
-Art. 53
-
-Prevenzione degli infortuni e delle malattie professionali
-
-Ponteggi mobili su ruote
-
-1 Prima dell’utilizzazione i ponteggi mobili su ruote devono essere controllati per
-
-accertarne la stabilità, tenendo conto del genere di lavori da eseguire e delle condizioni del suolo.
-2 Devono essere assicurati contro qualsiasi spostamento involontario. Durante lo
-
-spostamento nessuno deve trovarsi sul ponteggio mobile.
-
-Sezione 3: Ponteggi di ritenuta
-Art. 54
-1 I ponteggi di ritenuta devono essere installati in modo tale che le persone, gli
-
-oggetti o i materiali non possano cadere più in basso di 3 m.
-2 La
-
-sporgenza orizzontale minima del ponteggio di ritenuta è in funzione
-dell’altezza di caduta possibile:
-
-Altezza possibile di caduta
-
-Sporgenza orizzontale minima
-
-fino a 2 m
-fino a 3 m
-
-1,50 m
-1,80 m
-
-3 Dal lato del vuoto deve essere installata una protezione laterale contro le cadute
-
-secondo l’articolo 15.
-
-Capitolo 5: Lavori di costruzione in scavi, pozzi e scavi di fondazione
-Art. 55
-
-In generale
-
-1 Gli scavi, i pozzi e gli scavi di fondazione devono essere configurati in modo tale
-
-che nessuno venga messo in pericolo da smottamenti o dalla caduta di materiale.
-2 Gli scavi, i pozzi e gli scavi di fondazione con oltre 1,5 m di profondità non puntel-
-
-lati devono essere inclinati a scarpata conformemente all’articolo 56 o assicurati da
-ulteriori provvedimenti adeguati.
-3 Scavi e pozzi devono essere configurati in modo tale che la luce misurata sul fondo
-
-consenta di lavorare sicuri. Per la posa delle condutture, la luce dello scavo, se
-accessibile, deve misurare:
-a.
-
-almeno 40 cm più del diametro esterno della conduttura (misura nominale
-più lo spessore delle pareti); e
-
-b.
-
-almeno 60 cm, a partire da una profondità di scavo di 1 m.
-
-4 La larghezza del posto di lavoro negli scavi di fondazione deve essere pari ad
-
-almeno 60 cm in ogni fase della costruzione.
-
-18
-
-Lavori di costruzione
-
-832.311.141
-
-5 In presenza di una puntellatura, i bordi degli scavi devono essere lasciati liberi
-
-orizzontalmente su una larghezza di almeno 0,5 m, mentre in presenza di una scarpata la larghezza dev’essere di almeno 1,0 m.
-6 I depositi di materiale da costruzione e di sterro devono essere realizzati in modo
-
-tale da non costituire un pericolo per nessuno.
-7 Le scale a pioli e a gradini installate nei pozzi e negli scavi di fondazione devono
-
-essere interrotte da pianerottoli intermedi distanti al massimo 5 m in linea verticale.
-Le scale a pioli devono essere disposte in modo da non continuare mai lungo lo
-stesso corso.
-8 Per evitare di oltrepassare il ciglio di scavi, fosse, pozzi o scarpate, in prossimità
-
-delle vie di circolazione e dei punti di scarico dei materiali occorre adottare le misure necessarie, in particolare limitare la velocità e regolare la circolazione in modo
-adeguato con cartelli, sbarramenti, delimitatori della corsa dei veicoli.
-Art. 56
-
-Scarpate
-
-1 Le pendenze delle scarpate devono essere adeguate alla stabilità del terreno.
-2 Se la stabilità del terreno dovesse essere compromessa da influssi atmosferici quali
-
-intense precipitazioni o disgelo si devono prendere provvedimenti adeguati.
-3 Tanto nella roccia che richiede l’uso di esplosivo quanto nella roccia omogenea
-
-che può essere abbattuta con mezzi meccanici (come l’arenaria o la marna) le pareti
-possono essere strutturate in verticale.
-4 Si deve fornire una prova di sicurezza qualora:
-
-a.
-
-non si possano osservare i seguenti rapporti tra verticale ed orizzontale:
-1. al massimo 3 : 1 nei terreni resistenti ben compatti e resistenti;
-2. al massimo 2 : 1 nei terreni mediamente resistenti ma ancora stabili;
-3. al massimo 1 : 1 nei terreni franosi;
-
-b.
-
-la scarpata sia più alta di 4 m;
-
-c.
-
-la scarpata debba molto probabilmente essere sollecitata da carichi supplementari quali veicoli, macchine edili o depositi di materiale;
-
-d.
-
-vi siano infiltrazioni d’acqua pensile oppure se il piede delle scarpate si trova in corrispondenza dell’acqua freatica.
-
-Art. 57
-
-Puntellature
-
-1 Le puntellature devono resistere ai carichi e alle sollecitazioni prevedibili ed essere
-
-realizzate secondo le regole della tecnica.
-2 Per quanto riguarda il dimensionamento delle puntellature, si deve tenere conto di
-
-eventuali carichi supplementari rappresentati da veicoli, macchine edili e depositi
-(materiale di sterro, materiali vari, apparecchiature).
-3 Le puntellature devono essere eseguite in modo tale che i tratti di parete vicini non
-
-puntellati non costituiscano un pericolo per nessuno.
-19
-
-832.311.141
-
-Prevenzione degli infortuni e delle malattie professionali
-
-4 La parte inferiore delle pareti dello scavo può anche non essere puntellata fino a
-
-80 cm di altezza, a seconda del tipo di terreno.
-5 In corrispondenza di terreni resistenti gli elementi della puntellatura non devono
-
-distare più di 20 cm l’uno dall’altro.
-6 Gli spazi vuoti dietro le pareti di sostegno devono essere immediatamente e accu-
-
-ratamente riempiti.
-7 Le puntellature devono superare di almeno 15 cm il bordo dello scavo.
-8 Durante il montaggio e lo smontaggio delle puntellature e il riempimento dello
-
-scavo nessuno deve trovarsi in zona pericolosa o in spazi non protetti.
-9 Gli scavi realizzati verticalmente a un livello inferiore rispetto alla scarpata devono
-
-essere puntellati lungo tutta la loro altezza. Fanno eccezione gli scavi realizzati nella
-roccia di cui all’articolo 56 capoverso 2.
-Art. 58
-
-Consolidamento del terreno
-
-1 Il consolidamento del terreno mediante iniezione, stabilizzazione in gunite o calce-
-
-struzzo proiettato o congelamento artificiale deve essere eseguito sulla base di un
-certificato di stabilità.
-2 I controlli e le misurazioni necessari devono essere eseguiti secondo le istruzioni di
-
-una persona competente, e verificati da quest’ultima.
-Art. 59
-
-Sottoscavi
-
-1 Tutto ciò che sporge rispetto alle scarpate o alle pareti di scavo deve essere imme-
-
-diatamente rimosso.
-2 Gli elementi rimossi, come parti costruttive, linee elettriche di servizio, cordoni,
-
-bordure, parti di manto stradale, massi erratici, pietre libere, alberi, radici, ecc.
-vanno assicurati.
-
-Capitolo 6: Lavori di smantellamento
-Art. 60
-
-In generale12
-
-1 Prima d’iniziare i lavori occorre valutare i rischi in termini di sicurezza e di salute.
-2 Bisogna prendere le misure necessarie per impedire che:
-
-12
-
-20
-
-a.
-
-i lavoratori possano cadere;
-
-b.
-
-elementi costruttivi crollino accidentalmente;
-
-c.
-
-i lavoratori vengano a contatto con materiali quali polvere, asbesto, bifenile
-policlorato (PCB), gas oppure con sostanze chimiche o radiazioni che possano nuocere alla loro salute;
-Introdotto dal n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 3685).
-
-Lavori di costruzione
-
-832.311.141
-
-d.
-
-i lavoratori vengano colpiti da materiale vagante o staccatosi in seguito a
-caduta o crollo;
-
-e.
-
-i lavoratori vengano messi in pericolo dall’instabilità di opere vicine, dagli
-impianti esistenti, da condutture di servizio danneggiate o dall’improvvisa
-rottura di funi traenti;
-
-f.
-
-i lavoratori vengano messi in pericolo da incendi o esplosioni.
-
-3 L’accesso alle zone pericolose deve essere impedito con pareti di protezione, sbar-
-
-ramenti o posti di sorveglianza. In particolare, si deve tenere conto dei pericoli legati
-alla rottura delle funi e agli schizzi di materiale.
-4 I lavori possono essere eseguiti solo sotto la continua sorveglianza di una persona
-
-competente.
-Art. 60a13
-
-Obbligo di annunciare i lavori di risanamento dei materiali
-di costruzione all’amianto
-
-1 I datori di lavoro sono tenuti ad annunciare all’Istituto nazionale svizzero di assicu-
-
-razione contro gli infortuni (INSAI), prima della loro esecuzione, i lavori seguenti:
-a.
-
-eliminazione completa o parziale di:
-1. rivestimenti in amianto floccato;
-2. rivestimenti di pavimenti e pareti a base di amianto a partire da una
-superficie di 5 m2;
-3. lastre di materiale leggero da costruzione all’amianto a partire da una
-superficie di 2 m2.
-
-b.
-
-lavori di demolizione e di trasformazione di costruzioni o parti di costruzioni
-che presentano:
-1. rivestimenti in amianto floccato;
-2. rivestimenti di pavimenti e pareti a base di amianto a partire da una
-superficie di 5 m2;
-3. lastre di materiale leggero da costruzione all’amianto a partire da una
-superficie di 2 m2.
-
-2 L’INSAI fissa il termine entro il quale l’avviso dev’essere notificato e ne determi-
-
-na la forma, previa consultazione delle organizzazioni interessate.
-Art. 60b14
-
-Ditte riconosciute specializzate in bonifiche da amianto
-
-1 I lavori nei quali fibre di amianto pericolose per la salute sono liberate in grandi
-
-quantità possono essere eseguiti solo da ditte riconosciute specializzate in bonifiche
-da amianto.
-
-13
-14
-
-Introdotto dal n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 3685).
-Introdotto dal n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 3685).
-
-21
-
-832.311.141
-
-Prevenzione degli infortuni e delle malattie professionali
-
-2 L’INSAI riconosce tali ditte se queste:
-
-a.
-
-impiegano uno specialista per le bonifiche da amianto secondo l’articolo 60c
-e garantiscono che tale specialista sia presente ai lavori di bonifica da amianto o li sorvegli;
-
-b.
-
-impiegano lavoratori formati per tali lavori secondo l’articolo 8 capoverso 1
-OPI15 e annunciati all’INSAI secondo il titolo quarto (prevenzione nel settore della medicina del lavoro) dell’OPI;
-
-c.
-
-dispongono delle attrezzature di lavoro necessarie e di una pianificazione
-della loro manutenzione;
-
-d.
-
-garantiscono l’osservanza del diritto applicabile, segnatamente della presente ordinanza.
-
-3 Se queste condizioni non sono più soddisfatte, l’INSAI può revocare il riconosci-
-
-mento.
-Art. 60c16
-
-Qualifiche degli specialisti in bonifiche da amianto
-
-Gli specialisti in bonifiche da amianto devono poter segnatamente provare le loro
-conoscenze nei seguenti ambiti:
-a.
-
-conoscenze di base in materia di sicurezza sul lavoro e di protezione della
-salute;
-
-b.
-
-metodi di eliminazione, con esigua dispersione di polvere, di amianto
-debolmente agglomerato;
-
-c.
-
-impiego appropriato dei dispositivi di protezione individuale e altre attrezzature di lavoro;
-
-d.
-
-elaborazione di un piano di lavoro;
-
-e.
-
-tenuta di un giornale di cantiere;
-
-f.
-
-direzione e istruzione dei lavoratori sui cantieri.
-
-Capitolo 7: Lavori in sotterraneo
-Art. 61
-
-Obbligo di notifica
-
-1 I datori di lavoro sono tenuti a notificare all’INSAI tutti i lavori in sotterraneo
-
-prima della loro esecuzione.17
-2 Non sono soggetti all’obbligo di notifica i lavori di controllo e di manutenzione
-
-delle gallerie esistenti e quelli eseguiti all’interno delle gallerie.
-
-15
-16
-17
-
-22
-
-RS 832.30
-Introdotto dal n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 3685).
-Nuovo testo giusta il n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009
-(RU 2008 3685).
-
-Lavori di costruzione
-
-832.311.141
-
-3 L’INSAI stabilisce la forma e il termine di presentazione dell’avviso dopo aver
-
-consultato le organizzazioni interessate.
-Art. 62
-
-Piano di sicurezza e di protezione della salute
-
-Prima di iniziare i lavori in sotterraneo, il datore di lavoro deve disporre di un piano di sicurezza e di protezione della salute in forma scritta. In questo piano devono
-essere disciplinate l’organizzazione d’emergenza e l’applicazione degli articoli 63–
-73.
-Art. 63
-
-Distribuzione di corrente elettrica autonoma
+###### Art. 63 Distribuzione di corrente elettrica autonoma
 
 Occorre garantire una distribuzione di corrente elettrica autonoma per:
-a.
 
-i sistemi d’accesso ai pozzi;
+- a. i sistemi d’accesso ai pozzi;
+- b. i sistemi d’allarme di gas naturale;
+- c. i sistemi di comunicazione;
+- d. le attrezzature pneumatiche durante i lavori in ambiente pressurizzato;
+- e. i ventilatori in caso di pericolo di esplosione di gas metano;
 
-b.
+f. le illuminazioni.
 
-i sistemi d’allarme di gas naturale;
-
-c.
-
-i sistemi di comunicazione;
-
-d.
-
-le attrezzature pneumatiche durante i lavori in ambiente pressurizzato;
-
-e.
-
-i ventilatori in caso di pericolo di esplosione di gas metano;
-
-f.
-
-le illuminazioni.
-
-Art. 64
-
-Condizioni climatiche
+###### Art. 64 Condizioni climatiche
 
 Se sono da attendersi condizioni climatiche (calore, freddo o umidità dell’aria intensi) che possano mettere in pericolo la salute dei lavoratori, si devono prendere misure adeguate.
-Art. 65
 
-Ventilazione
+###### Art. 65 Ventilazione
 
-1 Prima di iniziare i lavori in sotterraneo, occorre redigere un piano di ventilazione.
-2 Si deve impedire l’accesso ai tratti non ventilati.
-3 La qualità dell’aria nelle costruzioni demolite non ventilate deve essere costante-
+<sup>1</sup> Prima di iniziare i lavori in sotterraneo, occorre redigere un piano di ventilazione.
 
-mente controllata mediante misurazioni.
-4 Si
+<sup>2</sup> Si deve impedire l’accesso ai tratti non ventilati.
 
-devono adottare misure speciali per proteggere i lavoratori dalle sostanze
-tossiche.
+<sup>3</sup> La qualità dell’aria nelle costruzioni demolite non ventilate deve essere costantemente controllata mediante misurazioni.
 
-5 Il datore di lavoro deve far accertare se negli strati rocciosi sia eventualmente
+<sup>4</sup> Si devono adottare misure speciali per proteggere i lavoratori dalle sostanze tossiche.
 
-presente del gas naturale e, se necessario, deve prendere misure adeguate.
-Art. 66
+<sup>5</sup> Il datore di lavoro deve far accertare se negli strati rocciosi sia eventualmente presente del gas naturale e, se necessario, deve prendere misure adeguate.
 
-Protezione contro le esplosioni e gli incendi
+###### Art. 66 Protezione contro le esplosioni e gli incendi
 
-1 In sotterraneo non si devono utilizzare motori a benzina o a gas liquefatto.
-2 Si devono prendere adeguate misure per impedire gli incendi e, in loro presenza,
+<sup>1</sup> In sotterraneo non si devono utilizzare motori a benzina o a gas liquefatto.
 
-per impedire possibili conseguenze sulla salute dei lavoratori.
+<sup>2</sup> Si devono prendere adeguate misure per impedire gli incendi e, in loro presenza, per impedire possibili conseguenze sulla salute dei lavoratori.
 
-23
+###### Art. 67 Illuminazione
 
-832.311.141
-Art. 67
+<sup>1</sup> Tutti i posti di lavoro, le vie di passaggio e gli spazi utilizzati devono essere sufficientemente illuminati.
 
-Prevenzione degli infortuni e delle malattie professionali
+<sup>2</sup> Se non è stata installata un’illuminazione d’emergenza, ogni persona deve portare con sé una lampada.
 
-Illuminazione
+###### Art. 68 Lavori nelle gallerie ferroviarie
 
-1 Tutti i posti di lavoro, le vie di passaggio e gli spazi utilizzati devono essere suffi-
+Per tutta la durata dei lavori nelle gallerie ferroviarie occorre garantire con adeguate misure che nessuno venga messo in pericolo dalla circolazione dei treni.
 
-cientemente illuminati.
-2 Se non è stata installata un’illuminazione d’emergenza, ogni persona deve portare
+###### Art. 69 Trasporto
 
-con sé una lampada.
-Art. 68
+<sup>1</sup> Le piste di trasporto, gli impianti dei binari e i nastri trasportatori devono essere disposti e mantenuti in modo tale che nessuno venga messo in pericolo dalle installazioni, dal loro esercizio o dal materiale trasportato.
 
-Lavori nelle gallerie ferroviarie
+<sup>2</sup> Tutti i veicoli, siano essi da trasporto o macchine edili, devono essere equipaggiati e caricati in modo tale che in qualsiasi momento il conducente possa vedere e sorvegliare la zona pericolosa attorno al proprio veicolo nel senso di marcia.
 
-Per tutta la durata dei lavori nelle gallerie ferroviarie occorre garantire con adeguate
-misure che nessuno venga messo in pericolo dalla circolazione dei treni.
-Art. 69
+<sup>3</sup> Le installazioni tecniche quali ventilazione, alimentazione di aria pura e deposito di sostanze pericolose che, se danneggiate, potrebbero costituire un pericolo per le persone, devono essere protette.
 
-Trasporto
+###### Art. 70 Passaggi pedonali
 
-1 Le piste di trasporto, gli impianti dei binari e i nastri trasportatori devono essere
+<sup>1</sup> I passaggi pedonali lungo le piste di circolazione e gli impianti dei binari devono essere da questi separati con adeguate misure tecniche.
 
-disposti e mantenuti in modo tale che nessuno venga messo in pericolo dalle installazioni, dal loro esercizio o dal materiale trasportato.
-2 Tutti i veicoli, siano essi da trasporto o macchine edili, devono essere equipaggiati
+<sup>2</sup> Durante i lavori di controllo e di manutenzione delle gallerie esistenti e quelli eseguiti all’interno delle gallerie, non si devono adottare misure tecniche a riguardo.
 
-e caricati in modo tale che in qualsiasi momento il conducente possa vedere e sorvegliare la zona pericolosa attorno al proprio veicolo nel senso di marcia.
-3 Le installazioni tecniche quali ventilazione, alimentazione di aria pura e deposito
+###### Art. 71 Sicurezza scavo e cavità
 
-di sostanze pericolose che, se danneggiate, potrebbero costituire un pericolo per le
-persone, devono essere protette.
-Art. 70
+<sup>1</sup> Laddove esiste il pericolo di scoscendimenti o franamenti di roccia e di inondazioni, si devono eseguire delle prospezioni preliminari prima dell’inizio dei lavori di scavo.
 
-Passaggi pedonali
+<sup>2</sup> I posti di lavoro devono essere organizzati e protetti in modo tale che nessuno venga messo in pericolo da scoscendimenti o franamenti di roccia né da inondazioni.
 
-1 I passaggi pedonali lungo le piste di circolazione e gli impianti dei binari devono
+<sup>3</sup> Laddove le condizioni del terreno lo richiedono, si devono prendere adeguate misure per assicurare le cavità.
 
-essere da questi separati con adeguate misure tecniche.
-2 Durante i lavori di controllo e di manutenzione delle gallerie esistenti e quelli
+###### Art. 72 Avanzamento con esplosivi
 
-eseguiti all’interno delle gallerie, non si devono adottare misure tecniche a riguardo.
-Art. 71
+<sup>1</sup> I lavoratori non devono essere messi in pericolo dai gas provocati dalle esplosioni.
 
-Sicurezza scavo e cavità
+<sup>2</sup> Sul posto dell’esplosione, il lavoro può riprendere non prima che siano trascorsi 15 minuti dall’esplosione.
 
-1 Laddove esiste il pericolo di scoscendimenti o franamenti di roccia e di inondazio-
+<sup>3</sup> Dopo ogni volata, occorre eliminare eventuali parti di roccia staccate o pericolanti dal tratto appena scavato.
 
-ni, si devono eseguire delle prospezioni preliminari prima dell’inizio dei lavori di
-scavo.
-2 I posti di lavoro devono essere organizzati e protetti in modo tale che nessuno
+###### Art. 73 Indumenti di segnalazione
 
-venga messo in pericolo da scoscendimenti o franamenti di roccia né da inondazioni.
-3 Laddove le condizioni del terreno lo richiedono, si devono prendere adeguate
+I lavoratori devono indossare indumenti di segnalazione dai colori vivaci, che coprano tutto il corpo e che sono provvisti di superfici catarifrangenti.
 
-misure per assicurare le cavità.
-Art. 72
+# Capitolo 8: Abbattimento delle rocce ed estrazione di ghiaia e sabbia
 
-Avanzamento con esplosivi
+###### Art. 74 Obbligo di notifica per l’abbattimento delle rocce
 
-1 I lavoratori non devono essere messi in pericolo dai gas provocati dalle esplosioni.
-2 Sul posto dell’esplosione, il lavoro può riprendere non prima che siano trascorsi
+<sup>1</sup> Prima dell’inizio dei lavori, i datori di lavoro sono tenuti a notificare all’INSAI l’estrazione all’aperto di una quantità di rocce superiore a 5000 m<sup>3</sup> per luogo di estrazione.
 
-15 minuti dall’esplosione.
-24
+<sup>2</sup> Dopo aver consultato le organizzazioni interessate l’INSAI fissa le modalità della notifica e la scadenza.
 
-Lavori di costruzione
+###### Art. 75 Piano di abbattimento
 
-832.311.141
+<sup>1</sup> L’abbattimento delle rocce e l’estrazione di ghiaia e sabbia devono avvenire secondo un piano stabilito prima dell’inizio dei lavori tenendo conto delle condizioni tettoniche e stratigrafiche e della stabilità del materiale da abbattere.
 
-3 Dopo ogni volata, occorre eliminare eventuali parti di roccia staccate o pericolanti
+<sup>2</sup> Le pendenze massime delle scarpate vanno definite nel piano d’abbattimento.
 
-dal tratto appena scavato.
-Art. 73
+###### Art. 76 Pendenza della scarpata
 
-Indumenti di segnalazione
+<sup>1</sup> La pendenza di scarpata degli strati di copertura non può superare un rapporto di 1:1.[^27]
 
-I lavoratori devono indossare indumenti di segnalazione dai colori vivaci, che
-coprano tutto il corpo e che sono provvisti di superfici catarifrangenti.
+<sup>2</sup> La distanza tra il piede degli strati di copertura e lo spigolo della scarpata deve essere di almeno 1 m.
 
-Capitolo 8: Abbattimento delle rocce ed estrazione di ghiaia e sabbia
-Art. 74
+<sup>3</sup> In nessun momento si dovrà scavare sotto le pareti di scavo.
 
-Obbligo di notifica per l’abbattimento delle rocce
+###### Art. 77 Estrazione delle rocce con esplosivi
 
-1 Prima dell’inizio dei lavori, i datori di lavoro sono tenuti a notificare all’INSAI
+<sup>1</sup> Per l’estrazione delle rocce con esplosivi le pareti di scavo devono essere suddivise in gradoni di alzata massima di 40 m.
 
-l’estrazione all’aperto di una quantità di rocce superiore a 5000 m3 per luogo di
-estrazione.
-2 Dopo aver consultato le organizzazioni interessate l’INSAI fissa le modalità della
-notifica e la scadenza.
+<sup>2</sup> Dopo ogni volata, si devono rimuovere dalla parete le parti di roccia staccate o pericolanti.
 
-Art. 75
+###### Art. 78 Estrazione di ghiaia e sabbia
 
-Piano di abbattimento
+<sup>1</sup> L’estrazione di ghiaia e sabbia dall’alto per mezzo di macchine deve essere eseguita a gradoni.
 
-1 L’abbattimento
+<sup>2</sup> È possibile procedere all’estrazione dal basso solo in presenza di strati di materiale staccato. L’estrazione dal basso di materiale stabile emergente può avvenire solo se l’altezza della parete è inferiore rispetto al punto più alto del materiale da estrarre raggiungibile dall’apparecchio d’estrazione aumentato del diametro della sua testa rotante.
 
-delle rocce e l’estrazione di ghiaia e sabbia devono avvenire
-secondo un piano stabilito prima dell’inizio dei lavori tenendo conto delle condizioni
-tettoniche e stratigrafiche e della stabilità del materiale da abbattere.
+<sup>3</sup> Nel caso l’estrazione avvenga sotto lo spruzzo d’acqua, l’altezza della parete può essere libera, ma il punto dal quale si manovra l’apparecchio deve trovarsi fuori dalla zona di pericolo.
 
-2 Le pendenze massime delle scarpate vanno definite nel piano d’abbattimento.
-
-Art. 76
-
-Pendenza della scarpata
-
-1 La
-
-pendenza di scarpata degli strati di copertura deve osservare un rapporto
-di 1 : 1.
-
-2 La distanza tra il piede degli strati di copertura e lo spigolo della scarpata deve
-
-essere di almeno 1 m.
-3 In nessun momento si dovrà scavare sotto le pareti di scavo.
-
-Art. 77
-
-Estrazione delle rocce con esplosivi
-
-1 Per l’estrazione delle rocce con esplosivi le pareti di scavo devono essere suddivise
-
-in gradoni di alzata massima di 40 m.
-2 Dopo ogni volata, si devono rimuovere dalla parete le parti di roccia staccate o
-
-pericolanti.
-Art. 78
-
-Estrazione di ghiaia e sabbia
-
-1 L’estrazione di ghiaia e sabbia dall’alto per mezzo di macchine deve essere esegui-
-
-ta a gradoni.
-
-25
-
-832.311.141
-
-Prevenzione degli infortuni e delle malattie professionali
-
-2 È possibile procedere all’estrazione dal basso solo in presenza di strati di materiale
-staccato. L’estrazione dal basso di materiale stabile emergente può avvenire solo se
-l’altezza della parete è inferiore rispetto al punto più alto del materiale da estrarre
-raggiungibile dall’apparecchio d’estrazione aumentato del diametro della sua testa
-rotante.
-3 Nel caso l’estrazione avvenga sotto lo spruzzo d’acqua, l’altezza della parete può
-
-essere libera, ma il punto dal quale si manovra l’apparecchio deve trovarsi fuori
-dalla zona di pericolo.
-Art. 79
-
-Protezione contro le cadute
+###### Art. 79 Protezione contro le cadute
 
 I lavoratori che devono eseguire lavori su pareti di scavo ripide devono essere protetti contro le cadute.
-Art. 80
 
-Protezione contro la caduta di pietre o altro materiale
+###### Art. 80 Protezione contro la caduta di pietre o altro materiale
 
-1 Si devono prendere misure adeguate per impedire che i lavoratori siano messi in
+<sup>1</sup> Si devono prendere misure adeguate per impedire che i lavoratori siano messi in pericolo dalla caduta di pietre o altro materiale sul luogo d’intervento.
 
-pericolo dalla caduta di pietre o altro materiale sul luogo d’intervento.
-2 Se blocchi di materiale o rocce minacciano di precipitare entro breve tempo e
+<sup>2</sup> Se blocchi di materiale o rocce minacciano di precipitare entro breve tempo e questa minaccia non può essere neutralizzata immediatamente, occorre sbarrare immediatamente la zona interessata.
 
-questa minaccia non può essere neutralizzata immediatamente, occorre sbarrare
-immediatamente la zona interessata.
-3 Le cabine di guida e i posti di comando di macchine e apparecchiature devono
+<sup>3</sup> Le cabine di guida e i posti di comando di macchine e apparecchiature devono essere dotati di dispositivi di sicurezza atti a proteggere i lavoratori che li manovrano dall’eventuale caduta di pietre e altro materiale.
 
-essere dotati di dispositivi di sicurezza atti a proteggere i lavoratori che li manovrano
-dall’eventuale caduta di pietre e altro materiale.
-4 I passaggi e le vie di circolazione esposti al pericolo di caduta di pietre devono
+<sup>4</sup> I passaggi e le vie di circolazione esposti al pericolo di caduta di pietre devono essere protetti con adeguate misure.
 
-essere protetti con adeguate misure.
-Art. 81
+###### Art. 81 Ripresa dei lavori
 
-Ripresa dei lavori
+Prima di riprendere i lavori dopo un’interruzione si devono rimuovere le parti sporgenti dovute in particolare agli influssi atmosferici e eliminare il materiale staccatosi dalle scarpate.
 
-Prima di riprendere i lavori dopo un’interruzione si devono rimuovere le parti sporgenti dovute in particolare agli influssi atmosferici e eliminare il materiale staccatosi
-dalle scarpate.
+# Capitolo 8a:[^28] Impianti termici e camini di fabbrica
 
-Capitolo 9: Lavori in sospensione a corde portanti
-Art. 82
-1 Per l’esecuzione di lavori in sospensione a corde portanti vanno impiegati unica-
+###### Art. 81a Definizioni
 
-mente lavoratori che dispongono di una formazione adeguata.
-2 Il sistema di corde deve comprendere almeno due funi ancorate separatamente: una
+Ai sensi del presente capitolo si intende per:
 
-per l’accesso, la discesa e il sostegno (fune di lavoro) e l’altra con funzione di dispositivo di sicurezza (fune di sicurezza).
-3 Per permettere un controllo vicendevole è necessario impiegare almeno due lavora-
+- a. *impianti termici:* impianti a combustione e motori a combustione stazionari per combustibili solidi, liquidi o gassosi, inclusi i dispositivi di produzione, trasporto e distribuzione di calore, i dispositivi di comando e di sicurezza, nonché il tubo di collegamento e gli impianti per l’evacuazione dei gas di scarico;
+- b. *camini di fabbrica:* installazioni volte a evacuare i gas di scarico, isolate, accessibili dall’interno o dall’esterno, e che possono essere pulite unicamente dall’alto al basso.
 
-tori.
+###### Art. 81b Requisiti al personale
 
-26
+Per lavori a impianti termici e camini di fabbrica possono essere impiegati unicamente lavoratori che:
 
-Lavori di costruzione
+- a. in base alle loro condizioni fisiche e psichiche sono in grado di assumere in modo sicuro e affidabile i compiti loro affidati;
+- b. sono in grado di farsi capire sul posto di lavoro;
+- c. dispongono di una formazione adeguata ai lavori agli impianti termici e ai camini di fabbrica.
 
-832.311.141
+###### Art. 81c Dispositivi di comando e di commutazione
 
-4 L’utilizzazione di un’unica fune può essere consentita solo se in base alla valuta-
+<sup>1</sup> Gli impianti termici e, se necessario, anche le loro unità funzionali devono essere muniti di dispositivi che consentono di isolarli o disinserirli da ciascuna delle loro fonti di alimentazione di energia. I dispositivi devono poter essere assicurati contro un loro reinserimento qualora ne risulti un pericolo per i lavoratori.
 
-zione dei pericoli l’utilizzazione di una seconda fune durante i lavori risulta più
-rischiosa per i lavoratori. In questo caso si devono adottare altre misure appropriate
-per garantire la sicurezza a la protezione della salute dei lavoratori.
+<sup>2</sup>
 
-Capitolo 10: Lavori in canalizzazioni
-Art. 83
-1 Prima
+Per lavori a impianti termici accessibili e a camini di fabbrica:
 
-dell’inizio di lavori in canalizzazioni, che presuppongono l’impiego di
-personale e per i quali non si possono escludere pericoli d’incendio, d’esplosione e
-di avvelenamento, è necessario preparare un piano scritto di sicurezza e di salvataggio.
+- a. il dispositivo di disinserimento di sicurezza deve essere bloccato con un lucchetto nella posizione spenta;
+- b. la spina elettrica del bruciatore, del ventilatore o dell’alimentazione di combustibile deve essere disinserita e la presa deve essere assicurata con un lucchetto;
+- c. un cartello di segnalazione deve essere affisso in prossimità dell’interruttore di sicurezza all’entrata dell’impianto termico o del camino di fabbrica.
 
-2 I lavoratori impiegati per eseguire lavori nelle canalizzazioni devono essere costan-
+###### Art. 81d Lavori a impianti termici accessibili e camini di fabbrica
 
-temente sorvegliati dall’esterno da una persona.
-3 Non possono essere impiegati lavoratori in canalizzazioni con una luce inferiore a
+<sup>1</sup> I lavori effettuati a impianti termici accessibili e a camini di fabbrica devono essere sorvegliati da una persona che si trova fuori dalla zona di pericolo.
 
-600 mm.
-4 I lavori nelle canalizzazioni con una luce inferiore a 800 mm vanno eseguiti, di
+<sup>2</sup> L’accesso agli impianti termici e ai camini di fabbrica è autorizzato soltanto dopo un periodo di raffreddamento sufficiente e dopo l’evacuazione dei gas tossici accumulatisi. Quest’ultimo punto deve essere verificato mediante misurazione.
 
-norma, con apparecchiature governabili dall’esterno della tubazione (manipolatori).
-5 Qualora nel quadro dei lavori in canalizzazioni con una luce tra 600 e 800 mm
+<sup>3</sup> Se i gas tossici non possono essere evacuati, per accedere a impianti termici accessibili o a camini di fabbrica deve essere indossato un apparecchio respiratorio indipendente dall’aria ambiente.
 
-l’impiego di manipolatori non fosse possibile o adeguato, possono essere impiegati
-lavoratori solo se:
-a.
+###### Art. 81e Accessi agli impianti per l’evacuazione dei gas di scarico sui tetti
 
-le canalizzazioni vengono ventilate artificialmente;
+<sup>1</sup> L’accesso agli impianti per l’evacuazione dei gas di scarico sui tetti è autorizzato unicamente se vi sono i necessari dispositivi fissi di sicurezza, come passerelle o scale fisse, tra le aperture d’uscita nel tetto e gli impianti in questione.
 
-b.
+<sup>2</sup> Se tali dispositivi fissi di sicurezza mancano, devono essere adottate misure di protezione quali ponteggi di ritenuta, reti di sicurezza o funi di sicurezza.
 
-per lavori eseguiti su tratte più lunghe di 20 m s’impiegano carrelli trainati
-da funi;
+###### Art. 81f Ascensione di camini di fabbrica
 
-c.
+<sup>1</sup> Dall’esterno, l’ascensione di camini di fabbrica può avvenire unicamente mediante scale fisse. Se queste non sono disponibili occorre utilizzare mezzi di trasporto autorizzati per le persone.
 
-vengono assicurati la fuga e il salvataggio dei lavoratori mediante misure
-particolari, quali le cinture di salvataggio munite di fune di salvataggio o
-dotate di un mezzo di comunicazione.
+<sup>2</sup> Dall’interno, l’ascensione di camini di fabbrica può avvenire unicamente mediante scalini di ferro già esistenti o installazioni di risalita simili in condizioni ineccepibili.
 
-Capitolo 10a:18 Protezione giuridica
-Art. 83a
-Contro le decisioni dell’INSAI secondo l’articolo 60b può essere interposto ricorso
-conformemente alle disposizioni generali sull’amministrazione della giustizia federale.
+###### Art. 81g Raccordi elettrici tramite paline sul tetto
 
-18
+<sup>1</sup> I raccordi elettrici tramite paline sul tetto che si trovano nella zona di lavoro devono essere separati dalla corrente o protetti da qualsiasi contatto.
 
-Introdotto dal n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 3685).
+<sup>2</sup> Prima dell’inizio dei lavori nella zona in cui si trovano raccordi elettrici tramite paline sul tetto occorre informare per tempo il proprietario della linea.
 
-27
+# Capitolo 9: Lavori in sospensione a corde portanti
 
-832.311.141
+###### Art. 82
 
-Prevenzione degli infortuni e delle malattie professionali
+<sup>1</sup> Per l’esecuzione di lavori in sospensione a corde portanti vanno impiegati unicamente lavoratori che dispongono di una formazione adeguata.
 
-Capitolo 11: Disposizioni finali
-Art. 84
+<sup>2</sup> Il sistema di corde deve comprendere almeno due funi ancorate separatamente: una per l’accesso, la discesa e il sostegno (fune di lavoro) e l’altra con funzione di dispositivo di sicurezza (fune di sicurezza).
 
-Esecuzione
+<sup>3</sup> Per permettere un controllo vicendevole è necessario impiegare almeno due lavoratori.
 
-L’esecuzione della presente ordinanza è retta dalle disposizioni di esecuzione della
-LAINF e in particolare dell’OPI19. L’organo d’esecuzione competente coordina le
-sue attività con quelle degli organi di esecuzione della LL.
-Art. 85
+<sup>4</sup> L’utilizzazione di un’unica fune può essere consentita solo se in base alla valutazione dei pericoli l’utilizzazione di una seconda fune durante i lavori risulta più rischiosa per i lavoratori. In questo caso si devono adottare altre misure appropriate per garantire la sicurezza a la protezione della salute dei lavoratori.
 
-Diritto previgente: abrogazione
+# Capitolo 10: Lavori in canalizzazioni
+
+###### Art. 83
+
+<sup>1</sup> Prima dell’inizio di lavori in canalizzazioni, che presuppongono l’impiego di personale e per i quali non si possono escludere pericoli d’incendio, d’esplosione e di avvelenamento, è necessario preparare un piano scritto di sicurezza e di salvataggio.
+
+<sup>2</sup> I lavoratori impiegati per eseguire lavori nelle canalizzazioni devono essere costantemente sorvegliati dall’esterno da una persona.
+
+<sup>3</sup> Non possono essere impiegati lavoratori in canalizzazioni con una luce inferiore a 600 mm.
+
+<sup>4</sup> I lavori nelle canalizzazioni con una luce inferiore a 800 mm vanno eseguiti, di norma, con apparecchiature governabili dall’esterno della tubazione (manipolatori).
+
+<sup>5</sup>
+
+Qualora nel quadro dei lavori in canalizzazioni con una luce tra 600 e 800 mm l’impiego di manipolatori non fosse possibile o adeguato, possono essere impiegati lavoratori solo se:
+
+- a. le canalizzazioni vengono ventilate artificialmente;
+- b. per lavori eseguiti su tratte più lunghe di 20 m s’impiegano carrelli trainati da funi;
+- c. vengono assicurati la fuga e il salvataggio dei lavoratori mediante misure particolari, quali le cinture di salvataggio munite di fune di salvataggio o dotate di un mezzo di comunicazione.
+
+# Capitolo 10a:[^29] Protezione giuridica
+
+###### Art. 83a
+
+Contro le decisioni dell’INSAI secondo l’articolo 60*b* può essere interposto ricorso conformemente alle disposizioni generali sull’amministrazione della giustizia federale.
+
+# Capitolo 11: Disposizioni finali
+
+###### Art. 84 Esecuzione
+
+L’esecuzione della presente ordinanza è retta dalle disposizioni di esecuzione della LAINF e in particolare dell’OPI[^30]. L’organo d’esecuzione competente coordina le sue attività con quelle degli organi di esecuzione della LL.
+
+###### Art. 85 Diritto previgente: abrogazione
 
 Sono abrogate:
-a.
 
-l’ordinanza del 29 marzo 200020 sulla sicurezza e la protezione della salute
-dei lavoratori nei lavori di costruzione;
+- a. l’ordinanza del 29 marzo 2000[^31] sulla sicurezza e la protezione della salute dei lavoratori nei lavori di costruzione;
+- b. l’ordinanza del 13 settembre 1963[^32] concernente la prevenzione degli infortuni nell’esecuzione di scavi, pozzi e lavori del genere;
+- c. l’ordinanza del 15 ottobre 1985[^33] concernente l’obbligo di annunciare i lavori per la costruzione di gallerie e l’abbattimento delle rocce all’aperto;
+- d. l’ordinanza del 27 maggio 1949[^34] concernente le misure da prendere per prevenire gli infortuni nell’edilizia in caso d’impiego di ponti sospesi a piattaforma mobile;
+- e. l’ordinanza I del Dipartimento federale dell’economia pubblica dell’8 settembre 1948[^35] concernente le misure intese a prevenire e a combattere la silicosi;
+- f. l’ordinanza del 6 maggio 1952[^36] concernente le misure da prendere per prevenire gli infortuni nei lavori all’aperto per l’estrazione e la preparazione di pietre, minerali, ghiaia, sabbia, argilla, torba e materiali del genere;
+- g. l’ordinanza del 12 maggio 1971[^37] concernente le misure di prevenzione degli infortuni relative alla costruzione e trasformazione di edifici rurali.
 
-b.
-
-l’ordinanza del 13 settembre 196321 concernente la prevenzione degli infortuni nell’esecuzione di scavi, pozzi e lavori del genere;
-
-c.
-
-l’ordinanza del 15 ottobre 198522 concernente l’obbligo di annunciare i lavori per la costruzione di gallerie e l’abbattimento delle rocce all’aperto;
-
-d.
-
-l’ordinanza del 27 maggio 194923 concernente le misure da prendere per
-prevenire gli infortuni nell’edilizia in caso d’impiego di ponti sospesi a piattaforma mobile;
-
-e.
-
-l’ordinanza I del Dipartimento federale dell’economia pubblica dell’8 settembre 194824 concernente le misure intese a prevenire e a combattere la
-silicosi;
-
-f.
-
-l’ordinanza del 6 maggio 195225 concernente le misure da prendere per prevenire gli infortuni nei lavori all’aperto per l’estrazione e la preparazione di
-pietre, minerali, ghiaia, sabbia, argilla, torba e materiali del genere;
-
-g.
-
-l’ordinanza del 12 maggio 197126 concernente le misure di prevenzione
-degli infortuni relative alla costruzione e trasformazione di edifici rurali.
-
-Art. 86
-
-Entrata in vigore
+###### Art. 86 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1°gennaio 2006.
 
-19
-20
-21
-22
-23
-24
-25
-26
-
-28
-
-RS 832.30
-[RU 2000 1403]
-[RU 1963 791, 2000 166 art. 23, 2002 3923]
-[RU 1985 1849]
-[RU 1949 502, 2002 3931]
-[RU 1948 941]
-[RU 1952 487, 2002 3927]
-[RU 1971 749]
+[^1]: RS 832.20
+[^2]: RS 822.11
+[^3]: RS 832.30
+[^4]: RS 822.113
+[^5]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° nov. 2011 (RU 2011 3537).
+[^6]: Abrogata dal n. I dell’O del 29 giu. 2011, con effetto dal 1° nov. 2011 (RU 2011 3537).
+[^7]: Nuovo testo giusta il n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 3685).
+[^8]: Introdotto dal n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 3685).
+[^9]: Nuovo testo giusta il n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 3685).
+[^10]: RS 832.30
+[^11]: RS 832.30
+[^12]: Introdotto dal n. I dell’O del 29 giu. 2011, in vigore dal 1° nov. 2011 (RU 2011 3537).
+[^13]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° nov. 2011 (RU 2011 3537).
+[^14]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° nov. 2011 (RU 2011 3537).
+[^15]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° nov. 2011 (RU 2011 3537).
+[^16]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° nov. 2011 (RU 2011 3537).
+[^17]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° nov. 2011 (RU 2011 3537).
+[^18]: RS 930.11
+[^19]: Nuovo testo giusta il n. II 10 dell’all. 4 all’O del 19 mag. 2010 sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
+[^20]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° nov. 2011 (RU 2011 3537).
+[^21]: Introdotto dal n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 3685).
+[^22]: Introdotto dal n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 3685).
+[^23]: Introdotto dal n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 3685).
+[^24]: RS 832.30
+[^25]: Introdotto dal n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 3685).
+[^26]: Nuovo testo giusta il n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 3685).
+[^27]: Nuovo testo giusta il n. I dell’O del 29 giu. 2011, in vigore dal 1° nov. 2011 (RU 2011 3537).
+[^28]: Introdotto dal n. I dell’O del 29 giu. 2011, in vigore dal 1° nov. 2011 (RU 2011 3537).
+[^29]: Introdotto dal n. I dell’O del 2 lug. 2008, in vigore dal 1° gen. 2009 (RU 2008 3685).
+[^30]: RS 832.30
+[^31]: [RU 2000 1403]
+[^32]: [RU 1963 791, 2000 166 art. 23, 2002 3923]
+[^33]: [RU 1985 1849]
+[^34]: [RU 1949 502, 2002 3931]
+[^35]: [RU 1948 941]
+[^36]: [RU 1952 487, 2002 3927]
+[^37]: [RU 1971 749]
