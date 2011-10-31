@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.13"
 title: "Verordnung zum Schutze der einheimischen Tier- und Pflanzenwelt"
 lang: "de"
-version: "2006-05-15"
-source: "https://zh.odat.ch/cc/702.13-054.html"
+version: "2011-11-01"
+source: "https://zh.odat.ch/cc/702.13-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22595"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,21 +16,21 @@ Verordnung zum Schutze der einheimischen Tier- und Pflanzenwelt
 
 Der Regierungsrat,
 
-gestützt auf das Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966[^2] und die Vollziehungsverordnung vom 27. Dezember 1966[^3],
+gestützt auf Art. 19 und 20 Abs. 2 des Bundesgesetzes vom 1. Juli 1966 über den Natur- und Heimatschutz[^2] und Art. 20 Abs. 4 der Verordnung vom 16. Januar 1991 über den Natur- und Heimatschutz (NHV)[^3][^4]
 
-verordnet:
+beschliesst:
 
 ###### § 1[^4]
 
-Alle Massnahmen, die eine Reduktion, Beseitigung oder Veränderung der den geschützten Tieren und Pflanzen als Nahrungsquellen, Brut- und Nistgelegenheiten dienenden Biotope wie Tümpel, Sumpfgebiete, Riede, Hecken und Feldgehölze bezwecken, bedürfen einer Bewilligung der Baudirektion[^5].
+Führt eine Massnahme zu einer Verminderung, Beseitigung oder Veränderung der den geschützten Tieren und Pflanzen als Nahrungsquellen, Brut- und Nistgelegenheiten dienenden Biotope wie Tümpel, Sumpfgebiete, Riede, Hecken und Feldgehölze, ist eine Bewilligung des Amtes für Landschaft und Natur (ALN) einzuholen.
 
-###### § 2
+###### § 2[^4]
 
-Die Weinbergschnecke (Helix pomatia) wird im Sinne von Art. 24 der Vollziehungsverordnung zum Bundesgesetz über den Natur- und Heimatschutz[^3] unter Schutz gestellt.
+Die Tier- und Pflanzenarten gemäss Anhang 4 NHV[^3] sind im Sinne von Art. 20 Abs. 1 und 2 NHV[^3] geschützt.
 
-###### § 3[^4]
+###### § 3[^5]
 
-Für die Erteilung von Ausnahmebewilligungen gemäss Art. 22 Abs. 1 und 2 des Bundesgesetzes über den Natur- und Heimatschutz ist die Baudirektion[^5] zuständig.
+Für die Erteilung von Ausnahmebewilligungen gemäss Art. 22 Abs. 1 und 2 des Bundesgesetzes über den Natur- und Heimatschutz ist das ALN[^4] zuständig.
 
 ###### § 4
 
@@ -42,7 +42,7 @@ Für die Erteilung von Ausnahmebewilligungen gemäss Art. 22 Abs. 1 und 2 des Bu
 
 <sup>1</sup> Personen, die ein ernsthaftes naturkundliches Interesse geltend machen können, ist auf Zusehen hin die Haltung einiger einheimischer an ihrem Fangort nicht seltener Amphibien sowie die Entnahme einer geringen Menge von Frosch- und Krötenlaich und weniger Kaulquappen ohne besondere Bewilligung gestattet.
 
-<sup>2</sup> Für die Amphibienhaltung ist das Merkblatt der Pro Natura Zürich zur Haltung von Amphibien in Aquarien und Terrarien massgebend.[^4]
+<sup>2</sup> Für die Amphibienhaltung ist das Merkblatt der Pro Natura Zürich zur Haltung von Amphibien in Aquarien und Terrarien massgebend.[^5]
 
 <sup>3</sup> Die gefangenen Tiere sind am Fangort wieder auszusetzen.
 
@@ -50,7 +50,7 @@ Für die Erteilung von Ausnahmebewilligungen gemäss Art. 22 Abs. 1 und 2 des Bu
 
 <sup>1</sup> Übertretungen der Vorschriften dieser Verordnung sowie der darauf gestützten Verfügung werden mit Haft oder Busse bestraft.
 
-<sup>2</sup> Ausserdem kann die Baudirektion[^5] die Wiederherstellung des früheren Zustandes verlangen und im Widersetzungsfalle die notwendigen Massnahmen auf Kosten des Fehlbaren durchführen lassen.[^4]
+<sup>2</sup> Ausserdem kann das ALN[^4] die Wiederherstellung des früheren Zustandes verlangen und im Widersetzungsfalle die notwendigen Massnahmen auf Kosten des Fehlbaren durchführen lassen.[^5]
 
 ###### § 7
 
@@ -59,5 +59,5 @@ Diese Verordnung tritt nach ihrer Veröffentlichung im Amtsblatt in Kraft.
 [^1]: OS 43, 168 und GS V, 185.
 [^2]: SR 451.
 [^3]: SR 451.1.
-[^4]: Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 635). In Kraft seit 1. August 1998.
-[^5]: Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 314; ABl 2006, 1062). In Kraft seit 15. Mai 2006.
+[^4]: Fassung gemäss RRB vom 24. August 2011 (OS 66, 606; ABl 2011, 2320). In Kraft seit 1. November 2011.
+[^5]: Fassung gemäss RRB vom 8. Juli 1998 (OS 54, 635). In Kraft seit 1. August 1998.
