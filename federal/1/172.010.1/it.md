@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20110901-it-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20111101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-170-20111101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 sull’organizzazione del Governo e dell’Amministrazione
 (OLOGA)
-del 25 novembre 1998 (Stato 1° settembre 2011)
+del 25 novembre 1998 (Stato 1° novembre 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 24, 43, 47 e 57g capoverso 1 della legge del 21 marzo 19971
@@ -1795,9 +1795,11 @@ dipartimenti cointeressati.50
 
 Sezione 3:51 …
 Art. 32
+Abrogato
 
 Sezione 4:52 …
 Art. 33
+Abrogato
 
 Sezione 5: Diritto previgente: abrogazione
 Art. 34
@@ -1811,7 +1813,6 @@ Art. 35
 2 Gli articoli 26 e 27 entrano in vigore simultaneamente all’ordinanza del 5 maggio
 
 199954 sull’organizzazione della Cancelleria federale.
-
 49
 50
 51
@@ -1911,8 +1912,9 @@ n. II cpv. 3 se l’attribuzione di un’unità amministrativa all’Amministraz
 decentralizzata conformemente all’all. 1 ha ripercussioni sullo statuto della cassa pensioni
 di tale unità, queste hanno effetto soltanto con la modifica delle pertinenti disposizioni
 organizzative nella legge speciale. Aggiornato dal n. I dell’O del 27 ott. 2010 (RU 2010
-5047), dall’art. 15 dell’O del 20 apr. 2011 sull’organizzazione del DFAE (RU 2011 1631)
-e dal n. II dell’O del 17 ago. 2011, in vigore dal 1° set. 2011 (RU 2011 3787).
+5047), dall’art. 15 dell’O del 20 apr. 2011 sull’organizzazione del DFAE (RU 2011
+1631), dal n. II dell’O del 17 ago. 2011 (RU 2011 3787) e dal n. 1 dell’all. all’O del 23
+mar. 2011 sull’organizzazione del SISI, in vigore dal 1° nov. 2011 (RU 2011 4589).
 
 Organizzazione del Governo e dell’Amministrazione. O
 
@@ -2496,17 +2498,7 @@ Unità amministrative dell’Amministrazione federale
 decentralizzata:
 2.1 Unità amministrative senza personalità giuridica autonome
 sul piano organizzativo:
-2.1.1 Büro für Flugunfalluntersuchungen (BFU) und
-Unfalluntersuchungsstelle Bahnen und Schiffe (UUS)
-Bureau d’enquête sur les accidents d’aviation (BEAA) et
-Service d’enquête sur les accidents des transports publics
-(SEA)
-Ufficio d’inchiesta sugli infortuni aeronautici (UIIA) e
-Servizio d’inchiesta sugli infortuni dei trasporti pubblici
-(SII)
-Uffizi d’inquisiziun per accidents d’aviatica (UIIA) e
-Servetsch d’inquisiziun per accidents en il traffic public
-(SEA)
+Nessuna
 2.2 Enti, istituti e fondazioni autonomi sul piano giuridico:
 2.2.1 Eidgenössisches Nuklearsicherheitsinspektorat (ENSI)
 Inspection fédérale de la sécurité nucléaire (IFSN)
@@ -2575,12 +2567,13 @@ umano
 Commissione federale per la protezione della natura e del paesaggio
 Commissione federale per la sicurezza nucleare
 Commissione di esperti in ecotossicologia
+Commissione per la gestione delle scorie radioattive
 
 Introdotto dall’O del 27 nov. 2009 (RU 2009 6137). Nuovo testo giusta il n. II cpv. 1
-dell’O del 30 giu. 2010 (RU 2010 3175). Aggiornato dai n. I delle O del 20 nov. 2010
-(RU 2010 4961), del 20 apr. 2011 (RU 2011 1941) e del 10 giu. 2011, in vigore dal
-1° ago. 2011 (RU 2011 3319). Vedi anche la disp. trans. della mod. del 30 giu. 2010 qui
-avanti.
+dell’O del 30 giu. 2010 (RU 2010 3175). Vedi anche la disp. trans. della mod. del 30 giu.
+2010 qui avanti. Aggiornato dai n. I delle O del 20 nov. 2010 (RU 2010 4961), del 20 apr.
+2011 (RU 2011 1941) e del 10 giu. 2011(RU 2011 3319) e dal n. 1 dell’all. all’O del 23
+mar. 2011 sull’organizzazione del SISI, in vigore dal 1° nov. 2011 (RU 2011 4589).
 
 Organizzazione del Governo e dell’Amministrazione. O
 
@@ -2591,8 +2584,8 @@ competente
 
 Commissione extraparlamentare
 
-Commissione per la gestione delle scorie radioattive
 Commissione per le condizioni di raccordo delle energie rinnovabili
+Servizio d’inchiesta sugli infortuni
 DDPS
 
 1.2
