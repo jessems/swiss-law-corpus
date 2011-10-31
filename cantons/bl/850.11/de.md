@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "850.11"
 title: "Sozialhilfeverordnung"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/14331/de"
+version: "2011-11-01"
+source: "https://www.lexfind.ch/tolv/14333/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3436"
 format: "pdf"
 ---
@@ -32,7 +32,7 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Juli 2010
+1. November 2011
 
 > Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 
@@ -87,7 +87,7 @@ SR 851.1
 Ergänzung vom 18. Oktober 2005 (GS 35.708), in Kraft seit 1. Januar 2006.
 Aufgehoben am 26. Mai 2009 (GS 36.1105), mit Wirkung ab 1. Juni 2009.
 
-85 - 1.9.2010
+88 - 1.1.2012
 
 2
 
@@ -216,7 +216,7 @@ Ergänzung vom 16. Oktober 2007 (GS 36.309), in Kraft seit 1. Januar 2008.
 Fassung vom 27. April 2010 (GS 37.66), in Kraft seit 1. Juli 2010.
 Fassung vom 6. April 2004 (GS 35.74), rückwirkend in Kraft seit 1. April 2004.
 
-85 - 1.9.2010
+88 - 1.1.2012
 
 4
 
@@ -244,23 +244,31 @@ Aufwendungen für obligatorische Versicherungen (§ 6 Abs. 1
 SHG)
 Als Aufwendungen für obligatorische Versicherungen gelten:
 a. laufender Mindestbeitrag der AHV,
-b. Grundversicherung der Kranken- und Unfallversicherung,
+b.3 Grundversicherung der Kranken- und Unfallversicherung bis zur Höhe der
+regionalen Durchschnittsprämie für Erwachsene, junge Erwachsene und
+Kinder;
 c. Gebäudeversicherung.
 
 5
 
 850.11
 
+§ 13a 1
+Überprüfung von Arztzeugnissen durch den Vertrauensarzt
+Die Sozialhilfebehörde kann von der unterstützten oder gesuchstellenden
 Person eine Überprüfung des vorgelegten Arztzeugnisses durch einen Vertrauensarzt ihrer W ahl verlangen.
 2
 Die Kosten der Überprüfung trägt die Sozialhilfebehörde, sofern sie nicht von
 der Krankenversicherung der unterstützten oder gesuchstellenden Person übernommen werden.
+
+1
+
 § 14
 Verfahren bei Zahnarztkosten
 Für Unterstützungen an die Aufwendungen für Zahnbehandlungen und Zahnsanierungen gemäss § 13 Buchstaben c und d ist der Sozialhilfebehörde ein Kostenvoranschlag einzureichen.
 2
-Die Sozialhilfebehörde reicht den Kostenvoranschlag der zuständigen zahnärztlichen Person zur Plausibilitätsprüfung ein.1
-3 2
+Die Sozialhilfebehörde reicht den Kostenvoranschlag der zuständigen zahnärztlichen Person zur Plausibilitätsprüfung ein.2
+3 3
 Die Finanz- und Kirchendirektion und die Volkswirtschafts- und Gesundheitsdirektion bestimmen gemeinsam die für die Sozialhilfebehörden zuständigen
 zahnärztlichen Personen aus dem Kreis der im Kanton praktizierenden Zahnärztinnen und Zahnärzte. Sie schliessen mit diesen einen Vertrag mit mindestens
 folgendem Inhalt ab:
@@ -281,15 +289,13 @@ Abs. 1 SHG)
 Als Aufwendungen für medizinische Behandlung und Pflege gelten:
 a. die neben den Krankenversicherungsleistungen verbleibenden Franchisen
 und Selbstbehalte;
-b.3 unerlässliche Aufwendungen, die durch die obligatorische Krankenpflegeversicherung nicht gedeckt sind, in absoluten Ausnahmefällen;
+4
+b. unerlässliche Aufwendungen, die durch die obligatorische Krankenpflegeversicherung nicht gedeckt sind, in absoluten Ausnahmefällen;
 c. schmerzstillende Zahnbehandlungen;
 d. einfache, wirtschaftliche und zweckmässige Zahnsanierungen im Rahmen
-des Sozialversicherungstarifes 4 ;
+des Sozialversicherungstarifes 5 ;
 e. Elternbeiträge aufgrund der Kinder- und Jugendzahnpflegegesetzgebung.
-§ 13a 5
-Überprüfung von Arztzeugnissen durch den Vertrauensarzt
-1
-Die Sozialhilfebehörde kann von der unterstützten oder gesuchstellenden
+
 1
 2
 3
@@ -298,23 +304,21 @@ Die Sozialhilfebehörde kann von der unterstützten oder gesuchstellenden
 
 Ergänzung vom 24. Oktober 2006 (GS 35.1011), in Kraft seit 1. Januar 2007.
 Ergänzung vom 16. Oktober 2007 (GS 36.309), in Kraft seit 1. Januar 2008.
+Fassung vom 27. September 2011 (GS 37.644), in Kraft seit 1. November 2011.
 Fassung vom 24. Oktober 2006 (GS 35.1011), in Kraft seit 1. Januar 2007.
 Verordnung des Eidgenössischen Departements des Innern vom 29. Dezember 1997 über die Vergütung von Krankheitsund Behinderungskosten bei den Ergänzungsleistungen (ELKV), SR 831.301.1.
-Ergänzung vom 24. Oktober 2006 (GS 35.1011), in Kraft seit 1. Januar 2007.
 
 Die Sozialhilfebehörde kann von der gesuchstellenden Person eine Überprüfung des Kostenvoranschlags durch einen Vertrauenszahnarzt ihrer W ahl
-verlangen. Die Kosten der Überprüfung trägt die Sozialhilfebehörde.3
+verlangen. Die Kosten der Überprüfung trägt die Sozialhilfebehörde.4
 5
 Absätze 2 - 4 gelten sinngemäss auch für Rechnungen für notfallmässig erfolgte
 Zahnbehandlungen gemäss § 13 Buchstabe c.
-§ 14a 4
+§ 14a 5
 Tagesbetreuung (§ 6 Abs. 1 SHG)
 Als Tagesbetreuung gilt die entgeltliche Fremdbetreuung tagsüber von Kindern
 und Jugendlichen bedürftiger Unterhaltspflichtiger.
-§§ 14b und 14c5
-§ 14d6
-Familienstützende Massnahmen (§ 6 Abs. 1 SHG)
-Als familienstützende Massnahmen gelten entgeltliche, ambulante sozialpädagogische Interventionen zugunsten der Familie.
+§§ 14b und 14c6
+
 1
 2
 3
@@ -322,31 +326,30 @@ Als familienstützende Massnahmen gelten entgeltliche, ambulante sozialpädagogi
 5
 6
 
+Ergänzung vom 24. Oktober 2006 (GS 35.1011), in Kraft seit 1. Januar 2007.
 Fassung vom 26. Mai 2009 (GS 36.1105), in Kraft seit 1. Juni 2009.
 Fassung vom 26. Mai 2009 (GS 36.1105), in Kraft seit 1. Juni 2009.
 Fassung vom 26. Mai 2009 (GS 36.1105), in Kraft seit 1. Juni 2009.
 Fassung vom 5. September 2006 (GS 35.981), in Kraft seit 1. Januar 2007.
 Aufgehoben am 5. September 2006 (GS 35.981), mit Wirkung ab 1. Januar 2007.
-Ergänzung vom 3. Juni 2003 (GS 34.1067), in Kraft seit 1. Juli 2003.
 
-85 - 1.9.2010
+88 - 1.1.2012
 
 6
 
 850.11
 
-7
-
-850.11
-
+§ 14d 1
+Familienstützende Massnahmen (§ 6 Abs. 1 SHG)
+Als familienstützende Massnahmen gelten entgeltliche, ambulante sozialpädagogische Interventionen zugunsten der Familie.
 § 15
 Weitere notwendige Aufwendungen (§ 6 Abs. 1 SHG)
 Als weitere notwendige Aufwendungen gelten insbesondere:
-a. Mietzinsdepot für die W ohnung in der Niederlassungsgemeinde1 ,
+a. Mietzinsdepot für die W ohnung in der Niederlassungsgemeinde2 ,
 b. zweckmässige Wohnausstattung,
 c. ausserordentliche Erwerbsunkosten,
 d. Aktivitäten von Kindern und Jugendlichen,
-e. ...2
+e. ...3
 f. Verwandtschaftskontakte bei ausserordentlichen Fällen,
 g. Urlaub in absoluten Ausnahmefällen,
 h. Einlagerung der Möbel bei Heimaufenthalt oder Zwangsräumung,
@@ -354,42 +357,20 @@ i. Umzugskosten bei W ohnungswechsel innerhalb der Gemeinde,
 k. bei W egzug aus der Gemeinde die Umzugskosten, ein Zehrgeld für einen
 Monat in der Höhe von § 9 sowie ein Monatsmietzins.
 
-§ 181
+7
+
+850.11
+
+§ 171
+§ 182
 Herabsetzung (§ 11 Abs. 3 SHG)
 Die Unterstützung darf aufgrund schuldhafter Verletzung der Pflichten höchstens
 um einen Fünftel des Masses des Grundbedarfs gemäss § 9 herabgesetzt
 werden.
 
-§ 16
-Freie Einkünfte und freie Vermögensbeträge (§ 7 Abs. 3 SHG)
-1
-Als freie Einkünfte gelten
-a.3 ein die Selbständigkeit und Selbsthilfe erhaltender und fördernder Anteil am
-Erwerbseinkommen, jedoch pro Monat mindestens 100 Fr. und höchstens
-400 Fr. pro Person oder 700 Fr. pro Haushalt;
-4
-b. zusätzlich 3'000 Fr. pro Jahr bei Erwerbseinkommen, das Personen ohne
-eigenen Haushalt bis zum 20. Altersjahr neben der Ausbildung verdienen;
-c. ein angemessenes Mass von Genugtuungssummen und Integritätsentschädigungen.
-
-1
-
-2
-
-Die freien Vermögensbeträge betragen bei einem Haushalt mit
-a. einer Person: 2'200 Fr.
-b. zwei Personen: 3'400 Fr.
-c. drei Personen: 4'200 Fr.
-d. vier Personen: 4'700 Fr.
-e. fünf und mehr Personen: 5'300 Fr.
-3
-
-Der freie Vermögensbetrag beträgt bei einer Person ohne eigenen Haushalt
-2'200 Fr.
-
 III. Besondere Bestimmungen
-§ 192
-§ 203
+§ 193
+§ 204
 
 Kantonale Entschädigungen an die Gemeinden für
 Unterstützungen (§ 31 Abs. 3 SHG)
@@ -402,7 +383,28 @@ a. den Grundbedarf,
 b. die W ohnung,
 c. die obligatorischen Versicherungen,
 d. die medizinische Behandlung und Pflege,
-e.4 die Eingliederung.
+e.5 die Eingliederung.
+
+1
+
+§ 16
+Freie Einkünfte und freie Vermögensbeträge (§ 7 Abs. 3 SHG)
+1
+Als freie Einkünfte gelten
+a.4 ein die Selbständigkeit und Selbsthilfe erhaltender und fördernder Anteil am
+Erwerbseinkommen, jedoch pro Monat mindestens 100 Fr. und höchstens
+400 Fr. pro Person oder 700 Fr. pro Haushalt;
+b.5 zusätzlich 3'000 Fr. pro Jahr bei Erwerbseinkommen, das Personen ohne
+eigenen Haushalt bis zum 20. Altersjahr neben der Ausbildung verdienen;
+c. ein angemessenes Mass von Genugtuungssummen und Integritätsentschädigungen.
+2
+
+Die freien Vermögensbeträge betragen bei einem Haushalt mit
+a. einer Person: 2'200 Fr.
+b. zwei Personen: 3'400 Fr.
+c. drei Personen: 4'200 Fr.
+d. vier Personen: 4'700 Fr.
+e. fünf und mehr Personen: 5'300 Fr.
 
 2
 
@@ -411,63 +413,70 @@ Die Dauer der Entschädigung richtet sich nach der Dauer der erhaltenen Bundesge
 Der Kanton entrichtet den Gemeinden jährlich die erhaltenen, nicht verwendeten
 Bundesgelder, soweit diese eine ständige kantonale Rückbehaltsreserve von
 100'000 Fr. übersteigen.
+
+Der freie Vermögensbetrag beträgt bei einer Person ohne eigenen Haushalt
+2'200 Fr.
+
 § 22
 Weitere Zahlungen für Spezialfälle
 Der Kanton leitet der Gemeinde die vom Bund erhaltene Betreuungs- und Verwaltungskostenpauschale für die anerkannten Spezialfälle, sog. medical und
 human cases, sowie die für diese Fälle erhaltenen ausserordentlichen Vergütungen weiter.
 
-§ 175
-§ 23
-
-Entschädigungen unter den Gemeinden (§ 4 Abs. 2 und § 31
-Abs. 2 SHG)
-Unterstützt eine Gemeinde eine Person, die in einer anderen basellandschaftli1
+1
 2
 3
 4
 5
 
-Fassung vom 27. April 2010 (GS 37.66), in Kraft seit 1. Juli 2010.
-Aufgehoben am 3. Juni 2003 (GS 34.1067), mit Wirkung ab 1. Juli 2003.
-Fassung vom 6. September 2005 (GS 35.654), in Kraft seit 1. Januar 2006.
-Fassung vom 6. September 2005 (GS 35.654), in Kraft seit 1. Januar 2006.
-Aufgehoben am 24. Oktober 2006 (GS 35.1011), mit Wirkung ab 1. Januar 2007.
-
 1
 2
 3
 4
+5
 
+3
+
+Ergänzung vom 3. Juni 2003 (GS 34.1067), in Kraft seit 1. Juli 2003.
+Fassung vom 27. April 2010 (GS 37.66), in Kraft seit 1. Juli 2010.
+Aufgehoben am 3. Juni 2003 (GS 34.1067), mit Wirkung ab 1. Juli 2003.
+Fassung vom 6. September 2005 (GS 35.654), in Kraft seit 1. Januar 2006.
+Fassung vom 6. September 2005 (GS 35.654), in Kraft seit 1. Januar 2006.
+
+Aufgehoben am 24. Oktober 2006 (GS 35.1011), mit Wirkung ab 1. Januar 2007.
 Fassung vom 6. September 2005 (GS 35.654), in Kraft seit 1. Januar 2006.
 Aufgehoben am 16. Oktober 2007 (GS 36.308), mit Wirkung ab 1. Januar 2008.
 Fassung vom 27. April 2010 (GS 37.66), in Kraft seit 1. Juli 2010.
 Fassung vom 16. Oktober 2007 (GS 36.308), in Kraft seit 1. Januar 2008.
 
-85 - 1.9.2010
+88 - 1.1.2012
 
 8
 
 850.11
 
-chen Gemeinde Niederlassung1 hat, entschädigt diese jener die dabei entstandenen Kosten.
+§ 23
+
+Entschädigungen unter den Gemeinden (§ 4 Abs. 2 und § 31
+Abs. 2 SHG)
+Unterstützt eine Gemeinde eine Person, die in einer anderen basellandschaftlichen Gemeinde Niederlassung1 hat, entschädigt diese jener die dabei entstandenen Kosten.
 § 24
 Rückerstattung (§ 13 Abs. 1 SHG)
-1
 Eine alleinstehende Person hat bezogene Unterstützungsleistungen zurückzuerstatten, wenn
 a. sie nach Abzug der AHV-, ALV-, Pensionskassen- und NBU-Beiträge sowie
 nach Abzug der Kinderzulagen mehr als 75'000 Fr. Jahreseinkommen erzielt,
 oder wenn
 b. sie über Vermögenswerte von mehr als insgesamt 40'000 Fr. verfügt oder
 verfügte.
-2
 
+1
+
+2
 Ein Ehepaar oder ein Paar in eingetragener Partnerschaft hat bezogene Unterstützungsleistungen zurückzuerstatten, wenn2
 a. es nach Abzug der AHV-, ALV-, Pensionskassen- und NBU-Beiträge sowie
 nach Abzug der Kinderzulagen mehr als 120'000 Fr. Jahreseinkommen
 erzielt, oder wenn
 b. es über Vermögenswerte von mehr als insgesamt 60'000 Fr. verfügt oder
 verfügte.
-
 3
 
 Kapitalabfindungen aus Pensionskassen oder aus privater Vorsorge sind vom
@@ -477,62 +486,35 @@ Aufwandspauschale (§ 33 Abs. 3 SHG)
 Die einbehaltene Aufwandspauschale für eine Rückerstattung aufgrund wirtschaftlicher Verhältnisse beträgt jährlich 10% des vereinnahmten Betrags, jedoch
 höchstens jährlich 5'000 Fr.
 
-C.
-
-Eingliederung
-
-§ 25
-
-Meldung der Personen, der Angebote und der
-Lohnkostenbeiträge (§ 16, § 19 und § 34 Absatz 2 SHG)5
-1
-Die Sozialhilfebehörden teilen dem Amt die Personen, die von einem Angebot
-zur Eingliederung Gebrauch machen möchten, sowie das entspechende Angebot
-vorher mit.
-1bis
-Sie teilen dem Amt die Personen, für die Lohnkostenbeiträge ausgerichtet
-werden sollen, vorher mit und reichen den entsprechenden Arbeitsvertrag ein.6
-
-1
-2
-3
-4
-5
-6
-
-Fassung vom 27. April 2010 (GS 37.66), in Kraft seit 1. Juli 2010.
-Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
-Ergänzung vom 3. Juni 2003 (GS 34.1067), in Kraft seit 1. Juli 2003.
-Ergänzung vom 18. Oktober 2005 (GS 35.708), in Kraft seit 1. Januar 2006.
-Fassung vom 24. Oktober 2006 (GS 35.1011), in Kraft seit 1. Januar 2007.
-Ergänzung vom 24. Oktober 2006 (GS 35.1011), in Kraft seit 1. Januar 2007.
-
 9
 
 850.11
 
-1ter
+1bis
 
+Sie teilen dem Amt die Personen, für die Lohnkostenbeiträge ausgerichtet
+werden sollen, vorher mit und reichen den entsprechenden Arbeitsvertrag ein.1
+1ter
 Das Amt holt die Stellungnahme der "Dachorganisationen der Sozialpartner
-Basel-Landschaft" ein.1
+Basel-Landschaft" ein.2
 2
 Das Amt erteilt der Gemeinde daraufhin die Kostengutsprache für die Kantonsvergütung.
-§ 25a 2
+§ 25a 3
 Zusätzlicher Beitrag (§ 17 SHG)
 Der zusätzliche Beitrag für unterstützungsberechtigte Personen im Rahmen eines
 Eingliederungsangebots beträgt monatlich 250 Fr.
-§ 263
+§ 264
 
 Befreiung von der Rückerstattungs- und
 Verwandtenunterstützungspflicht (§§ 16, 17 und 19 SHG)
 Die Kosten für die Angebote zur Eingliederung, der zusätzliche Beitrag sowie die
 Lohnkostenbeiträge unterliegen keiner Rückerstattungs- oder Verwandtenunterstützungspflicht.
 
-C.bis 4
+C.bis 5
 
 Verfügungen
 
-§ 26a 5
+§ 26a 6
 Unterstützungsausrichtung ohne Verfügung
 Unterstützungen aufgrund der §§ 13 und 15 können ohne Verfügung ausgerichtet
 werden, wenn sie nicht mehr als 300 Fr. pro Einzelausrichtung betragen und
@@ -552,10 +534,32 @@ Aufenthaltsstatus sowie über allfällige familienrechtliche Unterhalts- und Unt
 Sie teilen dem Amt innert zwei W ochen mit (Nachtragsmeldung):
 a.
 jede Änderung der Unterstützungsverfügung;
-a.bis 6 jede Verfügung über einmalige zweckgerichtete Unterstützungen,
-a.ter 7 die Jahresendverfügung bei Lohnschwankungen,
 
 1
+
+C.
+
+Eingliederung
+
+§ 25
+
+Meldung der Personen, der Angebote und der
+Lohnkostenbeiträge (§ 16, § 19 und § 34 Absatz 2 SHG)5
+1
+Die Sozialhilfebehörden teilen dem Amt die Personen, die von einem Angebot
+zur Eingliederung Gebrauch machen möchten, sowie das entspechende Angebot
+vorher mit.
+1
+2
+3
+4
+5
+
+Fassung vom 27. April 2010 (GS 37.66), in Kraft seit 1. Juli 2010.
+Fassung vom 19. Dezember 2006 (GS 35.1105), in Kraft seit 1. Januar 2007.
+Ergänzung vom 3. Juni 2003 (GS 34.1067), in Kraft seit 1. Juli 2003.
+Ergänzung vom 18. Oktober 2005 (GS 35.708), in Kraft seit 1. Januar 2006.
+Fassung vom 24. Oktober 2006 (GS 35.1011), in Kraft seit 1. Januar 2007.
 
 1
 2
@@ -563,17 +567,15 @@ a.ter 7 die Jahresendverfügung bei Lohnschwankungen,
 4
 5
 6
-7
 
+Ergänzung vom 24. Oktober 2006 (GS 35.1011), in Kraft seit 1. Januar 2007.
 Ergänzung vom 24. Oktober 2006 (GS 35.1011), in Kraft seit 1. Januar 2007.
 Ergänzung vom 6. September 2005 (GS 35.654), in Kraft seit 1. Januar 2006.
 Fassung vom 6. September 2005 (GS 35.654), in Kraft seit 1. Januar 2006.
 Ergänzung vom 3. Juni 2003 (GS 34.1067), in Kraft seit 1. Juli 2003.
 Ergänzung vom 3. Juni 2003 (GS 34.1067), in Kraft seit 1. Juli 2003.
-Ergänzung vom 3. Juni 2003 (GS 34.1067), in Kraft seit 1. Juli 2003.
-Ergänzung vom 3. Juni 2003 (GS 34.1067), in Kraft seit 1. Juli 2003.
 
-85 - 1.9.2010
+88 - 1.1.2012
 
 10
 
@@ -581,16 +583,17 @@ Ergänzung vom 3. Juni 2003 (GS 34.1067), in Kraft seit 1. Juli 2003.
 
 11
 
+a.bis 7 jede Verfügung über einmalige zweckgerichtete Unterstützungen,
+a.ter 2 die Jahresendverfügung bei Lohnschwankungen,
 b.
-c.
-
 die Aufhebung der Unterstützungsverfügung;
+c.
 jede Änderung in den persönlichen Verhältnissen der unterstützten Personen, die keine Änderung oder Aufhebung der Unterstützungsverfügung zur
 Folge hat.
 
 E.
 
-2bis 1
+2bis 3
 
 Sie teilen dem Amt bis zum 30. April die Unterstützungsverfügungen mit, die
 per 1. Januar an veränderte Sätze der §§ 9 und 10 Absatz 1 oder an veränderte
@@ -607,9 +610,29 @@ Unterhalts- und Unterstützungsbeiträge.
 Sie teilen dem Amt spätestens nach einem Jahr die Rückzahlung der Überbrückungshilfe mit.
 § 29
 Prüfungen des Amtes (§ 42 Abs. 1 SHG)
+1
 Das Amt prüft die Meldungen hinsichtlich des ordnungsgemässen und angemessenen Vollzugs der Sozialhilfegesetzgebung.
 2
 Es lädt die Sozialhilfebehörden widrigenfalls ein, ergangene Unterstützungsverfügungen zu ändern.
+§ 30
+Überprüfungen in den Gemeinden (§ 42 Abs. 1 SHG)
+1
+Das Amt kann in den Gemeinden Prüfungen hinsichtlich des ordnungsgemässen und angemessenen Vollzugs der Sozialhilfegesetzgebung vornehmen.
+2
+Es kann in sämtliche Akten Einsicht nehmen. Die Behördemitglieder sind ihm
+zur Auskunft verpflichtet.
+§ 31
+Fortbildung (§ 42 Abs. 2 SHG)
+Das Amt sorgt für die Fortbildung der Personen, die in den Gemeinden mit dem
+Vollzug der Unterstützung bedürftiger Personen und mit der Eingliederung
+unterstützungsberechtigter Personen betraut sind.
+1
+2
+3
+
+Ergänzung vom 3. Juni 2003 (GS 34.1067), in Kraft seit 1. Juli 2003.
+Ergänzung vom 3. Juni 2003 (GS 34.1067), in Kraft seit 1. Juli 2003.
+Ergänzung vom 3. Juni 2003 (GS 34.1067), in Kraft seit 1. Juli 2003.
 
 850.11
 Schlussbestimmungen
@@ -631,33 +654,11 @@ c. in einen Fonds gemäss § 19 Absatz 2 der Verordnung vom 24. November
 
 § 33
 Änderung der Genehmigungsverordnung
-Die Verordnung vom 9. März 1999 2 über die Genehmigung der Gemeindereglemente wird wie folgt geändert: ...3
+Die Verordnung vom 9. März 19992 über die Genehmigung der Gemeindereglemente wird wie folgt geändert: ...3
 § 34
 Änderung der Dienstordnung der Finanz- und Kichendirektion
 Die Dienstordnung vom 21. Dezember 1999 4 der Finanz- und Kirchendirektion
 wird wie folgt geändert: ...5
-
-1
-
-§ 30
-Überprüfungen in den Gemeinden (§ 42 Abs. 1 SHG)
-Das Amt kann in den Gemeinden Prüfungen hinsichtlich des ordnungsgemässen und angemessenen Vollzugs der Sozialhilfegesetzgebung vornehmen.
-2
-Es kann in sämtliche Akten Einsicht nehmen. Die Behördemitglieder sind ihm
-zur Auskunft verpflichtet.
-
-1
-
-§ 31
-Fortbildung (§ 42 Abs. 2 SHG)
-Das Amt sorgt für die Fortbildung der Personen, die in den Gemeinden mit dem
-Vollzug der Unterstützung bedürftiger Personen und mit der Eingliederung
-unterstützungsberechtigter Personen betraut sind.
-
-1
-
-Ergänzung vom 3. Juni 2003 (GS 34.1067), in Kraft seit 1. Juli 2003.
-
 § 35
 Änderung der Personalverordnung
 Die Verordnung vom 19. Dezember 2000 6 zum Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalverordnung)
@@ -666,7 +667,7 @@ wird wie folgt geändert: ...7
 Änderung von Bezeichnungen in weiteren Erlassen
 1
 Die Bezeichnung "Fürsorgeamt" wird in folgenden Bestimmungen durch "Kantonales Sozialamt" ersetzt:
-a. § 1 der Verordnung vom 6. April 19998 über die Zuordnung der Dienststellen,
+a. § 1 der Verordnung vom 6. April 1999 8 über die Zuordnung der Dienststellen,
 b. §§ 11, 15 und 16 der Kantonalen Asylverordnung vom 20. Februar 2001 9 .
 2
 
@@ -681,7 +682,7 @@ Die Bezeichnung "Kantonales Armensekretariat" wird im Regierungsratsbeschluss vo
 9 GS 34.49, SGS 850.19
 10 A 1951 I 106, SGS 241.11
 
-85 - 1.9.2010
+88 - 1.1.2012
 
 12
 
