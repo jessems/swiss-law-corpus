@@ -5,743 +5,213 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/794"
 title: "Verordnung vom 12. November 2008 über das Eidgenössische Nuklearsicherheitsinspektorat (ENSIV)"
 short: "ENSIV"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/794/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-794-20090101-de-pdf-a.pdf"
-format: "pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/794/20111101/de/xml/fedlex-data-admin-ch-eli-cc-2008-794-20111101-de-xml-5.xml"
+format: "akn"
 ---
 
 732.21
-Verordnung
-über das Eidgenössische Nuklearsicherheitsinspektorat
+
+Verordnung <br>über das Eidgenössische Nuklearsicherheitsinspektorat
+
 (ENSIV)
-vom 12. November 2008 (Stand am 1. Januar 2009)
+
+vom 12. November 2008 (Stand am 1. November 2011)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 24 Absatz 1 des Bundesgesetzes vom 22. Juni 20071
-über das Eidgenössische Nuklearsicherheitsinspektorat,
+
+gestützt auf Artikel 24 Absatz 1 des Bundesgesetzes vom 22. Juni 2007[^1] über das Eidgenössische Nuklearsicherheitsinspektorat,
+
 verordnet:
 
-1. Abschnitt: Sitz
-Art. 1
-Das Eidgenössische Nuklearsicherheitsinspektorat (ENSI) hat seinen Sitz in Brugg
-(AG).
+# 1. Abschnitt: Sitz
 
-2. Abschnitt: Qualitätssicherung
-Art. 2
-1 Das ENSI betreibt ein Qualitätsmanagementsystem, welches sämtliche Geschäfts-
+###### Art. 1
 
-bereiche abdeckt. Dieses System muss von einer unabhängigen Stelle zertifiziert
-sein.
-2 Das ENSI muss sich für seine Tätigkeiten als Prüflabor und Inspektionsstelle nach
+Das Eidgenössische Nuklearsicherheitsinspektorat (ENSI) hat seinen Sitz in Brugg (AG).
 
-der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19962 akkreditieren lassen.
-3 Es lässt sich periodisch im Hinblick auf die Erfüllung der Anforderungen der
+# 2. Abschnitt: Qualitätssicherung
 
-Internationalen Atomenergie-Agentur (IAEA)3 durch externe Expertinnen und
-Experten überprüfen.
+###### Art. 2
 
-AS 2008 5747
-1
-SR 732.2
-2
-SR 946.512
-3
-Siehe Statut der IAEA (SR 0.732.011)
+<sup>1</sup> Das ENSI betreibt ein Qualitätsmanagementsystem, welches sämtliche Geschäftsbereiche abdeckt. Dieses System muss von einer unabhängigen Stelle zertifiziert sein.
 
-1
+<sup>2</sup> Das ENSI muss sich für seine Tätigkeiten als Prüflabor und Inspektionsstelle nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^2] akkreditieren lassen.
 
-732.21
+<sup>3</sup> Es lässt sich periodisch im Hinblick auf die Erfüllung der Anforderungen der Internationalen Atomenergie-Agentur (IAEA)[^3] durch externe Expertinnen und Experten überprüfen.
 
-Kernenergie
+# 3. Abschnitt: ENSI-Rat
 
-3. Abschnitt: ENSI-Rat
-Art. 3
+###### Art. 3 Anforderungsprofil
 
-Anforderungsprofil
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) legt fest, welche Anforderungen die Mitglieder des ENSI-Rats erfüllen müssen.
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) legt fest, welche Anforderungen die Mitglieder des ENSI-Rats erfüllen
-müssen.
-Art. 4
+###### Art. 4[^4] Unabhängigkeit
 
-Unabhängigkeit
+<sup>1</sup> Die Mitglieder des ENSI-Rats handeln weisungsungebunden.
 
-1 Mit der Unabhängigkeit der Mitglieder des ENSI-Rats nicht vereinbar sind die
+<sup>2</sup> Sie dürfen in keiner Beziehung stehen, die den Anschein der Voreingenommenheit erwecken kann.
 
-Anstellung, die freie Mitarbeit oder die Annahme eines Mandates oder Unterauftrages bei:
-a.
+<sup>3</sup> Will ein Mitglied eine Tätigkeit aufnehmen, die mit seiner Unabhängigkeit unvereinbar sein könnte, so holt es vorgängig die Empfehlung des ENSI-Rats ein. In Zweifelsfällen bittet der ENSI-Rat das UVEK um eine Beurteilung.
 
-denjenigen Bereichen von Organisationen, die vom ENSI beaufsichtigt werden;
+###### Art. 4a[^5] Ausübung einer wirtschaftlichen Tätigkeit und Halten von Beteiligungen
 
-b.
+<sup>1</sup>
 
-Stellen, die in Bewilligungsverfahren nach dem Kernenergiegesetz vom
-21. März 20034 involviert sind.
+Die Mitglieder des ENSI-Rats dürfen keine wirtschaftliche Tätigkeit ausüben, die mit ihrer Unabhängigkeit unvereinbar ist. Sie dürfen insbesondere nicht:
 
-2 Mit
+- a. bei einer vom ENSI beaufsichtigten Organisation oder bei einer Organisation, die zum gleichen Konzern gehört wie die beaufsichtigte Organisation, angestellt sein;
+- b.
+  von einer der folgenden Stellen Aufträge oder Unteraufträge annehmen:
+  - 1. einer vom ENSI beaufsichtigten Organisation oder von einer Organisation, die zum gleichen Konzern gehört wie die beaufsichtigte Organisation,
+  - 2. einer Verwaltungseinheit, die an einem Verfahren nach dem Kernenergiegesetz vom 21. März 2003[^6] (KEG) beteiligt ist;
+- c. eine leitende Funktion in einer Organisation übernehmen, die in einer wirtschaftlich engen Beziehung zu einer vom ENSI beaufsichtigten Organisation steht;
+- d. bei einer Organisation, die an einem Verfahren nach dem KEG beteiligt ist, angestellt sein oder von dieser Aufträge annehmen.
 
-dem Unabhängigkeitserfordernis vereinbar ist hingegen die Annahme von
-Aufträgen oder Unteraufträgen vom ENSI oder von dessen Auftragnehmerinnen und
-Auftragnehmern, sofern diese Aufträge nicht einen Bereich betreffen, der der Aufsicht des ENSI-Rats untersteht.
-Art. 5
+<sup>2</sup>
 
-Honorare und Nebenleistungen
+Zulässig sind:
 
-1 Der
+- a. die Anstellung bei einer Hochschule in einem Fachbereich, der keine vom ENSI beaufsichtigten Kernanlagen betreibt;
+- b. die Annahme von Forschungsaufträgen von Hochschulen und von Verwaltungseinheiten, die an einem Verfahren nach dem KEG beteiligt sind, sofern der Gegenstand des Auftrages keinen Bereich betrifft, der der Aufsicht des ENSI untersteht.
 
-Bundesrat legt die Honorare und Nebenleistungen für die Mitglieder des
-ENSI-Rates fest.
+<sup>3</sup> Die Mitglieder des ENSI-Rates dürfen keine Beteiligung halten, die mit ihrer Unabhängigkeit unvereinbar ist. Insbesondere dürfen sie keine Beteiligung an einer vom ENSI beaufsichtigten Organisation oder an einer Organisation, die zum gleichen Konzern gehört wie die beaufsichtigte Organisation, halten.
 
-2 Die Honorare und Nebenleistungen gehen zulasten des ENSI.
+###### Art. 4b[^7] Ausübung eines Amtes
 
-Art. 6
+Die Mitglieder des ENSI-Rats dürfen kein Amt ausüben, das mit ihrer Unabhängigkeit unvereinbar ist. Sie dürfen insbesondere nicht:
 
-Sitzungen
+- a. Mitglied sein in der Legislative oder Exekutive eines Standortkantons oder einer Standortgemeinde einer Kernanlage, die vom ENSI beaufsichtigt wird;
+- b. Mitglied sein in der Legislative oder Exekutive eines Kantons oder einer Gemeinde, wo ein Rahmenbewilligungsgesuch nach Artikel 12 KEG[^8] eingereicht wurde;
+- c. eine leitende Funktion in einer Verwaltungseinheit übernehmen, die für die Energieversorgung oder für die Wirtschaftsförderung zuständig ist;
+- d. bei einer Verwaltungseinheit angestellt sein, die an einem Verfahren nach dem KEG beteiligt ist.
 
-1 Der ENSI-Rat tagt mindestens viermal jährlich; an den Sitzungen berät er den
+###### Art. 5 Honorare und Nebenleistungen
 
-Voranschlag, den Tätigkeitsbericht und den Geschäftsbericht sowie die Jahresrechnung.
-2 Weitere Sitzungen können einberufen werden:
+<sup>1</sup> Der Bundesrat legt die Honorare und Nebenleistungen für die Mitglieder des ENSI-Rates fest.
 
-a.
+<sup>2</sup> Die Honorare und Nebenleistungen gehen zulasten des ENSI.
 
-von der Präsidentin oder vom Präsidenten;
+###### Art. 6 Sitzungen
 
-b.
+<sup>1</sup> Der ENSI-Rat tagt mindestens viermal jährlich; an den Sitzungen berät er den Voranschlag, den Tätigkeitsbericht und den Geschäftsbericht sowie die Jahresrechnung.
 
-auf Begehren von mindestens zwei Mitgliedern des ENSI-Rats.
+<sup>2</sup>
 
-3 Die Sitzungen auf Begehren von Ratsmitgliedern müssen spätestens 30 Tage nach
+Weitere Sitzungen können einberufen werden:
 
-Einreichen des Begehrens durchgeführt werden.
-4 Die Direktorin oder der Direktor des ENSI nimmt an den Sitzungen des ENSI-Rats
+- a. von der Präsidentin oder vom Präsidenten;
+- b. auf Begehren von mindestens zwei Mitgliedern des ENSI-Rats.
 
-mit beratender Stimme teil. Sie oder er kann weitere Mitarbeiterinnen und Mitarbeiter des ENSI beiziehen.
+<sup>3</sup> Die Sitzungen auf Begehren von Ratsmitgliedern müssen spätestens 30 Tage nach Einreichen des Begehrens durchgeführt werden.
 
-4
+<sup>4</sup> Die Direktorin oder der Direktor des ENSI nimmt an den Sitzungen des ENSI-Rats mit beratender Stimme teil. Sie oder er kann weitere Mitarbeiterinnen und Mitarbeiter des ENSI beiziehen.
 
-2
+<sup>5</sup> Der ENSI-Rat kann ausnahmsweise unter Ausschluss der Direktorin oder des Direktors tagen.
 
-SR 732.1
+###### Art. 7 Beschlussfähigkeit
 
-Eidgenössisches Nuklearsicherheitsinspektorat
+<sup>1</sup> Der ENSI-Rat ist beschlussfähig, wenn die Mehrheit seiner Mitglieder anwesend ist.
 
-732.21
+<sup>2</sup> Er beschliesst mit einfachem Mehr; die Präsidentin oder der Präsident hat den Stichentscheid.
 
-5 Der
+###### Art. 8 Berichterstattung
 
-ENSI-Rat kann ausnahmsweise unter Ausschluss der Direktorin oder des
-Direktors tagen.
-Art. 7
+<sup>1</sup> Der Tätigkeits- und der Geschäftsbericht an den Bundesrat umfassen die Berichterstattung über Wirkungen und Leistungen des ENSI im Rahmen seiner Aufsicht über die Kernanlagen, die Erreichung der strategischen Ziele sowie Jahresbericht, Bilanz, Erfolgsrechnung und Anhang und Prüfungsbericht der Revisionsstelle.
 
-Beschlussfähigkeit
+<sup>2</sup> Der ENSI-Rat beschliesst auf Antrag der Präsidentin oder des Präsidenten über den Tätigkeitsbericht und den Geschäftsbericht und legt diese beiden Berichte dem Bundesrat zur Genehmigung vor.
 
-1 Der ENSI-Rat ist beschlussfähig, wenn die Mehrheit seiner Mitglieder anwesend
+<sup>3</sup> Der Tätigkeitsbericht und der Geschäftsbericht werden nach Genehmigung durch den Bundesrat veröffentlicht.
 
-ist.
-2 Er beschliesst mit einfachem Mehr; die Präsidentin oder der Präsident hat den
+###### Art. 9 Ausstand
 
-Stichentscheid.
-Art. 8
+<sup>1</sup> Die Ausstandspflicht der Mitglieder des ENSI-Rats richtet sich nach Artikel 10 des Bundesgesetzes vom 20. Dezember 1968[^9] über das Verwaltungsverfahren.
 
-Berichterstattung
+<sup>2</sup> Die Mitgliedschaft in einschlägigen Fachverbänden begründet allein keine Ausstandspflicht.
 
-1 Der Tätigkeits- und der Geschäftsbericht an den Bundesrat umfassen die Berichter-
+<sup>3</sup> Ist der Ausstand streitig, so entscheidet der ENSI-Rat unter Ausschluss des betreffenden Mitglieds.
 
-stattung über Wirkungen und Leistungen des ENSI im Rahmen seiner Aufsicht über
-die Kernanlagen, die Erreichung der strategischen Ziele sowie Jahresbericht, Bilanz,
-Erfolgsrechnung und Anhang und Prüfungsbericht der Revisionsstelle.
-2 Der ENSI-Rat beschliesst auf Antrag der Präsidentin oder des Präsidenten über den
+# 4. Abschnitt: Revisionsstelle und paritätisches Organ
 
-Tätigkeitsbericht und den Geschäftsbericht und legt diese beiden Berichte dem
-Bundesrat zur Genehmigung vor.
-3 Der Tätigkeitsbericht und der Geschäftsbericht werden nach Genehmigung durch
+###### Art. 10 Revisionsstelle
 
-den Bundesrat veröffentlicht.
-Art. 9
+<sup>1</sup> Die Wahlvoraussetzungen, der Auftrag, die Amtsdauer und die Berichterstattung der Revisionsstelle richten sich sinngemäss nach den Bestimmungen des Aktienrechts über die ordentliche Revision.
 
-Ausstand
+<sup>2</sup> Der ENSI-Rat kann dem Bundesrat Antrag auf Abberufung der Revisionsstelle stellen.
 
-1 Die Ausstandspflicht der Mitglieder des ENSI-Rats richtet sich nach Artikel 10 des
+<sup>3</sup> Die mit der Revision verbundenen Kosten gehen zulasten des ENSI.
 
-Bundesgesetzes vom 20. Dezember 19685 über das Verwaltungsverfahren.
-2 Die Mitgliedschaft in einschlägigen Fachverbänden begründet allein keine Aus-
+###### Art. 11 Paritätisches Organ des Vorsorgewerks
 
-standspflicht.
-3 Ist der Ausstand streitig, so entscheidet der ENSI-Rat unter Ausschluss des betref-
+<sup>1</sup> Der ENSI-Rat regelt die Zusammensetzung und das Wahlverfahren sowie die Organisation des paritätischen Organs für das Vorsorgewerk des ENSI.
 
-fenden Mitglieds.
+<sup>2</sup> Zu Mitgliedern des paritätischen Organs dürfen nur fachkundige und zur Wahrnehmung ihrer Führungsaufgabe geeignete Personen gewählt werden. Soweit möglich sollen die Geschlechter und Amtssprachen angemessen vertreten sein.
 
-4. Abschnitt: Revisionsstelle und paritätisches Organ
-Art. 10
+<sup>3</sup> Die Entschädigungen an die Mitglieder des paritätischen Organs werden von der Kassenkommission von PUBLICA festgelegt.
 
-Revisionsstelle
+# 5. Abschnitt: Leistungen zugunsten des Bundes und Rechnungslegung
 
-1 Die Wahlvoraussetzungen, der Auftrag, die Amtsdauer und die Berichterstattung
+###### Art. 12 Leistungen zugunsten des Bundes
 
-der Revisionsstelle richten sich sinngemäss nach den Bestimmungen des Aktienrechts über die ordentliche Revision.
-2 Der ENSI-Rat kann dem Bundesrat Antrag auf Abberufung der Revisionsstelle
+<sup>1</sup> Das Bundesamt für Energie bestellt beim ENSI die zu erbringenden Leistungen.
 
-stellen.
-3 Die mit der Revision verbundenen Kosten gehen zulasten des ENSI.
+<sup>2</sup> Die der Abgeltung zugrunde gelegten Stundenansätze richten sich nach der Gebührenverordnung des ENSI.
 
-5
+###### Art. 13 Zahlungsverkehr
 
-SR 172.021
+<sup>1</sup> Das ENSI wickelt seinen Zahlungsverkehr selbstständig ab.
 
-3
+<sup>2</sup> Es bezeichnet ein Konto bei der Post oder einer Bank für Überweisungen zwischen dem Bund und dem ENSI und gibt dieses der Eidgenössischen Finanzverwaltung bekannt.
 
-732.21
-Art. 11
+###### Art. 14 Rechnungslegung
 
-Kernenergie
+<sup>1</sup> Der ENSI-Rat legt die Bilanzierungs- und Bewertungsgrundsätze des ENSI fest. Die entsprechenden Finanzhaushaltsbestimmungen des Bundes gelten als Mindestanforderung.
 
-Paritätisches Organ des Vorsorgewerks
+<sup>2</sup> Die einzelnen Rechnungslegungsgrundsätze, ihre Änderungen und deren Auswirkungen sowie der Bezug zu anerkannten Rechnungslegungsstandards und die Referenzgrössen für Bewertungen sind im Anhang der Jahresrechnung offenzulegen.
 
-1 Der
+# 6. Abschnitt: Schlussbestimmungen
 
-ENSI-Rat regelt die Zusammensetzung und das Wahlverfahren sowie die
-Organisation des paritätischen Organs für das Vorsorgewerk des ENSI.
+###### Art. 15 Errichtung des ENSI
 
-2 Zu Mitgliedern des paritätischen Organs dürfen nur fachkundige und zur Wahr-
+<sup>1</sup> Das ENSI erlangt Rechtspersönlichkeit mit dem Inkrafttreten dieser Verordnung.
 
-nehmung ihrer Führungsaufgabe geeignete Personen gewählt werden. Soweit möglich sollen die Geschlechter und Amtssprachen angemessen vertreten sein.
-3 Die Entschädigungen an die Mitglieder des paritätischen Organs werden von der
+<sup>2</sup> Die Rechte und Pflichten der Hauptabteilung für die Sicherheit der Kernanlagen gehen zu diesem Zeitpunkt auf das ENSI über.
 
-Kassenkommission von PUBLICA festgelegt.
+<sup>3</sup> Das ENSI legt dem Bundesrat bis zum 30. September 2009 die Eröffnungsbilanz per 1. Januar 2009 zur Genehmigung vor.
 
-5. Abschnitt: Leistungen zugunsten des Bundes und Rechnungslegung
-Art. 12
+###### Art. 16 Ausführungsbestimmung
 
-Leistungen zugunsten des Bundes
+Der ENSI-Rat kann Ausführungsbestimmungen von untergeordneter Bedeutung zu Organisation, Personalwesen und Rechnungswesen, insbesondere präzisierende Ausführungsbestimmungen zum Personalreglement, erlassen.
 
-1 Das Bundesamt für Energie bestellt beim ENSI die zu erbringenden Leistungen.
-2 Die der Abgeltung zugrunde gelegten Stundenansätze richten sich nach der Gebüh-
-
-renverordnung des ENSI.
-Art. 13
-
-Zahlungsverkehr
-
-1 Das ENSI wickelt seinen Zahlungsverkehr selbstständig ab.
-2 Es bezeichnet ein Konto bei der Post oder einer Bank für Überweisungen zwischen
-
-dem Bund und dem ENSI und gibt dieses der Eidgenössischen Finanzverwaltung
-bekannt.
-Art. 14
-
-Rechnungslegung
-
-1 Der ENSI-Rat legt die Bilanzierungs- und Bewertungsgrundsätze des ENSI fest.
-
-Die entsprechenden Finanzhaushaltsbestimmungen des Bundes gelten als Mindestanforderung.
-2 Die einzelnen Rechnungslegungsgrundsätze, ihre Änderungen und deren Auswir-
-
-kungen sowie der Bezug zu anerkannten Rechnungslegungsstandards und die Referenzgrössen für Bewertungen sind im Anhang der Jahresrechnung offenzulegen.
-
-6. Abschnitt: Schlussbestimmungen
-Art. 15
-
-Errichtung des ENSI
-
-1 Das ENSI erlangt Rechtspersönlichkeit mit dem Inkrafttreten dieser Verordnung.
-2 Die Rechte und Pflichten der Hauptabteilung für die Sicherheit der Kernanlagen
-
-gehen zu diesem Zeitpunkt auf das ENSI über.
-3 Das ENSI legt dem Bundesrat bis zum 30. September 2009 die Eröffnungsbilanz
-
-per 1. Januar 2009 zur Genehmigung vor.
-
-4
-
-Eidgenössisches Nuklearsicherheitsinspektorat
-
-Art. 16
-
-732.21
-
-Ausführungsbestimmung
-
-Der ENSI-Rat kann Ausführungsbestimmungen von untergeordneter Bedeutung zu
-Organisation, Personalwesen und Rechnungswesen, insbesondere präzisierende
-Ausführungsbestimmungen zum Personalreglement, erlassen.
-Art. 17
-
-Übergangsbestimmung
+###### Art. 17 Übergangsbestimmung
 
 Der Sitz des ENSI ist bis längstens am 31. März 2010 Würenlingen.
-Art. 18
 
-Änderung bisherigen Rechts
+###### Art. 18 Änderung bisherigen Rechts
 
 Die Änderung bisherigen Rechts wird im Anhang geregelt.
-Art. 19
 
-Inkrafttreten
+###### Art. 19 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2009 in Kraft.
 
-5
-
-732.21
-
-Kernenergie
-
 Anhang
+
 (Art. 18)
 
-Änderung bisherigen Rechts
+# Änderung bisherigen Rechts
+
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-1. Verordnung vom 27. Juni 20016
-über Massnahmen zur Wahrung der inneren Sicherheit
-Anhang 2 Ziff. 21a
-…
-
-2. Verordnung vom 19. Dezember 20017
-über die Personensicherheitsprüfungen
-Anhang 1 Ziff. 2
-…
-
-3. Archivierungsverordnung vom 8. September 19998
-Anhang 2 Bst. a
-…
-
-4. Regierungs- und Verwaltungsorganisationsverordnung
-vom 25. November 19989
-Anhang
-…
-Eidgenössisches Departement für Umwelt, Verkehr, Energie und
-Kommunikation
-…
-
-6
-7
-8
-9
-
-6
-
-SR 120.2. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 120.4. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 152.11. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 172.010.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-
-Eidgenössisches Nuklearsicherheitsinspektorat
-
-732.21
-
-Ziff. 2
-…
-
-5. Organisationsverordnung vom 6. Dezember 199910
-für das Eidgenössische Departement für Umwelt, Verkehr, Energie und
-Kommunikation
-Art. 9 Abs. 3 Bst. d
-…
-Art. 14a
-…
-
-6. Bundespersonalverordnung vom 3. Juli 200111
-Art. 88k Abs. 1
-…
-
-7. Kaderlohnverordnung vom 19. Dezember 200312
-Ingress
-…
-Art. 1 Bst. f und g
-…
-
-8. Forschungsverordnung vom 10. Juni 198513
-Art. 10c
-…
-
-10
-11
-12
-13
-
-SR 172.217.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 172.220.111.3. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 172.220.12. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 420.11. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-
-7
-
-732.21
-
-Kernenergie
-
-9. Verordnung 19. November 200314 über die Militärdienstpflicht
-Anhang 2 Bst. c
-…
-
-10. Alarmierungsverordnung vom 5. Dezember 200315
-Art. 10 Abs. 2 Bst. a
-…
-Art. 18 Abs. 2
-…
-
-11. Verordnung 17. Oktober 200716
-über die Einsatzorganisation bei erhöhter Radioaktivität
-Art. 5 Abs. 2 Bst. b
-…
-Art. 6 Abs. 1 Bst. p und 5 Bst. c
-…
-Art. 7 Abs. 1 Bst. b
-…
-Art. 10
-…
-Art. 12 Abs. 3
-…
-Art. 18
-…
-
-14
-15
-16
-
-8
-
-SR 512.21. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 520.12. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 520.17. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Eidgenössisches Nuklearsicherheitsinspektorat
-
-732.21
-
-12. Kernenergieverordnung vom 10. Dezember 200417
-Art. 6
-…
-Art. 10 Abs. 2
-…
-Art. 11 Abs. 3
-…
-Art. 12 Abs. 3
-…
-Art. 21 Abs. 1 Einleitungssatz, 2 Einleitungssatz und 3
-…
-Art. 22 Abs. 2
-…
-Art. 24 Abs. 3
-…
-Art. 25 Abs. 4
-…
-Art. 26 Abs. 1 Einleitungssatz und 3
-…
-Art. 27 Abs. 4 und 5
-…
-Art. 28 Abs. 2
-…
-
-17
-
-SR 732.11. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-9
-
-732.21
-Art. 29 Abs. 3
-…
-Art. 30 Abs. 5
-…
-Art. 33 Abs. 3
-…
-Art. 34 Abs. 3
-…
-Art. 35 Abs. 4
-…
-Art. 37 Abs. 1 und 2
-…
-Art. 38
-…
-Art. 39
-…
-Art. 40 Abs. 5
-…
-Art. 41 Abs. 4 und 5
-…
-Art. 48
-…
-Art. 52 Abs. 3
-…
-
-10
-
-Kernenergie
-
-Eidgenössisches Nuklearsicherheitsinspektorat
-
-732.21
-
-Art. 53 Abs. 2 und 3
-…
-Art. 54 Abs. 4 und 6
-…
-Art. 73
-…
-Art. 75 Abs. 2 und 4
-…
-4 Aufgehoben
-
-Art. 76
-…
-Art. 77 Abs. 2
-…
-Anhänge 2 Ziff. 1 dritter Abs., 3 Ziff. 2, 5 und 6 Einleitungssatz, Ziff. 1 und 2 (zu
-Meldefristen)
-…
-
-13. Verordnung vom 9. Juni 200618 über sicherheitstechnisch
-klassierte Behälter und Rohrleitungen in Kernanlagen
-Art. 3 Abs. 2
-…
-Art. 4 Abs. 4
-…
-Art. 5 Abs. 1
-…
-
-18
-
-SR 732.13. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-11
-
-732.21
-
-Kernenergie
-
-Anhang 2 Ziff. 1 zweiter Absatz
-…
-
-14. Verordnung vom 9. Juni 200619 über die Anforderungen
-an das Personal von Kernanlagen
-Art. 2 Abs. 3
-…
-Art. 3 Abs. 1 Bst. e und 3
-…
-Art. 5 Abs. 1 und 4
-…
-Art. 6 Abs. 2 Bst. e, 4 und 5
-…
-Art. 7 Abs. 2 Bst. d und 4
-…
-Art. 8 Abs. 2 Bst. e, 4 und 5
-…
-Art. 10 Abs. 4 und 5
-…
-Art. 11 Abs. 4
-…
-Art. 12 Abs. 3
-…
-Art. 13 Abs. 3
-…
-
-19
-
-12
-
-SR 732.143.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Eidgenössisches Nuklearsicherheitsinspektorat
-
-732.21
-
-Art. 14 Abs. 3
-…
-Art. 15 Abs. 4 und 5
-…
-Art. 16 Abs. 4
-…
-Art. 17 Abs. 4
-…
-Art. 20 Abs. 3
-…
-Art. 21 Abs. 1
-…
-Art. 23 Abs. 5
-…
-Art. 24 Abs. 4
-…
-Art. 26 Abs. 2
-…
-Art. 27
-…
-Art. 28 Abs. 5 und 6
-…
-Art. 30
-…
-
-13
-
-732.21
-
-Kernenergie
-
-Art. 33
-…
-Art. 34 Abs. 2, 9 und 10
-…
-Art. 35 Abs. 7
-…
-Art. 37 Abs. 3
-…
-Art. 38
-…
-Art. 39 Abs. 1 Einleitungssatz
-…
-
-15. Verordnung vom 9. Juni 200620 über die Betriebswachen
-von Kernanlagen
-Art. 8 Abs. 7
-…
-Art. 9 Abs. 2
-…
-Art. 10 Abs. 3
-…
-Art. 11 Abs. 3
-…
-Art. 13 Abs. 4
-…
-
-20
-
-14
-
-SR 732.143.2. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Eidgenössisches Nuklearsicherheitsinspektorat
-
-732.21
-
-Art. 14 Abs. 3
-…
-Art. 15 Abs. 4
-…
-Art. 16 Abs. 5
-…
-Art. 17 Abs. 4
-…
-Art. 18 Abs. 1
-…
-
-16. Verordnung vom 9. Juni 200621
-über die Personensicherheitsprüfungen im Bereich Kernanlagen
-Art. 4
-…
-Art. 5 Abs. 1 und 3
-…
-
-17. Notfallschutzverordnung vom 28. November 198322
-Ingress
-…
-Art. 13
-…
-Art. 18
-…
-21
-22
-
-SR 732.143.3. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-SR 732.33. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-15
-
-732.21
-
-Kernenergie
-
-Art. 26 Abs. 1 Bst. c
-…
-
-18. Verordnung vom 29. November 200223 über die Beförderung
-gefährlicher Güter auf der Strasse
-Art. 25 Abs. 3 Bst. b
-…
-
-19. Verordnung vom 3. Dezember 199624 über die Beförderung
-gefährlicher Güter mit der Eisenbahn
-Art. 2 Bst. a
-…
-
-20. Verordnung vom 26. September 200225 des UVEK
-über die Inkraftsetzung der Verordnung über die Beförderung
-gefährlicher Güter auf dem Rhein
-Art. 2 Abs. 2, 3. Spiegelstrich
-…
-
-21. Verordnung vom 17. August 200526 über den Lufttransport
-Art. 16 Abs. 4
-…
-
-22. Strahlenschutzverordnung vom 22. Juni 199427
-Art. 20 Abs. 1
-…
-
-23
-24
-25
-26
-27
-
-16
-
-SR 741.621. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 742.401.6. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 747.224.141.1. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 748.411. Die hiernach aufgeführte Änd. ist eingefügt in der genannten V.
-SR 814.501. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-Eidgenössisches Nuklearsicherheitsinspektorat
-
-732.21
-
-Art. 47 Abs. 1 Bst. b
-…
-Art. 49 Abs. 1
-…
-Art. 87b
-…
-Art. 104 Abs. 2
-…
-Art. 105 Abs. 1
-…
-Art. 106 Abs. 1
-…
-Art. 127 Abs. 1 Einleitungssatz
-…
-Art. 136 Abs. 1 und 4 Einleitungssatz
-…
-Art. 138 Abs. 1
-…
-
-23. Verordnung des EDI vom 31. Oktober 200128
-über die Eidgenössische Kommission für Strahlenschutz und
-Überwachung der Radioaktivität
-Art. 3
-…
-Art. 10 Abs. 3
-…
-28
-
-SR 814.501.1. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
-
-17
-
-732.21
-
-Kernenergie
-
-24. Strahlenschutz-Ausbildungsverordnung vom 15. September 199829
-Art. 8 Abs. 1 Bst. b und c, 2 und 3
-…
-Anhang 2 Ziff. 4 und Tabelle 2
-…
-Anhang 4 Tabelle (Teil HSK durch ENSI ersetzt)
-…
-
-29
-
-18
-
-SR 814.501.261. Die hiernach aufgeführten Änd. sind eingefügt in der genannten V.
+…[^10]
+
+[^1]: SR 732.2
+[^2]: SR 946.512
+[^3]: Siehe Statut der IAEA (SR 0.732.011).
+[^4]: Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Nov. 2011 (AS 2011 4571).
+[^5]: Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Nov. 2011 (AS 2011 4571).
+[^6]: SR 732.1
+[^7]: Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Nov. 2011 (AS 2011 4571).
+[^8]: SR 732.1
+[^9]: SR 172.021
+[^10]: Die Änderungen können unter AS 2008 5747 konsultiert werden.
