@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Ordinanza del 17 novembre 1999 sull'organizzazione del Dipartimento federale di giustizia e polizia (Org-DFGP)"
 short: "Org-DFGP"
 lang: "it"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20110401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20110401-it-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20111101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20111101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ di giustizia e polizia
 172.213.1
 
 (Org-DFGP)
-del 17 novembre 1999 (Stato 1° aprile 2011)
+del 17 novembre 1999 (Stato 1° novembre 2011)
 
 Il Consiglio federale svizzero,
 visti gli articoli 43 capoverso 2 e 47 capoverso 2 della legge del 21 marzo 19971
@@ -830,10 +830,9 @@ Compiti speciali
 1 L’UFM istruisce i ricorsi interposti al Consiglio federale per violazione di trattati
 
 internazionali concernenti la libera circolazione delle persone e il domicilio.
-Prepara, d’intesa con il DFAE, trattati internazionali sulla riammissione e il transito nonché su partenariati in materia di migrazione e li esegue.59
+2 Prepara, d’intesa con il DFAE, trattati internazionali sulla riammissione e il tran-
 
-2
-
+sito nonché su partenariati in materia di migrazione e li esegue.59
 3 Rilascia documenti di legittimazione per rifugiati, persone sprovviste di documenti
 
 e apolidi.
@@ -949,27 +948,29 @@ a.
 aiuta altri servizi federali e i Cantoni a risolvere problemi metrologici;
 
 b.68 mantiene la Rete di misurazione idrologica della Svizzera per l’Ufficio federale dell’ambiente;
-c.69 assicura il segretariato della Commissione federale di metrologia.
-2 Il METAS70 rappresenta la Svizzera in seno alla Conferenza generale dei pesi e
+bbis.69 gestisce per la Regìa federale degli alcool un laboratorio di analisi
+dell’alcol;
+c.70 assicura il segretariato della Commissione federale di metrologia.
+2 Il METAS71 rappresenta la Svizzera in seno alla Conferenza generale dei pesi e
 
-delle misure conformemente al Trattato del 20 maggio 187571 sullo stabilimento di
+delle misure conformemente al Trattato del 20 maggio 187572 sullo stabilimento di
 un Ufficio internazionale di pesi e misure.
 3 Rappresenta inoltre la Svizzera in seno al Comitato dell’Organizzazione inter-
 
 nazionale di metrologia legale conformemente alla Convenzione del 12 ottobre
-195572 istitutiva di un’Organizzazione internazionale di metrologia legale.
+195573 istitutiva di un’Organizzazione internazionale di metrologia legale.
 Art. 21
 
-Competenze e facoltà speciali73
+Competenze e facoltà speciali74
 
 1 Il METAS è competente per la designazione di laboratori di prova e di organismi
 
 di valutazione della conformità di strumenti e procedure di misurazione nell’ambito
 di accordi internazionali.
 2 Può fornire prestazioni per altri servizi federali, in particolare gestire e mantenere
-laboratori e reti di misurazione per tali servizi.74
+laboratori e reti di misurazione per tali servizi.75
 
-Sezione 9:75 …
+Sezione 9:76 …
 Art. 22 a 24
 
 67
@@ -981,12 +982,14 @@ Art. 22 a 24
 73
 74
 75
+76
 
 14
 
 Nuovo testo giusta il n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
 Nuovo testo giusta il n. I dell’O del 11 mar. 2011, in vigore dal 1° apr. 2011
 (RU 2011 1063).
+Introdotta dal n. I dell'O del 31 ago. 2011, in vigore dal 1° nov. 2011 (RU 2011 4325).
 Nuovo testo giusta il n. III 2 dell’O del 10 mar. 2006 (RU 2006 1089).
 Nuova abbreviazione giusta il n. I dell’O del 4 dic. 2000 (RU 2001 265). Di detta mod.
 é tenuto conto in tutto il presente testo.
@@ -1003,13 +1006,13 @@ Organizzazione del Dipartimento federale di giustizia e polizia
 172.213.1
 
 Capitolo 3: Unità dell’Amministrazione federale decentralizzata
-Sezione 1:76
+Sezione 1:77
 Servizio di sorveglianza della corrispondenza postale e del traffico
 delle telecomunicazioni
 Art. 25
 1 Il servizio incaricato della sorveglianza della corrispondenza postale e del traffico
 delle telecomunicazioni ai sensi dell’articolo 2 della legge federale del 6 ottobre
-200077 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (LSCPT) è aggregato amministrativamente alla Segreteria generale.
+200078 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (LSCPT) è aggregato amministrativamente alla Segreteria generale.
 2 Svolge i compiti di cui agli articoli 11–15 LSCPT autonomamente e senza istru-
 
 zioni da parte del Dipartimento.
@@ -1024,20 +1027,20 @@ diritto estero e di diritto internazionale, l’Istituto svizzero di diritto com
 (ISDC) rende accessibili ad autorità e privati informazioni sul diritto estero e redige
 perizie su questioni giuridiche che rientrano nel suo campo d’attività.
 2 Il suo statuto, i suoi compiti e la sua organizzazione sono retti dalla legge federale
-del 6 ottobre 197878 sull’Istituto svizzero di diritto comparato.
+del 6 ottobre 197879 sull’Istituto svizzero di diritto comparato.
 
 Sezione 3: Istituto federale della proprietà intellettuale
 Art. 29
-1 Conformemente alla legge federale del 24 marzo 199579 sullo statuto e sui compiti
+1 Conformemente alla legge federale del 24 marzo 199580 sullo statuto e sui compiti
 dell’Istituto federale della proprietà intellettuale (LIPI), l’IPI è l’autorità competente
 della Confederazione in materia di diritto dei beni immateriali. Esso assolve i suoi
-compiti conformemente alle leggi e agli accordi internazionali vigenti80.
+compiti conformemente alle leggi e agli accordi internazionali vigenti81.
 
-76
 77
 78
 79
 80
+81
 
 Nuovo testo giusta il n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5051).
@@ -1057,9 +1060,9 @@ Cancelleria federale e Dipartimenti federali
 affidatigli dal Consiglio federale sotto la vigilanza del Dipartimento.
 3 L’IPI è autorizzato, nella sua sfera di competenze, a presentare ricorso davanti al
 
-Tribunale federale.81
+Tribunale federale.82
 
-Sezione 4:82 Autorità federale di sorveglianza dei revisori
+Sezione 4:83 Autorità federale di sorveglianza dei revisori
 Art. 29a
 1 L’Autorità
 
@@ -1070,25 +1073,25 @@ di società con azioni quotate in borsa e per la concessione dell’assistenza a
 
 2 Il suo statuto, i suoi compiti e le sue competenze nonché la sua organizzazione si
 
-basano sulla legge del 16 dicembre 200583 sui revisori, sull’ordinanza del 22 agosto
-200784 sui revisori e sui pertinenti accordi internazionali.
+basano sulla legge del 16 dicembre 200584 sui revisori, sull’ordinanza del 22 agosto
+200785 sui revisori e sui pertinenti accordi internazionali.
 
-Sezione 5:85 Commissione federale delle case da gioco
+Sezione 5:86 Commissione federale delle case da gioco
 Art. 29b
 1 L’organizzazione e i compiti della Commissione federale delle case da gioco sono
 
-retti dagli articoli 46–53 della legge del 18 dicembre 199886 sulle case da gioco.
+retti dagli articoli 46–53 della legge del 18 dicembre 199887 sulle case da gioco.
 2 La Commissione federale delle case da gioco e la sua segreteria sono aggregate
 
 amministrativamente alla Segreteria generale.
 
-81
-
 82
+
 83
 84
 85
 86
+87
 
 16
 
@@ -1105,14 +1108,14 @@ Organizzazione del Dipartimento federale di giustizia e polizia
 
 172.213.1
 
-Sezione 6:87
+Sezione 6:88
 Commissione arbitrale federale per la gestione dei diritti d’autore
 e dei diritti affini
 Art. 29c
 1 L’organizzazione e i compiti della Commissione federale per la gestione dei diritti
 
 d’autore e dei diritti affini sono retti dagli articoli 55–60 della legge federale del
-9 ottobre 199288 sul diritto d’autore e sui diritti di protezione affini.
+9 ottobre 199289 sul diritto d’autore e sui diritti di protezione affini.
 2 La Commissione arbitrale federale per la gestione dei diritti d’autore e dei diritti
 
 affini e la sua segreteria sono aggregate amministrativamente alla Segreteria generale.
@@ -1129,8 +1132,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
 
-87
 88
+89
 
 Introdotta dal n. I dell’O del 27 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5051).
 RS 231.1
@@ -1147,16 +1150,16 @@ Allegato
 Diritto vigente: abrogazione e modifica
 I
 L’atto normativo seguente è abrogato:
-Ordinanza del 7 settembre 197789 sulla rappresentanza del Consiglio federale
+Ordinanza del 7 settembre 197790 sulla rappresentanza del Consiglio federale
 davanti alla Corte e Commissione europee dei diritti dell’uomo
 II
 Gli atti normativi seguenti sono modificati come segue:
-…90
+…91
 
-89
 90
+91
 
 18
 
 [RU 1977 1549]
-Le modifiche possono essere consultate alla RU 2000 291.
+Le mod. possono essere consultate alla RU 2000 291.

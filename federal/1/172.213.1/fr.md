@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Ordonnance du 17 novembre 1999 sur l'organisation du Département fédéral de justice et police (Org DFJP)"
 short: "Org DFJP"
 lang: "fr"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20110401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20110401-fr-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20111101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de justice et police
 172.213.1
 
 (Org DFJP)
-du 17 novembre 1999 (Etat le 1er avril 2011)
+du 17 novembre 1999 (Etat le 1er novembre 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 43, al. 2, et 47, al. 2, de la loi fédérale du 21 mars 1997 sur l’organisation
@@ -416,9 +416,9 @@ Organisation du Département fédéral de justice et police
 172.213.1
 
 12 Il prépare les formulaires pour les actes du tribunal et des parties conformément
-au code de procédure civile du 19 décembre 2008 (CPC)22. 23
+au code de procédure civile du 19 décembre 2008 (CPC)22.23
 13 Il a la compétence d’approuver les projets pilotes des cantons prévus à l’art. 401
-CPC. 24
+CPC.24
 
 Art. 8
 
@@ -487,7 +487,7 @@ Introduite par le ch. I de l’O du 28 juin 2000 (RO 2000 1849).
 RS 211.112.2, 211.432.1, 221.411, 331
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er fév. 2004
 (RO 2004 433).
-Nouvelle teneur selon le ch. I del’O du 12 déc. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6305).
 Nouvelle teneur selon le ch. I de l’O du 17 oct. 2007 (RO 2007 4787).
 
@@ -563,7 +563,7 @@ a.
 
 les offices centraux suivants:
 1.34 Armes,
-2. et 3. … 35
+2. et 3. …35
 4. Explosifs et pyrotechnie;
 
 b.
@@ -574,7 +574,7 @@ c.
 
 le Bureau central national INTERPOL;
 
-Nouvelle teneur selon le ch. I del’O du 12 déc. 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du 12 déc. 2008, en vigueur depuis le
 1er janv. 2009 (RO 2008 6305).
 Abrogée par le ch. I de l’O du 12 déc. 2008, avec effet au 1er janv. 2009 (RO 2008 6305).
 Nouvelle teneur selon le ch. I del’O du 12 déc. 2008, en vigueur depuis le
@@ -598,7 +598,7 @@ h.41 le service de coordination géré conjointement par la Confédération et l
 cantons pour lutter contre la criminalité sur Internet, détecter les abus punissables d’Internet, coordonner les procédures d’enquête et procéder à des analyses de la criminalité sur Internet (SCOCI);
 i.
 
-…42.
+…42
 
 2 Il dirige le service de coordination en matière de lutte contre la traite d’êtres
 
@@ -620,7 +620,7 @@ menaces liés à leur engagement.44
 chantage puisse intervenir en tout temps et gère l’état-major central en cas d’engagement.
 8 Il exploite les systèmes d’information dans les domaines de la police et de la pour-
 
-suite pénale. 46
+suite pénale.46
 9 …47
 
 37
@@ -873,19 +873,15 @@ du Conseil fédéral à la révision totale de la procédure fédérale, en vigu
 
 Organisation du Département fédéral de justice et police
 
-Section 661
-
 172.213.1
 
-…
-
+Section 661
 Art. 15 et 16
+Abrogés
 
 Section 762
-
-…
-
 Art. 17 et 18
+Abrogés
 
 Section 8
 
@@ -916,7 +912,6 @@ compétence requises en matière de métrologie ou d’évaluation de la conform
 63
 64
 65
-66
 
 a.
 
@@ -934,25 +929,21 @@ il met des unités de mesure valables sur le plan international et suffisamment
 précises à la disposition des secteurs économique et de la recherche suisses
 et leur propose des moyens de mesurage spéciaux et autres prestations
 métrologiques;
-
-d.
-
-…66
-
 Abrogée par le ch. II 2 de l’O du 25 juin 2003 (RO 2003 2122).
 Abrogée par le ch. I de l’O du 28 juin 2000 (RO 2000 1849).
 Nouvelle teneur selon le ch. III 2 de l’O du 10 mars 2006 (RO 2006 1089).
 Nouvelle teneur selon le ch. III 2 de l’O du 10 mars 2006 (RO 2006 1089).
 Nouvelle teneur selon le ch. III 2 de l’O du 10 mars 2006 (RO 2006 1089).
-Abrogée par le ch. III 2 de l’O du 10 mars 2006 (RO 2006 1089).
 
 13
 
 172.213.1
+d.
 Art. 20
 
 Chancellerie fédérale et départements fédéraux
 
+…66
 Tâches particulières
 
 1 Outre ses fonctions centrales, le METAS accomplit les tâches suivantes:67
@@ -963,33 +954,29 @@ il apporte son concours à d’autres services de la Confédération et aux cant
 
 b.68 il entretient le réseau d’observation hydrologique de la Suisse pour l’office
 fédéral de l’environnement;
-c.69 il assure le secrétariat de la Commission fédérale de métrologie.
+bbis.69 il exploite pour la Régie fédérale des alcools une laboratoire pour des analyses d’alcool;
+c.70 il assure le secrétariat de la Commission fédérale de métrologie.
 2 Conformément à la Convention du 20 mai 1875 relative à l’établissement d’un
 
-bureau international des poids et mesures70 (Convention du mètre), il représente la
+bureau international des poids et mesures71 (Convention du mètre), il représente la
 Suisse à la Conférence générale des poids et mesures.
 3 Conformément à la Convention du 12 octobre 1955 instituant une organisation
 
-internationale de métrologie légale71, il représente la Suisse au Comité de l’Organisation internationale de métrologie légale.
+internationale de métrologie légale72, il représente la Suisse au Comité de l’Organisation internationale de métrologie légale.
 Art. 21
 
-Compétences et attributions particulières72
+Compétences et attributions particulières73
 
-1 Le METAS73 a la compétence de désigner les laboratoires d’essai et les organismes
+1 Le METAS74 a la compétence de désigner les laboratoires d’essai et les organismes
 
 d’évaluation de la conformité des instruments et des procédures de mesurage, dans
 le cadre des accords internationaux.
 2 Il peut également fournir des prestations à d’autres services de la Confédération,
 
 notamment exploiter et entretenir des laboratoires et des réseaux de mesure pour
-ceux-ci. 74
+ceux-ci.75
 
-Section 975
-
-…
-
-Art. 22 à 24
-
+66
 67
 68
 69
@@ -1002,9 +989,12 @@ Art. 22 à 24
 
 14
 
+Abrogée par le ch. III 2 de l’O du 10 mars 2006 (RO 2006 1089).
 Nouvelle teneur selon le ch. III 2 de l’O du 10 mars 2006 (RO 2006 1089).
 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
 (RO 2011 1063).
+Introduite par le ch. I de l’O du 31 août 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4325).
 Nouvelle teneur selon le ch. III 2 de l’O du 10 mars 2006 (RO 2006 1089).
 RS 0.941.291
 RS 0.941.290
@@ -1013,14 +1003,17 @@ Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1e
 Nouvelle abréviation selon le ch. I de l’O du 4 déc. 2000 (RO 2001 265).
 Nouvelle teneur selon le ch. I de l’O du 11 mars 2011, en vigueur depuis le 1er avril 2011
 (RO 2011 1063).
-Abrogée par le ch. I de l’O du 3 nov. 2004, avec effet au 1er janv. 2005 (RO 2004 4813).
 
 Organisation du Département fédéral de justice et police
 
 172.213.1
 
+Section 976
+Art. 22 à 24
+Abrogés
+
 Chapitre 3 Unités de l’administration fédérale décentralisée
-Section 176
+Section 177
 Service chargé de la surveillance de la correspondance par poste et
 télécommunication
 Art. 25
@@ -1030,7 +1023,7 @@ Objectifs et fonctions
 1 Le service chargé de la surveillance de la correspondance par poste et télécommu-
 
 nication au sens de l’art. 2 de la loi fédérale du 6 octobre 2000 sur la surveillance de
-la correspondance par poste et télécommunication (LSCPT)77 est rattaché administrativement au Secrétariat général.
+la correspondance par poste et télécommunication (LSCPT)78 est rattaché administrativement au Secrétariat général.
 2 Il exécute les tâches mentionnées aux art. 11 à 15 LSCPT de manière autonome,
 
 sans recevoir d’instructions du département.
@@ -1049,45 +1042,42 @@ autorités et aux particuliers accès à des informations concernant le droit é
 donne des avis sur des questions de droit relevant de son domaine d’activité.
 2 Son statut, ses tâches et son organisation sont régis par la loi fédérale du 6 octobre
 
-1978 sur l’Institut suisse de droit comparé78.
-
-Section 3
-
-Institut fédéral de la Propriété intellectuelle
-
-Art. 29
-1 Conformément à la loi fédérale du 24 mars 1995 sur le statut et les tâches de
-l’Institut fédéral de la Propriété intellectuelle79, ce dernier est l’autorité compétente
-de la Confédération pour les questions relevant des biens immatériels80. Il accomplit
-ses tâches dans le cadre des lois et accords internationaux applicables en la matière.
+1978 sur l’Institut suisse de droit comparé79.
 
 76
 77
 78
 79
-80
 
+Abrogée par le ch. I de l’O du 3 nov. 2004, avec effet au 1er janv. 2005 (RO 2004 4813).
 Nouvelle teneur selon le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5051).
 RS 780.1
 RS 425.1
-RS 172.010.31
-RS 231.1 à 232.23, 0.231.0 à 0.232.163
 
 15
 
 172.213.1
 
+Section 3
+
 Chancellerie fédérale et départements fédéraux
 
+Institut fédéral de la Propriété intellectuelle
+
+Art. 29
+1 Conformément à la loi fédérale du 24 mars 1995 sur le statut et les tâches de
+l’Institut fédéral de la Propriété intellectuelle80, ce dernier est l’autorité compétente
+de la Confédération pour les questions relevant des biens immatériels81. Il accomplit
+ses tâches dans le cadre des lois et accords internationaux applicables en la matière.
 2 Il s’acquitte, sous la surveillance du département, de ses tâches d’intérêt général et
 
 des autres tâches que le Conseil fédéral lui confie.
 3 Il a qualité pour recourir devant le Tribunal fédéral dans son domaine de compé-
 
-tences.81
+tences.82
 
-Section 482
+Section 483
 
 Autorité fédérale de surveillance en matière de révision
 
@@ -1099,31 +1089,31 @@ de surveillance des organes de révision des sociétés ouvertes au public et d�
 administrative et judiciaire dans le domaine de la surveillance de la révision.
 2 Son statut, ses tâches, ses compétences et son organisation sont régis par la loi du
 
-16 décembre 2005 sur la surveillance de la révision83, par l’ordonnance du 22 août
-2007 sur la surveillance de la révision84 et par les accords internationaux applicables.
+16 décembre 2005 sur la surveillance de la révision84, par l’ordonnance du 22 août
+2007 sur la surveillance de la révision85 et par les accords internationaux applicables.
 
-Section 585
+Section 586
 
 Commission fédérale des maisons de jeu
 
 Art. 29b
 1 L’organisation et les tâches de la Commission fédérale des maisons de sont régies
 
-par les art. 46 à 53 de la loi du 18 décembre 1998 sur les maisons de jeu86.
-2 La commission et son secrétariat sont rattachés administrativement au Secrétariat
-
-général.
-
+par les art. 46 à 53 de la loi du 18 décembre 1998 sur les maisons de jeu87.
+80
 81
-
 82
+
 83
 84
 85
 86
+87
 
 16
 
+RS 172.010.31
+RS 231.1 à 232.23, 0.231.0 à 0.232.163
 Introduit par le ch. II 10 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
 Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
@@ -1139,14 +1129,18 @@ Organisation du Département fédéral de justice et police
 
 172.213.1
 
-Section 687
+2 La commission et son secrétariat sont rattachés administrativement au Secrétariat
+
+général.
+
+Section 688
 Commission arbitrale fédérale pour la gestion de droits d’auteur
 et de droits voisins
 Art. 29c
 1 L’organisation et les tâches de la Commission arbitrale fédérale pour la gestion de
 
 droits d’auteur et de droits voisins sont régies par les art. 55 à 60 de la loi du
-9 octobre 1992 sur le droit d’auteur88.
+9 octobre 1992 sur le droit d’auteur89.
 2 La commission et son secrétariat sont rattachés administrativement au Secrétariat
 
 général.
@@ -1166,8 +1160,8 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2000.
 
-87
 88
+89
 
 Introduite par le ch. I de l’O du 27 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5051).
@@ -1187,15 +1181,15 @@ I
 L’acte législatif suivant est abrogé:
 Ordonnance du 7 septembre 1977 sur la représentation du Conseil fédéral devant la
 Commission européenne des droits de l’homme et la Cour européenne des droits de
-l’homme89
+l’homme90
 II
 Les actes législatifs suivants sont modifiés comme suit:
-…90
+…91
 
-89
 90
+91
 
 18
 
 [RO 1977 1549]
-Les modifications peuvent être consultées au RO 2000 291.
+Les mod. peuvent être consultées au RO 2000 291.
