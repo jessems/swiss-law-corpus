@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.31"
 title: "Verordnung über das Personalrecht"
 lang: "de"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/80954/de"
+version: "2011-11-01"
+source: "https://www.lexfind.ch/tolv/80957/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16391"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 126.31
 Verordnung über das Personalrecht
 (Personalrechtsverordnung; PRV)
-Vom 25. Juni 2007 (Stand 1. September 2007)
+Vom 25. Juni 2007 (Stand 1. November 2011)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 54 des Gesetzes über das Staatspersonal vom 27. September
@@ -64,7 +64,7 @@ GS 102, 133
 § 5
 Einreihung und Einstufung an Volksschule und Kindergärten
 1
-Für die Einreihung an Volkschule und Kindergärten ist das Personalamt
+Für die Einreihung an Volksschule und Kindergärten ist das Personalamt
 zuständig. Es handelt auf Vorschlag des Amtes für Volksschule und Kindergarten.
 2
 Für die Anwendung der Spezialbestimmungen von §§ 386-394 GAV ist
@@ -153,7 +153,9 @@ nach Ablauf der Anmeldefrist.
 Das Personalamt stellt die bei ihm eingegangenen Bewerbungen der
 Dienststelle, welche eine Stelle zu besetzen hat, laufend zu.
 3
-Das Personalamt erstellt für den Regierungsrat nach Ablauf der Bewerbungsfrist ein Verzeichnis aller eingegangenen Bewerbungen für alle Verwaltungsstellen, die vom Regierungsrat besetzt werden. Wenn der Kantonsrat Wahlbehörde ist, wird das Verzeichnis der Bewerbungen dem Regierungsrat und den Parlamentsdiensten zugestellt.
+Das Personalamt erstellt für den Regierungsrat nach Ablauf der Bewerbungsfrist ein Verzeichnis aller eingegangenen Bewerbungen für alle Verwaltungsstellen, die vom Regierungsrat besetzt werden. Wenn der
+Kantonsrat Wahlbehörde ist, wird das Verzeichnis der Bewerbungen dem
+Regierungsrat und den Parlamentsdiensten zugestellt.
 § 11
 Auswahlverfahren
 1
@@ -201,6 +203,8 @@ Die Solothurner Spitäler AG stellt die Arbeitnehmenden der Spitäler an.
 Die land- und hauswirtschaftliche Schule Wallierhof stellt die Hausangestellten und das Personal des Gutsbetriebes an.
 6
 Für die Lehrpersonen der Volksschule und der Kindergärten gilt die Spezialgesetzgebung.
+7
+Der Chef oder die Chefin der Finanzkontrolle stellen das Personal der Finanzkontrolle an.*
 § 14
 Anfangslohn
 1
@@ -223,9 +227,6 @@ des Kantons
 1
 Das Finanzdepartement nimmt namens des Kantons zu vermögensrechtlichen Ansprüchen aus Beamten- oder Anstellungsrecht Stellung. Es vertritt
 den Kanton vor Gericht.
-2
-Die Solothurner Spitäler AG nimmt selbst Stellung und tritt selber vor Gericht auf, wenn die Verfügung über den vermögensrechtlichen Anspruch
-nicht dem Regierungsrat zusteht.
 
 1)
 
@@ -234,9 +235,16 @@ nicht dem Regierungsrat zusteht.
 BGS 124.11.
 
 126.31
-Die Gemeinden nehmen zu vermögensrechtlichen Ansprüchen der Volksschul- und Kindergartenlehrpersonen Stellung und treten selber vor Gericht auf, wenn die Verfügung über den vermögensrechtlichen Anspruch
+Die Solothurner Spitäler AG nimmt selbst Stellung und tritt selber vor Ge richt auf, wenn die Verfügung über den vermögensrechtlichen Anspruch
 nicht dem Regierungsrat zusteht.
 3
+Die Gemeinden nehmen zu vermögensrechtlichen Ansprüchen der Volksschul- und Kindergartenlehrpersonen Stellung und treten selber vor Gericht auf, wenn die Verfügung über den vermögensrechtlichen Anspruch
+nicht dem Regierungsrat zusteht.
+2
+
+§ 16 bis* Aufsichts- und Weisungsrecht
+1
+Zur Gewährleistung der einheitlichen Anwendung der personalrechtlichen Bestimmungen hat das Personalamt gegenüber den dezentralen Anstellungsbehörden und den Ämtern ein Aufsichts- und Weisungsrecht.
 
 3.2. Verwaltung und kantonale Anstalten
 § 17
@@ -282,14 +290,16 @@ Abschluss von Rückzahlungsvereinbarungen (§ 197 GAV): das zuständige Departem
 q)
 Festsetzung des Einstiegslohns für Polizistinnen und Polizisten (§ 283
 GAV): das Personalamt;
-r)
-Bewilligung von Studienurlaub (Wallierhof) (§ 314 GAV): das Volkswirtschaftsdepartement;
-s)
-Anstellung von Praktikanten (§ 325 GAV): das Personalamt.
 
 5
 
 126.31
+r)
+s)
+
+Bewilligung von Studienurlaub (Wallierhof) (§ 314 GAV): das Volkswirtschaftsdepartement;
+Anstellung von Praktikanten (§ 325 GAV): das Personalamt.
+
 3.3. Spitäler
 § 18
 
@@ -345,17 +355,17 @@ die Zustimmung zur Vergütung von unvermeidlichen Auslagen aus dienstlichen Grü
 2.
 die Bewilligung zur Teilnahme an Tagungen, Konferenzen,
 Kursen usw. (§ 156 Abs. 1 GAV);
+6
+
+126.31
 3.
+
 die Bezeichnung von Vertrauenspersonen im Falle von sexueller Belästigung und von Mobbing (§ 219 Abs. 2 Bst. c und
 § 232 Abs. 2 Bst. c GAV);
 4.
 die Auszahlung eines positiven Gleitzeitsaldos per Stichtag
 (§ 79 Abs. 2 und § 251 Abs. 2 GAV);
-6
-
-126.31
 5.
-
 die Anstellung von Praktikanten und Praktikantinnen in den
 Spitälern (§ 325 GAV);
 6.
@@ -375,9 +385,9 @@ Der Regierungsrat kann Abgangsentschädigungen beschliessen.
 Besondere Anstellungsbedingungen für Chefärzte und Chefärztinnen sowie für Leitende Ärzte und Leitende Ärztinnen
 1
 Der Regierungsrat beschliesst die besonderen Anstellungsbedingungen
-für Chefärzte und Chefärztinnen sowie für Leitende Ärzte und Leitende
-Ärztinnen in Abweichung vom GAV auf Vorschlag der Solothurner Spitäler
-AG (§ 2 Abs. 3 und § 45bis Abs. 2 StPG).
+für den Direktionspräsidenten oder die Direktionspräsidentin, den ärztlichen Direktor oder die ärztliche Direktorin, die Chefärzte und die Chefärztinnen sowie für Leitende Ärzte und Leitende Ärztinnen in Abweichung
+vom GAV auf Vorschlag der Solothurner Spitäler AG (§ 2 Abs. 3 und § 45bis
+Abs. 2 StPG).*
 § 22
 Prämien für die obligatorische Nichtberufsunfallversicherung
 1
@@ -403,6 +413,9 @@ erlassen, gilt auch gegenüber der Solothurner Spitäler AG.
 Das Personalamt hört die Solothurner Spitäler AG vor dem Erlass solcher
 Weisungen an.
 
+7
+
+126.31
 4. Vermögensrechtliche Bestimmungen
 § 26
 Verpflegung in staatlichen Anstalten und Betrieben
@@ -413,9 +426,6 @@ Betriebsleitung kann Ausnahmen bewilligen.
 2
 Allfällige Vergünstigungen aufgrund des Gesamtarbeitsvertrags sind vorbehalten.
 
-7
-
-126.31
 5. Information und Organisation bei
 Ausserkrafttreten des GAV
 5.1. Information
@@ -451,6 +461,9 @@ Die Vorberatung aller Besoldungs- und Personalfragen grundsätzlicher
 Natur umfasst insbesondere:
 a)
 Stellungnahme zur geplanten Änderung und Einführung von Gesetzen und Verordnungen im Personalwesen;
+8
+
+126.31
 b)
 Beurteilung der Einreihungs- und Einstufungspraxis;
 c)
@@ -465,10 +478,6 @@ Die Personalkommission besteht aus neun Mitgliedern.
 Die Kommission konstituiert sich selbst.
 3
 Das Personalamt führt das Sekretariat.
-
-8
-
-126.31
 § 32
 Aufgaben der Personalkommission (§ 52 StPG)
 1
@@ -509,16 +518,79 @@ Aufhebung bisherigen Rechts
 1
 Die Verordnung über den Vollzug des Personalrechts durch die Solothurner Spitäler AG vom 20. Dez. 20051) ist aufgehoben.
 § 35
-Inkrafttreten
-1
-Diese Verordnung tritt gleichzeitig mit der vierten Änderung des GAV in
-Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrats.
-Die Einspruchsfrist ist am 20. September 2007 unbenutzt abgelaufen.
-Inkrafttreten am 1. September 2007.
-Publiziert im Amtsblatt vom 14. Dezember 2007.
-
 1)
+
+Inkrafttreten
 
 GS 100, 310 (BGS 817.113).
 
 9
+
+126.31
+Diese Verordnung tritt gleichzeitig mit der vierten Änderung des GAV in
+Kraft. Vorbehalten bleibt das Einspruchsrecht des Kantonsrats.
+1
+
+Die Einspruchsfrist ist am 20. September 2007 unbenutzt abgelaufen.
+Inkrafttreten am 1. September 2007.
+Publiziert im Amtsblatt vom 14. Dezember 2007.
+
+10
+
+126.31
+* Änderungstabelle - Nach Beschluss
+Beschluss
+28.06.2011
+28.06.2011
+28.06.2011
+
+Inkrafttreten
+01.11.2011
+01.11.2011
+01.11.2011
+
+Element
+§ 13 Abs. 7
+§ 16 bis
+§ 21 Abs. 1
+
+Änderung
+eingefügt
+eingefügt
+geändert
+
+GS Fundstelle
+GS 2011, 33
+GS 2011, 33
+GS 2011, 33
+
+11
+
+126.31
+* Änderungstabelle - Nach Artikel
+Element
+§ 13 Abs. 7
+§ 16 bis
+§ 21 Abs. 1
+
+12
+
+Beschluss
+28.06.2011
+28.06.2011
+28.06.2011
+
+Inkrafttreten
+01.11.2011
+01.11.2011
+01.11.2011
+
+Änderung
+eingefügt
+eingefügt
+geändert
+
+GS Fundstelle
+GS 2011, 33
+GS 2011, 33
+GS 2011, 33
