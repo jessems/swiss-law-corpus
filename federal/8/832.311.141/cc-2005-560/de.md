@@ -5,2012 +5,1023 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/560"
 title: "Verordnung vom 29. Juni 2005 über die Sicherheit und den Gesundheitsschutz der Arbeitnehmerinnen und Arbeitnehmer bei Bauarbeiten (Bauarbeitenverordnung, BauAV)"
 short: "BauAV"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/560/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-560-20100701-de-pdf-a.pdf"
-format: "pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/560/20111101/de/xml/fedlex-data-admin-ch-eli-cc-2005-560-20111101-de-xml-1.xml"
+format: "akn"
 ---
 
 832.311.141
-Verordnung
-über die Sicherheit und den Gesundheitsschutz
-der Arbeitnehmerinnen und Arbeitnehmer bei Bauarbeiten
+
+Verordnung<br>über die Sicherheit und den Gesundheitsschutz <br>der Arbeitnehmerinnen und Arbeitnehmer bei Bauarbeiten
+
 (Bauarbeitenverordnung, BauAV)
-vom 29. Juni 2005 (Stand am 1. Juli 2010)
+
+vom 29. Juni 2005 (Stand am 1. November 2011)
 
 Der Schweizerische Bundesrat,
-gestützt auf Artikel 83 Absatz 1 des Unfallversicherungsgesetzes
-vom 20. März 19811 (UVG)
-und auf Artikel 40 des Arbeitsgesetzes vom 13. März 19642 (ArG),
+
+gestützt auf Artikel 83 Absatz 1 des Unfallversicherungsgesetzes <br>vom 20. März 1981[^1] (UVG) <br>und auf Artikel 40 des Arbeitsgesetzes vom 13. März 1964[^2] (ArG),
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Gegenstand und anderes geltendes Recht
+###### Art. 1 Gegenstand und anderes geltendes Recht
 
-1 Diese Verordnung legt fest, welche Massnahmen für die Sicherheit und den Ge-
+<sup>1</sup> Diese Verordnung legt fest, welche Massnahmen für die Sicherheit und den Gesundheitsschutz der Arbeitnehmerinnen und Arbeitnehmer bei Bauarbeiten getroffen werden müssen.
 
-sundheitsschutz der Arbeitnehmerinnen und Arbeitnehmer bei Bauarbeiten getroffen
-werden müssen.
-2 Neben dieser Verordnung gelten insbesondere die Verordnung vom 19. Dezember
+<sup>2</sup> Neben dieser Verordnung gelten insbesondere die Verordnung vom 19. Dezember 1983[^3] über die Unfallverhütung (VUV) und die Verordnung 3 vom 18. August 1993[^4] zum Arbeitsgesetz.
 
-19833 über die Unfallverhütung (VUV) und die Verordnung 3 vom 18. August
-19934 zum Arbeitsgesetz.
-Art. 2
-
-Begriffe
+###### Art. 2 Begriffe
 
 In dieser Verordnung bedeuten:
-a.
 
-Bauarbeiten: die Herstellung, die Instandstellung, die Änderung, der Unterhalt, die Kontrolle, der Rückbau oder der Abbruch von Bauwerken, einschliesslich der vorbereitenden und abschliessenden Arbeiten; weiter gelten
-als Bauarbeiten Arbeiten in Gräben, Schächten, Baugruben, Steinbrüchen
-und Kiesgruben, Arbeiten an und in Rohrleitungen, Untertagarbeiten sowie
-die Steinbearbeitung;
+- a.[^5] *Bauarbeiten:* die Herstellung, die Instandstellung, die Änderung, der Unterhalt, die Kontrolle und der Rückbau oder der Abbruch von Bauwerken, einschliesslich der vorbereitenden und abschliessenden Arbeiten; weiter gelten als Bauarbeiten Arbeiten in Gräben, Schächten, Baugruben, Steinbrüchen und Kiesgruben, Arbeiten an wärmetechnischen Anlagen und Hochkaminen, am hängenden Seil, an und in Rohrleitungen, Untertagarbeiten sowie die Steinbearbeitung;
+- b. *Absturzhöhe:*die Höhendifferenz zwischen Absturzkante und tiefstmöglicher Aufschlagstelle; bei einer mehr als 60° geneigten Arbeits- oder Verkehrsfläche: die Höhendifferenz zwischen dem höchstmöglichen Ort, an dem ein Absturz beginnen kann, und der tiefstmöglichen Aufschlagstelle;
+- c. …[^6]
+- d. *durchbruchsichere Fläche:* Fläche, die allen Belastungen standhält, die während der Ausführung von Arbeiten auftreten können;
+- e. *beschränkt durchbruchsichere Fläche:* Fläche, die eine Einzelperson ohne Einsturzgefahr begehen kann;
+- f. *lichte Breite:* der kleinste Abstand zwischen Grabenwänden, wenn keine Spriessung vorhanden ist, zwischen gegenüberliegenden Spriesswänden oder zwischen Baugrubenböschung und festen Bauteilen.
 
-b.
+# 2. Kapitel: Bestimmungen für alle Bauarbeiten
 
-Absturzhöhe: die Höhendifferenz zwischen Absturzkante und tiefstmöglicher Aufschlagstelle; bei einer mehr als 60° geneigten Arbeits- oder Verkehrsfläche: die Höhendifferenz zwischen dem höchstmöglichen Ort, an
-dem ein Absturz beginnen kann, und der tiefstmöglichen Aufschlagstelle;
+## 1. Abschnitt: Allgemeines
 
-AS 2005 4289
-1
-SR 832.20
-2
-SR 822.11
-3
-SR 832.30
-4
-SR 822.113
+###### Art. 3 Planung von Bauarbeiten
 
-1
+<sup>1</sup> Bauarbeiten müssen so geplant werden, dass das Risiko von Berufsunfällen, Berufskrankheiten oder Gesundheitsbeeinträchtigungen möglichst klein ist und die notwendigen Sicherheitsmassnahmen, namentlich bei der Verwendung von Arbeitsmitteln, eingehalten werden können.[^7]
 
-832.311.141
+<sup>1bis</sup> Besteht der Verdacht, dass besonders gesundheitsgefährdende Stoffe wie Asbest oder polychlorierte Biphenyle (PCB) auftreten können, so muss der Arbeitgeber die Gefahren eingehend ermitteln und die damit verbundenen Risiken bewerten. Darauf abgestützt sind die erforderlichen Massnahmen zu planen. Wird ein besonders gesundheitsgefährdender Stoff im Verlauf der Bauarbeiten unerwartet vorgefunden, sind die betroffenen Arbeiten einzustellen und ist der Bauherr zu benachrichtigen.[^8]
 
-Verhütung von Betriebsunfällen und Berufskrankheiten
+<sup>2</sup> Der Arbeitgeber, der sich im Rahmen eines Werkvertrags als Unternehmer zur Ausführung von Bauarbeiten verpflichten will, hat vor dem Vertragsabschluss zu prüfen, welche Massnahmen notwendig sind, um die Arbeitssicherheit und den Gesundheitsschutz bei der Ausführung seiner Arbeiten zu gewährleisten. Baustellenspezifische Massnahmen, die nicht bereits realisiert werden, sowie die von den Ergebnissen der Risikobewertung nach Absatz 1<sup>bis</sup> abhängenden Massnahmen sind in den Werkvertrag aufzunehmen und in der gleichen Form zu spezifizieren wie die übrigen Inhalte des Werkvertrags. Die Massnahmen, die bereits realisiert werden, sind im Werkvertrag anzumerken.[^9]
 
-c.
+<sup>3</sup> Als baustellenspezifische Massnahmen gelten Schutzmassnahmen, die von mehreren Unternehmen benützt werden wie Gerüste, Auffangnetze, Laufstege, Sicherungsmassnahmen in Gräben und Baugruben sowie Hohlraumsicherungsmassnahmen im Untertagbau.
 
-mittlere Absturzhöhe: die halbe Summe der maximalen und minimalen Absturzhöhe;
+<sup>4</sup> Überträgt der Arbeitgeber die Umsetzung des Werkvertrags einem anderen Arbeitgeber, so muss er sicherstellen, dass dieser die im Werkvertrag enthaltenen Sicherheits- und Gesundheitsschutzmassnahmen realisiert.
 
-d.
+<sup>5</sup> Der Arbeitgeber, der Bauarbeiten ausführt, hat dafür zu sorgen, dass geeignete Materialien, Installationen und Geräte in genügender Menge und rechtzeitig zur Verfügung stehen. Sie müssen sich in betriebssicherem Zustand befinden und den Anforderungen der Arbeitssicherheit und des Gesundheitsschutzes entsprechen.
 
-durchbruchsichere Fläche: Fläche, die allen Belastungen standhält, die während der Ausführung von Arbeiten auftreten können;
+###### Art. 4 Organisation der Arbeitssicherheit und des Gesundheitsschutzes
 
-e.
+<sup>1</sup> Der Arbeitgeber muss auf jeder Baustelle eine Person bezeichnen, die für die Arbeitssicherheit und den Gesundheitsschutz zuständig ist; diese Person kann den Arbeitnehmerinnen und Arbeitnehmern diesbezügliche Weisungen erteilen.
 
-beschränkt durchbruchsichere Fläche: Fläche, die eine Einzelperson ohne
-Einsturzgefahr begehen kann;
+<sup>2</sup> Wer durch sein Verhalten oder seinen Zustand sich selbst oder andere gefährdet, ist von der Baustelle wegzuweisen.
 
-f.
+###### Art. 5 Schutzhelmtragpflicht
 
-lichte Breite: der kleinste Abstand zwischen Grabenwänden, wenn keine
-Spriessung vorhanden ist, zwischen gegenüberliegenden Spriesswänden oder
-zwischen Baugrubenböschung und festen Bauteilen.
+<sup>1</sup> Die Arbeitnehmerinnen und Arbeitnehmer müssen bei allen Arbeiten, bei denen sie durch herunterfallende Gegenstände oder Materialien gefährdet werden können, einen Schutzhelm tragen.
 
-2. Kapitel: Bestimmungen für alle Bauarbeiten
-1. Abschnitt: Allgemeines
-Art. 3
+<sup>2</sup>
 
-Planung von Bauarbeiten
+In jedem Fall ist ein Schutzhelm zu tragen:
 
-1 Bauarbeiten müssen so geplant werden, dass das Risiko von Berufsunfällen, Be-
+- a. bei Hochbau- und Brückenbauarbeiten bis zum Abschluss des Rohbaues;
+- b. bei Arbeiten im Bereich von Kranen*,*Aushubgeräten und Spezialtiefbaumaschinen;
+- c. beim Graben- und Schachtbau sowie beim Erstellen von Baugruben;
+- d. in Steinbrüchen;
+- e. im Untertagbau;
+- f. bei Sprengarbeiten;
+- g. bei Rückbau- oder Abbrucharbeiten;
+- h. bei Holzbau- und Metallbauarbeiten;
+- i. bei Arbeiten an und in Rohrleitungen.
 
-rufskrankheiten oder Gesundheitsbeeinträchtigungen möglichst klein ist und die
-notwendigen Sicherheitsmassnahmen, namentlich bei der Verwendung von Arbeitsmitteln, eingehalten werden können.5
-1bis Besteht der Verdacht, dass besonders gesundheitsgefährdende Stoffe wie Asbest
-oder polychlorierte Biphenyle (PCB) auftreten können, so muss der Arbeitgeber die
-Gefahren eingehend ermitteln und die damit verbundenen Risiken bewerten. Darauf
-abgestützt sind die erforderlichen Massnahmen zu planen. Wird ein besonders
-gesundheitsgefährdender Stoff im Verlauf der Bauarbeiten unerwartet vorgefunden,
-sind die betroffenen Arbeiten einzustellen und ist der Bauherr zu benachrichtigen.6
-2 Der Arbeitgeber, der sich im Rahmen eines Werkvertrags als Unternehmer zur
+###### Art. 6 Warnkleider
 
-Ausführung von Bauarbeiten verpflichten will, hat vor dem Vertragsabschluss zu
-prüfen, welche Massnahmen notwendig sind, um die Arbeitssicherheit und den
-Gesundheitsschutz bei der Ausführung seiner Arbeiten zu gewährleisten. Baustellenspezifische Massnahmen, die nicht bereits realisiert werden, sowie die von den
-Ergebnissen der Risikobewertung nach Absatz 1bis abhängenden Massnahmen sind
-in den Werkvertrag aufzunehmen und in der gleichen Form zu spezifizieren wie die
-übrigen Inhalte des Werkvertrags. Die Massnahmen, die bereits realisiert werden,
-sind im Werkvertrag anzumerken.7
-3 Als baustellenspezifische Massnahmen gelten Schutzmassnahmen, die von mehre-
+Bei Arbeiten im Bereich von Verkehrsmitteln sind Kleider in grellen Farben zu tragen. Diese Kleider müssen mit lichtreflektierenden Flächen beschichtet sein.
 
-ren Unternehmen benützt werden wie Gerüste, Auffangnetze, Laufstege, Sicherungsmassnahmen in Gräben und Baugruben sowie Hohlraumsicherungsmassnahmen im Untertagbau.
+###### Art. 7 Rettung von Verunfallten
 
-5
-6
-7
+<sup>1</sup> Die Rettung von Verunfallten muss gewährleistet sein.
 
-2
+<sup>2</sup> Den Arbeitnehmerinnen und Arbeitnehmern sind die Notrufnummern der Rettungsdienste wie Arzt oder Ärztin, Spital, Ambulanz, Polizei, Feuerwehr, Helikopter der nächsten Umgebung in geeigneter Form bekannt zu geben.
 
-Fassung gemäss Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
-Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
-Fassung gemäss Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
+## 2. Abschnitt: Arbeitsplätze und Verkehrswege
 
-Bauarbeitenverordnung
+###### Art. 8 Allgemeine Anforderungen
 
-832.311.141
+<sup>1</sup> Die Arbeitsplätze müssen sicher und über sichere Verkehrswege zu erreichen sein.
 
-4 Überträgt der Arbeitgeber die Umsetzung des Werkvertrags einem anderen Arbeit-
+<sup>2</sup>
 
-geber, so muss er sicherstellen, dass dieser die im Werkvertrag enthaltenen Sicherheits- und Gesundheitsschutzmassnahmen realisiert.
-5 Der Arbeitgeber, der Bauarbeiten ausführt, hat dafür zu sorgen, dass geeignete
+Zur Gewährleistung der Sicherheit der Arbeitsplätze und Verkehrswege gehören insbesondere folgende Massnahmen:
 
-Materialien, Installationen und Geräte in genügender Menge und rechtzeitig zur
-Verfügung stehen. Sie müssen sich in betriebssicherem Zustand befinden und den
-Anforderungen der Arbeitssicherheit und des Gesundheitsschutzes entsprechen.
-Art. 4
+- a. Es sind Absturzsicherungen im Sinne der Artikel 15–19 anzubringen.
+- b. Bei nicht durchbruchsicheren Flächen, Bauteilen und Abdeckungen sind Abschrankungen anzubringen oder andere Massnahmen zu treffen, damit sie nicht versehentlich begangen werden. Nötigenfalls sind sie mit tragfähigen Abdeckungen oder Laufstegen zu überbrücken.
+- c. Beschränkt durchbruchsichere Flächen sind als solche zu kennzeichnen.
+- d. An den Zugängen zu beschränkt oder nicht durchbruchsicheren Flächen sind Anschlagtafeln anzubringen, auf denen die Arbeitnehmerinnen und Arbeitnehmer in ihnen verständlichen Sprachen oder Symbolen darauf hingewiesen werden, dass das Betreten der Fläche verboten beziehungsweise eingeschränkt ist.
+- e. Laufstege und Abdeckungen müssen die ihrer Funktion entsprechenden Abmessungen aufweisen und gegen Verrutschen gesichert sein.
+- f. Scharfkantige und spitzige Gegenstände sind zu entfernen oder abzudecken. Vorstehende Armierungsstäbe müssen mit Haken ausgebildet sein. Ist dies nicht möglich, so ist die Verletzungsgefahr durch geeignete Abdeckungen auszuschliessen.
+- g. Zwischen sich bewegenden Anlageteilen und festen Hindernissen ist ein freier Durchgang von 0,5 m Breite und 2,5 m Höhe freizuhalten. Wird eines dieser Masse unterschritten, so ist der Durchgang zu sperren oder sind die Anlageteile zu verschalen.
+- h. Es müssen Leitern, Treppen oder gleichwertige Arbeitsmittel verwendet werden, wenn zum Erreichen der Arbeitsplätze Niveauunterschiede von mehr als 1 m zu überwinden sind.
 
-Organisation der Arbeitssicherheit und des Gesundheitsschutzes
-
-1 Der Arbeitgeber muss auf jeder Baustelle eine Person bezeichnen, die für die
-
-Arbeitssicherheit und den Gesundheitsschutz zuständig ist; diese Person kann den
-Arbeitnehmerinnen und Arbeitnehmern diesbezügliche Weisungen erteilen.
-2 Wer durch sein Verhalten oder seinen Zustand sich selbst oder andere gefährdet, ist
-
-von der Baustelle wegzuweisen.
-Art. 5
-
-Schutzhelmtragpflicht
-
-1 Die Arbeitnehmerinnen und Arbeitnehmer müssen bei allen Arbeiten, bei denen sie
-
-durch herunterfallende Gegenstände oder Materialien gefährdet werden können,
-einen Schutzhelm tragen.
-2 In jedem Fall ist ein Schutzhelm zu tragen:
-
-a.
-
-bei Hochbau- und Brückenbauarbeiten bis zum Abschluss des Rohbaues;
-
-b.
-
-bei Arbeiten im Bereich von Kranen, Aushubgeräten und Spezialtiefbaumaschinen;
-
-c.
-
-beim Graben- und Schachtbau sowie beim Erstellen von Baugruben;
-
-d.
-
-in Steinbrüchen;
-
-e.
-
-im Untertagbau;
-
-f.
-
-bei Sprengarbeiten;
-
-g.
-
-bei Rückbau- oder Abbrucharbeiten;
-
-h.
-
-bei Holzbau- und Metallbauarbeiten;
-
-i.
-
-bei Arbeiten an und in Rohrleitungen.
-
-Art. 6
-
-Warnkleider
-
-Bei Arbeiten im Bereich von Verkehrsmitteln sind Kleider in grellen Farben zu
-tragen. Diese Kleider müssen mit lichtreflektierenden Flächen beschichtet sein.
-Art. 7
-
-Rettung von Verunfallten
-
-1 Die Rettung von Verunfallten muss gewährleistet sein.
-
-3
-
-832.311.141
-
-Verhütung von Betriebsunfällen und Berufskrankheiten
-
-2 Den Arbeitnehmerinnen und Arbeitnehmern sind die Notrufnummern der Ret-
-
-tungsdienste wie Arzt oder Ärztin, Spital, Ambulanz, Polizei, Feuerwehr, Helikopter
-der nächsten Umgebung in geeigneter Form bekannt zu geben.
-
-2. Abschnitt: Arbeitsplätze und Verkehrswege
-Art. 8
-
-Allgemeine Anforderungen
-
-1 Die Arbeitsplätze müssen sicher und über sichere Verkehrswege zu erreichen sein.
-2 Zur Gewährleistung der Sicherheit der Arbeitsplätze und Verkehrswege gehören
-
-insbesondere folgende Massnahmen:
-a.
-
-Es sind Absturzsicherungen im Sinne der Artikel 15–19 anzubringen.
-
-b.
-
-Bei nicht durchbruchsicheren Flächen, Bauteilen und Abdeckungen sind
-Abschrankungen anzubringen oder andere Massnahmen zu treffen, damit sie
-nicht versehentlich begangen werden. Nötigenfalls sind sie mit tragfähigen
-Abdeckungen oder Laufstegen zu überbrücken.
-
-c.
-
-Beschränkt durchbruchsichere Flächen sind als solche zu kennzeichnen.
-
-d.
-
-An den Zugängen zu beschränkt oder nicht durchbruchsicheren Flächen sind
-Anschlagtafeln anzubringen, auf denen die Arbeitnehmerinnen und Arbeitnehmer in ihnen verständlichen Sprachen oder Symbolen darauf hingewiesen werden, dass das Betreten der Fläche verboten beziehungsweise eingeschränkt ist.
-
-e.
-
-Laufstege und Abdeckungen müssen die ihrer Funktion entsprechenden
-Abmessungen aufweisen und gegen Verrutschen gesichert sein.
-
-f.
-
-Scharfkantige und spitzige Gegenstände sind zu entfernen oder abzudecken.
-Vorstehende Armierungsstäbe müssen mit Haken ausgebildet sein. Ist dies
-nicht möglich, so ist die Verletzungsgefahr durch geeignete Abdeckungen
-auszuschliessen.
-
-g.
-
-Zwischen sich bewegenden Anlageteilen und festen Hindernissen ist ein
-freier Durchgang von 0,5 m Breite und 2,5 m Höhe freizuhalten. Wird eines
-dieser Masse unterschritten, so ist der Durchgang zu sperren oder sind die
-Anlageteile zu verschalen.
-
-h.
-
-Es müssen Leitern, Treppen oder gleichwertige Arbeitsmittel verwendet
-werden, wenn zum Erreichen der Arbeitsplätze Niveauunterschiede von
-mehr als 1 m zu überwinden sind.
-
-Art. 9
-
-Besondere Anforderungen für Verkehrswege
+###### Art. 9 Besondere Anforderungen für Verkehrswege
 
 Zur Gewährleistung der Sicherheit der Verkehrswege gehören folgende Massnahmen:
-a.
 
-4
+- a. Baustellenzugänge müssen mindestens 1 m breit sein, die übrigen Verkehrswege mindestens 60 cm breit.
+- b. Die Verkehrswege sind freizuhalten.
+- c. Verkehrswege über beschränkt oder nicht durchbruchsichere Flächen sind über Laufstege mit beidseitigem Seitenschutz zu führen.
+- d. Bei Gleitgefahr müssen die Verkehrswege durch geeignete Massnahmen gesichert werden.
+- e. Bei Steigungen von mehr als 20 Prozent muss eine Rutschsicherung angebracht sein.
+- f. An Treppen mit mehr als fünf Stufen ist ein Handlauf anzubringen.
 
-Baustellenzugänge müssen mindestens 1 m breit sein, die übrigen Verkehrswege mindestens 60 cm breit.
+###### Art. 10 Fahrbahnen
 
-Bauarbeitenverordnung
+<sup>1</sup> Fahrbahnen müssen den zu erwartenden Lasten standhalten.
 
-832.311.141
+<sup>2</sup> Dämme und Rampen müssen so angelegt und befestigt sein, dass sie nicht einstürzen können. Dazu muss der Abstand zwischen dem Fahrspurrand und dem Rand des Dammes oder der Rampe mindestens 1 m betragen. Bei ungünstigen Bodenverhältnissen muss der Abstand entsprechend grösser sein. Ist dies aus Platzgründen nicht möglich, so sind geeignete technische Massnahmen zu treffen.
 
-b.
+<sup>3</sup> Es sind Massnahmen zum Schutz der Arbeitnehmerinnen und Arbeitnehmer <br>namentlich vor Steinen, Schmutz und Spritzwasser zu treffen.
 
-Die Verkehrswege sind freizuhalten.
+###### Art. 11 Schutz vor herabfallenden Gegenständen und Materialien
 
-c.
+Bei übereinanderliegenden Arbeitsplätzen und Verkehrswegen sind Massnahmen zu treffen, damit Arbeitnehmerinnen und Arbeitnehmer auf unten liegenden Arbeitsplätzen und Verkehrswegen nicht durch herabfallende, herabgleitende, herabrollende oder herabfliessende Gegenstände oder Materialien gefährdet werden.
 
-Verkehrswege über beschränkt oder nicht durchbruchsichere Flächen sind
-über Laufstege mit beidseitigem Seitenschutz zu führen.
+###### Art. 12 Werfen oder Fallenlassen von Gegenständen und Materialien
 
-d.
+Gegenstände und Materialien dürfen nur geworfen oder fallen gelassen werden, wenn der Zugang zur Gefahrenzone abgesperrt ist oder wenn die Gegenstände oder Materialien auf der ganzen Länge über Kanäle, geschlossene Rutschen oder Ähnliches geführt werden.
 
-Bei Gleitgefahr müssen die Verkehrswege durch geeignete Massnahmen gesichert werden.
+###### Art. 13 Rückwärtsfahrten von Transportfahrzeugen und Baumaschinen
 
-e.
+Rückwärtsfahrten von Transportfahrzeugen und Baumaschinen sind kurz zu halten und, wenn sich Personen im Fahrbereich aufhalten können, durch eine Hilfsperson oder eine technische Massnahme zu überwachen.
 
-Bei Steigungen von mehr als 20 Prozent muss eine Rutschsicherung angebracht sein.
+## 3. Abschnitt: Leitern
 
-f.
+###### Art. 14
 
-An Treppen mit mehr als fünf Stufen ist ein Handlauf anzubringen.
+<sup>1</sup> Es dürfen nur Leitern verwendet werden, die insbesondere bezüglich Belastbarkeit und Standfestigkeit für die beabsichtigten Arbeiten geeignet sind.
 
-Art. 10
+<sup>2</sup> Beschädigte Leitern dürfen nicht benützt werden. Sie sind fachgerecht in Stand zu stellen oder unbenützbar zu machen.
 
-Fahrbahnen
+<sup>3</sup> Leitern müssen auf einer tragfähigen Unterlage stehen und gegen Wegrutschen, Drehen und Kippen gesichert sein.
 
-1 Fahrbahnen müssen den zu erwartenden Lasten standhalten.
-2 Dämme und Rampen müssen so angelegt und befestigt sein, dass sie nicht einstür-
+<sup>4</sup> Der Leiternstandort ist so zu wählen, dass keine Gefahr besteht, durch herabfallende Gegenstände oder Materialien getroffen zu werden.
 
-zen können. Dazu muss der Abstand zwischen dem Fahrspurrand und dem Rand des
-Dammes oder der Rampe mindestens 1 m betragen. Bei ungünstigen Bodenverhältnissen muss der Abstand entsprechend grösser sein. Ist dies aus Platzgründen nicht
-möglich, so sind geeignete technische Massnahmen zu treffen.
-3 Es
+<sup>5</sup> Die obersten drei Sprossen von Leitern dürfen nur dann bestiegen werden, wenn beim Austritt eine Plattform und eine Haltevorrichtung vorhanden sind.
 
-sind Massnahmen zum Schutz der Arbeitnehmerinnen und Arbeitnehmer
-namentlich vor Steinen, Schmutz und Spritzwasser zu treffen.
-Art. 11
+## 4. Abschnitt: Absturzsicherungen
 
-Schutz vor herabfallenden Gegenständen und Materialien
+###### Art. 15 Verwendung eines Seitenschutzes
 
-Bei übereinanderliegenden Arbeitsplätzen und Verkehrswegen sind Massnahmen zu
-treffen, damit Arbeitnehmerinnen und Arbeitnehmer auf unten liegenden Arbeitsplätzen und Verkehrswegen nicht durch herabfallende, herabgleitende, herabrollende
-oder herabfliessende Gegenstände oder Materialien gefährdet werden.
-Art. 12
+<sup>1</sup> Ein Seitenschutz ist zu verwenden bei ungeschützten Stellen mit einer Absturzhöhe von mehr als 2 m und bei solchen im Bereich von Gewässern und Böschungen.
 
-Werfen oder Fallenlassen von Gegenständen und Materialien
+<sup>2</sup> Bei Verkehrswegen im Bereich von Gewässern oder Böschungen reicht ein Geländerholm.
 
-Gegenstände und Materialien dürfen nur geworfen oder fallen gelassen werden,
-wenn der Zugang zur Gefahrenzone abgesperrt ist oder wenn die Gegenstände oder
-Materialien auf der ganzen Länge über Kanäle, geschlossene Rutschen oder Ähnliches geführt werden.
-Art. 13
+<sup>3</sup> Bei Linienbaustellen kann auf den Seitenschutz verzichtet werden, wenn sich niemand im Bereich des Grabenrandes aufhalten muss und die Baustelle gut sichtbar signalisiert ist.
 
-Rückwärtsfahrten von Transportfahrzeugen und Baumaschinen
+###### Art. 16 Seitenschutz
 
-Rückwärtsfahrten von Transportfahrzeugen und Baumaschinen sind kurz zu halten
-und, wenn sich Personen im Fahrbereich aufhalten können, durch eine Hilfsperson
-oder eine technische Massnahme zu überwachen.
+<sup>1</sup> Der Seitenschutz besteht aus Geländerholm, Zwischenholm und Bordbrett.
 
-5
+<sup>2</sup> Die Oberkante des Geländerholms muss zwischen 95 und 105 cm, diejenige des Zwischenholms zwischen 50 und 60 cm über der Standfläche liegen.
 
-832.311.141
+<sup>3</sup> Die Bordbretter müssen eine Höhe von mindestens 15 cm ab der Standfläche aufweisen.
 
-Verhütung von Betriebsunfällen und Berufskrankheiten
+<sup>4</sup> Der Abstand zwischen Geländer- und Zwischenholm darf nicht mehr als 47 cm betragen.
 
-3. Abschnitt: Leitern
-Art. 14
-1 Es dürfen nur Leitern verwendet werden, die insbesondere bezüglich Belastbarkeit
+<sup>5</sup> An Stelle von Geländer- und Zwischenholm können Rahmen oder Gitter verwendet werden, die den gleichen Schutz bieten.
 
-und Standfestigkeit für die beabsichtigten Arbeiten geeignet sind.
-2 Beschädigte Leitern dürfen nicht benützt werden. Sie sind fachgerecht in Stand zu
+<sup>6</sup> Der Seitenschutz ist so zu befestigen, dass er nicht unbeabsichtigt entfernt werden oder sich lösen kann.
 
-stellen oder unbenützbar zu machen.
-3 Leitern müssen auf einer tragfähigen Unterlage stehen und gegen Wegrutschen,
+###### Art. 17 Niveauunterschiede von Böden und Bodenöffnungen
 
-Drehen und Kippen gesichert sein.
-4 Der Leiternstandort ist so zu wählen, dass keine Gefahr besteht, durch herabfal-
+<sup>1</sup> Im Gebäudeinnern sind bei Böden Niveauunterschiede von mehr als 50 cm mit einem Geländerholm abzuschranken.
 
-lende Gegenstände oder Materialien getroffen zu werden.
-5 Die obersten drei Sprossen von Leitern dürfen nur dann bestiegen werden, wenn
+<sup>2</sup> Bodenöffnungen, in die man hineintreten kann, sind mit einem Seitenschutz abzuschranken oder mit einer durchbruchsicheren und unverrückbaren Abdeckung zu versehen.
 
-beim Austritt eine Plattform und eine Haltevorrichtung vorhanden sind.
+###### Art. 18 Gerüste
 
-4. Abschnitt: Absturzsicherungen
-Art. 15
+Wird bei Hochbauarbeiten die Absturzhöhe von 3 m überschritten, so ist ein Fassadengerüst zu erstellen. Der oberste Holm des Gerüstes hat während der ganzen Bauarbeiten die höchste Absturzkante um mindestens 80 cm zu überragen.
 
-Verwendung eines Seitenschutzes
+###### Art. 19 Andere Absturzsicherungen
 
-1 Ein Seitenschutz ist zu verwenden bei ungeschützten Stellen mit einer Absturzhöhe
+<sup>1</sup> Wo das Anbringen eines Seitenschutzes nach Artikel 16 oder eines Gerüstes nach Artikel 18 technisch nicht möglich oder zu gefährlich ist, sind Fanggerüste, Auffangnetze oder Seilsicherungen zu verwenden oder gleichwertige Schutzmassnahmen zu treffen.[^10]
 
-von mehr als 2 m und bei solchen im Bereich von Gewässern und Böschungen.
-2 Bei Verkehrswegen im Bereich von Gewässern oder Böschungen reicht ein Gelän-
+<sup>2</sup> Die Absturzhöhe bei Abstürzen in ein Schutznetz darf nicht mehr als 6 m, diejenige bei Abstürzen in ein Fanggerüst nicht mehr als 3 m betragen.
 
-derholm.
-3 Bei
+## 5. Abschnitt: Bestehende Anlagen sowie Werkleitungen
 
-Linienbaustellen kann auf den Seitenschutz verzichtet werden, wenn sich
-niemand im Bereich des Grabenrandes aufhalten muss und die Baustelle gut sichtbar
-signalisiert ist.
-Art. 16
+###### Art. 20 Bestehende Anlagen
 
-Seitenschutz
+<sup>1</sup> Vor Beginn der Bauarbeiten muss abgeklärt werden, ob im Arbeitsbereich Anlagen vorhanden sind, durch die Personen gefährdet werden können, namentlich elektrische Anlagen, Verkehrsanlagen, Leitungen, Kanäle, Schächte, Anlagen mit Explosionsgefahr oder Giftstoffen.
 
-1 Der Seitenschutz besteht aus Geländerholm, Zwischenholm und Bordbrett.
-2 Die Oberkante des Geländerholms muss zwischen 95 und 105 cm, diejenige des
+<sup>2</sup> Sind solche Anlagen vorhanden, so ist mit deren Eigentümern oder Betreibern schriftlich festzulegen, welche Sicherheitsmassnahmen erforderlich sind und wer sie durchzuführen hat.
 
-Zwischenholms zwischen 50 und 60 cm über der Standfläche liegen.
-3 Die
+<sup>3</sup> Werden solche Anlagen erst nach Arbeitsaufnahme entdeckt, so müssen die Arbeiten sofort eingestellt werden und dürfen erst wieder aufgenommen werden, wenn die erforderlichen Massnahmen getroffen worden sind.
 
-Bordbretter müssen eine Höhe von mindestens 15 cm ab der Standfläche
-aufweisen.
+###### Art. 21 Werkleitungen
 
-4 Der Abstand zwischen Geländer- und Zwischenholm darf nicht mehr als 47 cm
+<sup>1</sup> Für die Versorgung von Baustellen mit Energie sind die gesetzlichen Vorschriften und die anerkannten Regeln der Technik zu beachten.
 
-betragen.
-5 An Stelle von Geländer- und Zwischenholm können Rahmen oder Gitter verwen-
+<sup>2</sup> Für Steckdosen mit einer Nennstromstärke von höchstens 32 A, die zum Anschluss beweglicher Geräte dienen, ist eine Fehlerstromschutzschaltung mit maximal 30 mA Nennauslösestrom obligatorisch.
 
-det werden, die den gleichen Schutz bieten.
-6 Der Seitenschutz ist so zu befestigen, dass er nicht unbeabsichtigt entfernt werden
+## 6. Abschnitt: Arbeitsumgebung
 
-oder sich lösen kann.
+###### Art. 22 Luftqualität
 
-6
+<sup>1</sup> Durch Massnahmen, welche die Emission gesundheitsgefährdender Stoffe vermindern, sowie durch eine natürliche oder künstliche Lüftung ist dafür zu sorgen, dass am Arbeitsplatz der Sauerstoffgehalt der Luft zwischen 19 und 21 Volumenprozente beträgt und die Grenzwerte für gesundheitsgefährdende Stoffe in der Luft nach den Richtlinien über die maximale Arbeitsplatz-Konzentration nach Artikel 50 Absatz 3 VUV[^11] nicht überschritten werden.
 
-Bauarbeitenverordnung
+<sup>2</sup> Gesundheitsgefährdende Stoffe, die namentlich in Gräben, Kanalisationen, Schächten oder Tunnels sowie im Gebäudeinnern entstehen, sind ohne Gefährdung von Personen ins Freie abzuleiten. Die Luftqualität ist regelmässig zu überprüfen.
 
-Art. 17
+<sup>3</sup> Kann die Luftqualität nicht durch Massnahmen nach Absatz 1 sichergestellt werden, so sind Atemschutzgeräte zu verwenden.
 
-832.311.141
+<sup>4</sup>
 
-Niveauunterschiede von Böden und Bodenöffnungen
+Müssen Atemschutzgeräte mit künstlicher Frischluftzufuhr verwendet werden, so sind Arbeitnehmerinnen und Arbeitnehmer einzusetzen, die:
 
-1 Im Gebäudeinnern sind bei Böden Niveauunterschiede von mehr als 50 cm mit
+- a. dazu geeignet sind; und
+- b. in der Anwendung dieser Geräte instruiert worden sind.
 
-einem Geländerholm abzuschranken.
-2 Bodenöffnungen, in die man hineintreten kann, sind mit einem Seitenschutz ab-
+###### Art. 23 Explosions- und Brandgefahr
 
-zuschranken oder mit einer durchbruchsicheren und unverrückbaren Abdeckung zu
-versehen.
-Art. 18
+<sup>1</sup> Arbeiten mit Brandgefahr sind so zu planen und auszuführen, dass im Brandfall die Arbeitsplätze gefahrlos verlassen werden können.
 
-Gerüste
+<sup>2</sup> Es müssen Löschmittel und Löscheinrichtungen, die den möglichen Brandstoffen angepasst sind, in unmittelbarer Nähe zur Verfügung stehen.
 
-Wird bei Hochbauarbeiten die Absturzhöhe von 3 m überschritten, so ist ein Fassadengerüst zu erstellen. Der oberste Holm des Gerüstes hat während der ganzen
-Bauarbeiten die höchste Absturzkante um mindestens 80 cm zu überragen.
-Art. 19
+<sup>3</sup> Explosionsgefährdete Bereiche sind abzusperren und mit einem Warndreieck zu kennzeichnen.
 
-Andere Absturzsicherungen
+###### Art. 24 Ertrinkungsgefahr
 
-1 Wo das Anbringen eines Seitenschutzes nach Artikel 16 oder eines Gerüstes nach
+<sup>1</sup> Bei Arbeiten am, im und über dem Wasser, bei denen Ertrinkungsgefahr besteht, sowie bei Übersetzfahrten müssen geeignete Schwimmwesten getragen werden.
 
-Artikel 18 technisch nicht möglich oder zu gefährlich ist, sind Fanggerüste, Schutznetze oder Seilsicherungen zu verwenden oder gleichwertige Schutzmassnahmen zu
-treffen.
-2 Die Absturzhöhe bei Abstürzen in ein Schutznetz darf nicht mehr als 6 m, die-
+<sup>2</sup> Bei Arbeiten an, in und über fliessenden Gewässern ist namentlich durch Auffangvorrichtungen oder Rettungsboote zu verhindern, dass Arbeitnehmerinnen und Arbeitnehmer weggeschwemmt werden.
 
-jenige bei Abstürzen in ein Fanggerüst nicht mehr als 3 m betragen.
+###### Art. 25 Lärm
 
-5. Abschnitt: Bestehende Anlagen sowie Werkleitungen
-Art. 20
+Kann die Lärmbelastung durch technische oder organisatorische Massnahmen nicht unter den Grenzwert nach den Richtlinien über Grenzwerte für physikalische Einwirkungen nach Artikel 50 Absatz 3 VUV[^12] gesenkt werden, so sind geeignete Gehörschutzmittel zu tragen.
 
-Bestehende Anlagen
+###### Art. 26 Aussergewöhnliche Gefährdungen
 
-1 Vor Beginn der Bauarbeiten muss abgeklärt werden, ob im Arbeitsbereich Anlagen
+<sup>1</sup> In Zonen besonderer Gefährdung durch Ereignisse wie Lawinen, Hochwasser, Erdrutsche oder Steinschlag dürfen Arbeiten nur unter geeigneter Überwachung ausgeführt werden.
 
-vorhanden sind, durch die Personen gefährdet werden können, namentlich elektrische Anlagen, Verkehrsanlagen, Leitungen, Kanäle, Schächte, Anlagen mit Explosionsgefahr oder Giftstoffen.
-2 Sind solche Anlagen vorhanden, so ist mit deren Eigentümern oder Betreibern
+<sup>2</sup> Es ist eine Organisation einzurichten, welche die Rettung der Arbeitnehmerinnen und Arbeitnehmer jederzeit gewährleistet.
 
-schriftlich festzulegen, welche Sicherheitsmassnahmen erforderlich sind und wer sie
-durchzuführen hat.
-3 Werden solche Anlagen erst nach Arbeitsaufnahme entdeckt, so müssen die Arbei-
+<sup>3</sup> Bei akuter Gefahr dürfen sich keine Arbeitnehmerinnen und Arbeitnehmer in der Gefahrenzone aufhalten.
 
-ten sofort eingestellt werden und dürfen erst wieder aufgenommen werden, wenn die
-erforderlichen Massnahmen getroffen worden sind.
-Art. 21
+<sup>4</sup> Sind die Verbindungen zwischen einem Arbeitsplatz und dem nächsten Arzt oder Spital unterbrochen und ist auch ein Helikoptereinsatz nicht möglich, so sind die Arbeiten einzustellen.
 
-Werkleitungen
+## 7. Abschnitt: Transport
 
-1 Für die Versorgung von Baustellen mit Energie sind die gesetzlichen Vorschriften
+###### Art. 27
 
-und die anerkannten Regeln der Technik zu beachten.
-2 Für Steckdosen mit einer Nennstromstärke von höchstens 32 A, die zum Anschluss
+<sup>1</sup> Transportanlagen sind so einzurichten und in Stand zu halten, dass zwischen dem Personal, das die Anlagen steuert, und jeder Stelle, die bedient wird, direkte Sichtverbindung besteht. Wenn dies wegen der örtlichen Verhältnisse nicht möglich ist, muss ein zuverlässiges Kommunikationssystem eingerichtet werden.
 
-beweglicher Geräte dienen, ist eine Fehlerstromschutzschaltung mit maximal 30 mA
-Nennauslösestrom obligatorisch.
+<sup>2</sup> Der Gefahrenbereich unterhalb einer Aufzugseinrichtung ist entweder abzusperren oder durch Warnposten zu sichern. Muss der Gefahrenbereich betreten werden, so ist die Einrichtung vorgängig stillzulegen und zu sichern.
 
-7
+<sup>3</sup> Personentransporte dürfen nur mit technischen Einrichtungen und Geräten ausgeführt werden, die vom Hersteller dafür vorgesehen sind.
 
-832.311.141
+<sup>4</sup> Das zuständige Durchführungsorgan kann für spezielle Bauverfahren oder in begründeten Einzelfällen auf schriftlichen Antrag hin Ausnahmen von der Regelung nach Absatz 3 bewilligen.
 
-Verhütung von Betriebsunfällen und Berufskrankheiten
+# 3. Kapitel: Arbeiten auf Dächern
 
-6. Abschnitt: Arbeitsumgebung
-Art. 22
+## 1. Abschnitt: Schutz vor Stürzen über den Dachrand
 
-Luftqualität
+###### Art. 28 Allgemeines
 
-1 Durch Massnahmen, welche die Emission gesundheitsgefährdender Stoffe vermin-
+<sup>1</sup> An Dachrändern, auch an giebelseitigen Dachrändern, sind ab einer Absturzhöhe von 3 m Massnahmen zu treffen, um Abstürze zu verhindern.
 
-dern, sowie durch eine natürliche oder künstliche Lüftung ist dafür zu sorgen, dass
-am Arbeitsplatz der Sauerstoffgehalt der Luft zwischen 19 und 21 Volumenprozente
-beträgt und die Grenzwerte für gesundheitsgefährdende Stoffe in der Luft nach den
-Richtlinien über die maximale Arbeitsplatz-Konzentration nach Artikel 50 Absatz 3
-VUV8 nicht überschritten werden.
-2 Gesundheitsgefährdende
+<sup>2</sup> Bei unterschiedlichen Dachneigungen ist für die zu treffenden Massnahmen die Neigung an der Dachtraufe massgebend.
 
-Stoffe, die namentlich in Gräben, Kanalisationen,
-Schächten oder Tunnels sowie im Gebäudeinnern entstehen, sind ohne Gefährdung
-von Personen ins Freie abzuleiten. Die Luftqualität ist regelmässig zu überprüfen.
+###### Art. 29 Massnahmen an Dachrändern
 
-3 Kann die Luftqualität nicht durch Massnahmen nach Absatz 1 sichergestellt wer-
+<sup>1</sup> Bei Dächern mit einer Neigung bis und mit 60° ist ein Spenglergang nach Artikel 47 anzubringen.
 
-den, so sind Atemschutzgeräte zu verwenden.
-4 Müssen Atemschutzgeräte mit künstlicher Frischluftzufuhr verwendet werden, so
+<sup>2</sup> Bei Dächern mit einer Neigung bis 10° kann der Spenglergang entfallen, wenn ein durchgehender Seitenschutz nach Artikel 16 angebracht ist und alle Arbeiten innerhalb des Seitenschutzes ausgeführt werden können.
 
-sind Arbeitnehmerinnen und Arbeitnehmer einzusetzen, die:
-a.
+<sup>3</sup> Bei Dächern mit einer Neigung zwischen 25° und 60° ist der Seitenschutz des Spenglerganges als Dachdeckerschutzwand nach Artikel 48 auszugestalten.
 
-dazu geeignet sind; und
+<sup>4</sup> Bei Dächern mit einer Neigung über 60° darf, unabhängig von der Traufenhöhe, nur von Gerüsten oder beweglichen Arbeitsbühnen aus gearbeitet werden.
 
-b.
+<sup>5</sup> An giebelseitigen Dachrändern sind ein Geländerholm und ein Zwischenholm anzubringen. Diese Massnahme kann entfallen, wenn ein durchgehender Spenglergang angebracht ist oder gleichwertige Schutzmassnahmen getroffen worden sind.
 
-in der Anwendung dieser Geräte instruiert worden sind.
+###### Art. 30 Öffnung zwischen Spenglergang und Fassade
 
-Art. 23
+Beträgt die Öffnung zwischen dem Belag des Spenglergangs und der Fassade mehr als 30 cm, so sind Massnahmen zu treffen, die Abstürze durch diese Öffnung verhindern.
 
-Explosions- und Brandgefahr
+###### Art. 31 Dachfangwand
 
-1 Arbeiten mit Brandgefahr sind so zu planen und auszuführen, dass im Brandfall die
+<sup>1</sup> Für Arbeiten auf bestehenden Dächern kann an Stelle eines Spenglerganges eine Dachfangwand verwendet werden.
 
-Arbeitsplätze gefahrlos verlassen werden können.
-2 Es müssen Löschmittel und Löscheinrichtungen, die den möglichen Brandstoffen
+<sup>2</sup> Die Dachfangwand ist eine Schutzeinrichtung auf geneigten Dachflächen, die verhindert, dass abrutschende Personen über den Dachrand abstürzen können.
 
-angepasst sind, in unmittelbarer Nähe zur Verfügung stehen.
-3 Explosionsgefährdete Bereiche sind abzusperren und mit einem Warndreieck zu
+<sup>2bis</sup> Die Dachfangwand ist für eine dynamische Belastung zu bemessen.[^13]
 
-kennzeichnen.
-Art. 24
+<sup>3</sup> Sie wird direkt an der Traufe errichtet, hat diese um mindestens 80 cm zu überragen, muss eine Bauhöhe von mindestens 100 cm aufweisen und ist in der tragenden Unterkonstruktion zu verankern.
 
-Ertrinkungsgefahr
+<sup>4</sup> Bei Dachneigungen von mehr als 40° sind für Arbeiten an der Traufe zusätzlich zur Dachfangwand Fanggerüste, Auffangnetze oder Seilsicherungen zu verwenden oder gleichwertige Schutzmassnahmen zu treffen.[^14]
 
-1 Bei Arbeiten am, im und über dem Wasser, bei denen Ertrinkungsgefahr besteht,
+###### Art. 32 Arbeiten von geringem Umfang
 
-sowie bei Übersetzfahrten müssen geeignete Schwimmwesten getragen werden.
-2 Bei Arbeiten an, in und über fliessenden Gewässern ist namentlich durch Auffang-
+<sup>1</sup>
 
-vorrichtungen oder Rettungsboote zu verhindern, dass Arbeitnehmerinnen und
-Arbeitnehmer weggeschwemmt werden.
+Bei Arbeiten, die gesamthaft pro Dach weniger als zwei Personenarbeitstage dauern und bei denen die Absturzhöhe mehr als 3 m beträgt, genügen die folgenden Massnahmen:
 
-8
+- a. bei Dachneigungen bis 40°: Massnahmen nach Artikel 19;
+- b. bei Dachneigungen zwischen 40° und 60°: Massnahmen nach Artikel 19 und zudem Verwendung von Dachleitern;
+- c. bei Dachneigungen von mehr als 60°: Verwendung von Hubarbeitsbühnen oder gleichwertigen Vorrichtungen.[^15]
 
-8
+<sup>2</sup> Bei Gleitgefahr sind solche Massnahmen bereits für Absturzhöhen von mehr als 2 m zu treffen.
 
-SR 832.30
+## 2. Abschnitt: Schutz vor Stürzen durch das Dach
 
-Bauarbeitenverordnung
+###### Art. 33 Allgemeines
 
-Art. 25
+<sup>1</sup>
 
-832.311.141
+Vor Beginn der Arbeiten ist abzuklären, ob die Dachflächen:
 
-Lärm
+- a. durchbruchsicher sind;
+- b. beschränkt durchbruchsicher sind;
+- c. nicht durchbruchsicher sind.
 
-Kann die Lärmbelastung durch technische oder organisatorische Massnahmen nicht
-unter den Grenzwert nach den Richtlinien über Grenzwerte für physikalische Einwirkungen nach Artikel 50 Absatz 3 VUV9 gesenkt werden, so sind geeignete Gehörschutzmittel zu tragen.
-Art. 26
+<sup>2</sup> Kann nicht nachgewiesen werden, dass die Dachflächen durchbruchsicher oder beschränkt durchbruchsicher sind, so müssen die entsprechenden Massnahmen nach Artikel 35 getroffen werden.[^16]
 
-Aussergewöhnliche Gefährdungen
+<sup>3</sup> Bei Dachöffnungen sind, unabhängig von der Absturzhöhe, tragfähige und unverrückbare Absturzsicherungen anzubringen.[^17]
 
-1 In
+###### Art. 34 Beschränkt durchbruchsichere Dachflächen
 
-Zonen besonderer Gefährdung durch Ereignisse wie Lawinen, Hochwasser,
-Erdrutsche oder Steinschlag dürfen Arbeiten nur unter geeigneter Überwachung
-ausgeführt werden.
+<sup>1</sup> Auf beschränkt durchbruchsichere Dachflächen darf nicht hinuntergesprungen werden.
 
-2 Es ist eine Organisation einzurichten, welche die Rettung der Arbeitnehmerinnen
+<sup>2</sup> Es dürfen darauf keine Leitern und keine schweren Geräte oder Gegenstände gestellt werden.
 
-und Arbeitnehmer jederzeit gewährleistet.
-3 Bei akuter Gefahr dürfen sich keine Arbeitnehmerinnen und Arbeitnehmer in der
+<sup>3</sup> Müssen über solche Flächen schwere Lasten getragen werden, so sind Laufstege zu verwenden.
 
-Gefahrenzone aufhalten.
-4 Sind die Verbindungen zwischen einem Arbeitsplatz und dem nächsten Arzt oder
+<sup>4</sup> Auskragende Teile von Dachplatten wie Bleche und Wellplatten dürfen nicht betreten werden.
 
-Spital unterbrochen und ist auch ein Helikoptereinsatz nicht möglich, so sind die
-Arbeiten einzustellen.
+###### Art. 35 Nicht durchbruchsichere Dachflächen
 
-7. Abschnitt: Transport
-Art. 27
-1 Transportanlagen sind so einzurichten und in Stand zu halten, dass zwischen dem
+<sup>1</sup> Das Arbeiten auf nicht durchbruchsicheren Dachflächen ist nur von Laufstegen aus gestattet. Ist das Anbringen von Laufstegen technisch nicht möglich oder unverhältnismässig, so sind ab einer Absturzhöhe von 3 m Auffangnetze oder Fanggerüste zu montieren.[^18]
 
-Personal, das die Anlagen steuert, und jeder Stelle, die bedient wird, direkte Sichtverbindung besteht. Wenn dies wegen der örtlichen Verhältnisse nicht möglich ist,
-muss ein zuverlässiges Kommunikationssystem eingerichtet werden.
-2 Der Gefahrenbereich unterhalb einer Aufzugseinrichtung ist entweder abzusperren
+<sup>2</sup> Sind Arbeiten in der Nähe von nicht durchbruchsicheren Dachflächen auszuführen, so sind diese gegenüber den Arbeitsbereichen abzuschranken oder durchbruchsicher abzudecken.
 
-oder durch Warnposten zu sichern. Muss der Gefahrenbereich betreten werden, so
-ist die Einrichtung vorgängig stillzulegen und zu sichern.
-3 Personentransporte dürfen nur mit technischen Einrichtungen und Geräten ausge-
+###### Art. 36[^19] Montage von Dachelementen
 
-führt werden, die vom Hersteller dafür vorgesehen sind.
-4 Das
+<sup>1</sup> Für die Montage von Dachelementen sind ab einer Absturzhöhe von 3 m vollflächig Auffangnetze oder Fanggerüste zu montieren.
 
-zuständige Durchführungsorgan kann für spezielle Bauverfahren oder in
-begründeten Einzelfällen auf schriftlichen Antrag hin Ausnahmen von der Regelung
-nach Absatz 3 bewilligen.
+<sup>2</sup> Dachelemente dürfen erst betreten werden, wenn sie befestigt sind.
 
-9
+# 4. Kapitel: Gerüste
 
-SR 832.30
+## 1. Abschnitt: Allgemeine Bestimmungen
 
-9
+###### Art. 37 Trag- und Widerstandsfähigkeit
 
-832.311.141
+<sup>1</sup> Es dürfen nur Gerüste und Gerüstbestandteile verwendet werden, die den Anforderungen an das Inverkehrbringen nach dem Bundesgesetz vom 12. Juni 2009[^20] über die Produktesicherheit entsprechen.[^21]
 
-Verhütung von Betriebsunfällen und Berufskrankheiten
+<sup>2</sup>
 
-3. Kapitel: Arbeiten auf Dächern
-1. Abschnitt: Schutz vor Stürzen über den Dachrand
-Art. 28
+Sie müssen alle einwirkenden Kräfte, auch während des Auf-, Um- und Abbaus, aufnehmen können, namentlich:
 
-Allgemeines
+- a. Eigengewicht;
+- b. Nutzlasten;
+- c. Windkräfte;
+- d. Schneelasten;
+- e. dynamische Einwirkungen wie bei Sprüngen, Stürzen oder Erschütterungen;
+- f. spezielle Kräfte, die während des Auf-, Um- und Abbaus auftreten.
 
-1 An Dachrändern, auch an giebelseitigen Dachrändern, sind ab einer Absturzhöhe
+<sup>3</sup> Der Arbeitgeber hat auf Verlangen nachzuweisen, dass die Anforderungen nach Absatz 2 erfüllt sind. Er kann für den Nachweis den Ersteller des Gerüstes beiziehen.
 
-von 3 m Massnahmen zu treffen, um Abstürze zu verhindern.
-2 Bei unterschiedlichen Dachneigungen ist für die zu treffenden Massnahmen die
+###### Art. 38 Gerüstbestandteile
 
-Neigung an der Dachtraufe massgebend.
-Art. 29
+<sub>Gerüstbestandteile, die verbogen, geknickt, durch Korrosion oder anderswie besch</sub><sub>ä</sub><sub>digt sind, dürfen nicht benützt werden.</sub>
 
-Massnahmen an Dachrändern
+###### Art. 39 Stabilität
 
-1 Bei Dächern mit einer Neigung bis und mit 60° ist ein Spenglergang nach Arti-
+Gerüste sind so aufzubauen, dass sämtliche Bestandteile gegen unbeabsichtigtes Verschieben gesichert sind.
 
-kel 47 anzubringen.
-2 Bei Dächern mit einer Neigung bis 10° kann der Spenglergang entfallen, wenn ein
+###### Art. 40 Fundation
 
-durchgehender Seitenschutz nach Artikel 16 angebracht ist und alle Arbeiten innerhalb des Seitenschutzes ausgeführt werden können.
-3 Bei Dächern mit einer Neigung zwischen 25° und 60° ist der Seitenschutz des
+Gerüste müssen auf eine tragfähige Unterlage abgestellt und gegen Wegrutschen gesichert werden. Wenn notwendig, sind Hilfskonstruktionen zu erstellen.
 
-Spenglerganges als Dachdeckerschutzwand nach Artikel 48 auszugestalten.
-4 Bei Dächern mit einer Neigung über 60° darf, unabhängig von der Traufenhöhe,
+###### Art. 41 Verankerungen
 
-nur von Gerüsten oder beweglichen Arbeitsbühnen aus gearbeitet werden.
-5 An
+<sup>1</sup> Das Gerüst ist am Bauwerk zug- und druckfest zu verankern oder anderweitig in geeigneter Weise, namentlich durch Abstützen oder Abspannen, zu fixieren.
 
-giebelseitigen Dachrändern sind ein Geländerholm und ein Zwischenholm
-anzubringen. Diese Massnahme kann entfallen, wenn ein durchgehender Spenglergang angebracht ist oder gleichwertige Schutzmassnahmen getroffen worden sind.
-Art. 30
+<sup>2</sup> Die Verankerungen und anderweitigen Fixierungen sind fortlaufend dem Gerüstaufbau oder -abbau folgend zu montieren beziehungsweise zu entfernen.
 
-Öffnung zwischen Spenglergang und Fassade
+###### Art. 42 Gerüstfremde Ein- und Anbauten
 
-Beträgt die Öffnung zwischen dem Belag des Spenglergangs und der Fassade mehr
-als 30 cm, so sind Massnahmen zu treffen, die Abstürze durch diese Öffnung verhindern.
-Art. 31
+Wer Ein- und Anbauten jeglicher Art wie Aufzüge, Seilwinden oder Konsolen an ein Gerüst anbringen will, hat sich vorgängig zu vergewissern, dass das Gerüst bezüglich Tragsicherheit und Stabilität den zu erwartenden Zusatzkräften standhält.
 
-Dachfangwand
+## 2. Abschnitt: Arbeitsgerüste
 
-1 Für Arbeiten auf bestehenden Dächern kann an Stelle eines Spenglerganges eine
+###### Art. 43 Arten
 
-Dachfangwand verwendet werden.
-2 Die Dachfangwand ist eine Schutzeinrichtung auf geneigten Dachflächen, die ver-
+<sup>1</sup>
 
-hindert, dass abrutschende Personen über den Dachrand abstürzen können.
-3 Sie wird direkt an der Traufe errichtet, hat diese um mindestens 80 cm zu über-
+Arbeitsgerüste sind Konstruktionen, die begehbare Arbeitsflächen am Bauwerk schaffen. Es werden die folgenden Arbeitsgerüste unterschieden:
 
-ragen, muss eine Bauhöhe von mindestens 100 cm aufweisen und ist in der tragenden Unterkonstruktion zu verankern.
-4 Bei Dachneigungen von mehr als 40° sind für Arbeiten an der Traufe zusätzlich
+- a. Stahlrohrgerüste (Art. 50);
+- b. Systemgerüste (Art. 51);
+- c. Holzgerüste (Art. 52);
+- d. Rollgerüste (Art. 53).
 
-zur Dachfangwand Fanggerüste, Schutznetze oder Seilsicherungen zu verwenden
-oder gleichwertige Schutzmassnahmen zu treffen.
+<sup>2</sup> Als Arbeitsgerüst in Regelausführung gilt ein Gerüst, das nach den Regeln der Technik konstruiert und entsprechend den Anleitungen des Herstellers aufgebaut ist.
 
-10
+<sup>3</sup> Nicht als Arbeitsgerüste gelten bewegliche Arbeitsbühnen, Lehr- und Traggerüste.
 
-Bauarbeitenverordnung
+###### Art. 44 Tragfähigkeit und Belagsbreite
 
-Art. 32
+In Hinsicht auf die auszuführenden Arbeiten dürfen nur Gerüste mit folgender minimaler Tragfähigkeit und Belagsbreite verwendet werden:
 
-832.311.141
+|  | Nutzlast in kN <br>pro m<sup>2</sup> | minimale <br>Belagsbreite (auch <br>zwischen Ständern) | Gerüstbezeichnung |
+|---|---|---|---|
+| Arbeiten mit leichtem <br>Material wie Verputz- <br>oder Malerarbeiten | 2,00 | 60 cm | leichtes Arbeitsgerüst (Verputz-/Malergerüst) |
+| Arbeiten mit Material-lagerung wie Maurerarbeiten | 3,00 | 90 cm | schweres Arbeitsgerüst (Maurergerüst) |
+| Arbeiten mit schwerem <br>Material wie das Versetzen <br>von Fertigelementen | 4,50 | 90 cm | besonders schweres <br>Arbeitsgerüst <br>(Steinhauergerüst) |
 
-Arbeiten von geringem Umfang
+###### Art. 45 Zugänge zu Arbeitsplätzen
 
-1 Bei
+<sup>1</sup> Gerüstgänge müssen über sichere Zugänge verfügen.
 
-Arbeiten, die gesamthaft pro Dach weniger als zwei Personenarbeitstage
-dauern, genügen die folgenden Massnahmen:
-a.
+<sup>2</sup> Für jeden Arbeitsplatz muss in höchstens 25 m Entfernung ein Zugang vorhanden sein.
 
-Bei Dachneigungen bis 25° und Absturzhöhen von mehr als 5 m sind Massnahmen zur Absturzsicherung nach Artikel 19 zu treffen. Ist dies nicht möglich, so sind ein Geländerholm und ein Zwischenholm anzubringen.
+<sup>3</sup> An Gerüsten, die höher als 25 m sind, sind nur Aufzüge gestattet, die vom Hersteller auch für Personentransporte vorgesehen sind. Der Aufzug ersetzt nicht die erforderlichen Zugänge.
 
-b.
+<sup>4</sup> Für den Aussenaufstieg sind Leitern bis zu einer Absturzhöhe von 5 m zugelassen.
 
-Bei Dachneigungen zwischen 25° und 60° und Absturzhöhen von mehr als
-3 m sind Massnahmen zur Absturzsicherung nach Artikel 19 zu treffen. Beträgt die Dachneigung mehr als 40°, so sind zusätzlich Dachleitern zu verwenden.
+###### Art. 46 Gerüstgänge
 
-c.
+<sup>1</sup> Die Gänge der Arbeitsgerüste sind in einem vertikalen Abstand von höchstens 2,3 m anzuordnen.
 
-Bei Dachneigungen von mehr als 60° und Absturzhöhen von mehr als 3 m
-sind bewegliche Arbeitsbühnen oder gleichwertige Vorrichtungen zu verwenden.
+<sup>2</sup> Der Abstand des Belages von der Fassade darf in keiner Bauphase 30 cm übersteigen. Ist dies nicht möglich, so sind zusätzliche Massnahmen zu treffen, um einen Absturz zu verhindern.
 
-2 Bei Gleitgefahr sind solche Massnahmen bereits für Absturzhöhen von mehr als
+###### Art. 47 Gerüstgang am Dachrand (Spenglergang)
 
-2 m zu treffen.
+<sup>1</sup> Der Spenglergang ist ein Gerüstgang, der das sichere Arbeiten am Dachrand ermöglicht und in der Regel auskragend am Gerüst montiert ist.
 
-2. Abschnitt: Schutz vor Stürzen durch das Dach
-Art. 33
+<sup>2</sup> Bei Absturzhöhen ab der Traufe oder ab dem Flachdachrand von mehr als 3 m ist maximal 1 m unterhalb derselben ein Gerüstgang (Spenglergang) zu erstellen.
 
-Allgemeines
+<sup>3</sup> Der Belag des Spenglerganges ist für eine dynamische Beanspruchung wie beim Sturz vom Dach zu bemessen.
 
-1 Vor Beginn der Arbeiten ist abzuklären, ob die Dachflächen:
+<sup>4</sup> Der Seitenschutz des Spenglerganges muss mindestens 60 cm von der fertigen Dachtraufe oder der Aussenkante des Daches entfernt stehen; sein oberster Holm muss mindestens 80 cm oberhalb des Dachrandes liegen.
 
-a.
+<sup>5</sup> Die Abstände zwischen Holmen oder zwischen Holmen und Bordbrettern dürfen 50 cm nicht überschreiten.
 
-durchbruchsicher sind;
+###### Art. 48 Dachdeckerschutzwand
 
-b.
+<sup>1</sup> Die Dachdeckerschutzwand ist eine Schutzeinrichtung am Spenglergang, die vom Dach stürzende Personen, Gegenstände und Materialien auffängt.
 
-beschränkt durchbruchsicher sind;
+<sup>2</sup> In der Dachdeckerschutzwand sind Öffnungen oberhalb der Traufe oder des Dachrandes bis zu einer Höhe von je 25 cm, unterhalb der Traufe oder des Dachrandes bis zu einer Fläche von je 100 cm<sup>2</sup> zulässig.
 
-c.
+###### Art. 49 Benützung und Unterhalt
 
-nicht durchbruchsicher sind.
+<sup>1</sup> Das Gerüst ist durch jeden Benützer und jede Benützerin täglich einer Sichtkontrolle zu unterziehen. Weist es Mängel auf, so darf es nicht benützt werden.
 
-2 Es sind Absturzsicherungen anzubringen, wenn die Absturzhöhe bei Abstürzen ins
+<sup>2</sup> Auf Gerüstbelägen sowie auf Zugängen, Auf- und Abstiegen muss überflüssiges oder gefährliches Material, namentlich Schutt, Schnee und Eis, entfernt werden.
 
-Gebäudeinnere mehr als 5 m beträgt.
-3 Bei Dachöffnungen sind, unabhängig von der Absturzhöhe, Absturzsicherungen
+<sup>3</sup> Die Nutzlast eines Arbeitsgerüstes muss auf einem Schild gut sichtbar angegeben sein.
 
-anzubringen.
-Art. 34
+###### Art. 50 Stahlrohrgerüste
 
-Beschränkt durchbruchsichere Dachflächen
+<sup>1</sup> Es sind Stahlrohre mit einem Aussendurchmesser von 48,3 mm und Wandstärken von 3,2 oder 4,0 mm zu verwenden.
 
-1 Auf
+<sup>2</sup> Die Ständer sind zwei- oder mehrreihig auszuführen. Die Ständerrohre sind mit Zentrierbolzen und Kupplungen zu stossen.
 
-beschränkt durchbruchsichere Dachflächen darf nicht hinuntergesprungen
-werden.
+<sup>3</sup> Im vertikalen Abstand von maximal 2 m sind Längsrohre an jeder Ständerreihe anzubringen. Sie müssen wenigstens über 2 Felder laufen. Die Stösse sind gegeneinander versetzt anzuordnen.
 
-2 Es
+<sup>4</sup> Die Gerüstfronten sind auf ganzer Höhe auf geeignete Weise auszusteifen.
 
-dürfen darauf keine Leitern und keine schweren Geräte oder Gegenstände
-gestellt werden.
+<sup>5</sup> An jedem Knoten zwischen Ständer und Längsrohr ist ein Querrohr anzuordnen und am Ständer anzuschliessen.
 
-3 Müssen über solche Flächen schwere Lasten getragen werden, so sind Laufstege zu
-verwenden.
-4 Auskragende
+<sup>6</sup> Längsrohre und Diagonalen sind mit allen Ständern zu verbinden.
 
-Teile von Dachplatten wie Bleche und Wellplatten dürfen nicht
-betreten werden.
+<sup>7</sup> Konsolen mit mehr als 30 cm Ausladung dürfen nur an Knotenpunkten angeschlossen und abgestützt werden.
 
-11
+<sup>8</sup>
 
-832.311.141
-Art. 35
+Stahlrohrgerüste in Regelausführung dürfen als Verputz- oder Malergerüste bis zu folgenden Bauhöhen erstellt werden:
 
-Verhütung von Betriebsunfällen und Berufskrankheiten
+- a. mit höchstens einem Konsolgerüstgang wie bei einem Spenglergang:
 
-Nicht durchbruchsichere Dachflächen
+| Ständerabstand bis | max. Bauhöhe (S = Wandstärke) |  |
+|---|---|---|
+|  | Rohre S = 3,2 mm | Rohre S = 4,0 mm |
+| 1,50 m | 45 m | 55 m |
+| 2,00 m | 35 m | 45 m |
+| 2,25 m | 30 m | 40 m |
+| 2,50 m | 25 m | 35 m |
+| 3,00 m | 20 m | 30 m |
 
-1 Das Arbeiten auf nicht durchbruchsicheren Dachflächen ist nur von Laufstegen aus
+- b. mit Konsolen von maximal 30 cm Ausladung:
 
-gestattet.
-2 Sind Arbeiten in der Nähe von nicht durchbruchsicheren Dachflächen auszuführen,
+| Ständerabstand bis | max. Bauhöhe (S = Wandstärke) |  |
+|---|---|---|
+|  | Rohre S = 3,2 mm | Rohre S = 4,0 mm |
+| 1,50 m | 20 m | 30 m |
+| 2,00 m | 18 m | 24 m |
+| 2,50 m | 15 m | 18 m |
+| 3,00 m | 12 m | 15 m |
 
-so sind diese gegenüber den Arbeitsbereichen abzuschranken oder durchbruchsicher
-abzudecken.
-Art. 36
+- c. mit Konsolen von maximal 60 cm Ausladung:
 
-Montage von Dachelementen
+| Ständerabstand bis | max. Bauhöhe (S = Wandstärke) |  |
+|---|---|---|
+|  | Rohre S = 3,2 mm | Rohre S = 4,0 mm |
+| 1,50 m | 12 m | 15 m |
+| 2,00 m | 8 m | 10 m |
 
-1 Für die Montage von Dachelementen dürfen die beschränkt oder nicht durchbruch-
+<sup>9</sup> Stahlrohrgerüste in Regelausführung dürfen als Maurer- oder Steinhauergerüste höchstens mit einem Konsolgerüstgang wie bei einem Spenglergang und bis zu folgenden Bauhöhen erstellt werden:
 
-sicheren Dachflächen direkt über den Tragelementen ohne Laufstege betreten werden, wenn der Abstand zwischen den Tragelementen in einer Richtung nicht mehr
-als 70 cm beträgt.
-2 Dachplatten dürfen erst betreten werden, wenn sie befestigt sind.
-3 Tragelemente, namentlich Pfetten, Sparren oder Profilträger, sind Bauteile, die
+| Ständerabstand bis | max. Bauhöhe (S = Wandstärke) |  |
+|---|---|---|
+|  | Rohre S = 3,2 mm | Rohre S = 4,0 mm |
+| 1,50 m | 20 m | 25 m |
+| 2,00 m | 17 m | 22 m |
+| 2,25 m | 15 m | 20 m |
+| 2,50 m | 12 m | 17 m |
 
-beim Betreten an ungünstigster Stelle stabil und tragfähig bleiben. Dachlatten gelten
-nicht als Tragelemente.
+###### Art. 51 Systemgerüste
 
-4. Kapitel: Gerüste
-1. Abschnitt: Allgemeine Bestimmungen
-Art. 37
+<sup>1</sup> Die Montageanleitung des Herstellers, insbesondere Angaben über Aussteifung, Verankerung, Überbrückung von Öffnungen und Eckausbildung des Gerüstes, ist zu beachten.
 
-Trag- und Widerstandsfähigkeit
+<sup>2</sup> Systemgerüste in Regelausführung dürfen bis zu folgenden Bauhöhen erstellt werden:
 
-1 Es dürfen nur Gerüste und Gerüstbestandteile verwendet werden, die den Anforde-
+| Rahmen-Ständerrohre<br>mit 48,3 mm <br>Aussendurchmesser<br><br>S = Wandstärke in mm | maximale Bauhöhe in m |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|
+|  | Verputz-/Malergerüst | Maurergerüst | Steinhauergerüst |  |  |  |  |
+|  | mit <br>Konsolen <br>von 60 cm | mit <br>Konsolen<br>von 30 cm | maximal<br>1 Konsole | mit <br>Konsolen <br>von 30 cm | maximal <br>1 Konsole | mit <br>Konsolen <br>von 30 cm | maximal <br>1 Konsole |
+| Stahl, S = 3,2 | 20 | 30 | 50 | 20 | 30 | 15 | 25 |
+| Aluminium, <br>S = 4,0 | <br>14 | <br>20 | <br>30 | <br>12 | <br>20 | <br>10 | <br>15 |
 
-rungen an das Inverkehrbringen nach dem Bundesgesetz vom 12. Juni 200910 über
-die Produktesicherheit entsprechen.11
-2 Sie müssen alle einwirkenden Kräfte, auch während des Auf-, Um- und Abbaus,
+###### Art. 52 Holzgerüste
 
-aufnehmen können, namentlich:
-a.
+<sup>1</sup> Der gegenseitige Abstand der vertikalen Gerüststangen darf höchstens 3 m betragen.
 
-Eigengewicht;
+<sup>2</sup> Der Durchmesser der vertikalen Gerüststangen muss auf der Höhe des obersten Gerüstganges mindestens 8 cm betragen.
 
-b.
+<sup>3</sup> Jede Stange ist zug- und druckfest zu verankern.
 
-Nutzlasten;
+<sup>4</sup> An Konsolgerüsten sind in einem gegenseitigen Abstand von maximal 6 m waagrechte Streichstangen anzubringen.
 
-c.
+<sup>5</sup> An Hebelgerüsten sind unmittelbar unter jedem Gerüstgang Streichstangen mit einem Mindestdurchmesser von 12 cm anzubringen.
 
-Windkräfte;
+<sup>6</sup> Gerüstfronten von über 8 m Höhe sind mit Diagonalen kreuzweise zu versteifen (verschwerten).
 
-d.
+<sup>7</sup> Als Verputz- oder Malergerüst darf ein Holzgerüst nur bis zu einer Höhe von 12 m errichtet werden.
 
-Schneelasten;
+<sup>8</sup> Als Maurer- oder Steinhauergerüst darf ein Holzgerüst nur bis zu der Höhe errichtet werden, die mit einer einzelnen Gerüststange erreicht werden kann.
 
-e.
+###### Art. 53 Rollgerüste
 
-dynamische Einwirkungen wie bei Sprüngen, Stürzen oder Erschütterungen;
+<sup>1</sup> Rollgerüste sind vor der Benützung hinsichtlich der Art der auszuführenden Arbeiten und mit Rücksicht auf die Bodenverhältnisse auf ihre Standsicherheit zu prüfen.
 
-f.
+<sup>2</sup> Sie müssen gegen unbeabsichtigtes Verschieben gesichert sein. Während des Verschiebens dürfen sich keine Personen darauf aufhalten.
 
-spezielle Kräfte, die während des Auf-, Um- und Abbaus auftreten.
+## 3. Abschnitt: Fanggerüste
 
-3 Der Arbeitgeber hat auf Verlangen nachzuweisen, dass die Anforderungen nach
+###### Art. 54
 
-Absatz 2 erfüllt sind. Er kann für den Nachweis den Ersteller des Gerüstes beiziehen.
-10
-11
+<sup>1</sup> Fanggerüste sind so anzubringen, dass Personen, Gegenstände und Materialien nicht tiefer als 3 m abstürzen können.
 
-12
+<sup>2</sup> Entsprechend der möglichen Absturzhöhe hat die horizontale Auskragung des Fanggerüstes mindestens zu betragen:
 
-SR 930.11
-Fassung gemäss Anhang 4 Ziff. II 10 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583).
+| mögliche Absturzhöhe | minimale horizontale Auskragung |
+|---|---|
+| bis 2 m | 1,50 m |
+| bis 3 m | 1,80 m |
 
-Bauarbeitenverordnung
+<sup>3</sup> Sturzseitig ist ein Seitenschutz nach Artikel 15 anzubringen.
 
-Art. 38
+# 5. Kapitel: Gräben, Schächte und Baugruben
 
-832.311.141
+###### Art. 55 Allgemeines
 
-Gerüstbestandteile
+<sup>1</sup> Gräben, Schächte und Baugruben sind so auszugestalten, dass niemand durch herabfallende oder abrutschende Massen gefährdet wird.
 
-Gerüstbestandteile, die verbogen, geknickt, durch Korrosion oder anderswie beschädigt sind, dürfen nicht benützt werden.
-Art. 39
+<sup>2</sup> Gräben, Schächte und Baugruben von mehr als 1,5 m Tiefe, die nicht verspriesst werden, sind gemäss Artikel 56 abzuböschen oder durch andere geeignete Massnahmen zu sichern.
 
-Stabilität
+<sup>3</sup>
 
-Gerüste sind so aufzubauen, dass sämtliche Bestandteile gegen unbeabsichtigtes
-Verschieben gesichert sind.
-Art. 40
+Gräben und Schächte müssen so erstellt werden, dass die lichte Breite, im Sohlenbereich gemessen, ein sicheres Arbeiten gewährleistet. Sofern der Graben für das Verlegen von Leitungen begangen werden muss, hat die lichte Breite des Grabens zu betragen:
 
-Fundation
+- a. mindestens 40 cm plus das Aussenmass der Leitung (Nennmass plus Wandstärken);
+- b. ab einer Grabentiefe von 1 m: mindestens 60 cm.
 
-Gerüste müssen auf eine tragfähige Unterlage abgestellt und gegen Wegrutschen
-gesichert werden. Wenn notwendig, sind Hilfskonstruktionen zu erstellen.
-Art. 41
+<sup>4</sup> Die Breite des Arbeitsraumes in Baugruben muss in jeder Bauphase mindestens 60 cm betragen.
 
-Verankerungen
+<sup>5</sup> Grabenränder müssen bei Spriessungen auf eine Breite von mindestens 50 cm oder bei Böschungen auf eine Breite von mindestens 1 m horizontal frei gehalten werden.
 
-1 Das Gerüst ist am Bauwerk zug- und druckfest zu verankern oder anderweitig in
+<sup>6</sup> Deponien von Aushub- und Baumaterial sind so zu erstellen, dass niemand gefährdet wird.
 
-geeigneter Weise, namentlich durch Abstützen oder Abspannen, zu fixieren.
-2 Die Verankerungen und anderweitigen Fixierungen sind fortlaufend dem Gerüst-
+<sup>7</sup> Treppen und Leitern in Schächten und Baugruben müssen im vertikalen Abstand von maximal 5 m mit Zwischenpodesten unterbrochen sein. Leitern müssen versetzt weitergeführt werden.
 
-aufbau oder -abbau folgend zu montieren beziehungsweise zu entfernen.
-Art. 42
+<sup>8</sup> Gegen das Überfahren von Graben-, Gruben- und Schachträndern sowie Böschungskanten sind im Bereich von Fahrbahnen und Kippstellen die erforderlichen Massnahmen zu treffen, namentlich durch Geschwindigkeitsbegrenzungen, geeignete Verkehrsführung mit Signalisationen, Abschrankungen und Radabweisern.
 
-Gerüstfremde Ein- und Anbauten
+###### Art. 56 Böschungen
 
-Wer Ein- und Anbauten jeglicher Art wie Aufzüge, Seilwinden oder Konsolen an
-ein Gerüst anbringen will, hat sich vorgängig zu vergewissern, dass das Gerüst
-bezüglich Tragsicherheit und Stabilität den zu erwartenden Zusatzkräften standhält.
+<sup>1</sup> Die Böschungsneigungen sind der Standfestigkeit des Baugrundes anzupassen.
 
-2. Abschnitt: Arbeitsgerüste
-Art. 43
+<sup>2</sup> Wird die Standfestigkeit des Baugrundes durch Witterungseinflüsse wie starke Niederschläge oder Tauwetter beeinträchtigt, sind geeignete Massnahmen zu treffen.
 
-Arten
+<sup>3</sup> In Sprengfels sowie in homogenem Fels, der mit mechanischen Geräten abbaubar ist (z. B. Sandstein oder Mergel), können die Wände senkrecht ausgebildet werden.
 
-1 Arbeitsgerüste sind Konstruktionen, die begehbare Arbeitsflächen am Bauwerk
+<sup>4</sup>
 
-schaffen. Es werden die folgenden Arbeitsgerüste unterschieden:
-a.
+Es muss ein Sicherheitsnachweis erbracht werden, wenn:
 
-Stahlrohrgerüste (Art. 50);
+- a.
+  die folgenden Verhältnisse zwischen Senkrechte und Waagrechte nicht eingehalten werden können:
+  - 1. höchstens 3 : 1 bei gutem verfestigtem, standfestem Material,
+  - 2. höchstens 2 : 1 bei mässig verfestigtem, jedoch noch standfestem Material,
+  - 3. höchstens 1 : 1 bei rolligem Material;
+- b. die Höhe der Böschung mehr als 4 m beträgt;
+- c. die Böschung voraussichtlich durch Fahrzeuge, Baumaschinen oder Materialdepots zusätzlich belastet wird;
+- d. Hangwasser zutritt oder der Böschungsfuss sich im Grundwasserbereich befindet.
 
-b.
+###### Art. 57 Spriessungen
 
-Systemgerüste (Art. 51);
+<sup>1</sup> Spriessungen müssen den zu erwartenden Belastungen und Beanspruchungen standhalten und nach den Regeln der Technik ausgeführt werden.
 
-c.
+<sup>2</sup> Bei der Dimensionierung der Spriessungen sind zusätzliche Belastungen durch Fahrzeuge, Baumaschinen sowie Deponien von Aushub, Material und Geräten zu berücksichtigen.
 
-Holzgerüste (Art. 52);
+<sup>3</sup> Die Spriessarbeiten sind so auszuführen, dass benachbarte unverspriesste Wandteile keine Personen gefährden.
 
-d.
+<sup>4</sup> Der unterste Teil der Grabenwände kann je nach Material bis 80 cm hoch unverspriesst bleiben.
 
-Rollgerüste (Art. 53).
+<sup>5</sup> Die Spriesselemente dürfen in standfestem Material Zwischenräume von höchstens 20 cm aufweisen.
 
-2 Als Arbeitsgerüst in Regelausführung gilt ein Gerüst, das nach den Regeln der
+<sup>6</sup> Hohlräume hinter Spriesswänden sind sofort satt auszufüllen.
 
-Technik konstruiert und entsprechend den Anleitungen des Herstellers aufgebaut ist.
-3 Nicht als Arbeitsgerüste gelten bewegliche Arbeitsbühnen, Lehr- und Traggerüste.
+<sup>7</sup> Die Spriessungen müssen mindestens 15 cm über den Grabenrand vorstehen.
 
-13
+<sup>8</sup> Beim Ein- und Ausbau der Spriessungen sowie beim Wiedereinfüllen der Gräben darf sich niemand im ungesicherten Bereich aufhalten.
 
-832.311.141
-Art. 44
+<sup>9</sup> Gräben, die unterhalb von Böschungen senkrecht ausgehoben werden, sind auf der gesamten vertikalen Aushubtiefe zu verspriessen; ausgenommen sind Gräben in Fels nach Artikel 56 Absatz 3.[^22]
 
-Verhütung von Betriebsunfällen und Berufskrankheiten
+###### Art. 58 Bodenverfestigungen
 
-Tragfähigkeit und Belagsbreite
+<sup>1</sup> Bodenverfestigungen wie Injektionen, Vermörtelungen oder künstliche Vereisung müssen auf Grund eines Standsicherheitsnachweises ausgeführt werden.
 
-In Hinsicht auf die auszuführenden Arbeiten dürfen nur Gerüste mit folgender
-minimaler Tragfähigkeit und Belagsbreite verwendet werden:
-Nutzlast in kN
-pro m2
+<sup>2</sup> Die notwendigen Prüfungen und Messungen sind nach den Anweisungen einer Fachperson durchzuführen und durch diese zu überprüfen.
 
-minimale
-Gerüstbezeichnung
-Belagsbreite (auch
-zwischen Ständern)
+###### Art. 59 Untergrabungen
 
-2,00
+<sup>1</sup> Überhänge an den Böschungen oder Grabenwänden sind unverzüglich zu beseitigen.
 
-60 cm
+<sup>2</sup> Freigelegte Gegenstände wie Bauwerksteile, Werkleitungen, Randsteine, Belagsteile, Findlinge, lose Steine, Bäume und Sträucher sind zu sichern.
 
-leichtes Arbeitsgerüst
-(Verputz-/Malergerüst)
+# 6. Kapitel: Rückbau- oder Abbrucharbeiten
 
-Arbeiten mit Material3,00
-lagerung wie Maurerarbeiten
+###### Art. 60 Allgemeines[^23]
 
-90 cm
+<sup>1</sup> Bevor mit den Arbeiten begonnen werden darf, müssen die Sicherheits- und Gesundheitsrisiken abgeklärt werden.
 
-schweres Arbeitsgerüst
-(Maurergerüst)
+<sup>2</sup>
 
-Arbeiten mit schwerem
-Material wie das Versetzen
-von Fertigelementen
+Die erforderlichen Massnahmen müssen getroffen werden, um zu verhindern, dass:
 
-90 cm
+- a. Arbeitnehmerinnen und Arbeitnehmer abstürzen;
+- b. Bauteile unbeabsichtigt einstürzen;
+- c. Arbeitnehmerinnen und Arbeitnehmer in gesundheitsgefährdender Weise mit Stoffen wie Staub, Asbest, polychlorierten Biphenylen (PCB), Gasen oder Chemikalien sowie mit Strahlen in Kontakt kommen;
+- d. Arbeitnehmerinnen und Arbeitnehmer durch herumfliegendes, herunter- und einstürzendes Material getroffen werden;
+- e. Arbeitnehmerinnen und Arbeitnehmer durch die Instabilität von Nachbarbauwerken, durch bestehende Anlagen, durch beschädigte Werkleitungen oder durch den plötzlichen Bruch von Zugseilen gefährdet werden.
+- f. Arbeitnehmerinnen und Arbeitnehmer durch Brände oder Explosionen gefährdet werden.
 
-besonders schweres
-Arbeitsgerüst
-(Steinhauergerüst)
+<sup>3</sup> Das Betreten von Gefahrenzonen ist durch Schutzwände, Absperrungen oder Warnposten zu verhindern. Es ist namentlich der Gefahr eines Seilbruches und von Materialwurf Rechnung zu tragen.
 
-Arbeiten mit leichtem
-Material wie Verputzoder Malerarbeiten
+<sup>4</sup> Die Arbeiten dürfen nur unter ständiger fachkundiger Aufsicht durchgeführt werden.
 
-Art. 45
+###### Art. 60a[^24] Meldepflicht von Sanierungsarbeiten an asbesthaltigen <br>Baumaterialien
 
-4,50
+<sup>1</sup>
 
-Zugänge zu Arbeitsplätzen
+Die Arbeitgeber sind verpflichtet, die folgenden Arbeiten vor deren Ausführung der Schweizerischen Unfallversicherungsanstalt (SUVA) zu melden:
 
-1 Gerüstgänge müssen über sichere Zugänge verfügen.
-2 Für jeden Arbeitsplatz muss in höchstens 25 m Entfernung ein Zugang vorhanden
+- a.
+  vollständige oder teilweise Entfernung von:
+  - 1. asbesthaltigen Spritzbelägen;
+  - 2. asbesthaltigen Boden- und Wandbelägen ab einer Fläche von 5 m<sup>2</sup>;
+  - 3. asbesthaltigen Leichtbauplatten ab einer Fläche von 2 m<sup>2</sup>.
+- b.
+  Abbruch- und Ausbrucharbeiten an Gebäuden und Gebäudeteilen mit:
+  - 1. asbesthaltigen Spritzbelägen;
+  - 2. asbesthaltigen Boden- und Wandbelägen ab einer Fläche von 5 m<sup>2</sup>;
+  - 3. asbesthaltigen Leichtbauplatten ab einer Fläche von 2 m<sup>2</sup>.
 
-sein.
-3 An Gerüsten, die höher als 25 m sind, sind nur Aufzüge gestattet, die vom Her-
+<sup>2</sup> Die SUVA bestimmt Frist und Form der Meldungen nach Konsultation der interessierten Organisationen.
 
-steller auch für Personentransporte vorgesehen sind. Der Aufzug ersetzt nicht die
-erforderlichen Zugänge.
-4 Für den Aussenaufstieg sind Leitern bis zu einer Absturzhöhe von 5 m zugelassen.
+###### Art. 60b[^25] Anerkannte Asbestsanierungsunternehmen
 
-Art. 46
+<sup>1</sup> Arbeiten, bei denen erhebliche Mengen gesundheitsgefährdender Asbestfasern freigesetzt werden können, dürfen nur von anerkannten Asbestsanierungsunternehmen ausgeführt werden.
 
-Gerüstgänge
+<sup>2</sup>
 
-1 Die Gänge der Arbeitsgerüste sind in einem vertikalen Abstand von höchstens
+Die SUVA anerkennt Asbestsanierungsunternehmen, wenn diese:
 
-2,3 m anzuordnen.
-2 Der Abstand des Belages von der Fassade darf in keiner Bauphase 30 cm überstei-
+- a. Spezialistinnen und Spezialisten für Asbestsanierungen nach Artikel 60*c* beschäftigen und sicherstellen, dass während der Asbestsanierung eine solche Spezialistin oder ein solcher Spezialist anwesend ist und die Arbeiten überwacht;
+- b. Arbeitnehmerinnen und Arbeitnehmer beschäftigen, die für diese Arbeiten nach Artikel 8 Absatz 1 VUV[^26] ausgebildet und bei der SUVA gemäss dem 4. Titel der VUV (arbeitsmedizinische Vorsorge) gemeldet sind;
+- c. über die notwendigen Arbeitsmittel und einen Plan für deren Instandhaltung verfügen;
+- d. für die Einhaltung des anwendbaren Rechts, namentlich dieser Verordnung, Gewähr bieten.
 
-gen. Ist dies nicht möglich, so sind zusätzliche Massnahmen zu treffen, um einen
-Absturz zu verhindern.
-Art. 47
+<sup>3</sup> Sind die Voraussetzungen für die Anerkennung nicht mehr erfüllt, so kann die SUVA die Anerkennung entziehen.
 
-Gerüstgang am Dachrand (Spenglergang)
-
-1 Der Spenglergang ist ein Gerüstgang, der das sichere Arbeiten am Dachrand er-
-
-möglicht und in der Regel auskragend am Gerüst montiert ist.
-2 Bei Absturzhöhen ab der Traufe oder ab dem Flachdachrand von mehr als 3 m ist
-
-maximal 1 m unterhalb derselben ein Gerüstgang (Spenglergang) zu erstellen.
-3 Der Belag des Spenglerganges ist für eine dynamische Beanspruchung wie beim
-
-Sturz vom Dach zu bemessen.
-
-14
-
-Bauarbeitenverordnung
-
-832.311.141
-
-4 Der Seitenschutz des Spenglerganges muss mindestens 60 cm von der fertigen
-
-Dachtraufe oder der Aussenkante des Daches entfernt stehen; sein oberster Holm
-muss mindestens 80 cm oberhalb des Dachrandes liegen.
-5 Die Abstände zwischen Holmen oder zwischen Holmen und Bordbrettern dürfen
-
-50 cm nicht überschreiten.
-Art. 48
-
-Dachdeckerschutzwand
-
-1 Die Dachdeckerschutzwand ist eine Schutzeinrichtung am Spenglergang, die vom
-
-Dach stürzende Personen, Gegenstände und Materialien auffängt.
-2 In der Dachdeckerschutzwand sind Öffnungen oberhalb der Traufe oder des Dach-
-
-randes bis zu einer Höhe von je 25 cm, unterhalb der Traufe oder des Dachrandes
-bis zu einer Fläche von je 100 cm2 zulässig.
-Art. 49
-
-Benützung und Unterhalt
-
-1 Das Gerüst ist durch jeden Benützer und jede Benützerin täglich einer Sichtkon-
-
-trolle zu unterziehen. Weist es Mängel auf, so darf es nicht benützt werden.
-2 Auf Gerüstbelägen sowie auf Zugängen, Auf- und Abstiegen muss überflüssiges
-
-oder gefährliches Material, namentlich Schutt, Schnee und Eis, entfernt werden.
-3 Die Nutzlast eines Arbeitsgerüstes muss auf einem Schild gut sichtbar angegeben
-
-sein.
-Art. 50
-
-Stahlrohrgerüste
-
-1 Es sind Stahlrohre mit einem Aussendurchmesser von 48,3 mm und Wandstärken
-
-von 3,2 oder 4,0 mm zu verwenden.
-2 Die Ständer sind zwei- oder mehrreihig auszuführen. Die Ständerrohre sind mit
-
-Zentrierbolzen und Kupplungen zu stossen.
-3 Im vertikalen Abstand von maximal 2 m sind Längsrohre an jeder Ständerreihe
-
-anzubringen. Sie müssen wenigstens über 2 Felder laufen. Die Stösse sind gegeneinander versetzt anzuordnen.
-4 Die Gerüstfronten sind auf ganzer Höhe auf geeignete Weise auszusteifen.
-5 An jedem Knoten zwischen Ständer und Längsrohr ist ein Querrohr anzuordnen
-
-und am Ständer anzuschliessen.
-6 Längsrohre und Diagonalen sind mit allen Ständern zu verbinden.
-7 Konsolen mit mehr als 30 cm Ausladung dürfen nur an Knotenpunkten ange-
-
-schlossen und abgestützt werden.
-8 Stahlrohrgerüste in Regelausführung dürfen als Verputz- oder Malergerüste bis zu
-
-folgenden Bauhöhen erstellt werden:
-
-15
-
-832.311.141
-a.
-
-Verhütung von Betriebsunfällen und Berufskrankheiten
-
-mit höchstens einem Konsolgerüstgang wie bei einem Spenglergang:
-Ständerabstand bis
-
-max. Bauhöhe (S = Wandstärke)
-
-1,50 m
-2,00 m
-2,25 m
-2,50 m
-3,00 m
-b.
-
-Rohre S = 4,0 mm
-
-45 m
-35 m
-30 m
-25 m
-20 m
-
-55 m
-45 m
-40 m
-35 m
-30 m
-
-mit Konsolen von maximal 30 cm Ausladung:
-Ständerabstand bis
-
-max. Bauhöhe (S = Wandstärke)
-
-1,50 m
-2,00 m
-2,50 m
-3,00 m
-c.
-
-Rohre S = 3,2 mm
-
-Rohre S = 3,2 mm
-
-Rohre S = 4,0 mm
-
-20 m
-18 m
-15 m
-12 m
-
-30 m
-24 m
-18 m
-15 m
-
-mit Konsolen von maximal 60 cm Ausladung:
-Ständerabstand bis
-
-max. Bauhöhe (S = Wandstärke)
-
-1,50 m
-2,00 m
-
-Rohre S = 3,2 mm
-
-Rohre S = 4,0 mm
-
-12 m
-8m
-
-15 m
-10 m
-
-9 Stahlrohrgerüste in Regelausführung dürfen als Maurer- oder Steinhauergerüste
-
-höchstens mit einem Konsolgerüstgang wie bei einem Spenglergang und bis zu
-folgenden Bauhöhen erstellt werden:
-Ständerabstand bis
-
-1,50 m
-2,00 m
-2,25 m
-2,50 m
-
-Art. 51
-
-max. Bauhöhe (S = Wandstärke)
-Rohre S = 3,2 mm
-
-Rohre S = 4,0 mm
-
-20 m
-17 m
-15 m
-12 m
-
-25 m
-22 m
-20 m
-17 m
-
-Systemgerüste
-
-1 Die Montageanleitung des Herstellers, insbesondere Angaben über Aussteifung,
-
-Verankerung, Überbrückung von Öffnungen und Eckausbildung des Gerüstes, ist zu
-beachten.
-16
-
-832.311.141
-
-Bauarbeitenverordnung
-
-2 Systemgerüste
-
-in Regelausführung dürfen bis zu folgenden Bauhöhen erstellt
-
-werden:
-Rahmen-Ständerrohre
-mit 48,3 mm
-Aussendurchmesser
-
-maximale Bauhöhe in m
-
-S = Wandstärke in mm
-
-mit
-Konsolen
-von 60 cm
-
-mit
-Konsolen
-von 30 cm
-
-Stahl, S = 3,2
-
-20
-
-Aluminium,
-S = 4,0
-
-14
-
-Art. 52
-
-Verputz-/Malergerüst
-
-Maurergerüst
-
-Steinhauergerüst
-
-maximal
-1 Konsole
-
-mit
-Konsolen
-von 30 cm
-
-maximal
-1 Konsole
-
-mit
-Konsolen
-von 30 cm
-
-maximal
-1 Konsole
-
-30
-
-50
-
-20
-
-30
-
-15
-
-25
-
-20
-
-30
-
-12
-
-20
-
-10
-
-15
-
-Holzgerüste
-
-1 Der gegenseitige Abstand der vertikalen Gerüststangen darf höchstens 3 m betra-
-
-gen.
-2 Der Durchmesser der vertikalen Gerüststangen muss auf der Höhe des obersten
-
-Gerüstganges mindestens 8 cm betragen.
-3 Jede Stange ist zug- und druckfest zu verankern.
-4 An Konsolgerüsten sind in einem gegenseitigen Abstand von maximal 6 m waag-
-
-rechte Streichstangen anzubringen.
-5 An Hebelgerüsten sind unmittelbar unter jedem Gerüstgang Streichstangen mit
-
-einem Mindestdurchmesser von 12 cm anzubringen.
-6 Gerüstfronten von über 8 m Höhe sind mit Diagonalen kreuzweise zu versteifen
-
-(verschwerten).
-7 Als Verputz- oder Malergerüst darf ein Holzgerüst nur bis zu einer Höhe von 12 m
-
-errichtet werden.
-8 Als Maurer- oder Steinhauergerüst darf ein Holzgerüst nur bis zu der Höhe errich-
-
-tet werden, die mit einer einzelnen Gerüststange erreicht werden kann.
-Art. 53
-
-Rollgerüste
-
-1 Rollgerüste sind vor der Benützung hinsichtlich der Art der auszuführenden Arbei-
-
-ten und mit Rücksicht auf die Bodenverhältnisse auf ihre Standsicherheit zu prüfen.
-2 Sie
-
-müssen gegen unbeabsichtigtes Verschieben gesichert sein. Während des
-Verschiebens dürfen sich keine Personen darauf aufhalten.
-
-17
-
-832.311.141
-
-Verhütung von Betriebsunfällen und Berufskrankheiten
-
-3. Abschnitt: Fanggerüste
-Art. 54
-1 Fanggerüste sind so anzubringen, dass Personen, Gegenstände und Materialien
-
-nicht tiefer als 3 m abstürzen können.
-2 Entsprechend
-
-der möglichen Absturzhöhe hat die horizontale Auskragung des
-Fanggerüstes mindestens zu betragen:
-
-mögliche Absturzhöhe
-
-minimale horizontale Auskragung
-
-bis 2 m
-bis 3 m
-
-1,50 m
-1,80 m
-
-3 Sturzseitig ist ein Seitenschutz nach Artikel 15 anzubringen.
-
-5. Kapitel: Gräben, Schächte und Baugruben
-Art. 55
-
-Allgemeines
-
-1 Gräben,
-
-Schächte und Baugruben sind so auszugestalten, dass niemand durch
-herabfallende oder abrutschende Massen gefährdet wird.
-
-2 Gräben, Schächte und Baugruben von mehr als 1,5 m Tiefe, die nicht verspriesst
-
-werden, sind gemäss Artikel 56 abzuböschen oder durch andere geeignete Massnahmen zu sichern.
-3 Gräben und Schächte müssen so erstellt werden, dass die lichte Breite, im Sohlen-
-
-bereich gemessen, ein sicheres Arbeiten gewährleistet. Sofern der Graben für das
-Verlegen von Leitungen begangen werden muss, hat die lichte Breite des Grabens zu
-betragen:
-a.
-
-mindestens 40 cm plus das Aussenmass der Leitung (Nennmass plus Wandstärken);
-
-b.
-
-ab einer Grabentiefe von 1 m: mindestens 60 cm.
-
-4 Die Breite des Arbeitsraumes in Baugruben muss in jeder Bauphase mindestens
-
-60 cm betragen.
-5 Grabenränder müssen bei Spriessungen auf eine Breite von mindestens 50 cm oder
-
-bei Böschungen auf eine Breite von mindestens 1 m horizontal frei gehalten werden.
-6 Deponien von Aushub- und Baumaterial sind so zu erstellen, dass niemand gefähr-
-
-det wird.
-7 Treppen und Leitern in Schächten und Baugruben müssen im vertikalen Abstand
-
-von maximal 5 m mit Zwischenpodesten unterbrochen sein. Leitern müssen versetzt
-weitergeführt werden.
-
-18
-
-Bauarbeitenverordnung
-
-832.311.141
-
-8 Gegen
-
-das Überfahren von Graben-, Gruben- und Schachträndern sowie Böschungskanten sind im Bereich von Fahrbahnen und Kippstellen die erforderlichen
-Massnahmen zu treffen, namentlich durch Geschwindigkeitsbegrenzungen, geeignete Verkehrsführung mit Signalisationen, Abschrankungen und Radabweisern.
-Art. 56
-
-Böschungen
-
-1 Die Böschungsneigungen sind der Standfestigkeit des Baugrundes anzupassen.
-2 Wird die Standfestigkeit des Baugrundes durch Witterungseinflüsse wie starke
-
-Niederschläge oder Tauwetter beeinträchtigt, sind geeignete Massnahmen zu treffen.
-3 In Sprengfels sowie in homogenem Fels, der mit mechanischen Geräten abbaubar
-
-ist (z. B. Sandstein oder Mergel), können die Wände senkrecht ausgebildet werden.
-4 Es muss ein Sicherheitsnachweis erbracht werden, wenn:
-
-a.
-
-die folgenden Verhältnisse zwischen Senkrechte und Waagrechte nicht eingehalten werden können:
-1. höchstens 3 : 1 bei gutem verfestigtem, standfestem Material,
-2. höchstens 2 : 1 bei mässig verfestigtem, jedoch noch standfestem Material,
-3. höchstens 1 : 1 bei rolligem Material;
-
-b.
-
-die Höhe der Böschung mehr als 4 m beträgt;
-
-c.
-
-die Böschung voraussichtlich durch Fahrzeuge, Baumaschinen oder Materialdepots zusätzlich belastet wird;
-
-d.
-
-Hangwasser zutritt oder der Böschungsfuss sich im Grundwasserbereich befindet.
-
-Art. 57
-
-Spriessungen
-
-1 Spriessungen
-
-müssen den zu erwartenden Belastungen und Beanspruchungen
-standhalten und nach den Regeln der Technik ausgeführt werden.
-
-2 Bei der Dimensionierung der Spriessungen sind zusätzliche Belastungen durch
-
-Fahrzeuge, Baumaschinen sowie Deponien von Aushub, Material und Geräten zu
-berücksichtigen.
-3 Die Spriessarbeiten sind so auszuführen, dass benachbarte unverspriesste Wand-
-
-teile keine Personen gefährden.
-4 Der unterste Teil der Grabenwände kann je nach Material bis 80 cm hoch un-
-
-verspriesst bleiben.
-5 Die Spriesselemente dürfen in standfestem Material Zwischenräume von höchstens
-
-20 cm aufweisen.
-6 Hohlräume hinter Spriesswänden sind sofort satt auszufüllen.
-7 Die Spriessungen müssen mindestens 15 cm über den Grabenrand vorstehen.
-8 Beim Ein- und Ausbau der Spriessungen sowie beim Wiedereinfüllen der Gräben
-
-darf sich niemand im ungesicherten Bereich aufhalten.
-19
-
-832.311.141
-
-Verhütung von Betriebsunfällen und Berufskrankheiten
-
-9 Gräben, die unterhalb von Böschungen senkrecht ausgehoben werden, sind auf der
-
-gesamten vertikalen Aushubtiefe zu verspriessen; ausgenommen sind Gräben in Fels
-nach Artikel 56 Absatz 2.
-Art. 58
-
-Bodenverfestigungen
-
-1 Bodenverfestigungen wie Injektionen, Vermörtelungen oder künstliche Vereisung
-
-müssen auf Grund eines Standsicherheitsnachweises ausgeführt werden.
-2 Die notwendigen Prüfungen und Messungen sind nach den Anweisungen einer
-
-Fachperson durchzuführen und durch diese zu überprüfen.
-Art. 59
-
-Untergrabungen
-
-1 Überhänge an den Böschungen oder Grabenwänden sind unverzüglich zu besei-
-
-tigen.
-2 Freigelegte Gegenstände wie Bauwerksteile, Werkleitungen, Randsteine, Belags-
-
-teile, Findlinge, lose Steine, Bäume und Sträucher sind zu sichern.
-
-6. Kapitel: Rückbau- oder Abbrucharbeiten
-Art. 60
-
-Allgemeines12
-
-1 Bevor mit den Arbeiten begonnen werden darf, müssen die Sicherheits- und Ge-
-
-sundheitsrisiken abgeklärt werden.
-2 Die erforderlichen Massnahmen müssen getroffen werden, um zu verhindern, dass:
-
-a.
-
-Arbeitnehmerinnen und Arbeitnehmer abstürzen;
-
-b.
-
-Bauteile unbeabsichtigt einstürzen;
-
-c.
-
-Arbeitnehmerinnen und Arbeitnehmer in gesundheitsgefährdender Weise
-mit Stoffen wie Staub, Asbest, polychlorierten Biphenylen (PCB), Gasen
-oder Chemikalien sowie mit Strahlen in Kontakt kommen;
-
-d.
-
-Arbeitnehmerinnen und Arbeitnehmer durch herumfliegendes, herunter- und
-einstürzendes Material getroffen werden;
-
-e.
-
-Arbeitnehmerinnen und Arbeitnehmer durch die Instabilität von Nachbarbauwerken, durch bestehende Anlagen, durch beschädigte Werkleitungen
-oder durch den plötzlichen Bruch von Zugseilen gefährdet werden.
-
-f.
-
-Arbeitnehmerinnen und Arbeitnehmer durch Brände oder Explosionen gefährdet werden.
-
-3 Das
-
-Betreten von Gefahrenzonen ist durch Schutzwände, Absperrungen oder
-Warnposten zu verhindern. Es ist namentlich der Gefahr eines Seilbruches und von
-Materialwurf Rechnung zu tragen.
-
-12
-
-20
-
-Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
-
-Bauarbeitenverordnung
-
-832.311.141
-
-4 Die Arbeiten dürfen nur unter ständiger fachkundiger Aufsicht durchgeführt wer-
-
-den.
-Art. 60a13
-
-Meldepflicht von Sanierungsarbeiten an asbesthaltigen
-Baumaterialien
-
-1 Die Arbeitgeber sind verpflichtet, die folgenden Arbeiten vor deren Ausführung
-
-der Schweizerischen Unfallversicherungsanstalt (SUVA) zu melden:
-a.
-
-vollständige oder teilweise Entfernung von:
-1. asbesthaltigen Spritzbelägen;
-2. asbesthaltigen Boden- und Wandbelägen ab einer Fläche von 5 m2;
-3. asbesthaltigen Leichtbauplatten ab einer Fläche von 2 m2.
-
-b.
-
-Abbruch- und Ausbrucharbeiten an Gebäuden und Gebäudeteilen mit:
-1. asbesthaltigen Spritzbelägen;
-2. asbesthaltigen Boden- und Wandbelägen ab einer Fläche von 5 m2;
-3. asbesthaltigen Leichtbauplatten ab einer Fläche von 2 m2.
-
-2 Die SUVA bestimmt Frist und Form der Meldungen nach Konsultation der interes-
-
-sierten Organisationen.
-Art. 60b14
-
-Anerkannte Asbestsanierungsunternehmen
-
-1 Arbeiten,
-
-bei denen erhebliche Mengen gesundheitsgefährdender Asbestfasern
-freigesetzt werden können, dürfen nur von anerkannten Asbestsanierungsunternehmen ausgeführt werden.
-
-2 Die SUVA anerkennt Asbestsanierungsunternehmen, wenn diese:
-
-a.
-
-Spezialistinnen und Spezialisten für Asbestsanierungen nach Artikel 60c beschäftigen und sicherstellen, dass während der Asbestsanierung eine solche
-Spezialistin oder ein solcher Spezialist anwesend ist und die Arbeiten überwacht;
-
-b.
-
-Arbeitnehmerinnen und Arbeitnehmer beschäftigen, die für diese Arbeiten
-nach Artikel 8 Absatz 1 VUV15 ausgebildet und bei der SUVA gemäss dem
-4. Titel der VUV (arbeitsmedizinische Vorsorge) gemeldet sind;
-
-c.
-
-über die notwendigen Arbeitsmittel und einen Plan für deren Instandhaltung
-verfügen;
-
-d.
-
-für die Einhaltung des anwendbaren Rechts, namentlich dieser Verordnung,
-Gewähr bieten.
-
-3 Sind die Voraussetzungen für die Anerkennung nicht mehr erfüllt, so kann die
-
-SUVA die Anerkennung entziehen.
-
-13
-14
-15
-
-Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
-Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
-SR 832.30
-
-21
-
-832.311.141
-Art. 60c16
-
-Verhütung von Betriebsunfällen und Berufskrankheiten
-
-Eignung von Spezialistinnen und Spezialisten für Asbestsanierungen
+###### Art. 60c[^27] Eignung von Spezialistinnen und Spezialisten für Asbestsanierungen
 
 Spezialistinnen und Spezialisten für Asbestsanierungen müssen namentlich Kenntnisse in folgenden Bereichen nachweisen können:
-a.
 
-Grundkenntnisse in Arbeitssicherheit und Gesundheitsschutz;
+- a. Grundkenntnisse in Arbeitssicherheit und Gesundheitsschutz;
+- b. Methode der staubarmen Entfernung von schwach gebundenem Asbest;
+- c. sachgerechte Verwendung der persönlichen Schutzausrüstungen und der anderen Arbeitsmittel;
+- d. Erstellen eines Arbeitsplans;
+- e. Führen eines Baustellentagebuches;
+- f. Führen und Instruieren von Arbeitnehmerinnen und Arbeitnehmern auf Baustellen.
 
-b.
+# 7. Kapitel: Untertagarbeiten
 
-Methode der staubarmen Entfernung von schwach gebundenem Asbest;
+###### Art. 61 Meldepflicht
 
-c.
+<sup>1</sup> Die Arbeitgeber sind verpflichtet, alle Untertagarbeiten vor deren Ausführung der SUVA zu melden.[^28]
 
-sachgerechte Verwendung der persönlichen Schutzausrüstungen und der anderen Arbeitsmittel;
+<sup>2</sup> Von dieser Meldepflicht ausgenommen sind die Kontroll- und Unterhaltsarbeiten an und in bestehenden Tunnels.
 
-d.
+<sup>3</sup> Die SUVA bestimmt nach Anhören der interessierten Organisationen die Form der Meldung und die Meldefrist.
 
-Erstellen eines Arbeitsplans;
+###### Art. 62 Sicherheits- und Gesundheitsschutzkonzept
 
-e.
+Der Arbeitgeber hat dafür zu sorgen, dass vor Beginn von Untertagarbeiten ein schriftliches Sicherheits- und Gesundheitsschutzkonzept vorliegt. Dieses muss die Notfallorganisation und die Umsetzung der Artikel 63–73 regeln.
 
-Führen eines Baustellentagebuches;
-
-f.
-
-Führen und Instruieren von Arbeitnehmerinnen und Arbeitnehmern auf Baustellen.
-
-7. Kapitel: Untertagarbeiten
-Art. 61
-
-Meldepflicht
-
-1
-
-Die Arbeitgeber sind verpflichtet, alle Untertagarbeiten vor deren Ausführung der
-SUVA zu melden.17
-
-2 Von dieser Meldepflicht ausgenommen sind die Kontroll- und Unterhaltsarbeiten
-
-an und in bestehenden Tunnels.
-3 Die SUVA bestimmt nach Anhören der interessierten Organisationen die Form der
-
-Meldung und die Meldefrist.
-Art. 62
-
-Sicherheits- und Gesundheitsschutzkonzept
-
-Der Arbeitgeber hat dafür zu sorgen, dass vor Beginn von Untertagarbeiten ein
-schriftliches Sicherheits- und Gesundheitsschutzkonzept vorliegt. Dieses muss die
-Notfallorganisation und die Umsetzung der Artikel 63–73 regeln.
-Art. 63
-
-Netzunabhängige Stromversorgung
+###### Art. 63 Netzunabhängige Stromversorgung
 
 Eine netzunabhängige Stromversorgung muss sichergestellt werden für:
 
-16
-17
+- a. Schachtbefahranlagen;
+- b. Erdgaswarnanlagen;
+- c. Kommunikationseinrichtungen;
+- d. Kompressoren bei Arbeiten unter Überdruck;
+- e. Lüfter bei Erdgasgefährdung;
+- f. Beleuchtungen.
 
-22
+###### Art. 64 Klimatische Bedingungen
 
-a.
+Ist eine Gefährdung der Gesundheit der Arbeitnehmer durch klimatische Bedingungen wie besondere Wärme, Kälte und Luftfeuchtigkeit zu erwarten, sind geeignete Massnahmen zu treffen.
 
-Schachtbefahranlagen;
+###### Art. 65 Belüftung
 
-b.
+<sup>1</sup> Vor Beginn von Untertagarbeiten muss ein Lüftungskonzept erstellt werden.
 
-Erdgaswarnanlagen;
+<sup>2</sup> Der Zugang zu nicht belüfteten Räumen muss verhindert werden.
 
-c.
+<sup>3</sup> In durchgeschlagenen Bauwerken, die nicht belüftet werden, muss die Luftqualität dauernd messtechnisch überwacht werden.
 
-Kommunikationseinrichtungen;
+<sup>4</sup> Zum Schutz vor gesundheitsgefährdenden Stoffen sind besondere Massnahmen zu treffen.
 
-d.
+<sup>5</sup> Der Arbeitgeber muss abklären lassen, ob in den Gesteinsschichten möglicherweise Erdgas vorhanden ist. Er hat nötigenfalls die entsprechenden Massnahmen anzuordnen.
 
-Kompressoren bei Arbeiten unter Überdruck;
+###### Art. 66 Explosions- und Brandschutz
 
-e.
+<sup>1</sup> Benzin- und Flüssiggasmotoren dürfen untertags nicht eingesetzt werden.
 
-Lüfter bei Erdgasgefährdung;
+<sup>2</sup> Es müssen geeignete Massnahmen getroffen werden, um Brandfälle zu verhindern und in Brandfällen allfällige Folgen für die Gesundheit der Arbeitnehmer zu vermeiden.
 
-f.
+###### Art. 67 Beleuchtung
 
-Beleuchtungen.
-Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
-Fassung gemäss Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
+<sup>1</sup> Alle Arbeitsplätze, Verkehrswege und Räume müssen hinreichend beleuchtet sein.
 
-Bauarbeitenverordnung
+<sup>2</sup> Wenn keine Notbeleuchtung installiert ist, muss jede Person eine Lampe mitführen.
 
-Art. 64
-
-832.311.141
-
-Klimatische Bedingungen
-
-Ist eine Gefährdung der Gesundheit der Arbeitnehmer durch klimatische Bedingungen wie besondere Wärme, Kälte und Luftfeuchtigkeit zu erwarten, sind geeignete
-Massnahmen zu treffen.
-Art. 65
-
-Belüftung
-
-1 Vor Beginn von Untertagarbeiten muss ein Lüftungskonzept erstellt werden.
-2 Der Zugang zu nicht belüfteten Räumen muss verhindert werden.
-3 In durchgeschlagenen Bauwerken, die nicht belüftet werden, muss die Luftqualität
-
-dauernd messtechnisch überwacht werden.
-4 Zum Schutz vor gesundheitsgefährdenden Stoffen sind besondere Massnahmen zu
-
-treffen.
-5 Der Arbeitgeber muss abklären lassen, ob in den Gesteinsschichten möglicher-
-
-weise Erdgas vorhanden ist. Er hat nötigenfalls die entsprechenden Massnahmen
-anzuordnen.
-Art. 66
-
-Explosions- und Brandschutz
-
-1 Benzin- und Flüssiggasmotoren dürfen untertags nicht eingesetzt werden.
-2 Es müssen geeignete Massnahmen getroffen werden, um Brandfälle zu verhindern
-
-und in Brandfällen allfällige Folgen für die Gesundheit der Arbeitnehmer zu vermeiden.
-Art. 67
-
-Beleuchtung
-
-1 Alle Arbeitsplätze, Verkehrswege und Räume müssen hinreichend beleuchtet sein.
-2 Wenn keine Notbeleuchtung installiert ist, muss jede Person eine Lampe mitfüh-
-
-ren.
-Art. 68
-
-Arbeiten in Bahntunnels
+###### Art. 68 Arbeiten in Bahntunnels
 
 Für die Dauer der Arbeiten in Bahntunnels ist durch geeignete Massnahmen sicherzustellen, dass niemand durch vorbeifahrende Züge gefährdet wird.
-Art. 69
 
-Transport
+###### Art. 69 Transport
 
-1 Transportpisten, Gleis- und Bandanlagen sind so anzulegen und zu unterhalten,
+<sup>1</sup> Transportpisten, Gleis- und Bandanlagen sind so anzulegen und zu unterhalten, dass niemand gefährdet wird, namentlich nicht durch den Betrieb, das Fördergut oder durch die Installationen.
 
-dass niemand gefährdet wird, namentlich nicht durch den Betrieb, das Fördergut
-oder durch die Installationen.
-2 Fahrzeuge wie Transportfahrzeuge und Baumaschinen müssen so ausgerüstet und
+<sup>2</sup> Fahrzeuge wie Transportfahrzeuge und Baumaschinen müssen so ausgerüstet und beladen sein, dass die Person, die das Fahrzeug führt, jederzeit den Gefahrenbereich ihres Fahrzeuges in Fahrtrichtung einsehen und überwachen kann.
 
-beladen sein, dass die Person, die das Fahrzeug führt, jederzeit den Gefahrenbereich
-ihres Fahrzeuges in Fahrtrichtung einsehen und überwachen kann.
+<sup>3</sup> Technische Installationen wie Lüftung, Frischluftzufuhr und Lager von Gefahrstoffen, die bei Beschädigung zur Gefährdung von Personen führen können, sind zu schützen.
 
-23
+###### Art. 70 Fusswege
 
-832.311.141
+<sup>1</sup> Fusswege entlang von Fahrpisten und Gleisanlagen sind mit technischen Massnahmen von diesen zu trennen.
 
-Verhütung von Betriebsunfällen und Berufskrankheiten
+<sup>2</sup> Bei Kontroll- und Unterhaltsarbeiten an und in bestehenden Tunnels müssen keine entsprechenden technischen Massnahmen getroffen werden.
 
-3 Technische Installationen wie Lüftung, Frischluftzufuhr und Lager von Gefahrstof-
+###### Art. 71 Ausbruch und Hohlraumsicherung
 
-fen, die bei Beschädigung zur Gefährdung von Personen führen können, sind zu
-schützen.
-Art. 70
+<sup>1</sup> Wo die Gefährdung durch nieder- oder einbrechendes Gestein sowie Wassereinbruch besteht, sind vor Beginn der Ausbrucharbeiten Vorerkundungen durchzuführen.
 
-Fusswege
+<sup>2</sup> Die Arbeitsplätze sind so anzuordnen und zu sichern, dass niemand durch einbrechendes Gestein sowie Wassereinbruch gefährdet wird.
 
-1 Fusswege entlang von Fahrpisten und Gleisanlagen sind mit technischen Mass-
+<sup>3</sup> Wo die Baugrundverhältnisse es erfordern, sind geeignete Massnahmen zur Hohlraumsicherung zu treffen.
 
-nahmen von diesen zu trennen.
-2 Bei Kontroll- und Unterhaltsarbeiten an und in bestehenden Tunnels müssen keine
+###### Art. 72 Sprengvortrieb
 
-entsprechenden technischen Massnahmen getroffen werden.
-Art. 71
+<sup>1</sup> Die Arbeitnehmer dürfen durch die Sprengschwaden nicht gefährdet werden.
 
-Ausbruch und Hohlraumsicherung
+<sup>2</sup> Die Arbeit an der Sprengstelle darf frühestens 15 Minuten nach der Sprengung wieder aufgenommen werden.
 
-1 Wo die Gefährdung durch nieder- oder einbrechendes Gestein sowie Wasserein-
+<sup>3</sup> Nach jedem Abschlag sind Materialablösungen und gelockerte Gesteinspartien von der ausgebrochenen Strecke zu entfernen.
 
-bruch besteht, sind vor Beginn der Ausbrucharbeiten Vorerkundungen durchzuführen.
-2 Die Arbeitsplätze sind so anzuordnen und zu sichern, dass niemand durch einbre-
+###### Art. 73 Warnkleider
 
-chendes Gestein sowie Wassereinbruch gefährdet wird.
-3 Wo die Baugrundverhältnisse es erfordern, sind geeignete Massnahmen zur Hohl-
+Die Arbeitnehmer müssen Warnkleider in grellen Farben tragen, die den ganzen Körper bedecken und mit lichtreflektierenden Flächen versehen sind.
 
-raumsicherung zu treffen.
-Art. 72
+# 8. Kapitel: Abbau von Gestein, Kies und Sand
 
-Sprengvortrieb
+###### Art. 74 Meldepflicht für den Abbau von Gestein
 
-1 Die Arbeitnehmer dürfen durch die Sprengschwaden nicht gefährdet werden.
-2 Die Arbeit an der Sprengstelle darf frühestens 15 Minuten nach der Sprengung
+<sup>1</sup> Die Arbeitgeber sind verpflichtet, den Abbau im Freien von Gestein von über 5000 m<sup>3</sup> pro Abbaustelle vor der Ausführung der SUVA zu melden.
 
-wieder aufgenommen werden.
-3 Nach jedem Abschlag sind Materialablösungen und gelockerte Gesteinspartien von
+<sup>2</sup> Die SUVA bestimmt nach Anhören der interessierten Organisationen die Form der Meldung und die Meldefrist.
 
-der ausgebrochenen Strecke zu entfernen.
-Art. 73
+###### Art. 75 Abbauplan
 
-Warnkleider
+<sup>1</sup> Der Abbau von Gestein, Kies und Sand hat nach einem vor Beginn der Arbeiten erstellten Plan zu erfolgen. Dieser muss den Lagerungs- und Schichtverhältnissen sowie der Standfestigkeit des abzubauenden Materials Rechnung tragen.
 
-Die Arbeitnehmer müssen Warnkleider in grellen Farben tragen, die den ganzen
-Körper bedecken und mit lichtreflektierenden Flächen versehen sind.
+<sup>2</sup> Die maximalen Böschungsneigungen sind im Abbauplan festzulegen
 
-8. Kapitel: Abbau von Gestein, Kies und Sand
-Art. 74
+###### Art. 76 Böschungsneigung
 
-Meldepflicht für den Abbau von Gestein
+<sup>1</sup> Die Böschungsneigung von Abraumdecken darf nicht steiler als 1:1 sein.[^29]
 
-1 Die Arbeitgeber sind verpflichtet, den Abbau im Freien von Gestein von über
+<sup>2</sup> Die Distanz zwischen dem Fusspunkt des Abraumes und der Böschungskante muss mindestens 1 m betragen.
 
-5000 m3 pro Abbaustelle vor der Ausführung der SUVA zu melden.
-2 Die SUVA bestimmt nach Anhören der interessierten Organisationen die Form der
+<sup>3</sup> Abbauwände dürfen zu keinem Zeitpunkt unterhöhlt werden.
 
-Meldung und die Meldefrist.
+###### Art. 77 Abbau von Gestein durch Sprengung
 
-24
+<sup>1</sup> Bei Abbau von Gestein durch Sprengung sind die Abbauwände in Stufen von maximal 40 m Höhe zu unterteilen.
 
-Bauarbeitenverordnung
+<sup>2</sup> Nach jedem Abschlag sind Materialablösungen und gelockerte Gesteinspartien von der Wand zu entfernen.
 
-Art. 75
+###### Art. 78 Abbau von Kies und Sand
 
-832.311.141
+<sup>1</sup> Der maschinelle Abbau von Kies und Sand von oben hat in Stufen zu erfolgen.
 
-Abbauplan
+<sup>2</sup> Der Abbau von unten darf nur in locker gelagertem Material erfolgen. Dabei darf das anstehende standfeste Material von unten her nur abgetragen werden, wenn die Wand nicht höher ist als der höchste mit diesem Abbaugerät erreichbare Punkt plus dessen Raddurchmesser.
 
-1 Der Abbau von Gestein, Kies und Sand hat nach einem vor Beginn der Arbeiten
+<sup>3</sup> Beim Abbau mit Wasserstrahl ist die Wandhöhe frei wählbar, wobei der Standort für die Bedienung des Gerätes ausserhalb des Gefahrenbereiches liegen muss.
 
-erstellten Plan zu erfolgen. Dieser muss den Lagerungs- und Schichtverhältnissen
-sowie der Standfestigkeit des abzubauenden Materials Rechnung tragen.
-2 Die maximalen Böschungsneigungen sind im Abbauplan festzulegen
-
-Art. 76
-
-Böschungsneigung
-
-1 Die Böschungsneigung von Abraumdecken muss mindestens 1 : 1 betragen.
-2 Die Distanz zwischen dem Fusspunkt des Abraumes und der Böschungskante muss
-
-mindestens 1 m betragen.
-3 Abbauwände dürfen zu keinem Zeitpunkt unterhöhlt werden.
-
-Art. 77
-
-Abbau von Gestein durch Sprengung
-
-1 Bei Abbau von Gestein durch Sprengung sind die Abbauwände in Stufen von
-
-maximal 40 m Höhe zu unterteilen.
-2 Nach jedem Abschlag sind Materialablösungen und gelockerte Gesteinspartien von
-
-der Wand zu entfernen.
-Art. 78
-
-Abbau von Kies und Sand
-
-1 Der maschinelle Abbau von Kies und Sand von oben hat in Stufen zu erfolgen.
-2 Der Abbau von unten darf nur in locker gelagertem Material erfolgen. Dabei darf
-
-das anstehende standfeste Material von unten her nur abgetragen werden, wenn die
-Wand nicht höher ist als der höchste mit diesem Abbaugerät erreichbare Punkt plus
-dessen Raddurchmesser.
-3 Beim Abbau mit Wasserstrahl ist die Wandhöhe frei wählbar, wobei der Standort
-
-für die Bedienung des Gerätes ausserhalb des Gefahrenbereiches liegen muss.
-Art. 79
-
-Absturzsicherung
+###### Art. 79 Absturzsicherung
 
 Arbeitnehmerinnen und Arbeitnehmer, die Arbeiten in steilen Abbauwänden ausführen, müssen gegen Absturz gesichert sein.
-Art. 80
 
-Schutz vor niedergehenden Steinen und Materialien
+###### Art. 80 Schutz vor niedergehenden Steinen und Materialien
 
-1 Durch
+<sup>1</sup> Durch geeignete Massnahmen ist zu verhindern, dass Arbeitnehmerinnen und Arbeitnehmer am Einsatzort durch niedergehende Steine und Materialien gefährdet werden.
 
-geeignete Massnahmen ist zu verhindern, dass Arbeitnehmerinnen und
-Arbeitnehmer am Einsatzort durch niedergehende Steine und Materialien gefährdet
-werden.
+<sup>2</sup> Drohen Materialmassen oder Gesteinspakete abzustürzen und kann die Gefahr nicht sofort beseitigt werden, so ist der Fallbereich unverzüglich abzusperren.
 
-2 Drohen Materialmassen oder Gesteinspakete abzustürzen und kann die Gefahr
+<sup>3</sup> Die Fahrerkabinen oder die Bedienungsstände von Maschinen und Geräten sind mit einer Schutzvorrichtung auszurüsten, damit die Arbeitnehmerinnen und Arbeitnehmer, welche die Maschinen und Geräte bedienen, vor niedergehenden Steinen und Materialien geschützt sind.
 
-nicht sofort beseitigt werden, so ist der Fallbereich unverzüglich abzusperren.
-3 Die Fahrerkabinen oder die Bedienungsstände von Maschinen und Geräten sind
+<sup>4</sup> Durchgänge und Verkehrswege, die durch Steinschlag gefährdet sind, sind mit geeigneten Massnahmen zu sichern.
 
-mit einer Schutzvorrichtung auszurüsten, damit die Arbeitnehmerinnen und Arbeit-
+###### Art. 81 Wiederaufnahme der Arbeiten
 
-25
+Vor Wiederaufnahme der Arbeiten nach Arbeitsunterbrüchen sind namentlich durch Witterungseinflüsse entstandene überhängende Partien abzubauen und loses Material aus der Böschung zu entfernen.
 
-832.311.141
+# 8a. Kapitel:[^30] Wärmetechnische Anlagen und Hochkamine
 
-Verhütung von Betriebsunfällen und Berufskrankheiten
+###### Art. 81a Begriffe
 
-nehmer, welche die Maschinen und Geräte bedienen, vor niedergehenden Steinen
-und Materialien geschützt sind.
-4 Durchgänge und Verkehrswege, die durch Steinschlag gefährdet sind, sind mit
+In diesem Kapitel bedeuten:
 
-geeigneten Massnahmen zu sichern.
-Art. 81
+- a. *wärmetechnische Anlagen:* Feuerungsanlagen und stationäre Verbren-nungsmotoren für feste, flüssige oder gasförmige Brennstoffe, einschliesslich Wärmeerzeugungs-, Wärmetransport- und Wärmeverteileinrichtungen, Steuer- und Sicherheitseinrichtungen sowie Verbindungsrohre und Anlagen zur Ableitung der Abgase;
+- b. *Hochkamine:* freistehende, von innen oder aussen begehbare Anlagen zur Ableitung der Abgase, die nur von oben nach unten gereinigt werden können.
 
-Wiederaufnahme der Arbeiten
+###### Art. 81b Persönliche Anforderungen
 
-Vor Wiederaufnahme der Arbeiten nach Arbeitsunterbrüchen sind namentlich durch
-Witterungseinflüsse entstandene überhängende Partien abzubauen und loses Material aus der Böschung zu entfernen.
+Für Arbeiten an wärmetechnischen Anlagen und Hochkaminen dürfen nur Arbeitnehmerinnen und Arbeitnehmer eingesetzt werden, die:
 
-9. Kapitel: Arbeiten am hängenden Seil
-Art. 82
-1 Für Arbeiten am hängenden Seil dürfen nur Arbeitnehmerinnen und Arbeitnehmer
+- a. aufgrund ihrer körperlichen und geistigen Verfassung in der Lage sind, die ihnen übertragenen Aufgaben zuverlässig und sicher auszuführen;
+- b. sich am Arbeitsplatz verständigen können;
+- c. über eine entsprechende Ausbildung für Arbeiten an wärmetechnischen Anlagen und Hochkaminen verfügen.
 
-eingesetzt werden, die über eine entsprechende Ausbildung verfügen.
-2 Es müssen mindestens zwei Arbeitnehmerinnen und Arbeitnehmer so eingesetzt
+###### Art. 81c Steuer- und Schalteinrichtungen
 
-werden, dass sie sich gegenseitig überwachen können.
-3 Das Seilsystem muss über mindestens zwei getrennt voneinander befestigte Seile
+<sup>1</sup> Jede wärmetechnische Anlage und wenn nötig auch ihre Funktionseinheiten müssen mit Einrichtungen ausgerüstet sein, mit denen sie von jeder Energiequelle abgetrennt oder abgeschaltet werden können. Die Einrichtungen müssen sich gegen Wiedereinschalten sichern lassen, wenn sich aus dem Wiedereinschalten eine Gefahr für Arbeitnehmerinnen und Arbeitnehmer ergibt.
 
-verfügen, wobei eines als Zugangs-, Absenk- oder Haltemittel (Arbeitsseil) und das
-andere als Sicherungsmittel (Sicherungsseil) dient.
-4 Die Verwendung eines einzigen Seiles kann zugelassen werden, wenn in Überein-
+<sup>2</sup>
 
-stimmung mit der Risikobewertung die Verwendung eines zweiten Seiles eine
-grössere Gefährdung der Arbeitnehmerinnen und Arbeitnehmer bei den Arbeiten
-bewirken würde. Es müssen andere geeignete Massnahmen zur Gewährleistung der
-Sicherheit und des Gesundheitsschutzes der Arbeitnehmerinnen und Arbeitnehmer
-getroffen werden.
+Bei Arbeiten an begehbaren wärmetechnischen Anlagen und an Hochkaminen, muss:
 
-10. Kapitel: Arbeiten in Rohrleitungen
-Art. 83
-1 Vor Beginn der Arbeiten in Rohrleitungen, bei denen Personen eingesetzt werden
+- a. die Sicherheitsabschalteinrichtung mit einem Vorhängeschloss in der Abschaltstellung abgeschlossen werden;
+- b. der Elektrostecker des Brenners, des Ventilators oder der Brennstoffzufuhr ausgezogen und die Steckdose mit einem Vorhängeschloss gesichert werden;
+- c. beim Einstieg in die wärmetechnische Anlage oder beim Besteigen des Hochkamins an der Sicherheitsabschalteinrichtung eine Hinweistafel angebracht sein.
 
-und Brand-, Explosions- sowie Vergiftungsgefahr nicht ausgeschlossen werden
-können, muss ein schriftliches Sicherheits- und Rettungskonzept erstellt werden.
-2 Die
+###### Art. 81d Arbeiten an begehbaren wärmetechnischen Anlagen und <br>an Hochkaminen
 
-Arbeitnehmerinnen und Arbeitnehmer, die für Arbeiten in Rohrleitungen
-eingesetzt werden, müssen dauernd von einer Person überwacht werden, die sich
-ausserhalb der Rohrleitungen aufhält.
+<sup>1</sup> Die Arbeiten an begehbaren wärmetechnischen Anlagen und an Hochkaminen müssen durch eine Person ausserhalb des Gefahrenbereichs überwacht werden.
 
-3 In
+<sup>2</sup> Die wärmetechnischen Anlagen und die Hochkamine dürfen erst betreten oder bestiegen werden, nachdem sie sich genügend abgekühlt haben und die angesammelten gesundheitsgefährdenden Gase entfernt worden sind. Dies ist durch eine Messung zu überprüfen.
 
-Rohrleitungen mit einem Lichtmass von weniger als 600 mm dürfen keine
-Arbeitnehmerinnen und Arbeitnehmer eingesetzt werden.
+<sup>3</sup> Können die gesundheitsgefährdenden Gase nicht entfernt werden, so sind beim Betreten oder Besteigen der begehbaren wärmetechnischen Anlagen und der Hochkamine von der Umgebungsatmosphäre unabhängige Atemschutzgeräte zu verwenden.
 
-26
+###### Art. 81e Zugänge zu Anlagen zur Ableitung der Abgase auf Dächern
 
-Bauarbeitenverordnung
+<sup>1</sup> Zugänge zu Anlagen zur Ableitung der Abgase auf Dächern dürfen begangen werden, wenn die zur Sicherung notwendigen festen Vorrichtungen wie Laufstege oder feste Leitern zwischen den Aussteigöffnungen im Dach und den betreffenden Anlagen vorhanden sind.
 
-832.311.141
+<sup>2</sup> Fehlen die zur Sicherung notwendigen festen Vorrichtungen, so sind Schutzmassnahmen wie die Verwendung von Fanggerüsten, Auffangnetzen oder Seilsicherungen zu treffen.
 
-4 Arbeiten in Rohrleitungen mit einem Lichtmass von weniger als 800 mm sind
+###### Art. 81f Besteigen von Hochkaminen
 
-grundsätzlich mit Arbeitsmitteln auszuführen, die von ausserhalb des Rohres bedient
-werden (Manipulatoren).
-5 In Rohrleitungen mit einem Lichtmass von 600 mm bis 800 mm, in denen der
+<sup>1</sup> Von aussen dürfen Hochkamine nur über ortsfeste Leitern bestiegen werden. Sind keine ortsfesten Leitern vorhanden, so sind Transportmittel, die für Personen zugelassen sind, zu benützen.
 
-Einsatz von Manipulatoren nicht möglich oder nicht angemessen ist, dürfen Arbeitnehmerinnen und Arbeitnehmer nur eingesetzt werden, wenn:
-a.
+<sup>2</sup> Von innen dürfen Hochkamine nur über bestehende Steigeisen oder ähnliche Aufstiegseinrichtungen, die sich in einwandfreiem Zustand befinden, bestiegen werden.
 
-die Rohrleitungen künstlich belüftet werden;
+###### Art. 81g Elektrische Anschlüsse über Dachständer
 
-b.
+<sup>1</sup> Elektrische Anschlüsse über Dachständer, die im Arbeitsbereich verlaufen, sind von der Stromzuführung abzutrennen oder gegen Berührung zu sichern.
 
-für den Einsatz über eine Strecke von mehr als 20 m seilgeführte Rollenwagen eingesetzt werden; und
+<sup>2</sup> Vor der Arbeitsaufnahme im Bereich von elektrischen Anschlüssen über Dachständer ist der Leitungseigentümer rechtzeitig zu benachrichtigen.
 
-c.
+# 9. Kapitel: Arbeiten am hängenden Seil
 
-die Flucht und Rettung der Arbeitnehmerinnen und Arbeitnehmer durch besondere Massnahmen wie Rettungsgurt mit montiertem Rettungsseil oder
-Kommunikationsmittel sichergestellt sind.
+###### Art. 82
 
-10a. Kapitel:18 Rechtsschutz
-Art. 83a
-Gegen Verfügungen der SUVA nach Artikel 60b kann Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege erhoben werden.
+<sup>1</sup> Für Arbeiten am hängenden Seil dürfen nur Arbeitnehmerinnen und Arbeitnehmer eingesetzt werden, die über eine entsprechende Ausbildung verfügen.
 
-11. Kapitel: Schlussbestimmungen
-Art. 84
+<sup>2</sup> Es müssen mindestens zwei Arbeitnehmerinnen und Arbeitnehmer so eingesetzt werden, dass sie sich gegenseitig überwachen können.
 
-Vollzug
+<sup>3</sup> Das Seilsystem muss über mindestens zwei getrennt voneinander befestigte Seile verfügen, wobei eines als Zugangs-, Absenk- oder Haltemittel (Arbeitsseil) und das andere als Sicherungsmittel (Sicherungsseil) dient.
 
-Der Vollzug dieser Verordnung richtet sich nach den Vollzugsbestimmungen des
-UVG und insbesondere der VUV19. Das danach zuständige Vollzugsorgan koordiniert seine Tätigkeiten mit den Vollzugsbehörden des ArG.
-Art. 85
+<sup>4</sup> Die Verwendung eines einzigen Seiles kann zugelassen werden, wenn in Übereinstimmung mit der Risikobewertung die Verwendung eines zweiten Seiles eine grössere Gefährdung der Arbeitnehmerinnen und Arbeitnehmer bei den Arbeiten bewirken würde. Es müssen andere geeignete Massnahmen zur Gewährleistung der Sicherheit und des Gesundheitsschutzes der Arbeitnehmerinnen und Arbeitnehmer getroffen werden.
 
-Aufhebung bisherigen Rechts
+# 10. Kapitel: Arbeiten in Rohrleitungen
+
+###### Art. 83
+
+<sup>1</sup> Vor Beginn der Arbeiten in Rohrleitungen, bei denen Personen eingesetzt werden und Brand-, Explosions- sowie Vergiftungsgefahr nicht ausgeschlossen werden können, muss ein schriftliches Sicherheits- und Rettungskonzept erstellt werden.
+
+<sup>2</sup> Die Arbeitnehmerinnen und Arbeitnehmer, die für Arbeiten in Rohrleitungen eingesetzt werden, müssen dauernd von einer Person überwacht werden, die sich ausserhalb der Rohrleitungen aufhält.
+
+- [tab] <sup>3</sup> In Rohrleitungen mit einem Lichtmass von weniger als 600 mm dürfen keine Arbeitnehmerinnen und Arbeitnehmer eingesetzt werden.
+- [tab] <sup>4</sup> Arbeiten in Rohrleitungen mit einem Lichtmass von weniger als 800 mm sind grundsätzlich mit Arbeitsmitteln auszuführen, die von ausserhalb des Rohres bedient werden (Manipulatoren).
+
+<sup>5</sup>
+
+In Rohrleitungen mit einem Lichtmass von 600 mm bis 800 mm, in denen der Einsatz von Manipulatoren nicht möglich oder nicht angemessen ist, dürfen Arbeitnehmerinnen und Arbeitnehmer nur eingesetzt werden, wenn:
+
+- a. die Rohrleitungen künstlich belüftet werden;
+- b. für den Einsatz über eine Strecke von mehr als 20 m seilgeführte Rollenwagen eingesetzt werden; und
+- c. die Flucht und Rettung der Arbeitnehmerinnen und Arbeitnehmer durch besondere Massnahmen wie Rettungsgurt mit montiertem Rettungsseil oder Kommunikationsmittel sichergestellt sind.
+
+# 10a. Kapitel:[^31] Rechtsschutz
+
+###### Art. 83a
+
+Gegen Verfügungen der SUVA nach Artikel 60*b* kann Beschwerde nach den allgemeinen Bestimmungen über die Bundesrechtspflege erhoben werden.
+
+# 11. Kapitel: Schlussbestimmungen
+
+###### Art. 84 Vollzug
+
+Der Vollzug dieser Verordnung richtet sich nach den Vollzugsbestimmungen des UVG und insbesondere der VUV[^32]. Das danach zuständige Vollzugsorgan koordiniert seine Tätigkeiten mit den Vollzugsbehörden des ArG.
+
+###### Art. 85 Aufhebung bisherigen Rechts
 
 Folgende Erlasse werden aufgehoben:
 
-18
-19
-20
-21
-22
+- a. Verordnung vom 29. März 2000[^33] über die Sicherheit und den Gesundheitsschutz der Arbeitnehmerinnen und Arbeitnehmer bei Bauarbeiten;
+- b. Verordnung vom 13. September 1963[^34] über die Unfallverhütung beim Graben- und Schachtbau sowie ähnliche Arbeiten;
+- c. Verordnung vom 15. Oktober 1985[^35] über die Meldepflicht bei Tunnel- und Stollenbau sowie bei Felsabtragungen im Freien;
+- d. Verordnung vom 27. Mai 1949[^36] über die Verhütung von Unfällen bei Hochbauarbeiten unter Verwendung von Hängegerüsten mit beweglicher Plattform für Verputz-, Malerarbeiten usw.;
+- e. Verfügung I des Eidgenössischen Volkswirtschaftsdepartmentes vom 8. September 1948[^37] über die technischen Massnahmen zur Verhütung und Bekämpfung der Quarzstaublunge;
+- f. Verordnung vom 6. Mai 1952[^38] über die Verhütung von Unfällen bei der Gewinnung und Aufbereitung von Gestein, Mineralien, Kies, Sand, Lehm, Torf und ähnlichen Materialien über Tag;
+- g. Verordnung vom 12. Mai 1971[^39] über die Unfallverhütungsmassnahmen bei landwirtschaftlichen Neu- und Umbauten.
 
-a.
-
-Verordnung vom 29. März 200020 über die Sicherheit und den Gesundheitsschutz der Arbeitnehmerinnen und Arbeitnehmer bei Bauarbeiten;
-
-b.
-
-Verordnung vom 13. September 196321 über die Unfallverhütung beim Graben- und Schachtbau sowie ähnliche Arbeiten;
-
-c.
-
-Verordnung vom 15. Oktober 198522 über die Meldepflicht bei Tunnel- und
-Stollenbau sowie bei Felsabtragungen im Freien;
-
-Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
-SR 832.30
-[AS 2000 1403]
-[AS 1963 791, 2000 166 Art. 23, 2002 3923]
-[AS 1985 1849]
-
-27
-
-832.311.141
-
-Verhütung von Betriebsunfällen und Berufskrankheiten
-
-d.
-
-Verordnung vom 27. Mai 194923 über die Verhütung von Unfällen bei
-Hochbauarbeiten unter Verwendung von Hängegerüsten mit beweglicher
-Plattform für Verputz-, Malerarbeiten usw.;
-
-e.
-
-Verfügung I des Eidgenössischen Volkswirtschaftsdepartmentes vom
-8. September 194824 über die technischen Massnahmen zur Verhütung und
-Bekämpfung der Quarzstaublunge;
-
-f.
-
-Verordnung vom 6. Mai 195225 über die Verhütung von Unfällen bei der
-Gewinnung und Aufbereitung von Gestein, Mineralien, Kies, Sand, Lehm,
-Torf und ähnlichen Materialien über Tag;
-
-g.
-
-Verordnung vom 12. Mai 197126 über die Unfallverhütungsmassnahmen bei
-landwirtschaftlichen Neu- und Umbauten.
-
-Art. 86
-
-Inkrafttreten
+###### Art. 86 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2006 in Kraft.
 
-23
-24
-25
-26
-
-28
-
-[AS 1949 498, 2002 3931]
-[AS 1948 979]
-[AS 1952 471, 2002 3927]
-[AS 1971 749]
+[^1]: SR 832.20
+[^2]: SR 822.11
+[^3]: SR 832.30
+[^4]: SR 822.113
+[^5]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Nov. 2011 (AS 2011 3537).
+[^6]: Aufgehoben durch Ziff. I der V vom 29. Juni 2011, mit Wirkung seit 1. Nov. 2011 (AS 2011 3537).
+[^7]: Fassung gemäss Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
+[^8]: Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
+[^9]: Fassung gemäss Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
+[^10]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Nov. 2011 (AS 2011 3537).
+[^11]: SR 832.30
+[^12]: SR 832.30
+[^13]: Eingefügt durch Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Nov. 2011 (AS 2011 3537).
+[^14]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Nov. 2011 (AS 2011 3537).
+[^15]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Nov. 2011 (AS 2011 3537).
+[^16]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Nov. 2011 (AS 2011 3537).
+[^17]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Nov. 2011 (AS 2011 3537).
+[^18]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Nov. 2011 (AS 2011 3537).
+[^19]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Nov. 2011 (AS 2011 3537).
+[^20]: SR 930.11
+[^21]: Fassung gemäss Anhang 4 Ziff. II 10 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583).
+[^22]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Nov. 2011 (AS 2011 3537).
+[^23]: Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
+[^24]: Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
+[^25]: Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
+[^26]: SR 832.30
+[^27]: Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
+[^28]: Fassung gemäss Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
+[^29]: Fassung gemäss Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Nov. 2011 (AS 2011 3537).
+[^30]: Eingefügt durch Ziff. I der V vom 29. Juni 2011, in Kraft seit 1. Nov. 2011 (AS 2011 3537).
+[^31]: Eingefügt durch Ziff. I der V vom 2. Juli 2008, in Kraft seit 1. Jan. 2009 (AS 2008 3685).
+[^32]: SR 832.30
+[^33]: [AS 2000 1403]
+[^34]: [AS 1963 791, 2000 166 Art. 23, 2002 3923]
+[^35]: [AS 1985 1849]
+[^36]: [AS 1949 498, 2002 3931]
+[^37]: [AS 1948 979]
+[^38]: [AS 1952 471, 2002 3927]
+[^39]: [AS 1971 749]
