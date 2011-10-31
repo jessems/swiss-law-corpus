@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/44"
 title: "Ordinanza del 6 dicembre 1999 sull'organizzazione del Dipartimento federale dell'ambiente, dei trasporti, dell'energia e delle comunicazioni (Org-DATEC)"
 short: "Org-DATEC"
 lang: "it"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20100801-it-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20111101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20111101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ e delle comunicazioni
 172.217.1
 
 (Org-DATEC)
-del 6 dicembre 1999 (Stato 1° agosto 2010)
+del 6 dicembre 1999 (Stato 1° novembre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 43 capoverso 2 della legge federale del 21 marzo 19971
@@ -388,7 +388,7 @@ Abrogato dal n. I dell’O del 26 ott. 2005, con effetto dal 1° gen. 2006 (RU 2
 Nuovo testo giusta il n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5441).
 Introdotta dal n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006 (RU 2005 5441).
-Nuovo testo giusta il n. 5 dell'all. all'O del 12 nov. 2008 sull’Ispettorato federale della
+Nuovo testo giusta il n. 5 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della
 sicurezza nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
 
 5
@@ -601,8 +601,7 @@ a.
 
 promuovere lo sviluppo sostenibile;
 
-Introdotta dal n. II 1 dell'all. 3 all'O del 18 nov. 2009 sulla compatibilità elettromagnetica,
-in vigore dal 1° gen. 2010 (RU 2009 6243).
+Introdotta dal n. II 1 dell’all. 3 all’O del 18 nov. 2009 sulla compatibilità elettromagnetica, in vigore dal 1° gen. 2010 (RU 2009 6243).
 Nuovo testo giusta il n. I dell’O del 26 ott. 2005, in vigore dal 1° gen. 2006
 (RU 2005 5441).
 Introdotto dal n. I dell’O del 18 ott. 2000 (RU 2000 2611).
@@ -679,89 +678,90 @@ Cancelleria federale e dipartimenti federali
 
 Capitolo 3: Unità amministrative dell’Amministrazione federale
 decentralizzata26
-... 27
+… 27
 Art. 1328
 
-Organi d’inchiesta indipendenti
+Servizio d’inchiesta svizzero sugli infortuni
 
-L’Ufficio d’inchiesta sugli infortuni aeronautici (art. 25 della LF del 21 dic. 194829
-sulla navigazione aerea) e l’Ufficio d’inchiesta sugli infortuni dei trasporti pubblici
-(art. 15 della LF del 20 dic. 195730 sulle ferrovie) sono aggregati amministrativamente alla Segreteria generale.
-Art. 13a31
-Art. 1432
+Il Servizio d’inchiesta svizzero sugli infortuni (O del 23 mar. 201129 sull’organizzazione del SISI) è aggregato amministrativamente alla Segreteria generale.
+Art. 13a30
+Art. 1431
 
 Autorità di regolazione postale
 
-L’autorità di regolazione postale (art. 40 dell’O del 26 nov. 200333 sulle poste) è
+L’autorità di regolazione postale (art. 40 dell’O del 26 nov. 200332 sulle poste) è
 aggregata amministrativamente alla Segreteria generale.
-Art. 14a34
+Art. 14a33
 
 Ispettorato federale della sicurezza nucleare
 
 L’Ispettorato federale della sicurezza nucleare è amministrativamente subordinato
 alla Segreteria generale.
-... 35
+… 34
+Art. 1535
+
+Autorità indipendente di ricorso in materia radiotelevisiva
+
+L’Autorità indipendente di ricorso in materia radiotelevisiva (art. 82–85 della LF del
+24 mar. 200636 sulla radiotelevisione) è aggregata amministrativamente alla Segreteria generale.
 
 26
 27
 28
 29
 30
-31
 
+31
 32
 33
 34
 35
+36
 
 10
 
-Nuovo testo giusta il n. 6 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+Nuovo testo giusta il n. 6 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
-Abrogato dal n. 6 dell'all. 3 dell'O del 30 giu. 2010, con effetto dal 1° ago. 2010
+Abrogato dal n. 6 dell’all. 3 dell’O del 30 giu. 2010, con effetto dal 1° ago. 2010
 (RU 2010 3175).
-Nuovo testo giusta il n. 6 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3175).
-RS 748.0
-RS 742.101
+Nuovo testo giusta il n. 2 dell’all. all’O del 23 mar. 2011 sull’organizzazione del SISI,
+in vigore dal 1° nov. 2011 (RU 2011 4589).
+RS 172.217.3
 Introdotto dall’art. 46 dell’O del 26 nov. 2003 sulle poste, in vigore dal 1° gen. 2004
-(RU 2003 4753). Abrogato dal n. 6 dell'all. 3 dell'O del 30 giu. 2010, con effetto dal
+(RU 2003 4753). Abrogato dal n. 6 dell’all. 3 dell’O del 30 giu. 2010, con effetto dal
 1° ago. 2010 (RU 2010 3175).
-Nuovo testo giusta il n. 6 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+Nuovo testo giusta il n. 6 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
 RS 783.01
-Introdotto dal n. 5 dell'all. all'O del 12 nov. 2008 sull’Ispettorato federale della sicurezza
+Introdotto dal n. 5 dell’all. all’O del 12 nov. 2008 sull’Ispettorato federale della sicurezza
 nucleare, in vigore dal 1° gen. 2009 (RU 2008 5747).
-Abrogato dal n. 6 dell'all. 3 dell'O del 30 giu. 2010, con effetto dal 1° ago. 2010
+Abrogato dal n. 6 dell’all. 3 dell’O del 30 giu. 2010, con effetto dal 1° ago. 2010
 (RU 2010 3175).
+Nuovo testo giusta il n. 6 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3175).
+RS 784.40
 
 Organizzazione del DATEC
 
-Art. 1536
+Art. 1637
 
 172.217.1
 
-Autorità indipendente di ricorso in materia radiotelevisiva
-
-L’Autorità indipendente di ricorso in materia radiotelevisiva (art. 82–85 della LF del
-24 mar. 200637 sulla radiotelevisione) è aggregata amministrativamente alla Segreteria generale.
-Art. 1638
-
 Commissione dell’energia elettrica
 
-La Commissione dell’energia elettrica (art. 21 della L del 23 mar. 200739
+La Commissione dell’energia elettrica (art. 21 della L del 23 mar. 200738
 sull’approvvigionamento elettrico) è aggregata amministrativamente all’UFE.
-Art. 1740
+Art. 1739
 
 Commissione delle comunicazioni
 
-La Commissione delle comunicazioni (art. 56 della L del 30 apr. 199741 sulle telecomunicazioni) è aggregata amministrativamente all’UFCOM.
-Art. 17a42
+La Commissione delle comunicazioni (art. 56 della L del 30 apr. 199740 sulle telecomunicazioni) è aggregata amministrativamente all’UFCOM.
+Art. 17a41
 
 Commissione di arbitrato in materia ferroviaria
 
 La Commissione di arbitrato in materia ferroviaria (art. 40a della LF del 20 dic.
-195743 sulle ferrovie) è aggregata amministrativamente all’UFT.
+195742 sulle ferrovie) è aggregata amministrativamente all’UFT.
 
 Capitolo 4: Disposizioni finali
 Art. 18
@@ -775,25 +775,20 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2000.
 
-36
 37
 38
 39
 40
 41
 42
-43
 
-Nuovo testo giusta il n. 6 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3175).
-RS 784.40
-Nuovo testo giusta il n. 6 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+Nuovo testo giusta il n. 6 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
 RS 734.7
-Nuovo testo giusta il n. 6 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+Nuovo testo giusta il n. 6 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
 RS 784.10
-Introdotto dal n. 6 dell'all. 3 dell'O del 30 giu. 2010, in vigore dal 1° ago. 2010
+Introdotto dal n. 6 dell’all. 3 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3175).
 RS 742.101
 
@@ -808,14 +803,14 @@ Allegato
 
 Diritto vigente: abrogazione e modifica
 1. L’ordinanza del Dipartimento federale dell’interno del
-12 giugno 199544 sul Servizio idrologico e geologico nazionale
+12 giugno 199543 sul Servizio idrologico e geologico nazionale
 è abrogata
-2. a 13. ...45
+2. a 13. …44
 
+43
 44
-45
 
 12
 
 [RU 1995 3186]
-Le modifiche possono essere consultate alla RU 2000 243.
+Le mod. possono essere consultate alla RU 2000 243.

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/44"
 title: "Organisationsverordnung vom 6. Dezember 1999 für das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (OV-UVEK)"
 short: "OV-UVEK"
 lang: "de"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20100801-de-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/44/20111101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-44-20111101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Verkehr, Energie und Kommunikation
 172.217.1
 
 (OV-UVEK)
-vom 6. Dezember 1999 (Stand am 1. August 2010)
+vom 6. Dezember 1999 (Stand am 1. November 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 43 Absatz 2 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 19971 (RVOG)
@@ -671,53 +671,50 @@ Bundeskanzlei und eidgenössische Departemente
 …26
 Art. 1327
 
-Unabhängige Untersuchungsorgane
+Schweizerische Unfalluntersuchungsstelle
 
-Das Büro für Flugunfalluntersuchungen (Art. 25 Luftfahrtgesetz vom 21. Dez. 194828)
-und die Unfalluntersuchungsstelle Bahnen und Schiffe (Art. 15 Eisenbahngesetz
-vom 20. Dez. 195729) sind dem Generalsekretariat administrativ zugewiesen.
-Art. 13a30
-Art. 1431
+Die Schweizerische Unfalluntersuchungsstelle (Organisationsverordnung SUST vom
+23. März 201128) ist dem Generalsekretariat administrativ zugewiesen.
+Art. 13a29
+Art. 1430
 
 Postregulationsbehörde
 
-Die Postregulationsbehörde (Art. 40 Postverordnung vom 26. Nov. 200332) ist dem
+Die Postregulationsbehörde (Art. 40 Postverordnung vom 26. Nov. 200331) ist dem
 Generalsekretariat administrativ zugewiesen.
-Art. 14a33
+Art. 14a32
 
 Eidgenössisches Nuklearsicherheitsinspektorat
 
 Das Eidgenössische Nuklearsicherheitsinspektorat ist administrativ dem Generalsekretariat zugewiesen.
 
-…34
-Art. 1535
+…33
+Art. 1534
 
 Unabhängige Beschwerdeinstanz für Radio und Fernsehen
 
-Die Unabhängige Beschwerdeinstanz für Radio und Fernsehen (Art. 82–85 Bundesgesetz vom 24. März 200636 über Radio und Fernsehen) ist dem Generalsekretariat
+Die Unabhängige Beschwerdeinstanz für Radio und Fernsehen (Art. 82–85 Bundesgesetz vom 24. März 200635 über Radio und Fernsehen) ist dem Generalsekretariat
 administrativ zugewiesen.
 
 26
 27
 28
 29
-30
 
+30
 31
 32
 33
 34
 35
-36
 
 10
 
 Aufgehoben durch Anhang 3 Ziff. 6 der V vom 30. Juni 2010, mit Wirkung seit
 1. Aug. 2010 (AS 2010 3175).
-Fassung gemäss Anhang 3 Ziff. 6 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
-(AS 2010 3175).
-SR 748.0
-SR 742.101
+Fassung gemäss Anhang Ziff. 2 der Organisationsverordnung SUST vom 23. März 2011,
+in Kraft seit 1. Nov. 2011 (AS 2011 4589).
+SR 172.217.3
 Eingefügt durch Art. 46 der Postverordnung vom 26. Nov. 2003 (AS 2003 4753). Aufgehoben durch Anhang 3 Ziff. 6 der V vom 30. Juni 2010, mit Wirkung seit 1. Aug. 2010
 (AS 2010 3175).
 Fassung gemäss Anhang 3 Ziff. 6 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
@@ -733,26 +730,26 @@ SR 784.40
 
 Organisationsverordnung für das UVEK
 
-Art. 1637
+Art. 1636
 
 172.217.1
 
 Elektrizitätskommission
 
-Die Elektrizitätskommission (Art. 21 Stromversorgungsgesetz vom 23. März 200738)
+Die Elektrizitätskommission (Art. 21 Stromversorgungsgesetz vom 23. März 200737)
 ist dem BFE administrativ zugewiesen.
-Art. 1739
+Art. 1738
 
 Kommunikationskommission
 
-Die Kommunikationskommission (Art. 56 Fernmeldegesetz vom 30. April 199740)
+Die Kommunikationskommission (Art. 56 Fernmeldegesetz vom 30. April 199739)
 ist dem BAKOM administrativ zugewiesen.
-Art. 17a41
+Art. 17a40
 
 Schiedskommission im Eisenbahnverkehr
 
 Die Schiedskommission im Eisenbahnverkehr (Art. 40a Eisenbahngesetz vom
-20. Dez. 195742) ist dem BAV administrativ zugewiesen.
+20. Dez. 195741) ist dem BAV administrativ zugewiesen.
 
 4. Kapitel: Schlussbestimmungen
 Art. 18
@@ -766,12 +763,12 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
+36
 37
 38
 39
 40
 41
-42
 
 Fassung gemäss Anhang 3 Ziff. 6 der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3175).
@@ -794,13 +791,13 @@ Anhang
 
 Aufhebung und Änderung bisherigen Rechts
 1. Die Verordnung des Eidgenössischen Departement des Innern vom
-12. Juni 199543 über die Landeshydrologie und -geologie wird
+12. Juni 199542 über die Landeshydrologie und -geologie wird
 aufgehoben.
 2.–13.
-…44
+…43
 
+42
 43
-44
 
 12
 
