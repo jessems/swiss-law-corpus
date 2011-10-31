@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1994/3037_3037_3037"
 title: "Ordonnance du 23 novembre 1994 relative aux enquêtes sur les accidents d'aviation et sur les incidents graves (OEAA)"
 short: "OEAA"
 lang: "fr"
-version: "2003-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3037_3037_3037/20031201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3037_3037_3037-20031201-fr-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/3037_3037_3037/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-3037_3037_3037-20111101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,11 @@ et sur les incidents graves
 748.126.3
 
 (OEAA)
-du 23 novembre 1994 (Etat le 18 novembre 2003)
+du 23 novembre 1994 (Etat le 1er novembre 2011)
 
 Le Conseil fédéral suisse,
-vu les art. 24 à 26c de la loi fédérale du 21 décembre 19481 sur l’aviation (LA),
+vu les art. 25, al. 1, 26, al. 6, et 26a, al. 1, de la loi fédérale du 21 décembre 1948
+sur l’aviation (LA)1,2
 arrête:
 
 Chapitre 1
@@ -56,14 +57,13 @@ limités à un moteur, à ses accessoires ou aux pales d’hélices; les dommage
 carénage, les déformations légères ainsi que les petites perforations du revêtement;
 les dommages aux extrémités des ailes et des pales de rotor, aux antennes, aux pneus
 ou aux freins.
-Incident grave: Evénement qui, lors de l’exploitation d’un aéronef, s’est produit
-dans des circonstances qui ont failli provoquer un accident.
-Blessure grave: Blessure dont est victime une personne lors d’un accident et qui
-présente les particularités suivantes:
 
 RO 1994 3037
 1
 RS 748.0
+2
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
 
 1
 
@@ -71,6 +71,10 @@ RS 748.0
 
 Aviation
 
+Incident grave: Evénement qui, lors de l’exploitation d’un aéronef, s’est produit
+dans des circonstances qui ont failli provoquer un accident.
+Blessure grave: Blessure dont est victime une personne lors d’un accident et qui
+présente les particularités suivantes:
 a.
 
 elle nécessite une hospitalisation de 48 heures au moins dans les sept jours à
@@ -106,8 +110,31 @@ avions de transport) ou comprenant plus de dix sièges pour les passagers et
 l’équipage.
 Etat d’immatriculation: Etat sur le registre matricule duquel l’aéronef est inscrit.
 Etat constructeur: Le ou les Etats ayant certifié la navigabilité du prototype.
-Etat exploitant: Etat dans lequel l’entreprise de transport aérien a son siège principal ou permanent.
+Etat exploitant: Etat dans lequel l’entreprise de transport aérien a son siège principal
+ou permanent.
+Art. 1a3
+
+Service compétent
+
+Les enquêtes sur les accidents d’aviation et sur les incidents graves relèvent de la
+compétence du Service d’enquête suisse sur les accidents (SESA) au sens de
+l’ordonnance du 23 mars 2011 sur l’organisation du Service d’enquête suisse sur les
+accidents4.
+
+3
+4
+
+2
+
+Introduit par le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+RS 819.21
+
+Accidents graves et incidents graves. Enquêtes
+
 Art. 2
+
+748.126.3
 
 Accidents survenus en Suisse
 
@@ -119,51 +146,31 @@ a.
 
 des avions militaires suisses, sauf si un avion civil est impliqué;
 
-b.2
-
-des engins ultralégers, des planeurs de pente, des parachutes, des cerfsvolants, des parachutes ascensionnels et des ballons captifs;
-
+b.5 des engins ultralégers, des planeurs de pente, des parachutes, des cerfsvolants, des parachutes ascensionnels et des ballons captifs;
 c.
 
 des avions militaires étrangers qui se trouvent en Suisse sur l’invitation du
 Département fédéral de la défense, de la protection de la population et des
-sports3.
+sports6.
 
-2 ...4
+2 ...7
 
-Art. 3
+Art. 38
 
 Incidents graves survenus en Suisse
 
-1 La présente ordonnance s’applique également aux incidents graves survenus en
+1 La présente ordonnance s’applique aux incidents graves survenus en Suisse.
+2 Le SESA fait paraître dans la Publication d’information aéronautique (AIP) suisse9
+une liste des incidents graves qui doivent faire l’objet d’une enquête en application
+des directives de l’Organisation de l’aviation civile internationale (OACI)10.
 
-Suisse quand ils sont liés à l’exploitation de grands avions ou à la navigation selon
-les règles de vol aux instruments.
-2
-3
-4
-
-2
-
-Nouvelle teneur selon le ch. I de l’O du 18 août 1999 (RO 1999 2495).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
-Abrogé par le ch. I de l’O du 18 août 1999 (RO 1999 2495).
-
-Accidents graves et incidents graves. Enquêtes
-
-748.126.3
-
-2 Le Bureau d’enquête sur les accidents d’aviation (le bureau) fait paraître dans la
-
-Publication d’information aéronautique (AIP) suisse5 une liste des incidents graves
-qui doivent faire l’objet d’une enquête en application des directives de l’Organisation de l’aviation civile internationale (OACI)6.
 Art. 4
 
 Accidents et incidents graves survenus à l’étranger
 
 1 Lorsqu’un aéronef immatriculé, exploité en permanence ou construit en Suisse est
 
-impliqué dans un accident ou un incident grave à l’étranger, le bureau peut charger
+impliqué dans un accident ou un incident grave à l’étranger, le SESA11 peut charger
 une personne accréditée de suivre l’enquête ouverte sur place. Une telle personne
 sera déléguée lorsque l’autorité étrangère en fait la demande.
 2 L’entreprise aéronautique touchée ou le fabricant peuvent déléguer des représen-
@@ -173,14 +180,41 @@ tants chargés de conseiller la personne accréditée.
 
 services suisses de la navigation aérienne font l’objet d’une enquête selon l’art. 3,
 dans la mesure où ils doivent être considérés comme des incidents graves.
-4 Le bureau peut déléguer des experts lorsque des citoyens suisses ont été tués hors
+
+5
+6
+7
+8
+9
+10
+11
+
+Nouvelle teneur selon le ch. I de l’O du 18 août 1999 (RO 1999 2495).
+Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
+Abrogé par le ch. I de l’O du 18 août 1999 (RO 1999 2495).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Pour tout abonnement, prière de s’adresser à skyguide, qui édite cette publication:
+www.skyguide.ch.
+Pour commander ces directives ou s’y abonner, prière de s’adresser à des librairies ou à
+l’OACI: www.icao.int.
+Nouvelle expression selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov.
+2011 (RO 2011 4579). Il a été tenu compte de cette mod. dans tout le présent texte.
+
+3
+
+748.126.3
+
+Aviation
+
+4 Le SESA peut déléguer des experts lorsque des citoyens suisses ont été tués hors
 
 de leur pays à la suite de l’accident d’un aéronef étranger.
 5 La participation à une enquête exécutée par une autorité étrangère, ainsi que les
 
 droits et obligations des personnes accréditées, de leurs conseillers ainsi que des
-experts sont régis par l’annexe 13 de la Convention relative à l’aviation civile internationale7 (OACI, annexe 13); réserve est faite des dérogations prévues à l’art. 38 de
-ladite convention.
+experts sont régis par l’annexe 13 de la Convention relative à l’aviation civile internationale12 (OACI, annexe 13); réserve est faite des dérogations prévues à l’art. 38
+de ladite convention.
 Art. 5
 
 Défaut d’enquête par l’autorité étrangère
@@ -194,68 +228,13 @@ serait victime à l’étranger un aéronef suisse ou un aéronef construit en S
 toire ne relevant d’aucun Etat ou lorsqu’aucune autorité étrangère ne s’occupe de
 l’enquête.
 
-5
-6
-7
-
-Pour tout abonnement, prière de s’adresser à l’office (ATS Central), qui édite cette
-publication.
-Pour commander ces directives ou s’y abonner, prière de s’adresser à des librairies ou à
-l’OACI.
-RS 0.748.0
-
-3
-
-748.126.3
-
-Aviation
-
-Chapitre 2
-
-Organisation
-
-Art. 6
-
-Bureau
-
-1 Le bureau occupe des enquêteurs à plein temps. Il peut, en sus, nommer de telles
-
-personnes en qualité d’auxiliaires.
-2 Il nomme un groupe de spécialistes qui le secondent lors d’enquêtes particulières.
-
-Art. 7
-
-Commission fédérale sur les accidents d’aviation
-
-1 La Commission fédérale sur les accidents d’aviation est formée de cinq membres.
-
-Son quorum est de trois membres.
-2 Sa période administrative et la durée du mandat de ses membres sont régis par l’or-
-
-donnance du 2 mars 19778 réglant les fonctions de commissions extra-parlementaires, d’autorités et de délégations de la Confédération.
-3 Aucun fonctionnaire du bureau ou de l’Office de l’aviation civile (office) ne peut
-
-en faire partie.
-Art. 8
-
-Indépendance et subordination
-
-1 Le bureau et la commission exercent leurs activités de façon indépendante.
-2 Le bureau est rattaché au Secrétariat général du Département fédéral de l’environ-
-
-nement, des transports, de l’énergie et de la communication9 (département); la commission est subordonnée au département sur le plan administratif.
-Art. 9
-
-Représentation d’un Etat étranger
-
-L’annexe 13 OACI10 régit la représentation d’un Etat étranger et de ses entreprises
-de construction aéronautique lors des enquêtes du bureau et lors de la procédure
-devant la commission; réserve est faite des dérogations prévues dans ce document.
+Chapitre 213 ...
+Art. 6 à 9
 
 Chapitre 3
 Section 1
 
-Enquêtes et procédure devant la commission
+Enquêtes14
 Premières mesures
 
 Art. 10
@@ -264,31 +243,35 @@ Obligation d’annoncer
 
 1 Les accidents et les incidents graves à l’intérieur du pays (art. 3 et 4) doivent être
 
-annoncés immédiatement au bureau par téléphone selon les directives de l’AIP.
+annoncés immédiatement au SESA par téléphone selon les directives de l’AIP.
+2 Cette obligation incombe au propriétaire et au détenteur de l’aéronef, à l’entreprise
 
-8
-9
-10
+et au personnel aéronautique en cause, aux services de la navigation aérienne et des
+aérodromes, aux postes de la police cantonale et communale ainsi qu’aux services de
+la douane et à l’Office fédéral de l’aviation civile (OFAC)15.
+
+12
+13
+14
+15
 
 4
 
-[RO 1977 549, 1983 842. RO 1995 5141 art. 21 let. a]. Voir actuellement l’O du
-3 juin 1996 sur les commissions (RS 172.31).
-Nouvelle dénomination selon l’ACF du 19 déc. 1997 (non publié).
 RS 0.748.0
+Abrogé par le ch. I de l’O du 23 mars 2011, avec effet au 1er nov. 2011 (RO 2011 4579).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Nouvelle expression selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le
+1er nov. 2011 (RO 2011 4579). Il a été tenu compte de cette mod. dans tout le présent
+texte.
 
 Accidents graves et incidents graves. Enquêtes
 
 748.126.3
 
-2 Cette obligation incombe au propriétaire et au détenteur de l’aéronef, à l’entreprise
-
-et au personnel aéronautique en cause, aux services de la navigation aérienne et des
-aérodromes, aux postes de la police cantonale et communale ainsi qu’aux services de
-la douane et à l’office.
 3 Les accidents et les incidents graves survenus à des aéronefs suisses à l’étranger
 
-(art. 5) seront annoncés le plus tôt possible au bureau. L’obligation de les annoncer
+(art. 5) seront annoncés le plus tôt possible au SESA. L’obligation de les annoncer
 aux autorités étrangères est régie par le droit applicable dans le pays intéressé.
 Art. 11
 
@@ -308,7 +291,7 @@ Mesures conservatoires
 
 1 La police et, le cas échéant, la direction de l’aérodrome notent les noms et adresses
 
-des témoins.
+des personnes susceptibles de fournir des renseignements pertinents.16
 2 Ils ordonnent au besoin les prises de sang prévues à l’art. 100ter LA.
 
 Section 2
@@ -319,13 +302,10 @@ Art. 13
 
 Ouverture
 
-1 Le bureau confie l’enquête à un enquêteur. Dans certains cas, il peut lui adjoindre
+1 Le SESA confie l’enquête à un enquêteur. Il peut lui adjoindre une ou plusieurs
 
-une ou plusieurs personnes.
-2 En général, le chef du bureau dirige l’enquête sur les accidents graves survenus à
-
-de grands avions; il convoque tout ou partie des spécialistes mentionnés à l’art. 6,
-al. 2.
+personnes.17
+2 ...18
 3 Les responsables de l’enquête et les organes de la police judiciaire coordonnent
 
 leurs activités respectives.
@@ -335,6 +315,16 @@ de l’enquête coordonnent avec les autorités militaires compétentes leurs ac
 respectives. Lorsqu’un grand avion civil subit un accident dans lequel est impliqué
 un avion militaire, les activités ordonnées par les responsables civils de l’enquête
 sont prioritaires.
+
+16
+17
+18
+
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Abrogé par le ch. I de l’O du 23 mars 2011, avec effet au 1er nov. 2011 (RO 2011 4579).
 
 5
 
@@ -352,22 +342,21 @@ la direction de l’aérodrome.
 2 Les organes de la police judiciaire de la Confédération et des cantons ont libre
 
 accès au lieu de l’accident.
-3 Les responsables de l’enquête autoriseront l’accès aux membres de la commission,
+3 Les responsables de l’enquête autorisent l’accès à l’OFAC, à la personne accrédi-
 
-à l’office, à la personne accréditée d’un Etat étranger et à ses conseillers, ainsi qu’à
-toute personne qui rend plausible l’existence d’un intérêt juridique à l’issue de l’enquête, mais à condition que le déroulement de celle-ci n’en soit pas entravé.
+tée d’un Etat étranger et à ses conseillers ainsi qu’à toute personne qui rend plausible
+l’existence d’un intérêt juridique à l’issue de l’enquête, mais à condition que le
+déroulement de celle-ci n’en soit pas entravé.19
 Art. 15
 
 Mesures d’enquête
 
-1 Les responsables de l’enquête prennent les mesures nécessaires pour atteindre
+1 Les responsables de l’enquête prennent les mesures nécessaires conformément à
 
-l’objectif visé par celle-ci. Elle est fonction des normes, recommandations et
-manuels de l’OACI. Les responsables peuvent notamment ordonner des perquisitions et des séquestres, ou convoquer et citer des témoins ainsi que des personnes
-entendues à titre de renseignements (art. 26b LA). Ils peuvent aussi renoncer à
-l’enquête lorsqu’elle risque d’entraîner des coûts disproportionnés par rapport aux
-résultats attendus.
-2 Ils peuvent, avec l’assentiment du bureau, confier des mandats d’expertise à des
+l’art. 26, al. 2, LA. L’enquête est régie par les normes, recommandations et manuels
+de l’OACI. Les responsables de l’enquête peuvent renoncer à prendre des mesures
+qui entraîneraient des coûts disproportionnés par rapport aux résultats attendus.20
+2 Ils peuvent, avec l’assentiment du SESA, confier des mandats d’expertise à des
 
 tiers. La lecture (read out) des enregistrements peut avoir lieu au moyen des équipements spécifiques d’une autorité étrangère préposée aux enquêtes sur les accidents
 d’aviation.
@@ -381,39 +370,42 @@ d’autres personnes victimes de l’accident.
 5 Lors de chaque enquête, l’Institut suisse de météorologie présente un rapport sur
 
 les conditions atmosphériques ainsi que la documentation météorologique voulue.
-6 A la demande des responsables de l’enquête, les services de la navigation aérienne
+6 A la demande du SESA, les services de la navigation aérienne établissent des
 
-établissent un extrait écrit des bandes sonores et une impression des images radar.
-Des copies de bandes peuvent aussi être exigées. Les originaux doivent être conservés et ne peuvent être effacés qu’avec l’assentiment du bureau.
-Art. 16
+versions écrites des enregistrements sur support électronique. Le SESA peut également exiger des copies des enregistrements. Les originaux des enregistrements
+doivent être conservés et ne peuvent être effacés qu’avec l’assentiment du SESA.21
 
-Demandes de mesures d’enquête
-
-1 Quiconque est directement touché par l’enquête, l’office, les autorités fédérales et
-
-cantonales compétentes, la personne accréditée de l’Etat étranger et toute personne
-qui rend plausible l’existence d’un intérêt juridique à l’issue de l’enquête peuvent
-demander au bureau que des mesures complémentaires soient prises. Celui-ci peut
-opposer un refus, notamment lorsque la mesure demandée
+19
+20
+21
 
 6
 
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+
 Accidents graves et incidents graves. Enquêtes
+
+Art. 1622
 
 748.126.3
 
-a.
+Traitement des requêtes formulées par des personnes et services
+concernés
 
-ne contribuerait probablement pas de manière essentielle à atteindre l’objectif de l’enquête;
+1 Le
 
-b.
+SESA tient compte des requêtes formulées par des personnes et services
+concernés proposant des mesures d’enquête spécifiques, et concrétise au besoin ces
+dernières.
 
-occasionnerait vraisemblablement des frais qui seraient disproportionnés par
-rapport au résultat attendu et qui ne seraient pas pris en charge par le requérant.
+2 Aucune prétention ne peut être émise concernant des mesures d’enquête spécifi-
 
-2 La décision du bureau peut être attaquée par voie de recours devant la commission,
-
-dans les dix jours à compter de sa notification.
+ques.
 Art. 17
 
 Epave
@@ -425,7 +417,7 @@ Art. 18
 
 Rapport de première information et rapport intermédiaire
 
-1 Dès que les circonstances essentielles de l’accident sont connues, le bureau établit
+1 Dès que les circonstances essentielles de l’accident sont connues, le SESA établit
 
 un bref rapport de première information. Ce document contient des données sur le
 déroulement de l’accident ainsi que sur le personnel aéronautique et l’aéronef en
@@ -433,41 +425,81 @@ cause; il mentionne également le nom de l’enquêteur.
 2 Lorsque l’enquête fait apparaître de nouveaux faits essentiels qui peuvent contri-
 
 buer à la prévention des accidents et qui exigent des mesures immédiates, ils doivent
-être portés à la connaissance de l’office au moyen d’un rapport intermédiaire contenant les recommandations requises.
+être portés à la connaissance du Département fédéral de l’environnement, des transports, de l’énergie et de la communication (DETEC) et de l’OFAC au moyen d’un
+rapport intermédiaire contenant les recommandations requises.23
 3 Le rapport de première information est envoyé au personnel aéronautique en cause,
 
-au détenteur, au propriétaire et à l’exploitant de l’aéronef, à l’office ainsi qu’au commandement de la police cantonale concernée.
-4 L’obligation incombant au bureau d’informer les autorités et organisations étrangè-
+au détenteur, au propriétaire et à l’exploitant de l’aéronef, au DETEC, à l’OFAC
+ainsi qu’au commandement de la police cantonale concernée.24
+4 L’obligation incombant au SESA d’informer les autorités et organisations étrangè-
 
-res est régie par l’annexe 13 OACI11 et par les directives de la Conférence européenne de l’aviation civile (CEAC).
-Art. 19
+res est régie par l’annexe 13 OACI25 et par les directives de la Conférence européenne de l’aviation civile (CEAC).
 
-Rapport d’enquête
+22
+23
+24
+25
 
-1 Les responsables de l’enquête récapitulent les résultats de celle-ci dans un rapport
-
-écrit qu’ils remettent au bureau avec le dossier complet.
-2 Le rapport d’enquête renseigne sur les personnes et les aéronefs en cause, sur les
-
-résultats des enquêtes et des expertises spéciales, sur le déroulement du vol, sur
-l’analyse des circonstances et sur la cause de l’accident; au besoin, il contient les
-recommandations en matière de sécurité qu’exigent les enseignements tirés directement de l’accident.12
-
-11
-12
-
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
 RS 0.748.0
-Nouvelle teneur selon le ch. I de l’O du 18 août 1999 (RO 1999 2495).
 
 7
 
 748.126.3
+Art. 1926
 
 Aviation
 
-3 Il est remis à quiconque est directement touché par l’enquête ou y participe directement, à l’office ainsi qu’aux autorités étrangères préposées aux enquêtes sur les
-accidents d’aviation, lorsqu’elles sont concernées.13
+Projet de rapport final
 
+1 Les responsables de l’enquête récapitulent les résultats de celle-ci dans un projet de
+
+rapport final qu’ils remettent au SESA avec le dossier complet. Le projet renseigne
+sur les personnes et les aéronefs en cause, sur les résultats des enquêtes et des expertises spéciales, sur le déroulement du vol, sur l’analyse des circonstances et sur la
+cause de l’accident. Au besoin, il contient les recommandations en matière de sécurité qu’exigent les enseignements tirés directement de l’accident.
+2 Le SESA transmet le projet pour avis:
+
+a.
+
+au DETEC;
+
+b.
+
+à l’OFAC;
+
+c.
+
+à l’équipage;
+
+d.
+
+au constructeur de l’aéronef;
+
+e.
+
+aux constructeurs des éléments mentionnés dans le projet;
+
+f.
+
+aux services de navigation aérienne mentionnés dans le projet;
+
+g.
+
+aux autorités étrangères préposées aux enquêtes sur les accidents d’aviation,
+lorsqu’elles sont concernées.
+
+3 Il fixe un délai de 60 jours pour la rédaction des avis.
+
+Art. 19a27
+
+Rapport final
+
+Le SESA rédige le rapport final sur la base du projet et compte tenu des avis mentionnés à l’art. 19, al. 2.
 Art. 20
 
 Délais
@@ -475,18 +507,36 @@ Délais
 1 Les enquêtes sur les accidents graves survenus à de grands avions doivent être clo-
 
 ses dans les 18 mois, les autres en l’espace d’une année.
-2 Si le délai ne peut pas être observé, les responsables de l’enquête en aviseront le
+2 Si le délai ne peut pas être observé, les responsables de l’enquête en avisent la
 
-chef du bureau en précisant les causes du retard. Ce supérieur pourra leur accorder
-une prolongation convenable du délai.
-Art. 2114
+direction du secrétariat du SESA en précisant les causes du retard. Celle-ci accorde
+une prolongation convenable du délai.28
+
+26
+27
+28
+
+8
+
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Introduit par le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+
+Accidents graves et incidents graves. Enquêtes
+
+Art. 2129
+
+748.126.3
 
 Enquête et rapport sommaires
 
 1 Les accidents et incidents graves dans lesquels sont impliqués des avions et des
 
-hélicoptères d’un poids inférieur à 5700 kg font uniquement l’objet d’une enquête
-sommaire, sauf
+hélicoptères dont la masse maximale admissible au décollage est inférieure à
+2250 kg font uniquement l’objet d’une enquête sommaire, sauf:30
 a.
 
 si une personne a été tuée ou grièvement blessée;
@@ -503,7 +553,7 @@ l’hélicoptère a subi des dégâts importants;
 
 d.
 
-si le bureau estime qu’une enquête complète serait particulièrement utile à la
+si le SESA estime qu’une enquête complète serait particulièrement utile à la
 prévention des accidents;
 
 e.
@@ -514,110 +564,53 @@ demande une enquête complète au sujet d’un accident survenu à un aéronef
 
 2 Les accidents dont sont victimes les motoplaneurs, les planeurs, les ballons libres
 et les aéronefs classés dans la catégorie spéciale «amateur» ne font l’objet que d’une
-enquête sommaire, sauf si une personne a été tuée ou grièvement blessée. Le bureau
+enquête sommaire, sauf si une personne a été tuée ou grièvement blessée. Le SESA
 peut ordonner une enquête complète lorsqu’il estime qu’elle serait particulièrement
 utile à la prévention des accidents.
-3 Le bureau établit uniquement un
+3 Le SESA établit uniquement un rapport sommaire qui renseigne sur le personnel
 
-rapport sommaire qui renseigne sur le personnel
 aéronautique concerné, le ou les aéronefs en cause et le déroulement de l’accident.
 Pour cela, il peut s’inspirer des déclarations faites par les personnes impliquées ou
-par la direction de l’aérodrome. Le document est remis à l’office, au commandement de la police cantonale et au personnel aéronautique concerné, au détenteur, au
-propriétaire et à l’exploitant de l’aéronef, ainsi qu’à l’autorité étrangère préposée aux
-enquêtes sur les accidents d’aviation.
+par la direction de l’aérodrome. Le document est remis au DETEC, à l’OFAC, au
+commandement de la police cantonale, au personnel aéronautique concerné, au
+détenteur, au propriétaire et à l’exploitant de l’aéronef ainsi qu’à l’autorité étrangère
+préposée aux enquêtes sur les accidents d’aviation.31
+4 ...32
 
-4 Ce rapport ne saurait faire l’objet d’un recours.
-
-13
-14
-
-8
-
-Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er déc. 2003
-(RO 2003 4039).
-Nouvelle teneur selon le ch. I de l’O du 18 août 1999 (RO 1999 2495).
-
-Accidents graves et incidents graves. Enquêtes
-
-Section 3
-
-Procédure devant la commission
-
-Art. 22
-
-Renvoi pour examen
-
-748.126.3
-
-1 L’office et les personnes qui justifient d’un intérêt pour les résultats de l’enquête
-
-peuvent, dans les trente jours à compter de la remise du rapport, demander que celuici soit soumis à la commission afin qu’elle détermine s’il est complet et concluant;
-lorsqu’un avion militaire suisse est impliqué, le commandement des troupes
-d’aviation et de défense contre avions peut aussi présenter une telle requête.
-2 La proposition de réexamen, dûment justifiée, doit être adressée à la commission.
-
-Le requérant doit notamment préciser les éléments du rapport qui, selon lui, s’écartent de faits essentiels ou aboutissent à des conclusions erronées. Aucun recours
-n’est possible contre les recommandations en matière de sécurité.15
-3 Le président de la commission peut de lui-même corriger les erreurs manifestes et
-
-les points de moindre importance.16
-Art. 23
-
-Ouverture de la procédure
-
-1 Pour chaque rapport remis à la commission, le président de celle-ci désigne un
-
-membre (rapporteur) chargé de diriger l’examen.
-2 La requête doit être soumise, dans un délai convenable, au bureau, à l’office et aux
-
-destinataires du rapport d’enquête.
-3 Le rapporteur transmet aux autres membres la requête et les avis exprimés; il pré-
-
-sente le dossier en séance devant la commission.
-4 En règle générale, cette séance doit avoir lieu dans les six mois à compter de la
-
-réception de la requête.
-5 La commission n’entre pas en matière sur les demandes présentées trop tard.
-
-Art. 2417
-
-Examen
-
-1 Au cours de la séance, la commission statue sur la proposition de révision et sur les
-
-avis qui l’accompagnent; elle examine également le rapport d’enquête et les documents à l’appui de celui-ci. La révision se limite aux points contestés dans la proposition et qui lui sont étroitement liés. La commission entend l’enquêteur ainsi que
-des membres du bureau et de l’office. Elle peut aussi entendre les personnes directement touchées par l’accident ainsi que des témoins. En outre, elle peut ordonner au
-bureau de procéder à un complément d’enquête.
-2 Soit la commission déclare que le rapport d’enquête tient lieu de rapport final, soit
-
-elle établit elle-même ce dernier.
-3 Ses séances ne sont pas publiques.
-
-15
-16
-17
+29
+30
+31
+32
 
 Nouvelle teneur selon le ch. I de l’O du 18 août 1999 (RO 1999 2495).
-Nouvelle teneur selon le ch. I de l’O du 18 août 1999 (RO 1999 2495).
-Nouvelle teneur selon le ch. I de l’O du 18 août 1999 (RO 1999 2495).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Abrogé par le ch. I de l’O du 23 mars 2011, avec effet au 1er nov. 2011 (RO 2011 4579).
 
 9
 
 748.126.3
 
+Section 333
+
 Aviation
+
+...
+
+Art. 22 à 24
 
 Section 4
 
-Dispositions communes
+Dispositions relatives à la procédure34
 
 Art. 25
 
 Récusation
 
-1 Les personnes dont la coopération à l’enquête ou aux travaux de la commission est
+1 Les personnes dont la coopération à l’enquête est prévue se récusent si elles:35
 
-prévue se récusent si elles
 a.
 
 ont un intérêt personnel dans l’affaire;
@@ -631,40 +624,61 @@ l’issue de l’enquête;
 
 c.
 
-font partie de la commission tout en ayant elles-mêmes, à titre d’auxiliaires,
-mené l’enquête sur le cas traité;
+...36
 
 d.
 
 sont impliquées dans l’affaire pour d’autres raisons.
 
-2 Le département tranche en cas de doute quant au bien-fondé de la récusation.
+2 Le DETEC tranche en cas de doute quant au bien-fondé de la récusation.37
 
-Art. 26
+Art. 2638
 
-Informateurs et témoins
+Renseignements
 
-1 Les personnes directement impliquées dans la survenance de l’accident ne peuvent
-
-être entendues qu’en qualité d’informateurs et non comme témoins; elles seront
+Les personnes susceptibles de fournir des renseignements pertinents doivent être
 averties de leur droit de refuser de déposer.
-2 Avant l’audition, les témoins doivent être informés de leur droit de refuser de
-
-témoigner et des suites pénales du faux témoignage.
 Art. 27
 
 Procès-verbal
 
-1 Les dépositions des informateurs et des témoins sont consignées sous forme de
+1 Les auditions des personnes susceptibles de fournir des renseignements pertinents
 
-résumé dans un procès-verbal. Les personnes entendues et celles qui ont procédé à
-l’audition signent ce document. Si une personne entendue refuse de signer, la raison
-en sera indiquée.
+sont consignées sous forme de résumé dans un procès-verbal. Les personnes auditionnées et celles qui procèdent à l’audition signent ce document. Si une personne
+auditionnée refuse de signer, la raison en est indiquée dans le procès-verbal.39
+
+33
+34
+35
+36
+37
+38
+39
+
+10
+
+Abrogée par le ch. I de l’O du 23 mars 2011, avec effet au 1er nov. 2011 (RO 2011 4579).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Abrogée par le ch. I de l’O du 23 mars 2011, avec effet au 1er nov. 2011 (RO 2011 4579).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+
+Accidents graves et incidents graves. Enquêtes
+
+748.126.3
+
 2 L’enregistrement sonore de la déposition est autorisé à titre exceptionnel, lorsque
 les circonstances empêchent de rédiger un procès-verbal.
 3 Le procès-verbal ou l’enregistrement doivent indiquer le lieu, la date et l’heure de
 
-la déposition.
+l’audition.40
 4 Les investigations sur l’épave, l’inspection des lieux, les vols de reconstitution et
 
 d’essai, les entretiens à caractère informatif ainsi que les autres mesures analogues
@@ -674,18 +688,12 @@ Art. 28
 
 Consultation du dossier
 
-1 Les personnes directement concernées par l’enquête, l’office et la personne accré-
+1 Les personnes directement concernées par l’enquête, l’OFAC et la personne accré-
 
-ditée de l’Etat étranger peuvent demander de consulter le dossier au bureau. Les
+ditée de l’Etat étranger peuvent demander de consulter le dossier au SESA. Les
 autres autorités fédérales et cantonales ainsi que toute autre personne n’ont accès au
-10
-
-Accidents graves et incidents graves. Enquêtes
-
-748.126.3
-
 dossier que dans la mesure où elles rendent plausible l’existence d’un intérêt juridique à l’issue de l’enquête.
-2 Le bureau peut limiter, refuser ou renvoyer la consultation du dossier
+2 Le SESA peut limiter, refuser ou renvoyer la consultation du dossier
 
 a.
 
@@ -701,56 +709,184 @@ c.
 aussi longtemps que cela répond aux besoins de l’enquête en cause ou d’une
 autre enquête officielle inachevée.
 
-3 La décision du bureau peut être attaquée par voie de recours devant la commission,
-
-dans les dix jours à compter de sa notification.
-4 Dès que l’enquête est close, le bureau met les dossiers à la disposition des autorités
+3 ...41
+4 Dès que l’enquête est close, le SESA met les dossiers à la disposition des autorités
 
 judiciaires et administratives qui en font la demande pour leurs propres procédures.
-Art. 29
+Art. 2942
 
-Conservation du dossier
+Conservation des dossiers
 
-Le bureau conserve le dossier pendant dix ans à compter de la clôture de l’enquête.
-Art. 30
+Les dossiers sont conservés conformément à la loi fédérale du 26 juin 1998 sur
+l’archivage43.
 
-Envoi du rapport final
+40
+41
+42
+43
 
-Le bureau envoie le rapport final au département ainsi qu’aux services et personnes
-qui ont déjà reçu le rapport d’enquête.
-Art. 31
-
-Frais
-
-1 Les tâches générales de police en rapport avec un accident d’aviation n’entrent pas
-
-dans les coûts de l’enquête, à l’exception des démarches spéciales que les responsables de l’enquête ont formellement confiées aux organes de police.
-2 Les frais découlant de la procédure devant la commission sont réglés de la même
-
-façon que ceux qui résultent de la procédure de recours selon la loi fédérale du
-20 décembre 1968 sur la procédure administrative18.
-3 Le département fait usage du droit de recours contre les personnes ayant causé
-
-l’accident intentionnellement ou par négligence grave, dès qu’un tribunal ou une
-autorité administrative a prononcé une condamnation passée en force de chose jugée
-pour l’une de ces deux fautes. Ce droit s’éteint un an après que l’intéressé a pris acte
-du jugement ou de la décision entrés en force.
-
-18
-
-RS 172.021
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Abrogé par le ch. I de l’O du 23 mars 2011, avec effet au 1er nov. 2011 (RO 2011 4579).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+RS 152.1
 
 11
 
 748.126.3
-Art. 3219
+
+Aviation
+
+Art. 3044
+Art. 3145
+
+Frais
+
+1 Les coûts des tâches générales de police en rapport avec un accident d’aviation
+
+n’entrent pas dans les frais d’enquête, à l’exception des coûts des tâches spéciales
+que les responsables de l’enquête ont expressément confiées aux organes de police.
+2 Le SESA facture les frais d’enquête aux personnes ayant causé un accident ou un
+incident grave intentionnellement ou par négligence grave. Le paiement des frais
+peut être exigé par une décision formelle uniquement dans l’année qui suit la notification d’une décision entrée en force qui a été rendue par un tribunal ou une autorité
+administrative et par laquelle l’intention ou la négligence grave a été établie.
+3 Les frais d’enquête sont facturés comme suit à la personne responsable:
+
+a.
+
+s’il y a eu intention, à hauteur de 50 à 75 %;
+
+b.
+
+s’il y a eu négligence grave, à hauteur de 25 à 50 %.
+
+Art. 3246
+
+Recommandations en matière de sécurité
+
+1 Le DETEC formule des mandats de mise en œuvre ou des recommandations à
+
+l’attention de l’OFAC sur la base des recommandations en matière de sécurité formulées dans les rapports du SESA et dans les rapports émanant de services étrangers.
+2 L’OFAC informe périodiquement le DETEC de la mise en œuvre des mandats ou
+
+recommandations formulés.
+3 Le DETEC informe le SESA au moins deux fois par an de l’avancement de la mise
+
+en œuvre par l’OFAC.
+Art. 3347
+
+Réouverture de la procédure
+
+Lorsque de nouveaux faits essentiels apparaissent dans les dix ans à compter de la
+remise du rapport final, le SESA rouvre l’enquête, d’office ou sur demande.
+
+44
+45
+46
+47
+
+12
+
+Abrogé par le ch. I de l’O du 23 mars 2011, avec effet au 1er nov. 2011 (RO 2011 4579).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+
+Accidents graves et incidents graves. Enquêtes
+
+Art. 3448
+
+748.126.3
+
+Publications du SESA
+
+1 Le SESA publie les rapports finals. Il remet le rapport final aux services et aux
+
+personnes qui en avaient reçu le projet.
+2 Il publie périodiquement, mais au moins une fois par an, un résumé des rapports
+
+sommaires visés à l’art. 21. Ce document contient des indications sur le personnel
+aéronautique concerné, sur le ou les aéronefs impliqués et sur le déroulement de
+l’accident.
+3 Il publie un résumé annuel des recommandations en matière de sécurité et des
+
+informations relatives aux mandats de mise en œuvre confiés par le DETEC.
+4 Il publie ses rapports et résumés sur Internet49.
+5 Il adresse d’office ses rapports et résumés:
+
+a.
+
+aux entreprises aéronautiques;
+
+b.
+
+aux écoles aéronautiques;
+
+c.
+
+aux entreprises d’entretien;
+
+d.
+
+aux instructeurs de vol;
+
+e.
+
+aux services de la navigation aérienne;
+
+f.
+
+aux directions des aérodromes;
+
+g.
+
+aux autres personnes et organes qui s’occupent de la sécurité en matière
+d’aviation;
+
+h.
+
+aux autorités fédérales et cantonales compétentes.
+
+6 En outre, il remet ces publications contre paiement, à l’exemplaire ou à l’abon-
+
+nement.
+Art. 3550
+
+Rapports émanant d’autorités étrangères
+
+1 Le
+
+SESA transmet les rapports de première information et les rapports finals
+d’autorités étrangères relatifs aux accidents d’aéronefs suisses à l’OFAC, aux autorités fédérales compétentes et à toute personne qui rend plausible l’existence d’un
+intérêt juridique.
+
+2 L’art. 34 s’applique par analogie à la publication de ces rapports.
+
+48
+49
+50
+
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+www.bfu.admin.ch
+Nouvelle teneur selon le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+
+13
+
+748.126.3
+Art. 3251
 
 Aviation
 
 Recommandations en matière de sécurité
 
-Dans un délai de six mois à compter de la publication du rapport d’enquête, l’office
-renseigne le bureau sur les mesures qui ont été prises à la suite des recommandations
+Dans un délai de six mois à compter de la publication du rapport d’enquête, l’OFAC
+renseigne le SESA sur les mesures qui ont été prises à la suite des recommandations
 en matière de sécurité formulées dans ce document ou sur les raisons pour lesquelles
 on a renoncé à prendre des mesures.
 Art. 33
@@ -758,29 +894,30 @@ Art. 33
 Réouverture de la procédure
 
 Lorsque de nouveaux faits essentiels apparaissent dans les dix ans à compter de la
-remise du rapport final, le bureau rouvre l’enquête, d’office ou sur demande. Tout
-refus peut être attaqué dans les trente jours devant la commission qui statue définitivement.
+remise du rapport final, le SESA rouvre l’enquête, d’office ou sur demande. Tout refus peut être attaqué dans les trente jours devant la commission qui statue définitivement.
 
 Chapitre 4
 
 Publication
 
-Art. 3420
+Art. 3452
 
 Principes
 
-1 Le bureau publie les rapports d’enquête et les rapports finals.21
+1 Le SESA publie les rapports d’enquête et les rapports finals.53
 2 Les
 
-rapports sommaires selon l’art. 21 sont publiés sous forme d’un résumé semestriel. Ce document doit contenir des indications sur le personnel aéronautique
+rapports sommaires selon l’art. 21 sont publiés sous forme d’un résumé
+semestriel. Ce document doit contenir des indications sur le personnel aéronautique
 concerné, sur le ou les aéronefs impliqués et sur le déroulement de l’accident.
 
-3 Le bureau publie un résumé annuel des avis de l’office et des recommandations en
+3 Le SESA publie un résumé annuel des avis de l’OFAC et des recommandations en
 
-matière de sécurité contenues dans les rapports d’enquête.22
-4 Dès leur parution, le bureau peut publier sur support électronique les rapports de
-première information de même que les rapports sommaires, d’enquête et finals.23
-5 Les publications du bureau sont adressées d’office aux entreprises et écoles aéro-
+matière de sécurité contenues dans les rapports d’enquête.54
+4 Dès leur parution, le SESA peut publier sur support électronique les rapports de
+
+première information de même que les rapports sommaires, d’enquête et finals.55
+5 Les publications du SESA sont adressées d’office aux entreprises et écoles aéro-
 
 nautiques, aux entreprises d’entretien, aux instructeurs de vol, aux services de la
 navigation aérienne, aux directions des aérodromes, aux autres personnes et organes
@@ -791,13 +928,13 @@ et cantonales compétentes.
 outre, ces publications sont remises contre paiement, à l’exemplaire ou à
 l’abonnement.
 
-19
-20
-21
-22
-23
+51
+52
+53
+54
+55
 
-12
+14
 
 Nouvelle teneur selon le ch. I de l’O du 22 oct. 2003, en vigueur depuis le 1er déc. 2003
 (RO 2003 4039).
@@ -819,20 +956,20 @@ Rapports d’enquête émanant d’autorités étrangères
 
 1 Les rapports d’autorités étrangères relatifs aux accidents d’aéronefs suisses sont
 
-transmis par le bureau à l’office, aux autorités fédérales compétentes et à toute personne qui rend plausible l’existence d’un intérêt juridique.
-2 Ils sont publiés par le bureau selon les principes énumérés à l’art. 34.
+transmis par le SESA à l’OFAC, aux autorités fédérales compétentes et à toute personne qui rend plausible l’existence d’un intérêt juridique.
+2 Ils sont publiés par le SESA selon les principes énumérés à l’art. 34.
 
 Art. 36
 
 Protection des données
 
-Dans les publications du bureau, seuls apparaissent les noms de l’entreprise aéronautique, de l’école d’aviation, de l’entreprise chargée de l’entretien ainsi que ceux
+Dans les publications du SESA, seuls apparaissent les noms de l’entreprise aéronautique, de l’école d’aviation, de l’entreprise chargée de l’entretien ainsi que ceux
 des constructeurs de l’aéronef ou de ses éléments.
 Art. 37
 
 Statistique et banque de données sur les accidents
 
-1 Le bureau publie chaque année des statistiques sur les accidents et sur les incidents
+1 Le SESA publie chaque année des statistiques sur les accidents et sur les incidents
 
 graves.
 2 Il transmet à l’OACI et à la CEAC ses données sur les accidents.
@@ -840,39 +977,43 @@ graves.
 
 les données disponibles à l’OACI ou ailleurs. Celles qui ont un caractère personnel
 sont exclues.
+Art. 37a56
+
+Prévention des accidents
+
+Sur la base des connaissances qu’il a acquises, le SESA peut rédiger et diffuser des
+informations pertinentes pour la prévention des accidents.
 
 Chapitre 5
 
 Dispositions transitoires et finales
 
-Art. 38
-
-Dispositions transitoires
-
-Les enquêtes pour lesquelles un rapport d’enquête préliminaire a été établi avant le
-31 décembre 1994 seront menées à terme selon l’ordonnance du 20 août 198024 concernant les enquêtes sur les accidents d’aviation.
+Art. 3857
 Art. 39
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 20 août 198025 concernant les enquêtes sur les accidents d’aviation
+L’ordonnance du 20 août 198058 concernant les enquêtes sur les accidents d’aviation
 est abrogée.
+
+56
+57
+58
+
+Introduit par le ch. I de l’O du 23 mars 2011, en vigueur depuis le 1er nov. 2011
+(RO 2011 4579).
+Abrogé par le ch. I de l’O du 23 mars 2011, avec effet au 1er nov. 2011 (RO 2011 4579).
+[RO 1980 1141]
+
+15
+
+748.126.3
 Art. 40
+
+Aviation
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 1995.
 
-24
-25
-
-[RO 1980 1141]
-[RO 1980 1141]
-
-13
-
-748.126.3
-
-14
-
-Aviation
+16
