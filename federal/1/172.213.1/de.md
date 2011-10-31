@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/57"
 title: "Organisationsverordnung vom 17. November 1999 für das Eidgenössische Justiz- und Polizeidepartement (OV-EJPD)"
 short: "OV-EJPD"
 lang: "de"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20110401-de-pdf-a.pdf"
+version: "2011-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/57/20111101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2000-57-20111101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Organisationsverordnung
 für das Eidgenössische Justiz- und Polizeidepartement
 (OV-EJPD)
-vom 17. November 1999 (Stand am 1. April 2011)
+vom 17. November 1999 (Stand am 1. November 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 43 Absatz 2 und 47 Absatz 2 des Regierungs- und
@@ -189,8 +189,7 @@ Es konzipiert die Informationspolitik des Departements und informiert die
 
 f.
 
-Es organisiert eine effiziente Logistik des Departements, stellt Logistikfunktionen bereit und erbringt departementsinterne und gesamtschweizerische
-Informatikdienstleistungen.
+Es organisiert eine effiziente Logistik des Departements, stellt Logistikfunktionen bereit und erbringt departementsinterne und gesamtschweizerische Informatikdienstleistungen.
 
 g.
 
@@ -331,8 +330,7 @@ Regelungen über das Handelsregister und über das Zivilstands- und das
 Grundbuchwesen, das landwirtschaftliche Boden- und Pachtrecht sowie die
 Regelungen über den Erwerb von Grundstücken durch Personen im Ausland; nicht eingeschlossen ist das Immaterialgüterrecht;
 
-c.14 Straf- und Strafprozessrecht (ohne Militär- und Nebenstrafrecht); eingeschlossen sind das Internationale Straf-, Strafprozess- und Strafvollstreckungsrecht, der Straf- und Massnahmenvollzug sowie die Hilfe an die
-Opfer von Gewaltverbrechen;
+c.14 Straf- und Strafprozessrecht (ohne Militär- und Nebenstrafrecht); eingeschlossen sind das Internationale Straf-, Strafprozess- und Strafvollstreckungsrecht, der Straf- und Massnahmenvollzug sowie die Hilfe an die Opfer von Gewaltverbrechen;
 d.15 Organisation und Verfahren der eidgenössischen Gerichte, Zusammenarbeit
 mit ausländischen und internationalen Gerichten, Verwaltungsverfahren, allgemeiner Datenschutz, Presserecht, Lotteriewesen, Sozialhilfe für Auslandschweizerinnen und -schweizer sowie weitere Bereiche des öffentlichen
 Rechts, die nicht in den Zuständigkeitsbereich anderer Bundesämter fallen.
@@ -376,15 +374,13 @@ führungen, des internationalen Minderjährigenschutzes, der internationalen Ali
 in Zivil- und Handelssachen.18
 8 Es instruiert Beschwerden, über die der Bundesrat entscheidet, mit Ausnahme von
 
-Beschwerden gegen das Departement, Beschwerden gegen örtliche Verkehrsmassnahmen (Art. 3 Abs. 4 Strassenverkehrsgesetz vom 19. Dez. 195819, SVG),
-Abstimmungsbeschwerden (Art. 81 des Bundesgesetzes vom 17. Dez. 197620 über
-die politischen Rechte) und Beschwerden wegen Verletzung von völkerrechtlichen
+Beschwerden gegen das Departement, Beschwerden gegen örtliche Verkehrsmassnahmen (Art. 3 Abs. 4 Strassenverkehrsgesetz vom 19. Dez. 195819, SVG), Abstimmungsbeschwerden (Art. 81 des Bundesgesetzes vom 17. Dez. 197620 über die
+politischen Rechte) und Beschwerden wegen Verletzung von völkerrechtlichen
 Verträgen, die sich auf Freizügigkeit und Niederlassung beziehen (Art. 13 Abs. 1).
 9 Es vertritt die Schweiz in den Beschwerdeverfahren vor dem Europäischen
 Gerichtshof für Menschenrechte und dem Ausschuss der Vereinten Nationen gegen
 die Folter. Es kann dazu Beraterinnen und Berater beiziehen.21
 10 Es vollzieht die Übereinkommen des Internationalen Privat- und Zivilprozessrechts, soweit diese nicht in den Zuständigkeitsbereich anderer Bundesämter fallen.
-11 Es führt eine Fachstelle für Rechtsinformatik.
 
 16
 17
@@ -406,6 +402,7 @@ Organisationsverordnung für das EJPD
 
 172.213.1
 
+11 Es führt eine Fachstelle für Rechtsinformatik.
 12 Es stellt Formulare für Gerichtsurkunden und Parteieingaben in Zivilverfahren
 nach der Zivilprozessordnung vom 19. Dezember 200822 (ZPO) zur Verfügung.23
 13 Es ist zuständig für die Genehmigung von kantonalen Pilotprojekten nach Artikel 401 ZPO.24
@@ -429,8 +426,11 @@ c.
 
 das Amt für das Handelsregister;
 
-d.26 ein automatisiertes Strafregister unter Mitwirkung anderer Bundesbehörden
+d.26
+
+ein automatisiertes Strafregister unter Mitwirkung anderer Bundesbehörden
 und der Kantone.
+
 2 Ihre Aufgaben und Zuständigkeiten werden in besonderen Erlassen27 geregelt.
 
 4. Abschnitt:28 Bundesamt für Polizei
@@ -460,10 +460,6 @@ b.
 
 Wahrung der inneren Sicherheit der Schweiz;
 
-c.
-
-Bekämpfung der Kriminalität, insbesondere von Straftaten, für deren Verfolgung der Bund zuständig ist;
-
 SR 272
 Eingefügt durch Ziff. II 1 der V vom 18. Juni 2010 über die Anpassung von Verordnungen
 an die Schweizerische Zivilprozessordnung, in Kraft seit 1. Jan. 2011 (AS 2010 3053).
@@ -481,8 +477,11 @@ Fassung gemäss Ziff. I der V vom 12. Dez. 2008, in Kraft seit 1. Jan. 2009
 7
 
 172.213.1
+c.
 
 Bundeskanzlei und eidgenössische Departemente
+
+Bekämpfung der Kriminalität, insbesondere von Straftaten, für deren Verfolgung der Bund zuständig ist;
 
 d.30 Schutz der Behörden und Gebäude des Bundes sowie der Personen und
 Gebäude, für welche völkerrechtliche Schutzpflichten bestehen;
@@ -523,9 +522,7 @@ h.
 Es gewährleistet eine einheitliche Kooperationsstrategie, beteiligt sich an
 internationalen polizeilichen Instrumenten und fördert deren Entwicklung,
 vertritt die polizeilichen Interessen des Landes in nationalen, internationalen
-und supranationalen Gremien und arbeitet in den Bereichen Ausbildung,
-Organisation und Technologie mit in- und ausländischen Sicherheits- und
-Polizeibehörden fachlich zusammen und unterstützt sie.
+und supranationalen Gremien und arbeitet in den Bereichen Ausbildung, Organisation und Technologie mit in- und ausländischen Sicherheits- und Polizeibehörden fachlich zusammen und unterstützt sie.
 
 i.
 
@@ -942,21 +939,14 @@ Es unterstützt andere Bundesstellen und die Kantone bei der Lösung metrologisc
 
 b.70 Es unterhält für das Bundesamt für Umwelt das hydrologische Messnetz der
 Schweiz.
-c.71 Es führt das Sekretariat der Eidgenössischen Kommission für das Messwesen.
-2 Das METAS vertritt die Schweiz nach dem Vertrag vom 20. Mai 187572 betreffend
+bbis. 71 Es betreibt für die Eidgenössische Alkoholverwaltung ein Labor für Alkoholanalysen.
+c.72 Es führt das Sekretariat der Eidgenössischen Kommission für das Messwesen.
+2 Das METAS vertritt die Schweiz nach dem Vertrag vom 20. Mai 187573 betreffend
 die Errichtung eines internationalen Mass- und Gewichtsbüros (Meterkonvention) in
 der Generalkonferenz für Mass und Gewicht.
 3 Das METAS vertritt die Schweiz nach dem Übereinkommen vom 12. Oktober
 
-195573 zur Errichtung einer internationalen Organisation für das gesetzliche Messwesen im Komitee der Internationalen Organisation für das gesetzliche Messwesen.
-Art. 21
-
-Besondere Zuständigkeiten und Befugnisse74
-
-1 Das
-
-METAS ist zuständig für die Bezeichnung von Prüf- und Konformitätsbewertungsstellen für Messinstrumente und -verfahren im Rahmen internationaler
-Abkommen.
+195574 zur Errichtung einer internationalen Organisation für das gesetzliche Messwesen im Komitee der Internationalen Organisation für das gesetzliche Messwesen.
 
 67
 68
@@ -975,30 +965,39 @@ ganzen Erlass berücksichtigt.
 Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1063).
+Eingefügt durch Ziff. I der V vom 31. Aug. 2011, in Kraft seit 1. Nov. 2011
+(AS 2011 4325).
 Fassung gemäss Ziff. III 2 der V vom 10. März 2006 (AS 2006 1089).
 SR 0.941.291
 SR 0.941.290
-Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
-(AS 2011 1063).
 
 Organisationsverordnung für das EJPD
 
+Art. 21
+
 172.213.1
+
+Besondere Zuständigkeiten und Befugnisse75
+
+1 Das
+
+METAS ist zuständig für die Bezeichnung von Prüf- und Konformitätsbewertungsstellen für Messinstrumente und -verfahren im Rahmen internationaler
+Abkommen.
 
 2 Es kann Leistungen auch für andere Bundesstellen erbringen und für diese insbe-
 
-sondere Labors und Messnetze betreiben und unterhalten.75
+sondere Labors und Messnetze betreiben und unterhalten.76
 
-9. Abschnitt:76 …
+9. Abschnitt:77 …
 Art. 22–24
 
 3. Kapitel: Verwaltungseinheiten der dezentralen Bundesverwaltung
-1. Abschnitt:77
+1. Abschnitt:78
 Dienst für die Überwachung des Post- und Fernmeldeverkehrs
 Art. 25
 1 Der mit der Überwachung des Post- und Fernmeldeverkehrs betraute Dienst im
 
-Sinne von Artikel 2 des Bundesgesetzes vom 6. Oktober 200078 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) ist administrativ dem Generalsekretariat zugeordnet.
+Sinne von Artikel 2 des Bundesgesetzes vom 6. Oktober 200079 betreffend die Überwachung des Post- und Fernmeldeverkehrs (BÜPF) ist administrativ dem Generalsekretariat zugeordnet.
 2 Er erfüllt die Aufgaben nach den Artikeln 11–15 BÜPF selbstständig und ohne
 
 Weisungen des Departements.
@@ -1010,11 +1009,6 @@ Art. 28
 1 Das Schweizerische Institut für Rechtsvergleichung (SIR) erschliesst als Doku-
 
 mentations- und Forschungsstätte für Rechtsvergleichung und für ausländisches und
-internationales Recht den Behörden und Privaten den Zugang zu Informationen über
-ausländisches Recht und begutachtet Rechtsfragen in seinem Aufgabenbereich.
-2 Seine Stellung, seine Aufgaben und seine Organisation richten sich nach dem
-
-Bundesgesetz vom 6. Oktober 197879 über das Schweizerische Institut für Rechtsvergleichung.
 75
 76
 77
@@ -1023,12 +1017,13 @@ Bundesgesetz vom 6. Oktober 197879 über das Schweizerische Institut für Rechts
 
 Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
 (AS 2011 1063).
+Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011
+(AS 2011 1063).
 Aufgehoben durch Ziff. I der V vom 3. Nov. 2004, mit Wirkung seit 1. Jan. 2005
 (AS 2004 4813).
 Fassung gemäss Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5051).
 SR 780.1
-SR 425.1
 
 15
 
@@ -1036,20 +1031,26 @@ SR 425.1
 
 Bundeskanzlei und eidgenössische Departemente
 
+internationales Recht den Behörden und Privaten den Zugang zu Informationen über
+ausländisches Recht und begutachtet Rechtsfragen in seinem Aufgabenbereich.
+2 Seine Stellung, seine Aufgaben und seine Organisation richten sich nach dem
+
+Bundesgesetz vom 6. Oktober 197880 über das Schweizerische Institut für Rechtsvergleichung.
+
 3. Abschnitt: Eidgenössisches Institut für Geistiges Eigentum
 Art. 29
 1 Das Eidgenössische Institut für Geistiges Eigentum (IGE) ist nach dem Bundes-
 
-gesetz vom 24. März 199580 über Statut und Aufgaben des IGE die Fachbehörde des
-Bundes für Immaterialgüterrechtsfragen. Es erfüllt seine Aufgaben nach den massgebenden Gesetzen und internationalen Abkommen81.
+gesetz vom 24. März 199581 über Statut und Aufgaben des IGE die Fachbehörde des
+Bundes für Immaterialgüterrechtsfragen. Es erfüllt seine Aufgaben nach den massgebenden Gesetzen und internationalen Abkommen82.
 2 Das IGE erfüllt seine gemeinwirtschaftlichen Aufgaben und die weiteren ihm vom
 
 Bundesrat zugewiesenen Aufgaben unter der Aufsicht des Departements.
 3 Das IGE ist in seinem Zuständigkeitsbereich zur Beschwerde an das Bundesgericht
 
-berechtigt.82
+berechtigt.83
 
-4. Abschnitt:83 Eidgenössische Revisionsaufsichtsbehörde
+4. Abschnitt:84 Eidgenössische Revisionsaufsichtsbehörde
 Art. 29a
 1 Die Eidgenössische Revisionsaufsichtsbehörde ist die Fachbehörde des Bundes für
 
@@ -1059,25 +1060,20 @@ Revisionsstellen von Publikumsgesellschaften und die Gewährung von Amts- und
 Rechtshilfe im Bereich der Revisionsaufsicht.
 2 Ihre Stellung, ihre Aufgaben und Zuständigkeiten sowie ihre Organisation richten
 
-sich nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200584, der Revisionsaufsichtsverordnung vom 22. August 200785 und nach den massgeblichen internationalen Abkommen.
+sich nach dem Revisionsaufsichtsgesetz vom 16. Dezember 200585, der Revisionsaufsichtsverordnung vom 22. August 200786 und nach den massgeblichen internationalen Abkommen.
 
-5. Abschnitt:86 Eidgenössische Spielbankenkommission
-Art. 29b
-1 Organisation und Aufgaben der Eidgenössischen Spielbankenkommission richten
-
-sich nach den Artikeln 46–53 des Spielbankengesetzes vom 18. Dezember 199887.
 80
 81
 82
-
 83
+
 84
 85
 86
-87
 
 16
 
+SR 425.1
 SR 172.010.31
 SR 231.1–232.23, 0.231.0–0.232.163.
 Eingefügt durch Ziff. II 10 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007
@@ -1086,19 +1082,21 @@ Eingefügt durch Anhang Ziff. II 2 der Revisionsaufsichtsverordnung vom 22. Aug.
 (AS 2007 3989).
 SR 221.302
 SR 221.302.3
-Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5051).
-SR 935.52
 
 Organisationsverordnung für das EJPD
 
 172.213.1
 
+5. Abschnitt:87 Eidgenössische Spielbankenkommission
+Art. 29b
+1 Organisation und Aufgaben der Eidgenössischen Spielbankenkommission richten
+
+sich nach den Artikeln 46–53 des Spielbankengesetzes vom 18. Dezember 199888.
 2 Die Kommission und ihr Sekretariat sind dem Generalsekretariat administrativ
 
 zugeordnet.
 
-6. Abschnitt:88
+6. Abschnitt:89
 Eidgenössische Schiedskommission für die Verwertung
 von Urheberrechten und verwandten Schutzrechten
 Art. 29c
@@ -1106,7 +1104,7 @@ Art. 29c
 
 und Aufgaben der Eidgenössischen Schiedskommission für die
 Verwertung von Urheberrechten und verwandten Schutzrechten richten sich nach
-den Artikeln 55–60 des Urheberrechtsgesetzes vom 9. Oktober 199289.
+den Artikeln 55–60 des Urheberrechtsgesetzes vom 9. Oktober 199290.
 
 2 Die Kommission und ihr Sekretariat sind dem Generalsekretariat administrativ
 
@@ -1124,9 +1122,14 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 
+87
 88
 89
+90
 
+Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5051).
+SR 935.52
 Eingefügt durch Ziff. I der V vom 27. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5051).
 SR 231.1
@@ -1143,15 +1146,15 @@ Anhang
 Aufhebung und Änderung bisherigen Rechts
 I
 Der nachfolgende Erlass wird aufgehoben:
-Verordnung vom 7. September 197790 über die Vertretung des Bundesrates vor der
+Verordnung vom 7. September 197791 über die Vertretung des Bundesrates vor der
 Europäischen Menschenrechtskommission und dem Europäischen Gerichtshof für
 Menschenrechte
 II
 Die nachfolgenden Erlasse werden wie folgt geändert:
-…91
+…92
 
-90
 91
+92
 
 18
 
