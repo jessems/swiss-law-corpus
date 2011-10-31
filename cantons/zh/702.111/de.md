@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "702.111"
 title: "Verordnung über die Sachverständigenkommissionen gemäss § 216 PBG"
 lang: "de"
-version: "2006-05-15"
-source: "https://www.lexfind.ch/tolv/123818/de"
+version: "2011-11-01"
+source: "https://www.lexfind.ch/tolv/123821/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22270"
 format: "pdf"
 ---
@@ -40,8 +40,9 @@ das administrativ dem Generalsekretariat der Baudirektion zugeordnet ist.
 des Natur- und Heimatschutzes von überkommunaler Bedeutung Stellung:
 a. zu den Inventaren des Kantons,
 b. zur Schutzwürdigkeit von überkommunalen Schutzobjekten,
+c. zur Schutzwürdigkeit neu entdeckter oder nicht erforschter Schutzobjekte von hoher archäologischer Bedeutung,
 
-1. 10. 06 - 54
+1. 1. 12 - 75
 
 1
 
@@ -49,10 +50,8 @@ b. zur Schutzwürdigkeit von überkommunalen Schutzobjekten,
 
 V über die Sachverständigenkommissionen gemäss § 216 PBG
 
-c. zur Schutzwürdigkeit neu entdeckter oder nicht erforschter Schutzobjekte von hoher archäologischer Bedeutung,
 d. zu Projekten des Kantons und der Gemeinden für grössere Bauten
-und Anlagen im Bereich von Schutzobjekten von überkommunaler
-Bedeutung.
+und Anlagen im Bereich von Schutzobjekten von überkommunaler Bedeutung.
 2 Die Kommissionen können zu weiteren Fragen des Natur- und
 Heimatschutzes Stellung nehmen.
 Sachgebiete
@@ -61,8 +60,7 @@ Sachgebiete
 Sachgebieten:
 a. Natur- und Heimatschutzkommission:
 1. Beurteilung der Gestaltung und Einordnung von Bauten und
-Anlagen (Gebäude, Strassen, elektrische Leitungen, Wasserbauten usw.) gemäss § 238 des Planungs- und Baugesetzes
-(PBG)3,
+Anlagen (Gebäude, Strassen, elektrische Leitungen, Wasserbauten usw.) gemäss § 238 des Planungs- und Baugesetzes (PBG)3,
 2. Behandlung von allgemeinen Fragen des Ortsbildschutzes
 gemäss § 23 Abs. 1 der Natur- und Heimatschutzverordnung
 (NHV)4,
@@ -70,8 +68,8 @@ gemäss § 23 Abs. 1 der Natur- und Heimatschutzverordnung
 gemäss §§ 13 ff. und 19 ff. NHV4.
 b. Denkmalpflegekommission:
 1. Beurteilung von Fragen der Erhaltung, Instandstellung und
-Pflege von Objekten des Denkmalschutzes gemäss § 23 ff. NHV4,
-insbesondere Begutachtung der Schutzwürdigkeit,
+Pflege von Objekten des Denkmalschutzes gemäss § 23 ff.
+NHV4, insbesondere Begutachtung der Schutzwürdigkeit,
 2. Stellungnahmen zuhanden der NHK bei Fragen des Ortsbildschutzes,
 3. Stellungnahme zuhanden der NHK bei Neubauten, die inventarisierte Denkmalschutzobjekte von überkommunaler Bedeutung beeinträchtigen könnten.
 c. Archäologiekommission:
@@ -107,8 +105,9 @@ Gutachten
 Briefform oder in mündlichen Verhandlungen erfolgen.
 2 Die Kommission erstattet ihr Gutachten der Direktion des Regierungsrates, die sie beauftragt hat. Die Direktion eröffnet das Gutachten den Gesuchstellenden sowie den weiteren Betroffenen. Gutachten
 auf Begehren Dritter werden der betreffenden Gemeinde zur Kenntnis gebracht.
-3 Die beauftragende Direktion entscheidet über eine weiter gehende Verwendung der Gutachten. Sie orientiert die Kommission über
-ihre Entscheide.
+3 Die beauftragende Direktion entscheidet über eine weiter gehende
+Verwendung der Gutachten. Sie orientiert die Kommission über ihre
+Entscheide.
 4 Die kantonalen und die kommunalen Behörden und ihre Amtsstellen sind nicht an die Anträge der Kommissionen gebunden.
 § 8.5 Die Mitglieder der Kommissionen sind zur Verschwiegen- Schweigepflicht
 heit über deren Geschäfte und Verhandlungen verpflichtet. Die Baudirektion kann sie von der Schweigepflicht entbinden.
@@ -117,7 +116,7 @@ der Kommisverordnung zum Personalgesetz2 entschädigt.
 
 sionsmitglieder
 
-1. 10. 06 - 54
+1. 1. 12 - 75
 
 3
 
@@ -132,17 +131,17 @@ Grundsatz
 
 Kostentragung
 
-§ 11. Die Gesuchstellenden tragen die Kosten der Kommissionen
-für:
+§ 11. 1 Die Gesuchstellenden tragen die Kosten der Kommissionen für:
 a. die Begutachtung
 1. von kantonalen Bauvorhaben,
-2. von kommunalen Bauvorhaben im Bereich von Schutzobjekten (§ 204 PBG3),
+2. von kommunalen Bauvorhaben im Bereich von Schutzobjekten
+(§ 204 PBG3),
 3. von privaten Bauvorhaben, sofern die Aufwendungen Privaten
 weiterverrechnet werden können,
 4. im Auftrage von Rechtsmittelinstanzen, sofern die Aufwendungen einer Partei weiterverrechnet werden können,
 5. von kantonalen Inventaren.
 b. Stellungnahmen zu weiteren Fragen des Natur- und Heimatschutzes.
-Keine Kosten werden erhoben für die Begutachtung:
+2 Keine Kosten werden erhoben für die Begutachtung:
 a. von Schutzobjekten im Zusammenhang mit Schutzmassnahmen,
 namentlich Verträge, Verfügungen, Verordnungen oder Rettungsgrabungen,
 b. der Qualifizierung der Schutzobjekte als solche von kantonaler,
@@ -160,16 +159,8 @@ zeitlichen Aufwand.
 der Weisung der Baudirektion über die Tarif- und Spesenansätze bei
 Architektur- und Ingenieuraufträgen, abzüglich 20%.
 3 Wenn die nach Aufwand berechneten Kosten in einem offensichtlichen Missverhältnis zur Bedeutung des Geschäfts stehen oder wenn
-ein überwiegendes öffentliches Interesse es rechtfertigt, kann ganz
-oder teilweise darauf verzichtet werden, die Kosten in Rechnung zu
-stellen.
-
-Belastung der
-verbleibenden
-Aufwendungen
-
-§ 13. Die verbleibenden Aufwendungen der Kommissionen werden im Verhältnis der Zahl der kostenlos erstellten Gutachten den
-nachfolgenden Amtsstellen belastet:
+ein überwiegendes öffentliches Interesse es rechtfertigt, kann ganz oder
+teilweise darauf verzichtet werden, die Kosten in Rechnung zu stellen.
 
 4
 
@@ -177,11 +168,13 @@ V über die Sachverständigenkommissionen gemäss § 216 PBG
 
 702.111
 
-a. Amt für Raumordnung und Vermessung für Gutachten im Fachbereich Ortsbildschutz und Landschaftsschutz,
-b. Hochbauamt für Gutachten in den Fachbereichen Denkmalpflege
-und Archäologie,
-c. Amt für Landschaft und Natur für Gutachten im Fachbereich
-Naturschutz.
+§ 13.6 Die verbleibenden Aufwendungen der Kommissionen wer- Belastung der
+den im Verhältnis der Zahl der kostenlos erstellten Gutachten den fol- verbleibenden
+Aufwendungen
+genden Amtsstellen belastet:
+a. Amt für Raumentwicklung für Gutachten in den Fachbereichen
+Denkmalpflege, Archäologie, Ortsbild- und Landschaftsschutz,
+b. Amt für Landschaft und Natur für Gutachten im Fachbereich Naturschutz.
 
 4. Schlussbestimmungen
 § 14. 1 Diese Verordnung tritt auf den 1. März 2005 in Kraft.
@@ -197,8 +190,10 @@ LS 177.111.
 4 LS 702.11.
 5 Fassung gemäss RRB vom 19. Juli 2006 (OS 61, 320; ABl 2006, 1062). In Kraft
 seit 15. Mai 2006.
+6 Fassung gemäss RRB vom 24. August 2011 (OS 66, 604; ABl 2011, 2320). In
+Kraft seit 1. November 2011.
 2
 
-1. 10. 06 - 54
+1. 1. 12 - 75
 
 5
