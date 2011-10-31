@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.138.1"
 title: "Reglement über den Abschluss Sekundarstufe I für Erwachsene"
 lang: "de"
-version: "2007-08-01"
-source: "https://zh.odat.ch/cc/412.138.1-058.html"
+version: "2011-11-01"
+source: "https://zh.odat.ch/cc/412.138.1-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23127"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -63,7 +63,7 @@ Die Prüfungen der Leistungsstufe B für den Abschluss Sekundarstufe I für Erwa
 
 ###### § 6 Dauer der Prüfungen
 
-<sup>1</sup> Die schriftliche Prüfung in Arithmetik/Algebra dauert 80 Minuten, in Geometrie 40 Minuten, in Deutsch 120 Minuten, in Französisch und Englisch je 90 Minuten.
+<sup>1</sup> Die schriftliche Prüfung in Arithmetik/Algebra dauert 90 Minuten, in Geometrie 60 Minuten, in Deutsch 120 Minuten, in Französisch und Englisch je 90 Minuten.[^3]
 
 <sup>2</sup> Die mündlichen Prüfungen dauern je 20 Minuten.
 
@@ -105,7 +105,7 @@ Der Nachweis über den Abschluss Sekundarstufe I für Erwachsene gilt als erbrac
 
 <sup>2</sup> Es gilt die Note der Wiederholung.
 
-###### § 11a[^3] Prüfungserleichterungen
+###### § 11a[^4] Prüfungserleichterungen
 
 Anträge auf Prüfungserleichterungen (beispielsweise bei Dyskalkulie oder Legasthenie) sind bei der Anmeldung schriftlich zu stellen und mit einem ärztlichen Zeugnis oder einer anderen Bestätigung zu belegen. Nachträglich geltend gemachte Gründe werden nicht berücksichtigt.
 
@@ -178,13 +178,9 @@ Die Bildungsdirektion bestellt eine Aufsichtskommission. Die Aufsichtskommission
 
 ###### § 20 Rechtspflege
 
-Entscheide der Aufsichtskommission unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^4] dem Rekurs an die Bildungsdirektion.
+Entscheide der Aufsichtskommission unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes[^5] dem Rekurs an die Bildungsdirektion.
 
-###### § 21[^2] Übergangsbestimmungen
-
-<sup>1</sup> Die mit Beschluss des Bildungsrates vom 12. Februar 2007 geänderten §§ 3, 4, 5 und 7 werden erstmals im Jahr 2008 angewendet.
-
-<sup>2</sup> Für die Prüfungsabsolventinnen und -absolventen sowie Repetentinnen und Repetenten, welche die Ausbildung nach dem Reglement vom 20. Oktober 2003 begonnen haben, gelten bis Ende 2009 die Regelungen gemäss jenem Reglement. Die Kandidatinnen und Kandidaten können jedoch bei der Anmeldung zur Prüfung 2008 bzw. bei der Anmeldung zur Wiederholungsprüfung 2009 verlangen, dass die Regelungen gemäss Abs. 1 angewendet werden.
+###### § 21[^6]
 
 ###### § 22 Inkrafttreten
 
@@ -192,5 +188,7 @@ Das Reglement tritt auf den 1. Januar 2004 in Kraft und ersetzt das Reglement vo
 
 [^1]: OS 60, 1.
 [^2]: Fassung gemäss B vom 12. Februar 2007 (OS 62, 69). In Kraft seit 1. August 2007.
-[^3]: Eingefügt durch B vom 12. Februar 2007 (OS 62, 69). In Kraft seit 1. August 2007.
-[^4]: LS 175.2.
+[^3]: Fassung gemäss B vom 26. September 2011 (OS 66, 863; ABl 2011, 2955). In Kraft seit 1. November 2011.
+[^4]: Eingefügt durch B vom 12. Februar 2007 (OS 62, 69). In Kraft seit 1. August 2007.
+[^5]: LS 175.2.
+[^6]: Aufgehoben durch B vom 26. September 2011 (OS 66, 863; ABl 2011, 2955). In Kraft seit 1. November 2011.
