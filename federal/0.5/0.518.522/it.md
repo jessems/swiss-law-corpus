@@ -4,8 +4,8 @@ sr: "0.518.522"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432"
 title: "Protocollo aggiuntivo dell'8 giugno 1977 alle Convenzioni di Ginevra del 12 agosto 1949 relativo alla protezione delle vittime dei conflitti armati non internazionali (Protocollo II) (con All.)"
 lang: "it"
-version: "2009-06-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20090626/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20090626-it-pdf-a.pdf"
+version: "2011-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1432_1432_1432/20111102/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1432_1432_1432-20111102-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 9 ottobre 19812
 Istrumento di ratificazione depositato dalla Svizzera il 17 febbraio 1982
 Entrato in vigore per la Svizzera il 17 agosto 1982
 
-(Stato 26 giugno 2009)
+(Stato 2 novembre 2011)
 
 Preambolo
 Le Alte Parti contraenti,
@@ -570,7 +570,7 @@ Protezione delle vittime dei conflitti armati non internazionali. Prot. II
 
 0.518.522
 
-Campo d'applicazione il 26 giugno 20098
+Campo d'applicazione 2 novembre 20118
 Stati partecipanti
 
 Ratifica
@@ -578,6 +578,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Afghanistan
 Albania
 Algeria
 Antigua e Barbuda
@@ -614,8 +615,8 @@ Hong Konga
 Macaob
 Cipro
 Colombia
-Comore
 
+10 novembre
 16 luglio
 16 agosto
 6 ottobre
@@ -652,12 +653,12 @@ Comore
 31 maggio
 18 marzo
 14 agosto
-21 novembre
 
 8
 
 Entrata in vigore
 
+2009 A
 1993 A
 1989 A
 1986 A
@@ -694,8 +695,8 @@ Entrata in vigore
 1999
 1996 A
 1995 A
-1985 A
 
+10 maggio
 16 gennaio
 16 febbraio
 6 aprile
@@ -732,8 +733,8 @@ Entrata in vigore
 20 dicembre
 18 settembre
 14 febbraio
-21 maggio
 
+2010
 1994
 1990
 1987
@@ -770,10 +771,11 @@ Entrata in vigore
 1999
 1996
 1996
-1986
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 1982 1441, 1983 610, 1984 569, 1985 604, 1986 1444, 1987 1037, 1989 785, 1991
+228 2066, 2005 1211, 2006 4695, 2009 3957 e 2012 115.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 11
 
@@ -788,6 +790,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
@@ -830,7 +833,9 @@ Irlanda*
 Islanda
 Isole Cook
 Italia
+Kazakstan
 
+21 novembre
 10 novembre
 12 dicembre
 15 gennaio
@@ -873,11 +878,13 @@ Italia
 10 aprile
 7 maggio
 27 febbraio
+5 maggio
 
 12
 
 Entrata in vigore
 
+1985 A
 1983 A
 2002 A
 1982
@@ -920,7 +927,10 @@ Entrata in vigore
 1987
 2002 A
 1986
+1992 S
 
+21 maggio
+1986
 10 maggio
 1984
 12 giugno
@@ -997,8 +1007,11 @@ Entrata in vigore
 7 novembre 2002
 27 agosto
 1986
+21 dicembre 1991
 
 Protezione delle vittime dei conflitti armati non internazionali. Prot. II
+
+0.518.522
 
 Stati partecipanti
 
@@ -1007,7 +1020,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Kazakstan
+Entrata in vigore
+
 Kenya
 Kirghizistan
 Kuwait
@@ -1026,6 +1040,7 @@ Malawi
 Maldive
 Mali
 Malta*
+Marocco
 Mauritania
 Maurizio
 Micronesia
@@ -1042,17 +1057,16 @@ Norvegia
 Nuova Zelandac
 Oman
 Paesi Bassi
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Palau
 Panama
 Paraguay
 Perù
-Polonia
-Portogallo
-Qatar
 
-5 maggio
 23 febbraio
 18 settembre
 17 gennaio
@@ -1071,6 +1085,7 @@ Qatar
 3 settembre
 8 febbraio
 17 aprile
+3 giugno
 14 marzo
 22 marzo
 19 settembre
@@ -1089,19 +1104,7 @@ Qatar
 26 giugno
 26 giugno
 26 giugno
-25 giugno
-18 settembre
-30 novembre
-14 luglio
-23 ottobre
-27 maggio
-5 gennaio
 
-0.518.522
-
-Entrata in vigore
-
-1992 S
 1999 A
 1992 S
 1985 A
@@ -1120,6 +1123,7 @@ Entrata in vigore
 1991 A
 1989 A
 1989 A
+2011
 1980 A
 1982 A
 1995 A
@@ -1138,15 +1142,7 @@ Entrata in vigore
 1987
 1987
 1987
-1996 A
-1995
-1990 A
-1989
-1991
-1992
-2005 A
 
-21 dicembre
 23 agosto
 21 dicembre
 17 luglio
@@ -1165,6 +1161,7 @@ Entrata in vigore
 3 marzo
 8 agosto
 17 ottobre
+3 dicembre
 14 settembre
 22 settembre
 19 marzo
@@ -1183,15 +1180,7 @@ Entrata in vigore
 26 dicembre
 26 dicembre
 26 dicembre
-25 dicembre
-18 marzo
-30 maggio
-14 gennaio
-23 aprile
-27 novembre
-5 luglio
 
-1991
 1999
 1991
 1985
@@ -1210,6 +1199,7 @@ Entrata in vigore
 1992
 1989
 1989
+2011
 1980
 1982
 1996
@@ -1228,13 +1218,34 @@ Entrata in vigore
 1987
 1987
 1987
+
+26 giugno
+26 giugno
+25 giugno
+18 settembre
+30 novembre
+14 luglio
+
+1987
+1987
+1996 A
+1995
+1990 A
+1989
+
+26 dicembre
+26 dicembre
+25 dicembre
+18 marzo
+30 maggio
+14 gennaio
+
+1987
+1987
 1996
 1996
 1991
 1990
-1992
-1992
-2005
 13
 
 0.518.522
@@ -1248,6 +1259,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Polonia
+23 ottobre
+Portogallo
+27 maggio
+Qatar
+5 gennaio
 Regno Unito
 28 gennaio
 Akrotiri e Dhekelia
@@ -1262,6 +1279,8 @@ del Sud
 gruppo Pitcairn (Ducie, Oeno,
 Henderson e Pitcairn)
 2 luglio
+Guernesey
+15 giugno
 Isole Caimane
 2 luglio
 Isole Falkland
@@ -1270,6 +1289,8 @@ Isole Turche e Caicos
 2 luglio
 Isole Vergini britanniche
 2 luglio
+Man, Isola di
+15 giugno
 Montserrat
 2 luglio
 Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
@@ -1321,27 +1342,29 @@ Sudafrica
 21 novembre
 Sudan
 13 luglio
-Suriname
-16 dicembre
-Svezia
-31 agosto
-Svizzera
-17 febbraio
-
 14
 
 Entrata in vigore
 
+1991
+1992
+2005 A
 1998
 2002
 2002
 2002
 
+23 aprile
+27 novembre
+5 luglio
 28 luglio
 2 gennaio
 2 gennaio
 2 gennaio
 
+1992
+1992
+2005
 1998
 2003
 2003
@@ -1354,24 +1377,30 @@ Entrata in vigore
 2003
 
 2002
+2011
 2002
 2002
 2002
 2002
+2011
 2002
 
 2 gennaio
+15 dicembre
 2 gennaio
 2 gennaio
 2 gennaio
 2 gennaio
+15 dicembre
 2 gennaio
 
 2003
+2011
 2003
 2003
 2003
 2003
+2011
 2003
 
 2002
@@ -1405,9 +1434,6 @@ Entrata in vigore
 1989
 1995 A
 2006 A
-1985 A
-1979
-1982
 
 2 gennaio
 17 gennaio
@@ -1431,9 +1457,6 @@ Entrata in vigore
 21 ottobre
 21 maggio
 13 gennaio
-16 giugno
-29 febbraio
-17 agosto
 
 2003
 1985
@@ -1457,9 +1480,6 @@ Entrata in vigore
 1989
 1996
 2007
-1986
-1980
-1982
 
 Protezione delle vittime dei conflitti armati non internazionali. Prot. II
 
@@ -1470,6 +1490,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Suriname
+Svezia
+Svizzera
 Swaziland
 Tagikistan
 Tanzania
@@ -1490,6 +1513,9 @@ Yemen
 Zambia
 Zimbabwe
 
+16 dicembre
+31 agosto
+17 febbraio
 2 novembre
 13 gennaio
 15 febbraio
@@ -1521,6 +1547,9 @@ c
 
 Entrata in vigore
 
+1985 A
+1979
+1982
 1995 A
 1993 S
 1983 A
@@ -1541,6 +1570,9 @@ Entrata in vigore
 1995 A
 1992 A
 
+16 giugno
+29 febbraio
+17 agosto
 2 maggio
 21 dicembre
 15 agosto
@@ -1561,6 +1593,9 @@ Entrata in vigore
 4 novembre
 19 aprile
 
+1986
+1980
+1982
 1996
 1991
 1983
