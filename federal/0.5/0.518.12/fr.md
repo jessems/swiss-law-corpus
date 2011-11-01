@@ -4,8 +4,8 @@ sr: "0.518.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1951/181_184_180"
 title: "Convention de Genève du 12 août 1949 pour l'amélioration du sort des blessés et des malades dans les forces armées en campagne (CG I) (avec annexes)"
 lang: "fr"
-version: "2007-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/181_184_180/20070419/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1951-181_184_180-20070419-fr-pdf-a.pdf"
+version: "2011-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/181_184_180/20111102/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1951-181_184_180-20111102-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 17 mars 19502
 Instrument de ratification déposé par la Suisse le 31 mars 1950
 Entrée en vigueur pour la Suisse le 21 octobre 1950
 
-(Etat le 19 avril 2007)
+(Etat le 2 novembre 2011)
 
 Les soussignés, Plénipotentiaires des Gouvernements représentés à la Conférence
 diplomatique qui s’est réunie à Genève du 21 avril au 12 août 1949 en vue de reviser
@@ -100,7 +100,7 @@ présente Convention s’appliquera jusqu’au moment de leur rapatriement défi
 2
 
 Amélioration du sort des blessés et des malades dans les
-forces armées en campagne – Conv. de Genève de 1949
+forces armées en campagne. Conv. de Genève de 1949
 
 0.518.12
 
@@ -181,7 +181,7 @@ cas échéant, proposer à l’agrément des Parties au conflit une personnalit�
 4
 
 Amélioration du sort des blessés et des malades dans les
-forces armées en campagne – Conv. de Genève de 1949
+forces armées en campagne. Conv. de Genève de 1949
 
 0.518.12
 
@@ -217,8 +217,7 @@ les conditions suivantes:
 a. D’avoir à leur tête une personne responsable pour ses subordonnés;
 b. D’avoir un signe distinctif fixe et reconnaissable à distance;
 c. De porter ouvertement les armes;
-d. De se conformer, dans leurs opérations, aux lois et coutumes de la
-guerre;
+d. De se conformer, dans leurs opérations, aux lois et coutumes de la guerre;
 
 3.
 
@@ -293,7 +292,7 @@ d.
 Le ou les prénoms;
 
 Amélioration du sort des blessés et des malades dans les
-forces armées en campagne – Conv. de Genève de 1949
+forces armées en campagne. Conv. de Genève de 1949
 
 0.518.12
 
@@ -389,7 +388,7 @@ ces établissements et formations sanitaires en danger.
 8
 
 Amélioration du sort des blessés et des malades dans les
-forces armées en campagne – Conv. de Genève de 1949
+forces armées en campagne. Conv. de Genève de 1949
 
 0.518.12
 
@@ -485,7 +484,7 @@ avant tout emploi, d’en faire la notification à la partie adverse.
 10
 
 Amélioration du sort des blessés et des malades dans les
-forces armées en campagne – Conv. de Genève de 1949
+forces armées en campagne. Conv. de Genève de 1949
 
 0.518.12
 
@@ -541,9 +540,8 @@ RS 0.518.42
 Protection des victimes de la guerre
 
 Art. 29
-Le personnel désigné à l’art. 25, tombé aux mains de l’ennemi, sera considéré
-comme prisonnier de guerre, mais il sera employé à des missions sanitaires pour
-autant que le besoin s’en fasse sentir.
+Le personnel désigné à l’art. 25, tombé aux mains de l’ennemi, sera considéré comme prisonnier de guerre, mais il sera employé à des missions sanitaires pour autant
+que le besoin s’en fasse sentir.
 Art. 30
 Les membres du personnel dont la rétention ne sera pas indispensable en vertu des
 dispositions de l’art. 28, seront rendus à la Partie au conflit dont ils relèvent dès
@@ -579,7 +577,7 @@ A leur départ, elles emporteront les effets, objets personnels et valeurs, les 
 RS 0.518.42
 
 Amélioration du sort des blessés et des malades dans les
-forces armées en campagne – Conv. de Genève de 1949
+forces armées en campagne. Conv. de Genève de 1949
 
 0.518.12
 
@@ -654,7 +652,7 @@ seront supportés par la Puissance dont dépendent les blessés et malades.
 14
 
 Amélioration du sort des blessés et des malades dans les
-forces armées en campagne – Conv. de Genève de 1949
+forces armées en campagne. Conv. de Genève de 1949
 
 0.518.12
 
@@ -733,7 +731,7 @@ Lorsque ces activités se poursuivront en temps de guerre, les conditions de l�
 16
 
 Amélioration du sort des blessés et des malades dans les
-forces armées en campagne – Conv. de Genève de 1949
+forces armées en campagne. Conv. de Genève de 1949
 
 0.518.12
 
@@ -810,7 +808,7 @@ A la demande d’une Partie au conflit, une enquête devra être ouverte, selon 
 RS 0.518.42
 
 Amélioration du sort des blessés et des malades dans les
-forces armées en campagne – Conv. de Genève de 1949
+forces armées en campagne. Conv. de Genève de 1949
 
 0.518.12
 
@@ -827,10 +825,9 @@ En raison de l’hommage rendu à la Suisse par l’adoption des couleurs fédé
 interverties et de la confusion qui peut naître entre les armoiries de la Suisse et le
 signe distinctif de la Convention, l’emploi par des particuliers, sociétés ou maisons
 de commerce, des armoiries de la Confédération suisse, de même que tout signe en
-constituant une imitation, soit comme marque de fabrique ou de commerce ou
-comme élément de ces marques, soit dans un but contraire à la loyauté commerciale,
-soit dans des conditions susceptibles de blesser le sentiment national suisse, sera
-interdit en tout temps.
+constituant une imitation, soit comme marque de fabrique ou de commerce ou comme élément de ces marques, soit dans un but contraire à la loyauté commerciale, soit
+dans des conditions susceptibles de blesser le sentiment national suisse, sera interdit
+en tout temps.
 Toutefois, les Hautes Parties contractantes qui n’étaient pas parties à la Convention
 de Genève du 27 juillet 1929, pourront accorder aux usagers antérieurs des emblèmes, dénominations ou marques visés au premier alinéa, un délai maximum de trois
 ans, dès l’entrée en vigueur de la présente Convention, pour en abandonner l’usage,
@@ -897,7 +894,7 @@ nom desquelles la Convention aura été signée ou l’adhésion notifiée.
 [RS 11 457]
 
 Amélioration du sort des blessés et des malades dans les
-forces armées en campagne – Conv. de Genève de 1949
+forces armées en campagne. Conv. de Genève de 1949
 
 0.518.12
 
@@ -979,7 +976,7 @@ d.
 Elles ne seront pas situées dans des régions qui, selon toute probabilité, peuvent avoir une importance pour la conduite de la guerre.
 
 Amélioration du sort des blessés et des malades dans les
-forces armées en campagne – Conv. de Genève de 1949
+forces armées en campagne. Conv. de Genève de 1949
 
 0.518.12
 
@@ -1049,88 +1046,73 @@ Le présent accord s’appliquera également aux localités que les Puissances a
 
 24
 
-Numéro de la carte:
+0.518.12
 
-.....................................
+Amélioration du sort des blessés et des malades dans les
+forces armées en campagne. Conv. de Genève de 1949
 
-Date de l’établissement
-de la carte:
+Recto
 
-.....................................
+Annexe II
 
-.................................................................................
-
-Le titulaire de la présente carte est protégé par la
-Convention de Genève du 12 août 1949 pour
-l’amélioration du sort des blessés et des malades
-dans les forces armées en campagne en qualité de
-
-Numéro matricule: .................................................
-
-Grade: .....................................................................
-
-Date de naissance: ..................................................
-
-Prénoms: .................................................................
-
-Nom: .......................................................................
-
-pour les membres du personnel sanitaire et religieux attachés aux forces armées sur mer
-
-Carte d’identité
+Verso
 
 (Place réservée à l’indication
 du pays et de l’autorité militaire
 qui délivrent la présente carte).
 
-Recto
-
-Amélioration du sort des blessés et des malades dans les
-forces armées en campagne – Conv. de Genève de 1949
-
-Yeux
-
-Cheveux
-
 Signature ou empreintes
 digitales ou les deux
 
-.................................................................................
+Photographie
+du porteur
 
-.................................................................................
-
-.................................................................................
-
-.................................................................................
-
-.................................................................................
-
-.................................................................................
-
-Autres éléments éventuels d’identification:
-
-Taille
+Carte d’identité
+pour les membres du personnel sanitaire et religieux attachés aux forces armées sur mer
 
 Timbre sec de
 l’autorité militaire
 délivrant la carte
 
-Photographie
-du porteur
+Nom: .......................................................................
+Prénoms: .................................................................
+Date de naissance: ..................................................
+Grade: .....................................................................
+Numéro matricule: .................................................
+Le titulaire de la présente carte est protégé par la
+Convention de Genève du 12 août 1949 pour
+l’amélioration du sort des blessés et des malades
+dans les forces armées en campagne en qualité de
+.................................................................................
+Date de l’établissement
+de la carte:
 
-Verso
+Numéro de la carte:
 
+.....................................
+
+.....................................
+
+Taille
+
+Yeux
+
+Cheveux
+
+Autres éléments éventuels d’identification:
+.................................................................................
+.................................................................................
+.................................................................................
+.................................................................................
+.................................................................................
+.................................................................................
 25
-
-Annexe II
-
-0.518.12
 
 0.518.12
 
 Protection des victimes de la guerre
 
-Champ d’application des quatre conventions13 le 19 avril 200714
+Champ d’application des quatre conventions13 le 2 novembre 201114
 Etats parties
 
 Ratification
@@ -1331,11 +1313,13 @@ Entrée en vigueur
 1951
 
 RS 0.518.12 (conv. I), 0.518.23 (conv. II), 0.518.42 (conv. III), 0.518.51 (conv. IV).
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+RO 1972 1780, 1975 1744, 1976 2272, 1978 1753, 1982 659, 1984 422, 1985 600, 1986
+923, 1987 873, 1990 1420, 2004 3903, 2007 3757 et 2012 111. Une version du champ
+d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 Amélioration du sort des blessés et des malades dans les forces armées
-en campagne – Conv. de Genève de 1949
+en campagne. Conv. de Genève de 1949
 
 Etats parties
 
@@ -1805,9 +1789,11 @@ Entrée en vigueur
 2007
 
 Amélioration du sort des blessés et des malades dans les forces armées
-en campagne – Conv. de Genève de 1949
+en campagne. Conv. de Genève de 1949
 
 0.518.12
+
+Entrée en vigueur
 
 Etats parties
 
@@ -1815,8 +1801,6 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Mozambique
 Myanmar
@@ -1837,8 +1821,11 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines
 Convention I
@@ -1857,10 +1844,6 @@ Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Marin
 Saint-Siège
-Saint-Vincent-et-les
-Grenadines
-Salomon, Iles
-Samoa
 
 14 mars
 25 août
@@ -1882,8 +1865,7 @@ Samoa
 23 octobre
 3 août
 3 août
-1er janvier
-15 février
+3 août
 
 1983 A
 14 septembre
@@ -1924,10 +1906,8 @@ Samoa
 3 février
 1954
 3 février
-1986
-1er janvier
-1956
-15 août
+1954
+3 février
 
 1983
 1993
@@ -1949,7 +1929,22 @@ Samoa
 1962
 1955
 1955
-1986
+1955
+
+3 août
+3 août
+15 février
+
+1954
+1954
+1956
+
+3 février
+3 février
+15 août
+
+1955
+1955
 1956
 
 7 février
@@ -2020,34 +2015,16 @@ Samoa
 1954
 1951
 
-1er avril
-6 juillet
-23 août
-
-1981 A
-1981 S
-1984 S
-
-1er octobre
-7 juillet
-1er janvier
-
-1981
-1978
-1962
 29
 
 0.518.12
 
-Protection des victimes de la guerre
-
 Etats parties
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
+Saint-Vincent-et-les
+Grenadines
+Salomon, Iles
+Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie-et-Monténégro
@@ -2085,7 +2062,22 @@ Uruguay*
 Vanuatu
 Venezuela
 Vietnam*
+Yémen
 
+30
+
+Protection des victimes de la guerre
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+1er avril
+6 juillet
+23 août
 21 mai
 23 avril
 16 octobre
@@ -2097,6 +2089,9 @@ Vietnam*
 12 juillet
 23 septembre
 
+1981 A
+1981 S
+1984 S
 1976 A
 1963 S
 2001 S
@@ -2108,6 +2103,9 @@ Vietnam*
 1962 A
 1957 A
 
+1er octobre
+7 juillet
+1er janvier
 21 novembre
 20 juin
 27 avril
@@ -2119,6 +2117,9 @@ Vietnam*
 12 janvier
 23 mars
 
+1981
+1978
+1962
 1976
 1960
 1992
@@ -2201,6 +2202,7 @@ Vietnam*
 27 octobre
 13 février
 28 juin
+16 juillet
 
 1963 A
 1963 A
@@ -2213,6 +2215,7 @@ Vietnam*
 1982 A
 1956
 1957 A
+1970 A
 
 17 novembre
 24 mars
@@ -2225,6 +2228,7 @@ Vietnam*
 27 avril
 13 août
 28 décembre
+16 janvier
 
 1963
 1964
@@ -2237,13 +2241,10 @@ Vietnam*
 1983
 1956
 1957
-
-30
-
-Entrée en vigueur
+1971
 
 Amélioration du sort des blessés et des malades dans les forces armées
-en campagne – Conv. de Genève de 1949
+en campagne. Conv. de Genève de 1949
 
 Etats parties
 
@@ -2252,11 +2253,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Yémen
 Zambie
 Zimbabwe
 
-16 juillet
 19 octobre
 7 mars
 
@@ -2271,15 +2270,12 @@ b
 
 Entrée en vigueur
 
-1970 A
 1966 A
 1983 A
 
-16 janvier
 19 avril
 7 septembre
 
-1971
 1967
 1983
 
