@@ -4,8 +4,8 @@ sr: "0.518.521"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362"
 title: "Zusatzprotokoll vom 8. Juni 1977 zu den Genfer Abkommen vom 12. August 1949 über den Schutz der Opfer internationaler bewaffneter Konflikte (Protokoll I) (mit Anhängen)"
 lang: "de"
-version: "2009-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362/20090624/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1362_1362_1362-20090624-de-pdf-a.pdf"
+version: "2011-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362/20111102/de/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1362_1362_1362-20111102-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 9. Oktober 19812
 Schweizerische Ratifikationsurkunde hinterlegt am 17. Februar 1982
 In Kraft getreten für die Schweiz am 17. August 1982
 
-(Stand am 24. Juni 2009)
+(Stand am 2. November 2011)
 
 Präambel
 Die Hohen Vertragsparteien,
@@ -66,8 +66,7 @@ Art. 1
 
 Allgemeine Grundsätze und Anwendungsbereich
 
-1. Die Hohen Vertragsparteien verpflichten sich, dieses Protokoll unter allen
-Umständen einzuhalten und seine Einhaltung durchzusetzen.
+1. Die Hohen Vertragsparteien verpflichten sich, dieses Protokoll unter allen Umständen einzuhalten und seine Einhaltung durchzusetzen.
 2. In Fällen, die von diesem Protokoll oder anderen internationalen Übereinkünften
 nicht erfasst sind, verbleiben Zivilpersonen und Kombattanten unter dem Schutz und
 der Herrschaft der Grundsätze des Völkerrechts, wie sie sich aus feststehenden
@@ -95,14 +94,13 @@ Im Sinne dieses Protokolls
 
 a)
 
-bedeutet «I. Abkommen», «II. Abkommen», III. Abkommen» und «IV.
-Abkommen» jeweils das Genfer Abkommen vom 12. August 19495 zur
-Verbesserung des Loses der Verwundeten und Kranken der bewaffneten
-Kräfte im Felde, das Genfer Abkommen vom 12. August 19496 zur Verbesserung des Loses der Verwundeten, Kranken und Schiffbrüchigen der bewaffneten Kräfte zur See, das Genfer Abkommen vom 12. August 19497
-über die Behandlung der Kriegsgefangenen und das Genfer Abkommen vom
-12. August 19498 über den Schutz der Zivilpersonen in Kriegszeiten; «die
-Abkommen» bedeutet die vier Genfer Abkommen vom 12. August 1949
-zum Schutz der Kriegsopfer;
+bedeutet «I. Abkommen», «II. Abkommen», III. Abkommen» und «IV. Abkommen» jeweils das Genfer Abkommen vom 12. August 19495 zur Verbesserung des Loses der Verwundeten und Kranken der bewaffneten Kräfte
+im Felde, das Genfer Abkommen vom 12. August 19496 zur Verbesserung
+des Loses der Verwundeten, Kranken und Schiffbrüchigen der bewaffneten
+Kräfte zur See, das Genfer Abkommen vom 12. August 19497 über die Behandlung der Kriegsgefangenen und das Genfer Abkommen vom 12. August
+19498 über den Schutz der Zivilpersonen in Kriegszeiten; «die Abkommen»
+bedeutet die vier Genfer Abkommen vom 12. August 1949 zum Schutz der
+Kriegsopfer;
 
 b)
 
@@ -123,10 +121,8 @@ Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
 
 c)
 
-bedeutet «Schutzmacht» einen neutralen oder anderen nicht am Konflikt
-beteiligten Staat, der von einer am Konflikt beteiligten Partei benannt, von
-der gegnerischen Partei anerkannt und bereit ist, die in den Abkommen und
-diesem Protokoll einer Schutzmacht übertragenen Aufgaben wahrzunehmen;
+bedeutet «Schutzmacht» einen neutralen oder anderen nicht am Konflikt beteiligten Staat, der von einer am Konflikt beteiligten Partei benannt, von der
+gegnerischen Partei anerkannt und bereit ist, die in den Abkommen und diesem Protokoll einer Schutzmacht übertragenen Aufgaben wahrzunehmen;
 
 d)
 
@@ -139,8 +135,7 @@ Beginn und Ende der Anwendung
 Unbeschadet der Bestimmungen, die jederzeit anwendbar sind,
 a)
 
-werden die Abkommen und dieses Protokoll angewendet, sobald eine in
-Artikel 1 dieses Protokolls genannte Situation eintritt;
+werden die Abkommen und dieses Protokoll angewendet, sobald eine in Artikel 1 dieses Protokolls genannte Situation eintritt;
 
 b)
 
@@ -206,9 +201,8 @@ Art. 6
 Fachpersonal
 
 1. Die Hohen Vertragsparteien bemühen sich bereits in Friedenszeiten mit Unterstützung der nationalen Gesellschaften des Roten Kreuzes (Roten Halbmonds, Roten
-Löwen mit Roter Sonne), Fachpersonal auszubilden, um die Anwendung der
-Abkommen und dieses Protokolls und insbesondere die Tätigkeit der Schutzmächte
-zu erleichtern.
+Löwen mit Roter Sonne), Fachpersonal auszubilden, um die Anwendung der Abkommen und dieses Protokolls und insbesondere die Tätigkeit der Schutzmächte zu
+erleichtern.
 2. Für die Einstellung und Ausbildung dieses Personals sind die einzelnen Staaten
 zuständig.
 3. Das Internationale Komitee vom Roten Kreuz hält für die Hohen Vertragsparteien Listen der so ausgebildeten Personen bereit, soweit sie von den Hohen Vertragsparteien aufgestellt und ihm zu diesem Zweck übermittelt worden sind.
@@ -219,8 +213,7 @@ Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
 
 0.518.521
 
-4. Die Bedingungen für den Einsatz dieses Personals ausserhalb des eigenen
-Hoheitsgebiets sind in jedem Fall Gegenstand besonderer Vereinbarungen zwischen
+4. Die Bedingungen für den Einsatz dieses Personals ausserhalb des eigenen Hoheitsgebiets sind in jedem Fall Gegenstand besonderer Vereinbarungen zwischen
 den betroffenen Parteien.
 Art. 7
 
@@ -241,12 +234,10 @@ Terminologie
 Im Sinne dieses Protokolls
 a)
 
-bedeutet «Verwundete» und «Kranke» Militär- oder Zivilpersonen, die
-wegen Verwundung, Erkrankung oder anderer körperlicher oder geistiger
-Störungen oder Gebrechen medizinischer Hilfe oder Pflege bedürfen und die
-jede feindselige Handlung unterlassen. Als solche gelten auch Wöchnerinnen, Neugeborene und andere Personen, die sofortiger medizinischer Hilfe
-oder Pflege bedürfen, wie beispielsweise Gebrechliche und Schwangere, und
-die jede feindselige Handlung unterlassen;
+bedeutet «Verwundete» und «Kranke» Militär- oder Zivilpersonen, die wegen Verwundung, Erkrankung oder anderer körperlicher oder geistiger Störungen oder Gebrechen medizinischer Hilfe oder Pflege bedürfen und die jede feindselige Handlung unterlassen. Als solche gelten auch Wöchnerinnen,
+Neugeborene und andere Personen, die sofortiger medizinischer Hilfe oder
+Pflege bedürfen, wie beispielsweise Gebrechliche und Schwangere, und die
+jede feindselige Handlung unterlassen;
 
 b)
 
@@ -294,8 +285,7 @@ bedeutet «Sanitätseinheiten» militärische oder zivile Einrichtungen und
 sonstige Einheiten, die zu sanitätsdienstlichen Zwecken gebildet worden
 sind, nämlich zum Aufsuchen, zur Bergung, Beförderung, Untersuchung
 oder Behandlung – einschliesslich erster Hilfe – der Verwundeten, Kranken
-und Schiffbrüchigen sowie zur Verhütung von Krankheiten. Der Begriff
-umfasst unter anderem Lazarette und ähnliche Einheiten, Blutspendedienste,
+und Schiffbrüchigen sowie zur Verhütung von Krankheiten. Der Begriff umfasst unter anderem Lazarette und ähnliche Einheiten, Blutspendedienste,
 medizinische Vorsorgezentren und -institute, medizinische Depots sowie
 medizinische und pharmazeutische Vorratslager dieser Einheiten. Die Sanitätseinheiten können ortsfest oder beweglich, ständig oder nichtständig sein;
 
@@ -329,8 +319,7 @@ k)
 gelten Sanitätspersonal, Sanitätseinheiten und Sanitätstransportmittel als
 «ständig», wenn sie auf unbestimmte Zeit ausschliesslich sanitätsdienstlichen Zwecken zugewiesen sind. Sanitätspersonal, Sanitätseinheiten und
 Sanitätstransportmittel gelten als «nichtständig», wenn sie für begrenzte Zeit
-während der gesamten Dauer derselben ausschliesslich zu sanitätsdienstlichen Zwecken eingesetzt werden. Sofern nichts anderes bestimmt ist,
-umfassen die Begriffe «Sanitätspersonal», «Sanitätseinheiten» und «Sanitätstransportmittel» sowohl die ständigen als auch die nichtständigen;
+während der gesamten Dauer derselben ausschliesslich zu sanitätsdienstlichen Zwecken eingesetzt werden. Sofern nichts anderes bestimmt ist, umfassen die Begriffe «Sanitätspersonal», «Sanitätseinheiten» und «Sanitätstransportmittel» sowohl die ständigen als auch die nichtständigen;
 
 Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
 
@@ -378,8 +367,7 @@ Schutz und Pflege
 1. Alle Verwundeten, Kranken und Schiffbrüchigen, gleichviel welcher Partei sie
 angehören, werden geschont und geschützt.
 2. Sie werden unter allen Umständen mit Menschlichkeit behandelt und erhalten so
-umfassend und so schnell wie möglich die für ihren Zustand erforderliche medizinische Pflege und Betreuung. Aus anderen als medizinischen Gründen darf kein
-Unterschied zwischen ihnen gemacht werden.
+umfassend und so schnell wie möglich die für ihren Zustand erforderliche medizinische Pflege und Betreuung. Aus anderen als medizinischen Gründen darf kein Unterschied zwischen ihnen gemacht werden.
 Art. 11
 
 Schutz von Personen
@@ -408,9 +396,9 @@ medizinische oder wissenschaftliche Versuche vorzunehmen,
 
 c)
 
-Gewebe oder Organe für Übertragungen zu entfernen, soweit diese Massnahmen nicht gemäss den Voraussetzungen nach Absatz 1 gerechtfertigt
-sind.
+Gewebe oder Organe für Übertragungen zu entfernen,
 
+soweit diese Massnahmen nicht gemäss den Voraussetzungen nach Absatz 1 gerechtfertigt sind.
 3. Ausnahmen von dem in Absatz 2 Buchstabe c bezeichneten Verbot sind nur bei
 der Entnahme von Blut oder Haut für Übertragungen zulässig, sofern die Einwilligung freiwillig und ohne Zwang oder Überredung und der Eingriff nur zu therapeutischen Zwecken und unter Bedingungen erfolgt, die mit den allgemein anerkannten
 medizinischen Grundsätzen im Einklang stehen und Kontrollen unterliegen, die dem
@@ -428,8 +416,7 @@ zu bemühen.
 genannten Personen stammen, sofern die Entnahmen unter der Verantwortung dieser
 Partei erfolgen. Ferner ist jede am Konflikt beteiligte Partei bemüht, Unterlagen über
 alle medizinischen Verfahren betreffend Personen zu führen, die infolge einer in
-Artikel 1 genannten Situation interniert oder in Haft gehalten sind oder denen
-anderweitig die Freiheit entzogen ist. Diese Unterlagen müssen der Schutzmacht
+Artikel 1 genannten Situation interniert oder in Haft gehalten sind oder denen anderweitig die Freiheit entzogen ist. Diese Unterlagen müssen der Schutzmacht
 jederzeit zur Einsicht zur Verfügung stehen.
 Art. 12
 
@@ -450,13 +437,13 @@ b)
 von der zuständigen Behörde einer am Konflikt beteiligten Partei anerkannt
 und ermächtigt sind oder
 
-c)
-
-nach Massgabe des Artikels 9 Absatz 2 dieses Protokolls oder des Artikels 27 des 1. Abkommens ermächtigt sind.
-
 Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
 
+c)
+
 0.518.521
+
+nach Massgabe des Artikels 9 Absatz 2 dieses Protokolls oder des Artikels 27 des 1. Abkommens ermächtigt sind.
 
 3. Die am Konflikt beteiligten Parteien sind aufgefordert, einander mitzuteilen, wo
 sich ihre ortsfesten Sanitätseinheiten befinden. Unterbleibt eine solche Mitteilung, so
@@ -484,8 +471,7 @@ leichten Handfeuerwaffen ausgerüstet ist;
 
 b)
 
-die Tatsache, dass die Einheit von einer Wache, durch Posten oder von
-einem Geleittrupp geschützt wird;
+die Tatsache, dass die Einheit von einer Wache, durch Posten oder von einem Geleittrupp geschützt wird;
 
 c)
 
@@ -513,22 +499,23 @@ a)
 
 dass die Mittel zur sofortigen angemessenen medizinischen Behandlung der
 verwundeten und kranken Angehörigen der Streitkräfte der Besetzungsmacht oder von Kriegsgefangenen benötigt werden;
+9
+
+0.518.521
+
+Schutz der Kriegsopfer
 
 b)
 
 dass die Mittel nur so lange requiriert werden, wie dies notwendig ist;
 
-9
-
-0.518.521
 c)
-
-Art. 15
-
-Schutz der Kriegsopfer
 
 dass sofortige Vorkehrungen getroffen werden, um die medizinische Versorgung der Zivilbevölkerung sowie der bereits betreuten Verwundeten und
 Kranken, die von der Requisition betroffen sind, weiterhin gesichert bleibt.
+
+Art. 15
+
 Schutz des zivilen Sanitäts- und Seelsorgepersonals
 
 1. Das zivile Sanitätspersonal wird geschont und geschützt.
@@ -551,8 +538,7 @@ Art. 16
 Allgemeiner Schutz der ärztlichen Aufgabe
 
 1. Niemand darf bestraft werden, weil er eine ärztliche Tätigkeit ausgeübt hat, die
-mit dem ärztlichen Ehrenkodex im Einklang steht, gleichviel unter welchen
-Umständen und zu wessen Nutzen sie ausgeübt worden ist.
+mit dem ärztlichen Ehrenkodex im Einklang steht, gleichviel unter welchen Umständen und zu wessen Nutzen sie ausgeübt worden ist.
 2. Wer eine ärztliche Tätigkeit ausübt, darf nicht gezwungen werden, Handlungen
 vorzunehmen oder Arbeiten zu verrichten, die mit den Regeln des ärztlichen Ehrenkodexes, mit sonstigen dem Wohl der Verwundeten und Kranken dienenden medizinischen Regeln oder mit den Bestimmungen der Abkommen oder dieses Protokolls
 unvereinbar sind, oder Handlungen oder Arbeiten zu unterlassen, die auf Grund
@@ -602,14 +588,10 @@ bescheinigt, erkennbar sein.
 4. Mit Zustimmung der zuständigen Dienststelle werden Sanitätseinheiten und
 -transportmittel mit dem Schutzzeichen gekennzeichnet. Die in Artikel 22 dieses
 Protokolls bezeichneten Schiffe und sonstigen Wasserfahrzeuge werden nach Massgabe des II. Abkommens gekennzeichnet.
-5. Eine am Konflikt beteiligte Partei kann im Einklang mit Kapitel III des
-Anhangs I dieses Protokolls gestatten, dass neben dem Schutzzeichen auch
-Erkennungssignale zur Kennzeichnung von Sanitätseinheiten und -transportmitteln
-verwendet werden. In den in jenem Kapitel vorgesehenen besonderen Fällen können
+5. Eine am Konflikt beteiligte Partei kann im Einklang mit Kapitel III des Anhangs I dieses Protokolls gestatten, dass neben dem Schutzzeichen auch Erkennungssignale zur Kennzeichnung von Sanitätseinheiten und -transportmitteln verwendet werden. In den in jenem Kapitel vorgesehenen besonderen Fällen können
 Sanitätstransportmittel ausnahmsweise Erkennungssignale verwenden, ohne das
 Schutzzeichen zu führen.
-6. Die Anwendung der Absätze 1 bis 5 wird durch die Kapitel I bis III des
-Anhangs I dieses Protokolls geregelt. Soweit in Kapitel III dieses Anhangs nichts
+6. Die Anwendung der Absätze 1 bis 5 wird durch die Kapitel I bis III des Anhangs I dieses Protokolls geregelt. Soweit in Kapitel III dieses Anhangs nichts
 anderes bestimmt ist, dürfen die dort zur ausschliesslichen Verwendung durch
 Sanitätseinheiten und -transportmittel bestimmten Signale nur zur Kennzeichnung
 11
@@ -720,8 +702,7 @@ und Schiffbrüchigen benötigt werden.
 einer Weisung nach Absatz 2 Folge zu leisten, stellt eine den Feind schädigende
 Handlung im Sinne des Artikels 34 des II. Abkommens dar.
 4. Eine am Konflikt beteiligte Partei kann einer gegnerischen Partei so früh wie
-möglich vor dem Auslaufen den Namen, die Merkmale, die voraussichtliche
-Abfahrtszeit, den Kurs und die geschätzte Geschwindigkeit der Sanitätsschiffe oder
+möglich vor dem Auslaufen den Namen, die Merkmale, die voraussichtliche Abfahrtszeit, den Kurs und die geschätzte Geschwindigkeit der Sanitätsschiffe oder
 sonstigen Sanitätswasserfahrzeuge mitteilen, insbesondere bei Schiffen mit einem
 Bruttoraumgehalt von mehr als 2000 Registertonnen; sie kann auch weitere Angaben
 machen, welche die Kennzeichnung und Erkennung erleichtern würden. Die gegnerische Partei bestätigt den Empfang dieser Angaben.
@@ -763,9 +744,7 @@ Art. 26
 
 Sanitätsluftfahrzeuge in Kontakt- oder ähnlichen Zonen
 
-1. In oder über den tatsächlich von eigenen oder befreundeten Streitkräften
-beherrschten Teilen der Kontaktzone und in oder über Gebieten, bei denen nicht
-eindeutig feststeht, wer sie tatsächlich beherrscht, kann der Schutz der Sanitätsluftfahrzeuge nur dann voll wirksam sein, wenn vorher zwischen den zuständigen
+1. In oder über den tatsächlich von eigenen oder befreundeten Streitkräften beherrschten Teilen der Kontaktzone und in oder über Gebieten, bei denen nicht eindeutig feststeht, wer sie tatsächlich beherrscht, kann der Schutz der Sanitätsluftfahrzeuge nur dann voll wirksam sein, wenn vorher zwischen den zuständigen
 militärischen Dienststellen der am Konflikt beteiligten Parteien eine Vereinbarung
 entsprechend Artikel 29 getroffen worden ist. In Ermangelung einer solchen Vereinbarung operieren die Sanitätsluftfahrzeuge auf eigene Gefahr; sie werden aber dennoch geschont, sobald sie als solche erkannt worden sind.
 2. Der Ausdruck «Kontaktzone» bezeichnet jedes Landgebiet, in dem die vorderen
@@ -932,8 +911,7 @@ im Hoheitsgebiet eines neutralen oder eines anderen nicht am Konflikt beteiligte
 Staates, so darf es untersucht werden, damit festgestellt wird, ob es sich tatsächlich
 um ein Sanitätsluftfahrzeug handelt. Die Untersuchung hat unverzüglich zu beginnen und ist zügig durchzuführen. Die untersuchende Partei darf nicht verlangen, dass
 die Verwundeten und Kranken der das Luftfahrzeug betreibenden Partei von Bord
-gebracht werden, sofern dies nicht für die Untersuchung unerlässlich ist. Die untersuchende Partei trägt auf jeden Fall dafür Sorge, dass sich der Zustand der Verwundeten und Kranken durch die Untersuchung oder dadurch, dass sie von Bord
-gebracht werden, nicht verschlechtert. Ergibt die Untersuchung, dass es sich tatsäch-
+gebracht werden, sofern dies nicht für die Untersuchung unerlässlich ist. Die untersuchende Partei trägt auf jeden Fall dafür Sorge, dass sich der Zustand der Verwundeten und Kranken durch die Untersuchung oder dadurch, dass sie von Bord gebracht werden, nicht verschlechtert. Ergibt die Untersuchung, dass es sich
 
 17
 
@@ -941,11 +919,13 @@ gebracht werden, nicht verschlechtert. Ergibt die Untersuchung, dass es sich tat
 
 Schutz der Kriegsopfer
 
-lich um ein Sanitätsluftfahrzeug handelt, so wird dem Luftfahrzeug und seinen
-Insassen mit Ausnahme derjenigen, die nach den Regeln des in bewaffneten Konflikten anwendbaren Völkerrechts in Gewahrsam gehalten werden müssen, gestattet,
-seinen Flug fortzusetzen, wobei ihm angemessene Erleichterungen gewährt werden.
-Ergibt die Untersuchung, dass es sich nicht um ein Sanitätsluftfahrzeug handelt, so
-wird es beschlagnahmt, und seine Insassen werden entsprechend Absatz 4 behandelt.
+tatsächlich um ein Sanitätsluftfahrzeug handelt, so wird dem Luftfahrzeug und
+seinen Insassen mit Ausnahme derjenigen, die nach den Regeln des in bewaffneten
+Konflikten anwendbaren Völkerrechts in Gewahrsam gehalten werden müssen,
+gestattet, seinen Flug fortzusetzen, wobei ihm angemessene Erleichterungen gewährt
+werden. Ergibt die Untersuchung, dass es sich nicht um ein Sanitätsluftfahrzeug
+handelt, so wird es beschlagnahmt, und seine Insassen werden entsprechend Absatz
+4 behandelt.
 4. Die mit Zustimmung der örtlichen Behörden im Hoheitsgebiet eines neutralen
 oder eines anderen nicht am Konflikt beteiligten Staates nicht nur vorübergehend
 von einem Sanitätsluftfahrzeug abgesetzten Verwundeten, Kranken und Schiffbrüchigen werden in Ermangelung einer anders lautenden Abmachung zwischen
@@ -1016,9 +996,9 @@ Sterbliche Überreste
 1. Sterbliche Überreste von Personen, die im Zusammenhang mit einer Besetzung
 oder während eines durch Besetzung oder Feindseligkeiten verursachten Freiheitsentzugs verstorben sind, und von Personen, die keine Angehörigen des Staates
 waren, in dem sie infolge von Feindseligkeiten verstorben sind, werden geachtet;
-auch die Grabstätten aller dieser Personen werden nach Artikel 130 des IV.
-Abkommens geachtet, instand gehalten und gekennzeichnet, soweit die Überreste
-oder Grabstätten nicht auf Grund der Abkommen und dieses Protokolls eine günstigere Behandlung erfahren würden.
+auch die Grabstätten aller dieser Personen werden nach Artikel 130 des IV. Abkommens geachtet, instand gehalten und gekennzeichnet, soweit die Überreste oder
+Grabstätten nicht auf Grund der Abkommen und dieses Protokolls eine günstigere
+Behandlung erfahren würden.
 2. Sobald die Umstände und die Beziehungen zwischen den gegnerischen Parteien
 es gestatten, treffen die Hohen Vertragsparteien, in deren Hoheitsgebiet Gräber
 beziehungsweise andere Stätten gelegen sind, in denen sich die sterblichen Überreste
@@ -1052,8 +1032,7 @@ und Grabstätten anwenden.
 berechtigt,
 a)
 
-wenn die Exhumierung nach Massgabe der Absätze 2 Buchstabe c und 3
-erfolgt oder
+wenn die Exhumierung nach Massgabe der Absätze 2 Buchstabe c und 3 erfolgt oder
 
 b)
 
@@ -1117,10 +1096,9 @@ das Vortäuschen eines zivilen oder Nichtkombattantenstatus;
 d)
 
 das Vortäuschen eines geschützten Status durch Benutzung von Abzeichen,
-Emblemen oder Uniformen der Vereinten Nationen oder neutraler oder
-anderer nicht am Konflikt beteiligter Staaten.
+Emblemen oder Uniformen der Vereinten Nationen oder neutraler oder anderer nicht am Konflikt beteiligter Staaten.
 
-2. Krieglisten sind nicht verboten. Kriegslisten sind Handlungen, die einen Gegner
+2. Kriegslisten sind nicht verboten. Kriegslisten sind Handlungen, die einen Gegner
 irreführen oder ihn zu unvorsichtigem Handeln veranlassen sollen, die aber keine
 Regel des in bewaffneten Konflikten anwendbaren Völkerrechts verletzen und nicht
 heimtückisch sind, weil sie den Gegner nicht verleiten sollen, auf den sich aus
@@ -1162,8 +1140,7 @@ Art. 41
 
 Schutz eines ausser Gefecht befindlichen Gegners
 
-1. Wer als ausser Gefecht befindlich erkannt wird oder unter den gegebenen
-Umständen als solcher erkannt werden sollte, darf nicht angegriffen werden.
+1. Wer als ausser Gefecht befindlich erkannt wird oder unter den gegebenen Umständen als solcher erkannt werden sollte, darf nicht angegriffen werden.
 2. Ausser Gefecht befindlich ist,
 a)
 
@@ -1251,19 +1228,16 @@ wegen einer von ihr begangenen Straftat vor Gericht gestellt und bestraft wird.
 Schutz der Kriegsopfer
 
 5. Ein Kombattant, der in die Gewalt einer gegnerischen Partei gerät, während er
-nicht an einem Angriff oder an einer Kriegshandlung zur Vorbereitung eines
-Angriffs beteiligt ist, verwirkt wegen seiner früheren Tätigkeit nicht sein Recht, als
+nicht an einem Angriff oder an einer Kriegshandlung zur Vorbereitung eines Angriffs beteiligt ist, verwirkt wegen seiner früheren Tätigkeit nicht sein Recht, als
 Kombattant und Kriegsgefangener zu gelten.
-6. Dieser Artikel berührt nicht das Recht einer Person, nach Artikel 4 des III.
-Abkommens als Kriegsgefangener zu gelten.
+6. Dieser Artikel berührt nicht das Recht einer Person, nach Artikel 4 des III. Abkommens als Kriegsgefangener zu gelten.
 7. Dieser Artikel bezweckt nicht, die allgemein anerkannte Staatenpraxis in Bezug
 auf das Tragen von Uniformen durch Kombattanten zu ändern, die den regulären,
 uniformierten bewaffneten Einheiten einer am Konflikt beteiligten Partei angehören.
 8. Ausser den in Artikel 13 des I. und II. Abkommens genannten Kategorien von
 Personen haben alle in Artikel 43 dieses Protokolls bezeichneten Mitglieder der
 Streitkräfte einer am Konflikt beteiligten Partei Anspruch auf Schutz nach den
-genannten Abkommen, wenn sie verwundet oder krank oder – im Fall des II.
-Abkommens – auf See oder in anderen Gewässern schiffbrüchig sind.
+genannten Abkommen, wenn sie verwundet oder krank oder – im Fall des II. Abkommens – auf See oder in anderen Gewässern schiffbrüchig sind.
 Art. 45
 
 Schutz von Personen, die an Feindseligkeiten teilgenommen haben
@@ -1313,8 +1287,7 @@ der in einem von einer gegnerischen Partei besetzten Gebiet ansässig ist und f�
 Partei, der er angehört, in diesem Gebiet Informationen von militärischem Wert
 beschafft oder zu beschaffen versucht, so gilt dies nicht als Spionage, sofern er nicht
 unter Vorspiegelung falscher Tatsachen oder bewusst heimlich tätig wird. Ferner
-verliert eine solche Person nur dann ihren Anspruch auf den Status eines Kriegsgefangenen und darf nur dann als Spion behandelt werden, wenn sie bei einer
-Spionagetätigkeit gefangen genommen wird.
+verliert eine solche Person nur dann ihren Anspruch auf den Status eines Kriegsgefangenen und darf nur dann als Spion behandelt werden, wenn sie bei einer Spionagetätigkeit gefangen genommen wird.
 4. Ein Angehöriger der Streitkräfte einer am Konflikt beteiligten Partei, der in
 einem von einer gegnerischen Partei besetzten Gebiet nicht ansässig ist und dort
 Spionage betrieben hat, verliert nur dann seinen Anspruch auf den Status eines
@@ -1349,17 +1322,18 @@ wer weder Staatsangehöriger einer am Konflikt beteiligten Partei ist noch in
 einem von einer am Konflikt beteiligten Partei kontrollierten Gebiet ansässig
 ist,
 
+25
+
+0.518.521
+
+Schutz der Kriegsopfer
+
 e)
 
 wer nicht Angehöriger der Streitkräfte einer am Konflikt beteiligten Partei
 ist und
 
-25
-
-0.518.521
 f)
-
-Schutz der Kriegsopfer
 
 wer nicht von einem nicht am Konflikt beteiligten Staat in amtlichem Auftrag als Angehöriger seiner Streitkräfte entsandt worden ist.
 
@@ -1445,9 +1419,7 @@ Objekte unterschiedslos treffen können.
 a)
 
 ein Angriff durch Bombardierung – gleichviel mit welchen Methoden oder
-Mitteln – bei dem mehrere deutlich voneinander getrennte militärische Einzelziele in einer Stadt, einem Dorf oder einem sonstigen Gebiet, in dem
-Zivilpersonen oder zivile Objekte ähnlich stark konzentriert sind, wie ein
-einziges militärisches Ziel behandelt werden, und
+Mitteln – bei dem mehrere deutlich voneinander getrennte militärische Einzelziele in einer Stadt, einem Dorf oder einem sonstigen Gebiet, in dem Zivilpersonen oder zivile Objekte ähnlich stark konzentriert sind, wie ein einziges militärisches Ziel behandelt werden, und
 
 b)
 
@@ -1527,9 +1499,9 @@ Art. 54
 Schutz der für die Zivilbevölkerung lebensnotwendigen Objekte
 
 1. Das Aushungern von Zivilpersonen als Mittel der Kriegführung ist verboten.
-2. Es ist verboten, für die Zivilbevölkerung lebensnotwendige Objekte wie Nahrungsmittel, zur Erzeugung von Nahrungsmitteln genutzte landwirtschaftliche
-Gebiete, Ernte- und Viehbestände, Trinkwasserversorgungsanlagen und -vorräte
-sowie Bewässerungsanlagen anzugreifen, zu zerstören, zu entfernen oder unbrauchbar zu machen, um sie wegen ihrer Bedeutung für den Lebensunterhalt der Zivilbevölkerung oder der gegnerischen Partei vorzuenthalten, gleichviel ob Zivilpersonen ausgehungert oder zum Fortziehen veranlasst werden sollen oder ob andere
+2. Es ist verboten, für die Zivilbevölkerung lebensnotwendige Objekte wie Nahrungsmittel, zur Erzeugung von Nahrungsmitteln genutzte landwirtschaftliche Gebiete, Ernte- und Viehbestände, Trinkwasserversorgungsanlagen und -vorräte sowie
+Bewässerungsanlagen anzugreifen, zu zerstören, zu entfernen oder unbrauchbar zu
+machen, um sie wegen ihrer Bedeutung für den Lebensunterhalt der Zivilbevölkerung oder der gegnerischen Partei vorzuenthalten, gleichviel ob Zivilpersonen ausgehungert oder zum Fortziehen veranlasst werden sollen oder ob andere
 Gründe massgebend sind.
 3. Die in Absatz 2 vorgesehenen Verbote finden keine Anwendung, wenn die aufgeführten Objekte von einer gegnerischen Partei
 a)
@@ -1576,9 +1548,7 @@ gefährliche Kräfte freisetzen und dadurch schwere Verluste unter der Zivilbev�
 2. Der in Absatz 1 vorgesehene besondere Schutz vor Angriffen endet
 a)
 
-bei Staudämmen oder Deichen nur dann, wenn sie zu anderen als ihren
-gewöhnlichen Zwecken und zur regelmässigen, bedeutenden und unmittelbaren Unterstützung von Kriegshandlungen benutzt werden und wenn ein
-solcher Angriff das einzige praktisch mögliche Mittel ist, um diese Unterstützung zu beenden;
+bei Staudämmen oder Deichen nur dann, wenn sie zu anderen als ihren gewöhnlichen Zwecken und zur regelmässigen, bedeutenden und unmittelbaren Unterstützung von Kriegshandlungen benutzt werden und wenn ein solcher Angriff das einzige praktisch mögliche Mittel ist, um diese Unterstützung zu beenden;
 
 b)
 
@@ -1633,27 +1603,20 @@ Zivilpersonen und zivile Objekte verschont bleiben.
 a)
 
 Wer einen Angriff plant oder beschliesst,
-i) hat alles praktisch Mögliche zu tun, um sicherzugehen, dass die
-Angriffsziele weder Zivilpersonen noch zivile Objekte sind und nicht
-unter besonderem Schutz stehen, sondern militärische Ziele im Sinne
-des Artikels 52 Absatz 2 sind und dass der Angriff nicht nach diesem
-Protokoll verboten ist;
-ii) hat bei der Wahl der Angriffsmittel und -methoden alle praktisch möglichen Vorsichtsmassnahmen zu treffen, um Verluste unter der
-Zivilbevölkerung, die Verwundung von Zivilpersonen und die Beschädigung ziviler Objekte, die dadurch mit verursacht werden könnten, zu
-vermeiden und in jedem Fall auf ein Mindestmass zu beschränken;
+i) hat alles praktisch Mögliche zu tun, um sicherzugehen, dass die Angriffsziele weder Zivilpersonen noch zivile Objekte sind und nicht unter
+besonderem Schutz stehen, sondern militärische Ziele im Sinne des Artikels 52 Absatz 2 sind und dass der Angriff nicht nach diesem Protokoll verboten ist;
+ii) hat bei der Wahl der Angriffsmittel und -methoden alle praktisch möglichen Vorsichtsmassnahmen zu treffen, um Verluste unter der Zivilbevölkerung, die Verwundung von Zivilpersonen und die Beschädigung
+ziviler Objekte, die dadurch mit verursacht werden könnten, zu vermeiden und in jedem Fall auf ein Mindestmass zu beschränken;
 iii) hat von jedem Angriff Abstand zu nehmen, bei dem damit zu rechnen
 ist, dass er auch Verluste unter der Zivilbevölkerung, die Verwundung
-von Zivilpersonen, die Beschädigung ziviler Objekte oder mehrere derartige Folgen zusammen verursacht, die in keinem Verhältnis zum
-erwarteten konkreten und unmittelbaren militärischen Vorteil stehen;
+von Zivilpersonen, die Beschädigung ziviler Objekte oder mehrere derartige Folgen zusammen verursacht, die in keinem Verhältnis zum erwarteten konkreten und unmittelbaren militärischen Vorteil stehen;
 
 b)
 
 ein Angriff ist endgültig oder vorläufig einzustellen, wenn sich erweist, dass
 sein Ziel nicht militärischer Art ist, dass es unter besonderem Schutz steht
-oder dass damit zu rechnen ist, dass der Angriff auch Verluste unter der
-Zivilbevölkerung, die Verwundung von Zivilpersonen, die Beschädigung
-ziviler Objekte oder mehrere derartige Folgen zusammen verursacht, die in
-keinem Verhältnis zum erwarteten konkreten und unmittelbaren militärischen Vorteil stehen;
+oder dass damit zu rechnen ist, dass der Angriff auch Verluste unter der Zivilbevölkerung, die Verwundung von Zivilpersonen, die Beschädigung ziviler Objekte oder mehrere derartige Folgen zusammen verursacht, die in keinem Verhältnis zum erwarteten konkreten und unmittelbaren militärischen
+Vorteil stehen;
 
 31
 
@@ -1849,28 +1812,23 @@ Not leidenden Gebieten;
 xii) Notinstandsetzung unentbehrlicher öffentlicher Versorgungseinrichtungen;
 xiii) Bestattungsnotdienst;
 xiv) Hilfsdienste bei der Erhaltung lebensnotwendiger Objekte;
-xv) zur Wahrnehmung jeder dieser Aufgaben erforderliche zusätzliche
-Tätigkeiten, zu denen auch Planung und Organisation gehören;
+xv) zur Wahrnehmung jeder dieser Aufgaben erforderliche zusätzliche Tätigkeiten, zu denen auch Planung und Organisation gehören;
 
 b)
 
-bedeutet «Zivilschutzorganisationen» die von den zuständigen Behörden
-einer am Konflikt beteiligten Partei zur Wahrnehmung einer der unter Buchstabe a genannten Aufgaben geschaffenen oder zugelassenen Einrichtungen
+bedeutet «Zivilschutzorganisationen» die von den zuständigen Behörden einer am Konflikt beteiligten Partei zur Wahrnehmung einer der unter Buchstabe a genannten Aufgaben geschaffenen oder zugelassenen Einrichtungen
 und anderen Einheiten, die ausschliesslich diesen Aufgaben zugewiesen und
 ausschliesslich dafür eingesetzt werden;
 
 c)
 
 bedeutet «Personal» der Zivilschutzorganisationen die Personen, die eine am
-Konflikt beteiligte Partei ausschliesslich der Wahrnehmung der unter Buchstabe a genannten Aufgaben zuweist, darunter das Personal, das von der
-zuständigen Behörde dieser Partei ausschliesslich der Verwaltung dieser
-Organisationen zugewiesen wird;
+Konflikt beteiligte Partei ausschliesslich der Wahrnehmung der unter Buchstabe a genannten Aufgaben zuweist, darunter das Personal, das von der zuständigen Behörde dieser Partei ausschliesslich der Verwaltung dieser Organisationen zugewiesen wird;
 
 d)
 
 bedeutet «Material» der Zivilschutzorganisationen die Ausrüstung, Vorräte
-und Transportmittel, welche diese Organisationen zur Wahrnehmung der
-unter Buchstabe a genannten Aufgaben verwenden.
+und Transportmittel, welche diese Organisationen zur Wahrnehmung der unter Buchstabe a genannten Aufgaben verwenden.
 35
 
 0.518.521
@@ -1934,10 +1892,12 @@ nicht am Konflikt beteiligter Staaten und internationale
 Koordinierungsorganisationen
 
 1. Die Artikel 62, 63, 65 und 66 finden auch auf Personal und Material ziviler
-Zivilschutzorganisationen neutraler oder anderer nicht am Konflikt beteiligter Staaten Anwendung, die im Hoheitsgebiet einer am Konflikt beteiligten Partei mit
-Zustimmung und unter der Leitung dieser Partei Zivilschutzaufgaben nach Artikel 61 wahrnehmen. Einer betroffenen gegnerischen Partei wird so bald wie möglich
-von dieser Hilfe Mitteilung gemacht. Diese Tätigkeit darf unter keinen Umständen
-als Einmischung in den Konflikt angesehen werden. Sie soll jedoch unter gebührender Berücksichtigung der Sicherheitsinteressen der betroffenen am Konflikt beteiligten Parteien ausgeübt werden.
+Zivilschutzorganisationen neutraler oder anderer nicht am Konflikt beteiligter Staaten Anwendung, die im Hoheitsgebiet einer am Konflikt beteiligten Partei mit Zustimmung und unter der Leitung dieser Partei Zivilschutzaufgaben nach Artikel 61
+wahrnehmen. Einer betroffenen gegnerischen Partei wird so bald wie möglich von
+dieser Hilfe Mitteilung gemacht. Diese Tätigkeit darf unter keinen Umständen als
+Einmischung in den Konflikt angesehen werden. Sie soll jedoch unter gebührender
+Berücksichtigung der Sicherheitsinteressen der betroffenen am Konflikt beteiligten
+Parteien ausgeübt werden.
 2. Am Konflikt beteiligte Parteien, welche die in Absatz 1 genannte Hilfe erhalten,
 und die Hohen Vertragsparteien, die sie gewähren, sollen gegebenenfalls die internationale Koordinierung dieser Zivilschutzmassnahmen erleichtern. In diesem Fall
 findet dieses Kapitel auf die zuständigen internationalen Organisationen Anwendung.
@@ -2027,8 +1987,8 @@ und militärische Einheiten
 1. Angehörige der Streitkräfte und militärische Einheiten, die den Zivilschutzorganisationen zugeteilt sind, werden geschont und geschützt,
 a)
 
-wenn dieses Personal und diese Einheiten ständig für die Wahrnehmung
-einer der in Artikel 61 bezeichneten Aufgaben zugewiesen und ausschliesslich dafür eingesetzt sind;
+wenn dieses Personal und diese Einheiten ständig für die Wahrnehmung einer der in Artikel 61 bezeichneten Aufgaben zugewiesen und ausschliesslich
+dafür eingesetzt sind;
 
 b)
 
@@ -2037,8 +1997,7 @@ wenn das diesen Aufgaben zugewiesene Personal für die Dauer des Konflikts keine
 c)
 
 wenn dieses Personal sich deutlich von anderen Angehörigen der Streitkräfte
-durch auffälliges Tragen des ausreichend grossen internationalen Schutzzeichens des Zivilschutzes unterscheidet und wenn es den in Kapitel V des
-Anhangs 1 dieses Protokolls bezeichneten Ausweis besitzt, der seinen Status
+durch auffälliges Tragen des ausreichend grossen internationalen Schutzzeichens des Zivilschutzes unterscheidet und wenn es den in Kapitel V des Anhangs 1 dieses Protokolls bezeichneten Ausweis besitzt, der seinen Status
 bescheinigt;
 
 d)
@@ -2146,8 +2105,7 @@ Beteiligung dieses Personals bedarf der Zustimmung der Partei, in deren Hoheitsg
 2. Dieses Personal wird geschont und geschützt.
 3. Jede Partei, die Hilfssendungen empfängt, unterstützt soweit irgend möglich das
 in Absatz 1 genannte Personal bei der Erfüllung seines Hilfsauftrags. Nur im Fall
-zwingender militärischer Notwendigkeit darf die Tätigkeit des Hilfspersonals
-begrenzt oder seine Bewegungsfreiheit vorübergehend eingeschränkt werden.
+zwingender militärischer Notwendigkeit darf die Tätigkeit des Hilfspersonals begrenzt oder seine Bewegungsfreiheit vorübergehend eingeschränkt werden.
 4. Das Hilfspersonal darf seinen Auftrag im Sinne dieses Protokolls unter keinen
 Umständen überschreiten. Es hat insbesondere die Sicherheitsbedürfnisse der Partei
 zu berücksichtigen, in deren Hoheitsgebiet es seine Aufgaben durchführt. Der Auftrag jedes Mitglieds des Hilfspersonals, das diese Bedingungen nicht beachtet, kann
@@ -2416,8 +2374,7 @@ Geschlecht des Kindes;
 
 d)
 
-Geburtsort und -datum (oder ungefähres Alter, wenn das Datum nicht
-bekannt ist);
+Geburtsort und -datum (oder ungefähres Alter, wenn das Datum nicht bekannt ist);
 
 e)
 
@@ -2445,7 +2402,7 @@ Anschrift der Familie des Kindes;
 
 k)
 
-eine etwaige Kennummer des Kindes;
+eine etwaige Kennnummer des Kindes;
 
 1)
 
@@ -2475,8 +2432,7 @@ gegenwärtige Anschrift des Kindes im Aufnahmeland;
 
 s)
 
-falls das Kind vor seiner Rückkehr stirbt, Datum, Ort und Umstände des
-Todes sowie Bestattungsort.
+falls das Kind vor seiner Rückkehr stirbt, Datum, Ort und Umstände des Todes sowie Bestattungsort.
 
 Kapitel III
 Journalisten
@@ -2495,8 +2451,7 @@ Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
 
 2. Sie sind als solche nach den Abkommen und diesem Protokoll geschützt, sofern
 sie nichts unternehmen, was ihren Status als Zivilpersonen beeinträchtigt; sind sie
-aber bei den Streitkräften als Kriegsberichterstatter akkreditiert, so bleibt der
-Anspruch auf den nach Artikel 4 Buchstabe A Absatz 4 des III. Abkommens vorgesehenen Status unberührt.
+aber bei den Streitkräften als Kriegsberichterstatter akkreditiert, so bleibt der Anspruch auf den nach Artikel 4 Buchstabe A Absatz 4 des III. Abkommens vorgesehenen Status unberührt.
 3. Sie können einen dem Muster in Anhang II dieses Protokolls entsprechenden
 Ausweis erhalten. Dieser Ausweis, der von der Regierung des Staates ausgestellt
 wird, dessen Angehörige sie sind, in dem sie ansässig sind oder in dem sich das
@@ -2661,8 +2616,7 @@ persönlichen Würde einschliessen;
 
 d)
 
-weitgehende Zerstörungen verursachende Angriffe, die gegen eindeutig
-erkannte geschichtliche Denkmäler, Kunstwerke oder Kultstätten gerichtet
+weitgehende Zerstörungen verursachende Angriffe, die gegen eindeutig erkannte geschichtliche Denkmäler, Kunstwerke oder Kultstätten gerichtet
 sind, welche zum kulturellen oder geistigen Erbe der Völker gehören und
 denen auf Grund einer besonderen Vereinbarung, zum Beispiel im Rahmen
 einer zuständigen internationalen Organisation, besonderer Schutz gewährt
@@ -2672,9 +2626,7 @@ militärischer Ziele gelegen sind;
 
 e)
 
-Massnahmen, durch die einer durch die Abkommen geschützten oder in
-Absatz 2 genannten Person ihr Recht auf ein unparteiisches ordentliches
-Gerichtsverfahren entzogen wird.
+Massnahmen, durch die einer durch die Abkommen geschützten oder in Absatz 2 genannten Person ihr Recht auf ein unparteiisches ordentliches Gerichtsverfahren entzogen wird.
 
 5. Unbeschadet der Anwendung der Abkommen und dieses Protokolls gelten
 schwere Verletzungen dieser Übereinkünfte als Kriegsverbrechen.
@@ -2719,8 +2671,7 @@ Art. 88
 Rechtshilfe in Strafsachen
 
 1. Die Hohen Vertragsparteien gewähren einander die weitestgehende Hilfe im
-Zusammenhang mit Verfahren, die in Bezug auf schwere Verletzungen der
-Abkommen oder dieses Protokolls eingeleitet werden.
+Zusammenhang mit Verfahren, die in Bezug auf schwere Verletzungen der Abkommen oder dieses Protokolls eingeleitet werden.
 2. Vorbehaltlich der durch die Abkommen und durch Artikel 85 Absatz 1 dieses
 Protokolls festgelegten Rechte und Pflichten arbeiten die Hohen Vertragsparteien,
 sofern die Umstände dies erlauben, auf dem Gebiet der Auslieferung zusammen.
@@ -2748,12 +2699,11 @@ von hohem sittlichem Ansehen und anerkannter Unparteilichkeit.
 
 b)
 
-Sind mindestens zwanzig Hohe Vertragsparteien übereingekommen, die
-Zuständigkeit der Kommission nach Absatz 2 anzuerkennen, so beruft der
-Depositar zu diesem Zeitpunkt und danach in Abständen von fünf Jahren
-eine Sitzung von Vertretern dieser Hohen Vertragsparteien ein, um die Mitglieder der Kommission zu wählen. Auf der Sitzung werden die Mitglieder
-der Kommission in geheimer Wahl aus einer Liste von Personen gewählt, für
-die jede Hohe Vertragspartei einen Namen vorschlagen kann.
+Sind mindestens zwanzig Hohe Vertragsparteien übereingekommen, die Zuständigkeit der Kommission nach Absatz 2 anzuerkennen, so beruft der Depositar zu diesem Zeitpunkt und danach in Abständen von fünf Jahren eine
+Sitzung von Vertretern dieser Hohen Vertragsparteien ein, um die Mitglieder
+der Kommission zu wählen. Auf der Sitzung werden die Mitglieder der
+Kommission in geheimer Wahl aus einer Liste von Personen gewählt, für die
+jede Hohe Vertragspartei einen Namen vorschlagen kann.
 
 c)
 
@@ -2817,16 +2767,14 @@ Verstoss gegen dieses Protokoll Anwendung.
 3. a)
 
 Sofern die beteiligten Parteien nichts anderes vereinbaren, werden alle
-Ermittlungen von einer Kammer durchgeführt, die aus sieben wie folgt
-ernannten Mitgliedern besteht
+Ermittlungen von einer Kammer durchgeführt, die aus sieben wie folgt ernannten Mitgliedern besteht
 i) fünf Mitglieder der Kommission, die nicht Staatsangehörige einer am
 Konflikt beteiligten Partei sein dürfen, werden nach Konsultierung der
 am Konflikt beteiligten Parteien vom Vorsitzenden der Kommission auf
 der Grundlage einer gerechten Vertretung der geographischen Gebiete
 ernannt;
 ii) zwei Ad-hoc-Mitglieder, die nicht Staatsangehörige einer am Konflikt
-beteiligten Partei sein dürfen, werden jeweils von einer von ihnen
-ernannt.
+beteiligten Partei sein dürfen, werden jeweils von einer von ihnen ernannt.
 
 52
 
@@ -2843,8 +2791,7 @@ Mitgliederzahl der Kammer erforderlich ist.
 4. a)
 
 Die nach Absatz 3 zur Durchführung von Ermittlungen gebildete Kammer
-fordert die am Konflikt beteiligten Parteien auf, sie zu unterstützen und
-Beweise vorzulegen. Sie kann auch andere Beweise einholen, die sie für
+fordert die am Konflikt beteiligten Parteien auf, sie zu unterstützen und Beweise vorzulegen. Sie kann auch andere Beweise einholen, die sie für
 zweckdienlich hält, und eine Untersuchung an Ort und Stelle durchführen.
 
 b)
@@ -2960,8 +2907,7 @@ Art. 97
 Änderung
 
 1. Jede Hohe Vertragspartei kann Änderungen dieses Protokolls vorschlagen. Der
-Wortlaut jedes Änderungsvorschlags wird dem Depositar mitgeteilt; dieser
-beschliesst nach Konsultierung aller Hohen Vertragsparteien und des Internationalen
+Wortlaut jedes Änderungsvorschlags wird dem Depositar mitgeteilt; dieser beschliesst nach Konsultierung aller Hohen Vertragsparteien und des Internationalen
 Komitees vom Roten Kreuz, ob eine Konferenz zur Prüfung des Änderungsvorschlags einberufen werden soll.
 2. Der Depositar lädt zu dieser Konferenz alle Hohen Vertragsparteien sowie die
 Vertragsparteien der Abkommen ein, gleichviel ob sie dieses Protokoll unterzeichnet
@@ -3069,8 +3015,7 @@ Art. 102
 Authentische Texte
 
 Die Urschrift dieses Protokolls, dessen arabischer, chinesischer, englischer, französischer, russischer und spanischer Wortlaut gleichermassen verbindlich ist, wird beim
-Depositar hinterlegt; dieser übermittelt allen Vertragsparteien der Abkommen
-beglaubigte Abschriften.
+Depositar hinterlegt; dieser übermittelt allen Vertragsparteien der Abkommen beglaubigte Abschriften.
 (Es folgen die Unterschriften)
 
 57
@@ -3079,16 +3024,16 @@ beglaubigte Abschriften.
 
 Schutz der Kriegsopfer
 
-Geltungsbereich am 24. Juni 200910
+Geltungsbereich am 2. November 201110
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Afghanistan
 Ägypten*
 Albanien
 Algerien* a
@@ -3103,7 +3048,7 @@ Bahamas
 Bahrain
 Bangladesch
 Barbados
-Belarus* a
+Belarusa
 Belgien* a
 Belize
 Benin
@@ -3125,10 +3070,8 @@ Côte d’Ivoire
 Dänemark* a
 Deutschland* a
 Dominica
-Dominikanische Republik
-Dschibuti
-Ecuador
 
+10. November 2009 B
 9. Oktober
 1992
 16. Juli
@@ -3192,13 +3135,9 @@ Ecuador
 1991
 25. April
 1996 B
-26. Mai
-1994 B
-8. April
-1991 B
-10. April
-1979
 
+10. Mai
+2010
 9. April
 1993
 16. Januar
@@ -3260,18 +3199,15 @@ Ecuador
 1991
 25. Oktober
 1996
-26. November 1994
-8. Oktober
-1991
-10. Oktober
-1979
 
 10
 
 58
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1982 1419, 1983 608, 1984 568, 1985 602, 1986 1442, 1987 1032, 1989 781,
+1991 223 2060, 2004 3957, 2006 2119, 2009 3955 und 2012 113.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.518.521
 
@@ -3281,11 +3217,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Dominikanische Republik
+Dschibuti
+Ecuador
 El Salvador
 Estland* a
 Fidschi
@@ -3304,6 +3242,7 @@ Guyana
 Haiti
 Heiliger Stuhl
 Honduras
+Irak
 Irland* a
 Island* a
 Italien* a
@@ -3322,15 +3261,17 @@ Kirgisistan
 Kolumbiena
 Komoren
 Kongo (Brazzaville)
-Kongo (Kinshasa) a
+Kongo (Kinshasa)a
 Korea (Nord-)
 Korea (Süd-)* a
 Kroatiena
-Kuba
-Kuwait
-Laosa
-Lesotho
 
+26. Mai
+1994 B
+8. April
+1991 B
+10. April
+1979
 23. November 1978
 18. Januar
 1993 B
@@ -3362,6 +3303,8 @@ Lesotho
 21. November 1985
 16. Februar
 1995
+1. April
+2010 B
 19. Mai
 1999
 10. April
@@ -3401,13 +3344,12 @@ Lesotho
 1982
 11. Mai
 1992 N
-25. November 1982 B
-17. Januar
-1985 B
-18. November 1980
-20. Mai
-1994 B
 
+26. November 1994
+8. Oktober
+1991
+10. Oktober
+1979
 23. Mai
 1979
 18. Juli
@@ -3442,6 +3384,8 @@ Lesotho
 1986
 16. August
 1995
+1. Oktober
+2010
 19. November 1999
 10. Oktober
 1987
@@ -3478,13 +3422,6 @@ Lesotho
 1982
 8. Oktober
 1991
-25. Mai
-1983
-17. Juli
-1985
-18. Mai
-1981
-20. November 1994
 59
 
 0.518.521
@@ -3495,11 +3432,14 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kuba
+Kuwait
+Laosa
+Lesothoa
 Lettland
 Libanon
 Liberia
@@ -3512,6 +3452,7 @@ Malawi
 Malediven
 Malia
 Malta* a
+Marokko
 Mauretanien
 Mauritius*
 Mazedonien* a
@@ -3528,23 +3469,24 @@ Neuseeland* a c
 Nicaragua
 Niederlande* a
 Aruba
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
-Norwegen* a
+Norwegena
 Oman
 Österreich* a
 Palau
 Panamaa
-Paraguaya
-Peru
-Polena
-Portugala
-Ruandaa
-Rumäniena
-Russland* a
-St. Kitts und Nevis
 
+25. November 1982 B
+17. Januar
+1985 B
+18. November 1980
+20. Mai
+1994 B
 24. Dezember 1991 B
 23. Juli
 1997 B
@@ -3567,6 +3509,8 @@ St. Kitts und Nevis
 1989 B
 17. April
 1989 B
+2. Juni
+2011
 14. März
 1980 B
 22. März
@@ -3598,32 +3542,14 @@ St. Kitts und Nevis
 1987
 26. Juni
 1987
-8. Juni
-1979
-10. Oktober
-1988 B
-14. Dezember 1981
-29. März
-1984 B
-13. August
-1982
-25. Juni
-1996 B
-18. September 1995
-30. November 1990 B
-14. Juli
-1989
-23. Oktober
-1991
-27. Mai
-1992
-19. November 1984 B
-21. Juni
-1990
-29. September 1989
-14. Februar
-1986 B
 
+25. Mai
+1983
+17. Juli
+1985
+18. Mai
+1981
+20. November 1994
 24. Juni
 1992
 23. Januar
@@ -3645,6 +3571,7 @@ St. Kitts und Nevis
 1989
 17. Oktober
 1989
+2. Dezember 2011
 14. September 1980
 22. September 1982
 8. September 1991
@@ -3669,6 +3596,26 @@ St. Kitts und Nevis
 26. Dezember 1987
 26. Dezember 1987
 26. Dezember 1987
+
+26. Juni
+1987
+26. Juni
+1987
+8. Juni
+1979
+10. Oktober
+1988 B
+14. Dezember 1981
+29. März
+1984 B
+13. August
+1982
+25. Juni
+1996 B
+18. September 1995
+
+26. Dezember 1987
+26. Dezember 1987
 8. Dezember 1979
 10. April
 1989
@@ -3680,20 +3627,6 @@ St. Kitts und Nevis
 25. Dezember 1996
 18. März
 1996
-30. Mai
-1991
-14. Januar
-1990
-23. April
-1992
-27. November 1992
-19. Mai
-1985
-21. Dezember 1990
-29. März
-1990
-14. August
-1986
 
 60
 
@@ -3705,13 +3638,17 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
-St. Lucia
-St. Vincent und die Grenadinen
+Paraguaya
+Peru
+Polena
+Portugala
+Ruandaa
+Rumäniena
+Russland* a
 Salomoninseln
 Sambia
 Samoa
@@ -3728,6 +3665,9 @@ Simbabwe
 Slowakeia
 Sloweniena
 Spanien* a
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika
 Sudan
 Suriname
@@ -3746,19 +3686,18 @@ Turkmenistan
 Uganda
 Ukrainea
 Ungarna
-Uruguaya
-Usbekistan
-Vanuatu
-Venezuela
-Vereinigte Arabische Emiratea
-Vereinigtes Königreich* a
-Akrotiri und Dhekelia* a
-Anguilla* a
 
-7. Oktober
-1982 B
-8. April
-1983 B
+30. November 1990 B
+14. Juli
+1989
+23. Oktober
+1991
+27. Mai
+1992
+19. November 1984 B
+21. Juni
+1990
+29. September 1989
 19. September 1988 B
 4. Mai
 1995 B
@@ -3789,6 +3728,12 @@ Anguilla* a
 1992 N
 21. April
 1989
+14. Februar
+1986 B
+7. Oktober
+1982 B
+8. April
+1983 B
 21. November 1995 B
 7. März
 2006 B
@@ -3821,26 +3766,19 @@ Anguilla* a
 1990
 12. April
 1989
-13. Dezember 1985 B
-8. Oktober
-1993 B
-28. Februar
-1985 B
-23. Juli
-1998 B
-9. März
-1983 B
-28. Januar
-1998
-2. Juli
-2002
-2. Juli
-2002
 
-7. April
-1983
-8. Oktober
-1983
+30. Mai
+1991
+14. Januar
+1990
+23. April
+1992
+27. November 1992
+19. Mai
+1985
+21. Dezember 1990
+29. März
+1990
 19. März
 1989
 4. November 1995
@@ -3871,6 +3809,12 @@ Anguilla* a
 1991
 21. Oktober
 1989
+14. August
+1986
+7. April
+1983
+8. Oktober
+1983
 21. Mai
 1996
 7. September 2006
@@ -3902,6 +3846,70 @@ Anguilla* a
 1990
 12. Oktober
 1989
+61
+
+0.518.521
+
+Schutz der Kriegsopfer
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Uruguaya
+Usbekistan
+Vanuatu
+Venezuela
+Vereinigte Arabische Emiratea
+Vereinigtes Königreich* a
+Akrotiri und Dhekelia* a
+Anguilla* a
+Bermudas* a
+Britische Jungferninseln* a
+Britisches AntarktisTerritorium* a
+Britisches Territorium im
+Indischen Ozean* a
+Falklandinseln* a
+Guernsey
+Insel Man
+Kaimaninseln* a
+Montserrat* a
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)* a
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)* a
+Südgeorgien und Südliche
+Sandwichinseln* a
+Turks- und Caicosinseln* a
+Vietnam
+Zentralafrikanische Republik
+Zyperna
+
+13. Dezember 1985 B
+8. Oktober
+1993 B
+28. Februar
+1985 B
+23. Juli
+1998 B
+9. März
+1983 B
+28. Januar
+1998
+2. Juli
+2002
+2. Juli
+2002
+2. Juli
+2002
+2. Juli
+2002
+
 13. Juni
 1986
 8. April
@@ -3917,49 +3925,9 @@ Anguilla* a
 2003
 2. Januar
 2003
-61
-
-0.518.521
-
-Schutz der Kriegsopfer
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung
-(N)
-
-Bermudas* a
-Britische Jungferninseln* a
-Britisches AntarktisTerritorium* a
-Britisches Territorium im
-Indischen Ozean* a
-Falklandinseln* a
-Kaimaninseln* a
-Montserrat* a
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)* a
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)* a
-Südgeorgien und Südliche
-Sandwichinseln* a
-Turks- und Caicosinseln* a
-Vietnam
-Zentralafrikanische Republik
-Zyperna
-
-2. Juli
-2. Juli
-
-2002
-2002
-
 2. Januar
-2. Januar
-
 2003
+2. Januar
 2003
 
 2. Juli
@@ -3968,26 +3936,29 @@ Zyperna
 
 2. Januar
 
-2003
-
 2. Juli
 2. Juli
+15. Juni
+15. Juni
 2. Juli
 2. Juli
 
 2002
 2002
+2011
+2011
 2002
 2002
 
 2. Januar
-2. Januar
-2. Januar
-2. Januar
-
 2003
+2. Januar
 2003
+15. Dezember 2011
+15. Dezember 2011
+2. Januar
 2003
+2. Januar
 2003
 
 2. Juli
@@ -4036,10 +4007,13 @@ c
 
 62
 
-Inkrafttreten
+2003
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Internationalen Komitees vom Roten Kreuz: http://www.icrc.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite des Internationalen Komitees vom
+Roten Kreuz: www.icrc.org eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
 Dieser Vertragsstaat anerkennt die Zuständigkeit der Internationalen Ermittlungskommission gemäss Art. 90 des Prot.
 Auf Grund einer Erklärung der Volksrepublik China vom 31. Mai 1999 ist das Prot. seit
 dem 20. Dez. 1999 auf die Besondere Verwaltungsregion (SAR) Macau anwendbar.
@@ -4089,8 +4063,7 @@ so haltbar wie möglich sein;
 
 c)
 
-in der Landes- oder Amtssprache und ausserdem, falls dies angebracht
-erscheint, in der Lokalsprache der betroffenen Gegend abgefasst sein;
+in der Landes- oder Amtssprache und ausserdem, falls dies angebracht erscheint, in der Lokalsprache der betroffenen Gegend abgefasst sein;
 
 d)
 
@@ -4146,15 +4119,57 @@ dem in Artikel 2 dieser Vorschriften vorgesehenen Ausweis nach Möglichkeit ents
 2. Verhindern die Umstände, dass dem nichtständigen zivilen Sanitäts- und Seelsorgepersonal Ausweise ausgestellt werden, die dem in Artikel 2 dieser Vorschriften
 beschriebenen Ausweis entsprechen, so kann dieses Personal eine von der zuständigen Behörde unterzeichnete Bescheinigung erhalten, die bestätigt, dass der Inhaber
 dem nichtständigen Personal zugewiesen wurde; nach Möglichkeit ist die Dauer der
-Zuteilung und die Berechtigung des Inhabers zum Tragen des Schutzzeichens
-anzugeben. Die Bescheinigung soll Name und Geburtsdatum des Inhabers (oder,
-falls dieses nicht bekannt ist, sein Alter im Zeitpunkt der Ausstellung der Bescheinigung), seine Dienststellung sowie gegebenenfalls seine Kennummer angeben. Sie
-muss mit seiner Unterschrift oder seinem Daumenabdruck oder mit beidem versehen
-sein.
+Zuteilung und die Berechtigung des Inhabers zum Tragen des Schutzzeichens anzugeben. Die Bescheinigung soll Name und Geburtsdatum des Inhabers (oder, falls
+dieses nicht bekannt ist, sein Alter im Zeitpunkt der Ausstellung der Bescheinigung),
+seine Dienststellung sowie gegebenenfalls seine Kennnummer angeben. Sie muss
+mit seiner Unterschrift oder seinem Daumenabdruck oder mit beidem versehen sein.
 
 64
 
-65
+0.518.521
+
+Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
+
+Muster eines Ausweises (Format: 74  105 mm)
+
+Abbildung 1
+
+VORDERSEITE
+(Hier Angabe des Landes und der Behörde,
+die diesen Ausweis ausstellen)
+
+AUSWEIS
+ziviles Sanitäts- Personal
+für STÄNDIGES
+NICHTSTÄNDIGES
+SeelsorgeName ..................................................................................................
+
+RÜCKSEITE
+Grösse ..................
+
+Augen ..................
+
+Haare ....................
+
+Besondere Kennzeichen oder Angaben:
+.............................................................................................................
+.............................................................................................................
+.............................................................................................................
+
+.............................................................................................................
+Geburtsdatum (oder Alter) .................................................................
+Kennnummer (falls vorhanden) ..........................................................
+Der Inhaber dieses Ausweises steht unter dem Schutz der Genfer
+Abkommen vom 12. August 1949 und des Zusatzprotokolls zu den
+Genfer Abkommen vom 12. August 1949 über den Schutz der Opfer
+internationaler bewaffneter Konflikte (Protokoll I) in seiner Eigenschaft als
+.............................................................................................................
+
+LICHTBILD DES INHABERS
+
+.............................................................................................................
+.............................................................................................................
+Ausstellungsdatum ....................
 
 Ausweis Nr. ........................
 Unterschrift der
@@ -4162,67 +4177,13 @@ ausstellenden Behörde
 
 Verfalldatum .......................................................................................
 
-Ausstellungsdatum ....................
-
-.............................................................................................................
-
-.............................................................................................................
-
-Der Inhaber dieses Ausweises steht unter dem Schutz der Genfer
-Abkommen vom 12. August 1949 und des Zusatzprotokolls zu den
-Genfer Abkommen vom 12. August 1949 über den Schutz der Opfer
-internationaler bewaffneter Konflikte (Protokoll I) in seiner Eigenschaft als
-.............................................................................................................
-
-Kennummer (falls vorhanden) ............................................................
-
-Geburtsdatum (oder Alter) .................................................................
-
-.............................................................................................................
-
-Name ..................................................................................................
-
-ziviles Sanitäts- Personal
-für STÄNDIGES
-NICHTSTÄNDIGES
-Seelsorge-
-
-AUSWEIS
-
-(Hier Angabe des Landes und der Behörde,
-die diesen Ausweis ausstellen)
-
-VORDERSEITE
-
-Muster eines Ausweises (Format: 74 × 105 mm)
-
-Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
-
-Augen ..................
-
-Haare ....................
+65
 
 Stempel
 
 Unterschrift und/
 oder Daumenabdruck
 des Inhabers
-
-LICHTBILD DES INHABERS
-
-.............................................................................................................
-.............................................................................................................
-.............................................................................................................
-
-Besondere Kennzeichen oder Angaben:
-
-Grösse ..................
-
-RÜCKSEITE
-
-Abbildung 1
-
-0.518.521
 
 0.518.521
 
@@ -4270,7 +4231,7 @@ Verwendung
 
 Seit 1980 verwendet kein Staat mehr das Emblem des Löwen mit Sonne.
 
-Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
+Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
 
 0.518.521
 
@@ -4279,8 +4240,7 @@ Verfügung stehen, dürfen nicht zu anderen Zwecken, unter Vorbehalt des Lichtsi
 3. Wurde zwischen den am Konflikt beteiligten Parteien keine besondere Vereinbarung getroffen, wonach blaue Blinklichter nur zur Kennzeichnung von Sanitätsfahrzeugen, Sanitätsschiffen und sonstigen Sanitätswasserfahrzeugen verwendet werden
 dürfen, so ist die Verwendung dieser Signale durch andere Fahrzeuge, Schiffe und
 sonstige Wasserfahrzeuge nicht verboten.
-4. Nichtständige Sanitätsluftfahrzeuge, die aus Zeitmangel oder wegen ihrer
-Beschaffenheit nicht mit dem Schutzzeichen versehen werden können, dürfen die in
+4. Nichtständige Sanitätsluftfahrzeuge, die aus Zeitmangel oder wegen ihrer Beschaffenheit nicht mit dem Schutzzeichen versehen werden können, dürfen die in
 diesem Kapitel zugelassenen Erkennungssignale verwenden.
 Art. 7
 
@@ -4342,8 +4302,7 @@ vorgesehener Weg;
 
 e)
 
-voraussichtliche Fahr- oder Flugzeit bzw. Abfahrts- oder Abflugs- und
-Ankunftszeit;
+voraussichtliche Fahr- oder Flugzeit bzw. Abfahrts- oder Abflugs- und Ankunftszeit;
 
 f)
 
@@ -4382,10 +4341,10 @@ notifiziert werden.
 68
 
 SR 0.784.16. Sowie die Konstitution und die Konvention der Internationalen
-Fernmeldeunion vom 22. Dez. 1992 (SR 0.784.0l/.02).
+Fernmeldeunion vom 22. Dez. 1992 (SR 0.784.01/.02).
 SR 0.748.0
 
-Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
+Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
 
 0.518.521
 
@@ -4472,35 +4431,52 @@ dies auf dem Ausweis vermerkt werden.
 SR 0.748.0
 SR 0.748.0
 
-Karte Nr. .............................
-Unterschrift der
-ausstellenden Behörde
+0.518.521
 
-Verfalldatum .......................................................................................
+Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
 
-Ausstellungsdatum ....................
+Muster eines Ausweises für das Zivilschutzpersonal (Format: 74  105 mm)
+
+Abbildung 3
+RÜCKSEITE
+
+VORDERSEITE
+(Hier Angabe des Landes und der Behörde,
+die diesen Ausweis ausstellen)
+
+AUSWEIS
+für Zivilschutzpersonal
+Name ..................................................................................................
+
+Grösse ..................
+
+Augen ..................
+
+Haare ....................
+
+Besondere Kennzeichen oder Angaben:
+.............................................................................................................
+.............................................................................................................
+Waffenbesitz .......................................................................................
 
 .............................................................................................................
-
-.............................................................................................................
-
+Geburtsdatum (oder Alter) .................................................................
+Kennnummer (falls vorhanden) ..........................................................
 Der Inhaber dieses Ausweises steht unter dem Schutz der Genfer
 Abkommen vom 12. August 1949 und des Zusatzprotokolls zu den
 Genfer Abkommen vom 12. August 1949 über den Schutz der Opfer
 internationaler bewaffneter Konflikte (Protokoll I) in seiner Eigenschaft als
 .............................................................................................................
 
-Kennummer (falls vorhanden) ............................................................
-
-Geburtsdatum (oder Alter) .................................................................
+LICHTBILD DES INHABERS
 
 .............................................................................................................
+.............................................................................................................
+Ausstellungsdatum ....................
 
-Name ..................................................................................................
-
-für Zivilschutzpersonal
-
-AUSWEIS
+Karte Nr. .............................
+Unterschrift der
+ausstellenden Behörde
 
 Stempel
 
@@ -4508,35 +4484,9 @@ Unterschrift und/
 oder Daumenabdruck
 des Inhabers
 
-LICHTBILD DES INHABERS
+Verfalldatum .......................................................................................
 
 71
-
-Haare ....................
-
-Abbildung 3
-
-0.518.521
-
-.............................................................................................................
-.............................................................................................................
-Waffenbesitz .......................................................................................
-
-Besondere Kennzeichen oder Angaben:
-
-Augen ..................
-
-(Hier Angabe des Landes und der Behörde,
-die diesen Ausweis ausstellen)
-Grösse ..................
-
-RÜCKSEITE
-
-VORDERSEITE
-
-Muster eines Ausweises für das Zivilschutzpersonal (Format: 74 × 105 mm)
-
-Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
 
 0.518.521
 Art. 16
@@ -4589,7 +4539,7 @@ das Kennzeichen auf einer grossen Fläche angebracht, so kann es so oft wiederho
 werden, wie es den Umständen angemessen ist. Es wird nach Möglichkeit auf einer
 72
 
-Schutz der Opfer internationaler bewaffneter Konflikte – Prot. I
+Schutz der Opfer internationaler bewaffneter Konflikte. Prot. I
 
 0.518.521
 

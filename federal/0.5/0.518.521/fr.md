@@ -4,8 +4,8 @@ sr: "0.518.521"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362"
 title: "Protocole additionnel du 8 juin 1977 aux Conventions de Genève du 12 août 1949 relatif à la protection des victimes des conflits armés internationaux (Protocole I) (avec annexes)"
 lang: "fr"
-version: "2009-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362/20090624/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1362_1362_1362-20090624-fr-pdf-a.pdf"
+version: "2011-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1362_1362_1362/20111102/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1362_1362_1362-20111102-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,9 +23,9 @@ Approuvé par l’Assemblée fédérale le 9 octobre 19811
 Instrument de ratification déposé par la Suisse le 17 février 1982
 Entré en vigueur pour la Suisse le 17 août 1982
 
-(Etat le 24
+(Etat le 2
 
-juin 2009)
+novembre 2011)
 
 Préambule
 Les Hautes Parties contractantes,
@@ -42,7 +42,7 @@ avec la Charte des Nations Unies,
 Réaffirmant, en outre, que les dispositions des Conventions de Genève du 12 août
 1949 et du présent Protocole doivent être pleinement appliquées en toutes circonstances à toutes les personnes protégées par ces instruments, sans aucune distinction
 défavorable fondée sur la nature ou l’origine du conflit armé ou sur les causes soutenues par les Parties au conflit, ou attribuées à celles-ci,
-Sont convenues de ce qui suit:
+sont convenues de ce qui suit:
 
 RO 1982 1362; FF 1981 I 973
 1
@@ -110,7 +110,7 @@ RS 0.518.23
 RS 0.518.42
 RS 0.518.51
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -214,7 +214,7 @@ national feront, dans chaque cas, l’objet d’accords spéciaux entre les Part
 
 4
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 Art. 7
 
@@ -333,7 +333,7 @@ fins sanitaires pour des périodes limitées, pendant toute la durée de ces
 périodes. A moins qu’elles ne soient autrement qualifiées, les expressions
 «personnel sanitaire», «unité sanitaire» et «moyen de transport sanitaire»
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -408,9 +408,9 @@ des expériences médicales ou scientifiques;
 
 c)
 
-des prélèvements de tissus ou d’organes pour des transplantations, sauf si ces
-actes sont justifiés dans les conditions prévues au par. 1.
+des prélèvements de tissus ou d’organes pour des transplantations,
 
+sauf si ces actes sont justifiés dans les conditions prévues au par. 1.
 3. Il ne peut être dérogé à l’interdiction visée au par. 2c que lorsqu’il s’agit de dons
 de sang en vue de transfusion ou de peau destinée à des greffes, à la condition que
 ces dons soient volontaires et ne résultent pas de mesures de coercition ou de persuasion et qu’ils soient destinés à des fins thérapeutiques dans des conditions compatibles avec les normes médicales généralement reconnues et avec les contrôles effectués dans l’intérêt tant du donneur que du receveur.
@@ -455,7 +455,7 @@ Parties d’observer les dispositions du par. 1.
 
 8
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -570,7 +570,7 @@ et à leur prodiguer des soins, même de leur propre initiative. Nul ne sera inq
 poursuivi, condamné ou puni pour de tels actes humanitaires.
 10
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -685,7 +685,7 @@ si la notification envisagée dans cet article n’a pas été faite. Les Partie
 sont toutefois invitées à s’informer mutuellement de tout élément relatif à ces embarcations qui permette de les identifier et de les reconnaître plus facilement.
 12
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 Art. 23
 
@@ -790,7 +790,7 @@ d’une attaque.
 
 14
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -904,7 +904,7 @@ Dès que cet Etat aura reconnu un tel aéronef sanitaire, il devra faire tous le
 
 16
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -1001,7 +1001,7 @@ régime plus favorable en vertu des Conventions et du présent Protocole.
 les Hautes Parties contractantes sur le territoire desquelles sont situées les tombes et,
 le cas échéant, d’autres lieux où se trouvent les restes des personnes décédées en rai18
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -1117,7 +1117,7 @@ où l’usage en est autorisé par cette Organisation.
 
 20
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 Art. 39
 
@@ -1232,7 +1232,7 @@ considéré comme prisonnier de guerre, mais bénéficie néanmoins de protectio
 équivalentes à tous égards à celles qui sont accordées aux prisonniers de guerre par
 22
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -1341,7 +1341,7 @@ f)
 qui n’a pas été envoyée par un Etat autre qu’une Partie au conflit en mission
 officielle en tant que membre des forces armées dudit Etat.
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -1449,7 +1449,7 @@ doivent pas être utilisés pour mettre certains points ou certaines zones à l�
 d’attaques ou de couvrir, favoriser ou gêner des opérations militaires. Les Parties au
 26
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -1566,7 +1566,7 @@ pour les barrages ou les digues, que s’ils sont utilisés à des fins autres q
 leur fonction normale et pour l’appui régulier, important et direct d’opérations militaires, et si de telles attaques sont le seul moyen pratique de faire
 cesser cet appui;
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -1666,7 +1666,7 @@ des attaques contre la population civile, les personnes civiles ou les biens de 
 
 30
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 Art. 58
 
@@ -1793,7 +1793,7 @@ maintenir l’ordre public n’est pas contraire aux conditions posées au par. 
 
 32
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -1898,7 +1898,7 @@ que ce soit aux intérêts de la population civile.
 
 34
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -2005,7 +2005,7 @@ la protection des abris civils.
 
 36
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -2116,7 +2116,7 @@ comme une ingérence dans le conflit armé, ni comme des actes hostiles. Lors de
 distribution de ces envois de secours, priorité sera donnée aux personnes qui, tels les
 38
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -2221,7 +2221,7 @@ a)
 les atteintes portées à la vie, à la santé et au bien-être physique ou mental des
 personnes, notamment:
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 i)
 ii)
@@ -2327,7 +2327,7 @@ d’attentat à la pudeur.
 
 42
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -2466,7 +2466,7 @@ s)
 si l’enfant meurt avant son retour, la date, le lieu et -les circonstances de sa
 mort et le lieu de sa sépulture.
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -2564,7 +2564,7 @@ règlements qu’elles pourront être amenées à adopter pour en assurer l’ap
 
 46
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -2690,7 +2690,7 @@ Conventions et du présent Protocole.
 
 48
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -2818,7 +2818,7 @@ moins des deux membres ad hoc n’a pas été nommé dans le délai fixé, le
 
 50
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -2936,7 +2936,7 @@ b)
 ladite autorité exerce les mêmes droits et s’acquitte des mêmes obligations
 qu’une Haute Partie contractante aux Conventions et au présent Protocole; et
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 c)
 
@@ -3049,7 +3049,7 @@ conformément à l’art. 102 de la Charte des Nations Unies.
 
 54
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -3071,7 +3071,7 @@ fera parvenir des copies certifiées conformes à toutes les Parties aux Convent
 
 Protection des victimes de la guerre
 
-Champ d’application le 24 juin 20099
+Champ d’application le 2 novembre 20119
 Etats parties
 
 Ratification
@@ -3079,6 +3079,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Afghanistan
 Afrique du Sud
 Albanie
 Algérie*
@@ -3094,31 +3095,29 @@ Bahamas
 Bahreïn
 Bangladesh
 Barbade
-Bélarus*
+Bélarus a
 Belgique*
 Belize
 Bénin
-Boliviea
-Bosnie et Herzégovinea
+Bolivie a
+Bosnie et Herzégovine a
 Botswana
-Brésila
+Brésil a
 Brunéi
-Bulgariea
-Burkina Fasoa
+Bulgarie a
+Burkina Faso a
 Burundi
 Cambodge
 Cameroun
 Canada*
-Cap-Verta
+Cap-Vert a
 Chili*
 Chine*
 Hong Kong
-Macaob
-Chyprea
-Colombiea
-Comores
-Congo (Brazzaville)
+Macao b
+Chypre a
 
+10 novembre
 21 novembre
 16 juillet
 16 août
@@ -3155,9 +3154,6 @@ Congo (Brazzaville)
 14 avril
 31 mai
 1er juin
-1er septembre
-21 novembre
-10 novembre
 
 9
 
@@ -3165,6 +3161,7 @@ Congo (Brazzaville)
 
 Entrée en vigueur
 
+2009 A
 1995 A
 1993 A
 1989 A
@@ -3201,10 +3198,8 @@ Entrée en vigueur
 1999
 1999
 1979
-1993 A
-1985 A
-1983 A
 
+10 mai
 21 mai
 16 janvier
 16 février
@@ -3241,10 +3236,13 @@ Entrée en vigueur
 1er juillet
 20 décembre
 1er décembre
-1er mars
-21 mai
-10 mai
 
+RO 1982 1417, 1983 608, 1984 568, 1985 602, 1986 1442, 1987 1032, 1989 781,
+1991 223 2060, 2004 3957, 2006 2119, 2009 3955 et RO 2012 113. Une version du
+champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+2010
 1996
 1994
 1990
@@ -3281,14 +3279,8 @@ Entrée en vigueur
 1997
 1999
 1979
-1994
-1986
-1984
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 Etats parties
 
@@ -3297,19 +3289,22 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Congo (Kinshasa)a
+Colombie a
+Comores
+Congo (Brazzaville)
+Congo (Kinshasa) a
 Corée (Nord)
 Corée (Sud)* a
-Costa Ricaa
+Costa Rica a
 Côte d’Ivoire
-Croatiea
+Croatie a
 Cuba
 Danemark*
 Djibouti
 Dominique
 Egypte*
 El Salvador
-Emirats arabes unisa
+Emirats arabes unis a
 Equateur
 Espagne*
 Estonie* a
@@ -3321,27 +3316,27 @@ Gabon
 Gambie
 Géorgie
 Ghana
-Grècea
+Grèce a
 Grenade
 Guatemala
-Guinéea
+Guinée a
 Guinée-Bissau
 Guinée équatoriale
 Guyana
 Haïti
 Honduras
-Hongriea
-Iles Cooka
+Hongrie a
+Iles Cook a
+Iraq
 Irlande* a
 Islande*
 Italie*
 Jamaïque
 Japon* a
-Jordanie
-Kazakhstan
-Kenya
-Kirghizistan
 
+1er septembre
+21 novembre
+10 novembre
 3 juin
 9 mars
 15 janvier
@@ -3377,20 +3372,20 @@ Kirghizistan
 16 février
 12 avril
 7 mai
+1er avril
 19 mai
 10 avril
 27 février
 29 juillet
 31 août
-1er mai
-5 mai
-23 février
-18 septembre
 
 0.518.521
 
 Entrée en vigueur
 
+1993 A
+1985 A
+1983 A
 1982 A
 1988 A
 1982
@@ -3426,16 +3421,16 @@ Entrée en vigueur
 1995
 1989
 2002 A
+2010 A
 1999
 1987
 1986
 1986 A
 2004 A
-1979
-1992 S
-1999 A
-1992 S
 
+1er mars
+21 mai
+10 mai
 3 décembre
 9 septembre
 15 juillet
@@ -3471,16 +3466,16 @@ Entrée en vigueur
 16 août
 12 octobre
 7 novembre
+1er octobre
 19 novembre
 10 octobre
 27 août
 29 janvier
 28 février
-1er novembre
-21 décembre
-23 août
-21 décembre
 
+1994
+1986
+1984
 1982
 1988
 1982
@@ -3516,15 +3511,12 @@ Entrée en vigueur
 1995
 1989
 2002
+2010
 1999
 1987
 1986
 1987
 2005
-1979
-1991
-1999
-1991
 57
 
 0.518.521
@@ -3538,22 +3530,27 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Jordanie
+Kazakhstan
+Kenya
+Kirghizistan
 Koweït
-Laosa
-Lesotho
+Laos a
+Lesotho a
 Lettonie
 Liban
 Libéria
 Libye
 Liechtenstein*
-Lituaniea
-Luxembourga
+Lituanie a
+Luxembourg a
 Macédoine* a
-Madagascara
+Madagascar a
 Malawi
 Maldives
-Malia
+Mali a
 Malte*
+Maroc
 Maurice*
 Mauritanie
 Mexique
@@ -3561,28 +3558,26 @@ Micronésie
 Moldova
 Monacoa
 Mongolie* a
-Monténégroa
+Monténégro a
 Mozambique
-Namibiea
+Namibie a
 Nauru
 Nicaragua
 Niger
 Nigéria
-Norvège*
+Norvège a
 Nouvelle-Zélande* a c
 Oman
 Ouganda
 Ouzbékistan
 Palaos
-Panamaa
-Paraguaya
-Pays-Bas*
-Antilles néerlandaises
-Aruba
-Pérou
-Polognea
-Portugala
+Panama a
+Paraguay a
 
+1er mai
+5 mai
+23 février
+18 septembre
 17 janvier
 18 novembre
 20 mai
@@ -3599,6 +3594,7 @@ Portugala
 3 septembre
 8 février
 17 avril
+2 juin
 22 mars
 14 mars
 10 mars
@@ -3621,17 +3617,15 @@ Portugala
 25 juin
 18 septembre
 30 novembre
-26 juin
-26 juin
-26 juin
-14 juillet
-23 octobre
-27 mai
 
 58
 
 Entrée en vigueur
 
+1979
+1992 S
+1999 A
+1992 S
 1985 A
 1980
 1994 A
@@ -3648,6 +3642,7 @@ Entrée en vigueur
 1991 A
 1989 A
 1989 A
+2011
 1982 A
 1980 A
 1983 A
@@ -3670,13 +3665,11 @@ Entrée en vigueur
 1996 A
 1995
 1990 A
-1987
-1987
-1987
-1989
-1991
-1992
 
+1er novembre
+21 décembre
+23 août
+21 décembre
 17 juillet
 18 mai
 20 novembre
@@ -3693,6 +3686,7 @@ Entrée en vigueur
 3 mars
 8 août
 17 octobre
+2 décembre
 22 septembre
 14 septembre
 10 septembre
@@ -3715,13 +3709,11 @@ Entrée en vigueur
 25 décembre
 18 mars
 30 mai
-26 décembre
-26 décembre
-26 décembre
-14 janvier
-23 avril
-27 novembre
 
+1979
+1991
+1999
+1991
 1985
 1981
 1994
@@ -3738,6 +3730,7 @@ Entrée en vigueur
 1992
 1989
 1989
+2011
 1982
 1980
 1983
@@ -3760,16 +3753,10 @@ Entrée en vigueur
 1996
 1996
 1991
-1987
-1987
-1987
-1990
-1992
-1992
 
 0.518.521
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 Etats parties
 
@@ -3778,91 +3765,89 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Qatara
-5 avril
+Entrée en vigueur
+
+Pays-Bas*
+Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
+Pérou
+Pologne a
+Portugal a
+Qatar a
 République centrafricaine
-17 juillet
 République dominicaine
-26 mai
-République tchèquea
-5 février
-Roumaniea
-21 juin
+République tchèque a
+Roumanie a
 Royaume-Uni* a
-28 janvier
-2 juillet
 Akrotiri et Dhekelia* a
 Anguilla* a
-2 juillet
 Bermudes* a
-2 juillet
-Géorgie du Sud et Iles Sandwich
-2 juillet
-du Sud* a
+Géorgie du Sud et
+Iles Sandwich du Sud* a
+Guernesey
+Ile de Man
 Iles Cayman* a
-2 juillet
-2 juillet
 Iles Falkland* a
 Iles Pitcairn (Ducie, Oeno,
 Henderson et Pitcairn)* a
-2 juillet
-2 juillet
 Iles Turques et Caïques* a
 Iles Vierges britanniques* a
-2 juillet
 Montserrat* a
-2 juillet
 Sainte-Hélène et dépendances
 (Ascension et Tristan da
 Cunha)* a
-2 juillet
 Territoire antarctique
-2 juillet
 britannique* a
-Territoire britannique de l’Océan
-Indien* a
-2 juillet
+Territoire britannique de
+l’Océan Indien* a
 Russie*
-29 septembre
-Rwandaa
-19 novembre
+Rwanda a
 Saint-Kitts-et-Nevis
-14 février
 Sainte-Lucie
-7 octobre
 Saint-Marin
-5 avril
 Saint-Siège
-21 novembre
 Saint-Vincent-et-les Grenadines
-8 avril
 Salomon, Iles
-19 septembre
-Samoa
-23 août
-Sao Tomé-et-Principe
-5 juillet
-Sénégal
-7 mai
-Serbie-et-Monténégro* a
-16 octobre
-Seychellesa
-8 novembre
-Sierra Leone
-21 octobre
-Slovaquiea
-2 avril
-26 mars
-Slovéniea
-Soudan
-7 mars
-Suède*
-31 août
-Suissea
-17 février
 
-Entrée en vigueur
+26 juin
+26 juin
+26 juin
 
+1987
+1987
+1987
+
+26 décembre
+26 décembre
+26 décembre
+
+1987
+1987
+1987
+
+26 juin
+26 juin
+14 juillet
+23 octobre
+27 mai
+5 avril
+17 juillet
+26 mai
+5 février
+21 juin
+28 janvier
+2 juillet
+2 juillet
+2 juillet
+
+1987
+1987
+1989
+1991
+1992
 1988 A
 1984 A
 1994 A
@@ -3873,6 +3858,11 @@ Entrée en vigueur
 2002
 2002
 
+26 décembre
+26 décembre
+14 janvier
+23 avril
+27 novembre
 5 octobre
 17 janvier
 26 novembre
@@ -3883,6 +3873,11 @@ Entrée en vigueur
 2 janvier
 2 janvier
 
+1987
+1987
+1990
+1992
+1992
 1988
 1985
 1994
@@ -3893,6 +3888,36 @@ Entrée en vigueur
 2003
 2003
 
+2 juillet
+15 juin
+15 juin
+2 juillet
+2 juillet
+
+2002
+2011
+2011
+2002
+2002
+
+2 janvier
+15 décembre
+15 décembre
+2 janvier
+2 janvier
+
+2003
+2011
+2011
+2003
+2003
+
+2 juillet
+2 juillet
+2 juillet
+2 juillet
+
+2002
 2002
 2002
 2002
@@ -3900,19 +3925,6 @@ Entrée en vigueur
 2 janvier
 2 janvier
 2 janvier
-
-2003
-2003
-2003
-
-2002
-2002
-2002
-2002
-
-2 janvier
-2 janvier
-2 janvier
 2 janvier
 
 2003
@@ -3920,17 +3932,31 @@ Entrée en vigueur
 2003
 2003
 
-2002
-
-2 janvier
-
-2003
+2 juillet
 
 2002
 
 2 janvier
 
 2003
+
+2 juillet
+
+2002
+
+2 janvier
+
+2003
+
+2 juillet
+29 septembre
+19 novembre
+14 février
+7 octobre
+5 avril
+21 novembre
+8 avril
+19 septembre
 
 2002
 1989
@@ -3941,17 +3967,6 @@ Entrée en vigueur
 1985
 1983 A
 1988 A
-1984 A
-1996 A
-1985
-2001 S
-1984 A
-1986 A
-1993 S
-1992 S
-2006 A
-1979
-1982
 
 2 janvier
 29 mars
@@ -3962,17 +3977,6 @@ Entrée en vigueur
 21 mai
 8 octobre
 19 mars
-23 février
-5 janvier
-7 novembre
-27 avril
-8 mai
-21 avril
-1er janvier
-25 juin
-7 septembre
-29 février
-17 août
 
 2003
 1990
@@ -3983,17 +3987,6 @@ Entrée en vigueur
 1986
 1983
 1989
-1985
-1997
-1985
-1992
-1985
-1987
-1993
-1991
-2006
-1980
-1982
 59
 
 0.518.521
@@ -4007,16 +4000,27 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie-et-Monténégro* a
+Seychelles a
+Sierra Leone
+Slovaquie a
+Slovénie a
+Soudan
+Suède*
+Suisse a
 Suriname
 Swaziland
 Syrie
-Tadjikistana
+Tadjikistan a
 Tanzanie
 Tchad
 Timor-Leste
-Togoa
-Tongaa
-Trinité-et-Tobagoa
+Togo a
+Tonga a
+Trinité-et-Tobago a
 Tunisie
 Turkménistan
 Ukraine*
@@ -4028,6 +4032,17 @@ Yémen
 Zambie
 Zimbabwe
 
+23 août
+5 juillet
+7 mai
+16 octobre
+8 novembre
+21 octobre
+2 avril
+26 mars
+7 mars
+31 août
+17 février
 16 décembre
 2 novembre
 14 novembre
@@ -4060,6 +4075,17 @@ c
 
 Entrée en vigueur
 
+1984 A
+1996 A
+1985
+2001 S
+1984 A
+1986 A
+1993 S
+1992 S
+2006 A
+1979
+1982
 1985 A
 1995 A
 1983 A
@@ -4081,6 +4107,17 @@ Entrée en vigueur
 1995 A
 1992 A
 
+23 février
+5 janvier
+7 novembre
+27 avril
+8 mai
+21 avril
+1er janvier
+25 juin
+7 septembre
+29 février
+17 août
 16 juin
 2 mai
 14 mai
@@ -4102,6 +4139,17 @@ Entrée en vigueur
 4 novembre
 19 avril
 
+1985
+1997
+1985
+1992
+1985
+1987
+1993
+1991
+2006
+1980
+1982
 1986
 1996
 1984
@@ -4126,7 +4174,7 @@ Entrée en vigueur
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
 anglais pourront être consultés à l’adresse du site Internet du Comité international de la
-Croix Rouge: http://www.icrc.org/ ou obtenus à la Direction du droit international public
+Croix Rouge (www.icrc.org) ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
 Cet Etat partie reconnaît la compétence de la Commission Internationale d’Etablissement
 des faits selon l’art. 90 du protocole.
@@ -4135,7 +4183,7 @@ le protocole est applicable à la Région administrative spéciale (RAS) de Maca
 du 20 déc. 1999.
 Le prot. ne s'applique pas à Nioué et Tokélaou
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 Annexe I 10
@@ -4252,35 +4300,54 @@ son pouce, ou les deux.
 
 62
 
+Protection des victimes des conflits armés internationaux. Prot. I
+
+0.518.521
+
+Modèle de carte d’identité (format: 74  105 mm)
+
+Figure 1
+VERSO
+
+RECTO
+(espace prévu pour le nom du pays,
+et de l’autorité délivrant cette carte)
+
+CARTE D’IDENTITÉ
+PERMANENT
+sanitaire
+pour le personnel religieux civil TEMPORAIRE
+Nom ....................................................................................................
+
+Taille ....................
+
+Yeux ....................
+
+Cheveux ...............
+
+Autres signes distinctifs ou informations:
+.............................................................................................................
+.............................................................................................................
+.............................................................................................................
+
+.............................................................................................................
+Date de naissance (ou âge) .................................................................
+No d’immatriculation (éventuel) ........................................................
+Le titulaire de la présente carte est protégé par les Conventions de
+Genève de 12 août 1949 et par le Protocole additionnel aux Conventions de Genève du 12 août 1949 relatif à la protection des victimes des conflits armés internationaux (Protocole I) en sa qualité de
+.............................................................................................................
+
+PHOTOGRAPHIE DU TITULAIRE
+
+.............................................................................................................
+.............................................................................................................
+Date d’émission ...........................
+
 Carte No ..............................
 Signature de l’autorité
 délivrant la carte
 
 Date d’expiration .................................................................................
-
-Date d’émission ...........................
-
-.............................................................................................................
-
-.............................................................................................................
-
-Le titulaire de la présente carte est protégé par les Conventions de
-Genève de 12 août 1949 et par le Protocole additionnel aux Conventions de Genève du 12 août 1949 relatif à la protection des victimes des conflits armés internationaux (Protocole I) en sa qualité de
-.............................................................................................................
-
-No d’immatriculation (éventuel) ........................................................
-
-Date de naissance (ou âge) .................................................................
-
-.............................................................................................................
-
-Nom ....................................................................................................
-
-PERMANENT
-sanitaire
-pour le personnel religieux civil TEMPORAIRE
-
-CARTE D’IDENTITÉ
 
 Timbre
 
@@ -4288,35 +4355,7 @@ Signature ou empreinte
 du pouce du titulaire
 ou les deux
 
-PHOTOGRAPHIE DU TITULAIRE
-
 63
-
-Cheveux ...............
-
-Figure 1
-
-0.518.521
-
-.............................................................................................................
-.............................................................................................................
-.............................................................................................................
-
-Autres signes distinctifs ou informations:
-
-Yeux ....................
-
-(espace prévu pour le nom du pays,
-et de l’autorité délivrant cette carte)
-Taille ....................
-
-VERSO
-
-RECTO
-
-Modèle de carte d’identité (format: 74 × 105 mm)
-
-Protection des victimes des conflits armés internationaux – Protocole I
 
 0.518.521
 
@@ -4366,7 +4405,7 @@ sanitaires, ne doivent pas être utilisés à d’autres fins, sous réserve du 
 
 Depuis 1980, plus aucun Etat n’utilise l’ensemble du lion et du soleil.
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -4486,7 +4525,7 @@ RS 0.784.16. Voir aussi les constitutions et conv. de l’Union internationale
 des télécommunications, du 22 déc. 1992 (RS 0.784.01/.02).
 RS 0.748.0
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -4578,38 +4617,52 @@ figure 4 ci-après.
 
 RS 0.748.0
 
+Protection des victimes des conflits armés internationaux. Prot. I
+
+0.518.521
+
+Modèle de carte d’identité du personnel de la protection civile (format: 74  105 mm)
+
+Figure 3
+VERSO
+
+RECTO
+(espace prévu pour le nom du pays
+et de l’autorité délivrant cette carte)
+
+CARTE D’IDENTITÉ
+du personnel de la protection civile
+Nom ....................................................................................................
+
+Taille ....................
+
+Yeux ....................
+
+Cheveux ...............
+
+Autres signes distinctifs ou informations:
+.............................................................................................................
+.............................................................................................................
+Détention d’armes ...............................................................................
+
+.............................................................................................................
+Date de naissance (ou âge) .................................................................
+No d’immatriculation (éventuel) ........................................................
+Le titulaire de la présente carte est protégé par les Conventions de
+Genève du 12 août 1949 et par le Protocole additionnel aux Conventions de Genève du 12 août 1949 relatif à la protection des victimes des conflits armés internationaux (Protocole I) en sa qualité de
+.............................................................................................................
+
+PHOTOGRAPHIE DU TITULAIRE
+
+.............................................................................................................
+.............................................................................................................
+Date d’émission ....................
+
 Carte No ..............................
 Signature de l’autorité
 délivrant la carte
 
 Date d’expiration ................................................................................
-
-Date d’émission ....................
-
-.............................................................................................................
-
-.............................................................................................................
-
-Le titulaire de la présente carte est protégé par les Conventions de
-Genève du 12 août 1949 et par le Protocole additionnel aux Conventions de Genève du 12 août 1949 relatif à la protection des victimes des conflits armés internationaux (Protocole I) en sa qualité de
-.............................................................................................................
-
-No d’immatriculation (éventuel) ........................................................
-
-Date de naissance (ou âge) .................................................................
-
-.............................................................................................................
-
-Nom ....................................................................................................
-
-du personnel de la protection civile
-
-CARTE D’IDENTITÉ
-
-Yeux ....................
-
-(espace prévu pour le nom du pays
-et de l’autorité délivrant cette carte)
 
 Timbre
 
@@ -4617,31 +4670,7 @@ Signature ou empreinte
 du pouce du titulaire
 ou les deux
 
-PHOTOGRAPHIE DU TITULAIRE
-
 69
-
-Cheveux ...............
-
-Figure 3
-
-0.518.521
-
-.............................................................................................................
-.............................................................................................................
-Détention d’armes ...............................................................................
-
-Autres signes distinctifs ou informations:
-
-Taille ....................
-
-VERSO
-
-RECTO
-
-Modèle de carte d’identité du personnel de la protection civile (format: 74 × 105 mm)
-
-Protection des victimes des conflits armés internationaux – Protocole I
 
 0.518.521
 
@@ -4689,7 +4718,7 @@ fond blanc.
 
 70
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 0.518.521
 
@@ -4710,7 +4739,7 @@ contenant des forces dangereuses
 
 0.518.521
 
-Protection des victimes des conflits armés internationaux – Protocole I
+Protection des victimes des conflits armés internationaux. Prot. I
 
 Annexe II
 
