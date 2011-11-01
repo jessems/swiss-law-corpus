@@ -4,14 +4,13 @@ sr: "0.518.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1951/181_184_180"
 title: "Convenzione di Ginevra del 12 agosto 1949 per migliorare la sorte dei feriti e dei malati delle forze armate in campagna (CG I) (con All.)"
 lang: "it"
-version: "2007-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/181_184_180/20070419/it/pdf-a/fedlex-data-admin-ch-eli-cc-1951-181_184_180-20070419-it-pdf-a.pdf"
+version: "2011-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/181_184_180/20111102/it/pdf-a/fedlex-data-admin-ch-eli-cc-1951-181_184_180-20111102-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Traduzione1
-
 0.518.12
+Traduzione1
 
 Convenzione di Ginevra
 per migliorare la sorte dei feriti e dei malati
@@ -21,7 +20,7 @@ Approvata dall’Assemblea federale il 17 marzo 19503
 Istrumento di ratificazione depositato dalla Svizzera il 31 marzo 1950
 Entrata in vigore per la Svizzera il 21 ottobre 1950
 
-(Stato 19 aprile 2007)
+(Stato 2 novembre 2011)
 
 I sottoscritti, Plenipotenziari dei Governi rappresentati alla Conferenza diplomatica
 riunitasi a Ginevra dal 21 aprile al 12 agosto 1949 allo scopo di procedere alla revisione della Convenzione di Ginevra per migliorare la sorte dei feriti e malati negli
@@ -279,9 +278,10 @@ destinazione di tale zona.
 Art. 16
 Le Parti belligeranti dovranno registrare, nel più breve tempo possibile, tutte le indicazioni atte ad identificare i feriti, i malati e i morti della parte avversaria caduti in loro
 potere. Queste informazioni dovranno, se possibile, comprendere:
-a.
 
 6
+
+a.
 
 l’indicazione della Potenza dalla quale dipendono;
 
@@ -1070,92 +1070,82 @@ scopo analogo a quello delle zone sanitarie.
 
 24
 
-Occhi
+0.518.12
 
-Capelli
+Sorte dei feriti e dei malati delle forze armate in campagna –
+Conv. di Ginevra del 1949
 
-Firma
-o impronte digitali
-o ambedue
+Recto
 
-.................................................................................
-
-Numero
-della tessera:
-
-.....................................
-
-Data di emissione della
-tessera:
-
-.....................................
-
-.................................................................................
-
-.................................................................................
-
-.................................................................................
-
-.................................................................................
-
-.................................................................................
-
-Altri eventuali elementi d’identificazione:
-
-Statura
-
-Bollo a secco
-dell’autorità
-militare che rilascia la tessera
-
-Fotografia
-del portatore
+Allegato II
 
 Verso
-
-.................................................................................
-
-Il titolare della presente tessera è protetto dalla
-Convenzione di Ginevra del 12 agosto 1949 per
-migliorare la sorte dei feriti e dei malati delle forze
-armate in campagna, in qualità di
-
-Numero di matricola: .............................................
-
-Grado: .....................................................................
-
-Data di nascita: .......................................................
-
-Nomi: .....................................................................
-
-Cognome: ...............................................................
-
-per i membri del personale sanitario
-e religioso aggregato agli eserciti
-
-Tessera d’identità
 
 (Posto riservato all’indicazione
 del paese e dell’autorità militare
 che rilasciano la presente tessera)
 
-Recto
+Firma
+o impronte digitali
+o ambedue
 
-Sorte dei feriti e dei malati delle forze armate in campagna –
-Conv. di Ginevra del 1949
+Fotografia
+del portatore
+
+Tessera d’identità
+per i membri del personale sanitario
+e religioso aggregato agli eserciti
+Cognome: ...............................................................
+Nomi: .....................................................................
+
+Bollo a secco
+dell’autorità
+militare che rilascia la tessera
+
+Data di nascita: .......................................................
+Grado: .....................................................................
+Numero di matricola: .............................................
+Il titolare della presente tessera è protetto dalla
+Convenzione di Ginevra del 12 agosto 1949 per
+migliorare la sorte dei feriti e dei malati delle forze
+armate in campagna, in qualità di
+.................................................................................
+
+Statura
+
+Occhi
+
+Capelli
+
+Altri eventuali elementi d’identificazione:
+.................................................................................
+.................................................................................
+.................................................................................
+
+Data di emissione della
+tessera:
+
+Numero
+della tessera:
+
+.................................................................................
+
+.....................................
+
+.....................................
+
+.................................................................................
+
+.................................................................................
 
 25
-
-Allegato II
-
-0.518.12
 
 0.518.12
 
 Protezione delle vittime della guerra
 
 Campo d’applicazione delle quattro convenzioni di Ginevra del 194914
-il 19 aprile 200715
+il 2 novembre 201115
 Stati partecipanti
 
 Ratifica
@@ -1196,8 +1186,6 @@ Cambogia
 Camerun
 Canada
 Capo Verde
-Ceca, Repubblica
-Ciad
 
 26 settembre
 27 maggio
@@ -1232,8 +1220,6 @@ Ciad
 16 settembre
 14 maggio
 11 maggio
-5 febbraio
-5 agosto
 
 14
 15
@@ -1275,8 +1261,6 @@ Entrata in vigore
 1963 S
 1965
 1984 A
-1993 S
-1970 A
 
 26 marzo
 27 novembre
@@ -1311,8 +1295,6 @@ Entrata in vigore
 1° gennaio
 14 novembre
 11 novembre
-1° gennaio
-5 febbraio
 
 1957
 1957
@@ -1347,17 +1329,19 @@ Entrata in vigore
 1960
 1965
 1984
-1993
-1971
 
 RS 0.518.12 (Conv. I), 0.518.23 (Conv. II), 0.518.42 (Conv. III), 0.518.51 (Conv. IV).
+RU 1972 1961, 1975 1744, 1978 1753, 1982 659, 1984 422, 1985 600, 1986 923, 1987 873,
+1990 1420, 2004 3903, 2007 3757 e 2012 111.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/trattati).
 
 0.518.12
 
-Sorte dei feriti e dei malati delle forze armate in campagna –
+Sorte dei feriti e dei malati delle forze armate in campagna.
 Conv. di Ginevra del 1949
+
+Entrata in vigore
 
 Stati partecipanti
 
@@ -1366,8 +1350,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Ceca, Repubblica
+Ciad
 Cile
 Cina*
 Hong Konga
@@ -1407,11 +1391,9 @@ Ghana
 Giamaica
 Giappone
 Gibuti
-Giordania
-Grecia
-Grenada
-Guatemala
 
+5 febbraio
+5 agosto
 12 ottobre
 28 dicembre
 14 aprile
@@ -1439,6 +1421,8 @@ Guatemala
 2 ottobre
 9 agosto
 
+1993 S
+1970 A
 1950
 1956
 1999
@@ -1466,6 +1450,8 @@ Guatemala
 1969
 1971 S
 
+1° gennaio
+5 febbraio
 12 aprile
 28 giugno
 1° luglio
@@ -1493,6 +1479,8 @@ Guatemala
 2 aprile
 10 ottobre
 
+1993
+1971
 1951
 1957
 1997
@@ -1532,10 +1520,6 @@ Guatemala
 17 luglio
 21 aprile
 26 gennaio
-29 maggio
-5 giugno
-13 aprile
-14 maggio
 
 1951
 1952
@@ -1549,10 +1533,6 @@ Guatemala
 1964 S
 1953 A
 1978 S
-1951 A
-1956
-1981 S
-1952
 
 7 settembre
 6 aprile
@@ -1566,10 +1546,6 @@ Guatemala
 6 agosto
 21 ottobre
 27 giugno
-29 novembre
-5 dicembre
-7 febbraio
-14 novembre
 
 1951
 1953
@@ -1583,10 +1559,7 @@ Guatemala
 1962
 1953
 1977
-1951
-1956
-1974
-1952
+
 27
 
 0.518.12
@@ -1600,6 +1573,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Giordania
+Grecia
+Grenada
+Guatemala
 Guinea
 Guinea equatoriale
 Guinea-Bissau*
@@ -1637,11 +1614,11 @@ Malaysia
 Maldive
 Mali
 Malta
-Marocco
-Mauritania
-Maurizio
-Messico
 
+29 maggio
+5 giugno
+13 aprile
+14 maggio
 11 luglio
 24 luglio
 21 febbraio
@@ -1679,15 +1656,15 @@ Messico
 18 giugno
 24 maggio
 22 agosto
-26 luglio
-27 ottobre
-18 agosto
-29 ottobre
 
 28
 
 Entrata in vigore
 
+1951 A
+1956
+1981 S
+1952
 1984 A
 1986 A
 1974 A
@@ -1725,11 +1702,11 @@ Entrata in vigore
 1991 A
 1965 A
 1968 S
-1956 A
-1962 S
-1970 S
-1952
 
+29 novembre
+5 dicembre
+7 febbraio
+14 novembre
 11 gennaio
 24 gennaio
 21 agosto
@@ -1767,11 +1744,11 @@ Entrata in vigore
 18 dicembre
 24 novembre
 21 settembre
-26 gennaio
-28 novembre
-12 marzo
-29 aprile
 
+1951
+1956
+1974
+1952
 1985
 1987
 1974
@@ -1809,15 +1786,13 @@ Entrata in vigore
 1991
 1965
 1964
-1957
-1960
-1968
-1953
 
 0.518.12
 
-Sorte dei feriti e dei malati delle forze armate in campagna –
+Sorte dei feriti e dei malati delle forze armate in campagna.
 Conv. di Ginevra del 1949
+
+Entrata in vigore
 
 Stati partecipanti
 
@@ -1826,6 +1801,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Marocco
+Mauritania
+Maurizio
+Messico
 Micronesia
 Moldova
 Monaco
@@ -1843,8 +1822,11 @@ Norvegia
 Nuova Zelanda**
 Oman
 Paesi Bassi
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan*
 Palau
 Panama
@@ -1860,14 +1842,11 @@ Romania
 Ruanda
 Russia*
 Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Salomone, Isole
-Samoa
-San Marino
-Santa Sede
-Seicelle
 
+26 luglio
+27 ottobre
+18 agosto
+29 ottobre
 19 settembre
 24 maggio
 5 luglio
@@ -1886,32 +1865,12 @@ Seicelle
 31 gennaio
 3 agosto
 3 agosto
-1° gennaio
-12 giugno
-25 giugno
-10 febbraio
-26 maggio
-23 ottobre
-15 febbraio
-26 novembre
-12 agosto
-15 ottobre
-23 settembre
-1° agosto
-1° giugno
-21 marzo
-10 maggio
-14 febbraio
-18 settembre
-1° aprile
-6 luglio
-23 agosto
-29 agosto
-22 febbraio
-8 novembre
+3 agosto
 
-Entrata in vigore
-
+1956 A
+1962 S
+1970 S
+1952
 1995 A
 1993 A
 1950
@@ -1930,30 +1889,12 @@ Entrata in vigore
 1974 A
 1954
 1954
-1986
-1951
-1996 A
-1956 A
-1976 S
-1961
-1956
 1954
-1949
-1975 A
-1957
-1966 S
-1954
-1964 S
-1954
-1986 S
-1981 S
-1981 A
-1981 S
-1984 S
-1953 A
-1951
-1984 A
 
+26 gennaio
+28 novembre
+12 marzo
+29 aprile
 19 marzo
 24 novembre
 5 gennaio
@@ -1972,30 +1913,12 @@ Entrata in vigore
 31 luglio
 3 febbraio
 3 febbraio
-1° gennaio
-12 dicembre
-25 dicembre
-10 agosto
-16 settembre
-23 aprile
-15 agosto
-26 maggio
-14 settembre
-15 aprile
-23 marzo
-13 agosto
-1° dicembre
-1° luglio
-10 novembre
-19 settembre
-22 febbraio
-1° ottobre
-7 luglio
-1° gennaio
-28 febbraio
-22 agosto
-8 maggio
+3 febbraio
 
+1957
+1960
+1968
+1953
 1996
 1993
 1951
@@ -2014,7 +1937,64 @@ Entrata in vigore
 1974
 1955
 1955
-1986
+1955
+
+3 agosto
+3 agosto
+12 giugno
+25 giugno
+10 febbraio
+26 maggio
+23 ottobre
+15 febbraio
+26 novembre
+12 agosto
+15 ottobre
+23 settembre
+1° agosto
+1° giugno
+21 marzo
+10 maggio
+14 febbraio
+
+1954
+1954
+1951
+1996 A
+1956 A
+1976 S
+1961
+1956
+1954
+1949
+1975 A
+1957
+1966 S
+1954
+1964 S
+1954
+1986 S
+
+3 febbraio
+3 febbraio
+12 dicembre
+25 dicembre
+10 agosto
+16 settembre
+23 aprile
+15 agosto
+26 maggio
+14 settembre
+15 aprile
+23 marzo
+13 agosto
+1° dicembre
+1° luglio
+10 novembre
+19 settembre
+
+1955
+1955
 1951
 1996
 1956
@@ -2030,13 +2010,6 @@ Entrata in vigore
 1962
 1954
 1983
-1979
-1981
-1978
-1962
-1954
-1951
-1985
 
 29
 
@@ -2051,6 +2024,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Saint Lucia
+Saint Vincent e Grenadine
+Salomone, Isole
+Samoa
+San Marino
+Santa Sede
+Seicelle
 Senegal
 Serbia
 Sierra Leone
@@ -2085,14 +2065,14 @@ Turchia
 Turkmenistan
 Tuvalu
 Ucraina
-Uganda
-Ungheria*
-Uruguay*
-Uzbekistan
-Vanuatu
-Venezuela
-Vietnam*
 
+18 settembre
+1° aprile
+6 luglio
+23 agosto
+29 agosto
+22 febbraio
+8 novembre
 23 aprile
 16 ottobre
 31 maggio
@@ -2103,6 +2083,13 @@ Vietnam*
 12 luglio
 4 agosto
 
+1981 S
+1981 A
+1981 S
+1984 S
+1953 A
+1951
+1984 A
 1963 S
 2001 S
 1965 S
@@ -2113,6 +2100,13 @@ Vietnam*
 1962 A
 1952
 
+22 febbraio
+1° ottobre
+7 luglio
+1° gennaio
+28 febbraio
+22 agosto
+8 maggio
 20 giugno
 27 aprile
 27 aprile
@@ -2123,6 +2117,13 @@ Vietnam*
 12 gennaio
 4 febbraio
 
+1979
+1981
+1978
+1962
+1954
+1951
+1985
 1960
 1992
 1961
@@ -2208,13 +2209,6 @@ Vietnam*
 10 aprile
 19 febbraio
 3 agosto
-18 maggio
-3 agosto
-5 marzo
-8 ottobre
-27 ottobre
-13 febbraio
-28 giugno
 
 1963 A
 1963 A
@@ -2223,13 +2217,6 @@ Vietnam*
 1992 S
 1981 S
 1954
-1964 A
-1954
-1969
-1993 A
-1982 A
-1956
-1957 A
 
 17 novembre
 24 marzo
@@ -2238,13 +2225,6 @@ Vietnam*
 26 dicembre
 1° ottobre
 3 febbraio
-18 novembre
-3 febbraio
-5 settembre
-8 aprile
-27 aprile
-13 agosto
-28 dicembre
 
 1963
 1964
@@ -2253,13 +2233,6 @@ Vietnam*
 1991
 1978
 1955
-1964
-1955
-1969
-1994
-1983
-1956
-1957
 
 30
 
@@ -2267,7 +2240,7 @@ Entrata in vigore
 
 0.518.12
 
-Sorte dei feriti e dei malati delle forze armate in campagna –
+Sorte dei feriti e dei malati delle forze armate in campagna.
 Conv. di Ginevra del 1949
 
 Stati partecipanti
@@ -2277,10 +2250,24 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Uganda
+Ungheria*
+Uruguay*
+Uzbekistan
+Vanuatu
+Venezuela
+Vietnam*
 Yemen
 Zambia
 Zimbabwe
 
+18 maggio
+3 agosto
+5 marzo
+8 ottobre
+27 ottobre
+13 febbraio
+28 giugno
 16 luglio
 19 ottobre
 7 marzo
@@ -2294,14 +2281,35 @@ b
 
 Entrata in vigore
 
+1964 A
+1954
+1969
+1993 A
+1982 A
+1956
+1957 A
 1970 A
 1966 A
 1983 A
 
+18 novembre
+3 febbraio
+5 settembre
+8 aprile
+27 aprile
+13 agosto
+28 dicembre
 16 gennaio
 19 aprile
 7 settembre
 
+1964
+1955
+1969
+1994
+1983
+1956
+1957
 1971
 1967
 1983

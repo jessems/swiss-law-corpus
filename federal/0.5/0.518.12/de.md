@@ -4,8 +4,8 @@ sr: "0.518.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1951/181_184_180"
 title: "Genfer Abkommen vom 12. August 1949 zur Verbesserung des Loses der Verwundeten und Kranken der bewaffneten Kräfte im Felde (GA I) (mit Anhängen)"
 lang: "de"
-version: "2007-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/181_184_180/20070419/de/pdf-a/fedlex-data-admin-ch-eli-cc-1951-181_184_180-20070419-de-pdf-a.pdf"
+version: "2011-11-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1951/181_184_180/20111102/de/pdf-a/fedlex-data-admin-ch-eli-cc-1951-181_184_180-20111102-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 17. März 19503
 Schweizerische Ratifikationsurkunde hinterlegt am 31. März 1950
 In Kraft getreten für die Schweiz am 21. Oktober 1950
 
-(Stand am 19. April 2007)
+(Stand am 2. November 2011)
 
 Die unterzeichneten Bevollmächtigten der Regierungen, die an der vom 21. April bis
 12. August 1949 in Genf versammelten diplomatischen Konferenz zur Revision des
@@ -101,7 +101,7 @@ Gefallenen.
 2
 
 Verbesserung des Loses der Verwundeten und Kranken
-der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
+der bewaffneten Kräfte im Felde. Genfer Abkommen 1949
 
 0.518.12
 
@@ -177,7 +177,7 @@ In allen Fällen, in denen die Schutzmächte es im Interesse der zu schützenden
 4
 
 Verbesserung des Loses der Verwundeten und Kranken
-der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
+der bewaffneten Kräfte im Felde. Genfer Abkommen 1949
 
 0.518.12
 
@@ -213,8 +213,7 @@ Die am Konflikt beteiligte Partei, die Verwundete oder Kranke dem Gegner zu
 Mithilfe bei ihrer Pflege einen Teil ihres Sanitätspersonals und -materials bei ihnen
 zurücklassen.
 Art. 13
-Dieses Abkommen findet auf Verwundete und Kranke folgender Kategorien
-Anwendung:
+Dieses Abkommen findet auf Verwundete und Kranke folgender Kategorien Anwendung:
 
 5
 
@@ -225,8 +224,7 @@ Schutz der Kriegsopfer
 1.
 
 Angehörige von bewaffneten Kräften einer am Konflikt beteiligten Partei,
-ebenso Angehörige von Milizen und Freiwilligenkorps, die zu diesen
-bewaffneten Kräften gehören;
+ebenso Angehörige von Milizen und Freiwilligenkorps, die zu diesen bewaffneten Kräften gehören;
 
 2.
 
@@ -275,7 +273,7 @@ Gefallenen aufzusuchen und deren Ausplünderung zu verhindern.
 6
 
 Verbesserung des Loses der Verwundeten und Kranken
-der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
+der bewaffneten Kräfte im Felde. Genfer Abkommen 1949
 
 0.518.12
 
@@ -379,7 +377,7 @@ Kranke gleich welcher Staatsangehörigkeit zu bergen und zu pflegen. Die Zivilbe
 8
 
 Verbesserung des Loses der Verwundeten und Kranken
-der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
+der bewaffneten Kräfte im Felde. Genfer Abkommen 1949
 
 0.518.12
 
@@ -435,7 +433,8 @@ vorfinden, die den Verwundeten oder Kranken abgenommen und der zuständigen Dien
 
 4.
 
-wenn sich Personal und Material des Veterinärdienstes in der Formation oder der Anstalt befinden, ohne integrierender Bestandteil derselben zu sein;
+wenn sich Personal und Material des Veterinärdienstes in der Formation
+oder der Anstalt befinden, ohne integrierender Bestandteil derselben zu sein;
 
 5.
 
@@ -466,7 +465,7 @@ Militärpersonen, die besonders ausgebildet wurden, um gegebenenfalls als Hilfsk
 10
 
 Verbesserung des Loses der Verwundeten und Kranken
-der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
+der bewaffneten Kräfte im Felde. Genfer Abkommen 1949
 
 0.518.12
 
@@ -487,8 +486,7 @@ Eine anerkannte Hilfsgesellschaft eines neutralen Staates darf einer am Konflikt
 beteiligten Partei nur dann mit ihrem Personal und ihren Sanitätsformationen Hilfe
 leisten, wenn ihre eigene Regierung zugestimmt und die am Konflikt beteiligte
 Partei selbst sie hierzu ermächtigt hat. Dieses Personal und diese Formationen werden unter die Aufsicht dieser am Konflikt beteiligten Partei gestellt.
-Die neutrale Regierung soll die Gegenpartei desjenigen Staates, der die Hilfe
-annimmt, über die Erteilung dieser Zustimmung unterrichten. Die am Konflikt beteiligte Partei, welche diese Hilfe angenommen hat, ist gehalten, bevor sie von dem
+Die neutrale Regierung soll die Gegenpartei desjenigen Staates, der die Hilfe annimmt, über die Erteilung dieser Zustimmung unterrichten. Die am Konflikt beteiligte Partei, welche diese Hilfe angenommen hat, ist gehalten, bevor sie von dem
 Anerbieten Gebrauch macht, die Gegenpartei darüber zu unterrichten.
 Unter keinen Umständen darf diese Hilfe als eine Einmischung in den Konflikt
 betrachtet werden.
@@ -515,8 +513,7 @@ fortzusetzen. Für die Ausübung ihrer ärztlichen oder seelsorgerischen Tätigk
 sollen ihnen ferner folgende Erleichterungen zustehen:
 a.
 
-Sie sind berechtigt, periodisch die Kriegsgefangenen, die sich in Arbeitsgruppen oder in ausserhalb des Lagers liegenden Lazaretten befinden, zu
-besuchen. Die Gewahrsamsbehörde hat ihnen zu diesem Zweck die nötigen
+Sie sind berechtigt, periodisch die Kriegsgefangenen, die sich in Arbeitsgruppen oder in ausserhalb des Lagers liegenden Lazaretten befinden, zu besuchen. Die Gewahrsamsbehörde hat ihnen zu diesem Zweck die nötigen
 Transportmittel zur Verfügung zu stellen.
 
 b.
@@ -550,7 +547,7 @@ stehen jedoch zum mindesten im Genuss sämtlicher Bestimmungen des Genfer
 12
 
 Verbesserung des Loses der Verwundeten und Kranken
-der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
+der bewaffneten Kräfte im Felde. Genfer Abkommen 1949
 
 0.518.12
 
@@ -622,15 +619,14 @@ Das Zivilpersonal und alle requirierten Transportmittel unterstehen den allgemei
 Regeln des Völkerrechtes.
 Art. 36
 Sanitätsluftfahrzeuge, d. h. ausschliesslich für die Wegschaffung von Verwundeten
-und Kranken und für die Beförderung von Sanitätspersonal und -material verwendete Luftfahrzeuge sollen von den Kriegführenden nicht angegriffen, sondern
-14
+und Kranken und für die Beförderung von Sanitätspersonal und -material verwendete Luftfahrzeuge sollen von den Kriegführenden nicht angegriffen, sondern ge14
 
 Verbesserung des Loses der Verwundeten und Kranken
-der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
+der bewaffneten Kräfte im Felde. Genfer Abkommen 1949
 
 0.518.12
 
-geschont werden, solange sie in Höhen, zu Stunden und auf Routen fliegen, die von
+schont werden, solange sie in Höhen, zu Stunden und auf Routen fliegen, die von
 allen beteiligten Kriegführenden ausdrücklich vereinbart wurden.
 Sie sollen neben den Landesfarben deutlich sichtbar das in Artikel 38 vorgesehene
 Schutzzeichen auf den untern, obern und seitlichen Flächen tragen. Sie sollen mit
@@ -702,7 +698,7 @@ der Abzeichen.
 16
 
 Verbesserung des Loses der Verwundeten und Kranken
-der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
+der bewaffneten Kräfte im Felde. Genfer Abkommen 1949
 
 0.518.12
 
@@ -735,19 +731,18 @@ allen Umständen, selbst wenn sie in die Gewalt der Gegenpartei geraten, ihre ei
 Nationalfahne hissen.
 Art. 44
 Das Zeichen des roten Kreuzes auf weissem Grund und die Worte «Rotes Kreuz»
-oder «Genfer Kreuz» dürfen, mit Ausnahme der in den nachfolgenden Absätzen dieses Artikels erwähnten Fällen, sowohl in Friedens- als in Kriegszeiten nur zur
-Bezeichnung oder zum Schutze der Sanitätsformationen, der Sanitätsanstalten, des
-Personals und des Materials verwendet werden, die durch das vorliegende Abkommen oder durch andere internationale Abkommen, welche ähnliche Gegenstände
-regeln, geschützt sind. Das gleiche gilt hinsichtlich der in Artikel 38 Absatz 2
+oder «Genfer Kreuz» dürfen, mit Ausnahme der in den nachfolgenden Absätzen dieses Artikels erwähnten Fällen, sowohl in Friedens- als in Kriegszeiten nur zur Bezeichnung oder zum Schutze der Sanitätsformationen, der Sanitätsanstalten, des Personals und des Materials verwendet werden, die durch das vorliegende Abkommen
+oder durch andere internationale Abkommen, welche ähnliche Gegenstände regeln,
+geschützt sind. Das gleiche gilt hinsichtlich der in Artikel 38 Absatz 2 genannten
 17
 
 0.518.12
 
 Schutz der Kriegsopfer
 
-genannten Schutzzeichen für die Länder, die sie verwenden. Die nationalen Gesellschaften des Roten Kreuzes und die übrigen in Artikel 26 genannten Gesellschaften
-dürfen das Erkennungszeichen, das den Schutz dieses Abkommens gewährleistet,
-nur im Rahmen der Bestimmungen dieses Absatzes verwenden.
+Schutzzeichen für die Länder, die sie verwenden. Die nationalen Gesellschaften des
+Roten Kreuzes und die übrigen in Artikel 26 genannten Gesellschaften dürfen das
+Erkennungszeichen, das den Schutz dieses Abkommens gewährleistet, nur im Rahmen der Bestimmungen dieses Absatzes verwenden.
 Die nationalen Gesellschaften des Roten Kreuzes (des Roten Halbmondes, des
 Roten Löwen mit roter Sonne) dürfen ausserdem in Friedenszeiten gemäss den
 nationalen Gesetzen den Namen und das Zeichen des Roten Kreuzes für ihre übrige
@@ -782,7 +777,7 @@ und die Feldprediger seine Grundsätze kennenlernen können.
 18
 
 Verbesserung des Loses der Verwundeten und Kranken
-der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
+der bewaffneten Kräfte im Felde. Genfer Abkommen 1949
 
 0.518.12
 
@@ -860,7 +855,7 @@ erwecken darf, als ob dadurch der Schutz des Abkommens gewährleistet werde.
 20
 
 Verbesserung des Loses der Verwundeten und Kranken
-der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
+der bewaffneten Kräfte im Felde. Genfer Abkommen 1949
 
 0.518.12
 
@@ -944,7 +939,7 @@ der Freilassung und Heimschaffung der durch das vorliegende Abkommen geschützte
 [BS 11 487]
 
 Verbesserung des Loses der Verwundeten und Kranken
-der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
+der bewaffneten Kräfte im Felde. Genfer Abkommen 1949
 
 0.518.12
 
@@ -1022,7 +1017,7 @@ b.
 sie sollen unter keinen Umständen militärisch verteidigt werden.
 
 Verbesserung des Loses der Verwundeten und Kranken
-der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
+der bewaffneten Kräfte im Felde. Genfer Abkommen 1949
 
 0.518.12
 
@@ -1067,8 +1062,7 @@ Schutz der Kriegsopfer
 
 Art. 10
 Die Macht, die eine oder mehrere Sanitätszonen und -orte geschaffen hat, sowie die
-Gegenparteien, welchen deren Bestehen mitgeteilt wurde, sollen die Personen
-bezeichnen, die den in den Artikeln 8 und 9 erwähnten Spezialkommissionen angehören können, oder sie durch neutrale Mächte bezeichnen lassen.
+Gegenparteien, welchen deren Bestehen mitgeteilt wurde, sollen die Personen bezeichnen, die den in den Artikeln 8 und 9 erwähnten Spezialkommissionen angehören können, oder sie durch neutrale Mächte bezeichnen lassen.
 Art. 11
 Die Sanitätszonen dürfen unter keinen Umständen angegriffen werden, sondern
 sollen jederzeit von den am Konflikt beteiligten Parteien geschützt und geschont
@@ -1084,90 +1078,77 @@ gleichen Zweck wie die Sanitätszonen verwenden.
 
 26
 
-Kartennummer:
+0.518.12
 
-.....................................
-
-Ausstellungsdatum:
-
-.....................................
-
-.................................................................................
-
-.................................................................................
-
-.................................................................................
-
-.................................................................................
-
-.................................................................................
-
-.................................................................................
-
-Haare
-
-Unterschrift
-oder Fingerabdrücke
-oder beides
-
-.................................................................................
-
-Augen
-
-Andere Kennzeichen:
-
-Höhe
-
-Trockenstempel
-der ausstellenden
-Militärbehörde
-
-Photographie
-des Inhabers
-
-Rückseite
-
-Der Inhaber dieser Karte steht unter dem Schutz
-des Genfer Abkommens vom 12. August 1949 zur
-Verbesserung des Loses der Verwundeten und
-Kranken der bewaffneten Kräfte im Felde in der
-Eigenschaft als
-
-Matrikelnummer: ...................................................
-
-Dienstgrad: .............................................................
-
-Geburtsdatum: ........................................................
-
-Vornamen: ..............................................................
-
-Name: .....................................................................
-
-für die Mitglieder des Sanitätsund Seelsorgepersonals der Armeen
-
-Identitätskarte
+Verbesserung des Loses der Verwundeten und Kranken
+der bewaffneten Kräfte im Felde. Genfer Abkommen 1949
 
 (Bleibt offen für die Angabe des
 Landes und der Militärbehörde,
 welche diese Karten ausstellen.)
 
-Vorderseite
-
-Verbesserung des Loses der Verwundeten und Kranken
-der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
-
-27
-
 Anhang II
 
-0.518.12
+Rückseite
+
+Vorderseite
+
+Unterschrift
+oder Fingerabdrücke
+oder beides
+
+Photographie
+des Inhabers
+
+Identitätskarte
+für die Mitglieder des Sanitätsund Seelsorgepersonals der Armeen
+
+Trockenstempel
+der ausstellenden
+Militärbehörde
+
+Name: .....................................................................
+Vornamen: ..............................................................
+Geburtsdatum: ........................................................
+Dienstgrad: .............................................................
+Matrikelnummer: ...................................................
+Der Inhaber dieser Karte steht unter dem Schutz
+des Genfer Abkommens vom 12. August 1949 zur
+Verbesserung des Loses der Verwundeten und
+Kranken der bewaffneten Kräfte im Felde in der
+Eigenschaft als
+.................................................................................
+
+Höhe
+
+Augen
+
+Haare
+
+Andere Kennzeichen:
+.................................................................................
+.................................................................................
+.................................................................................
+.................................................................................
+
+Ausstellungsdatum:
+
+Kartennummer:
+
+.................................................................................
+
+.....................................
+
+.....................................
+
+.................................................................................
+27
 
 0.518.12
 
 Schutz der Kriegsopfer
 
-Geltungsbereich der vier Genfer Abkommen von 1949 14
-am 19. April 200715
+Geltungsbereich der vier Abkommen14 am 2. November 201115
 Vertragsstaaten
 
 Ratifikation
@@ -1208,10 +1189,6 @@ Chile
 China*
 Hongkonga
 Macaob
-Cook-Inseln
-Costa Rica
-Côte d’Ivoire
-Dänemark
 
 26. September
 10. November
@@ -1247,10 +1224,6 @@ Dänemark
 28. Dezember
 14. April
 31. Mai
-7. Mai
-15. Oktober
-28. Dezember
-27. Juni
 
 14
 15
@@ -1293,10 +1266,6 @@ Inkrafttreten
 1956
 1999
 2000
-2002 N
-1969 B
-1961 N
-1951
 
 26. März
 10. Mai
@@ -1332,10 +1301,6 @@ Inkrafttreten
 28. Juni
 1. Juli
 20. Dezember
-11. Juni
-15. April
-7. August
-27. Dezember
 
 1957
 1953
@@ -1371,19 +1336,17 @@ Inkrafttreten
 1957
 1997
 1999
-2001
-1970
-1960
-1951
 
 SR 0.518.12 (Abk. I), 0.518.23 (Abk. II), 0.518.42 (Abk. III), 0.518.51 (Abk. IV)
+AS 1972 1757, 1975 1744, 1976 2272, 1978 1754, 1982 659, 1984 422, 1985 600,
+1986 923, 1987 873, 1990 1420, 2004 3903, 2007 3757 und 2012 111.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+EDA (www.eda.admin.ch/vertraege).
 
 0.518.12
 
 Verbesserung des Loses der Verwundeten und Kranken
-der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
+der bewaffneten Kräfte im Felde. Genfer Abkommen 1949
 
 Vertragsstaaten
 
@@ -1391,6 +1354,10 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Cook-Inseln
+Costa Rica
+Côte d’Ivoire
+Dänemark
 Deutschland
 Dominica
 Dominikanische Republik
@@ -1430,11 +1397,11 @@ Jordanien
 Kambodscha
 Kamerun
 Kanada
-Kap Verde
-Kasachstan
-Katar
-Kenia
 
+7. Mai
+15. Oktober
+28. Dezember
+27. Juni
 3. September
 28. September
 22. Januar
@@ -1474,13 +1441,13 @@ Kenia
 8. Dezember
 16. September
 14. Mai
-11. Mai
-5. Mai
-15. Oktober
-20. September
 
 Inkrafttreten
 
+2002 N
+1969 B
+1961 N
+1951
 1954 B
 1981 N
 1958 B
@@ -1520,11 +1487,11 @@ Inkrafttreten
 1958 B
 1963 N
 1965
-1984 B
-1992 N
-1975 B
-1966 B
 
+11. Juni
+15. April
+7. August
+27. Dezember
 3. März
 3. November
 22. Juli
@@ -1564,11 +1531,11 @@ Inkrafttreten
 8. Juni
 1. Januar
 14. November
-11. November
-21. Dezember
-15. April
-20. März
 
+2001
+1970
+1960
+1951
 1955
 1978
 1958
@@ -1608,10 +1575,6 @@ Inkrafttreten
 1959
 1960
 1965
-1984
-1991
-1976
-1967
 29
 
 0.518.12
@@ -1624,6 +1587,10 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Kap Verde
+Kasachstan
+Katar
+Kenia
 Kirgisistan
 Kiribati
 Kolumbien
@@ -1663,12 +1630,11 @@ Mongolei
 Montenegro
 Mosambik
 Myanmar
-Namibia
-Nauru
-Nepal
-Neuseeland**
-Nicaragua
 
+11. Mai
+5. Mai
+15. Oktober
+20. September
 18. September
 5. Januar
 8. November
@@ -1708,16 +1674,15 @@ Nicaragua
 2. August
 14. März
 25. August
-22. August
-27. Juni
-7. Februar
-2. Mai
-17. Dezember
 
 30
 
 Inkrafttreten
 
+1984 B
+1992 N
+1975 B
+1966 B
 1992 N
 1989 N
 1961
@@ -1757,12 +1722,11 @@ Inkrafttreten
 2006 B
 1983 B
 1992 B
-1991 N
-2006 B
-1964 B
-1959
-1953
 
+11. November
+21. Dezember
+15. April
+20. März
 21. Dezember
 12. Juli
 8. Mai
@@ -1802,12 +1766,11 @@ Inkrafttreten
 2. Februar
 14. September
 25. Februar
-21. März
-27. Dezember
-7. August
-2. November
-17. Juni
 
+1984
+1991
+1976
+1967
 1991
 1979
 1962
@@ -1847,16 +1810,13 @@ Inkrafttreten
 2007
 1983
 1993
-1990
-2006
-1964
-1959
-1954
 
 0.518.12
 
 Verbesserung des Loses der Verwundeten und Kranken
-der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
+der bewaffneten Kräfte im Felde. Genfer Abkommen 1949
+
+Inkrafttreten
 
 Vertragsstaaten
 
@@ -1864,95 +1824,101 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Namibia
+Nauru
+Nepal
+Neuseeland**
+Nicaragua
 Niederlande
-3. August
 Aruba
-1. Januar
-Niederländische Antillen
-3. August
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
-16. April
 Nigeria
-9. Juni
 Norwegen
-3. August
 Oman
-31. Januar
 Österreich
-27. August
-Pakistan
-12. Juni
+Pakistan*
 Palau
-25. Juni
 Panama
-10. Februar
 Papua-Neuguinea
-26. Mai
 Paraguay
-23. Oktober
 Peru
-15. Februar
 Philippinen
 Abk. I
-7. Februar
 Abk. II-IV
-6. Oktober
 Polen
-26. November
 Portugal*
-14. März
 Ruanda
-21. März
 Rumänien
-1. Juni
 Russland*
-10. Mai
 Salomoninseln
-6. Juli
 Sambia
-19. Oktober
 Samoa
-23. August
 San Marino
-29. August
-St. Kitts und Nevis
-14. Februar
-St. Lucia
-18. September
-St. Vincent und die Grenadinen 1. April
 São Tomé und Príncipe
-21. Mai
 Saudi-Arabien
-18. Mai
 Schweden
-28. Dezember
 Schweiz
-31. März
 Senegal
-23. April
 Serbien
-16. Oktober
 Seychellen
-8. November
 Sierra Leone
-31. Mai
 Simbabwe
-7. März
-Singapur
-27. April
-Slowakei*
-2. April
-Slowenien
-26. März
-Somalia
-12. Juli
-Spanien
-4. August
 
-Inkrafttreten
+22. August
+27. Juni
+7. Februar
+2. Mai
+17. Dezember
+3. August
+3. August
+3. August
+
+1991 N
+2006 B
+1964 B
+1959
+1953
+1954
+1954
+1954
+
+21. März
+27. Dezember
+7. August
+2. November
+17. Juni
+3. Februar
+3. Februar
+3. Februar
+
+1990
+2006
+1964
+1959
+1954
+1955
+1955
+1955
+
+3. August
+3. August
+16. April
+9. Juni
+3. August
+31. Januar
+27. August
+12. Juni
+25. Juni
+10. Februar
+26. Mai
+23. Oktober
+15. Februar
 
 1954
-1986
 1954
 1964 N
 1961 N
@@ -1967,7 +1933,6 @@ Inkrafttreten
 1956
 
 3. Februar
-1. Januar
 3. Februar
 3. August
 1. Oktober
@@ -1982,7 +1947,6 @@ Inkrafttreten
 15. August
 
 1955
-1986
 1955
 1960
 1960
@@ -1996,6 +1960,27 @@ Inkrafttreten
 1962
 1956
 
+7. Februar
+6. Oktober
+26. November
+14. März
+21. März
+1. Juni
+10. Mai
+6. Juli
+19. Oktober
+23. August
+29. August
+21. Mai
+18. Mai
+28. Dezember
+31. März
+23. April
+16. Oktober
+8. November
+31. Mai
+7. März
+
 1951
 1952
 1954
@@ -2007,9 +1992,6 @@ Inkrafttreten
 1966 B
 1984 N
 1953 B
-1986 N
-1981 N
-1981 B
 1976 B
 1963 B
 1953
@@ -2019,11 +2001,6 @@ Inkrafttreten
 1984 B
 1965 N
 1983 B
-1973 B
-1993 N
-1992 N
-1962 B
-1952
 
 7. September
 6. April
@@ -2036,9 +2013,6 @@ Inkrafttreten
 19. April
 1. Januar
 28. Februar
-19. September
-22. Februar
-1. Oktober
 21. November
 18. November
 28. Juni
@@ -2048,11 +2022,6 @@ Inkrafttreten
 8. Mai
 27. April
 7. September
-27. Oktober
-1. Januar
-25. Juni
-12. Januar
-4. Februar
 
 1951
 1953
@@ -2065,9 +2034,6 @@ Inkrafttreten
 1967
 1962
 1954
-1983
-1979
-1981
 1976
 1963
 1954
@@ -2077,23 +2043,32 @@ Inkrafttreten
 1985
 1961
 1983
-1973
-1993
-1991
-1963
-1953
 31
 
 0.518.12
 
+Schutz der Kriegsopfer
+
 Vertragsstaaten
 
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Singapur
+Slowakei*
+Slowenien
+Somalia
+Spanien
 Sri Lanka
 Abk. I-III
 Abk. IV
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika
 Sudan
-Suriname
+Suriname*
 Swasiland
 Syrien
 Tadschikistan
@@ -2122,20 +2097,36 @@ Vereinigte Arabische Emirate
 Vereinigte Staaten* **
 Vereinigtes Königreich* **
 Vietnam*
-Zentralafrikanische Republik
 
-32
+27. April
+2. April
+26. März
+12. Juli
+4. August
 
-Schutz der Kriegsopfer
+1973 B
+1993 N
+1992 N
+1962 B
+1952
 
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
+27. Oktober
+1. Januar
+25. Juni
+12. Januar
+4. Februar
 
-Inkrafttreten
+1973
+1993
+1991
+1963
+1953
 
 28. Februar
 23. Februar
+14. Februar
+18. September
+1. April
 31. März
 23. September
 13. Oktober
@@ -2150,6 +2141,9 @@ Inkrafttreten
 
 1959
 1959 B
+1986 N
+1981 N
+1981 B
 1952 B
 1957 B
 1976 N
@@ -2164,6 +2158,9 @@ Inkrafttreten
 
 28. August
 23. August
+19. September
+22. Februar
+1. Oktober
 30. September
 23. März
 25. November
@@ -2178,6 +2175,9 @@ Inkrafttreten
 
 1959
 1959
+1983
+1979
+1981
 1952
 1958
 1975
@@ -2209,7 +2209,6 @@ Inkrafttreten
 2. August
 23. September
 28. Juni
-1. August
 
 1963 B
 1963 B
@@ -2230,7 +2229,6 @@ Inkrafttreten
 1955
 1957
 1957 B
-1966 N
 
 17. November
 24. März
@@ -2251,7 +2249,6 @@ Inkrafttreten
 2. Februar
 23. März
 28. Dezember
-13. August
 
 1963
 1964
@@ -2272,12 +2269,15 @@ Inkrafttreten
 1956
 1958
 1957
-1960
+
+32
+
+Inkrafttreten
 
 0.518.12
 
 Verbesserung des Loses der Verwundeten und Kranken
-der bewaffneten Kräfte im Felde – Genfer Abkommen 1949
+der bewaffneten Kräfte im Felde. Genfer Abkommen 1949
 
 Vertragsstaaten
 
@@ -2285,8 +2285,10 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Zentralafrikanische Republik
 Zypern
 
+1. August
 23. Mai
 
 *
@@ -2298,16 +2300,19 @@ b
 
 Inkrafttreten
 
+1966 N
 1962 B
 
+13. August
 23. November
 
+1960
 1962
 
 Vorbehalte und Erklärungen.
 Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht.
-Die französischen und englischen Texte können auf der Internet-Seite des Internationalen
+Die französischen und englischen Texte können auf der Internetseite des Internationalen
 Komitees vom Roten Kreuz: www.icrc.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Bis zum 30. Juni 1997 waren die Abkommen auf Grund einer Ausdehnungserklärung des
 Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong
