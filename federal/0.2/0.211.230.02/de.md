@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Übereinkommen vom 25. Oktober 1980 über die zivilrechtlichen Aspekte internationaler Kindesentführung (mit Beilage und Verzeichnis)"
 lang: "de"
-version: "2009-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20090915/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20090915-de-pdf-a.pdf"
+version: "2011-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20111103/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20111103-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 21. Juni 19832
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Oktober 1983
 In Kraft getreten für die Schweiz am 1. Januar 1984
 
-(Stand am 15. September 2009)
+(Stand am 3. November 2011)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der festen Überzeugung, dass das Wohl des Kindes in allen Angelegenheiten des
@@ -786,13 +786,15 @@ werden.
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Geltungsbereich am 15. September 20096
+Geltungsbereich am 3. November 20116
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Albanien* a
+Andorra* a
 Argentinien
 Armenien* a
 Australien*
@@ -826,12 +828,9 @@ Irland
 Island* a
 Israel*
 Italien
-Kanada*
-Kolumbiena
-Kroatien
-Lettland* a
-Litauen* a
 
+4. Mai
+6. April
 19. März
 1. März
 29. Oktober
@@ -846,12 +845,15 @@ Litauen* a
 23. Februar
 
 6
+
 7
 
 18
 
 Inkrafttreten7
 
+2007 B
+2011 B
 1991
 2007 B
 1986
@@ -865,6 +867,10 @@ Inkrafttreten7
 1992 B
 1994 B
 
+1. Januar
+2012
+1. Januar
+2012
 1. Juni
 1991
 1. November 2009
@@ -921,14 +927,6 @@ Inkrafttreten7
 4. September 1991
 22. Februar
 1995
-2. Juni
-1983
-13. Dezember 1995 B
-23. April
-1993 N
-15. November 2001 B
-5. Juni
-2002 B
 
 1. September 1997
 20. Dezember 1999
@@ -959,16 +957,10 @@ Inkrafttreten7
 1. Dezember 1991
 1. Mai
 1995
-1. Dezember 1983
-1. Mai
-1997
-1. Dezember 1991
-1. November 2003
-1. März
-2005
 
+AS 2004 3881, 2006 3259, 2008 1643, 2009 5375 und 2012 97.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 Datum des Inkrafttretens zwischen der Schweiz und diesem Staat.
 
 Zivilrechtliche Aspekte internationaler Kindesentführung
@@ -981,10 +973,16 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Inkrafttreten
+Inkrafttreten7
 
+Kanada*
+Kolumbiena
+Kroatien
+Lettland* a
+Litauen* a
 Luxemburg*
 Maltaa
+Marokkoa
 Mauritius* a
 Mazedonien
 Mexikoa
@@ -992,8 +990,10 @@ Moldau* a
 Monaco* a
 Montenegro
 Neuseeland* a
-Nicaraguab
+Nicaraguaa
 Niederlande*
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Norwegen*
 Österreich
 Panama* a
@@ -1002,32 +1002,37 @@ Perua
 Polen* a
 Portugal
 Rumäniena
-St. Kitts und Nevis* a
 San Marino*
 Schweden*
 Schweiz
 Serbien
+Seychellen* a
 Simbabwe* a
+Singapur* a
 Slowakei*
 Sloweniena
 Spanien
 Sri Lanka* a
+St. Kitts und Nevis* a
 Südafrika* a
 Thailand* a
+Trinidad und Tobagoa
 Tschechische Republik*
-Türkei*
-Turkmenistana
-Ukraine8
-Ungarna
-Uruguaya
-Usbekistan* a
-Venezuela*
-Vereinigte Staaten*
 
+2. Juni
+1983
+13. Dezember 1995 B
+23. April
+1993 N
+15. November 2001 B
+5. Juni
+2002 B
 8. Oktober
 1986
 26. Oktober
 1999 B
+9. März
+2010 B
 23. März
 1993 B
 23. September 1993 N
@@ -1043,50 +1048,20 @@ Vereinigte Staaten*
 14. Dezember 2000 B
 12. Juni
 1990
-9. Januar
-1989
-14. Juli
-1988
-2. Februar
-1994 B
-13. Mai
-1998 B
-28. Mai
-2001 B
-10. August
-1992 B
-29. September 1983
-20. November 1992 B
-31. Mai
-1994 B
-14. Dezember 2006 B
-22. März
-1989
-11. Oktober
-1983
-26. April
-2001 N
-4. April
-1995 B
-7. November 2000
-22. März
-1994 B
-16. Juni
-1987
-28. September 2001 B
-8. Juli
-1997 B
-14. August
-2002 B
-15. Dezember 1997
-31. Mai
-2000
-29. Dezember 1997 B
 
+1. Dezember 1983
+1. Mai
+1997
+1. Dezember 1991
+1. November 2003
+1. März
+2005
 1. Januar
 1987
 1. Februar
 2001
+1. Januar
+2012
 1. Oktober
 1994
 1. Dezember 1991
@@ -1101,6 +1076,53 @@ Vereinigte Staaten*
 1. April
 2008
 1. September 1990
+
+18. Oktober
+2010
+9. Januar
+1989
+14. Juli
+1988
+2. Februar
+1994 B
+13. Mai
+1998 B
+28. Mai
+2001 B
+10. August
+1992 B
+29. September 1983
+20. November 1992 B
+14. Dezember 2006 B
+22. März
+1989
+11. Oktober
+1983
+26. April
+2001 N
+27. Mai
+2008 B
+4. April
+1995 B
+28. Dezember 2010 B
+7. November 2000
+22. März
+1994 B
+16. Juni
+1987
+28. September 2001 B
+31. Mai
+1994 B
+8. Juli
+1997 B
+14. August
+2002 B
+7. Juni
+2000 B
+15. Dezember 1997
+
+1. Januar
+2011
 1. April
 1989
 1. Oktober
@@ -1115,8 +1137,6 @@ Vereinigte Staaten*
 1. Dezember 1983
 1. Oktober
 1994
-1. Mai
-1997
 1. April
 2008
 1. Juni
@@ -1124,48 +1144,27 @@ Vereinigte Staaten*
 1. Januar
 1984
 1. Dezember 1991
+1. Januar
+2012
 1. Mai
 1997
+1. Januar
+2012
 1. Februar
 2001
 1. Oktober
 1994
 1. September 1987
 1. November 2003
+1. Mai
+1997
 1. August
 1998
 1. November 2003
+1. Januar
+2012
 1. März
 1998
-1. August
-2000
-1. Februar
-2001
-
-7. April
-1986 B
-16. November 1999 B
-31. Mai
-1999 B
-16. Oktober
-1996
-29. April
-1988
-
-1. September 1992
-1. Februar
-2001
-1. Februar
-2001
-1. Januar
-1997
-1. Juli
-1988
-
-8
-
-In Anwendung von Art. 38 ist dieses Übereinkommen zwischen der Schweiz und der
-Ukraine noch nicht in Kraft getreten (AS 2008 2735).
 
 19
 
@@ -1179,8 +1178,16 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
-Inkrafttreten
+Inkrafttreten7
 
+Türkei*
+Turkmenistana
+Ukrainea
+Ungarna
+Uruguaya
+Usbekistan* a
+Venezuela*
+Vereinigte Staaten*
 Vereinigtes Königreich*
 Anguilla
 Bermudas
@@ -1191,6 +1198,20 @@ Kaimaninseln
 Montserrat
 Zyperna
 
+31. Mai
+2000
+29. Dezember 1997 B
+2. Juni
+2006 B
+7. April
+1986 B
+16. November 1999 B
+31. Mai
+1999 B
+16. Oktober
+1996
+29. April
+1988
 20. Mai
 1986
 13. Juni
@@ -1206,6 +1227,21 @@ Zyperna
 10. Dezember 1998
 4. November 1994 B
 
+1. August
+2000
+1. Februar
+2001
+1. Januar
+2012
+1. September 1992
+1. Februar
+2001
+1. Februar
+2001
+1. Januar
+1997
+1. Juli
+1988
 1. August
 1986
 1. September 2007
@@ -1230,12 +1266,11 @@ a
 20
 
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
-In Anwendung von Art. 38 wirkt der Beitritt nur im Verhältnis zwischen dem
-beitretenden Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt
-haben. Eine Übersicht der Vertragsbeziehungen zwischen der einzelnen Vertragsstaaten
-können auf der Internetseite der Haager Konferenz bezogen werden
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Haager Konferenz:
+http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern, bezogen werden.
+In Anwendung von Art. 38 wirkt der Beitritt nur im Verhältnis zwischen dem beitretenden Staat und den Vertragsstaaten, die ihre Zustimmung zum Beitritt erklärt haben. Eine
+Übersicht der Vertragsbeziehungen zwischen der einzelnen Vertragsstaaten können auf
+der Internetseite der Haager Konferenz bezogen werden
 http://hcch.e-vision.nl/index_fr.php?act=conventions.publications&dtid=36&cid=24

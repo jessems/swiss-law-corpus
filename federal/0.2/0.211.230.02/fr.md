@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Convention du 25 octobre 1980 sur les aspects civils de l'enlèvement international d'enfants (CLaH 80) (avec annexe et liste)"
 lang: "fr"
-version: "2009-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20090915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20090915-fr-pdf-a.pdf"
+version: "2011-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20111103/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20111103-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,7 @@ Approuvée par l’Assemblée fédérale le 21 juin 19831
 Instrument de ratification déposé par la Suisse le 11 octobre 1983
 Entrée en vigueur pour la Suisse le 1er janvier 1984
 
-(Etat le 15
-
-septembre 2009)
+(Etat le 3 novembre 2011)
 
 Les Etats signataires de la présente
 Profondément convaincus que l’intérêt de l’enfant est d’une importance primordiale
@@ -110,7 +108,7 @@ l’Autorité centrale compétente au sein de cet Etat.
 
 2
 
-Aspects civils de l'enlèvement international d’enfants
+Aspects civils de l’enlèvement international d’enfants
 
 0.211.230.02
 
@@ -229,7 +227,7 @@ d’un an prévue à l’alinéa précédent, doit aussi ordonner le retour de l
 moins qu’il ne soit établi que l’enfant s’est intégré dans son nouveau milieu.
 4
 
-Aspects civils de l'enlèvement international d’enfants
+Aspects civils de l’enlèvement international d’enfants
 
 0.211.230.02
 
@@ -310,7 +308,7 @@ dans toute la mesure du possible, les obstacles de nature à s’y opposer.
 
 6
 
-Aspects civils de l'enlèvement international d’enfants
+Aspects civils de l’enlèvement international d’enfants
 
 0.211.230.02
 
@@ -387,7 +385,7 @@ a.
 
 toute référence à la résidence habituelle dans cet Etat vise la résidence habituelle dans une unité territoriale de cet Etat;
 
-Aspects civils de l'enlèvement international d’enfants
+Aspects civils de l’enlèvement international d’enfants
 
 b.
 
@@ -461,7 +459,7 @@ pourra à tout moment modifier cette déclaration en faisant une nouvelle décla
 
 10
 
-Aspects civils de l'enlèvement international d’enfants
+Aspects civils de l’enlèvement international d’enfants
 
 0.211.230.02
 
@@ -552,7 +550,7 @@ de droit international privé lors de sa Quatorzième session.
 
 12
 
-Aspects civils de l'enlèvement international d’enfants
+Aspects civils de l’enlèvement international d’enfants
 
 0.211.230.02
 Annexe
@@ -668,7 +666,7 @@ adresse
 
 14
 
-Aspects civils de l'enlèvement international d’enfants
+Aspects civils de l’enlèvement international d’enfants
 
 b.
 
@@ -721,13 +719,13 @@ kindesentfuehrung.html)
 
 RO 2009 5375. La liste des autorités centrales de tous les Etats parties à la convention en
 français et en anglais pourra être consultée à l’adresse du site Internet de la Conférence de
-La Haye: http://www.hcch.net/index_fr.php?act=conventions.authorities&cid=24
+La Haye: www.hcch.net/index_fr.php?act=conventions.authorities&cid=24
 
 0.211.230.02
 
-Aspects civils de l'enlèvement international d’enfants
+Aspects civils de l’enlèvement international d’enfants
 
-Champ d’application le 15 septembre 20095
+Champ d’application le 3 novembre 20115
 Etats parties
 
 Ratification
@@ -736,7 +734,9 @@ Déclaration de
 succession (S)
 
 Afrique du Sud* a
+Albanie* a
 Allemagne*
+Andorre* a
 Argentine
 Arménie* a
 Australie*
@@ -764,14 +764,14 @@ Equateura
 Espagne
 Estonie* a
 Etats-Unis*
-Fidji a
+Fidjia
 Finlande*
 France*
-Géorgie a
-Grèce*
 
 8 juillet
+4 mai
 27 septembre
+6 avril
 19 mars
 1er mars
 29 octobre
@@ -788,7 +788,9 @@ Grèce*
 23 février
 
 1997 A
+2007 A
 1990
+2011 A
 1991
 2007 A
 1986
@@ -806,7 +808,11 @@ Grèce*
 
 1er août
 1998
+1er janvier
+2012
 1er décembre 1990
+1er janvier
+2012
 1er juin
 1991
 1er novembre 2009
@@ -843,8 +849,6 @@ Grèce*
 16 mars
 25 mai
 16 septembre
-24 juillet
-19 mars
 
 1997
 1999
@@ -861,8 +865,6 @@ Grèce*
 1999 A
 1994
 1982
-1997 A
-1993
 
 1er septembre 1997
 20 décembre 1999
@@ -885,17 +887,16 @@ Grèce*
 1er août
 1994
 1er décembre 1983
-1er novembre 2003
-1er juin
-1993
 
 5
+
 6
 
 Entrée en vigueur6
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 2004 3881, 2006 3259, 2008 1643, 2009 5375 et 2012 97. Une version du champ
+d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 Date d’entrée en vigueur entre la Suisse et ce pays.
 
 17
@@ -911,6 +912,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Géorgie a
+Grèce*
 Guatemala* a
 Honduras* a
 Hongriea
@@ -923,6 +926,7 @@ Lituanie* a
 Luxembourg*
 Macédoine
 Maltea
+Maroca
 Maurice* a
 Mexiquea
 Moldova* a
@@ -935,7 +939,9 @@ Ouzbékistan* a
 Panama* a
 Paraguay a
 Pays-Bas*
-Pérou
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)*
+Péroua
 Pologne* a
 Portugal
 République dominicainea
@@ -949,12 +955,9 @@ Iles Cayman
 Iles Falkland*
 Jersey
 Montserrat
-Saint-Kitts-et-Nevis* a
-Saint-Marin*
-Serbie
-Slovaquie*
-Slovéniea
 
+24 juillet
+19 mars
 6 février
 20 décembre
 7 avril
@@ -967,6 +970,7 @@ Slovéniea
 8 octobre
 23 septembre
 26 octobre
+9 mars
 23 mars
 20 juin
 10 avril
@@ -979,30 +983,9 @@ Slovéniea
 2 février
 13 mai
 12 juin
-28 mai
-10 août
-29 septembre
-11 août
-15 décembre
-20 novembre
-20 mai
-13 juin
-21 décembre
-28 juin
-8 mai
-26 mars
-19 décembre
-10 décembre
-31 mai
-14 décembre
-26 avril
-7 novembre
-22 mars
 
-18
-
-Entrée en vigueur
-
+1997 A
+1993
 2002 A
 1993 A
 1986 A
@@ -1015,6 +998,7 @@ Entrée en vigueur
 1986
 1993 S
 1999 A
+2010 A
 1993 A
 1991 A
 1998 A
@@ -1027,26 +1011,10 @@ Entrée en vigueur
 1994 A
 1998 A
 1990
-2001 A
-1992 A
-1983
-2004 A
-1997
-1992 A
-1986
-2007
-1998
-1991
-1998
-1998
-2005
-1998
-1994 A
-2006 A
-2001 S
-2000
-1994 A
 
+1er novembre 2003
+1er juin
+1993
 1er novembre 2003
 1er octobre 1994
 1er septembre 1992
@@ -1054,8 +1022,8 @@ Entrée en vigueur
 1er mai
 1997
 1er décembre 1991
-1995
 1er mai
+1995
 1er novembre 2003
 1er mars
 2005
@@ -1064,6 +1032,8 @@ Entrée en vigueur
 1er décembre 1991
 1er février
 2001
+1er janvier
+2012
 1er octobre 1994
 1er septembre 1992
 1er mars
@@ -1081,6 +1051,41 @@ Entrée en vigueur
 1er octobre 1994
 1er novembre 2003
 1er septembre 1990
+
+18 octobre
+28 mai
+10 août
+29 septembre
+11 août
+15 décembre
+20 novembre
+20 mai
+13 juin
+21 décembre
+28 juin
+8 mai
+26 mars
+19 décembre
+10 décembre
+
+2010
+2001 A
+1992 A
+1983
+2004 A
+1997
+1992 A
+1986
+2007
+1998
+1991
+1998
+1998
+2005
+1998
+
+1er janvier
+2011
 1er août
 2001
 1er octobre 1994
@@ -1100,22 +1105,18 @@ Entrée en vigueur
 1998
 1er juin
 1998
+1er mars
 2006
 1er mars
-1er mars
 1999
-1er mai
-1997
-1er avril
-2008
-1er décembre 1991
-1er février
-2001
-1er octobre 1994
+
+18
+
+Entrée en vigueur
+
+Aspects civils de l’enlèvement international d’enfants
 
 0.211.230.02
-
-Aspects civils de l'enlèvement international d’enfants
 
 Etats parties
 
@@ -1126,17 +1127,36 @@ succession (S)
 
 Entrée en vigueur
 
+Saint-Kitts-et-Nevis* a
+Saint-Marin*
+Seychelles* a
+Serbie
+Singapour* a
+Slovaquie*
+Slovéniea
 Sri Lanka* a
 Suède*
 Suisse
 Thaïlande* a
-Turkménistana b
+Trinité-et-Tobagoa
+Turkménistana
 Turquie*
-Ukraine7
+Ukrainea
 Uruguaya
 Venezuela*
 Zimbabwe* a
 
+31 mai
+1994 A
+14 décembre 2006 A
+27 mai
+2008 A
+26 avril
+2001 S
+28 décembre 2010 A
+7 novembre 2000
+22 mars
+1994 A
 28. septembre 2001 A
 22 mars
 1989
@@ -1144,59 +1164,66 @@ Zimbabwe* a
 1983
 14 août
 2002 A
+7 juin
+2000 A
 29 décembre 1997 A
 31 mai
 2000
-
-1er novembre
-1er juin
-1er janvier
-1er novembre
-1er février
-1er août
-
-2003
-1989
-1984
-2003
-2001
-2000
-
-16 novembre
+2 juin
+2006 A
+16 novembre 1999 A
 16 octobre
+1996
 4 avril
+1995 A
 
-1er février
-1er janvier
 1er mai
-
-2001
 1997
+1er avril
+2008
+1er janvier
+2012
+1er décembre 1991
+1er janvier
+2012
+1er février
+2001
+1er octobre 1994
+1er novembre 2003
+1er juin
+1989
+1er janvier
+1984
+1er novembre 2003
+1er janvier
+2012
+1er février
+2001
+1er août
+2000
+1er janvier
+2012
+1er février
+2001
+1er janvier
+1997
+1er mai
 1997
 
 *
 
 a
 
-7
-
-1999 A
-1996
-1995 A
-
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de la Conférence de la Haye:
-http://.hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
+anglais pourront être consultés à l’adresse du site Internet de la Conférence de La Haye:
+http://hcch.e-vision.nl/index_fr.php ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 En vertu de l’art. 38, l’adhésion n’a effet que dans les rapports entre l’Etat adhérant et
 les Etats contractants qui auront déclaré accepter cette adhésion. Un tableau concernant
 les rapports individuels d’entrée en vigueur entre les Etats parties à la convention est
-disponible à l’adresse du site Internet de la Conférence de la Haye
+disponible à l’adresse du site Internet de la Conférence de La Haye
 http://hcch.e-vision.nl/index_fr.php?act=conventions.publications&dtid=36&cid=24
-
-En vertu de l’art. 38 la convention n’est pas encore entrée en vigueur entre la Suisse et
-l’Ukraine (RO 2008 2735).
 
 19
 

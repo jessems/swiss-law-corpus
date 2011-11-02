@@ -4,8 +4,8 @@ sr: "0.211.230.02"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694"
 title: "Convenzione del 25 ottobre 1980 sugli aspetti civili del rapimento internazionale dei minori (con all. e lista)"
 lang: "it"
-version: "2009-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20090915/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20090915-it-pdf-a.pdf"
+version: "2011-11-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1694_1694_1694/20111103/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1694_1694_1694-20111103-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 21 giugno 19832
 Strumento di ratificazione depositato dalla Svizzera l’11 ottobre 1983
 Entrata in vigore per la Svizzera il 1° gennaio 1984
 
-(Stato 15 settembre 2009)
+(Stato 3 novembre 2011)
 
 Gli Stati firmatari della presente Convenzione,
 Profondamente convinti che l’interesse del minore è d’importanza primaria per ogni
@@ -772,7 +772,7 @@ dell’Aja: http://www.hcch.net/index_fr.php?act=conventions.authorities&cid=24
 
 Aspetti civili del rapimento internazionale di minori
 
-Campo d’applicazione il 15 settembre 20096
+Campo d’applicazione il 3 novembre 20116
 Stati partecipanti
 
 Ratifica
@@ -780,6 +780,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Albania* a
+Andorra* a
 Argentina
 Armenia* a
 Australia*
@@ -816,8 +818,9 @@ Grecia*
 Guatemala* a
 Honduras* a
 Irlanda
-Islanda* a
 
+4 maggio
+6 aprile
 19 marzo
 1° marzo
 29 ottobre
@@ -834,6 +837,8 @@ Islanda* a
 15 dicembre
 23 febbraio
 
+2007 A
+2011 A
 1991
 2007 A
 1986
@@ -850,6 +855,8 @@ Islanda* a
 1997
 1994 A
 
+1° gennaio 2012
+1° gennaio 2012
 1° giugno
 1991
 1° novembre 2009
@@ -895,7 +902,6 @@ Islanda* a
 6 febbraio
 20 dicembre
 16 luglio
-14 agosto
 
 1997
 1999
@@ -917,7 +923,6 @@ Islanda* a
 2002 A
 1993 A
 1991
-1996 A
 
 1° settembre 1997
 20 dicembre 1999
@@ -947,16 +952,16 @@ Islanda* a
 1994
 1° ottobre
 1991
-1° maggio
-1997
 
 6
+
 7
 
 Entrata in vigore7
 
-Una versione aggiornata del campo d’ applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+RU 2004 3881, 2006 3259, 2008 1643, 2009 5375 e 2012 97.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(www.dfae.admin.ch/trattati).
 Data dell’entrata in vigore tra la Svizzera e questo Paese.
 
 17
@@ -972,6 +977,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Islanda* a
 Israele*
 Italia
 Lettonia* a
@@ -979,6 +985,7 @@ Lituania* a
 Lussemburgo*
 Macedonia
 Maltaa
+Maroccoa
 Maurizio* a
 Messicoa
 Moldova* a
@@ -994,17 +1001,15 @@ Perùa
 Polonia* a
 Portogallo
 Regno Unito*
-Anguilla
-Bermuda
-Isola di Man
-Isole Caimane
-Isole Falkland*
-Jersey
-Montserrat
+Paesi Bassi-Parte caraibica
+(Bonaire, Sant'Eustachio e
+Saba)
 Romaniaa
 Saint Kitts e Nevis* a
 San Marino* a
+Seicelle* a
 Serbia
+Singapore* a
 Slovacchia*
 Sloveniaa
 Spagna
@@ -1014,9 +1019,10 @@ Sudafrica* a
 Svezia*
 Svizzera
 Thailandia* a
+Trinidad e Tobagoa
 Turchia*
-Turkmenistana
 
+14 agosto
 4 settembre
 22 febbraio
 15 novembre
@@ -1024,6 +1030,7 @@ Turkmenistana
 8 ottobre
 23 settembre
 26 ottobre
+9 marzo
 23 marzo
 20 giugno
 10 aprile
@@ -1039,33 +1046,8 @@ Turkmenistana
 10 agosto
 29 settembre
 20 maggio
-13 giugno
-21 dicembre
-28 giugno
-8 maggio
-26 marzo
-19 dicembre
-10 dicembre
-20 novembre
-31 maggio
-14 dicembre
-26 aprile
-7 novembre
-22 marzo
-16 giugno
-28 settembre
-29 aprile
-8 luglio
-22 marzo
-11 ottobre
-14 agosto
-31 maggio
-29 dicembre
 
-18
-
-Entrata in vigore
-
+1996 A
 1991
 1995
 2001 A
@@ -1073,6 +1055,7 @@ Entrata in vigore
 1986
 1993 S
 1999 A
+2010 A
 1993 A
 1991 A
 1998 A
@@ -1088,29 +1071,9 @@ Entrata in vigore
 1992 A
 1983
 1986
-2007
-1998
-1991
-1998
-1998
-2005
-1998
-1992 A
-1994 A
-2006 A
-2001 S
-2000
-1994 A
-1987
-2001 A
-1988
-1997 A
-1989
-1983
-2002 A
-2000
-1997 A
 
+1° maggio
+1997
 1° dicembre 1991
 1° maggio
 1995
@@ -1120,6 +1083,7 @@ Entrata in vigore
 1° gennaio 1987
 1° dicembre 1991
 1° febbraio 2001
+1° gennaio 2012
 1° ottobre
 1994
 1° settembre 1992
@@ -1145,25 +1109,55 @@ Entrata in vigore
 1° dicembre 1983
 1° agosto
 1986
-1° settembre 2007
-1° marzo
-1999
-1° settembre 1991
-1° agosto
-1998
-1° giugno
-1998
-1° marzo
-2006
-1° marzo
-1999
+
+18 novembre
+20 novembre
+31 maggio
+14 dicembre
+27 maggio
+26 aprile
+28 dicembre
+7 novembre
+22 marzo
+16 giugno
+28 settembre
+29 aprile
+8 luglio
+22 marzo
+11 ottobre
+14 agosto
+7 giugno
+31 maggio
+
+2010
+1992 A
+1994 A
+2006 A
+2008 A
+2001 S
+2010 A
+2000
+1994 A
+1987
+2001 A
+1988
+1997 A
+1989
+1983
+2002 A
+2000 A
+2000
+
+1° gennaio 2011
 1° ottobre
 1994
 1° maggio
 1997
 1° aprile
 2008
+1° gennaio 2012
 1° dicembre 1991
+1° gennaio 2012
 1° febbraio 2001
 1° ottobre
 1994
@@ -1177,9 +1171,13 @@ Entrata in vigore
 1989
 1° gennaio 1984
 1° novembre 2003
+1° gennaio 2012
 1° agosto
 2000
-1° febbraio 2001
+
+18
+
+Entrata in vigore7
 
 0.211.230.02
 
@@ -1187,43 +1185,51 @@ Aspetti civili del rapimento internazionale di minori
 
 Stati partecipanti
 
-Ucrainaa 8
-Ungheriaa
-Uruguaya
-Uzbekistan* a
-Venezuela*
-Zimbabwe* a
-*
-
-a
-
-8
-
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Turkmenistana
+Ucrainaa
+Ungheriaa
+Uruguaya
+Uzbekistan* a
+Venezuela*
+Zimbabwe* a
+
+29 dicembre
+2 giugno
 7 aprile
 16 novembre
 31 maggio
 16 ottobre
 4 aprile
 
-Entrata in vigore
+*
 
+a
+
+Entrata in vigore7
+
+1997 A
+2006 A
 1986 A
 1999 A
 1999 A
 1996
 1995 A
 
+1° febbraio
+1° gennaio
 1° settembre
 1° febbraio
 1° febbraio
 1° gennaio
 1° maggio
 
+2001
+2012
 1992
 2001
 2001
@@ -1231,17 +1237,15 @@ Entrata in vigore
 1997
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazione non sono pubblicate nella RU. Il testo, in francese e inglese, può
-essere consultato sul sito Internet della Conferenza dell’Aja:
-http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-In virtù dell’art. 38, l’adesione ha effetto soltanto nei rapporti fra lo Stato aderente e gli
-Stati contraenti che hanno dichiarato di accettarla. Una tavola riassuntiva delle date di
-entrata in vigore della Conv. nelle relazioni tra i singoli Stati partecipanti può essere
-consultata sul sito Internet della Conferenza dell’Aja
+Le riserve e dichiarazione non sono pubblicate nella RU.Il testo, in francese e inglese,
+può essere consultato sul sito Internet della Conferenza dell’Aja:
+http://hcch.e-vision.nl/index_fr.php oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+In virtù dell’art. 38, l’adesione ha effetto soltanto nei rapporti fra lo Stato aderente e
+gli Stati contraenti che hanno dichiarato di accettarla. Una tavola riassuntiva delle date
+di entrata in vigore della Convenzione nelle relazioni tra i singoli Stati partecipanti può
+essere consultata sul sito Internet della Conferenza dell’Aja
 http://hcch.e-vision.nl/index_fr.php?act=conventions.publications&dtid=36&cid=24
-
-In virtù dell’art. 38, la Conv. non è ancora entrata in vigore tra la Svizzera e l’Ucraina
-(RU 2008 2735).
 
 19
 
