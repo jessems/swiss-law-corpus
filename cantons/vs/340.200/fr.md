@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "340.200"
 title: "Reglement über die Strafanstalten des Kantons Wallis"
 lang: "fr"
-version: "1993-12-10"
-source: "https://www.lexfind.ch/tolv/97167/fr"
+version: "2011-11-04"
+source: "https://www.lexfind.ch/tolv/97168/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19111"
 format: "pdf"
 ---
@@ -13,10 +13,9 @@ format: "pdf"
 -1-
 
 Règlement
-sur les établissements de détention
-du canton du Valais
+sur les établissements de détention du canton du
+Valais
 du 10 décembre 1993
-
 Le Conseil d'Etat du canton du Valais
 vu les articles 3 et 64 bis alinéas 2 et 3 de la Constitution fédérale;
 vu les articles 374 et suivants du code pénal suisse;
@@ -26,17 +25,21 @@ Tessin (concordat), auquel le canton du Valais a adhéré par décret du 14 mai
 1986;
 vu l'article 40 alinéa 2 lettre c de la loi d'application du code pénal suisse du
 16 mai 1990;
-vu les articles 65 et suivants, 207 et 212 du code de procédure pénale du canton du Valais, du 22 février 1962, modifié par la loi du 13 mai 1992;
+vu les articles 65 et suivants, 207 et 212 du code de procédure pénale du
+canton du Valais, du 22 février 1962, modifié par la loi du 13 mai 1992;
 sur la proposition du Département de la justice, de la police et des affaires
 militaires,
 arrête:
 
 Chapitre 1: Dispositions générales
-Article premier But
+Article premier
+But
 1
 Le présent règlement fixe:
-a) l'organisation des établissements de détention et d'internement dans le canton du Valais;
-b) le régime de l'exécution des condamnations privatives de liberté, de l'internement et de la détention préventive.
+a) l'organisation des établissements de détention et d'internement dans le
+canton du Valais;
+b) le régime de l'exécution des condamnations privatives de liberté, de
+l'internement et de la détention préventive.
 2
 Demeurent réservées les dispositions légales du droit fédéral, intercantonal et
 cantonal en la matière.
@@ -48,8 +51,8 @@ de détention du canton du Valais, sous réserve des décisions relevant de la
 compétence des autorités du canton de jugement ou de la Confédération;
 b) aux personnes condamnées par les tribunaux valaisans, mais détenues ou
 internées dans des établissements d'autres cantons, dans la mesure des
-compétences réservées au canton de jugement et sous réserve de délégation
-de compétence;
+compétences réservées au canton de jugement et sous réserve de
+délégation de compétence;
 c) aux personnes en détention préventive dans les établissements du canton
 du Valais.
 
@@ -70,7 +73,8 @@ La présente législation doit être appliquée avec impartialité.
 2
 Il ne doit pas être fait de différence de traitement fondée, notamment, sur la
 race, la couleur, le sexe, la langue, la religion, l'opinion politique ou toute
-autre opinion, l'origine nationale ou sociale, la naissance, la situation économique.
+autre opinion, l'origine nationale ou sociale, la naissance, la situation
+économique.
 Art. 6
 Buts de l'exécution de la peine
 Les buts de l'exécution d'une peine privative de liberté, de l'internement et de
@@ -79,19 +83,22 @@ dispositions du présent règlement.
 Art. 7
 Application de la loi
 L'application du présent règlement tiendra aussi compte des circonstances
-locales ainsi que des moyens en personnel et en locaux dont dispose l'administration pénitentiaire.
+locales ainsi que des moyens en personnel et en locaux dont dispose
+l'administration pénitentiaire.
 Art. 8
 Surveillance
 1
-L'inspection des locaux de détention et le contrôle du respect des droits individuels des détenus relèvent de la commission des grâces et de surveillance
-des établissements pénitentiaires.
+L'inspection des locaux de détention et le contrôle du respect des droits
+individuels des détenus relèvent de la commission des grâces et de
+surveillance des établissements pénitentiaires.
 2
 Demeurent réservées les voies de recours et de plainte prévues par le présent
 règlement.
 Art. 9
 Publicité
 1
-Le présent règlement est porté à la connaissance du personnel des établissements de détention.
+Le présent règlement est porté à la connaissance du personnel des
+établissements de détention.
 2
 Il doit être communiqué aux détenus dans l'une ou l'autre des deux langues
 officielles et, dans la mesure du possible, dans d'autres langues.
@@ -119,7 +126,8 @@ Elle s'inspire des solutions consacrées par la jurisprudence ainsi que des
 principes posés par le présent règlement, la législation fédérale, concordataire
 et la Recommandation du Comité des ministres du Conseil de l'Europe sur les
 règles pénitentiaires européennes. Ces dernières n'ont, toutefois, qu'une valeur
-de directive; elles ne sont pas contraignantes ni ne confèrent des droits subjectifs.
+de directive; elles ne sont pas contraignantes ni ne confèrent des droits
+subjectifs.
 3
 Une restriction à la liberté personnelle qui ne repose pas sur une disposition
 précise de la loi est exceptionnellement admissible si elle respecte le principe
@@ -133,7 +141,8 @@ Etablissement de droit public
 L'ensemble des moyens en personnel et des biens matériels affectés de façon
 durable à l'exécution des peines privatives de liberté (peines) et mesures de
 sûreté (mesures) constitue un établissement de droit public dépendant du chef
-du département dont relève la mise en oeuvre des jugements pénaux (département).
+du département dont relève la mise en oeuvre des jugements pénaux
+(département).
 Art. 13
 Direction
 1
@@ -152,8 +161,9 @@ Organisation interne
 Le directeur établit le cahier des charges du personnel; la législation sur le
 statut des fonctionnaires est réservée.
 2
-Il veille à promouvoir des méthodes d'organisation et des systèmes de gestion propres à assurer une bonne communication entre les diverses catégories
-de personnel de l'établissement et une bonne coordination des services.
+Il veille à promouvoir des méthodes d'organisation et des systèmes de gestion
+propres à assurer une bonne communication entre les diverses catégories de
+personnel de l'établissement et une bonne coordination des services.
 3
 Il est compétent pour fixer l'ordre du jour et pour donner toutes instructions
 générales ou spéciales en application du présent règlement. Les instructions
@@ -163,16 +173,17 @@ Statut du personnel
 1
 Il est alloué au personnel surveillant une indemnité d'habillement dont le
 montant est fixé par le Conseil d'Etat.
-2
-Lorsqu'un employé des établissements pénitentiaires est impliqué dans une
-procédure civile, pénale ou administrative en raison d'un acte survenu dans
 
 340.200
--4l'exercice de ses fonctions, l'Etat lui garantit, en principe, l'assistance d'un
+-4Lorsqu'un employé des établissements pénitentiaires est impliqué dans une
+procédure civile, pénale ou administrative en raison d'un acte survenu dans
+l'exercice de ses fonctions, l'Etat lui garantit, en principe, l'assistance d'un
 avocat.
 3
 Pour le surplus, les dispositions légales fixant le statut des fonctionnaires
 sont réservées.
+2
+
 Art. 16
 Formation du personnel
 1
@@ -184,18 +195,23 @@ formation du personnel pénitentiaire.
 Dans la mesure du possible, les anciens suivront les cours organisés à leur
 intention par la même école.
 4
-La direction encouragera la participation aux séminaires et aux autres journées d'études.
+La direction encouragera la participation aux séminaires et aux autres
+journées d'études.
 Art. 17
 Comportement du personnel
 1
 Les membres du personnel doivent en toute circonstance se comporter et
-accomplir leur tâche de telle manière que leur exemple ait une bonne influence sur les détenus et suscite leur respect.
+accomplir leur tâche de telle manière que leur exemple ait une bonne
+influence sur les détenus et suscite leur respect.
 2
-Il ne peut être fait usage de la force à l'égard d'un détenu qu'en cas de légitime défense, de tentative d'évasion et de résistance à un ordre fondé sur la loi
-et le présent règlement; celui qui recourt à la force doit en limiter l'emploi au
-strict nécessaire et signaler immédiatement l'incident à la direction.
+Il ne peut être fait usage de la force à l'égard d'un détenu qu'en cas de
+légitime défense, de tentative d'évasion et de résistance à un ordre fondé sur la
+loi et le présent règlement; celui qui recourt à la force doit en limiter l'emploi
+au strict nécessaire et signaler immédiatement l'incident à la direction.
 3
-En cas d'urgence, le personnel est autorisé à prendre les mesures provisionnelles nécessaires au maintien de l'ordre et de la sécurité; il en avisera la direction.
+En cas d'urgence, le personnel est autorisé à prendre les mesures
+provisionnelles nécessaires au maintien de l'ordre et de la sécurité; il en
+avisera la direction.
 Art. 18
 Lieux de détention et d'internement
 Les lieux de détention et d'internement du canton se composent:
@@ -217,18 +233,18 @@ Peines et mesures non prévues par le concordat
 Les peines et mesures dont l'exécution n'est pas prévue par le concordat sont
 exécutées dans les établissements suivants:
 a) A la colonie pénitentiaire de Crêtelongue
-– les peines inférieures à six mois subies selon le régime ordinaire.
+- les peines inférieures à six mois subies selon le régime ordinaire.
 b) Au pénitencier cantonal de Sion
-– la détention préventive des hommes;
-– la semi-détention;
-– les peines inférieures à six mois subies selon le régime ordinaire.
 
 340.200
--5c) Aux prisons préventives de Brigue et de Martigny
-– la détention préventive des hommes et des femmes;
-– la semi-détention pour les femmes.
+-5- la détention préventive des hommes;
+- la semi-détention;
+- les peines inférieures à six mois subies selon le régime ordinaire.
+c) Aux prisons préventives de Brigue et de Martigny
+- la détention préventive des hommes et des femmes;
+- la semi-détention pour les femmes.
 d) Dans les cellules spécialement aménagées des postes de police
-– la détention préventive.
+- la détention préventive.
 2
 En règle générale et pour autant que les besoins de l'enquête le permettent,
 les prévenus en détention dans les cellules des postes de police sont transférés,
@@ -280,24 +296,26 @@ Art. 24
 c) dépôt et remise de vêtements
 1
 Le détenu remet ses vêtements civils qui sont inventoriés selon l'article 27.
-2
-Contre quittance, il reçoit les vêtements de l'établissement dont il doit user
-avec soin.
-3
-Le port de certains vêtements personnels est réglé par une instruction générale du directeur pour chaque établissement.
 
 340.200
--6Art. 25
+-6Contre quittance, il reçoit les vêtements de l'établissement dont il doit user
+avec soin.
+3
+Le port de certains vêtements personnels est réglé par une instruction
+générale du directeur pour chaque établissement.
+2
+
+Art. 25
 Objets laissés au détenu
 1
 Il est laissé à la disposition du détenu:
 a) ses effets personnels;
 b) ses objets de toilette;
 c) les objets auxquels il attache une importance affective particulière et ceux
-qui sont destinés à meubler ses loisirs dans la mesure où le fonctionnement,
-l'ordre et la sécurité de l'établissement le permettent et pour autant qu'ils ne
-soient pas de nature à porter atteinte aux intérêts légitimes du personnel ou
-des autres détenus.
+qui sont destinés à meubler ses loisirs dans la mesure où le
+fonctionnement, l'ordre et la sécurité de l'établissement le permettent et
+pour autant qu'ils ne soient pas de nature à porter atteinte aux intérêts
+légitimes du personnel ou des autres détenus.
 2
 Si le détenu est porteur de médicaments, le médecin décide de l'usage à en
 faire.
@@ -310,21 +328,25 @@ b) celui qui entend garder un animal de compagnie dans sa cellule pendant
 l'exécution de sa peine doit établir que les conditions de sa détention dans
 l'établissement satisfont à la législation sur la protection des animaux;
 c) la décision de la direction intervient selon les critères posés à l'article 25
-alinéa 1 lettre c; jusqu'à décision connue, l'animal de compagnie est, si nécessaire, placé en pension aux frais du détenu;
-d) le détenu prend les dispositions utiles à l'hébergement de l'animal de compagnie dont la garde lui est refusée; à défaut, la direction y pourvoit aux
-frais du détenu.
+alinéa 1 lettre c; jusqu'à décision connue, l'animal de compagnie est, si
+nécessaire, placé en pension aux frais du détenu;
+d) le détenu prend les dispositions utiles à l'hébergement de l'animal de
+compagnie dont la garde lui est refusée; à défaut, la direction y pourvoit
+aux frais du détenu.
 Art. 27
 Inventaire des objets mis en dépôt
 1
 Les valeurs, les objets et les vêtements qui ne sont pas laissés au détenu sont
 inventoriés par un employé et mis en dépôt.
 2
-Cet inventaire est reconnu et signé par le détenu; il est contresigné par l'employé. Si le détenu refuse de signer, il en est fait mention dans l'inventaire
+Cet inventaire est reconnu et signé par le détenu; il est contresigné par
+l'employé. Si le détenu refuse de signer, il en est fait mention dans l'inventaire
 avec indication des motifs. Celui-ci est établi en trois exemplaires, dont l'un
 est remis au détenu.
 3
-La conservation et la garde des biens inventoriés sont assurées par l'établissement; en cas d'évasion, les valeurs et objets appartenant au détenu ne sont
-pas restitués avant la prescription de la peine.
+La conservation et la garde des biens inventoriés sont assurées par
+l'établissement; en cas d'évasion, les valeurs et objets appartenant au détenu ne
+sont pas restitués avant la prescription de la peine.
 4
 Par mesure d'hygiène, des objets peuvent être détruits et ce fait consigné à
 l'inventaire; le détenu en sera informé préalablement.
@@ -335,26 +357,29 @@ Un compte de dépôt est établi pour chaque détenu.
 2
 Ce compte est alimenté par:
 a) les valeurs inventoriées à l'entrée du détenu dans l'établissement;
-b) les versements qu'il peut recevoir de l'extérieur;
+
+340.200
+-7b) les versements qu'il peut recevoir de l'extérieur;
 c) la rémunération que l'établissement lui alloue pour son travail.
 3
 Les prélèvements doivent être autorisés par la direction conformément aux
 directives concordataires.
-
-340.200
--7Art. 29
+Art. 29
 Affectation et logement
 1
 Dès la fin des formalités administratives, le nouvel arrivant est placé dans la
 section de l'établissement correspondant à son statut pénal.
 2
-Il est conduit en cellule ou en chambre. Il reconnaît, avec l'employé de service, l'inventaire de l'agencement ou des objets mis à sa disposition, et y appose sa signature; en cas de refus, il en est fait mention dans l'inventaire.
+Il est conduit en cellule ou en chambre. Il reconnaît, avec l'employé de
+service, l'inventaire de l'agencement ou des objets mis à sa disposition, et y
+appose sa signature; en cas de refus, il en est fait mention dans l'inventaire.
 Art. 30
 Audition par la direction
 A bref délai, le nouvel arrivant sera entendu par la direction. Cette audition a
 notamment pour but:
 a) de renseigner la direction sur la personnalité, les capacités et les besoins
-individuels du détenu afin d'établir un plan d'exécution de la peine et d'organiser sa prise en charge;
+individuels du détenu afin d'établir un plan d'exécution de la peine et
+d'organiser sa prise en charge;
 b) de renseigner, à sa demande, le détenu sur ses droits et obligations;
 c) sur requête expresse du détenu étranger orienté sur son droit, d'informer de
 sa situation le consulat le plus proche.
@@ -391,15 +416,15 @@ ou à l'assistance publique.
 2
 Le détenu donne décharge au bas de l'inventaire. En cas de refus, l'employé
 le mentionne et en indique les motifs.
-3
-Lorsqu'un détenu est transféré dans un autre établissement, les objets laissés
-à sa disposition et les biens inventoriés sont remis contre décharge au personnel d'escorte. Ils sont envoyés par la poste ou par chemin de fer si leur volume
-ne permet pas une prise en charge par le personnel d'escorte; les frais sont à la
-charge du détenu en exécution de peine ou viennent s'ajouter aux autres frais
-de détention préventive pour le prévenu.
 
 340.200
--8-
+-8Lorsqu'un détenu est transféré dans un autre établissement, les objets laissés
+à sa disposition et les biens inventoriés sont remis contre décharge au
+personnel d'escorte. Ils sont envoyés par la poste ou par chemin de fer si leur
+volume ne permet pas une prise en charge par le personnel d'escorte; les frais
+sont à la charge du détenu en exécution de peine ou viennent s'ajouter aux
+autres frais de détention préventive pour le prévenu.
+3
 
 Chapitre 4: Locaux de détention, literie et vêtements
 Art. 34
@@ -411,17 +436,24 @@ Art. 35
 Locaux communs et de travail
 Dans tout local où les détenus sont appelés à vivre en commun ou à travailler:
 a) les fenêtres doivent être suffisamment grandes pour que le détenu puisse
-notamment lire et travailler à la lumière naturelle dans des conditions normales. L'agencement de ces fenêtres doit permettre l'entrée d'air frais, sauf
-s'il existe un système de climatisation approprié. En outre, les fenêtres doivent, compte tenu des exigences de sécurité, présenter par leurs dimensions, emplacement et construction, une apparence aussi normale que possible;
-b) la lumière artificielle doit être conforme aux normes techniques admises en
-la matière.
+notamment lire et travailler à la lumière naturelle dans des conditions
+normales. L'agencement de ces fenêtres doit permettre l'entrée d'air frais,
+sauf s'il existe un système de climatisation approprié. En outre, les fenêtres
+doivent, compte tenu des exigences de sécurité, présenter par leurs
+dimensions, emplacement et construction, une apparence aussi normale
+que possible;
+b) la lumière artificielle doit être conforme aux normes techniques admises
+en la matière.
 Art. 36
 Installations sanitaires
-Les installations sanitaires et leur accès doivent permettre au détenu de satisfaire aux besoins naturels au moment voulu dans des conditions de décence et
-de propreté.
+Les installations sanitaires et leur accès doivent permettre au détenu de
+satisfaire aux besoins naturels au moment voulu dans des conditions de
+décence et de propreté.
 Art. 37
 Douches
-Les installations de bain ou de douche doivent être suffisantes pour que chaque détenu puisse être à même et tenu de les utiliser à une température adaptée.
+Les installations de bain ou de douche doivent être suffisantes pour que
+chaque détenu puisse être à même et tenu de les utiliser à une température
+adaptée.
 Art. 38
 Cellule, dortoir
 1
@@ -429,14 +461,18 @@ Les détenus doivent en principe être logés pendant la nuit dans des chambres
 individuelles sauf dans les cas où il est considéré comme préférable qu'ils
 cohabitent avec d'autres détenus.
 2
-Lorsqu'une chambre est partagée, elle doit être occupée par des détenus reconnus aptes à être logés dans ces conditions.
+Lorsqu'une chambre est partagée, elle doit être occupée par des détenus
+reconnus aptes à être logés dans ces conditions.
 3
-En cas de nécessité, les détenus peuvent être logés dans des cellules à plusieurs places ou en dortoir.
+En cas de nécessité, les détenus peuvent être logés dans des cellules à
+plusieurs places ou en dortoir.
 Art. 39
 Service intérieur
 L'ordre et la propreté dans les locaux, l'usage des installations sanitaires et des
 douches, de même que les heures d'extinction des feux sont réglés par une
-instruction générale du directeur pour chaque établissement.
+
+340.200
+-9instruction générale du directeur pour chaque établissement.
 Art. 40
 Literie
 1
@@ -446,18 +482,18 @@ changée tous les quinze jours au moins.
 Dans les cellules des postes de police et dans les locaux d'arrêt, le détenu doit
 disposer d'un matelas, surélevé par rapport au niveau du sol et d'une literie
 individuelle appropriée, correctement entretenue.
-
-340.200
--9Art. 41
+Art. 41
 Vêtements
 1
-Tout détenu qui n'est pas autorisé à porter ses vêtements personnels doit recevoir un trousseau adapté au climat et à la saison. Ces vêtements ne doivent
+Tout détenu qui n'est pas autorisé à porter ses vêtements personnels doit
+recevoir un trousseau adapté au climat et à la saison. Ces vêtements ne doivent
 en aucune manière être dégradants ou humiliants. Ils doivent être propres et
 maintenus en bon état. Les sous-vêtements doivent pouvoir être changés au
 moins deux fois par semaine.
 2
-Quand un détenu obtient la permission de sortir de l'établissement, il est autorisé à porter ses vêtements personnels. En cas de nécessité, l'administration
-lui en fournira pour la durée de la permission.
+Quand un détenu obtient la permission de sortir de l'établissement, il est
+autorisé à porter ses vêtements personnels. En cas de nécessité,
+l'administration lui en fournira pour la durée de la permission.
 
 Chapitre 5: Santé et hygiène
 Art. 42
@@ -467,17 +503,20 @@ Le service médical est organisé conjointement par le département et par celui
 de la santé publique. Ils définissent le cahier des charges des médecins de
 prison.
 2
-Le service médical est assuré par un ou plusieurs médecins de prison nommés par le Conseil d'Etat sur proposition du Département de la santé publique
-et rémunérés sur la base des directives du Conseil d'Etat.
+Le service médical est assuré par un ou plusieurs médecins de prison
+nommés par le Conseil d'Etat sur proposition du Département de la santé
+publique et rémunérés sur la base des directives du Conseil d'Etat.
 3
 Les moyens financiers concernant le personnel, les locaux et l'équipement
 nécessaires à l'organisation d'une médecine des prisons répondant aux normes
-généralement retenues sur le plan suisse sont fixés annuellement par voie budgétaire.
+généralement retenues sur le plan suisse sont fixés annuellement par voie
+budgétaire.
 4
 Sous réserve des dispositions du présent règlement, le département et celui
-de la santé publique édictent, conjointement, des directives concernant le service médical des prisons, sur préavis du pouvoir judiciaire, de la direction et
-du médecin cantonal. Elles font l'objet de révisions régulières en fonction des
-besoins mais au moins une fois lors de chaque période administrative. Ces
+de la santé publique édictent, conjointement, des directives concernant le
+service médical des prisons, sur préavis du pouvoir judiciaire, de la direction
+et du médecin cantonal. Elles font l'objet de révisions régulières en fonction
+des besoins mais au moins une fois lors de chaque période administrative. Ces
 directives porteront notamment sur:
 a) les tâches du service médical, en particulier la surveillance des conditions
 d'hygiène et la prévention des maladies transmissibles;
@@ -488,7 +527,9 @@ par les mesures de sécurité;
 c) l'organisation des visites médicales, les investigations médicales spéciales,
 le recours à des médecins spécialistes et l'hospitalisation des détenus;
 d) les soins dentaires;
-e) les médicaments;
+
+340.200
+- 10 e) les médicaments;
 f) l'alimentation.
 Art. 43
 Visite médicale
@@ -497,10 +538,9 @@ Tout prévenu qui le demande sera examiné par le médecin:
 a) dans la semaine qui suit son arrestation;
 b) sur requête expresse, dans les 24 heures qui suivent son arrestation.
 2
-Sous réserve des cas de transfert, tout condamné sera examiné par le médecin:
-
-340.200
-- 10 a) dans la semaine qui suit son entrée;
+Sous réserve des cas de transfert, tout condamné sera examiné par le
+médecin:
+a) dans la semaine qui suit son entrée;
 b) sur demande, dans les 24 heures qui suivent son entrée.
 3
 Une visite médicale sera aménagée chaque semaine par la direction. Une
@@ -508,7 +548,8 @@ instruction générale fixe les modalités d'inscription et de participation à 
 visite médicale.
 4
 En cas d'urgence, un médecin sera appelé immédiatement. Les membres du
-personnel et les détenus ont l'obligation de signaler sans délai tout cas exigeant un examen médical immédiat.
+personnel et les détenus ont l'obligation de signaler sans délai tout cas
+exigeant un examen médical immédiat.
 5
 Les alinéas 1, 2 et 3 du présent article ne s'appliquent pas à la semi-détention
 et à la semi-liberté.
@@ -518,19 +559,23 @@ Hospitalisation, médecin spécialiste
 Si une hospitalisation ou le recours à un spécialiste se révèle nécessaire, le
 médecin en avisera la direction qui prendra toutes mesures utiles.
 2
-La direction pourra d'office faire appel à un psychiatre ou à tout autre spécialiste pour l'aider dans son travail, notamment de rééducation et de réinsertion
-sociale du condamné; celui-ci recherchera la collaboration du médecin de
-prison.
+La direction pourra d'office faire appel à un psychiatre ou à tout autre
+spécialiste pour l'aider dans son travail, notamment de rééducation et de
+réinsertion sociale du condamné; celui-ci recherchera la collaboration du
+médecin de prison.
 Art. 45
 Frais médicaux et d'hospitalisation
 1
-La loi d'application du code pénal suisse (LACPS) règle le sort des frais médicaux et d'hospitalisation.
+La loi d'application du code pénal suisse (LACPS) règle le sort des frais
+médicaux et d'hospitalisation.
 2
-Le détenu est assuré contre les risques d'accidents et de maladies professionnelles par la direction.
+Le détenu est assuré contre les risques d'accidents et de maladies
+professionnelles par la direction.
 Art. 46
 Soins dentaires
 1
-Un service dentaire est organisé par la direction dans les limites des directives concordataires.
+Un service dentaire est organisé par la direction dans les limites des
+directives concordataires.
 2
 Les frais dentaires sont pris en charge conformément aux dispositions
 concordataires; les condamnés en semi-liberté et en semi-détention supportent
@@ -542,58 +587,99 @@ a) décider de l'usage des médicaments dont est porteur le détenu à son arriv
 (art. 25 al. 2);
 b) préaviser, à la demande de la direction, sur le logement en commun des
 détenus (art. 38);
-c) signaler, dans la mesure du possible, tout état de santé préexistant à la détention qui entraîne des frais particuliers (art. 45 et 25 al. 2 lettre b
+
+340.200
+- 11 c) signaler, dans la mesure du possible, tout état de santé préexistant à la
+détention qui entraîne des frais particuliers (art. 45 et 25 al. 2 lettre b
 LACPS);
-c) prescrire, si nécessaire, une alimentation diététique ou particulière (art. 49
+d) prescrire, si nécessaire, une alimentation diététique ou particulière (art. 49
 al. 2);
 e) préaviser sur la capacité de subir une peine d'arrêts de plus de trois jours et
 contrôler l'état de santé du détenu qui y est astreint (art. 57 al. 5);
 f) accorder les dispenses médicales aux détenus astreints au travail (art. 59 al.
 2).
-
-340.200
-- 11 Art. 48
+Art. 48
 Propreté personnelle
 1
 La propreté personnelle est exigée de chaque détenu; à cet effet:
 a) chacun devra disposer des articles de toilette nécessaires (savon, rasoir,
-brosse à dents); au besoin, l'établissement les mettra à disposition et, si nécessaire, gratuitement une première fois;
+brosse à dents); au besoin, l'établissement les mettra à disposition et, si
+nécessaire, gratuitement une première fois;
 b) chacun devra prendre au moins une douche chaude par semaine.
 2
 Chaque détenu peut prendre deux douches chaudes par semaine au moins,
-voire une douche quotidienne s'il est occupé à des travaux salissants ou pénibles.
+voire une douche quotidienne s'il est occupé à des travaux salissants ou
+pénibles.
 3
 L'entretien de la chevelure et de la barbe est réglé par instruction générale du
 directeur pour chaque établissement.
-Art. 49
+Art. 49 1
+
 Alimentation
+
 1
+
 Les détenus doivent recevoir le matin, à midi et le soir une nourriture saine et
 suffisante. Chaque détenu disposera d'eau potable.
 2
-Une alimentation diététique ou particulière est servie sur prescription médicale.
+Une alimentation diététique ou particulière est servie sur prescription
+médicale.
 3
 Pour le surplus, il sera tenu compte de l'état de santé des détenus et, dans la
-mesure du possible, de leurs convictions culturelles, philosophiques et religieuses dûment établies.
+mesure du possible, de leurs convictions culturelles, philosophiques et
+religieuses dûment établies.
 4
-Lorsqu'un détenu fait la grève de la faim, la direction prend contact avec le
-médecin et agit selon les principes dictés par la conscience universelle et la
-morale traditionnelle.
+Abrogé
 5
 Le gaspillage est interdit.
+Art. 49bis 1
+1
+
+Grève de la faim
+
+Une instruction de service, arrêtée par les départements dont relèvent la santé
+et la sécurité, définit, en cas de grève de la faim:
+a) les missions respectives de la direction de l'établissement et du service
+médical;
+b) les moyens à mettre en œuvre pour assurer une parfaite information
+réciproque du condamné, de la direction de l'établissement et du service
+médical.
+2
+A la demande de la direction, le médecin de l'établissement:
+a) informe le gréviste de la faim, de manière objective et répétée, des risques
+inhérents à un jeûne prolongé;
+b)
+signale à la direction de l'établissement le moment où le gréviste de la faim
+commence à courir le risque sérieux de lésions graves et irréversibles.
+
+340.200
+- 12 A la demande de la direction, le médecin de l'établissement est compétent
+pour procéder à une alimentation forcée pour autant que le condamné court le
+risque de lésions graves et irréversibles. La mesure doit respecter la dignité
+humaine, doit pouvoir être raisonnablement exigée des personnes concernées
+et ne doit pas entraîner de danger grave pour la vie et la santé du condamné.
+Elle doit concerner un condamné privé de sa pleine capacité de discernement,
+selon attestation d'un médecin n'appartenant pas à l'établissement, et ne doit
+pas être contraire aux directives anticipées du condamné, dussent-elles
+entraîner la mort de celui-ci.
+3
+
 Art. 50
 Alcool, drogue, médicaments, tabac
 1
-Sont interdits la fabrication, la consommation, l'apport, la détention, le commerce et le trafic de toute substance alcoolique et de drogues au sens de la loi
-fédérale sur les stupéfiants.
+Sont interdits la fabrication, la consommation, l'apport, la détention, le
+commerce et le trafic de toute substance alcoolique et de drogues au sens de la
+loi fédérale sur les stupéfiants.
 2
 Il en va de même des médicaments ni prescrits ni autorisés par le médecin.
 3
-L'usage du tabac est réglé par une instruction générale du directeur pour chaque établissement.
+L'usage du tabac est réglé par une instruction générale du directeur pour
+chaque établissement.
 Art. 51
 Acquisition de subsistance
 1
-Le détenu peut s'approvisionner au magasin de l'établissement selon les instructions de la direction.
+Le détenu peut s'approvisionner au magasin de l'établissement selon les
+instructions de la direction.
 2
 Les achats à l'extérieur ne peuvent être faits que par l'intermédiaire de la
 direction.
@@ -602,10 +688,9 @@ Chapitre 6: Ordre et discipline
 Art. 52
 Principe
 L'ordre et la discipline doivent être maintenus dans l'intérêt de la sécurité,
-d'une vie communautaire bien organisée et des objectifs poursuivis dans l'établissement.
-
-340.200
-- 12 Art. 53
+d'une vie communautaire bien organisée et des objectifs poursuivis dans
+l'établissement.
+Art. 53
 Devoirs généraux des détenus
 1
 Les détenus doivent observer les dispositions du présent règlement et toutes
@@ -614,16 +699,21 @@ les instructions générales ou particulières en rapport avec celui-ci.
 Ils sont soumis à la discipline de l'établissement et doivent se conformer aux
 ordres généraux ou particuliers émanant du directeur ou du personnel.
 3
-Ils doivent accepter la fouille de leur personne, de leurs effets ou de leur cellule, voire la fouille corporelle approfondie lorsque cette mesure paraît justifiée par les circonstances; l'article 22 s'applique par analogie. Les cellules sont
-contrôlées régulièrement; en règle générale, l'intéressé en est informé par la
-suite.
+Ils doivent accepter la fouille de leur personne, de leurs effets ou de leur
+cellule, voire la fouille corporelle approfondie lorsque cette mesure paraît
+justifiée par les circonstances; l'article 22 s'applique par analogie. Les cellules
+sont contrôlées régulièrement; en règle générale, l'intéressé en est informé par
+la suite.
 4
 La direction peut ordonner des examens d'urine et des alcool-tests.
 5
-S'ils causent des dégâts ou des dommages, ou provoquent des mesures entraînant des frais, intentionnellement ou par négligence grave, les détenus sont
-tenus de les payer. Le directeur peut prélever ces montants sur le pécule pour
-autant que son but éducatif ne soit pas compromis.
-Art. 54
+S'ils causent des dégâts ou des dommages, ou provoquent des mesures
+entraînant des frais, intentionnellement ou par négligence grave, les détenus
+sont tenus de les payer. Le directeur peut prélever ces montants sur le pécule
+pour autant que son but éducatif ne soit pas compromis.
+
+340.200
+- 13 Art. 54
 Infractions disciplinaires
 1
 Constituent une infraction disciplinaire:
@@ -633,13 +723,15 @@ c) l'acquisition, la détention et le trafic d'armes et d'objets dangereux;
 d) l'aliénation, la détérioration volontaire ou consécutive à une négligence
 grave d'outils, d'appareils, d'installations ou de tous biens appartenant à
 l'établissement, au personnel, à d'autres détenus ou à des tiers;
-e) le refus de travailler et toute autre manifestation de mauvaise volonté évidente dans le travail;
+e) le refus de travailler et toute autre manifestation de mauvaise volonté
+évidente dans le travail;
 f) la communication interdite avec d'autres détenus ou avec des personnes
 étrangères à l'établissement;
 g) les actes de violence contre un codétenu ou le personnel et tout autre acte
 tombant sous le coup de la loi pénale;
 h) l'inobservation d'un devoir général ou spécial, ou encore d'une interdiction
-qui résultent précisément du présent règlement ou d'une instruction générale;
+qui résultent précisément du présent règlement ou d'une instruction
+générale;
 i) l'inobservation d'un ordre du directeur ou du personnel consécutive à la
 menace expresse d'une sanction disciplinaire en cas d'insoumission.
 2
@@ -655,22 +747,28 @@ c) la privation d'appareils ou d'instruments personnels autres que la radio et l
 télévision;
 d) la privation de loisirs collectifs;
 e) la privation de lecture;
-f) la privation de la radio, de la télévision et de tout autre instrument de reproduction du son et de l'image;
-
-340.200
-- 13 g) la privation de la promenade ou de la pratique d'un sport individuel à l'endroit d'un détenu occupé à un travail régulier à l'extérieur de sa cellule;
+f) la privation de la radio, de la télévision et de tout autre instrument de
+reproduction du son et de l'image;
+g) la privation de la promenade ou de la pratique d'un sport individuel à
+l'endroit d'un détenu occupé à un travail régulier à l'extérieur de sa cellule;
 h) la privation de l'usage du téléphone;
-i) la privation de visite sous réserve des contacts avec le défenseur, les autorités, le médecin de prison et l'assistance religieuse;
+i) la privation de visite sous réserve des contacts avec le défenseur, les
+autorités, le médecin de prison et l'assistance religieuse;
 k) l'isolement cellulaire après le travail;
 l) les arrêts.
 2
-La durée d'une privation, de l'isolement cellulaire ou des arrêts, ne peut excéder 20 jours.
+La durée d'une privation, de l'isolement cellulaire ou des arrêts, ne peut
+excéder 20 jours.
 3
-Sous réserve de l'isolement cellulaire et des arrêts, deux privations ne peuvent être cumulées qu'en cas d'infraction grave et répétée.
+Sous réserve de l'isolement cellulaire et des arrêts, deux privations ne
+peuvent être cumulées qu'en cas d'infraction grave et répétée.
 4
-La sanction disciplinaire tient compte de la nature et de la gravité de l'infraction, de la culpabilité de son auteur ainsi que de ses antécédents disciplinaires
-et de sa situation personnelle.
-Art. 56
+La sanction disciplinaire tient compte de la nature et de la gravité de
+l'infraction, de la culpabilité de son auteur ainsi que de ses antécédents
+disciplinaires et de sa situation personnelle.
+
+340.200
+- 14 Art. 56
 Isolement cellulaire
 1
 En cas d'isolement cellulaire après le travail, le détenu est placé dans une
@@ -679,8 +777,9 @@ jours fériés.
 2
 Il est soumis:
 a) au régime ordinaire pendant le temps de travail;
-b) au régime des arrêts pendant les samedis, dimanches et jours fériés, le droit
-à une promenade quotidienne d'une heure à l'air libre lui étant, pour le surplus, reconnu.
+b) au régime des arrêts pendant les samedis, dimanches et jours fériés, le
+droit à une promenade quotidienne d'une heure à l'air libre lui étant, pour
+le surplus, reconnu.
 Art. 57
 Arrêts
 1
@@ -689,12 +788,14 @@ limité.
 2
 Au régime des arrêts, le détenu ne peut faire des achats; correspondre avec
 l'extérieur; utiliser la radio, la télévision et tout autre appareil de reproduction
-du son et de l'image; recevoir de visite sous réserve des contacts avec le défenseur, les autorités, le médecin de prison et l'assistance religieuse.
+du son et de l'image; recevoir de visite sous réserve des contacts avec le
+défenseur, les autorités, le médecin de prison et l'assistance religieuse.
 3
 Dès le quatrième jour, le détenu aux arrêts a droit, quotidiennement, à une
 promenade en plein air d'une heure au moins.
 4
-Le directeur peut autoriser des dérogations au régime des arrêts fixé aux alinéas 1 et 2 si les circonstances l'exigent.
+Le directeur peut autoriser des dérogations au régime des arrêts fixé aux
+alinéas 1 et 2 si les circonstances l'exigent.
 5
 La sanction des arrêts pour quatre jours et plus ne peut être prononcée que si
 le médecin est d'avis que l'intéressé semble capable de les supporter. En outre,
@@ -705,27 +806,31 @@ physique ou mentale.
 Art. 58
 Régime juridique des sanctions disciplinaires
 1
-Les sanctions disciplinaires sont décidées par le directeur et, en cas d'empêchement ou de récusation, par le directeur adjoint.
+Les sanctions disciplinaires sont décidées par le directeur et, en cas
+d'empêchement ou de récusation, par le directeur adjoint.
 2
 Avant toute sanction disciplinaire, le détenu doit être entendu oralement ou
 par écrit.
-
-340.200
-- 14 3
-
+3
 Si nécessaire, il sera procédé à des enquêtes ou à des confrontations; il en
 sera dressé procès-verbal à la demande du détenu.
 4
-La décision est notifiée par écrit à l'intéressé dans une des deux langues officielles et explicitée à son destinataire s'il n'en comprend pas le sens. Elle doit
-être motivée en fait et en droit, datée et signée, et mentionner la voie et le délai de recours.
+La décision est notifiée par écrit à l'intéressé dans une des deux langues
+officielles et explicitée à son destinataire s'il n'en comprend pas le sens. Elle
+doit être motivée en fait et en droit, datée et signée, et mentionner la voie et le
+délai de recours.
 5
 La décision est sujette à recours auprès du Conseil d'Etat dans les dix jours
 dès sa notification. Ce délai est respecté si le recours est remis en temps utile à
 l'administration de la prison sous pli fermé avec la mention "recours"; celle-ci
-note la date de la remise et transmet immédiatement le recours à la chancellerie d'Etat.
+note la date de la remise et transmet immédiatement le recours à la
+chancellerie d'Etat.
 6
-Le Conseil d'Etat statue définitivement en qualité de dernière instance cantonale, sous réserve des cas graves qui peuvent être déférés à la Cour de droit
-public du Tribunal cantonal. Est réputé cas grave:
+Le Conseil d'Etat statue définitivement en qualité de dernière instance
+cantonale, sous réserve des cas graves qui peuvent être déférés à la Cour de
+
+340.200
+- 15 droit public du Tribunal cantonal. Est réputé cas grave:
 a) celui entraînant le prononcé d'une des sanctions disciplinaires prévues à
 l'article 55 alinéa 1 lettres g-l;
 b) celui sanctionné par le cumul de deux privations.
@@ -739,10 +844,12 @@ Obligation de travailler
 Chaque détenu est astreint au travail qui lui est assigné.
 2
 Une dispense ne peut être accordée que pour des raisons exceptionnelles
-admises par la direction, ou pour des raisons de santé sur certificat du médecin.
+admises par la direction, ou pour des raisons de santé sur certificat du
+médecin.
 3
 Dans la mesure du possible, la direction attribue le travail selon les capacités
-et les désirs de chacun compte tenu des besoins et des possibilités de l'établissement. La sécurité peut aussi déterminer le choix de l'occupation.
+et les désirs de chacun compte tenu des besoins et des possibilités de
+l'établissement. La sécurité peut aussi déterminer le choix de l'occupation.
 4
 Chaque détenu doit travailler consciencieusement et avec discipline. Il ne lui
 est pas permis de s'éloigner d'un groupe de travail ni de quitter son lieu de
@@ -750,19 +857,21 @@ travail sans l'autorisation de son chef.
 Art. 60
 Méthodes de travail
 L'organisation et les méthodes de travail pénitentiaires doivent se rapprocher
-autant que possible de celles qui régissent un travail analogue hors de l'établissement, afin de préparer les détenus aux conditions normales du travail libre.
+autant que possible de celles qui régissent un travail analogue hors de
+l'établissement, afin de préparer les détenus aux conditions normales du travail
+libre.
 Art. 61
 Lieux de travail
 1
-La mise au travail des détenus doit être assurée par l'administration ellemême dans ses propres ateliers et exploitations ou, le cas échéant, avec le
+La mise au travail des détenus doit être assurée par l'administration
+elle-même dans ses propres ateliers et exploitations ou, le cas échéant, avec le
 concours d'entrepreneurs privés.
 2
-Lorsque des détenus sont mis à la disposition d'entrepreneurs privés, ils doivent toujours être placés sous le contrôle de l'administration pénitentiaire.
+Lorsque des détenus sont mis à la disposition d'entrepreneurs privés, ils
+doivent toujours être placés sous le contrôle de l'administration pénitentiaire.
 Celle-ci réclamera des employeurs un salaire normal pour ce travail, en tenant
 compte toutefois du rendement des détenus.
-
-340.200
-- 15 Art. 62
+Art. 62
 Sécurité et hygiène
 La sécurité et l'hygiène du travail doivent être assurées aux détenus dans des
 conditions semblables à celles prescrites par la législation topique.
@@ -777,11 +886,14 @@ final, ou des études en vue de se présenter à des examens.
 La direction s'entoure de tous les renseignements utiles. Elle peut notamment
 soumettre le condamné à des tests d'orientation professionnelle et exiger de sa
 part une participation financière aux frais de formation.
-3
-Les décisions et directives en la matière des autorités concordataires sont
+
+340.200
+- 16 Les décisions et directives en la matière des autorités concordataires sont
 réservées. Le directeur délivre les autorisations et donne les accords que ces
 normes concordataires placent dans la compétence de l'autorité du canton de
 jugement pour les détenus relevant de la juridiction valaisanne.
+3
+
 Art. 64
 Pécule
 1
@@ -789,8 +901,10 @@ Tout détenu reçoit une part sur le produit de son travail si sa conduite est
 bonne et son application au travail satisfaisante. La formation professionnelle
 reconnue et autorisée par le directeur peut être assimilée à du travail.
 2
-Le pécule, fixé par la direction sur la base des rapports du personnel, est divisé en deux parts:
-a) le pécule libre, du deux tiers de la rémunération, utilisable en cours de détention;
+Le pécule, fixé par la direction sur la base des rapports du personnel, est
+divisé en deux parts:
+a) le pécule libre, du deux tiers de la rémunération, utilisable en cours de
+détention;
 b) le pécule bloqué, du tiers de la rémunération, remis à la libération.
 3
 Pour le surplus, la quotité, l'affectation et la gestion du pécule sont fixées par
@@ -800,7 +914,8 @@ Chapitre 8: Droits du détenu
 Art. 65
 Droits publics subjectifs
 1
-Le détenu jouit des droits publics subjectifs que lui reconnaît le présent règlement:
+Le détenu jouit des droits publics subjectifs que lui reconnaît le présent
+règlement:
 a) par l'emploi des expressions "avoir droit", "pouvoir", "avoir la faculté";
 b) par l'énoncé de conditions d'adoption d'une décision;
 c) par l'établissement d'une procédure.
@@ -817,27 +932,30 @@ d) du droit à la restitution des objets mis en dépôt lors de son élargisseme
 e) du droit à un lit individuel et à une literie correctement entretenue (art. 40
 al. 1);
 f) du droit à des vêtements appropriés (art. 41);
-
-340.200
-- 16 g) du droit à une alimentation saine et suffisante, ainsi qu'à de l'eau potable
+g) du droit à une alimentation saine et suffisante, ainsi qu'à de l'eau potable
 (art. 49 al. 1).
 3
-Le détenu jouit, pour le surplus, des droits publics subjectifs prévus au présent chapitre.
+Le détenu jouit, pour le surplus, des droits publics subjectifs prévus au
+présent chapitre.
 Art. 66
 Promenades, exercices physiques
 1
-Dès le premier jour de sa détention, le détenu qui n'est pas occupé à un travail à l'extérieur doit pouvoir faire quotidiennement une promenade ou des
+Dès le premier jour de sa détention, le détenu qui n'est pas occupé à un
+travail à l'extérieur doit pouvoir faire quotidiennement une promenade ou des
 exercices physiques en plein air pendant une heure.
 2
 Si les circonstances l'exigent impérativement, cette durée peut être réduite de
 moitié pendant les 30 premiers jours de la détention au plus.
-3
-Le directeur peut réduire à 30 minutes et pour un temps approprié le droit à
+
+340.200
+- 17 Le directeur peut réduire à 30 minutes et pour un temps approprié le droit à
 la promenade et à des exercices physiques en plein air d'un détenu présentant
 un risque accru d'évasion ou particulièrement violent.
 4
 Le détenu aux arrêts est privé de ce droit pendant les trois premiers jours de
 la sanction (art. 57 al. 3).
+3
+
 Art. 67
 Loisirs a) en général
 1
@@ -859,20 +977,22 @@ b) loisirs collectifs
 Est facultative:
 a) la participation aux manifestations récréatives que peuvent organiser la
 direction ou les détenus avec l'accord de la direction;
-b) la pratique des sports de groupe selon les modalités fixées par une instruction générale du directeur pour chaque établissement;
-c) la fréquentation d'un enseignement collectif que peuvent organiser la direction ou les détenus avec l'accord de la direction.
+b) la pratique des sports de groupe selon les modalités fixées par une
+instruction générale du directeur pour chaque établissement;
+c) la fréquentation d'un enseignement collectif que peuvent organiser la
+direction ou les détenus avec l'accord de la direction.
 Art. 69
 c) lecture
 1
-Le détenu peut lire les journaux mis à disposition par l'établissement ou d'autres détenus; il peut s'abonner à des journaux ou revues sur autorisation de la
-direction prise en application des dispositions de la Convention européenne
+Le détenu peut lire les journaux mis à disposition par l'établissement ou
+d'autres détenus; il peut s'abonner à des journaux ou revues sur autorisation de
+la direction prise en application des dispositions de la Convention européenne
 des droits de l'homme (CEDH) sur la liberté d'expression.
 2
 Il peut recevoir de la lecture et emprunter des ouvrages à la bibliothèque de
-l'établissement qui en est pourvue; à défaut, la direction fera bénéficier le détenu des services d'une bibliothèque publique.
-
-340.200
-- 17 Art. 70
+l'établissement qui en est pourvue; à défaut, la direction fera bénéficier le
+détenu des services d'une bibliothèque publique.
+Art. 70
 d) radio, télévision
 1
 Chaque détenu peut faire usage d'un poste de radio, d'un téléviseur et de tout
@@ -883,7 +1003,9 @@ Le directeur arrête, dans une instruction générale pour chaque établissement
 les principes concernant la location d'un poste de radio ou de télévision et le
 visionnement des émissions de télévision dans les locaux communs qui en
 sont pourvus.
-Art. 71
+
+340.200
+- 18 Art. 71
 Contacts avec l'extérieur a) correspondance
 1
 En principe, la correspondance des détenus n'est pas limitée; des restrictions
@@ -892,15 +1014,18 @@ bon fonctionnement de l'établissement l'exigent.
 2
 La correspondance est soumise à la censure de la direction. Celle-ci pourra
 renoncer à ce contrôle dans la mesure où elle peut prévoir que sa confiance ne
-sera pas trompée; tel est le cas, notamment, du courrier d'une autorité judiciaire ou du ministère public, ou encore du courrier d'un avocat muni de son
-sceau et de sa signature.
+sera pas trompée; tel est le cas, notamment, du courrier d'une autorité
+judiciaire ou du ministère public, ou encore du courrier d'un avocat muni de
+son sceau et de sa signature.
 3
-La direction peut autoriser un détenu à correspondre librement avec un ecclésiastique, un médecin, un notaire, un tuteur et toute autre personne de
+La direction peut autoriser un détenu à correspondre librement avec un
+ecclésiastique, un médecin, un notaire, un tuteur et toute autre personne de
 confiance ayant des tâches semblables.
 4
 Elle peut exiger l'avance des frais de traduction d'une correspondance qui
 n'est pas rédigée dans une langue officielle de la part d'un détenu solvable
-adressant ou recevant un courrier abondant qui n'est pas échangé avec un proche ou pour la sauvegarde d'un droit fondamental.
+adressant ou recevant un courrier abondant qui n'est pas échangé avec un
+proche ou pour la sauvegarde d'un droit fondamental.
 Art. 72
 b) téléphone
 1
@@ -912,12 +1037,14 @@ Seules les communications urgentes de l'extérieur sont transmises au détenu.
 Les entretiens téléphoniques peuvent être surveillés.
 4
 L'usage d'une cabine téléphonique pouvant être installée dans les locaux
-communs d'un établissement est réglé par une instruction générale du directeur.
+communs d'un établissement est réglé par une instruction générale du
+directeur.
 Art. 73
 c) colis
 1
-Le détenu peut recevoir six colis par année au moins; des envois supplémentaires peuvent lui être transmis par la direction si leur contrôle ne perturbe pas
-le bon fonctionnement de l'établissement.
+Le détenu peut recevoir six colis par année au moins; des envois
+supplémentaires peuvent lui être transmis par la direction si leur contrôle ne
+perturbe pas le bon fonctionnement de l'établissement.
 2
 Il est interdit de faire parvenir aux détenus des médicaments, de l'alcool et
 des stupéfiants.
@@ -927,9 +1054,7 @@ Les colis sont contrôlés et remis ouverts aux détenus.
 Les colis qui ne satisfont pas à ces prescriptions ne sont pas distribués; ils
 sont retournés à l'expéditeur sauf s'il en résulte des frais excessifs, auquel cas
 ils sont détruits. Le détenu en sera informé.
-
-340.200
-- 18 Art. 74
+Art. 74
 d) visites - a) principes
 1
 Le détenu a droit à une visite par semaine de 30 minutes au moins.
@@ -943,21 +1068,29 @@ tiendra compte de la disponibilité des visiteurs.
 4
 Le nombre maximal de personnes admises par visite est de deux; pour les
 proches (art. 110 CP), il est de trois.
+
+340.200
 5
-Ne constitue pas une visite l'entretien de l'avocat avec son client.
+
+- 19 Ne constitue pas une visite l'entretien de l'avocat avec son client.
+
 Art. 75
 b) formalités
 1
-Les visites ont lieu dans les locaux désignés par la direction et sous la surveillance d'un employé, sauf exception décidée par la direction.
+Les visites ont lieu dans les locaux désignés par la direction et sous la
+surveillance d'un employé, sauf exception décidée par la direction.
 2
 Les visiteurs doivent justifier de leur identité.
 3
 La direction peut ordonner toute mesure de sécurité, notamment la fouille
-personnelle du visiteur, lorsqu'une telle mesure paraît nécessaire et proportionnée.
+personnelle du visiteur, lorsqu'une telle mesure paraît nécessaire et
+proportionnée.
 4
-Le visiteur remet au gardien tout objet qu'il destine au détenu. Il lui est strictement interdit de remettre directement quoi que ce soit au détenu.
+Le visiteur remet au gardien tout objet qu'il destine au détenu. Il lui est
+strictement interdit de remettre directement quoi que ce soit au détenu.
 5
-Toute personne qui pénètre sans autorisation sur le territoire d'un établissement ou qui ne respecte pas les conditions de visite sera refoulée.
+Toute personne qui pénètre sans autorisation sur le territoire d'un
+établissement ou qui ne respecte pas les conditions de visite sera refoulée.
 Art. 76
 c) congés
 1
@@ -975,17 +1108,19 @@ concours d'un aumônier catholique et protestant nommé par le Conseil d'Etat;
 au besoin, la direction fera appel à des aumôniers d'autres confessions, l'alinéa
 2, deuxième partie étant réservé.
 2
-Les services religieux sont organisés par les aumôniers respectifs. Si les circonstances l'exigent, en particulier l'organisation de l'établissement et la disponibilité des locaux, les fidèles de confessions apparentées peuvent être renvoyés à des célébrations interconfessionnelles.
+Les services religieux sont organisés par les aumôniers respectifs. Si les
+circonstances l'exigent, en particulier l'organisation de l'établissement et la
+disponibilité des locaux, les fidèles de confessions apparentées peuvent être
+renvoyés à des célébrations interconfessionnelles.
 3
 Les modalités pratiques de l'assistance religieuse et des services religieux
-sont arrêtées dans une instruction générale du directeur pour chaque établissement.
+sont arrêtées dans une instruction générale du directeur pour chaque
+établissement.
 4
 Les visites d'un ecclésiastique à son paroissien doivent être annoncées à la
 direction qui en fixe la durée et la fréquence. Les entretiens se déroulent sans
 surveillance.
-
-340.200
-- 19 Art. 78
+Art. 78
 Assistance sociale
 1
 Le détenu peut s'adresser à l'office social pour ses problèmes personnels et
@@ -996,18 +1131,25 @@ sous la responsabilité de la direction qui sollicitera, au besoin, tous les
 concours nécessaires, notamment auprès de l'administration cantonale ou
 communale et des institutions spécialisées.
 
+340.200
+- 20 -
+
 Chapitre 9: Procédure, réclamation, recours, plainte et
 dénonciation
 Art. 79
 Décision
 1
 Est considérée comme une décision, toute mesure prise par la direction, dans
-un cas particulier, en application du présent règlement et des normes auxquelles il renvoie et dont l'objet est:
+un cas particulier, en application du présent règlement et des normes
+auxquelles il renvoie et dont l'objet est:
 a) de créer, de modifier ou d'annuler des droits ou des obligations;
-b) de constater l'existence, l'inexistence ou l'étendue de droits ou d'obligations;
-c) de rejeter ou de déclarer irrecevables des demandes tendant à créer, modifier, annuler ou constater des droits ou des obligations.
+b) de constater l'existence, l'inexistence ou l'étendue de droits ou
+d'obligations;
+c) de rejeter ou de déclarer irrecevables des demandes tendant à créer,
+modifier, annuler ou constater des droits ou des obligations.
 2
-Lorsque la direction, sans droit, refuse de statuer ou tarde à le faire, son silence est assimilé à une décision.
+Lorsque la direction, sans droit, refuse de statuer ou tarde à le faire, son
+silence est assimilé à une décision.
 3
 La direction décide conformément à la LPJA.
 Art. 80
@@ -1030,42 +1172,51 @@ Le Conseil d'Etat statue en qualité de dernière instance cantonale sauf si:
 a) la décision ou la mesure attaquée se fonde sur le droit public fédéral;
 b) la contestation porte sur des droits ou des obligations de caractère civil.
 3
-Le détenu ne peut être assisté ou représenté par un autre détenu. Pour le surplus, la LPJA s'applique.
+Le détenu ne peut être assisté ou représenté par un autre détenu. Pour le
+surplus, la LPJA s'applique.
 Art. 82
 Plainte, dénonciation
 1
-Le détenu peut, en lui adressant une plainte ou une dénonciation, attirer l'attention du département sur une situation de fait ou de droit envers laquelle il
-considère qu'une intervention de sa part serait justifiée; ce moyen est ouvert
+Le détenu peut, en lui adressant une plainte ou une dénonciation, attirer
+l'attention du département sur une situation de fait ou de droit envers laquelle
+il considère qu'une intervention de sa part serait justifiée; ce moyen est ouvert
 chaque fois que la voie du recours est irrecevable.
-
-340.200
-- 20 2
-
+2
 Le plaignant ou dénonciateur n'a pas la qualité de partie à la procédure et n'a,
-en principe, pas un droit à ce que son intervention soit examinée ou fasse l'objet d'une décision sur le fond.
+en principe, pas un droit à ce que son intervention soit examinée ou fasse
+l'objet d'une décision sur le fond.
 
-Chapitre 10: Exécution facilitée des peines de courte durée
+Chapitre 10:
+
+Exécution facilitée des peines de courte durée
+
 Art. 83
 Principes
 1
 Les peines privatives de liberté jusqu'à deux semaines peuvent être exécutées
 par journées séparées.
-2
-Les peines privatives de liberté peuvent être subies selon le régime de la
+
+340.200
+- 21 Les peines privatives de liberté peuvent être subies selon le régime de la
 semi-détention si leur durée n'excède pas celle fixée par le droit fédéral pour
-ce type d'exécution. La semi-détention implique un travail obligatoire au dehors de l'établissement, accompli soit de manière indépendante soit auprès
+ce type d'exécution. La semi-détention implique un travail obligatoire au
+dehors de l'établissement, accompli soit de manière indépendante soit auprès
 d'un employeur ou d'une école, et une incarcération pendant la nuit et le temps
 libre.
 3
-Les régimes d'exécution par journées séparées et en semi-détention ne peuvent être cumulés.
+Les régimes d'exécution par journées séparées et en semi-détention ne
+peuvent être cumulés.
 4
-L'existence d'antécédents judiciaires ne fait pas obstacle à l'exécution facilitée d'une peine.
+L'existence d'antécédents judiciaires ne fait pas obstacle à l'exécution
+facilitée d'une peine.
 5
 En tout temps, le condamné peut renoncer à l'exécution facilitée; dans ce cas,
 le solde de la peine est subi immédiatement sous le régime ordinaire.
 6
 Celui qui exécute une peine selon le régime facilité est tenu de payer les frais
 de logement et de pension selon le tarif arrêté par le Conseil d'Etat.
+2
+
 Art. 84
 Procédure
 1
@@ -1073,15 +1224,18 @@ L'exécution facilitée d'une peine doit faire l'objet d'une demande écrite et
 motivée, qui doit être présentée à la direction des établissements de détention
 au moins 14 jours avant la date d'entrée en prison fixée dans la sommation. A
 son entrée en prison, le condamné doit présenter à la direction une attestation
-de son employeur et s'acquitter des frais de détention fixés dans la convocation.
+de son employeur et s'acquitter des frais de détention fixés dans la
+convocation.
 2
 L'exécution facilitée ne peut être accordée, par décision, qu'aux conditions
 cumulatives suivantes:
 a) les établissements de détention doivent disposer de la place et du personnel
 nécessaires;
-b) le requérant doit invoquer des motifs sérieux, d'ordre familial ou professionnel;
+b) le requérant doit invoquer des motifs sérieux, d'ordre familial ou
+professionnel;
 c) le requérant ne doit pas avoir échoué, dans un délai de cinq ans à compter
-de sa demande, l'exécution d'une peine antérieure subie sous le régime facilité.
+de sa demande, l'exécution d'une peine antérieure subie sous le régime
+facilité.
 3
 La direction est compétente pour déterminer l'établissement où sera subie la
 peine; il sera tenu compte, dans la mesure du possible, du lieu de travail de
@@ -1094,15 +1248,15 @@ Exécution par journées séparées
 1
 La journée séparée de détention porte sur 24 heures d'affilée; elle débute le
 matin à dix heures.
-
-340.200
-- 21 2
-
-Le nombre de journées séparées doit être égal à la durée de la peine prononcée.
+2
+Le nombre de journées séparées doit être égal à la durée de la peine
+prononcée.
 3
 L'exécution par journées séparées implique que le condamné subisse, au
 minimum, une journée de détention par semaine.
-Art. 86
+
+340.200
+- 22 Art. 86
 Semi-détention
 1
 Chaque nuit passée en prison compte comme journée de détention; le nombre
@@ -1112,15 +1266,17 @@ En principe, le condamné peut quitter la prison le matin à six heures et doit
 rentrer le soir à 20 h 30 au plus tard.
 3
 L'exécution selon le régime de la semi-détention implique que le condamné
-subisse, chaque semaine, 95 heures de détention, au minimum; exceptionnellement, la direction pourra déroger, par décision motivée, à cette règle pour
-tenir équitablement compte des distances séparant le lieu du travail du
-condamné de son lieu de détention, ou encore des particularités de telle ou
+subisse, chaque semaine, 95 heures de détention, au minimum;
+exceptionnellement, la direction pourra déroger, par décision motivée, à cette
+règle pour tenir équitablement compte des distances séparant le lieu du travail
+du condamné de son lieu de détention, ou encore des particularités de telle ou
 telle profession.
 4
 Les indépendants, les voyageurs de commerce et les autres condamnés
 n'ayant pas un horaire précis imposé par l'employeur doivent présenter chaque
 semaine à la direction un programme d'activité détaillé dont l'inobservation
-sans juste motif entraîne l'exécution du solde de la peine sous régime ordinaire, l'article 87 alinéa 4 étant réservé.
+sans juste motif entraîne l'exécution du solde de la peine sous régime
+ordinaire, l'article 87 alinéa 4 étant réservé.
 Art. 87
 Dispositions communes
 1
@@ -1135,10 +1291,14 @@ que sur la base d'un certificat médical; le temps de la maladie ou de l'invalid
 consécutive à un accident n'est pas compté dans le calcul de l'exécution de la
 peine.
 4
-La direction peut ordonner, par décision motivée d'effet immédiat, l'exécution du solde de la peine sous régime ordinaire, si le condamné se conduit mal
-ou s'il n'observe pas strictement la consigne qu'il a reçue.
+La direction peut ordonner, par décision motivée d'effet immédiat,
+l'exécution du solde de la peine sous régime ordinaire, si le condamné se
+conduit mal ou s'il n'observe pas strictement la consigne qu'il a reçue.
 
-Chapitre 11: Détention préventive
+Chapitre 11:
+
+Détention préventive
+
 Art. 88
 Principe
 Les dispositions du présent règlement s'appliquent au prévenu sous réserve
@@ -1151,11 +1311,12 @@ Santé
 1
 Le juge d'instruction doit être averti de tout cas d'hospitalisation.
 2
-Les frais de médecin, de dentiste, de pharmacie, d'hôpital et autres frais analogues concernant un prévenu constituent des frais de détention préventive; ils
-sont transmis au juge d'instruction (art. 207 CPP).
+Les frais de médecin, de dentiste, de pharmacie, d'hôpital et autres frais
+analogues concernant un prévenu constituent des frais de détention
+préventive; ils sont transmis au juge d'instruction (art. 207 CPP).
 
 340.200
-- 22 Art. 91
+- 23 Art. 91
 Repas
 1
 Le prévenu a la faculté de recevoir ses repas de l'extérieur pour autant que
@@ -1167,7 +1328,8 @@ Lorsque le prévenu n'use pas de ce droit et qu'il ne travaille pas, les frais d
 pension sont transmis au juge pour suivre le sort de la cause au fond.
 Art. 92
 Infraction disciplinaire
-Toute communication ou tentative de communication frauduleuse avec l'ext érieur constitue une infraction disciplinaire.
+Toute communication ou tentative de communication frauduleuse avec
+l'extérieur constitue une infraction disciplinaire.
 Art. 93
 Travail
 1
@@ -1183,10 +1345,12 @@ sur sa demande.
 Art. 94
 Communication avec des tiers
 1
-Toute communication entre le prévenu et le monde extérieur doit être autorisée par le juge et contrôlée par la direction, sous réserve de l'alinéa 3.
+Toute communication entre le prévenu et le monde extérieur doit être
+autorisée par le juge et contrôlée par la direction, sous réserve de l'alinéa 3.
 2
 Sauf interdiction du juge, le prévenu peut assister au culte, recevoir la visite
-des aumôniers ainsi que de l'assistance sociale, et participer aux loisirs collectifs.
+des aumôniers ainsi que de l'assistance sociale, et participer aux loisirs
+collectifs.
 3
 Les relations entre l'avocat et son client sont soumises aux dispositions du
 droit fédéral.
@@ -1199,28 +1363,49 @@ l'employé de service.
 Les médecins, cas d'urgence exceptés, les aumôniers et l'assistance sociale ne
 peuvent lui rendre visite qu'avec l'autorisation du juge.
 3
-Le prévenu mis au secret peut obtenir des livres fournis par les établissements, contrôlés, remis et repris par un employé.
+Le prévenu mis au secret peut obtenir des livres fournis par les
+établissements, contrôlés, remis et repris par un employé.
 Art. 96
 Frais de détention préventive
 Le Conseil d'Etat fixe, dans un arrêté, le tarif des frais de détention préventive
 mis, en principe, à la charge du condamné conformément aux dispositions du
 code de procédure pénale.
 
-Chapitre 12: Dispositions finales
+340.200
+- 24 -
+
+Chapitre 12:
+
+Dispositions finales
+
 Art. 97
 Abrogation
-Toutes les dispositions contraires au présent règlement sont abrogées, en par-
-
-340.200
-- 23 ticulier le règlement sur les établissements de détention du canton du Valais,
-du 13 juillet 1983.
+Toutes les dispositions contraires au présent règlement sont abrogées, en
+particulier le règlement sur les établissements de détention du canton du
+Valais, du 13 juillet 1983.
 Art. 98
 Droit transitoire
-L'exécution des peines et mesures ainsi que le régime de la détention préventive sont soumis au présent règlement dès son entrée en vigueur à moins que
-l'ancien droit ne soit plus favorable au condamné, à l'interné ou au prévenu.
+L'exécution des peines et mesures ainsi que le régime de la détention
+préventive sont soumis au présent règlement dès son entrée en vigueur à
+moins que l'ancien droit ne soit plus favorable au condamné, à l'interné ou au
+prévenu.
 Art. 99
 Entrée en vigueur
 Le présent règlement entre en vigueur dès sa publication au Bulletin officiel.
 Ainsi adopté en Conseil d'Etat, à Sion, le 10 décembre 1993.
 Le président du Conseil d'Etat: Raymond Deferr
 Le chancelier d'Etat: Henri v. Roten
+Intitulé et modifications
+1
+
+Powered by TCPDF (www.tcpdf.org)
+
+Modification du 7.09.2011
+
+Publication
+RO 1994, 119
+BO No 44/2011
+
+Entrée en
+vigueur
+4.11.2011
