@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Ordonnance générale du 7 décembre 1998 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20111001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20111001-fr-pdf-a.pdf"
+version: "2011-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20111108/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20111108-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 7 décembre 1998 (Etat le 1er octobre 2011)
+du 7 décembre 1998 (Etat le 8 novembre 2011)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2, 24, al. 1, 177 et 185, al. 3, de la loi du 29 avril 1998
@@ -6076,8 +6076,8 @@ du 16 mai 2007 (RO 2007 2327), le ch. I de l’O du DFE du 17 oct. 2007 (RO 2007
 le ch. III 2 de l’O du 27 juin 2007 (RO 2007 3417), le ch. III al. 1 de l’O du 14 nov. 2007
 (RO 2007 6225), le ch. IV al. 1 de l’O du 25 juin 2008 (RO 2008 3559), le ch. II al. 1 de
 l’O du 18 nov. 2009 (RO 2009 5871), le ch. I de l’O du 18 août 2010 (RO 2010 3565) et
-le ch. I de l’O de l'OFAG du 26 avril 2011, en vigueur depuis le 9 mai 2011
-(RO 2011 1671).
+le ch. I de l’O de l’OFAG du 25 oct. 2011, en vigueur depuis le 8 nov. 2011
+(RO 2011 4773).
 
 916.01
 
@@ -6966,14 +6966,15 @@ Contingent tarifaire
 
 14
 
-Pommes de terre, y compris pommes de
-terre de semence et produits à base de
-pommes de terre, dont:
+Pommes de terre, y compris pommes
+de terre de semence et produits à base
+de pommes de terre, dont:
 Pommes de terre, plants inclus
 
 14.1
 14.1.1
 14.1.2
+14.1.3
 14.2
 
 0701.1010
@@ -6982,6 +6983,8 @@ Augmentation temporaire du contingent 0701.9010
 tarifaire pour 201180
 Augmentation temporaire du contingent 0701.9010
 tarifaire pour 201181
+Augmentation temporaire du contingent 0701.1010
+tarifaire pour 201182
 Produits à base de pommes de terre
 0710.1010
 9021
@@ -7005,6 +7008,7 @@ Produits à base de pommes de terre
 18 250
 5 000
 5 400
+500
 4 000
 
 [1] Les indications qui s’écartent du tarif général sont imprimées en caractères italiques
@@ -7012,9 +7016,11 @@ gras
 
 80
 81
+82
 
 Valable à partir du 7 février 2011
 Valable à partir du 9 mai 2011
+Valable à partir du 8 novembre 2011
 
 59
 
@@ -7711,7 +7717,7 @@ Caséine
 
 Importations agricoles
 
-Annexe 4a82
+Annexe 4a83
 (art. 22a, et 22b à 22g)
 
 Dispositions spécifiques aux organisations de marché:
@@ -7766,7 +7772,7 @@ Numéro du tarif
 0508.
 0511.
 
-82
+83
 
 9011
 0091
@@ -7782,7 +7788,8 @@ morts des chapitres 1 ou 3, impropres à l’alimentation humaine:
 aquatiques; animaux morts du chapitre 3:
 
 Introduite par le ch. III al. 3 de l’O du 14 nov. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 6225). Mise à jour selon le ch. II al. 1 de l’O du 18 nov. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5871).
+(RO 2007 6225). Mise à jour selon le ch. II al. 1 de l’O du 18 nov. 2009, en vigueur
+depuis le 1er janv. 2010 (RO 2009 5871).
 
 67
 
@@ -9677,7 +9684,7 @@ Acides gras monocarboxyliques industriels; huiles acides de raffinage:
 
 Importations agricoles
 
-Annexe 4b83
+Annexe 4b84
 (art. 22e)
 
 Libération du contingent tarifaire de céréales panifiables
@@ -9695,7 +9702,7 @@ Période réservée à l'importation au taux du contingent
 5 juillet – 31 décembre
 4 octobre – 31 décembre
 
-83
+84
 
 Introduite par le ch. III al. 3 de l’O du 14 nov. 2007 (RO 2007 6225). Nouvelle teneur
 selon le ch. I al. 2 de l’O de l'OFAG du 22 fév. 2010, en vigueur depuis le 1er mars 2010
@@ -9707,7 +9714,7 @@ selon le ch. I al. 2 de l’O de l'OFAG du 22 fév. 2010, en vigueur depuis le 1
 
 Agriculture
 
-Annexe 584
+Annexe 585
 (art. 26)
 
 Exceptions au régime du permis général d’importation pour les
@@ -9746,7 +9753,7 @@ Raisins de cuve
 Jus de raisin, même additionnés d’eau ou d’acide carbonique
 Vins naturels, rouges et blancs
 
-84
+85
 
 88
 
@@ -9779,7 +9786,7 @@ illimitée
 
 Importations agricoles
 
-Annexe 685
+Annexe 686
 (art. 26)
 
 Importations dans le trafic des voyageurs non imputées
@@ -9812,7 +9819,7 @@ poiré
 Vin naturel rouge et blanc, importé par des personnes âgées d’au moins
 17 ans
 
-85
+86
 
 Quantité maximale
 
@@ -9853,7 +9860,7 @@ Nouvelle teneur selon le ch. II al. 2 de l’O du 16 mai 2007 (RO 2007 2327).
 
 Agriculture
 
-Annexe 786
+Annexe 787
 (art. 29)
 
 Tarif des émoluments pour le trafic des marchandises
@@ -9871,7 +9878,7 @@ g.
 
 h.
 
-86
+87
 
 90
 
@@ -9908,7 +9915,7 @@ le 1er janv. 2008 (RO 2007 6225).
 Importations agricoles
 
 916.01
-Annexe 887
+Annexe 888
 (art. 1, al. 1)
 
 Autres produits agricoles soumis au régime
@@ -9931,7 +9938,7 @@ Numéro du tarif
 1517. 1092
 1517. 1097
 
-87
+88
 
 Désignation de la marchandise
 

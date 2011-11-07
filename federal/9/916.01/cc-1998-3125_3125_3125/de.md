@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125"
 title: "Allgemeine Verordnung vom 7. Dezember 1998 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20111001-de-pdf-a.pdf"
+version: "2011-11-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3125_3125_3125/20111108/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3125_3125_3125-20111108-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Allgemeine Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 7. Dezember 1998 (Stand am 1. Oktober 2011)
+vom 7. Dezember 1998 (Stand am 8. November 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absatz 2, 24 Absatz 1, 177 und 185
@@ -616,14 +616,20 @@ eine Regelung zur Verteilung verzichtet.
 Gersten-, Hafer- und Maismüller können Grobgetreide zur
 menschlichen Ernährung der Tarifnummern 1003.0061, 1004.0031 und 1005.9021
 zum Kontingentszollansatz einführen, wenn sie:
+a.
 
 35
 
 10
 
-a.
-
 die Ware zu Mahlzwecken auf eigene Rechnung und Gefahr einführen;
+
+Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit. 1. Juli 2009
+(AS 2008 3559).
+
+Agrareinfuhrverordnung
+
+916.01
 
 b.
 
@@ -636,13 +642,6 @@ die eingeführte Ware im eigenen Betrieb verarbeiten;
 d.
 
 Gewähr dafür bieten, dass bei üblicher Ausbeute Produkte hergestellt werden, die sich zur menschlichen Ernährung eignen;
-
-Fassung gemäss Ziff. I der V vom 25. Juni 2008, in Kraft seit. 1. Juli 2009
-(AS 2008 3559).
-
-Agrareinfuhrverordnung
-
-916.01
 
 e.
 
@@ -695,17 +694,12 @@ verfügt.
 
 felt und zeitlich beschränkt freigegeben. Das Bundesamt kann in Anhang 4b die
 Zollkontingentsteilmengen sowie die Perioden ändern. Es kann zudem den Beginn
-der Perioden ändern, damit dieser nicht auf einen staatlich anerkannten Feiertag,
-einen Samstag oder einen Sonntag fällt.38
 
 36
 37
-38
 
 SR 531
 SR 531
-Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5871).
 
 11
 
@@ -713,6 +707,8 @@ Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
 
 Landwirtschaft
 
+der Perioden ändern, damit dieser nicht auf einen staatlich anerkannten Feiertag,
+einen Samstag oder einen Sonntag fällt.38
 4 Das EVD kann das Zollkontingent Brotgetreide bei ungenügender Versorgung des
 
 inländischen Marktes nach Anhörung der interessierten Kreise vorübergehend erhöhen.39
@@ -744,6 +740,19 @@ Nachträgliche Bezahlung der Zollschuld
 Entsteht bei der Verarbeitung ein Minderwert, so wird die nachträgliche Bezahlung
 der Zollschuld entsprechend dem Minderwert des Futtermittels reduziert.
 
+38
+39
+
+12
+
+Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5871).
+Gilt bis 30. Juni 2008 (AS 2007 6225).
+
+Agrareinfuhrverordnung
+
+916.01
+
 3. Abschnitt:40
 Einfuhr von Milch und Milchprodukten, Speiseölen und Speisefetten
 sowie von Kaseinen und Kaseinaten
@@ -754,21 +763,9 @@ Geltungsbereich
 Die Bestimmungen dieses Abschnittes gelten für:
 a.
 
-39
-40
-
-12
-
 Milch und Milchprodukte der in Anhang 4 Ziffer 4 erwähnten Tarifnummern;
-Gilt bis 30. Juni 2008 (AS 2007 6225).
-Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 3559).
-
-Agrareinfuhrverordnung
 
 b.
-
-916.01
 
 die in den Kapiteln 11, 12 und 15 des Generaltarifes aufgeführten Speiseöle,
 Speisefette und die zu ihrer Herstellung dienenden Rohstoffe und Halbfabrikate;
@@ -798,6 +795,23 @@ menschlichen Ernährung verwendet werden.
 
 men des Teilzollkontingents Nr. 7.4 darf nur in Grossgebinden von mindestens
 25 kg eingeführt werden.
+
+40
+41
+42
+
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 3559).
+Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5871).
+SR 0.631.256.934.953
+
+13
+
+916.01
+
+Landwirtschaft
+
 5 Zollkontingentsanteile am Teilzollkontingent 7.5 werden entsprechend der Reihen-
 
 folge der Annahme der Zollanmeldung zugeteilt.
@@ -811,21 +825,6 @@ Erhöhung von Teilzollkontingenten
 Das Bundesamt kann die Teilzollkontingente Nr. 7.2 und Nr. 7.4 bei ungenügender
 Versorgung des inländischen Marktes nach Anhörung der interessierten Kreise
 vorübergehend erhöhen.
-
-41
-42
-43
-
-Fassung gemäss Ziff. I der V vom 18. Nov. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5871).
-SR 0.631.256.934.953
-Gilt bis zum 30. Juni 2013.
-
-13
-
-916.01
-
-Landwirtschaft
 
 4. Abschnitt:44 Einfuhr von Kartoffeln
 Art. 22l
@@ -878,7 +877,21 @@ Warenkategorien; es kann die Einfuhr zeitlich staffeln.
 2 Das Bundesamt bestimmt die Dauer, in der die zugeteilten Kartoffeln und Kartof-
 
 felprodukte eingeführt werden können.
+
+43
+44
+
+14
+
+Gilt bis zum 30. Juni 2013.
+Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2010
+(AS 2008 3559).
+
+Agrareinfuhrverordnung
+
 Art. 22n45
+
+916.01
 
 Erhöhung von Teilzollkontingenten
 
@@ -894,20 +907,6 @@ und Veredelungskartoffeln
 
 lungskartoffeln) werden entsprechend der Inlandleistung der einzelnen Organisation
 beziehungsweise des einzelnen Betriebes im Verhältnis zu den gesamten rechtmässig geltend gemachten Inlandleistungen in Prozenten zugeteilt.
-
-44
-45
-
-14
-
-Eingefügt durch Ziff. I der V vom 25. Juni 2008, in Kraft seit 1. Jan. 2010
-(AS 2008 3559).
-Gilt bis zum 30. Juni 2013 (AS 2009 1265).
-
-Agrareinfuhrverordnung
-
-916.01
-
 2 Ein Zollkontingentsanteil wird nur zugeteilt, wenn die Inlandleistung mehr als
 
 100 Tonnen beträgt.
@@ -947,6 +946,17 @@ Gesuche
 Die Gesuche um Zollkontingentsanteile am Teilzollkontingent Nr. 14.1 (Kartoffeln)
 müssen bis spätestens zum 30. September vor Beginn der Kontingentsperiode beim
 Bundesamt auf den dafür vorgesehenen Formularen eingereicht werden.
+
+45
+
+Gilt bis zum 30. Juni 2013 (AS 2009 1265).
+
+15
+
+916.01
+
+Landwirtschaft
+
 Art. 22r
 
 Zollkontingentsanteile für Kartoffelprodukte
@@ -957,12 +967,6 @@ versteigert.
 2 Für Halbfabrikate nach Artikel 22l Absatz 2 Buchstabe a sind nur Personen zoll-
 
 kontingentanteilsberechtigt, welche diese Produkte im eigenen Betrieb weiterverarbeiten.
-
-15
-
-916.01
-
-Landwirtschaft
 
 4. Kapitel:
 Ausnahmen von der Einfuhrbewilligungspflicht, Einfuhrtoleranzen
@@ -993,6 +997,13 @@ serhalb des Zollkontingents in Mengen bis 20 kg brutto oder 20 Liter ohne GEB ei
 2 Die Bewilligungsstelle kann einmalige Einfuhren in geringen Mengen und auf
 
 Grund besonderer Verhältnisse, namentlich für Ausstellungen oder ähnliche Veranstaltungen sowie Einfuhren zur vorübergehenden Verwendung zu Versuchszwecken:48
+
+46
+47
+48
+
+16
+
 a.
 
 ohne Mengenbeschränkung von der GEB ausnehmen; und
@@ -1001,25 +1012,8 @@ b.
 
 ohne Anrechnung an die zu verteilende Zollkontingentsmenge zum KZA zulassen.
 
-Art. 2649
-
-Reiseverkehr
-
-1 Im Reiseverkehr ist die Einfuhr landwirtschaftlicher Erzeugnisse, für die ein Zoll-
-
-kontingent besteht, für den privaten Bedarf:
-
-46
-47
-48
-49
-
-16
-
 Fassung gemäss Ziff. I der V vom 12. Jan. 2000, in Kraft seit 1. März 2000
 (AS 2000 384).
-Fassung gemäss Anhang 4 Ziff. 49 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (AS 2007 1469).
 Fassung gemäss Anhang 4 Ziff. 49 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
 1. Mai 2007 (AS 2007 1469).
 Fassung gemäss Anhang 4 Ziff. 49 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
@@ -1027,14 +1021,24 @@ Fassung gemäss Anhang 4 Ziff. 49 der Zollverordnung vom 1. Nov. 2006, in Kraft 
 
 Agrareinfuhrverordnung
 
-a.
+Art. 2649
 
 916.01
 
+Reiseverkehr
+
+1 Im Reiseverkehr ist die Einfuhr landwirtschaftlicher Erzeugnisse, für die ein Zoll-
+
+kontingent besteht, für den privaten Bedarf:
+a.
+
 in den Mengen nach Anhang 5 von der GEB ausgenommen; und
 
-b.50 in den Mengen nach Anhang 6 ohne Anrechnung an das Zollkontingent zu
+b.50
+
+in den Mengen nach Anhang 6 ohne Anrechnung an das Zollkontingent zu
 den Pauschalansätzen nach Anhang 1 der Zollverordnung des Eidgenössischen Finanzdepartements vom 4. April 200751 zugelassen.
+
 2 Artikel 66 der Zollverordnung vom 1. November 200652 ist nicht anwendbar auf
 Mengen, die zum Ausserkontingentszollansatz zollpflichtig sind.
 
@@ -1057,6 +1061,26 @@ sowie Zentralstellen zur Erhebung und Meldung von Daten über die Marktlage beig
 2 Die Daten müssen den zum Erhebungszeitpunkt vorliegenden Tatsachen entsprechen
 und für die mit dem Massnahmenvollzug beauftragten Amtsstellen kontrollierbar sein.
 
+49
+50
+51
+52
+53
+
+Fassung gemäss Anhang 4 Ziff. 49 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+Fassung gemäss Ziff. I der V vom 16. Mai 2007 (AS 2007 2327).
+SR 631.011
+SR 631.01
+Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Okt. 2006
+(AS 2006 2507).
+
+17
+
+916.01
+
+Landwirtschaft
+
 2. Abschnitt: Gebühren
 Art. 2954
 
@@ -1066,29 +1090,6 @@ Die Zuteilung und Verwaltung von Zollkontingentsanteilen für Einfuhren mit GEB
 sind pro veranlagte Warenpartie gebührenpflichtig. Die Gebührensätze sind in
 Anhang 7 geregelt.
 Art. 3055
-50
-51
-52
-53
-54
-55
-
-Fassung gemäss Ziff. I der V vom 16. Mai 2007 (AS 2007 2327).
-SR 631.011
-SR 631.01
-Fassung gemäss Ziff. I der V vom 9. Juni 2006, in Kraft seit 1. Okt. 2006
-(AS 2006 2507).
-Fassung gemäss Anhang 4 Ziff. 49 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
-1. Mai 2007 (AS 2007 1469).
-Aufgehoben durch Ziff. IV 62 der V vom 22. Aug. 2007 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-
-17
-
-916.01
-
-Landwirtschaft
-
 Art. 3156
 Art. 3257
 
@@ -1112,6 +1113,25 @@ fehlenden statistischen Grundlagen pro Tarifnummer können Daten von landwirtsch
 
 Erzeugnisse Rechnung zu tragen, können für diese Produkte kürzere Bemessungszeiträume verwendet werden.
 
+54
+55
+56
+57
+
+18
+
+Fassung gemäss Anhang 4 Ziff. 49 der Zollverordnung vom 1. Nov. 2006, in Kraft seit
+1. Mai 2007 (AS 2007 1469).
+Aufgehoben durch Ziff. IV 62 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 5397).
+Aufgehoben durch Ziff. I der V vom 17. Nov. 1999 (AS 1999 3628).
+
+Agrareinfuhrverordnung
+
+916.01
+
 6. Kapitel: Schlussbestimmungen
 Art. 34
 
@@ -1125,23 +1145,6 @@ beauftragt sind.
 stellt dem Bundesamt die Daten über die eingeführten Mengen landwirtschaftlicher
 Erzeugnisse zur Verfügung.
 Art. 3558
-
-56
-57
-58
-
-18
-
-Aufgehoben durch Ziff. I der V vom 26. Nov. 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 5397).
-Aufgehoben durch Ziff. I der V vom 17. Nov. 1999 (AS 1999 3628).
-Aufgehoben durch Ziff. I der V vom 12. Mai 2010, mit Wirkung seit 1. Juli 2010
-(AS 2010 2323).
-
-Agrareinfuhrverordnung
-
-916.01
-
 Art. 35a59
 Art. 36
 
@@ -1149,8 +1152,11 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
+58
 59
 
+Aufgehoben durch Ziff. I der V vom 12. Mai 2010, mit Wirkung seit 1. Juli 2010
+(AS 2010 2323).
 Eingefügt durch Anhang Ziff. 6 der V vom 26. Febr. 2003 (AS 2003 529). Aufgehoben
 durch Ziff. I der V vom 23. Juni 2004, mit Wirkung seit 1. Okt. 2004 (AS 2004 3055).
 
@@ -5924,8 +5930,8 @@ Anhang 4 Ziff. II 11 der V vom 28. Juni 2006 (AS 2006 2995), Ziff. I Abs. 1 der 
 Ziff. III 2 der V vom 27. Juni 2007 (AS 2007 3417), Ziff. I der V des EVD vom
 17. Okt. 2007 (AS 2007 4971), Ziff. III Abs. 1 der V vom 14. Nov. 2007 (AS 2007 6225),
 Ziff. IV der V des EVD vom 25. Juni 2008 (AS 2008 3559), Ziff. II Abs. 1 der V vom
-18. Nov. 2009 (AS 2009 5871), Ziff. I der V vom 18. Aug. 2010 (AS 2010 3565) und der
-V des BLW vom 26. April. 2011, in Kraft seit 9. Mai 2011 (AS 2011 1671).
+18. Nov. 2009 (AS 2009 5871), Ziff. I der V vom 18. Aug. 2010 (AS 2010 3565) und
+Ziff. I der V des BLW vom 25. Okt. 2011, in Kraft seit 8. Nov. 2011 (AS 2011 4773).
 
 916.01
 
@@ -6669,34 +6675,27 @@ Zollkontingentes
 09.1.1
 
 Vogeleier in der Schale, davon
-0407. 0010
 Konsumeier
-0407. 0010
 Vorübergehende Erhöhung
-0407. 0010
 des Zollkontingentes für 200977
-0407. 0010
 Verarbeitungseier für die Nahrungsmittelindustrie
-Vorübergehende Erhöhung
+
 0407. 0010
-des Zollkontingentes für 200978
-Es dürfen ausschliesslich Eier importiert
-werden, die von Haushühnern stammen,
-die nach den Anforderungen gemäss
-
-09.2
-09.2.1
-
-77
-78
+0407. 0010
+0407. 0010
 
 33 735
 16 428
 1 000
-17 307
-1 000
 
-gültig ab 1. Dez. 2009
+0407. 0010
+
+17 307
+
+09.2
+
+77
+
 gültig ab 1. Dez. 2009
 
 59
@@ -6724,8 +6723,17 @@ Zollkontingentes
 
 [1]
 
+09.2.1
+
+Vorübergehende Erhöhung
+0407. 0010
+des Zollkontingentes für 200978
+Es dürfen ausschliesslich Eier importiert
+werden, die von Haushühnern stammen,
+die nach den Anforderungen gemäss
 Anhang 1 Tabelle 9 der Tierschutzverordnung vom 23. April 200879 gehalten
 werden.
+
 10
 
 Eiprodukte getrocknet
@@ -6745,6 +6753,8 @@ Eiprodukte andere
 3502. 1910
 
 6 866
+
+1 000
 
 [1] Vom Generaltarif abweichende Angaben sind kursiv und fett gedruckt
 
@@ -6776,10 +6786,12 @@ Schnittblumen
 
 [1] Die Überschreitung der Zollkontingentsmenge ist möglich
 
+78
 79
 
 60
 
+gültig ab 1. Dez. 2009
 SR 455.1
 
 916.01
@@ -6812,12 +6824,15 @@ Kartoffeln, inklusive Saatkartoffeln
 14.1
 14.1.1
 14.1.2
+14.1.3
 14.2
 
 Vorübergehende Erhöhung des
 Zollkontingentes für 201180
 Vorübergehende Erhöhung des
 Zollkontingentes für 201181
+Vorübergehende Erhöhung des
+Zollkontingentes für 201182
 Kartoffelprodukte
 
 [1]
@@ -6828,6 +6843,10 @@ Kartoffelprodukte
 0701.9010
 
 5 400
+
+0701.1010
+
+500
 
 0710.1010
 9021
@@ -6854,9 +6873,11 @@ Kartoffelprodukte
 
 80
 81
+82
 
 gültig ab 7. Februar 2011
 gültig ab 9. Mai 2011
+gültig ab 8. November 2011
 
 61
 
@@ -7545,7 +7566,7 @@ Kasein
 
 Agrareinfuhrverordnung
 
-Anhang 4a82
+Anhang 4a83
 (Art. 22a und 22b–22g)
 
 Marktordnungsspezifische Vorschriften: Unterstellte Produkte
@@ -7606,7 +7627,7 @@ Warenbezeichnung
 
 9110
 
-82
+83
 
 – – Mehl und Abfälle von Federn oder Federteilen:
 – – – zu Futterzwecken
@@ -9488,7 +9509,7 @@ Technische einbasische Fettsäuren; saure Öle aus der Raffination:
 
 Agrareinfuhrverordnung
 
-Anhang 4b83
+Anhang 4b84
 (Art. 22e)
 
 Freigabe des Zollkontingents Brotgetreide
@@ -9506,7 +9527,7 @@ Periode für die Einfuhr zum Kontingentszollansatz
 5. Juli – 31. Dezember
 4. Oktober – 31. Dezember
 
-83
+84
 
 Eingefügt durch Ziff. III Abs. 3 der V vom 14. Nov. 2007 (AS 2007 6225). Fassung
 gemäss Ziff. I Abs. 2 der V des BLW vom 22. Febr. 2010, in Kraft seit 1. März 2010
@@ -9518,7 +9539,7 @@ gemäss Ziff. I Abs. 2 der V des BLW vom 22. Febr. 2010, in Kraft seit 1. März 
 
 Landwirtschaft
 
-Anhang 584
+Anhang 585
 (Art. 26)
 
 Ausnahmen von der Generaleinfuhrbewilligungspflicht
@@ -9556,7 +9577,7 @@ Weintrauben zur Kelterung
 Traubensaft, auch mit Wasser verdünnt oder mit Kohlensäure versetzt
 Roter und weisser Naturwein
 
-84
+85
 
 90
 
@@ -9591,7 +9612,7 @@ Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan.
 
 Agrareinfuhrverordnung
 
-Anhang 685
+Anhang 686
 (Art. 26)
 
 Einfuhren im Reiseverkehr, die dem Zollkontingent
@@ -9623,7 +9644,7 @@ Birnenwein
 Roter und weisser Naturwein, eingeführt von Personen im Mindestalter
 von 17 Jahren
 
-85
+86
 
 Maximalmenge
 
@@ -9650,7 +9671,7 @@ Fassung gemäss Ziff. II Abs. 2 der V vom 16. Mai 2007 (AS 2007 2327).
 
 Landwirtschaft
 
-Anhang 786
+Anhang 787
 (Art. 29)
 
 Verzeichnis der anwendbaren Gebührensätze im
@@ -9667,7 +9688,7 @@ f.
 g.
 h.
 
-86
+87
 
 92
 
@@ -9699,7 +9720,7 @@ Fassung gemäss Ziff. III Abs. 2 der V vom 14. Nov. 2007, in Kraft seit. 1. Jan.
 Agrareinfuhrverordnung
 
 916.01
-Anhang 887
+Anhang 888
 (Art. 1 Abs. 1)
 
 Weitere der Generaleinfuhrbewilligungspflicht
@@ -9724,7 +9745,7 @@ Tarifnummer
 
 1517. 9062
 
-87
+88
 
 Warenbezeichnung
 
