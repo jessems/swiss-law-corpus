@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Convenzione di Basilea del 22 marzo 1989 sul controllo dei movimenti oltre frontiera di rifiuti pericolosi e sulla loro eliminazione (con All.)"
 lang: "it"
-version: "2010-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20100728/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20100728-it-pdf-a.pdf"
+version: "2011-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20111109/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20111109-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conchiusa a Basilea il 22 marzo 1989
 Ratificata con strumenti depositati dalla Svizzera il 31 gennaio 1990
 Entrata in vigore per la Svizzera il 5 maggio 1992
 
-(Stato 28 luglio 2010)
+(Stato 9 novembre 2011)
 
 Preambolo
 Le Parti alla presente Convenzione,
@@ -2013,18 +2013,18 @@ di cui all’allegato 1 in quantità tale da renderle pericolose
 A1180
 
 Rifiuti di dispositivi elettrici o elettronici o rottami5 che contengono
-elementi quali accumulatori ed altre batterie incluse nell’elenco A,
-commutatori a mercurio, vetri di tubi a raggi catodici ed altri vetri radioattivi e condensatori di PCB, o contaminati da elementi riportati
-nell’allegato I (ad esempio cadmio, mercurio, piombo, difenile
-policlorato) in misura tale da acquisire una delle caratteristiche di cui
-all’allegato III (cfr. la voce corrispondente nell’elenco B [B1110])6
+elementi quali accumulatori e batterie incluse nell’elenco A, commutatori
+a mercurio, vetri di tubi a raggi catodici ed altri vetri rivestiti e condensatori di PCB, o contaminati da elementi riportati nell’allegato I (ad esempio
+cadmio, mercurio, piombo, difenile policlorato) in misura tale da acquisire
+una delle caratteristiche di cui all’allegato III (cfr. la voce corrispondente
+nell’elenco B [B1110])6
 
 A1190
 
 Rifiuti di cavi metallici rivestiti di materia plastica o isolati mediante
-materia plastica o contaminati con catrame, PCB7, piombo, cadmio, altre
-componenti di cui all’Allegato I in concentrazioni sufficienti da acquisire
-le caratteristiche di cui all’Allegato III.
+materia plastica contenenti o contaminati con catrame, PCB7, piombo,
+cadmio, altri composti organoalogenati o altri costituenti dell’allegato I
+in una misura tale da presentare le caratteristiche dell’allegato III.
 
 A2
 
@@ -2033,7 +2033,7 @@ loro volta contenere metalli e composti organici
 
 A2010
 
-Vetri di tubi a raggi catodici e altri vetri radioattivi
+Vetri di tubi a raggi catodici e altri vetri rivestiti
 
 4
 5
@@ -2085,7 +2085,7 @@ volta possono contenere metalli e materiali inorganici
 
 A3010
 
-Rifiuti della produzione o lavorazione di petrolio coke e bitume
+Rifiuti della produzione o lavorazione di coke e bitume di petrolio
 
 A3020
 
@@ -2327,8 +2327,8 @@ B1010
 Rifiuti di metalli e loro leghe sotto forma metallica, non dispersibile:
 – Metalli preziosi (oro, argento, gruppo del platino, escluso il mercurio)
 – Rottami di ferro e acciaio
-– Rottami di rame
 – Rottami di cromo
+– Rottami di rame
 – Rottami di nichel
 – Rottami di alluminio
 – Rottami di zinco
@@ -2350,14 +2350,14 @@ Rifiuti di metalli e loro leghe sotto forma metallica, non dispersibile:
 
 B1020
 
-Rottami puliti e non contaminati dei metalli seguenti, in forma finita
-(lamierino, lamiera, travi, barrette, ecc.):
-– Antimonio
-– Berillio
-– Cadmio
-– Piombo (batterie piombo/acido escluse)
-– Selenio
-– Tellurio
+Rottami puliti e non contaminati dei metalli seguenti, comprese le leghe,
+in forma finita (lamierino, lamiera, travi, barrette, ecc.):
+– Rottami di antimonio
+– Rottami di berillio
+– Rottami di cadmio
+– Rottami di piombo (batterie piombo/acido escluse)
+– Rottami di selenio
+– Rottami di tellurio
 
 12
 
@@ -2372,14 +2372,13 @@ Protezione dell'equilibrio ecologico
 
 B1030
 
-Metalli refrattari contenenti residui
+Residui contenenti metalli refratari
 
 B1031
 
-Rifiuti di metalli e rifiuti costituiti da leghe di uno o più dei metalli
-seguenti: molibdeno, tungsteno, titanio, tantalio, niobio, renio sotto forma
-metallica non dispersibile (polvere di metallo), eccettuati i rifiuti di cui
-alla voce dell’elenco A [A1050] fanghi da galvanizzazione.
+Rifiuti di molibdeno, tungsteno, titanio, tantalio, niobio e renio e delle loro
+leghe sotto forma metallica dispersibile (polvere metallica), esclusi quelli
+specificatamente inclusi nell'elenco A, alla voce A1050 Fanghi da galvanizzazione
 
 B1040
 
@@ -2478,7 +2477,7 @@ B1115
 
 Rifiuti di cavi metallici rivestiti di materia plastica o isolati mediante
 materia plastica non figuranti nella voce A[A1190], esclusi quelli destinati
-alle operazioni di cui all’Allegato IV A o a qualsiasi altra operazione di
+alle operazioni di cui all’allegato IV A o a qualsiasi altra operazione di
 smaltimento comportante, in una qualsiasi sua fase, un processo termico
 non controllato, come l’incinerazione all’aria aperta.
 
@@ -2605,8 +2604,7 @@ Scaglie di laminazione dell’ossido di rame
 
 B1250
 
-Veicoli a motore da rottamare che non contengono né liquidi né altri
-elementi pericolosi.
+Rifiuti di autoveicoli fuori uso, non contenenti né liquidi né altri componenti pericolosi.
 
 B2
 
@@ -2671,8 +2669,8 @@ A (cfr. la voce corrispondente nell’elenco A [A2060])
 
 B2060
 
-Carbone attivo esausto non contenente elementi dell’Allegato I in una
-proporzione tale da presentare caratteristiche dell’Alleato III, ad esempio
+Carbone attivo esausto non contenente elementi dell’allegato I in una
+proporzione tale da presentare caratteristiche dell’allegato III, ad esempio
 carbone derivante dal trattamento dell’acqua potabile, dai processi
 dell’industria alimentare e dalla produzione di vitamine (cfr. la voce
 corrispondente nell’elenco A [A4160])
@@ -2893,7 +2891,7 @@ B3065
 
 Rifiuti di grassi e oli commestibili di origine animale o vegetale
 (ad esempio olio per frittura), a condizione che non presentino alcuna
-delle caratteristiche di cui all’Allegato III
+delle caratteristiche di cui all’allegato III
 
 B3070
 
@@ -2945,9 +2943,9 @@ Rifiuti che possono contenere composti inorganici o organici
 
 B4010
 
-Rifiuti che consistono principalmente di idropitture e pitture ad olio,
-inchiostri e vernici indurite non contenenti solventi organici, metalli
-pesanti o biocidi in misura tale da renderli pericolosi (cfr. la voce
+Rifiuti che consistono principalmente di idropitture e pitture a base di
+lattice, inchiostri e vernici indurite non contenenti solventi organici,
+metalli pesanti o biocidi in misura tale da renderli pericolosi (cfr. la voce
 corrispondente nell’elenco A [A4070])
 
 B4020
@@ -2969,7 +2967,7 @@ Macchine fotografiche monouso, con batterie non incluse nell’elenco A
 
 Protezione dell'equilibrio ecologico
 
-Campo d'applicazione il 28 luglio 201021
+Campo d'applicazione il 9 novembre 201121
 Stati partecipanti
 
 Ratifica
@@ -3127,9 +3125,9 @@ Cipro
 
 50
 
-RU 1992 1162, 2004 1185, 2005 5009, 2007 5091 e 2010 3537.
+RU 1992 1162, 2004 1185, 2005 5009, 2007 5091, 2010 3537 e 2012 437.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 1999
 1998
@@ -3224,7 +3222,7 @@ Honduras
 India
 Indonesia*
 Iran
-Irlanda
+Iraq
 
 31 dicembre
 31 ottobre
@@ -3268,7 +3266,7 @@ Irlanda
 24 giugno
 20 settembre
 5 gennaio
-7 febbraio
+2 maggio
 
 Entrata in vigore
 
@@ -3314,7 +3312,7 @@ Entrata in vigore
 1992
 1993 A
 1993 A
-1994
+2011 A
 
 31 marzo
 29 gennaio
@@ -3358,7 +3356,7 @@ Entrata in vigore
 22 settembre
 19 dicembre
 5 aprile
-8 maggio
+31 luglio
 
 1997
 1995
@@ -3402,7 +3400,7 @@ Entrata in vigore
 1992
 1993
 1993
-1994
+2011
 51
 
 0.814.05
@@ -3416,6 +3414,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Irlanda
 Islanda
 Isole Cook
 Isole Marshall
@@ -3426,6 +3425,7 @@ Kenya
 Kirghizistan
 Kiribati
 Kuwait
+Laos
 Lesotho
 Lettonia
 Libano*
@@ -3457,9 +3457,8 @@ Nepal
 Nicaragua
 Niger
 Nigeria
-Norvegia*
-Nuova Zelandad
 
+7 febbraio
 28 giugno
 29 giugno
 27 gennaio
@@ -3470,6 +3469,7 @@ Nuova Zelandad
 13 agosto
 7 settembre
 11 ottobre
+21 settembre
 31 maggio
 14 aprile
 21 dicembre
@@ -3501,13 +3501,12 @@ Nuova Zelandad
 3 giugno
 17 giugno
 13 marzo
-2 luglio
-20 dicembre
 
 52
 
 Entrata in vigore
 
+1994
 1995 A
 2004 A
 2003 A
@@ -3518,6 +3517,7 @@ Entrata in vigore
 1996 A
 2000 A
 1993
+2010 A
 2000 A
 1992 A
 1994
@@ -3549,9 +3549,8 @@ Entrata in vigore
 1997 A
 1998 A
 1991
-1990
-1994
 
+8 maggio
 26 settembre
 27 settembre
 27 aprile
@@ -3562,6 +3561,7 @@ Entrata in vigore
 11 novembre
 6 dicembre
 9 gennaio
+20 dicembre
 29 agosto
 13 luglio
 21 marzo
@@ -3593,9 +3593,8 @@ Entrata in vigore
 1° settembre
 15 settembre
 5 maggio
-5 maggio
-20 marzo
 
+1994
 1995
 2004
 2003
@@ -3606,6 +3605,7 @@ Entrata in vigore
 1996
 2000
 1994
+2010
 2000
 1992
 1995
@@ -3637,8 +3637,6 @@ Entrata in vigore
 1997
 1998
 1992
-1992
-1995
 
 0.814.05
 
@@ -3652,9 +3650,12 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Norvegia*
+Nuova Zelandad
 Oman
 Paesi Bassi* e
 Pakistan
+Palau
 Panama
 Papua Nuova Guinea
 Paraguay
@@ -3683,22 +3684,22 @@ Singapore*
 Siria
 Slovacchia
 Slovenia
+Somalia
 Spagna*
 Sri Lanka
 Sudafrica
 Sudan
+Suriname
 Svezia
 Svizzera
 Swaziland
-Tanzania
-Thailandia
-Togo
-Tonga
-Trinidad e Tobago
 
+2 luglio
+20 dicembre
 8 febbraio
 16 aprile
 26 luglio
+8 settembre
 22 febbraio
 1° settembre
 28 settembre
@@ -3727,24 +3728,24 @@ Trinidad e Tobago
 22 gennaio
 28 maggio
 7 ottobre
+26 luglio
 7 febbraio
 28 agosto
 5 maggio
 9 gennaio
+20 settembre
 2 agosto
 31 gennaio
 8 agosto
-7 aprile
-24 novembre
-2 luglio
-26 marzo
-18 febbraio
 
 Entrata in vigore
 
+1990
+1994
 1995 A
 1993
 1994 A
+2011 A
 1991
 1995 A
 1995 A
@@ -3773,22 +3774,22 @@ Entrata in vigore
 1992
 1993 S
 1993 A
+2010 A
 1994
 1992 A
 1994 A
 2006 A
+2011 A
 1991
 1990
 2005 A
-1993 A
-1997
-2004 A
-2010 A
-1994 A
 
+5 maggio
+20 marzo
 9 maggio
 15 luglio
 24 ottobre
+7 dicembre
 5 maggio
 30 novembre
 27 dicembre
@@ -3817,22 +3818,22 @@ Entrata in vigore
 5 maggio
 1° gennaio
 5 gennaio
+24 ottobre
 8 maggio
 26 novembre
 3 agosto
 9 aprile
+19 dicembre
 5 maggio
 5 maggio
 6 novembre
-6 luglio
-22 febbraio
-30 settembre
-24 giugno
-19 maggio
 
+1992
+1995
 1995
 1993
 1994
+2011
 1992
 1995
 1995
@@ -3861,18 +3862,15 @@ Entrata in vigore
 1992
 1993
 1994
+2010
 1994
 1992
 1994
 2006
+2011
 1992
 1992
 2005
-1993
-1998
-2004
-2010
-1994
 53
 
 0.814.05
@@ -3886,6 +3884,11 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Tanzania
+Thailandia
+Togo
+Tonga
+Trinidad e Tobago
 Tunisia
 Turchia
 Turkmenistan
@@ -3900,6 +3903,11 @@ Vietnam
 Yemen
 Zambia
 
+7 aprile
+24 novembre
+2 luglio
+26 marzo
+18 febbraio
 11 ottobre
 22 giugno
 25 settembre
@@ -3929,6 +3937,11 @@ e
 
 Entrata in vigore
 
+1993 A
+1997
+2004 A
+2010 A
+1994 A
 1995 A
 1994
 1996 A
@@ -3943,6 +3956,11 @@ Entrata in vigore
 1996 A
 1994 A
 
+6 luglio
+22 febbraio
+30 settembre
+24 giugno
+19 maggio
 9 gennaio
 20 settembre
 24 dicembre
@@ -3957,6 +3975,11 @@ Entrata in vigore
 21 maggio
 13 febbraio
 
+1993
+1998
+2004
+2010
+1994
 1996
 1994
 1996
