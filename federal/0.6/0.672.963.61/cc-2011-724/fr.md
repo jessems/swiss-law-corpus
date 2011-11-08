@@ -4,8 +4,8 @@ sr: "0.672.963.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/724"
 title: "Convention du 26 février 2010 entre la Confédération suisse et le Royaume des Pays-Bas en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et de prévenir la fraude et l'évasion fiscales (avec prot. et ac. amiable)"
 lang: "fr"
-version: "2011-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/724/20111031/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-724-20111031-fr-pdf-a.pdf"
+version: "2011-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/724/20111109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-724-20111109-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -45,12 +45,14 @@ Art. 2
 
 Impôts visés
 
-1. La présente Convention s’applique aux impôts sur le revenu perçus pour le compte d’un Etat contractant, de ses subdivisions politiques ou de ses collectivités locales,
-quel que soit le système de perception.
+1. La présente Convention s’applique aux impôts sur le revenu perçus pour le
+compte d’un Etat contractant, de ses subdivisions politiques ou de ses collectivités
+locales, quel que soit le système de perception.
 2. Sont considérés comme impôts sur le revenu les impôts perçus sur le revenu total
 ou sur des éléments du revenu, y compris les impôts sur les gains provenant de
 l’aliénation de biens mobiliers ou immobiliers, les impôts sur le montant global des
 salaires payés par les entreprises, ainsi que les impôts sur les plus-values.
+3. Les impôts actuels auxquels s’applique la Convention sont notamment:
 RO 2011 4967; FF 2010 5243
 1
 RO 2011 4965
@@ -62,11 +64,9 @@ RO 1966 1687
 1
 
 0.672.963.61
+a)
 
 Double imposition
-
-3. Les impôts actuels auxquels s’applique la Convention sont notamment:
-a)
 
 aux Pays-Bas:
 – l’impôt sur le revenu («de inkomstenbelasting»),
@@ -85,9 +85,7 @@ produit du travail, rendement de la fortune, bénéfices industriels et commerci
 
 4. La Convention s’applique aussi aux impôts de nature identique ou analogue qui
 seraient établis après la date de signature de la Convention et qui s’ajouteraient aux
-impôts actuels ou qui les remplaceraient. Les autorités compétentes des Etats
-contractants se communiquent les modifications significatives apportées à leurs
-législations fiscales.
+impôts actuels ou qui les remplaceraient. Les autorités compétentes des Etats contractants se communiquent les modifications significatives apportées à leurs législations fiscales.
 5. La Convention ne s’applique pas aux impôts perçus à la source sur les gains faits
 dans les loteries.
 
@@ -122,14 +120,13 @@ d)
 le terme «personne» comprend les personnes physiques, les sociétés et tous
 autres groupements de personnes;
 
+e)
+
+le terme «société» désigne toute personne morale ou toute entité qui est considérée comme une personne morale aux fins d’imposition;
+
 Impôts sur le revenu. Conv. avec les Pays-Bas
 
 0.672.963.61
-
-e)
-
-le terme «société» désigne toute personne morale ou toute entité qui est
-considérée comme une personne morale aux fins d’imposition;
 
 f)
 
@@ -158,9 +155,8 @@ le terme «national» désigne:
 conformément à la législation en vigueur dans un Etat contractant.
 
 2. Pour l’application de la Convention à un moment donné par un Etat contractant,
-tout terme ou expression qui n’y est pas défini a, sauf si le contexte exige une interprétation différente, le sens que lui attribue, à ce moment, le droit de cet Etat
-concernant les impôts auxquels s’applique la Convention, le sens attribué à ce terme
-ou expression par le droit fiscal de cet Etat prévalant sur le sens que lui attribuent les
+tout terme ou expression qui n’y est pas défini a, sauf si le contexte exige une interprétation différente, le sens que lui attribue, à ce moment, le droit de cet Etat concernant les impôts auxquels s’applique la Convention, le sens attribué à ce terme ou
+expression par le droit fiscal de cet Etat prévalant sur le sens que lui attribuent les
 autres branches du droit de cet Etat.
 Art. 4
 
@@ -183,17 +179,16 @@ d’habitation permanent dans les deux Etats, elle est considérée comme un
 résident seulement de l’Etat avec lequel ses liens personnels et économiques
 sont les plus étroits (centre des intérêts vitaux);
 
-3
-
-0.672.963.61
-
-Double imposition
-
 b)
 
 si l’Etat où cette personne a le centre de ses intérêts vitaux ne peut pas être
 déterminé, ou si elle ne dispose d’un foyer d’habitation permanent dans aucun des Etats, elle est considérée comme un résident seulement de l’Etat où
 elle séjourne de façon habituelle;
+3
+
+0.672.963.61
+
+Double imposition
 
 c)
 
@@ -274,15 +269,15 @@ e)
 une installation fixe d’affaires est utilisée aux seules fins d’exercer, pour
 l’entreprise, toute autre activité de caractère préparatoire ou auxiliaire;
 
-Impôts sur le revenu. Conv. avec les Pays-Bas
-
 f)
-
-0.672.963.61
 
 une installation fixe d’affaires est utilisée aux seules fins de l’exercice cumulé d’activités mentionnées aux let. a) à e), à condition que l’activité
 d’ensemble de l’installation fixe d’affaires résultant de ce cumul garde un
 caractère préparatoire ou auxiliaire.
+
+Impôts sur le revenu. Conv. avec les Pays-Bas
+
+0.672.963.61
 
 5. Nonobstant les dispositions des par. 1 et 2, lorsqu’une personne – autre qu’un
 agent jouissant d’un statut indépendant auquel s’applique le par. 6 – agit pour le
@@ -321,16 +316,16 @@ sources et autres ressources naturelles; les navires, bateaux et aéronefs ne so
 considérés comme des biens immobiliers.
 3. Les dispositions du par. 1 s’appliquent aux revenus provenant de l’exploitation
 directe, de la location ou de l’affermage, ainsi que de toute autre forme d’exploitation de biens immobiliers.
-5
-
-0.672.963.61
-
-Double imposition
-
 4. Les dispositions des par. 1 et 3 s’appliquent également aux revenus provenant des
 biens immobiliers d’une entreprise ainsi qu’aux revenus des biens immobiliers
 servant à l’exercice d’une profession indépendante.
+
+5
+
+0.672.963.61
 Art. 7
+
+Double imposition
 
 Bénéfices des entreprises
 
@@ -365,19 +360,18 @@ Navigation maritime, intérieure et aérienne
 1. Les bénéfices provenant de l’exploitation, en trafic international, de navires ou
 d’aéronefs ne sont imposables que dans l’Etat contractant où le siège de direction
 effective de l’entreprise est situé.
-
-6
-
-Impôts sur le revenu. Conv. avec les Pays-Bas
-
-0.672.963.61
-
 2. Les bénéfices provenant de l’exploitation de bateaux servant à la navigation
 intérieure ne sont imposables que dans l’Etat contractant où le siège de direction
 effective de l’entreprise est situé.
 3. Si le siège de direction effective d’une entreprise de navigation maritime ou
 intérieure est à bord d’un navire ou d’un bateau, ce siège est considéré comme situé
 dans l’Etat contractant où se trouve le port d’attache de ce navire ou de ce bateau, ou
+6
+
+Impôts sur le revenu. Conv. avec les Pays-Bas
+
+0.672.963.61
+
 à défaut de port d’attache, dans l’Etat contractant dont l’exploitant du navire ou du
 bateau est un résident.
 4. Les dispositions du par. 1 s’appliquent aussi aux bénéfices provenant de la participation à un pool, une exploitation en commun ou un organisme international
@@ -390,21 +384,21 @@ Entreprises associées
 a)
 
 une entreprise d’un Etat contractant participe directement ou indirectement à
-la direction, au contrôle ou au capital d’une entreprise de l’autre Etat
-contractant; ou que
+la direction, au contrôle ou au capital d’une entreprise de l’autre Etat contractant; ou que
 
 b)
 
 les mêmes personnes participent directement ou indirectement à la direction,
 au contrôle ou au capital d’une entreprise d’un Etat contractant et d’une entreprise de l’autre Etat contractant;
 
-et que, dans l’un et l’autre cas, les deux entreprises sont, dans leurs relations commerciales ou financières, liées par des conditions convenues ou imposées, qui diffèrent de celles qui seraient convenues entre des entreprises indépendantes, les bénéfices qui, sans ces conditions, auraient été réalisés par l’une des entreprises mais n’ont
-pu l’être en fait à cause de ces conditions, peuvent être inclus dans les bénéfices de
-cette entreprise et imposés en conséquence. Toutefois, il est entendu que le fait que
-des entreprises associées aient conclu des accords, tels que des accords de répartition
-des coûts ou des accords généraux de services, en vue de, ou basés sur, l’attribution
-de dépenses de direction, de dépenses d’administration générale, de dépenses techniques et commerciales, de dépenses de recherche et développement et d’autres
-dépenses similaires, ne constitue pas en soi une condition visée par la phrase précédente.
+et que, dans l’un et l’autre cas, les deux entreprises sont, dans leurs relations commerciales ou financières, liées par des conditions convenues ou imposées, qui diffèrent de celles qui seraient convenues entre des entreprises indépendantes, les bénéfices qui, sans ces conditions, auraient été réalisés par l’une des entreprises mais
+n’ont pu l’être en fait à cause de ces conditions, peuvent être inclus dans les bénéfices de cette entreprise et imposés en conséquence. Toutefois, il est entendu que le
+fait que des entreprises associées aient conclu des accords, tels que des accords de
+répartition des coûts ou des accords généraux de services, en vue de, ou basés sur,
+l’attribution de dépenses de direction, de dépenses d’administration générale, de
+dépenses techniques et commerciales, de dépenses de recherche et développement et
+d’autres dépenses similaires, ne constitue pas en soi une condition visée par la
+phrase précédente.
 2. Lorsqu’un Etat contractant inclut dans les bénéfices d’une entreprise de cet Etat –
 et impose en conséquence – des bénéfices sur lesquels une entreprise de l’autre Etat
 contractant a été imposée dans cet autre Etat et que l’autre Etat contractant admet
@@ -414,13 +408,7 @@ entreprises avaient été celles qui auraient été convenues entre des entrepri
 l’impôt qui y a été perçu sur ces bénéfices. Pour déterminer cet ajustement, il est
 tenu compte des autres dispositions de la présente Convention et, si c’est nécessaire,
 les autorités compétentes des Etats contractants se consultent.
-
-7
-
-0.672.963.61
 Art. 10
-
-Double imposition
 
 Dividendes
 
@@ -428,6 +416,13 @@ Dividendes
 un résident de l’autre Etat contractant sont imposables dans cet autre Etat.
 2. Toutefois, ces dividendes sont aussi imposables dans l’Etat contractant dont la
 société qui paie les dividendes est un résident, et selon la législation de cet Etat, mais
+
+7
+
+0.672.963.61
+
+Double imposition
+
 si le bénéficiaire effectif des dividendes est un résident de l’autre Etat contractant,
 l’impôt ainsi établi ne peut excéder 15 % du montant brut des dividendes.
 3. Nonobstant les dispositions du par. 2, l’Etat contractant dont la société est un
@@ -470,16 +465,17 @@ situés dans cet autre Etat, ni prélever aucun impôt, au titre de l’impositi
 bénéfices ou revenus provenant de cet autre Etat.
 9. Les par. 1, 2 et 8 ne limitent pas les Pays-Bas en ce qui concerne l’application à
 une personne physique de leur propre législation fiscale relative à «la taxation conservatoire» («conserverende aanslag») effectuée, avant que cette personne physique
+ait cessé d’être un résident des Pays-Bas, s’agissant d’une participation substantielle
+dans une société. La phrase précédente ne s’applique que dans le cas où la taxation
+ou une partie de la taxation est encore pendante.
+
 8
 
 Impôts sur le revenu. Conv. avec les Pays-Bas
 
-0.672.963.61
-
-ait cessé d’être un résident des Pays-Bas, s’agissant d’une participation substantielle
-dans une société. La phrase précédente ne s’applique que dans le cas où la taxation
-ou une partie de la taxation est encore pendante.
 Art. 11
+
+0.672.963.61
 
 Intérêts
 
@@ -518,16 +514,16 @@ de toute nature payées pour l’usage ou la concession de l’usage d’un droi
 sur une œuvre littéraire, artistique ou scientifique, y compris les films cinématographiques, d’un brevet, d’une marque de fabrique ou de commerce, d’un dessin ou
 d’un modèle, d’un plan, d’une formule ou d’un procédé secrets et pour des informations ayant trait à une expérience acquise dans le domaine industriel, commercial ou
 scientifique.
-9
+4. Les dispositions du par. 1 ne s’appliquent pas lorsque le bénéficiaire effectif des
+redevances, résident d’un Etat contractant, exerce dans l’autre Etat contractant d’où
+proviennent les redevances, soit une activité industrielle ou commerciale par
+l’intermédiaire d’un établissement stable qui y est situé, soit une profession indé9
 
 0.672.963.61
 
 Double imposition
 
-4. Les dispositions du par. 1 ne s’appliquent pas lorsque le bénéficiaire effectif des
-redevances, résident d’un Etat contractant, exerce dans l’autre Etat contractant d’où
-proviennent les redevances, soit une activité industrielle ou commerciale par
-l’intermédiaire d’un établissement stable qui y est situé, soit une profession indépendante au moyen d’une base fixe qui y est située, et que le droit ou le bien générateur des redevances s’y rattache effectivement. Dans ce cas, les dispositions de
+pendante au moyen d’une base fixe qui y est située, et que le droit ou le bien générateur des redevances s’y rattache effectivement. Dans ce cas, les dispositions de
 l’art. 7 ou de l’art. 14, suivant les cas, sont applicables.
 5. Lorsque, en raison de relations spéciales existant entre le débiteur et le bénéficiaire effectif ou que l’un et l’autre entretiennent avec de tierces personnes, le montant des redevances, compte tenu de la prestation pour laquelle elles sont payées,
 excède celui dont seraient convenus le débiteur et le bénéficiaire effectif en
@@ -557,9 +553,6 @@ autres que des actions cotées sur un marché boursier reconnu par les Etats con
 directement ou indirectement, pour plus de 50 % de biens immobiliers visés à
 l’art. 6, sont imposables dans l’autre Etat. Les dispositions de la phrase précédente
 ne sont pas applicables si:
-
-10
-
 a)
 
 la personne qui reçoit les gains détient moins de 5 % des actions ou autres
@@ -575,12 +568,15 @@ c)
 les biens immobiliers sont utilisés par une société pour ses propres activités
 industrielles ou commerciales.
 
+5. Les gains provenant de l’aliénation de tous biens autres que ceux visés aux par. 1,
+2, 3 et 4 ne sont imposables que dans l’Etat contractant dont le cédant est un résident.
+
+10
+
 Impôts sur le revenu. Conv. avec les Pays-Bas
 
 0.672.963.61
 
-5. Les gains provenant de l’aliénation de tous biens autres que ceux visés aux par. 1,
-2, 3 et 4 ne sont imposables que dans l’Etat contractant dont le cédant est un résident.
 6. Le par. 5 ne limite pas les Pays-Bas en ce qui concerne l’application à une personne physique de leur propre législation fiscale relative à la «taxation conservatoire» («conserverende aanslag») effectuée, avant que cette personne physique ait
 cessé d’être un résident des Pays-Bas, s’agissant d’une participation substantielle
 dans une société. La phrase précédente ne s’applique que dans le cas où la taxation
@@ -612,8 +608,7 @@ contractant reçoit au titre d’un emploi salarié exercé dans l’autre Etat 
 sont imposables que dans le premier Etat si:
 a)
 
-le bénéficiaire séjourne dans l’autre Etat pendant une période ou des périodes n’excédant pas au total 183 jours au cours de l’année fiscale considérée;
-et
+le bénéficiaire séjourne dans l’autre Etat pendant une période ou des périodes n’excédant pas au total 183 jours au cours de l’année fiscale considérée; et
 
 b)
 
@@ -628,6 +623,7 @@ ou une base fixe que l’employeur a dans l’autre Etat.
 reçues au titre d’un emploi salarié exercé à bord d’un navire ou d’un aéronef exploité en trafic international, ou à bord d’un bateau servant à la navigation intérieure,
 sont imposables dans l’Etat contractant où le siège de direction effective de
 l’entreprise est situé.
+
 11
 
 0.672.963.61
@@ -702,18 +698,19 @@ a)
 dans la mesure où le droit à cette pension ou autre rémunération similaire ou
 rente est exempté d’impôt dans l’Etat contractant d’où il provient, ou que les
 cotisations relatives à cette pension ou autre rémunération similaire ou rente
-versées à un régime de retraites ou à une société d’assurance, ont été déduites par le passé lors de la détermination du revenu imposable dans cet Etat
-ou ont été prises en compte pour l’octroi d’un autre allègement fiscal dans
-cet Etat; et
+versées à un régime de retraites ou à une société d’assurance, ont été déduites par le passé lors de la détermination du revenu imposable dans cet
+Etat ou ont été prises en compte pour l’octroi d’un autre allègement fiscal
+dans cet Etat; et
 
 b)
 
 dans la mesure où cette pension ou autre rémunération similaire ou rente ou
 autre paiement ou pension versé au titre des dispositions relatives au système
-de sécurité sociale d’un Etat contractant n’est pas imposé, dans l’Etat
-contractant dont le bénéficiaire est un résident, au taux généralement applicable aux revenus du travail aux Pays-Bas et au taux généralement applicable en Suisse en matière d’impôt sur le revenu, ou que moins que 90 % du
-montant brut de la pension ou autre rémunération similaire ou rente ou
-paiement est imposé; et
+de sécurité sociale d’un Etat contractant n’est pas imposé, dans l’Etat contractant dont le bénéficiaire est un résident, au taux généralement applicable
+aux revenus du travail aux Pays-Bas et au taux généralement applicable en
+Suisse en matière d’impôt sur le revenu, ou que moins que 90 % du montant
+brut de la pension ou autre rémunération similaire ou rente ou paiement est
+imposé; et
 
 c)
 
@@ -858,12 +855,13 @@ article s’appliquent mutatis mutandis.
 5. En ce qui concerne la Suisse, la double imposition est évitée de la manière suivante:
 a)
 
-Lorsqu’un résident de Suisse reçoit des revenus qui, conformément aux dispositions de la présente Convention, sont imposables aux Pays-Bas, la Suisse exempte de l’impôt ces revenus, sous réserve des dispositions de la let. b,
-mais peut, pour calculer le montant de l’impôt sur le reste des revenus de ce
-résident, appliquer le même taux que si les revenus en question n’avaient pas
-été exemptés. Toutefois, cette exemption ne s’applique aux gains et revenus
-visés au par. 4 de l’art. 13 et aux par. 1 et 2 de l’art. 17 qu’après justification
-de l’imposition de ces gains aux Pays-Bas.
+Lorsqu’un résident de Suisse reçoit des revenus qui, conformément aux dispositions de la présente Convention, sont imposables aux Pays-Bas, la
+Suisse exempte de l’impôt ces revenus, sous réserve des dispositions de la
+let. b, mais peut, pour calculer le montant de l’impôt sur le reste des revenus
+de ce résident, appliquer le même taux que si les revenus en question
+n’avaient pas été exemptés. Toutefois, cette exemption ne s’applique aux
+gains et revenus visés au par. 4 de l’art. 13 et aux par. 1 et 2 de l’art. 17
+qu’après justification de l’imposition de ces gains aux Pays-Bas.
 
 b)
 
@@ -878,8 +876,7 @@ non périodiques en question de l’impôt suisse, mais au moins en une
 déduction de l’impôt payé aux Pays-Bas du montant brut des dividendes ou des paiements de pension non périodiques.
 
 La Suisse déterminera le genre de dégrèvement et réglera la procédure selon les
-prescriptions suisses concernant l’exécution des conventions internationales
-conclues par la Confédération en vue d’éviter les doubles impositions.
+prescriptions suisses concernant l’exécution des conventions internationales conclues par la Confédération en vue d’éviter les doubles impositions.
 
 16
 
@@ -900,8 +897,7 @@ personne un établissement stable selon les dispositions de l’art. 5 ou une ba
 selon les dispositions de l’art. 14.
 2. Dans le présent article, l’expression «activités sur le plateau continental» désigne
 les activités exercées en mer qui ont trait à la prospection ou à l’exploitation du lit de
-la mer, de son sous-sol et de leurs ressources naturelles situés aux Pays-Bas,
-conformément au droit international.
+la mer, de son sous-sol et de leurs ressources naturelles situés aux Pays-Bas, conformément au droit international.
 3. Une entreprise de Suisse qui exerce des activités sur le plateau continental aux
 Pays-Bas est, sous réserve du par. 4 du présent article, considérée en ce qui concerne
 ces activités, comme exerçant une activité industrielle ou commerciale aux Pays-Bas
@@ -1009,9 +1005,8 @@ Le précédent sous-paragraphe ne s’applique que si les conditions suivantes s
 remplies:
 a)
 
-la personne physique est assujettie à la législation de l’Etat d’origine
-conformément à l’Accord sur la libre circulation des personnes4 signé le
-21 juin 1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses Etats membres, d’autre part; et
+la personne physique est assujettie à la législation de l’Etat d’origine conformément à l’Accord sur la libre circulation des personnes4 signé le 21 juin
+1999 entre la Confédération suisse, d’une part, et la Communauté européenne et ses Etats membres, d’autre part; et
 
 b)
 
@@ -1103,8 +1098,8 @@ Echange de renseignements
 
 1. Les autorités compétentes des Etats contractants échangent les renseignements
 vraisemblablement pertinents pour appliquer les dispositions de la présente Convention ou pour l’administration ou l’application de la législation interne relative aux
-impôts de toute nature ou dénomination perçus pour le compte des Etats contractants, de leurs subdivisions politiques ou de leurs collectivités locales, dans la mesure où l’imposition qu’elle prévoit n’est pas contraire à la Convention. L’échange de
-renseignements n’est pas restreint par les art. 1 et 2.
+impôts de toute nature ou dénomination perçus pour le compte des Etats contractants, de leurs subdivisions politiques ou de leurs collectivités locales, dans la mesure où l’imposition qu’elle prévoit n’est pas contraire à la Convention. L’échange
+de renseignements n’est pas restreint par les art. 1 et 2.
 
 20
 
@@ -1217,8 +1212,7 @@ Impôts sur le revenu. Conv. avec les Pays-Bas
 Convention additionnelle signée à La Haye le 22 juin 1966, est abrogée à la date
 d’entrée en vigueur de la présente Convention. Toutefois, les dispositions de la
 première Convention mentionnée continueront de s’appliquer aux années et périodes
-fiscales qui ont pris fin avant la date à laquelle les dispositions de la présente
-Convention deviennent applicables.
+fiscales qui ont pris fin avant la date à laquelle les dispositions de la présente Convention deviennent applicables.
 Art. 30
 
 Dénonciation
@@ -1277,9 +1271,6 @@ II. Ad art. 3, par. 2, et art. 25
 Il est entendu que si les autorités compétentes des Etats contractants ont trouvé une
 solution amiable, dans le cadre de la Convention, concernant des cas où des doubles
 impositions ou des doubles exonérations surgiraient:
-
-24
-
 a)
 
 suite à l’application du par. 2 de l’art. 3 en ce qui concerne l’interprétation
@@ -1290,13 +1281,15 @@ b)
 suite à des divergences de qualification (par exemple d’un élément de revenu
 ou d’une personne);
 
+cette solution, après sa publication par les deux autorités compétentes, sera également contraignante pour l’application de la Convention à d’autres cas similaires
+d’application de la Convention tant que les autorités compétentes n’auront pas
+publié une décision différente.
+24
+
 Impôts sur le revenu. Conv. avec les Pays-Bas
 
 0.672.963.61
 
-cette solution, après sa publication par les deux autorités compétentes, sera également contraignante pour l’application de la Convention à d’autres cas similaires
-d’application de la Convention tant que les autorités compétentes n’auront pas
-publié une décision différente.
 III. Ad art. 4, par. 1
 Il est entendu que l’expression «résident d’un Etat contractant» comprend un fonds
 de pension reconnu et contrôlé conformément aux prescriptions d’un Etat contractant et dont les revenus sont généralement exemptés d’impôt dans cet Etat.
@@ -1324,14 +1317,15 @@ de l’entreprise qui est imputable à l’activité réelle de l’établisseme
 ventes ou cette activité. En particulier, dans le cas de contrats d’études, de fourniture, de montage ou de construction d’équipements ou de locaux industriels, commerciaux ou scientifiques, ou de travaux publics, lorsque l’entreprise a un établissement stable, les bénéfices de cet établissement stable ne sont pas déterminés sur la
 base du montant total du contrat, mais sur la seule base de la part du contrat qui est
 effectivement exécutée par l’établissement stable dans l’Etat contractant où l’établissement stable est situé. Les bénéfices afférents à la part du contrat exécutée par
+le siège principal de l’entreprise ne sont imposables que dans l’Etat contractant dont
+l’entreprise est un résident.
+
 25
 
 0.672.963.61
 
 Double imposition
 
-le siège principal de l’entreprise ne sont imposables que dans l’Etat contractant dont
-l’entreprise est un résident.
 VIII. Ad art. 10
 Il est entendu que les dispositions de l’art. 10 ne s’appliquent pas si la relation entre
 la société qui paie les dividendes et la société qui reçoit les dividendes a été établie
@@ -1347,7 +1341,10 @@ suisses qui peuvent bénéficier des avantages prévus au par. 3 de l’art. 10 
 sociétés anonymes, sociétés à responsabilité limitée, sociétés en commandite par
 actions, sociétés coopératives de même que toute société ou entité qui est traitée
 comme ces sociétés aux fins de l’imposition suisse des sociétés.
-2. Il est entendu que le terme «fonds de pension» comprend, dans le cas de la Suisse, les institutions de prévoyance selon la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité5, les institutions de prévoyance non enregistrées qui offrent de la prévoyance professionnelle et d’autres
+2. Il est entendu que le terme «fonds de pension» comprend, dans le cas de la
+Suisse, les institutions de prévoyance selon la loi fédérale du 25 juin 1982 sur la
+prévoyance professionnelle vieillesse, survivants et invalidité5, les institutions de
+prévoyance non enregistrées qui offrent de la prévoyance professionnelle et d’autres
 formes reconnues de prévoyance assimilées à la prévoyance professionnelle selon
 l’art. 82 de la loi fédérale précitée.
 X. Ad art. 10, par. 6, art. 11, par. 3 et art. 13
@@ -1360,6 +1357,12 @@ XI. Ad art. 10, par. 9
 Lorsqu’un résident de Suisse reçoit des dividendes qui sont imposables aux PaysBas conformément au par. 9 de l’art. 10, les Pays-Bas accordent un remboursement.
 Le montant de ce remboursement est égal à l’impôt dû en Suisse sur ces revenus
 mais ne peut excéder en aucun cas 10 % de ces revenus.
+XII. Ad art. 10, 11 et 12
+Les demandes de dégrèvement à la source ou de remboursement du montant d’impôt
+excédentaire doivent être présentées à l’autorité compétente de l’Etat qui prélève ou
+a prélevé l’impôt, assorties d’une attestation officielle de résidence apposée par les
+autorités fiscales de l’autre Etat contractant et conformément à la législation interne
+ainsi qu’aux prescriptions de l’Etat qui prélève ou a prélevé l’impôt.
 
 5
 
@@ -1371,12 +1374,6 @@ Impôts sur le revenu. Conv. avec les Pays-Bas
 
 0.672.963.61
 
-XII. Ad art. 10, 11 et 12
-Les demandes de dégrèvement à la source ou de remboursement du montant d’impôt
-excédentaire doivent être présentées à l’autorité compétente de l’Etat qui prélève ou
-a prélevé l’impôt, assorties d’une attestation officielle de résidence apposée par les
-autorités fiscales de l’autre Etat contractant et conformément à la législation interne
-ainsi qu’aux prescriptions de l’Etat qui prélève ou a prélevé l’impôt.
 XIII. Ad art. 10 et 13
 1. Il est entendu que les revenus perçus en relation avec la liquidation (totale ou
 partielle) d’une société ou le rachat de ses propres actions par une société sont traités
@@ -1407,18 +1404,9 @@ consécutif à la solution amiable précitée, n’imposera pas de hausses, surc
 intérêts et frais en ce qui concerne ce redressement, si l’autre Etat, dans lequel la
 réduction correspondante d’impôt résultant de cette solution a lieu, se dispense du
 paiement d’intérêts concernant cette réduction d’impôt.
-
-27
-
-0.672.963.61
-
-Double imposition
-
 XVI. Ad art. 266
 
 6
-
-28
 
 a)
 
@@ -1427,7 +1415,17 @@ uniquement après avoir utilisé tous les moyens de procédure habituels prévus
 
 b)
 
-Il est entendu que les autorités fiscales de l’Etat requérant fournissent les informations suivantes aux autorités fiscales de l’Etat requis lorsqu’elles formulent une demande de renseignements fondée sur l’art. 26 de la Convention:
+Il est entendu que les autorités fiscales de l’Etat requérant fournissent les informations suivantes aux autorités fiscales de l’Etat requis lorsqu’elles for-
+
+Voir aussi l'Acc. amiable çi aprés.
+
+27
+
+0.672.963.61
+
+Double imposition
+
+mulent une demande de renseignements fondée sur l’art. 26 de la Convention:
 (i) des informations suffisantes pour l’identification de la personne ou des
 personnes faisant l’objet d’un contrôle ou d’une enquête, en particulier
 le nom et, si disponible, l’adresse, le compte bancaire et tout autre élément de nature à faciliter l’identification de la personne, comme la date
@@ -1437,14 +1435,13 @@ de naissance, l’état-civil ou le numéro de contribuable;
 la forme dans laquelle l’Etat requérant souhaite recevoir les renseignements de l’Etat requis;
 (iv) le but fiscal pour lequel les renseignements sont demandés;
 (v) le nom et, dans la mesure où elle est connue, l’adresse de toute personne en possession des renseignements demandés.
-
 c)
 
 La référence aux renseignements vraisemblablement pertinents a pour but
 d’assurer un échange de renseignements en matière fiscale qui soit le plus
 large possible, sans qu’il soit pour autant loisible aux Etats contractants de
-procéder à une «pêche aux renseignements» ou de demander des renseignements dont il est peu probable qu’ils soient pertinents pour élucider les affaires fiscales d’un contribuable déterminé. Si le par. b prévoit des critères de
-procédure importants ayant pour but d’éviter la «pêche aux renseignements», les sous-paragraphes (i) à (v) doivent toutefois être interprétés de
+procéder à une «pêche aux renseignements» ou de demander des renseignements dont il est peu probable qu’ils soient pertinents pour élucider les affaires fiscales d’un contribuable déterminé. Si le par. b prévoit des critères
+de procédure importants ayant pour but d’éviter la «pêche aux renseignements», les sous-paragraphes (i) à (v) doivent toutefois être interprétés de
 façon à ne pas empêcher l’échange effectif de renseignements.
 
 d)
@@ -1465,13 +1462,14 @@ f)
 Il est entendu que l’application de la réglementation des Pays-Bas se rapportant aux revenus constitue l’une des «autres fins» au sens de la dernière
 phrase du par. 2 de l’art. 26.
 
-Voir aussi l'Acc. amiable çi aprés.
+En foi de quoi, les soussignés dûment autorisés ont signé le présent Protocole.
+
+28
 
 Impôts sur le revenu. Conv. avec les Pays-Bas
 
 0.672.963.61
 
-En foi de quoi, les soussignés dûment autorisés ont signé le présent Protocole.
 Fait à La Haye, le 26 février 2010, en deux exemplaires, en langues française, néerlandaise et anglaise, chaque texte faisant également foi. En cas d’interprétation
 divergente entre les textes français et néerlandais, le texte anglais prévaut.
 
@@ -1493,20 +1491,19 @@ Double imposition
 
 Accord amiable7
 concernant l’interprétation de la lettre b) du paragraphe XVI
-du Protocole
-
+du Protocole à la Convention du 26 février 2010
+entre la Confédération suisse et le Royaume des Pays-Bas en vue
+d’éviter les doubles impositions en matière d’impôts sur le revenu
 Conclu le 31 octobre 2011
 Entré en vigueur le 31 octobre 2011
 
 Les autorités compétentes de la Confédération suisse et du Royaume des Pays-Bas
 sont convenues de l’accord amiable suivant au sujet de l’interprétation de la let. b)
 du par. XVI du Protocole (ci-après «Protocole») à la Convention entre la Confédération suisse et le Royaume des Pays-Bas en vue d’éviter les doubles impositions
-en matière d’impôts sur le revenu8 (ci-après «la Convention»), signée à La Haye le
+en matière d’impôts sur le revenu (ci-après «la Convention»), signée à La Haye le
 26 février 2010:
-La let. b) du par. XVI du Protocole énonce les informations que l’autorité compétente de l’Etat requérant doit fournir à l’autorité compétente de l’Etat requis lorsqu’elle
-formule une demande de renseignements fondée sur l’art. 26 de la Convention.
-Selon cette disposition, il est exigé que l’Etat requérant fournisse, entre autres, (i)
-des informations suffisantes pour l’identification de la personne ou des personnes
+La let. b) du par. XVI du Protocole énonce les informations que l’autorité compétente de l’Etat requérant doit fournir à l’autorité compétente de l’Etat requis lorsqu’elle formule une demande de renseignements fondée sur l’art. 26 de la Convention. Selon cette disposition, il est exigé que l’Etat requérant fournisse, entre autres,
+(i) des informations suffisantes pour l’identification de la personne ou des personnes
 faisant l’objet d’un contrôle ou d’une enquête, en particulier le nom et, si disponible,
 l’adresse, le compte bancaire et tout autre élément de nature à faciliter l’identification de la personne, comme la date de naissance, l’état civil ou le numéro de contribuable, ainsi que (v) le nom et, dans la mesure où elle est connue, l’adresse de toute
 personne présumée être en possession des renseignements demandés. La let. c)
@@ -1528,21 +1525,18 @@ b)
 indique, dans la mesure où ils sont connus, le nom et l’adresse de toute personne présumée être en possession des renseignements demandés,
 
 pour autant que la demande ne constitue pas une «pêche aux renseignements».
+Une fois signé par les deux autorités compétentes, le présent Accord amiable prend
+effet à la date d’entrée en vigueur de la Convention.
 
 7
-8
 
 30
 
 RO 2012 4079
-RS 0.672.963.61
 
 0.672.963.61
 
 Impôts sur le revenu. Conv. avec les Pays-Bas
-
-Une fois signé par les deux autorités compétentes, le présent Accord amiable prend
-effet à la date d’entrée en vigueur de la Convention.
 
 Fait à Berne le 31 octobre 2011
 

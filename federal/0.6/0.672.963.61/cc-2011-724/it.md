@@ -4,20 +4,20 @@ sr: "0.672.963.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/724"
 title: "Convenzione del 26 febbraio 2010 tra la Confederazione Svizzera e il Regno dei Paesi Bassi per evitare le doppie imposizioni in materia di imposte sul reddito e per prevenire l'evasione e l'elusione fiscali (con Prot. e Acc. amichevole)"
 lang: "it"
-version: "2011-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/724/20111031/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-724-20111031-it-pdf-a.pdf"
+version: "2011-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/724/20111109/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-724-20111109-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.672.963.61
 
-Traduzione1
+Traduzione
 
 Convenzione
 tra la Confederazione Svizzera e il Regno dei Paesi Bassi per evitare
 la doppia imposizione in materia di imposte sul reddito
 Adottata il 26 febbraio 2010
-Approvata dall’Assemblea federale il 17 giugno 20112
+Approvata dall’Assemblea federale il 17 giugno 20111
 Entrata in vigore mediante scambio di note il 9 novembre 2011
 
 (Stato 9 novembre 2011)
@@ -28,9 +28,9 @@ il Governo del Regno dei Paesi Bassi,
 desiderosi di sostituire con una nuova Convenzione la Convenzione esistente tra la
 Confederazione Svizzera e il Regno dei Paesi Bassi, intesa a evitare i casi di doppia
 imposizione in materia di imposte sul reddito e sulla sostanza e il suo Protocollo
-finale, firmati all’Aia il 12 novembre 19513, completati dal Protocollo addizionale
+finale, firmati all’Aia il 12 novembre 19512, completati dal Protocollo addizionale
 firmato all’Aia il 12 novembre 1951 e modificati dalla Convenzione addizionale
-firmata all’Aia il 22 giugno 19664,
+firmata all’Aia il 22 giugno 19663,
 hanno convenuto le disposizioni seguenti:
 
 Capitolo I
@@ -50,25 +50,22 @@ ciascuno degli Stati contraenti, delle sue suddivisioni politiche o dei suoi ent
 qualunque sia il sistema di prelevamento.
 2. Sono considerate imposte sul reddito le imposte prelevate sul reddito complessivo o su componenti del reddito comprese le imposte sugli utili derivanti dall’alienazione di beni mobili o immobili, le imposte sull’ammontare complessivo degli
 stipendi o dei salari nonché le imposte sui plusvalori.
+3. Le imposte attuali cui si applica la Convenzione sono in particolare:
+
 RU 2011 4967; FF 2010 5057
 1
-Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-2
 RU 2011 4965
-3
+2
 RU 1952 183
-4
+3
 RU 1966 1672
 
 1
 
 0.672.963.61
+a)
 
 Doppia imposizione
-
-3. Le imposte attuali cui si applica la Convenzione sono in particolare:
-a)
 
 nei Paesi Bassi
 – l’imposta sul reddito («de inkomstenbelasting»),
@@ -457,9 +454,10 @@ Stato, né prelevare alcuna imposta, a titolo di imposizione degli utili non dis
 sugli utili non distribuiti della società, anche se i dividendi pagati o gli utili non
 distribuiti costituiscono in tutto o in parte utili o redditi realizzati in detto altro Stato.
 9. I paragrafi 1, 2 e 8 non limitano i Paesi Bassi, trattandosi di un’importante partecipazione a una società, all’applicazione a una persona fisica della loro propria
-legislazione fiscale relativa alla «tassazione conservativa» («conserverende aanslag»), prima che questa persona fisica abbia cessato di essere un residente dei Paesi
-Bassi. La frase precedente si applica solo nel caso in cui la tassazione o una parte
-della tassazione è ancora pendente.
+legislazione fiscale relativa alla «tassazione conservativa» («conserverende
+aanslag»), prima che questa persona fisica abbia cessato di essere un residente dei
+Paesi Bassi. La frase precedente si applica solo nel caso in cui la tassazione o una
+parte della tassazione è ancora pendente.
 
 8
 
@@ -648,9 +646,9 @@ della radio o della televisione, o in qualità di musicista o di sportivo sono i
 in detto altro Stato.
 2. Quando il reddito proveniente da prestazioni personali esercitate da un artista
 dello spettacolo o da uno sportivo in tale qualità è attribuito a una persona diversa
-dall’artista o dallo sportivo medesimo, detto reddito è imponibile nello Stato contraente dove tali prestazioni sono fornite, nonostante le disposizioni degli articoli 7, 14
-e 15. Le disposizioni del presente paragrafo non si applicano qualora sia stabilito che
-né l’artista dello spettacolo né lo sportivo né persone a loro associate (indipendentemente dal fatto che esse siano residenti di questo Stato o no) partecipino,
+dall’artista o dallo sportivo medesimo, detto reddito è imponibile nello Stato contraente dove tali prestazioni sono fornite, nonostante le disposizioni degli articoli 7,
+14 e 15. Le disposizioni del presente paragrafo non si applicano qualora sia stabilito
+che né l’artista dello spettacolo né lo sportivo né persone a loro associate (indipendentemente dal fatto che esse siano residenti di questo Stato o no) partecipino,
 direttamente o indirettamente, alle entrate o agli utili di quell’altra persona in un
 modo qualsiasi, anche mediante il versamento ritardato di rimunerazioni, gratificazioni, onorari, dividendi, partecipazioni agli utili di una società o di altre distribuzioni.
 3. Le disposizioni dei paragrafi 1 e 2 non sono applicabili a redditi conseguiti da un
@@ -882,7 +880,9 @@ Per l’applicazione del seguente paragrafo:
 a)
 
 se una società esercita attività sulla piattaforma continentale nei Paesi Bassi
-ed è associata a un’altra impresa che persegue nel quadro dello stesso progetto le stesse attività sulla piattaforma continentale di quelle che sono, o erano, esercitate dalla prima società menzionata e che la durata cumulata delle succitate attività esercitate dalle due società è di almeno 30 giorni, ogni
+ed è associata a un’altra impresa che persegue nel quadro dello stesso progetto le stesse attività sulla piattaforma continentale di quelle che sono, o
+erano, esercitate dalla prima società menzionata e che la durata cumulata
+delle succitate attività esercitate dalle due società è di almeno 30 giorni, ogni
 società è considerata come esercitante le sue attività durante un periodo di
 oltre 30 giorni nell’arco di 12 mesi;
 
@@ -966,6 +966,7 @@ d’accoglienza;
 trattati in questo Stato allo stesso modo e soggiacciono alle stesse condizioni e
 restrizioni dei contributi versati a un’istituzione di previdenza riconosciuta fiscalmente nello Stato d’accoglienza, nella misura in cui essi non siano trattati in questo
 stesso modo nello Stato d’origine.
+La lettera precedente si applica solo se sono soddisfatte le condizioni seguenti:
 
 18
 
@@ -973,10 +974,9 @@ Imposte sul reddito. Conv. con i Paesi Bassi
 
 0.672.963.61
 
-La lettera precedente si applica solo se sono soddisfatte le condizioni seguenti:
 a)
 
-la persona fisica è assoggettata alla legislazione dello Stato d’origine conformemente all’Accordo del 21 giugno 19995 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra,
+la persona fisica è assoggettata alla legislazione dello Stato d’origine conformemente all’Accordo del 21 giugno 19994 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra,
 sulla libera circolazione delle persone; e
 
 b)
@@ -1021,7 +1021,8 @@ di amichevole composizione con l’autorità competente dell’altro Stato contr
 fine di evitare una tassazione non conforme alla Convenzione. La Convenzione è
 applicata indipendentemente dai termini previsti dalle legislazioni nazionali degli
 Stati contraenti.
-5
+
+4
 
 RS 0.142.112.681
 
@@ -1249,6 +1250,8 @@ a causa di divergenze di qualificazione (ad esempio di un elemento di reddito o 
 
 questa soluzione, dopo la sua pubblicazione da parte delle due autorità competenti,
 sarà parimenti vincolante per l’applicazione della Convenzione ad altri casi simili di
+applicazione della Convenzione fintanto che le autorità competenti non avranno
+pubblicato una decisione differente.
 
 24
 
@@ -1256,8 +1259,6 @@ Imposte sul reddito. Conv. con i Paesi Bassi
 
 0.672.963.61
 
-applicazione della Convenzione fintanto che le autorità competenti non avranno
-pubblicato una decisione differente.
 III. Ad art. 4 par. 1
 Resta inteso che l’espressione «residente di uno Stato contraente» include un’istituzione di previdenza riconosciuta e controllata secondo le prescrizioni di uno Stato
 contraente, il cui reddito generalmente non soggiace all’imposta in questo Stato.
@@ -1290,16 +1291,15 @@ Nei casi di contratti di pianificazione, di fornitura, di montaggio o di costruz
 equipaggiamenti o di stabilimenti industriali, commerciali o scientifici, oppure di
 opere pubbliche, qualora l’impresa abbia una stabile organizzazione, gli utili di
 questa stabile organizzazione non sono determinati sulla base dell’importo complessivo del contratto, bensì unicamente sulla base della parte del contratto effettivamente eseguita dalla stabile organizzazione nello Stato contraente in cui essa è situata. Gli utili afferenti alla parte del contratto eseguita dalla sede principale dell’impresa sono imponibili soltanto nello Stato di cui quest’impresa è residente.
-
+VIII. Ad art. 10
+Resta inteso che le disposizioni dell’articolo 10 non si applicano se la relazione tra la
+società che paga i dividendi e la società che riceve i dividendi è stata stabilita o
 25
 
 0.672.963.61
 
 Doppia imposizione
 
-VIII. Ad art. 10
-Resta inteso che le disposizioni dell’articolo 10 non si applicano se la relazione tra la
-società che paga i dividendi e la società che riceve i dividendi è stata stabilita o
 mantenuta allo scopo principale di beneficiare dei vantaggi previsti in questo articolo.
 IX. Ad art. 10 par. 3
 1. Resta inteso che, da un lato, sono considerati come società residenti nei Paesi
@@ -1311,7 +1311,7 @@ limitata, le società in accomandita per azioni, le società cooperative cosi co
 qualsiasi società o ente trattato come queste società ai fini dell’imposizione svizzera
 sulle società.
 2. Resta inteso che l’espressione «istituzione di previdenza» include, nel caso della
-Svizzera, le istituzioni di previdenza secondo la legge federale del 25 giugno 19826
+Svizzera, le istituzioni di previdenza secondo la legge federale del 25 giugno 19825
 sulla previdenza professionale per la vecchiaia, i superstiti e l’invalidità, istituzioni
 di previdenza non registrate che offrono previdenza professionale e altre forme
 riconosciute di previdenza assimilate alla previdenza professionale secondo l’articolo 82 della succitata legge federale.
@@ -1331,8 +1331,11 @@ d’imposta devono essere presentate all’autorità competente dello Stato che 
 ha prelevato l’imposta, corredate da un attestato ufficiale di residenza redatto dalle
 autorità fiscali dell’altro Stato contraente e conformemente alla legislazione interna
 nonché alle prescrizioni dello Stato che preleva o ha prelevato l’imposta.
-
-6
+XIII. Ad art. 10 e 13
+1. Resta inteso che i redditi conseguiti in relazione con la liquidazione (totale o
+parziale) di una società o il riacquisto di proprie azioni da parte di una società sono
+trattati come redditi da azioni e non come utili di capitale. Il credito d’imposta alla
+5
 
 26
 
@@ -1342,10 +1345,6 @@ Imposte sul reddito. Conv. con i Paesi Bassi
 
 0.672.963.61
 
-XIII. Ad art. 10 e 13
-1. Resta inteso che i redditi conseguiti in relazione con la liquidazione (totale o
-parziale) di una società o il riacquisto di proprie azioni da parte di una società sono
-trattati come redditi da azioni e non come utili di capitale. Il credito d’imposta alla
 fonte è accordato per il periodo fiscale nell’arco del quale i redditi sono tassati nello
 Stato di residenza.
 2. Resta inteso che al momento dell’applicazione della tassazione di cui al paragrafo
@@ -1375,22 +1374,13 @@ d’imposta consecutivo alla succitata soluzione amichevole non imporrà aumenti
 sovraccarichi, interessi e spese per quel che concerne tale aggiustamento, se l’altro
 Stato in cui avviene la relativa riduzione d’imposta risultante da questa soluzione si
 dispensa dal pagamento degli interessi concernente questa riduzione d’imposta.
-XVI. Ad art. 267
+XVI. Ad art. 266
+
+6
+
 a)
 
-7
-
 Resta inteso che lo Stato richiedente deve sfruttare tutte le fonti d’informazione abituali previste dalla sua procedura fiscale interna prima di richiedere informazioni.
-
-Vedi anche l'Acc. amichevole qui appresso.
-
-27
-
-0.672.963.61
-
-28
-
-Doppia imposizione
 
 b)
 
@@ -1398,6 +1388,15 @@ Resta inteso che le autorità fiscali dello Stato richiedente forniscono le segu
 (i) le informazioni sufficienti per l’identificazione della persona o delle
 persone oggetto del controllo o dell’inchiesta in particolare il nome e,
 se disponibile, l’indirizzo, il conto bancario e qualsiasi altro elemento
+
+Vedi anche l’Acc. amichevole qui appresso.
+
+27
+
+0.672.963.61
+
+Doppia imposizione
+
 che faciliti l’identificazione della persona o delle persone come la data
 di nascita, lo stato civile o il codice fiscale;
 (ii) il periodo oggetto della domanda;
@@ -1406,7 +1405,6 @@ lo Stato richiedente desidera ricevere le informazioni dallo Stato richiesto;
 (iv) lo scopo fiscale per cui le informazioni sono state richieste;
 (v) il nome e, nella misura in cui sia disponibile, l’indirizzo delle persone
 in possesso delle informazioni richieste.
-
 c)
 
 Il riferimento alle informazioni «verosimilmente rilevanti» ha lo scopo di
@@ -1429,10 +1427,6 @@ f)
 Resta inteso che l’applicazione della regolamentazione dei Paesi Bassi relativa ai redditi costituisce uno degli «altri fini» ai sensi dell’ultimo periodo
 del paragrafo 2 dell’articolo 26.
 
-Imposte sul reddito. Conv. con i Paesi Bassi
-
-0.672.963.61
-
 In fede di che, i sottoscritti, debitamente autorizzati a tale scopo, hanno firmato il
 presente Protocollo.
 Fatto all’Aia, il 26 febbraio 2010, in due esemplari in lingua francese, olandese e
@@ -1448,15 +1442,17 @@ Dominik M. Alder
 
 Jan Kees de Jager
 
-29
+28
+
+Imposte sul reddito. Conv. con i Paesi Bassi
 
 0.672.963.61
 
-Doppia imposizione
-
-Accordo amichevole8
+Accordo amichevole7
 relativo all’interpretazione della lettera b) del numero XVI
-del Protocollo
+del Protocollo concernente la Convenzione del 26 febbraio 2010
+tra la Confederazione Svizzera e il Regno dei Paesi Bassi per evitare la
+doppia imposizione in materia di imposte sul reddito
 Concluso il 31 ottobre 2011
 Entrato in vigore il 31 ottobre 2011
 
@@ -1464,7 +1460,7 @@ Le autorità competenti della Confederazione Svizzera e del Regno dei Paesi Bass
 hanno concluso il seguente Accordo amichevole relativo all’interpretazione della
 lettera b) del numero XVI del Protocollo (di seguito «il Protocollo») della Convenzione tra la Confederazione Svizzera e il Regno dei Paesi Bassi per evitare la doppia
 imposizione in materia di imposte sul reddito (di seguito «la Convenzione») firmata
-il 26 febbraio 20109 all’Aia.
+il 26 febbraio 2010 all’Aia.
 Alla lettera b) del numero XVI del Protocollo sono contenute le informazioni che
 l’autorità competente dello Stato richiedente deve fornire all’autorità competente
 dello Stato richiesto in caso di richiesta di assistenza amministrativa ai sensi
@@ -1475,16 +1471,13 @@ elemento che faciliti l’identificazione della persona o delle persone come la 
 nascita, lo stato civile o il codice fiscale, nonché (v) il nome e, nella misura in cui sia
 disponibile, l’indirizzo delle persone per cui vi è motivo di ritenere che siano in
 possesso delle informazioni richieste. Alla lettera c) viene stabilito che sebbene la
-lettera b) preveda importanti requisiti procedurali volti a impedire la «fishing
-expedition», essa non deve essere interpretata in modo da ostacolare uno scambio
-effettivo di informazioni.
+lettera b) preveda importanti requisiti procedurali volti a impedire la «fishing expedition», essa non deve essere interpretata in modo da ostacolare uno scambio effettivo di informazioni.
 Pertanto, questi requisiti sono da interpretare in modo tale che sia possibile rispondere a una richiesta di assistenza amministrativa se lo Stato richiedente, oltre alle
 informazioni da fornire secondo i sottoparagrafi (ii)–(iv) della lettera b) del numero XVI del Protocollo, fornisce anche le seguenti informazioni:
 a)
 
 identifica la persona oggetto del controllo o dell’inchiesta, fermo restando
-che questa identificazione può essere effettuata anche in altro modo che
-indicandone il nome e l’indirizzo; e
+che questa identificazione può essere effettuata anche in altro modo che indicandone il nome e l’indirizzo; e
 
 b)
 
@@ -1493,20 +1486,17 @@ indica, sempre che le siano noti, il nome e l’indirizzo della persona per cui 
 
 a condizione che non si tratti di una «fishing expedition».
 
-8
-9
-
-30
+7
 
 RU 2012 4079
-RS 0.672.963.61
+
+29
 
 0.672.963.61
 
-Imposte sul reddito. Conv. con i Paesi Bassi
+Doppia imposizione
 
 Con le firme di entrambe le autorità competenti questo Accordo amichevole è applicabile dal giorno dell’entrata in vigore della Convenzione.
-
 Fatto a Berna il 31 ottobre 2011
 
 Fatto a Parigi il 25 ottobre 2011
@@ -1527,10 +1517,4 @@ per evitare le doppie imposizioni
 Direttore della politica fiscale
 internazionale
 
-31
-
-0.672.963.61
-
-32
-
-Doppia imposizione
+30
