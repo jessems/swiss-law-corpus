@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Convention de Bâle du 22 mars 1989 sur le contrôle des mouvements transfrontières de déchets dangereux et de leur élimination (avec annexes)"
 lang: "fr"
-version: "2010-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20100728/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20100728-fr-pdf-a.pdf"
+version: "2011-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20111109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20111109-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,27 +20,30 @@ Conclue à Bâle le 22 mars 1989
 Instrument de ratification déposé par la Suisse le 31 janvier 1990
 Entrée en vigueur pour la Suisse le 5 mai 1992
 
-(Etat le 28
+(Etat le 9
 
-juillet 2010)
+novembre 2011)
 
 Préambule
 Les Parties à la présente Convention,
-Conscientes des dommages que les déchets dangereux et d’autres déchets ainsi que
+conscientes des dommages que les déchets dangereux et d’autres déchets ainsi que
 les mouvements transfrontières de ces déchets risquent de causer à la santé humaine
 et à l’environnement,
-Ayant présente à l’esprit la menace croissante que représentent pour la santé humaine et l’environnement la complexité grandissante et le développement de la production de déchets dangereux et d’autres déchets et leurs mouvements transfrontières,
-Ayant également présent à l’esprit le fait que la manière la plus efficace de protéger
+ayant présente à l’esprit la menace croissante que représentent pour la santé humaine
+et l’environnement la complexité grandissante et le développement de la production
+de déchets dangereux et d’autres déchets et leurs mouvements transfrontières,
+ayant également présent à l’esprit le fait que la manière la plus efficace de protéger
 la santé humaine et l’environnement des dangers que représentent ces déchets consiste à réduire leur production au minimum du point de vue de la quantité et/ou du
 danger potentiel,
-Convaincues que les Etats devraient prendre les mesures nécessaires pour faire en
+convaincues que les Etats devraient prendre les mesures nécessaires pour faire en
 sorte que la gestion des déchets dangereux et d’autres déchets, y compris leurs mouvements transfrontières et leur élimination, soit compatible avec la protection de la
 santé humaine et de l’environnement, quel que soit le lieu où ces déchets sont éliminés,
-Notant que les Etats devraient veiller à ce que le producteur s’acquitte des obligations ayant trait au transport et à l’élimination des déchets dangereux et d’autres déchets d’une manière qui soit compatible avec la protection de l’environnement, quel
+notant que les Etats devraient veiller à ce que le producteur s’acquitte des obligations ayant trait au transport et à l’élimination des déchets dangereux et d’autres déchets d’une manière qui soit compatible avec la protection de l’environnement, quel
 que soit le lieu où ils sont éliminés,
-Reconnaissant pleinement que tout Etat possède le droit souverain d’interdire l’entrée ou l’élimination de déchets dangereux et d’autres déchets d’origine étrangère
-sur son territoire,
-Reconnaissant également le sentiment croissant favorable à l’interdiction des mouvements transfrontières de déchets dangereux et de leur élimination dans d’autres
+reconnaissant pleinement que tout Etat possède le droit souverain d’interdire l’entrée
+ou l’élimination de déchets dangereux et d’autres déchets d’origine étrangère sur son
+territoire,
+reconnaissant également le sentiment croissant favorable à l’interdiction des mouvements transfrontières de déchets dangereux et de leur élimination dans d’autres
 Etats, en particulier dans les pays en développement,
 
 RO 1992 1125
@@ -51,35 +54,36 @@ RO 1992 1125
 
 Protection de l’équilibre écologique
 
-Convaincues que les déchets dangereux et d’autres déchets devraient, dans toute la
+convaincues que les déchets dangereux et d’autres déchets devraient, dans toute la
 mesure où cela est compatible avec une gestion écologiquement rationnelle et efficace, être éliminés dans l’Etat où ils ont été produits,
-Conscientes également que les mouvements transfrontières de ces déchets de l’Etat
+conscientes également que les mouvements transfrontières de ces déchets de l’Etat
 de leur production vers tout autre Etat ne devraient être autorisés que lorsqu’ils sont
 réalisés dans des conditions ne présentant aucun danger pour la santé humaine et
 l’environnement et conformes aux dispositions de la présente Convention,
-Considérant que le contrôle accru des mouvements transfrontières de déchets dangereux et d’autres déchets encouragera une gestion écologiquement rationnelle de ces
+considérant que le contrôle accru des mouvements transfrontières de déchets dangereux et d’autres déchets encouragera une gestion écologiquement rationnelle de ces
 déchets et une réduction du volume des mouvements transfrontières correspondants,
-Convaincues que les Etats devraient prendre des mesures pour assurer un échange
+convaincues que les Etats devraient prendre des mesures pour assurer un échange
 approprié d’informations et un contrôle effectif des mouvements transfrontières de
 déchets dangereux et d’autres déchets en provenance et à destination de ces Etats,
-Notant qu’un certain nombre d’accords internationaux et régionaux ont porté sur la
+notant qu’un certain nombre d’accords internationaux et régionaux ont porté sur la
 question de la protection et de la préservation de l’environnement lorsqu’il y a transit de marchandises dangereuses,
-Tenant compte de la Déclaration de la Conférence des Nations Unies sur l’environnement (Stockholm, 1972), des Lignes directrices et Principes du Caire concernant
+tenant compte de la Déclaration de la Conférence des Nations Unies sur l’environnement (Stockholm, 1972), des Lignes directrices et Principes du Caire concernant
 la gestion écologiquement rationnelle des déchets dangereux, adoptés par le Conseil
 d’administration du Programme des Nations Unies pour l’environnement (PNUE)
 par sa décision 14/30 du 17 juin 1987, des recommandations du Comité d’experts
 des Nations Unies en matière de transport des marchandises dangereuses (formulées
 en 1957 et mises à jour tous les deux ans), des recommandations, déclarations, instruments et règlements pertinents adoptés dans le cadre du système des Nations
 Unies ainsi que des travaux et études effectués par d’autres organisations internationales et régionales,
-Conscientes de l’esprit, des principes, des buts et des fonctions de la Charte mondiale de la nature adoptée par l’Assemblée générale des Nations Unies à sa trenteseptième session (1982) en tant que règle d’éthique concernant la protection de
+conscientes de l’esprit, des principes, des buts et des fonctions de la Charte mondiale
+de la nature adoptée par l’Assemblée générale des Nations Unies à sa trenteseptième session (1982) en tant que règle d’éthique concernant la protection de
 l’environnement humain et la conservation des ressources naturelles,
-Affirmant que les Etats sont tenus de s’acquitter de leurs obligations internationales
+affirmant que les Etats sont tenus de s’acquitter de leurs obligations internationales
 concernant la protection de la santé humaine ainsi que la protection et la sauvegarde
 de l’environnement et sont responsables à cet égard conformément au droit international,
-Reconnaissant que, dans le cas d’une violation substantielle des dispositions de la
+reconnaissant que, dans le cas d’une violation substantielle des dispositions de la
 présente Convention ou de tout protocole y relatif, les dispositions pertinentes du
 droit international des traités s’appliqueront,
-Conscientes que la nécessité de continuer à mettre au point et à appliquer des techniques peu polluantes et écologiquement rationnelles, des mesures de recyclage et
+conscientes que la nécessité de continuer à mettre au point et à appliquer des techniques peu polluantes et écologiquement rationnelles, des mesures de recyclage et
 des systèmes appropriés de maintenance et de gestion en vue de réduire au minimum
 la production de déchets dangereux et d’autres déchets,
 
@@ -90,25 +94,24 @@ et de leur élimination
 
 0.814.05
 
-Conscientes également du fait que la communauté internationale est de plus en plus
+conscientes également du fait que la communauté internationale est de plus en plus
 préoccupée par la nécessité de contrôler rigoureusement les mouvements transfrontières de déchets dangereux et d’autres déchets et par la nécessité de réduire dans la
 mesure du possible ces mouvements au minimum,
-Préoccupées par le problème du trafic transfrontière illicite de déchets dangereux, et
+préoccupées par le problème du trafic transfrontière illicite de déchets dangereux, et
 d’autres déchets,
-Tenant compte aussi de ce que les pays en développement n’ont que des capacités
+tenant compte aussi de ce que les pays en développement n’ont que des capacités
 limitées de gestion des déchets dangereux et d’autres déchets,
-Reconnaissant qu’il est nécessaire de promouvoir le transfert, surtout vers les pays
-en développement, de techniques destinées à assurer une gestion rationnelle des
-déchets dangereux et d’autres déchets produits localement, dans l’esprit des Lignes
-directrices du Caire et de la décision 14/16 du Conseil d’administration du PNUE
-sur la promotion du transfert des techniques de protection de l’environnement,
-Reconnaissant également que les déchets dangereux et d’autres déchets devraient
-être transportés conformément aux conventions et recommandations internationales
+reconnaissant qu’il est nécessaire de promouvoir le transfert, surtout vers les pays en
+développement, de techniques destinées à assurer une gestion rationnelle des déchets
+dangereux et d’autres déchets produits localement, dans l’esprit des Lignes directrices du Caire et de la décision 14/16 du Conseil d’administration du PNUE sur la
+promotion du transfert des techniques de protection de l’environnement,
+reconnaissant également que les déchets dangereux et d’autres déchets devraient être
+transportés conformément aux conventions et recommandations internationales
 pertinentes,
-Convaincues également que les mouvements transfrontières de déchets dangereux et
+convaincues également que les mouvements transfrontières de déchets dangereux et
 d’autres déchets ne devraient être autorisés que si le transport et l’élimination finale
 de ces déchets sont écologiquement rationnels,
-Déterminées à protéger par un contrôle strict la santé humaine et l’environnement
+déterminées à protéger par un contrôle strict la santé humaine et l’environnement
 contre les effets nocifs qui peuvent résulter de la production et de la gestion des
 déchets dangereux et d’autres déchets,
 sont convenues de ce qui suit:
@@ -1573,8 +1576,13 @@ moyens de caractériser les dangers que ces types de déchets peuvent présenter
 l’homme ou l’environnement. Des épreuves normalisées ont été mises au point pour
 des substances et matières pures. De nombreux pays membres ont élaboré des tests
 nationaux que l’on peut appliquer aux matières destinées à être éliminées par les
-opérations figurant à l’annexe III à la Convention en vue de décider si ces matières
+opérations figurant à l’annexe I4 à la Convention en vue de décider si ces matières
 présentent une quelconque des caractéristiques énumérées dans la présente Annexe.
+
+4
+
+Le renvoi a été adapté en application de l’art. 12 al. 2 de la Loi du 18 juin 2004 sur les
+publications officielles (RS 170.512).
 
 29
 
@@ -1930,7 +1938,7 @@ arbitral qui l’a rendue, ou, si ce dernier ne peut en être saisi, à un autre
 
 Protection de l’équilibre écologique
 
-Annexe VIII4
+Annexe VIII5
 
 Liste A
 Les déchets qui figurent dans la présente annexe sont considérés comme des déchets
@@ -1939,7 +1947,7 @@ d’un déchet dans la présente annexe n’exclut pas le recours à l’annexe 
 démontrer que ledit déchet n’est pas dangereux.
 A1
 
-Déchets métalliques et déchets métallifères
+Déchets de métaux et déchets contentant des métaux
 
 A1010
 
@@ -1986,7 +1994,7 @@ Boues de galvanisation
 
 à l’exception des déchets de ce type inscrits sur la liste B.
 
-4
+5
 
 38
 
@@ -2044,7 +2052,7 @@ Catalyseurs usagés à base de chlorure de cuivre et de cyanure de cuivre
 A1150
 
 Cendres de métaux précieux provenant de l’incinération de circuits
-imprimés ne figurant pas sur la liste B5
+imprimés ne figurant pas sur la liste B6
 
 A1160
 
@@ -2061,17 +2069,17 @@ l’annexe I dans une proportion qui les rend dangereux
 
 A1180
 
-Assemblages électriques et électroniques usagés ou sous forme de débris6
+Assemblages électriques et électroniques usagés ou sous forme de débris7
 contenant des éléments tels que les accumulateurs et autres piles figurant
 sur la liste A, les interrupteurs à mercure, les verres provenant de tubes
 cathodiques, les autres verres activés, les condensateurs à PCB, ou contaminés par les constituants figurant à l’annexe I (comme le cadmium, le
 mercure, le plomb, les diphényles polychlorés, etc.) dans une proportion
 telle qu’ils présentent l’une des caractéristiques de danger énumérées à
-l’annexe III [voir rubrique correspondante de la liste B (B1110)]7
+l’annexe III [voir rubrique correspondante de la liste B (B1110)]8
 
-2
 6
 7
+8
 
 Il est à noter que la rubrique correspondante de la liste B (B1160) ne prévoit pas
 d’exceptions.
@@ -2088,7 +2096,7 @@ Protection de l’équilibre écologique
 A1190
 
 Déchets de câbles métalliques revêtus de matières plastiques ou isolés par
-des matières plastiques, ou contaminés par du goudron, des PCB8, du
+des matières plastiques, ou contaminés par du goudron, des PCB9, du
 plomb, du cadmium, d’autres composés organohalogénés ou d’autres
 constituants de l’Annexe I au point de présenter les caractéristiques de
 l’Annexe III
@@ -2168,7 +2176,7 @@ A3070
 Déchets de phénols et composés phénolés, y compris les chlorophénols,
 sous forme de liquides ou de boues
 
-8
+9
 
 40
 
@@ -2236,7 +2244,7 @@ Déchets, substances et articles contenant, consistant en, ou contaminés par
 des biphényles polychlorés (PCB), des terphényles polychlorés (PCT),
 du naphtalène polychloré (PCN) ou des biphényles polybromés (PBB),
 y compris tout composé polybromé analogue ayant une concentration
-égale ou supérieure à 50 mg/kg9
+égale ou supérieure à 50 mg/kg10
 
 A3190
 
@@ -2244,7 +2252,7 @@ Déchets bitumineux (à l’exclusion des ciments asphaltiques) provenant du
 raffinage, de la distillation et de tout traitement pyrolitique de matières
 organiques
 
-9
+10
 
 Le taux de 50 mg/kg est considéré comme un niveau pratique sur le plan international
 pour tous les déchets. Cependant, plusieurs pays ont individuellement fixé des niveaux
@@ -2283,13 +2291,13 @@ A4030
 
 Déchets issus de la production, de la préparation et de l’utilisation de
 biocides et de produits phytopharmaceutiques, y compris les déchets de
-pesticides et d’herbicides non conformes aux spécifications, périmés10 ou
+pesticides et d’herbicides non conformes aux spécifications, périmés11 ou
 impropres à l’usage initialement prévu
 
 A4040
 
 Déchets issus de la fabrication, de la préparation et de l’utilisation de
-produits chimiques destinés à la préservation du bois11
+produits chimiques destinés à la préservation du bois12
 
 A4050
 
@@ -2326,8 +2334,8 @@ Déchets provenant des installations industrielles antipollution d’épuration
 des rejets gazeux industriels, à l’exception de ceux qui figurent sur la liste
 B
 
-10
 11
+12
 
 42
 
@@ -2361,7 +2369,7 @@ caractéristiques de danger figurant à l’annexe III
 A4140
 
 Déchets consistant en, ou contenant des produits chimiques non
-conformes aux spécifications ou périmés12, appartenant aux catégories de
+conformes aux spécifications ou périmés13, appartenant aux catégories de
 l’annexe I et ayant les caractéristiques de danger figurant à l’annexe III
 
 A4150
@@ -2374,7 +2382,7 @@ A4160
 Charbon actif usagé ne figurant pas sur la liste B
 [voir rubrique correspondante de la liste B (B2060)]
 
-12
+13
 
 Ils sont dits «périmés» pour n’avoir pas été utilisés dans les délais recommandés par le
 fabricant.
@@ -2385,7 +2393,7 @@ fabricant.
 
 Protection de l’équilibre écologique
 
-Annexe IX13
+Annexe IX14
 
 Liste B
 Les déchets qui figurent dans la présente annexe ne sont pas couverts par l’al. a) du
@@ -2431,7 +2439,7 @@ alliages, sous forme finie (feuilles, tôles, poutrelles, barres/tiges, etc.):
 – débris de béryllium
 – débris de cadmium
 
-13
+14
 
 44
 
@@ -2449,7 +2457,7 @@ et à l’acide)
 – débris de tellure
 B1030
 
-Métaux réfractaires contenant des résidus
+Résidus contenant des métaux réfractaires
 
 B1031
 
@@ -2469,7 +2477,7 @@ B1050
 
 Débris de métaux non-ferreux mélangés (fractions lourdes) dépourvus
 de constituants figurant à l’annexe I à des concentrations telles qu’ils
-présentent l’une des caractéristiques de danger figurant à l’annexe III14
+présentent l’une des caractéristiques de danger figurant à l’annexe III15
 
 B1060
 
@@ -2488,7 +2496,7 @@ B1080
 Cendres et résidus de zinc, y compris résidus d’alliages de zinc sous forme
 dispersible, sauf s’ils contiennent des constituants de l’annexe I à des
 concentrations telles qu’ils puissent avoir l’une des caractéristiques de
-danger figurant à l’annexe III15
+danger figurant à l’annexe III16
 
 B1090
 
@@ -2503,9 +2511,9 @@ de l’affinage des métaux:
 – Mattes de galvanisation
 – Ecumes et laitiers de zinc
 
-14
-
 15
+
+16
 
 Il est à noter que même en cas de faible niveau de contamination initiale par des
 constituants figurant à l’annexe I, les traitements ultérieurs, y compris le recyclage,
@@ -2539,16 +2547,16 @@ un affinage ultérieur
 – Scories d’étain contenant du tantale, contenant moins de 0,5 % d’étain
 B1110
 
-16
 17
 18
+19
 
 46
 
 Assemblages électriques et électroniques:
 – Assemblages électroniques constitués uniquement de métaux ou
 d’alliages
-– Déchets et débris d’assemblages électriques et électroniques16
+– Déchets et débris d’assemblages électriques et électroniques17
 (y compris les circuits imprimés) ne contenant pas d’éléments tels que
 les accumulateurs et autres piles mentionnés sur la liste A, les interrupteurs au mercure, les verres de tubes cathodiques, les autres verres
 activés, et les condensateurs au PCB, ou non contaminés par les
@@ -2557,8 +2565,8 @@ polychlorobiphényles, etc.) ou purifiés de ces constituants, au point de
 ne présenter aucune des caractéristiques figurant à l’annexe III [voir
 rubrique correspondante de la liste A (A1180)]
 – Assemblages électriques et électroniques (y compris circuits imprimés,
-composants et fils électriques) destinés à une réutilisation directe17 et
-non au recyclage ou à l’élimination définitive18
+composants et fils électriques) destinés à une réutilisation directe18 et
+non au recyclage ou à l’élimination définitive19
 
 Cette rubrique n’inclut pas les débris provenant de la production des générateurs
 électriques.
@@ -2761,9 +2769,10 @@ ne figurant pas sur la liste A [voir rubrique correspondante sur la liste A
 
 B2060
 
-Charbon actif usagé provenant du traitement de l’eau potable, de procédés
-de l’industrie alimentaire et de la production de vitamines [voir rubrique
-correspondante de la liste A (A4160)]
+Charbon actif usagé, ne contenant pas d'élements de l'annexe I dans un
+proportion telle qu'ils présentent des caractéristiques de l'annexe III, par
+exemple, charbon actif provenant du traitement de l’eau potable, de procédés de l’industrie alimentaire et de la production de vitamines [voir
+rubrique correspondante de la liste A (A4160)]
 
 B2070
 
@@ -2801,7 +2810,7 @@ rubrique correspondante de la liste A – A4090)
 B2130
 
 Matières bitumineuses (déchets d’asphalte) provenant de la construction et
-de l’entretien des routes ne contenant pas de goudron19 (voir la rubrique
+de l’entretien des routes ne contenant pas de goudron20 (voir la rubrique
 correspondante de la liste A A3200)
 
 B3
@@ -2816,13 +2825,11 @@ Matières plastiques ou matières plastiques composées ci-après, à
 condition qu’elles ne soient pas mélangées avec d’autres déchets et
 qu’elles soient préparées selon certaines spécifications:
 – Déchets plastiques de polymères et copolymères non halogénés
-comprenant, mais non limités à20:
+comprenant, mais non limités à21:
 – éthylène
-– styrène
-– polypropylène
 
-19
 20
+21
 
 La concentration de benzo[a]pyrène ne devrait pas être égale ou supérieure à 50 mg/kg.
 Il est entendu que ces déchets sont entièrement polymérisés.
@@ -2833,6 +2840,8 @@ Il est entendu que ces déchets sont entièrement polymérisés.
 
 Protection de l’équilibre écologique
 
+– styrène
+– polypropylène
 – térephtalate de polyéthylène
 – acrylonitrile
 – butadiène
@@ -2857,7 +2866,7 @@ Protection de l’équilibre écologique
 – résines époxydes
 – résines alkydes
 – polyamides
-– Déchets de polymères fluorés21:
+– Déchets de polymères fluorés22:
 – perfluoroéthylène/propylène (FEP)
 – alcane alcoxyle perfluoré
 – tétrafluoroéthylène/éther de vinyle perfluoré (PFA)
@@ -2871,10 +2880,8 @@ Matières ci-après, à condition qu’elles ne soient pas mélangées avec des
 déchets dangereux:
 – Déchets et débris de papier ou de carton provenant:
 – de papiers ou cartons écrus ou de papiers ou cartons ondulés
-– d’autres papiers ou cartons obtenus principalement à partir de pâtes
-chimiques blanchies, non colorés dans la masse
 
-21
+22
 
 50
 
@@ -2888,6 +2895,8 @@ et de leur élimination
 
 0.814.05
 
+– d’autres papiers ou cartons obtenus principalement à partir de pâtes
+chimiques blanchies, non colorés dans la masse
 – de papiers ou cartons obtenus essentiellement à partir de pâtes
 mécaniques (par exemple journaux, périodiques et imprimés
 similaires)
@@ -2929,14 +2938,14 @@ les effilochés) de ramie et d’autres fibres textiles végétales,
 non dénommés ni compris ailleurs
 – Déchets (y compris les déchets de fils, blousses et effilochés)
 – de fibres synthétiques
-– de fibres artificielles
-– Articles de friperie
 51
 
 0.814.05
 
 Protection de l’équilibre écologique
 
+– de fibres artificielles
+– Articles de friperie
 – Chiffons, ficelles, cordes et cordages en matières textiles sous forme de
 déchets ou d’articles hors d’usage
 – triés
@@ -3071,7 +3080,7 @@ piles figurant sur la liste A
 
 Protection de l’équilibre écologique
 
-Champ d’application le 28 juillet 201022
+Champ d’application le 9 novembre 201123
 Etats parties
 
 Ratification
@@ -3149,7 +3158,7 @@ Chili*
 2 juillet
 11 août
 
-22
+23
 
 54
 
@@ -3260,9 +3269,9 @@ Entrée en vigueur
 1999
 1992
 
-RO 1992 1161, 2004 1185, 2005 5009, 2007 5091 et 2010 3537.
+RO 1992 1161, 2004 1185, 2005 5009, 2007 5091, 2010 3537 et 2012 437.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 Contrôle des mouvements transfrontières de déchets dangereux
 et de leur élimination
@@ -3275,8 +3284,8 @@ Déclaration de
 succession (S)
 
 Chine
-Hong Konga
-Macaob
+Hong Kong a
+Macao b
 Chypre
 Colombie*
 Comores
@@ -3510,6 +3519,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Iraq
 Irlande
 Islande
 Israël
@@ -3522,6 +3532,7 @@ Kenya
 Kirghizistan
 Kiribati
 Koweït
+Laos
 Lesotho
 Lettonie
 Liban*
@@ -3552,9 +3563,8 @@ Namibie
 Nauru
 Népal
 Nicaragua
-Niger
-Nigéria
 
+2 mai
 7 février
 28 juin
 14 décembre
@@ -3567,6 +3577,7 @@ Nigéria
 13 août
 7 septembre
 11 octobre
+21 septembre
 31 mai
 14 avril
 21 décembre
@@ -3597,13 +3608,12 @@ Nigéria
 12 novembre
 15 octobre
 3 juin
-17 juin
-13 mars
 
 56
 
 Entrée en vigueur
 
+2011 A
 1994
 1995 A
 1994
@@ -3616,6 +3626,7 @@ Entrée en vigueur
 1996 A
 2000 A
 1993
+2010 A
 2000 A
 1992 A
 1994
@@ -3646,9 +3657,8 @@ Entrée en vigueur
 2001 A
 1996 A
 1997 A
-1998 A
-1991
 
+31 juillet
 8 mai
 26 septembre
 14 mars
@@ -3661,6 +3671,7 @@ Entrée en vigueur
 11 novembre
 6 décembre
 9 janvier
+20 décembre
 29 août
 13 juillet
 21 mars
@@ -3691,9 +3702,8 @@ Entrée en vigueur
 10 février
 13 janvier
 1er septembre
-15 septembre
-5 mai
 
+2011
 1994
 1995
 1995
@@ -3706,6 +3716,7 @@ Entrée en vigueur
 1996
 2000
 1994
+2010
 2000
 1992
 1995
@@ -3736,8 +3747,6 @@ Entrée en vigueur
 2002
 1997
 1997
-1998
-1992
 
 Contrôle des mouvements transfrontières de déchets dangereux
 et de leur élimination
@@ -3749,12 +3758,15 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Niger
+Nigéria
 Norvège*
-Nouvelle-Zélanded
+Nouvelle-Zélande d
 Oman
 Ouganda
 Ouzbékistan
 Pakistan
+Palaos
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
@@ -3786,19 +3798,19 @@ Seychelles
 Singapour*
 Slovaquie
 Slovénie
+Somalie
 Soudan
 Sri Lanka
-Suède
-Suisse
-Syrie
-Swaziland
 
+17 juin
+13 mars
 2 juillet
 20 décembre
 8 février
 11 mars
 7 février
 26 juillet
+8 septembre
 22 février
 1er septembre
 28 septembre
@@ -3830,23 +3842,23 @@ Swaziland
 2 janvier
 28 mai
 7 octobre
+26 juillet
 9 janvier
 28 août
-2 août
-31 janvier
-22 janvier
-8 août
 
 0.814.05
 
 Entrée en vigueur
 
+1998 A
+1991
 1990
 1994
 1995 A
 1999 A
 1996 A
 1994 A
+2011 A
 1991
 1995 A
 1995 A
@@ -3878,19 +3890,19 @@ Entrée en vigueur
 1996 A
 1993 S
 1993 A
+2010 A
 2006 A
 1992 A
-1991
-1990
-1992
-2005 A
 
+15 septembre
+5 mai
 5 mai
 20 mars
 9 mai
 9 juin
 7 mai
 24 octobre
+7 décembre
 5 mai
 30 novembre
 27 décembre
@@ -3922,19 +3934,19 @@ Entrée en vigueur
 1er avril
 1er janvier
 5 janvier
+24 octobre
 9 avril
 26 novembre
-5 mai
-5 mai
-5 mai
-6 novembre
 
+1998
+1992
 1992
 1995
 1995
 1999
 1996
 1994
+2011
 1992
 1995
 1995
@@ -3966,12 +3978,9 @@ Entrée en vigueur
 1996
 1993
 1994
+2010
 2006
 1992
-1992
-1992
-1992
-2005
 57
 
 0.814.05
@@ -3985,6 +3994,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Suède
+Suisse
+Suriname
+Syrie
+Swaziland
 Tanzanie
 Tchad
 Thaïlande
@@ -4002,6 +4016,11 @@ Vietnam
 Yémen
 Zambie
 
+2 août
+31 janvier
+20 septembre
+22 janvier
+8 août
 7 avril
 10 mars
 24 novembre
@@ -4034,6 +4053,11 @@ e
 
 Entrée en vigueur
 
+1991
+1990
+2011 A
+1992
+2005 A
 1993 A
 2004 A
 1997
@@ -4051,6 +4075,11 @@ Entrée en vigueur
 1996 A
 1994 A
 
+5 mai
+5 mai
+19 décembre
+5 mai
+6 novembre
 6 juillet
 8 juin
 22 février
@@ -4068,6 +4097,11 @@ Entrée en vigueur
 21 mai
 13 février
 
+1992
+1992
+2011
+1992
+2005
 1993
 2004
 1998

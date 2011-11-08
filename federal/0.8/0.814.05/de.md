@@ -4,8 +4,8 @@ sr: "0.814.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125"
 title: "Basler Übereinkommen vom 22. März 1989 über die Kontrolle der grenzüberschreitenden Verbringung gefährlicher Abfälle und ihrer Entsorgung (mit Anlagen)"
 lang: "de"
-version: "2010-07-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20100728/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20100728-de-pdf-a.pdf"
+version: "2011-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/1125_1125_1125/20111109/de/pdf-a/fedlex-data-admin-ch-eli-cc-1992-1125_1125_1125-20111109-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Basel am 22. März 1989
 Schweizerische Ratifikationsurkunde hinterlegt am 31. Januar 1990
 In Kraft getreten für die Schweiz am 5. Mai 1992
 
-(Stand am 28. Juli 2010)
+(Stand am 9. November 2011)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens
@@ -1972,7 +1972,7 @@ verunreinigt sind, dass sie eine der in Anlage III festgelegten Eigenschaften au
 A1190
 
 Altmetallkabel, die mit Kunststoffen ummantelt oder isoliert sind, welche
-Kohlenteer, PCB5, Blei, Cadmium, andere organische Halogenverbindungen oder in Anlage I genannte Bestandteile in solchen Mengen enthalten
+Kohlenteer, PCB6, Blei, Cadmium, andere organische Halogenverbindungen oder in Anlage I genannte Bestandteile in solchen Mengen enthalten
 oder damit in einem solchen Ausmass verunreinigt sind, dass sie in Anlage III festgelegte Eigenschaften aufweisen
 
 4
@@ -2292,9 +2292,9 @@ B1010
 Abfälle aus Metallen und Metalllegierungen in metallischer nichtdisperser Form:
 – Edelmetalle (Gold, Silber, Platingruppe, jedoch nicht Quecksilber)
 – Eisen- und Stahlschrott
+– Chromschrott
 – Kupferschrott
 – Nickelschrott
-– Chromschrott
 – Aluminiumschrott
 – Zinkschrott
 – Zinnschrott
@@ -2744,7 +2744,7 @@ Pappe
 daraus bestehende Pappe (beispielsweise Zeitungen, Zeitschriften
 und ähnliche Drucksachen)
 – andere, einschliesslich, aber nicht begrenzt auf:
-i) Pappe (Karton)
+i) geklebte/laminierte Pappe (Karton)
 ii) nicht sortierter Ausschuss
 
 B3030
@@ -2931,7 +2931,7 @@ Gefährliche Abfälle. Grenzüberschreitende Verbringung und Entsorgung
 
 0.814.05
 
-Geltungsbereich am 28. Juli 201020
+Geltungsbereich am 9. November 201120
 Vertragsstaaten
 
 Ratifikation
@@ -3115,9 +3115,9 @@ Dominica
 
 20
 
-AS 1992 1164, 2004 1185, 2005 5009, 2007 5091 und 2010 3537.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 1992 1164, 2004 1185, 2005 5009, 2007 5091, 2010 3537 und 2011 437. Eine
+aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+(http://www.eda.admin.ch/vertraege).
 
 55
 
@@ -3154,6 +3154,7 @@ Guyana
 Honduras
 Indien
 Indonesien*
+Irak
 Iran
 Irland
 Island
@@ -3214,6 +3215,8 @@ Kongo (Kinshasa)
 24. Juni
 1992
 20. September 1993 B
+2. Mai
+2011 B
 5. Januar
 1993 B
 7. Februar
@@ -3293,6 +3296,8 @@ Kongo (Kinshasa)
 1996
 22. September 1992
 19. Dezember 1993
+31. Juli
+2011
 5. April
 1993
 8. Mai
@@ -3349,6 +3354,7 @@ Korea (Süd-)
 Kroatien
 Kuba*
 Kuwait
+Laos
 Lesotho
 Lettland
 Libanon*
@@ -3386,8 +3392,6 @@ Nigeria
 Norwegen*
 Oman
 Österreich
-Pakistan
-Panama
 
 10. Juli
 2008 B
@@ -3399,6 +3403,7 @@ Panama
 1994 B
 11. Oktober
 1993
+21. September 2010 B
 31. Mai
 2000 B
 14. April
@@ -3465,10 +3470,6 @@ Panama
 1995 B
 12. Januar
 1993
-26. Juli
-1994 B
-22. Februar
-1991
 
 8. Oktober
 2008
@@ -3480,6 +3481,7 @@ Panama
 1995
 9. Januar
 1994
+20. Dezember 2010
 29. August
 2000
 13. Juli
@@ -3546,10 +3548,6 @@ Panama
 1995
 12. April
 1993
-24. Oktober
-1994
-5. Mai
-1992
 57
 
 0.814.05
@@ -3564,6 +3562,9 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Pakistan
+Palau
+Panama
 Papua-Neuguinea
 Paraguay
 Peru
@@ -3584,6 +3585,7 @@ Seychellen
 Singapur*
 Slowakei
 Slowenien
+Somalia
 Spanien*
 Sri Lanka
 St. Kitts und Nevis*
@@ -3591,6 +3593,7 @@ St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
+Suriname
 Swasiland
 Syrien
 Tansania
@@ -3603,12 +3606,12 @@ Tschechische Republik
 Tunesien
 Türkei
 Turkmenistan
-Uganda
-Ukraine
-Ungarn
-Uruguay*
-Usbekistan
 
+26. Juli
+1994 B
+8. September 2011 B
+22. Februar
+1991
 1. September 1995 B
 28. September 1995 B
 23. November 1993 B
@@ -3644,6 +3647,8 @@ Usbekistan
 1993 N
 7. Oktober
 1993 B
+26. Juli
+2010 B
 7. Februar
 1994
 28. August
@@ -3655,6 +3660,7 @@ Usbekistan
 1994 B
 9. Januar
 2006 B
+20. September 2011 B
 8. August
 2005 B
 22. Januar
@@ -3676,16 +3682,12 @@ Usbekistan
 22. Juni
 1994
 25. September 1996 B
-11. März
-1999 B
-8. Oktober
-1999 B
-21. Mai
-1990
-20. Dezember 1991
-7. Februar
-1996 B
 
+24. Oktober
+1994
+7. Dezember 2011
+5. Mai
+1992
 30. November 1995
 27. Dezember 1995
 21. Februar
@@ -3724,6 +3726,8 @@ Usbekistan
 1993
 5. Januar
 1994
+24. Oktober
+2010
 8. Mai
 1994
 26. November 1992
@@ -3736,6 +3740,7 @@ Usbekistan
 1994
 9. April
 2006
+19. Dezember 2011
 6. November 2005
 5. Mai
 1992
@@ -3756,16 +3761,6 @@ Usbekistan
 1996
 20. September 1994
 24. Dezember 1996
-9. Juni
-1999
-6. Januar
-2000
-5. Mai
-1992
-5. Mai
-1992
-7. Mai
-1996
 
 58
 
@@ -3781,6 +3776,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Uganda
+Ukraine
+Ungarn
+Uruguay*
+Usbekistan
 Venezuela*
 Vereinigte Arabische Emirate
 Vereinigtes Königreich*
@@ -3793,6 +3793,15 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+11. März
+1999 B
+8. Oktober
+1999 B
+21. Mai
+1990
+20. Dezember 1991
+7. Februar
+1996 B
 3. März
 1998
 17. November 1992
@@ -3810,6 +3819,16 @@ Zypern
 2006 B
 17. September 1992
 
+9. Juni
+1999
+6. Januar
+2000
+5. Mai
+1992
+5. Mai
+1992
+7. Mai
+1996
 1. Juni
 1998
 15. Februar
@@ -3841,10 +3860,9 @@ e
 
 Vorbehalte und Erklärungen
 Einwendungen
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
-und englischen Texte können auf der Internetseite der Vereinten Nationen:
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
 http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern, bezogen werden.
+Staatsverträge, 3003 Bern bezogen werden.
 Vom 30. Okt. 1995 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
 China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereink. seit dem
