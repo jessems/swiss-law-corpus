@@ -4,21 +4,21 @@ sr: "0.672.963.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/724"
 title: "Abkommen vom 26. Februar 2010 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich der Niederlande zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und zur Vermeidung von Steuerbetrug und Steuerflucht (mit Prot. und Verständigungsvereinbarung)"
 lang: "de"
-version: "2011-10-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/724/20111031/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-724-20111031-de-pdf-a.pdf"
+version: "2011-11-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/724/20111109/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-724-20111109-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.672.963.61
 
-Übersetzung1
+Übersetzung
 
 Abkommen
 zwischen der Schweizerischen Eidgenossenschaft und dem
 Königreich der Niederlande zur Vermeidung der Doppelbesteuerung
 auf dem Gebiet der Steuern vom Einkommen
 Abgeschlossen am 26. Februar 2010
-Von der Bundesversammlung genehmigt am 17. Juni 20112
+Von der Bundesversammlung genehmigt am 17. Juni 20111
 In Kraft getreten durch Notenaustausch am 9. November 2011
 
 (Stand am 9. November 2011)
@@ -28,8 +28,8 @@ und
 die Regierung des Königreichs der Niederlande
 vom Wunsch geleitet, das bestehende Abkommen zwischen der Schweizerischen
 Eidgenossenschaft und dem Königreich der Niederlande zur Vermeidung der Doppelbesteuerung auf dem Gebiet der Steuern vom Einkommen und vom Vermögen
-und das dazugehörige Protokoll, unterzeichnet am 12. November 19513 in Den
-Haag, ergänzt durch das am 12. November 1951 in Den Haag unterzeichnete Zusatzprotokoll und abgeändert durch das am 22. Juni 19664 in Den Haag unterzeichnete
+und das dazugehörige Protokoll, unterzeichnet am 12. November 19512 in Den
+Haag, ergänzt durch das am 12. November 1951 in Den Haag unterzeichnete Zusatzprotokoll und abgeändert durch das am 22. Juni 19663 in Den Haag unterzeichnete
 Zusatzabkommen, durch ein neues Abkommen zu ersetzen,
 haben Folgendes vereinbart:
 
@@ -48,15 +48,16 @@ Unter das Abkommen fallende Steuern
 1. Dieses Abkommen gilt, ohne Rücksicht auf die Art der Erhebung, für Steuern
 vom Einkommen, die für Rechnung eines Vertragsstaates oder seiner politischen
 Unterabteilungen oder lokalen Körperschaften erhoben werden.
-
+2. Als Steuern vom Einkommen gelten alle Steuern, die vom Gesamteinkommen
+oder von Teilen des Einkommens erhoben werden, einschliesslich der Steuern vom
+Gewinn aus der Veräusserung beweglichen oder unbeweglichen Vermögens, der
+Lohnsummensteuern sowie der Steuern vom Vermögenszuwachs.
 AS 2011 4967; BBl 2010 5787
 1
-Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-2
 AS 2011 4965
-3
+2
 AS 1952 179
-4
+3
 AS 1966 1630
 
 1
@@ -65,10 +66,6 @@ AS 1966 1630
 
 Doppelbesteuerung
 
-2. Als Steuern vom Einkommen gelten alle Steuern, die vom Gesamteinkommen
-oder von Teilen des Einkommens erhoben werden, einschliesslich der Steuern vom
-Gewinn aus der Veräusserung beweglichen oder unbeweglichen Vermögens, der
-Lohnsummensteuern sowie der Steuern vom Vermögenszuwachs.
 3. Zu den bestehenden Steuern, für die das Abkommen gilt, gehören insbesondere:
 a)
 
@@ -114,10 +111,6 @@ Königreichs der Niederlande, einschliesslich der Hoheitsgewässer sowie der
 ausserhalb der Hoheitsgewässer liegenden Gebiete, in denen die Niederlande
 in Übereinstimmung mit dem Völkerrecht die Gerichtsbarkeit oder Hoheitsrechte ausüben;
 
-Steuern vom Einkommen. Abk. mit den Niederlanden
-
-0.672.963.61
-
 c)
 
 bedeutet der Ausdruck «Schweiz» die Schweizerische Eidgenossenschaft;
@@ -125,6 +118,11 @@ bedeutet der Ausdruck «Schweiz» die Schweizerische Eidgenossenschaft;
 d)
 
 umfasst der Ausdruck «Person» natürliche Personen, Gesellschaften und andere Personenvereinigungen;
+
+Vermeidung der Doppelbesteuerung auf dem Gebiet
+der Steuern vom Einkommen. Abk. mit den Niederlanden
+
+0.672.963.61
 
 e)
 
@@ -138,8 +136,8 @@ Unternehmen, das von einer im anderen Vertragsstaat ansässigen Person betrieben
 
 g)
 
-bedeutet der Ausdruck «internationaler Verkehr» jede Beförderung mit einem Seeschiff oder Luftfahrzeug, das von einem Unternehmen mit tatsächlicher Geschäftsleitung in einem Vertragsstaat betrieben wird, es sei denn, das
-Seeschiff oder Luftfahrzeug wird ausschliesslich zwischen Orten im anderen
+bedeutet der Ausdruck «internationaler Verkehr» jede Beförderung mit einem Schiff4 oder Luftfahrzeug, das von einem Unternehmen mit tatsächlicher Geschäftsleitung in einem Vertragsstaat betrieben wird, es sei denn, das
+Schiff oder Luftfahrzeug wird ausschliesslich zwischen Orten im anderen
 Vertragsstaat betrieben;
 
 h)
@@ -147,8 +145,7 @@ h)
 bedeutet der Ausdruck «zuständige Behörde»:
 (i) in den Niederlanden: der Finanzminister oder sein bevollmächtigter
 Vertreter,
-(ii) in der Schweiz: der Direktor der Eidgenössischen Steuerverwaltung
-oder sein bevollmächtigter Vertreter;
+(ii) in der Schweiz: der Direktor der Eidgenössischen Steuerverwaltung oder sein bevollmächtigter Vertreter;
 
 i)
 
@@ -172,6 +169,12 @@ ihres Wohnsitzes, ihres ständigen Aufenthalts, des Ortes ihrer Geschäftsleitun
 eines anderen ähnlichen Merkmals steuerpflichtig ist, und umfasst auch diesen Staat
 und seine politischen Unterabteilungen oder lokalen Körperschaften. Der Ausdruck
 umfasst jedoch nicht eine Person, die in diesem Staat nur mit Einkünften aus Quellen in diesem Staat steuerpflichtig ist.
+
+4
+
+Der Begriff wurde in Anwendung von Art. 12 Abs. 1 des Publikationsgesetzes vom
+18. Juni 2004 (SR 170.512) formlos berichtigt. Die Berichtigung wurde im ganzen Erlass
+vorgenommen.
 
 3
 
@@ -246,7 +249,8 @@ a)
 
 Einrichtungen, die ausschliesslich zur Lagerung, Ausstellung oder Auslieferung von Gütern oder Waren des Unternehmens benutzt werden;
 
-Steuern vom Einkommen. Abk. mit den Niederlanden
+Vermeidung der Doppelbesteuerung auf dem Gebiet
+der Steuern vom Einkommen. Abk. mit den Niederlanden
 
 0.672.963.61
 
@@ -298,14 +302,16 @@ Art. 6
 Einkünfte aus unbeweglichem Vermögen
 
 1. Einkünfte, die eine in einem Vertragsstaat ansässige Person aus unbeweglichem
-Vermögen (einschliesslich der Einkünfte aus land- und forstwirtschaftlichen Betrieben) bezieht, das im anderen Vertragsstaat liegt, können im anderen Staat besteuert
-werden.
+Vermögen (einschliesslich der Einkünfte aus land- und forstwirtschaftlichen Betrie-
+
 5
 
 0.672.963.61
 
 Doppelbesteuerung
 
+ben) bezieht, das im anderen Vertragsstaat liegt, können im anderen Staat besteuert
+werden.
 2. Der Ausdruck «unbewegliches Vermögen» hat die Bedeutung, die ihm nach dem
 Recht des Vertragsstaates zukommt, in dem das Vermögen liegt. Der Ausdruck
 umfasst in jedem Fall die Zugehör zum unbeweglichen Vermögen, das lebende und
@@ -342,27 +348,31 @@ Gewinnaufteilung muss jedoch derart sein, dass das Ergebnis mit den Grundsätzen
 dieses Artikels übereinstimmt.
 5. Auf Grund des blossen Einkaufs von Gütern oder Waren für das Unternehmen
 wird einer Betriebsstätte kein Gewinn zugerechnet.
-6. Bei Anwendung der vorstehenden Absätze sind die der Betriebsstätte zuzurechnenden Gewinne jedes Jahr auf dieselbe Art zu ermitteln, es sei denn, dass ausreichende Gründe dafür bestehen, anders zu verfahren.
+
 6
 
-Steuern vom Einkommen. Abk. mit den Niederlanden
+Vermeidung der Doppelbesteuerung auf dem Gebiet
+der Steuern vom Einkommen. Abk. mit den Niederlanden
 
 0.672.963.61
 
+6. Bei Anwendung der vorstehenden Absätze sind die der Betriebsstätte zuzurechnenden Gewinne jedes Jahr auf dieselbe Art zu ermitteln, es sei denn, dass ausreichende Gründe dafür bestehen, anders zu verfahren.
 7. Gehören zu den Gewinnen Einkünfte, die in anderen Artikeln dieses Abkommens
 behandelt werden, so werden die Bestimmungen jener Artikel durch die Bestimmungen dieses Artikels nicht berührt.
 Art. 8
 
-Seeschifffahrt, Binnenschifffahrt und Luftfahrt
+Schifffahrt, Binnenschifffahrt und Luftfahrt
 
-1. Gewinne aus dem Betrieb von Seeschiffen oder Luftfahrzeugen im internationalen Verkehr können nur in dem Vertragsstaat besteuert werden, in dem sich der Ort
-der tatsächlichen Geschäftsleitung des Unternehmens befindet.
+1. Gewinne aus dem Betrieb von Schiffen oder Luftfahrzeugen im internationalen
+Verkehr können nur in dem Vertragsstaat besteuert werden, in dem sich der Ort der
+tatsächlichen Geschäftsleitung des Unternehmens befindet.
 2. Gewinne aus dem Betrieb von Schiffen, die der Binnenschifffahrt dienen, können
 nur in dem Vertragsstaat besteuert werden, in dem sich der Ort der tatsächlichen
 Geschäftsleitung des Unternehmens befindet.
 3. Befindet sich der Ort der tatsächlichen Geschäftsleitung eines Unternehmens der
-See- oder Binnenschifffahrt an Bord eines Schiffes, so gilt er als in dem Vertragsstaat gelegen, in dem der Heimathafen des Schiffes liegt, oder, wenn kein Heimathafen vorhanden ist, in dem Vertragsstaat, in dem die Person ansässig ist, die das
-Schiff betreibt.
+Schifffahrt an Bord eines Schiffes, so gilt er als in dem Vertragsstaat gelegen, in
+dem der Heimathafen des Schiffes liegt, oder, wenn kein Heimathafen vorhanden
+ist, in dem Vertragsstaat, in dem die Person ansässig ist, die das Schiff betreibt.
 4. Absatz 1 gilt auch für Gewinne aus der Beteiligung an einem Pool, einer Betriebsgemeinschaft oder einer internationalen Betriebsstelle.
 Art. 9
 
@@ -378,22 +388,22 @@ b)
 dieselben Personen unmittelbar oder mittelbar an der Geschäftsleitung, der
 Kontrolle oder am Kapital eines Unternehmens eines Vertragsstaates und eines Unternehmens des anderen Vertragsstaates beteiligt sind;
 
-und in diesen Fällen zwischen den beiden Unternehmen hinsichtlich ihrer kaufmännischen oder finanziellen Beziehungen Bedingungen vereinbart oder auferlegt werden, die von denen abweichen, die unabhängige Unternehmen miteinander vereinbaren würden, so dürfen die Gewinne, die eines der Unternehmen ohne diese
-Bedingungen erzielt hätte, wegen dieser Bedingungen aber nicht erzielt hat, den
-Gewinnen dieses Unternehmens zugerechnet und entsprechend besteuert werden. Es
-besteht jedoch Einvernehmen darüber, dass die Tatsache, dass verbundene Unternehmen im Hinblick auf die oder auf der Grundlage der Aufteilung von Geschäftsführungskosten, allgemeinen Verwaltungskosten, technischen und kaufmännischen
+und in diesen Fällen zwischen den beiden Unternehmen hinsichtlich ihrer kaufmännischen oder finanziellen Beziehungen Bedingungen vereinbart oder auferlegt werden, die von denen abweichen, die unabhängige Unternehmen miteinander vereinbaren würden, so dürfen die Gewinne, die eines der Unternehmen ohne diese Bedingungen erzielt hätte, wegen dieser Bedingungen aber nicht erzielt hat, den Gewinnen
+dieses Unternehmens zugerechnet und entsprechend besteuert werden. Es besteht
+jedoch Einvernehmen darüber, dass die Tatsache, dass verbundene Unternehmen im
+Hinblick auf die oder auf der Grundlage der Aufteilung von Geschäftsführungskosten, allgemeinen Verwaltungskosten, technischen und kaufmännischen
 Kosten, Forschungs- und Entwicklungskosten und weiteren ähnlichen Kosten Vereinbarungen – wie Kostenumlage- oder allgemeine Dienstleistungsvereinbarungen –
 abgeschlossen haben, nicht als Bedingung im Sinne des vorstehenden Satzes zu
 verstehen ist.
-2. Werden in einem Vertragsstaat den Gewinnen eines Unternehmens dieses Staates
-Gewinne zugerechnet – und entsprechend besteuert –, mit denen ein Unternehmen
-des anderen Vertragsstaates in diesem anderen Staat besteuert worden ist, und
 7
 
 0.672.963.61
 
 Doppelbesteuerung
 
+2. Werden in einem Vertragsstaat den Gewinnen eines Unternehmens dieses Staates
+Gewinne zugerechnet – und entsprechend besteuert –, mit denen ein Unternehmen
+des anderen Vertragsstaates in diesem anderen Staat besteuert worden ist, und
 stimmt der andere Vertragsstaat überein, dass es sich bei den zugerechneten Gewinnen um solche handelt, die das Unternehmen des erstgenannten Staates erzielt hätte,
 wenn die zwischen den beiden Unternehmen vereinbarten Bedingungen die gleichen
 gewesen wären, wie sie unabhängige Unternehmen miteinander vereinbaren würden,
@@ -435,15 +445,16 @@ Staates, in dem die ausschüttende Gesellschaft ansässig ist, den Einkünften a
 Aktien steuerlich gleichgestellt sind.
 7. Die Absätze 1, 2, 3 und 9 sind nicht anzuwenden, wenn der in einem Vertragsstaat ansässige Nutzungsberechtigte im anderen Vertragsstaat, in dem die Dividenden zahlende Gesellschaft ansässig ist, eine gewerbliche Tätigkeit durch eine dort
 gelegene Betriebsstätte oder eine selbständige Arbeit durch eine dort gelegene feste
-Einrichtung ausübt und die Beteiligung, für die die Dividenden gezahlt werden,
-tatsächlich zu dieser Betriebsstätte oder festen Einrichtung gehört. In diesen Fällen
-ist Artikel 7 beziehungsweise Artikel 14 anzuwenden.
 8
 
-Steuern vom Einkommen. Abk. mit den Niederlanden
+Vermeidung der Doppelbesteuerung auf dem Gebiet
+der Steuern vom Einkommen. Abk. mit den Niederlanden
 
 0.672.963.61
 
+Einrichtung ausübt und die Beteiligung, für die die Dividenden gezahlt werden,
+tatsächlich zu dieser Betriebsstätte oder festen Einrichtung gehört. In diesen Fällen
+ist Artikel 7 beziehungsweise Artikel 14 anzuwenden.
 8. Bezieht eine in einem Vertragsstaat ansässige Gesellschaft Gewinne oder Einkünfte aus dem anderen Vertragsstaat, so darf dieser andere Staat weder die von der
 Gesellschaft gezahlten Dividenden besteuern, es sei denn, dass diese Dividenden an
 eine im anderen Staat ansässige Person gezahlt werden oder dass die Beteiligung, für
@@ -481,14 +492,14 @@ jedem von ihnen und einem Dritten besondere Beziehungen und übersteigen deshalb
 die Zinsen, gemessen an der zugrunde liegenden Forderung, den Betrag, den
 Schuldner und Nutzungsberechtigter ohne diese Beziehungen vereinbart hätten, so
 wird dieser Artikel nur auf den letzteren Betrag angewendet. In diesem Fall kann der
-übersteigende Betrag nach dem Recht jedes Vertragsstaates und unter Berücksichtigung der anderen Bestimmungen dieses Abkommens besteuert werden.
-
 9
 
 0.672.963.61
-Art. 12
 
 Doppelbesteuerung
+
+übersteigende Betrag nach dem Recht jedes Vertragsstaates und unter Berücksichtigung der anderen Bestimmungen dieses Abkommens besteuert werden.
+Art. 12
 
 Lizenzgebühren
 
@@ -496,8 +507,7 @@ Lizenzgebühren
 anderen Staat besteuert werden.
 2. Die zuständigen Behörden der Vertragsstaaten regeln die Durchführung von
 Absatz 1 in gegenseitigem Einvernehmen.
-3. Der in diesem Artikel verwendete Ausdruck «Lizenzgebühren» bedeutet Vergütungen jeder Art, die für die Benutzung oder für das Recht auf Benutzung von Urheberrechten an literarischen, künstlerischen oder wissenschaftlichen Werken, einschliesslich kinematographischer Filme, von Patenten, Marken, Mustern oder
-Modellen, Plänen, geheimen Formeln oder Verfahren oder für die Mitteilung gewerblicher, kaufmännischer oder wissenschaftlicher Erfahrungen gezahlt werden.
+3. Der in diesem Artikel verwendete Ausdruck «Lizenzgebühren» bedeutet Vergütungen jeder Art, die für die Benutzung oder für das Recht auf Benutzung von Urheberrechten an literarischen, künstlerischen oder wissenschaftlichen Werken, einschliesslich kinematographischer Filme, von Patenten, Marken, Mustern oder Modellen, Plänen, geheimen Formeln oder Verfahren oder für die Mitteilung gewerblicher, kaufmännischer oder wissenschaftlicher Erfahrungen gezahlt werden.
 4. Absatz 1 ist nicht anzuwenden, wenn der in einem Vertragsstaat ansässige Nutzungsberechtigte im anderen Vertragsstaat, aus dem die Lizenzgebühren stammen,
 eine gewerbliche Tätigkeit durch eine dort gelegene Betriebsstätte oder eine selbständige Arbeit durch eine dort gelegene feste Einrichtung ausübt und die Rechte
 oder Vermögenswerte, für die die Lizenzgebühren gezahlt werden, tatsächlich zu
@@ -521,16 +531,18 @@ einer Betriebsstätte ist, die ein Unternehmen eines Vertragsstaates im anderen 
 Vertragsstaat zur Verfügung steht, einschliesslich derartiger Gewinne, die bei der
 Veräusserung einer solchen Betriebsstätte (allein oder mit dem übrigen Unternehmen) oder einer solchen festen Einrichtung erzielt werden, können im anderen Staat
 besteuert werden.
-3. Gewinne aus der Veräusserung von Seeschiffen oder Luftfahrzeugen, die im
-internationalen Verkehr betrieben werden, von Schiffen, die der Binnenschifffahrt
-dienen, und von beweglichem Vermögen, das dem Betrieb dieser Schiffe oder Luftfahrzeuge dient, können nur in dem Vertragsstaat besteuert werden, in dem sich der
-Ort der tatsächlichen Geschäftsleitung des Unternehmens befindet.
+
 10
 
-Steuern vom Einkommen. Abk. mit den Niederlanden
+Vermeidung der Doppelbesteuerung auf dem Gebiet
+der Steuern vom Einkommen. Abk. mit den Niederlanden
 
 0.672.963.61
 
+3. Gewinne aus der Veräusserung von Schiffen oder Luftfahrzeugen, die im internationalen Verkehr betrieben werden, von Schiffen, die der Binnenschifffahrt dienen,
+und von beweglichem Vermögen, das dem Betrieb dieser Schiffe oder Luftfahrzeuge
+dient, können nur in dem Vertragsstaat besteuert werden, in dem sich der Ort der
+tatsächlichen Geschäftsleitung des Unternehmens befindet.
 4. Gewinne, die eine in einem Vertragsstaat ansässige Person aus der Veräusserung
 von Anteilen – mit Ausnahme von Anteilen, die an einer von den Vertragsstaaten
 anerkannten Börse kotiert sind – oder sonstigen Beteiligungsrechten an einer Gesellschaft bezieht, deren Vermögen unmittelbar oder mittelbar zu über 50 Prozent aus
@@ -570,20 +582,19 @@ anderen Staat besteuert werden, jedoch nur insoweit, als sie dieser festen Einri
 wissenschaftliche, literarische, künstlerische, erzieherische oder unterrichtende
 Tätigkeit sowie die selbständige Tätigkeit der Ärzte, Rechtsanwälte, Ingenieure,
 Architekten, Zahnärzte und Buchsachverständigen.
+
+11
+
+0.672.963.61
 Art. 15
+
+Doppelbesteuerung
 
 Unselbständige Arbeit
 
 1. Vorbehaltlich der Artikel 16, 18 und 19 können Gehälter, Löhne und ähnliche
 Vergütungen, die eine in einem Vertragsstaat ansässige Person aus unselbständiger
 Arbeit bezieht, nur in diesem Staat besteuert werden, es sei denn, die Arbeit wird im
-
-11
-
-0.672.963.61
-
-Doppelbesteuerung
-
 anderen Vertragsstaat ausgeübt. Wird die Arbeit dort ausgeübt, so können die dafür
 bezogenen Vergütungen im anderen Staat besteuert werden.
 2. Ungeachtet des Absatzes 1 können Vergütungen, die eine in einem Vertragsstaat
@@ -604,7 +615,7 @@ c)
 die Vergütungen nicht von einer Betriebsstätte oder einer festen Einrichtung
 getragen werden, die der Arbeitgeber im anderen Staat hat.
 
-3. Ungeachtet der vorstehenden Bestimmungen dieses Artikels können Vergütungen für unselbständige Arbeit, die an Bord eines im internationalen Verkehr betriebenen Seeschiffes oder Luftfahrzeugs oder an Bord eines Schiffes, das der Binnenschifffahrt dient, ausgeübt wird, in dem Vertragsstaat besteuert werden, in dem sich
+3. Ungeachtet der vorstehenden Bestimmungen dieses Artikels können Vergütungen für unselbständige Arbeit, die an Bord eines im internationalen Verkehr betriebenen Schiffes oder Luftfahrzeugs oder an Bord eines Schiffes, das der Binnenschifffahrt dient, ausgeübt wird, in dem Vertragsstaat besteuert werden, in dem sich
 der Ort der tatsächlichen Geschäftsleitung des Unternehmens befindet.
 Art. 16
 
@@ -626,10 +637,10 @@ oder 15 besteuert.
 5. Im Sinne von Absatz 2 dieses Artikels bedeuten die Ausdrücke «bestuurders»
 und «commissarissen» Personen, die mit der allgemeinen Geschäftsführung der
 Gesellschaft beziehungsweise mit der Aufsicht hierüber befasst sind.
-
 12
 
-Steuern vom Einkommen. Abk. mit den Niederlanden
+Vermeidung der Doppelbesteuerung auf dem Gebiet
+der Steuern vom Einkommen. Abk. mit den Niederlanden
 
 Art. 17
 
@@ -671,7 +682,6 @@ der Anspruch auf dieses Ruhegehalt oder ähnliche Vergütung oder diese
 Rente im Vertragsstaat, aus dem er stammt, von der Besteuerung ausgenommen ist, oder sofern die an die Vorsorgeeinrichtung oder Versicherungsgesellschaft entrichteten Beiträge betreffend dieses Ruhegehalt, die
 ähnliche Vergütung oder die Rente im damaligen Zeitpunkt bei der Festsetzung des steuerbaren Einkommens in diesem Staat zum Abzug zugelassen
 waren oder zu einer sonstigen Steuerentlastung berechtigten; und
-
 13
 
 0.672.963.61
@@ -721,7 +731,8 @@ Art. 19
 Öffentlicher Dienst
 Vorbehaltlich des Artikels 18 können Gehälter, Löhne und ähnliche Vergütungen, die von einem Vertragsstaat oder einer seiner politischen Unterabteilungen oder lokalen Körperschaften an eine natürliche Person für die
 
-Steuern vom Einkommen. Abk. mit den Niederlanden
+Vermeidung der Doppelbesteuerung auf dem Gebiet
+der Steuern vom Einkommen. Abk. mit den Niederlanden
 
 0.672.963.61
 
@@ -770,13 +781,13 @@ Artikel 6 Absätze 1, 3 und 4, Artikel 7 Absatz 1, Artikel 10 Absatz 7, Artikel 
 Absatz 4, Artikel 12 Absatz 4, Artikel 13 Absätze 1, 2 und 4, Artikel 14 Absatz 1,
 Artikel 15 Absätze 1 und 3, Artikel 18 Absatz 2, Artikel 19 Absatz 1 (Bst. a) und
 Artikel 21 Absatz 2 dieses Abkommens in der Schweiz besteuert werden können
-und in die Bemessungsgrundlage nach Absatz 1 einbezogen werden, so nehmen die
 15
 
 0.672.963.61
 
 Doppelbesteuerung
 
+und in die Bemessungsgrundlage nach Absatz 1 einbezogen werden, so nehmen die
 Niederlande diese Einkünfte von der Besteuerung aus, indem sie eine Steuerermässigung gewähren. Die Ermässigung wird nach den Bestimmungen der niederländischen Gesetzgebung zur Vermeidung der Doppelbesteuerung festgesetzt. Zu diesem
 Zwecke fallen die genannten Einkünfte unter die Einkünfte, die nach diesen Bestimmungen von der niederländischen Steuer ausgenommen sind.
 3. Im Übrigen gewähren die Niederlande auf die auf diese Weise festgesetzte niederländische Steuer eine Anrechnung für die Einkünfte, die nach Artikel 10 Absatz 2, Artikel 16 Absatz 1, Artikel 17 Absätze 1 und 2 und Artikel 18 Absatz 3
@@ -811,7 +822,8 @@ Absatz 4 und Artikel 17 Absätze 1 und 2 findet diese Befreiung indessen nur
 Anwendung, wenn die tatsächliche Besteuerung solcher Gewinne in den
 Niederlanden nachgewiesen wird.
 
-Steuern vom Einkommen. Abk. mit den Niederlanden
+Vermeidung der Doppelbesteuerung auf dem Gebiet
+der Steuern vom Einkommen. Abk. mit den Niederlanden
 
 b)
 
@@ -848,6 +860,7 @@ Festlandsockel ausübt, wird vorbehaltlich Absatz 4 dieses Artikels so behandelt
 übe es diese Tätigkeiten in den Niederlanden durch eine dort gelegene Betriebsstätte
 aus, es sei denn, diese Tätigkeiten auf dem Festlandsockel werden in den Niederlanden innerhalb eines Zeitraums von zwölf Monaten während insgesamt weniger als
 30 Tagen ausgeübt.
+Im Sinne dieses Absatzes gilt Folgendes:
 
 17
 
@@ -855,7 +868,6 @@ aus, es sei denn, diese Tätigkeiten auf dem Festlandsockel werden in den Nieder
 
 Doppelbesteuerung
 
-Im Sinne dieses Absatzes gilt Folgendes:
 a)
 
 Ist ein Unternehmen, das in den Niederlanden Tätigkeiten auf dem Festlandsockel ausübt, mit einem anderen Unternehmen verbunden, das dort für das
@@ -904,9 +916,11 @@ die anders oder belastender ist als die Besteuerung und die damit zusammenhänge
 Verhältnissen, insbesondere hinsichtlich der Ansässigkeit, unterworfen sind oder
 unterworfen werden können. Diese Bestimmung gilt ungeachtet des Artikels 1 auch
 für Personen, die in keinem Vertragsstaat ansässig sind.
+
 18
 
-Steuern vom Einkommen. Abk. mit den Niederlanden
+Vermeidung der Doppelbesteuerung auf dem Gebiet
+der Steuern vom Einkommen. Abk. mit den Niederlanden
 
 0.672.963.61
 
@@ -941,13 +955,19 @@ in diesem Staat in gleicher Weise und nach Massgabe derselben Bedingungen und
 Einschränkungen behandelt wie Beiträge an eine Vorsorgeeinrichtung, die im Gaststaat steuerlich anerkannt ist, soweit diese Beiträge im Herkunftsstaat nicht eine
 solche Behandlung erfahren.
 Dieser Unterabsatz findet nur unter folgenden Voraussetzungen Anwendung:
-a)
 
 5
+
+a)
 
 die natürliche Person untersteht der Gesetzgebung des Herkunftsstaates gemäss dem Abkommen vom 21. Juni 19995 zwischen der Schweizerischen
 Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren
 Mitgliedstaaten andererseits über die Freizügigkeit; und
+
+b)
+
+die natürliche Person war unmittelbar vor der Aufnahme der unselbständigen
+oder selbständigen Tätigkeit im Gaststaat nicht im Gaststaat ansässig und
 
 SR 0.142.112.681
 
@@ -957,13 +977,8 @@ SR 0.142.112.681
 
 Doppelbesteuerung
 
-b)
-
-die natürliche Person war unmittelbar vor der Aufnahme der unselbständigen
-oder selbständigen Tätigkeit im Gaststaat nicht im Gaststaat ansässig und
 der Vorsorgeeinrichtung (oder einer anderen gleichwertigen Vorsorgeeinrichtung, an deren Stelle die erstgenannte Vorsorgeeinrichtung getreten ist)
 angeschlossen; und
-
 c)
 
 die Vorsorgeeinrichtung wird durch die zuständige Behörde des Gaststaates
@@ -999,13 +1014,15 @@ darüber beraten, wie eine Doppelbesteuerung in Fällen vermieden werden kann, d
 im Abkommen nicht behandelt sind.
 4. Die zuständigen Behörden der Vertragsstaaten können zur Herbeiführung der
 Einigung im Sinne der vorstehenden Absätze unmittelbar miteinander verkehren.
+5. Wenn:
+
 20
 
-Steuern vom Einkommen. Abk. mit den Niederlanden
+Vermeidung der Doppelbesteuerung auf dem Gebiet
+der Steuern vom Einkommen. Abk. mit den Niederlanden
 
 0.672.963.61
 
-5. Wenn:
 a)
 
 eine Person der zuständigen Behörde eines Vertragsstaates gemäss Absatz 1
@@ -1099,7 +1116,8 @@ oder Beamten oder für Personen, die Mitglied einer diplomatischen Mission, eine
 konsularischen Vertretung oder einer ständigen Vertretung eines dritten Staates sind
 22
 
-Steuern vom Einkommen. Abk. mit den Niederlanden
+Vermeidung der Doppelbesteuerung auf dem Gebiet
+der Steuern vom Einkommen. Abk. mit den Niederlanden
 
 0.672.963.61
 
@@ -1169,7 +1187,8 @@ Jan Kees de Jager
 
 24
 
-Steuern vom Einkommen. Abk. mit den Niederlanden
+Vermeidung der Doppelbesteuerung auf dem Gebiet
+der Steuern vom Einkommen. Abk. mit den Niederlanden
 
 0.672.963.61
 
@@ -1251,7 +1270,8 @@ werden, in dem das Unternehmen ansässig ist.
 
 26
 
-Steuern vom Einkommen. Abk. mit den Niederlanden
+Vermeidung der Doppelbesteuerung auf dem Gebiet
+der Steuern vom Einkommen. Abk. mit den Niederlanden
 
 0.672.963.61
 
@@ -1337,7 +1357,8 @@ Staates bei der Stellung eines Amtshilfebegehrens nach Artikel 26 des Ab-
 
 Siehe auch das Verständigungsprot. am Schluss dieses Textes.
 
-Steuern vom Einkommen. Abk. mit den Niederlanden
+Vermeidung der Doppelbesteuerung auf dem Gebiet
+der Steuern vom Einkommen. Abk. mit den Niederlanden
 
 0.672.963.61
 
@@ -1377,14 +1398,15 @@ f)
 Es besteht Einvernehmen darüber, dass die Anwendung der niederländischen
 parafiskalischen Bestimmungen in Bezug auf das Einkommen einen «typischerweise anderen Zweck» im Sinne des letzten Satzes des Artikels 26 Absatz 2 darstellt.
 
+Zu Urkund dessen haben die hierzu gehörig bevollmächtigten Unterzeichneten
+dieses Protokoll unterschrieben.
+
 29
 
 0.672.963.61
 
 Doppelbesteuerung
 
-Zu Urkund dessen haben die hierzu gehörig bevollmächtigten Unterzeichneten
-dieses Protokoll unterschrieben.
 Geschehen zu Den Haag am 26. Februar 2010 im Doppel in französischer, niederländischer und englischer Sprache, wobei jeder Wortlaut gleicherweise verbindlich
 ist. Bei unterschiedlicher Auslegung soll der englische Wortlaut massgebend sein.
 
@@ -1400,12 +1422,17 @@ Jan Kees de Jager
 
 30
 
-Steuern vom Einkommen. Abk. mit den Niederlanden
+Vermeidung der Doppelbesteuerung auf dem Gebiet
+der Steuern vom Einkommen. Abk. mit den Niederlanden
 
 0.672.963.61
 
 Verständigungsvereinbarung8
-über die Auslegung von Paragraph XVI Buchstabe b des Protokolls
+über die Auslegung von Paragraph XVI Buchstabe b
+des Protokolls zum Abkommen vom 26. Februar 2010 zwischen
+der Schweizerischen Eidgenossenschaft und dem
+Königreich der Niederlande zur Vermeidung der Doppelbesteuerung
+auf dem Gebiet der Steuern vom Einkommen
 Abgeschlossen am 31. Oktober 2011
 In Kraft getreten am 31. Oktober 2011
 
@@ -1413,7 +1440,7 @@ Die zuständigen Behörden der Schweizerischen Eidgenossenschaft und des Königr
 «Protokoll») zum Abkommen zwischen der Schweizerischen Eidgenossenschaft und
 dem Königreich der Niederlande zur Vermeidung der Doppelbesteuerung auf dem
 Gebiet der Steuern vom Einkommen (hiernach «das Abkommen»), unterzeichnet am
-26. Februar 20109 in Den Haag:
+26. Februar 2010 in Den Haag:
 In Paragraph XVI Buchstabe b des Protokolls sind die Angaben aufgeführt, die die
 zuständige Behörde des ersuchenden Staates der zuständigen Behörde des ersuchten
 Staates bei einem Amtshilfegesuch nach Artikel 26 des Abkommens machen muss.
@@ -1432,20 +1459,17 @@ um eine «fishing expedition», zusätzlich zu den gemäss Paragraph XVI Buchsta
 Unterabsätze (ii)–(iv) des Protokolls verlangten Angaben:
 
 8
-9
 
 a)
 
 die in eine Überprüfung oder Untersuchung einbezogene Person identifiziert,
-wobei diese Identifikation auch auf andere Weise als durch Angabe des
-Namens und der Adresse erfolgen kann; und
+wobei diese Identifikation auch auf andere Weise als durch Angabe des Namens und der Adresse erfolgen kann; und
 
 b)
 
 soweit bekannt, den Namen und die Adresse des mutmasslichen Informationsinhabers angibt.
 
 AS 2012 4079
-SR 0.672.963.61
 
 31
 
@@ -1454,12 +1478,7 @@ SR 0.672.963.61
 Doppelbesteuerung
 
 Mit den Unterschriften von den beiden zuständigen Behörden ist diese Verständigungsvereinbarung ab dem Tag des Inkrafttretens des Abkommens anzuwenden.
-
-Geschehen zu Bern
-am 31. Oktober 2011
-
-Geschehen zu Paris
-am 25. Oktober 2011
+Geschehen zu Bern am 31. Oktober 2011 Geschehen zu Paris am 25. Oktober 2011
 
 Für die
 zuständige Behörde der Schweiz:
