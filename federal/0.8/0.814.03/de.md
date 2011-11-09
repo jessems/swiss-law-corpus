@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Stockholmer Übereinkommen vom 22. Mai 2001 über persistente organische Schadstoffe (POP-Konvention) (mit Anlagen)"
 lang: "de"
-version: "2010-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20100826/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20100826-de-pdf-a.pdf"
+version: "2011-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20111110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20111110-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 2. Juni 20032
 Ratifikationsurkunde von der Schweiz hinterlegt am 30. Juli 2003
 In Kraft getreten für die Schweiz am 17. Mai 2004
 
-(Stand am 26. August 2010)
+(Stand am 10. November 2011)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass persistente organische Schadstoffe toxische Eigenschaften
@@ -2897,7 +2897,7 @@ und legt den Streitparteien eine Schlussabrechnung vor.
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 21. April 201012
+Geltungsbereich am 10. November 201112
 Vertragsstaaten
 
 Ratifikation
@@ -2942,8 +2942,6 @@ Deutschland
 Dominica
 Dominikanische Republik
 Dschibuti
-Ecuador
-El Salvador*
 
 2. Mai
 2003
@@ -3013,10 +3011,6 @@ El Salvador*
 2007
 11. März
 2004
-7. Juni
-2004
-27. Mai
-2008
 
 17. Mai
 2004
@@ -3085,17 +3079,13 @@ El Salvador*
 2007
 9. Juni
 2004
-5. September 2004
-25. August
-2008
 
 12
 
 56
 
-AS 2004 2842 4353, 2005 4443, 2006 849, 2007 597 5089, 2009 3725 und 2010 2299.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2004 2842 4353, 2005 4443, 2006 849, 2007 597 5089, 2009 3725, 2010 2299 und
+2012 435. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.814.03
 
@@ -3108,6 +3098,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ecuador
+El Salvador*
 Eritrea
 Estland*
 Europäische Union*
@@ -3127,6 +3119,7 @@ Honduras
 Indien*
 Indonesien
 Iran
+Irland
 Island
 Jamaika
 Japan
@@ -3150,8 +3143,11 @@ Korea (Süd-)*
 Kroatien
 Kuba
 Kuwait
-Laos
 
+7. Juni
+2004
+27. Mai
+2008
 10. März
 2005 B
 7. November 2008 B
@@ -3184,6 +3180,8 @@ Laos
 28. September 2009
 6. Februar
 2006
+5. August
+2010
 29. Mai
 2002
 1. Juni
@@ -3223,9 +3221,10 @@ Laos
 21. Dezember 2007
 12. Juni
 2006
-28. Juni
-2006
 
+5. September 2004
+25. August
+2008
 8. Juni
 2005
 5. Februar
@@ -3261,6 +3260,7 @@ Laos
 27. Dezember 2009
 7. Mai
 2006
+3. November 2010
 17. Mai
 2004
 30. August
@@ -3303,8 +3303,6 @@ Laos
 20. März
 2008
 10. September 2006
-26. September 2006
-
 57
 
 0.814.03
@@ -3318,6 +3316,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Laos
 Lesotho
 Lettland
 Libanon
@@ -3340,6 +3339,7 @@ Mikronesien*
 Moldau*
 Monaco
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -3355,12 +3355,15 @@ Norwegen
 Oman
 Österreich*
 Pakistan
+Palau
 Panama
 Papua-Neuguinea
 Paraguay
 Peru
 Philippinen
 
+28. Juni
+2006
 23. Januar
 2002
 28. Oktober
@@ -3401,6 +3404,8 @@ Philippinen
 2004
 30. April
 2004
+31. März
+2011
 31. Oktober
 2005
 19. April
@@ -3428,6 +3433,7 @@ Philippinen
 2002
 17. April
 2008
+8. September 2011
 5. März
 2003
 7. Oktober
@@ -3438,6 +3444,7 @@ Philippinen
 27. Februar
 2004
 
+26. September 2006
 17. Mai
 2004
 26. Januar
@@ -3480,6 +3487,8 @@ Philippinen
 2005
 29. Juli
 2004
+29. Juni
+2011
 29. Januar
 2006
 18. Juli
@@ -3507,6 +3516,7 @@ Philippinen
 2004
 16. Juli
 2008
+7. Dezember 2011
 17. Mai
 2004
 17. Mai
@@ -3534,10 +3544,11 @@ Polen
 Portugal
 Ruanda
 Rumänien
+Russland*
 Salomoninseln
-São-Tomé und Principe
 Sambia
 Samoa
+São-Tomé und Principe
 Schweden
 Schweiz
 Senegal
@@ -3547,6 +3558,7 @@ Sierra Leone
 Singapur
 Slowakei*
 Slowenien*
+Somalia
 Spanien
 Sri Lanka
 St. Kitts und Nevis
@@ -3554,6 +3566,7 @@ St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Sudan
+Suriname
 Swasiland
 Syrien
 Tadschikistan
@@ -3581,14 +3594,16 @@ Vanuatu*
 2002 B
 28. Oktober
 2004
+17. August
+2011
 28. Juli
 2004 B
-12. April
-2006
 7. Juli
 2006
 4. Februar
 2002
+12. April
+2006
 8. Mai
 2002
 30. Juli
@@ -3606,6 +3621,8 @@ Vanuatu*
 2002
 4. Mai
 2004
+26. Juli
+2010 B
 28. Mai
 2004
 22. Dezember 2005
@@ -3617,6 +3634,7 @@ Vanuatu*
 4. September 2002
 29. August
 2006
+20. September 2011
 13. Januar
 2006 B
 5. August
@@ -3659,14 +3677,15 @@ Vanuatu*
 2004
 26. Januar
 2005
+15. November 2011
 26. Oktober
 2004
-11. Juli
-2006
 5. Oktober
 2006
 17. Mai
 2004
+11. Juli
+2006
 17. Mai
 2004
 17. Mai
@@ -3684,6 +3703,8 @@ Vanuatu*
 2004
 2. August
 2004
+24. Oktober
+2010
 26. August
 2004
 22. März
@@ -3696,6 +3717,7 @@ Vanuatu*
 17. Mai
 2004
 27. November 2006
+19. Dezember 2011
 13. April
 2006
 3. November 2005
@@ -3728,7 +3750,6 @@ Vanuatu*
 17. Mai
 2004
 15. Dezember 2005
-
 59
 
 0.814.03
@@ -3786,9 +3807,10 @@ Inkrafttreten
 2005
 
 Vorbehalte und Erklärungen.
-Die Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen
-Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
-werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereink. ist nicht auf die Färöer-Inseln und Grönland anwendbar.
 Das Übereink. gilt nicht für Tokelau.
 Für das Königreich in Europa.

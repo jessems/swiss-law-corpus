@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convenzione di Stoccolma del 22 maggio 2001 sugli inquinanti organici persistenti (Convenzione POP) (con allegati)"
 lang: "it"
-version: "2010-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20100826/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20100826-it-pdf-a.pdf"
+version: "2011-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20111110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20111110-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 2 giugno 20032
 Ratificata con strumenti depositati dalla Svizzera il 30 luglio 2003
 Entrata in vigore per la Svizzera il 17 maggio 2004
 
-(Stato 26 agosto 2010)
+(Stato 10 novembre 2011)
 
 Le Parti alla presente Convenzione,
 riconoscendo che gli inquinanti organici persistenti possiedono proprietà tossiche,
@@ -2311,7 +2311,6 @@ d.
 i seguenti processi termici nell’industria metallurgica:
 i) la produzione secondaria di rame,
 ii) gli impianti di sinterizzazione nell’industria del ferro e dell’acciaio,
-iii) la produzione secondaria di alluminio,
 
 Aggiornato dalle Dec. n. SC-4/10 a SC-4/18 della Conferenza delle Parti adottate
 l'8 mag. 2009, in vigore dal 26 ago. 2010 (RU 2011 4405). Giusta l'art. 22 par. 4
@@ -2326,6 +2325,7 @@ non sono dunque entrati in vigore.
 
 Protezione dell'equilibrio ecologico
 
+iii) la produzione secondaria di alluminio,
 iv) la produzione secondaria di zinco.
 
 Parte III
@@ -2391,28 +2391,27 @@ m. le raffinerie degli oli usati.
 Parte IV: Definizioni
 1 Ai fini del presente allegato:
 
-40
-
 a)
+
+40
 
 per «bifenili policlorurati» si intendono i composti aromatici fatti in modo
 tale che gli atomi di idrogeno della molecola di bifenile (due anelli benzenici
 legati da un unico legame carbonio-carbonio) possono essere sostituiti da un
 numero di atomi di cloro da uno a dieci;
 
-b)
-
-per «policlorodibenzo-p-diossine» e «policlorodibenzofurani» si intendono i
-composti aromatici triciclici formati da due anelli benzenici collegati da due
-atomi di ossigeno per le policlorodibenzo-p-diossine e da un atomo di ossi-
-
 Inquinanti organici persistenti
+
+b)
 
 0.814.03
 
-geno e un legame carbonio-carbonio per i policlorodibenzofurani, e i cui
+per «policlorodibenzo-p-diossine» e «policlorodibenzofurani» si intendono i
+composti aromatici triciclici formati da due anelli benzenici collegati da due
+atomi di ossigeno per le policlorodibenzo-p-diossine e da un atomo di ossigeno e un legame carbonio-carbonio per i policlorodibenzofurani, e i cui
 atomi di idrogeno possono essere sostituiti da un numero di atomi di cloro da
 uno ad otto.
+
 2 Nel presente allegato, la tossicità delle policlorodibenzo-p-diossine e dei dibenzo-
 
 furani è espressa mediante il concetto di equivalenza tossica, che misura l’attività
@@ -2460,15 +2459,15 @@ f)
 
 miglioramento della gestione dei rifiuti allo scopo di porre fine alla combustione dei rifiuti all’aria aperta o in altra forma incontrollata, compresa la
 combustione nelle discariche. Nell’ambito dello studio dei progetti di costruzione di nuovi impianti per lo smaltimento dei rifiuti, bisognerebbe tener
-conto delle alternative, come le attività volte a ridurre al minimo la produzione di rifiuti urbani e sanitari, tra cui il recupero delle risorse, la riutilizzazione, il riciclaggio, la separazione dei rifiuti e la promozione di prodotti
-che producono meno rifiuti. Nell’ambito di questo approccio, va riservata
-un’attenzione particolare alle preoccupazioni concernenti la salute pubblica;
-41
+conto delle alternative, come le attività volte a ridurre al minimo la produzione di rifiuti urbani e sanitari, tra cui il recupero delle risorse, la riutiliz41
 
 0.814.03
 
 Protezione dell'equilibrio ecologico
 
+zazione, il riciclaggio, la separazione dei rifiuti e la promozione di prodotti
+che producono meno rifiuti. Nell’ambito di questo approccio, va riservata
+un’attenzione particolare alle preoccupazioni concernenti la salute pubblica;
 g)
 
 riduzione al minimo di queste sostanze chimiche presenti nei prodotti sotto
@@ -2516,24 +2515,23 @@ processi alternativi, che hanno la stessa utilità, ma evitano la formazione e
 l’emissione di dette sostanze chimiche. In caso di costruzione o modifica
 sostanziale di tali impianti, oltre alle misure di prevenzione descritte nella
 parte V sezione A, per determinare le migliori tecniche disponibili si possono prendere in considerazione anche le seguenti misure di riduzione:
-i) uso di metodi perfezionati per la depurazione dei gas di combustione,
-come l’ossidazione termica o catalitica, la precipitazione delle polveri o
-l’assorbimento,
 
 Inquinanti organici persistenti
 
 0.814.03
 
-ii)
+i)
 
-trattamento dei residui, delle acque di scarico, dei rifiuti e dei fanghi di
+uso di metodi perfezionati per la depurazione dei gas di combustione,
+come l’ossidazione termica o catalitica, la precipitazione delle polveri o
+l’assorbimento,
+ii) trattamento dei residui, delle acque di scarico, dei rifiuti e dei fanghi di
 depurazione mediante, ad esempio, un trattamento termico, un trattamento che li renda inerti o processi chimici che li detossifichino,
 iii) modifiche dei processi che comportino una riduzione o l’eliminazione
 delle emissioni, ad esempio l’adozione di sistemi a circuito chiuso,
 iv) modifiche dei processi volte a migliorare la combustione e a prevenire
 la formazione delle sostanze chimiche elencate nel presente allegato attraverso il controllo di parametri come la temperatura d’incenerimento
 o la durata di permanenza.
-
 C. Migliori prassi ambientali
 La Conferenza delle Parti può elaborare indicazioni concernenti le migliori prassi
 ambientali.
@@ -2917,7 +2915,7 @@ ne fornisce un estratto finale alle.
 
 Inquinanti organici persistenti
 
-Campo d’applicazione il 21 aprile 201013
+Campo d’applicazione il 10 novembre 201113
 Stati partecipanti
 
 Ratifica
@@ -2959,6 +2957,8 @@ Cina*
 Hong Kong
 Macao
 Cipro
+Colombia
+Comore
 
 4 ottobre
 22 settembre
@@ -2996,6 +2996,8 @@ Cipro
 13 agosto
 13 agosto
 7 marzo
+22 ottobre
+23 febbraio
 
 13
 
@@ -3037,6 +3039,8 @@ Entrata in vigore
 2004
 2004
 2005 A
+2008
+2007
 
 2 gennaio
 21 dicembre
@@ -3074,6 +3078,8 @@ Entrata in vigore
 11 novembre
 11 novembre
 5 giugno
+20 gennaio
+24 maggio
 
 2005
 2006
@@ -3111,11 +3117,13 @@ Entrata in vigore
 2004
 2004
 2005
+2009
+2007
 
-Completa quelli in RU 2004 2836 4353, 2005 4443, 2006 849, 2007 597 5089,
-2009 3725 e 2010 2299.
+RU 2004 2836 4353, 2005 4443, 2006 849, 2007 597 5089, 2009 3725, 2010 2299 e 2012
+435.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 53
 
@@ -3128,8 +3136,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Colombia
-Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
@@ -3170,10 +3176,12 @@ Honduras
 India*
 Indonesia
 Iran
+Irlanda
 Islanda
+Isole Cook
+Isole Marshall
+Kazakistan
 
-22 ottobre
-23 febbraio
 12 febbraio
 23 marzo
 26 agosto
@@ -3214,14 +3222,16 @@ Islanda
 13 gennaio
 28 settembre
 6 febbraio
+5 agosto
 29 maggio
+29 giugno
+27 gennaio
+9 novembre
 
 54
 
 Entrata in vigore
 
-2008
-2007
 2007
 2005 A
 2002 A
@@ -3262,10 +3272,12 @@ Entrata in vigore
 2006
 2009
 2006
+2010
 2002
+2004 A
+2003 A
+2007
 
-20 gennaio
-24 maggio
 13 maggio
 21 giugno
 17 maggio
@@ -3306,10 +3318,12 @@ Entrata in vigore
 13 aprile
 27 dicembre
 7 maggio
+3 novembre
 17 maggio
+27 settembre
+17 maggio
+7 febbraio
 
-2009
-2007
 2007
 2005
 2004
@@ -3350,7 +3364,11 @@ Entrata in vigore
 2006
 2009
 2006
+2010
 2004
+2004
+2004
+2008
 
 0.814.03
 
@@ -3361,9 +3379,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Isole Cook
-Isole Marshall
-Kazakistan
 Kenya
 Kirghizistan
 Kiribati
@@ -3390,6 +3405,7 @@ Micronesia*
 Moldova*
 Monaco
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -3404,10 +3420,11 @@ Nuova Zelandab
 Oman
 Paesi Bassi* c
 Pakistan
+Palau
+Panama
+Papua Nuova Guinea
+Paraguay
 
-29 giugno
-27 gennaio
-9 novembre
 24 settembre
 12 dicembre
 7 settembre
@@ -3434,6 +3451,7 @@ Pakistan
 7 aprile
 20 ottobre
 30 aprile
+31 marzo
 31 ottobre
 19 aprile
 24 giugno
@@ -3448,12 +3466,13 @@ Pakistan
 19 gennaio
 28 gennaio
 17 aprile
+8 settembre
+5 marzo
+7 ottobre
+1° aprile
 
 Entrata in vigore
 
-2004 A
-2003 A
-2007
 2004
 2006
 2004
@@ -3480,6 +3499,7 @@ Entrata in vigore
 2004
 2004
 2004
+2011
 2005
 2004 A
 2005 A
@@ -3494,10 +3514,11 @@ Entrata in vigore
 2005
 2002
 2008
+2011
+2003
+2003
+2004
 
-27 settembre
-17 maggio
-7 febbraio
 23 dicembre
 12 marzo
 6 dicembre
@@ -3524,6 +3545,7 @@ Entrata in vigore
 6 luglio
 18 gennaio
 29 luglio
+29 giugno
 29 gennaio
 18 luglio
 22 settembre
@@ -3538,10 +3560,11 @@ Entrata in vigore
 19 aprile
 17 maggio
 16 luglio
+7 dicembre
+17 maggio
+17 maggio
+30 giugno
 
-2004
-2004
-2008
 2004
 2007
 2004
@@ -3568,6 +3591,7 @@ Entrata in vigore
 2004
 2005
 2004
+2011
 2006
 2004
 2005
@@ -3582,7 +3606,10 @@ Entrata in vigore
 2005
 2004
 2008
-
+2011
+2004
+2004
+2004
 55
 
 0.814.03
@@ -3594,9 +3621,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Panama
-Papua Nuova Guinea
-Paraguay
 Perù
 Polonia
 Portogallo
@@ -3604,6 +3628,7 @@ Qatar
 Regno Unito
 Romania
 Ruanda
+Russia*
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
@@ -3618,10 +3643,12 @@ Singapore
 Siria
 Slovacchia*
 Slovenia*
+Somalia
 Spagna
 Sri Lanka
 Sudafrica
 Sudan
+Suriname
 Svezia
 Svizzera
 Swaziland
@@ -3637,10 +3664,9 @@ Tuvalu
 Ucraina
 Uganda
 Ungheria
+Unione Europea*
+Uruguay
 
-5 marzo
-7 ottobre
-1° aprile
 14 settembre
 23 ottobre
 15 luglio
@@ -3648,6 +3674,7 @@ Ungheria
 17 gennaio
 28 ottobre
 5 giugno
+17 agosto
 21 maggio
 4 ottobre
 15 settembre
@@ -3662,10 +3689,12 @@ Ungheria
 5 agosto
 5 agosto
 4 maggio
+26 luglio
 28 maggio
 22 dicembre
 4 settembre
 29 agosto
+20 settembre
 8 maggio
 30 luglio
 13 gennaio
@@ -3681,14 +3710,13 @@ Ungheria
 25 settembre
 20 luglio
 14 marzo
+16 novembre
+9 febbraio
 
 56
 
 Entrata in vigore
 
-2003
-2003
-2004
 2005
 2008
 2004
@@ -3696,6 +3724,7 @@ Entrata in vigore
 2005
 2004
 2002 A
+2011
 2004 A
 2002 A
 2005 A
@@ -3710,10 +3739,12 @@ Entrata in vigore
 2005
 2002
 2004
+2010 A
 2004
 2005
 2002
 2006
+2011
 2002
 2003
 2006 A
@@ -3729,10 +3760,9 @@ Entrata in vigore
 2007
 2004 A
 2008
+2004
+2004
 
-17 maggio
-17 maggio
-30 giugno
 13 dicembre
 21 gennaio
 13 ottobre
@@ -3740,6 +3770,7 @@ Entrata in vigore
 17 aprile
 26 gennaio
 17 maggio
+15 novembre
 19 agosto
 17 maggio
 14 dicembre
@@ -3754,10 +3785,12 @@ Entrata in vigore
 3 novembre
 17 maggio
 2 agosto
+24 ottobre
 26 agosto
 22 marzo
 17 maggio
 27 novembre
+19 dicembre
 17 maggio
 17 maggio
 13 aprile
@@ -3773,10 +3806,9 @@ Entrata in vigore
 24 dicembre
 18 ottobre
 12 giugno
+14 febbraio
+17 maggio
 
-2004
-2004
-2004
 2005
 2009
 2004
@@ -3784,6 +3816,7 @@ Entrata in vigore
 2005
 2005
 2004
+2011
 2004
 2004
 2005
@@ -3798,10 +3831,12 @@ Entrata in vigore
 2005
 2004
 2004
+2010
 2004
 2006
 2004
 2006
+2011
 2004
 2004
 2006
@@ -3817,6 +3852,8 @@ Entrata in vigore
 2007
 2004
 2008
+2005
+2004
 
 0.814.03
 
@@ -3827,16 +3864,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Unione Europea*
-Uruguay
 Vanuatu*
 Venezuela*
 Vietnam
 Yemen
 Zambia
 
-16 novembre
-9 febbraio
 16 settembre
 19 aprile
 22 luglio
@@ -3845,24 +3878,18 @@ Zambia
 
 Entrata in vigore
 
-2004
-2004
 2005
 2005
 2002
 2004
 2006
 
-14 febbraio
-17 maggio
 15 dicembre
 18 luglio
 17 maggio
 17 maggio
 5 ottobre
 
-2005
-2004
 2005
 2005
 2004

@@ -4,8 +4,8 @@ sr: "0.814.03"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/347"
 title: "Convention de Stockholm du 22 mai 2001 sur les polluants organiques persistants (Convention POP) (avec annexes)"
 lang: "fr"
-version: "2010-08-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20100826/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20100826-fr-pdf-a.pdf"
+version: "2011-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/347/20111110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-347-20111110-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 2 juin 20031
 Instrument de ratification déposé par la Suisse le 30 juillet 2003
 Entrée en vigueur pour la Suisse le 17 mai 2004
 
-(Etat le 26 août 2010)
+(Etat le 10 novembre 2011)
 
 Les Parties à la présente Convention,
 reconnaissant que les polluants organiques persistants possèdent des propriétés toxiques, résistent à la dégradation, s’accumulent dans les organismes vivants et sont
@@ -2871,7 +2871,7 @@ et en fournit un état final aux parties.
 
 Polluants organiques persistants
 
-Champ d’application le 21 avril 201012
+Champ d’application le 10 novembre 201112
 Etats parties
 
 Ratification
@@ -2914,6 +2914,8 @@ Macao
 Chypre
 Colombie
 Comores
+Congo (Brazzaville)
+Congo (Kinshasa)
 
 4 septembre
 4 octobre
@@ -2952,6 +2954,8 @@ Comores
 7 mars
 22 octobre
 23 février
+12 février
+23 mars
 
 12
 
@@ -2994,6 +2998,8 @@ Entrée en vigueur
 2005 A
 2008
 2007
+2007
+2005 A
 
 17 mai
 2 janvier
@@ -3032,6 +3038,8 @@ Entrée en vigueur
 5 juin
 20 janvier
 24 mai
+13 mai
+21 juin
 
 2004
 2005
@@ -3070,10 +3078,12 @@ Entrée en vigueur
 2005
 2009
 2007
+2007
+2005
 
-RO 2004 2837 4353, 2005 4443, 2006 849, 2007 597 5089, 2009 3725 et 2010 2299.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(www.dfae.admin.ch/traites).
+RO 2004 2837 4353, 2005 4443, 2006 849, 2007 597 5089, 2009 3725, 2010 2299 et
+2012 435. Une version du champ d’application mise à jour est publiée sur le site web du
+DFAE (www.dfae.admin.ch/traites).
 
 53
 
@@ -3086,15 +3096,13 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Congo (Brazzaville)
-Congo (Kinshasa)
 Corée (Nord)
 Corée (Sud)*
 Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
-Danemarka
+Danemark a
 Djibouti
 Dominique
 Egypte
@@ -3125,13 +3133,15 @@ Iles Salomon
 Inde*
 Indonésie
 Iran
+Irlande
 Islande
 Jamaïque
 Japon
 Jordanie
+Kazakhstan
+Kenya
+Kirghizistan
 
-12 février
-23 mars
 26 août
 25 janvier
 6 février
@@ -3169,17 +3179,19 @@ Jordanie
 13 janvier
 28 septembre
 6 février
+5 août
 29 mai
 1er juin
 30 août
 8 novembre
+9 novembre
+24 septembre
+12 décembre
 
 54
 
 Entrée en vigueur
 
-2007
-2005 A
 2002 A
 2007
 2007
@@ -3217,13 +3229,15 @@ Entrée en vigueur
 2006
 2009
 2006
+2010
 2002
 2007
 2002 A
 2004
+2007
+2004
+2006
 
-13 mai
-21 juin
 17 mai
 25 avril
 7 mai
@@ -3261,13 +3275,15 @@ Entrée en vigueur
 13 avril
 27 décembre
 7 mai
+3 novembre
 17 mai
 30 août
 17 mai
 6 février
+7 février
+23 décembre
+12 mars
 
-2007
-2005
 2004
 2007
 2007
@@ -3305,10 +3321,14 @@ Entrée en vigueur
 2006
 2009
 2006
+2010
 2004
 2007
 2004
 2005
+2008
+2004
+2007
 
 0.814.03
 
@@ -3319,9 +3339,6 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Kazakhstan
-Kenya
-Kirghizistan
 Kiribati
 Koweït
 Laos
@@ -3346,6 +3363,7 @@ Micronésie*
 Moldova*
 Monaco
 Mongolie
+Monténégro
 Mozambique
 Myanmar
 Namibie
@@ -3356,16 +3374,17 @@ Niger
 Nigéria
 Nioué
 Norvège
-Nouvelle-Zélandeb
+Nouvelle-Zélande b
 Oman
 Ouganda
 Pakistan
+Palaos
 Panama
 Papouasie-Nouvelle-Guinée
+Paraguay
+Pays-Bas* c
+Pérou
 
-9 novembre
-24 septembre
-12 décembre
 7 septembre
 12 juin
 28 juin
@@ -3390,6 +3409,7 @@ Papouasie-Nouvelle-Guinée
 7 avril
 20 octobre
 30 avril
+31 mars
 31 octobre
 19 avril
 24 juin
@@ -3404,14 +3424,15 @@ Papouasie-Nouvelle-Guinée
 19 janvier
 20 juillet
 17 avril
+8 septembre
 5 mars
 7 octobre
+1er avril
+28 janvier
+14 septembre
 
 Entrée en vigueur
 
-2007
-2004
-2006
 2004
 2006
 2006
@@ -3436,6 +3457,7 @@ Entrée en vigueur
 2004
 2004
 2004
+2011
 2005
 2004 A
 2005 A
@@ -3450,12 +3472,13 @@ Entrée en vigueur
 2005
 2004 A
 2008
+2011
 2003
 2003
+2004
+2002
+2005
 
-7 février
-23 décembre
-12 mars
 6 décembre
 10 septembre
 26 septembre
@@ -3480,6 +3503,7 @@ Entrée en vigueur
 6 juillet
 18 janvier
 29 juillet
+29 juin
 29 janvier
 18 juillet
 22 septembre
@@ -3494,12 +3518,13 @@ Entrée en vigueur
 19 avril
 18 octobre
 16 juillet
+7 décembre
 17 mai
 17 mai
+30 juin
+17 mai
+13 décembre
 
-2008
-2004
-2007
 2004
 2006
 2006
@@ -3524,6 +3549,7 @@ Entrée en vigueur
 2004
 2005
 2004
+2011
 2006
 2004
 2005
@@ -3538,9 +3564,12 @@ Entrée en vigueur
 2005
 2004
 2008
+2011
 2004
 2004
-
+2004
+2004
+2005
 55
 
 0.814.03
@@ -3552,9 +3581,6 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Paraguay
-Pays-Bas* c
-Pérou
 Philippines
 Pologne
 Portugal
@@ -3564,6 +3590,7 @@ République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
+Russie*
 Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
@@ -3577,10 +3604,12 @@ Sierra Leone
 Singapour
 Slovaquie*
 Slovénie*
+Somalie
 Soudan
 Sri Lanka
 Suède
 Suisse
+Suriname
 Swaziland
 Syrie
 Tadjikistan
@@ -3598,9 +3627,6 @@ Union européenne (UE)*
 Uruguay
 Vanuatu*
 
-1er avril
-28 janvier
-14 septembre
 27 février
 23 octobre
 15 juillet
@@ -3610,6 +3636,7 @@ Vanuatu*
 6 août
 28 octobre
 17 janvier
+17 août
 5 juin
 4 octobre
 21 mai
@@ -3623,10 +3650,12 @@ Vanuatu*
 24 mai
 5 août
 4 mai
+26 juillet
 29 août
 22 décembre
 8 mai
 30 juillet
+20 septembre
 13 janvier
 5 août
 8 février
@@ -3649,9 +3678,6 @@ Vanuatu*
 Entrée en vigueur
 
 2004
-2002
-2005
-2004
 2008
 2004
 2004 A
@@ -3660,6 +3686,7 @@ Entrée en vigueur
 2002
 2004
 2005
+2011
 2002 A
 2002 A
 2004 A
@@ -3673,10 +3700,12 @@ Entrée en vigueur
 2005
 2002
 2004
+2010 A
 2006
 2005
 2002
 2003
+2011
 2006 A
 2005
 2007
@@ -3694,9 +3723,6 @@ Entrée en vigueur
 2004
 2005
 
-30 juin
-17 mai
-13 décembre
 27 mai
 21 janvier
 13 octobre
@@ -3706,6 +3732,7 @@ Entrée en vigueur
 17 mai
 26 janvier
 17 avril
+15 novembre
 17 mai
 17 mai
 19 août
@@ -3719,10 +3746,12 @@ Entrée en vigueur
 22 août
 17 mai
 2 août
+24 octobre
 27 novembre
 22 mars
 17 mai
 17 mai
+19 décembre
 13 avril
 3 novembre
 9 mai
@@ -3741,9 +3770,6 @@ Entrée en vigueur
 15 décembre
 
 2004
-2004
-2005
-2004
 2009
 2004
 2005
@@ -3752,6 +3778,7 @@ Entrée en vigueur
 2004
 2005
 2005
+2011
 2004
 2004
 2004
@@ -3765,10 +3792,12 @@ Entrée en vigueur
 2005
 2004
 2004
+2010
 2006
 2006
 2004
 2004
+2011
 2006
 2005
 2007
