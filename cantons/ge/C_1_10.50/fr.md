@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.50"
 title: "Règlement du centre de formation professionnelle santé-social"
 lang: "fr"
-version: "2010-08-30"
-source: "https://www.lexfind.ch/tolv/171459/fr"
+version: "2011-11-10"
+source: "https://www.lexfind.ch/tolv/171462/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31039"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 9 août 1989
 (Entrée en vigueur : 28 août 1989)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 2002 (ci‑après : loi fédérale) et son ordonnance du 19 novembre 2003; (16)
 vu l’accord intercantonal sur la reconnaissance des diplômes de fin d’études, du 18 février 1993; (12)
 vu l’accord intercantonal sur les écoles supérieures spécialisées (AESS), du 27 août 1998; (16)
@@ -353,7 +353,7 @@ b) établir un classement des candidates et candidats qui présentent les qualif
 3 La commission décide l’admission des candidates et candidats dans l’ordre du classement établi jusqu’à concurrence du contingent fixé. (13)
 Art. 32A(12) Participation aux frais
 Une participation aux frais d’élaboration des dossiers est demandée aux candidates et candidats conformément à la convention intercantonale concernant la formation aux professions
-de la santé (professions médicales exceptées) et son financement du 4 mars 1996.
+de la santé (professions médicales exceptées) et son financement, du 4 mars 1996.
 Art. 33 Refus d’admission
 1 Le candidat refusé peut consulter ses travaux écrits dans le mois qui suit la décision de non-admission. Il peut se renseigner auprès de la direction sur ses résultats ainsi que sur sa
 position dans le classement final.(7)
@@ -369,13 +369,13 @@ Admission différée
 Chapitre III Assurances, horaire et vacances
 Art. 35(7) Assurance-accidents
 
-1 Les étudiantes et étudiants sont au bénéfice d’une assurance-accidents complémentaire à la loi sur l'assurance maladie, du 18 mars 1994, couvrant les accidents survenant pendant
-les activités scolaires, à l’école et sur les lieux de stage, ainsi que sur le trajet direct pour se rendre de leur résidence au lieu où elles se déroulent et pour en revenir. La prime annuelle
-est à la charge de l’étudiante et de l'étudiant. (16)
+1 Les étudiantes et étudiants sont au bénéfice d’une assurance-accidents complémentaire à la loi fédérale sur l'assurance-maladie, du 18 mars 1994, couvrant les accidents survenant
+pendant les activités scolaires, à l’école et sur les lieux de stage, ainsi que sur le trajet direct pour se rendre de leur résidence au lieu où elles se déroulent et pour en revenir. La prime
+annuelle est à la charge de l’étudiante et de l'étudiant.(16)
 2 L’office des assurances de l’Etat est seul habilité à dispenser du paiement de la prime l’étudiant au bénéfice d’une assurance-accidents privée.
 Art. 36(13) Assurance-maladie
 Les étudiantes et les étudiants doivent être assurés contre les risques de maladie pour les frais médicaux et pharmaceutiques conformément à l’article 3, alinéa 1, de la loi fédérale sur
-l’assurance maladie du 18 mars 1994.
+l’assurance-maladie, du 18 mars 1994.
 Art. 37 Horaire et vacances
 1 L’horaire des cours et travaux pratiques ne doit pas dépasser en moyenne 40 heures par semaine. (16)
 2 L’horaire des stages correspond aux normes prévues dans la profession. (16)
@@ -523,15 +523,13 @@ Art. 62(1) Certificat de fin d’études professionnelles théoriques
 1 Un certificat de fin d’études professionnelles théoriques au sens de l’article 49, alinéa 1, lettre i, de la loi sur l’instruction publique, du 6 novembre 1940, est décerné aux apprentis qui
 obtiennent une moyenne suffisante de toutes les notes annuelles figurant dans le bulletin scolaire de l’école professionnelle. Ce certificat est signé par le directeur de l’école. (10)
 2 Cette moyenne est de 4.
-3 L’exercice de la profession de préparateur ou préparatrice en pharmacie implique en outre l’obtention du certificat cantonal de capacité et l’inscription au registre de la profession
-selon la loi sur la santé, du 7 avril 2006.(17)
 [Art. 63, 64, 65, 66, 67, 68, 69, 70, 71] (12)
 Art. 72(7)
 
 Titre IV Dispositions finales et transitoires
-
 Art. 73 Clause abrogatoire
 Sont abrogés :
+
 a) le règlement sur les écoles des professions de la santé, du 25 avril 1979;
 b) le règlement concernant la formation de nurse, du 16 janvier 1974.
 Art. 74 Entrée en vigueur
@@ -609,9 +607,11 @@ R du centre de formation professionnelle santé-social
 
 11.11.2008
 30.06.2010
+02.11.2011
 
 11.11.2008
 30.08.2010
+10.11.2011
 
 Modifications :
 1. n.t. : 26/5e, chap. II du titre II, 30/1, 40/1 (note), 62
@@ -646,3 +646,4 @@ n.t. : 15;
 a. : 7/2, 17 (sous-notes), 17/3, 17/4, 17/5
 20. n.t. : rectification selon 7C/1, B 2 05 (1/3, 11/1)
 21. n.t. : 22, 23; a. : 24
+22. a. : 62/3
