@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20111101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20111101-it-pdf-a.pdf"
+version: "2011-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20111110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20111110-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 1° novembre 2011)
+del 16 maggio 2007 (Stato 10 novembre 2011)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -211,7 +211,7 @@ Regolamento (UE) n. 206/2010 della Commissione, del
 loro parti autorizzati a introdurre nell’Unione europea determinati animali e carni fresche e che definisce le condizioni di
 certificazione veterinaria, GU L 73 del 20.3.2010, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
-n. 801/2011, GU L 205 del 10.8.2011, pag. 27.
+n. 1112/2011, GU L 287 del 4.11.2011, pag. 32.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una delle
@@ -247,11 +247,12 @@ modificata in ultimo dal regolamento di esecuzione
 
 Nuovo testo giusta il n. I cpv. 1 dell’O dell’UFV del 9 nov. 2010 (RU 2010 5097).
 Aggiornato dai n. I delle O dell’UFV del 25 nov. 2010 (RU 2010 5541), del 10 dic. 2010
-(RU 2010 6291), del 2 mar. 2011 (RU 2011 947), del 4 mar. 2011 (RU 2011 955), del 25
-mag. 2011 (RU 2011 2337), del 3 ago. 2011 (2011 3729), del 15 ago. 2011 (RU 2011
-3803), del 26 set. 2011 (RU 2011 4471), del 3 ott. 2011 (RU 2011 4513), del 7 ott. 2011
-(RU 2011 4551), del 17 ott. 2011 (RU 2011 4595), del 19 ott. 2011 (RU 2011 4597) e del
-25 ott. 2011, in vigore dal 1° nov. 2011 (RU 2011 4775).
+(RU 2010 6291), del 2 mar. 2011 (RU 2011 947), del 4 mar. 2011 (RU 2011 955), del
+25 mag. 2011 (RU 2011 2337), del 3 ago. 2011 (2011 3729), del 15 ago. 2011
+(RU 2011 3803), del 26 set. 2011 (RU 2011 4471), del 3 ott. 2011 (RU 2011 4513), del
+7 ott. 2011 (RU 2011 4551), del 17 ott. 2011 (RU 2011 4595), del 19 ott. 2011
+(RU 2011 4597), del 25 ott. 2011 (RU 2011 4775) e del 8 nov. 2011, in vigore dal
+10 nov. 2011 (RU 2011 4955).
 
 916.443.106
 
@@ -835,7 +836,7 @@ Regolamento (UE) n. 206/2010 della Commissione, del
 loro parti autorizzati a introdurre nell’Unione europea determinati animali e carni fresche e che definisce le condizioni di
 certificazione veterinaria, GU L 73 del 20.3.2010, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
-n. 801/2011, GU L 205 del 10.8.2011, pag. 27.
+n. 1112/2011, GU L 287 del 4.11.2011, pag. 32.
 Regolamento (CE) n. 999/2001 del Parlamento europeo e del
 Consiglio, del 22 maggio 2001, recante disposizioni per la prevenzione, il controllo e l’eradicazione di alcune encefalopatie
 spongiformi trasmissibili, GU L 147 del 31.5.2001, pag. 1;
@@ -1565,12 +1566,12 @@ valido fino al
 4.3.2011
 
 Introdotto dal n. II dell’O del DFE del 27 ago. 2008 (RU 2008 4443). Nuovo testo giusta
-il n. I cpv. 2 dell’O del UFV del 2 mar. 2011 (RU 2011 947). Aggiornato dal n. I dell’ O
+il n. I cpv. 2 dell’O del UFV del 2 mar. 2011 (RU 2011 947). Aggiornato dal n. I dell’O
 dell’UFV del 15 ago. 2011, in vigore dal 19 ago. 2011 (RU 2011 3803).
 Regolamento (UE) n. 142/2011 della Commissione, del 25 feb. 2011, recante disposizioni
 di applicazione del regolamento (CE) n. 1069/2009 del Parlamento europeo e del Consiglio recante norme sanitarie relative ai sottoprodotti di origine animale e ai prodotti derivati non destinati al consumo umano, e della direttiva 97/78/CE del Consiglio per quanto
-riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera, GU L
-54 del 26.2.2011, pag. 1; modificato in ultimo dal regolamento (UE) n. 749/2011,
+riguarda taluni campioni e articoli non sottoposti a controlli veterinari alla frontiera,
+GU L 54 del 26.2.2011, pag. 1; modificato in ultimo dal regolamento (UE) n. 749/2011,
 GU L 198 del 30.7.2011, pag. 3.
 
 916.443.106
