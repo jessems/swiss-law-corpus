@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20111101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20111101-fr-pdf-a.pdf"
+version: "2011-11-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20111110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20111110-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er novembre 2011)
+du 16 mai 2007 (Etat le 10 novembre 2011)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -216,7 +216,7 @@ viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73
 du 20.3.2010, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 801/2011, JO L 205 du 10.8.2011, p. 27.
+no 1112/2011, JO L 287 du 4.11.2011, p. 32.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -240,8 +240,8 @@ Nouvelle teneur selon le ch. I al. 1 de l’O de l’OVF du 9 nov. 2010 (RO 2010
 des O de l’OVF du 4 mars 2011 (RO 2011 955), du 25 mai 2011 (RO 2011 2337),
 du 3 août 2011 (RO 2011 3729), du 15 août 2011 (RO 2011 3799 3803), du 26 sept. 2011
 (RO 2011 4471), du 3 oct. 2011 (RO 2011 4513), du 7 oct. 2011 (RO 2011 4551),
-du 17 oct. 2011 (RO 2011 4595), du 19 oct. 2011 (RO 2011 4597) et du 25 oct. 2011,
-en vigueur depuis le 1er nov. 2011 (RO 2011 4775).
+du 17 oct. 2011 (RO 2011 4595), du 19 oct. 2011 (RO 2011 4597), du 25 oct. 2011
+(RO 2011 4775) et du 8 nov. 2011, en vigueur depuis le 10 nov. 2011 (RO 2011 4955).
 
 Ordonnance sur les contrôles OITE
 
@@ -885,7 +885,7 @@ viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73
 du 20.3.2010, p. 1;
 modifié en dernier lieu par le règlement d’exécution (UE)
-no 801/2011, JO L 205 du 10.8.2011, p. 27.
+no 1112/2011, JO L 287 du 4.11.2011, p. 32.
 Règlement (CE) no 999/2001 du Parlement européen et du
 Conseil du 22 mai 2001 fixant les règles pour la prévention,
 le contrôle et l’éradication de certaines encéphalopathies
@@ -1284,6 +1284,10 @@ portant application de la directive 97/78/CE du Conseil en ce
 qui concerne certains échantillons et articles exemptés des
 contrôles vétérinaires effectués aux frontières en vertu de cette
 directive, JO L 54 du 26.2.2011, p. 1;
+modifié en dernier lieu par le règlement (UE) no 749/2011 de la
+Commission du 29 juillet 2011 modifiant le règlement (UE)
+no 142/2011 portant application du règlement (CE)
+no 1069/2009 du Parlement européen et du Conseil établissant
 
 18
 
@@ -1295,10 +1299,6 @@ Catégorie
 
 Texte législatif de l’UE
 
-modifié en dernier lieu par le règlement (UE) no 749/2011 de la
-Commission du 29 juillet 2011 modifiant le règlement (UE)
-no 142/2011 portant application du règlement (CE)
-no 1069/2009 du Parlement européen et du Conseil établissant
 des règles sanitaires applicables aux sous-produits animaux et
 produits dérivés non destinés à la consommation humaine et
 portant application de la directive 97/78/CE du Conseil en ce
@@ -1354,6 +1354,11 @@ Parlement européen et du Conseil, portant dérogation au
 règlement (CE) no 852/2004 du Parlement européen et du
 Conseil et modifiant les règlements (CE) no 853/2004 et (CE)
 no 854/2004, JO L 338 du 22.12.2005, p. 27;
+modifié en dernier lieu par le règlement (CE) no 15/2011 de la
+Commission du 10 janvier 2011 modifiant le règlement (CE)
+no 2074/2005 en ce qui concerne les méthodes d’analyse
+reconnues des biotoxines marines chez les mollusques bivalves
+vivants, JO L 6 du 11.1.2011, p. 3.
 
 19
 
@@ -1365,11 +1370,6 @@ Agriculture
 
 Texte législatif de l’UE
 
-modifié en dernier lieu par le règlement (CE) no 15/2011 de la
-Commission du 10 janvier 2011 modifiant le règlement (CE)
-no 2074/2005 en ce qui concerne les méthodes d’analyse
-reconnues des biotoxines marines chez les mollusques bivalves
-vivants, JO L 6 du 11.1.2011, p. 3.
 Décision 2006/199/CE de la Commission du 22 février 2006
 fixant les conditions particulières d’importation des produits de
 la pêche originaires des États-Unis d’Amérique, version du
