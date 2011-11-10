@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "341.110"
 title: "Regolamento sull’esecuzione delle pene e delle misure per gli adulti"
 lang: "it"
-version: "2011-09-09"
-source: "https://www.lexfind.ch/tolv/101595/it"
+version: "2011-11-11"
+source: "https://www.lexfind.ch/tolv/101601/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19782"
 format: "pdf"
 ---
@@ -250,8 +250,17 @@ GIAP può concedere l’esecuzione in giorni separati, se motivi personali, fami
 o sociali lo giustificano.[26]
 2L’esecuzione della pena in giorni separati consiste nel frazionare l’espiazione nei giorni di
 libero del condannato, di regola durante il fine settimana.
+3La persona al beneﬁcio dell’esecuzione in giorni separati, che percepisce uno stipendio, deve
+pagare una partecipazione alle spese di esecuzione della pena. La Divisione stabilisce
+l’ammontare della partecipazione sulla base delle norme concordatarie.[27]
+4La Direzione, su richiesta del condannato, può liberare lo stesso dall’obbligo del pagamento
+della pensione, totalmente o parzialmente, se:
+a) le rimanenti entrate mensili del condannato scendono al di sotto del minimo vitale;
+b)
+il pagamento della pensione impedisce l’adempimento degli obblighi di mantenimento
+familiare.[28]
 Semiprigionia
-Art. 17[27] 1Per le pene privative di libertà ﬁno a un anno e i residui di pena, inferiori a sei
+Art. 17[29] 1Per le pene privative di libertà ﬁno a un anno e i residui di pena, inferiori a sei
 mesi, derivanti dal computo del carcere preventivo soﬀerto, il GIAP può concedere
 l’esecuzione in forma di semiprigionia se le seguenti condizioni sono adempiute:
 a) non vi è da attendersi che la persona detenuta si dia alla fuga o commetta nuovi reati;
@@ -266,19 +275,17 @@ regolare.
 partecipazione alle spese di esecuzione della pena. La Divisione stabilisce l’ammontare della
 partecipazione sulla base delle norme concordatarie.
 3La Direzione, su richiesta del condannato, può liberare lo stesso dall’obbligo del pagamento
-della pensione, totalmente o parzialmente, nel caso che:
+
+della pensione, totalmente o parzialmente, se:
 a) le rimanenti entrate mensili del condannato scendono al di sotto del minimo vitale;
 b)
 il pagamento della pensione impedisce l’adempimento degli obblighi di mantenimento
-familiare.
+familiare.[30]
 Modifiche del regime di semiprigionia
-Art. 18[28] 1La semiprigionia è interrotta dal GIAP e la pena è eseguita in regime ordinario
+Art. 18[31] 1La semiprigionia è interrotta dal GIAP e la pena è eseguita in regime ordinario
 qualora la persona detenuta:
-
-a)
+a) non adempie più alle condizioni secondo l’art. 77b CP;
 b)
-
-non adempie più alle condizioni secondo l’art. 77b CP;
 non rispetta, al momento dell’inizio della pena o durante l’esecuzione della stessa, le
 condizioni fissate (per es. non rispetto degli orari, consumo di alcol o di droghe);
 c) rifiuta di pagare senza motivo valido l’anticipo in contanti o il prezzo della pensione.
@@ -312,7 +319,7 @@ Lavoro e alloggio esterni
 Art. 20
 condannato ha scontato la metà della pena e fanno parte del piano di esecuzione della
 sanzione penale. La formazione è equiparata al lavoro; per quest’ultima, si tiene conto degli
-imperativi del calendario scolastico.[29]
+imperativi del calendario scolastico.[32]
 2In generale, questa fase è preceduta dall’esecuzione della sanzione privativa di libertà in un
 stabilimento aperto o in un reparto aperto di uno stabilimento chiuso.
 3Nel regime di lavoro esterno, la persona detenuta trascorre il suo tempo libero e le notti nello
@@ -326,7 +333,7 @@ all’occupazione esterna.
 regime d’esecuzione delle sanzioni penali e al potere disciplinare dello stabilimento.
 Condizioni della concessione
 1Il lavoro esterno nonché il lavoro e l’alloggio esterni possono essere concessi
-Art. 21[30]
+Art. 21[33]
 dal GIAP a condizione che la persona detenuta:
 a) non presenti rischio di fuga o di commettere altri reati;
 b) non metta in pericolo il mantenimento della sicurezza e dell’ordine pubblico;
@@ -336,8 +343,13 @@ e) si sia dimostrata capace di rispettare i suoi impegni;
 f)
 sia capace di rispettare gli obblighi ﬁssati dal datore di lavoro oppure previsti sul luogo di
 lavoro, nonché quelli fissati dallo stabilimento o ancora per l’alloggio esterno.
+2
+
 2La persona detenuta può essere collocata al lavoro esterno se:
-a) di regola, si è comportata in maniera soddisfacente durante il periodo di collocamento in
+
+a)
+
+di regola, si è comportata in maniera soddisfacente durante il periodo di collocamento in
 regime aperto;
 b) un posto è disponibile in un’istituzione riconosciuta per l’esecuzione del lavoro esterno;
 c) un lavoro appropriato fuori dallo stabilimento è garantito.
@@ -345,30 +357,25 @@ c) un lavoro appropriato fuori dallo stabilimento è garantito.
 a)
 in generale, il suo comportamento è stato soddisfacente per almeno i due terzi della
 durata prevedibile del lavoro esterno (in funzione della liberazione condizionale e/o
-
-b)
-c)
-
 definitiva);
-essa dispone di una camera o di un appartamento adeguati;
-essa sottoscrive il contratto d’alloggio esterno, acconsente e facilita il controllo e la visita
+b) essa dispone di una camera o di un appartamento adeguati;
+c) essa sottoscrive il contratto d’alloggio esterno, acconsente e facilita il controllo e la visita
 a domicilio dell’operatore sociale. Se del caso, si sottopone all’obbligo degli esami delle
 urine.
-
 Partecipazione alle spese
 1La persona al beneﬁcio del lavoro e dell’alloggio esterni, che percepisce uno
-Art. 22[31]
+Art. 22[34]
 stipendio, deve pagare una partecipazione alle spese di esecuzione della pena. La Divisione
 stabilisce l’ammontare della partecipazione sulla base delle norme concordatarie.
 2La Direzione per il lavoro esterno e il Patronato per l’alloggio esterno, su richiesta del
 condannato, possono liberare lo stesso dall’obbligo del pagamento delle spese, totalmente o
-parzialmente, nel caso che:
+parzialmente, se:
 a) le rimanenti entrate mensili del condannato sono al di sotto del minimo vitale;
 b)
 il pagamento della pensione impedisce l’adempimento degli obblighi di mantenimento
-familiare.
+familiare.[35]
 Revoca
-Art. 23[32] 1Se la persona detenuta al beneﬁcio di una simile concessione non adempie più
+Art. 23[36] 1Se la persona detenuta al beneﬁcio di una simile concessione non adempie più
 alle condizioni, il GIAP può revocarla.
 2In casi urgenti, la Direzione e il Patronato possono sospendere provvisoriamente il beneﬁcio;
 in tal caso, la persona condannata deve ritornare nello stabilimento.
@@ -376,7 +383,7 @@ Capitolo quarto
 Misure
 Trattamento ambulatoriale
 1Il trattamento ambulatoriale, con sospensione dell’esecuzione di una pena,
-Art. 24[33]
+Art. 24[37]
 viene eseguito dal Patronato con il terapeuta designato e con il condannato; questi ultimi
 sottoscrivono l’impegno specifico.
 2Il terapeuta deve segnalare il mancato rispetto dell’impegno; allo stesso sarà chiesto di
@@ -384,7 +391,7 @@ esprimersi sul raggiungimento degli obiettivi terapeutici e sulla necessità di 
 trattamento.
 Misure terapeutiche stazionarie
 1Le misure terapeutiche stazionarie sono eseguite d’intesa con i servizi
-Art. 25[34]
+Art. 25[38]
 specialistici, sia pubblici che privati.
 2I collocati presso la Clinica psichiatrica cantonale o in istituzioni specializzate per il
 trattamento delle turbe psichiche (art. 59 CP), delle tossicodipendenze (art. 60 CP) e per i
@@ -405,6 +412,7 @@ Cantonale o presso il Penitenziario «La Stampa».
 eccezioni richieste dalle circostanze.
 Capitolo quinto
 Esecuzione anticipata della pena o della misura
+
 Condizioni e modalità
 1L’esecuzione anticipata di una pena o di una misura permette all’accusato di
 Art. 27
@@ -413,16 +421,15 @@ procedimento lo consenta.
 2Autorizzata l’anticipazione di pena o di collocamento, la Direzione, o il Patronato per i
 collocamenti previsti dagli art. 59, 60 e 61 CP, si occupano dell’esecuzione. L’esecuzione
 anticipata avviene in una struttura chiusa, secondo le regole previste per l’esecuzione di
-
 sentenze. Con l’entrata nello stabilimento di esecuzione, l’accusato inizia a scontare la pena o
 la misura; a partire da tale istante, sottostà al regime di esecuzione, eccetto che lo scopo della
-carcerazione preventiva o di sicurezza vi si opponga.[35]
+carcerazione preventiva o di sicurezza vi si opponga.[39]
 3Una volta che la decisione penale diventa esecutiva, inizia l’esecuzione ordinaria.
 Capitolo sesto
 Trasferimento di condannati
 Principio e condizioni
 1Il GIAP può ordinare l’espiazione di una pena o l’esecuzione di una misura in
-Art. 28[36]
+Art. 28[40]
 uno stabilimento di un altro Cantone, quando ciò sia giustiﬁcato dalla personalità del
 condannato, per il raggiungimento degli obbiettivi previsti nel piano di esecuzione della
 sanzione penale, o da necessità di cura medica; la Direzione può ordinarla quando ciò sia
@@ -466,20 +473,20 @@ accolta dal personale di sorveglianza che le fornisce le prime informazioni util
 copia del regolamento dello stabilimento, possibilmente in una lingua a lei nota.
 2Entro sette giorni dall’incarcerazione, ha luogo un colloquio con un operatore sociale del
 Patronato, allo scopo di conoscere la personalità del nuovo arrivato, le sue attitudini,
-problematiche e bisogni al fine di organizzare la presa a carico.[37]
+problematiche e bisogni al fine di organizzare la presa a carico.[41]
 3La persona incarcerata può chiedere per iscritto un colloquio di Direzione.
 Informazione alla famiglia
 1La persona incarcerata ha il diritto di far avvertire la famiglia, rispettivamente il
 Art. 32
+
 rappresentante legale (genitore, tutore o curatore) dell’avvenuta incarcerazione, previa
 autorizzazione dell’Autorità competente nel caso di detenzione preventiva.
 2Successivamente, il ﬂusso di informazioni con la famiglia viene garantito dalla direzione o dal
 personale designato della struttura. E’ riservata l’autorizzazione dell’Autorità competente.
 Scarcerazione
-1...[38]
+1...[42]
 Art. 33
 2Al momento della liberazione, al detenuto vengono restituiti il denaro e gli oggetti ancora
-
 depositati presso lo stabilimento. Il detenuto deve ﬁrmare una ricevuta di scarico per i beni
 restituiti.
 3Conferma della scarcerazione viene trasmessa alle Autorità interessate. Per le persone
@@ -488,7 +495,7 @@ Capitolo secondo
 Piano di esecuzione
 Pianificazione dell’esecuzione della sanzione penale
 1Il piano dell’esecuzione della sanzione penale o a titolo anticipato è allestito
-Art. 34[39]
+Art. 34[43]
 dall’operatore sociale di riferimento, d’intesa con i collaboratori della Direzione, ed è
 approvato dalla Divisione.
 2Per decidere, essi si fondano in modo particolare su:
@@ -506,9 +513,9 @@ e decisioni tra le autorità coinvolte. Allo stesso modo, esse controllano la pr
 decisioni relative all’applicazione della pianiﬁcazione dell’esecuzione della sanzione e della
 misura penale o dell’esecuzione anticipata, come anche dei mandati eseguiti all’esterno del
 carcere.
-Casi particolari[40]
+Casi particolari[44]
 1Per la semiprigionia, per le pene o residui di pena, dedotto il carcere
-Art. 35[41]
+Art. 35[45]
 preventivo, sino a sei mesi, è previsto un piano di esecuzione sempliﬁcato, allestito
 dall’operatore sociale di riferimento e sottoscritto dalla Direzione.
 2Se il collocamento è inferiore a 6 mesi, l'Uﬃcio dell’assistenza riabilitativa si occupa di
@@ -526,7 +533,7 @@ Sanitaria
 1Ogni persona incarcerata deve essere sottoposta a visita medica al più tardi entro
 Art. 37
 sette giorni dall’incarcerazione; su richiesta della persona incarcerata o per decisione del
-medico, viene effettuata una visita medica d’uscita.[42]
+medico, viene effettuata una visita medica d’uscita.[46]
 2Il carcerato ha diritto all’assistenza medica. I medici possono sottoporlo a visite di controllo e,
 d’intesa con la Direzione, prendere le misure che si impongono.
 Religiosa
@@ -535,6 +542,7 @@ Ogni carcerato può appagare le necessità della sua vita religiosa assistendo a
 servizi previsti all’interno dello stabilimento e può tenere con sé i testi necessari.
 Capitolo quarto
 Contatti con l’esterno
+
 Principio
 1Ogni carcerato deve essere incoraggiato e aiutato a mantenere o stabilire contatti
 Art. 39
@@ -544,7 +552,6 @@ a) le competenti Autorità penali;
 b) le Autorità di esecuzione delle pene e delle misure;
 c)
 le Commissioni europee, nazionali e cantonali di sorveglianza sui diritti dell’uomo e sulle
-
 condizioni di detenzione;
 d) le Rappresentanze consolari e diplomatiche del Paese di origine.
 3Sono riservate le restrizioni e i controlli resi necessari nell’interesse della sicurezza e della
@@ -563,12 +570,12 @@ Art. 41
 situazione.
 2La Direzione provvede ad organizzare l’attività lavorativa dei detenuti e, in collaborazione
 con il Patronato, i corsi di istruzione, l’esercizio ﬁsico e sportivo, il tempo libero ed ogni altra
-attività culturale o ricreativa in comune.[43]
+attività culturale o ricreativa in comune.[47]
 Retribuzione
 1Ogni persona detenuta riceve una retribuzione per il suo lavoro. Lo stesso vale nel
 Art. 42
 caso in cui la persona detenuta esercita un’attività all’interno o all’esterno dello stabilimento,
-organizzata dalla Direzione.[44]
+organizzata dalla Direzione.[48]
 2Un congruo compenso è versato alla persona detenuta in caso di partecipazione ad un
 programma riconosciuto di formazione di base o di formazione continua, che il piano di
 esecuzione o la sanzione penale prevede al posto di un lavoro. La durata del tempo
@@ -579,7 +586,7 @@ Art. 43
 Ogni persona condannata è tenuta a partecipare alle spese in maniera adeguata.
 Formazione
 1La persona detenuta è autorizzata ad intraprendere una formazione di base,
-Art. 44[45]
+Art. 44[49]
 professionale o superiore, come anche un aggiornamento o una riqualiﬁca professionale o
 superiore, a condizione che le circostanze lo permettano.
 2La partecipazione a tale formazione, rispettivamente ai corsi, deve essere iscritta nel piano di
@@ -595,10 +602,11 @@ per scopo di permettere al detenuto di mantenere o ristabilire relazioni normali
 esso non deve né togliere alla pena il suo carattere di prevenzione, né nuocere alla sicurezza
 o all’ordine pubblico.
 Competenze
-Art. 46[46]
+Art. 46[50]
 Riservato il primo congedo, gli altri congedi e gli accompagnamenti sono
 concessi dalla Direzione.
 Capitolo settimo
+
 Regime disciplinare
 Principio e condizioni
 1Può essere punito con sanzione disciplinare il carcerato che agisce
@@ -607,21 +615,12 @@ intenzionalmente o per grave negligenza contro le norme del presente regolamento
 regolamento interno dello stabilimento.
 2Il regime disciplinare è applicato in modo da stimolare il senso di responsabilità e la capacità
 di autocontrollo.
-3
-
 3Sono in particolare considerate infrazioni disciplinari:
-
-a)
-b)
-c)
-d)
-e)
-
-l’evasione e ogni atto teso manifestamente a preparare un’evasione;
-la perturbazione del lavoro e il rifiuto di lavorare;
-il danneggiamento del patrimonio altrui;
-l’insubordinazione e le offese nei confronti del personale dello stabilimento;
-le minacce pronunciate nei confronti del personale dello stabilimento o dei codetenuti e le
+a) l’evasione e ogni atto teso manifestamente a preparare un’evasione;
+b) la perturbazione del lavoro e il rifiuto di lavorare;
+c) il danneggiamento del patrimonio altrui;
+d) l’insubordinazione e le offese nei confronti del personale dello stabilimento;
+e) le minacce pronunciate nei confronti del personale dello stabilimento o dei codetenuti e le
 lesioni portate alla loro integrità corporale;
 f)
 il fatto di intrattenere dei contatti vietati con codetenuti o persone esterne allo
@@ -645,12 +644,12 @@ imputati ed è invitata a pronunciarsi oralmente o per iscritto.
 3Ogni sanzione deve essere motivata.
 4La decisione è comunicata verbalmente all’interessato con l’indicazione della possibilità di
 reclamo; la decisione scritta deve essergli intimata entro 24 ore e copia ne deve essere data
-al GIAP.[47]
+al GIAP.[51]
 Sanzioni
 1Le infrazioni disciplinari possono essere punite con le seguenti sanzioni, che non
 Art. 49
 sono cumulabili:
-a) ...[48]
+a) ...[52]
 b) l’ammonizione scritta;
 c) la sospensione di benefici del regime di incarcerazione;
 d) la multa fino a fr. 200.--;
@@ -662,27 +661,27 @@ g) l’isolamento in cella di rigore fino a cinque giorni.
 incaricato, il quale può, per ragioni mediche, interrompere l’esecuzione del provvedimento.
 Competenze
 1La Direzione è competente a pronunciare le sanzioni disciplinari di cui all’art.
-Art. 50[49]
+Art. 50[53]
 49.
 2La Divisione può inﬂiggere le sanzioni disciplinari di isolamento per una durata massima
 doppia di quella prevista dall’art. 49.
 Comunicazioni
-Art. 51[50] 1Il GIAP è informato di tutte le decisioni di sanzioni prese dalla Direzione.
+Art. 51[54] 1Il GIAP è informato di tutte le decisioni di sanzioni prese dalla Direzione.
 2Un rapporto è inviato al Ministero pubblico nel caso di prevenuti.
 Risarcimento dei danni
 1I carcerati sono responsabili dei danni causati con intenzione o per grave
 Art. 52
 negligenza e sono tenuti a risarcirli, senza pregiudizio dell’eventuale procedimento penale e
 disciplinare.
-2La decisione in materia spetta alla Divisione.[51]
+2La decisione in materia spetta alla Divisione.[55]
+
 Perquisizione
 1I carcerati e le loro celle possono essere sottoposti a perquisizione per motivi di
 Art. 53
 sicurezza.
 2La perquisizione deve essere effettuata nel rispetto della dignità umana del carcerato.
 Capitolo ottavo
-Impiego della forza fisica, uso dei mezzi di coercizione e uso dell’arma da fuoco [52]
-
+Impiego della forza fisica, uso dei mezzi di coercizione e uso dell’arma da fuoco [56]
 Impiego della forza fisica
 1Nei confronti dei carcerati è vietato l’impiego della forza ﬁsica se non nei casi
 Art. 54
@@ -691,7 +690,7 @@ a) per impedire atti di violenza;
 b) per impedire tentativi di evasione;
 c) per vincere la resistenza all’esecuzione degli ordini impartiti.
 2I membri del personale che hanno dovuto far uso della forza ﬁsica hanno l’obbligo di
-immediata segnalazione e di rapporto alla Direzione.[53]
+immediata segnalazione e di rapporto alla Direzione.[57]
 Uso dei mezzi di coercizione
 1Non può essere usato alcun mezzo coercitivo nei confronti di carcerati, se non al
 Art. 55
@@ -703,7 +702,7 @@ Uso dell’arma da fuoco da parte
 degli agenti di custodia armati
 Presupposti e circostanze
 1Gli agenti di custodia armati, solo nell’ambito del trasporto di detenuti,
-Art. 55a[54]
+Art. 55a[58]
 possono utilizzare l’arma da fuoco unicamente per legittima difesa e per impedire la fuga di
 persone che hanno commesso o sono seriamente sospettate di aver commesso un grave
 reato.
@@ -711,7 +710,7 @@ reato.
 luoghi e alle circostanze di adempimento dei compiti aﬃdati dalla legge agli agenti di
 custodia.
 Proporzionalità e modalità particolari
-Art. 55b[55] 1L’uso dell’arma da fuoco deve essere proporzionato allo scopo e alle
+Art. 55b[59] 1L’uso dell’arma da fuoco deve essere proporzionato allo scopo e alle
 circostanze; esso è autorizzato esclusivamente quale mezzo estremo di difesa o di
 coercizione, se altri mezzi disponibili non bastano; quando possibile, l’arma da fuoco va usata
 in modo da non colpire parti vitali.
@@ -725,7 +724,7 @@ persona ferita.
 4L’agente di custodia che ha fatto uso dell’arma avverte immediatamente i suoi superiori e fa
 rapporto scritto alla Direzione sui motivi e le circostanze.
 Formazione e gestione dell’arma
-Art. 55c[56] 1L’agente di custodia dotato di arma da fuoco deve seguire una formazione
+Art. 55c[60] 1L’agente di custodia dotato di arma da fuoco deve seguire una formazione
 permanente presso la Polizia cantonale.
 2I risultati che fanno stato per l’autorizzazione al porto dell’arma da fuoco vengono deﬁniti da
 un ordine di servizio interno.
@@ -734,10 +733,12 @@ cantonale.
 Capitolo nono
 Diritto di reclamo
 Reclamo al Direttore e alla Sezione
-Art. 56[57] I carcerati possono rivolgere istanze o reclami alla Direzione e alla Divisione.
+Art. 56[61] I carcerati possono rivolgere istanze o reclami alla Direzione e alla Divisione.
 Procedure e competenze
+1
+
 1I reclami devono essere indirizzati al Direttore, salvo quelli contro il suo
-Art. 57[58]
+Art. 57[62]
 operato, che sono direttamente inviati alla Divisione.
 2Il reclamo è presentato entro cinque giorni dal momento della pretesa infrazione e non ha
 effetto sospensivo.
@@ -760,16 +761,16 @@ Prevenuti
 1I prevenuti sono sottoposti alle restrizioni stabilite, riservati i casi d’urgenza, in
 Art. 59
 forma scritta dal magistrato per esigenze d’inchiesta e dalla Direzione per motivi di ordine
-interno, disciplina e sicurezza.[59]
+interno, disciplina e sicurezza.[63]
 2Possono svolgere individualmente un’attività propria o attribuita.
 Relazioni con l’esterno e con il difensore
 1Le relazioni del prevenuto con l’esterno e con il difensore sono disciplinate dal
 Art. 60
 magistrato competente.
-2Le decisioni del magistrato devono essere comunicate in forma scritta alla Direzione.[60]
+2Le decisioni del magistrato devono essere comunicate in forma scritta alla Direzione.[64]
 Art. 61
 
-...[61]
+...[65]
 TITOLO VII
 Disposizioni finali
 
@@ -789,7 +790,7 @@ il regolamento sul patronato nel Cantone Ticino del 20 novembre 1991.
 Entrata in vigore
 Art. 64
 Il presente regolamento è pubblicato nel Bollettino uﬃciale delle leggi e degli atti
-esecutivi ed entra immediatamente in vigore.[62]
+esecutivi ed entra immediatamente in vigore.[66]
 Pubblicato nel BU 2007, 83.
 
 [1] Ingresso modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
@@ -798,6 +799,7 @@ Pubblicato nel BU 2007, 83.
 [4] Nota marginale modificata dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
 [5] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
 [6] Lett. introdotta dal R 7.9.2011; in vigore dal 9.9.2011 - BU 2011, 492.
+
 [7] Nota marginale modificata dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
 [8] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
 [9] Nota marginale modificata dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
@@ -806,7 +808,6 @@ Pubblicato nel BU 2007, 83.
 [12] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
 [13] Nota marginale modificata dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
 [14] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-
 [15] Titolo modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
 [16] Capitolo modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
 [17] Nota marginale modificata dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
@@ -819,40 +820,44 @@ Pubblicato nel BU 2007, 83.
 [24] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
 [25] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
 [26] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[27] Art. modiﬁcato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563; precedente modiﬁca:
+[27] Cpv. introdotto dal R 9.11.2011; in vigore dall’11.11.2011 - BU 2011, 523.
+[28] Cpv. introdotto dal R 9.11.2011; in vigore dall’11.11.2011 - BU 2011, 523.
+[29] Art. modiﬁcato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563; precedente modiﬁca:
 BU 2008, 656.
-[28] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[29] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[30] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[30] Cpv. modificato dal R 9.11.2011; in vigore dall’11.11.2011 - BU 2011, 523.
 [31] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[32] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[32] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
 [33] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
 [34] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[35] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[35] Cpv. modificato dal R 9.11.2011; in vigore dall’11.11.2011 - BU 2011, 523.
 [36] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[37] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[38] Cpv. abrogato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[39] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[40] Nota marginale modificata dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[41] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[42] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[43] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[44] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[37] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[38] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[39] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[40] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[41] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[42] Cpv. abrogato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[43] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[44] Nota marginale modificata dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
 [45] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[46] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[46] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
 [47] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[48] Lett. abrogata dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[48] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
 [49] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
 [50] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
 [51] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[52] Sottotitolo modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[53] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[54] Art. introdotto dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[55] Art. introdotto dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[56] Art. introdotto dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[57] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[58] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[59] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[60] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[61] Art. abrogato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
-[62] Entrata in vigore: 9 marzo 2007 - BU 2007, 83.
+[52] Lett. abrogata dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[53] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[54] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[55] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[56] Sottotitolo modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[57] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[58] Art. introdotto dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[59] Art. introdotto dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[60] Art. introdotto dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[61] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[62] Art. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[63] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[64] Cpv. modificato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[65] Art. abrogato dal R 21.12.2010; in vigore dal 1.1.2011 - BU 2010, 563.
+[66] Entrata in vigore: 9 marzo 2007 - BU 2007, 83.
