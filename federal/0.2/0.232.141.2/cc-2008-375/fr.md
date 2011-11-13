@@ -4,8 +4,8 @@ sr: "0.232.141.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/375"
 title: "Traité du 1<sup>er</sup> juin 2000 sur le droit des brevets"
 lang: "fr"
-version: "2010-03-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20100325/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20100325-fr-pdf-a.pdf"
+version: "2011-11-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/375/20111114/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-375-20111114-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,11 +19,9 @@ Approuvé par l’Assemblée fédérale le 22 juin 20071
 Instrument de ratification déposé par la Suisse le 31 mars 2008
 Entré en vigueur pour la Suisse le 1er juillet 2008
 
-(Etat le 25
+(Etat le 14 novembre 2011)
 
 Art. 1
-
-mars 2010)
 
 Expressions abrégées
 
@@ -85,11 +83,9 @@ xvi) on entend par «Convention de Paris» la Convention de Paris pour la protec
 modifiée;
 xvii) on entend par «Traité de coopération en matière de brevets» («PCT») le
 Traité de coopération en matière de brevets3, signé le 19 juin 1970, ainsi que
-le règlement d’exécution4 et les instructions administratives de ce traité,
-révisés et modifiés;
+le règlement d’exécution4 et les instructions administratives de ce traité, révisés et modifiés;
 xviii) on entend par «Partie contractante» tout Etat ou toute organisation intergouvernementale qui est partie au présent traité;
-xix) on entend par «législation», lorsque la Partie contractante est un Etat, la législation de cet Etat et, lorsque la Partie contractante est une organisation
-intergouvernementale, les normes juridiques de cette organisation intergouvernementale;
+xix) on entend par «législation», lorsque la Partie contractante est un Etat, la législation de cet Etat et, lorsque la Partie contractante est une organisation intergouvernementale, les normes juridiques de cette organisation intergouvernementale;
 xx) on entend par «instrument de ratification» également les instruments
 d’acceptation ou d’approbation;
 xxi) on entend par «Organisation» l’Organisation Mondiale de la Propriété Intellectuelle;
@@ -132,8 +128,7 @@ applicables aux demandes nationales et régionales de brevet d’invention ou
 de brevet d’addition qui sont déposées auprès de l’office, ou pour l’office,
 d’une Partie contractante et qui appartiennent:
 i) à des catégories déterminées de demandes qu’il est permis de déposer
-comme demandes internationales selon le Traité de coopération en
-matière de brevets;
+comme demandes internationales selon le Traité de coopération en matière de brevets;
 ii) aux demandes divisionnaires de brevet d’invention ou de brevet
 d’addition qui relèvent des catégories de demandes visées au point i) et
 à l’art. 4G.1) ou 2) de la Convention de Paris.
@@ -201,8 +196,7 @@ ii) soient données dans une langue acceptée par l’office.
 
 b)
 
-La partie visée à l’al. 1)a)iii) peut, aux fins de l’attribution de la date de
-dépôt, être déposée dans n’importe quelle langue.
+La partie visée à l’al. 1)a)iii) peut, aux fins de l’attribution de la date de dépôt, être déposée dans n’importe quelle langue.
 
 3. Lorsque la demande ne remplit pas une ou plusieurs des conditions prévues par la
 Partie contractante en vertu des al. 1) et 2), l’office le notifie dans les meilleurs
@@ -229,16 +223,13 @@ dessin qui ne semble pas y figurer, il le notifie au déposant à bref délai.
 
 Lorsqu’une partie manquante de la description ou un dessin manquant est
 déposé auprès de l’office dans le délai prescrit dans le règlement d’exécution, cette partie de la description ou ce dessin est incorporé à la demande
-et, sous réserve des sous-al. b) et c), la date de dépôt est soit la date à
-laquelle l’office a reçu cette partie de la description ou ce dessin, soit la date
-à laquelle toutes les conditions prévues par la Partie contractante en vertu
-des al. 1) et 2) sont remplies, selon celle de ces deux dates qui est postérieure.
+et, sous réserve des sous-al. b) et c), la date de dépôt est soit la date à laquelle l’office a reçu cette partie de la description ou ce dessin, soit la date à laquelle toutes les conditions prévues par la Partie contractante en vertu des al.
+1) et 2) sont remplies, selon celle de ces deux dates qui est postérieure.
 
 b)
 
-Lorsque la partie manquante de la description ou le dessin manquant est
-déposé en vertu du sous-al. a) de manière à remédier à son omission d’une
-demande qui, à la date à laquelle l’office a initialement reçu l’un au moins
+Lorsque la partie manquante de la description ou le dessin manquant est déposé en vertu du sous-al. a) de manière à remédier à son omission d’une demande qui, à la date à laquelle l’office a initialement reçu l’un au moins des
+éléments indiqués à l’al. 1)a), revendique la priorité d’une demande anté-
 
 4
 
@@ -246,8 +237,9 @@ Droit des brevets. Tr.
 
 0.232.141.2
 
-des éléments indiqués à l’al. 1)a), revendique la priorité d’une demande antérieure, la date de dépôt, sur requête du déposant présentée dans le délai
-prescrit dans le règlement d’exécution, et sous réserve des conditions prescrites dans ledit règlement, est la date à laquelle toutes les conditions prévues par la Partie contractante en vertu des al. 1) et 2) sont remplies.
+rieure, la date de dépôt, sur requête du déposant présentée dans le délai prescrit dans le règlement d’exécution, et sous réserve des conditions prescrites
+dans ledit règlement, est la date à laquelle toutes les conditions prévues par
+la Partie contractante en vertu des al. 1) et 2) sont remplies.
 c)
 
 Lorsque la partie manquante de la description ou le dessin manquant déposé
@@ -305,13 +297,13 @@ des conditions qui s’y ajouteraient.
 Une Partie contractante peut exiger que le contenu d’une demande correspondant au contenu de la requête d’une demande internationale déposée en
 vertu du Traité de coopération en matière de brevets soit présenté sur un
 formulaire de requête prescrit par elle. Une Partie contractante peut aussi
+exiger que tout contenu supplémentaire autorisé en vertu de l’al. 1)ii) ou
 5
 
 0.232.141.2
 
 Propriété industrielle
 
-exiger que tout contenu supplémentaire autorisé en vertu de l’al. 1)ii) ou
 prescrit dans le règlement d’exécution en vertu de l’al. 1)iii) figure dans ce
 formulaire de requête.
 b)
@@ -346,8 +338,7 @@ b)
 Lorsque l’une des conditions requises par la Partie contractante en vertu de
 l’al. 1), 5) ou 6) en ce qui concerne une revendication de priorité n’est pas
 remplie dans le délai prescrit dans le règlement d’exécution, la revendication
-de priorité peut, sous réserve de l’art. 13, être réputée inexistante. Sous
-réserve de l’art. 5.7)b), aucune autre sanction ne peut être appliquée.
+de priorité peut, sous réserve de l’art. 13, être réputée inexistante. Sous réserve de l’art. 5.7)b), aucune autre sanction ne peut être appliquée.
 
 Art. 7
 1. a)
@@ -357,8 +348,7 @@ Art. 7
 Mandataire
 Une Partie contractante peut exiger qu’un mandataire constitué aux fins
 d’une procédure devant l’office:
-i) ait le droit, en vertu de la législation applicable, d’exercer auprès de
-celui-ci, en ce qui concerne les demandes et les brevets;
+i) ait le droit, en vertu de la législation applicable, d’exercer auprès de celui-ci, en ce qui concerne les demandes et les brevets;
 
 Droit des brevets. Tr.
 
@@ -385,8 +375,7 @@ personne intéressée ayant constitué ce mandataire.
 2. a)
 
 Une Partie contractante peut exiger qu’un déposant, un titulaire ou une autre
-personne intéressée constitue un mandataire aux fins de toute procédure
-devant l’office, étant entendu qu’un déposant, un titulaire, un cessionnaire
+personne intéressée constitue un mandataire aux fins de toute procédure devant l’office, étant entendu qu’un déposant, un titulaire, un cessionnaire
 d’une demande ou une autre personne intéressée peut agir lui même devant
 l’office aux fins des procédures suivantes:
 i) dépôt d’une demande aux fins de l’attribution d’une date de dépôt;
@@ -417,7 +406,7 @@ Art. 8
 Communications; adresses
 Sauf pour l’attribution d’une date de dépôt en vertu de l’art. 5.1), et sous
 réserve de l’art. 6.1), le règlement d’exécution énonce, sous réserve des
-sous-al. b) à d), les conditions qu’une Partie contractante est autorisée à
+sous-al. b) à d), les conditions qu’une Partie contractante est autorisée à im-
 
 7
 
@@ -425,7 +414,7 @@ sous-al. b) à d), les conditions qu’une Partie contractante est autorisée à
 
 Propriété industrielle
 
-imposer en ce qui concerne la forme et le mode de transmission des communications.
+poser en ce qui concerne la forme et le mode de transmission des communications.
 b)
 
 Aucune Partie contractante n’est tenue d’accepter le dépôt des communications autrement que sur papier.
@@ -620,8 +609,7 @@ Correction ou adjonction d’une revendication de priorité;
 restauration du droit de priorité
 
 1. Sauf disposition contraire du règlement d’exécution, une Partie contractante
-prévoit la correction d’une revendication de priorité ou son adjonction à une
-demande (la «demande ultérieure»), si:
+prévoit la correction d’une revendication de priorité ou son adjonction à une demande (la «demande ultérieure»), si:
 i)
 
 une requête à cet effet est présentée à l’office conformément aux conditions
@@ -763,12 +751,11 @@ matière de brevets
 en matière de brevets postérieure au 2 juin 2000 qui est compatible avec les articles
 du présent traité est applicable aux fins du présent traité et de son règlement d’exécution si l’Assemblée en décide ainsi, dans le cas considéré, à la majorité des trois
 quarts des votes exprimés.
-2. Une disposition du Traité de coopération en matière de brevets en vertu de
-laquelle une disposition révisée ou modifiée de ce traité n’est pas applicable à
-l’égard d’un Etat partie audit traité, ou à l’égard de l’office d’un tel Etat ou d’un
-office agissant pour un tel Etat, tant qu’elle reste incompatible avec la législation
-nationale appliquée par cet Etat ou cet office n’est pas applicable aux fins du présent
-traité et de son règlement d’exécution.
+2. Une disposition du Traité de coopération en matière de brevets en vertu de laquelle une disposition révisée ou modifiée de ce traité n’est pas applicable à l’égard
+d’un Etat partie audit traité, ou à l’égard de l’office d’un tel Etat ou d’un office
+agissant pour un tel Etat, tant qu’elle reste incompatible avec la législation nationale
+appliquée par cet Etat ou cet office n’est pas applicable aux fins du présent traité et
+de son règlement d’exécution.
 Art. 17
 1. a)
 b)
@@ -814,12 +801,10 @@ La moitié des membres de l’Assemblée qui sont des Etats constitue le quorum.
 b)
 
 Nonobstant les dispositions du sous-al. a), si, lors d’une session, le nombre
-des membres de l’Assemblée qui sont des Etats et qui sont représentés est
-inférieur à la moitié mais égal ou supérieur au tiers des membres de
+des membres de l’Assemblée qui sont des Etats et qui sont représentés est inférieur à la moitié mais égal ou supérieur au tiers des membres de
 l’Assemblée qui sont des Etats, l’Assemblée peut prendre des décisions; toutefois, les décisions de l’Assemblée, à l’exception de celles qui concernent
 sa procédure, ne deviennent exécutoires que lorsque les conditions énoncées
-ci-après sont remplies. Le Bureau international communique lesdites décisions aux membres de l’Assemblée qui sont des Etats et qui n’étaient pas
-représentés, en les invitant à exprimer par écrit, dans un délai de trois mois à
+ci-après sont remplies. Le Bureau international communique lesdites décisions aux membres de l’Assemblée qui sont des Etats et qui n’étaient pas représentés, en les invitant à exprimer par écrit, dans un délai de trois mois à
 compter de la date de la communication, leur vote ou leur abstention. Si, à
 l’expiration de ce délai, le nombre desdits membres ayant ainsi exprimé leur
 vote ou leur abstention est au moins égal au nombre de membres qui faisait
@@ -933,8 +918,7 @@ contractantes six mois au moins avant d’être soumises à l’examen de
 l’Assemblée.
 b)
 
-L’adoption de toute modification des dispositions visées au sous-al. a)
-requiert les trois quarts des votes exprimés.
+L’adoption de toute modification des dispositions visées au sous-al. a) requiert les trois quarts des votes exprimés.
 
 c)
 
@@ -942,8 +926,7 @@ Toute modification des dispositions visées au sous-al. a) entre en vigueur un
 mois après que le Directeur général a reçu, de la part des trois quarts des
 Parties contractantes qui étaient membres de l’Assemblée au moment où celle-ci a adopté la modification, des notifications écrites faisant état de
 l’acceptation de cette modification conformément à leurs règles constitutionnelles respectives. Toute modification desdites dispositions ainsi acceptée lie toutes les Parties contractantes qui sont liées par le présent traité au
-moment où la modification entre en vigueur et les Etats ou organisations
-intergouvernementales qui le deviennent à une date ultérieure.
+moment où la modification entre en vigueur et les Etats ou organisations intergouvernementales qui le deviennent à une date ultérieure.
 
 Art. 20
 
@@ -1064,8 +1047,7 @@ au Directeur général.
 2. La dénonciation prend effet un an après la date à laquelle le Directeur général a
 reçu la notification ou à une date ultérieure indiquée dans celle-ci. Elle n’a aucune
 incidence sur l’application du présent traité aux demandes qui sont en instance ou
-aux brevets qui sont en vigueur, en ce qui concerne la Partie contractante qui
-dénonce le traité, au moment de la prise d’effet de la dénonciation.
+aux brevets qui sont en vigueur, en ce qui concerne la Partie contractante qui dénonce le traité, au moment de la prise d’effet de la dénonciation.
 Art. 25
 
 Langues du traité
@@ -1092,9 +1074,9 @@ devenir partie au traité en vertu de l’art. 20.1) et par l’Organisation eur
 
 18
 
-0.232.141.2
-
 Droit des brevets. Tr.
+
+0.232.141.2
 
 brevets, l’Organisation eurasienne des brevets et l’Organisation régionale africaine
 de la propriété industrielle.
@@ -1107,7 +1089,13 @@ Dépositaire; enregistrement
 l’Organisation des Nations Unies.
 (Suivent les signatures)
 
-Champ d’application le 25 mars 20105
+19
+
+0.232.141.2
+
+Propriété industrielle
+
+Champ d’application le 14 novembre 20115
 Etats parties
 
 Ratification
@@ -1122,6 +1110,7 @@ Estonie
 Finlande
 France
 Hongrie
+Kazakhstan
 Kirghizistan
 Lettonie
 Liechtenstein
@@ -1130,10 +1119,16 @@ Moldova
 Nigéria
 Oman
 Ouzbékistan
+Pays-Bas
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Roumanie
 Royaume-Uni
 Ile de Man
 Russie
+Serbie
 Slovaquie
 Slovénie
 Suède
@@ -1149,6 +1144,7 @@ Ukraine
 6 décembre
 5 octobre
 12 décembre
+19 juillet
 24 avril
 12 mars
 18 septembre
@@ -1157,19 +1153,8 @@ Ukraine
 19 décembre
 16 juillet
 19 avril
-28 janvier
-22 décembre
-22 décembre
-12 mai
-16 juillet
-8 mai
 27 septembre
-31 mars
-31 mars
-
-5
-
-Entrée en vigueur
+27 septembre
 
 2010
 2008 A
@@ -1180,6 +1165,7 @@ Entrée en vigueur
 2005 A
 2009
 2007
+2011 A
 2002
 2010
 2009 A
@@ -1188,15 +1174,8 @@ Entrée en vigueur
 2002
 2007 A
 2006 A
-2005
-2005
-2005
-2009 A
-2002 A
-2002
-2007
-2008
-2003 A
+2010
+2010
 
 17 mai
 16 mars
@@ -1207,6 +1186,7 @@ Entrée en vigueur
 6 mars
 5 janvier
 12 mars
+19 octobre
 28 avril
 12 juin
 18 décembre
@@ -1215,10 +1195,63 @@ Entrée en vigueur
 28 avril
 16 octobre
 19 juillet
+27 décembre
+27 décembre
+
+2010
+2009
+2005
+2005
+2005
+2005
+2006
+2010
+2008
+2011
+2005
+2010
+2009
+2010
+2005
+2005
+2007
+2006
+2010
+2010
+
+27 septembre
+27 septembre
+28 janvier
+22 décembre
+22 décembre
+12 mai
+20 mai
+16 juillet
+8 mai
+27 septembre
+31 mars
+31 mars
+
+2010
+2010
+2005
+2005
+2005
+2009 A
+2010
+2002 A
+2002
+2007
+2008
+2003 A
+
+27 décembre
+27 décembre
 28 avril
 22 mars
 22 mars
 12 août
+20 août
 28 avril
 28 avril
 27 décembre
@@ -1226,39 +1259,23 @@ Entrée en vigueur
 28 avril
 
 2010
-2009
-2005
-2005
-2005
-2005
-2006
 2010
-2008
-2005
-2010
-2009
-2010
-2005
-2005
-2007
-2006
 2005
 2006
 2006
 2009
+2010
 2005
 2005
 2007
 2008
 2005
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-19
-
-0.232.141.2
+5
 
 20
 
-Propriété industrielle
+Entrée en vigueur
+
+RO 2008 2700, 2010 1521 et 2012 99. Une version du champ d’application mise à jour
+est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
