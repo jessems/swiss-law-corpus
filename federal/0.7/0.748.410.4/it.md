@@ -4,8 +4,8 @@ sr: "0.748.410.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/21"
 title: "Protocollo aggiuntivo n. 2 del 25 settembre 1975 che modifica la Convenzione per l'unificazione di alcune norme relative al trasporto aereo internazionale firmata a Varsavia il 12 ottobre 1929, emendata dal Protocollo fatto all'Aja il 28 settembre 1955"
 lang: "it"
-version: "2007-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/21/20070426/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-21-20070426-it-pdf-a.pdf"
+version: "2011-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/21/20111115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-21-20111115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 9 giugno 19872
 Ratificato dalla Svizzera con strumento depositato il 9 dicembre 1987
 Entrato in vigore per la Svizzera il 15 febbraio 1996
 
-(Stato 26 aprile 2007)
+(Stato 15 novembre 2011)
 
 I Governi sottoscritti,
 considerando che è auspicabile modificare la Convenzione per l’unificazione di
@@ -102,7 +102,7 @@ Contraente.
 
 2
 
-Unificazione di alcune norme relative al trasporto aereo internazionale –
+Unificazione di alcune norme relative al trasporto aereo internazionale.
 Prot. agg. n.2
 
 0.748.410.4
@@ -184,7 +184,7 @@ emendata all’Aja nel 1955 e dal Protocollo aggiuntivo n. 2 di Montreal del 195
 
 4
 
-Unificazione di alcune norme relative al trasporto aereo internazionale –
+Unificazione di alcune norme relative al trasporto aereo internazionale.
 Prot. agg. n.2
 
 0.748.410.4
@@ -236,12 +236,12 @@ testo in francese, lingua nella quale era stata redatta la Convenzione di Varsav
 
 6
 
-Unificazione di alcune norme relative al trasporto aereo internazionale –
+Unificazione di alcune norme relative al trasporto aereo internazionale.
 Prot. agg. n.2
 
 0.748.410.4
 
-Campo d'applicazione il 26 aprile 20076
+Campo d’applicazione il 15 novembre 20116
 Stati partecipanti
 
 Ratifica
@@ -281,11 +281,11 @@ Kuwait
 Libano
 Macedonia
 Messico
+Montenegro
 Niger
 Norvegia
 Nuova Zelanda
 Tokelau
-Oman
 
 14 marzo
 24 gennaio
@@ -319,11 +319,11 @@ Oman
 4 agosto
 1° settembre
 18 maggio
+1° aprile
 15 febbraio
 4 agosto
 3 dicembre
 3 dicembre
-15 febbraio
 
 6
 
@@ -361,11 +361,11 @@ Entrata in vigore
 2000 A
 1994 S
 1984
+2008 S
 1996 A
 1983
 1999 A
 1999
-1996 A
 
 15 febbraio
 23 aprile
@@ -399,11 +399,11 @@ Entrata in vigore
 2 novembre
 15 febbraio
 15 febbraio
+3 giugno
 15 maggio
 15 febbraio
 2 marzo
 2 marzo
-15 maggio
 
 1996
 2000
@@ -437,98 +437,98 @@ Entrata in vigore
 2000
 1996
 1996
+2006
 1996
 1996
 2000
 2000
-1996
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+RU 2003 169, 2007 4417 e 2012 391. Una versione aggiornata del campo d’applicazione
+è pubblicata sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
 
 7
 
 0.748.410.4
 
-Stati partecipanti
-
 Aviazione
+
+Stati partecipanti
 
 Ratifica
 Adesione (A)
 Dichiarazione di
 successione (S)
 
+Oman
 Paesi Bassi
-7 gennaio
-Antille olandesi
-7 gennaio
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Perù
-4 luglio
 Portogallo
-7 aprile
 Regno Unito
-5 luglio
 Akrotiri e Dhekelia
-5 luglio
 Anguilla
-5 luglio
 Bermuda
-5 luglio
 Gibilterra
-5 luglio
 gruppo Pitcairn (Ducie, Oeno,
 Henderson e Pitcairn)
-5 luglio
 Guernesey
-5 luglio
 Isola di Man
-5 luglio
 Isole Caimane
-5 luglio
-Isole Falkland e dipendenze (Georgia del Sud e Isole Sandwich
-del Sud)
-5 luglio
+Isole Falkland e dipendenze
+(Georgia del Sud e Isole
+Sandwich del Sud)
 Isole Turche e Caicos
-5 luglio
 Isole Vergini britanniche
-5 luglio
 Jersey
-5 luglio
 Montserrat
-5 luglio
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
-5 luglio
+Sant’Elena e dipendenze
+(Ascension e Tristan da Cunha)
 Terra antartica britannica
-5 luglio
-Territorio britannico dell'Oceano
-Indiano
-5 luglio
+Territorio britannico
+dell’Oceano Indiano
 Serbia
-18 luglio
 Slovenia
-7 agosto
 Spagna
-8 gennaio
 Svezia
-28 giugno
 Svizzera
-9 dicembre
 Togo
-5 maggio
 Tunisia
-28 maggio
 Uzbekistan
-27 febbraio
 Venezuela
-14 luglio
-*
 
-8
+15 febbraio
+7 gennaio
+7 gennaio
+7 gennaio
 
-Riserve e dichiarazioni, vedi qui appresso.
+1996 A
+1983
+1983
+1983
 
-Entrata in vigore
+15 maggio
+15 febbraio
+15 febbraio
+15 febbraio
+
+1996
+1996
+1996
+1996
+
+7 gennaio
+7 gennaio
+4 luglio
+7 aprile
+5 luglio
+5 luglio
+5 luglio
+5 luglio
+5 luglio
 
 1983
 1983
@@ -560,6 +560,11 @@ Entrata in vigore
 1996
 1996
 
+5 luglio
+5 luglio
+5 luglio
+5 luglio
+
 1984
 1984
 1984
@@ -575,6 +580,12 @@ Entrata in vigore
 1996
 1996
 
+5 luglio
+5 luglio
+5 luglio
+5 luglio
+5 luglio
+
 1984
 1984
 1984
@@ -593,6 +604,9 @@ Entrata in vigore
 1996
 1996
 
+5 luglio
+5 luglio
+
 1984
 1984
 
@@ -601,6 +615,17 @@ Entrata in vigore
 
 1996
 1996
+
+5 luglio
+18 luglio
+7 agosto
+8 gennaio
+28 giugno
+9 dicembre
+5 maggio
+28 maggio
+27 febbraio
+14 luglio
 
 1984
 2001 S
@@ -635,7 +660,15 @@ Entrata in vigore
 1997
 1996
 
-Unificazione di alcune norme relative al trasporto aereo internazionale –
+*
+
+8
+
+Riserve e dichiarazioni, vedi qui appresso.
+
+Entrata in vigore
+
+Unificazione di alcune norme relative al trasporto aereo internazionale.
 Prot. agg. n.2
 
 0.748.410.4
