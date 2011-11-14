@@ -4,8 +4,8 @@ sr: "414.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/210_210_210"
 title: "Loi fédérale du 4 octobre 1991 sur les écoles polytechniques fédérales (Loi sur les EPF)"
 lang: "fr"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20100301-fr-pdf-a.pdf"
+version: "2011-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20111115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20111115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ sur les écoles polytechniques fédérales
 414.110
 
 (Loi sur les EPF)
-du 4 octobre 1991 (Etat le 1er mars 2010)
+du 4 octobre 1991 (Etat le 15 novembre 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu les art. 27 et 27sexies de la constitution1,2
-vu le message du Conseil fédéral du 14 décembre 19873,
+vu les art. 63a, al. 1, et 64, al. 3, de la Constitution1,
+vu le message du Conseil fédéral du 14 décembre 19872,3
 arrête:
 
 Chapitre 1
@@ -69,16 +69,15 @@ de fournir des services de caractère scientifique et technique;
 
 RO 1993 210
 1
-[RS 1 3; RO 1973 1051, 1985 1648]. Aux dispositions mentionnées correspondent
-actuellement les art. 63 et 64 de la Constitution du 18 avril 1999 (RS 101).
+RS 101
 2
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
-3
 FF 1988 I 697
+3
+Nouvelle teneur selon le ch. I de la LF du 17 juin 2011, en vigueur depuis le 15 nov. 2011
+(RO 2011 4789; FF 2011 715).
 4
-Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis le
+1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 
 1
 
@@ -141,14 +140,14 @@ pas expressément conférées au Conseil des EPF.
 2
 
 Introduite par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
+(RO 2003 4265; FF 2002 3251).
 Introduite par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
+(RO 2003 4265; FF 2002 3251).
 Introduit par le ch. I de la LF du 21 mars 2003 (RO 2003 4265 4277; FF 2002 3251).
 Nouvelle teneur selon le ch. I 2 de la LF du 17 juin 2005 sur le programme d’allégement
-budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427 5431; FF 2005 693).
+budgétaire 2004, en vigueur depuis le 1er janv. 2006 (RO 2005 5427; FF 2005 693).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 
 414.110
 
@@ -214,12 +213,12 @@ par un titre universitaire;
 12
 
 Introduit par le ch. 3 de l’annexe à la LF du 23 juin 2006 (Nouveau numéro d’assuré
-AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259 5263; FF 2006 515).
+AVS), en vigueur depuis le 1er déc. 2007 (RO 2007 5259; FF 2006 515).
 RS 831.10
 Abrogé par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
+(RO 2003 4265; FF 2002 3251).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 
 3
 
@@ -296,15 +295,15 @@ prennent des mesures pour faciliter la prise en charge des enfants.16
 4
 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
-Introduit le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
-Introduit le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4265; FF 2002 3251).
+Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4265; FF 2002 3251).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-e 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
-Introduit le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
+e 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
+Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4265; FF 2002 3251).
 
 414.110
 
@@ -374,13 +373,13 @@ ment et de recherche ainsi que les chargés de cours.
 21
 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-e 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+e 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 
 5
 
@@ -441,10 +440,7 @@ pensions27, les conditions d’engagement et la prévoyance professionnelle des 
 2 Les rapports de travail du personnel sont régis par la loi du 24 mars 2000 sur le per-
 
 sonnel de la Confédération pour autant que la présente loi n’en dispose pas autrement.
-3 Dans la mesure où l’exigent l’enseignement et la recherche, le Conseil des EPF
 
-peut, dans le cadre de l’art. 6, al. 5, de la loi du 24 mars 2000 sur le personnel de la
-Confédération, édicter des dispositions relatives à l’engagement de professeurs sur la
 22
 23
 24
@@ -455,13 +451,13 @@ Confédération, édicter des dispositions relatives à l’engagement de profes
 6
 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 Abrogés par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
+(RO 2003 4265; FF 2002 3251).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 RS 172.220.1
 [RO 2001 707, 2004 5265, 2006 2197 annexe ch. 13, 2007 2821. RO 2007 2239
 art. 27]. Voir actuellement la loi du 20 déc. 2006 relative à PUBLICA (RS 172.222.1).
@@ -470,6 +466,10 @@ art. 27]. Voir actuellement la loi du 20 déc. 2006 relative à PUBLICA (RS 172.
 
 Loi sur les EPF
 
+3 Dans la mesure où l’exigent l’enseignement et la recherche, le Conseil des EPF
+
+peut, dans le cadre de l’art. 6, al. 5, de la loi du 24 mars 2000 sur le personnel de la
+Confédération, édicter des dispositions relatives à l’engagement de professeurs sur la
 base d’un contrat de droit privé; ces dispositions sont soumises à l’approbation du
 Conseil fédéral.
 4 Dans des cas dûment motivés, le Conseil des EPF peut employer un professeur au-
@@ -532,9 +532,9 @@ Introduit par le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 1er août 
 (RO 2008 431 432; FF 2007 1149).
 RS 220
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 Introduite le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
+(RO 2003 4265; FF 2002 3251).
 
 7
 
@@ -612,11 +612,11 @@ b.
 le vice-président;
 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 
 414.110
 
@@ -703,9 +703,9 @@ décisions qui lui sont déléguées par le règlement.
 38
 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 
 9
 
@@ -771,19 +771,19 @@ le règlement interne.
 
 10
 
-Introduit le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
-Introduit le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
+Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4265; FF 2002 3251).
+Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4265; FF 2002 3251).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58 al. 1 LParl – RS 171.10).
 Abrogé par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
+(RO 2003 4265; FF 2002 3251).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 
 414.110
 
@@ -856,9 +856,9 @@ tés.46
 46
 
 Nouvelle teneur de la phrase selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 
 11
 
@@ -921,7 +921,7 @@ mandat en cours.
 12
 
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 
 414.110
 
@@ -1042,11 +1042,11 @@ mise à l’approbation du Conseil fédéral.
 14
 
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
+(RO 2003 4265; FF 2002 3251).
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
+(RO 2003 4265; FF 2002 3251).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 
 414.110
 
@@ -1103,6 +1103,7 @@ a.
 
 51
 52
+
 53
 54
 55
@@ -1111,14 +1112,15 @@ se fait passer pour un enseignant d’une EPF sans avoir été nommé à cette
 fonction;
 
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
+(RO 2003 4265; FF 2002 3251).
 Nouvelle teneur selon le ch. 36 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069;
+FF 2001 4000).
 RS 170.32
 Nouvelle teneur selon le ch. II al. 2 de la LF du 25 sept. 2009, en vigueur depuis le
 1er mars 2010 (RO 2010 651 658; FF 2009 419).
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
+(RO 2003 4265; FF 2002 3251).
 
 15
 
@@ -1189,17 +1191,17 @@ la loi fédérale du 11 décembre 1964 concernant la compétence de fixer les
 prestations de la Confédération aux anciens professeurs de l’Ecole polytechnique fédérale et à leurs survivants63;
 
 Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 Anciennement chap. 6. Nouvelle teneur selon le ch. I de la LF du 21 mars 2003,
-en vigueur depuis le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+en vigueur depuis le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
+(RO 2003 4265; FF 2002 3251).
 Abrogé par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
+(RO 2003 4265; FF 2002 3251).
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
+(RO 2003 4265; FF 2002 3251).
 Nouvelle teneur selon le ch. I de la LF du 21 mars 2003, en vigueur depuis
-le 1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
+le 1er janv. 2004 (RO 2003 4265; FF 2002 3251).
 [RS 4 109; RO 1959 557, 1970 1085 art. 17 al. 1 et 3, 1979 114 art. 70]
 [RO 1965 421]
 
@@ -1212,21 +1214,11 @@ Loi sur les EPF
 les arrêtés fédéraux des 24 juin 197064, 20 juin 197565, 21 mars 198066 et
 26 juin 198567 sur les Ecoles polytechniques fédérales (Réglementation transitoire).
 
-2 Les lois mentionnées ci-après sont modifiées comme suit:68
+2 Les lois mentionnées ci-après sont modifiées comme suit:
 
-1. Loi fédérale du 6 octobre 1989 sur les finances de la Confédération69
-Art. 1, al. 3
-Abrogé
-Art. 35, al. 2, 1re phrase
-…
-2. Loi fédérale du 7 octobre 1983 sur la recherche70
-Art. 16, al. 1
-…
-3. Loi fédérale du 20 décembre 1968 sur la procédure administrative71
-Art. 71d, let. i
-…
+...68
 
-Section 372
+Section 369
 Dispositions transitoires de la modification du 21 mars 2003
 Art. 40a
 
@@ -1235,39 +1227,7 @@ Passage aux nouveaux rapports de travail
 Le Conseil des EPF est autorisé à mettre un terme au mandat des professeurs ordinaires et des professeurs associés à un moment de son choix et à réglementer le passage
 aux nouveaux rapports de travail. Cette réglementation est soumise à l’approbation
 du Conseil fédéral.
-
-64
-65
-66
-67
-68
-69
-
-70
-71
-72
-
-[RO 1970 1085, 1975 1759, 1980 886]
-[RO 1975 1759]
-[RO 1980 886]
-[RO 1985 1452]
-Cet al. a été introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4265 4277; FF 2002 3251).
-[RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
-ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
-2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191,
-2004 1633 ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]
-RS 420.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 172.021. La modification mentionnée ci-dessous est insérée dans ladite loi.
-Introduite le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
-
-17
-
-414.110
 Art. 40b
-
-Haute école
 
 Transfert à la Caisse fédérale de pensions
 
@@ -1292,7 +1252,28 @@ Art. 40c
 Transfert de biens meubles
 
 Le Conseil fédéral fixe par voie d’ordonnance la date à laquelle les EPF et les établissements de recherche deviennent propriétaires des biens meubles.
+
+64
+65
+66
+67
+68
+69
+
+[RO 1970 1085, 1975 1759, 1980 886]
+[RO 1975 1759]
+[RO 1980 886]
+[RO 1985 1452]
+Les mod. peuvent être consultées au RO 2003 4265.
+Introduite par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
+(RO 2003 4265; FF 2002 3251).
+
+17
+
+414.110
 Art. 40d
+
+Haute école
 
 Dispositions transitoires relatives aux voies de recours
 
@@ -1306,48 +1287,84 @@ statuer sur les recours visés à l’art. 37, al. 1.
 
 est compétente pour statuer sur les recours pendants devant le Conseil des EPF.
 
-Section 3a73
+Section 3a70
 Dispositions transitoires de la modification du 5 octobre 2007
 Art. 40e
 L’art. 17a s’applique à tous les mandats d’enseignement externes délivrés après
-l’entrée en vigueur de la modification du 5 octobre 200774 de la présente loi. Les
+l’entrée en vigueur de la modification du 5 octobre 200771 de la présente loi. Les
 mandats d’enseignement externes en cours à cette date doivent être adaptés au nouveau droit au plus tard au début du semestre suivant.
 
-73
-74
+Section 3b72 Dispositions transitoires pour l’année 2012
+Art. 40f
+
+Plafond de dépenses visé à l’art. 34b
+
+1 En
+
+dérogation à l’art. 34b, al. 2, l’Assemblée fédérale proroge d’une année le
+plafond de dépenses pour les années 2008 à 2011.
+
+2 Le plafond de dépenses est augmenté en concordance avec le mandat de presta-
+
+tions.
+Art. 40g
+
+Mandat de prestations au sens de l’art. 33
+
+1 Le mandat de prestations au sens de l’art. 33 pour les années 2008 à 2011 est
+
+prorogé d’une année; il est également valable pour l’année 2012.
+2 Il peut être modifié et complété.
+3 Les contrats d’objectifs passés par le Conseil des EPF avec les EPF et les établis-
+
+sements de recherche pour les années 2008 à 2011 conformément à l’art. 33a restent
+valables pour l’année 2012. Le Conseil des EPF peut les compléter.
+
+70
+71
+72
 
 18
 
 Introduite par le ch. I de la loi du 5 oct. 2007, en vigueur depuis le 1er août 2008
 (RO 2008 431 432; FF 2007 1149).
 RO 2008 431
+Introduite par le ch. I de la loi du 17 juin 2011, en vigueur depuis le 15 nov. 2011
+(RO 2011 4789; FF 2011 715).
 
 414.110
 
 Loi sur les EPF
 
+Art. 40h
+
+Nomination du Conseil des EPF au sens de l’art. 24
+
+En dérogation à l’art. 24, al. 1, le Conseil fédéral nomme les membres du Conseil
+des EPF au 1er janvier 2012 pour une période de cinq ans.
+
 Section 4
 
-Référendum et entrée en vigueur75
+Référendum et entrée en vigueur73
 
 Art. 41
 
-…76
+…74
 
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er février 199377
+Date de l’entrée en vigueur: 1er février 199375
 
+73
+74
 75
-76
-77
 
 Introduit par le ch. I de la LF du 21 mars 2003, en vigueur depuis le 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
+(RO 2003 4265; FF 2002 3251).
 Abrogé par le ch. I de la LF du 21 mars 2003, avec effet au 1er janv. 2004
-(RO 2003 4265 4277; FF 2002 3251).
-ACF du 13 janv. 1993 (RO 1993 221).
+(RO 2003 4265; FF 2002 3251).
+ACF du 13 janv. 1993
 
 19
 
