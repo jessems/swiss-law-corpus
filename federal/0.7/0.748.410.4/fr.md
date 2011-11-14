@@ -4,8 +4,8 @@ sr: "0.748.410.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/21"
 title: "Protocole additionnel n<sup>o</sup> 2 du 25 septembre 1975 portant modification de la Convention pour l'unification de certaines Règles relatives au transport aérien international signée à Varsovie le 12 octobre 1929 amendée par le Protocole fait à La Haye le 28 septembre 1955"
 lang: "fr"
-version: "2007-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/21/20070426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-21-20070426-fr-pdf-a.pdf"
+version: "2011-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/21/20111115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-21-20111115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Protocole fait à La Haye le 28 septembre 1955
 Conclu à Montréal le 25 septembre 1975
 Approuvé par l’Assemblé fédéral le 9 juin 19871
 Ratification déposée par la Suisse le 9 décembre 1987
-Entré en vigueur pour la Suisse le 15 février 1996
 
-(Etat le 26 avril 2007)
+Entré en vigueur pour la Suisse le 15 février 1996
+(Etat le 15 novembre 2011)
 
 Les Gouvernements soussignés,
 considérant qu’il est souhaitable d’amender la Convention pour l’unification de
@@ -101,7 +101,8 @@ kilogramme en ce qui concerne l’al. 2 a) de l’art. 22; 5000 unités monétai
 passager en ce qui concerne l’al. 3 de l’art. 22. Cette unité monétaire correspond à
 2
 
-Unification de certaines règles relatives au transport aérien international Prot. add. no 2
+Unification de certaines règles relatives au transport aérien international.
+Prot. add. no 2
 
 0.748.410.4
 
@@ -174,7 +175,8 @@ capacité entière a été réservée par ces autorités ou pour le compte de ce
 
 4
 
-Unification de certaines règles relatives au transport aérien international Prot. add. no 2
+Unification de certaines règles relatives au transport aérien international.
+Prot. add. no 2
 
 0.748.410.4
 
@@ -221,13 +223,22 @@ russe. En cas de divergence, le texte en langue française, langue dans laquelle
 Convention de Varsovie du 12 octobre 1929 avait été rédigée, fera foi.
 (Suivent les signatures)
 
-Champ d'application le 26 avril 20075
+6
+
+Unification de certaines règles relatives au transport aérien international.
+Prot. add. no 2
+
+0.748.410.4
+
+Champ d'application le 15 novembre 20115
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
+
+Entrée en vigueur
 
 Argentine
 Azerbaïdjan
@@ -258,72 +269,83 @@ Israël
 Italie
 Jordanie
 Kenya
+Koweït
+Liban
+Macédoine
+Mexique
+Monténégro
+Niger
+Norvège
+Nouvelle-Zélande
+Tokelau
 
 14 mars
-24 janvier
-12 mars
-3 mars
-27 juillet
-17 novembre
-19 mai
-10 novembre
-20 mai
-14 juillet
-21 avril
-29 juin
-17 novembre
-8 janvier
-16 mars
-14 juillet
-17 juin
-11 février
-11 août
-12 novembre
-30 mai
-12 février
-15 février
-18 octobre
-27 juin
-16 février
-2 avril
-2 septembre
-6 juillet
-
-5
-
-6
-
-Entrée en vigueur
-
 1990
+24 janvier
 2000 A
+12 mars
 1998 A
+3 mars
 1995 S
+27 juillet
 1979
-1995
+17 novembre 1995
+19 mai
 1987
-1992
+10 novembre 1992
+20 mai
 1982
+14 juillet
 1993 S
+21 avril
 1998 A
+29 juin
 1983
-1978
+17 novembre 1978
+8 janvier
 1985
+16 mars
 1998 A
+14 juillet
 1987
+17 juin
 1980
+11 février
 1982
+11 août
 1997
-1988
+12 novembre 1988
+30 mai
 1997
+12 février
 1999 A
+15 février
 1996 A
+18 octobre
 2002 A
+27 juin
 1989
+16 février
 1979
+2 avril
 1985
+2 septembre 1999 A
+6 juillet
 1999 A
-1999 A
+8 novembre 1996
+4 août
+2000 A
+1er septembre 1994 S
+18 mai
+1984
+1er avril
+2008 S
+15 février
+1996 A
+4 août
+1983
+3 décembre 1999 A
+3 décembre 1999
 
 15 février
 1996
@@ -381,136 +403,151 @@ Entrée en vigueur
 1er décembre 1999
 4 octobre
 1999
+6 février
+1997
+2 novembre 2000
+15 février
+1996
+15 février
+1996
+3 juin
+2006
+15 mai
+1996
+15 février
+1996
+2 mars
+2000
+2 mars
+2000
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+5
 
-Unification de certaines règles relatives au transport aérien international Prot. add. no 2
+RO 2003 169, 2007 4417 et 2012 391.Une version du champ d’application mise à jour est
+publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
+
+7
+
+0.748.410.4
 
 Etats parties
+
+Aviation
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
 
-Koweït
-8 novembre 1996
-Liban
-4 août
-2000 A
-Macédoine
-1er septembre 1994 S
-Mexique
-18 mai
-1984
-Niger
-15 février
-1996 A
-Norvège
-4 août
-1983
-Nouvelle-Zélande
-3 décembre 1999 A
-Tokelau
-3 décembre 1999
 Oman
 15 février
-1996 A
 Ouzbékistan
 27 février
-1997 A
 Pays-Bas
 7 janvier
-1983
-Antilles néerlandaises
+Aruba
 7 janvier
-1983
+Curaçao
+7 janvier
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+7 janvier
+Sint Maarten
+7 janvier
 Pérou
 4 juillet
-1997 A
 Portugal
 7 avril
-1982
 Royaume-Uni
 5 juillet
-1984
 Akrotiri et Dhekelia
 5 juillet
-1984
 Anguilla
 5 juillet
-1984
 Bermudes
 5 juillet
-1984
 Gibraltar
 5 juillet
-1984
 Guernesey
 5 juillet
-1984
 Ile de Man
 5 juillet
-1984
 Iles Cayman
 5 juillet
-1984
 Iles Falkland et dépendances
-(Géorgie du Sud et îles Sandwich du Sud)
+(Géorgie du Sud et îles Sandwich
+du Sud)
 5 juillet
-1984
-Iles Pitcairn (Ducie, Oeno, Hen5 juillet
-1984
-derson et Pitcairn)
+Iles Pitcairn (Ducie, Oeno,
+Henderson et Pitcairn)
+5 juillet
 Iles Turques et Caïques
 5 juillet
-1984
 Iles Vierges britanniques
 5 juillet
-1984
 Jersey
 5 juillet
-1984
 Montserrat
 5 juillet
-1984
 Sainte-Hélène et dépendances
-(Ascension et Tristan da Cunha)
-5 juillet
-1984
+(Ascension et Tristan da Cunha) 5 juillet
 Territoire antarctique britannique 5 juillet
-1984
-Territoire britannique de l'Océan
+Territoire britannique de l’Océan
 Indien
 5 juillet
-1984
 Serbie
 18 juillet
-2001 S
 Slovénie
 7 août
-1998 S
 Suède
 28 juin
-1978
 Suisse
-9 décembre 1987
+9 décembre
+Togo
+5 mai
+Tunisie
+28 mai
+Venezuela
+14 juillet
+*
 
-0.748.410.4
+8
+
+Réserves et déclarations, voir ci-après.
 
 Entrée en vigueur
 
-6 février
-2 novembre
-15 février
-15 février
-15 mai
-15 février
-2 mars
-2 mars
+1996 A
+1997 A
+1983
+1983
+1983
+
 15 mai
 28 mai
+15 février
+15 février
+15 février
+
+1996
+1997
+1996
+1996
+1996
+
+1983
+1983
+1997 A
+1982
+1984
+1984
+1984
+1984
+1984
+1984
+1984
+1984
+
 15 février
 15 février
 2 octobre
@@ -524,16 +561,6 @@ Entrée en vigueur
 15 février
 15 février
 
-1997
-2000
-1996
-1996
-1996
-1996
-2000
-2000
-1996
-1997
 1996
 1996
 1997
@@ -547,27 +574,17 @@ Entrée en vigueur
 1996
 1996
 
+1984
+
 15 février
 
 1996
 
-15 février
-15 février
-15 février
-15 février
-15 février
-
-1996
-1996
-1996
-1996
-1996
-
-15 février
-15 février
-
-1996
-1996
+1984
+1984
+1984
+1984
+1984
 
 15 février
 15 février
@@ -581,31 +598,20 @@ Entrée en vigueur
 1996
 1996
 
-7
+1984
+1984
 
-0.748.410.4
+15 février
+15 février
 
-Aviation
+1996
+1996
 
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Togo
-Tunisie
-Venezuela
-
-5 mai
-28 mai
-14 juillet
-
-*
-
-Entrée en vigueur
-
+1984
+2001 S
+1998 S
+1978
+1987
 1987
 1985
 1978
@@ -613,12 +619,25 @@ Entrée en vigueur
 15 février
 15 février
 15 février
+15 février
+15 février
+15 février
+15 février
+15 février
 
 1996
 1996
 1996
+1996
+1996
+1996
+1996
+1996
 
-Réserves et déclarations, voir ci-après.
+Unification de certaines règles relatives au transport aérien international.
+Prot. add. no 2
+
+0.748.410.4
 
 Réserves et déclarations
 Cuba
@@ -635,4 +654,10 @@ l’art. 22; 250 unités monétaires par kilo par rapport au par. 2 de l’art. 
 paragraphe du numéral 4 de l’art. II du Protocole additionnel No 1 sera appliqué a
 cette unité monétaire.
 
-8
+9
+
+0.748.410.4
+
+10
+
+Aviation
