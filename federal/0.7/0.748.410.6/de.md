@@ -4,8 +4,8 @@ sr: "0.748.410.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/23"
 title: "Protokoll von Montreal Nr. 4 vom 25. September 1975 zur Änderung des am 12. Oktober 1929 in Warschau unterzeichneten Abkommens zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr in der Fassung des Haager Protokolls vom 28. September 1955"
 lang: "de"
-version: "2007-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20070426/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-23-20070426-de-pdf-a.pdf"
+version: "2011-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20111115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-23-20111115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 19. Juni 19872
 Ratifikationsurkunde von der Schweiz hinterlegt am 9. Dezember 1987
 In Kraft getreten für die Schweiz am 14. Juni 1998
 
-(Stand am 26. April 2007)
+(Stand am 15. November 2011)
 
 Die Unterzeichnerregierungen,
 in der Erwägung, dass es wünschenswert ist, das am 12. Oktober 19293 in Warschau
@@ -99,7 +99,7 @@ so kann der Absender vom Luftfrachtführer die Aushändigung einzelner
 Empfangsbestätigungen verlangen, wenn andere Mittel im Sinne des Artikels 5 Absatz 2 verwendet werden.
 
 Vereinheitlichung von Regeln über die Beförderung
-im internationalen Luftverkehr – Prot. von Montreal Nr. 4
+im internationalen Luftverkehr. Prot. von Montreal Nr. 4
 
 0.748.410.6
 
@@ -191,7 +191,7 @@ eigenen Namen geltend machen, sofern sie die Verpflichtungen aus dem Frachtvertr
 4
 
 Vereinheitlichung von Regeln über die Beförderung
-im internationalen Luftverkehr – Prot. von Montreal Nr. 4
+im internationalen Luftverkehr. Prot. von Montreal Nr. 4
 
 0.748.410.6
 
@@ -279,7 +279,7 @@ einem Betrag von 17 Sonderziehungsrechten für das Kilogramm; diese
 Beschränkung gilt nicht, wenn der Absender bei der Aufgabe des Stü-
 
 Vereinheitlichung von Regeln über die Beförderung
-im internationalen Luftverkehr – Prot. von Montreal Nr. 4
+im internationalen Luftverkehr. Prot. von Montreal Nr. 4
 
 0.748.410.6
 
@@ -303,7 +303,8 @@ Währungsfonds angewendeten Bewertungsmethode errechnet, die im Zeitpunkt der
 Entscheidung für seine Operationen und Transaktionen gilt. Der in Sonderziehungsrechten ausgedrückte Wert der Landeswährung eines Hohen Vertragschliessenden
 Teiles, der nicht Mitglied des Internationalen Währungsfonds ist, wird auf eine von
 diesem Hohen Vertragschliessenden Teil bestimmte Weise errechnet.
-Dessen ungeachtet können Staaten, die nicht Mitglieder des Internationalen Währungsfonds sind und deren Recht die Anwendung des Artikels 22 Absatz 2 Buchstabe b nicht zulässt, bei der Ratifikation oder dem Beitritt oder jederzeit danach erklären, dass die Haftung des Luftfrachtführers in gerichtlichen Verfahren in ihrem
+Dessen ungeachtet können Staaten, die nicht Mitglieder des Internationalen Währungsfonds sind und deren Recht die Anwendung des Artikels 22 Absatz 2 Buchstabe b nicht zulässt, bei der Ratifikation oder dem Beitritt oder jederzeit danach
+erklären, dass die Haftung des Luftfrachtführers in gerichtlichen Verfahren in ihrem
 Gebiet auf 250 Werteinheiten für das Kilogramm begrenzt ist; diese Werteinheit
 entspricht 651/2 Milligramm Gold von 900/1000 Feingehalt. Dieser Betrag kann in
 einen abgerundeten Betrag der Landeswährung umgerechnet werden. Die Umrechnung des Betrags in die Landeswährung erfolgt nach dem Recht des betreffenden
@@ -351,7 +352,7 @@ Beförderungsbedingungen festzusetzen, die nicht im Widerspruch zu dem Abkommen 
 8
 
 Vereinheitlichung von Regeln über die Beförderung
-im internationalen Luftverkehr – Prot. von Montreal Nr. 4
+im internationalen Luftverkehr. Prot. von Montreal Nr. 4
 
 0.748.410.6
 
@@ -432,7 +433,7 @@ nicht auf die Beförderung von Personen, Reisegepäck und Gütern für seine
 Militärbehörden durch Luftfahrzeuge anzuwenden ist, die in diesem Staat
 
 Vereinheitlichung von Regeln über die Beförderung
-im internationalen Luftverkehr – Prot. von Montreal Nr. 4
+im internationalen Luftverkehr. Prot. von Montreal Nr. 4
 
 0.748.410.6
 
@@ -497,9 +498,10 @@ Montreal 1975 geschaffenen Regelung ergeben, den Vorschriften vor, die
 sich aus der durch dieses Protokoll geschaffenen Regelung ergeben.
 
 Art. XXV
-Dieses Protokoll liegt bis zum 1. Januar 1976 am Sitz der Internationalen Zivilluftfahrt-Organisation zur Unterzeichnung auf; danach liegt es bis zu seinem Inkrafttreten nach Artikel XVIII im Ministerium der Auswärtigen Angelegenheiten der Regierung der Volksrepublik Polen zur Unterzeichnung auf. Die Internationale
-Zivilluftfahrt-Organisation benachrichtigt umgehend die Regierung der Volksrepublik Polen von jeder Unterzeichnung und deren Zeitpunkt während des Zeitraums,
-innerhalb dessen das Protokoll am Sitz der Internationalen ZivilluftfahrtOrganisation zur Unterzeichnung aufliegt.
+Dieses Protokoll liegt bis zum 1. Januar 1976 am Sitz der Internationalen Zivilluftfahrt-Organisation zur Unterzeichnung auf; danach liegt es bis zu seinem Inkrafttreten nach Artikel XVIII im Ministerium der Auswärtigen Angelegenheiten der Regierung der Volksrepublik Polen zur Unterzeichnung auf. Die Internationale Zivilluftfahrt-Organisation benachrichtigt umgehend die Regierung der Volksrepublik Polen
+von jeder Unterzeichnung und deren Zeitpunkt während des Zeitraums, innerhalb
+dessen das Protokoll am Sitz der Internationalen Zivilluftfahrt-Organisation zur
+Unterzeichnung aufliegt.
 Zu Urkund dessen haben die unterzeichneten, gehörig befugten Bevollmächtigten
 dieses Protokoll unterschrieben.
 Geschehen zu Montreal am 25. September 1975 in vier verbindlichen Wortlauten in
@@ -513,9 +515,9 @@ der Wortlaut in französischer Sprache, in der auch das Warschauer Abkommen vom
 0.748.410.6
 
 Vereinheitlichung von Regeln über die Beförderung
-im internationalen Luftverkehr – Prot. von Montreal Nr. 4
+im internationalen Luftverkehr. Prot. von Montreal Nr. 4
 
-Geltungsbereich am 26. April 20078
+Geltungsbereich am 15. November 20118
 Vertragsstaaten
 
 Ratifikation
@@ -534,6 +536,7 @@ Bahrain
 Belgien
 Bosnien und Herzegowina
 Brasilien
+Chile
 Dänemark
 Ecuador
 Estland
@@ -555,13 +558,12 @@ Kolumbien
 Kroatien
 Kuwait
 Libanon
+Luxemburg
+Malaysia
 Mauritius
 Mazedonien
+Montenegro
 Nauru
-Neuseeland
-Tokelau
-Niederlande
-Niederländische Antillen
 
 17. November 1978
 14. März
@@ -580,6 +582,8 @@ Niederländische Antillen
 1995 N
 27. Juli
 1979
+1. Oktober
+2008
 4. Mai
 1988
 12. Februar
@@ -620,18 +624,16 @@ Niederländische Antillen
 8. November 1996
 4. August
 2000 B
+25. September 2008 B
+18. Januar
+2008 B
 14. Juni
 1998 B
 1. September 1994 N
+1. April
+2008 N
 14. Juni
 1998 B
-1. Januar
-1000
-3. Dezember 1999 B
-7. Januar
-1983
-7. Januar
-1983
 
 14. Juni
 1998
@@ -651,6 +653,7 @@ Niederländische Antillen
 1998
 14. Juni
 1998
+30. Dezember 2008
 14. Juni
 1998
 12. Mai
@@ -688,23 +691,20 @@ Niederländische Antillen
 14. Juni
 1998
 2. November 2000
+24. Dezember 2008
+17. April
+2008
 12. September 1998
 14. Juni
 1998
+3. Juni
+2006
 12. September 1998
-1. Januar
-1000
-2. März
-2000
-14. Juni
-1998
-14. Juni
-1998
 
 8
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 2003 184, 2007 4455 und 2012 393. Eine aktualisierte Fassung des Geltungsbereichs
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -719,6 +719,25 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
+Neuseeland
+1. Januar
+1000
+Tokelau
+3. Dezember 1999 B
+Niederlande
+Aruba
+7. Januar
+1983
+Curaçao
+7. Januar
+1983
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+7. Januar
+1983
+Sint Maartena
+7. Januar
+1983
 Niger
 14. Juni
 1998 B
@@ -728,9 +747,6 @@ Norwegen
 Oman
 14. Juni
 1998 B
-Philippinen
-2. Juni
-1977
 Portugal
 7. April
 1982
@@ -798,9 +814,6 @@ Gibraltar
 Guernsey
 5. Juli
 1984
-Hongkong
-5. Juli
-1984
 Insel Man
 5. Juli
 1984
@@ -813,23 +826,27 @@ Kaimaninseln
 Montserrat
 5. Juli
 1984
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)
-5. Juli
-1984
-St. Helena und Nebengebiete
-(Ascension und Tristan da
-Cunha)
-5. Juli
-1984
-Turks- und Caicosinseln
-5. Juli
-1984
 
 14
 
 Inkrafttreten
 
+1. Januar
+2. März
+
+1000
+2000
+
+14. Juni
+14. Juni
+
+1998
+1998
+
+14. Juni
+1998
+14. Juni
+1998
 12. September 1998
 14. Juni
 1998
@@ -880,49 +897,58 @@ Inkrafttreten
 14. Juni
 14. Juni
 14. Juni
-14. Juni
 
 1998
 1998
 1998
 1998
 1998
-1998
-1998
-1998
-
-14. Juni
-
-1998
-
-14. Juni
-14. Juni
-
 1998
 1998
 
 0.748.410.6
 
 Vereinheitlichung von Regeln über die Beförderung
-im internationalen Luftverkehr – Prot. von Montreal Nr. 4
+im internationalen Luftverkehr. Prot. von Montreal Nr. 4
 
 Vertragsstaaten
+
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
+St. Helena und Nebengebiete
+(Ascension und Tristan da
+Cunha)
+Turks- und Caicosinseln
+Zypern
+*
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung
 (N)
 
+5. Juli
+
 Inkrafttreten
 
-Zypern
-
-10. November 1992
+1984
 
 14. Juni
 
-*
+1998
 
+5. Juli
+1984
+5. Juli
+1984
+10. November 1992
+
+14. Juni
+14. Juni
+14. Juni
+
+1998
+1998
 1998
 
 Vorbehalte und Erklärungen siehe hiernach.
