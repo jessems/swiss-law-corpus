@@ -4,8 +4,8 @@ sr: "0.748.410.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/20"
 title: "Protocole additionnel n<sup>o</sup> 1 du 25 septembre 1975 portant modification de la Convention pour l'unification de certaines règles relatives au transport aérien international signée à Varsovie le 12 octobre 1929"
 lang: "fr"
-version: "2007-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/20/20070322/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-20-20070322-fr-pdf-a.pdf"
+version: "2011-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/20/20111115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-20-20111115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ signée à Varsovie le 12 octobre 1929
 Conclu à Montréal le 25 septembre 1975
 Approuvé par l’Assemblé fédéral le 9 juin 19871
 Ratification déposée par la Suisse le 9 décembre 1987
-Entré en vigueur pour la Suisse le 15 février 1996
 
-(Etat le 22 mars 2007)
+Entré en vigueur pour la Suisse le 15 février 1996
+(Etat le 15 novembre 2011)
 
 Les Gouvernements soussignés,
 considérant qu’il est souhaitable d’amender la Convention pour l’unification de
@@ -45,7 +45,6 @@ capital de la rente ne peut dépasser cette limite. Toutefois, par une conventio
 élevée.
 2. Dans le transport de bagages enregistrés et de marchandises, la responsabilité du
 transporteur est limitée à la somme de 17 Droits de Tirage spéciaux par kilogramme,
-sauf déclaration spéciale d’intérêt à la livraison faite par l’expéditeur au moment de
 RO 2003 157; FF 1986 III 769
 1
 Art. 1 al. 1 let. a de l’AF du 9 juin 1987 (RO 2003 156)
@@ -58,6 +57,7 @@ RS 0.748.410
 
 Aviation
 
+sauf déclaration spéciale d’intérêt à la livraison faite par l’expéditeur au moment de
 la remise du colis au transporteur et moyennant le paiement d’une taxe supplémentaire éventuelle. Dans ce cas, le transporteur sera tenu de payer jusqu’à concurrence
 de la somme déclarée, à moins qu’il ne prouve qu’elle est supérieure à l’intérêt réel
 de l’expéditeur à la livraison.
@@ -92,7 +92,8 @@ territoire d’un autre Etat.
 
 2
 
-Unification de certaines règles relatives au transport aérien international Prot. add. no 1
+Unification de certaines règles relatives au transport aérien international.
+Prot. add. no 1
 
 0.748.410.3
 
@@ -168,7 +169,8 @@ internationale informera rapidement le Gouvernement de la République populaire 
 
 RS 0.748.410.2
 
-Unification de certaines règles relatives au transport aérien international Prot. add. no 1
+Unification de certaines règles relatives au transport aérien international.
+Prot. add. no 1
 
 0.748.410.3
 
@@ -189,7 +191,7 @@ Convention de Varsovie du 12 octobre 1929 avait été rédigée, fera foi.
 
 Aviation
 
-Champ d’application le 22 mars 20074
+Champ d’application le 15 novembre 20114
 Etats parties
 
 Ratification
@@ -230,6 +232,7 @@ Koweït
 Liban
 Macédoine
 Mexique
+Monténégro
 Niger
 Norvège
 Nouvelle-Zélande
@@ -269,6 +272,7 @@ Ouzbékistan
 4 août
 1er septembre
 18 mai
+1er avril
 15 février
 4 août
 3 décembre
@@ -314,6 +318,7 @@ Entrée en vigueur
 2000 A
 1994 S
 1984
+2008 S
 1996 A
 1983
 1999 A
@@ -353,6 +358,7 @@ Entrée en vigueur
 2 novembre
 15 février
 15 février
+3 juin
 15 mai
 15 février
 2 mars
@@ -392,16 +398,18 @@ Entrée en vigueur
 2000
 1996
 1996
+2006
 1996
 1996
 2000
 2000
 1997
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+RO 2003 162, 2007 4415 et 2012 389. Une version du champ d’application mise à jour
+est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
-Unification de certaines règles relatives au transport aérien international Prot. add. no 1
+Unification de certaines règles relatives au transport aérien international.
+Prot. add. no 1
 
 Etats parties
 
@@ -412,9 +420,14 @@ succession (S)
 
 Pays-Bas
 7 janvier
-Antilles néerlandaises
-7 janvier
 Aruba
+7 janvier
+Curaçao
+7 janvier
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+7 janvier
+Sint Maarten
 7 janvier
 Pérou
 4 juillet
@@ -450,12 +463,11 @@ Jersey
 Montserrat
 5 juillet
 Sainte Hélène et dépendances
-(Ascension et Tristan da Cunha)
-5 juillet
+(Ascension et Tristan da Cunha) 5 juillet
 Territoire antarctique britannique 5 juillet
 Territoire britannique de
+l’Océan Indien
 5 juillet
-l'Océan Indien
 Serbie
 18 juillet
 Slovénie
@@ -479,6 +491,17 @@ Entrée en vigueur
 1983
 1983
 1983
+
+15 février
+15 février
+15 février
+
+1996
+1996
+1996
+
+1983
+1983
 1997 A
 1982
 1984
@@ -493,7 +516,6 @@ Entrée en vigueur
 
 15 février
 15 février
-15 février
 2 octobre
 15 février
 15 février
@@ -506,7 +528,6 @@ Entrée en vigueur
 15 février
 15 février
 
-1996
 1996
 1996
 1997
@@ -577,16 +598,16 @@ Entrée en vigueur
 
 Réserves et déclarations, voir ci-après.
 
-Réserves et déclarations
-Cuba
-Le Gouvernement de la République de Cuba déclare conformément au par. 4 du
-nouvel art. 22 de la Convention pour l’unification de certaines règles relatives au
 7
 
 0.748.410.3
 
 Aviation
 
+Réserves et déclarations
+Cuba
+Le Gouvernement de la République de Cuba déclare conformément au par. 4 du
+nouvel art. 22 de la Convention pour l’unification de certaines règles relatives au
 transport aérien international, signée à Varsovie le 12 octobre 1929, modifiée par le
 Protocole additionnel No 1 de Montréal de 1975, qu’étant donné que ce pays n’est
 pas membre du Fonds monétaire international, les dispositions contenues dans les

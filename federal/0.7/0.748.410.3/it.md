@@ -4,8 +4,8 @@ sr: "0.748.410.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/20"
 title: "Protocollo aggiuntivo n. 1 del 25 settembre 1975 che modifica la Convenzione per l'unificazione di alcune norme relative al trasporto aereo internazionale firmata a Varsavia il 12 ottobre 1929"
 lang: "it"
-version: "2007-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/20/20070322/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-20-20070322-it-pdf-a.pdf"
+version: "2011-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/20/20111115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-20-20111115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 9 giugno 19872
 Ratificato dalla Svizzera con strumento depositato il 9 dicembre 1987
 Entrato in vigore per la Svizzera il 15 febbraio 1996
 
-(Stato 22 marzo 2007)
+(Stato 15 novembre 2011)
 
 I Governi sottoscritti,
 considerando che è auspicabile emendare la Convenzione per l’unificazione di
@@ -92,7 +92,7 @@ se è previsto uno scalo sul territorio di un altro Stato.
 
 2
 
-Unificazione di alcune norme relative al trasporto aereo internazionale –
+Unificazione di alcune norme relative al trasporto aereo internazionale.
 Prot. agg. n.1
 
 0.748.410.3
@@ -176,7 +176,7 @@ della Repubblica Popolare di Polonia ogni firma e la data di essa.
 
 RS 0.748.410.2
 
-Unificazione di alcune norme relative al trasporto aereo internazionale –
+Unificazione di alcune norme relative al trasporto aereo internazionale.
 Prot. agg. n.1
 
 0.748.410.3
@@ -193,11 +193,13 @@ francese, inglese, spagnola e russa. Nel caso di divergenze farà fede il teste 
 
 Aviazione
 
-Campo d'applicazione il 22 marzo 20075
+Campo d'applicazione il 15 novembre 20115
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
 Argentina
 Azerbaigian
@@ -231,14 +233,11 @@ Kuwait
 Libano
 Macedonia
 Messico
+Montenegro
 Niger
 Norvegia
 Nuova Zelanda
 Tokelau
-Paesi Bassi
-Antille olandesi
-Aruba
-Perù
 
 14 marzo
 24 gennaio
@@ -272,14 +271,11 @@ Perù
 4 agosto
 1° settembre
 18 maggio
+1° aprile
 15 febbraio
 4 agosto
 3 dicembre
 3 dicembre
-7 gennaio
-7 gennaio
-7 gennaio
-4 luglio
 
 5
 
@@ -319,14 +315,11 @@ Entrata in vigore
 2000 A
 1994 S
 1984
+2008 S
 1996 A
 1983
 1999 A
 1999
-1983
-1983
-1983
-1997 A
 
 15 febbraio
 23 aprile
@@ -360,17 +353,15 @@ Entrata in vigore
 2 novembre
 15 febbraio
 15 febbraio
+3 giugno
 15 maggio
 15 febbraio
 2 marzo
 2 marzo
-15 febbraio
-1° febbraio
-15 febbraio
-2 ottobre
 
+RU 2003 162, 2007 4415 e 2012 389.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (www.dfae.admin.ch/trattati).
 
 1996
 2000
@@ -404,23 +395,35 @@ DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
 2000
 1996
 1996
+2006
 1996
 1996
 2000
 2000
-1996
-1996
-1996
-1997
 
-Unificazione di alcune norme relative al trasporto aereo internazionale –
+Unificazione di alcune norme relative al trasporto aereo internazionale.
 Prot. agg. n.1
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
+Dichiarazione di
+successione (S)
 
+Paesi Bassi
+7 gennaio
+Aruba
+7 gennaio
+Curaçao
+7 gennaio
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+7 gennaio
+Sint Maarten
+7 gennaio
+Perù
+4 luglio
 Portogallo
 7 aprile
 Regno Unito
@@ -484,6 +487,21 @@ Venezuela
 
 Entrata in vigore
 
+1983
+1983
+1983
+
+15 febbraio
+15 febbraio
+15 febbraio
+
+1996
+1996
+1996
+
+1983
+1983
+1997 A
 1982
 1984
 1984
@@ -493,11 +511,17 @@ Entrata in vigore
 
 15 febbraio
 15 febbraio
+2 ottobre
+15 febbraio
+15 febbraio
 15 febbraio
 15 febbraio
 15 febbraio
 15 febbraio
 
+1996
+1996
+1997
 1996
 1996
 1996
@@ -582,18 +606,18 @@ Entrata in vigore
 
 Riserve e dichiarazioni vedi qui appresso.
 
-Riserve e dichiarazioni
-Cuba
-Il Governo della Repubblica di Cuba dichiara, conformemente al paragrafo 4 del
-nuovo articolo 22 della Convenzione per l’unificazione di alcune norme relative al
-trasporto aereo internazionale, firmata a Varsavia il 12 ottobre 1929, modificata dal
-Protocollo aggiuntivo n. 1 di Montreal del 1975, che non essendo questo paese
 7
 
 0.748.410.3
 
 Aviazione
 
+Riserve e dichiarazioni
+Cuba
+Il Governo della Repubblica di Cuba dichiara, conformemente al paragrafo 4 del
+nuovo articolo 22 della Convenzione per l’unificazione di alcune norme relative al
+trasporto aereo internazionale, firmata a Varsavia il 12 ottobre 1929, modificata dal
+Protocollo aggiuntivo n. 1 di Montreal del 1975, che non essendo questo paese
 membro del Fondo monetario internazionale, le disposizioni di cui ai paragrafi 1, 2 e
 3 non saranno applicate ai procedimenti giudiziari attuati sul suo territorio e che in
 loro vece un limite di responsabilità del vettore sarà fissato a 125 000 unità monetarie per passeggero in rapporto al paragrafo 1 dell’articolo 22; 250 unità monetarie
