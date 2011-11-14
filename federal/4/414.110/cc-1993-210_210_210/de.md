@@ -4,8 +4,8 @@ sr: "414.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/210_210_210"
 title: "Bundesgesetz vom 4. Oktober 1991 über die Eidgenössischen Technischen Hochschulen (ETH-Gesetz)"
 lang: "de"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20100301-de-pdf-a.pdf"
+version: "2011-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20111115/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20111115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ Bundesgesetz
 414.110
 
 (ETH-Gesetz)
-vom 4. Oktober 1991 (Stand am 1. März 2010)
+vom 4. Oktober 1991 (Stand am 15. November 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf die Artikel 27 und 27sexies der Bundesverfassung1, 2
-nach Einsicht in eine Botschaft des Bundesrates vom 14. Dezember 19873,
+gestützt auf die Artikel 63a Absatz 1 und 64 Absatz 3 der Bundesverfassung1,
+nach Einsicht in die Botschaft des Bundesrates vom 14. Dezember 19872,3
 beschliesst:
 
 1. Kapitel: Allgemeine Bestimmungen
@@ -64,27 +64,29 @@ d.
 
 wissenschaftliche und technische Dienstleistungen erbringen;
 
+e.5 Öffentlichkeitsarbeit leisten;
+
 AS 1993 210
 1
-[BS 1 3; AS 1973 1051, 1985 1648]. Diesen Bestimmungen entsprechen die Art. 63 und
-64 der Bundesverfassung vom 18. April 1999 (SR 101).
+SR 101
 2
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-3
 BBl 1988 I 741
+3
+Fassung gemäss Ziff. I des BG vom 17. Juni 2011, in Kraft seit 15. Nov. 2011
+(AS 2011 4789; BBl 2011 757).
 4
 Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
+(AS 2003 4265; BBl 2002 3465).
+5
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
 
 1
 
 414.110
+f.6
 
 Hochschule
-
-e.5 Öffentlichkeitsarbeit leisten;
-f.6
 
 ihre Forschungsergebnisse verwerten.
 
@@ -129,7 +131,6 @@ zugeordnet. Er regelt seine Belange im Rahmen des Gesetzes selbstständig.
 
 ausdrücklich dem ETH-Rat übertragen sind.
 
-5
 6
 7
 
@@ -137,15 +138,13 @@ ausdrücklich dem ETH-Rat übertragen sind.
 
 2
 
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4265 4277; BBl 2002 3465).
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Eingefügt durch Ziff. I des BG vom 21. März 2003 (AS 2003 4265; BBl 2002 3465).
 Fassung gemäss Ziff. I 2 des BG vom 17. Juni 2005 über das Entlastungsprogramm 2004,
-in Kraft seit 1. Jan. 2006 (AS 2005 5427 5431; BBl 2005 759).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
+in Kraft seit 1. Jan. 2006 (AS 2005 5427; BBl 2005 759).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
 
 414.110
 
@@ -208,12 +207,12 @@ b.
 
 die Promotion ermöglichen;
 
-Eingefügt durch Anhang Ziff. 3 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259 5263; BBl 2006 501).
+Eingefügt durch Anhang Ziff. 3 des BG vom 23. Juni 2006 (Neue AHV-Versichertennummer), in Kraft seit 1. Dez. 2007 (AS 2007 5259; BBl 2006 501).
 SR 831.10
 Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
+(AS 2003 4265; BBl 2002 3465).
 Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
+(AS 2003 4265; BBl 2002 3465).
 
 3
 
@@ -287,14 +286,14 @@ zur Erleichterung der Kinderbetreuung.15
 
 4
 
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
 
 414.110
 
@@ -359,14 +358,14 @@ ment et de recherche sowie die Lehrbeauftragten.
 19
 20
 
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
 
 5
 
@@ -438,7 +437,9 @@ der Forschungsanstalten im Rahmen des Bundespersonalgesetzes vom 24. März
 
 nichts Abweichendes bestimmt, nach dem Bundespersonalgesetz vom 24. März
 2000.
+3 Soweit besondere Bedürfnisse von Lehre und Forschung dies erfordern, kann der
 
+ETH-Rat im Rahmen von Artikel 6 Absatz 5 des Bundespersonalgesetzes vom
 21
 22
 23
@@ -448,14 +449,14 @@ nichts Abweichendes bestimmt, nach dem Bundespersonalgesetz vom 24. März
 
 6
 
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
 Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
+(AS 2003 4265; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
 SR 172.220.1
 [AS 2001 707, 2004 5265, 2006 2197 Anhang Ziff. 13, 2007 2821. AS 2007 2239
 Art. 27]. Siehe heute: das PUBLICA-Gesetz vom 20. Dez. 2006 (SR 172.222.1).
@@ -464,9 +465,6 @@ Art. 27]. Siehe heute: das PUBLICA-Gesetz vom 20. Dez. 2006 (SR 172.222.1).
 
 ETH-Gesetz
 
-3 Soweit besondere Bedürfnisse von Lehre und Forschung dies erfordern, kann der
-
-ETH-Rat im Rahmen von Artikel 6 Absatz 5 des Bundespersonalgesetzes vom
 24. März 2000 Vorschriften für privatrechtliche Arbeitsverhältnisse von Professoren
 erlassen; diese Vorschriften bedürfen der Genehmigung des Bundesrates.
 4 Der
@@ -525,13 +523,13 @@ die Venia legendi.
 31
 
 SR 831.10
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Aug. 2008
-(AS 2008 431 432; BBl 2007 1223).
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Aug. 2008 (AS 2008
+431; BBl 2007 1223).
 SR 220
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
 
 7
 
@@ -603,12 +601,12 @@ c.
 
 einen Direktor einer Forschungsanstalt;
 
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
 
 414.110
 
@@ -687,10 +685,10 @@ durch die Geschäftsordnung übertragenen Entscheide.
 35
 36
 
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
 
 9
 
@@ -753,19 +751,19 @@ ordnung der Konferenz.
 
 10
 
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
 Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465). Berichtigt von der Redaktionskommission der
-BVers (Art. 33 Abs. 1 GVG - AS 1992 2344).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
+(AS 2003 4265; BBl 2002 3465). Berichtigt von der Redaktionskommission der BVers
+(Art. 33 Abs. 1 GVG - AS 1992 2344).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
 
 414.110
 
@@ -832,9 +830,9 @@ sind.
 44
 
 Fassung des zweiten Satzes gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit
-1. Jan. 2004 (AS 2003 4265 4277; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
+1. Jan. 2004 (AS 2003 4265; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
 
 11
 
@@ -893,8 +891,8 @@ Zielerreichung.
 
 12
 
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
 
 414.110
 
@@ -1007,23 +1005,6 @@ zu beteiligen.
 
 der Genehmigung durch den Bundesrat.
 
-46
-47
-48
-
-14
-
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-
-414.110
-
-ETH-Gesetz
-
 7. Kapitel: Rechtsschutz und Strafbestimmungen49
 Art. 3750
 
@@ -1032,6 +1013,29 @@ Rechtsschutz
 1 Das Beschwerdeverfahren richtet sich nach den allgemeinen Bestimmungen über
 
 die Bundesrechtspflege, soweit dieses Gesetz nichts anderes bestimmt.
+46
+47
+48
+49
+50
+
+14
+
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Fassung gemäss Anhang Ziff. 36 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in
+Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+
+414.110
+
+ETH-Gesetz
+
 2 Der
 
 ETH-Rat, die ETH und die Forschungsanstalten sind berechtigt, gegen
@@ -1067,13 +1071,6 @@ Schutz der ETH-Titel
 
 1 Mit Busse wird bestraft, wer:54
 
-49
-50
-51
-52
-53
-54
-
 a.
 
 sich als Dozent einer ETH ausgibt, ohne dass er dazu ernannt worden ist;
@@ -1082,29 +1079,31 @@ b.
 
 einen ETH-Titel führt, ohne dass er ihm verliehen worden ist;
 
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Fassung gemäss Anhang Ziff. 36 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
-SR 170.32
-Fassung gemäss Ziff. II des BG vom 25. Sept. 2009, in Kraft seit 1. März 2010
-(AS 2010 651 658; BBl 2009 469).
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
-
-15
-
-414.110
 c.
-
-Hochschule
 
 einen Titel verwendet, der den Eindruck erweckt, er sei ihm von einer ETH
 verliehen worden.
 
 2 Die Strafverfolgung ist Sache der Kantone.
+
+51
+52
+53
+54
+
+SR 170.32
+Fassung gemäss Ziff. II des BG vom 25. Sept. 2009, in Kraft seit 1. März 2010 (AS 2010
+651; BBl 2009 469).
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+
+15
+
+414.110
+
+Hochschule
 
 8. Kapitel:55 Schlussbestimmungen
 1. Abschnitt: Oberaufsicht, Ausführungsbestimmungen56
@@ -1138,6 +1137,10 @@ Aufhebung und Änderung bisherigen Rechts59
 59
 60
 61
+62
+63
+64
+65
 
 16
 
@@ -1151,42 +1154,36 @@ eidgenössischen polytechnischen Schule.
 Das Bundesgesetz vom 11. Dezember 196461 über die Zuständigkeit zur
 Festsetzung der Leistungen des Bundes an ehemalige Professoren der Eidgenössischen Technischen Hochschulen und an ihre Hinterbliebenen.
 
-Ursprünglich 6. Kap.
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-[BS 4 103; AS 1959 535, 1970 1089 Art. 17; 1979 114 Art. 70]
-[AS 1965 417]
-
-414.110
-
-ETH-Gesetz
-
 3.
 
 Die Bundesbeschlüsse vom 24. Juni 197062, vom 20. Juni 197563, vom
 21. März 198064 und vom 26. Juni 198565 über die Eidgenössischen Technischen Hochschulen (Übergangsregelung).
 
-2 Die nachstehenden Erlasse werden wie folgt geändert:66
+Ursprünglich 6. Kap.
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2004
+(AS 2003 4265; BBl 2002 3465).
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+Fassung gemäss Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004 (AS 2003
+4265; BBl 2002 3465).
+[BS 4 103; AS 1959 535, 1970 1089 Art. 17; 1979 114 Art. 70]
+[AS 1965 417]
+[AS 1970 1089, 1975 1759, 1980 886, 1991 2276]
+[AS 1975 1759]
+[AS 1980 886]
+[AS 1985 1452]
 
-1. Finanzhaushaltsgesetz vom 6. Oktober 198967
-Art. 1 Abs. 3
-Aufgehoben
-Art. 35 Abs. 2 erster Satz
-…
-2. Forschungsgesetz vom 7. Oktober 198368
-Art. 16 Abs. 1
-…
-3. Bundesgesetz vom 20. Dezember 196869 über das Verwaltungsverfahren
-Art. 71d Bst. i
-…
+414.110
 
-3. Abschnitt:70
+ETH-Gesetz
+
+2 Die nachstehenden Erlasse werden wie folgt geändert:
+
+…66
+
+3. Abschnitt:67
 Übergangsbestimmungen zur Änderung vom 21. März 2003
 Art. 40a
 
@@ -1195,39 +1192,7 @@ Art. 40a
 Der ETH-Rat wird ermächtigt, die Amtsdauer der ordentlichen und ausserordentlichen Professoren auf einen von ihm zu bestimmenden Zeitpunkt zu beenden und
 die Überführung in das neue Arbeitsverhältnis zu regeln. Die Regelung bedarf der
 Genehmigung des Bundesrates.
-
-62
-63
-64
-65
-66
-67
-
-68
-69
-70
-
-[AS 1970 1089, 1975 1759, 1980 886, 1991 2276]
-[AS 1975 1759]
-[AS 1980 886]
-[AS 1985 1452]
-Abs. 2 eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-[AS 1990 985, 1995 836 Ziff. II, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang
-Ziff. 11, 1998 1202 Art. 7 Ziff. 3, 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang
-Ziff. 7, 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535, 3543 Anhang Ziff. II 7 4265 5191,
-2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]
-SR 420.1. Die hiernach aufgeführte Bestimmung ist eingefügt im genannten Erlass.
-SR 172.021. Die hiernach aufgeführte Bestimmung ist eingefügt im genannten Erlass.
-Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-
-17
-
-414.110
 Art. 40b
-
-Hochschule
 
 Überführung in die Pensionskasse des Bundes
 
@@ -1268,45 +1233,93 @@ kel 37 Absatz 1 der ETH-Rat zuständig.
 
 Beschwerden in die Zuständigkeit der ETH-Beschwerdekommission über.
 
-3a. Abschnitt:71
+66
+67
+
+Die Änderungen können unter AS 2003 4265 konsultiert werden.
+Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4265; BBl 2002 3465).
+
+17
+
+414.110
+
+Hochschule
+
+3a. Abschnitt:68
 Übergangsbestimmungen zur Änderung vom 5. Oktober 2007
 Art. 40e
 Artikel 17a gilt für alle externen Lehraufträge, die ab Inkrafttreten der Änderung
-dieses Gesetzes vom 5. Oktober 200772 erteilt werden. Alle im Zeitpunkt des Inkrafttretens bestehenden externen Lehrauftragsverhältnisse müssen spätestens für das
+dieses Gesetzes vom 5. Oktober 200769 erteilt werden. Alle im Zeitpunkt des Inkrafttretens bestehenden externen Lehrauftragsverhältnisse müssen spätestens für das
 darauf folgende Semester angepasst werden.
 
-71
-72
+3b. Abschnitt:70 Übergangsbestimmungen für das Jahr 2012
+Art. 40f
+
+Zahlungsrahmen nach Artikel 34b
+
+1 Die Bundesversammlung verlängert für das Jahr 2012 in Abweichung von Arti-
+
+kel 34b Absatz 2 die Laufzeit für den bestehenden Zahlungsrahmen für die Jahre
+2008–2011 um ein Jahr.
+2 Der
+
+bestehende Zahlungsrahmen wird im Einklang mit dem Leistungsauftrag
+aufgestockt.
+Art. 40g
+
+Leistungsauftrag nach Artikel 33
+
+1 Der Leistungsauftrag nach Artikel 33 für die Jahre 2008–2011 wird um ein Jahr
+
+verlängert und gilt auch für 2012.
+2 Er kann geändert und ergänzt werden.
+3 Die für die Jahre 2008–2011 vom ETH-Rat mit den ETH und den Forschungsan-
+
+stalten gestützt auf Artikel 33a abgeschlossenen Zielvereinbarungen gelten auch für
+das Jahr 2012. Der ETH-Rat kann sie ergänzen.
+Art. 40h
+
+Wahl des ETH-Rates nach Artikel 24
+
+Der Bundesrat wählt in Abweichung von Artikel 24 Absatz 1 die Mitglieder des
+ETH-Rates auf den 1. Januar 2012 für eine fünfjährige Periode.
+
+68
+69
+70
 
 18
 
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Aug. 2008
-(AS 2008 431 432; BBl 2007 1223).
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Aug. 2008 (AS 2008
+431; BBl 2007 1223).
 AS 2008 431
+Eingefügt durch Ziff. I des BG vom 17. Juni 2011, in Kraft seit 15. Nov. 2011 (AS 2011
+4789; BBl 2011 757).
 
 414.110
 
 ETH-Gesetz
 
-4. Abschnitt: Referendum und Inkrafttreten73
+4. Abschnitt: Referendum und Inkrafttreten71
 Art. 41
 
-…74
+…72
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Februar 199375
+Datum des Inkrafttretens: 1. Februar 199373
 
+71
+72
 73
-74
-75
 
 Eingefügt durch Ziff. I des BG vom 21. März 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
+(AS 2003 4265; BBl 2002 3465).
 Aufgehoben durch Ziff. I des BG vom 21. März 2003, mit Wirkung seit 1. Jan. 2004
-(AS 2003 4265 4277; BBl 2002 3465).
-BRB vom 13. Jan. 1993 (AS 1993 221).
+(AS 2003 4265; BBl 2002 3465).
+BRB vom 13. Jan. 1993
 
 19
 
