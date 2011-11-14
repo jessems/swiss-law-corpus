@@ -1,78 +1,336 @@
 ---
 jurisdiction: "OW"
 number: "710.223"
-title: "Regierungsratsbeschluss über die Planungszonen zur Sicherung des Wildschutzes auf Melchsee-Frutt und in Engelberg"
+title: "Regierungsratsbeschluss über die Planungszone zur Sicherung der Wildruhegebiete"
 lang: "de"
-version: "2006-12-12"
-source: "https://www.lexfind.ch/tolv/69555/de"
+version: "2011-11-15"
+source: "https://www.lexfind.ch/tolv/69558/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13615"
 format: "pdf"
 ---
 
 710.223
 Regierungsratsbeschluss
-über die Planungszonen zur Sicherung des
-Wildschutzes auf Melchsee-Frutt und in Engelberg
-vom 12. Dezember 20061
-
+über die Planungszone zur Sicherung der Wildruhegebiete
+vom 15. November 2011 1
 Der Regierungsrat des Kantons Obwalden,
-in Ausführung von Artikel 31 der Jagdverordnung vom 25. Januar 19912
-sowie Artikel 10 Absatz 2 Naturschutzverordnung vom 30. März 19903,
+Gestützt auf Artikel 31 der Jagdverordnung vom 25. Januar 1991 2 und
+Artikel 10 Absatz 2 der Naturschutzverordnung vom 30. März 1990 3 sowie
 gestützt auf Artikel 4 Buchstabe e und Artikel 25 des Baugesetzes vom
-12. Juni 19944,
+12. Juni 1994 4,
 beschliesst:
-1. Planungszonen
-1.1 Zur Sicherung des Wildschutzes werden folgende Planungszonen
-erlassen:
-a. Wildruhezonen Engelberg (Karte 1);
-b. Wildruhezonen Melchsee-Frutt, Kerns (Karte 2).
-1.2 Für die Planungszonen gelten folgende Bestimmungen:
-a. die mit der Planungszone belegten Gebiete dürfen, zwecks
-Ausübung von Sport- und Freizeitaktivitäten (z.B. „Freeriden“ durch
-Skifahrer/-innen und Snowboarder/-innen, Schneeschuhlaufen)
-nicht betreten bzw. befahren werden;
-b. die Schutzmassnahmen gelten ausschliesslich für die Wintersaison,
-d.h. jeweils vom 15. November (bzw. dem Vorliegen einer
-geschlossenen Schneedecke) bis zum 15. Mai;
-c. Zuwiderhandlungen gegen die Planungszone können zur Anzeige
-gebracht werden. Sie sind nach den Strafbestimmungen des
-Bundesgesetzes über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (SR 922.0) und subsidiär nach den
-Strafbestimmungen der kantonalen Naturschutzverordnung vom
-(NSV; GDB 786.11) strafbar;
-d. Die Planungszonen gelten bis zum Inkrafttreten einer
-entsprechenden Wildruhezone mit Schutzreglement, längstens bis
-zum 1. Dezember 2011.
-2. Auflage
-Die Planungszonen gemäss Ziff. 1 dieses Beschlusses liegen vom
-21. Dezember 2006 bis 31. Januar 2007 beim Amt für Wald und
-Raumentwicklung (Haus des Waldes, Flüelistrassse 3, Sarnen) sowie bei
-den Gemeindekanzleien Kerns und Engelberg öffentlich auf. Sie sind auch
-im Internet (www.ow.ch/Rubrik Wildruhezonen) einsehbar.
-3. Information
-Die Bahnbetreiber werden durch das Amt für Wald und Raumentwicklung
-angewiesen, an den notwendigen Stellen Hinweistafeln bzw.
-Abschrankungen aufzustellen.
-4. Rechtsschutz
-Gegen die Planungszonen kann gestützt auf Art. 20 Abs. 1 der Verordnung
-zum Baugesetz während der Auflagefrist (21. Dezember 2006 bis 31. Januar
+I. Allgemeines
+Art. 1
 
-Regierungsratsbeschluss über die Planungszonen zur Sicherung
-des Wildschutzes auf Melchsee-Frutt und in Engelberg
+Zweck und Schutzziel
 
-710.223
+Die Planungszone Wildruhegebiete hat zum Ziel, wichtige Lebensräume,
+insbesondere Wintereinstands-, Aufzucht- und Brutgebiete für wildlebende Säugetiere und Vögel, vor Störungen durch das Ausüben von Sportund Freizeitaktivitäten zu schützen.
+Art. 2
 
-2007) schriftlich und begründet beim Regierungsrat Einsprache erhoben
-werden. Den Einsprachen kommt keine aufschiebende Wirkung zu.
-5. Inkrafttreten
-Dieser Beschluss tritt sofort in Kraft.
+Plan der Planungszone Wildruhegebiete
+
+Die im Anhang aufgezählten Wildruhegebiete sind Bestandteil dieses
+Regierungsratsbeschlusses.
+
+1
+
+Die Lage und Abgrenzung der Planungszone Wildruhegebiete sowie die
+zeitliche Einschränkung sind aus dem Plan der Wildruhegebiete im Massstab 1:30‘000 ersichtlich.
+2
 
 1
 2
 3
 4
 
-ABl 2006, 1861
+OGS 2011, 64
 GDB 651.11
 GDB 786.11
 GDB 710.1
+
+OGS 2011, 64
+
+710.223
+II. Schutz- und Nutzungsbestimmungen
+Art. 3
+
+Weggebot
+
+Sämtliche von der Planungszone umfassten Wildruhegebiete dürfen in
+der Zeit vom 1. Dezember bis 30. April, die Wildruhegebiete Nr. 1 bis 7
+vom 1. Dezember bis 15. Juli, nur auf den im Plan der Planungszone
+Wildruhegebiete gekennzeichneten Wegen betreten werden. Das Verlassen dieser Wege ist untersagt.
+Art. 4
+
+Übrige Nutzungsbeschränkungen
+
+In der Planungszone Wildruhegebiete gilt in der Zeit vom 1. Dezember bis
+30. April, in den Wildruhegebieten Nr. 1 bis 7 vom 1. Dezember bis 15.
+Juli folgende Nutzungsbeschränkungen:
+a. Start- und Landeverbot für Luftfahrzeuge einschliesslich Gleit-, Fallschirme und Speedflyer;
+b. Hunde sind an der Leine zu führen.
+Art. 5
+
+Alp- und landwirtschaftliche Nutzung und Pflege
+
+Die Ausübung der alp- und landwirtschaftlichen Nutzung sowie Pflegemassnahmen in Naturschutzgebieten sind während der Ruhezeit innerhalb der Planungszone Wildruhegebiete zulässig. Das Weggebot gilt für
+die Ausübung dieser Tätigkeit nicht. Die Bewirtschafter und Bewirtschafterinnen nehmen Rücksicht auf die Lebensweise der wildlebenden Säugetiere und Vögel.
+Art. 6
+
+Waldbewirtschaftung
+
+Die Waldbewirtschaftung ist in den von der Planungszone umfassten
+Wildruhegebieten zulässig. Das Weggebot gilt für die Ausübung dieser
+Tätigkeit nicht. Die Bewirtschafter und Bewirtschafterinnen nehmen Rücksicht auf die Lebensweise der wildlebenden Säugetiere und Vögel.
+Art. 7
+
+Jagd
+
+Die Ausübung der Jagd ist in den von der Planungszone umfassten Wildruhegebieten ab dem 1. Dezember untersagt. Für die Ausübung von Hegetätigkeiten gilt das Weggebot nicht.
+
+2
+
+710.223
+Art. 8
+
+Zugang zu Liegenschaften
+
+Eigentümer und Eigentümerinnen, Mieter und Mieterinnen, Pächter und
+Pächterinnen, Bewirtschafter und Bewirtschafterinnen sowie andere berechtigte Personen haben jederzeit Zugang zu ihren Liegenschaften.
+Art. 9
+
+Rettungsdienste/Behörden
+
+Rettungsdienste sowie Behörden in Ausübung ihrer Tätigkeit haben jederzeit Zugang zu den Gebieten innerhalb der Planungszone.
+Art. 10
+
+Ausnahmebewilligungen
+
+Das zuständige Departement kann unter Vornahme einer Interessenabwägung Ausnahmen von den Bestimmungen dieses Beschlusses insbesondere bewilligen für:
+a. wissenschaftliche Forschungsarbeiten;
+b. Bauten und Anlagen;
+c. Massnahmen zur Abwehr von Naturgefahren.
+III. Vollzug und Information
+Art. 11
+
+Vollzug und Information
+
+Das zuständige Amt:
+a. markiert die Planungszone Wildruhegebiete mit einheitlichen Informationstafeln vor Ort;
+b. kontrolliert die Einhaltung der Vorschriften des Regierungsratsbeschlusses und ahndet Verstösse.
+1
+
+Es betreibt zur Sensibilisierung der Bevölkerung zielgerichtete Öffentlichkeitsarbeit.
+
+2
+
+3
+
+710.223
+IV. Schlussbestimmungen
+Art. 12
+
+Strafbestimmungen
+
+Gestützt auf die Strafbestimmungen im Bundesgesetz über die Jagd und
+den Schutz wildlebender Säugetiere und Vögel 5, im kantonalen Gesetz
+über Jagd, Wild- und Vogelschutz 6 sowie in der kantonalen Naturschutzverordnung 7 wird bestraft, wer vorsätzlich oder fahrlässig gegen den vorliegenden Regierungsratsbeschluss verstösst.
+Art. 13
+
+Geltungsdauer der Planungszone Wildruhegebiete
+
+Die Planungszone Wildruhegebiete gilt bis zum Inkrafttreten einer entsprechenden Schutz- und Nutzungsplanung Wildruhegebiete, längstens
+bis zum 1. Dezember 2016.
+
+1
+
+Der Regierungsratsbeschluss über die Planungszonen zur Sicherung
+des Wildschutzes auf Melchsee-Frutt und in Engelberg vom 12. Dezember 2006 8 wird aufgehoben.
+
+2
+
+Art. 14
+
+Auflage
+
+Die Unterlagen zur Planungszone Wildruhegebiete liegen vom 1. Dezember 2011 bis 16. Januar 2012. während den ordentlichen Bürozeiten beim
+Amt für Wald und Landschaft (Haus des Waldes, Flüelistrasse 3, Sarnen)
+sowie bei allen Gemeindekanzleien im Kanton Obwalden zur Einsichtnahme auf. Die Unterlagen zur Planungszone Wildruhegebiete können
+
+ebenfalls
+auf
+dem
+Internet
+unter
+www.ow.ch
+Vernehmlassungsverfahren (http://www.ow.ch) eingesehen und heruntergeladen werden.
+Art. 15
+
+Rechtsschutz
+
+Gegen die Planungszone Wildruhegebiete kann gestützt auf Art. 20 Abs.
+1 der Verordnung zum Baugesetz während der Auflagefrist (1. Dezember
+2011 bis 16. Januar 2012) schriftlich und begründet beim Regierungsrat
+Einsprache erhoben werden. Den Einsprachen kommt keine aufschiebende Wirkung zu.
+
+5
+6
+7
+8
+
+4
+
+SR 922, Art. 18
+GDB 651.1, Art. 7
+GDB 786.11, Art 34
+OGS 2006, 90
+
+710.223
+Art. 16
+
+Inkrafttreten
+
+Dieser Beschluss tritt sofort in Kraft.
+
+5
+
+710.223
+
+Anhang
+(Art. 2)
+
+Liste der Wildruhegebiete im Kanton Obwalden
+Nr.
+
+Bezeichnung
+
+Gemeinde(n)
+
+1
+
+Schlierengrat
+
+Sarnen/Alpnach
+
+2
+
+Nüwenalpwald
+
+Sarnen
+
+3
+
+Schattenberg
+
+Sarnen
+
+4
+
+Rosalp - Gerlisalp - Gemsgrube
+
+Sarnen
+
+5
+
+Bärengraben
+
+Giswil
+
+6
+
+Teufimatt
+
+Giswil
+
+7
+
+Ross- und Dälenboden
+
+Giswil
+
+8
+
+Glaubenstock
+
+Sarnen
+
+9
+
+Mederenwald
+
+Giswil
+
+10
+
+Talwald
+
+Giswil
+
+11
+
+--
+
+--
+
+12
+
+Alpoglerberg
+
+Giswil
+
+13
+
+Alpoglen
+
+Giswil
+
+14
+
+Gross Rossflue
+
+Giswil
+
+15
+
+Lungernsee-West – Riebenwald
+
+Giswil/Lungern
+
+16
+
+Oberbrünig
+
+Lungern
+
+17
+
+Gibel – Kleines Melchtal
+
+Lungern
+
+18
+
+Arviboden – Grosswald
+
+Kerns
+
+19
+
+Wissdossenwald
+
+Kerns
+
+20
+
+Obere Lachen – Schluichi
+
+Kerns
+
+21
+
+Engelberg
+
+Engelberg
+
+6
