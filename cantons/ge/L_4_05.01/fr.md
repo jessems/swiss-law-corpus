@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.01"
 title: "Règlement général d'exécution de la loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/172244/fr"
+version: "2011-11-15"
+source: "https://www.lexfind.ch/tolv/172245/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31125"
 format: "pdf"
 ---
@@ -26,29 +26,37 @@ arrête :
 
 Chapitre I Organe d’exécution
 Section 1 Autorité compétente
-Art. 1 (11) Département des constructions et des technologies de l’information (17)
-Le département des constructions et des technologies de l’information (17) (ci‑après : département) est chargé de l’application de la loi sur la protection des monuments, de la nature et
-des sites, du 4 juin 1976 (ci-après : la loi), sous réserve des attributions conférées : (12)
-a) au département chargé de l’environnement (22);
-b) aux personnes chargées de tâches spéciales,
+Art. 1 (24) Département des constructions et des technologies de l’information
+Le département des constructions et des technologies de l’information (ci‑après : département) est chargé de l’application de la loi sur la protection des monuments, de la nature et des
+sites, du 4 juin 1976 (ci-après : la loi), sous réserve des attributions conférées :
+a) au département chargé de l’environnement;
+b) au département chargé de la nature et du paysage;
+c) aux personnes chargées de tâches spéciales,
 par le présent règlement.
-Art. 2 Département chargé de l’environnement (22)
-Le département chargé de l’environnement (22) est chargé de l’application : (12)
+Art. 2 (24) Autres départements
+Département chargé de l’environnement
+
+1 Le département chargé de l’environnement est chargé de l’application :
 a) des dispositions édictées par le Conseil d’Etat, en exécution de l’article 36 de la loi, concernant :
-1° les arbres, boqueteaux ou haies vives (al. 2, lettre a);
-2° la modification ou la suppression d’étangs, de marais, ruisseaux et anciens lits de cours d’eau (al. 2, lettre b, 2 e partie);
-3° les dépôts de matériaux, déchets et détritus (al. 2, lettre c);
-4° l’ouverture et le remblayage d’une gravière ou d’une exploitation assimilée (al. 2, lettre d);
-5° les produits chimiques (al. 2, lettre e);
-6° les tentes, véhicules et habitations mobiles (al. 2, lettre g);
-7° la circulation (al. 2, lettre h);
+1° les dépôts de matériaux, déchets et détritus (al. 2, lettre c),
+2° l’ouverture et le remblayage d’une gravière ou d’une exploitation assimilée (al. 2, lettre d),
+3° les produits chimiques (al. 2, lettre e);
+b) des articles 50 à 61 de la loi, dans les limites des attributions qui lui sont conférées par la lettre a ci-dessus;
+c) de l’article 26 de la loi lorsque les objets mobiliers constituent des archives, au sens de l’article 1, alinéa 2, de la loi sur les archives publiques, du 1 er décembre 2000.
+Département chargé de la nature et du paysage
+
+2 Le département chargé de la nature et du paysage est chargé de l’application :
+a) des dispositions édictées par le Conseil d’Etat, en exécution de l’article 36 de la loi, concernant :
+1° les arbres, boqueteaux ou haies vives (al. 2, lettre a),
+2° la modification ou la suppression d’étangs, de marais, ruisseaux et anciens lits de cours d’eau (al. 2, lettre b, 2 e partie),
+3° les tentes, véhicules et habitations mobiles (al. 2, lettre g),
+4° la circulation (al. 2, lettre h);
 b) des articles 38 à 41 de la loi concernant le plan de site :
-1° dans la cinquième zone agricole, à l’exclusion des bourgs ou villages et des périmètres de développement;
+1° dans la cinquième zone agricole, à l’exclusion des bourgs ou villages et des périmètres de développement,
 2° dans la zone de bois et forêts,
-sous réserve des décisions relatives aux objets soumis à autorisation en vertu de l’article 1, alinéa 1, lettres a, b, c, e et f de la loi sur les constructions et les installations
-diverses, du 14 avril 1988, qui demeurent de la compétence du département;(3)
+sous réserve des décisions relatives aux objets soumis à autorisation en vertu de l’article 1, alinéa 1, lettres a, b, c, e et f, de la loi sur les constructions et les installations
+diverses, du 14 avril 1988, qui demeurent de la compétence du département;
 c) des articles 50 à 61 de la loi, dans les limites des attributions qui lui sont conférées par les lettres a et b ci-dessus.
-d) de l’article 26 de la loi lorsque les objets mobiliers constituent des archives, au sens de l’article 1, alinéa 2, de la loi sur les archives publiques, du 1 er décembre 2000.(14)
 
 Section 2 Commission des monuments, de la nature et des sites
 Art. 3 Organisation
@@ -95,10 +103,10 @@ p) intéresser par divers moyens l’opinion publique à la protection des monum
 3 Il appartient au département de saisir la commission ou les sous-commissions concernées des projets pour lesquels un préavis ou des propositions sont requis en application de
 l’alinéa 2.(6)
 [Art. 6, 7] (11)
+
 Art. 8 (21)
 
 Section 3 Tâches spéciales
-
 Art. 9 Archéologue cantonal
 1 Le Conseil d’Etat désigne la personne qui exerce la fonction et porte le titre d’archéologue cantonal. Il est membre de droit de la commission. Le service d’archéologie relève de sa
 responsabilité.(8)
@@ -116,10 +124,10 @@ a) d’établir, en procédant spécialement à des recherches, une documentatio
 b) de collaborer, avec le département, à la constitution et au classement des archives et de la documentation.
 Art. 11 Conservateur des monuments (18)
 1 Le directeur de l’office du patrimoine et des sites (20) exerce la fonction et porte le titre de conservateur des monuments. En cette qualité, il est membre de droit de la commission.
-2 Le conservateur des monuments a principalement pour mission de :
-a) contrôler régulièrement le bon état de conservation des immeubles et meubles classés;
-b) surveiller les travaux concernant les immeubles et meubles classés, ou recensés en valeur de classement;
-c) ordonner, en application de l'article 5 de la loi, à titre provisionnel, les mesures conservatoires nécessaires pour assurer la protection des immeubles présentant un intérêt
+2 Le conservateur des monuments a principalement pour mission :
+a) de contrôler régulièrement le bon état de conservation des immeubles et meubles classés;
+b) de surveiller les travaux concernant les immeubles et meubles classés, ou recensés en valeur de classement;
+c) d’ordonner, en application de l'article 5 de la loi, à titre provisionnel, les mesures conservatoires nécessaires pour assurer la protection des immeubles présentant un intérêt
 historique, artistique, scientifique ou éducatif.
 Art. 11A(19) Conservateur de la nature et du paysage
 Le conservateur de la nature et du paysage est membre de droit de la commission et a principalement pour mission :
@@ -176,11 +184,11 @@ c) l’état de conservation de l’objet de la proposition.
 Art. 22(1) Examen et préavis
 1 La procédure de classement au sens de l’article 12 de la loi est ouverte :
 a) sans autre, lorsqu’il s’agit d’une demande de classement au sens de l’article 10, alinéa 2, de la loi;
+
 b) sur décision du département, lorsque la proposition émane de la commission ou d’une personne n’ayant pas qualité pour déposer une demande. Dans ce dernier cas, la
 proposition est soumise préalablement à la commission pour examen.
 2 Dès l’ouverture de la procédure de classement, le département informe personnellement du projet le propriétaire en l’invitant à communiquer ses observations éventuelles dans le
 délai de 30 jours à compter de la réception de l’avis.
-
 3 Le dossier est ensuite transmis, pour préavis, à la commune du lieu de situation, à moins qu’elle n’ait qualité de requérante au sens de l’article 10, alinéa 2, de la loi.
 4 Lorsque l’instruction de la proposition est terminée, la commission communique son préavis au département qui soumet le dossier au Conseil d’Etat. Dans les cas prévus à l’article
 10, alinéa 2, de la loi, la commune ou l’association requérante est préalablement invitée à prendre connaissance du dossier et à formuler, dans les 30 jours, ses observations
@@ -219,8 +227,8 @@ naturelles.
 
 Section 5 Plan de site
 Art. 31 Département
-1 La procédure d’adoption d’un plan de site est conduite par le département, à l’exception des cas où le département chargé de l’environnement (22) est compétent à teneur de l’article
-2, lettre b.(12)
+1 La procédure d’adoption d’un plan de site est conduite par le département, à l’exception des cas où le département chargé de la nature et du paysage est compétent à teneur de
+l’article 2, alinéa 2, lettre b. (24)
 2 Lorsque le périmètre englobe à la fois des terrains compris dans la cinquième zone agricole ou la zone des bois et forêts et dans une autre zone, le département dirige la procédure.
 3 Dans tous les cas, les 2 départements se consultent réciproquement.
 Art. 32 Enquête publique
@@ -261,10 +269,10 @@ Composition
 3 Le conseil est composé de 7 membres, soit :
 a) 2 membres désignés par chacun des départements;
 b) 3 membres désignés par la commission des monuments, de la nature et des sites.
+
 4 Le conseil, qui désigne son président, s’organise librement.
 Art. 38 Comptabilité
 La comptabilité du fonds est tenue par le département.
-
 Art. 38A(16)Demande de subvention
 1 Sous réserve des alinéas 2 et 3 ci-après, les articles 39C et 39D du présent règlement sont applicables aux demandes de subventions sollicitées au titre des mesures instituées par le
 fonds cantonal des monuments, de la nature et des sites.
@@ -394,9 +402,11 @@ Entrée en vigueur
 
 18.05.2010
 06.04.2011
+15.11.2011
 
 18.05.2010
 14.04.2011
+15.11.2011
 
 Modifications :
 1. n.t. : 5/2d, 21/1 phr. 1, 22-23
@@ -428,3 +438,4 @@ n.t. : 39B/4, 39B/5;
 a. : 4/2, 4/5, 8
 22. n.t. : rectification selon 7C/1, B 2 05 (1/a, 2 (note), 2, 31/1)
 23. n.t. : 15
+24. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 31/1)
