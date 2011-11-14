@@ -4,8 +4,8 @@ sr: "414.110"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/210_210_210"
 title: "Legge federale del 4 ottobre 1991 sui politecnici federali (Legge sui PF)"
 lang: "it"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20100301-it-pdf-a.pdf"
+version: "2011-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/210_210_210/20111115/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-210_210_210-20111115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ sui politecnici federali
 414.110
 
 (Legge sui PF)
-del 4 ottobre 1991 (Stato 1° marzo 2010)
+del 4 ottobre 1991 (Stato 15 novembre 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
-visti gli articoli 27 e 27sexies della Costituzione federale1;2
-visto il messaggio del Consiglio federale del 14 dicembre 19873,
+visti gli articoli 63a capoverso 1 e 64 capoverso 3 della Costituzione federale1;
+visto il messaggio del Consiglio federale del 14 dicembre 19872,3
 decreta:
 
 Capitolo 1: Disposizioni generali
@@ -67,16 +67,15 @@ fornire servizi di carattere scientifico e tecnico;
 
 RU 1993 210
 1
-[CS 1 3; RU 1973 1051, 1985 1648]. A queste disposizioni corrispondono ora gli art. 63 e
-64 della Cost. federale del 18 apr. 1999 (RS 101).
+RS 101
 2
-Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
-3
 FF 1988 I 565
+3
+Nuovo testo giusta il n. I della LF del 17 giu. 2011, in vigore dal 15 nov. 2011
+(RU 2011 4789; FF 2011 689).
 4
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 
 1
 
@@ -136,16 +135,15 @@ assegnate al Consiglio dei PF.
 
 2
 
-Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
-Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276 4276; FF 2002 3125).
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125). Nuovo testo giusta il n. I 2 della LF del
-17 giu. 2005 sul programma di sgravio 2004, in vigore dal 1° gen. 2006
-(RU 2005 5427 5431; FF 2005 659).
+Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
+Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125). Nuovo testo giusta il n. I 2 della LF del 17 giu. 2005 sul programma di
+sgravio 2004, in vigore dal 1° gen. 2006 (RU 2005 5427; FF 2005 659).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 
 Politecnici federali. LF
 
@@ -207,12 +205,12 @@ b.
 offrendo la possibilità di conseguire un dottorato;
 
 Introdotto dal n. 3 dell’all. alla LF del 23 giu. 2006 (Nuovo numero d’assicurato
-dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259 5263; FF 2006 471).
+dell’AVS), in vigore dal 1° dic. 2007 (RU 2007 5259; FF 2006 471).
 RS 831.10
-Abrogato dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+Abrogato dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 
 3
 
@@ -286,14 +284,14 @@ bambini.15
 
 4
 
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
 
 Politecnici federali. LF
 
@@ -360,13 +358,13 @@ seignement et de recherche e gli incaricati di corsi.
 20
 
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 
 5
 
@@ -450,13 +448,13 @@ sonale federale, sempreché la presente legge non disponga diversamente.
 6
 
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
-Abrogati dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
+Abrogati dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 RS 172.220.1
 [RU 2001 707, 2004 5264, 2006 2197 all. n. 13, 2007 2821. RU 2007 2239 art. 27].
 Vedi ora la LF del 20 dic. 2006 su PUBLICA (RS 172.222.1).
@@ -526,13 +524,13 @@ c.
 la venia legendi.
 
 RS 831.10
-Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° ago. 2008
-(RU 2008 431 432; FF 2007 1131).
+Introdotto dal n. I della LF del 5 ott. 2007, in vigore dal 1° ago. 2008 (RU 2008 431;
+FF 2007 1131).
 RS 220
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
-Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
+Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
 
 7
 
@@ -596,11 +594,11 @@ Consiglio dei PF:
 8
 
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 
 Politecnici federali. LF
 
@@ -692,9 +690,9 @@ PF e decide quanto gli pertiene secondo il regolamento interno.
 36
 
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 
 9
 
@@ -756,18 +754,19 @@ interno della Conferenza.
 
 10
 
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
-Testo rettificato dalla Commissione di redazione dell’Ass. fed. (art. 58 cpv. 1 RS 171.10). Abrogato dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
+Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1; RS 171.10).
+Abrogato dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 
 Politecnici federali. LF
 
@@ -836,9 +835,9 @@ cogestione.44
 44
 
 Nuovo testo del per. giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 
 11
 
@@ -901,7 +900,7 @@ realizzazione degli obiettivi.
 12
 
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 
 Politecnici federali. LF
 
@@ -1015,12 +1014,12 @@ ordinanza sottostà all’approvazione del Consiglio federale.
 
 14
 
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 
 Politecnici federali. LF
 
@@ -1081,17 +1080,17 @@ a.
 
 si fregia del titolo di docente di un PF, senza essere stato nominato a tale funzione;
 
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
 Nuovo testo giusta il n. 36 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo
-federale, in vigore dal 1° gen. 2007 (RS 173.32).
+federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 RS 170.32
 Nuovo testo giusta il n. II cpv. 2 della LF del 25 set. 2009, in vigore dal 1° mar. 2010
-(RU 2010 651 658; FF 2009 413).
-Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2010 651; FF 2009 413).
+Introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
 Nuovo testo giusta l’art. 333 del Codice penale (RS 311.0), nella versione della LF
-del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459).
+del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
 
 15
 
@@ -1154,14 +1153,14 @@ la legge federale dell’11 dicembre 196461 concernente la competenza di stabili
 politecnica federale e ai loro superstiti;
 
 Originario capitolo 6.
-Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
-Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
-Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
+Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
+Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
 Nuovo testo giusta il n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
+(RU 2003 4265; FF 2002 3125).
 [CS 4 105; RU 1959 533, 1970 1085 art. 17 cpv. 1 e 3, 1979 114 art. 70]
 [RU 1965 415]
 
@@ -1174,21 +1173,11 @@ Politecnici federali. LF
 i decreti federali del 24 giugno 197062, 20 giugno 197563, 21 marzo 198064 e
 26 giugno 198565 sui politecnici federali (disciplinamento transitorio).
 
-2 Le seguenti leggi sono modificate come segue:66
+2 Le seguenti leggi sono modificate come segue:
 
-1. Legge federale del 6 ottobre 198967 sulle finanze della Confederazione
-Art. 1 cpv. 3
-Abrogato
-Art. 35 cpv. 2, primo periodo
-…
-2. Legge federale del 7 ottobre 198368 sulla ricerca
-Art. 16 cpv. 1
-…
-3. Legge federale del 20 dicembre 196869 sulla procedura amministrativa
-Art. 71d lett. i
-…
+...66
 
-Sezione 3:70
+Sezione 3:67
 Disposizioni transitorie relative alla modifica del 21 marzo 2003
 Art. 40a
 
@@ -1197,38 +1186,7 @@ Passaggio al nuovo rapporto di lavoro
 Il Consiglio dei PF è autorizzato a porre termine in un momento da esso stabilito al
 mandato dei professori ordinari e straordinari e a disciplinare il passaggio al nuovo
 rapporto di lavoro. Tale disciplinamento deve essere approvato dal Consiglio federale.
-
-62
-63
-64
-65
-66
-67
-
-68
-69
-70
-
-[RU 1970 1085, 1975 1759, 1980 886, 1991 2276]
-[RU 1975 1759]
-[RU 1980 886]
-[RU 1985 1452]
-Cpv. 2 introdotto dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
-[RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
-art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
-2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64]
-RS 420.1. La modifica qui appresso è inserita nella LF menzionata.
-RS 172.021. La modifica qui appresso è inserita nella LF menzionata.
-Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
-
-17
-
-414.110
 Art. 40b
-
-Scuola universitaria
 
 Trasferimento alla Cassa pensioni della Confederazione
 
@@ -1257,6 +1215,28 @@ Disposizioni transitorie relative alla protezione giuridica
 1 Entro un anno dall’entrata in vigore della presente legge, il Consiglio dei PF emana
 
 il regolamento della Commissione di ricorso dei PF.
+
+62
+63
+64
+65
+66
+67
+
+[RU 1970 1085, 1975 1759, 1980 886, 1991 2276]
+[RU 1975 1759]
+[RU 1980 886]
+[RU 1985 1452]
+Le mod. possono essere consultate alla RU 2003 4265.
+Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
+
+17
+
+414.110
+
+Scuola universitaria
+
 2 Fino all’entrata in vigore di detto regolamento, il Consiglio dei PF rimane compe-
 
 tente a statuire sui ricorsi di cui all’articolo 37 capoverso 1.
@@ -1264,45 +1244,77 @@ tente a statuire sui ricorsi di cui all’articolo 37 capoverso 1.
 
 competente a statuire sui ricorsi pendenti presso il Consiglio dei PF.
 
-Sezione 3a:71 Disposizioni transitorie della modifica del 5 ottobre 2007
+Sezione 3a:68 Disposizioni transitorie della modifica del 5 ottobre 2007
 Art. 40e
 L’articolo 17a si applica a tutti gli incarichi d’insegnamento esterni assegnati dopo
-l’entrata in vigore della modifica della presente legge del 5 ottobre 200772. Gli
+l’entrata in vigore della modifica della presente legge del 5 ottobre 200769. Gli
 incarichi d’insegnamento esterni in corso di svolgimento al momento dell’entrata in
 vigore devono essere adeguati al nuovo diritto entro l’inizio del semestre successivo.
 
-71
-72
+Sezione 3b:70 Disposizioni transitorie per il 2012
+Art. 40f
+
+Limite di spesa secondo l’articolo 34b
+
+1 In deroga all’articolo 34b capoverso 2, per il 2012 l’Assemblea federale proroga di
+
+un anno il limite di spesa per gli anni 2008–2011.
+2 Il limite di spesa è aumentato in funzione del mandato di prestazioni.
+
+Art. 40g
+
+Mandato di prestazioni secondo l’articolo 33
+
+1 Il mandato di prestazioni secondo l’articolo 33 per gli anni 2008–2011 è prorogato
+
+di un anno ed è valido anche per il 2012.
+2 Può essere modificato e completato.
+3 Gli accordi sugli obiettivi conclusi dal Consiglio dei PF con i PF e gli istituti di ri-
+
+cerca per gli anni 2008–2011 in virtù dell’articolo 33a sono validi anche per il 2012.
+Il Consiglio dei PF può completarli.
+Art. 40h
+
+Nomina del Consiglio dei PF secondo l’articolo 24
+
+In deroga all’articolo 24 capoverso 1, il Consiglio federale nomina i membri del
+Consiglio dei PF per un periodo di cinque anni, con effetto dal 1° gennaio 2012.
+
+68
+69
+70
 
 18
 
-Introdotta dal n. I della LF del 5 ott. 2007, in vigore dal 1° ago. 2008
-(RU 2008 431 432; FF 2007 1131).
+Introdotta dal n. I della LF del 5 ott. 2007, in vigore dal 1° ago. 2008 (RU 2008 431;
+FF 2007 1131).
 RU 2008 431
+Introdotta dal n. I della LF del 17 giu. 2011, in vigore dal 15 nov. 2011(RU 2011 4789;
+FF 2011 689).
 
 Politecnici federali. LF
 
 414.110
 
-Sezione 4: Referendum ed entrata in vigore73
+Sezione 4: Referendum ed entrata in vigore71
 Art. 41
 
-…74
+…72
 
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° febbraio 199375
+Data dell’entrata in vigore: 1° febbraio 199373
 
+71
+72
 73
-74
-75
 
-Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
-Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004
-(RU 2003 4265 4276; FF 2002 3125).
-DCF del 13 gen. 1993 (RU 1993 221).
+Introdotta dal n. I della LF del 21 mar. 2003, in vigore dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
+Abrogata dal n. I della LF del 21 mar. 2003, con effetto dal 1° gen. 2004 (RU 2003 4265;
+FF 2002 3125).
+DCF del 13 gen. 1993
 
 19
 
