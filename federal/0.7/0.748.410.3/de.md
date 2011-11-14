@@ -4,8 +4,8 @@ sr: "0.748.410.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/20"
 title: "Zusatzprotokoll Nr. 1 vom 25. September 1975 zur Änderung des am 12. Oktober 1929 in Warschau unterzeichneten Abkommens zur Vereinheitlichung von Regeln über die Beförderung im internationalen Luftverkehr"
 lang: "de"
-version: "2007-03-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/20/20070322/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-20-20070322-de-pdf-a.pdf"
+version: "2011-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/20/20111115/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-20-20111115-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 9. Juni 19872
 Schweizerische Ratifikationsurkunde hinterlegt am 9. Dezember 1987
 In Kraft getreten für die Schweiz am 15. Februar 1996
 
-(Stand am 22. März 2007)
+(Stand am 15. November 2011)
 
 Die Unterzeichnerregierungen,
 in der Erwägung, dass es wünschenswert ist, das am 12. Oktober 19293 in Warschau
@@ -96,7 +96,7 @@ Gebiet nur eines Vertragsstaats dieses Protokolls liegen, jedoch eine Zwischenla
 2
 
 Vereinheitlichung von Regeln über die Beförderung
-im internationalen Luftverkehr – Zusatzprot. Nr. 1
+im internationalen Luftverkehr. Zusatzprot. Nr. 1
 
 0.748.410.3
 
@@ -174,7 +174,7 @@ Zivilluftfahrt-Organisation benachrichtigt umgehend die Regierung der Volksrepub
 SR 0.748.410.2
 
 Vereinheitlichung von Regeln über die Beförderung
-im internationalen Luftverkehr – Zusatzprot. Nr. 1
+im internationalen Luftverkehr. Zusatzprot. Nr. 1
 
 0.748.410.3
 
@@ -194,13 +194,12 @@ der Wortlaut in französischer Sprache, in der auch das Warschauer Abkommen vom
 
 Luftfahrt
 
-Geltungsbereich am 22. März 20075
+Geltungsbereich am 15. November 20115
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -235,14 +234,9 @@ Kuwait
 Libanon
 Mazedonien
 Mexiko
+Montenegro
 Neuseeland
 Tokelau
-Niederlande
-Aruba
-Niederländische Antillen
-Niger
-Norwegen
-Peru
 
 17. November 1978
 14. März
@@ -300,20 +294,10 @@ Peru
 1. September 1994 N
 18. Mai
 1984
+1. April
+2008 N
 3. Dezember 1999 B
 3. Dezember 1999 B
-7. Januar
-1983
-7. Januar
-1983
-7. Januar
-1983
-15. Februar
-1996 B
-4. August
-1983
-4. Juli
-1997 B
 
 15. Februar
 1996
@@ -374,130 +358,133 @@ Peru
 1996
 15. Februar
 1996
+3. Juni
+2006
 2. März
 2000
 2. März
 2000
-15. Februar
-1996
-15. Februar
-1996
-15. Februar
-1996
-15. Mai
-1996
-15. Februar
-1996
-2. Oktober
-1997
 
 5
 
 6
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 2003 162, 2007 4415 und 2012 389. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.748.410.3
 
 Vereinheitlichung von Regeln über die Beförderung
-im internationalen Luftverkehr – Zusatzprot. Nr. 1
+im internationalen Luftverkehr. Zusatzprot. Nr. 1
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
+Niederlande
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
+Niger
+Norwegen
+Peru
 Portugal
-7. April
-1982
 Schweden
-28. Juni
-1978
 Schweiz
-9. Dezember 1987
 Serbien
-18. Juli
-2001 N
 Slowenien
-7. August
-1998 N
 Spanien
-8. Januar
-1985
 Togo
-5. Mai
-1987
 Tunesien
-28. Mai
-1985
 Usbekistan
-27. Februar
-1997 B
 Venezuela
-14. Juli
-1978
 Vereinigtes Königreich
-5. Juli
-1984
 Akrotiri und Dhekelia
-5. Juli
-1984
 Anguilla
-5. Juli
-1984
 Britisches Territorium im
 Indischen Ozean
-5. Juli
-1984
 Bermudas
-5. Juli
-1984
-Britisches Antarktis-Territorium 5. Juli
-1984
+Britisches Antarktis-Territorium
 Britische Jungferninseln
-5. Juli
-1984
 Kaimaninseln
-5. Juli
-1984
 Falklandinseln und abhängige
 Gebiete
-5. Juli
-1984
 Guernsey
-5. Juli
-1984
 Gibraltar
-5. Juli
-1984
-Pitcairninseln (Henderson, Ducie,
-Oeno und Pitcairn)
-5. Juli
-1984
+Pitcairninseln (Henderson,
+Ducie, Oeno und Pitcairn)
 Jersey
-5. Juli
-1984
 Insel Man
-5. Juli
-1984
 Montserrat
-5. Juli
-1984
 St. Helena und Ascension
-5. Juli
-1984
 Turks- und Caicosinseln
-5. Juli
-1984
 Zypern
-10. November 1992
+
+7. Januar
+7. Januar
+7. Januar
+
 *
 
 Inkrafttreten
 
+1983
+1983
+1983
+
+15. Februar
+15. Februar
+15. Februar
+
+1996
+1996
+1996
+
+7. Januar
+1983
+7. Januar
+1983
+15. Februar
+1996 B
+4. August
+1983
+4. Juli
+1997 B
+7. April
+1982
+28. Juni
+1978
+9. Dezember 1987
+18. Juli
+2001 N
+7. August
+1998 N
+8. Januar
+1985
+5. Mai
+1987
+28. Mai
+1985
+27. Februar
+1997 B
+14. Juli
+1978
+5. Juli
+1984
+5. Juli
+1984
+5. Juli
+1984
+
+15. Februar
+15. Februar
+15. Mai
+15. Februar
+2. Oktober
 15. Februar
 15. Februar
 15. Februar
@@ -512,6 +499,11 @@ Inkrafttreten
 15. Februar
 15. Februar
 
+1996
+1996
+1996
+1996
+1997
 1996
 1996
 1996
@@ -526,6 +518,18 @@ Inkrafttreten
 1996
 1996
 
+5. Juli
+5. Juli
+5. Juli
+5. Juli
+5. Juli
+
+1984
+1984
+1984
+1984
+1984
+
 15. Februar
 15. Februar
 15. Februar
@@ -538,6 +542,14 @@ Inkrafttreten
 1996
 1996
 
+5. Juli
+5. Juli
+5. Juli
+
+1984
+1984
+1984
+
 15. Februar
 15. Februar
 15. Februar
@@ -545,6 +557,20 @@ Inkrafttreten
 1996
 1996
 1996
+
+5. Juli
+1984
+5. Juli
+1984
+5. Juli
+1984
+5. Juli
+1984
+5. Juli
+1984
+5. Juli
+1984
+10. November 1992
 
 15. Februar
 15. Februar
@@ -564,17 +590,17 @@ Inkrafttreten
 
 Vorbehalte und Erklärungen siehe hiernach.
 
-Vorbehalte und Erklärungen
-Kuba
-Die Regierung der Republik Kuba erklärt in Übereinstimmung mit Absatz 4 des
-neuen Artikels 22 des Übereinkommens zur Vereinheitlichung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr, das am 12. Oktober
-1929 in Warschau unterzeichnet und durch das Zusatzprotokoll Nr. 1 von Montreal
 7
 
 0.748.410.3
 
 Luftfahrt
 
+Vorbehalte und Erklärungen
+Kuba
+Die Regierung der Republik Kuba erklärt in Übereinstimmung mit Absatz 4 des
+neuen Artikels 22 des Übereinkommens zur Vereinheitlichung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr, das am 12. Oktober
+1929 in Warschau unterzeichnet und durch das Zusatzprotokoll Nr. 1 von Montreal
 1975 abgeändert worden ist, dass angesichts der Tatsache, dass dieses Land nicht
 Mitglied des Internationalen Währungsfonds ist und dass sein Recht die Anwendung
 der Absätze 1, 2 und 3 in seinem Hoheitsgebiet nicht zulässt, die Haftung des Luftfrachtführers im Fall des Artikels 22 Absatz 1 auf 125 000 Rechnungseinheiten je
