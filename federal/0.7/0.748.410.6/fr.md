@@ -4,8 +4,8 @@ sr: "0.748.410.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/23"
 title: "Protocole de Montréal n<sup>o</sup> 4 du 25 septembre 1975 portant modification de la Convention pour l'unification de certaines Règles relatives au transport aérien international signée à Varsovie le 12 octobre 1929 amendée par le Protocole fait à La Haye le 28 septembre 1955"
 lang: "fr"
-version: "2007-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20070426/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-23-20070426-fr-pdf-a.pdf"
+version: "2011-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20111115/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-23-20111115-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,8 +22,7 @@ Conclu à Montréal le 25 septembre 1975
 Approuvé par l’Assemblé fédéral le 19 juin 19871
 Ratification déposée par la Suisse le 9 décembre 1987
 Entré en vigueur pour la Suisse le 14 juin 1998
-
-(Etat le 26 avril 2007)
+(Etat le 15 novembre 2011)
 
 Les Gouvernements soussignés,
 considérant qu’il est souhaitable d’amender la Convention pour l’unification de
@@ -96,7 +95,8 @@ b)
 l’expéditeur a le droit de demander au transporteur la remise de récépissés
 distincts, lorsque les autres moyens visés à l’al. 2 de l’art. 5 sont utilisés.
 
-Unification de certaines règles relatives au transport aérien international Prot. de Montréal no 4
+Unification de certaines règles relatives au transport aérien international.
+Prot. de Montréal no 4
 
 0.748.410.6
 
@@ -182,7 +182,8 @@ l’expéditeur, soit du destinataire.
 
 4
 
-Unification de certaines règles relatives au transport aérien international Prot. de Montréal no 4
+Unification de certaines règles relatives au transport aérien international.
+Prot. de Montréal no 4
 
 0.748.410.6
 
@@ -288,7 +289,8 @@ monnaies nationales s’effectuera en cas d’instance judiciaire suivant la val
 
 6
 
-Unification de certaines règles relatives au transport aérien international Prot. de Montréal no 4
+Unification de certaines règles relatives au transport aérien international.
+Prot. de Montréal no 4
 
 0.748.410.6
 
@@ -301,9 +303,8 @@ tout moment par la suite, déclarer que la limite de responsabilité du transpor
 somme de deux cent cinquante unités monétaires par kilogramme, cette unité
 monétaire correspondant à soixante-cinq milligrammes et demi d’or au titre
 de neuf cents millièmes de fin. Cette somme peut être convertie dans la
-monnaie nationale concernée en chiffres ronds. La conversion de cette
-somme en monnaie nationale s’effectuera conformément à la législation de
-l’Etat en cause.»
+monnaie nationale concernée en chiffres ronds. La conversion de cette somme en monnaie nationale s’effectuera conformément à la législation de l’Etat
+en cause.»
 Art. VIII
 L’art. 24 de la Convention est supprimé et remplacé par les dispositions suivantes:
 «Article 24
@@ -357,7 +358,8 @@ toute opération normale de l’exploitation aérienne.»
 
 8
 
-Unification de certaines règles relatives au transport aérien international Prot. de Montréal no 4
+Unification de certaines règles relatives au transport aérien international.
+Prot. de Montréal no 4
 
 0.748.410.6
 
@@ -438,7 +440,8 @@ dans la mesure où elles s’appliquent au transport de passagers et de bagages.
 
 FF 1986 III 769
 
-Unification de certaines règles relatives au transport aérien international Prot. de Montréal no 4
+Unification de certaines règles relatives au transport aérien international.
+Prot. de Montréal no 4
 
 0.748.410.6
 
@@ -508,19 +511,18 @@ Convention de Varsovie du 12 octobre 1929 avait été rédigée, fera foi.
 
 12
 
-Unification de certaines règles relatives au transport aérien international Prot. de Montréal no 4
+Unification de certaines règles relatives au transport aérien international.
+Prot. de Montréal no 4
 
 0.748.410.6
 
-Champ d'application le 26 avril 20077
+Champ d'application le 15 novembre 20117
 Etats parties
 
 Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Argentine
 Australie
@@ -530,6 +532,7 @@ Belgique
 Bosnie et Herzégovine
 Brésil
 Canada*
+Chili
 Chypre
 Colombie
 Croatie
@@ -557,77 +560,87 @@ Jordanie
 Kenya
 Koweït
 Liban
-Macédoine
-Maurice
+Luxembourg
 
 14 mars
-1990
 13 janvier
-1997
 24 janvier
-2000 A
 21 janvier
-1999 A
 19 mars
-2003
 3 mars
-1995 S
 27 juillet
-1979
 27 août
-1999
-10 novembre 1992
+1er octobre
+10 novembre
 20 mai
-1982
 14 juillet
-1993 S
 4 mai
-1988
-17 novembre 1978
+17 novembre
 20 mars
-2000 A
 12 février
-1999 A
 8 janvier
-1985
 16 mars
-1998
-4 décembre 1998
+4 décembre
 14 juillet
-1987
 4 mai
-1988
 11 août
-1997
-12 novembre 1988
+12 novembre
 3 février
-1997
 12 février
-1999 A
 14 juin
-1998 A
 30 juin
-1987
 27 juin
-1989
 28 juin
-2004 A
 16 février
-1988
 2 avril
-1985
 20 juin
-2000 A
 22 juillet
-1999 A
 6 juillet
-1999 A
-8 novembre 1996
+8 novembre
 4 août
+25 septembre
+
+7
+
+Entrée en vigueur
+
+1990
+1997
 2000 A
-1er septembre 1994 S
-14 juin
+1999 A
+2003
+1995 S
+1979
+1999
+2008
+1992
+1982
+1993 S
+1988
+1978
+2000 A
+1999 A
+1985
+1998
+1998
+1987
+1988
+1997
+1988
+1997
+1999 A
 1998 A
+1987
+1989
+2004 A
+1988
+1985
+2000 A
+1999 A
+1999 A
+1996
+2000 A
+2008 A
 
 14 juin
 14 juin
@@ -637,6 +650,7 @@ Maurice
 14 juin
 14 juin
 25 novembre
+30 décembre
 14 juin
 14 juin
 14 juin
@@ -664,10 +678,7 @@ Maurice
 4 octobre
 14 juin
 2 novembre
-14 juin
-12 septembre
-
-7
+24 décembre
 
 1998
 1998
@@ -677,6 +688,7 @@ Maurice
 1998
 1998
 1999
+2008
 1998
 1998
 1998
@@ -704,11 +716,10 @@ Maurice
 1999
 1998
 2000
-1998
-1998
+2008
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+RO 2003 184, 2007 4455 et 2012 393. Une version du champ d’application mise à jour
+est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 13
 
@@ -723,99 +734,127 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Macédoine
+1er septembre 1994 S
+Malaisie
+18 janvier
+2008 A
+Maurice
+14 juin
+1998 A
+Monténégro
+1er avril
+2008 S
 Nauru
 14 juin
+1998 A
 Niger
 14 juin
+1998 A
 Norvège
 4 mai
+1988
 Nouvelle-Zélande
-3 décembre
+3 décembre 1999 A
 Tokelau
-3 décembre
+3 décembre 1999 A
 Oman
 14 juin
+1998 A
 Ouzbékistan
 14 juin
+1998 A
 Pays-Bas
 7 janvier
-Antilles néerlandaises
+1983
+Aruba
 7 janvier
-Philippines
-2 juin
+1983
+Curaçao
+7 janvier
+1983
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+7 janvier
+1983
+Sint Maarten
+7 janvier
+1983
 Portugal
 7 avril
+1982
 Royaume-Uni
 5 juillet
+1984
 Akrotiri et Dhekelia
 5 juillet
+1984
 Anguilla
 5 juillet
+1984
 Bermudes
 5 juillet
+1984
 Gibraltar
 5 juillet
+1984
 Guernesey
 5 juillet
+1984
 Ile de Man
 5 juillet
+1984
 Iles Cayman
 5 juillet
+1984
 Iles Falkland et dépendances
-(Géorgie du Sud et îles Sandwich du Sud)
+(Géorgie du Sud et
+îles Sandwich du Sud)
 5 juillet
-Iles Pitcairn (Ducie, Oeno, Hen5 juillet
-derson et Pitcairn)
+1984
+Iles Pitcairn (Ducie, Oeno,
+Henderson et Pitcairn)
+5 juillet
+1984
 Iles Turques et Caïques
 5 juillet
+1984
 Iles Vierges britanniques
 5 juillet
+1984
 Jersey
 5 juillet
+1984
 Montserrat
 5 juillet
+1984
 Sainte-Hélène et dépendances
-(Ascension et Tristan da Cunha)
-5 juillet
+(Ascension et Tristan da Cunha) 5 juillet
+1984
 Territoire antarctique britannique 5 juillet
-Territoire britannique de l'Océan
+1984
+Territoire britannique de l’Océan
 Indien
 5 juillet
+1984
 Serbie
 18 juillet
+2001 S
 Singapour
 14 juin
+1998 A
 Slovénie
 7 août
-Suède
-4 mai
-Suisse*
-9 décembre
+1998 S
 
 14
 
 Entrée en vigueur
 
-1998 A
-1998 A
-1988
-1999 A
-1999 A
-1998 A
-1998 A
-1983
-1983
-1977
-1982
-1984
-1984
-1984
-1984
-1984
-1984
-1984
-1984
-
+14 juin
+17 avril
+12 septembre
+3 juin
 12 septembre
 12 septembre
 14 juin
@@ -825,7 +864,12 @@ Entrée en vigueur
 12 septembre
 14 juin
 14 juin
+14 juin
 
+1998
+2008
+1998
+2006
 1998
 1998
 1998
@@ -835,38 +879,35 @@ Entrée en vigueur
 1998
 1998
 1998
-
-14 juin
-14 juin
-14 juin
-14 juin
-14 juin
-14 juin
-14 juin
-14 juin
-14 juin
-
-1998
-1998
-1998
-1998
-1998
-1998
-1998
-1998
 1998
 
-1984
-
+14 juin
+14 juin
+14 juin
+14 juin
+14 juin
+14 juin
+14 juin
+14 juin
+14 juin
+14 juin
 14 juin
 
 1998
+1998
+1998
+1998
+1998
+1998
+1998
+1998
+1998
+1998
+1998
 
-1984
-1984
-1984
-1984
-1984
+14 juin
+
+1998
 
 14 juin
 14 juin
@@ -880,37 +921,24 @@ Entrée en vigueur
 1998
 1998
 
-1984
-1984
-
 14 juin
 14 juin
 
 1998
 1998
-
-1984
-2001 S
-1998 A
-1998 S
-1988
-1987
 
 14 juin
 14 juin
 12 septembre
 14 juin
-14 juin
-14 juin
 
 1998
 1998
 1998
 1998
-1998
-1998
 
-Unification de certaines règles relatives au transport aérien international Prot. de Montréal no 4
+Unification de certaines règles relatives au transport aérien international.
+Prot. de Montréal no 4
 
 Etats parties
 
@@ -919,9 +947,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Suède
+Suisse*
 Togo
 Turquie
 
+4 mai
+9 décembre
 5 mai
 14 juin
 
@@ -931,12 +963,20 @@ Turquie
 
 Entrée en vigueur
 
+1988
+1987
 1987
 1998 A
 
 14 juin
+14 juin
+14 juin
+12 septembre
+
 1998
-12 septembre 1998
+1998
+1998
+1998
 
 Réserves et déclarations, voir ci-après.
 

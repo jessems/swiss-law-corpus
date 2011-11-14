@@ -4,8 +4,8 @@ sr: "0.748.410.6"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/23"
 title: "Protocollo di Montreal n. 4 del 25 settembre 1975 che modifica la Convenzione per l'unificazione di alcune norme relative al trasporto aereo internazionale firmata a Varsavia il 12 ottobre 1929, emendata dal Protocollo fatto all'Aja il 28 settembre 1955"
 lang: "it"
-version: "2007-04-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20070426/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-23-20070426-it-pdf-a.pdf"
+version: "2011-11-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/23/20111115/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-23-20111115-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dall’Assemblea federale il 19 giugno 19872
 Ratificato con strumenti depositati dalla Svizzera il 9 dicembre 1987
 Entrato in vigore per la Svizzera il 14 giugno 1998
 
-(Stato 26 aprile 2007)
+(Stato 15 novembre 2011)
 
 I Governi sottoscritti,
 considerando che è auspicabile emendare la Convenzione per l’unificazione di
@@ -100,7 +100,8 @@ il mittente ha il diritto di richiedere al trasportatore la consegna di ricevute
 distinte, quando vengano utilizzati gli altri mezzi di cui al comma 2
 dell’articolo 5.
 
-Unificazione di alcune norme relative al trasporto aereo internazionale Prot. di Montreal n. 4
+Unificazione di alcune norme relative al trasporto aereo internazionale.
+Prot. di Montreal n. 4
 
 0.748.410.6
 
@@ -196,7 +197,8 @@ imposti dal contratto di trasporto.
 
 4
 
-Unificazione di alcune norme relative al trasporto aereo internazionale Prot. di Montreal n. 4
+Unificazione di alcune norme relative al trasporto aereo internazionale.
+Prot. di Montreal n. 4
 
 0.748.410.6
 
@@ -288,7 +290,8 @@ Dopo il comma 2 a), viene inserito il comma seguente:
 somma di 17 Diritti speciali di Prelievo per chilogrammo, salvo dichiarazione speciale di interesse alla consegna, effettuata dal mittente al
 momento della consegna del collo al trasportatore e mediante il paga-
 
-Unificazione di alcune norme relative al trasporto aereo internazionale Prot. di Montreal n. 4
+Unificazione di alcune norme relative al trasporto aereo internazionale.
+Prot. di Montreal n. 4
 
 0.748.410.6
 
@@ -372,7 +375,8 @@ Convenzione vieta al trasportatore di rifiutare la conclusione di un contratto d
 
 8
 
-Unificazione di alcune norme relative al trasporto aereo internazionale Prot. di Montreal n. 4
+Unificazione di alcune norme relative al trasporto aereo internazionale.
+Prot. di Montreal n. 4
 
 0.748.410.6
 
@@ -452,7 +456,8 @@ a)
 Ogni Stato può dichiarare in ogni momento, mediante notifica indirizzata al
 Governo della Repubblica popolare di Polonia, che la Convenzione di Var-
 
-Unificazione di alcune norme relative al trasporto aereo internazionale Prot. di Montreal n. 4
+Unificazione di alcune norme relative al trasporto aereo internazionale.
+Prot. di Montreal n. 4
 
 0.748.410.6
 
@@ -534,11 +539,12 @@ Convenzione di Varsavia del 12 ottobre 1929.
 
 12
 
-Unificazione di alcune norme relative al trasporto aereo internazionale Prot. di Montreal n. 4
+Unificazione di alcune norme relative al trasporto aereo internazionale.
+Prot. di Montreal n. 4
 
 0.748.410.6
 
-Campo d'applicazione il 26 aprile 20078
+Campo d'applicazione il 15 novembre 20118
 Stati partecipanti
 
 Ratifica
@@ -554,6 +560,7 @@ Belgio
 Bosnia e Erzegovina
 Brasile
 Canada*
+Cile
 Cipro
 Colombia
 Croazia
@@ -563,7 +570,6 @@ Egitto
 Emirati Arabi Uniti
 Estonia
 Etiopia
-Filippine
 Finlandia
 Ghana
 Giappone
@@ -579,8 +585,9 @@ Italia
 Kenya
 Kuwait
 Libano
+Lussemburgo
 Macedonia
-Maurizio
+Malaysia
 
 14 marzo
 13 gennaio
@@ -590,6 +597,7 @@ Maurizio
 3 marzo
 27 luglio
 27 agosto
+1° ottobre
 10 novembre
 20 maggio
 14 luglio
@@ -599,7 +607,6 @@ Maurizio
 20 marzo
 16 marzo
 14 luglio
-2 giugno
 4 maggio
 11 agosto
 20 giugno
@@ -615,8 +622,9 @@ Maurizio
 6 luglio
 8 novembre
 4 agosto
+25 settembre
 1° settembre
-14 giugno
+18 gennaio
 
 8
 
@@ -630,6 +638,7 @@ Entrata in vigore
 1995 S
 1979
 1999
+2008
 1992
 1982
 1993 S
@@ -639,7 +648,6 @@ Entrata in vigore
 2000 A
 1998
 1987
-1977
 1988
 1997
 2000 A
@@ -655,8 +663,9 @@ Entrata in vigore
 1999 A
 1996
 2000 A
+2008 A
 1994 S
-1998 A
+2008 A
 
 14 giugno
 14 giugno
@@ -666,6 +675,7 @@ Entrata in vigore
 14 giugno
 14 giugno
 25 novembre
+30 dicembre
 14 giugno
 14 giugno
 14 giugno
@@ -675,25 +685,6 @@ Entrata in vigore
 18 giugno
 14 giugno
 14 giugno
-
-1998
-1998
-2000
-1999
-2003
-1998
-1998
-1999
-1998
-1998
-1998
-1998
-1999
-1998
-2000
-1998
-1998
-
 14 giugno
 14 giugno
 18 settembre
@@ -709,9 +700,28 @@ Entrata in vigore
 4 ottobre
 14 giugno
 2 novembre
+24 dicembre
 14 giugno
-12 settembre
+17 aprile
 
+1998
+1998
+2000
+1999
+2003
+1998
+1998
+1999
+2008
+1998
+1998
+1998
+1998
+1999
+1998
+2000
+1998
+1998
 1998
 1998
 2000
@@ -727,11 +737,13 @@ Entrata in vigore
 1999
 1998
 2000
+2008
 1998
-1998
+2008
 
+RU 2003 184, 2007 4455 e 2012 393.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+DFAE (www.dfae.admin.ch/trattati).
 
 13
 
@@ -746,6 +758,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Maurizio
+14 giugno
+Montenegro
+1° aprile
 Nauru
 14 giugno
 Niger
@@ -760,7 +776,14 @@ Oman
 14 giugno
 Paesi Bassi
 7 gennaio
-Antille olandesi
+Aruba
+7 gennaio
+Curaçao
+7 gennaio
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+7 gennaio
+Sint Maarten
 7 gennaio
 Portogallo
 7 aprile
@@ -778,8 +801,6 @@ gruppo Pitcairn (Ducie, Oeno,
 Henderson e Pitcairn)
 5 luglio
 Guernesey
-5 luglio
-Hong Kong
 5 luglio
 Isola di Man
 5 luglio
@@ -815,21 +836,47 @@ Stati Uniti
 4 dicembre
 Svezia
 4 maggio
-Svizzera*
-9 dicembre
-Togo
-5 maggio
 
 14
 
 Entrata in vigore
 
 1998 A
+2008 S
+1998 A
 1998 A
 1988
 1999 A
 1999 A
 1998 A
+1983
+1983
+1983
+
+12 settembre
+3 giugno
+12 settembre
+12 settembre
+14 giugno
+2 marzo
+2 marzo
+12 settembre
+14 giugno
+14 giugno
+14 giugno
+
+1998
+2006
+1998
+1998
+1998
+2000
+2000
+1998
+1998
+1998
+1998
+
 1983
 1983
 1982
@@ -839,12 +886,6 @@ Entrata in vigore
 1984
 1984
 
-12 settembre
-12 settembre
-14 giugno
-2 marzo
-2 marzo
-12 settembre
 14 giugno
 14 giugno
 14 giugno
@@ -854,12 +895,6 @@ Entrata in vigore
 14 giugno
 14 giugno
 
-1998
-1998
-1998
-2000
-2000
-1998
 1998
 1998
 1998
@@ -873,15 +908,12 @@ Entrata in vigore
 1984
 1984
 1984
-1984
 
 14 giugno
 14 giugno
 14 giugno
 14 giugno
-14 giugno
 
-1998
 1998
 1998
 1998
@@ -921,8 +953,6 @@ Entrata in vigore
 1985
 1998
 1988
-1987
-1987
 
 14 giugno
 14 giugno
@@ -930,8 +960,6 @@ Entrata in vigore
 14 giugno
 14 giugno
 4 marzo
-14 giugno
-14 giugno
 14 giugno
 
 1998
@@ -941,10 +969,9 @@ Entrata in vigore
 1998
 1999
 1998
-1998
-1998
 
-Unificazione di alcune norme relative al trasporto aereo internazionale Prot. di Montreal n. 4
+Unificazione di alcune norme relative al trasporto aereo internazionale.
+Prot. di Montreal n. 4
 
 Stati partecipanti
 
@@ -953,10 +980,14 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Svizzera*
+Togo
 Turchia
 Ungheria
 Uzbekistan
 
+9 dicembre
+5 maggio
 14 giugno
 30 giugno
 14 giugno
@@ -967,14 +998,20 @@ Uzbekistan
 
 Entrata in vigore
 
+1987
+1987
 1998 A
 1987
 1998 A
 
+14 giugno
+14 giugno
 12 settembre
 14 giugno
 12 settembre
 
+1998
+1998
 1998
 1998
 1998
