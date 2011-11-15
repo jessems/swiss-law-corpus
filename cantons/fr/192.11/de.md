@@ -3,676 +3,555 @@ jurisdiction: "FR"
 number: "192.11"
 title: "Kirchenverfassung der Evangelisch-reformierten Kirche des Kantons Freiburg"
 lang: "de"
-version: "2001-01-08"
-source: "https://www.lexfind.ch/tolv/19917/de"
+version: "2011-11-16"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/192.11/versions/6233/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4596"
-format: "pdf"
+format: "lexwork"
 ---
 
 192.11
-Kirchenverfassung der Evangelisch-reformierten Kirche
-des Kantons Freiburg
-vom 26. Mai 1997
+
+Kirchenverfassung der Evangelisch-reformierten Kirche des Kantons Freiburg
+
+vom 26.05.1997 (Fassung in Kraft getreten am 16.11.2011)
 
 Präambel
-Einen andern Grund kann niemand legen als den, der gelegt ist, welcher
-Jesus Christus ist. 1. Korinther 3, 11
-1. Grundlage
-Art. 1
-Kirche
-Kirche ist da, wo Gottes Wort aufgrund der Heiligen Schrift des Alten und
-Neuen Testaments verkündigt und gehört wird, wo Taufe und Abendmahl
-gemäss dem Evangelium gefeiert werden und der Glaube an den Gott der
-Bibel–Vater, Sohn und Heiliger Geist im persönlichen Handeln und im
-Handeln der Gemeinschaft zum Ausdruck kommt.
-2. Wesen und Auftrag der Kirche
-Art. 2
-Die Evangelisch-reformierte Kirche des Kantons Freiburg
-1 Die Evangelisch-reformierte Kirche des Kantons Freiburg ist Teil der
-einen, allgemeinen christlichen Kirche, die sich seit apostolischer Zeit zum
-Evangelium Jesu Christi gemäss der biblischen Botschaft des Alten und
-Neuen Testaments bekennt. Sie beruft sich auf die Reformation des 16.
-Jahrhunderts. Sie bleibt offen für das Wirken des Heiligen Geistes.
-2 Die Evangelisch-reformierte Kirche des Kantons Freiburg lebt unter
-synodal-presbyterianischer Ordnung.
-3 Sie ist Glied des Schweizerischen Evangelischen Kirchenbundes und
-durch diesen verbunden mit den reformierten Kirchen in der ganzen Welt
-und mit allen Kirchen des Ökumenischen Rates.
-4 Sie ist in der Verfassung des Kantons Freiburg öffentlich-rechtlich
-anerkannt.
 
-1
+Einen andern Grund kann niemand legen als den, der gelegt ist, welcher Jesus Christus ist. 1. Korinther 3, 11.
 
-Kirchenverfassung der Evangelisch-reformierten Kirche
+# 1 Grundlage
 
-192.11
+###### Art. 1 Kirche
 
-Art. 3
-Auftrag der Kirche
-1 Die Evangelisch-reformierte Kirche des Kantons Freiburg hat von Jesus
-Christus, ihrem alleinigen Haupt, den Auftrag, allen Menschen ohne
-Ansehen der kulturellen, ethnischen oder politischen Zugehörigkeit seine
-Botschaft zu verkündigen.
-2 Sie versieht diesen Dienst zum Aufbau der Gemeinde durch Predigt,
-Taufe und Abendmahl, Unterricht und Bildung von Kindern und
-Erwachsenen, Seelsorge, Diakonie, Evangelisation, Unterstützung der
-kirchlichen Hilfswerke und der Mission und jedes andere ihr zur
-Verfügung stehende Mittel.
-3 Sie bezeugt, dass das Wort Gottes für alle Bereiche des öffentlichen
-Lebens, für Staat und Gesellschaft, Wirtschaft und Kultur gilt. Sie tritt ein
-für Gerechtigkeit und die Behebung leiblicher und geistiger Not und ihrer
-Ursachen.
-Art. 4
-Taufe
-Die Taufe ist das grundlegende sichtbare Zeichen der Zugehörigkeit zur
-Kirche Jesu Christi. Die Evangelisch-reformierte Kirche des Kantons
-Freiburg anerkennt jede nach dem Auftrag Jesu Christi vollzogene Taufe.
-Ungetauften gewährt sie auf Ersuchen hin die Taufe.
-3. Rechtlicher Charakter der Kirche
-Art. 5
-Rechtspersönlichkeit
-1 Die Evangelisch-reformierte Kirche des Kantons Freiburg ist als
-anerkannte Landeskirche eine Körperschaft öffentlichen Rechts mit
-Rechtspersönlichkeit. Ihr Sitz ist in Murten.
-2 Sie ordnet ihre Angelegenheiten in eigener Verantwortung und
-entscheidet innerkirchliche Streitigkeiten endgültig.
-3 Sie gibt sich ihre eigene Ordnung im Rahmen der Verfassung und der
-Gesetze der Eidgenossenschaft und des Kantons Freiburg.
-Art. 6
-Kirchengebiet
-1 Das ganze Gebiet des Kantons Freiburg bildet das Kirchengebiet der
-Evangelisch-reformierten Kirche des Kantons Freiburg. Die Kirche besteht
-aus den Kirchgemeinden Bösingen, Bulle–La Gruyère, Châtel-SaintDenis–La Veveyse , Cordast, Düdingen, Estavayer-le-Lac, Ferenbalm,
-Freiburg, Kerzers, La Glâne–Romont, Meyriez, Môtier–Vully, Murten, St.
-Antoni, Weissenstein/Rechthalten, Wünnewil-Flamatt–Ueberstorf.
-2
+<sup>1</sup> Kirche ist da, wo Gottes Wort aufgrund der Heiligen Schrift des Alten und Neuen Testaments verkündigt und gehört wird, wo Taufe und Abendmahl gemäss dem Evangelium gefeiert werden und der Glaube an den Gott der Bibel – Vater, Sohn und Heiliger Geist – im persönlichen Handeln und im Handeln der Gemeinschaft zum Ausdruck kommt.
 
-Kirchenverfassung der Evangelisch-reformierten Kirche
+# 2 Wesen und Auftrag der Kirche
 
-192.11
+###### Art. 2 Die Evangelisch-reformierte Kirche des Kantons Freiburg
 
-2 Geographische Zusammensetzung der Kirchgemeinden:
+<sup>1</sup> Die Evangelisch-reformierte Kirche des Kantons Freiburg ist Teil der einen, allgemeinen christlichen Kirche, die sich seit apostolischer Zeit zum Evangelium Jesu Christi gemäss der biblischen Botschaft des Alten und Neuen Testaments bekennt. Sie beruft sich auf die Reformation des 16. Jahrhunderts. Sie bleibt offen für das Wirken des Heiligen Geistes.
 
-Bösingen:
-umfasst die Kirchenangehörigen der politischen Gemeinde Bösingen;
-Bulle–La Gruyère:
-umfasst die Kirchenangehörigen aller politischen Gemeinden des
-Greyerzbezirks;
-Châtel-Saint-Denis–La Veveyse:
-umfasst die Kirchenangehörigen aller politischen Gemeinden des
-Vivisbachbezirks;
-Cordast:
-umfasst die Kirchenangehörigen der politischen Gemeinden Barberêche,
-Cordast, Courtaman, Courtepin, Cressier, Gurmels, Guschelmuth,
-Kleinbösingen, Liebistorf, Misery-Courtion, Villarepos, Wallenried;
-Düdingen:
-umfasst die Kirchenangehörigen der politischen Gemeinde Düdingen, ohne
-den Weiler Bäriswil;
-Estavayer-le-Lac:
-umfasst die Kirchenangehörigen aller politischen Gemeinden des
-Broyebezirks;
-Ferenbalm:
-umfasst die Kirchenangehörigen der politischen Gemeinden Ulmiz,
-Gempenach, Büchslen, Agriswil, Ried–Ferenbalm, Wallenbuch sowie die
-bernische politische Gemeinde Ferenbalm;
-Freiburg:
-umfasst die Kirchenangehörigen aller politischen Gemeinden des
-Saanebezirks;
-Kerzers:
-umfasst die Kirchenangehörigen der politischen Gemeinden Kerzers und
-Fräschels sowie der bernischen politischen Gemeinden Gurbrü,
-Wileroltigen und Golaten;
-La Glâne–Romont:
-umfasst die Kirchenangehörigen aller politischen Gemeinde des
-Glanebezirkes;
-Meyriez:
+<sup>2</sup> Die Evangelisch-reformierte Kirche des Kantons Freiburg lebt unter synodal-presbyterianischer Ordnung.
 
-3
+<sup>3</sup> Sie ist Mitglied des Schweizerischen Evangelischen Kirchenbundes. Durch ihn ist sie mit der Weltgemeinschaft Reformierter Kirchen, der Gemeinschaft Evangelischer Kirchen in Europa, der Konferenz europäischer Kirchen sowie dem Ökumenischen Rat der Kirchen verbunden.
 
-Kirchenverfassung der Evangelisch-reformierten Kirche
+<sup>4</sup> Sie ist in der Verfassung des Kantons Freiburg öffentlich-rechtlich anerkannt.
 
-192.11
+<sup>5</sup> Aufgrund ihrer konfessionellen Identität arbeitet sie mit anderen christlichen Kirchen und Gemeinschaften an der sichtbaren Einheit der einen Kirche Jesu Christi.
 
-umfasst die Kirchenangehörigen der politischen Gemeinden Meyriez,
-Greng, Courgevaux, Courlevon;
-Môtier–Vully:
-umfasst die Kirchenangehörigen der politischen Gemeinden Haut-Vully
-und Bas-Vully;
-Murten:
-umfasst die Kirchenangehörigen der politischen Gemeinden Murten,
-Muntelier, Galmiz, Ried–Murten, Lurtigen, Salvenach, Jeuss sowie die
-bernischen politischen Gemeinden Münchenwiler und Clavaleyres;
-St. Antoni:
-umfasst die Kirchenangehörigen der politischen Gemeinden Alterswil,
-Heitenried, Schmitten, St. Antoni, Tafers und die Weiler Bäriswil
-(Düdingen) und Geretach (St. Ursen);
-Weissenstein/Rechthalten:
-umfasst die Kirchenangehörigen der politischen Gemeinden Brünisried,
-Giffers, Oberschrot, Plaffeien, Plasselb, Rechthalten, St. Silvester,
-St. Ursen (ohne den Weiler Geretach), Tentlingen, Zumholz;
-Wünnewil-Flamatt–Ueberstorf:
-umfasst die Kirchenangehörigen der politischen Gemeinden WünnewilFlamatt und Ueberstorf.
-3 Die besonderen Verhältnisse in den grenzübergreifenden Kirchgemeinden
-werden in interkantonalen Vereinbarungen geregelt, namentlich dem
-Staatsvertrag zwischen den Kantonen Bern und Freiburg vom 22. Januar
-und 6. Februar 1889.
-Art. 7
-Kirchgemeinde
-1 Jede Kirchgemeinde soll in ihrer Grösse und Zusammensetzung eine
-sinnvolle und lebensfähige Einheit bilden.
-2 Für die Neubildung, Teilung oder Vereinigung von Kirchgemeinden ist
-die Zustimmung der betroffenen Kirchgemeinden und der Synode
-notwendig.
-Art. 8
-Kirchgemeinde-Verbände
-1 Kirchgemeinden können sich zur besseren Erfüllung ihres Auftrags zu
-Verbänden zusammenschliessen, wenn deren Zielsetzungen der Einheit der
-Kirche und der Solidarität unter den Gemeinden dienen. Solche Verbände
-ersetzen die Kirchgemeinde als Trägerin des kirchlichen Lebens an einem
-bestimmten Ort nicht.
-4
+###### Art. 3 Auftrag der Kirche
 
-Kirchenverfassung der Evangelisch-reformierten Kirche
+<sup>1</sup> Die Evangelisch-reformierte Kirche des Kantons Freiburg hat von Jesus Christus, ihrem alleinigen Haupt, den Auftrag, allen Menschen ohne Ansehen der kulturellen, ethnischen oder politischen Zugehörigkeit seine Botschaft zu verkündigen.
 
-192.11
+<sup>2</sup> Sie versieht diesen Dienst zum Aufbau der Gemeinde durch Predigt, Taufe und Abendmahl, Unterricht und Bildung von Kindern, Jugendlichen und Erwachsenen, Seelsorge, Diakonie, Evangelisation, Unterstützung der kirchlichen Hilfswerke und der Mission und jedes andere ihr zur Verfügung stehende Mittel.
 
-2
+<sup>3</sup> Sie bezeugt, dass das Wort Gottes für alle Bereiche des öffentlichen Lebens, für Staat und Gesellschaft, Wirtschaft und Kultur gilt. Sie tritt ein für Gerechtigkeit und die Behebung leiblicher und geistiger Not und ihrer Ursachen.
 
-Der Beitritt zu einem Kirchgemeinde-Verband muss von der
-Versammlung der betroffenen Kirchgemeinden beschlossen und von der
-Synode genehmigt werden.
-3 Die Organisation eines Kirchgemeinde-Verbandes wird in einem
-Reglement
-festgelegt,
-das
-vom
-Synodalrat
-und
-den
-Kirchgemeindeversammlungen der betroffenen Gemeinden genehmigt
-werden muss.
-Art. 9
-Kirchgemeinde: Untereinheiten
-Die Kirchgemeinden können Untereinheiten mit eigenen Organen
-schaffen. Deren Organisation wird in einem Kirchgemeindereglement
-festgelegt, das vom Synodalrat und der Kirchgemeindeversammlung
-genehmigt werden muss.
-Art. 10
-Mitglieder der Kirche
-Die Evangelisch-reformierte Kirche des Kantons Freiburg ist offen für alle
-Menschen und ruft sie zur Gemeinschaft im Glauben an Jesus Christus, zu
-Umkehr und Heiligung. Sie anerkennt alle als ihre Mitglieder, die sich als
-evangelisch-reformierte Christen bekennen und im Gebiet einer ihrer
-Kirchgemeinden wohnen. Jedes Glied der evangelisch-reformierten Kirche
-des Kantons Freiburg gehört der Kirchgemeinde seines Wohnorts an.
-Art. 11
-Stimm- und Wahlrecht
-Die Mitglieder der Evangelisch-reformierten Kirche des Kantons Freiburg
-haben das Stimm- und das aktive Wahlrecht vom vollendeten 16.
-Altersjahr an, das passive Wahlrecht nach Erreichen der staatsbürgerlichen
-Volljährigkeit. Ausländerinnen und Ausländer geniessen die gleichen
-Rechte.
-Art. 12
-Austritt
-1 Ein Mitglied, welches das 16. Altersjahr vollendet hat und urteilsfähig ist,
-kann jederzeit den Austritt aus der Evangelisch-reformierten Kirche
-erklären. Die Austrittserklärung ist ein persönlicher Akt und hat in keiner
-Weise den Austritt anderer Familienmitglieder zur Folge.
-2 Die Inhaber der elterlichen Gewalt sind zuständig, das Austrittsrecht im
-Namen ihrer Kinder unter 16 Jahren auszuüben.
-3 Wer seinen Austritt erklären will, hat dies dem Kirchgemeinderat
-schriftlich mitzuteilen. Er erhält daraufhin ein Formular für die
-Austrittserklärung und ein Dokument der Kantonalkirche, das die Folgen
-des Austritts erläutert. Ausserdem bietet der Kirchgemeinderat der
-5
+<sup>4</sup> In ihren Tätigkeiten sowie in ihrer Organisation gewährleistet und fördert die Kirche die Gleichstellung von Frau und Mann.
 
-192.11
+###### Art. 4 Taufe
 
-Kirchenverfassung der Evangelisch-reformierten Kirche
+<sup>1</sup> Die Taufe ist das grundlegende sichtbare Zeichen der Zugehörigkeit zur Kirche Jesu Christi. Die Evangelisch-reformierte Kirche des Kantons Freiburg anerkennt jede nach dem Auftrag Jesu Christi vollzogene Taufe. Ungetauften gewährt sie auf Ersuchen hin die Taufe.
 
-betreffenden Person die Möglichkeit zu einem Gespräch mit einem seiner
-Mitglieder oder einem Amtsträger.
-4 Der Austritt wird mit der Rücksendung des unterzeichneten Formulars
-mittels eingeschriebenem Brief an den Kirchgemeinderat rückwirkend auf
-das Datum der ersten Willenserklärung wirksam. Mit dem Austritt
-erlöschen die Rechte und Pflichten, die sich aus der Zugehörigkeit zur
-Kirchgemeinde und der Mitgliedschaft in der Evangelisch-reformierten
-Kirche des Kantons Freiburg ergeben.
-5 Der Kirchgemeinderat bestätigt den erfolgten Austritt schriftlich.
-Art. 13
-Erklärung der Nichtzugehörigkeit
-Wer entgegen der Meldung durch die Einwohnerkontrolle nicht Mitglied
-der Evangelisch-reformierten Kirche ist, kann dem Kirchgemeinderat eine
-eigenhändig unterzeichnete schriftliche Erklärung der Nichtzugehörigkeit
-vorlegen, die vom Kirchgemeinderat bestätigt wird.
-Art. 14
-Datenschutz
-Der
-Umgang
-mit Personendaten
-Datenschutzgesetzgebung.
+# 3 Rechtlicher Charakter der Kirche
 
-unterliegt
+###### Art. 5 Rechtspersönlichkeit
 
-der
+<sup>1</sup> Die Evangelisch-reformierte Kirche des Kantons Freiburg ist als anerkannte Landeskirche eine Körperschaft öffentlichen Rechts mit Rechtspersönlichkeit. Ihr Sitz ist in Murten.
 
-kantonalen
+<sup>2</sup> Sie ordnet ihre Angelegenheiten in eigener Verantwortung und entscheidet innerkirchliche Streitigkeiten endgültig.
 
-4. Der Aufbau der Kirche
-4.1 Die Kirche in der Gemeinde
-Art. 15
-Aufgaben
-Die Kirchgemeinde ist Trägerin des kirchlichen Lebens an einem
-bestimmten Ort. Sie sorgt für die Verkündigung des Evangeliums in
-Predigt und Unterricht, Taufe und Abendmahl, Seelsorge und Diakonie.
-Sie tritt für die Geltung des Evangeliums im täglichen Leben ein und
-fördert christliche Einrichtungen und Werke.
-Art. 16
-Übergemeindliche Solidarität
-1 Die Kirchgemeinden bilden die Evangelisch-reformierte Kirche des
-Kantons Freiburg.
-2 Die Kirchgemeinden sind in Solidarität miteinander verbunden und
-arbeiten zur Erfüllung ihres gemeinsamen Auftrags zusammen. Sie sind
-zur Mitwirkung an den Aufgaben der Freiburger Kantonalkirche
-verpflichtet und führen die Beschlüsse der Synode und des Synodalrates
-aus.
-6
+<sup>3</sup> Sie gibt sich ihre eigene Ordnung im Rahmen der Verfassung und der Gesetze der Eidgenossenschaft und des Kantons Freiburg.
 
-Kirchenverfassung der Evangelisch-reformierten Kirche
+###### Art. 6 Kirchengebiet
 
-192.11
+<sup>1</sup> Das ganze Gebiet des Kantons Freiburg bildet das Kirchengebiet der Evangelisch-reformierten Kirche des Kantons Freiburg. Die Kirche besteht aus den Kirchgemeinden Bösingen, Bulle–La Gruyère, Châtel-Saint-Denis–La Veveyse, Cordast, Düdingen, Estavayer-le-Lac, Ferenbalm, Freiburg, Kerzers, La Glâne–Romont, Meyriez, Môtier-Vully, Murten, St. Antoni, Weissenstein/Rechthalten und Wünnewil-Flamatt–Ueberstorf.
 
-Art. 17
-Rechtspersönlichkeit
-Die Kirchgemeinde als Körperschaft des öffentlichen Rechts ordnet ihre
-Angelegenheiten im Rahmen der übergeordneten Bestimmungen der
-Kirchenverfassung und der Kirchenordnung selbständig.
-Art. 18
-Organe
-Die Organe der Kirchgemeinde sind:
-1. die Kirchgemeindeversammlung;
-2. der Kirchgemeinderat;
-3. die Rechnungsprüfungskommission.
-Art. 19
-Kirchgemeindeversammlung
-1 Die Kirchgemeindeversammlung als oberstes Organ der Kirchgemeinde
-besteht aus den stimmberechtigten Mitgliedern der Gemeinde.
-2 Sie behandelt Fragen des kirchlichen Lebens in der Gemeinde.
-3 Sie wahrt die Verbindung mit Synode und Synodalrat und führt deren
-Beschlüsse aus.
-4 Sie wählt den Kirchgemeinderat, die Rechnungsprüfungskommission, die
-ordinierten Amtsträger und die Abgeordneten in die Synode.
-5 Sie trägt die Verantwortung für den Finanzhaushalt und die
-Liegenschaften der Gemeinde.
-Art. 20
-Kirchgemeinderat
-1 Der Kirchgemeinderat fordert in Zusammenarbeit mit den kirchlichen
-Mitarbeitern das Leben der Gemeinde und der Gesamtkirche. Er ist der
-Kirchgemeindeversammlung
-gegenüber
-verantwortlich
-für
-den
-Finanzhaushalt, das Vermögen und die Verwaltung der Gemeinde und
-vertritt die Gemeinde gegen aussen.
-2 Der Kirchgemeinderat wird aus geeigneten Gemeindegliedern gewählt.
-Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich. Ordinierte
-Amtsträger gehören dem Kirchgemeinderat von Amtes wegen an. Ihr
-Stimmrecht wird in der Kirchenordnung geregelt.
-Art. 21
-Rechnungsprüfungskommission
-Die Rechnungsprüfungskommission prüft die Finanzgeschäfte, die
-Rechnung und das Budget der Kirchgemeinde zuhanden der
-Kirchgemeindeversammlung.
+<sup>2</sup> Geografische Zusammensetzung der Kirchgemeinden:
 
-7
+- 1. Bösingen: umfasst die Kirchenmitglieder der politischen Gemeinde Bösingen.
+- 2. Bulle–La Gruyère: umfasst die Kirchenmitglieder aller politischen Gemeinden des Greyerzbezirkes.
+- 3. Châtel-Saint-Denis–La Veveyse: umfasst die Kirchenmitglieder aller politischen Gemeinden des Vivisbachbezirkes.
+- 4. Cordast: umfasst die Kirchenmitglieder der politischen Gemeinden Barberêche, Courtepin, Cressier, Gurmels (ohne Wallenbuch), Kleinbösingen, Misery-Courtion, Villarepos und Wallenried.
+- 5. Düdingen: umfasst die Kirchenmitglieder der politischen Gemeinde Düdingen, ohne den Weiler Bäriswil.
+- 6. Estavayer-le-Lac: umfasst die Kirchenmitglieder aller politischen Gemeinden des Broyebezirkes.
+- 7. Ferenbalm: umfasst die Kirchenmitglieder der politischen Gemeinden Ulmiz, Gempenach, Büchslen und Ried bei Kerzers (Agriswilstrasse und Dorfstrasse ab Agriswilstrasse Richtung Ulmiz), sowie von Wallenbuch (politische Gemeinde Gurmels) und der bernischen politischen Gemeinde Ferenbalm.
+- 8. Freiburg: umfasst die Kirchenmitglieder aller politischen Gemeinden des Saanebezirkes.
+- 9. Kerzers: umfasst die Kirchenmitglieder der politischen Gemeinden Kerzers und Fräschels sowie der bernischen politischen Gemeinden Gurbrü, Wileroltigen und Golaten.
+- 10. La Glâne–Romont: umfasst die Kirchenmitglieder aller politischen Gemeinden des Glanebezirkes.
+- 11. Meyriez: umfasst die Kirchenmitglieder der politischen Gemeinden Meyriez, Greng, Courgevaux und Courlevon.
+- 12. Môtier-Vully: umfasst die Kirchenmitglieder der politischen Gemeinden Haut-Vully und Bas-Vully.
+- 13. Murten: umfasst die Kirchenmitglieder der politischen Gemeinden Murten, Muntelier, Galmiz, Ried bei Kerzers (ohne Agriswilstrasse und Dorfstrasse ab Agriswilstrasse Richtung Ulmiz), Lurtigen, Salvenach und Jeuss sowie der bernischen politischen Gemeinden Münchenwiler und Clavaleyres.
+- 14. St. Antoni: umfasst die Kirchenmitglieder der politischen Gemeinden Alterswil, Heitenried, Schmitten, St. Antoni und Tafers, sowie des Weilers Bäriswil (politische Gemeinde Düdingen).
+- 15. Weissenstein/Rechthalten: umfasst die Kirchenmitglieder der politischen Gemeinden Brünisried, Giffers, Oberschrot, Plaffeien, Plasselb, Rechthalten, St. Silvester, St. Ursen, Tentlingen und Zumholz.
+- 16. Wünnewil-Flamatt–Ueberstorf: umfasst die Kirchenmitglieder der politischen Gemeinden Wünnewil-Flamatt und Ueberstorf.
 
-Kirchenverfassung der Evangelisch-reformierten Kirche
+<sup>3</sup> Das Kirchgemeindegebiet kann durch Fusionen von politischen Gemeinden nicht verändert werden.
 
-192.11
+<sup>4</sup> Die besonderen Verhältnisse in den grenzübergreifenden Kirchgemeinden werden in interkantonalen Vereinbarungen geregelt, namentlich dem Staatsvertrag zwischen den Kantonen Bern und Freiburg vom 22. Januar und 6. Februar 1889.
 
-Art. 22
-Kirchensteuern und Kollekten
-1 Die Kirchgemeinden decken ihre finanziellen Bedürfnisse und diejenigen
-der Kantonalkirche durch die Erhebung einer Kirchensteuer nach
-Massgabe der kantonalen Gesetzgebung.
-2 Die Kirchgemeinden verwalten ihre Geldmittel und ihr Vermögen
-sorgfältig nach den Grundsätzen, die für öffentliches Gut und für
-öffentliche Einkünfte gelten.
-3 Kollekten sind bestimmt für die christliche Liebestätigkeit und die
-Unterstützung kirchlicher und gemeinnütziger Werke.
-Art. 23
-Besondere Gemeindeformen
-Kirche zeigt sich auch in jenen Gemeindeformen, die sich um die
-Spezialämter bilden.
-4.2 Die Kirche im Kanton
-4.2.1 Organe
-Art. 24
-Organe
-Die Organe der Evangelisch-reformierten Kirche des Kantons Freiburg
-sind:
-1. die Synode;
-2. der Synodalrat;
-3. der Konvent;
-4. die Finanzkommission;
-5. die Rekurskommission.
-Art. 25
-Synode
-1 Die Synode ist das leitende Organ der Evangelisch-reformierten Kirche
-des Kantons Freiburg.
-2 Sie behandelt gesamtkirchliche Fragen.
-3
-Sie wahrt die Verbindung mit den Kirchgemeinden, den
-Schwesterkirchen, dem Schweizerischen Evangelischen Kirchenbund und
-seinen Werken, der Deutschschweizerischen Kirchenkonferenz und der
-Conférence des Eglises protestantes de la Suisse romande.
+###### Art. 7 Kirchgemeinde
 
-8
+<sup>1</sup> Jede Kirchgemeinde soll in ihrer Grösse und Zusammensetzung eine sinnvolle und lebensfähige Einheit bilden.
 
-Kirchenverfassung der Evangelisch-reformierten Kirche
+<sup>2</sup> Für die Neubildung, Teilung oder Vereinigung von Kirchgemeinden ist die Zustimmung der betroffenen Kirchgemeinden und der Synode notwendig.
 
-192.11
+###### Art. 8 Kirchgemeinde-Verbände
 
-4 Sie wählt den Synodalrat und die gesamtkirchlichen Organe und fördert
+<sup>1</sup> Kirchgemeinden können sich zur besseren Erfüllung ihres Auftrags zu Verbänden zusammenschliessen, wenn deren Zielsetzungen der Einheit der Kirche und der Solidarität unter den Gemeinden dienen. Solche Verbände ersetzen die Kirchgemeinde als Trägerin des kirchlichen Lebens an einem bestimmten Ort nicht.
 
-und überwacht ihre Arbeit.
-5 Sie verabschiedet die Kirchenverfassung zuhanden der kirchlichen
-Volksabstimmung.
-6 Sie erlässt die Kirchenordnung, die dem fakultativen Referendum
-untersteht.
-7 Sie erlässt Reglemente.
-8 Sie stellt Antrag zur Revision der staatlichen Kirchengesetzgebung.
-9 Sie beschliesst auf Vorschlag des Synodalrates die Schaffung und
-Aufhebung von Pfarr- oder Diakonatsstellen in den Kirchgemeinden und in
-der Kantonalkirche.
-10 Sie ordiniert die Amtsträger auf Antrag der Konsekrationskommission.
-11 Sie hat die Verantwortung für die Verwaltung und den Finanzhaushalt
-der Kantonalkirche und setzt die Gemeindebeiträge fest.
-Art. 26
-Zusammensetzung
-1 Die Synode setzt sich zusammen aus den gewählten Abgeordneten der
-Kirchgemeinden und den von Amtes wegen bestimmten Mitgliedern. Die
-Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich.
-2 Jede Kirchgemeinde ordnet die Kirchgemeindepräsidentin oder den
--präsidenten oder im Verhinderungsfall deren Stellvertreter, einen
-ordinierten Amtsträger und zwei weitere wahlfähige Gemeindeglieder in
-die Synode ab. Kirchgemeinden mit mehr als 900 Mitgliedern wählen für
-je 900 Mitglieder oder einen Rest von mehr als 450 Mitgliedern einen
-zusätzlichen Synodalen. Massgebend ist die letzte eidgenössische
-Volkszählung.
-3 Von Amtes wegen gehören der Synode mit Stimmrecht an:
-– zwei vom Pfarrkonvent aus seiner Mitte bestimmte Synodale,
-– zwei vom Diakonatskonvent aus seiner Mitte bestimmte Synodale,
-– je ein von den französischsprachigen und den deutschsprachigen
-Katechetinnen und Katecheten bestimmter Synodaler,
-– zwei von den Inhabern gesamtkirchlicher Ämter bestimmte Synodale,
-– die Leiterin oder der Leiter des Hauses der Begegnung in Charmey,
-– die Leiterin oder der Leiter der Schule Uttewil.
-4 Die Mitglieder des Synodalrates haben in der Synode kein Stimmrecht.
-Sie können jedoch zu den behandelten Geschäften jederzeit das Wort
-ergreifen und Anträge stellen.
-9
+<sup>2</sup> Der Beitritt zu einem Kirchgemeinde-Verband muss von den Versammlungen der betroffenen Kirchgemeinden beschlossen und von der Synode genehmigt werden.
 
-Kirchenverfassung der Evangelisch-reformierten Kirche
+<sup>3</sup> Die Organisation eines Kirchgemeinde-Verbandes wird in einem Reglement festgelegt, das vom Synodalrat und den Kirchgemeindeversammlungen der betroffenen Gemeinden genehmigt werden muss.
 
-192.11
+###### Art. 9 Kirchgemeinde: Untereinheiten
 
-Art. 27
-Motion und Antrag
-Jedes Mitglied der Synode, jede Kirchgemeinde oder 100 stimmberechtigte
-Mitglieder der Kirche haben das Recht, Motionen und Anträge
-einzureichen, die von der Synode behandelt werden müssen.
-Art. 28
-Referendum
-Ein Synodebeschluss muss innerhalb von 12 Monaten nach der Synode der
-kirchlichen Volksabstimmung unterbreitet werden, wenn innerhalb von 2
-Monaten nach dem Synodebeschluss von den Räten dreier Kirchgemeinden
-oder von mindestens 1000 stimmberechtigten Mitgliedern der Kirche das
-Begehren gestellt worden ist.
-Art. 29
-Synodalrat
-Der Synodalrat ist die ausführende Behörde der Evangelisch-reformierten
-Kirche des Kantons Freiburg. Er sorgt für die Einheit der Kirche und
-vertritt sie gegen aussen. Er ist der Synode für seine Amtsführung
-verantwortlich.
-Art. 30
-Zusammensetzung
-Der Synodalrat besteht aus sieben Kirchengliedern, von denen drei
-ordinierte Mitarbeiterinnen oder Mitarbeiter sind. Jedes Mitglied des
-Synodalrates trägt als Teil der Kollegialbehörde die gefällten Entscheide
-mit. Die Amtsdauer beträgt vier Jahre. Wiederwahl ist möglich.
-Art. 31
-Konvent
-1 Die Pfarrerinnen und Pfarrer im Ministerium der Evangelischreformierten Kirche des Kantons Freiburg bilden den Pfarrkonvent.
-2
-Die
-ordinierten
-diakonischen
-Mitarbeitenden
-bilden
-den
-Diakonatskonvent.
-3 Pfarr- und Diakonatskonvent bilden zusammen den Konvent.
-4 Der Konvent hat folgende Aufgaben:
-– Er fördert die fachspezifische Arbeit und Weiterbildung seiner
-Mitglieder.
-– Er wählt die beiden Dekane.
-5 Die Kantonalkirche kann den Konventen bestimmte Fragen zu Studium
-und Stellungnahme unterbreiten.
+<sup>1</sup> Die Kirchgemeinden können Untereinheiten mit eigenen Organen schaffen. Deren Organisation wird in einem Kirchgemeindereglement festgelegt, das vom Synodalrat und der Kirchgemeindeversammlung genehmigt werden muss.
 
-10
+###### Art. 10 Mitglieder der Kirche
 
-Kirchenverfassung der Evangelisch-reformierten Kirche
+<sup>1</sup> Die Evangelisch-reformierte Kirche des Kantons Freiburg ist offen für alle Menschen und ruft sie zur Gemeinschaft im Glauben an Jesus Christus, zu Umkehr und Heiligung. Sie anerkennt alle als ihre Mitglieder, die als evangelisch-reformierte Christen gemeldet sind und im Gebiet einer ihrer Kirchgemeinden wohnen. Jedes Mitglied der Evangelisch-reformierten Kirche des Kantons Freiburg gehört der Kirchgemeinde seines Wohnorts an.
 
-192.11
+###### Art. 11 Stimm- und Wahlrecht
 
-Art. 32
-Finanzkommission
-Die Finanzkommission prüft die Finanzgeschäfte, die Rechnung und das
-Budget der Kantonalkirche zuhanden der Synode.
-Art. 33
-Rekurskommission
-Die Rekurskommission besteht aus fünf Mitgliedern, wovon zwei
-ordinierte Mitarbeitende und wenigstens eines Jurist sein sollen. Sie dürfen
-nicht gleichzeitig dem Synodalrat angehören. Die Amtsdauer entspricht
-jener der Synode. Die Synode wählt die Präsidentin oder den Präsidenten
-der Rekurskommission, die Mitglieder und drei Ersatzmitglieder.
-Wiederwahl ist möglich.
-4.2.2 Finanzen
-Art. 34
-Finanzhaushalt
-1 Die finanziellen Bedürfnisse der Evangelisch-reformierten Kirche des
-Kantons Freiburg werden gedeckt durch Beiträge der Kirchgemeinden an
-die Synodalkasse gemäss dem durch die Synode beschlossenen Budget und
-eventuell durch zusätzliche Beiträge und Gaben.
-2 Die Synode legt den Beitragsschlüssel fest aufgrund des Totals der von
-den reformierten und den juristischen Personen des ganzen Kantons
-bezahlten Kantonssteuern einerseits und des Totals der von den
-reformierten und den juristischen Personen in der betreffenden
-Kirchgemeinde bezahlten Kantonssteuern andererseits.
-Art. 35
-Finanzausgleich
-1 Die Kirchgemeinden mit ihrer unterschiedlichen Finanzkraft sind auch
-materiell füreinander verantwortlich. Die Synode sorgt für einen
-angemessenen Ausgleich der Lasten.
-2 Zur Abschwächung der finanziellen Ungleichheiten unter den
-Kirchgemeinden richtet die Synode auf der Grundlage des Gesetzes über
-die Beziehungen zwischen den Kirchen und dem Staat an Kirchgemeinden
-mit geringerer Finanzkraft auf Gesuch hin Beiträge aus. Sie führt für
-diesen Zweck eine Ausgleichskasse.
-3 Der Protestantisch-kirchliche Hilfsverein des Kantons Freiburg verwaltet
-diese Ausgleichskasse im Auftrag der Synode und in Zusammenarbeit mit
-dem Synodalrat und legt der Synode Budget, Jahresbericht und Rechnung
-zur Genehmigung vor.
+<sup>1</sup> Die Mitglieder der Evangelisch-reformierten Kirche des Kantons Freiburg haben das Stimm- und das aktive Wahlrecht vom vollendeten 16. Altersjahr an, das passive Wahlrecht nach Erreichen der staatsbürgerlichen Volljährigkeit. Ausländerinnen und Ausländer geniessen die gleichen Rechte.
 
-11
+###### Art. 12 Austritt
 
-Kirchenverfassung der Evangelisch-reformierten Kirche
+<sup>1</sup> Ein Mitglied, welches das 16. Altersjahr vollendet hat und urteilsfähig ist, kann jederzeit den Austritt aus der Evangelisch-reformierten Kirche erklären.
 
-192.11
+<sup>2</sup> Die Austrittserklärung ist ein persönlicher Akt und hat in keiner Weise den Austritt anderer Familienmitglieder zur Folge.
 
-4 Die Ausgleichskasse wird durch Beiträge der Synodalkasse und eventuell
+<sup>3</sup> Die Inhaber der elterlichen Sorge sind zuständig, das Austrittsrecht im Namen ihrer Kinder unter 16 Jahren auszuüben.
 
-durch weitere Beiträge und Gaben gespiesen. Auf Antrag des
-Protestantisch-kirchlichen Hilfsvereins des Kantons Freiburg bestimmt die
-Synode im Rahmen ihres Budgets die Höhe des Synodebeitrags.
-Art. 36
-Verwendung der verfügbaren Mittel
-Die Beiträge der Ausgleichskasse sind bestimmt für Personal- oder
-Baukosten sowie ausserordentliche Aufwendungen in Kirchgemeinden mit
-geringer Finanzkraft, die ihre Aufgaben gemäss der kirchlichen
-Gesetzgebung und den Beschlüssen der Synode trotz sparsamer
-Haushaltführung und einem langfristig über dem Durchschnitt liegenden
-Steuerfuss nicht aus eigener Kraft erfüllen können.
-Art. 37
-Voraussetzungen
-1 Die gesuchstellende Kirchgemeinde hat nachzuweisen, dass der
-Kirchensteuersatz auf dem Einkommen während der letzten 3 Jahre um
-mindestens 10 Prozent höher lag als das arithmetische Mittel der
-Einkommenssteuersätze aller freiburgischen reformierten Kirchgemeinden.
-In Härtefällen kann die Synode Ausnahmen bewilligen.
-2 Die Synode kann die Beitragsgewährung an Bedingungen und Auflagen
-knüpfen.
-Art. 38
-Rückerstattung
-Stellt eine Kirchgemeinde beim Rechnungsabschluss fest, dass sie Beiträge
-aus dem Finanzausgleich nicht oder nur teilweise ausschöpfen musste, hat
-sie den nicht benötigten Betrag im gleichen Jahr an die Ausgleichskasse
-zurückzuerstatten.
-4.2.3 Beschwerden
-Art. 39
-Kompetenz des Synodalrats
-Der Synodalrat entscheidet über Beschwerden gegen Entscheide des
-Kirchgemeinderates, der Kirchgemeindeversammlung oder des Büros der
-Kirchgemeindeversammlung.
-Art. 40
-Rekurskommission
-1 Beschwerden gegen Entscheide des Synodalrats, des Büros der Synode
-oder des Konvents können an die Rekurskommission weitergezogen
-werden. Sie entscheidet endgültig.
+<sup>4</sup> Wer seinen Austritt erklären will, hat dies dem Kirchgemeinderat schriftlich mitzuteilen. Er erhält daraufhin ein Formular für die Austrittserklärung und ein Dokument der Kantonalkirche, das die Folgen des Austritts erläutert. Ausserdem bietet der Kirchgemeinderat der betreffenden Person die Möglichkeit zu einem Gespräch mit einem seiner Mitglieder oder einem Amtsträger.
 
-12
+<sup>5</sup> Der Austritt wird mit der Rücksendung des unterzeichneten Formulars mit eingeschriebenem Brief an den Kirchgemeinderat rückwirkend auf das Datum der ersten Willenserklärung wirksam. Mit dem Austritt erlöschen die Rechte und Pflichten, die sich aus der Zugehörigkeit zur Kirchgemeinde und der Mitgliedschaft in der Evangelisch-reformierten Kirche des Kantons Freiburg ergeben.
 
-Kirchenverfassung der Evangelisch-reformierten Kirche
+<sup>6</sup> Der Kirchgemeinderat bestätigt den erfolgten Austritt schriftlich.
 
-192.11
+###### Art. 13 Erklärung der Nichtzugehörigkeit
 
-2
+<sup>1</sup> Wer entgegen dem Eintrag bei der Einwohnerkontrolle nicht Mitglied der Evangelisch-reformierten Kirche ist, kann dem Kirchgemeinderat eine eigenhändig unterzeichnete schriftliche Erklärung der Nichtzugehörigkeit vorlegen, die vom Kirchgemeinderat bestätigt wird.
 
-Das Beschwerderecht in Steuerfragen gemäss Kirchengesetz bleibt
-vorbehalten.
-3 Die Rekurskommission übernimmt Schlichtungsaufgaben, die ihr von der
-Synode oder vom Synodalrat übertragen werden.
-4.3 Kirchenbund und Ökumene
-Art. 41
-Kirchenbund und Ökumene
-Die Evangelisch-reformierte Kirche des Kantons Freiburg ist Glied des
-Schweizerischen Evangelischen Kirchenbundes und verbunden mit den
-reformierten Kirchen in der ganzen Welt und den Mitgliedkirchen des
-Ökumenischen Rates. In Zusammenarbeit mit anderen christlichen Kirchen
-und Gemeinschaften bekennt sie sich in ihrer konfessionellen Eigenart zur
-Einheit der einen Kirche Jesu Christi.
-5. Im Dienst der Kirche
-Art. 42
-Freiwillige Mitarbeit
-1 Alle Mitglieder der Kirche stehen gemeinsam im Dienst von Jesus
-Christus.
-2 Sie tragen das Leben der Kirche entsprechend ihren Möglichkeiten, ihren
-Gaben und ihrer Ausbildung mit.
-3 Die Kirche fördert und anerkennt freiwillige Mitarbeit. Sie bietet
-entsprechende Bildungsmöglichkeiten an.
-Art. 43
-Besondere Aufträge
-1 Die Kirche beauftragt einzelne Personen für besondere Aufgaben:
-– in der Verkündigung, vor allem in Katechese und Gottesdienst;
-– in der Diakonie, vor allem in sozialen Diensten und in der Seelsorge;
-– im Gemeindeaufbau, vor allem in der Erwachsenenbildung;
-– in Leitung und Verwaltung, vor allem in Behörden und Administration;
-– in der Mitarbeit im Gottesdienst, vor allem in Kirchenmusik und
-Sigristendienst.
-2 Voraussetzung für diese Dienste sind die innere Bereitschaft, eine
-gründliche, den Aufgaben entsprechende Ausbildung und in der Regel die
-Kirchenmitgliedschaft.
-3 Die Kirche anerkennt und entschädigt diese Beauftragten.
-13
+###### Art. 14 Datenschutz
 
-Kirchenverfassung der Evangelisch-reformierten Kirche
+<sup>1</sup> Der Umgang mit Personendaten unterliegt der kantonalen Datenschutzgesetzgebung. Die Synode kann Weisungen erlassen.
 
-192.11
+# 4 Der Aufbau der Kirche
 
-Art. 44
-Ordination
-1 Die Kirche kann jene Amtsträger ordinieren, deren Berufung durch eine
-abgeschlossene und von den Mitgliedkirchen des Schweizerischen
-Evangelischen Kirchenbundes anerkannte Ausbildung bestätigt worden ist.
-2 Die Evangelisch-reformierte Kirche des Kantons Freiburg kann
-Amtsträger in ihren Dienst aufnehmen, die in einer Schwesterkirche
-ordiniert worden sind.
-3 Im Einklang mit den anderen evangelischen Kirchen ordiniert die
-Evangelisch-reformierte Kirche des Kantons Freiburg zum Pfarramt (Verbi
-Divini Minister) und zum Diakonat.
-Art. 45
-Schutz und Aufsicht
-Alle kirchlichen Amtsträger stehen unter dem Schutz und der Aufsicht des
-Synodalrates.
-Art. 46
-Aus- und Weiterbildung
-Kirchgemeinden und Kantonalkirche fördern die Aus- und Weiterbildung
-für kirchliche Ämter und Dienste.
-6. Übergangs- und Schlussbestimmungen
-Art. 47
-Organe
-1 Die Kirchgemeinderäte, die zum Zeitpunkt des Inkrafttretens dieser
-Kirchenverfassung im Amte sind, üben ihre Funktion während einer
-Periode von 3 Jahren ab diesem Datum weiter aus.
-2 Innerhalb einer Frist von 4 Monaten nach Inkrafttreten
-dieser
-Kirchenverfassung wählen die Kirchgemeindeversammlungen ihre neuen
-Mitglieder in die Synode.
-3 Die erste Legislaturperiode der Synode unter der neuen Gesetzgebung
-beginnt mit der ersten ordentlichen Synode nach der Wahl der neuen
-Mitglieder der Synode.
-4 Der zum Zeitpunkt des Inkrafttretens dieser Kirchenverfassung
-amtierende Synodalrat bleibt während 2 Jahren nach Beginn der ersten
-Legislaturperiode der Synode im Amt.
+## 4.1 Die Kirche in der Gemeinde
 
-14
+###### Art. 15 Aufgaben
 
-Kirchenverfassung der Evangelisch-reformierten Kirche
+<sup>1</sup> Die Kirchgemeinde ist Trägerin des kirchlichen Lebens an einem bestimmten Ort. Sie sorgt für die Verkündigung des Evangeliums in Predigt und Unterricht, Taufe und Abendmahl, Seelsorge und Diakonie. Sie tritt für die Geltung des Evangeliums im täglichen Leben ein und fördert christliche Einrichtungen und Werke.
 
-192.11
+###### Art. 16 Solidarität unter den Kirchgemeinden
 
-Art. 48
-Anwendbares Recht
-1 Bis zur Inkraftsetzung der neuen Kirchenordnung wenden die Organe der
-Kirche für alle Fragen, die nicht in dieser Kirchenverfassung geregelt sind,
-das bisherige Recht an. Sie wenden insbesondere an:
-– die Bestimmungen der Kirchenordnung vom 7. November 1976 und
-28. Oktober 1979 und der Kirchenverfassung vom 16. November 1969;
-– die Bestimmungen des Gesetzes vom 25. September 1980 über die
-Gemeinden und seines Ausführungsreglementes;
-– die Bestimmungen des Gesetzes vom 23. Mai 1991 über die
-Verwaltungsrechtspflege.
-2 Zweifelsfällen erlässt der Synodalrat bis zur Inkraftsetzung der neuen
-Kirchenordnung die notwendigen Bestimmungen.
-Art. 49
-Revision
-Die Synode kann die vorliegende Verfassung mit Zweidrittelsmehrheit
-ganz oder teilweise revidieren. Totalrevisionen unterliegen der kirchlichen
-Volksabstimmung, Teilrevisionen dem fakultativen Referendum.
-Art. 50
-Inkrafttreten
-Der Synodalrat setzt die Verfassung in Kraft, nachdem sie von der Synode
-mit Zweidrittelsmehrheit beschlossen, vom Staatsrat des Kantons Freiburg
-genehmigt und in der kirchlichen Volksabstimmung von der einfachen
-Mehrheit der Stimmenden angenommen worden ist. 1)
-1) Datum des Inkrafttretens: 1. Januar 1998 (ABl 1998/6).
+<sup>1</sup> Die Kirchgemeinden bilden die Evangelisch-reformierte Kirche des Kantons Freiburg.
 
-———————
+<sup>2</sup> Die Kirchgemeinden sind in Solidarität miteinander verbunden und arbeiten zur Erfüllung ihres gemeinsamen Auftrags zusammen. Sie sind zur Mitwirkung an den Aufgaben der Freiburger Kantonalkirche verpflichtet und führen die Beschlüsse der Synode und des Synodalrates aus.
 
-Genehmigung
-Diese Verfassung ist am 9.9.1997 vom Staatsrat genehmigt worden.
-Die Änderungen vom 8.6.1998, 31.5.1999 und 6.11.2000 sind am 8.1.2001
-vom Staatsrat genehmigt worden.
+###### Art. 17 Rechtspersönlichkeit
 
-15
+<sup>1</sup> Die Kirchgemeinde als Körperschaft des öffentlichen Rechts ordnet ihre Angelegenheiten im Rahmen der übergeordneten Bestimmungen der Kirchenverfassung und der Kirchenordnung selbständig.
+
+###### Art. 18 Organe
+
+<sup>1</sup> Die Organe der Kirchgemeinde sind:
+
+- 1. die Kirchgemeindeversammlung;
+- 2. der Kirchgemeinderat;
+- 3. die Rechnungsprüfungskommission.
+
+###### Art. 19 Kirchgemeindeversammlung
+
+<sup>1</sup> Die Kirchgemeindeversammlung als oberstes Organ der Kirchgemeinde besteht aus den stimmberechtigten Mitgliedern der Gemeinde.
+
+<sup>2</sup> Sie behandelt Fragen des kirchlichen Lebens in der Gemeinde.
+
+<sup>3</sup> Sie wahrt die Verbindung mit Synode und Synodalrat und führt deren Beschlüsse aus.
+
+<sup>4</sup> Sie wählt den Kirchgemeinderat, die Rechnungsprüfungskommission, die Abgeordneten in die Synode und deren Stellvertreterinnen und Stellvertreter. Sie führt die Erstwahl und die Bestätigungswahlen von Amtsträgerinnen und Amtsträgern durch.
+
+<sup>5</sup> Sie trägt die Verantwortung für den Finanzhaushalt und die Liegenschaften der Gemeinde.
+
+###### Art. 20 Kirchgemeinderat
+
+<sup>1</sup> Der Kirchgemeinderat fördert in Zusammenarbeit mit den kirchlichen Mitarbeiterinnen und Mitarbeitern das Leben der Gemeinde und der Gesamtkirche. Er ist der Kirchgemeindeversammlung gegenüber verantwortlich für den Finanzhaushalt, das Vermögen und die Verwaltung der Gemeinde und vertritt die Gemeinde gegen aussen.
+
+<sup>2</sup> Der Kirchgemeinderat wird aus geeigneten Gemeindegliedern gewählt. Die Amtsdauer beträgt 4 Jahre. Wiederwahl ist möglich. Gewählte Amtsträgerinnen und Amtsträger gehören dem Kirchgemeinderat von Amtes wegen an. Ihr Stimmrecht wird in der Kirchenordnung geregelt.
+
+###### Art. 21 Rechnungsprüfungskommission
+
+<sup>1</sup> Die Rechnungsprüfungskommission prüft die Finanzgeschäfte, die Rechnung und das Budget der Kirchgemeinde zuhanden der Kirchgemeindeversammlung.
+
+###### Art. 22 Kirchensteuern und Kollekten
+
+<sup>1</sup> Die Kirchgemeinden decken ihre finanziellen Bedürfnisse und diejenigen der Kantonalkirche durch die Erhebung einer Kirchensteuer im Rahmen der kantonalen Gesetzgebung.
+
+<sup>2</sup> Die Kirchgemeinden verwalten ihre Geldmittel und ihr Vermögen sorgfältig nach den Grundsätzen, die für öffentliches Gut und für öffentliche Einkünfte gelten.
+
+<sup>3</sup> Kollekten sind bestimmt für die christliche Liebestätigkeit und die Unterstützung kirchlicher und gemeinnütziger Werke.
+
+###### Art. 23 Besondere Gemeindeformen
+
+<sup>1</sup> Kirche zeigt sich auch in jenen Gemeindeformen, die sich um die Spezialämter bilden.
+
+## 4.2 Die Kirche im Kanton
+
+### 4.2.1 Organe
+
+###### Art. 24 Organe
+
+<sup>1</sup> Die Organe der Evangelisch-reformierten Kirche des Kantons Freiburg sind:
+
+- 1. die Synode;
+- 2. der Synodalrat;
+- 3. der Konvent;
+- 4. die Finanzkommission;
+- 5. die Rekurskommission.
+
+###### Art. 25 Synode
+
+<sup>1</sup> Die Synode ist das leitende Organ der Evangelisch-reformierten Kirche des Kantons Freiburg. Die Beschlüsse der Synode sind für alle Kirchgemeinden verbindlich.
+
+<sup>2</sup> Sie behandelt gesamtkirchliche Fragen.
+
+<sup>3</sup> Sie wahrt die Verbindung mit den Kirchgemeinden, den Schwesterkirchen, dem Schweizerischen Evangelischen Kirchenbund und seinen Werken, der Deutschschweizerischen Kirchenkonferenz und der Conférence des Eglises protestantes de la Suisse romande.
+
+<sup>4</sup> Sie wählt den Synodalrat und sein Präsidium und die gesamtkirchlichen Organe und fördert und überwacht ihre Arbeit.
+
+<sup>5</sup> Sie kann aus ihrer Mitte Kommissionen wählen, und legt ihren Auftrag und ihre Dauer fest. Diese Kommissionen erstatten der Synode Bericht.
+
+<sup>6</sup> Sie wählt eine ständige Ordinationskommission, welcher auch Synodalrätinnen und Synodalräte angehören können.
+
+<sup>7</sup> Sie verabschiedet die Kirchenverfassung zuhanden der kirchlichen Volksabstimmung.
+
+<sup>8</sup> Sie erlässt die Kirchenordnung, die dem fakultativen Referendum untersteht.
+
+<sup>9</sup> Sie erlässt Reglemente.
+
+<sup>10</sup> Sie stellt Antrag zur Revision der staatlichen Kirchengesetzgebung.
+
+<sup>11</sup> Sie beschliesst auf Vorschlag des Synodalrates die Schaffung und Aufhebung von Pfarr- oder Diakonatsstellen in den Kirchgemeinden und in der Kantonalkirche.
+
+<sup>12</sup> Sie bestätigt auf Antrag der Ordinationskommission Kandidaturen von Amtsträgerinnen und Amtsträgern zur Ordination oder Aufnahme in den Kirchendienst aufgrund ihrer Fähigkeiten und Eignung.
+
+<sup>13</sup> Sie hat die Verantwortung für die Verwaltung und den Finanzhaushalt der Kantonalkirche und setzt die Gemeindebeiträge fest.
+
+###### Art. 26 Zusammensetzung
+
+<sup>1</sup> Die Synode setzt sich aus den Vertreterinnen und Vertretern der Kirchgemeinden zusammen, sowie aus den von Amtes wegen bestimmten Personen. Die Gesamtzahl der Abgeordneten in die Synode ist auf 90 festgelegt. Die Verteilung der Sitze richtet sich nach dem Verhältnis der Kirchgemeindemitglieder zur gesamten reformierten Bevölkerung des Kantons Freiburg per 31. Dezember des dem Legislaturbeginn vorangegangen Jahres und berechnet sich gemäss dem modifizierten Sainte-Laguë-Verfahren.
+
+<sup>2</sup> Jede Kirchgemeinde ordnet mindestens die Kirchgemeindepräsidentin oder den Kirchgemeindepräsidenten und eine ordinierte Amtsträgerin oder einen ordinierten Amtsträger ab. Die Kirchgemeinde Murten ordnet ebenfalls die Präsidentin oder den Präsidenten von bernisch Murten ab. Die anderen Abgeordneten in die Synode werden gemäss Absatz 1 von den entsprechenden Kirchgemeindeversammlungen gewählt. Dabei ist zu berücksichtigen, dass jede Kirchgemeinde Anspruch auf mindestens eine von der Kirchgemeindeversammlung gewählte Abgeordnete oder einen gewählten Abgeordneten in die Synode hat.
+
+<sup>3</sup> Die Amtsdauer beträgt 4 Jahre. Wiederwahl ist möglich.
+
+<sup>4</sup> Im Verhinderungsfall wird die Präsidentin oder der Präsident einer Kirchgemeinde durch die Vize-Präsidentin oder den Vize-Präsidenten ersetzt. Eine Amtsträgerin oder ein Amtsträger wird durch eine andere Amtsträgerin oder einen anderen Amtsträger ersetzt. Hat die Kirchgemeinde keine zweite Amtsträgerin oder keinen zweiten Amtsträger, bestimmt der Kirchgemeinderat eine Person aus seiner Mitte. Die Kirchgemeindeversammlung wählt 1 bis 5 Stellvertreterinnen oder Stellvertreter.
+
+###### Art. 26a Beschlussfassung und Wahlen
+
+<sup>1</sup> Die Beschlüsse der Synode werden mit der einfachen Mehrheit der Stimmenden gefasst.
+
+<sup>2</sup> Bei Wahlen gilt im 1. Wahlgang das absolute Mehr der eingegangenen Wahlzettel. Im 2. Wahlgang gilt das relative Mehr. Bei Stimmengleichheit gilt die jüngere Person als gewählt.
+
+<sup>3</sup> Für Änderungen der Kirchenverfassung oder der Kirchenordnung ist die 2/3-Mehrheit der Stimmenden erforderlich.
+
+<sup>4</sup> Die Mitglieder des Synodalrates haben in der Synode kein Stimmrecht. Sie können jedoch zu den behandelten Geschäften jederzeit das Wort verlangen und Anträge stellen.
+
+###### Art. 27 Motion und Antrag
+
+<sup>1</sup> Jedes Mitglied der Synode, jede Kirchgemeinde oder 100 stimmberechtigte Mitglieder der Kirche haben das Recht, Motionen und Anträge einzureichen, die von der Synode behandelt werden müssen.
+
+###### Art. 28 Referendum
+
+<sup>1</sup> Ein Synodebeschluss muss innerhalb von 12 Monaten nach der Synode der kirchlichen Volksabstimmung unterbreitet werden, wenn innerhalb von 2 Monaten nach dem Synodebeschluss von den Räten von 4 Kirchgemeinden oder von mindestens 1000 stimmberechtigten Mitgliedern der Kirche das Begehren gestellt worden ist.
+
+###### Art. 29 Synodalrat
+
+<sup>1</sup> Der Synodalrat ist die ausführende Behörde der Evangelisch-reformierten Kirche des Kantons Freiburg. Er sorgt für die Einheit der Kirche und vertritt sie gegen aussen. Er ist der Synode für seine Amtsführung verantwortlich.
+
+###### Art. 30 Zusammensetzung
+
+<sup>1</sup> Der Synodalrat besteht aus 7 Kirchengliedern, von denen 3 ordiniert sein müssen. Jedes Mitglied des Synodalrates trägt als Teil der Kollegialbehörde die gefällten Entscheide mit. Die Amtsdauer beträgt 4 Jahre. Wiederwahl ist möglich.
+
+###### Art. 31 Konvent
+
+<sup>1</sup> Die Pfarrerinnen und Pfarrer, die ein durch die Synode genehmigtes Pfarramt innehaben, bilden den Pfarrkonvent.
+
+<sup>2</sup> Die Sozialdiakoninnen und Sozialdiakone, die ein durch die Synode genehmigtes diakonisches Amt innehaben, bilden den Diakonatskonvent.
+
+<sup>3</sup> Pfarr- und Diakonatskonvent bilden zusammen den Konvent.
+
+<sup>4</sup> Der Konvent hat folgende Aufgaben:
+
+- a) Er fördert die fachspezifische Arbeit, die Weiterbildung und die Gemeinschaft unter seinen Mitgliedern.
+- b) Er wählt die beiden Dekane.
+
+<sup>5</sup> Die Kantonalkirche kann den Konventen bestimmte Fragen zu Studium und Stellungnahme unterbreiten.
+
+###### Art. 32 Finanzkommission
+
+<sup>1</sup> Die Finanzkommission prüft die Finanzgeschäfte, die Rechnung und das Budget der Kantonalkirche zuhanden der Synode.
+
+###### Art. 33 Rekurskommission
+
+<sup>1</sup> Die Rekurskommission besteht aus 5 Mitgliedern der Kirche, wovon 2 ordiniert und wenigstens 1 Juristin oder Jurist sein sollen. Die Synode wählt die Mitglieder, aus deren Mitte die Präsidentin oder den Präsidenten der Rekurskommission, und 3 Ersatzmitglieder. Das Präsidium der Kommission wird mit einer Juristin oder einem Juristen besetzt. Wiederwahl ist möglich. Die Amtsdauer entspricht jener der Synode.
+
+###### Art. 33a Unvereinbarkeiten
+
+<sup>1</sup> Der Synode können nicht angehören:
+
+- a) die Mitglieder des Synodalrats;
+- b) die Kirchenschreiberin oder der Kirchenschreiber und die übrigen Mitarbeiterinnen und Mitarbeiter der kirchlichen Verwaltung;
+- c) die kantonalkirchlichen Amtsträgerinnen und Amtsträger;
+- d) die Mitglieder der Rekurskommission.
+
+<sup>2</sup> Der Rekurskommission können nicht angehören:
+
+- a) die Mitglieder der Synode;
+- b) die Mitglieder des Synodalrats;
+- c) die Kirchenschreiberin oder der Kirchenschreiber und die übrigen Mitarbeiterinnen und Mitarbeiter der kirchlichen Verwaltung;
+- d) die kantonalkirchlichen Amtsträgerinnen und Amtsträger.
+
+<sup>3</sup> Dem Synodalrat können nicht angehören:
+
+- a) die Mitglieder der Synode;
+- b) die Mitglieder der Kirchgemeinderäte mit Stimmrecht im Kirchgemeinderat;
+- c) die Kirchenschreiberin oder der Kirchenschreiber und die übrigen Mitarbeiterinnen und Mitarbeiter der kirchlichen Verwaltung;
+- d) die Mitglieder der Rekurskommission;
+- e) die Mitglieder der Finanzkommission;
+- f) die kantonalkirchlichen Amtsträgerinnen und Amtsträger;
+- g) die Dekaninnen und Dekane;
+- h) Mitglieder von politischen Exekutiven auf kantonaler oder eidgenössischer Ebene;
+- i) Verwandte in direkter Linie;
+- j) Ehegatten und eingetragene Partnerinnen und Partner;
+- k) Verschwägerte ersten Grades: Schwiegereltern und Schwiegersohn oder -tochter;
+- l) voll- und halbbürtige Geschwister.
+
+<sup>4</sup> Das Büro der Synode entscheidet über die Unvereinbarkeit von Mandaten und Tätigkeiten der in den Synodalrat zu wählenden oder gewählten Personen.
+
+<sup>5</sup> Nimmt ein Mitglied des Synodalrats ein als unvereinbar erklärtes Amt an, so scheidet es aus dem Synodalrat aus.
+
+### 4.2.2 Finanzen
+
+###### Art. 34 Finanzhaushalt
+
+<sup>1</sup> Die finanziellen Bedürfnisse der Evangelisch-reformierten Kirche des Kantons Freiburg werden gedeckt durch Beiträge der Kirchgemeinden an die Synodalkasse und eventuell durch zusätzliche Beiträge und Gaben. Die Beiträge richten sich nach dem von der Synode beschlossenen Beitragssatz, der sich auf die einfache Kantonssteuer bezieht.
+
+<sup>2</sup> Jede Kirchgemeinde bezahlt der Synodalkasse den Beitrag, der sich in Anwendung des Satzes, der in Absatz 1 definiert ist, nach der Summe der von natürlichen und juristischen Personen in der betreffenden Kirchgemeinde entrichteten einfachen Kantonssteuern berechnet.
+
+###### Art. 35 Finanzausgleich
+
+<sup>1</sup> Die Kirchgemeinden mit ihrer unterschiedlichen Finanzkraft sind auch materiell füreinander verantwortlich. Die Synode sorgt für einen angemessen Ausgleich der Lasten.
+
+<sup>2</sup> Zur Abschwächung der finanziellen Ungleichheiten unter den Kirchgemeinden richtet die Synode auf der Grundlage des Gesetzes über die Beziehungen zwischen den Kirchen und dem Staat an Kirchgemeinden mit geringerer Finanzkraft auf Gesuch hin Beiträge aus. Sie führt für diesen Zweck eine Ausgleichskasse.
+
+<sup>3</sup> Der Synodalrat verwaltet diese Ausgleichskasse. Er legt der Synode Budget, Jahresbericht und Rechnung zur Genehmigung vor.
+
+<sup>4</sup> Die Ausgleichskasse wird durch Beiträge der Synodalkasse und eventuell durch weitere Beiträge und Gaben gespiesen.
+
+###### Art. 36 Verwendung der verfügbaren Mittel
+
+<sup>1</sup> Die Beiträge der Ausgleichskasse sind bestimmt für Personal- oder Baukosten sowie ausserordentliche Aufwendungen in Kirchgemeinden mit geringer Finanzkraft, die ihre Aufgaben gemäss der kirchlichen Gesetzgebung und den Beschlüssen der Synode trotz sparsamer Haushaltführung und einem langfristig über dem Durchschnitt liegenden Steuerfuss nicht aus eigener Kraft erfüllen können.
+
+###### Art. 37 Voraussetzungen
+
+<sup>1</sup> Die gesuchstellende Kirchgemeinde hat nachzuweisen, dass der Kirchensteuerfuss auf dem Einkommen während der letzten 3 Jahre um mindestens 10 Prozent höher lag als das arithmetische Mittel der Einkommenssteuersätze aller freiburgischen reformierten Kirchgemeinden bei vergleichbaren Kosten. In Härtefällen kann die Synode Ausnahmen bewilligen.
+
+<sup>2</sup> Die Synode kann die Beitragsgewährung an Bedingungen und Auflagen knüpfen.
+
+###### Art. 38 Rückerstattung
+
+<sup>1</sup> Stellt eine Kirchgemeinde beim Rechnungsabschluss fest, dass sie Beiträge aus dem Finanzausgleich nicht oder nur teilweise ausschöpfen musste, hat sie den nicht benötigten Betrag im gleichen Jahr an die Ausgleichskasse zurückzuerstatten.
+
+### 4.2.3 Beschwerden
+
+###### Art. 39 Kompetenz des Synodalrats
+
+<sup>1</sup> Der Synodalrat entscheidet über Beschwerden gegen Entscheide des Kirchgemeinderates, der Kirchgemeindeversammlung oder des Büros der Kirchgemeindeversammlung.
+
+###### Art. 40 Rekurskommission
+
+<sup>1</sup> Beschwerden gegen Entscheide des Synodalrats, des Büros der Synode oder des Konvents können an die Rekurskommission weitergezogen werden. Sie entscheidet endgültig.
+
+<sup>2</sup> Das Beschwerderecht in Steuerfragen gemäss dem Gesetz über die Beziehungen zwischen den Kirchen und dem Staat bleibt vorbehalten.
+
+<sup>3</sup> Die Rekurskommission übernimmt Schlichtungsaufgaben, die ihr von der Synode oder vom Synodalrat übertragen werden.
+
+## 4.3 …
+
+###### Art. 41 …
+
+# 5 Im Dienst der Kirche
+
+###### Art. 42 Freiwillige Mitarbeit
+
+<sup>1</sup> Alle Mitglieder der Kirche stehen gemeinsam im Dienst von Jesus Christus.
+
+<sup>2</sup> Sie tragen das Leben der Kirche entsprechend ihren Möglichkeiten, ihren Gaben und ihrer Ausbildung mit.
+
+<sup>3</sup> Die Kirche fördert und anerkennt freiwillige Mitarbeit. Sie bietet entsprechende Bildungsmöglichkeiten an.
+
+###### Art. 43 Besondere Aufträge
+
+<sup>1</sup> Die Kirche beauftragt einzelne Personen für besondere Aufgaben:
+
+- a) in der Verkündigung, vor allem in Katechese und Gottesdienst;
+- b) in der Diakonie, vor allem in sozialen Diensten und in der Seelsorge;
+- c) im Gemeindeaufbau, vor allem in der Erwachsenenbildung;
+- d) in Leitung und Verwaltung, vor allem in Behörden und Administration;
+- e) in der Mitarbeit im Gottesdienst, vor allem in Kirchenmusik und Sigristendienst.
+
+<sup>2</sup> Voraussetzung für diese Dienste sind die innere Bereitschaft, eine gründliche, den Aufgaben entsprechende Ausbildung und in der Regel die Kirchenmitgliedschaft.
+
+<sup>3</sup> Die Kirche anerkennt und entschädigt diese Beauftragten.
+
+###### Art. 44 Ordination und Aufnahme in den Kirchendienst
+
+<sup>1</sup> Die Kirche kann jene Amtsträgerinnen und Amtsträger ordinieren, deren Berufung durch eine abgeschlossene und von den Mitgliedkirchen des Schweizerischen Evangelischen Kirchenbundes anerkannte Ausbildung bestätigt worden ist.
+
+<sup>2</sup> Die Evangelisch-reformierte Kirche des Kantons Freiburg kann Amtsträgerinnen und Amtsträger in ihren Dienst aufnehmen, die in einer Schwesterkirche ordiniert worden sind.
+
+<sup>3</sup> Im Einklang mit den anderen evangelischen Kirchen ordiniert die Evangelisch-reformierte Kirche des Kantons Freiburg zum Pfarramt – verbi divini minister – und zum Diakonat.
+
+###### Art. 45 Schutz und Aufsicht
+
+<sup>1</sup> Alle gewählten Amtsträgerinnen und Amtsträger stehen unter dem Schutz und der Aufsicht des Synodalrates.
+
+###### Art. 46 Aus- und Weiterbildung
+
+<sup>1</sup> Kirchgemeinden und Kantonalkirche fördern die Aus- und Weiterbildung für kirchliche Ämter und Dienste.
+
+# 6 Übergangs- und Schlussbestimmungen
+
+###### Art. 47 Übergangsbestimmungen
+
+<sup>1</sup> Organe der Kirchgemeinden und der Kantonalkirche und die Ordinationskommission, die zum Zeitpunkt des Inkrafttretens dieser Kirchenverfassung im Amt sind, üben ihre Funktion bis zum Ende ihrer Legislaturperioden aus. Die Amtsdauer der bis zur Inkraftsetzung der revidierten Kirchenverfassung und Kirchenordnung gewählten Amtsträgerinnen und Amtsträger endet nach altem Recht.
+
+<sup>2</sup> Die Unvereinbarkeiten gelten für alle Wahlen ab Inkrafttreten der revidierten Kirchenverfassung und Kirchenordnung.
+
+<sup>3</sup> Bis zur Inkraftsetzung der revidierten Kirchenordnung wenden die Organe der Kirche und die Ordinationskommission für alle Fragen, die nicht in dieser Kirchenverfassung geregelt sind, das bisherige Recht an.
+
+<sup>4</sup> In Zweifelsfällen erlässt der Synodalrat die notwendigen Bestimmungen.
+
+###### Art. 48 …
+
+###### Art. 49 Revision
+
+<sup>1</sup> Die Synode kann die vorliegende Verfassung mit 2/3-Mehrheit der Stimmenden ganz oder teilweise revidieren. Totalrevisionen unterliegen der kirchlichen Volksabstimmung, Teilrevisionen dem fakultativen Referendum.
+
+###### Art. 50 Inkrafttreten[^1]
+
+<sup>1</sup> Im Falle einer Teilrevision setzt der Synodalrat die revidierte Verfassung in Kraft, nachdem sie von der Synode mit 2/3-Mehrheit der Stimmenden beschlossen, vom Staatsrat des Kantons Freiburg genehmigt und im Falle eines Referendums in der kirchlichen Volksabstimmung von der einfachen Mehrheit der Stimmenden angenommen wurde.
+
+<sup>2</sup> Im Falle einer Totalrevision setzt der Synodalrat die revidierte Verfassung in Kraft, nachdem sie von der Synode mit 2/3-Mehrheit der Stimmenden beschlossen, vom Staatsrat des Kantons Freiburg genehmigt und in der kirchlichen Volksabstimmung von der einfachen Mehrheit der Stimmenden angenommen wurde.
+
+**Genehmigung**
+
+Diese Verfassung ist am 09.09.1997 vom Staatsrat genehmigt worden.
+
+Die Änderungen vom 08.06.1998, 31.05.1999 und 06.11.2000 sind am 08.01.2001 vom Staatsrat genehmigt worden.
+
+Die Teilrevision vom 06.06.2011 ist am 16.11.2011 vom Staatsrat genehmigt worden.
+
+BL/AGS 1997 f 343 / d 349
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 26.05.1997 | Erlass | Grunderlass | 01.01.1998 | BL/AGS 1997 f 343 / d 349 |
+| 08.06.1998 | Art. 6 | geändert | 08.01.2001 | BL/AGS 2001 f 8 / d 8 |
+| 31.05.1999 | Art. 6 | geändert | 08.01.2001 | BL/AGS 2001 f 8 / d 8 |
+| 06.11.2000 | Art. 6 | geändert | 08.01.2001 | BL/AGS 2001 f 10 / d 10 |
+| 06.06.2011 | Art. 2 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 3 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 4 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 5 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 6 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 8 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 9 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 10 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 12 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 13 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 14 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 15 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 16 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 19 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 20 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 22 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 23 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 25 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 26 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 26a | eingefügt | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 28 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 30 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 31 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 33 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 33a | eingefügt | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 34 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 35 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 36 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 37 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 40 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Abschnitt 4.3 | aufgehoben | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 41 | aufgehoben | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 43 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 44 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 45 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 47 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 48 | aufgehoben | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 49 | geändert | 16.11.2011 | 2011_123 |
+| 06.06.2011 | Art. 50 | geändert | 16.11.2011 | 2011_123 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 26.05.1997 | 01.01.1998 | BL/AGS 1997 f 343 / d 349 |
+| Art. 2 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 3 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 4 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 5 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 6 | geändert | 08.06.1998 | 08.01.2001 | BL/AGS 2001 f 8 / d 8 |
+| Art. 6 | geändert | 31.05.1999 | 08.01.2001 | BL/AGS 2001 f 8 / d 8 |
+| Art. 6 | geändert | 06.11.2000 | 08.01.2001 | BL/AGS 2001 f 10 / d 10 |
+| Art. 6 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 8 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 9 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 10 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 12 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 13 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 14 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 15 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 16 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 19 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 20 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 22 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 23 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 25 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 26 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 26a | eingefügt | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 28 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 30 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 31 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 33 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 33a | eingefügt | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 34 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 35 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 36 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 37 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 40 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Abschnitt 4.3 | aufgehoben | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 41 | aufgehoben | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 43 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 44 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 45 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 47 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 48 | aufgehoben | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 49 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+| Art. 50 | geändert | 06.06.2011 | 16.11.2011 | 2011_123 |
+
+[^1]: Datum des Inkrafttretens: 1. Januar 1998 (ABl 1998/6).
