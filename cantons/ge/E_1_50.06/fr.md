@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 50.06"
 title: "Règlement sur le tarif des émoluments du registre foncier et de la mensuration officielle"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/179953/fr"
+version: "2011-11-17"
+source: "https://www.lexfind.ch/tolv/179954/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31886"
 format: "pdf"
 ---
@@ -85,9 +85,11 @@ a) les frais de l'opération sont à la charge de l'Etat de Genève;
 b) les frais de l'opération, reconnue d'intérêt public par le Conseil d'Etat ou le département chargé de la surveillance des communes, sont à la charge d'une commune du canton
 de Genève;
 c) les frais de l'opération sont à la charge d'une institution reconnue, de par la loi, d'utilité publique;
-d) l'opération a, compte tenu de son but d'utilité publique, fait l'objet d'une décision d'exonération fiscale totale;
+d) l'opération a, compte tenu de son but d'utilité publique ou cultuel, fait l'objet d'une décision d'exonération fiscale totale; (1)
 e) l'opération est déterminée par des améliorations du sol au sens de la loi sur les améliorations foncières, du 5 juin 1987.
-2 La justification de l'exonération doit figurer dans l'acte ou y être annexée.
+2 Pour les opérations qui, compte tenu de leur but d'utilité publique ou cultuel, ont fait l'objet d'une exonération fiscale partielle, le registre foncier applique une exonération partielle au
+même prorata.(1)
+3 La justification de l'exonération doit figurer dans l'acte ou y être annexée. (1)
 Art. 10 Rapports
 Pour le terme de chaque législature, les départements compétents adressent au Conseil d'Etat un rapport sur l'application du présent règlement, mettant notamment en évidence leurs
 observations en matière de couverture des coûts, d'équivalence et d'efficience administrative.
@@ -99,6 +101,19 @@ a) le règlement fixant le tarif des émoluments du registre foncier, du 7 septe
 b) le règlement fixant le tarif des émoluments du service de la mensuration officielle, du 13 décembre 2006.
 Art. 12 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er juillet 2011.
+Art. 13(1) Disposition transitoire
+Modification du 9 novembre 2011
+
+1 Demeurent réservées les conventions suivantes, venant à échéance au 31 décembre 2014 :
+
+a) convention signée le 16 juin 1995 par l'Etat de Genève et la Ville de Genève, concernant le financement partiel de la digitalisation des plans cadastraux des mensurations
+semi-graphiques;
+b) convention signée respectivement en décembre 1995 et janvier 1996 par l'Etat de Genève et l'Association des communes genevoises, concernant le financement partiel de la
+digitalisation des plans cadastraux des mensurations semi-graphiques et l'acquisition des données numériques de la base de données cadastrales.
+2 A la demande du requérant, le règlement fixant le tarif des émoluments du registre foncier, du 7 septembre 1988, abrogé par l'article 11, lettre a, demeure applicable aux réquisitions
+déposées au journal avant le 1er avril 2011.
+3 La demande est adressée par le requérant au registre foncier dans les 30 jours à compter de la notification du bordereau ou à compter de l'entrée en vigueur de la présente
+disposition.
 
 RSG
 
@@ -108,10 +123,17 @@ E 1 50.06
 
 R sur le tarif des émoluments du registre foncier et de la mensuration officielle
 
-Modification : néant
-
 Date d'adoption
-22.06.2011
 
 Entrée en vigueur
+
+22.06.2011
+
 01.07.2011
+
+09.11.2011
+
+17.11.2011
+
+Modifications :
+1. n. : (d. : 9/2 >> 9/3) 9/2, 13; n.t. : 9/1d
