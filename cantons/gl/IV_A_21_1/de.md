@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV A/21/1"
 title: "Kirchenordnung für die Evangelisch-Reformierte Landeskirche des Kantons Glarus"
 lang: "de"
-version: "2010-11-18"
-source: "https://www.lexfind.ch/tolv/33013/de"
+version: "2011-11-17"
+source: "https://www.lexfind.ch/tolv/33014/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6749"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV A/21/1
 Kirchenordnung für die Evangelisch Reformierte
 Landeskirche des Kantons Glarus
-Vom 24. Januar 1991 (Stand 18. November 2010)
+Vom 24. Januar 1991 (Stand 17. November 2011)
 
 (Beschlossen an der ausserordentlichen Synode vom 24. Januar 1991)
 
@@ -224,12 +224,13 @@ Mittel und Formen, die der aktiven Mitwirkung der Jugendlichen Raum geben, sind 
 3
 Es ist darauf zu achten, dass die Jugendlichen lernen, mit liturgischen Formen umzugehen und solche mitzugestalten.
 Art. 20 *
-1
 
 Angebot
 
-Der Jugendgottesdienst wird für das 6., 7. und 8. Schuljahr angeboten.
+1
 
+Der Jugendgottesdienst wird in der 6. Klasse und in der 1. und 2. Klasse
+Sekundarstufe I (Oberschule, Realschule, Sekundarschule, Gymnasium Unterstufe) durchgeführt. *
 Art. 21 *
 
 Besuchspflicht
@@ -253,16 +254,16 @@ Art. 23
 Zuständigkeit
 
 Für den Kindergottesdienst werden Mitarbeiterinnen und Mitarbeiter eingesetzt.
-2
-Für ihre Vorbereitung ist der Pfarrer oder die Pfarrerin verantwortlich.
-Grundlage ist der Stoffplan des Deutschschweizerischen Sonntagschulverbandes.
+
 4
 
 IV A/21/1
+2
+
+Für ihre Vorbereitung ist der Pfarrer oder die Pfarrerin verantwortlich.
+Grundlage ist der Stoffplan des Deutschschweizerischen Sonntagschulverbandes.
 3
-
 Die Mitarbeiterinnen und Mitarbeiter haben Anrecht auf Weiterbildung.
-
 1.1.2. Kirchliche Handlungen
 1.1.2.1. Taufe
 Art. 24
@@ -318,7 +319,6 @@ Anmeldung
 1
 
 Die Taufe ist möglichst frühzeitig anzumelden. Der Pfarrer oder die Pfarrerin führt mit den Eltern des Kindes ein Taufgespräch.
-
 5
 
 IV A/21/1
@@ -712,7 +712,9 @@ Visitation
 
 1
 
-Für die regelmässige Visitation des kirchlichen Unterrichts in den Kirchgemeinden sind die örtlichen Kirchenräte verantwortlich. Der kantonale Kirchenrat erlässt dazu ein Reglement.
+Für die regelmässige Visitation des Unterrichts in den Kirchgemeinden sind
+die örtlichen Kirchenräte verantwortlich. Der kantonale Kirchenrat erlässt
+dazu ein Reglement. *
 1.2.2. Religionsunterricht
 Art. 68
 
@@ -720,50 +722,50 @@ Umfang
 
 1
 
-Der kirchliche Unterricht wird während fünf Jahren zwischen dem 2. und
-8. Schuljahr erteilt.
+Der Unterricht beginnt einheitlich mit dem 1. Schuljahr und dauert bis und
+mit 1. Klasse Sekundarstufe I, und zwar wie folgt: 1. bis 4. Klasse: je 40 Lek tionen pro Jahr; 5. und 6. Klasse: je 20 Lektionen pro Jahr; 1. Klasse Sekun darstufe I: 40 Lektionen pro Jahr. *
+
+11
+
+IV A/21/1
 Art. 69
 
 Aufgabe
 
 1
 
-Der kirchliche Unterricht in den ersten drei Jahren soll das Kind mit dem
-kirchlichen Leben und den biblischen Geschichten vertraut machen.
-11
-
-IV A/21/1
+Der Unterricht soll das Kind mit dem kirchlichen Leben und den biblischen
+Geschichten vertraut machen und vermittelt Kenntnisse aus der Bibel, der
+Kirchen- und Religionsgeschichte. Er nimmt dabei auf Lebensfragen Bezug.
+Die Inhalte sind so darzubieten, dass die altersspezifischen Bedürfnisse der
+Kinder Beachtung finden. *
 2
-
-Der kirchliche Unterricht in den letzten beiden Jahren vermittelt Kenntnisse
-aus der Bibel, der Kirchen- und Religionsgeschichte. Er nimmt dabei auf
-Lebensfragen Bezug. Die Inhalte sind so darzubieten, dass die altersspezifischen Bedürfnisse der Jugendlichen Beachtung finden.
+…… *
 Art. 70
 
 Organisation
 
 1
 
-Der Unterricht umfasst pro Unterrichtsjahr insgesamt 40 Lektionen. Er soll
-wenn möglich innerhalb des Stundenplanes der Schule erteilt werden.
+…… *
 2
-Der Unterricht wird von einem Pfarrer, einer Pfarrerin oder einer anderen,
-speziell ausgebildeten Person erteilt.
+Der Unterricht wird von einer Pfarrperson oder einer anderen, speziell ausgebildeten Person erteilt. *
 3
 Der Unterrichtsstoff wird in einem Lehrplan festgelegt.
 4
-Kirchgemeinden, die Teile des Unterrichtspensums in anderer Form und
-ausserhalb des schulischen Rahmens erfüllen wollen, haben dem kantonalen Kirchenrat vorgängig ein Konzept zur Genehmigung vorzulegen. Die Kriterien, denen dieses Konzept zu genügen hat, werden in einem Reglement
-festgelegt.
+Der Unterricht kann in Einzel- oder Doppellektionen sowie im Rahmen von
+Projekten und Lagern durchgeführt werden. *
+5
+Kann der Unterricht, insbesondere bei Projektarbeit, nicht besucht werden,
+so ist dieser in geeigneter Form, eventuell in einer anderen Kirchgemeinde,
+zu kompensieren. *
 Art. 71
 
 Fachliche Begleitung
 
 1
 
-Der kantonale Kirchenrat beauftragt eine fachlich ausgewiesene Person
-mit der Beratung und Begleitung der Kirchgemeinden im Umgang mit neuen
-Organisations- und Gestaltungsformen sowie mit den Fragen der Koordination.
+Der kantonale Kirchenrat berät und begleitet die Kirchgemeinden bei Organisations- und Gestaltungsformen sowie bei Fragen der Koordination. *
 1.2.3. Konfirmandenunterricht und Konfirmation
 1.2.3.1 Konfirmandenunterricht
 Art. 72
@@ -773,8 +775,7 @@ Aufgabe
 1
 
 Der Konfirmandenunterricht führt in ein tieferes Verständnis des gelebten
-Glaubens ein. Er fördert den Sinn für Gemeinschaft, macht Mut zum Glauben und Beten und schafft Gelegenheit zu helfendem Handeln. Er begleitet
-die Jugendlichen in einer wichtigen Lebensphase.
+Glaubens ein. Er fördert den Sinn für Gemeinschaft, macht Mut zum Glauben und Beten und schafft Gelegenheit zu helfendem Handeln. *
 Art. 73 *
 1
 
@@ -850,24 +851,21 @@ Voraussetzungen
 Voraussetzungen zur Konfirmation sind:
 a.
 in der Regel die Taufe;
-b.
-Besuch des kirchlichen Unterrichts während fünf Jahren zwischen
-dem 2. und 8. Schuljahr oder einer entsprechenden kirchlichen Unterweisung;
+b. * Besuch des kirchlichen Unterrichts oder einer entsprechenden kirchlichen Unterweisung;
 c.
 Besuch von Jugendgottesdiensten;
 d.
 Besuch des Konfirmandenunterrichts;
-
+e.
+Besuch gottesdienstlicher Feiern und anderer kirchlicher Veranstaltungen während des Konfirmandenjahres.
 13
 
 IV A/21/1
-Besuch gottesdienstlicher Feiern und anderer kirchlicher Veranstaltungen während des Konfirmandenjahres.
 2
+
 Der obligatorische Umfang des Besuchs von Veranstaltungen nach den
 Buchstaben c–e wird durch ein Reglement des kantonalen Kirchenrates in
-Absprache mit dem Pfarrkonvent und den Präsidien der örtlichen Kirchgemeinden bestimmt.
-e.
-
+Absprache mit dem Pfarrkonvent und den Präsidien der Kirchenräte bestimmt. *
 Art. 81
 
 Fehlende Taufe
@@ -919,6 +917,7 @@ zur Bewältigung besonderer Lebenssituationen;
 c.
 zur Auseinandersetzung mit aktuellen Zeitfragen im Spannungsfeld
 von Leben und Glauben.
+
 14
 
 IV A/21/1
@@ -2097,9 +2096,10 @@ Einzelheiten regelt der kantonale Kirchenrat in einem Reglement.
 Art. 176 * Vertiefte Weiterbildung und Langzeitweiterbildung
 1
 
-Für die Berechnung des Anrechts auf vertiefte Weiterbildung oder Langzeitweiterbildung wird die Anstellungszeit von Pfarrerinnen und Pfarrern in
-einen Zehn-Jahres-Zyklus eingeteilt. Der Zyklus beginnt nach einer allfälligen fünfjährigen WEA-Zeit. Ein erneuter Zehn-Jahres-Zyklus beginnt erst
-nach Beendigung der vertieften Weiterbildung oder der Langzeitweiterbildung.
+Für die Berechnung des Anrechts auf vertiefte Weiterbildung oder
+Langzeitweiterbildung wird die Anstellungszeit von Pfarrerinnen und Pfarrern in einen Zehn-Jahres-Zyklus eingeteilt. Der Zyklus beginnt nach einer
+allfälligen fünfjährigen WEA-Zeit. Ein erneuter Zehn-Jahres-Zyklus beginnt
+erst nach Beendigung der vertieften Weiterbildung oder der Langzeitweiterbildung.
 2
 Mit Beginn des zehnten Jahres im Dienst der Glarner Kirche besteht die
 einmalige Möglichkeit für eine vertiefte Weiterbildung. Diese umfasst maximal vier Monate oder 17 Wochen. Wird eine vertiefte Weiterbildung bezogen, kann kein Anrecht auf zusätzliche kurze Weiterbildung geltend gemacht
@@ -2230,8 +2230,7 @@ Auftrag
 1
 
 Der Organist oder die Organistin ist für die Pflege des Gemeindegesangs
-und die liturgische Gestaltung des Gottesdienstes mitverantwortlich. In
-Zusammenarbeit mit Pfarramt und Kirchenrat fördern sie musikalische Veranstaltungen in der Kirchgemeinde.
+und die liturgische Gestaltung des Gottesdienstes mitverantwortlich. In Zusammenarbeit mit Pfarramt und Kirchenrat fördern sie musikalische Veranstaltungen in der Kirchgemeinde.
 Art. 189
 
 Chor- und Kantoreileitung
@@ -2933,12 +2932,16 @@ erfolgt durch den kantonalen Kirchenrat. *
 IV A/21/1
 3. Schlussbestimmung
 Art. 239
-1
 
 Inkrafttreten
 
+1
+
 Diese Kirchenordnung tritt mit der Genehmigung durch die Synode und
 nach unbenütztem Ablauf der Referendumsfrist, beziehungsweise nach Gutheissung durch die Aktivbürgerschaft, in Kraft. Sie ersetzt die Kirchenordnung von 1950. Mit ihrem Inkrafttreten werden alle dazu in Widerspruch stehenden kirchlichen Erlasse aufgehoben.
+
+Übergangsbestimmung zu dem an der Herbst-Synode 2011 beschlossenen
+Unterrichtskonzept: Einführung Schuljahr 2012/2013; gültig für in die 1. Klasse Eintretende; Unterrichtsbeginn Basisstufe im 3. Jahr.
 
 50
 
@@ -3738,7 +3741,150 @@ eingefügt
 
 -
 
+17.11.2011
+
+17.11.2011
+
+Art. 20 Abs. 1
+
+geändert
+
+SBE 2013 31
+
 52
+
+IV A/21/1
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+SBE Fundstelle
+
+17.11.2011
+
+17.11.2011
+
+Art. 67 Abs. 1
+
+geändert
+
+SBE 2013 31
+
+17.11.2011
+
+17.11.2011
+
+Art. 68 Abs. 1
+
+geändert
+
+SBE 2013 31
+
+17.11.2011
+
+17.11.2011
+
+Art. 69 Abs. 1
+
+geändert
+
+SBE 2013 31
+
+17.11.2011
+
+17.11.2011
+
+Art. 69 Abs. 2
+
+aufgehoben
+
+SBE 2013 31
+
+17.11.2011
+
+17.11.2011
+
+Art. 70 Abs. 1
+
+aufgehoben
+
+SBE 2013 31
+
+17.11.2011
+
+17.11.2011
+
+Art. 70 Abs. 2
+
+geändert
+
+SBE 2013 31
+
+17.11.2011
+
+17.11.2011
+
+Art. 70 Abs. 4
+
+geändert
+
+SBE 2013 31
+
+17.11.2011
+
+17.11.2011
+
+Art. 70 Abs. 5
+
+eingefügt
+
+SBE 2013 31
+
+17.11.2011
+
+17.11.2011
+
+Art. 71 Abs. 1
+
+geändert
+
+SBE 2013 31
+
+17.11.2011
+
+17.11.2011
+
+Art. 72 Abs. 1
+
+geändert
+
+SBE 2013 31
+
+17.11.2011
+
+17.11.2011
+
+Art. 80 Abs. 1, b.
+
+geändert
+
+SBE 2013 31
+
+17.11.2011
+
+17.11.2011
+
+Art. 80 Abs. 2
+
+geändert
+
+SBE 2013 31
+
+53
 
 IV A/21/1
 
@@ -3813,6 +3959,16 @@ totalrevidiert
 
 -
 
+Art. 20 Abs. 1
+
+17.11.2011
+
+17.11.2011
+
+geändert
+
+SBE 2013 31
+
 Art. 21
 
 04.11.1999
@@ -3853,6 +4009,106 @@ totalrevidiert
 
 -
 
+Art. 67 Abs. 1
+
+17.11.2011
+
+17.11.2011
+
+geändert
+
+SBE 2013 31
+
+Art. 68 Abs. 1
+
+17.11.2011
+
+17.11.2011
+
+geändert
+
+SBE 2013 31
+
+Art. 69 Abs. 1
+
+17.11.2011
+
+17.11.2011
+
+geändert
+
+SBE 2013 31
+
+Art. 69 Abs. 2
+
+17.11.2011
+
+17.11.2011
+
+aufgehoben
+
+SBE 2013 31
+
+Art. 70 Abs. 1
+
+17.11.2011
+
+17.11.2011
+
+aufgehoben
+
+SBE 2013 31
+
+Art. 70 Abs. 2
+
+17.11.2011
+
+17.11.2011
+
+geändert
+
+SBE 2013 31
+
+Art. 70 Abs. 4
+
+17.11.2011
+
+17.11.2011
+
+geändert
+
+SBE 2013 31
+
+Art. 70 Abs. 5
+
+17.11.2011
+
+17.11.2011
+
+eingefügt
+
+SBE 2013 31
+
+Art. 71 Abs. 1
+
+17.11.2011
+
+17.11.2011
+
+geändert
+
+SBE 2013 31
+
+Art. 72 Abs. 1
+
+17.11.2011
+
+17.11.2011
+
+geändert
+
+SBE 2013 31
+
 Art. 73
 
 04.11.1999
@@ -3882,6 +4138,26 @@ Art. 80
 totalrevidiert
 
 -
+
+Art. 80 Abs. 1, b.
+
+17.11.2011
+
+17.11.2011
+
+geändert
+
+SBE 2013 31
+
+Art. 80 Abs. 2
+
+17.11.2011
+
+17.11.2011
+
+geändert
+
+SBE 2013 31
 
 Art. 101 Abs. 1, e.
 
@@ -3992,6 +4268,19 @@ Art. 143a
 eingefügt
 
 -
+
+54
+
+IV A/21/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
 
 Art. 144 Abs. 2, g.
 
@@ -4122,19 +4411,6 @@ Art. 173 Abs. 2, c.
 geändert
 
 -
-
-53
-
-IV A/21/1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 175
 
@@ -4416,6 +4692,19 @@ geändert
 
 -
 
+55
+
+IV A/21/1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 217 Abs. 3, n.
 
 03.06.2010
@@ -4536,4 +4825,4 @@ geändert
 
 -
 
-54
+56
