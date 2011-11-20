@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Internationales Übereinkommen vom 14. Juni 1983 über das Harmonisierte System zur Bezeichnung und Codierung der Waren (mit Anhang)"
 lang: "de"
-version: "2008-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20081024/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20081024-de-pdf-a.pdf"
+version: "2011-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20111121/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20111121-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 10. Juni 19862
 Schweizerische Ratifikationsurkunde hinterlegt am 22. September 1987
 In Kraft getreten für die Schweiz am 1. Januar 1988
 
-(Stand am 1. Januar 2009)
+(Stand am 21. November 2011)
 
 Präambel
 Die Vertragsparteien dieses unter den Auspizien des Rates für die Zusammenarbeit
@@ -109,8 +109,7 @@ d)
 «kombinierte Tarif- und Statistiknomenklatur»: eine kombinierte, die Tarifnomenklatur und die Statistiknomenklaturen vereinende Nomenklatur, die
 durch die Vertragspartei zum Zweck der Deklaration von Waren bei der Einfuhr rechtlich vorgeschrieben ist;
 
-Harmonisiertes System zur Bezeichnung und Codierung der Waren –
-Internationales Übereinkommen
+Harmonisiertes System zur Bezeichnung und Codierung der Waren
 
 0.632.11
 
@@ -175,7 +174,8 @@ c)
 Zolltarife
 
 Keine Bestimmung dieses Artikels verpflichtet eine Vertragspartei, die Unternummern des Harmonisierten Systems in ihrer Tarifnomenklatur zu verwenden, sofern sie den vorstehend unter a) 1), a) 2) und a) 3) aufgeführten
-Verpflichtungen in einer kombinierten Tarif- und Statistiknomenklatur nachkommt.
+Verpflichtungen in einer kombinierten Tarif- und Statistiknomenklatur
+nachkommt.
 
 2. Bei Erfüllung der in Absatz 1 Buchstabe a) dieses Artikels genannten Verpflichtungen kann jede Vertragspartei die Textanpassungen vornehmen, die unerlässlich
 sind, um dem Harmonisierten System im Hinblick auf die nationale Gesetzgebung
@@ -204,8 +204,7 @@ dieses Artikels für eine teilweise Anwendung des Harmonisierten Systems entsche
 
 4
 
-Harmonisiertes System zur Bezeichnung und Codierung der Waren –
-Internationales Übereinkommen
+Harmonisiertes System zur Bezeichnung und Codierung der Waren
 
 0.632.11
 
@@ -314,8 +313,7 @@ Teil der betreffenden Vorschläge zur erneuten Prüfung an den Ausschuss zurück
 
 6
 
-Harmonisiertes System zur Bezeichnung und Codierung der Waren –
-Internationales Übereinkommen
+Harmonisiertes System zur Bezeichnung und Codierung der Waren
 
 0.632.11
 
@@ -420,22 +418,20 @@ Anwendung durch abhängige Gebiete
 Übereinkommen auf alle oder gewisse in der Notifikation aufgeführten Gebiete
 erstreckt, für deren internationale Beziehungen er verantwortlich ist. Diese Notifikation wird am 1. Januar wirksam, der innerhalb einer Frist von mindestens zwölf
 Monaten und höchstens vierundzwanzig Monaten auf das Datum folgt, an welchem
-der Generalsekretär sie erhält, sofern nicht ein früheres Datum darin bezeichnet ist.
+der Generalsekretär sie erhält, sofern nicht ein früheres Datum darin bezeichnet
 
 5
 
 8
 
 Fassung gemäss Art. 1 des Änderungsprot. vom 24. Juni 1986, in Kraft für die Schweiz
-seit 1. Jan. 1988 (SR 0.632.111).
+seit 1. Jan. 1988 (AS 1987 2699).
 
-Harmonisiertes System zur Bezeichnung und Codierung der Waren –
-Internationales Übereinkommen
+Harmonisiertes System zur Bezeichnung und Codierung der Waren
 
 0.632.11
 
-Dieses Übereinkommen kann jedoch auf diese Gebiete nicht angewendet werden,
-bevor es für den betreffenden Staat in Kraft getreten ist.
+ist. Dieses Übereinkommen kann jedoch auf diese Gebiete nicht angewendet werden, bevor es für den betreffenden Staat in Kraft getreten ist.
 2. Dieses Übereinkommen findet auf das bezeichnete Gebiet keine Anwendung
 mehr ab dem Datum, an welchem die internationalen Beziehungen dieses Gebietes
 nicht mehr unter die Verantwortlichkeit der Vertragspartei gestellt sind oder an
@@ -567,8 +563,7 @@ Nationen registriert.
 
 SR 0.120
 
-Harmonisiertes System zur Bezeichnung und Codierung der Waren –
-Internationales Übereinkommen
+Harmonisiertes System zur Bezeichnung und Codierung der Waren
 
 0.632.11
 
@@ -601,10 +596,9 @@ Eidgenössischen Zollverwaltung, 3003 Bern, bezogen werden.
 
 0.632.11
 
-Harmonisiertes System zur Bezeichnung und Codierung der Waren –
-Internationales Übereinkommen
+Harmonisiertes System zur Bezeichnung und Codierung der Waren
 
-Geltungsbereich am 1. Januar 20098
+Geltungsbereich am 21. November 20118
 Vertragsstaaten
 
 Ratifikation
@@ -617,7 +611,9 @@ Inkrafttreten
 Ägypten
 Algerien
 Andorra
+Angola
 Argentinien
+Armenien
 Aserbaidschan
 Äthiopien
 Australien
@@ -638,10 +634,10 @@ Côte d’Ivoire
 Dänemark
 Deutschland
 Dominikanische Republik
+Ecuador
 Eritrea
 Estland
-Europäische Gemeinschaft
-(EG/EU/EWG)
+Europäische Union
 Fidschi
 Finnland
 Frankreich
@@ -649,8 +645,6 @@ Französisch Polynesien
 Neukaledonien
 St. Pierre und Miquelon
 Wallis und Futuna
-Gabun
-Ghana
 
 27. Mai
 1999 B
@@ -658,8 +652,12 @@ Ghana
 1991
 11. Juli
 2006 B
+4. April
+2011 B
 11. Januar
 1994
+5. Januar
+2009 B
 7. Juli
 2000
 1. März
@@ -691,15 +689,31 @@ Ghana
 22. September 1987
 22. September 1987
 7. September 2006 B
+22. Oktober
+2008 B
 17. Januar
 2003 B
 26. Mai
 1993 B
+22. September 1987
+23. Dezember 1997 B
+22. September 1987
+22. September 1987
+20. April
+1988
+20. April
+1988
+20. April
+1988
+24. Mai
+1989
 
 1. Januar
 1. Januar
 1. August
+1. Januar
 11. Januar
+1. Januar
 7. Juli
 1. März
 1. Januar
@@ -720,13 +734,26 @@ Ghana
 1. Januar
 1. Januar
 1. Januar
+1. Januar
 17. Januar
 1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. April
+
+8
 
 2000
 1992
 2006
+2013
 1994
+2011
 2000
 1995
 1988
@@ -747,37 +774,9 @@ Ghana
 1988
 1988
 2008
+2010
 2003
 1995
-
-22. September 1987
-23. Dezember 1997 B
-22. September 1987
-22. September 1987
-20. April
-1988
-20. April
-1988
-20. April
-1988
-24. Mai
-1989
-7. Juli
-2000
-29. Juni
-2007
-
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. Januar
-1. April
-1. Januar
-1. Januar
-
 1988
 1998
 1988
@@ -786,13 +785,10 @@ Ghana
 1988
 1988
 1989
-2002
-2009
 
-8
-
+AS 1987 2697, 1989 387, 1990 1606, 2002 4080, 2005 767 und 2012 379.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -809,6 +805,9 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Gabun
+Georgien
+Ghana
 Griechenland
 Guinea
 Haiti
@@ -840,6 +839,7 @@ Kuwait
 Lesotho
 Lettland
 Libanon
+Liberia
 Libyen
 Litauen
 Luxemburg
@@ -848,11 +848,13 @@ Malawi
 Malaysia
 Malediven
 Mali
-Malta
-Marokko
-Mauretanien
-Mauritius
 
+7. Juli
+2000
+27. März
+2009 B
+29. Juni
+2007
 15. Juli
 1988
 23. September 1997
@@ -904,6 +906,8 @@ Mauritius
 1996 B
 3. Mai
 1996 B
+26. Juni
+2010
 17. Mai
 1993 B
 20. Juni
@@ -918,14 +922,13 @@ Mauritius
 2000
 15. Juni
 1994 B
-20. Dezember 1989 B
-27. Februar
-1992
-3. April
-2001 B
-10. Juni
-1985 U
 
+1. Januar
+2002
+1. Januar
+2011
+1. Januar
+2009
 1. Januar
 1990
 1. Januar
@@ -988,6 +991,8 @@ Mauritius
 3. Mai
 1996
 1. Januar
+2011
+1. Januar
 1995
 1. Januar
 1995
@@ -1003,21 +1008,12 @@ Mauritius
 2002
 1. Januar
 1995
-1. Januar
-1990
-1. Juli
-1992
-1. Januar
-2003
-1. Januar
-1988
 
 14
 
 0.632.11
 
-Harmonisiertes System zur Bezeichnung und Codierung der Waren –
-Internationales Übereinkommen
+Harmonisiertes System zur Bezeichnung und Codierung der Waren
 
 Vertragsstaaten
 
@@ -1028,6 +1024,10 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Malta
+Marokko
+Mauretanien
+Mauritius
 Mazedonien
 Mexiko
 Moldau
@@ -1057,7 +1057,7 @@ Saudi-Arabien
 Schweden
 Schweiz
 Senegal
-Serbien und Montenegro
+Serbien
 Simbabwe
 Singapur
 Slowakei
@@ -1067,10 +1067,14 @@ Sri Lanka
 Sudan
 Südafrika
 Swasiland
-Syrien
-Tadschikistan
-Tansania
 
+20. Dezember 1989 B
+27. Februar
+1992
+3. April
+2001 B
+10. Juni
+1985 U
 31. März
 1995 B
 6. September 1991 B
@@ -1128,12 +1132,15 @@ Tansania
 10. Dezember 1993 B
 25. November 1987
 26. November 1985 U
-12. November 2007 B
-6. Juli
-2005 B
-24. Januar
-2008 B
 
+1. Januar
+1990
+1. Juli
+1992
+1. Januar
+2003
+1. Januar
+1988
 31. März
 1995
 14. Februar
@@ -1210,12 +1217,6 @@ Tansania
 1988
 1. Januar
 1988
-1. Januar
-2009
-1. Januar
-2007
-1. Januar
-2008
 15
 
 0.632.11
@@ -1231,6 +1232,9 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Syrien
+Tadschikistan
+Tansania
 Thailand
 Togo
 Tschad
@@ -1252,6 +1256,11 @@ Vietnam
 Zentralafrikanische Republik
 Zypern
 
+12. November 2007 B
+6. Juli
+2005 B
+24. Januar
+2008 B
 16. Dezember 1991 B
 12. Februar
 1990 B
@@ -1284,6 +1293,12 @@ Zypern
 21. März
 1994 B
 
+1. Januar
+2009
+1. Januar
+2007
+1. Januar
+2008
 1. Januar
 1993
 1. Januar
