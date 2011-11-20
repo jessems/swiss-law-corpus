@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Convenzione internazionale del 14 giugno 1983 sul Sistema armonizzato di designazione e di codificazione delle merci (con all.)"
 lang: "it"
-version: "2008-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20081024/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20081024-it-pdf-a.pdf"
+version: "2011-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20111121/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20111121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 10 giugno 19862
 Strumenti di ratificazione depositati dalla Svizzera il 22 settembre 1987
 Entrata in vigore per la Svizzera il 1° gennaio 1988
 
-(Stato 1° gennaio 2009)
+(Stato 21 novembre 2011)
 
 Preambolo
 Le Parti contraenti della presente Convenzione, elaborata sotto gli auspici
@@ -65,9 +65,7 @@ la più stretta correlazione tra le statistiche del commercio d’importazione e
 d’esportazione, da un lato, e le statistiche di produzione, dall’altro,
 considerando che si deve mantenere una stretta correlazione tra il sistema armonizzato
 e la classificazione tipo per il commercio internazionale (CTC1) delle Nazioni Unite,
-considerando che è opportuno rispondere alle esigenze suddette mediante una
-nomenclatura tariffaria e statistica combinata che possa essere utilizzata dai vari
-operatori del commercio internazionale,
+considerando che è opportuno rispondere alle esigenze suddette mediante una nomenclatura tariffaria e statistica combinata che possa essere utilizzata dai vari operatori del commercio internazionale,
 considerando che è importante garantire l’aggiornamento del sistema armonizzato in
 funzione dell’evoluzione delle tecniche e delle strutture del commercio internazionale,
 considerando i lavori già svolti in questo campo dal comitato del sistema armonizzato
@@ -91,8 +89,7 @@ a)
 per Sistema armonizzato di designazione e di codificazione delle merci, più
 avanti denominato Sistema armonizzato: la nomenclatura che comprende le
 voci, le sottovoci e i relativi codici numerici, le note di sezioni, di capitoli e di
-sottovoci, nonché le regole generali per l’interpretazione del Sistema
-armonizzato che figurano nell’allegato alla convenzione;
+sottovoci, nonché le regole generali per l’interpretazione del Sistema armonizzato che figurano nell’allegato alla convenzione;
 
 b)
 
@@ -106,8 +103,7 @@ commercio di importazione e d’esportazione;
 
 d)
 
-per nomenclatura tariffaria e statistica combinata: una nomenclatura che
-integra la nomenclatura tariffaria e le nomenclature statistiche giuridicamente
+per nomenclatura tariffaria e statistica combinata: una nomenclatura che integra la nomenclatura tariffaria e le nomenclature statistiche giuridicamente
 prescritte dalla Parte contraente ai fini della dichiarazione delle merci
 all’importazione;
 
@@ -118,12 +114,11 @@ consiglio di cooperazione doganale, fatta a Bruxelles il 15 dicembre 19504;
 
 RS 0.631.121.2
 
-Sistema armonizzato di designazione e di codificazione delle merci.
-Conv. internazionale
-
-0.632.11
+Sistema armonizzato di designazione e di codificazione delle merci
 
 f)
+
+0.632.11
 
 per Consiglio: il consiglio di cooperazione doganale citato al paragrafo e) che
 precede;
@@ -161,8 +156,7 @@ modificare la portata delle sezioni, dei capitoli, delle voci o delle sottovoci 
 
 b)
 
-ogni Parte contraente mette altresì a disposizione del pubblico le sue statistiche per il commercio d’importazione e d’esportazione conformemente al
-codice di sei cifre del sistema armonizzato oppure, su iniziativa di tale Parte
+ogni Parte contraente mette altresì a disposizione del pubblico le sue statistiche per il commercio d’importazione e d’esportazione conformemente al codice di sei cifre del sistema armonizzato oppure, su iniziativa di tale Parte
 contraente, oltre tale livello, sempreché tale pubblicazione non sia esclusa per
 motivi eccezionali, quali quelli attinenti al carattere riservato delle informazioni di ordine commerciale o alla sicurezza nazionale;
 
@@ -205,8 +199,7 @@ nessuna, o tutte le sottovoci a un trattino di una voce o nessuna. In tali casi 
 codice del sistema armonizzato che non è applicata vengono sostituite rispettivamente
 da «0» oppure da «00».
 4. Ogni Paese in via di sviluppo che opti per un’applicazione parziale del sistema
-armonizzato conformemente alle disposizioni del presente articolo, notifica al
-segretario generale, quando diventa Parte contraente, le sottovoci che non applicherà
+armonizzato conformemente alle disposizioni del presente articolo, notifica al segretario generale, quando diventa Parte contraente, le sottovoci che non applicherà
 alla data in cui la presente convenzione entrerà in vigore nei suoi confronti e notifica
 altresì le sottovoci che applica ulteriormente.
 5. Ogni Paese in via di sviluppo che opti per un’applicazione parziale del sistema
@@ -230,8 +223,7 @@ per tenere aggiornati i loro sistemi che hanno formato oggetto di una trasposizi
 
 4
 
-Sistema armonizzato di designazione e di codificazione delle merci.
-Conv. internazionale
+Sistema armonizzato di designazione e di codificazione delle merci
 
 0.632.11
 
@@ -283,8 +275,8 @@ formula raccomandazioni al fine di garantire un’interpretazione e un’applica
 
 d)
 
-riunisce e diffonde qualsiasi informazione relativa all’applicazione del
-sistema armonizzato;
+riunisce e diffonde qualsiasi informazione relativa all’applicazione del sistema armonizzato;
+
 5
 
 0.632.11
@@ -344,8 +336,7 @@ negoziati diretti tra le parti in causa.
 
 6
 
-Sistema armonizzato di designazione e di codificazione delle merci.
-Conv. internazionale
+Sistema armonizzato di designazione e di codificazione delle merci
 
 0.632.11
 
@@ -406,11 +397,12 @@ Entrata in vigore
 economiche, di cui al precedente articolo 11, l’hanno firmata senza riserva di ratifica,
 o hanno depositato i loro strumenti di ratifica o di adesione, ma non prima del
 1° gennaio 1988.
-
+2. Per ogni Stato o unione doganale o economica che firmi la presente convenzione
+senza riserva di ratifica, che la ratifichi o che vi aderisca, dopo che sia stato raggiunto
 5
 
 Nuovo testo giusta l’art. 1 del Prot. d’emendamento del 24 giu. 1986, entrato in vigore per
-la Svizzera dal 1° gen. 1988 (RS 0.632.111).
+la Svizzera dal 1° gen. 1988 (RU 1987 2699).
 
 7
 
@@ -418,8 +410,6 @@ la Svizzera dal 1° gen. 1988 (RS 0.632.111).
 
 Tariffa doganale
 
-2. Per ogni Stato o unione doganale o economica che firmi la presente convenzione
-senza riserva di ratifica, che la ratifichi o che vi aderisca, dopo che sia stato raggiunto
 il numero minimo richiesto al paragrafo 1 del presente articolo, la presente convenzione entra in vigore il 1° gennaio successivo al termine di dodici mesi, come minimo,
 e di ventiquattro mesi, come massimo, rispetto alla data in cui, senza precisare una
 data più ravvicinata, tale Stato o unione doganale o economica ha firmato la convenzione senza riserva di ratifica o ha depositato il suo strumento di ratifica o di adesione.
@@ -459,22 +449,20 @@ tale obiezione nel termine precisato al paragrafo 3 del presente articolo.
 3. Ogni emendamento raccomandato viene considerato come accettato allo scadere di
 un termine di sei mesi a decorrere dalla data in cui il segretario generale ha notificato
 detto emendamento, purché al termine di tale periodo non esista alcuna obiezione.
-
-8
-
-Sistema armonizzato di designazione e di codificazione delle merci.
-Conv. internazionale
-
-0.632.11
-
 4. Gli emendamenti accettati entrano in vigore per tutte le Parti contraenti a una delle
 date qui di seguito indicate:
 a)
 
+8
+
 qualora l’emendamento raccomandato venga notificato anteriormente
 al’1° aprile, il 1° gennaio del secondo anno successivo alla data di tale notifica; oppure
 
+Sistema armonizzato di designazione e di codificazione delle merci
+
 b)
+
+0.632.11
 
 qualora l’emendamento raccomandato venga notificato il 1° aprile o successivamente, il 1° gennaio del terzo anno successivo alla data di tale notifica.
 
@@ -527,11 +515,6 @@ le notifiche ricevute conformemente all’articolo 4;
 b)
 
 le firme, ratifiche i adesioni di cui all’articolo 12;
-9
-
-0.632.11
-
-Tariffa doganale
 
 c)
 
@@ -545,6 +528,12 @@ le notifiche ricevute conformemente all’articolo 14;
 e)
 
 le denunce ricevute conformemente all’articolo 15;
+
+9
+
+0.632.11
+
+Tariffa doganale
 
 f)
 
@@ -569,9 +558,8 @@ generale del Consiglio.
 In fede di che, i sottoscritti debitamente a ciò autorizzati hanno firmato la presente
 convenzione.
 Fatto a Bruxelles, addì 14 giugno 1983, in lingua francese e inglese, ciascuno dei due
-testi facenti ugualmente fede, in un unico esemplare che è depositato presso il
-segretario generale del Consiglio il quale ne trasmette copie certificate conformi a
-tutti gli Stati e a tutte le unioni doganali o economiche di cui all’articolo 11.
+testi facenti ugualmente fede, in un unico esemplare che è depositato presso il segretario generale del Consiglio il quale ne trasmette copie certificate conformi a tutti
+gli Stati e a tutte le unioni doganali o economiche di cui all’articolo 11.
 (Seguono le firme)
 
 6
@@ -580,11 +568,9 @@ tutti gli Stati e a tutte le unioni doganali o economiche di cui all’articolo 
 
 RS 0.120
 
-Sistema armonizzato di designazione e di codificazione delle merci.
-Conv. internazionale
+Sistema armonizzato di designazione e di codificazione delle merci
 
 0.632.11
-
 Allegato7
 
 Nomenclatura del Sistema armonizzato
@@ -601,7 +587,7 @@ a parte possono essere ottenute presso l’Amministrazione federale delle Dogane
 
 Tariffa doganale
 
-Campo d'applicazione il 1° gennaio 20098
+Campo d’applicazione il 21 novembre 20118
 Stati partecipanti
 
 Ratifica
@@ -611,8 +597,10 @@ di ratificazione (F)
 
 Algeria
 Andorra
+Angola
 Arabia Saudita
 Argentina
+Armenia
 Australia
 Austria
 Azerbaigian
@@ -637,21 +625,21 @@ Cile
 Cina
 Cipro
 Colombia
-Comunità europea (CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
-Côte d'Ivoire
+Côte d’Ivoire
 Croazia
 Cuba
 Danimarca
 Dominicana, Repubblica
-Egitto
 
 24 ottobre
 11 luglio
+4 aprile
 10 marzo
 11 gennaio
+5 gennaio
 22 settembre
 22 settembre
 7 luglio
@@ -676,7 +664,6 @@ Egitto
 23 giugno
 21 marzo
 21 ottobre
-22 settembre
 27 marzo
 10 novembre
 27 novembre
@@ -685,7 +672,6 @@ Egitto
 3 novembre
 22 settembre
 7 settembre
-27 maggio
 
 8
 
@@ -695,8 +681,10 @@ Entrata in vigore
 
 1991
 2006 A
+2011 A
 1988
 1994
+2009 A
 1987
 1987
 2000
@@ -721,7 +709,6 @@ Entrata in vigore
 1992 A
 1994 A
 2002 A
-1987
 2007 A
 1987
 1987
@@ -730,12 +717,13 @@ Entrata in vigore
 1995 A
 1987
 2006 A
-1999 A
 
 1° gennaio
 1° agosto
 1° gennaio
+1° gennaio
 11 gennaio
+1° gennaio
 1° gennaio
 1° gennaio
 7 luglio
@@ -764,17 +752,17 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 1° gennaio
-1° gennaio
 29 settembre
-1° gennaio
 1° gennaio
 1° gennaio
 1° gennaio
 
 1992
 2006
+2013
 1990
 1994
+2011
 1988
 1988
 2000
@@ -799,7 +787,6 @@ Entrata in vigore
 1993
 1994
 2002
-1988
 2009
 1988
 1988
@@ -808,15 +795,14 @@ Entrata in vigore
 1997
 1988
 2008
-2000
 
+RU 1987 2697, 1989 387, 1990 1606, 2002 4080, 2005 767, 2009 67 e 2012 379.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 0.632.11
 
-Sistema armonizzato di designazione e di codificazione delle merci.
-Conv. internazionale
+Sistema armonizzato di designazione e di codificazione delle merci
 
 Stati partecipanti
 
@@ -825,6 +811,8 @@ Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
+Ecuador
+Egitto
 Emirati Arabi Uniti
 Eritrea
 Estonia
@@ -838,6 +826,7 @@ Nuova Caledonia
 Polinesia francese
 St. Pierre e Miquelon
 Gabon
+Georgia
 Germania
 Ghana
 Giappone
@@ -859,16 +848,16 @@ Kuwait
 Lesotho
 Lettonia
 Libano
+Liberia
 Libia
 Lituania
 Lussemburgo
 Macedonia
 Madagascar
 Malawi
-Malaysia
-Maldive
-Mali
 
+22 ottobre
+27 maggio
 27 giugno
 17 gennaio
 26 maggio
@@ -882,6 +871,7 @@ Mali
 20 aprile
 20 aprile
 7 luglio
+27 marzo
 22 settembre
 29 giugno
 22 giugno
@@ -903,18 +893,18 @@ Mali
 12 dicembre
 4 gennaio
 3 maggio
+26 giugno
 17 maggio
 20 giugno
 11 luglio
 31 marzo
 22 dicembre
 25 ottobre
-15 dicembre
-7 luglio
-15 giugno
 
 Entrata in vigore
 
+2008 A
+1999 A
 2002 A
 2003 A
 1993 A
@@ -928,6 +918,7 @@ Entrata in vigore
 1988
 1988
 2000
+2009 A
 1987
 2007
 1987 A
@@ -949,16 +940,16 @@ Entrata in vigore
 1985 F
 1996 A
 1996 A
+2010
 1993 A
 1994 A
 1988
 1995 A
 1987
 1988 A
-1987 A
-2000
-1994 A
 
+1° gennaio
+1° gennaio
 1° luglio
 17 gennaio
 1° gennaio
@@ -968,6 +959,7 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 1° aprile
+1° gennaio
 1° gennaio
 1° gennaio
 1° gennaio
@@ -995,14 +987,14 @@ Entrata in vigore
 3 maggio
 1° gennaio
 1° gennaio
+1° gennaio
 11 luglio
 31 marzo
 1° gennaio
 1° aprile
-1° gennaio
-1° gennaio
-1° gennaio
 
+2010
+2000
 2002
 2003
 1995
@@ -1016,6 +1008,7 @@ Entrata in vigore
 1989
 1988
 2002
+2011
 1988
 2009
 1988
@@ -1037,15 +1030,13 @@ Entrata in vigore
 1988
 1998
 1996
+2011
 1995
 1995
 1988
 1995
 1988
 1989
-1988
-2002
-1995
 13
 
 0.632.11
@@ -1059,6 +1050,9 @@ Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
+Malaysia
+Maldive
+Mali
 Malta
 Marocco
 Mauritania
@@ -1100,10 +1094,10 @@ Spagna
 Sri Lanka
 Stati Uniti
 Sudafrica
-Sudan
-Svezia
-Svizzera
 
+15 dicembre
+7 luglio
+15 giugno
 20 dicembre
 27 febbraio
 3 aprile
@@ -1145,14 +1139,14 @@ Svizzera
 3 maggio
 31 ottobre
 25 novembre
-10 dicembre
-22 settembre
-22 settembre
 
 14
 
 Entrata in vigore
 
+1987 A
+2000
+1994 A
 1989 A
 1992
 2001 A
@@ -1194,10 +1188,10 @@ Entrata in vigore
 1988
 1988 A
 1987
-1993 A
-1987
-1987
 
+1° gennaio
+1° gennaio
+1° gennaio
 1° gennaio
 1° luglio
 1° gennaio
@@ -1239,10 +1233,10 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 1° gennaio
-10 dicembre
-1° gennaio
-1° gennaio
 
+1988
+2002
+1995
 1990
 1992
 2003
@@ -1284,14 +1278,10 @@ Entrata in vigore
 1989
 1989
 1988
-1993
-1988
-1988
 
 0.632.11
 
-Sistema armonizzato di designazione e di codificazione delle merci.
-Conv. internazionale
+Sistema armonizzato di designazione e di codificazione delle merci
 
 Stati partecipanti
 
@@ -1300,6 +1290,9 @@ Adesione (A)
 Firmato senza riserva
 di ratificazione (F)
 
+Sudan
+Svezia
+Svizzera
 Swaziland
 Tagikistan
 Tanzania
@@ -1310,6 +1303,7 @@ Turchia
 Ucraina
 Uganda
 Ungheria
+Unione europea
 Uzbekistan
 Venezuela
 Vietnam
@@ -1317,6 +1311,9 @@ Yemen
 Zambia
 Zimbabwe
 
+10 dicembre
+22 settembre
+22 settembre
 26 novembre
 6 luglio
 24 gennaio
@@ -1327,6 +1324,7 @@ Zimbabwe
 26 agosto
 11 luglio
 27 agosto
+22 settembre
 17 novembre
 23 ottobre
 26 marzo
@@ -1336,6 +1334,9 @@ Zimbabwe
 
 Entrata in vigore
 
+1993 A
+1987
+1987
 1985 F
 2005 A
 2008 A
@@ -1346,6 +1347,7 @@ Entrata in vigore
 2002 A
 1989 A
 1990
+1987
 1998 A
 1998 A
 1998 A
@@ -1353,6 +1355,10 @@ Entrata in vigore
 1986 F
 1986 F
 
+10 dicembre
+1° gennaio
+1° gennaio
+1° gennaio
 1° gennaio
 1° gennaio
 1° gennaio
@@ -1370,6 +1376,9 @@ Entrata in vigore
 1° gennaio
 1° gennaio
 
+1993
+1988
+1988
 1988
 2007
 2008
@@ -1380,6 +1389,7 @@ Entrata in vigore
 2004
 1991
 1991
+1988
 2000
 1998
 2000

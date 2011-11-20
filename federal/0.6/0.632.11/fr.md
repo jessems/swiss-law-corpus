@@ -4,8 +4,8 @@ sr: "0.632.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686"
 title: "Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (avec annexe)"
 lang: "fr"
-version: "2008-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20081024/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20081024-fr-pdf-a.pdf"
+version: "2011-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2686_2686_2686/20111121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2686_2686_2686-20111121-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,29 +21,30 @@ Approuvée par l’Assemblée fédérale le 10 juin 19861
 Instrument de ratification déposé par la Suisse le 22 septembre 1987
 Entrée en vigueur pour la Suisse le 1er janvier 1988
 
-(Etat le 1er janvier 2009)
+(Etat le 21 novembre 2011)
 
 Préambule
 Les Parties contractantes à la présente Convention, élaborée sous les auspices
 du Conseil de coopération douanière,
-Désireuses de faciliter le commerce international,
-Désireuses de faciliter la collecte, le comparaison et l’analyse des statistiques, en
+désireuses de faciliter le commerce international,
+désireuses de faciliter la collecte, le comparaison et l’analyse des statistiques, en
 particulier celles du commerce international,
-Désireuses de réduire les frais qu’entraîne la nécessité d’attribuer aux marchandises
+désireuses de réduire les frais qu’entraîne la nécessité d’attribuer aux marchandises
 une nouvelle désignation, un nouveau classement et un nouveau code lorsque, au
 cours des échanges internationaux, elles passent d’un système de classement à un
 autre, et de faciliter l’uniformisation des documents commerciaux ainsi que la
 transmission des données,
-Considérant que l’évolution des techniques et des structures du commerce international rend nécessaires des modifications importantes à la Convention sur la
+considérant que l’évolution des techniques et des structures du commerce international rend nécessaires des modifications importantes à la Convention sur la
 Nomenclature pour la classification des marchandises dans les tarifs douaniers faite
 à Bruxelles le 15 décembre 19502,
-Considérant également que le degré de détail requis à des fins tarifaires et statistiques par les gouvernements et les milieux commerciaux dépasse actuellement de
-loin celui qu’offre la Nomenclature annexée à la Convention précitée,
-Considérant qu’il importe de disposer, aux fins des négociations commerciales
+considérant également que le degré de détail requis à des fins tarifaires et statistiques
+par les gouvernements et les milieux commerciaux dépasse actuellement de loin
+celui qu’offre la Nomenclature annexée à la Convention précitée,
+considérant qu’il importe de disposer, aux fins des négociations commerciales
 internationales, de données exactes et comparables,
-Considérant que le Système harmonisé est destiné à être utilisé pour la tarification et
+considérant que le Système harmonisé est destiné à être utilisé pour la tarification et
 les statistiques afférentes aux différents modes de transport des marchandises,
-Considérant que le Système harmonisé est destiné à être incorporé, dans toute la
+considérant que le Système harmonisé est destiné à être incorporé, dans toute la
 mesure possible, dans les systèmes commerciaux de désignation et de codification
 des marchandises,
 
@@ -51,7 +52,7 @@ RO 1987 2686; FF 1985 III 341
 1
 RO 1987 2685
 2
-RO 1960 311. Cette convention a été dénoncée par la Suisse avec effet le 31 déc. 1988
+RO 1960 311. Cette conv. a été dénoncée par la Suisse avec effet au 31 déc. 1988
 (RO 1988 1299).
 
 1
@@ -60,19 +61,19 @@ RO 1960 311. Cette convention a été dénoncée par la Suisse avec effet le 31 
 
 Tarifs douaniers
 
-Considérant que le Système harmonisé est destiné à favoriser l’établissement d’une
+considérant que le Système harmonisé est destiné à favoriser l’établissement d’une
 corrélation aussi étroite que possible entre les statistiques du commerce d’importation et d’exportation, d’une part, et les statistiques de production, d’autre part,
-Considérant qu’une corrélation étroite doit être maintenue entre le Système harmonisé et la Classification Type pour le Commerce International (CTCI) des Nations
+considérant qu’une corrélation étroite doit être maintenue entre le Système harmonisé et la Classification Type pour le Commerce International (CTCI) des Nations
 Unies,
-Considérant qu’il convient de répondre aux besoins mentionnés ci-dessus par le truchement d’une nomenclature tarifaire et statistique combinée pouvant être utilisée
+considérant qu’il convient de répondre aux besoins mentionnés ci-dessus par le truchement d’une nomenclature tarifaire et statistique combinée pouvant être utilisée
 par les divers intervenants du commerce international,
-Considérant qu’il est important d’assurer la tenue à jour du Système harmonisé en
+considérant qu’il est important d’assurer la tenue à jour du Système harmonisé en
 fonction de l’évolution des techniques et des structures du commerce international,
-Considérant les travaux déjà accomplis dans ce domaine par le Comité du système
+considérant les travaux déjà accomplis dans ce domaine par le Comité du système
 harmonisé établi par le Conseil de coopération douanière,
-Considérant que, si la Convention sur la Nomenclature précitée s’est révélée un instrument efficace pour atteindre un certain nombre de ces objectifs, le meilleur
+considérant que, si la Convention sur la Nomenclature précitée s’est révélée un instrument efficace pour atteindre un certain nombre de ces objectifs, le meilleur
 moyen de parvenir aux résultats souhaités consiste à conclure une nouvelle convention internationale,
-Sont convenues de ce qui suit:
+sont convenues de ce qui suit:
 Art. 1
 
 Définitions
@@ -115,8 +116,7 @@ d’un Conseil de coopération douanière faite à Bruxelles le 15 décembre
 
 RS 0.631.121.2
 
-Système harmonisé de désignation et de codification des marchandises –
-Conv. internationale
+Système harmonisé de désignation et de codification des marchandises.
 
 0.632.11
 
@@ -221,8 +221,7 @@ les mesures à prendre pour tenir à jour leurs systèmes transposés, compte te
 amendements apportés au Système harmonisé, ainsi que sur l’application des dispositions de la présente Convention.
 4
 
-Système harmonisé de désignation et de codification des marchandises –
-Conv. internationale
+Système harmonisé de désignation et de codification des marchandises.
 
 Art. 6
 
@@ -282,6 +281,7 @@ e)
 
 il fournit, d’office ou sur demande, des renseignements ou conseils sur toutes les questions relatives au classement des marchandises dans le Système
 harmonisé aux Parties contractantes, aux Etats membres du Conseil ainsi
+
 5
 
 0.632.11
@@ -338,8 +338,7 @@ en vue de son règlement.
 
 6
 
-Système harmonisé de désignation et de codification des marchandises –
-Conv. internationale
+Système harmonisé de désignation et de codification des marchandises.
 
 0.632.11
 
@@ -399,10 +398,11 @@ ratification ou ont déposé leurs instruments de ratification ou d’adhésion,
 avant le 1er janvier 1988.
 2. A l’égard de tout Etat ou Union douanière ou économique qui signe la présente
 Convention sans réserve de ratification, qui la ratifie ou y adhère après que le nombre minimal requis au par. 1 du présent article a été atteint, la présente Convention
+entre en vigueur le 1er janvier qui suit dans un délai de douze mois au moins et de
 4
 
 Nouvelle teneur selon l’art. 1er du Prot. d’amendement du 24 juin 1986, en vigueur pour
-la Suisse depuis le 1er janv. 1988 (RS 0.632.111).
+la Suisse depuis le 1er janv. 1988 (RO 1987 2699).
 
 7
 
@@ -410,7 +410,6 @@ la Suisse depuis le 1er janv. 1988 (RS 0.632.111).
 
 Tarifs douaniers
 
-entre en vigueur le 1er janvier qui suit dans un délai de douze mois au moins et de
 vingt-quatre mois au plus la date à laquelle, sans préciser une date plus rapprochée,
 cet Etat ou cette Union douanière ou économique a signé la Convention sans réserve
 de ratification ou déposé son instrument de ratification ou d’adhésion. Toutefois, la
@@ -451,21 +450,21 @@ cette objection dans le délai précisé au par. 3 du présent article.
 mois à compter de la date à laquelle le Secrétaire général a notifié ledit amendement
 à condition qu’au terme de ce délai n’existe aucune objection.
 4. Les amendements acceptés entrent en vigueur pour toutes les Parties contractantes à l’une des dates ci-après:
-a)
 
 8
+
+a)
 
 dans le cas où l’amendement recommandé est notifié avant le 1er avril, le
 1er janvier de la deuxième année qui suit la date de cette notification, ou
 
-Système harmonisé de désignation et de codification des marchandises –
-Conv. internationale
-
 b)
 
-0.632.11
-
 dans le cas où l’amendement recommandé est notifié le 1er avril ou ultérieurement, le 1er janvier de la troisième année qui suit la date de cette notification.
+
+Système harmonisé de désignation et de codification des marchandises.
+
+0.632.11
 
 5. A la date visée au par. 4 de présent article, les nomenclatures statistiques de
 chaque Partie contractante ainsi que sa nomenclature tarifaire ou, dans le cas prévu
@@ -529,11 +528,6 @@ les notifications reçues conformément à l’art. 14;
 e)
 
 les dénonciations reçues conformément à l’art. 15;
-9
-
-0.632.11
-
-Tarifs douaniers
 
 f)
 
@@ -544,8 +538,12 @@ g)
 
 les objections formulées aux amendements recommandés conformément à
 l’art. 16 ainsi que leur retrait éventuel;
+9
 
+0.632.11
 h)
+
+Tarifs douaniers
 
 les amendements acceptés conformément à l’art. 16, ainsi que la date de leur
 entrée en vigueur.
@@ -570,11 +568,9 @@ général du Conseil qui en transmet des copies certifiées conformes à tous le
 
 RS 0.120
 
-Système harmonisé de désignation et de codification des marchandises –
-Conv. internationale
+Système harmonisé de désignation et de codification des marchandises.
 
 0.632.11
-
 Annexe
 
 Nomenclature du Système harmonisé6
@@ -591,7 +587,7 @@ Des tirés à part peuvent être obtenus auprès de l’Administration fédéral
 
 Tarifs douaniers
 
-Champ d’application le 1er janvier 20097
+Champ d’application le 21 novembre 20117
 Etats parties
 
 Ratification
@@ -604,8 +600,10 @@ Afrique du Sud
 Algérie
 Allemagne
 Andorre
+Angola
 Arabie Saoudite
 Argentine
+Arménie
 Australie
 Autriche
 Azerbaïdjan
@@ -628,8 +626,6 @@ Chili
 Chine
 Chypre
 Colombie
-Communauté européenne
-(CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corée (Sud)
@@ -637,14 +633,15 @@ Côte d'Ivoire
 Croatie
 Cuba
 Danemark
-Egypte
 
 25 novembre
 24 octobre
 22 septembre
 11 juillet
+4 avril
 10 mars
 11 janvier
+5 janvier
 22 septembre
 22 septembre
 7 juillet
@@ -667,13 +664,28 @@ Egypte
 23 juin
 21 mars
 21 octobre
+27 mars
+10 novembre
+27 novembre
+25 janvier
+29 septembre
+3 novembre
+22 septembre
+
+7
+
+12
+
+Entrée en vigueur
 
 1987
 1991
 1987
 2006 A
+2011 A
 1988
 1994
+2009 A
 1987
 1987
 2000
@@ -696,13 +708,22 @@ Egypte
 1992 A
 1994 A
 2002 A
+2007 A
+1987
+1987
+1990 A
+1994 A
+1995 A
+1987
 
 1er janvier
 1er janvier
 1er janvier
 1er août
 1er janvier
+1er janvier
 11 janvier
+1er janvier
 1er janvier
 1er janvier
 7 juillet
@@ -725,13 +746,22 @@ Egypte
 1er janvier
 21 mars
 21 octobre
+1er janvier
+1er janvier
+1er janvier
+1er janvier
+29 septembre
+1er janvier
+1er janvier
 
 1988
 1992
 1988
 2006
+2013
 1990
 1994
+2011
 1988
 1988
 2000
@@ -754,38 +784,6 @@ Egypte
 1993
 1994
 2002
-
-22 septembre
-27 mars
-10 novembre
-27 novembre
-25 janvier
-29 septembre
-3 novembre
-22 septembre
-27 mai
-
-1987
-2007 A
-1987
-1987
-1990 A
-1994 A
-1995 A
-1987
-1999 A
-
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-29 septembre
-1er janvier
-1er janvier
-1er janvier
-
-1988
 2009
 1988
 1988
@@ -793,21 +791,14 @@ Egypte
 1994
 1997
 1988
-2000
 
-7
-
-12
-
-Entrée en vigueur
-
+RO 1987 2697, 1989 387, 1990 1606, 2002 4080, 2005 767, 2009 67 et 2012 379.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
-
-Système harmonisé de désignation et de codification des marchandises –
-Conv. internationale
+(www.dfae.admin.ch/traites).
 
 0.632.11
+
+Système harmonisé de désignation et de codification des marchandises.
 
 Etats parties
 
@@ -819,7 +810,9 @@ réserve de ratification
 
 Entrée en vigueur
 
+Egypte
 Emirats arabes unis
+Equateur
 Erythrée
 Espagne
 Estonie
@@ -833,6 +826,7 @@ Nouvelle-Calédonie
 Polynésie française
 Saint-Pierre-et-Miquelon
 Gabon
+Géorgie
 Ghana
 Grèce
 Guinée
@@ -854,15 +848,15 @@ Koweït
 Lesotho
 Lettonie
 Liban
+Libéria
 Libye
 Lituanie
 Luxembourg
 Macédoine
-Madagascar
-Malaisie
-Malawi
 
+27 mai
 27 juin
+22 octobre
 17 janvier
 28 septembre
 26 mai
@@ -876,6 +870,7 @@ Malawi
 20 avril
 20 avril
 7 juillet
+27 mars
 29 juin
 15 juillet
 23 septembre
@@ -897,15 +892,15 @@ Malawi
 12 décembre
 4 janvier
 3 mai
+26 juin
 17 mai
 20 juin
 11 juillet
 31 mars
-22 décembre
-15 décembre
-25 octobre
 
+1er janvier
 1er juillet
+1er janvier
 17 janvier
 1er janvier
 1er janvier
@@ -915,6 +910,7 @@ Malawi
 1er janvier
 1er janvier
 1er avril
+1er janvier
 1er janvier
 1er janvier
 1er janvier
@@ -942,13 +938,13 @@ Malawi
 3 mai
 1er janvier
 1er janvier
+1er janvier
 11 juillet
 31 mars
-1er janvier
-1er janvier
-1er avril
 
+1999 A
 2002 A
+2008 A
 2003 A
 1987
 1993 A
@@ -962,6 +958,7 @@ Malawi
 1988
 1988
 2000
+2009 A
 2007
 1988
 1997
@@ -983,15 +980,15 @@ Malawi
 1985 Si
 1996 A
 1996 A
+2010
 1993 A
 1994 A
 1988
 1995 A
-1987
-1987 A
-1988 A
 
+2000
 2002
+2010
 2003
 1988
 1995
@@ -1005,6 +1002,7 @@ Malawi
 1989
 1988
 2002
+2011
 2009
 1990
 1998
@@ -1026,13 +1024,11 @@ Malawi
 1988
 1998
 1996
+2011
 1995
 1995
 1988
 1995
-1988
-1988
-1989
 13
 
 0.632.11
@@ -1047,6 +1043,9 @@ Signature sans
 réserve de ratification
 (Si)
 
+Madagascar
+Malaisie
+Malawi
 Maldives
 Mali
 Malte
@@ -1087,10 +1086,10 @@ Russie
 Rwanda
 Sénégal
 Serbie
-Singapour
-Slovaquie
-Slovénie
 
+22 décembre
+15 décembre
+25 octobre
 7 juillet
 15 juin
 20 décembre
@@ -1131,14 +1130,14 @@ Slovénie
 27 juillet
 21 septembre
 9 janvier
-30 novembre
-7 juin
-23 novembre
 
 14
 
 Entrée en vigueur
 
+1987
+1987 A
+1988 A
 2000
 1994 A
 1989 A
@@ -1179,10 +1178,10 @@ Entrée en vigueur
 1992 A
 1989 A
 2002 A
-2005 A
-1993 A
-1992 A
 
+1er janvier
+1er janvier
+1er avril
 1er janvier
 1er janvier
 1er janvier
@@ -1223,10 +1222,10 @@ Entrée en vigueur
 1er janvier
 1er janvier
 1er juillet
-1er janvier
-7 juin
-23 novembre
 
+1988
+1988
+1989
 2002
 1995
 1990
@@ -1267,12 +1266,8 @@ Entrée en vigueur
 1993
 1991
 2002
-2006
-1993
-1992
 
-Système harmonisé de désignation et de codification des marchandises –
-Conv. internationale
+Système harmonisé de désignation et de codification des marchandises.
 
 Etats parties
 
@@ -1282,6 +1277,9 @@ Signature sans
 réserve de ratification
 (Si)
 
+Singapour
+Slovaquie
+Slovénie
 Soudan
 Sri Lanka
 Suède
@@ -1296,12 +1294,16 @@ Togo
 Tunisie
 Turquie
 Ukraine
+Union européenne (CE/UE/CEE)
 Venezuela
 Vietnam
 Yémen
 Zambie
 Zimbabwe
 
+30 novembre
+7 juin
+23 novembre
 10 décembre
 3 mai
 22 septembre
@@ -1316,6 +1318,7 @@ Zimbabwe
 28 octobre
 15 décembre
 26 août
+22 septembre
 23 octobre
 26 mars
 30 septembre
@@ -1326,6 +1329,9 @@ Zimbabwe
 
 Entrée en vigueur
 
+2005 A
+1993 A
+1992 A
 1993 A
 1988
 1987
@@ -1340,13 +1346,18 @@ Entrée en vigueur
 1987
 1988 A
 2002 A
+1987
 1998 A
 1998 A
 2002 A
 1986 Si
 1986 Si
 
+1er janvier
+7 juin
+23 novembre
 10 décembre
+1er janvier
 1er janvier
 1er janvier
 1er janvier
@@ -1366,6 +1377,9 @@ Entrée en vigueur
 1er janvier
 1er janvier
 
+2006
+1993
+1992
 1993
 1989
 1988
@@ -1380,6 +1394,7 @@ Entrée en vigueur
 1989
 1989
 2004
+1988
 1998
 2000
 2003
