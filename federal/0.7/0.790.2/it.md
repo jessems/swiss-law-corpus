@@ -4,8 +4,8 @@ sr: "0.790.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/784_784_784"
 title: "Convenzione del 29 marzo 1972 sulla responsabilità internazionale per danni cagionati da oggetti spaziali"
 lang: "it"
-version: "2007-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20070309/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20070309-it-pdf-a.pdf"
+version: "2011-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20111121/it/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20111121-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 26 novembre 19732
 Ratificata dalla Svizzera con strumento depositato il 22 gennaio 1974
 Entrata in vigore per la Svizzera il 22 gennaio 1974
 
-(Stato 9 marzo 2007)
+(Stato 21 novembre 2011)
 
 Gli Stati partecipi della presente convenzione,
 Riconoscendo l’interesse comune dell’umanità intera di favorire l’esplorazione e
@@ -82,8 +82,8 @@ Uno Stato di lancio ha la responsabilità assoluta di risarcire il danno cagiona
 suo oggetto spaziale alla superficie terrestre o agli aeromobili in volo.
 Art. III
 Se il danno è causato, altrove che alla superficie terrestre, a un oggetto spaziale di
-uno Stato di lancio o a persone o beni trovantisi a bordo di un tal oggetto spaziale, da
-un oggetto spaziale di un altro Stato di lancio, quest’ultimo Stato è responsabile
+uno Stato di lancio o a persone o beni trovantisi a bordo di un tal oggetto spaziale,
+da un oggetto spaziale di un altro Stato di lancio, quest’ultimo Stato è responsabile
 soltanto se il danno deriva da una sua colpa oppure dalla colpa di persone di cui esso
 deve rispondere.
 Art. IV
@@ -102,7 +102,8 @@ Se il danno è stato inferto a un oggetto spaziale dello Stato terzo, o a person
 o beni a bordo di un tale oggetto spaziale, altrove che alla superficie terrestre, la loro responsabilità verso lo Stato terzo richiede la colpa di uno di essi
 oppure la colpa di persone di cui l’uno o l’altro di essi deve rispondere.
 
-2. In tutti i casi di responsabilità solidale, prevista nel paragrafo 1 del presente articolo, l’onere del risarcimento va ripartito tra i due primi Stati nella misura in cui
+2. In tutti i casi di responsabilità solidale, prevista nel paragrafo 1 del presente
+articolo, l’onere del risarcimento va ripartito tra i due primi Stati nella misura in cui
 erano in colpa; se torna impossibile stabilire detta misura, l’onere del risarcimento
 va ripartito tra essi in modo uguale. Questa ripartizione non deve ledere il diritto
 dello Stato terzo di ottenere, dall’uno qualunque degli Stati di lancio o da tutti gli
@@ -146,8 +147,8 @@ Ai cittadini di questo Stato di lancio;
 
 b)
 
-Ai cittadini stranieri mentre partecipano alle operazioni di funzionamento del
-detto oggetto spaziale, a contare dal momento del lancio o da una fase ulteriore qualsiasi sino alla sua ricaduta, o mentre si trovano nella prossimità
+Ai cittadini stranieri mentre partecipano alle operazioni di funzionamento
+del detto oggetto spaziale, a contare dal momento del lancio o da una fase ulteriore qualsiasi sino alla sua ricaduta, o mentre si trovano nella prossimità
 immediata di una zona destinata a servire al lancio o al ricupero, in seguito
 ad un invito del detto Stato di lancio.
 
@@ -219,8 +220,7 @@ Art. XIII
 Salvo diversa intesa, tra lo Stato attore e lo Stato convenuto, circa il modo di risarcimento, l’ammontare del medesimo va pagato nella moneta dello Stato attore o a
 domanda di questo, nella moneta dello Stato convenuto.
 Art. XIV
-Se, un anno dopo che lo Stato attore ha notificato a quello di lancio d’aver presentato
-i documenti giustificativi, la domanda di risarcimento non è regolata mediante
+Se, un anno dopo che lo Stato attore ha notificato a quello di lancio d’aver presentato i documenti giustificativi, la domanda di risarcimento non è regolata mediante
 negoziati diplomatici giusta l’articolo IX, le Parti interessate formano, a domanda di
 una di esse, una Commissione di regolamento.
 Art. XV
@@ -232,8 +232,8 @@ nessun accordo intervenga circa la scelta del Presidente, una delle Parti può p
 il Segretario generale dell’Organizzazione della Nazioni Unite di nominarlo entro un
 termine suppletivo di due mesi.
 Art. XVI
-1. Se una delle Parti non procede nel termine previsto alla designazione che le spetta,
-il presidente, a domanda dell’altra Parte, costituirà da solo la Commissione di regolamento.
+1. Se una delle Parti non procede nel termine previsto alla designazione che le spetta, il presidente, a domanda dell’altra Parte, costituirà da solo la Commissione di
+regolamento.
 
 5
 
@@ -248,9 +248,10 @@ amministrativo.
 5. Tranne i casi in cui la Commissione è composta di un sol membro, le sentenze e le
 decisioni vanno prese a maggioranza.
 Art. XVII
-La Commissione di regolamento non va ampliata allorché due o più Stati attori o due
-o più Stati convenuti partecipano alla procedura. Gli Stati attori nominano congiuntamente un sol membro, nello stesso modo e nelle stesse condizioni come se vi fosse
-un solo Stato attore. Se due o più Stati convenuti partecipano alla procedura,
+La Commissione di regolamento non va ampliata allorché due o più Stati attori o
+due o più Stati convenuti partecipano alla procedura. Gli Stati attori nominano
+congiuntamente un sol membro, nello stesso modo e nelle stesse condizioni come se
+vi fosse un solo Stato attore. Se due o più Stati convenuti partecipano alla procedura,
 anch’essi nominano congiuntamente un sol membro, nello stesso modo. Se gli Stati
 attori o gli Stati convenuti non procedono nei termini previsti alla designazione loro
 spettante, il presidente costituisce da solo la Commissione.
@@ -262,9 +263,8 @@ XII.
 2. La decisione della Commissione è definitiva e obbligatoria qualora le Parti ne
 siano convenute; in caso contrario, la Commissione pronuncia una sentenza la quale
 vale solo come raccomandazione, che le Parti son tenute a prendere in considerazione in buona fede. La Commissione motiva la propria decisione o la propria sentenza.
-3. La Commissione pronuncia la decisione o la sentenza il più rapidamente possibile,
-comunque entro il termine di un anno a contare dalla data in cui è stata costituita, a
-meno ch’essa reputi necessario prorogare il termine.
+3. La Commissione pronuncia la decisione o la sentenza il più rapidamente possibile, comunque entro il termine di un anno a contare dalla data in cui è stata costituita,
+a meno ch’essa reputi necessario prorogare il termine.
 4. La Commissione pubblica la decisione o la sentenza. Essa ne trasmette copia
 certificata conforme a ciascuna Parte e al Segretario generale dell’Organizzazione
 delle Nazioni Unite.
@@ -292,7 +292,8 @@ o del trattato sulle norme per l’esplorazione e l’utilizzazione dello spazio
 2. Gli Stati membri di un tale ente e partecipi della presente convenzione devono
 prendere tutti i provvedimenti necessari affinché l’ente faccia una dichiarazione
 conforme al paragrafo precedente.
-3. Se un ente internazionale è responsabile di un danno giusta la presente convenzione, esso, e quei suoi membri che sono partecipi della presente Convenzione, divengono solidalmente responsabili; rimane tuttavia inteso che:
+3. Se un ente internazionale è responsabile di un danno giusta la presente convenzione, esso, e quei suoi membri che sono partecipi della presente Convenzione,
+divengono solidalmente responsabili; rimane tuttavia inteso che:
 a)
 
 Ogni domanda di risarcimento per questo danno dev’essere presentata in
@@ -311,15 +312,16 @@ Art. XXIII
 1. I disposti della presente convenzione non toccano gli altri accordi internazionali
 vigenti tra gli Stati partecipi ai medesimi.
 2. Nessun disposto della presente convenzione può impedire agli Stati di conchiudere accordi internazionali che ne confermino, ne completino o ne sviluppino le norme.
-Art. XXIV
-1. La presente Convenzione è aperta alla firma di tutti gli Stati. Uno Stato che non
-abbia firmato la presente Convenzione prima dell’entrata in vigore, giusta il paragrafo 3 del presente articolo, potrà aderirvi in ogni momento.
+
 7
 
 0.790.2
 
 Diritto spaziale
 
+Art. XXIV
+1. La presente Convenzione è aperta alla firma di tutti gli Stati. Uno Stato che non
+abbia firmato la presente Convenzione prima dell’entrata in vigore, giusta il paragrafo 3 del presente articolo, potrà aderirvi in ogni momento.
 2. La presente Convenzione va sottoposta alla ratificazione degli Stati firmatari. Gli
 strumenti di ratificazione e quelli di adesione vanno depositati presso i Governi del
 Regno Unito di Gran Bretagna e d’Irlanda del Nord, degli Stati Uniti d’America e
@@ -336,7 +338,8 @@ della Convenzione, nonché ogni altra informazione.
 Art. XXV
 Ogni Stato partecipe della presente Convenzione può proporre emendamenti alla
 medesima. Gli emendamenti, per ogni Stato contraente che li accetta, entrano in
-vigore il giorno della loro accettazione da parte della maggioranza degli Stati contraenti; successivamente, per ciascun altro Stato contraente, il giorno della sua accettazione.
+vigore il giorno della loro accettazione da parte della maggioranza degli Stati contraenti; successivamente, per ciascun altro Stato contraente, il giorno della sua
+accettazione.
 Art. XXVI
 Dieci anni dopo l’entrata in vigore della presente Convenzione, il tema di un suo
 riesame deve essere iscritto all’ordine del giorno provvisorio dell’Assemblea generale dell’Organizzazione delle Nazione Unite, affinché si possa valutare, in base
@@ -347,10 +350,7 @@ stessi e con l’assenso della maggioranza dei medesimi, al fine di riesaminare 
 convenzione.
 Art. XXVII
 Ogni Stato partecipe della presente convenzione può, un anno dopo l’entrata in
-vigore della medesima, comunicare la sua intenzione di recederne, mediante notificazione scritta indirizzata ai governi depositari. Questa notificazione prenderà effetto
-un anno dopo la data della sua ricezione.
-
-5
+vigore della medesima, comunicare la sua intenzione di recederne, mediante notifi5
 
 8
 
@@ -360,6 +360,7 @@ Responsabilità internazionale per danni cagionati da oggetti spaziali
 
 0.790.2
 
+cazione scritta indirizzata ai governi depositari. Questa notificazione prenderà effetto un anno dopo la data della sua ricezione.
 Art. XXVIII
 La presente Convenzione, i cui testi inglese, cinese, spagnolo, francese e russo fanno
 parimente fede, sarà depositata negli archivi dei governi depositari. Copie debitamente certificate ne saranno indirizzate, dai governi depositari, ai governi degli Stati
@@ -375,7 +376,7 @@ Fatto in tre esemplari a Londra, Mosca e Washington il 29 marzo 1972.
 
 Diritto spaziale
 
-Campo d’applicazione il 9 marzo 20076
+Campo d’applicazione 21 novembre 20116
 Stati partecipanti
 
 Ratifica
@@ -383,6 +384,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Algeria
 Antigua e Barbuda
 Arabia Saudita
 Argentina
@@ -398,7 +400,7 @@ Bulgaria
 Canada*
 Ceca, Repubblica
 Cile
-Cina (Taiwan)
+Cina*
 Hong Konga
 Cipro
 Corea (Sud)
@@ -419,10 +421,8 @@ Gabon
 Germania
 Giappone
 Grecia
-India
-Indonesia
-Iran
 
+17 ottobre
 26 dicembre
 17 dicembre
 14 novembre
@@ -438,7 +438,7 @@ Iran
 20 febbraio
 24 settembre
 1° dicembre
-9 febbraio
+20 dicembre
 3 giugno
 15 maggio
 14 gennaio
@@ -451,6 +451,7 @@ Iran
 23 settembre
 13 novembre
 
+2006
 1988 S
 1976 A
 1986
@@ -466,7 +467,7 @@ Iran
 1975 A
 1993 S
 1976 A
-1973
+1988 A
 1997
 1973
 1980
@@ -479,6 +480,8 @@ Iran
 1976 A
 1987
 
+17 ottobre
+2006
 1° novembre 1981
 17 dicembre 1976
 14 novembre 1986
@@ -502,29 +505,24 @@ Iran
 1975
 1° gennaio 1993
 1° dicembre 1976
+20 dicembre 1988
 1° luglio
-15 maggio
-14 gennaio
-25 novembre
-1° aprile
-23 febbraio
-1° settembre
-4 ottobre
-29 settembre
-23 settembre
-30 novembre
-
 1997
+15 maggio
 1973
+14 gennaio
 1980
-1982
+25 novembre 1982
+1° aprile
 1977
+23 febbraio
 1973
-1972
+1° settembre 1972
+4 ottobre
 2000
-2005
-1976
-1987
+29 settembre 2005
+23 settembre 1976
+30 novembre 1987
 
 4 aprile
 1° febbraio
@@ -533,9 +531,6 @@ Iran
 18 dicembre
 20 giugno
 27 aprile
-9 luglio
-18 giugno
-13 febbraio
 
 1973 A
 1977
@@ -544,9 +539,6 @@ Iran
 1975 A
 1983 A
 1977
-1979 A
-1996 A
-1974
 
 4 aprile
 1° febbraio
@@ -555,9 +547,12 @@ Iran
 18 dicembre
 20 giugno
 27 aprile
-9 luglio
-18 giugno
-13 febbraio
+
+6
+
+10
+
+Entrata in vigore
 
 1973
 1977
@@ -566,18 +561,11 @@ Iran
 1975
 1983
 1977
-1979
-1996
-1974
 
-6
-
-10
-
-Entrata in vigore
-
-Una versione del campo d’applicazione aggiornata è pubblicata sul sito Internet del
-DFAE (http://www.eda.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+RU 1974 793, 1976 1862, 1979 1861, 1982 260, 1983 1324, 1985 1693, 1987 1219, 1990
+1996, 2005 2085, 2007 2055 e 2012 431.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.790.2
 
@@ -592,6 +580,9 @@ successione (S)
 
 Entrata in vigore
 
+India
+Indonesia
+Iran
 Iraq
 Irlanda*
 Israele
@@ -600,6 +591,8 @@ Kazakstan
 Kenya
 Kuwait*
 Laos
+Libano
+Libia
 Liechtenstein
 Lussemburgo
 Mali
@@ -612,12 +605,16 @@ Niger
 Nigeria
 Norvegia
 Nuova Zelanda*
-Paesi Bassi*
-Antille olandesi
-Arubab
+Paesi Bassi
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
 Panama
 Papua Nuova Guinea
+Perù
 Polonia
 Qatar
 Regno Unito*
@@ -626,17 +623,10 @@ Territori sotto la sovranità
 territoriale del Regno Unito
 Romania
 Russia**
-Saint Vincent e Grenadine
-Seicelle
-Senegal
-Serbia
-Singapore
-Siria
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
 
+9 luglio
+18 giugno
+13 febbraio
 4 ottobre
 29 giugno
 21 giugno
@@ -645,6 +635,8 @@ Sri Lanka
 25 settembre
 30 ottobre
 20 marzo
+23 maggio
+20 aprile
 24 dicembre
 18 ottobre
 9 giugno
@@ -659,16 +651,11 @@ Sri Lanka
 30 ottobre
 17 febbraio
 17 febbraio
-20 dicembre
-4 aprile
-5 giugno
-27 ottobre
-25 gennaio
-11 gennaio
-9 ottobre
-9 ottobre
-9 ottobre
+17 febbraio
 
+1979 A
+1996 A
+1974
 1972 A
 1972
 1977 A
@@ -677,6 +664,8 @@ Sri Lanka
 1975 A
 1972
 1973
+2006
+2010 A
 1979 A
 1983
 1972
@@ -691,16 +680,11 @@ Sri Lanka
 1974
 1981 A
 1981
-1985
-1973
-1974
-1980 S
-1973
-1974 A
-1973 A
-1973 A
-1973 A
+1981
 
+9 luglio
+18 giugno
+13 febbraio
 4 ottobre
 1° settembre
 21 giugno
@@ -709,6 +693,8 @@ Sri Lanka
 25 settembre
 30 ottobre
 20 marzo
+23 maggio
+20 aprile
 24 dicembre
 18 ottobre
 1° settembre
@@ -723,16 +709,11 @@ Sri Lanka
 30 ottobre
 17 febbraio
 17 febbraio
-1° gennaio
-4 aprile
-5 giugno
-16 settembre
-25 gennaio
-11 gennaio
-9 ottobre
-9 ottobre
-9 ottobre
+17 febbraio
 
+1979
+1996
+1974
 1972
 1972
 1977
@@ -741,6 +722,8 @@ Sri Lanka
 1975
 1972
 1973
+2006
+2010
 1979
 1983
 1972
@@ -755,67 +738,68 @@ Sri Lanka
 1974
 1981
 1981
-1986
-1973
-1974
-1975
-1973
-1974
-1973
-1973
-1973
+1981
 
-5 marzo
+17 febbraio
+17 febbraio
+4 aprile
+5 giugno
+27 ottobre
+6 novembre
+25 gennaio
+11 gennaio
 9 ottobre
-13 maggio
-5 gennaio
-26 marzo
-20 ottobre
-19 agosto
-6 febbraio
-7 aprile
-27 maggio
-2 gennaio
-9 aprile
+9 ottobre
+9 ottobre
 
-1980
+1981
+1981
 1973
-1999 A
-1978 A
-1975
-1975 A
-1975
-1980 A
-2006 S
-1992 S
-1980
+1974
+1980 S
+2002
+1973
+1974 A
+1973 A
+1973 A
 1973 A
 
+17 febbraio
+17 febbraio
+4 aprile
+5 giugno
+16 settembre
+6 novembre
+25 gennaio
+11 gennaio
+9 ottobre
+9 ottobre
+9 ottobre
+
+1981
+1981
+1973
+1974
+1975
+2002
+1973
+1974
+1973
+1973
+1973
+
 5 marzo
 9 ottobre
-13 maggio
-5 gennaio
-26 marzo
-20 ottobre
-19 agosto
-6 febbraio
-1° gennaio
-25 giugno
-2 gennaio
-9 aprile
 
 1980
 1973
-1999
-1978
-1975
-1975
-1975
-1980
-1993
-1991
+
+5 marzo
+9 ottobre
+
 1980
 1973
+
 11
 
 0.790.2
@@ -829,6 +813,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Saint Vincent e Grenadine
+Seicelle
+Senegal
+Serbia
+Singapore
+Siria
+Slovacchia
+Slovenia
+Spagna
+Sri Lanka
 Stati Uniti
 Svezia*
 Svizzera
@@ -842,6 +836,16 @@ Uruguay
 Venezuela
 Zambia
 
+13 maggio
+5 gennaio
+26 marzo
+20 ottobre
+19 agosto
+6 febbraio
+7 aprile
+27 maggio
+2 gennaio
+9 aprile
 9 ottobre
 14 giugno
 22 gennaio
@@ -857,6 +861,16 @@ Zambia
 
 Entrata in vigore
 
+1999 A
+1978 A
+1975
+1975 A
+1975
+1980 A
+2006 S
+1992 S
+1980
+1973 A
 1973
 1976 A
 1974
@@ -870,6 +884,16 @@ Entrata in vigore
 1978
 1973 A
 
+13 maggio
+5 gennaio
+26 marzo
+20 ottobre
+19 agosto
+6 febbraio
+1° gennaio
+25 giugno
+2 gennaio
+9 aprile
 9 ottobre
 14 giugno
 22 gennaio
@@ -883,6 +907,16 @@ Entrata in vigore
 1° agosto
 20 agosto
 
+1999
+1978
+1975
+1975
+1975
+1980
+1993
+1991
+1980
+1973
 1973
 1976
 1974
@@ -909,8 +943,5 @@ a Dal 9 ott. 1973 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base 
 una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
 dichiarazione cinese dell’11 giugno 1997, la Convenzione è applicabile anche alla RAS
 Hong Kong dal 1° lug. 1997.
-b Il 1° gen. 1986 l’isola di Aruba, che faceva parte delle Antille olandesi, ha ottenuto
-l’autonomia interna in seno al Regno dei Paesi Bassi. Questo cambiamento ha effetti
-unicamente sulle relazioni di diritto costituzionale interne al Regno.
 
 12
