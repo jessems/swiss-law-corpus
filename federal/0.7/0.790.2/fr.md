@@ -4,8 +4,8 @@ sr: "0.790.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/784_784_784"
 title: "Convention du 29 mars 1972 sur la responsabilité internationale pour les dommages causés par des objets spatiaux"
 lang: "fr"
-version: "2007-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20070309/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20070309-fr-pdf-a.pdf"
+version: "2011-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20111121/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20111121-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,23 +21,25 @@ Approuvée par l’Assemblée fédérale le 26 novembre 19731
 Instrument de ratification déposé par la Suisse le 22 janvier 1974
 Entrée en vigueur pour la Suisse le 22 janvier 1974
 
-(Etat le 9 mars 2007)
+(Etat le 21
+
+novembre 2011)
 
 Les Etats parties à la présente Convention,
-Reconnaissant qu’il est de l’intérêt commun de l’humanité tout entière de favoriser
+reconnaissant qu’il est de l’intérêt commun de l’humanité tout entière de favoriser
 l’exploration et l’utilisation de l’espace extra-atmosphérique à des fins pacifiques,
-Rappelant le Traité2 sur les principes régissant les activités des Etats en matière
+rappelant le Traité2 sur les principes régissant les activités des Etats en matière
 d’exploration et d’utilisation de l’espace extra-atmosphérique, y compris la Lune et
 les autres corps célestes,
-Tenant compte de ce que, malgré les mesures de précaution que doivent prendre les
+tenant compte de ce que, malgré les mesures de précaution que doivent prendre les
 Etats et les organisations internationales intergouvernementales qui se livrent au lancement d’objets spatiaux, ces objets peuvent éventuellement causer des dommages,
-Reconnaissant la nécessité d’élaborer des règles et procédures internationales efficaces relatives à la responsabilité pour les dommages causés par des objets spatiaux et
+reconnaissant la nécessité d’élaborer des règles et procédures internationales efficaces relatives à la responsabilité pour les dommages causés par des objets spatiaux et
 d’assurer, en particulier, le prompt versement, aux termes de la présente Convention,
 d’une indemnisation totale et équitable aux victimes de ces dommages,
-Convaincus que l’établissement de telles règles et procédures contribuera à renforcer
+convaincus que l’établissement de telles règles et procédures contribuera à renforcer
 la coopération internationale dans le domaine de l’exploration et de l’utilisation de
 l’espace extra-atmosphérique à des fins pacifiques,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 Art. I
 Aux fins de la présente Convention,
 a)
@@ -343,9 +345,11 @@ d’adhésion à la présente Convention, de la date d’entrée en vigueur de l
 6. La présente Convention sera enregistrée par les gouvernements dépositaires
 conformément à l’art. 102 de la Charte des Nations Unies4.
 Art. XXV
-Tout Etat partie à la présente Convention peut proposer des amendements à la Convention. Les amendements prendront effet à l’égard de chaque Etat partie à la Convention acceptant les amendements dès qu’ils auront été acceptés par la majorité des
-Etats parties à la Convention et, par la suite, pour chacun des autres Etats parties à la
-Convention, à la date de son acceptation desdits amendements.
+Tout Etat partie à la présente Convention peut proposer des amendements à la
+Convention. Les amendements prendront effet à l’égard de chaque Etat partie à la
+Convention acceptant les amendements dès qu’ils auront été acceptés par la majorité
+des Etats parties à la Convention et, par la suite, pour chacun des autres Etats parties
+à la Convention, à la date de son acceptation desdits amendements.
 4
 
 8
@@ -384,7 +388,7 @@ Fait en trois exemplaires, à Londres, Moscou et Washington, le 29 mars 1972.
 
 Droit spatial
 
-Champ d’application le 9 mars 20075
+Champ d’application le 21 novembre 20115
 Etats parties
 
 Ratification
@@ -392,9 +396,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
 Agence spatiale européenne (ASE)
+Algérie
 Allemagne
 Antigua-et-Barbuda
 Arabie Saoudite
@@ -411,9 +414,9 @@ Bulgarie
 Canada*
 Chili
 Chine*
-Hong Konga
+Hong Kong a
 Chypre
-Corée (Sud) *
+Corée (Sud)*
 Cuba
 Danemark*
 Emirats arabes unis
@@ -431,141 +434,172 @@ Inde
 Indonésie
 Iran
 Iraq
-Irlande*
 
-23 septembre 1976 A
-18 décembre 1975 A
-26 décembre 1988 S
-17 décembre 1976 A
-14 novembre 1986
+23 septembre
+17 octobre
+18 décembre
+26 décembre
+17 décembre
+14 novembre
 20 janvier
-1975 A
 10 janvier
-1980
-27 décembre 1973
+27 décembre
 13 août
-1976
 25 avril
-1975
 15 août
-1994 S
 11 mars
-1974
 9 mars
-1973
 16 mai
-1972
 20 février
-1975 A
-1er décembre 1976 A
-20 décembre 1988 A
+1er décembre
+20 décembre
 3 juin
-1997
 15 mai
-1973
 14 janvier
-1980
-25 novembre 1982 A
+25 novembre
 1er avril
-1977
 4 octobre
-2000 A
 17 août
-1972
 2 janvier
-1980
 9 octobre
-1973
-29 septembre 2005
+29 septembre
 4 avril
-1973 A
 1er février
-1977
-31 décembre 1975 A
+31 décembre
 5 février
-1982 A
 27 avril
-1977
-27 décembre 1972
+27 décembre
 9 juillet
-1979 A
 18 juin
-1996 A
 13 février
-1974
 4 octobre
-1972 A
-29 juin
-1972
-
-23 septembre 1976
-18 décembre 1975
-1er novembre 1981
-17 décembre 1976
-14 novembre 1986
-20 janvier
-1975
-10 janvier
-1980
-27 décembre 1973
-13 août
-1976
-25 avril
-1975
-6 mars
-1992
-11 mars
-1974
-9 mars
-1973
-1er septembre 1972
-20 février
-1975
-1er décembre 1976
-20 décembre 1988
-1er juillet
-1997
-15 mai
-1973
-14 janvier
-1980
-25 novembre 1982
-1er avril
-1977
-4 octobre
-2000
-1er septembre 1972
-2 janvier
-1980
-9 octobre
-1973
-29 septembre 2005
-4 avril
-1973
-1er février
-1977
-31 décembre 1975
-5 février
-1982
-27 avril
-1977
-27 décembre 1972
-9 juillet
-1979
-18 juin
-1996
-13 février
-1974
-4 octobre
-1972
-1er septembre 1972
 
 5
 
 10
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+Entrée en vigueur
+
+1976 A
+2006
+1975 A
+1988 S
+1976 A
+1986
+1975 A
+1980
+1973
+1976
+1975
+1994 S
+1974
+1973
+1972
+1975 A
+1976 A
+1988 A
+1997
+1973
+1980
+1982 A
+1977
+2000 A
+1972
+1980
+1973
+2005
+1973 A
+1977
+1975 A
+1982 A
+1977
+1972
+1979 A
+1996 A
+1974
+1972 A
+
+23 septembre
+17 octobre
+18 décembre
+1er novembre
+17 décembre
+14 novembre
+20 janvier
+10 janvier
+27 décembre
+13 août
+25 avril
+6 mars
+11 mars
+9 mars
+1er septembre
+20 février
+1er décembre
+20 décembre
+1er juillet
+15 mai
+14 janvier
+25 novembre
+1er avril
+4 octobre
+1er septembre
+2 janvier
+9 octobre
+29 septembre
+4 avril
+1er février
+31 décembre
+5 février
+27 avril
+27 décembre
+9 juillet
+18 juin
+13 février
+4 octobre
+
+1976
+2006
+1975
+1981
+1976
+1986
+1975
+1980
+1973
+1976
+1975
+1992
+1974
+1973
+1972
+1975
+1976
+1988
+1997
+1973
+1980
+1982
+1977
+2000
+1972
+1980
+1973
+2005
+1973
+1977
+1975
+1982
+1977
+1972
+1979
+1996
+1974
+1972
+
+RO 1974 793, 1976 1862, 1979 1861, 1982 260, 1983 1324, 1985 1693, 1987 1219, 1990
+1996, 2005 2085, 2007 2055 et 2012 431.Une version du champ d’application mise à jour
+est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 0.790.2
 
@@ -581,6 +615,7 @@ succession (S)
 
 Entrée en vigueur
 
+Irlande*
 Israël
 Italie
 Japon
@@ -588,6 +623,8 @@ Kazakhstan
 Kenya
 Koweït*
 Laos
+Liban
+Libye
 Liechtenstein
 Luxembourg
 Mali
@@ -607,8 +644,12 @@ Pakistan
 Panama
 Papouasie-Nouvelle-Guinée
 Pays-Bas
-Antilles néerlandaises
-Arubab
+Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
+Pérou
 Pologne
 Qatar
 République dominicaine
@@ -616,80 +657,97 @@ République tchèque
 Roumanie
 Royaume-Uni*
 Anguilla
-Territoires sous
-souveraineté territoriale du
-Royaume-Uni
-Russie**
-Saint-Vincent-et-les Grenadines
-Sénégal
-Serbie
-Seychelles
 
+29 juin
 21 juin
-1977 A
 22 février
-1983
 20 juin
-1983 A
 11 juillet
-1998 A
-25 septembre 1975 A
+25 septembre
 30 octobre
-1972
 20 mars
-1973
-24 décembre 1979 A
+23 mai
+20 avril
+24 décembre
 18 octobre
-1983
 9 juin
-1972
 13 janvier
-1978 A
 15 mars
-1983
 8 avril
-1974
-5 septembre 1972
+5 septembre
 9 janvier
-2007 S
-1er septembre 1972
-21 décembre 2005 A
+1er septembre
+21 décembre
 3 avril
-1995
 30 octobre
+
+1972
+1977 A
+1983
+1983 A
+1998 A
+1975 A
+1972
+1973
+2006
+2010 A
+1979 A
+1983
+1972
+1978 A
+1983
+1974
+1972
+2007 S
+1972
+2005 A
+1995
 1974
 
+1er septembre
 21 juin
-1977
 22 février
-1983
 20 juin
-1983
 11 juillet
-1998
-25 septembre 1975
+25 septembre
 30 octobre
-1972
 20 mars
-1973
-24 décembre 1979
+23 mai
+20 avril
+24 décembre
 18 octobre
-1983
-1er septembre 1972
+1er septembre
 13 janvier
-1978
 15 mars
-1983
 8 avril
-1974
-5 septembre 1972
+5 septembre
 3 juin
-2006
-1er septembre 1972
-21 décembre 2005
+1er septembre
+21 décembre
 3 avril
-1995
 30 octobre
+
+1972
+1977
+1983
+1983
+1998
+1975
+1972
+1973
+2006
+2010
+1979
+1983
+1972
+1978
+1983
+1974
+1972
+2006
+1972
+2005
+1995
 1974
 
 30 novembre
@@ -698,7 +756,35 @@ Seychelles
 27 octobre
 17 février
 17 février
-20 décembre
+17 février
+
+1987
+1973
+1974
+1980 S
+1981 A
+1981
+1981
+
+30 novembre
+4 avril
+5 juin
+16 septembre
+17 février
+17 février
+17 février
+
+1987
+1973
+1974
+1975
+1981
+1981
+1981
+
+17 février
+17 février
+6 novembre
 25 janvier
 11 janvier
 23 février
@@ -707,13 +793,9 @@ Seychelles
 9 octobre
 9 octobre
 
-1987
-1973
-1974
-1980 S
-1981 A
 1981
-1985
+1981
+2002
 1973
 1974 A
 1973
@@ -722,13 +804,9 @@ Seychelles
 1973
 1973 A
 
-30 novembre
-4 avril
-5 juin
-16 septembre
 17 février
 17 février
-1er janvier
+6 novembre
 25 janvier
 11 janvier
 23 février
@@ -737,13 +815,9 @@ Seychelles
 9 octobre
 9 octobre
 
-1987
-1973
-1974
-1975
 1981
 1981
-1986
+2002
 1973
 1974
 1973
@@ -752,46 +826,20 @@ Seychelles
 1973
 1973
 
-9 octobre
-9 octobre
-13 mai
-26 mars
-20 octobre
-5 janvier
-
-1973 A
-1973
-1999 A
-1975
-1975 A
-1978 A
-
-9 octobre
-9 octobre
-13 mai
-26 mars
-20 octobre
-5 janvier
-
-1973
-1973
-1999
-1975
-1975
-1978
 11
 
 0.790.2
 
-Droit spatial
-
 Etats parties
 
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
+Territoires sous
+souveraineté territoriale du
+Royaume-Uni
+Russie**
+Saint-Vincent-et-les Grenadines
+Sénégal
+Serbie
+Seychelles
 Singapour
 Slovaquie
 Slovénie
@@ -807,7 +855,22 @@ Ukraine
 Uruguay
 Venezuela
 Zambie
+* Réserves et déclarations.
+** Objections.
 
+Droit spatial
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+9 octobre
+9 octobre
+13 mai
+26 mars
+20 octobre
+5 janvier
 19 août
 7 avril
 27 mai
@@ -824,11 +887,14 @@ Zambie
 1er août
 20 août
 
-* Réserves et déclarations.
-** Objections.
-
 Entrée en vigueur
 
+1973 A
+1973
+1999 A
+1975
+1975 A
+1978 A
 1975
 2006 S
 1992 S
@@ -845,6 +911,12 @@ Entrée en vigueur
 1978
 1973 A
 
+9 octobre
+9 octobre
+13 mai
+26 mars
+20 octobre
+5 janvier
 19 août
 1er janvier
 25 juin
@@ -861,6 +933,12 @@ Entrée en vigueur
 1er août
 20 août
 
+1973
+1973
+1999
+1975
+1975
+1978
 1975
 1993
 1991
@@ -886,8 +964,5 @@ d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er 
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
 populaire de Chine. En vertu de la déclaration chinoise du 11 juin 1997, la convention est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-b Au 1er janv. 1986 l’île d’Aruba, qui faisait partie des Antilles néerlandaises, a acquis son
-autonomie interne au sein du Royaume des Pays-Bas. Ce changement n’affecte que le
-fonctionnement des relations constitutionnelles internes au sein du Royaume.
 
 12

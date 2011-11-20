@@ -4,8 +4,8 @@ sr: "0.790.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1974/784_784_784"
 title: "Übereinkommen vom 29. März 1972 über die völkerrechtliche Haftung für Schäden durch Weltraumgegenstände"
 lang: "de"
-version: "2007-03-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20070309/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20070309-de-pdf-a.pdf"
+version: "2011-11-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1974/784_784_784/20111121/de/pdf-a/fedlex-data-admin-ch-eli-cc-1974-784_784_784-20111121-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 26. November 19732
 Schweizerische Ratifikationsurkunde hinterlegt am 22. Januar 1974
 In Kraft getreten für die Schweiz am 22. Januar 1974
 
-(Stand am 9. März 2007)
+(Stand am 21. November 2011)
 
 Die Vertragsstaaten,
 in Anerkennung des gemeinsamen Interesses der gesamten Menschheit an der Förderung der Erforschung und Nutzung des Weltraums zu friedlichen Zwecken;
@@ -185,7 +185,8 @@ Schadens nicht bekannt ist. In diesem Fall ist jedoch der anspruchstellende Staa
 berechtigt, nach Ablauf der betreffenden Frist innerhalb eines Jahres nach Bekanntwerden des vollen Ausmasses des Schadens seinen Anspruch zu ändern und zusätzliche Unterlagen vorzulegen.
 Art. XI
 1. Die Geltendmachung eines Schadenersatzanspruchs gegen einen Startstaat nach
-diesem Übereinkommen setzt nicht die Erschöpfung der innerstaatlichen Rechtsmittel voraus, die einem anspruchstellenden Staat oder den von ihm vertretenen natürlichen oder juristischen Personen zur Verfügung stehen.
+diesem Übereinkommen setzt nicht die Erschöpfung der innerstaatlichen Rechtsmittel voraus, die einem anspruchstellenden Staat oder den von ihm vertretenen
+natürlichen oder juristischen Personen zur Verfügung stehen.
 2. Dieses Übereinkommen hindert einen Staat oder eine von ihm vertretene natürliche oder juristische Person nicht daran, vor den Gerichten oder Verwaltungsbehörden eines Startstaats einen Anspruch zu verfolgen. Ein Staat ist jedoch nicht berech-
 
 4
@@ -255,8 +256,7 @@ Die Kommission legt die Gründe für ihre Entscheidung oder ihren Spruch dar.
 3. Die Kommission fällt ihre Entscheidung oder ihren Spruch so rasch wie möglich,
 spätestens jedoch ein Jahr nach ihrer Einsetzung, sofern sie nicht eine Verlängerung
 dieser Frist für notwendig erachtet.
-4. Die Kommission veröffentlicht ihre Entscheidung oder ihren Spruch. Sie übermittelt jeder Partei und dem Generalsekretär der Vereinten Nationen eine beglaubigte
-Abschrift ihrer Entscheidung oder ihres Spruches.
+4. Die Kommission veröffentlicht ihre Entscheidung oder ihren Spruch. Sie übermittelt jeder Partei und dem Generalsekretär der Vereinten Nationen eine beglaubigte Abschrift ihrer Entscheidung oder ihres Spruches.
 Art. XX
 Die Kosten der Schadenskommission werden von den Parteien zu gleichen Teilen
 getragen, sofern die Kommission nicht etwas anderes beschliesst.
@@ -368,7 +368,7 @@ Geschehen zu London, Moskau und Washington am 29. März 1972 in drei Urschriften
 
 Weltraumrecht
 
-Geltungsbereich am 9. März 20076
+Geltungsbereich am 21. November 20116
 Vertragsstaaten
 
 Ratifikation
@@ -376,6 +376,9 @@ Beitritt (B)
 Nachfolgeerklärung
 (N)
 
+Algerien
+17. Oktober
+2006
 Antigua und Barbuda
 26. Dezember 1988 N
 Argentinien
@@ -405,17 +408,17 @@ Bulgarien
 1972
 Chile
 1. Dezember 1976 B
-China*
+China*a
 20. Dezember 1988 B
-Hongkonga
+Hongkong
 3. Juni
 1997
 China (Taiwan)
 9. Februar
 1973
+Dänemark*
 1. April
 1977
-Dänemark*
 Deutschland
 18. Dezember 1975 B
 Dominikanische Republik
@@ -472,15 +475,14 @@ Japan
 Kanada*
 20. Februar
 1975 B
-Kasachstan
-11. Juli
-1998 B
 6
 
 10
 
 Inkrafttreten
 
+17. Oktober
+2006
 1. November 1981
 14. November 1986
 20. Januar
@@ -536,11 +538,9 @@ Inkrafttreten
 1983
 20. Februar
 1975
-11. Juli
-1998
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 1974 793, 1976 1862, 1979 1861, 1982 260, 1983 1324, 1985 1693, 1987 1219, 1990
+1996, 2005 2085, 2007 2055 und 2011 431. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.790.2
 
@@ -555,12 +555,15 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Kasachstan
 Katar
 Kenia
 Korea (Süd-)
 Kuba
 Kuwait*
 Laos
+Libanon
+Libyen
 Liechtenstein
 Luxemburg
 Mali
@@ -571,8 +574,11 @@ Mongolei
 Montenegro
 Neuseeland*
 Niederlande
-Arubab
-Niederländische Antillen
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Norwegen
@@ -580,6 +586,7 @@ Norwegen
 Pakistan
 Panama
 Papua-Neuguinea
+Peru
 Polen
 Rumänien
 Russland**
@@ -592,14 +599,9 @@ Seychellen
 Singapur
 Slowakei
 Slowenien
-Spanien
-Sri Lanka
-St. Vincent und die Grenadinen
-Syrien
-Togo
-Trinidad und Tobago
-Tschechische Republik*
 
+11. Juli
+1998 B
 11. Januar
 1974 B
 25. September 1975 B
@@ -610,6 +612,10 @@ Tschechische Republik*
 1972
 20. März
 1973
+23. Mai
+2006
+20. April
+2010 B
 24. Dezember 1979 B
 18. Oktober
 1983
@@ -628,7 +634,51 @@ Tschechische Republik*
 1974
 17. Februar
 1981 B
-20. Dezember 1985
+17. Februar
+1981
+17. Februar
+1981
+
+11. Juli
+1998
+11. Januar
+1974
+25. September 1975
+14. Januar
+1980
+25. November 1982
+30. Oktober
+1972
+20. März
+1973
+23. Mai
+2006
+20. April
+2010
+24. Dezember 1979
+18. Oktober
+1983
+1. September 1972
+13. Januar
+1978
+15. März
+1983
+8. April
+1974
+5. September 1972
+3. Juni
+2006
+30. Oktober
+1974
+17. Februar
+1981
+17. Februar
+1981
+17. Februar
+1981
+
+17. Februar
+1981
 17. Februar
 1981
 1. September 1972
@@ -643,6 +693,7 @@ Tschechische Republik*
 1974
 27. Oktober
 1980 N
+6. November 2002
 25. Januar
 1973
 5. März
@@ -666,49 +717,9 @@ Tschechische Republik*
 2006 N
 27. Mai
 1992 N
-2. Januar
-1980
-9. April
-1973 B
-13. Mai
-1999 B
-6. Februar
-1980 B
-26. April
-1976
-8. Februar
-1980 B
-24. September 1993 N
 
-11. Januar
-1974
-25. September 1975
-14. Januar
-1980
-25. November 1982
-30. Oktober
-1972
-20. März
-1973
-24. Dezember 1979
-18. Oktober
-1983
-1. September 1972
-13. Januar
-1978
-15. März
-1983
-8. April
-1974
-5. September 1972
-3. Juni
-2006
-30. Oktober
-1974
 17. Februar
 1981
-1. Januar
-1986
 17. Februar
 1981
 1. September 1972
@@ -722,6 +733,7 @@ Tschechische Republik*
 5. Juni
 1974
 16. September 1975
+6. November 2002
 25. Januar
 1973
 5. März
@@ -745,20 +757,6 @@ Tschechische Republik*
 1993
 25. Juni
 1991
-2. Januar
-1980
-9. April
-1973
-13. Mai
-1999
-6. Februar
-1980
-26. April
-1976
-8. Februar
-1980
-1. Januar
-1993
 11
 
 0.790.2
@@ -774,6 +772,13 @@ Nachfolgeerklärung
 
 Inkrafttreten
 
+Spanien
+Sri Lanka
+St. Vincent und die Grenadinen
+Syrien
+Togo
+Trinidad und Tobago
+Tschechische Republik
 Tunesien
 Türkei*
 Ukraine
@@ -789,6 +794,19 @@ Souveräntiät des
 Vereinigten Königreichs
 Zypern
 
+2. Januar
+1980
+9. April
+1973 B
+13. Mai
+1999 B
+6. Februar
+1980 B
+26. April
+1976
+8. Februar
+1980 B
+24. September 1993 N
 18. Mai
 1973
 15. Februar
@@ -809,26 +827,38 @@ Zypern
 9. Oktober
 1973 B
 
+2. Januar
+1980
+9. April
+1973
+13. Mai
+1999
+6. Februar
+1980
+26. April
+1976
+8. Februar
+1980
+1. Januar
+1993
 18. Mai
+1973
 15. Februar
-16. Oktober
-27. Dezember
-7. Januar
-1. August
-4. Oktober
-9. Oktober
-9. Oktober
-9. Oktober
-
-1973
 2007
+16. Oktober
 1973
-1972
+27. Dezember 1972
+7. Januar
 1977
+1. August
 1978
+4. Oktober
 2000
+9. Oktober
 1973
+9. Oktober
 1973
+9. Oktober
 1973
 
 9. Oktober
@@ -836,25 +866,21 @@ Zypern
 
 9. Oktober
 15. Mai
-
-1973
-1973
 
 1973 B
+1973
+
+1973
 1973
 
 * Vorbehalte und Erklärungen.
 ** Einwendungen.
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
 englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003
-Bern, bezogen werden
-a Vom 9. Okt. 1973 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
-Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
-1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik
-China. Auf Grund der chinesischen Erklärung vom 11. Juni 1997 ist das Übereink. seit dem
-1. Juli 1997 auch in der SAR Hongkong anwendbar.
-b Am 1. Jan. 1986 erhielt die Insel Aruba, die ein Teil der Niederländischen Antillen war, die
-innere Autonomie innerhalb des Königreichs der Niederlande. Diese Änd. betrifft nur die
-internen verfassungsrechtlichen Beziehungen innerhalb des Königreichs der Niederlande.
+Bern bezogen werden.
+a Vom 9. Okt. 1973 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997
+bildet Hongkong eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
+Grund der chinesischen Erklärung vom 11. Juni 1997 ist das Übereink. seit dem 1. Juli 1997
+auch in der SAR Hongkong anwendbar.
 
 12
