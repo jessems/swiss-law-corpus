@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 11"
 title: "Loi relative aux centres de loisirs et de rencontres et à la Fondation genevoise pour l’animation socioculturelle"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177770/fr"
+version: "2011-11-22"
+source: "https://www.lexfind.ch/tolv/177771/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31640"
 format: "pdf"
 ---
@@ -67,6 +67,9 @@ Chapitre II Fondation genevoise pour l’animation socioculturelle
 Art. 7 Création, dénomination, autonomie
 1 Sous la dénomination de « Fondation genevoise pour l’animation socioculturelle », il est créé une fondation de droit public dotée de la personnalité juridique.
 2 Autonome dans les limites de la loi, elle est placée sous l’autorité du Conseil d’Etat.
+Art. 7A (4) Approbation des statuts
+Les nouveaux statuts de la Fondation genevoise pour l'animation socioculturelle, adoptés par le conseil de fondation en date du 18 octobre 2010 et abrogeant les statuts du 15 mai
+1998, sont approuvés.
 Art. 8 Mission de la Fondation
 1 La Fondation a pour mission de garantir la réalisation par les centres de leur tâche, en assurant, sur l’ensemble du canton, une politique cohérente en matière de centres de loisirs et
 de rencontres. Elle coordonne les ressources humaines, financières et techniques mises à disposition à cet effet et appuie les centres dans l’élaboration et la conduite de leurs
@@ -89,10 +92,10 @@ b) les organes opérationnels :
 1° le bureau,
 2° le secrétariat général;
 c) l’organe de contrôle.
+
 Art. 11 Composition et rôle du conseil de fondation
 1 Le conseil de fondation est constitué de 17 membres au plus.
 2 Il compte un nombre égal de représentants du canton et des communes, dont au moins un représentant du département de l'instruction publique, de la culture et du sport (3) et un
-
 représentant de la Ville de Genève, qui, ensemble, forment la majorité du conseil.(2)
 3 Sont également représentés au conseil de fondation :
 a) les centres, par des membres des associations de centres, agréés par leur comité et désignés par leur fédération;
@@ -140,12 +143,15 @@ Entrée en vigueur
 
 05.12.2008
 18.05.2010
+23.09.2011
 
 10.02.2009
 18.05.2010
+22.11.2011
 
 Modifications :
 1. n. : 2A, 5/2, ( d. : 6/2-5 >> 6/3-6) 6/2, 8/2;
 n.t. : 1, 4, 6/4, 14/2
 2. n. : 15; n.t. : 1/1, 11/2, 11/5, 12/2
 3. n.t. : rectification selon 7C/1, B 2 05 (11/2)
+4. n. : 7A
