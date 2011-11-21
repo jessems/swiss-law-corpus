@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2011-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20111110/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20111110-fr-pdf-a.pdf"
+version: "2011-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20111122/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20111122-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 10 novembre 2011)
+du 16 mai 2007 (Etat le 22 novembre 2011)
 
 Le Département fédéral de l’économie,
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -241,7 +241,8 @@ des O de l’OVF du 4 mars 2011 (RO 2011 955), du 25 mai 2011 (RO 2011 2337),
 du 3 août 2011 (RO 2011 3729), du 15 août 2011 (RO 2011 3799 3803), du 26 sept. 2011
 (RO 2011 4471), du 3 oct. 2011 (RO 2011 4513), du 7 oct. 2011 (RO 2011 4551),
 du 17 oct. 2011 (RO 2011 4595), du 19 oct. 2011 (RO 2011 4597), du 25 oct. 2011
-(RO 2011 4775) et du 8 nov. 2011, en vigueur depuis le 10 nov. 2011 (RO 2011 4955).
+(RO 2011 4775), du 8 nov. 2011 (RO 2011 4955), du 10 nov. 2011 (RO 2011 5041) et du
+21 nov. 2011, en vigueur depuis le 22 nov. 2011 (RO 2011 5479).
 
 Ordonnance sur les contrôles OITE
 
@@ -1509,10 +1510,8 @@ Décision 2008/866/CE de la Commission du 12 novembre
 l’importation de certains mollusques bivalves destinés à la
 consommation humaine en provenance du Pérou, JO L 307 du
 18.11.2008, p. 9;
-modifiée en dernier lieu par la décision 2010/641/UE de la
-Commission du 22 octobre 2010 modifiant la durée
-d’application de la décision 2008/866/CE, JO L 280 du
-26.10.2010, p. 59.
+modifiée en dernier lieu par la décision d’exécution
+2011/723/UE, JO L 288 du 5.11.2011, p. 26.
 
 4. produits de la pêche et
 de l’aquaculture
@@ -1525,20 +1524,18 @@ Décision 2007/642/CE de la Commission du 4 octobre 2007
 relative à des mesures d’urgence applicables aux produits de
 la pêche importés d’Albanie et destinés à la consommation
 humaine, version du JO L 260 du 5.10.2007, p. 21.
-Règlement (CE) no 601/2008 de la Commission du 25 juin
-2008 relatif à des mesures de protection vis-à-vis de certains
-produits de la pêche importés du Gabon et destinés à la
-consommation humaine, version du JO L 165 du 26.6.2008,
-p. 3.
 Décision 2008/630/CE de la Commission du 24 juillet 2008
 relative à des mesures d’urgence applicables aux crustacés
 importés du Bangladesh et destinés à la consommation
-humaine, version du JO L 205 du 1.8.2008, p. 49.
-Décision 2010/387/UE de la Commission du 12 juillet 2010
-modifiant la décision 2008/630/CE relative à des mesures
-d’urgence applicables aux crustacés importés du Bangladesh et
-destinés à la consommation humaine, version du JO L 178 du
-13.7.2010, p. 31.
+humaine, JO L 205 du 1.8.2008, p. 49 ;
+modifiée en dernier lieu par la décision d’exécution
+2011/742/UE, JO L 297 du 16.11.2011, p. 68.
+Décision 2008/866/CE de la Commission du
+12 novembre 2008 concernant des mesures d’urgence suspendant l’importation de certains mollusques bivalves destinés
+à la consommation humaine en provenance du Pérou, JO L 307
+du 18.11.2008, p. 9;
+modifiée en dernier lieu par la décision d’exécution
+2011/726/UE, JO L 288 du 5.11.2011, p. 26.
 Décision 2010/220/UE de la Commission du 16 avril 2010 sur
 les mesures d’urgence applicables aux lots de produits de la
 pêche issus de l’aquaculture, importés d’Indonésie et destinés à
@@ -1559,16 +1556,6 @@ et suspendant les importations dans la Communauté de lots de
 certains animaux d’aquaculture en provenance de Malaisie,
 version du JO L 337 du 16.12.2008, p. 76.
 
-22
-
-Ordonnance sur les contrôles OITE
-
-916.443.106
-
-Catégorie
-
-Texte législatif de l’UE
-
 6. denrées alimentaires ou
 aliments pour animaux
 contenant du lait ou des
@@ -1580,24 +1567,23 @@ particulières et abrogeant la décision 2008/798/CE, version du
 JO L 311 du 26.11.2009, p. 3, rectifié au JO L 161 du
 29.6.2010, p. 12
 
+22
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+Annexe 216
+
+16
+
+Abrogée par le ch. II de l’O du DFE du 31 oct. 2008, avec effet au 1er janv. 2009
+(RO 2008 5273).
+
 23
 
 916.443.106
 
 Agriculture
-
-Annexe 216
-
-16
-
-24
-
-Abrogée par le ch. II de l’O du DFE du 31 oct. 2008, avec effet au 1er janv. 2009
-(RO 2008 5273).
-
-916.443.106
-
-Ordonnance sur les contrôles OITE
 
 Annexe 317
 (art. 5a)
@@ -1639,6 +1625,8 @@ règlement (UE) no 142/2011,
 
 18
 
+24
+
 valable à
 partir du
 
@@ -1668,9 +1656,9 @@ qui concerne certains échantillons et articles exemptés des contrôles vétér
 aux frontières en vertu de cette directive, JO L 54 du 26.2.2011, p. 1; modifié en dernier
 lieu par le règlement (UE) no 749/2011, JO L 198 du 30.7.2011, p. 3.
 
-25
-
 916.443.106
+
+Ordonnance sur les contrôles OITE
 
 Source
 
@@ -1718,10 +1706,6 @@ transiter selon le règlement (CE) no 829/2007
 
 19
 
-26
-
-Agriculture
-
 valable à
 partir du
 
@@ -1748,9 +1732,9 @@ Règlement (CE) no 829/2007 de la Commission du 28 juin 2007 modifiant les annex
 II, VII, VIII, X et XI du règlement (CE) no 1774/2002 du Parlement européen et du
 Conseil en ce qui concerne la mise sur le marché de certains sous-produits animaux, version du JO L 191 du 21.7.2007, p. 1
 
-916.443.106
+25
 
-Ordonnance sur les contrôles OITE
+916.443.106
 
 Source
 
@@ -1762,6 +1746,10 @@ et destinés à être expédiés ou à transiter selon le règlement (UE)
 no 595/201020
 
 20
+
+26
+
+Agriculture
 
 valable à
 partir du
@@ -1776,11 +1764,9 @@ XI du règlement (CE) no 1774/2002 du Parlement européen et du Conseil établis
 règles sanitaires applicables aux sous-produits animaux non destinés à la consommation
 humaine, version du JO L 173 du 8.7.2010, p. 1
 
-27
-
 916.443.106
 
-Agriculture
+Ordonnance sur les contrôles OITE
 
 Annexe 421
 (art. 5b)
@@ -1877,8 +1863,6 @@ Tous
 
 21
 
-28
-
 Extraits de malt et préparations
 alimentaires de farines, gruaux,
 semoules, amidons, fécules ou extraits
@@ -1900,9 +1884,11 @@ la laiterie
 Introduite par le ch. II de l’O du DFE du 8 avril 2009, en vigueur depuis le
 1er mai 2009 (RO 2009 1619).
 
+27
+
 916.443.106
 
-Ordonnance sur les contrôles OITE
+Agriculture
 
 Numéro de tarif
 des douanes
@@ -1996,6 +1982,9 @@ la laiterie
 
 II. Peuvent être importés sans restriction les produits animaux en provenance
 d’Andorre, de Norvège et de Saint-Marin ainsi que les denrées alimentaires suivantes, à condition qu’elles ne contiennent pas de viande:
+
+28
+
 a.
 
 biscuits et petits produits similaires de la biscuiterie;
@@ -2020,11 +2009,9 @@ f.
 
 capsules en gélatine vides;
 
-29
-
 916.443.106
 
-Agriculture
+Ordonnance sur les contrôles OITE
 
 g.
 
@@ -2109,13 +2096,13 @@ entier éviscéré sans
 limitation de poids par
 personne
 
-30
+29
 
 916.443.106
 
-Ordonnance sur les contrôles OITE
-
 Produits
+
+Agriculture
 
 Origine
 
@@ -2129,6 +2116,8 @@ sous le ch. I, let. b. et sous-produits ani- Groenland, Islande
 maux destinés à l’alimentation
 des animaux de compagnie
 
+30
+
 Conditions
 
 au maximum 10 kg par
@@ -2137,11 +2126,3 @@ au maximum 2 kg
 par personne
 au maximum 10 kg par
 personne
-
-31
-
-916.443.106
-
-32
-
-Agriculture

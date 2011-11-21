@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2011-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20111110/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20111110-de-pdf-a.pdf"
+version: "2011-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20111122/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20111122-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 10. November 2011)
+vom 16. Mai 2007 (Stand am 22. November 2011)
 
 Das Eidgenössische Volkswirtschaftsdepartement (EVD),
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -235,8 +235,6 @@ Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
 zuletzt geändert durch Durchführungsverordnung
 (EU) Nr. 991/2011, ABl. L 261 vom 6.10.2011, S. 19.
-Entscheidung 2007/453/EG der Kommission vom
-29. Juni 2007 zur Festlegung des BSE-Status von Mitglied-
 
 15
 
@@ -249,8 +247,9 @@ Bereinigt gemäss Ziff. I der V des BVET vom 25. Nov. 2010 (AS 2010 5541), vom
 vom 25. Mai 2011 (AS 2011 2337), vom 3. Aug. 2011 (AS 2011 3729), vom
 15. Aug. 2011 (AS 2011 3803), vom 26. Sept. 2011 (AS 2011 4471), vom 3. Okt. 2011
 (AS 2011 4513), vom 7. Okt. 2011 (AS 2011 4551), vom 17. Okt. 2011 (AS 2011 4595),
-vom 19. Okt. 2011 (AS 2011 4597), vom 25. Okt. 2011 (AS 2011 4775) und vom
-8. Nov. 2011, in Kraft seit 10. Nov. 2011 (AS 2011 4955).
+vom 19. Okt. 2011 (AS 2011 4597), vom 25. Okt. 2011 (AS 2011 4775), vom
+8. Nov. 2011 (AS 2011 4955), vom 10. Nov. 2011 (AS 2011 5041) und vom
+21. Nov. 2011, in Kraft seit 22. Nov. 2011 (AS 2011 5479).
 
 916.443.106
 
@@ -260,7 +259,8 @@ Kategorie
 
 EU-Erlass
 
-staaten, Drittländern oder Gebieten davon nach ihrem BSE
+Entscheidung 2007/453/EG der Kommission vom
+29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSE
 Risiko, ABl. L 172 vom 30.6.2007, S. 84;
 zuletzt geändert durch Beschluss 2010/749/EU, ABl. L 318
 vom 4.12.2010, S. 47.
@@ -1375,9 +1375,8 @@ Entscheidung 2008/866/EG der Kommission vom
 12. November 2008 über Sofortmassnahmen zur Aussetzung
 der Einfuhr bestimmter Muscheln für den menschlichen
 Verzehr aus Peru, ABl. L 307 vom 18.11.2008, S. 9;
-zuletzt geändert durch Beschluss 2010/641/EU der Kommission vom 22. Oktober 2010 zur Änderung der Entscheidung
-2008/866/EG hinsichtlich ihrer Geltungsdauer, ABl. L 280
-vom 26.10.2010, S. 59.
+zuletzt geändert durch Durchführungsbeschluss 2011/723/EU,
+ABl. L 288 vom 5.11.2011, S. 26.
 
 21
 
@@ -1401,24 +1400,25 @@ Entscheidung 2007/642/EG der Kommission vom
 4. Oktober 2007 über Sofortmassnahmen für die Einfuhr von
 zum Verzehr bestimmten Fischereierzeugnissen aus Albanien,
 Fassung gemäss ABl. L 260 vom 5.10.2007, S. 21.
-Verordnung (EG) Nr. 601/2008 der Kommission vom
-25. Juni 2008 über Schutzmassnahmen, die für bestimmte, aus
-Gabun eingeführte und für den menschlichen Verzehr bestimmte Fischereierzeugnisse gelten, Fassung gemäss
-ABl. L 165 vom 26.6.2008, S. 3.
-Entscheidung 2008/630/EG der Kommission vom 24. Juli
-2008 über Sofortmassnahmen für die Einfuhr von zum Verzehr
-bestimmten Krustentieren aus Bangladesch, Fassung gemäss
-ABl. L 205 vom 1.8.2008, S. 49.
-Beschluss 2010/387/EU der Kommission vom 12. Juli 2010
-zur Änderung der Entscheidung 2008/630/EG über Sofortmassnahmen für die Einfuhr von zum Verzehr bestimmten
-Krustentieren aus Bangladesch, Fassung gemäss ABl. L 178
-vom 13.7.2010, S. 31.
+Entscheidung 2008/630/EG der Kommission vom
+24. Juli 2008 über Sofortmassnahmen für die Einfuhr von
+zum Verzehr bestimmten Krustentieren aus Bangladesch,
+ABl. L 205 vom 1.8.2008, S. 49;
+zuletzt geändert durch Durchführungsbeschluss 2011/742/EU,
+ABl. L 297 vom 16.11.2011, S. 68.
+Entscheidung 2008/866/EG der Kommission vom
+12. November 2008 über Sofortmassnahmen zur Aussetzung
+der Einfuhr bestimmter Muscheln für den menschlichen
+Verzehr aus Peru, ABl. L 307 vom 18.11.2008, S. 9;
+zuletzt geändert durch Durchführungsbeschluss 2011/723/EU,
+ABl. L 288 vom 5.11.2011, S. 26.
 Beschluss 2010/220/EU der Kommission vom 16. April 2010
 über Sofortmassnahmen für aus Indonesien eingeführte Sendungen mit zum menschlichen Verzehr bestimmten Zuchtfischereierzeugnissen, Fassung gemäss ABl. L 97 vom
 17.4.2010, S. 17.
 Beschluss 2010/381/EU der Kommission vom 8. Juli 2010
 über Sofortmassnahmen für aus Indien eingeführte Sendungen
-mit zum menschlichen Verzehr bestimmten Aquakulturerzeugnissen, Fassung gemäss ABI. L 174 vom 9.7.2010, S. 51.
+mit zum menschlichen Verzehr bestimmten Aquakulturerzeugnissen, Fassung gemäss ABl. L 174 vom 9.7.2010,
+S. 51.
 
 5. lebende Fische und
 Aquakulturerzeugnisse
