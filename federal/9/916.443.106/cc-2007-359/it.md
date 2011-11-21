@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2011-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20111110/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20111110-it-pdf-a.pdf"
+version: "2011-11-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20111122/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20111122-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 10 novembre 2011)
+del 16 maggio 2007 (Stato 22 novembre 2011)
 
 Il Dipartimento federale dell’economia (DFE),
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -251,8 +251,9 @@ Aggiornato dai n. I delle O dell’UFV del 25 nov. 2010 (RU 2010 5541), del 10 d
 25 mag. 2011 (RU 2011 2337), del 3 ago. 2011 (2011 3729), del 15 ago. 2011
 (RU 2011 3803), del 26 set. 2011 (RU 2011 4471), del 3 ott. 2011 (RU 2011 4513), del
 7 ott. 2011 (RU 2011 4551), del 17 ott. 2011 (RU 2011 4595), del 19 ott. 2011
-(RU 2011 4597), del 25 ott. 2011 (RU 2011 4775) e del 8 nov. 2011, in vigore dal
-10 nov. 2011 (RU 2011 4955).
+(RU 2011 4597), del 25 ott. 2011 (RU 2011 4775), del 8 nov. 2011 (RU 2011 4955), del
+10 nov. 2011 (RU 2011 5041) e del 21 nov. 2011, in vigore dal 22 nov. 2011
+(RU 2011 5479).
 
 916.443.106
 
@@ -1416,25 +1417,26 @@ Decisione 2008/866/CE della Commissione, del
 sospendono le importazioni dal Perù di determinati molluschi
 bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
 pag. 9;
-modificata in ultimo dalla decisione 2010/641/UE della Commissione, del 22 ottobre 2010, che modifica la decisione
-2008/866/CE per quanto riguarda il suo periodo di applicazione, GU L 280 del 26.10.2010, pag. 59.
+modificata in ultimo dalla decisione di esecuzione
+2011/723/UE, GU L 288 del 5.11.2011, pag. 26.
 
 4. prodotti della pesca e
 dell’acquacoltura
 
-Decisione 2002/249/CE della Commissione, del 27 marzo
-2002, recante misure di protezione nei confronti di alcuni
-prodotti della pesca e dell’acquacoltura destinati al consumo
-umano e importati dal Myanmar, versione della GU L 84 del
-28.3.2002, pag. 73.
-Decisione 2007/642/CE della Commissione, del 4 ottobre
-2007, relativa a misure d’emergenza che si applicano ai prodotti della pesca importati dall’Albania e destinati al consumo
-umano, versione della GU L 260 del 5.10.2007, pag. 21.
-Regolamento (CE) n. 601/2008 della Commissione, del
-25 giugno 2008, relativo a misure di protezione che si
-applicano ad alcuni prodotti della pesca importati dal Gabon e
-destinati al consumo umano, versione della GU L 165 del
-26.6.2008, pag. 3.
+Decisione 2002/249/CE della Commissione, del
+27 marzo 2002, recante misure di protezione nei confronti di
+alcuni prodotti della pesca e dell’acquacoltura destinati al
+consumo umano e importati dal Myanmar, versione della
+GU L 84 del 28.3.2002, pag. 73.
+Decisione 2007/642/CE della Commissione, del
+4 ottobre 2007, relativa a misure d’emergenza che si applicano
+ai prodotti della pesca importati dall’Albania e destinati
+al consumo umano, versione della GU L 260 del 5.10.2007,
+pag. 21.
+Decisione 2008/630/CE della Commissione, del
+24 luglio 2008, relativa a misure urgenti da applicare
+ai crostacei importati dal Bangladesh destinati al consumo
+umano, GU L 205 dell’1.8.2008, pag. 49;
 
 21
 
@@ -1446,18 +1448,18 @@ Agricoltura
 
 Testo normativo dell’UE
 
-Decisione 2008/630/CE della Commissione, del 24 luglio
-2008, relativa a misure urgenti da applicare ai crostacei
-importati dal Bangladesh destinati al consumo umano, versione
-della GU L 205 dell’1.8.2008, pag. 49.
-Decisione 2010/387/UE della Commissione, del 12 luglio
-2010, che modifica la decisione 2008/630/CE relativa a misure
-urgenti da applicare ai crostacei importati dal Bangladesh
-destinati al consumo umano, versione della GU L 178 del
-13.7.2010, pag. 31.
-Decisione 2010/220/UE della Commissione, del 16 aprile
-2010, relativa a misure d’emergenza che si applicano alle
-partite di prodotti della pesca d’allevamento importati
+modificata in ultimo dalla decisione di esecuzione
+2011/742/UE, GU L 297 del 16.11.2011, pag. 68.
+Decisione 2008/866/CE della Commissione, del
+12 novembre 2008, relativa a misure di emergenza che
+sospendono le importazioni dal Perù di determinati molluschi
+bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
+pag. 9;
+modificata in ultimo dalla decisione di esecuzione
+2011/723/UE, GU L 288 del 5.11.2011, pag. 26.
+Decisione 2010/220/UE della Commissione, del
+16 aprile 2010, relativa a misure d’emergenza che si applicano
+alle partite di prodotti della pesca d’allevamento importati
 dall’Indonesia e destinati al consumo umano, versione della
 GU L 97 del 17.4.2010, pag. 17.
 Decisione 2010/381/UE della Commissione, dell’8 luglio 2010,
