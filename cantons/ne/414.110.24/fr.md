@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.24"
 title: "Règlement concernant la formation de Designer dipl. ES, orientation Design de produit, spécialisation Objets horlogers"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63979/fr"
+version: "2011-11-25"
+source: "https://www.lexfind.ch/tolv/63981/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12228"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant la formation de Designer dipl. ES, orientation
 Design de produit, spécialisation Objets horlogers
 
 Etat au
-er
-1 janvier 2011
+25 novembre 2011
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -63,9 +62,7 @@ filière de formation ou d'un titre jugé équivalent;
 Les conditions et procédures d'admission sont fixées dans des directives
 arrêtées par la direction de l'EAA.
 
-o
-
-FO 2009 N 44
+FO 2009 N° 44
 1)
 RS 412.10
 2)
@@ -216,8 +213,8 @@ fédérale suivante:
 2
 
 Les notes sont calculées au centième de point et arrondies au demi-point
-supérieur à partir de 25 centièmes ou à l'entier supérieur à partir de 75
-centièmes. La première note suffisante est 4.0.
+supérieur à partir de 25 centièmes ou à l'entier supérieur à partir de
+75 centièmes. La première note suffisante est 4.0.
 Calcul des
 moyennes
 
@@ -269,8 +266,7 @@ NEA : note de l'examen de fin d'année dans la branche "Atelier central"
 Dans la branche "Atelier central", cinq notes au minimum sont requises en
 plus de la note de l'examen de fin d'année.
 Moyenne générale Art. 16 1Au terme de chaque année (fin des semestres 2 et 4), une moyenne
-annuelle de toutes
-générale annuelle de toutes les branches est calculée sur la base des
+annuelle de toutes générale annuelle de toutes les branches est calculée sur la base des
 les branches
 
 moyennes annuelles de branche.
@@ -478,15 +474,15 @@ lorsque les étudiants sont en mesure d'attester d'une activité professionnelle
 au sein d'une entreprise horlogère disposant d'un département de design
 horloger ou d'une agence de design horloger, d'une durée équivalente au
 double du stage obligatoire en entreprise.
-Titre, orientation et
-spécialisation du
-diplôme
 
 6
 
 414.110.24
-Art. 31 1Les étudiants qui ont réuni toutes les conditions d'obtention reçoivent
+Titre, orientation et Art. 31 1Les étudiants qui ont réuni toutes les conditions d'obtention reçoivent
+spécialisation du
 un diplôme qui les autorise à porter le titre de "Designer diplômée ES" /
+diplôme
+
 "Designer diplômé ES".
 2
 
@@ -501,15 +497,15 @@ TITRE VII
 Dispositions financières
 Finances d'études
 
-Art. 32 Les frais suivants sont à la charge des étudiants durant toute la durée
-de la formation:
+Art. 324) Les frais suivants sont à la charge des étudiants durant toute la
+durée de la formation:
 a) taxe d'inscription;
 b) taxe d'études;
 c) contribution intercantonale (cas échéant);
 d) frais de matériel d'enseignement;
 e) frais d'équipement et d'outillage personnel;
 f) frais relatifs au stage en entreprise;
-g) frais de certification intercantonale en anglais;
+g) frais de certification internationale en anglais;
 h) frais relatifs à l'examen de diplôme;
 i) frais de déplacements;
 j) frais de logement et nourriture.
@@ -518,7 +514,7 @@ TITRE VIII
 Dispositions finales
 Voies de recours
 
-Art. 334) 1Les décisions prises en application du présent règlement peuvent
+Art. 335) 1Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours, dans les trente jours, en deux exemplaires, auprès du
 Département de l'éducation, de la culture et des sports, puis auprès du
 Tribunal cantonal.
@@ -528,8 +524,8 @@ Le recours doit être signé, indiquer la décision attaquée, les motifs, les
 conclusions et les moyens de preuve éventuels.
 3
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979,
-s'applique pour le surplus.
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
+19796), s'applique pour le surplus.
 Entrée en vigueur
 
 Art. 34 1Le présent règlement entre en vigueur au début de la rentrée scolaire
@@ -540,9 +536,12 @@ Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil
 systématique de la législation neuchâteloise.
 
 4)
+5)
+6)
 
+Teneur selon A du 25 novembre 2011 (FO 2011 N° 48) avec effet immédiat
 er
-
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+RSN 152.130
 
 7
