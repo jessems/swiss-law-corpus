@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/15799/de"
+version: "2011-11-28"
+source: "https://www.lexfind.ch/tolv/15801/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "pdf"
 ---
@@ -91,7 +91,7 @@ mit Bundesbeschluss vom 11. Juni 1986 gewährleistet, §
 Bundesgesetzgebung (BBI 1986 II 681); in Kraft seit 1. Januar 1987.
 Ergänzung vom 21. März 1988 (GS 30.92), in Kraft seit 1. November 1989.
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 2.
 
@@ -204,7 +204,7 @@ Jeder kann an den Ombudsman gelangen.
 
 Fassung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011.
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 § 14
 Verwirklichung der Grundrechte
@@ -327,7 +327,7 @@ Persönliche Pflichten
 Persönliche Pflichten
 Jeder hat die Pflichten zu erfüllen, die ihm die Rechtsordnung des Bundes, des
 Kantons und der Gemeinde auferlegt.
-86 - 1.1.2011
+88 - 1.1.2012
 
 Volkswahlen
 
@@ -399,7 +399,7 @@ Das Recht der Stimmberechtigten, Initiativbegehren in den Gemeinden einzu1
 
 Fassung vom 12. November 1998 (GS 33.1308), in Kraft seit 1. September 2000.
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 8
 
@@ -561,7 +561,7 @@ Parteien und interessierte Organisationen zur Vernehmlassung eingeladen.
 
 Ergänzung vom 12. März 1998 (GS 33.749), in Kraft seit 1. Januar 2000.
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 7.
 
@@ -694,7 +694,7 @@ Fassung vom 19. Oktober 1989 (GS 31.488), in Kraft seit 1. Januar 1994.
 Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
 Fassung vom 19. Oktober 1989 (GS 31.488), in Kraft seit 1. Januar 1994.
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 1
 
@@ -756,7 +756,7 @@ Mitarbeiterinnen und Mitarbeiter des Kantons werden in der Regel durch öf1
 
 Ergänzung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998.
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 14
 
@@ -832,19 +832,6 @@ Angebrochene Amtsperioden sind ganzen gleichgestellt.
 
 1
 
-16
-
-§ 60
-Verantwortlichkeiten
-Das Gesetz regelt die Verantwortlichkeit der Behördenmitglieder sowie der Mitarbeiterinnen und Mitarbeiter gegenüber Kanton und Gemeinden.1
-2
-Für Äusserungen im Landrat und in seinen Kommissionen können die Mitglieder
-des Landrates rechtlich nicht belangt werden. Der Landrat ist jedoch befugt, mit
-der Mehrheit von zwei Dritteln der anwesenden Mitglieder die Straffreiheit aufzuheben, wenn diese offensichtlich missbraucht wird.
-
-1
-
-2.
 § 55
 Öffentlichkeit
 Die Verhandlungen des Landrates und der Gerichte sind öffentlich. Ausnahmen
@@ -857,35 +844,30 @@ bezeichnet.
 W er ein schutzwürdiges Interesse glaubhaft machen kann, hat Anspruch auf
 Einsicht in die anderen amtlichen Akten, sofern nicht öffentliche oder private
 Interessen deren Geheimhaltung erfordern.
+
+16
+
+100
+
+§ 60
+Verantwortlichkeiten
+Das Gesetz regelt die Verantwortlichkeit der Behördenmitglieder sowie der Mitarbeiterinnen und Mitarbeiter gegenüber Kanton und Gemeinden.1
+2
+Für Äusserungen im Landrat und in seinen Kommissionen können die Mitglieder
+des Landrates rechtlich nicht belangt werden. Der Landrat ist jedoch befugt, mit
+der Mehrheit von zwei Dritteln der anwesenden Mitglieder die Straffreiheit aufzuheben, wenn diese offensichtlich missbraucht wird.
+
+1
+
+2.
+
+Landrat
+
 1
 
 § 56
 Information
 Die Behörden informieren die Öffentlichkeit über ihre Tätigkeit.
-§ 57
-Amtssprache
-Amtssprache ist Deutsch.
-2
-Alle Behörden und Amtsstellen von Kanton und Gemeinden nehmen auch Eingaben in einer anderen Amtssprache des Bundes entgegen.
-
-1
-
-§ 58
-Ausstand
-Behördenmitglieder sowie Mitarbeiterinnen und Mitarbeiter treten bei Geschäften, die sie unmittelbar betreffen, in den Ausstand.3
-2
-Die Ausstandspflicht gilt für Vorbereitung, Beratung und Beschlussfassung.
-
-1
-
-§ 59
-Amtsgelübde
-Behördemitglieder geloben bei Amtsantritt die Beachtung von Verfassung und
-Gesetz.
-
-100
-
-Landrat
 
 § 61
 Stellung
@@ -917,17 +899,26 @@ sofort in Kraft gesetzt werden, wenn es der Landrat mit der Mehrheit von zwei
 Dritteln der anwesenden Mitglieder beschliesst. Die Volksabstimmung findet innert sechs Monaten nach Inkrafttreten statt.
 1
 
-§ 64
-Staatsverträge
-1
-Der Landrat genehmigt:
-a. Staatsverträge, die der Volksabstimmung unterliegen,
-b. alle übrigen Staatsverträge, soweit nicht der Regierungsrat durch Gesetz
-zum endgültigen Abschluss ermächtigt ist.
+§ 57
+Amtssprache
+Amtssprache ist Deutsch.
 2
+Alle Behörden und Amtsstellen von Kanton und Gemeinden nehmen auch Eingaben in einer anderen Amtssprache des Bundes entgegen.
 
-Erfordern Staatsverträge Verfassungs- oder Gesetzesänderungen, so nimmt der
-Landrat diese gleichzeitig mit der Genehmigung vor.
+1
+
+§ 58
+Ausstand
+Behördenmitglieder sowie Mitarbeiterinnen und Mitarbeiter treten bei Geschäften, die sie unmittelbar betreffen, in den Ausstand.3
+2
+Die Ausstandspflicht gilt für Vorbereitung, Beratung und Beschlussfassung.
+
+1
+
+§ 59
+Amtsgelübde
+Behördemitglieder geloben bei Amtsantritt die Beachtung von Verfassung und
+Gesetz.
 
 1
 2
@@ -937,7 +928,15 @@ Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998.
 Fassung vom 5. Dezember 1988 (GS 30.102), in Kraft seit 1. Juli 1989.
 Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998.
 
-86 - 1.1.2011
+88 - 1.1.2012
+
+§ 64
+Staatsverträge
+1
+Der Landrat genehmigt:
+a. Staatsverträge, die der Volksabstimmung unterliegen,
+b. alle übrigen Staatsverträge, soweit nicht der Regierungsrat durch Gesetz
+zum endgültigen Abschluss ermächtigt ist.
 
 1
 2
@@ -949,8 +948,11 @@ Fassung vom 19. Oktober 1989 (GS 31.488), in Kraft seit 1. Januar 1994.
 
 100
 
-3
+2
 
+Erfordern Staatsverträge Verfassungs- oder Gesetzesänderungen, so nimmt der
+Landrat diese gleichzeitig mit der Genehmigung vor.
+3
 Er kann bei der Vorbereitung wichtiger Staatsverträge, die seiner Genehmigung
 unterliegen, Kommissionen einsetzen, die den Regierungsrat bei den Vertragsverhandlungen begleitend beraten.
 § 65
@@ -992,8 +994,7 @@ W eitere Zuständigkeiten können dem Landrat durch Gesetz eingeräumt werden.
 Konstituierung
 Der Landrat wählt aus seiner Mitte den Präsidenten und den Vizepräsidenten für
 ein Jahr.
-
-86 - 1.1.2011
+88 - 1.1.2012
 
 18
 
@@ -1166,7 +1167,7 @@ werden.
 1
 2
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 100
 
@@ -1267,7 +1268,7 @@ Fassung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011.
 Fassung vom 22. Februar 2001 (GS 34.158), in Kraft seit 1. April 2002.
 Aufgehoben am 22. Februar 2001 (GS 34.158), mit Wirkung ab 1. April 2002.
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 3
 
@@ -1392,6 +1393,15 @@ Verfassungsrechtliche Grundlage
 Die Übernahme neuer kantonaler Aufgaben, deren Erfüllung dem Kanton nicht
 durch Bundesrecht auferlegt wird, bedarf einer Verfassungsänderung. Diese ist
 gleichzeitig mit den gesetzlichen Ausführungsbestimmungen dem Volk vorzulegen.
+§ 91
+Zusammenarbeit
+Der Kanton arbeitet bei der Erfüllung der öffentlichen Aufgaben mit den Gemeinden zusammen.
+
+1
+
+Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998.
+
+88 - 1.1.2012
 
 § 96
 Schulträger
@@ -1403,16 +1413,6 @@ Schulbereich.
 Er kann mit anderen Kantonen Verträge abschliessen sowie Schulen und
 Lehranstalten gemeinsam führen.
 1
-
-§ 91
-Zusammenarbeit
-Der Kanton arbeitet bei der Erfüllung der öffentlichen Aufgaben mit den Gemeinden zusammen.
-
-1
-
-Fassung vom 25. September 1997 (GS 32.1032), in Kraft seit 1. April 1998.
-
-86 - 1.1.2011
 
 25
 
@@ -1531,7 +1531,7 @@ und Kulturgüter.
 1
 2
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 Fassung vom 22. Mai 2003 (GS 34.1237), in Kraft seit 1. November 2003.
 Ergänzung vom 22. Mai 2003 (GS 34.1237), in Kraft seit 1. November 2003.
@@ -1642,7 +1642,7 @@ medizinische Versorgung der Bevölkerung sicher. Die Gemeinden fördern die
 4
 Der Kanton sorgt für die Ausbildung von Spitalpersonal, beteiligt sich an der
 medizinischen Lehre und ordnet die Ausübung der Heilberufe.
-86 - 1.1.2011
+88 - 1.1.2012
 
 1
 
@@ -1757,7 +1757,7 @@ Der Kanton unterstützt zusammen mit den Einwohnergemeinden die W aldwirtschaft.
 1
 2
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 Ergänzung vom 5. Juni 2005 (GS 35.892), in Kraft seit 6. Juni 2005.
 Fassung vom 11. Juni 1998 (GS 33.498), in Kraft seit 1. Januar 1999.
@@ -1814,7 +1814,7 @@ Kanton und Gemeinden sorgen für eine auf die öffentlichen Aufgaben abgestimmte
 Ergänzung vom 30. März 1992 (GS 31.322); in der Volksabstimmung vom 6. Dezember 1992 angenommen; mit
 Bundesbeschluss vom 14. Dezember 1993 gewährleistet (GS 31.539). In Kraft seit 1. August 1993.
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 32
 
@@ -1893,6 +1893,12 @@ e. die Möglichkeit der Steuerflucht und der Verringerung des Steuersubstrates,
 f. die Gleichbehandlung juristischer Personen, ungeachtet ihrer Rechtsform,
 unter Vorbehalt gesetzlicher Steuerbefreiung in besonderen Fällen.
 
+34
+
+100
+
+Achter Abschnitt: Staat und Kirchen
+
 1
 
 2
@@ -1904,21 +1910,10 @@ c. das selbstgenutzte W ohnungseigentum.
 3
 
 Steuerhinterziehung und Steuerbetrug sind mit wirksamen Sanktionen zu bekämpfen.
-§ 134
-Finanzausgleich und Steueranteile der Gemeinden
-1
-Der Kanton stellt den Finanzausgleich sicher.
-2
-Durch den Finanzausgleich sollen ausgewogene Verhältnisse in der Steuerbelastung sowie in den Leistungen der Gemeinden erreicht werden.
-§ 135
-Gesetzesgrundlage
-Das Gesetz regelt die Grundzüge des Finanzhaushaltes, der Abgabenerhebung
-und des Finanzausgleichs. Es legt die Anteile der Gemeinden am Ertrag der
-kantonalen Steuern fest.
 
-Achter Abschnitt: Staat und Kirchen
 § 136
 Kirchen und Religionsgemeinschaften
+1
 Die Evangelisch-reformierte, die Römisch-katholische und die Christkatholische
 Kirche werden als Landeskirchen anerkannt.
 2
@@ -1926,16 +1921,9 @@ Sie sind öffentlichrechtliche Körperschaften mit eigener Rechtspersönlichkeit
 3
 Andere Religionsgemeinschaften können die kantonale Anerkennung erlangen.
 Das Gesetz regelt Voraussetzungen, Inhalt und Verfahren.
-1
-
-86 - 1.1.2011
-
-34
-
-100
-
 § 137
 Selbständigkeit der Landeskirchen
+1
 Die Landeskirchen ordnen ihre Angelegenheiten im Rahmen von Verfassung
 und Gesetz selbständig.
 2
@@ -1943,8 +1931,6 @@ Erlass und Änderung der Kirchenverfassungen bedürfen der Zustimmung der
 Mehrheit der stimmenden Kirchenglieder und unterliegen der Genehmigung des
 Regierungsrates. Diese wird erteilt, wenn nicht Bundesrecht oder kantonales
 Recht entgegensteht.
-1
-
 § 138
 Zugehörigkeit zu einer Landeskirche, Stimm- und Wahlrecht
 Kantonseinwohner gehören der Landeskirche ihrer Konfession an, wenn sie die
@@ -1957,6 +1943,17 @@ Kirchgemeinden.
 
 1
 
+§ 133a
+
+1
+
+Einfaches, leicht verständliches und nachvollziehbares
+Steuergesetz
+1
+Das Steuergesetz ist einfach, leicht verständlich und nachvollziehbar auszugestalten. Das Ausfüllen der Steuererklärung soll wenig Zeit und ihre Überprüfung wenig Kontrollaufwand erfordern.
+2
+Die Kantonsbehörden setzen sich für eine Vereinfachung der Bundesgesetzgebung im Sinne von Absatz 1 ein.
+
 § 139
 Kirchgemeinden
 Die Landeskirchen gliedern sich nach den Bestimmungen ihrer Kirchenverfassung in Kirchgemeinden.
@@ -1966,6 +1963,24 @@ Kirchgemeinden sind öffentlichrechtliche Körperschaften mit eigener Rechtspers
 Die Kirchenverfassungen bestimmen Stellung und Organisation der Kirchgemeinden. Sie ordnen das Verfahren bei Vereinigung und Teilung.
 1
 
+§ 134
+Finanzausgleich und Steueranteile der Gemeinden
+1
+Der Kanton stellt den Finanzausgleich sicher.
+2
+Durch den Finanzausgleich sollen ausgewogene Verhältnisse in der Steuerbelastung sowie in den Leistungen der Gemeinden erreicht werden.
+§ 135
+Gesetzesgrundlage
+Das Gesetz regelt die Grundzüge des Finanzhaushaltes, der Abgabenerhebung
+und des Finanzausgleichs. Es legt die Anteile der Gemeinden am Ertrag der
+kantonalen Steuern fest.
+
+1
+
+Ergänzung vom 27. Januar 2011 (GS 37.720), in Kraft seit 28. November 2011.
+
+88 - 1.1.2012
+
 § 140
 Finanzwesen
 Die Kirchgemeinden erheben von den Angehörigen ihrer Konfession für die Erfüllung ihrer Aufgaben Kirchensteuern nach den Bestimmungen des Gesetzes
@@ -1973,17 +1988,6 @@ und der Kirchenverfassung. Die Landeskirchen regeln den Finanzausgleich zwischen
 2
 Der Ertrag der von den juristischen Personen erhobenen kantonalen Kirchensteuern wird an die Landeskirchen entsprechend der Zahl ihrer Kirchenglieder
 verteilt.
-3
-Der Kanton leistet Beiträge an die Landeskirchen nach Massgabe des Gesetzes.
-1
-
-§ 141
-Rechtspflege
-Die Landeskirchen richten eine Instanz zur Beurteilung streitiger Rechtsverhältnisse und Erlasse ein. Diese kann von Kirchengliedern und Kirchgemeinden
-angerufen werden.
-2
-Die Landeskirchen können den Kirchgemeinden die Einrichtung einer Vorinstanz gestatten oder vorschreiben.
-
 1
 
 35
@@ -1992,6 +1996,16 @@ Die Landeskirchen können den Kirchgemeinden die Einrichtung einer Vorinstanz ge
 
 3
 
+Der Kanton leistet Beiträge an die Landeskirchen nach Massgabe des Gesetzes.
+
+§ 141
+Rechtspflege
+1
+Die Landeskirchen richten eine Instanz zur Beurteilung streitiger Rechtsverhältnisse und Erlasse ein. Diese kann von Kirchengliedern und Kirchgemeinden
+angerufen werden.
+2
+Die Landeskirchen können den Kirchgemeinden die Einrichtung einer Vorinstanz gestatten oder vorschreiben.
+3
 Erlasse und letztinstanzliche Entscheide der Landeskirchen können durch Kirchenglieder und Kirchgemeinden beim Verwaltungsgericht angefochten werden.
 4
 Das Verwaltungsgericht überprüft die Übereinstimmung des angefochtenen
@@ -2027,17 +2041,17 @@ zeitlich gestaffelt, vorgelegt werden.
 4
 W ird ein Entwurf vom Volk abgelehnt, so hat der Verfassungsrat einen zweiten
 Entwurf vorzulegen. W ird auch dieser abgelehnt, so gilt die Totalrevision als gescheitert.
+
+36
+
 § 145
 Teilrevision
+1
 Die Teilrevision kann eine einzelne Bestimmung oder mehrere sachlich zusammenhängende Bestimmungen betreffen.
 2
 Beschliesst der Landrat eine Teilrevision oder stimmt er einem Volks- oder
 Gemeindebegehren auf Teilrevision zu, so kann er diesen Beschluss dem Volk
 zur Abstimmung unterbreiten.
-
-1
-
-36
 
 Zehnter Abschnitt: Übergangsbestimmungen
 § 146
@@ -2045,11 +2059,12 @@ Inkrafttreten
 Diese Verfassung tritt nach der Annahme durch das Volk 1 und der Gewährleistung durch die Bundesversammlung2 am darauffolgenden 1. Januar in Kraft3 .
 § 147
 Aufhebung bisherigen Rechts
-1
 Die Staatsverfassung des Kantons Basel-Landschaft vom 4. April 1892 4 ist aufgehoben.
 2
 Bestimmungen, welche der vorliegenden Verfassung inhaltlich widersprechen,
 treten ausser Kraft.
+1
+
 § 148
 Beschränkte Weitergeltung bisherigen Rechts
 Bestimmungen, die in einem nach dieser Verfassung nicht mehr zulässigen
@@ -2071,16 +2086,12 @@ die Frist acht W ochen, auch wenn sie vor dem Inkrafttreten der neuen Verfassung
 § 151
 Mitwirkung der Gemeinden
 Bis zum Erlass gesetzlicher Bestimmungen gilt folgende Regelung:
-a. Gemeindebegehren gemäss § 49 Absatz 1 werden durch die Gemeindeversammlung bzw. durch den Einwohnerrat gestellt. Diese Beschlüsse unterstehen dem Referendum nicht.
-b. Das Recht der Gemeinden, gemäss § 49 Absatz 3 angehört zu werden,
-nimmt der Gemeinderat wahr.
-
 1
 2
 3
 4
 
-86 - 1.1.2011
+88 - 1.1.2012
 
 100
 
@@ -2095,16 +2106,72 @@ GS 14.177
 
 100
 
+a.
+
+Gemeindebegehren gemäss § 49 Absatz 1 werden durch die Gemeindeversammlung bzw. durch den Einwohnerrat gestellt. Diese Beschlüsse unterstehen dem Referendum nicht.
+Das Recht der Gemeinden, gemäss § 49 Absatz 3 angehört zu werden,
+nimmt der Gemeinderat wahr.
+
+b.
+
+38
+
+Verfahrensgerichts in Strafsachen endet, sobald sämtliche Rechtsmittelverfahren
+im Sinne von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung 1
+abgeschlossen sind. Danach ist das Kantonsgericht, Abteilung Strafrecht, die
+Nachfolgebehörde des Verfahrensgerichts in Strafsachen, sofern das Bundesrecht nicht eine andere Zuständigkeit vorsieht.
+
 § 152
 Behörden und Beamte
-1
 Behörden und Beamte bleiben bis zum Ablauf der Amtsperiode nach bisherigem Recht im Amt.
 2
 Für Neuwahlen und Ersatzwahlen gelten die Bestimmungen dieser Verfassung.
 3
 Behörden, die durch die Verfassung neu geschaffen werden, sind ohne Verzug
 zu wählen.
+1
 
+§ 153
+Verfassungsgerichtsbarkeit
+Bis zum Inkrafttreten gesetzlicher Bestimmungen über die Verfassungsgerichtsbarkeit gilt für das Verfahren sinngemäss das Gesetz über die Rechtspflege in
+Verwaltungs- und Sozialversicherungssachen 1 .
+§ 154
+Verfassungsrechtliche Grundlage
+Bestimmungen über die Erfüllung öffentlicher Aufgaben, die einer verfassungsmässigen Grundlage gemäss § 90 entbehren, bleiben bis zu ihrer Änderung in
+Kraft.
+§ 155 2
+Vermögensausscheidung betreffend das Laufental
+Entstehen dem Kanton Basel-Landschaft aus der Vermögensausscheidung mit
+dem Kanton Bern betreffend das Laufental Ausgaben, so gelten diese als endgültig bewilligt.
+§ 156 3
+
+Verkürzung der Amtsperiode infolge Umstellung auf das
+Staatsanwaltschaftsmodell
+Die Amtsperiode 2010-2014 folgender Behördenmitglieder endet am 31. Dezember 2010:
+a. Leiterinnen und Leiter der Statthalterämter;
+b. Leiterin oder Leiter des besonderes Untersuchungsrichteramtes.
+§ 157 4
+Amtsperiode des Verfahrensgerichts in Strafsachen
+Die Amtsperiode 2010-2014 des Präsidiums und der übrigen Mitglieder des
+1
+2
+3
+4
+
+GS 21.470, SGS 271
+Ergänzung vom 19. Oktober 1989 (GS 31.488), in Kraft seit 1. Januar 1994.
+Ergänzung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011.
+Ergänzung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011.
+
+88 - 1.1.2012
+
+100
+
+1
+
+SR 312.0
+
+40
 Vademekum
 Erlasstitel
 
@@ -2119,19 +2186,6 @@ GS-Nr.
 29.276
 
 Erlassdatum 17. Mai 1984
-§ 153
-Verfassungsgerichtsbarkeit
-Bis zum Inkrafttreten gesetzlicher Bestimmungen über die Verfassungsgerichtsbarkeit gilt für das Verfahren sinngemäss das Gesetz über die Rechtspflege in
-Verwaltungs- und Sozialversicherungssachen 1 .
-§ 154
-Verfassungsrechtliche Grundlage
-Bestimmungen über die Erfüllung öffentlicher Aufgaben, die einer verfassungsmässigen Grundlage gemäss § 90 entbehren, bleiben bis zu ihrer Änderung in
-Kraft.
-§ 155 2
-Vermögensausscheidung betreffend das Laufental
-Entstehen dem Kanton Basel-Landschaft aus der Vermögensausscheidung mit
-dem Kanton Bern betreffend das Laufental Ausgaben, so gelten diese als endgültig bewilligt.
-
 In Kraft seit
 
 1. Januar 1987
@@ -2149,6 +2203,14 @@ In Kraft seit
 
 Bemerkungen
 
+27.01.2011
+
+37.720
+
+28.11.2011
+
+wg. einfaches Steuergesetz
+
 23.09.2010
 
 37.278
@@ -2164,12 +2226,6 @@ wg. G Polizei (Gewalt und Sport)
 01.01.2011
 
 wg. EG StPO
-
-Verkürzung der Amtsperiode infolge Umstellung auf das
-Staatsanwaltschaftsmodell
-Die Amtsperiode 2010-2014 folgender Behördenmitglieder endet am 31. Dezember 2010:
-a. Leiterinnen und Leiter der Statthalterämter;
-b. Leiterin oder Leiter des besonderes Untersuchungsrichteramtes.
 
 02.11.2006
 
@@ -2208,14 +2264,6 @@ LRV 2000-194
 01.04.2002
 
 LRV 2000-090
-
-§ 157 4
-Amtsperiode des Verfahrensgerichts in Strafsachen
-Die Amtsperiode 2010-2014 des Präsidiums und der übrigen Mitglieder des
-Verfahrensgerichts in Strafsachen endet, sobald sämtliche Rechtsmittelverfahren
-im Sinne von Artikel 453 Absatz 1 der Schweizerischen Strafprozessordnung5
-abgeschlossen sind. Danach ist das Kantonsgericht, Abteilung Strafrecht, die
-Nachfolgebehörde des Verfahrensgerichts in Strafsachen, sofern das Bundesrecht nicht eine andere Zuständigkeit vorsieht.
 
 18.05.2000
 
@@ -2281,6 +2329,8 @@ LRV 1997-078
 
 Landratsprotokoll nicht elektronisch
 
+100
+
 19.10.1989
 
 31.488
@@ -2289,40 +2339,16 @@ Landratsprotokoll nicht elektronisch
 
 LRV 1989-039
 
-§ 156
-
-1
-2
-3
-4
-5
-
-3
-
-GS 21.470, SGS 271
-Ergänzung vom 19. Oktober 1989 (GS 31.488), in Kraft seit 1. Januar 1994.
-Ergänzung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011.
-Ergänzung vom 12. März 2009 (GS 37.112), in Kraft seit 1. Januar 2011.
-SR 312.0
-
-86 - 1.1.2011
-
-39
-
-100
-
 05.12.1988
 
 30.102
 
 01.07.1989
 
+LRV 1988-156
+
 21.03.1988
 
 30.92
 
 01.11.1989
-
-86 - 1.1.2011
-
-LRV 1988-156
