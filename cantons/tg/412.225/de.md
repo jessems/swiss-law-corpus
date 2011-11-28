@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "412.225"
 title: "Reglement des Departementes für Erziehung und Kultur über die Ausbildung zur diplomierten Betriebswirtschafterin HF beziehungsweise zum diplomierten Betriebswirtschafter HF"
 lang: "de"
-version: "2011-01-29"
-source: "https://www.lexfind.ch/tolv/93033/de"
+version: "2011-11-29"
+source: "https://www.lexfind.ch/tolv/93035/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18531"
 format: "pdf"
 ---
@@ -123,7 +123,8 @@ keine Lernfeldnote darf unter 3 sein.
 § 13
 
 Übertritt / Anerkennung von Prüfungsresultaten anderer Ausbildungsinstitutionen
-1 Wechselt eine Studierende beziehungsweise ein Studierender von einer anerkannten Höheren Fachschule für Wirtschaft in diese Ausbildung, so werden die Lernund Handlungsfeldnoten in der Regel übernommen.
+1 Wechselt eine Studierende beziehungsweise ein Studierender von einer anerkannten Höheren Fachschule für Wirtschaft in diese Ausbildung, so werden die Lern- und
+Handlungsfeldnoten in der Regel übernommen.
 2 Sofern die Semester in Bezug auf die Lerninhalte vergleichbar sind, werden sie in
 der Regel angerechnet.
 3 Bei Wechseln von Studierenden anderer Ausbildungsinstitutionen entscheidet die
@@ -179,3 +180,25 @@ Inkrafttreten
 4
 
 In Kraft getreten am 29. Januar 2011.
+
+Reglement Ausbildung zur diplomierten Betriebswirtschafterin
+
+412.225
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlass
+
+Beschluss
+14.01.2011
+
+Inkrafttreten
+29.01.2011
+
+Änderung
+Erstfassung
+
+Amtsblatt
+ABl. 4/2011
+
+5
