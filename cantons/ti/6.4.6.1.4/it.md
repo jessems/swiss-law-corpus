@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "6.4.6.1.4"
 title: "Decreti esecutivi in materia tariffale non inseriti nella Raccolta delle leggi"
 lang: "it"
-version: "2011-07-15"
-source: "https://www.lexfind.ch/tolv/123869/it"
+version: "2011-11-29"
+source: "https://www.lexfind.ch/tolv/123873/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22271"
 format: "pdf"
 ---
@@ -451,6 +451,23 @@ ambito stazionario - 31 maggio 2011 (BU 2011, 412).
 
 DE conc. la convenzione e i relativi allegati sottoscritti tra la Clinica Hildebrand, Centro di
 riabilitazione Brissago, Brissago e santésuisse - 15 luglio 2011 (BU 2011, 443).
+DE conc. la tariﬀa LAMal provvisionale a partire dal 1° gennaio 2012 applicabile agli Istituti
+ospedalieri menzionati all’art. 1, per i quali le convenzioni tariﬀali devono ancora essere
+approvate - 11 gennaio 2012 (BU 2012, 2).
+DE conc. la tariﬀa LAMal provvisionale a partire dal 1° gennaio 2012 applicabile agli Istituti
+ospedalieri menzionati all’art. 1, per i quali le trattative tariﬀali sono da considerarsi fallite - 11
+gennaio 2012 (BU 2012, 4).
+DE conc. il valore del punto TarMed provvisionale a partire dal 1° gennaio 2012 applicabile
+all’Ordine dei Medici del Cantone Ticino - 17 gennaio 2012 (BU 2012, 20).
+DE conc. la convenzione tariﬀale LAMal provvisionale applicabile a partire dal 1° gennaio 2012
+alle Case di cura - 25 gennaio 2012 (BU 2012, 29).
+DE conc. l’accordo di proroga della convenzione sottoscritta tra la Fondazione Provvida Madre,
+Balerna e tarifsuisse - 29 novembre 2011 (BU 2012, 58).
+DE conc. l’accordo di proroga della convenzione sottoscritta tra la Fondazione OTAF, Sorengo
+e tarifsuisse - 29 novembre 2011 (BU 2012, 61).
+DE conc. l’accordo di proroga della convenzione sottoscritta tra le Case per anziani e
+tarifsuisse per quanto attiene alle cure in ambito stazionario - 29 novembre 2011 (BU 2012,
+63).
 NB: I seguenti DE non sono inseriti nella Raccolta leggi, il testo completo può essere richiesto
-all’Uﬃcio della legislazione e delle pari opportunità e della trasparenza a Bellinzona - tel. 091
-814 30 10
+all’Uﬃcio della legislazione e delle pari opportunità e della trasparenza a Bellinzona - tel.
+091/814.30.10
