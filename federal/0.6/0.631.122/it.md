@@ -4,12 +4,13 @@ sr: "0.631.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/764_764_764"
 title: "Convenzione internazionale del 21 ottobre 1982 sull'armonizzazione dei controlli delle merci alle frontiere (con All.)"
 lang: "it"
-version: "2009-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20091202/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20091202-it-pdf-a.pdf"
+version: "2011-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20111130/it/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20111130-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.631.122
+
 Traduzione1
 
 Convenzione internazionale
@@ -20,7 +21,7 @@ Approvata dall’Assemblea federale il 17 settembre 19852
 Istrumento di ratificazione depositato dalla Svizzera il 21 gennaio 1986
 Entrata in vigore per la Svizzera il 21 aprile 1986
 
-(Stato 2 dicembre 2009)
+(Stato 30 novembre 2011)
 
 Preambolo
 Le Parti contraenti,
@@ -1100,8 +1101,8 @@ controlli regolamentari, amministrativi, doganali e sanitari;
 siano effettuati il più rapidamente possibile;
 3
 
-Introdotto dalla mod. approvata dal CF il 13 feb. 2008, in vigore per la Svizzera dal
-20 mag. 2008 (RU 2008 4847).
+Introdotto dalla mod. del 13 feb. 2008, in vigore per la Svizzera dal 20 mag. 2008
+(RU 2008 4847).
 
 23
 
@@ -1870,7 +1871,165 @@ AnSn
 
 Ordinamento generale
 
-Campo d'applicazione il 2 dicembre 200911
+Allegato 911
+
+Agevolazione delle procedure di attraversamento delle frontiere
+per i trasporti internazionali di merci per ferrovia
+Art. 1
+
+Principi
+
+1. Il presente allegato, che completa le disposizioni della Convenzione, è inteso a
+definire le misure da attuare al fine di agevolare ed accelerare l’attraversamento
+delle frontiere per i trasporti internazionali di merci per ferrovia.
+2. Le Parti contraenti si impegnano a cooperare al fine di uniformare quanto più
+possibile le formalità e i requisiti relativi a documenti e procedure in tutti i settori
+connessi al trasporto di merci per ferrovia.
+Art. 2
+
+Definizione
+
+Per «stazione di frontiera (di scambio)» si intende una stazione ferroviaria in cui
+sono espletate procedure operative o amministrative al fine di consentire
+l’attraversamento della frontiera ai trasporti ferroviari di merci. Tale stazione ferroviaria può essere situata alla frontiera o in prossimità di essa.
+Art. 3
+
+Attraversamento delle frontiere da parte di funzionari e altre persone
+addette ai trasporti internazionali per ferrovia
+
+1. Le Parti contraenti si adoperano per agevolare le procedure di rilascio dei visti al
+personale di locomotiva, a quello addetto ai vagoni frigoriferi, alle persone che
+accompagnano le spedizioni di merci e al personale delle stazioni di frontiera (di
+scambio) addetto ai trasporti internazionali per ferrovia conformemente alle migliori
+pratiche nazionali per tutti i richiedenti di visti.
+2. La procedura di attraversamento delle frontiere per le persone elencate al paragrafo 1, compresi i documenti ufficiali che ne confermano la qualifica, è determinata
+sulla base di accordi bilaterali.
+3. Se viene effettuato un controllo congiunto, gli addetti ai controlli di frontiera, i
+funzionari doganali e il personale degli altri organismi che effettuano controlli alle
+stazioni di frontiera (di scambio) attraversano la frontiera di Stato nello svolgimento
+delle loro funzioni ufficiali utilizzando i documenti stabiliti dalle Parti contraenti per
+i loro cittadini.
+Art. 4
+
+Requisiti delle stazioni di frontiera (di scambio)
+
+Al fine di razionalizzare ed accelerare l’espletamento delle formalità richieste alle
+stazioni di frontiera (di scambio), le Parti contraenti osservano i seguenti requisiti
+minimi per le stazioni di frontiera (di scambio) aperte al traffico internazionale di
+merci per ferrovia:
+11
+
+38
+
+Introdotto dalla mod. del 24 ago. 2011, in vigore per la Svizzera dal 30 nov. 2011
+(RU 2011 5049).
+
+Armonizzazione dei controlli delle merci alle frontiere
+
+(i)
+
+0.631.122
+
+le stazioni di frontiera (di scambio) dispongono di edifici (locali), impianti,
+strutture e attrezzature tecniche tali da consentire lo svolgimento di controlli
+ogni giorno a qualsiasi ora, ove ciò sia giustificato e appropriato per il volume di traffico merci;
+
+(ii) le stazioni di frontiera (di scambio) in cui si svolgono controlli fitosanitari,
+veterinari o di altro tipo dispongono delle necessarie attrezzature tecniche;
+(iii) la capacità di carico e di traffico delle stazioni di frontiera (di scambio) e dei
+binari adiacenti devono essere adeguate al volume del traffico;
+(iv) devono essere disponibili zone per le ispezioni nonché magazzini per la
+custodia temporanea delle merci sottoposte al controllo doganale o ad altri
+tipi di controllo;
+(v) devono essere disponibili attrezzature, impianti, tecnologie dell’informazione e sistemi di comunicazione per consentire lo scambio anticipato delle
+informazioni, anche sulle merci in arrivo alle stazioni di frontiera (di scambio), contenute nella lettera di vettura ferroviaria e nella dichiarazione doganale;
+(vi) sufficiente personale qualificato delle ferrovie, doganale, addetto ai controlli
+di frontiera e di altri organismi deve essere presente alle stazioni di frontiera
+(di scambio) per far fronte al volume del traffico merci;
+(vii) le stazioni di frontiera (di scambio) dispongono di attrezzature tecniche,
+impianti, tecnologie dell’informazione e sistemi di comunicazione tali da
+poter ricevere e utilizzare, prima dell’arrivo alla frontiera di materiale rotabile, i dati relativi all’omologazione tecnica e alle ispezioni tecniche di detto
+materiale effettuate dalle autorità e dalle ferrovie nell’ambito delle rispettive
+competenze, a meno che le Parti contraenti pongano in essere modalità
+alternative per lo svolgimento di tali funzioni.
+Art. 5
+
+Cooperazione tra Paesi limitrofi alle stazioni di frontiera
+(di scambio)
+
+In conformità alle disposizioni dell’articolo 7 della Convenzione, le Parti contraenti
+coordinano le azioni con riguardo ai controlli del materiale rotabile, dei container,
+dei semirimorchi strada-rotaia e delle merci, nonché al trattamento dei documenti di
+spedizione e di accompagnamento, e si adoperano al fine di organizzare tutti i tipi di
+controlli congiunti sulla base di accordi bilaterali.
+Art. 6
+
+Controlli
+
+Le Parti contraenti:
+(i)
+
+stabiliscono un meccanismo per il riconoscimento reciproco di tutti i tipi di
+controllo del materiale rotabile, dei container, dei semirimorchi strada-rotaia
+e delle merci, purché gli obiettivi di tali controlli coincidano;
+
+(ii) effettuano i controlli doganali secondo il principio della selezione sulla base
+della valutazione e della gestione del rischio; di norma non si procede a un
+controllo materiale delle merci se le informazioni richieste sulle stesse sono
+39
+
+0.631.122
+
+Ordinamento generale
+
+state fornite e se le merci sono contenute in un’unità di materiale rotabile, in
+un container, in un semirimorchio strada-rotaia o in un vagone adeguatamente chiusi e sigillati;
+(iii) effettuano controlli semplificati alle stazioni di frontiera (di scambio) e, nella
+misura del possibile, trasferiscono alcuni tipi di controlli alle stazioni di partenza e di destinazione;
+(iv) fatto salvo l’articolo 10 della Convenzione, l’articolo 4 dell’allegato 2,
+l’articolo 5 dell’allegato 3 e l’articolo 5 dell’allegato 4, effettuano ispezioni
+delle merci in transito solo nei casi in cui ciò sia giustificato dalle circostanze o dai rischi reali.
+Art. 7
+
+Tempi di esecuzione
+
+1. Le Parti contraenti garantiscono il rispetto dei tempi specificati negli accordi
+bilaterali per le operazioni tecniche che comportano il ricevimento e il trasferimento
+dei treni nelle stazioni di frontiera (di scambio), compresi tutti i tipi di controlli, e si
+adoperano per ridurre tali tempi migliorando la tecnologia e le attrezzature impiegate. Le Parti contraenti si impegnano a ridurre il più possibile i tempi nei prossimi
+anni.
+2. Le Parti contraenti registrano i ritardi dei treni o dei vagoni nelle stazioni di
+frontiera (di scambio) e trasmettono le informazioni alle parti interessate, che effettuano un’analisi e propongono misure per ridurre i ritardi.
+Art. 8
+
+Documentazione
+
+1. Le Parti contraenti provvedono affinché i documenti di spedizione e di accompagnamento siano correttamente formulati in conformità della normativa dei Paesi di
+importazione e di transito.
+2. Nelle relazioni reciproche le Parti contraenti si adoperano al fine di ridurre l’uso
+dei documenti cartacei e di semplificare le procedure di documentazione utilizzando
+sistemi elettronici per lo scambio delle informazioni contenute nelle lettere di vettura
+ferroviarie e nelle dichiarazioni doganali che accompagnano le merci, redatte in
+conformità della normativa delle Parti contraenti.
+3. Le Parti contraenti si adoperano al fine di fornire in anticipo alle autorità doganali
+le informazioni sulle merci in arrivo alle stazioni di frontiera (di scambio) contenute
+nella lettera di vettura ferroviaria e nella dichiarazione doganale. Il formato di tali
+informazioni nonché le modalità e i termini della loro trasmissione sono determinati
+dalle Parti contraenti.
+Art. 9
+
+Utilizzo della lettera di vettura ferroviaria CIM/SMGS
+
+Le Parti contraenti possono utilizzare la lettera di vettura ferroviaria CIM/SMGS,
+che allo stesso tempo può fungere da documento doganale, al posto di altri documenti di spedizione attualmente previsti dai trattati internazionali.
+
+40
+
+0.631.122
+
+Armonizzazione dei controlli delle merci alle frontiere
+
+Campo d'applicazione il 2 dicembre 200912
 Stati partecipanti
 
 Ratifica
@@ -1888,7 +2047,6 @@ Bosnia e Erzegovina
 Bulgaria
 Ceca, Repubblica
 Cipro*
-Comunità europea (CE/UE/CEE)
 Croazia
 Cuba*
 Danimarca
@@ -1917,6 +2075,7 @@ Norvegia
 Paesi Bassia
 Antille olandesi
 Aruba
+Polonia
 
 28 dicembre
 8 dicembre
@@ -1928,7 +2087,6 @@ Aruba
 27 febbraio
 30 settembre
 1° luglio
-12 giugno
 20 maggio
 15 aprile
 12 giugno
@@ -1957,10 +2115,9 @@ Aruba
 12 giugno
 12 giugno
 12 giugno
+6 dicembre
 
-11
-
-38
+12
 
 Entrata in vigore
 
@@ -1974,7 +2131,6 @@ Entrata in vigore
 1998 A
 1993 S
 2002 A
-1987
 1994 S
 1992 A
 1987
@@ -2003,6 +2159,7 @@ Entrata in vigore
 1987
 1987
 1987
+1996 A
 
 28 marzo
 8 marzo
@@ -2014,7 +2171,6 @@ Entrata in vigore
 27 maggio
 1° gennaio
 1° ottobre
-12 settembre
 15 ottobre
 15 luglio
 12 settembre
@@ -2043,9 +2199,7 @@ Entrata in vigore
 12 settembre
 12 settembre
 12 settembre
-
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+6 marzo
 
 2005
 1994
@@ -2057,7 +2211,6 @@ del DFAE (http://www.dfae.admin.ch/trattati).
 1998
 1993
 2002
-1987
 1985
 1992
 1987
@@ -2086,10 +2239,16 @@ del DFAE (http://www.dfae.admin.ch/trattati).
 1987
 1987
 1987
+1997
+
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
+
+41
 
 0.631.122
 
-Armonizzazione dei controlli delle merci alle frontiere
+Ordinamento generale
 
 Stati partecipanti
 
@@ -2098,56 +2257,41 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Polonia
-6 dicembre
-Portogallo
-10 novembre
-Regno Unito
-12 giugno
-Gibilterra
-12 giugno
-Guernesey
-12 giugno
-Isola di Man
-12 giugno
-Jersey
-12 giugno
-Montserrat
-12 giugno
-Sant'Elena e dipendenze (Ascension e Tristan da Cunha)
-12 giugno
-Romania
-10 novembre
-Russia
-28 gennaio
-Serbia
-12 marzo
-Slovacchia
-28 maggio
-Slovenia
-6 luglio
-Spagna
-2 luglio
-Sudafrica*
-24 febbraio
-Svezia
-15 luglio
-Svizzera*
-21 gennaio
-Tunisia
-11 marzo
-Turchia*
-21 marzo
-Ucraina
-12 settembre
-26 gennaio
-Ungheria*
-Uzbekistan
-27 novembre
-
 Entrata in vigore
 
-1996 A
+Portogallo
+Regno Unito
+Gibilterra
+Guernesey
+Isola di Man
+Jersey
+Montserrat
+Sant'Elena e dipendenze
+(Ascension e Tristan da Cunha)
+Romania
+Russia
+Serbia
+Slovacchia
+Slovenia
+Spagna
+Sudafrica*
+Svezia
+Svizzera*
+Tunisia
+Turchia*
+Ucraina
+Ungheria*
+Unione europea (UE)
+Uzbekistan
+
+10 novembre
+12 giugno
+12 giugno
+12 giugno
+12 giugno
+12 giugno
+12 giugno
+
 1987 A
 1987
 1987
@@ -2156,7 +2300,6 @@ Entrata in vigore
 1987
 1987
 
-6 marzo
 10 febbraio
 12 settembre
 12 settembre
@@ -2165,7 +2308,6 @@ Entrata in vigore
 12 settembre
 12 settembre
 
-1997
 1988
 1987
 1987
@@ -2173,6 +2315,23 @@ Entrata in vigore
 1987
 1987
 1987
+
+12 giugno
+10 novembre
+28 gennaio
+12 marzo
+28 maggio
+6 luglio
+2 luglio
+24 febbraio
+15 luglio
+21 gennaio
+11 marzo
+21 marzo
+12 settembre
+26 gennaio
+12 giugno
+27 novembre
 
 1987
 2000 A
@@ -2188,6 +2347,7 @@ Entrata in vigore
 2006 A
 2003 A
 1984
+1987
 1996 A
 
 12 settembre
@@ -2204,6 +2364,7 @@ Entrata in vigore
 21 giugno
 12 dicembre
 15 ottobre
+12 settembre
 27 febbraio
 
 1987
@@ -2220,6 +2381,7 @@ Entrata in vigore
 2006
 2003
 1985
+1987
 1997
 
 *
@@ -2234,16 +2396,10 @@ a Al Regno in Europa.
 Dichiarazione
 Svizzera
 La convenzione si applica pure al Principato del Liechtenstein, fintanto che resterà
-legato alla Svizzera da un trattato d’unione doganale12.
+legato alla Svizzera da un trattato d’unione doganale13.
 
-12
+13
+
+42
 
 RS 0.631.112.514
-
-39
-
-0.631.122
-
-40
-
-Ordinamento generale
