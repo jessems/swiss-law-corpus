@@ -4,8 +4,8 @@ sr: "0.631.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/764_764_764"
 title: "Internationales Übereinkommen vom 21. Oktober 1982 zur Harmonisierung der Warenkontrollen an den Grenzen (mit Anlagen)"
 lang: "de"
-version: "2009-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20091202/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20091202-de-pdf-a.pdf"
+version: "2011-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20111130/de/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20111130-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 17. September 19852
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Januar 1986
 in Kraft getreten für die Schweiz am 21. April 1986
 
-(Stand am 2. Dezember 2009)
+(Stand am 30. November 2011)
 
 Präambel
 Die Vertragsparteien,
@@ -1086,8 +1086,8 @@ die erforderlichen Massnahmen treffen, um die Wartezeiten von ATPgeprüften Fahr
 oder für Fahrzeuge zur Beförderung lebender Tiere von ihrer Ankunft an der
 Grenze bis zur verordnungsrechtlichen, Verwaltungs-, Zoll- und Gesundheitskontrolle so kurz wie möglich zu halten;
 
-Eingefügt durch die am 13. Febr. 2008 vom BR genehmigte und am 20. Mai 2008 für die
-Schweiz in Kraft getretene Änd. (AS 2008 4847).
+Eingefügt durch die am 20. Mai 2008 für die Schweiz in Kraft getretene Änd.
+(AS 2008 4847).
 
 23
 
@@ -1456,10 +1456,8 @@ Vom Betreiber der zugelassenen Wiegestation auszufüllen
 
 4
 
-4.1.
-
-Genauigkeitsklasse der Waage
 6. Datum der Erteilung (Tag/ Monat/ Jahr)
+Genauigkeitsklasse der Waage
 Klasse II ……… Klasse III
 und/oder
 <0,5 ………………
@@ -1469,6 +1467,8 @@ und/oder
 beizufügen)
 5
 7.1 Straßengüterfahrzeugtyp
+4.1.
+
 7.2 Achslastmessung, in kg
 Angetrieben
 
@@ -1838,7 +1838,161 @@ AnSn
 
 Zollordnung im allgemeinen
 
-Geltungsbereich am 2. Dezember 200911
+Anlage 911
+
+Vereinfachung der Verfahren für den Grenzübertritt
+im internationalen Schienengüterverkehr
+Art. 1
+
+Grundsätze
+
+1. In dieser Anlage, die die Bestimmungen des Übereinkommens ergänzt, werden
+die Schritte festgelegt, die erforderlich sind, um den Grenzübertritt im internationalen Schienengüterverkehr zu vereinfachen und zu beschleunigen.
+2. Die Vertragsparteien verpflichten sich, zusammenzuarbeiten, um Förmlichkeiten
+und Erfordernisse in Bezug auf Papiere und Verfahren in allen Bereichen, die mit
+der Warenbeförderung im Schienenverkehr zusammenhängen, so weitgehend wie
+möglich zu vereinheitlichen.
+Art. 2
+
+Begriffsbestimmungen
+
+«Grenzbahnhof (Wagenübergangspunkt)» bezeichnet einen Bahnhof, in dem
+betriebsbedingte Verfahren oder Verwaltungsverfahren abgewickelt werden, um den
+Grenzübertritt von Schienenfracht zu ermöglichen. Dieser Bahnhof kann sich an der
+Grenze oder in Grenznähe befinden.
+Art. 3
+
+Grenzübertritt von Beamten und anderen im internationalen
+Schienenverkehr tätigen Personen
+
+1. Die Vertragsparteien bemühen sich, die Verfahren für die Erteilung von Visa für
+Triebfahrzeug- und Kühlwagenpersonal, für Personen, die Frachtbeförderungen
+begleiten und für das im internationalen Schienenverkehr tätige Personal an Grenzbahnhöfen (Wagenübergangspunkten) im Einklang mit bewährten einzelstaatlichen
+Praktiken für alle Visumantragsteller zu vereinfachen.
+2. Das Grenzübertrittsverfahren für die in Absatz 1 genannten Personen sowie die
+amtlichen Papiere, die ihren Status bestätigen, werden in bilateralen Abkommen
+festgelegt.
+3. Bei einer gemeinsamen Kontrolle führen die Beamten der Grenz-, Zoll- und
+anderen Behörden, die an Grenzbahnhöfen (Wagenübergangspunkten) Kontrollen durchführen, von den Vertragsparteien für ihre Staatsangehörigen festgelegte
+Papiere mit sich, wenn sie in Ausübung ihrer Amtspflichten die Staatsgrenze überschreiten.
+Art. 4
+
+Anforderungen an Grenzbahnhöfe (Wagenübergangspunkte)
+
+Um die erforderlichen Förmlichkeiten an den Grenzbahnhöfen (Wagenübergangspunkten) zu straffen und zu beschleunigen, beachten die Vertragsparteien die fol-
+
+11
+
+38
+
+Eingefügt durch die am 20. Nov. 2011 für die Schweiz in Kraft getretene Änd.
+(AS 2011 5049).
+
+Harmonisierung der Warenkontrollen an den Grenzen
+
+0.631.122
+
+genden Mindestanforderungen für Grenzbahnhöfe (Wagenübergangspunkte) des
+internationalen Schienengüterverkehrs:
+(i)
+
+Grenzbahnhöfe (Wagenübergangspunkte) verfügen über Gebäude (Anlagen), Einrichtungen und technische Ausrüstungen, damit täglich rund um die
+Uhr Kontrollen durchgeführt werden können, sofern dies gerechtfertigt und
+in Anbetracht des Güterverkehrsaufkommens angemessen ist;
+
+(ii) Grenzbahnhöfe (Wagenübergangspunkte), in denen pflanzengesundheitliche,
+tierärztliche und andere Kontrollen durchgeführt werden, erhalten die erforderliche technische Ausrüstung;
+(iii) Aufnahme- und Verkehrskapazität von Grenzbahnhöfen (Wagenübergangspunkten) und angrenzenden Gleisen müssen für das Verkehrvolumen ausreichen;
+(iv) Es muss Kontrollbereiche sowie Lageranlagen für die vorübergehende Verwahrung von Waren geben, die Zollkontrollen oder anderen Formen der
+Kontrolle unterliegen;
+(v) Es müssen Ausrüstungen, Anlagen, informationstechnische Systeme und
+Kommunikationssysteme vorhanden sein, damit vorab Informationen ausgetauscht werden können, u.a. über die im Eisenbahnfrachtbrief und in der
+Zollanmeldung enthaltenen Angaben zu Waren, die sich Grenzbahnhöfen
+(Wagenübergangspunkten) nähern;
+(vi) An den Grenzbahnhöfen (Wagenübergangspunkten) muss für das anfallende
+Frachtaufkommen genügend qualifiziertes Eisenbahn-, Zoll- und Grenzabfertigungspersonal zur Verfügung stehen;
+(vii) Grenzbahnhöfe (Wagenübergangspunkte) müssen über technische Ausrüstungen, Anlagen, informationstechnische Systeme und Kommunikationssysteme verfügen, um vor der Ankunft von rollendem Material an der Grenze
+Daten über die technische Zulassung und die technischen Kontrollen von
+rollendem Material durch die zuständigen Behörden und Eisenbahngesellschaften erhalten und verwenden zu können, sofern die Vertragsparteien
+keine anderen Vorkehrungen treffen, die diesen Zweck erfüllen.
+Art. 5
+
+Zusammenarbeit zwischen benachbarten Staaten an Grenzbahnhöfen
+(Wagenübergangspunkten)
+
+Nach Artikel 7 des Übereinkommens koordinieren die Vertragsparteien Massnahmen zur Kontrolle von rollendem Material, Containern, im Huckepackverkehr
+beförderten Sattelanhängern und Waren sowie die Bearbeitung von Fracht- und
+Begleitpapieren und bemühen sich, auf Grundlage bilateraler Abkommen alle Formen der gemeinsamen Kontrolle zu organisieren.
+Art. 6
+
+Kontrollen
+
+Die Vertragsparteien
+(i)
+
+führen ein Verfahren zur gegenseitigen Anerkennung aller Formen der Kontrolle von rollendem Material, Containern, im Huckepackverkehr beförder39
+
+0.631.122
+
+Zollordnung im allgemeinen
+
+ten Sattelanhängern und Waren ein, sofern die diesbezüglichen Ziele übereinstimmen;
+(ii) stützen sich bei Zollkontrollen auf den Grundsatz der Auswahl auf der
+Grundlage von Risikobewertung und Risikomanagement. Im Allgemeinen
+erfolgt keine Beschau, wenn die obligatorischen Angaben zu den Waren vorliegen und diese Waren in ordnungsgemäss verschlossenen und verplombten
+rollenden Beförderungseinheiten, Containern, im Huckepackverkehr beförderten Sattelanhängern oder Huckepack-Wagen befördert werden;
+(iii) führen an Grenzbahnhöfen (Wagenübergangspunkten) vereinfachte Kontrollen durch und verlagern soweit möglich bestimmte Arten der Kontrolle zu
+den Abgangs- und Bestimmungsbahnhöfen;
+(iv) führen unbeschadet des Artikels 10 des Übereinkommens, der Anlage 2
+Artikel 4, der Anlage 3 Artikel 5 und der Anlage 4 Artikel 5 bei Waren im
+Versandverfahren nur dann eine Kontrolle durch, wenn dies aufgrund der
+Sach- oder Risikolage gerechtfertigt ist.
+Art. 7
+
+Fristen
+
+1. Die Vertragsparteien gewährleisten die Einhaltung der Fristen, die in bilateralen
+Abkommen für technische Vorgänge zum Empfang und zur Weiterleitung von
+Zügen an Grenzbahnhöfen (Wagenübergangspunkten), einschliesslich aller Arten
+von Kontrollen, festgelegt wurden, und bemühen sich, diese Fristen durch Verbesserungen in Technik und Ausrüstung zu verkürzen. Die Vertragsparteien verpflichten
+sich, die Fristen in den kommenden Jahren so weitgehend wie möglich zu verkürzen.
+2. Die Vertragsparteien führen Aufzeichnungen über Verspätungen der Züge oder
+Wagen an den Grenzbahnhöfen (Wagenübergangspunkten) und leiten die Informationen an die beteiligten Parteien weiter, die daraufhin die Verspätungen prüfen und
+Massnahmen zu ihrer Verringerung vorschlagen.
+Art. 8
+
+Unterlagen
+
+1. Die Vertragsparteien gewährleisten, dass Fracht- und Begleitpapiere nach den
+Vorschriften der Einfuhr- und Durchfuhrländer ordnungsgemäss erstellt wurden.
+2. Die Vertragsparteien bemühen sich, in ihren gegenseitigen Beziehungen weniger
+Dokumente in Papierform zu verwenden und die Dokumentationsverfahren durch
+die Verwendung elektronischer Systeme für den Austausch von Informationen zu
+vereinfachen, die den Informationen über die Waren in den gemäss den Rechtsvorschriften der Vertragsparteien erstellten Eisenbahnfrachtbriefen und Zollanmeldungen entsprechen.
+3. Die Vertragsparteien bemühen sich, den Zollbehörden für an den Grenzbahnhöfen (Wagenübergangspunkten) ankommende Waren vorab die im Eisenbahnfrachtbrief und in der Zollanmeldung enthaltene Angaben zu übermitteln. Form,
+Verfahren und Fristen für die Übermittlung der Angaben werden von den Vertragsparteien festgelegt.
+
+40
+
+Harmonisierung der Warenkontrollen an den Grenzen
+
+Art. 9
+
+0.631.122
+
+Verwendung des Eisenbahnfrachtbriefs CIM/SMGS
+
+Die Vertragsparteien können anstelle anderer Frachtpapiere, die gegenwärtig in
+internationalen Verträgen vorgeschrieben sind, den Eisenbahnfrachtbrief CIM/SMGS
+verwenden, der gleichzeitig Zollpapier sein kann.
+
+41
+
+0.631.122
+
+Zollordnung im allgemeinen
+
+Geltungsbereich am 2. Dezember 200912
 Vertragsstaaten
 
 Ratifikation
@@ -1885,7 +2039,6 @@ Aruba
 Niederländische Antillen
 Norwegen
 Österreich
-Polen
 
 28. Dezember 2004 B
 8. Dezember 1993 B
@@ -1969,7 +2122,6 @@ Polen
 1985 B
 22. Juli
 1987 B
-6. Dezember 1996 B
 
 12. September 1987
 8. November 1985
@@ -2011,15 +2163,14 @@ Polen
 1985
 22. Oktober
 1987
-6. März
-1997
 
-11
+12
 
-38
+42
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (http://www.eda.admin.ch/vertraege).
+AS 1987 1016, 1989 314, 2004 3609, 2007 1405 und 2009 7105. Eine aktualisierte
+Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
+www.eda.admin.ch/vertraege).
 
 0.631.122
 
@@ -2033,6 +2184,7 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Polen
 Portugal
 Rumänien
 Russland
@@ -2060,6 +2212,7 @@ St. Helena und Nebengebiete
 Cunha)
 Zypern*
 
+6. Dezember 1996 B
 10. November 1987 B
 10. November 2000 B
 28. Januar
@@ -2100,6 +2253,8 @@ Zypern*
 12. Juni
 1987
 
+6. März
+1997
 10. Februar
 1988
 10. Februar
@@ -2156,22 +2311,21 @@ Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
-Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich in Europa.
 
 Erklärungen
 Schweiz
 Das Übereinkommen erstreckt sich auch auf das Fürstentum Liechtenstein, solange
-dieses durch einen Zollanschlussvertrag12 mit der Schweiz verbunden ist.
-
-12
+dieses durch einen Zollanschlussvertrag13 mit der Schweiz verbunden ist.
+13
 
 SR 0.631.112.514
 
-39
+43
 
 0.631.122
 
-40
+44
 
 Zollordnung im allgemeinen
