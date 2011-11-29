@@ -4,12 +4,13 @@ sr: "0.631.122"
 eli: "https://fedlex.data.admin.ch/eli/cc/1986/764_764_764"
 title: "Convention internationale du 21 octobre 1982 sur l'harmonisation des contrôles des marchandises aux frontières (avec annexes)"
 lang: "fr"
-version: "2009-12-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20091202/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20091202-fr-pdf-a.pdf"
+version: "2011-11-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/764_764_764/20111130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1986-764_764_764-20111130-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 0.631.122
+
 Texte original
 
 Convention internationale
@@ -20,9 +21,9 @@ Approuvée par l’Assemblée fédérale le 17 septembre 19851
 Instrument de ratification déposé par la Suisse le 21 janvier 1986
 Entrée en vigueur pour la Suisse le 21 avril 1986
 
-(Etat le 2
+(Etat le 30
 
-décembre 2009)
+septembre 2011)
 
 Préambule
 Les parties contractantes,
@@ -56,6 +57,11 @@ b)
 Par «contrôle de la douane», l’ensemble des mesures prises en vue d’assurer
 l’observation des lois et règlements que la douane est chargée d’appliquer;
 
+c)
+
+Par «inspection médico-sanitaire», une inspection opérée pour la protection
+de la vie et de la santé des personnes, à l’exclusion de l’inspection vétérinaire,
+
 RO 1986 764; FF 1985 I 1193
 1
 RO 1986 763
@@ -65,11 +71,6 @@ RO 1986 763
 0.631.122
 
 Régime général
-
-c)
-
-Par «inspection médico-sanitaire», une inspection opérée pour la protection
-de la vie et de la santé des personnes, à l’exclusion de l’inspection vétérinaire,
 
 d)
 
@@ -384,14 +385,15 @@ Art. 22
 Procédure d’amendement de la présente Convention
 
 1. La présente Convention y compris ses annexes pourra être modifiée sur proposition d’une Partie contractante suivant la procédure prévue dans le présent article.
-2. Tout amendement proposé à la présente Convention sera examiné par un Comité
-de gestion composé de toutes les Parties contractantes conformément au Règlement
+
 7
 
 0.631.122
 
 Régime général
 
+2. Tout amendement proposé à la présente Convention sera examiné par un Comité
+de gestion composé de toutes les Parties contractantes conformément au Règlement
 intérieur faisant l’objet de l’annexe 7. Tout amendement de cette nature examiné ou
 élaboré au cours de la réunion du Comité de gestion et adopté par le Comité sera
 communiqué par le Secrétaire général de l’Organisation des Nations Unies aux
@@ -436,7 +438,6 @@ estime qu’une proposition de révision est assimilable à une proposition
 d’amendement au sens du par. 1 de l’art. 22, il pourra, avec l’accord de la
 Partie contractante qui a fait la proposition, mettre en œuvre la procédure
 d’amendement prévue par l’art. 22 au lieu de la procédure de révision.
-
 8
 
 Harmonisation des contrôles des marchandises aux frontières
@@ -1116,18 +1117,15 @@ i)
 
 Prendre les mesures nécessaires pour réduire au minimum les délais
 d’attente des véhicules ATP transportant des denrées périssables ou des véhicules transportant des animaux vivants, entre le moment d’arrivée à la
-
-Introduite par la mofication approuvée par le CF le 13 fév. 2008, en vigueur pour la
-Suisse depuis le 20 mai 2008 (RO 2008 4847).
+frontière et le moment où ils sont soumis aux contrôles réglementaires, administratifs, douaniers et sanitaires;
+Introduite par la mod. en vigueur pour la Suisse depuis le 20 mai 2008 (RO 2008 4847).
 
 23
 
 0.631.122
+ii)
 
 Régime général
-
-frontière et le moment où ils sont soumis aux contrôles réglementaires, administratifs, douaniers et sanitaires;
-ii)
 
 Faire en sorte que les contrôles réglementaires requis visés à l’al. i) ci-dessus
 soient effectués aussi rapidement que possible;
@@ -1169,13 +1167,14 @@ et certifiés dans ces certificats.
 2. Chaque Partie contractante acceptant le Certificat international de pesée de véhicule doit publier la liste de toutes les stations de pesage agréées selon les principes
 internationaux existant dans son pays, ainsi que toute modification à celle-ci. Cette
 liste ainsi que les modifications à celle-ci doivent être transmises au Secrétaire
+exécutif de la Commission économique des Nations Unies pour l’Europe pour
+
 24
 
 Harmonisation des contrôles des marchandises aux frontières
 
 0.631.122
 
-exécutif de la Commission économique des Nations Unies pour l’Europe pour
 distribution à chaque Partie contractante et aux organisations internationales visées à
 l’art. 2 de l’annexe 7 à la présente Convention.
 3. Les exigences minimales s’appliquant aux stations de pesage agréées, les principes de délivrance de leur agrément, les éléments principaux des méthodes de pesage
@@ -1904,7 +1903,165 @@ AnSn
 
 Régime général
 
-Champ d’application le 2 décembre 200910
+Annexe 910
+
+Facilitation du passage des frontières dans le transport
+international de marchandises par chemin de fer
+Art. 1
+
+Principes
+
+1. La présente annexe, qui complète les dispositions de la Convention, a pour but de
+définir les mesures qu’il convient de prendre afin de faciliter et d’accélérer les
+formalités de passage des frontières dans le transport ferroviaire de marchandises.
+2. Les Parties contractantes s’engagent à collaborer en vue d’uniformiser autant que
+possible les formalités et les prescriptions relatives aux documents et aux procédures
+dans tous les domaines liés au transport de marchandises par chemin de fer.
+Art. 2
+
+Définitions
+
+Par «gare frontière (d’échange)», on entend une gare ferroviaire où sont effectuées
+des procédures opérationnelles ou administratives en vue de permettre au fret ferroviaire de passer la frontière. Cette gare ferroviaire peut être située à la frontière ou à
+proximité de la frontière.
+Art. 3
+
+Passage des frontières par des agents et d’autres personnes
+participant au transport ferroviaire international
+
+1. Les Parties contractantes s’efforcent de faciliter les formalités relatives à la
+délivrance de visas au personnel de conduite des trains, à celui des unités frigorifiques, aux personnes qui accompagnent un envoi et aux agents des gares frontière
+(d’échange) participant au transport ferroviaire international, conformément aux
+meilleures pratiques nationales applicables à tous les demandeurs de visa.
+2. Les procédures de passage des frontières par les personnes visées au par. 1 du
+présent article, y compris en ce qui concerne les documents officiels confirmant le
+statut de ces personnes, sont établies sur la base d’accords bilatéraux.
+3. Lors des opérations de contrôle commun, les agents des services de surveillance
+des frontières, des douanes et des autres organes exerçant des fonctions de contrôle
+dans les gares frontière (d’échange), dans l’exercice de leurs fonctions, franchissent
+la frontière de l’Etat en utilisant des documents établis par les Parties contractantes
+pour leurs ressortissants.
+
+10
+
+38
+
+Introduite par la mod. en vigueur pour la Suisse depuis le 30 nov. 2011 (RO 2011 5049).
+
+Harmonisation des contrôles des marchandises aux frontières
+
+Art. 4
+
+0.631.122
+
+Prescriptions relatives aux gares frontière (d’échange)
+
+Afin de rationaliser et d’accélérer les formalités à accomplir dans les gares frontière
+(d’échange), les Parties contractantes doivent satisfaire aux conditions minimales
+suivantes pour les gares frontière (d’échange) ouvertes au transport international de
+marchandises par chemin de fer:
+(i)
+
+les gares frontière (d’échange) sont dotées des bâtiments (des locaux), des
+équipements, des aménagements et des moyens techniques qui permettent de
+procéder à des contrôles tous les jours et vingt-quatre heures sur vingtquatre, si le volume de trafic de marchandises le justifie;
+
+(ii) les gares frontière (d’échange) dans lesquelles il est procédé à des contrôles
+phytosanitaires, vétérinaires et autres sont dotées des moyens techniques
+nécessaires;
+(iii) les capacités de réception et de débit des gares frontière (d’échange) et des
+voies attenantes doivent correspondre au volume du trafic de marchandises;
+(iv) des zones d’inspection doivent être prévues, ainsi que des installations pour
+l’entreposage provisoire des marchandises soumises à des contrôles douaniers ou autres contrôles;
+(v) des équipements, installations, systèmes informatiques et moyens de télécommunication doivent être prévus afin de permettre l’échange préalable des
+informations, incluant celles relatives aux marchandises arrivant dans une
+gare frontière (d’échange), et correspondant aux indications mentionnées
+dans les lettres de voiture ferroviaires et les déclarations en douane;
+(vi) un personnel qualifié des chemins de fer, services douaniers, service de surveillance des frontières et autres organes compétents doit être disponible
+dans les gares frontière (d’échange), en nombre suffisant compte tenu du
+volume du trafic de marchandises concerné;
+(vii) les gares frontière (d’échange) sont dotées des équipements, installations,
+systèmes informatiques et moyens de télécommunication permettant, avant
+l’arrivée du matériel roulant à la frontière, de recevoir et d’utiliser les données relatives à l’agrément technique et aux inspections techniques du matériel roulant effectuées par les autorités et les chemins de fer dans le cadre de
+leurs compétences respectives, à moins que les Parties contractantes ne mettent en œuvre d’autres arrangements en vue d’assurer ces fonctions.
+Art. 5
+
+Coopération entre pays voisins dans les gares frontière (d’échange)
+
+Conformément aux dispositions de l’art. 7 de la Convention, les Parties contractantes coordonnent les mesures à prendre pour l’inspection du matériel roulant, des
+conteneurs, des semi-remorques aptes au ferroutage et des marchandises transportées, ainsi que pour le traitement des documents de transport et des documents
+d’accompagnement, et elles s’efforcent de mettre en place toutes les formes
+d’inspections communes sur la base d’accords bilatéraux.
+
+39
+
+0.631.122
+Art. 6
+
+Régime général
+
+Contrôles
+
+Les Parties contractantes:
+(i)
+
+établissent un mécanisme de reconnaissance réciproque des contrôles de tous
+types portant sur le matériel roulant, les conteneurs, les semi-remorques
+aptes au ferroutage, ainsi que sur les marchandises, à condition que leurs
+objectifs coïncident;
+
+(ii) procèdent à des contrôles douaniers suivant le principe d’une sélection basée
+sur l’analyse et la gestion des risques; en règle générale, si les informations
+requises sont fournies en ce qui concerne les marchandises, et si celles-ci se
+trouvent dans une unité de matériel roulant, dans un conteneur, dans une
+semi-remorque apte au ferroutage ou dans un wagon, fermés et scellés comme il convient, il n’est pas procédé à un examen physique;
+(iii) simplifient les contrôles dans les gares frontière (d’échange) et font effectuer, dans la mesure du possible, certains types de contrôles dans les gares de
+départ et de destination;
+(iv) sans préjudice des dispositions de l’art. 10 de la Convention, de l’art. 4 de
+l’annexe 2, de l’art. 5 de l’annexe 3 et de l’art. 5 de l’annexe 4, ne procèdent
+à une inspection des marchandises en transit que dans les cas où celle-ci se
+justifie au regard d’une situation ou d’un risque concret.
+Art. 7
+
+Délais
+
+1. Les Parties contractantes veillent au respect des délais établis par la voie
+d’accords bilatéraux pour l’exécution des opérations techniques liées à la réception
+et à la remise des trains dans les gares frontière (d’échange), y compris des différents
+contrôles, et s’efforcent de réduire ces délais par l’amélioration des équipements et
+technologies utilisés. Les Parties contractantes s’engagent à réduire le plus possible
+les délais dans les années à venir.
+2. Les Parties contractantes enregistrent les retards des trains ou des wagons aux
+gares frontière (d’échange) et communiquent ces informations aux parties concernées qui procèdent ensuite à leur analyse et proposent des mesures visant à réduire
+les retards.
+Art. 8
+
+Documents
+
+1. Les Parties contractantes veillent à ce que les documents de transport et les documents d’accompagnement soient établis conformément aux lois et règlements des
+pays importateurs et de transit.
+2. Dans leurs relations, les Parties contractantes s’efforcent de réduire le recours aux
+documents sur support papier et de simplifier les procédures en matière de documentation, en utilisant des systèmes électroniques pour l’échange des informations
+figurant dans les lettres de voiture ferroviaires et les déclarations en douane accompagnant les marchandises, établies conformément à leurs législations respectives.
+
+40
+
+0.631.122
+
+Harmonisation des contrôles des marchandises aux frontières
+
+3. Les Parties contractantes s’efforcent de communiquer à l’avance aux autorités
+douanières les informations relatives aux marchandises acheminées jusqu’aux gares
+frontière (d’échange), figurant dans les lettres de voiture ferroviaires et les déclarations en douane. Le format, les modalités et les délais de fourniture de ces informations sont déterminés par les Parties contractantes.
+Art. 9
+
+Utilisation de la lettre de voiture ferroviaire CIM/SMGS
+
+Les Parties contractantes peuvent utiliser, à la place des documents de transport
+actuellement prévus dans les traités internationaux, la lettre de voiture ferroviaire
+CIM/SMGS qui pourrait également être un document douanier.
+
+Champ d’application le 2 décembre 200911
 Etats parties
 
 Ratification
@@ -1925,8 +2082,6 @@ Belgique
 Bosnie et Herzégovine
 Bulgarie
 Chypre*
-Communauté européenne
-(CE/UE/CEE)
 Croatie
 Cuba*
 Danemark
@@ -1941,17 +2096,6 @@ Irlande
 Italie
 Jordanie
 Kazakhstan
-Kirghizistan
-Laos
-Lesotho
-Lettonie
-Libéria
-Lituanie
-Luxembourg
-Macédoine
-Moldova
-Mongolie
-Monténégro
 
 24 février
 1987 A
@@ -1972,6 +2116,33 @@ Monténégro
 1998 A
 1er juillet
 2002 A
+20 mai
+1994 S
+15 avril
+1992 A
+12 juin
+1987
+2 juillet
+1984 A
+4 mars
+1996 A
+8 août
+1985 A
+12 juin
+1987
+2 juin
+1999 A
+12 juin
+1987
+26 janvier
+1984
+12 juin
+1987
+12 juin
+1987
+13 novembre 2008 A
+25 janvier
+2005 A
 
 24 mai
 28 mars
@@ -1984,47 +2155,6 @@ Monténégro
 6 mars
 27 mai
 1er octobre
-
-1987
-2005
-1987
-1994
-1987
-2000
-1993
-1987
-1992
-1998
-2002
-
-12 juin
-20 mai
-15 avril
-12 juin
-2 juillet
-4 mars
-8 août
-12 juin
-2 juin
-12 juin
-26 janvier
-12 juin
-12 juin
-13 novembre
-25 janvier
-2 avril
-29 septembre
-30 mars
-18 décembre
-16 septembre
-7 décembre
-12 juin
-20 décembre
-3 décembre
-2 novembre
-23 octobre
-
-12 septembre
 15 octobre
 15 juillet
 12 septembre
@@ -2039,19 +2169,20 @@ Monténégro
 12 septembre
 13 février
 25 avril
-2 juillet
-29 décembre
-30 juin
-18 mars
-16 décembre
-7 mars
-12 septembre
-17 novembre
-3 mars
-2 février
-3 juin
+
+11
 
 1987
+2005
+1987
+1994
+1987
+2000
+1993
+1987
+1992
+1998
+2002
 1985
 1992
 1987
@@ -2066,55 +2197,15 @@ Monténégro
 1987
 2009
 2005
-1998
-2008
-1988
-2004
-2005
-1996
-1987
-1991
-2009
-2008
-2006
-
-10
-
-38
-
-1987
-1994 S
-1992 A
-1987
-1984 A
-1996 A
-1985 A
-1987
-1999 A
-1987
-1984
-1987
-1987
-2008 A
-2005 A
-1998 A
-2008 A
-1988 A
-2003 A
-2005 A
-1995 A
-1987
-1999 S
-2008 A
-2007 A
-2006 S
 
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
-Harmonisation des contrôles des marchandises aux frontières
+41
 
 0.631.122
+
+Régime général
 
 Etats parties
 
@@ -2123,6 +2214,17 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Kirghizistan
+Laos
+Lesotho
+Lettonie
+Libéria
+Lituanie
+Luxembourg
+Macédoine
+Moldova
+Mongolie
+Monténégro
 Norvège
 Ouzbékistan
 Pays-Bas a
@@ -2151,6 +2253,17 @@ Tunisie
 Turquie*
 Ukraine
 
+2 avril
+29 septembre
+30 mars
+18 décembre
+16 septembre
+7 décembre
+12 juin
+20 décembre
+3 décembre
+2 novembre
+23 octobre
 10 juillet
 27 novembre
 12 juin
@@ -2167,6 +2280,17 @@ Ukraine
 12 juin
 12 juin
 
+1998 A
+2008 A
+1988 A
+2003 A
+2005 A
+1995 A
+1987
+1999 S
+2008 A
+2007 A
+2006 S
 1985 A
 1996 A
 1987
@@ -2183,6 +2307,17 @@ Ukraine
 1987
 1987
 
+2 juillet
+29 décembre
+30 juin
+18 mars
+16 décembre
+7 mars
+12 septembre
+17 novembre
+3 mars
+2 février
+3 juin
 15 octobre
 27 février
 12 septembre
@@ -2199,6 +2334,17 @@ Ukraine
 12 septembre
 12 septembre
 
+1998
+2008
+1988
+2004
+2005
+1996
+1987
+1991
+2009
+2008
+2006
 1985
 1997
 1987
@@ -2259,11 +2405,34 @@ Ukraine
 2006
 2003
 
+42
+
+Entrée en vigueur
+
+Harmonisation des contrôles des marchandises aux frontières
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Union européenne
+
+12 juin
+
 *
 
 a
 
+0.631.122
+
 Entrée en vigueur
+
+1987
+
+12 septembre 1987
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
@@ -2274,15 +2443,16 @@ Pour le Royaume en Europe.
 
 Réserves et déclarations
 Suisse
-La convention s’applique également à la Principauté de Liechtenstein aussi longtemps que celle-ci reste liée à la Suisse par un traité d’union douanière11.
-11
+La convention s’applique également à la Principauté de Liechtenstein aussi longtemps que celle-ci reste liée à la Suisse par un traité d’union douanière12.
+
+12
 
 RS 0.631.112.514
 
-39
+43
 
 0.631.122
 
-40
+44
 
 Régime général
