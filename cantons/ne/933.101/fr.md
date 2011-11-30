@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.101"
 title: "Règlement d'exécution de la loi sur les établissements publics"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62247/fr"
+version: "2011-12-01"
+source: "https://www.lexfind.ch/tolv/62252/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11764"
 format: "pdf"
 ---
@@ -18,7 +18,9 @@ Règlement d'exécution
 de la loi sur les établissements publics (RLEP)
 
 Etat au
-24 mai 2006
+er
+1 décembre 2011
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les établissements publics (LEP), du 1er février 19931);
 sur la proposition du conseiller d'Etat, chef du Département de la santé et de la
@@ -30,9 +32,9 @@ Autorités d'exécution et de surveillance
 Département
 
 Article premier2) Le Département de l'économie (désigné ci-après: le
-département) est chargé de l'application de la loi sur les établissements
-publics (LEP), du 1er février 1993, et du présent règlement; il peut notamment
-établir des directives.
+département) est chargé de l'application de la loi sur les établissements publics
+(LEP), du 1er février 1993, et du présent règlement; il peut notamment établir
+des directives.
 
 Service
 1. Compétences
@@ -58,7 +60,13 @@ a) les agents des polices cantonale et locales;
 b) les personnes chargées de la police sanitaire et du contrôle des denrées
 alimentaires.
 
-FO 1993 No 50
+CHAPITRE 2
+Dispositions générales
+Établissement de
+peu d'importance
+o
+
+FO 1993 N 50
 1)
 RSN 933.10
 2)
@@ -71,11 +79,6 @@ Abrogé par A du 21 février 1996 (FO 1996 N° 16)
 1
 
 933.101
-CHAPITRE 2
-Dispositions générales
-Établissement de
-peu d'importance
-
 Art. 6 1Est considéré comme établissement de peu d'importance, au sens de
 l'article 7 LEP, celui qui dispose de moins de 10 places assises ou debout et
 auquel une patente D (bar) ne conférant pas le droit de débiter des boissons
@@ -118,10 +121,9 @@ personne qui remplisse les conditions légales et à qui la patente est délivr�
 gérance
 
 Art. 98) Un fonds de commerce est confié en gérance, au sens de l'article 32,
-alinéa 2, LEP, lorsqu'une personne morale qui en est propriétaire veut
-exploiter l'établissement, de sorte qu'elle doit mettre à sa tête un gérant
-responsable qui remplisse les conditions légales et à qui la patente est
-délivrée.
+alinéa 2, LEP, lorsqu'une personne morale qui en est propriétaire veut exploiter
+l'établissement, de sorte qu'elle doit mettre à sa tête un gérant responsable qui
+remplisse les conditions légales et à qui la patente est délivrée.
 
 Patente
 1. Demande
@@ -138,23 +140,6 @@ conditions à l'octroi de la patente sont remplies.
 
 Il peut exiger du requérant la production de pièces ou documents
 supplémentaires, ainsi que tous renseignements complémentaires.
-5)
-
-Introduit par A du 17 février 1999 (FO 1999 N° 14)
-RSN 933.102
-7)
-RSN 933.102
-8)
-Teneur selon A du 18 août 1993 (FO 1993 N° 65)
-9)
-Teneur selon A du 17 février 1999 (FO 1999 N° 14)
-10)
-Teneur selon A du 17 février 1999 (FO 1999 N° 14)
-6)
-
-2
-
-933.101
 Redevance
 annuelle
 1. Paiement
@@ -169,6 +154,25 @@ Le service fixe la redevance annuelle.
 
 Le montant de la redevance est payable d'avance, en deux tranches:
 
+5)
+
+Introduit par A du 17 février 1999 (FO 1999 N° 14)
+RSN 933.102
+7)
+RSN 933.102
+8)
+Teneur selon A du 18 août 1993 (FO 1993 N° 65)
+9)
+Teneur selon A du 17 février 1999 (FO 1999 N° 14)
+10)
+Teneur selon A du 17 février 1999 (FO 1999 N° 14)
+11)
+Teneur selon A du 17 février 1999 (FO 1999 N° 14)
+6)
+
+2
+
+933.101
 a) la première jusqu'au 31 août de chaque année;
 b) la seconde jusqu'au 28 février de chaque année.
 3
@@ -196,32 +200,28 @@ Il est perçu, selon les catégories d'établissements, les émoluments
 
 A (hôtel), B (hébergement), C (café-restaurant), D (bar), E (cabaret-dancing), F
 (discothèque), H (cercle), J (camping) et K (salon de jeux):
-a) ouverture et transfert .................................................................
-b) transformation et extension .......................................................
-c) reprise par:
-un héritier ............................................................
-un tiers ................................................................
-
 Fr.
+a) ouverture et transfert ................................................................
 1.000.–
+b) transformation et extension ......................................................
 500.–
+c) reprise par:
+un héritier .................................................................................
 500.–
+un tiers .....................................................................................
 750.–
-
 G (buvette):
-a) ouverture et transfert .................................................................
-b) transformation ............................................................................
-c) extension ...................................................................................
-d) reprise par:
-un héritier ............................................................
-un tiers ................................................................
-
+a) ouverture et transfert ................................................................
 300.–
+b) transformation ..........................................................................
 125.–
+c) extension ..................................................................................
 150.–
+d) reprise par:
+un héritier .................................................................................
 100.–
+un tiers .....................................................................................
 200.–
-
 2
 
 Sauf en ce qui concerne les patentes J (camping) et K (salon de jeux), les
@@ -239,25 +239,23 @@ a) de se faire remplacer provisoirement par un tiers en cas de force majeure;
 b) d'apporter une modification à l'enseigne ou au nom;
 c) de continuer provisoirement l'exploitation de l'établissement, malgré le
 retrait de la patente.
-
-11)
-
-Teneur selon A du 17 février 1999 (FO 1999 N° 14)
-Teneur selon A du 17 février 1999 (FO 1999 N° 14)
-13)
-Teneur selon A du 21 mars 1994 (FO 1994 N° 23) et A du 17 février 1999
-(FO 1999 N° 14)
-12)
-
-3
-
-933.101
 5
 
 Un émolument de 200 francs est perçu en cas d'autorisation provisoire
 d'exploiter un établissement public délivrée à une personne qui n'a pas les
 connaissances professionnelles requises, sans préjudice de la perception des
 émoluments prévus au premier alinéa du présent article.
+
+12)
+13)
+
+Teneur selon A du 17 février 1999 (FO 1999 N° 14)
+Teneur selon A du 21 mars 1994 (FO 1994 N° 23) et A du 17 février 1999
+(FO 1999 N° 14)
+
+3
+
+933.101
 6
 
 Les émoluments prévus au présent article constituent des maxima dont le
@@ -278,8 +276,8 @@ b) tous les établissements constituent, par leur proximité immédiate, une uni
 touristique ou commerciale.
 2
 
-La patente qui a été accordée pour un café-restaurant de nuit ne peut pas
-être cumulée avec une autre patente.
+La patente qui a été accordée pour un café-restaurant de nuit ne peut pas être
+cumulée avec une autre patente.
 Obligations du
 titulaire
 1. Activité
@@ -316,6 +314,16 @@ alinéa 3, LEP, la commune veille à ce que la fermeture des établissements
 publics ne nuise pas aux intérêts généraux de la population et du tourisme; elle
 peut organiser une rotation parmi ces établissements.
 
+Contrôle des
+Art. 19 1Le contrôle des heures d'ouverture et de fermeture journalières des
+heures d'ouverture établissements publics est assuré par la police locale.
+et de fermeture
+2
+
+A la demande du Conseil communal, le département peut charger de cette
+tâche la police cantonale, moyennant paiement à l'Etat d'une redevance égale
+à la valeur du service rendu à la commune.
+
 14)
 15)
 
@@ -325,16 +333,6 @@ Teneur selon A du 17 février 1999 (FO 1999 N° 14)
 Teneur selon A du 17 février 1999 (FO 1999 N° 14)
 
 933.101
-Contrôle des
-Art. 19 1Le contrôle des heures d'ouverture et de fermeture journalières des
-heures d'ouverture
-établissements publics est assuré par la police locale.
-et de fermeture
-2
-
-A la demande du Conseil communal, le département peut charger de cette
-tâche la police cantonale, moyennant paiement à l'Etat d'une redevance égale
-à la valeur du service rendu à la commune.
 Communication
 des interdictions
 
@@ -376,7 +374,6 @@ tenu, à l'arrivée de toute personne qui a l'intention de passer la nuit dans s
 établissement, de lui présenter un bulletin d'arrivée établi selon le modèle
 arrêté par le département, et de l'inviter à le remplir d'une manière exacte,
 complète et lisible, ainsi qu'à le signer personnellement.
-
 2
 
 Si le voyageur est de nationalité étrangère, le titulaire de la patente doit lui
@@ -396,19 +393,13 @@ Les bulletins d'arrivée sont établis aux frais du titulaire de la patente.
 
 2. Exceptions
 
-Art. 31 Sont dispensés de l'obligation
-personnellement le bulletin d'arrivée:
-
-de
-
-remplir
-
-et
-
-de
-
-signer
-
+Art. 31 Sont dispensés de l'obligation de remplir et de signer personnellement
+le bulletin d'arrivée:
+a) les membres de la famille (conjoint et enfants âgés de moins de 18 ans) qui
+accompagnent le voyageur;
+b) les membres d'un groupe de voyageurs comptant plus de huit personnes ou
+d'une classe d'élèves, à la condition que le chef de groupe ou le maître
+remplisse et signe personnellement, de manière consciencieuse et lisible,
 16)
 
 Teneur selon A du 12 mars 1997 (RSN 933.103)
@@ -420,11 +411,6 @@ Abrogés par A du 12 mars 1997 (RSN 933.103)
 5
 
 933.101
-a) les membres de la famille (conjoint et enfants âgés de moins de 18 ans) qui
-accompagnent le voyageur;
-b) les membres d'un groupe de voyageurs comptant plus de huit personnes ou
-d'une classe d'élèves, à la condition que le chef de groupe ou le maître
-remplisse et signe personnellement, de manière consciencieuse et lisible,
 un bulletin d'arrivée, et qu'il remette au titulaire de la patente une liste
 indiquant les noms, prénoms et dates de naissance de chacune des
 personnes qui l'accompagnent ou le nombre d'élèves, ainsi que l'identité de
@@ -464,9 +450,9 @@ personnes de
 sexe différent
 
 Art. 34 Il est interdit au titulaire de la patente de mettre à la disposition de
-plusieurs personnes de sexe différent une chambre ou un appartement, si
-l'une d'entre elle est âgée de moins de 18 ans, à moins que l'intéressée soit
-mariée ou qu'elle soit accompagnée du détenteur de la puissance paternelle.
+plusieurs personnes de sexe différent une chambre ou un appartement, si l'une
+d'entre elle est âgée de moins de 18 ans, à moins que l'intéressée soit mariée
+ou qu'elle soit accompagnée du détenteur de la puissance paternelle.
 
 Exercice d'une
 profession
@@ -489,13 +475,6 @@ saisonnier, d'un café-restaurant, aménagé dans une ferme ou une métairie
 isolée de montagne, par une personne qui exploite, à titre principal, le domaine
 agricole sur lequel se trouve l'établissement public.
 
-19)
-
-6
-
-Introduit par A du 17 février 1999 (FO 1999 N° 14)
-
-933.101
 2. Patente
 
 Art. 35b20) L'exploitant d'une métairie doit être titulaire d'une patente C de
@@ -506,10 +485,18 @@ octobre.
 
 Art. 35c21) Le titulaire de la patente doit avoir suivi une formation complète,
 au sens de l'article 4, alinéa 1, lettre a, du règlement concernant l'obtention du
+19)
+20)
+
+6
+
+Introduit par A du 17 février 1999 (FO 1999 N° 14)
+Introduit par A du 17 février 1999 (FO 1999 N° 14)
+
+933.101
 certificat neuchâtelois de capacité de cafetier, restaurateur et hôtelier, du 25
 octobre 199522); il est toutefois dispensé des conditions d'admission prévues à
 l'article 7, alinéa 1, du règlement précité.
-
 4. Portée du
 certificat
 
@@ -524,20 +511,18 @@ d'établissements.
 
 CHAPITRE 3
 Buvettes
-Heures d'ouverture Art.36
-et de fermeture
+Heures
+d'ouverture et de
+fermeture
 
-1
-
-Une buvette peut être ouverte une heure avant le début des activités
+Art.36 1Une buvette peut être ouverte une heure avant le début des activités
 et des manifestations liées à son exploitation et durant celles-ci.
-
 2
 
 Elle doit être fermée deux heures après la fin des activités et des
-manifestations liées à son exploitation, mais au plus tard à l'heure de
-fermeture prévue pour les cafés-restaurants exploités dans la commune, au
-bénéfice d'une patente pour la journée.
+manifestations liées à son exploitation, mais au plus tard à l'heure de fermeture
+prévue pour les cafés-restaurants exploités dans la commune, au bénéfice
+d'une patente pour la journée.
 
 CHAPITRE 3A
 Tea-room
@@ -558,12 +543,18 @@ Art. 36c26) Le titulaire de la patente doit être au bénéfice d'un certificat 
 de capacité de boulanger, de pâtissier ou de confiseur et avoir suivi une
 formation complète, au sens de l'article 4, alinéa 1, lettre a, du règlement
 concernant l'obtention du certificat neuchâtelois de cafetier, restaurateur et
+hôtelier, du 25 octobre 199527), il est toutefois dispensé des conditions
+d'admission prévues à l'article 7, alinéa 1, lettre b, du règlement précité.
 
-20)
+4. Portée du
+certificat
+
+Art. 36d28) 1Le certificat neuchâtelois de capacité obtenu dans ces conditions,
+ne donne droit qu'à une patente pour l'exploitation d'un tea-room.
+
+21)
 
 Introduit par A du 17 février 1999 (FO 1999 N° 14)
-Introduit par A du 17 février 1999 (FO 1999 N° 14)
-22)
 RSN 933.102
 23)
 Introduit par A du 17 février 1999 (FO 1999 N° 14)
@@ -573,18 +564,15 @@ Introduit par A du 17 février 1999 (FO 1999 N° 14)
 Introduit par A du 17 février 1999 (FO 1999 N° 14)
 26)
 Introduit par A du 17 février 1999 (FO 1999 N° 14)
-21)
+27)
+RSN 933.102
+28)
+Introduit par A du 17 février 1999 (FO 1999 N° 14)
+22)
 
 7
 
 933.101
-hôtelier, du 25 octobre 199527), il est toutefois dispensé des conditions
-d'admission prévues à l'article 7, alinéa 1, lettre b, du règlement précité.
-4. Portée du
-certificat
-
-Art. 36d28) 1Le certificat neuchâtelois de capacité obtenu dans ces conditions,
-ne donne droit qu'à une patente pour l'exploitation d'un tea-room.
 2
 
 Toutefois, son titulaire qui aura exploité un tea-room pendant au moins deux
@@ -605,7 +593,6 @@ Première catégorie Art. 38
 
 Est considéré comme cercle de première catégorie tout cercle qui est
 exploité plus de trois jours par semaine.
-
 2
 
 Les connaissances professionnelles exigées sont les mêmes que pour un
@@ -639,23 +626,9 @@ Définition
 
 Art. 41 Est considéré comme camping tout emplacement de campement
 destiné à recevoir, à titre temporaire ou non, des tentes, des caravanes, des
-
-27)
-
-RSN 933.102
-Introduit par A du 17 février 1999 (FO 1999 N° 14)
-29)
-Teneur selon A du 21 mars 1994 (FO 1994 N° 23) et A du 17 février 1999
-(FO 1999 N° 14)
-30)
-FO 1993 N° 50
-28)
-
-8
-
-933.101
 mobilhomes ou autres engins semblables, occupés par des personnes autres
 que le propriétaire, l'usufruitier, le locataire ou le fermier du terrain.
+
 Patente
 
 Art. 42 1Nul ne peut exploiter un camping dans un but lucratif sans être en
@@ -664,6 +637,16 @@ possession d'une patente J de camping.
 
 Si un camping est exploité au profit d'une commune, d'une association
 régionale ou locale de développement touristique reconnue par le Conseil
+29)
+
+Teneur selon A du 21 mars 1994 (FO 1994 N° 23) et A du 17 février 1999
+(FO 1999 N° 14)
+30)
+FO 1993 N° 50
+
+8
+
+933.101
 d'Etat ou d'une autre institution d'utilité publique, la patente de camping est
 gratuite et aucun droit, ni émolument, n'est dû par son titulaire.
 3
@@ -727,13 +710,7 @@ Art. 50 Sont considérés comme salons de jeux les locaux dans lesquels sont
 installés plus de trois appareils de jeux mécaniques, électriques,
 électromécaniques, électroniques ou autres appareils semblables et qui sont
 exploités dans un but lucratif.
-31)
 
-Teneur selon A du 17 février 1999 (FO 1999 N° 14)
-
-9
-
-933.101
 Patente
 
 Art. 51 1Nul ne peut exploiter, dans un but lucratif, un salon de jeux sans être
@@ -741,9 +718,16 @@ au bénéfice d'une patente K de salon de jeux.
 2
 
 Le titulaire de la patente de jeux ne peut débiter des mets et des boissons à
-consommer sur place sans être en possession de l'une des patentes prévues
-à cet effet par la LEP ou d'une autorisation pour distributeurs ou appareils
+consommer sur place sans être en possession de l'une des patentes prévues à
+cet effet par la LEP ou d'une autorisation pour distributeurs ou appareils
 automatiques, conformément à la législation sur la police du commerce.
+31)
+
+Teneur selon A du 17 février 1999 (FO 1999 N° 14)
+
+9
+
+933.101
 Conditions
 
 Art. 52 La patente est refusée si les conditions prévues aux articles 33, 35,
@@ -808,20 +792,6 @@ restitution
 
 Art. 5835) 1Le prix est fixé par le service; il est payable au moment de la
 délivrance de la patente.
-
-32)
-
-Teneur selon A du 18 août 1993 (FO 1993 N° 65)
-Teneur selon A du 17 février 1999 (FO 1999 N° 14)
-34)
-Teneur selon A du 18 août 1993 (FO 1993 N° 65)
-35)
-Teneur selon A du 17 février 1999 (FO 1999 N° 14)
-33)
-
-10
-
-933.101
 2
 
 En cas de retrait ou d'annulation de la patente, le prix n'est restitué que si le
@@ -830,6 +800,21 @@ Conditions
 
 Art. 5936) 1Le service peut subordonner l'utilisation de la patente à
 l'observation de certaines prescriptions de police.
+32)
+
+Teneur selon A du 18 août 1993 (FO 1993 N° 65)
+Teneur selon A du 17 février 1999 (FO 1999 N° 14)
+34)
+Teneur selon A du 18 août 1993 (FO 1993 N° 65)
+35)
+Teneur selon A du 17 février 1999 (FO 1999 N° 14)
+36)
+Teneur selon A du 17 février 1999 (FO 1999 N°14)
+33)
+
+10
+
+933.101
 2
 
 Il peut notamment fixer, dans le cadre des mesures prises par la commune en
@@ -893,18 +878,6 @@ publique un ou deux jours par semaine dans son établissement.
 
 Art. 65 1La patente est refusée si elle ne remplit pas les conditions des
 articles 33, 35, alinéas 1 et 2, et 37 LEP.
-36)
-
-Teneur selon A du 17 février 1999 (FO 1999 N°14)
-Teneur selon A du 17 février 1999 (FO 1999 N° 14)
-38)
-Teneur selon A du 17 août 1994 (FO 1994 N° 64) et A du 17 février 1999
-(FO 1999 N° 14)
-37)
-
-11
-
-933.101
 2
 
 En outre, elle peut être refusée si le requérant ne s'est pas conformé aux
@@ -914,6 +887,17 @@ dispositions de la législation sur le droit d'auteur.
 Le nombre de patentes occasionnelles délivrées pour être utilisées dans un
 établissement public ou dans un autre lieu accessibles au public est de 20 au
 maximum par année.
+
+37)
+38)
+
+Teneur selon A du 17 février 1999 (FO 1999 N° 14)
+Teneur selon A du 17 août 1994 (FO 1994 N° 64) et A du 17 février 1999
+(FO 1999 N° 14)
+
+11
+
+933.101
 3. Délivrance
 
 Art. 6639) La demande doit être présentée au service:
@@ -923,14 +907,14 @@ l'article 64, alinéa 2, du présent règlement.
 
 4. Prix
 
-Art. 67 1Les prix des patente pour l'organisation occasionnelle de danses
+Art. 67 1Les prix des patentes pour l'organisation occasionnelle de danses
 publiques sont les suivants:
 I
 II
 II
 
 occasionnelle, un jour déterminé ..........................
-un jour par semaine ..............................................
+un jour par semaine .............................................
 deux jours par semaine ........................................
 
 par jour
@@ -988,7 +972,13 @@ Art. 7040) 1Les jours d'utilisation d'une patente E (cabaret-dancing) et F
 ne peuvent être modifiés sans le consentement de ce dernier.
 2
 
-Il est interdit d'organiser une danse publique:
+Il est interdit d'organiser une danse publique le Vendredi-Saint et le jour de
+Noël.
+Heures
+
+Art. 71 1Aucune danse publique ne peut être commencée avant 14 heures, ni
+se terminer après l'heure de fermeture de l'établissement public dans lequel
+elle a lieu, à défaut après l'heure de fermeture prévue pour les cafés-
 
 39)
 40)
@@ -996,24 +986,18 @@ Il est interdit d'organiser une danse publique:
 12
 
 Teneur selon A du 17 février 1999 (FO 1999 N° 14)
-Teneur selon A du 17 février 1999 (FO 1999 N° 14)
+Teneur selon A du 17 février 1999 (FO 1999 N° 14) et A du 18 janvier 2012 (FO 2012 N° 3)
+er
+avec effet rétroactif au 1 décembre 2011
 
 933.101
-a) le dimanche des Rameaux, le Vendredi-Saint, le dimanche de Pâques, le
-jour de l'Ascension, le dimanche de Pentecôte, le dimanche du Jeûne
-fédéral et le jour de Noël;
-b) les autres jours fixés par la commune, sous réserve de ratification par le
-Conseil d'Etat.
-Heures
-
-Art. 71 1Aucune danse publique ne peut être commencée avant 14 heures, ni
-se terminer après l'heure de fermeture de l'établissement public dans lequel
-elle a lieu, à défaut après l'heure de fermeture prévue pour les cafésrestaurants exploités dans la commune, au bénéfice d'une patente pour la
+restaurants exploités dans la commune, au bénéfice d'une patente pour la
 journée.
 2
 
 La patente peut être utilisée dans la nuit suivant le jour pour lequel elle a été
 délivrée, cela jusqu'à l'heure de fermeture fixée par la commune.
+
 Jeunes gens
 1. Âge minimum
 
@@ -1028,8 +1012,8 @@ personnes âgées de moins de 18 ans.
 
 Art. 7341) 1Les personnes qui sont âgées de moins de 18 ans et qui pénètrent
 dans un local ou sur un emplacement où sont organisées des danses
-publiques, doivent être en mesure de justifier leur âge par la présentation
-d'une carte d'identité officielle aux agents des polices cantonale ou locales, au
+publiques, doivent être en mesure de justifier leur âge par la présentation d'une
+carte d'identité officielle aux agents des polices cantonale ou locales, au
 titulaire de la patente ou à son personnel.
 2
 
@@ -1058,14 +1042,6 @@ recevant la nouvelle patente correspondante.
 
 En revanche, dès le 1er juillet 1993, ces personnes devront satisfaire aux
 nouvelles exigences de la LEP et de ses règlements d'exécution, en cas
-
-41)
-
-Teneur selon A du 17 février 1999 (FO 1999 N° 14)
-
-13
-
-933.101
 d'ouverture ou de reprise de tout autre établissement que celui qu'elles
 exploitaient au 30 juin 1993, quelle que soit la catégorie de patente sollicitée.
 Abrogation
@@ -1074,9 +1050,17 @@ Art. 76 Sont abrogés:
 – le règlement d'exécution de la loi sur les établissements publics, les cercles,
 les débits de boissons alcooliques et autres établissements analogues, du
 28 décembre 196542),
+41)
+42)
+
+Teneur selon A du 17 février 1999 (FO 1999 N° 14)
+RLN III 634
+
+13
+
+933.101
 – l'arrêté réglementant l'utilisation d'installations sonores et à faisceau laser
 dans les établissements publics, du 5 juin 199043).
-
 Entrée en vigueur
 et publication
 
@@ -1091,12 +1075,10 @@ Le présent règlement entre en vigueur le 1er juillet 1993.
 ll fera l'objet d'une publication dans la Feuille officielle et sera inséré dans la
 législation neuchâteloise.
 
-42)
 43)
 
 14
 
-RLN III 634
 RLN XV 80
 
 933.101
@@ -1104,252 +1086,233 @@ TABLE DES MATIERES
 CHAPITRE 1
 
 Autorités d'exécution et de surveillance
-Département ...........................................................
-Service:
-1. Compétences générales ....................................
-2. Compétences territoriales ..................................
-Communes .............................................................
-Surveillance ............................................................
-
-CHAPITRE 2
 
 Articles
+
+Département ...................................................................................
 1
+Service:
+1. Compétences générales ............................................................
 2
+2. Compétences territoriales ..........................................................
 3
+Communes .....................................................................................
 4
+Surveillance ....................................................................................
 5
+CHAPITRE 2
 
 Dispositions générales
-Établissement de peu d'importance .......................
-Dispense ................................................................
-Exemption ..............................................................
-Fonds de commerce:
-1. Affermé ..............................................................
-2. Confié en gérance .............................................
-Patente:
-1. Demande ...........................................................
-2. Vérifications .......................................................
-Redevance annuelle:
-1. Paiement ............................................................
-2. Répartition .........................................................
-Émoluments ...........................................................
-Cumul des patentes ...............................................
-Obligations du titulaire:
-1. Activité principale ...............................................
-2. Présence ...........................................................
-Autorisation de fermeture .......................................
-
+Établissement de peu d'importance ................................................
 6
+Dispense ........................................................................................
 6a
+Exemption ......................................................................................
 7
+Fonds de commerce:
+1. Affermé ......................................................................................
 8
+2. Confié en gérance ......................................................................
 9
+Patente:
+1. Demande ...................................................................................
 10
+2. Vérifications ...............................................................................
 11
+Redevance annuelle:
+1. Paiement ...................................................................................
 12
+2. Répartition .................................................................................
 13
+Émoluments ...................................................................................
 14
+Cumul des patentes ........................................................................
 15
+Obligations du titulaire:
+1. Activité principale .......................................................................
 16
+2. Présence ...................................................................................
 17
+Autorisation de fermeture ...............................................................
 18
-
-Contrôle des heures d'ouverture et de fermeture ...
-Communication des interdictions ...........................
-Jeux et spectacles ..................................................
-Bruit et faisceau laser .............................................
-Sont abrogés les articles ........................................
+Contrôle des heures d'ouverture et de fermeture ............................
+19
+Communication des interdictions ....................................................
+20
+Jeux et spectacles ..........................................................................
+21
+Bruit et faisceau laser .....................................................................
+22
+Sont abrogés les articles ................................................................
+23 à 29
 Contrôle des hôtes:
-1. Principe ..............................................................
-2. Exception ...........................................................
-3. Autres obligations ..............................................
-4. Tâches déléguées .............................................
+1. Principe ......................................................................................
+30
+2. Exception ...................................................................................
+31
+3. Autres obligations ......................................................................
+32
+4. Tâches déléguées ......................................................................
+33
 5. Chambre ou appartement loué à des
-personnes de sexe différent ..............................
-Exercice d'une profession ambulante ....................
+personnes de sexe différent .......................................................
+34
+Exercice d'une profession ambulante .............................................
+35
+
 CHAPITRE 2a
 
-34
-35
-35a
-35b
-35c
-35d
-
-Buvettes
-Heures d'ouverture et de fermeture ........................
-
-CHAPITRE 3a
-
-30
-31
-32
-33
-
 Métairies
-1. Définition ............................................................
-2. Patente ..............................................................
-3. Exigences ..........................................................
-4. Portée du certificat .............................................
+1. Définition ....................................................................................
+35a
+2. Patente ......................................................................................
+35b
+3. Exigences ..................................................................................
+35c
+4. Portée du certificat .....................................................................
+35d
 
 CHAPITRE 3
 
-19
-20
-21
-22
-23 à 29
-
+Buvettes
+Heures d'ouverture et de fermeture ................................................
 36
+
+CHAPITRE 3a
 
 Tea-room
 
 15
 
 933.101
-1. Définition ............................................................
-2. Patente ..............................................................
-3. Exigences ..........................................................
-4. Portée du certificat .............................................
+1. Définition ....................................................................................
+36a
+2. Patente ......................................................................................
+36b
+3. Exigences ..................................................................................
+36c
+4. Portée du certificat .....................................................................
+36d
 CHAPITRE 4
 
 Cercles
-Classification ..........................................................
-Première catégorie .................................................
-Deuxième catégorie ...............................................
+Classification ..................................................................................
+37
+Première catégorie .........................................................................
+38
+Deuxième catégorie ........................................................................
+39
 
 CHAPITRE 5
 
-46
-47
-48
-49
-50
-51
-52
-53
-
-Débits occasionnels
-Définition ................................................................
-Conditions ..............................................................
-Demande ................................................................
-Prix:
-1. Montant ..............................................................
-2. Fixation et restitution .........................................
-Conditions ..............................................................
-
-CHAPITRE 9
-
-41
-42
-43
-44
-45
-
-Salon de jeux
-Définition ................................................................
-Patente ...................................................................
-Conditions ..............................................................
-Droit réservé ...........................................................
-
-CHAPITRE 8
-
-40
-
-Camping
-Définition ................................................................
-Patente ...................................................................
-Conditions ..............................................................
-Hygiène et sécurité .................................................
-Ouverture et fermeture annuelles ...........................
-Admission des personnes âgées de moins de 16
-ans ..........................................................................
-Hôtes mineurs ........................................................
-Contrôle ..................................................................
-Affichage du tarif ....................................................
-
-CHAPITRE 7
-
-37
-38
-39
-
 Débits de mets ou de boissons ambulants
-Débits ambulants ....................................................
+Débits ambulants ............................................................................
+40
 
 CHAPITRE 6
 
-36a
-36b
-36c
-36d
+Camping
+Définition ........................................................................................
+41
+Patente ...........................................................................................
+42
+Conditions ......................................................................................
+43
+Hygiène et sécurité .........................................................................
+44
+Ouverture et fermeture annuelles ...................................................
+45
+Admission des personnes âgées de moins de 16
+ans .................................................................................................
+46
+Hôtes mineurs ................................................................................
+47
+Contrôle ..........................................................................................
+48
+Affichage du tarif ............................................................................
+49
 
+CHAPITRE 7
+
+Salon de jeux
+Définition ........................................................................................
+50
+Patente ...........................................................................................
+51
+Conditions ......................................................................................
+52
+Droit réservé ...................................................................................
+53
+
+CHAPITRE 8
+
+Débits occasionnels
+Définition ........................................................................................
 54
+Conditions ......................................................................................
 55
+Demande ........................................................................................
 56
+Prix:
+1. Montant ......................................................................................
 57
+2. Fixation et restitution ..................................................................
 58
+Conditions ......................................................................................
 59
+
+CHAPITRE 9
 
 Danses publiques
 Section 1: Dispositions générales
-Définition ................................................................
-Patente:
-1. Assujettissement ...............................................
-2. Exonération ........................................................
-
+Définition ........................................................................................
 60
+Patente:
+1. Assujettissement ........................................................................
 61
+2. Exonération ................................................................................
 62
-
 Section 2: Cabarets-dancings et discothèques
-Obligations .............................................................
-
+Obligations .....................................................................................
 63
-
 Section 3: Danses publiques occasionnelles
 Patente:
-1. Principe ..............................................................
-2. Conditions ..........................................................
-3. Délivrance ..........................................................
-16
-
+1. Principe ......................................................................................
 64
+2. Conditions ..................................................................................
 65
+3. Délivrance ..................................................................................
 66
 
+16
+
 933.101
-4. Prix .....................................................................
-5. Echéance et utilisation .......................................
-Patente gratuite ......................................................
-
+4. Prix ............................................................................................
 67
+5. Echéance et utilisation ...............................................................
 68
+Patente gratuite ..............................................................................
 69
-
 Section 4: Prescriptions de police
-Jours .......................................................................
-Heures ....................................................................
+Jours ..............................................................................................
+70
+Heures ............................................................................................
+71
 Jeunes gens:
-1. Âge minimum .....................................................
-2. Carte d'identité ...................................................
-3. Contrôle .............................................................
+1. Âge minimum .............................................................................
+72
+2. Carte d'identité ...........................................................................
+73
+3. Contrôle .....................................................................................
+74
 CHAPITRE 10
 
-70
-71
-72
-73
-74
-
 Dispositions transitoires et finales
-Droits acquis ...........................................................
-Abrogation ..............................................................
-Entrée en vigueur et publication .............................
-
+Droits acquis ...................................................................................
 75
+Abrogation ......................................................................................
 76
+Entrée en vigueur et publication .....................................................
 77
 
 17
