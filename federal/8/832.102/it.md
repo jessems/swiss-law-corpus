@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867"
 title: "Ordinanza del 27 giugno 1995 sull'assicurazione malattie (OAMal)"
 short: "OAMal"
 lang: "it"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20110801-it-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20111201/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20111201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’assicurazione malattie
 832.102
 
 (OAMal)
-del 27 giugno 1995 (Stato 1° agosto 2011)
+del 27 giugno 1995 (Stato 1° dicembre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 81 della legge federale del 6 ottobre 20001 sulla parte generale del
@@ -3641,6 +3641,11 @@ persone indipendenti l’una dall’altra.
 affidati a terzi in un contratto scritto che trasmette all’UFSP per informazione.
 4 Egli mantiene il patrimonio in Svizzera.
 
+Art. 80c
+
+Regolamento di collocamento
+
+1 L’assicuratore emana un regolamento di collocamento.
 235
 
 Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
@@ -3650,13 +3655,9 @@ Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
 53
 
 832.102
-Art. 80c
 
 Assicurazioni contro le malattie
 
-Regolamento di collocamento
-
-1 L’assicuratore emana un regolamento di collocamento.
 2 Il regolamento deve:
 
 a.
@@ -3728,13 +3729,17 @@ Limiti dei collocamenti
 
 camenti secondo l’articolo 80d capoverso 1 lettera a sono limitati al 20 per cento del
 patrimonio per debitore, se il debitore è una banca ai sensi della legge
+dell’8 novembre 1934237 sulle banche o la posta ai sensi della legge federale del
+237
+
 54
+
+RS 952.0
 
 832.102
 
 Ordinanza
 
-dell’8 novembre 1934237 sulle banche o la posta ai sensi della legge federale del
 30 aprile 1997238 sulle poste. I crediti nei confronti della Confederazione, dei Cantoni e degli istituti svizzeri di emissione di obbligazioni fondiarie non sono sottoposti a
 questi limiti.
 3 I collocamenti secondo l’articolo 80d capoverso 1 lettera c sono limitati al 25 per
@@ -3793,11 +3798,11 @@ acquisti relativi, gli interessi degli assicuratori partecipanti siano chiaramen
 rati nel calcolo dei limiti di collocamento. Se un collocamento collettivo è composto
 di diversi tipi di collocamenti giusta l’articolo 80d capoverso 1, o di diverse valute,
 viene ripartito proporzionalmente tra le categorie di collocamento o di valute, se le
-237
+quote sono verificabili. Se non lo sono, il collocamento collettivo viene interamente
+attribuito al tipo di collocamento al quale si applica il limite più severo.
 238
 239
 
-RS 952.0
 RS 783.0
 RS 951.31
 
@@ -3807,8 +3812,6 @@ RS 951.31
 
 Assicurazioni contro le malattie
 
-quote sono verificabili. Se non lo sono, il collocamento collettivo viene interamente
-attribuito al tipo di collocamento al quale si applica il limite più severo.
 4 I collocamenti collettivi sono limitati al 5 per cento del patrimonio per colloca-
 
 mento. Non soggiacciono a questo limite i collocamenti collettivi nella misura in
@@ -3878,6 +3881,7 @@ annui di ogni contratto collettivo.
 3 L’UFSP può dare istruzioni circa la tenuta della contabilità. In mancanza d’istru-
 
 zioni, sono applicabili gli articoli 662a e 957 a 963 del Codice delle obbligazioni241.
+
 240
 241
 
@@ -5520,10 +5524,12 @@ forfettari riferiti alle prestazioni. I partner tariffali concordano in particol
 strumenti per la sorveglianza dell’evoluzione dei costi e del volume delle prestazioni
 (monitoraggio) e le misure correttive.
 
-3 I partner tariffali sottopongono al Consiglio federale l’importo del contributo per
-
-ogni caso ai sensi dell’articolo 59e al più tardi al momento della presentazione della
-prima richiesta di approvazione secondo il capoverso 2.
+2bis Il monitoraggio di cui al capoverso 2 comprende in particolare, per ciascun
+fornitore di prestazioni, l’evoluzione del numero di casi, dei costi fatturati e, nel caso
+di un modello di rimunerazione di tipo Diagnosis Related Groups (DRG),
+l’evoluzione del Case Mix Index (CMI). Il monitoraggio di tutti i settori di cui
+all’articolo 49 capoverso 1 della legge, inclusi i settori interessati prima e dopo il
+ricovero, deve garantire in particolare che, oltre al meccanismo di correzione previ-
 
 350
 351
@@ -5537,21 +5543,69 @@ Ordinanza
 
 832.102
 
-Disposizione finale della modifica del 13 marzo 2009352
+sto dal capoverso 2ter, ulteriori misure correttive possano essere applicate dai partner
+tariffali. Se i partner tariffali non riescono a concordare un monitoraggio corrispondente, i fornitori di prestazioni trasmettono trimestralmente agli assicuratori le
+informazioni necessarie a tal fine, a partire dalla data d’introduzione di cui al capoverso 1 delle disposizioni transitorie della modifica del 21 dicembre 2007 della legge
+e fino alla conclusione delle misure correttive. Gli assicuratori svolgono un monitoraggio congiuntamente e pubblicano ogni sei mesi una valutazione come base per le
+misure correttive dei partner tariffali.352
+2ter Se, nel caso di un modello di rimunerazione di tipo DRG, i partner tariffali non
+
+riescono a concordare misure correttive uniformi a livello nazionale conformemente
+al capoverso 2, nei primi due anni successivi all’introduzione del modello di rimunerazione, sia in caso di aumento ingiustificato superiore al 2 per cento del CMI effettivo durante l’anno di fatturazione rispetto al CMI concordato, sia del numero di casi
+effettivo durante l’anno di fatturazione rispetto al numero di casi considerato per
+concordare il CMI, il fornitore di prestazioni deve rimborsare i ricavi supplementari
+nel corso dell’anno successivo secondo la ripartizione ai sensi dell’articolo 49a della
+legge. Le modalità di attuazione sono concordate tra i fornitori di prestazioni e gli
+assicuratori.353
+3 I partner tariffali sottopongono al Consiglio federale l’importo del contributo per
+
+ogni caso ai sensi dell’articolo 59e al più tardi al momento della presentazione della
+prima richiesta di approvazione secondo il capoverso 2.
+4 In deroga alle disposizioni finali della modifica del 22 ottobre 2008354
+dell’ordinanza del 3 luglio 2002355 sul calcolo dei costi e la registrazione delle
+prestazioni da parte degli ospedali, delle case per partorienti e delle case di cura
+nell’assicurazione malattie, nel 2012 la rimunerazione dei costi di utilizzazione delle
+immobilizzazioni, nel caso di un modello di rimunerazione di tipo DRG, si effettua
+per mezzo di un supplemento sui prezzi di base negoziati nelle convenzioni tariffali.
+Il supplemento ammonta al 10 per cento.356
+
+Disposizione finale della modifica del 13 marzo 2009357
 In collaborazione con l’UFSP, con gli uffici preposti al versamento delle rendite e
 con le competenti rappresentanze svizzere all’estero, l’istituzione comune informa i
 redditieri residenti in uno dei nuovi Stati membri della Comunità europea dell’obbligo di assicurarsi, al più tardi tre mesi dopo l’entrata in vigore del Protocollo del
-27 maggio 2008353 relativo all’estensione dell’Accordo sulla libera circolazione
+27 maggio 2008358 relativo all’estensione dell’Accordo sulla libera circolazione
 delle persone alla Bulgaria e alla Romania, considerata la partecipazione della Bulgaria e della Romania, in qualità di parti contraenti, a seguito alla loro adesione
+352
+353
+354
+355
+356
+357
+358
+
+Introdotto dal n. I dell’O del 2 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5037).
+Introdotto dal n. I dell’O del 2 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5037).
+RU 2008 5105
+RS 832.104
+Introdotto dal n. I dell’O del 2 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5037).
+RU 2009 1825
+RS 0.142.112.681.1
+
+83
+
+832.102
+
+Assicurazioni contro le malattie
+
 all’Unione europea. Queste informazioni valgono d’ufficio per tutti i familiari residenti in uno dei nuovi Stati membri della Comunità europea. La Confederazione
 prende a suo carico le spese d’informazione dell’istituzione comune.
 
-Disposizione transitoria della modifica del 24 giugno 2009354
+Disposizione transitoria della modifica del 24 giugno 2009359
 Per i progetti pilota di cui all’articolo 36a approvati prima dell’entrata in vigore
 della modifica del 24 giugno 2009 la durata di quattro anni è ridotta del tempo già
 trascorso al momento dell’entrata in vigore della presente modifica.
 
-Disposizioni transitorie della modifica del 1° luglio 2009355
+Disposizioni transitorie della modifica del 1° luglio 2009360
 1 L’UFSP esamina se i prezzi di fabbrica per la consegna dei preparati originali
 
 ammessi nell’elenco delle specialità tra il 1° gennaio 1955 e il 31 dicembre 2006
@@ -5574,27 +5628,16 @@ care all’UFSP, entro il 30 novembre 2009, i prezzi medi di fabbrica per la con
 vigenti il 1° ottobre 2009. L’UFSP calcola il prezzo medio di fabbrica per la consegna in base ai prezzi vigenti in Germania, Danimarca, Regno Unito, Paesi Bassi,
 Francia e Austria e lo converte in franchi svizzeri in base al corso medio del cambio
 vigente tra i mesi di aprile e settembre 2009.
-
-352
-353
-354
-355
-
-RU 2009 1825
-RS 0.142.112.681.1
-RU 2009 3525
-RU 2009 4245
-
-83
-
-832.102
-
-Assicurazioni contro le malattie
-
 4 L’UFSP riduce il prezzo di fabbrica per la consegna dei preparati originali con
 
 effetto dal 1° marzo 2010 fino al prezzo medio di fabbrica per la consegna calcolato
 secondo il capoverso 3, se:
+
+359
+360
+
+84
+
 a.
 
 il 1° ottobre 2009 il prezzo di fabbrica per la consegna del preparato originale (valore originario) è superiore di oltre il 4 per cento al prezzo calcolato
@@ -5606,6 +5649,13 @@ fino al 30 novembre 2009 l’azienda non ha presentato domanda di riduzione
 del prezzo di fabbrica per la consegna con effetto dal 1° marzo 2010 fino a
 un importo che superi del 4 per cento al massimo il prezzo di fabbrica per la
 consegna calcolato secondo il capoverso 3.
+
+RU 2009 3525
+RU 2009 4245
+
+Ordinanza
+
+832.102
 
 5 La riduzione di prezzo secondo il capoverso 4 può avvenire progressivamente. Se
 
@@ -5620,14 +5670,14 @@ adeguati dal 1° marzo 2010. Nel quadro di questo riesame straordinario dei prez
 sono considerati economici i generici il cui prezzo di fabbrica per la consegna sia
 inferiore di almeno il 10 per cento rispetto al prezzo medio di fabbrica per la consegna vigente il 1° ottobre 2009 del corrispettivo preparato originale all’estero. Il
 prezzo medio di fabbrica per la consegna è calcolato in base ai prezzi vigenti in
-Austria, Danimarca, Francia, Germania, Paesi Bassi e Regno Unito.356
+Austria, Danimarca, Francia, Germania, Paesi Bassi e Regno Unito.361
 7 Il supplemento attinente al prezzo e il supplemento per imballaggio di cui all’arti-
 
 colo 67 capoverso 1quater di tutti i preparati ammessi nella lista delle specialità fino
 all’entrata in vigore della modifica del 1° luglio 2009 sono riesaminati fino al
 1° gennaio 2010 e adeguati dal 1° marzo 2010.
 
-Disposizioni transitorie della modifica del 3 dicembre 2010357
+Disposizioni transitorie della modifica del 3 dicembre 2010362
 1 Gli assicuratori devono trasmettere all’UFSP, per informazione, il regolamento di
 
 collocamento entro un anno dall’entrata in vigore della modifica del 3 dicembre
@@ -5640,27 +5690,19 @@ la chiusura dei conti annuali del 31 dicembre 2011. I collocamenti giusta l’ar
 
 collocamenti secondo l’articolo 80d capoverso 1 lettera e esistenti al momento
 dell’entrata in vigore della modifica del 3 dicembre 2010.
-356
 
-Nuovo testo giusta il n. I dell’O dell’11 set. 2009, in vigore dal 1° ott. 2009
-(RU 2009 4759).
-357 RU 2010 6155
-
-84
-
-Ordinanza
-
-832.102
-
-Disposizione transitoria della modifica del 6 luglio 2011358
+Disposizione transitoria della modifica del 6 luglio 2011363
 Se un beneficiario del soccorso d’emergenza oggetto di una decisione in materia di
 asilo passata in giudicato prima dell’entrata in vigore della presente modifica presenta a un assicuratore una domanda di assunzione dei costi, i premi e i supplementi
 secondo la presente modifica sono dovuti con effetto retroattivo dal momento
 dell’entrata in vigore di quest’ultima.
 
-358
+361
 
-RU 2011 3535
+Nuovo testo giusta il n. I dell’O dell’11 set. 2009, in vigore dal 1° ott. 2009
+(RU 2009 4759).
+362 RU 2010 6155
+363 RU 2011 3535
 
 85
 
@@ -5673,65 +5715,65 @@ Allegato
 Abrogazione e modifica di ordinanze
 1. Sono abrogate:
 
-359
-360
-361
-362
-363
 364
 365
 366
 367
+368
+369
+370
+371
+372
 
 86
 
 a.
 
-l’ordinanza I del 22 dicembre 1964359 sull’assicurazione contro le malattie
+l’ordinanza I del 22 dicembre 1964364 sull’assicurazione contro le malattie
 concernente la contabilità e il controllo delle casse malati e delle federazioni
 di riassicurazione riconosciute dalla Confederazione, come pure il calcolo
 dei sussidi federali;
 
 b.
 
-l’ordinanza II del 22 dicembre 1964360 sull’assicurazione contro le malattie
+l’ordinanza II del 22 dicembre 1964365 sull’assicurazione contro le malattie
 concernente l’assicurazione collettiva esercitata dalle casse malati riconosciute dalla Confederazione;
 
 c.
 
-l’ordinanza III del 15 gennaio 1965361 sull’assicurazione contro le malattie
+l’ordinanza III del 15 gennaio 1965366 sull’assicurazione contro le malattie
 concernente le prestazioni delle casse malati e delle federazioni di riassicurazione riconosciute dalla Confederazione;
 
 d.
 
-l’ordinanza IV del 15 gennaio 1965362 sull’assicurazione contro le malattie
+l’ordinanza IV del 15 gennaio 1965367 sull’assicurazione contro le malattie
 concernente il riconoscimento, per la medesima, dei certificati cantonali
 d’idoneità rilasciati ai chiropratici;
 
 e.
 
-l’ordinanza V del 2 febbraio 1965363 sull’assicurazione contro le malattie
+l’ordinanza V del 2 febbraio 1965368 sull’assicurazione contro le malattie
 concernente il riconoscimento delle casse malati e delle federazioni di riassicurazione come pure la loro sicurezza finanziaria;
 
 f.
 
-l’ordinanza VI dell’11 marzo 1966364 sull’assicurazione contro le malattie
+l’ordinanza VI dell’11 marzo 1966369 sull’assicurazione contro le malattie
 concernente l’autorizzazione data al personale sanitario ausiliario di esercitare a carico dell’assicurazione contro le malattie;
 
 g.
 
-l’ordinanza VII del 29 marzo 1966365 sull’assicurazione contro le malattie
+l’ordinanza VII del 29 marzo 1966370 sull’assicurazione contro le malattie
 concernente l’autorizzazione data ai laboratori di eseguire analisi a carico
 dell’assicurazione contro le malattie;
 
 h.
 
-l’ordinanza VIII del 30 ottobre 1968366 sull’assicurazione contro le malattie
+l’ordinanza VIII del 30 ottobre 1968371 sull’assicurazione contro le malattie
 concernente la scelta dei medicamenti e delle analisi;
 
 i.
 
-l’ordinanza del 22 novembre 1989367 concernente l’esercizio di altri generi
+l’ordinanza del 22 novembre 1989372 concernente l’esercizio di altri generi
 d’assicurazione da parte delle casse malati riconosciute.
 
 [RU 1964 1329, 1974 978, 1986 685, 1990 1675, 1991 609 2547, 1992 1738 art. 18]
@@ -5751,11 +5793,11 @@ Ordinanza
 832.102
 
 2. a 10.
-...368
+...373
 
-368
+373
 
-Le modifiche possono essere consultate alla RU 1995 3867.
+Le mod. possono essere consultate alla RU 1995 3867.
 
 87
 

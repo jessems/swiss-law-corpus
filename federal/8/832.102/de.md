@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867"
 title: "Verordnung vom 27. Juni 1995 über die Krankenversicherung (KVV)"
 short: "KVV"
 lang: "de"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20110801/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20110801-de-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20111201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20111201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 832.102
 
 (KVV)
-vom 27. Juni 1995 (Stand am 1. August 2011)
+vom 27. Juni 1995 (Stand am 1. Dezember 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20001
@@ -5570,27 +5570,31 @@ Tarifs einen gemeinsamen Vorschlag der Tarifpartner über die bei der Einführun
 der leistungsbezogenen Pauschalen erforderlichen Begleitmassnahmen enthalten.
 Dafür vereinbaren die Tarifpartner namentlich Instrumente zur Überwachung der
 Entwicklung der Kosten und der Leistungsmengen (Monitoring) sowie die Korrekturmassnahmen.
-3 Die Tarifpartner müssen dem Bundesrat den Betrag des Fallbeitrags nach Arti-
+2bis Das Monitoring nach Absatz 2 umfasst insbesondere pro Leistungserbringer die
+Entwicklung der Fallzahl, der abgerechneten Kosten und im Falle eines Vergütungsmodells vom Typus Diagnosis Related Groups (DRG) die Entwicklung des
+Case Mix Index (CMI). Das Monitoring über sämtliche Bereiche nach Artikel 49
+Absatz 1 des Gesetzes, einschliesslich der vor- und nachgelagerten Bereiche, muss
+insbesondere gewährleisten, dass neben dem Korrekturmechanismus nach Absatz 2ter zusätzliche Korrekturmassnahmen von den Tarifpartnern durchgeführt
+werden können. Können sich die Tarifpartner nicht auf ein entsprechendes Monitoring einigen, übermitteln die Leistungserbringer den Versicherern die dazu notwendigen Informationen ab dem Einführungszeitpunkt nach Absatz 1 der Übergangsbestimmungen der Änderung vom 21. Dezember 2007 des Gesetzes bis zum Abschluss
+der Korrekturmassnahmen quartalsweise. Die Versicherer führen gemeinsam ein
+Monitoring durch und veröffentlichen halbjährlich eine Auswertung als Grundlage
+für Korrekturmassnahmen der Tarifpartner.355
+2ter Können sich die Tarifpartner im Falle eines Vergütungsmodells vom Typus DRG
 
-kel 59e spätestens zusammen mit dem ersten Genehmigungsgesuch nach Absatz 2
-zur Genehmigung unterbreiten.
-
-Schlussbestimmungen der Änderung vom 13. März 2009355
-Die gemeinsame Einrichtung informiert in Zusammenarbeit mit dem BAG, den
-rentenauszahlenden Stellen und den zuständigen Auslandvertretungen die Rentnerinnen und Rentner, die in einem neuen Mitgliedstaat der Europäischen Gemeinschaft wohnen, bis spätestens drei Monate nach dem Inkrafttreten des Protokolls
-vom 27. Mai 2008356 über die Ausdehnung des Freizügigkeitsabkommens auf Bulgarien und Rumänien im Hinblick auf die Aufnahme von Bulgarien und Rumänien
-als Vertragsparteien infolge ihres Beitritts zur Europäischen Union über die Versicherungspflicht. Mit diesen Informationen gelten auch die in einem neuen Mitgliedstaat der Europäischen Gemeinschaft wohnhaften Familienangehörigen als informiert. Der Bund übernimmt die der gemeinsamen Einrichtung entstehenden Kosten
-für die Information.
+nicht auf gesamtschweizerisch einheitliche Korrekturmassnahmen nach Absatz 2
+einigen, so muss der Leistungserbringer in den ersten beiden Jahren nach Einführung
+des Vergütungsmodells sowohl bei einer ungerechtfertigten Erhöhung um mehr als 2
+Prozent, des effektiven CMI im Abrechnungsjahr gegenüber dem vereinbarten CMI
+als auch der effektiven Fallzahl im Abrechnungsjahr gegenüber der bei der Vereinbarung des CMI berücksichtigten Fallzahl, die Mehrerträge innerhalb des Folgejah-
 
 353
 354
 355
-356
 
 AS 2007 3989
 AS 2008 5097
-AS 2009 1825
-SR 0.142.112.681.1
+Eingefügt durch Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. Dez. 2011
+(AS 2011 5037).
 
 85
 
@@ -5598,12 +5602,56 @@ SR 0.142.112.681.1
 
 Krankenversicherung
 
-Übergangsbestimmungen der Änderung vom 24. Juni 2009357
+res anteilsmässig nach Artikel 49a des Gesetzes rückvergüten. Die Umsetzungsmodalitäten werden zwischen Leistungserbringern und Versicherern vereinbart.356
+3 Die Tarifpartner müssen dem Bundesrat den Betrag des Fallbeitrags nach Arti-
+
+kel 59e spätestens zusammen mit dem ersten Genehmigungsgesuch nach Absatz 2
+zur Genehmigung unterbreiten.
+4 In
+
+Abweichung zu den Schlussbestimmungen der Änderung vom 22. Oktober
+2008357 der Verordnung vom 3. Juli 2002358 über die Kostenermittlung und die
+Leistungserfassung durch Spitäler, Geburtshäuser und Pflegeheime in der Krankenversicherung erfolgt im Jahr 2012 die Abgeltung der Anlagenutzungskosten im Falle
+eines Vergütungsmodells vom Typus DRG mittels eines Zuschlags auf den in den
+Tarifverträgen verhandelten Basispreisen. Der Zuschlag beträgt 10 Prozent.359
+
+Schlussbestimmungen der Änderung vom 13. März 2009360
+Die gemeinsame Einrichtung informiert in Zusammenarbeit mit dem BAG, den
+rentenauszahlenden Stellen und den zuständigen Auslandvertretungen die Rentnerinnen und Rentner, die in einem neuen Mitgliedstaat der Europäischen Gemeinschaft wohnen, bis spätestens drei Monate nach dem Inkrafttreten des Protokolls
+vom 27. Mai 2008361 über die Ausdehnung des Freizügigkeitsabkommens auf Bulgarien und Rumänien im Hinblick auf die Aufnahme von Bulgarien und Rumänien
+als Vertragsparteien infolge ihres Beitritts zur Europäischen Union über die Versicherungspflicht. Mit diesen Informationen gelten auch die in einem neuen Mitgliedstaat der Europäischen Gemeinschaft wohnhaften Familienangehörigen als informiert. Der Bund übernimmt die der gemeinsamen Einrichtung entstehenden Kosten
+für die Information.
+
+Übergangsbestimmungen der Änderung vom 24. Juni 2009362
 Für Pilotprojekte nach Artikel 36a, die vor dem Inkrafttreten der Änderung vom
 24. Juni 2009 genehmigt wurden, wird die Projektdauer von vier Jahren um die im
 Zeitpunkt des Inkrafttretens dieser Änderung bereits abgelaufene Zeit gekürzt.
 
-Übergangsbestimmungen zur Änderung vom 1. Juli 2009358
+356
+357
+358
+359
+360
+361
+362
+
+86
+
+Eingefügt durch Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. Dez. 2011
+(AS 2011 5037).
+AS 2008 5105
+SR 832.104
+Eingefügt durch Ziff. I der V vom 2. Nov. 2011, in Kraft seit 1. Dez. 2011
+(AS 2011 5037).
+AS 2009 1825
+SR 0.142.112.681.1
+AS 2009 3525
+
+Verordnung
+
+832.102
+
+Übergangsbestimmungen zur Änderung vom 1. Juli 2009363
 1 Das BAG überprüft die Fabrikabgabepreise der Originalpräparate, die zwischen
 
 dem 1. Januar 1955 und dem 31. Dezember 2006 in die Spezialitätenliste aufgenommen wurden, daraufhin, ob sie die Aufnahmebedingungen noch erfüllen.
@@ -5636,32 +5684,31 @@ das Unternehmen bis zum 30. November 2009 kein Gesuch stellt, den Fabrikabgabepr
 kung mehr als 15 Prozent des Ausgangswertes, so wird der Preis auf den 1. März
 2010 auf 85 Prozent des Ausgangswertes und auf den 1. Januar 2011 auf den nach
 Absatz 3 ermittelten durchschnittlichen Fabrikabgabepreis gesenkt.
-
-357
-358
-
-86
-
-AS 2009 3525
-AS 2009 4245
-
-Verordnung
-
-832.102
-
 6 Generika, die bis zum Inkrafttreten der Änderung vom 1. Juli 2009 in die Spezia-
 
 litätenliste aufgenommen wurden, werden bis zum 1. Januar 2010 überprüft und per
 1. März 2010 preislich angepasst. Im Zuge dieser ausserordentlichen Preisüberprüfung gelten Generika als wirtschaftlich, wenn ihre Fabrikabgabepreise mindestens 10 Prozent tiefer sind als die am 1. Oktober 2009 gültigen durchschnittlichen
 Fabrikabgabepreise der dazugehörenden Originalpräparate im Ausland. Berechnet
-wird der durchschnittliche Fabrikabgabepreis anhand der geltenden Preise des Originalpräparats in Deutschland, Dänemark, Grossbritannien, den Niederlanden,
-Frankreich und Österreich.359
+wird der durchschnittliche Fabrikabgabepreis anhand der geltenden Preise des Ori-
+
+363
+
+AS 2009 4245
+
+87
+
+832.102
+
+Krankenversicherung
+
+ginalpräparats in Deutschland, Dänemark, Grossbritannien, den Niederlanden,
+Frankreich und Österreich.364
 7 Der preisbezogene Zuschlag und der Zuschlag je Packung nach Artikel 67 Absatz
 
 1quater werden bei allen Präparaten, die vor Inkrafttreten der Änderung vom 1. Juli
 2009 in die Spezialitätenliste aufgenommen wurden, bis zum 1. Januar 2010 überprüft und preislich per 1. März 2010 angepasst.
 
-Übergangsbestimmungen zur Änderung vom 3. Dezember 2010360
+Übergangsbestimmungen zur Änderung vom 3. Dezember 2010365
 1 Die Versicherer müssen dem BAG das Anlagereglement innerhalb eines Jahres
 nach dem Inkrafttreten der Änderung vom 3. Dezember 2010 zur Kenntnis bringen.
 2 Sie müssen ihr Vermögen bis zum Jahresabschluss vom 31. Dezember 2011 nach
@@ -5672,86 +5719,83 @@ den Artikeln 80–80i anlegen. Anlagen nach Artikel 80d Absatz 1 Buchstabe d mü
 Inkrafttreten der Änderung vom 3. Dezember 2010 bestehen, dem BAG innerhalb
 eines Jahres zur Genehmigung unterbreiten.
 
-Übergangsbestimmung zur Änderung vom 6. Juli 2011361
+Übergangsbestimmung zur Änderung vom 6. Juli 2011366
 Erhält ein Versicherer ein Gesuch um Kostenübernahme von einer nothilfeberechtigten Person, deren Asylentscheid vor dem Inkrafttreten dieser Änderung rechtskräftig
 wurde, so sind die Prämien und der Aufschlag nach dieser Änderung rückwirkend ab
 dem Inkrafttreten dieser Änderung geschuldet.
 
-359
+364
 
 Fassung gemäss Ziff. I der V vom 11. Sept. 2009, in Kraft seit 1. Okt. 2009
 (AS 2009 4759).
-360 AS 2010 6155
-361 AS 2011 3535
+365 AS 2010 6155
+366 AS 2011 3535
 
-87
+88
+
+Verordnung
 
 832.102
-
-Krankenversicherung
-
 Anhang
 
 Aufhebung und Änderung von Verordnungen
 1. Es werden aufgehoben:
 
-362
-363
-364
-365
-366
 367
 368
 369
 370
-
-88
+371
+372
+373
+374
+375
 
 a.
 
-Die Verordnung I vom 22. Dezember 1964362 über die Krankenversicherung
+Die Verordnung I vom 22. Dezember 1964367 über die Krankenversicherung
 betreffend das Rechnungswesen und die Kontrolle der vom Bund anerkannten Krankenkassen und Rückversicherungsverbände sowie die Berechnung
 der Bundesbeiträge;
 
 b.
 
-die Verordnung II vom 22. Dezember 1964363 über die Krankenversicherung
+die Verordnung II vom 22. Dezember 1964368 über die Krankenversicherung
 betreffend die Kollektivversicherung bei den vom Bund anerkannten Krankenkassen;
 
 c.
 
-die Verordnung III vom 15. Januar 1965364 über die Krankenversicherung
+die Verordnung III vom 15. Januar 1965369 über die Krankenversicherung
 betreffend die Leistungen der vom Bund anerkannten Krankenkassen und
 Rückversicherungsverbände;
 
 d.
 
-die Verordnung IV vom 15. Januar 1965365 über die Krankenversicherung
+die Verordnung IV vom 15. Januar 1965370 über die Krankenversicherung
 betreffend die Anerkennung kantonaler Befähigungsausweise der Chiropraktoren für die Krankenversicherung;
 
 e.
 
-die Verordnung V vom 2. Februar 1965366 über die Krankenversicherung
+die Verordnung V vom 2. Februar 1965371 über die Krankenversicherung
 betreffend die Anerkennung von Krankenkassen und Rückversicherungsverbänden sowie ihre finanzielle Sicherheit;
 
 f.
 
-die Verordnung VI vom 11. März 1966367 über die Krankenversicherung
+die Verordnung VI vom 11. März 1966372 über die Krankenversicherung
 betreffend die Zulassung von medizinischen Hilfspersonen zur Betätigung
 für die Krankenversicherung;
 
 g.
 
-die Verordnung VII vom 29. März 1966368 über die Krankenversicherung
+die Verordnung VII vom 29. März 1966373 über die Krankenversicherung
 betreffend die Zulassung von Laboratorien zur Betätigung für die Krankenversicherung;
 
 h.
 
-die Verordnung VIII vom 30. Oktober 1968369 über die Krankenversicherung betreffend die Auswahl von Arzneimitteln und Analysen;
+die Verordnung VIII vom 30. Oktober 1968374 über die Krankenversicherung betreffend die Auswahl von Arzneimitteln und Analysen;
 
 i
 
-die Verordnung vom 22. November 1989370 über den Betrieb anderer Versicherungsarten durch anerkannte Krankenkassen.
+die Verordnung vom 22. November 1989375 über den Betrieb anderer Versicherungsarten durch anerkannte Krankenkassen.
 
 [AS 1964 1289, 1974 978, 1986 685, 1990 1675, 1991 609 2547, 1992 1738 Art. 18]
 [AS 1965 31, 1984 1481, 1990 1674, 1991 606 2546]
@@ -5765,21 +5809,17 @@ Art. 142, 1984 1485, 1986 85]
 [AS 1968 1318, 1982 2178, 1984 1486, 1986 89, 1988 1563]
 [AS 1989 2430]
 
-Verordnung
-
-832.102
-
-2.‒10.
-…371
-
-371
-
-Die Änderungen können unter AS 1995 3867 konsultiert werden.
-
 89
 
 832.102
 
+2.‒10.
+…376
+
+376
+
 90
+
+Die Änderungen können unter AS 1995 3867 konsultiert werden.
 
 Krankenversicherung
