@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.6"
 title: "Bauverfahrensverordnung"
 lang: "de"
-version: "2011-11-01"
-source: "https://www.lexfind.ch/tolv/129011/de"
+version: "2011-12-01"
+source: "https://www.lexfind.ch/tolv/129015/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22982"
 format: "pdf"
 ---
@@ -57,9 +57,9 @@ a.
 
 Bauverfahrensverordnung (BVV)
 
-k.16 Anlagen zur Nutzung von Sonnenenergie auf Dächern in Bauzonen, soweit sie 35 m2 nicht überschreiten und eine zusammenhängende, die übrige Dachfläche um höchstens 10 cm überragende
+k.33 Anlagen zur Nutzung von Sonnenenergie auf Dächern in Bauzonen, soweit sie 35 m2 nicht überschreiten und eine zusammenhängende, die übrige Dachfläche um höchstens 20 cm überragende
 Fläche bilden; solche Anlagen sind jedoch bewilligungspflichtig in
-Kernzonen sowie im Geltungsbereich einer andern Schutzanordnung oder eines Ortsbild- oder Denkmalschutzinventars.
+Kernzonen sowie im Geltungsbereich einer anderen Schutzanordnung oder eines Ortsbild- oder Denkmalschutzinventars.
 B. Tragweite
 
 § 2. 1 Die Befreiung erstreckt sich auf die Pflicht zur Einreichung
@@ -457,6 +457,10 @@ Kraft seit 1. Juli 2010.
 seit 1. Juli 2010.
 31 Fassung gemäss RRB vom 24. August 2011 (OS 66, 596; ABl 2011, 2320). In
 Kraft seit 1. November 2011.
+32 Eingefügt durch RRB vom 6. September 2011 (OS 66, 808; ABl 2011, 2502).
+In Kraft seit 1. Dezember 2011.
+33 Fassung gemäss RRB vom 6. September 2011 (OS 66, 808; ABl 2011, 2502). In
+Kraft seit 1. Dezember 2011.
 1. 1. 12 - 75
 
 11
@@ -683,13 +687,18 @@ kein Schutzzonenreglement vorliegt oder
 das Schutzzonenreglement eine kantonale
 Bewilligung vorschreibt, oder in einem
 Grundwasserschutzareal
-1.5.2 Nutzung des Grundwassers
-(wasserrechtliches Konzessionsverfahren)
-1.5.3 Einbauten in Grundwasserträger
+1.5.233 Nutzung von Grund-, Quell- und Drainagewasser (wasserrechtliches Konzessionsverfahren)
+1.5.333 unter dem höchsten Grundwasserspiegel im
+Gewässerschutzbereich Au (einschliesslich
+diesbezügliche temporäre Grundwasserabsenkungen)
 1.631 in Bezug auf Oberflächengewässer
-1.6.1 im Gewässerabstandsbereich oder im
-Bereich von Baulinien für Fluss- und
-Bachkorrektionen (Um- und Neubauten)
+1.6.133 im Gewässerraum bzw. im Uferstreifen nach
+den Übergangsbestimmungen vom 4. Mai
+2011 der Gewässerschutzverordnung vom
+28. Oktober 199811, auf Grundstücken, die an
+Gewässer anstossen oder im Bereich von
+Baulinien für Fluss- und Bachkorrektionen
+(Um- und Neubauten)
 1.6.2 bauliche Veränderung eines Oberflächengewässers (Gewässerbett, Uferböschung,
 Vorländer, Dämme)
 1.6.3 Nutzung eines Oberflächengewässers
@@ -699,9 +708,6 @@ Brücken, Stege usw. (räumliche Inanspruchnahme)
 1.6.3.2 – Wärmeentnahmen und -einleitungen
 (Kühl- und Heiznutzung), Brauchwasserentnahmen (Industrie und Gewerbe)
 1.6.3.3 – Nutzung zur Bewässerung
-
-1.7
-
 1.6.4
 
 Vorhaben auf Konzessionsland (Zürichsee)
@@ -710,9 +716,13 @@ Vorhaben auf Konzessionsland (Zürichsee)
 
 in einem Hochwassergefahrenbereich
 
-in Bezug auf belastete Standorte und Altlastenverdachtsflächen
+1.733 in Bezug auf belastete Standorte
 1.7.1 in einem Perimeter gemäss Kataster der
-belasteten Standorte oder Altlastenverdachtsflächen-Kataster
+belasteten Standorte
+1.7.2 in einem Perimeter mit biologischen
+Belastungen gemäss Art. 15 Abs. 3 der
+Freisetzungsverordnung14, insbesondere
+Pflanzenbestände von asiatischen Knötericharten oder Essigbaum
 
 1. 1. 12 - 75
 
@@ -736,15 +746,19 @@ AWEL
 AWEL
 
 AWEL
-AWEL
-
-Baudirektion/
-Regierungsrat
-Baudirektion
+(Fachstelle)
 
 AWEL
 
-Baudirektion
+AWEL
+(Fachstelle)
+
+AWEL
+
+AWEL
+(Fachstelle)
+
+AWEL
 
 AWEL
 (Fachstelle)
@@ -772,10 +786,15 @@ AWEL
 AWEL
 
 AWEL
-
-Baudirektion
+(Fachstelle)
+AWEL
+(Fachstelle)
 
 AWEL
+
+AWEL
+AWEL
+
 AWEL
 
 15
@@ -805,20 +824,24 @@ zuständige Stelle
 Abwasserentsorgung und wassergefährdende Flüssigkeiten31
 
 2.
-31
+33
 
 2.1
 
 Bauten und Anlagen für die Abwasserentsorgung
 und Einleitungen in Oberflächengewässer
-2.1.1 von verschmutztem Abwasser (inkl. Kläranlageablauf) und Niederschlagswasser von
-industriellen und gewerblichen Bauten
-2.1.2 von nicht verschmutztem Abwasser
-2.1.2.1 – mit Rohrleitungen bis Ø 200 mm
+2.1.1 Abwasserreinigungsanlagen, Regenbecken,
+Regenüberläufe und Pumpwerke
+2.1.2 Einleitung von verschmutztem Abwasser
+und Niederschlagswasser von industriellen
+und gewerblichen Bauten und Anlagen
+2.1.3 Nutzung von gereinigtem und ungereinigtem
+Abwasser zur Wärmeentnahme und zu Kühlzwecken
+2.1.4 von nicht verschmutztem Abwasser
+2.1.4.1 – mit Rohrleitungen bis Ø 200 mm
 bei Industrie- und Gewerbebetrieben
 mit sehr umweltrelevanten Prozessen
-2.1.2.2 – mit Rohrleitungen grösser als Ø 200 mm
-
+2.1.4.2 – mit Rohrleitungen grösser als Ø 200 mm
 2.231 Bauten und Anlagen mit Versickerungen
 2.2.1 von verschmutztem Abwasser
 2.2.2
@@ -846,31 +869,35 @@ auf eine zentrale Abwasserreinigungsanlage
 16
 
 AWEL
-
-Baudirektion
-
-AWEL
-(Fachstelle)
-
-AWEL/
-Baudirektion
-
-*
-
-AWEL
-(Fachstelle)
-
-AWEL/
-Baudirektion
-
-*
-
-AWEL
 (Fachstelle)
 AWEL
 (Fachstelle)
 
 AWEL
+
+AWEL
+(Fachstelle)
+
+AWEL
+
+AWEL
+(Fachstelle)
+
+AWEL
+
+AWEL
+
+AWEL
+
+AWEL
+(Fachstelle)
+AWEL
+(Fachstelle)
+
+AWEL
+
+AWEL
+
 AWEL
 
 AWEL
@@ -978,12 +1005,13 @@ Luftreinhaltung, wie Anlagen folgender Bereiche:
 – Entsorgung und Recycling
 – Lebensmittelverarbeitung
 – Steine und Erden
-4.221 Grossfeuerungsanlagen (über 1000 kW
+4.233 Grossfeuerungsanlagen (über 1000 kW
 Feuerungswärmeleistung), stationäre Verbrennungsmotoren, Feststofffeuerungen
 mit einer Feuerungswärmeleistung über 70 kW
 und Anlagen für das Verbrennen von Abfällen
 (ausserhalb der Städte Zürich und Winterthur)
-bezüglich ihrer Übereinstimmung mit den Vorschriften über die Luftreinhaltung und bezüglich§ 30 a Abs. 2 und § 48 BBV I5
+bezüglich ihrer Übereinstimmung mit den Vorschriften über die Luftreinhaltung und bezüglich
+§ 30 a Abs. 2 und § 48 BBV I5
 4.331 Landwirtschaftliche Tierhaltung (ausserhalb der
 Städte Zürich und Winterthur)
 
@@ -995,8 +1023,9 @@ AWEL
 AWEL
 
 AWEL
+(Fachstelle)
 
-Baudirektion
+AWEL
 
 ARE
 (Fachstelle
@@ -1007,8 +1036,6 @@ ARE
 17
 
 *
-
-x
 
 700.6
 Besonderheiten des Vorhabens (der zu erstellenden
@@ -1086,6 +1113,15 @@ Bewilligungsverfahren nach dem Bundesgesetz
 vom 23. Juni 2006 über Seilbahnen zur Personenbeförderung10 unterstehen, bezüglich Publikationen
 und Auflageverfahren, Aussteckung und Eröffnung
 der Bewilligung
+5.932 Betriebe, die aufgrund des Umgangs mit
+gentechnisch veränderten oder pathogenen
+Organismen der Einschliessungsverordnung15
+unterstehen
+5.1032 Erstellung von Wasserversorgungsanlagen
+5.10.1 Staatsbeitragsberechtigte Wasserversorgungsanlagen von regionaler und überregionaler
+Bedeutung
+5.10.2 Reservoire
+5.10.3 Anlagen, die nicht dem Generellen Wasserversorgungsprojekt entsprechen
 
 18
 
@@ -1101,9 +1137,30 @@ Baudirektion
 AWEL
 
 *
+*
 
-AFV
+x
 
 *
 
 x
+
+AFV
+
+AWEL
+(Fachstelle)
+
+AWEL
+
+AWEL
+(Fachstelle)
+
+AWEL
+
+AWEL
+(Fachstelle)
+AWEL
+(Fachstelle)
+
+AWEL
+AWEL
