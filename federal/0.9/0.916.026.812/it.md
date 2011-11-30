@@ -4,8 +4,8 @@ sr: "0.916.026.812"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/736"
 title: "Accordo aggiuntivo del 27 settembre 2007 fra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein che estende a quest'ultimo l'Accordo fra la Confederazione Svizzera e la Comunità europea sul commercio di prodotti agricoli (con. all.)"
 lang: "it"
-version: "2007-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/736/20070927/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-736-20070927-it-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/736/20111201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-736-20111201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ sul commercio di prodotti agricoli
 Concluso il 27 settembre 2007
 Entrato in vigore il 27 settembre 2007
 
-(Stato 27 settembre 2007)
+(Stato 1° dicembre 2011)
 
 La Confederazione Svizzera («Svizzera»), la Comunità europea («la Comunità») e il
 Principato del Liechtenstein («Liechtenstein»),
@@ -68,18 +68,21 @@ particolare l’allegato I, l’allegato II capitoli XII e XXVII, e il Protocoll
 hanno convenuto quanto segue:
 Art. 1
 1. L’Accordo del 21 giugno 1999 tra la Confederazione Svizzera e la Comunità
-europea sul commercio di prodotti agricoli («Accordo agricolo»), comprese eventuali modifiche decise dal comitato misto per l’agricoltura e dal comitato misto veterinario, si applica al Liechtenstein.
-2. Gli adeguamenti degli allegati 4–11 dell’Accordo agricolo relativi al Liechtenstein figurano nell’allegato del presente Accordo («Accordo aggiuntivo») e ne
-costituiscono parte integrante.
+europea sul commercio di prodotti agricoli («Accordo agricolo»), comprese eventuali modifiche decise dal comitato misto per l’agricoltura e dal comitato misto
+veterinario, si applica al Liechtenstein.
+2.2 Gli adeguamenti apportati agli allegati da 4 a 12 dell’Accordo agricolo, relativi
+al Liechtenstein, figurano nell’allegato del presente Accordo (in seguito: l’‹Accordo
+aggiuntivo›) e ne costituiscono parte integrante.
 Art. 2
 1. Per l’applicazione e lo sviluppo dell’Accordo agricolo e senza alterarne la natura
-bilaterale, gli interessi del Liechtenstein sono rappresentati da un delegato del Liechtenstein nell’ambito della delegazione svizzera presso il comitato misto per
-l’agricoltura e il comitato misto veterinario e i rispettivi gruppi di lavoro.
+bilaterale, gli interessi del Liechtenstein sono rappresentati da un delegato del Liechtenstein nell’ambito della delegazione svizzera presso il comitato misto per l’agricoltura e il comitato misto veterinario e i rispettivi gruppi di lavoro.
 2. Il comitato misto per l’agricoltura può modificare l’allegato del presente Accordo
 aggiuntivo, a norma delle disposizioni degli articoli 6 e 11 dell’Accordo agricolo. Il
 comitato misto veterinario può modificare l’allegato del presente Accordo aggiuntivo per quanto concerne l’allegato 11 dell’Accordo agricolo, a norma delle disposizioni dell’articolo 19 di detto allegato. Tali modifiche sono soggette all’approvazione del delegato del Liechtenstein.
 Art. 3
 Il presente Accordo aggiuntivo:
+
+2
 
 2
 
@@ -96,6 +99,9 @@ c)
 
 cessa di essere applicabile qualora non sia più in vigore l’Accordo agricolo o
 il Trattato doganale.
+
+Nuovo testo giusta l’art. 1 par. 1 dell’Acc. del 17 mag. 2011, in vigore dal 1° dic. 2011
+(RU 2011 5191).
 
 Estensione al Liechtenstein dell’Acc. fra la Confederazione Svizzera
 e la Comunità europea sul commercio di prodotti agricoli. Acc. aggiuntivo
@@ -127,7 +133,7 @@ Principe Nicolas von und zu Liechtenstein
 
 Agricoltura
 
-Allegato
+Allegato3
 
 Principio
 Le leggi e obblighi, disposizioni giuridiche, elenchi, nomi e termini previsti per la
@@ -141,7 +147,7 @@ veterinarie (OFV) («Amt für Lebensmittelkontrolle und Veterinärwesen»), Post
 Sono inoltre competenti per il Liechtenstein organizzazioni private a cui sono stati
 assegnati compiti specifici (es. organismi di ispezione e certificazione), se non
 diversamente stabilito qui di seguito.
-Adeguamenti/aggiunte relativi agli allegati 4–11 dell’Accordo agricolo
+Adeguamenti/aggiunte relativi agli allegati da 4 a 12 dell’Accordo agricolo
 Allegato 4
 relativo al settore fitosanitario
 Allegato 5
@@ -154,6 +160,8 @@ Denominazioni protette per prodotti vinicoli originari del Liechtenstein (nel se
 dell’articolo 6 dell’allegato 7)
 Indicazioni geografiche
 Vini di qualità
+
+3
 
 4
 
@@ -181,6 +189,12 @@ Gamprin
 
 Mauren
 
+Aggiornato dall’art. 1 par. 2 e 3 dell’Acc. del 17 mag. 2011, in vigore dal 1° dic. 2011
+(RU 2011 5191).
+
+Estensione al Liechtenstein dell’Acc. fra la Confederazione Svizzera
+e la Comunità europea sul commercio di prodotti agricoli. Acc. aggiuntivo
+
 –
 
 Ruggell
@@ -192,9 +206,6 @@ Schaan
 –
 
 Schellenberg
-
-Estensione al Liechtenstein dell’Acc. fra la Confederazione Svizzera
-e la Comunità europea sul commercio di prodotti agricoli. Acc. aggiuntivo
 
 –
 
@@ -289,7 +300,6 @@ concernente il riconoscimento reciproco e la protezione delle denominazioni nel
 settore delle bevande spiritose e delle bevande aromatizzate a base di vino
 Denominazioni protette per acquaviti originarie del Liechtenstein (nel senso
 dell’articolo 4 dell’allegato 8)
-
 5
 
 Fatto salvo l’uso della menzione tradizionale tedesca «Federweisser» per i mosti di uve
@@ -355,39 +365,54 @@ relativo al riconoscimento dei controlli di conformità alle norme di commercial
 Allegato 11
 relativo alle misure sanitarie e zootecniche applicabili agli scambi di animali vivi e
 di prodotti di origine animale
+Allegato 12
+Protezione delle denominazioni d’origine e delle indicazioni geografiche dei prodotti
+agricoli e alimentari
+La zona geografica delle seguenti IG svizzere protette a norma dell’allegato 12,
+appendice 1, comprende anche il territorio del Liechtenstein:
+–
+
+Rheintaler Ribel/Türggen Ribel (DOP)
+
+–
+
+St. Galler Bratwurst/St. Galler Kalbsbratwurst (IGP).
+
 Sistema TRACES
 La Commissione, in collaborazione con l’Ufficio per le ispezioni alimentari e le
 questioni veterinarie (OFV, «Amt für Lebensmittelkontrolle und Veterinärwesen»),
 integrerà il Liechtenstein nel sistema TRACES, a norma della decisione
-2004/292/CE della Commissione, del 30 marzo 2004.2
-Norme per gli animali destinati al pascolo frontaliero
-Le norme per gli animali destinati al pascolo frontaliero, definite all’appendice 5
-dell’allegato 11 dell’Accordo agricolo, capitolo 1, punto III, si applicheranno, per
-quanto pertinenti, al Liechtenstein.
-Per il Liechtenstein le parti di cui all’articolo 1 della decisione 2001/672/CE3 della
-Commissione, del 20 agosto 2001, che stabilisce regole specifiche applicabili ai
-movimenti di bovini destinati al pascolo estivo in zone di montagna, a cui si fa
-riferimento nell’allegato corrispondente sono: il Liechtenstein.
+2004/292/CE4 della Commissione, del 30 marzo 2004.
 
-2
-3
+4
 
 6
 
 GU L 94 del 31.3.2004, pag. 63.
-GU L 235 del 4.9.2001, pag. 23.
 
 Estensione al Liechtenstein dell’Acc. fra la Confederazione Svizzera
 e la Comunità europea sul commercio di prodotti agricoli. Acc. aggiuntivo
 
 0.916.026.812
 
+Norme per gli animali destinati al pascolo frontaliero
+Le norme per gli animali destinati al pascolo frontaliero, definite all’appendice 5
+dell’allegato 11 dell’Accordo agricolo, capitolo 1, punto III, si applicheranno, per
+quanto pertinenti, al Liechtenstein.
+Per il Liechtenstein le parti di cui all’articolo 1 della decisione 2001/672/CE5 della
+Commissione, del 20 agosto 2001, che stabilisce regole specifiche applicabili ai
+movimenti di bovini destinati al pascolo estivo in zone di montagna, a cui si fa
+riferimento nell’allegato corrispondente sono: il Liechtenstein.
 Legislazione
 Nel caso del Liechtenstein, la legge del Liechtenstein sulla protezione degli animali (TschG) del 20 dicembre 1988, LGBl. 1989 Nr. 3, LR 455.0 e l’ordinanza del
 Liechtenstein sulla protezione degli animali (TschV) del 12 giugno 1990, LGBl.
 1990 Nr. 33, LR 455.01 sostituiranno l’ordinanza sulla protezione degli animali
 (RS 455.1) che figura, per quanto riguarda la Svizzera, all’appendice 5 capitolo 3
 titolo III Protezione degli animali, punto 1.
+
+5
+
+GU L 235 del 4.9.2001, pag. 23.
 
 7
 

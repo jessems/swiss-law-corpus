@@ -4,8 +4,8 @@ sr: "0.916.026.812"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/736"
 title: "Zusatzabkommen vom 27. September 2007 zwischen der Schweizerischen Eidgenossenschaft, dem Fürstentum Liechtenstein und der Europäischen Gemeinschaft über die Einbeziehung des Fürstentums Liechtenstein in das Abkommen zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhang)"
 lang: "de"
-version: "2007-09-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/736/20070927/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-736-20070927-de-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/736/20111201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-736-20111201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ mit landwirtschaftlichen Erzeugnissen
 Abgeschlossen am 27. September 2007
 In Kraft getreten am 27. September 2007
 
-(Stand am 27. September 2007)
+(Stand am 1. Dezember 2011)
 
 Die Schweizerische Eidgenossenschaft (im Folgenden «Schweiz» genannt), das
 Fürstentum Liechtenstein (im Folgenden «Liechtenstein» genannt) und die Europäische Gemeinschaft (im Folgenden «Gemeinschaft» genannt),
@@ -73,7 +73,7 @@ Art. 1
 21. Juni 1999 (im Folgenden «Landwirtschaftsabkommen» genannt) einschliesslich
 aller Änderungen, die von dem Gemischten Ausschuss für Landwirtschaft und dem
 Gemischten Veterinärausschuss beschlossen werden, gilt für Liechtenstein.
-2. Die Liechtenstein spezifischen Anpassungen der Anhänge 4 bis 11 des Landwirtschaftsabkommens sind im Anhang dieses Abkommens (im Folgenden «Zusatzabkommen» genannt) niedergelegt und sind Bestandteil dieses Zusatzabkommens.
+2. Die Liechtenstein spezifischen Anpassungen der Anhänge 4–12 des Landwirtschaftsabkommens sind im Anhang dieses Abkommens (im Folgenden ‹Zusatzabkommen›) niedergelegt und sind Bestandteil dieses Zusatzabkommens.5
 Art. 2
 1. Bei der Anwendung und Weiterentwicklung des Landwirtschaftsabkommens
 werden die liechtensteinischen Interessen von einem Vertreter Liechtensteins in der
@@ -88,25 +88,28 @@ er Anhang 11 des Landwirtschaftsabkommens betrifft. Diese Änderungen bedürfen
 der Zustimmung des liechtensteinischen Vertreters.
 Art. 3
 Dieses Zusatzabkommen:
+a)
+5
 
 2
 
-a)
-
 tritt am Tage seiner Unterzeichnung in Kraft;
+
+Fassung gemäss Art. 1 Ziff. 1 des Abk. vom 17. Mai 2011, in Kraft seit 1. Dez. 2011
+(AS 2011 5191).
+
+Einbeziehung des Fürstentums Liechtenstein in das Abk. zwischen
+der Schweizerischen Eidgenossenschaft und der EG
+über den Handel mit landwirtschaftlichen Erzeugnissen
+
+0.916.026.812
 
 b)
 
 kann durch schriftliche Erklärung gegenüber den anderen Parteien gekündigt
 werden. Es tritt ein Jahr nach dem Tag der Zustellung der Kündigungserklärung ausser Kraft;
 
-Einbeziehung des Fürstentums Liechtenstein in das Abk. zwischen
-der Schweizerischen Eidgenossenschaft und der EG
-über den Handel mit landwirtschaftlichen Erzeugnissen
-
 c)
-
-0.916.026.812
 
 findet keine Anwendung mehr, sobald das Landwirtschaftsabkommen oder
 der Zollvertrag nicht mehr in Kraft ist.
@@ -135,7 +138,7 @@ Prinz Nikolaus von und zu Liechtenstein
 
 Landwirtschaft
 
-Anhang
+Anhang6
 
 Grundsatz
 Vorbehaltlich folgender Änderungen und Zusätze gelten die aufgrund des Landwirtschaftsabkommens für die Schweiz geltenden Rechtsvorschriften und rechtlichen
@@ -146,7 +149,7 @@ behandelt werden, ist dies das Landwirtschaftsamt, Dr. Grass-Strasse 10, FL-9490
 Vaduz, und bei Angelegenheiten, die von den kantonalen Veterinär- und Lebensmittelbehörden behandelt werden, ist dies das Amt für Lebensmittelkontrolle und Veterinärwesen, Postplatz 2, FL-9494 Schaan.
 Darüber hinaus sind private Einrichtungen, denen besondere Aufgaben übertragen
 sind (z. B. Prüf- und Zertifizierungsorganisationen), auch für Liechtenstein zuständig, sofern im Folgenden nicht anders geregelt.
-Abänderungen bzw. Zusätze zu den Anhängen 4 bis 11
+Abänderungen bzw. Zusätze zu den Anhängen 4–12
 des Landwirtschaftsabkommens
 Anhang 4
 Pflanzenschutz
@@ -160,6 +163,8 @@ Geschütze Namen von Weinerzeugnissen mit liechtensteinischem Ursprung (im
 Sinne des Artikels 6 des Anhangs 7).
 Geografische Angaben
 Qualitätsweine
+
+6
 
 4
 
@@ -186,6 +191,12 @@ Gamprin
 –
 
 Mauren
+Bereinigt durch Art. 1 Ziff. 2 und 3 des Abk. vom 17. Mai 2011, in Kraft seit
+1. Dez. 2011 (AS 2011 5191).
+
+Einbeziehung des Fürstentums Liechtenstein in das Abk. zwischen
+der Schweizerischen Eidgenossenschaft und der EG
+über den Handel mit landwirtschaftlichen Erzeugnissen
 
 –
 
@@ -195,13 +206,7 @@ Ruggell
 
 Schaan
 
-Einbeziehung des Fürstentums Liechtenstein in das Abk. zwischen
-der Schweizerischen Eidgenossenschaft und der EG
-über den Handel mit landwirtschaftlichen Erzeugnissen
-
 –
-
-0.916.026.812
 
 Schellenberg
 
@@ -213,6 +218,8 @@ Triesen
 
 Vaduz.
 
+0.916.026.812
+
 Tafelweine mit geografischer Angabe
 –
 
@@ -223,6 +230,9 @@ Liechtensteiner Oberländer Landwein
 Liechtensteiner Unterländer Landwein.
 
 Traditionelle Begriffe
+
+7
+
 –
 
 Ablass
@@ -257,7 +267,7 @@ Eiswein
 
 –
 
-Federweiss5
+Federweiss7
 
 –
 
@@ -291,14 +301,6 @@ Trockenbeerenauslese
 
 Weissherbst.
 
-Anhang 8
-Über die gegenseitige Anerkennung und den Schutz der Bezeichnungen im Sektor
-Spirituosen und aromatisierte weinhaltige Getränke.
-Geschützte Bezeichnungen für Spirituosen mit Ursprung in Liechtenstein (im Sinne
-des Art. 4 von Anhang 8).
-
-5
-
 Unbeschadet des Gebrauchs des traditionellen deutschen Ausdrucks «Federweisser» für
 teilvergorenen Traubenmost zum unmittelbaren Verzehr im Sinne des Paragraphen 34c
 der Deutschen Weinverordnung und des Art. 12 Abs. 1 Bst. b) und des Art. 14 Abs. 1 der
@@ -310,6 +312,11 @@ V (EG) Nr. 753/2002 der Kommission in der zuletzt geänderten Fassung.
 
 Landwirtschaft
 
+Anhang 8
+Über die gegenseitige Anerkennung und den Schutz der Bezeichnungen im Sektor
+Spirituosen und aromatisierte weinhaltige Getränke.
+Geschützte Bezeichnungen für Spirituosen mit Ursprung in Liechtenstein (im Sinne
+des Art. 4 von Anhang 8).
 Tresterbrand
 –
 
@@ -363,24 +370,27 @@ frisches Obst und Gemüse.
 Anhang 11
 Veterinärhygienische und tierzüchterische Massnahmen im Handel mit lebenden
 Tieren und tierischen Erzeugnissen.
+Anhang 12
+Schutz von Ursprungsbezeichnungen und geografischen Angaben für Agrarerzeugnisse und Lebensmittel
+Das geografische Gebiet der folgenden, gemäss Anhang 12 Anlage 1 geschützten
+schweizerischen g.A. umfasst auch das Hoheitsgebiet Liechtensteins:
+–
+
+Rheintaler Ribel/Türggen Ribel (g.U.)
+
+–
+
+St. Galler Bratwurst/St. Galler Kalbsbratwurst (g.g.A.).
+
 TRACES-System
 Die Kommission bezieht Liechtenstein in Zusammenarbeit mit dem Amt für
 Lebensmittelkontrolle und Veterinärwesen in das TRACES-System gemäss der
-Entscheidung 2004/292/EG der Kommission vom 30. März 20046 ein.
-In Grenzgebieten weidende Tiere
-Die in Anhang 11 Anlage 5 Kapitel 1 Ziffer III des Landwirtschaftsabkommens
-festgelegten Bestimmungen für Tiere, die zum Grenzweidegang bestimmt sind,
-finden in Liechtenstein entsprechende Anwendung. Die Beteiligten, auf die in Artikel 1 der Entscheidung 2001/672/EG der Kommission vom 20. August 20017 mit
-besonderen Regeln für den Almauftrieb von Rindern und in dem entsprechenden
-Anhang Bezug genommen wird, sind im Falle Liechtensteins: Liechtenstein.
-
-6
-7
+Entscheidung 2004/292/EG der Kommission vom 30. März 20048 ein.
+8
 
 6
 
 ABl. L 94 vom 31.3.2004, S. 63.
-ABl. L 235 vom 4.9.2001, S. 23.
 
 Einbeziehung des Fürstentums Liechtenstein in das Abk. zwischen
 der Schweizerischen Eidgenossenschaft und der EG
@@ -388,12 +398,23 @@ der Schweizerischen Eidgenossenschaft und der EG
 
 0.916.026.812
 
+In Grenzgebieten weidende Tiere
+Die in Anhang 11 Anlage 5 Kapitel 1 Ziffer III des Landwirtschaftsabkommens
+festgelegten Bestimmungen für Tiere, die zum Grenzweidegang bestimmt sind,
+finden in Liechtenstein entsprechende Anwendung. Die Beteiligten, auf die in Artikel 1 der Entscheidung 2001/672/EG der Kommission vom 20. August 20019 mit
+besonderen Regeln für den Almauftrieb von Rindern und in dem entsprechenden
+Anhang Bezug genommen wird, sind im Falle Liechtensteins: Liechtenstein.
+
 Rechts- und Verwaltungsvorschriften
 Soweit Liechtenstein betroffen ist, wird die Tierschutzverordnung (SR 455.1), die
 für die Schweiz unter Anlage 5 Kapitel 3 Ziffer III, Tierschutz, Punkt 1, aufgeführt
 ist, durch das Liechtensteinische Tierschutzgesetz vom 20. Dezember 1988, LGBl.
 1989 Nr. 3, LR 455.0 und die Liechtensteinische Tierschutzverordnung vom 12. Juni
 1990, LGBl. 1990 Nr. 33, LR 455.01 ersetzt.
+
+9
+
+ABl. L 235 vom 4.9.2001, S. 23.
 
 7
 
