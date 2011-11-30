@@ -4,8 +4,8 @@ sr: "414.713.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/570"
 title: "Convenzione del 24 agosto 2007 tra Confederazione e Cantoni sullo sviluppo dei cicli di studio master delle scuole universitarie professionali (Convenzione per i master alle SUP)"
 lang: "it"
-version: "2007-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/570/20071001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-570-20071001-it-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/570/20111201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-570-20111201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ tra Confederazione e Cantoni
 sullo sviluppo dei cicli di studio master delle scuole
 universitarie professionali
 (Convenzione per i master alle SUP)
-del 24 agosto 2007 (Stato 1° ottobre 2007)
+del 24 agosto 2007 (Stato 1° dicembre 2011)
 
 Il Dipartimento federale dell’economia (DFE)
 e
@@ -68,8 +68,8 @@ RS 414.71
 2
 Non pubblicato nella RU. Il testo della Conv. può essere richiesto presso la
 segreteria generale della Conferenza svizzera dei direttori cantonali della pubblica
-educazione (CDPE), Zäringerstrasse 25, casella postale 5975, 3001 Berna, ed è
-consultabile sul sito www.edk.ch.
+educazione (CDPE), Speichergasse 6, casella postale 660, 3007 Berna, ed è
+consultabile sul sito www.edk.ch
 
 1
 
@@ -100,21 +100,20 @@ Richiesta e autorizzazione
 
 svolgimento di un ciclo di studio a titolo sperimentale e a termine, qualora esso
 soddisfi i requisiti di cui all’articolo 1.
-2 Se il ciclo di studio è accreditato, su richiesta della scuola universitaria professio-
+2 Il DFE consulta previamente il Consiglio svizzero delle scuole universitarie pro-
 
-nale, il DFE può autorizzare a tempo indeterminato lo svolgimento di un ciclo di
-studio, qualora quest’ultimo continui a soddisfare i requisiti di cui all’articolo 1.
-3 Esso
+fessionali della CDPE e la Conferenza svizzera delle scuole universitarie professionali. In caso di richiesta da parte di scuole universitarie professionali private,
+consulta inoltre previamente il Cantone in cui esse hanno sede.3
+3 Se il ciclo di studio è accreditato, la scuola universitaria professionale può mante-
 
-consulta previamente il Consiglio delle scuole universitarie professionali
-della CDPE e la Conferenza svizzera delle scuole universitarie professionali. In caso
-di richiesta da parte di scuole universitarie professionali private, consulta previamente anche il Cantone in cui esse hanno sede.
+nere il ciclo di studio nella propria offerta didattica a tempo indeterminato, qualora
+esso soddisfi i requisiti di cui all’articolo 1.4
 Art. 4
 
 Diritto a percepire i sussidi
 
 Per i cicli di studio master autorizzati, le scuole universitarie professionali di diritto
-pubblico hanno diritto a percepire i sussidi giusta l’articolo 18 LSUP nonché l’articolo 4 capoversi 1 e 2 dell'Accordo intercantonale del 12 giugno 20033 sulle scuole
+pubblico hanno diritto a percepire i sussidi giusta l’articolo 18 LSUP nonché l’articolo 4 capoversi 1 e 2 dell'Accordo intercantonale del 12 giugno 20035 sulle scuole
 universitarie professionali.
 Art. 5
 
@@ -126,33 +125,50 @@ federale.
 2 Contro le decisioni del DFE può essere interposto ricorso dinanzi al Tribunale
 
 amministrativo federale.
+
+3
+4
+5
+
+2
+
+Nuovo testo giusta il n. I della Conv. del 10 nov. 2011, in vigore dal 1° dic. 2011
+(RU 2011 5013).
+Nuovo testo giusta il n. I della Conv. del 10 nov. 2011, in vigore dal 1° dic. 2011
+(RU 2011 5013).
+Non pubblicato nella RU. Il testo della Conv. può essere richiesto presso la
+segreteria generale della Conferenza svizzera dei direttori cantonali della pubblica
+educazione (CDPE), Speichergasse 6, casella postale 660, 3007 Berna, ed è
+consultabile sul sito www.edk.ch
+
+Convenzione per i master alle SUP
+
 Art. 6
+
+414.713.1
 
 Validità ed entrata in vigore
 
 1 La Convenzione diventa valida dopo la sua firma da parte del DFE e della CDPE.
-2 Il DFE stabilisce l’entrata in vigore di concerto con la CDPE4.
-3
-
-4
-
-2
-
-Non pubblicato nella RU. Il testo della Conv. può essere richiesto presso la
-segreteria generale della Conferenza svizzera dei direttori cantonali della pubblica
-educazione (CDPE), Zäringerstrasse 25, casella postale 5975, 3001 Berna, ed è
-consultabile sul sito www.edk.ch.
-Entrata in vigore decisa dal DFE il 24 agosto 2007 per il 1° ottobre 2007.
-
-Convenzione per i master alle SUP
+2 Il DFE stabilisce l’entrata in vigore di concerto con la CDPE6.
 
 Art. 7
 
-414.713.1
-
 Scadenza
 
-La presente Convenzione scade alla fine del 2011.
+1 La presente Convenzione scade alla fine del 2011.
+2 La durata di validità è prorogata fino al 31 dicembre 2014, al più tardi tuttavia fino
+
+all’entrata in vigore della legge federale del 30 settembre 20117 sulla promozione e
+sul coordinamento del settore universitario svizzero (LPSU).8
+
+6
+7
+8
+
+Entrata in vigore decisa dal DFE il 24 ago. 2007 per il 1° ott. 2007.
+RS 414.41; FF 2011 6629
+Introdotto n. I della Conv. del 10 nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5013).
 
 3
 
@@ -201,7 +217,7 @@ credito.
 
 2.3
 
-Un punto di credito corrisponde a un carico di lavoro di 25–30 ore5.
+Un punto di credito corrisponde a un carico di lavoro di 25–30 ore9.
 
 3.
 
@@ -233,7 +249,7 @@ Deve essere comprovato il rapporto tra insegnamento e ricerca scientifica,
 in particolare attraverso una configurazione dell’insegnamento e
 dell’apprendimento basato sulla ricerca.
 
-5
+9
 
 Art. 2 cpv. 2 delle direttive del 5 dic. 2002 del Consiglio delle scuole universitarie
 professionali sull’attuazione della Dichiarazione di Bologna presso le scuole universitarie
