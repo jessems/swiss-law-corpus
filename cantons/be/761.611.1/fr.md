@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "761.611.1"
-title: "Verordnung über die Besteuerung der Strassenfahrzeuge"
+title: "Verordnung über die Besteuerung der Strassenfahrzeuge und den Bezug von Forderungen durch das Strassenverkehrs- und Schifffahrtsamt"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/106397/fr"
+version: "2011-12-01"
+source: "https://www.lexfind.ch/tolv/106413/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20235"
 format: "pdf"
 ---
@@ -13,18 +13,24 @@ format: "pdf"
 28 octobre 1998
 
 Ordonnance
-sur l'imposition des véhicules routiers (OIV)
+sur l'imposition des véhicules routiers et la facturation par l'office
+compétent (Ordonnance sur l'imposition des véhicules routiers, OIV)
+[Teneur du 21. 9. 2011]
+
 Le Conseil-exécutif du canton de Berne,
 vu les articles 17, 19 et 21 de la loi du 12 mars 1998 sur l'imposition des véhicules routiers (LIV) [RSB
-761.611],
-sur proposition de la Direction de la police et des affaires militaires,
+761.611] ainsi que les articles 77 et 80 de la loi du 26 mars 2002 sur le pilotage des finances et des
+prestations (LFP) [RSB 620.0], [Teneur du 21. 9. 2011]
 arrête:
 I. Champ d'application
-Article premier
-La présente ordonnance règle l'exécution des prescriptions relatives au prélèvement des taxes cantonales
-et des redevances fédérales sur la circulation routière, l'octroi de facilités de paiement, la remise,
-l'élimination de créances dans le cadre de la perception des taxes sur la circulation routière, l'exonération
-de la taxe et la fixation du rabais accordé pour les grands parcs de véhicules routiers.
+Art. 1 [Teneur du 21. 9. 2011]
+1 La présente ordonnance règle l'exécution des prescriptions relatives au prélèvement des taxes
+
+cantonales et des redevances fédérales sur la circulation routière.
+2 Les dispositions portant sur les délais et les termes de paiement, l'octroi de facilités de paiement, la
+
+remise et l'élimination de créances, le taux d'intérêt et la facturation en ligne s'appliquent à toutes les
+créances relevant de la compétence de l'Office de la circulation routière et de la navigation (OCRN).
 II. Définition
 Art. 2
 Les véhicules à moteur légers, de petite envergure et à trois roues, qui ne sont pas considérés comme
@@ -54,13 +60,13 @@ taxation.
 
 taxation semestrielle si la personne assujettie à la taxation le demande. Un émolument est perçu pour la
 facturation semestrielle des taxes cantonales.
+
 Art. 4a [Introduit le 28. 2. 2007]
 Mesures particulières de perception
-L’autorité de perception peut refuser les prestations qui concernent l’admission d’un véhicule à la
+L'autorité de perception peut refuser les prestations qui concernent l'admission d'un véhicule à la
 circulation routière aussi longtemps que des taxes ou des émoluments liés à un véhicule du détenteur ou
-
-de la détentrice n’ont pas été versés. Elle peut faire dépendre son action du versement ou obliger à payer
-immédiatement la prestation demandée.
+de la détentrice n'ont pas été versés. Elle peut faire dépendre son action du versement [Teneur du 21. 9.
+2011].
 Art. 5 [Teneur du 28. 2. 2007]
 Révision de la taxation
 1 Si les plaques de contrôle sont déposées avant la fin de la période de taxation, les taxes versées sont
@@ -86,51 +92,41 @@ Restitution
 période de taxation.
 2 Le droit à la restitution se périme par cinq ans à compter de la survenance du motif de restitution.
 
-Art. 8
+Art. 8 [Teneur du 21. 9. 2011]
 Délais de paiement
-L'autorité de perception fixe les délais et les termes de paiement.
+1 L'autorité de perception fixe les délais et les termes de paiement.
+2 Elle peut exiger que les prestations soient payées en espèces ou qu'une avance de frais soit versée.
+
 Art. 9
 Facilités de paiement
-1 L'autorité de perception peut accorder des facilités de paiement pour les taxes cantonales et les
+1 L'autorité de perception peut accorder des facilités de paiement. [Teneur du 21. 9. 2011]
+2 Elle [Teneur du 21. 9. 2011] peut exiger une requête écrite motivée. La requête n'empêche pas la
 
-redevances fédérales sur la circulation routière.
-2 L'autorité de perception peut exiger une requête écrite motivée. La requête n'empêche pas la perception
+perception des taxes.
+3 Les facilités de paiement peuvent être accordées notamment si le débiteur ou la débitrice n'est pas en
 
-des taxes.
-3 Les facilités de paiement peuvent être accordées
-
-a
-
-si la personne assujettie à la taxe n'est momentanément pas en mesure de la payer sans
-compromettre son avenir économique ou se restreindre dans ses besoins élémentaires
-d'entretien ou
-
-b
-
-si la personne assujettie à la taxe rend vraisemblable que dans un laps de temps prévisible, elle
-pourra faire valoir une contre-créance compensable envers l'autorité de perception ou qu'il est
-possible que la taxe due sera réduite suite à une nouvelle taxation.
-
+mesure de payer la créance sans compromettre son avenir économique ou se restreindre dans ses
+besoins élémentaires d'entretien. [Teneur du 21. 9. 2011]
 4 L'autorité de taxation peut subordonner l'octroi de facilités de paiement à des conditions, notamment à
 
 des versements par acomptes ou à la fourniture de sûretés.
-5 Si des poursuites ont été engagées pour des taxes pour lesquelles des facilités de paiement sont
+5 Si des poursuites ont été engagées pour une créance pour laquelle [Teneur du 21. 9. 2011] des facilités
 
-demandées, l'autorité prévue à l'article 3 statue sur l'octroi. L'octroi de facilités de paiement peut dépendre
-d'un retrait de l'opposition.
+de paiement sont demandées, l'autorité prévue à l'article 3 statue sur l'octroi. L'octroi de facilités de
+paiement peut dépendre d'un retrait de l'opposition.
 Art. 10
 Renonciation
-1 L'autorité de perception peut renoncer à des taxes cantonales sur la circulation routière passées en
+1 L'autorité de perception peut renoncer à des créances [Teneur du 21. 9. 2011] en cas d'assainissements
 
-force en cas d'assainissements effectués dans le cadre de concordats extra-judiciaires.
+effectués dans le cadre de concordats extra-judiciaires.
+
 2 Au surplus, la renonciation est régie par les dispositions de la loi sur les finances [Abrogée par L du 26. 3.
 
 2002 sur le pilotage des finances et des prestations (LFP); RSB 620.0].
 
 Art. 11
 Elimination
-Les taxes cantonales sur la circulation routière, les coûts administratifs, les frais et émoluments relatifs à
-la perception des taxes sur la circulation routière doivent être éliminés par l'autorité de perception
+Les créances doivent être éliminées par l'autorité de perception: [Teneur du 21. 9. 2011]
 a
 
 si la poursuite aboutit à un acte de défaut de biens suite à une procédure de saisie ou de faillite;
@@ -162,15 +158,34 @@ si la créance est éteinte.
 
 Art. 12
 Intérêts moratoires et rémunératoires
-1 Des intérêts moratoires ne sont exigés sur les créances relevant des taxes cantonales sur la circulation
+1 L'intérêt moratoire n'est perçu qu'à partir du moment où le recouvrement par voie légale est possible.
 
-routière qu'à partir du moment où la poursuite a été engagée.
-2 Des intérêts rémunératoires sont accordés sur les taxes cantonales sur la circulation routière restituées
+[Teneur du 21. 9. 2011]
+2 Des intérêts rémunératoires sont accordés sur les taxes cantonales sur la circulation et la navigation
 
-pour autant que la restitution ne concerne pas la période de taxation en cours.
+[Teneur du 21. 9. 2011] restituées pour autant que la restitution ne concerne pas la période de taxation en
+
+cours.
 3 Le taux des intérêts moratoires et des intérêts rémunératoires correspond au taux d'intérêt fixé par le
 
 Conseil-exécutif pour les impôts directs de l'année de taxation concernée.
+Art. 12a [Introduit le 21. 9. 2011]
+Facturation en ligne
+1 L'OCRN peut, sur demande de la personne concernée, procéder à une facturation en ligne.
+2 Il veille à pouvoir attester de la notification. Si la facturation en ligne est refusée ou n'est pas honorée
+
+dans le délai, le rappel se fait par courrier postal.
+3 Il n'existe pas de droit à la facturation en ligne. L'autorité de perception peut en exclure quiconque, sans
+
+devoir invoquer de motifs.
+Art. 12b [Introduit le 21. 9. 2011]
+Transmission des données
+1 L'OCRN peut transmettre le contenu nécessaire des factures ainsi que leurs justificatifs aux instituts
+
+financiers chargés de la facturation en ligne.
+2 Sont exclus de la transmission les justificatifs pouvant permettre de déduire des faits qui concernent des
+
+données personnelles particulièrement dignes de protection.
 IV. Exonérations de la taxe cantonale
 Art. 13
 Exonérations de la taxe fixées d'office
@@ -182,6 +197,7 @@ Véhicules de la Confédération
 
 conducteurs (OVCC) [RS 514.31] désigne les véhicules automobiles de la Confédération. [Teneur du 28. 2.
 2007]
+
 2 Les véhicules routiers de la Confédération sont taxés pour leur utilisation hors service.
 3 La taxe normale doit être versée pour les voitures de la Confédération utilisées par les instructeurs.
 4 Pour ses véhicules admis à la circulation avec des permis de circulation et des plaques de contrôles
@@ -233,6 +249,10 @@ c
 
 logement dans un autre bâtiment sis sur le même immeuble ou sur un immeuble voisin.
 
+3 Il y a ménage commun en cas de vie majoritairement commune, effective et attestée, d'au moins 180
+
+jours par an, dans les conditions énoncées à l'alinéa 2. L'annonce formelle par le dépôt de pièces
+d'identité auprès de la commune ne suffit pas. [Introduit le 21. 9. 2011]
 Art. 16
 Trafic de ligne
 1 Sur demande, les détenteurs et détentrices de véhicules mentionnés à l'article 3, 2e alinéa, lettre c de la
@@ -253,6 +273,7 @@ l'immatriculation du véhicule.
 2 Les exonérations de la taxe accordées sur demande préalable déploient leurs effets sitôt que les
 
 conditions requises sont remplies. Une exonération de la taxe n'est cependant accordée au plus tôt qu'à
+
 partir de la période de taxation durant laquelle la demande a été présentée.
 Art. 18 [Teneur du 28. 2. 2007]
 Contrôle
@@ -275,7 +296,6 @@ contenir les données complètes du détenteur ou de la détentrice du véhicule
 et du véhicule concerné. Les demandes et attestations sont présentées par écrit lors de l'immatriculation
 du véhicule. L'exonération de la taxe est accordée pour un seul véhicule pour la période d'exonération
 fixée.
-
 Art. 20
 Moyens de preuve complémentaires
 L'Office de la circulation routière et de la navigation est habilité, dans le cadre de la procédure d'examen
@@ -307,10 +327,11 @@ cent.
 2 Si les taxes cantonales annuelles sur la circulation routière excèdent 100 000 francs, un rabais de 20
 
 pour cent est accordé sur le montant excédentaire.
-3 Les rabais sont restitués au début de chaque nouvelle période de taxation.
+3 Les rabais sont restitués après le début [Teneur du 21. 9. 2011] de chaque nouvelle période de taxation.
 
 VI. Dispositions finales
 Art. 24
+
 Abrogation d'un acte législatif
 L'ordonnance du 22 février 1989 sur les exonérations de la taxe en matière de circulation routière (OET)
 est abrogée.
@@ -328,7 +349,6 @@ le président: Annoni
 le chancelier: Nuspliger
 Appendice
 28.10.1998 O
-
 ROB 98–77; en vigueur dès le 1. 1. 1999
 Modifications
 20.10.2004 O
@@ -344,3 +364,5 @@ Les exonérations qui ne remplissent plus les conditions prévues aux articles 1
 jusqu'à l'échéance fixée dans la décision.
 20.10.2010 O
 ROB 10–82; en vigueur dès le 1. 12. 2010
+21.9.2011 O
+ROB 11–110; en vigueur dès le 1. 12. 2011

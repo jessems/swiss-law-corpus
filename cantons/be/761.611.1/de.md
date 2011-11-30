@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "761.611.1"
-title: "Verordnung über die Besteuerung der Strassenfahrzeuge"
+title: "Verordnung über die Besteuerung der Strassenfahrzeuge und den Bezug von Forderungen durch das Strassenverkehrs- und Schifffahrtsamt"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/106397/de"
+version: "2011-12-01"
+source: "https://www.lexfind.ch/tolv/106413/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20235"
 format: "pdf"
 ---
@@ -13,18 +13,25 @@ format: "pdf"
 28. Oktober 1998
 
 Verordnung
-über die Besteuerung der Strassenfahrzeuge (BSFV)
+über die Besteuerung der Strassenfahrzeuge und den Bezug von
+Forderungen durch das Strassenverkehrs- und Schifffahrtsamt
+(BSFV) [Titel Fassung vom 21. 9. 2011]
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 17, 19 und 21 des Gesetzes vom 12. März 1998 über die Besteuerung der
-Strassenfahrzeuge [BSG 761.611] (BSFG),
+Strassenfahrzeuge (BSFG) [BSG 761.611] sowie Artikel 77 und 80 des Gesetzes vom 26. März 2002 über
+die Steuerung von Finanzen und Leistungen (FLG) [BSG 620.0], [Ingress Fassung vom 21. 9. 2011]
 auf Antrag der Polizei- und Militärdirektion,
 beschliesst:
 I. Geltungsbereich
-Art. 1
-Diese Verordnung regelt den Vollzug der Vorschriften über die Erhebung der kantonalen
-Strassenverkehrssteuer und der eidgenössischen Strassenverkehrsabgaben, die Gewährung von
-Zahlungserleichterungen, den Erlass, die Abschreibung von Forderungen beim Bezug von
-Strassenverkehrssteuern, die Ausnahmen von der Steuerpflicht und die Festsetzung des Flottenrabattes.
+Art. 1 [Fassung vom 21. 9. 2011]
+1 Diese Verordnung regelt den Vollzug der Vorschriften über die Erhebung der kantonalen
+
+Strassenverkehrssteuer und der eidgenössischen Strassenverkehrsabgaben.
+2 Die Bestimmungen über Zahlungsfristen und -termine, die Gewährung von Zahlungserleichterungen,
+
+den Erlass und die Abschreibung von Forderungen, die Verzinsung sowie die elektronische
+Rechnungsstellung gelten für alle Forderungen aus dem Aufgabenbereich des Strassenverkehrs- und
+Schifffahrtsamtes.
 II. Definitionen
 Art. 2
 Leicht-, Klein- und dreirädrige Motorfahrzeuge, die im Sinne der Verordnung über die technischen
@@ -53,15 +60,14 @@ Veranlagung.
 2 Auf Gesuch der steuerpflichtigen Person können die eidgenössischen und kantonalen
 
 Strassenverkehrssteuern halbjährlich veranlagt werden. Für die halbjährliche Veranlagung der kantonalen
+
 Strassenverkehrssteuer wird eine Gebühr erhoben.
 Art. 4a [Eingefügt am 28. 2. 2007]
 Besondere Bezugsmassnahmen
 Die Bezugsbehörde kann die Erbringung von Dienstleistungen im Zusammenhang mit der Zulassung von
-Fahrzeugen zum Strassenverkehr verweigern, soweit offene Forderungen für Verkehrssteuern oder -
-
-gebühren gegenüber derselben Fahrzeughalterin oder demselben Fahrzeughalter bestehen. Sie kann die
+Fahrzeugen zum Strassenverkehr verweigern, soweit offene Forderungen für Verkehrssteuern oder gebühren gegenüber derselben Fahrzeughalterin oder demselben Fahrzeughalter bestehen. Sie kann die
 Erbringung der Dienstleistungen von der vorgängigen Bezahlung fälliger Forderungen abhängig machen
-und vorsehen, dass die gewünschten Dienstleistungen unmittelbar zu bezahlen sind.
+[Fassung vom 21. 9. 2011] .
 Art. 5 [Fassung vom 28. 2. 2007]
 Revision der Veranlagung
 1 Werden die Kontrollschilder vor Ablauf der Steuerperiode hinterlegt, so werden die bezahlten Steuern
@@ -88,55 +94,43 @@ Steuerperiode wegfällt.
 2 Der Anspruch auf Rückforderung ist mit dem Ablauf von fünf Jahren nach Eintritt des
 
 Rückforderungsgrundes verwirkt.
-Art. 8
+Art. 8 [Fassung vom 21. 9. 2011]
 Zahlungsfristen
-Die Bezugsbehörde legt Zahlungsfristen oder -termine fest.
+1 Die Bezugsbehörde legt Zahlungsfristen oder -termine fest.
+2 Sie kann im Zusammenhang mit der Erbringung von Dienstleistungen Bar- oder Vorauszahlung
+
+verlangen.
 Art. 9
 Zahlungserleichterung
-1 Die Bezugsbehörde kann bei Forderungen von kantonalen und eidgenössischen
+1 Die Bezugsbehörde kann Zahlungserleichterungen gewähren. [Fassung vom 21. 9. 2011]
+2 Sie [Fassung vom 21. 9. 2011] kann ein schriftlich begründetes Gesuch verlangen. Das Gesuch hindert
 
-Strassenverkehrssteuern und -abgaben Zahlungserleichterungen gewähren.
-2 Die Bezugsbehörde kann ein schriftlich begründetes Gesuch verlangen. Das Gesuch hindert den Einzug
+den Einzug der Steuern nicht.
+3 Zahlungserleichterungen können namentlich gewährt werden, wenn die Schuldnerin oder der Schuldner
 
-der Steuern nicht.
-3 Die Zahlungserleichterungen können gewährt werden,
-
-a
-
-wenn die steuerpflichtige Person einen geschuldeten Steuerbetrag zurzeit ohne Gefährdung
-ihres wirtschaftlichen Fortkommens oder ohne Einschränkung in den notwendigen
-Unterhaltsbedürfnissen nicht bezahlen kann oder
-
-b
-
-wenn die steuerpflichtige Person glaubhaft macht, dass sie in absehbarer Zeit eine
-verrechenbare Gegenforderung gegenüber der Bezugsbehörde geltend machen kann oder dass
-die Möglichkeit besteht, dass die geschuldete Steuer auf Grund einer Neuveranlagung
-herabgesetzt wird.
-
+die Forderung ohne Gefährdung des wirtschaftlichen Fortkommens oder ohne Einschränkung in den
+notwendigen Unterhaltsbedürfnissen nicht bezahlen kann. [Fassung vom 21. 9. 2011]
 4 Die Gewährung der Zahlungserleichterungen kann von der Bezugsbehörde an Bedingungen, namentlich
 
 die Leistung von Teilzahlungen und Sicherheiten, geknüpft werden.
-5 Wurde die Steuerforderung, für die Zahlungserleichterungen beantragt werden, betrieben, entscheidet
+5 Wurde die Forderung [Fassung vom 21. 9. 2011] , für die Zahlungserleichterungen beantragt werden,
 
-die nach Artikel 3 zuständige Behörde über deren Gewährung. Die Gewährung der
+betrieben, entscheidet die nach Artikel 3 zuständige Behörde über deren Gewährung. Die Gewährung der
 Zahlungserleichterungen kann vom Rückzug eines erhobenen Rechtsvorschlages abhängig gemacht
 werden.
+
 Art. 10
 Einnahmenverzicht
-
 1 Die Bezugsbehörde kann bei Sanierungen im Rahmen von aussergerichtlichen Nachlassverträgen
 
-rechtskräftig veranlagte kantonale Strassenverkehrssteuern erlassen.
+Forderungen [Fassung vom 21. 9. 2011] erlassen.
 2 Der Einnahmenverzicht richtet sich im Übrigen nach den Bestimmungen des Gesetzes über den
 
 Finanzhaushalt [Aufgehoben durch G vom 26. 3. 2002 über die Steuerung von Finanzen und Leistungen, BSG
 620.0].
 Art. 11
 Abschreibung
-Kantonale Strassenverkehrssteuern, Aufwandentschädigungen, Kosten und Gebühren im
-Zusammenhang mit dem Bezug von Strassenverkehrssteuern sind durch die Bezugsbehörde
-abzuschreiben,
+Forderungen sind durch die Bezugsbehörde abzuschreiben, [Fassung vom 21. 9. 2011]
 a
 
 wenn die Betreibung mit einem Pfändungs- oder Konkursverlustschein endet;
@@ -169,19 +163,40 @@ wenn die Forderung erloschen ist.
 
 Art. 12
 Verzugs- und Vergütungszins
-1 Auf Forderungen von kantonalen Strassenverkehrssteuern werden erst ab dem Zeitpunkt der
+1 Verzugszinse auf den Forderungen werden erst ab dem Zeitpunkt des rechtlichen Inkassos erhoben.
 
-Betreibung Verzugszinse hinzugerechnet.
-2 Auf Rückforderungen von kantonalen Strassenverkehrssteuern wird ein Vergütungszins ausgerichtet,
+[Fassung vom 21. 9. 2011]
+2 Auf Rückforderungen von kantonalen Verkehrssteuern [Fassung vom 21. 9. 2011] wird ein
 
-sofern sich die Rückforderung nicht auf die laufende Steuerperiode bezieht.
+Vergütungszins ausgerichtet, sofern sich die Rückforderung nicht auf die laufende Steuerperiode bezieht.
 3 Die Höhe der Verzugs- und Vergütungszinse entspricht den Zinssätzen, die der Regierungsrat für die
 
 direkten Steuern des betreffenden Steuerjahres festgelegt hat.
+Art. 12a [Eingefügt am 21. 9. 2011]
+Elektronische Rechnungsstellung
+1 Forderungen des Strassenverkehrs- und Schifffahrtsamtes können auf Antrag der betroffenen Person in
+
+elektronischer Form zugestellt werden.
+2 Das Strassenverkehrs- und Schifffahrtsamt stellt den Nachweis der elektronischen Zustellung sicher.
+
+Wird die elektronische Rechnung abgelehnt oder nicht innerhalb der Zahlungsfristen bezahlt, so wird die
+Forderung als Zahlungserinnerung per Post zugestellt.
+3 Es besteht kein Anspruch auf die elektronische Zustellung. Die Bezugsbehörde kann Antragstellerinnen
+
+und Antragsteller von diesem Verfahren ohne weitere Begründung ausschliessen.
+Art. 12b [Eingefügt am 21. 9. 2011]
+Datenweitergabe an Finanzinstitute
+1 Das Strassenverkehrs- und Schifffahrtsamt kann die notwendigen Rechnungsinhalte und Belege an die
+
+mit der elektronischen Übermittlung betrauten Finanzinstitute weitergeben.
+2 Ausgenommen von der Datenweitergabe sind Belege, die Rückschlüsse auf Sachverhalte zulassen, die
+
+besonders schützenswerte Personendaten betreffen.
 IV. Ausnahmen von der kantonalen Steuerpflicht
 Art. 13
 Feststellung der Ausnahmen von Amtes wegen
 Die Ausnahmen von der Steuerpflicht nach Artikel 3 Absatz 2 Buchstaben a und b des Gesetzes über die
+
 Besteuerung der Strassenfahrzeuge [BSG 761.611] werden im Rahmen des Zulassungsverfahrens von
 Amtes wegen festgestellt.
 Art. 14
@@ -225,7 +240,7 @@ Motorfahrzeugsteuerpflicht, kann die Bestätigung durch eine vertrauensärztlich
 werden.
 Art. 15a [Eingefügt am 28. 4. 2010]
 Gemeinsamer Haushalt
-1 ist eine Person infolge Invalidität auf ein Motorfahrzeug angewiesen, ohne selbst Fahrzeughalterin oder
+1 Ist eine Person infolge Invalidität auf ein Motorfahrzeug angewiesen, ohne selbst Fahrzeughalterin oder
 
 Fahrzeughalter zu sein, so wird unter den Voraussetzungen von Artikel 15 auf Gesuch hin ein Fahrzeug
 des gleichen Haushalts von der Steuerpflicht ausgenommen.
@@ -245,12 +260,18 @@ c
 einer Wohnung in einem anderen Gebäude auf demselben oder einem benachbarten
 Grundstück.
 
+3 Der gemeinsame Haushalt erfordert das überwiegende, während mindestens 180 Tage dauernde,
+
+tatsächliche und nachgewiesene Zusammenleben in der Hausgemeinschaft unter den Bedingungen von
+Absatz 2. Die formelle Hinterlegung von Schriften zum Wohnaufenthalt oder Wochenend- und
+Ferienaufenthalte genügen nicht. [Eingefügt am 21. 9. 2011]
 Art. 16
 Linienverkehr
 1 Auf Gesuch hin werden Fahrzeughalterinnen oder Fahrzeughalter nach Artikel 3 Absatz 2 Buchstabe c
 
 des Gesetzes über die Besteuerung der Strassenfahrzeuge [BSG 761.611] von der Steuerpflicht
 ausgenommen, soweit sie das Fahrzeug im Linienverkehr verwenden. Vorbehalten bleibt Artikel 14 Absatz
+
 4 dieser Verordnung.
 2 Die Fahrzeuge, welche neben dem Linienverkehr auch für andere Fahrten verwendet werden,
 
@@ -275,7 +296,6 @@ Strassenverkehrs- und Schifffahrtsamt periodisch überprüft. Eine umfassende Ko
 der periodischen Überprüfung namentlich auch im Rahmen der Erbringung von Dienstleistungen im
 Zusammenhang mit der Zulassung von Fahrzeugen zum Strassenverkehr erfolgen.
 Art. 19
-
 Gesuche
 1 Gesuche nach Artikel 3 Absatz 2 Buchstabe c des Gesetzes über die Besteuerung der
 
@@ -318,7 +338,7 @@ Art. 23
 2 Übersteigt die jährlich entrichtete kantonale Strassenverkehrssteuer 100 000 Franken wird für den
 
 darüber hinausgehenden Betrag ein Rabatt von 20 Prozent gewährt.
-3 Der Rabatt wird jeweils zu Beginn der neuen Steuerperiode zurückerstattet.
+3 Der Rabatt wird jeweils nach Beginn [Fassung vom 21. 9. 2011] der neuen Steuerperiode zurückerstattet.
 
 VI. Schlussbestimmungen
 Art. 24
@@ -330,7 +350,6 @@ Art. 25
 Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung [BSG 154.21], Anhang
 VB «Gebührentarif des Strassenverkehrs- und Schifffahrtsamtes (SVSA)», wird wie folgt geändert:
 Art. 26
-
 Inkrafttreten
 Diese Verordnung tritt auf den 1. Januar 1999 in Kraft.
 Bern, 28. Oktober 1998
@@ -355,3 +374,5 @@ BAG 10–38, in Kraft am 1. 1. 2011
 Bestehende Ausnahmen von der Motorfahrzeugsteuerpflicht, welche den Voraussetzungen nach den
 Artikeln 15 und 15a nicht mehr entsprechen, bleiben bis zum Ablauf der in der Verfügung festgehaltenen
 Geltungsdauer bestehen.
+21.9.2011 V
+BAG 11–110, in Kraft am 1. 12. 2011
