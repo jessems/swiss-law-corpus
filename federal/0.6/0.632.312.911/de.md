@@ -4,8 +4,8 @@ sr: "0.632.312.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/235"
 title: "Freihandelsabkommen vom 21. Juni 2001 zwischen den EFTA-Staaten und der Republik Kroatien (mit Verständigungsprotokoll und Anhängen)"
 lang: "de"
-version: "2010-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/235/20101130/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-235-20101130-de-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/235/20111201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-235-20111201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 14. März 20022
 Ratifikationsurkunde von der Schweiz hinterlegt am 6. Juni 2002
 In Kraft getreten für die Schweiz am 1. September 2002
 
-(Stand am 30. November 2010)
+(Stand am 1. Dezember 2011)
 
 Die Republik Island, das Fürstentum Liechtenstein, das Königreich Norwegen und
 die Schweizerische Eidgenossenschaft
@@ -813,7 +813,6 @@ Verständigungsprotokoll
 Zollbehandlung EFTA
 
 Liste der Anhänge16
-Record of Understanding – Verständigungsprotokoll
 Annex I
 Annex II
 Annex III
@@ -853,8 +852,7 @@ Appendix 3b to Annex III – Form
 Appendix 4 to Annex III – Invoice declaration
 Referred to in Paragraph 2 of Article 3 – Mutual administrative assistance in
 customs matters
-Referred to in Article 4 – Dismantling of customs duties on imports and
-charges having equivalent effect (deleted)
+Referred to in Article 4 – Dismantling of customs duties on imports and charges having equivalent effect (deleted)
 Table A–C (deleted)
 Referred to in Article 9 – State monopolies
 Referred to in Article 14 – Protection of intellectual property
@@ -871,10 +869,11 @@ Annex V
 Annex II
 Rules of procedure of the Joint Committee
 
-Diese Dokumente (teilweise publiziert in AS 2003 1424) werden (mit Ausnahme des Verständigungsprotokolls) weder in der AS noch der SR veröffentlicht (siehe AS 2010 5433).
-Sie sind nur in englischer Originalsprache verfügbar und können eingesehen werden auf
-der Internetseite der EFTA unter folgender Adresse:
-http://www.efta.int/legal-texts/free-trade-relations/croatia/
+Diese Dokumente (teilweise publiziert in AS 2003 1424) werden weder in der AS noch
+der SR veröffentlicht (siehe AS 2010 5433, 2011 6063 6065 6067 6069). Sie sind nur in
+englischer Originalsprache verfügbar und können eingesehen werden auf der Internetseite
+der EFTA unter folgender Adresse:
+www.efta.int/free-trade/free-trade-agreements/croatia/
 
 Freihandelsabkommen zwischen den EFTA-Staaten und Kroatien
 
