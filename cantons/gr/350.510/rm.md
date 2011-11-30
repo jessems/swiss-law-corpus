@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.510"
 title: "Verordnung über den Justizvollzug im Kanton Graubünden"
 lang: "rm"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/51917/rm"
+version: "2011-12-01"
+source: "https://www.lexfind.ch/tolv/51922/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9806"
 format: "pdf"
 ---
@@ -52,7 +52,7 @@ tenor la lescha federala davart il dretg penal per giuvenils 3);
 2) DG 350.500
 3) CS 311.1
 
-1-1-2010
+1-1-2012
 
 1
 
@@ -91,34 +91,39 @@ Art. 4
 Ils custs da l'execuziun vegnan mess a quint al post collocant.
 2
 Ils custs da l'arrest da segirezza sco er da l'execuziun anticipada da chastis e da mesiras vegnan mess a quint a l'autoritad executiva.
+3 3)
+L'uffizi ha la cumpetenza da far tut las expensas da l'execuziun da chastis extrachantunals e da l'execuziun da mesiras staziunaras.
 Art. 5
 L'uffizi è cumpetent en spezial per las suandantas decisiuns d'execuziun:
-a) fixar il lieu d'execuziun (art. 16 e 18 LExeG 3)) u il post executiv;
-b) interrumper la lavur d'utilitad publica (art. 39 CP 4));
+a) fixar il lieu d'execuziun (art. 16 e 18 LExeG 4)) u il post executiv;
+b) interrumper la lavur d'utilitad publica (art. 39 CP 5));
 c) conceder la relaschada cundiziunada e definitiva or d'ina mesira terapeutica staziunara tenor ils artitgels 59 fin 61 CP (art. 62 e 62b CP);
 d) abolir mesiras staziunaras (art. 62c CP);
 e) ordinar la dimora staziunara per introducir il tractament ambulant
 (art. 63 al. 3 CP);
 f) abolir il tractament ambulant (art. 63a CP);
-g) conceder la relaschada cundiziunada e definitiva or da l'internament
-(art. 64a CP);
-h) exequir il chasti che privescha da la libertad en furma da la mesa-praschunia u da l'execuziun a dis (art. 77b ed art. 79 al. 2 CP);
 1) CS 311.01
 2) CS 351.1
-3) DG 350.500
-4) CS 311.0
+3) integrà tenor CR dals 15 da november 2011; entrà en vigur il 1. da december
+
+2011
+4) DG 350.500
+5) CS 311.0
 
 2
 
-1-1-2010
+1-1-2012
 
 Ordinaziun davart l'execuziun giudiziala
 
 350.510
 
-i)
+g)
 
-conceder la relaschada cundiziunada or da l'execuziun da chastis (art.
+conceder la relaschada cundiziunada e definitiva or da l'internament
+(art. 64a CP);
+h) exequir il chasti che privescha da la libertad en furma da la mesa-praschunia u da l'execuziun a dis (art. 77b ed art. 79 al. 2 CP);
+i) conceder la relaschada cundiziunada or da l'execuziun da chastis (art.
 86 CP);
 j) fixar il temp d'emprova e las directivas en cas da relaschadas cundiziunadas or da l'execuziun da chastis e da mesiras staziunaras (art. 87
 CP);
@@ -147,22 +152,20 @@ durada maximala è vegnida cuntanschida (art. 63b al. 2 fin 5 CP);
 h) prolungar il temp d'emprova, l'assistenza da reabilitaziun e las directivas en cas da persunas relaschadas cundiziunadamain per prevegnir a
 delicts en il senn da l'artitgel 64 alinea 1 CP (art. 64a al. 2 CP);
 i) midar la sancziun (art. 65 CP);
-j) prolungar il temp d'emprova, l'assistenza da reabilitaziun e las directivas en cas da persunas relaschadas cundiziunadamain or da l'execuziun da chastis, las qualas han commess in delict en il senn da l'artitgel 64 alinea 1 CP (art. 87 al. 3 CP);
-k) retransferir persunas relaschadas cundiziunadamain or da l'execuziun
-da chastis (art. 95 al. 5 CP);
-1) CS 311.01
+j) prolungar il temp d'emprova, l'assistenza da reabilitaziun e las directivas en cas da persunas relaschadas cundiziunadamain or da l'execu1) CS 311.01
 2) CS 311.0
 
-1-1-2010
+1-1-2012
 
 3
 
 350.510
 
 Ordinaziun davart l'execuziun giudiziala
-l)
-
-prolungar il temp d'emprova, abolir u ordinar l'assistenza da reabilitaziun e midar directivas en cas da persunas sentenziadas cundiziunadamain (art. 95 al. 4 CP);
+ziun da chastis, las qualas han commess in delict en il senn da l'artitgel 64 alinea 1 CP (art. 87 al. 3 CP);
+k) retransferir persunas relaschadas cundiziunadamain or da l'execuziun
+da chastis (art. 95 al. 5 CP);
+l) prolungar il temp d'emprova, abolir u ordinar l'assistenza da reabilitaziun e midar directivas en cas da persunas sentenziadas cundiziunadamain (art. 95 al. 4 CP);
 m) schluccar l'execuziun durant l'execuziun anticipada da chastis e da
 mesiras staziunaras;
 n) terminar e midar las mesiras da protecziun (art. 12 ss. DPG 1));
@@ -174,9 +177,6 @@ Incumbensas
 
 Ulteriuras
 incumbensas
-
-SERVETSCH D'EXECUZIUN E D'ASSISTENZA DA
-REABILITAZIUN
 
 Art. 7
 Il servetsch d'execuziun e d'assistenza da reabilitaziun ha:
@@ -193,36 +193,35 @@ vegnir indemnisadas.
 
 3.
 
-STABILIMENTS PER L'EXECUZIUN GIUDIZIALA
-DAL GRISCHUN
-
 Stabiliments
 per l'execuziun
 giudiziala
 
+SERVETSCH D'EXECUZIUN E D'ASSISTENZA DA
+REABILITAZIUN
+
+STABILIMENTS PER L'EXECUZIUN GIUDIZIALA
+DAL GRISCHUN
+
 Art. 9
 L'uffizi maina il stabiliment per l'execuziun giudiziala Sennhof a Cuira ed
 il stabiliment per l'execuziun giudiziala Realta a Cazas.
-
-Stabiliment per
-l'execuziun giudiziala Sennhof
-
-Art. 10
-1
-Il stabiliment per l'execuziun giudiziala Sennhof vegn manà sco instituziun serrada ed ha atgnas partiziuns per:
 1) CS 311.1
 
 4
 
-1-1-2010
+1-1-2012
 
 Ordinaziun davart l'execuziun giudiziala
 
 350.510
 
-a)
-
-l'execuziun da chastis che priveschan da la libertad envers persunas
+Art. 10
+1
+Il stabiliment per l'execuziun giudiziala Sennhof vegn manà sco institu- Stabiliment per
+l'execuziun giudiziun serrada ed ha atgnas partiziuns per:
+ziala Sennhof
+a) l'execuziun da chastis che priveschan da la libertad envers persunas
 creschidas ed envers giuvenils;
 b) l'execuziun da chastis che priveschan da la libertad en furma da la
 mesa-praschunia e da l'execuziun a dis;
@@ -262,19 +261,20 @@ b) persunas sentenziadas a l'internament;
 c) persunas sentenziadas a mesiras staziunaras, fin ch'igl è pussaivel da
 las collocar en ina instituziun adequata;
 d) persunas en arrest preparatoric, en arrest d'expulsiun ed en arrest pervia d'insubordinaziun;
-e) persunas collocadas tras in'autoritad tutelara en cas urgents; en quest
-connex dastga la collocaziun per regla esser mo da curta durada.
-
-1-1-2010
+1-1-2012
 
 5
 
 350.510
 
 Ordinaziun davart l'execuziun giudiziala
+e)
+
+persunas collocadas tras in'autoritad tutelara en cas urgents; en quest
+connex dastga la collocaziun per regla esser mo da curta durada.
+4
 Resalvada resta l'execuziun da mesiras penalas a norma dal concordat,
 uschenavant ch'il stabiliment per l'execuziun giudiziala è adattà per quai.
-4
 
 Disposiziuns
 applitgablas
@@ -329,11 +329,11 @@ d'identitad il deposit dals documents d'identitad da burgaisas e da
 burgais svizzers en l'execuziun da chastis e da mesiras staziunaras
 sco er la fin dal deposit;
 b) al RIPOL (sistem informatisà da retschertga da la polizia) schluccadas da l'execuziun per persunas en l'execuziun da chastis e da mesiras
-staziunaras ch'èn vegnidas sentenziadas, perquai ch'ellas han commess in delict che signifitga in privel per la publicitad;
 
-1-1-2010
+1-1-2012
 
 Ordinaziun davart l'execuziun giudiziala
+
 c)
 
 d)
@@ -342,6 +342,7 @@ d)
 
 350.510
 
+staziunaras ch'èn vegnidas sentenziadas, perquai ch'ellas han commess in delict che signifitga in privel per la publicitad;
 al servetsch chantunal per la tecnica criminala l'extincziun dal profil
 dal DNA ch'era vegnì creà davart ina persuna sentenziada a l'execuziun nuncundiziunada d'in chasti che privescha da la libertad, d'ina
 lavur d'utilitad publica, d'ina prestaziun persunala, d'ina mesira u
@@ -385,22 +386,22 @@ tuziun emploianta vegn reglada cun ina cunvegna.
 L'instituziun emploianta fa in rapport davart las uras da lavur prestadas.
 Sch'i dat irregularitads e problems tar la realisaziun da l'engaschament da
 lavur, annunzia ella quai a l'uffizi.
-3
-La lavur d'utilitad publica sto vegnir prestada gratuitamain. La persuna
-sentenziada surpiglia las expensas persunalas per prestar la lavur d'utilitad
-publica, en spezial las expensas per il viadi a la lavur e per l'alimentaziun.
-1-1-2010
+
+1-1-2012
 
 7
 
 350.510
 
 Ordinaziun davart l'execuziun giudiziala
+La lavur d'utilitad publica sto vegnir prestada gratuitamain. La persuna
+sentenziada surpiglia las expensas persunalas per prestar la lavur d'utilitad
+publica, en spezial las expensas per il viadi a la lavur e per l'alimentaziun.
+4
 Areguard las cundiziuns generalas per realisar la lavur d'utilitad publica
 vegnan applitgadas las directivas da la cumissiun d'execuziun da chastis
 da la Svizra orientala davart l'execuziun da lavur d'utilitad publica.
-
-4
+3
 
 Sectur da
 l'engaschament
@@ -447,18 +448,17 @@ e) sa chatta passa 6 mais en arrest d'inquisiziun.
 2
 Inditgond ils motivs ed il dumber d'uras da la lavur d'utilitad publica
 ch'èn vegnidas prestadas, communitgescha l'uffizi l'interrupziun definitiva
-da la lavur d'utilitad publica a la dretgira u a l'autoritad che ha ordinà la lavur d'utilitad publica.
-
 1) CS 311.0
 
 8
 
-1-1-2010
+1-1-2012
 
 Ordinaziun davart l'execuziun giudiziala
 
 350.510
 
+da la lavur d'utilitad publica a la dretgira u a l'autoritad che ha ordinà la lavur d'utilitad publica.
 Art. 24
 La terminaziun da l'engaschament da lavur vegn confermada a la persuna Terminaziun
 sentenziada.
@@ -505,27 +505,26 @@ en daner blut.
 2
 L'uffizi fixescha l'autezza da la dunsena e dal pajament anticipà en daner
 blut.
-3
-Sin dumonda po l'uffizi liberar dal tuttafatg u per part la persuna sentenziada da pajar la dunsena ed il pajament anticipà en daner blut, sche:
-a) las entradas che restan ad ella sutpassan il minimum d'existenza; u
-1-1-2010
+
+1-1-2012
 
 9
 
 350.510
 
 Ordinaziun davart l'execuziun giudiziala
-b)
+Sin dumonda po l'uffizi liberar dal tuttafatg u per part la persuna sentenziada da pajar la dunsena ed il pajament anticipà en daner blut, sche:
+a) las entradas che restan ad ella sutpassan il minimum d'existenza; u
+b) quai periclitass l'adempliment da sias obligaziuns legalas da sustegn.
+
+3
 
 Regulaziuns
 communablas
 1. durada decisiva
 dal chasti
 
-quai periclitass l'adempliment da sias obligaziuns legalas da sustegn.
-
 Art. 28
-1
 Per l'admissiun a l'execuziun a dis ed a la mesa-praschunia è decisiva la
 durada dal chasti nuncundiziunà u da l'entir chasti che vegn pronunzià da
 l'autoritad giudiziala.
@@ -536,6 +535,8 @@ chastis restants en il senn da l'artitgel 79 alinea 1 CP 1) d'ina durada da
 main che 6 mais.
 3
 Plirs chastis che priveschan da la libertad vegnan adids ed exequids communablamain.
+1
+
 Art. 29
 Sche la durada maximala dal chasti ch'è decisiva per l'admissiun a la mesa-praschunia vegn surpassada tras l'integraziun d'in nov chasti legalmain
 valaivel, e quai suenter che la regulaziun d'execuziun è vegnida concludida cun la persuna sentenziada, po l'emprim chasti vegnir expià sin dumonda er vinavant tras la mesa-praschunia, nun ch'i dettia motivs relevants
@@ -572,12 +573,11 @@ ina fugia, per impedir novs delicts ed en spezial per proteger la publicitad veg
 2
 Sut las medemas premissas po vegnir expià er l'internament per part en
 ina instituziun d'execuziun averta.
-
 1) CS 311.0
 
 10
 
-1-1-2010
+1-1-2012
 
 Ordinaziun davart l'execuziun giudiziala
 
@@ -629,7 +629,7 @@ Art. 35
 Persunas sentenziadas che n'adempleschan betg las premissas per vegnir 3. execuziun
 admessas a l'execuziun a dis u a la mesa-praschunia u che na fan betg die- averta e serrada
 
-1-1-2010
+1-1-2012
 
 11
 
@@ -684,7 +684,7 @@ L'uffizi decida, en tge instituziun d'execuziun che l'execuziun ha lieu.
 A l'instituziun d'execuziun ch'è incumbensada cun l'execuziun metta l'uffizi a disposiziun l'incarica d'execuziun cun las datas impurtantas da l'execuziun, ina copia da la sentenzia motivada, las expertisas psichiatricas
 ch'èn avant maun sco er ulteriuras infurmaziuns ch'èn necessarias per realisar l'execuziun.
 
-1-1-2010
+1-1-2012
 
 Ordinaziun davart l'execuziun giudiziala
 
@@ -746,7 +746,7 @@ u
 
 1) DG 350.500
 
-1-1-2010
+1-1-2012
 
 13
 
@@ -802,7 +802,7 @@ Persunas che pudessan fugir èn exclusas da l'occupaziun ordaifer las instituziu
 
 14
 
-1-1-2010
+1-1-2012
 
 Ordinaziun davart l'execuziun giudiziala
 
@@ -855,7 +855,7 @@ tenta a temp la persuna collocada ch'ella possia inoltrar a l'autoritad exe- cun
 cutiva ina dumonda da vegnir relaschada cundiziunadamain.
 1) DG 350.500
 
-1-1-2010
+1-1-2012
 
 15
 
@@ -917,7 +917,7 @@ da delinquents che signifitgan in privel per la publicitad.
 
 16
 
-1-1-2010
+1-1-2012
 
 Ordinaziun davart l'execuziun giudiziala
 
@@ -970,7 +970,7 @@ la libertad u independentamain d'ina tala.
 
 1) CS 311.0
 
-1-1-2010
+1-1-2012
 
 17
 
@@ -1032,7 +1032,7 @@ areguard la dumonda, sche las finamiras dal tractament èn vegnidas cuntanschida
 
 18
 
-1-1-2010
+1-1-2012
 
 Ordinaziun davart l'execuziun giudiziala
 
@@ -1081,13 +1081,24 @@ f) la necessitad da cuntinuar cun la terapia.
 La terapeuta u il terapeut e l'instituziun per l'execuziun da mesiras pon
 dumandar da midar las modalitads da l'execuziun.
 
-1-1-2010
+Art. 64
+1
+Il congedi e la sortida vegnan concedids tenor las directivas da la cumis- Congedi e sortilavur ed allosiun d'execuziun da chastis da la Svizra orientala davart la concessiun da da,
+schi en l'externat
+congedis e da sortidas.
+1-1-2012
 
 19
 
 350.510
 
-Congedi e sortida, lavur ed alloschi en l'externat
+Ordinaziun davart l'execuziun giudiziala
+Per las premissas, per las cumpetenzas da decisiun e per las cundiziuns
+generalas da l'alloschi e da la lavur en l'externat durant l'execuziun da mesiras staziunaras valan las directivas da la cumissiun d'execuziun da chastis da la Svizra orientala davart la concessiun da la lavur e da l'alloschi en
+l'externat sco er davart l'occupaziun da persunas collocadas tar ina patruna
+u tar in patrun privat.
+
+2
 
 Interrupziun
 da las mesiras
@@ -1104,17 +1115,6 @@ Violaziun
 da l'obligaziun
 da cooperar
 
-Ordinaziun davart l'execuziun giudiziala
-
-Art. 64
-1
-Il congedi e la sortida vegnan concedids tenor las directivas da la cumissiun d'execuziun da chastis da la Svizra orientala davart la concessiun da
-congedis e da sortidas.
-2
-Per las premissas, per las cumpetenzas da decisiun e per las cundiziuns
-generalas da l'alloschi e da la lavur en l'externat durant l'execuziun da mesiras staziunaras valan las directivas da la cumissiun d'execuziun da chastis da la Svizra orientala davart la concessiun da la lavur e da l'alloschi en
-l'externat sco er davart l'occupaziun da persunas collocadas tar ina patruna
-u tar in patrun privat.
 Art. 65
 La permissiun d'interrumper las mesiras tenor l'artitgel 92 CP 1) po vegnir
 colliada cun cundiziuns davart il cumportament, davart l'ulteriur tractament, davart il lieu da dimora, davart l'obligaziun d'annunzia sco er cun
@@ -1138,21 +1138,22 @@ l'uffizi;
 c) n'observa betg las cunvegnas ch'èn vegnidas concludidas cun la terapeuta u cun il terapeut;
 d) n'observa betg las regulaziuns da l'instituziun per l'execuziun da mesiras;
 e) refusa il tractament.
+2
+En quests cas vegn terminada l'execuziun da la mesira suenter in avertiment, e la mesira vegn abolida en il senn da l'artitgel 62c alinea 1 respectivamain da l'artitgel 63a alinea 2 litera b CP 2).
 
 1) CS 311.0
+2) CS 311.0
 
 20
 
-1-1-2010
+1-1-2012
 
 Ordinaziun davart l'execuziun giudiziala
 
 350.510
 
-En quests cas vegn terminada l'execuziun da la mesira suenter in avertiment, e la mesira vegn abolida en il senn da l'artitgel 62c alinea 1 respectivamain da l'artitgel 63a alinea 2 litera b CP 1).
 3
-L'uffizi ordinescha mesiras da segirezza en ils cas tenor l'artitgel 20 alinea 1 da la lescha davart l'execuziun giudiziala 2).
-2
+L'uffizi ordinescha mesiras da segirezza en ils cas tenor l'artitgel 20 alinea 1 da la lescha davart l'execuziun giudiziala 1).
 
 III.
 
@@ -1191,22 +1192,19 @@ dastga salvar chaussas che han ina gronda valur d'affecziun per ella u che
 servan ad intents da temp liber e da furmaziun, uschenavant che quai è
 cumpatibel cun las pretensiuns da l'urden e da la segirezza en l'instituziun
 d'execuziun e na cuntrafa betg a la finamira da l'execuziun.
-1) CS 311.0
-2) DG 350.500
-
-1-1-2010
-
-21
-
-350.510
-
-Ordinaziun davart l'execuziun giudiziala
 2
 Dals effects persunals appurtads vegn fatga ina glista. Il daner blut vegn
 mess sin in conto separà.
 3
 En il rom da sias pussaivladads procura l'instituziun d'execuziun ch'ils
 objects prendids davent vegnian tegnids en salv en moda adequata.
+1) DG 350.500
+
+1-1-2012
+
+21
+
+350.510
 
 Controlla
 d'entrada
@@ -1216,6 +1214,8 @@ Orientaziun
 Plan d'execuziun
 
 Relaschada
+
+Ordinaziun davart l'execuziun giudiziala
 
 Art. 71
 Las persunas che entran vegnan interrogadas davart lur stadi da sanadad.
@@ -1250,17 +1250,7 @@ dal post collocant.
 Avant che vegnir relaschada, sto la persuna collocada confermar cun sia
 suttascripziun ch'ella sa chattia en in bun stadi da sanadad; cas cuntrari po
 ella dumandar da consultar la media u il medi da l'instituziun d'execuziun.
-
-1) DG 350.500
-
-22
-
-1-1-2010
-
-Ordinaziun davart l'execuziun giudiziala
-
-350.510
-
+3
 Ils effects persunals deponids ston vegnir controllads, ed ils objects che
 l'instituziun d'execuziun ha survegnì ston vegnir restituids a la persuna che
 vegn relaschada, suenter ch'ella ha dà sia suttascripziun.
@@ -1268,8 +1258,17 @@ vegn relaschada, suenter ch'ella ha dà sia suttascripziun.
 Il dabun da la persuna collocada vegn verifitgà e per regla surdà ad ella,
 suenter ch'ella ha dà sia suttascripziun; en quest connex vegnan deducids
 ils custs per donns materials en l'instituziun d'execuziun e per material
+1) DG 350.500
+
+22
+
+1-1-2012
+
+Ordinaziun davart l'execuziun giudiziala
+
+350.510
+
 mancant. Per pajar l'indemnisaziun da lavur sin il conto bloccà vala l'artitgel 82 alinea 3 da questa ordinaziun.
-3
 
 2.
 
@@ -1302,22 +1301,18 @@ la psichiatra u tar il psichiater sco er l'assistenza spirituala;
 m) las visitas ed il diever dal telefon;
 n) il bandunar l'instituziun per in'occupaziun externa e l'utilisaziun da
 l'indemnisaziun da lavur.
-1-1-2010
+Art. 77
+1
+La persuna collocada sto sa drizzar tenor l'urari dal stabiliment per l'exe- Prescripziuns da
+cuziun giudiziala (temp da lavur, temp liber, temp da paus). Tras ses cum- cumportament
+portament visavi il persunal, visavi las cumpraschunieras e visavi ils cumpraschuniers sco er visavi terzas persunas na dastga ella betg disturbar la
+1-1-2012
 
 23
 
 350.510
 
-Prescripziuns da
-cumportament
-
-Discussiuns
-
 Ordinaziun davart l'execuziun giudiziala
-
-Art. 77
-1
-La persuna collocada sto sa drizzar tenor l'urari dal stabiliment per l'execuziun giudiziala (temp da lavur, temp liber, temp da paus). Tras ses cumportament visavi il persunal, visavi las cumpraschunieras e visavi ils cumpraschuniers sco er visavi terzas persunas na dastga ella betg disturbar la
 vita cuminaivla ordinada. La persuna collocada sto suandar ils cumonds
 dal persunal, er sch'ella sa senta engrevgiada tras quai. Ella na dastga betg
 bandunar senza permissiun in sectur che la vegn attribuì.
@@ -1326,6 +1321,9 @@ Ella sto tegnair en urden e tractar cun quità sia cella sco er las chaussas
 che l'instituziun d'execuziun la metta a disposiziun.
 3
 Ella sto annunziar immediatamain circumstanzas che signifitgan in privel per il corp e per la vita d'ina persuna.
+
+Discussiuns
+
 Art. 78
 La persuna collocada po dumandar ina discussiun tar la direcziun da l'instituziun d'execuziun; en cas urgents vegn questa discussiun concedida il
 medem di.
@@ -1340,6 +1338,8 @@ lavurar, scolaziun
 professiunala
 e furmaziun
 supplementara
+
+Plazza da lavur
 
 LAVUR, FURMAZIUN, INDEMNISAZIUN DA LAVUR
 E DUNSENA
@@ -1359,21 +1359,20 @@ qualificaziuns professiunalas èsi obligatoric da frequentar mesiras da scolaziu
 L'uffizi sustegna programs e projects en il sectur da la promoziun da la
 furmaziun. El po delegar ils cuntegns, la concepziun e l'organisaziun a
 l'instituziun d'execuziun.
+Art. 80
+1
+La lavur vegn attribuida tenor la qualificaziun e tenor l'abilitad da la persuna collocada sco er tenor las pussaivladads e tenor ils basegns dals manaschis da las instituziuns d'execuziun. Emprendissadis, furmaziuns fundamentalas professiunalas cun attest u curs spezialisads che porschan qualificaziuns professiunalas vegnan prendids en mira, sche la motivaziun,
 
 1) CS 311.0
 
 24
 
-1-1-2010
+1-1-2012
 
 Ordinaziun davart l'execuziun giudiziala
 
 350.510
 
-Art. 80
-1
-La lavur vegn attribuida tenor la qualificaziun e tenor l'abilitad da la per- Plazza da lavur
-suna collocada sco er tenor las pussaivladads e tenor ils basegns dals manaschis da las instituziuns d'execuziun. Emprendissadis, furmaziuns fundamentalas professiunalas cun attest u curs spezialisads che porschan qualificaziuns professiunalas vegnan prendids en mira, sche la motivaziun,
 sche las premissas e sche las pussaivladads d'engaschament èn avant
 maun.
 2
@@ -1414,28 +1413,23 @@ l'avugà ubain al servetsch d'execuziun e d'assistenza da reabilitaziun.
 Resalvada resta ina participaziun als custs che vegn ordinada da las
 autoritads cumpetentas. En cas da differenzas decida la direcziun da
 l'instituziun d'execuziun;
+b) la part restanta da l'indemnisaziun da lavur vegn messa sin il conto liber.
 1
 
-1-1-2010
+Art. 83
+Dabuns ed effects persunals da persunas collocadas mortas van – suenter Utilisaziun dal
+dabun en cas da
+la deducziun dals custs accumulads – a lur ertavlas ed a lur ertavels.
+fugia u da mort
+1
+
+1-1-2012
 
 25
 
 350.510
 
 Ordinaziun davart l'execuziun giudiziala
-b)
-
-Utilisaziun dal
-dabun en cas da
-fugia u da mort
-
-Dunsena
-
-Art. 83
-1
-Dabuns ed effects persunals da persunas collocadas mortas van – suenter
-la deducziun dals custs accumulads – a lur ertavlas ed a lur ertavels.
-2
 Sch'ina persuna collocada na returna betg pli en l'instituziun d'execuziun
 entaifer 2 onns suenter ina fugia u sch'ella na po betg pli vegnir tschiffada
 suenter ina fugia, vegnan ses effects persunals e ses dabun surdads a las
@@ -1447,6 +1441,10 @@ e davart ses dabun.
 3
 Per l'execuziun da mesiras pon ils custs d'execuziun er vegnir cuvrids
 cun dabuns ch'èn vegnids relaschads pervia da fugia u da mort.
+2
+
+Dunsena
+
 Art. 84
 La dunsena vegn fixada da l'uffizi confurm a la glista da dunsena da la cumissiun d'execuziun da chastis da la Svizra orientala. Per persunas collocadas tras in'autoritad tutelara valan las medemas tariffas sco per las persunas en l'execuziun da chastis.
 
@@ -1457,9 +1455,14 @@ Medicaments
 e products
 da giudiment
 
-26
+Trategniment
+en il liber
 
-la part restanta da l'indemnisaziun da lavur vegn messa sin il conto liber.
+Igiena dal corp
+e promoziun
+da la sanadad
+
+26
 
 SANADAD ED ASSISTENZA
 
@@ -1481,24 +1484,23 @@ da l'urin, dal sang e da la spida, tests d'alcohol tras suflar). Sch'il resultat
 dal test è positiv, van ils custs a quint da la persuna collocada.
 1
 
-1-1-2010
+Art. 87
+Tut las persunas collocadas han mintga di il dretg da sa trategnair durant
+almain 1 ura en il liber. Quai vala er per persunas ch'èn vegnidas chastiadas cun mesiras disciplinaras.
+Art. 88
+1
+Las persunas collocadas èn obligadas da tgirar regularmain lur corp.
+
+1-1-2012
 
 Ordinaziun davart l'execuziun giudiziala
 
 350.510
 
-Art. 87
-Tut las persunas collocadas han mintga di il dretg da sa trategnair durant Trategniment
-almain 1 ura en il liber. Quai vala er per persunas ch'èn vegnidas chastia- en il liber
-das cun mesiras disciplinaras.
-Art. 88
-1
-Igiena dal corp
-Las persunas collocadas èn obligadas da tgirar regularmain lur corp.
-e promoziun
-2
-L'instituziun d'execuziun prenda mesiras per promover la sanadad, per da la sanadad
+L'instituziun d'execuziun prenda mesiras per promover la sanadad, per
 evitar ristgas per la sanadad e per la protecziun cunter malsognas transmissiblas. Las persunas collocadas èn obligadas da resguardar l'atgna responsabladad.
+2
+
 Art. 89
 1
 L'assistenza medicinala e psichiatrica è chaussa da las medias e dals me- Assistenza e tracmedicinal
@@ -1529,34 +1531,31 @@ en ina clinica u en in ospital per in tractament staziunar, procura l'institu- e
 u en in ospital
 ziun d'execuziun l'emprim per il consentiment dal post collocant. En cas
 urgents procura la direcziun da l'instituziun d'execuziun per l'ospitalisaziun, e quai cun infurmar immediatamain il post collocant.
-1-1-2010
+2
+Persunas che signifitgan in privel per la publicitad u che pudessan fugir
+ston vegnir survegliadas.
+Art. 91
+1
+L'instituziun d'execuziun procura per l'assicuranza da malsauns che la Assicuranzas
+lescha prescriva per las persunas collocadas e procura per la garanzia tras
+l'assicuranza en cas d'accidents.
+1-1-2012
 
 27
 
 350.510
 
 Ordinaziun davart l'execuziun giudiziala
-Persunas che signifitgan in privel per la publicitad u che pudessan fugir
-ston vegnir survegliadas.
+Per pajar las contribuziuns da l'assicuranza da malsauns e da l'assicuranza cunter accidents è responsabla la persuna collocada. Il medem vala per
+l'assicuranza per vegls e survivents (AVS) sco er per l'assicuranza d'invaliditad (AI).
 
 2
-
-Assicuranzas
 
 Cussegliaziun
 sociala
 
 Assistenza
 spirituala
-
-Art. 91
-L'instituziun d'execuziun procura per l'assicuranza da malsauns che la
-lescha prescriva per las persunas collocadas e procura per la garanzia tras
-l'assicuranza en cas d'accidents.
-2
-Per pajar las contribuziuns da l'assicuranza da malsauns e da l'assicuranza cunter accidents è responsabla la persuna collocada. Il medem vala per
-l'assicuranza per vegls e survivents (AVS) sco er per l'assicuranza d'invaliditad (AI).
-1
 
 Art. 92
 La cussegliaziun sociala da las persunas collocadas vegn garantida tras il
@@ -1576,6 +1575,10 @@ al dumber da las visitas admissiblas. Els han per regla lieu senza surveglianza.
 5.
 En general
 
+Cudeschs,
+gasettas,
+abunaments
+
 28
 
 ORGANISAZIUN DAL TEMP LIBER
@@ -1590,20 +1593,20 @@ ina relaziun adequata cun l'indemnisaziun da lavur.
 3
 Ils detagls davart l'organisaziun dal temp liber vegnan reglads en l'urden
 da chasa ed en las directivas dals stabiliments per l'execuziun giudiziala.
+Art. 95
+L'instituziun d'execuziun metta a disposiziun a las persunas collocadas
+ina schelta da cudeschs e da gasettas.
+2
+Cun il consentiment da l'instituziun d'execuziun pon las persunas collocadas acquistar cudeschs sin agens custs, en spezial meds d'instrucziun e
+litteratura spezialisada. Il medem vala per abunaments da gasettas u da re1
 
-1-1-2010
+1-1-2012
 
 Ordinaziun davart l'execuziun giudiziala
 
 350.510
 
-Art. 95
-1
-L'instituziun d'execuziun metta a disposiziun a las persunas collocadas Cudeschs, gasettas, abunaments
-ina schelta da cudeschs e da gasettas.
-2
-Cun il consentiment da l'instituziun d'execuziun pon las persunas collocadas acquistar cudeschs sin agens custs, en spezial meds d'instrucziun e
-litteratura spezialisada. Il medem vala per abunaments da gasettas u da revistas; en quest connex sto la consegna vegnir fatga directamain tras la
+vistas; en quest connex sto la consegna vegnir fatga directamain tras la
 chasa editura.
 3
 Igl è scumandà d'acquistar, da posseder e da dar vinavant cudeschs, gasettas e revistas, sche lur cuntegn cuntrafa a prescripziuns legalas. L'instituziun d'execuziun po far controllas da tut temp.
@@ -1638,26 +1641,9 @@ persunas collocadas e collavuraturas u collavuraturs da l'instituziun d'execuziu
 La direcziun da l'instituziun d'execuziun po permetter excepziuns, sche
 quai è en l'interess da las persunas collocadas pertutgadas e cumpatibel
 cun l'execuziun da chastis.
-
-1-1-2010
-
-29
-
-350.510
-
-Traffic postal
-
-Telefon
-
-Visitas
-
-30
-
-Ordinaziun davart l'execuziun giudiziala
-
 Art. 98
 1
-En in rom adequat èsi permess da retschaiver e da trametter brevs. La
+En in rom adequat èsi permess da retschaiver e da trametter brevs. La Traffic postal
 posta che entra e che sorta è suttamessa a la controlla da l'instituziun
 d'execuziun.
 2
@@ -1667,10 +1653,25 @@ menziunà nagut en las brevs.
 3
 Spediziuns postalas che entran e ch'èn bunas d'avair ina influenza sin la
 retschavidra u sin il retschavider, uschia che quella u quel periclitescha
+
+1-1-2012
+
+29
+
+350.510
+
+Ordinaziun davart l'execuziun giudiziala
 l'urden e la segirezza en l'instituziun d'execuziun, vegnan tramessas enavos a la speditura u al speditur.
 4
 La persuna collocada dastga retschaiver e trametter posta da pachets tenor las directivas da la direcziun da l'instituziun d'execuziun. Pachets che
 entran e che sortan èn suttamess a la controlla.
+
+Telefon
+
+Visitas
+
+30
+
 Art. 99
 Discurs da telefon vegnan permess a las persunas collocadas tenor las directivas da la direcziun da l'instituziun d'execuziun. Ils discurs pon vegnir
 survegliads.
@@ -1695,12 +1696,6 @@ d'execuziun.
 6
 En ils locals da visita pon esser preschents collavuraturas e collavuraturs
 da l'instituziun d'execuziun. Ils discurs ston esser chapaivels e ston per
-1-1-2010
-
-Ordinaziun davart l'execuziun giudiziala
-
-350.510
-
 regla vegnir manads en ina lingua che las collavuraturas e ch'ils collavuraturs da l'instituziun d'execuziun chapeschan. En cas da basegn po la direcziun da l'instituziun d'execuziun engaschar interpretas ed interprets.
 7
 Sch'ina visitadra u sch'in visitader sa cumporta en moda maldeschenta u
@@ -1710,7 +1705,13 @@ visita, far ina perquisiziun corporala externa tar la visitadra u tar il visitad
 8
 Persunas che han cuntrafatg repetidamain a las prescripziuns da visita u
 che pericliteschan considerablamain en autra moda la segirezza e l'urden
-da l'instituziun d'execuziun pon vegnir exclusas da la visita per maximalmain 3 mais, en cas da repetiziun permanentamain. L'exclusiun permanenta na vala betg per la conjugala u per il conjugal, per la partenaria u
+da l'instituziun d'execuziun pon vegnir exclusas da la visita per maximal1-1-2012
+
+Ordinaziun davart l'execuziun giudiziala
+
+350.510
+
+main 3 mais, en cas da repetiziun permanentamain. L'exclusiun permanenta na vala betg per la conjugala u per il conjugal, per la partenaria u
 per il partenari da vita, per ils uffants, per ils geniturs e per ils fragliuns.
 Art. 101
 Las persunas collocadas han il dretg d'eleger e da votar. Ellas ston procu- Dretg d'eleger
@@ -1737,21 +1738,34 @@ multa deducida da la part da l'indemnisaziun da lavur ch'è previsa per il da
 disciplinaras
 pajament en daner blut u per las cumpras. Fin che la multa n'è betg pajada 1. multa
 cumplainamain, na vegnan pajadas naginas summas en daner blut a la persuna collocada, cun resalva da la summa minimala ch'è necessaria per cuvrir expensas indispensablas u per cumprar artitgels urgentamain necessaris.
+2
+Las multas disciplinaras van en in fond che sustegna persunas arrestadas
+u relaschadas.
+Art. 104
+1
+L'arrest vegn exequì en las cellas da l'instituziun d'execuziun ch'èn desti- 2. arrest
+nadas a quest intent; questas cellas disponan sulettamain d'ina pussaivladad da durmir sco er da las installaziuns indispensablas per l'igiena. La
+cella dastga vegnir bandunada mo per il trategniment en il liber.
+2
+Durant l'arrest è la persuna collocada exclusa da la lavur, d'activitads da
+temp liber, d'occurrenzas e da las cumpras. Ella na dastga betg fimar e na
+survegn ni visitas ni congedi. Ella na survegn nagins cudeschs e naginas
 
 1) DG 350.500
 
-1-1-2010
+1-1-2012
 
 31
 
 350.510
 
 Ordinaziun davart l'execuziun giudiziala
-Las multas disciplinaras van en in fond che sustegna persunas arrestadas
-u relaschadas.
-2
-
-2. arrest
+gasettas e na dastga ni scriver ni retschaiver brevs. Resalvà resta il traffic
+cun autoritads sco er cun la represchentanta u cun il represchentant legal.
+3
+La direcziun da l'instituziun d'execuziun po prevair facilitaziuns per
+l'execuziun da l'arrest. Sche motivs spezials, cunzunt motivs da la sanadad, pretendan quai, po l'arrest vegnir exequì en ina cella normala cun in
+equipament reducì.
 
 3. transferiment
 per l'execuziun
@@ -1764,20 +1778,6 @@ Surannaziun
 
 32
 
-Art. 104
-1
-L'arrest vegn exequì en las cellas da l'instituziun d'execuziun ch'èn destinadas a quest intent; questas cellas disponan sulettamain d'ina pussaivladad da durmir sco er da las installaziuns indispensablas per l'igiena. La
-cella dastga vegnir bandunada mo per il trategniment en il liber.
-2
-Durant l'arrest è la persuna collocada exclusa da la lavur, d'activitads da
-temp liber, d'occurrenzas e da las cumpras. Ella na dastga betg fimar e na
-survegn ni visitas ni congedi. Ella na survegn nagins cudeschs e naginas
-gasettas e na dastga ni scriver ni retschaiver brevs. Resalvà resta il traffic
-cun autoritads sco er cun la represchentanta u cun il represchentant legal.
-3
-La direcziun da l'instituziun d'execuziun po prevair facilitaziuns per
-l'execuziun da l'arrest. Sche motivs spezials, cunzunt motivs da la sanadad, pretendan quai, po l'arrest vegnir exequì en ina cella normala cun in
-equipament reducì.
 Art. 105
 Per l'execuziun da l'arrest pon persunas collocadas en la mesa-praschunia,
 en la lavur en l'externat u en l'execuziun da mesiras per persunas giuvnas
@@ -1801,22 +1801,20 @@ En cas da delicts disciplinars grevs vegn infurmada l'autoritad collocanta.
 Art. 107
 La persecuziun d'in delict disciplinar surannescha 6 mais suenter ch'el è
 vegnì commess. Durant ina fugia è suspendida la surannaziun.
-
-1
-
-1-1-2010
-
-Ordinaziun davart l'execuziun giudiziala
-
-350.510
-
 2
 Il delict disciplinar na po betg pli vegnir chastià, sch'igl è passà 1 onn
 dapi ch'el è vegnì commess.
 3
 L'execuziun d'ina mesira disciplinara surannescha suenter 6 mais.
+1
+
+1-1-2012
+
+Ordinaziun davart l'execuziun giudiziala
 
 IV.
+
+350.510
 
 Arrest d'inquisiziun, da segirezza e d'extradiziun
 
@@ -1857,20 +1855,20 @@ en l'alinea 2.
 Art. 111
 1
 La glista dals effects persunals, che la polizia ha fatg a chaschun da la Effects persunals
-collocaziun, sto vegnir controllada. Suenter la controlla sto ina copia ve1) DG 350.500
+collocaziun, sto vegnir controllada. Suenter la controlla sto ina copia vegnir tramessa immediatamain ensemen cun la decisiun da collocaziun al
+post collocant tenor l'artitgel 110 da questa ordinaziun.
+2
+A las persunas arrestadas vegnan surlaschads la vestgadira, la vestgadira
+sut ed artitgels da tualetta, sin giavisch er cliniez purtà ed uras purtadas.
+1) DG 350.500
 
-1-1-2010
+1-1-2012
 
 33
 
 350.510
 
 Ordinaziun davart l'execuziun giudiziala
-gnir tramessa immediatamain ensemen cun la decisiun da collocaziun al
-post collocant tenor l'artitgel 110 da questa ordinaziun.
-2
-A las persunas arrestadas vegnan surlaschads la vestgadira, la vestgadira
-sut ed artitgels da tualetta, sin giavisch er cliniez purtà ed uras purtadas.
 Sin la glista dals effects persunals ston ellas confermar en scrit che quests
 effects persunals las sajan vegnids surlaschads.
 
@@ -1918,21 +1916,20 @@ Sche las persunas arrestadas na sa trategnan betg en in stabiliment per
 l'execuziun giudiziala u en ina instituziun medicinala, mabain en in'autra
 instituziun d'execuziun, procura la media u il medi dal lieu per l'assistenza
 medicinala e la spirituala u il spiritual dal lieu per l'assistenza spirituala.
+3
+L'assistenza medicinala e spirituala sto avair lieu en cunvegnientscha cun
+il post collocant.
 1
 
 1) DG 350.000
 
 34
 
-1-1-2010
+1-1-2012
 
 Ordinaziun davart l'execuziun giudiziala
 
 350.510
-
-3
-L'assistenza medicinala e spirituala sto avair lieu en cunvegnientscha cun
-il post collocant.
 
 Art. 116
 1
@@ -1975,7 +1972,7 @@ qua sutvart sco suonda:
 2) CUL 1974, 670; CUL 1995, 3283; FUC 2001, 722; FUC 2007, 1052
 3) FUC 2006, 5085
 
-1-1-2010
+1-1-2012
 
 35
 
@@ -2018,7 +2015,7 @@ o) relaschar cundiziunadamain il giuvenil or da la privaziun da la libertad (art
 
 36
 
-1-1-2010
+1-1-2012
 
 Ordinaziun davart l'execuziun giudiziala
 
@@ -2031,6 +2028,6 @@ l'execuziun giudiziala en il chantun Grischun 2).
 1) 1. da schaner 2010
 2) DG 350.500
 
-1-1-2010
+1-1-2012
 
 37

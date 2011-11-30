@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.510"
 title: "Verordnung über den Justizvollzug im Kanton Graubünden"
 lang: "it"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/51917/it"
+version: "2011-12-01"
+source: "https://www.lexfind.ch/tolv/51922/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9806"
 format: "pdf"
 ---
@@ -57,13 +57,13 @@ condannati con la condizionale o rilasciati con la condizionale
 2) CSC 350.500
 3) RS 311.1
 
-1.1.2010
+1.1.2012
 
 1
 
 350.510
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 e)
 f)
@@ -99,12 +99,17 @@ Le spese per l'esecuzione vengono fatturate al servizio collocante.
 2
 Le spese per la carcerazione di sicurezza e per l'esecuzione anticipata
 delle pene e delle misure vengono fatturate all'autorità esecutiva.
+3 3)
+L'Ufficio dispone della competenza per effettuare tutte le spese
+dell'esecuzione delle pene fuori Cantone e dell'esecuzione stazionaria
+delle misure.
 Art. 5
-L'Uffcio è in particolare competente per le seguenti decisioni di
+2
+L'Ufficio è in particolare competente per le seguenti decisioni di
 esecuzione:
-a) determinazione del luogo dell'esecuzione (art. 16 e 18 LEG 3)) o del
+a) determinazione del luogo dell'esecuzione (art. 16 e 18 LEG 4)) o del
 servizio d'esecuzione;
-b) interruzione del lavoro di utilità pubblica (art. 39 CP 4));
+b) interruzione del lavoro di utilità pubblica (art. 39 CP 5));
 c) concessione della liberazione condizionale e definitiva da una misura
 terapeutica stazionaria, secondo l'articolo 59 - 61 CP (art. 62 e 62b
 CP);
@@ -112,34 +117,34 @@ d) soppressione di misure stazionarie (art. 62c CP);
 e) disposizione del trattamento stazionario se necessario per dare inizio
 al trattamento ambulatoriale (art. 63 cpv. 3 CP);
 f) soppressione del trattamento ambulatoriale (art. 63a CP);
-g) concessione della liberazione condizionale e definitiva
-dall'internamento (art. 64a CP);
-h) esecuzione della pena detentiva in forma di semiprigionia o di
-esecuzione per giorni (art. 77b e art 79 cpv. 2 CP 5));
-2
-
 1) RS 311.01
 2) RS 351.1
-3) CSC 350.500
-4) RS 311.0
+3) Introduzione giusta DG del 15 novembre 2011; entrata in vigore il 1° dicembre
+
+2011
+4) CSC 350.500
 5) RS 311.0
 
 2
 
-1.1.2010
+1.1.2012
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 350.510
 
-i)
+g)
 
-concessione della liberazione condizionale dall'esecuzione della pena
+concessione della liberazione condizionale e definitiva
+dall'internamento (art. 64a CP);
+h) esecuzione della pena detentiva in forma di semiprigionia o di
+esecuzione per giorni (art. 77b e art 79 cpv. 2 CP 1));
+i) concessione della liberazione condizionale dall'esecuzione della pena
 (art. 86 CP);
 j) determinazione del periodo di prova e norme di condotta in caso di
 liberazione con la condizionale dall'esecuzione delle pene e
 dall'esecuzione delle misure stazionarie (art. 87 CP);
-k) interruzione dell'esecuzione (art. 90 e 92 CP e art. 19 LEG 1));
+k) interruzione dell'esecuzione (art. 90 e 92 CP e art. 19 LEG 2));
 l) sospensione della pena (art. 9 dell'ordinanza sul Codice penale e sul
 Codice penale militare);
 m) determinazione dell'idoneità alla detenzione (art. 17 LEG);
@@ -152,12 +157,13 @@ stata delegata all'istituzione d'esecuzione;
 p) disposizione di misure di sicurezza (art. 20 LEG);
 q) determinazione della partecipazione alle spese d'esecuzione (art. 7 e 8
 LEG).
+
 Art. 6
 L'Ufficio inoltra ai tribunali e alle autorità di perseguimento penale Proposte
 d'esecuzione
 competenti delle proposte in particolare per le decisioni seguenti:
 a) decisione successiva all'interruzione del lavoro di utilità pubblica
-(art. 39 CP 2));
+(art. 39 CP 3));
 b) protrazione della misura stazionaria (art. 59 cpv. 4 CP e art. 60 cpv. 4
 CP);
 c) ripristino dell'esecuzione della pena del liberato condizionalmente da
@@ -170,25 +176,26 @@ f) protrazione del trattamento ambulatoriale (art. 63 cpv. 4 CP);
 g) decisione successiva alla soppressione del trattamento ambulatoriale
 per mancanza di prospettive di successo o raggiungimento della
 durata massima (art. 63b cpv. 2-5 CP);
-h) protrazione del periodo di prova, dell'assistenza riabilitativa e delle
-norme di condotta per internati liberati condizionalmente, per ovviare
-al rischio che l'autore commetta nuovi reati ai sensi dell'articolo 64
-cpv. 1 CP (art. 64a cpv. 2 CP);
-i) modifica della sanzione (art. 65 CP 3));
-1) CSC 350.500
-2) RS 311.0
+
+1) RS 311.0
+2) CSC 350.500
 3) RS 311.0
 
-1.1.2010
+1.1.2012
 
 3
 
 350.510
 
-Ordinanza sull'esecuzione giudiziaria
-j)
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
+h)
 
 protrazione del periodo di prova, dell'assistenza riabilitativa e delle
+norme di condotta per internati liberati condizionalmente, per ovviare
+al rischio che l'autore commetta nuovi reati ai sensi dell'articolo 64
+cpv. 1 CP (art. 64a cpv. 2 CP);
+i) modifica della sanzione (art. 65 CP 1));
+j) protrazione del periodo di prova, dell'assistenza riabilitativa e delle
 norme di condotta per internati liberati condizionalmente, che hanno
 commesso reati ai sensi dell'articolo 64 cpv. 1 CP (art. 87 cpv. 3 CP);
 k) ripristino dell'esecuzione della pena del liberato condizionalmente
@@ -200,7 +207,7 @@ m) allentamenti dell'esecuzione durante l'esecuzione delle pene e
 l'esecuzione delle misure stazionarie, la cui espiazione è iniziata
 anticipatamente;
 n) soppressione e modifica delle misure di protezione (art. 12 segg.
-DPMin 1));
+DPMin 2));
 o) liberazione condizionale dalla privazione della libertà (art. 27 segg.
 DPMin).
 
@@ -228,20 +235,22 @@ per:
 a) la consulenza a persone che esercitano violenza;
 b) il reclutamento, l'istruzione e l'accompagnamento di collaboratori
 volontari che assistono condannati e detenuti. I volontari assistono le
-persone loro affidate a titolo onorifico. Le spese in contanti possono
-essere indennizzate.
 
-1) RS 311.1
+1) RS 311.0
+2) RS 311.1
 
 4
 
-1.1.2010
+1.1.2012
 
-Ordinanza sull'esecuzione giudiziaria
-
-3.
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 350.510
+
+persone loro affidate a titolo onorifico. Le spese in contanti possono
+essere indennizzate.
+
+3.
 
 PENITENZIARI NEL CANTONE DEI GRIGIONI
 
@@ -289,21 +298,17 @@ b) l'esecuzione di pene in forma di semiprigionia e l'esecuzione per
 giorni e lavoro in esternato;
 c) la privazione della libertà a fini assistenziali;
 d) la detenzione amministrativa in materia di diritto degli stranieri.
-3
-Vengono collocati in particolare:
-a) persone collocate per l'esecuzione di una pena detentiva;
-1.1.2010
+1.1.2012
 
 5
 
 350.510
 
-Ordinanza sull'esecuzione giudiziaria
-b)
-c)
-
-condannati all'internamento;
-condannati all'esecuzione di misure stazionarie, fino a quando non vi
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
+Vengono collocati in particolare:
+a) persone collocate per l'esecuzione di una pena detentiva;
+b) condannati all'internamento;
+c) condannati all'esecuzione di misure stazionarie, fino a quando non vi
 è la possibilità di un collocamento in un'istituzione adeguata;
 d) persone in carcerazione preliminare, in vista del rinvio forzato e
 cautelativa;
@@ -312,6 +317,7 @@ permanenza deve di regola essere soltanto di breve durata.
 4
 È fatta salva l'esecuzione di misure penali in base al Concordato, per
 quanto il penitenziario sia adatto a questo tipo di esecuzione.
+3
 
 Disposizioni
 applicabili
@@ -366,11 +372,10 @@ fosse stato commesso in Svizzera.
 
 Art. 15
 L'Ufficio comunica in particolare:
-a) all'autorità cantonale competente per l'emissione di documenti
-d'identità, il deposito e l'annullamento del documento d'identità di
-1.1.2010
+1.1.2012
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
+a)
 
 b)
 
@@ -380,6 +385,8 @@ d)
 
 350.510
 
+all'autorità cantonale competente per l'emissione di documenti
+d'identità, il deposito e l'annullamento del documento d'identità di
 cittadini svizzeri soggetti all'esecuzione di pene e di misure
 stazionarie;
 al RIPOL (sistema di ricerca informatizzato di polizia) il passaggio a
@@ -428,14 +435,13 @@ Art. 19
 Il rapporto tra Ufficio, condannato e istituzione datrice di lavoro viene Modalità
 dell'esecuzione
 disciplinato in una convenzione.
-
-1.1.2010
+1.1.2012
 
 7
 
 350.510
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 L'istituzione datrice di lavoro presenta rapporto sulle ore di lavoro
 prestate. Essa notifica all'Ufficio irregolarità e problemi nello svolgimento
 del lavoro.
@@ -497,9 +503,9 @@ l'istituzione datrice di lavoro;
 
 8
 
-1.1.2010
+1.1.2012
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 350.510
 
@@ -561,13 +567,13 @@ contanti all'inizio dell'espiazione della pena.
 2
 L'Ufficio stabilisce l'importo del contributo alle spese di vitto e alloggio
 e dell'anticipo in contanti.
-1.1.2010
+1.1.2012
 
 9
 
 350.510
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 Su domanda del condannato, l'Ufficio può esentarlo del tutto o in parte
 dal pagamento del contributo alle spese di vitto e alloggio e dalla
 prestazione dell'anticipo se:
@@ -582,8 +588,8 @@ Regolamentazioni 1 Per l'ammissione all'esecuzione per giorni e alla semiprigion
 comuni
 determinante la durata della pena senza condizionale o della pena unica
 1. Durata
-pronunciata dall'autorità giudiziaria.
 determinante
+pronunciata dall'autorità giudiziaria.
 della pena
 2
 La carcerazione preventiva e di sicurezza, nonché la pena scontata
@@ -637,9 +643,9 @@ in un'istituzione d'esecuzione aperta.
 
 10
 
-1.1.2010
+1.1.2012
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 350.510
 
@@ -663,18 +669,17 @@ Avvio dell'esecuzione
 Art. 33
 Se il condannato presenta domanda di espiare la pena sotto forma di Condannati in
 esecuzione per giorni, la decisione spetta all'Ufficio. Quest'ultimo libertà
-1. Regolamenta
-stabilisce la data d'inizio, nonché le date dei singoli periodi d'esecuzione e zione per
-l'esecuzione per
+1.
+stabilisce la data d'inizio, nonché le date dei singoli periodi d'esecuzione e Regolamentazione per
 determina il luogo d'esecuzione.
+l'esecuzione per
 giorni
+
 Art. 34
 1
-Se un condannato vuole scontare la pena in regime di semiprigionia, 2. Regolamenta
-per la
-deve presentare una domanda entro il termine impostogli. Egli deve zione
-semiprigionia
-inoltrare una conferma del datore di lavoro, un certificato attestante
+Se un condannato vuole scontare la pena in regime di semiprigionia, 2.
+deve presentare una domanda entro il termine impostogli. Egli deve Regolamentazione per la
+inoltrare una conferma del datore di lavoro, un certificato attestante semiprigionia
 un'attività lucrativa indipendente o un attestato di formazione, indicando il
 luogo di lavoro o il nome dell'istituto di formazione, nonché gli orari di
 lavoro o delle lezioni.
@@ -693,7 +698,7 @@ Il condannato è tenuto ad attenersi alle direttive conformemente
 all'autorizzazione, nonché alle regolamentazioni interne dell'istituzione di
 esecuzione.
 
-1.1.2010
+1.1.2012
 
 11
 
@@ -707,7 +712,7 @@ chiuso
 accompagnamento da parte della
 polizia
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 Art. 35
 1
@@ -770,9 +775,9 @@ mandato d'esecuzione provvisto dei principali dati dell'esecuzione, nonché
 una copia della sentenza motivata, eventuali perizie psichiatriche e le altre
 informazioni necessarie all'esecuzione.
 
-1.1.2010
+1.1.2012
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 C.
 
@@ -804,11 +809,11 @@ All'inizio dell'espiazione della pena, il condannato deve comprovare di Semiprig
 Comprova del
 soddisfare i presupposti dell'articolo 26 capoverso 1 lettera c della 1.
 posto di lavoro al
-presente ordinanza.
 momento
+presente ordinanza.
 dell'inizio
-
 dell'espiazione
+
 Art. 43
 1
 Il congedo e l'uscita vengono autorizzati in base alle direttive della 2. Congedi e
@@ -834,13 +839,13 @@ b) rifiuta di versare l'anticipo in contanti o di pagare il contributo alle
 spese di vitto e alloggio o
 1) CSC 350.500
 
-1.1.2010
+1.1.2012
 
 13
 
 350.510
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 c)
 
 commette una grave infrazione disciplinare conformemente
@@ -904,9 +909,9 @@ dall'occupazione al di fuori dell'istituzione d'esecuzione.
 
 14
 
-1.1.2010
+1.1.2012
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 350.510
 
@@ -960,7 +965,7 @@ legali.
 
 1) CSC 350.500
 
-1.1.2010
+1.1.2012
 
 15
 
@@ -984,7 +989,7 @@ d'informazione
 
 16
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 Art. 50
 1
@@ -1031,9 +1036,9 @@ Le istituzioni d'esecuzione informano immediatamente e di propria
 iniziativa l'autorità collocante circa avvenimenti straordinari che
 concernono il collocato.
 
-1.1.2010
+1.1.2012
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 350.510
 
@@ -1092,7 +1097,7 @@ d'esecuzione.
 1) RS 311.0
 2) RS 311.0
 
-1.1.2010
+1.1.2012
 
 17
 
@@ -1109,7 +1114,7 @@ d'esecuzione
 2.
 Regolamentazione dell'esecuzione
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 Art. 55
 1
@@ -1162,9 +1167,9 @@ nonché a presentare rapporto all'Ufficio.
 
 18
 
-1.1.2010
+1.1.2012
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 350.510
 
@@ -1220,13 +1225,13 @@ c) al raggiungimento o al mancato raggiungimento degli obiettivi della
 terapia o del trattamento;
 d) ai cambiamenti constatati;
 e) alla valutazione del pericolo di recidiva;
-1.1.2010
+1.1.2012
 
 19
 
 350.510
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 f) alla necessità di continuare la terapia.
 3
 Il terapeuta e l'istituzione per l'esecuzione delle misure possono
@@ -1291,9 +1296,9 @@ e) rifiuta il trattamento.
 
 20
 
-1.1.2010
+1.1.2012
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 350.510
 
@@ -1349,13 +1354,13 @@ quanto ciò sia conciliabile con le esigenze di ordine e sicurezza
 1) RS 311.0
 2) CSC 350.500
 
-1.1.2010
+1.1.2012
 
 21
 
 350.510
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 nell'istituzione d'esecuzione e non sia in contraddizione con l'obiettivo
 dell'esecuzione.
 2
@@ -1415,9 +1420,9 @@ consultare il medico dell'istituzione d'esecuzione.
 
 22
 
-1.1.2010
+1.1.2012
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 350.510
 
@@ -1468,7 +1473,7 @@ m) le visite e l'utilizzo del telefono;
 n) l'uscita dall'istituzione per svolgere un'attività esterna e l'impiego
 della retribuzione.
 
-1.1.2010
+1.1.2012
 
 23
 
@@ -1479,7 +1484,7 @@ comportamento
 
 Colloqui
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 Art. 77
 1
@@ -1544,9 +1549,9 @@ d'esecuzione. Si mira allo svolgimento di apprendistati, formazioni
 
 24
 
-1.1.2010
+1.1.2012
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 350.510
 
@@ -1601,13 +1606,13 @@ anni oppure non può più essere catturato, i suoi effetti e il credito, per
 quanto lo stesso non debba essere usato per coprire i danni causati,
 vengono consegnati ai parenti prossimi. Se non si conoscono parenti, ne
 dispone la direzione dell'Ufficio.
-1.1.2010
+1.1.2012
 
 25
 
 350.510
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 In caso di esecuzione di misure, i crediti lasciati in seguito a fuga o
 decesso devono essere utilizzati anche per coprire le spese d'esecuzione.
 
@@ -1681,9 +1686,9 @@ dell'istituzione d'esecuzione. In caso di necessità questi inviano il
 collocato da un medico e/o terapeuta specialista.
 1
 
-1.1.2010
+1.1.2012
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 350.510
 
@@ -1738,7 +1743,7 @@ prestazioni volte alla preparazione alla vita in libertà. D'intesa con
 l'Ufficio, in casi speciali ci si può anche avvalere della collaborazione di
 altre persone.
 
-1.1.2010
+1.1.2012
 
 27
 
@@ -1747,7 +1752,7 @@ altre persone.
 Assistenza
 spirituale
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 Art. 93
 1
@@ -1819,9 +1824,9 @@ supporti informatici o al contatto con il mondo esterno, nonché supporti
 dati il cui contenuto non è conforme alle prescrizioni legali o che
 pregiudica la sicurezza e l'ordine nell'istituzione d'esecuzione.
 
-1.1.2010
+1.1.2012
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 350.510
 
@@ -1877,13 +1882,13 @@ I visitatori devono legittimarsi.
 3
 Gli adolescenti e i bambini sono ammessi soltanto su richiesta del
 collocato e solo se sono accompagnati da adulti. La visita di ex detenuti
-1.1.2010
+1.1.2012
 
 29
 
 350.510
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 può essere negata. Persone il cui contatto con il collocato pregiudica
 notevolmente lo scopo dell'esecuzione, non sono ammesse alla visita.
 4
@@ -1942,9 +1947,9 @@ al massimo della metà della durata originaria.
 
 30
 
-1.1.2010
+1.1.2012
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 350.510
 
@@ -2000,13 +2005,13 @@ La decisione disciplinare viene comunicata per iscritto, munita di una
 breve motivazione e dell'indicazione dei rimedi giuridici, e spiegata al
 collocato in una lingua che conosce. In caso di urgenza la decisione viene
 notificata oralmente e appena possibile confermata per iscritto.
-1.1.2010
+1.1.2012
 
 31
 
 350.510
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 In caso di gravi infrazioni disciplinari viene informata l'autorità
 collocante.
 
@@ -2076,9 +2081,9 @@ b) del giudice competente per la carcerazione
 
 32
 
-1.1.2010
+1.1.2012
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 
 350.510
 
@@ -2135,13 +2140,13 @@ dell'autorità collocante. Questa definisce il numero dei partecipanti,
 nonché il momento e la durata della visita e decide se debba essere
 presente un controllore.
 
-1.1.2010
+1.1.2012
 
 33
 
 350.510
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 Con l'autorizzazione dell'autorità collocante, le persone incarcerate
 possono procurarsi a proprie spese libri, riviste, giornali e materiale per
 un'occupazione in cella, nel rispetto del regolamento interno.
@@ -2203,9 +2208,9 @@ preventivo del 9 dicembre 1974 2) (CSC 350.450)
 
 34
 
-1.1.2010
+1.1.2012
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 2.
 
 350.510
@@ -2250,13 +2255,13 @@ Fino all'entrata in vigore della legge federale di diritto processuale penale Di
 minorile, le seguenti proposte d'esecuzione conformemente all'articolo 7 transitoria
 1) FUC 2006_5085
 
-1.1.2010
+1.1.2012
 
 35
 
 350.510
 
-Ordinanza sull'esecuzione giudiziaria
+Ordinanza sull'esecuzione giudiziaria nel Cantone dei Grigioni
 della presente ordinanza saranno decise dal Servizio di esecuzione e di
 assistenza riabilitativa:
 n) soppressione e sostituzione delle misure protettive (art. 12 segg.
@@ -2275,4 +2280,4 @@ giudiziaria nel Cantone dei Grigioni 3)
 
 36
 
-1.1.2010
+1.1.2012

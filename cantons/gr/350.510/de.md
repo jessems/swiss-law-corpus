@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "350.510"
 title: "Verordnung über den Justizvollzug im Kanton Graubünden"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/51917/de"
+version: "2011-12-01"
+source: "https://www.lexfind.ch/tolv/51922/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9806"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ das Jugendstrafrecht 3);
 2) BR 350.500
 3) SR 311.1
 
-1.01.2010
+1.01.2012
 
 1
 
@@ -83,33 +83,39 @@ Die Kosten für den Vollzug werden der einweisenden Stelle in Rechnung
 gestellt.
 2
 Die Kosten der Sicherheitshaft und des vorzeitigen Straf- und Massnahmenvollzugs werden der Vollzugsbehörde verrechnet.
+3 3)
+Das Amt verfügt über die Kompetenz, sämtliche Ausgaben des ausserkantonalen Strafvollzugs und des stationären Massnahmenvollzugs zu
+tätigen.
 Art. 5
 Das Amt ist insbesondere für folgende Vollzugsentscheide zuständig:
-a) Festlegung des Vollzugsortes (Art. 16 und 18 JVG 3)) oder der vollziehenden Stelle;
-b) Abbruch der gemeinnützigen Arbeit (Art. 39 StGB 4));
+a) Festlegung des Vollzugsortes (Art. 16 und 18 JVG 4)) oder der vollziehenden Stelle;
+b) Abbruch der gemeinnützigen Arbeit (Art. 39 StGB 5));
 c) Gewährung der bedingten und endgültigen Entlassung aus einer stationären therapeutischen Massnahme nach Artikel 59 – 61 StGB
 (Art. 62 und Art. 62b StGB);
 d) Aufhebung von stationären Massnahmen (Art. 62c StGB);
-e) Anordnung des stationären Aufenthalts für Einleitung der ambulanten
-Behandlung (Art. 63 Abs. 3 StGB);
-f) Aufhebung der ambulanten Behandlung (Art. 63a StGB);
-g) Gewährung der bedingten und endgültigen Entlassung aus der Verwahrung (Art. 64a StGB);
 1) SR 311.01
 2) SR 351.1
-3) BR 350.500
-4) SR 311.0
+3) Einfügung gemäss RB vom 15. November 2011; am 1. Dezember 2011 in Kraft
+
+getreten
+4) BR 350.500
+5) SR 311.0
 
 2
 
-1.01.2010
+1.01.2012
 
 Verordnung über den Justizvollzug im Kanton Graubünden
 
 350.510
 
-h)
+e)
 
-Vollzug der Freiheitsstrafe in Form der Halbgefangenschaft oder des
+Anordnung des stationären Aufenthalts für Einleitung der ambulanten
+Behandlung (Art. 63 Abs. 3 StGB);
+f) Aufhebung der ambulanten Behandlung (Art. 63a StGB);
+g) Gewährung der bedingten und endgültigen Entlassung aus der Verwahrung (Art. 64a StGB);
+h) Vollzug der Freiheitsstrafe in Form der Halbgefangenschaft oder des
 tageweisen Vollzuges (Art. 77b und Art. 79 Abs. 2 StGB 1));
 i) Gewährung der bedingten Entlassung aus dem Strafvollzug (Art. 86
 StGB);
@@ -127,7 +133,6 @@ Arbeits- und Wohnexternat, sofern diese Kompetenz nicht an die
 Vollzugseinrichtung delegiert wurde;
 p) Anordnung von sichernden Massnahmen (Art. 20 JVG);
 q) Festlegung der Vollzugskostenbeteiligung (Art. 7 und 8 JVG).
-
 Art. 6
 Das Amt stellt insbesondere für folgende Entscheide Anträge bei den zu- Vollzugsanträge
 ständigen Gerichten und Strafverfolgungsbehörden:
@@ -142,24 +147,27 @@ Abs. 2 bis 5 StGB);
 e) Änderung der stationären therapeutischen Massnahme (Art. 62c
 Abs. 6 StGB);
 f) Verlängerung der ambulanten Behandlung (Art. 63 Abs. 4 StGB);
-g) Folgeentscheid nach Aufhebung der ambulanten Behandlung infolge
-Aussichtslosigkeit oder Erreichen der Höchstdauer (Art. 63b Abs. 2
-bis 5 StGB);
-h) Verlängerung der Probezeit, Bewährungshilfe und Weisungen bei bedingt entlassenen Verwahrten, um Straftaten im Sinne von Artikel 64
-Abs. 1 StGB zu begegnen (Art. 64a Abs. 2 StGB);
+
 1) SR 311.0
 2) BR 350.500
 3) SR 311.0
 
-1.01.2010
+1.01.2012
 
 3
 
 350.510
 
 Verordnung über den Justizvollzug im Kanton Graubünden
-Änderung der Sanktion (Art. 65 StGB 1));
-Verlängerung der Probezeit, Bewährungshilfe und Weisungen bei aus
+g)
+
+Folgeentscheid nach Aufhebung der ambulanten Behandlung infolge
+Aussichtslosigkeit oder Erreichen der Höchstdauer (Art. 63b Abs. 2
+bis 5 StGB);
+h) Verlängerung der Probezeit, Bewährungshilfe und Weisungen bei bedingt entlassenen Verwahrten, um Straftaten im Sinne von Artikel 64
+Abs. 1 StGB zu begegnen (Art. 64a Abs. 2 StGB);
+i) Änderung der Sanktion (Art. 65 StGB 1));
+j) Verlängerung der Probezeit, Bewährungshilfe und Weisungen bei aus
 dem Strafvollzug bedingt Entlassenen, welche eine Straftat im Sinne
 von Artikel 64 Abs. 1 StGB begangen haben (Art. 87 Abs. 3 StGB);
 k) Rückversetzung von bedingt Entlassenen aus dem Strafvollzug (Art.
@@ -171,13 +179,11 @@ Massnahmenvollzug;
 n) Beendigung und Änderung der Schutzmassnahmen (Art. 12 ff.
 JStG 2));
 o) Bedingte Entlassung aus dem Freiheitsentzug (Art. 27 ff. JStG).
-i)
-j)
 
 2.
 Aufgaben
 
-Weitere Aufgaben
+VOLLZUGS- UND BEWÄHRUNGSDIENST
 
 Art. 7
 Dem Vollzugs- und Bewährungsdienst obliegt
@@ -186,34 +192,32 @@ b) die Erstellung von Berichten zuhanden der Strafverfolgungsbehörden
 und Gerichte. Anderen Stellen können Auskünfte erteilt werden,
 wenn diese nachweisen, dass sie von der verhängten Sanktion Kenntnis haben und die Vollzugsinformationen für ihre Aufgabenerfüllung
 erforderlich sind.
+
 Art. 8
-Der Vollzugs- und Bewährungsdienst ist überdies zuständig für:
+Weitere Aufgaben Der Vollzugs- und Bewährungsdienst ist überdies zuständig für:
 a) die Beratung von Gewalt ausübenden Personen;
 b) die Rekrutierung, Instruktion und Begleitung freiwilliger Mitarbeiterinnen und Mitarbeiter zur Betreuung verurteilter und inhaftierter
 Personen. Die freiwilligen Helferinnen und Helfer betreuen die ihnen
 anvertrauten Personen ehrenamtlich. Barauslagen können vergütet
 werden.
-
-3.
-Justizvollzugsanstalten
-
-VOLLZUGS- UND BEWÄHRUNGSDIENST
-
-JUSTIZVOLLZUGSANSTALTEN GRAUBÜNDEN
-
-Art. 9
-Das Amt betreibt die Justizvollzugsanstalt Sennhof in Chur und die Justizvollzugsanstalt Realta in Cazis.
 1) SR 311.0
 2) SR 311.1
 
 4
 
-1.01.2010
+1.01.2012
 
 Verordnung über den Justizvollzug im Kanton Graubünden
 
+3.
+
 350.510
 
+JUSTIZVOLLZUGSANSTALTEN GRAUBÜNDEN
+
+Art. 9
+Das Amt betreibt die Justizvollzugsanstalt Sennhof in Chur und die Justiz- Justizvollzugsanstalten
+vollzugsanstalt Realta in Cazis.
 Art. 10
 1
 Die Justizvollzugsanstalt Sennhof wird als geschlossene Einrichtung ge- JVA Sennhof
@@ -251,22 +255,24 @@ Insbesondere werden aufgenommen:
 a) eingewiesene Personen zum Vollzug einer Freiheitsstrafe;
 b) zu Verwahrung Verurteilte;
 c) zu stationären Massnahmen Verurteilte, bis die Möglichkeit der Einweisung in eine geeignete Institution gegeben ist;
-d) Personen in Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft;
-e) in dringenden Fällen vormundschaftlich Eingewiesene, wobei der
-Aufenthalt in der Regel nur kurz sein darf.
-4
-Vorbehalten bleibt der Vollzug strafrechtlicher Massnahmen nach Massgabe des Konkordates, soweit sich die Justizvollzugsanstalt eignet.
-
-1.01.2010
+1.01.2012
 
 5
 
 350.510
 
+Verordnung über den Justizvollzug im Kanton Graubünden
+d)
+e)
+
+Personen in Vorbereitungs-, Ausschaffungs- und Durchsetzungshaft;
+in dringenden Fällen vormundschaftlich Eingewiesene, wobei der
+Aufenthalt in der Regel nur kurz sein darf.
+4
+Vorbehalten bleibt der Vollzug strafrechtlicher Massnahmen nach Massgabe des Konkordates, soweit sich die Justizvollzugsanstalt eignet.
+
 Anwendbare
 Bestimmungen
-
-Verordnung über den Justizvollzug im Kanton Graubünden
 
 II.
 
@@ -315,18 +321,22 @@ a) der für die Ausweisaustellung im Kanton zuständigen Behörde die
 Ausweishinterlegung und deren Aufhebung von Schweizer Staatsangehörigen im Straf- und stationären Massnahmenvollzug;
 b) dem RIPOL (Polizeifahndungssystem) Vollzugsöffnungen von Personen im Straf- und stationären Massnahmenvollzug, welche wegen
 Begehung eines gemeingefährlichen Delikts verurteilt wurden;
-c) dem kantonalen Kriminaltechnischen Dienst die Löschung des erstellten DNA-Profils, wenn eine Person zum unbedingten Vollzug einer Freiheitsstrafe, einer gemeinnützigen Arbeit, einer persönlichen
-Leistung, einer Massnahme oder einer Schutzmassnahme verurteilt
-wurde;
-d) Dritten auf schriftliches Gesuch hin die Vollzugsöffnungen gegenüber
-Straftätern.
-1.01.2010
+1.01.2012
 
 Verordnung über den Justizvollzug im Kanton Graubünden
+c)
+
+d)
 
 3.
 
 350.510
+
+dem kantonalen Kriminaltechnischen Dienst die Löschung des erstellten DNA-Profils, wenn eine Person zum unbedingten Vollzug einer Freiheitsstrafe, einer gemeinnützigen Arbeit, einer persönlichen
+Leistung, einer Massnahme oder einer Schutzmassnahme verurteilt
+wurde;
+Dritten auf schriftliches Gesuch hin die Vollzugsöffnungen gegenüber
+Straftätern.
 
 VORZEITIGER ANTRITT VON STRAFEN UND MASSNAHMEN
 
@@ -362,15 +372,16 @@ Institution wird mit einer Vereinbarung geregelt.
 Die Arbeit gebende Institution erstattet Bericht über die geleisteten Arbeitsstunden. Sie meldet dem Amt Unregelmässigkeiten und Probleme bei
 der Durchführung des Arbeitseinsatzes.
 3
-Die gemeinnützige Arbeit ist unentgeltlich zu leisten. Die verurteilte Person trägt die persönlichen Aufwendungen zur Erbringung der gemeinnützigen Arbeit, namentlich die Auslagen für Arbeitsweg und Verpflegung.
-4
-Hinsichtlich der Rahmenbedingungen für die Durchführung der gemeinnützigen Arbeit finden die Richtlinien der Ostschweizerischen Strafvollzugskommission für den Vollzug von gemeinnütziger Arbeit Anwendung.
-
-1.01.2010
+Die gemeinnützige Arbeit ist unentgeltlich zu leisten. Die verurteilte Person trägt die persönlichen Aufwendungen zur Erbringung der gemein1.01.2012
 
 7
 
 350.510
+
+Verordnung über den Justizvollzug im Kanton Graubünden
+nützigen Arbeit, namentlich die Auslagen für Arbeitsweg und Verpflegung.
+4
+Hinsichtlich der Rahmenbedingungen für die Durchführung der gemeinnützigen Arbeit finden die Richtlinien der Ostschweizerischen Strafvollzugskommission für den Vollzug von gemeinnütziger Arbeit Anwendung.
 
 Einsatzbereich
 
@@ -381,10 +392,6 @@ Vollzugsregelung
 Sistierung
 
 Abbruch
-
-Beendigung
-
-Verordnung über den Justizvollzug im Kanton Graubünden
 
 Art. 20
 Als gemeinnützige Arbeit im Sinne von Artikel 37 Absatz 2 StGB 1) gilt
@@ -418,17 +425,19 @@ e) sich länger als sechs Monate in Untersuchungshaft befindet.
 2
 Das Amt teilt den Abbruch der gemeinnützigen Arbeit unter Angabe der
 Gründe und der geleisteten Anzahl Stunden gemeinnütziger Arbeit dem
-Gericht oder der Behörde mit, welche die gemeinnützige Arbeit angeordnet hat.
-Art. 24
-Der Abschluss des Arbeitseinsatzes wird der verurteilten Person bestätigt.
-
 1) SR 311.0
 
 8
 
-1.01.2010
+1.01.2012
 
 Verordnung über den Justizvollzug im Kanton Graubünden
+
+350.510
+
+Gericht oder der Behörde mit, welche die gemeinnützige Arbeit angeordnet hat.
+Art. 24
+Der Abschluss des Arbeitseinsatzes wird der verurteilten Person bestätigt.
 
 5.
 
@@ -438,7 +447,7 @@ A.
 
 Vollzugsformen
 
-350.510
+Beendigung
 
 Art. 25
 1
@@ -473,21 +482,28 @@ Das Amt kann die verurteilte Person auf Gesuch hin ganz oder teilweise
 von der Zahlung des Kostgelds und der Leistung des Barvorschusses befreien, wenn:
 a) die ihr verbleibenden Einkünfte das Existenzminimum unterschreiten
 oder
-b) die Erfüllung ihrer gesetzlichen Unterstützungspflichten beeinträchtigt würde.
-Art. 28
-1
-Für die Zulassung zum tageweisen Vollzug und zur Halbgefangenschaft Gemeinsame
-ist die Dauer der von der richterlichen Behörde ausgesprochenen unbe- Regelungen
-1. Massgebliche
-dingten Strafe oder Gesamtstrafe massgebend.
-Strafdauer
-1.01.2010
+
+1.01.2012
 
 9
 
 350.510
 
 Verordnung über den Justizvollzug im Kanton Graubünden
+b)
+
+Gemeinsame
+Regelungen
+1. Massgebliche
+Strafdauer
+
+die Erfüllung ihrer gesetzlichen Unterstützungspflichten beeinträchtigt würde.
+
+Art. 28
+1
+Für die Zulassung zum tageweisen Vollzug und zur Halbgefangenschaft
+ist die Dauer der von der richterlichen Behörde ausgesprochenen unbedingten Strafe oder Gesamtstrafe massgebend.
+2
 Untersuchungs- und Sicherheitshaft und die im vorzeitigen Vollzug oder
 wegen Anrechnung stationären Massnahmenvollzugs erstandene Strafzeit
 werden nicht abgezogen. Vorbehalten bleiben Reststrafen im Sinne von
@@ -495,8 +511,6 @@ Artikel 79 Absatz 1 StGB 1) von weniger als sechs Monaten.
 3
 Mehrere Freiheitsstrafen werden zusammengerechnet und gemeinsam
 vollzogen.
-2
-
 Art. 29
 Wird durch Einbezug einer neuen rechtskräftigen Strafe die für die
 Zulassung der Halbgefangenschaft maximale Strafdauer überschritten,
@@ -522,9 +536,6 @@ Vollzug
 
 1
 
-2. Geschlossener
-Vollzug
-
 Art. 30
 Eine verurteilte Person verbüsst ihre Freiheitsstrafe ganz oder teilweise
 in einer offenen Vollzugseinrichtung, wenn
@@ -533,21 +544,21 @@ b) die beschränkten Aufsichts- und Kontrollmöglichkeiten zur Vermeidung einer 
 2
 Unter denselben Voraussetzungen kann auch die Verwahrung teilweise in
 einer offenen Vollzugseinrichtung verbüsst werden.
-Art. 31
-Als geschlossen werden Vollzugseinrichtungen oder Abteilungen von
-Vollzugseinrichtungen bezeichnet, die auf Grund ihrer Beschaffenheit und
-ihres Betriebs geeignet sind, Fluchten oder Gefahren für Dritte zu verhindern. Kommen andere Vollzugsformen nicht in Frage, werden Freiheitsstrafen und Verwahrungen geschlossen vollzogen.
 
 1) SR 311.0
 
 10
 
-1.01.2010
+1.01.2012
 
 Verordnung über den Justizvollzug im Kanton Graubünden
 
 350.510
 
+Art. 31
+Als geschlossen werden Vollzugseinrichtungen oder Abteilungen von 2. Geschlossener
+Vollzugseinrichtungen bezeichnet, die auf Grund ihrer Beschaffenheit und Vollzug
+ihres Betriebs geeignet sind, Fluchten oder Gefahren für Dritte zu verhindern. Kommen andere Vollzugsformen nicht in Frage, werden Freiheitsstrafen und Verwahrungen geschlossen vollzogen.
 Art. 32
 Das Arbeits- und Wohnexternat sind die Vorstufen der Entlassung aus ei- Arbeits- und
 ner Freiheitsstrafe oder Verwahrung. Sie dienen der schrittweisen Einglie- Wohnexternat
@@ -585,6 +596,13 @@ Art. 35
 Verurteilte Personen, welche die Voraussetzungen für die Zulassung für 3. Offener und
 den tageweisen Vollzug oder der Halbgefangenschaft nicht erfüllen oder geschlossener
 Vollzug
+1.01.2012
+
+11
+
+350.510
+
+Verordnung über den Justizvollzug im Kanton Graubünden
 von diesen Vollzugsmöglichkeiten keinen Gebrauch machen, werden zum
 offenen oder geschlossenen Vollzug der Freiheitsstrafe aufgeboten.
 2
@@ -594,15 +612,10 @@ privater Angelegenheiten verbleibt.
 3
 Es kann auf Gesuch der verurteilten Person den Strafantritt auf einen
 späteren Termin verschieben, wenn dadurch
-1.01.2010
-
-11
-
-350.510
-
-Verordnung über den Justizvollzug im Kanton Graubünden
-a)
-b)
+a) erhebliche Gesundheitsrisiken oder andere erhebliche, nicht wieder
+gutzumachende Nachteile vermieden werden und
+b) weder der Vollzug der Strafe in Frage gestellt noch erhöhte Risiken
+für Dritte entstehen.
 
 4. Verhaftung und
 polizeiliche Zuführung
@@ -610,9 +623,6 @@ polizeiliche Zuführung
 Inhaftierte
 verurteilte
 Personen
-
-Vollzugsauftrag
-und Informationspflicht
 
 Art. 36
 1
@@ -631,45 +641,40 @@ Vollzugseinrichtung versetzt werden kann.
 2
 Verurteilte Personen, die zum Zeitpunkt des Eintritts der Rechtskraft ihres Urteils eine hohe Gefährdung für Dritte bedeuten oder fluchtgefährdet
 sind, verbleiben im geschlossenen Vollzug.
+
 Art. 38
+Vollzugsauftrag
 Das Amt entscheidet, in welcher Vollzugseinrichtung der Vollzug erfolgt.
-2
+und Informations- 2
 Es stellt der mit dem Vollzug beauftragen Vollzugseinrichtung den mit
+pflicht
 den wesentlichen Vollzugsdaten versehenen Vollzugsauftrag sowie eine
 Kopie des begründeten Urteils, vorhandene psychiatrische Gutachten und
 die weiteren, zur Durchführung des Vollzugs erforderlichen Informationen
 zur Verfügung.
 1
 
-C.
-Tageweiser
-Vollzug
-1. Strafantritt
-
-2. Urlaub und
-Ausgang
-
 12
 
-erhebliche Gesundheitsrisiken oder andere erhebliche, nicht wieder
-gutzumachende Nachteile vermieden werden und
-weder der Vollzug der Strafe in Frage gestellt noch erhöhte Risiken
-für Dritte entstehen.
+1.01.2012
+
+Verordnung über den Justizvollzug im Kanton Graubünden
+
+C.
+
+350.510
 
 Durchführung und Beendigung
 
 Art. 39
-Die verurteilte Person hat sich zum Antritt ihrer Strafe oder Vollzugsabschnittes zu dem im Vollzugsauftrag angeführten Termin in der vom Amt
+Die verurteilte Person hat sich zum Antritt ihrer Strafe oder Vollzugsab- Tageweiser
+schnittes zu dem im Vollzugsauftrag angeführten Termin in der vom Amt Vollzug
+1. Strafantritt
 bezeichneten Vollzugseinrichtung einzufinden.
 Art. 40
-Wer eine Freiheitsstrafe im tageweisen Vollzug verbüsst, erhält weder Urlaub noch Ausgang.
-
-1.01.2010
-
-Verordnung über den Justizvollzug im Kanton Graubünden
-
-350.510
-
+Wer eine Freiheitsstrafe im tageweisen Vollzug verbüsst, erhält weder Ur- 2. Urlaub und
+Ausgang
+laub noch Ausgang.
 Art. 41
 Der tageweise Vollzug wird abgebrochen und der Vollzug der Strafe er- 3. Abbruch
 folgt gemäss Artikel 36 Absatz 2 dieser Verordnung, wenn die verurteilte
@@ -702,8 +707,19 @@ a) beim Strafantritt über keine zulässige Beschäftigung verfügt oder
 diese während der Strafverbüssung verliert und nicht innerhalb von
 vierzehn Tagen über eine andere Einsatzmöglichkeit verfügt;
 b) die Leistung des Barvorschusses oder Zahlung des Kostgeldes verweigert oder
-c) ein schweres Disziplinarvergehen gemäss Artikel 37 Absatz 3 des
-Justizvollzugsgesetzes 2) begeht.
+1) BR 350.500
+
+1.01.2012
+
+13
+
+350.510
+
+Verordnung über den Justizvollzug im Kanton Graubünden
+c)
+
+ein schweres Disziplinarvergehen gemäss Artikel 37 Absatz 3 des
+Justizvollzugsgesetzes 1) begeht.
 2
 Die Halbgefangenschaft kann abgebrochen werden, wenn die verurteilte
 Person die Strafe in alkoholisiertem Zustand oder unter Drogeneinfluss
@@ -712,19 +728,10 @@ antritt.
 Wird gegen die verurteilte Person eine Strafuntersuchung wegen eines
 Vergehens oder eines Verbrechens eingeleitet, kann der Vollzug der Halbgefangenschaft sistiert und bei einer Verurteilung abgebrochen werden.
 
-1) BR 350.500
-2) BR 350.500
-
-1.01.2010
-
-13
-
-350.510
-
 Urlaub und
 Ausgang
 
-Verordnung über den Justizvollzug im Kanton Graubünden
+Andere Vollzugslockerungen
 
 Art. 45
 1
@@ -753,32 +760,28 @@ Vollzugseinrichtungen ausgeschlossen.
 Das Departement für Justiz, Sicherheit und Gesundheit ist zuständig, im
 Rahmen der Bundesgesetzgebung versuchsweise andere abweichende
 Vollzugsformen einzuführen.
-
-Andere Vollzugslockerungen
-
 1
 
-Arbeits- und
-Wohnexternat
-1. Zulassung und
-Rahmenbedingungen
-
-1
+1) BR 350.500
 
 14
 
-Art. 47
-Für die Voraussetzungen, Entscheidungskompetenzen und Rahmenbedingungen des Arbeits- und Wohnexternats gelten die Richtlinien der Ostschweizerischen Strafvollzugskommission über die Gewährung des Arbeitsexternats und des Wohnexternats sowie über die Beschäftigung von
-eingewiesenen Personen bei einem privaten Arbeitgeber.
-2
-Persönliche, berufliche und rechtliche Angelegenheiten sind während der
-Arbeitszeit, des Urlaubs oder der Ausgänge zu regeln.
-
-1.01.2010
+1.01.2012
 
 Verordnung über den Justizvollzug im Kanton Graubünden
 
 350.510
+
+Art. 47
+Für die Voraussetzungen, Entscheidungskompetenzen und Rahmenbe- Arbeits- und
+dingungen des Arbeits- und Wohnexternats gelten die Richtlinien der Ost- Wohnexternat
+1. Zulassung und
+schweizerischen Strafvollzugskommission über die Gewährung des Ar- Rahmenbeitsexternats und des Wohnexternats sowie über die Beschäftigung von bedingungen
+eingewiesenen Personen bei einem privaten Arbeitgeber.
+2
+Persönliche, berufliche und rechtliche Angelegenheiten sind während der
+Arbeitszeit, des Urlaubs oder der Ausgänge zu regeln.
+1
 
 Art. 48
 1
@@ -813,7 +816,16 @@ Art. 50
 Die Vollzugseinrichtung macht die eingewiesene Person rechtzeitig vor Bedingte
 dem möglichen Entlassungstermin darauf aufmerksam, dass sie ein Ge- Entlassung
 such um bedingte Entlassung bei der Vollzugsbehörde einreichen kann.
-2
+
+1) BR 350.500
+
+1.01.2012
+
+15
+
+350.510
+
+Verordnung über den Justizvollzug im Kanton Graubünden
 Ein Verzicht auf ein solches Gesuch muss die eingewiesene Person unter
 Angabe der Gründe schriftlich bestätigen. Die Prüfung der bedingten Entlassung wird, auch bei Gesuchsverzicht, von Amtes wegen geprüft.
 3
@@ -822,30 +834,25 @@ Die Leitung der Vollzugseinrichtung hat das Gesuch samt einem Führungsbericht m
 Für die Gewährung der bedingten Entlassung gelten die Richtlinien der
 Ostschweizerischen Strafvollzugskommission betreffend die bedingte
 Entlassung aus dem Strafvollzug.
-1) BR 350.500
-
-1.01.2010
-
-15
-
-350.510
+2
 
 Bewährungshilfe
 bei bedingter
 Entlassung
 
-Verordnung über den Justizvollzug im Kanton Graubünden
+Antragsrecht,
+Führungsberichte
+und Informationspflicht
+
+Gemeingefährliche Straftäterinnen und Straftäter
 
 Art. 51
 Die Anordnung der Bewährungshilfe bei bedingter Entlassung erfolgt gemäss den Richtlinien der Ostschweizerischen Strafvollzugskommission
 über Bewährungshilfe bei bedingter Entlassung.
-
 Art. 52
 1
-Antragsrecht,
-Die Vollzugseinrichtungen können Anträge für Änderungen der VollFührungsberichte zugsmodalitäten stellen.
-und Informations2
-pflicht
+Die Vollzugseinrichtungen können Anträge für Änderungen der Vollzugsmodalitäten stellen.
+2
 Die Vollzugseinrichtungen verfassen im Zusammenhang mit Gesuchen
 um wesentliche Vollzugslockerungen für die entscheidenden Behörden
 oder Gerichte Führungsberichte über die eingewiesene Person.
@@ -860,9 +867,6 @@ e) Erkenntnisse über soziale Strukturen nach einer bedingten Entlassung.
 4
 Die Vollzugseinrichtungen informieren die einweisende Stelle unverzüglich und unaufgefordert über aussergewöhnliche Vorkommnisse, welche
 die eingewiesene Person betreffen.
-
-Gemeingefährliche Straftäterinnen und Straftäter
-
 Art. 53
 1
 Die Feststellung der Gemeingefährlichkeit von Straftäterinnen und Straftätern im Sinne von Artikel 75a Absatz 3 StGB 1) oder von Veränderungen
@@ -872,16 +876,20 @@ und Straftäterinnen.
 2
 Urlaub und andere Vollzugslockerungen werden solchen eingewiesenen
 Personen nur gewährt, wenn davon ausgegangen werden kann, dass
-a) sie nicht mehr gemeingefährlich sind oder
-b) Dritte vor einer verbleibenden Gefahr durch begleitende Massnahmen ausreichend geschützt werden können.
-
 1) SR 311.0
 
 16
 
-1.01.2010
+1.01.2012
 
 Verordnung über den Justizvollzug im Kanton Graubünden
+a)
+b)
+
+350.510
+
+sie nicht mehr gemeingefährlich sind oder
+Dritte vor einer verbleibenden Gefahr durch begleitende Massnahmen ausreichend geschützt werden können.
 
 6.
 
@@ -890,8 +898,6 @@ THERAPEUTISCHE MASSNAHMEN
 A.
 
 Einleitung des Vollzugs
-
-350.510
 
 Art. 54
 1
@@ -929,25 +935,24 @@ Der Vollzug der stationären Massnahmen nach Artikel 59 und Artikel 60 Stationä
 StGB 2) erfolgt in staatlichen Kliniken und Therapieeinrichtungen oder an- Massnahmen
 1. Vollzugseinerkannten privaten Einrichtungen.
 richtungen
-2
-Besteht die Gefahr, dass die verurteilte Person flieht oder weitere Straftaten begeht, wird die Massnahme nach Artikel 59 StGB in einer geschlossenen Einrichtung der Psychiatrie oder des Massnahmenvollzugs
-
 1) SR 311.0
 2) SR 311.0
 
-1.01.2010
+1.01.2012
 
 17
 
 350.510
 
 Verordnung über den Justizvollzug im Kanton Graubünden
+Besteht die Gefahr, dass die verurteilte Person flieht oder weitere Straftaten begeht, wird die Massnahme nach Artikel 59 StGB in einer geschlossenen Einrichtung der Psychiatrie oder des Massnahmenvollzugs
 oder einer geschlossenen Strafanstalt vollzogen, die über ein entsprechendes Behandlungsangebot verfügt.
 3
 Massnahmen nach Artikel 61 StGB 1) an jungen erwachsenen Männern
 werden in einem Massnahmenzentrum für junge Erwachsene vollzogen.
 Junge erwachsene Frauen werden für diese Massnahme in der Regel in die
 Anstalten in Hindelbank oder eine andere, dafür vorgesehene Massnahmenvollzugseinrichtung eingewiesen.
+2
 
 2. Vollzugsregelung
 
@@ -979,19 +984,19 @@ Amt von der Schweigepflicht.
 Art. 59
 Meldet sich die verurteilte Person innert der ihr gesetzten Frist nicht zum
 angeordneten Besprechungs- oder Massnahmeantrittstermin oder ist sie
-unbekannten Aufenthalts, kann das Amt sie zur Aufenthaltsnachforschung
-oder Verhaftung ausschreiben und polizeilich zuführen lassen.
 
 1) SR 311.0
 
 18
 
-1.01.2010
+1.01.2012
 
 Verordnung über den Justizvollzug im Kanton Graubünden
 
 350.510
 
+unbekannten Aufenthalts, kann das Amt sie zur Aufenthaltsnachforschung
+oder Verhaftung ausschreiben und polizeilich zuführen lassen.
 Art. 60
 Für die Durchführung und die Rahmenbedingungen von stationären Vollzug von
 Suchttherapien gelten die Richtlinien der Ostschweizerischen Strafvoll- stationären
@@ -1038,15 +1043,14 @@ Arbeits- und
 rung gewährt.
 Wohnexternat
 2
-Für Voraussetzungen, Entscheidungskompetenzen und Rahmenbedingungen des Wohn- und Arbeitsexternats während des stationären Massnahmenvollzugs gelten die Richtlinien der Ostschweizerischen Strafvollzugskommission über die Gewährung des Arbeitsexternats und des
-
-1.01.2010
+Für Voraussetzungen, Entscheidungskompetenzen und Rahmenbedingungen des Wohn- und Arbeitsexternats während des stationären Massnahmenvollzugs gelten die Richtlinien der Ostschweizerischen Strafvoll1.01.2012
 
 19
 
 350.510
 
 Verordnung über den Justizvollzug im Kanton Graubünden
+zugskommission über die Gewährung des Arbeitsexternats und des
 Wohnexternats sowie über die Beschäftigung von eingewiesenen Personen bei einem privaten Arbeitgeber.
 
 Massnahmeunterbruch
@@ -1095,7 +1099,7 @@ Massnahmen an.
 
 20
 
-1.01.2010
+1.01.2012
 
 Verordnung über den Justizvollzug im Kanton Graubünden
 
@@ -1140,7 +1144,7 @@ Art. 71
 Die Eintretenden werden nach ihrem Gesundheitszustand befragt. Im Be- Eintrittsunterdarfsfall wird die Ärztin beziehungsweise der Arzt oder die Psychiaterin suchung
 beziehungsweise der Psychiater hinzugezogen. Die Konsultation der An-
 
-1.01.2010
+1.01.2012
 
 21
 
@@ -1190,7 +1194,7 @@ gebracht werden. Für die Auszahlung des Arbeitsentgelts auf dem Sperrkonto gilt
 
 22
 
-1.01.2010
+1.01.2012
 
 Verordnung über den Justizvollzug im Kanton Graubünden
 
@@ -1237,7 +1241,7 @@ Erlaubnis verlassen.
 Sie hat ihre Zelle und die ihr von der Vollzugseinrichtung überlassenen
 Sachen in Ordnung zu halten und schonend zu behandeln.
 
-1.01.2010
+1.01.2012
 
 23
 
@@ -1290,19 +1294,20 @@ der Vollzugsmitarbeitenden Folge zu leisten.
 
 24
 
-1.01.2010
+1.01.2012
 
 Verordnung über den Justizvollzug im Kanton Graubünden
 
 350.510
 
 Art. 81
-1
 Die eingewiesene Person wird aufgrund ihres Verhaltens im Vollzug und Qualifikation
 am Arbeitsplatz periodisch qualifiziert. Sie hat das Recht, über ihre Qualifikation Auskunft zu verlangen.
 2
 Die Qualifikation bildet die Grundlage für die Berechnung des Arbeitsentgelts. Sie findet auch bei der Ausgangs- und Urlaubsgewährung sowie
 in Führungsberichten Berücksichtigung.
+1
+
 Art. 82
 1
 Für Ansatz, Bemessung, Verwendung und Auszahlung des Arbeitsent- Verwendung des
@@ -1337,7 +1342,7 @@ bekannt, verfügt die Amtsleitung darüber.
 3
 Beim Vollzug von Massnahmen sind infolge von Flucht oder Tod hinterlassene Guthaben auch zur Deckung der Vollzugskosten heranzuziehen.
 
-1.01.2010
+1.01.2012
 
 25
 
@@ -1406,7 +1411,7 @@ und/oder therapeutischen Fachpersonen.
 In der Regel findet wöchentlich eine Arztvisite in der Vollzugseinrichtung statt. Für den Besuch der Sprechstunde hat sich die eingewiesene
 Person rechtzeitig anzumelden. Bei plötzlicher Erkrankung und bei Unfäl1
 
-1.01.2010
+1.01.2012
 
 Verordnung über den Justizvollzug im Kanton Graubünden
 
@@ -1452,7 +1457,7 @@ zugseinrichtungen oder vom Bewährungsdienst sichergestellt. Erbracht
 werden Leistungen während des Vollzuges und zur Vorbereitung der Entlassung. Im Einvernehmen mit dem Amt können für besondere Anliegen
 auch weitere Personen beigezogen werden.
 
-1.01.2010
+1.01.2012
 
 27
 
@@ -1513,7 +1518,7 @@ Den Besitz und die Benutzung von Radio-, Fernseh-, Tonwiedergabeund EDV-Geräten
 die Bedingungen für die Miete und die private Anschaffung solcher
 Geräte fest.
 
-1.01.2010
+1.01.2012
 
 Verordnung über den Justizvollzug im Kanton Graubünden
 
@@ -1563,7 +1568,7 @@ Art. 100
 Die Eingewiesenen können wöchentlich einen Besuch von Angehörigen Besuche
 oder ihnen sonst nahe stehenden Personen empfangen. Aus Sicherheits-
 
-1.01.2010
+1.01.2012
 
 29
 
@@ -1609,7 +1614,7 @@ Art. 101
 Den Eingewiesenen steht die Ausübung des Wahl- und Stimmrechtes zu.
 Sie haben die Wahl- respektive Abstimmungsunterlagen selbst zu besorgen.
 
-1.01.2010
+1.01.2012
 
 Verordnung über den Justizvollzug im Kanton Graubünden
 
@@ -1656,7 +1661,7 @@ des Arrests vorsehen. Wenn besondere Gründe, insbesondere gesundheitlicher Natu
 
 1) BR 350.500
 
-1.01.2010
+1.01.2012
 
 31
 
@@ -1720,14 +1725,13 @@ Die Durchführung der Auslieferungshaft erfolgt nach den Bestimmungen
 
 32
 
-1.01.2010
+1.01.2012
 
 Verordnung über den Justizvollzug im Kanton Graubünden
 
 350.510
 
 Art. 109
-1
 Die Untersuchungsgefängnisse (Davos, Ilanz, Thusis, Samedan) werden Untersuchungsgefängnisse,
 von der Staatsanwaltschaft betrieben.
 andere Ein2
@@ -1735,6 +1739,8 @@ Die Untersuchungs- und Sicherheitshaft kann auch in anderen Einrich- richtungen
 tungen vollzogen werden. Für den Betrieb ist die jeweilige Vollzugseinrichtung zuständig.
 3
 Die Betreuung der inhaftierten Personen erfolgt in den Justizvollzugsanstalten durch das Anstaltspersonal, an allen anderen Orten durch die Kantonspolizei oder entsprechendes Klinikpersonal.
+1
+
 Art. 110
 1
 Die Aufnahme in den Vollzug von Untersuchungs- und Sicherheitshaft Aufnahme und
@@ -1767,7 +1773,7 @@ Die inhaftierten Personen sind nicht zur Arbeit verpflichtet.
 Die einweisende Stelle kann den inhaftierten Personen eine angemessene
 Beschäftigung in ihrer Zelle oder ihrem Zimmer beziehungsweise beim
 
-1.01.2010
+1.01.2012
 
 33
 
@@ -1823,7 +1829,7 @@ Beschwerden gegen Massnahmen oder gegen das Verhalten von Beamten und Angestellt
 
 34
 
-1.01.2010
+1.01.2012
 
 Verordnung über den Justizvollzug im Kanton Graubünden
 
@@ -1865,7 +1871,7 @@ Bewährungshilfe angeordnet werden; die kantonale Vollzugsbehörde
 besorgt die Weiterleitung an das kantonale Sozialamt sowie die Mel1) AGS 1974, 670; AGS 1995, 3283; KA 2001_722; KA 2007_1052
 2) KA 2006_5085
 
-1.01.2010
+1.01.2012
 
 35
 
@@ -1899,4 +1905,4 @@ Diese Verordnung tritt gleichzeitig mit dem Gesetz über den Justizvollzug 2) im
 
 36
 
-1.01.2010
+1.01.2012
