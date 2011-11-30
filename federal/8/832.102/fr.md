@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867"
 title: "Ordonnance du 27 juin 1995 sur l'assurance-maladie (OAMal)"
 short: "OAMal"
 lang: "fr"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20110801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20110801-fr-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3867_3867_3867/20111201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-3867_3867_3867-20111201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’assurance-maladie
 832.102
 
 (OAMal)
-du 27 juin 1995 (Etat le 1er août 2011)
+du 27 juin 1995 (Etat le 1er décembre 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 81 de la loi fédérale du 6 octobre 2000 sur la partie générale des assurances
@@ -5643,23 +5643,20 @@ doit être soumise au Conseil fédéral au plus tard le 30 juin 2009. La convent
 tarifaire comprend, outre la structure tarifaire uniforme et les modalités d’application
 du tarif, également une proposition commune des partenaires tarifaires sur les mesures d’accompagnement nécessaires lors de l’introduction des forfaits liés aux prestations. A ce titre, ils conviennent notamment des instruments destinés à la surveillance de l’évolution des coûts et du volume des prestations (monitoring), ainsi que des
 mesures de correction.
-3 Les partenaires tarifaires soumettent au Conseil fédéral pour approbation le mon-
+2bis Le monitoring selon l’al. 2 comprend en particulier, par fournisseur de prestations, l’évolution du nombre de cas, des coûts facturés et, dans le cas d’un modèle de
+rémunération de type Diagnosis Related Groups (DRG), l’évolution du Case Mix
+Index (CMI). Le monitoring sur l’ensemble des domaines visés à l’art. 49, al. 1, de
+la loi, y compris les domaines concernés avant et après l’hospitalisation, doit en
+particulier garantir qu’en plus du mécanisme de correction selon l’al. 2ter des mesures de correction supplémentaires puissent être effectuées par les partenaires tarifaires. Si les partenaires tarifaires ne peuvent s’entendre sur un monitoring correspondant, les fournisseurs de prestations transmettent trimestriellement aux assureurs
+les informations nécessaires à cet effet à partir de la date d’introduction selon l’al. 1
+des dispositions transitoires de la modification du 21 décembre 2007 de la loi et
+jusqu’à l’achèvement des mesures de correction. Les assureurs effectuent en com-
 
-tant de la contribution par cas visée à l’art. 59e, au plus tard lors de la première
-demande d’approbation selon l’al. 2.
-
-Disposition finale de la modification du 13 mars 2009350
-En collaboration avec l’OFSP, avec les offices préposés au paiement des rentes et
-avec les représentations suisses à l’étranger compétentes, l’institution commune
-informe les rentiers qui résident dans un des nouveaux Etats membres de la Communauté européenne de l’obligation de s’assurer, dans les trois mois au plus tard
-après l’entrée en vigueur du protocole du 27 mai 2008 relatif à l’extension de
 348
 349
-350
 
 RO 2007 3989
 RO 2008 5097
-RO 2009 1825
 
 83
 
@@ -5667,18 +5664,71 @@ RO 2009 1825
 
 Assurance-maladie
 
-l’accord sur la libre circulation des personnes351, concernant la participation de la
+mun un monitoring et publient semestriellement une évaluation qui sert de base aux
+mesures de correction des partenaires tarifaires.350
+2ter Si, dans le cas d’un modèle de rémunération de type DRG, les partenaires tari-
+
+faires ne peuvent s’entendre sur des mesures de correction uniformes sur le plan
+suisse selon l’al. 2, le fournisseur de prestations doit, dans les deux premières années
+suivant l’introduction du modèle de rémunération, aussi bien en cas d’augmentation
+injustifiée de plus de 2 % du CMI effectif durant l’année de facturation par rapport
+au CMI convenu, que du nombre de cas effectif durant l’année de facturation par
+rapport au nombre de cas pris en compte lors de la fixation par convention du CMI,
+rembourser les recettes supplémentaires l’année suivante d’après la répartition selon
+l’art. 49a de la loi. Les modalités de mise en œuvre sont convenues entre les fournisseurs de prestations et les assureurs. 351
+3 Les partenaires tarifaires soumettent au Conseil fédéral pour approbation le mon-
+
+tant de la contribution par cas visée à l’art. 59e, au plus tard lors de la première
+demande d’approbation selon l’al. 2.
+4 En dérogation aux dispositions finales de la modification du 22 octobre 2008352 de
+
+l’ordonnance du 3 juillet 2002 sur le calcul des coûts et le classement des prestations
+par les hôpitaux, les maisons de naissance et les établissements médico-sociaux dans
+l’assurance-maladie353, en 2012 les coûts d’utilisation des immobilisations seront
+rémunérés, dans le cas d’un modèle de rémunération de type DRG, par un supplément sur les prix de base négociés dans les conventions tarifaires. Le supplément est
+de 10 %.354
+
+Disposition finale de la modification du 13 mars 2009355
+En collaboration avec l’OFSP, avec les offices préposés au paiement des rentes et
+avec les représentations suisses à l’étranger compétentes, l’institution commune
+informe les rentiers qui résident dans un des nouveaux Etats membres de la Communauté européenne de l’obligation de s’assurer, dans les trois mois au plus tard
+après l’entrée en vigueur du protocole du 27 mai 2008 relatif à l’extension de
+l’accord sur la libre circulation des personnes356, concernant la participation de la
 Bulgarie et de la Roumanie, en tant que parties contractantes, à la suite de leur
 adhésion à l’Union européenne. Ces informations valent d’office pour les membres
 de la famille résidant dans un des nouveaux Etats membres de la communauté européenne. La Confédération prend en charge les frais d’information de l’institution
 commune.
+350
+351
+352
+353
+354
+355
+356
 
-Disposition transitoire de la modification du 24 juin 2009352
+84
+
+Introduit par le ch. I de l’O du 2 nov. 2011, en vigueur depuis le 1er déc. 2011
+(RO 2011 5037).
+Introduit par le ch. I de l’O du 2 nov. 2011, en vigueur depuis le 1er déc. 2011
+(RO 2011 5037).
+RO 2008 5105
+RS 832.104
+Introduit par le ch. I de l’O du 2 nov. 2011, en vigueur depuis le 1er déc. 2011
+(RO 2011 5037).
+RO 2009 1825
+RS 0.142.112.681.1
+
+Ordonnance
+
+832.102
+
+Disposition transitoire de la modification du 24 juin 2009357
 Pour les projets pilotes visés à l’art. 36a approuvés avant l’entrée en vigueur de la
 modification du 24 juin 2009, la durée de quatre ans est réduite du temps déjà écoulé
 lors de l’entrée en vigueur de la présente modification.
 
-Dispositions transitoires de la modification du 1er juillet 2009353
+Dispositions transitoires de la modification du 1er juillet 2009358
 1 L’OFSP réexamine si les prix de fabrique des préparations originales inscrites dans
 
 la liste des spécialités entre le 1er janvier 1955 et le 31 décembre 2006, remplissent
@@ -5701,13 +5751,6 @@ en francs suisses.
 4 L’OFSP abaisse le prix de fabrique d’une préparation originale, avec effet au
 
 1er mars 2010, au niveau du prix moyen calculé à l’al. 3, si:
-
-351
-352
-353
-
-84
-
 a.
 
 le prix de fabrique d’une préparation originale dépasse, au 1er octobre 2009
@@ -5719,14 +5762,6 @@ l’entreprise n’a déposé aucune demande au 30 novembre 2009 pour abaisser
 le prix de fabrique, avec effet au 1er mars 2010, à un prix ne dépassant pas
 de 4 % au plus le prix calculé à l’al. 3.
 
-RS 0.142.112.681.1
-RO 2009 3525
-RO 2009 4245
-
-Ordonnance
-
-832.102
-
 5 La baisse du prix prévue à l’al. 4 peut se faire par étapes. Si la baisse porte sur plus
 de 15 % de la valeur initiale, le prix, au 1er mars 2010, sera de 85 % de la valeur
 initiale et il sera abaissé, au 1er janvier 2011, au niveau du prix moyen calculé à
@@ -5735,15 +5770,27 @@ l’al. 3.
 
 de la modification du 1er juillet 2009 sont réexaminés jusqu’au 1er janvier 2010 et
 adaptés au 1er mars 2010. Au titre de ce réexamen extraordinaire des prix, un générique est réputé économique si son prix de fabrique est inférieur d’au moins 10 % au
+357
+358
+
+RO 2009 3525
+RO 2009 4245
+
+85
+
+832.102
+
+Assurance-maladie
+
 prix de fabrique moyen de la préparation originale appliqué au 1er octobre 2009 à
 l’étranger. Le prix de fabrique moyen est calculé sur la base des prix pratiqués en
-Allemagne, en Autriche, au Danemark, en France, en Grande-Bretagne et aux PaysBas.354
+Allemagne, en Autriche, au Danemark, en France, en Grande-Bretagne et aux PaysBas.359
 7 La prime relative au prix et la prime par emballage selon l’art. 67, al. 1quater, de
 tous les médicaments admis dans la liste des spécialités jusqu’à l’entrée en vigueur
 de la modification du 1er juillet 2009 sont réexaminées avant le 1er janvier 2010 et
 adaptés le 1er mars 2010.
 
-Dispositions transitoires de la modification du 3 décembre 2010355
+Dispositions transitoires de la modification du 3 décembre 2010360
 1 Les assureurs doivent transmettre à l’OFSP, pour information, leur règlement de
 placement dans l’année qui suit l’entrée en vigueur de la modification du 3 décembre 2010.
 2 Ils doivent placer leur fortune conformément aux art. 80 à 80i d’ici à la clôture des
@@ -5755,92 +5802,89 @@ doivent être effectués conformément aux art. 80 à 80i d’ici au 31 décembr
 les placements visés à l’art. 80d, al. 1, let. e, existant au moment de l’entrée en
 vigueur de la modification du 3 décembre 2010.
 
-Disposition transitoire de la modification du 6 juillet 2011356
+Disposition transitoire de la modification du 6 juillet 2011361
 Lorsqu’un assureur reçoit une demande de prise en charge de prestations par un
 bénéficiaire de l’aide d’urgence ayant fait l’objet d’une décision en matière d’asile
 entrée en force avant l’entrée en vigueur de la présente modification, les primes et le
 supplément de prime selon la présente modification sont dus avec effet rétroactif dès
 l’entrée en vigueur de la présente modification.
 
-354
+359
 
 Nouvelle teneur selon le ch. I de l’O du 11 sept. 2009, en vigueur depuis le 1er oct. 2009
 (RO 2009 4759).
-355 RO 2010 6155
-356 RO 2011 3535
+360 RO 2010 6155
+361 RO 2011 3535
 
-85
+86
+
+Ordonnance
 
 832.102
-
-Assurance-maladie
-
 Annexe
 
 Abrogation et modification d’ordonnances fédérales
 1. Sont abrogées:
 
-357
-358
-359
-360
-361
 362
 363
 364
 365
-
-86
+366
+367
+368
+369
+370
 
 a.
 
-l’ordonnance I du 22 décembre 1964357 sur l’assurance-maladie concernant
+l’ordonnance I du 22 décembre 1964362 sur l’assurance-maladie concernant
 la comptabilité et le contrôle des caisses-maladie et des fédérations de réassurance reconnues par la Confédération, ainsi que le calcul des subsides
 fédéraux;
 
 b.
 
-l’ordonnance II du 22 décembre 1964358 sur l’assurance-maladie concernant
+l’ordonnance II du 22 décembre 1964363 sur l’assurance-maladie concernant
 l’assurance collective pratiquée par les caisses-maladie reconnues par la
 Confédération;
 
 c.
 
-l’ordonnance III du 15 janvier 1965359 sur l’assurance-maladie concernant
+l’ordonnance III du 15 janvier 1965364 sur l’assurance-maladie concernant
 les prestations des caisses-maladie et fédérations de réassurance reconnues
 par la Confédération;
 
 d.
 
-l’ordonnance IV du 15 janvier 1965360 sur l’assurance-maladie concernant la
+l’ordonnance IV du 15 janvier 1965365 sur l’assurance-maladie concernant la
 reconnaissance pour l’assurance-maladie des certificats cantonaux de capacité délivrés aux chiropraticiens;
 
 e.
 
-l’ordonnance V du 2 février 1965361 sur l’assurance-maladie concernant la
+l’ordonnance V du 2 février 1965366 sur l’assurance-maladie concernant la
 reconnaissance des caisses-maladie et des fédérations de réassurance, ainsi
 que leur sécurité financière;
 
 f.
 
-l’ordonnance VI du 11 mars 1966362 sur l’assurance-maladie concernant
+l’ordonnance VI du 11 mars 1966367 sur l’assurance-maladie concernant
 l’autorisation donnée au personnel paramédical de pratiquer à la charge de
 l’assurance-maladie;
 
 g.
 
-l’ordonnance VII du 29 mars 1966363 sur l’assurance-maladie concernant
+l’ordonnance VII du 29 mars 1966368 sur l’assurance-maladie concernant
 l’autorisation donnée aux laboratoires d’exercer leur activité à la charge de
 l’assurance-maladie;
 
 h.
 
-l’ordonnance VIII du 30 octobre 1968364 sur l’assurance-maladie concernant
+l’ordonnance VIII du 30 octobre 1968369 sur l’assurance-maladie concernant
 le choix des médicaments et des analyses;
 
 i.
 
-l’ordonnance du 22 novembre 1989365 sur la pratique d’autres branches d’assurance par les caisses-maladie reconnues.
+l’ordonnance du 22 novembre 1989370 sur la pratique d’autres branches d’assurance par les caisses-maladie reconnues.
 
 [RO 1964 1296, 1974 978, 1986 685, 1990 1675, 1991 609 2547, 1992 1738 art. 18]
 [RO 1965 32, 1984 1481, 1990 1674, 1991 606 2546]
@@ -5854,21 +5898,17 @@ l’ordonnance du 22 novembre 1989365 sur la pratique d’autres branches d’as
 [RO 1968 1366, 1982 2178, 1984 1486, 1986 89, 1988 1563]
 [RO 1989 2430]
 
-Ordonnance
-
-832.102
-
-2. à 10.
-…366
-
-366
-
-Les modifications peuvent être consultées au RO 1995 3867.
-
 87
 
 832.102
 
+2. à 10.
+…371
+
+371
+
 88
+
+Les modifications peuvent être consultées au RO 1995 3867.
 
 Assurance-maladie
