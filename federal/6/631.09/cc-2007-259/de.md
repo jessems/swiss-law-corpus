@@ -4,8 +4,8 @@ sr: "631.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/259"
 title: "Verordnung vom 4. April 2007 über die Strafkompetenzen der Eidgenössischen Zollverwaltung"
 lang: "de"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/259/20070501/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-259-20070501-de-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/259/20111201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-259-20111201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Eidgenössischen Zollverwaltung
 
 631.09
 
-vom 4. April 2007 (Stand am 1. Mai 2007)
+vom 4. April 2007 (Stand am 1. Dezember 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 47 Absatz 2 des Regierungs- und
@@ -49,23 +49,26 @@ e.
 
 Artikel 43 Absatz 2 des Tabaksteuergesetzes vom 21. März 19696;
 
-f. 7
+f.
 
-Artikel 67 Absatz 2 der Vollziehungsverordnung vom 27. November 19348
-zum Bundesratsbeschluss vom 4. August 1934 über die eidgenössische
-Getränkesteuer;
+Artikel 42 Absatz 2 des Biersteuergesetzes vom 6. Oktober 20067;
 
 g.
 
-Artikel 40 Absatz 2 des Automobilsteuergesetzes vom 21. Juni 19969;
+Artikel 40 Absatz 2 des Automobilsteuergesetzes vom 21. Juni 19968;
 
 h.
 
-Artikel 42 Absatz 2 des Mineralölsteuergesetzes vom 21. Juni 199610;
+Artikel 42 Absatz 2 des Mineralölsteuergesetzes vom 21. Juni 19969;
 
 i.
 
-Artikel 14 Absatz 2 des CO2-Gesetzes vom 8. Oktober 199911;
+Artikel 14 Absatz 2 des CO2-Gesetzes vom 8. Oktober 199910;
+
+j.
+
+Artikel 22 Absatz 2 des Schwerverkehrsabgabegesetzes vom 19. Dezember
+199711;
 
 AS 2007 1793
 1
@@ -73,44 +76,38 @@ SR 172.010
 2
 SR 631.0
 3
-SR 455
+[AS 1981 562, 1991 2345, 1995 1469 Art. 59 Ziff. 1, 2003 4181 4803 Anhang Ziff. 3,
+2003 4181, 2006 2197 Anhang Ziff. 45. AS 2008 2965 Art. 43]. Siehe heute: das BG
+vom 16. Dez. 2005 (SR 455).
 4
 SR 514.54
 5
-SR 641.20
+[AS 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
+Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Siehe
+heute: das BG vom 12. Juni 2009 (SR 641.20).
 6
 SR 641.31
 7
-Mit Inkrafttreten des Biersteuergesetzes vom 6. Okt. 2006 (SR 641.411; BBl 2006 8403)
-am 1. Juli 2007 wird Bst. f durch folgenden Wortlaut ersetzt: Art. 42 Abs. 2 des Biersteuergesetzes vom 6. Okt. 2006.
+SR 641.411
 8
-SR 641.411.1
-9
 SR 641.51
-10
+9
 SR 641.61
-11
+10
 SR 641.71
+11
+SR 641.81
 
 1
 
 631.09
+k.
 
 Zollordnung im Allgemeinen
 
-j.
+Artikel 56 der Alkoholverordnung vom 12. Mai 199912;
 
-Artikel 22 Absatz 2 des Schwerverkehrsabgabegesetzes vom 19. Dezember
-199712;
-
-k.
-
-Artikel 56 der Alkoholverordnung vom 12. Mai 199913;
-
-l.
-
-Artikel 12 der Nationalstrassenabgabe-Verordnung vom 26. Oktober 199414;
-
+l.13 Artikel 15 des Nationalstrassenabgabegesetzes vom 19. März 201014;
 m. Artikel 61a Absatz 3 des Umweltschutzgesetzes vom 7. Oktober 198315;
 n.
 
@@ -135,7 +132,6 @@ Zuständigkeit im ordentlichen Verfahren
 
 Zum Erlass von Strafbescheiden und selbstständigen Einziehungsbescheiden sind
 die Zollkreisdirektionen zuständig:
-a.
 
 12
 13
@@ -147,6 +143,8 @@ a.
 
 2
 
+a.
+
 sofern der vorgesehene Bussenbetrag 5000 Franken nicht übersteigt:
 1. bei Hinterziehung oder Gefährdung der Zollabgaben, der Mehrwertsteuer, der Tabaksteuer, der Biersteuer, der Automobilsteuer, der Mineralölsteuer, der Schwerverkehrsabgabe, der CO2-Abgabe, der Lenkungsabgabe auf flüchtigen organischen Verbindungen (VOC), auf
 «Heizöl Extraleicht» mit einem Schwefelgehalt von mehr als 0,1 Prozent, sowie auf Benzin und Dieselöl mit einem Schwefelgehalt von
@@ -157,9 +155,19 @@ von 4000 Franken,
 3. in Fällen, die Grenzübertritte ausserhalb von Zollstrassen mit nicht veranlagten Fahrzeugen oder Inlandtransporte mit solchen Fahrzeugen
 oder irrtümlich nicht veranlagte Auslieferungen von Waren im gemeinsamen Versandverfahren betreffen;
 
-SR 641.81
+b.
+
+bei Hinterziehung oder Gefährdung der Zollabgaben, der Mehrwertsteuer,
+der Tabaksteuer, der Biersteuer, der Automobilsteuer, der Mineralölsteuer,
+der Schwerverkehrsabgabe, der CO2-Abgabe, der Lenkungsabgabe auf
+flüchtigen organischen Verbindungen (VOC), auf «Heizöl Extraleicht» mit
+einem Schwefelgehalt von mehr als 0,1 Prozent sowie auf Benzin und
+Dieselöl mit einem Schwefelgehalt von mehr als 0,001 Prozent, die im Handelswarenverkehr von Personen, die gewerbsmässig Zollanmeldungen aus-
+
 SR 680.11
-SR 741.72
+Fassung gemäss Art. 11 Ziff. 1 der Nationalstrassenabgabeverordnung vom 24. Aug.
+2011, in Kraft seit 1. Dez. 2011 (AS 2011 4111).
+SR 741.71
 SR 814.01
 SR 817.0
 SR 910.1
@@ -167,18 +175,10 @@ SR 916.40
 
 Strafkompetenzen der Eidgenössischen Zollverwaltung
 
-b.
-
 631.09
 
-bei Hinterziehung oder Gefährdung der Zollabgaben, der Mehrwertsteuer,
-der Tabaksteuer, der Biersteuer, der Automobilsteuer, der Mineralölsteuer,
-der Schwerverkehrsabgabe, der CO2-Abgabe, der Lenkungsabgabe auf
-flüchtigen organischen Verbindungen (VOC), auf «Heizöl Extraleicht» mit
-einem Schwefelgehalt von mehr als 0,1 Prozent sowie auf Benzin und
-Dieselöl mit einem Schwefelgehalt von mehr als 0,001 Prozent, die im Handelswarenverkehr von Personen, die gewerbsmässig Zollanmeldungen ausstellen, und von Berufschauffeuren begangen werden, bis zu einem hinterzogenen oder gefährdeten Abgabenbetrag von 20 000 Franken, sofern nicht
+stellen, und von Berufschauffeuren begangen werden, bis zu einem hinterzogenen oder gefährdeten Abgabenbetrag von 20 000 Franken, sofern nicht
 gleichzeitig Bannbruch vorliegt und dieser schwerer wiegt;
-
 c.
 
 bei Ordnungswidrigkeiten bis zu einem Bussenbetrag von 2000 Franken;
@@ -188,22 +188,28 @@ d.
 bei Widerhandlungen gegen das Alkoholgesetz vom 21. Juni 193219 im
 Rahmen von Artikel 56 der Alkoholverordnung vom 12. Mai 199920;
 
-e.
+e.21 bei Widerhandlungen
+19. März 201022;
 
-bei Widerhandlungen gegen die Nationalstrassenabgabe-Verordnung vom
-26. Oktober 199421;
+gegen
+
+das
+
+Nationalstrassenabgabegesetz
+
+vom
 
 f.
 
-bei Widerhandlungen gegen das Lebensmittelgesetz vom 9. Oktober 199222
+bei Widerhandlungen gegen das Lebensmittelgesetz vom 9. Oktober 199223
 bis zu einem Warenwert von 4000 Franken;
 
 g.
 
-bei Widerhandlungen gegen das Tierseuchengesetz vom 1. Juli 196623 durch
+bei Widerhandlungen gegen das Tierseuchengesetz vom 1. Juli 196624 durch
 Einfuhr von Fleisch und Fleischerzeugnissen (inkl. Fisch) in Mengen bis 100
 kg sowie Haushunden und Hauskatzen, sofern an diesen nicht gleichzeitig
-verbotene Handlungen im Sinne des Tierschutzgesetzes vom 9. März 197824
+verbotene Handlungen im Sinne des Tierschutzgesetzes vom 9. März 197825
 vorgenommen wurden.
 
 Art. 3
@@ -211,7 +217,7 @@ Art. 3
 Zuständigkeit im abgekürzten Verfahren
 
 Zum Erlass von Strafbescheiden im abgekürzten Verfahren nach Artikel 65 Absatz 1
-des Bundesgesetzes vom 22. März 197425 über das Verwaltungsstrafrecht (VStrR)
+des Bundesgesetzes vom 22. März 197426 über das Verwaltungsstrafrecht (VStrR)
 sind zuständig:
 
 19
@@ -221,6 +227,8 @@ sind zuständig:
 23
 24
 25
+
+26
 
 a.
 
@@ -236,24 +244,29 @@ Extraleicht» mit einem Schwefelgehalt von mehr als 0,1 Prozent sowie auf
 Benzin und Dieselöl mit einem Schwefelgehalt von mehr als 0,001 Prozent,
 die im Handelswarenverkehr von Personen, die gewerbsmässig Zollanmeldungen ausstellen, sowie von Berufschauffeuren begangen wird;
 
+c.
+
+die Zollstellen bei Übertretungen in den übrigen Fällen, sofern der vorgesehene Bussenbetrag 500 Franken nicht übersteigt.
+
 SR 680
 SR 680.11
-SR 741.72
+Fassung gemäss Art. 11 Ziff. 1 der Nationalstrassenabgabeverordnung vom 24. Aug.
+2011, in Kraft seit 1. Dez. 2011 (AS 2011 4111).
+SR 741.71
 SR 817.0
 SR 916.40
-SR 455
+[AS 1981 562, 1991 2345, 1995 1469 Art. 59 Ziff. 1, 2003 4181 4803 Anhang Ziff. 3,
+2003 4181, 2006 2197 Anhang Ziff. 45. AS 2008 2965 Art. 43]. Siehe heute: das BG
+vom 16. Dez. 2005 (SR 455).
 SR 313.0
 
 3
 
 631.09
-c.
-
 Art. 4
 
 Zollordnung im Allgemeinen
 
-die Zollstellen bei Übertretungen in den übrigen Fällen, sofern der vorgesehene Bussenbetrag 500 Franken nicht übersteigt.
 Zuständigkeit zur Behandlung von Revisionsgesuchen
 
 Zur Behandlung von Revisionsgesuchen betreffend Strafbescheide der Zollstellen

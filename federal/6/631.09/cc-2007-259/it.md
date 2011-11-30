@@ -4,8 +4,8 @@ sr: "631.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/259"
 title: "Ordinanza del 4 aprile 2007 sulle competenze penali dell'Amministrazione federale delle dogane"
 lang: "it"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/259/20070501/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-259-20070501-it-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/259/20111201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-259-20111201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza
 sulle competenze penali dell’Amministrazione federale
 delle dogane
-del 4 aprile 2007 (Stato 1° maggio 2007)
+del 4 aprile 2007 (Stato 1° dicembre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 47 capoverso 2 della legge del 21 marzo 19971 sull’organizzazione
@@ -50,18 +50,19 @@ e.
 
 l’articolo 43 capoverso 2 della legge federale del 21 marzo 19696 sull’imposizione del tabacco;
 
-f.7
+f.
 
-l’articolo 67 capoverso 2 del decreto del Consiglio federale del 27 novembre
-19348 esecutivo del decreto del Consiglio federale del 4 agosto 1934 concernente un’imposta federale sulle bevande;
+l’articolo 42 capoverso 2 della legge del 6 ottobre 20067 sull’imposizione
+della birra;
 
 g.
 
-l’articolo 40 capoverso 2 della legge federale del 21 giugno 19969 sull’imposizione degli autoveicoli;
+l’articolo 40 capoverso 2 della legge federale del 21 giugno 19968
+sull’imposizione degli autoveicoli;
 
 h.
 
-l’articolo 42 capoverso 2 della legge del 21 giugno 199610 sull’imposizione
+l’articolo 42 capoverso 2 della legge del 21 giugno 19969 sull’imposizione
 degli oli minerali;
 
 RU 2007 1793
@@ -70,22 +71,21 @@ RS 172.010
 2
 RS 631.0
 3
-RS 455
+[RU 1981 562, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3, 2003 4181,
+2006 2197 all. n. 45. RU 2008 2965 art. 43]. Vedi ora la LF del 16 dic. 2005 (RS 455).
 4
 RS 514.54
 5
-RS 641.20
+[RU 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 all. n. II 5, 2005 4545 all. n. 2,
+2006 2197 all. n. 52 2673 5379 all. n. II 5, 2007 1411 all. n. 7 3425 all. n. 1 6637 all. n. II
+5. RU 2009 5203 art. 110]. Vedi ora la LF del 12 giu. 2009 (RS 641.20).
 6
 RS 641.31
 7
-Con l’entrata in vigore della LF del 6 ott. 2006 sull’imposizione della birra
-(RS 641.411; FF 2006 7717), il 1° lug. 2007 la lett. f è sostituita dal seguente testo:
-l’art. 42 cpv. 2 della legge del 6 ott. 2006 sull’imposizione della birra.
+RS 641.411
 8
-RS 641.411.1
-9
 RS 641.51
-10
+9
 RS 641.61
 
 1
@@ -96,20 +96,20 @@ Ordinamento generale
 
 i.
 
-l’articolo 14 capoverso 2 della legge dell’8 ottobre 199911 sul CO2;
+l’articolo 14 capoverso 2 della legge dell’8 ottobre 199910 sul CO2;
 
 j.
 
-l’articolo 22 capoverso 2 della legge del 19 dicembre 199712 sul traffico
+l’articolo 22 capoverso 2 della legge del 19 dicembre 199711 sul traffico
 pesante;
 
 k.
 
-l’articolo 56 dell’ordinanza del 12 maggio 199913 sull’alcool;
+l’articolo 56 dell’ordinanza del 12 maggio 199912 sull’alcool;
 
-l.
+l.13
 
-l’articolo 12 dell’ordinanza del 26 ottobre 199414 sul contrassegno stradale;
+l’articolo 15 della legge del 19 marzo 201014 sul contrassegno stradale;
 
 m. l’articolo 61a capoverso 3 della legge del 7 ottobre 198315 sulla protezione
 dell’ambiente;
@@ -137,6 +137,7 @@ Le direzioni di circondario sono competenti a emanare decreti penali e ordini di
 confisca indipendenti:
 a.
 
+10
 11
 12
 13
@@ -162,17 +163,18 @@ di importi sino a 4000 franchi,
 3. nei casi del passaggio del confine fuori delle strade doganali con veicoli
 non imposti o di trasporti interni con tali veicoli oppure di forniture di
 merci nella procedura di transito comune erroneamente non imposte;
-
 RS 641.71
 RS 641.81
 RS 680.11
-RS 741.72
+Nuovo testo giusta l’art. 11 n. 1 dell’O del 24 ago. 2011 sul contrassegno stradale, in
+vigore dal 1° dic. 2011 (RU 2011 4111).
+RS 741.71
 RS 814.01
 RS 817.0
 RS 910.1
 RS 916.40
 
-Competenze penali dell’Amministrazione federale delle dogane
+Competenze penali dell’AFD
 
 631.09
 
@@ -198,29 +200,25 @@ d.
 in caso di infrazioni alla legge del 21 giugno 193219 sull’alcool nei limiti
 dell’articolo 56 dell’ordinanza del 12 maggio 199920 sull’alcool;
 
-e.
-
-in caso di infrazioni all’ordinanza del 26 ottobre 199421 sul contrassegno
-stradale;
-
+e.21 in caso di infrazioni alla legge del 19 marzo 201022 sul contrassegno stradale;
 f.
 
-in caso di infrazioni alla legge del 9 ottobre 199222 sulle derrate alimentari
+in caso di infrazioni alla legge del 9 ottobre 199223 sulle derrate alimentari
 se il valore della merce non supera 4000 franchi;
 
 g.
 
-in caso di infrazioni alla legge del 1° luglio 196623 sulle epizoozie commesse all’atto dell’importazione di carne e di prodotti carnei (pesce incluso) sino
+in caso di infrazioni alla legge del 1° luglio 196624 sulle epizoozie commesse all’atto dell’importazione di carne e di prodotti carnei (pesce incluso) sino
 a concorrenza di 100 chilogrammi, nonché di cani e gatti domestici, purché
 non abbiano subito contemporaneamente delle pratiche vietate a tenore della
-legge del 9 marzo 197824 sulla protezione degli animali.
+legge del 9 marzo 197825 sulla protezione degli animali.
 
 Art. 3
 
 Competenza nella procedura abbreviata
 
 Sono competenti a emanare decreti penali nella procedura abbreviata giusta la legge
-federale del 22 marzo 197425 sul diritto penale amministrativo (art. 65 cpv. 1 DPA):
+federale del 22 marzo 197426 sul diritto penale amministrativo (art. 65 cpv. 1 DPA):
 
 19
 20
@@ -229,6 +227,7 @@ federale del 22 marzo 197425 sul diritto penale amministrativo (art. 65 cpv. 1 D
 23
 24
 25
+26
 
 a.
 
@@ -239,14 +238,17 @@ b.
 
 gli uffici doganali in caso di sottrazione o messa in pericolo dei tributi doganali, dell’imposta sul valore aggiunto, dell’imposta sul tabacco, dell’imposta
 sulla birra, dell’imposta sugli autoveicoli, dell’imposta sugli oli minerali,
-della tassa sul traffico pesante, della tassa sul CO2, della tassa d’incentivazione sui composti organici volatili (COV), sull’olio da riscaldamento extraleggero con un tenore di zolfo superiore allo 0,1 per cento nonché sulla
+della tassa sul traffico pesante, della tassa sul CO2, della tassa d’incentiva-
 
 RS 680
 RS 680.11
-RS 741.72
+Nuovo testo giusta l’art. 11 n. 1 dell’O del 24 ago. 2011 sul contrassegno stradale, in
+vigore dal 1° dic. 2011 (RU 2011 4111).
+RS 741.71
 RS 817.0
 RS 916.40
-RS 455
+[RU 1981 562, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3, 2003 4181,
+2006 2197 all. n. 45. RU 2008 2965 art. 43]. Vedi ora la LF del 16 dic. 2005 (RS 455).
 RS 313.0
 
 3
@@ -255,6 +257,7 @@ RS 313.0
 
 Ordinamento generale
 
+zione sui composti organici volatili (COV), sull’olio da riscaldamento extraleggero con un tenore di zolfo superiore allo 0,1 per cento nonché sulla
 benzina e sull’olio diesel con un tenore di zolfo superiore allo 0,001 per cento, commesse da persone che allestiscono professionalmente dichiarazioni
 doganali e conducenti professionali nel traffico delle merci commerciabili;
 c.
