@@ -3,23 +3,18 @@ jurisdiction: "BL"
 number: "153.15"
 title: "Verordnung über den Auslagenersatz"
 lang: "de"
-version: "2009-04-01"
-source: "https://www.lexfind.ch/tolv/11887/de"
+version: "2011-12-01"
+source: "https://www.lexfind.ch/tolv/11888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3036"
 format: "pdf"
 ---
-
-> Übersicht Systematische Gesetzessammlung des Kantons Basel-Landschaft
-
-1
 
 Erlasstitel
 
 Verordnung
 über den Auslagenersatz
 
-Verordnung
-über den Auslagenersatz
+1
 
 SGS-Nr.
 
@@ -28,6 +23,9 @@ SGS-Nr.
 GS-Nr.
 
 33.0691
+
+Verordnung
+über den Auslagenersatz
 
 Erlass-Datum
 
@@ -40,14 +38,14 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. April 2009
+1. Dezember 2011
 
 153.15
 
 Vom 15. Juni 1999
 
 GS 33.0691
-
+> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 31 Buchstabe a
 des Gesetzes über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter
 des Kantons (Personalgesetz) vom 25. September 1997 1 , beschliesst:
@@ -90,7 +88,7 @@ zweckmässiger ist.
 GS 32.1008, SGS 150
 Fassung vom 17. März 2009 (GS 36.974), in Kraft seit 1. April 2009.
 
-83 - 1.9.2009
+88 - 1.1.2012
 
 2
 
@@ -183,14 +181,16 @@ Schaden, der nicht von Dritten gedeckt ist, haben die Anstellungsbehörden oder
 die Bildungs-, Kultur- und Sportdirektion bei den Schulen einen Selbstbehalt von
 500 Fr. zu tragen.7
 2
-Die Anstellungsbehörde oder die Bildungs-, Kultur- und Sportdirektion bei den
-Schulen können auf Antrag der Kommission zur Selbstbehaltregelung bei Fahrzeugschäden den Selbstbehalt der Mitarbeiterin bzw. dem Mitarbeiter ganz oder
-teilweise weiterbelasten. Dabei ist den besonderen Umständen des Einzelfalles
-sowie dem Verschuldensgrad Rechnung zu tragen. Vorbehalten bleibt ein weitergehender Rückgriff im Fall grober Fahrlässigkeit.
+Die Anstellungsbehörde oder die Bildungs-, Kultur- und Sportdirektion bei
+Lehrpersonen können auf Antrag der Kommission zur Selbstbehaltregelung bei
+Fahrzeugschäden den Selbstbehalt den Mitarbeitenden ganz oder teilweise
+weiterbelasten, sofern der Schaden von ihnen rechtswidrig und vorsätzlich oder
+grobfahrlässig verursacht worden ist.8
 3
 Meldungen über Schäden an vom Kanton zur Verfügung gestellten Fahrzeugen
 sind unter Beilage eines Unfallrapports, einer Situationsskizze sowie des von der
-Dienststellenleitung unterzeichneten Schadenformulars umgehend dem Tiefbau1
+Dienststellenleitung unterzeichneten Schadenformulars umgehend dem Tiefbauamt einzureichen. Das Tiefbauamt schickt der Koordinationsstelle Sach- und
+1
 
 1
 2
@@ -199,6 +199,7 @@ Dienststellenleitung unterzeichneten Schadenformulars umgehend dem Tiefbau1
 5
 6
 7
+8
 
 Fassung vom 17. März 2009 (GS 36.974), in Kraft seit 1. April 2009.
 Ergänzung vom 17. März 2009 (GS 36.974), in Kraft seit 1. April 2009.
@@ -207,16 +208,14 @@ Fassung vom 19. Dezember 2006 (GS 35.1127), in Kraft seit 1. Januar 2007.
 Fassung vom 17. März 2009 (GS 36.974), in Kraft seit 1. April 2009.
 Fassung vom 17. März 2009 (GS 36.974), in Kraft seit 1. April 2009.
 Fassung vom 19. Dezember 2006 (GS 35.1127), in Kraft seit 1. Januar 2007.
+Fassung vom 22. November 2011 (GS 37.716), in Kraft seit 1. Dezember 2011.
 
-83 - 1.9.2009
+88 - 1.1.2012
 
 4
 
 153.15
 
-5
-
-amt einzureichen. Das Tiefbauamt schickt der Koordinationsstelle Sach- und
 Haftpflichtversicherungen umgehend eine Kopie der eingehenden Schadenmeldung und informiert diese umgehend nach Abschluss von Kasko-Schäden über
 die Schadensumme.1
 3bis
@@ -226,8 +225,6 @@ melden.2
 Ereignet sich bei der Verwendung eines privaten Motorfahrzeugs ein Haftpflichtschaden, so ist der Mitarbeiterin bzw. dem Mitarbeiter der Verlust des Versicherungsbonus zu ersetzen, sofern ihr bzw. ihm nicht grobe Fahrlässigkeit vorgeworfen werden kann. Die Finanz- und Kirchendirektion entscheidet nach
 Rücksprache mit der entsprechenden Anstellungsbehörde und der schadenverursachenden Mitarbeiterin bzw. dem schadenverursachenden Mitarbeiter, ob die
 durch die Rückstufung entstandene Mehrprämie oder die von der Haftpflichtversicherung bezahlte Entschädigung übernommen wird.
-
-2
 
 III.
 
@@ -244,16 +241,10 @@ Muss aus arbeitsorganisatorischen Gründen auswärts übernachtet werden,
 besteht Anspruch auf die Übernahme der effektiv anfallenden Kosten für Unterkunft und Morgenessen.
 1
 
-§ 10
-Pauschale Entschädigungen
-Die pauschalen Entschädigungen für die Verpflegung betragen:
-a. Morgenessen 7 Fr.
-b. Mittagessen 20 Fr.
-c. Nachtessen 20 Fr.
+5
 
 153.15
 
-Erwachsen einer Mitarbeiterin oder einem Mitarbeiter ausnahmsweise Auslagen
 für Dritte, so sind diese bis zu einem Betrag von maximal 60 Fr. pro Person
 entschädigungsberechtigt. Der Auslagenersatz für Dritte, die ebenfalls beim
 Kanton arbeiten, ist von dieser Regelung ausgeschlossen.
@@ -264,9 +255,9 @@ gelten diese Ansätze.
 Mitarbeitenden, die gemäss § 9 Anspruch auf eine Pauschalentschädigung
 haben und nicht selbst wählen können, wo sie essen, werden ausnahmsweise
 die effektiven Kosten erstattet, wenn sie eine sachliche Begründung erbringen.1
-
 § 11a 2
 Kleiderentschädigung
+1
 Die Anschaffung spezieller und vom Kanton verlangter Arbeitskleidung erfolgt
 in der Regel durch die Anstellungsbehörde. Erfolgt die Anschaffung ausnahmsweise durch die Mitarbeiterin oder den Mitarbeiter, leistet die Anstellungsbehörde
 gegen Rechnungsstellung einen entsprechenden Ersatz.
@@ -277,25 +268,37 @@ Anstellungsbehörde eine jährliche Pauschalentschädigung fest oder übernimmt
 die Kosten gegen Rechnungsstellung.
 3
 Für die Instandhaltung und Reinigung der Polizeiuniform legt die Justiz-, Polizeiund Militärdirektion eine jährliche Pauschalentschädigung fest.
-1
+§ 11b3
+Barauslagen
+W eitere funktionsbedingte Auslagen von geringem W ert, die weder über eine
+vorgesehene Beschaffungsstelle noch per Rechung getätigt werden können,
+werden den Mitarbeitenden gegen Vorlage des Originalbelegs bzw. gegen einen
+Eigenbeleg, sofern die Beibringung eines Originalbelegs nicht möglich oder
+zumutbar ist, zurückerstattet.
+
+§ 10
+Pauschale Entschädigungen
+Die pauschalen Entschädigungen für die Verpflegung betragen:
+a. Morgenessen 7 Fr.
+b. Mittagessen 20 Fr.
+c. Nachtessen 20 Fr.
 
 IV.
 
-Schlussbestimmungen
+§ 11
+Effektiventschädigungen
+Mitarbeitende, welche Sitzungen, Konferenzen, Verhandlungen, Einvernahmen,
+Augenscheine oder Versammlungen organisieren, werden für die Auslagen für
+angemessene Konsumationen in der effektiv entstandenen Höhe entschädigt.3
+2
+Erwachsen einer Mitarbeiterin oder einem Mitarbeiter ausnahmsweise Auslagen
 
-§ 12
-Aufhebung bisherigen Rechts
-Die Verordnung vom 13. Dezember 1983 3 über den Auslagenersatz (Spesenverordnung) wird aufgehoben.
 § 13
 Inkrafttreten
 Diese Verordnung tritt am 1. August 1999 in Kraft.
 
-§ 11
-Effektiventschädigungen
 1
-Mitarbeitende, welche Sitzungen, Konferenzen, Verhandlungen, Einvernahmen,
-Augenscheine oder Versammlungen organisieren, werden für die Auslagen für
-angemessene Konsumationen in der effektiv entstandenen Höhe entschädigt.3
+
 1
 2
 3
@@ -304,12 +307,20 @@ Fassung vom 19. Dezember 2006 (GS 35.1127), in Kraft seit 1. Januar 2007.
 Ergänzung vom 19. Dezember 2006 (GS 35.1127), in Kraft seit 1. Januar 2007.
 Fassung vom 17. März 2009 (GS 36.974), in Kraft seit 1. April 2009.
 
+Schlussbestimmungen
+
+§ 12
+Aufhebung bisherigen Rechts
+Die Verordnung vom 13. Dezember 1983 4 über den Auslagenersatz (Spesenverordnung) wird aufgehoben.
+
 1
 2
 3
+4
 
 Ergänzung vom 17. März 2009 (GS 36.974), in Kraft seit 1. April 2009.
 Ergänzung vom 16. November 2004 (GS 35.314), in Kraft seit 1. Januar 2005.
+Ergänzung vom 22. November 2011 (GS 37.716), in Kraft seit 1. Dezember 2011.
 GS 28.428, SGS 157.81
 
-83 - 1.9.2009
+88 - 1.1.2012
