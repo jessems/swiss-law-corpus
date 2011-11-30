@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "177.111"
 title: "Vollzugsverordnung zum Personalgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/119824/de"
+version: "2011-12-01"
+source: "https://www.lexfind.ch/tolv/119830/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21707"
 format: "pdf"
 ---
@@ -23,10 +23,10 @@ I. Allgemeine Bestimmungen
 Begriffe
 die Lehrverhältnisse der Berufe der Gesundheitspflege.
 2 Es werden bezeichnet
-a. als Amt: Ämter, Abteilungen und Betriebe, die einer Direktion des
-Regierungsrates oder der Staatskanzlei unmittelbar unterstellt sind,
-b. als Gerichte: die dem Obergericht angegliederten Gerichte und die
-Bezirksgerichte,
+a. als Amt: Ämter, Abteilungen und Betriebe, die einer Direktion
+des Regierungsrates oder der Staatskanzlei unmittelbar unterstellt sind,
+b.36 als Gerichte: die dem Obergericht angegliederten Gerichte, die
+Bezirksgerichte, das Baurekursgericht und das Steuerrekursgericht,
 c. als Betriebsangestellte: Angestellte des medizinisch-technischen,
 handwerklichen, land- und forstwirtschaftlichen, Ökonomie-, Aufseher- und Hausdienstbereiches.
 § 2. 1 Die Direktionen und die obersten kantonalen Gerichte oder Stellenmit deren Ermächtigung die Ämter, Gerichte und Notariate erlassen beschreibungen
@@ -35,20 +35,10 @@ der Umschreibung von Aufgaben, Kompetenzen und Verantwortung
 der Stellen und bilden die Grundlage für die Einreihung sowie für die
 Mitarbeiterbeurteilung.
 2 Die Stellenbeschreibungen werden regelmässig sowie bei einer Änderung des Aufgabengebietes überprüft. Das Personalamt erlässt Richtlinien über den Inhalt und die Gestaltung der Stellenbeschreibungen.
-3 Das Obergericht erlässt für seinen Bereich entsprechende Richtlinien.
+3 Das Obergericht und das Verwaltungsgericht erlassen für ihre
+Bereiche entsprechende Richtlinien.36
 
-II. Arbeitsverhältnis
-A. Stellenplan
-§ 3.
-enthält:
-
-1. 1. 11 - 71
-
-1
-
-Der Stellenplan wird in der Regel pro Amt festgesetzt. Er Verwaltung
-a. Grundsatz,
-Inhalt
+1. 1. 12 - 75
 
 1
 
@@ -56,12 +46,21 @@ Inhalt
 
 Vollzugsverordnung zum Personalgesetz
 
+II. Arbeitsverhältnis
+A. Stellenplan
+Verwaltung
+a. Grundsatz,
+Inhalt
+
+§ 3. 1 Der Stellenplan wird in der Regel pro Amt festgesetzt. Er
+enthält:
 a. die Anzahl der Stellen und deren prozentualer Umfang,
 b. die Zuordnung jeder Stelle zu einer Richtposition und Lohnklasse
 gemäss dem Einreihungsplan.
 2 Der Stellenplan kann weitere Informationen, insbesondere die
 Richtposition präzisierende Funktionsbezeichnungen, enthalten.
 3 Die Stellenpläne werden regelmässig überprüft.
+
 b. Festsetzung
 
 § 4. 1 Die Direktionen sind zuständig zur Festsetzung der Stellenpläne, soweit sich der Regierungsrat dies nicht selber vorbehält.
@@ -92,23 +91,19 @@ EDV-Programms oder auf dezentralen Personalinformationssystemen.
 Sie können diese Aufgabe an ihre Ämter delegieren.
 3 Das Personalamt erlässt Weisungen zur Gestaltung und Bearbeitung der Stellenpläne.
 
-e. Zuständigkeit
-zur Einreihung,
-Verfahren
-
-§ 7. 1 Stellen bis Lohnklasse 23 werden von der zur Festsetzung
-des Stellenplans zuständigen Instanz eingereiht.
-2 Die Einreihung ist gemäss §§ 8–10 Personalverordnung3 zu begründen und mit den zu ihrer Überprüfung notwendigen Unterlagen, insbesondere der Stellenbeschreibung, zu dokumentieren. Das Personalamt berät und unterstützt die zuständigen Instanzen.
-
 2
 
 Vollzugsverordnung zum Personalgesetz
 
 177.111
 
+§ 7. 1 Stellen bis Lohnklasse 23 werden von der zur Festsetzung e. Zuständigkeit
+zur Einreihung,
+des Stellenplans zuständigen Instanz eingereiht.
+Verfahren
+2 Die Einreihung ist gemäss §§ 8–10 Personalverordnung3 zu begründen und mit den zu ihrer Überprüfung notwendigen Unterlagen, insbesondere der Stellenbeschreibung, zu dokumentieren. Das Personalamt berät und unterstützt die zuständigen Instanzen.
 3 Einreihungen ab Lohnklasse 17 und solche, die durch den Einreihungsplan und die Richtpositionsumschreibungen nicht eindeutig
 bestimmt sind, sowie Klassenrahmen und Zweifelsfälle sind dem Personalamt vorgängig zur Begutachtung vorzulegen.
-
 § 8. 1 Die Direktion regelt die Aufsicht über die Stellenpläne. Sie f. Aufsicht über
 erstattet der Finanzdirektion zuhanden des Regierungsrates regel- die Stellenpläne
 mässig Bericht über die Stellenpläne und deren Auslastung.
@@ -133,11 +128,7 @@ von ihr bezeichnete Stelle.
 3 Die Ausschreibung erfolgt in weiblicher und in männlicher oder
 in geschlechtsneutraler Form. Sie enthält gegebenenfalls Hinweise auf
 die Eignung der Stelle für Teilzeitbeschäftigung und für den beruflichen Wiedereinstieg.
-4 Die Ausschreibung kann insbesondere unterbleiben
-a. wenn die Stelle durch Beförderung oder Versetzung innerhalb der
-Verwaltung oder der Rechtspflege oder auf dem Wege der Berufung besetzt wird,
-
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 3
 
@@ -145,18 +136,22 @@ Verwaltung oder der Rechtspflege oder auf dem Wege der Berufung besetzt wird,
 
 Vollzugsverordnung zum Personalgesetz
 
+4
+
+Die Ausschreibung kann insbesondere unterbleiben
+a. wenn die Stelle durch Beförderung oder Versetzung innerhalb der
+Verwaltung oder der Rechtspflege oder auf dem Wege der Berufung besetzt wird,
 b. in Bereichen, in denen die öffentliche Ausschreibung aufgrund der
 erfahrungsgemäss grossen Fluktuation oder des fehlenden Stellenmarktes einen unverhältnismässigen Aufwand bedeuten würde.
 Anstellungsbehörde
 
 § 12.20 1 Die Direktionen sind zuständig für:
-a. die Anstellung und Festsetzung des Lohnes,
-b. die Änderung des Beschäftigungsgrades,
-c. die Versetzung,
-d. die Gewährung von Zulagen gemäss §§ 25, 26 Abs. 1 und 3 und 27
+die Anstellung und Festsetzung des Lohnes,
+die Änderung des Beschäftigungsgrades,
+die Versetzung,
+die Gewährung von Zulagen gemäss §§ 25, 26 Abs. 1 und 3 und 27
 Personalverordnung3,
-32
-e. die Individuelle Lohnerhöhung und die Rückstufung,
+e.32 die Individuelle Lohnerhöhung und die Rückstufung,
 f.
 die Entlassung aus dem Arbeitsverhältnis.
 2 Der Regierungsrat ist zuständig für die Anstellung und Entlassung,
@@ -178,12 +173,10 @@ des Arbeitsverhältnisses
 regeln die Einzelheiten der Anstellungsverfügung nach übereinstimmenden Grundsätzen.
 2 Das Arbeitsverhältnis beginnt am Tage des Eintrittes gemäss Anstellungsverfügung.
 
-Fiktives
-Eintrittsdatum
-
-§ 14. 1 Zur Berechnung der Dienstjahre wird für alle Angestellten ungeachtet der Zahl der Anstellungen ein fiktives Eintrittsdatum
-festgesetzt. Dieses entspricht dem Zeitpunkt des Beginns der ersten,
-für die Berechnung der Dienstjahre zu berücksichtigenden Tätigkeit.
+a.
+b.
+c.
+d.
 
 4
 
@@ -191,6 +184,10 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
+§ 14. 1 Zur Berechnung der Dienstjahre wird für alle Angestell- Fiktives
+ten ungeachtet der Zahl der Anstellungen ein fiktives Eintrittsdatum Eintrittsdatum
+festgesetzt. Dieses entspricht dem Zeitpunkt des Beginns der ersten,
+für die Berechnung der Dienstjahre zu berücksichtigenden Tätigkeit.
 2 Das fiktive Eintrittsdatum wird bei einem Wiedereintritt in den
 Staatsdienst angepasst, ebenso bei einmaligen oder mehrfachen unbezahlten Urlauben, deren Dauer insgesamt sechs Monate oder 132 Arbeitstage übersteigen, wobei nur die diese Dauer übersteigende Zeit
 zu berücksichtigen ist.
@@ -208,7 +205,7 @@ Lohnfortzahlung freistellen. Vorbehalten bleibt die Anrechnung eines
 anderweitig erzielten Verdienstes.
 3 Die Freistellung ist schriftlich zu verfügen oder zu vereinbaren.
 § 16. 1 Ein sachlich zureichender Grund besteht namentlich, wenn Sachlich
-a. mangelhafte Leistungen oder unbefriedigendes Verhalten vorlie- zureichender
+mangelhafte Leistungen oder unbefriedigendes Verhalten vorlie- zureichender
 Grund bei
 gen,
 Kündigung
@@ -221,8 +218,9 @@ verkürzt werden.
 2 Vorbehalten bleiben die Bestimmungen der Statuten der Versicherungskasse für das Staatspersonal4 über die Entlassung altershalber.
 3 Kein sachlich zureichender Grund liegt insbesondere vor, wenn die
 Kündigung ausschliesslich als Folge einer Neubesetzung der Anstellungs- oder Aufsichtsbehörde erfolgt.
+a.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 5
 
@@ -252,8 +250,7 @@ Entlassungen
 einen Stellenabbau, prüft er alle Massnahmen zur Vermeidung von
 Kündigungen, insbesondere die Vermittlung von Arbeitsstellen, Versetzungen, Pensenreduktionen oder besondere Arbeitszeitmodelle.
 2 Angestellte, die von einer Restrukturierung oder einem Stellenabbau betroffen sind, haben bei der Neubesetzung anderer staatlicher
-Stellen Vorrang, sofern sie mindestens gleich qualifiziert sind wie
-externe Bewerberinnen oder Bewerber. Die Direktionen und die Gerichte informieren über freie Stellen.
+Stellen Vorrang, sofern sie mindestens gleich qualifiziert sind wie externe Bewerberinnen oder Bewerber. Die Direktionen und die obersten kantonalen Gerichte informieren über freie Stellen.36
 
 c. Information
 
@@ -370,7 +367,7 @@ für das übrige Personal.
 Arbeitsverhältnisses ausbezahlt, sofern nicht an Stelle einer Abfindung
 eine Verlängerung des Anstellungsverhältnisses vereinbart wurde.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 7
 
@@ -446,7 +443,7 @@ mente, die sich mit Angestellten und deren Arbeitsverhältnis befassen. Grundsä
 a. Personalakten
 2 Zu den Personalakten gehören insbesondere
 a. der Personalbogen und andere Akten mit Personalien und Angaben über persönliche Verhältnisse,
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 9
 
@@ -528,7 +525,7 @@ Aufbewahrungspflichten, für die Erteilung von Referenzauskünften
 oder im Zusammenhang mit Ansprüchen des oder der Angestellten
 aus dem Arbeitsverhältnis notwendig oder geeignet sind.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 11
 
@@ -607,7 +604,7 @@ A. Allgemeine Bestimmungen
 1: Administrative Funktionen,
 2: Technische und handwerkliche Funktionen,
 3: Funktionen der Justiz (ohne Rechtspflege) und der Polizei,
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 13
 
@@ -700,7 +697,7 @@ muss vom Amt, Gericht oder Notariat schriftlich bewilligt werden.
 verhältnisses im Verlaufe eines Monats wird der Lohn nach den zum des Ein- und
 Lohn berechtigenden Tagen einschliesslich der Sonntage berechnet. Austritts
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 15
 
@@ -799,7 +796,7 @@ Monate vor Fälligkeit erklären, ob die Auszahlung gewünscht wird.
 C. 13. Monatslohn
 § 50. Der 13. Monatslohn wird jeweils im Dezember ausgerichtet. Auszahlung
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 17
 
@@ -838,7 +835,7 @@ Taggelder,
 Sitzungsgelder,
 Spesen
 
-§ 55.32 1 Die Taggelder gemäss §§ 34 und 35 sowie 37–39 Personalverordnung3 betragen für eine ganztägige Beanspruchung 1/260 des Jahreslohnes gemäss Lohnstufe 1 der jeweiligen Einreihungsklasse.
+§ 55. 1 Die Taggelder gemäss §§ 34, 38 und 39 der Personalverordnung3 betragen für eine ganztägige Beanspruchung 1/260 des Jahreslohnes gemäss Lohnstufe 1 der jeweiligen Einreihungsklasse.36
 2 Soweit Gesetz oder Verordnung keine andere Regelung enthalten, wird den Kommissionen des Regierungsrates und seiner Direktionen sowie der obersten kantonalen Gerichte ein Sitzungsgeld gemäss
 den Ansätzen für die Kommissionen des Kantonsrates ausgerichtet.
 Darin inbegriffen ist die ordentliche Sitzungsvorbereitung.
@@ -895,7 +892,7 @@ kommen durch Lohnkürzung oder durch Anrechnung der Taggelder Unfall
 unter die Mindesthöhe gemäss dem massgebenden Bundesrecht und
 dem kantonalen Einführungsrecht fällt.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 19
 
@@ -991,7 +988,7 @@ an die Mittagsverpflegung, insbesondere an Lunch-Checks und die
 Vergünstigungen in Personalrestaurants.
 4 Wenn es im dienstlichen Interesse liegt, können Angestellte Drittpersonen einladen. Es werden die Gesamtkosten vergütet.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 21
 
@@ -1096,7 +1093,7 @@ Vom Beginn des Kalenderjahres an, in dem sie das
 60. Altersjahr vollenden
 6 Wochen
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 23
 
@@ -1191,7 +1188,7 @@ der eigenen Partnerschaft
 
 3 Arbeitstage
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 25
 
@@ -1347,7 +1344,7 @@ Sinne von Abs. 1 und 2 beschäftigt sind, berücksichtigen, soweit möglich, bei
 kursen werden pro Kalenderjahr höchstens 20 Arbeitstage Urlaub Tätigkeiten
 gewährt. Den Instruktorinnen und Instruktoren sowie für Einsätze in
 Ernstfällen wird die notwendige Zeit gewährt.
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 27
 
@@ -1434,7 +1431,7 @@ Muss die Angestellte ihre Tätigkeit wegen schwangerschaftsbedingter
 Beschwerden früher niederlegen, werden die letzten zwei Wochen der
 Abwesenheit vor der Niederkunft an den Mutterschaftsurlaub angerechnet.
 2 Beantragt die Angestellte den Aufschub der Mutterschaftsentschädigung wegen längeren Spitalaufenthalts des neugeborenen Kindes im
-Sinne von Art. 16c Abs. 2 des Bundesgesetzes über den Erwerbsersatz
+Sinne von Art. 16 c Abs. 2 des Bundesgesetzes über den Erwerbsersatz
 für Dienstleistende und bei Mutterschaft, verschiebt sich der Beginn
 des bezahlten Mutterschaftsurlaubes entsprechend. Hat die Angestellte
 ihren Urlaub bereits zwei Wochen vor der Niederkunft angetreten oder
@@ -1444,7 +1441,7 @@ Mutterschaftsurlaub angerechnet.
 Gesuch der Angestellten unter Wahrung des Urlaubsanspruches reduziert werden, soweit die dienstlichen Verhältnisse es zulassen.
 4 Der Mutter kann zusätzlich unbezahlter Urlaub gewährt werden.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 29
 
@@ -1536,7 +1533,7 @@ Dienstaussetzung; die Abklärung erfolgt innerhalb der ersten zwei
 Monate Abwesenheit,
 b. bei Feststellung einer möglicherweise länger dauernden Leistungseinbusse am Arbeitsplatz, die auf Krankheit oder Unfall zurückgeführt werden kann.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 31
 
@@ -1622,7 +1619,7 @@ e. die Durchführung einer vertrauensärztlichen Untersuchung verweigert oder ve
 Personalamt oder das zuständige oberste kantonale Gericht den Lohn
 fest.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 33
 
@@ -1706,7 +1703,7 @@ die beiden darauf folgenden Monate weiter ausgerichtet. Hätte ein
 befristetes Arbeitsverhältnis weniger lang gedauert, besteht der Anspruch in beiden Fällen nur bis zum Zeitpunkt der vorgesehenen Beendigung.30
 2 Für die Bemessung ist der volle Lohn, unabhängig von einer vorausgegangenen Kürzung, massgebend. Es besteht kein Anspruch auf Ausrichtung eines Dienstaltersgeschenkes.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 35
 
@@ -1800,7 +1797,7 @@ festgesetzt.
 Sonntage fallen, werden nicht nachgewährt. Die gleiche Regelung gilt
 sinngemäss für Ämter, in denen am Samstag oder Sonntag voll oder
 teilweise gearbeitet wird.
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 37
 
@@ -1895,7 +1892,7 @@ werden.
 Gründen möglich, gilt Arbeitsleistung gemäss Abs. 1 und 2 nicht als
 Überzeit.
 4 Als Überzeit gilt in jedem Fall die durch die Vorgesetzten angeordnete Beanspruchung an dienstfreien Tagen.
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 39
 
@@ -1986,7 +1983,7 @@ unfreiwilligen Arbeitsverhinderungen zusammen mit dem Lohn weiter ausgerichtet.
 dazu ermächtigten Ämter, Gerichte und das Notariatsinspektorat können bei besondern dienstlichen Verhältnissen für Angestellte Pikettdienst anordnen.
 2 Pikettdienst ist entweder Präsenzzeit am Arbeitsort oder Bereitschaft ausserhalb desselben.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 41
 
@@ -2072,7 +2069,7 @@ Arbeitszeugnis
 3 Im Übrigen bestimmen die Direktionen oder die von ihnen ermächtigten Ämter die Zuständigkeiten. Mit dem Ausstellen von Arbeitszeugnissen können insbesondere die Personaldienste beauftragt werden.
 4 Für das Personal der Rechtspflege bestimmen die obersten kantonalen Gerichte die Zuständigkeiten.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 43
 
@@ -2152,7 +2149,7 @@ dung im Eigentum des Kantons. Bei Computerprogrammen liegt das rechte
 Computerausschliessliche Verwendungsrecht beim Kanton. Die Direktion kann programmen
 den Angestellten die Auswertung oder das Verwendungsrecht überlassen.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 45
 
@@ -2232,7 +2229,7 @@ k. erledigt weitere ihm zugewiesene Aufgaben im Personalbereich.
 Direktionen erheben dazu Kennzahlen.
 2 Das Personalamt wertet die Kennzahlen zuhanden des Regierungsrates aus, erstattet diesem regelmässig Bericht und schlägt Massnahmen vor.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 47
 
@@ -2322,7 +2319,7 @@ des Hochbauamtes unterstellt. Das Hausdienstpersonal für alle Gebäude und Räu
 zuständigen Direktionen beziehungsweise Organen der Rechtspflege
 bezeichneten Vorgesetzten der betreffenden Dienststelle unterstellt.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 49
 
@@ -2416,7 +2413,7 @@ Bezirksverwaltung, einschliesslich Universität und Fachhochschulen, der Dienstj
 den Gerichten und Notariaten vor dem Inkrafttreten dieser Verordnung Bestand hatten, werden ungeachtet des Beschäftigungsgrades für
 die Berechnung der Dienstjahre mit berücksichtigt.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 51
 
@@ -2510,7 +2507,9 @@ Kraft seit 1. Juli 2010.
 1. Juli 2010.
 35 Fassung gemäss RRB vom 17. November 2010 (OS 65, 997; ABl 2010, 2610).
 In Kraft seit 1. Januar 2011.
-1. 1. 11 - 71
+36 Fassung gemäss RRB vom 14. September 2011 (OS 66, 814; ABl 2011, 2717).
+In Kraft seit 1. Dezember 2011.
+1. 1. 12 - 75
 
 53
 
@@ -2578,7 +2577,7 @@ Tierpflegergehilfe/-gehilfin
 Verwaltungsangestellte/r
 Waldarbeiter/in
 Weibel/in
-Klasse 833
+Klasse 833, 36
 Betriebsangestellte/r
 Chauffeur/Chauffeuse
 Datatypist/in
@@ -2590,7 +2589,6 @@ Laborhilfe
 Landwirtschaftliche/r Angestellte/r
 Magaziner/in
 Medizinisch-Technische/r Angestellte/r
-Notariatsangestellte/r
 Pflegehelfer/in
 Portier
 Sicherheitsangestellte/r
@@ -2600,7 +2598,7 @@ Verwaltungsangestellte/r
 Waldarbeiter/in
 Weibel/in
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 55
 
@@ -2697,7 +2695,7 @@ Tierpfleger/in
 Verwaltungssekretär/in
 Weibel/in
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 57
 
@@ -2797,7 +2795,7 @@ Hauswirtschaftliche/r Betriebsleiter/in
 Hebamme
 Informatiker/in mbA
 Instruktor/in des Zivilschutzes
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 59
 
@@ -2828,7 +2826,7 @@ Therapeut/in mbA
 Verwaltungsassistent/in
 Verwaltungssekretär/in mbA
 Vorarbeiter/in
-Klasse 1533
+Klasse 1533, 36
 Aktivierungsfachfrau/-mann HF
 Arbeitsagoge/-agogin
 Aufseher/in mbA
@@ -2865,6 +2863,7 @@ Leiter/in Labor
 Materialverwalter/in
 Medizinisch-Technische/r Assistent/in mbA
 Notariatsassistent/in
+Notariatssekretär/in mbA
 Oberaufseher/in
 Obergärtner/in
 Oberpfleger/in am Tierspital
@@ -2896,8 +2895,7 @@ Fachfrau/-mann Operationstechnik HF mbA
 Hauswirtschaftliche/r Betriebsleiter/in mbA
 Hebamme mbA
 Hebamme/Geburtshelfer FH
-Informatikspezialist/in
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 61
 
@@ -2905,6 +2903,7 @@ Informatikspezialist/in
 
 Vollzugsverordnung zum Personalgesetz
 
+Informatikspezialist/in
 Informations- und Dokumentationsspezialist/in
 Ingenieur/in
 Instruktor/in des Zivilschutzes
@@ -2954,7 +2953,7 @@ Vollzugsverordnung zum Personalgesetz
 
 177.111
 
-Klasse 1733
+Klasse 1733, 36
 Adjunkt/in
 Aktivierungsfachfrau/-mann HF mbA
 Architekt/in
@@ -2965,6 +2964,7 @@ Controller/in
 Ergotherapeut/in FH mbA
 Ernährungsberater/in FH mbA
 Gefängnisverwalter/in
+Gerichtsschreiber/in an einem Bezirksgericht
 Hauswirtschaftliche/r Betriebsleiter/in mbA
 Hebamme/Geburtshelfer FH mbA
 Informatikspezialist/in
@@ -2973,7 +2973,6 @@ Ingenieur/in
 Inspektor/in
 Instruktor/in des Zivilschutzes
 Juristische/r Sekretär/in
-Juristische/r Sekretär/in an einem Bezirksgericht
 Küchenchef/in
 Leitende/r Bibliothekar/in
 Leiter/in Abteilung/Bereich Pflege
@@ -2998,7 +2997,7 @@ Rechnungssekretär/in
 Revisor/in
 Sektorleiter/in
 Sozialarbeiter/in
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 63
 
@@ -3014,7 +3013,7 @@ Wachtmeister mbA des Polizeikorps
 Werkstattchef/in
 Wissenschaftliche/r Bibliothekar/in
 Wissenschaftliche/r Mitarbeiter/in
-Klasse 1833
+Klasse 1833, 36
 Abteilungschef/in
 Adjunkt/in
 Architekt/in
@@ -3027,13 +3026,13 @@ Ergotherapeut/in FH mbA
 Ernährungsberater/in FH mbA
 Feldweibel des Polizeikorps
 Gefängnisverwalter/in
+Gerichtsschreiber/in an einem Bezirksgericht
 Hauswirtschaftliche/r Betriebsleiter/in mbA
 Informatikspezialist/in
 Informations- und Dokumentationsspezialist/in
 Ingenieur/in
 Inspektor/in
 Juristische/r Sekretär/in
-Juristische/r Sekretär/in an einem Bezirksgericht
 Küchenchef/in
 Leitende/r Bibliothekar/in
 Leiter/in Abteilung/Bereich Pflege
@@ -3067,7 +3066,7 @@ Steuerkommissär/in
 Werkstattchef/in
 Wissenschaftliche/r Bibliothekar/in
 Wissenschaftliche/r Mitarbeiter/in
-Klasse 1933
+Klasse 1933, 36
 Abteilungschef/in
 Adjunkt/in
 Architekt/in
@@ -3079,13 +3078,14 @@ Chefinstruktor/in des Zivilschutzes
 Controller/in
 Feldweibel mbA des Polizeikorps
 Gefängnisverwalter/in
+Gerichtsschreiber/in an einem Bezirksgericht
+Gerichtsschreiber/in an einem obersten kantonalen Gericht
+Gerichtsschreiber/in an einem Rekursgericht
 Informatikspezialist/in
 Informations- und Dokumentationsspezialist/in
 Ingenieur/in
 Inspektor/in
 Juristische/r Sekretär/in
-Juristische/r Sekretär/in an einem Bezirksgericht
-Juristische/r Sekretär/in an einem obersten kantonalen Gericht
 Leiter/in Abteilung/Bereich Pflege
 Leiter/in Biomedizinische Analytik
 Leiter/in Gebärabteilung
@@ -3097,8 +3097,7 @@ Logopäde/-pädin
 Notar/-Stellvertreter/in
 Oberassistent/in
 Organisator/in
-Personalbereichsleiter/in
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 65
 
@@ -3106,6 +3105,7 @@ Personalbereichsleiter/in
 
 Vollzugsverordnung zum Personalgesetz
 
+Personalbereichsleiter/in
 Pflegewissenschafter/in
 Physiowissenschafter/in
 Psychologe/-login
@@ -3115,24 +3115,25 @@ Sozialarbeiter/in mbA
 Steuerkommissär/in
 Wissenschaftliche/r Bibliothekar/in
 Wissenschaftliche/r Mitarbeiter/in
-Klasse 2033
+Klasse 2033, 36
 Abteilungschef/in
 Adjutant des Polizeikorps
 Adjunkt/in
 Architekt/in
 Assistenzarzt/-ärztin
 Berufsberater/in mbA
-Bezirksgerichtsschreiber/in
 Bezirksratsschreiber/in
 Chef/in des Rechnungswesens
 Controller/in
+Gerichtsschreiber/in an einem obersten kantonalen Gericht
+Gerichtsschreiber/in an einem Rekursgericht
 Habilitierte/r Oberassistent/in
 Informatik-Controller/in
 Informatikspezialist/in
 Informations- und Dokumentationsspezialist/in
 Ingenieur/in
 Juristische/r Sekretär/in
-Juristische/r Sekretär/in an einem obersten kantonalen Gericht
+Leitende/r Bezirksgerichtsschreiber/in
 Leiter/in Abteilung/Bereich Pflege
 Leiter/in biomedizinische Analytik
 Leiter/in des Pflegedienstes
@@ -3147,33 +3148,35 @@ Personalbereichsleiter/in
 Pflegewissenschafter/in
 Physiowissenschafter/in
 Psychologe/-login
-Revisor/in
-Schulleiter/in
 66
 
 Vollzugsverordnung zum Personalgesetz
 
 177.111
 
+Revisor/in
+Schulleiter/in
 Spitalarzt/-ärztin
 Steuerkommissär/in
 Wissenschaftliche/r Bibliothekar/in
 Wissenschaftliche/r Mitarbeiter/in
-Klasse 2133
+Klasse 2133, 36
 Abteilungschef/in
 Adjunkt/in mbA
 Architekt/in mbA
 Assistenzarzt/-ärztin
-Bezirksgerichtsschreiber/in
 Bezirksratsschreiber/in
 Chef/in des Rechnungswesens
 Controller/in mbA
+Gerichtsschreiber/in mbA an einem obersten kantonalen Gericht
+Gerichtsschreiber/in mbA an einem Rekursgericht
 Habilitierte/r Oberassistent/in
 Informatikspezialist/in mbA
 Informations- und Dokumentationsspezialist/in mbA
 Ingenieur/in mbA
 Juristische/r Sekretär/in mbA
-Juristische/r Sekretär/in mbA an einem obersten kantonalen Gericht
+Leitende/r Bezirksgerichtsschreiber/in
+Leitende/r Gerichtsschreiber/in Verwaltungsgericht
 Leitende/r Psychologe/-login
 Leiter/in Abteilung/Bereich Pflege
 Leiter/in Biomedizinische Analytik
@@ -3193,11 +3196,8 @@ Steuerkommissär/in mbA
 Wissenschaftliche/r Abteilungsleiter/in
 Wissenschaftliche/r Bibliothekar/in mbA
 Wissenschaftliche/r Mitarbeiter/in mbA
-Klasse 2233
-Abteilungschef/in
-Adjunkt/in mbA
-Architekt/in mbA
-1. 1. 11 - 71
+
+1. 1. 12 - 75
 
 67
 
@@ -3205,18 +3205,24 @@ Architekt/in mbA
 
 Vollzugsverordnung zum Personalgesetz
 
-Bezirksgerichtsschreiber/in
+Klasse 2233, 36
+Abteilungschef/in
+Adjunkt/in mbA
+Architekt/in mbA
 Chef/in des Rechnungswesens
 Chef/in Zentrale Dienste/Logistik
 Controller/in mbA
+Gerichtsschreiber/in mbA an einem obersten kantonalen Gericht
+Gerichtsschreiber/in mbA an einem Rekursgericht
 Habilitierte/r Oberassistent/in
 Informatikspezialist/in mbA
 Informations- und Dokumentationsspezialist/in mbA
 Ingenieur/in mbA
 Jugendsekretär/in
 Juristische/r Sekretär/in mbA
-Juristische/r Sekretär/in mbA an einem obersten kantonalen Gericht
 Kreisforstmeister/in
+Leitende/r Bezirksgerichtsschreiber/in
+Leitende/r Gerichtsschreiber/in Verwaltungsgericht
 Leitende/r Psychologe/-login
 Leiter/in des Pflegedienstes
 Notar/in
@@ -3230,71 +3236,67 @@ Steuerkommissär/in mbA
 Wissenschaftliche/r Abteilungsleiter/in
 Wissenschaftliche/r Bibliothekar/in mbA
 Wissenschaftliche/r Mitarbeiter/in mbA
-Klasse 2333
+Klasse 2333, 36
 Abteilungschef/in
 Adjunkt/in mbA
 Architekt/in mbA
 Betreibungsinspektor/in
 Chef/in des Rechnungswesens
 Controller/in mbA
+Gerichtsschreiber/in mbA an einem obersten kantonalen Gericht
 Informatikspezialist/in mbA
 Informations- und Dokumentationsspezialist/in mbA
 Ingenieur/in mbA
 Jugendanwalt/-anwältin
-Jugendsekretär/in
-Juristische/r Sekretär/in mbA
-Juristische/r Sekretär/in mbA an einem obersten kantonalen Gericht
-Leitende/r Psychologe/-login
-Leiter/in des Pflegedienstes
-Notar/in
-Oberarzt/-ärztin
 68
 
 Vollzugsverordnung zum Personalgesetz
 
 177.111
 
+Jugendsekretär/in
+Juristische/r Sekretär/in mbA
+Leitende/r Gerichtsschreiber/in an einem Rekursgericht
+Leitende/r Gerichtsschreiber/in Verwaltungsgericht
+Leitende/r Psychologe/-login
+Leiter/in des Pflegedienstes
+Notar/in
+Oberarzt/-ärztin
 Revisor/in mbA
 Statthalter/in
 Steuerkommissär/in mbA
 Wissenschaftliche/r Abteilungsleiter/in
 Wissenschaftliche/r Mitarbeiter/in mbA
-Klasse 2433
+Klasse 2433, 36
 Amtschef/in
 Bezirksrichter/in
 Chef/in Fach- und Rechtsdienst
 Chefrevisor/in
 Chefsteuerkommissär/in
-Erste/r Gerichtsschreiber/in am Bezirksgericht Zürich
-Geschworenengerichtsschreiber/in
-Handelsgerichtsschreiber/in
+Erste/r Leitende/r Gerichtsschreiber/in am Bezirksgericht Zürich
 Hauptabteilungschef/in
 Hauptmann des Polizeikorps
 Jugendanwalt/-anwältin
-Kanzleivorstand
+Leitende/r Gerichtsschreiber/in am Handelsgericht
+Leitende/r Gerichtsschreiber/in am Obergericht
 Leiter/in des Pflegedienstes
 Notar/in
 Oberarzt/-ärztin
+Richter/in am Steuerrekursgericht
 Staatsanwalt/-anwältin
 Statthalter/in
-Klasse 2533
+Stellvertretende/r Kanzleichef/in des Baurekursgerichts
+Klasse 2533, 36
 Amtschef/in
 Bezirksrichter/in
 Chefrevisor/in
 Chefsteuerkommissär/in
 Hauptabteilungschef/in
 Jugendanwalt/-anwältin
-Kanzleichef/in der Baurekurskommissionen
 Leitende/r Arzt/Ärztin
 Notariatsinspektor/in
 Oberarzt/-ärztin
-Staatsanwalt/-anwältin
-Staatsarchivar/in
-Statthalter/in
-Stellvertreter/in des/der Generalsekretärs/-sekretärin
-Verwaltungsdirektor/in
-
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 69
 
@@ -3302,11 +3304,20 @@ Verwaltungsdirektor/in
 
 Vollzugsverordnung zum Personalgesetz
 
-Klasse 2619
+Richter/in am Steuerrekursgericht
+Staatsanwalt/-anwältin
+Staatsarchivar/in
+Statthalter/in
+Stellvertretende/r Kanzleichef/in des Baurekursgerichts
+Stellvertreter/in des/der Generalsekretärs/-sekretärin
+Verwaltungsdirektor/in
+Klasse 2619, 36
+Abteilungspräsident/in des Steuerrekursgerichts
 Amtschef/in
 Bezirksrichter/in
 Geschäftsleitende/r Notariatsinspektor/in
 Hauptabteilungschef/in
+Kanzleichef/in des Baurekursgerichts
 Jugendstaatsanwalt/-anwältin
 Leitende/r Arzt/Ärztin
 Leitende/r Staatsanwalt/-anwältin
@@ -3314,14 +3325,14 @@ Major des Polizeikorps
 Sonderstaatsanwalt/-anwältin
 Stellvertreter/in des/der Generalsekretärs/-sekretärin
 Verwaltungsdirektor/in
-Klasse 2719
+Klasse 2719, 36
 Amtschef/in
 Chefarzt/-ärztin
 Hauptabteilungschef/in
 Leitende/r Jugendstaatsanwalt/-anwältin
 Oberstaatsanwalt/-anwältin
 Präsident/in eines Bezirksgerichts
-Präsident/in der Steuerrekurskommission
+Präsident/in des Steuerrekursgerichts
 Stellvertreter/in des/der Staatsschreibers/-schreiberin
 Verwaltungsdirektor/in
 Klasse 28
@@ -3331,15 +3342,22 @@ Generalsekretär/in
 Oberstleutnant des Polizeikorps
 Präsident/in des Bezirksgerichts Zürich
 Verwaltungsdirektor/in
+
+70
+
+Vollzugsverordnung zum Personalgesetz
+
+177.111
+
 Klasse 2933
 Chef/in des Steueramtes
 Kommandant/in (Oberst) des Polizeikorps
 Leitende/r Oberstaatsanwalt/-anwältin
 Staatsschreiber/in
 
-70
+1. 1. 12 - 75
 
-1. 1. 11 - 71
+71
 
 Lohnstufe 29
 Lohnstufe 28
@@ -3814,11 +3832,11 @@ Anhang 2:35
 65 178 68 855 72 925
 62 871 66 414 70 338
 
-Vollzugsverordnung zum Personalgesetz
-
 177.111
 
-71
+72
+
+Vollzugsverordnung zum Personalgesetz
 
 Lohnstufe 29
 Lohnstufe 28
@@ -3916,8 +3934,10 @@ Lohnklasse
 
 Beträge der Lohnklassen
 
+Vollzugsverordnung zum Personalgesetz
+
+1. 1. 12 - 75
+
 177.111
 
-72
-
-Vollzugsverordnung zum Personalgesetz
+73
