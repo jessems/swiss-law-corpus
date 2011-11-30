@@ -4,8 +4,8 @@ sr: "0.632.312.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/235"
 title: "Accord de libre-échange du 21 juin 2001 entre les Etats de l'AELE et la République de Croatie (avec prot. d'entente et annexes)"
 lang: "fr"
-version: "2010-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/235/20101130/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-235-20101130-fr-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/235/20111201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-235-20111201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 14 mars 20022
 Instrument de ratification déposé par la Suisse le 6 juin 2002
 Entré en vigueur pour la Suisse le 1er septembre 2002
 
-(Etat le 30 novembre 2010)
+(Etat le 1er décembre 2011)
 
 La République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège,
 la Confédération suisse (ci-après dénommés les Etats de l’AELE), d’une part,
@@ -846,7 +846,6 @@ Ac. entre les Etats membres de l’AELE et la Croatie
 0.632.312.911
 
 Liste des annexes16
-Record of Understanding – Protocole d’entente
 Annex I
 Annex II
 Annex III
@@ -902,10 +901,10 @@ Annex V
 Annex II
 Rules of procedure of the Joint Committee
 
-Ces documents (publiés en partie au RO 2003 1424, 2004 3731) (à l’exception du
-protocole d’entente) ne sont publiés ni au RO ni au RS (voir RO 2010 5433). Ils ne
-sont disponibles qu’en anglais et peuvent être consultés sur le site Internet de l’AELE,
-à l’adresse suivante: http://www.efta.int/legal-texts/free-trade-relations/croatia/
+Ces documents sont publiés en partie au RO (RO 2003 1424, 2004 3731). Leurs mod. ne
+sont publiés ni au RO ni au RS (voir RO 2010 5433, 2011 6063, 6065, 6067 et 6069). Ils
+ne sont disponibles qu’en anglais et peuvent être consultés sur le site Internet de l’AELE:
+www.efta.int/free-trade/free-trade-agreements/croatia/
 
 19
 
