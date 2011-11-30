@@ -4,8 +4,8 @@ sr: "414.713.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/570"
 title: "Convention du 24 août 2007 entre la Confédération et les cantons sur la création de filières d'études master dans les hautes écoles spécialisées (Convention master HES)"
 lang: "fr"
-version: "2007-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/570/20071001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-570-20071001-fr-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/570/20111201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-570-20111201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dans les hautes écoles spécialisées
 414.713.1
 
 (Convention master HES)
-du 24 août 2007 (Etat le 1er octobre 2007)
+du 24 août 2007 (Etat le 1er décembre 2011)
 
 Le Département fédéral de l’économie (DFE)
 et
@@ -77,9 +77,9 @@ RO 2007 4291
 1
 RS 414.71
 2
-Cet accord intercantonal n’est pas publié dans le RO. Le texte peut être obtenu auprès du
+Cet ac. intercantonal n’est pas publié au RO. Le texte peut être obtenu auprès du
 Secrétariat général de la Conférence suisse des directeurs cantonaux de l’instruction
-publique (CDIP), Zähringerstr. 25, Case postale 5975, 3001 Berne ou consulté sur le site
+publique (CDIP), Speichergasse 6, Case postale 660, 3007 Berne ou consulté sur le site
 internet www.edk.ch.
 
 1
@@ -103,21 +103,21 @@ Demande et autorisation
 A la demande de la haute école spécialisée, le DFE peut, à titre d’essai et pour une
 durée limitée, autoriser la gestion de la filière d’études si celle-ci satisfait aux exigences posées à l’art. 1.
 
-2 Une fois la filière d’études accréditée, il peut, à la demande de la haute école
-
-spécialisée, autoriser pour une durée illimitée la gestion de la filière d’études si
-celle-ci satisfait durablement aux exigences posées à l’art. 1.
-3 Il consulte au préalable le Conseil suisse des hautes écoles spécialisées de la CDIP
+2 Il consulte au préalable le Conseil suisse des hautes écoles spécialisées de la CDIP
 
 et la Conférence suisse des hautes écoles spécialisées. Si la demande émane d’une
-haute école spécialisée privée, il consulte au préalable également le canton où cette
-école a son siège.
+haute école spécialisée privée, il consulte au préalable également le canton où la
+haute école spécialisée a son siège.3
+3 Une fois la filière d’études accréditée, la haute école spécialisée peut continuer à
+
+gérer la filière d’études pour une durée illimitée si celle-ci satisfait aux exigences
+posées à l’art. 1.4
 Art. 4
 
 Droit aux subventions
 
 Conformément à l’art. 18 LHES et l’art. 4, al. 1 et 2, de l’accord intercantonal du
-12 juin 2003 sur les hautes écoles spécialisées3, les hautes écoles spécialisées de
+12 juin 2003 sur les hautes écoles spécialisées5, les hautes écoles spécialisées de
 droit public ont droit à des subventions pour leurs filières d’études master qui ont été
 autorisées.
 Art. 5
@@ -135,29 +135,53 @@ Art. 6
 Validité et entrée en vigueur
 
 1 La présente convention est valable dès que le DFE et la CDIP l’ont signée.
-2 Le DFE fixe la date d’entrée en vigueur d’entente avec la CDIP4.
-
-Art. 7
-
-Durée de validité
-
-La validité de la présente convention est limitée à fin 2011.
+2 Le DFE fixe la date d’entrée en vigueur d’entente avec la CDIP6.
 
 3
-
 4
+5
+
+6
 
 2
 
-Cet accord intercantonal n’est pas publié dans le RO. Le texte peut être obtenu auprès du
+Nouvelle teneur selon le ch. I de la Conv. du 10 nov. 2011, en vigueur depuis le
+1er déc. 2011 (RO 2011 5013).
+Nouvelle teneur selon le ch. I de la Conv. du 10 nov. 2011, en vigueur depuis le
+1er déc. 2011 (RO 2011 5013).
+Cet ac. intercantonal n’est pas publié au RO. Le texte peut être obtenu auprès du
 Secrétariat général de la Conférence suisse des directeurs cantonaux de l’instruction
-publique (CDIP), Zähringerstr. 25, Case postale 5975, 3001 Berne ou consulté sur le site
+publique (CDIP), Speichergasse 6, Case postale 660, 3007 Berne ou consulté sur le site
 internet www.edk.ch.
 L’entrée en vigueur est fixée par le DFE le 24 août 2007 à compter du 1er octobre 2007.
 
+Convention master HES
+
+Art. 7
+
 414.713.1
 
-Convention master HES
+Durée de validité
+
+1 La validité de la présente convention est limitée à fin 2011.
+2 Sa durée de validité est prolongée jusqu’au 31 décembre 2014, au plus tard toute-
+
+fois jusqu’à la date de l’entrée en vigueur de la loi fédérale du 30 septembre 2011
+sur l’encouragement des hautes écoles et la coordination dans le domaine suisse des
+hautes écoles (LEHE)7.8
+
+7
+8
+
+RS 414.41; FF 2011 6863
+Introduit par le ch. I de la Conv. du 10 nov. 2011, en vigueur depuis le
+1er déc. 2011 (RO 2011 5013).
+
+3
+
+414.713.1
+
+Haute école
 
 Annexe
 (art. 1, al. 2, let. b)
@@ -200,7 +224,7 @@ totaliser jusqu'à 120 crédits.
 
 2.3
 
-Un crédit correspond à un volume de travail de 25 à 30 heures5.
+Un crédit correspond à un volume de travail de 25 à 30 heures9.
 
 3
 
@@ -230,7 +254,9 @@ répétition de contenus du cycle bachelor; les éléments par nature répétiti
 Un lien tangible existe entre l’enseignement et la recherche scientifique,
 en particulier dans la conception de l’enseignement et de l’étude.
 
-5
+9
+
+4
 
 Art. 2, al. 2, des Directives du Conseil des HES du 5 déc. 2002 pour la mise en œuvre de
 la Déclaration de Bologne dans les hautes écoles spécialisées et pédagogiques (version
@@ -239,13 +265,11 @@ obtenues auprès de l’Office fédéral de la formation professionnelle et de l
 (OFFT), Effingerstrasse 27, 3003 Berne ou consultées sur le site internet de la Conférence
 suisse des directeurs cantonaux de l’instruction publique www.edk.ch.
 
-3
-
-414.713.1
+Convention master HES
 
 4
 
-Haute école
+414.713.1
 
 Conditions d’admission
 Les conditions d’admission aux filières d’études master assurent la cohérence
@@ -302,4 +326,10 @@ spécialisées de droit public suivent les recommandations conjointes de la
 Confédération et des cantons en ce qui concerne l’offre d’études et la fixation
 de priorités en matière de recherche.
 
-4
+5
+
+414.713.1
+
+6
+
+Haute école

@@ -4,8 +4,8 @@ sr: "414.713.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/570"
 title: "Vereinbarung vom 24. August 2007 zwischen dem Bund und den Kantonen über den Aufbau von Masterstudiengängen an Fachhochschulen (Fachhochschulmastervereinbarung)"
 lang: "de"
-version: "2007-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/570/20071001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-570-20071001-de-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/570/20111201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-570-20111201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ an Fachhochschulen
 414.713.1
 
 (Fachhochschulmastervereinbarung)
-vom 24. August 2007 (Stand am 1. Oktober 2007)
+vom 24. August 2007 (Stand am 1. Dezember 2011)
 
 Das Eidgenössische Volkswirtschaftsdepartement (EVD)
 und
@@ -68,7 +68,9 @@ AS 2007 4291
 SR 414.71
 2
 Nicht in der AS veröffentlicht. Der Text der Vereinbarung kann beim Generalsekretariat
-der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK), Zähringerstrasse 25, Postfach 5975, 3001 Bern bezogen und unter www.edk.ch eingesehen werden.
+der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK), Haus der
+Kantone, Speichergasse 6, Postfach 660, 3000 Bern 7 bezogen oder unter www.edk.ch
+eingesehen werden.
 
 1
 
@@ -100,20 +102,19 @@ Gesuch und Bewilligung
 
 versuchsweise und befristet bewilligen, wenn dieser die Anforderungen nach Artikel
 1 erfüllt.
-2 Ist der Studiengang akkreditiert, so kann es, auf Gesuch der Fachhochschule, die
-
-Führung des Studiengangs unbefristet bewilligen, wenn dieser die Voraussetzungen
-nach Artikel 1 weiterhin erfüllt.
-3 Es hört vorgängig den Schweizerischen Fachhochschulrat der EDK und die Konfe-
+2 Es hört vorgängig den Schweizerischen Fachhochschulrat der EDK und die Konfe-
 
 renz der Fachhochschulen der Schweiz an. Bei Gesuchen privater Fachhochschulen
-hört es vorgängig auch den Standortkanton an.
+hört es zudem vorgängig den Standortkanton an.3
+3 Ist der Studiengang akkreditiert, so kann die Fachhochschule den Studiengang
+
+unbefristet weiterführen, wenn dieser die Voraussetzungen nach Artikel 1 erfüllt.4
 Art. 4
 
 Beitragsberechtigung
 
 Öffentlich-rechtliche Fachhochschulen haben für ihre bewilligten Masterstudiengänge das Recht auf Beiträge nach Artikel 18 FHSG sowie nach Artikel 4 Absätze 1
-und 2 der Interkantonalen Fachhochschulvereinbarung vom 12. Juni 20033.
+und 2 der Interkantonalen Fachhochschulvereinbarung vom 12. Juni 20035.
 Art. 5
 
 Verfahren und Rechtsmittel
@@ -131,17 +132,21 @@ Rechtsgültigkeit und Inkrafttreten
 1 Die Vereinbarung wird rechtsgültig, wenn das EVD und die EDK sie unterzeichnet
 
 haben.
-2 Das EVD bestimmt im Einvernehmen mit der EDK das Inkrafttreten4.
-
+2 Das EVD bestimmt im Einvernehmen mit der EDK das Inkrafttreten6.
 3
-
 4
+5
 
 2
 
+Fassung gemäss Ziff. I der Vereinb. vom 10. Nov. 2011, in Kraft seit 1. Dez. 2012
+(AS 2011 5013).
+Fassung gemäss Ziff. I der Vereinb. vom 10. Nov. 2011, in Kraft seit 1. Dez. 2012
+(AS 2011 5013).
 Nicht in der AS veröffentlicht. Der Text der Vereinbarung kann beim Generalsekretariat
-der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK), Zähringerstrasse 25, Postfach 5975, 3001 Bern bezogen und unter www.edk.ch eingesehen werden.
-Vom EVD am 24. August 2007 auf den 1. Oktober 2007 in Kraft gesetzt.
+der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK), Haus der
+Kantone, Speichergasse 6, Postfach 660, 3000 Bern 7 bezogen oder unter www.edk.ch
+eingesehen werden.
 
 Fachhochschulmastervereinbarung
 
@@ -151,7 +156,20 @@ Art. 7
 
 Befristung
 
-Diese Vereinbarung ist bis Ende 2011 befristet.
+1 Diese Vereinbarung ist bis Ende 2011 befristet.
+2 Ihre Geltungsdauer wird bis zum 31. Dezember 2014 verlängert, längstens jedoch
+
+bis zum Inkrafttreten des Bundesgesetzes vom 30. September 20117 über die Förderung der Hochschulen und die Koordination im schweizerischen Hochschulbereich
+(HFKG).8
+
+6
+7
+8
+
+Vom EVD am 24. August 2007 auf den 1. Oktober 2007 in Kraft gesetzt.
+SR 414.41; BBl 2011 7455
+Eingefügt durch Ziff. I der Vereinb. vom 11. Nov. 2011, in Kraft seit 1. Dez. 2012
+(AS 2011 5013).
 
 3
 
@@ -197,7 +215,7 @@ Diplome, können Masterstudiengänge bis zu 120 Kreditpunkte umfassen.
 
 2.3
 
-Ein Kreditpunkt entspricht einem Arbeitsaufwand von 25–30 Stunden5.
+Ein Kreditpunkt entspricht einem Arbeitsaufwand von 25–30 Stunden9.
 
 3
 
@@ -226,14 +244,12 @@ sich um wesensgemäss repetitive Elemente (z.B. Üben am Instrument).
 Der Bezug der Lehre zur Forschung muss nachgewiesen sein, insbesondere
 durch die Ausgestaltung des forschenden Lehrens und Lernens.
 
-5
+9
 
 Art. 2 Abs. 2 der Richtlinien des Fachhochschulrats vom 5. Dez. 2002 für die Umsetzung
-der Erklärung von Bologna an den Fachhochschulen und den Pädagogischen
-Hochschulen (in der Fassung vom 1. April 2004). Nicht in der AS veröffentlicht.
-Die Richtlinien können beim Bundesamt für Berufsbildung und Technologie (BBT),
-Effingerstrasse 27, 3003 Bern, bezogen und auf der Website der Schweizerischen
-Konferenz der kantonalen Erziehungsdirektoren (www.edk.ch) eingesehen werden.
+der Erklärung von Bologna an den Fachhochschulen und den Pädagogischen Hochschulen (in der Fassung vom 1. April 2004). Nicht in der AS veröffentlicht. Die Richtlinien
+können beim Bundesamt für Berufsbildung und Technologie (BBT), Effingerstrasse 27,
+3003 Bern bezogen oder auf den Internetseiten der EDK eingesehen werden.
 
 4
 
