@@ -1,79 +1,81 @@
 ---
 jurisdiction: "FR"
 number: "431.63"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2011/12"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2012/13"
 lang: "fr"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/30314/fr"
+version: "2011-12-01"
+source: "https://www.lexfind.ch/tolv/30315/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6308"
 format: "pdf"
 ---
 
 431.63
 Ordonnance
-du 16 novembre 2010
+du 8 novembre 2011
 
 concernant l’admission des candidats et candidates
 étrangers aux études de médecine à l’Université de
-Fribourg pour l’année académique 2011/12
+Fribourg pour l’année académique 2012/13
 
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi du 19 novembre 1997 sur l’Université ;
 Considérant :
-Le nombre de places disponibles dans les facultés de médecine suisses
-pour les études de médecine humaine et dentaire est limité depuis des
-années, en particulier en raison des exigences inhérentes à la formation
-clinique.
+Le nombre de places disponibles dans les facultés de médecine suisses pour
+les études de médecine humaine et dentaire est limité depuis des années, en
+particulier en raison des exigences inhérentes à la formation clinique.
 Comme il s’agit d’une profession réglementée sur le plan fédéral et
 essentielle pour le fonctionnement du système de santé national, il est
 prioritaire que la formation couvre les besoins propres du pays. Pour cette
-raison, la Conférence universitaire suisse (CUS) avait émis en 1976, puis
-en 1998, une directive visant à restreindre l’accès des candidats et
-candidates étrangers aux études de médecine en Suisse.
+raison, la Conférence universitaire suisse (CUS) avait émis en 1976, puis en
+1998, une directive visant à restreindre l’accès des candidats et candidates
+étrangers aux études de médecine en Suisse.
 En sa séance du 12 octobre 2006, la CUS a recommandé aux cantons
 universitaires concernés d’inscrire dans leur base légale la limitation de
 l’admission des candidats et candidates étrangers aux études de médecine.
 Demeurent réservées les conditions d’admission générales de l’Université
 de Fribourg.
 La présente ordonnance a été préavisée favorablement par le Rectorat de
-l’Université de Fribourg, en sa séance du 19 octobre 2010.
+l’Université de Fribourg, en sa séance du 18 octobre 2011.
 Sur la proposition de la Direction de l’instruction publique, de la culture et
 du sport,
 
 Arrête :
-
-1
-
-Université, admisssion des étrangers aux études de médecine – O
-
-431.63
-
 Art. 1
 Champ d’application et but
 1 La présente ordonnance s’applique aux études de médecine humaine et
-dentaire à l’Université de Fribourg pour l’année académique 2011/12.
+dentaire à l’Université de Fribourg pour l’année académique 2012/13.
+
+1
+
+Université, admission des étrangers aux études de médecine – O
+
+431.63
+
 2 Elle règle la limitation de l’admission aux études de médecine humaine et
+
 dentaire des candidats et candidates étrangers.
 Art. 2
+
 Admission aux études de médecine
-1 Les candidats et candidates étrangers suivants sont admissibles aux
-études de médecine :
+
+1 Les candidats et candidates étrangers suivants sont admissibles aux études
+
+de médecine :
 a) les ressortissants et ressortissantes du Liechtenstein ;
 b) les étrangers et étrangères établis en Suisse ou au Liechtenstein ;
 c) les étrangers et étrangères domiciliés en Suisse
 – dont les parents sont établis en Suisse ;
 – dont les parents, domiciliés en Suisse, sont des ressortissants d’un
-Etat membre de la Communauté européenne (CE), à condition
-qu’ils aient moins de 21 ans ou soient à charge (conformément à
-l’annexe I de l’Accord sur la libre circulation avec la CE, art. 3,
-§ 6) ;
+Etat membre de l’Union européenne (UE), à condition qu’ils aient
+moins de 21 ans ou soient à charge (conformément à l’annexe I de
+l’Accord sur la libre circulation avec l’UE, art. 3, § 6) ;
 – qui sont mariés avec un ressortissant ou une ressortissante suisse ou
 dont le conjoint ou la conjointe est soit établi-e en Suisse depuis au
 moins cinq ans, soit en possession d’un permis de travail suisse
 depuis au moins cinq ans ;
-– qui sont en possession d’un permis de travail suisse depuis au
-moins cinq ans ou dont les parents sont en possession d’un permis
-de travail suisse depuis au moins cinq ans ;
+– qui sont en possession d’un permis de travail suisse depuis au moins
+cinq ans ou dont les parents sont en possession d’un permis de
+travail suisse depuis au moins cinq ans ;
 – qui ont un certificat de maturité suisse ou un certificat de maturité
 cantonal reconnu sur le plan suisse (selon l’ordonnance du 15
 février 1995 sur la reconnaissance des certificats de maturité
@@ -87,29 +89,30 @@ universitaires) ;
 d) les étrangers et étrangères dont les parents jouissent du statut de
 diplomates en Suisse ;
 e) les réfugié-e-s reconnus par la Suisse.
-2
-
-Université, admisssion des étrangers aux études de médecine – O
-
-431.63
-
 2 Les conditions ci-dessus doivent être remplies comme il suit :
-
 a) les étrangers et étrangères mentionnés à l’alinéa 1 let. a à d doivent
 disposer des documents établissant leur droit d’accès aux études de
 médecine au plus tard le jour de l’échéance du délai d’inscription aux
+2
+
+Université, admission des étrangers aux études de médecine – O
+
+431.63
+
 études de médecine fixé par la Conférence universitaire suisse (CUS).
 Le diplôme de fin d’études peut être déposé ultérieurement ;
 b) les réfugié-e-s mentionnés à l’alinéa 1 let. e doivent avoir déposé une
 demande d’asile en Suisse au plus tard le jour de l’échéance du délai
 d’inscription aux études de médecine fixé par la CUS et avoir obtenu
 l’asile au plus tard le jour du début des cours du semestre d’automne
-2011.
+2012.
 3 Demeurent réservées les conditions d’admission générales de l’Université
 de Fribourg ainsi qu’une éventuelle limitation fondée sur un test
 d’aptitudes.
 Art. 3
+
 Entrée en vigueur
-Cette ordonnance entre en vigueur le 1er décembre 2010.
+
+Cette ordonnance entre en vigueur le 1er décembre 2011.
 
 3

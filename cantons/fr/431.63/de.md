@@ -1,21 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "431.63"
-title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2011/12"
+title: "Verordnung über die Zulassung ausländischer Kandidatinnen und Kandidaten zum Medizinstudium an der Universität Freiburg im akademischen Jahr 2012/13"
 lang: "de"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/30314/de"
+version: "2011-12-01"
+source: "https://www.lexfind.ch/tolv/30315/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6308"
 format: "pdf"
 ---
 
 431.63
 Verordnung
-vom 16. November 2010
+vom 8. November 2011
 
 über die Zulassung ausländischer Kandidatinnen und
 Kandidaten zum Medizinstudium an der Universität
-Freiburg im akademischen Jahr 2011/12
+Freiburg im akademischen Jahr 2012/13
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 19. November 1997 über die Universität;
@@ -36,24 +36,23 @@ Universitätskantonen empfohlen, die Zulassungsbeschränkung für
 ausländische Kandidatinnen und Kandidaten zum Medizinstudium in der
 Kantonsgesetzgebung zu verankern. Vorbehalten bleiben die allgemeinen
 Zulassungsbedingungen der Universität Freiburg.
-Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 19.
-Oktober 2010 zu dieser Verordnung zustimmend Stellung genommen.
+Das Rektorat der Universität Freiburg hat in seiner Sitzung vom 18.
+Oktober 2011 zu dieser Verordnung zustimmend Stellung genommen.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
-
-1
-
-Universität, Zulassung ausländischer Kandidaten zum Medizinstudium
-–V
-
-431.63
-
 Art. 1
 Geltungsbereich und Zweck
 1 Diese Verordnung gilt für das Studium der Human- und Zahnmedizin an
-der Universität Freiburg im akademischen Jahr 2011/12.
+der Universität Freiburg im akademischen Jahr 2012/13.
+1
+
+Universität, Zulassung ausländischer Kandidaten zum Medizinstudium – V
+
+431.63
+
 2 Sie regelt die Zulassungsbeschränkung zum Studium der Human- und
+
 Zahnmedizin für ausländische Kandidatinnen und Kandidaten.
 Art. 2
 
@@ -68,16 +67,15 @@ und Ausländer;
 c) Ausländerinnen und Ausländer mit Wohnsitz in der Schweiz,
 – deren Eltern in der Schweiz niedergelassen sind;
 – deren Eltern ihren Wohnsitz in der Schweiz haben und
-Staatsangehörige eines Mitgliedstaats der Europäischen Union
-(EU) sind, sofern sie noch nicht 21 Jahre alt sind oder von den
-Eltern
+Staatsangehörige eines Mitgliedstaats der Europäischen Union (EU)
+sind, sofern sie noch nicht 21 Jahre alt sind oder von den Eltern
 unterhalten
 werden
 (gemäss
 Anhang
 I
 des
-Freizügigkeitsabkommens mit der EU, Art. 3, §6);
+Freizügigkeitsabkommens mit der EU, Art. 3, § 6);
 – die mit einer Schweizerin oder einem Schweizer verheiratet sind
 oder deren Ehegatten entweder seit mindestens fünf Jahren in der
 Schweiz niedergelassen oder seit mindestens fünf Jahren im Besitz
@@ -102,15 +100,15 @@ Berufsmaturitätsausweisen für die Zulassung zu den universitären
 Hochschulen) verfügen;
 d) Ausländerinnen und Ausländer, deren Eltern in der Schweiz
 Diplomatenstatus geniessen;
+e) in der Schweiz anerkannte Flüchtlinge.
+2 Die oben stehenden Bedingungen müssen wie folgt erfüllt sein:
+
 2
 
-Universität, Zulassung ausländischer Kandidaten zum Medizinstudium
-–V
+Universität, Zulassung ausländischer Kandidaten zum Medizinstudium – V
 
 431.63
 
-e) in der Schweiz anerkannte Flüchtlinge.
-2 Die oben stehenden Bedingungen müssen wie folgt erfüllt sein:
 a) Ausländerinnen und Ausländer nach Absatz 1 Bst. a–d müssen
 spätestens am Tag der Anmeldefrist für das Medizinstudium, die die
 Schweizerische Universitätskonferenz (SUK) festlegt, über die
@@ -120,12 +118,14 @@ vorgelegt werden.
 b) Flüchtlinge gemäss Absatz 1 Bst. e müssen spätestens am Tag der
 Anmeldefrist für das Medizinstudium, die die SUK festlegt, in der
 Schweiz ein Asylgesuch eingereicht und spätestens am Tag des
-Vorlesungsbeginns des Herbstsemesters 2011 Asyl erhalten haben.
+Vorlesungsbeginns des Herbstsemesters 2012 Asyl erhalten haben.
 3 Die allgemeinen Zulassungsbedingungen der Universität Freiburg sowie
 eine allfällige Beschränkung aufgrund eines Eignungstests bleiben
 vorbehalten.
 Art. 3
+
 Inkrafttreten
-Diese Verordnung tritt am 1. Dezember 2010 in Kraft.
+
+Diese Verordnung tritt am 1. Dezember 2011 in Kraft.
 
 3
