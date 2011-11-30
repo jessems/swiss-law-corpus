@@ -3,30 +3,26 @@ jurisdiction: "SZ"
 number: "153.111"
 title: "Vollzugsverordnung zum Gesetz über den Finanzhaushalt der Bezirke und Gemeinden"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/82368/de"
+version: "2011-12-01"
+source: "https://www.lexfind.ch/tolv/82369/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16707"
 format: "pdf"
 ---
 
 153.111
 Vollzugsverordnung zum Gesetz über den Finanzhaushalt der Bezirke und
-1
-Gemeinden
+Gemeinden 1
 (Vom 19. Dezember 1995)
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf § 46 Abs. 2 des Gesetzes über den Finanzhaushalt der Bezirke und
-2
-Gemeinden vom 27. Januar 1994,
+Gemeinden vom 27. Januar 1994,2
 
 beschliesst:
 I. Bilanz
 §1
 
 1. Aufbau
-
-1
 
 Die Bilanz erfasst die Aktiven und die Passiven.
 Die Aktiven setzen sich zusammen aus:
@@ -56,6 +52,7 @@ b) den Spezialfinanzierungen:
 228 Verpflichtungen für Spezialfinanzierungen.
 c) dem Eigenkapital:
 239 Kapital.
+1
 2
 
 §2
@@ -64,12 +61,11 @@ c) dem Eigenkapital:
 a) Finanzvermögen
 
 1
-
 Das Finanzvermögen wird wie folgt bewertet:
 a) Flüssige Mittel und Guthaben:
 Nominalwert.
 
-SRSZ 31.1.2000
+SRSZ 1.2.2012
 
 1
 
@@ -92,11 +88,11 @@ Wertberichtigungen werden in der Laufenden Rechnung verbucht.
 b) Verwaltungsvermögen
 
 1
-
 Der Wert des Verwaltungsvermögens ergibt sich aus der Aktivierung der Nettoinvestitionen, vermindert um die Abschreibungen.
 2
 Darlehen und Beteiligungen des Verwaltungsvermögens werden bei angemessener Rendite zum Nominalwert bewertet. Wird kein oder nur ein bescheidener
 Ertrag erzielt, werden sie auf den Erinnerungsfranken abgeschrieben.
+
 §4
 
 c) Passiven
@@ -107,7 +103,6 @@ Die Passiven werden zum Nominalwert bewertet.
 3. Spezialfinanzierungen
 
 1
-
 Als Spezialfinanzierungen sind zu führen:
 a) Schadenwehr,
 b) Abwasserbeseitigung,
@@ -121,15 +116,17 @@ i) Gemeinschaftsantenne, Kabelfernsehen,
 k) weitere, durch Rechtssatz des Bezirkes oder der Gemeinde errichtete Spezialfinanzierungen.
 2
 Vorübergehend bis zur Errichtung selbständiger Kirchgemeinden ist in Einheitsgemeinden für das Kirchenwesen eine Spezialfinanzierung zu führen.
+
 §6
-1
 
 4. Bilanzfehlbetrag
 
+1
 Solange ein Bilanzfehlbetrag besteht, darf kein Eigenkapital gebildet und
 dürfen keine zusätzlichen Abschreibungen vorgenommen werden.
 2
 Ein Bilanzfehlbetrag ist innert fünf Jahren abzuschreiben.
+
 2
 
 153.111
@@ -154,7 +151,6 @@ Voranschlag und Rechnung sind nach folgenden Aufgaben zu gliedern:
 2. Laufende Rechnung
 
 1
-
 Die Laufende Rechnung erfasst den Aufwand und den Ertrag des Rechnungsjahres.
 2
 Der Aufwand setzt sich zusammen aus:
@@ -180,13 +176,14 @@ Der Ertrag setzt sich zusammen aus:
 47 Durchlaufenden Beiträgen,
 48 Entnahmen aus Spezialfinanzierungen,
 49 Internen Verrechnungen.
-§9
+
+§93
 
 3. Interne Zinsen
 
 Verpflichtungen und Vorschüsse der Spezialfinanzierungen sowie Guthaben von
-Sonderrechnungen sind intern mit 4 Prozent zu verzinsen.
-SRSZ 31.1.2000
+Sonderrechnungen sind intern mit 2.5% zu verzinsen.
+SRSZ 1.2.2012
 
 3
 
@@ -214,8 +211,6 @@ c) für Investitionsbeiträge:
 
 5. Investitionsrechnung
 
-1
-
 Die Investitionsrechnung erfasst die Ausgaben und Einnahmen des Rechnungsjahres zur Schaffung oder Auflösung von Verwaltungsvermögen.
 2
 Die Ausgaben setzen sich zusammen aus:
@@ -235,16 +230,18 @@ Die Einnahmen setzen sich zusammen aus:
 66 Beiträge für eigene Rechnung,
 67 Durchlaufende Beiträge,
 69 Aktivierungen.
+1
+
 § 12
 
 6. Abgrenzung
 
 1
-
 Investitionen bis Fr. 75 000.- werden im Einzelfall der Laufenden Rechnung,
 darüber liegende der Investitionsrechnung belastet.
 2
 Investitionsbeiträge sind in jedem Fall der Investitionsrechnung zu belasten.
+
 § 13
 
 7. Abschluss
@@ -289,7 +286,6 @@ Zusatzkredit anzufordern.
 4. Teuerung
 
 1
-
 Im Rahmen der Kontrolle sind die teuerungsbedingten Mehrkosten während
 der Ausführung des Vorhabens genau zu ermitteln. Für teuerungsbedingte Mehrkosten ist kein Zusatzkredit anzufordern.
 2
@@ -297,19 +293,19 @@ Die Teuerungsberechnung erfolgt für die Zeitspanne zwischen dem Zeitpunkt
 der Kostenberechnung (Preisbasis des Verpflichtungskredites) und der Arbeitsvergebung aufgrund des Baukosten- oder Grosshandelspreisindexes. Für die Zeit
 zwischen der Arbeitsvergebung und der Abrechnung werden mit den Unternehmern oder Lieferanten im Rahmen der Auftragserteilung vertragliche Abmachungen für die Übernahme allfälliger Lohn-, Transport- und Materialteuerungen
 getroffen und in die Berechnung übernommen.
+
 § 18
 
 5. Abrechnung
-
-1
 
 Der Verpflichtungskredit wird abgerechnet, sobald das Vorhaben ausgeführt ist.
 Die Abrechnung wird der Rechnungsprüfungskommission zur Prüfung und der
 Bezirksgemeinde oder Gemeindeversammlung zusammen mit der nächsten
 Rechnung zur Genehmigung unterbreitet.
+1
 2
 
-SRSZ 31.1.2000
+SRSZ 1.2.2012
 
 5
 
@@ -325,7 +321,6 @@ Für die Buchführung sind die Regeln der doppelten Buchhaltung massgebend.
 2. Buchhaltung
 
 1
-
 Die Buchhaltung besteht aus:
 a) den Belegen,
 b) den Kontenblättern,
@@ -337,6 +332,7 @@ Auf Bild- oder Datenträger aufgezeichnete Buchhaltungsunterlagen müssen
 jederzeit zu Papier gebracht werden können.
 3
 Buchhaltungsunterlagen müssen während zehn Jahren aufbewahrt werden.
+
 § 21
 1
 2
@@ -350,8 +346,6 @@ Keine Buchung ohne Beleg.
 
 4. Belege
 
-1
-
 Der Beleg ist die Beweisurkunde für die Richtigkeit der Buchung.
 Der Beleg muss enthalten:
 a) Datum,
@@ -359,14 +353,12 @@ b) Aussteller,
 c) Leistungsempfänger,
 d) Sachverhalt,
 e) Betrag.
-
+1
 2
 
 § 23
 
 5. Belegkontrolle, Zahlungsanweisung
-
-1
 
 Der Bezirks- oder Gemeinderat regelt, wer welche Belege visiert und wer sie zur
 Zahlung anweist.
@@ -375,6 +367,8 @@ Wer die Belege visiert, prüft:
 a) ob der auf dem Beleg geschilderte Sachverhalt mit der Wirklichkeit übereinstimmt,
 b) ob die Leistung mit dem Anspruch des Leistungsempfängers übereinstimmt,
 c) die rechnerische Richtigkeit.
+1
+
 § 24
 
 6. Verarbeitung
@@ -388,12 +382,12 @@ und verbucht.
 
 7. Tagfertigkeit
 
-1
-
 Alle Einnahmen und Ausgaben sind laufend in den Hilfsbüchern oder in den
 Buchhaltungskonten zu erfassen.
 2
 Werden Hilfsbücher geführt, ist die Buchhaltung mindestens monatlich nachzutragen.
+1
+
 § 26
 1
 2
@@ -414,17 +408,22 @@ c) sicherzustellen, dass die Vorschriften eingehalten werden.
 V. Schlussbestimmung
 § 28
 1
-
 Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
 2
-Sie tritt am 1. Januar 1996 in Kraft.
+Sie tritt am 1. Januar 1996 in Kraft.4
+
 1
+
+GS 19-84 mit Änderung vom 22. November 2011 (GS 23-17).
+SRSZ 153.100.
+3
+Fassung vom 22. November 2011.
+4
+Abl 1995 1843. Änderung vom 22. November 2011 ist am 1. Dezember 2011(Abl 2011
+2434) in Kraft getreten
 2
 
-Abl 1995 1837.
-SRSZ 153.100.
-
-SRSZ 31.1.2000
+SRSZ 1.2.2012
 
 7
