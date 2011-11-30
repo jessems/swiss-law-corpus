@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordinanza del DFF del 4 aprile 2007 sulle agevolazioni doganali per le merci in base allo scopo d'impiego (Ordinanza sulle agevolazioni doganali, OADo)"
 short: "OADo"
 lang: "it"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20111001-it-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20111201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20111201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ in base allo scopo d’impiego
 631.012
 
 (Ordinanza sulle agevolazioni doganali, OADo)
-del 4 aprile 2007 (Stato 1° ottobre 2011)
+del 4 aprile 2007 (Stato 1° dicembre 2011)
 
 Il Dipartimento federale delle finanze,
 visto l’articolo 14 capoversi 1 lettera b, 2 e 5 della legge del 18 marzo 20051 sulle
@@ -761,8 +761,9 @@ dell’O del DFF del 14 ott. 2010 (RU 2010 4607), dal n. I delle O della DGD dei
 2010 (RU 2010 5015), del 26 nov. 2010 (RU 2010 5831), dell’O del DFF del 13 dic. 2010
 (RU 2010 6389), dai n. I delle O della DGD dei 29 dic. 2010 (RU 2011 111), 31 gen.
 2011 (RU 2011 489), 27 mag. 2011 (RU 2011 2353), 27 lug. 2011 (RU 2011 3717),
-dell’O del DFF dell’11 ago. 2011 (RU 2011 3895) e dell'O della DFD del 28 set. 2011, in
-vigore dal 1° ott. 2011 (RU 2011 4501).
+dell’O del DFF dell’11 ago. 2011 (RU 2011 3895), dell'O della DFD del 28 set. 2011
+(RU 2011 4501), dell'O del DFF del 28 nov. 2011(RU 2011 5917) e della DGD del 28
+nov. 2011, in vigore dal 1° dic. 2011 (RU 2011 5921).
 RS 632.10 all.
 
 11
@@ -910,7 +911,7 @@ per la fabbricazione di
 foraggio per animali
 diversi da quelli da
 reddito
-(Sono considerati
+(sono considerati
 animali da reddito
 quelli delle specie
 equina, bovina, suina,
@@ -935,7 +936,6 @@ liquori
 
 19 10
 
-91 10
 99 19
 
 Merci di questa voce
@@ -982,7 +982,7 @@ peso lordo
 
 1.—
 
-—.10
+––.10
 
 ––.10
 2.—
@@ -1264,9 +1264,9 @@ esenti
 
 4.––
 
-6.––
+5.––
 
-5.50
+4.50
 
 20.—
 
@@ -2921,7 +2921,7 @@ esente
 
 per usi tecnici
 
-esente
+–.70
 
 utilizzato come sostanza nutritiva per i batteri
 nell’ambito della
@@ -2930,7 +2930,7 @@ per la fabbricazione di
 corn flakes e prodotti
 simili
 
-esente
+–.10
 
 per l’ulteriore
 lavorazione industriale
@@ -2945,10 +2945,9 @@ fabbricazione
 industriale di polvere di
 pomodoro
 
-3.—
-
 6.—
 
+3.—
 3.—
 3.—
 esenti
@@ -3603,9 +3602,9 @@ O sulle agevolazioni doganali
 
 Voce di tariffa
 
-Designazione della merce
-
 5206.
+
+Designazione della merce
 
 Filati di cotone, contenenti, in peso,
 24 90 meno di 85% di cotone
@@ -3616,13 +3615,18 @@ Filati di cotone, contenenti, in peso,
 Tessuti batista, calicò, cambrì mussoli11 00/ na, nansooc, percalle e velo di cotone,
 19 00 greggi, di peso non eccedente 60 g
 per m2
-
-5210.
-5212.
 5208.
-5210.
-5212.
+Tessuti batista, calicò, cambrì musso11 00/ lina, nansooc, percalle e velo di cotone,
+19 00 greggi, di un peso tra 60 e 120 g per m2
 5208.
+Tessuti di cotone, greggi o cremati su
+12 00/ greggio, di peso eccedente 120 g per m2
+19 00
+5208.
+Tessuti di cotone
+11 00
+22 00
+23 00
 
 5209.
 5210.
@@ -3657,25 +3661,24 @@ ricami industriali
 
 20.—
 
+per la confezione di
+coperte (diverse da
+quelle a riscaldamento
+elettrico) della voce di
+tariffa 6301 o biancheria da letto della voce di
+tariffa 6302
+
+––.10
+
 per la fabbricazione di
 corde, cordoncini, nastri
 e cinghie
+per l’avvolgimento a
+spirale
 
 ––.50
 
 ––.10
-
-11 00
-19 00
-11 00
-Tessuti batista, calicò, cambrì musso11 00/ lina, nansooc, percalle e velo di cotone,
-19 00 greggi, di un peso tra 60 e 120 g per m2
-11 00
-19 00
-11 00
-Tessuti di cotone, greggi o cremati su
-12 00/ greggio, di peso eccedente 120 g per m2
-19 00
 
 11 00/
 19 00
@@ -3685,9 +3688,28 @@ Tessuti di cotone, greggi o cremati su
 19 00
 11 00
 21 00
+
 Filati da multifilamenti di poliammidi,
 11 00 aventi un titolo di 220–5500 decitex
 19 00
+5402.
+Filati di filamenti sintetici (diversi dai
+11 00 filati per cucire), di poliammidi, greggi,
+19 00 imbianchiti od appannati in bianco, non
+45 00 testurizzati, non ritorti, di 16,7 decitex o
+51 00 meno, non condizionati per la vendita al
+minuto
+5402.
+Filati da multifilamenti di poliesteri,
+20 00 aventi un titolo di 220 à 5500 decitex
+
+per la fabbricazione di
+corde, cordoncini, nastri
+e cinghie
+
+10.––
+
+––.50
 
 37
 
@@ -3695,25 +3717,9 @@ Filati da multifilamenti di poliammidi,
 
 Voce di tariffa
 
-5402.
-
 Ordinamento generale
 
 Designazione della merce
-
-Filati di filamenti sintetici (diversi dai
-filati per cucire), di poliammidi, greggi,
-imbianchiti od appannati in bianco, non
-testurizzati, non ritorti, di 16,7 decitex o
-meno, non condizionati per la vendita al
-minuto
-5402.
-Filati da multifilamenti di poliesteri,
-20 00 aventi un titolo di 220 à 5500 decitex
-11 00
-19 00
-45 00
-51 00
 
 5402.
 
@@ -3753,7 +3759,11 @@ Lamelle di polipropilene fibrillate
 90 00
 5407.
 
-38
+Tessuti ottenuti con filati a alta tenacità
+10 00 di nylon o di altre poliammidi o di
+poliesteri
+
+5407.
 
 Tessuti di filati di filamenti sintetici,
 41 00 greggi, imbianchiti, appannati in bianco
@@ -3762,6 +3772,10 @@ Tessuti di filati di filamenti sintetici,
 52 00
 61 10
 61 20
+69 10
+69 20
+
+38
 
 Impiego
 
@@ -3770,18 +3784,9 @@ favore
 Fr. / 100 kg
 peso lordo
 
-per l’avvolgimento a
-spirale
-
-10.––
-
-per la fabbricazione di
-corde, cordoncini, nastri
-e cinghie
 per la torcitura o la
 tessitura
 
-––.50
 55.—
 
 per la torcitura o la
@@ -3818,6 +3823,12 @@ scope e spolverini
 per la fabbricazione di
 corde, cordoncini, nastri
 e cinghie
+per la confezione di
+coperte (diverse da
+quelle a riscaldamento
+elettrico) della voce di
+tariffa 6301 o biancheria da letto della voce di
+tariffa 6302
 ricami industriali
 
 30.—
@@ -3829,6 +3840,8 @@ ricami industriali
 10.—
 
 ––.50
+––.10
+
 100.—
 
 631.012
@@ -3846,8 +3859,6 @@ favore
 Fr. / 100 kg
 peso lordo
 
-69 10
-69 20
 71 00
 72 00
 81 00
@@ -3892,14 +3903,9 @@ Tessuti di fibre sintetiche discontinue,
 Tessuti di fibre sintetiche discontinue,
 greggi imbianchiti o tinti, di un peso
 per m2
-– non eccedente 170 g
 5513.
-11 00/
-29 00
-5514.
-– eccedente 170 g
-11 00/
-29 00
+Tessuti di di fibre discontinue di
+11 00 poliestere
 
 tessuti di fondo per
 ricami chimici
@@ -3935,20 +3941,42 @@ ricami industriali
 50.—
 
 ricami industriali
-50.—
-50.—
+per la confezione di
+coperte (diverse da
+quelle a riscaldamento
+elettrico) della voce di
+tariffa 6301 o biancheria da letto della voce di
+tariffa 6302
+
+––.10
 
 39
 
 631.012
 
-Voce di tariffa
-
-5515.
-
 Ordinamento generale
 
+Voce di tariffa
+
 Designazione della merce
+
+5513.
+
+– non eccedente 170 g
+
+50.—
+
+– eccedente 170 g
+
+50.—
+
+5514.
+5515.
+
+11 00/
+29 00
+11 00/
+29 00
 
 Altri tessuti di fibre sintetiche dis11 10 continue, greggi, imbianchiti o tinti
 11 20
@@ -3985,25 +4013,10 @@ Stoffe a maglia di iuta, impregnate
 Stoffe per carde, con intercalazione
 10 00 o spalmatura di gomma o di sostanze
 simili
-6210.
-Indumenti in stoffa non tessuta di
-10 00 polipropilene o polietilene, utilizzabili
-una sola volta
-6307.
-Altri manufatti confezionati in stoffa
-90 99 non tessuta di polipropilene o polietilene, utilizzabili una sola volta
-6307.
-Mascherine igieniche o mascherine
-90 99 chirurgiche del tipo II o IIR (norma
-europea EN14683)
-6309.
-Oggetti da rigattiere, di materie tessili,
-00 00 recanti tracce apprezzabili di uso e
-presentati alla rinfusa o in balle, sacchi
-o imballaggi simili
-6403.
-Calzature
-19 00
+6006.
+Altre stoffe a maglia di cotone
+21 00
+23 00
 
 40
 
@@ -4031,10 +4044,42 @@ guarniture di carde
 
 104.––
 
+per la confezione di
+coperte (diverse da
+quelle a riscaldamento
+elettrico) della voce di
+tariffa 6301 o biancheria da letto della voce di
+tariffa 6302
+
+––.10
+
+38.—
+5. —
+
+631.012
+
+O sulle agevolazioni doganali
+
+Voce di tariffa
+
+Designazione della merce
+
+Impiego
+
+6006.
+
+Altre stoffe a maglia di fibre sintetiche
+
+per la confezione di
+coperte (diverse da
+quelle a riscaldamento
+elettrico) della voce di
+tariffa 6301 o biancheria da letto della voce di
+tariffa 6302
 per utilizzo negli
 ospedali e nelle cliniche
 
-40.––
+––.10
 
 per utilizzo negli
 ospedali e nelle cliniche
@@ -4055,20 +4100,60 @@ strofinacci
 per la fabbricazione di
 pattini da ghiaccio e
 pattini a rotelle
+per la fabbricazione di
+filtri
 
 48.—
 
-38.—
-5. —
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la fusione e per il
+recupero dei metalli
+preziosi
+per la frantumazione
+(shredder)
 
-631.012
+8.––
 
-O sulle agevolazioni doganali
+31 00
+33 00
 
-Voce di tariffa
+6210.
 
-Designazione della merce
-
+Indumenti in stoffa non tessuta di
+10 00 polipropilene o polietilene, utilizzabili
+una sola volta
+6307.
+Altri manufatti confezionati in stoffa
+90 99 non tessuta di polipropilene o polietilene, utilizzabili una sola volta
+6307.
+Mascherine igieniche o mascherine
+90 99 chirurgiche del tipo II o IIR (norma
+europea EN14683)
+6309.
+Oggetti da rigattiere, di materie tessili,
+00 00 recanti tracce apprezzabili di uso e
+presentati alla rinfusa o in balle, sacchi
+o imballaggi simili
+6403.
+Calzature
+19 00
 7019.
 
 Sacchi filtranti (tasche) di fliselina di
@@ -4102,65 +4187,22 @@ Oggetti di oreficeria e loro parti, di altri
 
 7115.
 7204.
-7217.
-
-7225.
-7226.
-7601.
-7605.
-8408.
 
 90 20
 49 00
-10 10
 
 Altri lavori di oro o di platino
 Autoveicoli, usati, di ferro o di acciaio
-Fili di ferro o di acciai non legati
-
-Lamiere dette «magnetiche«, di acciaio
-11 11/ al silicio, in lastre o in nastri, senza
-19 90 riguardo alla larghezza
-
-Impiego
 
 Dazio di
 favore
 Fr. / 100 kg
 peso lordo
 
-per la fabbricazione di
-filtri
+40.––
 
 27.—
 
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la fusione e per il
-recupero dei metalli
-preziosi
-per la frantumazione
-(shredder)
-per la fabbricazione di
-punte di filo di ferro
-
-8.––
 8.––
 8.––
 8.––
@@ -4168,7 +4210,31 @@ punte di filo di ferro
 8.––
 8.––
 esenti
+
+41
+
+631.012
+
+Ordinamento generale
+
+Voce di tariffa
+
+Designazione della merce
+
+Impiego
+
+7217.
+
+Fili di ferro o di acciai non legati
+
+per la fabbricazione di
+punte di filo di ferro
+
 ––.10
+
+Lamiere dette «magnetiche«, di acciaio
+11 11/ al silicio, in lastre o in nastri, senza
+19 90 riguardo alla larghezza
 
 costruzione di parti
 elettriche di macchine
@@ -4187,6 +4253,21 @@ di tariffa 8704
 
 10.—
 
+7225.
+7226.
+7601.
+7605.
+8408.
+
+42
+
+10 10
+
+Dazio di
+favore
+Fr. / 100 kg
+peso lordo
+
 11 11/
 19 90
 20 00
@@ -4201,11 +4282,9 @@ Motori a pistone, con accensione per
 —.60
 21.––
 
-41
-
 631.012
 
-Ordinamento generale
+O sulle agevolazioni doganali
 
 Allegato 2
 (art. 8 cpv. 1 e 17 cpv. 3)
@@ -4229,6 +4308,12 @@ bovina, ovina, caprina e suina nonché i conigli e il pollame domestico.
 
 16
 
-42
-
 Inserire lo scopo d’impiego per il quale la merce è stata tassata.
+
+43
+
+631.012
+
+44
+
+Ordinamento generale

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20111001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20111001-de-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20111201/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20111201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Oktober 2011)
+vom 4. April 2007 (Stand am 1. Dezember 2011)
 
 Das Eidgenössische Finanzdepartement,
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -718,8 +718,10 @@ OZD vom 29. Juni 2010 (AS 2010 2961), Ziff. II der V des EFD vom 4. Aug. 2010 (A
 OZD vom 28. Okt. 2010 (AS 2010 5015), vom 26. Nov. 2010 (AS 2010 5831), der V des
 EFD vom 13. Dez. 2010 (AS 2010 6389), der V der OZD vom 29. Dez. 2010 (AS 2011
 111), vom 31. Jan. 2011 (AS 2011 489), vom 27. Mai 2011(AS 2011 2353), vom 27. Juli
-2011 (AS 2011 3717), der V des EFD vom 11. Aug. 2011 (AS 2011 3895) und der V des
-OZD vom 28. Sept. 2011, in Kraft seit 1. Okt. 2011 (AS 2011 4501).
+2011 (AS 2011 3717), der V des EFD vom 11. Aug. 2011 (AS 2011 3895), der V des
+OZD vom 28. Sept. 2011 (AS 2011 4501), der V des EFD vom 28. Nov. 2011
+(AS 2011 5917) und der V der OZD vom 28. Nov. 2011, in Kraft seit 1. Dez. 2011
+(AS 2011 5921).
 SR 632.10 Anhang
 
 631.012
@@ -764,7 +766,6 @@ Länge von weniger als 20 cm
 0404.
 Molke in Pulverform, demineralisiert
 10 00
-
 0405.
 0407.
 0407.
@@ -905,7 +906,6 @@ Spirituosen
 
 19 10
 
-91 10
 99 19
 
 10 10
@@ -952,7 +952,7 @@ brutto
 
 1.—
 
-—.10
+––.10
 
 ––.10
 2.—
@@ -988,7 +988,8 @@ Hartweizen
 10 38 Bemerkung:
 Die Zollbegünstigung wird gewährt,
 wenn aus dem Hartweizen im Durchschnitt eines Kalenderquartals mindestens 64 % Mahlprodukte gewonnen
-und gemäss Verwendungsverpflichtung verwendet werden.
+und gemäss Verwendungsverpflichtung
+verwendet werden.
 1001.
 Hartweizen
 10 38
@@ -997,19 +998,22 @@ Hartweizen
 10 38 Bemerkung:
 Die Zollbegünstigung wird gewährt,
 wenn aus dem Hartweizen im Durchschnitt eines Kalenderquartals mindestens 64 % Mahlprodukte gewonnen
-und gemäss Verwendungsverpflichtung verwendet werden.
+und gemäss Verwendungsverpflichtung
+verwendet werden.
 1001.
 Hartweizen
 10 38 Bemerkung:
 Die Zollbegünstigung wird gewährt,
 wenn aus dem Hartweizen im Durchschnitt eines Kalenderquartals mindestens 64 % Mahlprodukte gewonnen
-und gemäss Verwendungsverpflichtung verwendet werden.
+und gemäss Verwendungsverpflichtung
+verwendet werden.
 1001.
 Hartweizen
 10 60 Bemerkung:
 Die Zollbegünstigung wird gewährt,
 wenn aus dem Hartweizen im Durchschnitt eines Kalenderquartals mindestens 64 % Mahlprodukte gewonnen
-und gemäss Verwendungsverpflichtung verwendet werden.
+und gemäss Verwendungsverpflichtung
+verwendet werden.
 1001.
 Weichweizen
 90 38
@@ -1205,8 +1209,8 @@ frei
 2.50
 frei
 4.––
-6.––
-5.50
+5.––
+4.50
 20.—
 20.—
 20.—
@@ -1399,14 +1403,6 @@ zur Herstellung von
 Cornflakes
 
 10.—
-10.—
-
-10.—
-7.20
-—.60
-
-10.—
-––.20
 
 zu technischen
 Zwecken
@@ -1419,6 +1415,16 @@ zu technischen
 Zwecken
 
 40.—
+
+10.—
+10.—
+
+7.20
+—.60
+
+10.—
+––.20
+
 40.—
 
 631.012
@@ -1459,10 +1465,6 @@ Malz, geröstet
 
 Verwendung
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 zur menschlichen
 Ernährung ohne
 Futtermittelanfall
@@ -1489,30 +1491,30 @@ Ernährung
 zu technischen
 Zwecken
 
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zur menschlichen
+Ernährung ohne
+Futtermittelanfall
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
+zur Herstellung von
+Nahrungsmitteln mit
+Futtermittelanfall
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
 10.—
-
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-
-1.50
-
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zur menschlichen
-Ernährung ohne
-Futtermittelanfall
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-zur Herstellung von
-Nahrungsmitteln mit
-Futtermittelanfall
-
 1.—
 10.—
 10.20
@@ -1522,6 +1524,7 @@ Futtermittelanfall
 28.80
 10.—
 
+1.50
 10.—
 
 1.50
@@ -1825,6 +1828,7 @@ bestimmte Formen für den Einzelverkauf genügt nicht.
 Pflanzliche Fette und Öle
 /
 1515
+
 1508.
 
 20
@@ -1838,6 +1842,10 @@ Erdnussöl und seine Fraktionen, auch
 
 Verwendung
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
 und -fetten
@@ -1849,13 +1857,7 @@ Desodorieren.)
 zur Herstellung von
 Speiseölen und -fetten
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 140.90
-
-144.90
 
 zur Herstellung von
 Speiseölen und -fetten
@@ -1870,6 +1872,8 @@ zu technischen
 Zwecken
 
 1.—
+
+144.90
 
 1.—
 
@@ -2173,15 +2177,18 @@ Palmöl, anderes als rohes
 1512.
 
 Sonnenblumenöl, Safloröl oder
-11 90 Baumwollsamenöl und ihre Fraktio19 18 nen, auch raffiniert, aber nicht che19 19 misch
-19 98 modifiziert
+11 90 Baumwollsamenöl und ihre Fraktionen,
+19 18 auch raffiniert, aber nicht chemisch
+19 19 modifiziert
+19 98
 19 99
 21 90
 29 91
 29 99
 1512.
 Sonnenblumenöl, Safloröl oder
-19 98 Baumwollsamenöl und ihre Fraktio29 91 nen, auch raffiniert, aber nicht chemisch
+19 98 Baumwollsamenöl und ihre Fraktionen,
+29 91 auch raffiniert, aber nicht chemisch
 modifiziert
 
 1512.
@@ -2740,13 +2747,13 @@ frei
 zu technischen
 Zwecken
 
-frei
+–.70
 
-als Nährstoff für
-Bakterien bei der
-Herstellung pharmazeutischer Produkte
+als Nährstoff für Bakterien bei der Herstellung
+pharmazeutischer
+Produkte
 
-frei
+–.10
 
 29
 
@@ -2929,6 +2936,7 @@ oder anderen Süssstoffen
 2102.
 Hefesuspensionen «Metiozim»
 10 99
+
 2102.
 
 2103.
@@ -3225,6 +3233,7 @@ Sulfat-Holzzellstoff, anderer als
 4703.
 Sulfat-Holzzellstoff, anderer als
 21 00 solcher zum Auflösen
+
 4705.
 
 Halbzellstoff aus Holz, chemisch,
@@ -3308,6 +3317,7 @@ von 115 g und einer minimalen Berstfestigkeit nach Mullen von 393 kPa
 Karton aus Zellulose, in Rollen,
 13 10 mit einem Quadratmetergewicht
 von mehr als 150 g
+
 4810.
 
 4810.
@@ -3426,16 +3436,6 @@ Stickerei
 
 5206.
 
-Garne aus Baumwolle, mit einem
-24 90 Anteil an Baumwolle von weniger als
-44 90 85 Gewichtsprozent
-
-5208.
-
-Batist-, Calicot-, Cambric-, Mousse11 00/ line-, Nansooc-, Percal- und Voile19 00 gewebe aus Baumwolle, roh, mit einem
-Quadratmetergewicht von nicht mehr
-als 60 g
-
 zur Herstellung von
 Kautschukfäden und
 -kordeln, mit Spinnstoffen überzogen der
@@ -3450,6 +3450,26 @@ oder Bindfäden (Schnüren), Seilen und Tauen
 der Tarifnummer 5607
 gewerbsmässige
 Stickerei
+
+gewerbsmässige
+Stickerei
+
+10.—
+
+gewerbsmässige
+Stickerei
+
+20.—
+
+zur Konfektion von
+Bettdecken (andere als
+solche mit elektrischer
+Heizvorrichtung) der
+Tarifnummer 6301 oder
+von Bettwäsche der
+Tarifnummer 6302
+
+––.10
 
 Kammgarngewebe aus Wolle oder aus
 11 10 feinen Tierhaaren
@@ -3462,41 +3482,40 @@ Kammgarngewebe aus Wolle oder aus
 Garne aus Baumwolle, mit einem
 12 90 Anteil an Baumwolle von 85 Ge24 90 wichtsprozent oder mehr
 
-5210.
-5212.
-5208
+Garne aus Baumwolle, mit einem
+24 90 Anteil an Baumwolle von weniger als
+44 90 85 Gewichtsprozent
 
-5210.
-5212.
+5208.
+
+Batist-, Calicot-, Cambric-, Mousse11 00/ line-, Nansooc-, Percal- und Voile19 00 gewebe aus Baumwolle, roh, mit einem
+Quadratmetergewicht von nicht mehr
+als 60 g
 5208
+Batist-, Calicot-, Cambric-, Mousseli11 00/ ne-, Nansooc-, Percal- und Voilegewe19 00 be aus Baumwolle, roh, mit einem
+Quadratmetergewicht von mehr als 60
+g, jedoch nicht mehr als 120 g
+5208
+Gewebe aus Baumwolle, roh oder
+12 00/ rohcremiert, mit einem Quadratmeter19 00 gewicht von mehr als 120 g
+5208.
+Gewebe aus Baumwolle
+11 00
+22 00
+23 00
+
 5209.
+5210.
+5211.
 
 ––.10
 
 50.—
 
-11 00
+11 00/
 19 00
 11 00
-Batist-, Calicot-, Cambric-, Mousseli11 00/ ne-, Nansooc-, Percal- und Voilegewe19 00 be aus Baumwolle, roh, mit einem
-Quadratmetergewicht von mehr als 60
-g, jedoch nicht mehr als 120 g
-
-gewerbsmässige
-Stickerei
-
-10.—
-
-gewerbsmässige
-Stickerei
-
-20.—
-
-11 00
 19 00
-11 00
-Gewebe aus Baumwolle, roh oder
-12 00/ rohcremiert, mit einem Quadratmeter19 00 gewicht von mehr als 120 g
 11 00/
 19 00
 
@@ -3506,29 +3525,21 @@ Gewebe aus Baumwolle, roh oder
 
 Tarifnummer
 
-5210.
-5211.
 5212.
 
 Zollordnung im Allgemeinen
 
 Warenbezeichnung
 
-11 00/
-19 00
-11 00
-21 00
-
 Multifilament-Garne aus Polyamid, im
 11 00 Titerbereich von 220 bis 5500 Dezitex
 19 00
 5402.
 Synthetische Filamentgarne (andere als
-11 00 Nähgarne) aus Polyamid, roh,
-19 00 gebleicht oder weiss mattiert, nicht
-45 00 texturiert,
-51 00 ungezwirnt, von 16,7 Dezitex oder
-weniger, nicht in Aufmachung für den
+11 00 Nähgarne) aus Polyamid, roh, gebleicht
+19 00 oder weiss mattiert, nicht texturiert,
+45 00 ungezwirnt, von 16,7 Dezitex oder
+51 00 weniger, nicht in Aufmachung für den
 Einzelverkauf
 5402.
 Multifilament-Garne aus Polyester, im
@@ -3549,6 +3560,17 @@ Synthetische Filamentgarne
 33 00
 45 00
 
+10 00
+
+Hochfeste Garne aus Viskose
+
+5404.
+
+Monofile (Elastomerfäden) aus Polyu11 00 rethan, roh, gebleicht oder weiss mattiert
+5404.
+Synthetische Monofile in Längen von
+11 00/ höchstens 1,5 m, auch in Bündeln mit
+19 00 anderen Fasern gemischt
 5404.
 
 36
@@ -3558,7 +3580,7 @@ Fr. je 100 kg
 brutto
 
 11 00
-19 00
+21 00
 
 5402.
 
@@ -3566,11 +3588,9 @@ brutto
 
 Verwendung
 
-10 00
+90 00
 
-Hochfeste Garne aus Viskose
-
-Monofile (Elastomerfäden) aus Polyu11 00 rethan, roh, gebleicht oder weiss mattiert
+Fibrillierte Streifen aus Polypropylen
 
 zur Herstellung von
 Seilen, Kordeln,
@@ -3593,6 +3613,14 @@ Weben
 zum Umspinnen oder
 Umzwirnen
 
+40.—
+
+10.—
+
+55.—
+
+10.—
+
 zur Herstellung von
 Kautschukfäden und
 -kordeln, mit Spinnstoffen überzogen der
@@ -3608,17 +3636,21 @@ der Tarifnummer 5607
 zum Umspinnen oder
 Umzwirnen
 
-10.—
+––.10
 
-55.—
-40.—
-10.—
+zur Herstellung von
+Bürsten- und Pinselwaren, Besen und Staubwischern
+zur Herstellung von
+Seilen, Kordeln,
+Bändern und Gurten
+
+30.—
 
 ––.10
 
-––.10
-
 10.—
+
+––.50
 
 631.012
 
@@ -3626,18 +3658,13 @@ Zollerleichterungsverordnung
 
 Tarifnummer
 
-5404.
-
-5404.
+5407.
 
 Warenbezeichnung
 
-Synthetische Monofile in Längen von
-11 00/ höchstens 1,5 m, auch in Bündeln mit
-19 00 anderen Fasern gemischt
-90 00
-
-Fibrillierte Streifen aus Polypropylen
+Gewebe aus hochfesten Garnen aus
+10 00 Nylon oder anderen Polyamiden oder
+Polyester
 
 5407.
 
@@ -3681,11 +3708,13 @@ Garne aus künstlichen Kurzfasern
 
 Verwendung
 
-zur Herstellung von
-Bürsten- und Pinselwaren, Besen und Staubwischern
-zur Herstellung von
-Seilen, Kordeln,
-Bändern und Gurten
+zur Konfektion von
+Bettdecken (andere als
+solche mit elektrischer
+Heizvorrichtung) der
+Tarifnummer 6301 oder
+von Bettwäsche der
+Tarifnummer 6302
 gewerbsmässige
 Stickerei
 
@@ -3693,9 +3722,8 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-30.—
+––.10
 
-––.50
 100.—
 
 Ausbrennstoff für die
@@ -3731,11 +3759,11 @@ der Tarifnummer 5607
 
 Tarifnummer
 
-5512.
-
 Zollordnung im Allgemeinen
 
 Warenbezeichnung
+
+5512.
 
 Gewebe aus synthetischen Kurzfasern,
 11 00 roh, gebleicht oder gefärbt
@@ -3747,15 +3775,48 @@ Gewebe aus synthetischen Kurzfasern,
 Gewebe aus synthetischen Kurzfasern,
 roh, gebleicht oder gefärbt, mit einem
 Quadratmetergewicht von
-– nicht mehr als 170 g
 5513.
-11 00/
-29 00
+Gewebe aus Polyester-Kurzfasern
+11 00
+
+5513.
 5514.
-– mehr als 170 g
+5515.
+
 11 00/
 29 00
-5515.
+11 00/
+29 00
+
+gewerbsmässige
+Stickerei
+
+Zollansatz
+Fr. je 100 kg
+brutto
+
+50.—
+
+gewerbsmässige
+Stickerei
+zur Konfektion von
+Bettdecken (andere als
+solche mit elektrischer
+Heizvorrichtung) der
+Tarifnummer 6301 oder
+von Bettwäsche der
+Tarifnummer 6302
+
+––.10
+
+– nicht mehr als 170 g
+
+50.—
+
+– mehr als 170 g
+
+50.—
+
 Andere Gewebe aus synthetischen
 11 10 Kurzfasern, roh, gebleicht oder gefärbt
 11 20
@@ -3785,32 +3846,11 @@ Gewebe aus künstlichen Kurzfasern,
 5806.
 Bänder, gewoben, aus synthetischen
 32 00 Fasern
-5906.
-Gewirke aus Jute, im Eintauchverfah91 00 ren mit Naturkautschuk imprägniert,
-am
-Stück
-5911.
-Kardentücher, mit Kautschuk oder
-10 00 ähnlichen Massen als Zwischenlage
-oder Auflage
 
 38
 
 Verwendung
 
-gewerbsmässige
-Stickerei
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-50.—
-
-gewerbsmässige
-Stickerei
-50.—
-50.—
 gewerbsmässige
 Stickerei
 
@@ -3823,17 +3863,8 @@ Stickerei
 
 zur Herstellung von
 Reissverschlüssen
-zur Herstellung von
-Teppichunterlagen
 
 104.––
-
-zur Herstellung von
-Kratzengarnituren
-
-5.—
-
-38.—
 
 631.012
 
@@ -3842,6 +3873,26 @@ Zollerleichterungsverordnung
 Tarifnummer
 
 Warenbezeichnung
+
+5906.
+
+Gewirke aus Jute, im Eintauchverfah91 00 ren mit Naturkautschuk imprägniert,
+am
+Stück
+5911.
+Kardentücher, mit Kautschuk oder
+10 00 ähnlichen Massen als Zwischenlage
+oder Auflage
+6006.
+Andere gewirkte oder gestrickte Stoffe
+21 00 aus Baumwolle
+23 00
+
+6006.
+
+Andere gewirkte oder gestrickte Stoffe
+31 00 aus synthetischen Fasern
+33 00
 
 6210.
 
@@ -3874,43 +3925,12 @@ Silber, in Form von Halbzeug
 92 90
 7108.
 7110.
-7110.
 
 13 00
 11 00
-21 00
-29 00
 
 Gold, in Form von Halbzeug
 Platin, in Rohform oder in Pulverform
-Palladium
-
-7113.
-
-Bijouterie- und Juwelierwaren und
-19 00 Teile davon, aus anderen Edelmetallen
-
-7114.
-
-Gold- und Silberschmiedwaren und
-19 90 Teile davon, aus anderen Edelmetallen
-
-7115.
-7204.
-
-90 20
-
-Andere Waren aus Gold oder Platin
-
-Gebrauchte Automobile aus Eisen
-49 00 oder Stahl
-7217.
-Draht aus Eisen oder nicht legiertem
-10 10 Stahl
-7225.
-Elektrobleche aus Siliciumstahl, in
-11 11/ Tafeln oder Bändern, ohne Rücksicht
-19 90 auf die Breite
 
 Verwendung
 
@@ -3918,10 +3938,34 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
+zur Herstellung von
+Teppichunterlagen
+
+38.—
+
+zur Herstellung von
+Kratzengarnituren
+
+5.—
+
+zur Konfektion von
+Bettdecken (andere als
+solche mit elektrischer
+Heizvorrichtung) der
+Tarifnummer 6301 oder
+von Bettwäsche der
+Tarifnummer 6302
+zur Konfektion von
+Bettdecken (andere als
+solche mit elektrischer
+Heizvorrichtung) der
+Tarifnummer 6301 oder
+von Bettwäsche der
+Tarifnummer 6302
 zur Verwendung in
 Spitälern und Kliniken
 
-40.––
+––.10
 
 zur Verwendung in
 Spitälern und Kliniken
@@ -3945,7 +3989,6 @@ zur Herstellung von
 Filtern
 
 48.—
-27.—
 
 zum Einschmelzen und
 zur Wiedergewinnung
@@ -3956,6 +3999,34 @@ von Edelmetallen
 zum Einschmelzen und
 zur Wiedergewinnung
 von Edelmetallen
+
+8.––
+
+––.10
+
+40.––
+
+27.—
+
+8.––
+8.––
+
+39
+
+631.012
+
+Zollordnung im Allgemeinen
+
+Tarifnummer
+
+Warenbezeichnung
+
+Verwendung
+
+7110.
+
+Palladium
+
 zum Einschmelzen und
 zur Wiedergewinnung
 von Edelmetallen
@@ -3970,7 +4041,43 @@ zur Wiedergewinnung
 von Edelmetallen
 zum Shreddern
 
-8.––
+21 00
+29 00
+
+7113.
+
+Bijouterie- und Juwelierwaren und
+19 00 Teile davon, aus anderen Edelmetallen
+
+7114.
+
+Gold- und Silberschmiedwaren und
+19 90 Teile davon, aus anderen Edelmetallen
+
+7115.
+
+90 20
+
+Andere Waren aus Gold oder Platin
+
+7204.
+
+Gebrauchte Automobile aus Eisen
+49 00 oder Stahl
+7217.
+Draht aus Eisen oder nicht legiertem
+10 10 Stahl
+7225.
+Elektrobleche aus Siliciumstahl, in
+11 11/ Tafeln oder Bändern, ohne Rücksicht
+19 90 auf die Breite
+7226.
+7601.
+
+7605.
+8408.
+
+40
 
 zur Herstellung
 von Drahtstiften
@@ -3979,38 +4086,27 @@ elektrischen Teiles
 von Maschinen und
 Apparaten
 
-––.10
+Zollansatz
+Fr. je 100 kg
+brutto
 
-8.––
-8.––
 8.––
 8.––
 8.––
 8.––
 frei
-
+––.10
 —.20
 
-39
-
-631.012
-
-Tarifnummer
-
-7226.
-7601.
-7605.
-8408.
-
-40
-
-Zollordnung im Allgemeinen
-
-Warenbezeichnung
-
-Verwendung
+11 11/
+19 90
+20 00
+21 00
 
 Aluminium in Rohform
+Draht aus Aluminium
+
+Kolbenmotoren mit Kompressions20 10 zündung (Dieselmotoren)
 
 zum Pressen, Walzen
 oder Ziehen
@@ -4020,19 +4116,6 @@ Weiterverarbeitung
 zum Einbau in Motortransportkarren für die
 Landwirtschaft der
 Tarifnummer 8704
-
-Zollansatz
-Fr. je 100 kg
-brutto
-
-11 11/
-19 90
-20 00
-21 00
-
-Draht aus Aluminium
-
-Kolbenmotoren mit Kompressions20 10 zündung (Dieselmotoren)
 
 10.—
 —.60
