@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/132"
 title: "Ordinanza del DFF del 27 gennaio 2005 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2011-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20111001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20111001-it-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/132/20111201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-132-20111201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 27 gennaio 2005 (Stato 1° ottobre 2011)
+del 27 gennaio 2005 (Stato 1° dicembre 2011)
 
 Il Dipartimento federale delle finanze,
 visti gli articoli 4 capoverso 1 e 6 capoversi 1 e 2 dell’ordinanza
@@ -141,7 +141,7 @@ prezzo tra la
 prezzo tra la
 Svizzera e l’UE Svizzera e gli
 altri Paesi
-(fr./100 kg)6
+(fr./100 kg) 6
 (fr./100 kg)
 
 MMP
@@ -152,9 +152,9 @@ BUT
 249.15
 575.05
 
-160.10
-309.30
-685.50
+137.80
+288.30
+673.45
 
 d 
 
@@ -179,9 +179,9 @@ Paesi + aiuto interno
 249.15
 575.05
 
-160.10
-309.30
-685.50
+137.80
+288.30
+673.45
 
 0.00
 0.00
@@ -195,13 +195,12 @@ Paesi + aiuto interno
 
 2
 
-Aggiornato dai n. I delle O del DFF del 9 set. 2011 (RU 2011 4457) e del 14 ott. 2011, in
-vigore dal 1° ott. 2011 (RU 2011 4791).
+Aggiornato dai n. I delle O del DFF del 9 set. 2011 (RU 2011 4457) e del 16 gen. 2012, in
+vigore dal 1° dic. 2011 (RU 2012 483) .
 RS 632.10 all.
 Le differenze di prezzo tra la Svizzera e l’UE corrispondono alle differenze di prezzo per
-il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 riguardante
-taluni prodotti agricoli trasformati dell’Acc. di libero scambio del 22 lug. 1972 tra la
-Confederazione Svizzera e la Comunità economica europea (RS 0.632.401.2).
+il latte magro in polvere, il latte intero in polvere o il burro giusta il Prot. n. 2 del 22 lug.
+1972 riguardante taluni prodotti agricoli trasformati (RS 0.632.401.2).
 
 Contributi all’esportazione dei prodotti agricoli di base
 
@@ -270,11 +269,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-746.80
+728.60
 
 =
 
-460.50
+395.50
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
@@ -338,11 +337,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-831.40
+817.60
 
 =
 
-372.50
+302.90
 
 Fatto salvo l’art. 2 n. 2.
 Fatto salvo l’art. 2 n. 2.
@@ -458,25 +457,25 @@ verso altri Paesi
 82.95a, b
 156.73a
 43.23a
-51.35d
-51.35d
-51.35d
-51.35d
-51.35d
-51.35d
-51.35d
-51.35d
+47.90d
+47.90d
+47.90d
+47.90d
+47.90d
+47.90d
+47.90d
+47.90d
 28.80e
 0.00
 0.00
 14.65f, g
 18.89f
 0.00
-0.00f
+1.54f
 61.61f
-0.00f
-0.00f
-5.50f
+1.82f
+4.18f
+6.05f
 61.61f
 53.55f
 
@@ -529,13 +528,13 @@ gli Stati membri dell’UE
 Per le esportazioni
 verso altri Paesi
 
-0.00f
+4.18f
 18.89f
 53.55f
 0.00
 0.00
 0.00
-0.00f
+1.82f
 18.89f
 53.55f
 0.00
@@ -561,9 +560,7 @@ g
 
 L’aliquota dei contributi all’esportazione si basa sul del dazio
 per le uova di trasformazione destinate all’industria alimentare.
-Per la fabbricazione di prodotti della voce
-1.05
-di tariffa 2103.9000
+Per la fabbricazione di prodotti della voce di tariffa 2103.9000 1.05
 L’aliquota dei contributi all’esportazione è calcolata in base
 alla differenza di prezzi Svizzera – UE per farina di grano
 tenero giusta il Prot. n. 2 del 22 lug. 1972 riguardante taluni
