@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.21"
 title: "Verordnung über die ordentlichen technischen und übrigen Anforderungen an Bauten, Anlagen, Ausstattungen und Ausrüstungen"
 lang: "de"
-version: "2009-07-01"
-source: "https://zh.odat.ch/cc/700.21-065.html"
+version: "2011-12-01"
+source: "https://zh.odat.ch/cc/700.21-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22549"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -86,7 +86,7 @@ Künstliche Beleuchtung und Belüftung in Arbeitsräumen sind insbesondere zulä
 
 - a. hiefür eine zwingende Notwendigkeit besteht;
 - b. die Arbeit nicht an einem festen Sitz- oder Standort, überwiegend in Kontakt mit Publikum und in einem Raum mit den folgenden Mindestflächen verrichtet wird: <sup>100</sup> m² bei vorwiegendem Aufenthalt des Personals,<sup>50</sup> m² in allen anderen Fällen;
-- c. ein Verbot wegen besonderer örtlicher Verhältnisse (z. B. Fussgängerpassagen) oder besonderer Zweckbestimmung (z. B. Theater) sinnwidrig wäre.
+- c. ein Verbot wegen besonderer örtlicher Verhältnisse (z.B. Fussgängerpassagen) oder besonderer Zweckbestimmung (z.B. Theater) sinnwidrig wäre.
 
 ###### § 9 Ausrüstungen – A. Wohnungen – I. Allgemein
 
@@ -175,7 +175,9 @@ Andere Vorkehren sind zulässig, wenn mit einer fachgerechten Wärmehaushaltbere
 
 ###### § 19[^19] Einbezug des Umweltschutzrechts
 
-Der Schutz gegen Luftverunreinigungen sowie vor nichtionisierender Strahlung bei der Anwendung von § 226 PBG richtet sich nach dem Umweltschutzgesetz[^13] und seinen Ausführungsbestimmungen.
+Der Schutz gegen Luftverunreinigungen sowie vor nichtionisierender Strahlung bei der Anwendung von
+
+§ 226 PBG richtet sich nach dem Umweltschutzgesetz[^13] und seinen Ausführungsbestimmungen.
 
 # IV. Teil: Abschrankungen
 
@@ -434,7 +436,7 @@ Die Baudirektion kann bestimmte Arten von bestehenden Lüftungsanlagen, bei dene
 
 ###### § 49 8. Vollzug und Übergangsbestimmungen
 
-Der Vollzug dieser Bestimmungen richtet sich nach §§ 309 ff. PBG. Die Übergangsbestimmungen gemäss §§ 353 ff. PBG sind sinngemäss anwendbar.
+Der Vollzug dieser Bestimmungen richtet sich nach §§ 309ff. PBG. Die Übergangsbestimmungen gemäss §§ 353 ff. PBG sind sinngemäss anwendbar.
 
 # IX. Teil: Schlussbestimmungen[^32]
 
@@ -445,7 +447,7 @@ Die nachstehenden Verordnungen werden aufgehoben:
 - a. Übergangsbestimmungen für Mindestflächen für Küchen gemäss § 303 PBG vom 21. Juni 1978,
 - b. Verordnung über die Personen- und Warenaufzüge vom 11. Mai 1967,
 - c. Verordnung über die Feuerungsabgase vom 12. April 1972,
-- d. Verordnung betreffend Beleuchtungs-, Heiz- und Kocheinrichtungen mit Verwendung von Petroleum-Essenzen und Petroleum unter Druck vom 6. April 1905,
+- d. Verordnung betreffend Beleuchtungs-, Heiz- und Kocheinrichungen mit Verwendung von Petroleum-Essenzen und Petroleum unter Druck vom 6. April 1905,
 - e. Verordnung über den feuerpolizeilichen Schutz im Betrieb von Grossladengeschäften vom 17. März 1930,
 - f. Verordnung über die Unterbringung von Motorfahrzeugen und Maschinen mit Verbrennungsmotoren sowie über die Lagerung der für sie bestimmten Treibstoffe (Garagenverordnung) vom 20. März 1969.
 
@@ -486,18 +488,22 @@ Feuerungen mit einer Leistung von 350 kW bis 1000 kW, die bis 31. Dezember 2004 
   - a. Fahrzeugeinstellräume, die nichtgewerblichen Zwecken dienen, dürfen nur mit Abwärme, die nicht anderweitig genutzt werden kann, beheizt werden.
 - 2.4 [^22] . . .
 - 2.5 [^20] Behinderten- und betagtengerechtes Bauen
-- 2.51 [^16] Norm SIA 500:2009, Hindernisfreie Bauten.
+- 2.51 [^16] Norm SIA 500:2009, Hindernisfreie Bauten
+- 2.52 [^10] Empfehlung Wohnungsbau hindernisfrei – anpassbar, Schweizerische Fachstelle für behindertengerechtes Bauen, Ausgabe 1992
+- 2.6 [^39] Abfallentsorgung
 
-| 2.52<sup>[^10]</sup> | Empfehlung Wohnungsbau hindernisfrei – anpassbar, Schweizerische Fachstelle für behindertengerechtes Bauen, Ausgabe 1992 |
-|---|---|
-| 2.6<sup>[^39]</sup> | Abfallentsorgung |
 | 2.61<sup>[^39]</sup> | Empfehlung SIA 430, Ausgabe 1993, Entsorgung von Bauabfällen bei Neubau-, Umbau- und Abbrucharbeiten (Norm SN 509 430) |
-| 2.7<sup>[^40]</sup> | Abwasserentsorgung |
-| 2.71<sup>[^40]</sup> | Empfehlung SIA 431, Ausgabe 1997, Entwässerung von Baustellen (Norm SN 509 431) |
-| 2.72<sup>[^41]</sup> | Norm VSA/SSIV, Planung und Erstellung von Anlagen für die Liegenschaftsentwässerung, Ausgabe 2002 (Norm SN 592 000) |
-| 2.73<sup>[^41]</sup> | Richtlinie VSA, Regenwasserentsorgung, Ausgabe 2002, mit Update Nr. 1, 2004 |
-| 2.8<sup>[^42]</sup> | Luftreinhaltung |
-| 2.81<sup>[^42]</sup> | Richtlinie des Bundesamtes für Umwelt, Wald und Landschaft, Luftreinhaltung auf Baustellen, Baurichtlinie Luft, Ausgabe 2002 |
+|---|---|
+| 2.62<sup>[^40]</sup> | Verwertungsregel für die Entsorgung von belasteten Bauabfällen im Kanton Zürich, Ausgabe Mai 2005 |
+| 2.7<sup>[^41]</sup> | Abwasserentsorgung |
+| 2.71<sup>[^41]</sup> | Empfehlung SIA 431, Ausgabe 1997, Entwässerung von Baustellen (Norm SN 509 431) |
+| 2.72<sup>[^42]</sup> | Norm VSA/SSIV, Planung und Erstellung von Anlagen für die Liegenschaftsentwässerung, Ausgabe 2002 (Norm SN 592 000) |
+| 2.73<sup>[^43]</sup> | Richtlinie VSA, Regenwasserentsorgung, Ausgabe 2002, mit Update 2008 |
+| 2.8<sup>[^44]</sup> | Luftreinhaltung |
+| 2.81<sup>[^44]</sup> | Richtlinie des Bundesamtes für Umwelt, Wald und Landschaft, Luftreinhaltung auf Baustellen, Baurichtlinie Luft, Ausgabe 2002 |
+| 2.9<sup>[^40]</sup> | Erdbebenvorsorge |
+| 2.9.1<sup>[^40]</sup> | Norm SIA 260–267 (2003), Tragwerksnormen |
+| 2.9.2<sup>[^40]</sup> | Merkblatt SIA 2018 (2004), Überprüfung bestehender Gebäude bezüglich Erdbeben |
 
 ## 3. Private Kontrolle[^20]
 
@@ -509,9 +515,9 @@ Der privaten Kontrolle werden hinsichtlich Projekt und Ausführung unterstellt:
   - a. [^16] die Bestimmungen über den Wärmeschutz von Bauten und Anlagen (§§ 15, 16 Abs. 1 lit. a, 18 und Wärmedämmvorschriften),
   - b. die Bestimmungen über den Höchstanteil an nichterneuerbaren Energien (§ 47 a, § 10 a EnG[^4] und Abschnitt II Teil 2 der Wärmedämmvorschriften, sofern die Zielerreichung ausschliesslich mittels Massnahmen an der Wärmedämmung erfolgt; sind zur Zielerreichung auch andere Massnahmen erforderlich, gilt die Bestätigung nur in Kombination mit der Bestätigung der entsprechenden Fachbereiche);
 - 3.3 [^9] (im Fachbereich Heizungsanlagen)
-  - a. die Bestimmungen über die Luftreinhaltung (§§ 19, 21 und Anhang Ziff. 2.22, 2.23, 2.25) (ohne Vorhaben, die gemäss Anhang zur Bauverfahrensverordnung[^43] der Zuständigkeit des Staates unterstehen),
-- b. [^16] die Bestimmungen über Heizungsanlagen und Wassererwärmung (§§ 23–26, 30 a),
-- c. [^16] die Bestimmungen über den Wärmeschutz von Bauten und Anlagen (§§ 15, 16 Abs. 1 lit. b, 18, Wärmedämmvorschriften und Anhang 2.1 der Energieverordnung des Bundes[^44]),
+  - a. die Bestimmungen über die Luftreinhaltung (§§ 19, 21 und Anhang Ziff. 2.22, 2.23, 2.25) (ohne Vorhaben, die gemäss Anhang zur Bauverfahrensverordnung[^45] der Zuständigkeit des Staates unterstehen),
+- b. [^43] die Bestimmungen über Heizungsanlagen und Wassererwärmung (§§ 22 a, 23–26, 30 a),
+- c. [^16] die Bestimmungen über den Wärmeschutz von Bauten und Anlagen (§§ 15, 16 Abs. 1 lit. b, 18, Wärmedämmvorschriften und Anhang 2.1 der Energieverordnung des Bundes[^46]),
 - d. die Bestimmungen über die Installationspflicht von Messgeräten zur Erfassung des individuellen Wärmeverbrauchs (§ 42, § 43 sowie § 9 EnG[^4]),
 - e. die Bestimmungen über beheizte Freiluftbäder und Heizungen im Freien (§ 46 sowie § 12 Abs. 2 EnG[^4]),
 - f. [^1] die Bestimmungen über den Höchstanteil an nichterneuerbaren Energien (§ 47 a, § 10 a EnG[^4] und Abschnitt II Teil 2 der Wärmedämmvorschriften, sofern die Zielerreichung ausschliesslich mittels heizungstechnischer Massnahmen erfolgt; sind zur Zielerreichung auch andere Massnahmen erforderlich, gilt die Bestätigung nur in Kombination mit der Bestätigung der entsprechenden Fachbereiche);
@@ -522,18 +528,20 @@ Der privaten Kontrolle werden hinsichtlich Projekt und Ausführung unterstellt:
 - d. die Bestimmungen über Abluftanlagen von Wirtschaftsküchen (§ 41 sowie Anhang Ziff. 2.25);
   - 3.4.2 [^9] (im Fachbereich Beleuchtungsanlagen)
 - a. die Bestimmungen über Beleuchtungsanlagen (§ 29 Abs. 1);
-  - 3.5 [^19] (im Fachbereich Beförderungsanlagen)
-- a. die Bestimmungen über Beförderungsanlagen (§§ 31 und 32 Abs. 1).
-  - 3.6 [^41] (im Fachbereich Industrieabwasser und Industrieabfall)
-- a. die Bestimmungen über Behandlung und Ableitung von Industrieabwasser (Art. 7 und 12 Gewässerschutzgesetz[^45], Art. 6 f. Gewässerschutzverordnung[^46] sowie Anhang Ziff. 2.4.1 BVV),
+  - 3.5 . . .[^47]
+  - 3.6 [^42] (im Fachbereich Industrieabwasser und Industrieabfall)
+- a. die Bestimmungen über Behandlung und Ableitung von Industrieabwasser (Art. 7 und 12 Gewässerschutzgesetz[^48], Art. 6 f. Gewässerschutzverordnung[^49] sowie Anhang Ziff. 2.4.1 BVV),
 - b. die Bestimmungen über Entstehung, Lagerung und Entsorgung von Abfällen (Art. 30 ff. Umweltschutzgesetz[^13] sowie Anhang Ziff. 5.5 BVV);
-- 3.7 [^41] (im Fachbereich Löschwasserrückhaltung und Güterumschlagplätze)
-  - a. die Bestimmungen über die Löschwasserrückhaltung (Art. 16 Gewässerschutzverordnung[^46] sowie Anhang Ziff. 2.4.3 BVV),
-- b. die Bestimmungen über Absicherung von Güterumschlagplätzen (Art. 16 Gewässerschutzverordnung[^46] sowie Anhang Ziff. 2.4.2 BVV);
-- 3.8 [^41] (im Fachbereich Lager- und Betriebsanlagen sowie Gebindelager)
-  - a. die Bestimmungen über Lager- und Betriebsanlagen sowie Gebindelager mit wassergefährdenden Flüssigkeiten (Art. 22 ff. Gewässerschutzgesetz[^45] sowie Anhang Ziff. 2.8 BVV);
-- 3.9 [^41] (im Fachbereich Liegenschaftsentwässerung bei Industrie und Gewerbe)
-  - a. die Bestimmungen über Liegenschaftsentwässerung bei Industrie und Gewerbe (Art. 7 Gewässerschutzgesetz[^45] und Anhang Ziff. 2.1 und 2.2 BVV).
+- 3.7 [^42] (im Fachbereich Löschwasserrückhaltung und Güterumschlagplätze)
+  - a. die Bestimmungen über die Löschwasserrückhaltung (Art. 16 Gewässerschutzverordnung[^49] sowie Anhang Ziff. 2.4.3 BVV),
+- b. die Bestimmungen über Absicherung von Güterumschlagplätzen (Art. 16 Gewässerschutzverordnung[^49] sowie Anhang Ziff. 2.4.2 BVV);
+- 3.8 [^42] (im Fachbereich Lager- und Betriebsanlagen sowie Gebindelager)
+  - a. die Bestimmungen über Lager- und Betriebsanlagen sowie Gebindelager mit wassergefährdenden Flüssigkeiten (Art. 22 ff. Gewässerschutzgesetz[^48] sowie Anhang Ziff. 2.8 BVV);
+- 3.9 [^42] (im Fachbereich Liegenschaftsentwässerung bei Industrie und Gewerbe)
+  - a. die Bestimmungen über Liegenschaftsentwässerung bei Industrie und Gewerbe (Art. 7 Gewässerschutzgesetz[^48] und Anhang Ziff. 2.1 und 2.2 BVV);
+- 3.10 [^40] (Fachbereich Entsorgung beim Bauen auf belasteten Standorten)
+  - a. die Bestimmungen über die Vermeidung und Entsorgung von Abfällen sowie über die Behandlung und Verwertung bestimmter Abfälle (Art. 30 ff. Umweltschutzgesetz vom 7. Oktober 1983[^13], Art. 3 Abs. 7, Art. 9 f., Art. 12 Abs. 3, Anhang 1 und 3 Technische Verordnung über Abfälle vom 10. Dezember 1990[^50], Art. 4 ff. und Anhang 1 Verordnung über den Verkehr mit Abfällen vom 22. Juni 2005[^51], Art. 15 Abs. 2 und 3 sowie Art. 52 Abs. 1 Freisetzungsverordnung vom 10. September 2008[^52], § 1 Abs. 2 Abfallgesetz vom 25. September 1994[^53]),
+- b. die Bestimmungen über Erstellung und Änderungen von Bauten und Anlagen auf belasteten Standorten (Art. 3, 5 und 24 Altlasten-Verordnung vom 26. August 1998[^54], § 236 Abs. 1 PBG[^3] sowie Anhang Ziff. 1.7 Bauverfahrensverordnung vom 3. Dezember 1997[^45]).
 
 [^1]: Fassung gemäss RRB vom 30. März 2005 (OS 60, 132). In Kraft seit 1. Juli 2005.
 [^2]: OS 48, 184.
@@ -574,18 +582,21 @@ Der privaten Kontrolle werden hinsichtlich Projekt und Ausführung unterstellt:
 [^37]: Eingefügt durch RRB vom 8. August 1990 (OS 51, 208). In Kraft seit 1. Januar 1991.
 [^38]: Fassung gemäss RRB vom 28. Mai 1997 (OS 54, 120). In Kraft seit 1. Oktober 1997.
 [^39]: Eingefügt durch RRB vom 6. Dezember 1995 (OS 53, 307). In Kraft seit 1. Januar 1996.
-[^40]: Eingefügt durch RRB vom 2. Juli 1997 (OS 54, 132). In Kraft seit 1. August 1997.
-[^41]: Eingefügt durch RRB vom 30. März 2005 (OS 60, 132). In Kraft seit 1. Juli 2005.
-[^42]: Eingefügt durch RRB vom 30. Juni 2004 (OS 59, 177). In Kraft seit 1. Juli 2004.
-[^43]: LS 700.6.
-[^44]: SR 730.01.
-[^45]: SR 814.20.
-[^46]: SR 814.201.
-[^47]: SR 730.0.
-[^48]: Fassung gemäss RRB vom 17. Dezember 1986 (OS 50, 80).
-[^49]: Fassung gemäss RRB vom 24. Juni 1987 (OS 50, 168).
-[^50]: Aufgehoben durch RRB vom 5. Juli 1989 (OS 50, 633).
-[^51]: Eingefügt durch RRB vom 5. Juli 1989 (OS 50, 633).
-[^52]: Eingefügt durch RRB vom 7. November 1990 (OS 51, 285). In Kraft seit 1. April 1991.
-[^53]: Eingefügt durch RRB vom 28. Mai 1997 (OS 54, 120). In Kraft seit 1. Oktober 1997.
-[^54]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 450; ABl 2007, 1999). In Kraft seit 1. Januar 2008.
+[^40]: Eingefügt durch RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In Kraft seit 1. Dezember 2011.
+[^41]: Eingefügt durch RRB vom 2. Juli 1997 (OS 54, 132). In Kraft seit 1. August 1997.
+[^42]: Eingefügt durch RRB vom 30. März 2005 (OS 60, 132). In Kraft seit 1. Juli 2005.
+[^43]: Fassung gemäss RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In Kraft seit 1. Dezember 2011.
+[^44]: Eingefügt durch RRB vom 30. Juni 2004 (OS 59, 177). In Kraft seit 1. Juli 2004.
+[^45]: LS 700.6.
+[^46]: SR 730.01.
+[^47]: Aufgehoben durch RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In Kraft seit 1. Dezember 2011.
+[^48]: SR 814.20.
+[^49]: SR 814.201.
+[^50]: SR 814.600.
+[^51]: SR 814.610.
+[^52]: SR 814.911.
+[^53]: LS 712.1.
+[^54]: SR 814.680.
+[^55]: Eingefügt durch RRB vom 7. November 1990 (OS 51, 285). In Kraft seit 1. April 1991.
+[^56]: Eingefügt durch RRB vom 28. Mai 1997 (OS 54, 120). In Kraft seit 1. Oktober 1997.
+[^57]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 450; ABl 2007, 1999). In Kraft seit 1. Januar 2008.
