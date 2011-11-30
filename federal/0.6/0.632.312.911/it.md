@@ -4,8 +4,8 @@ sr: "0.632.312.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/235"
 title: "Accordo di libero scambio del 21 giugno 2001 tra gli Stati dell'AELS e la Repubblica di Croazia (con Prot. d'intesa e all.)"
 lang: "it"
-version: "2010-11-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/235/20101130/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-235-20101130-it-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/235/20111201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-235-20111201-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 14 marzo 20022
 Ratificato con strumenti depositati dalla Svizzera il 6 giugno 2002
 Entrato in vigore per la Svizzera il 1° settembre 2002
 
-(Stato 30 novembre 2010)
+(Stato 1° dicembre 2011)
 
 La Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia
 e la Confederazione Svizzera
@@ -807,7 +807,7 @@ Acc. tra gli Stati dell’AELS e la Croazia
 0.632.312.911
 
 Lista degli allegati16
-Record of Understanding – Protocollo d’intesa
+
 Annex I
 Annex II
 Annex III
@@ -863,10 +863,10 @@ Annex V
 Annex II
 Rules of procedure of the Joint Committee
 
-Questi doc. (in parte pubblicati nella RU 2003 1424) (con l’eccezione del Prot. d’intesa)
-non sono pubblicati né nella RU né nella RS (vedi RU 2010 5433). Sono disponibili solo
-in inglese e possono essere consultati sul sito Internet dell’AELS, all’indirizzo seguente:
-http://www.efta.int/legal-texts/free-trade-relations/croatia/
+Questi doc. (in parte pubblicati nella RU 2003 1424) non sono pubblicati né nella RU né
+nella RS (vedi RU 2010 5433, 2011 6063 6065 6067 6069). Sono disponibili solo in
+inglese e possono essere consultati sul sito Internet dell’AELS, all’indirizzo seguente:
+www.efta.int/free-trade/free-trade-agreements/croatia/
 
 19
 
