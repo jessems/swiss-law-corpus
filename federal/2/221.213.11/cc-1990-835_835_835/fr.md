@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1990/835_835_835"
 title: "Ordonnance du 9 mai 1990 sur le bail à loyer et le bail à ferme d'habitations et de locaux commerciaux (OBLF)"
 short: "OBLF"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20110101-fr-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/835_835_835/20111201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-835_835_835-20111201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’habitations et de locaux commerciaux
 221.213.11
 
 (OBLF)
-du 9 mai 1990 (Etat le 1er janvier 2011)
+du 9 mai 1990 (Etat le 1er décembre 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 253a, al. 3, du code des obligations (CO)1,
@@ -42,7 +42,7 @@ non comprise.
 2 Seuls les art. 253 à 268b, 269, 269d, al. 3, 270e et 271 à 273c CO ainsi que les art.
 3 à 10 et 20 à 23 de la présente ordonnance sont applicables aux appartements en
 faveur desquels des mesures d’encouragement ont été prises par les pouvoirs publics
-et dont le loyer est soumis au contrôle d’une autorité. 2
+et dont le loyer est soumis au contrôle d’une autorité.2
 
 Art. 3
 
@@ -65,14 +65,14 @@ RO 1990 835
 1
 RS 220
 2
-Nouvelle teneur selon le ch. II 4 de l'O du 18 juin 2010 portant adaptation d’ordonnances
+Nouvelle teneur selon le ch. II 4 de l’O du 18 juin 2010 portant adaptation d’ordonnances
 au code de procédure civile, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
 
 1
 
 221.213.11
 
-Dispositions complémentaires et d'exécution du CO
+Dispositions complémentaires et d’exécution du CO
 
 2 S’il les perçoit de manière forfaitaire, il doit se fonder sur la moyenne calculée sur
 
@@ -146,7 +146,7 @@ dépenses effectives ou portés en compte jusqu’à concurrence des taux usuels
 Introduit par le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996
 (RO 1996 2120).
 
-Bail à loyer et bail à ferme d'habitations et de locaux commerciaux
+Bail à loyer et bail à ferme d’habitations et de locaux commerciaux
 
 Art. 6
 
@@ -225,7 +225,7 @@ Introduit par le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 
 221.213.11
 Art. 9
 
-Dispositions complémentaires et d'exécution du CO
+Dispositions complémentaires et d’exécution du CO
 
 Congé
 (art. 266l, al. 2, CO)
@@ -285,7 +285,7 @@ groupe de bailleurs domine le marché.
 
 4
 
-Bail à loyer et bail à ferme d'habitations et de locaux commerciaux
+Bail à loyer et bail à ferme d’habitations et de locaux commerciaux
 
 Art. 12
 
@@ -305,13 +305,14 @@ Art. 12a6
 
 Taux hypothécaire de référence
 
-1 Un taux de référence est établi pour les adaptations de loyer suite à une modifica-
+1 Un taux de référence est établi pour les adaptations de loyer fondées sur une modi-
 
-tion du taux hypothécaire. Il est basé sur le taux d’intérêt moyen pondéré des créances hypothécaires en Suisse établi trimestriellement et il est défini en ¼ pour cent. Il
-est publié par le Département fédéral de l’économie (DFE).
-2 Le DFE publie le nouveau taux d’intérêt de référence dès que le taux d’intérêt
+fication du taux hypothécaire. Il est basé sur le taux d’intérêt moyen pondéré des
+créances hypothécaires en Suisse établi trimestriellement et il est arrondi selon les
+règles commerciales au quart de pour-cent.7
+2 Le Département fédéral de l’économie (DFE) publie le taux de référence chaque
 
-moyen des créances hypothécaires en Suisse a varié d’un quart de point.
+trimestre.8
 3 Le DFE peut faire appel à des tiers pour l’exécution technique du relevé des don-
 
 nées et pour le calcul du taux d’intérêt moyen des créances hypothécaires en Suisse.
@@ -324,40 +325,45 @@ Art. 13
 Taux hypothécaires
 (art. 269a, let. b, CO)
 
-1 Une augmentation du taux hypothécaire de 1/4 pour cent donne droit, en règle gé-
+1 Une augmentation du taux hypothécaire de 1/4 % donne droit, en règle générale, à
 
-nérale, à une hausse maximum de loyer de:
+une hausse maximum de loyer de:
 a.
 
-2 pour cent quand les taux hypothécaires dépassent 6 pour cent;
+2 % quand les taux hypothécaires dépassent 6 %;
 
 b.
 
-2,5 pour cent quand les taux hypothécaires se situent entre 5 et 6 pour cent;
+2,5 % quand les taux hypothécaires se situent entre 5 et 6 %;
 
 c.
 
-3 pour cent quand les taux hypothécaires sont inférieurs à 5 pour cent.
+3 % quand les taux hypothécaires sont inférieurs à 5 %.
 
 S’il se produit une baisse du taux hypothécaire, le loyer doit être réduit en proportion, à moins que les économies qui en résultent pour le bailleur soient contrebalancées par une hausse des coûts.
 2 S’il existe des plans de paiement au sens de l’art. 269a, let. d, ou des contrats-
 
 cadres au sens de l’art. 269a, let. f, CO, seules ces réglementations sont applicables
 lors d’une modification du taux hypothécaire.
-
 5
 6
+7
+8
 
 Nouvelle teneur selon le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 7021).
 Introduit par le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 7021).
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er déc. 2011
+(RO 2011 4907).
+Nouvelle teneur selon le ch. I de l’O du 26 oct. 2011, en vigueur depuis le 1er déc. 2011
+(RO 2011 4907).
 
 5
 
 221.213.11
 
-Dispositions complémentaires et d'exécution du CO
+Dispositions complémentaires et d’exécution du CO
 
 3 Si le loyer est calculé durablement sur la base des coûts, à l’exclusion des critères
 
@@ -366,7 +372,7 @@ bailleur peut, en cas de hausse du taux hypothécaire, répercuter sur le loyer 
 4 Lors d’une modification du loyer faisant suite à une variation du taux hypothécaire,
 
 il y a lieu de voir en outre si et dans quelle mesure les variations antérieures ont entraîné une modification du loyer.
-Art. 147
+Art. 149
 
 Prestations supplémentaires du bailleur
 (art. 269a, let. b, CO)
@@ -374,7 +380,7 @@ Prestations supplémentaires du bailleur
 1 Sont réputés prestations supplémentaires du bailleur au sens de l’art. 269a, let. b,
 
 CO les investissements qui aboutissent à des améliorations créant des plus-values,
-l’agrandissement de la chose louée ainsi que les prestations accessoires supplémentaires. En règle générale, les frais causés par d’importantes réparations sont considérés, à raison de 50 à 70 pour cent, comme des investissements créant des plusvalues.
+l’agrandissement de la chose louée ainsi que les prestations accessoires supplémentaires. En règle générale, les frais causés par d’importantes réparations sont considérés, à raison de 50 à 70 %, comme des investissements créant des plus-values.
 2 Sont
 
 aussi réputées prestations supplémentaires les améliorations énergétiques
@@ -414,14 +420,14 @@ des améliorations énergétiques ne peuvent être notifiées qu’une fois les 
 achevés et à condition que le bailleur détienne les pièces justificatives correspondantes. Lors de travaux d’envergure, des hausses de loyer échelonnées sont autorisées
 en proportion des paiements déjà effectués par le bailleur.
 
-7
+9
 
 6
 
 Nouvelle teneur selon le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 7021).
 
-Bail à loyer et bail à ferme d'habitations et de locaux commerciaux
+Bail à loyer et bail à ferme d’habitations et de locaux commerciaux
 
 Art. 15
 
@@ -441,24 +447,24 @@ Art. 16
 Compensation du renchérissement
 (art. 269a, let. e, CO)
 
-L’augmentation de loyer visant à compenser le renchérissement pour le capital exposé aux risques au sens de l’art. 269a, let. e, CO ne peut dépasser 40 pour cent de la
-hausse de l’indice suisse des prix à la consommation.
+L’augmentation de loyer visant à compenser le renchérissement pour le capital exposé aux risques au sens de l’art. 269a, let. e, CO ne peut dépasser 40 % de la hausse
+de l’indice suisse des prix à la consommation.
 Art. 17
 
-Loyers indexés8
+Loyers indexés10
 (art. 269b CO)
 
 1 Si les parties ont conclu, pour un bail d’habitation, une convention prévoyant
 
 l’indexation du loyer, l’augmentation de ce dernier ne pourra dépasser la hausse de
-l’indice suisse des prix à la consommation.9
+l’indice suisse des prix à la consommation.11
 2 En cas de baisse de l’indice, les loyers doivent être adaptés en proportion.
 
 3 Les hausses de loyer basées sur l’indice suisse des prix à la consommation peuvent
 
-être notifiées pour la fin d’un mois moyennant un préavis minimum de 30 jours.10
+être notifiées pour la fin d’un mois moyennant un préavis minimum de 30 jours.12
 4 Un bail est conclu pour cinq ans au sens de l’art. 269b CO si le bailleur ne peut
-donner le congé pour une durée minimale de cinq ans.11
+donner le congé pour une durée minimale de cinq ans.13
 
 Art. 18
 
@@ -466,20 +472,11 @@ Adaptation partielle
 
 Lorsque le bailleur n’adapte que partiellement le loyer, il doit indiquer, en francs ou
 en pour-cent du loyer, le montant de la majoration auquel il renonce.
-Art. 19
 
-Formule destinée à communiquer au locataire les hausses
-de loyer et autres prétentions unilatérales
-(art. 269d CO)
-
-1 La formule destinée à communiquer au locataire les hausses de loyer et autres
-
-modifications unilatérales du contrat au sens de l’art. 269d CO doit contenir:
-
-8
-9
 10
 11
+12
+13
 
 Nouvelle teneur selon le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 7021).
@@ -493,10 +490,18 @@ Introduit par le ch. I de l’O du 28 nov. 2007, en vigueur depuis le 1er janv. 
 7
 
 221.213.11
+Art. 19
 
-Dispositions complémentaires et d'exécution du CO
+Dispositions complémentaires et d’exécution du CO
 
-a.12 pour les hausses de loyer:
+Formule destinée à communiquer au locataire les hausses
+de loyer et autres prétentions unilatérales
+(art. 269d CO)
+
+1 La formule destinée à communiquer au locataire les hausses de loyer et autres
+
+modifications unilatérales du contrat au sens de l’art. 269d CO doit contenir:
+a.14 pour les hausses de loyer:
 1. le montant de l’ancien loyer et l’ancien état des charges,
 2. le montant du nouveau loyer et le nouvel état des charges,
 3. la date d’entrée en vigueur de la hausse,
@@ -517,25 +522,21 @@ dans ces deux cas:
 
 1bis Si le motif figure dans une lettre d’accompagnement, le bailleur doit se référer
 
-expressément à cette lettre dans la formule officielle.13
+expressément à cette lettre dans la formule officielle.15
 2 En outre, les al. 1 et 1bis s’appliquent par analogie lorsque le bailleur augmente le
 loyer selon un indice ou un échelonnement convenus. Lorsque le loyer est indexé, la
 hausse ne peut être notifiée qu’à partir du moment où le nouvel indice est publié
 officiellement. Lorsque la hausse est fixée selon un échelonnement convenu, chaque
 augmentation sera communiquée au plus tôt quatre mois avant son entrée en vigueur. Les cantons peuvent décréter dans ce cas que la copie de la convention est
-admise comme formule au sens du présent article.14
+admise comme formule au sens du présent article.16
 3 Les al. 1 et 1bis sont applicables par analogie lorsque les cantons rendent obli-
 
-gatoire, au sens de l’art. 270, al. 2, CO, l’utilisation de la formule lors de la conclusion d’un nouveau contrat de bail.15
-4 Les cantons veillent à ce qu’un nombre suffisant de formules soit disponible dans
+gatoire, au sens de l’art. 270, al. 2, CO, l’utilisation de la formule lors de la conclusion d’un nouveau contrat de bail.17
 
-les communes. A cette fin, ils peuvent déposer les formules établies par leurs soins
-auprès des secrétariats communaux.
-
-12
-13
 14
 15
+16
+17
 
 8
 
@@ -548,11 +549,15 @@ Nouvelle teneur selon le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1e
 Nouvelle teneur selon le ch. I de l’O du 26 juin 1996, en vigueur depuis le 1er août 1996
 (RO 1996 2120).
 
-Bail à loyer et bail à ferme d'habitations et de locaux commerciaux
-
-Art. 20
+Bail à loyer et bail à ferme d’habitations et de locaux commerciaux
 
 221.213.11
+
+4 Les cantons veillent à ce qu’un nombre suffisant de formules soit disponible dans
+
+les communes. A cette fin, ils peuvent déposer les formules établies par leurs soins
+auprès des secrétariats communaux.
+Art. 20
 
 Obligation du bailleur de motiver les hausses
 (art. 269d, al. 2 et 3, CO)
@@ -569,12 +574,12 @@ Art. 21
 
 Tâches des autorités de conciliation
 
-(art. 201 et 208 du code de procédure civile du 19 déc. 2008, CPC16)17
+(art. 201 et 208 CPC18)19
 
 1 Au cours de la procédure de conciliation, l’autorité de conciliation doit s’efforcer
 
 d’amener les parties à un accord sur l’ensemble des questions réglées dans le bail
-(montant du loyer, durée du contrat, congé, etc.). 18
+(montant du loyer, durée du contrat, congé, etc.).20
 2 L’autorité de conciliation a l’obligation de conseiller locataires et bailleurs, même
 
 indépendamment d’une procédure de contestation, en particulier avant la conclusion
@@ -582,10 +587,10 @@ d’un contrat de bail. Elle doit notamment aider locataires et bailleurs à dé
 un loyer est abusif.
 3 Elle peut confier le soin de donner ces conseils à ses membres ou à son secrétariat.
 
-Art. 2219
+Art. 2221
 
 Composition des autorités de conciliation
-(art. 200, al. 1, CPC20)
+(art. 200, al. 1, CPC22)
 
 Les cantons ont l’obligation de rendre publiques, périodiquement, la composition
 des autorités de conciliation et la compétence de ces dernières à raison du lieu.
@@ -594,34 +599,30 @@ Art. 23
 Rapport sur l’activité des autorités de conciliation et notification
 des décisions judiciaires
 
-1 Les cantons adressent un rapport semestriel au DFE21 sur l’activité des autorités de
+1 Les cantons adressent un rapport semestriel au DFE23 sur l’activité des autorités de
 conciliation. Ce rapport doit indiquer le nombre de cas soumis aux autorités, les
 motifs de contestation et la manière dont chaque affaire a été réglée.
 
-16
-17
 18
 19
 20
 21
+22
 
+Code de procédure civile du 19 déc. 2008 (RS 272).
+Nouvelle teneur selon le ch. II 4 de l’O du 18 juin 2010 portant adaptation d’ordonnances
+au code de procédure civile, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
+Nouvelle teneur selon le ch. II 4 de l’O du 18 juin 2010 portant adaptation d’ordonnances
+au code de procédure civile, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
+Nouvelle teneur selon le ch. II 4 de l’O du 18 juin 2010 portant adaptation d’ordonnances
+au code de procédure civile, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
 RS 272
-Nouvelle teneur selon le ch. II 4 de l'O du 18 juin 2010 portant adaptation d’ordonnances
-au code de procédure civile, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
-Nouvelle teneur selon le ch. II 4 de l'O du 18 juin 2010 portant adaptation d’ordonnances
-au code de procédure civile, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
-Nouvelle teneur selon le ch. II 4 de l'O du 18 juin 2010 portant adaptation d’ordonnances
-au code de procédure civile, en vigueur depuis le 1er janv. 2011 (RO 2010 3053).
-RS 272
-Nouvelle abréviation selon l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications
-officielles (RO 2004 4937). Il a été tenu compte de cette modification dans tout le présent
-texte.
 
 9
 
 221.213.11
 
-Dispositions complémentaires et d'exécution du CO
+Dispositions complémentaires et d’exécution du CO
 
 2 Les cantons chargent les autorités judiciaires cantonales compétentes en la matière
 
@@ -639,7 +640,7 @@ Art. 25
 Abrogation de l’ancien droit
 
 L’ordonnance du 10 juillet 1972 concernant des mesures contre les abus dans le
-secteur locatif22 est abrogée.
+secteur locatif24 est abrogée.
 Art. 26
 
 Dispositions transitoires
@@ -655,34 +656,37 @@ après cette date, le délai de contestation est celui prévu à l’art. 270 CO
 3 Les contrats de bail, dont le loyer est indexé ou échelonné, et qui entrent en vigueur
 après le 1er juillet 1990, sont soumis au nouveau droit; ceux qui sont entrés en vigueur avant le 1er juillet 1990 mais qui prennent fin après cette date, sont soumis à
 l’ancien droit.
-4 Si, au 1er juillet 1990, le loyer est fondé sur un taux hypothécaire de moins de 6
+4 Si, au 1er juillet 1990, le loyer est fondé sur un taux hypothécaire de moins de 6 %,
 
-pour cent, le bailleur peut, à une date ultérieure, augmenter le loyer de 3,5 pour cent
-par quart de pourcentage inférieur à 6 pour cent.
+le bailleur peut, à une date ultérieure, augmenter le loyer de 3,5 % par quart de
+pourcentage inférieur à 6 %.
 Art. 27
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er juillet 1990.
 
-Disposition finale de la modification du 26 juin 199623
+23
+
+24
+
+10
+
+Nouvelle abréviation selon l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications
+officielles (RO 2004 4937). Il a été tenu compte de cette modification dans tout le présent
+texte.
+[RO 1972 1590, 1975 173, 1977 2233, 1978 73 1965, 1983 256, 1989 1856]
+
+Bail à loyer et bail à ferme d’habitations et de locaux commerciaux
+
+221.213.11
+
+Disposition finale de la modification du 26 juin 199625
 Il est possible de convenir d’une indexation intégrale au sens de l’art. 17, al. 1, avant
 l’entrée en vigueur de la présente modification dans la mesure où elle ne prend effet
 qu’après la date de l’entrée en vigueur.
 
-22
-23
-
-10
-
-[RO 1972 1590, 1975 173, 1977 2233, 1978 73 1965, 1983 256, 1989 1856]
-RO 1996 2120
-
-Bail à loyer et bail à ferme d'habitations et de locaux commerciaux
-
-221.213.11
-
-Dispositions transitoires de la modification du 28 novembre 200724
+Dispositions transitoires de la modification du 28 novembre 200726
 1 Jusqu’à la première publication du taux d’intérêt de référence, le droit en vigueur
 
 s’applique aux adaptations de loyer basées sur des modifications du taux hypothécaire.
@@ -691,8 +695,10 @@ s’applique aux adaptations de loyer basées sur des modifications du taux hypo
 loyer en raison de modifications du taux hypothécaire intervenues avant la publication du taux de référence au sens de l’al. 1 même après la première publication du
 taux d’intérêt de référence.
 
-24
+25
+26
 
+RO 1996 2120
 RO 2007 7021
 
 11
@@ -701,4 +707,4 @@ RO 2007 7021
 
 12
 
-Dispositions complémentaires et d'exécution du CO
+Dispositions complémentaires et d’exécution du CO
