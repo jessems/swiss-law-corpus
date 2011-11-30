@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847"
 title: "Bundesgesetz vom 20. März 1998 über die Schweizerischen Bundesbahnen (SBBG)"
 short: "SBBG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2847_2847_2847-20110101-de-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2847_2847_2847/20111201/de/pdf-a/fedlex-data-admin-ch-eli-cc-1998-2847_2847_2847-20111201-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,11 @@ Bundesgesetz
 742.31
 
 (SBBG)
-vom 20. März 1998 (Stand am 1. Januar 2011)
+vom 20. März 1998 (Stand am 1. Dezember 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 26 der Bundesverfassung1,
-nach Einsicht in die Botschaft des Bundesrates vom 13. November 19962,
+gestützt auf Artikel 87 der Bundesverfassung1,2
+nach Einsicht in die Botschaft des Bundesrates vom 13. November 19963,
 beschliesst:
 
 1. Abschnitt: Allgemeine Bestimmungen
@@ -39,7 +39,7 @@ CFF, Ferrovie federali svizzere FFS» besteht eine spezialgesetzliche Aktiengese
 2 Die Aktiengesellschaft wird im Handelsregister eingetragen.
 3 Die SBB sind ein Eisenbahnunternehmen im Sinne von Artikel 1 Absatz 2 des
 
-Eisenbahngesetzes vom 20. Dezember 19573.4
+Eisenbahngesetzes vom 20. Dezember 19574.5
 Art. 3
 
 Zweck und Unternehmensgrundsätze
@@ -50,16 +50,17 @@ namentlich in der Bereitstellung der Infrastruktur, im Personenfernverkehr, im r
 2 Die SBB können alle Rechtsgeschäfte tätigen, die mit dem Zweck des Unterneh-
 
 mens direkt oder indirekt im Zusammenhang stehen oder die geeignet sind, diesen
-zu fördern. Sie können namentlich Gesellschaften gründen, sich an solchen betei-
-
-AS 1998 2847
+zu fördern. Sie können namentlich Gesellschaften gründen, sich an solchen beteiAS 1998 2847
 1
-[BS 1 3]
+SR 101
 2
-BBl 1997 I 909
+Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Dez. 2011
+(AS 2011 5031; BBl 2010 2523).
 3
-SR 742.101
+BBl 1997 I 909
 4
+SR 742.101
+5
 Eingefügt durch Ziff. II 17 des BG vom 20. März 2009 über die Bahnreform 2, in Kraft
 seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 
@@ -78,7 +79,7 @@ Verkehrs und dem Stand der Technik an.
 4 An Investitionen und Leistungen, die nicht diesen Kriterien entsprechen, haben
 
 sich Dritte, die daran besonders interessiert sind und entsprechende Begehren stellen, angemessen zu beteiligen.
-Art. 4 und 55
+Art. 4 und 56
 
 2. Abschnitt: Aktienkapital und Aktionärskreis
 Art. 6
@@ -100,7 +101,7 @@ zeichnen zu lassen.
 zen.
 
 3. Abschnitt: Leistungsvereinbarung und Zahlungsrahmen
-Art. 7a6
+Art. 7a7
 
 Strategische Ziele
 
@@ -112,8 +113,8 @@ Art. 8
 und legt sie in einer Leistungsvereinbarung mit den SBB fest; bei deren Erarbeitung
 sind die Kantone anzuhören.
 
-5
 6
+7
 
 2
 
@@ -139,7 +140,7 @@ Beratung des Voranschlages des Bundes berücksichtigt.
 5 Die
 
 innerhalb des Zahlungsrahmens finanzierten Investitionen dienen in erster
-Linie dazu, die Infrastruktur in gutem Zustand zu erhalten und sie den Erfordernissen des Verkehrs und dem Stand der Technik anzupassen. Weitergehende Investitionen können über Sonderfinanzierungen des Bundes und der Kantone sichergestellt oder ausdrücklich in der Leistungsvereinbarung geregelt werden.7
+Linie dazu, die Infrastruktur in gutem Zustand zu erhalten und sie den Erfordernissen des Verkehrs und dem Stand der Technik anzupassen. Weitergehende Investitionen können über Sonderfinanzierungen des Bundes und der Kantone sichergestellt oder ausdrücklich in der Leistungsvereinbarung geregelt werden.8
 
 4. Abschnitt: Organe und Verantwortlichkeit
 Art. 9
@@ -153,7 +154,7 @@ Generalversammlung
 
 1 Die Befugnisse der Generalversammlung richten sich nach den Vorschriften des
 
-Obligationenrechts8 über die Aktiengesellschaft.
+Obligationenrechts9 über die Aktiengesellschaft.
 2 Solange der Bund alleiniger Aktionär bleibt, nimmt der Bundesrat die Befugnisse
 
 der Generalversammlung wahr.
@@ -164,7 +165,7 @@ Art. 11
 
 Verwaltungsrat
 
-1 Der Verwaltungsrat hat die nach Artikel 716a Absatz 1 des Obligationenrechts9
+1 Der Verwaltungsrat hat die nach Artikel 716a Absatz 1 des Obligationenrechts10
 
 unübertragbaren und unentziehbaren Aufgaben, soweit dieses Gesetz nichts Abweichendes bestimmt.
 2 Die Mitglieder müssen nicht Aktionäre sein.
@@ -172,9 +173,9 @@ unübertragbaren und unentziehbaren Aufgaben, soweit dieses Gesetz nichts Abweic
 
 tungsrat zu gewähren.
 
-7
 8
 9
+10
 
 Eingefügt durch Ziff. I des BG vom 17. Juni 2005, in Kraft seit 1. Jan. 2005
 (AS 2005 4777; BBl 2004 5313).
@@ -203,12 +204,12 @@ Revisionsstelle
 1 Die Generalversammlung wählt eine Revisionsstelle.
 2 Die Aufgaben der Revisionsstelle bestimmen sich nach Artikel 728ff. des Obliga-
 
-tionenrechts.10
+tionenrechts.11
 Art. 14
 
 Verantwortlichkeit
 
-Für die Verantwortlichkeit der Mitglieder des Verwaltungsrates und der Generaldirektion der SBB sowie der Revisionsstelle gelten die Artikel 752ff. des Obligationenrechts11 über die Verantwortlichkeit.
+Für die Verantwortlichkeit der Mitglieder des Verwaltungsrates und der Generaldirektion der SBB sowie der Revisionsstelle gelten die Artikel 752ff. des Obligationenrechts12 über die Verantwortlichkeit.
 
 5. Abschnitt: Personal
 Art. 15
@@ -221,7 +222,7 @@ das Personal der SBB Anwendung.
 2 Der Bundesrat kann die SBB ermächtigen, das Anstellungsverhältnis im Rahmen
 
 von Gesamtarbeitsverträgen abweichend oder ergänzend zu regeln.
-3 In begründeten Einzelfällen können Verträge nach Obligationenrecht12 abgeschlos-
+3 In begründeten Einzelfällen können Verträge nach Obligationenrecht13 abgeschlos-
 
 sen werden.
 Art. 16
@@ -233,13 +234,10 @@ Berufliche Vorsorge
 
 einer Stiftung oder Genossenschaft oder als Einrichtung des öffentlichen Rechts,
 geführt werden. Mit Zustimmung des Bundesrates kann sie sich einer andern Pensionskasse anschliessen.
-3 Die Bilanzierung hat nach einer Übergangsfrist von sechs Jahren nach Inkrafttreten
 
-dieses Gesetzes dem Grundsatz der Bilanzierung in geschlossener Kasse zu genügen. Der Bund übernimmt bis zum Ablauf der Übergangsfrist die Garantie für die
-Ausrichtung der Leistungen gemäss Reglement.
-10
 11
 12
+13
 
 4
 
@@ -251,15 +249,13 @@ Schweizerische Bundesbahnen. BG
 
 742.31
 
-4 Der Bund übernimmt den bis Ende 1997 aufgelaufenen Fehlbetrag der Pensions-
+3 Die Pensionskasse der SBB wird nach dem Grundsatz der Bilanzierung in geschlos-
 
-und Hilfskasse der SBB zugunsten der Unternehmung bis spätestens sechs Jahre
-nach Inkrafttreten des Gesetzes. Die dem Bund daraus entstehende Belastung wird in
-der Bestandesrechnung des Bundes aktiviert und zu Lasten der Erfolgsrechnung
-späterer Jahre abgeschrieben.
+sener Kasse geführt.14
+4 …15
 
 6. Abschnitt: Rechnungswesen
-Art. 17–1913
+Art. 17–1916
 Art. 20
 
 Grundsätze der Investitionsfinanzierung
@@ -278,24 +274,30 @@ vorteilhaft erweisen.
 
 Leistungsvereinbarung regelt den maximal zulässigen Umfang der Mittelaufnahme beim Bund. Sie bestimmt überdies, ob und in welchem Umfang bedingt
 rückzahlbare Darlehen des Bundes mit nicht reinvestierten Abschreibungsmitteln
-zurückbezahlt werden können.14
+zurückbezahlt werden können.17
 
 Art. 21
 
-Befreiung von Versicherungspflichten15
+Befreiung von Versicherungspflichten18
 
-1 …16
+1 …19
 2 Die SBB sind den Vorschriften der Kantone und Gemeinden über die Versicherungspflicht nicht unterworfen.
-3 Die aufgrund des Bundesgesetzes vom 22. Dezember 191617 über die Nutzbar-
+3 Die aufgrund des Bundesgesetzes vom 22. Dezember 191620 über die Nutzbar-
 
 machung der Wasserkräfte zu leistende Entschädigung bleibt vorbehalten.
 
-13
 14
 15
 16
 17
+18
+19
+20
 
+Fassung gemäss Ziff. I des BG vom 18. März 2011, in Kraft seit 1. Dez. 2011
+(AS 2011 5031; BBl 2010 2523).
+Aufgehoben durch Ziff. I des BG vom 18. März 2011, mit Wirkung seit 1. Dez. 2011
+(AS 2011 5031; BBl 2010 2523).
 Aufgehoben durch Ziff. II 17 des BG vom 20. März 2009 über die Bahnreform 2,
 mit Wirkung seit 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
 Fassung gemäss Ziff. I des BG vom 17. Juni 2005, in Kraft seit 1. Jan. 2005
@@ -313,10 +315,10 @@ SR 721.80
 Eisenbahnen
 
 7. Abschnitt: Anwendbares Recht
-Art. 2218
+Art. 2221
 1 Soweit dieses Gesetz keine abweichenden Bestimmungen vorsieht, gelten für die
 
-SBB sinngemäss die Vorschriften des Obligationenrechts19 über die Aktiengesellschaft sowie das Fusionsgesetz vom 3. Oktober 200320 mit Ausnahme der Artikel 99–101.
+SBB sinngemäss die Vorschriften des Obligationenrechts22 über die Aktiengesellschaft sowie das Fusionsgesetz vom 3. Oktober 200323 mit Ausnahme der Artikel 99–101.
 2 Soweit dieses Gesetz nichts Abweichendes bestimmt, findet die Eisenbahngesetz-
 
 gebung auch auf die SBB Anwendung.
@@ -362,13 +364,9 @@ Bundesrat und erlässt das Organisationsreglement.
 Departement kann die Zuweisungen nach Absatz 2 Buchstabe b innert
 15 Jahren nach Inkrafttreten dieses Gesetzes mittels Verfügung bereinigen.
 
-4 Die SBB führen als Arbeitgeberin die bestehenden Dienst- und Anstellungsver-
-
-hältnisse weiter.
-
-18
-19
-20
+21
+22
+23
 
 6
 
@@ -381,6 +379,9 @@ Schweizerische Bundesbahnen. BG
 
 742.31
 
+4 Die SBB führen als Arbeitgeberin die bestehenden Dienst- und Anstellungsver-
+
+hältnisse weiter.
 5 Die SBB sind für das Aktienkapital der Gründungsbilanz von der Emissionsabgabe
 
 befreit.
@@ -395,14 +396,14 @@ Weiterführung der Aktiven und Passiven
 
 1 Mit Inkrafttreten dieses Gesetzes übernehmen die SBB die Aktiven und Passiven
 
-der Anstalt SBB, unter Vorbehalt des Bundesbeschlusses vom 20. März 199821 über
+der Anstalt SBB, unter Vorbehalt des Bundesbeschlusses vom 20. März 199824 über
 die Refinanzierung der Schweizerischen Bundesbahnen.
 2 Der Grundbucheintrag derjenigen Grundstücke und beschränkten dinglichen Rech-
 
 te, die auf die SBB oder die von ihr bezeichneten und beherrschten Gesellschaften
 übertragen werden, ist nach entsprechender Anmeldung steuer- und gebührenfrei auf
 diese umzuschreiben.
-Art. 26a22
+Art. 26a25
 
 Übergangsbestimmung
 
@@ -414,13 +415,13 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens23:
+Datum des Inkrafttretens26:
 Art. 16: 1. Dezember 1998
 Alle übrigen Bestimmungen: 1. Januar 1999
 
-21
-22
-23
+24
+25
+26
 
 [AS 1998 2845; AS 2008 3437 Ziff. I 13]
 Eingefügt durch Ziff. I des BG vom 17. Dez. 2010, in Kraft seit 1. Jan. 2011
@@ -433,19 +434,69 @@ BRB vom 25. Nov. 1998
 
 Eisenbahnen
 
+Übergangsbestimmung zur Änderung vom 18. März 201127
+Refinanzierung eines Sanierungsbeitrags der SBB
+1 Der Bund refinanziert die SBB einmalig mit einem Betrag von 1148 Millionen
+
+Franken als Beitrag zur Sanierung ihrer Pensionskasse.
+2 Die SBB leisten als Arbeitgeber im Rahmen eines Sanierungskonzepts an ihre
+
+Pensionskasse eine Sanierungseinlage in der Höhe von 1148 Millionen Franken und
+zusätzlich namhafte Sanierungsbeiträge im Sinne von Artikel 65d Absatz 3 Buchstabe a des Bundesgesetzes vom 25. Juni 198228 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge.
+3 Die SBB und die Pensionskasse der SBB verzichten auf allfällige Nachforderungen
+
+gegenüber dem Bund als Träger und Leistungsgarant der ehemaligen Pensions- und
+Hilfskasse der SBB. Die Pensionskasse der SBB verzichtet auf solche Forderungen
+auch gegenüber den SBB.
+4 Der Refinanzierungsbetrag des Bundes wird an die SBB überwiesen, wenn dem
+
+Eidgenössischen Finanzdepartement folgende Dokumente vorliegen:
+
+27
+28
+
+8
+
+a.
+
+eine Bestätigung der Kontrollstelle der Pensionskasse der SBB, dass sich die
+SBB gestützt auf ein Sanierungskonzept gegenüber ihrer Pensionskasse zu
+einer Sanierungseinlage von 1148 Millionen Franken verpflichtet haben;
+
+b.
+
+eine Bestätigung der Expertin oder des Experten für berufliche Vorsorge der
+Pensionskasse der SBB, dass gestützt auf das Sanierungskonzept die weiteren erforderlichen Sanierungsmassnahmen, einschliesslich namhafter Sanierungsbeiträge der Arbeitgeber sowie der Arbeitnehmerinnen und Arbeitnehmer, ergriffen sind; und
+
+c.
+
+die Verzichtserklärungen der SBB und der Pensionskasse der SBB nach Absatz 3.
+
+AS 2011 5031; BBl 2010 2523
+SR 831.40
+
+Schweizerische Bundesbahnen. BG
+
+742.31
 Anhang
 
 Aufhebung und Änderung bisherigen Rechts
-1. Das Bundesgesetz vom 23. Juni 194424 über die Schweizerischen
+1. Das Bundesgesetz vom 23. Juni 194429 über die Schweizerischen
 Bundesbahnen wird aufgehoben.
 2.–9.
-…25
+…30
 
-24
-25
-
-8
+29
+30
 
 [BS 7 195; AS 1962 359, 1968 1221 Ziff. II Abs. 1, 1977 2249 Ziff. I 813,
 1979 114 Art. 69, 1982 1225, 1986 1974 Art. 53 Ziff. 6, 1987 263, 1997 3017]
 Die Änderungen können unter AS 1998 2847 konsultiert werden.
+
+9
+
+742.31
+
+10
+
+Eisenbahnen
