@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "153.111"
 title: "Vollzugsverordnung zum Gesetz über den Finanzhaushalt der Bezirke und Gemeinden"
 lang: "de"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/82368/de"
+version: "2011-12-01"
+source: "https://www.lexfind.ch/tolv/82369/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16707"
 format: "pdf-layout"
 ---
@@ -42,11 +42,25 @@ beschliesst:
 
 <sup>1</sup> Das Finanzvermögen wird wie folgt bewertet:
 
-- a) Flüssige Mittel und Guthaben: Nominalwert.
-- b) Festverzinsliche Wertpapiere, Schuldbuchforderungen, Darlehen und Hypotheken: Nominalwert.
-- c) Aktien und Anteilscheine: Jahresschlusskurs der Börse; Titel ohne Handel zum Ertragswert, kapitalisiert mit einem Zinsfuss von 5 Prozent.
-- d) Liegenschaften: Anschaffungswert.
-- e) Vorräte: Einstandspreis.
+- a) Flüssige Mittel und Guthaben:
+
+Nominalwert.
+
+- b) Festverzinsliche Wertpapiere, Schuldbuchforderungen, Darlehen und Hypotheken:
+
+Nominalwert.
+
+- c) Aktien und Anteilscheine:
+
+Jahresschlusskurs der Börse; Titel ohne Handel zum Ertragswert, kapitalisiert mit einem Zinsfuss von 5 Prozent.
+
+- d) Liegenschaften:
+
+Anschaffungswert.
+
+- e) Vorräte:
+
+Einstandspreis.
 
 <sup>2</sup> Finanzvermögen ist abzuschreiben, wenn Wertverminderungen oder Verluste eingetreten sind.
 
@@ -103,9 +117,9 @@ Voranschlag und Rechnung sind nach folgenden Aufgaben zu gliedern: 0 Allgemeine 
 
 40 Steuern, 41 Regalien und Konzessionen, 42 Vermögenserträgen, 43 Entgelten, 44 Anteilen und Beiträgen ohne Zweckbindung, 45 Rückerstattungen von Gemeinwesen, 46 Beiträgen für eigene Rechnung, 47 Durchlaufenden Beiträgen, 48 Entnahmen aus Spezialfinanzierungen, 49 Internen Verrechnungen.
 
-###### § 9 3. Interne Zinsen
+###### § 9[^3] 3. Interne Zinsen
 
-Verpflichtungen und Vorschüsse der Spezialfinanzierungen sowie Guthaben von Sonderrechnungen sind intern mit 4 Prozent zu verzinsen.
+Verpflichtungen und Vorschüsse der Spezialfinanzierungen sowie Guthaben von Sonderrechnungen sind intern mit 2.5% zu verzinsen.
 
 ###### § 10 4. Abschreibungen
 
@@ -118,8 +132,8 @@ Die jährlichen Abschreibungen auf dem Restbuchwert des Verwaltungsvermögens be
 | 1997/98: | 5 Prozent |
 | 1999/00: | 6 Prozent |
 | 2001/02: | 7 Prozent |
-| ab 2003: | 8 Prozent |
-| b) für Mobilien und Maschinen: | 20 Prozent |
+| 2003: ab | 8 Prozent |
+| b) für Mobilien und Maschinen: 20 Prozent |  |
 | c) für Investitionsbeiträge: | 25 Prozent |
 
 ###### § 11 5. Investitionsrechnung
@@ -145,7 +159,9 @@ Die jährlichen Abschreibungen auf dem Restbuchwert des Verwaltungsvermögens be
 Beim Abschluss der Rechnung sind folgende Saldi auszuweisen:
 
 - a) Laufende Rechnung: Ertrags- oder Aufwandüberschuss.
-- b) Investitionsrechnung: Nettoinvestitionen, Finanzierungsfehlbetrag oder -überschuss, Kapitalveränderung.
+- b) Investitionsrechnung:
+
+Nettoinvestitionen, Finanzierungsfehlbetrag oder -überschuss, Kapitalveränderung.
 
 # III. Verpflichtungskredite
 
@@ -251,7 +267,9 @@ Der Bezirks- oder Gemeinderat trifft alle organisatorischen Massnahmen, um:
 
 <sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>2</sup> Sie tritt am 1. Januar 1996 in Kraft.
+<sup>2</sup> Sie tritt am 1. Januar 1996 in Kraft.[^4]
 
-[^1]: Abl 1995 1837.
+[^1]: GS 19-84 mit Änderung vom 22. November 2011 (GS 23-17).
 [^2]: SRSZ 153.100.
+[^3]: Fassung vom 22. November 2011.
+[^4]: Abl 1995 1843. Änderung vom 22. November 2011 ist am 1. Dezember 2011(Abl 2011 2434) in Kraft getreten
