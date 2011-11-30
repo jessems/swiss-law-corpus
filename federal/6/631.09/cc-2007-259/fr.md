@@ -4,8 +4,8 @@ sr: "631.09"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/259"
 title: "Ordonnance du 4 avril 2007 réglant les compétences de l'Administration fédérale des douanes en matière pénale"
 lang: "fr"
-version: "2007-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/259/20070501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-259-20070501-fr-pdf-a.pdf"
+version: "2011-12-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/259/20111201/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-259-20111201-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des douanes en matière pénale
 
 631.09
 
-du 4 avril 2007 (Etat le 1er mai 2007)
+du 4 avril 2007 (Etat le 1er décembre 2011)
 
 Le Conseil fédéral,
 vu l’art. 47, al. 2, de la loi du 21 mars 1997 sur l’organisation du gouvernement et
@@ -26,7 +26,8 @@ Art. 1
 
 Compétence générale
 
-L’Administration fédérale des douanes (AFD) est compétente pour poursuivre et
+1 L’Administration fédérale des douanes (AFD) est compétente pour poursuivre et
+
 juger les infractions au sens des:
 a.
 
@@ -48,19 +49,18 @@ e.
 
 art. 43, al. 2, de la loi fédérale du 21 mars 1969 sur l’imposition du tabac6;
 
-f.7
+f.
 
-art. 67, al. 2, du règlement d’exécution du 27 novembre 1934 de l’arrêté du
-Conseil fédéral du 4 août 1934 concernant un impôt fédéral sur les boissons8;
+art. 42, al. 2, de la loi fédérale du 6 octobre 2006 sur l’imposition de la bière7;
 
 g.
 
 art. 40, al. 2, de la loi fédérale du 21 juin 1996 sur l’imposition des véhicules
-automobiles9;
+automobiles8;
 
 h.
 
-art. 42, al. 2, de la loi du 21 juin 1996 sur l’imposition des huiles minérales10;
+art. 42, al. 2, de la loi du 21 juin 1996 sur l’imposition des huiles minérales9;
 
 RO 2007 1793
 1
@@ -68,22 +68,23 @@ RS 172.010
 2
 RS 631.0
 3
-RS 455
+[RO 1981 562, 1991 2345, 1995 1469 art. 59 ch. 1, 2003 4181 4803 annexe ch. 3,
+2006 2197 annexe ch. 45. RO 2008 2965 art. 43]. Voir actuellement la loi du
+16 déc. 2005 (RS 455).
 4
 RS 514.54
 5
-RS 641.20
+[RO 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 annexe ch. II 5, 2005 4545
+annexe ch. 2, 2006 2197 annexe ch. 52 2673 3243 5379 annexe ch. II 5, 2007 1411
+annexe ch. 7 3425 annexe ch. 1 6637 annexe ch. II 5. RO 2009 5203 art. 110]. Voir
+actuellement la loi du 12 juin 2009 (RS 641.20).
 6
 RS 641.31
 7
-Dès l’entrée en vigueur de la LF du 6 oct. 2006 sur l’imposition de la bière (RS 641.411;
-FF 2006 7969) le 1er juillet 2007, la let. f aura la teneur suivante:
-art. 42, al. 2, de la loi fédérale du 6 octobre 2006 sur l’imposition de la bière.
+RS 641.411
 8
-RS 641.411.1
-9
 RS 641.51
-10
+9
 RS 641.61
 
 1
@@ -94,20 +95,20 @@ Régime général
 
 i.
 
-art. 14, al. 2, de la loi du 8 octobre 1999 sur le CO211;
+art. 14, al. 2, de la loi du 8 octobre 1999 sur le CO210;
 
 j.
 
 art. 22, al. 2, de la loi du 19 décembre 1997 relative à une redevance sur le
-trafic des poids lourds12;
+trafic des poids lourds11;
 
 k.
 
-art. 56 de l’ordonnance du 12 mai 1999 sur l’alcool13;
+art. 56 de l’ordonnance du 12 mai 1999 sur l’alcool12;
 
-l.
+l.13
 
-art. 12 de l’ordonnance du 26 octobre 1994 sur la vignette routière14;
+art. 15 de la loi du 19 mars 2010 sur la vignette autoroutière14;
 
 m. art. 61a, al. 3, de la loi du 7 octobre 1983 sur la protection de l’environnement15;
 n.
@@ -134,6 +135,7 @@ Les directions d’arrondissement sont compétentes pour décerner les mandats d
 répression et rendre les ordonnances spéciales de confiscation:
 a.
 
+10
 11
 12
 13
@@ -151,19 +153,21 @@ taxe sur la valeur ajoutée, de l’impôt sur le tabac, sur la bière, sur les
 véhicules automobiles et sur les huiles minérales, de la redevance sur le
 trafic des poids lourds, de la taxe sur le CO2, de la taxe d’incitation sur
 les composés organiques volatils (COV), sur l’huile de chauffage extralégère d’une teneur en soufre supérieure à 0,1 % et sur l’essence et
-l’huile diesel d’une teneur en soufre supérieure à 0,001 %, jusqu’à concurrence d’un montant de redevances de 4000 francs soustrait ou mis en
-péril,
+l’huile diesel d’une teneur en soufre supérieure à 0,001 %, jusqu’à
+concurrence d’un montant de redevances de 4000 francs soustrait ou
+mis en péril,
 2. en cas de trafic prohibé ou de détournement du gage douanier, jusqu’à
 concurrence de 4000 francs de valeur des marchandises,
 3. en cas de franchissement de la frontière en dehors des routes douanières
 avec des véhicules automobiles non taxés ou de transports internes avec
 de tels véhicules ou lors de la livraison par erreur de marchandises non
 taxées transportées sous le régime du transit commun;
-
 RS 641.71
 RS 641.81
 RS 680.11
-RS 741.72
+Nouvelle teneur selon l’art. 11 ch. 1 de l’O du 24 août 2011 sur la vignette autoroutière,
+en vigueur depuis le 1er déc. 2011 (RO 2011 4111).
+RS 741.71
 RS 814.01
 RS 817.0
 RS 910.1
@@ -193,29 +197,27 @@ d.
 en cas d’infraction à la loi fédérale du 21 juin 1932 sur l’alcool19, dans les
 limites prévues à l’art. 56 de l’ordonnance du 12 mai 1999 sur l’alcool20;
 
-e.
-
-en cas d’infraction à l’ordonnance du 26 octobre 1994 sur la vignette autoroutière21;
-
+e.21 en cas d’infraction à la loi du 19 mars 2010 sur la vignette autoroutière22;
 f.
 
-en cas d’infraction à la loi du 9 octobre 1992 sur les denrées alimentaires22,
+en cas d’infraction à la loi du 9 octobre 1992 sur les denrées alimentaires23,
 jusqu’à concurrence d’un montant de 4000 francs de valeur des marchandises;
 
 g.
 
-en cas d’infraction à la loi du 1er juillet 1966 sur les épizooties commises23
+en cas d’infraction à la loi du 1er juillet 1966 sur les épizooties commises24
 lors de l’importation de viande et de produit à base de viande (poissons
 inclus) jusqu’à concurrence d’un poids de 100 kg, ainsi que de chiens et de
 chats domestiques, pour autant qu’ils n’aient pas subi simultanément des
-pratiques interdites au sens de la loi fédérale du 9 mars 1978 sur la protection des animaux24.
+pratiques interdites au sens de la loi fédérale du 9 mars 1978 sur la protection des animaux25.
 
 Art. 3
 
 Compétence en procédure simplifiée
 
 Sont compétents pour décerner les mandats de répression en procédure simplifiée
-selon l’art. 65, al. 1, de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)25:
+selon l’art. 65, al. 1, de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)26:
+a.
 
 19
 20
@@ -225,24 +227,21 @@ selon l’art. 65, al. 1, de la loi fédérale du 22 mars 1974 sur le droit pén
 24
 25
 
-a.
+26
 
 la Direction générale des douanes et les directions d’arrondissement pour
 toutes les contraventions pouvant être jugées en procédure simplifiée;
 
-b.
-
-les bureaux de douane, lors de soustraction ou de mise en péril de droits de
-douane, de la taxe sur la valeur ajoutée, de l’impôt sur le tabac, sur la bière,
-sur les véhicules automobiles et sur les huiles minérales, de la redevance sur
-le trafic des poids lourds, de la taxe sur le CO2, de la taxe d’incitation sur les
-
 RS 680
 RS 680.11
-RS 741.72
+Nouvelle teneur selon l’art. 11 ch. 1 de l’O du 24 août 2011 sur la vignette autoroutière,
+en vigueur depuis le 1er déc. 2011 (RO 2011 4111).
+RS 741.71
 RS 817.0
 RS 916.40
-RS 455
+[RO 1981 562, 1991 2345, 1995 1469 art. 59 ch. 1, 2003 4181 4803 annexe ch. 3,
+2006 2197 annexe ch. 45. RO 2008 2965 art. 43]. Voir actuellement la loi du
+16 déc. 2005 (RS 455).
 RS 313.0
 
 3
@@ -251,17 +250,25 @@ RS 313.0
 
 Régime général
 
+b.
+
+les bureaux de douane, lors de soustraction ou de mise en péril de droits de
+douane, de la taxe sur la valeur ajoutée, de l’impôt sur le tabac, sur la bière,
+sur les véhicules automobiles et sur les huiles minérales, de la redevance sur
+le trafic des poids lourds, de la taxe sur le CO2, de la taxe d’incitation sur les
 composés organiques volatils (COV), sur l’huile de chauffage extra-légère
 d’une teneur en soufre supérieure à 0,1 % et sur l’essence et l’huile diesel
 d’une teneur en soufre supérieure à 0,001 %, dans le trafic des marchandises
 commerciales, par des déclarants en douane professionnels et des chauffeurs
 professionnels;
-c.
 
-Art. 4
+c.
 
 les bureaux de douane lors d’autres contraventions, si l’amende encourue ne
 dépasse pas 500 francs.
+
+Art. 4
+
 Compétence pour statuer sur les demandes en révision
 
 Les directions d’arrondissement sont compétentes pour statuer sur les demandes en
