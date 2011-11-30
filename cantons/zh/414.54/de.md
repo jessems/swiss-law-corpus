@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.54"
 title: "Reglement über den Studiengang Master of Advanced Studies in Secondary and Higher Education für das Erteilen von allgemein bildendem Unterricht an Berufsfachschulen"
 lang: "de"
-version: "2006-09-01"
-source: "https://zh.odat.ch/cc/414.54-054.html"
+version: "2011-12-01"
+source: "https://zh.odat.ch/cc/414.54-076.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22672"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -38,11 +38,11 @@ Das Zürcher Hochschulinstitut für Schulpädagogik und Fachdidaktik (ZHSF) der 
 
 ###### § 4 Finanzen
 
-Studierende in diesem Studiengang bezahlen neben dem obligatorischen Semesterbeitrag der Universität Zürich ein Kursgeld von Fr. 580. Davon sind Fr. 290 bei der erstmaligen Einschreibung und Fr. 290 bei der Anmeldung zur modulübergreifenden Prüfung zu bezahlen. Die Prüfungsgebühren sind im Kursgeld enthalten.
+Studierende in diesem Studiengang bezahlen neben dem obligatorischen Semesterbeitrag der Universität Zürich ein Kursgeld von Fr.580. Davon sind Fr.290 bei der erstmaligen Einschreibung und Fr.290 bei der Anmeldung zur modulübergreifenden Prüfung zu bezahlen. Die Prüfungsgebühren sind im Kursgeld enthalten.
 
 ###### § 5 Kompetenzbereiche
 
-Der «Master of Advanced Studies in Secondary and Higher Education» qualifiziert für das Unterrichten der Allgemeinbildung an Berufsfachschulen. Die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung sind in der entsprechenden Verordnung des Bundesamtes für Berufsbildung und Technologie (BBT) gestützt auf das Bundesgesetz über die Berufsbildung vom 13. Dezember 2002[^2] aufgeführt. Die Allgemeinbildung soll grundlegende Kompetenzen zur Orientierung im persönlichen Lebenskontext und in der Gesellschaft sowie zur Bewältigung von privaten und beruflichen Herausforderungen vermitteln. Die Aufgaben der Allgemeinbildung werden in einem Rahmenlehrplan konkretisiert, in dem so genannte Kompetenzbereiche definiert sind.
+Der «Master of Advanced Studies in Secondary and Higher Education» qualifiziert für das Unterrichten der Allgemeinbildung an Berufsfachschulen. Die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung sind in der entsprechenden Verordnung des Bundesamtes für Berufsbildung und Technologie (BBT) gestützt auf das Bundesgesetz über die Berufsbildung vom 13. Dezember 2002[^2] aufgeführt. Die Allgemeinbildung soll grundlegende Kompetenzen zur Orientierung im persönlichen Lebenskontext und in der Gesellschaft sowie zur Bewältigung von privaten und beruflichen Herausforderungen vermitteln. Die Aufgaben der Allgemeinbildung werden in einem Rahmenlehrplan konkretisiert, in dem sogenannte Kompetenzbereiche definiert sind.
 
 # B. Fachwissenschaftliche Voraussetzungen
 
@@ -116,7 +116,7 @@ Das ZHSF erlässt die Studienordnung, die es in Kooperation mit den Partnerhochs
 
 <sup>1</sup> Bei Betrugshandlungen, insbesondere wenn jemand unerlaubte Hilfsmittel verwendet, sich während der Durchführung eines Leistungsnachweises unerlaubterweise unterhält oder die Zulassung gestützt auf unrichtige oder unvollständige Angaben erschlichen hat, erklärt das HLBS/HLM den Leistungsnachweis als nicht bestanden oder einen ausgestellten Ausweis als ungültig.
 
-<sup>2</sup> Wurde der Titel bereits verliehen, so wird dieser auf Grund eines Beschlusses der Universitätsleitung und des ZHSF aberkannt; allfällige Urkunden werden eingezogen.
+<sup>2</sup> Wurde der Titel bereits verliehen, so wird dieser aufgrund eines Beschlusses der Universitätsleitung und des ZHSF aberkannt; allfällige Urkunden werden eingezogen.
 
 ###### § 17 Zulassung zu Modulen
 
@@ -248,7 +248,7 @@ Im Transcipt of record werden die Leistungen mit den zugehörigen Kreditpunkten 
 
 Die Prüfung für zusätzliche Unterrichtsfächer an Gymnasien kann abgelegt werden, wenn das fachwissenschaftliche Studium in einem Unterrichtsfach abgeschlossen und die Leistungen in den Bereichen Fachdidaktik und Berufspraxis des entsprechenden Faches erbracht worden sind. Die §§ 36–41 des Reglements über den Studiengang Master of Advanced Studies in Secondary and Higher Education in zwei Schritten (Gymnasialpädagogik) vom 24. Oktober 2005[^5] kommen sinngemäss zur Anwendung.
 
-# G. Übergangsbestimmungen
+# G. Übergangs- und Schlussbestimmungen[^6]
 
 ###### § 39 Inkrafttreten
 
@@ -264,8 +264,18 @@ Dieses Reglement tritt auf den 1. September 2006 in Kraft. Es ersetzt das Reglem
 
 <sup>4</sup> Die bisher von den Diplomkommissionen unter der alten Ordnung wahrgenommenen Aufgaben und Kompetenzen werden auf das Inkrafttreten dieses Reglements hin an die darin bestimmten Gremien übertragen.
 
+###### § 41[^7] Schlussbestimmungen
+
+<sup>1</sup> Zulassungen zu diesem Studiengang sind letztmals auf das Frühjahrssemester 2012 möglich.
+
+<sup>2</sup> Anmeldungen zur letztmaligen modulübergreifenden Prüfung haben spätestens am 30. Mai 2015 zu erfolgen. Spätere Anmeldungen werden nicht entgegengenommen.
+
+<sup>3</sup> Nach Abschluss der letztmaligen modulübergreifenden Prüfung wird dieses Reglement aufgehoben.
+
 [^1]: OS 61, 123.
 [^2]: SR 412.10.
 [^3]: LS 415.111.7.
 [^4]: SR 412.101.
 [^5]: LS 414.582.
+[^6]: Fassung gemäss URB vom 12. Dezember 2011 (OS 67, 28; ABl 2011, 3863). In Kraft seit 1. Dezember 2011.
+[^7]: Eingefügt durch URB vom 12. Dezember 2011 (OS 67, 28; ABl 2011, 3863). In Kraft seit 1. Dezember 2011.
