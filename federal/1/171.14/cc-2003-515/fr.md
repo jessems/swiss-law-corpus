@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Règlement du Conseil des États du 20 juin 2003 (RCE)"
 short: "RCE"
 lang: "fr"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20080401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20080401-fr-pdf-a.pdf"
+version: "2011-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20111205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20111205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,9 @@ Règlement du Conseil des Etats
 171.14
 
 (RCE)
-du 20 juin 2003 (Etat le 1er avril 2008)
+du 20 juin 2003 (Etat le 5
+
+décembre 2011)
 
 Le Conseil des Etats,
 vu l’art. 36 de la loi du 13 décembre 2002 sur l’Assemblée fédérale
@@ -251,18 +253,18 @@ Commissions permanentes
 
 1 Le conseil compte les commissions permanentes suivantes:
 
-1. Commission des finances (CdF),
-2. Commission de gestion (CdG),
-3. Commission de politique extérieure (CPE),
-4. Commission de la science, de l’éducation et de la culture (CSEC),
-5. Commission de la sécurité sociale et de la santé publique (CSSS),
+1. Commission des finances (CdF);
+2. Commission de gestion (CdG);
+3. Commission de politique extérieure (CPE);
+4. Commission de la science, de l’éducation et de la culture (CSEC);
+5. Commission de la sécurité sociale et de la santé publique (CSSS);
 6. Commission de l’environnement, de l’aménagement du territoire et de
-l’énergie (CEATE),
-7. Commission de la politique de sécurité (CPS),
-8. Commission des transports et des télécommunications (CTT),
-9. Commission de l’économie et des redevances (CER),
-10. Commission des institutions politiques (CIP),
-11. Commission des affaires juridiques (CAJ),
+l’énergie (CEATE);
+7. Commission de la politique de sécurité (CPS);
+8. Commission des transports et des télécommunications (CTT);
+9. Commission de l’économie et des redevances (CER);
+10. Commission des institutions politiques (CIP);
+11. Commission des affaires juridiques (CAJ);
 12. ...3
 2 Chaque commission permanente est composée de treize membres.4
 
@@ -449,11 +451,8 @@ blée fédérale, s’ils en font la demande.
 3 Une intervention peut être soumise à examen préalable si la commission compé-
 
 tente ou le conseil en décident ainsi.
-4 Les requêtes visant à lever l’immunité d’un député ou d’un magistrat et les requê-
+4 ...5
 
-tes de nature analogue sont soumises à l’examen préalable de la Commission des
-affaires juridiques. Si la requête est manifestement infondée, le président de la
-commission peut, d’entente avec le président de la commission compétente du Conseil national, liquider l’affaire lui-même; il en informe le conseil.
 Art. 18
 
 Attribution des objets soumis à délibération
@@ -494,16 +493,20 @@ aux projets d’acte examinés par les deux conseils au cours de la même sessio
 
 bureau décide de l’opportunité de le retirer ou non du programme de la session.
 
+5
+
+Abrogé par le ch. I de la D du CE du 17 juin 2011 (Organe du conseil compétent en
+matière d’examen des requêtes visant à lever l’immunité), avec effet au 5 déc. 2011
+(RO 2011 4635; FF 2010 6719 6759).
+
 7
 
 171.14
 
-Section 2
-
 Assemblée fédérale
 
+Section 2
 Objets soumis à délibération et examen
-
 a. Initiatives parlementaires et interventions
 Art. 21
 
@@ -560,6 +563,7 @@ Procédure d’urgence
 
 sième séance d’une session de trois semaines. Le Conseil fédéral y répond au cours
 de la même session.
+
 8
 
 Règlement du Conseil des Etats
@@ -571,6 +575,7 @@ Règlement du Conseil des Etats
 d’une session de trois semaines, et au plus tard le premier jour d’une session d’une
 semaine. Le Conseil fédéral y répond par écrit dans les trois semaines suivant son
 dépôt.
+
 b. Déclarations
 Art. 27
 
@@ -593,6 +598,12 @@ Déclarations du Conseil fédéral
 un problème important de politique extérieure ou intérieure.
 2 Sur proposition d’un député, le conseil peut décider de débattre de la déclaration.
 
+c. 6 Immunité
+Art. 28a
+La Commission des affaires juridiques a compétence pour examiner les requêtes
+visant à lever l’immunité d’un député ou d’un magistrat et les requêtes de nature
+analogue.
+
 Section 3
 
 Organisation des séances du conseil
@@ -613,6 +624,19 @@ b.
 pour chacune des autres séances: à la fin de la séance précédente.
 
 2 L’ordre du jour indique l’ensemble des objets soumis à délibération.
+
+6
+
+Introduite par le ch. I de la D du CE du 17 juin 2011 (Organe du conseil compétent en
+matière d’examen des requêtes visant à lever l’immunité), en vigueur depuis le 5 déc.
+2011 (RO 2011 4635; FF 2010 6719 6759).
+
+9
+
+171.14
+
+Assemblée fédérale
+
 3 Le président peut allonger l’ordre du jour en cours de séance, à titre exceptionnel et
 
 notamment pour permettre l’élimination de divergences ou l’examen d’objets ajournés.
@@ -630,12 +654,6 @@ les objets traités ou retirés de l’ordre du jour;
 b.
 
 le nom des orateurs;
-
-9
-
-171.14
-
-Assemblée fédérale
 
 c.
 
@@ -664,7 +682,7 @@ a.
 
 avant une élection, un vote sur l’ensemble, un vote final ou un vote sur une
 disposition dont l’adoption requiert l’approbation de la majorité des députés,
-conformément à l’art. 159, al. 3, de la Constitution5;
+conformément à l’art. 159, al. 3, de la Constitution7;
 
 b.
 
@@ -690,6 +708,10 @@ Rappel à l’ordre
 
 1 Le président rappelle à l’ordre les personnes:
 
+7
+
+10
+
 a.
 
 qui prononcent des paroles offensantes, qui s’écartent du sujet ou qui contreviennent de toute autre manière aux règles de procédure;
@@ -698,18 +720,16 @@ b.
 
 qui troublent par leur comportement les délibérations du conseil.
 
+RS 101
+
+Règlement du Conseil des Etats
+
+171.14
+
 2 Si le rappel à l’ordre demeure sans effet, le président peut prendre une mesure dis-
 
 ciplinaire au sens de l’art. 13, al. 1, LParl.
 3 Si la personne concernée fait recours, le conseil tranche sans discussion.
-
-5
-
-10
-
-RS 101
-
-Règlement du Conseil des Etats
 
 Section 4
 
@@ -718,8 +738,6 @@ Délibérations du conseil
 Art. 35
 
 Demande et attribution de parole
-
-171.14
 
 1 Nul ne peut prendre la parole s’il n’y a pas été invité par le président.
 2 Quiconque souhaite prendre la parole en fait la demande au président.
@@ -771,25 +789,25 @@ concerné.
 3 Une proposition est soumise à l’examen préalable de la commission si le conseil en
 
 décide ainsi.
+
+11
+
+171.14
 Art. 39
+
+Assemblée fédérale
 
 Motion d’ordre
 
 1 Lorsqu’une motion d’ordre est déposée, le conseil l’examine généralement sur-le-
 
 champ.
-2 Lorsqu’une proposition de renvoi est déposée, le conseil se prononce sans discus-
+2 Lorsqu’une proposition de réexamen est déposée, le conseil se prononce sans
 
-sion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contre-proposition, la possibilité de les développer brièvement.
-11
+discussion, après avoir donné à son auteur et, le cas échéant, à l’auteur d’une contreproposition, la possibilité de les développer brièvement.8
+3 Lorsque le conseil approuve une proposition de réexamen, il réexamine l’article ou
 
-171.14
-
-Assemblée fédérale
-
-3 Lorsque le conseil approuve une proposition de renvoi, il réexamine l’article ou le
-
-chapitre concerné.
+le chapitre concerné. 9
 Art. 40
 
 Clôture de la discussion
@@ -822,13 +840,28 @@ Abstention et motivation du vote
 
 avant le vote sur l’ensemble qu’avant le vote final sur un projet d’acte ou avant un
 vote sur une disposition dont l’adoption requiert l’approbation de la majorité des
-députés, conformément à l’art. 159, al. 3, de la Constitution6.
+députés, conformément à l’art. 159, al. 3, de la Constitution10.
 Art. 44
 
 Mode de scrutin
 
 Le vote a lieu à main levée.
+
+8
+9
+10
+
+12
+
+RO 2009 6919
+RO 2009 6919
+RS 101
+
+Règlement du Conseil des Etats
+
 Art. 45
+
+171.14
 
 Détermination du résultat
 
@@ -836,10 +869,6 @@ Détermination du résultat
 
 nombrement des voix.
 2 Les voix et les abstentions sont toujours comptées:
-
-6
-
-12
 
 a.
 
@@ -849,17 +878,11 @@ b.
 
 lorsqu’il s’agit d’un vote final;
 
-RS 101
-
-Règlement du Conseil des Etats
-
 c.
-
-171.14
 
 lorsqu’il s’agit d’un vote sur une disposition dont l’adoption requiert
 l’approbation de la majorité des députés, conformément à l’art. 159, al. 3, de
-la Constitution7.
+la Constitution11.
 
 Art. 46
 
@@ -916,12 +939,7 @@ crédités et les porteurs d’une carte d’accès au sens de l’art. 69, al. 
 3 Le public et les journalistes accrédités peuvent assister aux débats depuis les tribu-
 
 nes qui leur sont réservées.
-4 Lorsque les délibérations ont lieu à huis clos (art. 4, al. 2 et 3, LParl), l’accès à la
-
-salle du conseil et aux salles adjacentes est réservé aux personnes visées à al. 1, let. a
-à d. Les tribunes sont évacuées.
-
-7
+11
 
 RS 101
 
@@ -931,6 +949,10 @@ RS 101
 
 Assemblée fédérale
 
+4 Lorsque les délibérations ont lieu à huis clos (art. 4, al. 2 et 3, LParl), l’accès à la
+
+salle du conseil et aux salles adjacentes est réservé aux personnes visées à al. 1, let. a
+à d. Les tribunes sont évacuées.
 5 Le président peut édicter d’autres dispositions sur l’accès à la salle du conseil, aux
 salles adjacentes et aux tribunes; il peut notamment limiter le temps de présence
 dans les tribunes en cas d’affluence.
@@ -961,7 +983,7 @@ Art. 49
 
 Abrogation du droit en vigueur
 
-Le règlement du Conseil des Etats du 24 septembre 19868 est abrogé.
+Le règlement du Conseil des Etats du 24 septembre 198612 est abrogé.
 Art. 50
 
 Entrée en vigueur
@@ -969,7 +991,7 @@ Entrée en vigueur
 Le présent règlement entre en vigueur le 1er décembre 2003 en même temps que la
 loi sur le Parlement.
 
-8
+12
 
 14
 

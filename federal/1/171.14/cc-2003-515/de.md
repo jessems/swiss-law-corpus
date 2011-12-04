@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Geschäftsreglement des Ständerates vom 20. Juni 2003 (GRS)"
 short: "GRS"
 lang: "de"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20080401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20080401-de-pdf-a.pdf"
+version: "2011-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20111205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20111205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Geschäftsreglement des Ständerates
 171.14
 
 (GRS)
-vom 20. Juni 2003 (Stand am 1. April 2008)
+vom 20. Juni 2003 (Stand am 5. Dezember 2011)
 
 Der Ständerat,
 gestützt auf Artikel 36 des Parlamentsgesetzes vom 13. Dezember 20021 (ParlG),
@@ -29,7 +29,7 @@ Art. 1
 Mitteilungen der Kantone
 
 Der Rat nimmt die Mitteilungen der Kantone über die Ergebnisse der Wahlen in den
-Ständerat zur Kenntnis
+Ständerat zur Kenntnis.
 Art. 2
 
 Vereidigung
@@ -233,18 +233,18 @@ Ständige Kommissionen
 
 1 Es bestehen folgende ständige Kommissionen:
 
-1. Finanzkommission (FK),
-2. Geschäftsprüfungskommission (GPK),
-3. Aussenpolitische Kommission (APK),
-4. Kommission für Wissenschaft, Bildung und Kultur (WBK),
-5. Kommission für soziale Sicherheit und Gesundheit (SGK),
-6. Kommission für Umwelt, Raumplanung und Energie (UREK),
-7. Sicherheitspolitische Kommission (SiK),
-8. Kommission für Verkehr und Fernmeldewesen (KVF),
-9. Kommission für Wirtschaft und Abgaben (WAK),
-10. Staatspolitische Kommission (SPK),
-11. Kommission für Rechtsfragen (RK),
-12. ...3
+1. Finanzkommission (FK);
+2. Geschäftsprüfungskommission (GPK);
+3. Aussenpolitische Kommission (APK);
+4. Kommission für Wissenschaft, Bildung und Kultur (WBK);
+5. Kommission für soziale Sicherheit und Gesundheit (SGK);
+6. Kommission für Umwelt, Raumplanung und Energie (UREK);
+7. Sicherheitspolitische Kommission (SiK);
+8. Kommission für Verkehr und Fernmeldewesen (KVF);
+9. Kommission für Wirtschaft und Abgaben (WAK);
+10. Staatspolitische Kommission (SPK);
+11. Kommission für Rechtsfragen (RK);
+12. …3
 2 Die ständigen Kommissionen haben 13 Mitglieder.4
 
 Art. 8
@@ -266,9 +266,9 @@ anderes bestimmt.
 
 4
 
-Aufgehoben durch Ziff. I des Beschlusses des S vom 20. März 2008 (AS 2008 1215;
+Aufgehoben durch Ziff. I des Beschlusses vom 20. März 2008 (AS 2008 1215;
 BBl 2008 1861 1863).
-Fassung gemäss Ziff. I des Beschlusses des S vom 20. März 2008 (AS 2008 1215;
+Fassung gemäss Ziff. I des Beschlusses vom 20. März 2008 (AS 2008 1215;
 BBl 2008 1861 1863).
 
 Geschäftsreglement des Ständerates
@@ -436,12 +436,8 @@ tauglichkeit der Erlasse der Bundesversammlung an.
 3 Ein Vorstoss kann vorberaten werden, wenn die zuständige Kommission oder der
 
 Rat dies beschliesst.
-4 Ein Gesuch um Aufhebung der Immunität eines Ratsmitgliedes oder einer Magist-
+4 …5
 
-ratsperson oder ein ähnliches Gesuch wird von der Kommission für Rechtsfragen
-vorberaten. Ist das Gesuch offensichtlich unhaltbar, so kann die Präsidentin oder der
-Präsident der Kommission im Einvernehmen mit der Präsidentin oder dem Präsidenten der zuständigen Kommission des Nationalrates das Gesuch direkt erledigen; die
-so erledigten Fälle werden dem Rat gemeldet.
 Art. 18
 
 Zuweisung
@@ -478,16 +474,20 @@ mission zu einem Erlassentwurf des Bundesrates müssen für die erste Beratung i
 Rat spätestens 14 Tage vor der Behandlung, mindestens jedoch eine Woche vor
 Sessionsbeginn an die Ratsmitglieder zugestellt werden; ausgenommen sind Erlassentwürfe, die von beiden Räten in der gleichen Session behandelt werden (Art. 85
 ParlG).
+2 Wurden die Unterlagen nicht rechtzeitig zugestellt, so prüft das Büro, ob der
+
+Beratungsgegenstand aus dem Sessionsprogramm gestrichen wird.
+5
+
+Aufgehoben durch Ziff. I des Beschlusses vom 17. Juni 2011 (Für die Behandlung von
+Gesuchen um die Aufhebung der Immunität zuständiges Ratsorgan), mit Wirkung seit
+5. Dez. 2011 (AS 2011 4635; BBl 2010 7345 7385).
 
 7
 
 171.14
 
 Bundesversammlung
-
-2 Wurden die Unterlagen nicht rechtzeitig zugestellt, so prüft das Büro, ob der
-
-Beratungsgegenstand aus dem Sessionsprogramm gestrichen wird.
 
 2. Abschnitt: Beratungsgegenstände und ihre Behandlung
 a. Parlamentarische Initiativen und Vorstösse
@@ -542,6 +542,7 @@ Art. 26
 Dringliche Behandlung
 
 1 Eine Interpellation oder eine Anfrage kann dringlich erklärt werden.
+2 Zuständig für die Dringlicherklärung ist das Büro.
 
 8
 
@@ -549,7 +550,6 @@ Geschäftsreglement des Ständerates
 
 171.14
 
-2 Zuständig für die Dringlicherklärung ist das Büro.
 3 Eine dringliche Interpellation muss spätestens bis zu Beginn der dritten Sitzung
 
 einer dreiwöchigen Session eingereicht werden. Sie wird vom Bundesrat in der
@@ -583,6 +583,11 @@ lemen der Aussen- oder Innenpolitik abgeben.
 2 Der Rat kann auf Antrag eines Mitgliedes eine Diskussion über die Erklärung
 
 beschliessen.
+c. Aufhebung der Immunität
+Art. 28a6
+Die Kommission für Rechtsfragen ist zuständig für die Behandlung von Gesuchen
+um Aufhebung der Immunität eines Ratsmitgliedes oder einer Magistratsperson und
+von ähnlichen Gesuchen.
 
 3. Abschnitt: Organisation der Ratssitzungen
 Art. 29
@@ -590,6 +595,18 @@ Art. 29
 Tagesordnung
 
 1 Die Tagesordnung wird bekannt gegeben:
+
+6
+
+Eingefügt durch Ziff. I des Beschlusses vom 17. Juni 2011 (Für die Behandlung von
+Gesuchen um die Aufhebung der Immunität zuständiges Ratsorgan), in Kraft seit
+5. Dez. 2011 (AS 2011 4635; BBl 2010 7345 7385).
+
+9
+
+171.14
+
+Bundesversammlung
 
 a.
 
@@ -603,13 +620,6 @@ für die weiteren Sitzungen: am Ende der vorangehenden Sitzung.
 3 Die Präsidentin oder der Präsident kann ausnahmsweise während der Sitzung die
 
 Tagesordnung ergänzen, namentlich um Differenzen und zurückgestellte Beratungsgegenstände zu behandeln.
-
-9
-
-171.14
-
-Bundesversammlung
-
 Art. 30
 
 Protokoll
@@ -652,7 +662,7 @@ a.
 
 vor Wahlen, Gesamt- und Schlussabstimmungen sowie Abstimmungen, bei
 denen die Zustimmung der Mehrheit der Ratsmitglieder gemäss Artikel 159
-Absatz 3 der Bundesverfassung5 erforderlich ist;
+Absatz 3 der Bundesverfassung7 erforderlich ist;
 
 b.
 
@@ -673,7 +683,18 @@ Art. 33
 Schickliche Kleidung
 
 Die im Rat anwesenden Personen tragen eine schickliche Kleidung.
+
+7
+
+10
+
+SR 101
+
+Geschäftsreglement des Ständerates
+
 Art. 34
+
+171.14
 
 Ordnungsruf
 
@@ -692,16 +713,6 @@ durch ihr Verhalten die Ratsverhandlungen stören.
 
 Disziplinarmassnahme nach Artikel 13 Absatz 1 ParlG ergreifen.
 3 Über Einsprachen der betroffenen Person entscheidet der Rat ohne Diskussion.
-
-5
-
-10
-
-SR 101
-
-Geschäftsreglement des Ständerates
-
-171.14
 
 4. Abschnitt: Beratungen im Rat
 Art. 35
@@ -752,7 +763,13 @@ eintreten gestellt sind.
 2 Er kann beschliessen, einen Beratungsgegenstand artikelweise, abschnittweise oder
 
 in seiner Gesamtheit zu beraten.
+
+11
+
+171.14
 Art. 38
+
+Bundesversammlung
 
 Anträge
 
@@ -763,13 +780,7 @@ vor der Beratung des betreffenden Beratungsgegenstandes einzureichen.
 3 Ein Antrag wird von der zuständigen Kommission vorberaten, wenn der Rat es
 
 beschliesst.
-
-11
-
-171.14
 Art. 39
-
-Bundesversammlung
 
 Ordnungsanträge
 
@@ -811,15 +822,9 @@ Stimmenthaltung und Begründung der Stimmabgabe
 2 Jedes Ratsmitglied kann vor der Gesamt- und vor der Schlussabstimmung über
 
 einen Erlassentwurf sowie vor einer Abstimmung, in welcher die Zustimmung der
-Mehrheit der Ratsmitglieder nach Artikel 159 Absatz 3 der Bundesverfassung6
+Mehrheit der Ratsmitglieder nach Artikel 159 Absatz 3 der Bundesverfassung8
 erforderlich ist, seine Stimmabgabe oder Stimmenthaltung kurz begründen.
-Art. 44
-
-Stimmabgabe
-
-Die Stimmabgabe erfolgt durch Handerheben.
-
-6
+8
 
 12
 
@@ -827,9 +832,14 @@ SR 101
 
 Geschäftsreglement des Ständerates
 
-Art. 45
+Art. 44
 
 171.14
+
+Stimmabgabe
+
+Die Stimmabgabe erfolgt durch Handerheben.
+Art. 45
 
 Feststellung des Ergebnisses
 
@@ -849,7 +859,7 @@ Schlussabstimmungen;
 c.
 
 Abstimmungen, bei denen die Zustimmung der Mehrheit der Ratsmitglieder
-gemäss Artikel 159 Absatz 3 der Bundesverfassung7 erforderlich ist.
+gemäss Artikel 159 Absatz 3 der Bundesverfassung9 erforderlich ist.
 
 Art. 46
 
@@ -876,7 +886,7 @@ Zutritt zum Ratssaal und zu seinen Vorzimmern
 
 1 Zum Ratssaal und zu seinen Vorzimmern haben während der Sessionen Zutritt:
 
-7
+9
 
 a.
 
@@ -900,18 +910,17 @@ e.
 die Mitarbeiterinnen und Mitarbeiter, die das Mitglied des Bundesrates, die
 Bundeskanzlerin oder den Bundeskanzler oder das Mitglied des Bundesgerichts begleiten, soweit es ihre Funktion erfordert;
 
-f.
-
-die Fotografinnen und Fotografen sowie Kameraleute, die einen Ausweis der
-Parlamentsdienste tragen.
-
 SR 101
 
 13
 
 171.14
+f.
 
 Bundesversammlung
+
+die Fotografinnen und Fotografen sowie Kameraleute, die einen Ausweis der
+Parlamentsdienste tragen.
 
 2 Zu den Vorzimmern haben während der Session zudem Zutritt die akkreditierten
 
@@ -955,7 +964,7 @@ Art. 49
 
 Aufhebung bisherigen Rechts
 
-Das Geschäftsreglement des Ständerates vom 24. September 19868 wird aufgehoben.
+Das Geschäftsreglement des Ständerates vom 24. September 198610 wird aufgehoben.
 Art. 50
 
 Inkrafttreten
@@ -963,7 +972,7 @@ Inkrafttreten
 Dieses Reglement tritt zusammen mit dem Parlamentsgesetz auf den 1. Dezember
 2003 in Kraft.
 
-8
+10
 
 14
 
