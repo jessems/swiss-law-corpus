@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Legge del 21 marzo 1997 sull'organizzazione del Governo e dell'Amministrazione (LOGA)"
 short: "LOGA"
 lang: "it"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20110501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20110501-it-pdf-a.pdf"
+version: "2011-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20111205/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20111205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Legge
 sull’organizzazione del Governo e dell’Amministrazione
 (LOGA)
-del 21 marzo 1997 (Stato 1° maggio 2011)
+del 21 marzo 1997 (Stato 5 dicembre 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 85 numero 1 della Costituzione federale1(Cost.);2
@@ -1303,44 +1303,6 @@ due persone i cui coniugi o partner registrati sono fratelli o sorelle.
 zione e i membri del Consiglio federale.
 Art. 61a37
 
-Immunità
-
-1 Contro un consigliere federale e contro il cancelliere della Confederazione non può
-
-essere promosso alcun procedimento penale per un crimine o delitto non connesso
-alla loro condizione o attività ufficiali, se non con il loro consenso scritto o con
-l’autorizzazione del Consiglio federale.
-2 Rimane salvo l’arresto preventivo in caso di pericolo di fuga o, se si tratta di cri-
-
-mine, in caso di flagrante reato. Entro 24 ore, l’autorità che ha ordinato l’arresto
-deve chiedere direttamente il beneplacito del Consiglio federale, salvo che il magistrato arrestato non lo dia egli stesso per scritto.
-3 Il consigliere federale o cancelliere della Confederazione che, all’atto dell’entrata
-
-in funzione, risulta già oggetto di un procedimento penale per un reato menzionato
-nel capoverso 1 può domandare al Consiglio federale che vengano sospesi sia l’arresto sia le citazioni ad udienze. La domanda non ha effetto sospensivo.
-4 L’immunità non può essere invocata quando si tratta di una pena detentiva pronun-
-
-ciata con sentenza passata in giudicato la cui esecuzione è stata ordinata già prima
-dell’entrata in funzione.
-5 Se il consenso a procedere penalmente contro un consigliere federale o contro il
-
-cancelliere della Confederazione è negato, l’autorità incaricata del procedimento
-penale può, entro dieci giorni, interporre ricorso all’Assemblea federale.
-
-36
-37
-
-20
-
-Nuovo testo giusta il n. 4 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
-in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
-Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento, in vigore dal
-1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
-
-Organizzazione del Governo e dell’Amministrazione
-
-172.010
-
 Capitolo 2: Approvazione di atti normativi cantonali38
 Art. 61b39
 1 Se una legge federale lo prevede, i Cantoni sottopongono alla Confederazione le
@@ -1361,6 +1323,35 @@ Obbligo di informare
 1 I Cantoni che concludono trattati con altri Cantoni o con l’estero (Cantoni contra-
 
 enti) ne informano la Confederazione. Riguardo ai trattati con l’estero informano la
+36
+37
+
+38
+39
+40
+41
+
+20
+
+Nuovo testo giusta il n. 4 dell’all. alla L del 18 giu. 2004 sull’unione domestica registrata,
+in vigore dal 1° gen. 2007 (RU 2005 5685; FF 2003 1165).
+Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento (RU 2003 3543;
+FF 2001 3097 4867). Abrogato dal n. 2 dell'all. alla LF del 17 giu. 2011 (Richieste di
+soppressione dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497
+6537
+Originario avanti l’art. 62. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal
+1° giu. 2006 (RU 2006 1265; FF 2004 6299).
+Originario art. 62, poi art 61a. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore
+dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
+Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265;
+FF 2004 6299).
+Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265;
+FF 2004 6299).
+
+Organizzazione del Governo e dell’Amministrazione
+
+172.010
+
 Confederazione prima di concluderli. Confederazione e Cantoni cercano soluzioni
 definite di comune accordo.
 2 Sono eccettuati i trattati che:
@@ -1384,31 +1375,6 @@ conoscenza.
 
 le o agli interessi della Confederazione. Comunica il risultato dell’esame ai Cantoni
 contraenti entro due mesi dalla pubblicazione di cui al capoverso 1. I Cantoni non
-
-38
-39
-40
-41
-42
-
-Originario avanti l’art. 62. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore dal
-1° giu. 2006 (RU 2006 1265; FF 2004 6299).
-Originario art. 62, poi art 61a. Nuovo testo giusta il n. I della LF del 7 ott. 2005, in vigore
-dal 1° giu. 2006 (RU 2006 1265; FF 2004 6299).
-Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265;
-FF 2004 6299).
-Introdotto dal n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265;
-FF 2004 6299).
-Introdotto dal n. I della LF dell’8 ott. 1990 (RU 2000 289; FF 1999 6784). Nuovo testo
-giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265;
-FF 2004 6299).
-
-21
-
-172.010
-
-Organizzazione dell’Amministrazione federale
-
 contraenti (Cantoni terzi) comunicano entro lo stesso termine le loro eventuali
 obiezioni ai Cantoni contraenti.
 3 In caso di obiezioni, il dipartimento e i Cantoni terzi cercano di pervenire a una
@@ -1437,7 +1403,23 @@ loro parere; di regola, il termine è di due mesi.
 4 L’autorità direttiva e le autorità specializzate stabiliscono di comune accordo i casi
 
 eccezionali in cui non occorre chiedere pareri.
+42
+
+43
+
+Introdotto dal n. I della LF dell’8 ott. 1990 (RU 2000 289; FF 1999 6784). Nuovo testo
+giusta il n. I della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265;
+FF 2004 6299).
+Originario Cap. 2bis. Introdotto dal n. I 1 della LF del 18 giu. 1999 sul coordinamento e la
+semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
+(RU 1999 3071; FF 1998 2029).
+
+21
+
+172.010
 Art. 62b
+
+Organizzazione dell’Amministrazione federale
 
 Eliminazione delle divergenze
 
@@ -1457,20 +1439,7 @@ motivazione della decisione.
 4 Le autorità interessate possono emettere un parere autonomo a destinazione delle
 
 autorità di ricorso anche una volta esperita la procedura di eliminazione delle divergenze.
-
-43
-
-22
-
-Originario Cap. 2bis. Introdotto dal n. I 1 della LF del 18 giu. 1999 sul coordinamento e la
-semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000
-(RU 1999 3071; FF 1998 2029).
-
-Organizzazione del Governo e dell’Amministrazione
-
 Art. 62c
-
-172.010
 
 Termine
 
@@ -1501,6 +1470,17 @@ seguito a turbamenti dell’ordine pubblico.
 
 Confederazione.
 
+44
+
+22
+
+Originario Cap. 2ter. Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento,
+in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
+
+Organizzazione del Governo e dell’Amministrazione
+
+172.010
+
 Capitolo 6:45 Diritto di polizia
 Art. 62f
 Il diritto di polizia negli edifici federali è esercitato dalla Confederazione.
@@ -1511,28 +1491,6 @@ Art. 63
 Abrogazione della legge sull’organizzazione dell’amministrazione
 
 La legge federale del 19 settembre 197847 sull’organizzazione e la gestione del Consiglio federale e dell’Amministrazione federale è abrogata.
-
-44
-45
-46
-47
-
-Originario Cap. 2ter. Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002 sul Parlamento,
-in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
-Originario Cap. 2quater. Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002
-sul Parlamento, in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
-Originario Cap. 3.
-[RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116,
-1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510,
-1993 1770, 1995 978 4093 all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546 all. n. 1 1486
-1498 all. n. 1, 1997 2187 all. n. 2]
-
-23
-
-172.010
-
-Organizzazione dell’Amministrazione federale
-
 Art. 6448
 Art. 6549
 Art. 66
@@ -1544,21 +1502,33 @@ Referendum ed entrata in vigore
 
 Data dell’entrata in vigore: 1° ottobre 199750
 
+45
+46
+47
+
 48
 49
 50
 
-24
-
+Originario Cap. 2quater. Introdotto dal n. II 3 dell’all. alla L del 13 dic. 2002
+sul Parlamento, in vigore dal 1° dic. 2003 (RU 2003 3543; FF 2001 3097 4867).
+Originario Cap. 3.
+[RU 1979 114, 1983 170 931 art. 59 n. 2, 1985 699, 1987 226 n. II 2 808, 1989 2116,
+1990 3 art. 1 1530 n. II 1 1587 art. 1, 1991 362 n. I, 1992 2 art. 1 288 all. n. 2 510,
+1993 1770, 1995 978 4093 all. n. 2 4362 art. 1 5050 all. n. 1, 1996 546 all. n. 1 1486
+1498 all. n. 1, 1997 2187 all. n. 2]
 Abrogato dal n. I della LF del 22 mar. 2002 concernente l’adeguamento di disposizioni
 organizzative del diritto federale (RU 2003 187; FF 2001 3431).
 Abrogato dall’art. 65 n. 2 della LF del 7 ott. 2005 sulle finanze della Confederazione,
 con effetto dal 1° mag. 2006 (RU 2006 1275; FF 2005 5).
 DCF del 3 set. 1997
 
-Organizzazione del Governo e dell’Amministrazione
+23
 
 172.010
+
+Organizzazione dell’Amministrazione federale
+
 Allegato
 
 Modifica di altre leggi federali
@@ -1566,12 +1536,6 @@ Modifica di altre leggi federali
 
 51
 
+24
+
 Le mod. possono essere consultate alla RU 1997 2022.
-
-25
-
-172.010
-
-26
-
-Organizzazione dell’Amministrazione federale

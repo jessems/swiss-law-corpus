@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022"
 title: "Loi du 21 mars 1997 sur l'organisation du gouvernement et de l'administration (LOGA)"
 short: "LOGA"
 lang: "fr"
-version: "2011-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20110501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20110501-fr-pdf-a.pdf"
+version: "2011-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2022_2022_2022/20111205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2022_2022_2022-20111205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et de l’administration
 172.010
 
 (LOGA)
-du 21 mars 1997 (Etat le 1er mai 2011)
+du 21 mars 1997 (Etat le 5 décembre 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 85, ch. 1, de la constitution1,2
@@ -1364,45 +1364,7 @@ sœurs.
 des membres du Conseil fédéral.
 Art. 61a37
 
-Immunité
-
-1 Un membre du Conseil fédéral ou le chancelier de la Confédération peut, pendant
-
-la durée de son mandat, faire l’objet d’une procédure pénale pour un crime ou un
-délit qui n’a pas trait à l’exercice de sa fonction ou de son activité à la condition
-expresse qu’il y ait consenti par écrit ou que le Conseil fédéral ait donné son autorisation.
-2 L’arrestation préventive pour cause de risque de fuite ou, en cas de crime, de fla-
-
-grant délit, est réservée. L’autorité qui ordonne l’arrestation doit, dans les 24 heures,
-requérir directement l’autorisation du Conseil fédéral, à moins que la personne n’y
-ait consenti par écrit.
-3 La personne qui, au moment d’entamer son mandat, fait l’objet d’une procédure
-
-pénale pour un acte visé à l’al. 1 a le droit de demander au Conseil fédéral de se prononcer contre la poursuite de la détention qui a été ordonnée et contre les citations à
-comparaître à des audiences. Sa requête n’a pas d’effet suspensif.
-4 L’immunité ne peut être invoquée contre un jugement qui est entré en force et qui a
-
-infligé une peine privative de liberté dont l’exécution a été ordonnée avant le début
-du mandat.
-5 Si le consentement pour la poursuite pénale d’un membre du Conseil fédéral ou du
-chancelier de la Confédération est refusé, l’autorité de poursuite pénale peut faire
-recours auprès de l’Assemblée fédérale dans les dix jours.
-
-36
-37
-
-20
-
-Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
-en vigueur le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
-Introduit par le ch. II 3 de l’annexe à la loi du 13 déc. 2002 sur le Parlement,
-en vigueur depuis le 1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
-
-Organisation du gouvernement et de l’administration
-
 Chapitre 2
-
-172.010
 
 Approbation des actes législatifs cantonaux 38
 
@@ -1414,6 +1376,29 @@ Art. 61b39
 3 En cas de litige, le Conseil fédéral tranche. Il peut aussi donner une approbation
 
 assortie d’une réserve.
+
+36
+37
+
+38
+39
+
+20
+
+Nouvelle teneur selon le ch. 4 de l’annexe à la loi du 18 juin 2004 sur le partenariat,
+en vigueur le 1er janv. 2007 (RO 2005 5685; FF 2003 1192).
+Introduit par le ch. II 3 de l’annexe à la loi du 13 déc. 2002 sur le Parlement (RO 2003
+3543; FF 2001 3298 5181). Abrogé par le ch. 2 de l’annexe à la LF de 17 juin 2011
+(Examen des requêtes visant à lever l’immunité), avec effet au 5 déc. 2011
+(RO 2011 4627; FF 2010 6719 6759).
+Anciennement avant l’art. 62. Nouvelle teneur selon le ch. I de la LF du 7 oct. 2005,
+en vigueur depuis le 1er juin 2006 (RO 2006 1265; FF 2004 6663).
+Anciennement art. 62, puis art. 61a. Nouvelle teneur selon le ch. I de la LF du
+7 oct. 2005, en vigueur depuis le 1er juin 2006 (RO 2006 1265; FF 2004 6663).
+
+Organisation du gouvernement et de l’administration
+
+172.010
 
 Chapitre 3
 Information sur les conventions passées par des cantons entre eux ou
@@ -1449,16 +1434,18 @@ ont été portées à sa connaissance.
 et aux intérêts de la Confédération. Il communique les conclusions de son examen
 aux cantons contractants dans les deux mois qui suivent la publication de l’information visée à l’al. 1. Les cantons qui ne sont pas partie à la convention signalent
 leurs éventuelles objections aux cantons contractants dans le même délai.
-38
-39
+3 En cas d’objection, le département ou les cantons tiers s’efforcent de trouver un
+
+accord à l’amiable avec les cantons contractants.
+4 Si aucun accord ne peut être trouvé, le Conseil fédéral et les cantons tiers peuvent
+
+déposer une réclamation devant l’Assemblée fédérale dans les six mois suivant la
+publication de l’information visée à l’al. 1.
+
 40
 41
 42
 
-Anciennement avant l’art. 62. Nouvelle teneur selon le ch. I de la LF du 7 oct. 2005,
-en vigueur depuis le 1er juin 2006 (RO 2006 1265; FF 2004 6663).
-Anciennement art. 62, puis art. 61a. Nouvelle teneur selon le ch. I de la LF du
-7 oct. 2005, en vigueur depuis le 1er juin 2006 (RO 2006 1265; FF 2004 6663).
 Introduit par le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er juin 2006
 (RO 2006 1265; FF 2004 6663).
 Introduit par le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er juin 2006
@@ -1472,14 +1459,6 @@ Nouvelle teneur selon le ch. I de la LF du 7 oct. 2005, en vigueur depuis le 1er
 172.010
 
 Organisation de l’administration fédérale
-
-3 En cas d’objection, le département ou les cantons tiers s’efforcent de trouver un
-
-accord à l’amiable avec les cantons contractants.
-4 Si aucun accord ne peut être trouvé, le Conseil fédéral et les cantons tiers peuvent
-
-déposer une réclamation devant l’Assemblée fédérale dans les six mois suivant la
-publication de l’information visée à l’al. 1.
 
 Chapitre 443 Concentration des procédures d’élaboration des décisions
 Art. 62a
@@ -1520,6 +1499,16 @@ compte des avis divergents.
 
 autorité de recours, même après avoir été partie à une procédure d’élimination des
 divergences.
+Art. 62c
+
+Délais
+
+1 Le Conseil fédéral fixe, pour chacune des procédures, un délai pour l’approbation
+
+des plans des constructions et des installations.
+2 Si l’autorité unique ne peut respecter ce délai, elle en informe le requérant et lui en
+
+indique les raisons ainsi que le délai dans lequel la décision interviendra.
 
 43
 
@@ -1531,18 +1520,7 @@ coordination et la simplification des procédures de décision, en vigueur depui
 
 Organisation du gouvernement et de l’administration
 
-Art. 62c
-
 172.010
-
-Délais
-
-1 Le Conseil fédéral fixe, pour chacune des procédures, un délai pour l’approbation
-
-des plans des constructions et des installations.
-2 Si l’autorité unique ne peut respecter ce délai, elle en informe le requérant et lui en
-
-indique les raisons ainsi que le délai dans lequel la décision interviendra.
 
 Chapitre 544
 Exonération fiscale et protection des biens de la Confédération
@@ -1566,20 +1544,6 @@ Chapitre 645 Droit de domicile
 Art. 62f
 La Confédération exerce son droit de domicile dans les bâtiments qui lui appartiennent.
 
-44
-45
-
-Anciennement chap. 2ter. Introduit par le ch. II 3 de l’annexe à la loi du 13 déc. 2002 sur
-le Parlement, en vigueur depuis le 1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
-Anciennement chap. 2quater. Introduit par le ch. II 3 de l’annexe à la loi du 13 déc. 2002
-sur le Parlement, en vigueur depuis le 1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
-
-23
-
-172.010
-
-Organisation de l’administration fédérale
-
 Chapitre 746 Dispositions finales
 Art. 63
 
@@ -1588,6 +1552,28 @@ Conseil fédéral et de l’administration fédérale
 
 La loi fédérale du 19 septembre 197847 sur l’organisation et la gestion du Conseil
 fédéral et de l’administration fédérale est abrogée.
+
+44
+45
+46
+47
+
+Anciennement chap. 2ter. Introduit par le ch. II 3 de l’annexe à la loi du 13 déc. 2002 sur
+le Parlement, en vigueur depuis le 1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
+Anciennement chap. 2quater. Introduit par le ch. II 3 de l’annexe à la loi du 13 déc. 2002
+sur le Parlement, en vigueur depuis le 1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
+Anciennement chap. 3.
+[RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
+1990 3 art. 1 1530 ch. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 annexe ch. 2
+510 581 annexe ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1 5050 annexe
+ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1]
+
+23
+
+172.010
+
+Organisation de l’administration fédérale
+
 Art. 6448
 Art. 6549
 Art. 66
@@ -1599,20 +1585,12 @@ Référendum et entrée en vigueur
 
 Date de l’entrée en vigueur: 1er octobre 199750
 
-46
-47
-
 48
 49
 50
 
 24
 
-Anciennement chap. 3.
-[RO 1979 114, 1983 170 931 art. 59 ch. 2, 1985 699, 1987 226 ch. II 2 808, 1989 2116,
-1990 3 art. 1 1530 ch. II 1 1587 art. 1, 1991 362, 1992 2 art. 1 288 annexe ch. 2
-510 581 annexe ch. 2, 1993 1770, 1995 978 4093 annexe ch. 2 4362 art. 1 5050 annexe
-ch. 1, 1996 546 annexe ch. 1 1486 1498 annexe ch. 1]
 Abrogé par le ch. I de la LF du 22 mars 2002 sur l’adaptation de dispositions du droit
 fédéral en matière d’organisation (RO 2003 187; FF 2001 3657).
 Abrogé par l’art. 65 ch. 2 de la loi du 7 oct. 2005 sur les finances, avec effet au
