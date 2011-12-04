@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/72"
 title: "Bundesgesetz vom 20. März 2009 über das Bundespatentgericht (Patentgerichtsgesetz, PatGG)"
 short: "PatGG"
 lang: "de"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20100301/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20100301-de-pdf-a.pdf"
+version: "2011-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20111205/de/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20111205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 173.41
 
 (Patentgerichtsgesetz, PatGG)
-vom 20. März 2009 (Stand am 1. März 2010)
+vom 20. März 2009 (Stand am 5. Dezember 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 191a Absatz 3 der Bundesverfassung1,
@@ -81,9 +81,9 @@ Art. 6
 
 Tagungs- und Dienstort
 
-Das Bundespatentgericht tagt am Sitz des Bundesverwaltungsgerichts. Dieser
-Tagungsort gilt auch als Dienstort für die hauptamtlichen Richterinnen und Richter,
-die Gerichtsschreiberinnen und Gerichtsschreiber sowie das Personal für administrative Hilfsarbeiten.
+Das Bundespatentgericht tagt am Sitz des Bundesverwaltungsgerichts. Dieser Tagungsort gilt auch als Dienstort für die hauptamtlichen Richterinnen und Richter, die
+Gerichtsschreiberinnen und Gerichtsschreiber sowie das Personal für administrative
+Hilfsarbeiten.
 Art. 7
 
 Besonderer Tagungsort
@@ -147,7 +147,8 @@ Art. 11
 Andere Beschäftigungen
 
 Für die Ausübung einer anderen Erwerbstätigkeit ausserhalb des Gerichts bedürfen
-hauptamtliche Richterinnen und Richter, die im Teilpensum tätig sind, einer Ermächtigung der Gerichtsleitung.
+hauptamtliche Richterinnen und Richter, die im Teilpensum tätig sind, einer
+Ermächtigung der Gerichtsleitung.
 Art. 12
 
 Unvereinbarkeit in der Person
@@ -224,42 +225,12 @@ Pflichterfüllung vereidigt.
 2 Sie leisten den Eid vor dem Gesamtgericht.
 3 Statt des Eids kann ein Gelübde abgelegt werden.
 
-Art. 16
-
-Immunität
-
-1 Gegen die hauptamtlichen Richterinnen und Richter kann während ihrer Amts-
-
-dauer wegen Verbrechen und Vergehen, die nicht in Zusammenhang mit ihrer amtlichen Stellung oder Tätigkeit stehen, ein Strafverfahren nur mit ihrer schriftlichen
-Zustimmung oder mit derjenigen des Gesamtgerichts eingeleitet werden.
-2 Vorbehalten bleibt die vorsorgliche Verhaftung wegen Fluchtgefahr oder im Fall
-
-des Ergreifens auf frischer Tat bei der Verübung eines Verbrechens. Für eine solche
-Verhaftung muss von der anordnenden Behörde innert 24 Stunden direkt beim
-Gesamtgericht um Zustimmung nachgesucht werden, sofern die verhaftete Person
-nicht ihr schriftliches Einverständnis zur Haft gegeben hat.
-3 Ist ein Strafverfahren wegen einer in Absatz 1 genannten Straftat bei Antritt des
-
-Amtes bereits eingeleitet, so hat die Richterin oder der Richter das Recht, gegen die
-Fortsetzung der bereits angeordneten Haft sowie gegen Vorladungen zu Verhandlungen den Entscheid des Gesamtgerichts zu verlangen. Die Eingabe hat keine
-aufschiebende Wirkung.
-4 Gegen eine durch rechtskräftiges Urteil verhängte Freiheitsstrafe, deren Vollzug
-
-vor Antritt des Amtes angeordnet wurde, kann die Immunität nicht angerufen werden.
-5 Verweigert das Gesamtgericht die Zustimmung zur Strafverfolgung einer Richterin
-
-oder eines Richters, so kann die Strafverfolgungsbehörde innert 10 Tagen bei der
-Bundesversammlung Beschwerde einlegen.
+Art. 164
 Art. 17
 
 Arbeitsverhältnis und Besoldung
 
 Die Bundesversammlung regelt das Arbeitsverhältnis und die Besoldung der Richterinnen und Richter in einer Verordnung.
-4
-
-Patentgerichtsgesetz
-
-173.41
 
 3. Kapitel: Organisation und Verwaltung
 Art. 18
@@ -280,7 +251,19 @@ sen.
 
 Stellvertretung wird durch die Vizepräsidentin oder den Vizepräsidenten
 ausgeübt.
+
+4
+
+4
+
+Aufgehoben durch Anhang Ziff. 5 des BG vom 17. Juni 2011 (Gesuche um Aufhebung
+der Immunität), mit Wirkung seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
+
+Patentgerichtsgesetz
+
 Art. 19
+
+173.41
 
 Gesamtgericht
 
@@ -316,13 +299,7 @@ b.
 
 alle Aufgaben, die dieses Gesetz nicht einem anderen Organ zuweist.
 
-5
-
-173.41
-
-Eidgenössische richterliche Behörden
-
-Art. 214
+Art. 21
 
 Spruchkörper
 
@@ -344,7 +321,13 @@ dem im Streitfall in Frage stehenden technischen Sachgebiet vorgenommen.
 5 Dem Spruchkörper muss immer mindestens eine hauptamtliche Richterin oder ein
 
 hauptamtlicher Richter angehören; ausgenommen sind Fälle höherer Gewalt.
+
+5
+
+173.41
 Art. 22
+
+Eidgenössische richterliche Behörden
 
 Abstimmung
 
@@ -360,20 +343,13 @@ und Richter haben volles Stimmrecht.
 4 Richterinnen und Richter treten in Angelegenheiten, an denen sie ein persönliches
 
 Interesse haben, in den Ausstand.
-Art. 235
+Art. 23
 
 Einzelrichterin oder Einzelrichter
 
 1 Die Präsidentin oder der Präsident entscheidet als Einzelrichterin beziehungsweise
 
 Einzelrichter über:
-
-4
-5
-6
-
-6
-
 a.
 
 das Nichteintreten auf offensichtlich unzulässige Klagen;
@@ -394,15 +370,7 @@ Anerkennung oder Vergleichs;
 e.
 
 Klagen auf Erteilung einer Lizenz nach Artikel 40d des Patentgesetzes vom
-25. Juni 19546.
-
-Noch nicht in Kraft.
-Noch nicht in Kraft.
-SR 232.14
-
-Patentgerichtsgesetz
-
-173.41
+25. Juni 19545.
 
 2 Er
 
@@ -426,14 +394,27 @@ rate und redigieren die Entscheide des Bundespatentgerichts.
 3 Sie erfüllen weitere Aufgaben, die ihnen in einem Reglement übertragen werden.
 4 Das Arbeitsverhältnis und die Besoldung der Gerichtsschreiberinnen und Gerichts-
 
-schreiber richten sich nach dem Bundespersonalgesetz vom 24. März 20007.
+schreiber richten sich nach dem Bundespersonalgesetz vom 24. März 20006.
+
+5
+6
+
+6
+
+SR 232.14
+SR 172.220.1
+
+Patentgerichtsgesetz
+
 Art. 25
+
+173.41
 
 Information
 
 Das Bundespatentgericht informiert die Öffentlichkeit über seine Rechtsprechung.
 
-4. Kapitel: Zuständigkeiten8
+4. Kapitel: Zuständigkeiten
 Art. 26
 1 Das Bundespatentgericht ist ausschliesslich zuständig für:
 
@@ -451,25 +432,17 @@ c.
 
 die Vollstreckung seiner in ausschliesslicher Zuständigkeit getroffenen Entscheide.
 
-2 Es ist zuständig auch für andere Zivilklagen, die in Sachzusammenhang mit Patenten stehen, insbesondere betreffend die Berechtigung an Patenten oder deren
+2 Es
+
+ist zuständig auch für andere Zivilklagen, die in Sachzusammenhang mit
+Patenten stehen, insbesondere betreffend die Berechtigung an Patenten oder deren
 Übertragung. Die Zuständigkeit des Bundespatentgerichts schliesst diejenige der
 kantonalen Gerichte nicht aus.
+
 3 Ist vor dem kantonalen Gericht vorfrageweise oder einredeweise die Nichtigkeit
 
 oder Verletzung eines Patents zu beurteilen, so setzt die Richterin oder der Richter
 den Parteien eine angemessene Frist zur Anhebung der Bestandesklage oder der
-7
-8
-
-SR 172.220.1
-Die Art. 26–32 sind noch nicht in Kraft.
-
-7
-
-173.41
-
-Eidgenössische richterliche Behörden
-
 Verletzungsklage vor dem Bundespatentgericht. Das kantonale Gericht setzt das
 Verfahren bis zum rechtskräftigen Entscheid über die Klage aus. Wird nicht innert
 Frist Klage vor dem Bundespatentgericht erhoben, so nimmt das kantonale Gericht
@@ -482,8 +455,20 @@ Klagen an das Bundespatentgericht.
 5. Kapitel: Verfahren
 1. Abschnitt: Anwendbares Recht
 Art. 27
-Das Verfahren vor dem Bundespatentgericht richtet sich nach der Zivilprozessordnung vom 19. Dezember 20089, soweit das Patentgesetz vom 25. Juni 195410 oder
+Das Verfahren vor dem Bundespatentgericht richtet sich nach der Zivilprozessordnung vom 19. Dezember 20087, soweit das Patentgesetz vom 25. Juni 19548 oder
 dieses Gesetz nichts anderes bestimmt.
+
+7
+8
+
+SR 272
+SR 232.14
+
+7
+
+173.41
+
+Eidgenössische richterliche Behörden
 
 2. Abschnitt: Ausstand
 Art. 28
@@ -496,7 +481,7 @@ Art. 29
 1 In Verfahren betreffend den Bestand eines Patents können auch Patentanwältinnen
 
 oder Patentanwälte im Sinne von Artikel 2 des Patentanwaltsgesetzes vom 20. März
-200911 als Parteivertretung vor dem Bundespatentgericht auftreten, sofern sie den
+20099 als Parteivertretung vor dem Bundespatentgericht auftreten, sofern sie den
 Patentanwaltsberuf unabhängig ausüben.
 2 Die unabhängige Ausübung ihres Berufes ist auf Aufforderung des Bundespatent-
 
@@ -505,21 +490,7 @@ gerichts mittels geeigneter Unterlagen nachzuweisen.
 
 gesetzes vom 20. März 2009 erhalten in allen Verhandlungen vor dem Bundespatentgericht Gelegenheit zur technischen Erörterung des Sachverhalts.
 
-9
-10
-11
-
-8
-
-SR 272; BBl 2009 21
-SR 232.14
-SR 935.62; BBl 2009 2013
-
-Patentgerichtsgesetz
-
-173.41
-
-4. Abschnitt: Prozesskosten und unentgeltliche Rechtspflege12
+4. Abschnitt: Prozesskosten und unentgeltliche Rechtspflege
 Art. 30
 
 Prozesskosten
@@ -552,6 +523,16 @@ für den Versand von Vorladungen und anderen Zustellungen, für Übersetzungen, 
 
 Sache, Art der Prozessführung sowie finanzieller Lage der Parteien.
 3 Sie beträgt in der Regel 1000–150 000 Franken.
+9
+
+8
+
+SR 935.62
+
+Patentgerichtsgesetz
+
+173.41
+
 4 Wenn besondere Gründe es rechtfertigen, kann das Bundespatentgericht bei der
 
 Festsetzung der Gerichtsgebühr vom Rahmen nach Absatz 3 abweichen.
@@ -576,9 +557,6 @@ Liquidation der Prozesskosten bei unentgeltlicher Rechtspflege
 1 Unterliegt die unentgeltlich prozessführende Partei, so werden die Prozesskosten
 
 wie folgt liquidiert:
-
-12
-
 a.
 
 Die unentgeltliche Rechtsbeiständin oder der unentgeltliche Rechtsbeistand
@@ -587,14 +565,6 @@ wird vom Bundespatentgericht angemessen entschädigt.
 b.
 
 Die Gerichtskosten gehen zulasten des Bundespatentgerichts.
-
-Die Art. 34–41 sind noch nicht in Kraft.
-
-9
-
-173.41
-
-Eidgenössische richterliche Behörden
 
 c.
 
@@ -622,7 +592,13 @@ mit dieser Aufgabe betrauen.
 
 eine Richterin oder einen Richter mit technischer Ausbildung beiziehen; diese oder
 dieser hat beratende Stimme.
+
+9
+
+173.41
 Art. 36
+
+Eidgenössische richterliche Behörden
 
 Verfahrenssprache
 
@@ -648,13 +624,6 @@ verlangen. Im Übrigen ordnet es eine Übersetzung an, wo dies notwendig ist.
 Art. 37
 1 Die sachverständige Person erstattet ihr Gutachten schriftlich.
 2 Die Parteien erhalten Gelegenheit, zum Gutachten schriftlich Stellung zu nehmen.
-
-10
-
-Patentgerichtsgesetz
-
-173.41
-
 3 Bei
 
 besonderer Sachkunde einer technisch ausgebildeten Richterin oder eines
@@ -663,8 +632,7 @@ technisch ausgebildeten Richters sind deren Fachvoten zu protokollieren. Die Par
 7. Abschnitt: Stellungnahme zum Beweisergebnis
 Art. 38
 Nach Abschluss der Beweisabnahme gibt das Bundespatentgericht den Parteien auf
-begründeten Antrag Gelegenheit, zum Beweisergebnis schriftlich Stellung zu
-nehmen.
+begründeten Antrag Gelegenheit, zum Beweisergebnis schriftlich Stellung zu nehmen.
 
 8. Abschnitt:
 Verfahren und Entscheid zur Erteilung und zur Änderung der
@@ -672,9 +640,19 @@ Bedingungen einer Lizenz nach Artikel 40d des Patentgesetzes
 Art. 39
 1 Das Verfahren zur Erteilung sowie zur Änderung der Bedingungen einer Lizenz
 
-nach Artikel 40d des Patentgesetzes vom 25. Juni 195413 wird durch eine Klage
-eingeleitet, die in einer der Formen nach Artikel 128 der Zivilprozessordnung vom
-19. Dezember 200814 zu stellen ist.
+nach Artikel 40d des Patentgesetzes vom 25. Juni 195410 wird durch eine Klage
+10
+
+10
+
+SR 232.14
+
+Patentgerichtsgesetz
+
+173.41
+
+eingeleitet, die in einer der Formen nach Artikel 130 der Zivilprozessordnung11 zu
+stellen ist.12
 2 Es ist innerhalb eines Monats nach Anhebung der Klage durch Entscheid zu erle-
 
 digen.
@@ -695,161 +673,39 @@ Art. 41
 Das Bundespatentgericht übernimmt, sofern es zuständig ist, die Beurteilung der
 Verfahren, die beim Inkrafttreten dieses Gesetzes bei kantonalen Gerichten hängig
 sind, sofern die Hauptverhandlung noch nicht durchgeführt worden ist.
-
-13
-14
-
-SR 232.14
-SR 272; BBl 2009 21
-
-11
-
-173.41
 Art. 42
-
-Eidgenössische richterliche Behörden
 
 Referendum und Inkrafttreten
 
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. März 201015
-die Art. 21, 23, 26–32 und 34–41 sowie Anhang Ziff. 2-4 zu einem späteren Zeitpunkt.
+Datum des Inkrafttretens: 1. März 201013
+die Art. 21, 23, 26–32 und 34–41 treten zu einem späteren Zeitpunkt in Kraft.
 
-15
-
+11
 12
+13
 
-BRB vom 16. Dez. 2009 (AS 2010 524).
+SR 272
+AS 2010 6413
+BRB vom 16. Dez. 2009
 
-Patentgerichtsgesetz
+11
 
 173.41
+
+Eidgenössische richterliche Behörden
+
 Anhang
 (Art. 40)
 
 Änderung bisherigen Rechts
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-
-1. Bundespersonalgesetz vom 24. März 200016
-Art. 2 Abs. 1 Bst. f
-…
-Art. 3 Abs. 3
-…
-
-2. Bundesgerichtsgesetz vom 17. Juni 200517
-Art. 1 Abs. 2
-2 Es übt die Aufsicht über die Geschäftsführung des Bundesstrafgerichts, des Bun-
-
-desverwaltungsgerichts und des Bundespatentgerichts aus.
-Art. 74 Abs. 2 Bst. e
-2 Erreicht der Streitwert den massgebenden Betrag nach Absatz 1 nicht, so ist die
-
-Beschwerde dennoch zulässig:
-e.
-
-gegen Entscheide des Bundespatentgerichts.
-
-Art. 75 Abs. 1
-1 Die Beschwerde ist zulässig gegen Entscheide letzter kantonaler Instanzen, des
-
-Bundesverwaltungsgerichts und des Bundespatentgerichts.
-Art. 100 Abs. 2 Bst. d
-2 Die Beschwerdefrist beträgt zehn Tage:
-
-d.
-
-16
-17
-18
-
-bei Entscheiden des Bundespatentgerichts über die Erteilung einer Lizenz
-nach Artikel 40d des Patentgesetzes vom 25. Juni 195418.
-
-SR 172.220.1. Die hiernach aufgeführten Änd. sind eingefügt im genannten Erlass.
-SR 173.110
-SR 232.14
-
-13
-
-173.41
-
-Eidgenössische richterliche Behörden
-
-Art. 107 Abs. 4
-4 Über Beschwerden gegen Entscheide des Bundespatentgerichts über die Erteilung
-
-einer Lizenz nach Artikel 40d des Patentgesetzes vom 25. Juni 195419 entscheidet
-das Bundesgericht innerhalb eines Monats nach Anhebung der Beschwerde.
-
-3. Verwaltungsgerichtsgesetz vom 17. Juni 200520
-Art. 33 Bst. cbis
-Die Beschwerde ist zulässig gegen Verfügungen:
-cbis. des Bundespatentgerichts auf dem Gebiet des Arbeitsverhältnisses seiner
-Richter und Richterinnen und seines Personals;
-
-4. Patentgesetz vom 25. Juni 195421
-Art. 77
-F. Vorsorgliche
-Massnahmen
-
-1 Ersucht eine Person um Anordnung vorsorglicher Massnahmen, so
-
-kann sie insbesondere verlangen, dass das Gericht anordnet:
-a.
-
-Massnahmen zur Beweissicherung, zur Wahrung des bestehenden Zustandes oder zur vorläufigen Vollstreckung von
-Unterlassungs- und Beseitigungsansprüchen;
-
-b.
-
-eine genaue Beschreibung:
-1. der angeblich widerrechtlich angewendeten Verfahren,
-2. der angeblich widerrechtlich hergestellten Erzeugnisse
-sowie der zur Herstellung dienenden Hilfsmittel; oder
-
-c.
-
-die Beschlagnahme dieser Gegenstände.
-
-2 Beantragt eine Partei eine Beschreibung, so hat sie glaubhaft zu
-
-machen, dass ein ihr zustehender Anspruch verletzt ist oder eine
-Verletzung zu befürchten ist.
-3 Macht die Gegenpartei geltend, dass es sich um Fabrikations- oder
-Geschäftsgeheimnisse handelt, so trifft das Gericht die erforderlichen
-Massnahmen zu deren Wahrung. Es kann die antragstellende Partei
-von der Teilnahme an der Durchführung der Beschreibung ausschliessen.
-
-19
-20
-21
+…14
 
 14
 
-SR 232.14
-SR 173.32
-SR 232.14
+12
 
-Patentgerichtsgesetz
-
-173.41
-
-4 Die Beschreibung mit oder ohne Beschlagnahme wird von einem
-
-Mitglied des Bundespatentgerichts durchgeführt, nötigenfalls unter
-Beizug einer sachverständigen Person. Soweit erforderlich, erfolgt sie
-in Zusammenarbeit mit den zuständigen kantonalen Instanzen.
-5 Bevor
-
-die antragstellende Partei vom Ergebnis der Beschreibung
-Kenntnis nimmt, erhält die Gegenpartei Gelegenheit zur Stellungnahme.
-
-15
-
-173.41
-
-16
-
-Eidgenössische richterliche Behörden
+Die Änderungen können unter AS 2010 513 konsultiert werden.

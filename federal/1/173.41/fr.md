@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/72"
 title: "Loi du 20 mars 2009 sur le Tribunal fédéral des brevets (LTFB)"
 short: "LTFB"
 lang: "fr"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20100301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20100301-fr-pdf-a.pdf"
+version: "2011-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20111205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20111205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi
-sur le Tribunal fédéral des brevets∗
+sur le Tribunal fédéral des brevets
 
 173.41
 
 (LTFB)
-du 20 mars 2009 (Etat le 1er mars 2010)
+du 20 mars 2009 (Etat le 5 décembre 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art.191a, al. 3, de la Constitution1,
@@ -63,7 +63,7 @@ contributions de l’Institut Fédéral de la Propriété Intellectuelle (IPI) p
 taxes perçues annuellement sur les brevets.
 
 RO 2010 513
-∗
+
 Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 1
 RS 101
@@ -232,39 +232,12 @@ leurs devoirs.
 2 Ils prêtent serment devant la cour plénière.
 3 Le serment peut être remplacé par une promesse solennelle.
 
-Art. 16
-
-Immunité
-
-1 Un juge ordinaire peut, pendant sa période de fonction, faire l’objet d’une procé-
-
-dure pénale pour un crime ou un délit qui n’a pas trait à l’exercice de sa fonction ou
-de son activité, à la condition expresse qu’il y ait consenti par écrit ou que la Cour
-plénière ait donné son autorisation.
-2 L’arrestation préventive pour cause de risque de fuite ou, en cas de crime, de fla-
-
-grant délit, est réservée. L’autorité qui ordonne l’arrestation doit, dans les 24 heures,
-requérir directement l’autorisation de la Cour plénière, à moins que la personne n’y
-ait consenti par écrit.
-3 La personne qui, au moment d’entrer en fonction, fait l’objet d’une procédure
-pénale pour un acte visé à l’al. 1 a le droit de demander à la Cour plénière de se
-prononcer contre la poursuite de la détention qui a été ordonnée et contre les citations à comparaître à des audiences. Sa requête n’a pas d’effet suspensif.
-4 L’immunité ne peut être invoquée contre un jugement qui est entré en force et qui
-
-prévoit une peine privative de liberté dont l’exécution a été ordonnée avant l’entrée
-en fonction.
-5 Si la Cour plénière n’autorise pas la poursuite pénale d’un juge, l’autorité de pour-
-
-suite pénale peut faire recours auprès de l’Assemblée fédérale dans les dix jours.
+Art. 164
 Art. 17
 
 Rapports de travail et traitement
 
 L’Assemblée fédérale règle par une ordonnance les rapports de travail et le traitement des juges.
-
-4
-
-Loi sur le Tribunal fédéral des brevets
 
 Chapitre 3
 
@@ -273,8 +246,6 @@ Organisation et administration
 Art. 18
 
 Présidence
-
-173.41
 
 1 L’Assemblée fédérale élit le président du Tribunal fédéral des brevets parmi les
 
@@ -296,7 +267,19 @@ que et les autres membres de la direction du tribunal parmi les juges qui la com
 2 La Cour plénière ne peut siéger ou décider par voie de circulation qu’avec la
 
 participation de deux tiers des juges au moins.
+
+4
+
+4
+
+Abrogé par le ch. 5 de l’annexe à la LF du 17 juin 2011 (Examen des requêtes visant à
+lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
+
+Loi sur le Tribunal fédéral des brevets
+
 Art. 20
+
+173.41
 
 Direction du tribunal
 
@@ -326,13 +309,6 @@ formation technique et un une formation juridique.
 2 Le tribunal statue à cinq juges, dont au moins un doit avoir une formation techni-
 
 que et un une formation juridique, si le président l’ordonne dans l’intérêt du développement du droit ou de l’uniformité de la jurisprudence.
-
-5
-
-173.41
-
-Autorités judiciaires fédérales
-
 3 Le tribunal statue à sept juges au plus, dont un au moins doit avoir une formation
 
 juridique, si le président l’ordonne pour apprécier plusieurs domaines techniques
@@ -355,6 +331,12 @@ Vote
 élection ou d’un engagement, le sort en décide.
 3 Les juges suppléants et les juges ordinaires à temps partiel disposent d’une voix.
 4 Les juges qui ont un intérêt personnel dans une affaire se récusent.
+
+5
+
+173.41
+
+Autorités judiciaires fédérales
 
 Art. 23
 
@@ -382,7 +364,7 @@ retrait, un acquiescement ou une transaction;
 e.
 
 sur les actions en octroi d’une licence conformément à l’art. 40d de la loi du
-25 juin 1954 sur les brevets4.
+25 juin 1954 sur les brevets5.
 
 2 Il peut déléguer ces tâches en tout ou en partie à d’autres juges ayant une formation
 
@@ -401,28 +383,29 @@ consultative.
 2 Ils élaborent des rapports sous la responsabilité d’un juge et rédigent les arrêts du
 
 Tribunal fédéral des brevets.
-
-4
-
-6
-
-RS 232.14
-
-Loi sur le Tribunal fédéral des brevets
-
-173.41
-
 3 Ils remplissent les autres tâches que leur attribue le règlement.
 4 Les rapports de travail et le traitement des greffiers sont régis par la loi fédérale du
 
-24 mars 2000 sur le personnel de la Confédération5.
+24 mars 2000 sur le personnel de la Confédération6.
 Art. 25
 
 Information
 
 Le Tribunal fédéral des brevets informe le public sur sa jurisprudence.
 
+5
+6
+
+6
+
+RS 232.14
+RS 172.220.1
+
+Loi sur le Tribunal fédéral des brevets
+
 Chapitre 4
+
+173.41
 
 Compétences
 
@@ -460,16 +443,6 @@ question préjudicielle ou l’exception n’est pas prise en compte.
 façon d’un brevet devant le tribunal cantonal, celui-ci transmet les deux demandes
 au Tribunal fédéral des brevets.
 
-5
-
-RS 172.220.1
-
-7
-
-173.41
-
-Autorités judiciaires fédérales
-
 Chapitre 5
 Section 1
 
@@ -477,8 +450,20 @@ Procédure
 Droit applicable
 
 Art. 27
-La procédure devant le Tribunal fédéral des brevets est régie par le code de procédure civile du 19 décembre 20086, à moins que la loi du 25 juin 1954 sur les brevets7
+La procédure devant le Tribunal fédéral des brevets est régie par le code de procédure civile du 19 décembre 20087, à moins que la loi du 25 juin 1954 sur les brevets8
 ou la présente loi n’en dispose autrement.
+
+7
+8
+
+RS 272
+RS 232.14
+
+7
+
+173.41
+
+Autorités judiciaires fédérales
 
 Section 2
 
@@ -496,7 +481,7 @@ Représentation des parties
 Art. 29
 1 Un conseil en brevets au sens de l’art. 2 de la loi du 20 mars 2009 sur les conseils
 
-en brevets8 peut représenter une partie devant le Tribunal fédéral des brevets dans
+en brevets9 peut représenter une partie devant le Tribunal fédéral des brevets dans
 une procédure concernant la validité d’un brevet à condition qu’il exerce sa profession en toute indépendance.
 2 A la demande du Tribunal fédéral des brevets, il doit apporter la preuve qu’il
 
@@ -515,13 +500,6 @@ Art. 30
 Frais
 
 Les frais comprennent:
-
-6
-7
-8
-
-8
-
 a.
 
 les frais judiciaires;
@@ -530,15 +508,7 @@ b.
 
 les dépens.
 
-RS 272; FF 2009 21
-RS 232.14
-RS 935.62; FF 2009 1725
-
-Loi sur le Tribunal fédéral des brevets
-
 Art. 31
-
-173.41
 
 Frais judiciaires
 
@@ -558,6 +528,16 @@ experts et aux témoins.
 2 L’émolument judiciaire est calculé en fonction de la valeur litigieuse, de l’ampleur
 
 et de la difficulté de la cause, de la manière de procéder des parties et de leur situation financière.
+9
+
+8
+
+RS 935.62
+
+Loi sur le Tribunal fédéral des brevets
+
+173.41
+
 3 En règle générale, le montant de l’émolument judiciaire se situe entre 1000 et
 
 150 000 francs.
@@ -610,12 +590,6 @@ les dépens ne peuvent pas être obtenus de la partie adverse ou qu’ils ne le 
 vraisemblablement pas. La partie au bénéfice de l’assistance judiciaire rembourse le
 tribunal lorsqu’elle est en mesure de le faire.
 
-9
-
-173.41
-
-Autorités judiciaires fédérales
-
 Section 5
 
 Conduite du procès et actes de procédure
@@ -630,7 +604,13 @@ l’arrêt; il peut confier cette tâche à un autre juge ayant une formation ju
 2 Le juge instructeur peut à tout moment faire appel à un juge ayant une formation
 
 technique, lequel a voix consultative.
+
+9
+
+173.41
 Art. 36
+
+Autorités judiciaires fédérales
 
 Langue de la procédure
 
@@ -681,9 +661,9 @@ de la loi sur les brevets
 Art. 39
 1 La procédure d’octroi d’une licence ou de modification des conditions d’octroi
 
-d’une licence au sens de l’art. 40d de la loi du 25 juin 1954 sur les brevets9 est
-ouverte par une action revêtant l’une des formes énoncées à l’art. 128 du code de
-procédure civile du 19 décembre 200810.
+d’une licence au sens de l’art. 40d de la loi du 25 juin 1954 sur les brevets10 est
+ouverte par une action revêtant l’une des formes énoncées à l’art. 130 du code de
+procédure civile11.12
 2 Elle doit être close par décision dans le mois qui suit l’introduction de l’action.
 3 Au surplus, les dispositions relatives à la procédure sommaire du code de procé-
 
@@ -712,17 +692,18 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:11
-1er mars 2010
-art. 21, 23, 26 à 32 et 34 à 41 et ch. 2 à 4 de l'annexe entrent en vigueur ultérieurement
+Date de l’entrée en vigueur: 1er mars 201013
+art. 21, 23, 26 à 32 et 34 à 41 entrent en vigueur ultérieurement
 
-9
 10
 11
+12
+13
 
 RS 232.14
-RS 272; FF 2009 21
-ACF du 16 déc. 2009 (RO 2010 524)
+RS 272
+RO 2010 6413
+ACF du 16 déc. 2009
 
 11
 
@@ -735,118 +716,10 @@ Annexe
 
 Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
+…14
 
-1. Loi du 24 mars 2000 sur le personnel de la Confédération12
-Art. 2, al. 1, let. f
-…
-Art. 3, al. 3
-…
-
-2. Loi du 17 juin 2005 sur le Tribunal fédéral13
-Art. 1, al. 2
-2 Il exerce la surveillance sur la gestion du Tribunal pénal fédéral, du Tribunal
-
-administratif fédéral et du Tribunal fédéral des brevets.
-Art. 74, al. 2, let. e
-2 Même lorsque la valeur litigieuse minimale n’est pas atteinte, le recours est rece-
-
-vable:
-e.
-
-s’il porte sur une décision du Tribunal fédéral des brevets.
-
-Art. 75, al. 1
-1 Le recours est recevable contre les décisions prises par les autorités cantonales de
-
-dernière instance, par le Tribunal administratif fédéral ou par le Tribunal fédéral des
-brevets.
-Art. 100, al. 2, let. d
-2 Le délai de recours est de dix jours contre:
-
-d.
-
-12
-13
 14
 
 12
 
-les décisions du Tribunal fédéral des brevets concernant l’octroi d’une licence visée à l’art. 40d de la loi du 25 juin 1954 sur les brevets14.
-
-RS 172.220.1. Les modifications mentionnées ci-dessous sont insérées dans ladite loi.
-RS 173.110
-RS 232.14
-
-Loi sur le Tribunal fédéral des brevets
-
-173.41
-
-Art. 107, al. 4
-4 Le Tribunal fédéral statue sur tout recours contre une décision du Tribunal fédéral
-
-des brevets portant sur l’octroi d’une licence visée à l’art. 40d de la loi du 25 juin
-1954 sur les brevets15 dans le mois qui suit le dépôt du recours.
-
-3. Loi du 17 juin 2005 sur le Tribunal administratif fédéral16
-Art. 33, let. cbis
-Le recours est recevable contre les décisions:
-cbis. du Tribunal fédéral des brevets en matière de rapports de travail de ses juges
-et de son personnel;
-
-4. Loi du 25 juin 1954 sur les brevets17
-Art. 77
-F. Mesures
-provisionnelles
-
-1 Toute personne qui demande des mesures provisionnelles peut en
-
-particulier requérir du juge:
-a.
-
-qu’il les ordonne dans le but d’assurer la conservation des
-preuves, de préserver l’état de fait ou d’assurer à titre provisoire la prévention ou la cessation du trouble;
-
-b
-
-qu’il ordonne une description précise:
-1. des procédés dont elle prétend qu’ils sont appliqués de
-manière illicite,
-2. des produits dont elle prétend qu’ils sont fabriqués de
-manière illicite ainsi que des moyens techniques ayant
-servi à cette fabrication;
-
-c.
-
-qu’il ordonne la saisie de ces objets.
-
-2 Si une partie requiert une description, elle doit rendre vraisemblable
-
-la violation ou l’imminence de la violation d’un droit dont elle est
-titulaire.
-3 Si la partie adverse invoque le secret de fabrication ou d’affaires, le
-
-juge prend les mesures nécessaires pour le sauvegarder. Il peut interdire à la partie requérante de participer à l’établissement de la description.
-
-15
-16
-17
-
-RS 232.14
-RS 173.32
-RS 232.14
-
-13
-
-173.41
-
-Autorités judiciaires fédérales
-
-4 La description est faite, qu’il y ait saisie ou non, par un membre du
-
-Tribunal fédéral des brevets, qui peut faire appel à un expert si nécessaire. Elle est faite, au besoin, en collaboration avec les autorités
-cantonales compétentes.
-5 La partie adverse a l’occasion de se prononcer sur la description
-
-avant que celle-ci soit portée à la connaissance de la partie requérante.
-
-14
+Les mod. peuvent être consultées au RO 2010 513.
