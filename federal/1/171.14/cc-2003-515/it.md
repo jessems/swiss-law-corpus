@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/515"
 title: "Regolamento del Consiglio degli Stati del 20 giugno 2003 (RCS)"
 short: "RCS"
 lang: "it"
-version: "2008-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20080401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20080401-it-pdf-a.pdf"
+version: "2011-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/515/20111205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-515-20111205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Regolamento del Consiglio degli Stati
 171.14
 
 (RCS)
-del 20 giugno 2003 (Stato 1° aprile 2008)
+del 20 giugno 2003 (Stato 5 dicembre 2011)
 
 Il Consiglio degli Stati,
 visto l’articolo 36 della legge del 13 dicembre 20021 sul Parlamento (LParl);
@@ -49,6 +49,13 @@ mento o promessa solenne.
 
 giuro»; chi presta promessa solenne pronuncia le parole «lo prometto».
 
+Capitolo 2: Organi
+Sezione 1: Elezione del Consiglio di presidenza e dell’Ufficio
+Art. 3
+1 I membri del Consiglio di presidenza e dell’Ufficio sono eletti singolarmente dalla
+
+Camera all’inizio di ogni sessione invernale.
+
 RU 2003 3645
 1
 RS 171.10
@@ -61,15 +68,6 @@ FF 2003 2999
 
 Assemblea federale
 
-Capitolo 2: Organi
-Sezione 1: Elezione del Consiglio di presidenza e dell’Ufficio
-Art. 3
-
-Elezione
-
-1 I membri del Consiglio di presidenza e dell’Ufficio sono eletti singolarmente dalla
-
-Camera all’inizio di ogni sessione invernale.
 2 La rielezione immediata alla stessa carica è esclusa, tranne per la funzione di cui
 
 all’articolo 5 capoverso 1 lettera d.
@@ -128,18 +126,14 @@ presidenza.
 
 membri.
 
-2
-
-Regolamento del Consiglio degli Stati
-
-171.14
-
 Sezione 3: Ufficio
 Art. 5
 
 Composizione e procedura
 
 1 L’Ufficio consta:
+
+2
 
 a.
 
@@ -153,7 +147,11 @@ c.
 
 di uno scrutatore supplente;
 
+Regolamento del Consiglio degli Stati
+
 d.
+
+171.14
 
 di un altro membro di ciascuno dei gruppi parlamentari dell’Assemblea federale che, nel Consiglio degli Stati, annoverano almeno cinque membri e
 non sono rappresentati nell’Ufficio secondo le lettere a–c.
@@ -218,17 +216,16 @@ Camera.
 2 Prima di prendere decisioni a tenore del capoverso 1 lettere b, c ed f, l’Ufficio
 
 sente i presidenti delle commissioni.
+3 Se un deputato contesta entro tre giorni un’elezione secondo il capoverso 1 lettera
+
+g e propone di eleggere un altro deputato, la questione è sottoposta per decisione alla
+Camera.
 
 3
 
 171.14
 
 Assemblea federale
-
-3 Se un deputato contesta entro tre giorni un’elezione secondo il capoverso 1 lettera
-
-g e propone di eleggere un altro deputato, la questione è sottoposta per decisione alla
-Camera.
 
 Sezione 4: Commissioni e delegazioni
 Art. 7
@@ -237,18 +234,18 @@ Commissioni permanenti
 
 1 La Camera dispone delle seguenti commissioni permanenti:
 
-1. Commissione delle finanze (CdF),
-2. Commissione della gestione (CdG),
-3. Commissione della politica estera (CPE),
-4. Commissione della scienza, dell’educazione e della cultura (CSES),
-5. Commissione della sicurezza sociale e della sanità (CSSS),
+1. Commissione delle finanze (CdF);
+2. Commissione della gestione (CdG);
+3. Commissione della politica estera (CPE);
+4. Commissione della scienza, dell’educazione e della cultura (CSEC);
+5. Commissione della sicurezza sociale e della sanità (CSSS);
 6. Commissione dell’ambiente, della pianificazione del territorio e dell’energia
-(CAPTE),
-7. Commissione della politica di sicurezza (CPS),
-8. Commissione dei trasporti e delle telecomunicazioni (CTT),
-9. Commissione dell’economia e dei tributi (CET),
-10. Commissione delle istituzioni politiche (CIP),
-11. Commissione degli affari giuridici (CAG).
+(CAPTE);
+7. Commissione della politica di sicurezza (CPS);
+8. Commissione dei trasporti e delle telecomunicazioni (CTT);
+9. Commissione dell’economia e dei tributi (CET);
+10. Commissione delle istituzioni politiche (CIP);
+11. Commissione degli affari giuridici (CAG);
 12. ...3
 2 Le commissioni permanenti constano di 13 membri.4
 
@@ -265,28 +262,27 @@ Delegazioni
 Salvo diversa disposizione di una legge o di un’ordinanza dell’Assemblea federale,
 alle delegazioni, permanenti e no, si applicano per analogia le disposizioni sulle
 commissioni della legge sul Parlamento e del presente regolamento.
+Art. 10
+
+Commissione del programma di legislatura
+
+Nella prima sessione di ogni legislatura è istituita una commissione speciale incaricata dell’esame preliminare del rapporto del Consiglio federale sul programma di
+legislatura.
 
 3
 4
 
 4
 
-Abrogato dal n. I della Dec. del CS del 20 mar. 2008 (RU 2008 1215;
-FF 2008 1585 1587).
-Nuovo testo giusta il n. I della Dec. del CS del 20 mar. 2008 (RU 2008 1215;
-FF 2008 1585 1587).
+Abrogato dal n. I del D del CS del 20 mar. 2008 (RU 2008 1215; FF 2008 1585 1587).
+Nuovo testo giusta il n. I del D del CS del 20 mar. 2008 (RU 2008 1215; FF 2008 1585
+1587).
 
 Regolamento del Consiglio degli Stati
 
-Art. 10
+Art. 11
 
 171.14
-
-Commissione del programma di legislatura
-
-Nella prima sessione di ogni legislatura è istituita una commissione speciale incaricata dell’esame preliminare del rapporto del Consiglio federale sul programma di
-legislatura.
-Art. 11
 
 Sottocommissioni
 
@@ -347,13 +343,6 @@ Supplenza
 1 Un membro di una commissione può farsi sostituire a una seduta o a singoli giorni
 
 di seduta.
-
-5
-
-171.14
-
-Assemblea federale
-
 2 Se un membro di una commissione lascia il Consiglio degli Stati, il suo gruppo
 
 parlamentare può designare un subentrante fino all’attribuzione definitiva del seggio
@@ -365,6 +354,11 @@ indugio alla segreteria della commissione.
 
 membri della Commissione della gestione e delle commissioni parlamentari
 d’inchiesta e delle loro sottocommissioni non possono farsi sostituire.
+5
+
+171.14
+
+Assemblea federale
 
 5 Un membro di una sottocommissione può farsi sostituire solo da un membro della
 
@@ -410,9 +404,6 @@ Esame preliminare
 1 Gli oggetti in deliberazione ai sensi dell’articolo 71 LParl sono esaminati prelimi-
 
 narmente dalle commissioni di merito; sono eccettuati:
-
-6
-
 a.
 
 gli interventi parlamentari dei deputati;
@@ -424,10 +415,6 @@ le candidature;
 c.
 
 le mozioni d’ordine;
-
-Regolamento del Consiglio degli Stati
-
-171.14
 
 d.
 
@@ -442,11 +429,14 @@ atti legislativi dell’Assemblea federale.
 3 Un intervento parlamentare è sottoposto ad esame preliminare soltanto se la com-
 
 missione di merito o la Camera lo decide.
-4 Le domande di soppressione dell’immunità di un deputato o di un magistrato od
+6
 
-altre richieste analoghe sono esaminate preliminarmente dalla Commissione degli
-affari giuridici. Quelle manifestamente insostenibili possono essere liquidate direttamente dal presidente della commissione, d’intesa con il presidente della commissione competente del Consiglio nazionale; dei casi così liquidati è data notizia alla
-Camera.
+Regolamento del Consiglio degli Stati
+
+171.14
+
+4 ...5
+
 Art. 18
 
 Assegnazione
@@ -486,12 +476,6 @@ Camere nella stessa sessione (art. 85 LParl).
 
 l’Ufficio esamina se l’oggetto in deliberazione non debba essere tolto dal programma della sessione.
 
-7
-
-171.14
-
-Assemblea federale
-
 Sezione 2: Oggetti in deliberazione e loro trattazione
 a. Iniziative parlamentari e interventi
 Art. 21
@@ -500,7 +484,19 @@ Presentazione
 
 Un deputato può presentare per scritto un’iniziativa o un intervento durante una
 seduta della Camera.
+
+5
+
+Abrogato dal n. I del D del CS del 17 giu. 2011 (Organo della Camera competente per
+la trattazione delle richieste di soppressione dell’immunità), con effetto dal 5 dic. 2011
+(RU 2011 4635; FF 2010 6497 6537).
+
+7
+
+171.14
 Art. 22
+
+Assemblea federale
 
 Motivazione
 
@@ -549,6 +545,10 @@ Trattazione urgente
 
 seduta di una sessione di tre settimane. Il Consiglio federale vi risponde nel corso
 della stessa sessione.
+4 Le interrogazioni urgenti devono essere presentate il più tardi una settimana prima
+
+della fine della sessione o, se la sessione dura una sola settimana, il primo giorno
+della sessione. Il Consiglio federale vi risponde per scritto entro tre settimane.
 
 8
 
@@ -556,10 +556,6 @@ Regolamento del Consiglio degli Stati
 
 171.14
 
-4 Le interrogazioni urgenti devono essere presentate il più tardi una settimana prima
-
-della fine della sessione o, se la sessione dura una sola settimana, il primo giorno
-della sessione. Il Consiglio federale vi risponde per scritto entro tre settimane.
 b. Dichiarazioni
 Art. 27
 
@@ -586,6 +582,10 @@ o problemi concernenti la politica estera o la politica interna.
 
 tale dichiarazione.
 
+c.6 Soppressione dell’immunità
+Art. 28a
+La Commissione degli affari giuridici è competente per trattare le richieste di soppressione dell’immunità di un deputato o di un magistrato e le altre richieste analoghe.
+
 Sezione 3: Organizzazione delle sedute della Camera
 Art. 29
 
@@ -608,6 +608,19 @@ per le altre sedute: alla fine della seduta immediatamente precedente.
 la seduta, il presidente può eccezionalmente completare l’ordine del
 giorno, in particolare per trattare divergenze ovvero oggetti la cui deliberazione è
 stata differita.
+
+6
+
+Introdotto dal n. I del D del CS del 17 giu. 2011 (Organo della Camera competente per
+la trattazione delle richieste di soppressione dell’immunità), in vigore dal 5 dic. 2011
+(RU 2011 4635; FF 2010 6497 6537).
+
+9
+
+171.14
+
+Assemblea federale
+
 Art. 30
 
 Processo verbale
@@ -622,12 +635,6 @@ gli oggetti in deliberazione trattati o ritirati;
 b.
 
 i nomi degli oratori;
-
-9
-
-171.14
-
-Assemblea federale
 
 c.
 
@@ -655,7 +662,7 @@ Il presidente accerta se la Camera è in numero legale:
 a.
 
 prima che si proceda ad elezioni, votazioni sul complesso o votazioni finali
-nonché a votazioni per cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale5;
+nonché a votazioni per cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3 della Costituzione federale7;
 
 b.
 
@@ -690,14 +697,7 @@ con il loro comportamento turbano i dibattiti parlamentari.
 secondo l’articolo 13 capoverso 1 LParl.
 3 Se l’interessato fa opposizione, la Camera decide senza discussione.
 
-Sezione 4: Deliberazioni nella Camera
-Art. 35
-
-Domanda e concessione della parola
-
-1 Nella Camera può parlare soltanto chi ha ricevuto la parola dal presidente.
-
-5
+7
 
 10
 
@@ -707,6 +707,12 @@ Regolamento del Consiglio degli Stati
 
 171.14
 
+Sezione 4: Deliberazioni nella Camera
+Art. 35
+
+Domanda e concessione della parola
+
+1 Nella Camera può parlare soltanto chi ha ricevuto la parola dal presidente.
 2 Chi intende prendere la parola si annuncia al presidente.
 3 Il presidente dà la parola nell’ordine seguente:
 
@@ -757,7 +763,13 @@ sione dell’oggetto in deliberazione cui si riferiscono.
 3 Le proposte sono sottoposte all’esame preliminare della commissione di merito se
 
 la Camera lo decide.
+
+11
+
+171.14
 Art. 39
+
+Assemblea federale
 
 Mozioni d’ordine
 
@@ -767,12 +779,6 @@ Mozioni d’ordine
 dopo aver ascoltato una breve motivazione della proposta stessa e di un’eventuale
 controproposta.
 3 Se la Camera accoglie la proposta, l’articolo o il capitolo di cui si tratta è sottoposto a una nuova deliberazione.
-
-11
-
-171.14
-
-Assemblea federale
 
 Art. 40
 
@@ -804,14 +810,25 @@ Astensione dal voto e motivazione del voto
 2 Prima di una votazione sul complesso o di una votazione finale su un progetto o
 
 disegno di atto legislativo, nonché prima di una votazione in cui è richiesto il consenso della maggioranza dei deputati conformemente all’articolo 159 capoverso 3
-della Costituzione federale6, ogni deputato può motivare brevemente il suo voto o la
+della Costituzione federale8, ogni deputato può motivare brevemente il suo voto o la
 sua astensione.
 Art. 44
 
 Espressione del voto
 
 La votazione avviene per alzata di mano.
+
+8
+
+12
+
+RS 101
+
+Regolamento del Consiglio degli Stati
+
 Art. 45
+
+171.14
 
 Accertamento del risultato
 
@@ -819,11 +836,6 @@ Accertamento del risultato
 
 festo.
 2 I voti e le astensioni sono conteggiati in ogni caso:
-
-6
-7
-
-12
 
 a.
 
@@ -836,16 +848,9 @@ nelle votazioni finali;
 c.
 
 nelle votazioni in cui è richiesto il consenso della maggioranza dei deputati
-conformemente all’articolo 159 capoverso 3 della Costituzione federale7.
-
-RS 101
-RS 101
-
-Regolamento del Consiglio degli Stati
+conformemente all’articolo 159 capoverso 3 della Costituzione federale9.
 
 Art. 46
-
-171.14
 
 Votazione per appello nominale
 
@@ -896,6 +901,17 @@ dai Servizi del Parlamento.
 2 Durante la sessione hanno inoltre diritto di accedere alle sale laterali i giornalisti
 
 accreditati e le persone provviste di una tessera di libero accesso ai sensi dell’articolo 69 capoverso 2 LParl.
+
+9
+
+RS 101
+
+13
+
+171.14
+
+Assemblea federale
+
 3 Per il pubblico è a disposizione un’apposita tribuna; per i giornalisti accreditati, la
 
 tribuna per la stampa.
@@ -909,12 +925,7 @@ sale laterali e alle tribune; in particolare, può limitare temporaneamente il d
 accedere alle tribune in caso di forte affollamento.
 6 Il presidente può altresì disciplinare l’uso dei locali nei giorni fuori sessione.
 
-13
-
-171.14
 Art. 48
-
-Assemblea federale
 
 Comportamento di terzi nell’aula della Camera
 
@@ -936,7 +947,7 @@ Art. 49
 
 Diritto previgente: abrogazione
 
-Il regolamento del Consiglio degli Stati del 24 settembre 19868 è abrogato.
+Il regolamento del Consiglio degli Stati del 24 settembre 198610 è abrogato.
 Art. 50
 
 Entrata in vigore
@@ -944,7 +955,7 @@ Entrata in vigore
 Il presente regolamento entra in vigore il 1° dicembre 2003, simultaneamente alla
 legge sul Parlamento.
 
-8
+10
 
 14
 
