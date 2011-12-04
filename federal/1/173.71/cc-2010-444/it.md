@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/444"
 title: "Legge federale del 19 marzo 2010 sull'organizzazione delle autorità penali della Confederazione (Legge sull'organizzazione delle autorità penali, LOAP)"
 short: "LOAP"
 lang: "it"
-version: "2011-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20110301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-444-20110301-it-pdf-a.pdf"
+version: "2011-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20111205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-444-20111205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ della Confederazione
 173.71
 
 (Legge sull’organizzazione delle autorità penali, LOAP)
-del 19 marzo 2010 (Stato 1° marzo 2011)
+del 19 marzo 2010 (Stato 5 dicembre 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 123 capoverso 1, 173 capoverso 2 e 191a capoversi 1 e 3
@@ -930,35 +930,7 @@ b.
 
 ha durevolmente perso la capacità di esercitare il suo ufficio.
 
-Art. 50
-
-Immunità
-
-1 Contro un giudice in carica non può essere promosso alcun procedimento penale
-
-per un crimine o un delitto non connesso alla sua condizione o attività ufficiale, se
-non con il suo consenso scritto o con l’autorizzazione della Corte plenaria.
-2 Rimane salvo l’arresto preventivo in caso di pericolo di fuga o, se si tratta di cri-
-
-mine, in caso di flagrante reato. Entro 24 ore, l’autorità che ha ordinato l’arresto
-deve chiedere direttamente il beneplacito della Corte plenaria, salvo che il magistrato arrestato non lo dia egli stesso per scritto.
-3 Il giudice che, all’atto dell’entrata in funzione, risulta già oggetto di un procedimento penale per un reato menzionato nel capoverso 1 può domandare alla Corte
-plenaria che vengano sospesi sia l’arresto sia le citazioni ad udienze. La domanda
-non ha effetto sospensivo.
-
-13
-
-173.71
-
-Autorità giudiziarie federali
-
-4 L’immunità non può essere invocata quando si tratta di una pena detentiva pronun-
-
-ciata con sentenza passata in giudicato la cui esecuzione è stata ordinata già prima
-dell’entrata in funzione.
-5 Se il consenso a procedere penalmente contro un giudice è negato, l’autorità inca-
-
-ricata del procedimento penale può, entro dieci giorni, interporre ricorso all’Assemblea federale.
+Art. 5028
 
 Sezione 6: Organizzazione e amministrazione
 Art. 51
@@ -967,7 +939,18 @@ Regolamento
 
 Il Tribunale penale federale disciplina la sua organizzazione e amministrazione in un
 regolamento.
+
+28
+
+Abrogato dal n. 6 dell'all. alla LF del 17 giu. 2011 (Richieste di soppressione
+dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
+
+13
+
+173.71
 Art. 52
+
+Autorità giudiziarie federali
 
 Presidenza
 
@@ -999,13 +982,8 @@ Corte plenaria
 1 La Corte plenaria si compone dei giudici ordinari.
 2 Alla Corte plenaria competono:
 
-a.28 l’emanazione dei regolamenti concernenti l’organizzazione e l’amministrazione del Tribunale, la ripartizione delle cause e l’informazione, nonché le
+a.29 l’emanazione dei regolamenti concernenti l’organizzazione e l’amministrazione del Tribunale, la ripartizione delle cause e l’informazione, nonché le
 spese procedurali e le indennità di cui all’articolo 73;
-
-28
-
-14
-
 b.
 
 la proposta all’Assemblea federale per la nomina del presidente e del vicepresidente;
@@ -1018,12 +996,6 @@ durante il periodo di carica;
 d.
 
 l’adozione del rapporto di gestione destinato all’Assemblea federale;
-
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-
-Legge sull’organizzazione delle autorità penali
-
-173.71
 
 e.
 
@@ -1055,6 +1027,17 @@ altri compiti attribuitile per legge.
 3 La Corte plenaria delibera validamente soltanto se alla seduta o alla procedura per
 
 circolazione degli atti partecipano almeno due terzi dei giudici.
+
+29
+
+14
+
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+
+Legge sull’organizzazione delle autorità penali
+
+173.71
+
 4 Hanno diritto di voto anche i giudici che esercitano la loro funzione a tempo par-
 
 ziale.
@@ -1115,12 +1098,7 @@ g.
 
 svolgere tutte le altre mansioni amministrative che non rientrano nella competenza della Corte plenaria.
 
-15
-
-173.71
 Art. 55
-
-Autorità giudiziarie federali
 
 Costituzione delle corti
 
@@ -1142,7 +1120,12 @@ bili due volte.
 
 corte con la maggiore anzianità di servizio; se vi sono più giudici con la stessa
 anzianità di servizio, dal più anziano tra di loro.
+15
+
+173.71
 Art. 57
+
+Autorità giudiziarie federali
 
 Votazione
 
@@ -1181,13 +1164,7 @@ Amministrazione
 2 Istituisce i suoi servizi e assume il personale necessario.
 3 Tiene una contabilità propria.
 
-16
-
-Legge sull’organizzazione delle autorità penali
-
 Art. 61
-
-173.71
 
 Segretario generale
 
@@ -1207,7 +1184,14 @@ servizi nell’ambito della logistica.
 3 Il Tribunale penale federale conclude una convenzione con il Consiglio federale
 
 per definire i dettagli della collaborazione tra il Tribunale penale federale e il DFF.
+
+16
+
+Legge sull’organizzazione delle autorità penali
+
 Art. 63
+
+173.71
 
 Informazione
 
@@ -1223,7 +1207,7 @@ Art. 64
 
 Principio della trasparenza
 
-1 La legge del 17 dicembre 200429 sulla trasparenza si applica per analogia al Tribu-
+1 La legge del 17 dicembre 200430 sulla trasparenza si applica per analogia al Tribu-
 
 nale penale federale laddove esso svolga compiti amministrativi.
 2 Il Tribunale penale federale può prevedere che non venga svolta una procedura di
@@ -1237,19 +1221,7 @@ Art. 65
 
 o distaccata il Ministero pubblico della Confederazione si pronunciano, nei casi che
 sottostanno alla giurisdizione federale, su tutti i provvedimenti coercitivi di cui
-all’articolo 18 capoverso 1 CPP30.
-29
-30
-
-RS 152.3
-RS 312.0
-
-17
-
-173.71
-
-Autorità giudiziarie federali
-
+all’articolo 18 capoverso 1 CPP31.
 2 È competente il giudice cantonale dei provvedimenti coercitivi del luogo in cui si
 
 svolge il procedimento.
@@ -1262,6 +1234,18 @@ alla giurisdizione federale, la Confederazione indennizza il Cantone. L’indenn
 definito caso per caso; è stabilito aumentando di un quarto l’importo delle spese
 procedurali che il giudice dei provvedimenti coercitivi fisserebbe in un caso analogo
 sottostante alla giurisdizione cantonale.
+
+30
+31
+
+RS 152.3
+RS 312.0
+
+17
+
+173.71
+
+Autorità giudiziarie federali
 
 Titolo quarto: Disposizioni procedurali integrative
 Art. 66
@@ -1307,13 +1291,7 @@ Interrogatorio dei testimoni da parte della polizia
 
 Il Ministero pubblico della Confederazione può, nel singolo caso, incaricare agenti
 della Polizia giudiziaria federale di interrogare i testimoni.
-18
-
-Legge sull’organizzazione delle autorità penali
-
 Art. 71
-
-173.71
 
 Ricompense
 
@@ -1332,6 +1310,13 @@ Procedura in caso di arresto provvisorio di un contravventore
 
 L’arresto provvisorio di una persona colta in flagranza di contravvenzione o sorpresa
 immediatamente dopo aver commesso una contravvenzione va approvato entro tre
+
+18
+
+Legge sull’organizzazione delle autorità penali
+
+173.71
+
 ore dall’ufficiale di picchetto della Polizia giudiziaria federale o da un agente di
 polizia cui il diritto cantonale abbia conferito tale competenza.
 Art. 73
@@ -1408,12 +1393,6 @@ g.
 
 cauzioni preventive;
 
-19
-
-173.71
-
-Autorità giudiziarie federali
-
 h.
 
 interdizioni dell’esercizio di una professione;
@@ -1424,14 +1403,25 @@ divieti di condurre.
 
 2 Nella sua decisione l’autorità penale della Confederazione designa, in applicazione
 
-degli articoli 31–36 CPP31, il Cantone cui compete l’esecuzione.
+degli articoli 31–36 CPP32, il Cantone cui compete l’esecuzione.
 3 Il Cantone competente prende le decisioni inerenti all’esecuzione.
 4 Il Cantone competente è autorizzato a tenere il ricavato dell’esazione di multe e
 
 dell’esecuzione di pene pecuniarie.
-5 La Confederazione lo indennizza delle spese per l’esecuzione delle pene detentive.
 
+32
+
+RS 312.0
+
+19
+
+173.71
+
+Autorità giudiziarie federali
+
+5 La Confederazione lo indennizza delle spese per l’esecuzione delle pene detentive.
 L’esecuzione è indennizzata secondo le tariffe che il Cantone cui compete l’esecuzione applicherebbe per l’esecuzione di una propria sentenza.
+
 Art. 75
 
 Esecuzione da parte del Ministero pubblico della Confederazione
@@ -1474,34 +1464,33 @@ nominati dal Consiglio federale conformemente al diritto anteriore è retta dal 
 anteriore.
 2 Fino alla conclusione della convenzione di cui all’articolo 62 capoverso 3, la colla-
 
-borazione tra il Tribunale penale federale e il DFF è retta per analogia dalla convenzione del 6 luglio 200732 tra il Tribunale federale e il Consiglio federale sulla
-31
-32
+borazione tra il Tribunale penale federale e il DFF è retta per analogia dalla convenzione del 6 luglio 200733 tra il Tribunale federale e il Consiglio federale sulla
+collaborazione nell’ambito dell’infrastruttura, conclusa in virtù dell’articolo 25a
+capoverso 3 della legge del 17 giugno 200534 sul Tribunale federale.
+
+33
+34
 
 20
 
-RS 312.0
 FF 2007 4827
+RS 173.110
 
 Legge sull’organizzazione delle autorità penali
 
-173.71
-
-collaborazione nell’ambito dell’infrastruttura, conclusa in virtù dell’articolo 25a
-capoverso 3 della legge del 17 giugno 200533 sul Tribunale federale.
 Art. 79
+
+173.71
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata en vigore: 1° gennaio 201134
+Data dell’entrata en vigore: 1° gennaio 201135
 
-33
-34
+35
 
-RS 173.110
 DCF del 31 mar. 2010
 
 21
@@ -1518,24 +1507,24 @@ I
 Le leggi federali qui appresso sono abrogate:
 1.
 
-legge del 4 ottobre 200235 sul Tribunale penale federale;
+legge del 4 ottobre 200236 sul Tribunale penale federale;
 
 2.
 
-legge federale del 21 giugno 200236 sulle sedi del Tribunale penale federale
+legge federale del 21 giugno 200237 sulle sedi del Tribunale penale federale
 e del Tribunale amministrativo federale
 
 II
 Le leggi federali qui appresso sono modificate come segue:
-…37
+…38
 
-35
 36
 37
+38
 
 22
 
 [RU 2003 2133 2131 art. 3 3543 all. n. II 4 lett. c, 2006 1205 all. n. 4 2197 all. n. 14 4213
 n. I 2, 2010 1881 all. 1 n. II 4]
 [RU 2003 2163, 2005 4603 art. 5 n. 2]
-Le modifiche possono essere consultate alla RU 2010 3267.
+Le mod. possono essere consultate alla RU 2010 3267.
