@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Legge federale del 13 dicembre 2002 sull'Assemblea federale (Legge sul Parlamento, LParl)"
 short: "LParl"
 lang: "it"
-version: "2011-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20111101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20111101-it-pdf-a.pdf"
+version: "2011-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20111205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-510-20111205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’Assemblea federale
 171.10
 
 (Legge sul Parlamento, LParl)
-del 13 dicembre 2002 (Stato 1° novembre 2011)
+del 13 dicembre 2002 (Stato 5 dicembre 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 164 capoverso 1 lettera g della Costituzione federale1;
@@ -404,32 +404,63 @@ Immunità assoluta
 
 I parlamentari non possono essere chiamati a rispondere in giudizio per quanto da
 loro espresso nelle Camere e negli organi del Parlamento.
-Art. 17
+Art. 179
 
-Immunità relativa
+Immunità relativa: definizione e competenze
 
 1 Contro un parlamentare non può essere promosso alcun procedimento penale per
 
-un reato connesso con la sua condizione o attività ufficiale, se non con l’autorizzazione dell’Assemblea federale.
-2 La richiesta di soppressione dell’immunità è trattata dapprima dalla Camera cui
+un reato direttamente connesso con la sua condizione o attività ufficiale, se non con
+l’autorizzazione delle commissioni competenti di ambo le Camere. Il regolamento di
+ciascuna Camera designa la commissione competente.
+2 Se sembra giustificato dalle circostanze del caso, le commissioni competenti pos-
 
-appartiene il parlamentare indagato.
-3 Le Commissioni incaricate dell’esame preliminare danno al parlamentare indagato
+sono affidare alle autorità penali della Confederazione il perseguimento e il giudizio
+di un reato sottostante alla giurisdizione cantonale.
+3 L’Assemblea federale plenaria può eleggere un procuratore generale straordinario
 
-la possibilità di esprimersi.
-4 Se sembra giustificato dalle circostanze del caso, l’Assemblea federale può deferire
+della Confederazione.
+4 Le richieste manifestamente insostenibili possono essere direttamente liquidate, di
 
-al Tribunale federale il parlamentare indagato anche qualora si tratti di fattispecie
-sottostante alla giurisdizione cantonale. In questo caso l’Assemblea federale plenaria
-designa un procuratore pubblico straordinario della Confederazione.
+comune intesa, dai presidenti delle commissioni competenti.
+
+9
 
 6
 
+Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Richieste di soppressione
+dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
+
 Legge sul Parlamento
 
-Art. 18
+Art. 17a10
 
 171.10
+
+Immunità relativa: procedura
+
+1 La richiesta di soppressione dell’immunità è trattata dapprima dalla commissione
+
+competente della Camera cui appartiene il parlamentare indagato.
+2 Se le decisioni delle due commissioni circa l’entrata nel merito della richiesta o la
+
+soppressione dell’immunità divergono, si svolge una procedura di appianamento
+delle divergenze tra le commissioni. La seconda decisione di reiezione da parte di
+una commissione è definitiva.
+3 Le commissioni deliberano validamente alla presenza della maggioranza dei rispet-
+
+tivi membri. Il quorum deve essere espressamente accertato.
+4 Le commissioni sentono il parlamentare indagato. Questi non può farsi né rappre-
+
+sentare né accompagnare.
+5 La decisione delle commissioni è definitiva.
+6 Comunicata la sua decisione al parlamentare interessato, ciascuna commissione
+
+informa senza indugio l’opinione pubblica. Informa nel contempo per scritto i membri delle due Camere.
+7 Se è membro di una delle commissioni competenti, il parlamentare indagato si
+
+ricusa.
+Art. 18
 
 Soppressione del segreto postale e delle telecomunicazioni
 e autorizzazione di ulteriori provvedimenti investigativi
@@ -437,7 +468,7 @@ e autorizzazione di ulteriori provvedimenti investigativi
 1 Per
 
 togliere il segreto postale o il segreto delle telecomunicazioni a tenore
-dell’articolo 321ter del Codice penale9 è necessaria un’autorizzazione delle presidenze delle Camere se:
+dell’articolo 321ter del Codice penale11 è necessaria un’autorizzazione delle presidenze delle Camere se:
 a.
 
 si tratta di perseguire un reato commesso da un parlamentare;
@@ -452,8 +483,27 @@ mento dei fatti o per assicurare le prove, si rendano necessari altri provvedime
 investigativi o d’istruzione penale nei confronti di un parlamentare.
 3 Appena eseguiti i provvedimenti autorizzati dalle presidenze delle Camere, deve
 
-essere richiesta, per il procedimento penale, l’autorizzazione dell’Assemblea federale, salvo che la procedura venga sospesa.
-4 L’incarcerazione è inammissibile senza l’autorizzazione dell’Assemblea federale.
+essere richiesta, per il procedimento penale, l’autorizzazione delle commissioni
+competenti di ambo le Camere secondo l’articolo 17, salvo che la procedura venga
+sospesa.12
+
+10
+11
+12
+
+Introdotto dal n. I della LF del 17 giu. 2011 (Richieste di soppressione dell’immunità), in
+vigore dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
+RS 311.0
+Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Richieste di soppressione
+dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
+
+7
+
+171.10
+
+Assemblea federale
+
+4 L’incarcerazione è inammissibile senza l’autorizzazione delle commissioni competenti di ambo le Camere.13
 
 Art. 19
 
@@ -465,39 +515,28 @@ cessione dell’autorizzazione secondo l’articolo 18 richiede il consenso di a
 cinque membri.
 2 L’autorizzazione di togliere il segreto postale o il segreto delle telecomunicazioni
 può essere data soltanto se l’autorità competente approva l’ordine di effettuare la
-sorveglianza conformemente all’articolo 7 della legge federale del 6 ottobre 200010
+sorveglianza conformemente all’articolo 7 della legge federale del 6 ottobre 200014
 concernente la sorveglianza della corrispondenza postale e delle telecomunicazioni.
 
 Art. 20
 
 Garanzia di partecipazione alle sessioni
 
-1 Durante la sessione, nessun parlamentare può, senza il suo consenso o preventiva
+1 Durante la sessione, nessun parlamentare può, senza il suo consenso scritto o pre-
 
-autorizzazione della Camera cui appartiene, essere perseguito penalmente per crimini o delitti non connessi alla sua condizione o attività ufficiale.
+ventiva autorizzazione della commissione competente della Camera cui appartiene,
+essere perseguito penalmente per crimini o delitti non direttamente connessi con la
+sua condizione o attività ufficiale. Il regolamento di ciascuna Camera designa la
+commissione competente.15
 2 Rimane salvo l’arresto preventivo in caso di pericolo di fuga o, se si tratta di cri-
 
 mine, in caso di flagrante reato. Entro 24 ore, l’autorità che ha ordinato l’arresto
-deve chiedere direttamente il beneplacito della Camera interessata, salvo che il
-parlamentare in causa non lo dia egli stesso per scritto.
+deve chiedere direttamente il beneplacito della commissione competente della Camera cui appartiene il parlamentare in causa, salvo che questi non lo dia egli stesso
+per scritto.16
 3 Il parlamentare che, all’apertura di una sessione, risulta già oggetto di un procedi-
 
-mento penale per un reato menzionato nei capoversi 1 o 2 può domandare alla
-Camera cui appartiene che vengano sospesi sia l’arresto sia le citazioni ad udienze.
-La domanda non ha effetto sospensivo.
-
-9
-10
-
-RS 311.0
-RS 780.1
-
-7
-
-171.10
-
-Assemblea federale
-
+mento penale per un reato menzionato nei capoversi 1 o 2 può domandare alla commissione competente della Camera cui appartiene che vengano sospesi sia l’arresto
+sia le citazioni ad udienze. La domanda non ha effetto sospensivo.17
 4 Il diritto di partecipare alle sessioni non può essere invocato quando si tratta di una
 pena detentiva pronunciata con sentenza passata in giudicato la cui esecuzione è
 stata ordinata già prima della sessione.
@@ -509,11 +548,33 @@ Contestazione circa la necessità dell’autorizzazione
 Se la necessità dell’autorizzazione secondo gli articoli 17–20 è controversa, la
 decisione spetta all’organo competente per l’autorizzazione medesima.
 
-Capitolo 4:11 Responsabilità per danni
+13
+14
+15
+16
+17
+
+8
+
+Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Richieste di soppressione
+dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
+RS 780.1
+Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Richieste di soppressione
+dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
+Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Richieste di soppressione
+dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
+Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Richieste di soppressione
+dell’immunità), in vigore dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
+
+Legge sul Parlamento
+
+171.10
+
+Capitolo 4:18 Responsabilità per danni
 Art. 21a
 1 La responsabilità patrimoniale dei parlamentari nell’esercizio delle loro funzioni è
 
-disciplinata dalla legge del 14 marzo 195812 sulla responsabilità.
+disciplinata dalla legge del 14 marzo 195819 sulla responsabilità.
 2 In merito alla responsabilità dei parlamentari secondo gli articoli 7 e 8 della legge
 
 del 14 marzo 1958 sulla responsabilità decide la Delegazione amministrativa.
@@ -546,20 +607,7 @@ Modifiche della Costituzione federale
 
 L’Assemblea federale sottopone le modifiche della Costituzione federale al voto del
 Popolo e dei Cantoni sotto forma di decreto federale.
-11
-12
-
-8
-
-Introdotto dal n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
-in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
-RS 170.32
-
-Legge sul Parlamento
-
 Art. 24
-
-171.10
 
 Partecipazione alla politica estera
 
@@ -571,6 +619,19 @@ politica estera.
 
 autorizzato a concluderli autonomamente in virtù di una legge federale o di un
 trattato internazionale da essa approvato.
+18
+19
+
+Introdotto dal n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
+in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
+RS 170.32
+
+9
+
+171.10
+
+Assemblea federale
+
 3 Approva mediante decreto federale i trattati internazionali sottostanti al referen-
 
 dum. Approva gli altri trattati internazionali mediante decreto federale semplice.
@@ -583,11 +644,13 @@ Finanze
 
 1 L’Assemblea federale stabilisce le spese e le uscite per investimenti nel preventivo
 
-e nelle relative aggiunte.13 Approva il consuntivo.
+e nelle relative aggiunte.20 Stanzia ed eventualmente rinnova crediti d’impegno e
+limiti di spesa nel preventivo e nelle relative aggiunte ovvero mediante decreti
+speciali. Approva il consuntivo.
 2 A tal fine si avvale della forma del decreto federale semplice.
 3 Nei decreti di stanziamento, l’Assemblea federale specifica lo scopo e l’ammontare
 
-dei crediti. Vi può inoltre precisare le condizioni quadro d’impiego, i tempi d’attuazione del progetto e le modalità di resoconto da parte del Consiglio federale.14
+dei crediti. Vi può inoltre precisare le condizioni quadro d’impiego, i tempi d’attuazione del progetto e le modalità di resoconto da parte del Consiglio federale.21
 Art. 26
 
 Alta vigilanza
@@ -596,15 +659,10 @@ Alta vigilanza
 
 e dell’Amministrazione federale, dei tribunali della Confederazione, dell’autorità di
 vigilanza sul Ministero pubblico della Confederazione, del Ministero pubblico della
-Confederazione e di altri enti incaricati di compiti federali.15
+Confederazione e di altri enti incaricati di compiti federali.22
 2 Esercita l’alta vigilanza sulla gestione finanziaria nell’ambito dell’articolo 8 della
-legge federale del 28 giugno 196716 sul controllo federale delle finanze.
+legge federale del 28 giugno 196723 sul controllo federale delle finanze.
 3 L’Assemblea federale esercita l’alta vigilanza attenendosi ai seguenti criteri:
-
-13
-14
-15
-16
 
 a.
 
@@ -626,6 +684,18 @@ e.
 
 economicità.
 
+4 L’alta vigilanza non include la competenza di abrogare o modificare decisioni. È
+
+escluso il controllo di merito delle decisioni giudiziarie e delle decisioni del Ministero pubblico della Confederazione.24
+
+20
+21
+22
+23
+24
+
+10
+
 Nuovo testo giusta l’art. 65 n. 1 della LF del 7 ott. 2005 sulle finanze della
 Confederazione, in vigore dal 1° mag. 2006 (RU 2006 1275; FF 2005 5).
 Introdotto dall’art. 65 n. 1 della LF del 7 ott. 2005 sulle finanze della Confederazione,
@@ -633,17 +703,14 @@ in vigore dal 1° mag. 2006 (RU 2006 1275; FF 2005 5).
 Nuovo testo giusta il n. II 2 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
 autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
 RS 614.0
+Nuovo testo del per. giusta il n. II 2 dell’all. alla L del 19 mar. 2010 sull’organizzazione
+delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
 
-9
+Legge sul Parlamento
+
+Art. 27
 
 171.10
-
-Assemblea federale
-
-4 L’alta vigilanza non include la competenza di abrogare o modificare decisioni. È
-
-escluso il controllo di merito delle decisioni giudiziarie e delle decisioni del Ministero pubblico della Confederazione.17
-Art. 27
 
 Verifica dell’efficacia
 
@@ -709,16 +776,12 @@ Art. 30
 Altri compiti
 
 L’Assemblea federale adempie gli altri compiti che le sono attribuiti dalla Costituzione federale e dalla legislazione federale.
-17
 
-10
-
-Nuovo testo del per. giusta il n. II 2 dell’all. alla L del 19 mar. 2010 sull’organizzazione
-delle autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-
-Legge sul Parlamento
+11
 
 171.10
+
+Assemblea federale
 
 Titolo quarto: Organizzazione dell’Assemblea federale
 Capitolo 1: Disposizioni generali
@@ -791,16 +854,16 @@ Uffici delle Camere
 1 Ciascuna Camera designa un Ufficio per la propria direzione e per altre incomben-
 
 ze interne.
-2 L’Ufficio di ciascuna Camera consta della presidenza della medesima e di altri
 
-membri designati dai regolamenti delle Camere.
+12
 
-11
+Legge sul Parlamento
 
 171.10
 
-Assemblea federale
+2 L’Ufficio di ciascuna Camera consta della presidenza della medesima e di altri
 
+membri designati dai regolamenti delle Camere.
 3 I diritti e i doveri che la presente legge assegna alle commissioni valgono anche
 
 per gli Uffici.
@@ -864,11 +927,11 @@ membro in veste di delegato. Si costituisce da sé.
 strazione parlamentare.
 3 Le sue decisioni sono prese a maggioranza dei membri votanti.
 
-12
-
-Legge sul Parlamento
+13
 
 171.10
+
+Assemblea federale
 
 Capitolo 3: Assemblea federale plenaria
 Art. 39
@@ -905,7 +968,7 @@ corredato di proposta.
 
 prendere visione delle domande nonché degli atti istruttori, giudiziari ed
 esecutivi.
-Art. 40a18
+Art. 40a25
 
 Commissione giudiziaria
 
@@ -922,15 +985,17 @@ dei membri dell’autorità di vigilanza sul Ministero pubblico della Confederaz
 
 c.
 
-del procuratore generale della Confederazione e dei sostituti procuratori generali della Confederazione.19
+del procuratore generale della Confederazione e dei sostituti procuratori generali della Confederazione.26
 
 2 Mette a pubblico concorso i posti di giudice vacanti e i posti di procuratore gene-
 
 rale della Confederazione e dei sostituti procuratori generali della Confederazione.
-Nel bando di concorso è indicato il grado di occupazione, per quanto la legge consenta l’esercizio a tempo parziale della funzione.20
-18
-19
-20
+Nel bando di concorso è indicato il grado di occupazione, per quanto la legge consenta l’esercizio a tempo parziale della funzione.27
+25
+26
+27
+
+14
 
 Introdotto dal n. II della LF del 13 dic. 2002, in vigore dal 1° ago. 2003 (RU 2003 2119;
 FF 2001 3764, 2002 1073).
@@ -939,23 +1004,21 @@ autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
 Nuovo testo giusta il n. II 2 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
 autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
 
-13
+Legge sul Parlamento
 
 171.10
-
-Assemblea federale
 
 3 La Commissione giudiziaria sottopone all’Assemblea federale plenaria le proprie
 
 proposte di elezione e di destituzione.
 4 Stabilisce in dettaglio il rapporto di lavoro dei giudici, del procuratore generale
 
-della Confederazione e dei sostituti procuratori generali della Confederazione.21
+della Confederazione e dei sostituti procuratori generali della Confederazione.28
 5 In seno alla Commissione, ogni gruppo ha diritto ad almeno un seggio.
 6 Le Commissioni della gestione e la Delegazione delle finanze comunicano alla
 
 Commissione giudiziaria i loro accertamenti che mettono seriamente in dubbio
-l’idoneità professionale o personale dei giudici, del procuratore generale della Confederazione e dei sostituti procuratori generali della Confederazione.22
+l’idoneità professionale o personale dei giudici, del procuratore generale della Confederazione e dei sostituti procuratori generali della Confederazione.29
 Art. 41
 
 Procedura nell’Assemblea federale plenaria
@@ -996,19 +1059,19 @@ dell’Assemblea federale plenaria sono nominate dalla Conferenza di coordinamen
 sempre che la legge non preveda altrimenti. Il presidente e il vicepresidente non
 possono appartenere alla stessa Camera.
 
-21
-22
-
-14
+28
+29
 
 Nuovo testo giusta il n. II 2 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
 autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
 Nuovo testo giusta il n. II 2 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
 autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
 
-Legge sul Parlamento
+15
 
 171.10
+
+Assemblea federale
 
 3 La composizione delle commissioni e l’assegnazione delle presidenze si impronta-
 
@@ -1039,7 +1102,7 @@ d.
 
 elaborano proposte nei loro settori di competenza;
 
-e.23 provvedono al controllo dell’efficacia nei settori di loro competenza. Sottopongono proposte agli organi competenti dell’Assemblea federale o conferiscono mandati al Consiglio federale;
+e.30 provvedono al controllo dell’efficacia nei settori di loro competenza. Sottopongono proposte agli organi competenti dell’Assemblea federale o conferiscono mandati al Consiglio federale;
 f.
 
 tengono conto dei risultati dei controlli dell’efficacia.
@@ -1082,16 +1145,16 @@ Procedura nelle commissioni
 commissioni si applicano le norme procedurali della rispettiva Camera,
 sempre che la legge o i regolamenti delle Camere non prevedano altrimenti.
 
-23
+30
+
+16
 
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 
-15
+Legge sul Parlamento
 
 171.10
-
-Assemblea federale
 
 2 Le decisioni delle commissioni congiunte richiedono l’approvazione della maggio-
 
@@ -1128,7 +1191,7 @@ congiuntamente all’esame preliminare del rapporto di gestione e del consuntivo
 4 In caso di affari intersettoriali, altre commissioni possono presentare rapporti alle
 
 commissioni incaricate dell’esame preliminare.
-5 …24
+5 …31
 
 Sezione 2: Commissioni delle finanze
 Art. 50
@@ -1142,33 +1205,32 @@ l’alta vigilanza sull’intera gestione finanziaria secondo l’articolo 26 ca
 sempre che la legge non preveda altrimenti.
 2 In merito ai disegni di atti legislativi che rivestono importanza sotto il profilo della
 
-politica finanziaria possono presentare rapporti alle commissioni incaricate dell’esame preliminare. Tali disegni possono essere loro sottoposti per corapporto o attribuiti per esame preliminare.25
-24
-25
-
-16
+politica finanziaria possono presentare rapporti alle commissioni incaricate dell’esame preliminare. Tali disegni possono essere loro sottoposti per corapporto o attribuiti per esame preliminare.32
+31
+32
 
 Abrogato dal n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
 con effetto dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 
-Legge sul Parlamento
-
-Art. 51
+17
 
 171.10
+Art. 51
+
+Assemblea federale
 
 Delegazione delle finanze
 
 1 Le Commissioni delle finanze nominano al proprio interno tre membri ciascuna
 
 quali membri della Delegazione delle finanze (DelFin) e un supplente permanente
-per ogni membro. La Delegazione si costituisce da sé.26
+per ogni membro. La Delegazione si costituisce da sé.33
 2 La Delegazione delle finanze è incaricata dell’esame di dettaglio e della sorveglianza dell’intera gestione finanziaria.
 3 Le relazioni della Delegazione delle finanze con il Controllo federale delle finanze
 
-sono rette dagli articoli 14, 15 e 18 della legge federale del 28 giugno 196727 sul
+sono rette dagli articoli 14, 15 e 18 della legge federale del 28 giugno 196734 sul
 controllo federale delle finanze.
 4 La Delegazione delle finanze fa rapporto alla Commissione delle finanze, corre-
 
@@ -1198,15 +1260,17 @@ Delegazione delle Commissioni della gestione
 quali membri della Delegazione della gestione (DelCG). La Delegazione si costituisce da sé.
 2 La Delegazione sorveglia l’attività nel settore della protezione dello Stato e dei
 servizi delle attività informative ed esamina l’azione dello Stato nei settori che
-devono rimanere segreti poiché la loro conoscenza da parte di persone non autorizzate può causare un grave danno agli interessi nazionali.28
+devono rimanere segreti poiché la loro conoscenza da parte di persone non autorizzate può causare un grave danno agli interessi nazionali.35
 3 Svolge gli altri incarichi speciali che le sono conferiti da una Commissione della
 
 gestione.
 
-26
+33
 
-27
-28
+34
+35
+
+18
 
 Nuovo testo giusta il n. I 2 della LF del 17 dic. 2010 concernente la salvaguardia della
 democrazia, dello Stato di diritto e della capacità di agire in situazioni straordinarie,
@@ -1216,29 +1280,27 @@ Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Precisazione dei diritti
 d’informazione delle commissioni di vigilanza), in vigore dal 1° nov. 2011
 (RU 2011 4537; FF 2011 1683 1705).
 
-17
+Legge sul Parlamento
 
 171.10
-
-Assemblea federale
 
 3bis Il Consiglio federale informa la Delegazione al più tardi 24 ore dopo avere
 
 emanato una decisione a salvaguardia degli interessi del Paese o della sicurezza
-interna o esterna.29
+interna o esterna.36
 4 La
 
 Delegazione presenta alle Commissioni della gestione un proprio rapporto
-corredato di proposte.30
+corredato di proposte.37
 
 5 Decide a maggioranza dei membri votanti.
 
 Sezione 4:
-Relazione alla Camera31
-Art. 5432
+Relazione alla Camera38
+Art. 5439
 Art. 55
 
-…33
+…40
 
 Le Commissioni delle finanze e della gestione riferiscono una volta all’anno alla
 propria Camera sui risultati principali dei loro lavori.
@@ -1265,15 +1327,13 @@ Compiti e procedura
 
 versione definitiva per la votazione finale.
 
-29
+36
 
-30
+37
 
-31
-32
-33
-
-18
+38
+39
+40
 
 Introdotto dal n. I 2 della LF del 17 dic. 2010 concernente la salvaguardia della
 democrazia, dello Stato di diritto e della capacità di agire in situazioni straordinarie,
@@ -1288,9 +1348,11 @@ con effetto dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 Abrogata dal n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
 con effetto dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 
-Legge sul Parlamento
+19
 
 171.10
+
+Assemblea federale
 
 2 Provvede affinché i testi siano chiari e concisi e si assicura che siano conformi alla
 
@@ -1341,11 +1403,11 @@ analogo orientamento politico.
 3 Un gruppo può essere costituito se vi aderiscono almeno cinque membri di una
 
 Camera.
-19
+20
+
+Legge sul Parlamento
 
 171.10
-
-Assemblea federale
 
 4 I gruppi annunciano al Segretario generale dell’Assemblea federale la loro costitu-
 
@@ -1362,7 +1424,7 @@ Compiti e diritti
 parlamentari e sottostanno al segreto d’ufficio giusta l’articolo 8.
 5 I gruppi ricevono un contributo a copertura delle spese di segreteria. I particolari
 
-sono disciplinati dalla legge del 18 marzo 198834 sulle indennità parlamentari.
+sono disciplinati dalla legge del 18 marzo 198841 sulle indennità parlamentari.
 
 Capitolo 6: Intergruppi parlamentari
 Art. 63
@@ -1386,9 +1448,7 @@ Compiti dei Servizi del Parlamento
 suoi compiti.
 2 Essi:
 
-34
-
-20
+41
 
 a.
 
@@ -1405,11 +1465,12 @@ gestiscono un centro di documentazione e offrono servizi nel settore della
 documentazione e delle tecnologie dell’informazione;
 RS 171.21
 
-Legge sul Parlamento
-
-d.
+21
 
 171.10
+d.
+
+Assemblea federale
 
 prestano consulenza ai parlamentari, in particolare alle presidenze delle Camere e alle commissioni, in questioni tecniche e procedurali;
 
@@ -1474,11 +1535,11 @@ negli altri locali dell’Assemblea federale e dei Servizi del Parlamento, dalla
 
 ra ciascuna che, per una durata determinata, autorizza ad accedere alle parti non
 
-21
+22
+
+Legge sul Parlamento
 
 171.10
-
-Assemblea federale
 
 aperte al pubblico del Palazzo del Parlamento. I nomi e le funzioni di queste persone
 devono essere iscritti in un registro pubblicamente consultabile.
@@ -1553,13 +1614,12 @@ la Cancelleria federale.
 3 Gli altri oggetti in deliberazione sono iscritti nel ruolo in ambo le Camere quando
 
 sono depositati presso l’Assemblea federale.
-22
-
-Legge sul Parlamento
-
-Art. 73
+23
 
 171.10
+Art. 73
+
+Assemblea federale
 
 Ritiro di oggetti in deliberazione
 
@@ -1586,7 +1646,7 @@ disegno di atto legislativo (dibattito di entrata in materia).
 
 porti di gestione, consuntivi, reclami sollevati contro trattati intercantonali o contro
 trattati conclusi dai Cantoni con l’estero, conferimento della garanzia a costituzioni
-cantonali e programma di legislatura.35
+cantonali e programma di legislatura.42
 4 Terminata la prima deliberazione di dettaglio, nella Camera si procede alla vota-
 
 zione sul complesso. Non vi è votazione sul complesso se l’entrata in materia è
@@ -1617,16 +1677,16 @@ Proposte
 
 incaricata dell’esame preliminare in merito a un oggetto in deliberazione. Può proporre alla commissione competente di presentare un’iniziativa o un intervento parlamentare.
 
-35
+42
+
+24
 
 Nuovo testo giusta il n. I della LF del 22 giu. 2007 (Programma di legislatura), in vigore
 dal 1° dic. 2007 (RU 2007 5231; FF 2006 1715 1735).
 
-23
+Legge sul Parlamento
 
 171.10
-
-Assemblea federale
 
 2 Di norma, le proposte concernenti la procedura (mozioni d’ordine) devono essere
 
@@ -1681,13 +1741,12 @@ sulle proposte dei parlamentari, poi su quelle delle minoranze di commissione ed
 infine su quella del Consiglio federale. L’esito dell’ultima votazione è contrapposto
 alla proposta della maggioranza della commissione.
 
-24
-
-Legge sul Parlamento
-
-Art. 80
+25
 
 171.10
+Art. 80
+
+Assemblea federale
 
 Voto del presidente
 
@@ -1739,16 +1798,16 @@ Iter cronologico della trattazione nelle Camere
 1 I disegni di modifiche costituzionali e di leggi federali non urgenti sono di regola
 
 discussi per la prima volta dalle due Camere in sessioni distinte.
-2 Su proposta del Consiglio federale o di una commissione la Conferenza di coordi-
 
-namento può decidere che un oggetto in deliberazione secondo il capoverso 1 venga
+26
 
-25
+Legge sul Parlamento
 
 171.10
 
-Assemblea federale
+2 Su proposta del Consiglio federale o di una commissione la Conferenza di coordi-
 
+namento può decidere che un oggetto in deliberazione secondo il capoverso 1 venga
 eccezionalmente discusso per la prima volta in ambo le Camere nella stessa sessione.
 Art. 86
 
@@ -1764,7 +1823,7 @@ disegni di atti legislativi, ognuno di essi può essere trasmesso alla seconda C
 dopo la rispettiva votazione sul complesso.
 4 Il decreto federale concernente un controprogetto a un’iniziativa popolare è tra-
 
-smesso all’altra Camera insieme al decreto concernente l’iniziativa in questione.36
+smesso all’altra Camera insieme al decreto concernente l’iniziativa in questione.43
 Art. 87
 
 Rinvio e sospensione della procedura
@@ -1795,16 +1854,16 @@ disposizioni dell’intero disegno di atto legislativo.
 del disegno di atto legislativo e se la Camera che ha respinto la suddivisione conferma la propria decisione, il disegno è trasmesso alla seconda Camera soltanto dopo
 la votazione sul complesso.
 
-36
-
-26
+43
 
 Introdotto dal n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
 in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 
-Legge sul Parlamento
+27
 
 171.10
+
+Assemblea federale
 
 Sezione 2: Divergenze tra le Camere
 Art. 89
@@ -1865,11 +1924,11 @@ Trattazione della proposta di conciliazione nelle Camere
 
 sempre che questa abbia approvato la proposta nel complesso, all’altra Camera.
 
-27
+28
+
+Legge sul Parlamento
 
 171.10
-
-Assemblea federale
 
 2 Se la proposta di conciliazione è respinta da una Camera, l’intero disegno è tolto
 
@@ -1882,7 +1941,7 @@ e di crediti aggiuntivi
 Se per il decreto federale sul preventivo della Confederazione o su un’aggiunta al
 medesimo viene respinta una proposta di conciliazione, prevale la decisione della
 terza deliberazione che prevede l’importo più basso.
-Art. 94a37
+Art. 94a44
 
 Appianamento delle divergenze in materia di programma
 di legislatura
@@ -1926,12 +1985,11 @@ f.
 
 la clausola d’urgenza;
 
-g.38 la decisione di dar seguito o meno a un’iniziativa cantonale;
+g.45 la decisione di dar seguito o meno a un’iniziativa cantonale;
 
-37
-38
-
-28
+44
+45
+46
 
 h.
 
@@ -1939,21 +1997,24 @@ l’approvazione di ordinanze del Consiglio federale;
 
 i.
 
-la soppressione dell’immunità;
+…46
 
 j.
 
 il mantenimento di un oggetto in deliberazione di cui è stato proposto lo
 stralcio dal ruolo.
-
 Introdotto dal n. I della LF del 22 giu. 2007 (Programma di legislatura), in vigore dal
 1° dic. 2007 (RU 2007 5231; FF 2006 1715 1735).
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
+Abrogata dal n. I della LF del 17 giu. 2011 (Richieste di soppressione dell’immunità), con
+effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
 
-Legge sul Parlamento
+29
 
 171.10
+
+Assemblea federale
 
 Capitolo 3: Procedura in caso di iniziative popolari
 Sezione 1:
@@ -1985,7 +2046,7 @@ il disegno di decreto federale per la revisione parziale della Costituzione fede
 
 disegno di decreto federale concernente un controprogetto oppure un disegno di atto
 legislativo strettamente connesso all’iniziativa popolare, il termine è prorogato a
-diciotto mesi.39
+diciotto mesi.47
 3 L’Assemblea federale può incominciare a deliberare anche prima che il Consiglio
 
 federale presenti messaggio e disegno.
@@ -2002,19 +2063,19 @@ federale.
 stessa divergono e se la Camera che si è pronunciata per la validità conferma la sua
 decisione, l’iniziativa o la sua parte controversa è ritenuta valida.
 
-39
+47
+
+30
 
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665). Vedi
 anche la disp. trans. della mod. del 3 ott. 2008 all’art. 173.
 
-29
-
-171.10
-
-Assemblea federale
+Legge sul Parlamento
 
 Art. 99
+
+171.10
 
 Non modificabilità del testo delle iniziative popolari
 
@@ -2027,7 +2088,7 @@ Art. 100
 Raccomandazione di voto
 
 Entro trenta mesi dal deposito di un’iniziativa presentata in forma di progetto elaborato, l’Assemblea federale decide se raccomandarne al Popolo e ai Cantoni l’accettazione o il rifiuto.
-Art. 10140
+Art. 10148
 
 Controprogetto
 
@@ -2044,7 +2105,7 @@ più tardi otto giorni prima della fine della sessione precedente la scadenza de
 votazione finale, la conferenza di conciliazione propone una raccomandazione di
 voto da inserire nel decreto federale concernente l’iniziativa. Non è in tal caso più
 possibile proporre un controprogetto.
-Art. 10241
+Art. 10249
 
 Procedura decisionale per la raccomandazione di voto e
 il controprogetto
@@ -2064,19 +2125,19 @@ raccomandare di accettare sia l’iniziativa che il controprogetto.
 
 di dare la preferenza al controprogetto in risposta alla domanda risolutiva.
 
-40
-41
-
-30
+48
+49
 
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 
-Legge sul Parlamento
+31
 
 171.10
+
+Assemblea federale
 
 c. Iniziativa popolare generica
 Art. 103
@@ -2113,7 +2174,7 @@ Proroga dei termini
 
 tivo strettamente connesso all’iniziativa, l’Assemblea federale può prorogare di un
 anno il termine di trattazione.
-1bis Se un disegno di atto legislativo elaborato sotto forma di legge federale e strettamente connesso all’iniziativa popolare è in procedura di appianamento delle divergenze, l’Assemblea federale può prorogare di un ulteriore anno al massimo il termine di trattazione.42
+1bis Se un disegno di atto legislativo elaborato sotto forma di legge federale e strettamente connesso all’iniziativa popolare è in procedura di appianamento delle divergenze, l’Assemblea federale può prorogare di un ulteriore anno al massimo il termine di trattazione.50
 2 Se le decisioni delle Camere in merito alla proroga del termine divergono, la
 
 proroga è considerata non riuscita.
@@ -2124,16 +2185,16 @@ Decadenza dei termini
 Se una decisione concorde delle Camere non è conseguita entro il termine legale, il
 Consiglio federale indice la votazione popolare.
 
-42
+50
+
+32
 
 Introdotto dal n. II della LF del 25 set. 2009 (Ritiro condizionato di un’iniziativa
 popolare), in vigore dal 1° feb. 2010 (RU 2010 271; FF 2009 3019 3037).
 
-31
+Legge sul Parlamento
 
 171.10
-
-Assemblea federale
 
 Capitolo 4: Procedura in caso di iniziative parlamentari
 Art. 107
@@ -2164,7 +2225,7 @@ approva la proposta dalla commissione, l’iniziativa è liquidata.
 sione richiede il consenso della commissione competente della seconda Camera.
 Questa commissione invita la commissione della prima Camera a far difendere la
 sua decisione da una delegazione. Se questa commissione non dà il proprio consenso, la decisione di dare seguito all’iniziativa richiede l’approvazione delle due Camere. Se la seconda Camera non dà il proprio consenso, l’iniziativa è considerata
-definitivamente respinta.43
+definitivamente respinta.51
 4 Se non è membro della commissione, l’autore dell’iniziativa ha il diritto di parteci-
 
 pare con voto consultivo alle sedute della commissione della propria Camera incaricata dell’esame preliminare.
@@ -2172,7 +2233,7 @@ pare con voto consultivo alle sedute della commissione della propria Camera inca
 
 tare la riprende nella prima settimana della sessione successiva, l’iniziativa è tolta
 dal ruolo senza decisione della Camera, salvo che la commissione non le abbia già
-dato seguito.44
+dato seguito.52
 Art. 110
 
 Oggetto dell’esame preliminare
@@ -2181,19 +2242,19 @@ Oggetto dell’esame preliminare
 
 linea di principio si ritiene necessario disciplinare la materia e se l’ulteriore iter
 parlamentare è ritenuto appropriato.
-43
-44
-
-32
+51
+52
 
 Per. introdotto dal n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
 in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 Introdotto dal n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
 in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 
-Legge sul Parlamento
+33
 
 171.10
+
+Assemblea federale
 
 2 L’iter di un’iniziativa parlamentare è considerato appropriato segnatamente se:
 
@@ -2238,7 +2299,7 @@ per ottenere tutte le informazioni giuridiche e tecniche necessarie per l’elab
 di un progetto di atto legislativo.
 2 Pone in consultazione il progetto preliminare e il relativo rapporto esplicativo
 
-secondo le disposizioni della legge del 18 marzo 200545 sulla consultazione.46
+secondo le disposizioni della legge del 18 marzo 200553 sulla consultazione.54
 3 Trasmette il suo rapporto e il suo progetto di atto legislativo che sottopone alla
 
 Camera simultaneamente al Consiglio federale, invitandolo ad esprimere il proprio
@@ -2253,18 +2314,18 @@ Proroga dei termini e stralcio dal ruolo
 1 Se la commissione non presenta entro due anni il proprio progetto di atto legislati-
 
 vo, la Camera, su proposta della commissione stessa o dell’Ufficio, decide se prorogare il termine o togliere dal ruolo l’iniziativa.
-45
-46
+53
+54
+
+34
 
 RS 172.061
 Nuovo testo giusta l’art. 12 n. 1 della L del 18 mar. 2005 sulla consultazione, in vigore
 dal 1° set. 2005 (RU 2005 4099; FF 2004 453).
 
-33
+Legge sul Parlamento
 
 171.10
-
-Assemblea federale
 
 2 La commissione può proporre alla Camera di togliere dal ruolo l’iniziativa se:
 
@@ -2319,11 +2380,11 @@ prima trattazione conformemente all’articolo 84.
 dal ruolo di un’iniziativa richiede il consenso dell’altra Camera. Vi è stralcio dal
 ruolo anche quando la Camera prioritaria decide di non entrare in materia sul progetto della commissione o lo respinge nella votazione sul complesso.
 
-34
-
-Legge sul Parlamento
+35
 
 171.10
+
+Assemblea federale
 
 Capitolo 6: Procedura in caso di interventi parlamentari
 Sezione 1: Disposizioni generali
@@ -2371,8 +2432,8 @@ nonché, durante la sessione, da un gruppo o da un parlamentare.
 e votati separatamente.
 3 Il testo di un intervento depositato non può più essere modificato; è fatto salvo
 
-l’articolo 121 capoverso 3 lettera b.47
-4 …48
+l’articolo 121 capoverso 3 lettera b.55
+4 …56
 5 Un intervento di un parlamentare o di un gruppo parlamentare è tolto dal ruolo
 
 senza decisione della Camera se:
@@ -2383,13 +2444,15 @@ la Camera non lo ha trattato definitivamente entro due anni dalla sua presentazi
 b.
 
 il suo autore non fa più parte della Camera e nessun altro parlamentare lo
-riprende nella prima settimana della sessione successiva.49
+riprende nella prima settimana della sessione successiva.57
 
-6 …50
-47
-48
-49
-50
+6 …58
+55
+56
+57
+58
+
+36
 
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
@@ -2400,11 +2463,9 @@ modifiche), in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 Abrogato dal n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
 con effetto dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 
-35
+Legge sul Parlamento
 
 171.10
-
-Assemblea federale
 
 Sezione 2: Mozione
 Art. 120
@@ -2420,7 +2481,7 @@ provvede direttamente o sottopone all’Assemblea federale un disegno di atto le
 3 La mozione è inammissibile se si intende influire su una decisione amministrativa
 
 o una decisione su ricorso da prendere in una procedura disciplinata dalla legge.
-Art. 12151
+Art. 12159
 
 Trattazione nelle Camere
 
@@ -2460,16 +2521,14 @@ b.
 se si tratta di una mozione di commissione e una mozione di commissione di
 ugual tenore è accolta dalla seconda Camera.
 
-Art. 12252
+Art. 12260
 
 Trattazione delle mozioni accolte
 
 1 Se una mozione non è ancora adempiuta dopo due anni, il Consiglio federale rife-
 
-risce annualmente all’Assemblea federale su quanto ha intrapreso per l’adempi51
-52
-
-36
+risce annualmente all’Assemblea federale su quanto ha intrapreso per l’adempi59
+60
 
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
@@ -2477,9 +2536,11 @@ Nuovo testo giusta il n. I della LF del 5 ott. 2007 (Effetto vincolante della mo
 vigore dal 26 mag. 2008 (RU 2008 2113; FF 2007 1359 1969). Vedi anche la disp. trans.
 della mod. del 5 ott. 2007.
 
-Legge sul Parlamento
+37
 
 171.10
+
+Assemblea federale
 
 mento del mandato e su come intenda adempierlo. Questo rapporto è trasmesso alle
 commissioni competenti.
@@ -2527,23 +2588,23 @@ Procedura
 entro l’inizio della sessione ordinaria successiva alla sua presentazione. Se si tratta
 di un postulato di commissione presentato meno di un mese prima dell’inizio della
 sessione ordinaria seguente, si pronuncia pro o contro il postulato al più tardi entro
-l’inizio della sessione successiva.53
+l’inizio della sessione successiva.61
 2 Il postulato è accolto se una Camera lo approva.
 3 Il Consiglio federale adempie un postulato riferendone in un rapporto speciale, nel
 
 rapporto di gestione o in un messaggio a sostegno di un disegno di atto legislativo
 dell’Assemblea federale.
 
-53
+61
+
+38
 
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 
-37
+Legge sul Parlamento
 
 171.10
-
-Assemblea federale
 
 4 Se un postulato non è ancora adempiuto dopo due anni, il Consiglio federale riferi-
 
@@ -2568,9 +2629,9 @@ nella Camera o se quest’ultima ha rifiutato la discussione.
 Consiglio federale.
 
 Capitolo 7:
-Procedura in caso di petizioni e di domande concernenti la gestione54
-Sezione 1: Petizioni55
-Art. 12656
+Procedura in caso di petizioni e di domande concernenti la gestione62
+Sezione 1: Petizioni63
+Art. 12664
 
 Disposizioni generali
 
@@ -2583,14 +2644,10 @@ razione già pendente dinanzi all’Assemblea federale, la commissione riferisce
 Camera sulla petizione nell’ambito della trattazione di tale oggetto. La commissione
 decide se presentare una proposta relativa all’oggetto in deliberazione. La petizione
 è tolta dal ruolo senza decisione della Camera quando l’oggetto è liquidato.
-3 Al termine della trattazione della petizione, i Servizi del Parlamento informano i
-petenti del modo in cui è stato tenuto conto della loro richiesta.
 
-54
-55
-56
-
-38
+62
+63
+64
 
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
@@ -2599,10 +2656,14 @@ in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 
-Legge sul Parlamento
+39
 
 171.10
 
+Assemblea federale
+
+3 Al termine della trattazione della petizione, i Servizi del Parlamento informano i
+petenti del modo in cui è stato tenuto conto della loro richiesta.
 4 I presidenti delle commissioni incaricate dell’esame preliminare possono rispon-
 
 dere direttamente alle petizioni:
@@ -2615,13 +2676,13 @@ b.
 
 dal contenuto manifestamente fuorviante, querulomane o offensivo.
 
-Art. 12757
+Art. 12765
 
 Decisione della commissione di dare seguito alla petizione
 
 Se dà seguito alla petizione, la commissione recepisce in un’iniziativa parlamentare
 o un intervento quanto chiesto nella petizione.
-Art. 12858
+Art. 12866
 
 Proposta della commissione di non dare seguito alla petizione
 
@@ -2644,16 +2705,18 @@ ritiene adempiuto quanto chiesto nella petizione.
 
 Camera rinvia la petizione alla commissione incaricandola di recepire in un’iniziativa parlamentare o un intervento quanto chiesto nella petizione.
 
-Sezione 2: Domande concernenti la gestione59
+Sezione 2: Domande concernenti la gestione67
 Art. 129
 Le domande concernenti la gestione generale o finanziaria del Consiglio federale,
 dell’Amministrazione federale, dei Tribunali federali e di altri enti incaricati di
 compiti federali sono trasmesse per risposta diretta alle Commissioni della gestione
 o delle finanze.
 
-57
-58
-59
+65
+66
+67
+
+40
 
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
@@ -2662,13 +2725,11 @@ modifiche), in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 Introdotta dal n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
 in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 
-39
+Legge sul Parlamento
 
 171.10
 
-Assemblea federale
-
-Capitolo 8:60
+Capitolo 8:68
 Procedura in caso di reclamo contro trattati intercantonali
 o contro trattati conclusi dai Cantoni con l’estero
 Art. 129a
@@ -2679,8 +2740,8 @@ disegno di decreto federale semplice concernente l’approvazione.
 2 Se un Cantone solleva reclamo, la commissione competente della Camera prioritaria presenta al plenum della Camera il progetto di decreto federale semplice concernente l’approvazione.
 
 Titolo sesto: Elezioni, conferma di elezioni e accertamento
-dell’incapacità61
-Capitolo 1: Disposizioni generali relative alle elezioni62
+dell’incapacità69
+Capitolo 1: Disposizioni generali relative alle elezioni70
 Art. 130
 
 Principi
@@ -2710,11 +2771,9 @@ gono cancellate.
 
 gnare, i nomi in soprannumero sono stralciati a cominciare dalla fine della lista.
 
-60
-61
-62
-
-40
+68
+69
+70
 
 Introdotto dal n. II della LF del 7 ott. 2005, in vigore dal 1° giu. 2006 (RU 2006 1265;
 FF 2004 6299).
@@ -2723,9 +2782,11 @@ modifiche), in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 
-Legge sul Parlamento
+41
 
 171.10
+
+Assemblea federale
 
 5 Se il numero delle schede rientrate supera quello delle schede distribuite, il turno di
 
@@ -2764,7 +2825,7 @@ Seggi vacanti
 
 della lettera di dimissioni, alla data in cui il seggio è divenuto imprevedibilmente
 vacante o all’accertamento dell’incapacità di un membro del Consiglio federale di
-esercitare la carica.63
+esercitare la carica.71
 2 Il neoeletto entra in funzione il più tardi due mesi dopo l’elezione.
 3 Se devono essere assegnati più seggi vacanti, è determinante l’ordine di anzianità
 
@@ -2775,16 +2836,16 @@ Elezione della presidenza del Consiglio federale
 
 Il presidente della Confederazione e il vicepresidente sono eletti per un anno, singolarmente e in votazione successive, fra i membri del Consiglio federale.
 
-63
+71
+
+42
 
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 
-41
+Legge sul Parlamento
 
 171.10
-
-Assemblea federale
 
 Capitolo 3: Elezione dei tribunali della Confederazione
 Art. 135
@@ -2846,11 +2907,11 @@ Elezione delle presidenze dei tribunali della Confederazione
 Il presidente e il vicepresidente di un tribunale sono eletti per un biennio. Sono eletti
 simultaneamente, ma su due schede distinte.
 
-42
-
-Legge sul Parlamento
+43
 
 171.10
+
+Assemblea federale
 
 Capitolo 4: Altre elezioni
 Art. 139
@@ -2873,7 +2934,7 @@ di confermare o no l’elezione.
 bri votanti, circa la conferma o non conferma dell’elezione. In caso di mancata
 conferma, l’organo eleggente deve procedere a una nuova elezione.
 
-Capitolo 6:64
+Capitolo 6:72
 Accertamento dell’incapacità di un membro del Consiglio federale o del
 cancelliere della Confederazione di esercitare la carica
 Art. 140a
@@ -2886,7 +2947,9 @@ esercitare la carica.
 blea federale plenaria e dal Consiglio federale.
 3 L’incapacità è presunta se sono adempiute le tre condizioni seguenti:
 
-64
+72
+
+44
 
 a.
 
@@ -2905,11 +2968,9 @@ congruo termine.
 Introdotto dal n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
 in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 
-43
+Legge sul Parlamento
 
 171.10
-
-Assemblea federale
 
 4 L’Assemblea federale plenaria decide al più tardi nella sessione successiva alla
 
@@ -2957,7 +3018,7 @@ f.
 le ripercussioni dell’atto legislativo e della sua esecuzione a livello finanziario e di effettivo del personale per la Confederazione, i Cantoni e i Comuni,
 nonché le modalità di copertura dei costi, l’influsso sulla pianificazione finanziaria e il rapporto costi-utilità;
 
-g.65 le ripercussioni sull’economia, sulla società, sull’ambiente e sulle future generazioni;
+g.73 le ripercussioni sull’economia, sulla società, sull’ambiente e sulle future generazioni;
 h.
 
 il rapporto del disegno di atto legislativo con il programma di legislatura;
@@ -2973,20 +3034,20 @@ della Confederazione
 
 1 Il Consiglio federale sottopone all’Assemblea federale:
 
-a.66 il disegno di preventivo della Confederazione;
-65
-66
-
-44
+a.74 il disegno di preventivo della Confederazione;
+73
+74
 
 Nuovo testo giusta il n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse
 modifiche), in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 Nuovo testo giusta l’art. 65 n. 1 della LF del 7 ott. 2005 sulle finanze della
 Confederazione, in vigore dal 1° mag. 2006 (RU 2006 1275; FF 2005 5).
 
-Legge sul Parlamento
+45
 
 171.10
+
+Assemblea federale
 
 b.
 
@@ -2999,19 +3060,20 @@ il consuntivo della Confederazione, ogni anno due mesi prima della sessione
 in cui deve essere trattato.
 
 2 Riprende nel suo disegno di preventivo e nel consuntivo della Confederazione,
+
 senza modificarli, i progetti di preventivo e i consuntivi dell’Assemblea federale, dei
 tribunali della Confederazione, del Controllo federale delle finanze, del Ministero
 pubblico della Confederazione e dell’autorità di vigilanza sul Ministero pubblico
-della Confederazione.67
+della Confederazione.75
 3 Il Tribunale federale difende i progetti di preventivo e il consuntivo dei tribunali
 della Confederazione dinnanzi all’Assemblea federale. Per l’Assemblea federale
 questo compito è assunto dalla Delegazione amministrativa, per il Controllo federale
 delle finanze dalla Delegazione delle finanze, per l’autorità di vigilanza sul Ministero pubblico della Confederazione e per il Ministero pubblico della Confederazione
-dall’autorità di vigilanza sul Ministero pubblico della Confederazione.68
+dall’autorità di vigilanza sul Ministero pubblico della Confederazione.76
 4 Il Consiglio federale fa allestire entro il 30 giugno e il 30 settembre di ogni anno
 
 un calcolo approssimativo del risultato prevedibile dell’esercizio. Ne riferisce alle
-commissioni delle finanze.69
+commissioni delle finanze.77
 Art. 143
 
 Piano finanziario
@@ -3022,7 +3084,7 @@ concernente il piano finanziario relativo ai tre anni seguenti a quello del prev
 due mesi prima dell’inizio della sessione in cui dev’essere trattato.
 2 L’articolazione e il contenuto del piano finanziario assicurano la connessione tra
 
-pianificazione materiale e pianificazione finanziaria.70
+pianificazione materiale e pianificazione finanziaria.78
 3 Le mozioni concernenti il piano finanziario presentate sufficientemente a tempo
 
 per poter essere trattate dal Consiglio federale devono essere trattate nel plenum
@@ -3032,14 +3094,16 @@ sessione successiva.
 
 il Consiglio federale riferisce, in occasione del piano finanziario successivo, su come
 ha realizzato la mozione. Se si scosta da quanto indicato nella mozione, presenta una
-proposta motivata di togliere dal ruolo la mozione.71
+proposta motivata di togliere dal ruolo la mozione.79
 4 Il piano finanziario annuale scade all’inizio di ogni legislatura.
 
-67
-68
-69
-70
-71
+75
+76
+77
+78
+79
+
+46
 
 Nuovo testo giusta il n. II 2 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
 autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
@@ -3052,12 +3116,11 @@ Confederazione, in vigore dal 1° mag. 2006 (RU 2006 1275; FF 2005 5).
 Introdotto dall’art. 65 n. 1 della LF del 7 ott. 2005 sulle finanze della Confederazione,
 in vigore dal 1° mag. 2006 (RU 2006 1275; FF 2005 5).
 
-45
+Legge sul Parlamento
 
-171.10
 Art. 144
 
-Assemblea federale
+171.10
 
 Obiettivi annuali del Consiglio federale e rapporto di gestione
 
@@ -3074,7 +3137,7 @@ governativa nell’anno considerato. Informa altresì sul conseguimento degli ob
 determinanti nell’anno in questione, sull’attuazione del programma di legislatura e
 del programma legislativo, nonché sullo stato degli indicatori rilevanti ai fini della
 valutazione generale della situazione e ai fini della verifica del conseguimento degli
-obiettivi. Eventuali deroghe, nonché progetti non pianificati devono essere motivati.72
+obiettivi. Eventuali deroghe, nonché progetti non pianificati devono essere motivati.80
 
 Art. 145
 
@@ -3082,10 +3145,10 @@ Trattazione del rapporto di gestione
 
 1 Il presidente della Confederazione difende dinnanzi alle Camere il rapporto di
 
-gestione del Consiglio federale, sempre che i regolamenti delle Camere non prevedano altrimenti.73
+gestione del Consiglio federale, sempre che i regolamenti delle Camere non prevedano altrimenti.81
 2 L’Assemblea federale approva questo rapporto mediante decreto federale semplice.
 
-Art. 14674
+Art. 14682
 
 Programma di legislatura
 
@@ -3107,11 +3170,9 @@ all’Assemblea federale nel corso della legislatura (programma legislativo).
 sce il fabbisogno finanziario per la legislatura e mostra in che modo si prevede di
 coprirlo. Gli obiettivi e i provvedimenti del programma di legislatura e il piano
 finanziario di legislatura sono coordinati quanto a materia e durata.
-72
-73
-74
-
-46
+80
+81
+82
 
 Nuovo testo giusta il n. I della LF del 22 giu. 2007 (Programma di legislatura), in vigore
 dal 1° dic. 2007 (RU 2007 5231; FF 2006 1715 1735).
@@ -3120,11 +3181,13 @@ federale), in vigore dal 1° mar. 2009 (RU 2009 697; FF 2008 1939 949).
 Nuovo testo giusta il n. I della LF del 22 giu. 2007 (Programma di legislatura), in vigore
 dal 1° dic. 2007 (RU 2007 5231; FF 2006 1715 1735).
 
-Legge sul Parlamento
-
-Art. 14775
+47
 
 171.10
+
+Assemblea federale
+
+Art. 14783
 
 Trattazione del programma di legislatura
 
@@ -3181,27 +3244,27 @@ Diritti d’informazione generali
 
 commissioni e le sottocommissioni da esse istituite sono autorizzate, per
 l’adempimento dei loro compiti, a:
-
-75
-
 a.
+
+83
+
+48
 
 invitare il Consiglio federale alle proprie sedute per ottenere informazioni,
 ed esigere rapporti dal medesimo;
+
+Nuovo testo giusta il n. I della LF del 22 giu. 2007 (Programma di legislatura), in vigore
+dal 1° dic. 2007 (RU 2007 5231; FF 2006 1715 1735).
+
+Legge sul Parlamento
+
+171.10
 
 b.
 
 esigere che il Consiglio federale metta a loro disposizione documenti;
 
-Nuovo testo giusta il n. I della LF del 22 giu. 2007 (Programma di legislatura), in vigore
-dal 1° dic. 2007 (RU 2007 5231; FF 2006 1715 1735).
-
-47
-
-171.10
 c.
-
-Assemblea federale
 
 d’intesa con il Consiglio federale, interrogare persone al servizio della Confederazione.
 
@@ -3214,7 +3277,7 @@ Consiglio federale;
 
 b.
 
-classificate come segrete nell’interesse della protezione dello Stato o dei servizi delle attività informative, oppure la cui trasmissione a persone non autorizzate può causare un grave danno agli interessi nazionali.76
+classificate come segrete nell’interesse della protezione dello Stato o dei servizi delle attività informative, oppure la cui trasmissione a persone non autorizzate può causare un grave danno agli interessi nazionali.84
 
 3 Esse prendono provvedimenti appropriati per tutelare il segreto. Possono in parti-
 
@@ -3255,21 +3318,22 @@ Informazione e consultazione nell’ambito della politica estera
 1 Le commissioni competenti per la politica estera e il Consiglio federale curano il
 
 contatto reciproco e lo scambio di opinioni.
-2 Il Consiglio federale informa regolarmente, tempestivamente e in modo completo
 
-le presidenze delle Camere e le commissioni competenti per la politica estera sugli
-76
-
-48
+84
 
 Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Precisazione dei diritti
 d’informazione delle commissioni di vigilanza), in vigore dal 1° nov. 2011
 (RU 2011 4537; FF 2011 1683 1705).
 
-Legge sul Parlamento
+49
 
 171.10
 
+Assemblea federale
+
+2 Il Consiglio federale informa regolarmente, tempestivamente e in modo completo
+
+le presidenze delle Camere e le commissioni competenti per la politica estera sugli
 sviluppi importanti della politica estera. Le commissioni competenti per la politica
 estera trasmettono queste informazioni alle altre commissioni interessate.
 3 In caso di progetti essenziali, nonché prima di stabilire o modificare le direttive e
@@ -3280,14 +3344,14 @@ informa altresì sullo stato di realizzazione dei progetti e sul proseguimento d
 negoziati.
 3bis Il Consiglio federale consulta le commissioni competenti prima di applicare a
 titolo provvisorio un trattato internazionale la cui approvazione è di competenza
-dell’Assemblea federale.77
+dell’Assemblea federale.85
 4 In casi urgenti il Consiglio federale consulta i presidenti delle commissioni compe-
 
 tenti per la politica estera. I presidenti informano immediatamente le loro commissioni.
 5 Le commissioni competenti per la politica estera o altre commissioni interessate
 
 possono esigere che il Consiglio federale le informi o consulti.
-Art. 15378
+Art. 15386
 
 Diritti d’informazione delle commissioni di vigilanza
 
@@ -3300,23 +3364,21 @@ incaricare la loro segreteria di chiarire singoli fatti.
 
 all’Amministrazione federale, sempreché ciò sia necessario all’esercizio dell’alta
 vigilanza. L’articolo 156 è parimenti applicabile alle persone esterne all’Amministrazione federale che sono state precedentemente al servizio della Confederazione.
-È applicabile per analogia il diritto di rifiutare la testimonianza in virtù dell’articolo 42 della legge di procedura civile federale del 4 dicembre 194779.
+È applicabile per analogia il diritto di rifiutare la testimonianza in virtù dell’articolo 42 della legge di procedura civile federale del 4 dicembre 194787.
 3 In applicazione analogica degli articoli 49, 50 e 201–209 del Codice di procedura
 
-penale80, le commissioni di vigilanza possono citare, su decisione del presidente
+penale88, le commissioni di vigilanza possono citare, su decisione del presidente
 della Commissione, persone soggette all’obbligo di informare e, in caso di assenza
 ingiustificata, sottoporle ad accompagnamento coattivo da parte di organi di polizia
 federali e cantonali.
-4 Le decisioni relative alle citazioni e all’accompagnamento coattivo possono essere
 
-impugnate mediante opposizione entro dieci giorni dinanzi al presidente della
-Camera a cui appartiene il presidente della Commissione che ha preso la decisione.
-L’opposizione non ha effetto sospensivo. Se constata che la decisione è illegale o
-77
-78
+85
+86
 
-79
-80
+87
+88
+
+50
 
 Introdotto dal n. I 2 della LF dell’8 ott. 2004 sull’applicazione provvisoria di trattati
 internazionali, in vigore dal 1° apr. 2005 (RU 2005 1245; FF 2004 665 883).
@@ -3326,12 +3388,14 @@ d’informazione delle commissioni di vigilanza), in vigore dal 1° nov. 2011
 RS 273
 RS 312.0
 
-49
+Legge sul Parlamento
 
 171.10
 
-Assemblea federale
+4 Le decisioni relative alle citazioni e all’accompagnamento coattivo possono essere
 
+impugnate mediante opposizione entro dieci giorni dinanzi al presidente della Camera a cui appartiene il presidente della Commissione che ha preso la decisione.
+L’opposizione non ha effetto sospensivo. Se constata che la decisione è illegale o
 sproporzionata, il presidente della Camera può accordare all’opponente una riparazione. La decisione su opposizione è definitiva.
 5 Prima di interrogare un membro del Consiglio federale, le commissioni di vigilanza lo informano esaurientemente sull’oggetto dell’interrogatorio. Informano
 preventivamente il Consiglio federale sugli interrogatori di persone che gli sono o
@@ -3367,35 +3431,34 @@ informazione.
 2 Per adempiere i loro compiti, le delegazioni delle commissioni di vigilanza hanno,
 
 oltre ai diritti d’informazione di cui agli articoli 150 e 153, il diritto di:
+
+89
+
 a.
 
 farsi consegnare:
 1. i verbali delle sedute del Consiglio federale,
-2. i documenti classificati come segreti nell’interesse della protezione
-dello Stato o dei servizi delle attività informative, oppure la cui trasmissione a persone non autorizzate può causare un grave danno agli interessi nazionali;
+2. i documenti classificati come segreti nell’interesse della protezione dello Stato o dei servizi delle attività informative, oppure la cui trasmissione a persone non autorizzate può causare un grave danno agli interessi
+nazionali;
 
 b.
 
-interrogare persone in veste di testimoni; per la citazione e l’accompagnamento coattivo l’articolo 153 capoversi 3 e 4 è applicabile per analogia. 81
-
-3 La Delegazione delle finanze e la Delegazione delle Commissioni della gestione
-
-ricevono costantemente tutte le decisioni del Consiglio federale, proposte e corap-
-
-81
-
-50
+interrogare persone in veste di testimoni; per la citazione e l’accompagnamento coattivo l’articolo 153 capoversi 3 e 4 è applicabile per analogia. 89
 
 Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Precisazione dei diritti
 d’informazione delle commissioni di vigilanza), in vigore dal 1° nov. 2011
 (RU 2011 4537; FF 2011 1683 1705).
 
-Legge sul Parlamento
+51
 
 171.10
 
-porti inclusi. Stabiliscono congiuntamente i dettagli della loro trasmissione, consultazione e conservazione. 82
-Art. 154a83
+Assemblea federale
+
+3 La Delegazione delle finanze e la Delegazione delle Commissioni della gestione
+
+ricevono costantemente tutte le decisioni del Consiglio federale, proposte e corapporti inclusi. Stabiliscono congiuntamente i dettagli della loro trasmissione, consultazione e conservazione. 90
+Art. 154a91
 
 Ripercussioni delle inchieste della Delegazione delle Commissioni
 della gestione su altri procedimenti o indagini
@@ -3432,23 +3495,18 @@ essere interrogata soltanto in veste di persona informata sui fatti.
 
 persone informate sui fatti, sul loro diritto di non rispondere. È fatto salvo il diritto
 di non deporre secondo l’articolo 42 capoverso 1 della legge federale del 4 dicembre
-194784 di procedura civile federale.
+194792 di procedura civile federale.
 5 Gli interrogatori sono registrati su un supporto del suono ai fini della verbalizza-
 
 zione. I verbali sono presentati per firma alle persone interrogate.
 6 Alla procedura e ai diritti degli interessati sono applicabili gli articoli 166–171.
 
-Art. 156
+90
 
-Statuto delle persone al servizio della Confederazione
+91
+92
 
-1 Le persone al servizio della Confederazione sono tenute a dare qualsiasi informa-
-
-zione in maniera veridica e completa, nonché a indicare qualsiasi documento utile.
-82
-
-83
-84
+52
 
 Nuovo testo giusta il n. I della LF del 17 giu. 2011 (Precisazione dei diritti
 d’informazione delle commissioni di vigilanza), in vigore dal 1° nov. 2011
@@ -3457,15 +3515,20 @@ Introdotto dal I n. I della LF del 17 dic. 2004, in vigore dal 1° mag. 2005 (RU
 FF 2004 1271 1279).
 RS 273
 
-51
+Legge sul Parlamento
+
+Art. 156
 
 171.10
 
-Assemblea federale
+Statuto delle persone al servizio della Confederazione
 
+1 Le persone al servizio della Confederazione sono tenute a dare qualsiasi informa-
+
+zione in maniera veridica e completa, nonché a indicare qualsiasi documento utile.
 2 È applicabile per analogia il diritto di non deporre secondo l’articolo 42 capover-
 
-so 1 della legge federale del 4 dicembre 194785 di procedura civile federale.
+so 1 della legge federale del 4 dicembre 194793 di procedura civile federale.
 3 Alle persone al servizio della Confederazione non può derivare alcun pregiudizio
 
 da quanto abbiano veridicamente dichiarato a una commissione. Possono essere
@@ -3509,6 +3572,17 @@ per l’oggetto in deliberazione.
 consiglieri federali possono farsi accompagnare da persone al servizio della
 Confederazione o da specialisti. A richiesta del consigliere federale, può essere
 concessa loro la parola su questioni che implicano speciali conoscenze tecniche.
+
+93
+
+RS 273
+
+53
+
+171.10
+
+Assemblea federale
+
 Art. 160
 
 Partecipazione del Consiglio federale alle sedute delle commissioni
@@ -3520,18 +3594,9 @@ ai quali il Consiglio federale ha dato il proprio parere.
 2 D’intesa con il presidente della commissione, i consiglieri federali possono farsi
 
 rappresentare da persone al servizio della Confederazione.
-85
+3 I consiglieri federali e i loro rappresentanti possono farsi accompagnare da specia-
 
-52
-
-RS 273
-
-Legge sul Parlamento
-
-171.10
-
-3 I consiglieri federali e i loro rappresentanti possono farsi accompagnare da specialisti.
-
+listi.
 Art. 161
 
 Partecipazione del cancelliere della Confederazione
@@ -3542,7 +3607,7 @@ Camere e nelle commissioni.
 Titolo ottavo:
 Relazioni tra l’Assemblea federale e i tribunali della Confederazione
 nonché l’autorità di vigilanza sul Ministero pubblico della
-Confederazione 86
+Confederazione 94
 Art. 162
 1 Le relazioni di servizio tra l’Assemblea federale e i tribunali della Confederazione
 
@@ -3575,23 +3640,21 @@ della Confederazione.
 4 Le commissioni danno ai tribunali della Confederazione l’occasione di esprimersi
 
 su disegni di atti legislativi da esse esaminati e concernenti le competenze, l’organizzazione o l’amministrazione dei tribunali della Confederazione.
-5 I capoversi 1–4 si applicano per analogia all’autorità di vigilanza sul Ministero
 
-pubblico della Confederazione.87
+94
 
-86
-87
+54
 
 Nuovo testo giusta il n. II 2 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle
 autorità penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-Introdotto dal n. II 2 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità
-penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
 
-53
+Legge sul Parlamento
 
 171.10
 
-Assemblea federale
+5 I capoversi 1–4 si applicano per analogia all’autorità di vigilanza sul Ministero
+
+pubblico della Confederazione.95
 
 Titolo nono: Commissione parlamentare d’inchiesta
 Art. 163
@@ -3617,7 +3680,7 @@ Camera.
 lo 43 capoversi 1–3 e, per la procedura decisionale, l’articolo 92 capoversi 1 e 2.
 3 La commissione d’inchiesta dispone di una propria segreteria. Il personale necessa-
 
-rio è messo a disposizione dai Servizi del Parlamento. La commissione può assumere altro personale i cui rapporti di lavoro sono retti dal Codice delle obbligazioni88.
+rio è messo a disposizione dai Servizi del Parlamento. La commissione può assumere altro personale i cui rapporti di lavoro sono retti dal Codice delle obbligazioni96.
 Art. 165
 
 Procedura
@@ -3642,26 +3705,29 @@ vigilanza (art. 150 e 153–156).
 
 sunzione delle prove. Gli inquirenti operano conformemente al mandato e alle
 istruzioni della commissione.
+
+95
+96
+
+Introdotto dal n. II 2 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità
+penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+RS 220
+
+55
+
+171.10
+
+Assemblea federale
+
 3 La commissione d’inchiesta non può delegare agli inquirenti il diritto di esaminare
 
 testimoni.
 4 Le persone interrogate dagli inquirenti hanno il diritto di non rispondere, nonché di
 
 rifiutarsi di consegnare documenti. In questo caso, vengono interrogate dalla commissione d’inchiesta.
-
-88
-
-54
-
-RS 220
-
-Legge sul Parlamento
-
-171.10
-
 5 All’assunzione delle prove si applicano per analogia gli articoli 42–48 e 51–54
 
-della legge federale del 4 dicembre 194789 di procedura civile federale, sempre che
+della legge federale del 4 dicembre 194797 di procedura civile federale, sempre che
 la presente legge non disponga altrimenti.
 Art. 167
 
@@ -3704,6 +3770,17 @@ sedute, qualora la protezione dei loro interessi legittimi sembri richiederlo. I
 
 sone cui sono mossi rimproveri è data la possibilità di esaminare la parte del progetto di rapporto che le riguarda. Esse hanno la possibilità, entro un termine adeguato,
 di esprimersi a voce o per scritto davanti alla commissione d’inchiesta.
+
+97
+
+56
+
+RS 273
+
+Legge sul Parlamento
+
+171.10
+
 6 Il senso delle loro osservazioni, presentate a voce o per scritto, deve essere riporta-
 
 to fedelmente nel rapporto.
@@ -3714,16 +3791,6 @@ Obbligo del segreto
 1 Tutte le persone partecipanti alle sedute e alle audizioni sono tenute al segreto
 
 fintanto che il rapporto della commissione d’inchiesta all’Assemblea federale non
-89
-
-RS 273
-
-55
-
-171.10
-
-Assemblea federale
-
 sia pubblicato. Le persone interrogate non sono in particolare autorizzate nei confronti dei loro superiori a rilasciare dichiarazioni sulle audizioni o sulle domande di
 documentazione.
 2 Dopo la presentazione del rapporto, si applicano le disposizioni generali sulla
@@ -3731,7 +3798,7 @@ documentazione.
 natura confidenziale delle sedute di commissione.
 3 Sulle domande di consultazione degli atti durante il termine di protezione secondo
 
-gli articoli 9–12 della legge sull’archiviazione del 26 giugno 199890 decidono il
+gli articoli 9–12 della legge sull’archiviazione del 26 giugno 199898 decidono il
 presidente e il vicepresidente della commissione d’inchiesta o, se essi non fanno più
 parte della Camera, il presidente e il vicepresidente della Delegazione delle Commissioni della gestione.
 Art. 170
@@ -3741,7 +3808,7 @@ Falsa testimonianza, falsa perizia
 1 Chiunque, come testimone, fa una falsa deposizione o, come perito, fa un falso
 
 accertamento o fornisce una falsa perizia nella procedura davanti alla commissione
-d’inchiesta è punito in conformità dell’articolo 307 del Codice penale91.
+d’inchiesta è punito in conformità dell’articolo 307 del Codice penale99.
 2 Chiunque, senza un motivo previsto dalla legge, si rifiuta di fare una dichiarazione
 
 o di consegnare un documento è punito in conformità dell’articolo 292 del Codice
@@ -3766,22 +3833,23 @@ giudiziari in materia penale.
 persone che sono o sono stati oggetto di un’inchiesta parlamentare possono essere
 avviate unicamente con l’autorizzazione della commissione d’inchiesta. Le procedure in corso devono essere sospese finché la commissione d’inchiesta non ne autorizzi
 il proseguimento.
-4 Se è controversa la necessità dell’autorizzazione, decide in merito la commissione
 
-d’inchiesta. Se la commissione d’inchiesta è già stata sciolta, decidono il presidente
-e il vicepresidente della Delegazione delle Commissioni della gestione.
-
-90
-91
-
-56
+98
+99
 
 RS 152.1
 RS 311.0
 
-Legge sul Parlamento
+57
 
 171.10
+
+Assemblea federale
+
+4 Se è controversa la necessità dell’autorizzazione, decide in merito la commissione
+
+d’inchiesta. Se la commissione d’inchiesta è già stata sciolta, decidono il presidente
+e il vicepresidente della Delegazione delle Commissioni della gestione.
 
 Titolo decimo: Disposizioni finali
 Art. 172
@@ -3812,36 +3880,32 @@ vigore della presente legge si applica ancora il diritto anteriore.
 4. Disposizione transitoria del titolo nono (Commissione parlamentare d’inchiesta)
 Gli articoli 163–171 si applicano alle commissioni d’inchiesta istituite dopo l’entrata
 in vigore della presente legge.
-5.92 Disposizione transitoria dell’art. 40a (Commissione giudiziaria)
+5.100 Disposizione transitoria dell’art. 40a (Commissione giudiziaria)
 1 Alla Commissione giudiziaria compete la prima costituzione delle corti del Tri-
 
 bunale amministrativo federale.
 2 In occasione della costituzione essa tiene adeguatamente conto della competenza
 
 tecnica dei giudici e delle lingue ufficiali.
-6.93 Disposizione transitoria degli art. 86 cpv. 4, 97 cpv. 2 e 101 cpv. 2 e 3
-(iniziative popolari)
-Le modifiche agli articoli 86 capoverso 4, 97 capoverso 2 e 101 capoversi 2 e 3 si
-applicano alle iniziative popolari per le quali, al momento dell’entrata in vigore della
 
-92
+100
 
-93
+58
 
 Introdotto dall’art. 5 n. 1 della LF del 18 mar. 2005 sull’istituzione del Tribunale amministrativo federale, in vigore dal 1° ott. 2005 e con effetto sino 31 dic. 2006 (RU 2005 4603;
 FF 2004 4229).).
-Introdotto dal n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
-in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 
-57
+Legge sul Parlamento
 
 171.10
 
-Assemblea federale
-
+6.101 Disposizione transitoria degli art. 86 cpv. 4, 97 cpv. 2 e 101 cpv. 2 e 3
+(iniziative popolari)
+Le modifiche agli articoli 86 capoverso 4, 97 capoverso 2 e 101 capoversi 2 e 3 si
+applicano alle iniziative popolari per le quali, al momento dell’entrata in vigore della
 modifica del 3 ottobre 2008, il Consiglio federale non ha ancora presentato
 all’Assemblea federale un disegno di decreto federale concernente l’iniziativa.
-7.94 Disposizione transitoria dell’art. 105 cpv. 1bis secondo la modifica
+7.102 Disposizione transitoria dell’art. 105 cpv. 1bis secondo la modifica
 del 25 settembre 2009 (proroga del termine di trattazione di un’iniziativa popolare)
 Alle iniziative popolari federali pendenti al momento dell’entrata in vigore della
 modifica del 25 settembre 2009 della presente legge si applica il nuovo diritto.
@@ -3854,32 +3918,43 @@ Entrata in vigore
 3 Gli articoli 14, 15 e 61 entrano in vigore all’inizio della prima sessione che segue il
 
 rinnovo integrale del Consiglio nazionale successivo all’entrata in vigore della
-presente legge95. Allo stesso momento è abrogato l’articolo 18 della legge federale
-del 17 dicembre 197696 sui diritti politici (allegato n. II 1).
-Data dell’entrata in vigore: 1° dicembre 200397
+presente legge103. Allo stesso momento è abrogato l’articolo 18 della legge federale
+del 17 dicembre 1976104 sui diritti politici (allegato n. II 1).
+Data dell’entrata in vigore: 1° dicembre 2003105
 
-Disposizione transitoria della modifica del 5 ottobre 200798
+Disposizione transitoria della modifica del 5 ottobre 2007106
 Il nuovo articolo 122 si applica alle mozioni che, all’entrata in vigore della modifica
 del 5 ottobre 2007, non sono state ancora accolte dalle due Camere.
 
-94
-95
-96
-97
-98
+Disposizione transitoria della modifica del 17 giugno 2011107
+Alla trattazione delle richieste di soppressione dell’immunità e richieste analoghe
+pendenti al momento dell’entrata in vigore della modifica del 17 giugno 2011 della
+presente legge si applica il diritto anteriore.
 
-58
+101
+102
+103
+104
+105
+106
+107
 
+Introdotto dal n. I della LF del 3 ott. 2008 (Diritto parlamentare. Diverse modifiche),
+in vigore dal 2 mar. 2009 (RU 2009 725; FF 2008 1593 2665).
 Introdotto dal n. II della LF del 25 set. 2009 (Ritiro condizionato di un’iniziativa
 popolare), in vigore dal 1° feb. 2010 (RU 2010 271; FF 2009 3019 3037).
 I° giorno della sessione invernale del 2007, il 3 dic. 2007.
 RS 161.1
 Dec. della Conferenza di coordinazione dell’AF del 16 set. 2002.
 RU 2008 2113; FF 2007 1359
+RU 2011 4627; FF 2010 6497 6537
 
-Legge sul Parlamento
+59
 
 171.10
+
+Assemblea federale
+
 Allegato
 (art. 172)
 
@@ -3888,40 +3963,34 @@ I
 Sono abrogate:
 1.
 
-la legge federale del 26 marzo 193499 sulle garanzie;
+la legge federale del 26 marzo 1934108 sulle garanzie;
 
 2.
 
-la risoluzione federale del 15 novembre 1848100 sul giuramento da prestarsi
+la risoluzione federale del 15 novembre 1848109 sul giuramento da prestarsi
 dalle supreme autorità federali;
 
 3.
 
-la legge del 23 marzo 1962101 sui rapporti fra i Consigli. L’articolo 8septies
+la legge del 23 marzo 1962110 sui rapporti fra i Consigli. L’articolo 8septies
 conserva la sua vigenza fino all’entrata in vigore dell’articolo 61 della legge
 sul Parlamento (art. 174 cpv. 3).
 
 II
 Le leggi qui appresso sono modificate come segue:
-…102
+…111
 
-99
+108
 
 [CS 1 148; RU 1962 831 art. 60 cpv. 2, 1977 2249 n. I 121, 1987 226, 2000 273
 all. n. I 414 , 2003 2133 all. n.3].
-100 [CS 1 431]
-101 [RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1,
+109 [CS 1 431]
+110 [RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1,
 1978 570 688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712,
 1987 600 art. 16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344,
 1994 360 2147, 1995 4840, 1996 1725 all. n. 1 2868, 1997 753 760 art. 1 2022 all. n. 4,
-1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1, 2002 3371all. n.
-1, 2003 2119. RU 2003 3543 all. n. I 3].
-102 Le mod. possono essere consultate alla RU 2003 3543.
-
-59
-
-171.10
+1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1, 2002 3371 all.
+n. 1, 2003 2119. RU 2003 3543 all. n. I 3].
+111 Le mod. possono essere consultate alla RU 2003 3543.
 
 60
-
-Assemblea federale
