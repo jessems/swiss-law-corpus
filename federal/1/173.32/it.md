@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/352"
 title: "Legge del 17 giugno 2005 sul Tribunale amministrativo federale (LTAF)"
 short: "LTAF"
 lang: "it"
-version: "2011-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20110201/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20110201-it-pdf-a.pdf"
+version: "2011-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20111205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-352-20111205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sul Tribunale amministrativo federale
 173.32
 
 (LTAF)
-del 17 giugno 2005 (Stato 1° febbraio 2011)
+del 17 giugno 2005 (Stato 5 dicembre 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 191a della Costituzione federale1,
@@ -197,35 +197,13 @@ dovere.
 dente del Tribunale.
 3 Il giuramento può essere sostituito dalla promessa solenne.
 
-Art. 12
-
-Immunità
-
-1 Contro un giudice in carica non può essere promosso alcun procedimento penale
-
-per un crimine o delitto non connesso alla sua condizione o attività ufficiale, se non
-con il suo consenso scritto o con l’autorizzazione della Corte plenaria.
-
 3
 
 173.32
 
 Autorità giudiziarie federali
 
-2 Rimane salvo l’arresto preventivo in caso di pericolo di fuga o, se si tratta di cri-
-
-mine, in caso di flagrante reato. Entro 24 ore, l’autorità che ha ordinato l’arresto
-deve chiedere direttamente il beneplacito della Corte plenaria, salvo che il magistrato arrestato non lo dia egli stesso per scritto.
-3 Il giudice che, all’atto dell’entrata in funzione, risulta già oggetto di un procedimento penale per un reato menzionato nel capoverso 1 può domandare alla Corte
-plenaria che vengano sospesi sia l’arresto sia le citazioni ad udienze. La domanda
-non ha effetto sospensivo.
-4 L’immunità non può essere invocata quando si tratta di una pena detentiva pronun-
-
-ciata con sentenza passata in giudicato la cui esecuzione è stata ordinata già prima
-dell’entrata in funzione.
-5 Se il consenso a procedere penalmente contro un giudice è negato, l’autorità inca-
-
-ricata del procedimento penale può, entro dieci giorni, interporre ricorso all’Assemblea federale.
+Art. 125
 Art. 13
 
 Grado d’occupazione e statuto giuridico
@@ -269,17 +247,15 @@ Rappresenta il Tribunale verso l’esterno.
 
 questi è impedito, dal giudice con la maggiore anzianità di servizio; se vi sono più
 giudici con la stessa anzianità di servizio, dal più anziano tra di loro.
-4
-
-Tribunale amministrativo federale
-
 Art. 16
-
-173.32
 
 Corte plenaria
 
 1 Alla Corte plenaria competono:
+
+5
+
+4
 
 a.
 
@@ -291,6 +267,13 @@ b.
 
 le nomine, in quanto non siano attribuite mediante regolamento a un altro
 organo del Tribunale;
+
+Abrogato dal n. 4 dell'all. alla LF del 17 giu. 2011 (Richieste di soppressione
+dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
+
+Tribunale amministrativo federale
+
+173.32
 
 c.
 
@@ -367,11 +350,6 @@ del vicepresidente del Tribunale;
 c.
 
 di altri tre giudici al massimo.
-5
-
-173.32
-
-Autorità giudiziarie federali
 
 2 Il segretario generale partecipa con voto consultivo alle sedute della Commissione
 
@@ -385,6 +363,11 @@ le. È competente per:
 a.
 
 adottare il progetto di preventivo e il consuntivo a destinazione dell’Assemblea federale;
+5
+
+173.32
+
+Autorità giudiziarie federali
 
 b.
 
@@ -441,14 +424,7 @@ Composizione
 2 Giudicano nella composizione di cinque giudici se il presidente lo ordina ai fini
 
 dell’elaborazione del diritto giudiziale o dell’uniformità della giurisprudenza.
-
-6
-
-Tribunale amministrativo federale
-
 Art. 22
-
-173.32
 
 Votazione
 
@@ -462,7 +438,14 @@ assunzioni, decide la sorte.
 3 L’astensione è esclusa nelle decisioni prese in una procedura secondo gli artico-
 
 li 31–36 o 45–48.
+
+6
+
+Tribunale amministrativo federale
+
 Art. 23
+
+173.32
 
 Giudice unico
 
@@ -478,7 +461,7 @@ la non entrata nel merito di impugnazioni manifestamente inammissibili.
 
 2 Sono fatte salve le competenze particolari del giudice unico secondo l’articolo 111
 
-capoverso 2 lettera c della legge del 26 giugno 19985 sull’asilo e secondo le leggi
+capoverso 2 lettera c della legge del 26 giugno 19986 sull’asilo e secondo le leggi
 federali in materia di assicurazioni sociali.
 Art. 24
 
@@ -503,17 +486,7 @@ riunite.
 circolazione degli atti partecipano almeno due terzi dei giudici di ciascuna corte
 interessata. La decisione è presa senza dibattimento ed è vincolante per la corte che
 deve giudicare la causa.
-
-5
-
-RS 142.31
-
-7
-
-173.32
 Art. 26
-
-Autorità giudiziarie federali
 
 Cancellieri
 
@@ -533,7 +506,16 @@ Amministrazione
 2 Istituisce i suoi servizi e assume il personale necessario.
 3 Tiene una contabilità propria.
 
-Art. 27a6
+6
+
+RS 142.31
+
+7
+
+173.32
+Art. 27a7
+
+Autorità giudiziarie federali
 
 Infrastruttura
 
@@ -547,7 +529,7 @@ beni e servizi nell’ambito della logistica.
 3 I dettagli della collaborazione tra il Tribunale amministrativo federale e il Diparti-
 
 mento federale delle finanze sono retti per analogia dalla convenzione tra il Tribunale federale e il Consiglio federale di cui all’articolo 25a capoverso 3 della legge del
-17 giugno 20057 sul Tribunale federale; è fatta salva una convenzione diversa conclusa tra il Tribunale amministrativo federale e il Consiglio federale.
+17 giugno 20058 sul Tribunale federale; è fatta salva una convenzione diversa conclusa tra il Tribunale amministrativo federale e il Consiglio federale.
 Art. 28
 
 Segretariato generale
@@ -564,9 +546,26 @@ Informazione
 3 Il Tribunale disciplina in un regolamento i principi dell’informazione.
 4 Per la cronaca giudiziaria, il Tribunale può prevedere un accreditamento.
 
-6
+Art. 30
+
+Principio di trasparenza
+
+1 La legge del 17 dicembre 20049 sulla trasparenza si applica per analogia al Tribu-
+
+nale amministrativo federale laddove esso svolga compiti amministrativi o mansioni
+connesse alla vigilanza sulle commissioni federali di stima secondo la legge federale
+del 20 giugno 193010 sull’espropriazione.
+2 Il
+
+Tribunale amministrativo federale può prevedere che non venga svolta una
+procedura di conciliazione; in tal caso, sulla domanda di accedere ai documenti
+ufficiali si pronuncia con decisione ricorribile.
 
 7
+
+8
+9
+10
 
 8
 
@@ -574,44 +573,26 @@ Introdotto dal n. I 3 della LF del 23 giu. 2006 che integra e attualizza la revi
 dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4213;
 FF 2006 2849).
 RS 173.110
+RS 152.3
+RS 711
 
 Tribunale amministrativo federale
 
-Art. 30
-
 173.32
 
-Principio di trasparenza
-
-1 La legge del 17 dicembre 20048 sulla trasparenza si applica per analogia al Tribu-
-
-nale amministrativo federale laddove esso svolga compiti amministrativi o mansioni
-connesse alla vigilanza sulle commissioni federali di stima secondo la legge federale
-del 20 giugno 19309 sull’espropriazione.
-2 Il
-
-Tribunale amministrativo federale può prevedere che non venga svolta una
-procedura di conciliazione; in tal caso, sulla domanda di accedere ai documenti
-ufficiali si pronuncia con decisione ricorribile.
-
 Capitolo 2: Competenze
-Sezione 1: Ricorso10
+Sezione 1: Ricorso11
 Art. 31
 
 Principio
 
 Il Tribunale amministrativo federale giudica i ricorsi contro le decisioni ai sensi
-dell’articolo 5 della legge federale del 20 dicembre 196811 sulla procedura amministrativa (PA).
+dell’articolo 5 della legge federale del 20 dicembre 196812 sulla procedura amministrativa (PA).
 Art. 32
 
 Eccezioni
 
 1 Il ricorso è inammissibile contro:
-
-8
-9
-10
-11
 
 a.
 
@@ -645,17 +626,6 @@ f.
 
 le decisioni in materia di rilascio, modifica o rinnovo di concessioni
 d’infrastrutture ferroviarie;
-RS 152.3
-RS 711
-Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° feb. 2008 (RU 2008 5207; FF 2006 2625).
-RS 172.021
-
-9
-
-173.32
-
-Autorità giudiziarie federali
 
 g.
 
@@ -666,6 +636,9 @@ h.
 le decisioni in materia di rilascio di concessioni per case da gioco.
 
 2 Il ricorso è inoltre inammissibile contro:
+
+11
+12
 
 a.
 
@@ -678,7 +651,16 @@ b.
 le decisioni che, in virtù di un’altra legge federale, possono essere impugnate
 mediante ricorso dinanzi a un’autorità cantonale.
 
+Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° feb. 2008 (RU 2008 5207; FF 2006 2625).
+RS 172.021
+
+9
+
+173.32
 Art. 33
+
+Autorità giudiziarie federali
 
 Autorità inferiori
 
@@ -688,53 +670,40 @@ a.
 del Consiglio federale e degli organi dell’Assemblea federale in materia di
 rapporti di lavoro del personale federale, compreso il rifiuto dell’autorizzazione a procedere penalmente;
 
-b.12 del Consiglio federale concernenti:
+b.13 del Consiglio federale concernenti:
 1. la destituzione di un membro del Consiglio della banca o della direzione generale o di un loro supplente secondo la legge del 3 ottobre
-200313 sulla Banca nazionale,
+200314 sulla Banca nazionale,
 2. la revoca di un membro del consiglio di amministrazione dell’Autorità
 federale di vigilanza sui mercati finanziari o l’approvazione dello scioglimento del rapporto di lavoro del direttore da parte del consiglio di
-amministrazione secondo la legge del 22 giugno 200714 sulla vigilanza
+amministrazione secondo la legge del 22 giugno 200715 sulla vigilanza
 dei mercati finanziari,
-3.15 il blocco di valori patrimoniali secondo la legge del 1° ottobre 201016
+3.16 il blocco di valori patrimoniali secondo la legge del 1° ottobre 201017
 sulla restituzione degli averi di provenienza illecita;
 c.
 
 del Tribunale penale federale in materia di rapporti di lavoro dei suoi giudici
 e del suo personale;
 
-cter.17 dell’autorità di vigilanza sul Ministero pubblico della Confederazione concernenti i provvedimenti nei confronti dei membri del Ministero pubblico
+cter.18 dell’autorità di vigilanza sul Ministero pubblico della Confederazione concernenti i provvedimenti nei confronti dei membri del Ministero pubblico
 della Confederazione eletti dall’Assemblea federale plenaria che abbiano
 violato doveri d’ufficio;
+cquater.19 del procuratore generale della Confederazione in materia di rapporti di
+lavoro dei procuratori pubblici federali da lui nominati e del personale del
+Ministero pubblico della Confederazione;
+cquinquies.20 dell’autorità di vigilanza sul Ministero pubblico della Confederazione
+in materia di rapporti di lavoro del personale della sua segreteria;
+d.
 
-12
 13
 14
 15
 16
 17
+18
+19
+20
 
 10
-
-Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
-finanziari, in vigore dal 1° feb. 2008 (RU 2008 5207; FF 2006 2625).
-RS 951.11
-RS 956.1
-Introdotto dal n. 1 dell'all. alla L del 1° ott. 2010 sulla restituzione degli averi di
-provenienza illecita, in vigore dal 1° feb. 2011 (RU 2011 275; FF 2010 2871).
-RS 196.1
-Introdotta dal n. II 6 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità
-penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-
-Tribunale amministrativo federale
-
-173.32
-
-cquater.18 del procuratore generale della Confederazione in materia di rapporti di
-lavoro dei procuratori pubblici federali da lui nominati e del personale del
-Ministero pubblico della Confederazione;
-cquinquies.19 dell’autorità di vigilanza sul Ministero pubblico della Confederazione
-in materia di rapporti di lavoro del personale della sua segreteria;
-d.
 
 della Cancelleria federale, dei dipartimenti e dei servizi dell’Amministrazione federale loro subordinati o aggregati amministrativamente;
 
@@ -745,6 +714,23 @@ degli stabilimenti e delle aziende della Confederazione;
 f.
 
 delle commissioni federali;
+Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007 sulla vigilanza dei mercati
+finanziari, in vigore dal 1° feb. 2008 (RU 2008 5207; FF 2006 2625).
+RS 951.11
+RS 956.1
+Introdotto dal n. 1 dell'all. alla L del 1° ott. 2010 sulla restituzione degli averi di
+provenienza illecita, in vigore dal 1° feb. 2011 (RU 2011 275; FF 2010 2871).
+RS 196.1
+Introdotta dal n. II 6 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità
+penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+Introdotta dal n. II 6 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità
+penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+Introdotta dal n. II 6 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità
+penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
+
+Tribunale amministrativo federale
+
+173.32
 
 g.
 
@@ -761,22 +747,14 @@ i.
 delle autorità cantonali, in quanto una legge federale preveda che le loro
 decisioni sono impugnabili mediante ricorso dinanzi al Tribunale amministrativo federale.
 
-Art. 3420
+Art. 3421
 
-Sezione 2: Azione21
+Sezione 2: Azione22
 Art. 35
 
 Principio
 
 Il Tribunale amministrativo federale giudica su azione in prima istanza:
-
-18
-19
-20
-21
-
-22
-
 a.
 
 le controversie derivanti da contratti di diritto pubblico sottoscritti dalla
@@ -786,31 +764,15 @@ b.
 
 le controversie concernenti raccomandazioni nel settore del diritto privato
 formulate dall’Incaricato della protezione dei dati (art. 29 cpv. 4 della LF del
-19 giu. 199222 sulla protezione dei dati);
+19 giu. 199223 sulla protezione dei dati);
 
 c.
 
 le controversie tra la Confederazione e la Banca nazionale concernenti le
 convenzioni sui servizi bancari e sulla distribuzione dell’utile;
-Introdotta dal n. II 6 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità
-penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-Introdotta dal n. II 6 dell’all. alla L del 19 mar. 2010 sull’organizzazione delle autorità
-penali, in vigore dal 1° gen. 2011 (RU 2010 3267; FF 2008 7093).
-Abrogato dal n. II della LF del 21 dic. 2007 (Finanziamento ospedaliero), con effetto
-dal 1° gen. 2009 (RU 2008 2049; FF 2004 4903).
-Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
-di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006
-2625).
-RS 235.1
 
-11
-
-173.32
-
-Autorità giudiziarie federali
-
-d.23 le domande di confisca di valori patrimoniali conformemente alla legge del
-1° ottobre 201024 sulla restituzione degli averi di provenienza illecita.
+d.24 le domande di confisca di valori patrimoniali conformemente alla legge del
+1° ottobre 201025 sulla restituzione degli averi di provenienza illecita.
 Art. 36
 
 Eccezione
@@ -818,7 +780,30 @@ Eccezione
 L’azione è inammissibile se un’altra legge federale deferisce la controversia a una
 delle autorità menzionate nell’articolo 33.
 
-Sezione 3:25
+21
+22
+
+23
+24
+25
+
+Abrogato dal n. II della LF del 21 dic. 2007 (Finanziamento ospedaliero), con effetto
+dal 1° gen. 2009 (RU 2008 2049; FF 2004 4903).
+Nuovo testo giusta il n. 4 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale
+di vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006
+2625).
+RS 235.1
+Introdotta dal n. 1 dell'all. alla L del 1° ott. 2010 sulla restituzione degli averi di
+provenienza illecita, in vigore dal 1° feb. 2011 (RU 2011 275; FF 2010 2871).
+RS 196.1
+
+11
+
+173.32
+
+Autorità giudiziarie federali
+
+Sezione 3:26
 Divergenze di opinione in materia di assistenza amministrativa
 e giudiziaria a livello nazionale
 Art. 36a
@@ -834,13 +819,13 @@ Art. 37
 
 Principio
 
-La procedura dinanzi al Tribunale amministrativo federale è retta dalla PA26, in
+La procedura dinanzi al Tribunale amministrativo federale è retta dalla PA27, in
 quanto la presente legge non disponga altrimenti.
 Art. 38
 
 Ricusazione
 
-Le disposizioni della legge del 17 giugno 200527 sul Tribunale federale concernenti
+Le disposizioni della legge del 17 giugno 200528 sul Tribunale federale concernenti
 la ricusazione si applicano per analogia alla procedura dinanzi al Tribunale amministrativo federale.
 Art. 39
 
@@ -849,29 +834,8 @@ Giudice dell’istruzione
 1 Il presidente della corte dirige il procedimento quale giudice dell’istruzione sino
 
 alla pronuncia della sentenza; può delegare questo compito a un altro giudice.
-23
-24
-25
-
-26
-27
-
-12
-
-Introdotta dal n. 1 dell'all. alla L del 1° ott. 2010 sulla restituzione degli averi di
-provenienza illecita, in vigore dal 1° feb. 2011 (RU 2011 275; FF 2010 2871).
-RS 196.1
-Introdotta dal n. 4 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di
-vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006
-2625).
-RS 172.021
-RS 173.110
-
-Tribunale amministrativo federale
-
-173.32
-
 2 Procede all’audizione di testimoni, alle ispezioni oculari e all’interrogatorio delle
+
 parti insieme con un secondo giudice.
 3 Le decisioni del giudice dell’istruzione non sono impugnabili dinanzi al Tribunale
 
@@ -882,15 +846,34 @@ Dibattimento
 
 1 Laddove si debbano giudicare diritti di carattere civile o accuse penali a tenore
 
-dell’articolo 6 paragrafo 1 della Convenzione del 4 novembre 195028 per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali, il giudice dell’istruzione
+dell’articolo 6 paragrafo 1 della Convenzione del 4 novembre 195029 per la salvaguardia dei diritti dell’uomo e delle libertà fondamentali, il giudice dell’istruzione
 ordina un dibattimento pubblico:
+26
+
+27
+28
+29
+
+12
+
+Introdotta dal n. 4 dell’all. alla LF del 22 giu. 2007 concernente l’Autorità federale di
+vigilanza sui mercati finanziari, in vigore dal 1° gen. 2009 (RU 2008 5207; FF 2006
+2625).
+RS 172.021
+RS 173.110
+RS 0.101
+
+Tribunale amministrativo federale
+
 a.
 
 ad istanza di parte; o
 
 b.
 
-qualora importanti interessi pubblici lo giustifichino.29
+qualora importanti interessi pubblici lo giustifichino.30
+
+173.32
 
 2 Il presidente della corte o il giudice unico può ordinare un dibattimento pubblico
 
@@ -933,11 +916,18 @@ Esecuzione viziata
 In caso di esecuzione viziata di sentenze del Tribunale amministrativo federale che
 non impongono il pagamento di una somma di denaro o la prestazione di una garanzia pecuniaria può essere interposto ricorso dinanzi al Consiglio federale. Quest’ultimo adotta le misure necessarie.
 
-28
-29
+Sezione 2:
+Disposizioni particolari per i procedimenti promossi mediante azione
+Art. 44
+1 Se il Tribunale amministrativo federale giudica in prima istanza, la procedura è
+retta dagli articoli 3–73 e 79–85 della legge del 4 dicembre 194731 di procedura
+civile federale.
 
-RS 0.101
+30
+31
+
 Nella versione francese della L, il cpv. 1 non comporta nessuna struttura.
+RS 273
 
 13
 
@@ -945,14 +935,8 @@ Nella versione francese della L, il cpv. 1 non comporta nessuna struttura.
 
 Autorità giudiziarie federali
 
-Sezione 2:
-Disposizioni particolari per i procedimenti promossi mediante azione
-Art. 44
-1 Se il Tribunale amministrativo federale giudica in prima istanza, la procedura è
-retta dagli articoli 3–73 e 79–85 della legge del 4 dicembre 194730 di procedura
-civile federale.
 2 Il Tribunale amministrativo federale accerta d’ufficio i fatti.
-3 Le tasse di giustizia e le spese ripetibili sono rette dagli articoli 63–65 PA31.32
+3 Le tasse di giustizia e le spese ripetibili sono rette dagli articoli 63–65 PA32.33
 
 Capitolo 4: Revisione, interpretazione e rettifica
 Sezione 1: Revisione
@@ -960,7 +944,7 @@ Art. 45
 
 Principio
 
-Gli articoli 121–128 della legge del 17 giugno 200533 sul Tribunale federale si
+Gli articoli 121–128 della legge del 17 giugno 200534 sul Tribunale federale si
 applicano per analogia alla revisione delle sentenze del Tribunale amministrativo
 federale.
 Art. 46
@@ -975,32 +959,13 @@ Art. 47
 Domanda di revisione
 
 Per il contenuto, la forma, il miglioramento e il completamento della domanda di
-revisione è applicabile l’articolo 67 capoverso 3 PA34.
+revisione è applicabile l’articolo 67 capoverso 3 PA35.
 
 Sezione 2: Interpretazione e rettifica
 Art. 48
-1 L’articolo 129 della legge del 17 giugno 200535 sul Tribunale federale si applica
+1 L’articolo 129 della legge del 17 giugno 200536 sul Tribunale federale si applica
 
 per analogia all’interpretazione e alla rettifica delle sentenze del Tribunale amministrativo federale.
-30
-31
-32
-33
-34
-
-14
-
-RS 273
-RS 172.021
-Introdotto dal n. 2 dell'all. alla L del 1° ott. 2010 sulla restituzione degli averi di
-provenienza illecita, in vigore dal 1° feb. 2011 (RU 2011 275; FF 2010 2871).
-RS 173.110
-RS 172.021
-
-Tribunale amministrativo federale
-
-173.32
-
 2 Dall’interpretazione o dalla rettifica decorre nuovamente un eventuale termine di
 
 ricorso.
@@ -1011,31 +976,50 @@ Art. 49
 Modifica del diritto vigente
 
 1 La modifica del diritto vigente è disciplinata nell’allegato.
+32
+33
+34
+35
+36
+
+14
+
+RS 172.021
+Introdotto dal n. 2 dell'all. alla L del 1° ott. 2010 sulla restituzione degli averi di
+provenienza illecita, in vigore dal 1° feb. 2011 (RU 2011 275; FF 2010 2871).
+RS 173.110
+RS 172.021
+RS 173.110
+
+Tribunale amministrativo federale
+
+173.32
+
 2 L’Assemblea federale può adeguare mediante ordinanza le disposizioni di leggi
 
 federali che, nonostante siano in contraddizione con la presente legge, non sono state
 modificate formalmente dalla stessa.
 Art. 50
 
-Coordinamento con la legge del 18 marzo 200536 sulle dogane
+Coordinamento con la legge del 18 marzo 200537 sulle dogane
 (nuova legge sulle dogane)
 
-…37
+…38
 Art. 51
 
-Coordinamento con il decreto federale del 17 dicembre 200438
+Coordinamento con il decreto federale del 17 dicembre 200439
 che approva e traspone nel diritto svizzero gli accordi bilaterali con
 l’UE per l’associazione della Svizzera alla normativa di Schengen e
-Dublino, art. 3 n. 7 (art. 182 cpv. 2 della LF del 14 dic. 199039
+Dublino, art. 3 n. 7 (art. 182 cpv. 2 della LF del 14 dic. 199040
 sull’imposta federale diretta, LIFD)
 
-…40
+…41
 Art. 52
 
-Coordinamento con la legge del 17 dicembre 200441 sulla
+Coordinamento con la legge del 17 dicembre 200442 sulla
 sorveglianza degli assicuratori (nuova LSA)
 
-…42
+…43
 Art. 53
 
 Disposizioni transitorie
@@ -1048,16 +1032,25 @@ ricorso al Tribunale federale o al Consiglio federale, è retta dal diritto prev
 pendenti presso le commissioni federali di ricorso o d’arbitrato o presso i servizi dei
 ricorsi dei dipartimenti al momento dell’entrata in vigore della presente legge. Il
 giudizio si svolge secondo il nuovo diritto processuale.
-35
-36
+
+Art. 54
+
+Referendum ed entrata in vigore
+
+1 La presente legge sottostà a referendum facoltativo.
+2 Il Consiglio federale ne determina l’entrata in vigore.
+
+Data dell’entrata in vigore: 1° gennaio 200744
+
 37
 38
 39
 40
 41
 42
+43
+44
 
-RS 173.110
 RS 631.0
 La modifica può essere consultata alla RU 2006 2197.
 RS 362
@@ -1065,45 +1058,23 @@ RS 642.11
 La modifica può essere consultata alla RU 2006 2197.
 RS 961.01
 La modifica può essere consultata alla RU 2006 2197.
+Art. 1 lett. b dell’O del 1° mar. 2006 (RU 2006 1069).
 
 15
 
 173.32
-Art. 54
 
 Autorità giudiziarie federali
 
-Referendum ed entrata in vigore
-
-1 La presente legge sottostà a referendum facoltativo.
-2 Il Consiglio federale ne determina l’entrata in vigore.
-
-Data dell’entrata in vigore: 1° gennaio 200743
-
-43
-
-16
-
-Art. 1 lett. b dell’O del 1° mar. 2006 (RU 2006 1069).
-
-Tribunale amministrativo federale
-
-173.32
 Allegato
 (art. 49 cpv. 1)
 
 Modifica del diritto vigente
 Gli atti normativi qui appresso sono modificati come segue:
-…44
+…45
 
-44
+45
 
-Le modifiche possono essere consultate alla RU 2006 2197.
+16
 
-17
-
-173.32
-
-18
-
-Autorità giudiziarie federali
+Le mod. possono essere consultate alla RU 2006 2197.
