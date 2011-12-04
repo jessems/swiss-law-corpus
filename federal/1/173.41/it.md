@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/72"
 title: "Legge del 20 marzo 2009 sul Tribunale federale dei brevetti (LTFB)"
 short: "LTFB"
 lang: "it"
-version: "2010-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20100301/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20100301-it-pdf-a.pdf"
+version: "2011-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20111205/it/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20111205-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Legge federale
+Legge
 sul Tribunale federale dei brevetti
 
 173.41
 
-(Legge sul Tribunale federale dei brevetti, LTFB)
-del 20 marzo 2009 (Stato 1° marzo 2010)
+(LTFB)
+del 20 marzo 2009 (Stato 5 dicembre 2011)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 191a capoverso 3 della Costituzione federale1;
@@ -194,6 +194,13 @@ dell’anno civile. D’intesa con la direzione del Tribunale, possono essere in
 portare a termine i procedimenti pendenti di cui si stanno occupando.
 3 I seggi divenuti vacanti sono riassegnati per il resto del periodo.
 
+Art. 14
+
+Destituzione
+
+L’autorità di nomina può destituire un giudice prima della scadenza del suo mandato
+se:
+
 3
 
 RS 172.220.1
@@ -201,14 +208,9 @@ RS 172.220.1
 3
 
 173.41
-Art. 14
 
 Autorità giudiziarie federali
 
-Destituzione
-
-L’autorità di nomina può destituire un giudice prima della scadenza del suo mandato
-se:
 a.
 
 intenzionalmente o per negligenza grave ha violato gravemente i suoi doveri
@@ -228,41 +230,12 @@ dovere.
 2 I giudici prestano giuramento davanti alla Corte plenaria.
 3 Il giuramento può essere sostituito dalla promessa solenne.
 
-Art. 16
-
-Immunità
-
-1 Contro un giudice ordinario in carica non può essere promosso alcun procedimento
-
-penale per un crimine o delitto non connesso alla sua posizione o attività ufficiale, se
-non con il suo consenso scritto o con l’autorizzazione della Corte plenaria.
-2 Rimane salvo l’arresto preventivo in caso di pericolo di fuga o, se si tratta di cri-
-
-mine, in caso di flagrante reato. Entro 24 ore l’autorità che ha ordinato l’arresto deve
-chiedere direttamente il beneplacito alla Corte plenaria, salvo che il magistrato
-arrestato non lo dia egli stesso per scritto.
-3 Il giudice che, all’atto dell’entrata in funzione, risulta già oggetto di un procedimento penale per un reato menzionato nel capoverso 1 può domandare alla Corte
-plenaria che vengano sospesi sia l’arresto sia le citazioni ad udienze. La domanda
-non ha effetto sospensivo.
-4 L’immunità non può essere invocata quando si tratta di una pena detentiva pronun-
-
-ciata con sentenza passata in giudicato la cui esecuzione è stata ordinata già prima
-dell’entrata in funzione.
-5 Se la Corte plenaria nega il consenso a procedere penalmente contro un giudice,
-
-l’autorità incaricata del perseguimento penale può, entro dieci giorni, interporre
-ricorso all’Assemblea federale.
+Art. 164
 Art. 17
 
 Rapporto di lavoro e retribuzione
 
 L’Assemblea federale disciplina mediante ordinanza il rapporto di lavoro e la retribuzione dei giudici.
-
-4
-
-Legge sul Tribunale federale dei brevetti
-
-173.41
 
 Capitolo 3: Organizzazione e amministrazione
 Art. 18
@@ -293,6 +266,18 @@ Art. 20
 Direzione del Tribunale
 
 1 La direzione del Tribunale è responsabile dell’amministrazione del Tribunale.
+
+4
+
+4
+
+Abrogato dal n. 5 dell'all. alla LF del 17 giu. 2011 (Richieste di soppressione
+dell’immunità), con effetto dal 5 dic. 2011 (RU 2011 4627; FF 2010 6497 6537).
+
+Legge sul Tribunale federale dei brevetti
+
+173.41
+
 2 La direzione del Tribunale si compone di tre persone, ossia dei due giudici ordinari
 
 e del vicepresidente. Se la vicepresidenza è esercitata da un giudice ordinario, la
@@ -324,13 +309,6 @@ giuridica.
 di cui almeno uno deve possedere una formazione tecnica e uno una formazione
 giuridica, se ciò pare opportuno ai fini dell’elaborazione del diritto giudiziale o per
 garantire una giurisprudenza uniforme.
-
-5
-
-173.41
-
-Autorità giudiziarie federali
-
 3 Se nell’ambito di un litigio deve pronunciarsi in diverse materie specifiche, su
 ordine del presidente il Tribunale decide in una composizione fino a sette giudici,
 dei quali almeno uno deve possedere una formazione giuridica.
@@ -368,6 +346,11 @@ la non entrata nel merito di azioni manifestamente inammissibili;
 b.
 
 le richieste di provvedimenti d’urgenza;
+5
+
+173.41
+
+Autorità giudiziarie federali
 
 c.
 
@@ -381,7 +364,7 @@ tramite acquiescenza o transazione;
 e.
 
 le azioni per il rilascio di una licenza ai sensi dell’articolo 40d della legge
-del 25 giugno 19544 sui brevetti.
+del 25 giugno 19545 sui brevetti.
 
 2 Il presidente può affidare tali compiti o alcuni di essi ad altri giudici con forma-
 
@@ -401,19 +384,9 @@ sultivo.
 2 Elaborano rapporti sotto la responsabilità di un giudice e redigono le sentenze del
 
 Tribunale federale dei brevetti.
-4
-
-6
-
-RS 232.14
-
-Legge sul Tribunale federale dei brevetti
-
-173.41
-
 3 Adempiono gli altri compiti che il regolamento affida loro.
 4 Il rapporto di lavoro e la retribuzione dei cancellieri sono retti dalla legge del
-24 marzo 20005 sul personale federale.
+24 marzo 20006 sul personale federale.
 
 Art. 25
 
@@ -441,6 +414,18 @@ l’esecuzione delle decisioni che ha adottato in competenza esclusiva.
 2 Gli competono anche altre azioni civili in materia brevettuale, in particolare quelle
 
 riguardanti il diritto a un brevetto o la cessione di brevetti. La competenza del Tribunale federale dei brevetti non esclude quella dei giudici cantonali.
+5
+6
+
+6
+
+RS 232.14
+RS 172.220.1
+
+Legge sul Tribunale federale dei brevetti
+
+173.41
+
 3 Il giudice cantonale che deve giudicare la nullità o la violazione del brevetto in via
 
 pregiudiziale o in via d’eccezione assegna alle parti un termine adeguato per promuovere dinanzi al Tribunale federale dei brevetti l’azione per violazione o l’azione
@@ -453,20 +438,10 @@ giudice cantonale riapre il procedimento senza prendere in considerazione la que
 nale di nullità o di violazione del brevetto, questi deferisce al Tribunale federale dei
 brevetti sia l’azione sia la domanda riconvenzionale.
 
-5
-
-RS 172.220.1
-
-7
-
-173.41
-
-Autorità giudiziarie federali
-
 Capitolo 5: Procedura
 Sezione 1: Diritto applicabile
 Art. 27
-La procedura dinanzi al Tribunale federale dei brevetti è retta dal Codice di procedura civile del 19 dicembre 20086, per quanto la legge del 25 giugno 19547 sui
+La procedura dinanzi al Tribunale federale dei brevetti è retta dal Codice di procedura civile del 19 dicembre 20087, per quanto la legge del 25 giugno 19548 sui
 brevetti o la presente legge non dispongano altrimenti.
 
 Sezione 2: Ricusazione
@@ -479,17 +454,31 @@ Sezione 3: Rappresentanza delle parti
 Art. 29
 1 Nei procedimenti volti ad appurare la validità di un brevetto, i consulenti in bre-
 
-vetti ai sensi dell’articolo 2 della legge del 20 marzo 20098 sui consulenti in brevetti
+vetti ai sensi dell’articolo 2 della legge del 20 marzo 20099 sui consulenti in brevetti
 possono rappresentare le parti dinanzi al Tribunale federale dei brevetti, purché
 esercitino la professione di consulente in brevetti a titolo indipendente.
 2 Su richiesta del Tribunale federale dei brevetti, il consulente in brevetti deve com-
 
 provare l’esercizio indipendente della sua professione mediante la presentazione di
 documenti idonei.
+7
+8
+9
+
+RS 272
+RS 232.14
+RS 935.62
+
+7
+
+173.41
+
+Autorità giudiziarie federali
+
 3 Durante tutte le udienze dinanzi al Tribunale federale dei brevetti, i consulenti in
 
-brevetti ai sensi dell’articolo 2 della legge federale del 20 marzo 2009 sui consulenti
-in brevetti possono chiarire gli aspetti tecnici della fattispecie.
+brevetti ai sensi dell’articolo 2 della legge del 20 marzo 2009 sui consulenti in
+brevetti possono chiarire gli aspetti tecnici della fattispecie.
 
 Sezione 4: Spese giudiziarie e gratuito patrocinio
 Art. 30
@@ -497,13 +486,6 @@ Art. 30
 Spese giudiziarie
 
 Sono spese giudiziarie:
-
-6
-7
-8
-
-8
-
 a.
 
 le spese processuali;
@@ -512,15 +494,7 @@ b.
 
 le spese ripetibili.
 
-RS 272; FF 2009 21
-RS 232.14
-RS 935.62; FF 2009 1673
-
-Legge sul Tribunale federale dei brevetti
-
 Art. 31
-
-173.41
 
 Spese processuali
 
@@ -565,7 +539,13 @@ Liquidazione delle spese giudiziarie in caso di gratuito patrocinio
 sono liquidate come segue:
 a.
 
+8
+
 il patrocinatore d’ufficio è indennizzato adeguatamente dal Tribunale federale dei brevetti;
+
+Legge sul Tribunale federale dei brevetti
+
+173.41
 
 b.
 
@@ -585,12 +565,6 @@ sono riscuotibili presso la controparte o si presume che non lo siano, il patroc
 d’ufficio è remunerato adeguatamente dalla cassa del Tribunale. La parte cui è stato
 concesso il gratuito patrocinio deve rifondere la cassa del Tribunale non appena la
 sua situazione glielo permette.
-
-9
-
-173.41
-
-Autorità giudiziarie federali
 
 Sezione 5: Direzione del processo e atti processuali
 Art. 35
@@ -629,6 +603,13 @@ Sezione 6: Perizie
 Art. 37
 1 Il perito presenta una perizia scritta.
 2 Le parti hanno la possibilità di presentare osservazioni scritte in merito alla perizia.
+
+9
+
+173.41
+
+Autorità giudiziarie federali
+
 3 Se un giudice con formazione tecnica vanta particolari conoscenze specifiche in
 
 materia, il suo parere è messo a verbale. Le parti hanno la possibilità di pronunciarsi
@@ -638,11 +619,6 @@ Sezione 7: Osservazioni in merito alle risultanze probatorie
 Art. 38
 Chiusa l’assunzione delle prove, il Tribunale federale dei brevetti, previa richiesta
 motivata, dà alle parti facoltà di esprimersi per scritto in merito alle risultanze probatorie.
-10
-
-Legge sul Tribunale federale dei brevetti
-
-173.41
 
 Sezione 8:
 Procedura e decisione per il rilascio di una licenza e per la modifica
@@ -651,9 +627,9 @@ della legge sui brevetti
 Art. 39
 1 La procedura di rilascio di una licenza e di modifica delle condizioni per il rilascio
 
-di una licenza secondo l’articolo 40d della legge del 25 giugno 19549 sui brevetti è
-avviata con un’azione proposta in una delle forme previste dall’articolo 128 del
-Codice di procedura civile del 19 dicembre 200810.
+di una licenza secondo l’articolo 40d della legge del 25 giugno 195410 sui brevetti è
+avviata con un’azione proposta in una delle forme previste dall’articolo 130 del
+Codice di procedura civile11.12
 2 La procedura deve essere conclusa entro un mese dal promovimento dell’azione.
 3 Per il rimanente si applicano le disposizioni del Codice di procedura civile del
 
@@ -671,23 +647,34 @@ Disposizione transitoria
 
 Il Tribunale federale dei brevetti giudica, in quanto sia competente, le cause pendenti dinanzi ai giudici cantonali al momento dell’entrata in vigore della presente
 legge, purché il dibattimento non abbia ancora avuto luogo.
+
+10
+11
+12
+
+10
+
+RS 232.14
+RS 272
+RU 2010 6413
+
+Legge sul Tribunale federale dei brevetti
+
 Art. 42
+
+173.41
 
 Referendum ed entrata in vigore
 
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore: 1° marzo 201011
-Gli art. 21, 23, 26–32 e 34–41, all. 2–4 entrano in vigore ulteriormente.
+Data dell'entrata in vigore: 1° marzo 201013
+Gli art. 21, 23, 26–32 e 34–41 entrano in vigore ulteriormente.
 
-9
-10
-11
+13
 
-RS 232.14
-RS 272; FF 2009 21
-DCF del 16 dic. 2009 (RU 2010 524).
+DCF del 16 dic. 2009
 
 11
 
@@ -700,118 +687,10 @@ Allegato
 
 Modifica del diritto vigente
 Le leggi qui appresso sono modificate come segue:
+… 14
 
-1. Legge del 24 marzo 200012 sul personale federale
-Art. 2 cpv. 1 lett. f
-...
-Art. 3 cpv. 3
-...
-
-2. Legge del 17 giugno 200513 sul Tribunale federale
-Art. 1 cpv. 2
-2 Esercita la vigilanza sulla gestione del Tribunale penale federale, del Tribunale
-
-amministrativo federale e del Tribunale federale dei brevetti.
-Art. 74 cpv. 2 lett. e
-2 Quando il valore litigioso non raggiunge l’importo determinante secondo il capo-
-
-verso 1, il ricorso è ammissibile:
-e.
-
-contro le decisioni del Tribunale federale dei brevetti.
-
-Art. 75 cpv. 1
-1 Il ricorso è ammissibile contro le decisioni pronunciate dalle autorità cantonali di
-
-ultima istanza, dal Tribunale amministrativo federale e dal Tribunale federale dei
-brevetti.
-Art. 100 cpv. 2 lett. d
-2 Il termine è di dieci giorni per i ricorsi contro le decisioni:
-
-d.
-
-12
-13
 14
 
 12
 
-del Tribunale federale dei brevetti in materia di rilascio di una licenza
-secondo l’articolo 40d della legge del 25 giugno 195414 sui brevetti.
-
-RS 172.220.1. Le modifiche qui appresso sono inserite nel testo menzionato.
-RS 173.110
-RS 232.14
-
-Legge sul Tribunale federale dei brevetti
-
-173.41
-
-Art. 107 cpv. 4
-4 Sui ricorsi interposti contro le decisioni del Tribunale federale dei brevetti in
-
-materia di rilascio di una licenza secondo l’articolo 40d della legge del 25 giugno
-195415 sui brevetti, il Tribunale federale decide entro un mese dalla presentazione
-del ricorso.
-
-3. Legge del 17 giugno 200516 sul Tribunale amministrativo federale
-Art. 33 lett. cbis
-Il ricorso è ammissibile contro le decisioni:
-cbis. del Tribunale federale dei brevetti in materia di rapporti di lavoro dei suoi
-giudici e del suo personale;
-
-4. Legge del 25 giugno 195417 sui brevetti
-Art. 77
-F. Provvedimenti 1 Chi chiede al giudice di ordinare provvedimenti cautelari può in
-cautelari
-
-particolare esigere che il giudice ordini:
-a.
-
-provvedimenti per assicurare le prove, salvaguardare lo stato
-di fatto o attuare a titolo provvisorio le pretese di omissione o
-di cessazione della turbativa;
-
-b.
-
-una descrizione esatta:
-1. dei procedimenti che si presumono applicati illecitamente,
-2. dei prodotti che si presumono fabbricati illecitamente e
-dei mezzi tecnici che sono serviti alla loro fabbricazione;
-oppure
-
-c.
-
-il sequestro di tali oggetti.
-
-2 La parte che richiede una descrizione deve rendere verosimile che un
-
-suo diritto è stato violato o rischia di essere violato.
-3 Se la controparte fa valere segreti di fabbricazione o di affari, il
-
-giudice adotta i provvedimenti necessari alla loro tutela. Può vietare
-alla parte richiedente di partecipare alla realizzazione della descrizione.
-
-15
-16
-17
-
-RS 232.14
-RS 173.32
-RS 232.14
-
-13
-
-173.41
-
-Autorità giudiziarie federali
-
-4 La descrizione, con o senza sequestro, è realizzata da un membro del
-Tribunale federale dei brevetti, all’occorrenza con l’ausilio di un
-perito. Se necessario, la descrizione è realizzata con la collaborazione
-delle autorità cantonali competenti.
-5 Prima che la parte richiedente prenda conoscenza del risultato della
-
-descrizione, la controparte ha la facoltà di pronunciarsi in merito.
-
-14
+Le mod. possono essere consultate alla RU 2010 513.
