@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489"
 title: "Loi fédérale du 14 mars 1958 sur la responsabilité de la Confédération, des membres de ses autorités et de ses fonctionnaires (Loi sur la responsabilité, LRCF)"
 short: "LRCF"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20110101-fr-pdf-a.pdf"
+version: "2011-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20111205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20111205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ des membres de ses autorités et de ses fonctionnaires
 170.32
 
 (Loi sur la responsabilité, LRCF1)
-du 14 mars 1958 (Etat le 1er janvier 2011)
+du 14 mars 1958 (Etat le 5 décembre 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
-vu l’art. 117 de la constitution2,3
+vu l’art. 146 de la Constitution2,3
 vu le message du Conseil fédéral du 29 juin 19564,
 arrête:
 
@@ -60,16 +60,16 @@ Abréviation introduite par le ch. II 1 de l’annexe à la loi du 19 mars 2010 
 l’organisation des autorités pénales, en vigueur depuis le 1er janv. 2011
 (RO 2010 3267; FF 2008 7371).
 2
-[RS 1 3]. A la disposition mentionnée correspond actuellement l’art. 146 de la
-constitution du 18 avril 1999 (RS 101).
+RS 101
 3
-Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 8 oct. 1999, en vigueur depuis le
-1er janv. 2000 (RO 2000 273; FF 1999 4471 5299).
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 17 juin 2011 (Examen des requêtes
+visant à lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4627; FF 2010
+6719 6759).
 4
 FF 1956 I 1420
 5
-Abrogée par le le ch. II 2 de l’annexe à la loi du 13 déc. 2002 sur le Parlement, avec effet
-au 1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
+Abrogée par le ch. II 2 de l’annexe à la loi du 13 déc. 2002 sur le Parlement, avec effet au
+1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
 6
 Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
@@ -153,7 +153,7 @@ Art. 6
 te de circonstances particulières, allouer à la victime de lésions corporelles ou, en
 cas de mort d’homme, à la famille, une indemnité équitable à titre de réparation
 morale.12
-2 Celui qui subit une atteinte illicite à sa personnalité a droit, en cas de faute du fonctionnaire, à une somme d’argent à titre de réparation morale, pour autant que la gravité de l’atteinte le justifie et que l’auteur ne lui ait pas donné satisfaction autrement13 14.
+2 Celui qui subit une atteinte illicite à sa personnalité a droit, en cas de faute du fonctionnaire, à une somme d’argent à titre de réparation morale, pour autant que la gravité de l’atteinte le justifie et que l’auteur ne lui ait pas donné satisfaction autrement13.14
 
 Art. 7
 Lorsque la Confédération répare le dommage, elle a contre le fonctionnaire qui l’a
@@ -177,7 +177,7 @@ Nouvelle teneur selon le ch. 1 de l’annexe à l’O du 3 fév. 1993 sur les au
 décisions peuvent être déférées au Tribunal fédéral ou au Tribunal fédéral des assurances,
 en vigueur depuis le 1er janv. 1994 (RO 1993 901).
 Dans le texte allemand «… und diese nicht anders wiedergutgemacht worden ist» et dans
-le texte italien «… e questa non sia stata riparata in altro modo ….» (… et que le
+le texte italien «… e questa non sia stata riparata in altro modo …» (… et que le
 préjudice subi n’ait pas été réparé autrement …).
 Nouvelle teneur selon le ch. II 2 de la LF du 16 déc. 1983, en vigueur depuis le
 1er juillet 1985 (RO 1984 778; FF 1982 II 661).
@@ -248,46 +248,41 @@ des crimes et délits commis par des fonctionnaires dans l’exercice de leurs f
 2 Les dispositions du code pénal militaire20 et la loi fédérale du 28 juin 188921 sur
 l’organisation judiciaire et la procédure pénale pour l’armée fédérale sont applicables aux fonctionnaires soumis à la juridiction militaire.
 
-Art. 14
-1 Une autorisation de l’Assemblée fédérale est nécessaire pour ouvrir une poursuite
+Art. 1422
+1 Une autorisation des commissions compétentes de l’Assemblée fédérale est néces-
 
-pénale contre des membres d’autorités ou des magistrats élus par l’Assemblée fédérale en raison d’infractions en rapport avec leur activité ou situation officielle.22
-2 En pareil cas, chacun des deux conseils désigne une commission chargée d’exa-
+saire pour ouvrir une poursuite pénale contre des membres d’autorités ou des magistrats élus par l’Assemblée fédérale en raison d’infractions en rapport direct avec leur
+activité ou situation officielle. La commission compétente de chacun des conseils de
+l’Assemblée fédérale est indiquée dans leurs règlements respectifs.
+2 Les
 
-miner l’affaire. Après avoir donné au prévenu l’occasion de se prononcer, la commission propose d’accorder ou de refuser l’autorisation.
-3 …23
-4 Si les deux conseils décident d’accorder l’autorisation, ils statuent également sur la
+présidents des conseils désignent, conformément à l’art. 84 de la loi du
+13 décembre 2002 sur le Parlement (LParl)23, le conseil dont la commission examine
+en priorité la requête visant à lever l’immunité.
 
-suspension provisoire du prévenu.24
-5 Lorsque des circonstances particulières le justifient, le prévenu peut être renvoyé
+3 Pour le reste, les art. 17, al. 2 à 4, et 17a, al. 2, 3, 5 et 6 LParl s’appliquent par
 
-devant le Tribunal pénal fédéral même si l’infraction ressortit à la juridiction cantonale.25
-6 Lorsque l’autorisation est accordée et l’affaire renvoyée devant le Tribunal pénal
-
-fédéral, l’Assemblée fédérale (Chambres réunies) désigne un procureur général
-extraordinaire.26
+analogie.
+4 Les deux commissions donnent au prévenu l’occasion de se prononcer.
+5 Si les deux commissions décident d’autoriser la poursuite pénale, elles peuvent
+siéger ensemble en tant que commission de l’Assemblée fédérale (Chambres
+réunies) et proposer à cette dernière la suspension provisoire du prévenu. La composition de cette commission est régie par l’art. 39, al. 4, LParl. Si nécessaire, les
+bureaux relèvent ou réduisent chacun le nombre des membres de la commission afin
+que sa composition soit conforme.
 
 20
 21
 22
+
 23
-24
-25
-26
 
 RS 321.0
 [RS 3 451; RO 1951 439 ch. II, 1968 228 ch. III. RO 1979 1059 art. 219]. Actuellement
 «la procédure pénale militaire du 23 mars 1979» (RS 322.1).
-Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 13 déc. 2002 sur le Parlement,
-en vigueur depuis le 1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
-Abrogé par le ch. II 2 de l’annexe à la loi du 13 déc. 2002 sur le Parlement, avec effet au
-1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
-Nouvelle teneur selon le ch. II 2 de l’annexe à la loi du 13 déc. 2002 sur le Parlement,
-en vigueur depuis le 1er déc. 2003 (RO 2003 3543; FF 2001 3298 5181).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er août 2003 (RO 2003 2133; FF 2001 4000).
-Nouvelle teneur selon le ch. 4 de l’annexe à la LF du 4 oct. 2002 sur le Tribunal pénal
-fédéral, en vigueur depuis le 1er août 2003 (RO 2003 2133; FF 2001 4000).
+Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 17 juin 2011 (Examen des requêtes
+visant à lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4627; FF 2010
+6719 6759).
+RS 171.10
 
 5
 
@@ -295,48 +290,45 @@ fédéral, en vigueur depuis le 1er août 2003 (RO 2003 2133; FF 2001 4000).
 
 Responsabilité
 
-Art. 14bis 27
+Art. 14bis24
 1 Une autorisation est en particulier nécessaire pour lever le secret postal ou le secret
-des télécommunications au sens de l’art. 321ter du code pénal28, à l’égard de l’une
+des télécommunications au sens de l’art. 321ter du code pénal25, à l’égard de l’une
 des personnes mentionnées à l’art. 14, lorsqu’il s’agit de poursuivre ou de prévenir
-une infraction.29 L’autorisation sera toujours nécessaire lorsque de telles mesures
+une infraction.26 L’autorisation sera toujours nécessaire lorsque de telles mesures
 sont prises à l’égard d’une de ces personnes aux fins de surveiller un tiers avec
 lequel elle est en relation à raison de ses fonctions officielles.
 2 Dans ce cas, une commission formée des présidents et des vice-présidents des deux
 
 conseils statue sur la délivrance ou le refus de l’autorisation. Celle-ci est refusée
-lorsque sa délivrance n’est pas approuvée par trois membres de la commission au
-moins.
+lorsque sa délivrance n’est pas approuvée par cinq membres de la commission au
+moins.27
 3 Les délibérations et les décisions de la commission sont secrètes.
 4 Les dispositions précédentes sont également applicables lorsque, pour une pre-
 
 mière constatation des faits ou pour assurer les preuves, d’autres mesures d’enquête
 ou d’instruction se révèlent nécessaires à l’égard des personnes mentionnées à
-l’art. 14. Aussitôt que les mesures autorisées par la commission seront exécutées, il y
-aura lieu de requérir l’autorisation des chambres fédérales en vue d’une poursuite
-pénale, à moins que la procédure ne soit suspendue. Aucune arrestation ne pourra
-avoir lieu sans l’autorisation des chambres fédérales.
-Art. 14ter 30
-Lorsqu’il y a contestation sur le point de savoir si l’autorisation est nécessaire, il
-appartient aux conseils législatifs de décider, ou à la commission s’il s’agit d’un cas
-prévu à l’art. 14bis.
+l’art. 14. Dès que les mesures autorisées par la commission sont exécutées, il y a
+lieu, conformément à l’art. 14, de requérir l’autorisation des commissions compétentes de l’Assemblée fédérale en vue d’une poursuite pénale, à moins que la procédure
+ne soit suspendue. Aucune arrestation ne peut avoir lieu sans cette autorisation.28
+Art. 14ter29
+Lorsque la nécessité d’une autorisation est contestée, il appartient aux commissions
+compétentes en matière d’autorisation de trancher.
 Art. 15
 1 Une autorisation du Département fédéral de justice et police est nécessaire pour
 
 ouvrir une poursuite pénale contre des fonctionnaires en raison d’infractions en rapport avec leur activité ou leur situation officielle, exception faite des infractions en
 matière de circulation routière. Cette autorisation est délivrée:
-a.
+24
 
+25
+26
 27
 
 28
+
 29
-30
 
 6
-
-par la Délégation administrative de l’Assemblée fédérale pour le personnel
-des Services du Parlement;
 
 Introduit par le ch. I de la LF du 6 oct. 1972 modifiant des dispositions relatives au secret
 postal, téléphonique et télégraphique, ainsi qu’à l’immunité, en vigueur depuis le
@@ -344,22 +336,35 @@ postal, téléphonique et télégraphique, ainsi qu’à l’immunité, en vigue
 RS 311.0
 Nouvelle teneur selon le ch. 2 de l’appendice à la LF du 30 avril 1997 sur la poste,
 en vigueur depuis le 1er janv. 1998 (RO 1997 2452; FF 1996 III 1201).
+Nouvelle teneur de la phrase selon le ch. 1 de l’annexe à la LF du 17 juin 2011 (Examen
+des requêtes visant à lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4627;
+FF 2010 6719 6759).
+Nouvelle teneur des 2e et 3e phrases selon le ch. 1 de l’annexe à la LF du 17 juin 2011
+(Examen des requêtes visant à lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO
+2011 4627; FF 2010 6719 6759).
 Introduit par le ch. I de la LF du 6 oct. 1972 modifiant des dispositions relatives au secret
-postal, téléphonique et télégraphique, ainsi qu’à l’immunité, en vigueur depuis le
-1er juillet 1973 (RO 1973 925; FF 1971 II 373 480).
+postal, téléphonique et télégraphique, ainsi qu’à l’immunité (RO 1973 925; FF 1971 II
+373 480). Nouvelle teneur selon le ch. 1 de l’annexe à la LF du 17 juin 2011 (Examen
+des requêtes visant à lever l’immunité), en vigueur depuis le 5 déc. 2011 (RO 2011 4627;
+FF 2010 6719 6759).
 
 170.32
 
 Loi
+
+a.
+
+par la Délégation administrative de l’Assemblée fédérale pour le personnel
+des Services du Parlement;
 
 b.
 
 par la Commission administrative du tribunal concerné pour le personnel du
 Tribunal fédéral, du Tribunal pénal fédéral et du Tribunal administratif fédéral;
 
-c.31 par l’Autorité de surveillance du Ministère public de la Confédération pour
+c.30 par l’Autorité de surveillance du Ministère public de la Confédération pour
 le personnel de son secrétariat;
-d.32 par le procureur général pour le personnel du Ministère public de la Confédération qu’il a lui-même nommé.33
+d.31 par le procureur général pour le personnel du Ministère public de la Confédération qu’il a lui-même nommé.32
 2 Les autorités cantonales de poursuite pénale auxquelles de telles infractions sont
 
 dénoncées doivent immédiatement requérir cette autorisation et prendre les mesures
@@ -367,28 +372,28 @@ conservatoires urgentes.
 3 Lorsqu’une infraction et les conditions légales de la poursuite pénale paraissent
 
 réalisées, l’autorisation ne peut être refusée que dans les cas de peu de gravité et si,
-au vu de toutes les circonstances, une mesure disciplinaire34 du coupable paraît suffisante.
+au vu de toutes les circonstances, une mesure disciplinaire33 du coupable paraît suffisante.
 4 La décision accordant l’autorisation est définitive.
 5 Le refus du Département fédéral de justice et police ou de la Délégation adminis-
 
 trative de l’Assemblée fédérale de délivrer l’autorisation peut faire l’objet d’un
-recours devant le Tribunal administratif fédéral. Les décisions des tribunaux fédéraux sur la délivrance de l’autorisation sont définitives.35
-5bis Le ministère public qui a requis l’autorisation a qualité pour recourir.36
-6 ...37
+recours devant le Tribunal administratif fédéral. Les décisions des tribunaux fédéraux sur la délivrance de l’autorisation sont définitives.34
+5bis Le ministère public qui a requis l’autorisation a qualité pour recourir.35
+6 ...36
 
 Art. 16
 1 Lorsqu’un fonctionnaire commet une infraction contre ses devoirs de fonction, la
 loi suisse lui est aussi applicable si l’acte a été commis à l’étranger.
 
+30
 31
 32
 33
+
 34
-
 35
-36
 
-37
+36
 
 Introduite par le ch. II 1 de l’annexe à la loi du 19 mars 2010 sur l’organisation des
 autorités pénales, en vigueur depuis le 1er janv. 2011 (RO 2010 3267; FF 2008 7371).
@@ -398,7 +403,7 @@ Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 17 juin 2005 sur le Tr
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Nouvelle expression selon le ch. 1 de l’appendice à la LF du 19 déc. 1986, en vigueur
 depuis le 1er juillet 1987 (RO 1987 932; FF 1986 II 317). Il a été tenu compte de cette
-modification dans tout le présent texte.
+mod. dans tout le présent texte.
 Nouvelle teneur selon le ch. 8 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
 administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Introduit par le ch. 2 de l’annexe à la LF du 8 oct. 1999 (RO 2000 273; FF 1999 4471).
@@ -416,9 +421,9 @@ Responsabilité
 2 Lorsqu’un fonctionnaire commet à l’étranger une autre infraction en rapport avec
 
 son activité ou sa situation officielle, la loi suisse lui est applicable si l’acte est aussi
-punissable au lieu où il a été commis; toutefois, l’art. 6, ch. 2, du code pénal suisse38
+punissable au lieu où il a été commis; toutefois, l’art. 6, ch. 2, du code pénal suisse37
 est alors applicable par analogie.
-3 L’art. 4 du code pénal suisse39 est réservé.
+3 L’art. 4 du code pénal suisse38 est réservé.
 
 Chapitre IV La responsabilité disciplinaire
 Art. 17
@@ -443,8 +448,8 @@ ordinaire qui est chargée d’exécuter des tâches de droit public par la Conf
 cause sans droit, dans l’exercice de cette activité, un dommage à un tiers ou à la
 Confédération:
 
+37
 38
-39
 
 8
 
@@ -471,14 +476,14 @@ Loi
 2 Les art. 13 ss s’appliquent par analogie à la responsabilité pénale. Ils ne s’appli-
 
 quent pas à la responsabilité pénale des employés et des délégués des entreprises de
-transport concessionnaires.40
+transport concessionnaires.39
 3 L’institution statue sur les réclamations contestées de tiers ou de la Confédération
 
 qui sont dirigées contre elle ainsi que sur les réclamations de l’institution dirigées
 contre les organes ou les employés fautifs. La procédure de recours est régie par les
-dispositions générales de la procédure fédérale.41
+dispositions générales de la procédure fédérale.40
 
-Chapitre Va42
+Chapitre Va41
 Responsabilité des dommages découlant de l’exploitation du Système
 d’information Schengen
 Art. 19a
@@ -492,16 +497,16 @@ Art. 19b
 La Confédération répond du dommage causé à un tiers lésé sans qu’une action
 illicite soit prouvée, aux conditions suivantes:
 
+39
 40
+
 41
 
 42
 
-43
-
 a.
 
-les autorités d’un autre Etat lié par un des accords d’association à Schengen43 ont, lors de l’utilisation du Système d’information Schengen, saisi des
+les autorités d’un autre Etat lié par un des accords d’association à Schengen42 ont, lors de l’utilisation du Système d’information Schengen, saisi des
 données inexactes ou enregistré sans droit un signalement;
 
 b.
@@ -544,12 +549,12 @@ Art. 20
 demande de dommages-intérêts ou d’indemnité à titre de réparation morale dans
 l’année à compter du jour où il a eu connaissance du dommage, et en tout cas dans
 les dix ans à compter de l’acte dommageable du fonctionnaire.
-2 La demande doit être adressée au Département fédéral des finances44.
+2 La demande doit être adressée au Département fédéral des finances43.
 3 Si, dans les cas visés à l’art. 10, al. 2, la Confédération conteste la demande ou si
 
 elle ne prend pas position dans les trois mois, le lésé doit introduire action dans un
-nouveau délai de six mois sous peine de péremption.45
-Art. 2146
+nouveau délai de six mois sous peine de péremption.44
+Art. 2145
 Le droit de recours de la Confédération contre le fonctionnaire se prescrit par un an à
 compter de la reconnaissance ou de la constatation exécutoire de la responsabilité de
 la Confédération et en tout cas par dix ans à compter de l’acte dommageable du
@@ -565,10 +570,10 @@ l’acte disciplinairement répréhensible et en tout cas trois ans après la de
 raison du même fait ou jusqu’à droit connu sur les recours exercés dans la procédure
 disciplinaire.
 
-44
+43
 
+44
 45
-46
 
 10
 
@@ -640,22 +645,22 @@ entrée en vigueur, notamment:
 a.
 
 la loi fédérale du 9 décembre 1850 sur la responsabilité des autorités et des
-fonctionnaires de la Confédération47;
+fonctionnaires de la Confédération46;
 
 b.
 
-l’art. 91 de la loi fédérale du 5 avril 1910 sur les postes suisses48;
+l’art. 91 de la loi fédérale du 5 avril 1910 sur les postes suisses47;
 
 c.
 
-les art. 29, 35 et 36 de la loi fédérale du 30 juin 1927 sur le statut des fonctionnaires49.
+les art. 29, 35 et 36 de la loi fédérale du 30 juin 1927 sur le statut des fonctionnaires48.
 
-Date de l’entrée en vigueur: 1er janvier 195950
+Date de l’entrée en vigueur: 1er janvier 195949
 
+46
 47
 48
 49
-50
 
 12
 

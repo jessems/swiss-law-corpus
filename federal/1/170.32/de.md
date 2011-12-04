@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489"
 title: "Bundesgesetz vom 14. März 1958 über die Verantwortlichkeit des Bundes sowie seiner Behördemitglieder und Beamten (Verantwortlichkeitsgesetz, VG)"
 short: "VG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20110101-de-pdf-a.pdf"
+version: "2011-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1958/1413_1483_1489/20111205/de/pdf-a/fedlex-data-admin-ch-eli-cc-1958-1413_1483_1489-20111205-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ sowie seiner Behördemitglieder und Beamten
 170.32
 
 (Verantwortlichkeitsgesetz, VG)1
-vom 14. März 1958 (Stand am 1. Januar 2011)
+vom 14. März 1958 (Stand am 5. Dezember 2011)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
-gestützt auf Artikel 117 der Bundesverfassung2;3
+gestützt auf Artikel 146 der Bundesverfassung2,3
 nach Einsicht in eine Botschaft des Bundesrates vom 29. Juni 19564,
 beschliesst:
 
@@ -48,21 +48,15 @@ e.
 
 die Beamten und übrigen Arbeitskräfte des Bundes;
 
-f.
-
-alle anderen Personen, insoweit sie unmittelbar mit öffentlichrechtlichen
-Aufgaben des Bundes betraut sind.
-
 AS 1958 1413
 1
 Abk. eingefügt durch Anhang Ziff. II 1 des Strafbehördenorganisationsgesetzes vom
 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
 2
-[BS 1 3]. Der genannten Bestimmung entspricht heute Art. 146 der BV vom
-18. April 1999 (SR 101).
+SR 101
 3
-Fassung gemäss Anhang Ziff. 2 des BG vom 8. Okt. 1999, in Kraft seit 1. Jan. 2000
-(AS 2000 273; BBl 1999 4809 5979).
+Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2011 (Gesuche um Aufhebung der
+Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
 4
 BBl 1956 I 1393
 5
@@ -79,7 +73,12 @@ Eingefügt durch Anhang Ziff. II 1 des Strafbehördenorganisationsgesetzes vom
 
 170.32
 
+f.
+
 Verantwortlichkeit
+
+alle anderen Personen, insoweit sie unmittelbar mit öffentlichrechtlichen
+Aufgaben des Bundes betraut sind.
 
 2 Ausgenommen sind die Angehörigen der Armee mit Bezug auf ihre militärische
 
@@ -246,48 +245,47 @@ die sie in ihrer amtlichen Stellung verübt haben, gelten die besonderen bundesr
 
 Militärstrafgesetzes vom 13. Juni 192719 und der Militärstrafgerichtsordnung vom
 28. Juni 188920 anzuwenden.
-Art. 14
+Art. 1421
 1 Die Strafverfolgung von durch die Bundesversammlung gewählten Behördemit-
 
-gliedern und Magistratspersonen wegen strafbarer Handlungen, die sich auf ihre
-amtliche Tätigkeit oder Stellung beziehen, bedarf einer Ermächtigung der eidgenössischen Räte.21
-2 Ist ein solcher Fall zu behandeln, so bestellt jeder der beiden Räte eine Kommission
+gliedern und Magistratspersonen wegen strafbarer Handlungen, die sich unmittelbar
+auf ihre amtliche Tätigkeit oder Stellung beziehen, bedarf einer Ermächtigung der
+zuständigen Kommissionen der eidgenössischen Räte. Das Geschäftsreglement jedes
+Rates bezeichnet die zuständige Kommission.
+2 Die Ratspräsidentinnen oder Ratspräsidenten bestimmen nach Artikel 84 des Par-
 
-zur Prüfung. Die Kommission stellt, nachdem sie dem Beschuldigten Gelegenheit zu
-einer Stellungnahme gegeben hat, Antrag, ob die Ermächtigung zu erteilen oder zu
-verweigern sei.
-3 …22
-4 Stimmen beide Räte darin überein, dass die Ermächtigung zu erteilen ist, so
-beschliessen sie auch über die vorläufige Einstellung im Amte.23
-5 Wo es nach den Umständen des Falles gerechtfertigt erscheint, kann der Beschul-
+lamentsgesetzes vom 13. Dezember 200222 (ParlG) denjenigen Rat, dessen Kommission das Gesuch um Aufhebung der Immunität zuerst behandelt.
+3 Die Artikel 17 Absätze 2-4 sowie 17a Absätze 2, 3, 5 und 6 ParlG gelten sinngemäss.
+4 Die Kommissionen geben dem Beschuldigten Gelegenheit zur Stellungnahme.
+5 Stimmen beide Kommissionen darin überein, dass die Ermächtigung zu erteilen ist,
 
-digte auch dann dem Bundesstrafgericht überwiesen werden, wenn die strafbare
-Handlung der kantonalen Gerichtsbarkeit untersteht.24
-6 Wird die Ermächtigung zur Strafverfolgung erteilt und der Fall dem Bundesstraf-
+so können sie in gemeinsamer Sitzung als Kommission der Vereinigten Bundesversammlung dieser die vorläufige Einstellung im Amte beantragen. Die Zusammensetzung dieser Kommission richtet sich nach Artikel 39 Absatz 4 ParlG. Entspricht die
+Kommission eines Rates dieser Zusammensetzung nicht, so ergänzt oder reduziert
+das Büro dieses Rates die Mitgliederzahl entsprechend.
+Art. 14bis 23
+1 Eine Ermächtigung ist insbesondere erforderlich, wenn zur Verfolgung oder Ver-
 
-gericht überwiesen, so hat die Vereinigte Bundesversammlung einen ausserordentlichen Bundesanwalt zu bezeichnen.25
+hinderung einer strafbaren Handlung das Post- oder das Fernmeldegeheimnis nach
+Artikel 321ter des Strafgesetzbuches24 gegenüber einer der in Artikel 14 genannten
 
 19
 20
 21
 22
 23
+
 24
-25
 
 SR 321.0
 [BS 3 456; AS 1951 437 Ziff. II, 1968 212 Ziff. III. AS 1979 1059 Art. 216]. Siehe heute:
 den Militärstrafprozess vom 23. März 1979 (SR 322.1).
-Fassung gemäss Anhang Ziff. II 2 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft
-seit 1. Dez. 2003 (AS 2003 3543; BBl 2001 3467 5428).
-Aufgehoben durch Anhang Ziff. II 2 des Parlamentsgesetzes vom 13. Dez. 2002, mit
-Wirkung seit 1. Dez. 2003 (AS 2003 3543; BBl 2001 3467 5428).
-Fassung gemäss Anhang Ziff. II 2 des Parlamentsgesetzes vom 13. Dez. 2002, in Kraft
-seit 1. Dez. 2003 (AS 2003 3543; BBl 2001 3467 5428).
-Fassung gemäss Anhang Ziff. 4 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. Aug. 2003 (AS 2003 2133; BBl 2001 4202).
-Fassung gemäss Anhang Ziff. 4 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kraft seit
-1. Aug. 2003 (AS 2003 2133; BBl 2001 4202).
+Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2011 (Gesuche um Aufhebung der
+Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627; BBl 2010 7345 7385).
+SR 171.10
+Eingefügt durch Ziff. I des BG vom 6. Okt. 1972 über die Änderung von Bestimmungen
+betreffend das Post-, Telefon- und Telegrafengeheimnis und die Immunität, in Kraft seit
+1. Juli 1973 (AS 1973 925; BBl 1971 II 369 481).
+SR 311.0
 
 5
 
@@ -295,70 +293,70 @@ Fassung gemäss Anhang Ziff. 4 des Strafgerichtsgesetzes vom 4. Okt. 2002, in Kr
 
 Verantwortlichkeit
 
-Art. 14bis 26
-1 Eine Ermächtigung ist insbesondere erforderlich, wenn zur Verfolgung oder Ver-
-
-hinderung einer strafbaren Handlung das Post- oder das Fernmeldegeheimnis nach
-Artikel 321ter des Strafgesetzbuches27 gegenüber einer der in Artikel 14 genannten
-Personen aufgehoben werden soll.28 Die Ermächtigung ist stets erforderlich, wenn
+Personen aufgehoben werden soll.25 Die Ermächtigung ist stets erforderlich, wenn
 mit Massnahmen gegen eine dieser Personen ein Dritter überwacht werden soll, mit
 dem sie auf Grund ihres Amtes in Beziehung steht.
 2 Über Erteilung oder Verweigerung der Ermächtigung entscheidet in diesen Fällen
 
 eine Kommission, die aus den Präsidenten und den Vizepräsidenten beider Räte
-besteht. Wenn nicht mindestens drei Kommissionsmitglieder zustimmen, ist die
-Ermächtigung verweigert.
+besteht. Stimmen nicht mindestens fünf Kommissionsmitglieder zu, so ist die Ermächtigung verweigert.26
 3 Die Verhandlungen und Beschlüsse der Kommission sind geheim.
 4 Die vorstehenden Bestimmungen sind ebenfalls anwendbar, wenn für eine erste
 
 Abklärung des Sachverhalts oder zur Beweissicherung andere Massnahmen der
 Ermittlung oder Strafuntersuchung gegen eine der in Artikel 14 genannten Personen
-notwendig sind. Sobald die von der Kommission bewilligten Massnahmen durchgeführt sind, ist die Ermächtigung der eidgenössischen Räte zur Strafverfolgung einzuholen, es sei denn, das Verfahren werde eingestellt. Eine Verhaftung ist ohne
-Ermächtigung der eidgenössischen Räte unzulässig.
-Art. 14ter 29
-Ist streitig, ob die Ermächtigung erforderlich sei, so entscheiden die eidgenössischen
-Räte, im Falle von Artikel 14bis die Kommission.
+notwendig sind. Sobald die von der Kommission bewilligten Massnahmen durchgeführt sind, ist nach Artikel 14 die Ermächtigung der zuständigen Kommissionen der
+eidgenössischen Räte zur Strafverfolgung einzuholen, es sei denn, das Verfahren
+werde eingestellt. Eine Verhaftung ohne diese Ermächtigung ist unzulässig.27
+Art. 14ter 28
+Ist streitig, ob die Ermächtigung erforderlich sei, so entscheiden die Kommissionen,
+die für die Ermächtigung zuständig sind.
 Art. 15
 1 Die Strafverfolgung von Beamten wegen strafbarer Handlungen, die sich auf ihre
 
 amtliche Tätigkeit oder Stellung beziehen, ausgenommen wegen Widerhandlungen
 im Strassenverkehr, bedarf einer Ermächtigung des Eidgenössischen Justiz- und
 Polizeidepartements. Diese Ermächtigung erteilt:
-a.
 
+25
 26
 
 27
+
 28
-29
 
 6
+
+a.
 
 die Verwaltungsdelegation der Bundesversammlung für das Personal der
 Parlamentsdienste;
 
-Eingefügt durch Ziff. I des BG vom 6. Okt. 1972 über die Änderung von Bestimmungen
-betreffend das Post-, Telefon- und Telegrafengeheimnis und die Immunität, in Kraft seit
-1. Juli 1973 (AS 1973 925; BBl 1971 II 369 481).
-SR 311.0
-Fassung gemäss Anhang Ziff. 2 des Postgesetzes vom 30. April 1997, in Kraft seit
-1. Jan. 1998 (AS 1997 2452; BBl 1996 III 1249).
-Eingefügt durch Ziff. I des BG vom 6. Okt. 1972 über die Änderung von Bestimmungen
-betreffend das Post-, Telefon- und Telegrafengeheimnis und die Immunität, in Kraft seit
-1. Juli 1973 (AS 1973 925; BBl 1971 II 369 481).
-
-Verantwortlichkeitsgesetz
-
 b.
-
-170.32
 
 die Verwaltungskommission des jeweiligen Gerichts für das Personal des
 Bundesgerichts, des Bundesstrafgerichts und des Bundesverwaltungsgerichts;
 
-c.30 die Aufsichtsbehörde über die Bundesanwaltschaft für das Personal ihres
+Fassung gemäss Anhang Ziff. 2 des Postgesetzes vom 30. April 1997, in Kraft seit
+1. Jan. 1998 (AS 1997 2452; BBl 1996 III 1249).
+Fassung des zweiten Satzes gemäss Anhang Ziff. 1 des BG vom 17. Juni 2011 (Gesuche
+um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627;
+BBl 2010 7345 7385).
+Fassung des zweiten und dritten Satzes gemäss Anhang Ziff. 1 des BG vom 17. Juni 2011
+(Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627;
+BBl 2010 7345 7385).
+Eingefügt durch Ziff. I des BG vom 6. Okt. 1972 über die Änderung von Bestimmungen
+betreffend das Post-, Telefon- und Telegrafengeheimnis und die Immunität (AS 1973 925;
+BBl 1971 II 369 481). Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2011 (Gesuche um Aufhebung der Immunität), in Kraft seit 5. Dez. 2011 (AS 2011 4627;
+BBl 2010 7345 7385).
+
+Verantwortlichkeitsgesetz
+
+170.32
+
+c.29 die Aufsichtsbehörde über die Bundesanwaltschaft für das Personal ihres
 Sekretariats;
-d.31 der Bundesanwalt oder die Bundesanwältin für das von ihm oder ihr gewählte Personal der Bundesanwaltschaft.32
+d.30 der Bundesanwalt oder die Bundesanwältin für das von ihm oder ihr gewählte Personal der Bundesanwaltschaft.31
 2 Kantonale
 
 Strafverfolgungsbehörden, bei denen solche Fälle angezeigt werden,
@@ -367,15 +365,14 @@ Massnahmen zu treffen.
 
 3 Erscheinen ein Straftatbestand und die gesetzlichen Voraussetzungen der Strafver-
 
-folgung als erfüllt, so darf die Ermächtigung nur in leichten Fällen verweigert werden und sofern die Tat nach allen Umständen durch eine disziplinarische Massnahme33 des Fehlbaren als genügend geahndet erscheint.
+folgung als erfüllt, so darf die Ermächtigung nur in leichten Fällen verweigert werden und sofern die Tat nach allen Umständen durch eine disziplinarische Massnahme32 des Fehlbaren als genügend geahndet erscheint.
 4 Der Entscheid, durch den die Ermächtigung erteilt wird, ist endgültig.
 5 Gegen die Verweigerung der Ermächtigung durch das Eidgenössische Justiz- und
 
 Polizeidepartement oder die Verwaltungsdelegation der Bundesversammlung ist die
-Beschwerde an das Bundesverwaltungsgericht zulässig. Entscheide der eidgenössischen Gerichte über die Ermächtigung sind endgültig.34
-5bis Die Staatsanwaltschaft, die um die Ermächtigung nachgesucht hat, ist zur
-Beschwerde berechtigt.35
-6 …36
+Beschwerde an das Bundesverwaltungsgericht zulässig. Entscheide der eidgenössischen Gerichte über die Ermächtigung sind endgültig.33
+5bis Die Staatsanwaltschaft, die um die Ermächtigung nachgesucht hat, ist zur Beschwerde berechtigt.34
+6 …35
 
 Art. 16
 1 Begeht ein Beamter eine strafbare Handlung gegen die Amtspflicht, so ist er dem
@@ -383,15 +380,15 @@ Art. 16
 schweizerischen Gesetz auch dann unterworfen, wenn die Tat im Ausland begangen
 wird.
 
+29
 30
 31
 32
+
 33
-
 34
-35
 
-36
+35
 
 Eingefügt durch Anhang Ziff. II 1 des Strafbehördenorganisationsgesetzes vom
 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
@@ -416,7 +413,7 @@ Verantwortlichkeit
 
 2 Begeht ein Beamter im Ausland eine andere strafbare Handlung die sich auf seine
 amtliche Tätigkeit oder Stellung bezieht, so ist er, wenn die Tat auch am Begehungsorte strafbar ist, dem schweizerischen Gesetz unterworfen; in diesem Falle findet
-jedoch Artikel 6 Ziffer 2 des Strafgesetzbuches37 entsprechende Anwendung.
+jedoch Artikel 6 Ziffer 2 des Strafgesetzbuches36 entsprechende Anwendung.
 3 Artikel 4 des Strafgesetzbuches bleibt vorbehalten.
 
 IV. Abschnitt: Die disziplinarische Verantwortlichkeit
@@ -442,24 +439,21 @@ Bundes betrauten und ausserhalb der ordentlichen Bundesverwaltung stehenden
 Organisation in Ausübung der mit diesen Aufgaben verbundenen Tätigkeit Dritten
 oder dem Bund widerrechtlich Schaden zu, so sind folgende Bestimmungen anwendbar:
 
-37
+36
 
 8
 
 a.
 
-Für den einem Dritten zugefügten Schaden haftet dem Geschädigten die
-Organisation nach den Artikeln 3–6. Soweit die Organisation die geschuldete
+Für den einem Dritten zugefügten Schaden haftet dem Geschädigten die Organisation nach den Artikeln 3–6. Soweit die Organisation die geschuldete
 Entschädigung nicht zu leisten vermag, haftet der Bund dem Geschädigten
 für den ungedeckten Betrag. Der Rückgriff des Bundes und der Organisation
-gegenüber dem fehlbaren Organ oder Angestellten richtet sich nach den
-Artikeln 7 und 9.
+gegenüber dem fehlbaren Organ oder Angestellten richtet sich nach den Artikeln 7 und 9.
 
 b.
 
 Für den dem Bund zugefügten Schaden haften primär die fehlbaren Organe
-oder Angestellten und subsidiär die Organisation. Artikel 8 und 9 sind
-anwendbar.
+oder Angestellten und subsidiär die Organisation. Artikel 8 und 9 sind anwendbar.
 
 SR 311.0. Siehe heute: Art. 7.
 
@@ -469,13 +463,13 @@ Verantwortlichkeitsgesetz
 
 2 Auf die strafrechtliche Verantwortlichkeit finden die Artikel 13 ff. entsprechend
 
-Anwendung. Dies gilt nicht für Angestellte und Beauftragte konzessionierter Transportunternehmen.38
+Anwendung. Dies gilt nicht für Angestellte und Beauftragte konzessionierter Transportunternehmen.37
 3 Über streitige Ansprüche von Dritten oder des Bundes gegen die Organisation
 
 sowie der Organisation gegen fehlbare Organe oder Angestellte erlässt die Organisation eine Verfügung. Das Beschwerdeverfahren richtet sich nach den allgemeinen
-Bestimmungen über die Bundesrechtspflege.39
+Bestimmungen über die Bundesrechtspflege.38
 
-Va. Abschnitt:40
+Va. Abschnitt:39
 Haftung für Schäden im Zusammenhang mit dem Betrieb
 des Schengener Informationssystems
 Art. 19a
@@ -489,14 +483,14 @@ Art. 19b
 Der Bund haftet gegenüber geschädigten Drittpersonen ohne Nachweis einer Widerrechtlichkeit, wenn:
 a.
 
+37
 38
+
 39
 
 40
 
-41
-
-die Behörde eines anderen Staates, der durch eines der Schengen-Assoziierungsabkommen41 gebunden ist, beim Betrieb des Schengener Informationssystems Daten unrichtig eingegeben oder unrechtmässig gespeichert hat; und
+die Behörde eines anderen Staates, der durch eines der Schengen-Assoziierungsabkommen40 gebunden ist, beim Betrieb des Schengener Informationssystems Daten unrichtig eingegeben oder unrechtmässig gespeichert hat; und
 
 Fassung gemäss Ziff. II 1 des BG über die Bahnreform 2 vom 20. März 2009, in Kraft seit
 1. Jan. 2010 (AS 2009 5597; BBl 2005 2415, 2007 2681).
@@ -541,25 +535,23 @@ Art. 20
 auf Schadenersatz oder Genugtuung nicht innert eines Jahres seit Kenntnis des
 Schadens einreicht, auf alle Fälle nach zehn Jahren seit dem Tage der schädigenden
 Handlung des Beamten.
-2 Das Begehren ist dem Eidgenössischen Finanzdepartement42 einzureichen.
+2 Das Begehren ist dem Eidgenössischen Finanzdepartement41 einzureichen.
 3 Bestreitet in den Fällen nach Artikel 10 Absatz 2 der Bund den Anspruch oder
 
 erhält der Geschädigte innert dreier Monate keine Stellungnahme, so hat dieser
-innert weiterer sechs Monate bei Folge der Verwirkung Klage einzureichen.43
-Art. 2144
+innert weiterer sechs Monate bei Folge der Verwirkung Klage einzureichen.42
+Art. 2143
 Der Rückgriffsanspruch des Bundes gegen einen Beamten verjährt innert eines Jahres seit der Anerkennung oder der rechtskräftigen Feststellung der Schadenersatzpflicht des Bundes, auf alle Fälle nach zehn Jahren seit dem Tage der schädigenden
 Handlung des Beamten.
 Art. 22
 1 Die Verjährung der strafrechtlichen Verfolgung richtet sich nach den Bestimmun-
 
 gen des Strafrechts.
-2 Die disziplinarische Verantwortlichkeit eines Beamten verjährt nach den speziellen
 
-Disziplinarbestimmungen, jedoch längstens ein Jahr nach Entdeckung des disziplinwidrigen Verhaltens, auf alle Fälle drei Jahre nach der letzten Verletzung der Dienstpflicht.
+41
+
 42
-
 43
-44
 
 10
 
@@ -576,6 +568,9 @@ Verantwortlichkeitsgesetz
 
 170.32
 
+2 Die disziplinarische Verantwortlichkeit eines Beamten verjährt nach den speziellen
+
+Disziplinarbestimmungen, jedoch längstens ein Jahr nach Entdeckung des disziplinwidrigen Verhaltens, auf alle Fälle drei Jahre nach der letzten Verletzung der Dienstpflicht.
 3 Die Verjährung ruht, solange wegen des nämlichen Tatbestandes ein Strafverfahren
 
 durchgeführt wird oder solange über Rechtsmittel noch nicht entschieden ist, die im
@@ -612,11 +607,6 @@ Verwirkung gemäss Artikel 20 eingetreten ist.
 
 Beamten sind als Gesuche um Stellungnahme zum Anspruch im Sinne von Artikel 10 Absatz 2 zu behandeln; sie sind von Amtes wegen der zuständigen Stelle zu
 übermitteln.
-4 Ist jedoch über ein solches Ermächtigungsgesuch schon entschieden, so ist der Fall
-nach altem Recht zu erledigen.
-5 Im Übrigen gilt für die Verantwortlichkeit der Beamten und für den Rückgriff des
-
-Bundes auf Fehlbare ausschliesslich das neue Gesetz.
 
 11
 
@@ -624,29 +614,34 @@ Bundes auf Fehlbare ausschliesslich das neue Gesetz.
 
 Verantwortlichkeit
 
+4 Ist jedoch über ein solches Ermächtigungsgesuch schon entschieden, so ist der Fall
+nach altem Recht zu erledigen.
+5 Im Übrigen gilt für die Verantwortlichkeit der Beamten und für den Rückgriff des
+
+Bundes auf Fehlbare ausschliesslich das neue Gesetz.
 Art. 27
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden alle widersprechenden
 Bestimmungen aufgehoben, so insbesondere:
 a.
 
-das Bundesgesetz vom 9. Dezember 185045 über die Verantwortlichkeit der
+das Bundesgesetz vom 9. Dezember 185044 über die Verantwortlichkeit der
 eidgenössischen Behörden und Beamten;
 
 b.
 
-Artikel 91 des Bundesgesetzes vom 5. April 191046 betreffend das schweizerische Postwesen;
+Artikel 91 des Bundesgesetzes vom 5. April 191045 betreffend das schweizerische Postwesen;
 
 c.
 
-die Artikel 29, 35 und 36 des Bundesgesetzes vom 30. Juni 192747 über das
+die Artikel 29, 35 und 36 des Bundesgesetzes vom 30. Juni 192746 über das
 Dienstverhältnis der Bundesbeamten.
 
-Datum des Inkrafttretens: 1. Januar 195948
+Datum des Inkrafttretens: 1. Januar 195947
 
+44
 45
 46
 47
-48
 
 12
 
