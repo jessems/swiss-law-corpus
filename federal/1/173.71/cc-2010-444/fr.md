@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/444"
 title: "Loi fédérale du 19 mars 2010 sur l'organisation des autorités pénales de la Confédération (Loi sur l'organisation des autorités pénales, LOAP)"
 short: "LOAP"
 lang: "fr"
-version: "2011-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20110301/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-444-20110301-fr-pdf-a.pdf"
+version: "2011-12-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/444/20111205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-444-20111205-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Loi fédérale
 sur l’organisation des autorités pénales de la Confédération
 (Loi sur l’organisation des autorités pénales, LOAP)*
-du 19 mars 2010 (Etat le 1er mars 2011)
+du 19 mars 2010 (Etat le 5 décembre 2011)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 123, al. 1, 173, al. 2, et 191a, al. 1 et 3, de la Constitution1,
@@ -956,39 +956,7 @@ b.
 
 s’il a durablement perdu la capacité d’exercer sa fonction.
 
-Art. 50
-
-Immunité
-
-1 Un juge peut, pendant la durée de son mandat, faire l’objet d’une procédure pénale
-
-pour un crime ou un délit qui n’a pas trait à l’exercice de sa fonction ou de son
-activité à la condition expresse qu’il y ait consenti par écrit ou que la Cour plénière
-ait donné son autorisation.
-2 L’arrestation préventive pour cause de risque de fuite ou, en cas de crime, de
-
-flagrant délit est réservée. L’autorité qui ordonne l’arrestation doit, dans les
-24 heures, requérir directement l’autorisation de la Cour plénière, à moins que la
-personne n’y ait consenti par écrit.
-3 La personne qui, au moment d’entamer son mandat, fait l’objet d’une procédure
-
-pénale pour un acte visé à l’al. 1 a le droit de demander à la Cour plénière de se
-prononcer contre la poursuite de la détention qui a été ordonnée et contre les citations à comparaître à des audiences. Sa requête n’a pas d’effet suspensif.
-4 L’immunité ne peut être invoquée contre un jugement entré en force qui prévoit
-
-une peine privative de liberté dont l’exécution a été ordonnée avant le début du
-mandat.
-
-13
-
-173.71
-
-Autorités judiciaires fédérales
-
-5 Si le consentement pour la poursuite pénale d’un juge est refusé, l’autorité de
-
-poursuite pénale peut faire recours auprès de l’Assemblée fédérale dans les dix
-jours.
+Art. 5028
 
 Section 6
 
@@ -1007,10 +975,18 @@ Présidence
 
 plénière:
 a.
+28
 
 le président du Tribunal pénal fédéral;
+Abrogé par le ch. 6 de l’annexe à la LF du 17 juin 2011 (Examen des requêtes visant à
+lever l’immunité), avec effet au 5 déc. 2011 (RO 2011 4627; FF 2010 6719 6759).
 
+13
+
+173.71
 b.
+
+Autorités judiciaires fédérales
 
 le vice-président du Tribunal pénal fédéral.
 
@@ -1028,13 +1004,8 @@ Cour plénière
 1 La Cour plénière se compose des juges ordinaires.
 2 Elle est chargée:
 
-a.28 d’édicter les règlements relatifs à l’organisation et à l’administration du tribunal, à la répartition des affaires, à l’information, aux frais de procédure et
+a.29 d’édicter les règlements relatifs à l’organisation et à l’administration du tribunal, à la répartition des affaires, à l’information, aux frais de procédure et
 aux dépens et indemnités prévus à l’art. 73;
-
-28
-
-14
-
 b.
 
 de faire une proposition à l’Assemblée fédérale pour l’élection des candidats
@@ -1058,12 +1029,6 @@ f.
 
 d’affecter les juges suppléants aux cours sur proposition de la Commission
 administrative;
-
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl - RS 171.10).
-
-Loi sur l’organisation des autorités pénales
-
-173.71
 
 g.
 
@@ -1093,6 +1058,10 @@ Commission administrative
 
 1 La Commission administrative se compose:
 
+29
+
+14
+
 a.
 
 du président du Tribunal pénal fédéral;
@@ -1104,6 +1073,11 @@ du vice-président du Tribunal pénal fédéral;
 c.
 
 de trois autres juges au plus.
+Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl - RS 171.10).
+
+Loi sur l’organisation des autorités pénales
+
+173.71
 
 2 Le secrétaire général participe aux séances de la Commission administrative avec
 
@@ -1154,13 +1128,6 @@ Constitution des cours
 1 La Cour plénière constitue les cours pour deux ans. Elle rend leur composition
 
 publique.
-
-15
-
-173.71
-
-Autorités judiciaires fédérales
-
 2 Lors de la constitution des cours, elle tient compte de la représentation des langues
 
 officielles.
@@ -1187,6 +1154,13 @@ voix.
 2 En cas d’égalité des voix, celle du président est prépondérante; s’il s’agit d’une
 
 nomination ou d’un engagement, le sort en décide.
+
+15
+
+173.71
+
+Autorités judiciaires fédérales
+
 3 L’abstention est exclue lorsque le Tribunal pénal fédéral rend un prononcé.
 
 Art. 58
@@ -1221,14 +1195,7 @@ Secrétaire général
 
 Le secrétaire général dirige l’administration du tribunal, y compris les services
 scientifiques. Il dirige le secrétariat de la Cour plénière et de la Commission administrative.
-
-16
-
-Loi sur l’organisation des autorités pénales
-
 Art. 62
-
-173.71
 
 Infrastructure
 
@@ -1252,11 +1219,17 @@ Information
 3 Le Tribunal pénal fédéral règle les principes de l’information dans un règlement.
 4 Il peut prévoir l’accréditation des chroniqueurs judiciaires.
 
+16
+
+Loi sur l’organisation des autorités pénales
+
 Art. 64
+
+173.71
 
 Principe de la transparence
 
-1 La loi du 17 décembre 2004 sur la transparence29 s’applique par analogie au Tri-
+1 La loi du 17 décembre 2004 sur la transparence30 s’applique par analogie au Tri-
 
 bunal pénal fédéral dans la mesure où il exécute des tâches concernant son administration.
 2 Le Tribunal pénal fédéral peut exclure la procédure de médiation prévue aux
@@ -1272,7 +1245,7 @@ Tribunaux cantonaux des mesures de contrainte
 Art. 65
 1 Les tribunaux des mesures de contrainte des cantons où le Ministère public de la
 
-Confédération a son siège ou une antenne statuent sur toutes les mesures de contrainte mentionnées à l’art. 18, al. 1, CPP30 dans les affaires relevant de la juridiction
+Confédération a son siège ou une antenne statuent sur toutes les mesures de contrainte mentionnées à l’art. 18, al. 1, CPP31 dans les affaires relevant de la juridiction
 fédérale.
 2 Le tribunal des mesures de contrainte du lieu où est menée la procédure est compé-
 
@@ -1282,19 +1255,6 @@ tent.
 
 Confédération indemnise les cantons lorsqu’un tribunal des mesures de
 contrainte statue dans une affaire relevant de la juridiction fédérale. L’indemnisation
-
-29
-30
-
-RS 152.3
-RS 312.0
-
-17
-
-173.71
-
-Autorités judiciaires fédérales
-
 a lieu cas par cas; elle est calculée en fonction du montant que le tribunal des mesures de contrainte fixerait pour les frais de procédure dans une affaire similaire relevant de la juridiction cantonale, augmenté d’un quart.
 
 Titre 4
@@ -1319,6 +1279,18 @@ de la Confédération
 1 En cas de poursuite pénale contre un procureur en chef ou un procureur en raison
 
 d’une infraction en rapport avec son activité, l’autorité de surveillance désigne un
+30
+31
+
+RS 152.3
+RS 312.0
+
+17
+
+173.71
+
+Autorités judiciaires fédérales
+
 membre du Ministère public de la Confédération ou nomme un procureur extraordinaire.
 2 Le Ministère public de la Confédération prend des mesures conservatoires sans
 
@@ -1346,14 +1318,7 @@ Audition de témoins par la police
 
 Le Ministère public de la Confédération peut, dans un cas d’espèce, charger des
 membres de la Police judiciaire fédérale de procéder à l’audition de témoins.
-
-18
-
-Loi sur l’organisation des autorités pénales
-
 Art. 71
-
-173.71
 
 Récompenses
 
@@ -1380,6 +1345,8 @@ Frais et indemnités
 
 1 Le Tribunal pénal fédéral fixe dans un règlement:
 
+18
+
 a.
 
 le mode de calcul des frais de procédure;
@@ -1392,6 +1359,10 @@ c.
 
 les dépens alloués aux parties et les indemnités allouées aux défenseurs
 d’office, aux conseils juridiques gratuits, aux experts et aux témoins.
+
+Loi sur l’organisation des autorités pénales
+
+173.71
 
 2 Le montant de l’émolument est calculé en fonction de l’ampleur et de la difficulté
 
@@ -1443,12 +1414,6 @@ f.
 
 amendes;
 
-19
-
-173.71
-
-Autorités judiciaires fédérales
-
 g.
 
 cautionnements préventifs;
@@ -1463,7 +1428,7 @@ interdictions de conduire.
 
 2 L’autorité pénale de la Confédération désigne dans son prononcé le canton compé-
 
-tent en matière d’exécution, en application des art. 31 à 36 CPP31.
+tent en matière d’exécution, en application des art. 31 à 36 CPP32.
 3 Le canton compétent rend les ordonnances en matière d’exécution.
 4 Il peut garder le produit de l’exécution des amendes et des peines pécuniaires.
 5 La Confédération l’indemnise pour les frais d’exécution des sanctions privatives de
@@ -1483,6 +1448,16 @@ tion.
 3 Il peut faire appel à des tiers pour la confiscation et la réalisation d’objets et de
 
 valeurs.
+32
+
+RS 312.0
+
+19
+
+173.71
+
+Autorités judiciaires fédérales
+
 Art. 76
 
 Décisions ultérieures
@@ -1514,21 +1489,10 @@ Dispositions transitoires
 
 ont été nommés par le Conseil fédéral sur la base de l’ancien droit est déterminée
 selon l’ancien droit.
-
-31
-
-20
-
-RS 312.0
-
-Loi sur l’organisation des autorités pénales
-
-173.71
-
 2 La convention du 6 juillet 2007 entre le Tribunal fédéral et le Conseil fédéral sur la
 
-collaboration dans le domaine de l’infrastructure32 visée à l’art. 25a, al. 3, de la loi
-du 17 juin 2005 sur le Tribunal fédéral33 règle par analogie la collaboration entre le
+collaboration dans le domaine de l’infrastructure33 visée à l’art. 25a, al. 3, de la loi
+du 17 juin 2005 sur le Tribunal fédéral34 règle par analogie la collaboration entre le
 Tribunal pénal fédéral et le Département fédéral des finances jusqu’à la conclusion
 de la convention visée à l’art. 62, al. 3, de la présente loi.
 Art. 79
@@ -1538,22 +1502,21 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l'entrée en vigueur: 1er janvier 201134
+Date de l'entrée en vigueur: 1er janvier 201135
 
-32
 33
 34
+35
+
+20
 
 FF 2007 4991
 RS 173.110
 ACF du 31 mars 2010
 
-21
+Loi sur l’organisation des autorités pénales
 
 173.71
-
-Autorités judiciaires fédérales
-
 Annexe
 (art. 77)
 
@@ -1562,24 +1525,30 @@ I
 Les lois mentionnées ci-après sont abrogées:
 1.
 
-la loi du 4 octobre 2002 sur le Tribunal pénal fédéral35;
+la loi du 4 octobre 2002 sur le Tribunal pénal fédéral36;
 
 2.
 
 la loi fédérale du 21 juin 2002 sur le siège du Tribunal pénal fédéral et celui
-du Tribunal administratif fédéral36.
+du Tribunal administratif fédéral37.
 
 II
 Les lois mentionnées ci-après sont modifiées comme suit:
-…37
+…38
 
-35
 36
 37
-
-22
+38
 
 [RO 2003 2133 2131 art. 3 3543 annexe ch. II 4 let. C, 2006 1205 annexe ch. 4 2197
 annexe ch. 14 4213 ch. I 2, 2010 1881 annexe 1 ch. II 4]
 [RO 2003 2163, 2005 4603 art. 5 ch. 2]
-Les modifications peuvent être consultées au RO 2010 3267.
+Les mod. peuvent être consultées au RO 2010 3267.
+
+21
+
+173.71
+
+22
+
+Autorités judiciaires fédérales
