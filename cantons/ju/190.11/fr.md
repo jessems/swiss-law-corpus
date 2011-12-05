@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "190.11"
 title: "Loi sur les communes"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/50094/fr"
+version: "2011-12-06"
+source: "https://www.lexfind.ch/tolv/50096/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9464"
 format: "pdf"
 ---
@@ -1059,13 +1059,13 @@ communes.
 
 b) Fusion de
 communes
+1. En général31)
 
 Art. 69a19) 1 L'Etat facilite la fusion de communes.
 2
 
 Le Gouvernement favorise la création de comités intercommunaux chargés
-de soutenir la collaboration intercommunale et de faciliter la fusion de
-communes.
+de faciliter la fusion de communes.31)
 3
 
 Il est institué un fonds d'aide aux fusions de communes géré par le
@@ -1082,6 +1082,11 @@ L'organisation et le financement des comités intercommunaux, l'utilisation du
 fonds d'aide aux fusions et la procédure de fusion sont réglés par un décret
 du Parlement.
 
+4bis
+
+S'agissant de l'avis communal à donner selon l'article 74, alinéa 1, lettre c,
+de la présente loi, les ayants droit au vote s'expriment simultanément dans
+toutes les communes par voie de scrutin.32)
 5
 
 Une fusion de communes peut intervenir en cours de législature. Avant
@@ -1089,23 +1094,47 @@ l'entrée en force de la fusion, les communes concernées procèdent aux
 élections des autorités de la nouvelle commune pour la période courant
 jusqu'à la fin de la législature.25)
 
+2. Fusion par
+décision du
+Parlement
+
+Art. 69b32) 1 Le Parlement peut, par voie d'arrêté, décider la fusion d'une
+commune avec une autre.
+2
+
+Cette décision peut être prise, à titre exceptionnel, lorsqu'une commune
+refuse de fusionner avec une ou plusieurs autres communes et qu'elle n'est
+pas viable au regard d'au moins deux des conditions suivantes :
+a) la commune n'est plus en mesure d'assumer ses obligations en raison de
+la précarité de sa situation financière et de l'insuffisance de ses
+ressources;
+b) ses organes ont par le passé été régulièrement constitués de manière
+incomplète;
+c) elle dépend dans une large mesure des collaborations avec une ou
+plusieurs communes avoisinantes.
+3
+
+Le Parlement consulte le conseil communal des communes concernées
+avant de prendre sa décision.
+
 c) Transfert de
 biens
 
-Art. 70 1 Lorsqu'une commune municipale vient à être dissoute du fait de sa
-réunion avec une autre, ses biens et ses dettes passent au jour de la réunion
-à la commune à laquelle elle se trouve incorporée.
+Art. 70 1 Lors d'une fusion de communes, les actifs et les passifs des
+communes réunies sont repris par la nouvelle entité au jour de la réunion.31)
 2
 
-S'il est constitué une nouvelle commune par la réunion de plusieurs
-communes municipales, les biens et les dettes de ces dernières passent à la
-commune nouvelle au jour de la réunion.
+…33)
 
 3
 
-Dans les deux cas, les mutations d'immeubles sont inscrites d'office et sans
-frais au registre foncier sur la base d'un état de ces immeubles et d'une
-attestation de la Chancellerie d'Etat établissant que le décret a force de loi.
+Les mutations d'immeubles des communes réunies sont inscrites d'office et
+sans frais au registre foncier sur la base d'un état de ces immeubles et de
+l'arrêté du Parlement portant approbation de la fusion de communes.31)
+
+18
+
+190.11
 
 4
 
@@ -1118,28 +1147,22 @@ conformément aux articles 109 à 113.19)
 B. Nom et
 armoiries
 
-Art. 71 1 Les communes continueront à porter les noms et armoiries qu'elles
-ont eus jusqu'ici.
+Art. 71 1 Les localités d'une commune issue d'une fusion continuent à porter
+leurs noms et armoiries. Lors d'une fusion de communes, la nouvelle entité
+peut adopter un nouveau nom et de nouvelles armoiries.31)
 2
 
 Ces noms et armoiries peuvent être modifiés avec l'approbation du
 Gouvernement.
-
 3
 
 Demeurent réservées les prescriptions fédérales concernant les noms des
 communes.
-
 C. Attributions
 
 Art. 72 1 La commune municipale a toutes les attributions de caractère
 communal qui ne rentrent pas dans le champ d'activité d'une autre commune
 en vertu des dispositions légales.
-
-18
-
-190.11
-
 2
 
 Elle décide selon sa libre appréciation, dans les limites de ses possibilités, si
@@ -1161,21 +1184,29 @@ communale et
 scrutin
 
 Art. 73 1 L'ensemble des personnes jouissant du droit de vote, appelées ciaprès "les ayants droit au vote", constitue l'organe supérieur de la commune.
+
+19
+
+190.11
+
 2
 
 Cet organe exprime sa volonté en assemblée communale, à moins que le
 règlement communal ne prescrive le scrutin en lieu et place de l'assemblée,
-de façon générale ou pour un genre déterminé d'affaires.
+de façon générale ou pour un genre déterminé d'affaires. L'article 69a, alinéa
+4 bis, est réservé.31)
 3
 
 Pour les communes dans lesquelles l'organisation d'assemblées
 communales se révèle difficile, le Gouvernement peut, d'une manière
 générale ou de cas en cas, prescrire le scrutin et, au besoin, l'ouverture de
 plusieurs locaux de vote.
+
 4
 
 A défaut de dispositions contraires, l'expression "scrutin" utilisée dans la
 présente loi, se rapporte également aux élections par voie de scrutin.
+
 B. Affaires
 intransmissibles
 
@@ -1184,20 +1215,14 @@ ci-après sont du ressort des ayants droit au vote et ne peuvent être
 transmises à aucun autre organe :
 a)
 
-b)
-
 l'élection du président des assemblées communales, du président et des
 autres membres du conseil communal et, si le règlement a institué un
 conseil général, des membres de cette autorité;
-l'adoption et la modification :
+b) l'adoption et la modification :
 aa) du règlement d'organisation;
 bb) du régime de base des constructions (règlement des constructions
 et plan des zones), sous réserve de dispositions spéciales de la
 législation sur les constructions;
-
-19
-
-190.11
 cc) des règlements concernant les impôts communaux extraordinaires et
 les charges préférentielles (contributions des propriétaires fonciers);
 dd) des autres règlements, à moins que le règlement d'organisation n'en
@@ -1225,48 +1250,52 @@ commune, à l'exception des garanties fournies par les autorités des
 œuvres sociales;
 h)
 l'approbation des comptes communaux;
+
+20
+
+190.11
 i)
-l'admission ou la promesse d'admission au droit de cité communal;
 j)
+
+l'admission ou la promesse d'admission au droit de cité communal;
 la création de postes permanents à plein emploi.
+
 2
 
 L'établissement de prescriptions réglementaires concernant les charges
 préférentielles, ainsi que les affaires mentionnées sous les lettres e à j cidessus peuvent être transmis au conseil général dans les communes qui ont
 institué un tel organe.14)
-
 C. Autres affaires
 
 Art. 75 1 Le règlement communal fixe la compétence quant aux affaires non
 mentionnées à l'article 74, notamment :
 a)
 b)
+c)
+d)
+e)
+f)
+
+g)
+h)19)31)
 
 la prise en charge de services que la commune a elle-même choisis;
-la fixation des traitements et indemnités dus aux membres d'autorités,
-aux fonctionnaires et aux employés;
-c)
+la fixation des traitements et indemnités dus aux membres
+d'autorités, aux fonctionnaires et aux employés;
 les actes juridiques relatifs à la propriété foncière et aux autres droits
 réels sur les immeubles;
-d)
 les dépenses non prévues dans le budget annuel;
-e)
 les crédits supplémentaires;
-f)
-la participation financière à des entreprises, œuvres d'utilité publique et
-autres semblables, ainsi que l'octroi de prêts ne représentant pas un
-placement sûr;
-g)
-l'ouverture ou l'abandon de procès ou l'appel à un tribunal arbitral.
-19)
-les modifications de dispositions réglementaires des syndicats auxquels
-h)
-appartient la commune ne portant ni sur le but du syndicat ni sur les
-compétences financières de la commune.
+la participation financière à des entreprises, œuvres d'utilité publique
+et autres semblables, ainsi que l'octroi de prêts ne représentant pas
+un placement sûr;
+…33)
+les modifications de dispositions réglementaires des syndicats
+auxquels appartient la commune ne portant ni sur le but du syndicat
+ni sur les compétences financières de la commune; en l'absence de
+disposition particulière dans le règlement, la compétence
+d'approuver lesdites modifications revient au conseil communal.
 
-20
-
-190.11
 2
 
 Demeurent réservées les prescriptions d'autres lois relatives à la
@@ -1289,10 +1318,16 @@ b) en outre, aussi souvent que les affaires l'exigent, sur décision du conseil
 communal ou à la demande écrite d'un dixième du corps électoral, ou
 d'une fraction de ce corps inférieure à un dixième fixée dans le règlement
 communal.
+
+21
+
+190.11
+
 2
 
 Les assemblées seront fixées de telle façon qu'un nombre aussi élevé que
 possible d'ayants droit au vote puissent y participer sans inconvénient majeur.
+
 F. Convocation
 1. Ordinaire
 
@@ -1322,15 +1357,13 @@ règlement communal.
 
 La décision portant convocation d'urgence doit, avant son exécution, être
 communiquée au Service des communes avec l'état des objets à traiter.
+
 4
-
-La convocation d'urgence n'est pas admise pour les scrutins.
-21
-
-190.11
 
 G. Portée de
 l'ordre du jour
+
+La convocation d'urgence n'est pas admise pour les scrutins.
 
 Art. 80 1 Les ayants droit au vote ne peuvent prendre de décision définitive
 que sur les objets mentionnés dans la convocation.
@@ -1341,6 +1374,10 @@ des propositions qui ne concernent pas un objet mentionné dans la
 convocation; elle peut les prendre en considération ou les rejeter. Les
 propositions prises en considération doivent être soumises par le conseil
 communal, pour décision, à une assemblée ultérieure.
+
+22
+
+190.11
 
 H. Décision
 
@@ -1382,10 +1419,6 @@ A. Institution
 
 Art. 85 La commune a la faculté d'instituer un conseil général.
 
-22
-
-190.11
-
 B. Prescriptions
 communales
 
@@ -1402,22 +1435,32 @@ A. Attributions
 
 Art. 87 1 Le conseil communal est l'autorité administrative et exécutive
 ordinaire de la commune.
+
+23
+
+190.11
 2
 
 Il exerce dans l'administration de la commune tous les pouvoirs qui ne sont
 pas attribués à un autre organe par les prescriptions de droit fédéral, cantonal
 ou communal.
+
 2. Représentation de la
 commune
 
 Art. 88 1 Le conseil communal représente la commune envers les tiers, pour
 autant que cette représentation n'est pas confiée par la loi ou le règlement
 communal à une commission permanente ou à un fonctionnaire.
+1bis
+
+Il est compétent pour engager et mener des procès.32)
+
 2
 
 Les déclarations de portée juridique engagent la commune, pour autant que
 la compétence de les faire n'a pas été outrepassée d'une manière
 reconnaissable pour une tierce personne.
+
 3. Administration
 financière
 
@@ -1428,6 +1471,7 @@ commune.
 Il rend compte chaque année de cette administration aux ayants droit au
 vote ou au conseil général, ou tous les deux ans si le règlement communal en
 dispose ainsi.
+
 4. Police locale
 
 Art. 90 1 Le conseil communal veille au maintien de l'ordre et de la tranquillité
@@ -1442,9 +1486,6 @@ sont notamment admises que dans la mesure et pour aussi longtemps que le
 trouble apporté à l'ordre et à la tranquillité publics ou la mise en danger des
 personnes ou des choses ne peuvent être empêchés ou écartés par des
 moyens moins accusés.
-23
-
-190.11
 
 B. Transmission
 d'affaires
@@ -1461,6 +1502,9 @@ Art. 92 1 Le règlement communal fixe le nombre des membres du conseil
 communal, qui doit être de trois au moins dans les communes comptant
 moins de cinquante ayants droit au vote, de cinq au moins dans les autres
 communes.
+24
+
+190.11
 2
 
 Le conseil communal peut être composé, entièrement ou partiellement, de
@@ -1479,7 +1523,6 @@ majorité de ses membres sont présents.
 Les décisions se prennent à la majorité absolue des votants. Le président a
 droit de vote. En cas d'égalité des voix, il lui appartient en outre de
 départager.
-
 3
 
 S'il s'agit d'élections, c'est le règlement communal qui fixe la majorité
@@ -1498,12 +1541,8 @@ Art. 96 Le règlement communal fixe les attributions, le nombre des membres,
 la durée des fonctions, l'organisation et l'ordre des délibérations des
 commissions, pour autant qu'il n'existe pas de prescriptions cantonales à ce
 sujet.
-
-24
-
-190.11
-
 SECTION 3 : Les commissions spéciales
+
 A. Institution
 
 Art. 97 Les ayants droit au vote, le conseil général ou le conseil communal
@@ -1518,8 +1557,12 @@ crédits ou à conclure des actes juridiques déterminés.
 
 Pour le surplus, elles n’ont pas pouvoir de décision; leurs attributions se
 limitent à la préparation, au préavis ou à la surveillance des affaires.
-SECTION 4 : Les fonctionnaires communaux
 
+25
+
+190.11
+
+SECTION 4 : Les fonctionnaires communaux
 A. Prescriptions
 communales
 
@@ -1530,10 +1573,12 @@ fonctionnaires communaux.
 
 A défaut de dispositions communales, le droit cantonal régissant le statut
 des fonctionnaires s'applique par analogie.
+
 3
 
 Les fonctionnaires communaux sont tenus de suivre les formations
 organisées à leur intention par l'Etat.
+
 B. Subordination
 
 Art. 100 A défaut de dispositions contraires de la législation cantonale ou des
@@ -1553,9 +1598,6 @@ Art. 102 1 Les attributions des communes bourgeoises sont les suivantes :
 a) la promesse ou l'octroi de la qualité de membre de la bourgeoisie;
 b) le rôle des bourgeois et l'établissement des actes d'origine à l'intention de
 leurs membres;
-25
-
-190.11
 c) l'administration de leurs biens;
 d) l'exercice des attributions qui leur sont confiées par des lois spéciales.
 2
@@ -1569,6 +1611,10 @@ commune municipale.
 Elle peut, par la voie de ses règlements, se charger d'autres attributions
 répondant aux nécessités locales et qui ne sont pas assurées par la
 commune municipale ou par ses sections.
+
+26
+
+190.11
 
 C. Utilisation de
 la fortune
@@ -1592,7 +1638,6 @@ municipale avec l'accord de celle-ci.
 
 Cette mesure, comme aussi l'accord de la commune municipale, peut être
 révoquée en tout temps.
-
 E. Représentation de
 bourgeoisies
 non organisées
@@ -1603,12 +1648,10 @@ commune municipale qui représente la bourgeoisie.
 
 Il incombe au conseil communal d'assurer la gestion des biens de
 bourgeoisie qui n'appartiennent à aucune corporation bourgeoise.
-
 3
 
 Les décisions que le conseil communal prend dans l'utilisation des biens de
 bourgeoisie sont soumises à l'approbation du Service des communes.
-
 F. Dispositions
 complémentaires
 
@@ -1620,11 +1663,6 @@ A. Formation
 
 Art. 107 1 La commune mixte naît de la fusion de la commune municipale
 avec une ou plusieurs communes bourgeoises existant sur son territoire.
-
-26
-
-190.11
-
 2
 
 La fusion est possible en tout temps. Elle exige des décisions concordantes
@@ -1636,11 +1674,17 @@ juridique
 
 Art. 108 1 La commune mixte se substitue à la commune municipale et à la
 commune bourgeoise.
+
+27
+
+190.11
+
 2
 
 Elle est soumise aux mêmes prescriptions que la commune municipale et
 accomplit les mêmes services; elle administre en outre les biens bourgeois
 conformément à leur destination.
+
 C. Fortune
 1. Dans les
 communes
@@ -1650,12 +1694,6 @@ créées
 
 Art. 109 1 Si la fusion s'opère sous l'empire de la présente loi, les biens des
 communes qui fusionnent passent à la commune mixte.
-2
-
-Si les biens bourgeois sont affectés à des fins purement bourgeoises par la
-fondation, l'acte de classification ou le règlement, ils ne peuvent, même après
-la création de la commune mixte, être utilisés à d'autres fins sans le
-consentement de l'assemblée bourgeoise.
 
 2. Dans les
 communes
@@ -1673,6 +1711,14 @@ bourgeoise
 Art. 111 1 L'assemblée bourgeoise de la commune mixte comprend les
 bourgeois et les bourgeoises qui y sont domiciliés et qui ont le droit de vote en
 matière cantonale.
+
+2
+
+Si les biens bourgeois sont affectés à des fins purement bourgeoises par la
+fondation, l'acte de classification ou le règlement, ils ne peuvent, même après
+la création de la commune mixte, être utilisés à d'autres fins sans le
+consentement de l'assemblée bourgeoise.
+
 2
 
 L'assemblée bourgeoise choisit parmi ses membres son président et son
@@ -1690,9 +1736,6 @@ b) les actes juridiques portant sur la propriété ou d'autres droits réels de
 biens appartenant à la bourgeoisie;
 c) le consentement à donner à des décisions de l'assemblée communale ou
 du conseil communal au sens de l'article 109, alinéa 2, ci-dessus.
-27
-
-190.11
 
 3. Droits de
 proposition du
@@ -1702,8 +1745,12 @@ communal
 Art. 113 Dans les affaires mentionnées à l'article 112, lettre b, ci-dessus, un
 représentant du conseil communal assiste à l'assemblée bourgeoise avec
 voix consultative et droit de proposition.
-TITRE CINQUIEME : Les sections de communes
 
+28
+
+190.11
+
+TITRE CINQUIEME : Les sections de communes
 A. Notion
 
 Art. 114 La section de commune est, dans le cadre de la commune
@@ -1728,7 +1775,6 @@ Art. 116 1 La section de commune fixe son organisation dans un règlement.
 
 Les dispositions concernant l'organisation de la commune municipale
 s'appliquent par analogie à la section de commune.
-
 D. Moyens
 financiers
 
@@ -1753,11 +1799,6 @@ correctement les attributions qu'elle lui a transférées.
 Les règlements de la section doivent être approuvés par le conseil
 communal de la commune générale avant d'être soumis à l'approbation de
 l'Etat.
-
-28
-
-190.11
-
 F. Formation de
 nouvelles
 sections
@@ -1765,11 +1806,16 @@ sections
 Art. 119 1 Le Gouvernement peut, à titre exceptionnel, autoriser la formation
 de nouvelles sections s'il est impossible, du fait des conditions locales,
 d'exercer autrement une attribution communale d'une manière judicieuse.
+
+29
+
+190.11
 2
 
 La formation d'une nouvelle section exige au préalable l'établissement d'un
 règlement d'organisation à son intention et de prescriptions correspondantes
 dans le règlement d'organisation de la commune générale.
+
 G. Suppression
 
 Art. 120 1 Il peut en tout temps être procédé à la suppression de la section de
@@ -1799,6 +1845,7 @@ personne morale de droit privé.
 
 Le transfert de pouvoirs découlant de la souveraineté à des organisations de
 droit privé est soumis à l'approbation du Gouvernement.
+
 CHAPITRE II : Le syndicat de communes
 SECTION 1 : En général26)
 A. Notion
@@ -1807,14 +1854,15 @@ Art. 123 Le syndicat de communes est une corporation de droit public formée
 de deux ou plusieurs communes en vue de l'accomplissement d'un service ou
 de services déterminés de caractère communal ou régional.
 
-29
-
-190.11
-
 B. Constitution
 
 Art. 124 1 Sous réserve de dispositions légales contraires, la constitution de
 syndicats est laissée à l'appréciation des communes.27)
+
+30
+
+190.11
+
 2
 
 Elle exige qu'un règlement accepté au préalable par toutes les communes
@@ -1822,7 +1870,6 @@ intéressées, et approuvé par le Gouvernement, fixe la mission, l'organisation
 la fourniture de moyens financiers, la responsabilité quant aux dettes du
 syndicat, ainsi que le sort d'un excédent d'actif ou de passif en cas de
 dissolution. L'article 133, alinéa 2, demeure réservé.
-
 C. Affiliation
 ultérieure
 
@@ -1832,7 +1879,6 @@ d'autres communes peuvent s'y affilier après sa constitution.
 
 L'affiliation implique la reconnaissance des prescriptions régissant le
 syndicat.
-
 D. Position
 juridique
 
@@ -1860,7 +1906,6 @@ majorité de la population du syndicat.
 Dans les syndicats formés de plus de deux communes, le règlement ne peut
 attribuer à aucune d'entre elles le droit à la majorité des voix à l'assemblée
 des délégués ou au sein de l'autorité générale administrative et exécutive.
-
 F. Moyens
 financiers
 
@@ -1868,14 +1913,15 @@ Art. 128 1 Le syndicat perçoit des contributions des communes affiliées, pour
 autant qu'il ne puisse couvrir ses dépenses au moyen d'autres recettes,
 notamment du rendement de ses biens, d'émoluments, charges
 préférentielles ou subsides de l'Etat.
-
-30
-
-190.11
 2
 
 A moins que le règlement syndical n'en dispose autrement, les contributions
 sont fixées en fonction de la force contributive des communes affiliées.
+
+31
+
+190.11
+
 G. Sortie
 1. Principe
 
@@ -1910,6 +1956,7 @@ La démission doit être remise au syndicat deux ans au minimum avant le
 jour de sortie désiré, à moins que le règlement ne fixe un autre délai ou que le
 syndicat n'accepte, dans le cas particulier, une démission donnée à plus bref
 délai.
+
 H. Dissolution
 1. Conditions
 
@@ -1928,7 +1975,7 @@ La dissolution doit être approuvée par le Gouvernement.
 Le syndicat est, d'autre part, considéré comme dissous lorsque toutes les
 communes affiliées, ou toutes sauf une, l'ont quitté.
 
-31
+32
 
 190.11
 
@@ -1945,7 +1992,6 @@ Art. 133 1 La liquidation incombe aux organes du syndicat.
 
 Les communes affiliées répondent solidairement, à l'égard des créanciers du
 syndicat, des dettes syndicales existant à l'époque de la dissolution.
-
 I. Syndicats
 comprenant des
 communes
@@ -1965,12 +2011,10 @@ b) survenant entre le syndicat et les usagers de ses installations.
 Le Gouvernement peut, pour de justes motifs, autoriser une autre
 réglementation. C'est à lui qu'il appartient de régler avec les cantons voisins la
 position juridique de syndicats intercantonaux.
-
 3
 
 Le droit applicable et la juridiction doivent être clairement précisés dans le
 règlement d'organisation du syndicat.
-
 SECTION 2 : Le syndicat d'agglomération26)
 A. Notion
 
@@ -1990,7 +2034,7 @@ engagée sur requête, adressée au Gouvernement, d'au moins deux conseils
 communaux, dont la commune-centre. La requête d'une commune peut
 également résulter d'une initiative communale acceptée par les citoyens.
 
-32
+33
 
 190.11
 2
@@ -2016,10 +2060,12 @@ l'agglomération.
 L'assemblée constitutive désigne son président et se dote d'un règlement,
 en particulier pour déterminer le mode de prise de décisions et la répartition
 des frais de fonctionnement de l'assemblée entre les communes membres.
+
 3
 
 Jusqu'à l'adoption du règlement précité, l'assemblée prend ses décisions à
 la majorité des communes membres, chaque commune disposant d'une voix.
+
 3. Statuts
 
 Art. 135c26) 1 L'assemblée constitutive élabore un projet de règlement
@@ -2047,7 +2093,7 @@ Les statuts sont soumis pour examen préalable au département auquel est
 rattaché le Service des communes. Le Département de l'Environnement et de
 l'Equipement est consulté.
 
-33
+34
 
 190.11
 
@@ -2061,7 +2107,6 @@ conformément à l'article 135h.
 
 La double majorité des votants et des communes est nécessaire pour la
 constitution de l'agglomération.
-
 3
 
 Les statuts sont ensuite soumis à l'approbation du Gouvernement.
@@ -2089,7 +2134,6 @@ technique.
 
 Elle assume également les tâches qui lui sont attribuées par les communes
 et qui figurent dans les statuts.
-
 2. Compétences
 
 Art. 135f26) 1 Dans le cadre des ses attributions, l'agglomération se substitue
@@ -2098,7 +2142,6 @@ aux communes et exerce les droits et obligations de celles-ci.
 
 Elle peut prélever des émoluments, taxes et charges de préférence sur la
 base d'un règlement. Elle n'est pas compétente pour prélever des impôts.
-
 D. Organes
 1. En général
 
@@ -2111,7 +2154,7 @@ d) le conseil d'agglomération.
 
 Les statuts peuvent prévoir d'autres organes.
 
-34
+35
 
 190.11
 
@@ -2126,6 +2169,7 @@ de l'agglomération forme le corps électoral de l'agglomération.
 
 Le corps électoral s'exprime simultanément dans toutes les communes par
 voie de scrutin.
+
 b) Initiative
 
 Art. 135i26) 1 Un dixième du corps électoral de l'agglomération ou une fraction
@@ -2138,10 +2182,12 @@ L'initiative peut contenir une proposition générale ou un texte formulé. Elle
 doit être conforme au droit fédéral et cantonal, ne concerner qu'un seul
 domaine et ne pas être impossible, sous peine d'être écartée par l'assemblée
 d'agglomération pour cause de nullité.
+
 3
 
 Au surplus, l'article 104 de la loi sur les droits politiques4) s'applique par
 analogie.
+
 c) Référendum
 obligatoire
 
@@ -2160,6 +2206,7 @@ une fraction inférieure à celui-ci fixée dans les statuts le demande.
 
 La demande de référendum est remise au conseil d'agglomération dans les
 30 jours qui suivent la publication de la décision contestée.
+
 3
 
 Au surplus, les articles 105 et 107 de la loi sur les droits politiques4)
@@ -2174,7 +2221,7 @@ lorsque la majorité des votants et des communes les approuvent.
 Les actes soumis au référendum facultatif sont acceptés lorsque la majorité
 des votants les approuvent.
 
-35
+36
 
 190.11
 3
@@ -2183,7 +2230,6 @@ Lorsqu'elles sont soumises au vote, les initiatives contenant un texte formulé
 qui modifie les statuts sont acceptées lorsque la majorité des votants et des
 communes les approuvent. Les autres initiatives soumises au vote doivent
 être approuvées par la majorité des votants.
-
 3. Assemblée
 d'agglomération
 
@@ -2230,7 +2276,7 @@ deuxième s'appliquent par analogie.
 Les dispositions des articles 123 à 134 s'appliquent en outre à titre supplétif
 aux syndicats d'agglomération.
 
-36
+37
 
 190.11
 
@@ -2279,16 +2325,16 @@ DE LA REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le secrétaire général : Joseph Boinay
 
-37
+38
 
 190.11
+
 1)
 
 RSJU 101
 RS 210
 3)
-RSJU 211.1. Nouvelle teneur du titre de la loi selon le ch. I de la loi du 18 décembre 1987,
-en vigueur depuis le 1er janvier 1988
+RSJU 211.1
 4)
 RSJU 161.1
 5)
@@ -2300,10 +2346,9 @@ depuis le 1er janvier 1983 (RSJU 170.31)
 7)
 Nouvelle dénomination selon le décret d'organisation du Gouvernement et de
 l'administration cantonale du 25 octobre 1990, en vigueur depuis le 15 janvier 1991 (RSJU
-172.111). Il a été tenu compte de cette modification dans toute la présente loi.
+172.111)
 8)
-RSJU 173.11. Nouvelle teneur du titre selon le ch. l de la loi du 6 décembre 1984, en
-vigueur depuis le 1er mars 1985
+RSJU 173.11.
 9)
 Nouvelle teneur selon le ch. II de la loi du 13 septembre 2000 modifiant les actes législatifs
 liés à la réforme de la justice, en vigueur depuis le 1er janvier 2001
@@ -2338,8 +2383,8 @@ Abrogé par le ch. l de la loi du 20 octobre 2004, en vigueur depuis le 1er janv
 Nouvelle teneur selon le ch. l de la loi du 26 avril 2006, en vigueur depuis le 1er août 2006
 22)
 Nouvelle teneur selon le ch. XV de l'annexe à la loi du 22 novembre 2006 portant
-application de la loi fédérale sur le partenariat enregistré entre personnes du même sexe
-(RSJU 211.2), en vigueur depuis le 1er janvier 2007
+application de la loi fédérale sur le partenariat enregistré entre personnes du même sexe,
+en vigueur depuis le 1er janvier 2007 (RSJU 211.2)
 23)
 Nouvelle teneur selon le ch. Vll de la loi du 22 novembre 2006 modifiant les actes
 législatifs liés à la réforme du Code pénal suisse, en vigueur depuis le 1er janvier 2007
@@ -2360,8 +2405,22 @@ RSJU 701.1
 Nouvelle teneur selon le ch. XIV de la loi du 1er septembre 2010 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
 30)
-Nouvelle teneur selon l'art. 74a, chiffre 6, de la loi d'organisation judiciaire (RSJU 181.1),
-en vigueur depuis le 1er janvier 2011
+Nouvelle teneur selon l'art. 74a, chiffre 6, de la loi d'organisation judiciaire, en vigueur
+depuis le 1er janvier 2011 (RSJU 181.1)
+31)
+Nouvelle teneur selon le ch. l de la loi du 28 septembre 2011, en vigueur depuis le
+6 décembre 2011
 2)
 
-38
+39
+
+190.11
+
+32)
+33)
+
+Introduit par le ch. l de la loi du 28 septembre 2011, en vigueur depuis le 6 décembre 2011
+Abrogé(e) par le ch. l de la loi du 28 septembre 2011, en vigueur depuis le 6 décembre
+2011
+
+40
