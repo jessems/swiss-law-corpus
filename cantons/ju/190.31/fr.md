@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "190.31"
 title: "Décret sur la fusion de communes"
 lang: "fr"
-version: "2010-12-01"
-source: "https://www.lexfind.ch/tolv/45948/fr"
+version: "2011-12-06"
+source: "https://www.lexfind.ch/tolv/45949/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8584"
 format: "pdf"
 ---
@@ -24,8 +24,19 @@ arrête :
 SECTION 1 : Dispositions générales
 Principe
 
-Article premier 1 L'Etat facilite la fusion de communes.
+Article premier5)
+communes.
+
+1
+
+L'Etat conduit une politique incitative de fusion de
+
 2
+
+Les communes concernées par une fusion doivent être situées dans un
+contexte géographique régional et représenter en principe entre elles une
+taille démographique d'au moins 1 000 habitants.
+3
 
 Par fusion de communes, on entend la fusion proprement dite et le
 rattachement à d'autres communes.
@@ -43,24 +54,18 @@ SECTION 2 : Les comités intercommunaux
 
 Buts
 
-1
-Art. 4
-Les comités intercommunaux encouragent la collaboration
-intercommunale et facilitent la fusion des communes concernées.
-2
-
-Création,
-dissolution
-
-Chaque comité intercommunal définit, dans ce cadre, ses buts particuliers.
-
-Art. 5 1 La création d'un comité intercommunal est proposée par les
-communes intéressées.
+Art. 45) Les comités intercommunaux au sens de la présente section sont
+chargés d'étudier la fusion de communes.
 
 1
 
 190.31
 
+Création,
+dissolution
+
+Art. 5 1 La création d'un comité intercommunal est proposée par les
+communes intéressées.
 2
 
 Le Service des communes peut prendre les contacts nécessaires pour
@@ -105,9 +110,8 @@ Assistance
 technique et
 administrative
 
-Art. 7 Dès que le comité intercommunal engage une réflexion sur la fusion de
-communes, l'Etat lui met à disposition une assistance technique et
-administrative à cet effet.
+Art. 75) L'Etat met à disposition des comités intercommunaux constitués une
+assistance technique et administrative.
 
 Financement
 
@@ -115,30 +119,18 @@ Art. 8 Les frais de fonctionnement des comités intercommunaux sont
 financés à parts égales par l'Etat et les communes intéressées, sur la base
 d'un budget approuvé au préalable par le Service des communes.
 
-Cahier des
-charges
-
-Art. 9 1 Six mois après son entrée en fonction, le comité intercommunal
-établit :
-l'inventaire des besoins en matière de coopération intercommunale;
-la planification des infrastructures et des services intercommunaux qu'il
-estime souhaitables;
-les projets spécifiques qu'il entend promouvoir ou développer.
-
 2
 
 190.31
-2
 
-Le comité intercommunal publie un rapport d'activités annuel. Trois ans
-après son entrée en fonction, il se prononce sur l'opportunité de lancer la
-procédure de fusion de communes et, cas échéant, fait le nécessaire.
-3
+Tâches
 
-La procédure de fusion de communes peut être lancée plus tôt. De même,
-l'inventaire des besoins et la planification des projets peuvent être complétés
-en cours de législature.
+Art. 95) Le comité intercommunal établit un projet de convention de fusion et
+lance, sitôt celui-ci terminé, la procédure de consultation puis celle de la
+fusion. Le comité intercommunal privilégie l'information des autorités
+communales ainsi que celle des citoyens.
 SECTION 3 : Fonds d'aide aux fusions
+
 Institution
 
 Art. 10 1 Un fonds d'aide aux fusions de communes est institué.
@@ -181,19 +173,18 @@ le calcul
 
 Art. 13 1 Le moment déterminant pour calculer le subside est celui de la
 signature de la convention de fusion par les exécutifs communaux.
-
-3
-
-190.31
-
 2
 
 Si la fusion intervient sans convention ou si la convention est conclue après
 les votes communaux selon l'article 74, alinéa 1, lettre c, de la loi sur les
 communes2), le moment déterminant est celui du jour où le premier avis
 communal favorable a été exprimé, au sens de la disposition précitée.
-SECTION 4 : Autres mesures propres à faciliter la fusion
 
+3
+
+190.31
+
+SECTION 4 : Autres mesures propres à faciliter la fusion
 Tâches du
 Service des
 communes
@@ -238,6 +229,11 @@ immédiatement au Département.
 Les votes sur les conventions de fusions (art. 19) peuvent tenir lieu d'avis
 communal.
 
+4
+
+Les ayants droit au vote s'expriment simultanément dans toutes les
+communes par voie de scrutin pour le vote au sens des alinéas 1 et 3.6)
+
 Décision de nonlieu
 
 Art. 17 Si, après réception de l'ensemble des avis communaux, une fusion
@@ -263,8 +259,7 @@ le tracé des limites de la commune et de celles du district;
 les compétences permettant d'approuver le dernier compte d'une commune
 appelée à être supprimée;
 la mise à jour des documents cadastraux et la tenue du registre foncier;
-les cercles électoraux pour les élections et votations cantonales ainsi que les
-arrondissements de l'état civil;
+les cercles électoraux pour les élections et votations cantonales;5)
 la date à laquelle la fusion entre en force.
 
 3
@@ -293,9 +288,9 @@ commune municipale ou mixte qui a disparu (art. 119 de la loi sur les
 communes2)).
 2
 
-Pour être valables, les conventions doivent être approuvées par les
-électeurs de chaque commune partie à la convention, ainsi que par le
-Gouvernement.
+Pour être valables, les conventions doivent être approuvées par le
+Gouvernement, puis par les électeurs de chaque commune partie de la
+convention.5)
 
 5
 
@@ -372,11 +367,19 @@ Le vice-chancelier : Jean-Claude Montavon
 3)
 4)
 
+5)
+
+6)
+
 RSJU 101
 RSJU 190.11
 1er janvier 2005
 Nouvelle teneur selon le ch. XV de la loi du 1er septembre 2010 modifiant les actes
 législatifs liés à la prolongation de la législature, en vigueur depuis le 1er décembre 2010
+Nouvelle teneur selon le ch. I du décret du 28 septembre 2011, en vigueur depuis le
+6 décembre 2011
+Introduit par le ch. I du décret du 28 septembre 2011, en vigueur depuis le 6 décembre
+2011
 
 7
 
