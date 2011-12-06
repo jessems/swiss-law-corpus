@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statut de Rome de la Cour pénale internationale du 17 juillet 1998"
 lang: "fr"
-version: "2010-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20100408/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20100408-fr-pdf-a.pdf"
+version: "2011-12-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20111207/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20111207-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,9 @@ Approuvé par l’Assemblée fédérale le 22 juin 20011
 Instrument de ratification déposé par la Suisse le 12 octobre 2001
 Entré en vigueur pour la Suisse le 1er juillet 2002
 
-(Etat le 8 avril 2010)
+(Etat le 7
+
+décembre 2011)
 
 Préambule
 Les Etats Parties au présent Statut,
@@ -104,7 +106,7 @@ territoire de tout autre Etat.
 
 2
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -266,7 +268,7 @@ population ou de commettre d’autres violations graves du droit international.
 Cette définition ne peut en aucune manière s’interpréter comme ayant une
 incidence sur les lois nationales relatives à la grossesse;
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -318,7 +320,7 @@ vi) le fait de priver intentionnellement un prisonnier de guerre ou toute autre 
 vii) la déportation ou le transfert illégal ou la détention illégale;
 viii) la prise d’otages;
 
-RS 0.518.12, 0.518.23, 0.518.42, 0.518.51
+RS 0.518.12, RS 0.518.23, RS 0.518.42, RS 0.518.51
 
 5
 
@@ -362,7 +364,7 @@ l’action caritative, des monuments historiques, des hôpitaux et des
 lieux où des malades ou des blessés sont rassemblés, à condition qu’ils
 ne soient pas des objectifs militaires;
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -449,7 +451,7 @@ le cadre d’une mission d’aide humanitaire ou de maintien de la paix
 conformément à la Charte des Nations Unies, pour autant qu’ils aient
 droit à la protection que le droit international des conflits armés garantit aux civils et aux biens de caractère civil;
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -564,7 +566,7 @@ celle-ci sans retard et sans exception conformément au chap. IX.
 
 10
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 Art. 13
 
@@ -686,7 +688,7 @@ c)
 la procédure n’a pas été ou n’est pas menée de manière indépendante ou impartiale mais d’une manière qui, dans les circonstances, est incompatible
 avec l’intention de traduire en justice la personne concernée.
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -787,7 +789,7 @@ d’empêcher, en coopération avec les Etats concernés, la fuite des personnes
 contre lesquelles le Procureur a déjà requis un mandat d’arrêt conformément
 à l’art. 58.
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -895,7 +897,7 @@ Statut.
 
 16
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -1013,7 +1015,7 @@ a)
 
 relativement à un comportement, une personne entend adopter ce comportement;
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 b)
 
@@ -1141,7 +1143,7 @@ Exercice des fonctions des juges
 disponibles pour exercer leurs fonctions à plein temps dès que commence leur mandat.
 20
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -1268,7 +1270,7 @@ ressortissant de l’Etat où il exerce habituellement ses droits civils et poli
 
 22
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -1391,7 +1393,7 @@ juge qui a participé à la phase préliminaire d’une affaire n’est en aucun
 
 24
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 Art. 40
 
@@ -1499,7 +1501,7 @@ l’administration de la Cour. Le Greffier exerce ses fonctions sous l’autorit
 et d’une grande compétence, ayant une excellente connaissance et une pratique courante d’au moins une des langues de travail de la Cour.
 26
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -1604,7 +1606,7 @@ Greffe jouissent des privilèges, immunités et facilités nécessaires à l’e
 leurs fonctions, conformément à l’accord sur les privilèges et immunités de la Cour.
 28
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -1729,7 +1731,7 @@ S’il ou elle conclut qu’il n’y a pas de base raisonnable pour poursuivre e
 conclusion est fondée exclusivement sur les considérations visées à l’al. c), le Procureur en informe la Chambre préliminaire.
 30
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -1867,7 +1869,7 @@ d’être interrogée:
 
 32
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -2014,7 +2016,7 @@ chap. IX si, ayant tenu compte dans la mesure du possible des vues de cet
 Etat, elle a déterminé qu’en l’espèce celui-ci est manifestement incapable de
 donner suite à une demande de coopération parce qu’aucune autorité ou
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -2155,7 +2157,7 @@ par. 1, al. a) et b).
 5. La Chambre préliminaire est avisée de toute demande de mise en liberté provisoire et fait des recommandations à l’autorité compétente de l’Etat de détention.
 36
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -2260,7 +2262,7 @@ b)
 ne confirme pas les charges pour lesquelles elle a conclu qu’il n’y avait pas
 de preuves suffisantes;
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 c)
 
@@ -2373,7 +2375,7 @@ sensibles donnés dans les dépositions.
 
 40
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -2504,7 +2506,7 @@ témoins à charge. L’accusé a également le droit de faire valoir des moyens
 de défense et de présenter d’autres éléments de preuve admissibles en vertu
 du présent Statut;
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -2602,7 +2604,7 @@ b)
 si l’admission de ces éléments de preuve serait de nature à compromettre la
 procédure et à porter gravement atteinte à son intégrité.
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -2719,7 +2721,7 @@ c)
 obtenir les renseignements ou éléments de preuve d’une autre source ou sous
 une forme différente; ou
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 d)
 
@@ -2815,7 +2817,7 @@ formulées au nom de ces personnes ou de ces Etats.
 
 48
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -2930,7 +2932,7 @@ i) vice de procédure;
 ii) erreur de fait;
 iii) erreur de droit;
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -3044,7 +3046,7 @@ une opinion dissidente sur une question de droit.
 
 52
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 Art. 84
 
@@ -3161,7 +3163,7 @@ non partie au présent Statut n’apporte pas l’assistance qui lui est demand�
 
 54
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -3266,7 +3268,7 @@ requis détermine s’il y a lieu de remettre la personne à la Cour ou de l’e
 
 56
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -3392,7 +3394,7 @@ des pièces justificatives est présentée par la suite.
 
 58
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 Art. 93
 
@@ -3532,7 +3534,7 @@ d’une organisation internationale en vertu d’un accord international, l’Et
 requis en informe la Cour et celle-ci adresse sa demande à l’Etat tiers ou à
 l’organisation internationale.
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -3661,7 +3663,7 @@ l’Etat requis serait contraint, pour donner suite à la demande sous sa forme
 actuelle, de violer une obligation conventionnelle qu’il a déjà à l’égard d’un
 autre Etat.
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 Art. 98
 
@@ -3784,7 +3786,7 @@ on entend par «extradition» le fait pour un Etat de livrer une personne à un
 autre Etat en application d’un traité, d’une convention ou de la législation
 nationale.
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -3898,7 +3900,7 @@ d’exécution d’une peine.
 
 66
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 Art. 108
 
@@ -4024,7 +4026,7 @@ g)
 s’acquitte de toute autre fonction compatible avec les dispositions du présent
 Statut et du Règlement de procédure et de preuve.
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 0.312.1
 
@@ -4134,7 +4136,7 @@ sont vérifiés chaque année par un contrôleur indépendant.
 
 70
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 Chapitre XIII
 Art. 119
@@ -4233,7 +4235,7 @@ révision convoquée conformément à l’art. 123, par. 1.
 
 72
 
-Cour pénale internationale - Statut de Rome
+Cour pénale internationale. Statut de Rome
 
 Art. 125
 
@@ -4293,11 +4295,18 @@ En foi de quoi, les soussignés, à ce dûment autorisés par leur gouvernement 
 Fait à Rome ce dix-septième jour de juillet de l’an mil neuf cent quatre-vingt-dixhuit.
 (Suivent les signatures)
 
-Champ d’application le 8 avril 20104
+74
+
+0.312.1
+
+Cour pénale internationale. Statut de Rome
+
+Champ d’application le 7 décembre 20114
 Etats parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
 Afghanistan
 Afrique du Sud
@@ -4327,6 +4336,16 @@ Chypre*
 Colombie*
 Comores
 Congo (Brazzaville)
+Congo (Kinshasa)*
+Corée (Sud)
+Costa Rica
+Croatie*
+Danemark*
+Iles Féroé
+Groenland
+Djibouti
+Dominique
+Equateur
 
 10 février
 27 novembre
@@ -4356,10 +4375,18 @@ Congo (Brazzaville)
 5 août
 18 août
 3 mai
+11 avril
+13 novembre
+7 juin
+21 mai
+21 juin
+20 novembre
+17 novembre
+5 novembre
+12 février
+5 février
 
 4
-
-74
 
 Entrée en vigueur
 
@@ -4391,6 +4418,16 @@ Entrée en vigueur
 2002
 2006
 2004
+2002
+2002
+2001
+2001
+2001
+2006
+2004
+2002
+2001 A
+2002
 
 1er mai
 1er juillet
@@ -4420,6 +4457,16 @@ Entrée en vigueur
 1er novembre
 1er novembre
 1er août
+1er juillet
+1er février
+1er juillet
+1er juillet
+1er juillet
+20 novembre
+1er octobre
+1er février
+1er juillet
+1er juillet
 
 2003
 2002
@@ -4449,29 +4496,33 @@ Entrée en vigueur
 2002
 2006
 2004
+2002
+2003
+2002
+2002
+2002
+2006
+2004
+2003
+2002
+2002
 
+RO 2002 3816, 2004 3891, 2005 4991, 2007 15, 2008 4197, 2010 1625 et 2012 105.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
+
+75
 
 0.312.1
 
-Cour pénale internationale - Statut de Rome
+Répression de certains délits
 
 Etats parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
-Congo (Kinshasa) *
-Corée (Sud)
-Costa Rica
-Croatie*
-Danemark*
-Iles Féroé
-Groenland
-Djibouti
-Dominique
-Equateur
 Espagne*
 Estonie*
 Fidji
@@ -4482,6 +4533,7 @@ Gambie*
 Géorgie*
 Ghana
 Grèce*
+Grenade
 Guinée
 Guyana
 Honduras*
@@ -4503,21 +4555,19 @@ Luxembourg*
 Macédoine*
 Madagascar
 Malawi
+Maldives
 Mali*
 Malte*
 Maurice
 Mexique*
+Moldova*
+Mongolie
+Monténégro
+Namibie*
+Nauru
+Niger
+Nigéria
 
-11 avril
-13 novembre
-7 juin
-21 mai
-21 juin
-20 novembre
-17 novembre
-5 novembre
-12 février
-5 février
 24 octobre
 30 janvier
 29 novembre
@@ -4528,6 +4578,7 @@ Mexique*
 5 septembre
 20 décembre
 15 mai
+19 mai
 14 juillet
 24 septembre
 1er juillet
@@ -4549,23 +4600,23 @@ Mexique*
 6 mars
 14 mars
 19 septembre
+21 septembre
 16 août
 29 novembre
 5 mars
 28 octobre
+12 octobre
+11 avril
+23 octobre
+25 juin
+12 novembre
+11 avril
+27 septembre
+
+76
 
 Entrée en vigueur
 
-2002
-2002
-2001
-2001
-2001
-2006
-2004
-2002
-2001 A
-2002
 2000
 2002
 1999
@@ -4576,6 +4627,7 @@ Entrée en vigueur
 2003
 1999
 2002
+2011 A
 2003
 2004
 2002
@@ -4597,22 +4649,20 @@ Entrée en vigueur
 2002
 2008
 2002
+2011 A
 2000
 2002
 2002
 2005
+2010
+2002
+2006 S
+2002
+2001
+2002
+2001
 
 1er juillet
-1er février
-1er juillet
-1er juillet
-1er juillet
-20 novembre
-1er octobre
-1er février
-1er juillet
-1er juillet
-1er juillet
 1er juillet
 1er juillet
 1er juillet
@@ -4621,6 +4671,7 @@ Entrée en vigueur
 1er septembre
 1er décembre
 1er juillet
+1er août
 1er août
 1er octobre
 1er décembre
@@ -4642,23 +4693,21 @@ Entrée en vigueur
 1er juillet
 1er juillet
 1er juin
+1er décembre
 1er décembre
 1er juillet
 1er février
 1er juillet
 1er janvier
+1er janvier
+1er juillet
+3 juin
+1er septembre
+1er juillet
+1er juillet
+1er juillet
 
 2002
-2003
-2002
-2002
-2002
-2006
-2004
-2003
-2002
-2002
-2002
 2002
 2002
 2002
@@ -4668,6 +4717,7 @@ Entrée en vigueur
 2003
 2002
 2002
+2011
 2003
 2004
 2002
@@ -4689,101 +4739,116 @@ Entrée en vigueur
 2002
 2008
 2002
+2011
 2002
 2003
 2002
 2006
-75
+2011
+2002
+2006
+2002
+2002
+2002
+2002
 
 0.312.1
 
-Répression de certains délits
+Cour pénale internationale. Statut de Rome
 
 Etats parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
-Mongolie
-Monténégro
-Namibie*
-Nauru
-Niger
-Nigéria
 Norvège*
+16 février
 Nouvelle-Zélande* a
+7 septembre
 Ouganda
+14 juin
 Panama*
+21 mars
 Paraguay
+14 mai
 Pays-Bas* ** b
-Antilles néerlandaises
+17 juillet
 Aruba
+17 juillet
+Curaçao
+17 juillet
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+17 juillet
+Sint Maarten
+17 juillet
 Pérou*
+10 novembre
+Philippines
+30 août
 Pologne*
+12 novembre
 Portugal*
+5 février
 République centrafricaine
+3 octobre
 République dominicaine
+12 mai
 République tchèque*
+21 juillet
 Roumanie*
+11 avril
 Royaume-Uni*
+4 octobre
 Akrotiri et Dhekelia
+11 mars
 Anguilla
+11 mars
 Bermudes
+11 mars
 Iles Cayman
+11 mars
 Iles Falkland
+11 mars
 Iles Pitcairn (Ducie, Oeno,
 Henderson et Pitcairn)
+11 mars
 Iles Turques et Caïques
+11 mars
 Iles Vierges britanniques
+11 mars
 Montserrat
+11 mars
 Sainte-Hélène et dépendances
-(Ascension et
-Tristan da Cunha)
+(Ascension et Tristan da Cunha) 11 mars
 Saint-Kitts-et-Nevis
+22 août
 Saint-Marin
+13 mai
 Saint-Vincent-et-les Grenadines
+3 décembre
+Sainte-Lucie
+18 août
 Samoa*
+16 septembre
 Sénégal
+2 février
 Serbie*
+6 septembre
+Seychelles
+10 août
 Sierra Leone*
+15 septembre
 Slovaquie*
+11 avril
 Slovénie*
+31 décembre
 Suède* **
+28 juin
 
-11 avril
-23 octobre
-25 juin
-12 novembre
-11 avril
-27 septembre
-16 février
-7 septembre
-14 juin
-21 mars
-14 mai
-17 juillet
-17 juillet
-17 juillet
-10 novembre
-12 novembre
-5 février
-3 octobre
-12 mai
-21 juillet
-11 avril
-4 octobre
-11 mars
-11 mars
-11 mars
-11 mars
-11 mars
+Entrée en vigueur
 
-2002
-2006 S
-2002
-2001
-2002
-2001
 2000
 2000
 2002
@@ -4792,7 +4857,29 @@ Suède* **
 2001
 2001
 2001
+
+1er juillet
+1er juillet
+1er septembre
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+1er juillet
+
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+2002
+
 2001
+2001
+2001
+2011
 2001
 2002
 2001
@@ -4807,20 +4894,9 @@ Suède* **
 2010
 
 1er juillet
-3 juin
-1er septembre
 1er juillet
 1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er septembre
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
-1er juillet
+1er novembre
 1er juillet
 1er juillet
 1er juillet
@@ -4835,20 +4911,9 @@ Suède* **
 11 mars
 
 2002
-2006
 2002
 2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
-2002
+2011
 2002
 2002
 2002
@@ -4862,11 +4927,6 @@ Suède* **
 2010
 2010
 
-11 mars
-11 mars
-11 mars
-11 mars
-
 2010
 2010
 2010
@@ -4881,26 +4941,16 @@ Suède* **
 2010
 2010
 2010
-
-11 mars
-22 août
-13 mai
-3 décembre
-16 septembre
-2 février
-6 septembre
-15 septembre
-11 avril
-31 décembre
-28 juin
 
 2010
 2006 A
 1999
 2002 A
+2010
 2002
 1999
 2001
+2010
 2000
 2002
 2001
@@ -4910,9 +4960,11 @@ Suède* **
 1er novembre
 1er juillet
 1er mars
+1er novembre
 1er décembre
 1er juillet
 1er juillet
+1er novembre
 1er juillet
 1er juillet
 1er juillet
@@ -4922,35 +4974,37 @@ Suède* **
 2006
 2002
 2003
+2010
+2002
+2002
+2002
+2010
 2002
 2002
 2002
 2002
-2002
-2002
-2002
-
-76
-
-Entrée en vigueur
+77
 
 0.312.1
 
-Cour pénale internationale - Statut de Rome
+Répression de certains délits
 
 Etats parties
 
 Ratification
 Adhésion (A)
+Succession (S)
 
 Suisse*
-Suriname
+Suriname*
 Tadjikistan
 Tanzanie
-Tchad
+Tchad*
 Timor-Leste*
 Trinité-et-Tobago
+Tunisie
 Uruguay*
+Vanuatu
 Venezuela
 Zambie
 
@@ -4961,7 +5015,9 @@ Zambie
 1er novembre
 6 septembre
 6 avril
+24 juin
 28 juin
+2 décembre
 7 juin
 13 novembre
 
@@ -4981,7 +5037,9 @@ Entrée en vigueur
 2006
 2002 A
 1999
+2011 A
 2002
+2011 A
 2000
 2002
 
@@ -4993,6 +5051,8 @@ Entrée en vigueur
 1er décembre
 1er juillet
 1er septembre
+1er septembre
+1er février
 1er juillet
 1er février
 
@@ -5003,7 +5063,9 @@ Entrée en vigueur
 2007
 2002
 2002
+2011
 2002
+2012
 2002
 2003
 
@@ -5030,16 +5092,22 @@ qu’elle est à même de comprendre.
 
 5
 
+78
+
 Art. 1 al. 3 de l’AF du 21 juin 2001 (RO 2002 3741)
 
-77
+Cour pénale internationale. Statut de Rome
 
 0.312.1
-
-Répression de certains délits
 
 Déclarations en vertu de l’art. 103, par. 1
 Conformément à l’art. 103, par. 1 du Statut, la Suisse déclare être prête à prendre en
 charge l’exécution des peines privatives de liberté infligées par la Cour à des ressortissants suisses ou à des personnes ayant leur résidence habituelle en Suisse.
 
-78
+79
+
+0.312.1
+
+80
+
+Répression de certains délits

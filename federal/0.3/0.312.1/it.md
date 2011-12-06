@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statuto di Roma della Corte penale internazionale del 17 luglio 1998"
 lang: "it"
-version: "2010-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20100408/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20100408-it-pdf-a.pdf"
+version: "2011-12-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20111207/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20111207-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 22 giugno 20012
 Ratificato con strumenti depositati dalla Svizzera il 12 ottobre 2001
 Entrato in vigore per la Svizzera il 1° luglio 2002
 
-(Stato 8 aprile 2010)
+(Stato 7 dicembre 2011)
 
 Preambolo
 Gli Stati Parti del presente Statuto,
@@ -52,7 +52,7 @@ RU 2002 3743; FF 2001 311
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
-Art. 1 cpv. 1 del DF del 22 giu. 2001 (RU 2002 3741)
+Art. 1 cpv. 1 del DF del 22 giu. 2001 (RU 2002 3741).
 3
 RS 0.120
 
@@ -4589,7 +4589,7 @@ Fatto a Roma, il diciassette luglio millenovecentonovantotto.
 
 Repressione di taluni reati
 
-Campo di applicazione l'8 aprile 20105
+Campo di applicazione il 7 dicembre 20115
 Stati partecipanti
 
 Ratifica
@@ -4621,7 +4621,7 @@ Burundi
 Cambogia
 Canada
 Ceca, Repubblica*
-Ciad
+Ciad*
 Cile*
 Cipro*
 Colombia*
@@ -4637,7 +4637,6 @@ Faeröer
 Dominica
 Dominicana, Repubblica
 Ecuador
-Estonia*
 
 10 febbraio
 2003 A
@@ -4707,8 +4706,6 @@ Estonia*
 2005
 5 febbraio
 2002
-30 gennaio
-2002
 
 1° maggio
 2003
@@ -4776,15 +4773,14 @@ Estonia*
 2005
 1° luglio
 2002
-1° luglio
-2002
 
 5
 
 74
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 2002 3816, 2004 3891, 2005 4991, 2007 15, 2008 4197, 2010 1625, 2012 105.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
+(http://www.dfae.admin.ch/trattati).
 
 0.312.1
 
@@ -4797,7 +4793,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Estonia*
 Figi
+Filippine
 Finlandia* **
 Francia*
 Gabon
@@ -4809,6 +4807,7 @@ Giappone
 Gibuti
 Giordania*
 Grecia*
+Grenada
 Guinea
 Guyana
 Honduras*
@@ -4827,21 +4826,20 @@ Lussemburgo*
 Macedonia*
 Madagascar
 Malawi
+Maldive
 Mali*
 Malta*
 Maurizio
 Messico*
+Moldova*
 Mongolia
 Montenegro
 Namibia*
 Nauru
-Niger
-Nigeria
-Norvegia*
-Nuova Zelanda* a
-Paesi Bassi* ** b
 
+30 gennaio
 29 novembre
+30 agosto
 29 dicembre
 9 giugno
 20 settembre
@@ -4853,6 +4851,7 @@ Paesi Bassi* ** b
 5 novembre
 11 aprile
 15 maggio
+19 maggio
 14 luglio
 24 settembre
 1° luglio
@@ -4871,23 +4870,22 @@ Paesi Bassi* ** b
 6 marzo
 14 marzo
 19 settembre
+21 settembre
 16 agosto
 29 novembre
 5 marzo
 28 ottobre
+12 ottobre
 11 aprile
 23 ottobre
 25 giugno
 12 novembre
-11 aprile
-27 settembre
-16 febbraio
-7 settembre
-17 luglio
 
 Entrata in vigore
 
+2002
 1999
+2011
 2000
 2000
 2000
@@ -4899,6 +4897,7 @@ Entrata in vigore
 2002
 2002
 2002
+2011 A
 2003
 2004
 2002
@@ -4917,106 +4916,88 @@ Entrata in vigore
 2002
 2008
 2002
+2011 A
 2000
 2002
 2002
 2005
+2010
 2002
 2006 S
 2002
 2001
-2002
-2001
-2000
-2000
-2001
 
 1° luglio
+2002
 1° luglio
+2002
+1° novembre 2011
 1° luglio
+2002
 1° luglio
-1° settembre
-1° dicembre
+2002
 1° luglio
+2002
+1° settembre 2002
+1° dicembre 2003
 1° luglio
+2002
+1° luglio
+2002
 1° ottobre
-1° febbraio
-1° luglio
-1° agosto
-1° ottobre
-1° dicembre
-1° settembre
-1° luglio
-1° luglio
-1° ottobre
-1° luglio
-1° luglio
-1° giugno
-1° luglio
-1° settembre
-1° dicembre
-1° luglio
-1° agosto
-1° luglio
-1° luglio
-1° giugno
-1° dicembre
-1° luglio
-1° febbraio
-1° luglio
-1° gennaio
-1° luglio
-3 giugno
-1° settembre
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-1° luglio
-
-2002
-2002
-2002
-2002
-2002
-2003
-2002
-2002
 2007
+1° febbraio 2003
+1° luglio
+2002
+1° agosto
+2002
+1° agosto
+2011
+1° ottobre
 2003
+1° dicembre 2004
+1° settembre 2002
+1° luglio
 2002
+1° luglio
 2002
-2003
-2004
-2002
-2002
-2002
+1° ottobre
 2008
+1° luglio
 2002
+1° luglio
 2002
+1° giugno
 2005
+1° luglio
 2002
+1° settembre 2002
+1° dicembre 2004
+1° luglio
 2002
-2004
-2002
+1° agosto
 2003
+1° luglio
 2002
+1° luglio
 2002
+1° giugno
 2008
+1° dicembre 2002
+1° dicembre 2011
+1° luglio
 2002
+1° febbraio 2003
+1° luglio
 2002
-2003
+1° gennaio 2006
+1° gennaio 2011
+1° luglio
 2002
+3 giugno
 2006
-2002
-2006
-2002
-2002
-2002
-2002
-2002
-2002
+1° settembre 2002
+1° luglio
 2002
 
 75
@@ -5032,8 +5013,16 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Antille olandesi
+Niger
+Nigeria
+Norvegia*
+Nuova Zelanda* a
+Paesi Bassi* ** b
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Panama*
 Paraguay
 Perù*
@@ -5059,22 +5048,46 @@ Saint Kitts e Nevis
 Saint Vincent e Grenadine
 Samoa*
 San Marino
+Santa Lucia
+Seicelle
 Senegal
 Serbia*
 Sierra Leone*
 Slovacchia*
 Slovenia*
 Spagna*
-Sudafrica
-Suriname*
-Svezia* **
-Svizzera*
-Tagikistan
-Tanzania
-Timor-Leste*
-Trinidad e Tobago
-Uganda
-Ungheria*
+
+11 aprile
+27 settembre
+16 febbraio
+7 settembre
+17 luglio
+17 luglio
+17 luglio
+
+2002
+2001
+2000
+2000
+2001
+2001
+2001
+
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+1° luglio
+
+2002
+2002
+2002
+2002
+2002
+2002
+2002
 
 17 luglio
 17 luglio
@@ -5153,22 +5166,14 @@ Ungheria*
 3 dicembre
 16 settembre
 13 maggio
+18 agosto
+10 agosto
 2 febbraio
 6 settembre
 15 settembre
 11 aprile
 31 dicembre
 24 ottobre
-27 novembre
-15 luglio
-28 giugno
-12 ottobre
-5 maggio
-20 agosto
-6 settembre
-6 aprile
-14 giugno
-30 novembre
 
 2010
 2010
@@ -5179,22 +5184,14 @@ Ungheria*
 2002 A
 2002
 1999
+2010
+2010
 1999
 2001
 2000
 2002
 2001
 2000
-2000
-2008 A
-2001
-2001
-2000
-2002
-2002 A
-1999
-2002
-2001
 
 11 marzo
 2010
@@ -5212,6 +5209,8 @@ Ungheria*
 1° dicembre 2002
 1° luglio
 2002
+1° novembre 2010
+1° novembre 2010
 1° luglio
 2002
 1° luglio
@@ -5222,23 +5221,6 @@ Ungheria*
 2002
 1° luglio
 2002
-1° luglio
-2002
-1° luglio
-2002
-1° ottobre
-2008
-1° luglio
-2002
-1° luglio
-2002
-1° luglio
-2002
-1° novembre 2002
-1° dicembre 2002
-1° luglio
-2002
-1° settembre 2002
 1° luglio
 2002
 
@@ -5257,32 +5239,86 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Sudafrica
+Suriname*
+Svezia* **
+Svizzera*
+Tagikistan
+Tanzania
+Timor-Leste*
+Trinidad e Tobago
+Tunisia
+Uganda
+Ungheria*
 Uruguay*
+Vanuatu
 Venezuela
 Zambia
 
+27 novembre
+15 luglio
 28 giugno
+12 ottobre
+5 maggio
+20 agosto
+6 settembre
+6 aprile
+24 giugno
+14 giugno
+30 novembre
+28 giugno
+2 dicembre
 7 giugno
 13 novembre
 
 Entrata in vigore
 
+2000
+2008 A
+2001
+2001
+2000
 2002
+2002 A
+1999
+2011 A
+2002
+2001
+2002
+2011 A
 2000
 2002
 
+1° luglio
+2002
+1° ottobre
+2008
+1° luglio
+2002
+1° luglio
+2002
+1° luglio
+2002
+1° novembre 2002
+1° dicembre 2002
+1° luglio
+2002
+1° settembre 2011
 1° settembre 2002
+1° luglio
+2002
+1° settembre 2002
+1° febbraio 2012
 1° luglio
 2002
 1° febbraio 2003
 
 * Riserve e dichiarazioni.
 ** Obiezioni
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della
-Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet
-dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
+Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può
+essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite:
+http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico
+(DDIP), Sezione Trattati internazionali, 3003 Berna.
 a
 Lo Statuto non vale per Tokelau.
 b
@@ -5299,12 +5335,6 @@ decisioni e altri atti di procedura o documenti. La citazione a comparire dinanz
 Corte in qualità di testimone o di perito deve essere accompagnata dalla disposizione
 del Regolamento di procedura e di prova della Corte concernente l’autoincriminazione; tale disposizione deve essere consegnata alla persona interessata in una
 lingua che quest’ultima comprende.
-Dichiarazione in virtù dell’articolo 103 paragrafo 1
-Conformemente all’articolo 103 paragrafo 1 dello Statuto, la Svizzera dichiara di
-essere pronta ad assumersi l’onere dell’esecuzione delle pene privative della libertà
-inflitte dalla Corte a cittadini svizzeri o a persone che hanno il loro domicilio abituale
-in Svizzera.
-
 6
 
 Art. 1 cpv. 3 del DF del 22 giu. 2001 (RU 2002 3741)
@@ -5313,6 +5343,12 @@ Art. 1 cpv. 3 del DF del 22 giu. 2001 (RU 2002 3741)
 
 0.312.1
 
-78
-
 Repressione di taluni reati
+
+Dichiarazione in virtù dell’articolo 103 paragrafo 1
+Conformemente all’articolo 103 paragrafo 1 dello Statuto, la Svizzera dichiara di
+essere pronta ad assumersi l’onere dell’esecuzione delle pene privative della libertà
+inflitte dalla Corte a cittadini svizzeri o a persone che hanno il loro domicilio abituale
+in Svizzera.
+
+78
