@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Römer Statut des Internationalen Strafgerichtshofs vom 17. Juli 1998"
 lang: "de"
-version: "2010-04-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20100408/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20100408-de-pdf-a.pdf"
+version: "2011-12-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20111207/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-586-20111207-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20013
 Ratifikationsurkunde durch die Schweiz hinterlegt am 12. Oktober 2001
 In Kraft getreten für die Schweiz am 1. Juli 2002
 
-(Stand am 8. April 2010)
+(Stand am 7. Dezember 2011)
 
 Präambel
 Die Vertragsstaaten dieses Statuts –
@@ -53,7 +53,7 @@ Statut des Internationalen Strafgerichtshofs». Es wurde Einvernehmen unter den
 Beteiligten erzielt, dass jede Seite in innerstaatlichen Dokumenten die Bezeichnung
 «Römer Statut des Internationalen Strafgerichtshofs» verwenden kann.
 3
-Art. 1 Abs. 1 des BRB vom 22. Juni 2001 (AS 2002 3741)
+Art. 1 Abs. 1 des BB vom 22. Juni 2001 (AS 2002 3741)
 4
 SR 0.120
 
@@ -374,7 +374,7 @@ iii) vorsätzliche Angriffe auf Personal, Einrichtungen, Material, Einheiten
 oder Fahrzeuge, die an einer humanitären Hilfsmission oder friedenserhaltenden Mission in Übereinstimmung mit der Charta der Vereinten Nationen beteiligt sind, solange sie Anspruch auf den Schutz
 haben, der Zivilpersonen oder zivilen Objekten nach dem internationalen Recht des bewaffneten Konflikts gewährt wird;
 
-SR 0.518.12; 0.518.23; 0.518.42; 0.518.51
+SR 0.518.12; SR 0.518.23; SR 0.518.42; SR 0.518.51
 D, A: Eigentum
 A: Verschleppung oder Versetzung
 
@@ -4604,13 +4604,12 @@ Geschehen zu Rom am 17. Juli 1998.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 8. April 201059
+Geltungsbereich am 7. Dezember 201159
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-
-Inkrafttreten
+Nachfolgeerklärung (N)
 
 Afghanistan
 Albanien*
@@ -4648,154 +4647,151 @@ Frankreich*
 Gabun
 Gambia*
 Georgien*
-Ghana
-Griechenland*
-Guinea
-Guyana
 
 10. Februar
-2003 B
 31. Januar
-2003
 30. April
-2001
 18. Juni
-2001
 8. Februar
-2001
 1. Juli
-2002
 23. März
-2010
-10. Dezember 2002
+10. Dezember
 28. Juni
-2000
 5. April
-2000
 22. Januar
-2002
 27. Juni
-2002
 11. April
-2002
-8. September 2000
+8. September
 20. Juni
-2002
 11. April
-2002
 16. April
-2004
-21. September 2004
+21. September
 29. Juni
-2009
 18. Juli
-2008 B
 7. Juni
-2001
 21. Juni
-2001
-20. November 2006
-17. November 2004
-11. Dezember 2000
+20. November
+17. November
+11. Dezember
 12. Februar
-2001 B
 12. Mai
-2005
-5. November 2002
+5. November
 5. Februar
-2002
 30. Januar
-2002
-29. November 1999
-29. Dezember 2000
+29. November
+29. Dezember
 9. Juni
-2000
-20. September 2000
+20. September
 28. Juni
-2002
-5. September 2003
-20. Dezember 1999
-15. Mai
-2002
-14. Juli
-2003
-24. September 2004
-
-1. Mai
-2003
-1. Mai
-2003
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
-1. September 2002
-1. Juni
-2010
-1. März
-2003
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
-1. September 2002
-1. Juli
-2002
-1. Juli
-2002
-1. September 2002
-1. Juli
-2002
-1. Juli
-2004
-1. Dezember 2004
-1. September 2009
-1. Oktober 2008
-1. Juli
-2002
-1. Juli
-2002
-20. November 2006
-1. Oktober 2004
-1. Juli
-2002
-1. Juli
-2002
-1. August
-2005
-1. Februar
-2003
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
-1. September 2002
-1. Dezember 2003
-1. Juli
-2002
-1. August
-2002
-1. Oktober 2003
-1. Dezember 2004
+5. September
 
 59
 
 82
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
-des EDA (http://www.eda.admin.ch/vertraege).
+Inkrafttreten
+
+2003 B 1. Mai
+2003
+2003
+1. Mai
+2003
+2001
+1. Juli
+2002
+2001
+1. Juli
+2002
+2001
+1. Juli
+2002
+2002
+1. September 2002
+2010
+1. Juni
+2010
+2002
+1. März
+2003
+2000
+1. Juli
+2002
+2000
+1. Juli
+2002
+2002
+1. Juli
+2002
+2002
+1. September 2002
+2002
+1. Juli
+2002
+2000
+1. Juli
+2002
+2002
+1. September 2002
+2002
+1. Juli
+2002
+2004
+1. Juli
+2004
+2004
+1. Dezember 2004
+2009
+1. September 2009
+2008 B 1. Oktober
+2008
+2001
+1. Juli
+2002
+2001
+1. Juli
+2002
+2006
+20. November 2006
+2004
+1. Oktober
+2004
+2000
+1. Juli
+2002
+2001 B 1. Juli
+2002
+2005
+1. August
+2005
+2002
+1. Februar
+2003
+2002
+1. Juli
+2002
+2002
+1. Juli
+2002
+1999
+1. Juli
+2002
+2000
+1. Juli
+2002
+2000
+1. Juli
+2002
+2000
+1. Juli
+2002
+2002
+1. September 2002
+2003
+1. Dezember 2003
+
+AS 2002 3816, 2004 3891, 2005 4991, 2007 15, 2008 4197, 2010 1625 und 2012 105.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 0.312.1
 
@@ -4805,9 +4801,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
-Inkrafttreten
-
+Ghana
+Grenada
+Griechenland*
+Guinea
+Guyana
 Honduras*
 Irland
 Island*
@@ -4831,105 +4831,115 @@ Litauen*
 Luxemburg*
 Madagaskar
 Malawi
+Malediven
 Mali*
 Malta*
 Marshallinseln*
 Mauritius
 Mazedonien*
 Mexiko*
+Moldau*
 Mongolei
 Montenegro
 Namibia*
 Nauru
 Neuseeland* a
-Niederlande* ** b
-Aruba
-Niederländische Antillen
-Niger
-Nigeria
-Norwegen*
-Österreich*
-Panama*
-Paraguay
-Peru*
+
+20. Dezember
+19. Mai
+15. Mai
+14. Juli
+24. September
+1. Juli
+11. April
+25. Mai
+26. Juli
+17. Juli
+11. April
+11. April
+7. Juli
+15. März
+5. August
+18. August
+3. Mai
+11. April
+13. November
+21. Mai
+6. September
+28. Juni
+22. September
+2. Oktober
+12. Mai
+8. September
+14. März
+19. September
+21. September
+16. August
+29. November
+7. Dezember
+5. März
+6. März
+28. Oktober
+12. Oktober
+11. April
+23. Oktober
+25. Juni
+12. November
+7. September
+
+Inkrafttreten
+
+1999
+2011 B
+2002
+2003
+2004
+2002
+2002
+2000
+1999
+2007 B
+2002
+2002
+2000
+2005
+2002
+2006
+2004
+2002
+2002
+2001
+2000
+2002
+2004
+2001
+2003
+2000
+2008
+2002
+2011 B
+2000
+2002
+2000
+2002
+2002
+2005
+2010
+2002
+2006 N
+2002
+2001
+2000
 
 1. Juli
 2002
-11. April
+1. August
+2011
+1. August
 2002
-25. Mai
-2000
-26. Juli
-1999
-17. Juli
-2007 B
-11. April
-2002
-11. April
-2002
-7. Juli
-2000
-15. März
-2005
-5. August
-2002
-18. August
-2006
-3. Mai
-2004
-11. April
-2002
-13. November 2002
-21. Mai
-2001
-6. September 2000
-28. Juni
-2002
-22. September 2004
-2. Oktober
-2001
-12. Mai
+1. Oktober
 2003
-8. September 2000
-14. März
-2008
-19. September 2002
-16. August
-2000
-29. November 2002
-7. Dezember 2000
-5. März
-2002
-6. März
-2002
-28. Oktober
-2005
-11. April
-2002
-23. Oktober
-2006 N
-25. Juni
-2002
-12. November 2001
-7. September 2000
-17. Juli
-2001
-17. Juli
-2001
-17. Juli
-2001
-11. April
-2002
-27. September 2001
-16. Februar
-2000
-28. Dezember 2000
-21. März
-2002
-14. Mai
-2001
-10. November 2001
-
+1. Dezember 2004
 1. September 2002
 1. Juli
 2002
@@ -4937,7 +4947,8 @@ Peru*
 2002
 1. Juli
 2002
-1. Oktober 2007
+1. Oktober
+2007
 1. Juli
 2002
 1. Juli
@@ -4969,6 +4980,7 @@ Peru*
 1. Juni
 2008
 1. Dezember 2002
+1. Dezember 2011
 1. Juli
 2002
 1. Februar
@@ -4981,31 +4993,13 @@ Peru*
 2002
 1. Januar
 2006
+1. Januar
+2011
 1. Juli
 2002
 3. Juni
 2006
 1. September 2002
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
-1. Juli
-2002
 1. Juli
 2002
 1. Juli
@@ -5021,9 +5015,22 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
-Inkrafttreten
-
+Niederlande* ** b
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
+Niger
+Nigeria
+Norwegen*
+Österreich*
+Panama*
+Paraguay
+Peru*
+Philippinen
 Polen*
 Portugal*
 Rumänien*
@@ -5034,11 +5041,13 @@ Schweden* **
 Schweiz*
 Senegal
 Serbien*
+Seychellen
 Sierra Leone*
 Slowakei*
 Slowenien*
 Spanien*
 St. Kitts und Nevis
+St. Lucia
 St. Vincent und die Grenadinen
 Südafrika
 Suriname*
@@ -5046,89 +5055,117 @@ Tadschikistan
 Tansania
 Timor-Leste*
 Trinidad und Tobago
-Tschad
+Tschad*
 Tschechische Republik*
-Uganda
-Ungarn*
-Uruguay*
-Venezuela
-Vereinigtes Königreich*
-Akrotiri und Dhekelia
-Anguilla
-Bermudas
-Britische Jungferninseln
-Falklandinseln
-Kaimaninseln
-Montserrat
-Pitcairn-Inseln (Ducie, Oeno,
-Henderson und Pitcairn)
-St. Helena und Nebengebiete
-(Ascension und
-Tristan da Cunha)
-Turks- und Caicosinseln
+Tunesien
 
-12. November 2001
+17. Juli
+17. Juli
+17. Juli
+
+2001
+2001
+2001
+
+1. Juli
+1. Juli
+1. Juli
+
+17. Juli
+17. Juli
+11. April
+27. September
+16. Februar
+28. Dezember
+21. März
+14. Mai
+10. November
+30. August
+12. November
 5. Februar
-2002
 11. April
-2002
-13. November 2002
-16. September 2002
+13. November
+16. September
 13. Mai
-1999
 28. Juni
-2001
 12. Oktober
-2001
 2. Februar
-1999
-6. September 2001
-15. September 2000
+6. September
+10. August
+15. September
 11. April
-2002
-31. Dezember 2001
+31. Dezember
 24. Oktober
-2000
 22. August
-2006 B
-3. Dezember 2002 B
-27. November 2000
+18. August
+3. Dezember
+27. November
 15. Juli
-2008 B
 5. Mai
-2000
 20. August
-2002
-6. September 2002 B
+6. September
 6. April
-1999
-1. November 2006
+1. November
 21. Juli
-2009
-14. Juni
-2002
-30. November 2001
-28. Juni
-2002
-7. Juni
-2000
-4. Oktober
-2001
-11. März
-2010
-11. März
-2010
-11. März
-2010
-11. März
-2010
-11. März
-2010
-11. März
-2010
-11. März
-2010
+24. Juni
 
+2001
+2001
+2002
+2001
+2000
+2000
+2002
+2001
+2001
+2011
+2001
+2002
+2002
+2002
+2002
+1999
+2001
+2001
+1999
+2001
+2010
+2000
+2002
+2001
+2000
+2006 B
+2010
+2002 B
+2000
+2008 B
+2000
+2002
+2002 B
+1999
+2006
+2009
+2011 B
+
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. Juli
+2002
+1. November 2011
 1. Juli
 2002
 1. Juli
@@ -5148,6 +5185,7 @@ Turks- und Caicosinseln
 2002
 1. Juli
 2002
+1. November 2010
 1. Juli
 2002
 1. Juli
@@ -5157,11 +5195,13 @@ Turks- und Caicosinseln
 1. Juli
 2002
 1. November 2006
+1. November 2010
 1. März
 2003
 1. Juli
 2002
-1. Oktober 2008
+1. Oktober
+2008
 1. Juli
 2002
 1. November 2002
@@ -5170,51 +5210,17 @@ Turks- und Caicosinseln
 2002
 1. Januar
 2007
-1. Oktober 2009
-1. September 2002
-1. Juli
-2002
-1. September 2002
-1. Juli
-2002
-1. Juli
-2002
-11. März
-2010
-11. März
-2010
-11. März
-2010
-11. März
-2010
-11. März
-2010
-11. März
-2010
-11. März
-2010
-
-11. März
-
-2010
-
-11. März
-
-2010
-
-11. März
-11. März
-
-2010
-2010
-
-11. März
-11. März
-
-2010
-2010
+1. Oktober
+2009
+1. September 2011
 
 84
+
+Inkrafttreten
+
+2002
+2002
+2002
 
 0.312.1
 
@@ -5224,65 +5230,150 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-
-Zentralafrikanische Republik
-Zypern*
-
-3. Oktober
-7. März
-
-*
-**
-
-a
-b
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Uganda
+Ungarn*
+Uruguay*
+Vanuatu
+Venezuela
+Vereinigtes Königreich*
+Akrotiri und Dhekelia
+Anguilla
+Bermudas
+Britische Jungferninseln
+Falklandinseln
+Kaimaninseln
+Montserrat
+Pitcairn-Inseln (Ducie, Oeno,
+Henderson und Pitcairn)
+St. Helena und Nebengebiete
+(Ascension und
+Tristan da Cunha)
+Turks- und Caicosinseln
+Zentralafrikanische Republik
+Zypern*
+
+14. Juni
+30. November
+28. Juni
+2. Dezember
+7. Juni
+4. Oktober
+11. März
+11. März
+11. März
+11. März
+11. März
+11. März
+11. März
+
+2002
+2001
+2002
+2011 B
+2000
+2001
+2010
+2010
+2010
+2010
+2010
+2010
+2010
+
+1. September 2002
+1. Juli
+2002
+1. September 2002
+1. Februar
+2012
+1. Juli
+2002
+1. Juli
+2002
+11. März
+2010
+11. März
+2010
+11. März
+2010
+11. März
+2010
+11. März
+2010
+11. März
+2010
+11. März
+2010
+
+11. März
+
+2010
+
+11. März
+
+2010
+
+11. März
+11. März
+3. Oktober
+7. März
+
+2010
+2010
 2001
 2002
 
+11. März
+11. März
 1. Juli
 1. Juli
 
+2010
+2010
 2002
 2002
 
-Vorbehalte und Erklärungen siehe hiernach.
-Einwendungen siehe hiernach.
-Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
-mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der
-Internetseite der Vereinten Nationen: http://untreaty.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+*
+Vorbehalte und Erklärungen.
+** Einwendungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die französischen und englischen Texte können auf der Internet-Seite
+der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+a
 Das Statut gilt nicht für Tokelau.
+b
 Für das Königreich in Europa.
 
-Erklärungen der Schweiz auf Grund des Artikels 87 Absätze 1 und 260
+Vorbehalte und Erklärungen
+Schweiz60
+Erklärungen der Schweiz auf Grund des Artikels 87 Absätze 1 und 2
 Die Ersuchen des Gerichtshofs nach Artikel 87 Absatz 1 Buchstabe a des Statuts
 sind der Zentralstelle für die Zusammenarbeit mit dem Gerichtshof im Bundesamt
 für Justiz zu übermitteln.
 Die Amtssprachen im Sinne von Artikel 87 Absatz 2 des Statuts sind die deutsche,
 die französische und die italienische Sprache.
-Der Gerichtshof kann seine Entscheide und andere Prozessakten oder Schriftstücke
-der Empfängerin oder dem Empfänger in der Schweiz direkt per Post zustellen. Der
-Vorladung zum Erscheinen vor dem Gerichtshof als Zeuge oder Sachverständiger
-muss die Verfahrens- und Beweisregel des Gerichtshofs über die Selbstinkriminierung beigelegt werden; diese muss der betroffenen Person in einer Sprache abgegeben werden, die sie versteht.
-
-Erklärungen der Schweiz auf Grund des Artikels 103 Absatz 161
-Die Schweiz erklärt ihre Bereitschaft, nach Artikel 103 Absatz 1 des Statuts Personen, die vom Gerichtshof zu einer Freiheitsstrafe verurteilt wurden, zum Vollzug der
-Strafe zu übernehmen, sofern diese Personen Schweizer Bürgerinnen oder Bürger
-sind oder in der Schweiz ihren gewöhnlichen Aufenthalt haben.
-
 60
-61
 
-Art. 1 Abs. 3 des BRB vom 22. Juni 2001 (AS 2002 3741)
-Art. 1 Abs. 3 des BRB vom 22. Juni 2001 (AS 2002 3741)
+Art. 1 Abs. 3 des BB vom 22. Juni 2001 (AS 2002 3741)
 
 85
 
 0.312.1
 
-86
-
 Unterdrückung von bestimmten Verbrechen und Vergehen
+
+Der Gerichtshof kann seine Entscheide und andere Prozessakten oder Schriftstücke
+der Empfängerin oder dem Empfänger in der Schweiz direkt per Post zustellen. Der
+Vorladung zum Erscheinen vor dem Gerichtshof als Zeuge oder Sachverständiger
+muss die Verfahrens- und Beweisregel des Gerichtshofs über die Selbstinkriminierung beigelegt werden; diese muss der betroffenen Person in einer Sprache abgegeben werden, die sie versteht.
+Erklärungen der Schweiz auf Grund des Artikels 103 Absatz 1
+Die Schweiz erklärt ihre Bereitschaft, nach Artikel 103 Absatz 1 des Statuts Personen, die vom Gerichtshof zu einer Freiheitsstrafe verurteilt wurden, zum Vollzug der
+Strafe zu übernehmen, sofern diese Personen Schweizer Bürgerinnen oder Bürger
+sind oder in der Schweiz ihren gewöhnlichen Aufenthalt haben.
+
+86
