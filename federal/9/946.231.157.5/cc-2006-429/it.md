@@ -4,15 +4,15 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/429"
 title: "Ordinanza del 28 giugno 2006 che istituisce provvedimenti nei confronti del Myanmar"
 lang: "it"
-version: "2010-12-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/429/20101203/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-429-20101203-it-pdf-a.pdf"
+version: "2011-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/429/20111208/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-429-20111208-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.157.5
 Ordinanza
 che istituisce provvedimenti nei confronti del Myanmar
-del 28 giugno 2006 (Stato 3 dicembre 2010)
+del 28 giugno 2006 (Stato 8 dicembre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -422,10 +422,10 @@ e) cloruro di picrile;
 13
 14
 
-Nuovo testo giusta il n. II cpv. 1 dell'O del 26 set. 2008, in vigore dal 27 set. 2008
+Nuovo testo giusta il n. II cpv. 1 dell’O del 26 set. 2008, in vigore dal 27 set. 2008
 (RU 2008 4549).
 RS 514.511
-L’All. 3 della OBDI (RS 946.202.1) può essere consultato sul sito Internet seguente
+L’all. 3 della OBDI (RS 946.202.1) può essere consultato sul sito Internet seguente
 (SECO): www.seco.admin.ch (> Temi > Politica economica esterna > Controlli delle
 esportazioni > Prodotti industriali > Leggi e elenchi dei beni).
 
@@ -667,8 +667,8 @@ M
 M
 F
 
-Nuovo testo giusta il n. I dell'O del DFE del 29 nov. 2010, in vigore dal 3 dic. 2010
-(RU 2010 5549).
+Nuovo testo giusta il n. I dell’O del DFE del 6 dic. 2011, in vigore dall’8 dic. 2011
+(RU 2011 5983).
 
 Provvedimenti nei confronti del Myanmar
 
@@ -5240,9 +5240,8 @@ Myawaddy Bank Ltd
 24–26 Sule Pagoda
 Road, Yangon
 
-Magg. Gen. (a riposo)
-Win Hlaing e Tun Kyi,
-amministratori delegati
+Amministratori delegati: Brig. Gen. Win
+Hlaing e Tun Kyi
 
 II. Myanmar Economic Corporation
 
@@ -5259,10 +5258,10 @@ Innwa Bank
 
 554–556, Merchant
 Street, Corner of 35th
-Street, Kyauktada Tsp,
-Yangon
+Street, Kyauktada Township, Yangon
 
-Yin Sein, amministratore delegato
+Direttore generale: Yin
+Sein
 
 III. Imprese commerciali di proprietà statale
 Nome (ditta)
@@ -5274,8 +5273,7 @@ Enterprise
 
 2.
 
-Electric Power
-Distribution Enterprise
+Electric Power Distribution Enterprise
 
 3.
 
@@ -5289,16 +5287,15 @@ Indirizzo
 Nome del Direttore / Proprietario
 / informazioni supplementari
 
-(Ministero dell’energia
-elettrica 2) amministratore delegato: Dr. San
-(Sann) Oo
-(Ministero dell’energia
-elettrica 2) amministratore delegato: Tin Aung
-Amministratore delegato: Kyaw Htoo
-(Ministero del commercio)
+Amministratore delegato: Dr. San Oo (alias
+Sann Oo), ministero
+dell’energia elettrica 2.
+Amministratore delegato: Tin Aung, ministero
+del l’energia elettrica 2
+Amministratore delegato: Kyaw Htoo, ministero del commercio
 
-Nuovo testo giusta il n. I dell'O del DFE del 29 nov. 2010, in vigore dal 3 dic. 2010
-(RU 2010 5549).
+Nuovo testo giusta il n. I dell’O del DFE del 6 dic. 2011, in vigore dall’8 dic. 2011
+(RU 2011 5983).
 
 47
 
@@ -5319,19 +5316,20 @@ Myanmar Tyre and
 Rubber Industries
 
 No. 30, Kaba Aye
-Pagoda Road, Mayangone Township, Yangon
+Pagoda Road, Mayangone Township, Yangon, Myanmar
+
+Amministratore delegato: Oo Zune, ministero
+dell’industria 2
 
 5.
 
 Co-Operative Import
 Export Enterprise
 
-(Ministero
-dell’industria 2), amministratore delegato: Oo
-Zune
-Ministero delle cooperative), amministratore
-delegato: Hla Moe
+Amministratore delegato: Hla Moe, ministero
+delle cooperative
 
+IV. Altre imprese
 Nome (ditta)
 
 Indirizzo
@@ -5343,45 +5341,38 @@ Nome del Direttore / Proprietario
 
 Htoo Trading Co
 
-Tay Za
+Tay Za (J1a, allegato 2)
 
 2.
 
-Htoo Group of
-Companies
+Htoo Group of Companies
 Htoo Transportation
 Services
-Htoo Furniture, alias
-Htoo Wood Products
-alias
-Htoo Wood based
-Industry alias
-Htoo Wood
+Htoo Furniture (alias
+Htoo Wood Products,
+alias Htoo Wood based
+Industry, alias Htoo
+Wood)
 Treasure Hotels and
-Resorts
-(compresi Myanmar
-Treasure Resort, Ngwe
-Saung; Myanmar
-Treasure Resort,
-Bagan; Myanmar
-Treasure Resort,
+Resorts (compresi
+Myanmar Treasure
+Resort, Ngwe Saung;
+Myanmar Treasure
+Resort, Bagan; Myanmar Treasure Resort,
 Inle)
 Aureum Palace Hotels
-And Resorts
-(compresi Aureum
-Palace Hotel and
-Resort, Ngapali;
-Aureum Hotel-Resort,
+And Re sorts (compresi
+Aureum Palace Hotel
+and Resort, Ngapali; Au
+reum Hotel-Resort,
 Naypyitaw; Aureum
-Palace Hotel and
-Resort, Bagan; Aureum
+Palace Hotel and Resort, Bagan; Aureum
+Palace Hotel and Resort, Pyin Oo Lwin;
 
 5 Pyay Road, Hlaing
 Township, Yangon
 5 Pyay Road, Hlaing
 Township Yangon
-
-IV. Altre imprese
 
 3.
 4.
@@ -5393,21 +5384,19 @@ IV. Altre imprese
 48
 
 Tay Za
-21 Thukha Waddy Rd,
+21 Thukha Waddy Rd, Tay Za
 Yankin Township,
-Yangon e 5 Pyay Road,
-Hlaing Township
+Yangon And5 Pyay
+Road, Hlaing Township
 Yangon
-
+No. 41, Shwe Taung
 Tay Za
+Gyar Street, Bahan
+Township, Yangon
 
-41 Shwe Taung Gyar
-Street, Bahan Township, Yangon
-
-Tay Za
-
-41 Shwe Taung Gyar
-Street, Bahan Township, Yangon
+No. 41, Shwe Taung
+Gyar Street, Bahan
+Township, Yangon
 
 Tay Za
 
@@ -5437,14 +5426,12 @@ Nome (ditta)
 
 17.
 
-Palace Hotel and
-Resort, Pyin Oo Lwin;
-Aureum Resort and
-Spa, Ngwe Saung)
-Malikha Lodge, Putao;
-Popa Mountain Resort;
-Kandawgyi Hill Resort,
-Pyin Oo Lwin
+Aureum Resort and Spa,
+Ngwe Saung)
+Malikha Lodge, Putao
+(compresi Popa
+Mountain Resort; Kandaw gyi Hill Resort,
+Pyin Oo Lwin)
 Espace Avenir
 
 Indirizzo
@@ -5452,69 +5439,65 @@ Indirizzo
 Nome del Direttore / Proprietario
 / informazioni supplementari
 
-41 Shwe Taung Gyar
-Street, Bahan Township, Yangon
+No 41 Shwe Taung
+Gyar Street, bahan
+Township, Yangon
 
 Tay Za
 
-523 Pyay Road Kamayut Township, Yangon
-Yangon United Football 718 Ywar Ma Kyaung
+523, Pyay Road Kama- Tay Za
+yut Township, Yangon
+Yangon United Football No.718, Ywar Ma
+Tay Za
 Club
-Street, One Ward,
-Hlaing Township,
-Yangon
+Kyaung Street, One
+Ward, Hlaing Township
+Yangon, Myanmar
 Air Bagan
-56 Shwe Taung Gyar
-Street, Bahan Township, Yangon
+No. 56, Shwe Taung
+Gyar Street, Bahan
+Township, Yangon
 Myanmar Avia Export
+Tay Za
 Pavo Aircraft Leasing
-PTE Ltd alias
-Pavo Trading Pte Ltd.
+Tay Za
+PTE Ltd alias Pavo
+Trading Pte Ltd.
 Kanbawza Bank
-Sede: 615/1 Pyay Road,
-Kamaryut, Township,
-Yangon
-Zaykabar Co.
-3 Main Road, Mingalardon Garden City,
-Mingalardon,
-Yangon
+Head Office: 615/1
+Aung Ko Win (J3a,
+Pyay Road, Kamaryut, allegato 2)
+Township, Yangon
+Zaykabar Co
+3 Main Road, MingaPresidente: Khin Shwe
+lardon Garden City,
+(J5a, allegato 2); ammiMingalardon, Yangon
+nistratore delegato: Zay
+Thiha (J5c, allegato 2)
 Shwe Thanlwin Trading 262 Pazundaung Main
-Co.
-Road Lower, Pazundaung, Yangon
-Max Myanmar Co. Ltd 1 Ywama Curve, Bayint
+Kyaw Win (J7a, allegaCo
+Road Lower, Pazunto 2)
+daung, Yangon
+Max Myanmar Co. Ltd 1 Ywama Curve, Bayint Zaw Zaw alias Phoe
 Naung Road, Blk (2),
-(compresi Hotel Max,
+(com presi Hotel Max,
+Zaw (J11a, allegato 2),
 Hlaing Township,
 Chaungtha Beach;
-Royal Kumudra Hotel, Yangon
+Htay Htay Khine (J11b,
+Yangon
+Royal Kumudra Hotel,
+allegato 2), moglie di
 Naypyitaw; Max
-Myanmar Construction
+Zaw Zaw. Alto funzioMyanmar Construction
+nario: Than Zaw
 Co. Ltd)
-Hsinmin Cement Plant Union of Myanmar
+Hsinmin Cement Plant
+Union of Myanmar
+Col. Aung San
 Construction Project
 Economic Holdings
 Ltd, Kyaukse
-
-Tay Za
-Tay Za
-
-Tay Za
-Tay Za
-
-Aung Ko Win
-
-Presidente: Khin Shwe
-amministratore
-delegato: Zay Thiha
-Kyaw Win
-
-Zaw Zaw alias
-Phoe Zaw,
-Htay Htay Khaing,
-moglie di Zaw Zaw.
-Alto funzionario:
-Than Zaw
-Col. Aung San
 
 49
 
@@ -5538,8 +5521,7 @@ Township, Yangon
 
 Myanmar Land And
 Development
-Eden Group of
-Companies
+Eden Group of Companies
 
 20.
 
@@ -5547,75 +5529,69 @@ Companies
 
 22.
 
-23.
-
-24.
-
-25.
-
-50
-
-Eden Hotels and
-Resorts
-(compresi Marina
+Eden Hotels and Resorts (com presi Marina
 Residence, Kaba Aye
 Pagoda Road, Yangon;
 The Tingaha Hotel,
 Naypyitaw; Aye Thar
 Yar Golf Resort, Taunggyi; Signature
-Restaurant and Garden
+Restaurant and Gar den
 Café Bistro, Yangon;
 Eden BBB Restaurant,
 Bagan)
 Golden Flower Co. Ltd
 
+23.
+
+National Development
+Company Ltd.
+
+24.
+
+A1 Construction And
+Trading Co. Ltd
+
+50
+
 Nome del Direttore / Proprietario
 / informazioni supplementari
 
-Aung Thet Mann
-alias
+Aung Thet Mann alias
 Shwe Mann Ko Ko
+(A3c, allegato 2) e Tay
+Za
 Col. (a riposo) Thant
 Zin
-30–31 Shwe Padauk
+30-31 Shwe Padauk
 Chit Khaing alias Chit
-Yeikmon Bayint Naung Khine
-Road Kamayut Tsp,
+Yeikmon Bayint Naung Khine (J12a, allegato 2)
+Road Kamayut Tsp
 Yangon
 Unit 107, Marina
-Managing Director:
-Residence Kaba Aye
-Chit Khaing alias
+Amministratore delegaResidence Kaba Aye
+to: Chit Khaing alias
 Pagoda Road Yangon
-Chit Khine
+Chit Khine (J12a,
+allegato 2)
 
 214 Wardan Street,
 Lamadaw, Yangon
 
-Maung Weik Et Co. Ltd 334/344 2nd Floor,
-Anawratha Road,
-Bagan Bldg, Lamadaw,
-Yangon
-National Development 3/A Thathumar Road,
-Company Ltd
-Cor of Waizayantar
-Road, Thingangyun,
-Yangon
-A1 Construction And
+Amministratore delegato: Aung Htwe (J13a,
+allegato 2); proprietario: Kyaw Myint
+(J15a, allegato 2)
+
+3/A Thathumar Rd, Cor
+of Waizayantar Road,
+Thingan gyun, Yangon
 41 Nawady St, Alfa
-Trading Co. Ltd
-Hotel Building, Dagon,
+Amministratore delegaHotel Building, Dagon, to: Yan Win
 Yangon
 Tel: 00-95-1-241905/
-245323/ 254812
+245323/254812
 Fax: 00 95 1 252806
 Email:
 aone@mptmail.net.mm
-
-Amministratore delegato: Aung Htwe, proprietario: Kyaw Myint
-Maung Weik
-
-Amministratore delegato: Yan Win
 
 Provvedimenti nei confronti del Myanmar
 
@@ -5628,113 +5604,92 @@ Indirizzo
 Nome del Direttore / Proprietario
 / informazioni supplementari
 
-26.
+25.
 
 Asia World Co. Ltd
 
 Tun Myint Naing alias
-Steven Law
+Steven Law (J4a, allegato 2)
+
+26.
+
+6062 Wardan Street,
+Bahosi Development,
+Lamadaw, Yan gon
+And 61-62 Bahosi Deve
+lopment Housing,
+Wadan Street, Lanmadaw Township, Yangon
+61-62 Bahosi Development Housing, Wadan
+Street, Lanmadaw
+Township, Yangon
+
+Controllate di Asia
+World: Asia World
+Industries
+Asia Light Co. Ltd.
+Asia World Port
+Management Co. Ahlon
+Warves
+Leo Express Bus
+23/25 Upper Pansodan
+Street, Aung San Stadium (East Wing),
+Mingalar Taungnyunt
+Township, Yangon
+Yuzana Co. Ltd
+No 130 Yuzana Centre,
+Shwe gondaing Road,
+Bahan Township,
+Yangon
+Yuzana Construction
+No 130 Yuzana Centre,
+Shwe gondaing Road,
+Bahan Township,
+Yangon
+Yuzana Hotels (com130, Shwegondine
+presi Yuzana Hotel,
+(Shwe- gondaing) Road
+Yangon; Yuzana
+Bahan Township YanGarden Hotel, Yangon; gon
+Yuzana Resort Hotel,
+Ngwe Saung)
+Myangonmyint Co
 
 27.
 
 28.
 
-Asia World Industries
-Asia Light Co. Ltd
-Asia World Port
-Management Co.
-Ahlon Warves
-Leo Express Bus
-
-6062 Wardan Street,
-Bahosi Development,
-Lamadaw, Yangon e
-61- 62 Bahosi Development Housing, Wadan
-Street, Lanmadaw
-Township, Yangon
-61–62 Bahosi
-Development Housing,
-Wadan Street, Lanmadaw Township, Yangon
-
-Presidente/Direttore:
-Tun Myint Naing alias
-Steven Law
-
 29.
-
-Yuzana Co. Ltd
 
 30.
 
-Yuzana Construction
-
 31.
-
-Yuzana Hotels
-(compresi Yuzana
-Hotel, Yangon; Yuzana
-Garden Hotel, Yangon;
-Yuzana Resort Hotel,
-Ngwe Saung)
-Myangonmyint Co.
-
-23/25 Upper Pansodan
-Street, Aung San
-Stadium (East Wing),
-Mingalar Taungnyunt
-Township, Yangon
-130 Yuzana Centre,
-Shwegondaing Road,
-Bahan Township,
-Yangon
-130 Yuzana Centre,
-Shwegondaing Road,
-Bahan Township,
-Yangon
-130 Shwegondine
-(Shwegondaing) Road
-Bahan Township,
-Yangon
-
 32.
-33.
 
-Dagon International/
-Dagon Timber Ltd
+Dagon International/Dagon Timber Ltd
 
-34.
-
-Palm Beach Resort
-
-262–264 Pyay Road
+262-264 Pyay Road
 Dagon Centre Sanchaung Yangon
-Ngwe Saung
-
-Consociate di Asia
-World; Presidente/
-Direttore: Tun Myint
-Naing alias Steven Law
 
 Presidente/Direttore:
-Htay Myint
+Tun Myint Naing alias
+Steven Law (J4a, allegato 2)
 
 Presidente/Direttore:
-Htay Myint
-
+Tun Myint Naing alias
+Steven Law (J4a, allegato 2)
 Presidente/Direttore:
-Htay Myint
+Htay Myint (J6a, allegato 2)
+Presidente/Direttore:
+Htay Myint (J6a, allegato 2)
+Presidente/Direttore:
+Htay Myint (J6a, allegato 2)
 
 Impresa appartenente
-all’USDA
+all’ex USDA
 Direttori: «Dagon» Win
-Aung e Daw Moe Mya
-Mya
-Appartenente alla
-Dagon International.
-Direttori: «Dagon» Win
-Aung, Daw Moe Mya
-Mya e Ei Hnin Pwint
-alias Christabelle Aung
+Aung (J19a, allegato 2)
+e Moe Mya Mya (J19b,
+allegato 2)
 
 51
 
@@ -5749,214 +5704,209 @@ Indirizzo
 Nome del Direttore / Proprietario
 / informazioni supplementari
 
-35.
+33.
+
+Palm Beach Resort
+
+Ngwe Saung
+
+34.
 
 IGE Co Ltd
 
-27-B Kaba Aye Pagoda
-Road, Bahan Township
-Yangon
+No.27-B, Kaba Aye
+Pagoda Road, Bahan
+Township Yangon
 Tel: 95-1-558266
-Fax: 95-1-555369 e
-No. H-11, Naypyitaw,
+Fax: 95-1-555369
+e
+No.H-11, Naypyitaw,
 Naypuitaw
 Tel: 95-67-41-4211
 
-Direttori: Nay Aung e
-Pyi (Pye) Aung; amministratore delegato: Win
+Di proprietà di Dagon
+In ternational. Direttori:
+«Dagon» Win Aung
+(J19a, Annex 2), Moe
+Mya Mya (J19b, allegato 2) e Ei Hnin Pwint,
+alias Chistabelle Aung
+(J19c, allegato 2)
+Direttori: Nay Aung
+(I18e, allegato 2) e Pyi
+(Pye) Aung (I18g,
+allegato 2); Amministratore delegato: Win
 Kyaing
 
-36.
+35.
 
 Aung Yee Phyo Co.
 
-37.
+36.
 
 Queen Star Computer
 Company
 
-38.
+37.
 
 Htay Co.
 
-39.
+38.
 
 Mother Trading and
 Construction
 
-40.
+39.
 
 Kyaw Tha Company
 and Kyaw Tha Construction Group
 
-41.
+52
+
+77/78,Wadan
+Street,Bahosi Ward,
+Lanmadaw, Yangon
+Tel: 95-1-21-0514
+Email: mother.trade@mptmail.net
+.mm
+No. 98, 50th Street,
+Pazundaung Township,
+Yangon,
+Tel: 95-1-296733
+Fax: 95-1-296914
+E-mail: kyawtha.wl@mptmail.net.
+mm
+Website:
+http://www.kyawtha.
+com
+
+Di proprietà della
+famiglia di Aung
+Thaung (I18a, allegato
+2)
+Di proprietà di Nandar
+Aye (A2c, allegato 2),
+figlia di Maung Aye
+Di proprietà del Magg.
+Gen. Hla Htay Win
+Direttore: Aung Myat
+alias Aung Myint (J20a,
+allegato 2)
+
+Direttore: Win Lwin
+(J21a, allegato 2);
+amministratore delegato: Maung Aye
+
+Provvedimenti nei confronti del Myanmar
+
+Nome (ditta)
+
+Indirizzo
+
+40.
 
 Ye Ta Khun (Yetagun)
 Construction Group
 
-52
-
-77/78 Wadan
-Street,Bahosi Ward,
-Lanmadaw, Yangon
-Tel: 95-1-21-0514
-Email: mother.trade@
-mptmail.net.mm
-No. 98, 50th Street,
-Pazundaung Township,
-Yangon
-Tel: 95-1-296733
-Fax: 95-1-296914
-Email: kyawtha.wl@
-mptmail.net.mm sito
-web: http://www.
-kyawtha.com
 Yuzana Plaza West,
 Tamwe Township
-Yangon
+Yangoon
 
-Appartenente alla
-famiglia di Aung
-Thaung (Ministero
-dell’Industria 1)
-Appartenente a Nandar
-Aye, figlia di Maung
-Aye
-Appartenente al Magg.
-Gen. Hla Htay Win
-Direttore Aung Myat,
-alias Aung Myint
+41.
 
-Direttore: Win Lwin,
-amministratore
-delegato: Maung Aye
+J’s Donuts
 
-Proprietario: Aung Zaw
-Ye Myint, figlio del
-Generale Ye Myint
+42.
 
-Provvedimenti nei confronti del Myanmar
+Min Min Soe Group of
+Companies (MMS)
+
+43.
+
+Myanmar Information
+and Communication
+Technology (alias
+Myanmar Infotech)
+Myanmar New Technology (MNT)
+Forever Group
+
+44.
+45.
 
 946.231.157.5
-
-Nome (ditta)
-
-Indirizzo
 
 Nome del Direttore / Proprietario
 / informazioni supplementari
 
-42.
-
-J’s Donuts
-
-Proprietario: Kyaing
-San Shwe, figlio del
-Comandante in capo
-Than Shwe
-
-43.
-
-Sun Tac o Sun Tec
-Suntac Int’l Trading
-Co. Ltd
-
-44.
-
-(MMS) Min Min Soe
-Group of Companies
-
-45.
-
-Myanmar Information
-and Communication
-Technology alias
-Myanmar Infotech
-MNT (Myanmar New
-Technology)
-
-26–28 Lanmadaw
-Street, Lanmadaw Tsp,
-Yangon
-Tel: 95-1-710242
+Proprietario: Aung Zaw
+Ye Myint (J17a, allegato 2), figlio del Gen. Ye
+Myint
+26-28 Lanmadaw Street Proprietario: Kyaing
+San Shwe (A1i, allegato
+Lanmadaw Tsp, Yan2), figlio del Gen. Than
+gon Tel: 95-1-710242
+Shwe (A1a, allegato 2)
 Junction 8 Shopping
-Centre, 8th Mile Mayangon Tsp, Yangon
+Centre 8th Mile Mayangon Tsp, Yangon
 Tel: 95-1-650771
 (2nd Floor.) Yuzana
-Plaza, Banyar Dala
-Road, Mingalar Taung
+Plaza Banyar Dala
+Road Mingalar Taung
 Nyunt Tsp, Yangon
-Tel: 95-1-200747 173175
-Pansodan Street, Kyauktada Tsp, Yangon
-Tel: 95-1-287525 381383
-Near Bogyoke Aung
-San Market, Shwebontha Street, Pabedan Tsp,
+Tel: 95-1-200747
+173-175 Pansodan
+Street Kyauktada Tsp,
+Yangon Tel: 95-1287525 381-383 Near
+Bogyoke Aung San
+Market Shwebontha
+Street Pabedan Tsp,
 Yangon
 Tel: 95-1-243178
-151 (B) Thiri Mingalar
-Lane Mayangon Township Yangon
-Tel: 01-650021 654463
-23-A Inya Myaing
+23-A, Inya Myaing
+Azionista: Kyaw Myo
 Street, Bahan Tsp.
+Nyunt (figlio del Magg.
 Tel: 95-1-511098,
-514262
-Email:
-mms@mptmail.net.mm
+Gen. Nyunt Tin, ex
+514262 E-mail:
+Ministro
+mms@mptmail.net.mm dell’agricoltura (a
+riposo))
 MICT Park, Hlaing
+Proprietari: Aung Soe
 University Campus
-
-46.
-
-Proprietario: Sit Taing
-Aung, figlio di Aung
-Phone (ex Ministro per
-le foreste)
-Socio Kyaw Myo
-Nyunt, figlio del Magg.
-Nyunt Tin, Ministro
-dell’agricoltura (a
-riposo)
-Comproprietario: Aung
-Soe Tha
-
+Tha, Nandar Aye (A2c,
+allegato 2)
 Proprietario: Yin Win
-Thu, socio Nandar Aye
-
+Thu
+No (14 02/03), Olympic Amministratore delegato: Daw Khin Khin
+Tower I, Corner of
+Boaungkyaw Street and Lay; mem bro del
+Consiglio di ammi
+Mahabandoola Street
+nistrazione: Khin
+Kyauktada Township.
+Maung Htay; alto
+Yangon.
+dirigente: Kyaw Kyaw
+Tel: 95-1-204013,
 53
 
 946.231.157.5
 
-47.
-
-54
+Nome (ditta)
 
 Commercio con l'estero
 
-Nome (ditta)
-
 Indirizzo
+
+95-1-204107
+email Address: forevergroup@
+mptmail.net.mm
+
+54
 
 Nome del Direttore / Proprietario
 / informazioni supplementari
-
-Forever Group
-
-No (14 02/03), Olympic
-Tower I, Corner of
-Boaungkyaw Street and
-Mahabandoola Street,
-Kyauktada Township,
-Yangon.
-Tel: 95-1-204013,
-95-1-204107
-Email: forevergroup@
-mptmail.net.mm
-
-Amministratore delegato: Daw Khin Khin Lay
-Membro del Consiglio
-di amministrazione:
-Khin Maung Htay Alto
-dirigente Kyaw Kyaw
 
 Provvedimenti nei confronti del Myanmar
 
