@@ -4,8 +4,8 @@ sr: "0.274.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1233_1229_1229"
 title: "Europäisches Übereinkommen vom 7. Juni 1968 betreffend Auskünfte über ausländisches Recht"
 lang: "de"
-version: "1992-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1233_1229_1229/19921215/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1233_1229_1229-19921215-de-pdf-a.pdf"
+version: "2011-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1233_1229_1229/20111208/de/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1233_1229_1229-20111208-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. März 19702
 Schweizerische Ratifikationsurkunde hinterlegt am 19. August 1970
 In Kraft getreten für die Schweiz am 20. November 1970
 
-(Stand am 10. August 2004)
+(Stand am 8. Dezember 2011)
 
 Präambel
 Die Mitgliedstaaten des Europarates, die dieses Übereinkommen
@@ -48,10 +48,6 @@ a)
 Auskunftsersuchen im Sinne des Artikels 1 Absatz 1 entgegenzunehmen, die
 von einer anderen Vertragspartei eingehen;
 
-b)
-
-zu derartigen Ersuchen das Weitere gemäss Artikel 6 zu veranlassen.
-
 AS 1970 1233; BBl 1969 II 821
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der französischen
@@ -66,15 +62,18 @@ In der Schweiz: das Bundesamt für Justiz.
 Zivilrechtspflege
 
 0.274.161
+b)
 
-Diese Stelle kann entweder ein Ministerium oder eine andere staatliche Stelle
-sein.
+zu derartigen Ersuchen das Weitere gemäss Artikel 6 zu veranlassen.
+
+Diese Stelle kann entweder ein Ministerium oder eine andere staatliche Stelle sein.
 2. Jeder Vertragspartei steht es frei, eine oder mehrere Stellen4 (im folgenden als
 «Übermittlungsstellen» bezeichnet) zu errichten oder zu bestimmen, welche die von
 ihren gerichtlichen Behörden ausgehenden Auskunftsersuchen entgegenzunehmen
 und der zuständigen ausländischen Empfangsstelle zu übermitteln haben. Die Aufgabe der Übermittlungsstelle kann auch der Empfangsstelle übertragen werden.
 3. Jede Vertragspartei teilt dem Generalsekretär des Europarates Bezeichnung und
-Anschrift ihrer Empfangsstelle und gegebenenfalls ihrer Übermittlungsstelle oder ihrer Übermittlungsstellen mit.
+Anschrift ihrer Empfangsstelle und gegebenenfalls ihrer Übermittlungsstelle oder
+ihrer Übermittlungsstellen mit.
 Art. 3
 
 Zur Stellung von Auskunftsersuchen berechtigte Behörden
@@ -91,15 +90,17 @@ Art. 4
 Inhalt des Auskunftsersuchens
 
 1. Im Auskunftsersuchen sind die gerichtliche Behörde, von der das Ersuchen ausgeht und die Art der Rechtssache zu bezeichnen. Die Punkte, zu denen Auskunft
-über das Recht des ersuchten Staates gewünscht wird, und für den Fall, dass im ersuchten Staat mehrere Rechtssysteme bestehen, das System, auf das sich die gewünschte Auskunft beziehen soll, sind möglichst genau anzugeben.
+über das Recht des ersuchten Staates gewünscht wird, und für den Fall, dass im
+ersuchten Staat mehrere Rechtssysteme bestehen, das System, auf das sich die
+gewünschte Auskunft beziehen soll, sind möglichst genau anzugeben.
 2. Das Ersuchen hat eine Darstellung des Sachverhalts mit den Angaben zu enthalten, die zum Verständnis des Ersuchens und zu seiner richtigen und genauen Beantwortung erforderlich sind; Schriftstücke können in Abschrift beigefügt werden,
 wenn dies zum besseren Verständnis des Ersuchens notwendig ist.
 3. Zur Ergänzung kann im Ersuchen Auskunft auch zu Punkten erbeten werden, die
 andere als die in Artikel 1 Absatz 1 angeführten Rechtsgebiete betreffen, sofern
-diese Punkte mit denen im Zusammenhang stehen, auf die sich das Ersuchen in erster Linie bezieht.
+diese Punkte mit denen im Zusammenhang stehen, auf die sich das Ersuchen in
+erster Linie bezieht.
 4. Ist das Ersuchen nicht von einer gerichtlichen Behörde abgefasst, so ist ihm die
 gerichtliche Entscheidung beizufügen, durch die es genehmigt worden ist.
-
 4
 
 2
@@ -121,10 +122,12 @@ Art. 6
 
 Zur Beantwortung von Auskunftsersuchen zuständige Stellen
 
-1. Die Empfangsstelle, bei der ein Auskunftsersuchen eingegangen ist, kann das Ersuchen entweder selbst beantworten oder es an eine andere staatliche oder an eine
+1. Die Empfangsstelle, bei der ein Auskunftsersuchen eingegangen ist, kann das
+Ersuchen entweder selbst beantworten oder es an eine andere staatliche oder an eine
 öffentliche Stelle zur Beantwortung weiterleiten.
-2. Die Empfangsstelle kann das Ersuchen in geeigneten Fällen oder aus Gründen der
-Verwaltungsorganisation auch an eine private Stelle oder an eine geeignete rechtskundige Person zur Beantwortung weiterleiten.
+2. Die Empfangsstelle kann das Ersuchen in geeigneten Fällen oder aus Gründen
+der Verwaltungsorganisation auch an eine private Stelle oder an eine geeignete
+rechtskundige Person zur Beantwortung weiterleiten.
 3. Ist bei Anwendung des vorstehenden Absatzes mit Kosten zu rechnen, so hat die
 Empfangsstelle vor der Weiterleitung des Ersuchens der Behörde, von der das Ersuchen ausgeht, die private Stelle oder die rechtskundige Person anzuzeigen, an die das
 Ersuchen weitergeleitet werden soll; in diesem Falle gibt die Empfangsstelle der
@@ -135,9 +138,12 @@ Art. 7
 Inhalt der Antwort
 
 Zweck der Antwort ist es, die gerichtliche Behörde, von der das Ersuchen ausgeht,
-in objektiver und unparteiischer Weise über das Recht des ersuchten Staates zu unterrichten. Die Antwort hat, je nach den Umständen des Falles, in der Mitteilung des
-Wortlautes der einschlägigen Gesetze und Verordnungen sowie in der Mitteilung
-von einschlägigen Gerichtsentscheidungen zu bestehen. Ihr sind, soweit dies zur gehörigen Unterrichtung der ersuchenden gerichtlichen Behörde für erforderlich gehalten wird, ergänzende Unterlagen wie Auszüge aus dem Schrifttum und aus den
+in objektiver und unparteiischer Weise über das Recht des ersuchten Staates zu
+unterrichten. Die Antwort hat, je nach den Umständen des Falles, in der Mitteilung
+des Wortlautes der einschlägigen Gesetze und Verordnungen sowie in der Mitteilung
+von einschlägigen Gerichtsentscheidungen zu bestehen. Ihr sind, soweit dies zur
+gehörigen Unterrichtung der ersuchenden gerichtlichen Behörde für erforderlich
+gehalten wird, ergänzende Unterlagen wie Auszüge aus dem Schrifttum und aus den
 Gesetzesmaterialien anzuschliessen. Erforderlichenfalls können der Antwort erläuternde Bemerkungen beigefügt werden.
 Art. 8
 
@@ -186,7 +192,9 @@ Art. 13
 Ergänzende Angaben
 
 1. Die Empfangsstelle sowie die gemäss Artikel 6 mit der Beantwortung beauftragte
-Stelle oder Person können von der Behörde, von der das Ersuchen ausgeht, die ergänzenden Angaben verlangen, die sie für die Beantwortung für erforderlich halten.
+Stelle oder Person können von der Behörde, von der das Ersuchen ausgeht, die
+ergänzenden Angaben verlangen, die sie für die Beantwortung für erforderlich
+halten.
 2. Das Ersuchen um ergänzende Angaben ist von der Empfangsstelle auf dem Wege
 zu übermitteln, den Artikel 9 für die Übermittlung der Antwort vorsieht.
 Art. 14
@@ -206,16 +214,16 @@ Kosten
 1. Mit Ausnahme der in Artikel 6 Absatz 3 angeführten Kosten, die der ersuchende
 Staat zu zahlen hat, dürfen für die Antwort Gebühren oder Auslagen irgendwelcher
 Art nicht erhoben werden.
-2. Zwei oder mehrere Vertragsparteien können jedoch vereinbaren, untereinander
-von den Bestimmungen des vorstehenden Absatzes abzuweichen.
 
 4
 
 Auskünfte über ausländisches Recht
 
-Art. 16
-
 0.274.161
+
+2. Zwei oder mehrere Vertragsparteien können jedoch vereinbaren, untereinander
+von den Bestimmungen des vorstehenden Absatzes abzuweichen.
+Art. 16
 
 Bundesstaaten
 
@@ -254,19 +262,21 @@ Art. 20
 Geltungsdauer des Übereinkommens und Kündigung
 
 1. Dieses Übereinkommen bleibt auf unbegrenzte Zeit in Kraft.
-2. Jede Vertragspartei kann dieses Übereinkommen durch eine an den Generalsekretär des Europarates gerichtete Notifikation für sich selbst kündigen.
-3. Die Kündigung wird sechs Monate nach Eingang der Notifikation beim Generalsekretär wirksam.
 
 5
 
 Zivilrechtspflege
 
 0.274.161
+
+2. Jede Vertragspartei kann dieses Übereinkommen durch eine an den Generalsekretär des Europarates gerichtete Notifikation für sich selbst kündigen.
+3. Die Kündigung wird sechs Monate nach Eingang der Notifikation beim Generalsekretär wirksam.
 Art. 21
 
 Aufgaben des Generalsekretärs des Europarates
 
-Der Generalsekretär des Europarates notifiziert den Mitgliedstaaten des Rats und jedem Staat, der diesem Übereinkommen beigetreten ist:
+Der Generalsekretär des Europarates notifiziert den Mitgliedstaaten des Rats und
+jedem Staat, der diesem Übereinkommen beigetreten ist:
 a)
 
 jede Unterzeichnung;
@@ -302,230 +312,198 @@ Auskünfte über ausländisches Recht
 
 0.274.161
 
-Geltungsbereich des Übereinkommens am 19. Mai 2004
+Geltungsbereich am 8. Dezember 20115
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
 
 Albanien
-17. Mai
 Aserbaidschan
-26. Juni
 Belarus
-2. Juli
 Belgien
-16. Oktober
 Bulgarien
-31. Januar
 Costa Rica
-15. März
 Dänemark
-9. März
 Deutschland
-18. Dezember
-Estland*
-28. April
+Estland
 Finnland
-4. Juli
-Frankreich*
-10. April
-Überseeische Departemente
-und Gebiete
-10. April
+Frankreich
+Überseeische Departemente und
+Gebiete
 Georgien
-18. März
 Griechenland
-5. Oktober
 Island
-2. Oktober
 Italien
-10. April
 Lettland
-5. August
 Liechtenstein
-6. November
 Litauen
-16. Oktober
-Luxemburg*
-14. September
+Luxemburg
 Malta
-22. Januar
 Mazedonien
-15. Januar
 Mexiko
-21. Februar
 Moldau*
-14. März
-Niederlande*
-1. Dezember
+Montenegro
+Niederlande
 Aruba
 Norwegen
-30. Oktober
 Österreich
-4. Oktober
 Polen
-14. September
 Portugal
-7. August
 Rumänien
-26. April
 Russland
-12. Februar
 Schweden
-30. Oktober
 Schweiz
-19. August
-Serbien und Montenegro
-30. Mai
+Serbien
 Slowakei
-5. Dezember
-Slowenien
-1. April
-Spanien
-19. November
-Tschechische Republik
-24. Juni
-Türkei
-19. Dezember
-Ukraine
-13. Juni
-Ungarn
-16. November
 
-In-Kraft-Treten
-
+17. Mai
 2001
+26. Juni
 2000 B
+2. Juli
 1997 B
+16. Oktober
 1973
+31. Januar
 1991 B
+15. März
 1976 B
+9. März
 1970
-1974
+18. Dezember 1974
+28. April
 1997
+4. Juli
 1990
+10. April
 1972
 
 18. August
-27. September
-3. Oktober
-17. Januar
-1. Mai
-16. Juni
-10. Juni
-19. März
-29. Juli
-5. Oktober
-11. Juli
-
 2001
-2000
+27. September 2000
+3. Oktober
 1997
-1974
-1991
-1976
-1970
-1975
-1997
-1990
-1972
-
-1972
-1999 B
-1977
-1969
-1972
-1998
-1972 B
-1996
-1977
-1969
-2003
-2003 B
-2002
-1976
-
-11. Juli
-19. Juni
-6. Januar
-3. Januar
-11. Juli
-6. November
-7. Februar
 17. Januar
-15. Dezember
-17. Dezember
-16. April
-22. Mai
-15. Juni
-2. März
-1. Januar
-1. Februar
-5. Januar
-15. Dezember
-8. November
-27. Juli
-13. Mai
-1. Februar
-20. November
-31. August
-6. März
-2. Juli
-20. Februar
-25. September
-20. März
-14. September
-17. Februar
-
-1972
-1999
-1978
-1970
-1972
-1998
-1973
-1997
-1977
-1969
-2003
-2003
-2002
-1977
-1986
-1970
-1972
-1992
-1978
-1991
-1991
-1970
-1970
-2002
-1997
-1998
 1974
-1998
+1. Mai
+1991
+16. Juni
 1976
-1994
-1990
-
-1969
-1971
-1992
-1978
-1991 B
-1991 B
-1969
+10. Juni
 1970
-2002 B
-1996
-1998
-1973 B
-1998
+19. März
 1975
-1994 B
-1989 B
+29. Juli
+1997
+5. Oktober
+1990
+11. Juli
+1972
+
+10. April
+1972
+18. März
+1999 B
+5. Oktober
+1977
+2. Oktober
+1969
+10. April
+1972
+5. August
+1998
+6. November 1972 B
+16. Oktober
+1996
+14. September 1977
+22. Januar
+1969
+15. Januar
+2003
+21. Februar
+2003 B
+14. März
+2002
+6. Juni
+2006 N
+1. Dezember 1976
+1. Januar
+1986 B
+30. Oktober
+1969
+4. Oktober
+1971
+14. September 1992
+7. August
+1978
+26. April
+1991 B
+12. Februar
+1991 B
+30. Oktober
+1969
+19. August
+1970
+30. Mai
+2002 B
+5. Dezember 1996
+
+11. Juli
+1972
+19. Juni
+1999
+6. Januar
+1978
+3. Januar
+1970
+11. Juli
+1972
+6. November 1998
+7. Februar
+1973
+17. Januar
+1997
+15. Dezember 1977
+17. Dezember 1969
+16. April
+2003
+22. Mai
+2003
+15. Juni
+2002
+6. Juni
+2006
+2. März
+1977
+1. Januar
+1986
+1. Februar
+1970
+5. Januar
+1972
+15. Dezember 1992
+8. November 1978
+27. Juli
+1991
+13. Mai
+1991
+1. Februar
+1970
+20. November 1970
+31. August
+2002
+6. März
+1997
+
+5
+
+AS 1976 1946, 1978 73, 1984 228, 1987 769, 1991 942, 2004 3661 und 2012 103.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 7
 
@@ -537,35 +515,56 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
+Nachfolgeerklärung (N)
 
-Vereinigtes Königreich*
+Inkrafttreten
+
+Slowenien
+Spanien
+Tschechische Republik
+Türkei
+Ukraine
+Ungarn
+Vereinigtes Königreich
 Jersey
 Zypern
 
-16. September
-
-1969
-
+1. April
+1998
+19. November 1973 B
+24. Juni
+1998
+19. Dezember 1975
+13. Juni
+1994 B
+16. November 1989 B
+16. September 1969
+12. März
+1970
 16. April
-
 1969
+
+2. Juli
+1998
+20. Februar
+1974
+25. September 1998
+20. März
+1976
+14. September 1994
+17. Februar
+1990
+17. Dezember 1969
+12. März
+1970
+17. Dezember 1969
 
 *
 
 8
 
-In-Kraft-Treten
-
-17. Dezember
-12. März
-17. Dezember
-
-1969
-1970
-1969
-
 Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen mit Ausnahme jener der Schweiz werden in der AS nicht
-veröffentlicht. Die französischen und englischen Texte können auf der Internet-Seite des
-Europarates: http://conventions.coe.int/treaty/FR/cadreprincipal.htm eingesehen oder bei
-der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
+und englischen Texte können auf der Internetseite des Europarates:
+www.conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
+Staatsverträge, 3003 Bern, bezogen werden.

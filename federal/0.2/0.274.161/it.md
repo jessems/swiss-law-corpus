@@ -4,8 +4,8 @@ sr: "0.274.161"
 eli: "https://fedlex.data.admin.ch/eli/cc/1970/1233_1229_1229"
 title: "Convenzione europea del 7 giugno 1968 nel campo dell'informazione sul diritto estero"
 lang: "it"
-version: "1992-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1233_1229_1229/19921215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1233_1229_1229-19921215-it-pdf-a.pdf"
+version: "2011-12-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1970/1233_1229_1229/20111208/it/pdf-a/fedlex-data-admin-ch-eli-cc-1970-1233_1229_1229-20111208-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 18 marzo 19702
 Istrumento di ratificazione depositato dalla Svizzera il 19 agosto 1970
 Entrata in vigore per la Svizzera il 20 novembre 1970
 
-(Stato 10 agosto 2004)
+(Stato 8 dicembre 2011)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa, firmatari della presente Convenzione,
@@ -28,6 +28,7 @@ considerando che il Consiglio d’Europa persegue lo scopo di consolidare i vinc
 i suoi Membri,
 convinti che l’istituzione di un sistema di cooperazione internazionale, inteso a facilitare alle autorità giudiziarie lo scambio d’informazioni sul diritto estero, contribuirebbe a conseguire tale scopo,
 hanno convenuto quanto segue:
+
 Art. 1
 
 Campo d’applicazione
@@ -52,7 +53,6 @@ b)
 soddisfare tali domande, conformemente all’articolo 6.
 
 Tale organo dev’essere un servizio ministeriale o un altro ente statale.
-
 RU 1970 1229; FF 1969 II 207
 1
 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
@@ -60,7 +60,7 @@ Raccolta.
 2
 Art. 1 cpv. 1 del DF del 18 mar. 1970 (RU 1970 1205).
 3
-In Svizzera: "l’Ufficio federale della giustizia".
+In Svizzera: «l’Ufficio federale della giustizia».
 
 1
 
@@ -69,20 +69,21 @@ In Svizzera: "l’Ufficio federale della giustizia".
 Procedura civile
 
 2. Ciascuna Parte Contraente ha facoltà d’istituire o designare uno o più organi4
-(appresso: «organi di trasmissione»), incaricati di ricevere le domande d’informazione, provenienti dalle sue autorità giudiziarie, e di trasmetterle al competente organo di ricezione straniero. Il compito dell’organo di trasmissione può essere affidato all’organo di ricezione.
+(appresso: «organi di trasmissione»), incaricati di ricevere le domande d’informazione, provenienti dalle sue autorità giudiziarie, e di trasmetterle al competente
+organo di ricezione straniero. Il compito dell’organo di trasmissione può essere affidato all’organo di ricezione.
 3. Ciascuna Parte Contraente comunica al Segretario Generale del Consiglio d’Europa la denominazione e l’indirizzo del proprio organo di ricezione e, ove occorra,
 del suo o dei suoi organi di trasmissione.
 Art. 3
 
 Autorità abilitate a formulare la domanda d’informazione
 
-1. La domanda d’informazione deve sempre emanare da un’autorità giudiziaria, anche se non è stata formulata da quest’ultima. Essa può essere presentata solo se
+1. La domanda d’informazione deve sempre emanare da un’autorità giudiziaria,
+anche se non è stata formulata da quest’ultima. Essa può essere presentata solo se
 l’azione è già stata promossa.
 2. Qualsiasi Parte Contraente, se non ha istituito o designato organi di trasmissione,
 può indicare, mediante dichiarazione trasmessa al Segretario Generale del Consiglio
 d’Europa, quale delle sue autorità è considerata autorità giudiziaria secondo il paragrafo precedente.
-3. Due o più Parti Contraenti possono convenire di allargare, per quanto le concerne,
-l’applicazione della presente Convenzione alle domande che emanano da autorità
+3. Due o più Parti Contraenti possono convenire di allargare, per quanto le concerne, l’applicazione della presente Convenzione alle domande che emanano da autorità
 diverse dalle autorità giudiziarie. Il tenore dell’accordo così convenuto va comunicato al Segretario Generale del Consiglio d’Europa.
 Art. 4
 
@@ -91,7 +92,8 @@ Contenuto della domanda d’informazione
 1. La domanda d’informazione deve indicare l’autorità giudiziaria da cui emana
 come anche la natura della questione. Essa deve precisare, nel modo possibilmente
 più esatto, i punti riguardo ai quali è chiesta l’informazione sul diritto dello Stato
-richiesto e, nel caso in cui sussistano parecchi sistemi giuridici in detto Stato, il sistema circa il quale è chiesta l’informazione.
+richiesto e, nel caso in cui sussistano parecchi sistemi giuridici in detto Stato, il
+sistema circa il quale è chiesta l’informazione.
 2. La domanda dev’essere corredata di un esposto sui fatti, necessario tanto per una
 buona comprensione, quanto per la formulazione di una risposta esatta; nella misura
 in cui si rivelino necessarie per definire maggiormente la portata della domanda,
@@ -106,7 +108,7 @@ da quelli menzionati nell’articolo 1 paragrafo 1, qualora siano vincolati ai p
 
 In Svizzera: «l’Ufficio federale della giustizia».
 
-Informazione sul diritto estero
+Informazione sul diritto estero. Conv. europea
 
 Art. 5
 
@@ -114,7 +116,8 @@ Art. 5
 
 Trasmissione della domanda d’informazione
 
-La domanda d’informazione dev’essere presentata direttamente all’organo di ricezione dello Stato richiesto da un organo di trasmissione oppure, mancando tale organo, dall’autorità giudiziaria da cui essa emana.
+La domanda d’informazione dev’essere presentata direttamente all’organo di ricezione dello Stato richiesto da un organo di trasmissione oppure, mancando tale
+organo, dall’autorità giudiziaria da cui essa emana.
 Art. 6
 
 Autorità abilitate a rispondere
@@ -145,7 +148,8 @@ Art. 9
 
 Comunicazione della risposta
 
-La risposta è inviata dall’organo di ricezione all’organo di trasmissione, se la domanda è stata trasmessa da quest’ultimo, o all’autorità giudiziaria, se quest’ultima
+La risposta è inviata dall’organo di ricezione all’organo di trasmissione, se la
+domanda è stata trasmessa da quest’ultimo, o all’autorità giudiziaria, se quest’ultima
 l’ha adito direttamente.
 Art. 10
 
@@ -167,8 +171,8 @@ Procedura civile
 Deroghe all’obbligo di rispondere
 
 Lo Stato richiesto può rifiutare di soddisfare la domanda d’informazione qualora i
-suoi interessi siano lesi dalla vertenza a cagione della quale è stata formulata la domanda oppure qualora reputi che la risposta sarebbe di natura tale da compromettere
-la sua sovranità o la sua sicurezza.
+suoi interessi siano lesi dalla vertenza a cagione della quale è stata formulata la
+domanda oppure qualora reputi che la risposta sarebbe di natura tale da compromettere la sua sovranità o la sua sicurezza.
 Art. 12
 
 Termine della risposta
@@ -179,9 +183,12 @@ Art. 13
 
 Informazioni completive
 
-1. L’organo di ricezione, come anche l’organo o la persona che quest’ultimo, conformemente all’articolo 6, ha incaricato di rispondere, può chiedere all’autorità da cui
-emana la domanda, le informazioni completive che reputa necessarie per l’elaborazione della risposta.
-2. La domanda d’informazioni completive va trasmessa all’organo di ricezione, conformemente alla procedura di comunicazione della risposta, prevista all’articolo 9.
+1. L’organo di ricezione, come anche l’organo o la persona che quest’ultimo, conformemente all’articolo 6, ha incaricato di rispondere, può chiedere all’autorità da
+cui emana la domanda, le informazioni completive che reputa necessarie per
+l’elaborazione della risposta.
+2. La domanda d’informazioni completive va trasmessa all’organo di ricezione,
+conformemente alla procedura di comunicazione della risposta, prevista all’articolo
+9.
 Art. 14
 
 Lingue
@@ -210,7 +217,7 @@ ad altri organi statali, per motivi di natura costituzionale.
 
 4
 
-Informazione sul diritto estero
+Informazione sul diritto estero. Conv. europea
 
 Art. 17
 
@@ -297,15 +304,14 @@ copia certificata conforme a ciascuno degli Stati che hanno firmato la presente 
 
 0.274.161
 
-Informazione sul diritto estero
+Informazione sul diritto estero. Conv. europea
 
-Campo d’applicazione della convenzione il 19 maggio 2004
+Campo d’applicazione della convenzione l’8 dicembre 20115
 Stati partecipanti
 
 Ratifica
 Adesione (A)
-
-Entrata in vigore
+Successione (S)
 
 Albania
 Austria
@@ -313,14 +319,15 @@ Azerbaigian
 Belarus
 Belgio
 Bulgaria
+Ceca, Repubblica
 Cipro
 Costa Rica
 Danimarca
-Estonia*
+Estonia
 Finlandia
-Francia*
+Francia
 Dipartimenti e territori
-d'oltra mare
+d’oltra mare
 Georgia
 Germania
 Grecia
@@ -329,26 +336,22 @@ Italia
 Lettonia
 Liechtenstein
 Lituania
-Lussemburgo*
+Lussemburgo
 Macedonia
 Malta
 Messico
 Moldova*
+Montenegro
 Norvegia
-Paesi Bassi*
+Paesi Bassi
 Aruba
 Polonia
 Portogallo
-Regno Unito*
+Regno Unito
 Jersey
-Repubblica Ceca
 Romania
 Russia
-Serbia e Montenegro
-Slovacchia
-Slovenia
-Spagna
-Svezia
+Serbia
 
 17 maggio
 4 ottobre
@@ -356,6 +359,7 @@ Svezia
 2 luglio
 16 ottobre
 31 gennaio
+24 giugno
 16 aprile
 15 marzo
 9 marzo
@@ -369,6 +373,7 @@ Svezia
 1997 A
 1973
 1991 A
+1998
 1969
 1976 A
 1970
@@ -382,6 +387,7 @@ Svezia
 3 ottobre
 17 gennaio
 1° maggio
+25 settembre
 17 dicembre
 16 giugno
 10 giugno
@@ -395,6 +401,7 @@ Svezia
 1997
 1974
 1991
+1998
 1969
 1976
 1970
@@ -416,8 +423,17 @@ Svezia
 22 gennaio
 21 febbraio
 14 marzo
+6 giugno
 30 ottobre
 1° dicembre
+1° gennaio
+14 settembre
+7 agosto
+16 settembre
+12 marzo
+26 aprile
+12 febbraio
+30 maggio
 
 1972
 1999 A
@@ -433,34 +449,17 @@ Svezia
 1969
 2003 A
 2002
+2006 S
 1969
 1976
-
-14 settembre
-7 agosto
-16 settembre
-
+1986 A
 1992
 1978
 1969
-
-24 giugno
-26 aprile
-12 febbraio
-30 maggio
-5 dicembre
-1° aprile
-19 novembre
-30 ottobre
-
-1998
+1970
 1991 A
 1991 A
 2002 A
-1996
-1998
-1973 A
-1969
 
 11 luglio
 19 giugno
@@ -476,6 +475,7 @@ Svezia
 17 dicembre
 22 maggio
 15 giugno
+6 giugno
 1° febbraio
 2 marzo
 1° gennaio
@@ -483,14 +483,9 @@ Svezia
 8 novembre
 17 dicembre
 12 marzo
-25 settembre
 27 luglio
 13 maggio
 31 agosto
-6 marzo
-2 luglio
-20 febbraio
-1° febbraio
 
 1972
 1999
@@ -506,6 +501,7 @@ Svezia
 1969
 2003
 2002
+2006
 1970
 1977
 1986
@@ -513,14 +509,18 @@ Svezia
 1978
 1969
 1970
-1998
 1991
 1991
 2002
-1997
-1998
-1974
-1970
+
+5
+
+Entrata in vigore
+
+RU 1976 1946, 1978 72, 1984 228, 1987 769, 1991 942, 2004 3661 e 2012 103.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
 7
 
 0.274.161
@@ -531,12 +531,21 @@ Stati partecipanti
 
 Ratifica
 Adesione (A)
+Successione (S)
 
+Slovacchia
+Slovenia
+Spagna
+Svezia
 Svizzera
 Turchia
 Ucraina
 Ungheria
 
+5 dicembre
+1° aprile
+19 novembre
+30 ottobre
 19 agosto
 19 dicembre
 13 giugno
@@ -548,24 +557,35 @@ Ungheria
 
 Entrata in vigore
 
+1996
+1998
+1973 A
+1969
 1970
 1975
 1994 A
 1989 A
 
+6 marzo
+2 luglio
+20 febbraio
+1° febbraio
 20 novembre
 20 marzo
 14 settembre
 17 febbraio
 
+1997
+1998
+1974
+1970
 1970
 1976
 1994
 1990
 
 Riserve e dichiarazioni
-Le riserve e dichiarazioni non sono pubblicate nella RU ad eccezione di quelle della
-Svizzera. I testi francese e inglese possono essere consultati sul sito internet del Consiglio
-d’Europa: http://conventions.coe.int/treaty/FR/cadreprincipal.htm oppure ottenuti presso la
-Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
-Berna.
+Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese e inglese possono
+essere consultati sul sito Internet del Consiglio d’Europa: www.conventions.coe.int
+oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione
+Trattati internazionali, 3003 Berna.
