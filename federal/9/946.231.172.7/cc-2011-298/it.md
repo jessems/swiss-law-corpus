@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Ordinanza del 18 maggio 2011 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2011-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20111004/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20111004-it-pdf-a.pdf"
+version: "2011-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20111209/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20111209-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-del 18 maggio 2011 (Stato 4 ottobre 2011)
+del 18 maggio 2011 (Stato 9 dicembre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -573,7 +573,9 @@ Directorate Damascus Branch);
 cugino del presidente Bashar
 Al-Assad; persona vicina a Mahir
 al-Assad; coinvolto nella repressione dei manifestanti.
-Capo della direzione della sicurezza politica; coinvolto nella repressione dei manifestanti.
+Capo della direzione della
+sicurezza politica; coinvolto nella
+repressione dei manifestanti.
 
 6.
 
@@ -599,8 +601,8 @@ n. D 000 00 13 00
 
 17
 
-Nuovo testo giusta il n. I dell'O del DFE del 30 set. 2011, in vigore dal 4 ott. 2011
-(RU 2011 4517).
+Nuovo testo giusta il n. I dell'O del DFE del 7 dic. 2011, in vigore dal 9 dic. 2011
+(RU 2011 6269).
 
 9
 
@@ -714,9 +716,9 @@ repressione della popolazione
 civile.
 Vicepresidente della Siria; coinvolto nella repressione della
 popolazione civile.
-Vicepresidente aggiunto della Siria
-incaricato della sicurezza nazionale; coinvolto nella repressione
-della popolazione civile.
+Stretto consigliere del regime;
+coinvolto nella repressione della
+popolazione civile.
 Cognato di Mahir Al-Assad; uomo
 d’affari e agente locale di varie
 società straniere; finanzia il regime
@@ -872,7 +874,7 @@ Nato nel 1939 a Tartus
 
 37. Ali Al-Salim
 
-38. Nizar Al-Assaad
+38. Nizar Al-Assad
 
 12
 
@@ -914,6 +916,9 @@ coinvolta nella repressione.
 Direttore dell’ufficio acquisizioni
 del ministero della difesa siriano,
 punto d’ingresso per tutti gli acquisti d’armi dell’esercito siriano.
+Cugino di Bashar Al-Assad; ex
+direttore della società «Nizar
+Oilfield Supplies».
 Vicino agli alti funzionari del
 governo. Finanziamento della
 milizia Shabiha nella regione di
@@ -1021,18 +1026,27 @@ Zamrini
 
 49. Mohammed Jabir
 
+Nato a Latakia
+
 50. Samir Hassan
 51. Fares Chehabi
 
 52. Emad Ghraiwati
 
+Nato nel marzo 1959 a
+Damasco, Siria
+
 53. Tarif Akhras
+
+Nato nel 1949 a Homs,
+Siria
 
 54. Issam Anbouba
 
-14
+Nato nel 1949 a Lattakia,
+Siria
 
-Nato a Latakia
+14
 
 Funzione o motivi
 
@@ -1042,7 +1056,7 @@ coinvolto nella repressione e nelle
 violenze perpetrate contro la
 popolazione civile a Homs.
 Tenente generale. Vicecapo di
-Stato maggiore (operazioni ed esercitazioni dell’esercito siriano).
+Stato maggiore (operazioni ed esercitazioni) dell’esercito siriano.
 Direttamente coinvolto nella
 repressione e nelle violenze perpetrate contro la popolazione civile in
 Siria.
@@ -1072,8 +1086,7 @@ Fondatore del gruppo Akhras
 (materie prime, commercio, lavorazione e logistica), Homs. Sostiene economicamente il regime
 siriano.
 Presidente dell’Issam Anbouba Est.
-(settore agroindustriale). Sostiene
-economicamente il regime siriano.
+(industria agraria). Sostiene economicamente il regime siriano.
 
 946.231.172.7
 
@@ -1091,23 +1104,194 @@ Funzione o motivi
 55. Tayseer Qala
 Awwad
 
-data di nascita: 1943;
-luogo di nascita: Damasco
+Nato nel 1943 a Damasco
 
 56. Dr. Adnan Hassan
 Mahmoud
 
-data di nascita: 1966;
-luogo di nascita: Tartous
+Nato nel 1966 a Tartous
 
 Ministro della giustizia. Associato
-al regime siriano, anche sostenendo
-le politiche e le pratiche
-dell’arresto e della detenzione
-arbitrari del regime.
-Ministro dell’informazione. Associato al regime siriano, anche
-sostenendo e promuovendo la
-politica d’informazione del regime.
+al regime siriano; sostiene le
+politiche e le pratiche dell’arresto e
+della detenzione arbitrari del
+regime.
+Ministro dell’informazione. Associato al regime siriano; sostiene e
+promuove la politica
+d’informazione del regime.
+Maggiore generale. Comandante
+delle Forze Speciali. Responsabile
+dell’uso della violenza contro i
+manifestanti in tutta la Siria.
+Colonnello. Capo dell’intelligence
+militare siriana, dipartimento di
+Dera’a. Responsabile delle violenze perpetrate contro i manifestanti a Dera’a.
+Tenente generale. Vicecapo di
+Stato maggiore (personale e manodopera). Responsabile dell’uso
+della violenza contro i manifestanti
+in tutta la Siria.
+Tenente generale. Capo di Stato
+maggiore. Responsabile dell’uso
+della violenza contro i manifestanti
+in tutta la Siria.
+Generale. Capo di battaglione della
+Guardia Repubblicana. Persona
+vicina a Maher al- Assad e al
+presidente al-Assad. Coinvolto
+nella repressione violenta della
+popolazione civile in tutto il
+territorio della Siria.
+Generale. Capo della sicurezza
+della quarta divisione. Consigliere
+di Maher al-Assad e coordinatore
+delle operazioni dei servizi di
+sicurezza. Responsabile della
+repressione violenta perpetrata
+contro la popolazione civile in tutto
+il territorio della Siria.
+Comanda le milizie della famiglia
+Berri. Responsabile delle milizie
+filogovernative coinvolte nella
+repressione violenta perpetrata
+contro la popolazione civile ad
+Aleppo.
+
+57. Jumah Al-Ahmad
+
+58. Lu’ai al-Ali
+
+59. Ali Abdullah
+Ayyub
+
+60. Jasim al-Furayj
+
+61. Aous (Aws) Aslan
+
+62. Ghassan Belal
+
+63. Abdullah Berri
+
+Nato nel 1958
+
+15
+
+946.231.172.7
+
+Nome (ed eventuali
+pseudonimi)
+
+64. George Chaoui
+
+65. Zuhair Hamad
+
+66. Amar Ismael
+
+67. Mujahed Ismail
+
+68. Saqr Khayr Bek
+
+69. Nazih
+
+70. Kifah Moulhem
+
+71. Wajih Mahmud
+
+16
+
+Commercio con l'estero
+
+Informazioni sull’identità
+(data e luogo di nascita, numero
+di passaporto/carta d’identità)
+
+Funzione o motivi
+
+Membro del cyber esercito siriano.
+Coinvolto nella repressione violenta e nell’istigazione alla violenza
+contro la popolazione civile in tutto
+il territorio della Siria.
+Maggiore generale. Vicecapo della
+Direzione delle informazioni
+generali. Responsabile dell’uso
+della violenza in tutta la Siria e di
+atti di intimidazione e di torture dei
+manifestanti.
+Civile - Capo del cyber esercito
+siriano (servizio di intelligence
+dell’esercito). Coinvolto nella
+repressione violenta e nell’istigazione alla violenza contro la
+popolazione civile in tutto il
+territorio della Siria.
+Membro del cyber esercito siriano.
+Coinvolto nella repressione violenta e nell’istigazione alla violenza
+contro la popolazione civile in tutto
+il territorio della Siria.
+Vice ministro dell’interno. Responsabile della repressione violenta
+perpetrata contro la popolazione
+civile in Siria.
+Maggiore generale. Vicedirettore
+della Direzione delle informazioni
+generali. Responsabile dell’uso
+della violenza in tutta la Siria e di
+atti di intimidazione e di torture dei
+manifestanti.
+Comandante di battaglione della
+quarta divisione. Responsabile
+della repressione violenta perpetrata contro la popolazione civile a
+Deïr el-Zor.
+Maggiore generale. Comandante
+della diciottesima divisione corazzata. Responsabile delle violenze
+perpetrate contro i manifestanti a
+Homs.
+
+946.231.172.7
+
+Provvedimenti nei confronti della Siria
+
+Nome (ed eventuali
+pseudonimi)
+
+Informazioni sull’identità
+(data e luogo di nascita, numero
+di passaporto/carta d’identità)
+
+Funzione o motivi
+
+72. Bassam Sabbagh
+
+Nato il 24 agosto 1959 a
+Damasco.
+Indirizzo: Kasaa, via
+Anwar al Attar, stabile al
+Midani, Damasco. Passaporto siriano n. 004326765
+emesso il 2/11/2008,
+valido fino al novembre
+2014.
+
+Dirige lo studio Sabbagh et Associés (Damasco), avvocato del foro
+di Parigi. Consulente giuridico,
+finanziario e amministrativo degli
+affari di Rami Makhlouf e di
+Khaldoun Makhlouf. Socio di
+Bachar al-Assad nel finanziamento
+di un progetto immobiliare a
+Lattaquié. Fornisce sostegno
+finanziario al regime.
+Tenente generale. Vicecapo di
+Stato maggiore (logistica e approvvigionamenti). Responsabile
+dell’uso della violenza contro i
+manifestanti in tutta la Siria.
+Maggiore generale. Vicecapo della
+Direzione delle informazioni
+dell’aeronautica militare della
+Siria. Responsabile dell’uso della
+violenza in tutta la Siria e di atti di
+intimidazione e di torture dei
+manifestanti.
+
+73. Tala Mustafa Tlass
+
+74. Fu’ad Tawil
 
 B. Imprese e organizzazioni
 Nome
@@ -1134,27 +1318,6 @@ Group)
 Military Housing
 Establishment (alias
 Milihouse)
-
-5.
-
-Direzione della
-sicurezza politica
-
-6.
-
-Direzione delle
-informazioni
-generali
-Direzione delle
-informazioni
-militari
-Direzione delle
-informazioni
-dell’aeronautica
-militare
-
-7.
-8.
 
 Indirizzo
 
@@ -1190,42 +1353,38 @@ Impresa di lavori pubblici sotto
 il controllo di Riyad Chaliche e
 del Ministero della difesa; fonte
 di finanziamenti per il regime.
-Servizio dello Stato siriano direttamente coinvolto nella repressione.
-Servizio dello Stato siriano direttamente coinvolto nella repressione.
-Servizio dello Stato siriano direttamente coinvolto nella repressione.
-Servizio dello Stato siriano direttamente coinvolto nella repressione.
 
-15
+17
 
 946.231.172.7
 
-9.
-
 Nome
 
-Indirizzo
+5.
 
-Motivi
+Direzione della
+sicurezza politica
 
+6.
+
+Direzione delle
+informazioni
+generali
+Direzione delle
+informazioni
+militari
+Direzione delle
+informazioni
+dell’aeronautica
+militare
 Forza Qods
-dell’IRGC (alias:
-Forza Quds)
+dell’IRGC (altrimenti detta: Forza
+Quds)
 
-Teheran (Iran)
+7.
+8.
 
-La forza Qods (o Quds) è un
-braccio speciale del corpo delle
-guardie rivoluzionarie islamiche
-iraniane (IRGC). La forza Qods è
-coinvolta nell’approvvigionamento
-e nel sostegno del regime siriano
-per la repressione delle proteste in
-Siria. La forza Qods dell’IRGC ha
-fornito assistenza tecnica, materiale
-e sostegno ai servizi di sicurezza
-siriani nella repressione dei movimenti di protesta civili.
-Entità economica che finanzia il
-regime.
+9.
 
 10. Mada Transport
 
@@ -1236,11 +1395,20 @@ Group
 13. Addounia TV
 (altrimenti detta
 Dounia TV)
-14. Cham Holding
 
-16
+18
 
 Commercio con l'estero
+
+Indirizzo
+
+Motivi
+
+Servizio dello Stato siriano direttamente coinvolto nella repressione.
+Servizio dello Stato siriano direttamente coinvolto nella repressione.
+Servizio dello Stato siriano direttamente coinvolto nella repressione.
+Servizio dello Stato siriano direttamente coinvolto nella repressione.
+Teheran (Iran)
 
 Filiale della Holding
 Cham, Sehanya daraa
@@ -1265,17 +1433,20 @@ Tel.: (+963) 11 5667274,
 Fax: (+963) 11 5667272;
 Sito web:
 http://www.addounia.tv
-Cham Holding Building
-Daraa Highway - Ashrafiyat Sahnaya Rif Dimashq,
-Siria, C.P. 9525;
-Tel.: (+963) 11 9962,
-(+963) 11 668 14000,
-(+963) 11 673 1044;
-Fax: (+963) 11 6731274;
-Email:
-info@chamholding.sy
-www.chamholding.sy
 
+La forza Qods (o Quds) è un
+braccio speciale del corpo delle
+guardie rivoluzionarie islamiche
+iraniane (IRGC). La forza Qods è
+coinvolta nell’approvvigionamento
+e nel sostegno del regime siriano
+per la repressione delle proteste in
+Siria. La forza Qods dell’IRGC ha
+fornito assistenza tecnica, materiale
+e sostegno ai servizi di sicurezza
+siriani nella repressione dei movimenti di protesta civili.
+Entità economica che finanzia il
+regime.
 Entità economica che finanzia il
 regime.
 Banca di proprietà dello Stato che
@@ -1284,15 +1455,14 @@ sostiene finanziariamente il regime.
 Addounia TV ha istigato alla
 violenza contro la popolazione
 civile della Siria.
-Sotto il controllo di Rami Makhlouf; la maggiore società siriana
-che trae vantaggio dal regime e che
-lo sostiene.
 
 946.231.172.7
 
 Provvedimenti nei confronti della Siria
 
 Nome
+
+14. Cham Holding
 
 15. El-Tel Co. (altrimenti detta El-Tel
 Middle East
@@ -1306,10 +1476,23 @@ Company)
 
 18. Syriatel
 
+19. Commercial Bank
+of Syria
+
 Indirizzo
 
 Motivi
 
+Cham Holding Building
+Daraa Highway - Ashrafiyat Sahnaya Rif Dimashq,
+Siria, C.P. 9525;
+Tel.: (+963) 11 9962,
+(+963) 11 668 14000,
+(+963) 11 673 1044;
+Fax: (+963) 11 6731274;
+Email:
+info@chamholding.sy
+www.chamholding.sy
 Indirizzo: Dair Ali Jordan
 Highway, C.P.3052,
 Damasco, Siria;
@@ -1334,13 +1517,28 @@ web:
 http://sites.google.com/
 site/sorohco
 Thawra Street, Ste
-Building, 6 o piano, C.P.
+Building, 6° piano, C.P.
 2900;
 Tel.: (+963) 11 6126270;
 Fax: (+963) 11 23739719;
 Email:
 info@syriatel.com.sy;
 Sito web: http://syriatel.sy/
+Damascus Branch, P.O.
+Box 2231, Moawiya St.,
+Damasco, Siria;
+- P.O. Box 933, Yousef
+Azmeh Square, Damasco,
+Siria;
+Aleppo Branch, P.O.
+Box 2, Kastel Hajjarin St.,
+Aleppo, Siria;
+SWIFT/BIC CMSY SY
+DA;
+
+Maggiore società holding siriana;
+controllata da Rami Makhlouf, trae
+vantaggio dal regime e lo sostiene.
 
 Produzione e fornitura di apparecchiature di telecomunicazione per
 l’esercito.
@@ -1358,20 +1556,38 @@ regime: mediante il contratto di
 licenza versa il 50 % dei suoi utili
 al governo.
 
-17
+Banca statale che sostiene finanziariamente il regime.
+
+19
 
 946.231.172.7
 
+Nome
+
 Commercio con l'estero
 
+Indirizzo
+
+Tutti gli uffici del
+mondo; sito web:
+http://cbs-bank.sy/Enindex.php;
+Tel: (+963) 11 2218890;
+Fax: +963 11 2216975;
+Direzione generale:
+dir.cbs@mail.sy
+
+20
+
+Motivi
+
+Provvedimenti nei confronti della Siria
+
+946.231.172.7
 Allegato 318
 (art. 1a cpv. 1)
 
 Petrolio e prodotti petroliferi
-Voce di tariffa
-
-Designazione delle merci
-
+Voce di tariffa: Designazione delle merci
 2709
 
 Oli greggi di petrolio o di minerali bituminosi
@@ -1379,38 +1595,42 @@ Oli greggi di petrolio o di minerali bituminosi
 2710
 
 Oli di petrolio o di minerali bituminosi, diversi dagli oli greggi;
-preparazioni non nominate né comprese altrove contenenti, in peso,
-il 70 % o più di oli di petrolio o di minerali bituminosi e delle quali
-tali oli costituiscono il componente base; oli usati
-
-2711
-
-Gas di petrolio e altri idrocarburi gassosi:
+preparazioni non nominate né comprese altrove contenenti, in
+peso, il 70 % o più di oli di petrolio o di minerali bituminosi e
+delle quali tali oli costituiscono il componente base; oli usati
 
 2712
 
 Vaselina; paraffina, cera di petrolio microcristallina, «slack wax»,
-ozocerite, cera di lignite, cera di torba, altre cere minerali e prodotti
-simili ottenuti per sintesi o con altri procedimenti, anche colorati
+ozocerite, cera di lignite, cera di torba, altre cere minerali e
+prodotti simili ottenuti per sintesi o con altri procedimenti, anche
+colorati
 
 2713
 
 Coke di petrolio, bitume di petrolio ed altri residui degli oli di
-petrolio o di minerali bituminosi;
+petrolio o di minerali bituminosi
 
 2714
 
-Bitumi ed asfalti, naturali; scisti e sabbie bituminosi; asfaltiti e rocce
-asfaltiche;
+Bitumi ed asfalti, naturali; scisti e sabbie bituminosi; asfaltiti e
+rocce asfaltiche;
 
 2715.0000
 
-Miscele bituminose a base di asfalto o di bitume naturali, di bitume
-di petrolio, di catrame minerale o di pece di catrame minerale
-(ad esempio: mastici bituminosi, «cut-backs»).
+Miscele bituminose a base di asfalto o di bitume naturali, di
+bitume di petrolio, di catrame minerale o di pece di catrame
+minerale (ad esempio: mastici bituminosi, «cut-backs»).
 
 18
 
-18
+Introdotto dal n. III dell'O del 23 set. 2011 (RU 2011 4483). Nuovo testo giusta il n. I
+dell'O del DFE del 7 dic. 2011, in vigore dal 9 dic. 2011 (RU 2011 6269).
 
-Introdotto dal n. III dell'O del 23 set. 2011, in vigore dal 24 set. 2011 (RU 2011 4483).
+21
+
+946.231.172.7
+
+22
+
+Commercio con l'estero

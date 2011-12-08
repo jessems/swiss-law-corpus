@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/298"
 title: "Verordnung vom 18. Mai 2011 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2011-10-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20111004/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20111004-de-pdf-a.pdf"
+version: "2011-12-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/298/20111209/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-298-20111209-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 18. Mai 2011 (Stand am 4. Oktober 2011)
+vom 18. Mai 2011 (Stand am 9. Dezember 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -611,8 +611,8 @@ Makhlouf)
 
 17
 
-Fassung gemäss Ziff. I der V des EVD vom 30. Sept. 2011, in Kraft seit 4. Okt. 2011
-(AS 2011 4517).
+Fassung gemäss Ziff. I der V des EVD vom 7. Dez. 2011, in Kraft seit 9. Dez. 2011
+(AS 2011 6269).
 
 9
 
@@ -750,11 +750,13 @@ geboren am 10.4.1937
 (oder 20.5.1937) in Hama;
 Diplomatenpass-Nr.
 0002250
-
-19. Mohamed Hamcho
-
 geboren am 20.5.1966;
 Reisepass-Nr. 002954347
+
+Enger Berater des Regimes. Beteiligung an der Repression gegen die
+Zivilbevölkerung.
+
+19. Mohamed Hamcho
 
 20. Iyad (alias Eyad)
 Makhlouf
@@ -763,42 +765,6 @@ geboren am 21.1.1973
 in Damaskus;
 Reisepass-Nr.
 N001820740
-
-Vizepräsident Syriens mit Zuständigkeit für Angelegenheiten der
-nationalen Sicherheit. Beteiligung
-an der Repression gegen die
-Zivilbevölkerung.
-Schwager von Mahir Al-Assad;
-Geschäftsmann und lokaler Vertreter mehrerer ausländischer Gesellschaften; finanziert das Regime,
-wodurch die Repression gegen
-Demonstranten ermöglicht wird.
-Bruder von Rami Makhlouf und
-Offizier in der Direktion für allgemeine Nachrichtengewinnung;
-Beteiligung an der Repression
-gegen die Zivilbevölkerung.
-Berater des Präsidenten für strategische Angelegenheiten; Beteiligung an der Repression gegen die
-Zivilbevölkerung.
-Stabschef der Streitkräfte, verantwortlich für die militärische Beteiligung an der Repression gegen
-friedliche Demonstranten.
-Vizepräsident von SyriaTel und
-Geschäftsführer von Rami
-Makhloufs US-amerikanischer
-Firma; finanziert das Regime,
-wodurch das gewaltsame Vorgehen
-gegen Demonstranten ermöglicht
-wird.
-Leiter der Schutzeinheit des Präsidenten; Beteiligung am gewaltsamen Vorgehen gegen Demonstranten; Cousin ersten Grades von
-Präsident Bashar Al-Assad.
-Direktor von Military Housing
-Establishment; finanziert das
-Regime; Cousin ersten Grades von
-Präsident Bashar Al-Assad.
-Brigadebefehlshaber. Generalbefehlshaber des Korps der iranischen
-Revolutionsgarden, beteiligt an der
-Bereitstellung von Ausrüstungen
-und Unterstützung für das syrische
-Regime für das gewaltsame Vorgehen gegen Demonstranten in
-Syrien.
 
 21. Bassam Al Hassan
 
@@ -832,6 +798,38 @@ Mohammad Ali)
 
 geboren am 1.9.1957
 in Yazd, Iran
+
+Schwager von Mahir Al-Assad;
+Geschäftsmann und lokaler Vertreter mehrerer ausländischer Gesellschaften; finanziert das Regime,
+wodurch die Repression gegen
+Demonstranten ermöglicht wird.
+Bruder von Rami Makhlouf und
+Offizier in der Direktion für allgemeine Nachrichtengewinnung;
+Beteiligung an der Repression
+gegen die Zivilbevölkerung.
+Berater des Präsidenten für strategische Angelegenheiten; Beteiligung an der Repression gegen die
+Zivilbevölkerung.
+Stabschef der Streitkräfte, verantwortlich für die militärische Beteiligung an der Repression gegen
+friedliche Demonstranten.
+Vizepräsident von SyriaTel und
+Geschäftsführer von Rami
+Makhloufs US-amerikanischer
+Firma; finanziert das Regime,
+wodurch das gewaltsame Vorgehen
+gegen Demonstranten ermöglicht
+wird.
+Leiter der Schutzeinheit des Präsidenten; Beteiligung am gewaltsamen Vorgehen gegen Demonstranten; Cousin ersten Grades von
+Präsident Bashar Al-Assad.
+Direktor von Military Housing
+Establishment; finanziert das
+Regime; Cousin ersten Grades von
+Präsident Bashar Al-Assad.
+Brigadebefehlshaber. Generalbefehlshaber des Korps der iranischen
+Revolutionsgarden, beteiligt an der
+Bereitstellung von Ausrüstungen
+und Unterstützung für das syrische
+Regime für das gewaltsame Vorgehen gegen Demonstranten in
+Syrien.
 
 11
 
@@ -936,7 +934,7 @@ Personalausweis-Nr.)
 
 37. Ali Al-Salim
 
-38. Nizar Al-Assaad
+38. Nizar Al-Assad
 
 39. Rafiq Shahadah
 
@@ -960,6 +958,9 @@ Direktor des Versorgungsbüros des
 syrischen Verteidigungsministeriums, der Beschaffungsstelle für
 sämtliche Rüstungsgüter der
 syrischen Armee.
+Vetter von Bashar Al-Assad;
+früherer Leiter der Firma «Nizar
+Oilfield Supplies».
 Sehr enger Vertrauter einflussreicher Regierungsbeamter. Finanzierung der Shabiha-Miliz in der
 Region Latakia.
 Brigadegeneral. Leiter der Abteilung 293 (innere Angelegenheiten)
@@ -1076,6 +1077,14 @@ Awwad
 
 56. Dr. Adnan Hassan
 Mahmoud
+57. Jumah Al-Ahmad
+
+58. Lu'ai al-Ali
+
+59. Ali Abdullah
+Ayyub
+
+60. Jasim al-Furayj
 
 Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
 Personalausweis-Nr.)
@@ -1084,17 +1093,24 @@ Funktion bzw. Gründe
 
 Präsident der Industrie- und Handelskammer Aleppo. Unterstützt
 das syrische Regime in wirtschaftlicher Hinsicht.
-Präsident der Industriekammer
+Geburtsdatum: März 1959; Präsident der Industriekammer
 Damaskus (Zuhair Ghraiwati
+Geburtsort: Damaskus,
 Sons). Unterstützt das syrische
+Syrien
 Regime in wirtschaftlicher Hinsicht.
+Geburtsdatum: 1949;
 Gründer der Akhras Group (Rohstoffe, Handel, Verarbeitung und
+Geburtsort: Homs, Syrien
 Logistik), Homs. Unterstützt das
 syrische Regime in wirtschaftlicher
 Hinsicht.
+Geburtsdatum: 1949;
 Präsident von Issam Anbouba Est.
 (Agrarindustrie). Unterstützt das
+Geburtsort: Lattakia,
 syrische Regime in wirtschaftlicher
+Syrien
 Hinsicht.
 geboren 1943 in Damaskus Justizminister. Verbindungen zum
 syrischen Regime, unterstützt u.a.
@@ -1104,6 +1120,162 @@ Inhaftierung.
 geboren 1966 in Tartus
 Informationsminister. Verbindungen zum syrischen Regime, unterstützt und fördert u.a. dessen
 Informationspolitik.
+Generalmajor. Kommandeur der
+Spezialeinsatzkräfte. Verantwortlich für die Anwendung von
+Gewalt gegen Demonstranten in
+ganz Syrien.
+Oberst. Leiter des syrischen militärischen Nachrichtenwesens, Abteilung Dera'a. Verantwortlich für die
+Gewalt gegen Demonstranten in
+Dera'a.
+Generalleutnant. Stellvertretender
+Generalstabschef (Personal und
+Arbeitskräfte). Verantwortlich für
+die Anwendung von Gewalt gegen
+Demonstranten in ganz Syrien.
+Generalleutnant. Generalstabschef.
+Verantwortlich für die Anwendung
+von Gewalt gegen Demonstranten
+in ganz Syrien.
+
+15
+
+946.231.172.7
+
+Name
+(und ggf. Aliasname)
+
+61. Aous (Aws) Aslan
+
+62. Ghassan Belal
+
+63. Abdullah Berri
+
+64. George Chaoui
+
+65. Zuhair Hamad
+
+66. Amar Ismael
+
+67. Mujahed Ismail
+
+68. Saqr Khayr Bek
+
+16
+
+Aussenhandel
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+Funktion bzw. Gründe
+
+geboren 1958
+
+General. Bataillonskommandeur in
+der Republikanischen Garde. Steht
+Maher al-Assad und Präsident alAssad nahe. Ist an gewaltsamen
+Repressionen gegen die Zivilbevölkerung im gesamten Hoheitsgebiet Syriens beteiligt.
+General. Sicherheitschef der
+4. Division. Berater von Maher alAssad und Koordinator der Operationen der Sicherheitskräfte. Ist für
+gewaltsame Repressionen gegen
+die Zivilbevölkerung im gesamten
+Hoheitsgebiet Syriens verantwortlich.
+Leitet die Milizen der Familie
+Berri. Verantwortlich für die
+regierungstreuen Milizen, die sich
+an gewaltsamen Repressionen
+gegen die Zivilbevölkerung in
+Aleppo beteiligen.
+Mitglied der syrischen CyberArmee. Ist an gewaltsamen Repressionen und an der Aufstachelung
+zur Gewalt gegen die Zivilbevölkerung im gesamten Hoheitsgebiet
+Syriens beteiligt.
+Generalmajor. Stellvertretender
+Leiter der Direktion für allgemeines Nachrichtenwesen. Verantwortlich für die Anwendung von
+Gewalt in ganz Syrien und für
+Einschüchterung und Folter von
+Demonstranten.
+Zivilist. Leiter der syrischen
+Cyber-Armee (Nachrichtendienst
+der Bodenstreitkräfte). Ist an
+gewaltsamen Repressionen und an
+der Aufstachelung zur Gewalt
+gegen die Zivilbevölkerung im
+gesamten Hoheitsgebiet Syriens
+beteiligt.
+Mitglied der syrischen CyberArmee. Ist an gewaltsamen Repressionen und an der Aufstachelung
+zur Gewalt gegen die Zivilbevölkerung im gesamten Hoheitsgebiet
+Syriens beteiligt.
+Stellvertretender Innenminister.
+Verantwortlich für die gewaltsamen Repressionen gegen die
+Zivilbevölkerung in Syrien.
+
+946.231.172.7
+
+Massnahmen gegenüber Syrien
+
+Name
+(und ggf. Aliasname)
+
+69. Nazih
+
+70. Kifah Moulhem
+
+71. Wajih Mahmud
+
+72. Bassam Sabbagh
+
+73. Tala Mustafa Tlass
+
+74. Fu'ad Tawil
+
+Angaben zur Identität (Geburtsdatum und -ort, Reisepass-Nr./
+Personalausweis-Nr.)
+
+Funktion bzw. Gründe
+
+Generalmajor. Stellvertretender
+Leiter der Direktion für allgemeines Nachrichtenwesen. Verantwortlich für die Anwendung von
+Gewalt in ganz Syrien und für
+Einschüchterung und Folter von
+Demonstranten.
+Bataillonskommandeur in der
+4. Division. Verantwortlich für die
+gewaltsamen Repressionen gegen
+die Zivilbevölkerung in Deïr elZor.
+Generalmajor. Kommandeur der
+18. Panzerdivision. Verantwortlich
+für die Gewalt gegen Demonstranten in Homs.
+geboren am 24. August
+Leitet die Kanzlei Sabbagh et
+1959 in Damaskus.
+Associés (Damaskus), Mitglied der
+Adresse: Kasaa, rue Anwar Anwaltschaft von Paris. Rechtsberater, Finanzier und Beauftragter
+al Attar, al-Midanivon Rami Makhlouf und Khaldoun
+Gebäude, Damaskus.
+Makhlouf. Teilhaber von Bachar
+Syrischer Reisepass Nr.
+al-Assad bei der Finanzierung eines
+004326765, ausgestellt am Immobilienprojekts in Latakia.
+2.11.2008, gültig bis
+Unterstützt das Regime finanziell.
+November 2014.
+Generalleutnant. Stellvertretender
+Generalstabschef (Logistik and
+Versorgung). Verantwortlich für
+die Anwendung von Gewalt gegen
+Demonstranten in ganz Syrien.
+Generalmajor. Stellvertretender
+Leiter des Nachrichtendienstes der
+syrischen Luftstreitkräfte. Verantwortlich für die Anwendung von
+Gewalt in ganz Syrien und für
+Einschüchterung und Folter von
+Demonstranten.
+
+17
+
+946.231.172.7
+
+Aussenhandel
 
 B. Unternehmen und Organisationen
 Name
@@ -1141,27 +1313,6 @@ E-Mail:
 info@hamshointl.com;
 hamshogroup@yahoo.com
 
-Gründe
-
-Kontrolliert von Rami Makhlouf;
-finanziert das Regime.
-Kontrolliert von Rami Makhlouf;
-finanziert das Regime.
-
-Kontrolliert von Mohamed
-Hamcho bzw. Hamsho;
-finanziert das Regime.
-
-15
-
-946.231.172.7
-
-Name
-
-Aussenhandel
-
-Adresse
-
 4.
 
 Military Housing
@@ -1188,39 +1339,18 @@ IRGC (alias QudsEinheit)
 8.
 9.
 
-10. Mada Transport
-
-11. Cham Investment
-Group
-
-12. Real Estate Bank
-
-16
-
-Tochterunternehmen der
-Cham – Holding
-(Sehanya daraa Highway,
-PO Box 9525;
-Tel.: (+963) 11 9962
-Tochterunternehmen der
-Cham - Holding
-(Sehanya daraa Highway,
-PO Box 9525;
-Tel.: (+963) 11 9962
-Insurance Bldg. Yousef
-Al-azmeh sqr., Damaskus,
-P.O.Box: 2337 Damaskus,
-Arabische Republik
-Syrien.
-Tel.: (+963) 11 2456777
-und 2218602;
-Fax: (+963) 11 2237938
-und 2211186;
-E-Mail-Adresse der Bank
-Publicrelations@reb.sy;
-Website: www.reb.sy
+18
 
 Gründe
+
+Kontrolliert von Rami Makhlouf;
+finanziert das Regime.
+Kontrolliert von Rami Makhlouf;
+finanziert das Regime.
+
+Kontrolliert von Mohamed
+Hamcho bzw. Hamsho;
+finanziert das Regime.
 
 Unternehmen für öffentliche
 Arbeiten, kontrolliert von Riyad
@@ -1249,15 +1379,6 @@ technische Hilfe, Ausrüstung und
 Unterstützung für die Repression
 gegen die zivile Protestbewegung
 bereitgestellt.
-Wirtschaftliche Einheit, die das
-Regime finanziert.
-
-Wirtschaftliche Einheit, die das
-Regime finanziert.
-
-Im staatlichen Eigentum stehende
-Bank, die das Regime finanziell
-unterstützt.
 
 946.231.172.7
 
@@ -1265,12 +1386,37 @@ Massnahmen gegenüber Syrien
 
 Name
 
-13. Addounia TV (alias
-Dounia TV)
+10. Mada Transport
 
 Adresse
 
-Tel.: (+963) 11 5667274,
+Tochterunternehmen der
+Cham – Holding
+(Sehanya daraa Highway,
+PO Box 9525;
+Tel.: (+963) 11 9962
+11. Cham Investment
+Tochterunternehmen der
+Group
+Cham - Holding
+(Sehanya daraa Highway,
+PO Box 9525;
+Tel.: (+963) 11 9962
+12. Real Estate Bank
+Insurance Bldg. Yousef
+Al-azmeh sqr., Damaskus,
+P.O.Box: 2337 Damaskus,
+Arabische Republik
+Syrien.
+Tel.: (+963) 11 2456777
+und 2218602;
+Fax: (+963) 11 2237938
+und 2211186;
+E-Mail-Adresse der Bank
+Publicrelations@reb.sy;
+Website: www.reb.sy
+13. Addounia TV (alias Tel.: (+963) 11 5667274,
+Dounia TV)
 (+963) 11 5667271;
 Fax: (+963) 11 5667272;
 Website:
@@ -1300,32 +1446,18 @@ way, Damaskus, Syrien;
 Tel.: (+963) 11 6858111;
 Mobiltel.:
 (+963) 933 240231
-17. Souruh Company
-Anschrift: Adra Free Zone
-(alias Soroh Al
-Area Damaskus, Syrien;
-Cham Company)
-Tel.: (+963) 11 5327266;
-Mobiltel:
-(+963) 933 526812,
-(+963) 932 878282;
-Fax: (+963) 11 5316396;
-E-Mail:
-sorohco@gmail.com;
-Website:
-http://sites.google.com/
-site/sorohco
-18. Syriatel
-Thawra Street,
-Ste Building 6. Etage,
-P.O. Box 2900;
-Tel.: (+963) 11 6126270;
-Fax: (+963) 11 23739719
-E-Mail:
-info@syriatel.com.sy;
-Website: http://syriatel.sy/
 
 Gründe
+
+Wirtschaftliche Einheit, die das
+Regime finanziert.
+
+Wirtschaftliche Einheit, die das
+Regime finanziert.
+
+Im staatlichen Eigentum stehende
+Bank, die das Regime finanziell
+unterstützt.
 
 Aufstachelung zur Gewalt gegen
 die Zivilbevölkerung in Syrien.
@@ -1340,6 +1472,68 @@ das Militär.
 
 Bau von Kasernen, Grenzposten
 und anderen Gebäuden für militärische Zwecke.
+
+19
+
+946.231.172.7
+
+Name
+
+17. Souruh Company
+(alias Soroh Al
+Cham Company)
+
+18. Syriatel
+
+19. Commercial Bank
+of Syria
+
+20
+
+Aussenhandel
+
+Adresse
+
+Gründe
+
+Anschrift: Adra Free Zone
+Area Damaskus, Syrien;
+Tel.: (+963) 11 5327266;
+Mobiltel:
+(+963) 933 526812,
+(+963) 932 878282;
+Fax: (+963) 11 5316396;
+E-Mail:
+sorohco@gmail.com;
+Website:
+http://sites.google.com/
+site/sorohco
+Thawra Street,
+Ste Building 6. Etage,
+P.O. Box 2900;
+Tel.: (+963) 11 6126270;
+Fax: (+963) 11 23739719
+E-Mail:
+info@syriatel.com.sy;
+Website: http://syriatel.sy/
+Zweigstelle Damaskus,
+Postfach 2231, Moawiya
+St., Damaskus, Syrien;
+Postfach 933, Yousef
+Azmeh Square, Damaskus,
+Syrien;
+Zweigstelle Aleppo,
+Postfach 2, Kastel Hajjarin
+St., Aleppo, Syrien;
+SWIFT/BIC CMSY
+SYDA;
+Alle Filialen weltweit;Website:
+http://cbs-bank.sy/Enindex.php;
+Tel.: (+963) 11 2218890;
+Fax: (+963) 11 2216975
+Geschäftsleitung:
+dir.cbs@mail.sy
+
 Investitionen in örtliche Rüstungsprojekte, Herstellung von Waffenteilen und dazugehörigen Erzeugnissen; zu 100 % im Eigentum von
 Rami Makhlouf.
 
@@ -1349,12 +1543,13 @@ finanziell: zahlt im Rahmen seines
 Lizenzvertrags 50 % seines
 Gewinns an die Regierung.
 
-17
+Im staatlichen Eigentum stehende
+Bank, die das Regime finanziell
+unterstützt.
+
+Massnahmen gegenüber Syrien
 
 946.231.172.7
-
-Aussenhandel
-
 Anhang 318
 (Art. 1a Abs. 1)
 
@@ -1371,12 +1566,8 @@ Erdöle oder Öle aus bituminösen Mineralien, roh
 
 Erdöle oder Öle aus bituminösen Mineralien, andere als rohe Öle;
 anderweit weder genannte noch inbegriffene Zubereitungen mit
-einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen Mineralien von 70 % oder mehr, in denen diese Öle den wesentlichen
-Bestandteil bilden; Ölabfälle
-
-2711
-
-Erdgas und andere gasförmige Kohlenwasserstoffe
+einem Gewichtsanteil an Erdölen oder Ölen aus bituminösen
+Mineralien von 70 % oder mehr, in denen diese Öle den wesentlichen Bestandteil bilden; Ölabfälle
 
 2712
 
@@ -1397,12 +1588,17 @@ Asphaltite und Asphaltgesteine
 2715.0000
 
 Bituminöse Mischungen auf der Grundlage von Naturasphalt oder
-Naturbitumen, Bitumen aus Erdöl, Mineralteer oder Mineralteerpech
-(z.B. Asphaltmastix, Verschnittbitumen)
+Naturbitumen, Bitumen aus Erdöl, Mineralteer oder Mineralteerpech (z. B. Asphaltmastix, Verschnittbitumen)
 
 18
 
-18
+Eingefügt durch Ziff. III der V vom 23. Sept. 2011 (AS 2011 4483). Fassung gemäss
+Ziff. I der V des EVD vom 7. Dez. 2011, in Kraft seit 9. Dez. 2011 (AS 2011 6269).
 
-Eingefügt durch Ziff. III der V vom 23. Sept. 2011, in Kraft seit 24. Sept. 2011
-(AS 2011 4483).
+21
+
+946.231.172.7
+
+22
+
+Aussenhandel
