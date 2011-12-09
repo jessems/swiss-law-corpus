@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.1"
 title: "Gesetz über die Organisation der Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2011-06-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/161.1/versions/479/show_as_json"
+version: "2011-12-10"
+source: "https://bgs.zg.ch/api/de/texts_of_law/161.1/versions/870/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20357"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Zivil- und Strafrechtspflege
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 26. August 2010 (Stand 1. Juni 2011)
+Vom 26. August 2010 (Stand 10. Dezember 2011)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -1081,7 +1081,7 @@ beschliesst:
 
 ###### § 102
 
-<sup>1</sup> Die StPO findet auf die Verfolgung von Straftaten des Übertretungsstrafrechts Anwendung, das Behörden des Kantons Zug in Anwendung von Art. 335 StGB erlassen haben, insbesondere auf das Polizeistrafgesetz[^23]. Vorbehalten bleiben die Bestimmungen über das Ordnungsbussenverfahren.
+<sup>1</sup> Die StPO findet auf die Verfolgung von Straftaten des Übertretungsstrafrechts Anwendung, das Behörden des Kantons Zug in Anwendung von Art.335 StGB erlassen haben, insbesondere auf das Polizeistrafgesetz[^23]. Vorbehalten bleiben besondere Bestimmungen, insbesondere die Bestimmungen über das Ordnungsbussenverfahren. \*
 
 ## 7.2. Ermächtigung zur Strafverfolgung
 
@@ -1307,6 +1307,7 @@ GS 30, 619
 | 24.02.2011 | 01.06.2011 | § 33 Abs. 2 | eingefügt | GS 31, 131 |
 | 24.02.2011 | 01.06.2011 | § 119a | eingefügt | GS 31, 131 |
 | 24.02.2011 | 01.06.2011 | § 123 Abs. 1 | geändert | GS 31, 131 |
+| 23.09.2011 | 10.12.2011 | § 102 Abs. 1 | geändert | GS 31, 334 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1314,6 +1315,7 @@ GS 30, 619
 |---|---|---|---|---|
 | Erlass | 26.08.2010 | 01.01.2011 | Erstfassung | GS 30, 619 |
 | § 33 Abs. 2 | 24.02.2011 | 01.06.2011 | eingefügt | GS 31, 131 |
+| § 102 Abs. 1 | 23.09.2011 | 10.12.2011 | geändert | GS 31, 334 |
 | § 119a | 24.02.2011 | 01.06.2011 | eingefügt | GS 31, 131 |
 | § 123 Abs. 1 | 24.02.2011 | 01.06.2011 | geändert | GS 31, 131 |
 
