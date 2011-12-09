@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "311.1"
 title: "Polizeistrafgesetz"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/311.1/versions/122/show_as_json"
+version: "2011-12-10"
+source: "https://bgs.zg.ch/api/de/texts_of_law/311.1/versions/918/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19768"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Polizeistrafgesetz
 
-Vom 26. Februar 1981 (Stand 1. Januar 2008)
+Vom 26. Februar 1981 (Stand 10. Dezember 2011)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -163,6 +163,14 @@ wird mit Busse bestraft.
 
 wird mit Busse bestraft.
 
+###### § 22a \* Vermummungsverbot
+
+<sup>1</sup> Wer sich bei bewilligungspflichtigen Versammlungen, Veranstaltungen, Demonstrationen oder sonstigen Menschenansammlungen auf öffentlichem oder privatem Grund unkenntlich macht, wird mit Busse bestraft.
+
+<sup>2</sup> Die Polizei kann Ausnahmen bewilligen, wenn achtenswerte Gründe es rechtfertigen, sich unkenntlich zu machen. Fasnacht und andere traditionelle Veranstaltungen fallen nicht unter das Vermummungsverbot.
+
+<sup>3</sup> Die Polizei darf im Einzelfall ereignisbezogen von der Durchsetzung des Verbots absehen, wenn dies zur Verhinderung einer Eskalation geboten ist.
+
 ###### § 23 Falscher Alarm
 
 <sup>1</sup> Wer die Bevölkerung oder eine Menschenmenge durch falschen Alarm oder falsche Nachrichten erschreckt oder beunruhigt,
@@ -307,6 +315,7 @@ GS 22, 29
 | 30.11.2006 | 01.01.2008 | § 16 | aufgehoben | GS 29, 11 |
 | 30.11.2006 | 01.01.2008 | § 36 | aufgehoben | GS 29, 11 |
 | 30.11.2006 | 01.01.2008 | § 37 | aufgehoben | GS 29, 11 |
+| 29.09.2011 | 10.12.2011 | § 22a | eingefügt | GS 31, 333 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -317,6 +326,7 @@ GS 22, 29
 | § 5 Abs. 1 | 22.12.2005 | 01.01.2007 | geändert | GS 28, 635 |
 | § 7 | 22.12.2005 | 01.01.2007 | aufgehoben | GS 28, 635 |
 | § 16 | 30.11.2006 | 01.01.2008 | aufgehoben | GS 29, 11 |
+| § 22a | 29.09.2011 | 10.12.2011 | eingefügt | GS 31, 333 |
 | § 36 | 30.11.2006 | 01.01.2008 | aufgehoben | GS 29, 11 |
 | § 37 | 30.11.2006 | 01.01.2008 | aufgehoben | GS 29, 11 |
 | § 39 | 22.12.2005 | 01.01.2007 | aufgehoben | GS 28, 635 |
