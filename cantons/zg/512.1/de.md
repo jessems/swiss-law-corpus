@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "512.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2011-06-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/512.1/versions/171/show_as_json"
+version: "2011-12-10"
+source: "https://bgs.zg.ch/api/de/texts_of_law/512.1/versions/721/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19802"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Polizeigesetz
 
-Vom 30. November 2006 (Stand 1. Juni 2011)
+Vom 30. November 2006 (Stand 10. Dezember 2011)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -118,6 +118,24 @@ beschliesst:
 
 <sup>3</sup> Für die erfolgreiche Mitwirkung Privater bei der Personennachforschung kann die Polizei eine Belohnung aussetzen. Über den Betrag und dessen Verteilung entscheidet die Sicherheitsdirektion in Absprache mit der Finanzdirektion.
 
+###### § 10a \* Verdeckte Vorermittlung, verdeckte Registrierung
+
+<sup>1</sup> Die Polizeikommandantin oder der Polizeikommandant kann zur Erkennung und Verhinderung von Straftaten an allgemein zugänglichen Orten, insbesondere auch in öffentlichen elektronischen Datennetzen (Internet), eine verdeckte Vorermittlung anordnen, wenn
+
+- a) aufgrund hinreichender Anhaltspunkte anzunehmen ist, dass eine Straftat voraussichtlich begangen werden soll und
+- b) die besondere Schwere der in Betracht fallenden Straftat die verdeckte Vorermittlung rechtfertigt und
+- c) andere Massnahmen aussichtslos wären.
+
+<sup>2</sup> Als verdeckt Vorermittelnde können Angehörige eines schweizerischen oder ausländischen Polizeikorps eingesetzt werden oder Personen, die vorübergehend mit polizeilichen Aufgaben beauftragt werden.
+
+<sup>3</sup> Die Polizei kann die verdeckt Vorermittelnden mit einer Legende ausstatten, die ihnen eine Identität verleiht, die von der wahren Identität abweicht. Sie kann ihnen im Falle der Befragung als Auskunftsperson oder Zeugin oder Zeuge im Strafverfahren Anonymität zusichern.
+
+<sup>4</sup> Der Einsatz von verdeckt Vorermittelnden bedarf der vorgängigen Genehmigung durch das Zwangsmassnahmengericht.
+
+<sup>5</sup> Im Übrigen gelten die Art. 287 bis Art. 295 und Art. 297 bis Art. 298 der Schweizerischen Strafprozessordnung (StPO)[^2] sinngemäss. Die Weiterverfolgung von Zufallsfunden bedarf der erneuten Genehmigung des Zwangsmassnahmengerichts.
+
+<sup>6</sup> Die Polizei kann zur Abwehr von Gefahren für die öffentliche Sicherheit Personen, Fahrzeuge, Wasserfahrzeuge, Luftfahrzeuge und Container zur verdeckten Registrierung im Schengener Informationssystem ausschreiben lassen.
+
 ###### § 11 Personenkontrolle
 
 <sup>1</sup> Die Polizei kann eine Person kontrollieren, um
@@ -165,13 +183,25 @@ beschliesst:
 
 ###### § 16 Wegweisung, Fernhaltung
 
-<sup>1</sup> Die Polizei kann eine Person ereignisbezogen von einem Ort wegweisen, fernhalten oder ihr die Rückkehr verbieten, wenn
+<sup>1</sup> Die Polizei kann eine Person bis längstens 72 Stunden von einem bestimmten Ort wegweisen und/oder fernhalten, wenn \*
 
-- a) diese Person ernsthaft und unmittelbar gefährdet ist;
-- b) begründeter Verdacht besteht, sie werde eine andere Person ernsthaft gefährden;
-- c) sie Einsätze zur Wiederherstellung oder Aufrechterhaltung der öffentlichen Sicherheit und Ordnung insbesondere durch die Polizei, Kräfte des Bevölkerungsschutzes oder der Rettungsdienste behindert, stört oder sich in solche Einsätze einmischt;
-- d) sie die Polizei an der Durchsetzung vollstreckbarer Entscheide hindert, stört oder sich einmischt;
-- e) sie die Erfüllung polizeilicher Aufgaben zu vereiteln versucht.
+- a) \* sie selbst ernsthaft und unmittelbar gefährdet ist;
+- b) \* begründeter Verdacht besteht, sie werde die öffentliche Sicherheit und Ordnung ernsthaft und unmittelbar gefährden oder stören oder durch ihr Verhalten die unmittelbare Gefahr einer gewalttätigen Auseinandersetzung schaffen;
+- c) \* sie Dritte ernsthaft belästigt, gefährdet oder Dritten mit einer ernsthaften Gefährdung droht;
+- d) \* sie Einsätze zur Wiederherstellung oder Aufrechterhaltung der öffentlichen Sicherheit und Ordnung insbesondere durch die Polizei, Kräfte des Bevölkerungsschutzes oder der Rettungsdienste behindert, stört oder sich in solche Einsätze einmischt;
+- e) \* sie die Polizei an der Durchsetzung vollstreckbarer Entscheide hindert, stört oder sich einmischt;
+- f) \* sie die Erfüllung polizeilicher Aufgaben zu vereiteln versucht.
+
+<sup>2</sup> Die Polizei ordnet die Wegweisung und/oder Fernhaltung mündlich an. Sie informiert die betroffene Person über \*
+
+- a) die Gründe und die Dauer der Massnahme;
+- b) den räumlichen Bereich, für den die Fernhaltung gilt;
+- c) die Folgen bei Missachtung der Massnahme;
+- d) das Rechtsmittel.
+
+Die betroffene Person kann von der Polizei formlos innert fünf Tagen seit der mündlichen Wegweisung und/oder Fernhaltung eine schriftliche Verfügung verlangen.
+
+<sup>3</sup> In besonderen Fällen, insbesondere wenn eine Person schon wiederholt von einem Ort weggewiesen oder ferngehalten werden musste, Dritte in ihrer körperlichen Integrität verletzt, gefährliche Gegenstände oder Waffen mit sich führt oder an einer gewalttätigen Auseinandersetzung aktiv teilnimmt, kann die Polizei die Fernhaltung für längstens 30 Tage anordnen. In diesen Fällen verfügt sie die Massnahme schriftlich. Dabei sind insbesondere der Ort, von welchem die Person weggewiesen und/oder ferngehalten wird, die Dauer und die Gründe der Wegweisung und/oder Fernhaltung anzugeben. \*
 
 ### 2.2.2. Ergänzende Bestimmungen zum Schutz vor häuslicher Gewalt
 
@@ -407,6 +437,8 @@ beschliesst:
 
 <sup>3</sup> Die vom Staatsarchiv als nicht archivwürdig bezeichneten Daten vernichtet die Polizei unverzüglich.
 
+<sup>4</sup> Aufzeichnungsmaterial aus verdeckten Vorermittlungen vernichtet die Polizei spätestens nach 100 Tagen, sofern sie nicht in einem eingeleiteten Strafverfahren weiterverwendet werden. \*
+
 ###### § 44 Personenbezogener Informationsbericht
 
 <sup>1</sup> Die Polizei erstellt für die Verwaltungs- und für die Strafverfolgungsbehörden sowie für zivile und militärische Stellen auf deren Gesuch hin personenbezogene Informationsberichte, sofern
@@ -425,21 +457,21 @@ beschliesst:
 
 ###### § 45 Rechtspflege
 
-<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^2].
+<sup>1</sup> Die Rechtspflege richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^3].
 
-<sup>2</sup> Beschwerden gegen Verfügungen betreffend Wegweisung, Rückkehrverbot und Kontaktsperre (§ 17) sowie Verfügungen betreffend Sicherstellung (§ 27 Abs. 2) haben keine aufschiebende Wirkung, soweit dies nicht durch die Präsidentin oder den Präsidenten der Beschwerdeinstanz von Amtes wegen oder auf Gesuch hin erteilt wird.
+<sup>2</sup> Beschwerden gegen Verfügungen betreffend Wegweisung und/oder Fernhaltung (§ 16), Wegweisung, Rückkehrverbot und Kontaktsperre (§ 17) sowie Verfügungen betreffend Sicherstellung (§ 27 Abs. 2) haben keine aufschiebende Wirkung, soweit dies nicht durch die Präsidentin oder den Präsidenten der Beschwerdeinstanz von Amtes wegen oder auf Gesuch hin erteilt wird. \*
 
 # 5. Schlussbestimmungen
 
 ###### § 46 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Bestimmungen aufgehoben, namentlich § 1 des Gesetzes über die Kantonspolizei vom 31. Oktober 1966[^3] sowie das Gesetz über das Strafregister, die Strafkontrolle und die Erteilung von Leumundsauskünften vom 27. Oktober 1988[^4].
+<sup>1</sup> Mit dem Inkrafttreten dieses Gesetzes werden alle widersprechenden Bestimmungen aufgehoben, namentlich § 1 des Gesetzes über die Kantonspolizei vom 31. Oktober 1966[^4] sowie das Gesetz über das Strafregister, die Strafkontrolle und die Erteilung von Leumundsauskünften vom 27. Oktober 1988[^5].
 
-###### § 47 Änderung bisherigen Rechts[^5]
+###### § 47 Änderung bisherigen Rechts[^6]
 
 ###### § 48 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten[^6].
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten[^7].
 
 GS 29, 11
 
@@ -451,6 +483,18 @@ GS 29, 11
 | 24.02.2011 | 01.06.2011 | § 1 Abs. 3 | geändert | GS 31, 131 |
 | 24.02.2011 | 01.06.2011 | § 1 Abs. 3, a) | eingefügt | GS 31, 131 |
 | 24.02.2011 | 01.06.2011 | § 1 Abs. 3, b) | eingefügt | GS 31, 131 |
+| 07.07.2011 | 07.09.2011 | § 10a | eingefügt | GS 31, 249 |
+| 07.07.2011 | 07.09.2011 | § 43 Abs. 4 | eingefügt | GS 31, 249 |
+| 29.09.2011 | 10.12.2011 | § 16 Abs. 1 | geändert | GS 31, 329 |
+| 29.09.2011 | 10.12.2011 | § 16 Abs. 1, a) | geändert | GS 31, 329 |
+| 29.09.2011 | 10.12.2011 | § 16 Abs. 1, b) | geändert | GS 31, 329 |
+| 29.09.2011 | 10.12.2011 | § 16 Abs. 1, c) | geändert | GS 31, 329 |
+| 29.09.2011 | 10.12.2011 | § 16 Abs. 1, d) | geändert | GS 31, 329 |
+| 29.09.2011 | 10.12.2011 | § 16 Abs. 1, e) | geändert | GS 31, 329 |
+| 29.09.2011 | 10.12.2011 | § 16 Abs. 1, f) | eingefügt | GS 31, 329 |
+| 29.09.2011 | 10.12.2011 | § 16 Abs. 2 | eingefügt | GS 31, 329 |
+| 29.09.2011 | 10.12.2011 | § 16 Abs. 3 | eingefügt | GS 31, 329 |
+| 29.09.2011 | 10.12.2011 | § 45 Abs. 2 | geändert | GS 31, 329 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -460,10 +504,23 @@ GS 29, 11
 | § 1 Abs. 3 | 24.02.2011 | 01.06.2011 | geändert | GS 31, 131 |
 | § 1 Abs. 3, a) | 24.02.2011 | 01.06.2011 | eingefügt | GS 31, 131 |
 | § 1 Abs. 3, b) | 24.02.2011 | 01.06.2011 | eingefügt | GS 31, 131 |
+| § 10a | 07.07.2011 | 07.09.2011 | eingefügt | GS 31, 249 |
+| § 16 Abs. 1 | 29.09.2011 | 10.12.2011 | geändert | GS 31, 329 |
+| § 16 Abs. 1, a) | 29.09.2011 | 10.12.2011 | geändert | GS 31, 329 |
+| § 16 Abs. 1, b) | 29.09.2011 | 10.12.2011 | geändert | GS 31, 329 |
+| § 16 Abs. 1, c) | 29.09.2011 | 10.12.2011 | geändert | GS 31, 329 |
+| § 16 Abs. 1, d) | 29.09.2011 | 10.12.2011 | geändert | GS 31, 329 |
+| § 16 Abs. 1, e) | 29.09.2011 | 10.12.2011 | geändert | GS 31, 329 |
+| § 16 Abs. 1, f) | 29.09.2011 | 10.12.2011 | eingefügt | GS 31, 329 |
+| § 16 Abs. 2 | 29.09.2011 | 10.12.2011 | eingefügt | GS 31, 329 |
+| § 16 Abs. 3 | 29.09.2011 | 10.12.2011 | eingefügt | GS 31, 329 |
+| § 43 Abs. 4 | 07.07.2011 | 07.09.2011 | eingefügt | GS 31, 249 |
+| § 45 Abs. 2 | 29.09.2011 | 10.12.2011 | geändert | GS 31, 329 |
 
 [^1]: BGS 111.1
-[^2]: BGS 162.1
-[^3]: GS 19, 233
-[^4]: GS 23, 239
-[^5]: Die Änderungen werden hier nicht abgedruckt. Sie sind bei den entsprechenden Erlassen publiziert.
-[^6]: Inkrafttreten am 1. Jan. 2008.
+[^2]: SR 312.0
+[^3]: BGS 162.1
+[^4]: GS 19, 233
+[^5]: GS 23, 239
+[^6]: Die Änderungen werden hier nicht abgedruckt. Sie sind bei den entsprechenden Erlassen publiziert.
+[^7]: Inkrafttreten am 1. Jan. 2008.
