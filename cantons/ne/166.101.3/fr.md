@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "166.101.3"
 title: "Règlement organique du Conseil notarial"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54201/fr"
+version: "2011-12-14"
+source: "https://www.lexfind.ch/tolv/54203/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10190"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 organique du Conseil notarial
 
 Etat au
-24 mai 2006
+14 décembre 2011
 
 Le Conseil notarial,
 vu l'article 2 du règlement d'exécution de la loi sur le notariat, du 22 décembre
@@ -226,6 +226,18 @@ inspection
 
 Il peut lui transmettre le rapport d'inspection, avec ou sans recommandations.
 
+Frais
+
+Art. 21a3) 1Les frais découlant de l'inspection des activités notariales sont à la
+charge du notaire.
+2
+
+Ces frais s'élèvent forfaitairement à 200 francs par inspection.
+
+3
+
+Ils sont exclusivement affectés aux dépenses engagées par le Conseil.
+
 CHAPITRE 3
 Contrôle financier (art. 22 LN)
 Organisation
@@ -271,6 +283,14 @@ Le but du contrôle est de déterminer:
 
 La solvabilité du notaire est appréciée globalement, en tenant compte de sa
 situation privée.
+3)
+
+Introduit par A du 14 décembre 2011 (FO 2011 N° 50), approuvé par A du Conseil d'Etat du
+14 décembre 2011 (FO 2011 N° 50)
+
+3
+
+166.101.3
 Comptabilité et
 inventaire
 
@@ -283,9 +303,6 @@ activités.
 
 Le notaire dresse, mensuellement, la balance de ses comptes.
 
-3
-
-166.101.3
 3
 
 Tous biens, documents, titres et valeurs quelconques confiés au notaire et qui
@@ -352,6 +369,10 @@ douteuse, ou qu'il n'est pas en mesure de restituer promptement les dépôts qui
 lui ont été confiés, ou encore qu'il a placé les fonds de ses clients dans une
 affaire qu'il domine juridiquement ou économiquement, le Conseil, après avoir
 entendu l'intéressé, prend sans tarder toutes mesures adéquates.
+
+4
+
+166.101.3
 Conservation
 
 Art. 33 Le rapport de contrôle est conservé durant 10 ans auprès du Conseil.
@@ -361,20 +382,21 @@ Frais
 Art. 34 Les frais découlant du contrôle financier sont à la charge du notaire
 contrôlé.
 
-4
-
-166.101.3
 CHAPITRE 4
 Dispositions finales
 Entrée en vigueur
 
 Art. 35 Le présent règlement organique entre en vigueur dès son approbation
 par le Conseil d'Etat.
-Règlement approuvé par arrêté du Conseil d'Etat, du 10 février 19993), entré
+Règlement approuvé par arrêté du Conseil d'Etat, du 10 février 19994), entré
 en vigueur le même jour.
+Dans sa teneur du 14 décembre 2011, les modifications ont été approuvées
+par arrêté du Conseil d'Etat, du 14 décembre 20115).
 
-3)
+4)
+5)
 
 FO 1999 N° 13
+FO 2011 N° 50
 
 5
