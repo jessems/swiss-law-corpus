@@ -4,8 +4,8 @@ sr: "819.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/310"
 title: "Ordonnance du 23 juin 1999 sur la sécurité des ascenseurs (Ordonnance sur les ascenseurs)"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/310/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-310-20100701-fr-pdf-a.pdf"
+version: "2011-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/310/20111215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-310-20111215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sur la sécurité des ascenseurs
 819.13
 
 (Ordonnance sur les ascenseurs)1
-du 23 juin 1999 (Etat le 1er juillet 2010)
+du 23 juin 1999 (Etat le 15 décembre 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 4, al. 1, de la loi du 12 juin 2009 sur la sécurité des produits (LSPro)2,
@@ -671,42 +671,39 @@ Généralités
 1.1
 
 Lorsque le risque correspondant existe et qu’il n’est pas traité dans la présente annexe, les exigences essentielles de santé et de sécurité conformément
-à l’annexe I de la directive 2006/42/CE26 du Parlement européen et du
-Conseil relative aux machines s’appliquent. Les exigences essentielles
-conformément à l’annexe I ch. 1.1.2 de la directive relative aux machines
-s’appliquent en tout cas.
-
-25
-
-26
-
-Mise à jour selon le ch. II de l’O du 17 août 2005 (RO 2005 4265), le ch. 2 de
-l’annexe 2 à l’O du 2 avril 2008 sur les machines (RO 2008 1785) et le ch. II 7 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des produits, en vigueur depuis le 1er juillet 2010
-(RO 2010 2583).
-Directive 2006/42/CE du Parlement européen et du Conseil du 17 mai 2006 relative aux
-machines et modifiant la directive 95/16/CE (refonte), JO L 157 du 9.6.2006, p. 24,
-rectifié par JO L 76 du 16.3.2007, p. 35; rectifié la dernière fois par le règlement (CE)
-no 596/2009, JO L 188 du 18.7.2009, p.14.
-
-11
-
-819.13
+à l’annexe I de la directive 2006/42/CE26 (directive UE relative aux machines) s’appliquent. L’exigence essentielle conformément à l’annexe I,
+ch. 1.1.2, de la directive UE relative aux machines s’applique en tout cas.
 
 1.2
-
-Lutte contre les accidents
 
 Habitacle
 L’habitacle de chaque ascenseur doit être une cabine. Cette cabine doit être
 conçue et construite pour offrir l’espace et la résistance correspondant au
 nombre maximal de personnes et à la charge nominale de l’ascenseur fixés
 par l’installateur.
+
+25
+
+26
+
+Mise à jour selon le ch. II de l’O du 17 août 2005 (RO 2005 4265), le ch. 2 de
+l’annexe 2 à l’O du 2 avril 2008 sur les machines (RO 2008 1785), le ch. II 7 de l'annexe
+4 à l'O du 19 mai 2010 sur la sécurité des produits (RO 2010 2583) et le ch. III de l’O du
+20 avril 2011, en vigueur depuis le 15 déc. 2011 (RO 2011 1755).
+Directive 2006/42/CE du Parlement européen et du Conseil du 17 mai 2006 relative aux
+machines et modifiant la directive 95/16/CE (refonte), JO L 157 du 9.6.2006, p. 24, modifiée en dernier lieu par la directive 2009/127/CE, JO L 310 du 25.11.2009, p. 29.
+
+11
+
+819.13
+
+Lutte contre les accidents
+
 Lorsque l’ascenseur est destiné au transport de personnes et que ses
 dimensions le permettent, la cabine doit être conçue et construite de façon à
 ne pas entraver ou empêcher, par ses caractéristiques structurelles, l’accès et
 l’usage par des personnes handicapées, et à permettre tous les aménagements
 appropriés destinés à leur en faciliter l’usage.
-
 1.3
 
 Moyens de suspension et moyens de supportage
@@ -762,12 +759,6 @@ L’installateur de l’ascenseur doit prévoir que la machine et des dispositif
 associés d’un ascenseur ne sont pas accessibles, sauf pour la maintenance et
 les cas d’urgence.
 
-12
-
-Sécurité des ascenseurs
-
-819.13
-
 1.6
 
 Organes de commande
@@ -780,6 +771,12 @@ façon appropriée.
 1.6.2
 
 La fonction des organes de commande doit être clairement marquée.
+
+12
+
+Sécurité des ascenseurs
+
+819.13
 
 1.6.3
 
@@ -829,16 +826,15 @@ normal:
 – un mouvement commandé ou non de la cabine si toutes les portes palières ne sont pas fermées et verrouillées,
 – l’ouverture d’une porte palière si la cabine n’est pas à l’arrêt et si elle
 n’est pas à un palier prévu à cet effet.
+Cependant, tous les mouvements de remise au niveau du palier, les portes
+étant ouvertes, sont admis dans des zones définies, à condition que la vitesse
+de remise à niveau soit maîtrisée.
 
 13
 
 819.13
 
 Lutte contre les accidents
-
-Cependant, tous les mouvements de remise au niveau du palier, les portes
-étant ouvertes, sont admis dans des zones définies, à condition que la vitesse
-de remise à niveau soit maîtrisée.
 
 3
 
@@ -894,12 +890,6 @@ Lorsqu’elles sont motorisées, les portes palières, les portes de cabines ou
 l’ensemble de ces deux portes doivent être équipées d’un dispositif évitant
 les risques d’écrasement lors de leurs mouvements.
 
-14
-
-Sécurité des ascenseurs
-
-819.13
-
 4.2
 
 Les portes palières, lorsqu’elles doivent contribuer à la protection du
@@ -907,6 +897,12 @@ bâtiment contre l’incendie, y compris celles incluant des parties vitrées,
 doivent présenter une résistance au feu adéquate, caractérisée par leur
 intégrité et leurs propriétés relatives à l’isolation (non-propagation de la
 flamme) et à la transmission de la chaleur (radiation thermique).
+
+14
+
+Sécurité des ascenseurs
+
+819.13
 
 4.3
 
@@ -962,10 +958,14 @@ Marquage
 
 5.1
 
-En plus des indications minimales requises pour toute machine, conformément au point 1.7.3 de l’annexe I de la directive 2006/42/CE relative aux
-machines27, chaque cabine doit comporter une plaque bien visible indiquant
-clairement la charge nominale en kilogrammes et le nombre maximal de
-personnes autorisées à y prendre place.
+En plus des indications minimales requises pour toute machine, conformément au point 1.7.3 de l’annexe I de la directive UE relative aux machines27,
+chaque cabine doit comporter une plaque bien visible indiquant clairement la
+charge nominale en kilogrammes et le nombre maximal de personnes autorisées à y prendre place.
+
+5.2
+
+Si l’appareil est conçu pour que les personnes retenues dans la cabine puissent se libérer sans aide extérieure, les instructions à ce sujet doivent être
+claires et visibles dans la cabine.
 
 27
 
@@ -976,11 +976,6 @@ Voir la note de bas de page sous ch. 1.1.
 819.13
 
 Lutte contre les accidents
-
-5.2
-
-Si l’appareil est conçu pour que les personnes retenues dans la cabine puissent se libérer sans aide extérieure, les instructions à ce sujet doivent être
-claires et visibles dans la cabine.
 
 6
 

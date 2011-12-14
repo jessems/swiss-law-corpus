@@ -4,8 +4,8 @@ sr: "819.13"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/310"
 title: "Ordinanza del 23 giugno 1999 sulla sicurezza degli ascensori (Ordinanza sugli ascensori)"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/310/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-310-20100701-it-pdf-a.pdf"
+version: "2011-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/310/20111215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-310-20111215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulla sicurezza degli ascensori
 819.13
 
 (Ordinanza sugli ascensori)
-del 23 giugno 1999 (Stato 1° luglio 2010)
+del 23 giugno 1999 (Stato 15 dicembre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 4 capoverso 1 della legge federale del 12 giugno 20091
@@ -294,8 +294,8 @@ per gli ascensori:
 1. nome e indirizzo dell’installatore dell’ascensore,
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell'art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta modifica è
-stato tenuto conto in tutto il presente testo.
+dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1). Di detta mod. è tenuto
+conto in tutto il presente testo.
 Abrogati dal n. II 7 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti, con effetto
 dal 1° lug. 2010 (RU 2010 2583).
 
@@ -413,8 +413,8 @@ integrato da un controllo del progetto ove questo non sia interamente conforme a
 
 Abrogato dal n. II 7 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti, con effetto
 dal 1° lug. 2010 (RU 2010 2583).
-Nuova espr. giusta il n. I dell’O del 17 ago. 2005 (RU 2005 4265). Di detta modifica é stato
-tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I dell’O del 17 ago. 2005 (RU 2005 4265). Di detta mod. é tenuto
+conto in tutto il presente testo.
 
 Sicurezza degli ascensori
 
@@ -677,9 +677,9 @@ Considerazioni generali
 
 Allorquando il rischio corrispondente sussiste e non è trattato nel presente
 allegato, si applicano i requisiti essenziali di sicurezza e di tutela della salute
-di cui all’allegato 1 della direttiva 2006/42/CE relativa alle macchine28.
-Il requisito essenziale di cui all’allegato I numero 1.1.2 della direttiva
-2006/42/CE relativa alle macchine è in ogni caso applicabile.
+di cui all’allegato I della direttiva 2006/42/CE28 (direttiva UE relativa alle
+macchine). Il requisito essenziale di cui all’allegato I numero 1.1.2 della
+direttiva UE relativa alle macchine è in ogni caso applicabile.
 
 1.2
 
@@ -694,12 +694,12 @@ dell’ascensore fissati dall’installatore.
 28
 
 Aggiornato dal n. II dell’O del 17 ago. 2005 (RU 2005 4265), dal n. 2 dell’all. 2 dell’O del
-2 apr. 2008 sulle macchine (RU 2008 1785) e dal n. II 7 dell'all. 4 all'O del 19 mag. 2010
-sulla sicurezza dei prodotti, in vigore dal 1° lug. 2010 (RU 2010 2583).
-Direttiva 2006/42/CE del Parlamento europeo e del Consiglio del 17 mag. 2006 relativa alle
-macchine e che modifica la direttiva 95/16/CE (rifusione), GU L 157 del 9.6.2006, pag. 24,
-modificata da GU L 76 del 16.3.2007, pag. 35; modificata da ultimo dal regolamento (CE)
-n. 596/2009, GU L 188 del 18.7.2009, pag. 14.
+2 apr. 2008 sulle macchine (RU 2008 1785), dal n. II 7 dell'all. 4 all'O del 19 mag. 2010
+sulla sicurezza dei prodotti (RU 2010 2583) e dal n. III dell'O del 20 apr. 2011, in vigore dal
+15 dic. 2011 (RU 2011 1755).
+Direttiva 2006/42/CE del Parlamento europeo e del Consiglio, del 17 mag. 2006, relativa
+alle macchine e che modifica la direttiva 95/16/CE (rifusione), GU L 157 del 9.6.2006,
+p. 24; modificata da ultimo dalla direttiva 2009/127/CE, GU L 310 del 25.11.2009, p. 29.
 
 11
 
@@ -958,9 +958,11 @@ Marcatura
 
 5.1
 
-Oltre alle indicazioni minime prescritte per qualsiasi macchina conformemente al numero 1.7.3 dell’allegato I della direttiva 2006/42/CE relativa alle
-macchine29, ogni cabina deve essere dotata di una targa ben visibile nella
-quale siano chiaramente indicati il carico nominale di esercizio in chilogrammi ed il numero massimo di persone che possono prendervi posto.
+Oltre alle indicazioni minime prescritte per qualsiasi macchina conformemente al numero 1.7.3 dell’allegato I della direttiva 2006/42/CE (direttiva UE
+relativa alle macchine)29, ogni cabina deve essere dotata di una targa ben
+visibile nella quale siano chiaramente indicati il carico nominale di esercizio
+in chilogrammi ed il numero massimo di persone che possono prendervi
+posto.
 
 29
 
