@@ -5,17 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/518"
 title: "Ordinanza del 26 settembre 2003 sui rapporti di lavoro del personale del Tribunale penale federale, del Tribunale amministrativo federale e del Tribunale federale dei brevetti (OPersT)"
 short: "OPersT"
 lang: "it"
-version: "2008-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/518/20080215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-518-20080215-it-pdf-a.pdf"
+version: "2011-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/518/20111215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-518-20111215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 172.220.117
 Ordinanza
 sui rapporti di lavoro del personale del Tribunale penale
-federale e del Tribunale amministrativo federale
-(OPersT)1
-del 26 settembre 2003 (Stato 15 febbraio 2008)
+federale, del Tribunale amministrativo federale e del
+Tribunale federale dei brevetti
+(OPersT) 1
+del 26 settembre 2003 (Stato 15 dicembre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 37 della legge del 24 marzo 20002 sul personale federale,
@@ -26,63 +27,69 @@ Oggetto e campo d’applicazione
 
 1 La presente ordinanza disciplina i rapporti di lavoro del personale:
 
-a.
-
-del Tribunale penale federale e del Tribunale amministrativo federale;
-
+a.3 del Tribunale penale federale, del Tribunale amministrativo federale e del
+Tribunale federale dei brevetti;
 b.
 
 delle unità amministrative per cui il Tribunale penale federale è competente
-dal punto di vista amministrativo.3
+dal punto di vista amministrativo.4
 
 2 Nella misura in cui la presente ordinanza non contenga disciplinamenti speciali,
-sono applicabili l’ordinanza del 3 luglio 20014 sul personale federale (OPers), il
+sono applicabili l’ordinanza del 3 luglio 20015 sul personale federale (OPers), il
 diritto esecutivo del Dipartimento federale delle finanze (DFF) relativo all’OPers e
-l’ordinanza del 3 luglio 20015 concernente la protezione dei dati personali nell’Amministrazione federale.
-3 Il Tribunale penale federale e il Tribunale amministrativo federale disciplinano in
+l’ordinanza del 3 luglio 20016 concernente la protezione dei dati personali nell’Amministrazione federale.
+3 Il Tribunale penale federale, il Tribunale amministrativo federale e il Tribunale
 
-un regolamento la competenza interna in materia di decisioni padronali.6
-Art. 27
+federale dei brevetti disciplinano in un regolamento la competenza interna in materia
+di decisioni padronali.7
+Art. 28
 
 Politica del personale
 
-1 Il Tribunale penale federale e il Tribunale amministrativo federale si attengono alla
+1 Il Tribunale penale federale, il Tribunale amministrativo federale e il Tribunale
 
-politica del personale praticata dal Consiglio federale e dal DFF, a meno che la
-particolare funzione o posizione dei Tribunali non renda necessario un regime diverso.
-2 Il Tribunale penale federale e il Tribunale amministrativo federale coordinano le
-
-proprie misure di politica del personale con il Tribunale federale. I Tribunali della
-Confederazione inviano un delegato comune alla Conferenza delle risorse umane.
-
+federale dei brevetti si attengono alla politica del personale praticata dal Consiglio
 RU 2003 3669
 1
-Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4595).
+Nuovo testo giusta il n. I dell’O del 2 nov. 2011, in vigore dal 15 dic. 2011
+(RU 2011 5243).
 2
 RS 172.220.1
 3
-Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4595).
+Nuovo testo giusta il n. I dell’O del 2 nov. 2011, in vigore dal 15 dic. 2011
+(RU 2011 5243).
 4
-RS 172.220.111.3
-5
-RS 172.220.111.4
-6
-Introdotto dal n. I dell’O del 7 set. 2005 (RU 2005 4595).
-7
 Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4595).
+5
+RS 172.220.111.3
+6
+RS 172.220.111.4
+7
+Introdotto dal n. I dell’O del 7 set. 2005 (RU 2005 4595). Nuovo testo giusta il n. I dell’O
+del 2 nov. 2011, in vigore dal 15 dic. 2011 (RU 2011 5243).
+8
+Nuovo testo giusta il n. I dell’O del 2 nov. 2011, in vigore dal 15 dic. 2011
+(RU 2011 5243).
 
 1
 
 172.220.117
-Art. 38
 
 Personale federale
 
+federale e dal DFF, a meno che la particolare funzione o posizione dei Tribunali non
+renda necessario un regime diverso.
+2 Il Tribunale penale federale, il Tribunale amministrativo federale e il Tribunale
+
+federale dei brevetti coordinano le proprie misure di politica del personale con il
+Tribunale federale. I Tribunali della Confederazione inviano un delegato comune
+alla Conferenza delle risorse umane.
+Art. 39
+
 Resoconto
 
-Il Tribunale penale federale e il Tribunale amministrativo federale rilevano periodicamente i dati pertinenti relativi all’adempimento degli obiettivi della legge sul
-personale federale. Presentano il loro rapporto al Tribunale federale all’attenzione
-del Parlamento.
+Il Tribunale penale federale, il Tribunale amministrativo federale e il Tribunale
+federale dei brevetti rilevano periodicamente i dati pertinenti relativi all’adempimento degli obiettivi della legge del 24 marzo 2000 sul personale federale. Presentano il loro rapporto al Tribunale federale all’attenzione del Parlamento.
 Art. 4
 
 Accesso ai posti
@@ -102,65 +109,63 @@ mesi al massimo.
 a sei mesi.
 3 Per i rapporti di lavoro di durata determinata o in caso di passaggio da un’unità
 
-amministrativa di cui all’articolo 1 OPers9 si può rinunciare, totalmente o parzialmente, al periodo di prova.
-Art. 610
+amministrativa di cui all’articolo 1 OPers10 si può rinunciare, totalmente o parzialmente, al periodo di prova.
+Art. 611
 
 Indennità in funzione del mercato del lavoro
 
 Per acquisire e garantire la permanenza di personale particolarmente qualificato, il
-Tribunale penale federale e il Tribunale amministrativo federale possono accordare
-un’indennità in funzione del mercato del lavoro fino al 20 per cento dell’importo
-massimo del livello di valutazione A.
-Art. 711
+Tribunale penale federale, il Tribunale amministrativo federale e il Tribunale federale dei brevetti possono accordare un’indennità in funzione del mercato del lavoro
+fino al 20 per cento dell’importo massimo della classe di stipendio stabilita nel
+contratto di lavoro.
 
-Valutazione della funzione
-
-1 Il Tribunale penale federale e il Tribunale amministrativo federale valutano le
-
-funzioni e attribuiscono a ogni funzione una classe di stipendio. Applicano per
-analogia i criteri di valutazione giusta l’OPers12 e le direttive del DFF. Assicurano la
-coerenza della struttura salariale nel raffronto con il personale dell’amministrazione
-federale e coordinano la valutazione delle funzioni con il Tribunale federale.
-2 Se attribuiscono una funzione alla classe di stipendio 32 o a una superiore, il Tri-
-
-bunale penale federale o il Tribunale amministrativo federale chiedono dapprima
-l’approvazione della Delegazione delle finanze. Allegano alla domanda una perizia
-del DFF.13
-8
 9
 10
 11
-12
-13
 
 2
 
-Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4595).
+Nuovo testo giusta il n. I dell’O del 2 nov. 2011, in vigore dal 15 dic. 2011
+(RU 2011 5243).
 RS 172.220.111.3
-Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4595).
-Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4595).
-RS 172.220.111.3
-Nuovo testo giusta il n. I dell’O del 14 dic. 2007, in vigore dal 15 feb. 2008
-(RU 2008 49).
+Nuovo testo giusta il n. I dell’O del 2 nov. 2011, in vigore dal 15 dic. 2011
+(RU 2011 5243).
 
-Rapporti di lavoro del personale del Tribunale penale federale
-e del Tribunale amministrativo federale
+Rapporti di lavoro del personale del Tribunale penale federale,
+del Tribunale amministrativo federale e del Tribunale federale dei brevetti
 
-Art. 814
+Art. 712
 
 172.220.117
 
+Valutazione della funzione
+
+1 Il Tribunale penale federale, il Tribunale amministrativo federale e il Tribunale
+
+federale dei brevetti valutano le funzioni e attribuiscono a ogni funzione una classe
+di stipendio. Applicano per analogia i criteri di valutazione giusta l’OPers13 e le
+direttive del DFF. Assicurano la coerenza della struttura salariale nel confronto con
+l’Amministrazione federale e coordinano la valutazione delle funzioni con il Tribunale federale.
+2 Prima di attribuire una funzione alla classe di stipendio 32 o a una superiore, il
+
+Tribunale penale federale, il Tribunale amministrativo federale o il Tribunale federale dei brevetti chiede l’approvazione della Delegazione delle finanze. Allega alla
+domanda una perizia del DFF.
+Art. 814
+
 Luogo di residenza
 
-Il Tribunale penale federale e il Tribunale amministrativo federale possono prevedere per singole categorie del personale l’obbligo di risiedere in un determinato luogo,
-sempre che questo sia necessario per motivi di servizio.
+Il Tribunale penale federale, il Tribunale amministrativo federale e il Tribunale
+federale dei brevetti possono prevedere per singole categorie del personale l’obbligo
+di risiedere in un determinato luogo, sempre che questo sia necessario per motivi di
+servizio.
 Art. 915
 
 Piano sociale
 
 La competenza per l’elaborazione e la firma di un eventuale piano sociale secondo
-l’articolo 31 capoverso 4 LPers spetta al Tribunale penale federale e al Tribunale
-amministrativo federale.
+l’articolo 31 capoverso 4 della legge del 24 marzo 2000 sul personale federale spetta
+al Tribunale penale federale, al Tribunale amministrativo federale e al Tribunale
+federale dei brevetti.
 Art. 10
 
 Parti sociali
@@ -170,11 +175,30 @@ dal Consiglio federale e dal DFF in merito a questioni che riguardano il persona
 particolare le ristrutturazioni, sono garantite da informazioni tempestive ed esaustive
 nonché dall’opportunità di prendere posizione; se del caso sono condotte trattative.
 Il trattamento di questioni fondamentali va coordinato con il DFF.
+
+12
+13
+14
+15
+
+Nuovo testo giusta il n. I dell’O del 2 nov. 2011, in vigore dal 15 dic. 2011
+(RU 2011 5243).
+RS 172.220.111.3
+Nuovo testo giusta il n. I dell’O del 2 nov. 2011, in vigore dal 15 dic. 2011
+(RU 2011 5243).
+Nuovo testo giusta il n. I dell’O del 2 nov. 2011, in vigore dal 15 dic. 2011
+(RU 2011 5243).
+
+3
+
+172.220.117
 Art. 1116
+
+Personale federale
 
 Comitato di seguito delle parti sociali
 
-Il comitato di seguito delle parti sociali giusta l’articolo 108 OPers17 non è competente per il Tribunale penale federale e il Tribunale amministrativo federale.
+Il comitato di seguito delle parti sociali giusta l’articolo 108 OPers17 non è competente per il Tribunale penale federale, il Tribunale amministrativo federale e il Tribunale federale dei brevetti.
 Art. 1218
 Art. 13
 
@@ -195,26 +219,6 @@ Servizi dei ricorsi non esiste una funzione analoga a quella messa a concorso. I
 collaboratori delle Commissioni di ricorso e dei Servizi dei ricorsi vengono contattati direttamente e invitati a candidarsi; vanno in ogni caso convocati per un colloquio
 di presentazione.
 
-14
-15
-16
-17
-18
-19
-
-Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4595).
-Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4595).
-Nuovo testo giusta il n. I dell’O del 7 set. 2005 (RU 2005 4595).
-RS 172.220.111.3
-Abrogato dal n. I dell’O del 7 set. 2005, con effetto dal 1° gen. 2007 (RU 2005 4595).
-Introdotto dal n. I dell’O del 7 set. 2005 (RU 2005 4595).
-
-3
-
-172.220.117
-
-Personale federale
-
 2 Si può rinunciare al periodo di prova per i collaboratori provenienti da una Com-
 
 missione di ricorso o da un Servizio dei ricorsi.
@@ -231,14 +235,23 @@ Entrata in vigore
 2003.
 2 I numeri 6–8 dell’allegato entrano in vigore il 1° aprile 2004.
 
+16
+17
+18
+19
 20
 
 4
 
+Nuovo testo giusta il n. I dell’O del 2 nov. 2011, in vigore dal 15 dic. 2011
+(RU 2011 5243).
+RS 172.220.111.3
+Abrogato dal n. I dell’O del 7 set. 2005, con effetto dal 1° gen. 2007 (RU 2005 4595).
+Introdotto dal n. I dell’O del 7 set. 2005 (RU 2005 4595).
 RS 172.220.111.3
 
-Rapporti di lavoro del personale del Tribunale penale federale
-e del Tribunale amministrativo federale
+Rapporti di lavoro del personale del Tribunale penale federale,
+del Tribunale amministrativo federale e del Tribunale federale dei brevetti
 
 172.220.117
 
@@ -246,77 +259,16 @@ Allegato
 (art. 13)
 
 Modifica del diritto previgente
-Le ordinanze qui appresso sono modificate come segue:
-
-1. Ordinanza dell’8 settembre 199921 relativa alle legge federale
-sull’archiviazione
-Art. 7 cpv. 2
-...
-
-2. Ordinanza quadro del 20 dicembre 200022 relativa alla legge sul
-personale federale
-Art. 4 cpv. 6
-...
-
-3. Ordinanza del 17 ottobre 200123 sui collaboratori nominati per la
-durata della funzione
-Art. 1 cpv. 1 lett. e
-...
-
-4. Ordinanza del 18 dicembre 200224 sull’assicurazione degli impiegati
-dell’Amministrazione federale nella Cassa pensioni della
-Confederazione PUBLICA
-Art. 1 cpv. 2 lett. b
-...
+...21
 
 21
-22
-23
-24
 
-RS 152.11. La modifica qui appresso è inserita nell’O menzionata.
-RS 172.220.11. La modifica qui appresso è inserita nell’O menzionata.
-RS 172.220.111.6. La modifica qui appresso è inserita nell’O menzionata.
-RS 172.222.020. La modifica qui appresso è inserita nell’O menzionata.
+Le mod. possono essere consultate alla RU 2003 3669.
 
 5
 
 172.220.117
 
-Personale federale
-
-5. Ordinanza del 18 dicembre 200225 concernente il fondo di soccorso
-del personale federale
-Art. 3 lett. c
-...
-
-6. Ordinanza del 25 novembre 197426 sulle tasse e spese nella procedura
-penale amministrativa
-Art. 1 cpv. 3
-...
-
-7. Ordinanza del 1° dicembre 199927 sul casellario giudiziale
-informatizzato
-Art. 2 lett. a
-...
-Art. 3 cpv. 2 lett. b
-...
-Art. 20 cpv. 1
-...
-
-8. Ordinanza del 24 febbraio 198228 sull’assistenza internazionale in
-materia penale
-Art. 4 cpv. 1
-...
-
-25
-26
-27
-28
-
 6
 
-RS 172.222.023. La modifica qui appresso è inserita nell’O menzionata.
-RS 313.32. La modifica qui appresso è inserita nell’O menzionata.
-RS 331. Le modifiche qui appresso sono inserite nell’O menzionata.
-RS 351.11. La modifica qui appresso è inserita nell’O menzionata.
+Personale federale
