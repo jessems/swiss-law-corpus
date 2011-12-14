@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/58"
 title: "Ordinanza del 18 dicembre 2002 concernente il fondo di soccorso del personale federale (OFSPers)"
 short: "OFSPers"
 lang: "it"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/58/20080701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-58-20080701-it-pdf-a.pdf"
+version: "2011-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/58/20111215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-58-20111215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente il fondo di soccorso del personale federale
 (OFSPers)
-del 18 dicembre 2002 (Stato 1° luglio 2008)
+del 18 dicembre 2002 (Stato 15 dicembre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 32 lettera e della legge del 24 marzo 20021 sul personale federale,2
@@ -59,7 +59,7 @@ federale in seguito al cambiamento di primato presso PUBLICA, in vigore dal 1° 
 [RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64].
-Vedi ora la LF del 7 ott. 2005 sulle finanze della Confederazione (RS 611.0).
+Ora: dell’art. 52 della LF del 7 ott. 2005 sulle finanze della Confederazione (RS 611.0).
 4
 RS 172.010.1
 
@@ -73,13 +73,13 @@ Personale federale
 servizi del Parlamento secondo l’articolo 8novies della legge del 23 marzo
 19625 sui rapporti fra i Consigli;
 
-c.6 Tribunale penale federale secondo la legge del 4 ottobre 20027 sul Tribunale
-penale federale, e Tribunale amministrativo federale secondo la legge del
-17 giugno 20058 sul Tribunale amministrativo federale;
+c.6 Tribunale penale federale secondo la legge del 19 marzo 20107 sull’organizzazione delle autorità penali, Tribunale amministrativo federale secondo la
+legge del 17 giugno 20058 sul Tribunale amministrativo federale e Tribunale
+federale dei brevetti secondo la legge del 20 marzo 20099 sul Tribunale federale dei brevetti;
 d.
 
 Tribunale federale secondo l’organizzazione giudiziaria del 16 dicembre
-19439;
+194310;
 
 e.
 
@@ -100,24 +100,21 @@ sufficienti.
 consulenza professionale.
 3 Le prestazioni si compongono di:
 
+a.
+
 5
 
 6
 7
 8
 9
+10
 
 2
-
-a.
 
 prestiti vincolati e contributi se il beneficiario o i suoi famigliari, a seguito di
 un infortunio o di una malattia, non possono assumere tutti i costi o se, per
 altri motivi, si trovano o minacciano di trovarsi in una situazione di bisogno;
-
-b.
-
-prestiti vincolati destinati al beneficiario per impedire un presumibile indebitamento o per procedere a uno sdebitamento;
 
 [RU 1962 831, 1966 1363 1753, 1970 1249, 1972 245 1686, 1974 1051 II n. 1, 1978 570
 688 art. 88 n. 2, 1979 114 art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
@@ -126,10 +123,11 @@ art. 16 n. 3, 1989 257 260, 1990 1530 1642, 1991 857 all. n. 1, 1992 641 2344,
 1998 646 1418 2847 all. n. 8, 1999 468, 2000 273 2093, 2001 114 n. I 1, 2002 3371 all. n. 1,
 2003 2119. RU 2003 3543 all. n. I 3]. Vedi ora la L del 13 dic. 2002 sul Parlamento
 (RS 171.10).
-Nuovo testo giusta il n. 6 dell’all. all’O del 7 set. 2005, in vigore dal 1° gen. 2007
-(RU 2005 4595).
+Nuovo testo giusta il n. II dell’O del 2 nov. 2011, in vigore dal 15 dic. 2011
+(RU 2011 5243).
 RS 173.71
 RS 173.32
+RS 173.41
 [CS 3 499; RU 1948 899 art. 86, 1955 899 art. 118, 1959 921, 1969 755 art. 80 lett. b 784,
 1977 237 n. II 3 862 art. 52 n. 2 1323 n. III, 1978 688 art. 88 n. 3 1450, 1979 42, 1980 31
 n. IV 1718 art. 52 n. 2 1819 art. 12 cpv. 1, 1982 1676 all. n. 13, 1983 1886 art. 36 n. 1,
@@ -145,9 +143,13 @@ RU 2006 1205 art. 131 cpv. 1]. Vedi ora la L del 17 giu. 2005 sul Tribunale fede
 
 Fondo di soccorso
 
-c.
-
 172.222.023
+
+b.
+
+prestiti vincolati destinati al beneficiario per impedire un presumibile indebitamento o per procedere a uno sdebitamento;
+
+c.
 
 prestiti vincolati e contributi a istituzioni di soccorso del personale federale,
 esclusi i mutui ipotecari.
@@ -209,7 +211,7 @@ interessi e utili di capitale derivanti dall’investimento del suo patrimonio;
 e.
 
 multe conformemente all’articolo 99 capoverso 3 lettera b dell’ordinanza del
-3 luglio 200110 sul personale federale;
+3 luglio 200111 sul personale federale;
 
 f.
 
@@ -221,7 +223,7 @@ nunciabili di cui all’articolo 4 capoverso 2 lettere a e b, l’UFPER stanzia 
 un credito nel suo preventivo, su proposta del consiglio del fondo (art. 10 segg.), che
 viene messo a disposizione del fondo di soccorso.
 
-10
+11
 
 RS 172.220.111.3
 
@@ -236,10 +238,10 @@ Gestione del patrimonio
 
 1 Il patrimonio del fondo di soccorso conformemente all’articolo 6 è gestito separa-
 
-tamente dall’Amministrazione federale delle finanze (art. 35 cpv. 1 LFC11).
+tamente dall’Amministrazione federale delle finanze (art. 35 cpv. 1 LFC12).
 2 La rimunerazione del patrimonio del fondo di soccorso si basa sull’articolo 46
 
-capoverso 2 dell’ordinanza dell’11 giugno 199012 sulle finanze della Confederazione.
+capoverso 2 dell’ordinanza dell’11 giugno 199013 sulle finanze della Confederazione.
 3 Gli utili di capitale, gli interessi e gli altri ricavi sono accreditati annualmente al
 
 fondo di soccorso.
@@ -269,9 +271,9 @@ Compiti e competenze del consiglio del fondo
 
 Il consiglio del fondo:
 
-11
-
 12
+
+13
 
 4
 
@@ -311,10 +313,11 @@ approvazione;
 [RU 1990 985, 1995 836 n. II, 1996 3042, 1997 2022 all. n. 2 2465 all. n. 11, 1998 1202
 art. 7 n. 3 2847 all. n. 5, 1999 3131, 2000 273 all. n. 7, 2001 707 art. 31 n. 2, 2002 2471,
 2003 535 4265 5191, 2004 1633 n. I 6 1985 all. n. II 3 2143. RU 2006 1275 art. 64].
-Vedi ora la LF del 7 ott. 2005 sulle finanze della Confederazione (RS 611.0).
+Ora: art. 59 cpv. 1 della LF del 7 ott. 2005 sulle finanze della Confederazione (RS 611.0).
 [RU 1990 996, 1993 820 all. n. 4, 1995 3204, 1996 2243 I 42 3043, 1999 1167 all. n. 5,
 2000 198 art. 32 n. 1, 2001 267 art. 33 n. 2, 2003 537, 2004 4471 art. 15. RU 2006 1295
-art. 76]. Vedi ora l’O del 5 apr. 2006 sulle finanze della Confederazione (RS 611.01).
+art. 76]. Ora: sull’art. 70 cpv. 2 dell’O del 5 apr. 2006 sulle finanze della Confederazione
+(RS 611.01).
 
 Fondo di soccorso
 
