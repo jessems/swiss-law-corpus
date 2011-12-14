@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/58"
 title: "Ordonnance du 18 décembre 2002 concernant le fonds de secours du personnel de la Confédération (OFSPers)"
 short: "OFSPers"
 lang: "fr"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/58/20080701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-58-20080701-fr-pdf-a.pdf"
+version: "2011-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/58/20111215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-58-20111215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,9 @@ du personnel de la Confédération
 172.222.023
 
 (OFSPers)
-du 18 décembre 2002 (Etat le 1er juillet 2008)
+du 18 décembre 2002 (Etat le 15
+
+décembre 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 32, let. e, de la loi du 24 mars 2000 sur le personnel de la Confédération1,2
@@ -65,8 +67,8 @@ suite du changement de régime de prévoyance de PUBLICA, en vigueur depuis le
 [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
 ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
 2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633
-ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la loi du
-7 oct. 2005 (RS 611.0).
+ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Actuellement de l’art 52 de la
+loi du 7 oct. 2005 (RS 611.0).
 
 1
 
@@ -84,13 +86,14 @@ b.
 services du Parlement au sens de l’art. 8novies de la loi fédérale du 23 mars
 1962 sur les rapports entre les conseils5;
 
-c.6 Tribunal pénal fédéral au sens de la loi fédérale du 4 octobre 2002 sur le
-Tribunal pénal fédéral7 et Tribunal administratif fédéral au sens de la loi
-fédérale du 17 juin 2005 sur le Tribunal administratif fédéral8;
+c.6 Tribunal pénal fédéral au sens de la loi du 19 mars 2010 sur l’organisation
+des autorités pénales7, Tribunal administratif fédéral au sens de la loi du
+17 juin 2005 sur le Tribunal administratif fédéral8 et Tribunal fédéral des
+brevets au sens de la loi du 20 mars 2009 sur le Tribunal fédéral des brevets9;
 d.
 
 Tribunal fédéral au sens de la loi fédérale d’organisation judiciaire du
-16 décembre 19439;
+16 décembre 194310;
 
 e.
 
@@ -117,6 +120,7 @@ et uniquement après consultation d’un conseil professionnel.
 7
 8
 9
+10
 
 2
 
@@ -128,10 +132,11 @@ art. 16 ch. 3, 1989 257 260, 1990 1530 1642, 1991 857 appendice ch. 1, 1992 641 
 2022 annexe ch. 4, 1998 646 1418 2847 annexe ch. 8, 1999 468, 2000 273 2093,
 2001 114 ch. I 1, 2002 3371 annexe ch. 1, 2003 2119. RO 2003 3543 annexe ch. I 3].
 Voir actuellement la loi du 13 déc. 2002 sur le Parlement (RS 171.10).
-Nouvelle teneur selon le ch. 6 de l’annexe à l’O du 7 sept. 2005, en vigueur depuis le
-1er janv. 2007 (RO 2005 4595).
+Nouvelle teneur selon le ch. II de l’O du 2 nov. 2011, en vigueur depuis le 15 déc. 2011
+(RO 2011 5243).
 RS 173.71
 RS 173.32
+RS 173.41
 [RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
 1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
 1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
@@ -208,7 +213,7 @@ Financement
 
 1 Le fonds de secours est financé par:
 
-10
+11
 
 a.
 
@@ -230,7 +235,7 @@ le produit des intérêts et les gains en capital provenant de son patrimoine;
 e.
 
 les amendes au sens de l’art. 99, al. 3, let. b, de l’ordonnance du 3 juillet
-2001 sur le personnel de la Confédération10;
+2001 sur le personnel de la Confédération11;
 
 f.
 
@@ -254,10 +259,10 @@ Gestion du patrimoine
 
 1 Le patrimoine du fonds de secours au sens de l’art. 6 est géré séparément par
 
-l’Administration fédérale des finances (art. 35, al. 1, LFC11).
+l’Administration fédérale des finances (art. 35, al. 1, LFC12).
 2 Les intérêts du patrimoine du fonds de secours sont régis par l’art. 46, al. 2, de
 
-l’ordonnance du 11 juin 1990 sur les finances de la Confédération12.
+l’ordonnance du 11 juin 1990 sur les finances de la Confédération13.
 3 Chaque année, les gains en capital, le produit des intérêts et les autres rendements
 
 sont crédités au fonds de secours.
@@ -290,9 +295,9 @@ Tâches et compétences du conseil de gestion du fonds
 
 Le conseil de gestion du fonds:
 
-11
-
 12
+
+13
 
 4
 
@@ -317,11 +322,12 @@ d.
 [RO 1990 985, 1995 836 ch. II, 1996 3042, 1997 2022 annexe ch. 2 2465 appendice
 ch. 11, 1998 1202 art. 7 ch. 3 2847 annexe ch. 5, 1999 3131, 2000 273 annexe ch. 7,
 2001 707 art. 31 ch. 2, 2002 2471, 2003 535 3543 annexe ch. II 7 4265 5191, 2004 1633
-ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Voir actuellement la loi du
-7 oct. 2005 (RS 611.0).
+ch. I 6 1985 annexe ch. II 3 2143. RO 2006 1275 art. 64]. Actuellement art. 59, al. 1, de la
+loi du 7 oct. 2005 (RS 611.0).
 [RO 1990 996, 1993 820 annexe ch. 4, 1995 3204, 1996 2243 ch. I 42 3043, 1999 1167
 annexe ch. 5, 2000 198 art. 32 ch. 1, 2001 267 art. 33 ch. 2, 2003 537, 2004 4471 art. 15.
-RO 2006 1295 art. 76]. Voir actuellement l’O du 5 avril 2006 (RS 611.01).
+RO 2006 1295 art. 76]. Actuellement par l’art. 70, al. 2, de l’O du 5 avril 2006 (RS
+611.01).
 
 172.222.023
 

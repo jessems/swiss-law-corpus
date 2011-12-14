@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/58"
 title: "Verordnung vom 18. Dezember 2002 über den Unterstützungsfonds für das Bundespersonal (VUFB)"
 short: "VUFB"
 lang: "de"
-version: "2008-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/58/20080701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-58-20080701-de-pdf-a.pdf"
+version: "2011-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/58/20111215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-58-20111215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Unterstützungsfonds für das Bundespersonal
 (VUFB)
-vom 18. Dezember 2002 (Stand am 1. Juli 2008)
+vom 18. Dezember 2002 (Stand am 15. Dezember 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 32 Buchstabe e des Bundespersonalgesetzes vom
@@ -55,11 +55,11 @@ SR 172.220.1
 Fassung gemäss Ziff. II 5 der V vom 21. Mai 2008 über Änderungen des Bundesrechts
 infolge des Primatwechsels bei PUBLICA, in Kraft seit 1. Juli 2008 (AS 2008 2181).
 3
-[AS 1990 985, 1995 836, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang Ziff.11,
+[AS 1990 985, 1995 836, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang Ziff. 11,
 1998 1202 Art. 7 Ziff. 3 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang Ziff. 7,
 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535 3543 Anhang Ziff. II 7 4265 5191,
-2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute:
-das BG vom 7. Okt. 2005 (SR 611.0).
+2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Heute: von Art.
+52 des BG vom 7. Okt. 2005 (SR 611.0).
 4
 SR 172.010.1
 
@@ -73,13 +73,12 @@ Bundespersonal
 Parlamentsdienste nach Artikel 8novies des Geschäftsverkehrsgesetzes vom
 23. März 19625;
 
-c.6 Bundesstrafgericht nach dem Strafgerichtsgesetz vom 4. Oktober 20027 und
-Bundesverwaltungsgericht nach dem Verwaltungsgerichtsgesetz vom
-17. Juni 20058;
+c.6 Bundesstrafgericht nach dem Strafbehördenorganisationsgesetz vom
+19. März 20107, Bundesverwaltungsgericht nach dem Verwaltungsgerichtsgesetz vom 17. Juni 20058 und Bundespatentgericht nach dem Patentgerichtsgesetz vom 20. März 20099;
 d.
 
 Bundesgericht nach dem Bundesrechtspflegegesetz vom 16. Dezember
-19439;
+194310;
 
 e.
 
@@ -109,12 +108,13 @@ a.
 7
 8
 9
+10
 
 2
 
 zweckgebundenen Darlehen sowie Beiträgen, wenn der Destinatär oder die
 Destinatärin oder ihre Angehörigen verunfallen oder erkranken und ihnen
-die Übernahme aller Kosten nicht zuzumuten ist oder sie aus andern Gründen in eine wirtschaftliche Notlage geraten sind bzw. zu geraten drohen;
+
 [AS 1962 773, 1966 1325, 1970 1253, 1972 241 1486, 1974 1051 Ziff. I, II 1, 1978 688
 Art. 88 Ziff. 2, 1979 114 Art. 66 679 1318, 1984 768, 1985 452, 1986 1712, 1987 600
 Art. 16 Ziff. 3, 1989 257 260, 1990 1530 1642, 1991 857 Anhang Ziff. I, 1992 641 2344,
@@ -122,10 +122,11 @@ Art. 16 Ziff. 3, 1989 257 260, 1990 1530 1642, 1991 857 Anhang Ziff. I, 1992 641
 2022 Anhang Ziff. 4, 1998 646 Ziff. I, II, 1418 2847 Anhang Ziff. 8, 1999 468,
 2000 273 2093, 2001 114 Ziff. I 1, 2002 3371 Anhang Ziff. 1, 2003 2119. AS 2003 3543
 Anhang Ziff. I 3]. Heute: das Parlamentsgesetz vom 13. Dez. 2002 (SR 171.10).
-Fassung gemäss Anhang Ziff. 6 der V vom 7. Sept. 2005, in Kraft seit 1. Jan. 2007
-(AS 2005 4595).
+Fassung gemäss Ziff. II der V vom 2. Nov. 2011, in Kraft seit 15. Dez. 2011
+(AS 2011 5243).
 SR 173.71
 SR 173.32
+SR 173.41
 [BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
 767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
 1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
@@ -135,21 +136,20 @@ Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. I
 Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
 1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
 Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
-505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029
-Art. 11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1,
-2003 2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1,
-2004 1985 Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7.
-AS 2006 1205 Art. 131 Abs. 1]. Siehe heute: das Bundesgerichtsgesetz vom
-17. Juni 2005 (SR 173.110).
+505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029 Art.
+11 Abs. 2, 2002 863 Art. 35 1904 Art. 36 Ziff. 1 2767 Ziff. II 3988 Anhang Ziff. 1, 2003
+2133 Anhang Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985
+Anhang Ziff. II 1 4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205
+Art. 131 Abs. 1]. Siehe heute: das Bundesgerichtsgesetz vom 17. Juni 2005 (SR 173.110).
 
 Unterstützungsfonds
 
 172.222.023
 
+die Übernahme aller Kosten nicht zuzumuten ist oder sie aus andern Gründen in eine wirtschaftliche Notlage geraten sind bzw. zu geraten drohen;
 b.
 
-zweckgebundenen Darlehen an den Destinatär oder die Destinatärin, um
-eine voraussichtliche Verschuldung zu verhindern oder eine Entschuldung
+zweckgebundenen Darlehen an den Destinatär oder die Destinatärin, um eine voraussichtliche Verschuldung zu verhindern oder eine Entschuldung
 durchzuführen;
 
 c.
@@ -170,8 +170,7 @@ achtet auf wirksamen und wirtschaftlichen Mitteleinsatz;
 
 b.
 
-arbeitet partnerschaftlich mit anderen Organisationen und Institutionen
-zusammen;
+arbeitet partnerschaftlich mit anderen Organisationen und Institutionen zusammen;
 
 c.
 
@@ -181,11 +180,9 @@ d.
 
 evaluiert regelmässig die eigene Tätigkeit.
 
-2 Erhalten
+2 Erhalten Hilfswerke des Bundespersonals finanzielle Mittel nach Artikel 4 Ab-
 
-Hilfswerke des Bundespersonals finanzielle Mittel nach Artikel 4
-Absatz 3 Buchstabe c, so sind sie verpflichtet, die Grundsätze nach Absatz 1 und
-Artikel 4 Absatz 2 sinngemäss einzuhalten.
+satz 3 Buchstabe c, so sind sie verpflichtet, die Grundsätze nach Absatz 1 und Artikel 4 Absatz 2 sinngemäss einzuhalten.
 
 3. Abschnitt: Finanzielle Mittel und Verwaltung
 Art. 6
@@ -213,7 +210,7 @@ Zinserträge und Kapitalgewinne aus der Anlage seines Vermögens;
 
 e.
 
-Bussen nach Artikel 99 Absatz 3 Buchstabe b der Bundespersonalverordnung vom 3. Juli 200110;
+Bussen nach Artikel 99 Absatz 3 Buchstabe b der Bundespersonalverordnung vom 3. Juli 200111;
 
 f.
 
@@ -224,8 +221,7 @@ Erlöse aus dem Verkauf von Fundgegenständen.
 gen nach Artikel 4 Absatz 3 Buchstaben a und b nicht ausreichen, stellt das EPA in
 seinem Voranschlag auf Antrag des Fondsrates (Art. 10 ff.) jährlich einen Kredit ein,
 welcher dem Unterstützungsfonds zur Verfügung gestellt wird.
-
-10
+11
 
 SR 172.220.111.3
 
@@ -240,10 +236,10 @@ Vermögensverwaltung
 
 1 Das Vermögen des Unterstützungsfonds nach Artikel 6 wird von der Eidgenössi-
 
-schen Finanzverwaltung separat verwaltet (Art. 35 Abs. 1 FHG11).
+schen Finanzverwaltung separat verwaltet (Art. 35 Abs. 1 FHG12).
 2 Die Verzinsung des Vermögens des Unterstützungsfonds richtet sich nach Arti-
 
-kel 46 Absatz 2 der Finanzhaushaltverordnung vom 11. Juni 199012.
+kel 46 Absatz 2 der Finanzhaushaltverordnung vom 11. Juni 199013.
 3 Die Kapitalgewinne, Zinserträge und die übrigen Erlöse werden dem Unterstüt-
 
 zungsfonds jährlich zur Verfügung gestellt.
@@ -273,9 +269,9 @@ Aufgaben und Zuständigkeiten des Fondsrats
 
 Der Fondsrat:
 
-11
-
 12
+
+13
 
 4
 
@@ -299,22 +295,21 @@ erlässt eine Geschäftsordnung für sich und seine Ausschüsse;
 e.
 
 entscheidet endgültig über Gesuche nach Artikel 4 Absatz 3 Buchstabe a und
-b, die einen in der Geschäftsordnung festgelegten Betrag überschreiten,
-sowie über Gesuche nach Artikel 4 Absatz 3 Buchstabe c;
+b, die einen in der Geschäftsordnung festgelegten Betrag überschreiten, sowie über Gesuche nach Artikel 4 Absatz 3 Buchstabe c;
 
 f.
 
 beaufsichtigt die Tätigkeit der Ausschüsse;
 
-[AS 1990 985, 1995 836, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang Ziff.11,
+[AS 1990 985, 1995 836, 1996 3042, 1997 2022 Anhang Ziff. 2 2465 Anhang Ziff. 11,
 1998 1202 Art. 7 Ziff. 3 2847 Anhang Ziff. 5, 1999 3131, 2000 273 Anhang Ziff. 7,
 2001 707 Art. 31 Ziff. 2, 2002 2471, 2003 535 3543 Anhang Ziff. II 7 4265 5191,
-2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Siehe heute:
-das BG vom 7. Okt. 2005 (SR 611.0).
-[AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043,
-1999 1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537,
-2004 4471 Art. 15. AS 2006 1295 Art. 76]. Siehe heute: die V vom 5. April 2006
-(SR 611.01).
+2004 1633 Ziff. I 6 1985 Anhang Ziff. II 3 2143. AS 2006 1275 Art. 64]. Heute: Art. 59
+Abs. 1 des BG vom 7. Okt. 2005 (SR 611.0).
+[AS 1990 996, 1993 820 Anhang Ziff. 4, 1995 3204, 1996 2243 Ziff. I 42 3043, 1999
+1167 Anhang Ziff. 5, 2000 198 Art. 32 Ziff. 1, 2001 267 Art. 33 Ziff. 2, 2003 537, 2004
+4471 Art. 15. AS 2006 1295 Art. 76]. Heute: nach Art. 70 Abs. 2 der V vom 5. April
+2006 (SR 611.01).
 
 Unterstützungsfonds
 
@@ -340,8 +335,7 @@ urteilt endgültig über Entscheide der Geschäftsstelle, die an ihn weitergezog
 
 k.
 
-erfüllt sämtliche Aufgaben, die nicht in die Zuständigkeit eines andern
-Organs fallen;
+erfüllt sämtliche Aufgaben, die nicht in die Zuständigkeit eines andern Organs fallen;
 
 l.
 
@@ -353,9 +347,7 @@ Zusammensetzung und Konstitution des Fondsrats
 
 1 Der Fondsrat setzt sich aus acht Mitgliedern zusammen, wobei je vier Personen die
 
-Arbeitgeberschaft und die Arbeitnehmerschaft vertreten. Sprachregionen und
-Geschlechter müssen angemessen vertreten sein. Der Leiter oder die Leiterin der
-Geschäftsstelle gehört dem Fondsrat von Amtes wegen mit beratender Stimme an.
+Arbeitgeberschaft und die Arbeitnehmerschaft vertreten. Sprachregionen und Geschlechter müssen angemessen vertreten sein. Der Leiter oder die Leiterin der Geschäftsstelle gehört dem Fondsrat von Amtes wegen mit beratender Stimme an.
 2 Der Fondsrat konstituiert sich selbst. Er wählt aus seiner Mitte den Präsidenten
 
 oder die Präsidentin und den Vizepräsidenten oder die Vizepräsidentin (Präsidium).
@@ -471,7 +463,7 @@ Art. 19
 der Eidgenössischen Versicherungskasse auf den Unterstützungsfonds über.
 2 Hypothekardarlehen, welche die Unterstützungskasse der Pensionskasse des Bun-
 
-des an Hilfswerke des Bundespersonal gewährt hat, werden vom Unterstützungsfonds übernommen. Bestehende Hypothekardarlehen können nicht erhöht werden.
+des an Hilfswerke des Bundespersonals gewährt hat, werden vom Unterstützungsfonds übernommen. Bestehende Hypothekardarlehen können nicht erhöht werden.
 Art. 20
 
 Inkrafttreten
