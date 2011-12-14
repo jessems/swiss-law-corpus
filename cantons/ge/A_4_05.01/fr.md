@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 4 05.01"
 title: "Règlement d’application de la loi sur la nationalité genevoise"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/172801/fr"
+version: "2011-12-15"
+source: "https://www.lexfind.ch/tolv/172803/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31177"
 format: "pdf"
 ---
@@ -64,17 +64,22 @@ Le candidat majeur signe au département la lettre d’engagement solennel.
 Section 2 Naturalisation d’étrangers
 Art. 11 Introduction de la requête
 1 Le candidat étranger et, le cas échéant, son conjoint ou son partenaire enregistré et ses enfants mineurs, s’ils sont compris dans la demande, présentent la requête signée en
-naturalisation suisse et genevoise, accompagnée des actes officiels suivants :(8)
+naturalisation suisse et genevoise, qui doit obligatoirement être accompagnée des premiers documents suivants :
 a) les documents établissant l’état civil du ou des candidats;
-b) (14)
-c) une photographie. (12)
+b) une photographie;
+c) une attestation de l'administration fiscale, datant de moins de 3 mois, certifiant qu'il a intégralement acquitté ses impôts;
+d) une attestation de l'office des poursuites, datant de moins de 3 mois, certifiant qu'il n'a fait l'objet d'aucune poursuite en force ni acte de défaut de biens dans les 5 ans;
+e) un extrait du casier judiciaire central, datant de moins de 3 mois, ne comportant aucune condamnation révélant un réel mépris de nos lois;
+f) une attestation de connaissance orale de la langue nationale, en principe celle parlée au lieu de domicile, correspondant au niveau B1 (intermédiaire) du Cadre européen
+commun de référence pour les langues, publié par le Conseil de l'Europe, pour toutes les personnes qui ne sont pas de langue maternelle française ou qui n'ont jamais suivi un
+enseignement en langue française; des exceptions peuvent être accordées aux personnes très âgées, analphabètes, gravement atteintes dans leur santé ou encore titulaires d'un
+diplôme de langue reconnu.(16)
 2 La procédure est engagée si :
 a) la durée du séjour répond aux normes fédérales et cantonales;
 b) tous les documents requis sont présentés;
 c) le candidat ou les candidats sont au bénéfice d’un titre de séjour ou d’établissement valable pendant toute la durée de la procédure;
 d) le séjour en Suisse du candidat n’a pas subi d’interruption de fait de plus de 6 mois.
 3 Le candidat accomplissant des études doit les effectuer sur le territoire de la Confédération.
-4 Dès le dépôt de la requête, le département soumet le dossier aux diverses instances chargées de se prononcer sur la naturalisation.
 Art. 12(10) Taxes
 1 Le département perçoit, au moment du dépôt de la requête, une taxe ordinaire destinée à couvrir les frais de procédure de :
 a) 920 F pour l'étranger de plus de 25 ans;
@@ -84,15 +89,20 @@ compris entre 40 001 F et 80 000 F.
 3 La taxe est triplée lorsque le revenu déterminant est compris entre 80 001 F et 120 000 F.
 4 La taxe est quadruplée au-delà d'un revenu déterminant de 120 001 F.
 Art. 13 Procédure
-1 Le département procède à l’enquête prescrite par la loi. Il adresse ensuite le dossier à l’autorité fédérale, avec le préavis cantonal.
-2 Si le préavis cantonal est favorable, le département adresse le rapport d’enquête, à titre confidentiel, au conseil administratif ou au maire de la commune choisie :
-a) si le candidat est âgé de moins de 25 ans, le dossier est traité par le conseil administratif ou le maire;
-b) si le candidat est âgé de plus de 25 ans, le conseil administratif ou le maire transmet le dossier au conseil municipal. (3)
+1 Le département procède à l’enquête prescrite par la loi. (16)
+2 Si le préavis cantonal est favorable, le département adresse le rapport d’enquête, à titre confidentiel :
+a) à l'autorité fédérale;
+b) au Conseil administratif ou au maire de la commune choisie :
+1° si le candidat est âgé de moins de 25 ans, le dossier est traité par le Conseil administratif ou le maire,
+
+2° si le candidat est âgé de plus de 25 ans, le Conseil administratif ou le maire transmet le dossier au Conseil municipal. (16)
 3 Le département applique la procédure fixée à l’article 16 de la loi dès que le candidat entre dans sa 25 e année.
 4 Une procédure engagée conformément à l’article 15 de la loi est valable tant que le candidat n’est pas entré dans sa 28 e année, à moins que la prolongation de la procédure ne lui
 soit pas imputable.
 5 La procédure peut être suspendue à l’échéance du titre de séjour ou d’établissement jusqu’à son renouvellement.
-
+6 La procédure peut être suspendue par le département jusqu'à amélioration notoire des carences constatées lors de l'enquête. (16)
+7 Si le préavis cantonal est défavorable et si une remédiation n'est pas possible dans un délai raisonnable, le Conseil d'Etat statue conformément à l'article 21 du présent
+règlement.(16)
 Art. 14 Classement de la procédure
 1 Une procédure est classée, soit à la demande du candidat, soit par décision du département, si la requête est déclarée irrecevable ou si elle a été suspendue pendant plus de 3 ans.
 2 Elle ne peut être réengagée que si le candidat dépose une nouvelle requête.
@@ -165,6 +175,7 @@ d’Etat, par l’intermédiaire d’un représentant diplomatique ou consulaire
 demandant à être compris dans l’acte de libération.
 Art. 29 Examen par le Conseil d’Etat
 Le Conseil d’Etat examine la requête et statue par arrêté.
+
 Art. 30 Emoluments
 L’émolument de libération des liens de la nationalité genevoise est fixé à 200 F. Le département est chargé de sa perception.
 
@@ -173,7 +184,6 @@ Art. 31 Autorité compétente
 Le Conseil d’Etat est compétent pour annuler et retirer la nationalité genevoise.
 
 Section 4 Annulation et retrait par décision de l’autorité fédérale
-
 Art. 32 Autorité compétente
 Le Département fédéral de justice et police est compétent pour annuler et retirer la nationalité suisse et, d’entente avec le Conseil d’Etat, la nationalité genevoise.
 
@@ -241,6 +251,7 @@ Entrée en vigueur
 18.05.2010
 09.06.2010
 01.01.2011
+07.12.2011
 
 01.01.2008
 12.02.2009
@@ -248,6 +259,7 @@ Entrée en vigueur
 18.05.2010
 17.06.2010
 01.01.2011
+15.12.2011
 
 Modifications :
 1. n.t. : 33/c
@@ -268,3 +280,6 @@ a. : 7, 8, 9
 13. n.t. : rectification selon 7C/1, B 2 05 (1 (note), 1/1)
 14. a. : 5/1b, 11/1b
 15. n.t. : rectification selon 7C/1, B 2 05 (4 (note), 4)
+16. n. : 13/6, 13/7;
+n.t. : 11/1, 13/1, 13/2;
+a. : 11/4
