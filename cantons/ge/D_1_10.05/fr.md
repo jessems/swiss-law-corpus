@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 10.05"
 title: "Règlement sur le pilotage de la surveillance de l'Etat"
 lang: "fr"
-version: "2010-12-16"
-source: "https://www.lexfind.ch/tolv/179845/fr"
+version: "2011-12-15"
+source: "https://www.lexfind.ch/tolv/179846/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31867"
 format: "pdf"
 ---
@@ -32,7 +32,8 @@ Le comité d'audit est notamment chargé :
 a) de proposer au Conseil d'Etat une planification des actions de surveillance à entreprendre durant une période donnée;
 b) d'évaluer le rapport d'activité annuel de l'inspection cantonale des finances;
 c) du suivi des recommandations émises par les diverses instances de surveillance;
-d) de la coordination des missions d’audit réalisées par les diverses instances de surveillance ainsi que celles éventuellement confiées à d’autres organes.
+d) du suivi régulier du système de contrôle interne de l'Etat; (1)
+e) de la coordination des missions d’audit réalisées par les diverses instances de surveillance ainsi que celles éventuellement confiées à d’autres organes. (1)
 Art. 3 Suivi des recommandations
 1 Le suivi des recommandations émises par les diverses instances de surveillance comprend notamment la compétence :
 a) de proposer au Conseil d'Etat les actions et mesures à prendre concernant les observations des instances de surveillance qui portent sur plusieurs départements;
@@ -56,10 +57,17 @@ D 1 10.05
 
 R sur le pilotage de la surveillance de l’Etat
 
-Modification : néant
-
 Date d'adoption
-07.12.2010
 
 Entrée en vigueur
+
+07.12.2010
+
 16.12.2010
+
+07.12.2011
+
+15.12.2011
+
+Modifications :
+1. n. : (d. : 2/d >> 2/e) 2/d
