@@ -4,8 +4,8 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Convention du 17 juin 1994 sur la sûreté nucléaire"
 lang: "fr"
-version: "2010-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20100420/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20100420-fr-pdf-a.pdf"
+version: "2011-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20111215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20111215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,36 +20,36 @@ Approuvée par l’Assemblée fédérale le 20 juin 19961
 Instrument de ratification déposé par la Suisse le 12 septembre 1996
 Entrée en vigueur pour la Suisse le 11 décembre 1996
 
-(Etat le 20
+(Etat le 15
 
-avril 2010)
+décembre 2011)
 
 Préambule
 Les Parties contractantes,
 i)
 
-Conscientes de l’importance pour la communauté internationale qu’il soit
-fait en sorte que l’utilisation de l’énergie nucléaire soit sûre, bien réglementée et écologiquement rationnelle;
+conscientes de l’importance pour la communauté internationale qu’il soit fait
+en sorte que l’utilisation de l’énergie nucléaire soit sûre, bien réglementée et
+écologiquement rationnelle;
 
 ii)
 
-Réaffirmant la nécessité de continuer à promouvoir un haut niveau de sûreté
+réaffirmant la nécessité de continuer à promouvoir un haut niveau de sûreté
 nucléaire dans le monde entier;
 
-iii) Réaffirmant que la responsabilité de la sûreté nucléaire incombe à l’Etat sous
+iii) réaffirmant que la responsabilité de la sûreté nucléaire incombe à l’Etat sous
 la juridiction duquel se trouve une installation nucléaire;
-iv) Désireuses de promouvoir une véritable culture de sûreté nucléaire;
+iv) désireuses de promouvoir une véritable culture de sûreté nucléaire;
 v)
 
-Conscientes que les accidents survenant dans les installations nucléaires peuvent avoir des incidences transfrontières;
+conscientes que les accidents survenant dans les installations nucléaires peuvent avoir des incidences transfrontières;
 
-vi) Ayant présentes à l’esprit la Convention sur la protection physique des
+vi) ayant présentes à l’esprit la Convention sur la protection physique des
 matières nucléaires (1980)2, la Convention sur la notification rapide d’un
 accident nucléaire (1986)3 et la Convention sur l’assistance en cas d’accident
 nucléaire ou de situation d’urgence radiologique (1986)4;
-vii) Affirmant l’importance de la coopération internationale pour améliorer la
-sûreté nucléaire par le biais des mécanismes bilatéraux et multilatéraux existants et de l’élaboration de la présente Convention incitative;
-viii) Considérant que la présente Convention comporte l’engagement d’appliquer
+vii) affirmant l’importance de la coopération internationale pour améliorer la sûreté nucléaire par le biais des mécanismes bilatéraux et multilatéraux existants et de l’élaboration de la présente Convention incitative;
+viii) considérant que la présente Convention comporte l’engagement d’appliquer
 des principes fondamentaux de sûreté pour les installations nucléaires plutôt
 que des normes de sûreté détaillées et qu’il existe, en matière de sûreté, des
 orientations définies au niveau international qui sont actualisées de temps à
@@ -72,15 +72,15 @@ RS 0.732.321.2
 
 Energie
 
-ix) Affirmant la nécessité d’entreprendre rapidement l’élaboration d’une convention internationale sur la sûreté de la gestion des déchets radioactifs dès
+ix) affirmant la nécessité d’entreprendre rapidement l’élaboration d’une convention internationale sur la sûreté de la gestion des déchets radioactifs dès
 que le processus d’élaboration des fondements de la sûreté de la gestion des
 déchets qui est en cours aura abouti à un large accord international;
 x)
 
-Considérant qu’il est utile de poursuivre les travaux techniques sur la sûreté
+considérant qu’il est utile de poursuivre les travaux techniques sur la sûreté
 d’autres parties du cycle du combustible nucléaire et que ces travaux pourraient, à terme, faciliter le développement des instruments internationaux
 actuels ou futurs;
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 
 Chapitre premier
 Objectifs, définitions et champ d’application
@@ -125,9 +125,9 @@ ii)
 
 Par «organisme de réglementation», il faut entendre, pour chaque Partie contractante, un ou plusieurs organismes investis par celle-ci du pouvoir juridique de délivrer des autorisations et d’élaborer la réglementation en matière
 
-Sûreté nucléaire – Conv.
-
 0.732.020
+
+Sûreté nucléaire
 
 de choix de site, de conception, de construction, de mise en service,
 d’exploitation ou de déclassement des installations nucléaires;
@@ -225,11 +225,11 @@ Chaque Partie contractante prend les mesures appropriées pour que toutes les or
 
 4
 
-Sûreté nucléaire – Conv.
+0.732.020
+
+Sûreté nucléaire
 
 Art. 11
-
-0.732.020
 
 Ressources financières et humaines
 
@@ -331,11 +331,11 @@ de vue de la sûreté.
 
 6
 
-Sûreté nucléaire – Conv.
+0.732.020
+
+Sûreté nucléaire
 
 Art. 18
-
-0.732.020
 
 Conception et construction
 
@@ -440,9 +440,9 @@ iii) La procédure d’examen de ces rapports.
 
 8
 
-Sûreté nucléaire – Conv.
-
 0.732.020
+
+Sûreté nucléaire
 
 2. Aux réunions d’examen, les Parties contractantes peuvent, au besoin, réexaminer
 les arrangements pris en vertu des al. i) à iii) ci-dessus et adopter des révisions par
@@ -547,11 +547,11 @@ de régler ce désaccord.
 
 10
 
-Sûreté nucléaire – Conv.
+0.732.020
+
+Sûreté nucléaire
 
 Art. 30
-
-0.732.020
 
 Signature, ratification, acceptation, approbation, adhésion
 
@@ -654,9 +654,9 @@ ii)
 De la date à laquelle la Convention entre en vigueur, conformément à
 l’art. 31;
 
-Sûreté nucléaire – Conv.
-
 0.732.020
+
+Sûreté nucléaire
 
 iii) Des notifications de dénonciation de la Convention faites conformément à
 l’art. 33 et de la date de ces notifications;
@@ -681,22 +681,25 @@ Fait à Vienne, le 17 juin 1994.
 
 Energie
 
-Champ d’application le 20 avril 20105
+Champ d’application le 15 décembre 20115
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Afrique du Sud
+Albanie
 Allemagne
 Arabie Saoudite
 Argentine
 Arménie
 Australie
 Autriche**
+Bahreïn
 Bangladesh
 Bélarus
 Belgique
+Bosnie et Herzégovine
 Brésil
 Bulgarie
 Canada
@@ -715,29 +718,24 @@ Estonie
 Etats-Unis
 Finlande
 France
+Ghana
 Grèce
 Hongrie
 Inde
-Indonésie
-Irlande
-Islande
-Italie
-Japon
-Jordanie
-Koweït
-Lettonie
-Liban
 
 24 décembre
+29 juin
 20 janvier
 18 mars
 17 avril
 21 septembre
 24 décembre
 26 août
+11 octobre
 21 septembre
 29 octobre
 13 janvier
+21 juin
 4 mars
 8 novembre
 12 décembre
@@ -746,15 +744,18 @@ Liban
 17 mars
 
 1996
+2011 A
 1997
 2010 A
 1997
 1998
 1996
 1997
+2011 A
 1995
 1998 A
 1997
+2010 A
 1997
 1995
 1995
@@ -763,15 +764,18 @@ Liban
 1999 A
 
 24 mars
+27 septembre
 20 avril
 16 juin
 16 juillet
 20 décembre
 24 mars
 24 novembre
+9 février
 24 octobre
 27 janvier
 13 avril
+19 septembre
 2 juin
 24 octobre
 24 octobre
@@ -780,15 +784,18 @@ Liban
 15 juin
 
 1997
+2011
 1997
 2010
 1997
 1998
 1997
 1997
+2011
 1996
 1999
 1997
+2010
 1997
 1996
 1996
@@ -806,18 +813,10 @@ Liban
 11 avril
 22 janvier
 13 septembre
+1er juin
 20 juin
 18 mars
 31 mars
-12 avril
-11 juillet
-4 juin
-15 avril
-12 mai
-12 juin
-11 mai
-25 octobre
-5 juin
 
 2000 A
 1995
@@ -829,18 +828,10 @@ Liban
 1999
 1996
 1995
+2011
 1997
 1996
 2005
-2002
-1996
-2008
-1998
-1995
-2009
-2006 A
-1996 A
-1996
 
 30 avril
 24 octobre
@@ -852,18 +843,10 @@ Liban
 10 juillet
 24 octobre
 24 octobre
+30 août
 18 septembre
 24 octobre
 29 juin
-11 juillet
-24 octobre
-2 septembre
-14 juillet
-24 octobre
-10 septembre
-9 août
-23 janvier
-24 octobre
 
 2000
 1996
@@ -875,18 +858,10 @@ Liban
 1999
 1996
 1996
+2011
 1997
 1996
 2005
-2002
-1996
-2008
-1998
-1996
-2009
-2006
-1997
-1996
 
 5
 
@@ -894,18 +869,29 @@ Liban
 
 Entrée en vigueur
 
+RO 1997 2392, 2003 3314, 2007 2053, 2010 2189 et 2012 381.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 0.732.020
 
-Sûreté nucléaire – Conv.
+Sûreté nucléaire
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Indonésie
+Irlande
+Islande
+Italie
+Japon
+Jordanie
+Kazakhstan
+Koweït
+Lettonie
+Liban
 Libye
 Lituanie
 Luxembourg
@@ -935,10 +921,22 @@ Slovénie
 Sri Lanka
 Suède
 Suisse
+Tunisie
 Turquie
 Ukraine*
 Uruguay
+Vietnam
 
+12 avril
+11 juillet
+4 juin
+15 avril
+12 mai
+12 juin
+10 mars
+11 mai
+25 octobre
+5 juin
 13 août
 12 juin
 7 avril
@@ -968,15 +966,24 @@ Uruguay
 11 août
 11 septembre
 12 septembre
+21 avril
 8 mars
 8 avril
 3 septembre
-
-*
-**
+16 avril
 
 Entrée en vigueur
 
+2002
+1996
+2008
+1998
+1995
+2009
+2010
+2006 A
+1996 A
+1996
 2009 A
 1996
 1997
@@ -1006,10 +1013,22 @@ Entrée en vigueur
 1999 A
 1995
 1996
+2010
 1995
 1998
 2003
+2010 A
 
+11 juillet
+24 octobre
+2 septembre
+14 juillet
+24 octobre
+10 septembre
+8 juin
+9 août
+23 janvier
+24 octobre
 11 novembre
 24 octobre
 6 juillet
@@ -1039,10 +1058,22 @@ Entrée en vigueur
 9 novembre
 24 octobre
 11 décembre
+20 juillet
 24 octobre
 7 juillet
 2 décembre
+15 juillet
 
+2002
+1996
+2008
+1998
+1996
+2009
+2010
+2006
+1997
+1996
 2009
 1996
 1997
@@ -1072,21 +1103,32 @@ Entrée en vigueur
 1999
 1996
 1996
+2010
 1996
 1998
 2003
-
-Réserves et déclarations.
-Objections.
-Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
-et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
-http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+2010
 
 15
 
 0.732.020
 
+Etats parties
+*
+**
+
 16
 
 Energie
+
+Ratification
+Adhésion (A)
+
+Entrée en vigueur
+
+Réserves et déclarations.
+Objections.
+Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français
+et en anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP),
+Section des traités internationaux, 3003 Berne.

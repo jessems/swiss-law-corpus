@@ -4,8 +4,8 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Übereinkommen vom 17. Juni 1994 über nukleare Sicherheit"
 lang: "de"
-version: "2010-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20100420/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20100420-de-pdf-a.pdf"
+version: "2011-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20111215/de/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20111215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. Juni 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 12. September 1996
 In Kraft getreten für die Schweiz am 11. Dezember 1996
 
-(Stand am 20. April 2010)
+(Stand am 15. Dezember 2011)
 
 Präambel
 Die Vertragsparteien
@@ -46,9 +46,7 @@ vi) eingedenk des Übereinkommens von 19803 über den physischen Schutz von
 Kernmaterial, des Übereinkommens von 19864 über die frühzeitige Benachrichtigung bei nuklearen Unfällen und des Übereinkommens von 19865 über
 Hilfeleistung bei nuklearen Unfällen oder strahlungsbedingten Notfällen;
 vii) in Bekräftigung der Bedeutung internationaler Zusammenarbeit zur Verbesserung der nuklearen Sicherheit durch bestehende zweiseitige und mehrseitige Mechanismen und die Schaffung dieses wegbereitenden Übereinkommens;
-viii) in der Erkenntnis, dass dieses Übereinkommen eine Verpflichtung zur Anwendung von Grundsätzen der Sicherheit für Kernanlagen und nicht so sehr
-von Sicherheitsanforderungen im einzelnen schafft und dass es international
-ausgearbeitete Sicherheitsrichtlinien gibt, die von Zeit zu Zeit auf den neuesten Stand gebracht werden und somit richtungweisend sein können, wie mit
+
 AS 1997 2380; BBl 1995 IV 1343
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
@@ -67,6 +65,9 @@ SR 0.732.321.2
 
 Energie
 
+viii) in der Erkenntnis, dass dieses Übereinkommen eine Verpflichtung zur Anwendung von Grundsätzen der Sicherheit für Kernanlagen und nicht so sehr
+von Sicherheitsanforderungen im einzelnen schafft und dass es international
+ausgearbeitete Sicherheitsrichtlinien gibt, die von Zeit zu Zeit auf den neuesten Stand gebracht werden und somit richtungweisend sein können, wie mit
 gegenwärtigen Möglichkeiten ein hoher Sicherheitsstand erreicht werden
 kann;
 ix) in Bekräftigung der Notwendigkeit, sofort mit der Ausarbeitung eines internationalen Übereinkommens über die Sicherheit im Umgang mit radioaktiven Abfällen zu beginnen, sobald der laufende Prozess der Entwicklung von
@@ -107,15 +108,16 @@ i)
 
 «Kernanlage» für jede Vertragspartei jedes ortsgebundene zivile Kernkraftwerk unter ihrer Hoheitsgewalt einschliesslich solcher Lagerungs-, Handhabungs- und Bearbeitungseinrichtungen für radioaktives Material, die sich
 auf demselben Gelände befinden und mit dem Betrieb des Kernkraftwerks
-unmittelbar zusammenhängen. Ein solches Werk gilt nicht mehr als Kernanlage, sobald alle nuklearen Brennelemente endgültig aus dem Reaktorkern
-entfernt, in Übereinstimmung mit genehmigten Verfahren sicher gelagert
-worden sind und die staatliche Stelle einem Stillegungsprogramm zugestimmt hat;
+unmittelbar zusammenhängen. Ein solches Werk gilt nicht mehr als Kernan-
 
-Nukleare Sicherheit. Übereink.
-
-ii)
+Nukleare Sicherheit
 
 0.732.020
+
+lage, sobald alle nuklearen Brennelemente endgültig aus dem Reaktorkern
+entfernt, in Übereinstimmung mit genehmigten Verfahren sicher gelagert
+worden sind und die staatliche Stelle einem Stillegungsprogramm zugestimmt hat;
+ii)
 
 «staatliche Stelle» für jede Vertragspartei eine oder mehrere Stellen, die von
 dieser Vertragspartei mit der rechtlichen Befugnis ausgestattet sind, Genehmigungen zu erteilen und Standortwahl, Auslegung, Bau, Inbetriebnahme,
@@ -215,7 +217,7 @@ Vorrang einräumen.
 
 4
 
-Nukleare Sicherheit. Übereink.
+Nukleare Sicherheit
 
 Art. 11
 
@@ -317,7 +319,7 @@ selbst beurteilen und eigene Bewertungen vornehmen können.
 
 6
 
-Nukleare Sicherheit. Übereink.
+Nukleare Sicherheit
 
 Art. 18
 
@@ -416,7 +418,7 @@ i)
 
 Richtlinien hinsichtlich Form und Gliederung der nach Artikel 5 vorzulegenden Berichte;
 
-Nukleare Sicherheit. Übereink.
+Nukleare Sicherheit
 
 ii)
 
@@ -520,7 +522,7 @@ möglich sein, kann die Organisation solche Dienstleistungen erbringen, falls fr
 
 10
 
-Nukleare Sicherheit. Übereink.
+Nukleare Sicherheit
 
 0.732.020
 
@@ -606,22 +608,22 @@ Depositar in Kraft. Für eine Vertragspartei, welche die betreffenden Änderunge
 später ratifiziert, annimmt, genehmigt oder bestätigt, treten die Änderungen am
 neunzigsten Tag, nachdem die Vertragspartei die entsprechende Urkunde hinterlegt
 hat, in Kraft.
-
 Art. 33
 
 Kündigung
 
 (1) Jede Vertragspartei kann dieses Übereinkommen durch eine an den Depositar
 gerichtete schriftliche Notifikation kündigen.
-12
-
-Nukleare Sicherheit. Übereink.
-
-0.732.020
-
 (2) Die Kündigung wird ein Jahr nach Eingang der Notifikation beim Depositar
 oder zu einem späteren in der Notifikation festgelegten Zeitpunkt wirksam.
+
+12
+
+Nukleare Sicherheit
+
 Art. 34
+
+0.732.020
 
 Depositar
 
@@ -660,7 +662,7 @@ Geschehen zu Wien am 17. Juni 1994.
 
 Energie
 
-Geltungsbereich am 20. April 20106
+Geltungsbereich am 15. Dezember 20116
 Vertragsstaaten
 
 Ratifikation
@@ -668,12 +670,15 @@ Beitritt (B)
 
 Inkrafttreten
 
+Albanien
 Argentinien
 Armenien
 Australien
+Bahrain
 Bangladesch
 Belarus
 Belgien
+Bosnien und Herzegowina
 Brasilien
 Bulgarien
 Chile
@@ -685,6 +690,7 @@ Europäische Atomgemeinschaft
 (EURATOM)
 Finnland
 Frankreich
+Ghana
 Griechenland
 Indien
 Indonesien
@@ -694,29 +700,29 @@ Italien
 Japan
 Jordanien
 Kanada
+Kasachstan
 Korea (Süd-)
 Kroatien
 Kuwait
 Lettland
 Libanon
 Libyen
-Litauen
-Luxemburg
-Mali
-Malta
-Mazedonien
-Mexiko
-Moldau
 
+29. Juni
+2011 B
 17. April
 1997
 21. September 1998
 24. Dezember 1996
+11. Oktober
+2011 B
 21. September 1995
 29. Oktober
 1998 B
 13. Januar
 1997
+21. Juni
+2010 B
 4. März
 1997
 8. November 1995
@@ -729,17 +735,21 @@ Moldau
 3. Februar
 2006 B
 
+27. September 2011
 16. Juli
 1997
 20. Dezember 1998
 24. März
 1997
+9. Februar
+2011
 24. Oktober
 1996
 27. Januar
 1999
 13. April
 1997
+19. September 2010
 2. Juni
 1997
 24. Oktober
@@ -760,6 +770,8 @@ Moldau
 22. Januar
 1996
 13. September 1995
+1. Juni
+2011
 20. Juni
 1997
 31. März
@@ -777,6 +789,8 @@ Moldau
 12. Juni
 2009
 12. Dezember 1995
+10. März
+2010
 19. September 1995
 18. April
 1996
@@ -788,19 +802,6 @@ Moldau
 1996
 13. August
 2009 B
-12. Juni
-1996
-7. April
-1997
-13. Mai
-1996
-15. November 2007 B
-15. März
-2006 B
-26. Juli
-1996
-7. Mai
-1998 B
 
 30. April
 2000
@@ -808,6 +809,8 @@ Moldau
 1996
 24. Oktober
 1996
+30. August
+2011
 18. September 1997
 29. Juni
 2005
@@ -823,6 +826,8 @@ Moldau
 10. September 2009
 24. Oktober
 1996
+8. Juni
+2010
 24. Oktober
 1996
 24. Oktober
@@ -834,31 +839,18 @@ Moldau
 24. Oktober
 1996
 11. November 2009
-24. Oktober
-1996
-6. Juli
-1997
-24. Oktober
-1996
-13. Februar
-2008
-13. Juni
-2006
-24. Oktober
-1996
-5. August
-1998
 
 6
 
 14
 
+AS 1997 2392, 2003 3314, 2007 2053, 2010 2189 und 2012 381.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 0.732.020
 
-Nukleare Sicherheit. Übereink.
+Nukleare Sicherheit
 
 Vertragsstaaten
 
@@ -867,6 +859,13 @@ Beitritt (B)
 
 Inkrafttreten
 
+Litauen
+Luxemburg
+Mali
+Malta
+Mazedonien
+Mexiko
+Moldau
 Niederlande*
 Nigeria
 Norwegen
@@ -888,6 +887,7 @@ Spanien
 Sri Lanka
 Südafrika
 Tschechische Republik
+Tunesien
 Türkei
 Ukraine*
 Ungarn
@@ -898,8 +898,20 @@ Vereinigtes Königreich*
 Guernsey
 Insel Man
 Jersey
-Zypern
 
+12. Juni
+1996
+7. April
+1997
+13. Mai
+1996
+15. November 2007 B
+15. März
+2006 B
+26. Juli
+1996
+7. Mai
+1998 B
 15. Oktober
 1996
 4. April
@@ -933,6 +945,8 @@ Zypern
 1999 B
 24. Dezember 1996
 18. September 1995
+21. April
+2010
 8. März
 1995
 8. April
@@ -952,9 +966,21 @@ Zypern
 1996
 17. Januar
 1996
-17. März
-1999 B
 
+24. Oktober
+1996
+6. Juli
+1997
+24. Oktober
+1996
+13. Februar
+2008
+13. Juni
+2006
+24. Oktober
+1996
+5. August
+1998
 13. Januar
 1997
 3. Juli
@@ -992,6 +1018,8 @@ Zypern
 1997
 24. Oktober
 1996
+20. Juli
+2010
 24. Oktober
 1996
 7. Juli
@@ -1011,20 +1039,40 @@ Zypern
 1996
 24. Oktober
 1996
-15. Juni
-1999
-
-* Vorbehalte und Erklärungen
-** Einwendung.
-
-Die Vorbehalte Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
-französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 
 15
 
 0.732.020
 
-16
-
 Energie
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Vietnam
+Zypern
+
+16. April
+17. März
+
+* Vorbehalte und Erklärungen
+** Einwendung.
+
+Inkrafttreten
+
+2010 B
+1999 B
+
+15. Juli
+15. Juni
+
+2010
+1999
+
+Die Vorbehalte Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die
+französischen und englischen Texte können auf der Internetseite der Vereinten Nationen:
+http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+
+16

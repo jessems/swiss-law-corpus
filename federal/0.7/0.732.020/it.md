@@ -4,13 +4,14 @@ sr: "0.732.020"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380"
 title: "Convenzione del 17 giugno 1994 sulla sicurezza nucleare"
 lang: "it"
-version: "2010-04-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20100420/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20100420-it-pdf-a.pdf"
+version: "2011-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2380_2380_2380/20111215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1997-2380_2380_2380-20111215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.732.020
 Traduzione1
+
+0.732.020
 
 Convenzione
 sulla sicurezza nucleare
@@ -19,7 +20,7 @@ Approvata dall’Assemblea federale il 20 giugno 19962
 Ratificata dalla Svizzera con strumento depositato il 12 settembre 1996
 Entrata in vigore per la Svizzera l’11 dicembre 1996
 
-(Stato 20 aprile 2010)
+(Stato 15 dicembre 2011)
 
 Preambolo
 Le Parti contraenti,
@@ -51,6 +52,7 @@ principi fondamentali di sicurezza per gli impianti nucleari piuttosto che
 norme di sicurezza dettagliate e che esistono in materia di sicurezza orientamenti definiti a livello internazionale che vengono aggiornati periodicamente
 e che possono dunque fornire indicazioni sui mezzi più recenti per ottenere
 un elevato livello di sicurezza;
+
 RU 1997 2380; FF 1995 IV 1224
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -118,7 +120,7 @@ connesse all’utilizzazione della centrale elettronucleare. Tale centrale cessa
 di essere un impianto nucleare quando tutti gli elementi combustibili nucleari sono stati ritirati definitivamente dal cuore del reattore ed immagazzinati
 in maniera sicura, in conformità con le procedure approvate, ed un programma di declassamento è stato approvato dall’organismo di regolamentazione.
 
-Sicurezza nucleare – Conv.
+Sicurezza nucleare
 
 ii)
 
@@ -224,7 +226,7 @@ che svolgono attività direttamente attinenti agli impianti nucleari stabiliscan
 
 4
 
-Sicurezza nucleare – Conv.
+Sicurezza nucleare
 
 Art. 11
 
@@ -333,7 +335,7 @@ i)
 
 al momento della progettazione e costruzione di un impianto nucleare, vengano previsti diversi metodi e livelli di protezione affidabili (difesa in profondità) contro la fuoruscita di materie radioattive, in vista di prevenire inci-
 
-Sicurezza nucleare – Conv.
+Sicurezza nucleare
 
 0.732.020
 
@@ -436,7 +438,7 @@ possono inoltre emendare per consenso le regole di procedura e le regole finanzi
 
 8
 
-Sicurezza nucleare – Conv.
+Sicurezza nucleare
 
 Art. 23
 
@@ -547,7 +549,7 @@ dagli Stati firmatari.
 
 10
 
-Sicurezza nucleare – Conv.
+Sicurezza nucleare
 
 0.732.020
 
@@ -655,7 +657,7 @@ vigore di tali emendamenti in conformità con l’articolo 32.
 
 12
 
-Sicurezza nucleare – Conv.
+Sicurezza nucleare
 
 Art. 35
 
@@ -677,20 +679,23 @@ Fatto a Vienna, il 17 giugno 1994.
 
 Energia
 
-Campo d’applicazione il 20 aprile 20106
+Campo d’applicazione il 15 dicembre 20116
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Albania
 Arabia Saudita
 Argentina
 Armenia
 Australia
 Austria**
+Bahrein
 Bangladesh
 Belarus
 Belgio
+Bosnia ed Erzegovina
 Brasile
 Bulgaria
 Canada
@@ -708,6 +713,7 @@ Estonia
 Finlandia
 Francia
 Germania
+Ghana
 Giappone
 Giordania
 Grecia
@@ -715,23 +721,18 @@ India
 Indonesia
 Irlanda
 Islanda
-Italia
-Kuwait
-Lettonia
-Libano
-Libia
-Lituania
-Lussemburgo
-Macedonia
 
+29 giugno
 18 marzo
 17 aprile
 21 settembre
 24 dicembre
 26 agosto
+11 ottobre
 21 settembre
 29 ottobre
 13 gennaio
+21 giugno
 4 marzo
 8 novembre
 12 dicembre
@@ -741,14 +742,17 @@ Macedonia
 17 marzo
 31 gennaio
 
+2011 A
 2010 A
 1997
 1998
 1996
 1997
+2011 A
 1995
 1998 A
 1997
+2010 A
 1997
 1995
 1995
@@ -758,14 +762,17 @@ Macedonia
 1999 A
 2000 A
 
+27 settembre
 16 giugno
 16 luglio
 20 dicembre
 24 marzo
 24 novembre
+9 febbraio
 24 ottobre
 27 gennaio
 13 aprile
+19 settembre
 2 giugno
 24 ottobre
 24 ottobre
@@ -775,14 +782,17 @@ Macedonia
 15 giugno
 30 aprile
 
+2011
 2010
 1997
 1998
 1997
 1997
+2011
 1996
 1999
 1997
+2010
 1997
 1996
 1996
@@ -800,6 +810,7 @@ Macedonia
 22 gennaio
 13 settembre
 20 gennaio
+1° giugno
 12 maggio
 12 giugno
 20 giugno
@@ -807,14 +818,6 @@ Macedonia
 12 aprile
 11 luglio
 4 giugno
-15 aprile
-11 maggio
-25 ottobre
-5 giugno
-13 agosto
-12 giugno
-7 aprile
-15 marzo
 
 1995
 1996
@@ -824,6 +827,7 @@ Macedonia
 1996
 1995
 1997
+2011
 1995
 2009
 1997
@@ -831,14 +835,6 @@ Macedonia
 2002
 1996
 2008
-1998
-2006 A
-1996 A
-1996
-2009 A
-1996
-1997
-2006 A
 
 24 ottobre
 24 ottobre
@@ -848,6 +844,7 @@ Macedonia
 24 ottobre
 24 ottobre
 20 aprile
+30 agosto
 24 ottobre
 10 settembre
 18 settembre
@@ -855,14 +852,6 @@ Macedonia
 11 luglio
 24 ottobre
 2 settembre
-14 luglio
-9 agosto
-23 gennaio
-24 ottobre
-11 novembre
-24 ottobre
-6 luglio
-13 giugno
 
 1996
 1996
@@ -872,6 +861,7 @@ Macedonia
 1996
 1996
 1997
+2011
 1996
 2009
 1997
@@ -879,14 +869,6 @@ Macedonia
 2002
 1996
 2008
-1998
-2006
-1997
-1996
-2009
-1996
-1997
-2006
 
 6
 
@@ -894,18 +876,28 @@ Macedonia
 
 Entrata in vigore
 
+RU 1997 2392, 2003 3314, 2007 2053, 2010 2189 e 2012 381.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 0.732.020
 
-Sicurezza nucleare – Conv.
+Sicurezza nucleare
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Italia
+Kazakistan
+Kuwait
+Lettonia
+Libano
+Libia
+Lituania
+Lussemburgo
+Macedonia
 Mali
 Malta
 Messico
@@ -933,11 +925,20 @@ Stati Uniti
 Sudafrica
 Svezia
 Svizzera
+Tunisia
 Turchia
 Ucraina*
 Ungheria
-Uruguay
 
+15 aprile
+10 marzo
+11 maggio
+25 ottobre
+5 giugno
+13 agosto
+12 giugno
+7 aprile
+15 marzo
 13 maggio
 15 novembre
 26 luglio
@@ -965,16 +966,22 @@ Uruguay
 24 dicembre
 11 settembre
 12 settembre
+21 aprile
 8 marzo
 8 aprile
 18 marzo
-3 settembre
-
-*
-**
 
 Entrata in vigore
 
+1998
+2010
+2006 A
+1996 A
+1996
+2009 A
+1996
+1997
+2006 A
 1996
 2007 A
 1996
@@ -1002,11 +1009,20 @@ Entrata in vigore
 1996
 1995
 1996
+2010
 1995
 1998
 1996
-2003
 
+14 luglio
+8 giugno
+9 agosto
+23 gennaio
+24 ottobre
+11 novembre
+24 ottobre
+6 luglio
+13 giugno
 24 ottobre
 13 febbraio
 24 ottobre
@@ -1034,11 +1050,20 @@ Entrata in vigore
 24 marzo
 24 ottobre
 11 dicembre
+20 luglio
 24 ottobre
 7 luglio
 24 ottobre
-2 dicembre
 
+1998
+2010
+2006
+1997
+1996
+2009
+1996
+1997
+2006
 1996
 2008
 1996
@@ -1066,21 +1091,46 @@ Entrata in vigore
 1997
 1996
 1996
+2010
 1996
 1998
 1996
-2003
-
-Riserve e dichiarazioni.
-Obiezioni.
-Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
-possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
-Sezione trattati internazionali, 3003 Berna.
 
 15
 
 0.732.020
 
+Energia
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+
+Uruguay
+Vietnam
+
+3 settembre
+16 aprile
+
+*
+**
+
 16
 
-Energia
+Entrata in vigore
+
+2003
+2010 A
+
+2 dicembre
+15 luglio
+
+2003
+2010
+
+Riserve e dichiarazioni.
+Obiezioni.
+Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
+possono consultare sotto: http://treaties.un.org/ od ottenere presso il DDIP/DFAE,
+Sezione trattati internazionali, 3003 Berna.
