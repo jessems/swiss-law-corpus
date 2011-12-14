@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/263"
 title: "Ordonnance du 2 avril 2008 sur la sécurité des machines (Ordonnance sur les machines, OMach)"
 short: "OMach"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-263-20100701-fr-pdf-a.pdf"
+version: "2011-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20111215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-263-20111215-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la sécurité des machines
 819.14
 
 (Ordonnance sur les machines, OMach)
-du 2 avril 2008 (Etat le 1er juillet 2010)
+du 2 avril 2008 (Etat le 15 décembre 2011)
 
 Le Conseil fédéral suisse,
 en application de l’art. 4 de la loi du 12 juin 2009 sur la sécurité des produits
@@ -32,18 +32,18 @@ Objet, champ d’application, définitions et droit applicable
 
 1 La présente ordonnance règle la mise en circulation et la surveillance du marché
 
-des machines, telles que les entend la directive relative aux machines 2006/ 42/CE6
-(la directive relative aux machines). 7
+des machines, telles que les entend la directive 2006/42/CE6 (directive UE relative
+aux machines).7
 2 Le champ d’application de la présente ordonnance est celui circonscrit par l’art. 1
 
-de la directive 2006/42/CE relative aux machines8. L’art. 3 de cette directive
-s’applique par analogie. Les actes législatifs suisses énumérés à l’annexe 1, ch. 2,
-s’appliquent à la place des actes de la CE auxquels l’art. 1, al. 2, let. e et k, de la
-directive relative aux machines renvoie.
+de la directive UE relative aux machines. L’art. 3 de cette directive s’applique par
+analogie. Les actes législatifs suisses énumérés à l’annexe 1, ch. 2, s’appliquent à la
+place des actes de l’UE auxquels l’art. 1, al. 2, let. e et k, de la directive UE relative
+aux machines renvoie. 8
 3 Les notions employées dans la présente ordonnance ont le sens défini à l’art. 2 de
 
-la directive 2006/42/CE relative aux machines; les correspondances indiquées à
-l’annexe 1, ch. 1, de la présente ordonnance sont réservées.
+la directive UE relative aux machines9; les correspondances indiquées à l’annexe 1,
+ch. 1, de la présente ordonnance sont réservées.
 
 RO 2008 1785
 1
@@ -59,16 +59,17 @@ Nouvelle teneur selon le ch. II 8 de l'annexe 4 à l'O du 19 mai 2010 sur la sé
 produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
 6
 Directive 2006/42/CE du Parlement européen et du Conseil du 17 mai 2006 relative aux
-machines et modifiant la directive 95/16/CE (refonte), JO L 157 du 9.6.2006, p. 24,
-rectifié par JO L 76 du 16.3.2007, p. 35; rectifié la dernière fois par le règlement (CE)
-no 596/2009, JO L 188 du 18.7.2009, p.14.
+machines et modifiant la directive 95/16/CE (refonte), JO L 157 du 9.6.2006, p. 24, modifiée en dernier lieu par la directive 2009/127/CE, JO L 310 du 25.11.2009, p. 29.
 7
-Nouvelle teneur selon le ch. II 8 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
-produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+Nouvelle teneur selon le ch. I de l’O du 20 avril 2011, en vigueur depuis le 15 déc. 2011
+(RO 2011 1755).
 8
-Nouvelle expression selon le ch. II 8 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
-produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583). Il a été tenu compte de
-cette modification dans tout le présent texte.
+Nouvelle teneur selon le ch. I de l’O du 20 avril 2011, en vigueur depuis le 15 déc. 2011
+(RO 2011 1755).
+9
+Nouvelle expression selon le ch. I de l’O du 20 avril 2011, en vigueur depuis le
+15 déc. 2011 (RO 2011 1755). Il a été tenu compte de cette modification dans tout le
+présent texte.
 
 1
 
@@ -79,46 +80,52 @@ Lutte contre les accidents
 4 Lorsque la présente ordonnance ne contient pas de dispositions spécifiques, ce sont
 
 les dispositions de l’ordonnance du 19 mai 2010 sur la sécurité des produits
-(OSPro)9 qui s’appliquent. 10
+(OSPro)10 qui s’appliquent. 11
 Art. 2
 
 Conditions de la mise en circulation
 
 1 Les machines ne peuvent être mises en circulation que:
 
-a.
-
-si elles ne mettent pas en danger ni la sécurité ni la santé des personnes et
-des éventuels animaux domestiques, ni l’intégrité des biens, lorsqu’elles sont
-installées et entretenues correctement et utilisées conformément à leur destination ou dans des conditions raisonnablement prévisibles, et
-
+a. 12 si, lorsqu’elles sont installées et entretenues correctement et utilisées conformément à leur destination ou dans des conditions raisonnablement prévisibles, elles ne mettent en danger ni la sécurité ni la santé des personnes et des
+éventuels animaux domestiques, ni l’intégrité des biens, ni l’environnement,
+pour autant qu’il existe pour ces machines des prescriptions spécifiques relatives à l’environnement dans la directive UE relative aux machines; et
 b.
 
 si elles satisfont aux exigences énoncées dans les dispositions suivantes de la
-directive 2006/42/CE relative aux machines11: l’art. 5, al. 1, let. a à e, ainsi
-qu’al. 2 et 3, et les art. 12 et 13.
+directive UE relative aux machines13: l’art. 5, al. 1, let. a à e, ainsi qu’al. 2 et
+3, et les art. 12 et 13.
 
 2 La mise en service de machines vaut mise en circulation lorsqu’il n’y a pas eu de
 mise en circulation préalable.
 3 La présentation de machines lors de foires, d’expositions ou d’événements de ce
 
-genre est régie par l’art. 6, al. 3, de la directive 2006/42/CE relative aux machines.
+genre est régie par l’art. 6, al. 3, de la directive UE relative aux machines.
 Art. 3
 
 Normes techniques
 
 Le Secrétariat d’Etat à l’économie (SECO) désigne les normes techniques propres à
 concrétiser les exigences essentielles de santé et de sécurité énoncées dans
-l’annexe I de la directive 2006/42/CE relative aux machines12.
+l’annexe I de la directive UE relative aux machines14.
 Art. 4
 
 Organismes d’évaluation de la conformité
 
 1 Les organismes d’évaluation de la conformité doivent, chacun dans leur domaine:
 
+10
+11
+12
+13
+14
+15
+
+2
+
 a.
 
-être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation13;
+être accrédités conformément à l’ordonnance du 17 juin 1996 sur l’accréditation et la désignation15;
 
 b.
 
@@ -128,43 +135,35 @@ c.
 
 être habilités à un autre titre par le droit fédéral.
 
-2 Si le certificat d’examen de type ou l’approbation d’un système d’assurance de la
-
-qualité est suspendu ou annulé ou soumis à des restrictions, ou encore si une
-intervention de l’autorité compétente peut se révéler nécessaire, l’organisme
-d’évaluation de la conformité en informe l’autorité fédérale compétente dans le
-domaine concerné.
-
-9
-10
-11
-12
-13
-
-2
-
 RS 930.111
 Nouvelle teneur selon le ch. II 8 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
 produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+Nouvelle teneur selon le ch. I de l’O du 20 avril 2011, en vigueur depuis le 15 déc. 2011
+(RO 2011 1755).
 Voir la note de bas de page sous art. 1, al. 1.
 Voir la note de bas de page sous art. 1, al. 1.
 RS 946.512
 
 Ordonnance sur les machines
 
-Art. 5
-
 819.14
 
-Surveillance du marché14
+2 Si le certificat d’examen de type ou l’approbation d’un système d’assurance de la
 
-1 La surveillance du marché est régi par les art. 20 à 28 OSPro 15.16
+qualité est suspendu ou annulé ou soumis à des restrictions, ou encore si une
+intervention de l’autorité compétente peut se révéler nécessaire, l’organisme
+d’évaluation de la conformité en informe l’autorité fédérale compétente dans le
+domaine concerné.
+Art. 5
+
+Surveillance du marché16
+
+1 La surveillance du marché est régi par les art. 20 à 28 OSPro 17.18
 2 Les organes de contrôle compétents mettent en œuvre en Suisse les mesures prises
 
-par la Commission européenne sur la base de l’art. 8 ou de l’art. 9 de la directive
-2006/42/CE relative aux machines17. Les interdictions de mise en circulation de
-machines, ses limitations et les retraits de machines sont publiés dans la Feuille
-fédérale.
+par la Commission européenne sur la base de l’art. 8 ou de l’art. 9 de la directive UE
+relative aux machines19. Les interdictions de mise en circulation de machines, ses
+limitations et les retraits de machines sont publiés dans la Feuille fédérale.
 Art. 6
 
 Modification du droit en vigueur
@@ -183,10 +182,10 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 29 décembre 2009.
 
-14
-15
 16
 17
+18
+19
 
 Nouvelle teneur selon le ch. II 8 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité des
 produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
@@ -201,14 +200,14 @@ Voir la note de bas de page sous art. 1, al. 1.
 
 Lutte contre les accidents
 
-Annexe 118
+Annexe 120
 (art. 1, al. 3)
 
 Correspondances terminologiques et correspondances
 d’actes législatifs
-1. L’interprétation correcte de la directive 2006/42/CE relative aux machines19, à
-laquelle la présente ordonnance renvoie, doit se faire sur la base des correspondances suivantes:
-Expression de la directive 2006/42/CE relative aux machines
+1. L’interprétation correcte de la directive UE relative aux machines21, à laquelle la
+présente ordonnance renvoie, doit se faire sur la base des correspondances suivantes:
+Expression de L’UE
 
 Expression suisse
 
@@ -256,21 +255,23 @@ Procédure d’examen CE de type
 
 procédure d’examen de type
 
-18
-19
+20
+
+21
 
 4
 
 Mise à jour selon le ch. II 8 de l'annexe 4 à l'O du 19 mai 2010 sur la sécurité
-des produits, en vigueur depuis le 1er juillet 2010 (RO 2010 2583).
+des produits (RO 2010 2583) et le ch. II de l’O du 20 avril 2011, en vigueur depuis le
+15 déc. 2011 (RO 2011 1755).
 Voir la note de bas de page sous art. 1, al. 1.
 
 Ordonnance sur les machines
 
 819.14
 
-2. Actes législatifs suisses correspondant aux directives CE citées dans la directive
-2006/42/CE relative aux machines20
+2. Actes législatifs suisses correspondant aux directives UE citées dans la directive
+UE relative aux machines22
 Directive 2003/37/CE: Directive 2003/37/CE du
 Parlement européen et du Conseil du 26 mai 2003
 concernant la réception par type des tracteurs
@@ -329,7 +330,16 @@ sur les matériels électriques à
 basse tension (OMBT;
 RS 734.26)
 
-20
+Règlement (CE) no 1107/2009: Règlement (CE)
+no 1107/2009 du Parlement européen et du Conseil
+du 21 octobre 2009 concernant la mise sur le marché des produits phytopharmaceutiques et abrogeant
+les directives 79/117/CEE et 91/414/CEE du
+Conseil (JO L 309 du 24.11.2009, p. 1)
+
+Ordonnance du 18 mai 2005
+sur les produits phytosanitaires (OPPh; RS 916.161)
+
+22
 
 Voir la note de bas de page sous art. 1, al. 1.
 
@@ -337,17 +347,47 @@ Voir la note de bas de page sous art. 1, al. 1.
 
 819.14
 
+Directive 2009/128/CE: Directive 2009/128/CE
+du Parlement européen et du Conseil du 21 octobre
+2009 instaurant un cadre d’action communautaire
+pour parvenir à une utilisation des pesticides compatible avec le développement durable (JO L 309
+du 24.11.2009, p. 71)
+
+6
+
 Lutte contre les accidents
 
+Les trois ordonnances suivantes:
+1. Ordonnance du 18 mai
+2005 sur les produits
+phytosanitaires (OPPh;
+RS 916.161),
+2. Ordonnance du 18 mai
+2005 sur la réduction des
+risques liés aux produits
+chimiques (ORRChim;
+RS 814.81),
+3. Ordonnance du 7 décembre 1998 sur les paiements
+directs (OPD; RS 910.13)
+
+Ordonnance sur les machines
+
+819.14
 Annexe 2
 (art. 6)
 
 Modification du droit en vigueur
 Les ordonnances ci-après sont modifiées comme suit:
-…21
+…23
 
-21
-
-6
+23
 
 Les modifications peuvent être consultées au RO 2008 1785.
+
+7
+
+819.14
+
+8
+
+Lutte contre les accidents

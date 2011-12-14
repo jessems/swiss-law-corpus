@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/263"
 title: "Verordnung vom 2. April 2008 über die Sicherheit von Maschinen (Maschinenverordnung, MaschV)"
 short: "MaschV"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-263-20100701-de-pdf-a.pdf"
+version: "2011-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20111215/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-263-20111215-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 819.14
 
 (Maschinenverordnung, MaschV)
-vom 2. April 2008 (Stand am 1. Juli 2010)
+vom 2. April 2008 (Stand am 15. Dezember 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 4 des Bundesgesetzes vom 12. Juni 20091 über
@@ -33,16 +33,12 @@ Gegenstand, Geltungsbereich, Begriffe und anwendbares Recht
 
 1 Diese Verordnung regelt das Inverkehrbringen und die Marktüberwachung betref-
 
-fend Maschinen nach der Maschinenrichtlinie 2006/42/EG6 (Maschinenrichtlinie).7
-2 Der
+fend Maschinen nach der Richtlinie 2006/42/EG6 (EU-Maschinenrichtlinie).7
+2 Der Geltungsbereich richtet sich nach Artikel 1 der EU-Maschinenrichtlinie. Deren
 
-Geltungsbereich richtet sich nach Artikel 1 der Maschinenrichtlinie
-2006/42/EG8. Deren Artikel 3 gilt sinngemäss. Anstelle der EG-Erlasse, auf die
-Artikel 1 Absatz 2 Buchstaben e und k der Maschinenrichtlinie verweist, gelten die
-schweizerischen Erlasse gemäss Anhang 1 Ziffer 2.
-3 Für die Begriffsbestimmungen gilt Artikel 2 der Maschinenrichtlinie 2006/42/EG;
-
-vorbehalten bleiben korrelierende Begriffe nach Anhang 1 Ziffer 1 dieser Verordnung.
+Artikel 3 gilt sinngemäss. Anstelle der EU-Erlasse, auf die Artikel 1 Absatz 2 Buchstaben e und k der EU-Maschinenrichtlinie verweist, gelten die schweizerischen
+Erlasse gemäss Anhang 1 Ziffer 2.8
+3 Für die Begriffsbestimmungen gilt Artikel 2 der EU-Maschinenrichtlinie9; vorbehalten bleiben korrelierende Begriffe nach Anhang 1 Ziffer 1 dieser Verordnung.
 
 AS 2008 1785
 1
@@ -59,14 +55,17 @@ in Kraft seit 1. Juli 2010 (AS 2010 2583).
 6
 Richtlinie 2006/42/EG des Europäischen Parlaments und des Rates vom 17. Mai 2006
 über Maschinen und zur Änderung der Richtlinie 95/16/EG (Neufassung), ABl. L 157
-vom 9.6.2006, S. 24; berichtigt durch ABl. L 76 vom 16.3.2007, S. 35; zuletzt geändert
-durch die Verordnung (EG) Nr. 596/2009, ABl. L 188 vom 18.7.2009, S. 14.
+vom 9.6.2006, S. 24; zuletzt geändert durch Richtlinie 2009/127/EG, ABl. L 310 vom
+25.11.2009, S. 29.
 7
-Fassung gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit,
-in Kraft seit 1. Juli 2010 (AS 2010 2583).
+Fassung gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 15. Dez. 2011
+(AS 2011 1755).
 8
-Ausdruck gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583). Diese Änd. wurde im ganzen Erlass
-berücksichtigt.
+Fassung gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 15. Dez. 2011
+(AS 2011 1755).
+9
+Ausdruck gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 15. Dez. 2011
+(AS 2011 1755). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 1
 
@@ -77,7 +76,7 @@ Unfallbekämpfung
 4 Soweit
 
 diese Verordnung keine besonderen Bestimmungen enthält, gelten für
-Maschinen die Bestimmungen der Verordnung vom 19. Mai 20109 über die Produktesicherheit (PrSV).10
+Maschinen die Bestimmungen der Verordnung vom 19. Mai 201010 über die Produktesicherheit (PrSV).11
 
 Art. 2
 
@@ -85,15 +84,13 @@ Voraussetzungen für das Inverkehrbringen
 
 1 Maschinen dürfen nur in Verkehr gebracht werden, wenn:
 
-a.
-
-sie bei ordnungsgemässer Installation und Wartung und bei bestimmungsgemässer oder vernünftigerweise vorhersehbarer Verwendung die Sicherheit
+a.12 sie bei ordnungsgemässer Installation und Wartung und bei bestimmungsgemässer oder vernünftigerweise vorhersehbarer Verwendung die Sicherheit
 und die Gesundheit von Personen und gegebenenfalls von Haustieren und
-Sachen nicht gefährden; und
-
+Sachen sowie, sofern für diese Maschinen in der EU-Maschinenrichtlinie
+spezifische Umweltvorschriften bestehen, die Umwelt nicht gefährden; und
 b.
 
-die Anforderungen nach den folgenden Bestimmungen der Maschinenrichtlinie 2006/42/EG11 erfüllt sind: Artikel 5 Absatz 1 Buchstaben a–e sowie
+die Anforderungen nach den folgenden Bestimmungen der EUMaschinenrichtlinie13 erfüllt sind: Artikel 5 Absatz 1 Buchstaben a–e sowie
 Absätze 2 und 3 und Artikel 12 und 13.
 
 2 Dem Inverkehrbringen gleichgestellt ist die Inbetriebnahme von Maschinen, falls
@@ -101,14 +98,14 @@ Absätze 2 und 3 und Artikel 12 und 13.
 zuvor kein Inverkehrbringen stattgefunden hat.
 3 Für das Vorführen von Maschinen an Messen, Ausstellungen und dergleichen gilt
 
-Artikel 6 Absatz 3 der Maschinenrichtlinie 2006/42/EG.
+Artikel 6 Absatz 3 der EU-Maschinenrichtlinie.
 Art. 3
 
 Technische Normen
 
 Das Staatssekretariat für Wirtschaft (SECO) bezeichnet die technischen Normen, die
 geeignet sind, die grundlegenden Sicherheits- und Gesundheitsschutzanforderungen
-nach Anhang I der Maschinenrichtlinie 2006/42/EG12 zu konkretisieren.
+nach Anhang I der EU-Maschinenrichtlinie14 zu konkretisieren.
 Art. 4
 
 Konformitätsbewertungsstellen
@@ -118,7 +115,7 @@ Konformitätsbewertungsstellen
 a.
 
 nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni
-199613 akkreditiert sein;
+199615 akkreditiert sein;
 
 b.
 
@@ -132,37 +129,38 @@ durch das Bundesrecht anderweitig ermächtigt sein.
 2 Die Konformitätsbewertungsstellen unterrichten die im betreffenden Sachbereich
 
 zuständigen Bundesbehörden, wenn die Baumusterprüfbescheinigung oder die
-Zulassung des Qualitätssicherungssystems ausgesetzt, widerrufen oder mit Einschränkungen versehen wird oder sich ein Eingreifen der zuständigen Behörde als
-erforderlich erweisen könnte.
-
-9
-10
+Zulassung des Qualitätssicherungssystems ausgesetzt, widerrufen oder mit Ein10
 11
 12
 13
+14
+15
 
 2
 
 SR 930.111
 Fassung gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit,
 in Kraft seit 1. Juli 2010 (AS 2010 2583).
+Fassung gemäss Ziff. I der V vom 20. April 2011, in Kraft seit 15. Dez. 2011
+(AS 2011 1755).
 Siehe Fussnote zu Art. 1 Abs. 1.
 Siehe Fussnote zu Art. 1 Abs. 1.
 SR 946.512
 
 Maschinenverordnung
 
-Art. 5
-
 819.14
 
-Marktüberwachung14
+schränkungen versehen wird oder sich ein Eingreifen der zuständigen Behörde als
+erforderlich erweisen könnte.
+Art. 5
 
-1 Die Marktüberwachung richtet sich nach den Artikeln 20–28 der PrSV15.16
-2 Hat die Europäische Kommission eine Massnahme nach Artikel 8 oder 9 der
+Marktüberwachung16
 
-Maschinenrichtlinie 2006/42/EG17 ergriffen, so setzen die zuständigen Kontrollorgane die Massnahme für die Schweiz um. Allfällige Verbote oder Einschränkungen
-des Inverkehrbringens oder Rückrufe von Maschinen werden im Bundesblatt veröffentlicht.
+1 Die Marktüberwachung richtet sich nach den Artikeln 20–28 der PrSV17.18
+2 Hat die Europäische Kommission eine Massnahme nach Artikel 8 oder 9 der EU-
+
+Maschinenrichtlinie19 ergriffen, so setzen die zuständigen Kontrollorgane die Massnahme für die Schweiz um. Allfällige Verbote oder Einschränkungen des Inverkehrbringens oder Rückrufe von Maschinen werden im Bundesblatt veröffentlicht.
 Art. 6
 
 Änderung bisherigen Rechts
@@ -181,10 +179,10 @@ Inkrafttreten
 
 Diese Verordnung tritt am 29. Dezember 2009 in Kraft.
 
-14
-15
 16
 17
+18
+19
 
 Fassung gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit,
 in Kraft seit 1. Juli 2010 (AS 2010 2583).
@@ -199,12 +197,12 @@ Siehe Fussnote zu Art. 1 Abs. 1.
 
 Unfallbekämpfung
 
-Anhang 118
+Anhang 120
 (Art. 1 Abs. 3)
 
 Entsprechungen von Ausdrücken und von Erlassen
-1. Für die korrekte Auslegung der Maschinenrichtlinie 2006/42/EG19, auf die in
-dieser Verordnung verwiesen wird, gelten die folgenden Entsprechungen von Ausdrücken:
+1. Für die korrekte Auslegung der EU-Maschinenrichtlinie21, auf die in dieser
+Verordnung verwiesen wird, gelten die folgenden Entsprechungen von Ausdrücken:
 EG-Ausdruck
 
 schweizerischer Ausdruck
@@ -254,23 +252,26 @@ EG-Baumusterprüfverfahren
 
 Baumusterprüfverfahren
 
-18
-19
+20
+
+21
 
 4
 
-Bereinigt gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit, in Kraft seit 1. Juli 2010 (AS 2010 2583).
+Bereinigt gemäss Anhang 4 Ziff. II 8 der V vom 19. Mai 2010 über die Produktesicherheit (AS 2010 2583) und Ziff. II der V vom 20. April 2011, in Kraft seit 15. Dez.
+2011 (AS 2011 1755).
 Siehe Fussnote zu Art. 1 Abs. 1.
 
 Maschinenverordnung
 
 819.14
 
-2. Schweizerische Erlasse, die den in der Maschinenrichtlinie 2006/42/EG20 zitierten EG-Richtlinien entsprechen
+2. Schweizerische Erlasse, die den in der EU-Maschinenrichtlinie22 zitierten EURichtlinien entsprechen
 Richtlinie 2003/37/EG: Richtlinie 2003/37/EG des
 Europäischen Parlaments und des Rates vom
 26. Mai 2003 über die Typgenehmigung für landoder forstwirtschaftliche Zugmaschinen, ihre
-Anhänger und die von ihnen gezogenen auswechselbaren Maschinen sowie für Systeme, Bauteile und selbstständige technische Einheiten dieser
+Anhänger und die von ihnen gezogenen auswechselbaren Maschinen sowie für Systeme, Bauteile
+und selbstständige technische Einheiten dieser
 Fahrzeuge und zur Aufhebung der Richtlinie
 74/150/EWG (ABl. L 171 vom 9.7.2003, S. 1)
 
@@ -287,8 +288,7 @@ letztmals geändert durch Verordnung (EG)
 Nr. 715/2007, ABl. L 171 vom 29.6.2007, S. 1)
 
 Verordnung vom 19. Juni
-1995 über technische Anforderungen an Transportmotorwagen und deren
-Anhänger (TAFV 1;
+1995 über technische Anforderungen an Transportmotorwagen und deren Anhänger (TAFV 1;
 SR 741.412)
 
 Richtlinie 2002/24/EG: Richtlinie 2002/24/EG des
@@ -315,7 +315,18 @@ Verordnung vom 9. April
 1997 über elektrische Niederspannungserzeugnisse (NEV;
 SR 734.26)
 
-20
+Verordnung (EG) Nr. 1107/2009: Verordnung (EG)
+Nr. 1107/2009 des Europäischen Parlaments und
+des Rates vom 21. Oktober 2009 über das
+Inverkehrbringen von Pflanzenschutzmitteln und
+zur Aufhebung der Richtlinien 79/117/EWG und
+91/414/EWG des Rates (ABl. L 309 vom
+24.11.2009, S. 1)
+
+Pflanzenschutzmittelverordnung vom 18. Mai 2005
+(PSMV; SR 916.161)
+
+22
 
 Siehe Fussnote zu Art. 1 Abs. 1.
 
@@ -323,17 +334,45 @@ Siehe Fussnote zu Art. 1 Abs. 1.
 
 819.14
 
+Richtlinie 2009/128/EG: Richtlinie 2009/128/EG
+des Europäischen Parlaments und des Rates vom
+21. Oktober 2009 über einen Aktionsrahmen
+der Gemeinschaft für die nachhaltige Verwendung
+von Pestiziden (ABl. L 309 vom 24.11.2009, S. 71)
+
+6
+
 Unfallbekämpfung
 
+die folgenden drei Verordnungen:
+1. Pflanzenschutzmittelverordnung vom 18.
+Mai 2005 (PSMV; SR
+916.161),
+2. Chemikalien-Risikoreduktions-Verordnung vom
+18. Mai 2005 (ChemRRV;
+SR 814.81),
+3. Direktzahlungsverordnung
+vom 7. Dezember 1998
+(DZV; SR 910.13)
+
+Maschinenverordnung
+
+819.14
 Anhang 2
 (Art. 6)
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…21
+…23
 
-21
-
-6
+23
 
 Die Änderungen können unter AS 2008 1785 konsultiert werden.
+
+7
+
+819.14
+
+8
+
+Unfallbekämpfung

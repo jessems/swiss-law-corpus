@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/263"
 title: "Ordinanza del 2 aprile 2008 concernente la sicurezza delle macchine (Ordinanza sulle macchine, OMacch)"
 short: "OMacch"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-263-20100701-it-pdf-a.pdf"
+version: "2011-12-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/263/20111215/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-263-20111215-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente la sicurezza delle macchine
 819.14
 
 (Ordinanza sulle macchine, OMacch)
-del 2 aprile 2008 (Stato 1° luglio 2010)
+del 2 aprile 2008 (Stato 15 dicembre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 4 della legge federale del 12 giugno 20091 sulla sicurezza
@@ -33,17 +33,14 @@ Oggetto, campo d’applicazione, definizioni e diritto applicabile
 
 1 La presente ordinanza disciplina la messa in circolazione e la sorveglianza delle
 
-macchine secondo la direttiva 2006/42/CE6 relativa alle macchine (direttiva relativa
-alle macchine).7
-2 Il campo d’applicazione è disciplinato dall’articolo 1 della direttiva 2006/42/CE
-relativa alle macchine8. L’articolo 3 della stessa si applica per analogia. Al posto
-degli atti legislativi dell’UE, ai quali rimanda l’articolo 1 paragrafo 2 lettere e e k
-della direttiva 2006/42/CE relativa alle macchine, si applicano gli atti normativi
-svizzeri di cui all’allegato 1 numero 2.
-3 Per le definizioni si applica l’articolo 2 della direttiva 2006/42/CE relativa alle
+macchine secondo la direttiva 2006/42/CE6 (direttiva UE relativa alle macchine).7
+2 Il campo d’applicazione è disciplinato dall’articolo 1 della direttiva UE relativa
 
-macchine; sono fatte salve le definizioni equivalenti di cui all’allegato 1 numero 1
-della presente ordinanza.
+alle macchine. L’articolo 3 della stessa si applica per analogia. Al posto degli atti
+legislativi dell’UE, ai quali rimanda l’articolo 1 paragrafo 2 lettere e e k della direttiva UE relativa alle macchine, si applicano gli atti normativi svizzeri di cui all’allegato 1 numero 2.8
+3 Per le definizioni si applica l’articolo 2 della direttiva UE relativa alle macchine9;
+
+sono fatte salve le definizioni equivalenti di cui all’allegato 1 numero 1 della presente ordinanza.
 
 RU 2008 1785
 1
@@ -58,16 +55,18 @@ RS 946.51
 Nuovo testo giusta il n. II 8 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
 in vigore dal 1° lug. 2010 (RU 2010 2583).
 6
-Direttiva 2006/42/CE del Parlamento europeo e del Consiglio del 17 mag. 2006 relativa
+Direttiva 2006/42/CE del Parlamento europeo e del Consiglio, del 17 mag. 2006, relativa
 alle macchine e che modifica la direttiva 95/16/CE (rifusione), GU L 157 del 9.6.2006,
-pag. 24, modificata da GU L 76 del 16.3.2007, p. 35; modificata da ultimo dal regolamento (CE) n. 596/2009, GU L 188 del 18.7.2009, pag. 14.
+p. 24; modificata da ultimo dalla direttiva 2009/127/CE, GU L 310 del 25.11.2009, p. 29.
 7
-Nuovo testo giusta il n. II 8 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
-in vigore dal 1° lug. 2010 (RU 2010 2583).
+Nuovo testo giusta il n. I dell’O del 20 apr. 2011, in vigore dal 15 dic. 2011
+(RU 2011 1755).
 8
-Nuova espr. giusta il n. II 8 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
-in vigore dal 1° lug. 2010 (RU 2010 2583). Di detta modifica é stato tenuto conto in tutto
-il presente testo.
+Nuovo testo giusta il n. I dell’O del 20 apr. 2011, in vigore dal 15 dic. 2011
+(RU 2011 1755).
+9
+Nuova espr. giusta il n. I dell’O del 20 apr. 2011, in vigore dal 15 dic. 2011
+(RU 2011 1755). Di detta mod. é tenuto conto in tutto il presente testo.
 
 1
 
@@ -77,22 +76,23 @@ Prevenzione degli infortuni
 
 4 Nella misura in cui la presente ordinanza non contiene particolari disposizioni,
 
-sono applicabili alle macchine le disposizioni dell’ordinanza del 19 maggio 20109
-sulla sicurezza dei prodotti (OSPro).10
+sono applicabili alle macchine le disposizioni dell’ordinanza del 19 maggio 201010
+sulla sicurezza dei prodotti (OSPro).11
 Art. 2
 
 Condizioni per la messa in circolazione
 
 1 È lecito mettere in circolazione macchine soltanto se:
 
-a.
-
-non mettono in pericolo né la sicurezza né la salute delle persone e di eventuali animali domestici, né l’integrità dei beni quando sono installate e mantenute in modo corretto e utilizzate conformemente ai loro scopi e in condizioni ragionevolmente prevedibili; e
-
+a.12 quando sono installate e mantenute in modo corretto nonché utilizzate conformemente ai loro scopi e in condizioni ragionevolmente prevedibili, non
+mettono in pericolo né la sicurezza né la salute delle persone e di eventuali
+animali domestici, né l’integrità dei beni né l’ambiente, purché la direttiva
+UE relativa alle macchine contempli per tali macchine prescrizioni specifiche in materia ambientale; e
 b.
 
-soddisfano le esigenze fissate nelle seguenti disposizioni della direttiva
-2006/42/CE relativa alle macchine11: articolo 5 paragrafo 1 lettere a–e, nonché paragrafi 2 e 3, e articoli 12 e 13.
+soddisfano le esigenze fissate nelle seguenti disposizioni della direttiva UE
+relativa alle macchine: articolo 5 paragrafo 1 lettere a–e, nonché paragrafi 2
+e 3, e articoli 12 e 13.
 
 2 La
 
@@ -100,8 +100,7 @@ messa in servizio di macchine equivale alla messa in circolazione se
 quest’ultima non è avvenuta in precedenza.
 
 3 Per la presentazione di macchine in occasione di fiere, esposizioni o manifestazioni
-simili si applica l’articolo 6 paragrafo 3 della direttiva 2006/42/CE relativa alle
-macchine.
+simili si applica l’articolo 6 paragrafo 3 della direttiva UE relativa alle macchine.
 
 Art. 3
 
@@ -109,7 +108,7 @@ Norme tecniche
 
 La Segreteria di Stato dell’economia (SECO) indica quali norme tecniche sono
 appropriate per soddisfare i requisiti essenziali di sicurezza e di tutela della salute
-secondo l’allegato I della direttiva 2006/42/CE relativa alle macchine12.
+secondo l’allegato I della direttiva UE relativa alle macchine.
 Art. 4
 
 Organismi di valutazione della conformità
@@ -133,9 +132,7 @@ essere altrimenti abilitati dal diritto federale.
 2 Gli organismi di valutazione della conformità informano l’autorità federale compe-
 
 tente del relativo campo specifico se l’attestato d’esame del tipo o l’ammissione del
-sistema di garanzia della qualità sono sospesi, revocati o sottoposti a limitazioni,
-oppure se è necessario l’intervento dell’autorità competente.
-9
+
 10
 11
 12
@@ -146,23 +143,25 @@ oppure se è necessario l’intervento dell’autorità competente.
 RS 930.111
 Nuovo testo giusta il n. II 8 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
 in vigore dal 1° lug. 2010 (RU 2010 2583).
-Si veda la nota a piè di pagina all’art. 1 cpv. 1.
-Si veda la nota a piè di pagina all’art. 1 cpv. 1.
+Nuovo testo giusta il n. I dell’O del 20 apr. 2011, in vigore dal 15 dic. 2011
+(RU 2011 1755).
 RS 946.512
 
 819.14
 
 O sulle macchine
 
+sistema di garanzia della qualità sono sospesi, revocati o sottoposti a limitazioni,
+oppure se è necessario l’intervento dell’autorità competente.
 Art. 5
 
 Sorveglianza del mercato14
 
 1 La sorveglianza del mercato è disciplinata negli articoli 20–28 OSPro15.16
 2 I competenti organi di controllo attuano in Svizzera i provvedimenti decisi dalla
-Commissione europea in base agli articoli 8 e 9 della direttiva 2006/42/CE relativa
-alle macchine17. I divieti o le limitazioni di messa in circolazione o le revoche di
-macchine sono pubblicati nel Foglio federale.
+Commissione europea in base agli articoli 8 e 9 della direttiva UE relativa alle
+macchine. I divieti o le limitazioni di messa in circolazione o le revoche di macchine
+sono pubblicati nel Foglio federale.
 
 Art. 6
 
@@ -186,14 +185,12 @@ La presente ordinanza entra in vigore il 29 dicembre 2009.
 14
 15
 16
-17
 
 Nuovo testo giusta il n. II 8 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
 in vigore dal 1° lug. 2010 (RU 2010 2583).
 RS 930.111
 Nuovo testo giusta il n. II 8 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
 in vigore dal 1° lug. 2010 (RU 2010 2583).
-Si veda la nota a piè di pagina all’art. 1 cpv. 1.
 
 3
 
@@ -201,13 +198,13 @@ Si veda la nota a piè di pagina all’art. 1 cpv. 1.
 
 Prevenzione degli infortuni
 
-Allegato 118
+Allegato 117
 (art. 1 cpv. 3)
 
 Equivalenze terminologiche e normative
-1. Ai fini della corretta interpretazione della direttiva 2006/42/CE19 relativa alle
-macchine, a cui si rinvia nella presente ordinanza, si applicano le seguenti equivalenze terminologiche:
-Espressione CE
+1. Ai fini della corretta interpretazione della direttiva UE relativa alle macchine18, a
+cui si rinvia nella presente ordinanza, si applicano le seguenti equivalenze terminologiche:
+Espressione UE
 
 Espressione svizzera
 
@@ -259,21 +256,23 @@ del tipo
 Procedura per la certificazione di
 esame
 
+17
+
 18
-19
 
 4
 
 Aggiornato dal n. II 8 dell'all. 4 all'O del 19 mag. 2010 sulla sicurezza dei prodotti,
-in vigore dal 1° lug. 2010 (RU 2010 2583).
+(RU 2010 2583) e dal n. II dell’O del 20 apr. 2011, in vigore dal 15 dic. 2011
+(RU 2011 1755).
 Si veda la nota a piè di pagina all’art. 1 cpv. 1.
 
 O sulle macchine
 
 819.14
 
-2. Atti normativi svizzeri corrispondenti alle direttive CE citate nella direttiva
-2006/42/CE relativa alle macchine20
+2. Atti normativi svizzeri corrispondenti alle direttive UE citate nella direttiva UE
+relativa alle macchine19
 Direttiva 2003/37/CE: Direttiva 2003/37/CE del
 Parlamento europeo e del Consiglio, del
 26 maggio 2003, relativa all’omologazione dei
@@ -333,7 +332,17 @@ Ordinanza del 9 aprile 1997
 sui prodotti elettrici a bassa
 tensione (OPBT; RS 734.26).
 
-20
+Regolamento (CE) n. 1107/2009: Regolamento
+(CE) n. 1107/2009 del Parlamento europeo e del
+Consiglio, del 21 ottobre 2009, relativo all’immissione sul mercato dei prodotti fitosanitari e che
+abroga le direttive 79/117/CEE e 91/414/CEE
+del Consiglio (GU L 309 del 24.11.2009, p. 1)
+
+Ordinanza del 18 maggio
+2005 sui prodotti fitosanitari
+(OPF; RS 916.161)
+
+19
 
 Si veda la nota a piè di pagina all’art. 1 cpv. 1.
 
@@ -341,17 +350,45 @@ Si veda la nota a piè di pagina all’art. 1 cpv. 1.
 
 819.14
 
+Direttiva 2009/128/CE: Direttiva 2009/128/CE del
+Parlamento europeo e del Consiglio, del 21 ottobre
+2009, che istituisce un quadro per l’azione comunitaria ai fini dell’utilizzo sostenibile dei pesticidi
+(GU L 309 del 24.11.2009, p. 71)
+
+6
+
 Prevenzione degli infortuni
 
+le tre seguenti ordinanze:
+1. Ordinanza del 18 maggio
+2005 sui prodotti fitosanitari (OPF; RS 916.161);
+2. Ordinanza del 18 maggio
+2005 sulla riduzione dei
+rischi inerenti ai prodotti
+chimici (ORRPChim;
+RS 814.81);
+3. Ordinanza del 7 dicembre
+1998 sui pagamenti diretti
+(OPD; RS 910.13).
+
+O sulle macchine
+
+819.14
 Allegato 2
 (art. 6)
 
 Modifica del diritto vigente
 Le ordinanze qui appresso sono modificate come segue:
-…21
+…20
 
-21
-
-6
+20
 
 Le modifiche possono essere consultate alla RU 2008 1785.
+
+7
+
+819.14
+
+8
+
+Prevenzione degli infortuni
