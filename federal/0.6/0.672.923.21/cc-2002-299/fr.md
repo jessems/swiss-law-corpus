@@ -4,14 +4,14 @@ sr: "0.672.923.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/299"
 title: "Convention du 5 mai 1997 entre la Suisse et le Canada en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec prot. interprétatif et échange de lettres)"
 lang: "fr"
-version: "1998-04-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/299/19980421/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-299-19980421-fr-pdf-a.pdf"
+version: "2011-12-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/299/20111216/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-299-20111216-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Texte original
-
 0.672.923.21
+
+Texte original
 
 Convention
 entre la Suisse et le Canada
@@ -22,7 +22,9 @@ Approuvée par l’Assemblée fédérale le 19 décembre 19971
 Instruments de ratification échangés le 21 avril 1998
 Entrée en vigueur le 21 avril 1998
 
-(Etat le 23 juillet 2002)
+(Etat le 16
+
+décembre 2011)
 
 Le Conseil fédéral suisse
 et
@@ -30,7 +32,6 @@ le Gouvernement du Canada,
 désireux de conclure une Convention en vue d’éviter les doubles impositions en
 matière d’impôts sur le revenu et sur la fortune,
 sont convenus des dispositions suivantes:
-
 Art. 1
 
 Personnes visées
@@ -61,7 +62,6 @@ RO 2002 2013
 1
 
 0.672.923.21
-
 b)
 
 Double imposition
@@ -92,10 +92,10 @@ a)
 
 le terme «Canada», employé dans un sens géographique, désigne le territoire du Canada, y compris:
 (A) toute région située au-delà des mers territoriales du Canada qui,
-conformément au droit international et en vertu des lois du Canada, est une région à l’intérieur de laquelle le Canada peut exercer des droits à l’égard du fond et du sous-sol de la mer et de leurs
-ressources naturelles; et
+conformément au droit international et en vertu des lois du Canada, est une région à l’intérieur de laquelle le Canada peut exercer
+des droits à l’égard du fond et du sous-sol de la mer et de leurs ressources naturelles; et
 (B) les mers et l’espace aérien au-dessus de la région visée à la clause
-(A), à l’égard de toute activité poursuivie en rapport avec l'exploration ou l’exploitation des ressources naturelles qui y sont visées;
+(A), à l’égard de toute activité poursuivie en rapport avec l’exploration ou l’exploitation des ressources naturelles qui y sont visées;
 (ii) le terme «Suisse» désigne la Confédération suisse;
 
 b)
@@ -125,7 +125,7 @@ l’expression «autorité compétente» désigne:
 (i) en ce qui concerne le Canada, le ministre du Revenu national ou son
 représentant autorisé;
 
-Impôts sur le revenu et sur la fortune - Conv. avec le Canada
+Impôts sur le revenu et sur la fortune. Conv. avec le Canada
 
 0.672.923.21
 
@@ -143,19 +143,29 @@ le terme «national» désigne:
 (ii) toute personne morale, société de personnes et association constituées
 conformément à la législation en vigueur dans un Etat contractant.
 
-2. Pour l’application de la Convention par un Etat contractant, toute expression qui
-n’y est pas définie a le sens que lui attribue le droit de cet Etat concernant les impôts
-auxquels s’applique la Convention, à moins que le contexte n’exige une interprétation différente.
+2.2 Pour l’application de la Convention à un moment donné par un Etat contractant,
+tout terme ou expression qui n’y est pas défini a, sauf si le contexte exige une interprétation différente, le sens que lui attribue, à ce moment, le droit de cet Etat
+concernant les impôts auxquels s’applique la Convention, le sens attribué à ce terme
+ou expression par le droit fiscal de cet Etat prévalant sur le sens que lui attribuent les
+autres branches du droit de cet Etat.
 Art. 4
 
 Résident
 
-1. Au sens de la présente Convention, l’expression «résident d’un Etat contractant»
+1.3 Au sens de la présente Convention, l’expression «résident d’un Etat contractant»
 désigne toute personne qui, en vertu de la législation de cet Etat, est assujettie à
-l’impôt dans cet Etat en raison de son domicile, de sa résidence, de son siège de direction ou de tout autre critère de nature analogue, et en ce qui concerne la Suisse,
+l’impôt dans cet Etat en raison de son domicile, de sa résidence, de son siège de
+direction ou de tout autre critère de nature analogue, et en ce qui concerne la Suisse,
 elle comprend une société de personnes constituée ou organisée selon le droit suisse.
+Toutefois, cette expression ne comprend pas les personnes qui ne sont assujetties à
+l’impôt dans cet Etat que pour les revenus de sources situées dans cet Etat ou la
+fortune qui y est située.
 2. Lorsque, selon les dispositions du par. 1, une personne physique est un résident
 des deux Etats contractants, sa situation est réglée de la manière suivante:
+
+2
+3
+
 a)
 
 cette personne est considérée comme un résident de l’Etat où elle dispose
@@ -167,7 +177,9 @@ l’Etat avec lequel ses liens personnels et économiques sont les plus étroits
 b)
 
 si l’Etat où cette personne a le centre de ses intérêts vitaux ne peut pas être
-déterminé, ou si elle ne dispose d’un foyer d’habitation permanent dans aucun des Etats, elle est considérée comme un résident de l’Etat où elle séjourne de façon habituelle;
+déterminé, ou si elle ne dispose d’un foyer d’habitation permanent dans
+aucun des Etats, elle est considérée comme un résident de l’Etat où elle
+séjourne de façon habituelle;
 
 c)
 
@@ -175,7 +187,17 @@ si cette personne séjourne de façon habituelle dans les deux Etats ou si elle
 ne séjourne de façon habituelle dans aucun d’eux, elle est considérée comme
 un résident de l’Etat dont elle possède la nationalité;
 
+Nouvelle teneur selon l’art. I du prot. du 22 oct. 2010 approuvé par l’Ass. féd. le
+17 juin 2011, en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+Mis à jour selon l’art. II du prot. du 22 oct. 2010 approuvé par l’Ass. féd. le 17 juin 2011,
+en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+
+3
+
+0.672.923.21
 d)
+
+Double imposition
 
 si cette personne possède la nationalité des deux Etats ou si elle ne possède
 la nationalité d’aucun d’eux, les autorités compétentes des Etats contractants
@@ -191,11 +213,6 @@ b)
 
 si elle n’est un national d’aucun des Etats, les autorités compétentes des
 Etats contractants tranchent la question d’un commun accord.
-3
-
-0.672.923.21
-
-Double imposition
 
 4. Lorsque, selon les dispositions du par. 1, une personne autre qu’une personne
 physique ou une société est un résident des deux Etats contractants, les autorités
@@ -256,6 +273,10 @@ b)
 des marchandises appartenant à l’entreprise sont entreposées aux seules fins
 de stockage, d’exposition ou de livraison;
 
+Impôts sur le revenu et sur la fortune. Conv. avec le Canada
+
+0.672.923.21
+
 c)
 
 des marchandises appartenant à l’entreprise sont entreposées aux seules fins
@@ -273,21 +294,19 @@ l’entreprise, toute autre activité de caractère préparatoire ou auxiliaire;
 f)
 
 une installation fixe d’affaires est utilisée aux seules fins de l’exercice cumulé d’activités mentionnées aux al. a) à e), à condition que l’activité
-
-Impôts sur le revenu et sur la fortune - Conv. avec le Canada
-
-0.672.923.21
-
 d’ensemble de l’installation fixe d’affaires résultant de ce cumul garde un
 caractère préparatoire ou auxiliaire.
+
 5. Nonobstant les dispositions des par. 1 et 2, lorsqu’une personne – autre qu’un
 agent jouissant d’un statut indépendant auquel s’applique le par. 6 – agit pour le
 compte d’une entreprise et dispose dans un Etat contractant de pouvoirs qu’elle y
-exerce habituellement lui permettant de conclure des contrats au nom de
-l’entreprise, cette entreprise est considérée comme ayant un établissement stable
-dans cet Etat pour toutes les activités que cette personne exerce pour l’entreprise, à
-moins que les activités de cette personne ne soient limitées à celles qui sont mentionnées au par. 4 et qui, si elles étaient exercées par l’intermédiaire d’une installation fixe d’affaires, ne permettraient pas de considérer cette installation comme un
-établissement stable selon les dispositions de ce paragraphe.
+exerce habituellement lui permettant de conclure des contrats au nom de l’entreprise,
+cette entreprise est considérée comme ayant un établissement stable dans cet Etat
+pour toutes les activités que cette personne exerce pour l’entreprise, à moins que les
+activités de cette personne ne soient limitées à celles qui sont mentionnées au par. 4
+et qui, si elles étaient exercées par l’intermédiaire d’une installation fixe d’affaires,
+ne permettraient pas de considérer cette installation comme un établissement stable
+selon les dispositions de ce paragraphe.
 6. Une entreprise n’est pas considérée comme ayant un établissement stable dans un
 Etat contractant du seul fait qu’elle y exerce son activité par l’entremise d’un courtier, d’un commissionnaire général ou de tout autre agent jouissant d’un statut indépendant, à condition que ces personnes agissent dans le cadre ordinaire de leur activité.
 7. Le fait qu’une société qui est un résident d’un Etat contractant contrôle ou est
@@ -303,23 +322,23 @@ compris les revenus des exploitations agricoles ou forestières) situés dans l�
 Etat contractant, sont imposables dans cet autre Etat.
 2. Au sens de la présente Convention, l’expression «biens immobiliers» a le sens
 que lui attribue le droit de l’Etat contractant où les biens considérés sont situés.
-L’expression comprend en tous cas les accessoires, le cheptel mort ou vif des exploitations agricoles et forestières, les droits auxquels s’appliquent les dispositions
-du droit privé concernant la propriété foncière, l’usufruit des biens immobiliers et
-les droits à des paiements variables ou fixes pour l’exploitation ou la concession de
-l’exploitation de gisements minéraux, sources et autres ressources naturelles; les navires et aéronefs ne sont pas considérés comme des biens immobiliers.
-3. Les dispositions du par. 1 s’appliquent aux revenus provenant de l’exploitation
-directe, de la location ou de l’affermage, ainsi que de toute autre forme d’exploitation de biens immobiliers et aux revenus provenant de l’aliénation de tels biens.
-4. Les dispositions des par. 1 et 3 s’appliquent également aux revenus provenant
-des biens immobiliers d’une entreprise ainsi qu’aux biens immobiliers servant à
-l’exercice d’une profession indépendante.
+L’expression comprend en tous cas les accessoires, le cheptel mort ou vif des exploitations agricoles et forestières, les droits auxquels s’appliquent les dispositions du
+droit privé concernant la propriété foncière, l’usufruit des biens immobiliers et les
+droits à des paiements variables ou fixes pour l’exploitation ou la concession de
+l’exploitation de gisements minéraux, sources et autres ressources naturelles; les
+navires et aéronefs ne sont pas considérés comme des biens immobiliers.
 
 5
 
 0.672.923.21
 
-Art. 7
-
 Double imposition
+
+3. Les dispositions du par. 1 s’appliquent aux revenus provenant de l’exploitation
+directe, de la location ou de l’affermage, ainsi que de toute autre forme d’exploitation de biens immobiliers et aux revenus provenant de l’aliénation de tels biens.
+4. Les dispositions des par. 1 et 3 s’appliquent également aux revenus provenant des
+biens immobiliers d’une entreprise ainsi qu’aux biens immobiliers servant à l’exercice d’une profession indépendante.
+Art. 7
 
 Bénéfices des entreprises
 
@@ -352,6 +371,12 @@ Navigation maritime et aérienne
 
 1. Les bénéfices qu’une entreprise d’un Etat contractant tire de l’exploitation, en
 trafic international, de navires ou d’aéronefs ne sont imposables que dans cet Etat.
+6
+
+Impôts sur le revenu et sur la fortune. Conv. avec le Canada
+
+0.672.923.21
+
 2. Nonobstant les dispositions du par. 1 et celles de l’art. 7, les bénéfices qu’une
 entreprise d’un Etat contractant tire d’un voyage d’un navire lorsque le but principal
 du voyage est de transporter des passagers ou des biens entre des points situés dans
@@ -359,12 +384,6 @@ l’autre Etat contractant sont imposables dans cet autre Etat.
 3. Les dispositions des par. 1 et 2 s’appliquent aussi aux bénéfices visés auxdits
 paragraphes qu’une entreprise d’un Etat contractant tire de sa participation à un
 pool, une exploitation en commun ou un organisme international d’exploitation.
-6
-
-Impôts sur le revenu et sur la fortune - Conv. avec le Canada
-
-0.672.923.21
-
 4. Au sens du présent article,
 a)
 
@@ -393,11 +412,13 @@ la direction, au contrôle ou au capital d’une entreprise de l’autre Etat co
 b)
 
 les mêmes personnes participent directement ou indirectement à la direction,
-au contrôle ou au capital d’une entreprise d’un Etat contractant et d’une entreprise de l’autre Etat contractant,
+au contrôle ou au capital d’une entreprise d’un Etat contractant et d’une
+entreprise de l’autre Etat contractant,
 
-et que, dans l’un et l’autre cas, les deux entreprises sont, dans leurs relations commerciales ou financières, liées par des conditions convenues ou imposées, qui diffèrent de celles qui seraient convenues entre des entreprises indépendantes, les revenus qui, sans ces conditions, auraient été réalisés par l’une des entreprises mais
-n’ont pu l’être en fait à cause de ces conditions, peuvent être inclus dans les revenus
-de cette entreprise et imposés en conséquence.
+et que, dans l’un et l’autre cas, les deux entreprises sont, dans leurs relations commerciales ou financières, liées par des conditions convenues ou imposées, qui diffèrent de celles qui seraient convenues entre des entreprises indépendantes, les revenus
+qui, sans ces conditions, auraient été réalisés par l’une des entreprises mais n’ont pu
+l’être en fait à cause de ces conditions, peuvent être inclus dans les revenus de cette
+entreprise et imposés en conséquence.
 2. Lorsqu’un Etat contractant inclut dans les revenus d’une entreprise de cet Etat –
 et impose en conséquence – des revenus sur lesquels une entreprise de l’autre Etat
 contractant a été imposée dans cet autre Etat, et que les revenus ainsi inclus sont des
@@ -406,19 +427,20 @@ convenues entre les deux entreprises avaient été celles qui auraient été con
 entre des entreprises indépendantes, les autorités compétentes des Etats contractants
 peuvent se consulter en vue de parvenir à un accord sur les ajustements aux revenus
 dans les deux Etats contractants.
-3. Un Etat contractant ne rectifiera pas les revenus d’une entreprise dans les cas visés au par. 1 après l’expiration des délais prévus par son droit interne et, en tout cas,
-après l’expiration de cinq ans à dater de la fin de l’année au cours de laquelle les
-revenus qui feraient l’objet d’une telle rectification auraient été réalisés par cette
-entreprise. Le présent paragraphe ne s’applique pas en cas de fraude ou d’omission
-volontaire.
 
 7
 
 0.672.923.21
 
-Art. 10
-
 Double imposition
+
+3.4 Un Etat contractant ne rectifiera pas les revenus d’une entreprise dans les cas
+visés au par. l après l’expiration des délais prévus par son droit interne et, en tout
+cas, après l’expiration de six ans à dater de la fin de l’année au cours de laquelle les
+revenus qui feraient l’objet d’une telle rectification auraient été réalisés par cette
+entreprise. Le présent paragraphe ne s’applique pas en cas de fraude ou d’omission
+volontaire.
+Art. 105
 
 Dividendes
 
@@ -436,44 +458,74 @@ et au moins 10 % du capital de la société qui paie les dividendes;
 
 b)
 
-nonobstant l’al. a), 10 % du montant brut des dividendes si ceux-ci sont
-payés par, une société qui est une corporation de placements appartenant à
-des non-résidents et qui est un résident du Canada à un résident de Suisse
-qui détient au moins 10 % des droits de vote et au moins 10 % du capital de
-la société qui paie les dividendes et qui en est le bénéficiaire effectif, et
-
-c)
-
 15 % du montant brut des dividendes, dans tous les autres cas.
 
 Les dispositions du présent paragraphe n’affectent pas l’imposition de la société sur
 les bénéfices qui servent au paiement des dividendes.
-3. Le terme «dividendes» employé dans le présent article désigne les revenus provenant d’actions, actions ou bons de jouissance, parts de mine, parts de fondateur ou
-autres parts bénéficiaires, à l’exception des créances, ainsi que les revenus soumis au
-même régime fiscal que les revenus d’actions par la législation de l’Etat dont la société distributrice est un résident.
-4. Les dispositions des par. 1 et 2 ne s’appliquent pas lorsque le bénéficiaire effectif
-des dividendes, résident d’un Etat contractant, exerce dans l’autre Etat contractant
-dont la société qui paie les dividendes est un résident, soit une activité industrielle
-ou commerciale par l’intermédiaire d’un établissement stable qui y est situé, soit une
-profession indépendante au moyen d’une base fixe qui y est située, et que la participation génératrice des dividendes s’y rattache effectivement. Dans ce cas, les dispositions de l’art. 7 ou de l’art. 14, suivant les cas, sont applicables.
-5. Lorsqu’une société qui est un résident d’un Etat contractant tire des bénéfices ou
-des revenus de l’autre Etat contractant, cet autre Etat ne peut percevoir aucun impôt
-sur les dividendes payés par la société, sauf dans la mesure où ces dividendes sont
-payés à un résident de cet autre Etat ou dans la mesure où la participation génératrice des dividendes se rattache effectivement à un établissement stable ou à une
-base fixe situés dans cet autre Etat, ni prélever aucun impôt, au titre de l’imposition
-des bénéfices non distribués, sur les bénéfices non distribués de la société, même si
-les dividendes payés ou les bénéfices non distribués consistent en tout ou en partie
-en bénéfices ou revenus provenant de cet autre Etat.
-6. Aucune disposition de la présente Convention ne peut être interprétée comme
-empêchant le Canada de percevoir, sur les revenus d’une société imputables aux
-établissements stables au Canada, un impôt qui s’ajoute à l’impôt qui serait applicable aux revenus d’une société constituée au Canada, pourvu que l’impôt additionnel
-ainsi établi n’excède pas 5 %. Au sens de la présente disposition, le terme «revenus»
+3. Nonobstant le par. 2, les dividendes payés par une société qui est un résident d’un
+Etat contractant sont exonérés d’impôt dans cet Etat si ces dividendes sont payés:
+
+4
+5
+
 8
 
-Impôts sur le revenu et sur la fortune - Conv. avec le Canada
+a)
+
+soit à la Banque du Canada ou à la Banque nationale suisse;
+
+b)
+
+soit à un résident de l’autre Etat contractant qui, selon le cas:
+i) a été constitué et est exploité exclusivement aux fins l’administrer ou de
+fournir des prestations en vertu d’un ou de plusieurs régimes de pension
+ou de retraite,
+ii) est exploité exclusivement aux fins de gagner des revenus pour le
+bénéfice d’un ou de plusieurs résidents de cet autre Etat contractant
+visés au ch. i),
+pourvu que soient remplies les conditions qui suivent:
+iii) chaque régime de pension ou de retraite assure des prestations principalement à des personnes physiques qui sont des résidents de cet autre
+Etat contractant,
+iv) les dividendes ne proviennent pas de l’exercice d’une activité industrielle ou commerciale ou d’une personne liée,
+
+Mis à jour selon l’art. III du prot. du 22 oct. 2010 approuvé par l’Ass. féd. le 17 juin 2011,
+en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+Mis à jour selon l’art. IV du prot. du 22 oct. 2010 approuvé par l’Ass. féd. le
+17 juin 2011, en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+
+Impôts sur le revenu et sur la fortune. Conv. avec le Canada
+
+v)
 
 0.672.923.21
 
+les autorités compétentes des Etats contractants conviennent que chaque
+régime de pension ou de retraite correspond de façon générale à un
+régime de pension ou de retraite reconnu aux fins d’impôt dans l’Etat
+contractant mentionné en premier lieu.
+
+4. Le terme «dividendes» employé dans le présent article désigne les revenus provenant d’actions, actions ou bons de jouissance, parts de mine, parts de fondateur ou
+autres parts bénéficiaires à l’exception des créances, ainsi que les revenus soumis au
+même régime fiscal que les revenus d’actions par la législation de l’Etat dont la
+société distributrice est un résident.
+5. Les dispositions des par. 1, 2 et 3 ne s’appliquent pas lorsque le bénéficiaire
+effectif des dividendes, résident d’un Etat contractant, exerce dans l’autre Etat
+contractant dont la société qui paie les dividendes est un résident, soit une activité
+industrielle ou commerciale par l’intermédiaire d’un établissement stable qui y est
+situé, soit une profession indépendante au moyen d’une base fixe qui y est située, et
+que la participation génératrice des dividendes s’y rattache effectivement. Dans ce
+cas, les dispositions de l’art. 7 ou de l’art. 14, suivant les cas, sont applicables.
+6. Lorsqu’une société qui est un résident d’un Etat contractant tire des bénéfices ou
+des revenus de l’autre Etat contractant, cet autre Etat ne peut percevoir aucun impôt
+sur les dividendes payés par la société, sauf dans la mesure où ces dividendes sont
+payés à un résident de cet autre Etat ou dans la mesure où la participation génératrice
+des dividendes se rattache effectivement à un établissement stable ou à une base fixe
+situés dans cet autre Etat, ni prélever aucun impôt, au titre de l’imposition des bénéfices non distribués, sur les bénéfices non distribués de la société, même si les dividendes payés ou les bénéfices non distribués consistent en tout ou en partie en
+bénéfices ou revenus provenant de cet autre Etat.
+7. Aucune disposition de la présente Convention ne peut être interprétée comme
+empêchant le Canada de percevoir, sur les revenus d’une société imputables aux
+établissements stables au Canada, un impôt qui s’ajoute à l’impôt qui serait applicable aux revenus d’une société constituée au Canada, pourvu que l’impôt additionnel
+ainsi établi n’excède pas 5 %. Au sens de la présente disposition, le terme «revenus»
 désigne les bénéfices imputables à ces établissements stables au Canada (y compris
 les gains provenant de l’aliénation de biens faisant partie de l’actif de ces établissements stables, visés au par. 2 de l’art. 13) conformément à l’art. 7, pour l’année et
 pour les années antérieures, après en avoir déduit:
@@ -491,25 +543,34 @@ additionnel visé au présent paragraphe;
 c)
 
 les bénéfices réinvestis au Canada, pourvu que le montant de cette déduction
-soit établi conformément aux dispositions existantes de la législation du Canada concernant le calcul de l’allocation relative aux investissements dans
-des biens situés au Canada, et de toute modification ultérieure de ces dispositions qui n’en affecterait pas le principe général, et
+soit établi conformément aux dispositions existantes de la législation du
+Canada concernant le calcul de l’allocation relative aux investissements dans
+des biens situés au Canada, et de toute modification ultérieure de ces dispositions qui n’en affecterait pas le principe général; et
 
+9
+
+0.672.923.21
 d)
 
+Double imposition
+
 cinq cent mille dollars canadiens ($ 500 000) moins tout montant déduit en
-vertu du présent al. d),
-(i) par la société, ou
-(ii) par une personne qui lui est associée, en raison d’une entreprise identique ou analogue à celle exercée par la société;
-au sens du présent al. d), une société est associée à une autre société si elle
-contrôle directement ou indirectement l’autre ou si les deux sociétés sont directement ou indirectement contrôlées par la même personne ou les mêmes
+vertu de la présente let. d):
+i) par la société; ou
+ii) par une personne qui lui est associée, en raison d’une entreprise identique ou analogue à celle exercée par la société;
+au sens de la présente let. d), une société est associée à une autre société si
+elle contrôle directement ou indirectement l’autre ou si les deux sociétés sont
+directement ou indirectement contrôlées par la même personne ou les mêmes
 personnes, ou si les deux sociétés ont entre elles un lien de dépendance.
 
 Les dispositions du présent paragraphe s’appliquent également à l’égard des revenus
 qu’une société qui exerce une activité dans le domaine des biens immobiliers tire de
-l’aliénation de biens immobiliers situés au Canada, même en l’absence d’un établissement stable au Canada, mais uniquement dans la mesure où ces revenus sont imposables au Canada en vertu des dispositions de l’art. 6 et du par. 1 de l’art. 13.
-7. Les dispositions des par. 1, 2 c) et 4 s’appliquent également aux revenus qu’un
-résident de Suisse tire d’une succession (estate) ou d’une fiducie (trust) qui est un
-résident du Canada. Pour l’application du par. 2 b) de l’art. 22, le terme «dividendes» comprend lesdits revenus.
+l’aliénation de biens immobiliers situés au Canada, même en l’absence d’un établissement stable au Canada, mais uniquement dans la mesure où ces revenus sont
+imposables au Canada en vertu des dispositions de l’art. 6 et du par. 1 de l’art. 13.
+8. Les dispositions des par. 1, 2 let. b) et 5 s’appliquent également aux revenus
+qu’un résident de Suisse tire d’une succession (estate) ou d’une fiducie (trust) qui
+est un résident du Canada. Pour l’application du par. 2 let. b) de l’art. 22, le terme
+«dividendes» comprend lesdits revenus.
 Art. 11
 
 Intérêts
@@ -519,59 +580,43 @@ contractant sont imposables dans cet autre Etat.
 2. Toutefois, ces intérêts sont aussi imposables dans l’Etat contractant d’où ils proviennent et selon la législation de cet Etat, mais si la personne qui reçoit les intérêts
 en est le bénéficiaire effectif, l’impôt ainsi établi ne peut excéder 10 % du montant
 brut des intérêts.
-3. Nonobstant les dispositions du par. 2, les intérêts provenant d’un Etat contractant
-et payés à un résident de l’autre Etat contractant qui en est le bénéficiaire effectif ne
-sont imposables que dans cet autre Etat dans la mesure où ces intérêts:
-9
+3.6 Nonobstant les dispositions du par. 2:
 
-0.672.923.21
+6
 
-Double imposition
+10
 
 a)
 
-sont des pénalisations pour paiement tardif, ou
-
-b)
-
-sont payés au titre d’une dette résultant de la vente à crédit par un résident
-de l’autre Etat d’un équipement ou de marchandises quelconques ou de services, sauf lorsque la vente a lieu entre des entreprises associées au sens de
-l’art. 9, par. 1 (a) ou 1 (b), ou lorsque le débiteur et le créancier sont des entreprises associées au sens des mêmes paragraphes.
-
-4. Nonobstant les dispositions du par. 2,
-a)
-
-les intérêts provenant d’un Etat contractant et payés sur une dette du gouvernement de cet Etat ou de l’une de ses subdivisions politiques ou collectivités locales ne sont imposables que dans l’autre Etat contractant pourvu
-qu’un résident de cet autre Etat en soit le bénéficiaire effectif;
-
-b)
-
-les intérêts provenant de Suisse et payés à un résident du Canada ne sont
+les intérêts provenant de la Suisse et payés à un résident du Canada ne sont
 imposables qu’au Canada s’ils sont payés en raison d’un prêt fait, garanti ou
-assuré, ou d’un crédit consenti, garanti ou assuré par la Société pour
-l’expansion des exportations ou par toute institution désignée et acceptée par
-échange de lettres entre les autorités compétentes des Etats contractants;
+assuré, ou d’un crédit consenti, garanti ou assuré, par Exportation et développement Canada;
 
-c)
+b)
 
 les intérêts provenant du Canada et payés à un résident de la Suisse ne sont
 imposables qu’en Suisse s’ils sont payés en raison d’un prêt fait, garanti ou
-assuré, ou d’un crédit consenti, garanti ou assuré en vertu des dispositions
-suisses régissant la garantie contre les risques à l’exportation ou par toute
-institution désignée et acceptée par échange de lettres entre les autorités
-compétentes des Etats contractants, et
+assuré, ou d’un crédit consenti, garanti ou assuré, par l’Assurance suisse
+contre les risques à l’exportation;
 
-d)
+c)
 
 les intérêts provenant d’un Etat contractant et payés à un résident de l’autre
-Etat contractant, qui a été constitué et est exploité exclusivement aux fins
-d’administrer ou de fournir des prestations en vertu d’un ou de plusieurs régimes de pension, de retraite ou d’autres prestations aux employés, ne sont
-pas imposables dans le premier Etat pourvu que
-(i) le résident en soit le bénéficiaire effectif et soit généralement exonéré
-d’impôt dans l’autre Etat; et
-(ii) les intérêts ne proviennent pas de l’exercice d’une activité industrielle
-ou commerciale ou d’une personne liée.
+Etat contractant ne sont pas imposables dans l’Etat mentionné en premier
+lieu si le bénéficiaire effectif des intérêts est un résident de l’autre Etat
+contractant et n’est pas lié au débiteur.
 
+Nouvelle teneur selon l’art. V du prot. du 22 oct. 2010 approuvé par l’Ass. féd. le
+17 juin 2011, en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+
+Impôts sur le revenu et sur la fortune. Conv. avec le Canada
+
+0.672.923.21
+
+4.7 Pour l’application du présent article, une personne est considérée comme étant
+liée à une autre personne si l’une d’elles participe directement ou indirectement à la
+direction ou au contrôle de l’autre ou si un ou des tiers participent directement ou
+indirectement à la direction ou au contrôle des deux personnes.
 5. Le terme «intérêts» employé dans le présent article désigne les revenus des
 créances de toute nature, assorties ou non de garanties hypothécaires, et notamment
 les revenus des fonds publics et des obligations d’emprunt, y compris les primes et
@@ -579,16 +624,9 @@ lots attachés à ces titres, ainsi que tous autres revenus soumis au même rég
 que les revenus de sommes prêtées par la législation de l’Etat d’où proviennent les
 revenus. Toutefois, le terme «intérêts» ne comprend pas les revenus visés à l’art. 8
 ou à l’art. 10.
-6. Les dispositions des par. 1, 2, 3 et 4 ne s’appliquent pas lorsque le bénéficiaire
+6.8 Les dispositions des par. 1, 2, et 3 ne s’appliquent pas lorsque le bénéficiaire
 effectif des intérêts, résident d’un Etat contractant, exerce dans l’autre Etat contractant d’où proviennent les intérêts, soit une activité industrielle ou commerciale par
 l’intermédiaire d’un établissement stable qui y est situé, soit une profession indépendante au moyen d’une base fixe qui y est située, et que la créance génératrice des
-
-10
-
-Impôts sur le revenu et sur la fortune - Conv. avec le Canada
-
-0.672.923.21
-
 intérêts s’y rattache effectivement. Dans ce cas, les dispositions de l’art. 7 ou de
 l’art. 14, suivant les cas, sont applicables.
 7. Les intérêts sont considérés comme provenant d’un Etat contractant lorsque le
@@ -611,8 +649,24 @@ Redevances
 1. Les redevances provenant d’un Etat contractant et payées à un résident de l’autre
 Etat contractant sont imposables dans cet autre Etat.
 2. Toutefois, ces redevances sont aussi imposables dans l’Etat contractant d’où elles
-proviennent et selon la législation de cet Etat, mais si la personne qui reçoit les redevances en est le bénéficiaire effectif, l’impôt ainsi établi ne peut excéder 10 % du
-montant brut des redevances.
+proviennent et selon la législation de cet Etat, mais si la personne qui reçoit les
+
+7
+8
+
+Nouvelle teneur selon l’art. V du prot. du 22 oct. 2010 approuvé par l’Ass. féd. le
+17 juin 2011, en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+Mis à jour selon l’art. V du prot. du 22 oct. 2010 approuvé par l’Ass. féd. le 17 juin 2011,
+en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+
+11
+
+0.672.923.21
+
+Double imposition
+
+redevances en est le bénéficiaire effectif, l’impôt ainsi établi ne peut excéder 10 %
+du montant brut des redevances.
 3. Nonobstant les dispositions du par. 2,
 a)
 
@@ -624,45 +678,50 @@ b)
 
 les redevances pour l’usage, ou la concession de l’usage, de logiciels d’ordinateurs, et
 
-c)
-
-lorsque le débiteur et le bénéficiaire effectif des redevances ne sont pas des
-personnes liées entre elles, les redevances pour l’usage ou la concession de
-l’usage, d’un brevet ou d’informations ayant trait à une expérience acquise
-dans le domaine industriel, commercial ou scientifique (à l’exclusion de
-toute information fournie dans le cadre d’un contrat de location ou de franchisage),
-
+c)9 les redevances pour l’usage ou la concession de l’usage, d’un brevet ou
+d’informations ayant trait à une expérience acquise dans le domaine industriel, commercial ou scientifique (à l’exclusion de toute information fournie
+dans le cadre d’un contrat de location ou de franchisage),
 provenant d’un Etat contractant et payées à un résident de l’autre Etat contractant
 qui en est le bénéficiaire effectif, ne sont imposables que dans cet autre Etat.
-
-11
-
-0.672.923.21
-
-Double imposition
-
 4. Le terme «redevances» employé dans le présent article désigne les rémunérations
 de toute nature payées pour l’usage ou la concession de l’usage d’un droit d’auteur,
-d’un brevet, d’une marque de fabrique ou de commerce, d’un dessin ou d’un modèle, d’un plan, d’une formule ou d’un procédé secrets ou de tout autre bien incorporel, ainsi que pour l’usage ou la concession de l’usage d’un équipement industriel,
-commercial ou scientifique ou pour des informations ayant trait à une expérience
-acquise dans le domaine industriel, commercial ou scientifique; ce terme comprend
-aussi les rémunérations de toute nature concernant les films cinématographiques et
-les œuvres enregistrées sur films, bandes magnétoscopiques ou autres moyens de
-reproduction destinés à la télévision.
-5. Les dispositions des par. 1, 2 et 3 ne s’appliquent pas lorsque le bénéficiaire effectif des redevances, résident d’un Etat contractant, exerce dans l’autre Etat contractant d’où proviennent les redevances, soit une activité industrielle ou commerciale par l’intermédiaire d’un établissement stable qui y est situé, soit une profession
+d’un brevet, d’une marque de fabrique ou de commerce, d’un dessin ou d’un
+modèle, d’un plan, d’une formule ou d’un procédé secrets ou de tout autre bien
+incorporel, ainsi que pour l’usage ou la concession de l’usage d’un équipement
+industriel, commercial ou scientifique ou pour des informations ayant trait à une
+expérience acquise dans le domaine industriel, commercial ou scientifique; ce terme
+comprend aussi les rémunérations de toute nature concernant les films cinématographiques et les œuvres enregistrées sur films, bandes magnétoscopiques ou autres
+moyens de reproduction destinés à la télévision.
+5. Les dispositions des par. 1, 2 et 3 ne s’appliquent pas lorsque le bénéficiaire
+effectif des redevances, résident d’un Etat contractant, exerce dans l’autre Etat contractant d’où proviennent les redevances, soit une activité industrielle ou commerciale par l’intermédiaire d’un établissement stable qui y est situé, soit une profession
 indépendante au moyen d’une base fixe qui y est située, et que le droit ou le bien
 générateur des redevances s’y rattache effectivement. Dans ce cas, les dispositions
 de l’art. 7 ou de l’art. 14, suivant les cas, sont applicables.
 6. Les redevances sont considérées comme provenant d’un Etat contractant lorsque
 le débiteur est cet Etat lui-même, une subdivision politique, une collectivité locale
-ou un résident de cet Etat. Toutefois, lorsque le débiteur des redevances, qu’il soit
-ou non un résident d’un Etat contractant, a dans un Etat contractant un établissement
-stable, ou une base fixe, pour lequel l’obligation donnant lieu au paiement des redevances a été conclue et qui supporte la charge de ces redevances, celles-ci sont considérées comme provenant de l’Etat où l’établissement stable, ou la base fixe, est
+ou un résident de cet Etat. Toutefois, lorsque le débiteur des redevances, qu’il soit ou
+non un résident d’un Etat contractant, a dans un Etat contractant un établissement
+stable, ou une base fixe, pour lequel l’obligation donnant lieu au paiement des redevances a été conclue et qui supporte la charge de ces redevances, celles-ci sont con-
+
+9
+
+12
+
+Mis à jour selon l’art. VI du prot. du 22 oct. 2010 approuvé par l’Ass. féd. le
+17 juin 2011, en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+
+Impôts sur le revenu et sur la fortune. Conv. avec le Canada
+
+0.672.923.21
+
+sidérées comme provenant de l’Etat où l’établissement stable, ou la base fixe, est
 situé.
 7. Lorsque, en raison de relations spéciales existant entre le débiteur et le bénéficiaire effectif ou que l’un et l’autre entretiennent avec de tierces personnes, le montant des redevances, compte tenu de la prestation pour laquelle elles sont payées,
 excède celui dont seraient convenus le débiteur et le bénéficiaire effectif en
 l’absence de pareilles relations, les dispositions du présent article ne s’appliquent
-qu’à ce dernier montant. Dans ce cas, la partie excédentaire des paiements reste imposable selon la législation de chaque Etat contractant et compte tenu des autres dispositions de la présente Convention.
+qu’à ce dernier montant. Dans ce cas, la partie excédentaire des paiements reste
+imposable selon la législation de chaque Etat contractant et compte tenu des autres
+dispositions de la présente Convention.
 Art. 13
 
 Gains en capital
@@ -675,15 +734,10 @@ profession indépendante, y compris de tels gains provenant de l’aliénation g
 de cet établissement stable (seul ou avec l’ensemble de l’entreprise exploitée par tel
 résident) ou de cette base fixe, sont imposables dans cet autre Etat.
 3. Les gains qu’une entreprise d’un Etat contractant tire de l’aliénation:
-12
-
-Impôts sur le revenu et sur la fortune - Conv. avec le Canada
-
-0.672.923.21
-
 a)
 
-de navires ou aéronefs exploités par l’entreprise principalement en trafic international, ou
+de navires ou aéronefs exploités par l’entreprise principalement en trafic
+international, ou
 
 b)
 
@@ -710,19 +764,25 @@ Etat,
 sont imposables dans cet autre Etat. Au sens du présent paragraphe, l’expression
 «biens immobiliers» comprend des actions d’une société visée à l’al. a) ou une participation dans une société de personnes ou une fiducie visée à l’al. b) mais ne comprend pas les biens, autres que les biens locatifs, dans lesquels la société, la société
 de personnes ou la fiducie exerce son activité.
+13
+
+0.672.923.21
+
+Double imposition
+
 5. Lorsqu’un résident d’un Etat contractant aliène un bien lors d’une constitution,
 d’une réorganisation, d’une fusion, d’une scission ou opération semblable, et que le
 bénéfice, gain ou revenu relatif à cette aliénation n’est pas reconnu aux fins
 d’imposition dans cet Etat, si la personne qui acquiert le bien le demande, l’autorité
 compétente de l’autre Etat contractant peut, sous réserve des modalités qui lui sont
-satisfaisantes, accepter de différer la reconnaissance du bénéfice, gain ou revenu relatif audit bien aux fins d’imposition dans cet autre Etat jusqu’au moment et de la
+satisfaisantes, accepter de différer la reconnaissance du bénéfice, gain ou revenu
+relatif audit bien aux fins d’imposition dans cet autre Etat jusqu’au moment et de la
 façon qui sont précisés dans l’entente.
-6. Les gains provenant de l’aliénation de tous biens autres que ceux visés aux par.
-1, 2, 3 et 4 ne sont imposables que dans l’Etat contractant dont le cédant est un résident.
-7. Les dispositions du par. 6 ne portent pas atteinte au droit du Canada de percevoir,
-conformément à sa législation, un impôt sur les gains provenant de l’aliénation d’un
-bien et réalisés par une personne physique qui est un résident de Suisse lorsque le
-cédant:
+6. Les gains provenant de l’aliénation de tous biens autres que ceux visés aux par. 1,
+2, 3 et 4 ne sont imposables que dans l’Etat contractant dont le cédant est un résident.
+7.10 Les dispositions du par. 6 ne portent pas atteinte au droit du Canada de percevoir, conformément à sa législation, un impôt sur les gains provenant de l’aliénation
+d’un bien sauf un bien auquel s’appliquent les dispositions du par. 8 et réalisés par
+une personne physique qui est un résident de Suisse lorsque le cédant:
 a)
 
 possède la nationalité canadienne ou a été un résident du Canada pendant au
@@ -730,21 +790,44 @@ moins quinze ans avant l’aliénation du bien, et
 
 b)
 
-a été un résident du Canada à un moment quelconque au cours des cinq années précédant immédiatement l’aliénation du bien.
+a été un résident du Canada à un moment quelconque au cours des cinq
+années précédant immédiatement l’aliénation du bien.
 
-13
-
-0.672.923.21
-
+8.11 Lorsqu’une personne physique qui, immédiatement après avoir cessé d’être un
+résident d’un Etat contractant, devient un résident de l’autre Etat contractant est
+considérée aux fins d’imposition dans l’Etat mentionné en premier lieu comme ayant
+aliéné un bien (cette opération étant appelée «aliénation réputée» au présent paragraphe) et est imposée dans cet Etat en raison de cette aliénation, elle peut choisir,
+aux fins d’imposition dans l’autre Etat, d’être considérée comme ayant vendu et
+racheté le bien, immédiatement avant de devenir un résident de cet Etat, pour un
+montant égal soit à la juste valeur marchande du bien au moment de l’aliénation
+réputée, soit, s’il est inférieur, au montant qu’elle choisit, au moment de l’aliénation
+réelle du bien, comme étant le produit de disposition dans l’Etat mentionné en
+premier lieu relativement à l’aliénation réputée. Toutefois, la présente disposition ne
+s’applique ni aux biens qui donneraient lieu, immédiatement avant que la personne
+physique ne devienne un résident de cet autre Etat, à des gains imposables dans cet
+autre Etat, ni aux biens immobiliers situés dans un Etat tiers.
 Art. 14
-
-Double imposition
 
 Professions indépendantes
 
 1. Les revenus qu’une personne physique qui est un résident d’un Etat contractant
 tire d’une profession libérale ou d’autres activités de caractère indépendant ne sont
 imposables que dans cet Etat, à moins que cette personne ne dispose de façon habituelle dans l’autre Etat contractant d’une base fixe pour l’exercice de ses activités. Si
+
+10
+11
+
+14
+
+Mis à jour selon l’art. VII du prot. du 22 oct. 2010 approuvé par l’Ass. féd. le
+17 juin 2011, en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+Introduit par l’art. VII du prot. du 22 oct. 2010 approuvé par l’Ass. féd. le 17 juin 2011,
+en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+
+Impôts sur le revenu et sur la fortune. Conv. avec le Canada
+
+0.672.923.21
+
 elle dispose, ou a disposé, d’une telle base fixe, les revenus sont imposables dans
 l’autre Etat mais uniquement dans la mesure où ils sont imputables à cette base fixe.
 2. L’expression «profession libérale» comprend notamment les activités indépendantes d’ordre scientifique, littéraire, artistique, éducatif ou pédagogique, ainsi que
@@ -754,7 +837,8 @@ Art. 15
 
 Professions dépendantes
 
-1. Sous réserve des dispositions des art. 16, 18 et 19, les salaires, traitements et autres rémunérations qu’un résident d’un Etat contractant reçoit au titre d’un emploi
+1. Sous réserve des dispositions des art. 16, 18 et 19, les salaires, traitements et
+autres rémunérations qu’un résident d’un Etat contractant reçoit au titre d’un emploi
 salarié ne sont imposables que dans cet Etat, à moins que l’emploi ne soit exercé
 dans l’autre Etat contractant. Si l’emploi y est exercé, les rémunérations reçues à ce
 titre sont imposables dans cet autre Etat.
@@ -768,31 +852,26 @@ et
 
 b)
 
-les rémunérations sont payées par un employeur ou pour le compte d’un employeur qui n’est pas un résident de l’autre Etat, et
+les rémunérations sont payées par un employeur ou pour le compte d’un
+employeur qui n’est pas un résident de l’autre Etat, et
 
 c)
 
 la charge des rémunérations n’est pas supportée par un établissement stable
 ou une base fixe que l’employeur a dans l’autre Etat.
 
-3. Nonobstant les dispositions précédentes du présent article, les rémunérations reçues au titre d’un emploi salarié exercé à bord d’un navire ou d’un aéronef exploité
-en trafic international par une entreprise d’un Etat contractant sont imposables dans
-cet Etat.
+3. Nonobstant les dispositions précédentes du présent article, les rémunérations
+reçues au titre d’un emploi salarié exercé à bord d’un navire ou d’un aéronef exploité en trafic international par une entreprise d’un Etat contractant sont imposables
+dans cet Etat.
 Art. 16
 
 Tantièmes
 
 Les tantièmes, jetons de présence et autres rétributions similaires qu’un résident
 d’un Etat contractant reçoit en sa qualité de membre du conseil d’administration ou
-de surveillance d’une société qui est un résident de l’autre Etat contractant sont imposables dans cet autre Etat.
-
-14
-
-Impôts sur le revenu et sur la fortune - Conv. avec le Canada
-
+de surveillance d’une société qui est un résident de l’autre Etat contractant sont
+imposables dans cet autre Etat.
 Art. 17
-
-0.672.923.21
 
 Artistes et sportifs
 
@@ -801,7 +880,13 @@ Etat contractant tire de ses activités personnelles exercées dans l’autre Et
 ou de la télévision, ou qu’un musicien, ou en tant que sportif, sont imposables dans
 cet autre Etat.
 2. Lorsque les revenus d’activités qu’un artiste du spectacle ou un sportif exerce
-personnellement et en cette qualité sont attribués non pas à l’artiste ou au sportif luimême mais à une autre personne, ces revenus sont imposables, nonobstant les dispositions des art. 7, 14 et 15, dans l’Etat contractant où les activités de l’artiste ou du
+personnellement et en cette qualité sont attribués non pas à l’artiste ou au sportif lui15
+
+0.672.923.21
+
+Double imposition
+
+même mais à une autre personne, ces revenus sont imposables, nonobstant les dispositions des art. 7, 14 et 15, dans l’Etat contractant où les activités de l’artiste ou du
 sportif sont exercées.
 3. Les dispositions du par. 2 ne s’appliquent pas s’il est établi que ni l’artiste du
 spectacle ou le sportif, ni des personnes qui lui sont associées, ne participent directement ou indirectement aux bénéfices de la personne visée audit paragraphe.
@@ -809,14 +894,15 @@ Art. 18
 
 Pensions et rentes
 
-1. Les pensions et les rentes provenant d’un Etat contractant et payées à un résident
-de l’autre Etat contractant sont imposables dans l’Etat d’où elles proviennent et selon la législation de cet Etat. Toutefois, dans le cas de paiements périodiques d’une
-pension ou d’une rente (à l’exclusion des paiements forfaitaires découlant de
-l’abandon, de l’annulation, du rachat, de la vente ou d’une autre forme d’aliénation
-de la rente, et des paiements de toute nature en vertu d’un contrat de rente le coût
-duquel était déductible, en tout ou en partie, dans le calcul du revenu de toute personne ayant acquis ce contrat), l’impôt ainsi établi ne peut excéder 15 % du montant
-brut du paiement. Au sens du présent article, le terme «pensions» ne comprend pas
-les paiements en vertu de la législation sur la sécurité sociale dans un Etat contractant.
+1.12 Les pensions et les rentes provenant d’un Etat contractant et payées à un résident de l’autre Etat contractant, y compris les paiements en vertu de la législation sur
+la sécurité sociale d’un Etat contractant, sont imposables dans l’Etat d’où elles
+proviennent et selon la législation de cet Etat. Toutefois, dans le cas de paiements
+périodiques d’une pension ou d’une rente (à l’exclusion des paiements forfaitaires
+découlant de l’abandon, de l’annulation, du rachat, de la vente ou d’une autre forme
+d’aliénation de la rente, et des paiements de toute nature en vertu d’un contrat de
+rente le coût duquel était déductible, en tout ou en partie, dans le calcul du revenu de
+toute personne ayant acquis ce contrat), l’impôt ainsi établi ne peut excéder 15 % du
+montant brut du paiement.
 2. Nonobstant toute disposition de la présente Convention:
 a)
 
@@ -840,32 +926,37 @@ c)
 les pensions et allocations reçues de Suisse en vertu de la législation concernant l’assurance militaire seront exonérées de l’impôt canadien tant qu’elles
 seront exonérées de l’impôt suisse;
 
-15
-
-0.672.923.21
-
 d)
-
-Art. 19
-
-Double imposition
 
 les pensions alimentaires et autres paiements semblables provenant d’un Etat
 contractant et payés à un résident de l’autre Etat contractant qui y est assujetti à raison desdits revenus, ne sont imposables que dans cet autre Etat.
-Fonctions publiques
 
+Art. 19
 1. a)
 
+12
+
+16
+
+Fonctions publiques
 Les traitements, salaires et rémunérations semblables, autres que les pensions, payés par un Etat contractant ou l’une de ses subdivisions politiques
 ou collectivités locales à une personne physique au titre de services rendus à
+
+Nouvelle teneur selon l’art. VIII du prot. du 22 oct. 2010 approuvé par l’Ass. féd. le
+17 juin 2011, en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+
+Impôts sur le revenu et sur la fortune. Conv. avec le Canada
+
+0.672.923.21
+
 cet Etat ou à cette subdivision ou collectivité, ne sont imposables que dans
 cet Etat.
-
 b)
 
-Toutefois, ces traitements, salaires et rémunérations semblables ne sont imposables que dans l’Etat contractant dont le bénéficiaire est un résident si les
-services sont rendus dans cet Etat et si la personne physique est un résident
-de cet Etat qui possède la nationalité de cet Etat ou n’est pas devenue un résident de cet Etat à seule fin de rendre les services.
+Toutefois, ces traitements, salaires et rémunérations semblables ne sont
+imposables que dans l’Etat contractant dont le bénéficiaire est un résident si
+les services sont rendus dans cet Etat et si la personne physique est un résident de cet Etat qui possède la nationalité de cet Etat ou n’est pas devenue
+un résident de cet Etat à seule fin de rendre les services.
 
 2. Les dispositions du par. 1 ne s’appliquent pas aux rémunérations payées au titre
 de services rendus dans le cadre d’une activité industrielle ou commerciale exercée
@@ -883,32 +974,38 @@ Art. 21
 
 Fortune
 
-1. La fortune constituée par des biens immobiliers que possède un résident d’un
-Etat contractant et qui sont situés dans l’autre Etat contractant, est imposable dans
-cet autre Etat.
-2. La fortune constituée par des biens mobiliers qui font partie de l’actif d’un établissement stable qu’une entreprise d’un Etat contractant a dans l’autre Etat contractant, ou par des biens mobiliers qui appartiennent à une base fixe dont un résident d’un Etat contractant dispose dans l’autre Etat contractant pour l’exercice
-d’une profession indépendante, est imposable dans cet autre Etat.
-3. La fortune constituée par des navires et des aéronefs exploités en trafic international par une entreprise d’un Etat contractant, ainsi que par des biens mobiliers affectés à l’exploitation de ces navires et aéronefs, n’est imposable que dans cet Etat.
+1. La fortune constituée par des biens immobiliers que possède un résident d’un Etat
+contractant et qui sont situés dans l’autre Etat contractant, est imposable dans cet
+autre Etat.
+2. La fortune constituée par des biens mobiliers qui font partie de l’actif d’un établissement stable qu’une entreprise d’un Etat contractant a dans l’autre Etat contractant, ou par des biens mobiliers qui appartiennent à une base fixe dont un résident d’un Etat contractant dispose dans l’autre Etat contractant pour l’exercice d’une
+profession indépendante, est imposable dans cet autre Etat.
+3. La fortune constituée par des navires et des aéronefs exploités en trafic international par une entreprise d’un Etat contractant, ainsi que par des biens mobiliers
+affectés à l’exploitation de ces navires et aéronefs, n’est imposable que dans cet Etat.
 4. Tous les autres éléments de la fortune d’un résident d’un Etat contractant ne sont
 imposables que dans cet Etat.
-
-16
-
-Impôts sur le revenu et sur la fortune - Conv. avec le Canada
-
-Art. 22
-
-0.672.923.21
+Art. 2213
 
 Elimination de la double imposition
 
 1. En ce qui concerne le Canada, la double imposition est évitée de la façon suivante:
 a)
 
-sous réserve des dispositions existantes de la législation canadienne concernant l’imputation de l’impôt payé dans un territoire en dehors du Canada sur
-l’impôt canadien payable et de toute modification ultérieure de ces dispositions qui n’en affecterait pas le principe général, et sans préjudice d’une déduction ou d’un dégrèvement plus important prévu par la législation canadienne, l’impôt dû en Suisse à raison de bénéfices, revenus ou gains provenant de Suisse est porté en déduction de tout impôt canadien dû à raison des
-mêmes bénéfices, revenus ou gains;
+13
 
+sous réserve des dispositions existantes de la législation canadienne concernant l’imputation de l’impôt payé dans un territoire en dehors du Canada sur
+
+Mis à jour selon l’art. IX du prot. du 22 oct. 2010 approuvé par l’Ass. féd. le
+17 juin 2011, en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+
+17
+
+0.672.923.21
+
+Double imposition
+
+l’impôt canadien payable et de toute modification ultérieure de ces dispositions qui n’en affecterait pas le principe général, et sans préjudice d’une
+déduction ou d’un dégrèvement plus important prévu par la législation canadienne, l’impôt dû en Suisse à raison de bénéfices, revenus ou gains provenant de Suisse est porté en déduction de tout impôt canadien dû à raison des
+mêmes bénéfices, revenus ou gains;
 b)
 
 lorsqu’un résident de Suisse réalise un gain visé au par. 7 de l’art. 13 qui est
@@ -919,14 +1016,6 @@ modification ultérieure de ces dispositions qui n’en affecterait pas le princ
 de ce même gain;
 
 c)
-
-sous réserve des dispositions existantes de la législation canadienne concernant l’imposition des revenus provenant d’une corporation étrangère affiliée
-et de toute modification ultérieure de ces dispositions qui n’en affecterait pas
-le principe général, une société qui est un résident du Canada peut, aux fins
-de l’impôt canadien, déduire lors du calcul de son revenu imposable tout dividende reçu qui provient du surplus exonéré d’une corporation étrangère
-affiliée qui est un résident de Suisse;
-
-d)
 
 lorsque, conformément à une disposition quelconque de la Convention, des
 éléments du revenu qu’un résident du Canada reçoit ou de la fortune qu’il
@@ -940,33 +1029,34 @@ lorsqu’un résident de Suisse reçoit des revenus ou possède de la fortune qu
 conformément aux dispositions de la présente Convention, sont imposables
 au Canada, la Suisse, sous réserve des dispositions des al. b), c) et d),
 exempte de l’impôt ces revenus ou cette fortune mais peut, pour calculer le
-montant de l’impôt sur le reste du revenu ou de la fortune de ce résident, appliquer le même taux que si les revenus ou la fortune en question n’avaient
-pas été exemptés; toutefois, cette exemption ne s’applique aux gains visés au
-par. 4 de l’art. 13 qu’après justification de la taxation effective de ce gain au
-Canada;
-
-17
-
-0.672.923.21
+montant de l’impôt sur le reste du revenu ou de la fortune de ce résident,
+appliquer le même taux que si les revenus ou la fortune en question
+n’avaient pas été exemptés; toutefois, cette exemption ne s’applique aux
+gains visés au par. 4 de l’art. 13 qu’après justification de la taxation effective
+de ce gain au Canada;
 
 b)
-
-Double imposition
 
 lorsqu’un résident de Suisse reçoit des dividendes, intérêts ou redevances
 qui, conformément aux dispositions des art. 10, 11 et 12 sont imposables au
 Canada, la Suisse accorde un dégrèvement à ce résident, à sa demande.
 Ce dégrèvement consiste:
-(i) en l’imputation de l’impôt payé au Canada conformément aux dispositions des art. 10, 11 et 12 sur l’impôt suisse qui frappe les revenus de ce
+i) en l’imputation de l’impôt payé au Canada conformément aux dispositions des art. 10, 11 et 12 sur l’impôt suisse qui frappe les revenus de ce
 résident, la somme ainsi imputée ne pouvant toutefois excéder la fraction de l’impôt suisse, calculé avant l’imputation correspondant auxdits
 revenus qui sont imposables au Canada, ou
-(ii) en une réduction forfaitaire de l’impôt suisse, ou
-(iii) en une exemption partielle des dividendes, intérêts ou redevances en
+ii) en une réduction forfaitaire de l’impôt suisse, ou
+iii) en une exemption partielle des dividendes, intérêts ou redevances en
 question de l’impôt suisse, mais au moins en une déduction de l’impôt
 payé au Canada du montant brut des dividendes, intérêts ou redevances.
+
+18
+
+Impôts sur le revenu et sur la fortune. Conv. avec le Canada
+
+0.672.923.21
+
 La Suisse détermine le dégrèvement applicable et règle la procédure selon
 les prescriptions suisses concernant l’exécution des conventions internationales conclues par la Confédération suisse en vue d’éviter les doubles imposition;
-
 c)
 
 les dispositions de l’al. a) ne limitent pas le droit de la Suisse d’imposer les
@@ -974,9 +1064,10 @@ gains vises au par. 7 de l’art. 13;
 
 d)
 
-lorsqu’un résident de Suisse reçoit des pensions ou rentes qui, conformément aux dispositions du par. 1 de l’art. 18 sont imposables au Canada, la
-Suisse accorde sur demande un dégrèvement consistant en une déduction
-d’un tiers du montant net des pensions ou rentes en question.
+lorsqu’un résident de Suisse reçoit des pensions ou rentes qui, conformément
+aux dispositions du par. 1 de l’art. 18 sont imposables au Canada, la Suisse
+accorde sur demande un dégrèvement consistant en une déduction d’un tiers
+du montant net des pensions ou rentes en question.
 
 3. Pour l’application de l’al. a) du par. 1, les bénéfices, revenus ou gains d’un résident du Canada ayant supporté l’impôt de Suisse conformément à la Convention
 sont considérés comme provenant de Suisse.
@@ -992,20 +1083,16 @@ trouvent dans la même situation.
 dans l’autre Etat contractant n’est pas établie dans cet autre Etat d’une façon moins
 favorable que l’imposition des entreprises de cet autre Etat qui exercent la même
 activité.
-3. Aucune disposition du présent article ne peut être interprétée comme obligeant
-un Etat contractant à accorder aux résidents de l’autre Etat contractant les déductions personnelles, abattements et réductions d’impôt en fonction de la situation ou
-des charges de famille qu’il accorde à ses propres résidents.
+3. Aucune disposition du présent article ne peut être interprétée comme obligeant un
+Etat contractant à accorder aux résidents de l’autre Etat contractant les déductions
+personnelles, abattements et réductions d’impôt en fonction de la situation ou des
+charges de famille qu’il accorde à ses propres résidents.
 4. Les entreprises d’un Etat contractant, dont le capital est en totalité ou en partie,
 directement ou indirectement, détenu ou contrôlé par un ou plusieurs résidents de
 l’autre Etat contractant, ne sont soumises dans le premier Etat à aucune imposition
-18
-
-Impôts sur le revenu et sur la fortune - Conv. avec le Canada
-
-0.672.923.21
-
 ou obligation y relative, qui est autre ou plus lourde que celles auxquelles sont ou
-pourront être assujetties les autres entreprises similaires du premier Etat, dont le capital est en totalité ou en partie, directement ou indirectement, détenu ou contrôlé
+pourront être assujetties les autres entreprises similaires du premier Etat, dont le
+capital est en totalité ou en partie, directement ou indirectement, détenu ou contrôlé
 par un ou plusieurs résidents d’un Etat tiers.
 5. Le terme «imposition» désigne, dans le présent article, les impôts visés par la
 présente Convention.
@@ -1013,21 +1100,33 @@ Art. 24
 
 Procédure amiable
 
-1. Lorsqu’une personne estime que les mesures prises par un Etat contractant ou par
-les deux Etats contractants entraînent ou entraîneront pour elle une imposition non
-conforme aux dispositions de la présente Convention, elle peut, indépendamment
-des recours prévus par le droit interne de ces Etats, adresser à l’autorité compétente
-de l’Etat contractant dont elle est un résident, une demande écrite et motivée de révision de cette imposition. Pour être recevable, ladite demande doit être présentée
-dans un délai de deux ans à compter de la première notification de la mesure qui
+1.14 Lorsqu’une personne estime que les mesures prises par un Etat contractant ou
+par les deux Etats contractants entraînent ou entraîneront pour elle une imposition
+14
+
+Mis à jour selon l’art. X ch. 4 du prot. du 22 oct. 2010 approuvé par l’Ass. féd. le
+17 juin 2011, en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+
+19
+
+0.672.923.21
+
+Double imposition
+
+non conforme aux dispositions de la présente Convention, elle peut, indépendamment des recours prévus par le droit interne de ces Etats, adresser à l’autorité compétente de l’Etat contractant dont elle est un résident, une demande écrite et motivée de
+révision de cette imposition. Pour être recevable, ladite demande doit être présentée
+dans un délai de trois ans à compter de la première notification de la mesure qui
 entraîne une imposition non conforme à la Convention.
-2. L’autorité compétente visée au par. 1 s’efforce, si la réclamation lui paraît fondée
-et si elle n’est pas elle-même en mesure d’y apporter une solution satisfaisante, de
-résoudre le cas par voie d’accord amiable avec l’autorité compétente de l’autre Etat
-contractant, en vue d’éviter une imposition non conforme à la Convention.
-3. Un Etat contractant n’augmentera pas la base imposable d’un résident de l’un ou
-l’autre Etat contractant en y incluant des éléments de revenu qui ont déjà été imposés dans l’autre Etat contractant, après l’expiration des délais prévus pas son droit
-interne et, en tout cas, après l’expiration de cinq ans à dater de la fin de la Période
-imposable au cours de laquelle les revenus en cause ont été réalisés. Le présent paragraphe ne s’applique pas en cas de fraude ou d’omission.
+2.15 L’autorité compétente visée au par. 1 s’efforce, si la réclamation lui paraît
+fondée et si elle n’est pas elle-même en mesure d’y apporter une solution satisfaisante, de résoudre le cas par voie d’accord amiable avec l’autorité compétente de l’autre
+Etat contractant, en vue d’éviter une imposition non conforme à la Convention.
+L’accord est appliqué quels que soient les délais prévus par le droit interne des Etats
+contractants.
+3.16 Un Etat contractant n’augmentera pas la base imposable d’un résident de l’un
+ou l’autre Etat contractant en y incluant des éléments de revenu qui ont déjà été
+imposés dans l’autre Etat contractant, après l’expiration des délais prévus pas son
+droit interne et, en tout cas, après l’expiration de six ans à dater de la fin de la Période imposable au cours de laquelle les revenus en cause ont été réalisés. Le présent
+paragraphe ne s’applique pas en cas de fraude ou d’omission.
 4. Les autorités compétentes des Etats contractants s’efforcent, par voie d’accord
 amiable, de résoudre les difficultés ou de dissiper les doutes auxquels peuvent donner lieu l’interprétation ou l’application de la Convention. En particulier, les autorités compétentes des Etats contractants peuvent se consulter en vue de parvenir à un
 accord:
@@ -1044,26 +1143,110 @@ personne associée visée à l’art. 9 soient attribués d’une manière ident
 
 5. Les autorités compétentes des Etats contractants peuvent se concerter en vue
 d’éliminer la double imposition dans les cas non prévus par la Convention.
-Art. 25
+6.17 Lorsque:
+
+15
+16
+17
+
+20
+
+a)
+
+d’une part, une personne a soumis son cas à l’autorité compétente d’un Etat
+contractant conformément au par. 1 pour faire valoir que les mesures prises
+par un Etat contractant ou par les deux Etats contractants ont entraîné pour
+elle une imposition non conforme aux dispositions de la présente Convention;
+
+b)
+
+d’autre part, les autorités compétentes ne peuvent en arriver à un accord afin
+de résoudre ce cas conformément au par. 2 dans les trois ans à partir de la
+
+Mis à jour selon l’art. X ch. 4 du prot. du 22 oct. 2010 approuvé par l’Ass. féd. le
+17 juin 2011, en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+Mis à jour selon l’art. X ch. 4 du prot. du 22 oct. 2010 approuvé par l’Ass. féd. le
+17 juin 2011, en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+Mis à jour selon l’art. X ch. 4 du prot. du 22 oct. 2010 approuvé par l’Ass. féd. le
+17 juin 2011, en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+
+Impôts sur le revenu et sur la fortune. Conv. avec le Canada
+
+0.672.923.21
+
+date à laquelle les deux autorités compétentes ont reçu l’information nécessaire pour effectuer un examen approfondi en vue d’un accord amiable, ou
+de toute autre date dont elles sont convenues,
+toute question non résolue découlant du cas est soumise à l’arbitrage. L’arbitrage est
+mené selon les règles et les procédures dont les Etats contractants ont convenu par
+échange de notes diplomatiques. Toutefois, les questions non résolues ne peuvent
+être soumises à l’arbitrage si une décision les visant a déjà été rendue par un tribunal
+judiciaire ou administratif de l’un ou l’autre Etat. A moins que la personne dont
+l’imposition est directement concernée par la décision arbitrale n’accepte pas cette
+décision, celle-ci lie les deux Etats contractants et constitue une résolution par
+accord amiable au sens du présent article.
+7.18 Les questions auxquelles s’appliquent les dispositions du par. 6 sont des questions de fait visées par les art. 5, 7 et 9 et par toute disposition dont les autorités
+compétentes conviennent ultérieurement.
+Art. 2519
 
 Echange de renseignements
 
 1. Les autorités compétentes des Etats contractants échangent les renseignements
-(que les législations fiscales des Etats contractants permettent d’obtenir dans le cadre de la pratique administrative normale) nécessaires pour appliquer les disposi19
+vraisemblablement pertinents pour appliquer les dispositions de la présente Convention ou pour l’administration ou l’application de la législation interne relative aux
+impôts visés par la Convention, dans la mesure où l’imposition qu’elle prévoit n’est
+pas contraire à la Convention. L’échange de renseignements n’est pas limité par
+l’art. l.
+2. Les renseignements reçus en vertu du par. 1 par un Etat contractant sont tenus
+secrets de la même manière que les renseignements obtenus en application de la
+législation interne de cet Etat et ne sont communiqués qu’aux personnes ou autorités
+(y compris les tribunaux et organes administratifs) concernées par l’administration,
+l’établissement ou le recouvrement des impôts sur le revenu ou sur la fortune, par les
+procédures ou poursuites concernant ces impôts ou par les décisions sur les recours
+relatifs à ces impôts. Ces personnes ou autorités n’utilisent ces renseignements qu’à
+ces fins. Elles peuvent révéler ces renseignements au cours d’audiences publiques de
+tribunaux ou dans des jugements. Malgré ce qui précède, les renseignements reçus
+par un Etat contractant peuvent être utilisés à d’autres fins si la législation des deux
+Etats et l’autorité compétente de l’Etat requis autorisent pareille utilisation.
+3. Les dispositions des par. 1 et 2 ne peuvent en aucun cas être interprétées comme
+imposant à un Etat contractant l’obligation:
+
+18
+19
+
+a)
+
+de prendre des mesures administratives dérogeant à sa législation et à sa pratique administrative ou à celles de l’autre Etat contractant;
+
+b)
+
+de fournir des renseignements qui ne pourraient être obtenus sur la base de
+sa législation ou dans le cadre de sa pratique administrative normale ou de
+celles de l’autre Etat contractant;
+
+Mis à jour selon l’art. X ch. 4 du prot. du 22 oct. 2010 approuvé par l’Ass. féd. le
+17 juin 2011, en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+Nouvelle teneur selon l’art. XI du prot. du 22 oct. 2010, approuvé par l’Ass. féd. le
+17 juin 2011 et en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+
+21
 
 0.672.923.21
+c)
 
 Double imposition
 
-tions de la présente Convention relative aux impôts visés par la Convention. Les
-renseignements ainsi échangés sont tenus secrets et ne sont communiqués qu’aux
-personnes concernées par l’établissement ou le recouvrement des impôts visés par la
-Convention. Il ne pourra pas être échangé de renseignements qui dévoileraient un
-secret commercial, d’affaires, industriel ou professionnel ou un procédé commercial.
-2. Les dispositions du présent article ne peuvent en aucun cas être interprétées
-comme imposant à un Etat contractant l’obligation de prendre des mesures administratives dérogeant à sa législation et à sa pratique administrative ou à celles de
-l’autre Etat contractant ou contraires à sa souveraineté, à sa sécurité ou à l’ordre public, ou de transmettre des renseignements qui ne peuvent être obtenus sur la base de
-sa propre législation et de celle de l’Etat qui les demande.
+de fournir des renseignements qui révéleraient un secret commercial, industriel ou professionnel ou un procédé commercial ou des renseignements dont
+la communication serait contraire à l’ordre public.
+
+4. Si des renseignements sont demandés par un Etat contractant conformément à cet
+article, l’autre Etat contractant utilise les pouvoirs dont il dispose pour obtenir les
+renseignements demandés, même s’il n’en a pas besoin à ses propres fins fiscales.
+L’obligation qui figure dans la phrase précédente est soumise aux limitations prévues au par. 3 sauf si ces limitations sont susceptibles d’empêcher un Etat contractant de communiquer des renseignements uniquement parce que ceux-ci ne présentent pas d’intérêt pour lui dans le cadre national.
+5. En aucun cas les dispositions du par. 3 ne peuvent être interprétées comme permettant à un Etat contractant de refuser de communiquer des renseignements uniquement parce que ceux-ci sont détenus par une banque, un autre établissement
+financier, un mandataire ou une personne agissant en tant qu’agent ou fiduciaire ou
+parce que ces renseignements se rattachent aux droits de propriété dans une personne. Pour obtenir ces renseignements, les autorités fiscales de l’Etat contractant requis
+ont le droit, si l’exécution des obligations de celui-ci en vertu du présent paragraphe
+le requiert, d’exiger la divulgation des renseignements visés par le présent paragraphe, malgré le par. 3 ou toute disposition contraire de la législation interne de cet
+Etat.
 Art. 26
 
 Agents diplomatiques et fonctionnaires consulaires
@@ -1072,12 +1255,14 @@ Agents diplomatiques et fonctionnaires consulaires
 fiscaux dont bénéficient les agents diplomatiques ou les fonctionnaires consulaires
 en vertu soit des règles générales du droit des gens, soit des dispositions d’accords
 particuliers.
-2. Nonobstant l’art. 4, une personne physique qui est membre d’une mission diplomatique, d’un poste consulaire ou d’une délégation permanente d’un Etat contractant qui est situé dans l’autre Etat contractant ou dans un Etat tiers est considérée,
-aux fins de la Convention, comme un résident de l’Etat accréditant à condition
-qu’elle soit soumise dans l’Etat accréditant aux mêmes obligations, en matière
-d’impôts sur l’ensemble de son revenu et de sa fortune, que les résidents de cet Etat.
-3. La Convention ne s’applique pas aux organisations internationales, à leurs organes ou à leurs fonctionnaires, ni aux personnes qui sont membres d’une mission diplomatique, d’un poste consulaire ou d’une délégation permanente d’un Etat tiers ou
-d’un groupe d’Etats, lorsqu’ils se trouvent sur le territoire d’un Etat contractant et
+2. Nonobstant l’art. 4, une personne physique qui est membre d’une mission diplomatique, d’un poste consulaire ou d’une délégation permanente d’un Etat contractant
+qui est situé dans l’autre Etat contractant ou dans un Etat tiers est considérée, aux
+fins de la Convention, comme un résident de l’Etat accréditant à condition qu’elle
+soit soumise dans l’Etat accréditant aux mêmes obligations, en matière d’impôts sur
+l’ensemble de son revenu et de sa fortune, que les résidents de cet Etat.
+3. La Convention ne s’applique pas aux organisations internationales, à leurs organes ou à leurs fonctionnaires, ni aux personnes qui sont membres d’une mission
+diplomatique, d’un poste consulaire ou d’une délégation permanente d’un Etat tiers
+ou d’un groupe d’Etats, lorsqu’ils se trouvent sur le territoire d’un Etat contractant et
 ne sont pas soumis dans l’un ou l’autre Etat contractant aux mêmes obligations, en
 matière d’impôts sur l’ensemble du revenu et de la fortune, que les résidents desdits
 Etats.
@@ -1086,11 +1271,17 @@ Art. 27
 Dispositions diverses
 
 1. Les dispositions de la présente Convention ne peuvent être interprétées comme
-limitant d’une manière quelconque les exonérations, abattements, déductions, crédits ou autres allégements qui sont ou seront accordés:
+limitant d’une manière quelconque les exonérations, abattements, déductions, crédits
+ou autres allégements qui sont ou seront accordés:
+22
+
+Impôts sur le revenu et sur la fortune. Conv. avec le Canada
+
+0.672.923.21
+
 a)
 
-par la législation d’un Etat contractant pour la détermination de l’impôt
-prélevé par cet Etat, ou
+par la législation d’un Etat contractant pour la détermination de l’impôt prélevé par cet Etat, ou
 
 b)
 
@@ -1100,13 +1291,6 @@ par tout autre accord conclu par un Etat contractant.
 le Canada de prélever un impôt sur les montants inclus dans le revenu d’un résident
 du Canada à l’égard d’une société de personnes, une fiducie ou une corporation
 étrangère affiliée contrôlée dans laquelle il possède une participation.
-
-20
-
-Impôts sur le revenu et sur la fortune - Conv. avec le Canada
-
-0.672.923.21
-
 3. Les autorités compétentes des Etats contractants peuvent communiquer directement entre elles pour l’application de la Convention.
 4. Les contributions pour l’année relatives à des services rendus au cours de cette
 année, qui sont payées par une personne physique ou pour le compte d’une personne
@@ -1129,7 +1313,7 @@ l’autorité compétente du premier Etat convienne que le régime de pension
 correspond à un régime de pension reconnu aux fins d’imposition par cet
 Etat.
 
-5. Au sens du par. 3 de l’art. XXII (Consultation) de l’Accord général sur le commerce des services2, les Etats contractants conviennent que, nonobstant ce paragraphe, tout différend entre eux sur la question de savoir si une mesure relève de la présente Convention ne peut être porté devant le Conseil sur le commerce des services,
+5. Au sens du par. 3 de l’art. XXII (Consultation) de l’Accord général sur le commerce des services20, les Etats contractants conviennent que, nonobstant ce paragraphe, tout différend entre eux sur la question de savoir si une mesure relève de la présente Convention ne peut être porté devant le Conseil sur le commerce des services,
 tel que prévu par ce paragraphe, qu’avec le consentement des deux Etats contractants. Tout doute au sujet de l’interprétation du présent paragraphe est résolu en
 vertu du par. 4 de l’art. 24 ou, en l’absence d’un accord en vertu de cette procédure,
 en vertu de toute autre procédure acceptée par les deux Etats contractants.
@@ -1143,31 +1327,28 @@ Entrée en vigueur
 ses dispositions seront applicables:
 a)
 
+20
+
 à l’égard de l’impôt retenu à la source sur les montants payés à des non-résidents ou portés à leur crédit à partir du 1er janvier de l’année au cours de
 laquelle la Convention est entrée en vigueur, et
 
+RS 0.632.20
+
+23
+
+0.672.923.21
 b)
+
+Double imposition
 
 à l’égard des autres impôts, pour toute année d’imposition commençant à
 partir du 1er janvier de l’année au cours de laquelle la Convention est entrée
 en vigueur.
 
 3. Les dispositions de la Convention entre le Canada et la Suisse tendant à éviter les
-doubles impositions en matière d’impôts sur le revenu et sur la fortune3 signée à
+doubles impositions en matière d’impôts sur le revenu et sur la fortune21 signée à
 Berne le 20 août 1976 cesseront d’avoir effet à l’égard des impôts auxquels la présente Convention s’applique conformément aux dispositions du par. 2.
-2
-3
-
-RS 0.632.20
-[RO 1977 1526]
-
-21
-
-0.672.923.21
-
 Art. 29
-
-Double imposition
 
 Dénonciation
 
@@ -1201,4 +1382,193 @@ Kaspar Villiger
 
 Réjean Frenette
 
+21
+
+24
+
+[RO 1977 1526]
+
+Impôts sur le revenu et sur la fortune. Conv. avec le Canada
+
+0.672.923.21
+
+Protocole interprétatif22
+Le Conseil fédéral suisse
+et
+le Gouvernement du Canada
+Au moment de procéder à la signature du Protocole amendant la Convention entre le
+Conseil fédéral suisse et le Gouvernement du Canada en vue d’éviter les doubles
+impositions en matière d’impôts sur le revenu et sur la fortune, faite à Berne le 5 mai
+1997 (la «Convention»), sont convenus des dispositions suivantes qui font partie
+intégrante de la Convention:
+1. En ce qui concerne l’art. 11:
+Le par. 3 let. c) ne s’applique pas lorsque tout ou partie des intérêts payés ou à payer
+au titre d’une obligation sont conditionnels à l’utilisation de biens ou dépendent de
+la production en provenant, ou lorsque ces intérêts sont calculés en fonction des
+recettes, des bénéfices, du flux de trésorerie, du prix des marchandises ou d’un
+critère semblable ou en fonction de dividendes payés ou à payer aux actionnaires
+d’une quelconque catégorie d’actions du capital-actions d’une société.
+2. En ce qui concerne l’art. 25:
+
 22
+
+a)
+
+Il est entendu qu’une demande de renseignements n’est présentée qu’une
+fois que l’Etat contractant requérant a utilisé tous les moyens raisonnables et
+disponibles selon sa procédure fiscale interne pour obtenir les renseignements.
+
+b)
+
+Il est entendu que l’autorité compétente de l’Etat requérant qui présente une
+demande de renseignements en vertu de l’art. 25 de la Convention fournit les
+renseignements suivants à l’autorité compétente de l’Etat requis:
+i) le nom et, dans la mesure où ils sont connus, d’autres renseignements,
+comme l’adresse, le numéro de compte ou la date de naissance, permettant d’identifier la ou les personnes faisant l’objet d’un contrôle ou
+d’une enquête;
+ii) la période visée par la demande de renseignements;
+iii) les indications concernant les renseignements recherchés, notamment
+leur nature et la forme sous laquelle l’Etat requérant souhaite recevoir
+les renseignements de l’Etat requis;
+iv) le but fiscal dans lequel les renseignements sont demandés;
+v) le nom et, dans la mesure où elle est connue, l’adresse de toute personne dont il y a lieu de penser qu’elle est en possession des renseignements demandés.
+
+c)
+
+Il est entendu que la norme de «pertinence vraisemblable» a pour but
+d’assurer un échange de renseignements en matière fiscale qui soit le plus
+large possible tout en indiquant clairement qu’il n’est pas loisible aux Etats
+
+Introduit par l’art. XII du prot. du 22 oct. 2010 approuvé par l’Ass. féd. le 17 juin 2011,
+en vigueur depuis le 16 déc. 2011 (RO 2012 417 415; FF 2011 137).
+
+25
+
+0.672.923.21
+
+Double imposition
+
+contractants «d’aller à la pêche aux renseignements» ou de demander des
+renseignements dont il est peu probable qu’ils soient pertinents pour élucider
+les affaires fiscales d’un contribuable déterminé. Bien que le par. 2 let. b)
+contienne d’importantes exigences de procédure qui ont pour but
+d’empêcher la «pêche aux renseignements», les ch. i) à v) de cet alinéa doivent néanmoins être interprétés de façon à ne pas nuire à l’échange effectif
+de renseignements.
+
+26
+
+d)
+
+Bien que l’art. 25 de la Convention ne limite pas les méthodes pouvant être
+employées pour l’échange de renseignements, les Etats contractants ne sont
+pas tenus par cet article de procéder à un échange de renseignements spontané ou automatique.
+
+e)
+
+Il est entendu que, en cas d’échange de renseignements, les règles de procédure administrative concernant les droits accordés aux contribuables dans
+l’Etat contractant requis demeurent applicables avant que les renseignements
+soient échangés avec l’Etat contractant requérant. Il est également entendu
+que la présente disposition a pour but d’assurer au contribuable une procédure juste et non d’empêcher ou de retarder indûment le processus
+d’échange de renseignements.
+
+Impôts sur le revenu et sur la fortune. Conv. avec le Canada
+
+0.672.923.21
+
+Echange de lettres23
+entre le Conseil fédéral suisse et le Gouvernement du Canada
+amendant la convention entre le Conseil fédéral suisse et
+le Gouvernement du Canada en vue d’éviter les doubles impositions
+en matière d’impôts sur le revenu et sur la fortune,
+faite à Berne le 5 mai 1997
+Entré en vigueur le 16 décembre 2011
+
+Le chef du
+Département fédéral des finances
+
+Berne, le 21 octobre 2010
+Mme Roberta Santi
+Ambassadeur du Canada
+Ambassade du Canada
+Berne
+
+Votre Excellence,
+J’ai l’honneur d’accuser réception de votre lettre en date du 21 octobre, de la teneur
+suivante:
+«J’ai l’honneur de me référer au Protocole (le «Protocole») qui sera signé le
+22 octobre 2010 entre le Gouvernement du Canada et le Conseil fédéral suisse,
+amendant la Convention entre le Gouvernement du Canada et le Conseil fédéral
+suisse en vue d’éviter les doubles impositions en matière d’impôts sur le revenu et
+sur la fortune, faite à Berne le 5 mai 1997 (la «Convention»).
+Par conséquent, j’ai l’honneur de proposer, au nom du Gouvernement du Canada,
+que dans le cas où le Canada conclurait, après la date de signature du Protocole, un
+accord ou une convention avec un autre pays membre de l’Organisation de coopération et de développement économiques dans lequel le Canada accepterait un taux
+d’impôt sur les dividendes, les intérêts ou les redevances qui serait inférieur au taux
+prévu par la Convention, les autorités concernées des Etats contractants parties à la
+Convention se consultent à la première occasion en vue d’opérer de réductions
+additionnelles des retenues d’impôt visées aux art. 10, 11 et 12 de la Convention.
+Si la proposition qui précède agrée à votre Gouvernement, je propose que la présente
+lettre, dont les versions française et anglaise font également foi, et votre réponse
+faisant état de cet agrément constituent entre nos deux Gouvernements un accord qui
+entrera en vigueur à la date d’entrée en vigueur du Protocole.»
+
+23
+
+RO 2012 417; FF 2011 137
+
+27
+
+0.672.923.21
+
+Double imposition
+
+J’ai l’honneur de vous faire part de l’accord du Conseil fédéral suisse sur la proposition qui précède.
+Veuillez agréer, Votre Excellence, l’assurance de ma plus haute considération.
+Hans-Rudolf Merz
+Conseiller fédéral
+
+28
+
+Impôts sur le revenu et sur la fortune. Conv. avec le Canada
+
+0.672.923.21
+
+Art. XIII du Protocole du 22 octobre 201024
+1. Chacun des Etats contractants notifie à l’autre par écrit, par la voie diplomatique,
+l’accomplissement des procédures internes requises pour l’entrée en vigueur du
+présent Protocole. Le présent Protocole entre en vigueur à la date de la dernière de
+ces notifications et ses dispositions sont applicables:
+a)
+
+à l’égard des impôts retenus à la source, aux montants payés ou portés au
+crédit le 1er janvier de l’année suivant l’entrée en vigueur du présent Protocole ou postérieurement;
+
+b)
+
+à l’égard d’autres impôts, aux années d’imposition commençant le 1er janvier de l’année suivant l’entrée en vigueur du présent protocole ou postérieurement.
+
+2. Nonobstant les dispositions du par. 1:
+
+24
+
+a)
+
+le par. 2 de l’art. X du présent Protocole s’applique à l’égard des affaires
+faisant l’objet d’un examen par les autorités compétentes à la date d’entrée
+en vigueur du présent Protocole ainsi qu’à l’égard des affaires dont l’examen
+commence après cette date;
+
+b)
+
+le par. 4 de l’art. X du présent Protocole prend effet à la date précisée dans
+l’échange de notes diplomatiques mentionnées à ce paragraphe.
+
+RO 2012 417; FF 2011 137
+
+29
+
+0.672.923.21
+
+30
+
+Double imposition
