@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.3"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/102244/de"
+version: "2011-12-17"
+source: "https://www.lexfind.ch/tolv/102247/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19835"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ BGS 154.211
 2)
 
 1
-2. A. – 1. 4. 2011 – 13
+2. A. – 1. 1. 2012 – 15
 
 153.3
 3
@@ -59,7 +59,6 @@ und Kultur unterstellt sind.
 Beförderungen dieser Personenkategorien im Rahmen der Richtlinien des
 Regierungsrates sowie Entscheide betreffend die Fort-, Zusatzbildung sowie
 den Studienurlaub der Amtsleiterinnen und Amtsleiter fallen in die Zuständigkeit der Direktionen und der Staatskanzlei.1)
-)
 4
 Die Finanzdirektion ist für die Ausgestaltung des verwaltungsinternen
 Weiterbildungsprogrammes sowie für den Abschluss der Versicherungsverträge bezüglich Unfallversicherung zuständig.
@@ -76,9 +75,9 @@ Reglementen von Zweckverbänden sowie Verträgen usw., (§ 36 Abs. 1
 des Gemeindegesetzes vom 4. September 1980, GG, BGS 171.1).3)
 Zuständig ist diejenige Direktion, in deren Fachbereich das Geschäft
 schwergewichtsmässig fällt. Sofern die Direktion erwägt, ganz oder
-teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu
-verbinden, ist das Geschäft dem Regierungsrat zum Entscheid vorzulegen.
-Fassung gemäss Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
+teilweise nicht zu genehmigen oder die Genehmigung mit Auflagen zu verbinden, ist das Geschäft dem Regierungsrat zum Entscheid vorzulegen.
+c) Vorsorgliche Massnahmen im Rahmen von § 39 Abs. 1 GG, sofern sofort
+gehandelt werden muss und der Entscheid des Regierungsrates nicht abFassung gemäss Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
 Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
 3)
 Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 2002.
@@ -88,44 +87,47 @@ Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 20
 2
 
 153.3
-c) Vorsorgliche Massnahmen im Rahmen von § 39 Abs. 1 GG, sofern sofort
-gehandelt werden muss und der Entscheid des Regierungsrates nicht abgewartet werden kann. Das Geschäft ist unverzüglich dem Regierungsrat
+gewartet werden kann. Das Geschäft ist unverzüglich dem Regierungsrat
 zum Entscheid zu unterbreiten;
-d) Beiträge zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle Zwecke, sofern sie im Einzelfall den Betrag von Fr. 10’000.– nicht
-übersteigen (§ 9 Abs. 2 FHG; BGS 611.1 und § 27bis Lotteriegesetz; BGS
-942.41);1)
-e) Untergeordnete Änderungen oder Ergänzungen von Leistungsvereinbarungen, sofern damit keine zusätzlichen Kosten für den Kanton entstehen;
-werden mit mehreren solchen Änderungen oder Ergänzungen wesentliche
-Vereinbarungsbestandteile geändert, ist die Zustimmung des Regierungsrates einzuholen.1)
+d) Beiträge zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle
+Zwecke, sofern sie im Einzelfall den Betrag von Fr. 10’000.– nicht übersteigen (§ 9 Abs. 2 FHG; BGS 611.1 und § 27bis Lotteriegesetz; BGS 942.41);1)
+e) Untergeordnete Änderungen oder Ergänzungen von Leistungsvereinbarungen mit einer Vergütung über Fr. 100’000.–, sofern damit keine zusätzlichen Kosten für den Kanton entstehen; werden mit mehreren solchen
+Änderungen oder Ergänzungen wesentliche Vereinbarungsbestandteile
+geändert, ist die Zustimmung des Regierungsrats einzuholen;2)
+f) Abschluss von Leistungsvereinbarungen des Kantons mit privaten Dritten
+betreffend die Übertragung öffentlicher Aufgaben des Kantons bis zu
+einer Vergütung von Fr. 100’000.–. Eine Delegation im Sinne von § 6
+Abs. 2 des Organisationsgesetzes ist ausgeschlossen.2)
 2
 Die zuständige Direktion trifft im erstinstanzlichen Verwaltungsverfahren und im Verwaltungsbeschwerdeverfahren die verfahrensleitenden Verfügungen, sofern die Zuständigkeit nicht bereits im Gesetz geregelt ist. Sie kann
-im Rahmen eines Zwischenentscheides über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes entscheiden.2)
+im Rahmen eines Zwischenentscheides über die Gewährung der unentgeltlichen Rechtspflege sowie des unentgeltlichen Rechtsbeistandes entscheiden.3)
 3
-Sistierungsverfügungen sind nur delegiert, sofern die Parteien die Sistierung einvernehmlich beantragen oder ihr zugestimmt haben.3)
+Sistierungsverfügungen sind nur delegiert, sofern die Parteien die Sistierung einvernehmlich beantragen oder ihr zugestimmt haben.4)
 4
 Die zuständige Direktion kann in folgenden Fällen über Einsprachen
-gemäss § 38 des Planungs- und Baugesetzes vom 26. November 19984), Verwaltungsbeschwerden, Rechtsverweigerungs- und Aufsichtsbeschwerden,
-die an den Regierungsrat gerichtet sind, entscheiden:3)
+gemäss § 38 des Planungs- und Baugesetzes vom 26. November 19985), Verwaltungsbeschwerden, Rechtsverweigerungs- und Aufsichtsbeschwerden,
+die an den Regierungsrat gerichtet sind, entscheiden:4)
 a) Der Regierungsrat ist offensichtlich nicht zuständig.
 b) Die Beschwerdeführerin oder der Beschwerdeführer ist offensichtlich
-nicht zur Beschwerde legitimiert.2)
+nicht zur Beschwerde legitimiert.3)
 c) Die Frist wurde offensichtlich nicht eingehalten.
 d) Die Beschwerde wird vollumfänglich zurückgezogen.
 e) Die angefochtene Verfügung wird in Wiedererwägung gezogen und vollumfänglich aufgehoben.
 f) Die Verfügung wird durch Vergleich im angefochtenen Teil aufgehoben.
-g) Der verlangte Kostenvorschuss oder die für die unentgeltliche Rechtspflege notwendigen Formulare oder Unterlagen werden innert der angesetzten Frist weder geleistet noch eingereicht.2)
-
+g) Der verlangte Kostenvorschuss oder die für die unentgeltliche Rechtspflege notwendigen Formulare oder Unterlagen werden innert der angesetzten Frist weder geleistet noch eingereicht.3)
 Fassung gemäss Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
-Fassung gemäss Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
+Fassung gemäss Änderung vom 14. Juni 2011 (GS 31, 153); in Kraft am 1. Juli 2011.
 3)
-Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
+Fassung gemäss Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 2009.
 4)
+Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 2008.
+5)
 BGS 721.11
 1)
 2)
 
 3
-2. A. – 1. 4. 2011 – 13
+2. A. – 1. 1. 2012 – 15
 
 153.3
 5
@@ -199,7 +201,7 @@ Fassung gemäss Änderung vom 6. Jan. 2004 (GS 28, 7); in Kraft am 1. Jan. 2004.
 2)
 
 5
-2. A. – 1. 4. 2011 – 13
+2. A. – 1. 1. 2012 – 15
 
 153.3
 § 27bis Abs. 3 LotterieG, BGS 942.41). Die Direktion des Innern entscheidet aufgrund der Anträge einer vom Regierungsrat gewählten Fachkommission;1)
@@ -259,18 +261,17 @@ c) Erlass und Änderung der Schulreglemente der Berufsfachschulen, Höheren Fach
 BG über die Berufsbildung und die Fachhochschulen vom 30. August
 2001; BGS 413.11);3)
 d) …4)
-e) Genehmigung der Rechnung des Vereins für Arbeitsmarktmassnahmen
-(§ 6 Abs. 3 des Einführungsgesetzes zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung vom
-29. August 1996, BGS 845.5);
+e) Genehmigung von Budget und Rechnung des Vereins für Arbeitsmarktmassnahmen (§ 6 Abs. 3 des Einführungsgesetzes zum Bundesgesetz über die
+obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung
+vom 29. August 1996, BGS 845.5)5);
 f) Organisation der Kontroll- und Beratungsdienste im Bereich Landwirtschaft inkl. Qualitätsmanagement (§ 19 EG Landwirtschaft vom 29. Juni
 2000, BGS 921.1);
 g) Genehmigung der Rechnung der Zuger Techniker- und Informatikschule
 (§ 2 Abs. 1 Bst. f EG zu den Bundesgesetzen über die Berufsbildung und
 die Fachhochschulen vom 30. August 2001, BGS 413.11);
-h) …5)
-i) …5)
-k) Genehmigung der Jahresrechnung der Stiftung Ferienhaus Valle (§ 27 GO
-RR);
+h) …6)
+i) …6)
+k) Genehmigung der Jahresrechnung der Stiftung Ferienhaus Valle (§ 27 GO RR);
 l) Erlass von Belegungsvorschriften (§ 6 Abs. 3 des Kantonsratsbeschlusses
 betreffend Wohnbauförderung vom 26. März 1992, BGS 851.211);
 Fassung gemäss Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
@@ -280,12 +281,14 @@ Fassung gemäss Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 200
 4)
 Das EG zum BG über die Berufsbildung vom 22. Mai 1986 ist aufgehoben.
 5)
+Fassung gemäss Änderung vom 13. Dez. 2011 (GS 31, 345); in Kraft am 17. Dez. 2011.
+6)
 Aufgehoben durch Änderung vom 22. Febr. 2011 (GS 31, 57); in Kraft am 1. März 2011.
 1)
 2)
 
 7
-2. A. – 1. 4. 2011 – 13
+2. A. – 1. 1. 2012 – 15
 
 153.3
 m) …1)
@@ -380,7 +383,7 @@ Fassung gemäss Änderung vom 27. Mai 2008 (GS 29, 749); in Kraft am 1. Juni 200
 2)
 
 9
-2. A. – 1. 4. 2011 – 13
+2. A. – 1. 1. 2012 – 15
 
 153.3
 zo) Unterzeichnung von Leistungsvereinbarungen gemäss Art. 7a Abs. 3 Entsendegesetz vom 8. Oktober 1999 (SR 823.20).1)
@@ -455,10 +458,11 @@ Fassung gemäss Änderung vom 7. Juli 2009 (GS 30, 225); in Kraft am 1. Juli 200
 2)
 
 11
-2. A. – 1. 4. 2011 – 13
+2. A. – 1. 1. 2012 – 15
 
 153.3
-b) Unterstellung nicht öffentlicher Vorführungen in Vereinen, Klubs und anderen geschlossenen Gesellschaften unter die Vorschriften über die Vorführung von Filmen (§ 13 Abs. 3 des Filmgesetzes vom 6. Juli 1972, BGS
+b) Unterstellung nicht öffentlicher Vorführungen in Vereinen, Klubs und
+anderen geschlossenen Gesellschaften unter die Vorschriften über die Vorführung von Filmen (§ 13 Abs. 3 des Filmgesetzes vom 6. Juli 1972, BGS
 422.1);
 c) …1)
 d) …2)
@@ -538,7 +542,7 @@ Fassung gemäss Änderung vom 18. Dez. 2001 (GS 27, 293); in Kraft am 1. Jan. 20
 2)
 
 13
-2. A. – 1. 4. 2011 – 13
+2. A. – 1. 1. 2012 – 15
 
 153.3
 Volkswirtschaftsdirektion1)
@@ -608,4 +612,4 @@ Diese Verordnung tritt am 1. Januar 2000 in Kraft.
 GS 14, 345
 
 15
-2. A. – 1. 4. 2011 – 13
+2. A. – 1. 1. 2012 – 15
