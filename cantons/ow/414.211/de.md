@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "414.211"
 title: "Ausführungsbestimmungen über die Kantonsschule (Organisationsstatut)"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/69516/de"
+version: "2011-12-20"
+source: "https://www.lexfind.ch/tolv/69518/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13606"
 format: "pdf"
 ---
@@ -81,7 +81,8 @@ werden.
 2
 3
 
-ABl 2011, 1114
+ABl 2011, 1114, geändert durch AB über die Benützung der kantonalen Gebäude und
+Anlagen vom 20. Dezember 2011 (Art. 7; ABl 2012, 66)
 GDB 410.1
 GDB 410.1
 
@@ -297,29 +298,29 @@ Schulgesundheitsdienst
 
 Für den Schulgesundheitsdienst gilt die Schulgesundheitsverordnung 6
 sinngemäss.
-Art. 19
+Art. 19 7
 
-Benutzungsordnung
+Benutzungs- und Hausordnung
 
 1
-Für die Benutzung der Räumlichkeiten erlässt das Rektorat eine
-Benutzungsordnung.
-2
-Die Benutzungsordnung gilt für alle Benutzerinnen und Benutzer von
-Räumen und Plätzen der Kantonsschule.
-3
-
 Die Benutzerinnen und Benutzer sind verpflichtet, alle Schuleinrichtungen
 und Anlagen mit Sorgfalt zu behandeln.
-4
-
+2
 Beschädigungen sind umgehend der Schuladministration zu melden, auch
 wenn die Ursache unklar ist.
-5
+3
 
 Bei absichtlicher Beschädigung werden, bei fahrlässiger können die
 Verursacherinnen und Verursacher zur Bezahlung von Schadenersatz
 verpflichtet werden.
+4
+
+Für die Benutzung der Räumlichkeiten im Einzelnen erlässt das Rektorat
+eine Hausordnung.
+5
+
+Die Hausordnung gilt für alle Benutzerinnen und Benutzer von Räumen und
+Plätzen der Kantonsschule.
 
 IV. Abwesenheiten
 Art. 20
@@ -372,30 +373,34 @@ Abwesenheiten
 
 Das Rektorat kann zu den Abwesenheiten Einzelheiten in Weisungen
 regeln.
+
+6
+7
+
+GDB 410.51
+Fassung gemäss AB über die Benützung der kantonalen Gebäude und Anlagen vom
+20. Dezember 2011
+
+AB über die Kantonsschule (Organisationsstatut)
+
 Art. 21
+
+414.211
 
 Vorhersehbare Abwesenheiten
 
 1
+
 Als vorhersehbare Abwesenheiten gelten insbesondere Arztbesuche
 (ausgenommen Notfälle), Studienberatung, Kultur- und Sportanlass bei
 musisch und sportlich Begabten, Fahrprüfung, Jugendarbeit usw.
-
-6
-
-GDB 410.51
-
-AB über die Kantonsschule (Organisationsstatut)
-
-414.211
-
 2
-
 Für vorhersehbare Abwesenheiten bis zu einem Tag ist bei der
 Klassenlehrperson, bei vorhersehbaren Abwesenheiten bis zu zwei Wochen
 ist beim Rektorat mindestens zwei Schulwochen im Voraus schriftlich eine
-Bewilligung einzuholen 7. Die notwendigen Unterlagen (Aufgebote,
+Bewilligung einzuholen 8. Die notwendigen Unterlagen (Aufgebote,
 Einladungen usw.) sind unaufgefordert beizubringen.
+
 Art. 22
 
 Unvorhersehbare Abwesenheiten
@@ -405,9 +410,11 @@ Unvorhersehbare Abwesenheiten
 Als unvorhersehbare Abwesenheiten gelten insbesondere Krankheit, Unfall,
 Notfälle, Todesfall in der Familie usw.
 2
+
 Unvorhersehbare Abwesenheiten sind umgehend der Schuladministration
 zu melden.
 3
+
 Bei krankheits- oder unfallbedingten Abwesenheiten, die länger als drei
 Tage dauern, kann das Rektorat ein ärztliches Zeugnis einfordern.
 4
@@ -433,7 +440,7 @@ Sanktionen
 1
 
 Unentschuldigte Abwesenheiten haben gemäss Art. 20 und 21 der
-Bildungsverordnung 8 disziplinarische Folgen.
+Bildungsverordnung 9 disziplinarische Folgen.
 
 2
 
@@ -455,6 +462,7 @@ mehreren
 einzelnen
 unentschuldigten Abwesenheiten ergeben.
 4
+
 Im Wiederholungsfall, insbesondere bei Vorliegen des Tatbestandes
 gemäss Absatz 2 Buchstaben b und c können die Schülerin oder der
 Schüler beziehungsweise die Studierenden ganz aus der Schule
@@ -462,6 +470,16 @@ ausgeschlossen werden.
 5
 
 Das Rektorat kann einen mündlichen oder schriftlichen Verweis befristen.
+
+8
+9
+
+Art. 12 Abs. 2 BiV (GDB 410.11)
+GDB 410.11
+
+AB über die Kantonsschule (Organisationsstatut)
+
+414.211
 
 V. Beurteilen und Promotion
 Art. 25
@@ -472,23 +490,13 @@ Die Leistungen werden mit ganzen oder halben Noten beurteilt. Die Noten
 bedeuten:
 6 = sehr gut
 3 = ungenügend
-7
-8
+Art. 26
 
 5 = gut
 2 = schwach
 
-Art. 12 Abs. 2 BiV (GDB 410.11)
-GDB 410.11
-
 4 = genügend
 1 = sehr schwach
-
-AB über die Kantonsschule (Organisationsstatut)
-
-Art. 26
-
-414.211
 
 Leistungsbeurteilungen
 
@@ -523,6 +531,7 @@ Schuljahr zwei Zeugnisse:
 a. das der Information über den Stand der erbrachten Leistungen dienende
 Zeugnis am Ende des ersten Semesters;
 b. das promotionswirksame Zeugnis am Ende des zweiten Semesters.
+
 3
 Im Informationszeugnis nach dem ersten Semester ist für jede Zeugnisnote
 die Anzahl Leistungsbeurteilungen aufzuzeigen.
@@ -530,7 +539,6 @@ die Anzahl Leistungsbeurteilungen aufzuzeigen.
 Die promotionswirksame Zeugnisnote pro Fach ergibt sich aus dem
 Durchschnitt aller Einzelnoten des Schuljahres.
 5
-
 Die Zeugnisnoten werden von der Gesamtheit der zuständigen
 Lehrpersonen auf ihre Richtigkeit geprüft. Die Klassenlehrperson
 unterschreibt das Zeugnis.
@@ -540,7 +548,7 @@ Sind Schülerinnen oder Schüler beziehungsweise Studierende mit einer
 Zeugnisnote nicht einverstanden, so haben sie oder deren
 Erziehungsberechtigte sich innert sieben Tagen an das Rektorat zu wenden.
 Gegen Notenentscheide des Rektorats kann gemäss Art. 128 Abs. 1 Bst. b
-des Bildungsgesetzes 9 Beschwerde ans Bildungs- und Kulturdepartement
+des Bildungsgesetzes 10 Beschwerde ans Bildungs- und Kulturdepartement
 erhoben werden.
 Art. 28
 
@@ -555,6 +563,14 @@ Folgende Fächer werden für die Promotion berücksichtigt:
 6. Chemie
 7. Physik
 8. Naturlehre
+10
+
+GDB 410.1
+
+AB über die Kantonsschule (Organisationsstatut)
+
+414.211
+
 9. Geschichte
 10. Geografie
 11. Wirtschaft und Recht
@@ -563,14 +579,6 @@ Folgende Fächer werden für die Promotion berücksichtigt:
 14. Schwerpunktfach
 15. Ergänzungsfach
 16. Sport
-9
-
-GDB 410.1
-
-AB über die Kantonsschule (Organisationsstatut)
-
-414.211
-
 17. Hauswirtschaft
 18. Technisches Gestalten
 19. Anwendungen der Informatik
@@ -590,6 +598,7 @@ Art. 30
 Promotionsverfahren und Klassenwiederholung
 
 1
+
 Schülerinnen und Schüler sowie Studierende, die nicht promoviert werden,
 müssen die betreffende Klasse wiederholen.
 2
@@ -627,9 +636,9 @@ eine
 Klassenwiederholung stattgefunden hat.
 
 5
-
 Freiwillige Klassenwiederholungen sind unter dem Vorbehalt von Absatz 2
 jederzeit möglich.
+
 Art. 31
 
 Regelung der Einzelheiten
@@ -644,11 +653,11 @@ Art. 32
 Änderung bisherigen Rechts
 
 Art. 23 Abs. 2 der Ausführungsbestimmungen über die Berufsbildung und
-die Weiterbildung vom 27. März 2007 10 wird wie folgt geändert:
+die Weiterbildung vom 27. März 2007 11 wird wie folgt geändert:
 Das Rektorat des Berufs- und Weiterbildungszentrums ist insbesondere zur
 Zusammenarbeit mit dem Rektorat der Kantonsschule verpflichtet.
 
-10
+11
 
 GDB 416.111
 
@@ -663,9 +672,9 @@ Aufhebung bisherigen Rechts
 1
 
 Es werden aufgehoben:
-a. die Ausführungsbestimmungen über die Kantonsschule vom 25. November 2008 11;
-b. die Schulordnung vom 21. September 2000 12;
-c. die Promotionsordnung vom 5. Juni 2000 13.
+a. die Ausführungsbestimmungen über die Kantonsschule vom 25. November 2008 12;
+b. die Schulordnung vom 21. September 2000 13;
+c. die Promotionsordnung vom 5. Juni 2000 14.
 Art. 34
 
 Übergangsbestimmungen
@@ -700,9 +709,9 @@ Inkrafttreten
 
 Diese Ausführungsbestimmungen treten am 1. August 2011 in Kraft.
 
-11
 12
 13
+14
 
 ABl 2008, 1998, und 2009, 1550
 Nicht veröffentlicht, von der Mittelschullehrpersonenkonferenz erlassen
