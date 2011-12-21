@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 05.01"
 title: "Règlement d’exécution de la loi générale sur le logement et la protection des locataires"
 lang: "fr"
-version: "2011-04-14"
-source: "https://www.lexfind.ch/tolv/176418/fr"
+version: "2011-12-22"
+source: "https://www.lexfind.ch/tolv/176419/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31509"
 format: "pdf"
 ---
@@ -115,8 +115,14 @@ poubelle);
 et d’un lave-vaisselle;
 c) espaces de rangements d’une surface minimum par habitant de 80 cm × 60 cm de profondeur
 intérieure et d’une hauteur de 200 cm;
+
+Art. 2A(27) Dérogations
+Le service compétent peut déroger aux dispositions des articles 1, alinéa 9, et 2 du présent règlement pour
+permettre d'abaisser le coût de construction des logements sociaux. Ces dérogations ne doivent pas affecter
+la sécurité et la salubrité des constructions ni les qualités minimales des logements fixées à l'article 25 de la loi.
 Art. 3(12) Entretien
 1 Les mesures nécessaires doivent être prises pour garantir le bon état général des immeubles et de leur
+
 équipement, ainsi que pour éviter, en particulier, toute dégradation anormale des constructions et assurer la
 sécurité du public.
 2 Lorsqu’il constate une insuffisance dans l’entretien des immeubles, le service compétent en informe le
@@ -135,12 +141,12 @@ cuisine ou du laboratoire, à l’exclusion des gaines techniques, dégagements,
 sanitaires, galeries ou mezzanines, loggias, balcons, terrasses, jardins. La surface nette se calcule entre les
 murs intérieurs. Pour les logements de plus de 2 pièces, lorsque l’accès à une chambre se fait par une autre
 pièce, il est déduit la surface de passage théorique de 1 mètre de large. Pour les pièces dont le plafond suit la
+
 pente de la toiture, la surface nette est comptée en plein lorsque le vide d’étage est égal ou supérieur à
 2,40 m et pour moitié lorsqu’il est situé entre 1,80 m et 2,40 m. Pour les logements comportant 2 pièces au
 plus, la surface des halls et dégagements est prise en considération.(13)
 2 La surface moyenne nette par pièce s’obtient en divisant les surfaces nettes des logements d’un immeuble
 par le nombre total des pièces.
-
 3 La surface moyenne brute par pièce se calcule en divisant la surface totale des étages – mesurée au nu
 
 extérieur des façades et à l’axe des mitoyens – par le nombre total de pièces. Le calcul fait abstraction des
@@ -236,7 +242,6 @@ appliqué en vertu des dispositions fédérales et cantonales en la matière.(14
 Sur-occupation
 
 3 En règle générale, le nombre de personnes occupant le logement ne doit pas excéder le nombre de pièces
-
 du logement.
 
 Sous-occupation, congé
@@ -273,22 +278,6 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 
 3,5
 
-4
-
-4,5
-
-18%
-
-20%
-
-20%
-
-26%
-
-16%
-
-16%
-
 18%
 
 20%
@@ -311,9 +300,25 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 
 3 pers.
 4 pers.
+
+4
+
+4,5
+
+20%
+
+26%
+
+18%
+
+20%
+
+16%
+
+16%
+
 5 pers.
 etc.
-
 Nombre de personnes occupant le logement Grandeur du logement en nombre de pièces
 5
 
@@ -333,15 +338,15 @@ Nombre de personnes occupant le logement Grandeur du logement en nombre de pièc
 
 18%
 
-5 pers.
-
-16%
-
 20%
 
 20%
 
 26%
+
+5 pers.
+
+16%
 
 16%
 
@@ -408,8 +413,8 @@ hors du canton de Genève (fortune déterminante pour le taux d'imposition fisca
 Période de prise en compte
 
 2 Il est exclusivement tenu compte de la fortune déterminée par l'administration fiscale cantonale lors de la
-
 taxation effectuée par ce service l'année précédente.
+
 Art. 10 Justificatifs
 1 Il appartient au locataire de justifier à première réquisition qu’il remplit les conditions lui permettant d’occuper
 un logement dans un immeuble soumis à la loi.
@@ -481,6 +486,7 @@ Art. 19 Procédure d’évacuation
 congé par le bailleur.
 2 A l’échéance de ce délai, le bailleur est tenu, sur simple réquisition du service compétent, d’introduire à ses
 frais une procédure d’évacuation.
+
 3 Toutefois, en cas de congé donné pour non-paiement des surtaxes, le délai d’une année prévu à l’alinéa 1
 est supprimé et le bailleur est tenu d’introduire immédiatement et à ses frais une procédure d’évacuation.
 Art. 20(14) Exceptions au congé pour dépassement du barème de sortie
@@ -690,6 +696,7 @@ l’accession à la propriété de logements, du 4 octobre 1974;(2)
 
 f) dont le taux d’effort est manifestement insolite, eu égard à leur situation financière.
 2 Les locataires doivent en outre remplir les conditions énumérées à l’article 6, alinéa 1, lettres b à e.
+
 Art. 23 Dérogation
 
 Sous-occupation consécutive à un décès
@@ -697,7 +704,6 @@ Sous-occupation consécutive à un décès
 1 Le bénéficiaire d’une allocation de logement, en sous-occupation, au sens de la loi, à la suite du décès d’un
 occupant du logement, conserve son droit à l’allocation jusqu’au terme de la période d’application suivant le
 décès.
-
 2 Le taux d’effort pour l’allocation tel que défini à l’article 21 est alors fixé à 33,8%.(14)
 Art. 24(15) Montant de l’allocation
 1 Le montant de l'allocation correspond à la différence entre le loyer effectif et le loyer théorique pour
@@ -769,6 +775,7 @@ suivant sa notification.
 
 Section 6(14) Procédure comptable
 Art. 34A(14) Retard de paiement
+
 1 Lorsque le service compétent constate qu’un locataire est en retard de plus de 10 jours pour le paiement de
 la surtaxe ou de la restitution de prestations indûment touchées (allocation de logement ou subvention
 personnalisée), il lui adresse un premier rappel. Lorsque le retard dépasse 30 jours, le service compétent met
@@ -902,6 +909,7 @@ Art. 34F(15) Procédure de demande
 Le candidat locataire qui désire être mis au bénéfice d'un prêt à terme pour acquérir des parts sociales doit
 adresser une requête écrite au service compétent, accompagnée de tous les documents nécessaires à sa
 requête.
+
 Art. 34G(17) Décision
 1 Le service compétent préavise la demande de prêt à terme déposée par le candidat-locataire.
 
@@ -977,13 +985,13 @@ b) outre les cas légaux et conventionnels d'exigibilité du capital, le créanc
 demander le remboursement immédiat de sa créance, sans avertissement préalable, en cas d'inscription
 d'une des hypothèques légales prévues aux articles 836 et 837 du code civil;
 c) le retard, dont la durée ne doit pas dépasser 90 jours, dans le paiement d'un arrérage d'intérêt ou
+
 d'amortissement rend le capital encore dû immédiatement échu et exigible avec intérêts, le tout de plein
 droit, au gré du créancier;
 d) le créancier a le droit d'opérer en tout temps la révision du gage même avant l'échéance du prêt;
 e) l'Etat, lorsque l'immeuble n'est pas, à son avis, en bon état d'entretien, a le droit d'exiger la révision
 du gage; il dispose de toutes les facilités nécessaires pour pouvoir en tout temps se rendre compte de
 l'état d'entretien de l'immeuble;
-
 f) le débiteur a l'obligation d'assurer les bâtiments compris dans l'affectation hypothécaire contre les
 risques d'incendie (forces de la nature comprises), dégâts d'eau et responsabilité civile du propriétaire
 d'immeuble, auprès d'une entreprise concessionnaire en Suisse, agréée par le créancier, auquel il doit
@@ -1055,12 +1063,12 @@ Le droit à la subvention est personnel et incessible.
 Art. 55 Réduction-suppression
 L’Etat peut réduire, voire supprimer la subvention fixée conformément à l’article 51, notamment dans l’un des
 cas suivants :
+
 a) modification du financement admis par le département;(25)
 b) baisse du taux des intérêts des dettes hypothécaires;
 c) transfert de propriété de l’immeuble.
 
 Chapitre VIII Exonération fiscale
-
 Art. 56 Début et fin
 1 L’exonération fiscale de l’impôt immobilier complémentaire et le taux d’imposition réduit débutent en principe
 
@@ -1133,6 +1141,7 @@ Radiation
 
 Chapitre X Procédure
 Section 1 Demande préliminaire
+
 Art. 66 Demande préliminaire
 1 Toute personne désirant être mise au bénéfice de la loi doit présenter une demande écrite au service
 compétent.
@@ -1213,6 +1222,7 @@ d) (13)
 e) un jeu complet des plans d’exécution au 1:50, avec le détail définitif du volume SIA.
 
 Section 2 Demande définitive
+
 Art. 75 Demande définitive
 1 Le bénéficiaire de l’accord de principe doit, pour obtenir définitivement le bénéfice de la loi, présenter une
 
@@ -1297,17 +1307,17 @@ Art. 82(9) Emoluments et frais
 
 dossier, majoré à raison de 0,75‰ du prix de revient global devisé. L’émolument total ne peut toutefois pas
 excéder 25 000 F.
+
 2 Les modifications des plans techniques et financiers nécessitant une nouvelle étude du service compétent
 font l’objet d’un émolument complémentaire de 1 000 F par dossier.
 3 Toute demande de prolongation des prestations de l'Etat, de transfert desdites prestations à un nouveau
 propriétaire ou de modification du financement admis par le département, doit être accompagnée du
 versement d'un émolument de 1 500 F par dossier.(25)
-
 4 Toute demande de modification de l'état locatif agréé ou des conditions d'exploitation doit être
 
-accompagnée du versement d'un émolument correspondant à 1,25‰ de l'état locatif. Cet émolument ne
-peut toutefois pas être inférieur à 600 F ou supérieur à 2 500 F. Le même émolument est dû lors d'un
-examen d'office du service compétent, au sens de l'article 42 de la loi.(19)
+accompagnée du versement d'un émolument correspondant à 2,5‰ de l'état locatif. Cet émolument ne peut
+toutefois pas être inférieur à 1 000 F ou supérieur à 5 000 F. Le même émolument est dû lors d'un examen
+d'office du service compétent, au sens de l'article 42 de la loi.(28)
 
 5 Un émolument de 200 F par logement est perçu lors de la demande définitive présentée par les
 
@@ -1378,22 +1388,24 @@ tous les locataires.
 augmentées consécutivement au présent règlement (à l’exception de la modification de l’article 20) ou à la loi
 du 17 novembre 2000 modifiant la loi générale sur le logement et la protection des locataires s’appliquent par
 trois paliers :
+
 a) du 1er avril 2001 au 31 mars 2002, la surtaxe équivaut au montant calculé selon le règlement en
 vigueur avant les présentes modifications, auquel sont ajoutés 33% de la majoration de la surtaxe
 calculée selon le présent règlement;
 b) du 1er avril 2002 au 31 mars 2003, la surtaxe équivaut au montant calculé selon le règlement en
+
 vigueur avant les présentes modifications, auquel sont ajoutés 66% de la majoration de la surtaxe
 calculée selon le présent règlement;
-
 c) dès le 1er avril 2003, la surtaxe calculée selon le présent règlement est applicable intégralement pour
-tous les locataires.
 
+tous les locataires.
 3 Pour les locataires des logements situés dans les immeubles de la catégorie 4 (HM) dont le bail est entré en
 
 vigueur avant le 1 er avril 2001, les subventions personnalisées réduites consécutivement au présent
 règlement ou à la loi du 17 novembre 2000 modifiant la loi générale sur le logement et la protection des
 locataires s’appliquent par trois paliers :
 a) du 1er avril 2001 au 31 mars 2002, la subvention personnalisée équivaut au montant calculé selon le
+
 règlement en vigueur avant les présentes modifications, duquel sont soustraits 33% de la diminution de
 la subvention personnalisée calculée selon le présent règlement;
 b) du 1er avril 2002 au 31 mars 2003, la subvention personnalisée équivaut au montant calculé selon le
@@ -1408,7 +1420,6 @@ Modification du 27 septembre 2004
 Pour les personnes au bénéfice d’une décision d’octroi d’allocation de logement ayant pris effet avant le 1er
 décembre 2004, l’ancien article 24, alinéa 2, dans sa teneur du 6 novembre 2002, s’applique jusqu’au 31
 mars 2005, avec un montant annuel maximum de l’allocation de logement de 1 200 F.
-
 Annexes :
 Annexe 1
 
@@ -3111,3 +3122,15 @@ n.t. : 50/2, 55/a, 56/2, 57, 61/e, 78/1, 78/2, 79/1, 79/4, 80/3, 81/1, 82/3
 06.04.2011
 
 14.04.2011
+
+27. n. : 2A
+
+24.08.2011
+
+01.09.2011
+
+28. n.t. : 82/4
+
+14.12.2011
+
+22.12.2011
