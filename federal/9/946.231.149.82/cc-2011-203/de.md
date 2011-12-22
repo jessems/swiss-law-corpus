@@ -4,8 +4,8 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Verordnung vom 30. März 2011 über Massnahmen gegenüber Libyen"
 lang: "de"
-version: "2011-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20111027/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20111027-de-pdf-a.pdf"
+version: "2011-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20111223/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20111223-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.149.82
 
-vom 30. März 2011 (Stand am 27. Oktober 2011)
+vom 30. März 2011 (Stand am 23. Dezember 2011)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -586,8 +586,8 @@ Yunis
 
 11
 
-Fassung gemäss Ziff. I der V des EVD vom 21. Sept. 2011, in Kraft seit 23. Sept. 2011
-(AS 2011 4473).
+Fassung gemäss Ziff. I der V des EVD vom 22. Dez. 2011, in Kraft seit 23. Dez. 2011
+(AS 2012 91).
 
 Geburtsjahr: 1952
 Geburtsort: Jalo, Libyen
@@ -677,17 +677,20 @@ den UTA-Flug verurteilt. Schwager
 von Moammar GADDAFI.
 
 B. Unternehmen und Organisationen
-Name
-
-1.
 
 2.
 
+4.
+
 10
 
-Central Bank of
-Libya (CBL)
-(Libysche Zentralbank)
+Name
+
+der Identifizierung dienende
+Angaben
+
+Gründe
+
 Libyan Investment
 Authority (LIA,
 alias Libyan Arab
@@ -695,20 +698,22 @@ Foreign Investment
 Company
 (LAFICO))
 (Libysche Investitionsbehörde)
-
-der Identifizierung dienende
-Angaben
+Libyan Africa
+Investment Portfolio
 
 I-Fateh-Turm, Büro
 Nr. 99, 22. Stock,
 Borgaida Strasse, Tripolis,
 1103 Libyen
 
-Gründe
-
 Wird von Moammar GADDAFI
 und seiner Familie kontrolliert und
 ist eine potenzielle Finanzierungsquelle für sein Regime.
+
+Jamahiriya Strasse, LAP
+Gebäude, Postfach 91330,
+Tripolis, Libyen
+
 Wird von Moammar GADDAFI
 und seiner Familie kontrolliert und
 ist eine potenzielle Finanzierungsquelle für sein Regime.
@@ -716,41 +721,6 @@ ist eine potenzielle Finanzierungsquelle für sein Regime.
 946.231.149.82
 
 Massnahmen gegenüber Libyen
-
-Name
-
-3.
-
-Libyan Foreign
-Bank (Libysche
-Auslandsbank)
-
-4.
-
-Libyan Africa
-Investment Portfolio
-
-der Identifizierung dienende
-Angaben
-
-Jamahiriya Strasse, LAP
-Gebäude, Postfach 91330,
-Tripolis, Libyen
-
-Gründe
-
-Wird von Moammar GADDAFI
-und seiner Familie kontrolliert und
-ist eine potenzielle Finanzierungsquelle für sein Regime.
-Wird von Moammar GADDAFI
-und seiner Familie kontrolliert und
-ist eine potenzielle Finanzierungsquelle für sein Regime.
-
-11
-
-946.231.149.82
-
-Aussenhandel
 
 Anhang 312
 (Art. 2 Abs. 1)
@@ -763,6 +733,8 @@ Name
 (und ggf. Aliasname)
 
 Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
+
+Funktion bzw. Gründe
 
 1.
 
@@ -799,6 +771,12 @@ Mohammed
 DIBRI, Abdulqader
 Yusef
 
+8.
+
+QADHAF
+AL-DAM, Ahmed
+Mohammed
+
 Oberst
 Dritter Befehlshaber der Streitkräfte. Wichtige Rolle im Militärgeheimdienst.
 Geburtsjahr: 1952
@@ -822,67 +800,32 @@ Chef der persönlichen SicherheitsGeburtsort: Houn, Libyen garde von Moammar GAD
 Verantwortlich für die Sicherheit
 des Regimes. Bereits in der Vergangenheit verantwortlich für
 Gewalt gegen Dissidenten.
+Geburtsjahr: 1952
+Cousin von Moammar GADDAFI.
+Es wird angenommen, dass er seit
+Geburtsort: Ägypten
+1995 Befehlshaber eines für
+Gaddafis persönliche Sicherheit
+zuständigen Elitebataillons ist und
+eine Schlüsselstellung in der
 
 12
 
 Fassung gemäss Ziff. I der V des EVD vom 21. Sept. 2011, in Kraft seit 23. Sept. 2011
 (AS 2011 4473).
 
-12
-
-Funktion bzw. Gründe
+11
 
 946.231.149.82
 
-Massnahmen gegenüber Libyen
-
 Name
 (und ggf. Aliasname)
-
-Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
-
-Funktion bzw. Gründe
-
-8.
-
-QADHAF
-AL-DAM, Ahmed
-Mohammed
-
-Geburtsjahr: 1952
-Geburtsort: Ägypten
 
 9.
 
 QADHAF
 AL-DAM, Sayyid
 Mohammed
-
-Geburtsjahr: 1948
-Geburtsort: Sirte, Libyen
-
-Cousin von Moammar GADDAFI.
-Es wird angenommen, dass er seit
-1995 Befehlshaber eines für
-Gaddafis persönliche Sicherheit
-zuständigen Elitebataillons ist und
-eine Schlüsselstellung in der
-Organisation für äussere Sicherheit
-innehat. Er war an der Planung von
-Operationen gegen libysche Dissidenten im Ausland beteiligt und hat
-direkt an terroristischen Aktivitäten
-teilgenommen.
-Cousin von Moammar GADDAFI.
-In den Achtzigerjahren war Sayyid
-an der Kampagne zur Ermordung
-von Dissidenten beteiligt und
-mutmasslich für mehrere Tötungen
-in Europa verantwortlich. Es wird
-davon ausgegangen, dass er auch
-an Waffenbeschaffungen beteiligt
-war.
-Ehefrau von Moammar GADDAFI.
-Eng mit dem Regime verbunden.
 
 10. AL-BARASSI,
 Safia Farkash
@@ -900,12 +843,45 @@ Baghdadi
 Mahmoud
 17. ZLITNI,
 Abdelhaziz
+18. HOUEJ, Mohamad
+Ali
+
+19. AL-GAOUD,
+Abdelmajid
+
+12
+
+Aussenhandel
+
+Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
+
+Geburtsjahr: 1948
+Geburtsort: Sirte, Libyen
 
 Geburtsjahr: 1952
 Geburtsort: Al Bayda,
 Libyen
 Geburtsjahr: 1946
 Geburtsort: Traghen
+
+Funktion bzw. Gründe
+
+Organisation für äussere Sicherheit
+innehat. Er war an der Planung von
+Operationen gegen libysche Dissidenten im Ausland beteiligt und hat
+direkt an terroristischen Aktivitäten
+teilgenommen.
+Cousin von Moammar GADDAFI.
+In den Achtzigerjahren war Sayyid
+an der Kampagne zur Ermordung
+von Dissidenten beteiligt und
+mutmasslich für mehrere Tötungen
+in Europa verantwortlich. Es wird
+davon ausgegangen, dass er auch
+an Waffenbeschaffungen beteiligt
+war.
+Ehefrau von Moammar GADDAFI.
+Eng mit dem Regime verbunden.
 
 Chef des Kabinetts des Revolutionsführers. Eng mit dem Regime
 verbunden.
@@ -933,19 +909,24 @@ Minister für Planung und Finanzen
 der Regierung von Oberst
 GADDAFI; Beteiligung an der
 Repression gegen Demonstranten.
-
-13
+Geburtsjahr: 1949
+Minister für Industrie, Wirtschaft
+und Handel der Regierung von
+Geburtsort: Al-Azizia
+Oberst GADDAFI; Beteiligung an
+(nahe Tripolis)
+der Repression gegen Demonstranten.
+Geburtsjahr: 1943
+Minister für Landwirtschaft,
+Tierressourcen und Meeresressour-
 
 946.231.149.82
+
+Massnahmen gegenüber Libyen
 
 Name
 (und ggf. Aliasname)
 
-18. HOUEJ, Mohamad
-Ali
-
-19. AL-GAOUD,
-Abdelmajid
 20. AL-CHARIF,
 Ibrahim Zarroug
 21. FAKHIRI,
@@ -964,25 +945,11 @@ Husain
 
 26. JUWADI, Taher
 
-14
-
-Aussenhandel
-
 Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
-
-Geburtsjahr: 1949
-Geburtsort: Al-Azizia
-(nahe Tripolis)
 
 Funktion bzw. Gründe
 
-Minister für Industrie, Wirtschaft
-und Handel der Regierung von
-Oberst GADDAFI; Beteiligung an
-der Repression gegen Demonstranten.
-Geburtsjahr: 1943
-Minister für Landwirtschaft,
-Tierressourcen und Meeresressourcen der Regierung von Oberst
+cen der Regierung von Oberst
 GADDAFI.
 Minister für Soziales der Regierung
 von Oberst GADDAFI; Beteiligung an der Repression gegen
@@ -1021,38 +988,66 @@ Vierter innerhalb der Befehlskette
 der Revolutionsgarde. Führendes
 Mitglied des Gaddafi-Regimes.
 
-946.231.149.82
-
-Massnahmen gegenüber Libyen
-
 B. Unternehmen und Organisationen
 Name
 
 1.
 
-3.
-
-4.
-
-5.
-
 der Identifizierung dienende
 Angaben
 
 Libyan Housing and Tajora, Tripolis, Libyen,
-Infrastructure Board Nr. des Rechtsakts:
+Infrastructure Board Nr. des Rechtsakts: 60/
 (HIB)
-60/2006 des libyschen
-Allgemeinen Volkskomitees
+2006 des libyschen Allgemeinen Volkskomitees
 Tel.: +218 21 369 1840,
 Fax: +218 21 369 6447
 http://www.hib.org.ly
-Libyan Arab AfriWebsite:
-can Investment
-http://www.laaico.com
+
+Gründe
+
+Wird von Moammar GADDAFI
+und seiner Familie kontrolliert und
+ist eine potenzielle Finanzierungsquelle für sein Regime.
+
+13
+
+946.231.149.82
+
+Aussenhandel
+
+Name
+
+der Identifizierung dienende
+Angaben
+
+Gründe
+
+3.
+
+Libyan Arab African Investment
 Company
-Unternehmen 1981
 (LAAICO)
+
+Untersteht der Kontrolle des
+Regimes von Moammar
+GADDAFI und ist potenzielle
+Finanzierungsquelle von Gaddafi.
+
+4.
+
+Gaddafi International Charity and
+Development
+Foundation
+
+5.
+
+Waatassimou
+Foundation
+
+Website:
+http://www.laaico.com
+Unternehmen 1981
 gegründet
 76351 Janzour-Libyen
 81370 Tripolis-Libyen
@@ -1061,19 +1056,14 @@ Tel.: + 218 (21) 4890146 –
 Fax: + 218 (21) 4893800 –
 4891867
 E-Mail: info@laaico.com
-Gaddafi Internatio- Verwaltungsanschrift:
-nal Charity and
+Verwaltungsanschrift:
 Hay Alandalus – Jian St. –
-Development
 Tripolis – P.O. Box 1101 –
-Foundation
 Libyen
 Tel.: +218 214778301 –
 Fax: +218 214778766
 E-Mail: info@gicdf.org
-Waatassimou
 Sitz in Tripolis
-Foundation
 
 6.
 
@@ -1082,51 +1072,7 @@ Zentrale der libyschen Rundfunkund Fernsehanstalt
 Broadcasting
 Corporation)
 
-7.
-
 Korps der Revolutionsgarden
-
-Kontaktdaten:
-Tel.: + 218 21 444 59 26;
-+ 21 444 59 00;
-Fax: + 218 21 340 21 07
-http://www.ljbc.net
-E-Mail: info@ljbc.net
-
-Gründe
-
-Wird von Moammar GADDAFI
-und seiner Familie kontrolliert und
-ist eine potenzielle Finanzierungsquelle für sein Regime.
-
-Untersteht der Kontrolle des
-Regimes von Moammar
-GADDAFI und ist potenzielle
-Finanzierungsquelle von Gaddafi.
-
-Untersteht der Kontrolle des
-Regimes von Moammar
-GADDAFI und ist potenzielle
-Finanzierungsquelle von Gaddafi.
-
-Untersteht der Kontrolle des
-Regimes von Moammar
-GADDAFI und ist potenzielle
-Finanzierungsquelle von Gaddafi.
-Öffentliche Aufstachelung zu Hass
-und Gewalt durch Beteiligung an
-Desinformationskampagnen im
-Zusammenhang mit Repressionen
-gegen Demonstranten.
-Beteiligung an der Repression
-gegen Demonstranten.
-
-15
-
-946.231.149.82
-
-Name
-
 16. Libyan Agricultural
 Bank (auch bekannt
 als Agricultural
@@ -1137,35 +1083,16 @@ Bank; auch bekannt
 als Al Masraf Al
 Zirae)
 
-18. Al-Inma Holding
-Co. for Services
-Investments
-19. Al-Inma Holding
-Co. For Industrial
-Investments
-20. Al-Inma Holding
-Company for
-Tourism Investment
+Kontaktdaten:
+Tel.: + 218 21 444 59 26;
++ 21 444 59 00;
+Fax: + 218 21 340 21 07
+http://www.ljbc.net
+E-Mail: info@ljbc.net
 
-21. Libyan Holding
-Company for
-Development and
-Investment
-22. Al-Inma Holding
-Co. for Construction and Real Estate
-Developments
-24. LAP Green Networks (auch bekannt als LAP
-Green Holding
-Company)
+7.
 
-16
-
-Aussenhandel
-
-der Identifizierung dienende
-Angaben
-
-Gründe
+14
 
 El Ghayran Area, Ganzor
 El Sharqya, P.O. Box
@@ -1188,12 +1115,70 @@ Tel.: +218 213333543;
 Tel.: +218 213333542;
 Fax: +218 214870747;
 Fax: +218 214870767;
+
+Untersteht der Kontrolle des
+Regimes von Moammar
+GADDAFI und ist potenzielle
+Finanzierungsquelle von Gaddafi.
+
+Untersteht der Kontrolle des
+Regimes von Moammar
+GADDAFI und ist potenzielle
+Finanzierungsquelle von Gaddafi.
+Öffentliche Aufstachelung zu Hass
+und Gewalt durch Beteiligung an
+Desinformationskampagnen im
+Zusammenhang mit Repressionen
+gegen Demonstranten.
+Beteiligung an der Repression
+gegen Demonstranten.
+Libysche Tochtergesellschaft der
+Zentralbank Libyens
+
+946.231.149.82
+
+Massnahmen gegenüber Libyen
+
+Name
+
+der Identifizierung dienende
+Angaben
+
+Gründe
+
 Fax: +218 214870777;
 Fax: +218 213330927;
 Fax: +218 213333545
+18. Al-Inma Holding
+Co. for Services
+Investments
+19. Al-Inma Holding
+Co. For Industrial
+Investments
+20. Al-Inma Holding
+Company for
+Tourism Investment
 
-Libysche Tochtergesellschaft der
-Zentralbank Libyens
+21. Libyan Holding
+Company for
+Development and
+Investment
+22. Al-Inma Holding
+Co. for Construction and Real Estate
+Developments
+24. LAP Green Networks (auch bekannt als LAP
+Green Holding
+Company)
+33. Sabtina Ltd
+
+34. Dalia Advisory
+Limited (LIA sub)
+
+35. Ashton Global
+Investments Limited
+
+36. Capitana Seas
+Limited
 
 Hasan al-Mashay Street
 (off al-Zawiyah Street)
@@ -1220,38 +1205,6 @@ Fund
 Libysche Tochtergesellschaft von
 Libyan Africa Investment Portfolio
 
-946.231.149.82
-
-Massnahmen gegenüber Libyen
-
-Name
-
-33. Sabtina Ltd
-
-34. Dalia Advisory
-Limited (LIA sub)
-
-35. Ashton Global
-Investments Limited
-
-36. Capitana Seas
-Limited
-
-37. Kinloss Property
-Limited
-
-38. Baroque Investments Limited
-
-49. Organisation for
-Development of
-Administrative
-Centres (ODAC)
-
-der Identifizierung dienende
-Angaben
-
-Gründe
-
 530-532 Elder Gate, Elder
 House, Milton Keynes,
 UK
@@ -1273,17 +1226,6 @@ Town, Tortola, British
 Virgin Islands
 Weitere Informationen:
 Reg. Nr: 1526359 (BVI)
-Woodbourne Hall, PO Box
-3162, Road Town, Tortola,
-British Virgin Islands
-Weitere Informationen:
-Reg. Nr. 1534407 (BVI)
-c/o ILS Fiduciaries (IOM)
-Ltd, First Floor, Millennium House, Victoria Road,
-Douglas, Isle of Man
-Weitere Informationen:
-Reg. Nr. 59058C (IOM)
-www.odac-libya.com
 
 Tochtergesellschaft der Libyan
 Investment Authority in Grossbritannien
@@ -1298,6 +1240,43 @@ Organisation im Besitz von Saadi
 Gaddafi mit Sitz auf den British
 Virgin Islands
 
+15
+
+946.231.149.82
+
+Name
+
+37. Kinloss Property
+Limited
+
+38. Baroque Investments Limited
+
+49. Organisation for
+Development of
+Administrative
+Centres (ODAC)
+
+16
+
+Aussenhandel
+
+der Identifizierung dienende
+Angaben
+
+Gründe
+
+Woodbourne Hall, PO Box
+3162, Road Town, Tortola,
+British Virgin Islands
+Weitere Informationen:
+Reg. Nr. 1534407 (BVI)
+c/o ILS Fiduciaries (IOM)
+Ltd, First Floor, Millennium House, Victoria Road,
+Douglas, Isle of Man
+Weitere Informationen:
+Reg. Nr. 59058C (IOM)
+www.odac-libya.com
+
 Tochtergesellschaft der Libyan
 Investment Authority auf den
 British Virgin Islands
@@ -1310,11 +1289,9 @@ Handelt im Namen oder auf Weisung des Gaddafi-Regimes und ist
 eine potenzielle Finanzierungsquelle des Regimes. Hat Tausende von
 Infrastrukturprojekten der Regierung in die Wege geleitet.
 
-17
-
 946.231.149.82
 
-Aussenhandel
+Massnahmen gegenüber Libyen
 
 Anhang 4
 (Art. 4)
@@ -1380,19 +1357,6 @@ Geburtsort: Sirte, Libyen
 GADDAFI, Aisha
 Moammar
 
-8.
-
-GADDAFI,
-Hannibal Moammar
-
-Geburtsjahr: 1978
-Geburtsort: Tripolis,
-Libyen
-Geburtsdatum: 20.9.1975
-Reisepass-Nr.: B/002210
-Geburtsort: Tripolis,
-Libyen
-
 Chef des Verbindungsbüros der
 Revolutionskomitees. Die Revolutionskomitees sind an Gewalt
 gegen Demonstranten beteiligt.
@@ -1414,35 +1378,42 @@ und Gewalt beteiligt.
 Cousin von Moammar GADDAFI.
 In den Achtzigerjahren war Sayyid
 an der Kampagne zur Ermordung
-von Dissidenten beteiligt und
-mutmasslich für mehrere Tötungen
-in Europa verantwortlich. Es wird
-davon ausgegangen, dass er auch
-an Waffenbeschaffungen beteiligt
-war.
+von Dissidenten beteiligt und mutmasslich für mehrere Tötungen in
+Europa verantwortlich. Es wird davon ausgegangen, dass er auch an
+Waffenbeschaffungen beteiligt war.
 Tochter von Moammar GADDAFI.
 Eng mit dem Regime verbunden.
 
-18
-
-Sohn von Moammar GADDAFI.
-Eng mit dem Regime verbunden.
-
-946.231.149.82
-
-Massnahmen gegenüber Libyen
-
-Name
-(und ggf. Aliasname)
+8.
 
 9.
 
-Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
-
+Geburtsjahr: 1978
+Geburtsort: Tripolis,
+Libyen
+GADDAFI,
+Geburtsdatum: 20.9.1975
+Hannibal Moammar Reisepass-Nr.: B/002210
+Geburtsort: Tripolis,
+Libyen
 GADDAFI, Khamis Geburtsjahr: 1978
 Moammar
 Geburtsort: Tripolis,
 Libyen
+
+Sohn von Moammar GADDAFI.
+Eng mit dem Regime verbunden.
+
+Sohn von Moammar GADDAFI.
+Eng mit dem Regime verbunden.
+Kommandiert Militäreinheiten, die
+
+17
+
+946.231.149.82
+
+Name
+(und ggf. Aliasname)
 
 10. GADDAFI,
 Mohammed
@@ -1465,6 +1436,15 @@ Abdullah
 
 17. GADDAFI, Quren
 Salih Quren
+
+18. AL KUNI, Amid
+Husain
+
+18
+
+Aussenhandel
+
+Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
 
 Geburtsjahr: 1970
 Geburtsort: Tripolis,
@@ -1492,15 +1472,12 @@ Geburtsort: Sudan
 
 Funktion bzw. Gründe
 
-Sohn von Moammar GADDAFI.
-Eng mit dem Regime verbunden.
-Kommandiert Militäreinheiten, die
 an der Niederschlagung von
 Demonstrationen beteiligt sind.
 Sohn von Moammar GADDAFI.
 Eng mit dem Regime verbunden.
-Revolutionsführer, Oberkommandierender der Streitkräfte. Verantwortlich für die Anordnung der
-Niederschlagung von Demonstrationen und für Menschenrechtsverletzungen.
+Revolutionsführer, Oberkommadierender der Streitkräfte. Verantwortlich für die Anordnung der Niederschlagung von Demonstrationen
+und für Menschenrechtsverletzungen.
 Nationaler Sicherheitsberater. Sohn
 von Moammar GADDAFI. Eng
 mit dem Regime verbunden.
@@ -1528,25 +1505,6 @@ nun in Sabha auf. Unmittelbar an
 der Anwerbung und Koordinierung
 von Söldnern für das Regime
 beteiligt.
-
-19
-
-946.231.149.82
-
-Name
-(und ggf. Aliasname)
-
-18. AL KUNI, Amid
-Husain
-
-20
-
-Aussenhandel
-
-Angaben zur Identität (Geburtsdatum und -ort, ReisepassNr./Personalausweis-Nr.)
-
-Funktion bzw. Gründe
-
 Oberst
 Gouverneur von Ghat (Südlibyen).
 Unmittelbar an der Anwerbung von
@@ -1653,7 +1611,7 @@ Eng mit dem Regime verbunden.
 Chef des Kabinetts des Revolutionsführers. Eng mit dem Regime
 verbunden.
 
-21
+19
 
 946.231.149.82
 
@@ -1694,7 +1652,7 @@ Mohamad
 19. ZIDANE,
 Mohamad Ali
 
-22
+20
 
 Aussenhandel
 
@@ -1778,10 +1736,10 @@ Vierter innerhalb der Befehlskette
 der Revolutionsgarde. Führendes
 Mitglied des Gaddafi-Regimes.
 
-23
+21
 
 946.231.149.82
 
-24
+22
 
 Aussenhandel
