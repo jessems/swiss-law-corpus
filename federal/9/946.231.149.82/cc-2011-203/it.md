@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2011-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20111027/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20111027-it-pdf-a.pdf"
+version: "2011-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20111223/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20111223-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordinanza
 che istituisce provvedimenti nei confronti della Libia
-del 30 marzo 2011 (Stato 27 ottobre 2011)
+del 30 marzo 2011 (Stato 23 dicembre 2011)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -282,6 +282,7 @@ Diritto previgente: abrogazione
 
 L’ordinanza del 21 febbraio 20117 che istituisce provvedimenti nei confronti di
 talune persone originarie della Libia è abrogata.
+
 5
 6
 7
@@ -578,8 +579,8 @@ Yunis
 
 11
 
-Nuovo testo giusta il n. I dell'O del DFE del 21 set. 2011, in vigore dal 23 set. 2011
-(RU 2011 4473).
+Nuovo testo giusta il n. I dell'O del DFE del 22 dic. 2011, in vigore dal 23 dic. 2011
+(RU 2012 91).
 
 Anno di nascita: 1952
 Luogo di nascita: Jalo,
@@ -694,18 +695,18 @@ UTA. Cognato di Muammar
 GHEDDAFI.
 
 B. Imprese e organizzazioni
-Nome
-
-1.
-
 2.
+
+4.
 
 10
 
-Central Bank of
-Libya (CBL)
-(Banca centrale
-libica)
+Nome
+
+Informazioni identificative
+
+Motivi
+
 Libyan Investment
 Authority (LIA,
 altrimenti detta
@@ -714,10 +715,9 @@ Foreign Investment
 Company
 (LAFICO)) (Autorità libica per gli
 investimenti)
-
-Informazioni identificative
-
-Motivi
+Portafoglio di
+investimenti Libia
+Africa
 
 Torre Al-Fateh, Torre I,
 22° piano, ufficio n. 99,
@@ -728,6 +728,11 @@ Controllata da Muammar
 GHEDDAFI e dalla sua famiglia e
 potenziale fonte di finanziamento
 del suo regime.
+
+Via Jamahiriya, Edificio
+del LAP, Casella postale
+91330, Tripoli, Libia
+
 Controllata da Muammar
 GHEDDAFI e dalla sua famiglia e
 potenziale fonte di finanziamento
@@ -736,43 +741,6 @@ del suo regime.
 946.231.149.82
 
 Provvedimenti nei confronti della Libia
-
-Nome
-
-3.
-
-Libyan Foreign
-Bank (Banca estera
-libica)
-
-4.
-
-Portafoglio di
-investimenti Libia
-Africa
-
-Informazioni identificative
-
-Via Jamahiriya, Edificio
-del LAP, Casella postale
-91330, Tripoli, Libia
-
-Motivi
-
-Controllata da Muammar
-GHEDDAFI e dalla sua famiglia e
-potenziale fonte di finanziamento
-del suo regime.
-Controllata da Muammar
-GHEDDAFI e dalla sua famiglia e
-potenziale fonte di finanziamento
-del suo regime.
-
-11
-
-946.231.149.82
-
-Commercio con l’estero
 
 Allegato 312
 (art. 2 cpv. 1)
@@ -883,11 +851,9 @@ Luogo di nascita: Egitto
 Nuovo testo giusta il n. I dell'O del DFE del 21 set. 2011, in vigore dal 23 set. 2011
 (RU 2011 4473).
 
-12
+11
 
 946.231.149.82
-
-Provvedimenti nei confronti della Libia
 
 Nome (ed eventuali
 pseudonimi)
@@ -905,6 +871,8 @@ Safia Farkash
 13. FARKASH,
 Mohammed
 Boucharaya
+
+Commercio con l’estero
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
@@ -950,6 +918,8 @@ Al-Azizia
 Abdelmajid
 
 Anno di nascita: 1943
+
+12
 
 Funzione o motivi
 
@@ -999,14 +969,12 @@ risorse animali e marittime del
 governo del colonnello
 GHEDDAFI.
 
-13
-
 946.231.149.82
+
+Provvedimenti nei confronti della Libia
 
 Nome (ed eventuali
 pseudonimi)
-
-Commercio con l’estero
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
@@ -1044,8 +1012,6 @@ Husain
 
 26. JUWADI, Taher
 
-14
-
 Funzione o motivi
 
 Ministro degli affari sociali del
@@ -1081,9 +1047,11 @@ della Guardia rivoluzionaria.
 Membro di spicco del regime di
 Gheddafi.
 
+13
+
 946.231.149.82
 
-Provvedimenti nei confronti della Libia
+Commercio con l’estero
 
 B. Imprese e organizzazioni
 Nome
@@ -1160,6 +1128,8 @@ Corporation)
 Corpo delle guardie
 rivoluzionarie
 
+14
+
 Recapito:
 Tel.: (+218) 21 444 59 26;
 (+21) 444 59 00;
@@ -1187,11 +1157,9 @@ manifestanti.
 Coinvolto nella repressione dei
 manifestanti.
 
-15
-
 946.231.149.82
 
-Commercio con l’estero
+Provvedimenti nei confronti della Libia
 
 Nome
 
@@ -1261,8 +1229,6 @@ Investment
 
 24.
 
-16
-
 Libyan Holding
 Company for
 Development and
@@ -1295,9 +1261,11 @@ Social Development Fund.
 Succursale libica della Libyan
 Africa Investment Portfolio.
 
+15
+
 946.231.149.82
 
-Provvedimenti nei confronti della Libia
+Commercio con l’estero
 
 Nome
 
@@ -1377,6 +1345,8 @@ Per informazioni:
 Reg. n. 59058C (IOM)
 www.odac-libya.com
 
+16
+
 Succursale, registrata nel Regno
 Unito, della Libyan Investment
 Authority.
@@ -1403,11 +1373,9 @@ L’ODAC ha facilitato migliaia di
 progetti per infrastrutture finanziate
 dal governo.
 
-17
-
 946.231.149.82
 
-Commercio con l’estero
+Provvedimenti nei confronti della Libia
 
 Allegato 4
 (art. 4)
@@ -1526,9 +1494,6 @@ essere stato coinvolto
 nell’approvvigionamento di armi.
 Figlia di Muammar GHEDDAFI.
 Associazione stretta con il regime.
-
-18
-
 Figlio di Muammar GHEDDAFI.
 Associazione stretta con il regime.
 
@@ -1537,9 +1502,9 @@ Associazione stretta con il regime.
 Comando di unità militari coinvolte
 nella repressione delle manifestazioni.
 
-946.231.149.82
+17
 
-Provvedimenti nei confronti della Libia
+946.231.149.82
 
 Nome (ed eventuali
 pseudonimi)
@@ -1551,6 +1516,8 @@ Muammar
 Muammar
 Mohammed Abu
 Minyar
+
+Commercio con l’estero
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
@@ -1605,6 +1572,8 @@ Salih Quren
 18. AL KUNI, Amid
 Husain
 
+18
+
 Anno di nascita: 1949
 Luogo di nascita: Sudan
 
@@ -1646,11 +1615,9 @@ Colonnello
 Governatore di Ghat (Libia meridionale). Direttamente coinvolto
 nel reclutamento di mercenari.
 
-19
-
 946.231.149.82
 
-Commercio con l’estero
+Provvedimenti nei confronti della Libia
 
 Allegato 513
 (art. 4)
@@ -1758,17 +1725,15 @@ Luogo di nascita: Genzur
 Nuovo testo giusta il n. I dell'O del DFE del 22 giu. 2011, in vigore dal 24 giu. 2011
 (RU 2011 3163).
 
-20
-
 Capo del gabinetto del Leader.
 Associazione stretta con il regime.
 Generale. Direttore dell’Ufficio per
 la sicurezza interna. Associazione
 stretta con il regime.
 
-946.231.149.82
+19
 
-Provvedimenti nei confronti della Libia
+946.231.149.82
 
 Nome (ed eventuali
 pseudonimi)
@@ -1776,6 +1741,8 @@ pseudonimi)
 10. FARKASH,
 Mohammed
 Boucharaya
+
+Commercio con l’estero
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
@@ -1842,6 +1809,8 @@ B/014924 (scadenza: fine
 20. MANSOUR,
 Abdallah
 
+20
+
 Segretario generale del Congresso
 generale del popolo. Coinvolto
 nella repressione dei manifestanti.
@@ -1885,18 +1854,14 @@ direttore della Radio-Televisione;
 coinvolto nella repressione dei
 manifestanti.
 
-21
-
 946.231.149.82
+
+Provvedimenti nei confronti della Libia
 
 Nome (ed eventuali
 pseudonimi)
 
 21. JUWADI, Taher
-
-22
-
-Commercio con l’estero
 
 Informazioni sull’identità
 (data e luogo di nascita, numero
@@ -1909,3 +1874,11 @@ Quarto nella catena di comando
 della Guardia rivoluzionaria.
 Membro chiave del regime di
 Gheddafi.
+
+21
+
+946.231.149.82
+
+22
+
+Commercio con l’estero

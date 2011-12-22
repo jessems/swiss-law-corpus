@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordonnance du 30 mars 2011 instituant des mesures à l'encontre de la Libye"
 lang: "fr"
-version: "2011-10-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20111027/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20111027-fr-pdf-a.pdf"
+version: "2011-12-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20111223/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20111223-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordonnance
 instituant des mesures à l’encontre de la Libye
-du 30 mars 2011 (Etat le 27 octobre 2011)
+du 30 mars 2011 (Etat le 23 décembre 2011)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -517,6 +517,7 @@ Annexe 211
 
 Personnes physiques, entreprises et entités soumises
 aux mesures prévues à l’art. 2
+A. Personnes physiques
 Nom (et alias éventuels)
 
 Informations d’identification
@@ -627,8 +628,8 @@ de la sécurité extérieure.
 Fidèle du régime. Chef de
 l’organisme de renseignement extérieur.
 
-Nouvelle teneur selon le ch. I de l’O du DFE du 21 sept. 2011, en vigueur depuis le
-23 sept. 2011 (RO 2011 4473).
+Nouvelle teneur selon le ch. I de l’O du DFE du 22 déc. 2011, en vigueur depuis le
+23 déc. 2011 (RO 2012 91).
 
 9
 
@@ -743,55 +744,39 @@ KADHAFI.
 Mesures à l’encontre de la Libye
 
 B. Entreprises et entités
+
+2.
+
+4.
+
 Nom
 
 Informations d’identification
 
-1.
-
-Banque centrale de
-Libye (CBL)
-
-2.
+Motifs
 
 LIA (Libyan Investment Authority –
 Autorité libyenne
 d’investissement –,
 alias LAFICO – Libyan
 Arab Foreign Investment Company)
-LFB (Libyan Foreign
-Bank)
+LAP (Libya Africa
+Investment Portfolio)
 
 Tour Al-Fateh, Tour I,
 22ème étage, bureau 99,
 rue Borgaida, Tripoli,
 1103 Libye
 
-LAP (Libya Africa
-Investment Portfolio)
+Sous le contrôle de Mouammar KADHAFI et de sa
+famille, et source potentielle
+de financement de son
+régime.
 
 rue Jamahiriya, Bâtiment du
 LAP, BP 91330, Tripoli,
 Libye
 
-3.
-
-4.
-
-Motifs
-
-Sous le contrôle de Mouammar KADHAFI et de sa
-famille, et source potentielle
-de financement de son
-régime.
-Sous le contrôle de Mouammar KADHAFI et de sa
-famille, et source potentielle
-de financement de son
-régime.
-Sous le contrôle de Mouammar KADHAFI et de sa
-famille, et source potentielle
-de financement de son
-régime.
 Sous le contrôle de Mouammar KADHAFI et de sa
 famille, et source potentielle
 de financement de son
