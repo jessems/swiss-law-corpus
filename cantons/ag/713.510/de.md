@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.510"
 title: "Dekret über die Beiträge an die Raumplanung"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.510/versions/476/show_as_json"
+version: "2011-12-26"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.510/versions/1358/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1018"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Dekret<br>über die Beiträge an die Raumplanung
 
-Vom 15.11.1994 (Stand 01.01.2010)
+Vom 15.11.1994 (Stand 26.12.2011)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf § 12 und § 13 Abs. 3 des Baugesetzes vom 19. Januar 1993[^1]),
+gestützt auf die §§ 12, 13 Abs. 3 und 40 Abs. 6 des Gesetzes über Raumentwicklung und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^1], \*
 
 beschliesst:
 
@@ -50,9 +50,13 @@ beschliesst:
 
 <sup>3</sup> Beitragsberechtigt sind die eigentlichen Planungskosten und die Nebenkosten, mit Einschluss der Kosten notwendiger Spezialisten.
 
+###### § 2a \* Beiträge zugunsten der Siedlungsentwicklung und des Ortsbildschutzes
+
+<sup>1</sup> Für die Erhaltung, Aufwertung und Weiterentwicklung von Ortsbildern sowie Siedlungs- und Strassenräumen kann der Kanton Beiträge an entsprechende kommunale Planungsgrundlagen und an die Planung zur Sanierung sowie Erneuerung von bedeutenden Einzelobjekten bis maximal 33 % der beitragsberechtigten Mehrkosten leisten.
+
 ###### § 3 Vollzug
 
-<sup>1</sup> Das Baudepartement[^2] entscheidet über die Beitragsgesuche unter Festsetzung der beitragsberechtigten Kosten.
+<sup>1</sup> Das zuständige Departement entscheidet über die Beitragsgesuche unter Festsetzung der beitragsberechtigten Kosten. \*
 
 <sup>2</sup> Der Regierungsrat kann die Einzelheiten durch Verordnung regeln.
 
@@ -64,8 +68,8 @@ beschliesst:
 
 <sup>3</sup> Es werden aufgehoben:
 
-- a) Die Verordnung zu § 16 Abs. 2 des Gesetzes über die Grundstückgewinnsteuer vom 25. Februar 1964[^3];
-- b) §§ 9–12 der Vollziehungsverordnung zum Gesetz über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 21. August 1969[^4]).
+- a) Die Verordnung zu § 16 Abs. 2 des Gesetzes über die Grundstückgewinnsteuer vom 25. Februar 1964[^2];
+- b) §§ 9–12 der Vollziehungsverordnung zum Gesetz über die Förderung des Baues von Alters-, Invaliden- und Familienwohnungen sowie die Regional- und Ortsplanung vom 21. August 1969[^3]).
 
 Aarau, den 15. November 1994
 
@@ -88,16 +92,21 @@ Bd. 14 S. 701
 | 15.11.1994 | 27.12.1994 | Erlass | Erstfassung | Bd. 14 S. 701 |
 | 24.11.1998 | 01.01.2000 | § 1 | totalrevidiert | 1998 S. 269 |
 | 17.03.2009 | 01.01.2010 | § 2 Abs. 2 | geändert | 2009 S. 276 |
+| 08.11.2011 | 26.12.2011 | Ingress | geändert | 2011/6-20 |
+| 08.11.2011 | 26.12.2011 | § 2a | eingefügt | 2011/6-20 |
+| 08.11.2011 | 26.12.2011 | § 3 Abs. 1 | geändert | 2011/6-20 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.11.1994 | 27.12.1994 | Erstfassung | Bd. 14 S. 701 |
+| Ingress | 08.11.2011 | 26.12.2011 | geändert | 2011/6-20 |
 | § 1 | 24.11.1998 | 01.01.2000 | totalrevidiert | 1998 S. 269 |
 | § 2 Abs. 2 | 17.03.2009 | 01.01.2010 | geändert | 2009 S. 276 |
+| § 2a | 08.11.2011 | 26.12.2011 | eingefügt | 2011/6-20 |
+| § 3 Abs. 1 | 08.11.2011 | 26.12.2011 | geändert | 2011/6-20 |
 
 [^1]: SAR 713.100
-[^2]: Heute: Departement Bau, Verkehr und Umwelt
-[^3]: AGS Bd. 6 S. 69
-[^4]: AGS Bd. 7 S. 304; Bd. 14 S. 702; 2005 S. 768; 2008 S. 470 (SAR 873.711)
+[^2]: AGS Bd. 6 S. 69
+[^3]: AGS Bd. 7 S. 304; Bd. 14 S. 702; 2005 S. 768; 2008 S. 470 (SAR 873.711)
