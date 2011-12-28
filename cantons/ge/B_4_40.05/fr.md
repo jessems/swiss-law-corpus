@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 40.05"
 title: "Règlement sur les émoluments requis pour les prestations de l’office cantonal de la statistique"
 lang: "fr"
-version: "2008-04-17"
-source: "https://www.lexfind.ch/tolv/177856/fr"
+version: "2011-12-29"
+source: "https://www.lexfind.ch/tolv/177857/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31647"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 9 avril 2008
 (Entrée en vigueur : 17 avril 2008)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Dispositions générales
@@ -57,11 +57,15 @@ Art. 7 Utilisation et reproduction des résultats statistiques
 Chapitre II Montant des émoluments
 Art. 8 Publications
 Les montants des émoluments perçus lors de la vente des publications sont fixés par l'office.
-Art. 9 Photocopies
-1 L'émolument dû au titre de la production de photocopies est de 0,10 F par page dès la onzième page.
-2 Le temps consacré par l'office à la recherche d'informations et à la photocopie est facturé à part lorsqu'il excède une heure, conformément à l'article 11.
-Art. 10 Feuilles imprimées
-Le prix de vente des feuilles imprimées (cartes, plans, graphiques) est déterminé en fonction de leur coût.
+Art. 9 (1) Photocopies et impressions
+1 Par photocopie, télécopie ou impression de page (ou fraction de page), au-delà de 10 pages et jusqu’à 20 pages, il est perçu un montant forfaitaire de 30 F, puis 1 F supplémentaire
+par page à partir de la 21e .
+2 Lorsque le travail préalable nécessaire à la délivrance de la prestation visée à l’alinéa 1 implique un traitement informatique, des recherches ou des opérations d’une durée excédant
+la demi-heure, il est perçu en sus 50 F par demi-heure supplémentaire.
+3 La remise des documents par voie électronique demeure gratuite, sous réserve de l’alinéa 2.
+Art. 10(1) Feuilles imprimées
+La remise de feuilles imprimées (cartes, plans, graphiques) intervient au prix du marché, moyennant accord préalable portant sur le prix convenu entre le requérant et l'institution, à
+défaut d’un tarif spécifique prévu par voie règlementaire.
 Art. 11 Travaux à la demande
 1 Les frais d'étude sont facturés intégralement lorsqu'une opération exige plus d'une heure de travail.
 2 L'émolument est de 100 F par heure de travail et s'applique dès la première heure. Ensuite, la facturation s’opère par tranches d’une demi-heure. Toute demi-heure entamée est due.
@@ -93,7 +97,6 @@ g) s'il existe un accord de réciprocité avec le destinataire.
 Chapitre IV Dispositions finales et transitoires
 Art. 16 Clause abrogatoire
 Le règlement sur les émoluments requis pour les prestations de l'office cantonal de la statistique, du 18 décembre 1991, est abrogé.
-
 Art. 17 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
@@ -105,10 +108,17 @@ B 4 40.05
 
 R sur les émoluments requis pour les prestations de l’office cantonal de la statistique
 
-Modification : néant
-
 Date d'adoption
-09.04.2008
 
 Entrée en vigueur
+
+09.04.2008
+
 17.04.2008
+
+21.12.2011
+
+29.12.2011
+
+Modifications :
+1. n.t. : 9, 10
