@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/174869/fr"
+version: "2011-12-29"
+source: "https://www.lexfind.ch/tolv/174870/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -18,101 +18,87 @@ Tableau historique
 du 7 juillet 1993
 (Entrée en vigueur : 15 juillet 1993)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Objectifs de l’enseignement primaire
-Art. 1 Buts de l’école
-1 L’école primaire applique les principes de la loi sur l’instruction publique, du 6 novembre 1940, précisés dans les articles 4, 4A, 5 et 6.
-2 L'école primaire conduit l'enfant à la maîtrise progressive des connaissances et compétences de base, en particulier celles de la langue orale et écrite et de la culture mathématique
-et scientifique. Les connaissances et compétences requises sont définies dans les objectifs d'apprentissages inscrits dans le plan d'études annuel. L'école primaire apprend à l'enfant à
-organiser son travail. Elle développe ses qualités d'intelligence et d'imagination, sa capacité de jugement, ses facultés créatrices, ses aptitudes physiques. Elle le sensibilise à la
-tolérance et au respect d'autrui. Elle encourage une ouverture sur le monde extérieur.(10)
-3 L’école primaire complète l’action éducative des parents. (9)
-Art. 2 (10) Connaissances et compétences de base et plan d'études
-1 La direction générale de l'enseignement primaire fixe les connaissances et compétences de base à acquérir durant la scolarité primaire.
-2 Le plan d'études annuel énonce les connaissances et compétences à acquérir et définit les disciplines et les contenus d'enseignement.
+Art. 1 (21) Buts de l’école
+1 L’école primaire applique les principes de la loi sur l’instruction publique, du 6 novembre 1940, précisés dans les articles 4, 4A, 5, 6 et 26.
+2 L'école primaire conduit l'enfant à l’acquisition et au développement des connaissances et des compétences traduites dans le plan d’études romand.
+3 L’école primaire met en particulier l’accent sur la maîtrise de la langue orale et écrite et de la culture mathématique et scientifique. Elle apprend à l'enfant à organiser son travail. Elle
+développe ses qualités d'intelligence et d'imagination, sa capacité de jugement, ses facultés créatrices, ses aptitudes physiques. Elle le sensibilise à la tolérance et au respect d'autrui.
+Elle encourage une ouverture sur le monde extérieur.
+4 L’école primaire complète l’action éducative des parents.
+Art. 2 (21) Connaissances et compétences, objectifs du plan d’études romand
+1 Le plan d'études romand constitue un projet global de formation de l’élève qui comprend les domaines disciplinaires, la formation générale et les capacités transversales.
+2 La direction générale de l'enseignement primaire veille à ce que les connaissances et compétences à acquérir et à développer qui sont enseignées durant la scolarité primaire soient
+conformes au plan d’études romand.
+3 La direction générale de l'enseignement primaire indique en outre les connaissances et compétences à acquérir et à développer pour chaque année scolaire à partir de la 3 e année
+primaire.
 Art. 2A (9) Information
 1 Le Conseil d’Etat rend compte régulièrement au Grand Conseil du fonctionnement de l’école primaire.
 2 Une fois par législature, il procède à une évaluation de l’organisation de celle-ci. (10)
 
 Chapitre II Organisation de l’enseignement primaire
-Art. 3 (10) Enseignement primaire
-1 L’enseignement primaire comprend huit années de scolarité réparties de la manière suivante :
+Art. 3 (21) Enseignement primaire
+1 L’enseignement primaire comprend 8 années de scolarité réparties de la manière suivante :
 Cycle élémentaire
 
-Scolarité facultative
-Enfants âgés de Degrés
+Enfants âgés de Années
 4 à 5 ans
-
-1 re classe enfantine
-
-5 à 6 ans
-
-2 e classe enfantine
-
-Scolarité obligatoire
-Enfants âgés de Degrés
-6 à 7 ans
 
 1 re année primaire
 
-7 à 8 ans
+5 à 6 ans
 
 2 e année primaire
-Cycle moyen
 
-Enfants âgés de Degrés
-8 à 9 ans
+6 à 7 ans
 
 3 e année primaire
 
-9 à 10 ans
+7 à 8 ans
 
 4 e année primaire
+Cycle moyen
 
-10 à 11 ans
+Enfants âgés de Années
+8 à 9 ans
 
 5 e année primaire
 
-11 à 12 ans
+9 à 10 ans
 
 6 e année primaire
 
-2 L'enseignement primaire se compose en outre de regroupements et d'institutions spécialisés, ainsi que d'appuis pour les enfants de la naissance jusqu'à 20 ans.
-3 L'organisation de l'enseignement doit permettre à chaque élève de maîtriser les connaissances et les compétences définies dans le plan d'études. Elle repose sur la collaboration
-entre les enseignantes et les enseignants, sur des mesures de différenciation pédagogique, d'accompagnement et d'appui et surdes relations suivies avec les parents, éléments
-figurant dans le projet d'établissement. Le projet d'établissement est décliné en objectifs permettant son évaluation.
-Art. 4 (12) Structure générale
-L'enseignement primaire est composé :
-a) des établissements scolaires;
-b) des regroupements spécialisés qui dépendent également du service médico-pédagogique de l'office de la jeunesse;
-c) d'institutions spécialisées qui dépendent également du service médico-pédagogique de l'office de la jeunesse.
-Art. 5 (12) Direction générale
-La direction pédagogique et administrative de l’enseignement primaire est confiée à un directeur général ou à une directrice générale (ci-après : directeur général), assisté de directeurs
-ou de directrices de la direction générale.
-Art. 6 (12) Direction d'établissement scolaire
-Chaque établissement scolaire est placé sous la responsabilité d'une directrice ou d'un directeur.
-Art. 7 (12) Ecoles et institutions
-1 Sous la responsabilité de la directrice ou du directeur d'établissement scolaire, l'enseignement est assuré par le corps enseignant.
-2 Les inspecteurs et inspectrices, éducateurs ou éducatrices (ci-après : éducateurs) et les collaborateurs ou collaboratrices (ci-après : collaborateurs) d'enseignement en langue des
-signes travaillent dans le cadre de la division spécialisée.
-Responsables d'institution
+10 à 11 ans
 
-3 Le relais administratif en division spécialisée est assuré par un responsable ou une responsable d'institution.
-Art. 8 Service didactique
-Sous la responsabilité de la direction générale de l’enseignement primaire, la gestion et l’animation des différents secteurs didactiques, techniques et/ou administratifs, nécessaires au
-bon fonctionnement et à l’évolution de l’enseignement, sont confiées à des chefs ou des responsables de service (ci-après : chef de service). Ces secteurs peuvent comprendre des
-formateurs ou formatrices (ci-après : formateur), temporairement détachés de leur classe, des collaborateurs ou collaboratrices techniques et/ou administratifs.
+7 e année primaire
+
+11 à 12 ans
+
+8 e année primaire
+
+2 L'organisation de l'enseignement, en référence au plan d'études romand, repose sur la collaboration entre les enseignantes et les enseignants, sur des mesures de différenciation
+pédagogique, d'accompagnement et d'appui et surdes relations suivies avec les parents, éléments figurant dans le projet d'établissement. Le projet d'établissement est décliné en
+objectifs permettant son évaluation.
+[Art. 4, 5, 6] (21)
+Art. 7 (12) Ecoles et institutions
+Sous la responsabilité de la directrice ou du directeur d'établissement scolaire, l'enseignement est assuré par le corps enseignant.
+Art. 8 (21) Service de la coordination pédagogique
+1 Le service de la coordination pédagogique est intégré à la direction générale de l’enseignement primaire. A ce titre, il est en charge de l’accompagnement du changement dans les
+établissements scolaires et de la définition de la politique de la formation continue, en lien avec la commission paritaire de la formation. Il collabore avec des prestataires dans ce
+domaine dont l’Institut universitaire de formation des enseignants.
+2 Le service de la coordination pédagogique est composé de coordinatrices ou de coordinateurs pédagogiques temporairement détachés de leur classe, de collaboratrices ou
+collaborateurs techniques et/ou administratifs.
 Art. 8A (3)
 Art. 8B Activités parascolaires
 1 Selon l’article 29 de la loi sur l’instruction publique, du 6 novembre 1940, le groupement pour l’animation parascolaire, corporation de droit public, constitué du canton et des
 communes concernées, prend en charge les élèves de l’enseignement primaire scolarisés dans les communes membres du groupement durant les jours scolaires, à midi, l’après-midi,
 et selon les besoins le matin.(3)
-
-2 Les activités parascolaires de l’après-midi sont destinées aux élèves de l’école enfantine et des trois premiers degrés de l’école primaire, dont les parents désirent qu’ils soient
-encadrés après les heures de classe. Elles sont ouvertes chaque après-midi d’école jusqu’à 17 h 30, avec prolongement à 18 h en cas de nécessité, dans tous les bâtiments dans
-lesquels le nombre des demandes d’inscription le justifie.
+2 Les activités parascolaires de l’après-midi sont destinées aux élèves des 5 premières années de l’école primaire au moins, dont les parents désirent qu’ils soient encadrés après les
+heures de classe. Elles sont ouvertes chaque après-midi d’école jusqu’à 17 h 30, avec prolongement à 18 h en cas de nécessité, dans tous les bâtiments dans lesquels le nombre des
+demandes d’inscription le justifie.(21)
 3 Les activités parascolaires ont lieu si possible dans des locaux réservés spécialement à cet usage, à défaut dans des ateliers et, le cas échéant, dans des classes.
 4 Le corps enseignant collabore au bon fonctionnement de ces activités. Il intervient auprès des parents des enfants pour lesquels la fréquentation de l’une ou l’autre de ces activités est
 jugée indispensable.
@@ -124,11 +110,12 @@ Dans certaines écoles, des organismes privés ou municipaux peuvent ouvrir, ave
 inscrits ont la possibilité de prendre le repas de midi. Une participation financière est demandée aux parents.
 
 Chapitre III Rôle des différentes structures de l’enseignement primaire
+
 Art. 9 Attributions du directeur général
-1 Le directeur général assume la direction pédagogique et administrative de cet ordre d’enseignement. Il veille à l’observation des dispositions légales sur l’instruction obligatoire. Il est
+1 Le directeur général assume la direction pédagogique et administrative de ce degré d’enseignement. Il veille à l’observation des dispositions légales sur l’instruction obligatoire. Il est
 responsable du recrutement et du perfectionnement du corps enseignant. Il encourage la réflexion, transmet l’information, organise la consultation. Il prend les décisions nécessaires et
-en assure la mise en application.(3)
-2 Il collabore avec la direction du service médico-pédagogique pour toutes les questions concernant l’enseignement spécialisé.
+en assure la mise en application.(21)
+2 Il collabore avec la direction générale de l’office médico-pédagogique pour toutes les questions concernant l’enseignement spécialisé. (21)
 Attributions des directeurs à la direction générale
 
 3 Le directeur général peut déléguer aux directeurs des tâches telles que :
@@ -154,59 +141,53 @@ e) de la gestion des relations, de la collaboration et de la communication inter
 réservées les exigences particulières des écoles privées à vocation internationale qui dispensent un ou plusieurs programmes nationaux ou internationaux compatibles avec un
 enseignement de base au sens de l’article 62 de la Constitution fédérale, du 18 avril 1999.(13)
 5 Ses attributions sont précisées dans un cahier des charges.
-Art. 11 Attributions du corps enseignant
-1 Sous la responsabilité de la directrice ou du directeur d'établissement scolaire, les membres du corps enseignant participent au fonctionnement de leur école. Des séances d’école
-regroupant tous les enseignants intervenant dans l’école sont régulièrement organisées. Diverses tâches communes internes à l’école sont réparties entre les membres du corps
-enseignant. (12)
-2 En division spécialisée, le corps enseignant a les mêmes attributions. Il collabore avec les éducateurs, les collaborateurs d’enseignement en langue des signes et tous les
-intervenants médico-pédagogiques.
+Art. 11(21) Attributions du corps enseignant
+1 Sous la responsabilité de la directrice ou du directeur d'établissement scolaire, les membres du corps enseignant participent au fonctionnement de leur école. Des séances collectives
+d’école regroupant les enseignants sont régulièrement organisées. Diverses tâches communes internes à l’école sont réparties entre les membres du corps enseignant.
+2 Le corps enseignant collabore régulièrement avec les enseignants spécialisés, les éducateurs, les collaborateurs et tous les intervenants de l’office médico-pédagogique.
 Attributions de l’enseignant titulaire de classe
 
-3 L’enseignant titulaire de classe est responsable de l’enseignement général dispensé aux élèves de sa classe. Il applique le plan d’études et les directives émanant du département de
-l’instruction publique, de la culture et du sport(16) (ci-après : département). Il favorise le développement du dialogue, de la tolérance, de l’ouverture d’esprit et du respect d’autrui entre
-tous ses élèves. Il entretient des relations suivies avec les parents de ses élèves et collabore régulièrement avec toutes les personnes intervenant auprès de ses élèves. Il participe aux
-séances d’école.
-Attributions de l’enseignant non titulaire de classe
+3 L’enseignant titulaire de classe est responsable de l’enseignement général dispensé aux élèves de sa classe. Il applique le plan d’études romand et les directives émanant du
+département de l’instruction publique, de la culture et du sport (ci-après : département). Il favorise le développement du dialogue, de la tolérance, de l’ouverture d’esprit et du respect
+d’autrui entre tous ses élèves. Il entretient des relations suivies avec les parents de ses élèves et collabore régulièrement avec toutes les personnes intervenant auprès de ses élèves. Il
+participe aux séances d’école.
+Attributions de l’enseignant chargé du soutien pédagogique
 
-4 L’activité de l’enseignant non titulaire de classe s’inscrit dans le cadre du fonctionnement d’une école afin de répondre aux besoins spécifiques des enfants dans la perspective de
-tendre à corriger les inégalités de chance de réussite et de favoriser tout type d’intégration. En interaction avec les enseignants concernés, il contribue à la réalisation des objectifs d’un
-projet d’école et à la liaison interclasses. Il est chargé de l’instruction des élèves qui lui sont confiés et de la part éducative qui s’y rapporte. Il accomplit cette tâche en collaboration avec
-les titulaires, les divers intervenants de l’école, l’autorité scolaire et les parents.
+4 L’activité de l’enseignant chargé du soutien pédagogique s’inscrit dans le cadre du fonctionnement d’une école afin de répondre aux besoins spécifiques des enfants dans la
+perspective de tendre à corriger les inégalités de chance de réussite et de favoriser tout type d’intégration. En interaction avec les enseignants concernés, il contribue à la réalisation
+des objectifs du projet d’établissement et à la liaison interclasses. Il est chargé de l’instruction des élèves qui lui sont confiés et de la part éducative qui s’y rapporte. Il accomplit cette
+tâche en collaboration avec les titulaires, les divers intervenants de l’école, l’autorité scolaire et les parents.
 Attributions du maître spécialiste
 
-5 Le maître spécialiste est responsable de l’enseignement d’une discipline. Il assure la gestion pédagogique et administrative des groupes d’élèves dont il a la charge en collaboration
-avec les titulaires, les divers intervenants de l’école, l’autorité scolaire et les parents. Il apporte aux enseignants généralistes un appui didactique.
-Art. 12 Attributions du chef ou du responsable de service
-1 Le chef ou le responsable de service organise et contrôle l'exécution des tâches fixées par la direction générale de l'enseignement primaire. Il coordonne l'activité de ses
-collaborateurs. Il collabore avec les directrices et directeurs d'établissement scolaire, le corps enseignant des écoles ou institutions, et les autres services.(12)
-2 Il assume, ainsi que ses collaborateurs, des tâches de formation continue du corps enseignant.
-3 Il participe à la formation des futurs enseignants. (3)
-4 Les responsables des disciplines spéciales assurent la formation pédagogique des maîtres spécialistes, organisent, animent et contrôlent leur activité.
+5 Le maître spécialiste est responsable de l’enseignement d’une discipline. Il assure la gestion pédagogique et administrative des groupes d’élèves et des classes dont il a la charge en
+collaboration avec les titulaires, les divers intervenants de l’école, l’autorité scolaire et les parents. Il apporte aux enseignants généralistes un appui didactique.
+Art. 12(21) Attributions du coordinateur pédagogique
+1 Le coordinateur pédagogique intervient sur mandat dans les établissements pour :
+a) accompagner le changement;
+b) développer la diversité des approches pédagogiques;
+c) relayer les normes institutionnelles;
+d) aider à l’application du plan d’études romand et à l’utilisation des moyens d’enseignement.
+2 Il contribue à l’identification des besoins et facilite la mise en place des dispositifs de formation.
 
 Chapitre IV Droits et devoirs du corps enseignant
 Art. 13(11) Statut et cahier des charges
 Les dispositions relatives aux droits et devoirs du corps enseignant figurent dans le règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne
 relevant pas des hautes écoles, du 12 juin 2002.
-Art. 14 Préparation professionnelle
-1 Sous la responsabilité de l’université de Genève, les enseignants des divisions élémentaire, moyenne et spécialisée, sont préparés à leur tâche par des études théoriques et
-pratiques selon les articles 134 et 134A de la loi sur l’instruction publique, du 6 novembre 1940.(3)
+Art. 14(21) Formation professionnelle initiale
+1 Sous la responsabilité de l’université de Genève, les enseignants du degré primaire sont formés par des études théoriques et pratiques selon les articles 134 et 134A de la loi sur
+l’instruction publique, du 6 novembre 1940.
 2 La formation des maîtres spécialistes est déterminée par le règlement concernant la formation des maîtresses et maîtres de disciplines spéciales de l’enseignement primaire, du 9
 février 1983.
-3 Les formateurs d’enseignants reçoivent un complément de formation fixé, de cas en cas, par la direction générale de l’enseignement primaire.
-4 Les éducateurs doivent être au bénéfice d’un diplôme professionnel reconnu.
-5 (3)
-6 Pour satisfaire aux exigences d’un accord intercantonal ou international, l’autorité compétente, désignée par le département, se détermine de cas en cas sur l’équivalence d’une autre
-préparation professionnelle.
+3 Pour satisfaire aux exigences d’un accord intercantonal ou international, l’autorité compétente, désignée par le département, se détermine de cas en cas sur l’équivalence d’une autre
+formation professionnelle.
 Art. 14A(4) Etudiants-stagiaires
 1 Les étudiants qui effectuent des stages ou qui participent à des temps de formation prévus dans le cursus universitaire, selon l’article 134A de la loi sur l’instruction publique, du 6
 novembre 1940, sont tenus de respecter le règlement des études de la section des sciences de l’éducation de la faculté de psychologie et des sciences de l’éducation de l’Université de
-
 Genève, en particulier dans son article 30. Ils sont tenus aux devoirs professionnels des enseignants, en particulier au secret de fonction.
 2 L’autorisation d’effectuer des stages ou de participer à des temps de formation dans les écoles primaires peut être retirée aux étudiants qui contreviennent à ces devoirs et principes
 ou qui ont un comportement incompatible avec la profession d’enseignant. Cette décision est prise conjointement par la direction générale de l’enseignement primaire et le doyen de la
 faculté de psychologie et des sciences de l’éducation.
-Art. 15 Permutation d’une division d’enseignement dans une autre
-Les conditions de permutation d’une division d’enseignement dans une autre sont fixées par des dispositions internes.
+[Art. 15] (21)
 Art. 16 Réintégration
 1 Les membres du corps enseignant qui étaient au bénéfice d’un arrêté de nomination ou, le cas échéant, d’un arrêté de stabilisation, et qui ont démissionné, peuvent être réintégrés
 dans leurs fonctions, dans la limite des postes disponibles.(8)
@@ -219,6 +200,7 @@ Art. 18 Participation du corps enseignant
 relative à l’instruction publique.
 2 Les membres de la direction générale de l'enseignement primaire et les représentants des associations professionnelles se réunissent régulièrement sous la présidence du directeur
 général de l'enseignement primaire. Le cas échéant, des experts peuvent être convoqués aux séances par chacune des parties.(12)
+
 3 Lorsque l’étude d’une question particulière requiert la mise sur pied d’une commission permanente ou temporaire, les associations professionnelles mandatent les représentants du
 corps enseignant.
 4 L'association représentative des maîtresses ou maîtres et la direction d'établissement scolaire s'informent et se consultent sur les questions qui les concernent. Les modalités de
@@ -234,9 +216,8 @@ programme général établi par le département.
 correspondant notamment à ses aptitudes. Ils s’efforcent en outre de placer les enfants dans des conditions les plus favorables à leur développement.
 3 A cet effet, ils sont tenus de collaborer avec l’école et, lorsque les circonstances l’exigent, avec les services de l’office de la jeunesse.
 4 Hors de l’école, les enfants sont notamment soumis au règlement sur la surveillance des mineurs, du 25 mai 1945.
-Art. 20(14) Présence obligatoire à l’école
-Les parents ne peuvent garder leurs enfants à la maison que s'ils y sont expressément autorisés par la directrice ou le directeur d'établissement scolaire. Ce principe est également
-applicable aux élèves admis en scolarité facultative, conformément à l'article 7A de la loi sur l'instruction publique, du 6 novembre 1940.
+Art. 20(21) Présence obligatoire à l’école
+Les parents ne peuvent garder leurs enfants à la maison que s'ils y sont expressément autorisés par la directrice ou le directeur d'établissement scolaire.
 Art. 20A(18) Eloignement momentané
 1 La direction de l'établissement scolaire peut éloigner un élève de l'établissement, momentanément et avec effet immédiat, pour une durée qui ne peut dépasser 1 semaine scolaire
 d'affilée, ni excéder 3 semaines au cours de la même année scolaire.
@@ -247,56 +228,60 @@ b) et/ou, au besoin, d'un accompagnement éducatif ou d'un soutien psychologique
 4 La direction de l'établissement peut demander la contribution des services de l'office de la jeunesse, de l'office médico-pédagogique ou d'autres institutions.
 
 Section 2 Inscriptions
-Art. 21 Inscriptions
-1 Les enfants qui ont atteint l’âge de 6 ans révolus avant le 1 er juillet doivent fréquenter l’école dès le début de l’année scolaire suivante, ou y être inscrits dans les 3 jours qui suivent
-leur arrivée à Genève.
+Art. 21(23) Inscriptions
+1 Les enfants qui ont atteint l’âge de 4 ans révolus au 31 juillet doivent fréquenter l’école dès le début de l’année scolaire suivante, ou y être inscrits dans les 3 jours qui suivent leur
+arrivée à Genève.
 2 Toutefois, les enfants qui sont de passage dans le canton ne peuvent être inscrits à l’école publique que si leur séjour dépasse la durée de 3 mois.
-3 Les enfants qui atteignent l’âge de 4 ans révolus avant le 1 er juillet peuvent être admis à l’école et inscrits aux dates fixées à cet effet.
-4 Les enfants qui intègrent l’école primaire en cours de scolarité obligatoire sont placés en principe dans le degré et le type de classe qui correspondent à leur âge et à leur préparation
-antérieure. Un examen et un temps d’essai peuvent leur être imposés.
-Art. 22 Dispense d’âge
-Des dispenses d’âge sont accordées, conformément au règlement relatif aux dispenses d’âge, du 12 juin 1974.
-Art. 23 Elèves domiciliés hors du canton
+3 Les enfants à besoins éducatifs particuliers ou handicapés sont inscrits à l'école conformément à l'article 8 du règlement sur l'intégration des enfants et des jeunes à besoins éducatifs
+particuliers ou handicapés, du 21 septembre 2011.
+Art. 21A(23) Inscriptions dans l'enseignement public en cours de scolarité obligatoire
+1 Les élèves qui intègrent l'école primaire publique en cours de scolarité obligatoire sont en principe placés dans l'année descolarité et le type de classe qui correspondent à leur âge.
+2 En cas de doute sur la capacité de l'élève à suivre l'enseignement, la direction de l'établissement concerné peut lui imposer un examen et un temps d'essai d'une durée maximum d'un
+trimestre. S'il apparaît que l'élève n'a pas acquis les objectifs d'apprentissage requis pour l'année de scolarité correspondant à sa classe d'âge, la direction de l'établissementconcerné
+inscrit l'élève dans l'année immédiatement inférieure à celle qu'il devrait suivre.
+Demande d'admission dans une année de scolarité supérieure à celle de la classe d'âge de l'élève
+
+3 Sous réserve de l'alinéa 5, la direction générale de l'enseignement primaire peut autoriser l'admission d'un enfant dans une année de scolarité supérieure à celle de sa classe d'âge,
+sur demande écrite et motivée des représentants légaux de l'enfant.
+4 L'autorisation est fondée sur :
+a) le bulletin scolaire de l'élève des années précédentes;
+b) le résultat des tests scolaires standardisés;
+c) si nécessaire, une évaluation psychologique complémentaire de l'élève.
+5 Il ne peut être dérogé à l'accomplissement de la première année primaire lorsqu'elle correspond à la classe d'âge de l'élève.
+Art. 22(23) Dispense d’âge
+Des dispenses d’âge sont accordées, conformément au règlement relatif aux dispenses d’âge, du 21 décembre 2011.
+Art. 23(21) Elèves domiciliés hors du canton
 1 Les enfants dont le répondant jouit du statut de frontalier, assujetti à Genève sur le revenu de l’activité rémunérée qu’il exerce de manière permanente dans le canton, ainsi que les
-enfants genevois et confédérés peuvent être admis dans l’enseignement public genevois dans la limite des places disponibles.
-Convention Vaud-Genève
+enfants genevois domiciliés hors canton peuvent être admis dans l’enseignement public genevois dans la limite des places disponibles.
+2 Les enfants non genevois domiciliés hors canton peuvent être scolarisés très exceptionnellement à Genève, selon les termes fixés par la convention intercantonale réglant la
+fréquentation d'une école située dans un autre canton que celui de domicile.
 
-2 Une convention signée entre les cantons de Vaud et de Genève dite « Convention Vaud-Genève » précise les conditions à remplir pour être admis dans l’enseignement public
-genevois.
-3 Par analogie, lorsque les parents n’habitent pas Genève et ne paient pas d’impôts dans ce canton, ils sont astreints à payer une taxe scolaire annuelle dont le montant est celui
-imposé aux parents d’élèves par la convention Vaud-Genève.
-
-Section 3 Désignation de l’école et de la classe à fréquenter
+Section 3(21) Affectation des élèves
 Art. 24 Désignation de l’école à fréquenter
 1 En principe, les enfants doivent fréquenter l’école de leur commune ou de leur quartier.
-2 Pour des motifs reconnus valables, le département peut autoriser des enfants à fréquenter les classes d’une autre commune voisine ou d’un autre quartier pour autant qu’une
-organisation rationnelle des classes le permette.
-3 Lorsque les élèves d’une commune ou d’un quartier sont en nombre insuffisant ou lorsqu’ils sont trop nombreux pour l’organisation rationnelle de l’enseignement, le département
-peut les inscrire dans une autre école.
-Art. 25 Enfants handicapés
-1 Les parents d’un enfant en âge de scolarité obligatoire, qui souffre d’une déficience ou d’une affection chronique, présentent une attestation médicale qui est transmise au médecin
-directeur du service de santé de la jeunesse.
-2 Celui-ci adresse à la direction du service médico-pédagogique les cas comportant une atteinte du système nerveux et de ses annexes.
-3 Les directions des deux services décident en collaboration avec la direction générale de l’enseignement primaire de l’admission de l’enfant ou non dans l’enseignement public et
-prennent toutes mesures nécessaires à cette intégration ou à l’admission dans d’autres structures appropriées.
-Art. 26 Classes prescrites – Enseignement spécialisé
-1 Lorsque la santé ou le développement de l’enfant le commande, le département, après examen approfondi de la situation, peut placer l’élève dans une autre classe ou une autre
-école.
-2 L'élève peut être placé dans une classe ou institution spécialisée selon les procédures internes établies entre le service médico-pédagogique et la direction générale de
-
-l'enseignement primaire.(12)
-3 Dans les cas cités aux alinéas 1 et 2, les parents doivent être préalablement entendus. S’ils ne peuvent admettre les décisions prises, ils renoncent de ce fait à faire instruire leurs
-enfants dans une école publique.
+2 Pour des motifs reconnus valables, les directions d'établissement peuvent autoriser des enfants à fréquenter l’école d’une autre commune voisine ou d’un autre quartier pour autant
+qu’une organisation rationnelle des classes le permette.(21)
+3 Lorsque les élèves d’une commune ou d’un quartier sont en nombre insuffisant ou lorsqu’ils sont trop nombreux pour l’organisation rationnelle de l’enseignement, les directions
+d’établissement peuvent les inscrire dans une autre école.(21)
+Art. 25(22) Classes prescrites
+1 Lorsque le bon déroulement de la scolarité de l'élève et/ou le bon fonctionnement de la classe ou de l'établissement le commande, la direction générale de l'enseignement primaire
+peut placer l'élève dans une autre classe ou un autre établissement scolaire.
+2 Les parents doivent être entendus au préalable.
+Art. 26(22) Elèves à besoins éducatifs particuliers ou handicapés
+1 Lorsque l'école pressent chez un élève un besoin susceptible de faire l’objet d’une mesure individuelle en pédagogie spécialisée, elle le signale aux représentants légaux et leur
+propose sa collaboration pour le dépôt d'une demande auprès du secrétariat à la pédagogie spécialisée.
+2 Les dispositions du règlement sur l'intégration des enfants et des jeunes à besoins éducatifs particuliers ou handicapés, du 21 septembre 2011, s'appliquent.
 
 Section 4 Absences, arrivées tardives
 Art. 27 Absences
-1 Dès leur admission en scolarité facultative ou obligatoire, les élèves sont autorisés à s’absenter en cas de maladie, d’accident, de deuil ou de force majeure.
-2 Une attestation du médecin traitant est exigée lorsque l’enfant relève d’une maladie contagieuse.
+1 Les élèves sont autorisés à s’absenter en cas de maladie, d’accident, de deuil ou de force majeure. (21)
+2 Lorsque l’enfant est absent en raison d’une maladie contagieuse, une attestation du médecin traitant est exigée. (21)
 3 Pour toute absence qui peut être prévue, les parents sont tenus d’adresser préalablement à la directrice ou au directeur d'établissement scolaire une demande de congé écrite et
 motivée, le cas échéant, avec une pièce justificative à l’appui.(12)
 4 En cas d'absence non motivée ou dont le motif n'est pas reconnu valable, une sanction peut être infligée, soit à l'enfant, soit à ses parents. L'amende infligée aux parents ne peut en
 aucun cas dépasser 10 000 F, conformément à l'article 1, lettre a, de la loi pénale genevoise, du 17 novembre 2006, et à l'article 106 du code pénal suisse.(14)
 Art. 28 Absences de courte durée
+
 1 En principe, aucun élève n’est autorisé à s’absenter de l’école ou à quitter sa classe avant l’heure réglementaire. Des dérogations sont admises pour des traitements médicaux ou des
 mesures de soutien.
 2 Sauf en cas de force majeure, notamment par suite d’accident ou de maladie, aucun enfant ne peut sortir ou être envoyé hors du périmètre de l’école pendant l’horaire scolaire.
@@ -308,11 +293,11 @@ Art. 30 Participations à des manifestations ou séjours
 2 Les personnes et groupements doivent adresser leur demande, écrite et motivée, au moins 15 jours à l’avance :
 a) à la directrice ou au directeur d'établissement scolaire, s'il s'agit d'un seul élève ou d'un groupe d'élèves de la même classe ou de la même école; (12)
 b) à la direction générale de l’enseignement primaire, s’il s’agit d’un groupe d’élèves répartis dans plusieurs écoles différentes;
-c) au chef ou à la cheffe du département, s’il s’agit d’un groupe d’élèves appartenant à plusieurs ordres d’enseignement.
+c) à la conseillère ou au conseiller d’Etat chargé du département, s’il s’agit d’un groupe d’élèves appartenant à plusieurs degrés d'enseignement. (21)
 Art. 31 Absence pour motifs religieux
 Le département peut accorder des congés pour des motifs religieux.
 Art. 32 Dispenses de certaines leçons
-1 Pour des motifs reconnus valables, le département peut accorder des dispenses de certaines leçons.
+1 Pour des motifs reconnus valables, la direction d’établissement peut accorder des dispenses de certaines leçons. (21)
 2 Le département peut exiger des attestations médicales et, le cas échéant, le service de santé de la jeunesse (15) peut ordonner des examens complémentaires.
 
 Section 5 Assurances et réparation de dommages causés par les enfants
@@ -327,10 +312,10 @@ ou dérobent des objets appartenant à d’autres enfants ou adultes.
 
 Section 6 Fournitures scolaires et moyens d’enseignement
 Art. 35 Matériel scolaire
-1 Le matériel scolaire et les moyens d’enseignement sont remis gratuitement dans les classes des divisions élémentaire, moyenne et spécialisée.
+1 Le matériel scolaire et les moyens d’enseignement sont remis gratuitement dans les classes primaires. (21)
 2 Toutefois, les parents sont tenus :
 a) d’exiger de leurs enfants le respect du matériel reçu;
-b) de fournir à leurs enfants les chaussures et vêtements nécessaires aux leçons de rythmique et de gymnastique;
+b) de fournir à leurs enfants les chaussures et vêtements nécessaires aux leçons de rythmique et d’éducation physique; (21)
 c) de remplacer ou de payer les objets détériorés ou perdus par leurs enfants.
 3 Les enfants peuvent être sollicités d’apporter volontairement en classe du matériel destiné à des travaux spéciaux ou de contribuer aux frais de ces travaux. Une finance d’entrée peut
 être demandée pour un spectacle ou un concert.
@@ -366,7 +351,6 @@ et la vie de l’école publique genevoise. Réciproquement, l’association fa�
 
 Section 8(18) Discipline et sanctions
 Art. 38(18) Discipline
-
 1 L'élève qui, dans le cadre scolaire ou lors d'activités organisées par ou placées sous la responsabilité de l'établissement, enfreint les lois ou les règlements ou ne se conforme pas
 aux instructions des membres du personnel de l'établissement ou d'une autorité scolaire, soit intentionnellement, soit par négligence, commet une faute disciplinaire.
 2 Une tenue vestimentaire correcte et adaptée au lieu scolaire est exigée des élèves.
@@ -381,6 +365,7 @@ a) la notification écrite aux parents ou aux représentants légaux de la trans
 b) la demande à l'élève de réparer sa faute dans la mesure du possible et le cas échéant de présenter ses excuses orales ou écrites;
 c) la rédaction par l'élève d'un travail de réflexion;
 d) l'entretien avec l'élève et ses parents ou ses représentants légaux, suivi le cas échéant d'une confirmation écrite et d'une mise en garde de l'élève;
+
 e) l'exclusion de l'élève de la classe pour 2 heures au plus, accompagnée d'une prise en charge complète dans une autre classe de l'établissement scolaire.
 2 Les interventions pédagogiques peuvent être cumulées entre elles.
 3 Les interventions pédagogiques, même cumulées, ne sont pas sujettes à recours.
@@ -405,7 +390,7 @@ b) et/ou, au besoin, d'un accompagnement éducatif ou d’un soutien psychologiq
 Chapitre VI Evaluation scolaire
 Section 1(10) Principes
 Art. 39(10) Evaluation
-1 Les apprentissages de l’élève dans les disciplines et la vie scolaire sont évalués régulièrement en référence au plan d’études annuel.
+1 Les apprentissages de l’élève dans les disciplines et la vie scolaire sont évalués régulièrement en référence au plan d’études romand. (21)
 2 L’évaluation de l’élève vise à :
 a) assurer l’enseignement dans le but de permettre à chaque élève d’atteindre le niveau d'acquisition des connaissances et des compétences requis;
 b) dresser des bilans des connaissances et des compétences acquises.
@@ -418,31 +403,33 @@ Art. 40(10) Différenciation pédagogique, mesures d’accompagnement et d’app
 Pour permettre aux élèves d’acquérir les connaissances et les compétences requises, l’enseignement primaire s’appuie sur des mesures de différenciation pédagogique,
 d’accompagnement et d’appui aux élèves.
 
-Section 2(10) Apprentissages dans les disciplines
+Section 2(21) Apprentissages dans les domaines et les disciplines
 Art. 41(10) Modalités d'évaluation au cycle élémentaire
 1 L'enseignante ou l'enseignant titulaire de classe, en accord avec ses collègues intervenant auprès de l'élève, évalue la progression de celui-ci dans l'acquisition des connaissances et
 des compétences requises.
-2 Dès le 3 e trimestre de la 2 e classe enfantine, elle ou il évalue cette progression chaque trimestre selon les appréciations suivantes :
+2 Dès le 3 e trimestre de la 1 re année primaire et jusqu’au 2 e trimestre de la 2 e année primaire, elle ou il évalue chaque trimestre la progression de l’élève dans les domaines
+disciplinaires et communique celle-ci aux parents. (21)
+3 Dès le 3 e trimestre de la 2 e année primaire, la progression de l’élève dans les domaines disciplinaires est évaluée selon les appréciations suivantes :
 a) très satisfaisante;
 b) satisfaisante;
-c) peu satisfaisante.
+c) peu satisfaisante.(21)
 Disciplines évaluées
 
-3 Dès la 1 re année primaire les disciplines suivantes font l'objet de l'évaluation de la progression de l'élève : français, mathématiques, auxquelles s'ajoutent, dès le 2 e trimestre :
-écriture-graphisme, environnement, éducation artistique et éducation physique.
+4 Dès la 3 e année primaire les disciplines suivantes font l'objet de l'évaluation de la progression de l'élève : français, mathématiques, auxquelles s'ajoutent, dès le 2 e trimestre :
+écriture-graphisme, sciences de la nature, sciences humaines et sociales, activités créatrices et manuelles et arts visuels, musique, ainsi que l’éducation physique.(21)
 Bilan certificatif
 
-4 Au terme de la dernière année du cycle élémentaire, l'enseignante ou l'enseignant, en accord avec ses collègues intervenant auprès de l'élève, établit un bilan certificatif indiquant si
+5 Au terme de la dernière année du cycle élémentaire, l'enseignante ou l'enseignant, en accord avec ses collègues intervenant auprès de l'élève, établit un bilan certificatif indiquant si
 l'élève :
 a) a atteint avec aisance les connaissances et compétences requises;
 b) a atteint les connaissances et compétences requises;
 c) a presque atteint les connaissances et compétences requises;
-d) n'a pas atteint les connaissances et compétences requises.
-5 Le bilan certificatif indique également les résultats aux épreuves cantonales.
+d) n'a pas atteint les connaissances et compétences requises. (21)
+6 Le bilan certificatif indique également les résultats aux épreuves cantonales. (21)
 Art. 42(10) Modalités d’évaluation au cycle moyen
-1 Dès la 3 e année primaire, l'évaluation des travaux de l'élève, les évaluations trimestrielles de ses apprentissages ainsi que le bilan certificatif de fin d'année font l'objet de notes allant
-de 6 (maximum) à 1 (minimum) pour lesdisciplines notées et de commentaires pour les autres.
-2 La note indique le niveau d'acquisition des connaissances et des compétences définies dans le plan d'études.
+1 Dès la 5 e année primaire, l'évaluation des travaux de l'élève, les évaluations trimestrielles de ses apprentissages ainsi que le bilan certificatif de fin d'année font l'objet de notes allant
+de 6 (maximum) à 1 (minimum) pour les disciplines notées et d’appréciations pour les autres.(21)
+2 La note indique le niveau d'acquisition des connaissances et des compétences définies dans le plan d'études romand. (21)
 3 Le niveau d'acquisition des connaissances et des compétences requis est communiqué au moyen de l'échelle de notes suivante :
 Atteint avec grande aisance : 6
 Atteint avec aisance :
@@ -472,110 +459,116 @@ La note de 4 correspond au niveau d'acquisition requis pour être promu.
 7 Il n'y a pas de moyenne générale.
 Disciplines notées
 
-8 En 3 e et 4 e année primaire, les disciplines suivantes font l'objet de notes durant le trimestre : français I (communication), français II (grammaire, conjugaison, vocabulaire,
-orthographe) et mathématiques, auxquelles s'ajoute l'allemand, dès la 4e année primaire.
-9 En 5 e et 6 e année primaire, les disciplines suivantes font l'objet de notes durant le trimestre : français I et II, allemand, mathématiques et sciences de la nature , auxquelles s'ajoutent
-les sciences humaines en 6 e année primaire.
-10 Les autres disciplines font l'objet de commentaires une fois par année, en lien avec les connaissances et compétences requises.
+8 Dès la 5 e année primaire, les disciplines suivantes font l'objet de notes durant le trimestre : français I (production orale et écrite, lecture et compréhension orale), français II
+
+(grammaire, conjugaison, vocabulaire, orthographe) et mathématiques, auxquelles s'ajoutent l'allemand, dès la 6e année primaire, puis les sciences de la nature dès la 7 e année
+primaire et enfin les sciences humaines et sociales dès la 8e année primaire. (21)
+9 Les autres disciplines font l'objet d’appréciationsune fois par année, en lien avec les connaissances et compétences requises. (21)
 Bilan certificatif annuel
 
-11 Le bilan certificatif annuel indique la moyenne annuelle de l'élève dans chacune des disciplines notées, les commentaires dans les autres disciplines, et les résultats aux épreuves
-cantonales.
-Art. 43(10) Epreuves cantonales
-Des épreuves cantonales sont organisées par le département à la fin de la 2 e année, de la 4 e année et de la 6 e année primaire. Ces épreuves cantonales portent au moins sur les
-disciplines suivantes : français I et II et mathématiques, auxquelles s'ajoute l'allemand en 6e primaire.
+10 Le bilan certificatif annuel indique la moyenne annuelle de l'élève dans chacune des disciplines notées, les appréciationsdans les autres disciplines, et les résultats aux épreuves
+cantonales.(21)
+Art. 43(21) Epreuves cantonales
+Des épreuves cantonales sont organisées par le département à la fin de la 4 e année, de la 6 e année et de la 8 e année primaire. Ces épreuves cantonales portent au moins sur les
+disciplines suivantes : français I et II et mathématiques, auxquelles s'ajoute l'allemand en 6e et en 8 e primaire.
 
 Section 3(10) Apprentissages dans la vie scolaire
-Art. 44(10) Modalités d'évaluation
-Au cycle élémentaire, dès le 3 e trimestre de la 2 e classe enfantine, et au cycle moyen, l'évaluation des apprentissages dans la vie scolaire fait l'objet d'appréciations exprimées selon
-les termes de l'article 41, alinéa 2. Elle repose sur les composantes suivantes :
+Art. 44(21) Modalités d'évaluation
+Au cycle élémentaire, dès le 2 e trimestre de la 1 re année primaire, et au cycle moyen, l'évaluation des apprentissages dans la vie scolaire fait l'objet d'appréciations exprimées selon
+les termes de l'article 41, alinéa 3. Elle repose sur les composantes suivantes :
 a) la prise en charge par l'élève de son travail personnel;
 b) la qualité des relations avec les autres élèves et les adultes;
-c) la collaboration avec ses camarades;
-d) le respect des règles de vie commune.
+c) le respect des règles de vie commune;
+d) et, dès la 3 e année primaire, la collaboration avec ses camarades.
 
 Section 4(10) Regroupements et institutions spécialisés
 Art. 45(10) Modalités d'évaluation des apprentissages dans les disciplines et dans la vie scolaire
 Dans les regroupements et institutions spécialisés, l'évaluation est adaptée aux caractéristiques de l'élève.
 
-Section 5(10) Livret scolaire
+Section 5(21) Bulletin scolaire
 Art. 46(10) Généralités
-1 Le livret scolaire est le document officiel de communication aux parents de l'évaluation scolaire de l'élève (apprentissages dans les disciplines et dans la vie scolaire). Il renseigne en
-outre sur les modalités d'évaluation en vigueur, sur les conditions de passage d'une année à l'autre, ainsi que sur les conditions de passage au cycle d'orientation.
+1 Le bulletin scolaire est le document officiel de communication aux parents de l'évaluation scolaire de l'élève (apprentissages dans les disciplines et dans la vie scolaire). Il renseigne
+en outre sur les modalités d'évaluation en vigueur, sur les conditions d'admission d'une année à l'autre, ainsi que sur les conditions d'admission au cycle d'orientation.(21)
 2 L'enseignante ou l'enseignant titulaire de classe rédige ses commentaires de façon à renseigner les parents et à encourager l'élève.
-Art. 47(10) Cycle élémentaire
-1 Durant les deux classes enfantines, le livret scolaire atteste les 3 réunions d'information annuelles destinées aux parents.
-2 Dès le 3 e trimestre de la 2 e classe enfantine, l'enseignante ou l'enseignant titulaire de classe y inscrit chaque trimestre la progression de l'élève dans l'acquisition des connaissances
-et des compétences requises dans chaque discipline ainsi que la progression de ses apprentissages dans la vie scolaire.
-3 Le livret scolaire atteste en outre les relations entretenues avec les parents selon l'article 37, alinéa 2.
-4 Au terme de la dernière année du cycle élémentaire, l'enseignante ou l'enseignant y inscrit le bilan certificatif annuel. Le cas échéant, elle ou il mentionne le passage par tolérance au
-cycle moyen, la décision de redoublement ou la décision de passage par dérogation ainsi que les mesures d'accompagnement prises.
+Art. 47(21) Cycle élémentaire
+1 Durant les 2 premières années primaires, le bulletin scolaire atteste les 3 réunions d'information annuelles destinées aux parents et les informe de la progression de l'élève dans ses
+apprentissages dans la vie scolaire et dans les domaines disciplinaires.
+2 Dès le 3 e trimestre de la 2 e année primaire, l'enseignante ou l'enseignant titulaire de classe y inscrit chaque trimestre la progression de l'élève dans l'acquisition des connaissances
+et des compétences requises dans chaque domaine disciplinaire ainsi que la progression de ses apprentissages dans la vie scolaire.
+3 Le bulletin scolaire atteste en outre les relations entretenues avec les parents selon l'article 37, alinéa 2.
+4 Au terme de la dernière année du cycle élémentaire, l'enseignante ou l'enseignant y inscrit le bilan certificatif annuel. Elle ou il mentionne la promotion, la promotion par tolérance, la
+non-promotion avec admission par dérogation, la non-promotion avec redoublement. Les promotions par tolérance et les admissions par dérogation sont obligatoirement assorties de
+mesures d'accompagnement.
 Art. 48(10) Cycle moyen
-1 De la 3 e année primaire à la 6 e année primaire, l'enseignante ou l'enseignant titulaire de classe inscrit chaque trimestre dans le livret scolaire les notes des évaluations trimestrielles
-de l'élève ainsi que sa progression dans les apprentissages de la vie scolaire. Le livret atteste en outre les relations entretenues avec les parents selon l'article 37, alinéa 2.
+1 De la 5 e à la 8 e année primaire, l'enseignante ou l'enseignant titulaire de classe inscrit chaque trimestre dans le bulletin scolaire les notes des évaluations trimestrielles de l'élève
+ainsi que sa progression dans les apprentissages dans la vie scolaire. Le bulletin scolaire atteste en outre les relations entretenues avec les parents selon l'article 37, alinéa 2. (21)
 2 Au terme de chaque année, l'enseignante ou l'enseignant y inscrit le bilan certificatif annuel.
-3 Le cas échéant, elle ou il mentionne le passage par tolérance au degré suivant, la décision de redoublement ou la décision de passage par dérogation ainsi que les mesures
-d'accompagnement prises.
-Art. 49(10) Remise du livret et signature de la répondante légale ou du répondant légal
-1 Le livret scolaire est remis, dans la mesure du possible, en main propre à la répondante légale ou au répondant légal de l'élève à la fin de chaque trimestre; il doit être rendu sans
+3 Elle ou il mentionne la promotion, la promotion par tolérance, la non-promotion avec admission par dérogation, la non-promotion avec redoublement. Les promotions par tolérance et
+les admissions par dérogation sont obligatoirement assorties de mesures d'accompagnement.(21)
+Art. 49(21) Remise du bulletin scolaire et signature de la répondante légale ou du répondant légal
+1 Le bulletinscolaire est remis, dans la mesure du possible, en main propre à la répondante légale ou au répondant légal de l'élève à la fin de chaque trimestre; il doit être rendu sans
 retard à l'enseignante ou à l'enseignant, visé par la répondante légale ou le répondant légal.
-2 Il est interdit à la répondante légale ou au répondant légal d’inscrire des observations dans ce livret et d’apporter une quelconque modification aux indications qui y figurent.
+2 Il est interdit à la répondante légale ou au répondant légal d’inscrire des observations dans ce bulletin et d’apporter une quelconque modification aux indications qui y figurent.
 
-Section 6(10) Promotion, passage par tolérance ou dérogation, redoublement
-Art. 50(10) Du cycle élémentaire au cycle moyen
-1 A la fin du cycle élémentaire, les élèves ayant atteint le niveau de connaissances et de compétences requis en français et en mathématiques sont promus en 3 e année primaire.
-2 Lorsque l'élève a presque atteint ce niveau dans l'une de ces disciplines, il passe par tolérance en 3 e année primaire. Ce passage est obligatoirement assorti de mesures
+Section 6(21) Promotion, promotion par tolérance, admission par dérogation, redoublement
+Art. 50(21) De la 3 e à la 4 e année primaire et de la 4 e à la 5 e année primaire
+1 A la fin de la 3 e année primaire, les élèves qui ont une appréciation de progression « peu satisfaisante » en français et/ou en mathématiques sont admis dans l'année suivante avec
+des mesures d'accompagnement. Sur la base du bilan pédagogique de l'enseignante ou l'enseignant, de la consultation des parents et d'une évaluation pédagogique complémentaire,
+une décision de redoublement peut être prononcée par la directrice ou le directeur.
+2 A la fin du cycle élémentaire, les élèves ayant atteint le niveau des connaissances et des compétences requis en français et en mathématiques sont promus en 5 e année primaire.
+3 Lorsque l'élève a presque atteint ce niveau dans l'une de ces disciplines, il est promu par tolérance en 5 e année primaire. Cette promotion est obligatoirement assortie de mesures
 d'accompagnement. Ces mesures sont prises par la directrice ou le directeur d'établissement scolaire, en accord avec les enseignantes et les enseignants intervenant auprès de
-l'élève, après consultation des parents. Mention est faite dans le livret scolaire du passage par tolérance avec mesures d'accompagnement. (12)
-3 Lorsque l'élève n'a pas atteint le niveau des connaissances et des compétences requis dans l'une de ces disciplines, la directrice ou le directeur d'établissement scolaire décide,
-après consultation des enseignantes et des enseignants intervenant auprès de l'élève et des parents, de son redoublement en 2e année primaire selon l'article 52 ou de son passage
-par dérogation en 3 e année primaire. Ce passage est obligatoirement assorti de mesures d'accompagnement, prises selon les modalités précisées à l'alinéa 2. Mention est faite dans le
-livret scolaire de la décision de redoublement ou de la décision de passage par dérogation avec mesures d'accompagnement.(12)
-Art. 51(10) D’un degré à l'autre, de la 3 e année primaire à la 5 e année primaire
-1 De la 3 e à la 5 e année primaire, les élèves ayant obtenu au moins 4,0 de moyenne annuelle dans les disciplines évaluées certificativement sont promus au degré suivant.
-2 Lorsque l'élève n'a pas obtenu 4,0, mais au moins 3,0 de moyenne annuelle dans une ou plusieurs des disciplines évaluées certificativement, il passe par tolérance au degré suivant.
-Son passage estobligatoirement assorti de mesures d'accompagnement. Ces mesures sont prises par la directrice ou le directeur d'établissement scolaire, en accord avec les
-enseignantes et les enseignants intervenant auprès de l'élève et après consultation des parents. Mention est faite dans le livret scolaire du passage par tolérance avec mesures
-d'accompagnement. (12)
+l'élève, après consultation des parents. Mention est faite dans le bulletin scolaire de la promotion par tolérance avec mesures d'accompagnement.
+4 Lorsque l'élève n'a pas atteint le niveau des connaissances et des compétences requis dans l'une de ces disciplines, la directrice ou le directeur d'établissement scolaire décide,
+après consultation des enseignantes et des enseignants intervenant auprès de l'élève et des parents, de son redoublement en 4e année primaire selon l'article 52 ou de son admission
+par dérogation en 5 e année primaire. Cette admission est obligatoirement assortie de mesures d'accompagnement, prises selon les modalités précisées à l'alinéa 3. Mention est faite
+dans le bulletin scolaire de la décision de redoublement ou de la décision d’admission par dérogation avec mesures d'accompagnement.
+Art. 51(21) D’une année scolaire à l'autre, de la 5 e à la 8 e année primaire
+1 A la fin de la 5 e , de la 6 e et de la 7 e année primaire, les élèves ayant obtenu au moins 4,0 de moyenne annuelle dans les disciplines évaluées certificativement sont promus à
+l’année suivante.
+2 Lorsque l'élève n'a pas obtenu 4,0, mais au moins 3,0 de moyenne annuelle dans une ou plusieurs des disciplines évaluées certificativement, il est promu par tolérance à l’année
+suivante. Sa promotion estobligatoirement assortie de mesures d'accompagnement. Ces mesures sont prises par la directrice ou le directeur d'établissement scolaire, en accord avec
+les enseignantes et les enseignants intervenant auprès de l'élève et après consultation des parents. Mention est faite dans le bulletin scolaire de la promotion par tolérance avec
+mesures d'accompagnement.
 3 Lorsque l'élève n'a pas obtenu 3,0 de moyenne annuelle dans l'une des disciplines évaluées certificativement, la directrice ou le directeur d'établissement scolaire décide, après
-consultation des enseignantes et des enseignants intervenant auprès de l'élève et des parents, de son redoublement ou de son passage par dérogation au degré suivant. Ce passage
-estobligatoirement assorti de mesures d'accompagnement, prises selon les modalités précisées à l'alinéa 2. Mention est faite dans le livret scolaire de la décision de redoublement ou
-de la décision de passage par dérogation avec mesures d'accompagnement.(12)
+consultation des enseignantes et des enseignants intervenant auprès de l'élève et des parents, de son redoublement selon l’article 52 ou de son admission par dérogation à l’année
+suivante. Cette admission estobligatoirement assortie de mesures d'accompagnement, prises selon les modalités précisées à l'alinéa 2. Mention est faite dans le bulletin scolaire de la
+décision de redoublement ou de la décision d’admission par dérogation avec mesures d'accompagnement.
 Art. 52(10) Redoublement
-
 1 Un redoublement d'une année durant l'école primaire peut être décidé à titre exceptionnel. En règle générale, il ne peut cependant intervenir qu'une seule fois pendant la scolarité
 primaire de l'élève. En cas de nouvelle insuffisance en fin d'année, des mesures particulières doivent alors être mises en place.
 2 La décision de redoublement d'une année est prononcée par la directrice ou le directeur d'établissement scolaire. (12) Elle est fondée sur :
-a) le bilan certificatif de fin d'année;
-b) le résultat aux épreuves cantonales;
+a) le bilan certificatif de fin d'année, pour les élèves de la 4 e à la 8 e année primaire; (21)
+b) le résultat aux épreuves cantonales pour les élèves de 4 e , 6 e et 8 e primaire; (21)
 c) le bilan pédagogique de l'enseignante ou de l'enseignant titulaire de classe, incluant le dossier d'évaluation, et assorti de son préavis ainsi que celui de l'équipe enseignante;
 d) l'issue de la consultation des parents;
 e) si nécessaire, une évaluation pédagogique complémentaire de l'élève concerné. (12)
+
 3 Le programme et les conditions d'apprentissage pendant le redoublement sont définis en référence aux objectifs et en fonction des besoins de l'élève et de son développement.
 Art. 53(10) Passage au cycle d'orientation
-1 L'élève qui a obtenu une note au moins égale à 3,0 de moyenne annuelle dans les disciplines français I (communication), français II (grammaire, vocabulaire, conjugaison,
-orthographe) et mathématiques passe au cycle d'orientation. Il est admis dans l'un des 3 regroupements dont il remplit les conditions définies par le règlement du cycle d'orientation, du
-9 juin 2010. (17)
+1 L'élève qui a obtenu une note au moins égale à 3,0 de moyenne annuelle dans les disciplines français I (production orale et écrite, lecture et compréhension orale), français II
+(grammaire, vocabulaire, conjugaison, orthographe) et mathématiques passe au cycle d'orientation. Il est admis dans l'un des 3 regroupements dont il remplit les conditions définies par
+le règlement du cycle d'orientation, du 9 juin 2010.(21)
 2 Lorsque l'élève n'a pas obtenu la note 3,0 de moyenne annuelle dans l'une de ces disciplines, la directrice ou le directeur d'établissement scolaire décide, après consultation des
-enseignantes et des enseignants et des parents, d'un redoublement ou non de la 6 e année primaire. Si la décision ne donne pas lieu à un redoublement, l'orientation de l'élève est faite
-de cas en cas en concertation avec le cycle d'orientation et les écoles pré-professionnelles.(12)
+enseignantes et des enseignants et des parents, d'un redoublement ou non de la 8 e année primaire. Si la décision ne donne pas lieu à un redoublement, l'orientation de l'élève est faite
+de cas en cas en concertation avec le cycle d'orientation et les écoles pré-professionnelles.(21)
 3 L'orientation de l'élève, admis ou admis par dérogation au cycle d'orientation, est de la responsabilité de ce dernier.
 Art. 54(17) Admission au cycle d'orientation
 Pour le surplus, l'admission au cycle d'orientation de l'enseignement secondaire est déterminée par les règlements du cycle d'orientation.
-Art. 55(10) Livret de scolarité
+Art. 55(10) Livret de scolarité obligatoire (21)
 1 L'enseignant tient à jour le livret de scolarité obligatoire, établi pour tout enfant scolarisé.
 2 L'état civil de l'enfant, ses changements de domicile, ses mutations au cours de la scolarité, ses notes annuelles de travail sont inscrites dans ce livret.
 3 Le livret contient en outre un bulletin de promotion au cycle d'orientation et une attestation de fin de scolarité obligatoire.
 4 Ce livret, qui tient lieu de pièce justificative de l'instruction reçue et qui doit être présenté lors de l'inscription dans une autre école ou de l'entrée en apprentissage, est un document
 important. Il doit être conservé soigneusement.
-Art. 56(10) Fête des promotions
-1 L’année scolaire se termine par la fête des promotions. Celle-ci a lieu dans la semaine qui précède les vacances d’été, au plus tôt le mercredi.
+Art. 56(10) Calendrier scolaire et fête des promotions (21)
+1 Le calendrier scolaire est fixé par le département. La fête des promotions a lieu dans la semaine qui précède les vacances scolaires d'été, au plus tôt le jeudi, sous réserve de l’article
+72, lettre i. (21)
 2 La présence des enseignants et des élèves aux manifestations organisées par l’autorité communale à l’occasion de cette fête est obligatoire.
 
 Section 7(18) Travaux à domicile et sécurité
 Art. 57(10) Travaux à domicile
-1 En règle générale, pour les degrés 4P, 5P et 6P, l'enseignant donne des travaux à faire à domicile. Toutefois, il peut modifier cette pratique en renseignant précisément les parents de
-ses élèves et avec l'accord de la directrice ou du directeur d'établissement scolaire. Des dispositions internes en précisent les modalités d'application.(12)
+1 De la 3 e à la 8 e année primaire, l'enseignante ou l’enseignant donne des travaux à faire à domicile. Ces travaux peuvent prendre des formes diverses. (21)
 2 Les devoirs doivent être préparés ou choisis de telle sorte que les enfants puissent les faire sans aide. La nature et la durée des travaux à domicile sont fixées dans les dispositions
 internes.
 Etudes surveillées
@@ -589,25 +582,25 @@ le premier exercice d’évacuation doit avoir lieu dans le courant du mois de s
 Chapitre VII(18) Voies de recours
 Art. 59A(18) Recours hiérarchique
 1 Toute décision d'une directrice ou d'un directeur d'établissement scolaire peut faire l'objet d'un recours auprès de la direction générale de l'enseignement primaire.
-2 Le délai de recours contre les décisions prises en application des articles 20A, 38A, 38B et 38C est de 10 jours dès la communication de la décision. La direction générale statue dans
-un délai de 10 jours dès réception du recours.
+2 Le délai de recours contre les décisions prises en application des articles 20A, 38B et 38C est de 10 jours dès la communication de la décision. La direction générale statue dans un
+délai de 10 jours dès réception du recours. (21)
 3 Dans les autres cas, le délai de recours est de 30 jours dès la communication de la décision.
 4 Les notes scolaires, ainsi que l'évaluation chiffrée ou non d'un travail, ne peuvent être revues par l'autorité de recours. Elles ne peuvent pas faire l'objet d'un recours sauf pour motif
 d'illégalité ou d'arbitraire en cas de non-promotion ou de changement d'orientation scolaire exclusivement.
 Art. 59B(18) Recours à la chambre administrative de la Cour de justice (20)
-1 Les décisions de la direction générale relatives aux articles 20A et 38A à 38C ainsi que celles relatives à l'orientation scolaire ou à la promotion au degré supérieur peuvent faire l'objet
-d'un recours à la chambre administrative de la Cour de justice(20). Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.
+1 Les décisions de la direction générale relatives aux articles 20A, 38B et 38C ainsi que celles relatives à l'orientation scolaire ou à la promotion au degré supérieur peuvent faire l'objet
+d'un recours à la chambre administrative de la Cour de justice. Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.(21)
 2 L’article 59A, alinéa 4, est applicable.
 
-Chapitre VIII(18) Prestations des services de l’office de la jeunesse
-Art. 60(10) Signalement
-1 Le corps enseignant signale au service de l’office de la jeunesse compétent un élève dont les difficultés familiales, sociales ou médicales ne peuvent être résolues dans le cadre
-scolaire.
+Chapitre VIII(21) Prestations des services de l’office de la jeunesse et de l'office médico-pédagogique
+Art. 60(21) Signalement
+1 Le corps enseignant signale au service de l’office de la jeunesse compétent ou à l'office médico-pédagogique un élève dont les difficultés familiales, sociales ou médicales ne peuvent
+être résolues dans le cadre scolaire.
 Prestations
 
-2 Les services de l'office de la jeunesse alertés par un enfant, ses parents, le corps enseignant répondent sans délai. Après examen du cas, ils prennent les mesures appropriées :
-conseils, orientation ou prise en charge en collaboration avec la directrice ou le directeur d'établissement scolaire, le corps enseignant et les autres services de l'office de la jeunesse
-concernés.(12)
+2 Les services de l'office de la jeunesse ou de l'office médico-pédagogique, alertés par un enfant, ses parents, le corps enseignant, répondent sans délai. Après examen du cas, ils
+prennent les mesures appropriées : conseils, orientation ou prise en charge en collaboration avec la directrice ou le directeur d'établissement scolaire, le corps enseignant et les autres
+services de l'office de la jeunesse concernés ou de l'office médico-pédagogique.
 Art. 61 Service de protection des mineurs (12)
 1 Le service de protection des mineurs intervient sur demande de la directrice ou du directeur d'établissement scolaire, des membres du corps enseignant, des parents ou d'autres
 instances pour les enfants souffrant de difficultés sur le plan familial ou social.(12)
@@ -620,17 +613,17 @@ Art. 63(10) Service des loisirs
 scolaire ou de l'inspectrice ou de l'inspecteur spécialisé.(12)
 2 Il organise en outre des activités sportives, artistiques, culturelles et de loisirs lors du congé hebdomadaire ainsi que des camps et autres activités durant les vacances scolaires.
 3 Il informe sur les diverses activités périscolaires organisées à l’intention des jeunes.
-
-Art. 64(10) Service médico-pédagogique
-1 Le service médico-pédagogique, compétent pour toutes les questions relatives à l'hygiène et à la santé mentale des mineurs, intervient sur demande des parents, de la directrice ou
-du directeur d'établissement scolaire, de l'inspectrice ou de l'inspecteur spécialisé, du corps enseignant ou d'autres instances, en faveur des enfants qui présentent des difficultés
-particulières de comportement, de relation, de compréhension, d'acquisition ou tout autre problème de développement psychosensoriel.(12)
+Art. 64(10) Office médico-pédagogique(21)
+1 L'office médico-pédagogique, compétent pour toutes les questions relatives à l'hygiène et à la santé mentales des mineurs, intervient sur demande des parents, de la directrice ou du
+directeur d'établissement scolaire, de l'inspectrice ou de l'inspecteur spécialisé, du corps enseignant ou d'autres instances, en faveur des enfants qui présentent des difficultés
+particulières de comportement, de relation, de compréhension, d'acquisition ou tout autre problème de développement psychosensoriel.(21)
 2 Après examen de la situation, il propose les mesures appropriées :
 a) mesures thérapeutiques individuelles ou collectives;
 b) mesures pédagogiques sous forme de conseil, d’appui ou de placement dans les classes ou institutions spécialisées.
 3 Il participe à la direction, à l’organisation, à la gestion et à l’animation des structures scolaires spécialisées qui sont définies par des dispositions internes.
+
 Art. 65(10) Service de santé de la jeunesse
-1 Le service de santé de la jeunesse est compétent pour toutes les questions relatives à l’hygiène et à la santé des mineurs, sous réserve de celles relevant du service médicopédagogique (art. 54). Il surveille et contrôle l’état sanitaire des écoliers. Il encourage toute mesure propre à développer ou à entretenir un bon état de santé dans la population scolaire.
+1 Le service de santé de la jeunesse est compétent pour toutes les questions relatives à l’hygiène et à la santé des mineurs, sous réserve de celles relevant de l'office médicopédagogique. Il surveille et contrôle l’état sanitaire des écoliers. Il encourage toute mesure propre à développer ou à entretenir un bon état de santé dans la population scolaire.(21)
 2 Le service de santé de la jeunesse peut déléguer une partie des tâches de dépistage et de promotion de la santé au corps enseignant auquel il aura donné une information adéquate.
 Art. 66(10) Bilan de santé
 Un premier bilan de santé obligatoire individuel a lieu pendant la première année de scolarité par les soins des médecins du service de santé de la jeunesse. A la demande des parents,
@@ -674,7 +667,7 @@ l’exploitation, soit la conciergerie, le nettoyage et la fourniture des énerg
 Prêts et mise à disposition de locaux
 
 d) elles soumettent à la directrice ou au directeur de l'établissement scolaire toute demande de prêts et de mise à disposition de locaux scolaires pendant l'horaire scolaire. Elles
-sont tenues de se conformer à la décision de la directrice ou du directeur de l'établissement scolaire.(12)
+sont tenues de se conformer à la décision de la directrice ou du directeur de l'établissement scolaire;(12)
 Concierges
 
 e) elles nomment les concierges d’écoles, les rétribuent et fixent leurs devoirs dans un cahier des charges;
@@ -694,7 +687,7 @@ Fête des promotions
 i) elles organisent la fête des promotions en collaboration avec les directrices et directeurs d'établissement scolaire, les membres du corps enseignant et les parents,
 conformément à l'article 27A, alinéas 1 et 2, de la loi sur l'instruction publique, du 6 novembre 1940, et aux dispositions établies par la direction générale de l'enseignement
 primaire.
-Les classes élémentaires de la Ville de Genève mises à part, la fête des promotions a lieu dans la semaine qui précède les vacances d'été, au plus tôt le jeudi. (12)
+La Ville de Genève organise la fête des promotions des classes du cycle élémentaire le mercredi qui précède les vacances scolaires. (21)
 
 Chapitre X(18) Dispositions finales et transitoires
 Art. 73(10) Directives internes(18)
@@ -703,7 +696,18 @@ représentatives du personnel, les associations de parents et l'Association des 
 directement.(18)
 2 Au niveau de l'établissement scolaire, la directrice ou le directeur établit et précise les délégations de responsabilité ainsi que les directives complémentaires nécessaires en liaison
 avec le corps enseignant ou ses représentants.(12)
-Art. 74(10) Clause abrogatoire
+Art. 74(21) Dispositions transitoires
+Modifications du 31 août 2011
+
+1 Le plan d'études romand est introduit progressivement comme suit :
+a) pour l'année scolaire 2011-2012 aux élèves des 1 re, 2 e et 5 e années primaires;
+b) pour l'année scolaire 2012-2013 aux élèves des 1 re, 2 e , 3 e , 5 e et 6 e années primaires;
+c) pour l'année scolaire 2013-2014 aux élèves des 8 années primaires.
+2 Le bulletin scolaire au sens de la section 5 du chapitre VI n'est délivré qu'aux élèves soumis au plan d'études romand selon l'alinéa 1.
+3 Les dispositions du présent règlement dans sa version antérieure au 31 août 2011 relatives au plan d'études annuel, à l'évaluation scolaire et au livret scolaire demeurent applicables :
+a) pour l'année scolaire 2011-2012 aux élèves des 3 e , 4 e , 6 e , 7 e et 8 e années primaires;
+b) pour l'année scolaire 2012-2013 aux élèves des 4 e , 7 e et 8 e années primaires.
+Art. 75(21) Clause abrogatoire
 Le règlement de l’enseignement primaire, du 12 juin 1974, est abrogé.
 
 RSG
@@ -711,10 +715,8 @@ RSG
 Intitulé
 
 Date
-d'adoption
-
 Entrée en
-vigueur
+d'adoption vigueur
 
 C 1 10.21
 
@@ -724,77 +726,62 @@ R de l'enseignement primaire
 
 Modifications :
 1. n. : chap. VI A (49A-49F)
-06.09.1995
+06.09.1995 14.09.1995
 2. n.t. : 51/2
-26.01.1996
+26.01.1996 23.03.1996
 3. n. : 9/4;
-30.10.1996
+30.10.1996 07.11.1996
 n.t. : 4, 8B/1, 9/1, 9/3e, 12/3, 14/1, 47/1, 49F/1 phr. 1;
 a. : 8A, 8B/6, 12A-12B, 14/5
 4. n. : 14A
-04.02.1998
+04.02.1998 12.02.1998
 5. n.t. : 38
-17.05.2000
+17.05.2000 25.05.2000
 6. n.t. : 45
-10.10.2001
+10.10.2001 27.08.2001
 7. n. : 40A, 43A;
-07.11.2001
+07.11.2001 27.08.2001
 n.t. : 2, 10/1, 33/1, 39-40, 42-43, 45
 8. n.t. : 13, 16/1; a. : 17
-12.06.2002
+12.06.2002 01.09.2002
 9. n. : 1/3, 2A, ( d. : 37/3-5 >> 37/5-7) 37/3-4, 41A;
-17.08.2005
+17.08.2005 22.08.2005
 n.t. : 1/2, 2, 3, 37/2, 39, 40, 40A, 41/1, 42-43, 43A;
 a. : chap. VI A, 49A-49F
 10. n.t. : 1/2, 2, 2A/2, 3, 37/2, 37/3, 37/5 (sous-note), 37/6, refonte des articles 39 à 74
-04.04.2007
+04.04.2007 27.08.2007
 11. n.t. : 13
-25.06.2008
+25.06.2008 03.07.2008
 12. n. : 18/4, 61/3, 73/2;
-27.08.2008
+27.08.2008 25.08.2008
 n.t. : 4, 5, 6, 7, 9/3, 9/4, 10, 11/1, 12/1, 18/2, 20, 26/2, 27/3, 30/2a, 36, 37/2a, 37/4, 37/5 (sous-note), 37/6, 38/1, 50/2, 50/3, 51/2, 51/3, 52/2 phr. 1, 52/2e, 53/2, 57/1, 57/3,
 58/2, 58/4, 60/2, 61 (note), 61/1, 63/1, 64/1, 72/b, 72/d, 72/i;
 a. : 27/4 phr. 2, 62
 13. n.t. : 10/4
-27.08.2008
+27.08.2008 01.09.2008
 14. n.t. : 20, 27/4
-03.09.2008
+03.09.2008 11.09.2008
 15. n.t. : rectification selon 7C/1, B 2 05 (32/2, 63/1)
-11.11.2008
+11.11.2008 11.11.2008
 16. n.t. : rectification selon 7C/1, B 2 05 (11/3, 71/2)
-18.05.2010
+18.05.2010 18.05.2010
 17. n.t. : 53/1, 54
-09.06.2010
+09.06.2010 30.08.2010
 18. n. : 20A, 38A, 38B, 38C, ( d. : chap. VII-IX >> chap. VIII-X) chap. VII, 59A, 59B;
-23.06.2010
+23.06.2010 30.08.2010
 n.t. : section 8 du chap. V, 38, section 7 du chap. VI, 73 (note), 73/1;
 a. : 58
 19. n.t. : rectification selon 7C/1, B 2 05 (10/1)
-31.08.2010
+31.08.2010 31.08.2010
 20. n.t. : rectification selon 7C/1, B 2 05 (59B (note), 59B/1)
-01.01.2011
-
-14.09.1995
-23.03.1996
-07.11.1996
-
-12.02.1998
-25.05.2000
-27.08.2001
-27.08.2001
-01.09.2002
-22.08.2005
-
-27.08.2007
-03.07.2008
-25.08.2008
-
-01.09.2008
-11.09.2008
-11.11.2008
-18.05.2010
-30.08.2010
-30.08.2010
-
-31.08.2010
-01.01.2011
+01.01.2011 01.01.2011
+21. n. : (d. : 41/3-5 >> 41/4-6) 41/3, ( d. : 74 >> 75) 74;
+31.08.2011 29.08.2011
+n.t. : 1, 2, 3, 8, 8B/2, 9/1, 9/2, 11, 12, 14, 20, 21/1, 21/3, 23, section 3 du chap. V, 24/2, 24/3, 27/1, 27/2, 30/2c, 32/1, 35/1, 35/2b, 39/1, section 2 du chap. VI, 41/2, 41/4, 42/1,
+42/2, 42/8, 42/9, 42/10, 43, 44, section 5 du chap. VI, 46/1, 47, 48/1, 48/3, 49, section 6 du chap. VI, 50, 51, 52/2a, 52/2b, 53/1, 53/2, 55 (note), 56 (note), 56/1, 57/1, 59A/2,
+59B/1, chap. VIII, 60, 64 (note), 64/1, 65/1, 72/i phr. 2;
+a. : 4, 5, 6, 7/2, 7/3, 15, 21/3 ( d. : 21/4 >> 21/3), 42/11
+22. n. : 21/4; n.t. : 25, 26
+21.09.2011 29.09.2011
+23. n. : 21A; n.t. : 21, 22
+21.12.2011 29.12.2011
