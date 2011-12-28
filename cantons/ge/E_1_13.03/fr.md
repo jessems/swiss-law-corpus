@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13.03"
 title: "Règlement sur l’état civil"
 lang: "fr"
-version: "2010-02-25"
-source: "https://www.lexfind.ch/tolv/172615/fr"
+version: "2011-12-29"
+source: "https://www.lexfind.ch/tolv/172616/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31161"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Tableau historique
 du 29 novembre 2004
 (Entrée en vigueur : 7 décembre 2004)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’ordonnance fédérale sur l’état civil (ci-après : OEC), du 28 avril 2004;
 vu l’ordonnance fédérale sur les émoluments en matière d’état civil (OEEC), du 27 octobre 1999;
 vu la loi sur l’état civil, du 19 décembre 1953,
@@ -133,9 +133,16 @@ adoption ou par des liens nourriciers; (2)
 c) s’il représente une partie ou agi pour une partie dans la même affaire;
 d) s'il existe des circonstances de nature à faire suspecter son impartialité (art. 15, al. 2, de la loi sur la procédure administrative, du 12 septembre 1985).
 2 Dans ce cas, les données sont divulguées par un autre officier de l’état civil de son arrondissement ou lorsque tous sont empêchés, par un suppléant extraordinaire.
-Art. 16(2) Publication de faits d'état civil
-Il est interdit aux officiers de l’état civil de fournir gratuitement ou contre rémunération, notamment à des particuliers, maisons de commerce ou compagnies d’assurances, une liste des
-naissances, reconnaissances, mariages, partenariats enregistrés et décès (art. 57, OEC).
+Art. 16(7) Publication de faits d'état civil
+1 Sont publiés dans la Feuille d’avis officielle ainsi que sur le site Internet du département, avec la mention des noms et prénoms des personnes concernées, leur date de naissance,
+origine et adresse, les lieux et dates des décès :
+a) survenus dans le canton;
+b) de ressortissants genevois décédés hors du canton;
+c) de personnes résidant dans le canton.
+2 Il est interdit aux officiers de l’état civil de fournir à quiconque une liste des naissances, reconnaissances, mariages, et partenariats enregistrés.
+3 La direction cantonale de l’état civil tient à jour un répertoire des personnes qu’elle a autorisées à recevoir des données personnelles à des fins de recherche en application de l’article
+60 de l’ordonnance fédérale sur l’état civil, du 28 avril 2004, et de l’article 6, lettre o, du présent règlement. Ce répertoire est communiqué au préposé cantonal à la protection des
+données et à la transparence.
 Art. 17 Communications
 1 Outre les communications prescrites par l’ordonnance fédérale sur l’état civil (art. 49 à 56, OEC), les officiers de l’état civil doivent envoyer :
 a) à la direction cantonale de l’état civil :
@@ -191,6 +198,10 @@ R sur l’état civil
 12.02.2009
 25.02.2010
 
+21.12.2011
+
+29.12.2011
+
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4, 8, 18, 19, 20, 23, 26, 27)
 2. n.t. : 2/1, 2/4, 6/a, 6/b, 6/e, 12, 13/2e, 15/1b, 16
@@ -201,3 +212,4 @@ a. : 2/1, 2/4 ( d. : 2/2-3 >> 2/1-2), 13/2e
 5. n.t. : 8/1
 6. n.t. : 4, 7A/a, 8/1, 9, 13/2a, 18, 19, 20;
 a. : 20, 21, 22, 23, 24, 25 ( d. : 26 >> 20), 27 ( d. : 28-29 >> 21-22)
+7. n.t. : 16
