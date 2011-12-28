@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.27"
 title: "Règlement du cycle d'orientation 2001"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/173349/fr"
+version: "2011-12-29"
+source: "https://www.lexfind.ch/tolv/173350/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31231"
 format: "pdf"
 ---
@@ -165,8 +165,8 @@ Art. 19 Scolarisation des enfants
 semaine qui suit leur arrivée à Genève.
 2 Les enfants qui se présentent pour la première fois à l’école sont placés en principe dans le degré et le type de classe qui correspondent à leur âge et à leur niveau de formation
 antérieur. Des épreuves d’orientation et/ou un temps d’essai peuvent leur être imposés.
-Art. 20 Dispenses d’âge
-Les modalités d’octroi des dispenses sont fixées par le règlement relatif aux dispenses d’âge, du 12 juin 1974.
+Art. 20(10) Dispense d'âge
+Les modalités d'octroi des dispenses d'âge sont fixées par le règlement relatif aux dispenses d'âge, du 21 décembre 2011.
 
 Chapitre VII Admission et inscription
 Art. 21 Admission des élèves
@@ -179,8 +179,8 @@ permanente dans le canton.
 3 Les inscriptions des élèves sont assurées par les directions des collèges.
 Art. 22 Taxe scolaire
 Les élèves qui remplissent les conditions de l’article 21, alinéa 1, bénéficient de la gratuité de la formation.
-Art. 23 Assurances
 
+Art. 23 Assurances
 Les enfants domiciliés dans le canton et qui fréquentent le cycle d’orientation doivent être assurés pour les soins en cas de maladie auprès d’un assureur autorisé par l’Office fédéral
 des assurances sociales à pratiquer l’assurance-maladie sociale conformément à la loi fédérale de l’assurance-maladie (LAMal), du 18 mars 1994.
 Art. 24 Mutations
@@ -263,8 +263,8 @@ différenciés. Certains cours sont donnés en option.
 a) au degré 7, l’enseignement est donné en classes hétérogènes et certains cours sont donnés en option;
 b) aux degrés 8 et 9, l’enseignement est donné en classes hétérogènes, un système de cours à niveaux régit l’enseignement de l’allemand et des mathématiques. Les autres
 disciplines sont enseignées dans des classes hétérogènes. Dans les niveaux, l’enseignement vise les mêmes objectifs des plans d’études, mais les développements et les
-approfondissements sont différenciés. Certains cours sont donnés en option.
 
+approfondissements sont différenciés. Certains cours sont donnés en option.
 4 Des classes répondent à des besoins pédagogiques plus spécifiques :
 a) les classes d’accueil, recevant des enfants non francophones jusqu’à leur intégration dans une classe ordinaire;
 b) les classes-atelier, recevant des élèves qui accomplissent leur dernière année de scolarité obligatoire, qui ont de trop grandes lacunes sur le plan scolaire pour suivre dans un
@@ -355,8 +355,8 @@ responsabilités.
 9 En matière disciplinaire, l'autorité des adultes de l'école s'exerce sur tous les élèves de l'établissement.
 Art. 46A(7) Eloignement momentané
 1 La direction du collège peut éloigner un élève du collège, momentanément et avec effet immédiat, pour une durée qui ne peut dépasser 10 jours scolaires d’affilée.
-2 L’éloignement momentané est une mesure de protection urgente de l'élève ou d'autres élèves, ou de la communauté scolaire, indépendante de toute infraction à la discipline.
 
+2 L’éloignement momentané est une mesure de protection urgente de l'élève ou d'autres élèves, ou de la communauté scolaire, indépendante de toute infraction à la discipline.
 3 Il est assorti en principe :
 a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou des représentants légaux, ou, le cas échéant, au sein du collège;
 b) et/ou, au besoin, d'un accompagnement éducatif ou d’un soutien psychologique. Les parents ou les représentants légaux sont informés et leur collaboration peut être sollicitée.
@@ -379,7 +379,7 @@ informer la direction du collège.
 6 Une absence non motivée ou dont le motif n’est pas reconnu valable peut faire l'objet d'interventions pédagogiques et/ou d'une sanction.
 7 Selon les cas, un rapport d'infraction aux dispositions légales sur l'instruction obligatoire peut être adressé par la direction du collège à la direction générale du cycle d'orientation,
 compétente pour prononcer les amendes selon l'article 13 de la loi sur l'instruction publique.
-Art. 50 Participation à des manifestations ou séjours pendant les heures et les périodes scolaires.
+Art. 50 Participation à des manifestations ou séjours pendant les heures et les périodes scolaires
 1 Les élèves peuvent exceptionnellement participer à des célébrations, à des manifestations ou à des séjours organisés pendant le temps réservé à l’enseignement s’ils y sont
 expressément autorisés par la direction du collège, la direction générale, ou la conseillère ou le conseiller d’Etat chargé du département du département.
 2 Les demandes, écrites et motivées par les parents ou les représentants légaux, doivent être adressées au moins 15 jours à l'avance :
@@ -435,8 +435,8 @@ Conseil d'Etat.
 Art. 54E (7) Suspension provisoire
 1 L'élève auquel une faute disciplinaire est reprochée peut être provisoirement suspendu des cours par la direction du collège, à compter du jour où elle apprend les faits, dans l'attente
 du prononcé d'une sanction disciplinaire.
-2 La suspension provisoire ne peut excéder 10 jours scolaires d’affilée.
 
+2 La suspension provisoire ne peut excéder 10 jours scolaires d’affilée.
 3 Elle est assortie :
 a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou des représentants légaux ou le cas échéant au sein du collège;
 b) et/ou, au besoin, d'un accompagnement éducatif ou d’un soutien psychologique.
@@ -504,9 +504,11 @@ Entrée en vigueur
 
 31.08.2010
 01.01.2011
+21.12.2011
 
 31.08.2010
 01.01.2011
+29.12.2011
 
 Modifications :
 1. n.t. : 6/1
@@ -519,4 +521,5 @@ n.t. : intitulé du règlement, 2°cons., chap. I
 7. n. : 46A, 54A, 54B, 54C, 54D, 54E, 55A;
 n.t. : 30/2, 30/5, 46, 47/2, 49, 50/2, 51/2, 52, 53, 54, 55
 8. n.t. : rectification selon 7C/1, B 2 05 (6/1)
-9. n.t. : rectification selon 7C/1, B 2 05 (55A (note), 55A/1
+9. n.t. : rectification selon 7C/1, B 2 05 (55A (note), 55A/1)
+10. n.t. : 20
