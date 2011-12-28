@@ -4,8 +4,8 @@ sr: "0.672.964.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2011_2011_2011"
 title: "Convenzione del 2 settembre 1991 tra la Confederazione Svizzera e la Repubblica di Polonia per evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (con Protocollo e Acc. amichevole)"
 lang: "it"
-version: "2011-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2011_2011_2011/20111017/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2011_2011_2011-20111017-it-pdf-a.pdf"
+version: "2011-12-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2011_2011_2011/20111229/it/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2011_2011_2011-20111229-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 2 giugno 19922
 Istrumenti di ratificazione scambiati il 25 settembre 1992
 Entrata in vigore il 25 settembre 1992
 
-(Stato 17 ottobre 2011)
+(Stato 29 dicembre 2011)
 
 Il Consiglio federale svizzero
 e
@@ -532,8 +532,8 @@ Nuovo testo giusta l’art. IV par. 1 del Prot. del 20 apr. 2010, approvato dall
 2011, in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
 Introdotto dall’art. IV par. 2 del Prot. del 20 apr. 2010, approvato dall’AF il 17 giu. 2011,
 in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
-Nuovo testo giusta l’art. IV par. 3 del Prot. del 20 apr. 2010, approvato dall’AF il 17 giu.
-2011, in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
+Nuovo testo giusta l’art. IV par. 3 del Prot. del 20 apr. 2010, approvato dall’AF il
+17 giu. 2011, in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
 
 9
 
@@ -582,14 +582,14 @@ convenuto tra debitore e beneficiario effettivo in assenza di simili relazioni, 
 
 10
 
-Nuovo testo giusta l’art. V par. 1 del Prot. del 20 apr. 2010, approvato dall’AF il 17 giu.
-2011, in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
+Nuovo testo giusta l’art. V par. 1 del Prot. del 20 apr. 2010, approvato dall’AF il
+17 giu. 2011, in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
 Introdotto dall’art. V par. 2 del Prot. del 20 apr. 2010, approvato dall’AF il 17 giu. 2011,
 in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
-Nuovo testo giusta l’art. V par. 3 del Prot. del 20 apr. 2010, approvato dall’AF il 17 giu.
-2011, in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
-Nuovo testo giusta l’art. V par. 4 del Prot. del 20 apr. 2010, approvato dall’AF il 17 giu.
-2011, in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
+Nuovo testo giusta l’art. V par. 3 del Prot. del 20 apr. 2010, approvato dall’AF il
+17 giu. 2011, in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
+Nuovo testo giusta l’art. V par. 4 del Prot. del 20 apr. 2010, approvato dall’AF il
+17 giu. 2011, in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
 
 Imposte sul reddito e sulla sostanza. Conv. con la Polonia
 
@@ -641,8 +641,8 @@ attività indipendenti dei medici, avvocati, ingegneri, architetti, dentisti e c
 
 Introdotto dall’art. VI par. 1 del Prot. del 20 apr. 2010, approvato dall’AF il 17 giu. 2011,
 in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
-Nuovo testo giusta l’art. VI par. 2 del Prot. del 20 apr. 2010, approvato dall’AF il 17 giu.
-2011, in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
+Nuovo testo giusta l’art. VI par. 2 del Prot. del 20 apr. 2010, approvato dall’AF il
+17 giu. 2011, in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
 
 11
 
@@ -860,10 +860,10 @@ beneficerebbe se la società che paga i dividendi fosse residente di Svizzera.
 20
 21
 
-Nuovo testo giusta l’art. VIII par. 1 del Prot. del 20 apr. 2010, approvato dall’AF il 17
-giu. 2011, in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
-Nuovo testo giusta l’art. VIII par. 2 del Prot. del 20 apr. 2010, approvato dall’AF il 17
-giu. 2011, in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
+Nuovo testo giusta l’art. VIII par. 1 del Prot. del 20 apr. 2010, approvato dall’AF il
+17 giu. 2011, in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
+Nuovo testo giusta l’art. VIII par. 2 del Prot. del 20 apr. 2010, approvato dall’AF il
+17 giu. 2011, in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
 Introdotto dall’art. VIII par. 3 del Prot. del 20 apr. 2010, approvato dall’AF il 17 giu.
 2011, in vigore dal 17 ott. 2011 (RU 2011 4893 4891; FF 2010 4917).
 
@@ -1283,3 +1283,98 @@ per domande sullo scambio di informazioni per anni fiscali che iniziano il
 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore del Protocollo, o dopo tale data.
 
 RU 2011 4893 4891; FF 2010 4917
+
+Imposte sul reddito e sulla sostanza. Conv. con la Polonia
+
+0.672.964.91
+
+Traduzione26
+
+Accordo amichevole27
+relativo all’interpretazione della lettera c) del numero 7
+del Protocollo concernente la Convenzione del 2 settembre 1991
+tra la Confederazione Svizzera e la Repubblica di Polonia per evitare
+le doppie imposizioni in materia di imposte sul reddito e sul patrimonio
+nel tenore modificato dal numero 6 dell’articolo XI del Protocollo
+del 20 aprile 2010
+Concluso il 29 dicembre 2011
+Entrato in vigore il 29 dicembre 2011
+
+Le autorità competenti della Confederazione Svizzera e della Repubblica di Polonia
+hanno concluso il seguente Accordo amichevole relativo all’interpretazione della
+lettera c) del numero 7 del Protocollo (di seguito «il Protocollo») della Convenzione
+del 2 settembre 199128 tra la Confederazione Svizzera e la Repubblica di Polonia per
+evitare le doppie imposizioni in materia di imposte sul reddito e sul patrimonio (di
+seguito «la Convenzione») modificato dal numero 6 dell’articolo XI del Protocollo
+del 20 aprile 201029:
+Alla lettera c) del numero 7 del Protocollo sono contenute le informazioni che
+l’autorità competente dello Stato richiedente deve fornire all’autorità competente
+dello Stato richiesto in caso di domanda di informazioni ai sensi dell’articolo 25a
+della Convenzione. Sulla base di questa disposizione lo Stato richiedente deve
+fornire, oltre ad altre informazioni,:
+(i)
+
+il nome e l’indirizzo della persona o delle persone oggetto del controllo o
+dell’inchiesta e, se disponibile, qualsiasi altro elemento che faciliti l’identificazione di tali persone (data di nascita, stato civile o codice fiscale), nonché
+
+(v) il nome e, se disponibile, l’indirizzo della persona per cui vi è motivo di
+ritenere che sia in possesso delle informazioni richieste.
+Alla lettera c) è stabilito che, sebbene essa contenga importanti requisiti procedurali
+volti a impedire le «fishing expedition», i numeri da (i) a (v) non devono essere
+interpretati in modo da ostacolare uno scambio effettivo di informazioni.
+Resta inteso che una domanda in cui manca il nome e l’indirizzo della persona o
+delle persone oggetto del controllo o dell’inchiesta nonché il nome della persona per
+cui vi è motivo di ritenere che sia in possesso delle informazioni richieste, non
+costituisce a priori una «fishing expedition». Le parti contraenti applicano queste
+26
+27
+28
+29
+
+Traduzione dal testo originale inglese.
+RU 2012 4223
+RS 0.672.964.91
+RU 2011 4893
+
+25
+
+0.672.964.91
+
+Doppia imposizione
+
+premesse in modo da garantire uno scambio effettivo di informazioni. Lo Stato
+richiedente può dunque fornire l’identificazione della persona oggetto del controllo o
+dell’inchiesta anche in altro modo che indicandone il nome e l’indirizzo. Per quanto
+riguarda la persona per cui vi sia motivo di ritenere che sia in possesso delle informazioni richieste la domanda deve indicarne il nome e l’indirizzo, sempre che siano
+noti allo Stato richiedente. Un’interpretazione rigida della presente disposizione
+impedirebbe lo scambio di informazioni secondo la lettera c) del numero 7 del
+Protocollo.
+Con le firme di entrambe le autorità competenti questo Accordo amichevole è applicabile dal 1° gennaio 2012.
+
+Fatto a Berna il 29 dicembre 2011
+
+Fatto a Varsavia il 29 dicembre 2011
+
+Per l’autorità competente
+della Confederazione Svizzera:
+
+Per l’autorità competente
+della Repubblica di Polonia:
+
+Jürg Giraudi
+
+Cezary Krysiak
+
+Delegato per le negoziazioni delle
+convenzioni per evitare le doppie
+imposizioni
+
+Direttore Divisione Politica fiscale
+
+Dipartimento federale delle finanze
+Segreteria di Stato per le questioni
+finanziarie internazionali (SFI)
+
+26
+
+Ministero delle finanze
