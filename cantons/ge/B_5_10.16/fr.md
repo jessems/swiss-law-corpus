@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.16"
 title: "Règlement fixant le statut du corps enseignant HES"
 lang: "fr"
-version: "2011-08-04"
-source: "https://www.lexfind.ch/tolv/172509/fr"
+version: "2011-12-29"
+source: "https://www.lexfind.ch/tolv/172510/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31149"
 format: "pdf"
 ---
@@ -264,6 +264,24 @@ par négligence grave, dans l’exercice de leur activité au service de l’Eta
 Art. 27 Responsabilité pénale
 Indépendamment des sanctions administratives qui peuvent leur être infligées en application du présent statut, les membres du corps enseignant qui enfreignent leurs devoirs de service
 restent passibles des peines prévues par les dispositions pénales fédérales et cantonales.
+Art. 27A(28)Prise en charge des frais de procédure et honoraires d'avocat
+1 Les frais de procédure et honoraires d'avocat effectifs à la charge d'un membre du personnel en raison d'une procédure de nature civile, pénale ou administrative initiée contre lui par
+des tiers pour des faits en relation avec son activité professionnelle sont pris en charge par l'Etat pour autant que, cumulativement :
+a) la procédure ne soit pas initiée par l'Etat lui-même;
+b) le membre du personnel n'ait pas commis de faute grave et intentionnelle.
+2 Les frais de procédure et honoraires d'avocat effectifs liés à une procédure initiée par un membre du personnel en relation avec son activité professionnelle sont également pris en
+charge pour autant que, cumulativement :
+a) le membre du personnel concerné ait obtenu au préalable l'accord du chef de département, quant à la procédure à intenter;
+b) le membre du personnel n'ait pas commis de faute grave et intentionnelle;
+c) la procédure ne soit pas dirigée contre l'Etat.
+3 La prise en charge des frais de procédure et honoraires d'avocat intervient en principe sous forme d'avances en cours de procédure, sur la base d'une décision du chef du
+
+département.
+4 La prise en charge s'élève au maximum aux montants à la charge du membre du personnel, sur la base de justificatifs détaillés. Le département revoit en particulier l'exactitude, la
+pertinence et la quotité des demandes de provisions et des factures produites. Il peut demander au membre du personnel concerné de les faire taxer.
+5 La prise en charge des frais de procédure et honoraires d'avocat est subsidiaire à la couverture de ceux-ci par une éventuelle assurance de l'Etat ou du membre du personnel
+concerné, par un syndicat ou une association professionnelle ou par un autre tiers.
+6 Les dépens judiciairement alloués au membre du personnel sont cédés à l'Etat. Ceux auxquels le membre du personnel est condamné sont remboursés par l'Etat.
 
 Chapitre VI Congés et vacances
 Art. 28 Principe
@@ -274,7 +292,6 @@ Art. 29 Congés officiels
 1 Les jours de congés officiels sont :
 a) le 1 er janvier;
 b) le Vendredi saint;
-
 c) les lundis de Pâques et de Pentecôte;
 d) l’Ascension;
 e) le 1 er août;(1)
@@ -371,6 +388,7 @@ n’excédant pas 2 semaines.
 depuis 1 an au moins, renouvelable deux fois au cours d'une carrière. (12)
 3 Les demandes de congé annuel et les demandes de renouvellement doivent parvenir par la voie de service à la direction générale de la Haute école de Genève avant le 15 mai. (5)
 4 Pendant la durée du congé, l’augmentation ordinaire du traitement par le jeu des annuités de même que la progression du droit aux vacances sont interrompues. Elles reprennent dès
+
 le retour en fonction.(14)
 5 Les bénéficiaires de ce congé sans traitement ne peuvent exercer d'activité rémunérée de nature concurrente sans l'accord de la conseillère ou du conseiller d'Etat chargé du
 département.(12)
@@ -386,7 +404,6 @@ Art. 34 Vacances
 suspension des cours.(1)
 2 En cas de maladie, d’accident, de maternité ou de service obligatoire ne permettant pas de bénéficier de 7 semaines de vacances, dont 3 semaines de vacances consécutives, les
 jours perdus sont compensés en principe pendant les périodes de suspension des cours.
-
 3 Lorsque l’activité professionnelle s’étend sur moins d’une année académique, le droit aux vacances est proportionnel à la durée du travail effectué, calculé sur une base annuelle de 7
 semaines de vacances.
 
@@ -495,6 +512,7 @@ Les traitements applicables au corps intermédiaire sont basés sur l’échelle
 a) adjointe ou adjoint scientifique : classe 19;
 b) accompagnatrice ou accompagnateur HEM : classe 17; (13)
 c) assistante ou assistant HES :
+
 Durée des études
 
 classe
@@ -618,6 +636,7 @@ que d'éventuels témoins, sont entendus. Les parties doivent communiquer d'embl
 5 Une fois l'enquête achevée, l'intéressé peut s'exprimer par écrit dans les 30 jours qui suivent la communication du rapport sur les faits retenus contre lui et sur la sanction envisagée.
 6 Le Conseil d'Etat statue à bref délai par lettre motivée.
 7 Les statuts de la caisse de prévoyance sont réservés.
+
 Art. 50 Suspension provisoire(9)
 1 Dans l’attente du résultat d’une enquête administrative ou d’une information pénale, le Conseil d’Etat peut, de son propre chef ou à la demande de l’intéressée ou de l’intéressé,
 suspendre provisoirement le membre du corps enseignant auquel une faute, de nature à compromettre la confiance ou l’autorité qu’implique l’exercice de sa fonction, est reprochée.
@@ -631,7 +650,6 @@ Chapitre IX Invalidité, résiliation pour motif fondé(9)
 Art. 51 Invalidité
 1 La conseillère ou le conseiller d'Etat chargé du département peut mettre fin aux rapports de service lorsqu'un membre du corps enseignant n'est plus en mesure, pour des raisons de
 santé ou d'invalidité, de remplir les devoirs de sa fonction.(12)
-
 2 Il ne peut être mis fin aux rapports de service que s’il s’est avéré impossible de reclasser l’intéressée ou l’intéressé dans une autre fonction.
 3 A moins qu'elle ne soit reconnue d'un commun accord par la conseillère ou le conseiller d'Etat chargé du département, la caisse de prévoyance et le membre du corps enseignant
 concerné, l'incapacité de remplir les devoirs de service doit être constatée à la suite d'un examen médical approfondi pratiqué par le médecin-conseil de l'Etat en collaboration avec le
@@ -676,7 +694,18 @@ Art. 56 Remise des pièces
 1 Les membres du corps enseignant reçoivent, au moment de leur engagement, un exemplaire de toute loi et tout règlement fixant le statut et la rémunération du personnel enseignant,
 ainsi que les prestations sociales.
 2 Chaque membre du corps enseignant reçoit tout document pouvant lui être utile pour l’accomplissement de sa tâche. (1)
-Art. 57(10)
+Art. 57(29) Renseignements complémentaires
+1 Lorsque les documents fournis par les candidats ne donnent pas tous les renseignements nécessaires à l’évaluation des candidatures, des tests de la personnalité ou des tests
+d’évaluation des potentiels peuvent être effectués.
+2 Le consentement explicite préalable des candidats est requis pour :
+a) les tests de personnalité et d’évaluation des potentiels;
+b) les demandes d’information auprès d’anciens employeurs;
+c) les expertises graphologiques.
+3 Préalablement à l’expression de leur consentement, les candidats doivent être informés du but des tests ou expertises, de l’usage qui sera fait des résultats de ceux-ci et du cercle des
+personnes qui auront connaissance de ces résultats.
+4 Chaque candidat soumis aux tests ou expertises visés à l’alinéa 2 reçoit copie des résultats et des éventuels commentaires ou analyses de ceux-ci.
+5 Les documents et renseignements obtenus sur les candidats en application de l’alinéa 2 sont détruits à la fin de la procédure d’engagement, sauf accord explicite contraire de la
+personne concernée. Une éventuelle conservation ne saurait excéder 1 an pour un candidat non retenu.
 Art. 58(26)
 Art. 59 Maintien du salaire en cas de maladie professionnelle
 Les maladies professionnelles à caractère temporaire, d’origine physique ou mentale, ne peuvent conduire à la suppression ou à la diminution du salaire, dans les limites des articles 46
@@ -687,6 +716,7 @@ département.
 2 Cet accord fixe notamment le temps de congé nécessaire et une éventuelle réduction de traitement.
 Art. 61 Dossier administratif
 1 Tout membre du corps enseignant peut prendre connaissance de l’ensemble des rapports administratifs le concernant, notamment lorsqu’il demande à être nommé ou fait acte de
+
 candidature à un autre poste de l’administration.
 2 Aucun document ne peut être utilisé contre un membre du corps enseignant sans que celui-ci n’en ait eu connaissance intégralement et qu’un délai suffisant n’ait été fixé pour qu’il
 puisse faire part de son point de vue.
@@ -710,7 +740,6 @@ Art. 63A(9) Entretien de service
 3 La convocation doit parvenir au membre du personnel 14 jours avant l'entretien. Ce délai peut être réduit lorsque l'entretien a pour objet une infraction aux devoirs du personnel. (25)
 4 La convocation précise la nature, le motif de l’entretien et les personnes présentes pour l'employeur. Elle rappelle le droit de se faire accompagner.
 5 A la demande d'un des participants, un compte rendu d'entretien est établi dans les 7 jours. Les divergences éventuelles peuvent y figurer ou faire l'objet d'une note rédigée par le
-
 membre du personnel dans un délai de 14 jours, dès réception du compte rendu de l'entretien de service.(25)
 Procédure écrite
 
@@ -767,6 +796,7 @@ d'aptitude, d'aptitude sous condition ou d'inaptitude à occuper la fonction. Il
 Art. 71(2) Engagement
 Le membre du corps enseignant professoral HES est engagé par la directrice ou le directeur d'école, d'entente avec la direction générale de la Haute Ecole de Genève, conformément
 aux conditions-cadres intercantonales.
+
 Art. 72 Affectation
 1 Le membre du corps professoral HES peut être appelé à exercer son activité dans d’autres écoles ou établissements de formation HES en Suisse romande. (2)
 2 Le droit du département de confier à l’intéressé une fonction ou un enseignement, le cas échéant dans un autre type ou niveau d’enseignement que celui pour lequel il a été engagé,
@@ -791,7 +821,6 @@ d'évaluation interne. La période probatoire peut être raccourcie ou prolongé
 2 La ou le professeur HES, la ou le chargé de cours HES et la ou le chargé d'enseignement HES peuvent accomplir, durant la période probatoire en emploi, la formation didactique
 exigée selon les dispositions prévues par les instances fédérales et intercantonales.
 Art. 75 Renouvellement
-
 1 L’engagement de la ou du professeur HES, de la ou du chargé de cours HES ou de la ou du chargé d’enseignement HES est renouvelé d’année en année, sous réserve d’un
 engagement portant sur une durée déterminée inférieure à une année académique. Le renouvellement de l'engagement de la ou du professeur invité HES selon l’article 91 du présent
 règlement demeure réservé.(1)
@@ -853,6 +882,7 @@ par année passée au service de l'Etat ou de l'établissement, une année entam
 nombre de mois restant à courir jusqu'à l'âge légal de retraite du fonctionnaire.
 6 Le délai de résiliation est de 4 mois pour la fin d'un mois.
 7 Aucune indemnité n'est due en cas de transfert du fonctionnaire dans une corporation publique genevoise, un établissement public genevois, une fondation de droit public genevoise
+
 ou toute autre entité qui se réfère, pour son personnel, à la présente loi ou à la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des
 établissements publics médicaux (23), du 4 décembre 1997.
 8 Les statuts de la caisse de prévoyance sont réservés.
@@ -878,7 +908,6 @@ Art. 85 Autres caractéristiques liées à la fonction
 1 La ou le professeur HES exerce son activité principale dans une école genevoise HES.
 2 Il est rattaché, sur le plan administratif, à une école genevoise HES.
 3 La ou le professeur HES n’est en principe pas remplacé, sauf exception en cas d’absence de longue durée.
-
 Art. 85A(1) Responsable de filière
 1 Sur mandat, la professeure ou le professeur HES assure en outre l'une des charges suivantes décrites dans un cahier des charges :
 a) responsable de filière ou d'unité d'enseignement et de recherche;
@@ -937,6 +966,7 @@ Art. 89B(1) Autres caractéristiques liées à la fonction
 Art. 89C(1) Inscription publique avant engagement
 1 Lorsqu'une fonction permanente de chargée ou de chargé d'enseignement HES est à pourvoir, la direction générale de la Haute école de Genève ouvre une inscription publique qui
 doit permettre aux candidates et candidats de prendre connaissance du cahier des charges, du classement dans l'échelle des traitements et de toutes conditions d'accès à la
+
 fonction. (13)
 2 Lors de toute inscription, l’autorité d’engagement peut cependant pressentir la candidature d’une personne qu’elle estime avoir la qualification requise pour occuper le poste. A
 qualification égale, le sexe sous-représenté a la préférence.
@@ -960,7 +990,6 @@ par une professeure ou un professeur HES de l’école.
 4 La directrice ou le directeur d’école, d’entente avec la direction générale de la Haute Ecole de Genève, peut autoriser, à titre exceptionnel, les professeures et professeurs HES
 honoraires à poursuivre des travaux de recherche d'envergure selon des modalités définies d'entente entre la direction de l’école, le corps professoral de l’unité de recherche concernée
 et la professeure ou le professeur HES honoraire.
-
 5 Les professeures et professeurs HES honoraires ne peuvent recevoir de traitement sous aucune forme.
 
 Titre III Dispositions particulières relatives au corps intermédiaire
@@ -1040,7 +1069,6 @@ Art. 100 Responsabilités
 Art. 101 Autres caractéristiques liées à la fonction
 1 L’adjointe ou l’adjoint scientifique HES est un professionnel ou un artiste expérimenté qui s’est spécialisé dans un domaine particulier, en principe par le biais de cours ou études
 postgrades.(1)
-
 2 Son engagement est lié à un projet, financé ou non par un tiers, de recherche appliquée, de recherche fondamentale ou d’expérimentation.
 3 La durée de son engagement, ainsi que le taux d’activité, sont déterminés par la nature et l’étendue du projet. En principe, elle ne dépasse pas trois ans. Dans des cas exceptionnels,
 et lorsque les besoins de l’école l’exigent, l’engagement peut être renouvelé pour une deuxième période de trois ans au plus. Un congé maternité ou un congé parental d’une année au
@@ -1093,6 +1121,7 @@ de recours, ainsi que de toute mesure que l’expérience ou les circonstances r
 a) veiller à la diffusion de toute information concernant les écoles HES, d’une part, et les associations professionnelles, d’autre part;
 b) favoriser l'échange de l’information entre les directions d’enseignement, d'école, ainsi qu’entre celles-ci et les administrations fédérales, régionales et cantonales; (1)
 c) examiner les problèmes généraux relatifs à la formation et au perfectionnement professionnels;
+
 d) faire toute remarque, critique ou suggestion propres à atteindre les buts assignés à l’organisation des écoles ou des sites HES; (1)
 e) s’assurer que les conditions et les procédures d’engagement, de nomination, d’affectation et de mise au concours présentent toute garantie d’objectivité;
 f) veiller au respect des autres dispositions relatives au statut des membres du corps enseignant HES;
@@ -1117,7 +1146,6 @@ qui veillent, de manière concertée, à une représentation équitable des éco
 4 La commission paritaire se réunit au moins une fois par trimestre sur convocation de la présidente ou du président ou en tout temps sur demande de la moitié de ses membres.
 
 Titre V Dispositions finales et transitoires
-
 Art. 106 (2) Dispositions transitoires
 1 Dans les écoles genevoises de la HES-SO et à l'école supérieure des beaux-arts, la phase transitoire de mise en application s'étend du 1 er octobre 2001 au 30 septembre 2006.
 2 Dans les écoles genevoises de la HES-S2, la phase transitoire de mise en application s'étend du 1 er janvier 2005 au 31 décembre 2009.
@@ -1217,6 +1245,8 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 25. n. : 63A/6, 63A/7; n.t. : 63A/3, 63A/5
 26. n.t. : 67/1, 67/2, 67/4, 67/6; a. : 58
 27. n.t. : 78
+28. n. : 27A
+29. n. : 57
 
 22.10.2003 30.10.2003
 
@@ -1248,6 +1278,8 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 02.03.2011
 06.04.2011
 27.07.2011
+14.12.2011
+21.12.2011
 
 01.01.2009
 09.04.2009
@@ -1263,3 +1295,5 @@ n.t. : cons., 3/1 phr. 1, 6 phr. 1, 7/e, 8/d, 13 (note), 13/1, 15/4, 46/7, 86/1,
 15.03.2011
 14.04.2011
 04.08.2011
+17.12.2011
+29.12.2011
