@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.14"
 title: "Règlement concernant la formation des maîtresses et maîtres de disciplines spéciales de l’enseignement primaire"
 lang: "fr"
-version: "2010-08-31"
-source: "https://www.lexfind.ch/tolv/171373/fr"
+version: "2011-12-29"
+source: "https://www.lexfind.ch/tolv/171374/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31030"
 format: "pdf"
 ---
@@ -108,7 +108,7 @@ Art. 9 Formation pédagogique
 a) des stages et cours d’information et de formation;
 b) une activité probatoire.
 2 Un ordre de service fixe le contenu et le nombre d’heures hebdomadaires de cette formation pour chacune des disciplines.
-3 Les stages et l’activité probatoire sont organisés dans des classes enfantines ou primaires par l’inspecteur de la discipline spéciale et placés sous sa responsabilité.
+3 Les stages et l’activité probatoire sont organisés dans des classes du cycle élémentaire ou moyen par l’inspecteur de la discipline spéciale et placés sous sa responsabilité. (7)
 Art. 10 Examen final
 1 Au terme de la période de formation pédagogique, les candidats subissent, devant un jury, un examen final dont l’organisation est confiée à l’inspecteur de la discipline spéciale.
 2 Le jury comprend :
@@ -168,6 +168,7 @@ Entrée en vigueur
 25.06.2008
 18.05.2010
 31.08.2010
+21.12.2011
 
 22.11.1990
 05.04.2001
@@ -175,6 +176,7 @@ Entrée en vigueur
 03.07.2008
 18.05.2010
 31.08.2010
+29.12.2011
 
 Modifications :
 1. n.t. : 4/c
@@ -183,3 +185,4 @@ Modifications :
 4. n.t. : 11/2, 12/4
 5. n.t. : rectification selon 7C/1, B 2 05 (1)
 6. n.t. : rectification selon 7C/1, B 2 05 (13)
+7. n.t. : 9/3
