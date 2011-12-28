@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 05.01"
 title: "Règlement d’exécution de la loi sur la forme, la publication et la promulgation des actes officiels"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/175428/fr"
+version: "2011-12-29"
+source: "https://www.lexfind.ch/tolv/175430/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31423"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ Tableau historique
 du 15 janvier 1957
 (Entrée en vigueur : 20 janvier 1957)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l’article 21 de la loi sur la forme, la publication et la promulgation des actes officiels, du 8 décembre 1956 (ci-après : la loi),
 arrête :
 Art. 1 Définitions
@@ -44,10 +44,10 @@ sur la proposition ............. (uniquement pour les arrêtés de nomination, c
 Arrête:
 (texte)
 
-Art. 5 Règlements nouveaux
-Les nouveaux règlements doivent comporter :
-a) des notes marginales;
-b) la numérotation des articles et des alinéas.
+Art. 5 (7) Forme du corps du texte règlementaire
+Les règlements doivent comporter :
+a) la numérotation des articles et des alinéas;
+b) pour chaque article, des titres et éventuellement des sous-titres.
 Art. 5A (4) Abréviations et sigles
 En général
 
@@ -78,13 +78,13 @@ Le Conseil d’Etat ordonne la publication, précédée de la formule « Le Cons
 votées par le Grand Conseil, au moyen d’un arrêté publié lui-même à la suite du texte et ainsi conçu :
 Lois constitutionnelles
 
-LE CONSEIL D’ETAT
+LE CONSEIL D’ÉTAT
 Arrête:
 La loi constitutionnelle ci-dessus doit être publiée dans la Feuille d’avis officielle avant d’être soumise au vote du Conseil général.
 ou
 Lois
 
-LE CONSEIL D’ETAT
+LE CONSEIL D’ÉTAT
 Arrête:
 La loi ci-dessus doit être publiée dans la Feuille d’avis officielle.
 Le délai de référendum expire le ................
@@ -93,7 +93,7 @@ Les décisions du Tribunal fédéral ou du Conseil fédéral entraînant la susp
 également mentionnées.
 Art. 10 Promulgation
 Le Conseil d’Etat promulgue les lois constitutionnelles et les lois (1) au moyen d’un arrêté publié lui-même à la suite du texte et ainsi conçu :
-LE CONSEIL D’ETAT,
+LE CONSEIL D’ÉTAT,
 vu l’expiration du délai de référendum;
 ou
 vu l’acceptation par le Conseil général, en date du .............. de la loi constitutionnelle (ou de la loi) ci-dessus;
@@ -120,24 +120,32 @@ Art. 14 Frais
 Les frais d’établissement et d’entretien des panneaux ainsi que les frais d’affichage sont à la charge des communes.
 Art. 15 Publications officielles
 Les publications officielles peuvent être consultées sans frais par le public à la chancellerie d’Etat, qui en assure également la vente.
-Art. 16 Recueil des lois
-Publication
+Art. 16(7) Publication du recueil des lois
+Le « Recueil authentique des lois et actes du gouvernement de la République et canton de Genève » (ci-après : recueil) présentant dans l’ordre chronologique les actes visés à l’article
+17 de la loi paraît annuellement. Il est préparé et publié par les soins du service de la législation de la chancellerie d’Etat en version imprimée et sous forme électronique.
+Art. 17(7) Editions du recueil des lois
+Edition imprimée
 
-Le « Recueil authentique des lois et actes du gouvernement de la République et canton de Genève » paraît chaque année. Il est publié par les soins de la chancellerie d’Etat.
-Art. 17 Forme
 1 Le recueil est imprimé dans le format normal A/5 (148 / 210 mm).
 2 Une table des matières par ordre chronologique est placée au début de chaque volume.
-3 Une table des matières par ordre alphabétique est placée à la fin de chaque volume.
+3 Une table des matières par ordre alphabétique est placée à la fin de chaque tome.
 4 Il est publié en outre une table alphabétique décennale.
-Art. 18 Recueil systématique
-Publication
+Edition électronique
 
-La chancellerie d’Etat est chargée de la publication du « Recueil officiel systématique de la législation genevoise en vigueur ».
-Art. 19 Forme
-Le recueil est imprimé dans le format normal A/5 (148 / 210 mm). Le recueil comprend :
-a) une table des matières systématique;
-b) une table des matières chronologique;
-c) une table des matières alphabétique.
+5 Le recueil est en outre préparé et publié sous forme électronique dans la publication électronique générique « Solution Internet pour la législation » (en abrégé : SIL) éditée par la
+chancellerie d’Etat.
+Art. 18(7) Publication du recueil systématique
+Le service de la législation de la chancellerie d’Etat est chargé de la correction, de la mise à jour et de la publication sous forme consolidée du « Recueil officiel systématique de la
+législation genevoise en vigueur » (ci‑après : recueil systématique). Il est publié par les soins de la chancellerie d’Etat en version imprimée et sous forme électronique.
+Art. 19(7) Editions du recueil systématique
+Edition imprimée
+
+1 Le recueil systématique est imprimé dans le format normal A/5 (148 / 210 mm). Il comprend une table des matières systématique et une table des abréviations cantonales.
+Edition électronique
+
+2 Le recueil systématique est par ailleurs édité en version électronique constamment tenue à jour :
+a) sur le site Internet du service de la législation;
+b) dans la « Solution Internet pour la législation ».
 Art. 20 Imprimés
 La chancellerie d’Etat fixe la procédure relative à l’impression et à l’expédition des affiches et des communiqués officiels.
 Art. 21 Clause abrogatoire
@@ -171,6 +179,7 @@ Entrée en vigueur
 06.11.2002
 30.05.2006
 18.05.2010
+21.12.2011
 
 06.05.1960
 25.05.1989
@@ -178,6 +187,7 @@ Entrée en vigueur
 14.11.2002
 30.05.2006
 18.05.2010
+29.12.2011
 
 Modifications :
 1. n.t. : 6/a-b, 8 phr. 1, 10 phr. 1, 10 in fine
@@ -186,3 +196,4 @@ Modifications :
 4. n.t. : 5A; a. : 5B-5C
 5. n.t. : rectification selon 7C/1, B 2 05 (13)
 6. n.t. : rectification selon 7C/1, B 2 05 (13)
+7. n.t. : 5, 16, 17, 18, 19
