@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 6 05.01"
 title: "Règlement d’application de la loi sur l’administration des communes"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/173972/fr"
+version: "2011-12-29"
+source: "https://www.lexfind.ch/tolv/173973/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31291"
 format: "pdf"
 ---
@@ -148,7 +148,8 @@ c) l’octroi de subventions uniques pour l’achat, la création et l’amélio
 d) l’octroi de prêts et l’acquisition de participations dans le cadre de l’accomplissement de tâches publiques;
 e) les transferts du patrimoine financier dans le patrimoine administratif.
 3 Un investissement est une dépense destinée à des biens dont l’existence et l’usage doivent être garantis pendant une certaine durée.
-4 Une dépense d’investissement jusqu’à 100 000 F pour un seul objet peut, le cas échéant, être incluse dans un crédit budgétaire.
+4 Une dépense d’investissement jusqu’à 100 000 F pour un seul objet peut, le cas échéant, être incluse dans un crédit budgétaire, sauf lorsque le crédit est prévu pour l’étude et la
+réalisation d’installation de vidéosurveillance.(14)
 5 Un crédit doit également être demandé au conseil municipal pour tout placement du patrimoine financier, sous réserve de l’article 48, lettre j, de la loi qui donne la compétence au
 conseil administratif, au maire après consultation de ses adjoints ou à un adjoint dans le cadre de ses fonctions déléguées, d’opérer des placements financiers.
 Art. 31(2) Montant brut
@@ -167,8 +168,8 @@ Art. 34(2) Amortissement
 1 Tout crédit d’engagement pour des dépenses d’investissement doit prévoir la durée et la période d’amortissement, conformément à l’article 1, alinéa 2, et à l’article 4 de la loi sur la
 gestion administrative et financière de l’Etat de Genève du 7 octobre 1993.(8)
 2 La durée d’amortissement des actifs est fixée en fonction de leur dépréciation effective ou selon leur durée d’utilisation. (8)
-3 Un crédit d’engagement en cours doit être amorti selon la méthode linéaire sur la base du crédit net voté, pour autant que les annuités ne dépassent pas le montant total engagé à la
 
+3 Un crédit d’engagement en cours doit être amorti selon la méthode linéaire sur la base du crédit net voté, pour autant que les annuités ne dépassent pas le montant total engagé à la
 fin de l’exercice concerné.(8)
 4 L’amortissement doit être réajusté dès que le crédit est bouclé, sur les annuités restant à courir.
 5 En règle générale, la première annuité d’amortissement doit être inscrite au budget qui suit le vote du crédit d’engagement.
@@ -254,8 +255,8 @@ a) les charges et revenus d’un exercice;
 b) l’amortissement économique des investissements;
 c) les attributions et les prélèvements aux financements spéciaux;
 d) les imputations internes;
-e) le solde du compte de fonctionnement qui modifie exclusivement la fortune nette ou le découvert.
 
+e) le solde du compte de fonctionnement qui modifie exclusivement la fortune nette ou le découvert.
 Art. 46(2) Compte d’investissement
 Contenu
 
@@ -332,8 +333,8 @@ Art. 59(2) Remarques de l’organe de contrôle fiduciaire
 1 Si, lors de ses vérifications, l’organe de contrôle fiduciaire constate des irrégularités, il invite le conseil administratif ou le maire à régulariser la situation dans un délai approprié.
 2 Si ce délai n’est pas observé, l’organe de contrôle fiduciaire doit en informer le département.
 Art. 60(2) Opérations délictueuses
-Si l’organe de contrôle fiduciaire découvre des opérations délictueuses, au sens du droit pénal, il l’annonce immédiatement et simultanément au conseil administratif ou au maire et au
 
+Si l’organe de contrôle fiduciaire découvre des opérations délictueuses, au sens du droit pénal, il l’annonce immédiatement et simultanément au conseil administratif ou au maire et au
 département.
 Art. 61(2) Contrôle par le département
 Le contrôle effectué par le département, conformément à l’article 73, alinéa 4, de la loi, est facturé annuellement aux communes.
@@ -404,12 +405,14 @@ vigueur
 28.02.2006
 20.12.2006
 18.05.2010
+21.12.2011
 
 03.12.2001
 06.03.2003
 28.02.2006
 01.06.2007
 18.05.2010
+29.12.2011
 
 Modifications :
 1. n.t. : 21/2, 24, 30; a. : 22, 25-26, 29
@@ -430,3 +433,4 @@ n.t. : 34/1-3, 34/6, 34/7b
 11. n.t. : rectification selon 7C/1, B 2 05 (1)
 12. a. : 56/1c (d. : 56/1d >> 56/1c)
 13. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+14. n.t. : 30/4
