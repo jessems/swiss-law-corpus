@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 05.20"
 title: "Règlement concernant le calcul de la capacité financière des communes"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172185/fr"
+version: "2011-12-29"
+source: "https://www.lexfind.ch/tolv/172186/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31119"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 3 avril 1974
 (Entrée en vigueur : 1 er janvier 1973)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 Art. 1 Principes de base
 La capacité financière des communes est mesurée au moyen des 4 indices suivants :
@@ -52,7 +52,7 @@ Art. 5 Indice des revenus par élève
 1 L’indice des revenus par rapport aux élèves des écoles communales se calcule en divisant tout d’abord les revenus d’une année, déterminés selon l’article 3, par le nombre d’élèves
 des degrés enfantin et primaire recensés lors de la rentrée scolaire de cette même année. (4)
 2 Le quotient ainsi obtenu pour chaque commune est ensuite converti en indice, la moyenne cantonale étant égale à 100.
-3 Sont pris en considération les élèves des degrés enfantin et primaire fréquentant les écoles sises sur le territoire de la commune.
+3 Sont pris en considération les élèves de l’enseignement primaire fréquentant les écoles sises sur le territoire de la commune. (11)
 Art. 6 (6) Indice du domaine public à charge des communes
 1 L'indice des revenus par rapport au domaine public se calcule en divisant tout d'abord les revenus d'une année, déterminés selon l'article 3, par la surface de ce domaine au 31
 décembre de cette même année.(7)
@@ -121,6 +121,7 @@ Entrée en vigueur
 28.02.2006
 11.11.2008
 18.05.2010
+21.12.2011
 
 28.10.1976
 03.03.1977
@@ -132,6 +133,7 @@ Entrée en vigueur
 28.02.2006
 11.11.2008
 18.05.2010
+29.12.2011
 
 Modifications :
 1. n.t. : 3/1f
@@ -144,3 +146,4 @@ Modifications :
 8. n.t. : rectification selon 7C/1, B 2 05 (11)
 9. n.t. : rectification selon 7C/1, B 2 05 (11/4)
 10. n.t. : rectification selon 7C/1, B 2 05 (11/1)
+11. n.t. : 5/3
