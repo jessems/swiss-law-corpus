@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 15.01"
 title: "Règlement d’application de la loi sur les archives publiques"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/177309/fr"
+version: "2011-12-29"
+source: "https://www.lexfind.ch/tolv/177311/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31590"
 format: "pdf"
 ---
@@ -29,22 +29,8 @@ Art. 1 Autorités compétentes
 (ci‑après : la loi).
 2 Les Archives d’Etat sont rattachées au département et exercent les compétences qui leur sont attribuées par la loi et le présent règlement.
 
-Titre II Commission consultative des archives publiques
-Art. 2 Nomination et durée du mandat
-1 La commission consultative des archives publiques (ci-après : la commission) est composée de 9 membres, désignés par le Conseil d’Etat pour une durée de 4 ans, au début de
-chaque législature.
-2 Leur mandat débute au mois de juin.
-Art. 3 Composition
-1 Elle est composée de 9 membres, dont un représentant des communes, choisis pour leurs compétences et représentant les producteurs et les utilisateurs d’archives.
-2 L’archiviste d’Etat assiste de droit aux séances de la commission.
-3 Selon la nécessité, la commission peut entendre les avis d’autres experts.
-Art. 4 Présidence
-La commission désigne son président et son vice-président.
-Art. 5 Secrétariat
-Le secrétariat de la commission est assuré par les Archives d’Etat.
-Art. 6 Convocation
-1 La commission se réunit au moins une fois par an. Elle est convoquée par son président.
-2 Un procès-verbal de chaque séance est tenu.
+Titre II(3)
+[Art. 2, 3, 4, 5, 6] (3)
 
 Titre III Organisation de l’archivage
 Art. 7 Archivistes des institutions publiques
@@ -93,7 +79,6 @@ e) les documents prêtés doivent être, avant leur expédition, répertoriés, 
 f) les frais de port et d’assurance sont à la charge des bénéficiaires du prêt.
 2 Le prêt des documents exclus à l’alinéa 1 est soumis à l’autorisation du magistrat responsable, sur préavis des Archives d’Etat. Les conditions fixées aux lettres a à f restent
 applicables.
-
 Art. 14 Archives informatiques
 1 Les Archives d’Etat élaborent un concept et des directives sur l’archivage des données informatiques.
 2 Le concept est approuvé par le Conseil d’Etat.
@@ -108,6 +93,10 @@ Art. 16 Consultation
 classement, des inventaires, index et autres instruments de recherche conventionnels ou numériques.
 2 Les responsables des Archives d’Etat, respectivement des institutions publiques, attirent l’attention des utilisateurs sur les dispositions légales administratives, civiles et pénales
 protégeant l’ordre public et la personnalité.
+Calcul du délai de protection
+
+3 Le dernier apport organique au dossier, au sens de l’article 12, alinéa 3, de la loi, déterminant l’année de clôture du dossier à partir de laquelle court le délai de protection se définit
+comme l’ultime ajout d’un document présentant un lien matériel avec le dossier et intégré à celui-ci.(3)
 Art. 17 Modalités
 1 L’utilisateur qui souhaite consulter des documents visés à l’article 12, alinéa 2 de la loi, du vivant de la personne concernée, doit fournir une autorisation écrite de celle-ci.
 2 L’utilisateur qui souhaite consulter des archives avant l’expiration des délais prévus aux alinéas 1 et 2 de l’article 12 de la loi formule une demande écrite auprès de l’autorité
@@ -187,8 +176,9 @@ Portefeuille historique
 Manuscrits historiques
 
 Classement général par fonds
-1 ère section : Conseils
+1 re section : Conseils
 2 e section : Politique intérieure
+
 3 e section : Politique extérieure
 4 e section : Confédération
 5 e section : Administrations publiques
@@ -230,10 +220,13 @@ Entrée en vigueur
 
 28.02.2006
 18.05.2010
+21.12.2011
 
 28.02.2006
 18.05.2010
+29.12.2011
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1)
 2. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+3. n. : 16/3; a. : titre II, 2, 3, 4, 5, 6
