@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 10.03"
 title: "Règlement sur les émoluments de l'administration cantonale"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/176349/fr"
+version: "2011-12-29"
+source: "https://www.lexfind.ch/tolv/176351/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31503"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 15 septembre 1975
 (Entrée en vigueur : 1 er janvier 1976)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Chapitre I Principes
@@ -71,10 +71,12 @@ e) Acte de signalement
 10 F(19)
 
 Chapitre III Administration cantonale
-Art. 10(4) Travaux et recherches
-Pour les recherches diverses, la chancellerie et les départements perçoivent un émolument de 20 F à 200 F de l’heure.
-Art. 10A(6) Reproduction de documents
-Par photocopie de page ou fraction de page, la chancellerie et les départements perçoivent un émolument de 2 F, et de 1 F à partir de la 11 e page.
+Art. 10(22) Travaux et recherches
+Pour les recherches diverses, lorsque la requête implique un traitement informatique simple, des recherches ou des opérations dont le temps consacré excède la demi-heure, la
+chancellerie d'Etat et les départements perçoivent un émolument de 100 F de l’heure, puis 50 F par demi-heure supplémentaire.
+Art. 10A(22) Reproduction de documents
+Par photocopie, télécopie ou impression de page (ou fraction de page), au‑delà de 10 pages et jusqu’à 20 pages, il est perçu un montant forfaitaire de 30 F, puis 1 F supplémentaire par
+page à partir de la 21e .
 
 Chapitre IV Dispositions finales et transitoires
 Art. 11(4) Clause abrogatoire
@@ -147,9 +149,11 @@ Entrée en vigueur
 
 30.05.2007
 18.12.2008
+21.12.2011
 
 07.06.2007
 01.01.2009
+29.12.2011
 
 Modifications :
 1. n. : 2/f
@@ -177,3 +181,4 @@ n.t. : 7/a, 7/b;
 a. : 7 (sous-note), 8/b ( d. : 8/c-d >> 8/a-b), 9/a-c ( d. : 9/d-h >> 9/a-e)
 20. n.t. : 9/b
 21. a. : 7/a-f (d. : 7/g-h >> 7/a-b), 8/b
+22. n.t. : 10, 10A
