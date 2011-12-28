@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.26"
 title: "Règlement du cycle d'orientation"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/179809/fr"
+version: "2011-12-29"
+source: "https://www.lexfind.ch/tolv/179810/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31862"
 format: "pdf"
 ---
@@ -147,8 +147,8 @@ Art. 18 Scolarisation des enfants
 semaine qui suit leur arrivée à Genève.
 2 Les enfants qui se présentent pour la première fois à l'école sont placés en principe dans le degré et le type de classe qui correspondent à leur âge et à leur niveau de formation
 antérieur. Des épreuves pédagogiques, des tests de raisonnement et/ou un temps d'essai peuvent leur être imposés.
-Art. 19 Dispenses d'âge
-Les modalités d'octroi des dispenses sont fixées par le règlement relatif aux dispenses d'âge, du 12 juin 1974.
+Art. 19(3) Dispense d'âge
+Les modalités d'octroi des dispenses d'âge sont fixées par le règlement relatif aux dispenses d'âge, du 21 décembre 2011.
 
 Chapitre VI Organisation
 Art. 20 Regroupements et sections
@@ -659,11 +659,14 @@ Entrée en vigueur
 30.08.2010
 
 01.01.2011
+21.12.2011
 
 01.01.2011
+29.12.2011
 
 Modifications :
 1. n. : (d. : 62-66 >> 63-67) 62, (d. : 70-74 >> 76-80) 70, 71, 72, 73, 74, 75;
 n.t. : 36/4, 61, 63/2, 65, 66/2, 67/2, 68, 69, 76, 77;
 a. : 67
 2. n.t. : rectification selon 7C/1, B 2 05 (77 (note), 77/1)
+3. n.t. : 19
