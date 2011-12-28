@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2011-06-16"
-source: "https://www.lexfind.ch/tolv/169606/fr"
+version: "2011-12-29"
+source: "https://www.lexfind.ch/tolv/169608/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -104,6 +104,23 @@ La responsabilité pour actes illicites commis par un membre du personnel est r�
 Art. 14 Responsabilité pénale
 Indépendamment des sanctions administratives qui peuvent leur être infligées en application du présent règlement, les membres du personnel qui enfreignent leurs devoirs de service
 restent passibles des peines prévues par les dispositions pénales fédérales et cantonales.
+Art. 14A(23)Prise en charge des frais de procédure et honoraires d'avocat
+1 Les frais de procédure et honoraires d'avocat effectifs à la charge d'un membre du personnel en raison d'une procédure de nature civile, pénale ou administrative initiée contre lui par
+des tiers pour des faits en relation avec son activité professionnelle sont pris en charge par l'Etat pour autant que, cumulativement :
+a) la procédure ne soit pas initiée par l'Etat lui-même;
+b) le membre du personnel n'ait pas commis de faute grave et intentionnelle.
+2 Les frais de procédure et honoraires d'avocat effectifs liés à une procédure initiée par un membre du personnel en relation avec son activité professionnelle sont également pris en
+charge pour autant que, cumulativement :
+a) le membre du personnel concerné ait obtenu au préalable l'accord du chef de département, quant à la procédure à intenter;
+b) le membre du personnel n'ait pas commis de faute grave et intentionnelle;
+c) la procédure ne soit pas dirigée contre l'Etat.
+3 La prise en charge des frais de procédure et honoraires d'avocat intervient en principe sous forme d'avances en cours de procédure, sur la base d'une décision du chef du
+département.
+4 La prise en charge s'élève au maximum aux montants à la charge du membre du personnel, sur la base de justificatifs détaillés. Le département revoit en particulier l'exactitude, la
+pertinence et la quotité des demandes de provisions et des factures produites. Il peut demander au membre du personnel concerné de les faire taxer.
+5 La prise en charge des frais de procédure et honoraires d'avocat est subsidiaire à la couverture de ceux-ci par une éventuelle assurance de l'Etat ou du membre du personnel
+concerné, par un syndicat ou une association professionnelle ou par un autre tiers.
+6 Les dépens judiciairement alloués au membre du personnel sont cédés à l'Etat. Ceux auxquels le membre du personnel est condamné sont remboursés par l'Etat.
 Art. 15 Inventions
 1 Les inventions, brevetables ou non, qu’un membre du personnel a faites ou auxquelles il a participé dans l’exercice de son activité au service de l’Etat, et en exécution de son cahier
 des charges, appartiennent à l’Etat.
@@ -161,6 +178,7 @@ Art. 22 Exécution du travail
 de perfectionnement prévus à l’article 12.
 Art. 23 Devoirs d’autorité
 Les membres du personnel chargés de fonctions d’autorité sont tenus, en outre :
+
 a) d’organiser le travail de leur service;
 b) de diriger leurs subordonnés, d’en coordonner et contrôler l’activité;
 c) de veiller à la réalisation des tâches incombant à leur service;
@@ -177,7 +195,6 @@ décence.
 4 Des contrôles statistiques et non individualisés de l'utilisation des ressources informatiques par le personnel peuvent être effectués.
 5 Lorsque les intérêts prépondérants de l’Etat de Genève, tels que la sécurité informatique ou le bon fonctionnement du service, l’exigent, des contrôles individualisés, et le cas échéant
 un accès à la liste des appels et à leur durée, au poste de travail informatique ou au compte de messagerie, peuvent être ordonnés par le chef du département ou son secrétaire
-
 général. Ces mesures respectent, dans toute la mesure du possible, la sphère privée des membres du personnel concernés.(18)
 6 Le collège des secrétaires généraux précise par voie de directive l'utilisation de ces ressources par les membres du personnel et les mesures de contrôle y relatives. (18)
 Art. 24 Absences
@@ -244,6 +261,7 @@ f) le Jeûne genevois; (a)
 g) le 25 décembre ou le 26 décembre, si le 25 décembre tombe un dimanche;
 h) le 31 décembre.
 2 Les membres du personnel qui assurent, ces jours-là, un service permanent ou de nécessité sont mis au bénéfice d’un congé de remplacement sans majoration.
+
 Autres congés
 
 3 Les membres du personnel ont droit, en règle générale entre Noël et nouvel an, à un jour de congé dont le Conseil d’Etat arrête la date.
@@ -361,6 +379,7 @@ Art. 40 Compensation
 L’Etat ne peut compenser le traitement avec une créance contre le membre du personnel que dans la mesure où le traitement est saisissable; toutefois, les créances dérivant d’un
 dommage causé intentionnellement peuvent être compensées sans restriction.
 Art. 41 Service obligatoire
+
 1 En cas d’absence pour cause de service militaire, de service civil ou de protection civile obligatoires, le membre du personnel de nationalité suisse a droit à la totalité de son
 traitement. Les allocations pour perte de salaire et de gain dues par la caisse de compensation sont acquises à l’Etat, jusqu’à concurrence du traitement versé.
 2 Pendant la première année d’activité, le traitement n’est pas versé durant l’école de recrues.
@@ -374,7 +393,6 @@ Art. 42(7)
 Art. 43 Assurance-accidents
 1 L’Etat pourvoit à l’assurance des membres du personnel contre les accidents professionnels et non professionnels, conformément aux dispositions de la loi fédérale sur l’assuranceaccidents, du 20 mars 1981.
 2 La prime d’assurance contre les accidents non professionnels est à la charge du membre du personnel.
-
 3 Les prestations sont celles prévues par la loi fédérale sur l’assurance-accidents, du 20 mars 1981, et, le cas échéant, par le règlement concernant les prestations complémentaires
 aux magistrats et aux membres du personnel de l’Etat en cas d’accidents, du 21 décembre 1983.
 
@@ -439,6 +457,7 @@ Art. 49(15)
 
 Chapitre III Mise au concours des fonctions permanentes
 Art. 50 Ouverture d’inscription
+
 1 Lorsqu’une fonction permanente est à pourvoir, une inscription est ouverte au sein de l’administration.
 2 Une inscription publique peut aussi être ouverte. (15)
 3 Lors de toute inscription, le chef du département peut pressentir la candidature d'une personne qu'il estime avoir la qualification requise pour occuper le poste. (15)
@@ -451,9 +470,20 @@ examens ont lieu, les candidats qui y sont soumis sont informés des résultats 
 Art. 52 Choix
 1 A compétences et qualités égales, la préférence est donnée aux candidats qui sont déjà fonctionnaires ou employés.
 2 Les candidats sont informés de la décision. (15)
+Art. 52A(24) Renseignements complémentaires
+1 Lorsque les documents fournis par les candidats ne donnent pas tous les renseignements nécessaires à l’évaluation des candidatures, des tests de la personnalité ou des tests
+d’évaluation des potentiels peuvent être effectués.
+2 Le consentement explicite préalable des candidats est requis pour :
+a) les tests de personnalité et d’évaluation des potentiels;
+b) les demandes d’information auprès d’anciens employeurs;
+c) les expertises graphologiques.
+3 Préalablement à l’expression de leur consentement, les candidats doivent être informés du but des tests ou expertises, de l’usage qui sera fait des résultats de ceux-ci et du cercle des
+personnes qui auront connaissance de ces résultats.
+4 Chaque candidat soumis aux tests ou expertises visés à l’alinéa 2 reçoit copie des résultats et des éventuels commentaires ou analyses de ceux-ci.
+5 Les documents et renseignements obtenus sur les candidats en application de l’alinéa 2 sont détruits à la fin de la procédure d’engagement, sauf accord explicite contraire de la
+personne concernée. Une éventuelle conservation ne saurait excéder 1 an pour un candidat non retenu.
 
 Chapitre IV Traitement
-
 Art. 53 Principe
 1 Le traitement du fonctionnaire est fixé dans les limites des lois et règlements. (15)
 2 Le fonctionnaire a droit à son traitement dès le jour où il occupe sa fonction et jusqu’au jour où il cesse de l’occuper, pour cause de démission ou pour toute autre cause.
@@ -509,6 +539,7 @@ Titre VIII Dispositions particulières aux auxiliaires
 Chapitre I Conditions
 Art. 60 Conditions
 1 Peut être engagée comme auxiliaire, toute personne définie à l’article 7 de la loi et, pour les personnes majeures, capable, en règle générale, d’exercer ses droits civils.
+
 2 L’engagement d’un mineur est soumis à l’accord écrit de ses parents ou de son représentant légal.
 3 L’engagement d’une personne sous patronage est possible avec l’accord écrit de l’autorité de patronage.
 Art. 61(15)
@@ -584,6 +615,7 @@ e) la durée des vacances;
 f) les délais de congé.
 
 Chapitre II Organisation
+
 Art. 77 Organisation
 1 Le genre de formation et le programme du stage sont déterminés par l’office du personnel, d’entente avec le directeur du stage.
 2 Dans la mesure du possible, le stage est organisé de façon à permettre au stagiaire de se présenter aux examens de fin d'apprentissage prévus par la loi fédérale sur la formation
@@ -607,7 +639,6 @@ Art. 81(7)
 
 Chapitre V Fin des rapports de service
 Art. 82 Résiliation des rapports de service
-
 1 Pendant toute la durée du stage, l’Etat et le stagiaire peuvent l’un et l’autre résilier les rapports de service.
 2 Si le stage a duré moins d’un an, le délai de résiliation est d’un mois pour la fin d’un mois.
 3 S’il a duré un an ou plus, il est de 2 mois pour la fin d’un mois.
@@ -665,6 +696,7 @@ Art. 90 Composition
 4 Le secrétariat de la commission est assuré par l’office du personnel.
 Art. 91(3) Congé
 En plus du temps nécessaire pour participer aux séances de travail, les membres de la commission paritaire représentant le personnel sont mis au bénéfice d’un congé de 5 jours
+
 ouvrables par année, sans retenue de traitement, pour l’exercice de leur mandat.
 Art. 92 Durée – Désignation
 1 La commission paritaire est constituée pour une durée de 4 ans après chaque renouvellement du Conseil d’Etat. Elle entre en fonctions le 1 er avril suivant.
@@ -754,11 +786,15 @@ vigueur
 02.03.2011
 06.04.2011
 08.06.2011
+14.12.2011
+21.12.2011
 
 31.08.2010
 15.03.2011
 14.04.2011
 16.06.2011
+17.12.2011
+29.12.2011
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -794,3 +830,5 @@ n.t. : 23A (note), 23A/1, 23A/5, 23A/6
 20. n. : 44/6, 44/7; n.t. : 44/3, 44/5
 21. a. : 4
 22. a. : 12/4 (d. : 12/5 >> 12/4)
+23. n. : 14A
+24. n. : 52A
