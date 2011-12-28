@@ -4,8 +4,8 @@ sr: "0.672.964.91"
 eli: "https://fedlex.data.admin.ch/eli/cc/1992/2011_2011_2011"
 title: "Convention du 2 septembre 1991 entre la Confédération suisse et la République de Pologne en vue d'éviter les doubles impositions en matière d'impôts sur le revenu et sur la fortune (avec prot. et ac. amiable)"
 lang: "fr"
-version: "2011-10-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2011_2011_2011/20111017/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2011_2011_2011-20111017-fr-pdf-a.pdf"
+version: "2011-12-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1992/2011_2011_2011/20111229/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1992-2011_2011_2011-20111229-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Conclue le 2 septembre 1991
 Approuvée par l’Assemblée fédérale le 2 juin 19922
 Instruments de ratification échangés le 25 septembre 1992
 Entrée en vigueur le 25 septembre 1992
-(Etat le 17 octobre 2011)
+(Etat le 29 décembre 2011)
 
 Le Conseil fédéral suisse
 et
@@ -130,10 +130,8 @@ Impôts sur le revenu et sur la fortune. Conv. avec la Pologne
 
 f)
 
-l’expression «trafic international» désigne tout transport effectué par un
-navire ou un aéronef exploité par une entreprise dont le siège de direction
-effective est situé dans un Etat contractant, sauf lorsque le navire ou
-l’aéronef n’est exploité qu’entre des points situés dans l’autre Etat contractant;
+l’expression «trafic international» désigne tout transport effectué par un navire ou un aéronef exploité par une entreprise dont le siège de direction effective est situé dans un Etat contractant, sauf lorsque le navire ou l’aéronef
+n’est exploité qu’entre des points situés dans l’autre Etat contractant;
 
 g)
 
@@ -162,8 +160,7 @@ Résident
 désigne toute personne qui, en vertu de la législation de cet Etat, est assujettie à
 l’impôt dans cet Etat, en raison de son domicile, de sa résidence, de son siège de
 direction ou de tout autre critère de nature analogue et s’applique aussi bien à cet
-Etat qu’à toutes ses subdivisions politiques et collectivités locales. Elle exclut
-cependant toute personne qui n’est assujettie à l’impôt dans cet Etat que pour des
+Etat qu’à toutes ses subdivisions politiques et collectivités locales. Elle exclut cependant toute personne qui n’est assujettie à l’impôt dans cet Etat que pour des
 revenus de sources de cet Etat ou des biens se trouvant dans cet Etat.
 2. Lorsque, selon les dispositions du paragraphe 1, une personne physique est un
 résident des deux Etats contractants, sa situation est réglée de la manière suivante:
@@ -181,9 +178,7 @@ l’Etat avec lequel ses liens personnels et économiques sont les plus étroits
 b)
 
 si l’Etat où cette personne a le centre de ses intérêts vitaux ne peut pas être
-déterminé, ou si elle ne dispose d’un foyer d’habitation permanent dans
-aucun des Etats, elle est considérée comme un résident de l’Etat où elle
-séjourne de façon habituelle;
+déterminé, ou si elle ne dispose d’un foyer d’habitation permanent dans aucun des Etats, elle est considérée comme un résident de l’Etat où elle séjourne de façon habituelle;
 
 Nouvelle teneur selon l’art. II du Prot. du 20 avril 2010 approuvé par l’Ass. féd. le
 17 juin 2011, en vigueur depuis le 17 oct. 2011 (RO 2011 4893 4891; FF 2010 5101).
@@ -399,8 +394,7 @@ contractant, ou que
 b)
 
 les mêmes personnes participent directement ou indirectement à la direction,
-au contrôle ou au capital d’une entreprise d’un Etat contractant et d’une
-entreprise de l’autre Etat contractant,
+au contrôle ou au capital d’une entreprise d’un Etat contractant et d’une entreprise de l’autre Etat contractant,
 
 et que, dans l’un et l’autre cas, les deux entreprises sont, dans leurs relations commerciales ou financières, liées par des conditions convenues ou imposées, qui diffèrent de celles qui seraient convenues entre des entreprises indépendantes, les bénéfices qui, sans ces conditions, auraient été réalisés par l’une des entreprises mais n’ont
 pu l’être en fait à cause de ces conditions, peuvent être inclus dans les bénéfices de
@@ -414,10 +408,9 @@ des entreprises indépendantes, les autorités compétentes des Etats contractan
 peuvent se consulter en vue de parvenir à un accord sur les ajustements des bénéfices dans les deux Etats contractants.
 3. Un Etat contractant ne rectifiera pas les bénéfices d’une entreprise dans les cas
 visés au paragraphe 1 après l’expiration des délais prévus par sa législation nationale
-et, dans tous les cas, après cinq ans à compter de la fin de l’année au cours de
-laquelle les bénéfices qui feraient l’objet d’une telle rectification auraient été réalisés
-par une entreprise de cet Etat. Le présent paragraphe ne s’applique pas en cas de
-fraude ou d’omission volontaire.
+et, dans tous les cas, après cinq ans à compter de la fin de l’année au cours de laquelle les bénéfices qui feraient l’objet d’une telle rectification auraient été réalisés par
+une entreprise de cet Etat. Le présent paragraphe ne s’applique pas en cas de fraude
+ou d’omission volontaire.
 Art. 10
 
 Dividendes
@@ -437,16 +430,14 @@ mais si le bénéficiaire effectif des dividendes est un résident de l’autre 
 2. a.6
 
 Nonobstant le par. 2, les dividendes versés par une société résidant dans un
-Etat contractant à une personne résidant dans l’autre Etat contractant ne
-peuvent être imposés que par cet autre Etat lorsque le bénéficiaire est:
+Etat contractant à une personne résidant dans l’autre Etat contractant ne peuvent être imposés que par cet autre Etat lorsque le bénéficiaire est:
 (i) une société (autre qu’une société de personnes) qui détient directement,
 depuis 24 mois sans interruption à la date du versement des dividendes,
 au moins 10 % du capital de la société versant ces dividendes; ou
 (ii) un fonds de prévoyance ou une institution comparable proposant des
-plans de prévoyance auxquels les personnes physiques peuvent participer pour assurer leur prévoyance, dans la mesure où ce fonds de
-prévoyance ou cette institution comparable est reconnu fiscalement et a
-été fondé en vertu du droit de l’autre Etat contractant et dans la mesure
-où il est soumis à la surveillance nécessaire.
+plans de prévoyance auxquels les personnes physiques peuvent participer pour assurer leur prévoyance, dans la mesure où ce fonds de prévoyance ou cette institution comparable est reconnu fiscalement et a été
+fondé en vertu du droit de l’autre Etat contractant et dans la mesure où
+il est soumis à la surveillance nécessaire.
 
 2. b.7
 
@@ -500,8 +491,7 @@ proviennent et selon la législation de cet Etat; mais si le bénéficiaire effe
 intérêts est un résident de l’autre Etat contractant, l’impôt ainsi établi ne peut excéder 5 % du montant brut des intérêts.
 2. a.10 Nonobstant le par. 2, les intérêts versés par une société résidant dans un Etat
 contractant à une personne résidant dans l’autre Etat contractant ne peuvent
-être imposés que par cet autre Etat lorsque le bénéficiaire est une société
-(autre qu’une société de personnes) associée à la société qui verse les intérêts.
+être imposés que par cet autre Etat lorsque le bénéficiaire est une société (autre qu’une société de personnes) associée à la société qui verse les intérêts.
 3. Le terme «intérêts» employé dans le présent article désigne les revenus des
 créances de toute nature, assorties ou non de garanties hypothécaires ou d’une clause
 de participation aux bénéfices du débiteur, et notamment les revenus des fonds
@@ -554,9 +544,7 @@ elles proviennent et selon la législation de cet Etat; mais si le bénéficiair
 redevances est un résident de l’autre Etat contractant, l’impôt ainsi établi ne peut
 excéder 5 % du montant brut des redevances.
 2. a.13 Nonobstant le par. 2, les redevances versées par une société résidant dans un
-Etat contractant à une personne résidant dans l’autre Etat contractant ne
-peuvent être imposées que par cet autre Etat lorsque le bénéficiaire est une
-société (autre qu’une société de personnes) associée à la société qui verse les
+Etat contractant à une personne résidant dans l’autre Etat contractant ne peuvent être imposées que par cet autre Etat lorsque le bénéficiaire est une société (autre qu’une société de personnes) associée à la société qui verse les
 redevances.
 3.14 Le terme «redevances» employé dans le présent article désigne les rémunérations de toute nature payées pour l’usage ou la concession de l’usage d’un droit
 d’auteur sur une œuvre littéraire, artistique ou scientifique, y compris les films
@@ -830,25 +818,21 @@ b)19 Lorsqu’un résident de Pologne reçoit des revenus qui, conformément aux
 dispositions des art. 10, 11, 12 et 13 sont imposables en Suisse, la Pologne
 accorde, sur l’impôt qu’elle perçoit sur les revenus de cette personne, une
 déduction d’un montant égal à l’impôt sur le revenu payé en Suisse. Cette
-déduction ne peut toutefois excéder la fraction de l’impôt, calculé avant
-déduction, correspondant à ces éléments de revenus imposables en Suisse.
+déduction ne peut toutefois excéder la fraction de l’impôt, calculé avant déduction, correspondant à ces éléments de revenus imposables en Suisse.
 2. En Suisse, la double imposition est éliminée de la manière suivante:
 a)20 Lorsqu’un résident de Suisse reçoit des revenus ou possède de la fortune qui,
-conformément aux dispositions de la Convention, sont imposables en
-Pologne, la Suisse exonère ces revenus ou cette fortune d’impôt, sous
-réserve des dispositions de la let. b, mais peut, pour calculer le montant de
-l’impôt sur le reste des revenus ou de la fortune de ce résident, appliquer le
-même taux que si les revenus ou la fortune en question n’avaient pas été
-exonérés. L’exonération des gains en capital visés au par. 3a de l’art. 13
-n’est consentie que sur présentation de la preuve de l’impôt sur les gains en
-capital payé en Pologne.
+conformément aux dispositions de la Convention, sont imposables en Pologne, la Suisse exonère ces revenus ou cette fortune d’impôt, sous réserve des
+dispositions de la let. b, mais peut, pour calculer le montant de l’impôt sur le
+reste des revenus ou de la fortune de ce résident, appliquer le même taux que
+si les revenus ou la fortune en question n’avaient pas été exonérés.
+L’exonération des gains en capital visés au par. 3a de l’art. 13 n’est consentie que sur présentation de la preuve de l’impôt sur les gains en capital payé
+en Pologne.
 b)
 
 19
 20
 
-Lorsqu’un résident de Suisse reçoit des dividendes, des intérêts ou des redevances qui, conformément aux dispositions des art. 10, 11 ou 12 sont imposables en Pologne, la Suisse accorde un dégrèvement à ce résident à sa
-demande. Ce dégrèvement consiste:
+Lorsqu’un résident de Suisse reçoit des dividendes, des intérêts ou des redevances qui, conformément aux dispositions des art. 10, 11 ou 12 sont imposables en Pologne, la Suisse accorde un dégrèvement à ce résident à sa demande. Ce dégrèvement consiste:
 (i) en l’imputation de l’impôt payé en Pologne conformément aux dispositions des art. 10, 11 ou 12 sur l’impôt qui frappe les revenus de ce résident; la somme ainsi imputée ne peut toutefois excéder la fraction de
 
 Nouvelle teneur selon l’art. VIII ch. 1 du Prot. du 20 avril 2010 approuvé par l’Ass. féd.
@@ -870,11 +854,8 @@ question de l’impôt suisse, mais au moins en une déduction de l’impôt
 payé en Pologne du montant brut des dividendes, intérêts ou redevances.
 La Suisse déterminera le genre de dégrèvement et réglera la procédure selon
 les prescriptions suisses concernant l’exécution des conventions internationales conclues par la Confédération en vue d’éviter les doubles impositions.
-c)21 Une société qui est un résident de Suisse et reçoit des dividendes d’une
-société qui est un résident de Pologne bénéficie, pour l’application de
-l’impôt suisse frappant ces dividendes, des mêmes avantages que ceux dont
-elle bénéficierait si la société qui verse les dividendes était un résident de
-Suisse.
+c)21 Une société qui est un résident de Suisse et reçoit des dividendes d’une société qui est un résident de Pologne bénéficie, pour l’application de l’impôt
+suisse frappant ces dividendes, des mêmes avantages que ceux dont elle bénéficierait si la société qui verse les dividendes était un résident de Suisse.
 Art. 24
 
 Non-discrimination
@@ -899,7 +880,8 @@ même, les dettes d’une entreprise d’un Etat contractant envers un résident
 Etat contractant sont déductibles, pour la détermination de la fortune imposable de
 cette entreprise, dans les mêmes conditions que si elles avaient été contractées
 envers un résident du premier Etat.
-
+4. Les entreprises d’un Etat contractant, dont le capital est en totalité ou en partie,
+directement ou indirectement, détenu ou contrôlé par un ou plusieurs résidents de
 21
 
 16
@@ -911,8 +893,6 @@ Impôts sur le revenu et sur la fortune. Conv. avec la Pologne
 
 0.672.964.91
 
-4. Les entreprises d’un Etat contractant, dont le capital est en totalité ou en partie,
-directement ou indirectement, détenu ou contrôlé par un ou plusieurs résidents de
 l’autre Etat contractant, ne sont soumises dans le premier Etat à aucune imposition
 ou obligation y relative, qui est autre ou plus lourde que celles auxquelles sont ou
 pourront être assujetties les autres entreprises similaires du premier Etat.
@@ -942,9 +922,6 @@ Convention.
 ces échanges de vues peuvent avoir lieu au sein d’une Commission composée de
 représentants des autorités compétentes des Etats contractants.
 5.22 Lorsque:
-
-22
-
 a)
 
 en vertu du par. 1, une personne a soumis un cas à l’autorité compétente
@@ -954,9 +931,12 @@ imposition non conforme aux dispositions de cette Convention; et que
 
 b)
 
-les autorités compétentes ne parviennent pas à un accord permettant de
-résoudre ce cas en vertu du par. 2 dans un délai de trois ans à compter de la
+les autorités compétentes ne parviennent pas à un accord permettant de résoudre ce cas en vertu du par. 2 dans un délai de trois ans à compter de la
 présentation du cas à l’autorité compétente de l’autre Etat contractant;
+
+les questions non résolues soulevées par ce cas doivent être soumises à arbitrage si
+cette personne en fait la demande. Ces questions non résolues ne doivent toutefois
+22
 
 Introduit par l’art. IX du Prot. du 20 avril 2010 approuvé par l’Ass. féd. le 17 juin 2011,
 en vigueur depuis le 17 oct. 2011 (RO 2011 4893 4891; FF 2010 5101).
@@ -967,13 +947,10 @@ en vigueur depuis le 17 oct. 2011 (RO 2011 4893 4891; FF 2010 5101).
 
 Impôts
 
-les questions non résolues soulevées par ce cas doivent être soumises à arbitrage si
-cette personne en fait la demande. Ces questions non résolues ne doivent toutefois
 pas être soumises à arbitrage si une décision sur ces questions a déjà été rendue par
 un tribunal judiciaire ou administratif de l’un des Etats. A moins qu’une personne
-directement concernée par le cas n’accepte pas l’accord amiable par lequel la
-sentence arbitrale est appliquée, cette décision lie les deux Etats contractants et doit
-être appliquée quels que soient les délais prévus par le droit interne de ces Etats. Les
+directement concernée par le cas n’accepte pas l’accord amiable par lequel la sentence arbitrale est appliquée, cette décision lie les deux Etats contractants et doit être
+appliquée quels que soient les délais prévus par le droit interne de ces Etats. Les
 autorités compétentes des Etats contractants règlent d’entente les modalités d’application de ce paragraphe.
 Les Etats contractants peuvent donner l’accès aux informations utiles pour mener à
 bien la procédure arbitrale au tribunal arbitral constitué en vertu de ce paragraphe.
@@ -1007,8 +984,7 @@ imposant à un Etat contractant l’obligation:
 
 a)
 
-de prendre des mesures administratives dérogeant à sa législation et à sa
-pratique administrative ou à celles de l’autre Etat contractant;
+de prendre des mesures administratives dérogeant à sa législation et à sa pratique administrative ou à celles de l’autre Etat contractant;
 
 b)
 
@@ -1016,17 +992,16 @@ de fournir des renseignements qui ne pourraient être obtenus sur la base de la
 législation ou dans le cadre de la procédure administrative normale de l’un
 ou de l’autre des Etats contractants;
 
+c)
+
+de fournir des renseignements qui révéleraient un secret commercial, industriel, professionnel ou un procédé commercial ou dont la communication serait contraire à l’ordre public.
+
 Introduit par l’art. X du Prot. du 20 avril 2010 approuvé par l’Ass. féd. le 17 juin 2011, en
 vigueur depuis le 17 oct. 2011 (RO 2011 4893 4891; FF 2010 5101).
 
 Impôts sur le revenu et sur la fortune. Conv. avec la Pologne
 
-c)
-
 0.672.964.91
-
-de fournir des renseignements qui révéleraient un secret commercial, industriel, professionnel ou un procédé commercial ou dont la communication
-serait contraire à l’ordre public.
 
 4. Si des renseignements sont demandés par un Etat contractant conformément à cet
 article, l’autre Etat contractant utilise ses méthodes d’enquête nationales pour obtenir les renseignements demandés, même s’il n’en a pas besoin à ses propres fins
@@ -1034,9 +1009,7 @@ fiscales. Cette obligation est soumise aux limitations prévues au par. 3, lesqu
 peuvent en aucun cas être interprétées comme autorisant un Etat contractant à ne pas
 communiquer des renseignements uniquement parce que ceux-ci ne présentent pas
 d’intérêt pour lui dans le cadre national.
-5. En aucun cas les dispositions du par. 3 ne peuvent être interprétées comme
-permettant à un Etat contractant de refuser de communiquer des renseignements
-uniquement parce que ceux-ci sont détenus par une banque, un autre établissement
+5. En aucun cas les dispositions du par. 3 ne peuvent être interprétées comme permettant à un Etat contractant de refuser de communiquer des renseignements uniquement parce que ceux-ci sont détenus par une banque, un autre établissement
 financier, un mandataire ou une personne agissant en tant qu’agent ou fiduciaire ou
 parce que ces renseignements se rattachent à des participations à une personne
 morale. Nonobstant les dispositions du par. 3 ou toute autre disposition contraire de
@@ -1062,8 +1035,7 @@ pour la fortune située en dehors de cet Etat; et
 
 b)
 
-qu’elle soit soumise dans l’Etat accréditant aux mêmes obligations, en
-matière d’impôts sur l’ensemble de son revenu ou de sa fortune, que les résidents de cet Etat.
+qu’elle soit soumise dans l’Etat accréditant aux mêmes obligations, en matière d’impôts sur l’ensemble de son revenu ou de sa fortune, que les résidents de cet Etat.
 
 3. La Convention ne s’applique pas aux organisations internationales, à leurs organes ou à leurs fonctionnaires, ni aux personnes qui sont membres d’une mission
 diplomatique, d’un poste consulaire ou d’une délégation permanente d’un Etat tiers,
@@ -1178,8 +1150,7 @@ première société; ou
 moins 25 % au capital de chacune de deux sociétés.
 4. ad art. 12
 Eu égard aux dispositions du par. 2 de l’art. 12, il est entendu que dès l’entrée en
-vigueur d’une convention de double imposition ou d’un autre accord entre la
-Pologne et un Etat tiers de la Communauté européenne ou de l’Espace économique
+vigueur d’une convention de double imposition ou d’un autre accord entre la Pologne et un Etat tiers de la Communauté européenne ou de l’Espace économique
 européen prévoyant un taux d’imposition inférieur au taux de 5 % prévu par les
 dispositions mentionnées, ce taux inférieur s’applique automatiquement à la présente
 Convention
@@ -1193,9 +1164,8 @@ de prévoyance ou une institution comparable proposant des plans de prévoyance
 constitué et reconnu fiscalement dans l’autre Etat contractant, ou qui sont versées à
 un tel fonds pour son compte doivent être traitées selon les mêmes conditions et
 limitations, pour déterminer l’impôt dû par cette personne physique dans le premier
-Etat contractant et les bénéfices des entreprises qui y sont imposables, que les
-cotisations versées à un fonds de prévoyance reconnu fiscalement dans le premier
-Etat contractant, dans la mesure où:
+Etat contractant et les bénéfices des entreprises qui y sont imposables, que les cotisations versées à un fonds de prévoyance reconnu fiscalement dans le premier Etat
+contractant, dans la mesure où:
 
 22
 
@@ -1232,12 +1202,11 @@ Il est entendu que lors du dépôt d’une demande d’assistance administrative
 au sens de l’art. 25a de la Convention, les autorités fiscales de l’Etat requérant doivent fournir à celles de l’Etat requis les informations suivantes:
 (i) le nom et l’adresse de la personne ou des personnes faisant l’objet d’un
 contrôle ou d’une enquête, ainsi que, pour autant qu’elle soit connue,
-tout autre donnée facilitant l’identification de la personne ou des
-personnes telle que la date de naissance, l’état civil ou le numéro
+tout autre donnée facilitant l’identification de la personne ou des personnes telle que la date de naissance, l’état civil ou le numéro
 d’immatriculation du contribuable;
 (ii) la période concernée par la demande de renseignements;
-(iii) une description des renseignements demandés et l’indication de la
-forme sous laquelle l’Etat requérant souhaite recevoir ces renseignements de la part de l’Etat requis;
+(iii) une description des renseignements demandés et l’indication de la forme sous laquelle l’Etat requérant souhaite recevoir ces renseignements
+de la part de l’Etat requis;
 (iv) le but fiscal de la demande de renseignements; et
 (v) le nom et, pour autant qu’elle soit connue, l’adresse du détenteur présumé des renseignements demandés.
 Si ce chiffre précise les exigences techniques essentielles pour empêcher la
@@ -1251,11 +1220,8 @@ Il est entendu, en outre, que l’art. 25a n’oblige pas les Etats contractants
 
 e)
 
-Il est entendu que, dans le cas d’un échange de renseignements, les dispositions du droit régissant la procédure administrative dans l’Etat requis
-demeurent réservées s’agissant des droits des contribuables avant que les
-renseignements ne soient transmis à l’Etat requérant. Il est entendu, en outre,
-que cette disposition garantit la régularité de la procédure pour le contribuable et qu’elle n’a pas pour but d’empêcher ou de retarder de manière
-indue un échange efficace des renseignements.
+Il est entendu que, dans le cas d’un échange de renseignements, les dispositions du droit régissant la procédure administrative dans l’Etat requis demeurent réservées s’agissant des droits des contribuables avant que les renseignements ne soient transmis à l’Etat requérant. Il est entendu, en outre,
+que cette disposition garantit la régularité de la procédure pour le contribuable et qu’elle n’a pas pour but d’empêcher ou de retarder de manière indue un échange efficace des renseignements.
 
 23
 
@@ -1277,14 +1243,18 @@ Felber
 
 Skubiszewski
 
+24
+
+Impôts sur le revenu et sur la fortune. Conv. avec la Pologne
+
+0.672.964.91
+
 Art. XII du Protocole du 20 avril 201025
 Le présent protocole entre en vigueur le jour de l’échange de notes certifiant que
 toutes les conditions constitutionnelles nécessaires à son entrée en vigueur sont
 réunies dans les deux Etats contractants. Ses dispositions s’appliquent:
 
 25
-
-24
 
 a)
 
@@ -1311,3 +1281,105 @@ fiscales débutant le 1er janvier de l’année qui suit celle de la signature d
 présent protocole ou après cette date.
 
 RO 2011 4893 4891; FF 2010 5101
+
+25
+
+0.672.964.91
+
+Impôts
+
+Traduction26
+
+Accord amiable27
+concernant l’interprétation du par. 7, let. c, du protocole modifiant
+la Convention du 2 septembre 1991 entre la Confédération suisse
+et la République de Pologne en vue d’éviter les doubles impositions
+en matière d’impôts sur le revenu et sur la fortune dans sa version
+conforme à l’art. XI, par. 6, du protocole du 20 avril 2010
+Conclu le 29 décembre 2011
+Entré en vigueur le 29 décembre 2011
+
+Les autorités compétentes de la Confédération suisse et de la République de Pologne
+ont convenu de l’accord amiable suivant concernant l’interprétation du par. 7, let. c
+du protocole (ci-après désigné par «protocole») modifiant la Convention du 2 septembre 1991 entre la Confédération suisse et la République de Pologne en vue
+d’éviter les doubles impositions en matière d’impôts sur le revenu et sur la fortune28
+(ci-après désignée par «CDI») dans sa version conforme à l’art. XI, par. 6, du protocole du 20 avril 201029:
+Le par. 7, let. c du protocole définit les informations que l’autorité compétente de
+l’Etat requérant doit transmettre à l’autorité compétente de l’Etat requis, lorsqu’elle
+demande des renseignements au sens de l’art. 25a CDI. En vertu de cette disposition
+du protocole, l’Etat requérant doit notamment transmettre:
+(i)
+
+le nom et l’adresse de la personne ou des personnes faisant l’objet d’un
+contrôle ou d’une enquête, ainsi que, pour autant qu’elle soit connue, toute
+autre donnée facilitant l’identification de la personne ou des personnes telle
+que la date de naissance, l’état-civil ou le numéro d’immatriculation du
+contribuable, ainsi que
+
+(v) le nom et, pour autant qu’elle soit connue, l’adresse du détenteur présumé
+des renseignements demandés.
+La let. c précise qu’il s’agit d’exigences techniques essentielles pour empêcher la
+pêche aux renseignements, les ch. i) à v) doivent cependant être interprétés de manière à ne pas faire obstacle à un échange efficace de renseignements.
+Les deux parties considèrent qu’une demande où manquent le nom et l’adresse de la
+personne ou des personnes faisant l’objet d’un contrôle ou d’une enquête, ainsi que
+le nom du détenteur présumé des renseignements demandés ne constitue pas a priori
+une pêche aux renseignements. Les parties contractantes appliqueront ces conditions
+de manière à garantir un échange efficace de renseignements. L’Etat requérant peut
+26
+27
+28
+29
+
+26
+
+Traduction du texte original anglais.
+RO 2012 4223
+RS 0.672.964.91
+RO 2011 4893
+
+0.672.964.91
+
+Impôts sur le revenu et sur la fortune. Conv. avec la Pologne
+
+par conséquent fournir l’identification des personnes faisant l’objet d’un contrôle ou
+d’une enquête autrement qu’en indiquant leur nom et leur adresse. En ce qui concerne le détenteur présumé des renseignements, la demande doit comporter son nom et
+son adresse, pour autant que ceux-ci soient connus de l’Etat requérant. Une interprétation stricte de cette disposition empêcherait l’échange de renseignements au sens
+du par. 7, let. c) du protocole.
+Le présent accord amiable signé par les deux autorités compétentes est applicable à
+partir du 1er janvier 2012.
+
+Fait à Berne
+le 29 décembre 2011
+
+Fait à Varsovie
+le 29 décembre 2011
+
+Pour l’autorité compétente
+de la Confédération suisse:
+
+Pour l’autorité compétente
+de la République de Pologne:
+
+Jürg Giraudi
+
+Cezary Krysiak
+
+Délégué aux négociations
+des conventions contre
+les doubles impositions
+
+Directeur de la Division
+Politique fiscale
+Ministère des finances
+
+Département fédéral des finances
+Secrétariat d’Etat aux questions
+financières internationales SFI
+
+27
+
+0.672.964.91
+
+28
+
+Impôts
