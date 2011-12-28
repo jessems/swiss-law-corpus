@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 2 15.03"
 title: "Règlement fixant le tarif des émoluments des Archives d’Etat"
 lang: "fr"
-version: "2006-06-08"
-source: "https://www.lexfind.ch/tolv/172261/fr"
+version: "2011-12-29"
+source: "https://www.lexfind.ch/tolv/172262/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31127"
 format: "pdf"
 ---
@@ -19,90 +19,69 @@ Tableau historique
 du 25 juillet 2001
 (Entrée en vigueur : 1 er septembre 2001)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
-vu l’article 21, alinéa 2, de la loi sur les archives publiques, du 1 er décembre 2000 (ci-après : loi),
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
+vu l’article 21, alinéa 2, de la loi sur les archives publiques, du 1 er décembre 2000 (ci-après : la loi),
 arrête :
 Art. 1 Champ d’application
 1 Le présent règlement régit les émoluments requis pour les prestations particulières des Archives d’Etat, au sens de l’article 11, alinéa 5, de la loi.
 2 Sont notamment réputées prestations particulières les recherches dans les dossiers, les copies et la reproduction de documents.
-Art. 2 Montant des émoluments
+Art. 2 (2) Montant des émoluments
 Recherches
 
-a) recherches diverses, par heure (ou fraction d’heure), selon la difficulté
+a) recherches diverses, par heure (ou fraction d’heure) 140 F
+Transcriptions
 
-100 à 130 F
+b) transcription de documents dont la lecture présente des difficultés spéciales, par heure
 
-Copies
+140 F
 
-b) copie de documents dont la lecture présente des difficultés spéciales, par heure, selon la difficulté
+c) transcriptions de documents conservés aux Archives d’Etat, dont la lecture ne présente pas de difficultés paléographiques ou linguistiques, par page
 
-100 à 130 F
+30 F
 
-c) copies de documents conservés aux Archives d’Etat, dont la lecture ne présente pas de difficultés paléographiques ou linguistiques, par page
+d) attestation d’authenticité des transcriptions, par page
 
-25 F
-
-d) attestation d’authenticité des copies, par page
-
-5F
+10 F
 
 Reproductions
 
-e) photocopies, par page
+e) photocopies réalisées par le personnel des Archives d’Etat, par page (ou fraction de page), au-delà de 10 pages, jusqu’à 20 pages,
+puis par page supplémentaire à partir de la 21 e
+
+30 F
+1F
+
 f) plans, prix de base, par plan
 
-1F
 110 F
 
-g) microphotographies (24 × 36 mm) de documents conservés aux Archives d’Etat, à partir de vingt prises de vue du même document, par prise de vue
+g) copie de microfilms « diazo », par bobine 35 mm
+
+100 F
+
+h) reproductions à partir d’un microfilm, par page
 
 1F
 
-h) copie de microfilms « diazo », une bobine 35 mm
-
-70 F
-
-i) reproductions à partir d’un microfilm, par page
-
-1F
-
-j) photocopies d’imprimés postérieurs à 1850, exécutées par les utilisateurs dans les locaux des Archives d’Etat, par photocopie
-k) photographie numérique avec tirage sur imprimante noir/blanc ou envoi à une adresse e-mail
-pour la première prise de vue
-par prise de vue supplémentaire du même document
-supplément pour enregistrement sur disquette
-supplément pour impression couleur, par prise de vue
-
-0,20 F
-5F
-2F
-5F
-3 F (1)
-
-l) impression par les utilisateurs, noir/blanc sur papier, du résultat d’une recherche dans la base de données, par page
-impression par les utilisateurs, noir/blanc sur papier, d’une image numérisée, consultable à partir de la base de données, par page
-impression par les utilisateurs, couleur sur papier, d’une image numérisée, consultable à partir de la base de données, par page
-
-0,20 F
-1F
-3 F (1)
-
-m) copie du fichier numérique complet d’un document déjà numérisé
-
-25 F(1)
-
+i) photocopies d’imprimés postérieurs à 1850, exécutées par les utilisateurs dans les locaux des Archives d’Etat, au moyens de photocopieurs à pré-paiement, par photocopie 0,20 F
+j) reproduction numérique avec tirage papier,
+par reproduction, au-delà de 10 pages
+supplément pour enregistrement sur support numérique
+k) impression par les utilisateurs dans les locaux des Archives d’Etat d’une recherche ou d’une image issue de la base de données, par page
 Commande par correspondance
 
-n) tarif minimum pour l’ensemble de ces prestations, transmises par correspondance
+l) tarif minimum pour l’ensemble de ces prestations, transmises par correspondance 10 F
 
-10 F(1)
-
-Art. 3 Exonérations
+Art. 3 (2) Exonérations
 1 Les recherches effectuées pour les institutions publiques sont gratuites.
-2 L’archiviste d'Etat peut, sur demande, diminuer le montant des émoluments ou accorder l’exonération du paiement de ceux-ci pour des recherches effectuées pour les utilisateurs qui
-ont un but exclusivement scientifique.(1)
+2 L’archiviste d'Etat peut, sur demande motivée, diminuer le montant des émoluments ou exonérer du paiement de ceux-ci pour les auteurs de recherches à but exclusivement
+scientifique. La personne requérante fournit toute indication utile à ces fins aux Archives d’Etat.
 Art. 4 Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er septembre 2001.
+
+10 F
+3F
+0,20 F
 
 RSG
 
@@ -121,8 +100,11 @@ Entrée en vigueur
 01.09.2001
 
 31.05.2006
+21.12.2011
 
 08.06.2006
+29.12.2011
 
 Modifications :
 1. n. : (d. : 2/l >> 2/n) 2/l-m; n.t. : 2/k, 3/2
+2. n.t. : 2, 3
