@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 5 10.03"
 title: "Règlement sur les frais, émoluments et indemnités en procédure administrative"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/176573/fr"
+version: "2011-12-29"
+source: "https://www.lexfind.ch/tolv/176574/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31523"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ Tableau historique
 du 30 juillet 1986
 (Entrée en vigueur : 7 août 1986)
 
-Le CONSEIL D’ETAT de la République et canton de Genève,
+Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 44, 86, 87 et 89 de la loi sur la procédure administrative, du 12 septembre 1985,
 arrête :
 
@@ -43,18 +43,12 @@ La juridiction peut allouer à une partie pour les frais indispensables occasion
 10 000 F.
 
 Chapitre II Frais divers
-Art. 7 (1) Délivrance et émoluments
-Pour les copies, extraits, attestations, déclarations ou autres pièces, les émoluments sont les suivants :
-1° par page ou fraction de page
-
-5F
-
-2° montant pour photocopies, par page ou fraction de page
-
-2F
-
-3° montant réduit dès la 11 e photocopie, par page ou fraction de page supplémentaire 1 F
-
+Art. 7 (4) Délivrance et émoluments
+1 Par photocopie, télécopie ou impression de page (ou fraction de page), au‑delà de 10 pages et jusqu’à 20 pages, il est perçu un montant forfaitaire de 30 F, puis 1 F supplémentaire
+par page à partir de la 21e .
+2 Lorsque la délivrance d’une prestation visée à l’alinéa 1 ou d’autres documents (attestations, extraits, déclarations notamment) implique un traitement informatique préalable, des
+recherches ou des opérations dont le temps consacré excède la demi-heure, il est perçu en sus 50 F par demi-heure supplémentaire.
+3 La remise de documents par voie électronique demeure gratuite, sous réserve de l’alinéa 2.
 Art. 8 Consultation de dossiers et recherches
 1 L’émolument de vacation pour la consultation d’un dossier relatif à une cause liquidée s’élève à 10 F.
 2 L’émolument de vacation pour recherches dans les dossiers d’une affaire liquidée est de 20 F par demi-heure; une fraction de demi-heure compte pour une demi-heure.
@@ -96,12 +90,15 @@ Entrée en vigueur
 01.04.1992
 07.01.2009
 01.01.2011
+21.12.2011
 
 16.04.1992
 01.01.2009
 01.01.2011
+29.12.2011
 
 Modifications :
 1. n.t. : 2, 6, 7; a. : 4
 2. n. : (d. : 11 >> 13) 11, 12; n.t. : 10
 3. n.t. : rectification selon 7C/1, B 2 05 (11/2)
+4. n.t. : 7
