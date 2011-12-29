@@ -4,8 +4,8 @@ sr: "0.631.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/342"
 title: "Protocollo del 26 giugno 1999 di emendamento della Convenzione internazionale del 18 maggio 1973 per la semplificazione e l'armonizzazione dei regimi doganali (appendici)"
 lang: "it"
-version: "2011-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20110526/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20110526-it-pdf-a.pdf"
+version: "2011-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20111230/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20111230-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvato dal Consiglio federale il 7 giugno 2004
 Ratificato con strumenti depositati dalla Svizzera il 26 giugno 2004
 Entrato in vigore per la Svizzera il 3 febbraio 2006
 
-(Stato 26 maggio 2011)
+(Stato 30 dicembre 2011)
 
 Le Parti contraenti della Convenzione internazionale per la semplificazione e
 l’armonizzazione dei regimi doganali (firmata a Kyoto il 18 maggio 19732 ed
@@ -4994,16 +4994,14 @@ Norma
 
 L’autorità competente che riceve una richiesta di controllo rilasciata da una Parte
 contraente che ha accettato il presente Capitolo risponde a questa richiesta dopo
-
+avere proceduto lei stessa al controllo richiesto oppure affida lo svolgimento delle
+inchieste sia ad altre unità amministrative sia a un organo abilitato a quest’effetto.
 91
 
 0.631.21
+3.7
 
 Dogane
-
-avere proceduto lei stessa al controllo richiesto oppure affida lo svolgimento delle
-inchieste sia ad altre unità amministrative sia a un organo abilitato a quest’effetto.
-3.7
 
 Norma
 
@@ -5306,7 +5304,7 @@ essere rilasciate, oltre al certificato, una o più copie di esso.
 
 Dogane
 
-Campo d’applicazione del Protocollo il 26 maggio 201110
+Campo d’applicazione del Protocollo il 30 dicembre 201110
 Stati partecipanti
 
 Ratifica
@@ -5319,8 +5317,9 @@ Arabia Saudita
 Australia
 Austria
 Azerbaigian
-Belgio
 Belarus
+Belgio
+Botswana
 Bulgaria
 Canada
 Ceca, Repubblica
@@ -5328,38 +5327,38 @@ Cina
 Cipro
 Corea (Sud)
 Croazia
+Cuba
 Danimarca
+Egitto
 Emirati Arabi Uniti
+Estonia
+Figi
 Filippine*
 Finlandia
 Francia
 Germania
 Giappone
+Giordania
 Grecia
 India
 Irlanda
 Italia
+Kazakistan
 Kenya
 Lesotho
 Lettonia
 Lituania
 Lussemburgo
-Marocco
-Namibia
-Nuova Zelanda
-Paesi Bassi
-Pakistan
-Polonia
-Portogallo
-Regno Unito
+Macedonia
 
 26 giugno
 4 maggio
 10 ottobre
 30 aprile
 3 febbraio
-30 aprile
 10 gennaio
+30 aprile
+26 giugno
 17 marzo
 9 novembre
 17 settembre
@@ -5367,30 +5366,29 @@ Regno Unito
 25 ottobre
 19 febbraio
 2 novembre
+26 giugno
 30 aprile
+8 gennaio
 31 maggio
+28 luglio
+26 gennaio
 25 giugno
 30 aprile
 22 luglio
 30 aprile
 26 giugno
+8 dicembre
 30 aprile
 3 novembre
 30 aprile
 30 aprile
+19 giugno
 25 giugno
 15 giugno
 20 settembre
 27 aprile
 26 gennaio
-16 giugno
-3 febbraio
-7 luglio
-30 aprile
-1° ottobre
-9 luglio
-15 aprile
-30 aprile
+28 luglio
 
 10
 
@@ -5403,8 +5401,9 @@ Entrata in vigore
 2000
 2004 Fi
 2006 A
-2004 Fi
 2011 A
+2004 Fi
+2006 A
 2004 A
 2000 Fi
 2001
@@ -5412,39 +5411,38 @@ Entrata in vigore
 2004
 2003 Fi
 2005 A
+2009 A
 2004 Fi
+2008 A
+2010 A
+2006 A
 2010 A
 2010 A
 2004 Fi
 2004 A
 2004 Fi
 2001 Fi
+2006 A
 2004 Fi
 2005 A
 2004 Fi
 2004 Fi
+2009 A
 2010 A
 2000 Fi
 2001
 2004 A
 2006 A
-2000 Fi
-2006 A
-2000 A
-2004 Fi
-2004
-2004
-2005 A
-2004 Fi
+2009 A
 
 3 febbraio
 4 agosto
 3 febbraio
 3 febbraio
 3 febbraio
-3 febbraio
 10 aprile
 3 febbraio
+26 settembre
 3 febbraio
 3 febbraio
 3 febbraio
@@ -5452,40 +5450,39 @@ Entrata in vigore
 3 febbraio
 3 febbraio
 3 febbraio
+26 settembre
+3 febbraio
+8 aprile
 31 agosto
+28 ottobre
+26 aprile
 25 settembre
 3 febbraio
 3 febbraio
 3 febbraio
 3 febbraio
+8 marzo
 3 febbraio
 3 febbraio
 3 febbraio
 3 febbraio
+19 settembre
 25 settembre
 3 febbraio
 3 febbraio
 3 febbraio
 3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
+28 ottobre
 
-RU 2007 2466 e 2011 3551.
+Completa quelli in RU 2007 2468, 2011 3551 e 2012 411
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 2006
 2011
 2006
 2006
 2006
-2006
 2011
 2006
 2006
@@ -5495,29 +5492,30 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2006
 2006
 2006
+2006
+2009
+2006
+2008
+2010
+2006
 2010
 2010
 2006
 2006
 2006
 2006
+2007
 2006
 2006
 2006
 2006
+2009
 2010
 2006
 2006
 2006
 2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
+2009
 
 0.631.21
 
@@ -5531,77 +5529,202 @@ Adesione (A)
 Firma senza riserva
 di ratifica (Fi)
 
+Madagascar
+Malaysia
+Mali
+Malta
+Marocco
+Maurizio
+Mongolia
+Montenegro
+Namibia
+Norvegia
+Nuova Zelanda
+Paesi Bassi
+Pakistan
+Polonia
+Portogallo
+Qatar
+Regno Unito
 Romania
 Russia
+Senegal
+Serbia
 Slovacchia
 Slovenia
 Spagna
+Sri Lanka
 Stati Uniti
 Sudafrica
+Sudan
 Svezia
 Svizzera
+Turchia
+Ucraina
 Uganda
 Ungheria
 Unione europea
+Vietnam
+Zambia
 Zimbabwe
 
+29 giugno
+30 giugno
+4 maggio
+11 maggio
+16 giugno
+24 settembre
+1° luglio
+23 giugno
+3 febbraio
+9 gennaio
+7 luglio
+30 aprile
+1° ottobre
+9 luglio
+15 aprile
+13 luglio
+30 aprile
 22 febbraio
 4 aprile
+21 marzo
+18 settembre
 19 settembre
 27 aprile
 30 aprile
+26 giugno
 6 dicembre
 18 maggio
+16 agosto
 30 aprile
 26 giugno
+3 maggio
+15 giugno
 27 giugno
 29 aprile
 30 aprile
+8 gennaio
+1° luglio
 10 febbraio
 
 *
 
 Entrata in vigore
 
+2007 A
+2008 A
+2010 A
+2010 A
+2000 Fi
+2008 A
+2006 A
+2008 A
+2006 A
+2007 A
+2000 A
+2004 Fi
+2004
+2004
+2005 A
+2009 A
+2004 Fi
 2011 A
 2011 A
+2006 A
+2007 A
 2002
 2004 A
 2004 Fi
+2009
 2005 A
 2004 A
+2009 A
 2004 Fi
 2004
+2006 A
+2011 A
 2002 Fi
 2004 A
 2004 A
+2008 A
+2006
 2003
 
+29 settembre
+30 settembre
+4 agosto
+11 agosto
+3 febbraio
+24 dicembre
+1° ottobre
+23 settembre
+3 febbraio
+9 aprile
+3 febbraio
+3 febbraio
+3 febbraio
+3 febbraio
+3 febbraio
+13 ottobre
+3 febbraio
 22 maggio
 4 luglio
+21 giugno
+18 dicembre
 3 febbraio
 3 febbraio
 3 febbraio
+26 settembre
+3 febbraio
+3 febbraio
+16 novembre
+3 febbraio
+3 febbraio
+3 agosto
+15 settembre
 3 febbraio
 3 febbraio
 3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
-3 febbraio
+8 aprile
+1° ottobre
 3 febbraio
 
+2007
+2008
+2010
+2010
+2006
+2008
+2006
+2008
+2006
+2007
+2006
+2006
+2006
+2006
+2006
+2009
+2006
 2011
 2011
 2006
+2007
 2006
 2006
 2006
+2009
+2006
+2006
+2009
 2006
 2006
 2006
+2011
 2006
 2006
+2006
+2008
 2006
 2006
 
