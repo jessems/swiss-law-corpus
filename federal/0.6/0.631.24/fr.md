@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Convention du 26 juin 1990 relative à l'admission temporaire (avec annexes)"
 lang: "fr"
-version: "2011-01-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20110116/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20110116-fr-pdf-a.pdf"
+version: "2011-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20111230/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20111230-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 21 septembre 19941
 Instrument de ratification déposé par la Suisse le 11 mai 1995
 Entrée en vigueur pour la Suisse le 1er août 1995
 
-(Etat le 16 janvier 2011)
+(Etat le 30 décembre 2011)
 
 Préambule
 Les Parties contractantes à la présente Convention, élaborée sous les auspices du
@@ -657,37 +657,61 @@ Chapitre I
 Définitions
 Art. 1
 Pour l’application de la présente Annexe, on entend par:
-(a) «titre d’admission temporaire»:
-le document douanier international valant déclaration en douane, permettant
-d’identifier les marchandises (y compris les moyens de transport), et comportant une garantie valable à l’échelon international en vue de couvrir les
-droits et taxes à l’importation;
-(b) «carnet ATA»
-le titre d’admission temporaire utilisé pour l’admission temporaire des marchandises, à l’exclusion des moyens de transport;
-(c) «carnet CPD»:
-le titre d’admission temporaire utilisé pour l’admission temporaire des
-moyens de transport;
-(d) «chaîne de garantie»:
-un système de garantie administré par une organisation internationale à
-laquelle sont affiliées des associations garantes;
-(e) «organisation internationale»:
-une organisation à laquelle sont affiliées des associations nationales habilitées à garantir et à émettre des titres d’admission temporaire;
-(f) «association garante»:
-une association agréée par les autorités douanières d’une Partie contractante
-pour assurer la garantie des sommes visées à l’art. 8 de la présente Annexe
-dans le territoire de cette Partie contractante et affiliée à une chaîne de garantie;
-(g) «association émettrice»:
-une association agréée par les autorités douanières, pour émettre des titres
-d’admission temporaire et affiliée directement ou indirectement à une chaîne
-de garantie;
-(h) «association émettrice correspondante»:
-une association émettrice établie dans une autre Partie contractante et affiliée
-à la même chaîne de garantie;
 
 16
 
+a)
+
+«titre d’admission temporaire»:
+le document douanier international valant déclaration en douane, permettant
+d’identifier les marchandises (y compris les moyens de transport), et comportant une garantie valable à l’échelon international en vue de couvrir les
+droits et taxes à l’importation;
+
+b)
+
+«carnet ATA»
+le titre d’admission temporaire utilisé pour l’admission temporaire des marchandises, à l’exclusion des moyens de transport;
+
+c)
+
+«carnet CPD»:
+le titre d’admission temporaire utilisé pour l’admission temporaire des
+moyens de transport;
+
+d)
+
+«chaîne de garantie»:
+un système de garantie administré par une organisation internationale à
+laquelle sont affiliées des associations garantes;
+
+e)
+
+«organisation internationale»:
+une organisation à laquelle sont affiliées des associations nationales habilitées à garantir et à émettre des titres d’admission temporaire;
+
+f)
+
+«association garante»:
+une association agréée par les autorités douanières d’une Partie contractante
+pour assurer la garantie des sommes visées à l’art. 8 de la présente Annexe
+dans le territoire de cette Partie contractante et affiliée à une chaîne de garantie;
+
+g)
+
+«association émettrice»:
+une association agréée par les autorités douanières, pour émettre des titres
+d’admission temporaire et affiliée directement ou indirectement à une chaîne
+de garantie;
+
+h)
+
+«association émettrice correspondante»:
+une association émettrice établie dans une autre Partie contractante et affiliée
+à la même chaîne de garantie;
+
 Admission temporaire
 
-(i)
+i)
 
 0.631.24
 
@@ -1783,9 +1807,10 @@ avec un conteneur pour être réexportés isolément ou avec un autre conteneur,
 39
 
 0.631.24
-c)
 
 Régime général
+
+c)
 
 les pièces détachées importées en vue de la réparation des conteneurs placés
 en admission temporaire en vertu du point b) du présent article;
@@ -2096,10 +2121,10 @@ activité éducative, scientifique ou culturelle.
 b)
 
 Dans l’alinéa a) ci-dessus:
-1.) par «matériel scientifique et pédagogique»:
+1. par «matériel scientifique et pédagogique»:
 tous modèles, instruments, appareils, machines et leurs accessoires utilisés aux fins de la recherche scientifique et de l’enseignement ou de la
 formation professionnelle;
-2.) par «matériel de bien-être destiné aux gens de mer»:
+2. par «matériel de bien-être destiné aux gens de mer»:
 le matériel destiné aux activités de caractère culturel, éducatif, récréatif,
 religieux ou sportif des personnes qui sont chargées de tâches se rapportant au fonctionnement ou au service en mer d’un navire étranger affecté au trafic maritime international.
 Des listes illustratives du «matériel pédagogique», du «matériel de bien-être
@@ -3197,32 +3222,38 @@ Annexe, en ce qui concerne la suspension partielle des taxes à l’importation.
 
 Régime général
 
-Champ d’application de la convention le 5 février 200722
+Champ d’application de la convention le 30 décembre 201122
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Afrique du Sud*
+Albanie
 Algérie*
 Allemagne*
 Andorre*
+Arabie Saoudite
 Australie*
 Autriche*
 Bélarus*
 Belgique*
+Bosnie et Herzégovine
+Brésil
 Bulgarie*
 Chili*
 Chine*
 Chypre*
 Croatie*
 Danemark*
+Emirats arabes unis
 Espagne*
 Estonie*
 Finlande*
 France*
+Géorgie
 Grèce*
-Hong Kong*
+Hong Kong* a
 Hongrie*
 Irlande*
 Italie*
@@ -3232,36 +3263,36 @@ Liechtenstein*
 Lituanie*
 Luxembourg*
 Macédoine*
+Madagascar
 Mali*
 Malte*
 Maurice*
-Mongolie*
-Nigéria*
-Pakistan*
-Pays-Bas*
-Pologne*
-Portugal*
-République tchèque*
-Roumanie*
+Moldova
 
 18 mai
+28 mai
 8 mai
 18 juin
 2 septembre
+4 mai
 9 janvier
 29 septembre
 7 mai
 18 juin
+7 avril
+4 mai
 11 mars
 3 mars
 27 août
 25 octobre
 1er mars
 18 juin
+14 septembre
 18 juin
 17 janvier
 18 juin
 18 juin
+1er avril
 18 juin
 15 février
 31 janvier
@@ -3273,17 +3304,11 @@ Roumanie*
 26 février
 18 juin
 21 avril
+2 juin
 8 octobre
 8 janvier
 7 juin
-5 juin
-10 juin
-18 mai
-18 juin
-12 septembre
-18 juin
-24 novembre
-26 novembre
+2 février
 
 22
 
@@ -3292,23 +3317,29 @@ Roumanie*
 Entrée en vigueur
 
 2004 A
+2009
 1998
 1997
 1998 A
+2011
 1992 A
 1994 A
 1998 A
 1997
+2010 A
+2011
 2003 A
 2004 A
 1993 A
 2004 A
 1999 A
 1997
+2010 A
 1997
 1996 A
 1997 A
 1997
+2010 A
 1997 A
 1995 A
 2005
@@ -3320,36 +3351,36 @@ Entrée en vigueur
 1998 A
 1997
 2006 A
+2008
 2004 A
 2001 A
 1995 A
-2003 A
-1993
-2004
-1997
-1995 A
-1997
-1999
-2002 A
+2009
 
 18 août
+28 août
 8 août
 18 septembre
 2 décembre
+4 août
 27 novembre
 29 décembre
 7 août
 18 septembre
+7 juillet
+4 août
 11 juin
 3 juin
 27 novembre
 25 janvier
 1er juin
 18 septembre
+14 décembre
 18 septembre
 17 avril
 18 septembre
 18 septembre
+1er juillet
 18 septembre
 15 mai
 30 avril
@@ -3361,36 +3392,36 @@ Entrée en vigueur
 26 mai
 18 septembre
 21 juillet
+2 septembre
 8 janvier
 8 avril
 7 septembre
-5 septembre
-27 novembre
-18 août
-18 septembre
-12 décembre
-18 septembre
-24 février
-26 février
+2 mai
 
 2004
+2009
 1998
 1997
 1998
+2011
 1993
 1994
 1998
 1997
+2010
+2011
 2003
 2004
 1993
 2005
 1999
 1997
+2010
 1997
 1996
 1997
 1997
+2010
 1997
 1995
 2005
@@ -3402,20 +3433,14 @@ Entrée en vigueur
 1998
 1997
 2006
+2008
 2005
 2001
 1995
-2003
-1993
-2004
-1997
-1995
-1997
-2000
-2003
+2009
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 2005 2622, 2006 2121, 2007 1901 et 2012 413. Une version du champ d’application
+mise à jour est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
 
 0.631.24
 
@@ -3426,25 +3451,47 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Mongolie*
+Monténégro
+Nigéria*
+Pakistan*
+Pays-Bas*
+Pologne*
+Portugal*
+République tchèque*
+Roumanie*
 Royaume-Uni*
 Russie*
+Serbie
 Slovaquie*
 Slovénie*
 Suède*
 Suisse*
 Tadjikistan*
+Thaïlande
 Turquie*
 Ukraine*
 Union européenne (UE)*
 Zimbabwe*
 
+5 juin
+23 juin
+10 juin
+18 mai
+18 juin
+12 septembre
+18 juin
+24 novembre
+26 novembre
 18 juin
 18 avril
+7 juillet
 22 septembre
 23 octobre
 18 juin
 11 mai
 27 août
+5 janvier
 15 décembre
 22 juin
 18 juin
@@ -3452,48 +3499,84 @@ Zimbabwe*
 
 *
 
+a
+
 Entrée en vigueur
 
+2003 A
+2008
+1993
+2004
+1997
+1995 A
+1997
+1999
+2002 A
 1997
 1996 A
+2010 A
 2000 A
 2000 A
 1997 A
 1995
 1997 A
+2007
 2004
 2004 A
 1997
 1992
 
+5 septembre
+23 septembre
+27 novembre
+18 août
+18 septembre
+12 décembre
+18 septembre
+24 février
+26 février
 18 septembre
 18 juillet
+7 octobre
 22 décembre
 23 janvier
 18 septembre
 11 août
 27 novembre
+5 janvier
 15 mars
 22 septembre
 18 septembre
 27 novembre
 
+2003
+2008
+1993
+2004
+1997
+1995
+1997
+2000
+2003
 1997
 1996
+2010
 2000
 2001
 1997
 1995
 1997
+2007
 2005
 2004
 1997
 1993
 
 Réserves et déclarations.
-Le texte des réserves à l’égard de certaines dispositions des annexes peut être consulté
-auprès de la Direction générale des douanes, section des affaires internationales,
-3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Le texte des réserves à l’égard de
+certaines dispositions des annexes peut être consulté auprès de la Direction générale des
+douanes, section des affaires internationales, 3003 Berne.
+Administration des douanes
 
 Réserves et déclarations
 Suisse23
@@ -3501,14 +3584,7 @@ La Suisse a accepté les annexes suivantes avec réserves:
 Annexe A
 Annexe B.1
 Annexe B.2
-Annexe B.3
-Annexe B.5
-Annexe B.6
-Annexe B.7
-Annexe B.8
-Annexe B.9
-Annexe C
-Annexe D
+
 23
 
 relative aux titres d’admission temporaire (carnets ATA,
@@ -3517,6 +3593,24 @@ relative aux marchandises destinées à être présentées ou utilisées
 à une exposition, une foire, un congrès ou une manifestation
 similaire.
 relative au matériel professionnel.
+
+Art. 1 al. 1 let. b de l’AF du 21 sept. 1994 (RO 1995 4683).
+
+75
+
+0.631.24
+
+Annexe B.3
+Annexe B.5
+Annexe B.6
+Annexe B.7
+Annexe B.8
+Annexe B.9
+Annexe C
+Annexe D
+
+Régime général
+
 relative aux conteneurs, palettes, emballages, échantillons et
 autres marchandises importées dans le cadre d’une opération
 commerciale.
@@ -3530,14 +3624,6 @@ relative aux marchandises importées dans un but humanitaire.
 relative aux moyens de transport.
 relative aux animaux.
 
-Art. 1 al. 1 let. b de l’AF du 21 sept. 1994 (RO 1995 4683).
-
-75
-
-0.631.24
-
-Régime général
-
 La convention étend ses effets à la Principauté du Liechtenstein aussi longtemps que
 celle-ci est liée à la Confédération suisse par un traité d’union douanière24.
 
@@ -3549,7 +3635,7 @@ Champ d’application des annexes25 le 10 avril 2006
 76
 
 RS 0.631.112.514
-Le champ d’application des annexes n’est pas publié dans le RO. Il peut être consulté
-à l’adresse du Site Internet de l’Organisation mondiale des douanes:
+Le champ d’application des annexes n’est pas publié au RO. Il peut être consulté à
+l’adresse du Site Internet de l’Organisation mondiale des douanes:
 http://wcoomdpublications.org/ ou obtenu auprès de la Direction générale des douanes,
 section des affaires internationales, 3003 Berne.

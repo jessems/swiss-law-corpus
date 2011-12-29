@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Übereinkommen vom 26. Juni 1990 über die vorübergehende Verwendung (mit Anlagen)"
 lang: "de"
-version: "2011-01-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20110116/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20110116-de-pdf-a.pdf"
+version: "2011-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20111230/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20111230-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 21. September 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 11. Mai 1995
 In Kraft getreten für die Schweiz am 11. August 1995
 
-(Stand am 16. Januar 2011)
+(Stand am 30. Dezember 2011)
 
 Präambel
 Die Vertragsparteien dieses Übereinkommens, das im Rahmen des Rates für die
@@ -927,14 +927,14 @@ Appendix I to Annex A
 Vordruck des Carnets ATA
 Das Carnet ATA wird in englischer oder französischer Sprache und im Bedarfsfall
 in einer zweiten Sprache gedruckt.
-Die Masse des Carnets ATA sind 396 × 210 mm und die der Trennabschnitte
-297 × 210 mm.
+Die Masse des Carnets ATA sind 396  210 mm und die der Trennabschnitte
+297  210 mm.
 
 Model of ATA carnet
 The ATA carnet shall be printed in English or French and may also be printed in a
 second language.
-The size of the ATA carnet shall be 396 × 210 mm and that of the vouchers
-297 × 210 mm.
+The size of the ATA carnet shall be 396  210 mm and that of the vouchers
+297  210 mm.
 
 24
 
@@ -3075,7 +3075,7 @@ Artikel 2 dieser Anlage in Bezug auf die teilweise Befreiung von den Eingangsabg
 
 Zollordnung im Allgemeinen
 
-Geltungsbereich am 5. Februar 200723
+Geltungsbereich am 30. Dezember 201123
 Vertragsstaaten
 
 Ratifikation
@@ -3083,23 +3083,26 @@ Beitritt (B)
 
 Inkrafttreten
 
+Albanien
 Algerien*
 Andorra*
 Australien*
 Belarus*
 Belgien*
+Bosnien und Herzegowina
+Brasilien
 Bulgarien*
 Chile*
 China*
 Dänemark*
 Deutschland*
 Estland*
-Europäische Gemeinschaft
-(EG/EU/EWG)*
+Europäische Union*
 Finnland*
 Frankreich*
+Georgien
 Griechenland*
-Hongkong*
+Hongkong* a
 Irland*
 Italien*
 Jordanien*
@@ -3108,31 +3111,32 @@ Lettland*
 Liechtenstein*
 Litauen*
 Luxemburg*
+Madagaskar
 Mali*
 Malta*
 Mauritius*
 Mazedonien*
+Moldau
 Mongolei*
+Montenegro
 Niederlande*
 Nigeria*
-Österreich*
-Pakistan*
-Polen*
-Portugal*
-Rumänien*
-Russland*
-Schweden*
-Schweiz*
 
+28. Mai
+2009
 8. Mai
 1998
 2. September 1998 B
-1992 B
 9. Januar
+1992 B
 7. Mai
 1998 B
 18. Juni
 1997
+7. April
+2010 B
+4. Mai
+2011
 11. März
 2003 B
 3. März
@@ -3145,30 +3149,14 @@ Schweiz*
 1997
 17. Januar
 1996 B
-
-8. August
-1998
-2. Dezember 1998
-27. November 1993
-7. August
-1998
-18. September 1997
-11. Juni
-2003
-3. Juni
-2004
-27. November 1993
-18. September 1997
-18. September 1997
-17. April
-1996
-
 18. Juni
 1997
 18. Juni
 1997 B
 18. Juni
 1997
+1. April
+2010 B
 18. Juni
 1997 B
 15. Februar
@@ -3189,37 +3177,54 @@ Schweiz*
 1998 B
 18. Juni
 1997
+2. Juni
+2008
 8. Oktober
 2004 B
-2001 B
 8. Januar
+2001 B
 7. Juni
 1995 B
 21. April
 2006 B
+2. Februar
+2009
 5. Juni
 2003 B
+23. Juni
+2008
 18. Juni
 1997
 10. Juni
 1993
-29. September 1994 B
-18. Mai
-2004
-12. September 1995 B
-18. Juni
-1997
-26. November 2002 B
-18. April
-1996 B
-18. Juni
-1997 B
-11. Mai
-1995
 
+28. August
+2009
+8. August
+1998
+2. Dezember 1998
+27. November 1993
+7. August
+1998
+18. September 1997
+7. Juli
+2010
+4. August
+2011
+11. Juni
+2003
+3. Juni
+2004
+27. November 1993
+18. September 1997
+18. September 1997
+17. April
+1996
 18. September 1997
 18. September 1997
 18. September 1997
+1. Juli
+2010
 18. September 1997
 15. Mai
 1995
@@ -3228,13 +3233,14 @@ Schweiz*
 27. November 1993
 1. Juni
 1999
-1999
 16. Oktober
+1999
 11. August
 1995
 26. Mai
 1998
 18. September 1997
+2. September 2008
 8. Januar
 2005
 8. April
@@ -3242,28 +3248,20 @@ Schweiz*
 7. September 1995
 21. Juli
 2006
+2. Mai
+2009
 5. September 2003
+23. September 2008
 18. September 1997
 27. November 1993
-29. Dezember 1994
-18. August
-2004
-12. Dezember 1995
-18. September 1997
-26. Februar
-2003
-18. Juli
-1996
-18. September 1997
-11. August
-1995
 
 23
 
 74
 
+AS 2005 2622, 2006 2121, 2007 1901 und 2012 413.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 0.631.24
 
@@ -3276,40 +3274,88 @@ Beitritt (B)
 
 Inkrafttreten
 
+Österreich*
+Pakistan*
+Polen*
+Portugal*
+Rumänien*
+Russland*
+Saudi-Arabien
+Schweden*
+Schweiz*
+Serbien
 Simbabwe*
 Slowakei*
 Slowenien*
 Spanien*
 Südafrika*
 Tadschikistan*
+Thailand
 Tschechische Republik*
 Türkei*
 Ukraine*
 Ungarn*
+Vereinigte Arabische Emirate
 Vereinigtes Königreich*
 Zypern*
 
+29. September 1994 B
+18. Mai
+2004
+12. September 1995 B
+18. Juni
+1997
+26. November 2002 B
+18. April
+1996 B
+4. Mai
+2011
+18. Juni
+1997 B
+11. Mai
+1995
+7. Juli
+2010 B
 17. November 1992
 22. September 2000 B
-2000 B
 23. Oktober
+2000 B
 18. Juni
 1997
 18. Mai
 2004 B
 27. August
 1997 B
+5. Januar
+2007
 24. November 1999
 15. Dezember 2004
 22. Juni
 2004 B
 31. Januar
 2005
+14. September 2010 B
 18. Juni
 1997
-2004 B
 25. Oktober
+2004 B
 
+29. Dezember 1994
+18. August
+2004
+12. Dezember 1995
+18. September 1997
+26. Februar
+2003
+18. Juli
+1996
+4. August
+2011
+18. September 1997
+11. August
+1995
+7. Oktober
+2010
 27. November 1993
 22. Dezember 2000
 23. Januar
@@ -3318,6 +3364,8 @@ Zypern*
 18. August
 2004
 27. November 1997
+5. Januar
+2007
 24. Februar
 2000
 15. März
@@ -3325,16 +3373,27 @@ Zypern*
 22. September 2004
 30. April
 2005
+14. Dezember 2010
 18. September 1997
 25. Januar
 2005
 
 *
 
+a
+
 Vorbehalte und Erklärungen.
-Der Wortlaut der Vorbehalte gegenüber einzelnen Bestimmungen in den Anlagen kann
-bei der Oberzolldirektion, Sektion für internationale Angelegenheiten, 3003 Bern,
-eingesehen werden.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Der Wortlaut der Vorbehalte gegenüber einzelnen Bestimmungen in
+den Anlagen kann bei der Oberzolldirektion, Sektion für internationale Angelegenheiten,
+3003 Bern, eingesehen werden.
+Zollverwaltung
+
+75
+
+0.631.24
+
+Zollordnung im Allgemeinen
 
 Vorbehalte und Erklärungen
 Schweiz24
@@ -3350,7 +3409,6 @@ Anlage B.8
 Anlage B.9
 Anlage C
 Anlage D
-24
 
 über Zollpapiere für die vorübergehende Verwendung (Carnets
 ATA, Carnets CPD).
@@ -3370,26 +3428,20 @@ Sportzwecken eingeführte Waren.
 über Beförderungsmittel.
 über Tiere.
 
-Art. 1 Abs. 1 Bst. b des BB vom 21. Sept. 1994 (AS 1995 4683).
-
-75
-
-0.631.24
-
-Zollordnung im Allgemeinen
-
 Das Übereinkommen gilt für das Fürstentum Liechtenstein, solange dieses durch
 einen Zollanschlussvertrag25 an die Schweizerische Eidgenossenschaft gebunden ist.
 
 Geltungsbereich der Anlagen am 10. April 200626
 
+24
 25
 26
 
 76
 
+Art. 1 Abs. 1 Bst. b des BB vom 21. Sept. 1994 (AS 1995 4683).
 SR 0.631.112.514
 Der Geltungsbereich der Anlagen wird in der AS nicht veröffentlicht. Er kann auf der
-Internet Seite der Weltzollorganisation (World Customs Organization)
+Internetseite der Weltzollorganisation (World Customs Organization)
 http://wcoomdpublications.org/ eingesehen oder bei der Oberzolldirektion, Sektion für
 internationale Angelegenheiten, 3003 Bern, bezogen werden.

@@ -4,8 +4,8 @@ sr: "0.631.24"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685"
 title: "Convenzione del 26 giugno 1990 relativa all'ammissione temporanea (con All.)"
 lang: "it"
-version: "2011-01-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20110116/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20110116-it-pdf-a.pdf"
+version: "2011-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4685_4685_4685/20111230/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-4685_4685_4685-20111230-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 21 settembre 19942
 Ratificata con strumento depositato dalla Svizzera l’11 maggio 1995
 Entrata in vigore per la Svizzera l’11 agosto 1995
 
-(Stato 16 gennaio 2011)
+(Stato 30 dicembre 2011)
 
 Preambolo
 Le Parti contraenti della presente convenzione, elaborata sotto gli auspici del Consiglio di cooperazione doganale,
@@ -569,15 +569,14 @@ Art. 31
 contraente può denunciarla in qualsiasi momento dopo la data della sua entrata in
 vigore, quale è stabilita all’articolo 26.
 2. La denunzia è notificata a mezzo di strumento scritto depositato presso il depositario.
-
+3. La denunzia ha efficacia sei mesi dopo che il depositario ha ricevuto lo strumento
+di denunzia.
 13
 
 0.631.24
 
 Ordinamento generale
 
-3. La denunzia ha efficacia sei mesi dopo che il depositario ha ricevuto lo strumento
-di denunzia.
 4. Le disposizioni dei paragrafi 2 e 3 sono applicabili anche per quanto riguarda gli
 allegati della convenzione; ogni Parte contraente può, in qualsiasi momento dopo la
 data della loro entrata in vigore, quale è stabilita all’articolo 26, annullare l’accettazione di uno o più allegati. Si ritiene che la Parte contraente che annulla l’accettazione di tutti gli allegati abbia denunziato la convenzione. Inoltre, si ritiene che la
@@ -606,6 +605,7 @@ Art. 33
 strumento di ratifica o di adesione.
 2. Si reputa che ogni Parte contraente che accetti un allegato abbia accettato gli
 emendamenti di tale allegato entrati in vigore alla data in cui ha notificato al depositario la propria accettazione, salvo il caso in cui abbia formulato riserve conformemente alle disposizioni dell’articolo 29.
+
 14
 
 Ammissione temporanea
@@ -3168,18 +3168,22 @@ allegato, in merito alla sospensione parziale delle tasse all’importazione.
 
 Ordinamento generale
 
-Campo d’applicazione della Convenzione il 5 febbraio 200723
+Campo d’applicazione il 30 dicembre 201123
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Albania
 Algeria*
 Andorra*
+Arabia Saudita
 Australia*
 Austria*
 Belarus*
 Belgio*
+Bosnia ed Erzegovina
+Brasile
 Bulgaria*
 Ceca, Repubblica*
 Cile*
@@ -3187,9 +3191,11 @@ Cina*
 Cipro*
 Croazia*
 Danimarca*
+Emirati Arabi Uniti
 Estonia*
 Finlandia*
 Francia*
+Georgia
 Germania*
 Giordania*
 Grecia*
@@ -3201,26 +3207,23 @@ Liechtenstein*
 Lituania*
 Lussemburgo*
 Macedonia*
+Madagascar
 Mali*
 Malta*
 Maurizio*
+Moldova
 Mongolia*
-Nigeria*
-Paesi Bassi*
-Pakistan*
-Polonia*
-Portogallo*
-Regno Unito*
-Romania*
-Russia*
-Slovacchia*
 
+28 maggio
 8 maggio
 2 settembre
+4 maggio
 9 gennaio
 29 settembre
 7 maggio
 18 giugno
+7 aprile
+4 maggio
 11 marzo
 24 novembre
 3 marzo
@@ -3228,9 +3231,11 @@ Slovacchia*
 25 ottobre
 1° marzo
 18 giugno
+14 settembre
 17 gennaio
 18 giugno
 18 giugno
+1° aprile
 18 giugno
 24 giugno
 18 giugno
@@ -3242,19 +3247,12 @@ Slovacchia*
 26 febbraio
 18 giugno
 21 aprile
+2 giugno
 8 ottobre
 8 gennaio
 7 giugno
+2 febbraio
 5 giugno
-10 giugno
-18 giugno
-18 maggio
-12 settembre
-18 giugno
-18 giugno
-26 novembre
-18 aprile
-22 settembre
 
 23
 
@@ -3262,12 +3260,16 @@ Slovacchia*
 
 Entrata in vigore
 
+2009
 1998
 1998 A
+2011
 1992 A
 1994 A
 1998 A
 1997
+2010 A
+2011
 2003 A
 1999
 2004 A
@@ -3275,9 +3277,11 @@ Entrata in vigore
 2004 A
 1999 A
 1997
+2010 A
 1996 A
 1997 A
 1997
+2010 A
 1997
 1992 A
 1997 A
@@ -3289,26 +3293,23 @@ Entrata in vigore
 1998 A
 1997
 2006 A
+2008
 2004 A
 2001 A
 1995 A
+2009
 2003 A
-1993
-1997
-2004
-1995 A
-1997
-1997
-2002 A
-1996 A
-2000 A
 
+28 agosto
 8 agosto
 2 dicembre
+4 agosto
 27 novembre
 29 dicembre
 7 agosto
 18 settembre
+7 luglio
+4 agosto
 11 giugno
 24 febbraio
 3 giugno
@@ -3316,9 +3317,11 @@ Entrata in vigore
 25 gennaio
 1° giugno
 18 settembre
+14 dicembre
 17 aprile
 18 settembre
 18 settembre
+1° luglio
 18 settembre
 27 novembre
 18 settembre
@@ -3330,29 +3333,27 @@ Entrata in vigore
 26 maggio
 18 settembre
 21 luglio
+2 settembre
 8 gennaio
 8 aprile
 7 settembre
+2 maggio
 5 settembre
-27 novembre
-18 settembre
-18 agosto
-12 dicembre
-18 settembre
-18 settembre
-26 febbraio
-18 luglio
-22 dicembre
 
+RU 2005 2622, 2006 2121, 2007 1901 e 2012 413.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
+2009
 1998
 1998
+2011
 1993
 1994
 1998
 1997
+2010
+2011
 2003
 2000
 2004
@@ -3360,9 +3361,11 @@ DFAE (http://www.dfae.admin.ch/trattati).
 2005
 1999
 1997
+2010
 1996
 1997
 1997
+2010
 1997
 1993
 1997
@@ -3374,19 +3377,12 @@ DFAE (http://www.dfae.admin.ch/trattati).
 1998
 1997
 2006
+2008
 2005
 2001
 1995
+2009
 2003
-1993
-1997
-2004
-1995
-1997
-1997
-2003
-1996
-2000
 
 0.631.24
 
@@ -3397,24 +3393,48 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Montenegro
+Nigeria*
+Paesi Bassi*
+Pakistan*
+Polonia*
+Portogallo*
+Regno Unito*
+Romania*
+Russia*
+Serbia
+Slovacchia*
 Slovenia*
 Spagna*
 Sudafrica*
 Svezia*
 Svizzera*
 Tagikistan*
+Thailandia
 Turchia*
 Ucraina*
 Ungheria*
 Unione europea (UE)*
 Zimbabwe*
 
+23 giugno
+10 giugno
+18 giugno
+18 maggio
+12 settembre
+18 giugno
+18 giugno
+26 novembre
+18 aprile
+7 luglio
+22 settembre
 23 ottobre
 18 giugno
 18 maggio
 18 giugno
 11 maggio
 27 agosto
+5 gennaio
 15 dicembre
 22 giugno
 31 gennaio
@@ -3427,46 +3447,82 @@ a
 
 Entrata in vigore
 
+2008
+1993
+1997
+2004
+1995 A
+1997
+1997
+2002 A
+1996 A
+2010 A
+2000 A
 2000 A
 1997
 2004 A
 1997 A
 1995
 1997 A
+2007
 2004
 2004 A
 2005
 1997
 1992
 
+23 settembre
+27 novembre
+18 settembre
+18 agosto
+12 dicembre
+18 settembre
+18 settembre
+26 febbraio
+18 luglio
+7 ottobre
+22 dicembre
 23 gennaio
 18 settembre
 18 agosto
 18 settembre
 11 agosto
 27 novembre
+5 gennaio
 15 marzo
 22 settembre
 30 aprile
 18 settembre
 27 novembre
 
+2008
+1993
+1997
+2004
+1995
+1997
+1997
+2003
+1996
+2010
+2000
 2001
 1997
 2004
 1997
 1995
 1997
+2007
 2005
 2004
 2005
 1997
 1993
 
-Riserve e dichiarazioni.
-Il testo delle riserve circa talune disposizioni degli all., non è pubblicato. Può essere
-consultato presso la Direzione generale delle dogane, Sezione degli affari internazionali,
-3003 Berna.
+Riserve e dichiarazione.
+Le riserve e dichiarazione, ad eccezione di quelle della Svizzera, non sono pubblicate. I
+testi si possono ottenere presso la Direzione generale delle dogane, Sezione degli affari
+internazionali, 3003 Berna.
 Amministrazione doganale.
 
 Riserve e dichiarazioni
@@ -3475,14 +3531,6 @@ La Svizzera ha accettato i seguenti allegati con riserve:
 Allegato A
 Allegato B.1
 Allegato B.2
-Allegato B.3
-Allegato B.5
-Allegato B.6
-Allegato B.7
-Allegato B.8
-Allegato B.9
-Allegato C
-Allegato D
 
 24
 
@@ -3492,6 +3540,24 @@ relativo alle merci destinate ad essere presentate o utilizzate in
 occasione di un’esposizione, una fiera, un congresso o una
 manifestazione analoga.
 relativo al materiale professionale.
+
+Art. 1 cpv. 1 lett. b del DF del 21 set. 1994 (RU 1995 4683).
+
+75
+
+0.631.24
+
+Allegato B.3
+Allegato B.5
+Allegato B.6
+Allegato B.7
+Allegato B.8
+Allegato B.9
+Allegato C
+Allegato D
+
+Ordinamento generale
+
 relativo ai contenitori, alle palette, agli imballaggi, ai campioni e alle
 altre merci importate nel quadro di un’operazione commerciale.
 relativo alle merci importate a fini educativi, scientifici o culturali.
@@ -3502,14 +3568,6 @@ relativo alle merci importate in regime di traffico frontaliero.
 relativo alle merci importate a fini umanitari.
 concernente i mezzi di trasporto.
 relativo agli animali.
-
-Art. 1 cpv. 1 lett. b del DF del 21 set. 1994 (RU 1995 4683).
-
-75
-
-0.631.24
-
-Ordinamento generale
 
 La Convenzione si applica anche al Principato del Liechtenstein, finché esso rimane
 vincolato alla Confederazione Svizzera da un Trattato di unione doganale25.
@@ -3524,4 +3582,5 @@ Campo d’applicazione degli allegati il 10 aprile 200626
 RS 0.631.112.514
 Il campo d’applicazione degli all. non è pubblicato nella RU. I testi francese e inglese
 possono essere consultati sul sito internet dell’Organizzazione mondiale delle dogane:
-http://wcoomdpublications.org/ oppure ottenuti presso la Direzione generale delle dogane, Sezione degli affari internazionali, 3003 Berna.
+http://wcoomdpublications.org/ oppure ottenuti presso la Direzione generale delle
+dogane, Sezione degli affari internazionali, 3003 Berna.
