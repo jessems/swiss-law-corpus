@@ -4,8 +4,8 @@ sr: "0.631.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/342"
 title: "Protokoll vom 26. Juni 1999 zur Änderung des internationalen Übereinkommens vom 18. Mai 1973 zur Vereinfachung und Harmonisierung der Zollverfahren (mit Anhängen)"
 lang: "de"
-version: "2011-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20110526/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20110526-de-pdf-a.pdf"
+version: "2011-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20111230/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20111230-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Vom Bundesrat genehmigt am 7. Juni 2004
 Schweizerische Ratifikationsurkunde hinterlegt am 26. Juni 2004
 In Kraft getreten für die Schweiz am 3. Februar 2006
 
-(Stand am 26. Mai 2011)
+(Stand am 30. Dezember 2011)
 
 Die Vertragsparteien des Internationalen Übereinkommens zur Vereinfachung und
 Harmonisierung der Zollverfahren (geschehen am 18. Mai 19732 in Kyoto und in
@@ -2637,17 +2637,17 @@ c)
 
 die eingelagerten Waren jeder Behandlung zu unterziehen, die zu ihrer Erhaltung erforderlich ist; und
 
-d)
-
-die eingelagerten Waren jeder anderen normalen Behandlung zu unterziehen,
-die der Verbesserung ihrer Aufmachung oder Handelsgüte oder ihrer Vorbereitung für den Transport dient, wie dem Teilen oder Zusammenstellen von
-
 Vereinfachung und Harmonisierung der Zollverfahren. Prot.
+
+d)
 
 0.631.21
 
+die eingelagerten Waren jeder anderen normalen Behandlung zu unterziehen,
+die der Verbesserung ihrer Aufmachung oder Handelsgüte oder ihrer Vorbereitung für den Transport dient, wie dem Teilen oder Zusammenstellen von
 Paketstücken, dem Zusammenstellen und Einordnen (Tarifierung) von Waren
 sowie dem Umpacken.
+
 Lagerdauer
 1.11
 
@@ -5388,7 +5388,7 @@ mehrere Kopien erstellt werden.
 
 Vereinfachung und Harmonisierung der Zollverfahren. Prot.
 
-Geltungsbereich des Protokolls am 26. Mai 201110
+Geltungsbereich am 30. Dezember 201110
 Vertragsstaaten
 
 Ratifikation
@@ -5398,16 +5398,20 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Ägypten
 Algerien
 Aserbaidschan
 Australien
 Belarus
 Belgien
+Botsuana
 Bulgarien
 China
 Dänemark
 Deutschland
+Estland
 Europäische Union
+Fidschi
 Finnland
 Frankreich
 Griechenland
@@ -5415,25 +5419,26 @@ Indien
 Irland
 Italien
 Japan
+Jordanien
 Kanada
+Kasachstan
+Katar
 Kenia
 Korea (Süd-)
 Kroatien
+Kuba
 Lesotho
 Lettland
 Litauen
 Luxemburg
+Madagaskar
+Malaysia
+Mali
+Malta
 Marokko
-Namibia
-Neuseeland
-Niederlande
-Österreich
-Pakistan
-Philippinen*
-Polen
-Portugal
-Rumänien
 
+8. Januar
+2008 B
 26. Juni
 1999 U
 3. Februar
@@ -5444,6 +5449,8 @@ Rumänien
 2011 B
 30. April
 2004 U
+26. Juni
+2006 B
 17. März
 2004 B
 15. Juni
@@ -5452,8 +5459,12 @@ Rumänien
 2004 U
 30. April
 2004 U
+28. Juli
+2006 B
 30. April
 2004 B
+26. Januar
+2010 B
 30. April
 2004 U
 22. Juli
@@ -5467,12 +5478,19 @@ Rumänien
 2004 U
 26. Juni
 2001 U
+8. Dezember 2006 B
 9. November 2000 U
+19. Juni
+2009 B
+13. Juli
+2009 B
 25. Juni
 2010 B
 19. Februar
 2003 U
 2. November 2005 B
+26. Juni
+2009 B
 15. Juni
 2000 U
 20. September 2001
@@ -5480,27 +5498,19 @@ Rumänien
 2004 B
 26. Januar
 2006 B
+29. Juni
+2007 B
+30. Juni
+2008 B
+4. Mai
+2010 B
+11. Mai
+2010 B
 16. Juni
 2000 U
-3. Februar
-2006 B
-7. Juli
-2000 B
-30. April
-2004 U
-30. April
-2004 U
-1. Oktober
-2004
-25. Juni
-2010 B
-9. Juli
-2004
-15. April
-2005 B
-22. Februar
-2011 B
 
+8. April
+2008
 3. Februar
 2006
 3. Februar
@@ -5511,6 +5521,21 @@ Rumänien
 2011
 3. Februar
 2006
+26. September 2006
+3. Februar
+2006
+3. Februar
+2006
+3. Februar
+2006
+3. Februar
+2006
+28. Oktober
+2006
+3. Februar
+2006
+26. April
+2010
 3. Februar
 2006
 3. Februar
@@ -5525,23 +5550,19 @@ Rumänien
 2006
 3. Februar
 2006
+8. März
+2007
 3. Februar
 2006
-3. Februar
-2006
-3. Februar
-2006
-3. Februar
-2006
-3. Februar
-2006
-3. Februar
-2006
+19. September 2009
+13. Oktober
+2009
 25. September 2010
 3. Februar
 2006
 3. Februar
 2006
+26. September 2009
 3. Februar
 2006
 3. Februar
@@ -5550,31 +5571,19 @@ Rumänien
 2006
 3. Februar
 2006
+29. September 2007
+30. September 2008
+4. August
+2010
+11. August
+2010
 3. Februar
 2006
-3. Februar
-2006
-3. Februar
-2006
-3. Februar
-2006
-3. Februar
-2006
-3. Februar
-2006
-25. September 2010
-3. Februar
-2006
-3. Februar
-2006
-22. Mai
-2011
 
 10
 
-Diese Veröffentlichung ergänzt die frühere in AS 2007 2467 und 2011 3551.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2007 2468, 2011 3551 und 2012 411. Eine aktualisierte Fassung des Geltungsbereiches
+findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 99
 
@@ -5591,31 +5600,85 @@ Ratifikationsvorbehalt (U)
 
 Inkrafttreten
 
+Mauritius
+Mazedonien
+Mongolei
+Montenegro
+Namibia
+Neuseeland
+Niederlande
+Norwegen
+Österreich
+Pakistan
+Philippinen*
+Polen
+Portugal
+Rumänien
 Russland
+Sambia
 Saudi-Arabien
 Schweden
 Schweiz
+Senegal
+Serbien
 Simbabwe
 Slowakei
 Slowenien
 Spanien
+Sri Lanka
 Südafrika
+Sudan
 Tschechische Republik
+Türkei
 Uganda
+Ukraine
 Ungarn
 Vereinigte Arabische Emirate
 Vereinigte Staaten
 Vereinigtes Königreich
+Vietnam
 Zypern
 
+24. September 2008 B
+28. Juli
+2009 B
+1. Juli
+2006 B
+23. Juni
+2008 B
+3. Februar
+2006 B
+7. Juli
+2000 B
+30. April
+2004 U
+9. Januar
+2007 B
+30. April
+2004 U
+1. Oktober
+2004
+25. Juni
+2010 B
+9. Juli
+2004
+15. April
+2005 B
+22. Februar
+2011 B
 4. April
 2011 B
+1. Juli
+2006
 4. Mai
 2011 B
 30. April
 2004 U
 26. Juni
 2004
+21. März
+2006 B
+18. September 2007 B
 10. Februar
 2003
 19. September 2002
@@ -5623,11 +5686,19 @@ Zypern
 2004 B
 30. April
 2004 U
+26. Juni
+2009
 18. Mai
 2004 B
+16. August
+2009 B
 17. September 2001
+3. Mai
+2006 B
 27. Juni
 2002 U
+15. Juni
+2011 B
 29. April
 2004 B
 31. Mai
@@ -5635,46 +5706,84 @@ Zypern
 6. Dezember 2005 B
 30. April
 2004 U
+8. Januar
+2008 B
 25. Oktober
 2004
 
+24. Dezember 2008
+28. Oktober
+2009
+1. Oktober
+2006
+23. September 2008
+3. Februar
+2006
+3. Februar
+2006
+3. Februar
+2006
+9. April
+2007
+3. Februar
+2006
+3. Februar
+2006
+25. September 2010
+3. Februar
+2006
+3. Februar
+2006
+22. Mai
+2011
 4. Juli
+2011
+1. Oktober
+2006
 4. August
+2011
 3. Februar
+2006
 3. Februar
+2006
+21. Juni
+2006
+18. Dezember 2007
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
 3. Februar
+2006
+26. September 2009
 3. Februar
+2006
+16. November 2009
 3. Februar
+2006
+3. August
+2006
 3. Februar
+2006
+15. September 2011
 3. Februar
+2006
 31. August
+2010
 3. Februar
+2006
 3. Februar
+2006
+8. April
+2008
 3. Februar
+2006
 
 *
 
 100
-
-2011
-2011
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2010
-2006
-2006
-2006
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
