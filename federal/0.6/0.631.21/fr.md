@@ -4,8 +4,8 @@ sr: "0.631.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/342"
 title: "Protocole d'amendement du 26 juin 1999 à la Convention internationale du 18 mai 1973 pour la simplification et l'harmonisation des régimes douaniers (avec appendices)"
 lang: "fr"
-version: "2011-05-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20110526/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20110526-fr-pdf-a.pdf"
+version: "2011-12-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/342/20111230/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-342-20111230-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,9 @@ Approuvé par le Conseil fédéral le 7 juin 2004
 Instrument de ratification déposé par la Suisse le 26 juin 2004
 Entré en vigueur pour la Suisse le 3 février 2006
 
-(Etat le 26 mai 2011)
+(Etat le 30
+
+décembre 2011)
 
 Les Parties contractantes à la Convention internationale pour la simplification et
 l’harmonisation des régimes douaniers (faite à Kyoto le 18 mai 1973 et entrée
@@ -111,20 +113,21 @@ ratification ou ont déposé leurs instruments de ratification ou d’adhésion.
 le présent Protocole, conformément au par. 1, une Partie contractante à la Convention accepte les amendements à la Convention uniquement en devenant partie au
 présent Protocole. Le Protocole entre en vigueur à l’égard de cette Partie contractante trois mois après qu’elle l’a signé sans réserve de ratification ou après qu’elle a
 déposé un instrument de ratification ou d’adhésion.
-Art. 4
-Une Partie contractante à la Convention peut, au moment où elle exprime son
-consentement à être liée par le présent Protocole, accepter une ou plusieurs des
-Annexes spécifiques ou des Chapitres de celles-ci figurant à l’appendice III et elle
+
 2
 
 2
 
 Les Annexes spécifiques ne sont pas ratifiées par la Suisse.
 
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
 
+Art. 4
+Une Partie contractante à la Convention peut, au moment où elle exprime son
+consentement à être liée par le présent Protocole, accepter une ou plusieurs des
+Annexes spécifiques ou des Chapitres de celles-ci figurant à l’appendice III et elle
 informe le Secrétaire général du Conseil de cette acceptation ainsi que des pratiques
 recommandées à l’égard desquelles elle a émis des réserves.
 Art. 5
@@ -143,12 +146,6 @@ Conformément à l’art. 102 de la Charte des Nations Unies3, le présent Proto
 ses appendices sera enregistré au Secrétariat des Nations Unies à la requête du
 Secrétaire général du Conseil.
 En foi de quoi, les soussignés à ce dûment autorisés ont signé le présent Protocole.
-Fait à Bruxelles, le vingt-six juin mil neuf cent quatre-vingt dix-neuf, en langues
-française et anglaise, les deux textes faisant également foi, en un seul exemplaire qui
-sera déposé auprès du Secrétaire général du Conseil qui en transmettra des copies
-certifiées conformes à toutes les entités visées au par. 1 de l’art. 8 figurant à
-l’appendice I du présent Protocole.
-(Suivent les signatures)
 
 3
 
@@ -160,6 +157,18 @@ RS 0.120
 
 Régime général
 
+Fait à Bruxelles, le vingt-six juin mil neuf cent quatre-vingt dix-neuf, en langues
+française et anglaise, les deux textes faisant également foi, en un seul exemplaire qui
+sera déposé auprès du Secrétaire général du Conseil qui en transmettra des copies
+certifiées conformes à toutes les entités visées au par. 1 de l’art. 8 figurant à
+l’appendice I du présent Protocole.
+(Suivent les signatures)
+
+4
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+
+0.631.21
 Appendice I
 
 Convention internationale
@@ -212,11 +221,11 @@ l’ouverture aux parties lésées de voies de recours administratives et judici
 
 convaincues qu’un instrument international reprenant les objectifs et les principes cidessus que les Parties contractantes s’engagent à mettre en œuvre est de nature à
 conduire au haut degré de simplification et d’harmonisation des régimes douaniers et
-4
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+5
 
 0.631.21
+
+Régime général
 
 des pratiques douanières qui est l’un des principaux buts du Conseil de coopération
 douanière, apportant ainsi une contribution majeure à la facilitation du commerce
@@ -228,7 +237,7 @@ Définitions
 Art. 1
 Pour l’application de la présente Convention, on entend par:
 
-4
+6
 
 a)
 
@@ -271,20 +280,17 @@ h)
 
 «Comité technique permanent»: le Comité technique permanent du Conseil;
 
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+
+0.631.21
+
 ij)
 
 «Conseil»: l’organisation établie par la Convention portant création d’un
 Conseil de coopération douanière4, conclue à Bruxelles le 15 décembre
 1950;
 
-RS 0.631.121.2
-
-5
-
-0.631.21
 k)
-
-Régime général
 
 «Union douanière ou économique»: une Union constituée et composée par
 des Etats ayant compétence pour adopter sa propre réglementation qui est
@@ -311,6 +317,17 @@ Art. 4
 1. La Convention comprend un Corps, une Annexe générale et des Annexes spécifiques.
 2. L’Annexe générale et chaque Annexe spécifique de la présente Convention se
 composent de Chapitres qui constituent une subdivision de l’Annexe et comprennent:
+
+4
+
+RS 0.631.121.2
+
+7
+
+0.631.21
+
+Régime général
+
 a)
 
 des définitions; et
@@ -322,13 +339,6 @@ des normes, dont certaines, contenues dans l’Annexe générale, sont transitoi
 3. Chaque Annexe spécifique contient également des pratiques recommandées.
 4. Chaque Annexe est accompagnée de Directives dont les textes ne lient pas les
 Parties contractantes.
-
-6
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
-
-0.631.21
-
 Art. 5
 Pour l’application de la présente Convention, les Annexes spécifiques et les Chapitres de celles-ci en vigueur à l’égard d’une Partie contractante sont considérés comme faisant partie intégrante de la Convention et en ce qui concerne cette Partie
 contractante, toute référence à la Convention est considérée comme faisant également référence à ces Annexes et Chapitres.
@@ -350,12 +360,18 @@ gestion en qualité d’observateurs.
 5. Le Comité de gestion:
 a)
 
+8
+
 recommande aux Parties contractantes:
 i) les amendements à apporter au Corps de la présente Convention,
 ii) les amendements à apporter à l’Annexe générale, aux Annexes spécifiques et aux Chapitres de celles-ci, l’adjonction de nouveaux Chapitres à
 l’Annexe générale, et
-iii) l’adjonction de nouvelles Annexes spécifiques et de nouveaux Chapitres dans les Annexes spécifiques;
 
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+
+0.631.21
+
+iii) l’adjonction de nouvelles Annexes spécifiques et de nouveaux Chapitres dans les Annexes spécifiques;
 b)
 
 peut décider d’amender les pratiques recommandées ou d’insérer de nouvelles pratiques recommandées dans les Annexes spécifiques ou Chapitres de
@@ -369,11 +385,6 @@ conformément au par. 4 de l’art. 13;
 d)
 
 procède à la révision et à la mise à jour des Directives;
-7
-
-0.631.21
-
-Régime général
 
 e)
 
@@ -409,7 +420,11 @@ Art. 7
 Aux fins du vote au sein du Comité de gestion, il est procédé séparément au vote sur
 chaque Annexe spécifique et sur chaque Chapitre d’une Annexe spécifique.
 
-8
+9
+
+0.631.21
+
+Régime général
 
 a)
 
@@ -426,10 +441,6 @@ c)
 
 Chaque Partie contractante est habilitée à voter s’agissant des projets de
 nouvelles Annexes spécifiques ou de nouveaux Chapitres d’une Annexe spécifique.
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
-
-0.631.21
 
 Chapitre IV
 Partie contractante
@@ -462,13 +473,19 @@ nouveau Chapitre d’une Annexe spécifique le notifient au dépositaire conform
 au par. 3 du présent article.
 5. a)
 
+10
+
 Toute Union douanière ou économique peut, conformément aux dispositions
 des par. 1, 2 et 3 du présent article, devenir Partie contractante à la présente
 Convention. Elle informe alors le dépositaire de sa compétence en relation
 avec les matières couvertes par la présente Convention. Elle informe également le dépositaire de toute modification substantielle apportée à l’étendue
 de sa compétence.
 
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+
 b)
+
+0.631.21
 
 Les Unions douanières ou économiques Parties contractantes à la présente
 Convention exercent, pour les questions qui relèvent de leur compétence, en
@@ -481,13 +498,6 @@ Art. 9
 1. Toute Partie contractante qui ratifie la présente Convention ou y adhère est liée
 par les amendements à la présente Convention, y compris l’Annexe générale, entrés
 en vigueur à la date du dépôt de son instrument de ratification ou d’adhésion.
-
-9
-
-0.631.21
-
-Régime général
-
 2. Toute Partie contractante qui accepte une Annexe spécifique ou un Chapitre de
 celle-ci est liée par les amendements aux normes figurant dans cette Annexe spécifique ou dans ce Chapitre entrés en vigueur à la date à laquelle elle notifie son acceptation au dépositaire. Toute Partie contractante qui accepte une Annexe spécifique
 ou un Chapitre de celle-ci est liée par les amendements aux pratiques recommandées
@@ -510,6 +520,12 @@ Art. 11
 Aux fins de l’application de la présente Convention, les Unions douanières ou économiques qui sont Parties contractantes notifient au Secrétaire général du Conseil les
 territoires qui constituent l’Union douanière ou économique, et ces territoires sont à
 considérer comme un seul territoire.
+11
+
+0.631.21
+
+Régime général
+
 Acceptation des dispositions et formulation des réserves
 Art. 12
 1. Chaque Partie contractante est liée par l’Annexe générale.
@@ -517,13 +533,8 @@ Art. 12
 n’accepter qu’un ou plusieurs Chapitres d’une Annexe spécifique. Une Partie
 contractante qui accepte une Annexe spécifique ou un ou plusieurs Chapitres de
 celle-ci est liée par toutes les normes y figurant. Une Partie contractante qui accepte
-une Annexe spécifique ou un ou plusieurs Chapitres de celle-ci est liée par l’ensemble des pratiques recommandées figurant dans cette Annexe ou ce ou ces Chapi10
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
-
-0.631.21
-
-tres, à moins qu’elle ne notifie au dépositaire, au moment de l’acceptation ou ultérieurement, la ou les pratiques recommandées pour laquelle ou lesquelles elle formule des réserves en indiquant les différences existant entre les dispositions de sa
+une Annexe spécifique ou un ou plusieurs Chapitres de celle-ci est liée par l’ensemble des pratiques recommandées figurant dans cette Annexe ou ce ou ces Chapitres, à moins qu’elle ne notifie au dépositaire, au moment de l’acceptation ou ultérieurement, la ou les pratiques recommandées pour laquelle ou lesquelles elle
+formule des réserves en indiquant les différences existant entre les dispositions de sa
 législation nationale et celles de la ou des pratiques recommandées en cause. Toute
 Partie contractante ayant formulé des réserves peut, à tout moment, les lever, en tout
 ou en partie, par notification au dépositaire en indiquant la date à laquelle ces réserves sont levées.
@@ -547,27 +558,27 @@ son égard à moins que des réserves n’aient été émises à l’égard d’
 de ces pratiques recommandées.
 4. a)
 
+12
+
 Lorsque la période prévue au par. 1 ou 2 du présent article pourrait, dans la
 pratique, se révéler insuffisante pour une Partie contractante souhaitant mettre en oeuvre les dispositions de l’Annexe générale, cette Partie contractante
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+
+0.631.21
+
 peut, avant la fin de la période visée au par. 1 ou 2 du présent article, en demander la prolongation au Comité de gestion. Au moment d’introduire sa
 demande, la Partie contractante indique la ou les dispositions de l’Annexe
 générale pour lesquelles une prolongation du délai est demandée en précisant les motifs de cette demande.
-
 b)
 
 Dans des circonstances exceptionnelles, le Comité de gestion peut décider
 d’accorder la prolongation demandée. Toute décision du Comité de gestion
 visant à accorder cette prolongation contiendra un énoncé des circonstances
 exceptionnelles qui ont motivé sa décision et ce délai ne dépassera en aucun
-
-11
-
-0.631.21
-
-Régime général
-
 cas une durée d’un an. A l’expiration du délai prorogé, la Partie contractante
 informe le dépositaire de l’entrée en vigueur des dispositions à l’égard desquelles la prolongation a été accordée.
+
 Règlement des différends
 Art. 14
 1. Tout différend entre deux ou plusieurs Parties contractantes en ce qui concerne
@@ -591,8 +602,11 @@ compter de la date de communication de ces amendements.
 3. Tout amendement recommandé à l’Annexe générale, aux Annexes spécifiques et
 aux Chapitres de celles-ci est considéré comme ayant été accepté six mois après la
 date de communication de la recommandation d’amendement aux Parties contractantes, à moins:
+13
 
-12
+0.631.21
+
+Régime général
 
 a)
 
@@ -605,10 +619,6 @@ b)
 qu’une Partie contractante informe le Secrétaire général du Conseil que, bien
 qu’elle ait l’intention d’accepter l’amendement recommandé, les conditions
 nécessaires à cette acceptation ne se trouvent pas encore remplies.
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
-
-0.631.21
 
 4. Aussi longtemps qu’une Partie contractante qui a adressé la communication
 prévue au par. 3 b) du présent article n’a pas notifié son acceptation au Secrétaire
@@ -646,18 +656,18 @@ toute pratique recommandée d’une Annexe spécifique ou d’un Chapitre de cel
 ou d’y insérer de nouvelles pratiques recommandées. Chaque Partie contractante est
 invitée, par le Secrétaire général du Conseil, à prendre part aux délibérations du
 Comité de gestion. Le texte de tout amendement et de toute nouvelle pratique recommandée ainsi arrêté est communiqué par le Secrétaire général du Conseil aux
+14
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+
+0.631.21
+
 Parties contractantes et aux Membres du Conseil qui ne sont pas Parties contractantes à la présente Convention.
 2. Tout amendement ou adjonction de nouvelles pratiques recommandées qui a fait
 l’objet d’une décision en application du par. 1 du présent article entre en vigueur six
 mois après que communication en a été faite par le Secrétaire général du Conseil.
 Chaque Partie contractante liée par une Annexe spécifique ou un Chapitre d’une
 Annexe spécifique faisant l’objet de tels amendements, adjonctions de nouvelles
-13
-
-0.631.21
-
-Régime général
-
 pratiques recommandées est réputée avoir accepté ces amendements ou ces nouvelles pratiques recommandées sauf si elle formule des réserves dans les conditions
 prévues à l’art. 12 de la présente Convention.
 Durée de l’adhésion
@@ -685,18 +695,17 @@ réserve de ratification ou ont déposé leur instrument de ratification ou d’
 2. La présente Convention entre en vigueur à l’égard de toute Partie contractante
 trois mois après que celle-ci est devenue Partie contractante conformément aux
 dispositions de l’art. 8.
+15
+
+0.631.21
+
+Régime général
+
 3. Les Annexes spécifiques de la présente Convention ou leurs Chapitres entrent en
 vigueur trois mois après que cinq Parties contractantes les ont acceptés.
 4. Après l’entrée en vigueur d’une Annexe spécifique ou d’un Chapitre de celle-ci
 conformément au par. 3 du présent article, cette Annexe spécifique ou ce Chapitre
 entre en vigueur à l’égard de toute Partie contractante trois mois après que celle-ci a
-
-14
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
-
-0.631.21
-
 notifié son acceptation. Toutefois, les Annexes spécifiques ou les Chapitres
 n’entrent en vigueur à l’égard d’une Partie contractante que lorsque la Convention
 entre elle-même en vigueur à l’égard de cette Partie contractante.
@@ -705,6 +714,9 @@ Art. 19
 1. La présente Convention, toutes les signatures avec ou sans réserve de ratification
 et tous les instruments de ratification ou d’adhésion sont déposés auprès du Secrétaire général du Conseil.
 2. Le dépositaire:
+
+16
+
 a)
 
 reçoit les textes originaux de la présente Convention et en assure la garde;
@@ -742,16 +754,18 @@ Annexe spécifique ou Chapitre de celle-ci entre en vigueur conformément à l�
 – les notifications reçues conformément aux art. 8, 10, 11, 12 et 13 de la
 présente Convention,
 – le retrait de l’acceptation des Annexes/Chapitres par les Parties contractantes,
-– les dénonciations reçues conformément à l’art. 17 de la présente
-Convention, et
-– les amendements acceptés conformément à l’art. 15 de la présente
-Convention ainsi que la date de leur entrée en vigueur.
 
-15
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+
+–
+–
 
 0.631.21
 
-Régime général
+les dénonciations reçues conformément à l’art. 17 de la présente
+Convention, et
+les amendements acceptés conformément à l’art. 15 de la présente
+Convention ainsi que la date de leur entrée en vigueur.
 
 3. Lorsqu’une divergence apparaît entre une Partie contractante et le dépositaire au
 sujet de l’accomplissement des fonctions de ce dernier, le dépositaire ou cette Partie
@@ -771,13 +785,13 @@ conformes à toutes les entités visées au par. 1 de l’art. 8 de la présente
 
 5
 
-16
-
 RS 0.120
+
+17
 
 0.631.21
 
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+Régime général
 
 Appendice II
 
@@ -830,11 +844,11 @@ A. Droit de recours
 B. Formes et motifs du recours
 C. Examen du recours
 
-17
+18
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 Chapitre 1
 Principes généraux
@@ -875,6 +889,17 @@ l’exactitude et de l’authenticité des déclarations en examinant les livres
 registres, systèmes comptables et données commerciales pertinents
 détenus par les personnes concernées;
 
+6
+
+Numérotation de l’expression selon l’ordre alphabétique des versions originales française
+et anglaise.
+
+19
+
+0.631.21
+
+Régime général
+
 F5./E15
 
 «date d’échéance»: la date à laquelle le paiement des droits et taxes est
@@ -883,19 +908,8 @@ exigible;
 F6./E13.
 
 «décision»: l’acte particulier par lequel la douane règle une question
-
-6
-
-18
-
-Numérotation de l’expression selon l’ordre alphabétique des versions originales française
-et anglaise.
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
-
-0.631.21
-
 relative à la législation douanière;
+
 F7./E14.
 
 «déclarant»: toute personne qui fait une déclaration de marchandises ou
@@ -959,16 +973,17 @@ F16./E9.
 «formalités douanières»: l’ensemble des opérations qui doivent être
 effectuées par les intéressés et par la douane pour satisfaire à la législation douanière;
 
-F17./E26.
+20
 
-«garantie»: ce qui assure, à la satisfaction de la douane, l’exécution
-19
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
 
-Régime général
+F17./E26.
 
+«garantie»: ce qui assure, à la satisfaction de la douane, l’exécution
 d’une obligation envers celle-ci. La garantie est dite «globale» lorsqu’elle assure l’exécution des obligations résultant de plusieurs opérations;
+
 F18./E10.
 
 «législation douanière»: l’ensemble des prescriptions législatives et
@@ -1025,11 +1040,11 @@ procède à l’examen physique des marchandises afin de s’assurer que
 leur nature, leur origine, leur état, leur quantité et leur valeur sont
 conformes aux données de la déclaration de marchandises.
 
-20
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+21
 
 0.631.21
+
+Régime général
 
 Chapitre 3
 Formalités de dédouanement et autres formalités douanières
@@ -1067,12 +1082,13 @@ autorisée à agir en qualité de déclarant.
 Toute personne ayant le droit de disposer des marchandises peut agir en qualité de
 déclarant.
 
-21
+22
 
-0.631.21
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+
 b)
 
-Régime général
+0.631.21
 
 Responsabilité du déclarant
 
@@ -1122,11 +1138,11 @@ tous les renseignements nécessaires pour établir la déclaration de marchandis
 autorisé à déposer une déclaration de marchandises provisoire ou incomplète, sous
 réserve qu’elle comporte les éléments jugés nécessaires par la douane et que le
 déclarant s’engage à compléter la déclaration de marchandises dans un délai déterminé.
-22
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+23
 
 0.631.21
+
+Régime général
 
 3.14. Norme
 L’enregistrement par la douane d’une déclaration de marchandises provisoire ou
@@ -1165,11 +1181,11 @@ La douane permet le dépôt de la déclaration de marchandises par voie électro
 La déclaration de marchandises doit être déposée pendant les heures fixées par la
 douane.
 
-23
+24
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 3.23. Norme
 Lorsque la législation nationale prévoit que la déclaration de marchandises doit être
@@ -1207,11 +1223,11 @@ enregistrement ou dès que possible après celui-ci.
 La douane limite ses opérations en vue de l’examen de la déclaration de marchandises à celles qu’elle juge indispensables pour assurer l’application de la législation
 douanière.
 
-24
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+25
 
 0.631.21
+
+Régime général
 
 Procédures spéciales pour les personnes agréées
 3.32. Norme transitoire
@@ -1263,12 +1279,13 @@ Lorsque les marchandises doivent être soumises à un contrôle par d’autres a
 compétentes et que la douane prévoit également une vérification, cette dernière
 prend les dispositions utiles pour une intervention coordonnée, et si possible simultanée, des contrôles.
 
-25
+26
 
-0.631.21
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+
 b)
 
-Régime général
+0.631.21
 
 Présence du déclarant lors de la vérification des marchandises
 
@@ -1300,9 +1317,6 @@ Mainlevée des marchandises
 3.40. Norme
 La mainlevée est accordée pour les marchandises déclarées dès que la douane en a
 terminé la vérification ou a pris la décision de ne pas les soumettre à une vérification, sous réserve:
-
-26
-
 –
 
 qu’aucune infraction n’ait été relevée;
@@ -1320,9 +1334,11 @@ que toutes les autorisations relatives au régime considéré aient été commun
 que les droits et taxes aient été acquittés ou que les mesures nécessaires aient
 été prises en vue d’assurer leur recouvrement.
 
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+27
 
 0.631.21
+
+Régime général
 
 3.41. Norme
 Lorsque la douane a l’assurance que toutes les formalités de dédouanement seront
@@ -1370,11 +1386,11 @@ Les déchets et débris résultant, le cas échéant, de la destruction, sont as
 cas de mise à la consommation ou d’exportation, aux droits et taxes qui seraient
 applicables à ces déchets et débris s’ils étaient importés ou exportés dans cet état.
 
-27
+28
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 3.45. Norme transitoire
 Lorsque la douane procède à la vente de marchandises qui n’ont pas été déclarées
@@ -1412,11 +1428,11 @@ droits et taxes.
 4.8. Norme
 La législation nationale détermine la date d’échéance ainsi que le lieu où le paiement
 doit être effectué.
-28
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+29
 
 0.631.21
+
+Régime général
 
 4.9. Norme
 Lorsque la législation nationale précise que la date d’échéance peut être fixée après
@@ -1454,11 +1470,11 @@ Le paiement différé est accordé, dans la mesure du possible, sans exiger des 
 4.17. Norme
 Le délai accordé pour le paiement différé des droits et taxes est d’au moins quatorze
 jours.
-29
+30
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 C. Remboursement des droits et taxes
 4.18. Norme
@@ -1502,11 +1518,11 @@ de la demande ont été vérifiés.
 Lorsqu’il est établi par la douane que la prise en compte excédentaire résulte d’une
 erreur commise par la douane lors de la liquidation des droits et taxes, le remboursement est effectué en priorité.
 
-30
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+31
 
 0.631.21
+
+Régime général
 
 4.23. Norme
 Lorsqu’il est fixé des délais au-delà desquels les demandes de remboursement ne
@@ -1539,11 +1555,11 @@ Lorsqu’une garantie a été constituée, la décharge de cette garantie est ac
 plus rapidement possible après que la douane a estimé que les obligations qui ont
 nécessité la mise en place de la garantie ont été dûment remplies.
 
-31
+32
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 Chapitre 6
 Contrôle douanier
@@ -1578,11 +1594,11 @@ et au commerce électronique pour améliorer les contrôles douaniers.
 La douane évalue les systèmes commerciaux des entreprises qui ont une incidence
 sur les opérations douanières afin de s’assurer qu’ils sont conformes aux prescriptions douanières.
 
-32
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+33
 
 0.631.21
+
+Régime général
 
 Chapitre 7
 Application de la technologie de l’information
@@ -1620,16 +1636,16 @@ La législation nationale précise les conditions dans lesquelles une personne p
 pour le compte d’une autre personne dans les relations de cette dernière avec la
 douane et énonce notamment les responsabilités des tiers vis-à-vis de la douane pour
 ce qui est des droits et taxes et des irrégularités éventuelles.
-
-33
-
-0.631.21
-
-Régime général
-
 8.3. Norme
 Les opérations douanières que la personne intéressée choisit d’effectuer pour son
 propre compte ne font pas l’objet d’un traitement moins favorable, et ne sont pas
+
+34
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+
+0.631.21
+
 soumises à des conditions plus rigoureuses que les opérations qui sont effectuées par
 un tiers pour le compte de la personne intéressée.
 8.4. Norme
@@ -1656,11 +1672,11 @@ dans un délai suffisant avant leur entrée en vigueur afin que les personnes in
 La douane utilise la technologie de l’information afin d’améliorer la communication
 des renseignements.
 
-34
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+35
 
 0.631.21
+
+Régime général
 
 B. Renseignements spécifiques
 9.4. Norme
@@ -1695,11 +1711,11 @@ A. Droit de recours
 10.1. Norme
 La législation nationale prévoit un droit de recours en matière douanière.
 
-35
+36
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 10.2. Norme
 Toute personne directement concernée par une décision ou une omission de la
@@ -1735,11 +1751,11 @@ C. Examen du recours
 La douane statue sur le recours et notifie sa décision au requérant par écrit, dès que
 possible.
 
-36
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+37
 
 0.631.21
+
+Régime général
 
 10.11. Norme
 Lorsqu’un recours adressé à la douane est rejeté, cette dernière notifie également au
@@ -1751,11 +1767,11 @@ ce nouveau recours doit être introduit.
 Lorsqu’il a été fait droit au recours, la douane se conforme à sa décision ou au
 jugement des autorités indépendantes ou judiciaires dès que possible, sauf lorsqu’elle introduit elle-même un recours à l’égard de ce jugement.
 
-37
+38
 
 0.631.21
 
-Régime général
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 Appendice III7
 
@@ -1836,13 +1852,13 @@ Contrôle des preuves documentaires de l’origine
 
 7
 
-38
-
 En vigueur pour la Suisse depuis le 8 déc. 2008 (RO 2009 1195).
 
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+39
 
 0.631.21
+
+Régime général
 
 Annexe spécifique A
 
@@ -1894,11 +1910,11 @@ territoire douanier. La douane désigne les itinéraires à suivre pour achemine
 marchandises directement au bureau de douane ou dans tout autre lieu désigné par
 elle, uniquement lorsqu’elle l’estime nécessaire pour les besoins du contrôle. Pour
 
-39
+40
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 déterminer ces lieux et itinéraires, il est tenu compte notamment des nécessités du
 commerce.
@@ -1950,13 +1966,12 @@ Lorsque la douane exige un document pour la présentation des marchandises à la
 douane, elle accepte que ce document ne contienne pas d’autres renseignements que
 ceux qui sont nécessaires pour identifier les marchandises et le moyen de transport.
 
-40
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
-
-1.9
+41
 
 0.631.21
+1.9
+
+Régime général
 
 Pratique recommandée
 
@@ -2011,11 +2026,11 @@ A la demande de la personne intéressée, et pour des raisons jugées valables p
 douane, celle-ci devrait permettre que le déchargement soit effectué en dehors des
 emplacements autorisés à cet effet.
 
-41
+42
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 b) Commencement du déchargement
 1.17
@@ -2080,13 +2095,12 @@ Norme
 
 Le dépôt temporaire des marchandises est régi par les dispositions du présent Chapitre
 et, dans la mesure où elles s’appliquent, par les dispositions de l’Annexe générale.
-42
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
-
-2.2
+43
 
 0.631.21
+2.2
+
+Régime général
 
 Norme
 
@@ -2141,11 +2155,11 @@ Pratique recommandée
 Les marchandises placées en dépôt temporaire devraient pouvoir, pour des raisons
 jugées valables par la douane, faire l’objet des opérations usuelles destinées à faciliter leur enlèvement du dépôt temporaire et leur acheminement ultérieur.
 
-43
+44
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 Durée du séjour en dépôt temporaire
 2.9
@@ -2183,11 +2197,11 @@ Norme
 La législation nationale fixe la procédure à suivre dans les cas où les marchandises
 ne sont pas retirées du dépôt temporaire dans le délai prescrit.
 
-44
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+45
 
 0.631.21
+
+Régime général
 
 Annexe spécifique B
 
@@ -2239,11 +2253,11 @@ sont désignées par le déclarant comme devant être réimportées et à
 l’égard desquelles des mesures d’identification peuvent être prises par
 la douane en vue de faciliter leur réimportation en l’état;
 
-45
+46
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 F3./E1.
 
@@ -2304,13 +2318,12 @@ bon état de conservation ou à leur entretien, à condition toutefois que leur 
 soit pas devenue, du fait de ces opérations, supérieure à celle qu’elles avaient au
 moment de leur exportation.
 
-46
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
-
-2.6
+47
 
 0.631.21
+2.6
+
+Régime général
 
 Norme
 
@@ -2367,12 +2380,13 @@ marchandises et de l’importance des intérêts en jeu.
 Pratique recommandée
 
 Les marchandises exportées avec réserve de retour devraient bénéficier de la suspension des droits et taxes à l’exportation éventuellement applicables.
-47
+48
 
-0.631.21
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+
 2.14
 
-Régime général
+0.631.21
 
 Norme
 
@@ -2423,13 +2437,12 @@ Norme
 La législation nationale énumère les cas dans lesquels l’admission en franchise des
 droits et taxes à l’importation est accordée.
 
-48
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
-
-3.3
+49
 
 0.631.21
+3.3
+
+Régime général
 
 Norme
 
@@ -2464,6 +2477,9 @@ L’admission en franchise des droits et taxes à l’importation, sans prohibit
 restriction de caractère économique, devrait être accordée aux marchandises
 ci-après, dans les conditions indiquées et sous réserve du respect de toute autre
 prescription prévue à cette fin par la législation nationale:
+
+50
+
 a)
 
 substances thérapeutiques d’origine humaine et réactifs pour la détermination des groupes sanguins et tissulaires, lorsqu’ils sont destinés à des organismes ou à des laboratoires agréés par les autorités compétentes;
@@ -2490,13 +2506,9 @@ cadeaux personnels, à l’exclusion de l’alcool, des boissons alcoolisées et
 tabacs, dont la valeur ne dépasse pas une valeur totale fixée par la législation
 nationale sur la base des prix de détail;
 
-49
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-50
-
-Régime général
 
 f)
 
@@ -2532,9 +2544,11 @@ soient entièrement consommés au cours des essais ou que les produits non
 consommés soient réexportés ou traités, sous le contrôle de la douane, de
 manière à leur ôter toute valeur commerciale.
 
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+51
 
 0.631.21
+
+Régime général
 
 Annexe spécifique C
 
@@ -2572,11 +2586,11 @@ Norme
 La douane n’exige pas systématiquement une preuve de l’arrivée des marchandises
 en pays étranger.
 
-51
+52
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 Annexe spécifique D
 
@@ -2629,11 +2643,11 @@ Pratique recommandée
 Devraient être admises dans les entrepôts de douane publics, les marchandises
 importées de toute espèce, passibles de droits et taxes à l’importation ou soumises à
 des prohibitions ou restrictions autres que celles:
-52
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+53
 
 0.631.21
+
+Régime général
 
 –
 
@@ -2683,6 +2697,9 @@ Opérations autorisées
 Norme
 
 Toute personne ayant le droit de disposer des marchandises entreposées est autorisée, pour des raisons jugées valables par la douane:
+
+54
+
 a)
 
 à les examiner;
@@ -2702,11 +2719,10 @@ d)
 présentation ou leur qualité marchande ou les conditionner pour le transport,
 telles que la division ou la réunion de colis, l’assortiment et le classement
 des marchandises, le changement d’emballage.
-53
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 Durée de séjour
 1.11
@@ -2754,11 +2770,11 @@ En cas de fermeture d’un entrepôt de douane, les personnes intéressées doiv
 disposer d’un délai suffisant pour transférer leurs marchandises dans un autre entrepôt de douane ou les placer sous un autre régime douanier, sous réserve qu’il soit
 satisfait aux conditions et formalités applicables dans chacun de ces cas.
 
-54
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+55
 
 0.631.21
+
+Régime général
 
 Chapitre 2
 Zones franches
@@ -2815,11 +2831,11 @@ L’admission dans une zone franche de marchandises en provenance de l’étrang
 doit pas être refusée pour la raison que les marchandises à introduire sont soumises à
 des prohibitions ou restrictions autres que celles:
 
-55
+56
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 –
 
@@ -2879,11 +2895,11 @@ Norme
 Lorsque les autorités compétentes acceptent que des opérations de perfectionnement
 ou de transformation soient effectuées dans une zone franche, elles indiquent
 expressément à quelles opérations les marchandises peuvent être soumises, soit en
-56
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+57
 
 0.631.21
+
+Régime général
 
 termes généraux, soit sous forme détaillée, soit encore en combinant ces deux possibilités, dans un règlement applicable sur toute l’étendue de la zone franche ou dans
 l’autorisation délivrée à l’entreprise qui effectue ces opérations.
@@ -2934,11 +2950,11 @@ sortie d’une zone franche, sont acheminées directement à destination de l’
 la douane ne devrait pas exiger davantage de renseignements que ceux figurant déjà
 sur les documents accompagnant lesdites marchandises.
 
-57
+58
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 Liquidation des droits et taxes
 2.19
@@ -2967,11 +2983,11 @@ d’un délai suffisant pour transférer leurs marchandises dans une autre zone 
 ou les placer sous un régime douanier, sous réserve qu’il soit satisfait aux conditions
 et formalités applicables dans chacun de ces cas.
 
-58
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+59
 
 0.631.21
+
+Régime général
 
 Annexe spécifique E
 
@@ -3036,11 +3052,11 @@ Norme
 
 Le transit douanier est régi par les dispositions du présent Chapitre et, dans la mesure où elles s’appliquent, par les dispositions de l’Annexe générale.
 
-59
+60
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 Champ d’application
 1.2
@@ -3109,13 +3125,12 @@ Norme
 La douane du bureau de départ prend toutes les mesures nécessaires pour permettre
 au bureau de destination d’identifier l’envoi et de déceler, le cas échéant, toute
 manipulation non autorisée.
-60
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
-
-1.9
+61
 
 0.631.21
+1.9
+
+Régime général
 
 Pratique recommandée
 
@@ -3177,6 +3192,9 @@ Norme
 Si un envoi doit en principe être acheminé sous scellement douanier et que l’unité de
 transport ne peut pas être scellée de manière efficace, l’identification est assurée et
 les manipulations non autorisées rendues aisément décelables par:
+
+62
+
 –
 
 la vérification complète des marchandises avec mention du résultat de la
@@ -3199,11 +3217,10 @@ la fixation d’un itinéraire et de délais stricts; ou
 –
 
 le transport sous escorte douanière.
-61
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 La décision de dispenser l’unité de transport du scellement est toutefois du ressort
 exclusif de la douane.
@@ -3276,13 +3293,12 @@ Norme
 Un changement de bureau de destination est accepté sans notification préalable sauf
 lorsque la douane a spécifié qu’un accord préalable était nécessaire.
 
-62
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
-
-1.20
+63
 
 0.631.21
+1.20
+
+Régime général
 
 Norme
 
@@ -3339,12 +3355,11 @@ en mesure d’adhérer à ces instruments internationaux devraient, dans le cadr
 accords bilatéraux ou multilatéraux qu’elles concluraient en vue de créer un régime
 de transit douanier international, tenir compte des normes et pratiques recommandées du présent Chapitre.
 
-63
+64
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
-
 Appendice
 
 Conditions minimales auxquelles doivent répondre
@@ -3364,8 +3379,6 @@ fois, sauf dans le cas des scellements destinés à plusieurs usages (scellement
 f) être constitués de telle manière que la copie ou la contrefaçon en soit
 rendue aussi difficile que possible.
 
-64
-
 2.
 
 Spécifications matérielles du scellé:
@@ -3384,11 +3397,12 @@ b) la longueur du lien utilisé doit être calculée de manière qu’il soit im
 briser le scellé ou le lien, ou sans les détériorer de façon visible;
 c) la matière à utiliser doit être choisie en fonction du système de scellement adopté.
 
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
-
-4.
+65
 
 0.631.21
+4.
+
+Régime général
 
 Marques d’identification:
 Le scellement doit comporter des marques:
@@ -3408,11 +3422,11 @@ une sûreté matérielle comparable à celle des scellements apposés par la dou
 permettre d’identifier la personne qui les a apposés au moyen de numéros qui seront
 reportés sur le document de transit.
 
-65
+66
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 Annexe spécifique F
 
@@ -3464,13 +3478,12 @@ La législation nationale énumère les cas dans lesquels le perfectionnement pa
 subordonné à une autorisation préalable et désigne les autorités habilitées à délivrer
 cette autorisation. Ces cas doivent être aussi peu nombreux que possible.
 
-66
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
-
-2.5
+67
 
 0.631.21
+2.5
+
+Régime général
 
 Pratique recommandée
 
@@ -3528,12 +3541,13 @@ temporairement pour perfectionnement passif si elles sont renvoyées en l’éta
 Cette exonération n’est pas applicable aux droits et taxes à l’importation pour lesquels un remboursement ou une remise a été accordée à l’occasion de l’exportation
 temporaire des marchandises pour perfectionnement passif.
 
-67
+68
 
-0.631.21
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+
 2.13
 
-Régime général
+0.631.21
 
 Norme
 
@@ -3588,14 +3602,13 @@ F2/E3.
 
 «marchandises équivalentes»: les marchandises nationales ou importées
 identiques par leur espèce, leur qualité et leurs caractéristiques techniques à celles placées sous le régime du drawback qu’elles remplacent;
-
-68
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
-
-F3./E2.
+69
 
 0.631.21
+
+Régime général
+
+F3./E2.
 
 «régime du drawback»: le régime douanier qui permet, lors de l’exportation de marchandises, d’obtenir le remboursement (total ou partiel)
 des droits et taxes à l’importation qui ont frappé, soit ces marchandises,
@@ -3644,11 +3657,11 @@ Pratique recommandée
 Lorsque les demandes de drawback ne sont plus acceptées à l’expiration d’un délai
 déterminé, ce délai devrait pouvoir être prorogé pour des raisons, d’ordre commercial notamment, jugées valables par la douane.
 
-69
+70
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 Paiement du drawback
 3.7
@@ -3676,11 +3689,11 @@ Pratique recommandée
 
 La douane devrait, sur demande, verser le drawback périodiquement pour les marchandises exportées au cours d’une période déterminée.
 
-70
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+71
 
 0.631.21
+
+Régime général
 
 Annexe spécifique G
 
@@ -3739,11 +3752,11 @@ Norme
 Les marchandises en admission temporaire peuvent subir les opérations nécessaires
 pour assurer leur conservation pendant leur séjour dans le territoire douanier.
 
-71
+72
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 Formalités à accomplir avant la mise en admission temporaire
 1.7
@@ -3806,11 +3819,11 @@ Pratique recommandée
 Lorsque des marchandises placées en admission temporaire ne peuvent être réexportées par suite d’une saisie et que cette saisie n’a pas été pratiquée à la requête de
 particuliers, l’obligation de réexportation devrait être suspendue pendant la durée de
 la saisie.
-72
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+73
 
 0.631.21
+
+Régime général
 
 Transfert de l’admission temporaire
 1.16
@@ -3868,19 +3881,16 @@ Pratique recommandée
 
 L’admission temporaire en suspension totale des droits et taxes à l’importation
 devrait être accordée aux marchandises reprises dans les annexes suivantes de la
-Convention relative à l’admission temporaire (Convention d’Istanbul) du 26 juin
-19908:
 
-8
+74
 
-RS 0.631.24
-
-73
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-1)
 
-Régime général
+Convention relative à l’admission temporaire (Convention d’Istanbul) du 26 juin
+19908:
+1)
 
 «Marchandises destinées à être présentées ou utilisées à une exposition, une
 foire, un congrès ou une manifestation similaire» visées à l’Annexe B.1;
@@ -3931,11 +3941,15 @@ conditions nécessaires pour bénéficier d’une suspension totale, devraient b
 de l’admission temporaire pour le moins en suspension partielle des droits et taxes à
 l’importation.
 
-74
+8
 
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+RS 0.631.24
+
+75
 
 0.631.21
+
+Régime général
 
 Annexe spécifique J
 
@@ -3985,11 +3999,11 @@ ce territoire, et
 2. toute personne qui quitte le territoire d’un pays où elle a sa résidence normale («résident quittant son pays») ou qui retourne dans
 le territoire de son pays («résident de retour dans son pays»).
 
-75
+76
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 Principes
 1.1
@@ -4049,13 +4063,12 @@ La douane, en collaboration avec d’autres services et les entreprises, devrait
 s’efforcer d’utiliser les renseignements préalables concernant les voyageurs, normalisés à l’échelon international, lorsqu’ils sont disponibles, en vue de faciliter le
 contrôle douanier des voyageurs et le dédouanement des marchandises qu’ils transportent.
 
-76
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
-
-1.9
+77
 
 0.631.21
+1.9
+
+Régime général
 
 Pratique recommandée
 
@@ -4121,11 +4134,11 @@ Chaque fois que possible, l’utilisation des cartes de crédit ou cartes de ban
 devrait être acceptée comme moyen de paiement pour les services offerts par la
 douane, de même que pour le paiement des droits et taxes.
 
-77
+78
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 Entrée
 1.16
@@ -4192,11 +4205,11 @@ Outre les vêtements, les articles de toilette et les autres articles ayant mani
 un caractère personnel, sont notamment considérés comme effets personnels des
 non-résidents, les objets suivants:
 
-78
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+79
 
 0.631.21
+
+Régime général
 
 –
 
@@ -4289,12 +4302,13 @@ Norme
 Le carburant se trouvant dans les réservoirs dont le moyen de transport à usage privé
 est normalement équipé est admis en franchise des droits et taxes à l’importation.
 
-79
+80
 
-0.631.21
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+
 1.25
 
-Régime général
+0.631.21
 
 Norme
 
@@ -4357,13 +4371,12 @@ Norme
 
 Les formalités douanières applicables aux voyageurs quittant le pays sont aussi
 simples que possible.
-80
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
-
-1.34
+81
 
 0.631.21
+1.34
+
+Régime général
 
 Norme
 
@@ -4413,15 +4426,15 @@ Définitions
 Pour l’application du présent Chapitre, on entend par:
 F1./E1.
 
+82
+
 «CN22/23»: les formules spéciales de déclaration applicables aux
 envois postaux et décrites dans les Actes de l’Union postale universelle
 actuellement en vigueur;
 
-81
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 F2./E3.
 
@@ -4479,9 +4492,11 @@ Norme
 L’importation de marchandises dans des envois postaux est autorisée, que ces marchandises soient destinées à être dédouanées pour la mise à la consommation ou à
 être placées sous un autre régime douanier.
 
-82
+83
 
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+0.631.21
+
+Régime général
 
 b)
 
@@ -4490,8 +4505,6 @@ Présentation à la douane
 2.6
 
 Norme
-
-0.631.21
 
 La douane désigne au service postal les envois postaux qui doivent lui être présentés
 à des fins de contrôle et les modalités de cette présentation.
@@ -4566,11 +4579,11 @@ autre que la mise à la consommation.
 
 Dans ces cas, une déclaration de marchandises distincte est exigée.
 
-83
+84
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 Envois postaux en transit
 2.10
@@ -4620,11 +4633,11 @@ Norme
 Le dédouanement des envois de secours pour l’exportation, le transit, l’admission
 temporaire et l’importation doit être effectué en priorité.
 
-84
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+85
 
 0.631.21
+
+Régime général
 
 Champ d’application
 5.3
@@ -4671,11 +4684,11 @@ destinés à être utilisés ou à être distribués gratuitement par cet organi
 son contrôle devraient être admis en franchise des droits et taxes à l’importation et
 libres de toutes prohibitions ou restrictions de caractère économique à l’importation.
 
-85
+86
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 Annexe spécifique K
 
@@ -4717,9 +4730,6 @@ Norme
 
 Les marchandises entièrement obtenues dans un pays ont pour origine ce pays. Sont
 considérés comme entièrement obtenus dans un pays uniquement:
-
-86
-
 a)
 
 les produits minéraux extraits de son sol, de ses eaux territoriales ou de son
@@ -4741,9 +4751,11 @@ e)
 
 les produits de la chasse et de la pêche pratiquées dans ce pays;
 
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+87
 
 0.631.21
+
+Régime général
 
 f)
 
@@ -4807,6 +4819,9 @@ Ne devraient pas être considérées comme transformation ou ouvraison substanti
 les opérations qui ne contribuent en rien ou qui ne contribuent que faiblement à donner
 aux marchandises leurs caractéristiques ou propriétés essentielles et notamment les
 opérations constituées exclusivement d’un ou de plusieurs éléments suivants:
+
+88
+
 a)
 
 manipulations nécessaires pour assurer la conservation des marchandises
@@ -4817,11 +4832,10 @@ b)
 manipulations destinées à améliorer la présentation ou la qualité marchande
 des produits ou à les conditionner pour le transport, telles que la division ou
 la réunion de colis, l’assortiment et le classement des marchandises, le changement d’emballage;
-87
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 c)
 
@@ -4882,11 +4896,11 @@ pour des raisons géographiques (cas des pays sans littoral, par exemple), ainsi
 dans le cas des marchandises qui restent sous le contrôle de la douane dans les pays
 tiers (marchandises exposées dans les foires ou expositions ou placées en entrepôt de
 douane, par exemple).
-88
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+89
 
 0.631.21
+
+Régime général
 
 Renseignements concernant les règles d’origine
 1.13
@@ -4942,11 +4956,11 @@ Les conditions dans lesquelles sont exigées, établies et délivrées les preuv
 présent Chapitre et, dans la mesure où elles s’appliquent, par les dispositions de
 l’Annexe générale.
 
-89
+90
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 Cas d’exigibilité des preuves documentaires de l’origine
 2.2
@@ -5006,11 +5020,11 @@ Des preuves documentaires émanant des autorités compétentes du pays d’origi
 devraient être exigées que dans les cas où la douane du pays d’importation a des
 soupçons de fraude.
 
-90
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+91
 
 0.631.21
+
+Régime général
 
 Cas d’application et forme des différentes preuves documentaires de l’origine
 a) Certificat d’origine
@@ -5064,11 +5078,11 @@ Pratique recommandée
 Les autorités ou organismes habilités à délivrer les certificats d’origine devraient
 conserver, pendant une période d’au moins deux ans, les demandes ou les exemplaires de contrôle relatifs aux certificats d’origine qu’ils ont délivrés.
 
-91
+92
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 b) Preuves documentaires autres que le certificat d’origine
 2.12
@@ -5127,12 +5141,11 @@ marchandises;
 F4./E4.
 
 «preuve documentaire de l’origine»: un certificat d’origine, une déclaration certifiée de l’origine ou une déclaration d’origine.
-
-92
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+93
 
 0.631.21
+
+Régime général
 
 Principe
 3.1
@@ -5183,6 +5196,9 @@ Les demandes de contrôle par sondage visées à la pratique recommandée 3, par
 Norme
 
 La demande de contrôle:
+
+94
+
 a)
 
 indique les raisons sur lesquelles l’administration des douanes requérante se
@@ -5200,12 +5216,12 @@ c)
 est accompagnée de la preuve documentaire de l’origine à contrôler, ou
 d’une photocopie de celle-ci, ainsi qu’éventuellement de documents tels que
 factures, correspondance, etc., susceptibles de faciliter le contrôle.
-93
 
-0.631.21
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+
 3.6
 
-Régime général
+0.631.21
 
 Norme
 
@@ -5262,11 +5278,11 @@ Les Parties contractantes qui acceptent le présent Chapitre spécifient quelles
 autorités qui sont compétentes pour recevoir les demandes de contrôle et en communiquent l’adresse au Secrétaire général du Conseil. Le Secrétaire général du Conseil
 transmet les notifications reçues à cet égard aux autres Parties contractantes ayant
 accepté le présent Chapitre.
-94
+95
 
 0.631.21
 
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+Régime général
 
 Appendice I
 1. Exporter (name, address, country
@@ -5300,21 +5316,21 @@ Zeichen und Nummern:
 Anzahl und Art der Packstücke:
 Warenbezeichnung
 
+96
+
 6. Gross weight
 Poids brut
 Bruttogewicht
 
 7.
 
-95
-
-0.631.21
-
-Régime général
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 8. Other information
 Autres renseignements
 Weitere Angaben
+
+0.631.21
 
 It is hereby certified that the abovementioned goods originate in:
 Il est certifié par la présente que les
@@ -5341,17 +5357,18 @@ Ausstellungsort und -datum
 
 Stamp – Timbre – Stempel
 
-96
-
 Authorised signature
 Signature autorisée
 Rechtsgültige Unterschrift
 ……………………………………………
 ……………………………………………
 
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+97
 
 0.631.21
+
+Régime général
+
 Appendice II
 
 Notes
@@ -5392,14 +5409,14 @@ d’un espace libre pour usage officiel.
 
 Case no 3:
 
+98
+
 Les indications prévues dans cette case peuvent être remplacées par la
 mention «à ordre» suivie, éventuellement, du nom du pays de destination.
 
-97
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
-
-Régime général
 
 Case no 4:
 
@@ -5447,11 +5464,12 @@ n’étant donné qu’à titre d’exemple. Eventuellement, cette case peut
 contenir aussi une déclaration signée, faite par l’exportateur (ou le
 fournisseur ou le fabricant).
 
-98
-
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+99
 
 0.631.21
+
+Régime général
+
 Appendice III
 
 Règles à observer pour l’établissement du certificat d’origine
@@ -5481,13 +5499,13 @@ Un trait doit être tracé dans les espaces non utilisés de façon à rendre im
 Si les nécessités du commerce d’exportation le requièrent, il peut être établi,
 en plus de l’original, une ou plusieurs copies.
 
-99
+100
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
 
 0.631.21
 
-Régime général
-
-Champ d’application du Protocole le 26 mai 20119
+Champ d’application du Protocole le 30 décembre 20119
 Etats parties
 
 Ratification
@@ -5507,16 +5525,21 @@ Autriche
 Azerbaïdjan
 Bélarus
 Belgique
+Botswana
 Bulgarie
 Canada
 Chine
 Chypre
 Corée (Sud)
 Croatie
+Cuba
 Danemark
+Egypte
 Emirats arabes unis
 Espagne
+Estonie
 Etats-Unis
+Fidji
 Finlande
 France
 Grèce
@@ -5525,16 +5548,7 @@ Inde
 Irlande
 Italie
 Japon
-Kenya
-Lesotho
-Lettonie
-Lituanie
-Luxembourg
-Maroc
-Namibie
-Nouvelle-Zélande
-Ouganda
-Pakistan
+Jordanie
 
 18 mai
 26 juin
@@ -5545,16 +5559,21 @@ Pakistan
 3 février
 10 janvier
 30 avril
+26 juin
 17 mars
 9 novembre
 15 juin
 25 octobre
 19 février
 2 novembre
+26 juin
 30 avril
+8 janvier
 31 mai
 30 avril
+28 juillet
 6 décembre
+26 janvier
 30 avril
 22 juillet
 30 avril
@@ -5563,16 +5582,7 @@ Pakistan
 30 avril
 30 avril
 26 juin
-25 juin
-15 juin
-20 septembre
-27 avril
-26 janvier
-16 juin
-3 février
-7 juillet
-27 juin
-1er octobre
+8 décembre
 
 3 février
 3 février
@@ -5583,15 +5593,21 @@ Pakistan
 3 février
 10 avril
 3 février
+26 septembre
 3 février
 3 février
 3 février
 3 février
 3 février
 3 février
+26 septembre
 3 février
+8 avril
 31 août
 3 février
+28 octobre
+3 février
+26 avril
 3 février
 3 février
 3 février
@@ -5600,21 +5616,9 @@ Pakistan
 3 février
 3 février
 3 février
-3 février
-25 septembre
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
-3 février
+8 mars
 
 9
-
-100
 
 2004 A
 1999 Si
@@ -5625,16 +5629,21 @@ Pakistan
 2006 A
 2011 A
 2004 Si
+2006 A
 2004 A
 2000 Si
 2000 Si
 2004
 2003 Si
 2005 A
+2009 A
 2004 Si
+2008 A
 2010 A
 2004 Si
+2006 A
 2005 A
+2010 A
 2004 Si
 2004 A
 2004 Si
@@ -5643,16 +5652,7 @@ Pakistan
 2004 Si
 2004 Si
 2001 Si
-2010 A
-2000 Si
-2001
-2004 A
 2006 A
-2000 Si
-2006 A
-2000 A
-2002 Si
-2004
 
 2006
 2006
@@ -5670,6 +5670,13 @@ Pakistan
 2006
 2006
 2006
+2009
+2006
+2008
+2010
+2006
+2006
+2006
 2010
 2006
 2006
@@ -5679,26 +5686,17 @@ Pakistan
 2006
 2006
 2006
-2006
-2006
-2010
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
-2006
+2007
 
-RO 2007 2468 et 2011 3551.
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+La présente publication complète celles qui figurent au RO 2007 2468, 2011 3551 et
+2012 411. Une version du champ d’application mise à jour est publiée sur le site web du
+DFAE (www.dfae.admin.ch/traites).
 
-Simplification et harmonisation des régimes douaniers - prot. d’amendement
+101
 
 0.631.21
+
+Régime général
 
 Etats parties
 
@@ -5710,92 +5708,258 @@ réserve de ratification
 
 Entrée en vigueur
 
+Kazakhstan
+Kenya
+Lesotho
+Lettonie
+Lituanie
+Luxembourg
+Macédoine
+Madagascar
+Malaisie
+Mali
+Malte
+Maroc
+Maurice
+Mongolie
+Monténégro
+Namibie
+Norvège
+Nouvelle-Zélande
+Ouganda
+Pakistan
 Pays-Bas
 Philippines*
 Pologne
 Portugal
+Qatar
 République tchèque
 Roumanie
 Royaume-Uni
 Russie
+Sénégal
+Serbie
 Slovaquie
 Slovénie
+Soudan
+Sri Lanka
 Suède
 Suisse
-Union européenne
-Zimbabwe
+Turquie
+Ukraine
+Union européenne (UE)
 
+19 juin
+25 juin
+15 juin
+20 septembre
+27 avril
+26 janvier
+28 juillet
+29 juin
+30 juin
+4 mai
+11 mai
+16 juin
+24 septembre
+1er juillet
+23 juin
+3 février
+9 janvier
+7 juillet
+27 juin
+1er octobre
 30 avril
 25 juin
 9 juillet
 15 avril
+13 juillet
 17 septembre
 22 février
 30 avril
 4 avril
+21 mars
+18 septembre
 19 septembre
 27 avril
-30 avril
+16 août
 26 juin
 30 avril
-10 février
+26 juin
+3 mai
+15 juin
+30 avril
 
-3 février
+19 septembre
 25 septembre
 3 février
 3 février
 3 février
+3 février
+28 octobre
+29 septembre
+30 septembre
+4 août
+11 août
+3 février
+24 décembre
+1er octobre
+23 septembre
+3 février
+9 avril
+3 février
+3 février
+3 février
+3 février
+25 septembre
+3 février
+3 février
+13 octobre
+3 février
 22 mai
 3 février
 4 juillet
+21 juin
+18 décembre
 3 février
 3 février
+16 novembre
+26 septembre
 3 février
 3 février
-3 février
+3 août
+15 septembre
 3 février
 
-*
+102
 
+2009 A
+2010 A
+2000 Si
+2001
+2004 A
+2006 A
+2009 A
+2007 A
+2008 A
+2010 A
+2010 A
+2000 Si
+2008 A
+2006 A
+2008 A
+2006 A
+2007 A
+2000 A
+2002 Si
+2004
 2004 Si
 2010 A
 2004
 2005 A
+2009 A
 2001
 2011 A
 2004 Si
 2011 A
+2006 A
+2007 A
 2002
 2004 A
+2009 A
+2009
 2004 Si
 2004
+2006 A
+2011 A
 2004 A
-2003
 
-2006
+2009
 2010
 2006
 2006
 2006
-2011
+2006
+2009
+2007
+2008
+2010
+2010
+2006
+2008
+2006
+2008
+2006
+2007
+2006
+2006
+2006
+2006
+2010
+2006
+2006
+2009
 2006
 2011
 2006
+2011
+2006
+2007
+2006
+2006
+2009
+2009
 2006
 2006
 2006
+2011
+2006
+
+Simplification et harmonisation des régimes douaniers. Prot. d’amendement
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Signature sans
+réserve de ratification
+(Si)
+
+Vietnam
+Zambie
+Zimbabwe
+
+8 janvier
+1er juillet
+10 février
+
+*
+
+0.631.21
+
+Entrée en vigueur
+
+2008 A
+2006
+2003
+
+8 avril
+1er octobre
+3 février
+
+2008
 2006
 2006
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être obtenus à la Direction du droit international public (DDIP),
+anglais peuvent être obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 
-101
+103
 
 0.631.21
 
-102
+104
 
 Régime général
