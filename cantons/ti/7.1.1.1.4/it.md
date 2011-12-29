@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "7.1.1.1.4"
 title: "Decreto legislativo concernente il recupero di rustici da locare quali alloggi turistici"
 lang: "it"
-version: "2011-05-10"
-source: "https://www.lexfind.ch/tolv/128168/it"
+version: "2011-12-30"
+source: "https://www.lexfind.ch/tolv/128172/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22858"
 format: "pdf"
 ---
@@ -143,33 +143,24 @@ legge di procedura per le cause amministrative.
 Entrata in vigore e durata
 Art. 14
 Trascorsi i termini per l’esercizio del diritto di referendum, il presente decreto entra
-[1]
-in vigore
-con la pubblicazione nel Bollettino uﬃciale delle leggi e degli atti esecutivi e ha
+in vigore[1] con la pubblicazione nel Bollettino uﬃciale delle leggi e degli atti esecutivi e ha
 una durata di 4 anni.
 Pubblicato nel BU 2008, 492.
 Appendice al Decreto legislativo concernente i rustici
 Giusta l’art. 3 del Decreto i comprensori periferici e i relativi Comuni sono i seguenti:
 Leventina
 Airolo
-Anzonico
 Bedretto
-Calpiogna
-Campello
-Cavagnago
-Chironico
 Dalpe
-Faido
-Mairengo
-Osco
+Faido[2]
 Prato
+(Leventina)
 Quinto
 Sobrio
 
 Onsernone e
 Centovalli
-[3]
-Centovalli
+Centovalli[4]
 Gresso
 Isorno
 Mosogno
@@ -177,23 +168,17 @@ Onsernone
 Vergeletto
 
 Rovana,
+Blenio
 Bavona,
-Lavizzara
+Acquarossa Lavizzara
 Blenio
-Acquarossa Bosco Gurin
-Campo
-Blenio
-[2] Vallemaggia
-Serravalle
+Bosco Gurin
+Serravalle[3] Campo
+Vallemaggia
 Cevio
 Cerentino
 Lavizzara
 Linescio
-
-[1]
-[2]
-[3]
-[4]
 
 Valle Verzasca Valcolla
 Brione
@@ -230,11 +215,11 @@ Gambarogno
 (frazioni di
 (frazione di
 Casima, Monte e
-[4]
+Indemini)[5]
 Campora)
-Indemini)
 
-Entrata in vigore: 25 luglio 2008 - BU 2008, 492.
-Nome del Comune modificato dal DL 15.3.2011; in vigore dal 10.5.2011 - BU 2011, 252.
-Nome del Comune modificato dal DL 2.6.2009; in vigore dal 28.7.2009 - BU 2009, 332.
-Nome del Comune modificato dal DL 23.6.2008; in vigore dal 19.8.2008 - BU 2008, 506.
+[1] Entrata in vigore: 25 luglio 2008 - BU 2008, 492.
+[2] Nome del Comune modificato dal DL 8.11.2011; in vigore dal 30.12.2011 - BU 2011, 661.
+[3] Nome del Comune modificato dal DL 15.3.2011; in vigore dal 10.5.2011 - BU 2011, 252.
+[4] Nome del Comune modificato dal DL 2.6.2009; in vigore dal 28.7.2009 - BU 2009, 332.
+[5] Nome del Comune modificato dal DL 23.6.2008; in vigore dal 19.8.2008 - BU 2008, 506.
