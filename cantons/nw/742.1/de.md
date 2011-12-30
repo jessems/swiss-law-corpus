@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "742.1"
 title: "Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/64198/de"
+version: "2011-12-31"
+source: "https://www.lexfind.ch/tolv/64201/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12283"
 format: "pdf"
 ---
@@ -56,12 +56,10 @@ Der Landrat ist zuständig für:
 die Festlegung der zusätzlichen Mittel im Rahmen des Voranschlags für die Finanzierung der Prämienverbilligung
 (Art. 33);
 
-2.
-
-die Festsetzung von Gesamtbeiträgen für die Finanzierung der Spitäler und Pflegeheime (Art. 36).
-
+2. 14
 3. 11
 
+…;
 die Festlegung des kantonalen Anteils an die Abgeltung der Leistungen der Akut- und Übergangspflege und der
 stationären Leistungen (Art. 25a Abs. 2 und Art. 49a Abs. 2 KVG 2 ).
 
@@ -107,8 +105,8 @@ erbringt (Art. 44 Abs. 2 KVG);
 3.
 
 die Regelung der Mitwirkung des Kantons an der Institution zur Förderung der Gesundheit und zur Verhütung von
-
 Krankheiten (Art. 19 Abs. 2 KVG);
+
 4.
 
 alle weiteren Aufgaben, die gemäss KVG in die Zuständigkeit der Kantone fallen und die nicht durch die
@@ -178,7 +176,7 @@ PRÄMIENVERBILLIGUNG
 
 A.
 
-Anspruch
+ANSPRUCH
 
 Art. 10
 
@@ -204,8 +202,8 @@ gesamten Reineinkommen und drei Prozent des gesamten Reinvermögens übersteigen
 Art. 13
 
 Besondere Prämienverbilligung
-1. Personen mit Hilfe für den Lebensunterhalt oder Ergänzungsleistungen
 
+1. Personen mit Hilfe für den Lebensunterhalt oder Ergänzungsleistungen
 Die Prämien werden im Rahmen der Richtprämien vollumfänglich vergütet für Personen:
 1.
 
@@ -217,7 +215,7 @@ die Hilfe für den Lebensunterhalt erhalten, insbesondere gemäss dem Sozialhilf
 
 3.
 
-die ohne Prämienverbilligung Anspruch auf Leistungen für den Lebensunterhalt gemäss dem Sozialhilfegesetz 4
+die ohne Prämienverbilligung Anspruch auf Leistungen für den Lebensunterhalt gemäss dem Sozialhilfegesetz
 hätten.
 
 Art. 14
@@ -314,7 +312,7 @@ Gesuch, Frist, Wirkung
 
 1 Das Gesuch ist bis zum Ende des Kalenderjahres, für das Prämienverbilligung beansprucht wird, bei der
 Ausgleichskasse einzureichen.
-2 Aus dem Ausland zuziehende Personen haben das Gesuch binnen dreier Monaten seit der Einreise einzureichen.
+2 Aus dem Ausland zuziehende Personen haben das Gesuch binnen dreier Monate seit der Einreise einzureichen.
 3 Der Anspruch auf Prämienverbilligung verwirkt, wenn das Gesuch nicht rechtzeitig eingereicht wird.
 4 Die Ausgleichskasse kann aus wichtigen Gründen die Einreichung eines Gesuchs bis zu 120 Tage über das Ende
 des Kalenderjahres beziehungsweise die Frist gemäss Absatz 2 hinaus bewilligen. In der schriftlichen Fristverlängerung
@@ -487,7 +485,7 @@ Person;
 2.
 
 bei Pflegeleistungen der Pflegefachpersonen sowie der Organisationen der Krankenpflege und Hilfe zu Hause für
-jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a-c KLV eine Taxe. Die gestützt auf die Taxe zu verrechnende
+jede Art der Leistung gemäss Art. 7 Abs. 2 lit. a–c KLV eine Taxe. Die gestützt auf die Taxe zu verrechnende
 Vergütung richtet sich nach dem Zeitaufwand.
 4 Die Leistungserbringer dürfen für Pflegeleistungen keine die Taxe übersteigenden Vergütungen in Rechnung stellen.
 
@@ -642,10 +640,8 @@ Die Prämienverbilligung wird finanziert durch Beiträge des Bundes und des Kant
 
 Art. 34
 
-2. Spitalkosten ausserkantonaler Spitäler
+… 14
 
-Die Differenz zwischen den durch ausserkantonale Spitäler gemäss Art. 41 Abs. 3 KVG in Rechnung gestellten Kosten
-und den Tarifen des betreffenden Spitals für Einwohnerinnen und Einwohner des Kantons gehen zu Lasten des Kantons.
 Art. 35
 
 3. Verwaltungskosten
@@ -653,11 +649,10 @@ Art. 35
 1 Die Verwaltungskosten der Ausgleichskasse für den Vollzug dieses Gesetzes gehen zu Lasten des Kantons.
 2 Die Kosten für die Mitwirkung der Gemeinden tragen die politischen Gemeinden.
 
+… 14
+
 Art. 36
 
-Globalbudget für Pflegeheime und Spitäler
-
-Der Landrat kann Gesamtbeiträge für die Finanzierung der Spitäler und Pflegeheime festsetzen (Art. 51 und 54 KVG).
 ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN 11
 
 VIII.
@@ -684,8 +679,7 @@ Krankenversicherung (Krankenversicherungsverordnung) 10 .
 
 Art. 38a
 
-Übergangsbestimmung zur Änderung
-vom 9. Juni 2010 13
+Übergangsbestimmung zur Änderung vom 9. Juni 2010 13
 
 Der Regierungsrat legt die Pflegetaxe für das Jahr 2011 spätestens bis zum 30. September 2010 oder im Monat des
 Inkrafttretens dieses Artikels mittels Verfügung fest.
@@ -748,3 +742,8 @@ SR 832.112.31
 13
 
 Fassung gemäss Landratsbeschluss vom 9. Juni 2010; A 2010, 1093, 1575, in Kraft seit 16. August 2010
+
+14
+
+Fassung gemäss Landratsbeschluss vom 19. Oktober 2011, A 2011, 1357; A 2012, 100; in Kraft seit 31. Dezember
+2011
