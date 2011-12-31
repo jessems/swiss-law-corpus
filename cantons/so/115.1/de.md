@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "115.1"
 title: "Gesetz über die wirkungsorientierte Verwaltungsführung"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/115.1/versions/3756/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/115.1/versions/3885/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15829"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die wirkungsorientierte Verwaltungsführung
 
 (WoV-G)
 
-Vom 03.09.2003 (Stand 01.01.2008)
+Vom 03.09.2003 (Stand 01.01.2012)
 
 Der Kantonsrat von Solothurn
 
@@ -69,7 +69,7 @@ beschliesst:
 - b) die mittelfristigen Ziele im Legislaturplan und im integrierten Aufgaben- und Finanzplan sowie in weiteren politischen Plänen;
 - c) die kurzfristigen Ziele im Voranschlag.
 
-<sup>3</sup> Die Saldovorgabe wird als Verpflichtungskredit, als Voranschlagskredit oder als Ertragsüberschussvorgabe beschlossen. Die Ertragsüberschussvorgabe verlangt einen positiven Saldo von Aufwand und Ertrag der Erfolgsrechnung und der beeinflussbaren internen Leistungsverrechnungen in einem Globalbudget.
+<sup>3</sup> Die Saldovorgabe wird als Verpflichtungskredit, als Voranschlagskredit oder als Ertragsüberschussvorgabe beschlossen. Die Ertragsüberschussvorgabe verlangt einen positiven Saldo von Aufwand und Ertrag der Erfolgsrechnung in einem Globalbudget.\*
 
 ###### § 5 Verhältnis zur Rechtsetzung
 
@@ -126,20 +126,15 @@ beschliesst:
 
 <sup>2</sup> Jede Produktegruppe wird mit einer Aufgabe und mit Zielen umschrieben. Die Ziele enthalten Wirkungsvorgaben, wo dies nicht möglich ist, Leistungsvorgaben. Die Erfüllung der Vorgaben wird mit Wirkungs- oder Leistungsindikatoren überprüft.
 
-<sup>3</sup> Einer Produktegruppe der Erfolgsrechnung werden Kosten und Erlöse zugeordnet, einer Produktegruppe der Investitionsrechnung Ausgaben und Einnahmen.
+<sup>3</sup> Einer Produktegruppe werden Kosten und Erlöse zugeordnet.\*
 
 <sup>4</sup> Die Kosten und Erlöse einer Produktegruppe der Erfolgsrechnung beinhalten den Aufwand und Ertrag der Erfolgsrechnung, die beeinflussbaren internen Leistungsverrechnungen des Globalbudgets sowie die kalkulatorischen Kosten, Overheadkosten und weitere interne Verrechnungen, soweit sie nicht bereits im Globalbudget enthalten sind.
 
 ###### § 13 Globalbudget
 
-<sup>1</sup> Ein Globalbudget kann sowohl im Rahmen der Erfolgsrechnung wie der Investitionsrechnung erstellt werden.
+<sup>1</sup> Ein Globalbudget kann im Rahmen der Erfolgsrechnung erstellt werden. Es umfasst mindestens eine Produktegruppe und enthält einen Saldo von Aufwand und Ertrag sowie für jede Produktegruppe einen Leistungsauftrag. Der Leistungsauftrag legt die Ziele sowie die Indikatoren und Standards fest.\*
 
-<sup>2</sup> Das Globalbudget umfasst mindestens eine Produktegruppe. Es enthält
-
-- a) in der Erfolgsrechnung einen Saldo von Aufwand und Ertrag und der beeinflussbaren internen Leistungsverrechnungen oder
-- b) in der Investitionsrechnung einen Saldo von Ausgaben und Einnahmen
-
-sowie für jede Produktegruppe einen Leistungsauftrag. Der Leistungsauftrag legt die Ziele sowie die Indikatoren und Standards fest.
+<sup>2</sup> …\*
 
 <sup>3</sup> Globalbudgets entsprechen der finanzpolitischen Bedeutung der in ihnen zusammengefassten Verwaltungsaufgaben und gestatten eine effiziente finanzielle Führung.
 
@@ -191,7 +186,7 @@ sowie für jede Produktegruppe einen Leistungsauftrag. Der Leistungsauftrag legt
 
 ###### § 19 Kompetenzaufteilung
 
-<sup>1</sup> Der Kantonsrat bestimmt für jedes Globalbudget die Ziele der Produktegruppen und legt einen Saldo von Aufwand und Ertrag der Erfolgsrechnung oder von Ausgaben und Einnahmen der Investitionsrechnung fest. Beeinflussbare interne Leistungsbezüge und –abgaben werden budgetwirksam verrechnet.
+<sup>1</sup> Der Kantonsrat bestimmt für jedes Globalbudget die Ziele der Produktegruppen und legt einen Saldo von Aufwand und Ertrag fest.\*
 
 <sup>2</sup> Der Regierungsrat bestimmt die Produkte sowie die Indikatoren und Standards für die Produktegruppen. Er informiert den Kantonsrat darüber in seiner Botschaft.
 
@@ -368,7 +363,13 @@ sowie für jede Produktegruppe einen Leistungsauftrag. Der Leistungsauftrag legt
 
 ###### § 37 Inhalt
 
-<sup>1</sup> Die Jahresrechnung umfasst die Erfolgs- und die Investitionsrechnung sowie die Bilanz.
+<sup>1</sup> Die Jahresrechnung umfasst:\*
+
+- a)\* die Bilanz;
+- b)\* die Erfolgsrechnung;
+- c)\* die Investitionsrechnung;
+- d)\* die Geldflussrechnung und
+- e)\* den Anhang.
 
 ###### § 38 Erfolgsrechnung
 
@@ -406,6 +407,16 @@ sowie für jede Produktegruppe einen Leistungsauftrag. Der Leistungsauftrag legt
 
 <sup>2</sup> Das Eigenkapital entspricht dem Vermögen, das die Verpflichtungen übersteigt.
 
+###### § 42<sup>bis</sup>\* Bilanzierung
+
+<sup>1</sup> Vermögenswerte im Finanzvermögen werden bilanziert, wenn sie einen künftigen wirtschaftlichen Nutzen bringen und ihr Wert verlässlich ermittelt werden kann.
+
+<sup>2</sup> Vermögenswerte im Verwaltungsvermögen werden bilanziert, wenn sie künftige Vermögenszuflüsse bewirken oder einen mehrjährigen öffentlichen Nutzen aufweisen und ihr Wert verlässlich ermittelt werden kann.
+
+<sup>3</sup> Verpflichtungen werden bilanziert, wenn ihre Erfüllung voraussichtlich zu einem Mittelabfluss führen wird und ihr Wert verlässlich ermittelt werden kann.
+
+<sup>4</sup> Rückstellungen werden gebildet für bestehende Verpflichtungen, bei denen der Zeitpunkt der Erfüllung oder die Höhe des künftigen Mittelabflusses mit Unsicherheiten behaftet sind.
+
 ###### § 43 Spezialfinanzierungen
 
 <sup>1</sup> Spezialfinanzierungen sind gesetzlich zweckgebundene Mittel zur Erfüllung einer öffentlichen Aufgabe. Sie sind zeitlich zu befristen und periodisch auf ihre Notwendigkeit zu überprüfen.
@@ -435,25 +446,33 @@ Der Kantonsrat kann mit Wirkung auf ein Jahr auf die Verzinsung des Eigenkapital
 
 ###### § 45 Anhang
 
-<sup>1</sup> Der Anhang enthält ergänzende und erläuternde Informationen zur Rechnungslegung. Er orientiert sich inhaltlich an den Mindestangaben nach Artikel 663b Obligationenrecht[^4] und der Entwicklung der allgemein anerkannten Normen zur Rechnungslegung.
+<sup>1</sup> Der Anhang der Jahresrechnung\*
 
-###### § 46 Bewertungsgrundsätze
+- a)\* nennt das auf die Rechnungslegung anzuwendende Regelwerk und begründet Abweichungen;
+- b)\* fasst die Rechnungslegungsgrundsätze einschliesslich der wesentlichen Grundsätze zur Bilanzierung und Bewertung wie Abschreibungsmethoden und Abschreibungssätze zusammen;
+- c)\* enthält den Eigenkapitalnachweis;
+- d)\* enthält den Rückstellungsspiegel;
+- e)\* enthält den Beteiligungs- und Gewährleistungsspiegel;
+- f)\* zeigt Einzelheiten über Kapitalanlagen in einem Anlagespiegel auf;
+- g)\* enthält zusätzliche Angaben, die für die Beurteilung der Vermögens- und Ertragslage, der Verpflichtungen und der finanziellen Risiken von Bedeutung sind.
 
-<sup>1</sup> Die Aktiven und Passiven sind nach dem Grundsatz der getreuen Darstellung zu bewerten.
+###### § 46 Bewertung des Fremdkapitals und des Finanzvermögens\*
 
-<sup>2</sup> Die Aktiven werden zu ihrem Anschaffungs- oder Herstellungswert bilanziert. Die Bewertung folgt dabei dem Niederstwertprinzip.
+<sup>1</sup> Das Fremdkapital und das Finanzvermögen werden zum Nominalwert bewertet.\*
 
-<sup>3</sup> Das Finanzvermögen wird periodisch zum Verkehrswert bewertet.
+<sup>2</sup> Anlagen im Finanzvermögen werden bei erstmaliger Bilanzierung zu Anschaffungskosten bilanziert. Entsteht kein Aufwand, wird zu Verkehrswerten zum Zeitpunkt des Zugangs bilanziert. Folgebewertungen erfolgen zum Verkehrswert am Bilanzierungsstichtag, wobei eine systematische Neubewertung der Finanzanlagen jährlich, der übrigen Anlagen periodisch stattfindet.\*
 
-<sup>4</sup> Die Darlehen und Beteiligungen des Verwaltungsvermögens sind nach kaufmännischen Grundsätzen zu bewerten.
+<sup>3</sup> Ist bei einer Position des Finanzvermögens eine dauerhafte Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.\*
 
-###### § 47 Abschreibungen
+<sup>4</sup> …\*
 
-<sup>1</sup> Das Verwaltungsvermögen ist mit durchschnittlich mindestens 10 Prozent des jeweiligen Restbuchwertes des gesamten Verwaltungsvermögens zu Lasten der Erfolgsrechnung abzuschreiben. Ausgenommen sind Darlehen und Beteiligungen, die nach kaufmännischen Grundsätzen abzuschreiben sind.
+###### § 47 Bewertung und Abschreibungen des Verwaltungsvermögens\*
 
-<sup>2</sup> Investitionen zulasten von Spezialfinanzierungen sind im Jahre der Aktivierung zu 100 Prozent abzuschreiben.
+<sup>1</sup> Anlagen im Verwaltungsvermögen werden zu Anschaffungs- oder Herstellkosten bilanziert. Entstehen keine Kosten oder wurde kein Preis bezahlt, wird der Verkehrswert als Anschaffungskosten bilanziert.\*
 
-<sup>3</sup> Zusätzliche Abschreibungen auf dem Verwaltungsvermögen sind vorzunehmen, soweit es die Finanz- und die Konjunkturlage erlauben.
+<sup>2</sup> Anlagen des Verwaltungsvermögens, die durch Nutzung einem Wertverzehr unterliegen, werden ordentlich je Anlagekategorie nach der angenommenen Nutzungsdauer linear abgeschrieben. Es ist eine Anlagenbuchhaltung zu führen. Der Regierungsrat regelt die Einzelheiten.\*
+
+<sup>3</sup> Ist bei einer Position des Verwaltungsvermögens eine dauerhafte Wertminderung absehbar, wird deren bilanzierter Wert berichtigt.\*
 
 ###### § 48 Geldflussrechnung
 
@@ -527,7 +546,7 @@ finanzielle Verpflichtungen einzugehen, deren Abwicklung sich über mehrere Jahr
 
 <sup>2</sup> Der Verpflichtungskredit nach Absatz 1 Buchstabe a) ist insbesondere für Investitionen, Investitionsbeiträge, nicht wiederkehrende Betriebsbeiträge sowie Eventualverpflichtungen einzuholen. Die jährlichen Fälligkeiten sind brutto als Voranschlagskredite zu bewilligen, sofern sie nicht Teil eines Verpflichtungskredites nach Absatz 1 Buchstabe b) sind.
 
-<sup>3</sup> Der im Zusammenhang mit einem Globalbudget bewilligte Verpflichtungskredit nach Absatz 1 Buchstabe b) entspricht dem Saldo von Aufwand und Ertrag der Erfolgsrechnung und dem Saldo der beeinflussbaren internen Leistungsverrechnungen oder dem Saldo von Ausgaben und Einnahmen der Investitionsrechnung. Die jährlichen Fälligkeiten sind netto als Voranschlagskredite zu bewilligen.
+<sup>3</sup> Der im Zusammenhang mit einem Globalbudget bewilligte Verpflichtungskredit nach Absatz 1 Buchstabe b entspricht dem Saldo von Aufwand und Ertrag der Erfolgsrechnung. Die jährlichen Fälligkeiten sind netto als Voranschlagskredite zu bewilligen.\*
 
 <sup>4</sup> Ein Verpflichtungskredit nach Absatz 1 Buchstabe a) verfällt, wenn der Zweck erreicht, das Vorhaben aufgegeben oder dieser nicht innert einer angemessener Frist beansprucht wird. Der Regierungsrat bestimmt den Zeitpunkt des Verfalls.
 
@@ -569,8 +588,8 @@ Er kann diese Befugnis übertragen.
 <sup>1</sup> Ein Nachtragskredit ist zu beantragen, wenn
 
 - a) der Voranschlag keinen Kredit enthält oder wenn ein Voranschlagskredit nicht ausreicht, um eine nicht voraussehbare, unaufschiebbare und notwendige Aufgabe zu erfüllen;
-- b) ein Saldo von Aufwand und Ertrag der Erfolgsrechnung und dem Saldo der beeinflussbaren internen Leistungsverrechnungen einen höheren Aufwand- oder einen tieferen Ertragsüberschuss erzielen wird, als im Voranschlag beschlossen wurde;
-- c) ein Saldo von Ausgaben und Einnahmen der Investitionsrechnung einen höheren Ausgaben- oder einen tieferen Einnahmenüberschuss erzielen wird, als im Voranschlag beschlossen wurde.
+- b)\* ein Saldo von Aufwand und Ertrag der Erfolgsrechnung einen höheren Aufwand- oder einen tieferen Ertragsüberschuss erzielen wird, als im Voranschlag beschlossen wurde;
+- c)\* …
 
 <sup>2</sup> Bei Nachtragskrediten nach Absatz 1 Buchstabe b) und c) ist in der Begründung darzulegen, ob der Fehlbetrag im Rahmen des Globalbudgets kompensiert oder ob der Leistungsauftrag an den bewilligten Kredit angepasst werden kann.
 
@@ -581,10 +600,10 @@ Er kann diese Befugnis übertragen.
 - a) im Rahmen seiner Finanzbefugnis;
 - b) wenn die Mehrausgabe durch vermehrte, den gleichen Gegenstand betreffende Einnahmen oder durch erhöhte Beiträge gedeckt ist;
 - c) wenn ein Aufwandüberschuss höher oder ein Ertragsüberschuss tiefer ausfällt, als in der Vorgabe beschlossen wurde, die Differenz aber durch Reserven gedeckt werden kann;
-- d) wenn ein Ausgabenüberschuss höher oder ein Einnahmenüberschuss tiefer ausfällt, als in der Vorgabe beschlossen wurde, die Differenz aber durch Reserven gedeckt werden kann, oder
+- d)\* …
 - e) wenn die jährliche Saldovorgabe innerhalb eines Rahmenglobalbudgets nicht eingehalten werden kann.
 
-<sup>5</sup> Nachtragskredite nach Absatz 4 Buchstabe c) und d) sind dem Kantonsrat zur Kenntnis zu bringen.
+<sup>5</sup> Nachtragskredite nach Absatz 4 Buchstabe c sind dem Kantonsrat zur Kenntnis zu bringen.\*
 
 ###### § 60 Dringlicher Nachtragskredit
 
@@ -625,7 +644,7 @@ Er kann diese Befugnis übertragen.
 
 <sup>2</sup> Die Finanzkontrolle übt die Finanzaufsicht auch über kantonale Anstalten und Stiftungen aus, bei denen nach Gesetz oder Statuten eine eigene Revisions- oder Kontrollstelle eingerichtet ist, soweit die Finanzkommission des Kantonsrates oder der Regierungsrat im Einzelfall einen Auftrag erteilen.
 
-<sup>3</sup> Die Finanzaufsicht über die Gemeinden richtet sich nach dem Gemeindegesetz[^5].
+<sup>3</sup> Die Finanzaufsicht über die Gemeinden richtet sich nach dem Gemeindegesetz[^4].
 
 <sup>4</sup> Die Finanzkontrolle koordiniert ihre Tätigkeit mit anderen Organen, die Revisionsaufgaben wahrnehmen.
 
@@ -637,7 +656,7 @@ Er kann diese Befugnis übertragen.
 
 <sup>2</sup> Der Kantonsrat wählt den Chef oder die Chefin der Finanzkontrolle auf Antrag des Regierungsrates.
 
-<sup>3</sup> Der Regierungsrat kann das Dienstverhältnis des Chefs oder der Chefin Finanzkontrolle aus wichtigen Gründen nach § 28 Gesetz über das Staatspersonal[^6] auflösen. Die Auflösung des Dienstverhältnisses bedarf der Genehmigung durch den Kantonsrat. Der Rechtsschutz richtet sich im übrigen nach dem Gesetz über das Staatspersonal[^7] und dem Gesetz über die Gerichtsorganisation[^8].
+<sup>3</sup> Der Regierungsrat kann das Dienstverhältnis des Chefs oder der Chefin Finanzkontrolle aus wichtigen Gründen nach § 28 Gesetz über das Staatspersonal[^5] auflösen. Die Auflösung des Dienstverhältnisses bedarf der Genehmigung durch den Kantonsrat. Der Rechtsschutz richtet sich im übrigen nach dem Gesetz über das Staatspersonal[^6] und dem Gesetz über die Gerichtsorganisation[^7].
 
 <sup>4</sup> Der Regierungsrat legt die Besoldung des Chefs oder der Chefin der Finanzkontrolle fest.
 
@@ -755,7 +774,7 @@ Er kann diese Befugnis übertragen.
 
 <sup>2</sup> Beschlüsse des Regierungsrates und der selbständigen öffentlich-rechtlichen Anstalten mit finanziellen Auswirkungen sind an der nächsten Sitzung der Finanzkommission aufzulegen und können jederzeit von deren Mitgliedern bei der Finanzkontrolle eingesehen werden.
 
-<sup>3</sup> Im übrigen richtet sich das Auskunfts- und Einsichtsrecht nach dem Kantonsratsgesetz[^9].
+<sup>3</sup> Im übrigen richtet sich das Auskunfts- und Einsichtsrecht nach dem Kantonsratsgesetz[^8].
 
 <sup>4</sup> Die Finanzkontrolle hat das Recht, die für die Wahrnehmung der Finanzaufsicht erforderlichen Daten einschliesslich Personendaten aus den Datensammlungen der Departemente und Dienststellen, der Gerichte sowie der selbständigen öffentlich-rechtlichen Anstalten abzurufen. Soweit die Daten für die Aufgabenerfüllung geeignet und erforderlich sind, erstreckt sich das Zugriffsrecht auch auf besonders schützenswerte Personendaten. Die Finanzkontrolle darf die ihr derart zur Kenntnis gebrachten Personendaten nur bis zum Abschluss des Revisionsverfahrens aufbewahren oder speichern. Die Zugriffe auf die Datensammlungen und die damit verfolgten Zwecke müssen dokumentiert werden.
 
@@ -801,7 +820,7 @@ Er kann diese Befugnis übertragen.
 
 <sup>1</sup> Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
 
-Der Regierungsrat bestimmt das Inkrafttreten. Er kann die Inkraftsetzung einzelner Bestimmungen für bestimmte Bereiche aufschieben. Er beschliesst über die Ausserkraftsetzung der Finanzhaushaltsverordnung. Er hebt die Verordnung über den Versuch mit der wirkungsorientierten Verwaltungsführung im Kanton Solothurn (WoV-Versuchsverordnung) auf[^10].
+Der Regierungsrat bestimmt das Inkrafttreten. Er kann die Inkraftsetzung einzelner Bestimmungen für bestimmte Bereiche aufschieben. Er beschliesst über die Ausserkraftsetzung der Finanzhaushaltsverordnung. Er hebt die Verordnung über den Versuch mit der wirkungsorientierten Verwaltungsführung im Kanton Solothurn (WoV-Versuchsverordnung) auf[^9].
 
 Dieser Beschluss unterliegt dem fakultativen Referendum.
 
@@ -809,7 +828,7 @@ Die Referendumsfrist ist am 27. Dezember 2003 unbenutzt abgelaufen.
 
 Inkfrafttreten am 1. Januar 2005.
 
-Die §§ 18 - 23 treten am 1. Juli 2004 in Kraft. Für die Ausgestaltung und Vorbereitung des Voranschlages 2005 gelten die Vorschriften des neuen Gesetzes. Für die Gerichte, die Strafverfolgungsbehörden und die Gerichtsverwaltung wird die Inkraftsetzung von Artikel 74 Absatz 2 der Kantonsverfassung und des WoV-Gesetzes vorläufig aufgeschoben[^11], soweit sie die wirkungsorientierte Steuerung im Rahmen von Globalbudgets betreffen.
+Die §§ 18 - 23 treten am 1. Juli 2004 in Kraft. Für die Ausgestaltung und Vorbereitung des Voranschlages 2005 gelten die Vorschriften des neuen Gesetzes. Für die Gerichte, die Strafverfolgungsbehörden und die Gerichtsverwaltung wird die Inkraftsetzung von Artikel 74 Absatz 2 der Kantonsverfassung und des WoV-Gesetzes vorläufig aufgeschoben[^10], soweit sie die wirkungsorientierte Steuerung im Rahmen von Globalbudgets betreffen.
 
 Publiziert im Amtsblatt vom 11. Juni 2004.
 
@@ -822,23 +841,90 @@ GS 98, 185
 | 03.09.2003 | 01.07.2004 | Erlass | Erstfassung | GS 98, 185 |
 | 29.08.2007 | 01.01.2008 | § 23<sup>bis</sup> | eingefügt | - |
 | 30.10.2007 | 01.01.2008 | § 33<sup>bis</sup> | eingefügt | - |
+| 22.03.2011 | 01.01.2012 | § 4 Abs. 3 | geändert | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 12 Abs. 3 | geändert | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 13 Abs. 1 | geändert | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 13 Abs. 2 | aufgehoben | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 19 Abs. 1 | geändert | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 37 Abs. 1 | geändert | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 37 Abs. 1, a) | eingefügt | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 37 Abs. 1, b) | eingefügt | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 37 Abs. 1, c) | eingefügt | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 37 Abs. 1, d) | eingefügt | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 37 Abs. 1, e) | eingefügt | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 42<sup>bis</sup> | eingefügt | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 45 Abs. 1 | geändert | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 45 Abs. 1, a) | eingefügt | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 45 Abs. 1, b) | eingefügt | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 45 Abs. 1, c) | eingefügt | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 45 Abs. 1, d) | eingefügt | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 45 Abs. 1, e) | eingefügt | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 45 Abs. 1, f) | eingefügt | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 45 Abs. 1, g) | eingefügt | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 46 | Sachüberschrift geändert | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 46 Abs. 1 | geändert | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 46 Abs. 2 | geändert | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 46 Abs. 3 | geändert | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 46 Abs. 4 | aufgehoben | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 47 | Sachüberschrift geändert | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 47 Abs. 1 | geändert | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 47 Abs. 2 | geändert | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 47 Abs. 3 | geändert | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 56 Abs. 3 | geändert | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 59 Abs. 1, b) | geändert | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 59 Abs. 1, c) | aufgehoben | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 59 Abs. 4, d) | aufgehoben | GS 2011, 10 |
+| 22.03.2011 | 01.01.2012 | § 59 Abs. 5 | geändert | GS 2011, 10 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 03.09.2003 | 01.07.2004 | Erstfassung | GS 98, 185 |
+| § 4 Abs. 3 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
+| § 12 Abs. 3 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
+| § 13 Abs. 1 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
+| § 13 Abs. 2 | 22.03.2011 | 01.01.2012 | aufgehoben | GS 2011, 10 |
+| § 19 Abs. 1 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
 | § 23<sup>bis</sup> | 29.08.2007 | 01.01.2008 | eingefügt | - |
 | § 33<sup>bis</sup> | 30.10.2007 | 01.01.2008 | eingefügt | - |
+| § 37 Abs. 1 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
+| § 37 Abs. 1, a) | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
+| § 37 Abs. 1, b) | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
+| § 37 Abs. 1, c) | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
+| § 37 Abs. 1, d) | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
+| § 37 Abs. 1, e) | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
+| § 42<sup>bis</sup> | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
+| § 45 Abs. 1 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
+| § 45 Abs. 1, a) | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
+| § 45 Abs. 1, b) | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
+| § 45 Abs. 1, c) | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
+| § 45 Abs. 1, d) | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
+| § 45 Abs. 1, e) | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
+| § 45 Abs. 1, f) | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
+| § 45 Abs. 1, g) | 22.03.2011 | 01.01.2012 | eingefügt | GS 2011, 10 |
+| § 46 | 22.03.2011 | 01.01.2012 | Sachüberschrift geändert | GS 2011, 10 |
+| § 46 Abs. 1 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
+| § 46 Abs. 2 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
+| § 46 Abs. 3 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
+| § 46 Abs. 4 | 22.03.2011 | 01.01.2012 | aufgehoben | GS 2011, 10 |
+| § 47 | 22.03.2011 | 01.01.2012 | Sachüberschrift geändert | GS 2011, 10 |
+| § 47 Abs. 1 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
+| § 47 Abs. 2 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
+| § 47 Abs. 3 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
+| § 56 Abs. 3 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
+| § 59 Abs. 1, b) | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
+| § 59 Abs. 1, c) | 22.03.2011 | 01.01.2012 | aufgehoben | GS 2011, 10 |
+| § 59 Abs. 4, d) | 22.03.2011 | 01.01.2012 | aufgehoben | GS 2011, 10 |
+| § 59 Abs. 5 | 22.03.2011 | 01.01.2012 | geändert | GS 2011, 10 |
 
 [^1]: BGS 111.1.
 [^2]: BGS 121.2.
 [^3]: BGS 121.1.
-[^4]: SR 220.
-[^5]: BGS 131.1.
+[^4]: BGS 131.1.
+[^5]: BGS 126.1.
 [^6]: BGS 126.1.
-[^7]: BGS 126.1.
-[^8]: BGS 125.12.
-[^9]: BGS 121.1.
-[^10]: GS 94, 486 (BGS 122.14).
-[^11]: Inkrafttreten für die Gerichte und die Gerichtsverwaltung am 1. Januar 2008; für die Staatsanwaltschaft am 1. Januar 2007; für die Jugendanwaltschaft am 1. Januar 2006 (RRB Nr. 2006/450 vom 28.2.06).
+[^7]: BGS 125.12.
+[^8]: BGS 121.1.
+[^9]: GS 94, 486 (BGS 122.14).
+[^10]: Inkrafttreten für die Gerichte und die Gerichtsverwaltung am 1. Januar 2008; für die Staatsanwaltschaft am 1. Januar 2007; für die Jugendanwaltschaft am 1. Januar 2006 (RRB Nr. 2006/450 vom 28.2.06).
