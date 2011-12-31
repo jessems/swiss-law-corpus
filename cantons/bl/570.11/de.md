@@ -3,139 +3,108 @@ jurisdiction: "BL"
 number: "570.11"
 title: "Kantonale Waldverordnung"
 lang: "de"
-version: "2009-02-01"
-source: "https://www.lexfind.ch/tolv/7786/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/7793/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2133"
 format: "pdf"
 ---
 
-Erlasstitel
-
-Kantonale W aldverordnung (kW aV)
-
-SGS-Nr.
-
 570.11
-
-GS-Nr.
-
-33.0505
-
-Erlass-Datum
-
-22. Dezember 1998
-
-In Kraft seit
-
-1. Januar 1999
-
-Inkrafttreten der
-letzten Änderung
-
-1. Februar 2009
-
-> Übersicht Systematische Gesetzessammlung BL: www.bl.ch/lex
 
 1
 
-570.11
-
 Kantonale Waldverordnung (kWaV)
-Vom 22. Dezember 1998
-
-GS 33.0505
+Vom 22. Dezember 1998 (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Basel-Landschaft beschliesst:
-A.
 
-Allgem eine Bestimmungen
-
-§ 11
+1 Allgemeine Bestimmungen
+§ 1*
 Vollzug übergeordneten Rechts
+1
 Diese Verordnung vollzieht namentlich:
-a. das Kantonale W aldgesetz (kW aG) vom 11. Juni 1998 2 ,
-b. das Dekret vom 11. Juni 1998 3 über die Bewilligungen für Veranstaltungen
-im W ald,
-c. das Bundesgesetz vom 4. Oktober 1991 4 über den W ald (W aldgesetz, W aG),
-d. die Bundesverordnung vom 30. November 1992 5 über den W ald (Waldverordnung, WaV).
-§2
+a.
+das Kantonale Waldgesetz (kWaG) vom 11. Juni 19981),
+b.
+das Dekret vom 11. Juni 19982) über die Bewilligungen für Veranstaltungen im Wald,
+c.
+das Bundesgesetz vom 4. Oktober 1991 3) über den Wald (Waldgesetz,
+WaG),
+d.
+die Bundesverordnung vom 30. November 19924) über den Wald (Waldverordnung, WaV).
+§ 2
 Forstamt beider Basel
+1
 Das Forstamt beider Basel (kurz: Forstamt) nimmt sämtliche Aufgaben und
-Befugnisse der W aldgesetzgebungen wahr, die nicht ausdrücklich einer anderen
-Behörde zugeordnet sind.
+Befugnisse der Waldgesetzgebungen wahr, die nicht ausdrücklich einer anderen Behörde zugeordnet sind.
 2
 Es ist zuständig für die Koordinierung aller Ansprüche an den Wald.
 
-1
-
-B.
-
-Rodung (Artikel 4 - 9 W aG)
-
-§3
+2 Rodung (Artikel 4 - 9 WaG)
+§ 3
 Rodungsgesuch
 1
 Das Rodungsgesuch ist dem Forstamt einzureichen.
 2
 Der Rodungsersatz ist im Rodungsgesuch auszuweisen.
-1
-2
-3
-4
-5
 
-Fassung vom 20. Januar 2009 (GS 36.913), in Kraft seit 1. Februar 2009.
-GS 33.486, SGS 570
-GS 33.496, SGS 570.1
+1)
+2)
+3)
+4)
+
+SGS 570, GS 33.486
+SGS 570.1, GS 33.496
 SR 921.0
 SR 921.01
 
-87 - 1.9.2011
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
 
 2
 
 570.11
 
-3
-
-§4
-Auflage und Einsprache (Artikel 5 W aV, § 3 Absatz 3 kW aG)
+§ 4
+Auflage und Einsprache (Artikel 5 WaV, § 3 Absatz 3 kWaG)
 1
-Das Forstamt legt das Rodungsgesuch während 30 Tagen in der Einwohnergemeinde öffentlich auf. Die Auflage ist im Amtsblatt und durch die Einwohnergemeinde in geeigneter W eise bekanntzumachen.
+Das Forstamt legt das Rodungsgesuch während 30 Tagen in der Einwohnergemeinde öffentlich auf. Die Auflage ist im Amtsblatt und durch die Einwohnergemeinde in geeigneter Weise bekanntzumachen.
 2
 Gegen das Rodungsgesuch kann innert der Auflagefrist schriftlich und begründet beim Forstamt Einsprache erhoben werden.
 3
-Das Forstamt erledigt die Einsprachen soweit als möglich auf dem W ege der
+Das Forstamt erledigt die Einsprachen soweit als möglich auf dem Wege der
 Verständigung.
-
-6
-
-§5
+§ 5
 Rodungsbewilligung
 1
-Die Volkswirtschafts- und Sanitätsdirektion (kurz: Direktion) ist zuständig für die
-kantonalen Ausnahmebewilligungen für Rodungen.
+Die Volkswirtschafts- und Sanitätsdirektion (kurz: Direktion) ist zuständig für
+die kantonalen Ausnahmebewilligungen für Rodungen.
 2
 Der Entscheid über das Rodungsgesuch regelt:
-a. die allfällige Sicherheitsleistung,
-b. den Rodungsersatz oder die allfällige Ersatzabgabe,
-c. den allfälligen Vorteilsausgleich,
-d. die unerledigten Einsprachen.
-§6
-Sicherheitsleistung (§ 3 Absatz 1 kW aG)
+a.
+die allfällige Sicherheitsleistung,
+b.
+den Rodungsersatz oder die allfällige Ersatzabgabe,
+c.
+den allfälligen Vorteilsausgleich,
+d.
+die unerledigten Einsprachen.
+§ 6
+Sicherheitsleistung (§ 3 Absatz 1 kWaG)
 1
-Die Höhe der Sicherheitsleistung richtet sich nach den Kosten für den Rodungsersatz sowie für die W iederherstellung des ordnungsgemässen Zustandes.
-Privatrechtliche Entschädigungsansprüche dürfen zur Bestimmung der Höhe
-nicht berücksichtigt werden.
+Die Höhe der Sicherheitsleistung richtet sich nach den Kosten für den Rodungsersatz sowie für die Wiederherstellung des ordnungsgemässen Zustandes. Privatrechtliche Entschädigungsansprüche dürfen zur Bestimmung der
+Höhe nicht berücksichtigt werden.
 2
 Die Sicherheitsleistung ist in Form einer Garantie der Basellandschaftlichen
 Kantonalbank zu leisten.
 3
 Die Sicherheitsleistung ist für die Kosten der Ersatzvornahme bei ordnungswidrigem Vollzug der Rodungsbewilligung zu verwenden.
-§ 71
-Vorteilsausgleich (§ 3 Absatz 2 kW aG)
-Der Ausgleich von erheblichen Vorteilen erfolgt bei definitiven und vorübergehenden Rodungen. Er entspricht der Differenz zwischen dem neuen bzw. potentiellen Verkehrswert der gerodeten Waldfläche und jenem des Bodenwertes des
-W aldes.
+§ 7*
+Vorteilsausgleich (§ 3 Absatz 2 kWaG)
+1
+Der Ausgleich von erheblichen Vorteilen erfolgt bei definitiven und vorübergehenden Rodungen. Er entspricht der Differenz zwischen dem neuen bzw. potentiellen Verkehrswert der gerodeten Waldfläche und jenem des Bodenwertes
+des Waldes.
 2
 Für die Berechnungen des Vorteilsausgleichs sind die Richtlinien im Anhang
 dieser Verordnung massgebend.
@@ -146,515 +115,447 @@ berechneten Vorteilsausgleich in Abzug gebracht.
 Ausgleichsabgaben werden mit dem Rodungsbeginn fällig.
 5
 Die Direktion kann Ausnahmen bewilligen.
-1
+6
+Der Ausgleich ist einem Fonds für Walderhaltungsmassnahmen zuzuweisen.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+3
 
 570.11
-Der Ausgleich ist einem Fonds für W alderhaltungsmassnahmen zuzuweisen.
 
-C.
-
-W aldfeststellung
-
-§8
+3 Waldfeststellung
+§ 8
 Waldrandlinie
 1
 Die Waldrandlinie verläuft in 3 m Abstand zur Verbindungslinie von Stockmitte
-zu Stockmitte der äussersten Bäume oder Stöcke. Sind den äussersten Bäumen
-Sträucher vorgelagert, verläuft die W aldrandlinie in 60 cm Abstand zur Verbindungslinie von Stock zu Stock der äussersten Sträucher. Im Zweifelsfalle gilt die
-äussere der beiden W aldrandlinien.
+zu Stockmitte der äussersten Bäume oder Stöcke. Sind den äussersten Bäumen Sträucher vorgelagert, verläuft die Waldrandlinie in 60 cm Abstand zur
+Verbindungslinie von Stock zu Stock der äussersten Sträucher. Im Zweifelsfalle
+gilt die äussere der beiden Waldrandlinien.
 2
 Besteht innerhalb des 3 m bzw. 60 cm breiten Streifens eine Abgrenzung, gilt
-die Abgrenzung als W aldrandlinie. Als Abgrenzung gelten insbesondere Mauern,
-Fahrwege, Strassen und Parzellengrenzen.
+die Abgrenzung als Waldrandlinie. Als Abgrenzung gelten insbesondere Mauern, Fahrwege, Strassen und Parzellengrenzen.
 3
-Beidseitige W egbestockungen oder beidseitige Uferbestockungen gelten als
-zusammenhängende Bestockung, wenn der W eg bzw. die offene W asserfläche
-nicht breiter als 4 m ist.
-§9
-Waldfeststellungsverfügung (Artikel 10 Absätze 1 und 3 W aG)
+Beidseitige Wegbestockungen oder beidseitige Uferbestockungen gelten als
+zusammenhängende Bestockung, wenn der Weg bzw. die offene Wasserfläche nicht breiter als 4 m ist.
+§ 9
+Waldfeststellungsverfügung (Artikel 10 Absätze 1 und 3 WaG)
 1
-Das Begehren um W aldfeststellung ist dem Forstamt einzureichen.
+Das Begehren um Waldfeststellung ist dem Forstamt einzureichen.
 2
 Die Direktion ist zuständig für die kantonalen Waldfeststellungsverfügungen.
 
-D.
-
-W aldgrenzenkarten
-
+4 Waldgrenzenkarten
 § 10
-Grundsätze (§ 4 kW aG)
+Grundsätze (§ 4 kWaG)
 1
-Die W aldgrenzenkarten geben die vermessene W aldgrenze wieder. Sie sind
+Die Waldgrenzenkarten geben die vermessene Waldgrenze wieder. Sie sind
 Bestandteil der amtlichen Vermessung.
 2
-Die Direktion ist zuständig für den Erlass der W aldgrenzenkarten.
+Die Direktion ist zuständig für den Erlass der Waldgrenzenkarten.
 3
-Die Einwohnergemeinde trägt die Vermessungskosten der W aldgrenzenkarte.
+Die Einwohnergemeinde trägt die Vermessungskosten der Waldgrenzenkarte.
 § 11
-Entwurf und Auflage (§ 4 Absatz 3 kW aG)
+Entwurf und Auflage (§ 4 Absatz 3 kWaG)
 1
 Das Forstamt entwirft zusammen mit der Nachführungsgeometerin oder dem
-Nachführungsgeometer die W aldgrenzenkarte und legt sie während 30 Tagen in
-der Einwohnergemeinde öffentlich auf.
+Nachführungsgeometer die Waldgrenzenkarte und legt sie während 30 Tagen
+in der Einwohnergemeinde öffentlich auf.
 2
 Die Auflage ist im Amtsblatt und durch die Einwohnergemeinde in geeigneter
-W eise bekanntzumachen.
+Weise bekanntzumachen.
 § 12
-Einsprache (§ 4 Absatz 3 kW aG)
-Gegen den Entwurf der W aldgrenzenkarte kann innert der Auflagefrist schriftlich
-und begründet beim Forstamt Einsprache erhoben werden.
-
+Einsprache (§ 4 Absatz 3 kWaG)
 1
+Gegen den Entwurf der Waldgrenzenkarte kann innert der Auflagefrist schriftlich und begründet beim Forstamt Einsprache erhoben werden.
+2
+Das Forstamt erledigt die Einsprachen soweit als möglich auf dem Wege der
+Verständigung.
+* Änderungstabellen am Schluss des Erlasses
 
-1
-
-Fassung vom 21. Dezember 2004 (GS 35.429), in Kraft seit 1. Januar 2005.
-
-87 - 1.9.2011
+GS 33.0505
 
 4
 
 570.11
 
-5
-
-Das Forstamt erledigt die Einsprachen soweit als möglich auf dem W ege der
-Verständigung.
 3
+
 Die Direktion entscheidet über die unerledigten Einsprachen beim Erlass der
-W aldgrenzenkarte.
-
-3
-
-2
-
-570.11
-
-Der Gemeinderat ist zuständig für die Bewilligungen. Die Ausnahmebewilligung
-darf nur im Einvernehmen mit dem Forstamt erteilt werden.
-
+Waldgrenzenkarte.
 § 13
 Orientierungen über Nutzungsplanänderungen in Waldesnähe
 1
-Die Einwohnergemeinden orientieren das Forstamt über vorgesehene Änderungen von Nutzungsplänen, die den W ald betreffen könnten.
+Die Einwohnergemeinden orientieren das Forstamt über vorgesehene Änderungen von Nutzungsplänen, die den Wald betreffen könnten.
 2
-Das Forstamt und das Amt für Orts- und Regionalplanung orientieren sich
-gegenseitig über Planerlass- und Planrevisionsverfahren in den Einwohnergemeinden.
+Das Forstamt und das Amt für Orts- und Regionalplanung orientieren sich gegenseitig über Planerlass- und Planrevisionsverfahren in den Einwohnergemeinden.
 
-§ 16
-Gesuch und Entscheid
-Baugesuche für forstliche Waldstrassen und Maschinenwege sowie Bau- und
-Ausnahmegesuche für nicht-forstliche Kleinbauten und Kleinanlagen sind dem
-Gemeinderat einzureichen.
-2
-Der Gemeinderat veröffentlicht die Entscheide über Baugesuche in geeigneter
-W eise.
-3
-Entscheide des Gemeinderates können durch Beschwerde beim Regierungsrat
-angefochten werden.
-
-E.
-
-F.
-
-1
-
-Bauen im W ald
-
+5 Bauen im Wald
 § 14
 Geltungsbereiche
 1
-Die Erstellung von Bauten und Anlagen im W ald bedarf der Bewilligung. Vor
+Die Erstellung von Bauten und Anlagen im Wald bedarf der Bewilligung. Vor
 Erteilung einer Bewilligung ist das Forstamt anzuhören.
 2
-Für folgende Bauvorhaben richtet sich das Baubewilligungsverfahren nach der
-kantonalen Raumplanungs- und Baugesetzgebung:
-a. nicht-forstliche Bauten und Anlagen, die zusätzlich einer Rodungsbewilligung
-bedürfen,
-b. forstliche Bauten und Anlagen.
+Für folgende Bauvorhaben richtet sich das Baubewilligungsverfahren nach
+der kantonalen Raumplanungs- und Baugesetzgebung:
+a.
+nicht-forstliche Bauten und Anlagen, die zusätzlich einer Rodungsbewilligung bedürfen,
+b.
+forstliche Bauten und Anlagen.
 3
-
 Für folgende Bauvorhaben richtet sich das Bewilligungsverfahren nach dieser
 Verordnung:
-a. forstliche Waldstrassen und Maschinenwege,
-b. nicht-forstliche Kleinbauten und Kleinanlagen.1
+a.
+forstliche Waldstrassen und Maschinenwege,
+b.
+nicht-forstliche Kleinbauten und Kleinanlagen.1)
 § 15
 
-2
-
-Bewilligungen für nicht-forstliche Kleinbauten und
-Kleinanlagen
+Bewilligungen für nicht-forstliche Kleinbauten und Kleinanlagen2)
 1
 Der Bau nicht-forstlicher Kleinbauten und Kleinanlagen bedarf der Baubewilligung gemäss der kantonalen Raumplanungs- und Baugesetzgebung sowie der
 Ausnahmebewilligung gemäss der eidgenössischen Raumplanungsgesetzgebung.
 2
-Nicht-forstliche Kleinbauten und Kleinanlagen dürfen das Bestandesgefüge des
-W aldes nicht wesentlich beeinträchtigen.
+Nicht-forstliche Kleinbauten und Kleinanlagen dürfen das Bestandesgefüge
+des Waldes nicht wesentlich beeinträchtigen.
 2 bis
-Nicht-forstliche Kleinbauten und Kleinanlagen sind insbesondere Kleinantennenanlagen, Jagdkanzeln, Unterstände und Rastplätze, Sportparcours sowie
-erdverlegte Leitungen.3
-1
-2
+Nicht-forstliche Kleinbauten und Kleinanlagen sind insbesondere Kleinantennenanlagen, Jagdkanzeln, Unterstände und Rastplätze, Sportparcours sowie erdverlegte Leitungen. *
 3
+Der Gemeinderat ist zuständig für die Bewilligungen. Die Ausnahmebewilligung darf nur im Einvernehmen mit dem Forstamt erteilt werden.
+1) Vom Bund genehmigt am 2. August 2000.
+2) Vom Bund genehmigt am 8. Oktober 2009.
 
-Vom Bund genehmigt am 2. August 2000.
-Vom Bund genehmigt am 8. Oktober 2009.
-Ergänzung vom 20. Januar 2009 (GS 36.913), in Kraft seit 1. Februar 2009.
+* Änderungstabellen am Schluss des Erlasses
 
-Begehen und Befahren des W aldes
+GS 33.0505
 
+5
+
+570.11
+
+§ 16
+Gesuch und Entscheid
+1
+Baugesuche für forstliche Waldstrassen und Maschinenwege sowie Bau- und
+Ausnahmegesuche für nicht-forstliche Kleinbauten und Kleinanlagen sind dem
+Gemeinderat einzureichen.
+2
+Der Gemeinderat veröffentlicht die Entscheide über Baugesuche in geeigneter Weise.
+3
+Entscheide des Gemeinderates können durch Beschwerde beim Regierungsrat angefochten werden.
+
+6 Begehen und Befahren des Waldes
 § 17
-Einzäunungsbewilligung (§ 7 Absatz 3 kW aG)
+Einzäunungsbewilligung (§ 7 Absatz 3 kWaG)
+1
 Das Forstamt ist zuständig für die Bewilligung von Einzäunungen von Wald.
 2
-W ichtige Gründe für die Einzäunung von Wald sind:
-a. der Schutz von seltenen Tier- und Pflanzenarten;
-b. der Schutz von Zoll-, Militär- und Fernmeldeanlagen;
-c. der Schutz von Ver- und Entsorgungsanlagen wie W asseranlagen, Energieanlagen, Deponien und dgl.;
-d. andere wichtige, im öffentlichen Interesse liegende Gründe.
-
-1
-
+Wichtige Gründe für die Einzäunung von Wald sind:
+a.
+der Schutz von seltenen Tier- und Pflanzenarten;
+b.
+der Schutz von Zoll-, Militär- und Fernmeldeanlagen;
+c.
+der Schutz von Ver- und Entsorgungsanlagen wie Wasseranlagen, Energieanlagen, Deponien und dgl.;
+d.
+andere wichtige, im öffentlichen Interesse liegende Gründe.
 3
 Die Beschaffenheit der Einzäunung darf Menschen und Tiere nicht gefährden
 und das Waldbild nicht übermässig beeinträchtigen.
-
 § 18
-Veranstaltung (§ 8 kW aG)
+Veranstaltung (§ 8 kWaG)
 1
-Als Veranstaltung gilt jede Gruppierung von Personen, die sich aus sportlichen,
-gesellschaftlichen oder anderen Gründen im W ald aufhält.
+Als Veranstaltung gilt jede Gruppierung von Personen, die sich aus sportlichen, gesellschaftlichen oder anderen Gründen im Wald aufhält.
 2
 Zur Bestimmung der Personenzahl sind alle Personen einzubeziehen, die an
 der Veranstaltung anwesend sind.
 § 19
-Veranstaltungsbewilligung (§ 8 Absatz 2 kW aG, § 3 Dekret)
+Veranstaltungsbewilligung (§ 8 Absatz 2 kWaG, § 3 Dekret)
 1
 Kann eine Veranstaltungsbewilligung erteilt werden, ist das wichtige private
-Interesse für eine Fahrbewilligung gemäss § 9 Absatz 2 kW aG gegeben.
+Interesse für eine Fahrbewilligung gemäss § 9 Absatz 2 kWaG gegeben.
 2
 Mögliche Auflagen und Bedingungen einer Veranstaltungsbewilligung sind
 insbesondere:
-a. zeitliche Begrenzung der Veranstaltung,
-b. räumliche Festlegung oder Begrenzung der Veranstaltung,
-c. Benützung vorgeschriebener Anfahrtswege und Parkplätze,
-87 - 1.9.2011
+a.
+zeitliche Begrenzung der Veranstaltung,
+b.
+räumliche Festlegung oder Begrenzung der Veranstaltung,
+c.
+Benützung vorgeschriebener Anfahrtswege und Parkplätze,
+d.
+Einrichtung kollektiver Transportmöglichkeiten,
+e.
+Einrichtung mobiler, abflussloser sanitärer Anlagen,
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
 
 6
 
 570.11
 
-7
-
-d.
-e.
 f.
 
-Einrichtung kollektiver Transportmöglichkeiten,
-Einrichtung mobiler, abflussloser sanitärer Anlagen,
 angemessene Einrichtungen zur getrennten Erfassung und korrekten Entsorgung von Abfällen,
 Gebot oder Verbot technischer Hilfsmittel und Einrichtungen,
-W iederinstandstellung.
-
-3
+Wiederinstandstellung.
 
 g.
 h.
 
-G.
-
-Schutz vor Beeinträchtigungen
-
+7 Schutz vor Beeinträchtigungen
 § 20
-Schutzmassnahmen (§ 13 Absätze 2 und 3 kW aG)
+Schutzmassnahmen (§ 13 Absätze 2 und 3 kWaG)
 1
 Die Direktion ist zuständig für
-a. die Anordnung von Massnahmen zur Sicherung der Anrissgebiete von
+a.
+die Anordnung von Massnahmen zur Sicherung der Anrissgebiete von
 Rutsch-, Erosions- und Steinschlaggebieten;
-b. die Anordnung der Sicherstellung einer minimalen W aldpflege, wo es die
+b.
+die Anordnung der Sicherstellung einer minimalen Waldpflege, wo es die
 Schutzfunktion erfordert.
 2
-
 Das Forstamt führt die Gefahrenkarte über Rutsch-, Erosions- und Steinschlaggebiete.
-§ 211
-Umweltgefährdende Stoffe (Artikel 18 W aG, Artikel 25 W aV)
+§ 21 *
+Umweltgefährdende Stoffe (Artikel 18 WaG, Artikel 25 WaV)
 1
-Das Amt für W ald beider Basel ist zuständig für die Bewilligung der Verwendung
-umweltgefährdender Stoffe im W ald gemäss Artikel 25 W aV und Artikel 4 Buchstabe c der Verordnung zur Reduktion von Risiken beim Umgang mit bestimmten, besonders gefährlichen Stoffen, Zubereitungen und Gegenständen vom 18.
-Mai 2005 (ChemRRV)2 .
+Das Amt für Wald beider Basel ist zuständig für die Bewilligung der Verwendung umweltgefährdender Stoffe im Wald gemäss Artikel 25 WaV und Artikel 4 Buchstabe c der Verordnung zur Reduktion von Risiken beim Umgang mit
+bestimmten, besonders gefährlichen Stoffen, Zubereitungen und Gegenständen vom 18. Mai 2005 (ChemRRV)1).
 2
-Das Amt für Umweltschutz und Energie ist die anzuhörende kantonale Fachstelle gemäss Artikel 25 W aV.
+Das Amt für Umweltschutz und Energie ist die anzuhörende kantonale Fachstelle gemäss Artikel 25 WaV.
 § 22
-Verwendungsbewilligung (Artikel 25 W aV)3
+Verwendungsbewilligung (Artikel 25 WaV) *
 1
-Die Bewilligung zur Verwendung umweltgefährdender Stoffe im W ald wird in der
-Regel in Form einer Einzelfallbewilligung erteilt.
+Die Bewilligung zur Verwendung umweltgefährdender Stoffe im Wald wird in
+der Regel in Form einer Einzelfallbewilligung erteilt.
 2
 Die Bewilligung kann als befristete Globalbewilligung erteilt werden an:
-a. Personen des Forstdienstes, die im Besitze der Fachbewilligung W ald sind;
-b. Holzkäuferinnen und Holzkäufer, die im Besitze der Fachbewilligung W ald
+a.
+Personen des Forstdienstes, die im Besitze der Fachbewilligung Wald
+sind;
+b.
+Holzkäuferinnen und Holzkäufer, die im Besitze der Fachbewilligung Wald
 oder der Fachbewilligung Holzschutz sind;
-c. private W aldeigentümerinnen und W aldeigentümer, die im Besitze der
-Fachbewilligung W ald oder der Fachbewilligung Holzschutz sind.
-
-1
-2
+c.
+private Waldeigentümerinnen und Waldeigentümer, die im Besitze der
+Fachbewilligung Wald oder der Fachbewilligung Holzschutz sind.
 3
+Den Bewilligungen ist ein Merkblatt über den sicheren und umweltverträglichen Umgang mit umweltgefährdenden Stofffen beizulegen.
 
-Fassung vom 27. Januar 2009 (GS 36.939), in Kraft seit 1. Februar 2009.
-SR 813.81
-Fassung vom 20. Januar 2009 (GS 36.913), in Kraft seit 1. Februar 2009.
+1) SR 813.81
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+7
 
 570.11
 
-Den Bewilligungen ist ein Merkblatt über den sicheren und umweltverträglichen
-Umgang mit umweltgefährdenden Stofffen beizulegen.
-§ 231
+§ 23 *
 Definitionen
-Die Fachbewilligung W ald und die Fachbewilligung Holzschutz richten sich nach
-den einschlägigen Bestimmungen des Bundes.
-
-H.
-
-W aldentwicklungsplanung (§ 16 kW aG)
-
-§ 242
-Umfang des Waldentwicklungsplanes
-Der W aldentwicklungsplan umfasst mindestens das W aldareal eines Forstreviers.
-2
-Dem W aldentwicklungsplan sind die Planungsgrundlagen vorangestellt.
 1
+Die Fachbewilligung Wald und die Fachbewilligung Holzschutz richten sich
+nach den einschlägigen Bestimmungen des Bundes.
 
+8 Waldentwicklungsplanung (§ 16 kWaG)
+§ 24
+Umfang des Waldentwicklungsplanes 1)
+1
+Der Waldentwicklungsplan umfasst mindestens das Waldareal eines Forstreviers.
+2
+Dem Waldentwicklungsplan sind die Planungsgrundlagen vorangestellt.
 § 25
-Planungsgrundlagen (Artikel 18 Absatz 1 Buchstabe d W aV)3
-Die Planungsgrundlagen umfassen insbesondere:
-a. die Eigentumsverhältnisse am W ald sowie deren Beschränkungen;
-b. die Schutzzonen und die schützenswerten Einzelobjekte sowie die W aldreservate;
-c. die kantonalen und eidgenössischen Inventare;
-d. die Rad-, Reit- und W anderwegnetze sowie weitere, der Freizeit dienende
-Karten und Verzeichnisse;
-4
-e. den Ereigniskataster und die Gefahrenhinweiskarte;
-f. die Bestandeskarte;
-g. die Boden- und Vegetationsverhältnisse des W aldes,
-h. die Vorratserhebung und die Zuwachsermittlung,
-i. die kantonal bezeichneten Genreservate sowie die Samenerntebestände,
-k. die forstlichen Projekte, die subventionsrechtlich genehmigt sind;
-l. die forstlichen und nicht-forstlichen Bauten, Anlagen und Einrichtungen.
-
+Planungsgrundlagen (Artikel 18 Absatz 1 Buchstabe d WaV) *
 1
-
+Die Planungsgrundlagen umfassen insbesondere:
+a.
+die Eigentumsverhältnisse am Wald sowie deren Beschränkungen;
+b.
+die Schutzzonen und die schützenswerten Einzelobjekte sowie die Waldreservate;
+c.
+die kantonalen und eidgenössischen Inventare;
+d.
+die Rad-, Reit- und Wanderwegnetze sowie weitere, der Freizeit dienende
+Karten und Verzeichnisse;
+e. * den Ereigniskataster und die Gefahrenhinweiskarte;
+f.
+die Bestandeskarte;
+g.
+die Boden- und Vegetationsverhältnisse des Waldes,
+h.
+die Vorratserhebung und die Zuwachsermittlung,
+i.
+die kantonal bezeichneten Genreservate sowie die Samenerntebestände,
+k.
+die forstlichen Projekte, die subventionsrechtlich genehmigt sind;
+l.
+die forstlichen und nicht-forstlichen Bauten, Anlagen und Einrichtungen.
 2
-
 Das Forstamt stellt die Planungsgrundlagen zusammen und führt sie nach.
-Die zuständigen kantonalen Stellen liefern dem Forstamt die notwendigen
-Angaben.
 3
-
+Die zuständigen kantonalen Stellen liefern dem Forstamt die notwendigen Angaben.
 § 26
 Waldentwicklungsplan
-Der W aldentwicklungsplan enthält:
-
 1
+Der Waldentwicklungsplan enthält:
+a.
+die Beschreibung und Gewichtung der Waldfunktionen;
+b.
+die Entwicklungsziele bestimmter Gebiete und die darin möglichen Nutzungen;
+c.
+die Beschreibung von Nutzungskonflikten und deren anzustrebende Lösung;
+1) §§ 24 bis 37 vom Bund genehmigt am 2. August 2000.
 
-1
-2
-3
-4
+* Änderungstabellen am Schluss des Erlasses
 
-Fassung vom 20. Januar 2009 (GS 36.913), in Kraft seit 1. Februar 2009.
-§§ 24 bis 37 vom Bund genehmigt am 2. August 2000.
-Fassung vom 20. Januar 2009 (GS 36.913), in Kraft seit 1. Februar 2009.
-Fassung vom 21. Dezember 2004 (GS 35.429), in Kraft seit 1. Januar 2005.
-
-87 - 1.9.2011
+GS 33.0505
 
 8
 
 570.11
 
-9
-
-a.
-b.
-
-die Beschreibung und Gewichtung der W aldfunktionen;
-die Entwicklungsziele bestimmter Gebiete und die darin möglichen Nutzungen;
-die Beschreibung von Nutzungskonflikten und deren anzustrebende Lösung;
-die Beschreibung der zulässigen Erschliessungsanlagen;
-die Beschreibung der anzustrebenden Vervollständigung von Rad-, Reit- und
-W anderwegnetzen;
-Angaben zur Überprüfung der nachhaltigen Erfüllung der W aldfunktionen.
-
-2
-
-c.
 d.
 e.
-f.
-2
 
+die Beschreibung der zulässigen Erschliessungsanlagen;
+die Beschreibung der anzustrebenden Vervollständigung von Rad-, Reitund Wanderwegnetzen;
+f.
+Angaben zur Überprüfung der nachhaltigen Erfüllung der Waldfunktionen.
+2
 Die Beschreibung und Gewichtung der Waldfunktionen nehmen Bezug auf die
-vom W ald verlangten und zu erbringenden Wirkungen und Leistungen und
-berücksichtigen Interessen und Aufgaben des W aldes auch ausserhalb des
-Planungsperimeters.
+vom Wald verlangten und zu erbringenden Wirkungen und Leistungen und berücksichtigen Interessen und Aufgaben des Waldes auch ausserhalb des Planungsperimeters.
 3
-Der W aldentwicklungsplan ist bei grundlegend veränderten Verhältnissen ganz
-oder teilweise zu revidieren.
+Der Waldentwicklungsplan ist bei grundlegend veränderten Verhältnissen
+ganz oder teilweise zu revidieren.
 § 27
-Mitwirkung der Bevölkerung (§ 17 kW aG)
+Mitwirkung der Bevölkerung (§ 17 kWaG)
 1
-Das Forstamt veröffentlicht den Entwurf des W aldentwicklungsplanes in den
-Einwohnergemeinden in geeigneter W eise.
+Das Forstamt veröffentlicht den Entwurf des Waldentwicklungsplanes in den
+Einwohnergemeinden in geeigneter Weise.
 2
 Jede Einwohnerin und jeder Einwohner kann beim Gemeinderat zum Entwurf
-des Waldentwicklungsplanes Stellung nehmen. Dieser stellt die Stellungnahmen
-zusammen, kann sie kommentieren und leitet sie an das Forstamt weiter.
+des Waldentwicklungsplanes Stellung nehmen. Dieser stellt die Stellungnahmen zusammen, kann sie kommentieren und leitet sie an das Forstamt weiter.
+§ 28
+
 Erlass des Waldentwicklungsplanes (§ 16 Absatz 3 Satz 2
-kW aG)
+kWaG)
 1
-Vor dem Erlass des W aldentwicklungsplanes durch den Regierungsrat ist den
-W aldeigentümerinnen und W aldeigentümern, die durch den W aldentwicklungsplan in ihren Rechten betroffen sind, sowie den beschwerdeberechtigten Verbänden das rechtliche Gehör zu gewähren.
+Vor dem Erlass des Waldentwicklungsplanes durch den Regierungsrat ist den
+Waldeigentümerinnen und Waldeigentümern, die durch den Waldentwicklungsplan in ihren Rechten betroffen sind, sowie den beschwerdeberechtigten Verbänden das rechtliche Gehör zu gewähren.
 2
-Dies gilt auch vor dem Erlass ganz- oder teilrevidierter W aldentwicklungspläne.
+Dies gilt auch vor dem Erlass ganz- oder teilrevidierter Waldentwicklungspläne.
+§ 29
+Benützung und Einsicht
+1
+Die Waldentwicklungspläne und die Planungsgrundlagen stehen den betroffenen Waldeigentümerinnen und Waldeigentümern unentgeltlich zur Verfügung.
+2
+Jede Person kann den Waldentwicklungsplan bei der Einwohnergemeinde
+und die Planungsgrundlagen beim Forstamt einsehen.
+
+9 Betriebsplan (§ 18 kWaG)
+§ 30
+Form und Inhalt
+1
+Der Betriebsplan setzt sich aus einem Analyse-, einem Planungs- und einem
+Kontrollteil zusammen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+9
 
 570.11
 
+2
+
 Er enthält mindestens:
-a. die Zielerreichungskontrolle über die vergangene Planungsperiode;
-b. Angaben über den Holzvorrat und -zuwachs, über die Verteilung des Bestandesaufbaues sowie über die Naturnähe der Bestockung;
-c. Angaben über die betriebliche Umsetzung des Waldentwicklungsplanes;
-d. die waldbaulichen Ziele, die waldbauliche Planung, die Nutzungsfläche, die
-Nutzungsmenge sowie ein Konzept über die Jungwaldpflege.
+a.
+die Zielerreichungskontrolle über die vergangene Planungsperiode;
+b.
+Angaben über den Holzvorrat und -zuwachs, über die Verteilung des Bestandesaufbaues sowie über die Naturnähe der Bestockung;
+c.
+Angaben über die betriebliche Umsetzung des Waldentwicklungsplanes;
+d.
+die waldbaulichen Ziele, die waldbauliche Planung, die Nutzungsfläche,
+die Nutzungsmenge sowie ein Konzept über die Jungwaldpflege.
 § 31
 Ausarbeitung
 1
-Die Planungspflichtigen arbeiten den Betriebsplan nach anerkannten Methoden
-aus.
+Die Planungspflichtigen arbeiten den Betriebsplan nach anerkannten Methoden aus.
 2
-Die Mitglieder eines Revierverbandes stimmen ihre Betriebspläne aufeinander
-ab. Sie können einen gemeinsamen Betriebsplan erstellen.
+Die Mitglieder eines Revierverbandes stimmen ihre Betriebspläne aufeinander ab. Sie können einen gemeinsamen Betriebsplan erstellen.
 3
 Bei der Ausarbeitung des Betriebsplanes kann die Kreisforstingenieurin oder
 der Kreisforstingenieur beratend beigezogen werden.
 § 32
 Einreichung
 1
-Der Entwurf des Betriebsplanes kann der Kreisforstingenieurin oder dem Kreisforstingenieur zur Vorprüfung eingereicht werden.
+Der Entwurf des Betriebsplanes kann der Kreisforstingenieurin oder dem
+Kreisforstingenieur zur Vorprüfung eingereicht werden.
 2
-Der Betriebsplan ist spätestens zwei Jahre nach Ablauf der vergangenen
+Der Betriebsplan ist spätestens 2 Jahre nach Ablauf der vergangenen
 Betriebsplanperiode zur Genehmigung einzureichen.
-
-§ 28
-
-§ 29
-Benützung und Einsicht
-1
-Die W aldentwicklungspläne und die Planungsgrundlagen stehen den betroffenen W aldeigentümerinnen und W aldeigentümern unentgeltlich zur Verfügung.
-2
-Jede Person kann den Waldentwicklungsplan bei der Einwohnergemeinde und
-die Planungsgrundlagen beim Forstamt einsehen.
-
-I.
-
-Betriebsplan (§ 18 kW aG)
-
-§ 30
-Form und Inhalt
-Der Betriebsplan setzt sich aus einem Analyse-, einem Planungs- und einem
-Kontrollteil zusammen.
-
-1
-
 § 33
-Genehmigung (§ 18 Absatz 3 kW aG)
+Genehmigung (§ 18 Absatz 3 kWaG)
+1
 Das Forstamt ist zuständig für die Genehmigung der Betriebspläne.
 2
 Die Genehmigung erfolgt nach den Kriterien der Rechtmässigkeit, der Angemessenheit und der Realisierbarkeit der Planung.
-
-1
-
 § 34
 Planungsrevision
 1
 Die Planungspflichtigen haben den Betriebsplan alle 15 Jahre zu revidieren.
 2
-Die Direktion kann bei stark veränderten Verhältnissen eine vorzeitige Revision
-anordnen.
-
-K.
-
-Programme
-
+Die Direktion kann bei stark veränderten Verhältnissen eine vorzeitige Revision anordnen.
 § 35
-Erstellung (§ 19 kW aG)
-Die betriebsplanpflichtigen W aldeigentümerinnen und W aldeigentümer erstellen
-jährlich ein Nutzungsprogramm und ein Pflegeprogramm.
-2
-Die Mitglieder eines Revierverbandes stimmen die Programme aufeinander ab.
+Erstellung (§ 19 kWaG)
 1
+Die betriebsplanpflichtigen Waldeigentümerinnen und Waldeigentümer erstellen jährlich ein Nutzungsprogramm und ein Pflegeprogramm.
+2
+Die Mitglieder eines Revierverbandes stimmen die Programme aufeinander
+ab.
+3
+Solange kein Betriebsplan besteht, sind die Programme aufgrund des Waldwirtschaftsplanes auszuarbeiten.
+* Änderungstabellen am Schluss des Erlasses
 
-87 - 1.9.2011
+GS 33.0505
 
 10
 
 570.11
 
-11
-
-Solange kein Betriebsplan besteht, sind die Programme aufgrund des W aldwirtschaftsplanes auszuarbeiten.
-
-L.
-
-3
-
 § 36
 Inhalte
 1
-Das Nutzungsprogramm bezeichnet pro vorgesehenen Holzschlag den Ort, die
-Bestandesnummer, die Fläche des Eingriffs, die Nutzungsart, die geschätzte
-stehende Holzmenge sowie besondere Naturschutzmassnahmen. Bei Verjüngungsschlägen sind die Art der Verjüngung und bei Anpflanzungen zusätzlich die
-Herkunft der vorgesehenen Baumarten sowie die W ildschadensverhütungsmassnahmen anzugeben.
+Das Nutzungsprogramm bezeichnet pro vorgesehenen Holzschlag den Ort,
+die Bestandesnummer, die Fläche des Eingriffs, die Nutzungsart, die geschätzte stehende Holzmenge sowie besondere Naturschutzmassnahmen. Bei Verjüngungsschlägen sind die Art der Verjüngung und bei Anpflanzungen zusätzlich die Herkunft der vorgesehenen Baumarten sowie die Wildschadensverhütungsmassnahmen anzugeben.
 2
 Das Pflegeprogramm gibt pro Bestand Auskunft über die geplante Eingriffsart
 und enthält Angaben zum Ort, zum Gelände, zur Fläche, zum Nadelholzanteil,
 zur Vegetationskarte, zur Entwicklungsstufe sowie zu besonderen Naturschutzmassnahmen.
 3
 Die Programme enthalten Angaben über den Vollzug der letztjährigen.
-
-Forstliche Pflanzen
-
-§ 40
-Forstliches Vermehrungsgut (Artikel 21 W aV)
-Die gewerbliche Gewinnung von Saatgut und Pflanzenteilen bedarf der Bewilligung des Forstamtes.
-2
-Das Forstamt kann zur Sicherstellung der Versorgung mit forstlichem Vermehrungsgut öffentliche und private Klenganstalten, Forstbaumschulen und Forstgärten unterstützen oder beiziehen.
-3
-Es bezeichnet die Genreservate sowie die Samenerntebestände.
-1
-
-§ 41
-Forstlicher Pflanzenschutzdienst (Artikel 26 Absatz 3 W aG)
-Das Forstamt nimmt die Aufgaben des forstlichen Pflanzenschutzdienstes wahr.
-
-M.
 § 37
-Genehmigung (§ 19 Absatz 2 kW aG)
+Genehmigung (§ 19 Absatz 2 kWaG)
 1
-Die Revierförsterin oder der Revierförster bespricht mit der Kreisforstingenieurin
-oder dem Kreisforstingenieur die im Entwurf zum Nutzungsprogramm oder zum
-Pflegeprogramm beabsichtigten Schläge.
+Die Revierförsterin oder der Revierförster bespricht mit der Kreisforstingenieurin oder dem Kreisforstingenieur die im Entwurf zum Nutzungsprogramm
+oder zum Pflegeprogramm beabsichtigten Schläge.
 2
-Die Kreisforstingenieurin oder der Kreisforstingenieur ist zuständig für die
-Genehmigung der Programme. Diese hat die W irkung einer Holzschlagbewilligung gemäss Artikel 21 W aG.
+Die Kreisforstingenieurin oder der Kreisforstingenieur ist zuständig für die Genehmigung der Programme. Diese hat die Wirkung einer Holzschlagbewilligung
+gemäss Artikel 21 WaG.
 3
 Die Revierförsterin oder der Revierförster nimmt aufgrund des genehmigten
 Programms die Anzeichnung der Bäume vor.
 § 38
-Holznutzung ohne Nutzungsprogramm (§ 20 kW aG)
+Holznutzung ohne Nutzungsprogramm (§ 20 kWaG)
 1
-Nicht-betriebsplanpflichtige Waldeigentümerinnen und W aldeigentümer reichen
-rechtzeitig vor dem beabsichtigten Schlag der Revierförsterin oder dem Revierförster das Holzschlaggesuch zur Bewilligung ein. Das Gesuch muss die
+Nicht-betriebsplanpflichtige Waldeigentümerinnen und Waldeigentümer reichen rechtzeitig vor dem beabsichtigten Schlag der Revierförsterin oder dem
+Revierförster das Holzschlaggesuch zur Bewilligung ein. Das Gesuch muss die
 Bestandesnummer, den Schlagort, die Eingriffsart und die Schlagmenge bezeichnen.
 2
 Die Revierförsterin oder der Revierförster nimmt die entsprechende Anzeichnung der Bäume vor.
@@ -663,22 +564,42 @@ Die Erteilung der Holzschlagbewilligung erfolgt in Form einer Verfügung. Die
 Revierförsterin oder der Revierförster stellt der Kreisforstingenieurin oder dem
 Kreisforstingenieur die Schlagbewilligung zur Kenntnisnahme zu.
 § 39
-Veräusserung und Teilung von Wald (Artikel 25 W aG)
-Das Forstamt ist zuständig für die Bewilligung von Veräusserung und Teilung von
-W ald. Ist ein Gesamtentscheid im Sinne von Artikel 25 Absatz 2 W aG erforderlich, ist das Landwirtschaftliche Zentrum Ebenrain zuständig.
+Veräusserung und Teilung von Wald (Artikel 25 WaG)
+1
+Das Forstamt ist zuständig für die Bewilligung von Veräusserung und Teilung
+von Wald. Ist ein Gesamtentscheid im Sinne von Artikel 25 Absatz 2 WaG erforderlich, ist das Landwirtschaftliche Zentrum Ebenrain zuständig.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+11
 
 570.11
 
-Ausbildung (§§ 24 und 25 kW aG)
-
-§ 42 1
-Grundsatz
-Das Forstamt ist zuständig für die Koordination der forstfachlichen Aus-, Fortund W eiterbildung des Forstpersonals sowie der W aldarbeiterinnen und W aldarbeiter.
-2
-Es arbeitet mit den Organisationen der Arbeitswelt W ald im Kanton BaselLandschaft zusammen.
-
+10 Forstliche Pflanzen
+§ 40
+Forstliches Vermehrungsgut (Artikel 21 WaV)
 1
+Die gewerbliche Gewinnung von Saatgut und Pflanzenteilen bedarf der Bewilligung des Forstamtes.
+2
+Das Forstamt kann zur Sicherstellung der Versorgung mit forstlichem Vermehrungsgut öffentliche und private Klenganstalten, Forstbaumschulen und
+Forstgärten unterstützen oder beiziehen.
+3
+Es bezeichnet die Genreservate sowie die Samenerntebestände.
+§ 41
+Forstlicher Pflanzenschutzdienst (Artikel 26 Absatz 3 WaG)
+1
+Das Forstamt nimmt die Aufgaben des forstlichen Pflanzenschutzdienstes
+wahr.
 
+11 Ausbildung (§§ 24 und 25 kWaG)
+§ 42 *
+Grundsatz
+1
+Das Forstamt ist zuständig für die Koordination der forstfachlichen Aus-, Fortund Weiterbildung des Forstpersonals sowie der Waldarbeiterinnen und Waldarbeiter.
+2
+Es arbeitet mit den Organisationen der Arbeitswelt Wald im Kanton Basel-Landschaft zusammen.
 § 43
 Försterinnen und Förster
 1
@@ -690,20 +611,18 @@ Es kann Fortbildungskurse für Försterinnen und Förster als obligatorisch erkl
 Forstwartinnen und Forstwarte
 1
 Das Amt für Berufsbildung und Berufsberatung
-a. organisiert die Schule, den Unterricht und die Prüfungen für die ForstwartAusbildung;
-b.2 vollzieht Bundesrecht hinsichtlich der beruflichen Grundbildung.
+a.
+organisiert die Schule, den Unterricht und die Prüfungen für die ForstwartAusbildung;
+*
+b.
+vollzieht Bundesrecht hinsichtlich der beruflichen Grundbildung.
 2
-
 Das Forstamt beantragt der kantonalen Prüfungskommission die Expertinnen
-und Experten der Lehrabschlussprüfung zur W ahl und sieht hiebei eine Vertreterin oder einen Vertreter des Forstamtes vor.
+und Experten der Lehrabschlussprüfung zur Wahl und sieht hiebei eine Vertreterin oder einen Vertreter des Forstamtes vor.
 
-1
-2
+* Änderungstabellen am Schluss des Erlasses
 
-Fassung vom 20. Januar 2009 (GS 36.913), in Kraft seit 1. Februar 2009.
-Fassung vom 20. Januar 2009 (GS 36.913), in Kraft seit 1. Februar 2009.
-
-87 - 1.9.2011
+GS 33.0505
 
 12
 
@@ -711,343 +630,355 @@ Fassung vom 20. Januar 2009 (GS 36.913), in Kraft seit 1. Februar 2009.
 
 § 45
 Lehrlingskommission für Forstwartinnen und Forstwarte
+1
 Der Regierungsrat wählt eine Lehrlingskommission für Forstwartinnen und
 Forstwarte.
 2
 Die Kommission besteht aus mindestens 5 Mitgliedern. Ein Mitglied ist der
-Chefexperte oder die Chefexpertin, und je ein Mitglied gehört dem Forstamt, der
-Berufsschule sowie dem Amt für Berufsbildung und Berufsberatung an. Die
+Chefexperte oder die Chefexpertin, und je ein Mitglied gehört dem Forstamt,
+der Berufsschule sowie dem Amt für Berufsbildung und Berufsberatung an. Die
 übrigen Mitglieder sind Branchenvertreter oder Branchenvertreterinnen der
-W aldwirtschaft.1
+Waldwirtschaft. *
 3
 Die Kommission
-a. prüft zuhanden des Amts für Berufsbildung und Berufsberatung die Eignung
-der Lehrbetriebe und des Lehrpersonals;
-b. ...2
-c. führt die Aufsicht über die Einführungskurse, wenn diese von Dritten durchgeführt werden;
-d. führt selbständig Einführungskurse durch;
-e. führt fachspezifische Fortbildungskurse für Lehrmeisterinnen und Lehrmeister durch;
-f. informiert interessierte Personen über den Forstwartberuf.
-
+a.
+prüft zuhanden des Amts für Berufsbildung und Berufsberatung die Eignung der Lehrbetriebe und des Lehrpersonals;
+*
+b.
+...
+c.
+führt die Aufsicht über die Einführungskurse, wenn diese von Dritten
+durchgeführt werden;
+d.
+führt selbständig Einführungskurse durch;
+e.
+führt fachspezifische Fortbildungskurse für Lehrmeisterinnen und Lehrmeister durch;
+f.
+informiert interessierte Personen über den Forstwartberuf.
+§ 46 *
+Forstarbeiterinnen und Forstarbeiter
 1
+Forstarbeiterin oder Forstarbeiter ist, wer eine zweijährige Attest-Lehre mit
+forstlichen Ausbildungsinhalten abgeschlossen hat.
+§ 47 *
+Waldarbeiterinnen und Waldarbeiter (§ 25 kWaG)
+1
+Die Kurse für Waldarbeiterinnen und Waldarbeiter vermitteln Kenntnisse über
+die Grundregeln der Holzhauerei (Holzernte und Holzbringung).
+2
+Das Schwergewicht ist auf Unfallverhütung, Erste Hilfe und Gesundheitsvorsorge sowie auf waldschonende Arbeitsausführung zu legen.
+§ 47a *
+
+Nachweis von Ausbildung oder Erfahrung (§ 25 Absatz 2
+kWaG)
+1
+Die fachliche Ausbildung der im Arbeits- oder Auftragsverhältnis stehenden
+Waldarbeiterinnen und Waldarbeiter umfasst zumindest:
+a.
+einen Lehrgang mit kumulativ mindestens folgenden Elementen:
+forstliches Ausbildungs-Modul E 28 (5 Tage Holzernte mit Kompetenznachweis), forstliches Ausbildungs-Modul E 30 (4 Tage Holzbringung mit Kompetenznachweis), forstliches Ausbildungs-Modul E 8
+(2 Tage Nothilfe mit Kompetenznachweis);
+b.
+oder einen gleichwertigen schweizerischen oder ausländische Lehrgang.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
 
 13
 
 570.11
 
-b. oder einen gleichwertigen schweizerischen oder ausländische Lehrgang.
 2
+
 Eine der fachlichen Ausbildung gleichwertige praktische Erfahrung umfasst
 kumulativ:
-a. mindestens 12 Monate Tätigkeit in der Holzhauerei während der letzten 6
+a.
+mindestens 12 Monate Tätigkeit in der Holzhauerei während der letzten 6
 Jahre,
-b. einen gültigen Nothelferausweis.
+b.
+einen gültigen Nothelferausweis.
 3
-
 Sämtliche Nachweise verfallen, wenn während 6 Jahren keine Holzhauereiarbeiten ausgeführt werden.
 § 48
-Praktikantinnen und Praktikanten (§ 24 Absatz 1 kW aG)
-Das Forstamt bietet Praktikantenplätze für angehende Forstingenieurinnen und
-Forstingenieure sowie für angehende Försterinnen und Förster an.
+Praktikantinnen und Praktikanten (§ 24 Absatz 1 kWaG)
+1
+Das Forstamt bietet Praktikantenplätze für angehende Forstingenieurinnen
+und Forstingenieure sowie für angehende Försterinnen und Förster an.
 
-N.
-
-Beiträge
-
+12 Beiträge
 § 49
-Kantonsbeiträge (§§ 26 und 27 kW aG)
-Kantonsbeiträge werden nur ausgerichtet, wenn die Voraussetzungen von
-Artikel 38 W aV und die Voraussetzungen des kantonalen Rechtes erfüllt sind.1
+Kantonsbeiträge (§§ 26 und 27 kWaG)
+1
+Kantonsbeiträge werden nur ausgerichtet, wenn die Voraussetzungen von Artikel 38 WaV und die Voraussetzungen des kantonalen Rechtes erfüllt sind. *
 2
 Beitragsgesuche sind dem Forstamt einzureichen. Es erlässt die Beitragsverfügungen.
-
-1
-
-§ 463
-Forstarbeiterinnen und Forstarbeiter
-Forstarbeiterin oder Forstarbeiter ist, wer eine zweijährige Attest-Lehre mit
-forstlichen Ausbildungsinhalten abgeschlossen hat.
-§ 47 4
-Waldarbeiterinnen und Waldarbeiter (§ 25 kW aG)
-1
-Die Kurse für W aldarbeiterinnen und W aldarbeiter vermitteln Kenntnisse über
-die Grundregeln der Holzhauerei (Holzernte und Holzbringung).
-2
-Das Schwergewicht ist auf Unfallverhütung, Erste Hilfe und Gesundheitsvorsorge sowie auf waldschonende Arbeitsausführung zu legen.
-5
-
-§ 47a
-Nachweis von Ausbildung oder Erfahrung (§ 25 Absatz 2 kW aG)
-Die fachliche Ausbildung der im Arbeits- oder Auftragsverhältnis stehenden
-W aldarbeiterinnen und W aldarbeiter umfasst zumindest:
-a. einen Lehrgang mit kumulativ mindestens folgenden Elementen:
-forstliches Ausbildungs-Modul E 28 (5 Tage Holzernte mit Kompetenznachweis), forstliches Ausbildungs-Modul E 30 (4 Tage Holzbringung mit Kompetenznachweis), forstliches Ausbildungs-Modul E 8 (2 Tage Nothilfe mit Kompetenznachweis);
-
-1
-
-1
-2
-3
-4
-5
-
-Fassung vom 20. Januar 2009 (GS 36.913), in Kraft seit 1. Februar 2009.
-Aufgehoben am 20. Januar 2009 (GS 36.913), mit Wirkung ab 1. Februar 2009.
-Fassung vom 20. Januar 2009 (GS 36.913), in Kraft seit 1. Februar 2009.
-Fassung vom 20. Januar 2009 (GS 36.913), in Kraft seit 1. Februar 2009.
-Ergänzung vom 20. Januar 2009 (GS 36.913), in Kraft seit 1. Februar 2009.
-
 § 50
 Beitragsplanung
+1
 Das Forstamt führt eine mittelfristige Planung über die Beiträge, die voraussichtlich nachgesucht werden, sowie über die Kredite, die dazu dem Landrat zu
 beantragen sind. Es bringt dem Regierungsrat die Planung jährlich zur Kenntnis.
 § 51
 
-Vergütungen des Kantons an die Revierverbände (§ 28 Absatz 2
-kW aG)
+Vergütungen des Kantons an die Revierverbände (§ 28 Absatz 2 kWaG)
 1
 Die Vergütungen des Kantons an die Revierverbände für die Ausübung der
-Forstaufsicht im Forstrevier sowie für die Erteilung der Holzschlagbewilligungen
-für die nicht-betriebsplanpflichtigen W aldeigentümerinnen und W aldeigentümer
-und deren Beratung erfolgen jährlich und pauschal.
+Forstaufsicht im Forstrevier sowie für die Erteilung der Holzschlagbewilligungen für die nicht-betriebsplanpflichtigen Waldeigentümerinnen und Waldeigentümer und deren Beratung erfolgen jährlich und pauschal.
 2
-Die übrigen Vergütungen des Kantons an die Revierverbände erfolgen jährlich
-und nach den aufgewändeten Selbstkosten.
-§ 52
+Die übrigen Vergütungen des Kantons an die Revierverbände erfolgen jährlich und nach den aufgewändeten Selbstkosten.
 
-Pauschale für die Forstaufsicht (§ 28 Absatz 2 Buchstabe a
-kW aG)
-1
-Durch die Pauschale für die Forstaufsicht im Forstrevier sind abgegolten:
+* Änderungstabellen am Schluss des Erlasses
 
-1
-
-Fassung vom 20. Januar 2009 (GS 36.913), in Kraft seit 1. Februar 2009.
-
-87 - 1.9.2011
+GS 33.0505
 
 14
 
 570.11
 
-15
+§ 52
 
-a.
-
-die Sicherstellung einer nachhaltigen und naturnahen W aldbewirtschaftung
-sowie die Umsetzung der in der forstlichen Planung festgehaltenen Ziele und
-Massnahmen;
-die Aufsicht, Koordination und Beratung in den Bereichen Rodung, W aldfeststellung, Bauwesen, Forstschutz, nachteilige Nutzungen, allgemeine Forstpolizei und Strafverfolgung;
-die Beratung der W aldeigentümerinnen und W aldeigentümer sowie die vom
-Forstamt angeordnete Information der Öffentlichkeit;
-die fachliche Instruktion durch das Forstamt;
-die Berichterstattung an den Kanton.
-
-O.
-
-b.
-
-c.
-d.
-e.
-2
-
-Die Pauschale für die Forstaufsicht im Forstrevier wird wie folgt berechnet:
-a. 5.50 Fr. pro ha W aldfläche;
-b. 2.50 Fr. pro Silve Hiebsatz, jedoch höchstens 5 Silven pro ha W aldfläche;
-c. 0.50 Fr. pro Einwohnerin oder Einwohner, jedoch mindestens 2'000 Fr. oder
-höchstens 6'000 Fr.
-
-570.11
-Hoheitliche Forstorganisation
-
-§ 561
-
-Forstreviere und Forstkreise (§§ 31 Absatz 2 und 32 Absatz 1
-kW aG)
+Pauschale für die Forstaufsicht (§ 28 Absatz 2 Buchstabe a
+kWaG)
 1
-Der Forstkreis 1 (Birs) umfasst die wie folgt gebildeten Forstreviere:
-a. Einwohnergemeinden Aesch, Duggingen, Grellingen, Pfeffingen, Reinach und
-Therwil;
-b. Einwohnergemeinden Allschwil, Biel-Benken, Binningen, Bottmingen, Oberwil
-und Schönenbuch;
-c. Einwohnergemeinden Arlesheim und Münchenstein;
-d. Einwohnergemeinde Birsfelden und der Hardwald in der Einwohnergemeinde
-Muttenz;
-e. Einwohnergemeinden Blauen, Brislach, Nenzlingen und Zwingen;
-f. Einwohnergemeinden Frenkendorf, Muttenz (ohne den Hardwald) und Pratteln;
-g. Einwohnergemeinde Ettingen.
+Durch die Pauschale für die Forstaufsicht im Forstrevier sind abgegolten:
+a.
+die Sicherstellung einer nachhaltigen und naturnahen Waldbewirtschaftung sowie die Umsetzung der in der forstlichen Planung festgehaltenen
+Ziele und Massnahmen;
+b.
+die Aufsicht, Koordination und Beratung in den Bereichen Rodung, Waldfeststellung, Bauwesen, Forstschutz, nachteilige Nutzungen, allgemeine
+Forstpolizei und Strafverfolgung;
+c.
+die Beratung der Waldeigentümerinnen und Waldeigentümer sowie die
+vom Forstamt angeordnete Information der Öffentlichkeit;
+d.
+die fachliche Instruktion durch das Forstamt;
+e.
+die Berichterstattung an den Kanton.
 2
+Die Pauschale für die Forstaufsicht im Forstrevier wird wie folgt berechnet: *
+a.
+6.15 Fr. pro ha Waldfläche;
+b.
+2.80 Fr. pro Silve Hiebsatz, jedoch höchstens 5 Silven pro ha Waldfläche;
+c.
+0.55 Fr. pro Einwohnerin oder Einwohner, jedoch mindestens 2'200 Fr.
+oder höchstens 6'600 Fr.
+§ 53 *
 
-§ 53
-
-Pauschale für die Holzschlagbewilligungen (§ 28 Absatz 2
-Buchstabe b kW aG)
-Die Pauschale für die Erteilung der Holzschlagbewilligungen für die nicht-betriebsplanpflichtigen W aldeigentümerinnen und W aldeigentümer sowie deren
+Pauschale für die Holzschlagbewilligungen (§ 28 Absatz 2 Buchstabe b kWaG)
+1
+Die Pauschale für die Erteilung der Holzschlagbewilligungen für die nichtbetriebsplanpflichtigen Waldeigentümerinnen und Waldeigentümer sowie deren
 Beratung wird wie folgt berechnet:
-a. 7 Fr. pro nicht-betriebsplanpflichter Waldeigentümerin oder Waldeigentümer,
-b. 7 Fr. pro ha W aldfläche der nicht-betriebsplanpflichtigen W aldeigentümerinnen und W aldeigentümer.
-
+a.
+7.85 Fr. pro nicht-betriebsplanpflichter Waldeigentümerin oder Waldeigentümer;
+b.
+7.85 Fr. pro ha Waldfläche der nicht-betriebsplanpflichtigen Waldeigentümerinnen und Waldeigentümer.
 § 54
-Beiträge der Einwohnergemeinden (§ 29 kW aG)
-Bis zum Vorliegen der W aldentwicklungspläne leisten die Einwohnergemeinden
-den W aldeigentümerinnen und W aldeigentümern auf den bestehenden Grundlagen Beiträge für deren Leistungen für die Allgemeinheit.
-
+Beiträge der Einwohnergemeinden (§ 29 kWaG)
+1
+Bis zum Vorliegen der Waldentwicklungspläne leisten die Einwohnergemeinden den Waldeigentümerinnen und Waldeigentümern auf den bestehenden
+Grundlagen Beiträge für deren Leistungen für die Allgemeinheit.
 § 55
 
 Vergütungen der Einwohnergemeinden an den Revierverband
-(§ 30 kW aG)
+(§ 30 kWaG)
+1
 Die Vergütungen der Einwohnergemeinden an den Revierverband erfolgen
 jährlich und nach den aufgewändeten Selbstkosten.
 
-Der Forstkreis 2 (Ergolz) umfasst die wie folgt gebildeten Forstreviere:
-a. Einwohnergemeinden Anwil, Hemmiken, Oltingen, Ormalingen, Rothenfluh
-und W enslingen;
-b. Einwohnergemeinden Arisdorf, Augst, Füllinsdorf, Giebenach und Hersberg;
-c. Einwohnergemeinden Böckten, Itingen, Nusshof, Sissach, Thürnen, Wintersingen und Zunzgen;
-d. Einwohnergemeinden Buckten, Diepflingen, Häfelfingen, Läufelfingen, Rümlingen, Rünenberg und W ittinsburg
-e. Einwohnergemeinden Buus, Gelterkinden, Kilchberg, Maisprach, Rickenbach,
-Tecknau und Zeglingen.;
-f. Einwohnergemeinden Lausen und Liestal.
-3
+* Änderungstabellen am Schluss des Erlasses
 
-Der Forstkreis 3 (Jura) umfasst die wie folgt gebildeten Forstreviere:
-a. Einwohnergemeinden Arboldswil, Lampenberg, Liedertswil, Niederdorf,
-Oberdorf und Titterten;
-b. Einwohnergemeinden Bennwil, Hölstein und Ramlinsburg;
-c. Einwohnergemeinden Bretzwil, Lauwil und Reigoldswil;
-d. Einwohnergemeinden Bubendorf, Lupsingen, Seltisberg und Ziefen;
-e. Einwohnergemeinden Burg im Leimental, Dittingen und Röschenz;
-f. Einwohnergemeinden Diegten, Eptingen, Känerkinden und Tenniken;
-g. Einwohnergemeinden Langenbruck und W aldenburg;
-h. Einwohnergemeinden Laufen und Wahlen;
-i. Einwohnergemeinden Liesberg und Roggenburg.
+GS 33.0505
 
+15
+
+570.11
+
+13 Hoheitliche Forstorganisation
+§ 56 *
+
+Forstreviere und Forstkreise (§§ 31 Absatz 2 und 32 Absatz 1
+kWaG)
 1
+Der Forstkreis 1 (Birs) umfasst die wie folgt gebildeten Forstreviere:
+a.
+Einwohnergemeinden Aesch, Duggingen, Grellingen, Pfeffingen, Reinach
+und Therwil;
+b.
+Einwohnergemeinden Allschwil, Biel-Benken, Binningen, Bottmingen,
+Oberwil und Schönenbuch;
+c.
+Einwohnergemeinden Arlesheim und Münchenstein;
+d.
+Einwohnergemeinde Birsfelden und der Hardwald in der Einwohnergemeinde Muttenz;
+e.
+Einwohnergemeinden Blauen, Brislach, Nenzlingen und Zwingen;
+f.
+Einwohnergemeinden Frenkendorf, Muttenz (ohne den Hardwald) und
+Pratteln;
+g.
+Einwohnergemeinde Ettingen.
+2
+Der Forstkreis 2 (Ergolz) umfasst die wie folgt gebildeten Forstreviere:
+a.
+Einwohnergemeinden Anwil, Hemmiken, Oltingen, Ormalingen, Rothenfluh und Wenslingen;
+b.
+Einwohnergemeinden Arisdorf, Augst, Füllinsdorf, Giebenach und Hersberg;
+c.
+Einwohnergemeinden Böckten, Itingen, Nusshof, Sissach, Thürnen, Wintersingen und Zunzgen;
+d.
+Einwohnergemeinden Buckten, Diepflingen, Häfelfingen, Läufelfingen,
+Rümlingen, Rünenberg und Wittinsburg
+e.
+Einwohnergemeinden Buus, Gelterkinden, Kilchberg, Maisprach, Rickenbach, Tecknau und Zeglingen.;
+f.
+Einwohnergemeinden Lausen und Liestal.
+3
+Der Forstkreis 3 (Jura) umfasst die wie folgt gebildeten Forstreviere:
+a.
+Einwohnergemeinden Arboldswil, Lampenberg, Liedertswil, Niederdorf,
+Oberdorf und Titterten;
+b.
+Einwohnergemeinden Bennwil, Hölstein und Ramlinsburg;
+c.
+Einwohnergemeinden Bretzwil, Lauwil und Reigoldswil;
+d.
+Einwohnergemeinden Bubendorf, Lupsingen, Seltisberg und Ziefen;
+e.
+Einwohnergemeinden Burg im Leimental, Dittingen und Röschenz;
+f.
+Einwohnergemeinden Diegten, Eptingen, Känerkinden und Tenniken;
+g.
+Einwohnergemeinden Langenbruck und Waldenburg;
+h.
+Einwohnergemeinden Laufen und Wahlen;
+i.
+Einwohnergemeinden Liesberg und Roggenburg.
+* Änderungstabellen am Schluss des Erlasses
 
-Fassung vom 20. Januar 2009 (GS 36.913), in Kraft seit 1. Februar 2009.
-
-87 - 1.9.2011
+GS 33.0505
 
 16
 
 570.11
 
+§ 57 *
+Gebühren (§ 24 Absatz 2 VwVG)
+1
+Der Kanton erhebt folgende Gebühren:
+a.
+für einen Rodungsentscheid 1'000 bis 5'000 Fr.,
+b.
+für einen Waldfeststellungsentscheid gestützt auf Art 10 Abs. 1 WaG 5'00
+bis 2'000 Fr.,
+c.
+für eine Einzäunungsbewilligung 100 bis 500 Fr.,
+d.
+für eine Veranstaltungsbewilligung 100 bis 1'000 Fr.,
+e.
+für die Bewilligung einer nachteiligen Nutzung 500 bis 2'000 Fr.,
+f.
+für eine Bewilligung zur Verwendung umweltgefährdender Stoffe im Wald
+oder für eine Bewilligung zur Gewinnung von forstlichem Vermehrungsgut
+100 Fr.,
+g.
+für eine Kahlschlagbewilligung 100 bis 1'000 Fr.,
+h.
+für eine Bewilligung zur Teilung von Wald oder Veräusserung von Wald
+im öffentlichen Eigentum von Wald 100 bis 1'000 Fr.,
+i.
+für das Ausstellen eines Pflanzenschutzzeugnisses 100 Fr im Einzelfall,
+300 Fr. für die periodische Kontrolle als Voraussetzung für das
+administrative Ausstellen von Pflanzenschutzzeugnissen,
+j.
+für Einspracheentscheide im Zusammenhang mit Rodungsverfahren,
+Waldfeststellungsverfahren im Einzelfall oder im Rahmen von Nutzungsplanverfahren und Bewilligungen zur Durchführung von Veranstaltungen
+im Wald 100 bis 2'000 Fr.
+
+14 Betriebliche Forstorganisation
+§ 58
+Revierverbandsvertrag (§ 34 Absätze 1 und 2 kWaG)
+1
+Der Revierverband hat durch den Verbandsvertrag eine gemeinsame und effiziente Bewirtschaftung anzustreben.
+2
+Der Verbandsvertrag hat im Minimum zu enthalten:
+a.
+die Gesamtwaldfläche der Einwohnergemeinden und der Verbandsmitglieder im Forstrevier,
+b.
+die dem Revierverband im Zeitpunkt der Gründung zu Eigentum übertragenen Mobilien und Immobilien und deren Bewertung,
+c.
+die dem Revierverband zu übertragenden forstlichen Arbeiten und deren
+Abgeltung,
+d.
+die Verteilung der übrigen Kosten sowie die Verteilung von Gewinn oder
+Verlust,
+e.
+die Zusammensetzung, die Organisation, die Aufgaben, die Zuständigkeiten und das Stimmrecht in der Revierkommission,
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
 17
 
 570.11
 
-§ 571
-Gebühren (§ 24 Absatz 2 VwVG)
-Der Kanton erhebt folgende Gebühren:
-a. für einen Rodungsentscheid 1'000 bis 5'000 Fr.,
-b. für einen W aldfeststellungsentscheid gestützt auf Art 10 Abs. 1 W aG 5'00 bis
-2'000 Fr.,
-c. für eine Einzäunungsbewilligung 100 bis 500 Fr.,
-d. für eine Veranstaltungsbewilligung 100 bis 1'000 Fr.,
-e. für die Bewilligung einer nachteiligen Nutzung 500 bis 2'000 Fr.,
-f. für eine Bewilligung zur Verwendung umweltgefährdender Stoffe im W ald
-oder für eine Bewilligung zur Gewinnung von forstlichem Vermehrungsgut
-100 Fr.,
-g. für eine Kahlschlagbewilligung 100 bis 1'000 Fr.,
-h. für eine Bewilligung zur Teilung von W ald oder Veräusserung von W ald im
-öffentlichen Eigentum von W ald 100 bis 1'000 Fr.,
-i.
-für das Ausstellen eines Pflanzenschutzzeugnisses 100 Fr im Einzelfall,
-300 Fr. für die periodische Kontrolle als Voraussetzung für das administrative
-Ausstellen von Pflanzenschutzzeugnissen,
-j.
-für Einspracheentscheide im Zusammenhang mit Rodungsverfahren, W aldfeststellungsverfahren im Einzelfall oder im Rahmen von Nutzungsplanverfahren und Bewilligungen zur Durchführung von Veranstaltungen im W ald
-100 bis 2'000 Fr.
-
 f.
 
-die W ahlbehörde und das Dienstrecht der Revierförsterin oder des Revierförsters und des Forstpersonals,
-die Rechnungsführung und die Rechnungsprüfung im Revierverband.
-
-P.
-
-Betriebliche Forstorganisation
-
-§ 58
-Revierverbandsvertrag (§ 34 Absätze 1 und 2 kW aG)
-1
-Der Revierverband hat durch den Verbandsvertrag eine gemeinsame und
-effiziente Bewirtschaftung anzustreben.
-2
-Der Verbandsvertrag hat im Minimum zu enthalten:
-a. die Gesamtwaldfläche der Einwohnergemeinden und der Verbandsmitglieder
-im Forstrevier,
-b. die dem Revierverband im Zeitpunkt der Gründung zu Eigentum übertragenen Mobilien und Immobilien und deren Bewertung,
-c. die dem Revierverband zu übertragenden forstlichen Arbeiten und deren
-Abgeltung,
-d. die Verteilung der übrigen Kosten sowie die Verteilung von Gewinn oder
-Verlust,
-e. die Zusammensetzung, die Organisation, die Aufgaben, die Zuständigkeiten
-und das Stimmrecht in der Revierkommission,
-
-1
-
-Fassung vom 21. Dezember 2004 (GS 35.429), in Kraft seit 1. Januar 2005.
-
+die Wahlbehörde und das Dienstrecht der Revierförsterin oder des Revierförsters und des Forstpersonals,
 g.
+die Rechnungsführung und die Rechnungsprüfung im Revierverband.
 3
-
 Der Verbandsvertrag und seine Änderungen bedürfen der Zustimmung aller
 Verbandsmitglieder sowie der Genehmigung der Direktion.
 § 59
-Staatswälder ohne Revierverbandspflicht (§ 34 Absatz 1 kW aG)
-Für die Staatswälder W ildenstein und Arxhof besteht keine Revierverbandspflicht.
+
+Staatswälder ohne Revierverbandspflicht (§ 34 Absatz 1
+kWaG)
+1
+Für die Staatswälder Wildenstein und Arxhof besteht keine Revierverbandspflicht.
 § 60
 
 Bildung der Revierkommission (§ 34 Absatz 3 Buchstabe a
-kW aG)
+kWaG)
 1
 Die Vertreterinnen und Vertreter der im Revierverband beteiligten Körperschaften bilden die Revierkommission.
 2
 Die Vertreterinnen und Vertreter der kommunalen Körperschaften werden von
 diesen nach deren Recht bestimmt. Mindestens je eine Vertreterin oder ein
-Vertreter müssen deren Exekutiven angehören. Die Vertreterinnen und Vertreter
-des Kantons werden von der Direktion bestimmt.
+Vertreter müssen deren Exekutiven angehören. Die Vertreterinnen und Vertreter des Kantons werden von der Direktion bestimmt.
 § 61
 Aufgaben der Revierkommission
 1
 Die Revierkommission regelt und organisiert den gesamten Revierforstbetrieb.
 2
-Für die Sitzungen der Revierkommission gelten die Bestimmungen des Gemeindegesetzes 1 .
+Für die Sitzungen der Revierkommission gelten die Bestimmungen des
+Gemeindegesetzes1).
 3
 Die Revierförsterin oder der Revierförster nimmt von Amtes wegen an den
 Sitzungen der Revierkommission teil. Die Kreisforstingenieurin oder der Kreisforstingenieur ist zur Sitzungsteilnahme berechtigt. Sie haben beratende Stimme.
 § 62
-Rechnungsführung (§ 34 Absatz 3 Buchstabe b kW aG)
+Rechnungsführung (§ 34 Absatz 3 Buchstabe b kWaG)
+1
 Die Rechnungsführung des Revierverbandes hat mittels einer Betriebsbuchhaltung nach kaufmännischen Grundsätzen zu erfolgen.
 2
 Der Revierverband reicht dem Forstamt die Betriebsabrechnung zur Kenntnisnahme ein.
 
-1
+1) SGS 180, GS 24.293
 
-Q.
+* Änderungstabellen am Schluss des Erlasses
 
-Revierförsterin, Revierförster
+GS 33.0505
 
-§ 63
-Genehmigung (§ 35 Absatz 2 kW aG)
-Die Direktion ist zuständig für die Genehmigung der Bestimmung der Revierförsterin oder des Revierförsters.
-
-1
-
-GS 24.293, SGS 180
-
-87 - 1.9.2011
+570.11
 
 18
+15 Revierförsterin, Revierförster
 
-570.11
-
-19
-
-570.11
-
+§ 63
+Genehmigung (§ 35 Absatz 2 kWaG)
+1
+Die Direktion ist zuständig für die Genehmigung der Bestimmung der Revier försterin oder des Revierförsters.
 § 64
 Berichterstattungspflicht
 1
@@ -1057,109 +988,542 @@ jährlich Bericht über die erfolgten Tätigkeiten zugunsten der Einwohnergemein
 Sie bzw. er erstattet der Kreisforstingenieurin oder dem Kreisforstingenieur
 jährlich Bericht über die ausgeübte Forstaufsicht im Forstrevier.
 
-e.
-
-die Regierungsratsverordnung vom 21. März 1978 1 über die Erstellung von
-Forsthütten auf W aldareal,
-die Verordnung vom 5. Juli 1988 2 über die Forsteinrichtung (Forstliche Planung),
-die Verordnung vom 8. März 1994 3 über das Verfahren zur Abgrenzung von
-W ald und Bauzonen,
-die Verordnung vom 12. April 1994 4 über die Bewilligung zur Verwendung
-umweltgefährdender Stoffe im W ald,
-die Verordnung vom 30. April 1996 5 über die Forstrevierbildung im Forstkreis
-2 (Sissach),
-die Verordnung vom 2. Juli 19966 über die Bewilligungen für das Bauen im
-W ald.
-
-f.
-g.
-i.
-
-R.
-
-Schlussbestimmungen
-
+16 Schlussbestimmungen
 § 65
-Beschwerderecht des Kantons (Artikel 46 Absatz 3 W aG)
-Die Direktion ist zuständig für die Ausübung des Beschwerderechts des Kantons.
+Beschwerderecht des Kantons (Artikel 46 Absatz 3 WaG)
+1
+Die Direktion ist zuständig für die Ausübung des Beschwerderechts des
+Kantons.
 § 66
 Änderung der Genehmigungsverordnung
-Die Verordnung vom 17. Februar 19871 über die Genehmigung der Gemeindereglemente wird wie folgt geändert: ...2
+1
+Die Verordnung vom 17. Februar 1987 1) über die Genehmigung der Gemeindereglemente wird wie folgt geändert: ...2)
 § 67
 Änderung der Jagdverordnung
-Die Jagdverordnung vom 30. März 1993 3 wird wie folgt geändert: ...4
+1
+Die Jagdverordnung vom 30. März 19933) wird wie folgt geändert: ...4)
 § 68
 
 Änderung der Verordnung über Förderungsbeiträge nach dem
 Energiegesetz
-Die Verordnung vom 28. März 1995 5 über die Förderungsbeiträge nach dem
-Energiegesetz wird wie folgt geändert: ...6
-§ 69
-Aufhebung bisherigen Rechts
-Es werden aufgehoben:
-a. die Dienstinstruktion vom 6. Mai 1916 7 für das Kantonsforstamt,
-b. der Regierungsratsbeschluss vom 6. Mai 1947 8 betreffend Erklärung sämtlicher W aldungen des Kantons Basel-Landschaft als Schutzwald,
-c. der Regierungsratsbeschluss vom 3. Februar 1950 9 betreffend Anlegung
-eines Forstreservefonds durch die Bürgergemeinden,
-d. der Regierungsratsbeschluss vom 30. Juni 1959 10 betreffend Rodung von
-W ald,
-1 GS 29.397, SGS 140.25
-2 GS 33.520
-3 GS 31.211, SGS 520.11
-4 GS 33.521
-5 GS 32.161, SGS 490.10
-6 GS 33.521
-7 GS 16.317, SGS 143.23
-8 GS 19.548, SGS 571.13
-9 GS 20.116, SGS 573.11
-10 GS 21.513, SGS 571.14
+1
+Die Verordnung vom 28. März 19955) über die Förderungsbeiträge nach dem
+Energiegesetz wird wie folgt geändert: ...6)
 
-h.
-i.
+1)
+2)
+3)
+4)
+5)
+6)
+
+GS 29.397, SGS 140.25
+GS 33.520
+GS 31.211, SGS 520.11
+GS 33.521
+GS 32.161, SGS 490.10
+GS 33.521
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+570.11
+
+19
+§ 69
+
+Aufhebung bisherigen Rechts
 
 § 70
 Übergangsrecht
 1
-Solange kein rechtskräftiger Betriebsplan besteht, gelten die bisherigen W aldwirtschaftspläne.7
+Solange kein rechtskräftiger Betriebsplan besteht, gelten die bisherigen Waldwirtschaftspläne.1)
 2
-Innerhalb von zwei Jahren nach Erlass des W aldentwicklungsplanes ist der
-Betriebsplan dem Forstamt zur Genehmigung einzureichen.8
+Innerhalb von 2 Jahren nach Erlass des Waldentwicklungsplanes ist der
+Betriebsplan dem Forstamt zur Genehmigung einzureichen.2)
 3
-Solange die Revierverbände nicht gebildet sind, werden die Pauschalen für die
-Forstaufsicht gemäss § 52, die Pauschalen für die Holzschlagbewilligungen
+Solange die Revierverbände nicht gebildet sind, werden die Pauschalen für
+die Forstaufsicht gemäss § 52, die Pauschalen für die Holzschlagbewilligungen
 gemäss § 53 sowie die Vergütungen der Einwohnergemeinden gemäss § 55
 derjenigen Körperschaft ausgerichtet, die die Revierförsterin oder den Revierförster besoldet.
 § 71
 Inkrafttreten
+1
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
-1
-2
-3
-4
-5
-6
-7
-8
+1) Vom Bund genehmigt am 2. August 2000.
+2) Vom Bund genehmigt am 2. August 2000.
 
-GS 26.726, SGS 574.11
-GS 29.646, SGS 571.11
-GS 31.600, SGS 400.51
-GS 31.622, SGS 780.12
-GS 32.449, SGS 572.11
-GS 32.500, SGS 400.14
-Vom Bund genehmigt am 2. August 2000.
-Vom Bund genehmigt am 2. August 2000.
+* Änderungstabellen am Schluss des Erlasses
 
-87 - 1.9.2011
+GS 33.0505
+
+570.11
 
 20
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+22.12.1998
+
+01.01.1999
+
+Erlass
+
+Erstfassung
+
+GS 33.0505
+
+21.12.2004
+
+01.01.2005
+
+§7
+
+totalrevidiert
+
+GS 35.429
+
+21.12.2004
+
+01.01.2005
+
+§ 25 Abs. 1, lit. e.
+
+geändert
+
+GS 35.429
+
+21.12.2004
+
+01.01.2005
+
+§ 57
+
+totalrevidiert
+
+GS 35.429
+
+20.01.2009
+
+01.02.2009
+
+§1
+
+totalrevidiert
+
+GS 36.913
+
+20.01.2009
+
+01.02.2009
+
+§ 15 Abs. 2 bis
+
+eingefügt
+
+GS 36.913
+
+20.01.2009
+
+01.02.2009
+
+§ 22
+
+Titel geändert
+
+GS 36.913
+
+20.01.2009
+
+01.02.2009
+
+§ 23
+
+totalrevidiert
+
+GS 36.913
+
+20.01.2009
+
+01.02.2009
+
+§ 25
+
+Titel geändert
+
+GS 36.913
+
+20.01.2009
+
+01.02.2009
+
+§ 42
+
+totalrevidiert
+
+GS 36.913
+
+20.01.2009
+
+01.02.2009
+
+§ 44 Abs. 1, lit. b.
+
+geändert
+
+GS 36.913
+
+20.01.2009
+
+01.02.2009
+
+§ 45 Abs. 2
+
+geändert
+
+GS 36.913
+
+20.01.2009
+
+01.02.2009
+
+§ 45 Abs. 3, lit. b.
+
+aufgehoben
+
+GS 36.913
+
+20.01.2009
+
+01.02.2009
+
+§ 46
+
+totalrevidiert
+
+GS 36.913
+
+20.01.2009
+
+01.02.2009
+
+§ 47
+
+totalrevidiert
+
+GS 36.913
+
+20.01.2009
+
+01.02.2009
+
+§ 47a
+
+eingefügt
+
+GS 36.913
+
+20.01.2009
+
+01.02.2009
+
+§ 49 Abs. 1
+
+geändert
+
+GS 36.913
+
+20.01.2009
+
+01.02.2009
+
+§ 56
+
+totalrevidiert
+
+GS 36.913
+
+27.01.2009
+
+01.02.2009
+
+§ 21
+
+totalrevidiert
+
+GS 36.939
+
+14.02.2012
+
+01.01.2012
+
+§ 52 Abs. 2
+
+geändert
+
+GS 37.834
+
+14.02.2012
+
+01.01.2012
+
+§ 53
+
+totalrevidiert
+
+GS 37.834
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
 
 570.11
 
 21
 
-570.11
+Änderungstabelle - Nach Artikel
+Element
+
+Beschluss
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+Erlass
+
+22.12.1998
+
+01.01.1999
+
+Erstfassung
+
+GS 33.0505
+
+§1
+
+20.01.2009
+
+01.02.2009
+
+totalrevidiert
+
+GS 36.913
+
+§7
+
+21.12.2004
+
+01.01.2005
+
+totalrevidiert
+
+GS 35.429
+
+§ 15 Abs. 2 bis
+
+20.01.2009
+
+01.02.2009
+
+eingefügt
+
+GS 36.913
+
+§ 21
+
+27.01.2009
+
+01.02.2009
+
+totalrevidiert
+
+GS 36.939
+
+§ 22
+
+20.01.2009
+
+01.02.2009
+
+Titel geändert
+
+GS 36.913
+
+§ 23
+
+20.01.2009
+
+01.02.2009
+
+totalrevidiert
+
+GS 36.913
+
+§ 25
+
+20.01.2009
+
+01.02.2009
+
+Titel geändert
+
+GS 36.913
+
+§ 25 Abs. 1, lit. e.
+
+21.12.2004
+
+01.01.2005
+
+geändert
+
+GS 35.429
+
+§ 42
+
+20.01.2009
+
+01.02.2009
+
+totalrevidiert
+
+GS 36.913
+
+§ 44 Abs. 1, lit. b.
+
+20.01.2009
+
+01.02.2009
+
+geändert
+
+GS 36.913
+
+§ 45 Abs. 2
+
+20.01.2009
+
+01.02.2009
+
+geändert
+
+GS 36.913
+
+§ 45 Abs. 3, lit. b.
+
+20.01.2009
+
+01.02.2009
+
+aufgehoben
+
+GS 36.913
+
+§ 46
+
+20.01.2009
+
+01.02.2009
+
+totalrevidiert
+
+GS 36.913
+
+§ 47
+
+20.01.2009
+
+01.02.2009
+
+totalrevidiert
+
+GS 36.913
+
+§ 47a
+
+20.01.2009
+
+01.02.2009
+
+eingefügt
+
+GS 36.913
+
+§ 49 Abs. 1
+
+20.01.2009
+
+01.02.2009
+
+geändert
+
+GS 36.913
+
+§ 52 Abs. 2
+
+14.02.2012
+
+01.01.2012
+
+geändert
+
+GS 37.834
+
+§ 53
+
+14.02.2012
+
+01.01.2012
+
+totalrevidiert
+
+GS 37.834
+
+§ 56
+
+20.01.2009
+
+01.02.2009
+
+totalrevidiert
+
+GS 36.913
+
+§ 57
+
+21.12.2004
+
+01.01.2005
+
+totalrevidiert
+
+GS 35.429
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0505
+
+1
+
+Anhang zu SGS 570.11, Stand 01.09.2012
+
+2
+
+Anhang zu SGS 570.11, Stand 01.09.2012
 
 Anhang: 1
 Richtlinien für die Bem essung der Ausgleichsabgaben bei
@@ -1181,7 +1545,7 @@ Diese Richtlinie:
 erhebliche Vorteil entsteht
 – ermöglicht eine einfache und für alle Betroffenen nachvollziehbare Umsetzung der gesetzlichen Vorgaben von Bund und Kanton.
 – erläutert die Grundsätze für die Bemessung der Ausgleichsabgabe
-Sie dient als verwaltungsinterne W eisung und ist verbindlich für die zuständigen
+Sie dient als verwaltungsinterne Weisung und ist verbindlich für die zuständigen
 kantonalen Fachbehörden. Sie dient der rechtsgleichen Behandlung aller Empfänger von Rodungsbewilligungen.
 2.
 
@@ -1217,7 +1581,7 @@ Mehrwertes.
 Bei der Berechnung des erheblichen Vorteiles kommen folgende Bemessungsverfahren zum Einsatz:
 W ald wird dauernd zu Bau- / Industrie- / Gewerbe-/OeW - / Landwirtschafts-Land:
 – Der erhebliche Vorteil ergibt sich aus den Bodenpreis-Differenzen zwischen
-dem neu entstandenen Bauland / Gewerbeland / etc. und dem Waldbodenwert.
+dem neu entstandenen Bauland / Gewerbeland / etc. und dem W aldbodenwert.
 
 2.2 Mehrwert
 Der Mehrwert ist die Differenz zwischen dem ursprünglichen W ert des W aldbodens und dem neuen W ert des Grundstückes bzw. dem W ert des W aldbodens
@@ -1235,7 +1599,7 @@ für W alderhaltungsmassnahmen zu entrichten.
 
 Kann eine Baute oder Anlage keiner Zone zugeordnet werden, ist der Mehrwert
 auf der Basis des landwirtschaftlichen Bodenpreises zu berechnen.
-Bei den Umlagerungen von Wald zur besseren Ausnutzung von Bauland ist für
+Bei den Umlagerungen von W ald zur besseren Ausnutzung von Bauland ist für
 
 1
 
@@ -1243,13 +1607,13 @@ Bei den Umlagerungen von Wald zur besseren Ausnutzung von Bauland ist für
 
 Ergänzung vom 21. Dezember 2004 (GS 35.429), in Kraft seit 1. Januar 2005.
 
+89 - 1.9.2012
+
 Fassung vom 20. Januar 2009 (GS 36.913), in Kraft seit 1. Februar 2009.
 
-87 - 1.9.2011
+3
 
-22
-
-570.11
+Anhang zu SGS 570.11, Stand 01.09.2012
 
 die Berechnung ein um die verbesserte Ausnutzungsziffer erhöhter Bodenpreis
 einzusetzen.
@@ -1257,3 +1621,5 @@ einzusetzen.
 Vollzug
 Die ermittelte Ausgleichsabgabe wird im Rodungsentscheid der VSD festgehalten. Der Gesuchsteller oder die Gesuchstellerin wird vorgängig auf die Höhe der
 zu erwartenden Ausgleichsabgabe hingewiesen.
+
+89 - 1.9.2012
