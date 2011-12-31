@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "635.6.1"
 title: "Gesetz über die Steuer zum Ausgleich der Verminderung des Kulturlandes"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/28155/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/28159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6003"
 format: "pdf"
 ---
@@ -48,7 +48,6 @@ Steuerpflichtige Geschäfte
 
 die eine Verminderung des Kulturlandes zur Folge hat.
 2 Wurde das Grundstück in den zwei Jahren vor seiner Veräusserung dem
-
 Kulturland entzogen, so wird die Steuer bei der Veräusserung erhoben,
 soweit sie nicht bereits vorher erhoben wurde.
 
@@ -74,14 +73,10 @@ Kiesgruben und Torfmoore, zugunsten eines Dritten wird einer
 Veräusserung gleichgesetzt. Dies gilt auch für die Abtretung solcher
 Rechte, die zugunsten des Eigentümers errichtet wurden.
 Art. 5
-
 Schuldner
-
 1 Die Steuer wird vom Veräusserer geschuldet.
 2 Mehrere Schuldner haften solidarisch für die Bezahlung der Steuer.
-3
-
-Die Erben haften bis zur Höhe ihrer Erbanteile solidarisch für die
+3 Die Erben haften bis zur Höhe ihrer Erbanteile solidarisch für die
 Bezahlung der Steuer.
 Art. 6
 Steuerbefreiung
@@ -102,7 +97,7 @@ steuerpflichtigen Rechtsgeschäfts verwirkt, sofern für das Recht zur
 Strafverfolgung nicht eine längere Frist vorgesehen ist.
 Art. 8
 Berechnungsgrundlage
-Die Steuer wird auf der Grundlage des Veräusserungspreises des
+1 Die Steuer wird auf der Grundlage des Veräusserungspreises des
 Grundstücks berechnet. Wurde kein Preis vereinbart oder entspricht dieser
 offensichtlich nicht dem Verkehrswert des Grundstücks, so wird die Steuer
 auf der Grundlage des Verkehrswerts berechnet.
@@ -110,7 +105,6 @@ auf der Grundlage des Verkehrswerts berechnet.
 so werden die vom Veräusserer bezahlten Detailerschliessungskosten und
 die Baukosten vom Preis bzw. vom Verkehrswert des Grundstücks
 abgezogen.
-1
 
 2
 
@@ -129,25 +123,14 @@ Der Steuersatz beträgt 4 %.
 2. KAPITEL
 Vollzugsbehörden
 Art. 10
-
 Behörden
-
 1 Die Vollzugsbehörden sind:
-
-a)
-b)
-c)
-d)
-
-der Staatsrat;
-die für die Landwirtschaft zuständige Direktion 1) (die Direktion);
-die Grundbuchverwalter;
-der mit dem Inkasso beauftragte Dienst 1).
+a) der Staatsrat;
+b) die für die Landwirtschaft zuständige Direktion 1) (die Direktion);
+c) die Grundbuchverwalter;
+d) der mit dem Inkasso beauftragte Dienst 1).
 1) Heute: kantonaler Finanzdienst.
-
-2
-
-Die Kantonale Steuerverwaltung teilt auf Ersuchen die für die
+2 Die Kantonale Steuerverwaltung teilt auf Ersuchen die für die
 Anwendung dieses Gesetzes erforderlichen Elemente mit. Diese Daten
 können durch ein elektronisches Abrufverfahren zugänglich gemacht
 werden.
@@ -165,13 +148,10 @@ b) Direktion
 
 1 Die Direktion sorgt für den einheitlichen Vollzug dieses Gesetzes.
 2 Sie entscheidet über die in diesem Gesetz vorgesehenen Erlassgesuche
-
 (Art. 31).
-Sie verhängt die in diesem Gesetz für Übertretungen vorgesehenen
+3 Sie verhängt die in diesem Gesetz für Übertretungen vorgesehenen
 Bussen und zeigt die Fälle an, die in die Zuständigkeit des ordentlichen
 Strafrichters fallen.
-
-3
 
 Art. 13
 
@@ -191,23 +171,18 @@ Steuer zum Ausgleich der Verminderung des Kulturlandes – G
 
 Art. 14
 d) Mit dem Inkasso beauftragter Dienst
-Der mit dem Inkasso beauftragte Dienst zieht die Steuern, den
+1 Der mit dem Inkasso beauftragte Dienst zieht die Steuern, den
 Verzugszins und die Busse ein und führt darüber Buch.
 2 Er ist für die Gewährung einer Stundung oder die Bewilligung von
 Ratenzahlungen sowie die Grundbuchanmeldung des gesetzlichen
 Grundpfands zuständig.
-1
-
 3. KAPITEL
 Veranlagung
 Art. 15
-
 Grundlagen
-
 1 Die Veranlagung beruht auf den Belegen, die der Grundbuchanmeldung
-
 beiliegen.
-Sie beruht ausserdem auf den zusätzlichen Auskünften, die der
+2 Sie beruht ausserdem auf den zusätzlichen Auskünften, die der
 Steuerschuldner oder sein Vertreter beim Rechtsgeschäft, die
 Urkundsperson, allfällige andere Parteien des Rechtsgeschäfts sowie die
 betreffende Gemeinde auf Verlangen erteilen müssen. Die Artikel 142, 149,
@@ -215,9 +190,6 @@ betreffende Gemeinde auf Verlangen erteilen müssen. Die Artikel 142, 149,
 Kantonssteuern sind ebenfalls anwendbar.
 3 Wenn nötig unterbreitet die Veranlagungsbehörde den Fall einer
 Schätzungskommission.
-
-2
-
 Art. 16
 
 Form
@@ -363,15 +335,8 @@ Art. 29
 
 Sicherung
 
-1
-
-Die Bezahlung der Steuer wird durch ein nicht im Grundbuch
-eingetragenes gesetzliches Grundpfandrecht gesichert, das allen
-eingetragenen Pfandrechten vorgeht.
-2 Ein gesetzliches Grundpfand im Betrag von über 1000 Franken kann
-gutgläubigen Dritten gegenüber nur dann entgegengehalten werden, wenn
-es innert sechs Monaten, nachdem die Veranlagung rechtskräftig wurde, ins
-Grundbuch eingetragen wurde.
+Die Bezahlung der Steuer wird durch ein gesetzliches Grundpfandrecht
+sichergestellt (Art. 324 EGZGB).
 Art. 30
 
 Stundung und Ratenzahlungen
@@ -395,14 +360,7 @@ oder teilweise erlassen werden.
 2 Das Erlassgesuch ist schriftlich, begründet und unter Beilage der
 notwendigen Beweismittel einzureichen.
 3 Das Erlassgesuch schiebt die Einsprachefrist nicht auf.
-
-7
-
-Steuer zum Ausgleich der Verminderung des Kulturlandes – G
-
 Art. 32
-
-635.6.1
 
 Verjährung und Verwirkung der Steuerforderung
 
@@ -410,7 +368,14 @@ Verjährung und Verwirkung der Steuerforderung
 
 Artikel 7 Abs. 2 gilt sinngemäss.
 2 Sie ist zehn Jahre nach Eintritt der Fälligkeit verwirkt.
+
+7
+
+Steuer zum Ausgleich der Verminderung des Kulturlandes – G
+
 Art. 33
+
+635.6.1
 
 Steuerrückforderung
 
@@ -421,12 +386,10 @@ Verzugszins oder die Busse, die er gezahlt hat, zurückfordern.
 2 Das Gesuch ist schriftlich und begründet an die Veranlagungsbehörde zu
 richten.
 3 Der Rückforderungsanspruch ist 10 Jahre nach der Bezahlung verwirkt.
+
 Art. 34
-
 Nachsteuer
-
 1 Ist eine in Rechtskraft erwachsene Veranlagung unvollständig geblieben,
-
 weil die zuständige Behörde gewisse Tatsachen und Beweismittel nicht
 kannte, so erhebt die Veranlagungsbehörde eine Nachsteuer, auch wenn den
 Schuldner kein Verschulden trifft.
@@ -444,21 +407,13 @@ Strafbestimmungen
 1. Übertretungen
 Art. 36
 Verletzung von Ordnungsvorschriften
-Wer trotz einer Mahnung und ohne sich einer Steuerhinterziehung
+1 Wer trotz einer Mahnung und ohne sich einer Steuerhinterziehung
 schuldig zu machen, vorsätzlich oder fahrlässig eine Pflicht nicht erfüllt,
 die sich aus diesem Gesetz oder aus einer Massnahme ergibt, die in dessen
 Anwendung getroffen wurde, wird mit einer Busse von bis zu 1000
 Franken bestraft.
 2 In schweren Fällen oder bei einem Rückfall beträgt die Busse bis zu
 10 000 Franken.
-1
-
-8
-
-Steuer zum Ausgleich der Verminderung des Kulturlandes – G
-
-635.6.1
-
 Art. 37
 
 Steuerhinterziehung
@@ -466,6 +421,12 @@ a) Vollendete Steuerhinterziehung
 1 Der Schuldner, der vorsätzlich oder fahrlässig bewirkt, dass eine
 Veranlagung zu Unrecht unterbleibt, der dafür sorgt, dass eine
 rechtskräftige Veranlagung unvollständig ist, oder der eine unrechtmässige
+8
+
+Steuer zum Ausgleich der Verminderung des Kulturlandes – G
+
+635.6.1
+
 Rückerstattung oder einen ungerechtfertigten Erlass bewirkt, wird mit einer
 Busse in Höhe der Hälfte bis zum dreifachen Betrag der hinterzogenen
 Steuer bestraft.
@@ -473,9 +434,7 @@ Steuer bestraft.
 allgemeinen bis zu einem Fünftel der hinterzogenen Steuer herabgesetzt.
 3 Der hinterzogene Steuerbetrag wird zusätzlich zur Busse geschuldet.
 Art. 38
-
 b) Versuch
-
 Wer vorsätzlich eine Steuerhinterziehung zu begehen versucht, wird mit
 einer Busse in der Höhe von bis zu zwei Dritteln der Busse bestraft, die bei
 Begehung einer vollendeten Steuerhinterziehung festzusetzen wäre.
@@ -497,10 +456,10 @@ Ausübung ihrer Tätigkeit zu einer von einem Dritten begangenen
 Hinterziehung angestiftet, dazu Hilfe geleistet oder daran mitgewirkt
 haben.
 Art. 40
-...
 
 d) Gesetzlicher oder vertraglicher Vertreter
 
+...
 Art. 41
 
 Übertretung zugunsten einer juristischen Person
@@ -508,18 +467,9 @@ Art. 41
 1 Wurde die Übertretung zugunsten einer juristischen Person begangen, so
 
 wird diese mit Busse bestraft.
-Der Artikel 39 bleibt im übrigen den Organen oder Vertretern der
+2 Der Artikel 39 bleibt im übrigen den Organen oder Vertretern der
 juristischen Personen gegenüber vorbehalten.
-
-2
-
-9
-
-Steuer zum Ausgleich der Verminderung des Kulturlandes – G
-
 Art. 42
-
-635.6.1
 
 Verfahren
 
@@ -527,17 +477,20 @@ Verfahren
 
 fordert ihn auf, seine Bemerkungen einzureichen.
 2 Sie setzt die Höhe der Busse unter Berücksichtigung der Schwere des
-
 Verschuldens, der Umstände des Falles und der persönlichen Verhältnisse
 fest.
+9
+
+Steuer zum Ausgleich der Verminderung des Kulturlandes – G
+
+635.6.1
+
 3 Sie teilt ihren Entscheid dem Übertreter durch eingeschriebenen Brief mit.
+
 2. Steuervergehen
 Art. 43
-
 Steuerbetrug
-
 1 Wer zum Zwecke einer Steuerhinterziehung gefälschte, verfälschte oder
-
 inhaltlich unwahre Urkunden verwendet, wird mit einer Freiheitsstrafe von
 höchstens drei Jahren oder mit einer Geldstrafe bestraft.
 2 Die Bestrafung wegen Steuerhinterziehung bleibt vorbehalten.
@@ -551,39 +504,32 @@ sind unter Vorbehalt der besonderen Bestimmungen der Artikel 45 und 46
 anwendbar.
 2 Steuervergehen werden nach dem Justizgesetz verfolgt und beurteilt.
 3. Verjährung und Verwirkung
+
 Art. 45
-
 Recht zur Strafverfolgung
-
 1 Das Recht, die in Artikel 36 vorgesehenen Übertretungen strafrechtlich zu
-
 verfolgen, ist fünf Jahre nach Begehung der strafbaren Handlung verwirkt.
 2 Für die in den Artikeln 37-40 und 43 vorgesehenen Übertretungen ist es
-
 nach 15 Jahren verwirkt.
 Art. 46
-
 Busse
-
 1 Die in Anwendung der Artikel 36-40 und 43 verhängten Bussen verjähren
-
 fünf Jahre nach dem Tag, an dem sie rechtskräftig wurden. Der Artikel 7
 Abs. 2 ist sinngemäss anwendbar.
 2 Die Verwirkung tritt zehn Jahre nach dem Tag ein, an dem eine Busse
 rechtskräftig wurde.
-
-10
-
-Steuer zum Ausgleich der Verminderung des Kulturlandes – G
-
-635.6.1
-
 7. KAPITEL
 Schlussbestimmungen
 Art. 47
 ...
 
 Übergangsrecht
+
+10
+
+Steuer zum Ausgleich der Verminderung des Kulturlandes – G
+
+635.6.1
 
 Art. 48
 
@@ -614,5 +560,9 @@ Vollzug und Inkrafttreten
 Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt. Er
 bestimmt den Zeitpunkt des Inkrafttretens. 1)
 1) Datum des Inkrafttretens: 1. Januar 1994 (StRB 10.1.1994).
+
+Genehmigung
+Die Änderung vom 8.9.2011 ist vom Eidgenössischen Justiz- und
+Polizeidepartement am 21.12.2011 genehmigt worden.
 
 11
