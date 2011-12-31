@@ -4,8 +4,8 @@ sr: "520.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1968/1025_1065_981"
 title: "Loi fédérale du 6 octobre 1966 sur la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/1025_1065_981/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-1025_1065_981-20080801-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1968/1025_1065_981/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1968-1025_1065_981-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ en cas de conflit armé
 
 520.3
 
-du 6 octobre 1966 (Etat le 1er août 2008)
+du 6 octobre 1966 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 22bis et 64bis de la constitution1,
@@ -59,7 +59,7 @@ c.
 
 les centres comprenant un nombre considérable de biens culturels qui sont définis sous let. a et b, dits «centres monumentaux».
 
-RO 1968 1065
+AS 1968 1025
 1
 [RS 1 3; RO 1959 942]
 2
@@ -131,36 +131,30 @@ Art. 4
 Compétence
 des cantons
 
+6
+
+2
+
 1 L’exécution
 
 de la présente loi incombe en principe aux cantons.
 Ceux-ci désignent à cet effet un office compétent.
 
-2 Les cantons désignent les biens culturels situés sur leur territoire
-
-auxquels la présente loi est applicable.7 Ils préparent et exécutent les
-
-6
-
-7
-
-2
-
 [RO 1962 1127, 1964 483 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III,
 1971 751 1461 ch. II art. 6 ch. 10, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7,
 1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71]. Voir
-actuellement la LF du 4 oc. 2002 sur la protection de la population et sur la protection
+actuellement la LF du 4 oct. 2002 sur la protection de la population et sur la protection
 civile (RS 520.1).
-Nouvelle teneur selon le ch. II 24 de la LF du 20 mars 2008 relative à la mise à jour
-formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452;
-FF 2007 5789).
+
+Biens culturels. LF
 
 520.3
 
-Biens culturels – LF
+2 Les cantons désignent les biens culturels situés sur leur territoire
 
-mesures de protection et en informent le Département fédéral de
-l’intérieur8.
+auxquels la présente loi est applicable.7 Ils préparent et exécutent les
+mesures de protection et en informent le Département fédéral de la
+défense, de la protection de la population et des sports (DDPS)8.
 3 La désignation des biens culturels qui ne sont pas propriété de la
 
 Confédération ou du canton, ainsi que la préparation et l’exécution de
@@ -189,11 +183,35 @@ propriété et
 responsabilité
 pour dommages
 
+7
+
+8
+
+9
+
 Les dispositions des chap. VII et VIII de la loi fédérale du 23 mars
 1962 sur la protection civile9 relatives à la mise à contribution de la
 propriété et à la responsabilité pour les dommages sont applicables par
 analogie. Elles sont aussi applicables en cas de mise à contribution de
 la propriété mobilière d’autrui et de dommages causés à cette propriété.
+
+Nouvelle teneur selon le ch. II 24 de la LF du 20 mars 2008 relative à la mise à jour
+formelle du droit fédéral, en vigueur depuis le 1er août 2008 (RO 2008 3437 3452;
+FF 2007 5789).
+La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
+l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
+cette mod. dans tout le texte.
+[RO 1962 1127, 1964 483 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III,
+1971 751 1461 ch. II art. 6 ch. 10, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7,
+1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71]. Voir
+actuellement la LF du 4 oct. 2002 sur la protection de la population et sur la protection
+civile (RS 520.1).
+
+3
+
+520.3
+
+Protection civile
 
 Chapitre 2
 
@@ -203,30 +221,11 @@ Art. 7
 Définition
 des mesures
 
-8
-
-9
-
 Les mesures de sauvegarde des biens culturels, de même que les
 mesures techniques et administratives servant au respect de ces biens
 seront définies dans l’ordonnance d’exécution.
-
-Actuellement «le Département fédéral de justice et police» (section 4, art. 7 ch. 8 let. b de
-l’O du 9 mai 1979 réglant les tâches des départements, des groupements et des offices –
-[RO 1979 684]).
-[RO 1962 1127, 1964 483 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III,
-1971 751 1461 ch. II art. 6 ch. 10, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7,
-1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71]. Voir
-actuellement la LF du 4 oc. 2002 sur la protection de la population et sur la protection
-civile (RS 520.1).
-
-3
-
-520.3
-
-Protection civile
-
 Art. 8
+
 Personnel
 
 1 Des
@@ -245,11 +244,7 @@ des biens culturels, sauf si elles sont contraires à la présente loi. Sont
 notamment applicables les dispositions sur l’obligation de servir dans
 la protection civile, sur l’instruction, sur la mobilisation en cas de conflit armé et pour des secours urgents en cas de catastrophe, ainsi que
 les dispositions pénales.
-Art. 9
-Comité national
-
-Le Conseil fédéral nomme un «comité suisse de la protection des biens
-culturels» comme organe consultatif.
+Art. 911
 
 Chapitre 3
 
@@ -259,34 +254,38 @@ Art. 10
 Collections de
 documents
 
+10
+
+11
+
+4
+
 Les services ou personnes responsables des mesures de protection aux
 termes des prescriptions cantonales doivent établir, pour les biens
 culturels immeubles particulièrement dignes de protection, des collections de documents donnant les renseignements essentiels en vue
 d’une remise en état ou d’une reconstruction, ou qui permettent d’en
 transmettre la connaissance à la postérité.
+
+[RO 1962 1127, 1964 483 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III,
+1971 751 1461 ch. II art. 6 ch. 10, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7,
+1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71]. Voir
+actuellement la LF du 4 oct. 2002 sur la protection de la population et sur la protection
+civile (RS 520.1).
+Abrogé par le ch. II 2 de la LF du 17 juin 2011, avec effet au 1er janv. 2012
+(RO 2011 5891; FF 2010 5489).
+
+Biens culturels. LF
+
+520.3
+
 Art. 11
-
 Reproductions
-
-10
-
-4
 
 Les services ou personnes responsables des mesures de protection aux
 termes des prescriptions cantonales doivent établir des reproductions
 photographiques des biens culturels meubles particulièrement dignes
 de protection; ces reproductions seront mises en sûreté, séparées des
 originaux, dans des lieux protégés.
-
-[RO 1962 1127, 1964 483 art. 22 al. 2 let. b, 1968 81 1065 art. 35, 1969 318 ch. III,
-1971 751 1461 ch. II art. 6 ch. 10, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7,
-1992 288 annexe ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71]. Voir
-actuellement la LF du 4 oc. 2002 sur la protection de la population et sur la protection
-civile (RS 520.1).
-
-520.3
-
-Biens culturels – LF
 
 Chapitre 4
 Constructions pour la protection des biens culturels
@@ -315,21 +314,33 @@ de biens culturels meubles sont régis par la présente loi.
 2 Les abris selon la présente loi sont des refuges au sens de l’art. 1,
 
 let. b, de la convention.
-Art. 14
+Art. 1412
 Obligations des
 propriétaires et
 des possesseurs
 
 Les cantons peuvent astreindre les propriétaires et les possesseurs de
-biens culturels, meubles ou immeubles, à prendre ou à tolérer des
-mesures de construction pour protéger ces biens.
+biens culturels d’importance nationale, meubles ou immeubles, à
+prendre ou à tolérer des mesures de construction pour protéger ces
+biens.
 Art. 15
 
 Exigences
 minimales
 
+12
+
 Le Conseil fédéral détermine les exigences minimales auxquelles
 doivent répondre les constructions pour la protection des biens culturels.
+
+Nouvelle teneur selon le ch. II 2 de la LF du 17 juin 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 5891; FF 2010 5489).
+
+5
+
+520.3
+
+Protection civile
 
 Chapitre 5
 
@@ -344,12 +355,6 @@ Le signe distinctif de la convention consiste en un écu, pointu en bas,
 bleu-roi dont un des angles s’inscrit dans la pointe de l’écusson, et
 d’un triangle bleu-roi au-dessus du carré, les deux délimitant un triangle blanc de chaque côté).
 
-5
-
-520.3
-
-Protection civile
-
 Art. 17
 Signe de
 protection
@@ -357,7 +362,6 @@ protection
 Employé comme signe de protection, l’écusson des biens culturels sert
 à signaler des biens et des personnes qui ont droit au respect en vertu
 de la convention.
-Art. 18
 
 Signalisation
 des biens
@@ -365,6 +369,7 @@ culturels
 
 1 L’écusson des biens culturels répété trois fois est employé (en for-
 
+Art. 18
 mation triangulaire, un écusson en bas) pour la signalisation des biens
 culturels protégés aux termes de l’art. 17, ch. 1, de la convention.
 2 D’autres biens culturels peuvent être signalés par un écusson isolé.
@@ -384,25 +389,27 @@ Procédure
 
 Art. 20
 biens culturels comme signe de protection. Le Département fédéral de
-l’intérieur11 et le Département fédéral de la défense, de la protection de
-la population et des sports12 sont préalablement consultés.
+l’intérieur (DFI)13 et le DDPS sont préalablement consultés.
 2 Les demandes d’inscription de biens culturels au «Registre inter-
 
 national des biens culturels sous protection spéciale» sont faites par le
-Conseil fédéral, qui consulte le Département fédéral de l’intérieur13 et
-le Département fédéral de la défense, de la protection de la population
-et des sports.
-Art. 21
-Levée de
-l’immunité
-
-11
-
-12
+Conseil fédéral, qui consulte le DFI14 et le DDPS.
 
 13
 
 6
+
+Actuellement «le Département fédéral de justice et police» (section 4, art. 7 ch. 8 let. b de
+l’O du 9 mai 1979 réglant les tâches des départements, des groupements et des offices;
+RO 1979 684).
+
+520.3
+
+Biens culturels. LF
+
+Art. 21
+Levée de
+l’immunité
 
 1 L’immunité d’un bien culturel placé sous protection spéciale (écus-
 
@@ -411,21 +418,6 @@ cas exceptionnels de nécessité militaire inéluctable, et seulement aussi
 longtemps que cette nécessité subsiste. Celle-ci ne peut être constatée
 que par le chef d’une formation égale ou supérieure en importance à
 une division.
-
-Actuellement «le Département fédéral de justice et police» (section 4, art. 7 ch. 8 let. b de
-l’O du 9 mai 1979 réglant les tâches des départements, des groupements et des offices –
-[RO 1979 684]).
-La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
-l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a été tenu compte de
-cette modification dans tout le présent texte.
-Actuellement «le Département fédéral de justice et police» (section 4, art. 7 ch. 8 let. b de
-l’O du 9 mai 1979 réglant les tâches des départements, des groupements et des offices –
-[RO 1979 684]).
-
-520.3
-
-Biens culturels – LF
-
 2 L’immunité d’un bien culturel qui n’est pas placé sous protection
 
 spéciale (écusson des biens culturels isolé) ne peut être levée qu’en cas
@@ -462,29 +454,22 @@ Principes en
 matière de
 subvention
 
+14
+
+15
+
 1 La Confédération alloue au titre des mesures de protection, dans les
 
 limites des crédits ouverts, les subventions prévues à l’art. 24. Elle
 alloue des subventions à la condition que le financement soit assuré
 pour le surplus. L’allocation de subventions par le canton est régie par
-le droit cantonal.14
-2 Celui qui demande une subvention fédérale, cantonale ou communale
+le droit cantonal.15
 
-doit accepter, lors de la fixation des subventions, l’imputation des
-avantages financiers que lui procurera vraisemblablement l’exécution
-des mesures de protection.
-3 L’Assemblée fédérale fixe dans le budget le volume maximal des
-subventions à la construction qui peuvent être allouées durant l’exercice.15
-
-14
-
-15
-
-Nouvelle teneur selon le ch. I 9 de la LF du 6 oct. 2006 sur la réforme de la péréquation
-financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 ( RO 2007 5779 5818; FF 2005 5641).
-Introduit par le ch. 11 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur
-depuis le 1er avril 1991 (RS 616.1).
+Actuellement «le Département fédéral de justice et police» (section 4, art. 7 ch. 8 let. b de
+l’O du 9 mai 1979 réglant les tâches des départements, des groupements et des offices;
+RO 1979 684).
+Nouvelle teneur selon le ch. I 9 de la LF du 6 oct. 2006 (Réforme de la péréquation
+financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
 
 7
 
@@ -492,24 +477,29 @@ depuis le 1er avril 1991 (RS 616.1).
 
 Protection civile
 
-Art. 2416
+2 Celui qui demande une subvention fédérale, cantonale ou communale
+
+doit accepter, lors de la fixation des subventions, l’imputation des
+avantages financiers que lui procurera vraisemblablement l’exécution
+des mesures de protection.
+3 L’Assemblée fédérale fixe dans le budget le volume maximal des
+subventions à la construction qui peuvent être allouées durant l’exercice.16
+
+Art. 2417
 Taux de subventionnement
 
-1 La Confédération verse des subventions de 35 à 45 % des frais pour
+1 La Confédération peut allouer des subventions de 20 % au plus des
 
-les abris d’un volume utile de 250 m3 au moins qui sont construits par
-les cantons ou les communes.
-2 La Confédération verse des subventions de 20 à 30 % des frais pour
-
-les abris de moins de 250 m3 de volume utile construits par les cantons
-ou les communes, pour les abris construits par des propriétaires ou
-possesseurs privés et pour l’exécution de mesures techniques selon
-l’art. 12.
-3 La Confédération peut allouer des subventions de 20 à 30 % des frais
-
-pour des mesures autres que celles de construction, telles que
+frais pour des mesures autres que celles de construction, telles que
 l’établissement de documents et de reproductions selon les art. 10 et
-11, si ces mesures contribuent pour une part essentielle à la conservation du patrimoine culturel et si les frais en sont extraordinairement élevés.
+11, si ces mesures contribuent pour une part essentielle à la conservation du patrimoine culturel et si les frais qu’elles engendrent sont
+extraordinairement élevés.
+2 Si l’organe fédéral responsable de la protection des biens culturels
+
+réduit le montant d’une subvention lors de l’approbation de la requête,
+refuse celle-ci ou réduit le montant de la subvention lors de la révision
+du décompte, il doit motiver cette décision. Celle-ci peut faire l’objet
+d’une opposition dans les 30 jours suivant sa notification.
 Art. 25
 Frais
 d’entretien et
@@ -523,7 +513,7 @@ Chapitre 7
 
 Dispositions pénales
 
-Art. 2617
+Art. 2618
 Entrave et
 opposition à
 l’exécution
@@ -541,22 +531,23 @@ peine pécuniaire.
 2 Si l’auteur agit par négligence, le juge prononce l’amende.
 
 16
-
 17
+18
 
 8
 
-Nouvelle teneur selon le ch. I 33 de la LF du 14 déc. 1984 relative aux mesures
-d’économie 1984, en vigueur depuis le 1er janv. 1986 [RO 1985 660]. Voir aussi la disp.
-trans. à la fin de ladite loi.
+Introduit par le ch. 11 de l’annexe à la loi du 5 oct. 1990 sur les subventions, en vigueur
+depuis le 1er avril 1991 (RO 1991 857; FF 1987 I 369).
+Nouvelle teneur selon le ch. II 2 de la LF du 17 juin 2011 sur la protection de la population
+et la protection civile, en vigueur depuis le 1er janv. 2012 (RO 2011 5891; FF 2010 5489).
 Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 
-Biens culturels – LF
+Biens culturels. LF
 
 520.3
 
-Art. 2718
+Art. 2719
 Abus du signe
 de protection
 
@@ -574,7 +565,7 @@ Art. 28
 1 Quiconque, intentionnellement et sans droit, fait figurer l’écusson des
 biens culturels ou l’appellation «écusson des biens culturels» ou tout
 autre signe ou appellation pouvant prêter à confusion sur des enseignes, des papiers de commerce, des marchandises ou sur leur emballage, ou vend, met en vente ou met en circulation d’une autre manière
-des marchandises ainsi marquées, est puni de l’amende.19
+des marchandises ainsi marquées, est puni de l’amende.20
 2 Si l’auteur a agi par négligence, le juge prononcera l’amende jusqu’à
 
 1000 francs.
@@ -586,8 +577,8 @@ de personnes et
 entreprises
 individuelles
 
-Si les infractions sont commises dans la gestion d’une personne morale, d’une société en nom collectif ou en commandite, ou d’une
-entreprise individuelle, les dispositions pénales s’appliquent aux personnes qui ont agi ou auraient dû agir en son nom.
+Si les infractions sont commises dans la gestion d’une personne morale, d’une société en nom collectif ou en commandite, ou d’une entreprise individuelle, les dispositions pénales s’appliquent aux personnes
+qui ont agi ou auraient dû agir en son nom.
 Art. 30
 
 Poursuite
@@ -601,18 +592,18 @@ Code pénal et
 code pénal
 militaire
 
-18
 19
 20
 21
+22
 
-Les dispositions spéciales du code pénal suisse20 et le code pénal
-militaire du 13 juin 192721 sont réservés.
+Les dispositions spéciales du code pénal suisse21 et le code pénal
+militaire du 13 juin 192722 sont réservés.
 
 Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 RS 311.0
 RS 321.0
 
@@ -640,13 +631,11 @@ Le Conseil fédéral règle la coordination de la protection des biens
 culturels avec la protection civile et l’armée.
 Art. 34
 
-Département
-fédéral de
-l’intérieur22
+DDPS
 
-Le Département fédéral de l’intérieur23 est chargé de la préparation et
-de l’exécution des mesures en vue de la protection des biens culturels
-en tant qu’elles ressortissent à la Confédération.
+Le DDPS est chargé de la préparation et de l’exécution des mesures en
+vue de la protection des biens culturels en tant qu’elles ressortissent à
+la Confédération.
 Art. 35
 
 Modification
@@ -654,35 +643,19 @@ de la loi sur
 la protection
 civile
 
-L’art. 87 de la loi fédérale du 23 mars 1962 sur la protection civile24
-est modifié comme il suit:
-...
-Art. 36
+...23
 
+Art. 36
 Entrée
 en vigueur
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
-
-Date de l’entrée en vigueur: 1er octobre 196825
-
-22
+Date de l’entrée en vigueur: 1er octobre 196824
 
 23
-
 24
-
-25
 
 10
 
-Actuellement «le Département fédéral de justice et police» (section 4, art. 7 ch. 8 let. b de
-l’O du 9 mai 1979 réglant les tâches des départements, des groupements et des offices –
-[RO 1979 684]).
-Actuellement «le Département fédéral de justice et police» (section 4, art. 7 ch. 8 let. b de
-l’O du 9 mai 1979 réglant les tâches des départements, des groupements et des offices –
-[RO 1979 684]).
-[RO 1962 1127, 1964 483 art. 22 al. 2 let. b, 1968 81, 1969 318 ch. III, 1971 751 1461
-ch. II art. 6 ch. 10, 1978 50 570, 1985 1649, 1990 1882 appendice ch. 7, 1992 288 annexe
-ch. 22, 1993 3043 annexe ch. 3. RO 1994 2626 art. 71].
-ACF du 21 août 1968 (RO 1968 1074)
+La mod. peut être consultée au RO 1968 1065.
+ACF du 21 août 1968
