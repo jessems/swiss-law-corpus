@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "331.502"
 title: "Regierungsbeschluss über den Tarifvertrag über den Taxpunktwert zu TARMED zwischen der Vertragsgemeinschaft der öffentlichen und öffentlich subventionierten Spitäler und Kliniken und santésuisse - Die Schweizer Krankenversicherer"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/82404/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/82406/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16715"
 format: "pdf"
 ---
@@ -29,10 +29,6 @@ subventionierten Spitäler und Kliniken und santésuisse - Die Schweizer
 Krankenversicherer abgeschlossene Tarifvertrag über den Taxpunktwert zu
 TARMED vom 12. Februar 2008 wird genehmigt.
 Art. 1a.3
-1 Der zwischen der Vertragsgemeinschaft der öffentlichen und öffentlich
-subventionierten Spitäler und Kliniken und santésuisse - Die Schweizer
-Krankenversicherer am 11. Januar 2011 vereinbarte Anhang A zum
-Tarifvertrag wird genehmigt.
 Art. 2.
 1 Der Regierungsbeschluss über den Tarifvertrag über den Taxpunktwert zu
 TARMED zwischen der Vertragsgemeinschaft der öffentlichen und öffentlich
@@ -45,10 +41,16 @@ Art. 4.
 Bundesverwaltungsgericht vom 17. Juni 20055 Beschwerde an das
 Bundesverwaltungsgericht erhoben werden.
 
-1 nGS 43-99; nGS 45-52. Im Amtsblatt veröffentlicht am 17. März 2008,
-ABl 2008, 922; in Vollzug ab 1. Januar 2008. Geändert durch Nachtrag vom
-2. Februar 2010, nGS 45-51; II. Nachtrag vom 1. Februar 2011, nGS 46-72.
+1 nGS 43-99; nGS 45-52; nGS 46-73. Im Amtsblatt veröffentlicht am
+17. März 2008, ABl 2008, 922; in Vollzug ab 1. Januar 2008. Geändert durch
+Nachtrag vom 2. Februar 2010, nGS 45-51; II. Nachtrag vom 1. Februar 2011,
+nGS 46-72; Art. 2 des RRB über den mit der Tarifsuisse AG vereinbarten
+TARMED-Taxpunktwert für die kantonalen Spitäler, die kantonalen
+psychiatrischen Dienste, die Geriatrische Klinik St.Gallen sowie das Kinderund Jugendpsychiatrische Zentrum Sonnenhof vom 16. Oktober 2012, nGS
+48-17 (sGS 331.502.4).
 2 SR 832.10.
-3 Fassung gemäss II. Nachtrag.
+3 Aufgehoben durch RRB über den mit der Tarifsuisse AG vereinbarten
+TARMED-Taxpunktwert für die kantonalen Spitäler, die kantonalen
+psychiatrischen Dienste, die Geriatrische Klinik St.Gallen sowie das Kinderund Jugendpsychiatrische Zentrum Sonnenhof.
 4 nGS 42-43 (sGS 331.502).
 5 SR 173.32.
