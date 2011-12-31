@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/352"
 title: "Verordnung des ASTRA vom 22. Mai 2008 zur Strassenverkehrskontrollverordnung (VSKV-ASTRA)"
 short: "VSKV-ASTRA"
 lang: "de"
-version: "2008-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20081001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20081001-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/352/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-352-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ zur Strassenverkehrskontrollverordnung
 741.013.1
 
 (VSKV-ASTRA)
-vom 22. Mai 2008 (Stand am 1. Oktober 2008)
+vom 22. Mai 2008 (Stand am 1. Januar 2012)
 
 Das Bundesamt für Strassen (ASTRA),
 im Einvernehmen mit der Oberzolldirektion, dem Bundesamt für Metrologie und
@@ -81,9 +81,8 @@ Zulassung, die Eichung und die Kennzeichnung von Messsystemen.
 3 Die im Rahmen der Zulassung festgelegten Verwendungszwecke, Betriebsbedin-
 
 gungen und Auflagen sowie die Bedienungsanleitung des Herstellers sind zu beachten.
-4 Die Anforderungen an Atem-Alkoholmessgeräte richten sich nach den Artikeln 17
+4 …3
 
-und 18.
 Art. 4
 
 Durch Messsysteme festgestellte Widerhandlungen
@@ -93,7 +92,7 @@ Durch Messsysteme festgestellte Widerhandlungen
 dass die Messwerte eindeutig einem bestimmten Fahrzeug oder einem Fahrzeugführer oder einer Fahrzeugführerin zugeordnet werden können.
 2 Als Feststellung von Übertretungen durch automatische Überwachungsanlagen im
 
-Sinne von Artikel 2 Buchstabe b des Ordnungsbussengesetzes vom 24. Juni 19703
+Sinne von Artikel 2 Buchstabe b des Ordnungsbussengesetzes vom 24. Juni 19704
 gilt die Feststellung gestützt auf ein Bild- oder Filmdokument eines automatischen
 Messsystems.
 Art. 5
@@ -114,6 +113,7 @@ Messarten zu wählen:
 
 2
 3
+4
 
 2
 
@@ -129,17 +129,21 @@ Messungen mit stationären Messsystemen, die autonom betrieben werden;
 c.
 
 mobile Messungen:
-1. aus einem mit einem Messsystem ausgerüsteten Fahrzeug oder einem
-Helikopter (Moving-Geschwindigkeitsmessung), oder
+
 SR 941.210
+Aufgehoben durch Ziff. I der V des ASTRA vom 7. Nov. 2011, mit Wirkung seit 1. Jan.
+2012 (AS 2011 5645).
 SR 741.03
 
 Strassenverkehrskontrolle. V des ASTRA
 
+1.
 2.
 
 741.013.1
 
+aus einem mit einem Messsystem ausgerüsteten Fahrzeug oder einem
+Helikopter (Moving-Geschwindigkeitsmessung), oder
 durch Nachfahren und Ermittlung der Geschwindigkeit durch einen
 Geschwindigkeitsvergleich zwischen den beiden Fahrzeugen (Nachfahrkontrolle);
 
@@ -234,7 +238,7 @@ Aufzeichnungen von Fahrt- und Restwegschreibern sowie Datenaufzeichnungsgeräten
 a.
 
 10 km/h bei analogen Fahrtschreibern (Art. 100 Abs. 1 Bst. b der V vom
-19. Juni 19954 über die technischen Anforderungen an Strassenfahrzeuge,
+19. Juni 19955 über die technischen Anforderungen an Strassenfahrzeuge,
 VTS) und bei analogen Restwegschreibern;
 
 b.
@@ -266,7 +270,7 @@ Die im Zusammenhang mit Geschwindigkeitsüberschreitungen erfassten Messwerte
 sind zusammen mit der Verkehrssituation bildlich zu dokumentieren. Das ASTRA
 kann in begründeten Fällen Ausnahmen vorsehen.
 
-4
+5
 
 4
 
@@ -409,14 +413,12 @@ Sicherheitsabzug
 
 Von den durch Profilmessanlagen ermittelten und auf den nächsten ganzen Zentimeter abgerundeten Messwerten betreffend die Abmessungen von Fahrzeugen und
 Fahrzeugkombinationen sind die folgenden Werte abzuziehen:
-
+a.
 6
 
-Strassenverkehrskontrolle. V des ASTRA
-
-a.
-
 5 cm betreffend die Höhe;
+
+Strassenverkehrskontrolle. V des ASTRA
 
 b.
 
@@ -430,66 +432,26 @@ c.
 
 6. Kapitel: Kontrolle der Fahrfähigkeit
 1. Abschnitt: Atem-Alkoholmessungen
-Art. 17
-
-Anforderungen an Atem-Alkoholmessgeräte
-
-1 Die Atem-Alkoholmessgeräte, welche nach Artikel 11 Absatz 2 SKV verwendet
-
-werden dürfen, müssen halbjährlich kalibriert werden.
-2 Bei
-
-mindestens einem Geräte-Muster muss eine Versuchsreihe betreffend die
-Messgenauigkeit erfolgreich durchgeführt worden sein.
-
-3 Die Kalibrierung, die Durchführung der Versuchsreihe sowie die weiteren Anfor-
-
-derungen an die Geräte richten sich nach den Weisungen des ASTRA.
-Art. 18
-
-Unterhalt der Geräte
-
-1 Atem-Alkoholmessgeräte müssen nach den Angaben des Herstellers, jedoch min-
-
-destens einmal jährlich gewartet werden.
-2 Bei der Wartung muss:
-
-a.
-
-das Gerät kalibriert werden; und
-
-b.
-
-die Messzelle auf ihre Messgenauigkeit hin überprüft und gegebenenfalls
-neu eingestellt oder ersetzt werden.
-
-3 Das Datum und das Ergebnis der Wartung sowie allfällig getroffene Massnahmen
-
-müssen schriftlich festgehalten werden.
+Art. 17 und 186
 Art. 19
 
 Bedienungsanleitung
 
-Atem-Alkoholmessgeräte müssen nach der Bedienungsanleitung des Herstellers
-verwendet werden.
+Atemalkoholtestgeräte7 müssen nach der Bedienungsanleitung des Herstellers verwendet werden.
 Art. 20
 
 Sicherheitsabzug
 
-Von den Messwerten bei Messungen mit Atem-Alkoholmessgeräten dürfen keine
+Von den Messwerten bei Messungen mit Atemalkoholtestgeräten dürfen keine
 Abzüge vorgenommen werden.
-Art. 21
+Art. 218
 
 Gerätestörung
 
 Bei Gerätestörungen oder Zweifeln an der Messgenauigkeit darf das Gerät erst
-wieder verwendet werden, nachdem es gewartet und neu kalibriert wurde.
-
-7
-
-741.013.1
-
-Strassenverkehr
+wieder verwendet werden, nachdem es einer Instandhaltung nach Artikel 7 Absatz 1
+Buchstabe b der Verordnung des EJPD vom 28. Mai 20119 über Atemalkoholmessmittel (AAMV) und einer Justierung nach Artikel 7 Absatz 1 Buchstabe c
+AAMV unterzogen wurde.
 
 2. Abschnitt: Blut- und Urinuntersuchung
 Art. 22
@@ -504,6 +466,26 @@ Verwendung des Protokolls nach Anhang 2 erteilen.
 lich einen Auftrag zur Blutalkoholuntersuchung, wenn der Verdacht besteht, dass
 die betroffene Person neben Betäubungsmitteln oder Arzneimitteln auch Alkohol
 konsumiert hat.
+
+6
+7
+8
+9
+
+Aufgehoben durch Ziff. I der V des ASTRA vom 7. Nov. 2011, mit Wirkung seit 1. Jan.
+2012 (AS 2011 5645).
+Ausdruck gemäss Ziff. I der V des ASTRA vom 7. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5643). Diese Anpassung wurde im ganzen Text berücksichtigt.
+Fassung gemäss Ziff. I der V des ASTRA vom 7. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5645).
+SR 941.210.4
+
+7
+
+741.013.1
+
+Strassenverkehr
+
 3 Die Behörde muss dem Laboratorium alle erforderlichen Daten und Informationen
 
 übermitteln, namentlich das Protokoll einer allenfalls erfolgten ärztlichen Untersuchung nach Anhang 3.
@@ -543,17 +525,11 @@ Aufbewahrung von Proben und Aufzeichnungen
 
 a.
 
-8
-
 die nach den Untersuchungen übrig gebliebenen Blut- und Urinproben im
 Originalgefäss in einem Tiefkühler bei mindestens minus 18 Grad Celsius
 während mindestens eines Jahres oder gemäss Anordnung der Untersuchungsbehörde bis zum Abschluss des Verfahrens aufbewahren;
 
-Strassenverkehrskontrolle. V des ASTRA
-
 b.
-
-741.013.1
 
 alle für eine Rückverfolgbarkeit erforderlichen Dokumente und Aufzeichnungen während mindestens fünf Jahren aufbewahren.
 
@@ -563,6 +539,12 @@ im Gutachten nennen.
 3 Der Auftraggeber oder die Auftraggeberin kann im Einzelfall längere Aufbewah-
 
 rungsfristen verlangen.
+
+8
+
+Strassenverkehrskontrolle. V des ASTRA
+
+741.013.1
 
 3. Abschnitt: Protokollierung, Nachtrunk
 Art. 26
@@ -603,13 +585,7 @@ Eignungsprüfung bestanden hat.
 3 Das ASTRA kann die provisorische Anerkennung entziehen, wenn das Laborato-
 
 rium die Voraussetzungen nicht mehr erfüllt.
-
-9
-
-741.013.1
 Art. 29
-
-Strassenverkehr
 
 Definitive Anerkennung als Laboratorium
 
@@ -622,7 +598,12 @@ provisorische Anerkennung verlängern, wenn die Erfüllung der Voraussetzungen i
 Aussicht steht.
 3 Das ASTRA führt eine Liste der anerkannten Laboratorien.
 
+9
+
+741.013.1
 Art. 30
+
+Strassenverkehr
 
 Entzug der definitiven Anerkennung als Laboratorium
 
@@ -676,13 +657,6 @@ Externe Qualitätskontrollen
 
 Eignungsprüfungen (externe Qualitätskontrollen) beteiligen. Das ASTRA kann dazu
 Experten und Expertinnen beiziehen.
-
-10
-
-Strassenverkehrskontrolle. V des ASTRA
-
-741.013.1
-
 2 Die Resultate der Eignungsprüfungen sind vertraulich. Sie werden allen teilneh-
 
 menden Laboratorien mitgeteilt. Dabei bleibt die Zuordnung der Laboratorien anonym.
@@ -696,26 +670,28 @@ unterziehen.
 2 Jedes Laboratorium wird mindestens alle fünf Jahre auditiert. Bei Anzeichen von
 
 Unregelmässigkeiten kann ein Audit jederzeit durchgeführt werden.
+
+10
+
+Strassenverkehrskontrolle. V des ASTRA
+
+741.013.1
+
 3 Die Laboratorien müssen den Auditoren und Auditorinnen freien Zugang zu den
 
 Räumlichkeiten, Geräten, Akten und Journalen gewähren und Auskunft über die
 Methoden, die Geräte und die internen Qualitätsmassnahmen geben.
 4 Ist ein Laboratorium von der schweizerischen Akkreditierungsstelle nach Artikel 5
 
-der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 19965 akkreditiert,
-so werden keine Audits nach Absatz 1 durchgeführt. Das Laboratorium muss jedoch
-nach jedem Audit eine Checkliste gemäss den Weisungen des ASTRA einreichen.
-Vorbehalten bleiben vom ASTRA veranlasste Audits bei Anzeichen von Unregelmässigkeiten.
+der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 199610 akkreditiert, so werden keine Audits nach Absatz 1 durchgeführt. Das Laboratorium muss
+jedoch nach jedem Audit eine Checkliste gemäss den Weisungen des ASTRA einreichen. Vorbehalten bleiben vom ASTRA veranlasste Audits bei Anzeichen von
+Unregelmässigkeiten.
 
 6. Abschnitt: Nachweis von Betäubungsmitteln
 Art. 34
 Die Betäubungsmittel nach Artikel 2 Absatz 2 der Verkehrsregelnverordnung vom
-13. November 19626 gelten als nachgewiesen, wenn die Messwerte im Blut die
+13. November 196211 gelten als nachgewiesen, wenn die Messwerte im Blut die
 folgenden Grenzwerte erreichen oder überschreiten:
-
-5
-6
-
 a.
 
 THC:
@@ -758,15 +734,6 @@ MDMA:
 
 15 µg/L
 
-SR 946.512
-SR 741.11
-
-11
-
-741.013.1
-
-Strassenverkehr
-
 7. Kapitel: Kontrolle der Fahrzeuge
 Art. 35
 
@@ -780,7 +747,19 @@ Anhang 4.
 trolle (Kontrollbescheinigung) ausgehändigt werden. Diese muss mindestens die
 Angaben nach den Ziffern 1-5, 9 und 13 des Prüfberichtes in Anhang 4 enthalten
 und allfällige Beanstandungen aufführen.
+
+10
+11
+
+SR 946.512
+SR 741.11
+
+11
+
+741.013.1
 Art. 36
+
+Strassenverkehr
 
 Gefahrgutkontrolle: Prüfbericht und Bescheinigung
 
@@ -821,15 +800,43 @@ Bei Verstössen gegen die Vorschriften über die Personenbeförderung und die Zu
 Bundesamt für Verkehr zur Verfügung gestellten Formulare. In den übrigen Fällen
 ist dem Bundesamt für Verkehr eine Kopie des Anzeigerapportes an die Untersuchungsbehörden zuzustellen.
 
+9. Kapitel: Schlussbestimmungen12
+Art. 38a13
+
+Übergangsbestimmung zur Änderung vom 7. November 2011
+
+Atemalkoholtestgeräte, die nach der AAMV14 bis zum 31. Dezember 2012 nach
+bisherigem Recht in Verkehr gebracht werden dürfen, müssen die Anforderungen
+nach Artikel 17 Absätze 2 und 3 des bisherigen Rechts15 erfüllen.
+
 12
+13
+14
+15
+
+12
+
+Fassung gemäss Ziff. I der V des ASTRA vom 7. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5645).
+Eingefügt durch Ziff. I der V des ASTRA vom 7. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5645).
+SR 941.210.4
+AS 2008 2447
 
 Strassenverkehrskontrolle. V des ASTRA
 
+Art. 39
+
 741.013.1
 
-9. Kapitel: Inkrafttreten
-Art. 39
+Inkrafttreten16
+
 Diese Verordnung tritt am 1. Oktober 2008 in Kraft.
+
+16
+
+Eingefügt durch Ziff. I der V des ASTRA vom 7. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5645).
 
 13
 
@@ -837,7 +844,7 @@ Diese Verordnung tritt am 1. Oktober 2008 in Kraft.
 
 Strassenverkehr
 
-Anhang 17
+Anhang 117
 (Art. 8 Abs. 1 Bst. g)
 
 Sicherheitsabzug bei Nachfahrkontrollen
@@ -881,9 +888,9 @@ Messfenster zur Ermittlung
 Video
 der schnellsten Fahrstrecke
 innerhalb der gesamten Messstrecke.
-Freie
-Mittelwert über gesamte
 15
+Mittelwert über gesamte
+Freie
 Nachfahrt Messstrecke. Abstand variabel,
 am Schluss grösser als zu
 Beginn der Messung.
@@ -939,7 +946,7 @@ Abstand variabel.
 Bei einer ermittelten Geschwindigkeit bis 100 km/h erfolgt der Sicherheitsabzug in km/h,
 bei einer ermittelten Geschwindigkeit über 100 km/h in Prozent.
 
-7
+17
 
 AS 2008 2733
 
@@ -949,7 +956,7 @@ AS 2008 2733
 
 Strassenverkehrskontrolle. V des ASTRA
 
-Anhang 2
+Anhang 218
 (Art. 22 Abs. 1 und 26 Abs. 1)
 
 Protokoll bei Verdacht auf Fahrunfähigkeit
@@ -1042,6 +1049,8 @@ Angaben der Person zu allfälligem Nachtrunk
 Angaben der Person zum Schlaf
 Letztmals geschlafen am
 
+18
+
 Datum
 
 Trink-Ende bei Alkohol
@@ -1049,6 +1058,9 @@ Trink-Ende bei Alkohol
 von
 
 bis
+
+Bereinigt gemäss Ziff. II der V des ASTRA vom 7. Nov. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5645).
 
 15
 
@@ -1122,7 +1134,9 @@ Motorfahrzeug geführt hat;
 b. bei Werten von 0,50 ‰ und mehr, aber weniger als 1,10 ‰, wenn sie ein
 motorloses Fahrzeug oder ein Motorfahrrad geführt hat;
 c. bei Werten von 0,10 ‰ und mehr, aber weniger als 0,80 ‰, wenn sie als
-Fahrlehrer oder Fahrlehrerin tätig gewesen ist.
+Fahrlehrer oder Fahrlehrerin tätig gewesen ist;
+d. bei Werten von 0,10 ‰ und mehr, aber weniger als 0,80 ‰, wenn sie im
+konzessionierten oder im bewilligten grenzüberschreitenden Personenverkehr ein Motorfahrzeug geführt hat.
 
 16
 
@@ -1174,9 +1188,9 @@ Methadon:
 12
 
 Arzneimittelvortest
-nein
-
 ja
+
+nein
 
 Zeit:
 
@@ -1322,10 +1336,10 @@ nein
 ja, welche?
 
 Konsumgewohnheiten:
+ja
+
 Methadonprogramm:
 51
-
-ja
 
 nein
 
@@ -1673,23 +1687,23 @@ Landeszeichen und Kontrollschild des Anhängers/Sattelanhängers:
 
 Fahrzeugklasse:
 a)
-Lastwagen1 und schwerer
+ Lastwagen1 und schwerer
 Sattelschlepper2 bis 12 t
 b)
-Anhänger3
+ Anhänger3
 c)
-Anhängerzug5
+ Anhängerzug5
 d)
-Gesellschaftswagen7
+ Gesellschaftswagen7
 
 e)
 f)
 g)
 
-Lastwagen und schwerer
+ Lastwagen und schwerer
 Sattelschlepper über 12 t
-Sattelanhänger4
-Sattelmotorfahrzeug6
+ Sattelanhänger4
+ Sattelmotorfahrzeug6
 
 7.
 
@@ -1760,23 +1774,64 @@ Strassenverkehr
 
 kontrolliert nicht
 nicht vorkontrolliert schriftsmässig
+
+
+
 
 Bremsanlage und deren
 Bestandteile
 Auspuffanlage
-Abgastrübung (Dieselmotoren)
+
+Abgastrübung (Dieselmotoren) 
 Gasförmige Emissionen
+
 (Benzin-, Erdgas- oder Flüssiggasmotoren)
 Lenkanlage
-Beleuchtungs- und Signaleinrichtungen
+
+Beleuchtungs- und Signal
+einrichtungen
 Räder/Reifen
-Federung (sichtbare Mängel)
-Fahrgestell (sichtbare Mängel)
+
+Federung (sichtbare Mängel) 
+Fahrgestell (sichtbare Mängel) 
 Fahrtschreiber (Einbau)
+
 Geschwindigkeitsbegrenzer
+
 (Einbau und Funktion)
 Austritt von Treibstoff und/
+
 oder Öl
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 Ergebnisse der Kontrolle
 Das Fahrzeug weist schwerwiegende Mängel auf; die Benutzung
@@ -1789,6 +1844,8 @@ Verschiedenes/Bemerkungen
 13.
 
 Kontrollbehörde, Beauftragte/r oder Prüfer/in
+
+
 
 Unterschrift der Behörde bzw. des Beauftragten oder Prüfers/der Beauftragten oder
 Prüferin, der/die die Kontrolle durchgeführt hat
@@ -1820,122 +1877,75 @@ Landeszeichen und Kontrollschild des Anhängers/Sattelanhängers:
 Transportunternehmen, Adresse:
 Fahrer/in:
 Amtl. Ausweis:
-Ja
+ Ja
 Beifahrer/in:
 Amtl. Ausweis:
-Ja
+ Ja
 8. Absender, Anschrift, Verladeort:1, 2
 9. Empfänger, Anschrift, Entladeort:1, 2
 10. Gesamtmenge Gefahrgut je Beförderungseinheit (in Tonnen):
+ Ja
 11. Freigrenze nach ADR 1.1.3.6 überschritten
-Ja
 12. Verkehrsträger
-in loser Schüttung
-Versandstück
+ in loser Schüttung
+ Versandstück
+
+ Nein
+ Nein
+
+ Nein
+ Tank
+
 Dokumente an Bord
+ kontrolliert  OBV  Anzeige  nicht anwendbar
 13. Beförderungspapier:
 14. Schriftliche Weisungen:
-15. Bilaterale/multilaterale Vereinbarung, nationale Genehmigung:
+ kontrolliert  OBV  Anzeige  nicht anwendbar
+ Anzeige  nicht anwendbar
+15. Bilaterale/multilaterale Verein-  kontrolliert
+barung, nationale Genehmigung:
+ kontrolliert
+ Anzeige  nicht anwendbar
 16. Zulassungsbescheinigung
 Fahrzeug:
 17. Schulungsbescheinigung
+ kontrolliert  OBV  Anzeige  nicht anwendbar
 Fahrer/in:
 Beförderung
-18. Gut zur Beförderung zugelassen:
+18. Gut zur Beförderung zugelassen:  kontrolliert
+ kontrolliert
 19. Fahrzeug zur Beförderung
 zugelassen:
 20. Gut zugelassen als lose
+ kontrolliert
 Schüttung, im Versandstück, im
 Tank:
 21. Zusammenladeverbot:
+ kontrolliert
+ kontrolliert
 22. Beladen/Ladungssicherung3:
+ kontrolliert
 23. Austreten von Gütern oder
 Beschädigung des Versandstücks3:
 24. Versandstück/Tank
+ kontrolliert
 geprüft/codiert2, 3:
 25. UN-Nr. und Gefahrzettel am
+ kontrolliert
 Versandstück:
+ kontrolliert
 26. Grosszettel (Placards) auf
 Tank/Fahrzeug:
 
-kontrolliert
-kontrolliert
-kontrolliert
-
-OBV
-OBV
-
-Nein
-Nein
-
-Nein
-Tank
-
-Anzeige
-Anzeige
-Anzeige
-
-nicht anwendbar
-nicht anwendbar
-nicht anwendbar
-
-Anzeige
-
-nicht anwendbar
-
-Anzeige
-
-nicht anwendbar
-
-kontrolliert
-kontrolliert
-
-Anzeige
-Anzeige
-
-nicht anwendbar
-nicht anwendbar
-
-kontrolliert
-
-Anzeige
-
-nicht anwendbar
-
-kontrolliert
-kontrolliert
-kontrolliert
-
-Anzeige
-Anzeige
-Anzeige
-
-nicht anwendbar
-nicht anwendbar
-nicht anwendbar
-
-kontrolliert
-
-Anzeige
-
-nicht anwendbar
-
-kontrolliert
-
-Anzeige
-
-nicht anwendbar
-
-kontrolliert
-
-Anzeige
-
-nicht anwendbar
-
-kontrolliert
-kontrolliert
-
-OBV
+ Anzeige  nicht anwendbar
+ Anzeige  nicht anwendbar
+ Anzeige  nicht anwendbar
+ Anzeige  nicht anwendbar
+ Anzeige  nicht anwendbar
+ Anzeige  nicht anwendbar
+ Anzeige  nicht anwendbar
+ Anzeige  nicht anwendbar
+ Anzeige  nicht anwendbar
 
 25
 
@@ -1943,79 +1953,50 @@ OBV
 
 27. Kennzeichnung Beförderungseinheit (orangefarbene
 Tafel/erwärmter Zustand):
-Ausrüstung
-28. Sonstige Ausrüstung
-(Teil 8 ADR):
-29. Zusatzausrüstung gemäss
-Sondervorschrift:
-30. Ausrüstung gemäss schriftlichen
-Weisungen:
-31. Feuerlöscher:
-SDR-Bestimmungen
-32. Alkoholverbot:
-33. Erhöhte Haftpflichtversicherung:
-34. Befahren des linken Fahrstreifens in mit Signal
-«Tunnel» bezeichneten Tunneln:
 
 Strassenverkehr
 
-kontrolliert
+ kontrolliert  OBV  Anzeige  nicht anwendbar
 
-Anzeige
+Ausrüstung
+ kontrolliert
+ Anzeige  nicht anwendbar
+28. Sonstige Ausrüstung
+(Teil 8 ADR):
+29. Zusatzausrüstung gemäss
+ kontrolliert
+ Anzeige  nicht anwendbar
+Sondervorschrift:
+ Anzeige  nicht anwendbar
+30. Ausrüstung gemäss schriftlichen  kontrolliert
+Weisungen:
+31. Feuerlöscher:
+ kontrolliert  OBV  Anzeige  nicht anwendbar
+SDR-Bestimmungen
+32. Alkoholverbot:
+ kontrolliert
+33. Erhöhte Haftpflichtversicherung:  kontrolliert
+ kontrolliert
+34. Befahren des linken Fahrstreifens in mit Signal
+«Tunnel» bezeichneten Tunneln:
 
-nicht anwendbar
-
-kontrolliert
-
-Anzeige
-
-nicht anwendbar
-
-kontrolliert
-
-Anzeige
-
-nicht anwendbar
-
-kontrolliert
-
-Anzeige
-
-nicht anwendbar
-
-Anzeige
-
-nicht anwendbar
-
-Anzeige
-Anzeige
-Anzeige
-
-nicht anwendbar
-nicht anwendbar
-nicht anwendbar
-
-kontrolliert
-
-OBV
-
-OBV
-
-kontrolliert
-kontrolliert
-kontrolliert
+ Anzeige  nicht anwendbar
+ Anzeige  nicht anwendbar
+ Anzeige  nicht anwendbar
 
 Zusätzliche Angaben
-35. Gegebenenfalls schwerwiegendste Gefahrenkategorie
-Kat. I
+35. Gegebenenfalls schwerwiegendste Gefahrenkategorie  Kat. I  Kat. II  Kat. III
 der festgestellten Verstösse:
+ Sonstige
 36. Ahndung der festgestellten
-Verwarnung
-Geldbusse
-Verstösse:
+ Verwarnung
+ Geldbusse
 (OBV)
+(Verzeigung)
+Verstösse:
 37. Stillgelegt:
-Ja
+ Ja
+ Nein
 38. Bemerkungen:
 39. Uhrzeit/Kontrollende:
 40. Kontrollbehörde/Prüfer/in:
@@ -2029,11 +2010,3 @@ Ja
 Nur ausfüllen, wenn für einen Verstoss von Bedeutung
 Bei Sammelladung unter «Bemerkungen» angeben
 Prüfung auf sichtbare Verstösse
-
-Kat. II
-
-Kat. III
-
-Sonstige
-(Verzeigung)
-Nein
