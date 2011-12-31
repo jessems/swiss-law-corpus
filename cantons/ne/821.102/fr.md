@@ -1,27 +1,23 @@
 ---
 jurisdiction: "NE"
 number: "821.102"
-title: "Arrêté fixant les normes de classification et le montant des subsides en matière d'assurance-maladie obligatoire des soins pour l'année 2011"
+title: "Arrêté fixant les normes de classification et le montant des subsides en matière d'assurance-maladie obligatoire des soins pour l'année 2012"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/54741/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/54743/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10298"
 format: "pdf"
 ---
 
 821.102
-22
+14
 décembre
-2010
+2011
 
 Arrêté
 fixant les normes de classification et le montant des
-subsides en matière d'assurance maladie obligatoire des
-soins pour l'année 2011
-
-Etat au
-er
-1 janvier 2011
+subsides en matière d'assurance-maladie obligatoire des
+soins pour l'année 2012
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941);
@@ -40,8 +36,8 @@ de référence
 
 Article premier Les personnes soumises à l'assurance-maladie obligatoire,
 affiliées auprès d’un assureur autorisé au sens de la législation fédérale, sont
-classifiées dans le courant de l'année 2011 sur la base des données
-disponibles résultant de leur déclaration fiscale 2010.
+classifiées dans le courant de l'année 2012 sur la base des données
+disponibles résultant de leur déclaration fiscale 2011.
 
 Cercle des
 bénéficiaires
@@ -54,7 +50,7 @@ pour le paiement de leurs primes, au sens des articles 9 et 10.
 2
 
 Les limites de revenu déterminant par enfant mineur à charge sont identiques
-à l’année 2010 soit :
+à l’année 2011 soit :
 – 10.240 francs pour le premier enfant
 – 9.000 francs pour second
 – 8.600 francs pour le troisième
@@ -70,7 +66,7 @@ famille dont le revenu déterminant est au maximum de 11.300 francs plus
 
 o
 
-FO 2011 N 3
+FO 2011 N 51
 1)
 RS 832.10
 2)
@@ -168,10 +164,10 @@ classification
 
 Art. 8 1Sous réserve des personnes bénéficiaires de l'aide sociale matérielle
 ou de prestations complémentaires à l'AVS/AI (PC AVS/AI), les bénéficiaires
-
-821.102
 de subsides sont répartis en fonction de leur revenu déterminant dans l'une
 des catégories de classification.
+
+821.102
 2
 
 La catégorie de classification détermine le montant maximum des subsides,
@@ -209,7 +205,7 @@ Catégorie 2
 Catégorie 3
 Catégorie 4
 Catégorie 5
-c) Catégorie OSL
+c) catégorie OSL
 
 égal ou inf. à Fr. 25.900.–
 égal ou inf. à Fr. 28.900.–
@@ -290,15 +286,15 @@ Fr.
 55.–
 55.–
 
-183.–
-183.–
-183.–
-183.–
-183.–
-183.–
-183.–
-183.–
-183.–
+225.–
+225.–
+225.–
+225.–
+225.–
+225.–
+225.–
+225.–
+225.–
 
 Limites de revenu déterminant
 
@@ -369,15 +365,15 @@ Fr.
 55.–
 55.–
 
-183.–
-183.–
-183.–
-183.–
-183.–
-183.–
-183.–
-183.–
-183.–
+225.–
+225.–
+225.–
+225.–
+225.–
+225.–
+225.–
+225.–
+225.–
 
 Limites de revenu déterminant
 
@@ -436,49 +432,49 @@ Aide sociale
 55.–
 55.–
 55.–
-90.–
+89.–
 
-183.–
-183.–
-183.–
-183.–
-183.–
-183.–
-366.–
+225.–
+225.–
+225.–
+225.–
+225.–
+225.–
+375.–
 
-190.–
-142.–
-96.–
-50.–
-25.–
--.366.–
+228.–
+171.–
+101.–
+53.–
+27.–
+-.375.–
 
-195.–
-195.–
-195.–
-195.–
-195.–
-195.–
-390.–
+238.–
+238.–
+238.–
+238.–
+238.–
+238.–
+396.–
 
-218.–
-165.–
-110.–
-59.–
-29.–
--.390.–
+262.–
+198.–
+114.–
+61.–
+30.–
+-.396.–
 
 PC AVS/AI
 
-90.–
+89.–
 
-366.–
+375.–
 
-366.–
+375.–
 
-390.–
+396.–
 
-390.–
+396.–
 
 Catégories
 
@@ -497,21 +493,21 @@ montant maximum prévu est en principe applicable.
 
 Pour les cas de rigueur reconnus au sens de l'article 42, alinéa 2 RALILAMal,
 le subside correspond à celui prévu pour les adultes en formation initiale.
-
-4
-
-821.102
 Revenu
 déterminant
 
 Art. 13 1Le revenu déterminant se fonde sur les données disponibles
-résultant de la déclaration fiscale 2010 et se compose:
+résultant de la déclaration fiscale 2011 et se compose:
 a) du revenu effectif tel qu'il ressort du chiffre 5.5 (colonne revenu) de la
 déclaration fiscale, à l'exclusion des valeurs locatives privées (chiffres 4.1 et
 4.2), et sous seules déductions des cotisations AVS/AI/APG/AC versées par
 des assurés sans activité lucrative (chiffre 6.7), des dépenses
 professionnelles liées au revenu d'une activité dépendante principale
 (chiffre 6.4), des frais pour activité dépendante accessoire (chiffre 6.5) et
+
+4
+
+821.102
 des pensions alimentaires versées au conjoint divorcé et/ou pour enfants
 (chiffre 6.10). Les alinéas 3, 4 et 5 du présent article sont réservés;
 b) du dixième de la fortune effective selon le chiffre 6.13 (colonne fortune)
@@ -565,10 +561,6 @@ b) la situation financière de ses parents.
 
 En cas de cessation de la formation initiale, l'assuré est tenu d'en informer
 l'OCAM sans délai afin que la classification soit adaptée en conséquence.
-
-5
-
-821.102
 Classification
 présumée des
 adultes
@@ -590,64 +582,73 @@ charge.
 Dates d'effet de la
 classification
 
-Art. 17 1Lorsque la déclaration fiscale 2010 a été déposée par l'assuré dans
+Art. 17 1Lorsque la déclaration fiscale 2011 a été déposée par l'assuré dans
 le délai ordinaire prescrit par le service des contributions, la classification
-prend effet au 1er janvier 2011 si elle est en sa faveur, au 1er du mois suivant si
+
+5
+
+821.102
+prend effet au 1er janvier 2012 si elle est en sa faveur, au 1er du mois suivant si
 elle est en sa défaveur.
 2
 
 Lorsqu'un délai supplémentaire a été accordé par le service des contributions
-pour le dépôt de la déclaration fiscale 2010, la classification prend effet au 1er
-janvier 2011 si elle est en faveur de l'assuré, au 1er avril 2011 si elle est en sa
+pour le dépôt de la déclaration fiscale 2011, la classification prend effet au 1er
+janvier 2012 si elle est en faveur de l'assuré, au 1er avril 2012 si elle est en sa
 défaveur.
 3
 
-Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2010 dans
+Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2011 dans
 le délai ordinaire imparti par le service des contributions sans avoir obtenu de
 ce service un délai supplémentaire, il est classifié d'office dans la catégorie des
-personnes non bénéficiaires avec effet au 1er avril 2011. L'assuré peut
+personnes non bénéficiaires avec effet au 1er avril 2012. L'assuré peut
 demander à bénéficier d'une classification intermédiaire au sens de l'article 18,
 alinéa 3, LILAMal.
 4
 
-Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2010 dans
+Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale 2011 dans
 le délai supplémentaire accordé par le service des contributions, il est classifié
 d'office dans la catégorie des personnes non bénéficiaires avec effet au 1er
-avril 2011. L'assuré peut demander à bénéficier d'une classification
+avril 2012. L'assuré peut demander à bénéficier d'une classification
 intermédiaire au sens de l'article 18, alinéa 3, LILAMal.
-Communication de Art. 18 1L'office cantonal de l’assurance-maladie (ci-après : OCAM)
+Communication de Art. 18 1L'office
+cantonal de l’assurance-maladie (ci-après: OCAM)
 la classification
-communique aux assurés de condition indépendante au sens fiscal leur
+communique
+aux
+assurés
+de condition indépendante au sens fiscal leur
 annuelle
-éventuelle qualité de bénéficiaires potentiels dès que les données
+éventuelle
+qualité
+de
+bénéficiaires
+potentiels dès que les données
 a) assurés
-déterminantes résultant de leur déclaration fiscale 2010 sont établies.
+déterminantes résultant de leur déclaration fiscale 2011 sont établies.
 indépendants
 2
 
 Une liste de mutations est adressée à l’assureur conventionné dès que la
-demande prévue à l’article 33a alinéa 3 RALILAMal est déposée.
+demande prévue à l’article 33a, alinéa 3, RALILAMal est déposée.
 b) autres assurés
 
 Art. 19 1L'OCAM communique aux assurés bénéficiaires leur classification
-dès que les données déterminantes résultant de leur déclaration fiscale 2010
+dès que les données déterminantes résultant de leur déclaration fiscale 2011
 sont établies.
 2
 
 Une liste de mutations est adressée à l’assureur conventionné.
 
-6
-
-821.102
 Comparaison et
 restitution de
 subside
 
 Art. 20 1L'OCAM procède, sur la base des données de la taxation définitive
-2010 rendue par le service des contributions dès l'année 2011, à une
+2011 rendue par le service des contributions dès l'année 2012, à une
 comparaison entre le droit au subside fondé sur la classification résultant des
-données de la déclaration fiscale remplie en 2010 (déclaration 2009) et le droit
-résultant des données de la taxation définitive valable pour l'année 2010.
+données de la déclaration fiscale remplie en 2011 (déclaration 2010) et le droit
+résultant des données de la taxation définitive valable pour l'année 2011.
 2
 
 Lorsque la différence de revenu déterminant résultant de la comparaison
@@ -667,11 +668,15 @@ moyen de la formule officielle éditée par l'OCAM.
 
 Cette formule doit être remplie, datée, signée, indiquer ses motifs et être
 accompagnée de toutes pièces justificatives utiles.
+
+6
+
+821.102
 Abrogation
 
 Art. 23 L'arrêté fixant les normes de classification et le montant des subsides
-en matière d'assurance-maladie obligatoire des soins, du 22 décembre 2009
-est abrogé.
+en matière d'assurance-maladie obligatoire des soins, du 22 décembre 2010
+est abrogé5).
 
 Entrée en vigueur
 et publication
@@ -680,11 +685,15 @@ Art. 24
 
 1
 
-Le présent arrêté entre en vigueur avec effet au 1er janvier 2011.
+Le présent arrêté entre en vigueur avec effet au 1er janvier 2012.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+5)
+
+FO 2011 N° 3
 
 7
