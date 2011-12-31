@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1096_1096_1096"
 title: "Loi fédérale du 9 octobre 1987 concernant l'encouragement de l'instruction de jeunes Suisses et Suissesses de l'étranger (Loi sur l'instruction des Suisses de l'étranger, LISE)"
 short: "LISE"
 lang: "fr"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1096_1096_1096/20080801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1096_1096_1096-20080801-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1096_1096_1096/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1096_1096_1096-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de jeunes Suisses et Suissesses de l’étranger
 418.0
 
 (Loi sur l’instruction des Suisses de l’étranger, LISE)
-du 9 octobre 1987 (Etat le 1er août 2008)
+du 9 octobre 1987 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 45bis de la constitution1,
@@ -51,13 +51,6 @@ subventionnées.
 2 La reconnaissance de l’enseignement secondaire du deuxième degré est soumise à
 
 des conditions spéciales.
-Art. 3
-
-Conditions auxquelles une école est reconnue
-
-1 Le Conseil fédéral, après avoir consulté le canton de patronage, reconnaît à une
-
-école le droit d’être subventionnée lorsque celle-ci:
 
 RO 1988 1096
 1
@@ -68,9 +61,15 @@ FF 1987 I 105
 1
 
 418.0
+Art. 3
 
 Ecoles suisses à l'étranger
 
+Conditions auxquelles une école est reconnue
+
+1 Le Conseil fédéral, après avoir consulté le canton de patronage, reconnaît à une
+
+école le droit d’être subventionnée lorsque celle-ci:
 a.
 
 est neutre sur le plan politique et confessionnel et ne vise aucun but lucratif;
@@ -135,21 +134,19 @@ du deuxième degré est reconnu
 
 Le Conseil fédéral reconnaît à une école le droit d’être subventionnée pour l’enseignement secondaire du deuxième degré lorsqu’elle remplit les conditions prévues à
 l’art. 3; l’enseignement secondaire du deuxième degré doit en outre:
-
+a.
 2
 
-a.
-
 compter au moins douze élèves suisses;
+
+Encouragement de l'instruction. LF
+
+418.0
 
 b.
 
 prévoir, dans son programme, l’enseignement d’au moins deux langues
 nationales suisses;
-
-Encouragement de l'instruction – LF
-
-418.0
 
 c.
 
@@ -220,7 +217,6 @@ Surveillance
 
 La représentation suisse à l’étranger veille à ce que l’école respecte la présente loi, le
 département exerçant la haute surveillance. Dans le domaine pédagogique, la surveillance de l’école incombe au canton de patronage.
-
 3
 
 418.0
@@ -264,7 +260,8 @@ et des classes secondaires du premier degré selon des plans d’études suisses
 
 d.
 
-contributions aux frais afférents à des cours portant entre autres sur la connaissance de la Suisse et de ses réalités ou sur une ou plusieurs langues
+contributions aux frais afférents à des cours portant entre autres sur la
+connaissance de la Suisse et de ses réalités ou sur une ou plusieurs langues
 nationales suisses;
 
 e.
@@ -290,25 +287,32 @@ Art. 11
 
 Commission
 
-1 Le département institue une commission comprenant des représentants des princi-
+1 Le
 
-pales autorités et organisations intéressées.
+Conseil fédéral institue une commission comprenant des représentants des
+principales autorités et organisations intéressées.3
+
+3
+
+4
+
+Nouvelle teneur selon le ch. I 2.1 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+
+Encouragement de l'instruction. LF
+
+418.0
+
 2 La commission est l’organe consultatif du département pour l’application de la pré-
 
 sente loi.
-4
-
-Encouragement de l'instruction – LF
-
 Art. 12
-
-418.0
 
 Réserve du droit étranger
 
 Le département peut autoriser des dérogations à la présente loi si cela est nécessaire
 en raison de dispositions impératives du pays de résidence.
-Art. 133
+Art. 134
 
 Section 5
 
@@ -323,8 +327,8 @@ Art. 15
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 4 octobre 1974 sur l’aide aux écoles suisses à l’étranger4 est abrogée.
-Art. 165
+La loi fédérale du 4 octobre 1974 sur l’aide aux écoles suisses à l’étranger5 est abrogée.
+Art. 166
 Art. 17
 
 Référendum et entrée en vigueur
@@ -332,19 +336,19 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 19886
+Date de l’entrée en vigueur: 1er juillet 19887
 
-3
 4
 5
 6
+7
 
 Abrogé par le ch. 38 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [RO 1975 2385]
-Abrogé par le ch. II 19 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-ACF du 29 juin 1988 (RO 1988 1100)
+Abrogé par le ch. II 19 de la LF du 20 mars 2008 (Mise à jour formelle du droit fédéral),
+avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+ACF du 29 juin 1988
 
 5
 

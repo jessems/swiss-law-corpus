@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/1096_1096_1096"
 title: "Legge federale del 9 ottobre 1987 concernente il promovimento del l'istruzione dei giovani Svizzeri all'estero (LISE)"
 short: "LISE"
 lang: "it"
-version: "2008-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1096_1096_1096/20080801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1096_1096_1096-20080801-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1096_1096_1096/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1096_1096_1096-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ dei giovani Svizzeri all’estero
 418.0
 
 (LISE)
-del 9 ottobre 1987 (Stato 1° agosto 2008)
+del 9 ottobre 1987 (Stato 1° gennaio 2012)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 45bis della Costituzione federale1;
@@ -147,7 +147,7 @@ di docenti principali svizzeri, nonché alla situazione della scuola.
 residenza prescriva l’assunzione di docenti autoctoni.
 2
 
-Istruzione dei giovani Svizzeri all’estero – LF
+Istruzione dei giovani Svizzeri all’estero. LF
 
 418.0
 
@@ -258,9 +258,9 @@ Art. 11
 
 Commissione
 
-1 Il Dipartimento istituisce una commissione comprendente rappresentanti delle prin-
+1 Il Consiglio federale istituisce una commissione comprendente rappresentanti delle
 
-cipali autorità e organizzazioni interessate.
+principali autorità e organizzazioni interessate.3
 2 La Commissione è l’organo consultivo del Dipartimento per l’applicazione della
 
 presente legge.
@@ -269,7 +269,7 @@ Art. 12
 Riserva del diritto estero
 
 Il Dipartimento può autorizzare deroghe alla presente legge qualora lo esigano prescrizioni imperative del Paese di residenza.
-Art. 133
+Art. 134
 
 Sezione 5: Disposizioni finali
 Art. 14
@@ -278,15 +278,16 @@ Esecuzione
 
 Il Consiglio federale è incaricato d’eseguire la presente legge; emanerà all’uopo le
 necessarie disposizioni.
-
 3
+4
 
 4
 
+Nuovo testo giusta il n. I 2.1 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
 Abrogato dal n. 38 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale,
-con effetto dal 1° gen. 2007 (RS 173.32).
+con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
 
-Istruzione dei giovani Svizzeri all’estero – LF
+Istruzione dei giovani Svizzeri all’estero. LF
 
 Art. 15
 
@@ -294,9 +295,9 @@ Art. 15
 
 Diritto previgente: abrogazione
 
-La legge federale del 4 ottobre 19744 concernente l’aiuto alle scuole svizzere
+La legge federale del 4 ottobre 19745 concernente l’aiuto alle scuole svizzere
 all’estero è abrogata.
-Art. 165
+Art. 166
 Art. 17
 
 Referendum ed entrata in vigore
@@ -304,16 +305,16 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà al referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° luglio 19886.
+Data dell’entrata in vigore: 1° luglio 19887
 
-4
 5
 6
+7
 
 [RU 1975 2385]
 Abgrogato dal n. II 19 della LF del 20 mar. 2008 concernente l’aggiornamento formale del
-diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437 3453; FF 2007 5575).
-DCF del 29 giu. 1988 (RU 1988 1100)
+diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+DCF del 29 giu. 1988).
 
 5
 
