@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "860.111"
 title: "Verordnung über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/102091/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/102114/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19815"
 format: "pdf"
 ---
@@ -47,11 +47,17 @@ erbracht werden können,
 
 c
 
-fachlich kompetentes Personal verfügbar ist und
+fachlich kompetentes Personal verfügbar ist,
 
 d
 
-eine sinnvolle Aufgabenteilung zwischen Fach- und Administrativpersonal erfolgt.
+eine sinnvolle Aufgabenteilung zwischen Fach- und Administrativpersonal erfolgt,
+
+e
+
+für die interinstitutionelle Zusammenarbeit (IIZ) eine Ansprechperson zur Verfügung steht und die
+mit den Betroffenen im Rahmen der IIZ-Assessments erarbeiteten Empfehlungen umgesetzt
+werden können. [Eingefügt am 2. 11. 2011]
 
 Art. 3
 2. Mindestgrösse
@@ -76,57 +82,91 @@ Fachleuten gewährleistet werden.
 3 Das Sozialamt (SOA) der Gesundheits- und Fürsorgedirektion (GEF) entscheidet, ob der Sozialdienst
 
 diesen Anforderungen genügt.
-Art. 4
-Konsultationskommission
-1. Aufgaben
 
-1 Die Konsultationskommission ist ein beratendes Organ von Kanton und Gemeinden für die Umsetzung
+Art. 4 [Fassung vom 2. 11. 2011]
+Kommission für Sozial- und Existenzsicherungspolitik
+1. Ziele
+1 Die Kommission berät den Regierungsrat, die Verwaltung und die Gemeinden bei der Umsetzung des
 
-der Sozialhilfegesetzgebung.
-2 Sie hat insbesondere die Aufgaben,
+Sozialhilfegesetzes und richtet ihre Arbeit auf eine ganzheitliche Sozial- und Existenzsicherungspolitik des
+Kantons aus.
+2 Die Ganzheitlichkeit der Existenzsicherungspolitik liegt in der Koordination und Vernetzung der
 
+Sozialhilfegesetzgebung mit anderen Rechts- und Politikbereichen, die direkte oder indirekte
+Auswirkungen auf die Existenzsicherung der Bevölkerung haben, namentlich die Bildungs-, Steuer- oder
+Arbeitsmarktgesetzgebung.
+Art. 5 [Fassung vom 2. 11. 2011]
+2. Aufgaben
+Die Kommission
 a
 
-den Informations- und Erfahrungsaustausch zwischen Kanton und Gemeinden zu fördern,
+nimmt Stellung und gibt Empfehlungen ab zu grundlegenden Fragen und
+Rechtsetzungsprojekten mit Bezug zur Sozial- und Existenzsicherungspolitik,
 
 b
 
-zu Erlassen im Sozialbereich Stellung zu nehmen und
+verfolgt die kantonale, gesamtschweizerische und internationale Entwicklung der Sozial- und
+Existenzsicherungspolitik,
 
 c
 
-Geschäfte zu beurteilen, die ihr von der GEF oder von den Gemeinden unterbreitet werden.
+fördert den Informations- und Erfahrungsaustausch zwischen Kanton, Gemeinden,
+Fachorganisationen und Sozialpartnern in Fragen der Sozial- und Existenzsicherungspolitik,
 
-Art. 5
-2. Zusammensetzung
+d
+
+nimmt zu Fragen und Projekten Stellung, die ihr vom Regierungsrat, der Gesundheits- und
+Fürsorgedirektion oder von Gemeinden unterbreitet werden.
+
+Art. 6 [Fassung vom 2. 11. 2011]
+3. Zusammensetzung
 1 Die Kommission wird von der Gesundheits- und Fürsorgedirektorin oder vom Gesundheits- und
 
-Fürsorgedirektor präsidiert und setzt sich aus Vertretungen von Kanton und Gemeinden zusammen.
-2 Bei der Bestellung der Kommission ist darauf zu achten, dass die verschiedenen Landesteile und
+Fürsorgedirektor präsidiert und setzt sich zusammen aus höchstens
+a
 
-Gemeinden unterschiedlicher Grösse angemessen vertreten sind.
-3 Die Kommission kann zur Erörterung bestimmter Fragen Expertinnen und Experten sowie Vertreterinnen
+sieben Vertreterinnen und Vertretern der Kantonsverwaltung,
 
-und Vertreter von Leistungserbringern und Fachorganisationen beiziehen
-Art. 6
-3. Wahl
-Die Mitglieder der Kommission werden vom Regierungsrat auf Antrag der GEF gewählt, wobei den
-Verbänden der Gemeinden ein Vorschlagsrecht zusteht.
-Art. 7
-4. Organisation und Geschäftsgang
-1 Die Kommission wird von der Präsidentin oder vom Präsidenten mindestens einmal jährlich einberufen.
-2 Die Kommission konstituiert sich selbst.
-3 Die weitere Organisation und der Geschäftsgang werden in einem von der GEF erlassenen
+b
+
+drei Vertreterinnen und Vertretern der Gemeinden,
+
+c
+
+fünf Vertreterinnen und Vertretern des Grossen Rates,
+
+d
+
+acht Vertreterinnen und Vertretern von Fachorganisationen,
+
+e
+
+zwei Vertreterinnen und Vertretern der Sozialpartner.
+
+2 Die Vertreterinnen und Vertreter der Kantonsverwaltung haben kein Stimmrecht.
+3 Die Kommission kann zur Erörterung bestimmter Fragen Expertinnen und Experten beiziehen.
+
+Art. 7 [Fassung vom 2. 11. 2011]
+4. Ernennung, Amtsdauer, Organisation und Geschäftsgang
+1 Die Mitglieder der Kommission werden auf Antrag der GEF vom Regierungsrat ernannt. Sie können sich
+
+im Verhinderungsfall an Sitzungen vertreten lassen.
+2 Die Amtsdauer beträgt vier Jahre. Die Mitglieder sind wieder wählbar.
+3 Die Kommission wird von der Präsidentin oder vom Präsidenten mindestens zweimal jährlich einberufen.
+4 Sie konstituiert sich selbst.
+5 Die weitere Organisation und der Geschäftsgang werden in einem von der Kommission erlassenen
 
 Organisations- und Geschäftsreglement geregelt.
 2. Leistungsangebote der individuellen Sozialhilfe (Art. 22 bis 57 SHG)
 2.1 Wirtschaftliche Hilfe
-Art. 8 [Fassung vom 1. 7. 2009]
+Art. 8 [Fassung vom 2. 11. 2011]
 Ausrichtung und Bemessung der wirtschaftlichen Hilfe
-Die Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe (SKOS-Richtlinien [Die SKOSRichtlinien können bei der Schweizerischen Konferenz für Sozialhilfe, Mühleplatz 3, Postfach, 3000 Bern 13,
-bezogen werden.]) der Schweizerischen Konferenz für Sozialhilfe in der Fassung der vierten überarbeiteten
-Ausgabe vom April 2005 mit den Ergänzungen 12/05, 12/07 und 12/08 sind verbindlich, soweit das
-Sozialhilfegesetz und diese Verordnung keine andere Regelung vorsehen.
+
+Die Richtlinien für die Ausgestaltung und Bemessung der Sozialhilfe der Schweizerischen Konferenz für
+Sozialhilfe (SKOS-Richtlinien) [Die SKOS-Richtlinien können bei der Schweizerischen Konferenz für Sozialhilfe, Monbijoustrasse 22, Postfach, 3000 Bern 14, bezogen werden.] in der Fassung der vierten überarbeiteten
+Ausgabe vom April 2005 mit den Ergänzungen 12/05, 12/07, 12/08 und 12/10 sind für den Vollzug der
+individuellen Sozialhilfe verbindlich, soweit das Sozialhilfegesetz und diese Verordnung keine andere
+Regelung vorsehen.
 Art. 8a [Fassung vom 27. 10. 2010]
 Integrationszulagen
 1 Jede bedürftige Person, welche die obligatorische Schulzeit oder das 16. Lebensjahr vollendet hat und
@@ -192,6 +232,7 @@ Anspruch auf eine Integrationszulage gemäss Artikel 8a Absatz 2 Buchstabe c. [F
 3 Der Einkommensfreibetrag wird bei der Berechnung, ob eine Bedürftigkeit vorliegt, als Abzug vom
 
 anrechenbaren Einkommen berücksichtigt. [Eingefügt am 17. 1. 2007]
+
 Art. 8e [Eingefügt am 21. 9. 2005]
 2. Bemessung
 1 Der Freibetrag beträgt bis zu einem Beschäftigungsgrad von 20 Prozent 200 Franken pro Monat und
@@ -221,7 +262,6 @@ jeweils 100 Franken höher.
 
 Einkommensfreibetrag auf 200 bis 400 Franken pro Monat, entsprechend dem Beschäftigungsgrad,
 beschränkt.
-
 Art. 8f [Eingefügt am 21. 9. 2005]
 Höchstgrenze
 Integrationszulagen und Einkommensfreibeträge dürfen pro Haushalt bis zu fünf Personen 850 Franken
@@ -236,14 +276,36 @@ anzunehmen.
 
 und Integrationsmassnahmen gilt grundsätzlich als zumutbar, sofern eine Person nicht aus
 gesundheitlichen Gründen oder wegen Betreuungsaufgaben daran verhindert ist.
-Art. 8h [Eingefügt am 17. 10. 2007]
+Art. 8h [Fassung vom 2. 11. 2011]
 Krankenkassenprämien
-Bei der Berechnung der wirtschaftlichen Hilfe sind Prämienanteile der obligatorischen
-Krankenpflegeversicherung, welche den Betrag der Prämienverbilligung gemäss Artikel 11 der kantonalen
-Krankenversicherungsverordnung vom 25. Oktober 2000 (KKVV [BSG 842.111.1]) übersteigen, nicht als
-anrechenbarer Aufwand mit einzubeziehen.
+1 Personen, die Leistungen der Sozialhilfe beziehen, werden zusätzlich zur ordentlichen
+
+Prämienverbilligung gemäss Artikel 11 der Kantonalen Krankenversicherungsverordnung vom 25. Oktober
+2000 (KKVV) [BSG 842.111.1] folgende Leistungen gewährt:
+a
+
+bis zum Ende des Kalenderjahres, auf das hin die obligatorische Krankenpflegeversicherung
+frühestmöglich gewechselt werden kann, ein Betrag, der zusammen mit der ordentlichen
+Prämienverbilligung der ganzen Prämie der jeweiligen obligatorischen Krankenkassenprämie
+entspricht,
+
+b
+
+nach Ablauf dieses Termins ein Betrag, der zusammen mit der ordentlichen Prämienverbilligung
+der ganzen Prämie für die obligatorische Krankenpflegeversicherung innerhalb der 20
+günstigsten Krankenkassen bei tiefster Franchise nach Alterskategorie und Prämienregion
+entspricht.
+
+2 Bei der Berechnung der wirtschaftlichen Hilfe sind Prämienanteile der obligatorischen
+
+Krankenpflegeversicherung, welche die ordentliche Prämienverbilligung und den Betrag gemäss Absatz 1
+übersteigen, nicht als anrechenbarer Aufwand mit einzubeziehen.
+3 Der Sozialdienst richtet die Prämienanteile, welche die ordentliche Prämienverbilligung übersteigen,
+
+direkt dem Krankenversicherer aus.
 Art. 9
 Einkommenspfändung
+
 Die wirtschaftliche Hilfe wird bei einer laufenden Einkommenspfändung nach dem betreibungsrechtlichen
 Existenzminimum bemessen, sofern dieses unter dem Ansatz der SKOS-Richtlinien liegt.
 Art. 10
@@ -253,6 +315,23 @@ Schuldentilgung
 
 getilgt werden, wenn dadurch eine bestehende oder drohende Notlage behoben oder vermieden werden
 kann.
+Art. 10a [Eingefügt am 2. 11. 2011]
+Gesetzliche Grundpfandrechte
+Keine Verpflichtung gemäss Artikel 34 Absatz 4 SHG zur Eintragung eines gesetzlichen
+Grundpfandrechts besteht, wenn
+a
+
+zum Zeitpunkt des Eintritts der Bedürftigkeit bereits feststeht, wann sie wegfällt, und sie weniger
+als sechs Monate dauert,
+
+b
+
+der Verkauf des Grundstücks bereits feststeht oder
+
+c
+
+der amtliche Wert des Grundstücks weniger als 50 000 Franken beträgt.
+
 Art. 11 [Fassung vom 14. 10. 2009]
 Personen des Asylbereichs
 Falls die Trägerschaft eines Sozialdienstes den Vollzug der Sozialhilfe für vorläufig Aufgenommene, die
@@ -260,7 +339,8 @@ sich länger als seit sieben Jahren in der Schweiz aufhalten, an eine andere öf
 Trägerschaft überträgt, kommen die Artikel 34 ff. über den Einbezug von Besoldungs- und
 Weiterbildungsaufwendungen zum Lastenausgleich zur Anwendung.
 Art. 11a [Eingefügt am 20. 10. 2004]
-Berechnung der Rückerstattung
+Rückerstattung
+1. Berechnung [Fassung vom 2. 11. 2011]
 1 Bei der Berechnung der Rückerstattung ist bei Personen mit Kindern, denen wirtschaftliche Hilfe als
 
 Haushaltseinheit gewährt worden ist, der auf die Kinder entfallende nicht rückerstattungspflichtige Betrag
@@ -269,13 +349,47 @@ zugeordnet werden kann.
 2 Der Zinssatz für die Berechnung der Rückerstattung bei unrechtmässig bezogener wirtschaftlicher Hilfe
 
 entspricht dem vom Regierungsrat jährlich festgelegten Zinssatz für ausstehende Steuerbeträge.
+Art. 11b [Eingefügt am 2. 11. 2011]
+2. Wirtschaftliche Verhältnisse
+Eine wesentliche Verbesserung der wirtschaftlichen Verhältnisse im Sinne von Artikel 40 Absatz 1 SHG
+liegt dann vor, wenn die Person, die wirtschaftliche Hilfe bezogen hat,
+a
+
+ein Einkommen erzielt, das über dem erweiterten Bedarf gemäss Kapitel H. 9 der SKOSRichtlinien liegt oder
+
+b
+
+ein Vermögen aufweist, das über dem Betrag von Kapitel E. 3.1 der SKOS-Richtlinien liegt.
+
+Art. 11c [Eingefügt am 2. 11. 2011]
+3. Härtefall
+Ein Härtefall im Sinne von Artikel 43 Absatz 3 SHG liegt namentlich dann vor, wenn die Rückerstattung
+a
+
+die Erreichung der gemäss Artikel 27 Absatz 1 SHG vereinbarten Ziele verhindert,
+
+b
+
+die Integration gefährdet,
+
+c
+
+aufgrund der gesamten Umstände unbillig erscheint oder
+
+d
+
+unter Berücksichtigung der finanziellen und persönlichen Situation unverhältnismässig erscheint.
+
 2.2 Zuständigkeit
+Art. 11d [Eingefügt am 2. 11. 2011]
+Wohnsitz
+Die Gemeinde, in der die bedürftige Person ihre Ausweisschriften hinterlegt hat, gilt als
+Wohnsitzgemeinde, wenn nicht nachgewiesen ist, dass der Wohnsitz sich nicht dort befindet.
 Art. 12
 Aufenthaltsgemeinde
 1 Als Aufenthaltsgemeinde gemäss Artikel 46 Absatz 2 SHG [BSG 860.1] zuständig ist diejenige
 
 Gemeinde, in der die Bedürftigkeit aufgetreten ist.
-
 2 Die Zuständigkeit der Aufenthaltsgemeinde bleibt bestehen, bis ein Wohnsitz oder neuer Aufenthalt
 
 begründet wird oder bis die Wohnsitzgemeinde Hilfe zu gewähren imstande ist. Die Unterbringung in einer
@@ -324,6 +438,7 @@ Art. 18
 1 Der Rücktritt von der burgerlichen Sozialhilfe erfolgt durch Abgabe einer entsprechenden Erklärung an
 
 das SOA.
+
 2 Mit dem Rücktritt wird die Burgergemeinde und die burgerliche Korporation burgergutsbeitragspflichtig.
 3 Die Wiederaufnahme der burgerlichen Sozialhilfe nach dem Rücktritt ist nicht zulässig.
 
@@ -336,7 +451,6 @@ burgerlichen Sozialhilfe nach vorgängiger Mahnung entziehen.
 2 Die Folgen des Entzugs sind die gleichen wie beim Rücktritt.
 
 Art. 20 [Fassung vom 21. 9. 2005]
-
 Burgergutsbeiträge
 1. Beitrags- und Bemessungsperiode
 1 Das SOA setzt die Burgergutsbeiträge jeweils für eine vierjährige Beitragsperiode fest.
@@ -377,6 +491,76 @@ Uneinbringlichkeit (Bezugsverordnung, BEZV [BSG 661.733]).
 4 Das SOA kann Burgergemeinden und burgerliche Korporationen bei Vorliegen einer grossen Härte für
 
 jeweils ein Jahr von der Beitragspflicht befreien.
+2.3 Sozialinspektion [Eingefügt am 2. 11. 2011]
+Art. 23a [Eingefügt am 2. 11. 2011]
+Anforderungsprofil
+1 Die Sozialinspektorinnen und Sozialinspektoren verfügen über eine abgeschlossene und anerkannte
+
+Ausbildung auf Tertiärstufe oder eine gleichwertige Ausbildung
+a
+
+im juristischen Bereich,
+
+b
+
+im Sozialbereich oder
+
+c
+
+im Sicherheitsbereich.
+
+2 Sie verfügen über die erforderlichen Rechtskenntnisse, insbesondere im Bereich des Sozialhilferechts
+
+und des Verfahrensrechts.
+Art. 23b [Eingefügt am 2. 11. 2011]
+Sozialinspektionsauftrag
+1 Aufträge für Sozialinspektionen werden schriftlich erteilt. 2 Sie müssen namentlich folgende Angaben
+
+enthalten:
+a
+
+die erforderlichen Personendaten der betroffenen Person,
+
+b
+
+eine Beschreibung des Verdachts und die ihn begründenden Tatsachen,
+
+c
+
+die Ergebnisse der bereits erfolgten Abklärungen,
+
+d
+
+eine klare Umschreibung der erforderlichen Abklärungen und der Beweismittel, die eingesetzt
+werden dürfen,
+
+e
+
+bei Beweismitteln gemäss Artikel 50c Absatz 2 SHG eine zeitliche Begrenzung.
+
+2 Treten im Verlauf einer Sozialinspektion neue Verdachtsmomente auf, die ebenfalls anhand einer
+
+Sozialinspektion abgeklärt werden sollen, so ist dafür ein neuer Auftrag erforderlich.
+3 Es ist zu gewährleisten, dass die zur Beweisaufnahme ermächtigten Sozialinspektorinnen und
+
+Sozialinspektoren über die im betreffenden Fall erforderlichen Sprachkenntnisse verfügen.
+Art. 23c [Eingefügt am 2. 11. 2011]
+Ermächtigung zur Beweisaufnahme
+1 Die Sozialinspektorinnen und Sozialinspektoren müssen zur Aufnahme von Beweismitteln ermächtigt
+
+sein.
+2 Sozialinspektorinnen und Sozialinspektoren, die mittels Einzelauftrag für eine Sozialinspektion
+
+beauftragt werden, sind zur Aufnahme von Beweismitteln berechtigt.
+Art. 23d [Eingefügt am 2. 11. 2011]
+Berichterstattung
+1 Die Sozialdienste erstatten dem SOA Ende September jeden Jahres Bericht über die durchgeführten
+
+Sozialinspektionen.
+2 Der Bericht enthält Angaben über die Anzahl der Sozialinspektionen, die Ergebnisse, die Sanktionen,
+
+die Dauer und Kosten der Abklärungen sowie gegebenenfalls die Namen der vom Sozialdienst
+beauftragten Dritten.
 3. Leistungsangebote der institutionellen Sozialhilfe (Art. 58 bis 77 SHG)
 3.1 Leistungserbringer
 Art. 24
@@ -393,9 +577,114 @@ Beiträgen abgegolten.
 2 Die Gewährung der kantonalen und kommunalen Beiträge richtet sich nach den Bestimmungen des
 
 Staatsbeitragsgesetzes vom 16. September 1992 [BSG 641.1] (StBG) und der Staatsbeitragsverordnung
-vom 23. März 1994 [BSG 641.111] (StBV).
-Art. 26 [Fassung vom 21. 9. 2005]
 
+vom 23. März 1994 [BSG 641.111] (StBV).
+Art. 25a [Eingefügt am 2. 11. 2011]
+Pflegekosten im stationären Bereich
+1. Beitrag des Kantons
+1 Das Alters- und Behindertenamt (ALBA) vergütet den Erbringern von Leistungen der stationären Pflege
+
+die nicht von den Sozialversicherungen und den Leistungsempfängerinnen und Leistungsempfängern
+gedeckten Pflegekosten der Leistungsempfängerinnen und Leistungsempfänger mit Wohnsitz im Kanton
+Bern:
+CHF
+a
+
+bei Pflegestufe 1
+
+0.00
+
+b
+
+bei Pflegestufe 2
+
+0.00
+
+c
+
+bei Pflegestufe 3
+
+2.80
+
+d
+
+bei Pflegestufe 4
+
+14.45
+
+e
+
+bei Pflegestufe 5
+
+26.10
+
+f
+
+bei Pflegestufe 6
+
+37.75
+
+g
+
+bei Pflegestufe 7
+
+49.40
+
+h
+
+bei Pflegestufe 8
+
+61.05
+
+i
+
+bei Pflegestufe 9
+
+72.70
+
+k
+
+bei Pflegestufe 10
+
+84.35
+
+l
+
+bei Pflegestufe 11
+
+96.00
+
+m
+
+bei Pflegestufe 12
+
+107.65
+
+2 Die Leistungserbringer müssen für ihre Leistungen folgende Angaben separat ausweisen:
+
+a
+
+das Total der Pflegekosten der entsprechenden Pflegestufe,
+
+b
+
+den Finanzierungsanteil der Krankenversicherer,
+
+c
+
+den Finanzierungsanteil des Kantons,
+
+d
+
+den Finanzierungsanteil der Leistungsempfängerin oder des Leistungsempfängers, unterteilt in
+Anteil Pflege und Anteil Hotellerie.
+
+Art. 25b [Eingefügt am 2. 11. 2011]
+2. Kostenbeteiligung der Leistungsempfängerinnen und Leistungsempfänger
+Die Kostenbeteiligung der Leistungsempfängerinnen und Leistungsempfänger an den Pflegekosten
+entspricht maximal der nach Artikel 25a Absatz 5 des Bundesgesetzes vom 18. März 1994 über die
+Krankenversicherung (KVG) [SR 832.10] zulässigen Beteiligung.
+Art. 26 [Fassung vom 21. 9. 2005]
 Ausgabenbefugnisse
 1 Die Bau- und Investitionsbeiträge des Kantons werden vom Regierungsrat bewilligt.
 2 Die GEF bewilligt die Bau- und Investitionsbeiträge des Kantons im Rahmen der ihr gemäss Artikel 152
@@ -406,6 +695,7 @@ der Verordnung vom 3. Dezember 2003 über die Steuerung von Finanzen und Leistun
 4 Die Beiträge der Gemeinden werden von dem für die Bewilligung der Ausgabe zuständigen
 
 Gemeindeorgan bewilligt.
+
 Art. 27
 Festsetzung der Beiträge
 1 Die Beiträge an die Leistungserbringer werden grundsätzlich leistungsorientiert und soweit möglich
@@ -460,7 +750,6 @@ Art. 32
 1 Die Beiträge des Kantons an die Leistungserbringer im Bereich der institutionellen Sozialhilfe sind
 
 lastenausgleichsberechtigt im Rahmen der vorstehenden Bestimmungen über die Leistungsabgeltung
-
 (Artikel 25ff.).
 2 Als lastenausgleichsberechtigte Aufwendungen für weitere Massnahmen gelten die Aufwendungen für
 
@@ -470,6 +759,54 @@ SHG.
 
 Aufwendungen im Rahmen der kantonalen Sozialhilfezuständigkeit gemäss Artikel 46 Absatz 4 SHG,
 abzüglich allfälliger Kostenvergütungen Dritter.
+4 Der Kanton führt die Differenz zwischen den Bonus- und Maluszahlungen gemäss Artikel 80d Absatz 3
+
+und 4 SHG dem Lastenausgleich zu. [Eingefügt am 2. 11. 2011]
+
+Art. 32a [Eingefügt am 2. 11. 2011]
+Sozialinspektion
+1. Sozialinspektorate der Gemeinden
+1 Das SOA vergütet den Gemeinden, die eigene Sozialinspektorate führen, pro anrechenbare Stelle eine
+
+Besoldungskostenpauschale in der Höhe des Betrags gemäss Artikel 34 Absatz 2 Buchstabe a.
+2 Anrechenbar ist eine Vollzeitstelle pro 2 500 Fälle im Sinne von Artikel 38a Absatz 1. Für eine kleinere
+
+Zahl von Fällen ist eine entsprechende Teilzeitstelle anrechenbar.
+3 Zur Sicherung der Qualität der Leistung werden die Kosten für eigene Sozialinspektorate nur vergütet,
+
+wenn sie mindestens 100 Stellenprozente aufweisen.
+4 Das SOA vergütet die Besoldungskostenpauschale auf Gesuch hin, nach Prüfung des von der
+
+Gemeinde erbrachten Bedarfsnachweises.
+5 Die Pauschale ist ganz oder teilweise zurückzuerstatten, wenn die Stellen nicht oder nicht mit Personal
+
+der erforderlichen Qualifikation besetzt gewesen sind.
+6 Gemeinden, die ein eigenes Sozialinspektorat führen, können nicht gleichzeitig Kosten für an Dritte
+
+erteilte Sozialinspektionsaufträge über den Lastenausgleich abrechnen.
+Art. 32b [Eingefügt am 2. 11. 2011]
+2. Aufträge der Gemeinden an Dritte
+1 Das SOA vergütet den Gemeinden, die Dritte mit der Durchführung von Sozialinspektionen beauftragen,
+
+die Kosten für Sozialinspektionen
+a
+
+bis höchstens 4 000 Franken pro betroffene Person und Kalenderjahr,
+
+b
+
+bis höchstens 6 000 Franken pro betroffene Person und Kalenderjahr, wenn zur
+Beweismittelerhebung Überwachungen durchgeführt werden.
+
+2 Die Sozialdienste der Gemeinden rechnen nach Abschluss der Sozialinspektion im Rahmen der
+
+jährlichen Berichterstattung mit dem SOA ab.
+3 Das SOA vergütet die Kosten nach Prüfung der Berichterstattung und der Rechnungen.
+
+Art. 32c [Eingefügt am 2. 11. 2011]
+3. Lastenausgleichsberechtigter Betrag
+Die Aufwendungen des SOA gemäss Artikel 32a und 32b sowie die Abgeltungen des SOA für Leistungen
+Dritter, die in ihrem Auftrag Sozialinspektionen durchführen, sind lastenausgleichsberechtigt.
 4.2 Aufwand der Gemeinden
 Art. 33
 Wirtschaftliche Hilfe
@@ -491,8 +828,8 @@ Hilfe beanspruchenden Person an den Sozialdienst abgetreten wurden, und
 
 c
 
-Rückerstattungen und Zahlungen Dritter auf Grund bevorschusster Versicherungsleistungen
-gemäss Artikel 40 Absatz 3 SHG [BSG 860.1], unter Vorbehalt von Absatz 3 dieser Bestimmung.
+Rückerstattungen und Zahlungen Dritter auf Grund bevorschusster Leistungen, unter Vorbehalt
+von Absatz 3. [Fassung vom 2. 11. 2011]
 
 3 Von folgenden Einnahmen werden nur zwei Drittel in Abzug gebracht: [Absatz 3 Fassung vom 20. 10.
 
@@ -512,8 +849,8 @@ Rückerstattungen gemäss Artikel 40 Absätze 1, 2, 4 und 5 sowie Artikel 41 und
 
 d
 
-Rückerstattungen und Zahlungen Dritter auf Grund bevorschusster Versicherungsleistungen,
-sofern der Sozialdienst für deren Inkasso den Rechtsweg beschreiten musste.
+Rückerstattungen und Zahlungen Dritter auf Grund bevorschusster Leistungen, sofern der
+Sozialdienst für deren Inkasso den Rechtsweg beschreiten musste. [Fassung vom 2. 11. 2011]
 
 4 Kann eine Gemeinde wegen Unterlassung oder Verspätung einer Unterstützungsanzeige oder einer
 
@@ -528,6 +865,11 @@ Lastenausgleich, welche zur Vergütung von Kosten institutioneller Leistungsange
 Art. 33a [Eingefügt am 20. 10. 2004]
 Bestattungskosten
 Bestattungskosten gelten nicht als wirtschaftliche Hilfe und sind nicht lastenausgleichsberechtigt.
+Art. 33b [Eingefügt am 2. 11. 2011]
+Andere Beweiserhebungen
+Die Kosten für vertrauensärztliche Untersuchungen einer bedürftigen Person durch Ärztinnen und Ärzte
+sowie Zahnärztinnen und Zahnärzte sind lastenausgleichsberechtigt, soweit sie nicht von den
+Sozialversicherungen getragen werden.
 Art. 34
 Besoldungs- und Weiterbildungsaufwendungen
 1 Die Aufwendungen der Gemeinden für die Besoldung und Weiterbildung des Fachpersonals und für die
@@ -544,7 +886,6 @@ Kantonspersonal beschlossenen Anpassung der Gehälter neu fest. [Fassung vom 21.
 4 Die Pauschale deckt die Besoldungs- und Weiterbildungsaufwendungen für die Fachpersonalstelle
 
 sowie die Besoldungsaufwendungen für das dem Fachpersonal zugeordnete Administrativpersonal ab.
-
 [Fassung vom 21. 9. 2005]
 5 Zusätzlich zu den Pauschalen sind die effektiv ausgerichteten Kinder- und Betreuungszulagen des
 
@@ -570,6 +911,7 @@ Weiterbildung verbinden. [Fassung vom 27. 10. 2010]
 
 Sozialversicherungs-, Erwachsenen- und Kindesschutzrecht sowie absolvierte Ausbildungspraktika.
 [Fassung vom 27. 10. 2010]
+
 4 Ebenfalls als Fachpersonal gelten Personen ohne die erforderliche Fachausbildung, welche
 
 a
@@ -614,7 +956,6 @@ massgeblichen Stellenplanes vornehmen.
 
 genügend Administrativpersonal zugeordnet ist. Pro Stelle Fachpersonal werden mindestens 50
 Stellenprozente Administrativpersonal im Sozialdienst vorausgesetzt. [Fassung vom 4. 3. 2009]
-
 Art. 39
 ... [Aufgehoben am 20. 10. 2004]
 Art. 40 [Fassung vom 27. 10. 2010]
@@ -633,6 +974,38 @@ b
 
 die Stellen durch Drittmittel finanziert werden.
 
+Art. 40a [Eingefügt am 2. 11. 2011]
+Personalregister Sozialdienste
+1 Die Sozialdienste melden zur Kontrolle der lastenausgleichsberechtigten Aufwendungen dem SOA die
+
+Personen, für welche die Trägerschaft des Sozialdienstes eine Pauschale geltend macht.
+2 Die Meldung umfasst die folgenden Angaben:
+
+a
+
+Name und Vorname,
+
+b
+
+Status,
+
+c
+
+Stellenprozente,
+
+d
+
+Beginn und Ende der Anstellung,
+
+e
+
+für die Sozialarbeiterinnen und Sozialarbeiter den Berufsabschluss oder die laufende
+Fachausbildung.
+
+3 Das SOA führt ein Register der in den Sozialdiensten tätigen Personen.
+4 Das Register ist ausschliesslich zur Kontrolle der Voraussetzungen für den Einbezug der
+
+Besoldungskosten dieser Personen in den Lastenausgleich bestimmt.
 Art. 41
 Übrige Aufwendungen
 1. Mit Ermächtigung [Fassung vom 20. 10. 2004]
@@ -653,9 +1026,51 @@ Als lastenausgleichsberechtigte Aufwendungen gemäss besonderer Gesetzgebung gel
 Kostenvergütungen gemäss der Gesetzgebung über den Straf- und Massnahmenvollzug sowie die
 fürsorgerische Freiheitsentziehung und die Aufwendungen im Rahmen der Gesetzgebung über die
 Alimentenbevorschussung und die Inkassohilfe.
+Art. 41b [Eingefügt am 2. 11. 2011]
+Berechnung Kosteneffizienz Sozialdienste
+1 Massgebend für die Ermittlung der Bonus-Malus-Ergebnisse pro Sozialdienst sind folgende strukturelle
+
+Faktoren:
+a
+
+der Anteil an Ausländerinnen und Ausländern an der Wohnbevölkerung,
+
+b
+
+der Anteil an Ergänzungsleistungsbezügerinnen und -bezügern an der Wohnbevölkerung,
+
+c
+
+die Bevölkerungsdichte.
+
+2 Für die Berechnung der strukturellen Faktoren sind die folgenden Grundlagen massgebend:
+
+a
+
+für die Anzahl der Ausländerinnen und Ausländer die Daten der ständigen Wohnbevölkerung des
+Bundesamtes für Statistik,
+
+b
+
+für die Anzahl der Ergänzungsleistungsbezügerinnen und -bezüger die Daten der
+Ausgleichskasse des Kantons Bern,
+
+c
+
+für die Bevölkerungsdichte die Daten der Arealstatistik des Bundesamtes für Statistik.
+
+3 Die für die Berechnung massgebende Wohnbevölkerung bestimmt sich nach Artikel 7 FILAG.
+4 Der Bonus oder Malus wird nach der im Anhang 2 wiedergegebenen Formel berechnet.
+5 Die Auswirkungen des Bonus-Malus-Systems werden regelmässig evaluiert und das System wird bei
+
+Bedarf angepasst. Die Berechnungsformel wird periodisch aktualisiert.
+6 Bei regionalen Sozialdiensten wird der Bonus oder Malus den angeschlossenen Gemeinden nach
+
+Massgaben des Bevölkerungsanteils gutgeschrieben oder belastet.
 4.3 Verfahren
 Art. 42 [Fassung vom 20. 10. 2004]
 Abrechnung mit dem Sozialamt
+
 1 Jede Gemeinde rechnet mit dem SOA den lastenausgleichsberechtigten Aufwand separat ab.
 2 Gemeinden mit einem gemeinsamen Sozialdienst können die Sitzgemeinde oder die Trägerschaft des
 
@@ -679,7 +1094,6 @@ Absatz 3]
 
 Art. 43
 Rechnungsführung
-
 1 Aufwand und Ertrag der Gemeinden im Bereich der Sozialhilfe werden nach den Weisungen des Amtes
 
 für Gemeinden und Raumordnung (AGR) über den Finanzhaushalt der Gemeinden einheitlich verbucht.
@@ -741,9 +1155,7 @@ Art. 48
 Änderung eines Erlasses
 Die Verordnung vom 12. Mai 1999 über die staatlichen Schulheime und die Kantonale Sprachheilschule
 Münchenbuchsee [Aufgehoben durch V vom 8. 2. 2006 über die kantonalen Schulheime und die Kantonale
-
 Sprachheilschule Münchenbuchsee, BSG 862.61] (Schulheimverordnung, SHV) wird wie folgt geändert:
-
 Art. 49
 Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
@@ -768,7 +1180,52 @@ Bern, 24. Oktober 2001
 Im Namen des Regierungsrates
 Der Präsident: Luginbühl
 Der Staatsschreiber: Nuspliger
-Anhang
+Anhang 1 [Eingefügt am 2. 11. 2011]
+Zu Artikel 25d Absatz 6
+
+LB
+
+=
+Beitrag der Leistungsempfängerin oder des Leistungsempfängers (kaufmännisch gerundet)
+
+KBmin =
+minimale Kostenbeteiligung pro Tag (CHF 1.00)
+KBmax =
+maximale Kostenbeteiligung pro Tag (CHF 15.95)
+EKp
+
+=
+massgebendes Einkommen der Leistungsempfängerin oder des Leistungsempfängers
+
+EKfrei =
+höchstes massgebendes Einkommen, bis zu welchem keine Kostenbeteiligung zu entrichten
+ist (CHF 50 000)
+EKmin =
+untere Grenze massgebendes Einkommen, ab welcher eine Kostenbeteiligung erhoben wird
+(CHF 50 001)
+EKmax =
+obere Grenze massgebendes Einkommen, ab welcher die maximale Kostenbeteiligung
+erhoben wird (CHF 100 000)
+Anhang 2 [Eingefügt am 2. 11. 2011]
+Zu Artikel 41b Absatz 4
+Berechnung Bonus-Malus
+Ga = 843 * (AAusa) + 7892 * (AELa) + 7 * (BevDa) – 38
+Wenn (Ea im Dreijahresdurchschnitt) < (Ga im Dreijahresdurchschnitt) *
+0.7 = Bonus
+Wenn (Ea im Dreijahresdurchschnitt) > (Ga im Dreijahresdurchschnitt) *
+1.3 = Malus
+AAusa Anteil Ausländerinnen und Ausländer der Sozialdienstregion a
+AELa Anteil Ergänzungsleistungsbezügerinnen und -bezüger der Sozialdienstregion a
+BevDa Bevölkerungsdichte der Sozialdienstregion a
+Ga
+
+Geschätzte Pro-Kopf-Kosten der Sozialdienstregion a
+
+Ea
+
+Effektive Pro-Kopf-Kosten der Sozialdienstregion a
+
+Anhang 3
 24.10.2001 V
 BAG 01–77, in Kraft am 1. 1. 2002
 Änderungen
@@ -786,12 +1243,12 @@ wirtschaftliche Hilfe bezogen haben, und setzen die Leistungen aufgrund der neue
 bis spätestens 30. Juni 2006 neu fest.
 2. Die erste Festsetzung der Burgergutsbeiträge nach neuem Recht erfolgt für die Periode 2007 bis
 2010 auf Grund der Bemessungsperiode 2001 bis 2004.
+
 3. Im Jahr 2006 werden die Burgergutsbeiträge noch nach den gemäss Artikel 22 der bisherigen
 Fassung festgesetzten Ansätzen für die Periode 2002-2005 erhoben.
 15.1.2007 V
 BAG 07–25, in Kraft am 1. 1. 2007
 17.1.2007 V
-
 BAG 07–26, in Kraft am 1. 4. 2007
 17.10.2007 V
 Kantonale Krankenversicherungsverordnung, BAG 07–106 (II.), in Kraft am 1. 1. 2008
@@ -832,3 +1289,18 @@ BAG 10–37, in Kraft am 1. 1. 2010
 BAG 10–100, in Kraft am 1. 1. 2011
 1.3.2011 V
 BAG 11–26, in Kraft am 1. 1. 2011
+2.11.2011 V
+BAG 11–132, in Kraft am 1. 1. 2012
+Übergangsbestimmung
+Das SOA vergütet den Gemeinden, die eigene Sozialinspektorate führen, im Jahre 2012 eine
+Besoldungskostenpauschale im Betrag von 128 200 Franken pro anrechenbare Stelle.
+14.12.2011 V
+BAG 12–9, in Kraft am 1. 1. 2012
+Die Änderung vom 2. November 2011 (BAG 11–132) der Verordnung vom 24. Oktober 2001 über die
+öffentliche Sozialhilfe (Sozialhilfeverordnung, SHV) wird wie folgt geändert:
+Inkrafttreten
+1. Diese Änderung tritt, unter Vorbehalt der Ziffern 2 und 3, am 1. Januar 2012 in Kraft.
+2. Die Artikel 25c und 25d treten am 1. April 2012 in Kraft.
+3. Die Artikel 3a, 3b, 3c, 34, 36, 36a, 37, 38, 38a und 40 treten am 1. Januar 2013 in Kraft.
+4. Die Änderung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar
+1993 (PuG) [BSG 103.1] amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
