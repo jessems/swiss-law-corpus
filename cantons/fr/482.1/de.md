@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "482.1"
 title: "Gesetz über den Schutz der Kulturgüter"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/27473/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/27476/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5907"
 format: "pdf"
 ---
@@ -27,9 +27,7 @@ beschliesst:
 1. KAPITEL
 Allgemeine Bestimmungen
 Art. 1
-
 Gegenstand
-
 Dieses Gesetz enthält die Bestimmungen über den Schutz der Kulturgüter
 mit Ausnahme der Vorschriften, die in den Regelungsbereich der
 Raumplanung und der Baupolizei fallen.
@@ -40,8 +38,11 @@ a) Schutz
 Der Ausdruck Schutz bezeichnet die Gesamtheit der Massnahmen, die dazu
 dienen, die Kulturgüter zu erhalten und zur Geltung zu bringen.
 Art. 3
+
 b) Kulturgut
+
 1 Der Ausdruck Kulturgut bezeichnet ein unbewegliches oder bewegliches,
+
 geschichtliches oder zeitgenössisches Objekt, das für die Allgemeinheit als
 Zeuge der geistigen Tätigkeit, des Kunstschaffens oder des
 gesellschaftlichen Lebens von Bedeutung ist.
@@ -205,8 +206,11 @@ Schlussrechnung veräussert und einen steuerbaren Gewinn erzielt; der
 rückzuerstattende Betrag nimmt von Jahr zu Jahr ab.
 2 Die Einzelheiten der Rückerstattung werden im Reglement festgelegt.
 Art. 18
+
 f) Zuständigkeit
+
 1 Der Entscheid über die Gewährung einer finanziellen Unterstützung durch
+
 den Staat liegt in der Zuständigkeit des Staatsrates, wenn die Ausgabe
 einen im Reglement bestimmten Betrag übersteigt; andernfalls entscheidet
 die Direktion, die für die Kultur zuständig ist 1) (die Direktion).
@@ -359,7 +363,6 @@ Kulturgüter bei bewaffneten Konflikten und im Krisenfall zu
 gewährleisten.
 3 Die Gemeinde kann ihr Recht als erste ausüben.
 4 Das Gesetz über die Enteignung ist anwendbar.
-
 7
 
 Kulturgüterschutz – G
@@ -593,15 +596,13 @@ Kulturgüter geführt; bei Bedarf können Sonderverzeichnisse für
 eigenständige Kategorien von Kulturgütern erstellt werden.
 Art. 45
 b) Zweck
-Verzeichnis dient der Information des Eigentümers, der mit dem
+1 Das Verzeichnis dient der Information des Eigentümers, der mit dem
 Schutz der Kulturgüter beauftragten Behörden und der Öffentlichkeit.
 2 Das Verzeichnis der unbeweglichen Kulturgüter stellt eine der
 Grundlagen dar, denen die Gemeinden bei der Ausarbeitung und bei der
 Änderung der Ortsplanung Rechnung tragen. Die zuständigen Dienststellen
 der Direktion beraten die Gemeinden bei der Ausarbeitung und bei der
 Änderung der Pläne und der dazugehörenden Reglemente.
-1 Das
-
 Art. 46
 
 c) Verfahren
@@ -657,13 +658,15 @@ baupolizeilichen Spezialvorschriften bleiben vorbehalten.
 2 Vor der Anordnung der Massnahmen muss der Eigentümer erfolglos
 gemahnt worden sein, es sei denn, das Kulturgut sei unmittelbar gefährdet.
 3 Werden die Kosten vom Staat vorgeschossen und betreffen die
-Massnahmen ein unbewegliches Objekt, so wird der Anspruch des Staates
-gegen den Eigentümer gemäss Artikel 324 Ziff. 6 des Einführungsgesetzes
-zum Schweizerischen Zivilgesetzbuch durch ein gesetzliches Pfandrecht
-sichergestellt.
+Massnahmen ein unbewegliches Objekt, so wird die Forderung des Staates
+gegen den Eigentümer durch ein gesetzliches Grundpfandrecht
+sichergestellt (Art. 324 EGZGB).
 Art. 51
+
 Strafbestimmungen
+
 1 Die Strafbestimmungen der Raumplanungs- und Baugesetzgebung sind
+
 auf denjenigen anwendbar, der vorsätzlich gegen die Vorschriften der
 Artikel 24, 25, 35 und 37 dieses Gesetzes verstösst.
 2 Die Fälle, in denen der Tatbestand einer schwerwiegenderen
@@ -749,13 +752,13 @@ b) Organisation
 
 1 Die Kommission ist der Direktion administrativ zugewiesen.
 2 Das Büro der Kommission besteht aus dem Präsidenten und vier weiteren
+
 vom Staatsrat ernannten Kommissionsmitgliedern. Es behandelt, aufgrund
 einer Kompetenzübertragung, Gegenstände untergeordneter Bedeutung und
 dringliche Fälle.
 3 Zur Erfüllung besonderer Aufgaben kann der Staatsrat Subkommissionen
 schaffen. Diese werden von einem Kommissionsmitglied präsidiert.
 4 Der Staatsrat erlässt die erforderlichen Ausführungsbestimmungen.
-
 Art. 58
 
 c) Befugnisse
@@ -927,4 +930,14 @@ bestimmt den Zeitpunkt des Inkrafttretens. 1)
 dessen Inkrafttreten auf den 1. Januar 1995 festgesetzt ist (StRB 17.3.1992 mit
 der Änderung gemäss Beschluss vom 22.2.1994).
 
+Genehmigung
+Die Änderung vom 8.9.2011 ist vom Eidgenössischen Justiz- und
+Polizeidepartement am 21.12.2011 genehmigt worden.
+
 18
+
+Kulturgüterschutz – G
+
+482.1
+
+19
