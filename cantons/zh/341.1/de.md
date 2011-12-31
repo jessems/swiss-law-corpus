@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "341.1"
 title: "Kantonale Opferhilfeverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/341.1-067.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/341.1-076.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22385"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -35,8 +35,8 @@ Die Justizdirektion nimmt die Aufgaben der kantonalen Opferhilfestelle wahr.
 <sup>1</sup> Die Justizdirektion stellt Antrag auf Anerkennung von Beratungsstellen, wenn sie
 
 - a. einem Bedürfnis entsprechen,
-- b. auf Grund ihrer Organisation, ihrer Öffnungszeiten und ihrer geografischen Lage Gewähr bieten, dass die Opfer rasch und einfach geeignete Hilfe erhalten,
-- c. über eine angemessene Zahl von Mitarbeiterinnen und Mitarbeitern mit fachlicher Ausbildung im sozialen oder therapeutischen Bereich oder mit mehrjähriger gleichwertiger Berufserfahrung verfügen;
+- b. aufgrund ihrer Organisation, ihrer Öffnungszeiten und ihrer geografischen Lage Gewähr bieten, dass die Opfer rasch und einfach geeignete Hilfe erhalten,
+- c. über eine angemessene Zahl von Mitarbeiterinnen und Mitarbeitern mit fachlicher Ausbildung im sozialen oder therapeutischen Bereich oder mit mehrjähriger gleichwertiger Berufserfahrung verfügen,
 - d. durch eine regelmässige Supervision die sachgerechte Beratung sicherstellen,
 - e. Beziehungen zu weiteren Fachpersonen beider Geschlechter aufweisen, um den Opfern geeignete Hilfe zu vermitteln.
 
@@ -88,9 +88,9 @@ Die kantonale Opferhilfestelle setzt die Höhe des Kostenanteils und des Kostenv
 
 ###### § 10a[^4] Leistungsbezogene Kostenanteile
 
-Die kantonale Opferhilfestelle kann für die Beitragsjahre 2010 und 2011 von den nachfolgenden Bestimmungen dieser Verordnung abweichen und pauschalierte, leistungsbezogene Kostenanteile ausrichten.
+Die kantonale Opferhilfestelle kann für die Beitragsjahre 2012 und 2013 von den nachfolgenden Bestimmungen dieser Verordnung abweichen und pauschalierte, leistungsbezogene Kostenanteile ausrichten.
 
-###### § 11 Verfahren
+###### § 11
 
 <sup>1</sup> Das Gesuch um Kostenanteile ist bis zum 30. April des nachfolgenden Jahres bei der kantonalen Opferhilfestelle schriftlich einzureichen. Gesuche um Ausrichtung eines Kostenvorschusses können jederzeit schriftlich eingereicht werden.
 
@@ -100,7 +100,7 @@ Die kantonale Opferhilfestelle kann für die Beitragsjahre 2010 und 2011 von den
 
 ###### § 12 Voraussetzungen
 
-<sup>1</sup> Kostenanteile an Beratungsstellen werden nur insoweit ausgerichtet, als die beitragsberechtigten Aufwendungen vorgängig durch die kantonale Opferhilfestelle auf Grund von Voranschlag und Stellenplänen geprüft und genehmigt wurden. Die begründeten Voranschläge sind bis Ende Oktober eines jeden Jahres der kantonalen Opferhilfestelle vorzulegen.
+<sup>1</sup> Kostenanteile an Beratungsstellen werden nur insoweit ausgerichtet, als die beitragsberechtigten Aufwendungen vorgängig durch die kantonale Opferhilfestelle aufgrund von Voranschlag und Stellenplänen geprüft und genehmigt wurden. Die begründeten Voranschläge sind bis Ende Oktober eines jeden Jahres der kantonalen Opferhilfestelle vorzulegen.
 
 <sup>2</sup> Der Kostenanteil wird nach den Aufwendungen der Beratungsstelle im Rahmen der Opferhilfe ausgerichtet, soweit ihre Tätigkeit einer wirksamen, wirtschaftlichen und sparsamen Aufgabenerfüllung entspricht und die Ansätze des Staates für gleichartige Ausgaben nicht überschreitet.
 
@@ -149,6 +149,6 @@ Kommt die Beratungsstelle ihren Aufgaben und Pflichten nicht nach, kann die Just
 Diese Verordnung tritt auf den 1. Juni 1996 in Kraft.
 
 [^1]: OS 53, 353.
-[^2]: SR 312.5.
+[^2]: SR 312.5; heute Art. 9 ff. des Opferhilfegesetzes vom 23. März 2007.
 [^3]: LS 341.
-[^4]: Fassung gemäss RRB vom 2. Dezember 2009 (OS 64, 723; ABl 2009, 2400). In Kraft seit 1. Januar 2010.
+[^4]: Fassung gemäss RRB vom 13. Dezember 2011 (OS 67, 37; ABl 2011, 3819). In Kraft seit 1. Januar 2012.
