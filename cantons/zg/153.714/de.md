@@ -1,58 +1,146 @@
 ---
 jurisdiction: "ZG"
 number: "153.714"
-title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich des Jagdwesens an das Amt für Fischerei und Jagd"
+title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern an das Amt für Wald und Wild"
 lang: "de"
-version: "2003-04-30"
-source: "https://www.lexfind.ch/tolv/112770/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/112783/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20885"
 format: "pdf"
 ---
 
+Kanton Zug
+
 153.714
 
-Verfügung über die Delegation
-von Entscheidungsbefugnissen der Direktion des Innern
-im Bereich des Jagdwesens
-an das Amt für Fischerei und Jagd
-vom 29. April 20031)
+Verfügung über die Delegation von
+Entscheidungsbefugnissen der Direktion des Innern an das
+Amt für Wald und Wild
+Vom 21. Dezember 2011 (Stand 1. Januar 2012)
+
 Die Direktion des Innern des Kantons Zug,
-gestützt auf §§ 5 und 6 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 19982),
+gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
+Staatsverwaltung Organisationsgesetz; OG) vom 29. Oktober 1998 1), §§ 4
+und 5 des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere
+und Vögel (kant. Jagdgesetz) vom 25. Oktober 19902), §§ 5 Abs. 1 und 9
+Abs. 2 der Verordnung über die Jagd und den Schutz wildlebender Säugetiere und Vögel (kant. Jagdverordnung) vom 21. Mai 1991 3), § 18 Abs. 1 Bst. c
+des Gesetzes über die Fischerei vom 26. Januar 1995 4) sowie §§ 3 Abs. 1, 28
+Bst. e, f und g sowie 29 Bst. a des Einführungsgesetzes zum Bundesgesetz
+über den Wald (EG Waldgesetz) vom 17. Dezember 19985),
 verfügt:
-1. Folgende bisher der Direktion des Innern (§ 3 Abs. 1 Ziff. 1 OG) [früher
-der Forstdirektion] gemäss Gesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel (kant. Jagdgesetz) vom 25. Oktober 19903)
-sowie gemäss Verordnung über die Jagd und den Schutz wildlebender
-Säugetiere und Vögel (kant. Jagdverordnung) vom 21. Mai 19914) zustehenden Entscheidungsbefugnisse im Sinne der nachstehenden Bestimmungen werden an das Amt für Fischerei und Jagd (§ 2 Ziff. 8 der Verordnung über die Ämterzuteilung vom 9. Dezember 19985)) delegiert:
+Ziff. 1
+1
+Folgende der Direktion des Innern zustehende Befugnisse werden an das
+Amt für Wald und Wild (§ 2 Ziff. 7 der Verordnung über die Ämterzuteilung
+vom 9. Dezember 19986)) delegiert:
 a) §§ 4 und 5 des kant. Jagdgesetzes betreffend Erteilung, Verweigerung
 und Entzug des Jagdpatentes;
-b) § 5 Abs. 1 der kant. Jagdverordnung betreffend Erteilung von Sonderbewilligungen für ausserordentliche Hege- und Reduktionsabschüsse;
-c) § 9 Abs. 2 der kant. Jagdverordnung betreffend Erteilung von Ausnahmebewilligungen für die Jagd in der Nacht;
-GS 27, 725
-BGS 153.1
+b) § 9 Abs. 2 der kant. Jagdverordnung betreffend Erteilung von Ausnahmebewilligungen für die Jagd in der Nacht;
+
+1)
+2)
 3)
-BGS 932.1
 4)
-BGS 932.11
 5)
+6)
+
+BGS 153.1
+BGS 932.1
+BGS 932.11
+BGS 933.21
+BGS 931.1
 BGS 153.2
+
+GS 31, 367
+
+1
+
+153.714
+c)
+
+d)
+
+e)
+
+f)
+
+g)
+h)
+
+i)
+
+j)
+
+k)
+
+§ 31 Abs. 1 der kant. Jagdverordnung betreffend Anordnung von
+Massnahmen gegen die Ausbreitung und Vermehrung von Tieren, die
+nicht ausgesetzt werden dürfen;
+§§ 37 Abs. 1 und 39 Abs. 3 der kant. Jagdverordnung betreffend Ausrichtung von Beiträgen an Wildschadenvergütungen und das dafür geltende Verfahren;
+§ 18 Abs. 1 Bst. c des Gesetzes über die Fischerei betreffend Erteilung
+von Bewilligungen technischer Eingriffe im Sinne von Art. 8 des Bundesgesetzes über die Fischerei (BGF)1) sowie die Anordnung von
+Massnahmen für technische Anlagen im Sinne der Art. 9 und 10 BGF;
+§ 3 Abs. 1 EG Waldgesetz betreffend Veröffentlichung von Rodungsgesuchen im Amtsblatt und Auflage zur Einsichtnahme während 20
+Tagen;
+§ 6 Abs. 4 EG Waldgesetz betreffend Zustimmung für den forstlichen
+Wasserbau.
+§ 28 Bst. e EG Waldgesetz betreffend Zusicherung von Kantonsbeiträgen an bauliche Massnahmen zum Schutz von Menschen oder erheblichen Sachwerten vor Naturereignissen, sofern der Kantonsbeitrag den
+Betrag von Fr. 100’000.– nicht übersteigt;
+§ 28 Bst. f EG Waldgesetz betreffend Zusicherung von Kantonsbeiträgen an den Neubau oder den wesentlichen Ausbau von Waldstrassen,
+sofern der Kantonsbeitrag den Betrag von Fr. 100’000.– nicht übersteigt;
+§ 28 Bst. g EG Waldgesetz betreffend Zusicherung von Kantonsbeiträgen an Massnahmen zur Verbesserung der Bewirtschaftungsstrukturen
+und an Selbsthilfemassnahmen der Wald- und Holzwirtschaft, sofern
+der Kantonsbeitrag den Betrag von Fr. 100’000.– nicht übersteigt;
+§ 29 Bst. a EG Waldgesetz betreffend Vornahme von Waldfeststellungen.
+
+Ziff. 2
+1
+Diese Verfügung tritt am 1. Januar 2012 in Kraft. Auf den gleichen Zeitpunkt wird die Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich des Jagdwesens an das Amt für Fischerei und Jagd vom 29. April 20032) aufgehoben.
+
 1)
 2)
 
-1
-2. A. – 1. 1. 2007 – 0
-
-153.714
-d) § 31 Abs. 1 der kant. Jagdverordnung betreffend Anordnung von
-Massnahmen gegen die Ausbreitung und Vermehrung von Tieren, die
-nicht ausgesetzt werden dürfen;
-e) §§ 37 Abs. 1 und 39 Abs. 3 der kant. Jagdverordnung betreffend Ausrichtung von Beiträgen an Wildschadenvergütungen und das dafür geltende Verfahren.
-2. Unterschriftsberechtigt für entsprechende Verfügungen ist der Leiter des
-Amtes für Fischerei und Jagd, im Verhinderungsfalle sein Stellvertreter.
-3. Diese Verfügung ersetzt diejenige vom 9. April 20001) und tritt am
-30. April 2003 in Kraft.
-
-1)
-
 2
 
-GS 26, 693
+SR 923.0
+GS 27, 725
+
+153.714
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+21.12.2011
+
+Inkrafttreten
+01.01.2012
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 31, 367
+
+3
+
+153.714
+
+Änderungstabelle - Nach Artikel
+Element
+Erlass
+
+4
+
+Beschluss
+21.12.2011
+
+Inkrafttreten
+01.01.2012
+
+Änderung
+Erstfassung
+
+GS Fundstelle
+GS 31, 367
