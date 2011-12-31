@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.131"
 title: "Vollzugsverordnung zur Finanzverordnung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/133439/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/133441/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23786"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Gemeinden,
 b. für die Zentralkasse der Landeskirche der Standard Swiss GAAP
 FER 21.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 1
 
@@ -138,7 +138,7 @@ Art. 29 Abs. 1 der Kirchenordnung5 wahrgenommenen Aufgaben,
 b. die verfolgten und umgesetzten Projekte,
 c. den Stand der Umsetzung von Legislaturzielen und Arbeitsschwerpunkten.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 3
 
@@ -235,7 +235,7 @@ die Änderung einer Zweckbindung gemäss § 16 Abs. 1 beschliessen.
 Aufhebung einer von diesem bewilligten Zweckbindung unverzüglich
 mit. Sie überführt die bei der Aufhebung einer Zweckbindung vorhandenen Mittel in die Erfolgsrechnung der Kirchgemeinde.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 5
 
@@ -265,8 +265,8 @@ Abs. 2.
 Beginns ihrer Nutzung aktiviert. Die Aktivierungsgrenzen entsprechen
 den im Handbuch des Rechnungswesens der Zürcherischen Gemeinden festgelegten Beträgen zur Führung der Investitionsrechnung. Positionen des Verwaltungsvermögens, die diese Mindestbeträge nicht
 erreichen, werden über die Erfolgsrechnung direkt abgeschrieben.
-4 Im Übrigen richten sich die Abschreibung des Verwaltungsvermögens, Wertberichtigungen und dauernde Wertminderungen
-nach §§ 48–50.
+4 Im Übrigen richten sich die Abschreibung des Verwaltungsvermögens, Wertberichtigungen und dauernde Wertminderungen nach
+§§ 48–50.
 
 Erbschaften und
 Zuwendungen
@@ -333,7 +333,7 @@ für den Teuerungsausgleich und für individuelle Lohnerhöhungen,
 b. Ausgaben, für die aufgrund von § 51 Abs. 1 lit. a–c FiVO eine Kreditüberschreitung bewilligt werden könnte,
 c. Ausgaben für laufende Projekte,
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 7
 
@@ -420,7 +420,7 @@ Kirchensynode zuständig, so beschliesst der Kirchenrat die Ausgaben
 in seinem Zuständigkeitsbereich unter dem Vorbehalt der Zustimmung
 zu den übrigen Ausgaben und stellt gleichzeitig Antrag zur Bewilligung dieser Ausgaben.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 9
 
@@ -506,7 +506,7 @@ werden.
 3 Ausgaben, die durch Unterzeichnung des Rechnungsbelegs durch
 die vom Kirchenrat als berechtigt bezeichnete Person bewilligt werden, bedürfen keiner Kreditabrechnung gemäss § 61 Abs. 2 FiVO.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 11
 
@@ -608,7 +608,7 @@ Anlagekategorien auf:
 a. 20 Jahre für Grundstücke, bestehende Gebäude und Rohbauten,
 entsprechend einem Abschreibungssatz von 5%,
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 13
 
@@ -692,7 +692,7 @@ h. Beteiligungen, die für die Beurteilung der Vermögens- und Ertragslage der L
 i. das Inventar gemäss § 58 über die Vermögenswerte des Finanzvermögens,
 j. weitere Informationen zu den Positionen der Bilanz, der Erfolgsrechnung, der Geldflussrechnung und des Eigenkapitalnachweises,
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 15
 
@@ -716,8 +716,7 @@ des Finanzvermögens der Landeskirche.
 
 G. Rechnungsführung
 Buchführung
-a. Vollständigkeit und
-Richtigkeit
+a. Vollständigkeit und Richtigkeit
 
 § 55. 1 Die buchungspflichtigen Vorgänge werden lückenlos und
 periodengerecht erfasst. Die Jahresrechnung enthält sämtliche erfassungspflichtigen Sachverhalte.
@@ -781,7 +780,7 @@ Der Steuerkraftabschöpfungssatz wird bei Bedarf angepasst.
 Folgejahres zur Zahlung fällig.
 4 Der Kirchenrat erhebt für zu spät geleistete Beiträge den Verzugszins gemäss § 23 Abs. 3.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 17
 
@@ -873,7 +872,7 @@ Verwendung des Beitrags,
 d. einen entsprechenden Vorbehalt, soweit die Kreditbewilligung im
 Rahmen des Budgets noch aussteht.
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 19
 
@@ -970,7 +969,7 @@ rung oder dauernde Zweckänderung von Kirchen, Kirchgemeindehäusern, Pfarrhäus
 Rückerstattung von Baubeiträgen verpflichten, die ihnen innerhalb
 von 20 Jahren vor der Veräusserung oder dauernden Zweckänderung
 für eine Liegenschaft gewährt wurden.
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 21
 
@@ -1003,7 +1002,11 @@ für das Rechnungsjahr 2012 gemäss § 19 und §§ 48–50 vorgenommen.
 der Abschreibung unterstehenden Positionen des Verwaltungsvermögens werden linear abgeschrieben. Die Abschreibung erfolgt über eine
 Dauer von mindestens fünf und höchstens acht Jahren. Kirchenpflegen
 und Kirchenrat legen die Dauer im Einzelfall fest.
-4 Die Anlagebuchhaltung gemäss § 19 Abs. 2 und § 48 Abs. 2 ist bis
+4 Ergibt die Abschreibung nach Abs. 3 eine übermässige Belastung
+für eine Kirchgemeinde, für den Finanzausgleichsfonds, soweit eine
+Kirchgemeinde aus diesem Leistungen bezieht, oder für die Zentralkasse, so kann der Kirchenrat die Abschreibungsdauer im Einzelfall
+auf höchstens 20 Jahre verlängern.7
+5 Die Anlagebuchhaltung gemäss § 19 Abs. 2 und § 48 Abs. 2 ist bis
 spätestens ein Jahr nach Inkrafttreten dieser Verordnung zu erstellen.
 
 Beiträge an die
@@ -1021,20 +1024,16 @@ Finanzausgleich
 § 88. Die Rückerstattungen von Leistungen aus dem Finanzausgleich, die vor dem Inkrafttreten dieser Verordnung gewährt wurden,
 richtet sich nach § 65.
 
-Beiträge der
-Landeskirche
-und Baubeiträge
-
-§ 89. Auf die vor dem Inkrafttreten dieser Verordnung anhängig
-gemachten Beitragsgesuche sowie auf gewährte oder ausbezahlte Beiträge der Landeskirche und Baubeiträge ist nach ihrem Inkrafttreten
-diese Verordnung anwendbar.
-
 22
 
 Vollzugsverordnung zur Finanzverordnung
 
 181.131
 
+§ 89. Auf die vor dem Inkrafttreten dieser Verordnung anhängig Beiträge der
+gemachten Beitragsgesuche sowie auf gewährte oder ausbezahlte Bei- Landeskirche
+träge der Landeskirche und Baubeiträge ist nach ihrem Inkrafttreten und Baubeiträge
+diese Verordnung anwendbar.
 § 90. Mit dem Inkrafttreten dieser Verordnung werden aufgeho- Aufhebung bisherigen Rechts
 ben:
 a. die Verordnung über Staatsbeiträge an Neubauten, Umbauten und
@@ -1054,8 +1053,10 @@ ABl 2010, 2204 und 2226.
 4 LS 180.11.
 5 LS 181.10.
 6 LS 181.13.
+7 Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl
+2011, 3423). In Kraft seit 1. Januar 2012.
 2
 
-1. 1. 11 - 71
+1. 1. 12 - 75
 
 23
