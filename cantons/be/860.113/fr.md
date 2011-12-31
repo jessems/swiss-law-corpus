@@ -3,19 +3,19 @@ jurisdiction: "BE"
 number: "860.113"
 title: "Verordnung über die Angebote zur sozialen Integration"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/102547/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/102557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19855"
 format: "pdf"
 ---
 
 860.113
-4 mai 2005
+2 novembre 2011
 
 Ordonnance
 sur les prestations d'insertion sociale (OPIS)
 Le Conseil-exécutif du canton de Berne,
-vu l'article 71, alinéa 3 de la loi du 11 juin 2001 sur l'aide sociale (LASoc) [RSB 860.1],
+vu l'article 71a, alinéa 2 de la loi du 11 juin 2001 sur l'aide sociale (LA-Soc) [RSB 860.1],
 sur proposition de la Direction de la santé publique et de la prévoyance sociale,
 arrête:
 1. Généralités
@@ -23,204 +23,93 @@ Art. 1
 Objet
 1 La présente ordonnance règle la mise sur pied des prestations d'insertion sociale relevant de l'aide
 
-sociale institutionnelle.
+sociale institutionnelle dans les domaines des structures d'accueil extrafamilial et de l'animation de
+jeunesse.
 2 Elle fixe les conditions requises pour l'admission à la compensation des charges des prestations mises
 
-sur pied par les communes.
-3 Il n'existe pas de droit à l'admission à la compensation des charges d'une prestation ni au recours à une
+sur pied.
+3 Il n'existe pas de droit aux prestations fournies en vertu de la présente ordonnance.
+4 Les garderies non subventionnées par le canton et les communes par le biais de la compensation des
 
-prestation imputable à la compensation des charges.
+charges sont soumises aux dispositions sur le régime de l'autorisation et sur la surveillance de
+l'ordonnance du 4 juillet 1979 réglant le placement d'enfants [RSB 213.223].
+5 Les structures d'accueil parascolaire sont soumises aux dispositions de la législation sur l'école
+
+obligatoire relatives aux écoles à journée continue.
 Art. 2
-Offres suprarégionales
-1 Les offres proposées à l’échelle cantonale ou suprarégionale sont en règle générale mises sur pied par
+Mise sur pied des prestations
+1 Le canton met sur pied les prestations qui sont proposées à l'échelle cantonale.
+2 Les communes mettent sur pied les prestations qui sont proposées à l'échelle d'une ou de plusieurs
 
-le canton par voie de contrats de prestations conclus avec des organismes responsables.
-2 Les prestations des centres de puériculture sont mises sur pied par le canton.
+communes.
+3 Les prestations sont fournies directement par les communes ou par des fournisseurs avec lesquels elles
 
+concluent des contrats de prestations.
 Art. 3
-Offres régionales et locales
-1 Les offres circonscrites à une ou plusieurs communes d’une même région sont mises sur pied par ces
-
-dernières.
-2 La mise sur pied des structures d’accueil extrafamilial est du ressort exclusif des communes.
-
-2. Prestations fournies par les communes
-Art. 4
-Autorisation d’admission à la compensation des charges
-Le canton pilote les prestations fournies par les communes par le biais d’autorisations les habilitant à
-porter leurs dépenses à la compensation des charges.
-Art. 5
+Autorisation d'admission à la compensation des charges
 1. Définition
-1 L’autorisation d’admission est une décision par laquelle la Direction de la santé publique et de la
+1 L'Office des affaires sociales (OAS) de la Direction de la santé publique et de la prévoyance sociale
 
-prévoyance sociale (SAP) notifie à une commune qu’elle peut porter à la compensation des charges les
-dépenses encourues pour une prestation d’insertion sociale donnée.
-2 L’autorisation est en général établie pour une durée de quatre ans. La SAP peut l’adapter ou la révoquer
+(SAP) autorise par voie de décision une commune à porter à la compensation des charges les dépenses
+encourues pour une prestation d'insertion sociale donnée.
+2 L'autorisation est en général établie pour une durée de quatre ans.
 
-si le besoin n’est plus attesté, s’il a changé ou si la situation financière du canton l’exige.
+Art. 4
+2. Adaptation et révocation
+1 L'autorisation est adaptée ou révoquée d'office ou sur demande de la commune, si
+
+a
+
+l'OAS constate que le besoin n'est plus attesté ou a changé;
+
+b
+
+la situation financière du canton l'exige;
+
+c
+
+les conditions et les charges inscrites dans l'autorisation ne sont pas respectées et d'autres
+sanctions sont restées sans effet ou si
+
+d
+
+les prestations ne satisfont plus aux conditions requises pour être admises à la compensation
+des charges.
+
+2 L'adaptation ou la révocation d'une autorisation doit en règle générale faire l'objet d'un préavis de six
+
+mois.
+Art. 5
+Surveillance
+1 Les communes désignent pour les prestations qu'elles mettent sur pied une autorité chargée d'assurer
+
+la surveillance des fournisseurs de prestations.
+2 L'autorité effectue au moins une visite de surveillance par année, si nécessaire de manière inopinée.
+3 Elle peut confier l'exercice de la surveillance à des tiers ou à des services spécialisés indépendants.
+4 L'OAS surveille les prestations mises sur pied par le canton et contrôle régulièrement si les communes
+
+assument leur tâche de surveillance.
+2. Structures d'accueil extrafamilial
+2.1 Généralités
 Art. 6
-2. Contenu
-L’autorisation d’admission contient
+But
+1 Les dispositions du présent chapitre visent à garantir que les enfants pris en charge dans des structures
 
-a
+d'accueil extrafamilial bénéficient d'un encadrement de qualité et sont stimulés de manière optimale dans
+leur développement.
+2 Elles s'appliquent aux garderies et aux organisations d'accueil familial de jour subventionnées par le
 
-les objectifs d’effet,
-
-b
-
-la description de la prestation et de son volume,
-
-c
-
-les modalités de calcul du montant admis à la compensation des charges,
-
-d
-
-les normes de qualité,
-
-e
-
-des indications concernant les rapports établis à l’intention de la SAP.
-
+canton et les communes par le biais de la compensation des charges.
 Art. 7
-3. Conditions
-Une autorisation d’admission à la compensation des charges peut être octroyée, dans les limites des
-fonds disponibles, si
-a
-
-la preuve du besoin est attestée par la commune;
-
-b
-
-les prestations sont fournies conformément aux normes de qualité et de financement énoncées
-dans la présente ordonnance.
-
-Art. 8
-4. Adaptation et révocation
-1 L’adaptation éventuelle d’une autorisation prend en principe effet au début d’une année civile
-
-moyennant un préavis de six mois.
-2 En cas de non-respect des conditions et des charges inscrites dans l’autorisation, la SAP peut exclure
-
-de l’admission à la compensation des charges tout ou partie des dépenses engagées par une commune.
-Art. 9
-Inventaire et planification des besoins
-1 Les communes analysent le besoin potentiel de prestations d’insertion sociale sur leur territoire et
-
-planifient l’offre nécessaire, en se conformant aux consignes du canton et en collaborant le cas échéant
-avec d’autres communes.
-2 Elles peuvent déposer une demande d’admission à la compensation des charges auprès de la SAP dès
-
-lors qu’elles considèrent le besoin attesté.
-3 La preuve du besoin doit être fournie conformément aux directives de la SAP.
-
-Art. 10
-Répartition des prestations
-1 La SAP veille à répartir équitablement les prestations à l’échelle régionale.
-2 Si le besoin est attesté, mais que les dépenses requises pour le couvrir dépassent les moyens financiers
-
-du canton qui ont été approuvés, la SAP traite les demandes en fonction de leur priorité.
-3 Sont considérés comme critères prioritaires d’évaluation
-
-a
-
-l’existence ou l’absence de prestations similaires dans la commune ou la région,
-
-b
-
-le nombre de personnes d’une commune ou d’une région connaissant des difficultés sociales qui
-peuvent être allégées par les prestations prévues,
-
-c
-
-le rapport coût-utilité de l’offre.
-
-4 Les demandes de prestations nouvelles sont admises à la compensation des charges après avoir été
-
-évaluées sur la base de l’ensemble des critères prioritaires. Au besoin, la SAP adapte les autorisations
-d’admission existantes de manière à répartir équitablement les prestations à l’échelle régionale.
-Art. 11
-Fournisseurs de prestations
-Les prestations sont fournies directement par les communes ou par des organismes responsables avec
-lesquels elles concluent des contrats de prestations.
-Art. 12
-
-Contrats de prestations
-Les contrats conclus entre les communes et les fournisseurs de prestations stipulent que ces derniers
-doivent respecter les charges consignées dans l’autorisation d’admission.
-Art. 13
-Financement
-1 Les dépenses consenties par une commune en qualité d’organe responsable d’une prestation ou au titre
-
-de subventions allouées à des fournisseurs de prestations sont imputables à la compensation des charges
-à hauteur du montant fixé dans l’autorisation d’admission de la SAP.
-2 Les dépenses admises à la compensation des charges pour les différentes prestations sont en règle
-
-générale calculées sur la base de coûts normatifs. Les montants excédant ces derniers ne peuvent pas y
-être imputés.
-Art. 14
-Etablissement de rapports et surveillance
-1 Les communes contrôlent les prestations fournies par les organismes responsables en procédant
-
-régulièrement à un controlling.
-2 La SAP contrôle les prestations sur la base des rapports établis par les communes.
-3 Les communes assurent la surveillance des fournisseurs de prestations.
-
-3. Structures d'accueil extrafamilial
-3.1 Objet, objectifs d'effet et surveillance
-Art. 15
-Objet
-1 Sont considérées comme structures d’accueil extrafamilial au sens de la présente ordonnance les
-
-prestations bénéficiant de subventions d’exploitation communales qui ont pour objet la prise en charge
-d’enfants hors du domicile parental pendant la journée.
-2 Les dispositions de la présente ordonnance sont applicables par analogie aux structures d’accueil
-
-extrafamilial dont une partie de l’exploitation seulement est subventionnée par la commune.
-3 Entrent notamment dans la catégorie des structures d’accueil extrafamilial
-
-a
-
-les garderies,
-
-b à ... [Abrogées le 28. 5. 2008]
-d
-e les associations de parents de jour.
-4 La présente ordonnance n’est pas applicable aux ateliers de jeu, aux haltes-garderies, aux services de
-
-baby-sitting et aux aides aux devoirs individuelles, même si une commune alloue des subventions pour
-ces prestations.
-5 Les structures d’accueil extrafamilial non subventionnées par les pouvoirs publics et les placements
-
-d’enfants sont soumis aux dispositions sur le régime de l’autorisation et sur la surveillance de l’ordonnance
-du 4 juillet 1979 réglant le placement d’enfants [RSB 213.223].
-Art. 16
-Garderies
-Les garderies sont des institutions prenant en charge des enfants d’âge préscolaire et scolaire à la
-journée ou à temps partiel, le plus souvent par groupes de tous âges.
-Art. 17 à 19
-... [Abrogés le 28. 5. 2008]
-Art. 20
-Parents de jour
-1 Les associations de parents de jour assurent la prise en charge régulière d’enfants au sein d’une famille
-
-d’accueil.
-2 Les organismes responsables désignent un service de placement faisant office d’intermédiaire entre les
-
-familles d’accueil et les parents ou répondants souhaitant placer des enfants à la journée.
-3 Les placements de longue durée dans des familles assumant la prise en charge d’enfants en lieu et
-
-place des parents n’entrent pas dans cette catégorie de prestation.
-Art. 21
 Objectifs d'effet
-L’aide au financement des structures d’accueil extrafamilial vise à ce que
+Les prestations d'accueil extrafamilial visent à ce que
 a
 
-les familles puissent gagner un revenu leur garantissant le minimum vital;
+les familles puissent gagner un revenu leur assurant le minimum vital;
 
 b
 
-les parents ou les répondants puissent concilier vie de famille et vie professionnelle;
+les parents puissent concilier vie de famille et vie professionnelle;
 
 c
 
@@ -228,132 +117,217 @@ les enfants soient insérés dans un réseau social;
 
 d
 
-l’égalité des chances soit garantie.
+l'égalité des chances soit garantie pour les enfants;
 
-Art. 22
+e
+
+les enfants bénéficient de mesures d'intégration linguistique.
+
+Art. 8
+Accessibilité
+1. Admission prioritaire
+1 L'accessibilité des prestations est régie par l'article 60a LASoc.
+2 Si le nombre de places ou d'heures de prise en charge est insuffisant, les fournisseurs de prestations
+
+sont tenus d'admettre les enfants selon l'ordre de priorité suivant:
+a
+
+en premier lieu, les enfants dont les parents doivent travailler pour assurer leur subsistance ou
+dont la situation familiale nécessite une prise en charge urgente;
+
+b
+
+en second lieu, pour autant que toutes les places ne soient pas occupées, les enfants qui
+requièrent une prise en charge extrafamiliale en raison de l'activité professionnelle de leurs
+parents ou en vue de leur insertion sociale.
+
+3 L'admission d'enfants en provenance d'autres cantons est autorisée uniquement si les places ne
+
+peuvent pas être occupées par des enfants domiciliés dans des communes bernoises.
+4 Les communes veillent à ce que les fournisseurs de prestations qui accueillent des enfants résidant
+
+dans un autre canton facturent au moins les coûts complets.
+
+Art. 9
+2. Groupes d'âges
+1 Les prestations d'accueil extrafamilial s'adressent en premier lieu aux enfants d'âge préscolaire et en
+
+âge d'aller à l'école enfantine.
+2 A titre exceptionnel, une prise en charge peut également être proposée à des enfants d'âge scolaire, si
+
+a
+
+la demande en modules d'école à journée continue est trop faible;
+
+b
+
+la prise en charge en garderie est spécifiquement axée sur une approche sociopédagogique et si
+chaque enfant y est accueilli au minimum trois jours par semaine ou
+
+c
+
+la prise en charge est assurée par une famille d'accueil.
+
+Art. 10
+Répartition des prestations
+1 L'OAS veille à répartir équitablement les prestations à l'échelle régionale.
+2 Si le besoin est attesté, mais que les dépenses requises pour le couvrir dépassent les moyens financiers
+
+du canton qui ont été approuvés, les demandes sont traitées en fonction de leur priorité.
+3 Sont en particulier considérés comme critères prioritaires d'évaluation
+
+a
+
+l'existence ou l'absence de structures d'accueil extrafamilial similaires dans la commune ou la
+région,
+
+b
+
+les listes d'attente établies pour les prestations existantes dans la commune ou la région.
+
+4 Au besoin, les autorisations d'admission à la compensation des charges existantes sont adaptées de
+
+manière à répartir équitablement les prestations à l'échelle régionale.
+Art. 11
 Surveillance
-1 Les communes désignent une autorité compétente pour assurer la surveillance des prestations d’accueil
+1 Les garderies disposant de places non subventionnées en sus de places financées par le biais de la
 
-extrafamilial.
-2 ... [Abrogé le 28. 5. 2008]
-3 L’autorité peut confier l’exercice de la surveillance à des tiers ou des services spécialisés indépendants.
+compensation des charges sont soumises à la surveillance de la commune compétente.
+2 L'OAS communique chaque année le nombre de places non subventionnées à l'Office des mineurs du
 
-3.2 Exigences posées aux fournisseurs de prestations
-Art. 23
-Programme d’exploitation
-1 Les fournisseurs de prestations doivent établir un programme d’exploitation posant leurs principes
+canton de Berne.
+3 Les garderies titulaires d'une autorisation d'exploiter délivrée par l'Office des mineurs sont soumises à la
 
-organisationnels et pédagogiques.
-2 Le volet organisationnel doit décrire les responsabilités, les modalités d’exploitation, le besoin en
+surveillance de ce dernier, même si elles disposent également de places financées par le biais de la
+compensation des charges.
+4 Les organisations d'accueil familial de jour sont soumises à la surveillance de la commune compétente.
 
-personnel et le financement.
-3 Le volet pédagogique doit expliciter les principes, les objectifs et les moyens sociopédagogiques sur la
+2.2 Exigences
+Art. 12
+Programme d'exploitation
+1 Chaque prestation fait l'objet d'un programme d'exploitation écrit posant les principes organisationnels et
 
-base desquels les prestations sont fournies.
-Art. 24
-Direction
-1 Toute offre doit être placée sous l’égide d’une direction responsable désignée par le fournisseur de
+pédagogiques.
+2 Le volet organisationnel règle les responsabilités, les modalités d'exploitation, le besoin en personnel, la
 
-prestations.
-2 Les personnes assumant la direction de l’offre, à l’exception de la prestation fournie au sens de l'article
+procédure en cas d'urgence ou de situation de crise ainsi que le financement.
+3 Le volet pédagogique explicite les principes, les objectifs et les moyens sociopédagogiques sur la base
 
-20 [Teneur du 28. 5. 2008] , doivent avoir achevé une formation pédagogique ou sociopédagogique
-Art. 25
-Taille des groupes
-1 Dans les garderies, un groupe comprend en règle générale dix à douze places. [Teneur du 23. 4. 2008]
-2 Les enfants âgés de moins de douzemois comptent pour 1,5 place. [Teneur du 23. 4. 2008]
-3 Les enfants requérant un encadrement particulier, évalué par la direction de la structure d’accueil,
+desquels les prestations sont fournies.
+Art. 13
+Contrat
+Le fournisseur de prestations conclut avec les parents un contrat écrit stipulant les droits et les devoirs
+des deux parties.
+Art. 14
+Garderies
 
-comptent pour plus d’une place, mais au maximum 1,5.
-Art. 26
-Personnel 1. Principe
+1. Direction
+1 Les fournisseurs de prestations désignent une direction responsable pour chaque garderie.
+2 Les personnes assumant la direction de la garderie doivent disposer d'une formation d'assistant
+
+socioéducatif ou d'assistante socioéducative conclue par un certificat fédéral de capacité (orientation
+accompagnement des enfants) ou d'une formation équivalente et justifier d'une expérience professionnelle
+dans le domaine de la prise en charge d'enfants.
+Art. 15
+2. Personnel
 La dotation en personnel et les qualifications des collaborateurs et collaboratrices doivent être adaptées
 aux besoins de prise en charge des enfants.
-Art. 27
+Art. 16
+3. Coefficient d'encadrement
+1 La prise en charge d'enfants requiert au minimum la présence du nombre de personnes suivant:
 
-2. Coefficient d’encadrement des enfants d’âge préscolaire
-1 Pour les enfants jusqu’à quatre ans révolus, le coefficient d’encadrement ne doit en règle générale pas
-
-être inférieur à un adulte pour cinq à six places.
-2 La prise en charge d’enfants jusqu’à quatre ans révolus requiert en principe la présence de deux
-
-personnes par groupe, dont une doit disposer d’une formation au sens de l’article 30, alinéa 1.
-Art. 28
-3. Coefficient d’encadrement des enfants dès quatre ans révolus
-1 Pour les enfants âgés de quatre ans révolus et plus, le coefficient d’encadrement ne doit en règle
-
-générale pas être inférieur à un adulte pour dix à douze places.
-2 La prise en charge d’enfants âgés de quatre ans révolus et plus requiert la présence d’au moins une
-
-personne par groupe disposant d’une formation au sens de l’article 30, alinéa 1.
-Art. 29 [Teneur du 23. 4. 2008]
-4. Coefficient d’encadrement pendant les heures creuses
-Pendant les heures creuses, la présence d’une personne disposant d’une formation au sens de l’article
-30, alinéa 1 n’est pas obligatoirement nécessaire si le nombre d’enfants est réduit.
-Art. 30
-5. Qualifications du personnel
-1 Sont reconnues comme qualifiées dans le calcul du plan des postes les personnes disposant d’une
-
-formation pédagogique ou sociopédagogique.
-2 Les stagiaires et les personnes en formation ne peuvent pas être imputés au personnel qualifié et
-
-doivent être pris en compte dans le plan des postes en fonction de leur temps de présence effectif.
-3 ... [Abrogé le 28. 5. 2008]
-4 Les personnes sans formation pédagogique ou sociopédagogique doivent avoir de l’expérience et des
-
-compétences de base dans la prise en charge d’enfants.
-Art. 31
-Site, locaux
-1 Le site et les locaux doivent être adaptés aux prestations.
-2 Les locaux et les équipements doivent être conformes aux dispositions légales sur la sécurité, la
-
-protection contre l’incendie et l’hygiène.
-3 Ils doivent être conçus de manière à répondre aux besoins des enfants des différents groupes d’âge et à
-
-garantir un espace suffisant pour permettre des occupations communautaires, des possibilités de retrait et
-des activités en plein air.
-Art. 32
-Admissions prioritaires
-1 Les structures d’accueil extrafamilial sont en principe ouvertes à tous les enfants domiciliés ou
-
-séjournant dans le canton de Berne.
-2 Si le nombre de places disponibles est insuffisant, la commune-siège peut accorder la priorité aux
-
-enfants
 a
 
-qui sont domiciliés ou séjournent sur son territoire;
+jusqu'à 12 places: deux personnes, dont une au moins est qualifiée;
 
 b
 
-pour lesquels l’admission constitue une urgence.
+de 13 à 18 places: trois personnes, dont deux au moins sont qualifiées;
 
-3 L’admission peut être considérée comme urgente si
+c
+
+de 19 à 24 places: quatre personnes, dont deux au moins sont qualifiées;
+
+d
+
+de 25 à 30 places: cinq personnes, dont trois au moins sont qualifiées;
+
+e
+
+de 31 à 36 places: six personnes, dont trois au moins sont qualifiées;
+
+f
+
+au-delà de 36 places: un nombre de personnes supplémentaires conforme au coefficient fixé aux
+lettres a à e.
+
+2 Le coefficient d'encadrement doit être déterminé en appliquant un indice de 1,5 place pour les enfants
+
+âgés de moins de douze mois.
+3 Un indice de 1,5 au maximum est appliqué pour les enfants requérant un encadrement particulier.
+
+Art. 17
+4. Heures creuses
+1 Pendant les heures creuses, le nombre de personnes doit être adapté au nombre d'enfants présents
+
+conformément au coefficient d'encadrement fixé à l'article 16, alinéa 1.
+2 Si le nombre d'enfants est fortement réduit, la présence d'une personne disposant des compétences
+
+requises est suffisante.
+3 Les personnes en formation et les stagiaires ne sont en règle générale pas considérées comme
+
+compétentes au sens de l'alinéa 2.
+Art. 18
+5. Qualification du personnel
+1 Sont reconnues comme qualifiées les personnes disposant d'une formation d'assistant socioéducatif ou
+
+d'assistante socioéducative conclue par un certificat fédéral de capacité (orientation accompagnement des
+enfants) ou d'une formation équivalente.
+2 Les personnes sans formation pédagogique ou sociopédagogique doivent avoir de l'expérience et des
+
+compétences de base dans la prise en charge d'enfants.
+3 Les fournisseurs de prestations veillent à ce que le personnel suive régulièrement des cours de
+
+perfectionnement.
+Art. 19
+6. Site, locaux
+1 Le site, les locaux et les équipements doivent être adaptés aux besoins des enfants des différents
+
+groupes d'âges.
+2 Ils doivent être conçus de manière à garantir un espace suffisant pour permettre des occupations
+
+communautaires, des possibilités de se retirer et des activités en plein air.
+
+Art. 20
+Organisations d'accueil familial de jour
+1 Les organisations d'accueil familial de jour assurent la prise en charge régulière d'enfants au sein des
+
+familles d'accueil qu'elles emploient et garantissent un accompagnement professionnel à ces dernières.
+2 Ne sont pas inclus dans le champ d'application de la présente ordonnance
 
 a
 
-l’enfant est élevé par un seul parent ou répondant ou si les parents doivent travailler pour assurer
-leur subsistance;
+la prise en charge d'enfants vivant sous le même toit que la personne qui en assure la garde;
 
 b
 
-la situation sociale nécessite une admission prioritaire de l’enfant.
+la prise en charge par des personnes soumises à l'obligation d'entretien au sens de l'article 328
+du Code civil suisse du 10 décembre 1907 (CC) [RS 210] ni
 
-Art. 33
+c
 
-Conventions avec les parents
-Les organismes responsables des structures d’accueil extrafamilial concluent avec les parents ou les
-répondants des conventions stipulant les droits et les devoirs des deux parties.
-Art. 34
-Associations de parents de jour
-1 Les associations de parents de jour doivent veiller à ce que la qualité de la prise en charge dans les
+les placements de longue durée dans des familles assumant la prise en charge d'enfants en lieu
+et place des parents.
 
-familles d’accueil soit garantie.
-2 Elles s’assurent en particulier que
+3 Les organisations d'accueil familial de jour gèrent un service de coordination faisant office
+
+d'intermédiaire entre les familles d'accueil et les parents souhaitant placer des enfants à la journée
+4 Elles sont responsables de la garantie de la qualité de la prise en charge dans les familles d'accueil.
+5 Elles s'assurent en particulier que
 
 a
 
-les tâches du service de placement sont définies;
+les tâches du service de coordination sont définies;
 
 b
 
@@ -361,189 +335,199 @@ les parents de jour ont les aptitudes requises;
 
 c
 
-les personnes s’occupant des placements disposent d’une formation de base conforme aux
+les personnes s'occupant de la coordination disposent d'une formation de base conforme aux
 exigences;
 
 d
 
-les parents de jour observent l’obligation de s’annoncer conformément à l’article 6, alinéa 1 de
-l’ordonnance réglant le placement d’enfants [RSB 213.223]; [Teneur du 23. 4. 2008]
+les parents de jour observent l'obligation de s'annoncer conformément à l'article 6, alinéa 1 de
+l'ordonnance réglant le placement d'enfants;
 
 e
 
-les parents de jour suivent un cours d’introduction;
+les parents de jour suivent un cours d'introduction;
 
 f
 
-des cours de perfectionnement sont organisés à l’intention des personnes s’occupant des
-placements et des parents de jour.
+des cours de perfectionnement sont organisés à l'intention des personnes s'occupant de la
+coordination ainsi que des familles d'accueil et qu'ils sont suivis par ces dernières.
 
-3 Les exigences définies aux articles 23 et 24 ainsi qu’aux articles 26 à 31 ne sont pas applicables aux
-
-associations de parents de jour. [Teneur du 23. 4. 2008]
-3.3 Contributions
-Art. 35
+2.3 Emoluments
+Art. 21
 Principe
-1 Les organismes responsables des structures d’accueil extrafamilial perçoivent une contribution auprès
+1 Les fournisseurs de prestations perçoivent des émoluments auprès des parents pour la prise en charge
 
-des parents ou des répondants.
-2 Le tarif est déterminé en fonction de la capacité contributive des parents ou des répondants.
+de leurs enfants.
+2 Le tarif est déterminé en fonction de la capacité économique des parents.
+3 Les frais de repas ne sont pas inclus dans le tarif de prise en charge et sont facturés séparément.
 
-Art. 36
-Obligation de percevoir une contribution
-1 Les dépenses engagées pour une prestation peuvent être portées à la compensation des charges, sous
-
-réserve de l’alinéa 2, à condition que les contributions soient perçues conformément aux dispositions de la
-présente ordonnance.
-2 Si une commune veut facturer un tarif inférieur aux parents ou aux répondants bénéficiant d’une
-
-prestation qu’elle finance, la différence lui incombe et le montant porté à la compensation des charges
-qu’elle soumet à l’Office des affaires sociales doit être calculé sur la base des recettes qu’elle aurait
-obtenues en appliquant le tarif officiel.
-Art. 37
-Contributions 1. Bases de calcul
-1 Les tarifs sont calculés sur la base
-
+Art. 22
+Bases de calcul
+Le montant des émoluments est calculé en fonction
 a
-
-du revenu et de la fortune des parents ou des répondants ayant la garde de l’enfant (revenu
-mensuel déterminant),
-
-b
-
-de la durée de prise en charge,
-
-c
 
 de la taille de la famille,
 
-d
-
-d’un tarif minimal fixé selon des critères sociaux et d’un tarif maximal déterminé en fonction des
-coûts normatifs des prestations.
-
-2 Les tarifs sont fixés sur une base horaire.
-
-Art. 38
-
-2. Revenu déterminant
-1 Le revenu mensuel déterminant des parents ou des répondants pour le calcul des tarifs englobe
-
-a
-
-le salaire brut, part du 13e salaire incluse,
-
 b
 
-les revenus de remplacement (aide sociale non comprise), les gratifications, les allocations
-sociales, les allocations familiales [Teneur du 17. 9. 2008] , les rentes ainsi que les contributions
-d’entretien obtenues par une personne divorcée ou séparée, judiciairement ou de fait, pour ellemême ou pour les enfants dont elle a la garde, [Teneur du 23. 4. 2008]
+du revenu et de la fortune annuels déterminants,
 
 c
 
-les bourses et autres subsides de formation dépassant 2000 francs par année,
+de la durée de prise en charge,
 
 d
 
-le produit de la fortune et cinq pour cent du montant excédant 100 000 francs de la fortune
-imposable converti sur un mois,
+d'un tarif minimal fixé selon des critères sociaux et d'un tarif maximal déterminé en fonction des
+coûts normatifs des prestations.
+
+Art. 23
+Taille de la famille
+1 La famille se compose
+
+a
+
+du ou des parents vivant sous le même toit que l'enfant pris en charge ainsi que des enfants
+envers lesquels il ou ils ont une obligation d'entretien et
+
+b
+
+des enfants ne vivant pas sous le même toit que leurs parents dès lors que la déduction au sens
+de l'article 40, alinéas 3 et 4 de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11] leur est
+applicable.
+
+2 Le ou la partenaire d'un des parents au sens de l'article 24, alinéas 2 et 3 est également considérée
+
+comme membre de la famille dès lors que son revenu est pris en compte pour le calcul du tarif.
+Art. 24
+Revenu déterminant
+1. Revenu imputable
+1 Est considéré comme imputable le revenu des parents vivant sous le même toit que l'enfant pris en
+
+charge. Il comprend
+a
+
+le salaire net selon le certificat de salaire;
+
+b
+
+le revenu de remplacement imposable;
+
+c
+
+les contributions d'entretien perçues;
+
+d
+
+cinq pour cent de la fortune nette (fortune brute moins les dettes);
 
 e
 
-une participation aux frais du ménage de 800 francs du concubin ou de la concubine vivant sous
-le même toit que le père ou la mère sans avoir d’enfants en commun.
+le bénéfice commercial inscrit dans la déclaration d'impôt (moyenne des trois dernières années);
 
-2 Le revenu mensuel déterminant des personnes exerçant une activité indépendante est égal à un
+f
 
-douzième de leur revenu imposable majoré de 20 pour cent en lieu et place des données requises à
-l’alinéa 1, lettres a et b.
-3 En cas de revenu irrégulier prouvé, le tarif est établi sur la base du revenu moyen de l’année
+les allocations familiales, si elles ne sont pas déjà incluses dans le salaire net.
 
-précédente.
-4 Les contributions d’entretien versées au conjoint divorcé ou séparé, judiciairement ou de fait, ou versées
+2 Si l'enfant vit avec un seul parent, il convient de prendre en compte le revenu et la fortune de ce dernier,
 
-à l’un des parents pour les enfants dont il a la garde doivent être déduites du revenu déterminant. [Teneur
-du 23. 4. 2008]
-5 Pour les couples vivant en concubinage et ayant des enfants en commun ainsi que pour les concubins
+mais aussi ceux du ou de la partenaire avec lequel ou laquelle il est marié, lié par un partenariat enregistré
+ou vit en concubinage.
+3 Le revenu et la fortune du concubin ou de la concubine sont pris en compte si les partenaires ont des
 
-sans enfants en commun vivant sous le même toit depuis cinq ans, le tarif est fixé en prenant en compte
-les deux revenus.
-6 Les parents ou les répondants sont tenus de fournir les indications requises pour le calcul du tarif aux
+enfants en commun ou si leur relation dure depuis plus de cinq ans.
+Art. 25
+2. Déductions
+1 Les contributions d'entretien versées ainsi qu'une somme forfaitaire par membre de la famille sont
 
-organismes responsables des fournisseurs de prestations, qui doivent en contrôler l’exactitude. Si elles se
-révèlent incomplètes ou abusives et que le revenu imputable ne peut pas être déterminé avec précision, le
-tarif maximum est appliqué.
-Art. 39
-3. Durée de prise en charge
-La durée de prise en charge déterminante pour le calcul du tarif est égale
+déduites du revenu imputable à hauteur de
 a
 
-au nombre de jours convenus pour les garderies,
+3590 francs pour une famille de trois personnes,
 
 b
 
-... [Abrogée le 28. 5. 2008]
+5640 francs pour une famille de quatre personnes,
 
 c
 
-au nombre d’heures effectivement fournies pour les parents de jour.
+6670 francs pour une famille de cinq personnes,
 
-Art. 40
-4. Rabais de famille
-1 Si une famille compte plus de deux personnes, le tarif horaire est réduit de 1,10 franc par membre
+d
 
-supplémentaire, mais ne doit pas être inférieur au tarif minimal de 0,71 franc par heure de prise en charge.
-[Teneur du 23. 3. 2011]
-2 Est déterminant le nombre de personnes vivant sous le même toit (parents ou répondants et enfants
+7180 francs pour une famille de six personnes ou plus.
 
-envers lesquels ils ont une obligation d'entretien).
-3 Les enfants ne vivant pas sous le même toit sont pris en compte pour autant que la déduction au sens
+2 Le montant des forfaits déductibles est déterminé par la situation familiale au 31 décembre de l'année
 
-de l'article 40, alinéas 3 et 4 de la loi du 21 mai 2000 sur les impôts (LI) [RSB 661.11] leur soit applicable.
-[Teneur du 23. 4. 2008]
+précédente.
+Art. 26
+3. Attestation
+1 Les parents attestent de leur revenu et de leur fortune déterminants en établissant une déclaration
 
-Art. 41
-5. Tarifs minimal et maximal
-1 Le tarif minimal se monte à 0,71 franc [Teneur du 23. 3. 2011] par heure de prise en charge jusqu'à un
+spontanée.
+2 Les fournisseurs de prestations doivent exiger que les parents leur remettent des pièces justificatives
 
-revenu mensuel déterminant de 3500 francs.
-2 Le tarif maximal par heure de prise en charge pouvant être facturé se monte à
+afin de contrôler l'exactitude des données.
+3 Conformément à l'article 8c, alinéa 3 LASoc, ils peuvent vérifier l'exactitude des données auprès des
 
+autorités fiscales.
+4 Si les contrôles révèlent des différences par rapport aux données indiquées dans la déclaration
+
+spontanée, les tarifs sont adaptés avec effet rétroactif et des intérêts moratoires sont perçus.
+5 Si les données sont incomplètes et que le revenu déterminant ne peut pas être calculé, le tarif maximal
+
+est appliqué.
+Art. 27
+Période de calcul
+
+1 Les tarifs sont fixés avec effet au 1er août de chaque année civile.
+2 Le revenu déterminant et le montant des déductions pour contributions d'entretien sont calculés en
+
+prenant en compte la situation financière de l'année précédente.
+3 Si le revenu de l'année en cours est inférieur de plus de 20 pour cent à celui de l'année précédente, le
+
+calcul est effectué sur cette nouvelle base dès la survenance du changement, pour autant que les parents
+en fassent la demande.
+Art. 28
+Durée de prise en charge
+1 La durée de prise en charge déterminante pour le calcul du tarif correspond au nombre de jours pour les
+
+garderies et au nombre d'heures pour les familles d'accueil.
+2 Les émoluments sont dus même si le nombre de jours ou d'heures de présence de l'enfant est, pour des
+
+motifs imputables à l'enfant ou à ses parents, inférieur au nombre convenu.
+Art. 29
+Tarifs minimal et maximal
+1 Le tarif minimal est facturé jusqu'à un revenu déterminant de 37 000 francs. Il se monte à 0,71 franc par
+
+heure de prise en charge en garderie et en famille d'accueil.
+2 Le tarif maximal est facturé à partir d'un revenu déterminant de 138 000 francs. Il se monte à 11,40
+
+francs par heure en garderie et à 8,75 francs par heure en famille d'accueil.
+Art. 30
+Calcul du tarif
+1 Le tarif horaire effectif pour la prise en charge d'un enfant est fixé de manière linéaire entre le tarif
+
+minimal et le tarif maximal en fonction du revenu déterminant.
+2 Le calcul du tarif horaire pour la prise en charge d'un enfant est effectué selon la formule A indiquée en
+
+annexe.
+Art. 31
+Calcul des émoluments
+1. Garderies
+1 La prise en charge en garderie à la journée est facturée de la manière suivante, indépendamment de la
+
+durée effective de présence de l'enfant:
 a
 
-11,40 francs dans les garderies, pour un maximum de neuf heures par jour et de 240 jours par
-année, [Teneur du 23. 3. 2011]
+20 journées de neuf heures sous forme de forfait mensuel, si l'enfant est pris en charge tous les
+jours de la semaine;
 
-b à ... [Abrogées le 28. 5. 2008]
-d
-e 8,75 francs chez les parents de jour. [Teneur du 23. 3. 2011]
-3 Le tarif maximal est facturé à partir d'un revenu mensuel déterminant de 13 000 francs.
+b
 
-Art. 42
-Calcul du tarif
-Le tarif horaire effectif pour la prise en charge d’un enfant est fixé de manière linéaire entre le tarif minimal
-et le tarif maximal en fonction du revenu mensuel déterminant des parents ou des répondants, compte
-tenu d’un éventuel rabais de famille.
-Art. 43
-Formule
-Le tarif horaire pour la prise en charge d’un enfant est calculé selon la formule suivante: (tarif maximal –
-tarif minimal) divisé par (revenu mensuel déterminant maximal – revenu mensuel déterminant minimal) x
-(revenu mensuel déterminant – revenu mensuel déterminant minimal) + tarif minimal – (rabais de famille x
-[taille du ménage – 2]).
-Art. 44 [Teneur du 23. 4. 2008]
-Frais de repas [Teneur du 23. 4. 2008]
-Les frais de repas ne sont pas inclus dans le tarif et sont facturés aux parents ou aux répondants en sus
-de la prise en charge.
-Art. 45
-Perception des contributions 1. Principe
-Les contributions peuvent être perçues sur la base d’un forfait mensuel, d’un forfait journalier ou d’un
-pourcentage de ces derniers.
-Art. 46
-2. Garderies
-1 Le forfait mensuel pour une prise en charge en garderie à temps complet couvre en principe 20 journées
+neuf heures sous forme de forfait journalier, si l'enfant est pris en charge un ou quelques jours
+par semaine.
 
-de neuf heures et le forfait journalier neuf heures, indépendamment de la durée effective de prise en
-charge.
 2 En cas de prise en charge partielle, les pourcentages suivants sont facturés:
 
 a
@@ -552,298 +536,396 @@ demi-journée sans repas de midi: 50 pour cent du forfait journalier,
 
 b
 
-demi-journée avec repas de midi: 75 pour cent du forfait journalier,
-
-c
-
-journée entière: 100 pour cent du forfait journalier.
+demi-journée avec repas de midi: 75 pour cent du forfait journalier.
 
 3 Les communes peuvent ordonner que soit facturé 50 pour cent du forfait journalier dans les garderies
 
-qu’elles financent et qui accueillent des enfants dès l’école enfantine, pour autant que la durée totale de
-prise en charge, repas inclus, soit inférieure à 4,5 heures. [Introduit le 23. 4. 2008]
-Art. 47
-... [Abrogé le 28. 5. 2008]
-Art. 48
-4. Parents de jour
-La prise en charge chez des parents de jour est facturée par heure effective ou sous forme forfaitaire
-selon le nombre d’heures convenu.
-Art. 49 [Teneur du 23. 4. 2008]
+qu'elles financent et qui accueillent des enfants dès l'école enfantine, pour autant que la durée totale de
+prise en charge, repas inclus, soit inférieure à 4,5 heures.
+Art. 32
+2. Parents de jour
+1 La prise en charge en famille d'accueil est facturée sur la base du nombre d'heures effectif ou convenu.
+2 L'organisation d'accueil familial de jour choisit le mode de facturation au moment de la conclusion du
+
+contrat de prise en charge.
+Art. 33
+Exigibilité et intérêts moratoires
+
+1 Les émoluments sont exigibles à la date de la facturation et doivent être payés dans les 30 jours.
+2 Un intérêt moratoire de cinq pour cent est dû dès le 31e jour.
+
+Art. 34
 Adaptation des tarifs
-
-La SAP peut adapter les tarifs avec effet au 1er août dans la même proportion que les rétributions au sens
-de l’article 54.
-3.4 Coûts admis à la compensation des charges
-Art. 50
+La SAP peut adapter les tarifs déterminants pour le calcul des émoluments selon les articles 25 et 29
+avec effet au 1er août à hauteur de l'augmentation des traitements arrêtée par le Conseil-exécutif pour le
+personnel cantonal.
+2.4 Dépenses admises à la compensation des charges
+Art. 35
 Principe
-1 Les dépenses admises à la compensation des charges pour les structures d’accueil extrafamilial sont
-
-calculées sur la base de coûts normatifs.
-2 Les coûts normatifs sont calculés de manière que les institutions bien gérées puissent respecter les
-
-consignes de qualité et couvrir leurs frais.
-3 Ils sont fixés sous forme forfaitaire par type de prestation pour la prise en charge d’un enfant et pour les
-
-repas.
-Art. 51
-Coûts normatifs
-1. Prise en charge
-1 Les coûts normatifs par heure et par enfant se montent à [Alinéa 1 selon teneur du 26. 2. 2010]
-
+Sont admises à la compensation des charges les subventions imputables allouées aux fournisseurs de
+prestations par les communes, déduction faite d'une franchise au sens de l'article 42.
+Art. 36
+Subventions imputables
+Les subventions imputables comprennent
 a
 
-11,40 francs dans les garderies, pour un maximum de neuf heures par jour et de 240 jours par
-année, [Teneur du 23. 3. 2011]
-
-b à ... [Abrogées le 28. 5. 2008]
-d
-e 8,75 francs chez les parents de jour. [Teneur du 23. 3. 2011]
-2 Les coûts normatifs peuvent être appliqués dans leur intégralité à condition que les heures d'ouverture
-
-soient au minimum de 11,5 heures par jour pendant au moins 235 jours par année pour les garderies.
-[Teneur du 28. 5. 2008]
-3 Les structures d'accueil extrafamilial ayant des horaires réduits sont rétribuées au prorata des heures
-
-d'ouverture.
-Art. 52
-... [Abrogé le 23. 4. 2008]
-Art. 53
-Rétribution d’autres frais
-1 Durant la phase de mise sur pied d’une prestation, la SAP peut autoriser l’admission à la compensation
-
-des charges des frais résultant de places non occupées.
-2 Durant la première année d’exploitation, il est possible de verser, dans le cadre du nombre de places
-
-maximal admis dans l’autorisation, un montant pour les places non occupées de [Teneur du 24. 8. 2005]
-a
-
-2500 francs par place pour les garderies,
+la subvention d'exploitation à hauteur des charges effectives, frais de repas exclus, jusqu'à
+concurrence maximale des coûts normatifs, déduction faite des recettes au sens de l'article 38,
 
 b
 
-... [Abrogée le 28. 5. 2008]
-
-3 Durant les deux premières années d’exploitation, la mise sur pied des associations de parents de jour,
-
-peut être rétribuée sous forme forfaitaire à hauteur de 5000 francs par année au maximum. [Teneur du 28.
-5. 2008]
-4 Les structures d’accueil recevant des subventions de la Confédération au titre du programme
-
-d’impulsion ne perçoivent pas de rétribution supplémentaire au sens des alinéas 1 à 3. [Introduit le 23. 4.
-2008]
-
-Art. 54
-Adaptation du montant des rétributions
-La SAP peut adapter le montant des rétributions au renchérissement avec effet au début d’une année à
-hauteur de l’augmentation des traitements arrêtée par le Conseil-exécutif pour le personnel cantonal.
-Art. 55 [Teneur du 23. 4. 2008]
-
-Calcul
-1 Le montant admis à la compensation des charges est calculé sur la base des coûts normatifs pour les
-
-places ou les heures consignées dans l’autorisation d’admission à la compensation des charges et
-effectivement occupées ou effectuées, ainsi que sur la base d’un supplément de cinq pour cent au
-maximum des coûts normatifs, en tant que couverture du risque lié aux places non occupées ou aux
-heures de prise en charge non effectuées.
-2 Les contributions parentales effectives à la prise en charge des enfants et les recettes d’exploitation
-
-autres que les subventions allouées par la Confédération au titre du programme d’impulsion et que les
-donations volontaires de tiers (dons, legs et parrainages) doivent être déduites du montant ainsi obtenu.
-Art. 56
-Montant admis à la compensation des charges
-1 Si les coûts effectifs d’une prestation (coûts globaux, déduction faite des contributions parentales
-
-effectives versées pour les repas) sont égaux ou supérieurs aux coûts normatifs, le montant admis à la
-compensation des charges est calculé conformément à l’article 55, majoré d’éventuels autres frais au sens
-de l’article 53. [Teneur du 23. 4. 2008]
-2 Si les coûts effectifs d’une prestation (coûts globaux, déduction faite des contributions parentales
-
-effectives versées pour les repas) sont inférieurs aux coûts normatifs, le montant admis à la compensation
-des charges est calculé en prenant en compte les coûts effectifs majorés du tiers de la différence entre les
-coûts normatifs et les coûts effectifs. Les autres principes de calcul définis à l’article 55 ainsi que l’article
-53 sont applicables. [Teneur du 23. 4. 2008]
-3 Les contrats de prestations conclus entre les communes et les organismes responsables prévoient
-
-l’affectation des montants portés à la com-pensation des charges en sus des coûts effectifs au sens de
-l’alinéa 2. Ces fonds doivent être affectés aux activités des structures d’accueil extrafamilial.
-4 Si une commune rembourse à l’organe responsable d’une prestation un montant inférieur aux coûts
-
-normatifs, elle peut porter à la compensation des charges au maximum la somme effectivement versée.
-Art. 57
-Aide individuelle
-Les frais de prise en charge dans des structures d’accueil extrafamilial non subventionnées par les
-pouvoirs publics ne peuvent être remboursés à des parents ou des répondants se trouvant dans le
-dénuement, dans le cadre de l’aide sociale individuelle, qu’à titre exceptionnel et moyennant approbation
-préalable de l’Office des affaires sociales
-a
-
-s’il est attesté que les parents ou les répondants ne peuvent raisonnablement pas placer leur
-enfant dans une structure financée conformément à la présente ordonnance;
-
-b
-
-si la prise en charge est nécessaire pour permettre aux parents ou aux répondants d’exercer une
-activité lucrative ou que d’autres motifs impérieux l’exigent.
-
-4. Prestations des centres de puériculture
-Art. 58
-Définitions
-1 Les centres de puériculture fournissent des prestations professionnelles aux parents ou aux répondants
-
-d’enfants jusqu’à cinq ans révolus.
-2 Les activités centrales consistent à
-
-a
-
-informer, conseiller et soutenir les parents ou les répondants de nourrissons et d’enfants en bas
-âge en matière de soins, d’alimentation, de développement et d’éducation;
-
-b
-
-orienter les parents ou les répondants vers d’autres centres de consultation, spécialistes et
-institutions des domaines sanitaire, éducatif et social et collaborer avec ces derniers.
-
-3 Les activités élargies englobent des cours, des groupes de parole et des projets thématiques liés à
-
-l’enfance.
-4 Les prestations des centres de puériculture sont également accessibles à des personnes assurant la
-
-prise en charge d’enfants autres que les parents ou les répondants.
-Art. 59
-
-Exigences posées aux fournisseurs de prestations 1. Priorité des activités centrales
-1 Les activités centrales ont priorité sur les activités élargies.
-2 Dans le cadre des activités centrales, l’accent est mis sur les conseils aux parents ou aux répondants de
-
-nourrissons et d’enfants jusqu’à l’âge de deux ans révolus.
-Art. 60
-2. Principes
-Les prestations sont conçues de manière à
-a
-
-préserver, soutenir et encourager un environnement sain pour les enfants et leur famille;
-
-b
-
-prodiguer des conseils en matière de soins, d’alimentation, de développement et d’éducation des
-nourrissons et des enfants en bas âge;
+le forfait de formation,
 
 c
 
-assurer un accès facilité et une couverture sur l’ensemble du canton;
+le forfait alloué pour la mise sur pied des prestations,
 
 d
 
-être disponibles pour tous les groupes de population.
+le forfait accordé pour la couverture du risque en cas d'occupation incomplète.
 
+Art. 37
+Coûts normatifs
+1 Sont considérés comme imputables les coûts normatifs fixés pour les places ou les heures de prise en
+
+charge consignées dans l'autorisation d'admission à la compensation des charges et réellement occupées
+ou effectuées.
+2 Les coûts normatifs par heure et par enfant se montent, pour un maximum de neuf heures par jour et de
+
+240 jours par année,
+a
+
+à 11,53 francs [Teneur du 27. 3. 2012] dans les garderies,
+
+b
+
+à 8,87 francs [Teneur du 27. 3. 2012] dans les familles d'accueil.
+
+3 Les coûts normatifs peuvent être appliqués dans leur intégralité à condition que les garderies soient
+
+ouvertes au minimum 11,5 heures par jour pendant au moins 235 jours par année.
+4 Si les structures d'accueil ont des horaires réduits, les coûts normatifs sont abaissés au prorata des
+
+heures d'ouverture.
+Art. 38
+Recettes
+1 Les recettes suivantes sont portées en déduction pour calculer le montant des subventions imputables:
+
+a
+
+produit des émoluments facturés pour la prise en charge extrafamiliale,
+
+b
+
+autres recettes d'exploitation (sans les donations volontaires de tiers à affectation déterminée, les
+cotisations de membres versées aux fournisseurs de prestations, les aides financières de la
+Confédération et les recettes provenant des repas).
+
+2 Si une commune facture pour une prestation qu'elle finance un tarif inférieur à celui prévu par la
+
+présente ordonnance, la différence lui incombe et le montant porté à la compensation des charges qu'elle
+soumet à l'OAS doit être calculé sur la base des recettes qu'elle aurait obtenues en appliquant le tarif des
+émoluments.
+Art. 39
+
+Forfait de formation
+Les subventions imputables allouées pour les personnes suivant une formation d'assistant socioéducatif
+ou d'assistante socioéducative se montent à
+a
+
+2000 francs les première et deuxième années et 1500 francs la troisième;
+
+b
+
+7000 francs les première et deuxième années et 6000 francs la troisième, lorsque les personnes
+en formation fréquentent une école préparant à la maturité professionnelle.
+
+Art. 40
+Forfait pour la couverture du risque en cas d'occupation incomplète
+1 Les subventions imputables pour la couverture du risque en cas d'occupation incomplète se montent à
+
+cinq pour cent au maximum des coûts normatifs pour les places non occupées.
+2 Le forfait pour la couverture du risque est accordé uniquement si, déduction faite de la franchise de la
+
+commune, l'institution accuse des coûts non couverts.
+Art. 41
+Franchise
+1 La franchise des communes se monte à 20 pour cent des subventions imputables.
+2 Elle est calculée sur la base du produit moyen des émoluments perçus par jour ou par heure de prise en
+
+charge pour toutes les prestations fournies dans le canton et non pas en fonction du produit effectif des
+émoluments résultant des prestations proposées par chaque commune.
+3 L'OAS détermine chaque année le produit moyen des émoluments et le communique aux communes
+
+pour le décompte de compensation des charges de l'exercice suivant.
+Art. 42
+Profits et pertes
+1 La commune règle avec le fournisseur de prestations la couverture d'un éventuel déficit et l'utilisation
+
+d'un éventuel bénéfice.
+2 Le produit d'un bénéfice doit être affecté aux activités de la structure d'accueil extrafamilial et, en
+
+premier lieu, à la création de réserves pour couvrir d'éventuelles pertes.
+Art. 43
+Adaptation du montant des rémunérations
+La SAP peut adapter le montant des rémunérations au sens de l'article 37, alinéa 2 et de l'article 39 avec
+effet au début d'une année à hauteur de l'augmentation des traitements arrêtée par le Conseil-exécutif
+pour le personnel cantonal.
+3. Animation de jeunesse
+3.1 Généralités
+Art. 44
+But
+L'animation de jeunesse a pour but de soutenir et de stimuler les enfants et les adolescents ainsi que de
+les aider à trouver leur place dans la société.
+Art. 45
+Objectifs d'effet
+L'animation de jeunesse vise à favoriser
+a
+
+l'intégration,
+
+b
+
+la socialisation,
+
+c
+
+la participation,
+
+d
+
+la promotion de la santé et la prévention,
+
+e
+
+les offres culturelles pour enfants et adolescents,
+
+f
+
+un environnement respectueux des besoins et des intérêts des enfants et des adolescents.
+
+Art. 46
+Groupe cible
+L'animation de jeunesse est destinée en premier lieu à tous les enfants et adolescents de six à 20 ans, à
+des groupes d'enfants et d'adolescents non institutionnalisés ainsi qu'à leur entourage.
+Art. 47
+Prestations du canton
+Le canton met sur pied des prestations visant en particulier
+a
+
+la mise en réseau et la collaboration des fournisseurs de prestations ainsi que des personnes
+actives dans l'animation de jeunesse,
+
+b
+
+la formation continue et le perfectionnement des personnes actives dans l'animation de jeunesse,
+
+c
+
+le développement d'activités liées à l'animation de jeunesse,
+
+d
+
+le travail de relations publiques,
+
+e
+
+la mise sur pied de prestations suprarégionales à l'intention des enfants et des adolescents.
+
+3.2 Exigences
+Art. 48
+Bassin de population
+1 L'OAS délivre des autorisations d'admission à la compensation des charges pour les prestations
+
+d'animation de jeunesse à des communes ou à des bassins de population regroupant plusieurs communes
+et comptant au moins 2000 enfants et adolescents jusqu'à l'âge de 20 ans révolus.
+2 Dans des cas dûment motivés, en particulier dans les régions proches des frontières du canton, il peut
+
+établir des autorisations pour des communes ou des bassins de population ne remplissant pas les
+exigences requises.
+Art. 49
+Domaines de prestations
+1. Principe
+L'animation de jeunesse englobe les domaines de prestations suivants:
+a
+
+Animation et accompagnement,
+
+b
+
+Information et conseil,
+
+c
+
+Promotion et sensibilisation.
+
+Art. 50
+2. Animation et accompagnement
+1 Le domaine de prestations Animation et accompagnement recouvre l'organisation de loisirs actifs ayant
+
+pour objectif un apprentissage social et diversifié.
+2 Elles sont mises en œuvre en appliquant des méthodes de travail en groupe, d'action communautaire et
+
+d'approche de l'espace social.
+Art. 51
+3. Information et conseil
+Le domaine de prestations Information et conseil s'adresse aux enfants et adolescents ainsi qu'à leurs
+personnes de référence et comprend la transmission de connaissances et le soutien par le biais de
+conseils.
+Art. 52
+
+4. Promotion et sensibilisation
+Le domaine de prestations Promotion et sensibilisation concerne en premier lieu les institutions, les
+autorités et les collectivités publiques. Il vise à promouvoir un environnement et des structures adaptés
+aux besoins et aux intérêts des enfants et des adolescents.
+Art. 53
+Collaboration
+Les structures d'animation de jeunesse collaborent avec des institutions et autorités locales et régionales,
+en particulier dans les domaines du travail social en milieu scolaire, de la formation, de la promotion de la
+santé et de l'insertion professionnelle.
+Art. 54
+Charte
+Les fournisseurs de prestations rédigent une charte dont les principes s'appliquent à l'ensemble de leurs
+activités.
+Art. 55
+Personnel spécialisé
+1 Les structures d'animation de jeunesse disposent du personnel spécialisé nécessaire, dont un des
+
+membres au moins doit assumer la direction opérationnelle.
+2 Sont considérées comme qualifiées les personnes
+
+a
+
+ayant achevé une formation en animation socioculturelle, en travail social ou en éducation
+sociale dans une université, une haute école spécialisée ou une école supérieure;
+
+b
+
+ayant achevé à l'étranger une formation en animation socioculturelle, en travail social ou en
+éducation sociale reconnue équivalente par l'Office fédéral de la formation professionnelle et de
+la technologie.
+
+Art. 56
+Sites, locaux
+Les sites et les locaux où sont proposées les prestations d'animation de jeunesse doivent être adaptés
+aux besoins des enfants et des adolescents.
+3.3 Dépenses des communes admises à la compensation des charges
+Art. 57
+Principe
+1 Les subventions imputables allouées aux fournisseurs de prestations par les communes sont admises à
+
+la compensation des charges à hauteur de 80 pour cent.
+2 Les communes doivent assumer 20 pour cent des subventions imputables à titre de franchise.
+
+Art. 58
+Subventions imputables
+1 L'OAS notifie dans les autorisations d'admission à la compensation des charges le montant maximal
+
+pouvant être porté à la compensation des charges.
+2 Sont considérées comme imputables les subventions allouées pour les charges nettes des fournisseurs
+
+de prestations, à condition qu'elles ne dépassent pas le montant maximal au sens de l'alinéa 1.
+3 Les charges nettes englobent les frais de personnel et de matériel occasionnés par les prestations
+
+fournies, déduction faite des recettes, à l'exception des donations volontaires de tiers à affectation
+déterminée et des cotisations de membres versées aux fournisseurs de prestations.
+4 Si les frais de personnel représentent moins de 70 pour cent du montant pouvant être admis à la
+
+compensation des charges, la subvention imputable est réduite de manière qu'ils équivalent à 70 pour cent
+de cette dernière.
+Art. 59
+
+Montant maximal des subventions imputables
+1 Le montant maximal notifié dans les autorisations d'admission à la compensation des charges se
+
+compose
+a
+
+d'un montant de base de 75 francs multiplié par le nombre d'enfants et d'adolescents jusqu'à
+l'âge de 20 ans révolus du bassin de population considéré,
+
+b
+
+d'un montant supplémentaire calculé en fonction de l'indice de charges sociales et
+
+c
+
+d'un autre montant supplémentaire destiné à compenser des charges sociales particulièrement
+élevées.
+
+2 Le calcul des montants supplémentaires est établi selon les formules B et C indiquées en annexe.
+3 Le montant de base est réduit d'un franc par année d'âge pour lequel aucune prestation n'est proposée
+
+dans le bassin de population considéré.
+4 La SAP peut adapter le montant de base selon l'alinéa 1, lettre a avec effet au début d'une année à
+
+hauteur de l'augmentation des traitements arrêtée par le Conseil-exécutif pour le personnel cantonal.
+Art. 60
+Autres subventions imputables
+1 Les frais de traitement effectifs des stagiaires suivant une formation reconnue peuvent être portés à la
+
+compensation des charges en sus, indépendamment du montant fixé dans l'autorisation.
+2 Ils sont calculés en prenant comme limite supérieure les rétributions prévues par l'ordonnance du 3
+
+septembre 2008 sur les rapports de travail des stagiaires (ordonnance sur le travail des stagiaires, OTS)
+[RSB 153.012.1] .
+3.4 Procédure
 Art. 61
-3. Mise sur pied des prestations
-1 La SAP conclut des contrats de prestations avec les organismes responsables des centres de
+1 Les demandes d'admission à la compensation des charges doivent être soumises à l'OAS au plus tard
 
-puériculture en veillant à ce qu’ils couvrent un bassin de population déterminé à l’échelle régionale.
-2 Elle peut subordonner la conclusion d’un contrat de prestations à la condition que le bassin de
+le 31 mars de l'année précédant la période quadriennale.
+2 Les demandes déposées après le délai fixé à l'alinéa 1 doivent être soumises au plus tard le 31 mars de
 
-population soit délimité de manière que l’offre réponde aux besoins tout en étant financièrement
-avantageuse.
-3 Les prestations mises sur pied par les organismes responsables doivent être décentralisées de manière
-
-que tous les parents ou répondants domiciliés dans le bassin de population puissent en bénéficier.
+l'exercice suivant. L' autorisation prend alors effet au début de l'année d'après et n'est valable que jusqu'à
+la fin de la période quadriennale en cours.
+4. Dispositions transitoires
 Art. 62
-4. Personnel
-1 Le personnel des centres de puériculture doit disposer d’une formation d’infirmier ou infirmière en
+Délais
+1. Structures d'accueil extrafamilial
+1 Les structures d'accueil extrafamilial doivent répondre aux exigences de la présente ordonnance à partir
 
-hygiène maternelle et pédiatrie.
-2 Il doit en règle générale également disposer d’une formation complémentaire en puériculture. La SAP
+du 1er janvier 2013 au plus tard.
+2 Les autorisations d'admission à la compensation des charges en vigueur restent valables jusqu'à
 
-fixe le nombre minimum de personnes devant satisfaire à cette exigence dans les contrats de prestations.
+l'établissement d'une nouvelle autorisation conformément à la présente ordonnance, mais au plus tard
+jusqu'au 31 décembre 2014.
 Art. 63
-5. Participation aux frais
-1 Le recours aux activités centrales est en principe gratuit.
-2 Les personnes suivant les cours organisés dans le cadre des activités élargies doivent participer aux
+2. Animation de jeunesse
+1 En 2012, le délai prévu à l'article 61, alinéa 1 court jusqu'au 31 juillet.
+2 La première période d'autorisation quadriennale dure du 1er janvier 2013 au 31 décembre 2016.
+3 Les prestations de l'animation de jeunesse doivent répondre aux exigences de la présente ordonnance
 
-frais dans une mesure raisonnable. Leur contribution est déduite du montant admis à la compensation des
-charges.
+à partir du 1er janvier 2013 au plus tard.
+4 Les autorisations en vigueur restent valables jusqu'à l'établissement d'une nouvelle autorisation
+
+conformément à la présente ordonnance, mais au plus tard jusqu'au 31 décembre 2012.
+5. Dispositions finales
 Art. 64
-Rétribution
-1 La SAP rétribue les prestations fournies par les organismes responsables par voie de subventions.
-2 Elle fixe dans les contrats de prestations une limite de coûts forfaitaire calculée sur la base du nombre
 
-maximal d’heures de travail pouvant être facturées et effectuées en contact direct avec la clientèle.
-3 Les frais de déplacement des puériculteurs et puéricultrices ne sont pas inclus dans la limite de coûts et
+Abrogation d'un acte législatif
+1 L'ordonnance du 4 mai 2005 sur les prestations d'insertion sociale (OPIS) (RSB 860.113) est abrogée,
 
-sont indemnisés en sus du forfait, à hauteur maximale des barèmes prévus pour le personnel cantonal.
-5. Dispositions transitoires et dispositions finales
+sous réserve de l'alinéa 2.
+2 Les articles 35 à 49 sont abrogés le 1er août 2012.
+
 Art. 65
-Prestations admises à la compensation des charges selon l’ancien droit
-1 Les prestations des structures d’accueil extrafamilial admises à la compensation des charges selon
-
-l’ancien droit doivent satisfaire aux exigences de la présente ordonnance dès le 1er janvier 2006. La SAP
-
-établit à l’intention des communes des autorisations d’admission valables à compter de cette date pour
-autant que les prestations remplissent les conditions requises par la présente ordonnance.
-2 Les contributions parentales doivent être perçues conformément aux consignes de la présente
-
-ordonnance à partir du 1er juillet 2006 au plus tard.
-3 La SAP conclut des contrats de prestations avec les centres de puériculture à partir du 1er janvier 2006.
-
-Leur contenu doit être conforme aux dispositions de la présente ordonnance d’ici le 1er janvier 2009
-[Teneur du 23. 4. 2008] au plus tard.
-Art. 66
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er août 2005.
-Berne, le 4 mai 2005
+1 La présente ordonnance entre en vigueur le 1er janvier 2012, sous réserve de l'alinéa 2.
+2 Les articles 9 et 21 à 32 entrent en vigueur le 1er août 2012.
+3 La présente ordonnance est publiée en application des articles 7 et 8 de la loi du 18 janvier 1993 sur les
+
+publications officielles [RSB 103.1] (publication extraordinaire).
+Berne, le 2 novembre 2011
 Au nom du Conseil-exécutif,
-la présidente: Egger-Jenzer
+le président: Pulver
 le chancelier: Nuspliger
-Appendice
-4.5.2005 O
-ROB 05–54; en vigueur dès le 1. 8. 2005
-Modifications
-24.8.2005 O
-ROB 05–103; en vigueur dès le 1. 8. 2005
-22.3.2007 O
-ROB 07–42; en vigueur dès le 1. 1. 2007
-23.4.2008 O
-ROB 08–55; en vigueur dès le 1. 1. 2008 et le 1. 8. 2008
-Entrée en vigueur
-1. La présente modification entre en vigueur le 1er août 2008, sous réserve du chiffre 2.
-2. Les articles 51, alinéa 1, 53, alinéa 4, 55, alinéas 1 et 2, 56, alinéas 1 et 2 et 65, alinéa 3 entrent
-en vigueur avec effet rétroactif au 1er janvier 2008.
-28.5.2008 O
-ROB 08–64 (art. 20); O sur les écoles à journée continue (OEC); en vigueur dès le 1. 8. 2008
-19.6.2008 O
-ROB 08–70; en vigueur dès le 1. 8. 2008
-17.9.2008 O
-ROB 08–107 (art. 20); O cantonale sur les allocations familiales (OCAFam); en vigueur dès le 1. 1. 2009
-6.4.2009 O
-ROB 09–45; en vigueur dès le 1. 1. 2009 et le 1. 8. 2009
-Dispositions transitoires
-1. Le tarif maximal par heure de prise en charge pouvant être facturée dans les structures d'accueil
-exploitées durant la période transitoire mais jusqu'au 31 juillet 2010 au plus tard conformément
-aux dispositions de la législation sur l'aide sociale selon l'article 19 de l'ordonnance du 28 mai
-2008 sur les écoles à journée continue (OEC) [RSB 432.211.2] se monte à:
-11,20 francs dans les écoles à journée continue et les écoles gardiennes,
-5,35 francs dans les unités d'accueil de l'après-midi,
-4,35 francs dans les cantines.
+Annexe
+à l'article 30, alinéa 2 (formule A)
+Le tarif horaire pour la prise en charge d'un enfant est calculé selon la formule suivante:
 
-2. Les coûts normatifs par heure et par enfant dans les structures d'accueil exploitées durant la
-période transitoire mais jusqu'au 31 juillet 2010 au plus tard conformément aux dispositions de la
-législation sur l'aide sociale selon l'article 19 OEC se monte à:
-11,20 francs dans les écoles à journée continue et les écoles gardiennes,
-5,35 francs dans les unités d'accueil de l'après-midi,
-4,35 francs dans les cantines.
-26.2.2010 O
-ROB 10–26; en vigueur dès le 1. 1. 2010
-Dispositions transitoires
-Les coûts normatifs par heure et par enfant dans les structures d'accueil exploitées durant la période
-transitoire mais jusqu'au 31 juillet 2010 au plus tard conformément aux dispositions de la législation sur
-l'aide sociale selon l'article 19 de l'ordonnance du 28 mai 2008 sur les écoles à journée continue (OEC)
-[RSB 432.211.2] se montent à:
-11,30 francs dans les écoles à journée continue et les écoles gardiennes,
-5,40 francs dans les unités d'accueil de l'après-midi,
-4,40 francs dans les cantines.
-23.3.2011 O
-ROB 11–36; en vigueur dès le 1. 1. 2011 et le 1. 8. 2011
-Entrée en vigueur
-1. La modification des articles 40 et 41 entre en vigueur au 1er août 2011.
-2. La modification de l'article 51 entre en vigueur avec effet rétroactif au 1er janvier 2011.
+Appendice
+2.11.2011 O
+ROB 11–133; en vigueur dès le 1. 1. 2012 et le 1. 8. 2012
+Modification
+27.3.2012 O
+ROB 12–32; en vigueur dès le 1. 1. 2012
