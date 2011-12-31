@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "810.11"
 title: "LOI sur les Hospices cantonaux"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/104644/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/104658/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20061"
 format: "pdf"
 ---
 
-Adopté le 16.11.1993, entrée en vigueur le 01.01.1995 - Etat au 01.07.2007 (en vigueur)
+Adopté le 16.11.1993, entrée en vigueur le 01.01.1995 - Etat au 01.01.2012 (en vigueur)
 
 LOI
 sur les Hospices cantonaux
@@ -88,15 +88,15 @@ Le Conseil d'Etat fixe dans un "Règlement sur les médecins chefs de départeme
 médecins cadres, les médecins agréés et les médecins hospitaliers du CHUV A" les attributions de chacune de ces fonctions,
 leurs conditions de travail ainsi que les procédures et conditions d'engagement, de renouvellement, de promotion et de
 cessation de fonction.
-3
-
-A moins que leurs conditions de travail ne soient régies par une convention collective de travail, le statut des médecins
-chefs de clinique et des médecins assistants est fixé par un règlement B.
 
 810.11
 
 L. Hospices cantonaux
 
+3
+
+A moins que leurs conditions de travail ne soient régies par une convention collective de travail, le statut des médecins
+chefs de clinique et des médecins assistants est fixé par un règlement B.
 Art. 3c
 Rémunération 4
 1
@@ -187,6 +187,10 @@ partiel, clinique ou dans le domaine de la recherche ou de l'enseignement.
 
 Les articles 3e à 3h leur sont applicables.
 
+Hôpitaux et cliniques
+
+810.11
+
 3
 
 Le règlement Acité à l'article 3b, alinéa 2 fixe les modalités de leur rémunération et règle les conditions auxquelles ils
@@ -195,11 +199,6 @@ Art. 3k
 Collaborateurs payés par des fonds 4
 1
 Les collaborateurs du CHUV, payés par des fonds externes, sont soumis à la loi sur le personnel (Lpers) A.
-
-Hôpitaux et cliniques
-
-810.11
-
 2
 
 Lorsque la résiliation du contrat est motivée par le fait que le financement externe est échu et qu'il n'a pas pu être
@@ -220,9 +219,11 @@ Art. 6 4
 
 …
 
-Art. 7 4
+4
 
 …
+
+Art. 7
 
 Art. 7a
 Collaboration entre le CHUV et l'Université 4
@@ -297,6 +298,10 @@ Il peut toutefois déléguer ses compétences de signature des conventions et de
 
 Le CHUV est responsable du recouvrement de ses créances. Il peut procéder au nom de l'Etat.
 
+810.11
+
+L. Hospices cantonaux
+
 Art. 13
 Participation financière de l'Etat 4
 1
@@ -315,11 +320,6 @@ d'enseignement et de recherche. Le règlement d'application Bprécise le détail
 
 Cette participation financière couvre à la fois les activités réalisées par le CHUV et celles qu'il a déléguées à d'autres
 établissements.
-
-810.11
-
-L. Hospices cantonaux
-
 Art. 13a
 Contrat de prestations 1, 4
 1
@@ -382,11 +382,16 @@ stratégique de développement, ceux-ci lui sont soumis pour adoption.
 Un rapport final concernant la mise en oeuvre du plan écoulé est transmis au Grand Conseil en même temps que le
 nouveau plan stratégique de développement, par le Conseil d'Etat.
 Art. 14
-Immobilisations 4
+Immobilisations 4, 5
 1
-L'Etat met à la disposition du CHUV les terrains et bâtiments qui lui sont affectés ; en contrepartie, le CHUV verse une
+L'Etat met à disposition du CHUV les terrains et bâtiments qui lui sont affectés ; en contrepartie, le CHUV verse une
 compensation financière selon des modalités fixées par le Conseil d'Etat. L'entretien courant de ces bâtiments est à la
-charge du CHUV.
+charge du CHUV, tout comme les investissements de rénovation et de transformation pour un montant inférieur
+à 8 millions de francs par objet.
+1bis
+
+Les investissements de rénovation et de transformation d'immeubles pour un montant inférieur à francs 8 millions par
+objet sont de la compétence et à la charge du CHUV. Le CHUV opère les amortissements usuels sur ces objets.
 2
 
 Les acquisitions d'équipements techniques (fixes ou mobiles), médicaux, informatiques, de véhicules et de mobiliers, ainsi
@@ -395,6 +400,11 @@ que les aménagements de bâtiments qui leur sont liés, sont financés par un c
 
 Le CHUV opère sur ses immobilisations mentionnées à l'alinéa 2 les amortissements comptables usuels. Les
 amortissements reconstituent la limite du crédit d'inventaire.
+
+Hôpitaux et cliniques
+
+810.11
+
 Art. 15
 Résultat d'exploitation 4
 1
@@ -408,18 +418,14 @@ Contrôles 4
 En complément des contrôles prévus par la loi sur les finances A, le Conseil d'Etat peut charger un organe extérieur du
 contrôle annuel des comptes, du contrôle de la gestion et de mandats particuliers.
 2
-3
 
 Le CHUV est doté d'un service d'audit interne et d'un contrôle de gestion centralisé.
 
+3
+
 Les Commissions des finances et de gestion du Grand Conseil, ainsi que le Comité d'audit du CHUV, ont accès à tous les
 rapports d'audit internes et externes, de la même manière qu'à ceux du Contrôle cantonal des finances.
-
-Hôpitaux et cliniques
-
 Art. 16a 1, 2
-
-810.11
 
 …
 
@@ -430,12 +436,12 @@ Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publier
 de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 Entrée en vigueur : 01.01.1995
 
+en vigueur
+Etat au 01.01.2012
+
 Tableau des modifications ( LHC )
 
 810.11
-
-en vigueur
-Etat au 01.07.2007
 
 Loi sur les Hospices cantonaux (LHC)
 du 16.11.1993
@@ -452,21 +458,20 @@ EMPL :
 2ème débat :
 16.11.1993 pm 3395
 
+ev le 01.01.1995
+
+(RA/FAO 1993 430)
+
 810.11-01
 
 modif. en
 
 (RA/FAO 1996 322)
 
-ev le 01.01.1995
-
-(RA/FAO 1993 430)
-
 ev le 01.01.1997
 
 (RA/FAO 1996 322)
 
-bloc le 24.09.1996
 EMPL :
 18.09.1996 pm 3501
 
@@ -478,17 +483,33 @@ EMPL :
 
 Art.
 13a
-13b
-13c
-16a
 
 En vigueur le
 
 Etat
 Introduction
+
+historique
+
+13b
+
 Introduction
+
+historique
+
+13c
+
 Introduction
+
+historique
+
+16a
+
 Introduction
+
+historique
+
+bloc le 24.09.1996
 
 Alinéa(s)
 
@@ -497,11 +518,6 @@ Alinéa(s)
 modif. en
 
 (RA/FAO 2000 569)
-
-historique
-historique
-historique
-historique
 
 ev le 01.12.2000
 
@@ -527,12 +543,19 @@ Abrogation
 
 Alinéa(s)
 
-(RA/FAO 21.04.2006)
-
 810.11-03
 
 modif. en
 
+(RA/FAO 21.04.2006)
+
+historique
+
+ev le 01.07.2006
+
+(RA/FAO 16.06.2006)
+
+bloc le 21.03.2006
 EMPL :
 07.03.2006 pm 8432
 
@@ -549,14 +572,6 @@ En vigueur le
 
 Etat
 Modification
-
-historique
-
-ev le 01.07.2006
-
-(RA/FAO 16.06.2006)
-
-bloc le 21.03.2006
 
 Alinéa(s)
 1,3
@@ -595,156 +610,324 @@ compenser partiellement une diminution de revenu. Le Conseil d'Etat règle les m
 d'engagement des médecins chefs de département, médecins chefs de service, médecins cadres et médecins agréés prévue par l'acte de nomination
 n'est pas modifiée par l'entrée en vigueur de la loi.Ces dispositions entrent en vigueur le 01.07.2007
 Art.
+1
+
 Alinéa(s)
-En vigueur le
-Etat
 1-3
-Modification
-historique
+
 1
-4
-Introduction
-historique
-1
-1,2
-Modification
-historique
 2
-Abrogation
+
+En vigueur le
+
+Etat
+Modification
+
 historique
+
+4
+
+Introduction
+
+historique
+
+1,2
+
+Modification
+
+historique
+
 3
-Introduction
+
+Abrogation
+
 historique
+
 3a
+
 Introduction
+
 historique
+
 3b
+
 Introduction
+
 historique
+
 3c
+
 Introduction
+
 historique
+
 3d
+
 Introduction
+
 historique
+
 3e
+
 Introduction
+
 historique
+
 3f
+
 Introduction
+
 historique
+
 3g
+
 Introduction
+
 historique
+
 3h
+
 Introduction
+
 historique
+
 3i
+
 Introduction
+
 historique
-3j
 
 3j
+
+Introduction
+
+historique
+
+3j
+
+Introduction
+
+historique
+
 3k
+
+Introduction
+
+historique
+
 4
+
+Abrogation
+
+historique
+
 5
+
+Abrogation
+
+historique
+
 6
+
+Abrogation
+
+historique
+
 7
+
+Abrogation
+
+historique
+
 7a
+
+Introduction
+
+historique
+
 8
+
+Abrogation
+
+historique
+
 9
-9
-10
-11
-11
-121-3
-12
-13
-13
-13
-13a
-13
-13b
-13b
-13b
-13c
-13d
-14
-15
-16
 
 1,4
+
+Modification
+
+historique
+
+9
+
 2-3
+
+Abrogation
+
+historique
+
+Modification
+
+historique
+
+10
+11
+
 1-3
+
+Modification
+
+historique
+
+11
+
 4-5
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+121-3
+12
+
 4
+
+Introduction
+
+historique
+
+13
+
 1
+
+Modification
+
+historique
+
+13
+
 2,3
+
+Abrogation
+
+historique
+
+13
+
 4
+
+Introduction
+
+historique
+
+13a
+
 1-3
+
+Modification
+
+historique
+
+13
+
 4,5
+
+Introduction
+
+historique
+
+13b
+
 1,2
+
+Modification
+
+historique
+
+13b
+
 3
+
+Abrogation
+
+historique
+
+13b
+
 4,5
+
+Introduction
+
+historique
+
+13c
+
+Abrogation
+
+historique
+
+13d
+
+Introduction
+
+historique
+
+Modification
+
+historique
+
+15
+
+Modification
+
+historique
+
+16
+
+Modification
+
+historique
+
+14
 
 Inconnue
 
-Introduction
-Introduction
-Abrogation
-Abrogation
-Abrogation
-Abrogation
-Introduction
-Abrogation
-Modification
-Abrogation
-Modification
-Modification
-Introduction
-Modification
-Introduction
-Modification
-Abrogation
-Introduction
-Modification
-Introduction
-Modification
-Abrogation
-Introduction
-Abrogation
-Introduction
-Modification
-Modification
+810.11-05
+
+modif. en
+
+(RA/FAO 31.01.2012)
+
+ev le 01.01.2012
+
+(RA/FAO 31.01.2012)
+
+bloc le 29.11.2011
+Actes liés
+Art.
+14
+
+Alinéa(s)
+1
+
+14
+
+1bis
+
+En vigueur le
+
+Etat
 Modification
 
 historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
+
+Introduction
+
 historique
 
 810.11
@@ -757,6 +940,7 @@ lien vers acte en vigueur
 
 Loi sur les Hospices cantonaux (LHC)
 du 16.11.1993
+
 Art. 2
 
 lien vers article
@@ -766,10 +950,10 @@ Comm. B : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les
 RSV 810.11.1)
 
 Art. 3a lien vers article
-Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (RSV 172.31)
 Comm. B : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux (
 RSV 810.11.1)
-Comm. C : Loi du 06.07.2004 sur l'Université de Lausanne ( RSV 414.11)
+Comm. C : Loi du 06.07.2004 sur l'Université de Lausanne (RSV 414.11)
 
 Art. 3b lien vers article
 Comm. A : Règlement du 09.01.2008 sur les médecins chefs de département, les médecins chefs de service,
@@ -804,8 +988,7 @@ Comm. A : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les
 RSV 810.11.1)
 
 Art. 3k lien vers article
-
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
 Comm. B : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux (
 RSV 810.11.1)
 
@@ -817,18 +1000,18 @@ Art. 9
 
 lien vers article
 
-Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud ( RSV 172.31)
+Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
 
 Art. 10 lien vers article
-Comm. A : Loi du 20.09.2005 sur les finances ( RSV 610.11)
+Comm. A : Loi du 20.09.2005 sur les finances (RSV 610.11)
 
 Art. 11 lien vers article
 Comm. A : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux (
 RSV 810.11.1)
 
 Art. 13 lien vers article
-Comm. A : Actuellement Département de l'intérieur
-Comm. B : Loi du 29.05.1985 sur la santé publique ( RSV 800.01)
+Comm. A : Actuellement Département des institutions et de la sécurité
+Comm. B : Loi du 29.05.1985 sur la santé publique (RSV 800.01)
 
 Art. 13a lien vers article
 Comm. A : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les Hospices cantonaux (
@@ -839,4 +1022,4 @@ Comm. A : Règlement du 20.05.2009 d'application de la loi du 16.11.1993 sur les
 RSV 810.11.1)
 
 Art. 16 lien vers article
-Comm. A : Loi du 20.09.2005 sur les finances ( RSV 610.11)
+Comm. A : Loi du 20.09.2005 sur les finances (RSV 610.11)
