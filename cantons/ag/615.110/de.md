@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "615.110"
 title: "Dekret über den Finanz- und Lastenausgleich"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/615.110/versions/902/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/615.110/versions/1434/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34"
 format: "lexwork"
 ---
@@ -13,13 +13,13 @@ format: "lexwork"
 
 Dekret<br>über den Finanz- und Lastenausgleich \*
 
-(FLAD)
+(Finanzausgleichsdekret, FLAD)
 
-Vom 29.05.1984 (Stand 01.01.2011)
+Vom 29.05.1984 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
-gestützt auf § 7 Abs. 2 lit. c, § 10 Abs. 3 und 7, § 11, § 13 Abs. 2 und § 13a Abs. 2 des Gesetzes über den Finanz- und Lastenausgleich vom 29. Juni 1983[^1], \*
+gestützt auf § 7 Abs. 2 lit. a, § 10 Abs. 3 und 7, § 11, § 13 Abs. 2 und § 13a Abs. 2 des Gesetzes über den Finanz- und Lastenausgleich (Finanzausgleichsgesetz, FLAG) vom 29. Juni 1983[^1], \*
 
 beschliesst:
 
@@ -68,17 +68,22 @@ beschliesst:
 
 <sup>5</sup> Der Regierungsrat kann die Ausrichtung von zusätzlichen Beiträgen im Einzelfall an Bedingungen und Auflagen knüpfen. Diese betreffen vor allem die Anforderung an die Mindestfinanzierung, die Festlegung des Steuerfusses und die Rückzahlungspflicht bei kurzfristigen Finanzierungsproblemen.
 
-###### § 4a \* Beiträge zur Senkung der Verschuldung bei Gemeindezusammenschlüssen
+###### § 4a \* Beiträge bei Gemeindezusammenschlüssen \*
 
-<sup>1</sup> Bei einem Zusammenschluss von Gemeinden senkt der Regierungsrat die Nettoschuld je Einwohnerin oder Einwohner der höher verschuldeten Gemeinden mittels Beiträgen auf das Niveau der am geringsten verschuldeten Gemeinde.
+<sup>1</sup> Die Zusammenschlusspauschale gemäss § 13a Abs. 2 FLAG beträgt pro Gemeinde Fr. 400'000.–. \*
 
-<sup>2</sup> In strukturschwachen Regionen kann der Regierungsrat die Nettoverschuldung auf ein Niveau senken, das einen Viertel unter der Nettoverschuldung der am wenigsten verschuldeten Gemeinde liegt.
+<sup>2</sup> Gemeinden mit einer relativen Steuerkraft unter dem kantonalen Durchschnitt werden Zusammenschlussbeiträge gewährt. Die Höhe des Beitrags berechnet sich aus der Multiplikation des Faktors 3,5 mit dem Ergebnis der Multiplikation folgender Faktoren: \*
 
-<sup>3</sup> Der Regierungsrat darf Beiträge nur gewähren
+- a) \* Differenz zwischen der durchschnittlichen relativen Steuerkraft aller Gemeinden und jener der betreffenden Gemeinde,
+- b) \* nach Grösse gewichtete Bevölkerungszahl der betreffenden Gemeinde.
 
-- a) bis zum Kantonsmittel der Nettoverschuldung je Einwohnerin oder Einwohner jeder Gemeinde,
-- b) sofern die Gemeinden auf Grund ihrer finanziellen Perspektiven darauf angewiesen sind und
-- c) \* soweit der Finanzausgleichsfonds nach Ausschüttung der Ausgleichsbeiträge und der zusätzlichen Beiträge über die notwendigen Mittel verfügt.
+<sup>3</sup> Für die Bevölkerungszahl und die relative Steuerkraft gemäss Absatz 2 sind die Durchschnittswerte der letzten drei Jahre vor dem Gemeindezusammenschluss massgebend. Die resultierende Bevölkerungszahl wird wie folgt berücksichtigt: \*
+
+- a) \* erste 500 Einwohnerinnen und Einwohner zu 100 %,
+- b) \* nächste 1'000 Einwohnerinnen und Einwohner zu 80 %,
+- c) \* nächste 1'500 Einwohnerinnen und Einwohner zu 50 %,
+- d) \* nächste 2'000 Einwohnerinnen und Einwohner zu 30 %,
+- e) \* weitere Einwohnerinnen und Einwohner zu 15 %.
 
 ###### § 5 \* …
 
@@ -91,10 +96,14 @@ beschliesst:
 <sup>1</sup> Der Regierungsrat erlässt die zum Vollzug von Gesetz und Dekret erforderlichen Ausführungsvorschriften, insbesondere über
 
 - a) \* die Erfassung der Finanzbedarfsgrössen,
-- b) \* die Berechnung zusätzlicher Beiträge und der Beiträge zur Angleichung der Verschuldung,
+- b) \* die Berechnung zusätzlicher Beiträge,
 - c) \* …
 - d) Ausgaben und Einnahmen, die dem laufenden Rechnungsverkehr oder dem Investitionsbereich zuzuordnen sind (Investitionsbegriff),
 - e) die zusätzlichen Abschreibungen und die Reservebildung.
+
+###### § 8a \* Übergangsbestimmung der Änderung vom 8. November 2011
+
+<sup>1</sup> § 4a findet auf Gemeindezusammenschlüsse Anwendung, die am 1. Januar 2012 oder später in Kraft treten.
 
 ###### § 9 Inkrafttreten und befristete Regelung \*
 
@@ -135,6 +144,20 @@ Bd. 11 S. 218
 | 21.09.2010 | 01.01.2011 | § 4a Abs. 3, lit. c) | geändert | 2010/5-21 |
 | 21.09.2010 | 01.01.2011 | § 9 | Titel geändert | 2010/5-21 |
 | 21.09.2010 | 01.01.2011 | § 9 Abs. 2 | eingefügt | 2010/5-21 |
+| 08.11.2011 | 01.01.2012 | Ingress | geändert | 2012/3-04 |
+| 08.11.2011 | 01.01.2012 | § 4a | Titel geändert | 2012/3-04 |
+| 08.11.2011 | 01.01.2012 | § 4a Abs. 1 | geändert | 2012/3-04 |
+| 08.11.2011 | 01.01.2012 | § 4a Abs. 2 | geändert | 2012/3-04 |
+| 08.11.2011 | 01.01.2012 | § 4a Abs. 2, lit. a) | eingefügt | 2012/3-04 |
+| 08.11.2011 | 01.01.2012 | § 4a Abs. 2, lit. b) | eingefügt | 2012/3-04 |
+| 08.11.2011 | 01.01.2012 | § 4a Abs. 3 | geändert | 2012/3-04 |
+| 08.11.2011 | 01.01.2012 | § 4a Abs. 3, lit. a) | geändert | 2012/3-04 |
+| 08.11.2011 | 01.01.2012 | § 4a Abs. 3, lit. b) | geändert | 2012/3-04 |
+| 08.11.2011 | 01.01.2012 | § 4a Abs. 3, lit. c) | geändert | 2012/3-04 |
+| 08.11.2011 | 01.01.2012 | § 4a Abs. 3, lit. d) | eingefügt | 2012/3-04 |
+| 08.11.2011 | 01.01.2012 | § 4a Abs. 3, lit. e) | eingefügt | 2012/3-04 |
+| 08.11.2011 | 01.01.2012 | § 8 Abs. 1, lit. b) | geändert | 2012/3-04 |
+| 08.11.2011 | 01.01.2012 | § 8a | eingefügt | 2012/3-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -143,18 +166,32 @@ Bd. 11 S. 218
 | Erlass | 29.05.1984 | 01.01.1984 | Erstfassung | Bd. 11 S. 218 |
 | Erlasstitel | 22.02.2005 | 01.01.2006 | geändert | 2005 S. 586 |
 | Ingress | 22.02.2005 | 01.01.2006 | geändert | 2005 S. 586 |
+| Ingress | 08.11.2011 | 01.01.2012 | geändert | 2012/3-04 |
 | § 2 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 586 |
 | § 2a | 20.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 542 |
 | § 2b | 22.02.2005 | 01.01.2006 | eingefügt | 2005 S. 587 |
 | § 4 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 587 |
 | § 4a | 22.02.2005 | 01.01.2006 | eingefügt | 2005 S. 587 |
+| § 4a | 08.11.2011 | 01.01.2012 | Titel geändert | 2012/3-04 |
+| § 4a Abs. 1 | 08.11.2011 | 01.01.2012 | geändert | 2012/3-04 |
+| § 4a Abs. 2 | 08.11.2011 | 01.01.2012 | geändert | 2012/3-04 |
+| § 4a Abs. 2, lit. a) | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-04 |
+| § 4a Abs. 2, lit. b) | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-04 |
+| § 4a Abs. 3 | 08.11.2011 | 01.01.2012 | geändert | 2012/3-04 |
+| § 4a Abs. 3, lit. a) | 08.11.2011 | 01.01.2012 | geändert | 2012/3-04 |
+| § 4a Abs. 3, lit. b) | 08.11.2011 | 01.01.2012 | geändert | 2012/3-04 |
 | § 4a Abs. 3, lit. c) | 21.09.2010 | 01.01.2011 | geändert | 2010/5-21 |
+| § 4a Abs. 3, lit. c) | 08.11.2011 | 01.01.2012 | geändert | 2012/3-04 |
+| § 4a Abs. 3, lit. d) | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-04 |
+| § 4a Abs. 3, lit. e) | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-04 |
 | § 5 | 22.02.2005 | 01.01.2006 | aufgehoben | 2005 S. 588 |
 | § 6 | 22.02.2005 | 01.01.2006 | aufgehoben | 2005 S. 588 |
 | § 7 | 22.02.2005 | 01.01.2006 | aufgehoben | 2005 S. 588 |
 | § 8 Abs. 1, lit. a) | 22.02.2005 | 01.01.2006 | geändert | 2005 S. 588 |
 | § 8 Abs. 1, lit. b) | 22.02.2005 | 01.01.2006 | geändert | 2005 S. 588 |
+| § 8 Abs. 1, lit. b) | 08.11.2011 | 01.01.2012 | geändert | 2012/3-04 |
 | § 8 Abs. 1, lit. c) | 22.02.2005 | 01.01.2006 | aufgehoben | 2005 S. 588 |
+| § 8a | 08.11.2011 | 01.01.2012 | eingefügt | 2012/3-04 |
 | § 9 | 21.09.2010 | 01.01.2011 | Titel geändert | 2010/5-21 |
 | § 9 Abs. 2 | 21.09.2010 | 01.01.2011 | eingefügt | 2010/5-21 |
 
