@@ -4,8 +4,8 @@ sr: "531.215.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/975_975_975"
 title: "Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di zucchero"
 lang: "it"
-version: "2003-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/975_975_975/20030801/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-975_975_975-20030801-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/975_975_975/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-975_975_975-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,12 @@ di zucchero
 
 531.215.11
 
-del 6 luglio 1983 (Stato 22 luglio 2003)
+del 6 luglio 1983 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 27, 52 e 55 della legge dell’8 ottobre 19821
 sull’approvvigionamento del Paese (LAP),
 ordina:
-
 Art. 1
 
 Principio
@@ -34,8 +33,9 @@ con un permesso speciale in virtù dell’articolo 2:
 Voce di tariffa3
 
 1701.
-1100
 1200
+1300
+1400
 9999
 1702.
 9019
@@ -47,8 +47,10 @@ Designazione della merce
 
 Zuccheri di canna o di barbabietola e saccarosio chimicamente
 puro, allo stato solido:
-– di canna, greggio
 – di barbabietola, greggio
+– zucchero di canna menzionato nella nota 2 delle sottovoci
+di questo capitolo, greggio
+– altro zucchero di canna, greggio
 – altri
 Altri zuccheri:
 – Zucchero invertito, allo stato solido
@@ -56,12 +58,6 @@ Altri zuccheri:
 – Sciroppo di zucchero di barbabietola, di canna e di zucchero
 invertito, non caramellato
 – Sciroppo di zucchero di barbabietola e di canna, caramellato4
-
-2 Réservesuisse è competente per il rilascio del permesso. Essa decide su mandato
-
-dell’Ufficio federale per l’approvvigionamento economico del Paese (Ufficio
-federale).5
-3 I quantitativi di merci sino a 20 kg lordi possono essere importati senza permesso.
 
 RU 1983 975
 1
@@ -72,12 +68,10 @@ RS 631.0
 SR 632.10 allegato
 4
 Nuovo testo giusta il n. I dell’O del 2 dic. 1996 (RU 1996 3280). Aggiornato dal n. II
-dell’O del 19 gen. 1998 concernente la costituzione di scorte obbligatorie di tè
-(RU 1998 478), dal n. 2 dell’all. all’O del 3 lug. 2001 (RU 2001 2091) e dal n. 1 dell’all.
-all’O del 26 feb. 2003, in vigore dal 1°apr. 2003 (RU 2003 529).
-5
-Nuovo testo giusta il n. 3 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
-materia di approvvigionamento economico del Paese (RS 531.12).
+dell’O del 19 gen. 1998 concernente la costituzione di scorte obbligatorie di tè (RU 1998
+478), dal n. 2 dell’all. all’O del 3 lug. 2001 (RU 2001 2091), dal n. 1 dell’all. all’O del
+26 feb. 2003 (RU 2003 529) e dall'all. 3 n. 2 dell'O del 22 giu. 2011 concernente la
+modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
 
 1
 
@@ -85,8 +79,12 @@ materia di approvvigionamento economico del Paese (RS 531.12).
 
 Difesa economica
 
-4 Nel traffico viaggiatori e nel traffico frontaliero, le merci destinate all’uso personale sono esenti dal permesso.6
+2 Réservesuisse è competente per il rilascio del permesso. Essa decide su mandato
+dell’Ufficio federale per l’approvvigionamento economico del Paese (Ufficio federale).5
+3 I quantitativi di merci sino a 20 kg lordi possono essere importati senza permesso.
+4 Nel traffico viaggiatori e nel traffico frontaliero, le merci destinate all’uso perso-
 
+nale sono esenti dal permesso.6
 Art. 27
 
 Procedura
@@ -121,7 +119,8 @@ Art. 5
 Volume e qualità delle scorte obbligatorie
 
 Udite le cerchie economiche interessate, il DFE10 determina:
-
+a.
+5
 6
 7
 8
@@ -130,32 +129,31 @@ Udite le cerchie economiche interessate, il DFE10 determina:
 
 2
 
-a.
-
 le merci che devono essere immagazzinate;
 
-b.
-
-il volume e la qualità delle scorte obbligatorie per la difesa nazionale
-economica e per le situazioni di grave penuria, come anche i criteri per
-determinare il volume delle scorte obbligatorie dei singoli depositari.
-
+Nuovo testo giusta il n. 3 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
+materia di approvvigionamento economico del Paese (RU 2003 2167).
 Introdotto dal n. I 1 dell’O del 7 dic. 1998 (RU 1999 303).
 Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
 (RU 1995 1797).
 Nuovo testo giusta il n. I dell’O del 17 mag. 1995, in vigore dal 1° lug. 1995
 (RU 1995 1797).
 Nuovo testo giusta il n. 3 dell’all. all’O del 2 lug. 2003 sui provvedimenti preparatori in
-materia di approvvigionamento economico del Paese (RS 531.12).
-Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997.
-Di detta modificazione è stato tenuto conto in tutto il presente testo.
+materia di approvvigionamento economico del Paese (RU 2003 2167).
+Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta mod. è
+tenuto conto in tutto il presente testo.
 
 Scorte obbligatorie di zucchero
+
+b.
 
 Art. 6
 
 531.215.11
 
+il volume e la qualità delle scorte obbligatorie per la difesa nazionale
+economica e per le situazioni di grave penuria, come anche i criteri per
+determinare il volume delle scorte obbligatorie dei singoli depositari.
 Contratti per scorte obbligatorie
 
 I particolari circa la costituzione delle scorte obbligatorie sono regolati mediante
