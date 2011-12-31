@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.141"
 title: "Verordnung zum Gesetz über Strassen und Wege"
 lang: "de"
-version: "1999-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/751.141/versions/238/show_as_json"
+version: "2012-01-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.141/versions/802/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20966"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Gesetz über Strassen und Wege
 
 (V GSW)
 
-Vom 18. Februar 1997 (Stand 1. Januar 1999)
+Vom 18. Februar 1997 (Stand 1. Januar 2012)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -95,7 +95,7 @@ beschliesst:
 
 ###### § 13 Wald entlang von Kantons- und von Gemeindestrassen
 
-<sup>1</sup> Wald entlang von Kantons- und Gemeindestrassen ist so zu bewirtschaften, dass die Verkehrssicherheit nicht beeinträchtigt wird. Das Kantonsforstamt kann nach Anhörung der für den baulichen Unterhalt der Strasse zuständigen Behörde die notwendigen waldbaulichen Massnahmen anordnen.
+<sup>1</sup> Wald entlang von Kantons- und Gemeindestrassen ist so zu bewirtschaften, dass die Verkehrssicherheit nicht beeinträchtigt wird. Das Amt für Waldund Wild kann nach Anhörung der für den baulichen Unterhalt der Strasse zuständigen Behörde die notwendigen waldbaulichen Massnahmen anordnen. \*
 
 <sup>2</sup> Bei der Neuanlage von Wäldern ist ein Strassenabstand von mindestens 7 m einzuhalten. Entlang von Hochleistungsstrassen kann das kantonale Tiefbauamt einen grösseren Mindestabstand vorschreiben.
 
@@ -168,6 +168,7 @@ GS 25, 519
 |---|---|---|---|---|
 | 18.02.1997 | 01.03.1997 | Erlass | Erstfassung | GS 25, 519 |
 | 22.12.1998 | 01.01.1999 | § 3 Abs. 3 | geändert | GS 26, 191 |
+| 08.03.2011 | 01.01.2012 | § 13 Abs. 1 | geändert | GS 31, 71 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -175,6 +176,7 @@ GS 25, 519
 |---|---|---|---|---|
 | Erlass | 18.02.1997 | 01.03.1997 | Erstfassung | GS 25, 519 |
 | § 3 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 13 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 
 [^1]: BGS 751.14
 [^2]: Verordnung über den Strassenverkehr und die Strassensignalisation vom 22. Febr. 1977, §§ 10 ff. (BGS 751.21).
