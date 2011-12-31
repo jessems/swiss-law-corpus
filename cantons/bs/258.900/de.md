@@ -3,18 +3,18 @@ jurisdiction: "BS"
 number: "258.900"
 title: "Verordnung über das Untersuchungsgefängnis"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/18299/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/18301/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4277"
 format: "pdf"
 ---
 
-Gefängniswesen: V
+Gefängniswesen: Verordnung
 
 258.900
 
 Verordnung über das Untersuchungsgefängnis 1) 2)
-Vom 14. November 2000 (Stand 1. Januar 2009)
+Vom 14. November 2000 (Stand 1. Januar 2012)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf Art. 372 des Schweizerischen Strafgesetzbuches vom
 21. Dezember 1937 3), §§ 69ff. der Strafprozessordnung des Kantons
@@ -64,13 +64,8 @@ Titel des II. Abschnitts in der Fassung des RRB vom 9. 9. 2008 (wirksam seit
 14. 9. 2008).
 9)
 § 2 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-
 1)
 2)
-
-1.1.2011
-
-86
 
 1
 
@@ -114,7 +109,6 @@ Merkblättern geregelt.
 Untersuchungsbehörde
 
 Anordnungen der Verfahrensleitung im Rahmen eines Untersuchungsverfahrens gehen den Bestimmungen dieser Verordnung vor.
-
 1
 
 § 4 10)
@@ -137,11 +131,10 @@ der zuständigen Behörde über die Haftleitstelle der Kantonspolizei. 11)
 § 4 aufgehoben durch RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 § 5 Abs. 1 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 
-Gefängniswesen: V
+Gefängniswesen: Verordnung
 
 258.900
 
-2
 Die Inhaftierten werden bei Eintritt über die im Gefängnis geltende
 Hausordnung und die dazugehörigen Merkblätter informiert. Die
 Hausordnung und die Merkblätter sind, wenn immer möglich, in einer
@@ -152,6 +145,7 @@ einer für sie verständlichen Sprache ausgehändigt werden können,
 dürfen dadurch keine Nachteile erwachsen; vorbehalten bleiben
 Handlungen und Unterlassungen, deren Rechts- und/oder Pflichtwidrigkeit für jedermann erkennbar sind (z. B. Drohungen, Tätlichkeiten,
 Nichtbefolgung der Personalanweisungen usw.)
+2
 
 § 6. 13)
 
@@ -160,7 +154,6 @@ Benachrichtigung der Angehörigen
 Die Benachrichtigung der Angehörigen über den Eintritt einer Person in das Untersuchungsgefängnis erfolgt mit Einverständnis der eingewiesenen Person durch die Verfahrensleitung. Über ausserordentliche Ereignisse erfolgt die Benachrichtigung von Amtes wegen.
 2
 Bei Personen im Strafvollzug erfolgt die Benachrichtigung mit Einverständnis der eingewiesenen Person durch die Gefängnisleitung.
-
 1
 
 § 7.
@@ -172,8 +165,8 @@ Jede neu eintretende Person kann zur Abklärung allfälliger Beeinträchtigungen
 Die Inhaftierten können zu jeder Zeit ein Gesuch um medizinische
 Untersuchung durch den medizinischen Dienst des Untersuchungsgefängnisses stellen. 14)
 3
-Erscheint es angezeigt, erfolgt eine weitergehende medizinische Untersuchung durch eine Ärztin oder einen Arzt des Gesundheitsdepartements. 15)
-
+Erscheint es angezeigt, erfolgt eine weitergehende medizinische Untersuchung durch eine Ärztin oder einen Arzt des Gesundheitsdepartements. Bei Bedarf wird die betreffende Person in ein Spital oder
+eine psychiatrische Klinik eingewiesen. 15)
 1
 
 § 8.
@@ -188,7 +181,6 @@ eine Aufseherin vorgenommen. Zur Unterstützung können Polizeiorgane des gleich
 3
 Intime Leibesvisitationen dürfen nur durch medizinisch geschulte
 Fachleute gleichen Geschlechts vorgenommen werden.
-
 1
 
 § 5 Abs. 2 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
@@ -196,15 +188,11 @@ Fachleute gleichen Geschlechts vorgenommen werden.
 § 7 Abs. 2 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 15)
 § 7 Abs. 3 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-
+Zweiter Satz eingefügt durch RRB vom 20. 12. 2011 (wirksam seit 1. 1.
+2012).
 12)
 13)
-
 14)
-
-1.1.2011
-
-86
 
 3
 
@@ -216,7 +204,6 @@ Die Gefängnisleitung kann die persönlichen Effekten und die Unterkünfte der I
 der Ordnung und Sicherheit notwendig ist. Bei begründetem Verdacht auf Konsum verbotener Stoffe können Urinproben, Atemluftkontrollen, Blutproben und Kontrollen von Körperöffnungen angeordnet werden. 16)
 5
 Analysekosten bei positiven Blut- und Urinproben sowie Atemlufttests werden den Betroffenen in Rechnung gestellt.
-
 4
 
 § 9. 17)
@@ -232,7 +219,6 @@ a)
 Unterbringung in einer hierfür speziell eingerichteten Zelle;
 b)
 Spazierengehen ohne Kontakt mit anderen Inhaftierten.
-
 1
 
 § 10. 18) Austritt
@@ -240,12 +226,10 @@ Der Austritt aus der Untersuchungshaft erfolgt nach Anordnung der
 zuständigen Behörde über die Haftleitstelle der Kantonspolizei.
 2
 Die übrigen Austritte erfolgen nach Anordnung der zuständigen Behörde über die Gefängnisleitung.
-
 1
 
 § 11. 19) Haftkosten
 Die Haftkosten gehen zu Lasten des Justiz- und Sicherheitsdepartements, sofern sie nicht anderen Kantonen, dem Bund oder Drittstaaten in Rechnung gestellt werden können.
-
 1
 
 III. Abschnitt: Verpflegung
@@ -268,14 +252,12 @@ Der auswärtige Bezug von Mahlzeiten ist untersagt.
 19)
 § 11 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 16)
-
 17)
-
 18)
 
 4
 
-Gefängniswesen: V
+Gefängniswesen: Verordnung
 
 § 13.
 1
@@ -291,7 +273,6 @@ Unfallversicherung
 § 14. 20) Spaziergang
 Die Inhaftierten haben Anspruch darauf, täglich mindestens eine
 Stunde im Rahmen der baulichen Möglichkeiten spazieren zu gehen.
-
 1
 
 § 15.
@@ -300,11 +281,9 @@ Sport
 
 Im Rahmen der Möglichkeiten ist den Inhaftierten Gelegenheit zur
 sportlichen Betätigung zu geben.
-
 1
 
 § 16. 21) Arbeit
-1
 Den Inhaftierten wird im Rahmen des vorhandenen Arbeitsangebots die Möglichkeit zur Arbeitsleistung gegeben.
 2
 Es steht den Inhaftierten frei, das Arbeitsangebot abzulehnen.
@@ -314,13 +293,13 @@ Sie sind zur angemessenen Mitwirkung bei der Verrichtung der Arbeiten im Reinigu
 Für Personen, die eine Freiheitsstrafe verbüssen, richten sich die
 Pflicht zur Arbeit und das Recht, sich selber angemessen Arbeit zu
 beschaffen, nach dem Schweizerischen Strafgesetzbuch.
+1
 
 § 17. 22) Entschädigung
 Die Inhaftierten erhalten für ihre Arbeit eine finanzielle Entschädigung. Deren Höhe wird durch die Gefängnisleitung festgelegt.
 2
 Auf die Verwendung und Ausrichtung findet das Schweizerische
 Strafgesetzbuch sowie die Richtlinien des Konkordats Anwendung.
-
 1
 
 § 18.
@@ -337,21 +316,14 @@ Persönliche Effekten
 
 Persönliche Gegenstände, welche die Ruhe, Ordnung und Sicherheit
 nicht gefährden, dürfen die Inhaftierten in ihre Zellen mitnehmen.
-
 1
 
 § 14 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 § 16 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 22)
 § 17 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-
 20)
-
 21)
-
-1.1.2011
-
-86
 
 5
 
@@ -364,14 +336,12 @@ Strafvollzug / Gefängniswesen
 
 Alle übrigen Effekten und Gegenstände sowie die Ausweisschriften
 werden in Verwahrung genommen. Über diese Gegenstände wird ein
-Inventar erstellt. Die Inventarliste ist den Inhaftierten zur Bestätigung
-vorzulegen.
+Inventar erstellt. Die Inventarliste ist den Inhaftierten zur Bestätigung vorzulegen.
 2
 Grosse Gepäckstücke können nach einer summarischen Kontrolle
 ohne Inventarisierung des Inhalts im Effektenverzeichnis aufgenommen werden.
 3
 Gegenstände, deren Lagerung die betrieblichen Möglichkeiten übersteigen, können zurückgewiesen oder auf Kosten der Inhaftierten aufbewahrt werden.
-
 1
 
 VI. Abschnitt: Bücher, Zeitungen und elektronische Geräte 23)
@@ -391,7 +361,6 @@ Buchhandlung beziehen lassen.
 3
 Der Bücherbezug sowie das Abonnieren und Bestellen von Zeitungen und Zeitschriften können von der Gefängnisleitung oder der Verfahrensleitung beschränkt oder untersagt werden, wenn dadurch der
 Haftzweck gefährdet würde.
-
 1
 
 § 23.
@@ -419,7 +388,7 @@ seit 14. 9. 2008).
 
 6
 
-Gefängniswesen: V
+Gefängniswesen: Verordnung
 
 258.900
 
@@ -429,11 +398,8 @@ VII. Abschnitt: Korrespondenz, Besuche, Warenannahme
 Korrespondenz / Untersuchungshäftlinge
 
 Untersuchungsinhaftierte haben das Recht, pro Woche zwei private
-Briefe auf Kosten des Kantons Basel-Stadt zu versenden. Der darüber
-hinausgehende private Briefverkehr geht auf eigene Kosten; begründete Ausnahmen bleiben vorbehalten (z.B. Todesfall in der Familie).
-Der gesamte Briefverkehr mit Anwältinnen und Anwälten sowie mit
-Behörden geht bei mittellosen Inhaftierten auf Kosten des Kantons
-Basel-Stadt, sofern kein Missbrauch vorliegt. 26)
+Briefe auf Kosten des Kantons Basel-Stadt zu versenden. Der darüber hinausgehende private Briefverkehr geht auf eigene Kosten; begründete Ausnahmen bleiben vorbehalten (z.B. Todesfall in der Familie). Der gesamte Briefverkehr mit Anwältinnen und Anwälten sowie mit Behörden geht bei mittellosen Inhaftierten auf Kosten des
+Kantons Basel-Stadt, sofern kein Missbrauch vorliegt. 26)
 2
 Im Fall von Missbrauch kann die Verfahrensleitung den Briefverkehr einschränken. Kann der betroffene Inhaftierte schutzwürdige Interessen für einen umfangreichen Briefverkehr geltend machen, liegt
 kein Missbrauch des freien Briefverkehrs vor. 27)
@@ -456,7 +422,6 @@ Alle übrigen Inhaftierten haben das Recht auf uneingeschränkten
 Briefverkehr.
 2
 Die Gefängnisleitung kann aus Gründen der Sicherheit eine Behältniskontrolle anordnen; dabei ist das Schriftgeheimnis strikte zu wahren.
-
 1
 
 § 26.
@@ -468,21 +433,14 @@ Anwältinnen oder Anwälten sowie mit Behörden mit einem gut sichtbaren Vermerk
 2
 Die Absenderin oder der Absender sowie die Adressatin oder der
 Adressat und deren Adresse müssen klar ersichtlich sein.
-
 1
 
 § 24 Abs. 1 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 § 24 Abs. 2 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 28)
 § 25 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-
 26)
-
 27)
-
-1.1.2011
-
-86
 
 7
 
@@ -510,7 +468,6 @@ Anwälte. Sie haben innerhalb der Besuchszeiten unbeschränkten Zugang zu ihren 
 5
 Die Gefängnisleitung regelt die Durchführung der Besuche nach den
 Weisungen des Justiz- und Sicherheitsdepartements. 32)
-
 1
 
 § 28. 33) Warenannahme
@@ -521,7 +478,6 @@ Die Waren werden kontrolliert. Zu umfangreiche oder verbotene
 Waren werden auf Kosten der Absenderin oder des Absenders zurückgeschickt.
 3
 Das Nähere wird in der Hausordnung geregelt.
-
 1
 
 VIII. Abschnitt: Aufenthalt ausserhalb des
@@ -553,12 +509,11 @@ seit 14. 9. 2008).
 36)
 § 29 Abs. 1 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 29)
-
 30)
 
 8
 
-Gefängniswesen: V
+Gefängniswesen: Verordnung
 
 § 30.
 
@@ -594,10 +549,38 @@ auszurichten.
 Die Kosten für ärztliche Behandlung von Krankheiten, insbesondere
 solcher, die schon vor der Inhaftierung bestanden haben, werden in
 der Regel den Betroffenen belastet. 38)
-
 1
 
+§ 31bis. 39) Hungerstreik
+Das Aufsichtspersonal orientiert die Gefängnisärztin oder den Gefängnisarzt, wenn eine inhaftierte Person aus Protest fastet oder die
+Aufnahme von Essen und Trinken verweigert.
+2
+Die Gefängnisärztin oder der Gefängnisarzt klärt die inhaftierte Person über die Risiken längeren Fastens auf. Können sich die Ärztin
+oder der Arzt und die inhaftierte Person nicht klar und sicher verständigen, wird eine Übersetzerin oder ein Übersetzer oder eine andere
+geeignete Hilfsperson beigezogen.
+3
+Wenn die inhaftierte Person unterschriftlich bestätigt, dass sie medizinische Zwangsmassnahmen, namentlich eine zwangsweise künstliche Ernährung, auch bei Verlust des Bewusstseins ablehnt, wird dieser Wunsch respektiert, solange von einer freien Willensbestimmung
+und Urteilsfähigkeit ausgegangen werden kann. Die Einweisung in
+ein Spital richtet sich nach § 7 Abs. 3 dieses Erlasses.
+4
+Trotz der geäusserten Verweigerung der Nahrungsaufnahme werden
+der inhaftierten Person dreimal täglich die Mahlzeiten angeboten und
+der jederzeitige Zugang zu Getränken sichergestellt.
+1
+
+§ 30 Abs. 1 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+§ 31 Abs. 5 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+39)
+§ 31bis eingefügt durch RRB vom 20. 12. 2011 (wirksam seit 1. 1. 2012).
+37)
+38)
+
+9
+
+258.900
 § 32.
+
+Strafvollzug / Gefängniswesen
 
 Seelsorgerische Betreuung
 
@@ -617,29 +600,13 @@ Möglichkeiten bei den Austrittsvorbereitungen, insbesondere bei der
 Suche von Unterkunft und Arbeit.
 1
 
-37)
-38)
-
-§ 30 Abs. 1 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-§ 31 Abs. 5 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-
-1.1.2011
-
-86
-
-9
-
-258.900
-
-Strafvollzug / Gefängniswesen
-
 X. Abschnitt: Disziplinarrecht
 § 34.
 
 Plichtverletzungen
 
 Die Inhaftierten können bei folgenden Pflichtverletzungen diszipliniert werden:
-a) 39) Nichtbeachten von Anordnungen des Personals sowie von
+a) 40) Nichtbeachten von Anordnungen des Personals sowie von
 Weisungen und Regelungen der Hausordnung sowie der
 Merkblätter (insbesondere bei Sachbeschädigung, Ein- und
 Ausführen verbotener Gegenstände, Vermittlung und Besitz
@@ -653,7 +620,6 @@ d)
 Urlaubsmissbrauch.
 2
 Die strafrechtliche Verfolgung bleibt vorbehalten.
-
 1
 
 § 35.
@@ -661,7 +627,7 @@ Die strafrechtliche Verfolgung bleibt vorbehalten.
 Disziplinarmassnahmen
 
 Nach Abklärung des Sachverhalts und Gewährung des rechtlichen
-Gehörs kann die Gefängnisleitung gegenüber der betroffenen inhaftierten Person folgende Disziplinarmassnahmen anordnen: 40)
+Gehörs kann die Gefängnisleitung gegenüber der betroffenen inhaftierten Person folgende Disziplinarmassnahmen anordnen: 41)
 a)
 einen schriftlichen Verweis;
 b)
@@ -674,37 +640,32 @@ d)
 eine Urlaubssperre bis zu acht Monaten;
 e)
 einen Zelleneinschluss bis zu 15 Tagen;
-f)
-einen Arrest bis zu zehn Tagen.
-2
-Bei jugendlichen Inhaftierten nimmt die Gefängnisleitung vor Erlass
-eines Disziplinararrests, eines Zelleneinschlusses sowie einer Besuchersperre mit der Verfahrensleitung Rücksprache. 41)
-3
-Der Disziplinarentscheid ist als Verfügung zu bezeichnen. Er ist zu
-begründen, mit einer Rechtsmittelbelehrung zu versehen und schriftlich mitzuteilen. 42)
-4
-Die Verfahrensleitung wird in allen Fällen informiert.
-
 1
 
 § 34 Abs. 1 lit. a in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9.
 2008).
-§ 35 Abs. 1 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 41)
-§ 35 Abs. 2 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-42)
-§ 35 Abs. 3 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-39)
-
+§ 35 Abs. 1 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 40)
 
 10
 
-Gefängniswesen: V
-
-§ 36.
+Gefängniswesen: Verordnung
 
 258.900
+
+f)
+einen Arrest bis zu zehn Tagen.
+Bei jugendlichen Inhaftierten nimmt die Gefängnisleitung vor Erlass
+eines Disziplinararrests, eines Zelleneinschlusses sowie einer Besuchersperre mit der Verfahrensleitung Rücksprache. 42)
+3
+Der Disziplinarentscheid ist als Verfügung zu bezeichnen. Er ist zu
+begründen, mit einer Rechtsmittelbelehrung zu versehen und schriftlich mitzuteilen. 43)
+4
+Die Verfahrensleitung wird in allen Fällen informiert.
+2
+
+§ 36.
 
 Arrest
 
@@ -716,46 +677,40 @@ Nach dem dritten Arresttag besteht ein Anspruch, täglich mindestens eine Stunde
 XI. Abschnitt: Rechte und Pflichten der Inhaftierten
 § 37.
 
-Hausordnung/Merkblätter 43)
+Hausordnung/Merkblätter 44)
 
 Die Rechtsstellung der Inhaftierten darf nur insoweit eingeschränkt
-werden, als es der Haftzweck oder die Aufrechterhaltung eines geordneten Gefängnisbetriebs erforderlich macht. 44)
+werden, als es der Haftzweck oder die Aufrechterhaltung eines geordneten Gefängnisbetriebs erforderlich macht. 45)
 2
 Gestützt auf diese Verordnung erlässt die Gefängnisleitung eine
-Hausordnung, welche der Rechtsstellung der einzelnen Insassenkategorien Rechnung trägt. 45)
+Hausordnung, welche der Rechtsstellung der einzelnen Insassenkategorien Rechnung trägt. 46)
 3
-Die Gefängnisleitung verfasst für die Inhaftierten Merkblätter, welche diese über ihre Rechte und Pflichten informieren sowie den Betriebs- und Tagesablauf festlegen. 46)
+Die Gefängnisleitung verfasst für die Inhaftierten Merkblätter, welche diese über ihre Rechte und Pflichten informieren sowie den Betriebs- und Tagesablauf festlegen. 47)
 4
 Weder in der Hausordnung noch in den Merkblättern dürfen die in
 dieser Verordnung statuierten Rechte der Inhaftierten weiter eingeschränkt werden.
 1
 
-§ 38. 47) Aufsichtsrechtliche Anzeige
+§ 38. 48) Aufsichtsrechtliche Anzeige
 Die Inhaftierten können Umstände und Tatsachen, namentlich eine
 unkorrekte persönliche Behandlung, die ein Einschreiten der Gefängnisleitung erforderlich machen, dieser anzeigen. Sie erhalten innert
 nützlicher Frist Auskunft über die Erledigung der Anzeige.
-2
-Ist die Anzeigestellerin oder der Anzeigesteller mit der Behandlung
-oder mit der Erledigung der Anzeige nicht zufrieden, kann dies mit
-einer kurzen Begründung der Bereichsleitung angezeigt werden.
 1
 
+§ 35 Abs. 2 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+§ 35 Abs. 3 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 § 37 Titel in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-§ 37 Abs. 1 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-§ 37 Abs. 2 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-46)
-§ 37 Abs. 3 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-47)
-§ 38 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-43)
-
-44)
-
 45)
-
-1.1.2011
-
-86
+§ 37 Abs. 1 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+46)
+§ 37 Abs. 2 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+47)
+§ 37 Abs. 3 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+48)
+§ 38 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+42)
+43)
+44)
 
 11
 
@@ -763,12 +718,18 @@ einer kurzen Begründung der Bereichsleitung angezeigt werden.
 
 Strafvollzug / Gefängniswesen
 
+Ist die Anzeigestellerin oder der Anzeigesteller mit der Behandlung
+oder mit der Erledigung der Anzeige nicht zufrieden, kann dies mit
+einer kurzen Begründung der Bereichsleitung angezeigt werden.
+2
+
 XII. Abschnitt: Kontrollbesuche / Rekursrecht
 § 39.
 
 Kontrollbesuche
 
-Die Vorsteherin oder der Vorsteher des Justiz- und Sicherheitsdepartements besucht regelmässig die Inhaftierten im Untersuchungsgefängnis und prüft die ihr oder ihm vorgebrachten Anliegen und Beanstandungen, insbesondere bezüglich Unterkunft, Verpflegung und Behandlung. Rechtshängige Verfahren werden nicht behandelt. 48)
+Die Vorsteherin oder der Vorsteher des Justiz- und Sicherheitsdepartements besucht regelmässig die Inhaftierten im Untersuchungsgefängnis und prüft die ihr oder ihm vorgebrachten Anliegen und Beanstandungen, insbesondere bezüglich Unterkunft, Verpflegung und
+Behandlung. Rechtshängige Verfahren werden nicht behandelt. 49)
 2
 Weitere Besuche, namentlich zur Prüfung des Fortgangs der hängigen Verfahren, werden regelmässig durch die Präsidentinnen und die
 Präsidenten des Strafgerichts, des Vormundschafts-, Jugend- und Fürsorgerats (inkl. Jugendstrafgericht) sowie des Appellationsgerichts
@@ -780,17 +741,17 @@ vorgenommen.
 Rekursrecht
 
 Verfügungen der Gefängnisleitung können bei der Bereichsleitung
-angefochten werden. 49)
+angefochten werden. 50)
 2
-Entscheide der Bereichsleitung können beim Justiz- und Sicherheitsdepartement angefochten werden. 50)
+Entscheide der Bereichsleitung können beim Justiz- und Sicherheitsdepartement angefochten werden. 51)
 3
-Gegen Urlaubsentscheide gemäss § 29 51) Abs. 2 dieser Verordnung
+Gegen Urlaubsentscheide gemäss § 29 52) Abs. 2 dieser Verordnung
 kann an die zuständige Vollzugsbehörde rekurriert werden.
 4
 Rekurse sind innert zehn Tagen seit der Eröffnung der Verfügung
 bei der Rekursinstanz anzumelden. Innert 30 Tagen, vom gleichen
 Zeitpunkt an gerechnet, ist die Rekursbegründung einzureichen, welche die Anträge der rekurrierenden Person und die Begründung mit
-Angabe der Beweismittel zu enthalten hat. 52)
+Angabe der Beweismittel zu enthalten hat. 53)
 1
 
 XIII. Abschnitt
@@ -798,23 +759,21 @@ XIII. Abschnitt
 
 Schlussbestimmung
 
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 53) Mit
+Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 54) Mit
 dem Erlass dieser Verordnung wird die Verordnung über das Gefängniswesen vom 19. Dezember 1995 aufgehoben.
 1
 
 § 39 Abs. 1 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 § 40 Abs. 1 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
 § 40 Abs. 2 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
-51)
-§ 40 Abs. 3: Verweis redaktionell berichtigt.
 52)
-§ 40 Abs. 4 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+§ 40 Abs. 3: Verweis redaktionell berichtigt.
 53)
+§ 40 Abs. 4 in der Fassung des RRB vom 9. 9. 2008 (wirksam seit 14. 9. 2008).
+54)
 Wirksam seit 23. 11. 2000.
-48)
-
 49)
-
 50)
+51)
 
 12
