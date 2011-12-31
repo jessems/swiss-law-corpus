@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.11"
 title: "Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/75059/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/75064/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14917"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 614.11
 Gesetz über die Staats- und
 Gemeindesteuern (Steuergesetz)
-Vom 1. Dezember 1985 (Stand 1. Januar 2011)
+Vom 1. Dezember 1985 (Stand 1. Januar 2012)
 
 Der Kantonsrat von Solothurn
 gestützt auf Artikel 62 der Kantonsverfassung vom 23. Oktober 1887 1) nach
@@ -218,7 +218,9 @@ Doppelbesteuerung abgegrenzt. Im Verhältnis zum Ausland bleiben die
 Doppelbesteuerungsabkommen und Absatz 4 vorbehalten.*
 4
 Steuerpflichtige ohne steuerrechtlichen Wohnsitz oder Aufenthalt in der
-Schweiz haben für geschäftliche Betriebe und Betriebsstätten das im Kanton erzielte Einkommen und das im Kanton gelegene Vermögen zu versteuern.*
+Schweiz haben für geschäftliche Betriebe und Betriebsstätten das im
+Kanton erzielte Einkommen und das im Kanton gelegene Vermögen zu
+versteuern.*
 § 11bis
 1
 …*
@@ -246,7 +248,8 @@ Schweiz entrichten die Steuern für geschäftliche Betriebe und Betriebsstätten
 II. Beginn und Ende der Steuerpflicht
 1
 Die Steuerpflicht beginnt mit dem Tage, an dem der Steuerpflichtige im
-Kanton steuerrechtlichen Wohnsitz oder Aufenthalt nimmt oder im Kanton steuerbare Werte erwirbt.
+Kanton steuerrechtlichen Wohnsitz oder Aufenthalt nimmt oder im
+Kanton steuerbare Werte erwirbt.
 2
 Die Steuerpflicht endet mit dem Tod, dem Wegzug des Steuerpflichtigen
 aus dem Kanton oder mit dem Wegfall der im Kanton steuerbaren Werte.
@@ -299,7 +302,8 @@ Kollektiv- und Kommanditgesellschaften den einzelnen Teilhabern anteilmässig zu
 2
 Sind die Erbfolge oder die Anteile der Erben ungewiss, wird die Erbengemeinschaft als Ganzes nach den für natürliche Personen geltenden Bestimmungen am letzten Wohnsitz des Erblassers besteuert.*
 3
-Über anteilmässige oder gesamthafte Besteuerung entscheidet das Kantonale Steueramt1). Gegen ihre Verfügung kann Einsprache, gegen den
+Über anteilmässige oder gesamthafte Besteuerung entscheidet das
+Kantonale Steueramt1). Gegen ihre Verfügung kann Einsprache, gegen den
 Einspracheentscheid kann Rekurs beim Kantonalen Steuergericht erhoben
 werden.
 4
@@ -735,9 +739,9 @@ schweizerischen Strafrechts an schweizerische oder ausländische Amtsträger.*
 § 35
 b) Abschreibungen, Rückstellungen und Rücklagen
 1
-Für Wertverminderungen von Aktiven des Geschäftsvermögens sind Abschreibungen zulässig, soweit sie buchmässig oder, wenn eine kaufmännische Buchhaltung fehlt, in besonderen Abschreibungstabellen ausgewiesen
-sind. Preissteigerungen von Anlagegütern kann durch erhöhte Abschreibungssätze angemessen Rechnung getragen werden. Bei Veranlagung
-nach Ermessen (§ 147 Abs. 2) ist der erfahrungsgemässen Wertverminderung Rechnung zu tragen.
+Für Wertverminderungen von Aktiven des Geschäftsvermögens sind
+Abschreibungen zulässig, soweit sie buchmässig oder, wenn eine kaufmännische Buchhaltung fehlt, in besonderen Abschreibungstabellen ausgewiesen sind. Preissteigerungen von Anlagegütern kann durch erhöhte
+Abschreibungssätze angemessen Rechnung getragen werden. Bei Veranlagung nach Ermessen (§ 147 Abs. 2) ist der erfahrungsgemässen Wertverminderung Rechnung zu tragen.
 2
 Rückstellungen sind zulässig für im Geschäftsjahr bestehende Verpflichtungen in noch unbestimmter Höhe und für andere unmittelbar drohende
 Verluste, die im Geschäftsjahr bestehen. Bisherige Rückstellungen werden
@@ -975,7 +979,6 @@ Steuer
 5.00%
 6.00%
 7.00%
-8.00%
 1)
 
 18
@@ -987,10 +990,10 @@ von den ersten 10'000 Franken
 von den nächsten 3'000 Franken
 von den nächsten 4'000 Franken
 von den nächsten 7'000 Franken
-von den nächsten 6'000 Franken
 
 614.11
 Steuer
+8.00%
 9.00%
 9.50%
 10.00%
@@ -998,6 +1001,7 @@ Steuer
 11.50%
 
 Einkommen
+von den nächsten 6'000 Franken
 von den nächsten 6'000 Franken
 von den nächsten 14'000 Franken
 von den nächsten 20'000 Franken
@@ -1054,7 +1058,6 @@ Kapitalzahlungen, die bei Tod oder für bleibende körperliche oder
 gesundheitliche Nachteile ausgerichtet werden;
 c)*
 …
-
 19
 
 614.11
@@ -1364,7 +1367,10 @@ das gesetzliche Pfandrecht am zuletzt selbst genutzten Grundstück.
 Das Pfandrecht bietet Sicherheit für die Steuerforderung, eingeschlossen
 allfällige Nachsteuern, für die Kosten der Betreibung und für die Verzugszinsen.
 4
-Das Pfandrecht erlischt, wenn es nicht innert drei Jahren seit der Veräusserung im Grundbuch eingetragen wird. Die Eintragung erfolgt auf schriftliche Anmeldung des Kantonalen Steueramtes.
+Übersteigt das Pfandrecht den Betrag von 1000 Franken und wird es nicht
+innert vier Monaten nach der Fälligkeit der Steuer, spätestens jedoch innert zwei Jahren seit der Veräusserung in das Grundbuch eingetragen, so
+kann es nach Ablauf der Eintragungsfrist Dritten, die sich in gutem Glauben auf das Grundbuch verlassen, nicht mehr entgegengehalten werden.
+Die Eintragung erfolgt auf schriftliche Anmeldung des kantonalen Steueramtes.*
 5
 Will das Kantonale Steueramt das Pfandrecht in Anspruch nehmen, erlässt es gegenüber dem Pfandeigentümer eine Pfandrechtsverfügung, mit
 der Bestand und Umfang des Pfandrechts festgestellt werden und der
@@ -1393,16 +1399,16 @@ Die Aktiven werden, soweit in den nachfolgenden Vorschriften nichts anderes best
 a) Im allgemeinen
 1
 Grundstücke und Gebäude werden zum Katasterwert bewertet.
-2
-Der Katasterwert wird unter Berücksichtigung des Verkehrs- und des Ertragswertes festgelegt. Öffentlich-rechtliche Eigentumsbeschränkungen,
-insbesondere zu Gunsten des Natur- und Heimatschutzes, sind angemessen
-zu berücksichtigen.
 25
 
 614.11
+Der Katasterwert wird unter Berücksichtigung des Verkehrs- und des Ertragswertes festgelegt. Öffentlich-rechtliche Eigentumsbeschränkungen,
+insbesondere zu Gunsten des Natur- und Heimatschutzes, sind angemessen
+zu berücksichtigen.
+3
 Der Kantonsrat bestimmt, in welchem Mass für die einzelnen Arten von
 Grundstücken und Gebäuden dem Verkehrs- und dem Ertragswert Rechnung zu tragen ist.
-3
+2
 
 § 63* b) Landwirtschaftliche Grundstücke
 1
@@ -1443,11 +1449,6 @@ Offensichtliche Unrichtigkeiten und Auslassungen werden von Amtes wegen berichti
 1
 Fahrnis, die zum Geschäftsvermögen gehört, wie Viehhabe, Waren, Maschinen, Fahrzeuge, Werkzeuge, Instrumente, Mobiliar und Wertpapiere,
 wird zu dem für die Einkommenssteuer massgebenden Wert bewertet.*
-2
-Hausrat und persönliche Gebrauchsgegenstände sind steuerfrei. Dagegen
-ist Fahrnis, die zum Privatvermögen gehört, wie Fahrzeuge, Sammlungen
-und Vermögenswerte mit Kapitalanlagecharakter, steuerbar.*
-
 1)
 
 26
@@ -1455,6 +1456,11 @@ und Vermögenswerte mit Kapitalanlagecharakter, steuerbar.*
 SR 211.412.11.
 
 614.11
+Hausrat und persönliche Gebrauchsgegenstände sind steuerfrei. Dagegen
+ist Fahrnis, die zum Privatvermögen gehört, wie Fahrzeuge, Sammlungen
+und Vermögenswerte mit Kapitalanlagecharakter, steuerbar.*
+2
+
 § 67
 
 4. Wertpapiere, Forderungs- und Beteiligungsrechte im Privatvermögen*
@@ -1508,35 +1514,34 @@ Steuerpflichtige, die allein mit Kindern zusammenleben, für die ein
 Abzug nach § 43 Absatz 1 Buchstabe a gewährt wird;
 b)
 60'000 Franken für die andern Steuerpflichtigen;
-c)*
-20'000 Franken für jedes Kind und jede erwerbsunfähige oder beschränkt erwerbsfähige Person, für die ein Abzug nach § 43 Absatz 1
-Buchstabe a oder d gewährt wird.
-
 27
 
 614.11
+c)*
+
+20'000 Franken für jedes Kind und jede erwerbsunfähige oder beschränkt erwerbsfähige Person, für die ein Abzug nach § 43 Absatz 1
+Buchstabe a oder d gewährt wird.
+2
 Für Steuerpflichtige mit ungenügendem Reineinkommen und einem
 Reinvermögen von nicht mehr als 200’000 Franken, die oder deren Ehegatten erwerbsunfähig oder beschränkt erwerbsfähig sind, werden die Sozialabzüge verdoppelt.
 3
 Die Sozialabzüge werden nach den Verhältnissen am Ende der Steuerperiode oder der Steuerpflicht festgesetzt.*
 4
 Bei teilweiser Steuerpflicht werden die Sozialabzüge anteilmässig gewährt.
-2
-
 § 72* 2. Steuersätze
 1
-Die Vermögenssteuer für ein Jahr beträgt
+Die Vermögenssteuer für ein Jahr beträgt*
 Steuer
-1,00 Promille
-1,50 Promille
-2,00 Promille
+0,75 Promille*
+1,00 Promille*
+1,25 Promille*
 
 Vermögen
 von den ersten 50'000 Franken;
 von den nächsten 50'000 Franken;
 von den nächsten 50'000 Franken;
 
-Für Vermögen ab 150'000 Franken beträgt die Steuer 1,5 Promille.
+Für Vermögen ab 150'000 Franken beträgt die Steuer 1,0 Promille.
 2.2.5. Personalsteuer
 § 73* Steuerpflicht und Steuersatz
 1
@@ -1558,17 +1563,17 @@ Für die Abzüge gilt Absatz 3 sinngemäss.
 § 75* II. Bemessungsperiode
 1
 Das steuerbare Einkommen bemisst sich nach den Einkünften in der Steuerperiode.
-2
-Für die Ermittlung des Einkommens aus selbständiger Erwerbstätigkeit ist
-das Ergebnis der in der Steuerperiode abgeschlossenen Geschäftsjahre
-massgebend.
 
 28
 
 614.11
+Für die Ermittlung des Einkommens aus selbständiger Erwerbstätigkeit ist
+das Ergebnis der in der Steuerperiode abgeschlossenen Geschäftsjahre
+massgebend.
+3
 Steuerpflichtige mit selbständiger Erwerbstätigkeit müssen in jeder Steuerperiode und am Ende der Steuerpflicht einen Geschäftsabschluss erstellen. Kein Geschäftsabschluss ist zu erstellen, wenn die selbständige Erwerbstätigkeit erst im letzten Quartal der Steuerperiode aufgenommen
 wird.
-3
+2
 
 § 76*
 
@@ -1707,7 +1712,8 @@ Steuerpflichtige mit Sitz und tatsächlicher Verwaltung im Ausland entrichten di
 III. Beginn und Ende der Steuerpflicht
 1
 Die Steuerpflicht beginnt mit der Gründung der juristischen Person, mit
-der Verlegung ihres Sitzes oder ihrer tatsächlichen Verwaltung in den Kanton oder mit dem Erwerb von Werten, die im Kanton steuerbar sind.
+der Verlegung ihres Sitzes oder ihrer tatsächlichen Verwaltung in den
+Kanton oder mit dem Erwerb von Werten, die im Kanton steuerbar sind.
 2
 Die Steuerpflicht endet mit dem Abschluss der Liquidation, mit der Verlegung des Sitzes oder der tatsächlichen Verwaltung ausser Kanton sowie
 mit dem Wegfall der im Kanton steuerbaren Werte.
@@ -1837,7 +1843,7 @@ entfallen, der nach § 104 Absatz 2 zum Eigenkapital zu rechnen ist.
 Der steuerbare Reingewinn juristischer Personen, die keine Erfolgsrechnung erstellen, bestimmt sich sinngemäss nach Absatz 1.
 4
 Nicht als Liquidation gelten die vorübergehende Sitzverlegung ins Ausland und die anderen Massnahmen nach dem Bundesratsbeschluss vom 12.
-April 1957 betreffend vorsorgliche Schutzmassnahmen für juristische Personen, Personengesellschaften und Einzelfirmen 2).
+April 1957 betreffend vorsorgliche Schutzmassnahmen für juristische Personen, Personengesellschaften und Einzelfirmen 1).
 5
 Leistungen, die gemischtwirtschaftliche, im öffentlichen Interesse tätige
 Unternehmen überwiegend an nahe stehende Personen erbringen, sind
@@ -1871,7 +1877,7 @@ Für Ersatzbeschaffungen gilt § 36. Beim Ersatz von Beteiligungen können
 die stillen Reserven auf eine neue Beteiligung übertragen werden, sofern
 die veräusserte Beteiligung mindestens 10 % des Grund- oder Stammkapitals oder mindestens 10 % des Gewinns und der Reserven der anderen Gesellschaft ausmacht und diese Beteiligung während mindestens eines Jahres im Besitze der Kapitalgesellschaft oder Genossenschaft war.*
 
-2)
+1)
 
 34
 
@@ -1988,8 +1994,8 @@ Mit Leistungen zum Ausgleich einer Unterbilanz im Rahmen einer Sanierung, die ni
 II. Steuerberechnung
 1. Kapitalgesellschaften und Genossenschaften im allgemeinen
 1
-Die Gewinnsteuer für Kapitalgesellschaften und Genossenschaften beträgt 5% auf den ersten 100'000 Franken Reingewinn und 9% auf dem
-verbleibenden Reingewinn.
+Die Gewinnsteuer für Kapitalgesellschaften und Genossenschaften beträgt 5% auf den ersten 100'000 Franken Reingewinn und 8,5% auf dem
+verbleibenden Reingewinn.*
 § 98
 2. Gesellschaften mit Beteiligungen
 1
@@ -2319,7 +2325,6 @@ Alters- und Hinterlassenenversicherung geltenden Ansätzen bewertet.
 5
 Das Finanzdepartement kann für die abzugsfähigen Gewinnungskosten
 einen Pauschalabzug festlegen.
-
 43
 
 614.11
@@ -3865,7 +3870,8 @@ Mit der Handänderung wird die Steuer fällig, wenn der Erwerber die Anzeigepfli
 Die Handänderungssteuer wird beim Steuerpflichtigen erhoben.
 4
 Vor Bezahlung der Steuer kann die Amtschreiberei den Eintrag in das
-Grundbuch verweigern. Dagegen kann innert 30 Tagen Rekurs an das Kantonale Steuergericht erhoben werden.*
+Grundbuch verweigern. Dagegen kann innert 30 Tagen Rekurs an das
+Kantonale Steuergericht erhoben werden.*
 § 216 VII. Veranlagungsverjährung; weitere Bestimmungen
 1
 Das Recht, eine Veranlagung vorzunehmen, erlischt 10 Jahre nach der
@@ -4005,7 +4011,6 @@ c)
 Stiftungen, deren Destinatäre ausschliesslich Nachkommen, Adoptivkinder und ihre Nachkommen sind;
 d)* die in § 90 Absatz 1 Buchstaben a-k genannten Gemeinwesen, Anstalten und juristischen Personen mit Sitz in der Schweiz sowie andere Kantone, ausserkantonale Gemeinden und ihre Anstalten, sofern
 diese nicht wirtschaftliche Zwecke verfolgen.
-
 75
 
 614.11
@@ -4147,8 +4152,9 @@ Franken
 
 2
 
-Ist ein Empfänger nur für einen Teil des Vermögensüberganges im Kanton steuerpflichtig, so bestimmt sich die Steuer nach dem Steuersatz für
-den gesamten Übergang.
+Ist ein Empfänger nur für einen Teil des Vermögensüberganges im
+Kanton steuerpflichtig, so bestimmt sich die Steuer nach dem Steuersatz
+für den gesamten Übergang.
 3.2.3. Schenkungssteuer
 § 233
 
@@ -4166,11 +4172,13 @@ sind.
 Der Schenkungssteuer unterliegen nicht
 a)
 Leistungen in Erfüllung einer sittlichen Pflicht;
-b)
-Zuwendungen an bedürftige Personen.
 77
 
 614.11
+b)
+
+Zuwendungen an bedürftige Personen.
+
 § 235
 
 II. Steuerpflicht
@@ -4221,14 +4229,14 @@ Steuersatz, der sich für jede Zuwendung allein ergibt.
 2
 Von jeder Zuwendung werden 14100 Franken abgezogen. Macht ein
 Schenker während des Kalenderjahres mehrere Zuwendungen an den gleichen Empfänger, so wird dieser Abzug nur einmal gewährt.*
-§ 240 VI. Teuerung und kalte Progression
-1
-Der Regierungsrat passt bei jedem Anstieg der Teuerung um 7% seit Inkrafttreten dieses Gesetzes oder seit der letzten Anpassung die Tarifstufen
-in § 232 Absatz 1 und den Abzug in § 239 Absatz 2 dem Stand des Landesindexes der Konsumentenpreise an.
 
 78
 
 614.11
+§ 240 VI. Teuerung und kalte Progression
+1
+Der Regierungsrat passt bei jedem Anstieg der Teuerung um 7% seit Inkrafttreten dieses Gesetzes oder seit der letzten Anpassung die Tarifstufen
+in § 232 Absatz 1 und den Abzug in § 239 Absatz 2 dem Stand des Landesindexes der Konsumentenpreise an.
 3.2.4. Gemeinsame Bestimmungen
 § 241
 
@@ -4274,16 +4282,16 @@ Steuerpflichtige im Ausland, haftet für die Steuer auch der Schenker.
 Werden die veranlagten oder provisorisch festgesetzten Beträge innert
 30 Tagen seit der Fälligkeit nicht entrichtet, so sind sie vom Ablauf dieser
 Frist an zu den vom Regierungsrat festzusetzenden Bedingungen verzinslich.
+
+79
+
+614.11
 § 244 II. Veranlagungsverjährung
 1
 Das Recht, eine Veranlagung vorzunehmen, erlischt, 10 Jahre nachdem
 der Steueranspruch entstanden ist. Im Falle beschränkter Steuerpflicht beträgt die Frist 5 Jahre, seitdem das Kantonale Steueramt vom Vermögensübergang Kenntnis erhalten hat.*
 2
 Im übrigen gilt § 138.
-
-79
-
-614.11
 § 245 III. Weitere Bestimmungen
 1
 Soweit in den vorstehenden §§ 217-244 nichts anderes bestimmt ist, sind
@@ -4324,6 +4332,10 @@ für Betriebe mit wirtschaftlichen Zwecken, die einen Gewinn abwerfen.
 …*
 5
 …*
+
+80
+
+614.11
 § 248 3. Bürgergemeinden
 1
 Der Bürgergemeinde gegenüber sind die Ortsbürger und Ortsbürgerinnen steuerpflichtig, die im Gebiet der Heimatgemeinde steuerrechtlichen
@@ -4332,15 +4344,10 @@ gesamte, der direkten Staatssteuer unterliegende Einkommen und Vermögen. Bei Ko
 steuerrechtlichen Wohnsitzes oder Aufenthaltes steuerberechtigt.
 2
 Ausserhalb der Heimatgemeinde wohnhafte Ortsbürger und Ortsbürgerinnen sind nur insoweit steuerpflichtig, als für sie eine wirtschaftliche Zugehörigkeit im Sinne der §§ 9 und 10 besteht.
-
-80
-
-614.11
+3
 Besteht eine Familie aus Personen mit verschiedenen Bürgerrechten, so
 wird nur ein Anteil der Steuer erhoben; der Anteil wird sinngemäss nach §
 249 Absatz 3 berechnet.
-3
-
 § 249 4. Kirchgemeinden
 1
 Der Kirchgemeinde gegenüber sind die natürlichen Personen steuerpflichtig, welche im Gebiet der Kirchgemeinde steuerrechtlichen Wohnsitz
@@ -4377,18 +4384,14 @@ a beanspruchen kann*
 5
 Von der Kirchensteuer ist befreit, wer beim Kirchgemeinderat schriftlich
 erklärt, dass er der betreffenden Konfession nicht oder nicht mehr angehöre.
-§ 249bis* 5. Beginn und Ende der Steuerpflicht
-1
-Für die Folgen des Beginns, der Änderung und des Endes der Steuerpflicht aufgrund persönlicher oder wirtschaftlicher Zugehörigkeit im Verhältnis zwischen den Gemeinden werden das Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und Gemeinden 1) und die
-Grundsätze des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung sinngemäss angewendet.
-
-1)
-
-SR 642.14.
 
 81
 
 614.11
+§ 249bis*5. Beginn und Ende der Steuerpflicht
+1
+Für die Folgen des Beginns, der Änderung und des Endes der Steuerpflicht aufgrund persönlicher oder wirtschaftlicher Zugehörigkeit im Verhältnis zwischen den Gemeinden werden das Bundesgesetz über die Harmonisierung der direkten Steuern der Kantone und Gemeinden 1) und die
+Grundsätze des Bundesrechts über das Verbot der interkantonalen Doppelbesteuerung sinngemäss angewendet.
 § 250
 
 II. Steuerteilung zwischen den Gemeinden
@@ -4428,15 +4431,20 @@ Zur Erhebung der Personalsteuer ist nur die Gemeinde des steuerrechtlichen Wohns
 Gemeinden, die erstmals die persönliche Zugehörigkeit eines Steuerpflichtigen gegenüber einer andern solothurnischen Gemeinde geltend
 machen, haben ihren Anspruch spätestens drei Monate nach Ablauf der
 Steuerperiode gegenüber dem Steuerpflichtigen und der anderen Gemeinde anzumelden. Im Streitfall bestimmt das Kantonale Steueramt die Gemeinde der persönlichen Zugehörigkeit.*
-2
+
+1)
+
+82
+
+SR 642.14.
+
+614.11
 Während der Steuerperiode neu entstandene Ansprüche auf Steuerausscheidungen sind von den Gemeinden bei den zuständigen kantonalen
 Steuerbehörden und bei der anderen Gemeinde bis drei Monate nach Ablauf der Steuerperiode geltend zu machen.*
 3
 Die kantonalen Steuerbehörden nehmen die Steuerausscheidung vor. Gegen ihre Entscheide können der Steuerpflichtige und die beteiligten Gemeinden Einsprache, gegen den Einspracheentscheid Rekurs beim Kantonalen Steuergericht erheben.*
+2
 
-82
-
-614.11
 § 252 3. Gemeindeautonomie
 1
 Die Gemeinden haben das Recht, die ihnen entrichteten Gemeindesteuern von Wirtschaftsunternehmen mit regionaler Bedeutung und von Arbeitnehmern gemeinsam errichteter öffentlich-rechtlicher Institutionen
@@ -4474,16 +4482,16 @@ Gegen die Gemeindesteuerberechnung kann der Steuerpflichtige bei der
 Behörde, die sie vorgenommen hat, Einsprache und gegen deren Einspracheentscheid Rekurs beim Kantonalen Steuergericht erheben.
 2
 Auf das Gemeindesteuerregister ist § 131 anwendbar.
-§ 256bis* VIbis . Einheitsbezug
+
+83
+
+614.11
+§ 256bis*VIbis . Einheitsbezug
 1
 Der Regierungsrat kann im Einverständnis mit den betroffenen Gemeinden anordnen, dass die Steuern des Staates, der Einwohner- und der Kirchgemeinde gemeinsam bezogen werden.
 2
 Er bezeichnet die zuständige Bezugsstelle und Erlassbehörde und erlässt
 die notwendigen Bestimmungen zur Vereinheitlichung des Bezugs-, Erlassund Abrechnungsverfahrens sowie über die Kostentragung.
-
-83
-
-614.11
 § 257 VII. Steuerreglement
 1
 Die nach diesem Gesetz zulässigen oder erforderlichen Gemeindesteuerbestimmungen sind in einem Steuerreglement niederzulegen, das der Genehmigung durch das Finanzdepartement unterliegt.
@@ -4516,7 +4524,6 @@ die Abänderung des Gesetzes für den Bezug der Handänderungsgebühren von Erbs
 § 260 II. Änderung bisherigen Rechts
 1
 Die Änderungen wurden in den entsprechenden Erlassen nachgeführt.
-
 1)
 2)
 3)
@@ -4814,11 +4821,10 @@ von den nächsten 52'903 Franken
 von den nächsten 395'717 Franken
 
 Für Einkommen ab 601'898 Franken beträgt die Steuer 11,55% vom gesamten Einkommen.
-
 90
 
 614.11
-In der ersten Steuerperiode nach dem Inkrafttreten dieser Gesetzesänderungbeträgt die Einkommenssteuer für die andern Steuerpflichtigen gemäss§ 44 Absatz 2 (Tarif B)
+In der ersten Steuerperiode nach dem Inkrafttreten dieser Gesetzesänderung beträgt die Einkommenssteuer für die andern Steuerpflichtigen gemäss§ 44 Absatz 2 (Tarif B)
 2
 
 Steuer
@@ -4851,7 +4857,7 @@ von den nächsten 100'718 Franken
 
 3
 
-Für Einkommen ab 300'949 Franken beträgt die Steuer 11,55% vom gesamtenEinkommen.
+Für Einkommen ab 300'949 Franken beträgt die Steuer 11,55% vom gesamten Einkommen.
 § 283 3. Kapitalsteuer der juristischen Personen
 1
 Die Kapitalsteuer der Kapitalgesellschaften, Genossenschaften sowie der
@@ -4880,7 +4886,7 @@ nicht anwendbar.
 91
 
 614.11
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 12.06.1994
 12.06.1994
@@ -6061,6 +6067,46 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 
+21.10.2007
+21.10.2007
+21.10.2007
+21.10.2007
+21.10.2007
+21.10.2007
+21.10.2007
+21.10.2007
+21.10.2007
+21.10.2007
+21.10.2007
+21.10.2007
+21.10.2007
+21.10.2007
+21.10.2007
+21.10.2007
+21.10.2007
+
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.01.2012
+01.01.2012
+
+21.10.2007
+
+01.01.2012
+
 Element
 § 100bis
 § 107 Abs. 2
@@ -6091,81 +6137,6 @@ Titel 9.
 § 5 Abs. 3
 § 5 Abs. 4
 § 11bis
-
-21.10.2007
-21.10.2007
-21.10.2007
-21.10.2007
-21.10.2007
-21.10.2007
-21.10.2007
-21.10.2007
-21.10.2007
-21.10.2007
-21.10.2007
-21.10.2007
-21.10.2007
-21.10.2007
-21.10.2007
-21.10.2007
-21.10.2007
-
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-
-§ 11bis Abs. 1
-§ 26 Abs. 2
-§ 26bis
-§ 41 Abs. 2, a)
-§ 41 Abs. 2, b)
-§ 43 Abs. 1, b)
-§ 44
-§ 45 Abs. 1
-§ 45 Abs. 2
-§ 47bis
-§ 48 Abs. 1, e)
-§ 58 Abs. 1
-§ 66 Abs. 2
-§ 67 Abs. 4
-§ 72
-§ 84 Abs. 1
-§ 86bis
-
-21.10.2007
-21.10.2007
-21.10.2007
-
-01.01.2008
-01.01.2008
-01.01.2008
-
-§ 86bis Abs. 1
-§ 90 Abs. 1, l)
-§ 95
-
-21.10.2007
-21.10.2007
-
-01.01.2008
-01.01.2008
-
-§ 95 Abs. 3
-§ 108 Abs. 1
 
 Änderung
 totalrevidiert
@@ -6203,38 +6174,74 @@ geändert
 geändert
 Sachüberschrift
 geändert
+§ 11bis Abs. 1
 aufgehoben
+§ 26 Abs. 2
 geändert
+bis
+§ 26
 eingefügt
-geändert
-geändert
-aufgehoben
+§ 41 Abs. 2, a) geändert
+§ 41 Abs. 2, b) geändert
+§ 43 Abs. 1, b) aufgehoben
+§ 44
 totalrevidiert
+§ 45 Abs. 1
 geändert
+§ 45 Abs. 2
 geändert
+bis
+§ 47
 eingefügt
+§ 48 Abs. 1, e) geändert
+§ 58 Abs. 1
 geändert
+§ 66 Abs. 2
 geändert
+§ 67 Abs. 4
 geändert
-geändert
+§ 72
 totalrevidiert
+§ 72 Abs. 1
 geändert
-Sachüberschrift
-geändert
-aufgehoben
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
+§ 72 Abs. 1, Ta- umbenannt
+belle, "0,75
+Promille"
+§ 72 Abs. 1, Ta- umbenannt
+belle, "1,00
+Promille"
 
--
+GS 102, 221
+GS 102, 221
+GS 102, 221
 
 97
 
 614.11
 Beschluss
 21.10.2007
+
+Inkrafttreten
+01.01.2012
+
+21.10.2007
+21.10.2007
+
+01.01.2008
+01.01.2008
+
+21.10.2007
+21.10.2007
+21.10.2007
+
+01.01.2008
+01.01.2008
+01.01.2008
+
+21.10.2007
+21.10.2007
+21.10.2007
+21.10.2007
 21.10.2007
 21.10.2007
 21.10.2007
@@ -6242,7 +6249,9 @@ Beschluss
 21.10.2007
 21.10.2007
 
-Inkrafttreten
+01.01.2008
+01.01.2012
+01.01.2008
 01.01.2008
 01.01.2008
 01.01.2008
@@ -6283,17 +6292,6 @@ Inkrafttreten
 17.03.2010
 17.03.2010
 17.03.2010
-17.03.2010
-17.03.2010
-17.03.2010
-17.03.2010
-17.03.2010
-17.03.2010
-17.03.2010
-17.03.2010
-17.03.2010
-17.03.2010
-17.03.2010
 
 01.01.2008
 01.01.2008
@@ -6326,47 +6324,53 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-
-17.03.2010
-
 01.01.2011
 
 98
 
 Element
-§ 114 Abs. 1
-§ 115
-§ 145 Abs. 1, d)
-§ 149 Abs. 1
-§ 153 Abs. 3
-§ 159bis
-§ 164bis
+§ 72 Abs. 1, Tabelle, "1,25
+Promille"
+§ 84 Abs. 1
+§ 86bis
 
 Änderung
+umbenannt
+
 geändert
-totalrevidiert
-geändert
-geändert
-geändert
-eingefügt
 Sachüberschrift
 geändert
-§ 164bis Abs. 1
+§ 86bis Abs. 1
+aufgehoben
+§ 90 Abs. 1, l)
+geändert
+§ 95
+Sachüberschrift
+geändert
+§ 95 Abs. 3
+geändert
+§ 97 Abs. 1
+geändert
+§ 108 Abs. 1
+geändert
+§ 114 Abs. 1
+geändert
+§ 115
+totalrevidiert
+§ 145 Abs. 1, d) geändert
+§ 149 Abs. 1
+geändert
+§ 153 Abs. 3
+geändert
+§ 159bis
+eingefügt
+§ 164bis
+Sachüberschrift
 geändert
 bis
-§ 164 Abs. 3
+§ 164 Abs. 1
+geändert
+§ 164bis Abs. 3
 geändert
 § 178 Abs. 3
 geändert
@@ -6374,8 +6378,7 @@ geändert
 aufgehoben
 § 183 Abs. 5
 eingefügt
-bis
-§ 183
+§ 183bis
 eingefügt
 § 184 Abs. 2
 geändert
@@ -6407,7 +6410,8 @@ geändert
 geändert
 § 24 Abs. 4bis
 eingefügt
-§ 24bis
+bis
+§ 24
 eingefügt
 § 25 Abs. 1
 geändert
@@ -6422,40 +6426,14 @@ aufgehoben
 geändert
 § 41 Abs. 1, a) geändert
 § 41 Abs. 1, d) geändert
-§ 41 Abs. 1, l)
-geändert
-§ 41 Abs. 1, n) eingefügt
-§ 43 Abs. 1, a) geändert
-§ 44 Abs. 3
-aufgehoben
-§ 47 Abs. 1, c)
-aufgehoben
-§ 47 Abs. 5
-aufgehoben
-§ 47ter
-eingefügt
-§ 48 Abs. 1, a) geändert
-§ 50 Abs. 1, f)
-geändert
-§ 66 Abs. 1
-geändert
-§ 67
-Sachüberschrift
-geändert
-§ 90 Abs. 1, d) geändert
 
 GS Fundstelle
+GS 102, 221
+GS 102, 221
 -
 
 614.11
 Beschluss
-17.03.2010
-17.03.2010
-17.03.2010
-17.03.2010
-17.03.2010
-17.03.2010
-17.03.2010
 17.03.2010
 17.03.2010
 17.03.2010
@@ -6480,6 +6458,39 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+
+17.03.2010
+17.03.2010
+17.03.2010
+17.03.2010
+17.03.2010
+17.03.2010
+17.03.2010
+17.03.2010
+17.03.2010
+17.03.2010
+17.03.2010
+17.03.2010
+17.03.2010
+17.03.2010
+17.03.2010
+17.03.2010
+17.03.2010
+17.03.2010
+17.03.2010
+
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -6521,15 +6532,7 @@ Inkrafttreten
 17.03.2010
 17.03.2010
 17.03.2010
-17.03.2010
-17.03.2010
-17.03.2010
-17.03.2010
 
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
 01.01.2011
 01.01.2011
 01.01.2011
@@ -6543,49 +6546,70 @@ Inkrafttreten
 01.01.2011
 
 Element
-§ 90 Abs. 1, k)
-§ 91 Abs. 5
-§ 92 Abs. 2
-§ 92bis
-§ 98 Abs. 1
-§ 98 Abs. 5, b)
-§ 104 Abs. 1
-§ 104 Abs. 3
-§ 107 Abs. 1
-§ 107 Abs. 3
-§ 108 Abs. 3
-§ 141 Abs. 3
-§ 149 Abs. 4
-§ 149 Abs. 5
-§ 165 Abs. 1, e)
-§ 165 Abs. 2
-§ 166 Abs. 2
-§ 170
+§ 41 Abs. 1, l)
+§ 41 Abs. 1, n)
+§ 43 Abs. 1, a)
+§ 44 Abs. 3
+§ 47 Abs. 1, c)
+§ 47 Abs. 5
+§ 47ter
+§ 48 Abs. 1, a)
+§ 50 Abs. 1, f)
+§ 66 Abs. 1
+§ 67
 
 Änderung
 geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
 eingefügt
 geändert
 aufgehoben
-geändert
-geändert
+aufgehoben
+aufgehoben
 eingefügt
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+§ 90 Abs. 1, d) geändert
+§ 90 Abs. 1, k) geändert
+§ 91 Abs. 5
+geändert
+§ 92 Abs. 2
+geändert
+bis
+§ 92
+totalrevidiert
+§ 98 Abs. 1
+geändert
+§ 98 Abs. 5, b) geändert
+§ 104 Abs. 1
+geändert
+§ 104 Abs. 3
+geändert
+§ 107 Abs. 1
+geändert
+§ 107 Abs. 3
+eingefügt
+§ 108 Abs. 3
+eingefügt
+§ 141 Abs. 3
+eingefügt
+§ 149 Abs. 4
+geändert
+§ 149 Abs. 5
+aufgehoben
+§ 165 Abs. 1, e) geändert
+§ 165 Abs. 2
+geändert
+§ 166 Abs. 2
+eingefügt
+§ 170
 Sachüberschrift
 geändert
 § 172 Abs. 2bis
 eingefügt
-bis
-§ 172
+§ 172bis
 eingefügt
 § 181 Abs. 4
 eingefügt
@@ -6604,7 +6628,8 @@ eingefügt
 § 193
 Sachüberschrift
 geändert
-§ 193bis
+bis
+§ 193
 eingefügt
 § 196 Abs. 1
 geändert
@@ -6624,13 +6649,6 @@ geändert
 eingefügt
 § 225 Abs. 1, b) geändert
 § 230 Abs. 1, a) geändert
-§ 236 Abs. 1, b) geändert
-§ 250 Abs. 1
-geändert
-§ 258 Abs. 2
-geändert
-§ 286
-eingefügt
 
 GS Fundstelle
 -
@@ -6638,7 +6656,41 @@ GS Fundstelle
 99
 
 614.11
-Änderungstabelle - Nach Artikel
+Beschluss
+17.03.2010
+17.03.2010
+17.03.2010
+17.03.2010
+24.08.2011
+
+100
+
+Inkrafttreten
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2012
+
+Element
+§ 236 Abs. 1, b)
+§ 250 Abs. 1
+§ 258 Abs. 2
+§ 286
+§ 59bis Abs. 4
+
+Änderung
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+GS Fundstelle
+GS 2011, 19
+
+614.11
+* Änderungstabelle - Nach Artikel
 Element
 § 5 Abs. 3
 § 5 Abs. 3bis
@@ -6719,6 +6771,7 @@ Inkrafttreten
 § 26 Abs. 3
 § 26bis
 § 27 Abs. 1, b)
+§ 28
 
 21.10.2007
 22.05.2002
@@ -6755,6 +6808,7 @@ Inkrafttreten
 17.03.2010
 21.10.2007
 22.05.2002
+12.06.1994
 
 01.01.2008
 01.01.2004
@@ -6791,8 +6845,7 @@ Inkrafttreten
 01.01.2011
 01.01.2008
 01.01.2004
-
-100
+01.01.1995
 
 Änderung
 geändert
@@ -6844,13 +6897,15 @@ geändert
 eingefügt
 eingefügt
 geändert
+totalrevidiert
 
 GS Fundstelle
 -
 
+101
+
 614.11
 Element
-§ 28
 § 29
 § 30 Abs. 2
 § 30 Abs. 3
@@ -6904,8 +6959,9 @@ Element
 § 46
 § 46
 
+102
+
 Beschluss
-12.06.1994
 30.06.1999
 30.06.1999
 30.06.1999
@@ -6960,7 +7016,6 @@ Beschluss
 13.12.2000
 
 Inkrafttreten
-01.01.1995
 01.01.2001
 01.01.2001
 01.01.2001
@@ -7016,7 +7071,6 @@ Inkrafttreten
 
 Änderung
 totalrevidiert
-totalrevidiert
 geändert
 eingefügt
 geändert
@@ -7073,8 +7127,6 @@ geändert
 GS Fundstelle
 -
 
-101
-
 614.11
 Element
 § 47
@@ -7113,6 +7165,7 @@ Element
 § 59 Abs. 3
 § 59 Abs. 4
 § 59bis
+§ 59bis Abs. 4
 § 60 Abs. 2
 § 63
 § 65 Abs. 5
@@ -7157,6 +7210,7 @@ Beschluss
 22.05.2002
 22.05.2002
 22.05.2002
+24.08.2011
 30.06.1999
 12.06.1994
 30.06.1999
@@ -7201,6 +7255,7 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2004
+01.01.2012
 01.01.2001
 01.01.1995
 01.01.2001
@@ -7216,8 +7271,7 @@ Inkrafttreten
 § 71 Abs. 1, c)
 § 71 Abs. 3
 § 72
-§ 73
-§ 74
+§ 72 Abs. 1
 
 30.06.1999
 21.10.2007
@@ -7227,8 +7281,7 @@ Inkrafttreten
 13.12.2000
 30.06.1999
 21.10.2007
-22.05.2002
-30.06.1999
+21.10.2007
 
 01.01.2001
 01.01.2008
@@ -7238,10 +7291,7 @@ Inkrafttreten
 01.01.2001
 01.01.2001
 01.01.2008
-01.01.2004
-01.01.2001
-
-102
+01.01.2012
 
 Änderung
 totalrevidiert
@@ -7281,6 +7331,7 @@ aufgehoben
 aufgehoben
 eingefügt
 geändert
+geändert
 totalrevidiert
 geändert
 geändert
@@ -7295,14 +7346,24 @@ geändert
 geändert
 geändert
 totalrevidiert
-totalrevidiert
-totalrevidiert
+geändert
 
 GS Fundstelle
--
+GS 2011, 19
+GS 102, 221
+
+103
 
 614.11
 Element
+§ 72 Abs. 1, Tabelle, "0,75
+Promille"
+§ 72 Abs. 1, Tabelle, "1,00
+Promille"
+§ 72 Abs. 1, Tabelle, "1,25
+Promille"
+§ 73
+§ 74
 § 75
 § 76
 § 77
@@ -7319,6 +7380,35 @@ Element
 § 86bis
 
 Beschluss
+21.10.2007
+
+Inkrafttreten
+01.01.2012
+
+Änderung
+umbenannt
+
+GS Fundstelle
+GS 102, 221
+
+21.10.2007
+
+01.01.2012
+
+umbenannt
+
+GS 102, 221
+
+21.10.2007
+
+01.01.2012
+
+umbenannt
+
+GS 102, 221
+
+22.05.2002
+30.06.1999
 30.06.1999
 30.06.1999
 30.06.1999
@@ -7334,7 +7424,8 @@ Beschluss
 22.05.2002
 21.10.2007
 
-Inkrafttreten
+01.01.2004
+01.01.2001
 01.01.2001
 01.01.2001
 01.01.2001
@@ -7349,6 +7440,8 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.01.2008
+
+-
 
 § 86bis Abs. 1
 § 87 Abs. 3
@@ -7377,162 +7470,193 @@ Inkrafttreten
 § 93 Abs. 1, c)
 § 93 Abs. 2
 § 94
+
+21.10.2007
+22.05.2002
+13.12.2000
+22.05.2002
+22.05.2002
+17.03.2010
+30.06.1999
+30.06.1999
+12.06.1994
+12.06.1994
+17.03.2010
+21.10.2007
+22.05.2002
+22.05.2002
+22.05.2002
+30.06.1999
+17.03.2010
+30.06.1999
+30.06.1999
+04.05.2005
+12.06.1994
+17.03.2010
+13.12.2000
+17.03.2010
+30.06.1999
+22.05.2002
+04.05.2005
+
+01.01.2008
+01.01.2004
+01.01.2001
+01.01.2004
+01.01.2004
+01.01.2011
+01.01.2001
+01.01.2001
+01.01.1995
+01.01.1995
+01.01.2011
+01.01.2008
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2001
+01.01.2011
+01.01.2001
+01.01.2001
+01.01.2006
+01.01.1995
+01.01.2011
+01.01.2001
+01.01.2011
+01.01.2001
+01.01.2004
+01.01.2006
+
+totalrevidiert
+totalrevidiert
+totalrevidiert
+aufgehoben
+totalrevidiert
+geändert
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+totalrevidiert
+eingefügt
+eingefügt
+totalrevidiert
+
+104
+
+-
+
+614.11
+Element
 § 95
 
-21.10.2007
-22.05.2002
-13.12.2000
-22.05.2002
-22.05.2002
-17.03.2010
-30.06.1999
-30.06.1999
-12.06.1994
-12.06.1994
-17.03.2010
-21.10.2007
-22.05.2002
-22.05.2002
-22.05.2002
-30.06.1999
-17.03.2010
-30.06.1999
-30.06.1999
-04.05.2005
-12.06.1994
-17.03.2010
-13.12.2000
-17.03.2010
-30.06.1999
-22.05.2002
-04.05.2005
+Beschluss
 21.10.2007
 
+Inkrafttreten
 01.01.2008
-01.01.2004
+
+GS Fundstelle
+-
+
 01.01.2001
 01.01.2004
 01.01.2004
-01.01.2011
-01.01.2001
-01.01.2001
+01.01.2004
 01.01.1995
-01.01.1995
-01.01.2011
+01.01.2001
+01.01.2001
 01.01.2008
-01.01.2004
-01.01.2004
-01.01.2004
 01.01.2001
-01.01.2011
-01.01.2001
-01.01.2001
-01.01.2006
-01.01.1995
-01.01.2011
-01.01.2001
-01.01.2011
-01.01.2001
-01.01.2004
-01.01.2006
-01.01.2008
+
+Änderung
+Sachüberschrift
+geändert
+geändert
+eingefügt
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+geändert
+eingefügt
+totalrevidiert
+geändert
+eingefügt
+geändert
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+totalrevidiert
+geändert
+totalrevidiert
+geändert
+geändert
 
 § 95 Abs. 1
 § 95 Abs. 2bis
 § 95 Abs. 3
 § 96 Abs. 1
 § 97
+§ 97 Abs. 1
 § 98 Abs. 1
 § 98 Abs. 2
 § 98 Abs. 3, a)
 § 98 Abs. 3, c)
 § 98 Abs. 4
-
-30.06.1999
-30.06.1999
-21.10.2007
-30.06.1999
-22.05.2002
-17.03.2010
-30.06.1999
-30.06.1999
-30.06.1999
-30.06.1999
-
-01.01.2001
-01.01.2001
-01.01.2008
-01.01.2001
-01.01.2004
-01.01.2011
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-
-Änderung
-totalrevidiert
-aufgehoben
-totalrevidiert
-geändert
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-Sachüberschrift
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-eingefügt
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-
-GS Fundstelle
--
-
-103
-
-614.11
-Element
 § 98 Abs. 5, b)
 § 98 Abs. 6
 § 99
@@ -7556,7 +7680,17 @@ Element
 § 110
 § 111
 
-Beschluss
+30.06.1999
+30.06.1999
+21.10.2007
+30.06.1999
+22.05.2002
+21.10.2007
+17.03.2010
+30.06.1999
+30.06.1999
+30.06.1999
+30.06.1999
 17.03.2010
 22.05.2002
 30.06.1999
@@ -7580,7 +7714,17 @@ Beschluss
 30.06.1999
 22.05.2002
 
-Inkrafttreten
+01.01.2001
+01.01.2001
+01.01.2008
+01.01.2001
+01.01.2004
+01.01.2012
+01.01.2011
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
 01.01.2011
 01.01.2004
 01.01.2001
@@ -7622,6 +7766,53 @@ Abs. 1
 Abs. 2
 § 115sexies Abs.
 2
+
+30.06.1999
+22.05.2002
+22.05.2002
+22.05.2002
+12.06.1994
+30.06.1999
+30.06.1999
+21.10.2007
+30.06.1999
+30.06.1999
+21.10.2007
+30.06.1999
+
+01.01.2001
+01.01.2008
+01.01.2001
+
+totalrevidiert
+totalrevidiert
+geändert
+
+-
+
+04.05.2005
+
+01.01.2006
+
+geändert
+
+-
+
+04.05.2005
+
+01.01.2006
+
+geändert
+
+-
+
+GS 102, 221
+-
+
+105
+
+614.11
+Element
 § 119 Abs. 2
 § 121 Abs. 3
 § 122
@@ -7634,141 +7825,6 @@ Abs. 2
 § 133 Abs. 3
 § 138 Abs. 1
 § 138 Abs. 2
-
-30.06.1999
-22.05.2002
-22.05.2002
-22.05.2002
-12.06.1994
-30.06.1999
-30.06.1999
-21.10.2007
-30.06.1999
-
-104
-
-GS Fundstelle
--
-
-01.01.2001
-01.01.2004
-01.01.2004
-01.01.2004
-01.01.1995
-01.01.2001
-01.01.2001
-01.01.2008
-01.01.2001
-
-Änderung
-geändert
-eingefügt
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-geändert
-eingefügt
-totalrevidiert
-geändert
-eingefügt
-geändert
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-totalrevidiert
-geändert
-totalrevidiert
-geändert
-geändert
-
-30.06.1999
-21.10.2007
-30.06.1999
-
-01.01.2001
-01.01.2008
-01.01.2001
-
-totalrevidiert
-totalrevidiert
-geändert
-
--
-
-04.05.2005
-
-01.01.2006
-
-geändert
-
--
-
-04.05.2005
-
-01.01.2006
-
-geändert
-
--
-
-12.06.1994
-08.11.2000
-12.06.1994
-12.06.1994
-13.12.2000
-12.06.1994
-12.06.1994
-12.06.1994
-30.06.1999
-12.06.1994
-04.05.2005
-22.05.2002
-
-01.01.1995
-01.08.2001
-01.01.1995
-01.01.1995
-01.01.2001
-01.01.1995
-01.01.1995
-01.01.1995
-01.01.2001
-01.01.1995
-01.01.2006
-01.01.2004
-
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-
--
-
--
-
-614.11
-Element
 § 138 Abs. 3
 § 138 Abs. 4
 § 139 Abs. 2
@@ -7798,6 +7854,18 @@ Titel 2.5.4.
 § 164bis
 
 Beschluss
+12.06.1994
+08.11.2000
+12.06.1994
+12.06.1994
+13.12.2000
+12.06.1994
+12.06.1994
+12.06.1994
+30.06.1999
+12.06.1994
+04.05.2005
+22.05.2002
 22.05.2002
 30.06.1999
 22.05.2002
@@ -7827,6 +7895,18 @@ Beschluss
 21.10.2007
 
 Inkrafttreten
+01.01.1995
+01.08.2001
+01.01.1995
+01.01.1995
+01.01.2001
+01.01.1995
+01.01.1995
+01.01.1995
+01.01.2001
+01.01.1995
+01.01.2006
+01.01.2004
 01.01.2004
 01.01.2001
 01.01.2004
@@ -7890,6 +7970,75 @@ Inkrafttreten
 
 § 170bis
 § 171 Abs. 1
+
+22.05.2002
+22.05.2002
+
+01.01.2004
+01.01.2004
+
+106
+
+Änderung
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+totalrevidiert
+eingefügt
+Sachüberschrift
+geändert
+eingefügt
+geändert
+
+GS Fundstelle
+-
+
+614.11
+Element
 § 171 Abs. 3
 § 172 Abs. 2bis
 § 172bis
@@ -7903,102 +8052,6 @@ Inkrafttreten
 § 179 Abs. 4
 § 179bis
 § 181 Abs. 1
-
-22.05.2002
-22.05.2002
-30.06.1999
-17.03.2010
-17.03.2010
-13.12.2000
-30.06.1999
-30.06.1999
-30.06.1999
-21.10.2007
-30.06.1999
-30.06.1999
-21.10.2007
-30.06.1999
-30.06.1999
-
-01.01.2004
-01.01.2004
-01.01.2001
-01.01.2011
-01.01.2011
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2001
-01.01.2008
-01.01.2001
-01.01.2001
-01.01.2008
-01.01.2001
-01.01.2001
-
-Änderung
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-eingefügt
-aufgehoben
-aufgehoben
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-geändert
-totalrevidiert
-eingefügt
-Sachüberschrift
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-geändert
-
-GS Fundstelle
--
-
-105
-
-614.11
-Element
 § 181 Abs. 4
 § 182 Abs. 1
 § 182 Abs. 3
@@ -8028,6 +8081,19 @@ Element
 § 193
 
 Beschluss
+30.06.1999
+17.03.2010
+17.03.2010
+13.12.2000
+30.06.1999
+30.06.1999
+30.06.1999
+21.10.2007
+30.06.1999
+30.06.1999
+21.10.2007
+30.06.1999
+30.06.1999
 17.03.2010
 30.06.1999
 17.03.2010
@@ -8057,6 +8123,19 @@ Beschluss
 17.03.2010
 
 Inkrafttreten
+01.01.2001
+01.01.2011
+01.01.2011
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2001
+01.01.2008
+01.01.2001
+01.01.2001
+01.01.2008
+01.01.2001
+01.01.2001
 01.01.2011
 01.01.2001
 01.01.2011
@@ -8098,8 +8177,6 @@ Inkrafttreten
 § 200 Abs. 3
 § 201 Abs. 1
 § 201 Abs. 2
-§ 201 Abs. 3
-§ 202
 
 30.06.1999
 17.03.2010
@@ -8114,8 +8191,6 @@ Inkrafttreten
 17.03.2010
 21.10.2007
 22.05.2002
-17.03.2010
-30.06.1999
 
 01.01.2001
 01.01.2011
@@ -8130,6 +8205,78 @@ Inkrafttreten
 01.01.2011
 01.01.2008
 01.01.2004
+
+Änderung
+geändert
+eingefügt
+eingefügt
+geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+eingefügt
+aufgehoben
+totalrevidiert
+geändert
+geändert
+aufgehoben
+geändert
+totalrevidiert
+geändert
+eingefügt
+geändert
+eingefügt
+
+GS Fundstelle
+-
+
+107
+
+614.11
+Element
+§ 201 Abs. 3
+§ 202
+
+Beschluss
+17.03.2010
+30.06.1999
+
+Inkrafttreten
 01.01.2011
 01.01.2001
 
@@ -8142,89 +8289,6 @@ Inkrafttreten
 § 207 Abs. 1, d)
 § 207 Abs. 1, e)
 § 207 Abs. 1, f)
-
-22.05.2002
-10.03.2010
-21.10.2007
-30.06.1999
-16.05.2006
-28.06.2006
-04.05.2005
-12.06.1994
-27.09.1998
-
-01.01.2004
-01.01.2011
-01.01.2008
-01.01.2001
-01.01.2007
-01.01.2007
-01.01.2006
-01.01.1995
-01.01.1999
-
-106
-
-Änderung
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-geändert
-eingefügt
-aufgehoben
-totalrevidiert
-geändert
-geändert
-aufgehoben
-geändert
-totalrevidiert
-geändert
-eingefügt
-geändert
-eingefügt
-eingefügt
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-
-GS Fundstelle
--
-
-614.11
-Element
 § 207 Abs. 1, g)
 § 207 Abs. 2
 § 209 Abs. 1
@@ -8266,12 +8330,16 @@ Element
 § 256bis
 § 258 Abs. 2
 Titel 6.
-Titel 7.
-Titel 8.
-Titel 9.
-§ 286
 
-Beschluss
+22.05.2002
+10.03.2010
+21.10.2007
+30.06.1999
+16.05.2006
+28.06.2006
+04.05.2005
+12.06.1994
+27.09.1998
 29.11.2009
 12.06.1994
 04.05.2005
@@ -8313,100 +8381,138 @@ Beschluss
 12.06.1994
 17.03.2010
 12.06.1994
+
+01.01.2004
+01.01.2011
+01.01.2008
+01.01.2001
+01.01.2007
+01.01.2007
+01.01.2006
+01.01.1995
+01.01.1999
+01.01.2011
+01.01.1995
+01.01.2006
+01.01.1995
+01.01.2007
+01.01.2008
+01.01.2011
+01.01.2011
+01.01.1995
+01.01.2011
+01.01.2011
+01.01.2007
+01.01.2011
+01.01.2006
+01.01.2001
+01.01.2011
+01.01.2007
+01.01.2001
+01.01.2006
+01.01.2007
+01.01.2011
+01.01.2006
+01.01.2006
+01.01.1995
+01.01.2001
+01.01.1996
+01.01.1996
+01.01.2008
+01.01.2001
+01.01.2011
+01.01.2008
+01.01.2008
+01.01.2001
+01.01.2001
+01.01.1995
+01.01.2006
+01.01.2001
+01.01.2008
+01.01.1995
+01.01.2011
+01.01.1995
+
+108
+
+Änderung
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+totalrevidiert
+totalrevidiert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+eingefügt
+geändert
+eingefügt
+
+GS Fundstelle
+-
+
+614.11
+Element
+Titel 7.
+Titel 8.
+Titel 9.
+§ 286
+
+Beschluss
 30.06.1999
 22.05.2002
 04.05.2005
 17.03.2010
 
 Inkrafttreten
-01.01.2011
-01.01.1995
-01.01.2006
-01.01.1995
-01.01.2007
-01.01.2008
-01.01.2011
-01.01.2011
-01.01.1995
-01.01.2011
-01.01.2011
-01.01.2007
-01.01.2011
-01.01.2006
-01.01.2001
-01.01.2011
-01.01.2007
-01.01.2001
-01.01.2006
-01.01.2007
-01.01.2011
-01.01.2006
-01.01.2006
-01.01.1995
-01.01.2001
-01.01.1996
-01.01.1996
-01.01.2008
-01.01.2001
-01.01.2011
-01.01.2008
-01.01.2008
-01.01.2001
-01.01.2001
-01.01.1995
-01.01.2006
-01.01.2001
-01.01.2008
-01.01.1995
-01.01.2011
-01.01.1995
 01.01.2001
 01.01.2004
 01.01.2006
 01.01.2011
 
 Änderung
-eingefügt
-aufgehoben
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-geändert
-aufgehoben
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
-eingefügt
-geändert
-eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -8415,4 +8521,4 @@ eingefügt
 GS Fundstelle
 -
 
-107
+109
