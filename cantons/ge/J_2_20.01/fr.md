@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 2 20.01"
 title: "Règlement d'exécution de la loi en matière de chômage"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/172141/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/172142/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31112"
 format: "pdf"
 ---
@@ -19,18 +19,17 @@ Tableau historique
 du 23 janvier 2008
 (Entrée en vigueur : 1 er février 2008)
 
-Le CONSEIL D’ETAT de la République et canton de Genève
+Le CONSEIL D’ÉTAT de la République et canton de Genève
 arrête :
 
 Titre I Dispositions générales et organisation
 Art. 1 But
 Le présent règlement a pour but de :
-a) désigner les organes chargés de l'exécution de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité, du 25 juin 1982 (ci-après : loi fédérale),
-ainsi que de la loi en matière de chômage, du 11 novembre 1983 (ci-après : loi cantonale), conformément aux articles 3 et 55 de la loi cantonale;
-b) préciser les tâches et les compétences de la caisse cantonale genevoise de chômage instituée par l'article 52 de la loi cantonale;
-c) définir les autres dispositions d'exécution de la loi cantonale, notamment en matière de prestations complémentaires cantonales de chômage.
+a) désigner les organes chargés de l'exécution de la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité, du 25 juin 1982 (ci-après : la loi
+fédérale), ainsi que de la loi en matière de chômage, du 11 novembre 1983 (ci-après : la loi cantonale), conformément aux articles 3 et 55 de la loi cantonale;
+b) définir les autres dispositions d'exécution de la loi cantonale, notamment en matière de prestations complémentaires cantonales de chômage. (5)
 Art. 2 Département compétent
-Le département de la solidarité et de l'emploi (ci-après : le département) est le département compétent chargé de l'application de la loi cantonale et du présent règlement.
+Le département de la solidarité et de l'emploi (ci-après : département) est le département compétent chargé de l'application de la loi cantonale et du présent règlement.
 Art. 3 Autorité cantonale compétente et office régional de placement
 1 L'office cantonal de l'emploi (ci-après : l'office) est l'autorité cantonale compétente au sens de la loi fédérale et de la loi cantonale. Il est désigné en qualité d'office régional de
 placement au sens de l'article 85b de la loi fédérale.
@@ -42,23 +41,17 @@ alinéa 2, de la loi fédérale.
 Art. 5 Commission tripartite
 Le conseil de surveillance du marché de l'emploi, institué par la loi sur le service de l'emploi et la location de services, du 18 septembre 1992, est désigné en qualité de commission
 tripartite au sens de l'article 85d de la loi fédérale.
-Art. 6 Caisse cantonale genevoise de chômage
-1 L'Etat de Genève, soit pour lui le département, gère en sa qualité de fondateur la caisse publique de chômage, dénommée caisse cantonale genevoise de chômage (ci-après : caisse
-cantonale) au sens des articles 77 et 79 de la loi fédérale.
-2 La caisse cantonale constitue administrativement l'un des services de l'office.
-3 L'Etat de Genève assume la responsabilité de la caisse cantonale envers la Confédération au sens de l'article 82 de la loi fédérale.
-Art. 7 Compétences
-La caisse cantonale :
-a) verse les indemnités de chômage prévues par la loi fédérale;
-b) est seule compétente dans le canton pour verser les indemnités en cas d'insolvabilité au sens de l'article 53 de la loi fédérale.
+Art. 6 (5) Caisse cantonale genevoise de chômage
+L'organisation et les compétences de la caisse cantonale genevoise de chômage sont régies par le règlement relatif à la caisse cantonale genevoise de chômage, du 27 juillet 2011.
+Art. 7 (5)
 
 Titre II Placement et autres mesures
 Art. 8 Programme d'emploi et de formation
 Les stages effectués en entreprises privées ou en entreprises d'entraînement, ainsi que les programmes d'emploi temporaire fédéraux, collectifs ou individuels, sont considérés comme
 activité professionnelle, au sens de l'article 6E, alinéa 2, de la loi cantonale.
 Art. 9 Délai de traitement des offres d'emploi
-Dans les deux jours ouvrés suivant la réception de l'offre, le service compétent en donne quittance à l'entreprise et détermine avec cette dernière les modalités précises de transmission
-des dossiers de candidature à lui présenter.
+Dans les 2 jours ouvrés suivant la réception de l'offre, le service compétent en donne quittance à l'entreprise et détermine avec cette dernière les modalités précises de transmission des
+dossiers de candidature à lui présenter.
 
 Titre III Dispositions d'exécution en matière de prestations complémentaires cantonales de chômage
 Chapitre I Prestations en cas d'incapacité passagère, totale ou partielle de travail
@@ -92,12 +85,12 @@ une pièce d'identité ainsi qu'une attestation de domicile.
 4 Les demandes tardives ou incomplètes entraînent la suspension du versement des prestations. Toutefois, lorsque, dans les trois mois suivant la décision de suspension, l'assuré peut
 apporter la preuve qu'il a été empêché d'agir en temps utile pour une cause indépendante de sa volonté, le versement des prestations intervient rétroactivement.
 5 Si la demande ou d'autres documents sont adressés par erreur à une autorité ou caisse incompétente, ces dernières sont tenues de les transmettre à l'autorité ou à la caisse
-
 compétente, sans préjudice des droits de l'assuré.
 Art. 15 Médecins-conseils et visiteur
 L'autorité compétente dispose de la collaboration des médecins-conseils de l'office, ainsi que d'un visiteur de malades.
 Art. 16 Examen médical
 1 L'autorité compétente peut ordonner un examen médical du requérant par un médecin-conseil. Dans la règle, un examen est ordonné après trois mois de versement de prestations
+
 cantonales.
 2 Dans les deux jours qui suivent l'examen médical, le médecin-conseil rend ses conclusions sur la capacité de travail ou avise le cas échéant l'autorité compétente du défaut de
 l'assuré.
@@ -174,12 +167,12 @@ aucune autre mesure cantonale prévue au titre de ladite loi.
 
 Chapitre III Programme cantonal d'emploi et de formation
 Art. 32 Prolongation
-
 La poursuite du programme initié pendant l'indemnisation fédérale s'effectue sur la base du contrat de travail de droit privé établi aux conditions des articles 39 et suivants de la loi
 cantonale.
 Art. 33 Cumul des suspensions
 Les jours de suspension du droit à l'indemnité visés à l'article 44, lettre c, de la loi cantonale sont comptés de manière cumulative.
 Art. 34 Durée et fin du contrat de travail
+
 1 La durée du contrat de travail est équivalente à celle du programme cantonal d'emploi et de formation telle que définie à l'article 45 de la loi cantonale.
 2 La résiliation pour justes motifs, en vertu de l'article 337 du code des obligations, est réservée.
 3 L'office libère de ses obligations découlant du contrat de travail, dans les meilleurs délais, le chômeur qui a retrouvé un emploi fixe.
@@ -254,12 +247,12 @@ alinéa 1, de la loi fédérale.
 2 L'allocation de naissance ou d'accueil prévue par la loi sur les allocations familiales, du 1 er mars 1996, est versée par la caisse d'allocations familiales pour personnes sans activité
 (CAFNA) aux chômeurs visés par l'alinéa 1.(1)
 3 Sur demande des intéressés et sur présentation de la carte de contrôle cantonale établie par l'office, la caisse d'allocations familiales pour personnes sans activité (CAFNA) verse les
-
 allocations aux conditions prévues par la législation cantonale aux chômeurs qui ne satisfont pas, ou plus, aux conditions de la loi fédérale.(1)
 
 Titre V Dispositions finales et transitoires
 Art. 49 Clause abrogatoire
 Le règlement d'exécution de la loi en matière de chômage, du 3 décembre 1984, est abrogé.
+
 Art. 50 Approbation du Conseil fédéral
 Les dispositions d'application de la loi fédérale contenues dans le présent règlement sont soumises à l'approbation du Conseil fédéral.
 Art. 51 Entrée en vigueur
@@ -285,14 +278,17 @@ Entrée en vigueur
 08.12.2008
 04.02.2009
 24.11.2010
+27.07.2011
 
 01.01.2009
 01.01.2009
 12.02.2009
 01.01.2011
+01.01.2012
 
 Modifications :
 1. n.t. : 48/2, 48/3
 2. n.t. : 11/2
 3. n. : 44A
 4. n.t. : 43/1
+5. n.t. : 6; a. : 1/b (d. : 1/c >> 1/b), 7
