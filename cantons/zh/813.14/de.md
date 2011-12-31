@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "813.14"
 title: "Gesetz über die ärztlichen Zusatzhonorare"
 lang: "de"
-version: "2008-01-01"
-source: "https://zh.odat.ch/cc/813.14-059.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/813.14-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23519"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -62,7 +62,7 @@ beschliesst:
 
 ###### § 4 b. Erträge aus Transplantationen
 
-Der Regierungsrat kann den Spitälern bewilligen, bis zu 10% der Erträge aus Transplantationen, die auf Grund vertraglicher Vereinbarungen von den Versicherern mit Fallpauschalen ohne Honoraranteil vergütet werden, in die Pools der an der Transplantation beteiligten Kliniken einzulegen.
+Der Regierungsrat kann den Spitälern bewilligen, bis zu 10% der Erträge aus Transplantationen, die aufgrund vertraglicher Vereinbarungen von den Versicherern mit Fallpauschalen ohne Honoraranteil vergütet werden, in die Pools der an der Transplantation beteiligten Kliniken einzulegen.
 
 ###### § 5 c. Honorarpools der Kliniken und Institute
 
@@ -108,13 +108,15 @@ Verbleibt dem Pool einer Klinik oder eines Instituts am Ende des Rechnungsjahres
 
 <sup>2</sup> Für honorarberechtigte Oberärztinnen und Oberärzte kann der Regierungsrat eine obere Begrenzung festlegen.
 
-# B. Staatsbeitragsberechtigte Spitäler
+# B. Subventionsberechtigte Spitäler[^4]
 
-###### § 11 Kürzung des Staatsbeitrags
+###### § 11[^4] Kürzung der Subventionen
 
-<sup>1</sup> Weist ein staatsbeitragsberechtigtes Spital weniger als die gemäss § 3 Abs. 1 vorgesehenen Beträge der Betriebsrechnung zu, wird der Staatsbeitrag im Umfang dieses Minderbetrags gekürzt. Eine analoge Kürzung erfolgt, wenn der Kreis der Berechtigten, die Bedingungen und Beschränkungen für die Bewilligungserteilung sowie die Einkommensbegrenzungen nach diesem Gesetz und seinen Ausführungsbestimmungen nicht eingehalten werden.
+<sup>1</sup> Weist ein Spital, das nach § 11 Abs. 1 lit. a des Spitalplanungs- und -finanzierungsgesetzes vom 2. Mai 2011[^5] Subventionen bezieht, weniger als die gemäss § 3 Abs. 1 vorgesehenen Beträge der Betriebsrechnung zu, wird die Subvention im Umfang dieses Minderbetrags gekürzt.
 
-<sup>2</sup> Die staatsbeitragsberechtigten Spitäler weisen die Bruttohonorarerträge aus Behandlungen gemäss § 1 lit. a, die Bruttoerträge aus Behandlungen nach § 1 lit. b und die Abgaben zu Gunsten der Betriebsrechnung buchhalterisch aus.
+<sup>2</sup> Eine analoge Kürzung erfolgt, wenn das Spital den Kreis der Honorarberechtigten, die Bedingungen und Beschränkungen für die Bewilligungserteilung oder die Begrenzungen nach §§ 8 und 13 dieses Gesetzes und der Ausführungsbestimmungen nicht beachtet.
+
+<sup>3</sup> Die subventionsbeziehenden Spitäler weisen die Bruttohonorarerträge aus den Behandlungen gemäss § 1 lit. a, die Bruttoerträge aus Behandlungen nach § 1 lit. b und die Abgaben zugunsten der Betriebsrechnung buchhalterisch aus.
 
 # C. Schlussbestimmungen
 
@@ -138,10 +140,12 @@ Der Regierungsrat kann Ausführungsbestimmungen erlassen. Bisherige Einkommensbe
 
 Das
 
-Gesundheitsgesetz vom 4. November 1962[^4] wird wie folgt geändert: . . .[^5]
+Gesundheitsgesetz vom 4. November 1962[^6] wird wie folgt geändert: . . .[^7]
 
 [^1]: OS 62, 469. Inkrafttreten: 1. Januar 2008.
 [^2]: ABl 2004, 871.
 [^3]: LS 175.2.
-[^4]: LS 810.1.
-[^5]: Text siehe OS 62, 469.
+[^4]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
+[^5]: LS 813.20.
+[^6]: LS 810.1.
+[^7]: Text siehe OS 62, 469.
