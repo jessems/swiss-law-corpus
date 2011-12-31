@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "810.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/810.1-071.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/810.1-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22315"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -213,7 +213,15 @@ Die Direktion beaufsichtigt Personen, die Tätigkeiten nach § 3 ausüben.
 
 <sup>2</sup> Für die Begutachtung werden kostendeckende Gebühren erhoben und den Parteien in dem Umfang auferlegt, als das Ergebnis der Begutachtung zu ihren Ungunsten ausfällt. Bei vorzeitigem Abbruch des Verfahrens durch eine Partei werden die Kosten in der Regel derjenigen Partei auferlegt, welche den Abbruch veranlasst hat.
 
-###### § 21 Aus- und Weiterbildung
+###### § 20a[^4] Schulen für nichtärztliches Gesundheitspersonal
+
+<sup>1</sup> An Schulen, die nichtärztliches Gesundheitspersonal ausbilden, können Staatsbeiträge nach Massgabe des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 14. Januar 2008[^5] ausgerichtet werden. Sie können von der für das Bildungswesen zuständigen Direktion des Regierungsrates mit zusätzlichen Subventionen unterstützt werden, sofern sie eine ausreichende Ausbildung gewährleisten und einem Bedürfnis des Kantons dienen.
+
+<sup>2</sup> Zusätzliche Subventionen können unter den gleichen Voraussetzungen auch an Schulen ausgerichtet werden, die eine Vorschulung für einen Fachberuf dieser Art anbieten.
+
+<sup>3</sup> Der Regierungsrat kann die Voraussetzungen zur Gewährung zusätzlicher Subventionen konkretisieren und entscheidet über deren Art und Höhe. Sie werden unter der Bedingung gewährt, dass die Schulen den zürcherischen Spitälern und Pflegeheimen in angemessenem Umfang Personal zur Verfügung stellen.
+
+###### § 21 Praktische Aus- und Weiterbildung
 
 Der Kanton kann, soweit notwendig, den praktischen Teil der Grundausbildung sowie die Weiterbildung in Berufen des Gesundheitswesens in eigenen Einrichtungen fördern oder Dritte damit beauftragen.
 
@@ -235,13 +243,19 @@ Die Direktion sorgt für die regelmässige Information der Bevölkerung über de
 
 ###### § 25 Medizinalberufe nach Bundesrecht
 
-<sup>1</sup> Die Bewilligung der selbstständigen Ausübung von universitären Medizinalberufen gemäss Art. 2 des Bundesgesetzes über die universitären Medizinalberufe vom 23. Juni 2006[^4] richtet sich nach Bundesrecht.
+<sup>1</sup> Die Bewilligung der selbstständigen Ausübung von universitären Medizinalberufen gemäss Art. 2 des Bundesgesetzes über die universitären Medizinalberufe vom 23. Juni 2006[^6] richtet sich nach Bundesrecht.
 
 <sup>2</sup> Ohne Bewilligung zur selbstständigen Berufsausübung berechtigt sind die Professorinnen und Professoren der Universität Zürich mit einem Lehrauftrag für klinische Fächer im Rahmen ihrer Anstellung.
 
 <sup>3</sup> Die allgemeinen Bestimmungen des 2. Teils (§§ 3–24) dieses Gesetzes gelten auch für die Medizinalberufe nach Bundesrecht, sofern das Bundesrecht nichts Abweichendes regelt.
 
 <sup>4</sup> Für die Tierärztinnen und Tierärzte gelten § 15 Abs. 1, 2, 3 lit. a und 4 sowie die §§ 20–22 nicht. Wo die allgemeinen Bestimmungen gelten, werden sie sinngemäss angewendet.
+
+###### § 25a[^4][^7] Privatapotheken
+
+\*
+
+Zur Führung einer ärztlichen Privatapotheke ist eine Bewilligung der Direktion erforderlich. Die Bewilligung wird praxisberechtigten Ärztinnen und Ärzten sowie ambulanten gemeinnützigen Instituten erteilt. Die Inhaberinnen und Inhaber von ärztlichen Privatapotheken dürfen Arzneimittel nur an Patientinnen und Patienten abgeben, die bei ihnen in Behandlung stehen. Die Abgabe hat unter ärztlicher Aufsicht und Verantwortung zu erfolgen.
 
 ###### § 26 Drogistinnen und Drogisten
 
@@ -251,7 +265,7 @@ Die Bewilligung zur selbstständigen Tätigkeit als Drogistin oder Drogist setzt
 
 <sup>1</sup> Die Bewilligung zur selbstständigen nichtärztlichen psychotherapeutischen Tätigkeit setzt in fachlicher Hinsicht voraus, dass sich die Gesuchstellerin oder der Gesuchsteller ausweist über:
 
-- a. ein abgeschlossenes Psychologiestudium einschliesslich Psychopathologie an einer eidgenössisch anerkannten Hochschule oder einer von der Direktion als gleichwertig eingestuften ausländischen Hochschule,
+- a. ein abgeschlossenes Psychologiestudium einschliesslich Psychopathologie an einer eidgenössisch anerkannten Hochschule oder einer von der Direktion als gleichwertig eingestuften ausländischen Hochschule, \*Das Verwaltungsgericht hat eine Beschwerde gegen die Inkraftsetzung dieser Bestimmung abgewiesen und das Inkrafttreten neu auf 1. Mai 2012 festgelegt ( VB.2011.00722 vom 17. Januar 2012). Das Bundesgericht hat der dagegen erhobenen Beschwerde keine aufschiebende Wirkung zuerkannt.
 - b. eine integrale Spezialausbildung in mindestens einer anerkannten, bei der Behandlung von psychischen und psychosomatischen Krankheiten und Störungen bewährten Psychotherapiemethode, umfassend Theorie, Selbsterfahrung und Supervision, und
 - c. eine mindestens zweijährige klinische psychotherapeutische Tätigkeit in unselbstständiger Stellung an einer anerkannten Institution unter psychiatrischer oder psychotherapeutischer Leitung oder in einer anerkannten psychotherapeutischen Fachpraxis.
 
@@ -282,7 +296,7 @@ Selbsterfahrung, Supervision und klinische Tätigkeit müssen bei Fachpersonen a
 - b. ausländisches Diplom in Geburtshilfe, das vom Schweizerischen Roten Kreuz im Auftrag dieser Konferenz anerkannt worden ist,
 - c. eidgenössisches oder eidgenössisch anerkanntes ausländisches Diplom in Geburtshilfe.
 
-<sup>2</sup> Die Gesuchstellerin hat zudem die praktische Tätigkeit nachzuweisen, die gemäss Bundesgesetz über die Krankenversicherung (KVG) erforderlich ist, um Leistungen zu Lasten der obligatorischen Krankenpflegeversicherung erbringen zu können.
+<sup>2</sup> Die Gesuchstellerin hat zudem die praktische Tätigkeit nachzuweisen, die gemäss Bundesgesetz über die Krankenversicherung (KVG) erforderlich ist, um Leistungen zulasten der obligatorischen Krankenpflegeversicherung erbringen zu können.
 
 ###### § 31 Zahnprothetikerinnen und -prothetiker – a. Fachliche Anforderungen
 
@@ -316,14 +330,14 @@ Die Voraussetzungen für die Bewilligung zur Ausübung der weiteren nach § 3 be
 <sup>2</sup> Bewilligungen werden nur für folgende Institutionen erteilt:
 
 - a. Spitäler,
-- b. Altersheime, Alters- und Pflegeheime sowie Pflegeheime, einschliesslich Pflegezentren, Pflegewohnungen, Sterbehospize und andere stationäre Pflegeeinrichtungen im Sinne des KVG[^5],
+- b. Altersheime, Alters- und Pflegeheime sowie Pflegeheime, einschliesslich Pflegezentren, Pflegewohnungen, Sterbehospize und andere stationäre Pflegeeinrichtungen im Sinne des KVG[^8],
 - c. Institutionen der spitalexternen Kranken- und Gesundheitspflege (Spitex),
 - d. Polikliniken,
 - e. ambulante ärztliche Institutionen,
 - f. Krankentransport- und Rettungsunternehmen,
 - g. Detail- und Versandhandelsbetriebe für Arzneimittel,
 - h. tierärztliche Gesundheitsdienste,
-- i. Institutionen, die nach dem Bundesgesetz über die Krankenversicherung[^5] oder nach dem Bundesgesetz über Arzneimittel und Medizinprodukte[^6] bewilligungspflichtig sind.
+- i. Institutionen, die nach dem Bundesgesetz über die Krankenversicherung[^8] oder nach dem Bundesgesetz über Arzneimittel und Medizinprodukte[^9] bewilligungspflichtig sind.
 
 <sup>3</sup> Der Regierungsrat kann Bestimmungen über die Höchstzahl von Mitarbeiterinnen und Mitarbeitern erlassen, die von ambulanten ärztlichen Institutionen beschäftigt werden dürfen.
 
@@ -350,35 +364,21 @@ Die Voraussetzungen für die Bewilligung zur Ausübung der weiteren nach § 3 be
 
 <sup>1</sup> Die Institutionen des Gesundheitswesens leisten in dringenden Fällen Beistand. Bei Katastrophen oder anderen aussergewöhnlichen Ereignissen können sie zur Einsatzleistung nach § 23 verpflichtet werden.
 
-<sup>2</sup> Spitäler mit kantonalem Leistungsauftrag nehmen Personen auf, die einer stationären Behandlung oder Betreuung bedürfen.
+<sup>2</sup> Spitäler oder Geburtshäuser mit kantonalem Leistungsauftrag nehmen Personen auf, die einer stationären Behandlung bedürfen. Die Direktion kann ihnen nach Voranzeige Patientinnen und Patienten zuweisen, die andernorts nicht untergebracht werden können oder deren Zustand eine Verlegung als geboten erscheinen lässt.[^10]
 
 <sup>3</sup> Über die Pflichtleistungen nach Massgabe der Sozialversicherungsgesetzgebung des Bundes hinaus besteht kein Recht auf Inanspruchnahme von medizinischen Leistungen. Bei Nichtpflichtleistungen gilt die Beistandspflicht der Institutionen solange und im Umfang, als es nach den Umständen zumutbar ist. Der Regierungsrat kann in einer Verordnung den kantonalen Spitälern die Vornahme von solchen Nichtpflichtleistungen untersagen, deren Kosten die durchschnittlichen Untersuchungs-, Diagnose-, Therapie- und Pflegekosten in einem für das Gemeinwesen untragbaren Ausmass übersteigen. Die Spitäler der hochspezialisierten Versorgung und die Universität werden angehört.
 
 ###### § 39 Patientendokumentation
 
-In den Institutionen des Gesundheitswesens werden Patientendokumentationen gemäss § 13 geführt. Für Institutionen im Geltungsbereich des Patientinnen- und Patientengesetzes[^7] gelten die entsprechenden Vorschriften jenes Gesetzes.
+In den Institutionen des Gesundheitswesens werden Patientendokumentationen gemäss § 13 geführt. Für Institutionen im Geltungsbereich des Patientinnen- und Patientengesetzes[^11] gelten die entsprechenden Vorschriften jenes Gesetzes.
 
 ###### § 40 Weitere Verpflichtungen
 
 Von den allgemeinen Bestimmungen über die Berufe im Gesundheitswesen werden die §§ 12, 15 und 16 sinngemäss angewendet.
 
-## 2. Abschnitt: Spitalplanung[^8]
+## 2. Abschnitt: Spitalplanung[^12]
 
-###### § 41[^8] Spitallisten
-
-<sup>1</sup> Der Regierungsrat erstellt eine bedarfsgerechte Planung, die als Grundlage für die von ihm zu erlassenden Spitallisten gemäss dem Bundesgesetz über die Krankenversicherung[^5] dient. Die Planung umfasst die Bereiche Untersuchung, Behandlung und Pflege von Kranken einschliesslich medizinischer Prävention, Rehabilitation und eine auch Sterbebegleitung umfassende Palliation.
-
-<sup>2</sup> Die Direktion kann die Leistungsaufträge der Spitallisten in Vereinbarungen mit den Leistungserbringern spezifizieren und quantifizieren. Kommt keine Einigung zustande, setzt die Direktion die Detaillierung der Leistungsaufträge in einer anfechtbaren Verfügung fest.
-
-<sup>3</sup> Hält sich eine Institution nicht an die Leistungsaufträge, kann die Direktion allfällige Staatsbeiträge kürzen.
-
-###### § 42[^8] Datenerhebung
-
-Die Direktion kann bei Institutionen der Spitallisten Daten erheben und Unterlagen einsehen, soweit dies für den Vollzug der Gesetzgebung erforderlich ist.
-
-###### § 43 Organisatorische Vorschriften
-
-Die Direktion kann Vorschriften über Rechnungslegung, Leistungserfassung sowie betreffend Dokumentation von Massnahmen zur Qualitätssicherung erlassen.
+§§ 41–43.[^13]
 
 ## 3. Abschnitt: Krankentransport- und Rettungswesen
 
@@ -433,7 +433,9 @@ Der Regierungsrat erlässt die Vorschriften zum Vollzug der Bundesgesetzgebung �
 
 <sup>6</sup> Die Abgabe von Alkohol an Personen unter 16 Jahren oder von gebrannten Wassern an Personen unter 18 Jahren ist auch dann verboten, wenn sie kostenlos erfolgt. Vom Verbot ausgenommen ist die Abgabe durch Inhaber der elterlichen Sorge.
 
-<sup>7</sup> Der Kanton sorgt zusammen mit den Gemeinden für ein Netz von Suchtpräventionsstellen. Er unterstützt Therapieangebote sowie Massnahmen Dritter zur Prävention, Therapie und Schadensminderung.
+<sup>7</sup> Kanton und Gemeinden können die Einhaltung der Abs. 5 und 6 kontrollieren, indem sie Personen, die das erforderliche Mindestalter noch nicht erreicht haben, mit dem Abschluss von Scheingeschäften betrauen.[^14]
+
+<sup>8</sup> Der Kanton sorgt zusammen mit den Gemeinden für ein Netz von Suchtpräventionsstellen. Er unterstützt Therapieangebote sowie Massnahmen Dritter zur Prävention, Therapie und Schadensminderung.
 
 ###### § 49 Anleitung in Schulen
 
@@ -575,9 +577,9 @@ Tabakautomaten, die der Regelung von § 48 Abs. 5 widersprechen, sind spätesten
 
 ## 4. Abschnitt: Aufhebung bisherigen Rechts und Übergangsrecht
 
-###### § 64[^8] Aufhebung
+###### § 64[^10] Aufhebung
 
-Die Bestimmungen des Gesetzes über das Gesundheitswesen vom 4. November 1962 werden mit Ausnahme der §§ 17, 39, 40, 40 a, 59 sowie 83 lit. a und b aufgehoben.
+Das Gesetz über das Gesundheitswesen vom 4. November 1962 wird aufgehoben.
 
 ###### § 65 Komplementärmedizin
 
@@ -585,7 +587,7 @@ Bis zur Schaffung eidgenössisch anerkannter Diplome der Komplementärmedizin ka
 
 ###### § 66 Medizinalberufe nach Bundesrecht – a. Im Allgemeinen
 
-Bis zum Inkrafttreten des Bundesgesetzes über die universitären Medizinalberufe (MedBG)[^4] gelten an Stelle von § 25 dieses Gesetzes die nachstehenden Zulassungsregeln.
+Bis zum Inkrafttreten des Bundesgesetzes über die universitären Medizinalberufe (MedBG)[^6] gelten an Stelle von § 25 dieses Gesetzes die nachstehenden Zulassungsregeln.
 
 ###### § 67 b. Ärztinnen und Ärzte
 
@@ -628,79 +630,20 @@ Die Bewilligung zur selbstständigen Tätigkeit als Apothekerin oder Apotheker s
 Die Bewilligung zur selbstständigen chiropraktorischen Tätigkeit setzt in fachlicher Hinsicht voraus, dass die Gesuchstellerin oder der Gesuchsteller:
 
 - 1. über ein von der Schweizerischen Gesundheitsdirektorenkonferenz ausgestelltes oder ein von ihr anerkanntes ausländisches Diplom verfügt und
-- 2. die Weiterbildung nachweist, die gemäss Bundesgesetz über die Krankenversicherung[^5] erforderlich ist, um Leistungen zu Lasten der obligatorischen Krankenpflegeversicherung erbringen zu können.
-
-## Anhang
-
-# Gesetz über das Gesundheitswesen (Gesundheitsgesetz)
-
-(vom 4. November 1962); Weitergeltung gemäss § 64 GesG
-
-###### § 17 Privatapotheken
-
-Die Ärzte ausserhalb der Städte Zürich und Winterthur sind berechtigt, mit Bewilligung der Direktion des Gesundheitswesens eine Privatapotheke zu führen.
-
-###### § 39[^7] Aufgaben von Kanton und Gemeinden
-
-<sup>1</sup> Der Kanton errichtet und betreibt Spitäler, deren Einzugsgebiet sich über den ganzen Kanton oder grosse Teile davon erstreckt (überregionale Spitäler).
-
-<sup>2</sup> Die Errichtung und der Betrieb anderer Spitäler ist Sache der Gemeinde.
-
-<sup>3</sup> Die Wohngemeinde des Versicherten trägt den vom Bundesrecht vorgeschriebenen Anteil der öffentlichen Hand an der Finanzierung der stationären Spitalbehandlung von obligatorisch Krankenversicherten mit Wohnsitz im Kanton Zürich in den Halbprivat- und Privatabteilungen der Spitäler.
-
-<sup>4</sup> Der Regierungsrat kann für die Umsetzung der bedarfsgerechten Planung der Spitalversorgung nach Massgabe der Bestimmungen über die Krankenversicherung einzelne Gemeinden zur Zusammenarbeit verpflichten.
-
-<sup>5</sup> Der Regierungsrat legt den nach der Bundesgesetzgebung über die Krankenversicherung für alle Kantonseinwohner geltenden Anteil der öffentlichen Hand an den Vergütungen der Leistungen der Spitäler fest.
-
-###### § 39a[^2]
-
-###### § 40[^7] Beitragsleistungen an Spitäler
-
-<sup>1</sup> Der Kanton leistet Kostenanteile an die Investitionen und den Betrieb der den Bedürfnissen der Bevölkerung dienenden Spitäler. Die Kostenanteile richten sich nach der finanziellen Leistungsfähigkeit der Gesuchsteller. Sie betragen:
-
-- a. bis zu 90% der beitragsberechtigten Ausgaben der Gemeinden für kommunale und regionale Spitäler,
-- b. bis zu 100% der beitragsberechtigten Ausgaben für überregionale öffentliche und gemeinnützige private Spitäler.
-
-<sup>2</sup> Der Kanton richtet den Gemeinden Kostenanteile an ihre Leistungen nach § 39 Abs. 3 aus. Die Höhe des Kostenanteils richtet sich nach dem Finanzkraftindex der Wohngemeinde und dem für sie anwendbaren Staatsbeitragssatz für kommunale und regionale Spitäler.
-
-###### § 40a[^1] Gebühren und Taxen
-
-<sup>1</sup> Die Leistungen der kantonalen und der von den Gemeinden betriebenen öffentlichrechtlichen Spitäler sind gebührenpflichtig.
-
-<sup>2</sup> Bei Patientinnen und Patienten der privaten und halbprivaten Abteilung oder mit Beanspruchung anderer Zusatzleistungen können über den Vollkosten liegende Taxen erhoben werden. Ergänzend wird ein ärztliches Zusatzhonorar verrechnet. Die Taxen und die ärztlichen Zusatzhonorare werden nach marktwirtschaftlichen Grundsätzen festgelegt.
-
-<sup>3</sup> Neben den Patientinnen und Patienten haften solidarisch
-
-- a. die in rechtlich ungetrennter Ehe lebenden Ehegatten,
-- b. die Inhaber der elterlichen Sorge,
-- c. die in registrierter oder eingetragener Partnerschaft lebenden Partnerinnen oder Partner,
-- d. Taxgaranten und Auftraggeber für Leistungen, die in ihrem Auftrag erbracht worden sind.
-
-<sup>4</sup> Für die kantonalen Spitäler ohne eigene Rechtspersönlichkeit erlässt der Regierungsrat eine Taxordnung.
-
-###### § 59[^7] Staatsbeiträge an akut Kranke bei Platzmangel
-
-An akut Kranke, die wegen Platzmangels in den allgemeinen Abteilungen des Universitätsspitals, des Kantonsspitals Winterthur oder der kantonalen psychiatrischen Kliniken in Spitäler mit höheren Taxen eingewiesen werden müssen, kann der Kanton einen angemessenen Beitrag an die Mehrkosten ausrichten.
-
-§ 59 a–59 f.[^4]
-
-###### § 83 Kantonsrätliche Genehmigung von Verordnungen
-
-Die vom Regierungsrat auf Grund dieses Gesetzes erlassenen Verordnungen sind dem Kantonsrat zur Genehmigung vorzulegen, sofern sie folgende Gebiete regeln:
-
-- a. die Staatsbeiträge,
-- b. die Kostgeldtaxen in den kantonalen Anstalten, ...
+- 2. die Weiterbildung nachweist, die gemäss Bundesgesetz über die Krankenversicherung[^8] erforderlich ist, um Leistungen zulasten der obligatorischen Krankenpflegeversicherung erbringen zu können.
 
 [^1]: OS 63, 204. Inkrafttreten: 1. Juli 2008 (OS 63, 224).
 [^2]: ABl 2005, 121.
 [^3]: SR 0.142.112.681.
-[^4]: SR 811.11.
-[^5]: SR 832.10.
-[^6]: SR 812.21.
-[^7]: LS 813.13.
-[^8]: Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010, 918). In Kraft seit 1. Januar 2011.
-[^9]: Fassung gemäss G vom 1. Oktober 2007 (OS 62, 570; ABl 2007, 915).
-[^10]: Eingefügt durch G über die ärztlichen Zusatzhonorare vom 12. Juni 2006 (OS 62, 469; ABl 2004, 871). In Kraft seit 1. Januar 2008.
-[^11]: Aufgehoben durch G über die ärztlichen Zusatzhonorare vom 12. Juni 2006 (OS 62, 469; ABl 2004, 871). In Kraft seit 1. Januar 2008.
+[^4]: Eingefügt durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
+[^5]: LS 413.31.
+[^6]: SR 811.11.
+[^7]: Fassung gemäss Änderung vom 30. November 2008 (OS 66, 652; ABl 2007, 2060). In Kraft seit 1. Januar 2012.
+[^8]: SR 832.10.
+[^9]: SR 812.21.
+[^10]: Fassung gemäss Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
+[^11]: LS 813.13.
 [^12]: Fassung gemäss Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010, 918). In Kraft seit 1. Januar 2011.
-[^13]: Aufgehoben durch Pflegegesetz vom 27. September 2010 (OS 65, 613; ABl 2010, 918). In Kraft seit 1. Januar 2011.
+[^13]: Aufgehoben durch Spitalplanungs- und -finanzierungsgesetz vom 2. Mai 2011 (OS 66, 513; ABl 2011, 291). In Kraft seit 1. Januar 2012.
+[^14]: Eingefügt durch G vom 27. Juni 2011 (OS 66, 850; ABl 2010, 2385). In Kraft seit 1. Januar 2012.
+[^15]: Fassung gemäss G vom 1. Oktober 2007 (OS 62, 570; ABl 2007, 915).
