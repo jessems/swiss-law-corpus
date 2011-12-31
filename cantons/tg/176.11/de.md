@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "176.11"
 title: "Verordnung des Obergerichts zum Anwaltsgesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/93005/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/93006/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18528"
 format: "pdf"
 ---
@@ -15,16 +15,16 @@ Verordnung des Obergerichts zum Anwaltsgesetz
 vom 13. Juni 2002 1)
 
 § 1
-1
-Das Präsidium der Anwaltskommission führt das kantonale Anwaltsregister und die Liste der Staatsangehörigen von Mitgliedstaaten der EU
-oder der EFTA, die in der Schweiz unter ihrer ursprünglichen Berufsbezeichnung ständig Parteien vor Gerichtsbehörden vertreten dürfen.
+2)1 Das Präsidium der Anwaltskommission führt das kantonale Anwaltsregister und die Liste der Staatsangehörigen von Mitgliedstaaten der EU
+oder der EFTA, die in der Schweiz unter ihrer ursprünglichen Berufsbezeichnung ständig Parteien vor Gerichtsbehörden vertreten dürfen
+(EU/EFTA-Anwaltsliste).
 2
 Die Sekretärin oder der Sekretär führen das Protokoll und redigieren die
 Entscheide der Anwaltskommission.
 3
 Die Kanzlei der Anwaltskommission stellt Disziplinarzeugnisse sowie
 andere Bestätigungen aus.
-2)4 Für die Sammlung der Entscheide, die Aktenordnung und die
+3)4 Für die Sammlung der Entscheide, die Aktenordnung und die
 Archivierung gelten sinngemäss die Bestimmungen, welche für das
 Obergericht Anwendung finden.
 5
@@ -47,11 +47,15 @@ Verfahren
 der Anwaltskommission
 
 1) In Kraft gesetzt auf den 1. August 2002.
-2) Fassung gemäss V des Obergerichts vom 27. Mai 2010, in Kraft gesetzt auf den
+2) Fassung gemäss V der Obergerichts vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+3) Fassung gemäss V des Obergerichts vom 27. Mai 2010, in Kraft gesetzt auf den
 
 1. Januar 2011.
 
-1/2011
+1/2012
 
 1
 
@@ -114,7 +118,7 @@ Wird die schriftliche Prüfung nicht bestanden, kann die Wiederholungsprüfung i
 
 2
 
-1/2011
+1/2012
 
 V des Obergerichts zum Anwaltsgesetz
 
@@ -143,13 +147,7 @@ Enteignungsrecht sowie Planungs- und Baurecht, Grundzüge des Sozialversicherung
 1
 Das Anwaltspraktikum soll einen möglichst umfassenden Einblick in die
 anwaltliche Tätigkeit gewährleisten. Einarbeitung und Einsatz der Praktikantinnen und Praktikanten sind auf diesen Ausbildungszweck auszurichten.
-2
-Das Praktikum hat sich auf die Bereiche des Zivil-, Straf- und Verwaltungsverfahrens und die anwaltliche Beratung zu erstrecken.
-3
-Die ausbildende Anwältin oder der ausbildende Anwalt leiten die Praktikantinnen und Praktikanten an, überprüfen deren Arbeiten und besprechen
-sie mit ihnen.
-
-1/2011
+1)2 Das Praktikum hat sich möglichst auf alle Bereiche des Zivil-, Strafund Verwaltungsverfahrens und die anwaltliche Beratung zu erstrecken.
 
 176.11
 
@@ -163,15 +161,23 @@ Anwaltsprüfung
 
 Anwaltspraktikum
 
+1) Fassung gemäss V der Obergerichts vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+1/2012
+
 3
 
 176.11
 
 V des Obergerichts zum Anwaltsgesetz
 
+1)3 Die ausbildende Anwältin oder der ausbildende Anwalt leitet die Praktikantinnen und Praktikanten an, überprüft deren Arbeiten und bespricht
+sie mit ihnen.
+4
 Die Kommission kann im Zusammenhang mit dem Praktikum den
 Besuch von Kursen für obligatorisch erklären.
-4
 
 Gegenrechtsvereinbarungen
 
@@ -183,12 +189,6 @@ Fähigkeiten
 
 Anzeigepflicht
 
-Aufhebung
-bisherigen
-Rechtes
-
-Inkrafttreten
-
 § 10
 Die Kommission kann mit den zuständigen Behörden anderer Kantone
 Gegenrechtsvereinbarungen über die Zulassung von Praktikantinnen und
@@ -197,26 +197,63 @@ Vereinbarungen bleiben in Kraft.
 § 11
 1
 Zur Eignungsprüfung und zum Gespräch zur Prüfung der beruflichen
-Fähigkeiten gemäss Artikel 31 und 32 BGFA 1) wird zugelassen, wer über
+Fähigkeiten gemäss Artikel 31 und 32 BGFA 2) wird zugelassen, wer über
 das Vorliegen der entsprechenden Voraussetzungen genügende Belege
 einreicht.
 2
 Die Eignungsprüfung wird mündlich abgenommen.
-§ 12
+§ 12 1)
 1
+Verstösst eine Anwältin oder ein Anwalt im Verfahren vor einer Behörde
+gegen seine Pflichten, hat diese Behörde die notwendigen disziplinarischen Anordnungen im Rahmen der Prozessordnungen zu treffen. Macht
+ein Verhalten disziplinarische Massnahmen nötig, die der Anwaltskommission vorbehalten sind, erstattet die betreffende Behörde Anzeige an die
+Kommission.
+2
 Disziplinarmassnahmen, die von Behörden gegenüber Anwältinnen und
 Anwälten verhängt werden, sind der Anwaltskommission mitzuteilen.
+3
+Die Betreibungsämter erstatten der Anwaltskommission Meldung, wenn
+sie gegen eine Anwältin oder einen Anwalt einen Verlustschein ausstellen.
+
+1) Fassung gemäss V der Obergerichts vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+2) SR 935.61
+
+4
+
+1/2012
+
+V des Obergerichts zum Anwaltsgesetz
+
+§ 12a 1)
+1
+Aufsichtsbeschwerden gegen Anwältinnen oder Anwälte werden von der
+Anwaltskommission als Anzeige entgegen genommen.
 2
-Macht ein Verhalten disziplinarische Massnahmen nötig, die der
-Anwaltskommission vorbehalten sind, erstattet die betreffende Behörde
-Anzeige an die Kommission.
+Die Person, welche die Anzeige eingereicht hat, ist am weiteren Verfahren nicht beteiligt und hat keinen Anspruch auf eine Orientierung über
+den Verfahrensausgang. Kosten dürfen dieser Person nur auferlegt werden, wenn die Anzeige böswillig oder mutwillig eingereicht wurde.
 § 13
 Die Verordnung des Obergerichts über den Geschäftsgang der Anwaltskommission, die Anwaltsprüfung und das Anwaltspraktikum vom 12. November 1996 wird aufgehoben.
 § 14
 Diese Verordnung tritt auf den 1. August 2002 in Kraft.
 
-1) SR 935.61
+176.11
 
-4
+Disziplinarverfahren vor der
+Anwaltskommission
 
-1/2011
+Aufhebung
+bisherigen
+Rechtes
+
+Inkrafttreten
+
+1) Fassung gemäss V der Obergerichts vom 23. November 2011, in Kraft gesetzt
+
+auf den 1. Januar 2012.
+
+1/2012
+
+5
