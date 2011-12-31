@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "323.1"
 title: "Verordnung über die Gebühren, Auslagen und Entschädigungen der Strafverfolgungsbehörden"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/323.1-071.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/323.1-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21918"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,7 +16,9 @@ Verordnung über die Gebühren, Auslagen und Entschädigungen der Strafverfolgun
 
 Der Regierungsrat,
 
-gestützt auf § 199 Abs. 2 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010 (GOG)[^3] und Art. 424 der Strafprozessordnung vom 5. Oktober 2007 (StPO)[^4],
+gestützt auf § 63 Abs. 1 des Gemeindegesetzes vom 6. Juni 1926 (GG)[^3], § 199 Abs. 2 des Gesetzes über die Gerichts- und Behördenorganisation im Zivil- und Strafprozess vom 10. Mai 2010 (GOG)[^4]
+
+und Art. 424 der Strafprozessordnung vom 5. Oktober 2007 (StPO)[^5][^6]
 
 beschliesst:
 
@@ -28,7 +30,8 @@ Diese Verordnung gilt für folgende Strafverfolgungsbehörden:
 
 - a. Staatsanwaltschaften und Oberstaatsanwaltschaft,
 - b. Jugendanwaltschaften und Oberjugendanwaltschaft,
-- c. Statthalterämter.
+- c. Statthalterämter,
+- d. [^7] Übertretungsstrafbehörden der Gemeinden.
 
 # B. Gebühren
 
@@ -59,8 +62,8 @@ Sieht diese Verordnung nichts Abweichendes vor, beträgt die Gebühr für Entsch
   - 1. Übertretungen Fr. 80 bis 1 500
   - 2. Verbrechen und Vergehen Fr. 150 bis 20 000
 - c. die Nichtanhandnahme einer Untersuchung Fr. 50 bis 5 000
-- d. mit einer Anklageerhebung oder einem Antrag gemäss Art. 374 StPO[^4] abgeschlossene Untersuchungen Fr. 300 bis 30 000
-- e. selbstständige Einziehungsverfahren nach Art. 376–378 StPO[^4] Fr. 50 bis 15 000
+- d. mit einer Anklageerhebung oder einem Antrag gemäss Art. 374 StPO[^5] abgeschlossene Untersuchungen Fr. 300 bis 30 000
+- e. selbstständige Einziehungsverfahren nach Art. 376–378 StPO[^5] Fr. 50 bis 15 000
 
 <sup>2</sup> Die Staatsanwaltschaften setzen die Gebühr nach Abs. 1 lit. d zuhanden des Gerichts fest.
 
@@ -70,29 +73,29 @@ Sieht diese Verordnung nichts Abweichendes vor, beträgt die Gebühr für Entsch
 
 - a. mit einem Strafbefehl abgeschlossene Untersuchungen gegen Jugendliche wegen Straftaten, die sie
   - 1. vor dem vollendeten 15. Altersjahr begangen haben Fr. 50 bis 800
-- 2. nach dem vollendeten 15. Altersjahr begangen haben Fr. 100 bis 1 500
-  - b. mit einer Einstellungsverfügung abgeschlossene Untersuchungen gegen Jugendliche wegen Straftaten, die sie
-- 1. vor dem vollendeten 15. Altersjahr begangen haben Fr. 40 bis 600
-- 2. nach dem vollendeten 15. Altersjahr begangen haben Fr. 80 bis 1 200
-  - c. die Nichtanhandnahme einer Untersuchung Fr. 30 bis 300
+  - 2. nach dem vollendeten 15. Altersjahr begangen haben Fr. 100 bis 1 500
+- b. mit einer Einstellungsverfügung abgeschlossene Untersuchungen gegen Jugendliche wegen Straftaten, die sie
+  - 1. vor dem vollendeten 15. Altersjahr begangen haben Fr. 40 bis 600
+  - 2. nach dem vollendeten 15. Altersjahr begangen haben Fr. 80 bis 1 200
+- c. die Nichtanhandnahme einer Untersuchung Fr. 30 bis 300
 - d. mit einer Anklageerhebung abgeschlossene Untersuchungen gegen Jugendliche wegen Straftaten, die sie
   - 1. vor dem vollendeten 15. Altersjahr begangen haben Fr. 50 bis 1 600
-  - 2. nach dem vollendeten 15. Altersjahr begangen haben Fr. 100 bis 3 000
+- 2. nach dem vollendeten 15. Altersjahr begangen haben Fr. 100 bis 3 000
 
 <sup>2</sup> Wird die beschuldigte Person auch wegen Straftaten verfolgt, die sie nach Vollendung des 18. Altersjahrs verübt haben soll, richtet sich die Gebühr nach § 4.
 
 <sup>3</sup> Die Jugendanwaltschaften setzen die Gebühr nach Abs. 1 lit. d und Abs. 2 in Verbindung mit § 4 Abs. 1 lit. d zuhanden des Gerichts fest.
 
-###### § 6 Gebühren der Statthalterämter
+###### § 6[^6] Gebühren der Übertretungsstrafbehörden
 
-<sup>1</sup> Die Gebühren der Statthalterämter betragen für:
+<sup>1</sup> Die Gebühren der Übertretungsstrafbehörden gemäss § 1 lit. c und d betragen für:
 
 - a. mit einem Strafbefehl abgeschlossene Untersuchungen Fr. 80 bis 2 000
 - b. mit einer Einstellungsverfügung abgeschlossene Untersuchungen Fr. 80 bis 1 500
 - c. die Nichtanhandnahme einer Untersuchung Fr. 50 bis 1 000
 - d. die Führung der Strafuntersuchung nach einer Einsprache gegen einen Strafbefehl Fr. 100 bis 5 000
 
-<sup>2</sup> Die Statthalterämter setzen die Gebühr nach Abs. 1 lit. d zuhanden des Gerichts fest.
+<sup>2</sup> Die Übertretungsstrafbehörden setzen die Gebühr nach Abs. 1 lit. d zuhanden des Gerichts fest.
 
 ###### § 7 Pauschalgebühren
 
@@ -110,7 +113,7 @@ Sieht diese Verordnung nichts Abweichendes vor, beträgt die Gebühr für Entsch
 - b. andere Bescheinigungen und Beurkundungen Fr. 20 bis 50
 - c. Mahnschreiben Fr. 20 bis 50
 
-<sup>2</sup> Für die Erstellung von Kopien oder die Zustellung von Akten an Verfahrensbeteiligte oder Dritte gelten die Tarife gemäss § 35 der Verordnung über die Information und den Datenschutz vom 28. Mai 2008[^5] sinngemäss. Abweichend von Abs. 3 Satz 2 dieser Bestimmung, werden auch Kosten unter Fr. 50 in Rechnung gestellt.
+<sup>2</sup> Für die Erstellung von Kopien oder die Zustellung von Akten an Verfahrensbeteiligte oder Dritte gelten die Tarife gemäss § 35 der Verordnung über die Information und den Datenschutz vom 28. Mai 2008[^8] sinngemäss. Abweichend von Abs. 3 Satz 2 dieser Bestimmung, werden auch Kosten unter Fr. 50 in Rechnung gestellt.
 
 <sup>3</sup> Für die übrigen Verrichtungen der Kanzlei kann eine Gebühr von Fr. 10 bis 500 erhoben werden.
 
@@ -122,11 +125,11 @@ Sieht diese Verordnung nichts Abweichendes vor, beträgt die Gebühr für Entsch
 
 <sup>1</sup> Die Auslagen für Vorladungen, die Telekommunikation sowie die Ausfertigung und Zustellung von Entscheiden sind in den Gebühren enthalten.
 
-<sup>2</sup> Andere Auslagen gemäss Art. 422 Abs. 2 StPO[^4], auch diejenigen der Polizei, werden unter Vorbehalt von § 7 gesondert verrechnet. Die Strafverfolgungsbehörden reichen dem Gericht mit der Anklageerhebung eine Aufstellung ihrer Auslagen ein.
+<sup>2</sup> Andere Auslagen gemäss Art. 422 Abs. 2 StPO[^5], auch diejenigen der Polizei, werden unter Vorbehalt von § 7 gesondert verrechnet. Die Strafverfolgungsbehörden reichen dem Gericht mit der Anklageerhebung eine Aufstellung ihrer Auslagen ein.
 
 ###### § 10 Zeugen und Auskunftspersonen
 
-<sup>1</sup> Die Entschädigung von Zeuginnen und Zeugen sowie Auskunftspersonen richtet sich nach der Entschädigungsverordnung der obersten Gerichte vom 11. Juni 2002[^6].
+<sup>1</sup> Die Entschädigung von Zeuginnen und Zeugen sowie Auskunftspersonen richtet sich nach der Entschädigungsverordnung der obersten Gerichte vom 11. Juni 2002[^9].
 
 <sup>2</sup> Geschädigte Personen, die Straftaten bei einer Strafverfolgungsbehörde anzeigen oder als Privatklägerschaft gelten, haben in der Regel bei ihrer ersten Einvernahme durch die Strafverfolgungsbehörden nur Anspruch auf Ersatz der Spesen.
 
@@ -134,7 +137,7 @@ Sieht diese Verordnung nichts Abweichendes vor, beträgt die Gebühr für Entsch
 
 <sup>1</sup> Sachverständige werden in der Regel nach Aufwand entschädigt. Der Ansatz richtet sich nach den erforderlichen Fachkenntnissen und der Schwierigkeit der Leistung, bei freiberuflich tätigen Sachverständigen in der Regel nach den Ansätzen des jeweiligen Berufsverbandes.
 
-<sup>2</sup> Für Barauslagen der Sachverständigen gelten die Ansätze gemäss § 4 der Entschädigungsverordnung der obersten Gerichte vom 11. Juni 2002[^6].
+<sup>2</sup> Für Barauslagen der Sachverständigen gelten die Ansätze gemäss § 4 der Entschädigungsverordnung der obersten Gerichte vom 11. Juni 2002[^9].
 
 <sup>3</sup> Können die Kosten für ein Gutachten nicht abgeschätzt werden, ist ein Kostenvoranschlag einzuholen und ein Kostendach zu vereinbaren.
 
@@ -144,19 +147,15 @@ Sieht diese Verordnung nichts Abweichendes vor, beträgt die Gebühr für Entsch
 
 ###### § 12
 
-<sup>1</sup> Die von den Strafverfolgungsbehörden gemäss § 1 lit. a und b auferlegten Gebühren und Auslagen sowie die von ihnen verfügten Ordnungsbussen nach der Strafprozessordnung[^4] und der Jugendstrafprozessordnung[^7] vom 20. März 2009 werden von der zentralen Inkassostelle am Obergericht bezogen.
+<sup>1</sup> Die von den Strafverfolgungsbehörden gemäss § 1 lit. a und b auferlegten Gebühren und Auslagen sowie die von ihnen verfügten Ordnungsbussen nach der Strafprozessordnung[^5] und der Jugendstrafprozessordnung[^10] vom 20. März 2009 werden von der zentralen Inkassostelle am Obergericht bezogen.
 
-<sup>2</sup> Die Verordnung des Obergerichts über das Rechnungswesen der Bezirksgerichte und des Obergerichts sowie über das zentrale Inkasso vom 9. April 2003[^8] gilt analog. Die gemäss § 5 der Verordnung zuständige Stelle entscheidet auch über Gesuche um nachträglichen Erlass der durch die Strafverfolgungsbehörden auferlegten Kosten.
+<sup>2</sup> Die Verordnung des Obergerichts über das Rechnungswesen der Bezirksgerichte und des Obergerichts sowie über das zentrale Inkasso vom 9. April 2003[^11] gilt analog. Die gemäss § 5 der Verordnung zuständige Stelle entscheidet auch über Gesuche um nachträglichen Erlass der durch die Strafverfolgungsbehörden auferlegten Kosten.
 
 # E. Schlussbestimmungen
 
-###### § 13 Ausführungsbestimmungen
+###### § 13[^12] Ausführungsbestimmungen
 
-Zur einheitlichen Bemessung der Gebühren werden Richtlinien erlassen durch
-
-- a. die Oberstaatsanwaltschaft für die Staatsanwaltschaften,
-- b. die Oberjugendanwaltschaft für die Jugendanwaltschaften,
-- c. die Sicherheitsdirektion für die Statthalterämter.
+Zur einheitlichen Bemessung der Gebühren erlässt die Direktion der Justiz und des Innern Richtlinien.
 
 ###### § 14 Übergangsbestimmung
 
@@ -166,9 +165,13 @@ Zur einheitlichen Bemessung der Gebühren werden Richtlinien erlassen durch
 
 [^1]: OS 65, 906; Begründung siehe ABl 2010, 2630.
 [^2]: Inkrafttreten: 1. Januar 2011.
-[^3]: LS 211.1.
-[^4]: SR 312.0.
-[^5]: LS 170.41.
-[^6]: LS 211.12.
-[^7]: SR 312.1.
-[^8]: LS 211.14.
+[^3]: LS 131.1.
+[^4]: LS 211.1.
+[^5]: SR 312.0.
+[^6]: Fassung gemäss RRB vom 21. September 2011 (OS 66, 819; ABl 2011, 2772). In Kraft seit 1. Januar 2012.
+[^7]: Eingefügt durch RRB vom 21. September 2011 (OS 66, 819; ABl 2011, 2772). In Kraft seit 1. Januar 2012.
+[^8]: LS 170.41.
+[^9]: LS 211.12.
+[^10]: SR 312.1.
+[^11]: LS 211.14.
+[^12]: Fassung gemäss RRB vom 15. Juni 2011 (OS 66, 499; ABl 2011, 1810). In Kraft seit 1. Januar 2012.
