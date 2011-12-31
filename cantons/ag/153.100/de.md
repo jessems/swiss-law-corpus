@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2011-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/1072/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/1412/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Regierungsrates und der kantonalen Verwaltu
 
 (Organisationsgesetz)
 
-Vom 26.03.1985 (Stand 01.07.2011)
+Vom 26.03.1985 (Stand 01.01.2012)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -42,6 +42,18 @@ beschliesst:
 <sup>1</sup> Die Mitglieder des Regierungsrates dürfen weder ein anderes kantonales Amt noch einen andern Beruf ausüben.
 
 <sup>2</sup> Sie dürfen auch nicht in der Verwaltung, Geschäftsleitung oder Kontrollstelle von Körperschaften mitwirken, die einen Erwerb bezwecken. Vorbehalten bleiben Mandate in öffentlichen oder gemeinnützigen Unternehmungen, die der Wahrnehmung besonderer öffentlicher Interessen von Kanton oder Bund dienen.
+
+###### § 2a \* Offenlegung der Interessenbindungen
+
+<sup>1</sup> Jedes Mitglied des Regierungsrates orientiert die Staatskanzlei schriftlich über seine
+
+- a) Beteiligungen an Unternehmen des privaten Rechts, die mindestens 5 % des Gesellschaftskapitals oder des Stimmrechts ausmachen,
+- b) Tätigkeiten in Führungs- und Aufsichtsgremien von Körperschaften, Anstalten und Stiftungen des privaten und des öffentlichen Rechts sowie die Art dieser Tätigkeiten (amtlich oder privat),
+- c) Vertretungsmandate für den Kanton in Organisationen des privaten und des öffentlichen Rechts (Konferenzen, Konkordate usw.).
+
+<sup>2</sup> Die Änderungen werden zu Beginn jedes Amtsjahrs durch die Staatskanzlei erhoben.
+
+<sup>3</sup> Die Staatskanzlei führt darüber ein öffentliches Register.
 
 ###### § 3 Zugehörigkeit zur Bundesversammlung
 
@@ -257,6 +269,8 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat ist befugt, für die Vorberatung wichtiger Vorlagen oder für die Überwachung einzelner Verwaltungszweige Kommissionen einzusetzen.
 
+<sup>4</sup> Der Regierungsrat legt bei den auf Amtsdauer gewählten Kommissionen Beginn und Ende der jeweiligen Amtsperiode fest. \*
+
 ###### § 35 Verwaltungsräte
 
 <sup>1</sup> Vom Kanton abgeordnete Mitglieder in Verwaltungsräten dürfen diesen während höchstens 20 Jahren und bis zum 70. Altersjahr angehören.
@@ -293,7 +307,7 @@ beschliesst:
 
 ###### § 38 Bezirksverwaltung
 
-<sup>1</sup> In jedem Bezirk besteht ein Bezirksamt. Der Grosse Rat legt die Anzahl der Grundbuchämter und der Nachführungsgeometer fest. \*
+<sup>1</sup> Der Grosse Rat legt die Anzahl der Grundbuchämter fest. \*
 
 <sup>2</sup> Die Bezirksverwaltungsstellen erfüllen die ihnen durch die Rechtsetzung übertragenen Aufgaben.
 
@@ -410,6 +424,9 @@ Bd. 11 S. 565
 | 21.09.2010 | 01.07.2011 | § 37 Abs. 1 | aufgehoben | 2011/3-04 |
 | 21.09.2010 | 01.07.2011 | § 37 Abs. 2 | geändert | 2011/3-04 |
 | 21.09.2010 | 01.07.2011 | § 46 Abs. 1 | aufgehoben | 2011/3-04 |
+| 03.05.2011 | 01.01.2012 | § 34 Abs. 4 | eingefügt | 2011/6-05 |
+| 24.05.2011 | 01.01.2012 | § 38 Abs. 1 | geändert | 2011/6-08 |
+| 07.06.2011 | 01.01.2012 | § 2a | eingefügt | 2011/6-11 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -418,6 +435,7 @@ Bd. 11 S. 565
 | Erlass | 26.03.1985 | 01.01.1986 | Erstfassung | Bd. 11 S. 565 |
 | § 1 Abs. 2 | 02.07.2002 | 01.01.2003 | aufgehoben | 2002 S. 384 |
 | § 1a | 09.03.1999 | 01.08.1999 | eingefügt | 1999 S. 115 |
+| § 2a | 07.06.2011 | 01.01.2012 | eingefügt | 2011/6-11 |
 | § 5a | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 226 |
 | § 5b | 16.09.1997 | 01.01.1998 | eingefügt | 1997 S. 346 |
 | § 5c | 26.02.2002 | 01.01.2003 | eingefügt | 2002 S. 351 |
@@ -436,11 +454,13 @@ Bd. 11 S. 565
 | § 27 Abs. 2 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 227 |
 | § 30 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 227 |
 | § 31 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 227 |
+| § 34 Abs. 4 | 03.05.2011 | 01.01.2012 | eingefügt | 2011/6-05 |
 | § 36 Abs. 1 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-04 |
 | § 36 Abs. 2, Tabelle, "Zurzach" / "Gemeinde" | 21.09.2010 | 01.07.2011 | geändert | 2011/3-04 |
 | § 37 Abs. 1 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-04 |
 | § 37 Abs. 2 | 21.09.2010 | 01.07.2011 | geändert | 2011/3-04 |
 | § 38 Abs. 1 | 09.03.1999 | 01.08.1999 | geändert | 1999 S. 115 |
+| § 38 Abs. 1 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-08 |
 | § 40a | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-03 |
 | § 46 Abs. 1 | 21.09.2010 | 01.07.2011 | aufgehoben | 2011/3-04 |
 | § 47 | 26.02.2002 | 01.01.2003 | aufgehoben | 2002 S. 351 |
