@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "542.100"
 title: "Gesetz über die Krankenversicherung und die Prämienverbilligung"
 lang: "rm"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/44918/rm"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/44919/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8356"
 format: "pdf"
 ---
@@ -24,22 +24,56 @@ Obligaziun da s'assicurar
 Art. 1
 1
 Las vischnancas èn cumpetentas per l'execuziun da l'obligaziun da Cumpetenza
+1. vischnancas 3)
 s'assicurar.
 2
 Ellas procuran che mintga persuna obligada saja assicurada per la tgira
 da malsauns. Persunas che n'adempleschan betg a temp lur obligaziun da
-s'assicurar assegnan ellas ad in assicurader.
-3 3)
+s'assicurar assegnan ellas ad in'assicuranza.
+3 4)
 La regenza po fixar autras cumpetenzas per tschertas categorias da
 persunas.
-Art. 2
-Las vischnancas ston restituir als assicuraders las premias da Surpigliar
-e
-commembras e da commembers e las participaziuns als custs premias
-participaziuns als
-nunincassablas da las persunas cun obligaziun da s'assicurar en la custs
-dimensiun da l'obligatori da prestaziun. Per lur pajaments han las nunincassablas
-vischnancas il dretg da regress sin las persunas obligadas.
+Art. 2 5)
+1
+L'institut d'assicuranza sociala dal chantun Grischun (IAS) è l'autoritad 2. institut
+chantunala ch'è cumpetenta tenor l'artitgel 64a LAMal per communitgar d'assicuranza
+sociala
+las pretensiuns da las assicuranzas che derivan da l'assicuranza
+obligatorica per la tgira da persunas malsaunas e che han chaschunà ch'in
+attest da perdita u ch'in titel giuridic equivalent ha stuì vegnir emess.
+2
+A donn e cust dal chantun surpiglia el la part che vegn prescritta dal
+dretg federal da las pretensiuns da las assicuranzas ch'èn confermadas dal
+post da revisiun.
+
+1) CS 832.10
+2) M dals 7 da mars 1995, 46; PCG 1995/96, 15, 97
+3) versiun tenor CCG dals 15 da zercladur 2011; PCG 2010/2011, 926; M dal 1. da
+
+mars 2011, 883; mess en vigur cun CR dals 22 da november 2011 per il 1. da
+schaner 2012
+4) integraziun tenor il conclus dal pievel dals 3 da matg 2002; M dals 26 da
+zercladur 2001, 129; PCG 2001/2002, 248
+5) versiun tenor CCG dals 15 da zercladur 2011; PCG 2010/2011, 926; M dal 1. da
+mars 2011, 883; mess en vigur cun CR dals 22 da november 2011 per il 1. da
+schaner 2012
+1-1-2012
+
+1
+
+542.100
+
+Intent
+
+Dretg subsidiar
+
+Persunas cun
+dretg d'ina
+reducziun
+
+Dretg cumplain
+
+Lescha davart l'assicuranza da malsauns e la reducziun da las premias
 
 II.
 
@@ -50,32 +84,10 @@ Reducziun da las premias
 SISTEM
 
 Art. 3
-Cun reducir las premias da l'assicuranza fundamentala per la tgira da Intent
+Cun reducir las premias da l'assicuranza fundamentala per la tgira da
 malsauns duai vegnir garantida a persunas cun dretg da contribuziun che
-
-1) CS 832.10
-2) M dals 7 da mars 1995, 46; PCG 1995/96, 15, 97
-3) integraziun tenor il conclus dal pievel dals 3 da matg 2002; M dals 26 da
-
-zercladur 2001, 129; PCG 2001/2002, 248
-1-1-2011
-
-1
-
-542.100
-
-Lescha davart l'assicuranza da malsauns e la reducziun da las premias
 vivan en relaziuns economicas modestas ina protecziun d'assicuranza
 commensurada a cundiziuns ch'èn finanzialmain supportablas.
-
-Dretg subsidiar
-
-Persunas cun
-dretg d'ina
-reducziun
-
-Dretg cumplain
-
 Art. 4
 Uschenavant che questa lescha na dispona betg autramain, valan las
 prescripziuns da la lescha federala davart l'assicuranza per vegls e
@@ -85,7 +97,7 @@ Art. 5
 Il dretg d'ina reducziun da las premias han:
 a) persunas cun domicil en il chantun Grischun;
 b) persunas cun ina permissiun da dimora en il chantun Grischun ch'è
-valaivla almain trais mais, premess ch'ellas èn suttamessas a
+valaivla almain 3 mais, premess ch'ellas èn suttamessas a
 l'assicuranza obligatorica per la tgira da malsauns;
 c) persunas ch'èn suttamessas a l'assicuranza obligatorica per la tgira da
 malsauns sin basa da la cunvegna da la confederaziun svizra e da la
@@ -107,8 +119,6 @@ Persunas ch'èn obligadas tenor lescha da pajar per autras persunas la
 premia per l'assicuranza obligatorica per la tgira da malsauns han –
 ensemen cun las persunas sustegnidas – in dretg cumplain, premess ch'i
 vegnia concedì ad ellas ina deducziun per uffants u ina deducziun da
-sustegn per quellas persunas en il rom da la taxaziun. En cas spezials po la
-regenza conceder a persunas sustegnidas in dretg individual.
 1
 
 1) CS 831.10
@@ -117,22 +127,26 @@ regenza conceder a persunas sustegnidas in dretg individual.
 
 2
 
-1-1-2011
+1-1-2012
 
 Lescha davart l'assicuranza da malsauns e la reducziun da las premias
 
 542.100
 
+sustegn per quellas persunas en il rom da la taxaziun. En cas spezials po la
+regenza conceder a persunas sustegnidas in dretg individual.
 Art. 7
 1 1)
-La regenza fixescha las premias decisivas per la reducziun da las pre- Premias decisivas
-mias. En quest connex s'orientescha ella a las premias medias per l'assicuranza obligatorica per la tgira da malsauns, resguardond la reducziun da
-las premias che po vegnir cuntanschida tras ils geners d'assicuranza che
-han ina pussaivladad restrenschida da tscherner il furnitur da prestaziuns.
-Ella graduescha las premias decisivas tenor categorias da persunas e tenor
-regiuns. Las premias decisivas dastgan vegnir fixadas maximalmain 15
-pertschient pli bass che las premias medias per l'assicuranza obligatorica
-per la tgira da malsauns ch'èn vegnidas fixadas da la confederaziun.
+La regenza fixescha las premias decisivas per la reducziun da las Premias decisivas
+premias. En quest connex s'orientescha ella a las premias medias per
+l'assicuranza obligatorica per la tgira da malsauns, resguardond la
+reducziun da las premias che po vegnir cuntanschida tras ils geners
+d'assicuranza che han ina pussaivladad restrenschida da tscherner il
+furnitur da prestaziuns. Ella graduescha las premias decisivas tenor
+categorias da persunas e tenor regiuns. Las premias decisivas dastgan
+vegnir fixadas maximalmain 15 pertschient pli bass che las premias
+medias per l'assicuranza obligatorica per la tgira da malsauns ch'èn
+vegnidas fixadas da la confederaziun.
 2 2)
 Per persunas cun domicil en in stadi commember da la communitad
 europeica èn decisivas las premias medias fixadas da la confederaziun.
@@ -144,18 +158,18 @@ ina resalva persunala ch'è graduada tenor categorias d'entrada.
 premias
 2 4)
 La resalva persunala importa per entradas imputablas fin 10 000 francs
-5 pertschient, fin 20 000 francs 6,5 pertschient e fin 30 000 francs 8 pertschient. Ella vegn dauzada per mintga ulteriura categoria d'entrada da
-10 000 francs mintgamai per 1 punct procentual fin 10 pertschient.
+5 pertschient, fin 20 000 francs 6,5 pertschient e fin 30 000 francs 8
+pertschient. Ella vegn dauzada per mintga ulteriura categoria d'entrada da
+10 000 francs mintgamai per 1 punct procentual fin a 10 pertschient.
 3 5)
 Las premias decisivas per uffants e per persunas giuvnas creschidas en
 scolaziun vegnan reducidas sco suonda:
-– fin ad entradas imputablas da 65 000 francs per 100 pertschient;
-– fin ad entradas imputablas da 70 000 francs per 75 pertschient;
-– fin ad entradas imputablas da 75 000 francs per 50 pertschient;
-– fin ad entradas imputablas dad 80 000 francs per 25 pertschient.
-Fin ch'ellas han cumplenì 25 onns valan persunas creschidas en scolaziun
-che absolveschan in'emprima scolaziun sco persunas giuvnas creschidas.
-
+− fin ad entradas imputablas da 65 000 francs per 100 pertschient;
+− fin ad entradas imputablas da 70 000 francs per 75 pertschient;
+− fin ad entradas imputablas da 75 000 francs per 50 pertschient;
+− fin ad entradas imputablas dad 80 000 francs per 25 pertschient.
+Sco persunas giuvnas creschidas en scolaziun valan persunas fin ch'ellas
+han cumplenì 25 onns.
 1) versiun tenor CCG dal 1. da settember 2006; PCG 2006/2007, 258; M dals 23
 
 da matg 2006, 283; mess en vigur cun CR dals 19 da december 2006 per il 1. da
@@ -165,10 +179,10 @@ schaner 2007
 4) versiun tenor CCG dal 1. da settember 2006; PCG 2006/2007, 258; M dals 23
 da matg 2006, 283; mess en vigur cun CR dals 19 da december 2006 per il 1. da
 schaner 2007
-5) versiun tenor CCG dal 1. da settember 2006; PCG 2006/2007, 258; M dals 23
-da matg 2006, 283; mess en vigur cun CR dals 19 da december 2006 per il 1. da
-schaner 2007
-1-1-2011
+5) versiun tenor CCG dals 15 da zercladur 2011; PCG 2010/2011, 926; M dal 1. da
+mars 2011, 883; mess en vigur cun CR dals 22 da november 2011 per il 1. da
+schaner 2012
+1-1-2012
 
 3
 
@@ -182,7 +196,8 @@ calculadas tenor ils alineas 2 e 3.
 Sche passa 30 pertschient da las persunas cun obligaziun da s'assicurar
 che han passa 25 onns han il dretg d'ina reducziun, po il cussegl grond
 dauzar la resalva persunala tenor l'alinea 2 per mintga categoria d'entradas
-per maximalmain 2 pertschient u reducir las categorias d'entradas da l'alinea 3 per mintgamai fin a 5 000 francs.
+per maximalmain 2 pertschient u reducir las categorias d'entradas da
+l'alinea 3 per mintgamai fin a 5 000 francs.
 
 Calculaziun da la
 reducziun da las
@@ -236,7 +251,7 @@ schaner 2007
 
 4
 
-1-1-2011
+1-1-2012
 
 Lescha davart l'assicuranza da malsauns e la reducziun da las premias
 
@@ -272,9 +287,9 @@ correspundentas d'auters chantuns.
 Art. 10
 Perdita
 Ils dretgs a reducziuns individualas da las premias van a perder, sche:
-a) l'annunzia na vegn betg inoltrada aifer ils termins prescrits;
+a) l'annunzia na vegn betg inoltrada entaifer ils termins prescrits;
 b) 3)midadas, sin fundament da las qualas ins ha il dretg da prestaziuns,
-na vegnan betg communitgadas aifer ils termins prescrits;
+na vegnan betg communitgadas entaifer ils termins prescrits;
 c) 4)ils documents pretendids posteriuramain n'entran betg a temp;
 d) 5)l'autorisaziun per dar scleriments vegn refusada.
 Art. 11 6)
@@ -283,7 +298,7 @@ reducziun da las
 prestaziuns cun resalva da l'alinea 2.
 premias
 2
-Sch'ils assicuraders activs en il chantun èn pronts da collavurar tar la
+Sche las assicuranzas activas en il chantun èn prontas da collavurar tar la
 reducziun da las premias tenor las cundiziuns che la regenza ha fixà, vegn
 1
 
@@ -294,21 +309,21 @@ reducziun da las premias tenor las cundiziuns che la regenza ha fixà, vegn
 5) integraziun tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
 6) versiun tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
 
-1-1-2011
+1-1-2012
 
 5
 
 542.100
 
 Lescha davart l'assicuranza da malsauns e la reducziun da las premias
-la reducziun da las premias pajada sur ils assicuraders. En quest cas
+la reducziun da las premias pajada sur las assicuranzas. En quest cas
 n'existan nagins dretgs directs visavi il chantun da las persunas cun dretg
 d'ina reducziun.
 3
 Autoritads u terzas persunas che concedan ad ina persuna in pajament
 anticipà da la premia da l'assicuranza obligatorica per la tgira da
 malsauns, pon sa far ceder il dretg da la reducziun da las premias, sch'il
-pajament na vegn betg fatg als assicuraders.
+pajament na vegn betg fatg a l'assicuranza.
 4 1)
 La regenza po excluder il pajament da summas minimalas.
 
@@ -321,23 +336,28 @@ Tschains e
 restituziun
 
 Art. 11a 2)
-1
 Sch'igl èn avant maun retards dal pajament en la valur da trais premias
 mensilas, ha l'assicuranza d'infurmar il post executiv e la vischnanca da
 domicil da la persuna assicurada. Suenter la communicaziun dals retards
 dal pajament vegn la reducziun da las premias pajada a l'assicuranza. A
-partir da l'onn suenter l'onn proxim vegn la reducziun da las premias puspè pajada a la persuna assicurada, sch'ella cumprova – fin 3 mais avant la
-fin da l'onn precedent – tar il post executiv ch'ella haja pajà ses retards dal
-pajament a sia assicuranza respectivamain a la vischnanca da domicil, en
-cas che quella aveva surpiglià ils retards dal pajament.
+partir da l'onn suenter l'onn proxim vegn la reducziun da las premias
+puspè pajada a la persuna assicurada, sch'ella cumprova – fin 3 mais avant
+la fin da l'onn precedent – tar il post executiv ch'ella haja pajà ses retards
+dal pajament a sia assicuranza respectivamain a la vischnanca da domicil,
+en cas che quella aveva surpiglià ils retards dal pajament.
 2
-Sch'il post executiv e sche la vischnanca da domicil da la persuna assicurada na vegnan betg infurmads da l'assicuranza davart ils retards dal pajament entaifer 5 mais suenter che l'emprima premia mensila nunpajada
+Sch'il post executiv e sche la vischnanca da domicil da la persuna
+assicurada na vegnan betg infurmads da l'assicuranza davart ils retards dal
+pajament entaifer 5 mais suenter che l'emprima premia mensila nunpajada
 avess stuì vegnir pajada, èn las vischnancas autorisadas da deducir las
 contribuziuns a la reducziun da las premias, ch'èn vegnidas pajadas a la
 persuna assicurada suenter quest termin, da las premias nunincassablas e
-da las participaziuns als custs ch'ellas ston surpigliar. L'import correspundent sto vegnir pajà da l'assicuranza.
+da las participaziuns als custs ch'ellas ston surpigliar. L'import
+correspundent sto vegnir pajà da l'assicuranza.
+1
+
 Art. 12 3)
-Sch'in assicurader sistescha l'obligaziun da s'assicurar durant il temp dal
+Sch'ina assicuranza sistescha l'obligaziun da s'assicurar durant il temp dal
 servetsch militar, po la regenza er sistir la reducziun da las premias durant
 quest temp.
 Art. 13
@@ -348,13 +368,13 @@ debitads ni tschains da bunificaziun ni tschains da retard.
 1) integraziun tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
 2) integraziun tenor CCG dal 1. da settember 2006, PCG 2006/2007, 258; M dals
 
-23 da matg 2006, 283; mess en vigur cun CR dals 19 da december 2006 per il 1.
-da schaner 2007
+23 da matg 2006, 283; mess en vigur cun CR dals 19 da december 2006 per il
+1. da schaner 2007
 3) versiun tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
 
 6
 
-1-1-2011
+1-1-2012
 
 Lescha davart l'assicuranza da malsauns e la reducziun da las premias
 
@@ -362,168 +382,208 @@ Lescha davart l'assicuranza da malsauns e la reducziun da las premias
 
 2
 Prestaziuns ch'èn vegnidas retratgas illegalmain pon vegnir pretendidas
-enavos u scuntradas cun pretaisas da la cassa da cumpensaziun AVS aifer
-5 onns dapi il pajament.
+enavos u scuntradas cun pretaisas da la cassa da cumpensaziun AVS
+entaifer 5 onns dapi il pajament.
 
-Art. 14
+Art.
 1
-Ils meds ch'èn necessaris per la reducziun da las premias vegnan Finanziaziun
-finanziads tras:
-a) contribuziuns da la confederaziun;
-b) 1)contribuziuns dal chantun, uschenavant che quellas servan a la
-liberaziun da las contribuziuns federalas.
+... 1)
 2
-.... 2)
+... 2)
+
+14
 
 2. ORGANISAZIUN E PROCEDURA
-Art. 15
+Art. 15 3)
+1
 La regenza surveglia la realisaziun da la reducziun da las premias.
+2
+Ella designescha il post da revisiun tenor l'artitgel 64a alinea 3 LAMal.
 
 Surveglianza
 
-Art. 16 3)
-1
-L'institut d'assicuranza sociala dal chantun Grischun (IASG) exequescha Execuziun
-la reducziun da las premias. Aifer l'IASG exequescha la cassa da 1. post executiv
-cumpensaziun da la AVS la reducziun da las premias.
+Art. 16 4)
+1 5)
+Il IAS exequescha la reducziun da las premias per incumbensa dal Execuziun
+chantun. Entaifer il IAS exequescha la cassa da cumpensaziun da la AVS 1. post executiv
+la reducziun da las premias.
 2
 Las incumbensas vegnan fixadas en ina cunvegna da prestaziun tranter la
-regenza ed il IASG. Il chantun paja a l'IASG ils custs d'administraziun.
+regenza ed il IAS. Il chantun paja al IAS ils custs d'administraziun.
 L'indemnisaziun po vegnir fatga en furma d'ina pauschala dependenta da
 la prestaziun.
-3 4)
+3 6)
 Per persunas senza domicil en il chantun Grischun po la regenza
 delegar l'execuziun da la reducziun da las premias ad in auter post.
-Art. 17 5)
-Sur ina procedura d'invista metta l'administraziun chantunala da taglia a 2. collavuraziun
-l'administradisposiziun a la cassa da cumpensaziun da la AVS las datas dal program da
-ziun chantunala
-da taxaziun dad EED ch'èn necessarias per exequir la reducziun da las da taglia
-premias.
+4 7)
+La regenza po excluder il pajament da summas minimalas.
 
-1) versiun tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
+1) abolì tenor CCG dals 15 da zercladur 2011; PCG 2010/2011, 926; M dal 1. da
+
+mars 2011, 883; mess en vigur cun CR dals 22 da november 2011 per il 1. da
+schaner 2012
 2) abolì tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
-3) versiun tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
-4) integraziun tenor il conclus dal pievel dals 3 da mars 2002; cf. A tar l'art. 1
-5) versiun tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
-
-1-1-2011
+3) versiun tenor CCG dals 15 da zercladur 2011; PCG 2010/2011, 926; M dal 1. da
+mars 2011, 883; mess en vigur cun CR dals 22 da november 2011 per il 1. da
+schaner 2012
+4) versiun tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
+5) versiun tenor CCG dals 15 da zercladur 2011; PCG 2010/2011, 926; M dal 1. da
+mars 2011, 883; mess en vigur cun CR dals 22 da november 2011 per il 1. da
+schaner 2012
+6) versiun tenor CCG dals 15 da zercladur 2011; PCG 2010/2011, 926; M dal 1. da
+mars 2011, 883; mess en vigur cun CR dals 22 da november 2011 per il 1. da
+schaner 2012
+7) integraziun tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
+1-1-2012
 
 7
 
 542.100
 
+Lescha davart l'assicuranza da malsauns e la reducziun da las premias
+
+2. collavuraziun
+da l'administraziun chantunala
+da taglia
+
+Art. 17 1)
+Sur ina procedura d'invista metta l'administraziun chantunala da taglia a
+disposiziun a la cassa da cumpensaziun da la AVS las datas dal program
+da taxaziun dad EED ch'èn necessarias per exequir la reducziun da las
+premias.
+
 3. collavuraziun
-da las
-vischnancas
+da las vischnancas
 
 Meds legals
 
-Lescha davart l'assicuranza da malsauns e la reducziun da las premias
-
-Art. 18 1)
+Art. 18 2)
 1
 Las vischnancas dattan a la cassa da cumpensaziun da la AVS las
 infurmaziuns ch'èn necessarias per la reducziun da las premias.
 2
-Las incumbensas che resultan en las vischnancas adempleschan las
-agenturas AVS tenor las directivas da la cassa da cumpensaziun da la
-AVS.
-3 2)
+Las incumbensas che resultan en las vischnancas vegnan ademplidas da
+las agenturas da la AVS tenor las directivas da la cassa da cumpensaziun
+da la AVS.
+3 3)
 Las vischnancas portan ils custs administrativs ch'èn colliads cun quai.
+quai.
 Art. 19
 1
-Cunter disposiziuns da la cassa da cumpensaziun da la AVS po vegnir
+Cunter disposiziuns da la cassa da cumpensaziun da la AVS poi vegnir
 fatg protesta en scrit e cun motivaziun tar la medema instanza, e quai
 entaifer 30 dis dapi la communicaziun. La procedura da protesta è
 gratuita. I n'exista nagin dretg d'ina indemnisaziun da las partidas.
-2 3)
-Cunter decisiuns da protesta da la cassa da cumpensaziun da la AVS po
-vegnir fatg recurs en scrit tar la dretgira administrativa dal chantun Grischun, e quai entaifer 30 dis dapi la communicaziun.
-III.
+2 4)
+Cunter decisiuns da protesta da la cassa da cumpensaziun da la AVS
+poi vegnir fatg recurs en scrit tar la dretgira administrativa dal chantun
+Grischun, e quai entaifer 30 dis dapi la communicaziun.
 
+III.
 Screening
 mammografic
 
-Furniziun da
-datas
+Program per il screening mammografic 5)
 
-Program per il screening mammografic 4)
-
-Art. 19a 5)
+Art. 19a 6)
 Il chantun realisescha in program per il screening mammografic per
 diagnostitgar a temp il cancer dal sain tenor las directivas da la
 confederaziun, premess che las assicuranzas da malsauns surpiglian ils
 custs dal screening mammografic.
-Art. 19b 6)
-A l'organisaziun, ch'è incumbensada dal chantun da realisar il program
-han las vischnancas da trametter gratuitamain las datas necessarias da
-persunas en furma electronica.
+1) integraziun tenor CCG dals 15 da zercladur 2011, PCG 2010/2011, 926; M dal
 
-1) versiun tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
-2) integraziun tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
-3) versiun
-
-tenor l'agiunta da la lescha davart la giurisdicziun administrativa
+1. da mars 2011, 883; mess en vigur cun CR dals 22 da november 2011 per il
+1. da schaner 2012
+2) versiun tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
+3) versiun tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
+4) integraziun tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
+5) versiun tenor l'agiunta da la lescha davart la giurisdicziun administrativa
 (LGA); CUL 2006, FUC 3318; entrà en vigur il 1. da schaner 2007
-4) integraziun tenor CCG dals 27 d'avust 2009, PCG 2009/2010, 104; M dals 26
-da matg 2009, 5; mess en vigur cun CR dals 23 da mars 2010 per il 1. d'avrigl
-2010
-5) integraziun tenor CCG dals 27 d'avust 2009, PCG 2009/2010, 104; M dals 26
-da matg 2009, 5; mess en vigur cun CR dals 23 da mars 2010 per il 1. d'avrigl
-2010
 6) integraziun tenor CCG dals 27 d'avust 2009, PCG 2009/2010, 104; M dals 26
 da matg 2009, 5; mess en vigur cun CR dals 23 da mars 2010 per il 1. d'avrigl
 2010
 
 8
 
-1-1-2011
+1-1-2012
 
 Lescha davart l'assicuranza da malsauns e la reducziun da las premias
 
-IV.
-
 542.100
 
-Disposiziuns finalas e disposiziuns transitoricas 1)
+Art. 19b 1)
+A l'organisaziun, ch'è incumbensada dal chantun da realisar il program Furniziun da
+han las vischnancas da trametter gratuitamain las datas necessarias da datas
+persunas en furma electronica.
 
-Art. 20 2)
-La regenza relascha las disposiziuns executivas 3) necessarias.
+IV.
+
+Disposiziuns finalas e transitoricas 2)
+
+Art. 20 3)
+La regenza relascha las disposiziuns executivas necessarias. 4)
 
 Execuziun
 
 Art. 21
-La lescha davart l'assicuranza da malsauns dals 26 da settember 1993 4) Aboliziun da
-relaschs
+La lescha davart l'assicuranza da malsauns dals 26 da settember 1993 5) Aboliziun
+da relaschs
 vegn abolida.
-Art. 21a 5)
-La lescha davart contribuziuns da maternitad dals 8 da december 1991 6) Midada dal dretg
-vertent
+Art. 21a 6)
+La lescha davart contribuziuns da maternitad dals 8 da december 1991 7) Midada dal
+dretg vertent
 vegn midada sco suonda:
 Art. 4 al. 2 lit. c
 abolì
 Art. 22
-Per eruir l'obligaziun da s'assicurar po la regenza obligar ils assicuraders – Registraziun da
+Per eruir l'obligaziun da s'assicurar po la regenza obligar las assicuranzas Registraziun da
 da las
-en reguard a l'entrada en vigur da la lescha – da consegnar a las l'effectiv
-persunas
-vischnancas ina glista da las persunas ch'èn assicuradas per la tgira da assicuradas
+– en reguard a l'entrada en vigur da la lescha – da consegnar a las l'effectiv
+persunas assivischnancas ina glista da las persunas ch'èn assicuradas per la tgira da curadas
 malsauns.
-Art. 23
-Questa lescha vegn messa en vigur 7) da la regenza suenter ch'ella è Entrada en vigur
-vegnida acceptada dal pievel ed approvada da la confederaziun.
 
-1) versiun tenor CCG dals 27 d'avust 2009; PCG 2009/2010, 104; M dals 26 da
+1) integraziun tenor CCG dals 27 d'avust 2009, PCG 2009/2010, 104; M dals 26
 
+da matg 2009, 5; mess en vigur cun CR dals 23 da mars 2010 per il 1. d'avrigl
+2010
+2) integraziun tenor CCG dals 27 d'avust 2009, PCG 2009/2010, 104; M dals 26
+da matg 2009, 5; mess en vigur cun CR dals 23 da mars 2010 per il 1. d'avrigl
+2010
+3) versiun tenor CCG dals 27 d'avust 2009; PCG 2009/2010, 104; M dals 26 da
 matg 2009, 5; mess en vigur cun CR dals 23 da mars 2010 per il 1. d'avrigl
 2010
-2) versiun tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
-3) DG 542.120
-4) CUL 1993, 2860
-5) integraziun tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
-6) DG 548.200
-7) messa en vigur cun CR dals 5 da december1995 per il 1. da schaner l996
-1-1-2011
+4) versiun tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
+5) DG 542.120
+6) CUL 1993, 2860
+7) integraziun tenor il conclus dal pievel dals 3 da mars 2002; vesair A tar l'art. 1
+1-1-2012
 
 9
+
+542.100
+
+Lescha davart l'assicuranza da malsauns e la reducziun da las premias
+
+Applicaziun dal
+dretg vegl
+
+Art. 22a 1)
+Per premias e per participaziuns als custs pendentas, da las qualas il
+termin da pajament è scadì avant l'entrada en vigur da questa revisiun
+parziala, vegn applitgada la procedura tenor il dretg vegl.
+
+Entrada en vigur
+
+Art. 23
+Questa lescha vegn messa en vigur da la regenza suenter ch'ella è vegnida
+acceptada dal pievel ed approvada da la confederaziun. 2)
+
+1) DG 548.200
+2) integraziun tenor CCG dals 15 da zercladur 2011, PCG 2010/2011, 926; M dal
+
+1. da mars 2011, 883; mess en vigur cun CR dals 22 da november 2011 per il
+1. da schaner 2012
+
+10
+
+1-1-2012
