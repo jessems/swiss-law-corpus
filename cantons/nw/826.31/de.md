@@ -3,185 +3,131 @@ jurisdiction: "NW"
 number: "826.31"
 title: "Vollzugsverordnung zum Gesetz über das Halten von Hunden"
 lang: "de"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/63732/de"
+version: "2012-01-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/826.31/versions/695/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12168"
-format: "pdf"
+format: "lexwork"
 ---
 
-826.31 Vollzugsverordnung zum Gesetz über das Halten von Hunden
-(Hundeverordnung)
-vom 21. Dezember 2004 1
+826.31
+
+Vollzugsverordnung<br>zum Gesetz über das Halten von Hunden \*
+
+(Hundeverordnung, HuV)
+
+vom 21.12.2004 (Stand 01.01.2012)
+
 Der Regierungsrat von Nidwalden,
-gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 10, 12, 17 und 20 des Gesetzes vom 4. Februar 2004
-über das Halten von Hunden (Hundegesetz) 2 ,
+
+gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 10, 12, 17 und 20 des Gesetzes vom 4. Februar 2004 über das Halten von Hunden (Hundegesetz)[^1],
+
 beschliesst:
-§ 1
 
-Amt für Justiz 8
+###### § 1 \* Amt für Justiz
 
-1 Das Amt für Justiz hat insbesondere folgende Aufgaben:
+<sup>1</sup> Das Amt für Justiz hat insbesondere folgende Aufgaben:
 
-1.
+- 1. das Führen des Hundeverzeichnisses in Zusammenarbeit mit einer externen Datenbank;
+- 2. die Veranlagung und den Bezug der Hundesteuer;
+- 3. die Unterbringung und Pflege streunender Hunde.
 
-das Führen des Hundeverzeichnisses in Zusammenarbeit mit einer externen Datenbank;
+<sup>2</sup> In Fachfragen und bei Verfügungen gemäss Art. 9 Abs. 2 des Hundegesetzes konsultiert es die Kantonstierärztin oder den Kantonstierarzt.
 
-2.
+###### § 2 \* Kantonstierärztin, Kantonstierarzt
 
-die Veranlagung und den Bezug der Hundesteuer;
+<sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt ist die Meldestelle für Angriffe und Aggressionsverhalten durch Hunde gemäss Art. 5 des Hundegesetzes beziehungsweise Art. 78 der eidgenössischen Tierschutzverordnung[^2]. \*
 
-3.
+<sup>2</sup> Sie oder er ist insbesondere zuständig für:
 
-die Unterbringung und Pflege streunender Hunde.
+- 1. die Anordnung von Massnahmen (Art. 6 Hundegesetz);
+- 2. die Erteilung und den Entzug der Bewilligung zur gewerbsmässigen Zucht (Art. 10 Hundegesetz);
+- 3. die Abklärung bei Verdacht einer auf Aggressivität zielenden Zucht von Hunden (Art. 11 Hundegesetz);
+- 4. die Anordnung tierärztlicher Kontrollen (Art. 13 Hundegesetz);
+- 5. alle Massnahmen und Entscheide zu treffen, die nicht ausdrücklich einer anderen Instanz zugewiesen sind.
 
-2 In Fachfragen und bei Verfügungen gemäss Art. 9 Abs. 2 des Hundegesetzes konsultiert es die Kantonstierärztin
-oder den Kantonstierarzt.
+###### § 3 Zuchtbewilligung
 
-§ 2
+<sup>1</sup> Die Bewilligung zur gewerbsmässigen Zucht von Hunden wird erteilt, wenn:
 
-Kantonstierärztin, Kantonstierarzt 8
+- 1. die Vorschriften der Tierschutz-[^3] und der Tierseuchengesetzgebung[^4] eingehalten sind;
+- 2. eine fachgerechte Betreuung und die Sozialisierung der Welpen mit Mensch und Umwelt gesichert sind;
+- 3. die Welpen auf ihren zukünftigen Platz vorbereitet werden.
 
-1 Die Kantonstierärztin oder der Kantonstierarzt ist die Meldestelle für Angriffe und Bedrohungen durch Hunde gemäss
-Art. 5 des Hundegesetzes sowie Art. 34a und 34b der eidgenössischen Tierschutzverordnung 9 .
-2 Sie oder er ist insbesondere zuständig für:
+###### § 4 \* Meldepflicht
 
-1.
+<sup>1</sup> Hunde müssen spätestens drei Monate nach der Geburt von der Halterin oder dem Halter dem Amt für Justiz gemeldet werden.
 
-die Anordnung von Massnahmen (Art. 6 Hundegesetz);
+<sup>2</sup> Änderungen von Name und Adresse der Halterin oder des Halters sind dem Amt für Justiz zu melden. Die Daten werden in der externen Datenbank erfasst.
 
-2.
+###### § 5 Kennzeichnung
 
-die Erteilung und den Entzug der Bewilligung zur gewerbsmässigen Zucht (Art. 10 Hundegesetz);
+<sup>1</sup> Die Hunde werden mit einem Mikrochip gekennzeichnet.
 
-3.
+<sup>2</sup> Die Mikrochips sind durch Tierärztinnen oder Tierärzte einzusetzen. Diese melden die gekennzeichneten Hunde der externen Datenbank.
 
-die Abklärung bei Verdacht einer auf Aggressivität zielenden Zucht von Hunden (Art. 11 Hundegesetz);
+###### § 5a \* Hundeausweis
 
-4.
+<sup>1</sup> Die Verpflichtung, den Hundeausweis vorzulegen und die erforderlichen Auskünfte zu erteilen, besteht gegenüber den seuchenpolizeilichen Organen, der Kantonspolizei und dem Amt für Justiz.
 
-die Anordnung tierärztlicher Kontrollen (Art. 13 Hundegesetz);
+###### § 6 Steuerverwendung 1. Anteil von Kanton und Gemeinden
 
-5.
+<sup>1</sup> Die Hundesteuer ist je zur Hälfte für die Aufwendungen der Gemeinden und des Kantons zu verwenden.
 
-alle Massnahmen und Entscheide zu treffen, die nicht ausdrücklich einer anderen Instanz zugewiesen sind.
+<sup>2</sup> Der Anteil der Gemeinden wird zu einem Drittel nach der Anzahl Hunde und zu zwei Dritteln nach der Anzahl eingerichteter Hundekotsammler und Hundetoiletten aufgeteilt. Hundetoiletten werden mit einem Faktor 3 gewichtet.
 
-§ 3
+###### § 7 2. Verwendung des Anteils des Kantons
 
-Zuchtbewilligung
+<sup>1</sup> Der Kanton verwendet die Mittel:
 
-Die Bewilligung zur gewerbsmässigen Zucht von Hunden wird erteilt, wenn:
-1.
+- 1. für die Kosten des Vollzugs;
+- 2. für die Kosten der Unterbringung von Findelhunden;
+- 3. zur Unterstützung von Kursen zur Hundehaltung oder Hundeerziehung, welche von Organisationen durchgeführt werden, die nach allgemein anerkannten Richtlinien arbeiten.
 
-die Vorschriften der Tierschutz- 3 und der Tierseuchengesetzgebung 4 eingehalten sind;
+<sup>2</sup> Das Amt für Justiz entscheidet über Beitragsgesuche auf Antrag der Kantonstierärztin beziehungsweise des Kantonstierarztes.
 
-2.
+###### § 8 Gebühren
 
-eine fachgerechte Betreuung und die Sozialisierung der Welpen mit Mensch und Umwelt gesichert sind;
+<sup>1</sup> Die Gebühren richten sich nach der Gebührengesetzgebung[^5] und dem Gebührentarif des Laboratoriums der Urkantone.
 
-3.
+###### § 8a \* Übergangsbestimmung für tätowierte Hunde
 
-die Welpen auf ihren zukünftigen Platz vorbereitet werden.
+<sup>1</sup> Hunde, die vor dem 1. Januar 2005 geboren und mit einer deutlich lesbaren Tätowierung versehen sind, müssen nicht neu gekennzeichnet werden, sofern die Nummer der Tätowierung und die Daten gemäss Art. 16 Abs. 3 der Tierseuchenverordnung[^6] von einem Tierarzt bis am 30. Juni 2005 der externen Datenbank gemeldet werden.
 
-§ 4
+###### § 9 Inkrafttreten
 
-Meldepflicht 7
-
-1 Hunde müssen spätestens drei Monate nach der Geburt von der Halterin oder dem Halter dem Amt für Justiz
-gemeldet werden.
-2 Änderungen von Name und Adresse der Halterin oder des Halters sind dem Amt für Justiz zu melden. Die Daten
-werden in der externen Datenbank erfasst.
-
-§ 5
-
-Kennzeichnung
-
-1 Die Hunde werden mit einem Mikrochip gekennzeichnet.
-2 Die Mikrochips sind durch Tierärztinnen oder Tierärzte einzusetzen. Diese melden die gekennzeichneten Hunde der
-externen Datenbank.
-
-§ 6
-
-Steuerverwendung
-1. Anteil von Kanton und Gemeinden
-
-1 Die Hundesteuer ist je zur Hälfte für die Aufwendungen der Gemeinden und des Kantons zu verwenden.
-
-2 Der Anteil der Gemeinden wird zu einem Drittel nach der Anzahl Hunde und zu zwei Dritteln nach der Anzahl
-eingerichteter Hundekotsammler und Hundetoiletten aufgeteilt. Hundetoiletten werden mit einem Faktor 3 gewichtet.
-
-§ 7
-
-2. Verwendung des Anteils des Kantons
-
-1 Der Kanton verwendet die Mittel:
-
-1.
-
-für die Kosten des Vollzugs;
-
-2.
-
-für die Kosten der Unterbringung von Findelhunden;
-
-3.
-
-zur Unterstützung von Kursen zur Hundehaltung oder Hundeerziehung, welche von Organisationen durchgeführt
-werden, die nach allgemein anerkannten Richtlinien arbeiten.
-
-2 Das Amt für Justiz entscheidet über Beitragsgesuche auf Antrag der Kantonstierärztin beziehungsweise des
-Kantonstierarztes.
-
-§ 8
-
-Gebühren
-
-Die Gebühren richten sich nach der Gebührengesetzgebung 5 und dem Gebührentarif des Laboratoriums der
-Urkantone.
-§ 8a
-
-Übergangsbestimmung für tätowierte Hunde 7
-
-Hunde, die vor dem 1. Januar 2005 geboren und mit einer deutlich lesbaren Tätowierung versehen sind, müssen nicht
-neu gekennzeichnet werden, sofern die Nummer der Tätowierung und die Daten gemäss Art. 16 Abs. 3 der
-Tierseuchenverordnung 6 von einem Tierarzt bis am 30. Juni 2005 der externen Datenbank gemeldet werden.
-§ 9
-
-Inkrafttreten
-
-Diese Verordnung tritt am 1. Januar 2005 in Kraft.
-Endnoten
-1
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2005 in Kraft.
 
 A 2004, 2150
 
-2
+# Änderungstabelle - Nach Beschluss
 
-NG 826.3
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 21.12.2004 | 01.01.2005 | Erlass | Erstfassung | A 2004, 2150 |
+| 05.04.2005 | 15.04.2005 | § 4 | totalrevidiert | A 2005, 548 |
+| 05.04.2005 | 15.04.2005 | § 8a | eingefügt | A 2005, 548 |
+| 05.12.2006 | 01.01.2007 | § 1 | totalrevidiert | A 2006, 2101 |
+| 05.12.2006 | 01.01.2007 | § 2 | totalrevidiert | A 2006, 2101 |
+| 13.12.2011 | 01.01.2012 | Erlasstitel | geändert | A 2011, 1783 |
+| 13.12.2011 | 01.01.2012 | § 2 Abs. 1 | geändert | A 2011, 1783 |
+| 13.12.2011 | 01.01.2012 | § 5a | eingefügt | A 2011, 1783 |
 
-3
+# Änderungstabelle - Nach Artikel
 
-SR 455
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 21.12.2004 | 01.01.2005 | Erstfassung | A 2004, 2150 |
+| Erlasstitel | 13.12.2011 | 01.01.2012 | geändert | A 2011, 1783 |
+| § 1 | 05.12.2006 | 01.01.2007 | totalrevidiert | A 2006, 2101 |
+| § 2 | 05.12.2006 | 01.01.2007 | totalrevidiert | A 2006, 2101 |
+| § 2 Abs. 1 | 13.12.2011 | 01.01.2012 | geändert | A 2011, 1783 |
+| § 4 | 05.04.2005 | 15.04.2005 | totalrevidiert | A 2005, 548 |
+| § 5a | 13.12.2011 | 01.01.2012 | eingefügt | A 2011, 1783 |
+| § 8a | 05.04.2005 | 15.04.2005 | eingefügt | A 2005, 548 |
 
-4
-
-SR 916.40
-
-5
-
-NG 265.5
-
-6
-
-SR 916.401
-
-7
-
-Fassung gemäss Regierungsratsbeschluss vom 5. April 2005, A 2005, 548; in Kraft seit 15. April 2005
-
-8
-
-Fassung gemäss Regierungsratsbeschluss vom 5. Dezember 2006, A 2006, 2101; in Kraft seit 1. Januar 2007
-
-9
-
-SR 455.1
+[^1]: NG 826.3
+[^2]: SR 455.1
+[^3]: SR 455
+[^4]: SR 916.40
+[^5]: NG 265.5
+[^6]: SR 916.401
