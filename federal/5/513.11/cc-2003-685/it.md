@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/685"
 title: "Ordinanza del 26 novembre 2003 sull'organizzazione dell'esercito (OOE)"
 short: "OOE"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/685/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-685-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’organizzazione dell’esercito
 513.11
 
 (OOE)
-del 26 novembre 2003 (Stato 1° gennaio 2011)
+del 26 novembre 2003 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 60 capoverso 3 e 150 capoverso 1 della legge militare del
@@ -58,11 +58,9 @@ d.
 
 l’effettivo regolamentare dei singoli corpi di truppa e delle singole formazioni.
 
-3 La riserva di prontezza dei corpi di truppa e delle formazioni ammonta complessi-
+3 La riserva di prontezza dei corpi di truppa e delle formazioni ammonta comples-
 
-vamente al 15 per cento al massimo dell’effettivo regolamentare dell’esercito. Il
-DDPS stabilisce la riserva di prontezza dei singoli corpi di truppa e delle singole
-formazioni.
+sivamente al 5 per cento al massimo dell’effettivo regolamentare dell’esercito. Il
 
 RU 2003 4731
 1
@@ -82,6 +80,8 @@ Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
 
 Organizzazione dell’esercito
 
+DDPS stabilisce la riserva di prontezza dei singoli corpi di truppa e delle singole
+formazioni.5
 4 È consentito creare o mantenere unicamente le funzioni per le quali sussiste una
 
 chiara concezione d’impiego, per le quali sono a disposizione il personale e i mezzi
@@ -97,7 +97,7 @@ a.
 
 gli specialisti amministrativi: persone soggette all’obbligo di prestare servizio militare le quali, in base alle loro particolari conoscenze, sono regolarmente impiegate come specialisti nell’amministrazione del settore dipartimentale Difesa del DDPS;
 
-b.5 gli assegnati conformemente all’articolo 6 LM;
+b.6 gli assegnati conformemente all’articolo 6 LM;
 c.
 
 i beneficiari di un congedo per l’estero: persone soggette all’obbligo di prestare servizio militare beneficiarie di un congedo per l’estero e soggiornanti
@@ -110,7 +110,7 @@ i dispensati: persone soggette all’obbligo di prestare servizio militare dispe
 e.
 
 i temporanei: persone soggette all’obbligo di prestare servizio militare la cui
-situazione personale, ai sensi dell’articolo 66 dell’ordinanza del 19 novembre 20036 concernente l’obbligo di prestare servizio militare, non è ordinata
+situazione personale, ai sensi dell’articolo 66 dell’ordinanza del 19 novembre 20037 concernente l’obbligo di prestare servizio militare, non è ordinata
 e che per tale ragione non possono, provvisoriamente, essere impiegate in
 una funzione presso la truppa;
 
@@ -129,6 +129,22 @@ dell’esercito è assicurato.
 3 È consentito chiamare in servizio le persone soggette all’obbligo di prestare servi-
 
 zio militare di cui al capoverso 1 lettera e unicamente per servizi nell’amministrazione del settore dipartimentale Difesa del DDPS.
+
+5
+6
+7
+
+2
+
+Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2012
+(RU 2010 6101).
+Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5047).
+RS 512.21
+
+513.11
+
+Ordinanza
+
 Art. 4
 
 Struttura dell’esercito
@@ -137,27 +153,12 @@ Struttura dell’esercito
 
 delle formazioni, è stabilita nell’appendice.
 2 La struttura comprende segnatamente:
-5
-6
-
-2
-
-Nuovo testo giusta il n. I dell’O del 3 dic. 2004 (RU 2004 5047).
-RS 512.21
-
-513.11
-
-Ordinanza
 
 a.
 
 il numero dei corpi di truppa e delle formazioni;
 
-b.
-
-la designazione, il numero della formazione, la subordinazione e il segno
-convenzionale di ogni elemento della struttura;
-
+b.8 la designazione, il numero della formazione e la subordinazione di ogni elemento della struttura;
 c.
 
 l’attribuzione completa o parziale degli elementi della struttura all’esercito
@@ -166,11 +167,11 @@ attivo o alla riserva.
 3 Le brigate, le regioni territoriali, le formazioni d’addestramento e la Sicurezza
 
 militare sono Grandi Unità; le regioni della polizia militare sono corpi di truppa e i
-distaccamenti sono unità di truppa.7
+distaccamenti sono unità di truppa.9
 4 Il DDPS disciplina le subordinazioni particolari dei corpi di truppa e delle forma-
 
 zioni nei settori dell’istruzione e degli affari concernenti il personale.
-Art. 58
+Art. 510
 Art. 6
 
 Designazione del grado dopo il proscioglimento dagli obblighi
@@ -183,13 +184,13 @@ l’ultimo grado rivestito accompagnandolo con l’indicazione «prosciolto dagl
 a.
 
 i militari che sono stati esclusi dal servizio militare o dall’esercito in virtù
-della legge militare o del codice penale militare del 13 giugno 19279;
+della legge militare o del codice penale militare del 13 giugno 192711;
 
 b.
 
 il personale militare il cui rapporto di lavoro presso il DDPS è stato disdetto
 in virtù dell’articolo 12 capoversi 6 lettere a–d o 7 della legge del 24 marzo
-200010 sul personale federale.
+200012 sul personale federale.
 
 Art. 7
 
@@ -197,59 +198,65 @@ Esecuzione
 
 Il DDPS emana le disposizioni esecutive necessarie ed è incaricato dell’esecuzione
 della presente ordinanza.
-Art. 8
 
-Diritto vigente: abrogazione
-
-Sono abrogate:
-
-7
 8
 9
 10
 11
 12
 
-a.
-
-l’ordinanza del 16 novembre 199411 sull’organizzazione dell’esercito;
-
-b.
-
-l’ordinanza del 22 giugno 199412 sullo stato maggiore dell’esercito.
-
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen 2012
+(RU 2011 6195).
 Abrogato dal n. I dell’O del 27 nov. 2009, in vigore dal 1° gen. 2010 (RU 2009 6499).
 Nuovo testo giusta il n. I dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 6101).
 RS 321.0
 RS 172.220.1
-[RU 1995 706, 1996 163 248, 1997 2625, 1999 885, 2000 85 2860, 2001 3333,
-2002 723 all. 2 n. 5]
-[RU 1994 2890, 1995 4139, 1997 11]
 
 3
 
 513.11
-Art. 9
 
 Organizzazione dell’esercito
+
+Art. 8
+
+Diritto vigente: abrogazione
+
+Sono abrogate:
+a.
+
+l’ordinanza del 16 novembre 199413 sull’organizzazione dell’esercito;
+
+b.
+
+l’ordinanza del 22 giugno 199414 sullo stato maggiore dell’esercito.
+
+Art. 9
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2004.
 
+13
+14
+
 4
+
+[RU 1995 706, 1996 163 248, 1997 2625, 1999 885, 2000 85 2860, 2001 3333,
+2002 723 all. 2 n. 5]
+[RU 1994 2890, 1995 4139, 1997 11]
 
 Ordinanza
 
 513.11
-Appendice13
+Appendice15
 (art. 4 cpv. 1)
 
-13
+15
 
 La presente appendice, e le sue modifiche, non sono pubblicate nella RU (vedi RU 2004
-5047, 2005 5253, 2007 79 5253, 2008 6449, 2009 6499, 2010 6101).
+5047, 2005 5253, 2007 79 5253, 2008 6449, 2009 6499, 2010 6101, 2011 6195).
 
 5
 
