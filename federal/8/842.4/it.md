@@ -4,8 +4,8 @@ sr: "842.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/60"
 title: "Ordinanza dell'UFAB del 27 gennaio 2004 concernente i limiti dei costi e gli importi dei mutui per gli oggetti locativi o in proprietà"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-60-20090101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-60-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ per gli oggetti locativi o in proprietà
 
 842.4
 
-del 27 gennaio 2004 (Stato 1° gennaio 2009)
+del 27 gennaio 2004 (Stato 1° gennaio 2012)
 
 L’Ufficio federale delle abitazioni (UFAB),
 visti gli articoli 8 capoverso 2, 16 capoverso 2 e 24 capoverso 4 della legge federale
@@ -64,48 +64,49 @@ Abitazione di 3 vani
 Abitazione di 4 vani
 Abitazione di 5 vani
 
-135 000
-195 000
-265 000
-330 000
-400 000
-
-160 000
-225 000
-295 000
-365 000
-450 000
-
-185 000
-255 000
-330 000
-405 000
-490 000
-
+140 000
 205 000
 280 000
-360 000
-445 000
-540 000
+345 000
+420 000
 
-225 000
-305 000
-390 000
-480 000
-575 000
+170 000
+235 000
+310 000
+385 000
+475 000
 
-250 000
-335 000
-425 000
-520 000
-620 000. 2
+190 000
+265 000
+345 000
+420 000
+510 000
+
+215 000
+290 000
+375 000
+465 000
+560 000
+
+230 000
+315 000
+400 000
+495 000
+590 000
+
+260 000
+345 000
+440 000
+535 000
+640 000
+.2
 
 RU 2004 659
 1
 RS 842
 2
-Nuovo testo giusta il n. I dell'O dell'UFAB del 9 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6147).
+Nuovo testo giusta il n. I dell’O dell’UFAB del 7 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6263).
 
 1
 
@@ -143,35 +144,36 @@ Abitazione di 3 vani
 Abitazione di 4 vani
 Abitazione di 5 vani
 
-245 000
-305 000
-365 000
-430 000
-
-270 000
-335 000
-405 000
-480 000
-
-300 000
-365 000
-445 000
-520 000
-
+265 000
 330 000
 400 000
-485 000
-570 000
+470 000
 
-360 000
-435 000
+295 000
+365 000
+440 000
+525 000
+
+325 000
+395 000
+480 000
+560 000
+
+355 000
+430 000
 525 000
 615 000
 
 385 000
 465 000
 560 000
-655 000. 4
+660 000
+
+410 000
+500 000
+600 000
+700 000
+.4
 
 2 Per i mutui diretti e i mutui di fondi di rotazione accordati per le case a schiera e le
 
@@ -195,25 +197,30 @@ Abitazione di 3 vani
 Abitazione di 4 vani
 Abitazione di 5 vani
 
-400 000
-450 000
-545 000
+430 000
+480 000
+585 000
 
-440 000
-505 000
-600 000
+470 000
+540 000
+640 000
 
-490 000
+520 000
+595 000
+705 000
+
 560 000
-665 000
+655 000
+770 000
 
-530 000
-620 000
-725 000
+600 000
+705 000
+820 000
 
-570 000 615 000
-670 000 725 000
-780 000 845 000. 5
+645 000
+760 000
+885 000
+.5
 
 3 In caso di acquisto di un oggetto in proprietà di più di cinque anni, i limiti dei costi
 sono ridotti, se si tratta di oggetti mantenuti normalmente, come segue:
@@ -234,6 +241,23 @@ c.
 
 tive di fideiussione ipotecaria, l’UFAB può aumentare i limiti dei costi nella misura
 del 15 per cento al massimo.
+
+3
+4
+5
+
+2
+
+Nuovo testo giusta il n. I dell’O dell’UFAB del 27 feb. 2007 (RU 2007 679).
+Nuovo testo giusta il n. I dell’O dell’UFAB del 7 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6263).
+Nuovo testo giusta il n. I dell’O dell’UFAB del 7 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6263).
+
+842.4
+
+Oggetti locativi o in proprietà. Limiti dei costi e importi dei mutui
+
 Art. 5
 
 Limiti dei costi per le aree di parcheggio e i locali secondari
@@ -243,26 +267,10 @@ Limiti dei costi per le aree di parcheggio e i locali secondari
 oggetti in proprietà, i costi d’impianto computabili non possono superare i livelli
 seguenti secondo la graduatoria:
 
-3
-4
-5
-
-2
-
-Nuovo testo giusta il n. I dell’O dell’UFAB del 27 feb. 2007 (RU 2007 679).
-Nuovo testo giusta il n. I dell'O dell’UFAB del 9 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6147).
-Nuovo testo giusta il n. I dell'O dell’UFAB del 9 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6147).
-
-Oggetti locativi o in proprietà. Limiti dei costi e importi dei mutui
-
 Garage o parcheggio in un’autorimessa
 Parcheggio coperto
 Parcheggio all’aperto
 Locale secondario
-
-842.4
 
 Livello I + II
 
@@ -270,20 +278,21 @@ Livello III + IV
 
 Livello V + VI
 
-26 000
-15 000
-5 000
-12 000
+27 000
+16 000
+6 000
+13 000
 
-29 000
-18 000
-7 000
-15 000
+30 000
+19 000
+8 000
+16 000
 
-32 000
-21 000
+33 000
+22 000
 10 000
-18 000 .6
+19 000
+.6
 
 2 Di regola, i costi d’impianto computabili per le abitazioni locative corrispondono
 
@@ -298,16 +307,16 @@ Art. 67
 
 Aumento dei limiti dei costi per misure speciali
 
-1 I limiti dei costi fissati agli articoli 3 e 4 sono aumentati nella misura del 5 percen-
+1 I limiti dei costi fissati agli articoli 3 e 4 sono aumentati nella misura del 10 per
 
-to al massimo per:
+cento al massimo per:
 a.
 
 misure speciali di tecnica energetica;
 
 b.
 
-misure edilizie speciali adeguate alle esigenze delle persone anziane o invalide.
+misure edilizie speciali adeguate alle esigenze delle persone anziane o invalide.8
 
 2 Può essere concesso un supplemento qualora condizioni di costruzione sfavorevoli
 
@@ -321,6 +330,23 @@ Mutui per le abitazioni locative
 1 Per la costruzione di abitazioni locative nuove vengono versati i seguenti importi
 
 sotto forma di mutui:
+6
+7
+8
+
+Nuovo testo giusta il n. I dell’O dell’UFAB del 7 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6263).
+Nuovo testo giusta il n. I dell'O dell’UFAB del 9 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6147).
+Nuovo testo giusta il n. I dell’O dell’UFAB del 7 dic. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6263).
+
+3
+
+842.4
+
+Condizioni d'abitazione
+
 a.
 
 abitazione di 2 vani
@@ -348,20 +374,6 @@ abitazione di 5 vani
 2 Per le abitazioni di 1 vano vengono versati mutui soltanto in casi eccezionali. Il
 
 mutuo ammonta a 50 000 franchi al massimo.
-6
-7
-
-Nuovo testo giusta il n. I dell'O dell’UFAB del 9 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6147).
-Nuovo testo giusta il n. I dell'O dell’UFAB del 9 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6147).
-
-3
-
-842.4
-
-Condizioni d'abitazione
-
 3 Per il rinnovo di abitazioni locative esistenti, il mutuo ammonta al massimo al
 
 75 percento degli investimenti per migliorie di valorizzazione riconosciuti come tali

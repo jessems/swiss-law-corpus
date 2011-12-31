@@ -4,8 +4,8 @@ sr: "842.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/60"
 title: "Verordnung des BWO vom 27. Januar 2004 über die Kostenlimiten und Darlehensbeträge für Miet- und Eigentumsobjekte"
 lang: "de"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20090101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-60-20090101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/60/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-60-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -62,48 +62,48 @@ Stufe VI
 4-Zimmerwohnung
 5-Zimmerwohnung
 
-135 000
-195 000
-265 000
-330 000
-400 000
-
-160 000
-225 000
-295 000
-365 000
-450 000
-
-185 000
-255 000
-330 000
-405 000
-490 000
-
+140 000
 205 000
 280 000
-360 000
-445 000
-540 000
+345 000
+420 000
 
-225 000
-305 000
-390 000
-480 000
-575 000
+170 000
+235 000
+310 000
+385 000
+475 000
 
-250 000
-335 000
-425 000
-520 000
-620 000.2
+190 000
+265 000
+345 000
+420 000
+510 000
+
+215 000
+290 000
+375 000
+465 000
+560 000
+
+230 000
+315 000
+400 000
+495 000
+590 000
+
+260 000
+345 000
+440 000
+535 000
+640 000.2
 
 AS 2004 659
 1
 SR 842
 2
-Fassung gemäss Ziff. I der V des BWO vom 9. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6147).
+Fassung gemäss Ziff. I der V des BWO vom 7. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6263).
 
 1
 
@@ -141,35 +141,35 @@ Stufe VI
 4-Zimmerwohnung
 5-Zimmerwohnung
 
-245 000
-305 000
-365 000
-430 000
-
-270 000
-335 000
-405 000
-480 000
-
-300 000
-365 000
-445 000
-520 000
-
+265 000
 330 000
 400 000
-485 000
-570 000
+470 000
 
-360 000
-435 000
+295 000
+365 000
+440 000
+525 000
+
+325 000
+395 000
+480 000
+560 000
+
+355 000
+430 000
 525 000
 615 000
 
 385 000
 465 000
 560 000
-655 000.4
+660 000
+
+410 000
+500 000
+600 000
+700 000.4
 
 2 Bei Reihen- und Einfamilienhäusern können für Direktdarlehen und Fonds-de-
 
@@ -192,29 +192,29 @@ Stufe VI
 4-Zimmerwohnung
 5-Zimmerwohnung
 
-400 000
-450 000
-545 000
+430 000
+480 000
+585 000
 
-440 000
-505 000
-600 000
+470 000
+540 000
+640 000
 
-490 000
+520 000
+595 000
+705 000
+
 560 000
-665 000
+655 000
+770 000
 
-530 000
-620 000
-725 000
+600 000
+705 000
+820 000
 
-570 000
-670 000
-780 000
-
-615 000
-725 000
-845 000.5
+645 000
+760 000
+885 000.5
 
 3 Beim Erwerb eines mehr als fünf Jahre alten Eigentumsobjektes werden die Kosten
 
@@ -242,10 +242,10 @@ gefördert werden, kann das BWO die Kostenlimiten um bis zu 15 Prozent erhöhen.
 2
 
 Fassung gemäss Ziff. I der V des BWO vom 27. Febr. 2007 (AS 2007 679).
-Fassung gemäss Ziff. I der V des BWO vom 9. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6147).
-Fassung gemäss Ziff. I der V des BWO vom 9. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6147).
+Fassung gemäss Ziff. I der V des BWO vom 7. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6263).
+Fassung gemäss Ziff. I der V des BWO vom 7. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6263).
 
 842.4
 
@@ -270,20 +270,20 @@ Stufe III + IV
 
 Stufe V + VI
 
-26 000
-15 000
-5 000
-12 000
+27 000
+16 000
+6 000
+13 000
 
-29 000
-18 000
-7 000
-15 000
+30 000
+19 000
+8 000
+16 000
 
-32 000
-21 000
+33 000
+22 000
 10 000
-18 000.6
+19 000.6
 
 2 Für Mietwohnungen können in der Regel für jede Wohnung die Kosten für einen
 
@@ -298,7 +298,7 @@ Art. 67
 
 Erhöhung der Kostenlimiten für spezielle Massnahmen
 
-1 Die Kostenlimiten nach den Artikeln 3 und 4 werden je um höchstens 5 Prozent
+1 Die Kostenlimiten nach den Artikeln 3 und 4 werden je um höchstens 10 Prozent
 
 erhöht für:
 a.
@@ -307,7 +307,7 @@ spezielle energietechnische Massnahmen;
 
 b.
 
-spezielle alters- und behindertengerechte bauliche Massnahmen.
+spezielle alters- und behindertengerechte bauliche Massnahmen.8
 
 2 Für spezielle bauliche Massnahmen wegen ungünstiger Bauverhältnisse kann ein
 
@@ -318,12 +318,26 @@ Art. 7
 
 Darlehen für Mietwohnungen
 
-1 Für neu erstellte Mietwohnungen werden folgende Beträge als Darlehen ausgerich-
+1 Für neu erstellte Mietwohnungen werden folgende Beträge als Darlehen ausge-
 
-tet:
+richtet:
 
 6
 7
+8
+
+Fassung gemäss Ziff. I der V des BWO vom 7. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6263).
+Fassung gemäss Ziff. I der V des BWO vom 9. Dez. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 6147).
+Fassung gemäss Ziff. I der V des BWO vom 7. Dez. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 6263).
+
+3
+
+842.4
+
+Wohnverhältnisse
 
 a.
 
@@ -348,17 +362,6 @@ d.
 5-Zimmerwohnung
 
 135 000
-
-Fassung gemäss Ziff. I der V des BWO vom 9. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6147).
-Fassung gemäss Ziff. I der V des BWO vom 9. Dez. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 6147).
-
-3
-
-842.4
-
-Wohnverhältnisse
 
 2 Für 1-Zimmerwohnungen werden nur in Ausnahmefällen Darlehen ausgerichtet.
 
