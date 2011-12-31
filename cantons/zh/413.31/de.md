@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.31"
 title: "Einführungsgesetz zum Bundesgesetz über die Berufsbildung"
 lang: "de"
-version: "2011-01-01"
-source: "https://zh.odat.ch/cc/413.31-072.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/413.31-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23081"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -187,6 +187,18 @@ Der Bildungsrat
 
 <sup>3</sup> Im Übrigen gelten die Bestimmungen des kantonalen Personalrechts.
 
+###### § 14a[^6] Entzug des Lehrdiploms
+
+<sup>1</sup> Die Direktion kann ein im Kanton Zürich verliehenes Lehrdiplom entziehen, wenn eine Lehrperson ihre Berufspflichten wiederholt oder schwer verletzt hat oder wenn ihre Vertrauenswürdigkeit in anderer Weise schwer beeinträchtigt erscheint, insbesondere wegen Verurteilung zu einer Freiheits- oder Geldstrafe infolge eines Verbrechens oder Vergehens.
+
+<sup>2</sup> Bei einer Verurteilung infolge eines Verbrechens oder Vergehens gegen die sexuelle Integrität von Kindern oder Abhängigen erfolgt der Entzug des Lehrdiploms zwingend.
+
+<sup>3</sup> Einer Lehrperson mit einem anderen anerkannten Lehrdiplom wird unter den Voraussetzungen von Abs. 1 und 2 die Unterrichtsberechtigung im Kanton Zürich verweigert oder entzogen, sofern die Ausbildungsstätte der Aufsicht des Kantons untersteht.
+
+<sup>4</sup> Die Massnahmen gemäss Abs. 1–3 können befristet oder unbefristet angeordnet werden. Befristete Massnahmen können mit Auflagen wie Supervision, Therapie, Begutachtung oder Verhaltensanweisungen verbunden werden.
+
+<sup>5</sup> Die Direktion meldet die Verweigerung oder den Entzug der Unterrichtsberechtigung der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren und jener Instanz, die das Lehrdiplom ausstellte. Den Entzug des Lehrdiploms meldet sie der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren.
+
 ###### § 15[^3] Lernende – a. Zulassung
 
 <sup>1</sup> Eine Person wird zum Besuch der Berufsfachschule zugelassen, wenn
@@ -283,7 +295,7 @@ Die Direktion erlässt eine Disziplinarordnung. Als schwerste Massnahmen kann di
 
 ## F. Berufsbildungsfonds
 
-###### § 26a[^6] Grundsatz und Ziele
+###### § 26a[^7] Grundsatz und Ziele
 
 <sup>1</sup> Der Kanton führt in Ergänzung zu Art. 60 BBG einen branchenübergreifenden Berufsbildungsfonds.
 
@@ -294,7 +306,7 @@ Die Direktion erlässt eine Disziplinarordnung. Als schwerste Massnahmen kann di
 - c. den Aufbau von branchenbezogenen Fonds gemäss Art. 60 BBG zu fördern,
 - d. innovative Massnahmen im Bereich der beruflichen Grundbildung zu fördern.
 
-###### § 26b[^6] Leistungen
+###### § 26b[^7] Leistungen
 
 <sup>1</sup> Aus dem Fonds werden Beiträge geleistet an:
 
@@ -305,9 +317,9 @@ Die Direktion erlässt eine Disziplinarordnung. Als schwerste Massnahmen kann di
 
 <sup>2</sup> Die Beiträge werden ausgerichtet, soweit die Aufwendungen nicht durch Beiträge des Bundes oder des Kantons gedeckt sind.
 
-###### § 26c[^6] Finanzierung
+###### § 26c[^7] Finanzierung
 
-<sup>1</sup> Der Fonds wird bis zum Höchstbetrag von 20 Mio. Franken geäufnet durch jährliche Beiträge der Arbeitgeber, die dem Kinderzulagengesetz vom 8. Juni 1958[^7] unterstehen, sowie der Landwirtinnen und Landwirte, die landwirtschaftliche Angestellte beschäftigen.
+<sup>1</sup> Der Fonds wird bis zum Höchstbetrag von 20 Mio. Franken geäufnet durch jährliche Beiträge der Arbeitgeber, die dem Kinderzulagengesetz vom 8. Juni 1958[^8] unterstehen, sowie der Landwirtinnen und Landwirte, die landwirtschaftliche Angestellte beschäftigen.
 
 <sup>2</sup> Der Beitrag eines Arbeitgebers oder einer Landwirtin oder eines Landwirts beträgt höchstens ein Promille der AHV-pflichtigen Lohnsumme, die er oder sie gesamthaft ausrichtet. Der Regierungsrat legt den Beitragssatz fest.
 
@@ -315,7 +327,7 @@ Die Direktion erlässt eine Disziplinarordnung. Als schwerste Massnahmen kann di
 
 <sup>4</sup> Die Beiträge werden durch die vom Kanton anerkannten Familienkassen und von der kantonalen Familienausgleichskasse eingezogen.
 
-###### § 26d[^6] Berufsbildungskommission
+###### § 26d[^7] Berufsbildungskommission
 
 <sup>1</sup> Der Regierungsrat wählt eine Berufsbildungskommission von neun Mitgliedern auf eine Amtsdauer von vier Jahren. Wiederwahl ist zweimal möglich. Die Wahl bedarf der Genehmigung durch den Kantonsrat.
 
@@ -323,7 +335,7 @@ Die Direktion erlässt eine Disziplinarordnung. Als schwerste Massnahmen kann di
 
 <sup>3</sup> Die Berufsbildungskommission entscheidet über die Verwendung der Mittel.
 
-###### § 26e[^6] Auskunftspflicht und Strafbestimmungen
+###### § 26e[^7] Auskunftspflicht und Strafbestimmungen
 
 <sup>1</sup> Die beitragspflichtigen Arbeitgeber gemäss § 26 c erteilen der Vollzugsbehörde die notwendigen Auskünfte. Sie geben insbesondere bekannt:
 
@@ -411,11 +423,27 @@ Der Kanton kann Massnahmen zur Förderung der Inanspruchnahme von Weiterbildungs
 
 <sup>2</sup> Der Kanton stellt ein bedarfsgerechtes regionales Angebot an Beratung und Information sicher.
 
+###### § 34a[^9] Gemeindebeiträge
+
+<sup>1</sup> Die Gemeinden tragen 40% der Kosten des Kantons für die Durchführung der Berufs-, Studien- und Laufbahnberatung gemäss § 34. Ausgenommen ist die Stadt Zürich, sofern und soweit sie diese Leistungen auf der Grundlage einer Leistungsvereinbarung selbstständig erbringt.
+
+<sup>2</sup> Die Umlage des Gemeindeanteils gemäss Abs. 1 auf die Gemeinden erfolgt im Verhältnis zu den Bevölkerungszahlen der Altersgruppe von 15 bis 30 Jahren.
+
+<sup>3</sup> Die Verordnung regelt die Einzelheiten der Ermittlung der Gemeindebeiträge und das Verfahren.
+
+###### § 34b[^9] Kostenanteil an die Stadt Zürich
+
+<sup>1</sup> Der Kanton richtet der Stadt Zürich bei selbstständiger Erfüllung der Aufgaben gemäss § 34 einen Kostenanteil aus.
+
+<sup>2</sup> Grundlage der Berechnung für die Erfüllung der Aufgaben gemäss § 34 bildet der Aufwand des Kantons und der Gemeinden pro Kopf der Altersgruppe von 15 bis 30 Jahren ausserhalb der Stadt Zürich.
+
+<sup>3</sup> Der Betrag gemäss Abs. 2 wird mit der Zahl der Bevölkerung der Altersgruppe von 15 bis 30 Jahren der Stadt Zürich multipliziert. Der Kostenanteil entspricht 40% dieses Betrages.
+
 # 6. Abschnitt: Leistungsvereinbarungen und Finanzierung
 
 ## A. Leistungsvereinbarungen
 
-###### § 35[^8] Inhalt
+###### § 35[^10] Inhalt
 
 <sup>1</sup> Die Direktion schliesst Leistungsvereinbarungen nach diesem Gesetz ab. Diese regeln:
 
@@ -446,7 +474,7 @@ Der Kanton kann Massnahmen zur Förderung der Inanspruchnahme von Weiterbildungs
 
 ###### § 37 Subventionen
 
-<sup>1</sup> Der Kanton kann Subventionen bis zu 75% der anrechenbaren Aufwendungen leisten für:[^8]
+<sup>1</sup> Der Kanton kann Subventionen bis zu 75% der anrechenbaren Aufwendungen leisten für:[^10]
 
 - a. vorbereitende Kurse für die eidgenössischen Berufsprüfungen und die eidgenössischen höheren Fachprüfungen gemäss § 27,
 - b. Bildungsgänge an höheren Fachschulen und Nachdiplomstudien gemäss § 28,
@@ -456,13 +484,13 @@ Der Kanton kann Massnahmen zur Förderung der Inanspruchnahme von Weiterbildungs
 
 <sup>2</sup> Übersteigt das nach Ausrichtung von Kostenanteilen verbleibende Defizit für Bildungsangebote gemäss § 36 Abs. 2 lit. b und c die zumutbare Eigenleistung des Bildungsanbieters, kann der Kanton das Defizit teilweise oder ganz übernehmen, wenn für das Angebot ein besonderes öffentliches Interesse besteht.[^3]
 
-###### § 38[^8] Beiträge an Investitionen
+###### § 38[^10] Beiträge an Investitionen
 
 <sup>1</sup> Der Regierungsrat kann in besonderen Fällen Investitionsbeiträge für bauliche Massnahmen an nichtkantonalen Schulen beschliessen, insbesondere wenn auf Grund bereits geleisteter Investitionsbeiträge eine Zweckbindung gemäss Abs. 2 besteht.
 
 <sup>2</sup> Beteiligt sich der Kanton massgeblich an den Investitionskosten, erfolgt dies unter der Auflage, dass das Gebäude oder die Anlage in der Regel während 25 Jahren zweckgemäss verwendet wird.
 
-###### § 39[^8] Beiträge an ausserkantonale Bildungsangebote
+###### § 39[^10] Beiträge an ausserkantonale Bildungsangebote
 
 Nehmen Personen Ausbildungsangebote wahr, die ausserhalb des Kantons angeboten werden, kann der Kanton unter folgenden Voraussetzungen Beiträge ausrichten:
 
@@ -477,7 +505,7 @@ Ausbildungseinrichtungen, die um Staatsbeiträge ersuchen, gewähren Einblick in
 
 ## C. Gebühren, Schul- und Kursgelder
 
-###### § 41[^8] Grundsatz
+###### § 41[^10] Grundsatz
 
 <sup>1</sup> Sofern die Gesetzgebung des Bundes über die Berufsbildung oder interkantonale Vereinbarungen keine Gebührenfreiheit vorsehen, erheben der Kanton und von ihm beauftragte Dritte Gebühren für Zulassungs-, Anerkennungs-, Bewilligungs- und Qualifikationsverfahren, für Verfahren zur Feststellung der Gleichwertigkeit nicht formalisierter Bildung und für das Ausstellen von Ausweisen und Diplomen.
 
@@ -485,17 +513,17 @@ Ausbildungseinrichtungen, die um Staatsbeiträge ersuchen, gewähren Einblick in
 
 <sup>3</sup> Die Kosten für die persönlichen Lehrmittel, für Unterrichtsmaterialien sowie für Studienwochen, Exkursionen und persönliche Zertifikate gehen zu Lasten der Lernenden.
 
-<sup>4</sup> Materialkosten und Raummieten, die bei Prüfungen zum Erwerb des eidgenössischen Fähigkeitszeugnisses, des eidgenössischen Berufsattests und des eidgenössischen Berufmaturitätszeugnisses anfallen, können den Anbietenden der Bildung in beruflicher Praxis in Rechnung gestellt werden (Art. 39 BBV[^9]).
+<sup>4</sup> Materialkosten und Raummieten, die bei Prüfungen zum Erwerb des eidgenössischen Fähigkeitszeugnisses, des eidgenössischen Berufsattests und des eidgenössischen Berufmaturitätszeugnisses anfallen, können den Anbietenden der Bildung in beruflicher Praxis in Rechnung gestellt werden (Art. 39 BBV[^11]).
 
 <sup>5</sup> Für unbegründetes Fernbleiben oder Zurücktreten von Prüfungen gemäss Abs. 4 kann eine Gebühr erhoben werden.
 
-###### § 42[^8] Gebühren für die Berufs-, Studien- und Laufbahnberatung
+###### § 42[^10] Gebühren für die Berufs-, Studien- und Laufbahnberatung
 
 <sup>1</sup> Für die Leistungen der Berufs-, Studien- und Laufbahnberatung werden Gebühren von Fr. 50 bis 300 je Stunde für Beratung und die Durchführung von Tests erhoben. Die Verordnung regelt die Ausnahmen.
 
 <sup>2</sup> Die Beratung von Personen bis zum vollendeten 20. Altersjahr sowie die Selbstinformation in den Berufsinformationszentren sind unentgeltlich.
 
-###### § 43[^8] Schul- und Kursgelder
+###### § 43[^10] Schul- und Kursgelder
 
 <sup>1</sup> Der Kanton und Dritte erheben für folgende, von ihm bzw. in seinem Auftrag angebotenen Ausbildungen Schul- oder Kursgelder:
 
@@ -555,20 +583,20 @@ Spricht eine Behörde gestützt auf Art. 62 oder 63 BBG eine Strafe aus, meldet 
 Folgende Gesetze werden aufgehoben:
 
 - a. [^3] Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom 21. Juni 1987,
-- b. [^10][^8] Gesetz über die Trägerschaft der Berufsschulen vom 2. Dezember 1984.
+- b. [^12][^10] Gesetz über die Trägerschaft der Berufsschulen vom 2. Dezember 1984.
 
 ###### § 50[^3] Änderung bisherigen Rechts
 
 Die nachstehenden Gesetze werden wie folgt geändert:
 
-- a. Staatsbeitragsgesetz vom 1. April 1990[^11]: . . .[^12]
-- b. Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^13]: . . .[^12]
-- c. Gesetz über das Arbeitsverhältnis des Staatspersonals vom 27. September 1998[^14]: . . .[^12]
-- d. [^5] Volksschulgesetz vom 7. Februar 2005[^15]: . . .[^12]
-- e. [^5] Gesetz über die hauswirtschaftliche Fortbildung vom 28. September 1986[^16]: . . .[^12]
-- f. Jugendhilfegesetz vom 14. Juni 1981[^17]: . . .[^12]
+- a. Staatsbeitragsgesetz vom 1. April 1990[^13]: . . .[^14]
+- b. Verwaltungsrechtspflegegesetz vom 24. Mai 1959[^15]: . . .[^14]
+- c. Gesetz über das Arbeitsverhältnis des Staatspersonals vom 27. September 1998[^16]: . . .[^14]
+- d. [^5] Volksschulgesetz vom 7. Februar 2005[^17]: . . .[^14]
+- e. [^5] Gesetz über die hauswirtschaftliche Fortbildung vom 28. September 1986[^18]: . . .[^14]
+- f. Jugendhilfegesetz vom 14. Juni 1981[^19]: . . .[^14]
 
-###### § 51[^8] Übergangsbestimmung
+###### § 51[^10] Übergangsbestimmung
 
 Anordnungen über Staatsbeiträge, die in Anwendung des Einführungsgesetzes zum Bundesgesetz über die Berufsbildung vom 21. Juni 1987 ergangen sind, bleiben in Kraft, sofern sie nicht unter Vorbehalt des neuen Rechts ausgesprochen wurden.
 
@@ -577,15 +605,17 @@ Anordnungen über Staatsbeiträge, die in Anwendung des Einführungsgesetzes zum
 [^3]: Inkrafttreten: 17. August 2009 (OS 64, 389).
 [^4]: SR 412.10.
 [^5]: Inkrafttreten: 1. April 2009.
-[^6]: Inkrafttreten: 1. Januar 2011 (OS 66, 1).
-[^7]: LS 836.1; heute: Einführungsgesetz zum Bundesgesetz über die Familienzulagen (EG FamZG) vom 19. Januar 2009.
-[^8]: Inkrafttreten: 1. Januar 2011 (OS 65, 912).
-[^9]: SR 412.101.
-[^10]: Teilinkrafttreten auf 16. August 2009 (OS 64, 389): Aufhebung der §§ 1 sowie 8–15.
-[^11]: LS 132.2.
-[^12]: Text siehe OS 64, 195.
-[^13]: LS 175.2.
-[^14]: LS 177.10.
-[^15]: LS 412.100.
-[^16]: LS 413.41.
-[^17]: LS 852.1.
+[^6]: Eingefügt durch G über die Administrativmassnahmen bei Lehrpersonen an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
+[^7]: Inkrafttreten: 1. Januar 2011 (OS 66, 1).
+[^8]: LS 836.1; heute: Einführungsgesetz zum Bundesgesetz über die Familienzulagen (EG FamZG) vom 19. Januar 2009.
+[^9]: Eingefügt durch Kinder- und Jugendhilfegesetz vom 14. März 2011 (OS 66, 991; ABl 2010, 17). In Kraft seit 1. Januar 2012.
+[^10]: Inkrafttreten: 1. Januar 2011 (OS 65, 912).
+[^11]: SR 412.101.
+[^12]: Teilinkrafttreten auf 16. August 2009 (OS 64, 389): Aufhebung der §§ 1 sowie 8–15.
+[^13]: LS 132.2.
+[^14]: Text siehe OS 64, 195.
+[^15]: LS 175.2.
+[^16]: LS 177.10.
+[^17]: LS 412.100.
+[^18]: LS 413.41.
+[^19]: LS 852.1.
