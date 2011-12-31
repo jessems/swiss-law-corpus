@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Loi fédérale du 25 septembre 1952 sur les allocations pour perte de gain (Loi sur les allocations pour perte de gain, LAPG)"
 short: "LAPG"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ en cas de service et de maternité
 834.1
 
 (Loi sur les allocations pour perte de gain, LAPG)1
-du 25 septembre 1952 (Etat le 1er janvier 2011)
+du 25 septembre 1952 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 59, al. 42, 61, al. 43, 116, al. 3 et 4, 1224 et 1235 de la Constitution6,7
@@ -35,15 +35,14 @@ RO 1952 1046
 Nouvelle teneur selon le ch. 1 de la LF du 3 oct. 2003, en vigueur depuis le
 1er juillet 2005 (RO 2005 1429; FF 2002 6998, 2003 1032 2595).
 2
-Cette disposition correspond à l’art. 34ter, al. 1, let. d, de la constitution du 29 mai 1874
-(RS 1 3).
+Cette disp. correspond à l’art. 34ter, al. 1, let. d, de la cst. du 29 mai 1874 (RS 1 3).
 3
-Cette disposition correspond à l’art. 22bis, al. 6, de la constitution du 29 mai 1874
+Cette disp. correspond à l’art. 22bis, al. 6, de la cst. du 29 mai 1874
 (RS 1 3).
 4
-Cette disposition correspond à l’art. 64 de la constitution du 29 mai 1874 (RS 1 3).
+Cette disp. correspond à l’art. 64 de la cst. du 29 mai 1874 (RS 1 3).
 5
-Cette disposition correspond à l’art. 64bis de la constitution du 29 mai 1874 (RS 1 3).
+Cette disp. correspond à l’art. 64bis de la cst. du 29 mai 1874 (RS 1 3).
 6
 RS 101
 7
@@ -907,14 +906,23 @@ Art. 2788
 
 Suppléments aux cotisations de l’assurance-vieillesse et survivants
 
-1 Sont soumis à l’obligation de payer des cotisations les assurés et les employeurs
+1 Les
 
-visés aux art. 3 et 12 LAVS89. Les personnes assurées à titre facultatif en sont exceptées.
-2 Les dispositions de la LAVS sont applicables par analogie à la fixation des cotisa-
+assurés et les employeurs visés aux art. 3 et 12 LAVS89 sont soumis à
+l’obligation de payer des cotisations, à l’exception des personnes assurées selon
+l’art. 2 LAVS.90
 
-tions. Le Conseil fédéral en établit le montant en tenant compte de l’art. 28. La cotisation perçue sur le revenu d’une activité lucrative ne peut dépasser 0,5 %. Les cotisations des assurés n’exerçant aucune activité lucrative sont échelonnées selon la
-condition sociale; leur minimum ne peut être supérieur à 15 francs90 ni leur maximum dépasser 500 francs par an. Les cotisations de ces assurés et les cotisations calculées selon le barème dégressif sont échelonnées de la même manière que les cotisations dues à l’assurance-vieillesse et survivants. En l’occurrence, il y a lieu de
-maintenir le rapport entre le taux en pour cent mentionné ci-dessus et le taux de cotisation non réduit fixé à l’art. 8, al. 1, LAVS. Son art. 9bis est applicable par analogie.91
+2 Les dispositions de la LAVS sont applicables par analogie à la fixation des coti-
+
+sations. Le Conseil fédéral en établit le montant en tenant compte de l’art. 28. La
+cotisation perçue sur le revenu d’une activité lucrative ne peut dépasser 0,5 %. Les
+assurés n’exerçant aucune activité lucrative paient une cotisation en fonction de leur
+condition sociale. La cotisation minimale ne peut être supérieure à 23 francs par an.
+La cotisation maximale correspond à 50 fois la cotisation minimale. Les cotisations
+de ces assurés et les cotisations calculées selon le barème dégressif sont échelonnées
+de la même manière que les cotisations dues à l’assurance-vieillesse et survivants.
+En l’occurrence, il y a lieu de maintenir le rapport entre le taux en pour cent mentionné ci-dessus et le taux de cotisation non réduit fixé à l’art. 8, al. 1, LAVS.
+L’art. 9bis LAVS est applicable par analogie.91
 
 86
 87
@@ -929,10 +937,10 @@ RS 831.10
 Nouvelle teneur selon le ch. I de la LF du 6 mars 1959 en vigueur depuis le 1er janv. 1960
 (RO 1959 589; FF 1958 II 1349).
 RS 831.10
-Du 1er janv. 2011 au 31 déc. 2015, la cotisation minimum est fixée à 23 fr. (art. 9 de
-l’O 11 du 24 sept. 2010 - RS 831.108).
-Nouvelle teneur selon le ch. I de la LF du 19 juin 1987, en vigueur depuis le
-1er janv. 1988 (RO 1987 1393; FF 1985 I 785).
+Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 17 juin 2011 (Amélioration de la
+mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
+Nouvelle teneur selon le ch. 6 de l’annexe à la LF du 17 juin 2011 (Amélioration de la
+mise en oeuvre), en vigueur depuis le 1er janv. 2012 (RO 2011 4745; FF 2011 519).
 
 13
 

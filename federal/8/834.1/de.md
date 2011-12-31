@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050"
 title: "Bundesgesetz vom 25. September 1952 über den Erwerbsersatz (Erwerbsersatzgesetz, EOG)"
 short: "EOG"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1952/1021_1046_1050/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1952-1021_1046_1050-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und bei Mutterschaft
 834.1
 
 (Erwerbsersatzgesetz, EOG)1
-vom 25. September 1952 (Stand am 1. Januar 2011)
+vom 25. September 1952 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 in Ausführung der Artikel 59 Absatz 42, 61 Absatz 43, 116 Absätze 3 und 4, 1224
@@ -909,18 +909,16 @@ Art. 2789
 Zuschläge zu den Beiträgen der Alters- und
 Hinterlassenenversicherung
 
-1 Beitragspflichtig sind die in den Artikeln 3 und 12 des AHVG90 genannten Versicherten und Arbeitgeber mit Ausnahme der freiwillig Versicherten.
+1 Beitragspflichtig sind die in den Artikeln 3 und 12 AHVG90 genannten Versicherten und Arbeitgeber mit Ausnahme der nach Artikel 2 AHVG versicherten Personen.91
 2 Für die Bemessung der Beiträge sind die Bestimmungen des AHVG sinngemäss
 
-anwendbar. Der Bundesrat setzt die Höhe der Beiträge unter Berücksichtigung
-von Artikel 28 fest. Die Beiträge vom Einkommen aus einer Erwerbstätigkeit dürfen
-jedoch 0,5 Prozent nicht übersteigen. Die Nichterwerbstätigen entrichten je nach
-ihren sozialen Verhältnissen einen Beitrag, der im Minimum 1591 Franken und im
-Maximum 500 Franken im Jahr nicht überschreiten darf. Die Beiträge dieser Versicherten sowie die Beiträge nach der sinkenden Skala werden in gleicher Weise
-abgestuft wie die Beiträge der Alters- und Hinterlassenenversicherung. Dabei ist das
-Verhältnis zu wahren zwischen dem vorstehend erwähnten Prozentsatz und dem
-unverminderten Beitragssatz nach Artikel 8 Absatz 1 des AHVG. Dessen Artikel 9bis
-gilt sinngemäss.92
+anwendbar. Der Bundesrat setzt die Höhe der Beiträge unter Berücksichtigung von
+Artikel 28 fest. Die Beiträge vom Einkommen aus einer Erwerbstätigkeit dürfen
+jedoch 0,5 Prozent nicht übersteigen. Nichterwerbstätige entrichten je nach ihren
+sozialen Verhältnissen einen Beitrag. Der Mindestbetrag beträgt höchstens 23 Franken im Jahr. Der Höchstbeitrag entspricht dem 50-fachen Mindestbeitrag. Die Beiträge dieser Versicherten sowie die Beiträge nach der sinkenden Skala werden in
+gleicher Weise abgestuft wie die Beiträge der Alters- und Hinterlassenenversicherung. Dabei ist das Verhältnis zu wahren zwischen dem vorstehend erwähnten
+Prozentsatz und dem unverminderten Beitragssatz nach Artikel 8 Absatz 1 des
+AHVG. Dessen Artikel 9bis gilt sinngemäss.92
 3 Die Beiträge werden als Zuschläge zu den Beiträgen der Alters- und Hinterlasse-
 
 nenversicherung erhoben. Die Artikel 11 und 14–16 AHVG sind sinngemäss anwendbar mit ihren jeweiligen Abweichungen vom ATSG93.94 95
@@ -942,10 +940,8 @@ SR 831.10
 Fassung gemäss Ziff. I des BG vom 6. März 1959, in Kraft seit 1. Jan. 1960
 (AS 1959 567; BBl 1958 II 1323).
 SR 831.10
-Vom 1.1.2011 bis zum 31.12.2015: 23 Fr. (siehe Art. 9 und 11 Abs. 2 der V 11 vom
-24. Sept. 2010 – SR 831.108).
-Fassung gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Jan. 1988
-(AS 1987 1393; BBl 1985 I 797).
+Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
+Fassung gemäss Anhang Ziff. 6 des BG vom 17. Juni 2011 (Verbesserung der Durchführung), in Kraft seit 1. Jan. 2012 (AS 2011 4745; BBl 2011 543).
 SR 830.1
 Fassung des zweiten Satzes gemäss Anhang Ziff. 14 des BG vom 6. Okt. 2000 über den
 Allgemeinen Teil des Sozialversicherungsrechts, in Kraft seit 1. Jan. 2003
@@ -1018,11 +1014,10 @@ Verordnung (EWG) Nr. 1408/71 des Rates vom 14. Juni 1971 zur Anwendung der
 Systeme der sozialen Sicherheit auf Arbeitnehmer und Selbstständige sowie deren
 Familienangehörige, die innerhalb der Gemeinschaft zu- und abwandern; in der jeweils
 gültigen Fassung des Freizügigkeitsabkommens (SR 0.831.109.268.1) bzw. des revidierten EFTA-Übereinkommens.
-Fassung gemäss Art. 3 Ziff. 8 des BB vom 13. Juni 2008 über die Genehmigung der
-Weiterführung des Freizügigkeitsabkommens zwischen der Schweiz und der
-Europäischen Gemeinschaft und ihren Mitgliedstaaten sowie über die Genehmigung und
-die Umsetzung des Protokolls über die Ausdehnung des Freizügigkeitsabkommens auf
-Bulgarien und Rumänien, in Kraft seit 1. Juni 2009 (AS 2009 2411; BBl 2008 2135).
+Fassung gemäss Art. 3 Ziff. 8 des BB vom 13. Juni 2008 über die Genehmigung der Weiterführung des Freizügigkeitsabkommens zwischen der Schweiz und der Europäischen
+Gemeinschaft und ihren Mitgliedstaaten sowie über die Genehmigung und die Umsetzung
+des Protokolls über die Ausdehnung des Freizügigkeitsabkommens auf Bulgarien und
+Rumänien, in Kraft seit 1. Juni 2009 (AS 2009 2411; BBl 2008 2135).
 SR 0.142.112.681
 AS 2006 995
 SR 0.142.112.681.1
