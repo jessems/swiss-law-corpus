@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/824"
 title: "Ordinanza del 16 dicembre 2009 sui sistemi d'informazione militari e su altri sistemi d’informazione nel DDPS (OSIM)"
 short: "OSIM"
 lang: "it"
-version: "2011-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/824/20110801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-824-20110801-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/824/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-824-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,11 +16,12 @@ sui sistemi d’informazione militari
 510.911
 
 (OSIM)
-del 16 dicembre 2009 (Stato 1° agosto 2011)
+del 16 dicembre 2009 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 186 della legge federale del 3 ottobre 20081 sui sistemi
-d’informazione militari (LSIM),
+d’informazione militari (LSIM);
+visti gli articoli 27c capoverso 7 della legge del 24 marzo 20002 sul personale federale (LPers),3
 ordina:
 
 Capitolo 1: Disposizioni generali
@@ -64,6 +65,11 @@ nella presente ordinanza.
 RU 2009 6667
 1
 RS 510.91
+2
+RS 172.220.1
+3
+Nuovo testo giusta il n. I 1 dell’all. 4 all’O del 26 ott. 2011 sulla protezione dei dati
+personali del personale federale, in vigore dal 1° gen. 2012 (RU 2011 5589).
 
 1
 
@@ -120,14 +126,14 @@ dell’esercito.
 
 3 Relativamente alle persone soggette all’obbligo di leva secondo gli articoli 11 e 27
 
-della legge militare del 3 febbraio 19952 (LM), gli organi competenti per registri
+della legge militare del 3 febbraio 19954 (LM), gli organi competenti per registri
 degli abitanti o per analoghi registri cantonali di persone comunicano al comandante
-di circondario competente, all’attenzione dello Stato maggiore di condotta dell’esercito:3
-a.4 alla fine di ogni anno civile, i cittadini svizzeri che durante l’anno in questione hanno compiuto i 17 anni, con cognome, nome, indirizzo di residenza
+di circondario competente, all’attenzione dello Stato maggiore di condotta dell’esercito:5
+a.6 alla fine di ogni anno civile, i cittadini svizzeri che durante l’anno in questione hanno compiuto i 17 anni, con cognome, nome, indirizzo di residenza
 e numero d’assicurato AVS;
-2
-3
 4
+5
+6
 
 2
 
@@ -149,7 +155,7 @@ c.
 
 il cambiamento dell’indirizzo di residenza all’interno del Comune;
 
-d.5
+d.7
 
 l’acquisizione della nazionalità svizzera da parte di uomini in età di essere
 assoggettati all’obbligo di prestare servizio militare;
@@ -168,7 +174,7 @@ il decesso;
 
 h.
 
-...6
+...8
 
 4 Le rappresentanze svizzere all’estero notificano allo Stato maggiore di condotta
 
@@ -222,8 +228,8 @@ le pene disciplinari inflitte dalla giustizia militare.
 
 all’obbligo di prestare servizio militare, l’Ufficio federale di giustizia notifica senza
 indugio allo Stato maggiore di condotta dell’esercito:
-5
-6
+7
+8
 
 Nuovo testo giusta il n. I 5 dell'O del 3 dic. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5971).
@@ -393,7 +399,7 @@ Scopo e organo responsabile
 1 Il
 
 Sistema d’informazione Contatti all’estero (OpenRID) serve alla procedura
-d’autorizzazione per tutti i contatti all’estero di persone giusta l’articolo 1 capoverso 2 dell’ordinanza del 24 giugno 20097 sui contatti militari internazionali nonché alla valutazione di tali contatti e dei resoconti di viaggio.
+d’autorizzazione per tutti i contatti all’estero di persone giusta l’articolo 1 capoverso 2 dell’ordinanza del 24 giugno 20099 sui contatti militari internazionali nonché alla valutazione di tali contatti e dei resoconti di viaggio.
 
 2 Lo Stato maggiore dell’esercito gestisce l’OpenRID.
 
@@ -423,7 +429,7 @@ Conservazione dei dati
 I dati dell’OpenRID sono conservati per cinque anni al massimo a decorrere dalla
 conclusione del contatto all’estero.
 
-7
+9
 
 6
 
@@ -553,6 +559,102 @@ Sistemi d’informazione militari. O
 
 510.911
 
+Sezione 8:10 Sistema d’informazione degli atti del personale Difesa
+Art. 34a
+
+Organo responsabile
+
+Il settore Personale Difesa gestisce il Sistema d’informazione degli atti del personale
+Difesa (SIAPD).
+Art. 34b
+
+Scopo
+
+Il SIAPD serve all’Aggruppamento Difesa ad amministrare, gestire e archiviare i
+dati personali e i dati relativi al conteggio degli impiegati.
+Art. 34c
+
+Dati
+
+I dati personali e i dati relativi al conteggio contenuti nel SIAPD sono elencati
+nell’allegato 13a.
+Art. 34d
+
+Raccolta dei dati
+
+I settori specialistici competenti per il personale raccolgono i dati per il SIAPD
+presso:
+a.
+
+il sistema BV PLUS attraverso un’interfaccia;
+
+b.
+
+gli impiegati e i loro superiori diretti;
+
+c.
+
+gli organi competenti.
+
+Art. 34e
+
+Comunicazione dei dati
+
+1 I settori specialistici della Difesa competenti per il personale accordano l’auto-
+
+rizzazione di accedere al SIAPD mediante procedura di richiamo agli organi e alle
+persone seguenti:
+a.
+
+gli impiegati, per la consultazione e il trattamento dei propri dati;
+
+b.
+
+i superiori, per la consultazione dei dati degli impiegati loro subordinati e
+per il controllo e l’approvazione dei dati dei loro impiegati trattati da loro
+stessi.
+
+2 Ogni
+
+accesso agli atti del personale è sottoposto a un controllo elettronico
+dell’autorizzazione e verbalizzato elettronicamente. I verbali sono conservati per due
+anni presso la Base d’aiuto alla condotta dell’esercito (BAC).
+
+3 I settori specialistici competenti per il personale aggiornano periodicamente i dati
+
+del SIAPD attraverso l’interfaccia con il sistema BV PLUS.
+
+10
+
+Introdotta n. I 1 dell’all. 4 all’O del 26 ott. 2011 sulla protezione dei dati personali del
+personale federale, in vigore dal 1° gen. 2012 (RU 2011 5589).
+
+9
+
+510.911
+Art. 34f
+
+Organizzazione e amministrazione
+
+Conservazione dei dati
+
+1 I dati del SIAPD sono conservati per i dieci anni seguenti la cessazione del rappor-
+
+to di lavoro.
+2 Allo scadere del termine di conservazione dei dati, si propone all’Archivio federale
+di custodirli. I dati considerati senza valore archivistico dall’Archivio federale sono
+distrutti.
+3 I risultati dei test della personalità e dei test di valutazione delle potenzialità sono
+
+conservati per cinque anni e poi distrutti. Questo termine si applica anche in caso di
+scioglimento del rapporto di lavoro.
+4 Le valutazioni delle prestazioni e le decisioni basate su una valutazione sono
+
+conservate per cinque anni. Esse possono essere conservate eccezionalmente più a
+lungo se una controversia concernente pretese derivanti dal rapporto di lavoro lo
+giustifica. In un simile caso sono conservati al più tardi fino alla conclusione della
+procedura e poi distrutti.
+
 Capitolo 3: Sistemi d’informazione per la condotta
 Sezione 1:
 Dati dei sistemi d’informazione per la condotta di cui alla LSIM
@@ -589,7 +691,13 @@ Sistema d’informazione per lo sviluppo dei quadri
 
 I dati personali contenuti nel Sistema d’informazione per lo sviluppo dei quadri
 (ISKE) sono indicati nell’allegato 17.
+10
+
+Sistemi d’informazione militari. O
+
 Art. 39
+
+510.911
 
 Sistema d’informazione per la pianificazione delle carriere
 e degli impieghi
@@ -611,12 +719,7 @@ Sistema d’informazione e di condotta delle Forze aeree
 
 I dati personali contenuti nel Sistema d’informazione e di condotta delle Forze aeree
 (FIS FA) sono indicati nell’allegato 20.
-9
-
-510.911
 Art. 42
-
-Organizzazione e amministrazione
 
 Sistema d’informazione per la condotta dei militari
 (art. 116 LSIM)
@@ -624,8 +727,8 @@ Sistema d’informazione per la condotta dei militari
 I dati personali contenuti nel Sistema d’informazione per la condotta dei militari
 (IMESS) sono indicati nell’allegato 21.
 
-Sezione 2:8 ...
-Art. 43 a 47
+Sezione 2: ...
+Art. 43 a 4711
 
 Sezione 3: Sistema d’informazione Mandati
 Art. 48
@@ -643,7 +746,17 @@ Art. 49
 Dati
 
 I dati personali contenuti nell’AIS sono indicati nell’allegato 23.
+
+11
+
+Abrogati dal n. I dell'O del 6 lug. 2011, con effetto dal 1° ago. 2011 (RU 2011 3323).
+
+11
+
+510.911
 Art. 50
+
+Organizzazione e amministrazione
 
 Raccolta dei dati
 
@@ -671,16 +784,6 @@ Conservazione dei dati
 I dati dell’AIS sono conservati per dieci anni al massimo a decorrere dall’estinzione
 del diritto all’utilizzazione.
 
-8
-
-10
-
-Abrogata dal n. I dell'O del 6 lug. 2011, con effetto dal 1° ago. 2011 (RU 2011 3323).
-
-Sistemi d’informazione militari. O
-
-510.911
-
 Sezione 4:
 Sistema d’informazione Swiss Defence Public Key Infrastructure
 Art. 53
@@ -698,7 +801,7 @@ dell’esercito; e
 
 b.
 
-...9
+...12
 
 2 La BAC gestisce il SD-PKI.
 
@@ -720,6 +823,17 @@ Comunicazione dei dati
 
 organi e alle persone competenti per l’autenticazione degli utenti e per il rilascio dei
 supporti chiave personali.
+
+12
+
+12
+
+Vedi art. 78 cpv. 2.
+
+Sistemi d’informazione militari. O
+
+510.911
+
 2 Gli utenti ricevono un supporto chiave personale contenente il loro cognome, il
 
 loro nome e i certificati.
@@ -739,17 +853,7 @@ Sistemi d’informazione per i simulatori
 
 I dati personali contenuti nei Sistemi d’informazione per i simulatori sono indicati
 nell’allegato 25.
-
-9
-
-Vedi art. 78 cpv. 2.
-
-11
-
-510.911
 Art. 59
-
-Organizzazione e amministrazione
 
 Sistema d’informazione per il controllo dell’istruzione
 (art. 128 LSIM)
@@ -781,7 +885,12 @@ Scopo e organo responsabile
 formazione e all’analisi dei risultati della formazione.
 2 Lo Stato maggiore di condotta dell’esercito gestisce l’ISFA.
 
+13
+
+510.911
 Art. 63
+
+Organizzazione e amministrazione
 
 Dati
 
@@ -814,9 +923,6 @@ Comunicazione dei dati
 1 Lo Stato maggiore di condotta dell’esercito rende accessibili mediante procedura
 
 di richiamo i dati dell’ISFA agli organi e alle persone:
-
-12
-
 a.
 
 competenti per l’immissione dei dati nell’ISFA;
@@ -825,10 +931,6 @@ b.
 
 competenti per il coordinamento degli esami per i moduli 1–5 di cui
 all’allegato 29.
-
-Sistemi d’informazione militari. O
-
-510.911
 
 2 I dati dell’ISFA sono comunicati:
 
@@ -847,7 +949,7 @@ Conservazione dei dati
 
 I dati dell’ISFA sono conservati per cinque anni.
 
-Sezione 3:10
+Sezione 3:13
 Sistema d’informazione per la gestione della formazione
 Art. 66a
 
@@ -864,7 +966,17 @@ Art. 66b
 Dati
 
 I dati contenuti nell’LMS DDPS sono indicati nell’allegato 29a.
+13
+
+14
+
+Introdotta dal n. I dell'O del 6 lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3323).
+
+Sistemi d’informazione militari. O
+
 Art. 66c
+
+510.911
 
 Raccolta dei dati
 
@@ -888,9 +1000,6 @@ Comunicazione dei dati
 
 Lo Stato maggiore di condotta dell’esercito rende accessibili mediante procedura di
 richiamo i dati dell’LMS DDPS agli organi e alle persone seguenti:
-
-10
-
 a.
 
 alla persona interessata;
@@ -903,14 +1012,7 @@ c.
 
 alle persone responsabili dell’istruzione e della condotta.
 
-Introdotta dal n. I dell'O del 6 lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3323).
-
-13
-
-510.911
 Art. 66e
-
-Organizzazione e amministrazione
 
 Conservazione dei dati
 
@@ -945,7 +1047,13 @@ rezza industriale (ISKO) sono indicati nell’allegato 30, n. 1–14 e 19–20; 
 
 essere comunicati all’incaricato della tutela del segreto del datore di lavoro i dati
 necessari per l’identificazione della persona interessata (allegato 30, n. 1–10).
+
+15
+
+510.911
 Art. 69
+
+Organizzazione e amministrazione
 
 Sistema d’informazione per le richieste di visita
 (art. 158 LSIM)
@@ -965,14 +1073,8 @@ Sistema d’informazione per i controlli dell’accesso
 I dati personali contenuti nel Sistema d’informazione per i controlli dell’accesso
 (ZUKO) sono indicati nell’allegato 33.
 
-14
-
-Sistemi d’informazione militari. O
-
-510.911
-
 Capitolo 6: Altri sistemi d’informazione
-Sezione 1: Dati degli altri sistemi d’informazione secondo la LSIM11
+Sezione 1: Dati degli altri sistemi d’informazione secondo la LSIM14
 Art. 71
 
 Sistema d’informazione per il Centro danni DDPS
@@ -988,7 +1090,7 @@ Sistema d’informazione strategico della logistica
 I dati personali contenuti nel Sistema d’informazione strategico della logistica
 (SISLOG) sono indicati nell’allegato 35.
 
-Sezione 2:12 Sistema d’informazione per la circolazione e il trasporto
+Sezione 2:15 Sistema d’informazione per la circolazione e il trasporto
 Art. 72a
 
 Scopo e organo responsabile
@@ -999,7 +1101,19 @@ alle autovetture (CT-SPA) serve alla gestione del parco veicoli dei militari di 
 tenuta dei dossier elettronici dei veicoli.
 2 La Base logistica dell’esercito gestisce il sistema CT-SPA.
 
+14
+15
+
+16
+
+Introdotto dal n. I dell'O del 6 lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3323).
+Introdotto dal n. I dell'O del 6 lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3323).
+
+Sistemi d’informazione militari. O
+
 Art. 72b
+
+510.911
 
 Dati
 
@@ -1009,10 +1123,6 @@ Art. 72c
 Raccolta dei dati
 
 La Base logistica dell’esercito raccoglie i dati per il CT-SPA presso:
-
-11
-12
-
 a.
 
 la persona interessata;
@@ -1025,15 +1135,7 @@ c.
 
 il sistema IPV.
 
-Introdotto dal n. I dell'O del 6 lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3323).
-Introdotto dal n. I dell'O del 6 lug. 2011, in vigore dal 1° ago. 2011 (RU 2011 3323).
-
-15
-
-510.911
 Art. 72d
-
-Organizzazione e amministrazione
 
 Comunicazione dei dati
 
@@ -1071,6 +1173,11 @@ a.
 
 al genere, alla durata e al numero degli impieghi ai sensi dell’articolo 181
 capoverso 2 LSIM;
+17
+
+510.911
+
+Organizzazione e amministrazione
 
 b.
 
@@ -1088,14 +1195,8 @@ I mezzi di sorveglianza possono essere impiegati in modo mascherato qualora in
 caso contrario risultasse pregiudicato l’adempimento dei compiti, segnatamente:
 a.
 
-16
-
 se devono essere raccolte informazioni che non sarebbero ottenibili con un
 impiego non mascherato;
-
-Sistemi d’informazione militari. O
-
-510.911
 
 b.
 
@@ -1131,13 +1232,12 @@ Entrata in vigore
 1 La presente ordinanza entra in vigore il 1° gennaio 2010.
 2 L’articolo 53 capoverso 1 lettera b ha effetto sino al 30 giugno 2011 al più tardi.
 
-17
+18
+
+Sistemi d’informazione militari. O
 
 510.911
-
-Organizzazione e amministrazione
-
-Allegato 113
+Allegato 116
 (art. 4)
 
 Dati del PISA
@@ -1196,16 +1296,16 @@ Dati del reclutamento
 reclutamento
 22. Data desiderata per il reclutamento
 23. Data del reclutamento
-13
-
-18
+16
 
 Aggiornato dal n. II cpv. 1 dell'O del 6 lug. 2011, in vigore dal 1° ago. 2011
 (RU 2011 3323).
 
-Sistemi d’informazione militari. O
+19
 
 510.911
+
+Organizzazione e amministrazione
 
 24. Cantone di reclutamento
 25. Idoneità, con data e indicazione sull’idoneità alla marcia, a portare e a sollevare pesi
@@ -1241,11 +1341,11 @@ l’indicazione della data
 rinnovo
 48. Primo conferimento di una distinzione
 
-19
+20
+
+Sistemi d’informazione militari. O
 
 510.911
-
-Organizzazione e amministrazione
 
 49. Valutazione e raccomandazione per una funzione di quadro di livello II–IV
 eZ
@@ -1256,7 +1356,7 @@ esclusione dall’ottenimento o dal possesso di una licenza di condurre militare
 52. Designazione particolare dei militari che prestano impieghi nel servizio di
 promovimento della pace
 53. Appartenenza alla categoria dei militari non incorporati in una formazione
-conformemente all’articolo 3 dell’ordinanza del 26 novembre 200314
+conformemente all’articolo 3 dell’ordinanza del 26 novembre 200317
 sull’organizzazione dell’esercito
 54. Stato dell’adempimento del tiro obbligatorio fuori del servizio
 55. Convocazione davanti a una commissione per la visita sanitaria
@@ -1283,15 +1383,15 @@ motivo
 66. Servizio d’istruzione non compiuto, con l’indicazione del genere del servizio
 e del motivo del mancato compimento
 
-14
-
-20
+17
 
 RS 513.11
 
-Sistemi d’informazione militari. O
+21
 
 510.911
+
+Organizzazione e amministrazione
 
 67. Servizi in dettaglio, con l’indicazione di: data, scuola, corso di formazione,
 corso o esercitazione, genere del servizio, numero dei giorni prestati e computabili nonché motivo per i giorni non computabili, ricupero, servizio anticipato o servizio volontario
@@ -1309,7 +1409,7 @@ corsi e liste d’attesa
 72. Pianificazione delle carriere, obiettivi di carriera, possibilità di carriera e
 profili dei requisiti
 Statuto secondo la legge militare
-73. Esenzione dall’obbligo di prestare servizio militare conformemente agli articoli 4, 18, e 49 capoverso 2 LM15; nel caso dell’articolo 18 LM, con
+73. Esenzione dall’obbligo di prestare servizio militare conformemente agli articoli 4, 18, e 49 capoverso 2 LM18; nel caso dell’articolo 18 LM, con
 l’indicazione del numero del richiedente
 74. Assegnazione alla categoria delle persone con doppia cittadinanza non incorporate conformemente all’articolo 5 LM
 75. Attribuzione e assegnazione di persone all’esercito conformemente
@@ -1324,25 +1424,25 @@ LM
 82. Inabilità al servizio
 83. Messa a disposizione conformemente all’articolo 61 LM
 
-15
+18
+
+22
 
 RS 510.10
 
-21
+Sistemi d’informazione militari. O
 
 510.911
-
-Organizzazione e amministrazione
 
 84. Dispensa dal servizio d’appoggio e dal servizio attivo conformemente
 all’articolo 145 LM, con l’indicazione della data della decisione, del numero
 del richiedente e dell’attività indispensabile
 85. Ammissione al servizio civile conformemente all’articolo 10 della legge
-federale del 6 ottobre 199516 sul servizio civile sostitutivo
+federale del 6 ottobre 199519 sul servizio civile sostitutivo
 86. Revoca di un’assegnazione alla categoria delle persone con doppia cittadinanza non incorporate o di un’esenzione dall’obbligo di prestare servizio
 militare
 87. Riammissione all’obbligo di prestare servizio militare
-88. Statuto di membro del personale militare o di giudice oppure di giudice supplente ai sensi della procedura penale militare del 23 marzo 197917
+88. Statuto di membro del personale militare o di giudice oppure di giudice supplente ai sensi della procedura penale militare del 23 marzo 197920
 89. Data della motivazione o della modifica dello statuto
 Pene, pene accessorie e misure penali
 90. Pene disciplinari passate in giudicato per mancanze di disciplina commesse
@@ -1350,12 +1450,12 @@ fuori del servizio, con l’indicazione del genere e del motivo della pena disci
 91. Azioni della giustizia militare (assunzioni delle prove, istruzioni preparatorie)
 92. Condanne passate in giudicato, con l’indicazione della sanzione, della legge
 violata, del genere della pena, della misura della pena, del genere d’esecuzione e del Cantone incaricato dell’esecuzione
-93. Esclusione dall’esercito conformemente al Codice penale militare18
+93. Esclusione dall’esercito conformemente al Codice penale militare21
 94. Degradazione
 95. Inizio e fine dell’esecuzione di una pena
 96. Data della sentenza
 97. Sospensione della chiamata in virtù degli articoli 22 o 66 capoverso 2
-dell’ordinanza del 19 novembre 200319 concernente l’obbligo di prestare
+dell’ordinanza del 19 novembre 200322 concernente l’obbligo di prestare
 servizio militare
 Dati rilevati previo consenso della persona interessata
 98. Conoscenze particolari acquisite nella vita civile (per es. lingue, formazione
@@ -1363,11 +1463,9 @@ particolare)
 99. Numeri di telefono e di telefax
 100. Indirizzo e-mail
 101. Recapito postale
-16
-17
-18
 19
-
+20
+21
 22
 
 RS 824.0
@@ -1375,9 +1473,11 @@ RS 322.1
 RS 321.0
 RS 512.21
 
-Sistemi d’informazione militari. O
+23
 
 510.911
+
+Organizzazione e amministrazione
 
 102. Proroga volontaria dell’obbligo di prestare servizio militare
 103. Blocco della trasmissione di dati di cui all’articolo 147 capoverso 4 LM
@@ -1387,12 +1487,11 @@ e dell’organo che effettua la mutazione
 105. Gestione elettronica di documenti compresa la corrispondenza per il differimento del servizio, per i controlli e le qualificazioni nonché la dichiarazione
 di consenso allo svolgimento di un controllo di sicurezza relativo alle persone
 
-23
+24
+
+Sistemi d’informazione militari. O
 
 510.911
-
-Organizzazione e amministrazione
-
 Allegato 2
 (art. 6)
 
@@ -1436,17 +1535,17 @@ h. capacità fisiche (risultati sportivi).
 Se disponibili:
 4.
 
-24
-
 Esami su base volontaria in occasione del reclutamento:
 a. esami di laboratorio (parametri del sangue: ematologia, chimica, infeziologia);
 b. radiografia del torace;
 c. radiografia di altre strutture (su indicazione);
 d. vaccinazioni.
 
-Sistemi d’informazione militari. O
+25
 
 510.911
+
+Organizzazione e amministrazione
 
 5.
 
@@ -1499,12 +1598,11 @@ dell’esercito concernenti l’entità della capacità lavorativa della persona
 soggetta all’obbligo di prestare servizio civile e indicazioni concernenti
 le misure che si impongono.
 
-25
+26
+
+Sistemi d’informazione militari. O
 
 510.911
-
-Organizzazione e amministrazione
-
 Allegato 3
 (art. 8)
 
@@ -1551,16 +1649,19 @@ Zona di reclutamento
 13. Funzione militare
 14. Funzione nella protezione civile
 
-26
-
-Sistemi d’informazione militari. O
+27
 
 510.911
+
+Organizzazione e amministrazione
+
 Allegato 4
 (art. 9)
 
 Dati degli ISPE
 1.
+
+28
 
 Dati personali
 
@@ -1588,12 +1689,9 @@ Decisioni concernenti dispense
 
 Esami effettuati
 
-27
+Sistemi d’informazione militari. O
 
 510.911
-
-Organizzazione e amministrazione
-
 Allegato 5
 (art. 10)
 
@@ -1645,11 +1743,12 @@ Istruzione nell’esercito
 18. Situazione attuale nella scuola reclute
 19. Scuole
 
-28
-
-Sistemi d’informazione militari. O
+29
 
 510.911
+
+Organizzazione e amministrazione
+
 Allegato 6
 (art. 11)
 
@@ -1698,7 +1797,7 @@ Indirizzo di residenza e Comune di domicilio
 15. Risultati dell’esame attitudinale DEE, con l’indicazione della data
 16. Dati concernenti l’esecuzione e i risultati dei controlli di sicurezza relativi
 alle persone
-17. Dati di cui agli articoli 27 e 28 della legge del 24 marzo 200020 sul personale
+17. Dati di cui agli articoli 27 e 28 della legge del 24 marzo 200023 sul personale
 federale
 In via supplementare, in caso di assunzione presso il DEE 10
 18. Indicazioni concernenti il rapporto di lavoro, segnatamente il contratto di
@@ -1709,15 +1808,15 @@ lavoro
 impieghi all’estero, corsi e servizi comandati all’estero
 22. Dati relativi ai brevetti conseguiti e alle istruzioni in seno al DEE, con l’indicazione della data del conseguimento, dei risultati e della data di scadenza
 23. Dati per il servizio dei morti e dei dispersi
-20
+23
+
+30
 
 RS 172.220.1
 
-29
+Sistemi d’informazione militari. O
 
 510.911
-
-Organizzazione e amministrazione
 
 Dati rilevati previo consenso della persona interessata
 24. Indicazioni di dettaglio sui documenti personali (passaporto, carta d’identità,
@@ -1731,11 +1830,12 @@ particolare) e attestazioni
 30. Dati della pianificazione delle carriere e delle successioni
 31. Ulteriori dati forniti volontariamente dalla persona interessata
 
-30
-
-Sistemi d’informazione militari. O
+31
 
 510.911
+
+Organizzazione e amministrazione
+
 Allegato 7
 (art. 12)
 
@@ -1779,11 +1879,11 @@ Conoscenze linguistiche
 10. Sesso
 11. Dati forniti volontariamente dalla persona interessata
 
-31
+32
 
 510.911
 
-Organizzazione e amministrazione
+Sistemi d’informazione militari. O
 
 Allegato 8
 (art. 13)
@@ -1832,11 +1932,11 @@ Dati concernenti la pianificazione dei servizi, con l’indicazione degli impieg
 12. Dati relativi all’organizzazione dell’Aggruppamento Difesa e al piano dei
 posti in organico
 
-32
+33
 
 510.911
 
-Sistemi d’informazione militari. O
+Organizzazione e amministrazione
 
 Allegato 9
 (art. 14)
@@ -1885,22 +1985,21 @@ personale
 partner
 11. Dati concernenti l’esecuzione e i risultati dei controlli di sicurezza relativi
 alle persone
-12. Dati di cui agli articoli 27 e 28 della legge del 24 marzo 200021 sul personale
+12. Dati di cui agli articoli 27 e 28 della legge del 24 marzo 200024 sul personale
 federale
 13. Dati forniti volontariamente dalla persona interessata
 14. Dati per il servizio dei morti e dei dispersi
 15. Appartenenza religiosa
 
-21
+24
+
+34
 
 RS 172.220.1
 
-33
+Sistemi d’informazione militari. O
 
 510.911
-
-Organizzazione e amministrazione
-
 Allegato 10
 (art. 16)
 
@@ -1944,11 +2043,11 @@ Mezzi di viaggio
 10. Vestiario (uniforme, abiti civili)
 11. Resoconto di viaggio
 
-34
+35
 
 510.911
 
-Sistemi d’informazione militari. O
+Organizzazione e amministrazione
 
 Allegato 11
 (art. 21)
@@ -1992,12 +2091,11 @@ Perfezionamento civile
 
 10. Perfezionamento militare
 
-35
+36
+
+Sistemi d’informazione militari. O
 
 510.911
-
-Organizzazione e amministrazione
-
 Allegato 12
 (art. 26)
 
@@ -2042,16 +2140,19 @@ Conoscenze linguistiche
 11. Impieghi prestati sinora
 12. Corsi d’istruzione per verificatori assolti
 
-36
-
-Sistemi d’informazione militari. O
+37
 
 510.911
+
+Organizzazione e amministrazione
+
 Allegato 13
 (art. 31)
 
 Dati dell’IPont
 1.
+
+38
 
 Dati personali
 
@@ -2088,7 +2189,279 @@ Idoneità al servizio militare (sì/no)
 Dati personali, indirizzi, numeri telefonici e numeri d’assicurato AVS degli
 ispettori per gli esami attitudinali
 
-37
+Sistemi d’informazione militari. O
+
+510.911
+Allegato 13a25
+(art. 34c)
+
+Dati del SIAPD
+1.
+
+Reclutamento del personale
+
+1.1
+
+Dossier di candidatura
+
+1.2
+
+Documentazione di assunzione
+
+1.3
+
+Sicurezza
+
+2.
+
+Gestione del personale
+
+2.1
+
+Dati personali e dati relativi alla famiglia e alle persone di riferimento
+
+2.2
+
+Descrizioni dei posti
+
+2.3
+
+Certificati
+
+2.4
+
+Tempo di lavoro
+
+2.5
+
+Impiego del personale
+
+2.6
+
+Atti disciplinari
+
+2.7
+
+Autorizzazioni
+
+2.8
+
+Cariche pubbliche e occupazioni accessorie
+
+3.
+
+Retribuzione del personale
+
+3.1
+
+Stipendio / indennità
+
+3.2
+
+Spese
+
+3.3
+
+Premi
+
+3.4
+
+Prestazioni accessorie allo stipendio / agevolazioni
+
+3.5
+
+Custodia di bambini complementare alla famiglia
+
+4.
+
+Assicurazioni sociali
+
+4.1
+
+AVS/AI/IPG/AD
+
+4.2
+
+INSAI / assicurazione contro gli infortuni
+
+4.3
+
+Assegni familiari
+
+4.4
+
+PUBLICA
+
+4.5
+
+Assicurazione militare (AM)
+
+25
+
+Introdotto dal n. II dell'all. 4 all'O del 26 ott. 2011 sulla protezione dei dati personali del
+personale federale, in vigore dal 1° gen. 2012 (RU 2011 5589).
+
+39
+
+510.911
+
+Organizzazione e amministrazione
+
+5.
+
+Salute
+
+5.1
+
+Attestato d’idoneità all’entrata
+
+5.2
+
+Valutazione dell’idoneità medica
+
+5.3
+
+Certificati medici
+
+5.4
+
+Autorizzazione per medici e assicurazioni
+
+5.5
+
+Richieste / pareri del servizio medico
+
+5.6
+
+Durata delle assenze dovute a malattia e infortunio
+
+6.
+
+Assicurazioni in generale
+
+6.1
+
+Documentazione su casi di responsabilità civile
+
+6.2
+
+Danni agli effetti personali
+
+7.
+
+Sviluppo del personale
+
+7.1
+
+Formazione e perfezionamento
+
+7.2
+
+Misure di sviluppo
+
+7.3
+
+Qualifiche
+
+7.4
+
+Competenze sociali e professionali
+
+7.5
+
+Risultati dei test della personalità e dei test di valutazione delle potenzialità
+
+7.6
+
+Sviluppo dei quadri
+
+7.7
+
+Formazione professionale di base
+
+8.
+
+Uscita / passaggio
+
+8.1
+
+Disdetta da parte del datore di lavoro (DL)
+
+8.2
+
+Disdetta da parte del collaboratore (COLL)
+
+8.3
+
+Pensionamento
+
+8.4
+
+Decesso
+
+8.5
+
+Formalità d’uscita / colloquio d’uscita
+
+8.6
+
+Formalità del passaggio
+
+9.
+
+Personale militare
+
+9.1
+
+Incorporazione / grado / equipaggiamento
+
+9.2
+
+Risultati degli esami e dei test militari
+
+9.3
+
+Promozioni / servizi comandati
+
+9.4
+
+Prepensionamento
+
+9.5
+
+Militari a contratto temporaneo
+
+40
+
+Sistemi d’informazione militari. O
+
+10.
+
+Dati aziendali
+
+10.1
+
+Organizzazione dell’Aggruppamento Difesa / piano dei posti
+
+10.2
+
+Attribuzioni a livello organizzativo
+
+10.3
+
+Gestione del tempo e delle prestazioni
+
+10.4
+
+Prestiti
+
+10.5
+
+Altri dati aziendali rilevanti
+
+510.911
+
+41
 
 510.911
 
@@ -2099,9 +2472,9 @@ Allegato 14
 
 Dati del SII-SSC
 
-22
+26
 
-38
+42
 
 1.
 
@@ -2120,7 +2493,7 @@ Dati civili e militari del personale medico:
 a. dati concernenti la funzione e l’istruzione civile o militare;
 b. dati concernenti l’impiego nell’esercito e nella protezione civile;
 c. dati concernenti lo statuto militare e l’ammissione al servizio civile;
-d. dati ai sensi dell’articolo 51 della legge del 23 giugno 200622 sulle professioni mediche, indispensabili per la gestione medica e tecnica di
+d. dati ai sensi dell’articolo 51 della legge del 23 giugno 200626 sulle professioni mediche, indispensabili per la gestione medica e tecnica di
 attrezzature del servizio sanitario e veterinario, nonché dei servizi di
 salvataggio e di trasfusione del sangue della sanità pubblica;
 e. dati forniti volontariamente dalla persona interessata.
@@ -2161,7 +2534,7 @@ Incorporazione, grado, funzione, istruzione, qualificazioni e equipaggiamento
 
 Dati forniti volontariamente dalla persona interessata
 
-39
+43
 
 510.911
 
@@ -2172,7 +2545,7 @@ Allegato 16
 
 Dati del Mil Office
 
-40
+44
 
 1.
 
@@ -2269,7 +2642,7 @@ Cittadinanza
 Dati rilevati previo consenso della persona interessata
 23. Foto formato passaporto digitalizzata
 
-41
+45
 
 510.911
 
@@ -2325,7 +2698,7 @@ Professione
 e perfezionamenti professionali
 17. Dati necessari per la pianificazione delle carriere e degli impieghi del personale militare
 
-42
+46
 
 Sistemi d’informazione militari. O
 
@@ -2376,7 +2749,7 @@ Grado
 13. Dati del Sistema d’informazione per la condotta dei militari (IMESS)
 14. Dati forniti volontariamente dalla persona interessata
 
-43
+47
 
 510.911
 
@@ -2425,7 +2798,7 @@ Istruzione
 10. Numero di passaporto
 11. Dati forniti dalla persona interessata
 
-44
+48
 
 Sistemi d’informazione militari. O
 
@@ -2474,17 +2847,17 @@ Istruzione
 11. Profili attitudinali
 12. Dati concernenti gli impieghi tattici e relative immagini
 
-45
+49
 
 510.911
 
 Organizzazione e amministrazione
 
-Allegato 2223
+Allegato 2227
 
-23
+27
 
-46
+50
 
 Abrogato dal n. II cpv. 2 dell'O del 6 lug. 2011, con effetto dal 1° ago. 2011
 (RU 2011 3323).
@@ -2553,7 +2926,7 @@ comuni)
 27. Data di nascita
 28. Durata di validità del conto
 
-47
+51
 
 510.911
 29. Data dell’ultimo log in
@@ -2561,7 +2934,7 @@ comuni)
 31. Data dell’ultima modifica della password
 32. Password
 
-48
+52
 
 Organizzazione e amministrazione
 
@@ -2604,7 +2977,7 @@ Unità amministrativa
 
 Certificati
 
-49
+53
 
 510.911
 
@@ -2653,7 +3026,7 @@ Qualificazioni
 10. Equipaggiamento nell’esercito
 11. Dati concernenti le istruzioni assolte ai simulatori e i relativi risultati
 
-50
+54
 
 Sistemi d’informazione militari. O
 
@@ -2705,7 +3078,7 @@ Conoscenze linguistiche
 14. Statuto del militare (attivo/riserva/prosciolto)
 15. Professione
 
-51
+55
 
 510.911
 
@@ -2716,7 +3089,7 @@ Allegato 27
 
 Dati dell’ISGMP
 
-52
+56
 
 1.
 
@@ -2793,7 +3166,7 @@ Lingua materna
 
 Categorie di autorizzazione a condurre
 
-53
+57
 
 510.911
 
@@ -2852,13 +3225,13 @@ Nome
 20. Risultato dell’esame del modulo 4 (superato/non superato/non eseguito)
 21. Risultato dell’esame del modulo 5 (superato/non superato/non eseguito)
 
-54
+58
 
 510.911
 
 Sistemi d’informazione militari. O
 
-Allegato 29a24
+Allegato 29a28
 (art. 66b)
 
 Dati dell’LMS DDPS
@@ -2905,12 +3278,12 @@ interessata)
 13. Successo d’apprendimento nei test («adempiuto/non adempiuto»)
 14. Ritmo d’apprendimento (unità d’apprendimento assolte, in termini percentuali)
 
-24
+28
 
 Introdotto dal n. II cpv. 3 dell'O del 6 lug. 2011, in vigore dal 1° ago. 2011
 (RU 2011 3323).
 
-55
+59
 
 510.911
 
@@ -2962,7 +3335,7 @@ Luogo di nascita
 13. Cognome e nome del coniuge o del partner
 14. Funzione
 15. Dati rilevati per i controlli di sicurezza relativi alle persone ai sensi
-dell’articolo 20 della legge federale del 21 marzo 199725 sulle misure per la
+dell’articolo 20 della legge federale del 21 marzo 199729 sulle misure per la
 salvaguardia della sicurezza interna
 16. Analisi dei rischi
 17. Risultato del controllo
@@ -2970,9 +3343,9 @@ salvaguardia della sicurezza interna
 19. Mandante e indirizzo del mandante
 20. Progetto
 
-25
+29
 
-56
+60
 
 RS 120
 
@@ -3041,7 +3414,7 @@ Atti
 24. Data di restituzione
 25. Denominazione
 
-57
+61
 
 510.911
 
@@ -3058,7 +3431,7 @@ Mandati
 33. Denominazione abbreviata (ramo)
 34. Codice del ramo d’attività economica dell’azienda (codice NOGA)
 
-58
+62
 
 510.911
 
@@ -3106,7 +3479,7 @@ Numero di passaporto
 
 10. Decisione concernente il controllo di sicurezza relativo alle persone
 
-59
+63
 
 510.911
 
@@ -3172,7 +3545,7 @@ Dati personali di base ZUKO
 Dati personali di base ZUKO concernenti i diritti
 24. Diritto d’accesso
 
-60
+64
 
 Sistemi d’informazione militari. O
 
@@ -3195,7 +3568,7 @@ Dati di log
 34. Dati di log dei sistemi (protocolli di tutte le operazioni, mutazioni, modifiche
 di stato ecc.)
 
-61
+65
 
 510.911
 
@@ -3252,7 +3625,7 @@ Dati concernenti i danni
 16. Indicazioni concernenti l’ammontare dei danni
 17. Accertamenti di periti
 
-62
+66
 
 Sistemi d’informazione militari. O
 
@@ -3312,13 +3685,13 @@ Cantone d’origine
 22. Data dell’ultima entrata in servizio
 23. Dati ai sensi degli allegati 1–32: unicamente durante lo scambio di dati conformemente all’articolo 175 lettera c LSIM
 
-63
+67
 
 510.911
 
 Organizzazione e amministrazione
 
-Allegato 35a26
+Allegato 35a30
 (art. 72b)
 
 Dati del CT-SPA
@@ -3372,9 +3745,9 @@ alto ufficiale superiore)
 20. Assenze prolungate
 21. Pensionamento, partenza
 
-26
+30
 
-64
+68
 
 Introdotto dal n. II cpv. 3 dell'O del 6 lug. 2011, in vigore dal 1° ago. 2011
 (RU 2011 3323).
@@ -3387,16 +3760,16 @@ Allegato 36
 
 Modifica del diritto vigente
 Gli atti normativi qui appresso sono modificati come segue:
-...27
+...31
 
-27
+31
 
 Le mod. possono essere consultate alla RU 2009 6667.
 
-65
+69
 
 510.911
 
-66
+70
 
 Organizzazione e amministrazione
