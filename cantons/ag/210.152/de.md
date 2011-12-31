@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.152"
 title: "Verordnung zum Bundesgesetz über das Miteigentum und das Stockwerkeigentum"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.152/versions/932/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.152/versions/1292/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1106"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>zum Bundesgesetz über das Miteigentum und das Stockwerkeigentum \*
 
-Vom 10.02.1966 (Stand 01.01.2011)
+Vom 10.02.1966 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 \*
 
-<sup>1</sup> Die Aargauische Gebäudeversicherung erteilt die amtliche Bestätigung, dass die zum Stockwerkeigentum ausersehenen Räumlichkeiten in sich geschlossene Raumeinheiten mit eigenem Zugang sind (Art. 33b Abs. 2 und Art. 33c Abs. 3 der eidgenössischen Grundbuchverordnung[^5]).
+<sup>1</sup> Die Aargauische Gebäudeversicherung erteilt die amtliche Bestätigung, dass die im Stockwerkeigentum zu Sonderrecht ausersehenen Räumlichkeiten in sich geschlossene Raumeinheiten mit eigenem Zugang sind (Art. 68 Abs. 2 und Art. 69 Abs. 3 der eidgenössischen Grundbuchverordnung vom 23. September 2011[^5]). \*
 
 ###### § 2 \* …
 
@@ -74,6 +74,7 @@ Bd. 6 S. 350
 | 23.06.2010 | 01.01.2011 | § 3 | aufgehoben | 2010/5-11 |
 | 23.06.2010 | 01.01.2011 | § 4 | aufgehoben | 2010/5-11 |
 | 23.06.2010 | 01.01.2011 | § 5 | aufgehoben | 2010/5-11 |
+| 26.10.2011 | 01.01.2012 | § 1 Abs. 1 | geändert | 2011/6-16 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -82,6 +83,7 @@ Bd. 6 S. 350
 | Erlass | 10.02.1966 | 28.05.1966 | Erstfassung | Bd. 6 S. 350 |
 | Erlasstitel | 14.11.2007 | 31.12.2007 | geändert | 2007 S. 502 |
 | § 1 | 14.11.2007 | 31.12.2007 | totalrevidiert | 2007 S. 502 |
+| § 1 Abs. 1 | 26.10.2011 | 01.01.2012 | geändert | 2011/6-16 |
 | § 2 | 23.06.2010 | 01.01.2011 | aufgehoben | 2010/5-11 |
 | § 3 | 14.12.1987 | 01.01.1988 | totalrevidiert | Bd. 12 S. 515 |
 | § 3 | 23.06.2010 | 01.01.2011 | aufgehoben | 2010/5-11 |
