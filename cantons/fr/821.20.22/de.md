@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.20.22"
 title: "Verordnung über die Ethikkommission für Forschung"
 lang: "de"
-version: "2010-03-09"
-source: "https://www.lexfind.ch/tolv/26321/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/26323/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5757"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Verordnung
 vom 9. März 2010
 
 über die Ethikkommission für Forschung
-
 Der Staatsrat des Kantons Freiburg
 gestützt auf den Artikel 57 Abs. 4 des Bundesgesetzes vom 15. Dezember
 2000 über Arzneimittel und Medizinprodukte (HMG);
@@ -27,9 +26,12 @@ Erziehung, Kultur und Sport,
 
 beschliesst:
 Art. 1
+
 Einsetzung und Zusammensetzung
+
 1 Es wird eine kantonale Ethikkommission (die Kommission) eingesetzt.
-2 Zu ihren Mitgliedern gehören mindestens drei Medizinerinnen oder
+
+Zu ihren Mitgliedern gehören mindestens drei Medizinerinnen oder
 Mediziner mit vertiefter Erfahrung in der Beurteilung der Wirksamkeit und
 Sicherheit von Heilmitteln oder in klinischen Versuchen sowie drei
 Nichtmedizinerinnen oder Nichtmediziner mit Erfahrung auf ethischem,
@@ -41,15 +43,16 @@ Fachkenntnisse für die Begleitung eines Projektes fehlen, ist die
 Kommission zum Beizug von Fachleuten verpflichtet.
 4 Der Staatsrat ernennt ein Mitlied der Kommission zur Präsidentin oder
 zum Präsidenten.
+2
+
 Art. 2
-
 Organisation und Entschädigungen
-
-1
-
 Die Kommission kann ihre Organisation in Übereinstimmung mit der
 Bundesgesetzgebung über klinische Versuche mit Heilmitteln in einem
 Reglement festhalten, das der Genehmigung des Staatsrats bedarf. Im
+
+1
+
 1
 
 Ethikkommission für Forschung – V
@@ -59,19 +62,11 @@ Ethikkommission für Forschung – V
 Übrigen gelten für die Organisation der Kommission die Bestimmungen
 des Reglements über die Organisation und die Arbeitsweise der
 Kommissionen des Staates.
-2 Die Mitglieder der Kommission werden gemäss den Bestimmungen des
-Beschlusses betreffend die Entschädigungen der Mitglieder der
-Kommissionen der Staatsverwaltung und denjenigen des Beschlusses über
-die Stundenentschädigungen der Mitglieder gewisser Kommissionen des
-Staates für die ausserhalb von Sitzungen geleisteten Arbeiten sowie der mit
-einem Auftrag betrauten Personen entschädigt.
+2 Die Kommissionsmitglieder werden gemäss der Verordnung über die
+Entschädigung der Mitglieder der Kommissionen des Staates entschädigt.
 Art. 3
-
 Zuständigkeit
-
-1
-
-Die Ethikkommissionen anderer Kantone sind befugt, die im Kanton
+1 Die Ethikkommissionen anderer Kantone sind befugt, die im Kanton
 Freiburg durchgeführten biomedizinischen Forschungsprojekte zu prüfen.
 2 Die Kommission prüft die bereits von Swissmedic oder einer
 Ethikkommission eines anderen Kantons bewilligten Forschungsprojekte
@@ -94,9 +89,7 @@ oder die kantonale Bewilligung entziehen, wenn neue wissenschaftliche
 Kenntnisse, das unerwünschte schwerwiegende Ereignisse oder eine
 Änderung des betreffenden Forschungsprojekts dies rechtfertigen.
 Art. 5
-
 Aufbewahrung der Akten
-
 Die Kommission bewahrt alle Akten in Zusammenhang mit den
 bearbeiteten Forschungsprojekten während mindestens 20 Jahren auf.
 Art. 6
@@ -109,20 +102,18 @@ der Begleitung der Forschungsprojekte wird bei den Prüferinnen oder den
 Prüfern eine Gebühr erhoben. Die Kommission legt einen Gebührentarif
 fest; wegweisend ist dabei der Arbeitsaufwand für die Dossierbearbeitung.
 In Ausnahmefällen kann die Kommission auf die Erhebung einer Gebühr
+verzichten oder deren Betrag reduzieren; dies gilt namentlich dann, wenn
+das Projekt nicht durch einen Sponsor finanziert wird.
+2 Die ungedeckten Kosten in Zusammenhang mit der Umsetzung dieser
+Verordnung übernimmt der Staat.
 2
 
 Ethikkommission für Forschung – V
 
 821.20.22
 
-verzichten oder deren Betrag reduzieren; dies gilt namentlich dann, wenn
-das Projekt nicht durch einen Sponsor finanziert wird.
-2 Die ungedeckten Kosten in Zusammenhang mit der Umsetzung dieser
-Verordnung übernimmt der Staat.
 Art. 7
-
 Aufhebung bisherigen Rechts
-
 Der Beschluss vom 12. September 1995 über klinische Versuche am
 Menschen (SGF 821.20.22) wird aufgehoben.
 Art. 8
