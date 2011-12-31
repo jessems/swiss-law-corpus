@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "114.22.12"
 title: "Verordnung über die Kommission für die Integration der Migrantinnen und Migranten und gegen Rassismus"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/29006/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/29008/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6126"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Auf Antrag der Sicherheits- und Justizdirektion,
 beschliesst:
 1
 
-Kommission für die Integration der Migranten - V
+Kommission für die Integration der Migranten – V
 
 Art. 1
 
@@ -58,11 +58,8 @@ Stellung
 1 Es wird eine kantonale Kommission für die Integration der Migrantinnen
 
 und Migranten und gegen Rassismus (die Kommission) eingesetzt.
-Die Kommission ist der Sicherheits- und Justizdirektion administrativ
+2 Die Kommission ist der Sicherheits- und Justizdirektion administrativ
 zugewiesen.
-
-2
-
 Art. 2
 
 Ziele
@@ -104,7 +101,7 @@ von den Arbeitgeberorganisationen vorgeschlagen wird;
 
 2
 
-Kommission für die Integration der Migranten - V
+Kommission für die Integration der Migranten – V
 
 114.22.12
 
@@ -154,7 +151,7 @@ interne Organisation.
 
 3
 
-Kommission für die Integration der Migranten - V
+Kommission für die Integration der Migranten – V
 
 Art. 6
 
@@ -162,9 +159,8 @@ Art. 6
 
 Entschädigung
 
-Die Mitglieder der Kommission werden gemäss dem Beschluss vom
-28. November 1983 betreffend die Entschädigung der Mitglieder der
-Kommissionen der Staatsverwaltung entschädigt.
+Die Kommissionsmitglieder werden gemäss der Verordnung über die
+Entschädigung der Mitglieder der Kommissionen des Staates entschädigt.
 Art. 7
 
 Inkrafttreten
