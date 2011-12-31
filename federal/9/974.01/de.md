@@ -4,17 +4,16 @@ sr: "974.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/25_25_25"
 title: "Verordnung vom 12. Dezember 1977 über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe"
 lang: "de"
-version: "2010-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20100401/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20100401-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/25_25_25/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-25_25_25-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung
-über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe
-
 974.01
-
-vom 12. Dezember 1977 (Stand am 1. April 2010)
+Verordnung
+über die internationale Entwicklungszusammenarbeit
+und humanitäre Hilfe
+vom 12. Dezember 1977 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 15 des Bundesgesetzes vom 19. März 19761 über die
@@ -175,12 +174,10 @@ Bilaterale Finanzhilfe
 die bilaterale Finanzhilfe die Form von Mischkrediten oder ähnlichen
 Massnahmen an, so ist das SECO unter Mitwirkung der DEZA zuständig.
 
-3 Die
+3 Die DEZA und das SECO bestimmen gemeinsam für alle Massnahmen der bilate-
 
-DEZA und das SECO bestimmen gemeinsam für alle Massnahmen der
-bilateralen Finanzhilfe die begünstigten Länder, die auf sie entfallenden Beträge und
-die Bedingungen, unter denen die Massnahme durchgeführt wird.
-
+ralen Finanzhilfe die begünstigten Länder, die auf sie entfallenden Beträge und die
+Bedingungen, unter denen die Massnahme durchgeführt wird.
 4 Die DEZA und das SECO führen die Verhandlungen über Massnahmen der bilate-
 
 ralen Finanzhilfe gemäss Absatz 1 gemeinsam, wenn diese mit Verhandlungen über
@@ -259,11 +256,6 @@ obliegt dem für die Konferenz, Organisation oder das Gremium zuständigen Bunde
 2 Dieses Bundesamt vertritt die Schweiz an der Konferenz, in der Organisation oder
 
 dem Gremium; andere Bundesämter und -stellen nehmen wenn nötig an den Verhandlungen teil.
-Art. 14
-
-Massnahmen
-
-1 Die DEZA ist für Massnahmen der humanitären Hilfe zuständig.8
 
 7
 
@@ -274,8 +266,13 @@ Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988
 
 Internationale Entwicklungszusammenarbeit und humanitäre Hilfe. V
 
+Art. 14
+
 974.01
 
+Massnahmen
+
+1 Die DEZA ist für Massnahmen der humanitären Hilfe zuständig.8
 2 Für die operationelle humanitäre Hilfe verfügt die DEZA über das Schweizerische
 
 Korps für Katastrophenhilfe im Ausland (SKH). Dieses wird von Delegierten für
@@ -309,7 +306,6 @@ Franken kosten.13
 2 Die Finanzkompetenzen der einzelnen Departemente und der DEZA werden durch
 
 Anhang 2 bestimmt.14
-
 8
 9
 10
@@ -363,8 +359,7 @@ Art. 19
 
 Form der Beschlüsse
 
-Massnahmen, Mehrkosten und Änderungen werden schriftlich begründet und
-beschlossen.
+Massnahmen, Mehrkosten und Änderungen werden schriftlich begründet und beschlossen.
 Art. 20
 
 Kontrolle der Verwendung der Mittel
@@ -391,12 +386,8 @@ privat- oder öffentlich-rechtliche sowie völkerrechtliche Vereinbarungen treff
 3 Völkerrechtliche Vereinbarungen, die allgemeine Grundsätze der Zusammenarbeit
 
 mit einem oder mehreren Staaten oder mit einer internationalen Organisation betreffen, sind von dieser Abschlusskompetenz ausgenommen.
-Art. 22
 
-Personal
-
-Die zuständigen Bundesstellen können für die Durchführung von Massnahmen der
-Entwicklungszusammenarbeit und humanitären Hilfe geeignetes Personal privat15
+15
 16
 17
 
@@ -411,9 +402,14 @@ Fassung gemäss Ziff. I der V vom 29. April 1987, in Kraft seit 1. Juli 1988
 
 Internationale Entwicklungszusammenarbeit und humanitäre Hilfe. V
 
+Art. 22
+
 974.01
 
-rechtlich anstellen. Dieses wird persönlich und wenn nötig beruflich auf den Einsatz
+Personal
+
+Die zuständigen Bundesstellen können für die Durchführung von Massnahmen der
+Entwicklungszusammenarbeit und humanitären Hilfe geeignetes Personal privatrechtlich anstellen. Dieses wird persönlich und wenn nötig beruflich auf den Einsatz
 vorbereitet.
 Art. 23
 
@@ -456,16 +452,6 @@ die Vorbereitung von Beschlüssen des Bundesrates über einzelne Fragen und
 Massnahmen im Bereich der internationalen Entwicklungszusammenarbeit,
 die von grundsätzlicher Bedeutung sind;
 
-c.
-
-Entscheidungen, in Zweifelsfällen, über die Durchführung der Verordnung,
-wobei wichtige Fragen dem Bundesrat unterbreitet werden;
-
-d.
-
-die Beratung des Finanzplanes für die «öffentliche Entwicklungshilfe» der
-Schweiz.
-
 [AS 1975 2373, 1988 1206, 1993 2525. AS 1996 518 Art. 71 Bst. b]. Siehe heute die V
 vom 11. Dez. 1995 über das öffentliche Beschaffungswesen (SR 172.056.11).
 Ausdruck gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
@@ -481,6 +467,16 @@ Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
 
 Internationale wirtschaftliche und technische Zusammenarbeit
 
+c.
+
+Entscheidungen, in Zweifelsfällen, über die Durchführung der Verordnung,
+wobei wichtige Fragen dem Bundesrat unterbreitet werden;
+
+d.
+
+die Beratung des Finanzplanes für die «öffentliche Entwicklungshilfe» der
+Schweiz.
+
 3 Die DEZA stellt den Präsidenten, koordiniert die Arbeiten und führt das Sekretariat. Jede Stelle, die im IKEZ vertreten ist, kann die Einberufung einer Sitzung verlangen.
 
 Art. 25
@@ -490,9 +486,8 @@ Zusammenarbeit22
 
 1 Die beratende Kommission für internationale Entwicklung und Zusammenarbeit
 
-(beratende Kommission) setzt sich aus höchstens 25 Mitgliedern zusammen, die
-nicht der Bundesverwaltung angehören. Das Eidgenössische Departement für auswärtige Angelegenheiten und das Eidgenössische Volkswirtschaftsdepartement
-ernennen den Präsidenten und die Mitglieder der Kommission.23
+(beratende Kommission) setzt sich aus höchstens 25 Mitgliedern zusammen. Diese
+dürfen nicht der Bundesverwaltung angehören.23
 2 Die beratende Kommission
 
 a.
@@ -507,7 +502,7 @@ c.
 
 kann eigene Vorschläge unterbreiten.24
 
-3 Die Gemeinsamen Sitzungen mit der konsultativen Kommission für Handelspolitik
+3 Die gemeinsamen Sitzungen mit der konsultativen Kommission für Handelspolitik
 
 werden von den Präsidenten der beiden Kommissionen geleitet. Die Sitzungen werden nach Bedarf, auf Initiative der beiden Präsidenten oder wenn es eine der beiden
 Kommissionen verlangt, einberufen.
@@ -515,6 +510,24 @@ Kommissionen verlangt, einberufen.
 
 Sitzungen.
 Art. 2625
+
+22
+23
+24
+25
+
+8
+
+Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
+(AS 1998 873).
+Fassung gemäss Ziff. I 1.1 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
+Fassung gemäss Ziff. I der V vom 28. Jan. 1998, in Kraft seit 1. März 1998
+(AS 1998 873).
+Aufgehoben durch Ziff. II 14 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
+
+Internationale Entwicklungszusammenarbeit und humanitäre Hilfe. V
+
+974.01
 
 7. Abschnitt: Besondere Aufgaben
 Art. 27
@@ -525,25 +538,6 @@ Information und Pflege der Beziehungen im Inland
 
 nale Entwicklungszusammenarbeit und die humanitäre Hilfe im Allgemeinen sowie
 über den schweizerischen Beitrag.26
-22
-23
-24
-25
-
-8
-
-Fassung gemäss Ziff. I der V vom vom 28. Jan. 1998, in Kraft seit 1. März 1998
-(AS 1998 873).
-Fassung gemäss Ziff. I der V vom vom 28. Jan. 1998, in Kraft seit 1. März 1998
-(AS 1998 873).
-Fassung gemäss Ziff. I der V vom vom 28. Jan. 1998, in Kraft seit 1. März 1998
-(AS 1998 873).
-Aufgehoben durch Ziff. II 14 der V vom 12. Sept. 2007 über die Aufhebung und Anpassung von Verordnungen im Rahmen der Neuordnung der ausserparlamentarischen Kommissionen, mit Wirkung seit 1. Jan. 2008 (AS 2007 4525).
-
-Internationale Entwicklungszusammenarbeit und humanitäre Hilfe. V
-
-974.01
-
 2 Sie
 
 pflegen die Beziehungen zu den Kantonen, Gemeinden und Hochschulen
@@ -603,12 +597,10 @@ Art. 30a
 
 Zweck und Aufgaben
 
-1 Der
+1 Der Bund schafft zur Förderung des Einsatzes privatwirtschaftlicher Mittel, na-
 
-Bund schafft zur Förderung des Einsatzes privatwirtschaftlicher Mittel,
-namentlich von Investitionen in Entwicklungsländern, eine Gesellschaft in der Form
+mentlich von Investitionen in Entwicklungsländern, eine Gesellschaft in der Form
 einer privatrechtlichen Aktiengesellschaft.
-
 2 Der Bund hält mindestens zwei Drittel der Stimmrechte und des Kapitals der
 
 Gesellschaft.
@@ -695,73 +687,15 @@ AS 2010 933
 
 11
 
-12
+974.01
 
-31
+Internationale wirtschaftliche und technische Zusammenarbeit
 
-DEZA
+Anhang 131
 
-DEZA
-
-SECO
-
-DEZA mit Zustimmung SECO mit Zustimmung SECO
-des SECO
-der DEZA
-
-Fassung gemäss Ziff. II der V vom 6. Mai 1992 (AS 1992 1122). Bereinigt gemäss Ziff. I 13 der V vom 26. Juni 1996 über die Neuzuordnung von
-Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
-
-bis
-5 Mio. Fr.
-
-Bundesrat
-
-Eidgenössisches Depar- Eidgenössisches Volks- Eidgenössisches Depar- Eidgenössisches Volks- Eidgenössisches Volkstement für auswärtige
-wirtschaftsdepartement tement für auswärtige
-wirtchaftsdepartement wirtschaftsdepartement
-Angelegenheiten mit
-mit Zustimmung des
-Angelegenheiten mit
-mit Zustimmung des
-mit Zustimmung des
-Zustimmung des EidEidgenössischen Depar- Zustimmung des EidEidgenössischen Depar- Eidgenössischen Finanzgenössischen Volkswirt- tementes für auswärtige genössischen Volkswirt- tements für auswärtige departementes
-schaftsdepartementes
-Angelegenheiten und
-schaftsdepartementes
-Angelegenheiten und
-und des Eidgenös
-des Eidgenössischen
-und des Eidgenösdes Eidgenössischen
-sischen Finanzdeparte- Finanzdepartementes
-sischen Finanzdeparte- Finanzdepartementes
-mentes
-mentes
-
-Bundesrat
-
-Eidgenössisches
-Departement für
-auswärtige Angelegenheiten mit
-Zustimmung des
-Eidgenössischen
-Finanz
-departementes
-
-Bundesrat
-
-Bundesrat
-
-Bundesrat
-
-über
-20 Mio. Fr.
-über
-5 Mio. Fr.
-bis
-20 Mio. Fr.
-
-Bundesrat
+Finanzkompetenzen im Bereich der Entwicklungszusammenarbeit
+(Art. 15)
+Verpflichtungsbetrag
 
 Finanzkompetenz Finanzkompetenz für
 Finanzkompetenz für
@@ -787,17 +721,71 @@ des Einsatzes privatwirt(Art. 8 Abs. 4)
 schaftlicher Mittel (Art. 9
 und 10)
 
-Anhang 131
+über
+20 Mio. Fr.
+über
+5 Mio. Fr.
+bis
+20 Mio. Fr.
 
-974.01
+Bundesrat
 
-Verpflichtungsbetrag
+Bundesrat
 
-(Art. 15)
+Bundesrat
 
-Finanzkompetenzen im Bereich der Entwicklungszusammenarbeit
+Eidgenössisches
+Departement für
+auswärtige Angelegenheiten mit
+Zustimmung des
+Eidgenössischen
+Finanzdepartementes
 
-Internationale wirtschaftliche und technische Zusammenarbeit
+Eidgenössisches Depar- Eidgenössisches Volks- Eidgenössisches Depar- Eidgenössisches Volks- Eidgenössisches Volkstement für auswärtige
+wirtschaftsdepartement tement für auswärtige
+wirtchaftsdepartement wirtschaftsdepartement
+Angelegenheiten mit
+mit Zustimmung des
+Angelegenheiten mit
+mit Zustimmung des
+mit Zustimmung des
+Zustimmung des EidEidgenössischen Depar- Zustimmung des EidEidgenössischen Depar- Eidgenössischen Finanzgenössischen Volkswirt- tementes für auswärtige genössischen Volkswirt- tements für auswärtige departementes
+schaftsdepartementes
+Angelegenheiten und
+schaftsdepartementes
+Angelegenheiten und
+und des Eidgenösdes Eidgenössischen
+und des Eidgenösdes Eidgenössischen
+sischen Finanzdeparte- Finanzdepartementes
+sischen Finanzdeparte- Finanzdepartementes
+mentes
+mentes
+
+bis
+5 Mio. Fr.
+
+DEZA
+
+DEZA
+
+31
+
+12
+
+Bundesrat
+
+SECO
+
+Bundesrat
+
+Bundesrat
+
+DEZA mit Zustimmung SECO mit Zustimmung SECO
+des SECO
+der DEZA
+
+Fassung gemäss Ziff. II der V vom 6. Mai 1992 (AS 1992 1122). Bereinigt gemäss Ziff. I 13 der V vom 26. Juni 1996 über die Neuzuordnung von
+Entscheidungsbefugnissen in der Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
 
 Internationale Entwicklungszusammenarbeit und humanitäre Hilfe. V
 
@@ -821,14 +809,14 @@ bis 20 Mio. Fr.
 Eidgenössisches Departement für auswärtige Angelegenheiten mit
 Zustimmung des Eidgenössischen Finanzdepartementes
 
-bis 5 Mio Fr.
+bis 5 Mio. Fr.
 
 DEZA
 
 32
 
 Fassung gemäss Ziff. II der V vom 6. Mai 1992 (AS 1992 1122). Bereinigt gemäss Ziff. I
-13 der V vom 26. Juni 1996 über die Neuzuordnung von Entschiedungsbefugnissen in der
+13 der V vom 26. Juni 1996 über die Neuzuordnung von Entscheidungsbefugnissen in der
 Bundesverwaltung, in Kraft seit 1. Aug. 1996 (AS 1996 2243).
 
 13
