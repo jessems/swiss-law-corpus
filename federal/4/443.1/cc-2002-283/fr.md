@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/283"
 title: "Loi fédérale du 14 décembre 2001 sur la culture et la production cinématographiques (Loi sur le cinéma, LCin)"
 short: "LCin"
 lang: "fr"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20070101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20070101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la culture et la production cinématographiques
 443.1
 
 (Loi sur le cinéma, LCin)
-du 14 décembre 2001 (Etat le 13 juin 2006)
+du 14 décembre 2001 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 71 et 93 de la Constitution1,
@@ -224,12 +224,17 @@ Section 4
 
 Aides financières et autres formes de soutien
 
-Art. 13
+Art. 134
 
 Formes des aides financières
 
-Les aides financières sont versées sous la forme de contributions à fonds perdus, de
-bonifications d’intérêts, de cautionnements ou de prêts remboursables sous condition.
+1 Dans le cadre des crédits alloués, les aides financières sont versées sous la forme
+
+de contributions à fonds perdus, de garanties de déficit, de bonifications d’intérêts,
+de cautionnements, de prestations en nature ou de prêts remboursables sous condition.
+2 Un soutien peut aussi être accordé sous la forme de conseils, de recommandations,
+
+de patronages ou d’autres prestations non monétaires.
 Art. 14
 
 Décisions portant sur les aides financières ou d’autres formes de
@@ -237,44 +242,53 @@ soutien
 
 1 Les décisions portant sur les aides financières ou d’autres formes de soutien sont
 
-prises par l’office compétent4.
+prises par l’office compétent5.
 2 L’office compétent fait examiner par des commissions d’experts ou des experts
 
 mandatés les demandes ayant trait aux domaines dans lesquels il ne dispose pas des
 connaissances nécessaires.
-3 ...5
+3 ...6
 
 Art. 15
 
 Octroi et répartition des moyens
 
-1 L’Assemblée fédérale octroie par un arrêté fédéral simple un plafond de dépenses
+1 Le financement de l’encouragement du cinéma se fonde sur l’art. 27 de la loi du
 
-pluriannuel pour les domaines visés aux art. 3 et 4.
+11 décembre 2009 sur l’encouragement de la culture7.8
 2 Le produit de la taxe visant à promouvoir la diversité de l’offre, les contributions
 
 d’organismes de diffusion télévisuelle ainsi que les éventuelles contributions et dons
 de tiers sont enregistrés dans le compte financier pour être réaffectés à l’encouragement du cinéma.
+
+4
+5
+6
+7
+8
+
+4
+
+Nouvelle teneur selon le ch. II 3 de l’annexe à la loi du 11 déc. 2009 sur l’encouragement
+de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+Office fédéral de la culture
+Abrogé par le ch. 41 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
+fédéral, avec effet au 1er janv. 2007 (RO 2006 2197 1096; FF 2001 4000).
+RS 442.1
+Nouvelle teneur selon le ch. II 3 de l’annexe à la loi du 11 déc. 2009 sur l’encouragement
+de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+
+Culture et production cinématographiques
+
+443.1
+
 3 L’office compétent répartit tous les ans les moyens à disposition entre les domai-
 
 nes d’encouragement visés aux art. 3 à 6. Pour ce faire, il tient compte des régimes
 d’encouragement et fixe pour chaque domaine les montants maximums pouvant être
 alloués à chaque projet.
 
-4
-5
-
-4
-
-Office fédéral de la culture
-Abrogé par le ch. 41 de l’annexe à la loi du 17 juin 2005 sur le Tribunal administratif
-fédéral, avec effet au 1er janv. 2007 (RS 173.32).
-
-Culture et production cinématographiques
-
 Section 5
-
-443.1
 
 Films ne pouvant bénéficier des mesures d’encouragement
 
@@ -339,7 +353,12 @@ s’engagent à assurer, dans la mesure du possible, la diversité et la qualit�
 
 tions concernées donnent au département compétent la possibilité de se prononcer
 sur les mesures prévues pour l’encouragement de la diversité de l’offre et des langues.
+5
+
+443.1
 Art. 18
+
+Langues. Arts. Culture
 
 Diversité de l’offre
 
@@ -347,12 +366,7 @@ La diversité de l’offre est assurée dans une région donnée si, compte tenu
 des salles de projection et de la taille de la région, les films projetés proviennent en
 nombre suffisant de pays différents et s’ils représentent des genres et des styles
 divers.
-5
-
-443.1
 Art. 19
-
-Langues. Arts. Culture
 
 Diversité linguistique
 
@@ -405,7 +419,6 @@ dans la région où la taxe a été prélevée.
 4 La taxe peut être perçue jusqu’à ce que soit rétabli un état conforme aux buts de la
 
 loi.
-
 6
 
 Culture et production cinématographiques
@@ -502,16 +515,14 @@ nomme le président et les membres.
 
 comités composés de membres de la Commission du cinéma pour leur confier des
 tâches particulières.
-Art. 26
+Art. 269
 
 Commissions d’experts
 
-1 Le
+1 Des commissions d’experts chargées d’examiner les demandes de soutien sont
 
-département compétent institue des commissions d’experts chargées
-d’examiner les demandes de soutien.
-
-2 Il en règle l’organisation et la procédure.
+instituées.
+2 Le département en règle l’organisation et la procédure.
 
 Chapitre 5
 
@@ -528,7 +539,12 @@ visé à l’art. 23 est puni de l’amende.
 
 au plus.
 
+9
+
 8
+
+Nouvelle teneur selon le ch. I 2.3 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
 
 Culture et production cinématographiques
 
@@ -579,12 +595,12 @@ Poursuite pénale
 
 1 La poursuite pénale et le jugement des infractions sont régis par la loi fédérale du
 
-22 mars 1974 sur le droit pénal administratif6.
+22 mars 1974 sur le droit pénal administratif10.
 2 L’autorité de poursuite et de jugement de la Confédération au sens de la loi fédé-
 
 rale sur le droit pénal administratif est le département.
 
-6
+10
 
 RS 313.0
 
@@ -598,16 +614,14 @@ Chapitre 6
 
 Procédure et coopération internationale
 
-Art. 327
+Art. 3211
 
 Procédure et voies de droit
 
 1 La procédure et les voies de droit sont régies par les dispositions générales de la
 
 procédure fédérale.
-2 Les décisions de l’office compétent qui portent sur des aides financières (art. 14)
-
-peuvent faire l’objet d’un recours devant le département.
+2 ... 12
 3 Dans les procédures de recours contre des décisions concernant des aides financiè-
 
 res, le grief de l’inopportunité ne peut pas être invoqué.
@@ -655,67 +669,45 @@ Art. 35
 
 Abrogation du droit en vigueur
 
-La loi fédérale du 28 septembre 1962 sur le cinéma8 est abrogée.
+La loi fédérale du 28 septembre 1962 sur le cinéma13 est abrogée.
 Art. 36
 
 Modification du droit en vigueur
 
-Les textes législatifs suivants sont modifiés comme suit:
+...14
+11
 
-7
-8
+12
+13
 
 10
 
 Nouvelle teneur selon le ch. 41 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RS 173.32).
+administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1096;
+FF 2001 4000).
+Abrogé par le ch. II 3 de l’annexe à la loi du 11 déc. 2009 sur l’encouragement de la
+culture, avec effet au 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
 [RO 1962 1764, 1969 787 ch. II al. 1 ch. 6, 1970 509, 1974 1857 annexe ch. 4,
 1975 1801, 1987 1579, 1991 857 appendice ch. 7, 1992 288 annexe ch. 18]
 
 Culture et production cinématographiques
 
-443.1
-
-1. Loi fédérale du 16 décembre 1943 d’organisation judiciaire9
-Art. 100, al. 1, let. q
-...
-2. Loi fédérale du 21 juin 1991 sur la radio et la télévision10
-Art. 31, al. 2, let. d et e
-...
-3. Loi fédérale du 9 octobre 1992 sur le droit d’auteur et les droits voisins11
-Art. 12, al. 1bis
-...
 Art. 37
+
+443.1
 
 Référendum et entrée en vigueur
 
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er août 200212
+Date de l’entrée en vigueur: 1er août 200215
 
-9
+14
+15
 
-10
-11
-12
-
-[RS 3 521; RO 1948 473 art. 86, 1955 893 art. 118, 1959 931, 1969 757 art. 80 let. b 787,
-1977 237 ch. II 3 862 art. 52 ch. 2 1323 ch. III, 1978 688 art. 88 ch. 3 1450, 1979 42,
-1980 31 ch. IV 1718 art. 52 ch. 2 1819 art. 12 al. 1, 1982 1676 annexe ch. 13, 1983 1886
-art. 36 ch. 1, 1986 926 art. 59 ch. 1, 1987 226 ch. II 1 1665 ch. II, 1988 1776 annexe
-ch. II 1, 1989 504 art. 33 let. a, 1990 938 ch. III al. 5, 1992 288, 1993 274 art. 75 ch. 1
-1945 annexe ch. 1, 1995 1227 annexe ch. 3 4093 annexe ch. 4, 1996 508 art. 36 750
-art. 17 1445 annexe ch. 2 1498 annexe ch. 2, 1997 1155 annexe ch. 6 2465 appendice
-ch. 5, 1998 2847 annexe ch. 3 3033 annexe ch. 2, 1999 1118 annexe ch. 1 3071 ch. I 2,
-2000 273 annexe ch. 6 416 ch. I 2 505 ch. I 1 2355 annexe ch. 1 2719, 2001 114 ch. I 4
-894 art. 40 ch. 3 1029 art. 11 al. 2, 2002 863 art. 35 2767 ch. II 3988 annexe ch. 1,
-2003 2133 annexe ch. 7 3543 annexe ch. II 4 let. a 4557 annexe ch. II 1, 2004 1985
-annexe ch. II 1 4719 annexe ch. II 1, 2005 5685 annexe ch. 7, 2006 2003 ch. III.
-RO 2006 1205 art. 131 al. 1].
-RS 784.40. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 231.1. La modification mentionnée ci-dessous est insérée dans ladite loi.
-ACF du 3 juillet 2002 (RO 2002 1914)
+Les mod. peuvent être consultées au RO 2002 1904.
+ACF du 3 juillet 2002
 
 11
 
