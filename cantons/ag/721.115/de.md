@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "721.115"
 title: "Verordnung über die Führung des informatisierten Grundbuchs"
 lang: "de"
-version: "2009-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/721.115/versions/723/show_as_json"
+version: "2012-01-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/721.115/versions/1360/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1418"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Führung des informatisierten Grundbuchs
 
 (i-GBV)
 
-Vom 18.03.2009 (Stand 01.07.2009)
+Vom 18.03.2009 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -29,23 +29,21 @@ beschliesst:
 
 ###### § 2 Elektronische Einsichtnahme
 
-<sup>1</sup> Das Grundbuch ist im Rahmen von Art. 106a der Verordnung betreffend das Grundbuch (GBV) vom 22. Februar 1910[^2] elektronisch einsehbar.
+<sup>1</sup> Die Daten des Grundbuchs sind im Internet abrufbar, soweit es das Bundesrecht vorsieht. \*
 
 ###### § 3 Datenzugriff im Abrufverfahren
 
-<sup>1</sup> Der Zugriff im Abrufverfahren auf Daten des Grundbuchs kann mit Personen und Behörden gemäss Art. 111m Abs. 1 GBV vereinbart werden.
+<sup>1</sup> Der Zugriff im Abrufverfahren auf Daten des Grundbuchs kann mit Personen und Behörden gemäss Art. 28 Abs. 1 der Grundbuchverordnung (GBV) vom 23. September 2011[^2] vereinbart werden. \*
 
 <sup>2</sup> Das Departement Volkswirtschaft und Inneres ist zuständig für den Abschluss von Vereinbarungen über den Datenzugriff und den Entzug der Zugriffsberechtigung bei Missbrauch.
 
 ###### § 4 Personendaten
 
-<sup>1</sup> Die Angaben im Anmeldungsbeleg gemäss Art. 13a GBV dürfen elektronisch gespeichert werden.
+<sup>1</sup> Die Angaben im Anmeldungsbeleg gemäss Art. 51 GBV dürfen elektronisch gespeichert werden. \*
 
 <sup>2</sup> Zur Personenidentifikation kann die Versichertennummer beziehungsweise eine nichtsprechende Zeichenfolge für Personen ohne Versichertennummer elektronisch gespeichert werden.
 
-###### § 5 Aufnahme von Grundstücken
-
-<sup>1</sup> Stehen Grundstücke im Miteigentum von Ehegatten oder von eingetragenen Partnerinnen oder Partnern, werden die Miteigentumsanteile in der Regel nicht als Grundstücke in das Grundbuch aufgenommen.
+###### § 5 \* …
 
 ###### § 6 Digitalisierung
 
@@ -92,12 +90,20 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 18.03.2009 | 01.07.2009 | Erlass | Erstfassung | 2009 S. 126 |
+| 26.10.2011 | 01.01.2012 | § 2 Abs. 1 | geändert | 2011/6-16 |
+| 26.10.2011 | 01.01.2012 | § 3 Abs. 1 | geändert | 2011/6-16 |
+| 26.10.2011 | 01.01.2012 | § 4 Abs. 1 | geändert | 2011/6-16 |
+| 26.10.2011 | 01.01.2012 | § 5 | aufgehoben | 2011/6-16 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 18.03.2009 | 01.07.2009 | Erstfassung | 2009 S. 126 |
+| § 2 Abs. 1 | 26.10.2011 | 01.01.2012 | geändert | 2011/6-16 |
+| § 3 Abs. 1 | 26.10.2011 | 01.01.2012 | geändert | 2011/6-16 |
+| § 4 Abs. 1 | 26.10.2011 | 01.01.2012 | geändert | 2011/6-16 |
+| § 5 | 26.10.2011 | 01.01.2012 | aufgehoben | 2011/6-16 |
 
 [^1]: SAR 210.100
 [^2]: SR 211.432.1
