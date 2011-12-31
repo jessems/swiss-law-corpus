@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033"
 title: "Loi fédérale du 29 avril 1998 sur l'agriculture (Loi sur l'agriculture, LAgr)"
 short: "LAgr"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20110101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/3033_3033_3033/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1998-3033_3033_3033-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’agriculture
 910.1
 
 (Loi sur l’agriculture, LAgr)
-du 29 avril 1998 (Etat le 1er janvier 2011)
+du 29 avril 1998 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 31bis, 31octies, 32 et 64bis de la constitution1,2
@@ -3156,10 +3156,11 @@ Art. 117
 
 Conseil de la recherche agronomique
 
-1 Le département institue un Conseil permanent de la recherche agronomique com-
+1 Le Conseil fédéral institue un conseil permanent de la recherche agronomique. Le
 
-posé de onze membres au plus, dans lequel les milieux concernés, notamment les
-producteurs, les consommateurs et les milieux scientifiques, sont représentés équitablement.159
+conseil se compose de 15 membres au plus. Les milieux concernés, notamment les
+producteurs, les consommateurs et les milieux scientifiques, y sont représentés
+équitablement.159
 2 Le Conseil de la recherche agronomique est chargé de faire à l’office des recom-
 
 mandations concernant la recherche agronomique et en particulier la planification de
@@ -3176,8 +3177,8 @@ Art. 118 à 135160
 Introduit par le ch. I de la LF du 22 juin 2007 (RO 2007 6095; FF 2006 6027). Abrogé par
 le ch. 5 de l’annexe à la LF du 18 juin 2010, avec effet au 1er janv. 2011
 (RO 2010 5003; FF 2009 6525).
-159 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le
-1er janv. 2004 (RO 2003 4217; FF 2002 4395 6735).
+159 Nouvelle teneur selon le ch. I 6.5 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
 160 Abrogés par le ch. II 5 de l’annexe à la LF du 13 déc. 2002 sur la formation
 professionnelle, avec effet au 1er janv. 2004 (RO 2003 4557; FF 2000 5256).
 
