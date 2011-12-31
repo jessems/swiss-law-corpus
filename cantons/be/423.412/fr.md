@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "423.412"
 title: "Verordnung über die Teilkonferenz Kulturförderung Bern-Mittelland"
 lang: "fr"
-version: "2011-03-15"
-source: "https://www.lexfind.ch/tolv/117600/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/117611/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21385"
 format: "pdf"
 ---
@@ -153,7 +153,7 @@ Belp
 
 7.
 
-Belpberg
+... [Abrogé le 14. 12. 2011]
 
 8.
 
@@ -202,9 +202,9 @@ Bolligen
 46. Mühlethurnen
 47. Münchenbuchsee
 48. Münchringen
-
 49. Münsingen
 50. Muri bei Bern
+
 51. Neuenegg
 52. Niedermuhlern
 53. Oberbalm
@@ -244,11 +244,13 @@ ROB 09–136; en vigueur dès le 1. 1. 2010
 Modifications
 1.12.2010 O
 ROB 10–105 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2011
-
 9.3.2011 O
 ROB 11–29; en vigueur dès le 15. 3. 2011
 Dispositions transitoires
+
 1. Le premier contrat de subventionnement avec la fondation du Konzert Theater Bern est conclu
 au 1er juillet 2011.
 2. Les contrats de subventionnement en cours avec la Theatergenossenschaft de Berne et la
 fondation de l'Orchestre symphonique de Berne restent valables jusqu'au 30 juin 2011.
+14.12.2011 O
+ROB 12–8 (II.); O sur les conférences régionales (OCR); en vigueur dès le 1. 1. 2012
