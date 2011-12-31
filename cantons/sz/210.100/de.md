@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "210.100"
 title: "Einführungsgesetz zum schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2011-11-01"
-source: "https://www.lexfind.ch/tolv/84112/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/84113/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17030"
 format: "pdf-layout"
 ---
@@ -49,13 +49,15 @@ Zuständigkeit und Verfahren für gerichtliche Entscheidungen beurteilen sich na
 - 8. Beauftragung der Schätzungskommission mit der Feststellung des Anrechnungswertes von Grundstücken vor Anhebung des Erbteilungsprozesses (Art. 618 ZGB)
 - d) Sachenrecht:
 - 1. Festlegung einer ungewissen Grenze (Art. 669 ZGB)
-- 2. Bewilligung der Durchleitung und Verlegung von Brunnen, Röhren, Leitungen und dgl. durch ein fremdes Grundstück (Art. 691-693 ZGB)
+- 2. Bewilligung der Durchleitung und Verlegung von Röhren und Leitungen durch ein fremdes Grundstück (Art. 691-693 ZGB)
 - 3. Verbot des Betretens von Wald und Weide (Art. 699 ZGB)
 - 4. Fristansetzung zur Sicherstellung bei Nutzniessung, Entzug des Besitzes und Anordnung des Inventars (Art. 760, 762 und 763 ZGB)
 - 5. Anordnung der Abtretung von Nutzniessungsforderungen (Art. 775 ZGB)
-- 6. Ordnung der Pfandrechte (Art. 833 und 852 ZGB)
-- 7. Anordnungen über die Hinterlegung von Zahlungen bei Schuldbrief und Gült (Art. 861 ZGB)
+- 6. Ordnung der Pfandrechte (Art. 833 ZGB)
+- 7. Anordnungen über die Hinterlegung von Zahlungen beim Schuldbrief (Art. 851 ZGB)
 - 8. Ansprüche aus Besitzesentziehung und Besitzesstörung (Art. 927 und 928 ZGB)
+- 9. Massnahmen bei unauffindbarem Eigentümer, Dienstbarkeitsberechtigten oder Grundpfandgläubiger sowie bei Fehlen der vorgeschriebenen Organe (Art. 666a, 666b, 781a und 823 ZGB)
+- 10. Anordnung der Löschung von rechtlich bedeutungslosen Einträgen (Art. 976b ZGB)
 
 <sup>2</sup> Das Bezirksgericht beurteilt einzelrichterlich im summarischen Verfahren aufgrund des Partnerschaftsgesetzes die folgenden Angelegenheiten:
 
@@ -67,11 +69,7 @@ Zuständigkeit und Verfahren für gerichtliche Entscheidungen beurteilen sich na
 
 ###### § 3[^5] I. Gemeindepräsident
 
-Der Gemeindepräsident ist aufgrund des Zivilgesetzbuches zuständig in folgenden Fällen:
-
-- a) (aufgehoben)
-- b) Anordnung der Versteigerung gefundener Sachen (Art. 721 ZGB)
-- c) Überwachung der Auslosung bei Anleihenstiteln (Art. 882 ZGB)
+Der Gemeindepräsident ist aufgrund des Zivilgesetzbuches zuständig für die Anordnung der Versteigerung gefundener Sachen (Art. 721 ZGB).
 
 ###### § 4[^6] II. Vormundschaftsbehörde
 
@@ -605,49 +603,37 @@ Wassermangel trifft zuerst die jüngste oder, wenn das Alter nicht feststeht, di
 
 Üblicher Zinstag ist der 11. November (St. Martinstag).
 
-###### § 74 II. Amtliche Schätzung – 1. Allgemeines
+###### §§ 74 - 76[^33]
 
-<sup>1</sup> Die amtliche Schätzung des Grundstückes ist für die Errichtung einer Gült obligatorisch (Art. 848 ZGB), für die Errichtung eines Schuldbriefes fakultativ (Art. 843 ZGB).
-
-<sup>2</sup> Vorbehalten bleiben die besonderen Bestimmungen für landwirtschaftliche Grundstücke.
-
-###### § 75 2. Schätzungsorgan
-
-Schätzungsorgan ist die kantonale Güterschätzungskommission.
-
-###### § 76 3. Mitteilung und Kosten
-
-<sup>1</sup> Die Schätzungskommission teilt dem Notariat die Schätzung mit.
-
-<sup>2</sup> Die Kosten des Verfahrens trägt der Grundeigentümer.
-
-###### § 77 III. Versicherung
+###### § 77[^34] II. Versicherung
 
 <sup>1</sup> Die Gebäude und andere Anlagen des Hochbaus sind bei einer gemäss Versicherungsaufsicht zum Geschäftsbetrieb zugelassenen Versicherungsgesellschaft wertgerecht gegen Feuer- und versicherbare Elementarschäden zu versichern.
 
 <sup>2</sup> Der Kantonsrat erlässt darüber eine Verordnung. Darin hat er den Regierungsrat zu ermächtigen, mit den im Kanton arbeitenden Versicherungsgesellschaften entsprechende Vereinbarungen abzuschliessen.
 
-###### § 77a[^33] IV. Gesetzliche Grundpfandrechte
+###### § 77a[^35] III. Kantonale gesetzliche Grundpfandrechte
 
-<sup>1</sup> Gesetzliche Pfandrechte bedürfen zu ihrer Entstehung keiner Eintragung im Grundbuch. Sie erlöschen jedoch, wenn sie nicht innerhalb eines Jahres nach der Fälligkeit der Forderung eingetragen werden.
+<sup>1</sup> Gesetzliche Pfandrechte bedürfen zu ihrer Entstehung keiner Eintragung im Grundbuch.
 
 <sup>2</sup> Die gesetzlichen Pfandrechte entstehen mit der Forderung, deren Sicherung sie dienen. Sie gehen allen übrigen Pfandrechten vor und stehen untereinander im gleichen Rang.
 
-<sup>3</sup> Vorbehalten bleiben abweichende Regelungen betreffend Entstehung und Erlöschen.
+<sup>3</sup> Gesetzliche Pfandrechte im Betrag von über Fr. 1000.- erlöschen, wenn sie nicht innert vier Monaten nach der Fälligkeit der zugrunde liegenden Forderung, spätestens jedoch innert zwei Jahren seit der Entstehung der Forderung im Grundbuch eingetragen werden.
+
+<sup>4</sup> Vorbehalten bleiben abweichende Regelungen betreffend Entstehung und Erlöschen.
 
 ### h) Fahrnispfandrecht
 
-###### § 78[^34] I. Viehverpfändung
+###### § 78[^36] I. Viehverpfändung
 
 <sup>1</sup> Der Regierungsrat erteilt die Ermächtigung zur Annahme von Viehverpfändungen (Art. 885 ZGB).
 
 <sup>2</sup> Das Betreibungsamt am Ort der Pfandsache führt das Verschreibungsprotokoll.
 
-###### § 78a[^35] II. Pfandleihgewerbe – 1. Bewilligungspflicht
+###### § 78a[^37] II. Pfandleihgewerbe – 1. Bewilligungspflicht
 
 Wer das Pfandleihgewerbe im Sinne der Art. 907 ff. ZGB betreiben will, bedarf einer Bewilligung des Regierungsrates.
 
-###### § 78b[^36] 2. Bewilligungsvoraussetzungen
+###### § 78b[^38] 2. Bewilligungsvoraussetzungen
 
 <sup>1</sup> Die Bewilligung wird erteilt, wenn der Gesuchsteller:
 
@@ -657,25 +643,25 @@ Wer das Pfandleihgewerbe im Sinne der Art. 907 ff. ZGB betreiben will, bedarf ei
 
 <sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
 
-###### § 78c[^37] 3. Bewilligungserteilung
+###### § 78c[^39] 3. Bewilligungserteilung
 
 <sup>1</sup> Die Bewilligung wird in der Regel auf fünf Jahre befristet. Sie wird verlängert, wenn die Bewilligungsvoraussetzungen nach wie vor erfüllt sind.
 
-<sup>2</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege.[^38]
+<sup>2</sup> Das Verfahren richtet sich nach der Verordnung über die Verwaltungsrechtspflege.[^40]
 
-<sup>3</sup> Es wird eine Gebühr nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz[^39] erhoben.
+<sup>3</sup> Es wird eine Gebühr nach der Gebührenordnung für die Verwaltung und die Rechtspflege im Kanton Schwyz[^41] erhoben.
 
-###### § 78d[^40] 4. Höchstzinssatz
+###### § 78d[^42] 4. Höchstzinssatz
 
 Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoch 12 % nicht überschreiten.
 
-###### § 78e[^41] 5. Zustimmung des gesetzlichen Vertreters
+###### § 78e[^43] 5. Zustimmung des gesetzlichen Vertreters
 
 <sup>1</sup> Ist der Verpfänder minderjährig, so bedarf der Abschluss des Pfandvertrages zu seiner Gültigkeit der schriftlichen Zustimmung der gesetzlichen Vertreterin oder des gesetzlichen Vertreters.
 
 <sup>2</sup> Die Zustimmung muss spätestens beim Vertragsabschluss vorliegen.
 
-###### § 78f[^42] 6. Kosten
+###### § 78f[^44] 6. Kosten
 
 <sup>1</sup> Die angemessenen Kosten der Aufbewahrung und Versicherung der Pfandgegenstände dürfen dem Verpfänder (Darlehensnehmer) in Rechnung gestellt werden.
 
@@ -683,7 +669,7 @@ Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoc
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten.
 
-###### § 78g[^43] 7. Amtlicher Verkauf
+###### § 78g[^45] 7. Amtlicher Verkauf
 
 <sup>1</sup> Der amtliche Verkauf (Art. 910 ZGB) erfolgt auf dem Wege der öffentlichen Versteigerung (Art. 229 ff. OR) durch das Betreibungsamt am Sitz des Pfandleihers.
 
@@ -695,13 +681,13 @@ Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoc
 
 <sup>5</sup> Der Regierungsrat regelt das Verfahren.
 
-###### § 78h[^44] 8. Aufsicht
+###### § 78h[^46] 8. Aufsicht
 
 <sup>1</sup> Der Pfandleiher hat dem zuständigen Departement auf Ersuchen Auskunft über die bewilligungspflichtige Tätigkeit zu erteilen sowie Einsicht in alle Dokumente und Zugang zu den Geschäftsräumlichkeiten zu gewähren.
 
 <sup>2</sup> Die Kosten der Aufsichtstätigkeit sind gemäss der Gebührenordnung über die Verwaltung und die Rechtspflege im Kanton Schwyz vom Bewilligungsinhaber zu tragen.
 
-###### § 78i[^45] 9. Übergangsbestimmung
+###### § 78i[^47] 9. Übergangsbestimmung
 
 <sup>1</sup> Bereits erteilte Bewilligungen fallen spätestens fünf Jahre nach Inkrafttreten der §§ 78a ff. dahin.
 
@@ -711,13 +697,17 @@ Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoc
 
 ### i) Grundbuch
 
-###### § 79[^46] I. Allgemeines
+###### § 79[^48] I. Allgemeines
 
 <sup>1</sup> Das Grundbuch wird nach politischen Gemeinden angelegt.
 
 <sup>2</sup> Der Notar ist der Grundbuchverwalter.
 
-<sup>3</sup> Das Grundbuch kann mit elektronischer Datenverarbeitung (EDV-Grundbuch) geführt werden. Die Kosten für die Einführung und den Betrieb des EDV-Grundbuches tragen die Bezirke nach verhältnismässigen Anteilen. Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
+<sup>3</sup> Das Grundbuch kann in elektronischer Form (informatisiertes Grundbuch) geführt werden. Die Kosten für die Einführung und den Betrieb des informatisierten Grundbuches tragen die Bezirke nach verhältnismässigen Anteilen.
+
+<sup>4</sup> Der elektronische Geschäftsverkehr für die Grundbuchämter ist nach Massgabe des Bundesrechts zugelassen.
+
+<sup>5</sup> Der Regierungsrat erlässt die erforderlichen Ausführungsbestimmungen.
 
 ###### § 80 II. Aufnahme des öffentlichen Gutes
 
@@ -742,7 +732,7 @@ Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoc
 
 <sup>3</sup> Der Kantonsrat kann die Einteilung der Notariatskreise ändern oder neue Kreise errichten.
 
-###### § 82[^47] IV. Notar
+###### § 82[^49] IV. Notar
 
 <sup>1</sup> Als Notar ist wählbar, wer das schwyzerische Rechtsanwaltspatent besitzt oder die Prüfung für Notare bestanden hat. Das Kantonsgericht erlässt das Prüfungsreglement.
 
@@ -750,7 +740,7 @@ Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoc
 
 <sup>3</sup> Der Bezirksrat wählt den Notar. Fehlt es an einer gesetzlichen Regelung des Bezirkes, so setzt der Bezirksrat die Art der Entlöhnung fest und regelt die gegenseitigen Rechte und Pflichten im Verhältnis zwischen Bezirk und Notar.
 
-###### § 83[^48] V. Stellvertretung
+###### § 83[^50] V. Stellvertretung
 
 <sup>1</sup> Der zuständige Bezirksrat bezeichnet für jeden Notariatskreis einen oder mehrere Stellvertreter.
 
@@ -758,17 +748,13 @@ Der Regierungsrat legt den höchstens zulässigen Jahreszins fest. Er darf jedoc
 
 <sup>3</sup> Ist auch der Stellvertreter verhindert, so bestimmt der Bezirksammann für besondere Fälle eine andere, als Notar wahlfähige Person.
 
-###### § 84[^49] VI. Versicherung
+###### § 84[^51] VI. Versicherung
 
 Der Bezirksrat hat für Schäden, die Dritte durch die Amtsausübung des Notars und seiner Hilfspersonen erleiden und für die der Bezirk einstehen muss, eine angemessene Haftpflichtversicherung abzuschliessen.
 
-###### § 85[^50] VII. Unterzeichnung der Pfandtitel
+###### § 85[^52]
 
-<sup>1</sup> Gülten und Schuldbriefe sind vom Notar zu unterzeichnen (Art. 857 Abs. 2 ZGB).
-
-<sup>2</sup> Der Unterzeichner bestätigt mit seiner Unterschrift, dass die Angaben der Titel mit dem Grundbuch übereinstimmen.
-
-###### § 86[^51] VIII. Aufsicht
+###### § 86[^53] VII. Aufsicht
 
 <sup>1</sup> Das Kantonsgericht übt die Fachaufsicht und der Bezirksrat die Dienstaufsicht über die Notare aus.
 
@@ -792,9 +778,9 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 
 ###### § 89 III. Abänderung geltender Erlasse
 
-<sup>1</sup> Geltende Erlasse werden gemäss Anhang, welcher Bestandteil dieses Gesetzes ist, abgeändert.[^52]
+<sup>1</sup> Geltende Erlasse werden gemäss Anhang, welcher Bestandteil dieses Gesetzes ist, abgeändert.[^54]
 
-<sup>2</sup> Der Regierungsrat passt die von ihm erlassenen Vorschriften diesem Gesetze an.[^53]
+<sup>2</sup> Der Regierungsrat passt die von ihm erlassenen Vorschriften diesem Gesetze an.[^55]
 
 ###### § 90 IV. Aufhebung geltenden Rechts
 
@@ -802,10 +788,10 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 
 <sup>2</sup> Insbesondere werden aufgehoben:
 
-- a) das Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches im Kanton Schwyz, vom 29. November 1910,[^54]
-- b) die Vollziehungsverordnung zum kantonalen Gesetz vom 29. November 1910 betreffend die Einführung des schweizerischen Zivilgesetzbuches, vom 9. September 1911,[^55]
-- c) die Verordnung betreffend die Viehverpfändung, vom 26. Oktober 1911,[^56]
-- d) die Einführungsverordnung zu einer Änderung des Schweizerischen Zivilgesetzbuches (Adoptionsrecht und Kindesverhältnis), vom 2. Dezember 1977.[^57]
+- a) das Gesetz betreffend die Einführung des schweizerischen Zivilgesetzbuches im Kanton Schwyz, vom 29. November 1910,[^56]
+- b) die Vollziehungsverordnung zum kantonalen Gesetz vom 29. November 1910 betreffend die Einführung des schweizerischen Zivilgesetzbuches, vom 9. September 1911,[^57]
+- c) die Verordnung betreffend die Viehverpfändung, vom 26. Oktober 1911,[^58]
+- d) die Einführungsverordnung zu einer Änderung des Schweizerischen Zivilgesetzbuches (Adoptionsrecht und Kindesverhältnis), vom 2. Dezember 1977.[^59]
 
 ###### § 91 V. Beschränkte dingliche Rechte des bisherigen Privatrechtes – 1. Zehnten, Grundzinse und Grunddienstbarkeiten
 
@@ -815,9 +801,9 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 
 <sup>3</sup> Der Kantonsrat regelt die Ablösung der Grunddienstbarkeiten alten Rechts (§ 21 der Kantonsverfassung).
 
-###### § 92 2. Grundpfandrechte
+###### § 92[^60] 2. Grundpfandrechte
 
-<sup>1</sup> Grundversicherungen des kantonalen Privatrechtes, wie Versicherungen (Obligationen), Gülten und Schuldbriefe, Kautionsurkunden, Widerlagsbriefe, Ausrichtungs- oder Auskaufbriefe und Kaufschuldbriefe sind der Gült des neuen Rechtes gleichgestellt.
+<sup>1</sup> Grundversicherungen des kantonalen Privatrechtes, wie Versicherungen (Obligationen), Gülten und Schuldbriefe, Kautionsurkunden, Widerlagsbriefe, Ausrichtungs- oder Auskaufbriefe und Kaufschuldbriefe sind dem Schuldbrief des neuen Rechtes gleichgestellt.
 
 <sup>2</sup> Der Kreditschein des kantonalen Privatrechtes ist der Grundpfandverschreibung gleichgestellt.
 
@@ -827,27 +813,27 @@ Der Kantonsrat ist befugt, dieses Gesetz unter Vorbehalt des fakultativen Refere
 
 <sup>2</sup> Das Konzeptprotokoll und das Handänderungsprotokoll für die Handänderungen und das Konzeptprotokoll sowie das Hypothekenprotokoll für das Hypothekarwesen der bisherigen Grundbuchordnung sind dem Tagebuch des neuen Rechtes gleichgestellt, ebenso das bisherige Grundbuch für die Handänderungen und für das Hypothekarwesen dem Hauptbuch des neuen Rechtes.
 
-###### § 94[^58] VII. Eidgenössisches Grundbuch
+###### § 94[^61] VII. Eidgenössisches Grundbuch
 
 Mit der Einführung des Eidgenössischen Grundbuches in einer Gemeinde treten die in den §§ 91-93 enthaltenen Übergangsbestimmungen ausser Kraft.
 
-###### § 95[^59] VIII. Güterrechtsregister
+###### § 95[^62] VIII. Güterrechtsregister
 
 Das Güterrechtsregister wird beim Handelsregisteramt aufbewahrt.
 
-###### § 96[^60] IX. Verfahrensregelung
+###### § 96[^63] IX. Verfahrensregelung
 
 <sup>1</sup> Die nach bisherigem Recht zuständigen Instanzen führen jene Verfahren zu Ende, die bei Inkrafttreten dieses Gesetzes bei ihnen rechtshängig sind. Vorbehalten bleiben erstinstanzlich hängige Ungültigkeits-, Scheidungs- und Trennungsverfahren, die formlos und von Amtes wegen an die zuständige Instanz überwiesen werden; den Parteien wird Frist angesetzt, um neue Anträge, Tatsachen und Beweismittel vorzubringen.
 
 <sup>2</sup> Verfügungen und Entscheide, die nach Inkrafttreten dieses Gesetzes eröffnet werden, können an die nach neuem Recht zuständige Rechtsmittelinstanz weitergezogen werden.
 
-###### § 97[^61] X. Volksabstimmung, Inkraftsetzung
+###### § 97[^64] X. Volksabstimmung, Inkraftsetzung
 
 <sup>1</sup> Dieses Gesetz wird der Volksabstimmung unterbreitet.
 
-<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten und Genehmigung durch den Bundesrat[^62] in die Gesetzsammlung aufgenommen.
+<sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten und Genehmigung durch den Bundesrat[^65] in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^63]
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^66]
 
 ## Übergangsbestimmung zur Änderung vom 24. Mai 2000
 
@@ -859,11 +845,11 @@ Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete
 
 <sup>2</sup> Der Regierungsrat erlässt weitere Regelungen.
 
-[^1]: GS 17-79 mit Änderungen vom 20. November 1980 (GS 17-272), vom 30. November 1983 (GS 17-459), vom 7. März 1985 (GS 17-538), vom 24. April 1985 (GS 17-553), vom 14. Mai 1987 (GS 17-662), vom 26. Oktober 1994 (GS 18-537), vom 26. Oktober 1994 (GS 19-10), vom 4. Februar 1998 (GS 19-372), vom 27. Oktober 1999 (GS 19-445), vom 24. Mai 2000 (GS 19-595), vom 28. Mai 2003 (GS 20-407), vom 17. Dezember 2003 (GS 20-478), vom 16. Februar 2005 (GS 21-7), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98b), vom 28. Juni 2007 (Polizeiverordnung, GS 21-131a) vom 28. Juni 2007 (GS 21-154), vom 18. November 2009 (Justizverordnung, GS 22-82q) und vom 14. September 2011 (GS 23-14).
+[^1]: GS 17-79 mit Änderungen vom 20. November 1980 (GS 17-272), vom 30. November 1983 (GS 17-459), vom 7. März 1985 (GS 17-538), vom 24. April 1985 (GS 17-553), vom 14. Mai 1987 (GS 17-662), vom 26. Oktober 1994 (GS 18-537), vom 26. Oktober 1994 (GS 19-10), vom 4. Februar 1998 (GS 19-372), vom 27. Oktober 1999 (GS 19-445), vom 24. Mai 2000 (GS 19-595), vom 28. Mai 2003 (GS 20-407), vom 17. Dezember 2003 (GS 20-478), vom 16. Februar 2005 (GS 21-7), vom 22. November 2006 (Umsetzung Partnerschaftsgesetz, GS 21-98b), vom 28. Juni 2007 (Polizeiverordnung, GS 21-131a) vom 28. Juni 2007 (GS 21-154), vom 18. November 2009 (Justizverordnung, GS 22-82q), vom 14. September 2011 (GS 23-14) und vom 23. November 2011 (GS 23-18a).
 [^2]: Angenommen in der Volksabstimmung vom 3. Dezember 1978 mit 13 245 Ja gegen 8482 Nein (Abl 1978 1075); Änderungen vom 4. Februar 1998 in der Volksabstimmung vom 7. Juni 1998 mit 18 117 Ja gegen 7100 Nein (Abl 1998 784), vom 28. Juni 2007 in der Volksabstimmung vom 24. Februar 2008 mit 25 360 Ja gegen 7965 Nein (Abl 2008 485).
 [^3]: Fassung vom 18. November 2009.
-[^4]: Fassung vom 18. November 2009.
-[^5]: Bst. a aufgehoben am 27. Oktober 1999.
+[^4]: Fassung vom 18. November 2009; Abs. 1 Bst. d Ziff. 2, 6 und 7 in der Fassung vom sowie Ziff. 9 und 10 neu eingefügt am 23. November 2011.
+[^5]: Fassung vom 23. November 2011.
 [^6]: Abs. 2 in der Fassung vom 30. November 1983.
 [^7]: Bst. b und c aufgehoben am 27. Oktober 1999.
 [^8]: Fassung vom 17. Dezember 2003; Abs. 1 Bst. c neu eingefügt am 22. November 2006.
@@ -891,34 +877,37 @@ Eine vor dem Inkrafttreten dieses Beschlusses von einer Urkundsperson errichtete
 [^30]: Fassung vom 30. November 1983.
 [^31]: Fassung vom 4. Februar 1998.
 [^32]: Fassung vom 4. Februar 1998; Abs. 3 neu.
-[^33]: Neu eingefügt am 26. Oktober 1994.
-[^34]: Randtitel in der Fassung vom 28. Juni 2007.
-[^35]: Neu eingefügt am 28. Juni 2007.
-[^36]: Neu eingefügt am 28. Juni 2007.
+[^33]: Aufgehoben am 23. November 2011.
+[^34]: Überschrift in der Fassung vom 23. November 2011.
+[^35]: Überschrift, Abs. 1, 3 und 4 (neu) in der Fassung vom 23. November 2011. Bisheriger Abs. 3 wird zu Abs. 4.
+[^36]: Randtitel in der Fassung vom 28. Juni 2007.
 [^37]: Neu eingefügt am 28. Juni 2007.
-[^38]: SRSZ 234.110.
-[^39]: SRSZ 173.111.
-[^40]: Neu eingefügt am 28. Juni 2007.
-[^41]: Neu eingefügt am 28. Juni 2007.
+[^38]: Neu eingefügt am 28. Juni 2007.
+[^39]: Neu eingefügt am 28. Juni 2007.
+[^40]: SRSZ 234.110.
+[^41]: SRSZ 173.111.
 [^42]: Neu eingefügt am 28. Juni 2007.
 [^43]: Neu eingefügt am 28. Juni 2007.
 [^44]: Neu eingefügt am 28. Juni 2007.
 [^45]: Neu eingefügt am 28. Juni 2007.
-[^46]: Abs. 3 neu eingefügt am 28. Mai 2003.
-[^47]: Abs. 3 in der Fassung vom 24. Mai 2000.
-[^48]: Abs. 1 in der Fassung vom 24. Mai 2000.
-[^49]: Neu eingefügt am 24. Mai 2000.
-[^50]: Fassung vom 26. Oktober 1994; Überschrift in der Fassung vom 24. Mai 2000.
-[^51]: Abs. 1 und 2 in der Fassung vom 14. Mai 1987.
-[^52]: In der systematischen Sammlung nicht mehr aufgeführt, sondern durch Änderung der entsprechenden Erlasse berücksichtigt.
-[^53]: Abl 1979 741.
-[^54]: GS 7-16.
-[^55]: GS 7-160.
-[^56]: GS 7-203.
-[^57]: GS 16-871.
-[^58]: § 94 wurde vom Bundesrat nicht genehmigt, soweit er die Ausserkraftsetzung des § 92 betrifft.
-[^59]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X.
-[^60]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X; Abs. 1 Fassung vom 27. Oktober 1999.
-[^61]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X.
-[^62]: Vom Bundesrat genehmigt am 22. Februar 1979; Änderungen vom 24. Mai 2000 vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 und vom 28. Mai 2003 am 17. Juli 2003.
-[^63]: Am 1. September 1979 in Kraft getreten (Abl 1979 740); Änderungen vom 20. November 1980 am 1. Januar 1981 (GS 17-273), vom 30. November 1983 am 1. Januar 1984 (Abl 1984 90), vom 7. März 1985 am 1. Juli 1985 (GS 17-539), vom 24. April 1985 am 1. Januar 1987 (GS 17-554), vom 14. Mai 1987 am 1. Januar 1988 (Abl 1987 1212), vom 26. Oktober 1994 am 1. Januar 1996 (GS 18-538) bzw. am 1. November 1995 (§ 77, Abl 1995 1525), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 4. Februar 1998 am 1. Juli 2000 (Abl 2000 1002), vom 24. Mai 2000 am 1. Januar 2001 (Abl 2000 1684), vom 28. Mai 2003 am 1. August 2003 (Abl 2003 1284), vom 17. Dezember 2003 am 1. März 2004 (Abl 2004 435), vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675), vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51), vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569) sowie am 1. September 2008 (Abl 2008 1746), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508) und § 36a Abs. 3 vom 14. September 2011 am 1. November 2011 (Abl 2011 2236).
+[^46]: Neu eingefügt am 28. Juni 2007.
+[^47]: Neu eingefügt am 28. Juni 2007.
+[^48]: Abs. 3 in der Fassung vom und Abs. 4 und 5 neu eingefügt am 23. November 2011.
+[^49]: Abs. 3 in der Fassung vom 24. Mai 2000.
+[^50]: Abs. 1 in der Fassung vom 24. Mai 2000.
+[^51]: Neu eingefügt am 24. Mai 2000.
+[^52]: Aufgehoben am 23. November 2011.
+[^53]: Abs. 1 und 2 in der Fassung vom 14. Mai 1987; Überschrift in der Fassung vom 23. November 2011.
+[^54]: In der systematischen Sammlung nicht mehr aufgeführt, sondern durch Änderung der entsprechenden Erlasse berücksichtigt.
+[^55]: Abl 1979 741.
+[^56]: GS 7-16.
+[^57]: GS 7-160.
+[^58]: GS 7-203.
+[^59]: GS 16-871.
+[^60]: Abs. 1 in der Fassung vom 23. November 2011.
+[^61]: § 94 wurde vom Bundesrat nicht genehmigt, soweit er die Ausserkraftsetzung des § 92 betrifft.
+[^62]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X.
+[^63]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X; Abs. 1 Fassung vom 27. Oktober 1999.
+[^64]: § 95 neu, Fassung vom 14. Mai 1987. Bisherige §§ 95 und 96 werden zu §§ 96 und 97; ihre Randtitel VIII. und IX. zu IX. und X.
+[^65]: Vom Bundesrat genehmigt am 22. Februar 1979; Änderungen vom 24. Mai 2000 vom Eidg. Justiz- und Polizeidepartement am 11. September 2000 und vom 28. Mai 2003 am 17. Juli 2003.
+[^66]: Am 1. September 1979 in Kraft getreten (Abl 1979 740); Änderungen vom 20. November 1980 am 1. Januar 1981 (GS 17-273), vom 30. November 1983 am 1. Januar 1984 (Abl 1984 90), vom 7. März 1985 am 1. Juli 1985 (GS 17-539), vom 24. April 1985 am 1. Januar 1987 (GS 17-554), vom 14. Mai 1987 am 1. Januar 1988 (Abl 1987 1212), vom 26. Oktober 1994 am 1. Januar 1996 (GS 18-538) bzw. am 1. November 1995 (§ 77, Abl 1995 1525), vom 27. Oktober 1999 am 1. Januar 2000 (Abl 1999 1846), vom 4. Februar 1998 am 1. Juli 2000 (Abl 2000 1002), vom 24. Mai 2000 am 1. Januar 2001 (Abl 2000 1684), vom 28. Mai 2003 am 1. August 2003 (Abl 2003 1284), vom 17. Dezember 2003 am 1. März 2004 (Abl 2004 435), vom 16. Februar 2005 am 1. Juli 2005 (Abl 2005 1675), vom 22. November 2006 am 1. Januar 2007 (Abl 2007 51), vom 28. Juni 2007 am 1. September 2007 (Abl 2007 1569) sowie am 1. September 2008 (Abl 2008 1746), vom 18. November 2009 am 1. Januar 2011 (Abl 2010 1508), § 36a Abs. 3 vom 14. September 2011 am 1. November 2011 (Abl 2011 2236) und vom 23. November 2011 am 1. Januar 2012 (Abl 2012 238).
