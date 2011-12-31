@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2010/72"
 title: "Loi du 20 mars 2009 sur le Tribunal fédéral des brevets (LTFB)"
 short: "LTFB"
 lang: "fr"
-version: "2011-12-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20111205/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20111205-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/72/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2010-72-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur le Tribunal fédéral des brevets
 173.41
 
 (LTFB)
-du 20 mars 2009 (Etat le 5 décembre 2011)
+du 20 mars 2009 (Etat le 1er janvier 2012)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art.191a, al. 3, de la Constitution1,
@@ -261,9 +261,9 @@ Art. 19
 
 Cour plénière
 
-1 La Cour plénière élit le vice-président parmi les juges ayant une formation juridi-
+1 La Cour plénière élit le vice-président parmi les juges ayant une formation juri-
 
-que et les autres membres de la direction du tribunal parmi les juges qui la composent.
+dique et les autres membres de la direction du tribunal parmi les juges qui la composent.
 2 La Cour plénière ne peut siéger ou décider par voie de circulation qu’avec la
 
 participation de deux tiers des juges au moins.
@@ -456,7 +456,7 @@ ou la présente loi n’en dispose autrement.
 7
 8
 
-RS 272
+RS 272; FF 2009 21
 RS 232.14
 
 7
@@ -532,7 +532,7 @@ et de la difficulté de la cause, de la manière de procéder des parties et de 
 
 8
 
-RS 935.62
+RS 935.62; FF 2009 1725
 
 Loi sur le Tribunal fédéral des brevets
 
@@ -692,18 +692,21 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er mars 201013
-art. 21, 23, 26 à 32 et 34 à 41 entrent en vigueur ultérieurement
+Date de l’entrée en vigueur:
+1er mars 201013
+art. 21, 23, 26 à 32 et 34 à 41: 1er janvier 201214
 
 10
 11
 12
 13
+14
 
 RS 232.14
 RS 272
 RO 2010 6413
 ACF du 16 déc. 2009
+O du 11 mai 2011 (RO 2011 2241)
 
 11
 
@@ -716,9 +719,9 @@ Annexe
 
 Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
-…14
+…15
 
-14
+15
 
 12
 
