@@ -3,133 +3,98 @@ jurisdiction: "SG"
 number: "351.13"
 title: "Beschluss über die Verwaltungskostenbeiträge in der AHV"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/76120/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/238120/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15212"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-351.13
+Beschluss über die Verwaltungskostenbeiträge in der AHV
 
-Beschluss
-über die Verwaltungskostenbeiträge in der AHV
-vom 21. Oktober 2010 1
-Die Verwaltungskommission der Sozialversicherungsanstalt des Kantons
-St.Gallen erlässt in Anwendung von Art. 69 Abs. 1 des Bundesgesetzes über
-die Alters- und Hinterlassenenversicherung vom 20. Dezember 19462 und
-Art. 1 der Verordnung des EDI über den Höchstansatz der
-Verwaltungskostenbeiträge in der AHV vom 21. Oktober 20093 sowie
-gestützt auf Art. 6 Bst. i des Einführungsgesetzes zur Bundesgesetzgebung
-über die Alters-, Hinterlassenen- und Invalidenversicherung vom 13. Januar
-19944
-als Beschluss:
+vom 21. Oktober 2010 (Stand 31. Oktober 2011)
 
-Berechnungsgrundlage
-Art. 1.
-1 Der Verwaltungskostenbeitrag wird nach Massgabe der von der
-arbeitgebenden, der selbständigerwerbenden oder der nichterwerbstätigen
-Person geschuldeten Beitragssumme berechnet.
-Beitragsansätze
-a) für arbeitgebende Personen
-Art. 2.
-1 Die Beitragsansätze für arbeitgebende Personen betragen:
-Beitragssumme in Franken
+Die Verwaltungskommission der Sozialversicherungsanstalt des Kantons St.Gallen
 
-bis unter
-ab
-ab
-ab
-ab
-ab
-ab
-ab
-ab
+erlässt in Anwendung von Art. 69 Abs. 1 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^1] und Art. 1 der Verordnung des EDI über den Höchstansatz der Verwaltungskostenbeiträge in der AHV vom 21. Oktober 2009[^2] sowie gestützt auf Art. 6 Bst. i des Einführungsgesetzes zur Bundesgesetzgebung über die Alters-, Hinterlassenen- und Invalidenversicherung vom 13. Januar 1994[^3]
 
-Ansatz in Prozent
+als Beschluss:[^4]
 
-5 000.5 000.7 500.10 000.25 000.35 000.100 000.300 000.1 000 000.-
+###### Art. 1 Berechnungsgrundlage
 
-5.00
-4.00
-2.75
-2.25
-2.00
-1.75
-1.25
-0.90
-0.80
+<sup>1</sup> Der Verwaltungskostenbeitrag wird nach Massgabe der von der arbeitgebenden, der selbständigerwerbenden oder der nichterwerbstätigen Person geschuldeten Beitragssumme berechnet.
 
-2 Der Ansatz wird um 0,12 Prozent herabgesetzt, wenn die arbeitgebende
+###### Art. 2 Beitragsansätze a) für arbeitgebende Personen
 
-Person die Daten elektronisch in dem von der Ausgleichskasse vorgegebenen
-Format liefert.
-3 Bei Beitragsnachbelastungen nach der Verarbeitung der Jahresabrechnung
-wird der gleiche Ansatz wie jener bei der Verarbeitung der Jahresabrechnung
-angewendet.
+<sup>1</sup> Die Beitragsansätze für arbeitgebende Personen betragen:
 
-b) für selbständigerwerbende Personen
-Art. 3.
-1 Die Beitragsansätze für selbständigerwerbende Personen betragen:
-Beitragssumme in Franken
+| Beitragssumme in Franken | Ansatz in Prozent |
+|---|---|
+| bis unter 5 000.– | 5.00 |
+| ab 5 000.– | 4.00 |
+| ab 7 500.– | 2.75 |
+| ab 10 000.– | 2.25 |
+| ab 25 000.– | 2.00 |
+| ab 35 000.– | 1.75 |
+| ab 100 000.– | 1.25 |
+| ab 300 000.– | 0.90 |
+| ab 1 000 000.– | 0.80 |
 
-bis unter
-ab
-ab
-ab
-ab
+<sup>2</sup> Der Ansatz wird um 0,12 Prozent herabgesetzt, wenn die arbeitgebende Person die Daten elektronisch in dem von der Ausgleichskasse vorgegebenen Format liefert.
 
-Ansatz in Prozent
+<sup>3</sup> Bei Beitragsnachbelastungen nach der Verarbeitung der Jahresabrechnung wird der gleiche Ansatz wie jener bei der Verarbeitung der Jahresabrechnung angewendet.
 
-2 500.- 5.00
-2 500.- 4.00
-5 000.- 2.25
-7 500.- 2.00
-10 000.- 1.50
+###### Art. 3\* b) für selbständigerwerbende Personen und für arbeitnehmende Personen
 
-c) für nichterwerbstätige Personen
-Art. 4.
-1 Die Beitragsansätze für nicht erwerbstätige Personen betragen:
-Beitragssumme in Franken
+<sup>1</sup> Die Beitragsansätze für selbständigerwerbende Personen und für arbeitnehmende Personen ohne beitragspflichtige arbeitgebende Personen betragen:
 
-bis unter
-ab
-ab
+| Beitragssumme in Franken | Ansatz in Prozent |
+|---|---|
+| bis unter 2 500.– | 5.00 |
+| ab 2 500.– | 4.00 |
+| ab 5 000.– | 2.25 |
+| ab 10 000.– | 1.50 |
 
-Ansatz in Prozent
+###### Art. 4 c) für nichterwerbstätige Personen
 
-1 500.- 5.00
-1 500.- 4.50
-2 500.- 3.00
+<sup>1</sup> Die Beitragsansätze für nicht erwerbstätige Personen betragen:
 
-d) Erhöhung
-Art. 5.
-1
-Der Verwaltungskostenbeitrag kann auf höchstens 5 Prozent erhöht werden,
-wenn:
-a) das Abrechnungs- und Zahlungsverfahren mehrfach zu Mahnungen und
-Betreibungen Anlass gibt;
+| Beitragssumme in Franken | Ansatz in Prozent |
+|---|---|
+| bis unter 1 500.– | 5.00 |
+| ab 1 500.– | 4.50 |
+| ab 2 500.– | 3.00 |
 
-b) die Bereinigung der Lohnbescheinigungen eine wesentliche Mehrarbeit
-verursacht.
+###### Art. 5 d) Erhöhung
 
-Aufhebung bisherigen Rechts
-Art. 6.
-1 Der Beschluss der Verwaltungskommission der kantonalen Ausgleichskasse
-über die Verwaltungskostenbeiträge der Abrechnungspflichtigen an die
-kantonale Ausgleichskasse vom 21. Dezember 19845 wird aufgehoben.
-Vollzugsbeginn
-Art. 7.
-1
-Dieser Erlass wird ab 1. Januar 2011 angewendet.
-Für die Verwaltungskommission der SVA St.Gallen,
-Die Präsidentin:
-Kathrin Hilber
-Der Aktuar:
-Gion Pieder Casaulta
+<sup>1</sup> Der Verwaltungskostenbeitrag kann auf höchstens 5 Prozent erhöht werden, wenn:
 
-1 Im Amtsblatt veröffentlicht am 13. Dezember 2010, ABl 2010, 3879 f.; in
-Vollzug ab 1. Januar 2011.
-2 SR 831.10.
-3 SR 831.143.41.
-4 sGS 350.1.
-5 nGS 20-11 (sGS 351.13).
+- a) das Abrechnungs- und Zahlungsverfahren mehrfach zu Mahnungen und Betreibungen Anlass gibt;
+- b) die Bereinigung der Lohnbescheinigungen eine wesentliche Mehrarbeit verursacht.
+
+###### Art. 6 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Der Beschluss der Verwaltungskommission der kantonalen Ausgleichskasse über die Verwaltungskostenbeiträge der Abrechnungspflichtigen an die kantonale Ausgleichskasse vom 21. Dezember 1984[^5] wird aufgehoben.
+
+###### Art. 7 Vollzugsbeginn
+
+<sup>1</sup> Dieser Erlass wird ab 1. Januar 2011 angewendet.
+
+\* Änderungstabelle - Nach Bestimmung
+
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 46–13 | 21.10.2010 | 01.01.2011 |
+| Art. 3 | geändert | 47-13 | 31.10.2011 | keine Angabe |
+
+\* Änderungstabelle - Nach Erlassdatum
+
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 21.10.2010 | 01.01.2011 | Erlass | Grunderlass | 46–13 |
+| 31.10.2011 | keine Angabe | Art. 3 | geändert | 47-13 |
+
+[^1]: SR 831.10.
+[^2]: SR 831.143.41.
+[^3]: sGS 350.1.
+[^4]: Im Amtsblatt veröffentlicht am 13. Dezember 2010, ABl 2010, 3879 f.; in Vollzug ab 1. Januar 2011.
+[^5]: nGS 20–11 (sGS 351.13).
