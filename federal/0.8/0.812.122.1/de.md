@@ -4,8 +4,8 @@ sr: "0.812.122.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238"
 title: "Übereinkommen vom 16. November 1989 gegen Doping (mit Anhang)"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20110101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1238_1238_1238/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-1238_1238_1238-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 22. September 19922
 Schweizerische Ratifikationsurkunde hinterlegt am 5. November 1992
 In Kraft getreten für die Schweiz am 1. Januar 1993
 
-(Stand am 1. Januar 2011)
+(Stand am 1. Januar 2012)
 
 Präambel
 Die Mitgliedstaaten des Europarats, die anderen Vertragsstaaten
@@ -569,13 +569,13 @@ und ausserhalb von Wettkämpfen)
 
 Dieser Anhang wird in der AS nicht veröffentlicht und ist daher in der vorliegenden
 Sammlung nicht enthalten. Er ist beim Bundesamt für Sport BASPO, 2532 Magglingen
-erhältlich (siehe 2011 339).
+erhältlich (siehe 2011 339, 2012 433).
 
 0.812.122.1
 
 Übereinkommen gegen Doping
 
-Geltungsbereich am 1. März 20097
+Geltungsbereich am 19. Dezember 20117
 Vertragsstaaten
 
 Ratifikation
@@ -614,14 +614,11 @@ Lettland
 Liechtenstein
 Litauen
 Luxemburg
+Malta
 Mazedonien
 Moldau*
 Monaco
 Montenegro
-Niederlande b
-Niederländische Antillen
-Norwegen
-Österreich
 
 15. November 2004
 19. September 2006
@@ -696,6 +693,7 @@ Norwegen
 1996
 21. Juni
 1996
+3. November 2011
 30. März
 1994 B
 27. Januar
@@ -703,58 +701,49 @@ Norwegen
 28. November 2003
 6. Juni
 2006 N
-11. April
-1995
-1. Januar
-2009
-16. November 1989 U
-10. Juli
-1991
 
 1. März
-1991
 1. Juli
-2003
 1. Mai
-1996
 1. März
-2003
 1. Mai
-1991
 1. April
-1996
 1. Mai
-1996
 1. März
-1993
 1. März
-1997
 01. Juli
-2000
 1. Juli
-1996
 1. August
-1996
+1. Januar
 1. Mai
-1994
 1. März
-2009
 1. Januar
-2004
 6. Juni
-2006
-1. Juni
-1995
-1. Januar
-2009
-1. März
-1990
-1. September 1991
 
 7
 
+1991
+2003
+1996
+2003
+1991
+1996
+1996
+1993
+1997
+2000
+1996
+1996
+2012
+1994
+2009
+2004
+2006
+
+AS 1995 4421, 1998 880, 1999 2857, 2000 2584, 2002 473, 2003 2371, 2004 1307,
+2005 1007, 2007 4465, 2009 1133 und 2012 433.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -770,8 +759,13 @@ Nachfolgeerklärung (N)
 Unterzeichnet ohne
 Ratifikationsvorbehalt (U)
 
-Inkrafttreten
-
+Niederlande b
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
+Norwegen
+Österreich
 Polen
 Portugal
 Rumänien
@@ -792,6 +786,28 @@ Vereinigtes Königreich
 Insel Man
 Zypern
 
+11. April
+1. Januar
+1. Januar
+
+*
+
+a
+b
+
+14
+
+Inkrafttreten
+
+1995
+2009
+2009
+
+1. Januar
+2009
+16. November 1989 U
+10. Juli
+1991
 7. September 1990
 17. März
 1994
@@ -825,6 +841,19 @@ Zypern
 2. Februar
 1994
 
+1. Juni
+1. Januar
+1. Januar
+
+1995
+2009
+2009
+
+1. Januar
+2009
+1. März
+1990
+1. September 1991
 1. November 1990
 1. Mai
 1994
@@ -861,17 +890,10 @@ Zypern
 1. April
 1994
 
-*
-
-a
-b
-
-14
-
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht.
 Die französischen und englischen Texte können auf der Internetseite des Europarates:
 http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion
-Staatsverträge, 3003 Bern bezogen werden.
+Staatsverträge, 3003 Bern, bezogen werden.
 Gilt nicht für Grönland und die Färöer.
 Für das Königreich in Europa.
