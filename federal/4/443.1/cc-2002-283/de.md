@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/283"
 title: "Bundesgesetz vom 14. Dezember 2001 über Filmproduktion und Filmkultur (Filmgesetz, FiG)"
 short: "FiG"
 lang: "de"
-version: "2007-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20070101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20070101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/283/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-283-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 443.1
 
 (Filmgesetz, FiG)
-vom 14. Dezember 2001 (Stand am 13. Juni 2006)
+vom 14. Dezember 2001 (Stand am 1. Januar 2012)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 71 und 93 der Bundesverfassung1,
@@ -53,8 +53,7 @@ c.
 
 soweit als möglich mit künstlerischen und technischen Mitarbeitern und
 Mitarbeiterinnen schweizerischer Nationalität oder mit Wohnsitz in der
-Schweiz und durch filmtechnische Betriebe in der Schweiz hergestellt
-wurde.
+Schweiz und durch filmtechnische Betriebe in der Schweiz hergestellt wurde.
 
 AS 2002 1904
 1
@@ -206,11 +205,18 @@ rungsinstrumente wird regelmässig überprüft.
 3 Das Departement regelt das Evaluationsverfahren.
 
 4. Abschnitt: Finanzhilfen und andere Formen der Unterstützung
-Art. 13
+Art. 134
 
-Formen der Finanzhilfe
+Formen der Finanzhilfen
 
-Finanzhilfen werden als nicht rückzahlbare Geldleistungen, Zinszuschüsse, Bürgschaften oder bedingt rückzahlbare Darlehen ausgerichtet.
+1 Finanzhilfen werden im Rahmen der bewilligten Kredite als nicht rückzahlbare
+
+Geldleistungen, Defizitgarantien, Zinszuschüsse, Bürgschaften, Sachleistungen oder
+bedingt rückzahlbare Darlehen ausgerichtet.
+2 Eine Unterstützung kann auch durch Beratung oder Abgabe von Empfehlungen
+
+sowie durch die Übernahme von Patronaten oder durch andere nicht geldwerte
+Leistungen erfolgen.
 Art. 14
 
 Entscheide über Finanzhilfen und andere Formen der Unterstützung
@@ -218,21 +224,20 @@ Entscheide über Finanzhilfen und andere Formen der Unterstützung
 1 Finanzhilfen
 
 und andere Formen der Unterstützung werden vom zuständigen
-Bundesamt4 (Bundesamt) zugesprochen.
+Bundesamt5 (Bundesamt) zugesprochen.
 
 2 Wenn es dem Bundesamt an Sachkenntnis mangelt, lässt es die Gesuche durch
 
 Fachkommissionen oder beauftragte Experten oder Expertinnen begutachten.
-3 ...5
+3 …6
 
 Art. 15
 
 Bereitstellung und Verteilung der Mittel
 
-1 Die Bundesversammlung bewilligt mit einfachem Bundesbeschluss für eine mehr-
+1 Die Finanzierung der Filmförderung richtet sich nach Artikel 27 des Kulturför-
 
-jährige Beitragsperiode einen Zahlungsrahmen für die Filmförderung nach den
-Artikeln 3 und 4.
+derungsgesetzes vom 11. Dezember 20097.8
 2 Einnahmen
 
 aus der Abgabe zur Förderung der Angebotsvielfalt, Beiträge von
@@ -242,21 +247,31 @@ verwendet.
 
 3 Das Bundesamt teilt die zur Verfügung stehenden Mittel jährlich den Förderungs-
 
-bereichen nach den Artikeln 3–6 zu. Dabei berücksichtigt sie die Förderungskonzepte und legt in den jeweiligen Förderungsbereichen die Höchstbeiträge fest,
-die den einzelnen Projekten zugesprochen werden können.
+bereichen nach den Artikeln 3–6 zu. Dabei berücksichtigt sie die Förderungs-
 
 4
 5
+6
+7
+8
 
 4
 
+Fassung gemäss Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009, in
+Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
 Zurzeit das Bundesamt für Kultur.
 Aufgehoben durch Anhang Ziff. 41 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-mit Wirkung seit 1. Jan. 2007 (SR 173.32).
+mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+SR 442.1
+Fassung gemäss Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009, in
+Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
 
 443.1
 
 Filmgesetz
+
+konzepte und legt in den jeweiligen Förderungsbereichen die Höchstbeiträge fest,
+die den einzelnen Projekten zugesprochen werden können.
 
 5. Abschnitt: Ausschluss von der Filmförderung
 Art. 16
@@ -323,14 +338,16 @@ Art. 18
 Angebotsvielfalt
 
 Die Angebotsvielfalt in einer Kinoregion ist gewährleistet, wenn die angebotenen
-Filme, der Anzahl der bespielten Leinwände und der Grösse der Kinoregion entsprechend, in genügender Anzahl aus verschiedenen Ländern stammen, unterschiedlichen Genres angehören und verschiedene Filmstile repräsentieren.
+Filme, der Anzahl der bespielten Leinwände und der Grösse der Kinoregion entspre-
 
 5
 
 443.1
-Art. 19
 
 Filmwesen
+
+chend, in genügender Anzahl aus verschiedenen Ländern stammen, unterschiedlichen Genres angehören und verschiedene Filmstile repräsentieren.
+Art. 19
 
 Sprachenvielfalt
 
@@ -408,11 +425,10 @@ Registrierungspflicht
 rung verleiht, muss sich vor Betriebsaufnahme in ein öffentliches Register des
 Bundes eintragen.
 2 Registriert werden kann nur, wer Wohnsitz oder Sitz in der Schweiz hat.
-3 Ist
+3 Ist das Unternehmen eine juristische Person, so müssen die Mitglieder der Ge-
 
-das Unternehmen eine juristische Person, so müssen die Mitglieder der
-Geschäftsleitung Wohnsitz in der Schweiz haben. Wechsel des leitenden Personals
-sind dem Bundesamt zu melden.
+schäftsleitung Wohnsitz in der Schweiz haben. Wechsel des leitenden Personals sind
+dem Bundesamt zu melden.
 Art. 24
 
 Meldepflichten
@@ -464,14 +480,12 @@ den Präsidenten oder die Präsidentin und die Mitglieder.
 
 Departement regelt Organisation und Verfahren. Es kann Ausschüsse der
 Filmkommission vorsehen und mit bestimmten Aufgaben betrauen.
-Art. 26
+Art. 269
 
 Fachkommissionen
 
-1 Das Departement setzt Fachkommissionen zur Begutachtung von Förderungsgesu-
-
-chen ein.
-2 Es regelt Organisation und Verfahren.
+1 Zur Begutachtung von Förderungsgesuchen werden Fachkommissionen eingesetzt.
+2 Das Departement regelt Organisation und Verfahren.
 
 5. Kapitel: Strafbestimmungen
 Art. 27
@@ -503,14 +517,17 @@ Widerhandlung gegen die Vorschrift über die Sprachenvielfalt
 
 1 Wer vorsätzlich einen Filmtitel zur Erstauswertung verleiht, an welchem ein regis-
 
-triertes Unternehmen bereits die Rechte für den gleichen Auswertungsbereich
-erworben hat (Art. 19 Abs. 2), wird mit Busse bestraft.
+triertes Unternehmen bereits die Rechte für den gleichen Auswertungsbereich erworben hat (Art. 19 Abs. 2), wird mit Busse bestraft.
 2 Wird
 
 die Widerhandlung wiederholt begangen, so ist die Strafe Busse bis zu
 100 000 Franken.
 
+9
+
 8
+
+Fassung gemäss Ziff. I 2.3 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
 
 443.1
 
@@ -539,25 +556,21 @@ Zuständigkeit für die Strafverfolgung
 
 1 Für die Verfolgung und die Beurteilung der strafbaren Handlung gilt das Bundes-
 
-gesetz vom 22. März 19746 über das Verwaltungsstrafrecht.
+gesetz vom 22. März 197410 über das Verwaltungsstrafrecht.
 2 Verfolgende und urteilende Verwaltungsbehörde des Bundes ist das Departement.
 
 6. Kapitel: Verfahren und internationale Zusammenarbeit
-Art. 327
+Art. 3211
 
 Verfahren und Rechtsmittel
 
-Das Verfahren und die Rechtsmittel richten sich nach den allgemeinen Bestimmungen über die Bundesrechtspflege.
-1
+1 Das Verfahren und die Rechtsmittel richten sich nach den allgemeinen Bestim-
 
-Gegen Verfügungen des Bundesamtes über Finanzhilfen (Art. 14) kann beim
-Departement Beschwerde geführt werden.
-2
+mungen über die Bundesrechtspflege.
+2 …12
+3 In Beschwerdeverfahren gegen Verfügungen über Finanzhilfen ist die Rüge der
 
-In Beschwerdeverfahren gegen Verfügungen über Finanzhilfen ist die Rüge der
 Unangemessenheit unzulässig.
-3
-
 Art. 33
 
 Internationale Zusammenarbeit
@@ -566,8 +579,9 @@ Zur Förderung der internationalen Beziehungen auf dem Gebiet des Films kann der
 Bundesrat völkerrechtliche und privatrechtliche Verträge abschliessen, namentlich
 über:
 
-6
-7
+10
+11
+12
 
 a.
 
@@ -590,7 +604,9 @@ e.
 die finanzielle Beteiligung an internationalen Förderungsmassnahmen.
 SR 313.0
 Fassung gemäss Anhang Ziff. 41 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005,
-in Kraft seit 1. Jan. 2007 (SR 173.32).
+in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+Aufgehoben durch Anhang Ziff. II 3 des Kulturförderungsgesetzes vom 11. Dez. 2009,
+mit Wirkung seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
 
 9
 
@@ -613,53 +629,13 @@ Art. 35
 
 Aufhebung bisherigen Rechts
 
-Das Bundesgesetz vom 28. September 19628 über das Filmwesen wird aufgehoben.
+Das Bundesgesetz vom 28. September 196213 über das Filmwesen wird aufgehoben.
 Art. 36
 
 Änderung bisherigen Rechts
 
 Die nachstehenden Erlasse werden wie folgt geändert:
-1. Bundesrechtspflegegesetz vom 16. Dezember 19439
-Art. 100 Abs. 1 Bst. q
-...
-2. Bundesgesetz vom 21. Juni 199110 über Radio und Fernsehen
-Art. 31 Abs. 2 Bst. d und e
-...
-3. Bundesgesetz vom 9. Oktober 199211 über das Urheberrecht und verwandte
-Schutzrechte
-Art. 12 Abs. 1bis
-...
-
-8
-9
-
-10
-11
-
-10
-
-[AS 1962 1706, 1969 767 Ziff. II Abs. 1 Ziff. 6, 1970 509, 1974 1857 Anhang Ziff. 4,
-1975 1801, 1987 1579, 1991 857 Anhang Ziff. 7, 1992 288 Anhang Ziff. 18]
-[BS 3 531; AS 1948 485 Art. 86, 1955 871 Art. 118, 1959 902, 1969 737 Art. 80 Bst. b
-767, 1977 237 Ziff. II 3 862 Art. 52 Ziff. 2 1323 Ziff. III, 1978 688 Art. 88 Ziff. 3 1450,
-1979 42, 1980 31 Ziff. IV 1718 Art. 52 Ziff. 2 1819 Art. 12 Abs. 1, 1982 1676 Anhang
-Ziff. 13, 1983 1886 Art. 36 Ziff. 1, 1986 926 Art. 59 Ziff. 1, 1987 226 Ziff. II 1 1665
-Ziff. II, 1988 1776 Anhang Ziff. II 1, 1989 504 Art. 33 Bst. a, 1990 938 Ziff. III Abs. 5,
-1992 288, 1993 274 Art. 75 Ziff. 1 1945 Anhang Ziff. 1, 1995 1227 Anhang Ziff. 3 4093
-Anhang Ziff. 4, 1996 508 Art. 36 750 Art. 17 1445 Anhang Ziff. 2 1498 Anhang Ziff. 2,
-1997 1155 Anhang Ziff. 6 2465 Anhang Ziff. 5, 1998 2847 Anhang Ziff. 3 3033 Anhang
-Ziff. 2, 1999 1118 Anhang Ziff. 1 3071 Ziff. I 2, 2000 273 Anhang Ziff. 6 416 Ziff. I 2
-505 Ziff. I 1 2355 Anhang Ziff. 1 2719, 2001 114 Ziff. I 4 894 Art. 40 Ziff. 3 1029
-Art. 11 Abs. 2, 2002 863 Art. 35 2767 Ziff. II 3988 Anhang Ziff. 1, 2003 2133 Anhang
-Ziff. 7 3543 Anhang Ziff. II 4 Bst. a 4557 Anhang Ziff. II 1, 2004 1985 Anhang Ziff. II 1
-4719 Anhang Ziff. II 1, 2005 5685 Anhang Ziff. 7. AS 2006 1205 Art. 131 Abs. 1]
-SR 784.40. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-SR 231.1. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-
-443.1
-
-Filmgesetz
-
+…14
 Art. 37
 
 Referendum und Inkrafttreten
@@ -667,16 +643,15 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. August 200212
+Datum des Inkrafttretens: 1. August 200215
 
-12
+13
+14
+15
 
-BRB vom 3. Juli 2002 (AS 2002 1914)
+10
 
-11
-
-443.1
-
-12
-
-Filmwesen
+[AS 1962 1706, 1969 767 Ziff. II Abs. 1 Ziff. 6, 1970 509, 1974 1857 Anhang Ziff. 4,
+1975 1801, 1987 1579, 1991 857 Anhang Ziff. 7, 1992 288 Anhang Ziff. 18]
+Die Änderungen können unter AS 2002 1904 konsultiert werden.
+BRB vom 3. Juli 2002
