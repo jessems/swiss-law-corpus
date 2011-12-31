@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "661.711.1"
 title: "Quellensteuerverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/109226/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/109229/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20532"
 format: "pdf"
 ---
@@ -97,6 +97,10 @@ Veranlagung für die gesamten Einkünfte und das Vermögen auch dann durchgefüh
 3 Bei einer nachträglichen ordentlichen Veranlagung finden die ordentlichen Verfahrensbestimmungen
 
 sowie die Steueranlage der Wohnsitzgemeinde Anwendung.
+4 Sind die Voraussetzungen für eine nachträgliche ordentliche Veranlagung erfüllt, kann auf Antrag des
+
+Arbeitgebers auf die Erhebung einer Quellensteuer verzichtet werden, sofern der Arbeitgeber hierfür
+hinreichend Sicherheit leistet. [Eingefügt am 26. 10. 2011]
 Art. 9
 Künstler, Sportler, Referenten
 1 Zur Berechnung der Tageseinkünfte sind die Bruttoeinkünfte durch die Anzahl der Auftrittstage unter
@@ -126,10 +130,10 @@ Regelung immer die Quellensteuer zu erheben.
 quellenbesteuerte Person innerhalb von drei Jahren seit Fälligkeit einen entsprechenden Antrag stellt und
 eine Bestätigung der zuständigen Steuerbehörde des anspruchsberechtigten Vertragsstaates beilegt,
 wonach diese von der Kapitalleistung Kenntnis hat.
+
 3 Als anspruchberechtigt gilt der andere Vertragsstaat, wenn ihm gemäss staatsvertraglicher Bestimmung
 
 das Besteuerungsrecht zugewiesen ist.
-
 3. Verfahren
 Art. 12
 Beteiligte Steuerbehörden
@@ -190,9 +194,9 @@ zu berechnen und bei der quellenbesteuerten Person einzufordern.
 3 Für jeden Steuerabzug sind jeweils die Verhältnisse im Zeitpunkt der Fälligkeit der steuerbaren Leistung
 
 massgebend.
+
 Art. 16
 4. Abrechnungspflicht
-
 1 Die Schuldnerin oder der Schuldner der steuerbaren Leistung ist verpflichtet, Abrechnungen über die
 
 Quellensteuer sämtlicher quellenbesteuerter Personen einzureichen.
@@ -209,17 +213,21 @@ Steuerbetrag weniger als 1 Franken, sind in der Abrechnung die tatsächlichen Br
 deklarieren und ist die Quellensteuer mit Null anzugeben.
 Art. 17
 5. Abrechnungsfrist
-1 Die Abrechnung über die Quellensteuer ist innert zehn Tagen nach Monatsende einzureichen.
-2 Liegt die Summe der abgezogenen Quellensteuer pro Monat regelmässig unter 3000 Franken, ist die
+1 Die Abrechnung über die Quellensteuer ist innert zwanzig Tagen [Fassung vom 26. 10. 2011] nach
 
-Abrechnung über die Quellensteuer innert zehn Tagen nach Quartalsende einzureichen.
-3 Liegt die Summe der abgezogenen Quellensteuer pro Monat regelmässig unter 50 Franken, ist die
+Monatsende einzureichen.
+2 Liegt die Summe der periodisch abgezogenen Quellensteuer pro Monat regelmässig unter 3000
 
-Abrechnung über die Quellensteuer innert zehn Tagen nach Ende des Kalenderjahres einzureichen.
+Franken, ist die Abrechnung über diese Quellensteuern innert zwanzig Tagen nach Quartalsende
+einzureichen. [Fassung vom 26. 10. 2011]
+3 Liegt die Summe der periodisch abgezogenen Quellensteuer pro Monat regelmässig unter 50 Franken,
+
+ist die Abrechnung über diese Quellensteuern innert zwanzig Tagen nach Ende des Kalenderjahres
+einzureichen. [Fassung vom 26. 10. 2011]
 4 Die Abrechnung über die Quellensteuer von Künstlerinnen und Künstlern, Sportlerinnen und Sportlern,
 
-Referentinnen und Referenten (Art. 117 StG) ist innert zehn Tagen nach Ende der Veranstaltung
-einzureichen.
+Referentinnen und Referenten (Art. 117 StG) ist innert zwanzig Tagen [Fassung vom 26. 10. 2011] nach
+Ende der Veranstaltung einzureichen.
 5 Eine Änderung der Abrechnungsperiodizität wird der Schuldnerin oder dem Schuldner der steuerbaren
 
 Leistung durch die zuständige Ansprechpartnerin (Art. 12 Abs. 4 und 5) mitgeteilt und von dieser
@@ -259,7 +267,8 @@ StG) sowie Hypothekargläubigerinnen und -gläubiger (Art. 119 StG);
 
 c
 
-1000 Franken im Kalenderjahr für Renten (Art. 120 und 121 StG);
+1000 Franken im Kalenderjahr für Renten und 5000 Franken im Kalenderjahr für
+Kapitalleistungen (Art. 120 und 121 StG); [Fassung vom 26. 10. 2011]
 
 d
 
@@ -267,7 +276,6 @@ d
 
 Art. 20
 8. Auskunftspflicht
-
 Für die Auskunftspflicht der quellenbesteuerten Person, der Schuldnerin oder des Schuldners der
 steuerbaren Leistung und Dritter gelten sinngemäss die Artikel 167 ff. und 186 StG.
 Art. 21
@@ -318,13 +326,13 @@ Aufteilung des Steuerertrages
 1 Die im vereinfachten Verfahren bezogenen Steuern werden auf Kanton, Gemeinden und
 
 Kirchgemeinden aufgeteilt.
+
 2 Die Anteile von Kanton, Gemeinden und Kirchgemeinden richten sich nach dem Verhältnis der
 
 Steueranlagen des Vorjahres, wobei für die Gemeindesteuern und die Kirchensteuern auf das gewogene
 Mittel nach Artikel 6 und 7 abgestellt wird.
 5. Schlussbestimmungen
 Art. 27
-
 Aufhebung eines Erlasses
 Die Quellensteuerverordnung vom 18. Oktober 2000 (QSV; BSG 661.711.1) wird aufgehoben.
 Art. 28
@@ -337,3 +345,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 28.10.2009 V
 BAG 09–133, in Kraft am 1. 1. 2010
+Änderungen
+26.10.2011 V
+BAG 11–124, in Kraft am 1. 1. 2012
