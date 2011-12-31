@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Ordonnance du 18 mars 2004 relative à la loi fédérale sur la Banque nationale suisse (Ordonnance de la Banque nationale, OBN)"
 short: "OBN"
 lang: "fr"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20100101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20100101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 relative à la loi fédérale sur la Banque nationale suisse
 (Ordonnance de la Banque nationale, OBN)
-du 18 mars 2004 (Etat le 1er janvier 2010)
+du 18 mars 2004 (Etat le 1er janvier 2012)
 
 La Banque nationale suisse,
 vu les art. 15, al. 3, 17, al. 2, 18, al. 5, 20, al. 3, et 23, al. 1, de la loi
@@ -530,7 +530,7 @@ b.
 
 aux exploitants de systèmes de règlement des opérations sur titres.
 
-Nouvelle teneur selon le ch. I de l'O de la BNS du 3 sept. 2009, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O de la BNS du 3 sept. 2009, en vigueur depuis le
 1er janv. 2010 (RO 2009 6373).
 
 7
@@ -1157,6 +1157,7 @@ Ordonnance de la Banque nationale
 951.131
 Annexe19
 
+Enquêtes
 Désignation de l’enquête:
 
 Bilan mensuel détaillé
@@ -1205,12 +1206,14 @@ statistique monétaire)
 Dispositions particulières:
 
 19
+
 20
 
 –
 
-Nouvelle teneur selon le ch. II de l'O de la BNS du 3 sept. 2009, en vigueur depuis le
-1er janv. 2010 (RO 2009 6373).
+Nouvelle teneur selon le ch. II de l’O de la BNS du 3 sept. 2009 (RO 2009 6373). Mise à
+jour selon le ch. I de l’O de la BNS du 23 juin 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 5043).
 Art. 23 à 27 de l’O du 17 mai 1972 sur les banques et les caisses d’épargne
 (RS 952.02) et Circ.-FINMA 2008/2 Comptabilité – banques, du 20 nov. 2008.
 
@@ -1464,6 +1467,58 @@ Ordonnance de la Banque nationale
 
 Désignation de l’enquête:
 
+Enquête sur l’octroi de crédits
+
+Objet de l’enquête:
+
+indications relatives aux changements dans les
+critères d’octroi de crédits, dans les conditions appliquées aux crédits et dans la demande de crédits;
+ventilation des débiteurs selon les agents économiques (entreprises ou ménages), selon la taille des
+entreprises, selon le type de crédit, selon la durée
+résiduelle et selon le siège ou le domicile des clients
+(Suisse ou étranger)
+
+Type d’enquête:
+
+enquête partielle
+
+Etablissements tenus
+de renseigner:
+
+crédits en Suisse: banques dont les crédits à des
+établissements non bancaires en Suisse dépassent
+8 milliards de francs
+crédits à l’étranger: banques en mains suisses dont
+les crédits à des établissements non bancaires à
+l’étranger dépassent 10 milliards de francs
+
+Niveau de consolidation:
+
+crédits en Suisse: comptoir
+crédits à l’étranger: groupe
+
+Fréquence:
+
+trimestrielle
+
+Délai de remise des données
+à compter de la date
+de référence de l’enquête:
+
+20 jours
+
+Dispositions particulières:
+
+–
+
+23
+
+951.131
+
+Instituts de crédit
+
+Désignation de l’enquête:
+
 Statistique des taux d’intérêt
 
 Objet de l’enquête:
@@ -1505,11 +1560,11 @@ Dispositions particulières:
 
 –
 
-23
+24
+
+Ordonnance de la Banque nationale
 
 951.131
-
-Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -1558,11 +1613,11 @@ Dispositions particulières:
 
 enquête annuelle: 3 mois
 
-24
-
-Ordonnance de la Banque nationale
+25
 
 951.131
+
+Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -1606,11 +1661,11 @@ Dispositions particulières:
 
 –
 
-25
+26
+
+Ordonnance de la Banque nationale
 
 951.131
-
-Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -1663,13 +1718,13 @@ Dispositions particulières:
 
 22
 
-26
-
 RS 951.31
 
-Ordonnance de la Banque nationale
+27
 
 951.131
+
+Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -1707,14 +1762,14 @@ de référence de l’enquête:
 
 Dispositions particulières:
 
+28
+
 lorsque les conditions prévues à l’art. 5, al. 2, OBN
 sont remplies, le délai peut être ramené à 24 heures
 
-27
+Ordonnance de la Banque nationale
 
 951.131
-
-Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -1759,11 +1814,11 @@ Dispositions particulières:
 
 –
 
-28
-
-Ordonnance de la Banque nationale
+29
 
 951.131
+
+Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -1808,11 +1863,11 @@ Dispositions particulières:
 
 –
 
-29
+30
+
+Ordonnance de la Banque nationale
 
 951.131
-
-Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -1854,11 +1909,11 @@ Dispositions particulières:
 
 –
 
-30
-
-Ordonnance de la Banque nationale
+31
 
 951.131
+
+Instituts de crédit
 
 Désignation de l’enquête:
 
@@ -1902,28 +1957,35 @@ Dispositions particulières:
 
 –
 
-31
+32
+
+Ordonnance de la Banque nationale
 
 951.131
 
-Instituts de crédit
-
-Désignation des enquêtes:
+Désignation de l’enquête:
 
 Enquêtes en vue de dresser la balance
 des paiements
 
-Objet des enquêtes:
+Objet de l’enquête:
 
-négoce transfrontalier de biens (sans le commerce
-extérieur, déjà recensé par la Direction générale des
-douanes) et de services, commerce en transit, revenus transfrontaliers de facteurs (travail et capitaux),
-transferts et mouvements de capitaux (flux) selon les
-règles du Fonds monétaire international; ventilation
-par pays, selon le genre de transactions et selon le
-secteur économique
+négoce transfrontières de marchandises (sans le commerce extérieur, déjà recensé par la Direction générale des douanes) et de services, commerce de transit, revenus transfrontières de facteurs (travail et
+capitaux), transferts et mouvements de capitaux
+(flux) selon les règles du Fonds monétaire international (FMI) et les dispositions de l’accord bilatéral en
+matière de statistiques, conclu avec l’Union européenne (UE)23. Ventilation par pays, selon le genre
+de transactions et selon le secteur économique
+– enquête en vue de dresser la balance des transactions courantes (services, marchandises sélectionnées, revenus de capitaux et transferts) à l’aide de
+la formule d’enquête générale pour les entreprises
+de toutes les branches et des formules complémentaires réservées aux banques, aux compagnies
+d’assurances et aux entreprises d’expédition et de
+logistique
+– enquête sur les investissements directs (revenus
+inclus)
+– enquête sur les autres avoirs et engagements
+(revenus inclus)
 
-Type d’enquêtes:
+Type d’enquête:
 
 enquêtes partielles
 
@@ -1931,8 +1993,8 @@ Etablissements tenus
 de renseigner:
 
 personnes morales et autres sociétés dont le montant
-des transactions, pour la période sur laquelle porte
-l’enquête, dépasse par objet 100 000 francs (1 million de francs dans les mouvements de capitaux)
+des transactions, dépasse par objet 100 000 francs
+(1 million de francs dans les mouvements de capitaux)
 
 Niveau de consolidation:
 
@@ -1944,32 +2006,44 @@ trimestrielle ou annuelle
 
 Délai de remise des données
 à compter de la date
-de référence des enquêtes:
-Dispositions particulières:
-
-32
+de référence de l’enquête:
 
 enquête trimestrielle: 1 mois
 enquête annuelle: 3 mois
-l’obligation de fournir des données est remplie également lorsque la banque participant au mouvement
-de fonds annonce la transaction
 
-Ordonnance de la Banque nationale
+Dispositions particulières:
+
+23
+
+l’obligation de fournir des données est remplie également lorsque la banque participant au mouvement de
+fonds annonce la transaction
+
+Ac. du 26 oct. 2004 entre la Confédération suisse et la Communauté européenne relatif à
+la coopération dans le domaine statistique (RS 0.431.026.81).
+
+33
 
 951.131
 
+Instituts de crédit
+
 Désignation de l’enquête:
 
-Créances et engagements financiers vis-à-vis de
-l’étranger et investissements directs (position
+Créances et engagements financiers vis-à-vis
+de l’étranger et investissements directs (position
 extérieure nette)
 
 Objet de l’enquête:
 
 créances et engagements (état en fin de trimestre)
 vis-à-vis de l’étranger, investissements directs suisses à l’étranger et investissements directs étrangers
-en Suisse, selon les règles fixées par le Fonds monétaire international; ventilation par pays, selon le
-genre et selon la branche économique
+en Suisse, selon les règles fixées par le Fonds monétaire international (FMI) et les dispositions de
+l’accord bilatéral en matière de statistiques, conclu
+avec l’Union européenne (UE)24; ventilation par
+pays, selon le genre et selon la branche économique;
+l’enquête sur les investissements directs contient
+également des données sur les effectifs des investisseurs directs et des entreprises d’investissement
+direct
 
 Type d’enquête:
 
@@ -1993,60 +2067,20 @@ trimestrielle ou annuelle
 Délai de remise des données
 à compter de la date
 de référence de l’enquête:
-Dispositions particulières:
 
 enquête trimestrielle: 1 mois
 enquête annuelle: 3 mois
-–
-
-33
-
-951.131
-
-Instituts de crédit
-
-Désignation de l’enquête:
-
-Opérations d’intérêts, de commissions et
-de négoce
-
-Objet de l’enquête:
-
-opérations d’intérêts, de commissions et de négoce
-avec la clientèle et des banques à l’étranger
-
-Type d’enquête:
-
-enquête partielle
-
-Etablissements tenus
-de renseigner:
-
-banques, négociants en valeurs mobilières et gestionnaires de fortune dont les avoirs à l’étranger
-ou les engagements envers l’étranger dépassent
-1,5 milliard de francs et/ou dont les papiers-valeurs
-gérés pour le compte de clients à l’étranger dépassent
-1,5 milliard de francs
-
-Niveau de consolidation:
-
-comptoir
-
-Fréquence:
-
-trimestrielle
-
-Délai de remise des données
-à compter de la date
-de référence de l’enquête:
-
-1 mois
 
 Dispositions particulières:
 
 –
 
+24
+
 34
+
+Ac. du 26 oct. 2004 entre la Confédération suisse et la Communauté européenne relatif à
+la coopération dans le domaine statistique (RS 0.431.026.81).
 
 Ordonnance de la Banque nationale
 
@@ -2101,8 +2135,8 @@ Instituts de crédit
 
 Définition de l’enquête:
 
-Paiements sans numéraire – Systèmes traitant
-les supports de données
+Paiements sans numéraire – Systèmes traitant les
+supports de données
 
 Objet de l’enquête:
 
@@ -2332,6 +2366,56 @@ Ordonnance de la Banque nationale
 
 Désignation de l’enquête:
 
+Paiements sans numéraire – Paiements de la
+clientèle auprès des banques et de PostFinance
+
+Objet de l’enquête:
+
+paiements de la clientèle auprès des banques et de
+PostFinance au cours d’un trimestre; répartition en
+paiements entrants et en paiements sortants, ces deux
+catégories étant en outre ventilées en paiements
+intérieurs et en paiements transfrontières, mais aussi
+selon la monnaie; de plus, les paiements sortants qui
+sont effectués en francs suisses sont ventilés selon le
+type d’ordre
+
+Type d’enquête:
+
+enquête partielle
+
+Etablissements tenus
+de renseigner:
+
+les 25 banques les plus importantes dans le trafic des
+paiements en Suisse et PostFinance
+
+Niveau de consolidation:
+
+comptoir
+
+Fréquence:
+
+trimestrielle
+
+Délai de remise des données
+à compter de la date
+de référence de l’enquête:
+
+1 mois
+
+Dispositions particulières:
+
+–
+
+41
+
+951.131
+
+Instituts de crédit
+
+Désignation de l’enquête:
+
 Distributeurs automatiques de billets (DAB)
 
 Objet de l’enquête:
@@ -2366,10 +2450,4 @@ Dispositions particulières:
 
 –
 
-41
-
-951.131
-
 42
-
-Instituts de crédit

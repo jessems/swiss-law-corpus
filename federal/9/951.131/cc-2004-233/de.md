@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/233"
 title: "Verordnung vom 18. März 2004 zum Bundesgesetz über die Schweizerische Nationalbank (Nationalbankverordnung, NBV)"
 short: "NBV"
 lang: "de"
-version: "2010-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20100101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20100101-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/233/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-233-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ Schweizerische Nationalbank
 951.131
 
 (Nationalbankverordnung, NBV)
-vom 18. März 2004 (Stand am 1. Januar 2010)
+vom 18. März 2004 (Stand am 1. Januar 2012)
 
 Die Schweizerische Nationalbank,
 gestützt auf die Artikel 15 Absatz 3, 17 Absatz 2, 18 Absatz 5, 20 Absatz 3
@@ -135,9 +135,8 @@ Fassung gemäss Ziff. I der V der SNB vom 12. April 2007, in Kraft seit 1. Juli 
 (AS 2007 2791).
 [AS 1978 1836, 1988 414, 1992 288 Anhang Ziff. 66 733 SchlB Art. 7 Ziff. 3 2363
 Anhang Ziff. 2, 1993 3204, 1995 1328 Anhang Ziff. 2 3517 Ziff. I 12 5679, 2000 2355
-Anhang Ziff. 28, 2003 232, 2004 1677 Anhang Ziff. 4 2617 Anhang Ziff. 12.
-AS 2005 5269 Anhang Ziff. I 3]. Siehe heute: das BG vom vom 17. Dez. 2004
-(SR 961.01).
+Anhang Ziff. 28, 2003 232, 2004 1677 Anhang Ziff. 4 2617 Anhang Ziff. 12. AS 2005
+5269 Anhang Ziff. I 3]. Siehe heute: das BG vom vom 17. Dez. 2004 (SR 961.01).
 SR 831.40
 SR 783.0
 Art. 23–27 der Bankenverordnung vom 17. Mai 1972 (SR 952.02) und FINMA
@@ -1160,14 +1159,16 @@ Einreichefrist nach Stichtag:
 Besondere Bestimmungen:
 
 19
+
 20
 
 16
 
 –
 
-Fassung gemäss Ziff. II der V der SNB vom 3. Sept. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 6373).
+Fassung gemäss Ziff. II der V der SNB vom 3. Sept. 2009 (AS 2009 6373).
+Bereinigt gemäss Ziff. I der V der SNB vom 23. Juni 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 5043).
 Art. 23–27 der Bankenverordnung vom 17. Mai 1972 (SR 952.02) und FINMA
 Rundschreiben RS 2008/2 vom 20. Nov. 2008 betreffend Rechnungslegung Banken.
 
@@ -1381,6 +1382,47 @@ Kredit
 
 Bezeichnung der Erhebung:
 
+Umfrage zur Kreditvergabe
+
+Erhebungsgegenstand:
+
+Angaben zu Veränderungen der Kreditstandards,
+Kreditkonditionen und Kreditnachfrage; Gliederung
+der Kreditnehmer nach Unternehmen (sowie Unternehmensgrösse) und nach privaten Haushalten, nach
+Kredittyp, nach Restlaufzeiten, nach Sitz oder Wohnsitz der Kunden im Inland oder im Ausland
+
+Art der Erhebung:
+
+Teilerhebung
+
+Auskunftspflichtige Institute: Inlandkredite: Banken, deren Kredite an Nicht-Banken im Inland 8 Milliarden Franken übersteigen
+Auslandkredite: Schweizerisch beherrschte Banken,
+deren Kredite an Nicht-Banken im Ausland 10 Milliarden Franken übersteigen
+Erhebungsstufe:
+
+Inlandkredite: Geschäftsstelle
+Auslandkredite: Konzern
+
+Periodizität:
+
+Quartalsweise
+
+Einreichefrist nach Stichtag:
+
+20 Tage
+
+Besondere Bestimmungen:
+
+–
+
+22
+
+951.131
+
+Nationalbankverordnung
+
+Bezeichnung der Erhebung:
+
 Zinssatzstatistik
 
 Erhebungsgegenstand:
@@ -1416,11 +1458,11 @@ Besondere Bestimmungen:
 
 –
 
-22
+23
 
 951.131
 
-Nationalbankverordnung
+Kredit
 
 Bezeichnung der Erhebung:
 
@@ -1456,13 +1498,13 @@ Jährliche Meldung: 3 Monate
 
 Besondere Bestimmungen:
 
-–
+24
 
-23
+–
 
 951.131
 
-Kredit
+Nationalbankverordnung
 
 Bezeichnung der Erhebung:
 
@@ -1498,11 +1540,11 @@ Besondere Bestimmungen:
 
 –
 
-24
+25
 
 951.131
 
-Nationalbankverordnung
+Kredit
 
 Bezeichnung der Erhebung:
 
@@ -1544,13 +1586,13 @@ Besondere Bestimmungen:
 
 22
 
-SR 951.31
+26
 
-25
+SR 951.31
 
 951.131
 
-Kredit
+Nationalbankverordnung
 
 Bezeichnung der Erhebung:
 
@@ -1585,11 +1627,11 @@ Wenn die Voraussetzungen von Artikel 5 Absatz 2
 NBV erfüllt sind, kann die Einreichefrist auf
 24 Stunden verkürzt werden
 
-26
+27
 
 951.131
 
-Nationalbankverordnung
+Kredit
 
 Bezeichnung der Erhebung:
 
@@ -1624,11 +1666,11 @@ Besondere Bestimmungen:
 
 –
 
-27
+28
 
 951.131
 
-Kredit
+Nationalbankverordnung
 
 Bezeichnung der Erhebung:
 
@@ -1666,11 +1708,11 @@ Besondere Bestimmungen:
 
 –
 
-28
+29
 
 951.131
 
-Nationalbankverordnung
+Kredit
 
 Bezeichnung der Erhebung:
 
@@ -1704,11 +1746,11 @@ Besondere Bestimmungen:
 
 –
 
-29
+30
 
 951.131
 
-Kredit
+Nationalbankverordnung
 
 Bezeichnung der Erhebung:
 
@@ -1746,11 +1788,11 @@ Besondere Bestimmungen:
 
 –
 
-30
+31
 
 951.131
 
-Nationalbankverordnung
+Kredit
 
 Bezeichnung der Erhebung:
 
@@ -1758,19 +1800,28 @@ Erhebungen im Bereich der Zahlungsbilanz
 
 Erhebungsgegenstand:
 
-Grenzüberschreitender Handel mit Gütern (ohne
-Aussenhandel gemäss Erhebung der Oberzolldirektion) und Dienstleistungen, Transithandel, grenzüberschreitende Arbeits- und Vermögenseinkommen, Übertragungen und Kapitalverkehr (Stromgrössen) gemäss den Richtlinien des Internationalen
-Währungsfonds. Gliederung nach Ländern, Art der
-Transaktionen sowie nach Wirtschaftssektoren
+Grenzüberschreitender Handel mit Waren (ohne
+Aussenhandel gemäss Erhebung der Oberzolldirektion) und Dienstleistungen, Transithandel, grenzüberschreitende Arbeits- und Vermögenseinkommen,
+Übertragungen und Kapitalverkehr (Stromgrössen)
+gemäss den Richtlinien des Internationalen Währungsfonds (IWF) sowie den Anforderungen der
+Europäischen Union (EU) gemäss dem bilateralen
+Statistikabkommen23. Gliederung nach Ländern, Art
+der Transaktionen sowie nach Wirtschaftssektoren
+– Erhebung der Ertragsbilanz (Dienste, ausgewählte
+Waren, Vermögenseinkommen und Übertragungen) mittels allgemeinem Fragebogen bei
+Unternehmen aller Branchen sowie zusätzlichen
+branchenspezifischen Fragebögen bei Banken,
+Versicherungen und Speditions- und Logistikunternehmen
+– Erhebung der Direktinvestitionen (inkl. Erträge)
+– Erhebung der übrigen Guthaben und Verpflichtungen (inkl. Erträge)
 
 Art der Erhebung:
 
-Teilerhebung
+Teilerhebungen
 
-Auskunftspflichtige Institute: Juristische Personen und Gesellschaften, wenn der
-Transaktionswert in der Erhebungsperiode 100 000
-Franken je Erhebungsgegenstand (1 Million Franken
-je Erhebungsgegenstand im Bereich des Kapitalverkehrs) überschreitet
+Auskunftspflichtige Institute: Juristische Personen und Gesellschaften, wenn der Transaktionswert 100 000 Franken je Erhebungsgegenstand
+(1 Million Franken je Erhebungsgegenstand im
+Bereich des Kapitalverkehrs) überschreitet
 Erhebungsstufe:
 
 –
@@ -1781,7 +1832,7 @@ Quartalsweise oder jährlich
 
 Einreichefrist nach Stichtag:
 
-Vierteljährliche Meldung: 1 Monat;
+Vierteljährliche Meldung: 1 Monat
 Jährliche Meldung: 3 Monate
 
 Besondere Bestimmungen:
@@ -1790,11 +1841,17 @@ Die Auskunftspflicht ist ebenfalls erfüllt, wenn die
 am Zahlungsverkehr beteiligte Bank die Transaktion
 meldet
 
-31
+23
+
+32
+
+Abkommen vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft und
+der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik
+(SR 0.431.026.81).
 
 951.131
 
-Kredit
+Nationalbankverordnung
 
 Bezeichnung der Erhebung:
 
@@ -1804,20 +1861,20 @@ gegenüber dem Ausland und Direktinvestitionen
 
 Erhebungsgegenstand:
 
-Forderungen und Verpflichtungen (Bestandesgrössen) gegenüber dem Ausland, schweizerische Direktinvestitionen im Ausland und ausländische
-Direktinvestitionen in der Schweiz gemäss den
-Richtlinien des Internationalen Währungsfonds.
-Gliederung nach Ländern, Art der Bestandesgrössen
-sowie nach Wirtschaftssektoren
+Forderungen und Verpflichtungen (Bestandesgrössen) gegenüber dem Ausland, schweizerische Direktinvestitionen im Ausland und ausländische Direktinvestitionen in der Schweiz gemäss den Richtlinien
+des Internationalen Währungsfonds (IWF) sowie
+den Anforderungen der Europäischen Union (EU)
+gemäss dem bilateralen Statistikabkommen24. Gliederung nach Ländern, Art der Bestandesgrössen
+sowie nach Wirtschaftssektoren. Die Erhebung der
+Direktinvestitionen umfasst auch Angaben zum
+Personalbestand der Direktinvestoren und der Direktinvestitionsunternehmen
 
 Art der Erhebung:
 
 Teilerhebung
 
-Auskunftspflichtige Institute: Juristische Personen und Gesellschaften, deren
-Guthaben, Verpflichtungen oder Direktinvestitionen
-zum Erhebungszeitpunkt 10 Millionen Franken je
-Erhebungsgegenstand übersteigen
+Auskunftspflichtige Institute: Juristische Personen und Gesellschaften, deren Guthaben, Verpflichtungen oder Direktinvestitionen zum
+Erhebungszeitpunkt 10 Millionen Franken je Erhebungsgegenstand übersteigen
 Erhebungsstufe:
 
 –
@@ -1828,52 +1885,18 @@ Quartalsweise oder jährlich
 
 Einreichefrist nach Stichtag:
 
-Vierteljährliche Meldung: 1 Monat;
+Vierteljährliche Meldung: 1 Monat
 Jährliche Meldung: 3 Monate
 
 Besondere Bestimmungen:
 
 –
 
-32
+24
 
-951.131
-
-Nationalbankverordnung
-
-Bezeichnung der Erhebung:
-
-Zinsen-, Kommissions- und Handelsgeschäft
-
-Erhebungsgegenstand:
-
-Zinsen-, Kommissions- und Handelsgeschäft mit
-Kunden und Banken im Ausland
-
-Art der Erhebung:
-
-Teilerhebung
-
-Auskunftspflichtige Institute: Banken, Effektenhändler und Vermögensverwalter,
-deren Auslandguthaben respektive Auslandverpflichtungen 1,5 Milliarden Franken überschreiten
-und/
-oder die Wertpapiere von ausländischen Kunden im
-Wert von mehr als 1,5 Milliarden Franken verwalten
-Erhebungsstufe:
-
-Geschäftsstelle
-
-Periodizität:
-
-Quartalsweise
-
-Einreichefrist nach Stichtag:
-
-1 Monat
-
-Besondere Bestimmungen:
-
-–
+Abkommen vom 26. Okt. 2004 zwischen der Schweizerischen Eidgenossenschaft und
+der Europäischen Gemeinschaft über die Zusammenarbeit im Bereich der Statistik
+(SR 0.431.026.81).
 
 33
 
@@ -2119,6 +2142,48 @@ Kredit
 
 Bezeichnung der Erhebung:
 
+Bargeldloser Zahlungsverkehr –
+Kundenzahlungen bei Banken und PostFinance
+
+Erhebungsgegenstand:
+
+Kundenzahlungen bei Banken und PostFinance,
+welche innerhalb eines Quartals ausgelöst respektive
+empfangen werden. Unterteilung nach Zahlungseingängen und Zahlungsausgängen; Gliederung nach
+inländischen und grenzüberschreitenden Zahlungen
+und nach Währungen. Zusätzliche Unterteilung der
+Zahlungsausgänge in Schweizer Franken nach Art
+der Auftragserteilung
+
+Art der Erhebung:
+
+Teilerhebung
+
+Auskunftspflichtige Institute: 25 bedeutendste Banken im schweizerischen Zahlungsverkehr und PostFinance
+Erhebungsstufe:
+
+Geschäftsstelle
+
+Periodizität:
+
+Quartalsweise
+
+Einreichefrist nach Stichtag:
+
+1 Monat
+
+Besondere Bestimmungen:
+
+–
+
+40
+
+951.131
+
+Nationalbankverordnung
+
+Bezeichnung der Erhebung:
+
 Geldausgabeautomaten (ATM)
 
 Erhebungsgegenstand:
@@ -2146,4 +2211,10 @@ Besondere Bestimmungen:
 
 –
 
-40
+41
+
+951.131
+
+42
+
+Kredit
