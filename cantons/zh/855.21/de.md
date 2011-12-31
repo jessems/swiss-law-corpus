@@ -1,21 +1,22 @@
 ---
 jurisdiction: "ZH"
 number: "855.21"
-title: "Verordnung über Invalideneinrichtungen für erwachsene Personen"
+title: "Verordnung über Invalideneinrichtungen für erwachsene Personen und den Transport von mobilitätsbehinderten Personen"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/131994/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/131998/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23498"
 format: "pdf"
 ---
 
-Invalideneinrichtungen für erwachsene Personen (IEV) – V
+IEV
 
 855.21
 
 Verordnung
 über Invalideneinrichtungen für erwachsene
-Personen (IEV)
+Personen und den Transport
+von mobilitätsbehinderten Personen (IEV)7
 (vom 12. Dezember 2007)1
 Der Regierungsrat,
 gestützt auf §§ 3 Abs. 2, 9 Abs. 3, 15 Abs. 3 und 16 Abs. 2 des Gesetzes
@@ -35,8 +36,7 @@ schen (§ 3 IEG)
 6. Oktober 2006 (IFEG)4 gelten Wohnheime und geleitete Haushalte, a. Wohnheime
 in denen mehr als fünf in der Mehrzahl invaliden Menschen während
 mindestens fünf Tagen pro Woche gegen Entgelt Unterkunft, Verpflegung und Betreuung gewährt wird.
-§ 3. 1 Als Werkstätten im Sinne von Art. 3 Abs. 1 lit. a IFEG b. Werkstätten
-gelten
+§ 3. 1 Als Werkstätten im Sinne von Art. 3 Abs. 1 lit. a IFEG gelten b. Werkstätten
 a. Einrichtungen, die intern oder an dezentral ausgelagerten Arbeitsplätzen mehr als fünf in der Mehrzahl invalide Menschen beschäftigen und betreuen, die unter üblichen Bedingungen keine Erwerbstätigkeit ausüben können,
 b. Betriebe, die mit dem Ziel der Integration auch Arbeitsplätze für
 invalide Menschen anbieten.
@@ -44,21 +44,21 @@ invalide Menschen anbieten.
 Schweizerischem Obligationenrecht abgeschlossen. Die Beschäftigten
 arbeiten nach geregelten Arbeitszeiten und werden gemäss ihrer Leistung entlöhnt.
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 1
 
 855.21
 
-Invalideneinrichtungen für erwachsene Personen (IEV) – V
+IEV
 
 c. Tagesstätten
 
 § 4. Als Tagesstätten im Sinne von Art. 3 Abs. 1 lit. c IFEG gelten
 Einrichtungen, die mehr als fünf in der Mehrzahl invalide Menschen
 aufnehmen, die nicht in Werkstätten beschäftigt werden können. Das
-Angebot soll ihnen ermöglichen, soziale Kontakte in der Gemeinschaft zu pflegen und ohne Leistungsdruck an Beschäftigungs- und
-Freizeitprogrammen teilzunehmen.
+Angebot soll ihnen ermöglichen, soziale Kontakte in der Gemeinschaft
+zu pflegen und ohne Leistungsdruck an Beschäftigungs- und Freizeitprogrammen teilzunehmen.
 
 Teile von
 Einrichtungen
@@ -107,7 +107,7 @@ die operative Tätigkeit der Einrichtung überwachen.
 
 2
 
-Invalideneinrichtungen für erwachsene Personen (IEV) – V
+IEV
 
 855.21
 
@@ -121,9 +121,9 @@ C. Planung, Steuerung und Finanzierung
 Vorgaben über die Qualität und Wirtschaftlichkeit der Leistungen und (§ 14 IEG)
 über die Anzahl der zur Verfügung zu stellenden Plätze der Einrichtung.
 § 12. 1 Als genehmigungspflichtige Bauvorhaben und Anschaf- Bauvorhaben
-fungen im Sinne von § 15 Abs. 1 IEG gelten Neubauten, Umbauten, und AnschafErweiterungsbauten, Instandsetzungen und Anschaffungen, deren fungen
+fungen im Sinne von § 15 Abs. 1 IEG gelten Neubauten, Umbauten, und AnschafErweiterungsbauten, Instandsetzungen und Anschaffungen, deren Kos- fungen
 (§ 15 IEG)
-Kosten mindestens Fr. 50 000 betragen. Bei Investitionsprojekten unter a. Genehmigung
+ten mindestens Fr. 50 000 betragen. Bei Investitionsprojekten unter a. Genehmigung
 Fr. 50 000 sind die entsprechenden Richtlinien des Kantonalen Sozialamtes zu beachten.
 2 Bei genehmigungspflichtigen Bauvorhaben erstellt die Baudirektion zuhanden des Kantonalen Sozialamtes ein bauliches Gutachten.
 3 Die Genehmigung wird erteilt, wenn
@@ -136,31 +136,30 @@ und wirtschaftlichen Betriebsführung dienen.
 schaffung werden die anrechenbaren Ausgaben und die Beitragshöhe
 durch das Kantonale Sozialamt festgelegt.
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
 3
 
 855.21
 
-Invalideneinrichtungen für erwachsene Personen (IEV) – V
+IEV
 
 2 Anrechenbar sind Ausgaben für Bauvorhaben und Anschaffungen, die direkt zur Erfüllung der vereinbarten Leistungen notwendig
 sind. Nicht anrechenbar sind
 a. die Kosten für Bauten und Einrichtungen für ausschliesslich berufliche Eingliederungsmassnahmen der Invalidenversicherung,
 b. die Kosten für Flächen, die über das genehmigte Raumprogramm
 hinausgehen,
-c. Mehrauslagen wegen besonders kostspieliger Ausführung oder
-Ausstattung der Bauten,
+c. Mehrauslagen wegen besonders kostspieliger Ausführung oder Ausstattung der Bauten,
 d. die Erwerbskosten für Land, das nicht als Bauplatz samt erforderlichem Umschwung benötigt wird,
 e. die Kosten für andere unnötige, unzweckmässige oder den Verhältnissen nicht angemessene Vorkehrungen.
 3 Nach Abschluss der Bauarbeiten oder Tätigung der Anschaffung
-ist eine von den zuständigen Organen genehmigte Investitionsrechnung einzureichen. Das Kantonale Sozialamt richtet nach deren Überprüfung den Staatsbeitrag aus. Es kann vorgängig Teilzahlungen leisten.
+ist eine von den zuständigen Organen genehmigte Investitionsrechnung
+einzureichen. Das Kantonale Sozialamt richtet nach deren Überprüfung den Staatsbeitrag aus. Es kann vorgängig Teilzahlungen leisten.
 
 c. Ausführung
 
-§ 14. 1 Vor der Projektgenehmigung und Beitragszusicherung
-darf mit den Bauarbeiten nicht begonnen und dürfen keine bindenden
-Kaufverpflichtungen eingegangen werden.
+§ 14. 1 Vor der Projektgenehmigung und Beitragszusicherung darf
+mit den Bauarbeiten nicht begonnen und dürfen keine bindenden Kaufverpflichtungen eingegangen werden.
 2 Während der Projektausführung erforderliche Änderungen sind
 vor Beginn der betreffenden Arbeiten zu genehmigen.
 3 Die Subventionen können gekürzt werden, wenn Auflagen, Vorschriften dieser Verordnung oder Richtlinien des Kantonalen Sozialamtes missachtet werden.
@@ -180,7 +179,7 @@ Anhang und Bericht der Revisionsstelle.
 
 4
 
-Invalideneinrichtungen für erwachsene Personen (IEV) – V
+IEV
 
 855.21
 
@@ -191,6 +190,102 @@ und an den Dienstleistungen ein öffentliches Interesse besteht.
 2 In erster Linie werden Organisationen subventioniert, die Dienstleistungen für erwachsene invalide Menschen anbieten, die aufgrund
 der Schwere ihrer Behinderung andere behindertengerechte Angebote nicht selbstständig nutzen können.
 3 Das Kantonale Sozialamt schliesst mit den Organisationen Leistungsvereinbarungen gemäss § 14 IEG ab.
+
+E. Transport mobilitätsbehinderter Personen6
+§ 16 a.6 1 Die Umsetzung des Anspruchs auf ergänzende indivi- Dachduelle Transportdienstleistungen für mobilitätsbehinderte Personen organisation
+wird der Zürcher Stiftung für Behindertentransporte (ProMobil) übertragen.
+2 Der Zürcher Verkehrsverbund und das Kantonale Sozialamt
+schliessen mit ProMobil eine Leistungsvereinbarung ab. Diese regelt
+insbesondere
+a. das Leistungsangebot von ProMobil,
+b. die Zahl der beitragsberechtigten Fahrten und das Kostendach pro
+Person und Jahr,
+c. die Höhe des Selbstbehalts und den Grenzbetrag pro Fahrt gemäss
+§ 16 d lit. b und c,
+d. den Kostenanteil an ProMobil gemäss § 22 b Abs. 4 IEG.
+§ 16 b.6 Das Kantonale Sozialamt regelt das Verfahren zum Nach- Nachweis der
+Mobilitätsweis der Mobilitätsbehinderung.
+behinderung
+
+§ 16 c.6 1 Die Beurteilung der finanziellen Verhältnisse einer mo- Einkommensbilitätsbehinderten Person richtet sich nach dem steuerbaren Einkom- und Vermögensgrenzen
+men
+– dieser Person, oder
+– des Ehepaares, wenn sie in ungetrennter Ehe lebt, oder
+– der eingetragenen Partner, wenn sie in einer eingetragenen Partnerschaft lebt, oder
+– der Eltern oder des Elternteils, bei dem sie lebt, wenn sie minderjährig ist.
+1. 1. 12 - 75
+
+5
+
+855.21
+
+IEV
+
+2 Dieses steuerbare Einkommen, vermehrt um 1/10 des Fr. 100 000
+übersteigenden entsprechenden steuerbaren Vermögens, bildet das
+massgebliche Einkommen für die Bestimmung der Fahransprüche.
+3 Fahransprüche bestehen unter folgenden Voraussetzungen:
+a. bei mobilitätsbehinderten Personen und bei Elternteilen mit mobilitätsbehinderten Kindern:
+1. vor Erreichen des AHV-Alters: massgebliches Einkommen
+höchstens Fr. 80 000 pro Jahr,
+2. danach: massgebliches Einkommen höchstens Fr. 50 000 pro
+Jahr,
+b. bei Ehepaaren und Personen in einer eingetragenen Partnerschaft,
+bei denen mindestens eine Person mobilitätsbehindert ist oder die
+ein mobilitätsbehindertes Kind haben:
+1. vor Erreichen des AHV-Alters: massgebliches Einkommen
+höchstens Fr. 100 000 pro Jahr,
+2. danach: massgebliches Einkommen höchstens Fr. 59 000 pro
+Jahr.
+4 Für Ehepaare und Personen in einer eingetragenen Partnerschaft
+gilt Abs. 3 lit. b Ziff. 2, sobald beide Personen das AHV-Alter erreicht
+haben.
+5 Personen, die bereits vor Erreichen des AHV-Alters anspruchsberechtigt waren, behalten im AHV-Alter die Anspruchsberechtigung
+gemäss bisherigen Einkommens- und Vermögensgrenzen.
+
+Beteiligung der
+anspruchsberechtigten
+Person an den
+Kosten
+
+§ 16 d.6 Der Anteil an den Kosten der Transportdienstleistung,
+den die anspruchsberechtigte Person selbst tragen muss, setzt sich zusammen aus
+a. einem Grundbetrag in der Höhe eines Einzelbilletts für Erwachsene für 1–2 Zonen, 2. Klasse, des Zürcher Verkehrsverbundes,
+b. einem Selbstbehalt von höchstens 15% der Kosten, soweit diese
+unter dem vereinbarten Grenzbetrag liegen,
+c. den Kosten, soweit sie den Grenzbetrag übersteigen.
+
+Beitragsberechtigte
+Fahrten
+
+§ 16 e.6 Beitragsberechtigt sind Freizeitfahrten von mobilitätsbehinderten Personen, soweit die Transportdienstleistungen unter Beachtung der Voraussetzungen von § 16 f Abs. 1 erbracht werden.
+
+Anschluss bei
+ProMobil
+
+§ 16 f.6 1 Anbieter von Transportdienstleistungen können sich bei
+ProMobil anschliessen, wenn sie
+a. eine Taxikonzession besitzen oder gemeinnützig tätig sind,
+b. Transportdienstleistungen zugunsten von mobilitätsbehinderten
+Personen wirtschaftlich erbringen und
+6
+
+IEV
+
+855.21
+
+c. über die zum Transport von mobilitätsbehinderten Personen erforderlichen Fahrzeuge und das dafür geschulte Personal verfügen.
+2 ProMobil schliesst mit den Anbietern Leistungsvereinbarungen
+ab. Diese regeln das Nähere insbesondere über Inhalt und Umfang
+der Dienstleistungen sowie deren Entschädigung. Sie enthalten zudem
+Bestimmungen über Sicherheit, Tarife, Qualität und administrative
+Abläufe.
+§ 16 g.6 1 Für Organisationen, die Transportdienstleistungen anbie- Weitere
+ten und gemäss § 22 b Abs. 5 IEG um Subventionen ersuchen, gelten Anbieter
+die Voraussetzungen von § 16 f Abs. 1 lit. a–c sinngemäss.
+2 Das Kantonale Sozialamt regelt das Nähere in Leistungsvereinbarungen.
+
+F. Übergangsbestimmung7
 § 17. Hat eine Einrichtung nach bisherigem Recht Betriebsbei- Übergangsträge von Bund und Kanton erhalten, werden diese bei gleichbleiben- bestimmung
 (§ 24 IEG)
 den Leistungen in der bisherigen Höhe bis Ende 2010 ausgerichtet.
@@ -206,8 +301,12 @@ LS 855.2.
 4 SR 831.26.
 5 Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 388; ABl 2010, 1242). In Kraft
 seit 1. Juli 2010.
+6 Eingefügt durch RRB vom 28. September 2011 (OS 66, 870; ABl 2011, 2839).
+In Kraft seit 1. Januar 2012.
+7 Fassung gemäss RRB vom 28. September 2011 (OS 66, 870; ABl 2011, 2839).
+In Kraft seit 1. Januar 2012.
 2
 
-1. 7. 10 - 69
+1. 1. 12 - 75
 
-5
+7
