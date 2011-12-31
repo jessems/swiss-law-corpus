@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/805"
 title: "Ordonnance du DFI du 23 novembre 2005 sur l'étiquetage et la publicité des denrées alimentaires (OEDAl)"
 short: "OEDAl"
 lang: "fr"
-version: "2010-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/805/20101101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-805-20101101-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/805/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-805-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance du DFI
 sur l’étiquetage et la publicité des denrées alimentaires
 (OEDAl)
-du 23 novembre 2005 (Etat le 1er novembre 2010)
+du 23 novembre 2005 (Etat le 1er janvier 2012)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -31,6 +31,7 @@ Art. 1
 
 quant de manière générale aux denrées alimentaires.
 2 Les modalités d’étiquetage et de publicité s’appliquant aux différentes catégories
+
 de denrées alimentaires sont définies dans les ordonnances spécifiques de la législation sur les denrées alimentaires.
 3 Par étiquetage, on entend toutes les inscriptions figurant sur l’emballage, le condi-
 
@@ -170,10 +171,10 @@ Etiquetage et publicité
 817.022.21
 
 3 Si le produit se présente en emballage multiple (emballage permettant de grouper
+
 en une seule unité de vente un certain nombre de présentations unitaires du même
 produit ou de produits différents), on peut renoncer à faire figurer sur l’emballage
 extérieur les indications requises:
-
 a.
 
 si celles-ci figurent sur les emballages unitaires compris dans l’emballage
@@ -207,8 +208,8 @@ Principes
 
 sorte, aux propriétés de la denrée alimentaire ou aux matières premières utilisées
 pour sa fabrication.
-
 2 Par dénomination spécifique, on entend la désignation spécialement prévue pour la
+
 denrée alimentaire considérée ou utilisée dans la définition des différentes denrées
 alimentaires.
 3 En dérogation à l’al. 2, les dispositions suivantes s’appliquent:
@@ -240,9 +241,13 @@ RS 941.281
 Denrées alimentaires et objets usuels
 
 5 Le remplacement de la dénomination spécifique par une marque de fabrique ou de
+
 commerce ou par une dénomination de fantaisie n’est pas admis.
-6 L’utilisation de termes tels que «façon», «type», «genre», conjointement à la
+6 L’utilisation
+
+de termes tels que «façon», «type», «genre», conjointement à la
 dénomination spécifique, est interdite.
+
 7 On peut renoncer à la dénomination spécifique si la nature, le genre, l’espèce, la
 
 sorte et les propriétés de la denrée alimentaire sont clairement identifiables.
@@ -267,8 +272,8 @@ c.
 toute dénomination ou indication analogue protégée par un traité international ratifié par la Suisse.
 
 2 Les dénominations spécifiques suivantes ne peuvent pas être remplacées par des
-appellations ou autres indications protégées:
 
+appellations ou autres indications protégées:
 a.
 
 les dénominations spécifiques de la viande, des préparations de viande et des
@@ -293,7 +298,6 @@ Indications requises et ordre de succession
 
 l’ordre décroissant de leur importance pondérale. La part en masse déterminante se
 mesure au moment de la transformation de la denrée alimentaire.
-
 2 En dérogation à l’al. 1, les dispositions suivantes s’appliquent:
 
 a.
@@ -446,7 +450,6 @@ avec mention de leur nom spécifique ou du numéro E.
 
 sous le nom de la catégorie qui correspond à la fonction principale de l’additif dans
 la denrée alimentaire concernée.
-
 5 Les additifs qui ne peuvent être classés dans aucune catégorie doivent être indi-
 
 qués, sous réserve de l’art. 8, par leur nom spécifique ou par leur numéro E.
@@ -469,11 +472,9 @@ l’espèce végétale dont il provient (p.ex. «amidon de blé, modifié»).
 7 Les succédanés du sucre ajoutés à titre d’édulcorant peuvent aussi être déclarés
 
 sans indication du nom de catégorie «Edulcorants».
-
 7bis L’éthanol (alcool ou alcool éthylique) ajouté aux fins de conservation peut aussi
 
 être déclaré sans indication du nom de catégorie «Agent conservateur».13
-
 8 Les arômes doivent être déclarés, sous réserve de l’art. 8, au moyen du terme
 
 «arôme», d’une dénomination plus précise ou d’une description de l’arôme. Au
@@ -496,15 +497,13 @@ source d’arôme concernée.
 denrées alimentaires qui contiennent de l’aspartame (E 951) ou du sel
 d’aspartame-acésulfame (E 962) doivent porter la mention «contient une source de
 phénylalanine».
-9bis Les denrées alimentaires auxquelles sont ajoutés des édulcorants doivent porter,
 
+9bis Les denrées alimentaires auxquelles sont ajoutés des édulcorants doivent porter,
 à proximité de la dénomination spécifique, la mention «avec édulcorant(s)». Les
 produits auxquels sont ajoutés, outre des édulcorants, des sucres doivent porter une
 mention telle que «avec sucre(s) et édulcorant(s)».14
 9ter Outre les indications requises à l’art. 2, la mention «X g ou ml contiennent 10 g
-
 de glucides (y compris les polyols)» peut figurer sur l’étiquette.15
-
 10 Les denrées alimentaires dont la teneur en succédanés du sucre est supérieure à
 100 g par kilogramme ou par litre doivent porter la mention «peut avoir des effets
 laxatifs en cas de consommation excessive».
@@ -526,9 +525,7 @@ Introduit par le ch. I de l’O du DFI du 7 mars 2008 (RO 2008 1029).
 Denrées alimentaires et objets usuels
 
 11 Les denrées alimentaires dont la durée de conservation a été prolongée grâce à
-
 l’emploi de gaz d’emballage doivent porter la mention «conditionné sous atmosphère protectrice».
-
 12 Le recours à des noms de marque ou de fantaisie n’est pas admis.
 
 Art. 7
@@ -542,19 +539,17 @@ ingrédients sucre, beurre de cacao, cacao en pâte, etc.) et qu’il est défin
 ordonnance, il peut être déclaré sous sa dénomination spécifique (p. ex. chocolat), à
 condition que sa composition figure immédiatement après ladite dénomination.
 Seuls doivent être déclarés les additifs qui remplissent encore une fonction technologique dans le produit fini. L’art. 8 est réservé.
-
 2 Si la teneur de l’ingrédient composé est inférieure à 5 % masse du produit fini,
 
 seuls doivent être déclarés les additifs qui remplissent encore une fonction technologique dans le produit fini. L’art. 8 est réservé.
-
 3 Si un ingrédient entre aussi bien dans la composition de la denrée alimentaire que
 
 dans celle d’un ingrédient composé figurant sous sa dénomination spécifique dans la
 liste des ingrédients, il suffit de le déclarer une seule fois dans la liste des ingrédients. Il faut toutefois ajouter à proximité immédiate de la liste des ingrédients que
 ledit ingrédient entre aussi bien dans la composition de la denrée alimentaire que
 dans celle de l’ingrédient composé.
-
 4 Si une denrée alimentaire autorisée (art. 5, al. 1, ODAlOUs) est ajoutée à titre
+
 d’ingrédient à une denrée alimentaire composée (art. 4, al. 3, ODAlOUs), il y a lieu
 d’indiquer le numéro d’autorisation (art. 6, al. 3, ODAlOUs) dans la liste des ingrédients, entre parenthèses, immédiatement après l’ingrédient concerné.
 
@@ -588,6 +583,7 @@ et des cultures de microorganismes nécessaires à la fabrication ou que le sel
 nécessaire à la fabrication de fromages autres que frais ou fondus.16
 
 2 L’al. 1 s’applique par analogie aux auxiliaires technologiques, aux supports, aux
+
 solvants porteurs, aux antioxydants et aux agents conservateurs admis dans les
 arômes ainsi qu’aux additifs transférés (p. ex. «colorant E 129 (avec amidon de
 froment)».
@@ -615,9 +611,11 @@ d’arachide entièrement raffinée: dépasse ou puisse dépasser 10 g d’huile
 d’arachide par kilogramme ou par litre de la denrée alimentaire prête à
 consommer.
 4 La personne responsable doit pouvoir démontrer que toutes les mesures requises
+
 dans le cadre des bonnes pratiques de fabrication ont été prises pour éviter ou pour
 réduire autant que possible les mélanges involontaires au sens de l’al. 3.
 5 La déclaration des mélanges visés à l’al. 3 et dont la teneur est inférieure aux
+
 valeurs limites fixées à cet alinéa est facultative.
 6 Les déclarations fondées sur l’al. 3 (p. ex. «peut contenir de l’arachide») doivent
 
@@ -722,7 +720,6 @@ Déclaration quantitative des ingrédients
 1 La quantité d’un ingrédient doit être indiquée en pour-cent masse. Ce pourcentage
 
 est déterminé au moment de la préparation.
-
 2 En dérogation à l’al. 1, les dispositions suivantes s’appliquent:
 
 a.
@@ -763,7 +760,6 @@ Définitions
 1 La date de durée de conservation minimale est la date jusqu’à laquelle une denrée
 
 alimentaire garde ses qualités spécifiques dans des conditions de conservation appropriées.
-
 2 La date limite de consommation est la date avant laquelle une denrée alimentaire
 
 doit être consommée. Après cette date, la denrée alimentaire ne doit plus être remise
@@ -959,22 +955,17 @@ f.
 les denrées alimentaires obtenues exclusivement à partir de produits visés
 aux let. a à e.
 
-3 Est considérée comme ayant fait l’objet d’une manipulation ou d’une transforma-
-
-tion suffisante en Suisse toute denrée alimentaire qui y a obtenu ses propriétés
+3 Est considérée comme ayant fait l’objet d’une manipulation ou d’une transformation suffisante en Suisse toute denrée alimentaire qui y a obtenu ses propriétés
 caractéristiques ou une nouvelle dénomination spécifique.
-
 4 Les al. 1 à 3 sont applicables par analogie à l’indication d’autres pays de produc-
 
 tion.
-
 5 Si une denrée alimentaire ne peut pas être attribuée à un pays de production donné
 
 ou que le pays de provenance des matières premières ou des ingrédients ne peut pas
 être déterminé avec précision, il y a lieu d’indiquer la plus petite zone géographique
 d’où proviennent la denrée alimentaire, les matières premières ou les ingrédients
 (p. ex. «laitue à couper provenant de l’Union européenne», «poisson de la mer Baltique»).
-
 6 On peut renoncer à l’indication du pays de production si celui-ci est identifiable
 
 par la dénomination spécifique ou par l’adresse visée à l’art. 2, al. 1, let. f.
@@ -1017,7 +1008,6 @@ fait, sont devenus le nom générique d’un produit.
 3 S’il existe une obligation d’étiqueter en vertu de l’al. 1, mais qu’aucun pays de
 
 production précis ne peut être attribué à la matière première (p. ex. origines différentes selon les fluctuations saisonnières ou matière première provenant de plusieurs
-
 14
 
 Etiquetage et publicité
@@ -1107,7 +1097,6 @@ Principe et exceptions
 1 Les denrées alimentaires doivent porter une indication permettant d’identifier le lot
 
 auquel elles appartiennent.
-
 2 L’indication du lot n’est pas requise:
 
 a.
@@ -1170,6 +1159,7 @@ Etiquetage et publicité
 4.
 5.
 6.
+
 b.
 
 les fibres alimentaires,
@@ -1310,7 +1300,6 @@ du calcul effectué à partir de données généralement établies et reconnues.
 
 dans la denrée alimentaire. Des facteurs tels que les variations saisonnières peuvent
 être pris en considération.
-
 6 Les quantités mentionnées doivent se rapporter à la denrée alimentaire au moment
 
 de sa remise ou, si le mode de préparation est décrit avec suffisamment de détails, à
@@ -1371,7 +1360,6 @@ Denrées alimentaires et objets usuels
 
 polyols, cholestérol, acides gras monoinsaturés ou polyinsaturés figure sur l’emballage, le conditionnement ou l’étiquette d’une denrée alimentaire ou dans la publicité
 qui s’y rapporte, il y a lieu d’en mentionner la teneur dans l’étiquetage nutritionnel.34
-
 3 Lorsque la mention de la teneur en acides gras monoinsaturés ou polyinsaturés, ou
 
 en cholestérol figure sur l’emballage, le conditionnement ou l’étiquette d’une denrée
@@ -1392,7 +1380,6 @@ Unités de poids, indication des quantités
 2 Pour la déclaration de la teneur en nutriments ou leurs composants, on utilisera les
 
 unités suivantes:
-
 protéines
 glucides
 lipides (à l’exception du cholestérol)
@@ -1474,6 +1461,7 @@ c.39 du fait qu’elle ne contient pas de nutriments spécifiques ou d’autres 
 allégations nutritionnelles ne sont autorisées que si elles sont prévues à
 l’annexe 7 et qu’elles remplissent les exigences mentionnées dans la présente section. Les allégations nutritionnelles qui ne figurent pas à l’annexe 7 nécessitent une
 autorisation de l’OFSP.
+
 35
 36
 37
@@ -1501,7 +1489,6 @@ Autorisation d’autres allégations nutritionnelles
 1 L’OFSP autorise une allégation nutritionnelle qui ne figure pas à l’annexe 7, lors-
 
 que:
-
 a.
 
 des preuves scientifiques généralement admises établissent que le produit en
@@ -1524,9 +1511,7 @@ Allégations nutritionnelles: dispositions particulières
 
 réduction de la teneur en alcool ou de la valeur énergétique (contenu énergétique)
 sont autorisées pour les boissons titrant plus de 1,2 % d’alcool en volume.
-
 2 Les allégations comparatives ne sont admises qu’entre les denrées alimentaires de
-
 la même catégorie, en prenant en considération un éventail de denrées de cette
 catégorie. Il faut donc indiquer la différence de teneur en nutriments ou de valeur
 énergétique. La comparaison se rapporte à la même quantité de denrée alimentaire.
@@ -1545,7 +1530,6 @@ sentation, y compris des éléments graphiques ou des symboles quelle qu’en so
 forme, qui affirment, suggèrent ou impliquent l’existence d’une relation entre, d’une
 part, une catégorie de denrées alimentaires, une denrée alimentaire ou l’un de ses
 composants et, d’autre part, la santé.
-
 2 Les allégations de santé ne sont autorisées que si elles sont prévues à l’annexe 8 et
 
 qu’elles remplissent les exigences de la présente section. Les allégations de santé qui
@@ -1618,10 +1602,9 @@ que la modification de l’un de ces facteurs peut avoir ou non un effet bénéf
 allégations faisant référence à des effets bénéfiques non spécifiques d’un
 nutriment ou d’une denrée alimentaire sur l’état de santé général ou le bien-être ne
 sont autorisées que si elles sont accompagnées d’une allégation de santé conformément à l’annexe 8.
+
 3 Les allégations de santé pour les boissons titrant plus de 1,2 % en volume d’alcool
-
 sont interdites.
-
 4 Les allégations de santé ne doivent pas:
 
 a.
@@ -1712,8 +1695,8 @@ le nutriment ou l’autre substance est présent sous une forme disponible pour
 l’organisme.
 
 3 Les allégations nutritionnelles et de santé relatives à l’absence ou à la teneur
-réduite d’un nutriment ou d’une autre substance ne sont autorisées que si:
 
+réduite d’un nutriment ou d’une autre substance ne sont autorisées que si:
 a.
 
 il est prouvé que l’absence ou la teneur réduite dans une denrée alimentaire
@@ -1729,7 +1712,6 @@ s’y trouve en quantité réduite.
 
 tionnel conformément aux art. 22 à 29 est obligatoire. Pour les indications de santé,
 il y lieu de mentionner les indications visées à l’art. 25, al. 1, let. b.
-
 5 Si une substance qui fait l’objet d’une allégation nutritionnelle ou de santé n’est
 
 pas mentionnée sur l’étiquetage nutritionnel, la quantité respective doit en outre être
@@ -1755,19 +1737,19 @@ Art. 30
 
 Principe et exceptions
 
-1 Il y
+1 Il y a lieu d’apposer une marque d’identification sur les denrées alimentaires
 
-a lieu d’apposer une marque d’identification sur les denrées alimentaires
 d’origine animale qui proviennent d’un établissement soumis à autorisation en vertu
 de l’art. 13 ODAlOUs40 et qui ne portent pas de marque de salubrité (art. 8 de l’O du
 DFE du 23 nov. 2005 sur l’hygiène lors de l’abattage d’animaux41).42
 1bis Aucune marque d’identification ne doit figurer sur les emballages d’œufs si le
-
 code d’un centre d’emballage conformément à l’annexe XIV, partie A, ch. III, du
 règlement (CE) no 1234/200743 y est apposé. 44
 2 Une marque de salubrité ne peut être retirée de la viande que si elle est découpée,
+
 transformée ou travaillée d’une autre manière.
 3 La marque d’identification ne doit être apposée que si la denrée alimentaire a été
+
 produite conformément aux dispositions déterminantes de la législation sur les
 denrées alimentaires.
 3bis La marque d’identification peut, selon la présentation des différents produits
@@ -1793,8 +1775,7 @@ RS 817.190.1
 Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le
 1er nov. 2010 (RO 2010 4649).
 Règlement (CE) no 1234/2007 du Conseil du 22 oct. 2007 portant organisation commune
-des marchés dans le secteur agricole et dispositions spécifiques en ce qui concerne
-certains produits de ce secteur (règlement «OCM unique»), JO L 299 du 16.11.2007, p. 1;
+des marchés dans le secteur agricole et dispositions spécifiques en ce qui concerne certains produits de ce secteur (règlement «OCM unique»), JO L 299 du 16.11.2007, p. 1;
 modifié en dernier lieu par le règlement (CE) no 491/2009, JO L 154 du 17.6.2009, p. 1.
 Introduit par le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
 (RO 2010 4649).
@@ -1814,7 +1795,6 @@ Denrées alimentaires et objets usuels
 
 granulés ou de poudre transportés en vrac et des produits de la pêche transportés en
 vrac, il n’est pas nécessaire de procéder à un marquage d’identification si les documents de livraison comportent les informations constitutives de la marque d’identification.
-
 5 Dans le cas des matières premières servant à la fabrication de gélatine ou de colla-
 
 gène, un document indiquant l’établissement d’origine et contenant les informations
@@ -1843,6 +1823,7 @@ Dispositions particulières
 
 marque d’identification doit être apposée avant que le produit ne quitte
 l’établissement de production. 47
+
 2 Elle doit être de forme ovale, bien lisible, indélébile et facile à déchiffrer. Elle doit
 
 être apposée de manière bien visible.48
@@ -1853,10 +1834,7 @@ d’identification doit être apposée sur une étiquette fixée ou imprimée su
 l’emballage de telle sorte qu’elle soit détruite à l’ouverture. Cette mesure n’est pas
 nécessaire si l’ouverture a pour effet de détruire l’emballage. Lorsque le conditionnement apporte la même protection que l’emballage, la marque d’identification peut
 être apposée sur le conditionnement. 49
-
-3bis Lorsque les produits d’origine animale sont placés dans des conteneurs de trans-
-
-port ou dans de grands emballages et destinés à un traitement, une transformation,
+3bis Lorsque les produits d’origine animale sont placés dans des conteneurs de transport ou dans de grands emballages et destinés à un traitement, une transformation,
 un conditionnement ou un emballage ultérieurs dans un autre établissement, la
 marque d’identification peut être apposée sur la surface externe du conteneur ou de
 l’emballage. 50
@@ -1917,10 +1895,10 @@ d.
 animale.
 
 2 Une denrée alimentaire ou un ingrédient obtenu à partir d’ingrédients qui ont été
+
 fabriqués en employant des auxiliaires technologiques d’origine animale peuvent
 porter l’indication visée à l’al. 1 s’ils sont séparés des composants protéiniques
 d’origine animale des auxiliaires technologiques et nettoyés.55
-
 Art. 3456
 Art. 35
 
@@ -1989,6 +1967,7 @@ d’origine animale59, ainsi que pour les préparations et les produits fabriqu�
 à partir d’une telle viande; les art. 15 et 16 sont applicables.
 
 3 Les indications visées à l’al. 2 sont affichées sous une forme appropriée. Dans les
+
 restaurants, les hôpitaux, les cantines et l’établissement similaire, elles peuvent
 notamment figurer sur la carte des menus ou sur un écriteau.
 4 Le lot est indiqué sur le récipient ou sur les documents de livraison correspondants.
@@ -2169,7 +2148,9 @@ Chapitre 5
 Modification des annexes
 
 Art. 41
-1 L’Office fédéral de la santé publique adapte régulièrement les annexes de la présente ordonnance selon l’évolution des connaissances scientifiques et techniques et
+1 L’Office fédéral de la santé publique adapte régulièrement les annexes de la pré-
+
+sente ordonnance selon l’évolution des connaissances scientifiques et techniques et
 des législations des principaux partenaires commerciaux de la Suisse.
 2 Lors de l’adaptation des annexes 7 et 8, il tient compte du registre communautaire
 
@@ -2244,25 +2225,24 @@ stocks.
 
 Dispositions transitoires de la modification du 7 mars 200868
 1 Les denrées alimentaires visées à l’art. 6, al. 9bis, peuvent être déclarées et prônées
-
 selon l’ancien droit jusqu’au 31 mars 2010. Elles peuvent être remises au consommateur jusqu’à épuisement des stocks.
-
 2 Les denrées alimentaires qui ne correspondent pas aux art. 29c à 29i peuvent être
 
 déclarées et prônées selon l’ancien droit jusqu’au 31 mars 2010. Elles peuvent être
 remises au consommateur jusqu’à épuisement des stocks.
-
 2bis La durée d’application de l’al. 2 est prolongée jusqu’au 31 décembre 2011.69
+2ter La durée d’application de l’al. 2 est prolongée jusqu’au 31 décembre 2012.70
 3 Les produits possédant déjà, avant le 1er janvier 2005, des marques de fabrique ou
+
 des noms commerciaux qui ne correspondent pas aux modifications du 7 mars 2008
 de la présente ordonnance peuvent encore être remis au consommateur selon
-l’ancien droit jusqu’au 19 janvier 2022.70
+l’ancien droit jusqu’au 19 janvier 2022.71
 4 Pour la remise des denrées alimentaires de l’annexe 1 concernées par les modifi-
 
 cations du 7 mars 2008 de la présente ordonnance, un délai transitoire s’applique
 jusqu’au 31 mars 2009.
 
-Disposition transitoire de la modification du 11 mai 200971
+Disposition transitoire de la modification du 11 mai 200972
 Les denrées alimentaires non conformes à l’art. 8, al. 1bis, 3, let. d, et 8, ainsi qu’à
 l’annexe 1 de la présente ordonnance, dans la version de la modification du 11 mai
 2009, peuvent être importées, fabriquées et étiquetées selon l’ancien droit jusqu’au
@@ -2277,6 +2257,7 @@ des stocks.
 
 70
 71
+72
 
 32
 
@@ -2285,6 +2266,8 @@ RO 2008 1029
 Introduit par le ch. II de l’O du DFI du 17 mars 2010 (RO 2010 975). Nouvelle teneur
 selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur depuis le 1er nov. 2010
 (RO 2010 4649).
+Introduit par le ch. I de l’O du DFI du 6 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6255).
 RO 2010 1475
 RO 2009 2025. Nouvelle teneur selon le ch. I de l’O du DFI du 13 oct. 2010, en vigueur
 depuis le 1er nov. 2010 (RO 2010 4649).
@@ -2293,13 +2276,13 @@ Etiquetage et publicité
 
 817.022.21
 
-Disposition transitoire de la modification du 13 octobre 201072
+Disposition transitoire de la modification du 13 octobre 201073
 Les denrées alimentaires non conformes à la présente ordonnance, dans la version de
 la modification du 13 octobre 2010, peuvent être importées, fabriquées et étiquetées
 selon l’ancien droit jusqu’au 31 octobre 2011 (un an après l’entrée en vigueur). Elles
 peuvent être remises au consommateur jusqu’à épuisement des stocks.
 
-72
+73
 
 RO 2010 4649
 
@@ -2309,7 +2292,7 @@ RO 2010 4649
 
 Denrées alimentaires et objets usuels
 
-Annexe 173
+Annexe 174
 (art. 8, al. 1 et 8)
 
 Ingrédients allergènes et autres ingrédients susceptibles
@@ -2317,9 +2300,6 @@ de provoquer des réactions indésirables
 Les ingrédients ci-après et les produits dont ils sont dérivés peuvent provoquer des
 allergies ou d’autres réactions indésirables et doivent donc toujours être indiqués
 dans l’étiquetage; l’art. 8, al. 7, est réservé:
-
-a
-
 1.
 
 céréales contenant du gluten (à savoir blé, seigle, orge, avoine, épeautre;
@@ -2361,29 +2341,28 @@ de soja,
 d. de l’ester de stanol produit à partir de stérols dérivés d’huiles végétales
 de soja;
 
+a
+
 Et les produits dérivés, dans la mesure où la transformation qu’ils ont subie n’est pas
 susceptible d’élever le niveau d’allergénicité évalué par l’Autorité européenne de sécurité
 alimentaire (EFSA) pour le produit de base dont ils sont dérivés.
 
-7.
-73
-
-34
-
-lait et produits à base de lait (y compris le lactose), à l’exception:
+74
 
 Nouvelle teneur selon le ch. II de l’O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 2025). Voir aussi la disp. trans. de cette modification ci-devant.
 
-Etiquetage et publicité
+34
 
-a.
-b.
+Etiquetage et publicité
 
 817.022.21
 
-du lactosérum utilisé pour la fabrication de distillats ou d’alcool éthylique d’origine agricole pour les boissons spiritueuses et d’autres boissons alcooliques,
-du lactitol;
+7.
+
+lait et produits à base de lait (y compris le lactose), à l’exception:
+a. du lactosérum utilisé pour la fabrication de distillats ou d’alcool éthylique d’origine agricole pour les boissons spiritueuses et d’autres boissons alcooliques,
+b. du lactitol;
 
 8.
 
@@ -2411,7 +2390,7 @@ céleri et produits à base de céleri;
 
 Denrées alimentaires et objets usuels
 
-Annexe 274
+Annexe 275
 
 (art. 6, al. 2)
 
@@ -2473,7 +2452,7 @@ de la denrée alimentaire
 
 «épice(s)» ou «mélange d’épices»
 
-74
+75
 
 36
 
@@ -2561,7 +2540,7 @@ de légumes»
 
 Denrées alimentaires et objets usuels
 
-Annexe 375
+Annexe 376
 (art. 5, al. 2, let. i, ch. 3, art. 6, al. 3, let. a, et al. 8, let. a et b, et art. 38, let. a)
 
 Catégories d’additifs
@@ -2630,7 +2609,7 @@ certaine consistance par la formation d’un gel.
 «Agent d’enrobage» (y compris agents de glisse): substance qui, appliquée à
 la surface d’une denrée alimentaire, lui confère un aspect brillant ou constitue une couche protectrice.
 
-75
+76
 
 38
 
@@ -2748,7 +2727,7 @@ substances végétales, le cacao, le café, le miel et les fruits;
 Etiquetage et publicité
 
 817.022.21
-Annexe 476
+Annexe 477
 
 (art. 28)
 
@@ -2794,7 +2773,7 @@ erythrite
 
 0 kJ/g ou 0 kcal/g
 
-76
+77
 
 Nouvelle teneur selon le ch. II de l’O du DFI du 11 mai 2009 (RO 2009 2025). Mise à
 jour selon selon le ch. II al. 1 de l’O du DFI du 13 oct. 2010, en vigueur depuis le
@@ -2813,33 +2792,33 @@ Document d’accompagnement des matières premières
 destinées à la production de gélatine (modèle)
 I. Identification de la matière première
 Type de produit:
-......................................................................................................................................
+.......................................................................................................................................
 Date de fabrication:
-......................................................................................................................................
+.......................................................................................................................................
 Type d’emballage:
-......................................................................................................................................
+.......................................................................................................................................
 Nombre d’emballages:
-......................................................................................................................................
+.......................................................................................................................................
 Délai de conservation garanti:
-......................................................................................................................................
+.......................................................................................................................................
 Poids net (kg):
-......................................................................................................................................
+.......................................................................................................................................
 
 II. Origine de la matière première
 Adresse et numéro d’enregistrement de l’établissement de production autorisé:
-......................................................................................................................................
+.......................................................................................................................................
 
 III. Destination de la matière première
 La matière première est expédiée de (lieu de chargement):
-......................................................................................................................................
+.......................................................................................................................................
 à (pays et lieu de destination):
-......................................................................................................................................
+.......................................................................................................................................
 par le moyen de transport suivant:
-......................................................................................................................................
+.......................................................................................................................................
 Nom et adresse de l’expéditeur:
-......................................................................................................................................
+.......................................................................................................................................
 Nom et adresse du destinataire:
-......................................................................................................................................
+.......................................................................................................................................
 
 42
 
@@ -2847,7 +2826,7 @@ Nom et adresse du destinataire:
 
 Etiquetage et publicité
 
-Annexe 677
+Annexe 678
 (art. 35a)
 
 Déclaration des denrées alimentaires contenant de la réglisse ou
@@ -2855,6 +2834,10 @@ des extraits de réglisse
 Denrée alimentaire
 
 Teneur en acide glycyrrhizinique a
+
+Déclaration
+
+«contient de la réglisse»
 
 denrées
 alimentaires
@@ -2871,10 +2854,6 @@ boissons
 alcooliques
 
 ≥ 10 mg/l < 300 mg/l
-
-Déclaration
-
-«contient de la réglisse»
 
 denrées
 alimentaires
@@ -2917,7 +2896,7 @@ a
 La teneur en acide glycyrrhizinique (composant naturel de la réglisse) s’applique aux
 produits prêts à consommer ou reconstitués conformément aux instructions des fabricants
 
-77
+78
 
 Introduite par le ch. II al. 2 de l’O du DFI du 15 nov. 2006, en vigueur depuis le
 1er janv. 2007 (RO 2006 4981).
@@ -2928,7 +2907,7 @@ Introduite par le ch. II al. 2 de l’O du DFI du 15 nov. 2006, en vigueur depui
 
 Denrées alimentaires et objets usuels
 
-Annexe 778
+Annexe 779
 (art. 29c, al. 2 et 29d, al. 1)
 
 Allégations nutritionnelles et conditions d’utilisation
@@ -2956,7 +2935,6 @@ Sans apport énergétique
 
 ou toute autre allégation susceptible d’avoir le même sens pour le consommateur ne
 peut être faite que si le produit contient au maximum 4 kcal (17 kJ)/100 ml.
-
 2 Dans le cas des édulcorants de table, la limite de 0,4 kcal (1,7 kJ)/portion, ayant
 
 des propriétés édulcorantes équivalentes à 6 g de saccharose (approximativement
@@ -2965,7 +2943,7 @@ Faible teneur en matières grasses
 Une allégation selon laquelle une denrée alimentaire a une faible teneur en matières
 grasses, ou toute autre allégation susceptible d’avoir le même sens pour le consommateur, ne peut être faite que si le produit ne contient:
 
-78
+79
 
 44
 
@@ -3041,7 +3019,6 @@ b.
 
 dans les deux cas, plus de 10 % de la valeur énergétique.
 Faible teneur en acides gras trans
-
 1 Une allégation selon laquelle une denrée alimentaire a une faible teneur en acides
 
 gras trans, ou toute autre allégation susceptible d’avoir le même sens pour le
@@ -3059,7 +3036,6 @@ b.
 
 dans les deux cas, plus de 10 % de la valeur énergétique.
 Sans acides gras saturés
-
 Une allégation selon laquelle une denrée alimentaire ne contient pas d’acides gras
 saturés, ou toute autre allégation susceptible d’avoir le même sens pour le consommateur, ne peut être faite que si la somme des acides gras saturés et des acides gras
 trans n’excède pas 0,1 g de graisses saturées par 100 g ou par 100 ml.
@@ -3105,7 +3081,6 @@ peut être faite que si le produit ne contient pas plus de 0,5 g de sucres (mono
 
 si la propriété correspondante est prouvée par une expertise médico-dentaire.
 Sans sucres ajoutés
-
 1 Une allégation selon laquelle il n’a pas été ajouté de sucres (monosaccharide et
 
 disaccharide) à une denrée alimentaire, ou toute autre allégation susceptible d’avoir
@@ -3118,20 +3093,20 @@ denrée alimentaire, l’indication suivante doit également figurer sur l’ét
 «contient des sucres naturellement présents».
 Pauvre en sodium ou en sel de cuisine
 1 Une allégation selon laquelle une denrée alimentaire est pauvre en sodium ou en
+
 sel de cuisine, ou toute autre allégation susceptible d’avoir le même sens pour le
 consommateur, ne peut être faite que si le produit ne contient pas plus de 0,12 g de
 sodium ou de l’équivalent en sel de cuisine par 100 g ou par 100 ml.
 2 Les condiments en poudre, les condiments et la moutarde sont réputés pauvres en
+
 sodium ou en sel de cuisine lorsque leur teneur en sodium ou la teneur équivalente
 en sel n’excède pas 0,36 g par 100 g.
-
 Très pauvre en sodium/très pauvre en sel de cuisine
 1 Une allégation selon laquelle une denrée alimentaire est très pauvre en sodium ou
 
 très pauvre en sel de cuisine, ou toute autre allégation susceptible d’avoir le même
 sens pour le consommateur, ne peut être faite que si le produit ne contient pas plus
 de 0,04 g de sodium ou de l’équivalent en sel de cuisine par 100 g ou par 100 ml.
-
 2 Cette allégation ne peut être faite pour l’eau minérale ou l’eau potable.
 
 47
@@ -3214,24 +3189,24 @@ Teneur réduite d’un nutriment
 ou toute autre allégation susceptible d’avoir le même sens pour le consommateur, ne
 peut être faite que si la réduction de cette teneur est d’au moins 30 % par rapport à
 un produit similaire.
-2 Pour les micronutriments, une différence de 10 % des rations journalières recommandées à l’annexe 1 de l’ordonnance du DFI du 23 novembre 2005 sur l’addition
-de substances essentielles ou physiologiquement utiles aux denrées alimentaires79
+2 Pour les micronutriments, une différence de 10 % des rations journalières recom-
+
+mandées à l’annexe 1 de l’ordonnance du DFI du 23 novembre 2005 sur l’addition
+de substances essentielles ou physiologiquement utiles aux denrées alimentaires80
 est admise.
 3 Pour le sodium ou la teneur correspondante en sel, une différence de 25 % est
 
 admise.
-
 Allégé/Light
 1 Une allégation selon laquelle un produit est «allégé», ou toute autre allégation
 
 susceptible d’avoir le même sens pour le consommateur, doit remplir les mêmes
 conditions que celles applicables aux termes «réduit en».
-
 2 L’allégation doit en outre être accompagnée d’une indication des caractéristiques
 
 entraînant l’allégement de la denrée alimentaire.
 
-79
+80
 
 RS 817.022.32
 
@@ -3251,7 +3226,7 @@ présente annexe pour l’utilisation d’une allégation nutritionnelle, le ter
 
 Etiquetage et publicité
 
-Annexe 880
+Annexe 881
 (art. 29f, al. 2, 29g, al. 1, et 29h, al. 2)
 
 Allégations de santé admises pour les vitamines,
@@ -3264,7 +3239,7 @@ Allégations admises, si la ration journalière contient au moins
 30 % de l’apport journalier recommandé pour les adultes
 (annexes 1 et 3 de l’O du DFI du 23 nov. 2005 sur l’addition de
 substances essentielles ou physiologiquement utiles aux denrées
-alimentaires81)
+alimentaires82)
 
 Vitamine A
 
@@ -3318,8 +3293,8 @@ allégations que pour les vitamines du groupe B.
 Acide folique/folacine Est nécessaire à l’hématopoïèse (formation du sang). Est
 nécessaire au développement du tube neural chez le fœtus.
 
-80
 81
+82
 
 Nouvelle teneur selon le ch. II de l’O du DFI du 11 mai 2009, en vigueur depuis le
 25 mai 2009 (RO 2009 2025).
@@ -3497,12 +3472,12 @@ doit satisfaire aux exigences du Codex Alimentarius.
 L’EPA et le DHA s’intègrent dans les membranes cellulaires
 Acides gras
 Acides eicosapentaé- et sont nécessaires à la structure et au fonctionnement de ces
-nique (EPA) +
 dernières. L’EPA et le DHA ont une influence sur la
-Acide Docorégulation des lipides sanguins. L’EPA et le DHA
-sahéxaénoïque (DHA) contribuent, avec une alimentation équilibrée, au maintien
-(n-3)
+nique (EPA) +
+régulation des lipides sanguins. L’EPA et le DHA
+Acide Docosahéxaénoïque (DHA) contribuent, avec une alimentation équilibrée, au maintien
 d’une bonne santé. Le DHA est un composant essentiel des
+(n-3)
 cellules rétiniennes et des membranes neuronales du cerveau,
 et se révèle donc indispensable à leur développement et à
 leur fonctionnement.
