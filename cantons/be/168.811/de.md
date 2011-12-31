@@ -3,213 +3,193 @@ jurisdiction: "BE"
 number: "168.811"
 title: "Verordnung über die Bemessung des Parteikostenersatzes"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/130434/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/253419/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23182"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-168.811
-17. Mai 2006
+Verordnung über die Bemessung des Parteikostenersatzes (Parteikostenverordnung, PKV)
 
-Verordnung
-über die Bemessung des Parteikostenersatzes
-(Parteikostenverordnung, PKV)
+vom 17.05.2006 (Stand 01.01.2012)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 41 des Kantonalen Anwaltsgesetzes vom 28. März 2006 (KAG [BSG 168.11]),
+
+gestützt auf Artikel 41 des Kantonalen Anwaltsgesetzes vom 28. März 2006 (KAG[^1]),
+
 auf Antrag der Justiz-, Gemeinde- und Kirchendirektion,
+
 beschliesst:
-1. Allgemeine Bestimmungen
-Art. 1
-Gegenstand
-Diese Verordnung regelt die Bemessung des Parteikostenersatzes durch die Gerichte und
-Verwaltungsjustizbehörden.
-Art. 2
-Parteikostenersatz
-Der Parteikostenersatz besteht aus dem Honorar und den notwendigen Auslagen.
-Art. 3 [Fassung vom 27. 10. 2010]
-Ermittlung des Streitwerts
-Der Streitwert wird nach den Regeln der Artikel 91 bis 94 der Schweizerischen Zivilprozessordnung vom
-19. Dezember 2008 (ZPO [SR 272; BBl 2009 21] ) ermittelt.
-Art. 4
-Anpassung an die Teuerung
-Der Regierungsrat passt die Honorartarife auf Vorschlag des Bernischen Anwaltsverbandes periodisch
-der Teuerung an.
-2. Tarif in Zivilrechtssachen
-Art. 5
-Erstinstanzliche Verfahren [Fassung vom 27. 10. 2010]
-1 Ist der Streitwert bestimmbar, wird das Honorar in erstinstanzlichen Verfahren [Fassung vom 27. 10.
 
-2010] wie folgt bemessen:
+# 1 Allgemeine Bestimmungen
 
-Streitwert in Franken
+###### Art. 1 Gegenstand
 
-Honorar in Franken
+<sup>1</sup> Diese Verordnung regelt die Bemessung des Parteikostenersatzes durch die Gerichte und Verwaltungsjustizbehörden.
 
-unter 8 000
+###### Art. 2 Parteikostenersatz
 
-100 – 3 000
+<sup>1</sup> Der Parteikostenersatz besteht aus dem Honorar und den notwendigen Auslagen.
 
-von 8 000 bis 20 000
+###### Art. 3 \* Ermittlung des Streitwerts
 
-1 500 – 7 900
+<sup>1</sup> Der Streitwert wird nach den Regeln der Artikel 91 bis 94 der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (ZPO[^2]) ermittelt.
 
-über 20 000 bis 50 000
+###### Art. 4 Anpassung an die Teuerung
 
-3 200 – 15 700
+<sup>1</sup> Der Regierungsrat passt die Honorartarife auf Vorschlag des Bernischen Anwaltsverbandes periodisch der Teuerung an.
 
-über 50 000 bis 100 000
+# 2 Tarif in Zivilrechtssachen
 
-3 900 – 23 700
+###### Art. 5 Erstinstanzliche Verfahren \*
 
-über 100 000 bis 300 000
+<sup>1</sup> Ist der Streitwert bestimmbar, wird das Honorar in erstinstanzlichen Verfahren wie folgt bemessen: \*
 
-7 900 – 35 400
+| Streitwert in Franken | Honorar in Franken |
+|---|---|
+| unter 8 000 | 100 – 3 000 |
+| von 8 000 bis 20 000 | 1 500 – 7 900 |
+| über 20 000 bis 50 000 | 3 200 – 15 700 |
+| über 50 000 bis 100 000 | 3 900 – 23 700 |
+| über 100 000 bis 300 000 | 7 900 – 35 400 |
+| über 300 000 bis 600 000 | 11 800 – 49 200 |
+| über 600 000 bis 1 Million | 19 700 – 59 000 |
+| über 1 Million bis 2 Millionen | 38 500 – 78 700 |
+| über 2 Millionen | bis zu 3,8%. |
 
-über 300 000 bis 600 000
+<sup>2</sup> Kann der Streitwert zahlenmässig nicht bestimmt werden, beträgt das Honorar 400 bis 11 800 Franken. Sind bedeutende vermögensrechtliche Interessen zu wahren, wird auf dem Honorar ein Zuschlag von bis zu 200 Prozent gewährt.
 
-11 800 – 49 200
+<sup>3</sup> In summarischen Verfahren (Art. 248 ff. ZPO) beträgt das Honorar 30 bis 60 Prozent des Honorars gemäss den Absätzen 1 und 2. \*
 
-über 600 000 bis 1 Million
+###### Art. 6 Vorsorgliche Beweisführung
 
-19 700 – 59 000
+<sup>1</sup> Für vorsorgliche Beweisführungen (Art. 158 ZPO) beträgt das Honorar 30 bis 60 Prozent des Honorars gemäss Artikel 5. \*
 
-über 1 Million bis 2 Millionen
+###### Art. 7 \* Rechtsmittelverfahren
 
-38 500 – 78 700
+<sup>1</sup> In Rechtsmittelverfahren (Art. 308 bis 334 ZPO), soweit sie von der bisherigen Anwältin oder vom bisherigen Anwalt geführt werden, beträgt das Honorar bis zu 50 Prozent des Honorars gemäss Artikel 5; in Beschwerdeverfahren (Art. 319 bis 327 ZPO) mit geringem Aufwand bis zu 20 Prozent des Honorars.
 
-über 2 Millionen
+###### Art. 8 Erledigung ohne Urteil
 
-bis zu 3,8%.
+<sup>1</sup> Bei Erledigung des Rechtsstreits ohne Urteil (Vergleich, Abstand, Klagerückzug usw.) beträgt das Honorar 25 bis 100 Prozent des Honorars gemäss Artikel 5 bzw. gemäss Artikel 7.
 
-2 Kann der Streitwert zahlenmässig nicht bestimmt werden, beträgt das Honorar 400 bis 11 800 Franken.
+###### Art. 9 Zuschlag
 
-Sind bedeutende vermögensrechtliche Interessen zu wahren, wird auf dem Honorar ein Zuschlag von bis
-zu 200 Prozent gewährt.
-3 In summarischen Verfahren (Art. 248 ff. ZPO) beträgt das Honorar 30 bis 60 Prozent des Honorars
+<sup>1</sup> Ein Zuschlag von bis zu 100 Prozent auf das Honorar wird gewährt bei Verfahren, die besonders viel Zeit und Arbeit beanspruchen, wie namentlich bei schwieriger und zeitraubender Sammlung oder Zusammenstellung des Beweismaterials, bei grossem Aktenmaterial oder umfangreichem Briefwechsel, wenn ein wesentlicher Teil des Aktenmaterials oder des Briefwechsels in einer anderen als der Gerichtssprache vorliegt, oder bei besonders komplexen tatsächlichen oder rechtlichen Verhältnissen. \*
 
-gemäss den Absätzen 1 und 2. [Eingefügt am 27. 10. 2010]
-Art. 6
-Vorsorgliche Beweisführung
-Für vorsorgliche Beweisführungen (Art. 158 ZPO) [Fassung vom 27. 10. 2010] beträgt das Honorar 30 bis
-60 Prozent des Honorars gemäss Artikel 5.
-Art. 7 [Fassung vom 27. 10. 2010]
-Rechtsmittelverfahren
-In Rechtsmittelverfahren (Art. 308 ff. ZPO), soweit sie von der bisherigen Anwältin oder vom bisherigen
-Anwalt geführt werden, beträgt das Honorar 30 bis 50 Prozent des Honorars gemäss Artikel 5; bis zu 20
-Prozent des Honorars, sofern die oberinstanzliche Beurteilung nur aufgrund der Akten ohne
-Parteiverhandlung und ohne Einreichung neuer Rechtsschriften erfolgt.
-Art. 8
-Erledigung ohne Urteil
-Bei Erledigung des Rechtsstreits ohne Urteil (Vergleich, Abstand, Klagerückzug usw.) beträgt das Honorar
-25 bis 100 Prozent des Honorars gemäss Artikel 5 bzw. gemäss Artikel 7.
-Art. 9
-Zuschlag
-Ein Zuschlag von bis zu 75 Prozent auf das Honorar wird gewährt bei Verfahren, die besonders viel Zeit
-und Arbeit beanspruchen, wie namentlich bei schwieriger und zeitraubender Sammlung oder
-Zusammenstellung des Beweismaterials, bei grossem Aktenmaterial oder umfangreichem Briefwechsel,
-wenn ein wesentlicher Teil des Aktenmaterials oder des Briefwechsels in einer anderen als der
-Gerichtssprache vorliegt, oder bei besonders komplexen tatsächlichen oder rechtlichen Verhältnissen.
-Art. 10
-Reisezuschlag
-Für einen ganzen Reisetag wird ein Honorarzuschlag von 300 Franken gewährt.
-3. Tarif in Verwaltungsrechtssachen
-Art. 11
-Beschwerdeverfahren
-1 In Beschwerdeverfahren beträgt das Honorar 400 bis 11 800 Franken pro Instanz.
-2 Sind bedeutende vermögensrechtliche Interessen zu wahren, wird auf dem Honorar ein Zuschlag von
+###### Art. 10 Reisezuschlag
 
-bis zu 200 Prozent gewährt.
-Art. 12
-Klageverfahren
-1 In Klageverfahren mit bestimmtem Streitwert bemisst sich das Honorar nach Artikel 5 Absatz 1 und
+<sup>1</sup> Für einen ganzen Reisetag wird ein Honorarzuschlag von 300 Franken gewährt.
 
-Artikel 7 Buchstabe b . Bei Enteignungsverfahren ist die untere Grenze der Ansätze nicht verbindlich.
-2 Kann der Streitwert zahlenmässig nicht bestimmt werden, beträgt das Honorar 400 bis 11 800 Franken.
+# 3 Tarif in Verwaltungsrechtssachen
 
-Sind bedeutende vermögensrechtliche Interessen zu wahren, wird auf dem Honorar ein Zuschlag von bis
-zu 200 Prozent gewährt.
-Art. 13
-Sozialversicherungsrechtliche Verfahren
-In sozialversicherungsrechtlichen Klage- und Beschwerdeverfahren beträgt das Honorar 400 bis 11 800
-Franken pro Instanz.
+###### Art. 11 Beschwerdeverfahren
 
-Art. 14
-Vorsorgliche Beweisführung
-Für vorsorgliche Beweisführungen beträgt das Honorar 30 bis 60 Prozent des Honorars gemäss den
-Artikeln 11, 12 oder 13.
-Art. 15
-Erledigung ohne Urteil
-Bei Erledigung des Rechtsstreits ohne Urteil (Vergleich, Abstand, Klagerückzug usw.) beträgt das Honorar
-25 bis 100 Prozent des Honorars gemäss den Artikeln 11, 12 oder 13.
-Art. 16
-Zuschläge
-In Verwaltungsrechtssachen sind die Artikel 9 und 10 anwendbar.
-4. Tarif in Strafrechtssachen
-Art. 17
-Honorar
-In Strafrechtssachen wird das Honorar wie folgt bemessen:
-a
+<sup>1</sup> In Beschwerdeverfahren beträgt das Honorar 400 bis 11 800 Franken pro Instanz.
 
-in Verfahren vor dem Zwangsmassnahmengericht [Fassung vom 27. 10. 2010] 250 bis 450
-Franken,
+<sup>2</sup> Sind bedeutende vermögensrechtliche Interessen zu wahren, wird auf dem Honorar ein Zuschlag von bis zu 200 Prozent gewährt.
 
-b
+###### Art. 12 Klageverfahren
 
-in Strafbefehlsverfahren und in Verfahren vor dem Einzelgericht des Regionalgerichts 400 bis
-7900 Franken, [Fassung vom 27. 10. 2010]
+<sup>1</sup> In Klageverfahren mit bestimmtem Streitwert bemisst sich das Honorar nach Artikel 5 Absatz 1 und Artikel 7. Bei Enteignungsverfahren ist die untere Grenze der Ansätze nicht verbindlich. \*
 
-c
+<sup>2</sup> Kann der Streitwert zahlenmässig nicht bestimmt werden, beträgt das Honorar 400 bis 11 800 Franken. Sind bedeutende vermögensrechtliche Interessen zu wahren, wird auf dem Honorar ein Zuschlag von bis zu 200 Prozent gewährt.
 
-in Verfahren vor dem Kollegialgericht des Regionalgerichts [Fassung vom 27. 10. 2010] 2000 bis
-50 000 Franken,
+###### Art. 13 Sozialversicherungsrechtliche Verfahren
 
-d
+<sup>1</sup> In sozialversicherungsrechtlichen Klage- und Beschwerdeverfahren beträgt das Honorar 400 bis 11 800 Franken pro Instanz.
 
-in Verfahren vor dem Wirtschaftsstrafgericht 2000 bis 80 000 Franken,
+###### Art. 14 Vorsorgliche Beweisführung
 
-e
+<sup>1</sup> Für vorsorgliche Beweisführungen beträgt das Honorar 30 bis 60 Prozent des Honorars gemäss den Artikeln 11, 12 oder 13.
 
-in Verfahren, die vor der Überweisung an das urteilende Gericht erledigt werden, 25 bis 100
-Prozent des Honorars gemäss Buchstaben b bis d ,
+###### Art. 15 Erledigung ohne Urteil
 
-f
+<sup>1</sup> Bei Erledigung des Rechtsstreits ohne Urteil (Vergleich, Abstand, Klagerückzug usw.) beträgt das Honorar 25 bis 100 Prozent des Honorars gemäss den Artikeln 11, 12 oder 13.
 
-in Rechtsmittelverfahren 10 bis 50 Prozent des Honorars gemäss Buchstaben a bis e,
+###### Art. 16 Zuschläge
 
-g
+<sup>1</sup> In Verwaltungsrechtssachen sind die Artikel 9 und 10 anwendbar.
 
-... [Aufgehoben am 27. 10. 2010]
+# 4 Tarif in Strafrechtssachen
 
-h
+###### Art. 17 \* Honorar
 
-für selbstständige nachträgliche Entscheide gemäss Artikel 363 ff. der Schweizerischen
-Strafprozessordnung vom 5. Oktober 2007 (StPO [SR 312.0; BBl 2007 6977] ) ) 10 bis 40 Prozent
-des Honorars gemäss Buchstaben b bis f. [Fassung vom 27. 10. 2010]
+<sup>1</sup> In Strafrechtssachen wird das Honorar wie folgt bemessen:
 
-Art. 18
-Zuschläge
-1 In Strafrechtssachen sind die Artikel 9 und 10 anwendbar.
-2 Kann der Zeit- und Arbeitsaufwand auch unter Anwendung von Artikel 9 nicht angemessen entschädigt
+- a in Strafbefehlsverfahren 500 bis 5 000 Franken,
+- b in Verfahren vor dem Einzelgericht des Regionalgerichts 500 bis 25 000 Franken,
+- c in Verfahren vor dem Kollegialgericht des Regionalgerichts 2 000 bis 50 000 Franken,
+- d in Verfahren vor dem Wirtschaftsstrafgericht 2 000 bis 80 000 Franken,
+- e in Verfahren, die mit der Einstellung durch die Staatsanwaltschaft oder das erstinstanzliche Gericht erledigt werden, 25 bis 100 Prozent des Honorars gemäss den Buchstaben a bis d,
+- f in Rechtsmittelverfahren (Art. 379 bis 415 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007 [StPO])[^3], mit Ausnahme der Beschwerdeverfahren gemäss Buchstabe g, 10 bis 50 Prozent des Honorars gemäss den Buchstaben b bis e,
+- g 500 bis 5 000 Franken in Verfahren der Beschwerdekammer des Obergerichts ohne Rechtsmittelcharakter sowie in Beschwerdeverfahren (Art. 393 bis 397 StPO) betreffend
+  - 1. nicht instanzabschliessende Verfügungen und Verfahrenshandlungen der Polizei, der Staatsanwaltschaft und der erstinstanzlichen Gerichte,
+  - 2. Entscheide der Zwangsmassnahmengerichte,
+- h für selbstständige nachträgliche Entscheide gemäss Artikel 363 ff. StPO 10 bis 40 Prozent des Honorars gemäss den Buchstaben a bis d sowie f.
 
-werden, kann der Zuschlag höher als 75 Prozent sein.
-5. Übergangs- und Schlussbestimmungen
-Art. 19
-Übergangsrecht
-Für den Aufwand, den die Anwältinnen und Anwälte vor Inkrafttreten dieser Verordnung geleistet haben,
-wird der Parteikostenersatz nach bisherigem Recht bemessen.
-Art. 20
-Inkrafttreten
-Diese Verordnung tritt zusammen mit dem Kantonalen Anwaltsgesetz in Kraft.
-Bern, 17. Mai 2006
+<sup>2</sup> Das Honorar gemäss Absatz 1 Buchstaben a bis e umfasst auch die Abgeltung des Aufwandes für das Vorverfahren.
 
-Im Namen des Regierungsrates
-Der Präsident: Annoni
-Der Staatsschreiber: Nuspliger
+###### Art. 18 Zuschläge
 
-Anhang
-17.5.2006 V
-BAG 06–67, in Kraft am 1. 1. 2007
-Änderungen
-27.10.2010 V
-BAG 10–108, in Kraft am 1. 1. 2011
+<sup>1</sup> In Strafrechtssachen sind die Artikel 9 und 10 anwendbar.
+
+<sup>2</sup> Kann der Zeit- und Arbeitsaufwand auch unter Anwendung von Artikel 9 nicht angemessen entschädigt werden, kann der Zuschlag höher als 75 Prozent sein.
+
+# 5 Übergangs- und Schlussbestimmungen
+
+###### Art. 19 Übergangsrecht
+
+<sup>1</sup> Für den Aufwand, den die Anwältinnen und Anwälte vor Inkrafttreten dieser Verordnung geleistet haben, wird der Parteikostenersatz nach bisherigem Recht bemessen.
+
+###### Art. 20 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt zusammen mit dem Kantonalen Anwaltsgesetz in Kraft.
+
+# T1 Übergangsbestimmungen zur Änderung vom 26.10.2011 \*
+
+###### Art. T1-1 \*
+
+<sup>1</sup> Das neue Recht ist anwendbar, wenn im betreffenden Verfahren die ZPO oder die StPO zur Anwendung gelangt.
+
+<sup>2</sup> Das bisherige Recht ist anwendbar, wenn im betreffenden Verfahren das Gesetz vom 7. Juli 1918 über die Zivilprozessordnung (ZPO) oder das Gesetz vom 15. März 1995 über das Strafverfahren (StrV) zur Anwendung gelangt.
+
+Bern, 17. Mai 2006 Im Namen des Regierungsrates Der Präsident: Annoni Der Staatsschreiber: Nuspliger
+
+Änderungstabelle - nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 17.05.2006 | 01.01.2007 | Erlass | Erstfassung | 06-67 |
+| 27.10.2010 | 01.01.2011 | Art. 3 | geändert | 10-108 |
+| 27.10.2010 | 01.01.2011 | Art. 5 | Titel geändert | 10-108 |
+| 27.10.2010 | 01.01.2011 | Art. 5 Abs. 1 | geändert | 10-108 |
+| 27.10.2010 | 01.01.2011 | Art. 5 Abs. 3 | eingefügt | 10-108 |
+| 27.10.2010 | 01.01.2011 | Art. 6 Abs. 1 | geändert | 10-108 |
+| 26.10.2011 | 01.01.2012 | Art. 7 | geändert | 11-121 |
+| 26.10.2011 | 01.01.2012 | Art. 9 Abs. 1 | geändert | 11-121 |
+| 26.10.2011 | 01.01.2012 | Art. 12 Abs. 1 | geändert | 11-121 |
+| 26.10.2011 | 01.01.2012 | Art. 17 | geändert | 11-121 |
+| 26.10.2011 | 01.01.2012 | Titel T1 | eingefügt | 11-121 |
+| 26.10.2011 | 01.01.2012 | Art. T1-1 | eingefügt | 11-121 |
+
+Änderungstabelle - nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.05.2006 | 01.01.2007 | Erstfassung | 06-67 |
+| Art. 3 | 27.10.2010 | 01.01.2011 | geändert | 10-108 |
+| Art. 5 | 27.10.2010 | 01.01.2011 | Titel geändert | 10-108 |
+| Art. 5 Abs. 1 | 27.10.2010 | 01.01.2011 | geändert | 10-108 |
+| Art. 5 Abs. 3 | 27.10.2010 | 01.01.2011 | eingefügt | 10-108 |
+| Art. 6 Abs. 1 | 27.10.2010 | 01.01.2011 | geändert | 10-108 |
+| Art. 7 | 26.10.2011 | 01.01.2012 | geändert | 11-121 |
+| Art. 9 Abs. 1 | 26.10.2011 | 01.01.2012 | geändert | 11-121 |
+| Art. 12 Abs. 1 | 26.10.2011 | 01.01.2012 | geändert | 11-121 |
+| Art. 17 | 26.10.2011 | 01.01.2012 | geändert | 11-121 |
+| Titel T1 | 26.10.2011 | 01.01.2012 | eingefügt | 11-121 |
+| Art. T1-1 | 26.10.2011 | 01.01.2012 | eingefügt | 11-121 |
+
+[^1]: BSG 168.11
+[^2]: SR 272; BBl 2009 21
+[^3]: SR 312.0
