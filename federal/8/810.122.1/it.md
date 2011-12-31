@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/132"
 title: "Ordinanza del 14 febbraio 2007 sugli esami genetici sull'essere umano (OEGU)"
 short: "OEGU"
 lang: "it"
-version: "2010-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20100915/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20100915-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sugli esami genetici sull’essere umano
 810.122.1
 
 (OEGU)
-del 14 febbraio 2007 (Stato 15 settembre 2010)
+del 14 febbraio 2007 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8 capoversi 2 e 3 lettera b, 12 capoverso 4 e 35 capoverso 1 della
@@ -63,7 +63,7 @@ RU 2007 651
 1
 RS 810.12
 2
-Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010
 (RU 2010 3829).
 
 1
@@ -143,16 +143,16 @@ microbiologia o della biologia ottenuta in un’università ai sensi dell’arti
 
 2
 
-Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010
 (RU 2010 3829).
-Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010
 (RU 2010 3829).
-Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010
 (RU 2010 3829).
 RS 811.11
-Introdotta dal n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
+Introdotta dal n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
 
-Esami genetici sull’essere umano – O
+Esami genetici sull’essere umano. O
 
 810.122.1
 
@@ -207,12 +207,12 @@ sensi della legge federale del 6 ottobre 199516 sulle scuole universitarie profe
 della biochimica, della microbiologia o della biologia in virtù dell’articolo 7
 capoverso 5 LSUP; o
 RS 414.20
-Introdotta dal n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
-Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+Introdotta dal n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
+Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010
 (RU 2010 3829).
-Introdotto dal n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
-Abrogato dal n. I dell'O del 18 ago. 2010, con effetto dal 15 set. 2010 (RU 2010 3829).
-Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+Introdotto dal n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
+Abrogato dal n. I dell’O del 18 ago. 2010, con effetto dal 15 set. 2010 (RU 2010 3829).
+Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010
 (RU 2010 3829).
 RS 412.10
 RS 414.20
@@ -289,12 +289,12 @@ da alcun laboratorio autorizzato secondo l’articolo 8 LEGU. Il capo di laborat
 4
 
 RS 811.11
-Nuova espressione giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
-(RU 2010 3829). Di detta modifica è tenuto conto in tutto il presente testo.
-Nuova espressione giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
-(RU 2010 3829). Di detta modifica è tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010
+(RU 2010 3829). Di detta mod. è tenuto conto in tutto il presente testo.
+Nuova espr. giusta il n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010
+(RU 2010 3829). Di detta mod. è tenuto conto in tutto il presente testo.
 
-Esami genetici sull’essere umano – O
+Esami genetici sull’essere umano. O
 
 810.122.1
 
@@ -353,8 +353,8 @@ c.
 
 gli obblighi di cui agli articoli 15–21 non sono rispettati.
 
-Introdotto dal n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
-Introdotto dal n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
+Introdotto dal n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
+Introdotto dal n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
 RS 946.512
 
 5
@@ -415,11 +415,11 @@ genetici.
 
 6
 
-Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010
 (RU 2010 3829).
-Introdotta dal n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
+Introdotta dal n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
 
-Esami genetici sull’essere umano – O
+Esami genetici sull’essere umano. O
 
 Art. 19
 
@@ -476,9 +476,9 @@ condizioni di cui all’articolo 6 della legge federale del 19 giugno 199227 sul
 26
 27
 
-Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010
 (RU 2010 3829).
-Nuovo testo giusta il n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+Nuovo testo giusta il n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010
 (RU 2010 3829).
 RS 235.1
 
@@ -566,7 +566,7 @@ fatti imprevisti.
 
 810.122.1
 
-Esami genetici sull’essere umano – O
+Esami genetici sull’essere umano. O
 
 Art. 26
 
@@ -710,7 +710,7 @@ federale.
 
 10
 
-Esami genetici sull’essere umano – O
+Esami genetici sull’essere umano. O
 
 Art. 34
 
@@ -719,17 +719,15 @@ Art. 34
 Finanziamento
 
 1 Le attività della Commissione di esperti sono finanziate dal DFI.
-2I
+2 I membri della Commissione di esperti sono indennizzati conformemente all’ordi-
 
-membri della Commissione di esperti sono indennizzati conformemente
-all’ordinanza del 12 dicembre 199629 sulle diarie e indennità dei membri delle
-commissioni extraparlamentari.
-Art. 35
+nanza del 25 novembre 199829 sull’organizzazione del Governo e dell’Amministrazione.30
+Art. 3531
 
 Diritto applicabile
 
-Per il rimanente, si applicano le disposizioni dell’ordinanza del 3 giugno 199630
-sulle commissioni.
+Per il rimanente, si applicano le disposizioni dell’ordinanza del 25 novembre 199832
+sull’organizzazione del Governo e dell’Amministrazione.
 
 Capitolo 7: Disposizioni finali
 Art. 36
@@ -743,8 +741,7 @@ Art. 37
 
 Modifica del diritto vigente
 
-Le ordinanze qui appresso sono modificate come segue:
-...31
+...33
 Art. 38
 
 Disposizione transitoria
@@ -753,7 +750,7 @@ L’UFSP può rilasciare un’autorizzazione per tre anni al massimo ai laborato
 hanno effettuato esami genetici prima dell’entrata in vigore della presente ordinanza
 e che non adempiono i requisiti di cui all’articolo 6 capoversi 1–3 e all’articolo 7, a
 condizione che soddisfino le altre condizioni richieste per l’autorizzazione.
-Art. 38a32
+Art. 38a34
 
 Disposizioni transitorie della modifica del 18 agosto 2010
 
@@ -765,16 +762,20 @@ a.
 30
 31
 32
+33
+34
 
 già prima dell’entrata in vigore della modifica del 18 agosto 2010 della presente ordinanza, eseguivano esami genetici per la tipizzazione di gruppi sanguigni nonché di caratteristiche ematiche e tissutali d’ora innanzi sottoposti
 all’obbligo di autorizzazione;
 
-[RU 1997 167. RU 2009 6137 II n. 2]. Vedi ora l'O del del 25 nov. 1998
-sull’organizzazione del Governo e dell’Amministrazione (RS 172.010.1).
-[RU 1996 1651, 2000 1157, 2008 5949. RU 2009 6137 II n. 1]. Vedi ora l'O del del 25
-nov. 1998 sull’organizzazione del Governo e dell’Amministrazione (RS 172.010.1).
-Le modifiche possono essere consultate alla RU 2007 651.
-Introdotto dal n. I dell'O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
+RS 172.010.1
+Nuovo testo giusta il n. I 2.6 dell’O del 9 nov. 2011 (verifica delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+Nuovo testo giusta il n. I 2.6 dell’O del 9 nov. 2011 (verifica delle commissioni
+extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+RS 172.010.1
+Le mod. possono essere consultate alla RU 2007 651.
+Introdotto dal n. I dell’O del 18 ago. 2010, in vigore dal 15 set. 2010 (RU 2010 3829).
 
 11
 
@@ -789,7 +790,6 @@ all’articolo 6 capoversi 1–3 e all’articolo 7.
 2 Le domande di autorizzazione devono essere presentate entro tre mesi dall’entrata
 
 in vigore della presente modifica. Durante la procedura di concessione dell’autorizzazione i laboratori possono proseguire la loro attività.
-
 Art. 39
 
 Entrata in vigore
@@ -798,24 +798,25 @@ La presente ordinanza entra in vigore il 1° aprile 2007.
 
 12
 
-Esami genetici sull’essere umano – O
+Esami genetici sull’essere umano. O
 
 810.122.1
-Allegato 133
+Allegato 135
 (art. 15 cpv. 1)
 
 Sistema di gestione della qualità
 La norma europea ISO/CEI 17025:2005 (Requisiti generali per la competenza dei
 laboratori di prova e di taratura) o ISO 15189:2007 (Laboratori medici – Requisiti
-particolari riguardanti la qualità e la competenza).34
+particolari riguardanti la qualità e la competenza).36
 
-33
-34
+35
+36
 
-Nuovo testo giusta il n. II dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+Nuovo testo giusta il n. II dell’O del 18 ago. 2010, in vigore dal 15 set. 2010
 (RU 2010 3829).
-Il testo delle presenti norme può essere visionato presso l’Ufficio federale della sanità
-pubblica, 3003 Berna; è inoltre ottenibile presso l’Associazione svizzera di normalizzazione (switec), Bürglistrasse 29, 8400 Winterthur o all’indirizzo Internet www.snv.ch.
+Il testo delle presenti norme può essere visionato presso l’UFSP, 3003 Berna; è inoltre
+ottenibile presso l’Associazione svizzera di normalizzazione (switec), Bürglistrasse 29,
+8400 Winterthur o all’indirizzo Internet www.snv.ch
 
 13
 
@@ -823,20 +824,20 @@ pubblica, 3003 Berna; è inoltre ottenibile presso l’Associazione svizzera di 
 
 Medicina e dignità umana
 
-Allegato 235
+Allegato 237
 (art. 15 cpv. 2)
 
 Controllo esterno della qualità
 Concetto per l’assicurazione della qualità nei laboratori di analisi mediche
-(QUALAB, versione 1.1.1999)36 o un controllo esterno della qualità equivalente.
+(QUALAB, versione 1.1.1999)38 o un controllo esterno della qualità equivalente.
 
-35
-36
+37
+38
 
 14
 
-Nuovo testo giusta il n. II dell'O del 18 ago. 2010, in vigore dal 15 set. 2010
+Nuovo testo giusta il n. II dell’O del 18 ago. 2010, in vigore dal 15 set. 2010
 (RU 2010 3829).
 Il testo del concetto è ottenibile presso il segretariato della Commissione svizzera per
 l’assicurazione di qualità nel laboratorio medico (QUALAB), Ottikerstrasse 40,
-Casella postale 2567, 8033 Zurigo o all’indirizzo Internet www.qualab.ch.
+Casella postale 2567, 8033 Zurigo o all’indirizzo Internet www.qualab.ch

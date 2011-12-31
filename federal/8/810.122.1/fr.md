@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/132"
 title: "Ordonnance du 14 février 2007 sur l'analyse génétique humaine (OAGH)"
 short: "OAGH"
 lang: "fr"
-version: "2010-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20100915/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20100915-fr-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/132/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-132-20120101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,9 +16,7 @@ sur l’analyse génétique humaine
 810.122.1
 
 (OAGH)
-du 14 février 2007 (Etat le 15
-
-septembre 2010)
+du 14 février 2007 (Etat le 1er janvier 2012)
 
 Le Conseil fédéral suisse,
 vu les art. 8, al. 2 et 3, let. b, 12, al. 4, et 35, al. 1, de la loi fédérale du
@@ -67,7 +65,7 @@ RO 2007 651
 1
 RS 810.12
 2
-Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
 
 1
@@ -151,18 +149,18 @@ par une haute école universitaire au sens de l’art. 3, al. 1, de la loi du 8 
 
 2
 
-Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
-Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
-Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
 RS 811.11
-Introduite par le ch. I de l'O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+Introduite par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
 RS 414.20
 
-Analyse génétique humaine – O
+Analyse génétique humaine. O
 
 810.122.1
 
@@ -219,14 +217,14 @@ d.
 d’un diplôme universitaire en médecine humaine, en médecine dentaire, en
 médecine vétérinaire ou en pharmacie, conformément à la LPMéd17.
 
-Introduite par le ch. I de l'O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+Introduite par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
-Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
-Introduit par le ch. I de l'O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
-Abrogé par le ch. I de l'O du 18 août 2010, avec effet au 15 sept. 2010 (RO 2010 3829).
-Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+Abrogé par le ch. I de l’O du 18 août 2010, avec effet au 15 sept. 2010 (RO 2010 3829).
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
 RS 412.10
 RS 414.20
@@ -298,19 +296,16 @@ let. b à f. Il tient compte des qualifications techniques nécessaires à la r�
 différentes analyses.
 
 18
-
 19
 
 4
 
-Nouvelle expression selon le ch. I de l'O du 18 août 2010, en vigueur depuis le
-15 sept. 2010 (RO 2010 3829). Il a été tenu compte de cette modification dans tout le
-présent texte.
-Nouvelle expression selon le ch. I de l'O du 18 août 2010, en vigueur depuis le
-15 sept. 2010 (RO 2010 3829). Il a été tenu compte de cette modification dans tout le
-présent texte.
+Nouvelle expression selon le ch. I de l’O du 18 août 2010, en vigueur depuis le
+15 sept. 2010 (RO 2010 3829). Il a été tenu compte de cette mod. dans tout le texte.
+Nouvelle expression selon le ch. I de l’O du 18 août 2010, en vigueur depuis le
+15 sept. 2010 (RO 2010 3829). Il a été tenu compte de cette mod. dans tout le texte.
 
-Analyse génétique humaine – O
+Analyse génétique humaine. O
 
 810.122.1
 
@@ -318,11 +313,11 @@ Analyse génétique humaine – O
 
 let. g ou h, peuvent être autorisés à effectuer les analyses génétiques qu’aucun des
 laboratoires autorisés selon l’art. 8 LAGH ne réalise. Le chef doit prouver qu’il
-dispose des compétences professionnelles nécessaires à la réalisation et à l’interprétation de ces analyses. 20
+dispose des compétences professionelles nécessaires à la réalisation et à l’interprétation de ces analyses.20
 4 Si, après l’octroi d’une autorisation au sens de l’al. 3, l’un des laboratoires auto-
 
 risés selon l’art. 8 LAGH propose d’effectuer les mêmes analyses, l’autorisation
-visée à l’art. 3 peut être renouvelée si le chef prouve qu’il possède encore les compétences professionnelles nécessaires. En cas de changement à la tête du laboratoire,
+visée à l’art. 3 peut être renouvelée si le chef prouve qu’il possède encore les compétences professionelles nécessaires. En cas de changement à la tête du laboratoire,
 l’OFSP n’octroie plus qu’une autorisation au sens des al. 1 ou 2. 21
 Art. 12
 
@@ -373,9 +368,9 @@ c.
 
 les obligations visées aux art. 15 à 21 ne sont pas respectées.
 
-Introduit par le ch. I de l'O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
-Introduit par le ch. I de l'O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
 RS 946.512
 
@@ -454,12 +449,12 @@ nagement des locaux dans un délai de trente jours.
 
 6
 
-Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
-Introduite par le ch. I de l'O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+Introduite par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
 
-Analyse génétique humaine – O
+Analyse génétique humaine. O
 
 810.122.1
 
@@ -520,15 +515,14 @@ Art. 22
 Demande d’autorisation
 
 1 L’autorisation d’effectuer un dépistage doit être demandée à l’OFSP.
-2 La demande doit comprendre:
 
 25
 26
 27
 
-Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
-Nouvelle teneur selon le ch. I de l'O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+Nouvelle teneur selon le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
 RS 235.1
 
@@ -537,6 +531,8 @@ RS 235.1
 810.122.1
 
 Médecine et dignité humaine
+
+2 La demande doit comprendre:
 
 a.
 
@@ -628,7 +624,7 @@ préalable par l’OFSP.
 
 810.122.1
 
-Analyse génétique humaine – O
+Analyse génétique humaine. O
 
 Chapitre 4
 
@@ -758,27 +754,31 @@ Financement
 2 Les
 
 membres de la commission d’experts sont indemnisés conformément à
-l’ordonnance du 12 décembre 1996 sur les indemnités journalières et les autres
-indemnités versées aux membres des commissions extraparlementaires29.
+l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de
+l’administration29.30
 
-Art. 35
+Art. 3531
 
 Droit applicable
 
-Au surplus, les dispositions de l’ordonnance du 3 juin 1996 sur les commissions30
-sont applicables.
+Au surplus, les dispositions de l’ordonnance du 25 novembre 1998 sur l’organisation
+du gouvernement et de l’administration32 sont applicables.
 
 29
 30
+31
+32
 
 10
 
-[RO 1997 167. RO 2009 6137 ch. II 2]. Voir actuellement l'O du 25 nov. 1998 sur
-l'organisation du gouvernement et de l'administration (RS 172.010.1).
-[RO 1996 1651, 2000 1157, 2008 5949. RO 2009 6137 ch. II 1]. Voir actuellement l'O du
-25 nov. 1998 sur l'organisation du gouvernement et de l'administration (RS 172.010.1).
+RS 172.010.1
+Nouvelle teneur selon le ch. I 2.6 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+Nouvelle teneur selon le ch. I 2.6 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+RS 172.010.1
 
-Analyse génétique humaine – O
+Analyse génétique humaine. O
 
 Chapitre 7
 
@@ -797,14 +797,14 @@ Art. 37
 Modification du droit en vigueur
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
-...31
+...33
 Art. 38
 
 Disposition transitoire
 
 L’OFSP peut octroyer une autorisation d’une durée de trois ans au plus aux laboratoires qui ont effectué des analyses génétiques avant l’entrée en vigueur de la présente ordonnance et qui ne remplissent pas les exigences visées aux art. 6, al. 1 à 3,
 et art. 7, pour autant qu’ils remplissent les autres conditions liées à l’autorisation.
-Art. 38a32
+Art. 38a34
 
 Dispositions transitoires de la modification du 18 août 2010
 
@@ -831,11 +831,11 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2007.
 
-31
-32
+33
+34
 
-Les modifications peuvent être consultées au RO 2007 651.
-Introduit par le ch. I de l'O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+Les mod. peuvent être consultées au RO 2007 651.
+Introduit par le ch. I de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
 
 11
@@ -844,39 +844,38 @@ Introduit par le ch. I de l'O du 18 août 2010, en vigueur depuis le 15 sept. 20
 
 Médecine et dignité humaine
 
-Annexe 133
+Annexe 135
 (art. 15, al. 1)
 
 Système de gestion de la qualité
 Norme européenne ISO/CEI 17025 (2005) (Exigences générales concernant la
 compétence des laboratoires d’étalonnages et d’essais) ou ISO 15189 (2007) (Laboratoires d’analyses de biologie médicale – Exigences particulières concernant la
-qualité et la compétence)34.
-
-33
-34
-
-12
-
-Nouvelle teneur selon le ch. II de l'O du 18 août 2010, en vigueur depuis le 15 sept. 2010
-(RO 2010 3829).
-Le texte des normes en question peut être consulté auprès de l’Office fédéral de la santé
-publique, 3003 Berne; le document peut être commandé à l’Association suisse de
-normalisation, Bürglistrasse 29, 8400 Winterthour ou via l’adresse Internet www.snv.ch.
-
-Analyse génétique humaine – O
-
-810.122.1
-Annexe 235
-(art. 15, al. 2)
-
-Contrôle de qualité externe
-Concept d’assurance qualité dans le laboratoire médical (QUALAB, version 1.1.
-1999)36 ou un contrôle externe de qualité équivalent.
+qualité et la compétence)36.
 
 35
 36
 
-Nouvelle teneur selon le ch. II de l'O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+12
+
+Nouvelle teneur selon le ch. II de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
+(RO 2010 3829).
+Le texte des normes en question peut être consulté auprès de l’Office fédéral de la santé
+publique, 3003 Berne; le document peut être commandé à l’Association suisse de normalisation, Bürglistrasse 29, 8400 Winterthour ou via l’adresse Internet www.snv.ch.
+
+Analyse génétique humaine. O
+
+810.122.1
+Annexe 237
+(art. 15, al. 2)
+
+Contrôle de qualité externe
+Concept d’assurance qualité dans le laboratoire médical (QUALAB, version 1.1.
+1999)38 ou un contrôle externe de qualité équivalent.
+
+37
+38
+
+Nouvelle teneur selon le ch. II de l’O du 18 août 2010, en vigueur depuis le 15 sept. 2010
 (RO 2010 3829).
 Le concept en question peut être commandé auprès du secrétariat de la Commission
 suisse pour l’assurance qualité dans le laboratoire médical (QUALAB), Ottikerstrasse 40,
