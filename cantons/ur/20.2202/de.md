@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "20.2202"
 title: "VERORDNUNG zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/88372/de"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/88373/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17894"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 20.2202
 VERORDNUNG
 zum Bundesgesetz über die Krankenversicherung
-(vom 15. November 1995 1 ; Stand am 1. Januar 2011)
+(vom 15. November 1995 1 ; Stand am 1. Januar 2012)
 
 Der Landrat des Kantons Uri,
 gestützt auf das Bundesgesetz über die Krankenversicherung (KVG) 2 und
@@ -70,13 +70,13 @@ Artikel 3
 
 Zuständige Direktion 9
 
-1 Die
-
-zuständige Direktion1) vollzieht die Bundesgesetzgebung über die
+zuständige Direktion 10 vollzieht die Bundesgesetzgebung über die
 Krankenversicherung und diese Verordnung, soweit die Gesetzgebung
 nichts anderes bestimmt.
 2 Sie informiert die Bevölkerung regelmässig über die Versicherungspflicht
 und über die Prämienverbilligung (Art. 10 KVV).
+1 Die
+
 Artikel 4
 
 Einwohnergemeinden
@@ -84,9 +84,40 @@ Einwohnergemeinden
 1 Die Einwohnergemeinden vollziehen die Vorschriften über die Versiche-
 
 rungspflicht (Art. 6 KVG).
-2 Sie wirken beim Vollzug der Bestimmungen über die Prämienverbilligung
+2 Die Einwohnergemeinden vollziehen die Vorschriften über die Nichtbezah-
 
-mit (Art. 65 KVG).
+lung der Prämien und Kostenbeteiligungen unter Mitwirkung der kantonalen
+Stelle nach den Vorgaben des Bundesrechts. 11
+3 Sie wirken beim Vollzug der Bestimmungen über die Prämienverbilligung
+mit (Art. 65 KVG). 12
+
+___________
+5
+
+RB 30.2111
+Fassung gemäss LRB vom 16. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 2. Juli 2010).
+7
+Eingefügt durch LRB vom 16. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 2. Juli 2010).
+8
+Eingefügt durch LRB vom 16. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 2. Juli 2010).
+9
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+10
+Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
+11
+Fassung gemäss LRB vom 29. Februar 2012, in Kraft gesetzt auf den 1. Januar 2012
+(AB vom 9. März 2012).
+12
+Eingefügt durch LRB vom 29. Februar 2012, in Kraft gesetzt auf den 1. Januar 2012
+(AB vom 9. März 2012).
+6
+
+2
+
+20.2202
 2. Abschnitt:
 
 Obligatorische Krankenpflegeversicherung
@@ -104,25 +135,6 @@ wird.
 
 2 Die
 
-___________
-5
-
-RB 30.2111
-Fassung gemäss LRB vom 16. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 2. Juli 2010).
-7
-Eingefügt durch LRB vom 16. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 2. Juli 2010).
-8
-Eingefügt durch LRB vom 16. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 2. Juli 2010).
-9
-Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-6
-
-2
-
-20.2202
 Artikel 6
 
 Versicherungspflichtige Person
@@ -158,32 +170,84 @@ Artikel 9
 
 Rechtsmittel
 
-Verfügungen der Kontrollstelle für Krankenversicherung können mit Verwaltungsbeschwerde bei der zuständigen Direktion 10 angefochten werden. Deren Entscheid unterliegt direkt der Verwaltungsgerichtsbeschwerde an das
+Verfügungen der Kontrollstelle für Krankenversicherung können mit Verwaltungsbeschwerde bei der zuständigen Direktion 13 angefochten werden. Deren Entscheid unterliegt direkt der Verwaltungsgerichtsbeschwerde an das
 Obergericht.
-3. Abschnitt:
-
-Prämienverbilligung (Art. 65 f. KVG)
-
-Artikel 10 11
-Der Kanton gewährt den Versicherten in bescheidenen wirtschaftlichen Verhältnissen nach Massgabe der vom Landrat bewilligten Kredite Prämienverbilligungen.
 
 ___________
-10
+13
 
 Gesundheits-, Sozial- und Umweltdirektion; siehe Organisationsreglement (RB 2.3322).
-Fassung gemäss LRB vom 16. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 2. Juli 2010).
-11
 
 3
 
 20.2202
+2a. Abschnitt 14 : Nichtbezahlung von Prämien und Kostenbeteiligungen(Art. 64a KVG)
+Artikel 9a
+
+Revisionsstelle
+
+Der Regierungsrat bezeichnet die Revisionsstelle nach Artikel 64a Absatz 3
+KVG.
+Artikel 9b
+
+Durchführungsstelle
+
+Der Regierungsrat bezeichnet im Einvernehmen mit den Gemeinden die
+kantonale Behörde, die für die administrative Abwicklung und den Informationsfluss im Zusammenhang mit der Nichtbezahlung von Krankenversicherungsprämien zuständig ist (Durchführungsstelle).
+Artikel 9c
+
+Meldeverfahren
+
+1 Die Versicherer melden der kantonalen Durchführungsstelle die Schuldne-
+
+rinnen und Schuldner, die sie wegen ausstehender Prämien und Kostenbeteiligungen der obligatorischen Krankenpflegeversicherung betreiben.
+2 Die kantonale Durchführungsstelle informiert die Einwohnergemeinde am
+Wohnsitz der Schuldnerin oder des Schuldners über die Meldung. Sie leitet
+zudem umgehend die Rückmeldungen der Gemeinden nach Absatz 3 an
+die Versicherer weiter.
+3 Die Einwohnergemeinde gibt der kantonalen Durchführungsstelle bekannt,
+welche Forderungen aus der obligatorischen Krankenpflegeversicherung sie
+im Rahmen der wirtschaftlichen Sozialhilfe übernimmt. Bis die Abklärungen
+abgeschlossen sind, hat sie die Möglichkeit, die einstweilige Einstellung des
+Betreibungsverfahrens zu beantragen.
+Artikel 9d
+
+Kostentragung
+
+1 Die kantonale Durchführungsstelle vergütet dem Versicherer jährlich die
+
+Forderungen, die dieser nach Abzug der Rückerstattungen und nach Massgabe des Bundesrechts vorlegt.
+2 Die Einwohnergemeinde, in der der Verlustschein ausgestellt wurde,
+übernimmt die Forderungen nach Artikel 64a Absatz 4 KVG unter Verrechnung der Rückerstattungen nach Artikel 64a Absatz 5 KVG.
+3 Die kantonale Durchführungsstelle erstellt zuhanden jeder Gemeinde eine
+detaillierte Übersicht über die Forderungen und Rückerstattungen und stellt
+den betroffenen Gemeinden jährlich Rechnung.
+4 Die Verwaltungskosten der Behörden gehen zulasten des jeweiligen zuständigen Rechtsträgers.
+___________
+14
+
+Eingefügt durch LRB vom 29. Februar 2012, in Kraft gesetzt auf den 1. Januar 2012
+(AB vom 9. März 2012).
+
+4
+
+20.2202
+3. Abschnitt:
+
+Prämienverbilligung (Art. 65 f. KVG)
+
+Artikel 10 15
+Der Kanton gewährt den Versicherten in bescheidenen wirtschaftlichen Verhältnissen nach Massgabe der vom Landrat bewilligten Kredite Prämienverbilligungen.
 Artikel 11
 
 Vollzugsbestimmungen
 
-Der Regierungsrat erlässt ein Reglement über die Prämienverbilligung 12 .
+Der Regierungsrat erlässt ein Reglement über die Prämienverbilligung 16 .
 Dieses Reglement enthält namentlich Bestimmungen über die Anspruchsvoraussetzungen, die Bemessungsgrundlagen und das Verfahren.
+Artikel 11a 17
+Für Personen, die vom Versicherer betrieben werden, kann die zuständige
+Einwohnergemeinde das Gesuch um Prämienverbilligung stellvertretend
+einreichen.
 4. Abschnitt:
 
 Verfahren und Rechtspflege
@@ -200,17 +264,36 @@ Versicherungsgericht (Art. 86 KVG)
 
 1 Das Obergericht ist das kantonale Versicherungsgericht nach dem Bun-
 
-desgesetz über die Krankenversicherung 13 .
-2 Es entscheidet Streitigkeiten, die das Bundesgesetz über Krankenversicherung 14 dem kantonalen Versicherungsgericht zuweist, und solche aus
+desgesetz über die Krankenversicherung 18 .
+2 Es entscheidet Streitigkeiten, die das Bundesgesetz über Krankenversicherung 19 dem kantonalen Versicherungsgericht zuweist, und solche aus
 Zusatzversicherungen zur obligatorischen Krankenversicherung (Art. 47
 Abs. 2 VAG [SR 961.01]).
+
+___________
+15
+
+Fassung gemäss LRB vom 16. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 2. Juli 2010).
+16
+RB 20.2213
+17
+Eingefügt durch LRB vom 29. Februar 2012, in Kraft gesetzt auf den 1. Januar 2012
+(AB vom 9. März 2012).
+18
+SR 832.10
+19
+SR 832.10
+
+5
+
+20.2202
 Artikel 14
 
 Schiedsgericht (Art. 89 KVG)
 
 1 Das Versicherungsgericht erfüllt die Aufgaben, welche das Bundesgesetz
 
-über die Krankenversicherung 15 dem Schiedsgericht überträgt (Art. 57 Abs.
+über die Krankenversicherung 20 dem Schiedsgericht überträgt (Art. 57 Abs.
 3, 59 und 89 KVG).
 2 Amtet das Versicherungsgericht als Schiedsgericht, wird es durch je einen
 Vertreter oder eine Vertreterin der Beteiligten ergänzt. Die Beteiligten bezeichnen ihren Vertreter oder ihre Vertreterin.
@@ -220,32 +303,16 @@ Verfahren (Art. 87 und 89 Abs. 5 KVG)
 
 1 Das Verfahren vor dem Versicherungsgericht und vor dem Schiedsgericht
 
-richtet sich nach der Verordnung über die Verwaltungsrechtspflege 16 , soweit
+richtet sich nach der Verordnung über die Verwaltungsrechtspflege 21 , soweit
 die Bundesgesetzgebung über die Krankenversicherung nichts anderes
 bestimmt.
 2 Das Verfahren ist für die Parteien kostenlos. Einer Partei, die sich mutwillig oder leichtsinnig verhält, können jedoch eine Spruchgebühr und die Verfahrenskosten auferlegt werden. Zudem
-___________
-12
-
-RB 20.2213
-SR 832.10
-14
-SR 832.10
-15
-SR 832.10
-16
-RB 2.2345
-13
-
-4
-
-20.2202
 a) sind Fristen und Verhandlungstermine so festzusetzen, dass eine rasche
 Erledigung des Prozesses gewährleistet ist;
 b) kann der Präsident des Versicherungsgerichtes die Bestimmungen über
 die Gerichtsferien als nicht anwendbar erklären.
-Artikel 15a 17 Kostengutsprache
-Das Verfahren für Kostengutsprachen (Art. 41 Abs. 3 KVG) sowie das Erlöschen des Anspruchs und die Rückerstattung richten sich nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG) 18 .
+Artikel 15a 22 Kostengutsprache
+Das Verfahren für Kostengutsprachen (Art. 41 Abs. 3 KVG) sowie das Erlöschen des Anspruchs und die Rückerstattung richten sich nach den Bestimmungen des Bundesgesetzes über den Allgemeinen Teil des Sozialversicherungsrechts vom 6. Oktober 2000 (ATSG) 23 .
 5. Abschnitt:
 
 Übergangs- und Schlussbestimmungen
@@ -259,8 +326,30 @@ Hause (Spitex) und für die Sozialhilfe rechtskräftig ist, leistet der Kanton
 Beiträge
 a) an die Einwohnergemeinden zur Förderung der Krankenpflege durch
 Subventionierung von Personal- und Sachaufwand örtlicher und regionaler Krankenpflegeeinrichtungen;
+___________
+20
+
+SR 832.10
+RB 2.2345
+22
+Eingefügt durch LRB vom 16. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011
+(AB vom 2. Juli 2010).
+23
+SR 830.1, insbesondere Artikel 24 ff. sowie Artikel 49 ff.
+21
+
+6
+
+20.2202
 b) an die Fürsorgebehörden der Einwohnergemeinden an die Kosten der
 Unterbringung von Gemütskranken in geeigneten Heil- und Pflegeeinrichtungen.
+Artikel 16a 24 Übergangsbestimmung zur Änderung
+des Prämienverbilligungssystems
+Bis zum Inkrafttreten der Änderung des Systems der Prämienverbilligung
+gemäss der Änderung des KVG vom 19. März 2010 trägt der Kanton die
+zusätzlichen 2 Prozent der Forderungen nach Artikel 64a Absatz 4 KVG
+bzw. nach den Übergangsbestimmungen zur Änderung vom 19. März 2010,
+Absatz 3.
 Artikel 17
 
 Inkrafttreten
@@ -268,20 +357,18 @@ Inkrafttreten
 1 Diese Verordnung unterliegt dem fakultativen Referendum.
 2 Der Regierungsrat bestimmt, wann sie in Kraft tritt. Er kann sie rückwir-
 
-kend auf den 1. Januar 1996 in Kraft setzen. 19
+kend auf den 1. Januar 1996 in Kraft setzen. 25
 
 Im Namen des Landrates
 Der Präsident: Rinaldo Deplazes
 Der Kanzleidirektor: Dr. Peter Huber
 
 ___________
-17
+24
 
-Eingefügt durch LRB vom 16. Juni 2010, in Kraft gesetzt auf den 1. Januar 2011
-(AB vom 2. Juli 2010).
-18
-SR 830.1, insbesondere Artikel 24 ff. sowie Artikel 49 ff.
-19
+Eingefügt durch RRB vom 25. November 2007, in Kraft gesetzt auf den 1. Januar 2008
+(AB vom 19. Oktober 2007)
+25
 Vom Regierungsrat in Kraft gesetzt auf den 1. Januar 1996
 
-5
+7
