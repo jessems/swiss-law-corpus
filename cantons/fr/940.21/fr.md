@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "940.21"
 title: "Verordnung über die Ausübung der Prostitution"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/31168/fr"
+version: "2012-01-01"
+source: "https://www.lexfind.ch/tolv/31173/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6440"
 format: "pdf"
 ---
@@ -167,15 +167,11 @@ d) Délai
 La demande d’autorisation doit être déposée au plus tard soixante jours
 avant le début de l’exploitation ou avant l’agrandissement.
 Art. 7
-
 e) Décision et émoluments
-
 1 L’autorisation est délivrée par la Direction.
 2 L’octroi de l’autorisation est soumis au paiement d’un émolument de 500
-
 à 2000 francs.
 3 En cas de refus, retrait, modification et renouvellement d’autorisation, la
-
 Direction perçoit un émolument de 200 à 1000 francs.
 Art. 8
 
@@ -185,19 +181,12 @@ f) Validité
 
 de l’article 10 al. 2 de la loi.
 2 Avant de procéder au renouvellement, le Service requiert le préavis des
-
 autorités communale et préfectorale et de la Police cantonale.
-La Direction peut assortir la nouvelle autorisation de charges et de
+3 La Direction peut assortir la nouvelle autorisation de charges et de
 conditions.
-
-3
-
 Art. 9
-
 g) Retrait
-
 1 Dans les cas de retrait visés par l’article 13 de la loi, la Direction statue
-
 après avoir donné au ou à la titulaire l’occasion de se déterminer,
 conformément au code de procédure et de juridiction administrative.
 2 Si les circonstances le justifient, elle requiert le préavis du préfet.
@@ -274,11 +263,8 @@ deux agents ou agentes de la Police cantonale.
 4 La Police cantonale tient, dans ses locaux, un registre consignant toutes
 les visites domiciliaires et chaque personne contrôlée.
 Art. 14
-
 Information
-
 1 En collaboration avec la Commission consultative dans le domaine de la
-
 prostitution, la Police cantonale établit une documentation écrite, rédigée
 en plusieurs langues, recensant toutes les informations utiles en matière
 juridique, sanitaire et sociale.
@@ -287,8 +273,8 @@ la prostitution lorsqu’elles se présentent pour s’annoncer conformément à
 l’article 3. Elle s’assure que les informations données sont correctement et
 complètement comprises par leur destinataire.
 3 Elle peut en outre organiser des séances d’information en collaboration
-avec les services administratifs concernés, notamment le Service de
-planning familial et d'information sexuelle, le Service du médecin cantonal,
+avec les services administratifs concernés, notamment le Service du
+médecin cantonal et son secteur planning familial et information sexuelle,
 le Service de la santé publique, le Bureau de l’égalité et de la famille, le
 Service de l’action sociale, le Service de la population et des migrants, et
 les organismes privés ayant pour mission de venir en aide aux personnes en
@@ -371,17 +357,14 @@ versées dans ce cadre.
 3 Le montant de la subvention couvre au maximum la moitié des dépenses
 subventionnables.
 Art. 18
-
 d) Contrôle
-
 1 La Direction assure le contrôle des projets de prévention et d’encadrement
-
 sanitaire et social en faveur des personnes exerçant la prostitution ainsi que
 des institutions qui les conçoivent, les réalisent et/ou les évaluent.
 2 Au besoin, elle peut requérir la collaboration des services suivants :
 a) Service du médecin cantonal ;
 b) Service de la santé publique ;
-c) Service de planning familial et d'information sexuelle ;
+c) …
 d) Service public de l’emploi ;
 e) Service de l’orientation professionnelle et de la formation des adultes.
 Art. 19
@@ -433,7 +416,7 @@ Art. 22
 d) Indemnités
 
 Les membres de la commission sont indemnisés conformément aux
-dispositions de l’arrêté sur les indemnités dues aux membres des
+dispositions de l’ordonnance concernant la rémunération des membres des
 commissions de l’Etat.
 Art. 23
 Droit transitoire
