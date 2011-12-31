@@ -1,192 +1,119 @@
 ---
 jurisdiction: "OW"
 number: "641.420"
-title: "Ausführungsbestimmungen über die Steuerveranlagung für die Perioden 2009 und 2010"
+title: "Ausführungsbestimmungen über die Steuerveranlagung für die Perioden 2011 und 2012"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/69312/de"
+version: "2012-01-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/641.420/versions/230/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13561"
-format: "pdf"
+format: "lexwork"
 ---
 
 641.420
-Ausführungsbestimmungen
-über die Steuerveranlagung für die Perioden 2009
-und 2010
-vom 1. Dezember 20091
+
+Ausführungsbestimmungen<br>über die Steuerveranlagung für die Perioden 2011 und 2012
+
+vom 25.10.2011 (Stand 01.01.2012)
 
 Der Regierungsrat des Kantons Obwalden,
-gestützt auf Artikel 165 Absatz 2 des Steuergesetzes (StG) vom 30. Oktober
-19942 und Artikel 37 der Vollziehungsverordnung zum Steuergesetz (VV
-zum StG) vom 18. November 19943,
+
+gestützt auf Artikel 165 Absatz 2 des Steuergesetzes (StG) vom 30. Oktober 1994[^1] und Artikel 37 der Vollziehungsverordnung zum Steuergesetz (VV zum StG) vom 18. November 1994[^2],
+
 beschliesst:
 
-I. Steuerperiode 2009
-Art. 1
+# 1. Steuerperiode 2011
 
-Formulare
+## 1.1. Steuererklärung 2011
 
-1
+###### Art. 1 Formulare
 
-Das
-Steuererklärungsformular
-ist
-so
-ausgestaltet,
-dass
-die
-Veranlagungsbehörden die Angaben für die Veranlagung der Staats- und
-Gemeindesteuern und der direkten Bundessteuer daraus entnehmen
-können.
-2
+<sup>1</sup> Das Steuererklärungsformular ist so ausgestaltet, dass die Veranlagungsbehörden die Angaben für die Veranlagung der Kantons- und Gemeindesteuern und der direkten Bundessteuer daraus entnehmen können.
 
-Für die Steuerperiode 2009, die im System der einjährigen
-Gegenwartsbemessung veranlagt wird, wird die Steuererklärung 2009
-einverlangt.
-Art. 2
+<sup>2</sup> Für die Steuerperiode 2011, die im System der einjährigen Gegenwartsbemessung veranlagt wird, wird die Steuererklärung 2011 einverlangt.
 
-Zustellung
+###### Art. 2 Zustellung
 
-Die kantonale Steuerverwaltung hat den steuerpflichtigen natürlichen
-Personen bis Ende Februar 2010 die Formulare für die Steuererklärung
-2009 zuzustellen. Wer diese bis dahin nicht erhält, ist verpflichtet, die
-Unterlagen für die Selbstdeklaration bei der kantonalen Steuerverwaltung zu
-verlangen.
-Art. 3
+<sup>1</sup> Die kantonale Steuerverwaltung hat den steuerpflichtigen natürlichen Personen bis Ende Februar 2012 die Formulare für die Steuererklärung 2011 zuzustellen. Wer diese bis dahin nicht erhält, ist verpflichtet, die Unterlagen für die Selbstdeklaration bei der kantonalen Steuerverwaltung zu verlangen.
 
-Einreichung
+###### Art. 3 Einreichung
 
-1
+<sup>1</sup> Die steuerpflichtigen natürlichen Personen haben die Steuererklärung 2011 innert 60 Tagen nach deren Empfang vollständig und wahrheitsgetreu ausgefüllt, unterzeichnet und mit den erforderlichen Beilagen versehen der kantonalen Steuerverwaltung einzureichen. Gesuche um Fristerstreckung nach Art. 47 Abs. 2 VV zum StG sind bei der kantonalen Steuerverwaltung einzureichen.
 
-Die steuerpflichtigen natürlichen Personen haben die Steuererklärung 2009
-innert 60 Tagen nach deren Empfang vollständig und wahrheitsgetreu
-ausgefüllt, unterzeichnet und mit den erforderlichen Beilagen versehen der
-kantonalen Steuerverwaltung einzureichen. Gesuche um Fristerstreckung
-nach Art. 47 Abs. 2 VV zum StG sind bei der kantonalen Steuerverwaltung
-einzureichen.
-2
+<sup>2</sup> Die Steuererklärungsformulare der juristischen Personen sind innerhalb von 30 Tagen seit Durchführung der Mitglieder- bzw. Generalversammlung direkt der kantonalen Steuerverwaltung zuzustellen.
 
-Die Steuererklärungsformulare der juristischen Personen sind innerhalb
-von 30 Tagen seit Durchführung der Mitglieder- bzw. Generalversammlung
-direkt der kantonalen Steuerverwaltung zuzustellen.
-Art. 4
+###### Art. 4 Wegleitung und Auskünfte
 
-Wegleitung und Auskünfte
+<sup>1</sup> Die kantonale Steuerverwaltung erlässt im Einvernehmen mit dem Finanzdepartement die Wegleitung über das Ausfüllen der Steuererklärung 2011.
 
-1
+<sup>2</sup> Auskünfte erteilt die kantonale Steuerverwaltung.
 
-Die kantonale Steuerverwaltung erlässt im Einvernehmen mit dem
-Finanzdepartement die Wegleitung über das Ausfüllen der Steuererklärung
-2009.
-2
+# 2. Steuerperiode 2012
 
-Auskünfte erteilt die kantonale Steuerverwaltung.
+## 2.1. Hauptveranlagung
 
-AB über die Steuerveranlagung für die Perioden 2009 und 2010
+###### Art. 5 Steuerperiode
 
-641.420
+<sup>1</sup> Im Jahr 2012 erfolgt für die steuerpflichtigen natürlichen und juristischen Personen eine Neuveranlagung für die Kantons- und Gemeindesteuer 2012 und für die direkte Bundessteuer 2012.
 
-II. Steuerperiode 2010
-A. Hauptveranlagung
-Art. 5
+## 2.2. Berechnungsgrundlagen
 
-Steuerperiode
+###### Art. 6 Einkommen a. Allgemeines
 
-Im Jahr 2010 erfolgt für die steuerpflichtigen natürlichen und juristischen
-Personen eine Neuveranlagung für die Staats- und Gemeindesteuer 2010
-und für die direkte Bundessteuer 2010.
-B. Berechnungsgrundlagen
-Art. 6
+<sup>1</sup> Für die Berechnung des steuerbaren Einkommens der natürlichen Personen sind die Einkünfte des Jahres 2012 massgebend. Zum steuerbaren Einkommen gehören sämtliche in Geld oder geldwerten (Naturaleinkünfte) bestehenden, wiederkehrenden oder einmaligen Einkünfte aus Erwerbstätigkeit, Vermögensertrag oder anderen Einnahmequellen.
 
-Einkommen
-a. Allgemeines
+###### Art. 7 b. Eigenmietwert landwirtschaftlicher Gebäude
 
-Für die Berechnung des steuerbaren Einkommens der natürlichen Personen
-sind die Einkünfte des Jahres 2010 massgebend. Zum steuerbaren
-Einkommen gehören sämtliche in Geld oder Geldwerten (Naturaleinkünfte)
-bestehende, wiederkehrende oder einmalige Einkünfte aus Erwerbstätigkeit,
-Vermögensertrag oder anderen Einnahmequellen.
-Art. 7
+<sup>1</sup> Der massgebliche Faktor zur Ermittlung der (Brutto-) Eigenmietwerte landwirtschaftlicher Gebäude auf der Grundlage der letzten amtlichen Schätzung (Netto-Protokollmietwerte) beträgt 2.1.
 
-b. Eigenmietwert landwirtschaftlicher Gebäude
+###### Art. 8 Vermögen
 
-Der massgebliche Faktor zur Ermittlung der (Brutto-)Eigenmietwerte
-landwirtschaftlicher Gebäude auf der Grundlage der letzten amtlichen
-Schätzung (Netto-Protokollmietwerte) beträgt 2.1.
-Art. 8
+<sup>1</sup> Für das Vermögen ist der Stand am 31. Dezember 2012 massgebend.
 
-Vermögen
+## 2.3. Fälligkeit, Verzugszins sowie Ausgleichszins
 
-Für das Vermögen ist der Stand am 31. Dezember 2010 massgebend.
-C. Fälligkeit, Verzugszins sowie Ausgleichszins
-Art. 9
+###### Art. 9 Fälligkeit und Verfalltag
 
-Fälligkeit und Verfalltag
+<sup>1</sup> Die Fälligkeit der periodisch veranlagten Kantons- und Gemeindesteuern wird auf den 31. Oktober des Steuerjahres festgesetzt. Vorbehalten bleiben die Fälligkeiten für die übrigen Steuern und Bussen.
 
-1
+<sup>2</sup> Als Verfalltag für die Berechnung der Ausgleichszinsen im Sinne von Art. 247 Abs. 2 Bst. b StG gilt der 30. November.
 
-Die Fälligkeit der periodisch veranlagten Staats- und Gemeindesteuern
-wird auf den 31. Oktober des Steuerjahres festgesetzt. Vorbehalten bleiben
-die Fälligkeiten für die übrigen Steuern und Bussen.
-2
+###### Art. 10 Verzugszins
 
-Als Verfalltag für die Berechnung der Ausgleichszinsen im Sinne von
-Art. 247 Abs. 2 Bst. b StG gilt der 30. November.
-Art. 10
+<sup>1</sup> Für Guthaben der Bezugsbehörden wird für Schlussrechnungen gemäss Art. 248 StG und Art. 37 Bst. b VV zum StG nach Ablauf der Zahlungsfrist im Kalenderjahr 2012 ein Verzugszins von fünf Prozent in Rechnung gestellt.
 
-Verzugszins
+###### Art. 11 Ausgleichszins
 
-Für Guthaben der Bezugsbehörden wird für Schlussrechnungen gemäss
-Art. 248 StG und Art. 37 Bst. b VV zum StG nach Ablauf der Zahlungsfrist im
-Kalenderjahr 2009 ein Verzugszins von fünf Prozent in Rechnung gestellt.
-Art. 11
+<sup>1</sup> Der Ausgleichszins für Zahlungen der Steuerpflichtigen und für die Schlussrechnung gemäss Art. 247 StG beträgt zwei Prozent.
 
-Ausgleichszins
+## 2.4. Rückerstattung der eidgenössischen Verrechnungssteuer
 
-Der Ausgleichszins für Zahlungen der Steuerpflichtigen und für die
-Schlussrechnung gemäss Art. 247 StG beträgt zwei Prozent.
+###### Art. 12 Natürliche Personen
 
-AB über die Steuerveranlagung für die Perioden 2009 und 2010
+<sup>1</sup> Natürliche Personen beantragen die Rückerstattung der Verrechnungssteuer mit den Formularen, die ihnen durch die kantonale Steuerverwaltung zugestellt werden. Wer kein Formular erhält, kann dies bei der kantonalen Steuerverwaltung beziehen. Der Antrag ist, sofern Verrechnung mit den Kantons- und Gemeindesteuern 2012 begehrt wird, zusammen mit der Steuererklärung 2011 der kantonalen Steuerverwaltung abzugeben.
 
-641.420
+###### Art. 13 Juristische Personen
 
-D. Rückerstattung der eidgenössischen Verrechnungssteuer
-Art. 12
+<sup>1</sup> Juristische Personen sowie Kollektiv- und Kommanditgesellschaften beantragen die Rückerstattung der Verrechnungssteuer bei der eidgenössischen Steuerverwaltung in Bern, bei welcher Amtsstelle besondere Formulare erhältlich sind.
 
-Natürliche Personen
+# 3. Schlussbestimmung
 
-Natürliche
-Personen
-beantragen
-die
-Rückerstattung
-der
-Verrechnungssteuer mit den Formularen, die ihnen durch die kantonale
-Steuerverwaltung zugestellt werden. Wer kein Formular erhält, kann dies bei
-der kantonalen Steuerverwaltung beziehen. Der Antrag ist, sofern
-Verrechnung mit den Staats- und Gemeindesteuern 2010 begehrt wird,
-zusammen mit der Steuererklärung 2009 der kantonalen Steuerverwaltung
-abzugeben.
-Art. 13
+###### Art. 14 Inkrafttreten
 
-Juristische Personen
+<sup>1</sup> Diese Ausführungsbestimmungen treten am 1. Januar 2012 in Kraft.
 
-Juristische Personen sowie Kollektiv- und Kommanditgesellschaften
-beantragen die Rückerstattung der Verrechnungssteuer bei der
-eidgenössischen Steuerverwaltung in Bern, bei welcher Amtsstelle
-besondere Formulare erhältlich sind.
+OGS 2011, 58
 
-III. Schlussbestimmung
-Art. 14
+# Änderungstabelle - Nach Beschluss
 
-Inkrafttreten
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 25.10.2011 | 01.01.2012 | Erlass | Erstfassung | OGS 2011, 58 |
 
-Diese Ausführungsbestimmungen treten am 1. Januar 2010 in Kraft.
+# Änderungstabelle - Nach Artikel
 
-1
-2
-3
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 25.10.2011 | 01.01.2012 | Erstfassung | OGS 2011, 58 |
 
-ABl 2009, 2118
-GDB 641.4
-GDB 641.41
+[^1]: GDB 641.4
+[^2]: GDB 641.41
