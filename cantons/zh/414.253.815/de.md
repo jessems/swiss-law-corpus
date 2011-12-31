@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.815"
 title: "Studienordnung für den Masterstudiengang Business Administration (Marketing und Public and Nonprofit Management) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2009-08-01"
-source: "https://zh.odat.ch/cc/414.253.815-066.html"
+version: "2012-01-01"
+source: "https://zh.odat.ch/cc/414.253.815-075.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23597"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -55,25 +55,25 @@ Ein Wechsel der Vertiefung richtet sich sinngemäss nach § 18 RPO.
 
 # B. Zulassung zum Studium
 
-###### § 7 Voraussetzungen
+###### § 7[^3] Voraussetzungen und Aufnahmeverfahren
 
-<sup>1</sup> Bewerberinnen und Bewerber mit folgendem Abschluss werden zum Studium zugelassen:
+<sup>1</sup> Bewerberinnen und Bewerber mit folgendem Abschluss werden zum Aufnahmeverfahren zugelassen:
 
-- a. Bachelorabschluss in Business Administration von 180 Credits,
+- a. Bachelorabschluss einer staatlich anerkannten Universität oder Fachhochschule in Business Administration von 180 Credits mit mindestens guten Noten,
 - b. gleichwertiger Hochschulabschluss aus einem verwandten Studiengang von 180 Credits.
 
-<sup>2</sup> Die Studienleitung entscheidet über die Gleichwertigkeit der Abschlüsse gemäss Abs. 1 lit. b.
+<sup>2</sup> Die Studienleitung sorgt dafür, dass bei unzureichenden Vorkenntnissen für die Zulassung eine Nachqualifikation erfolgt. Sie entscheidet über die Gleichwertigkeit der Abschlüsse gemäss Abs. 1 lit. b.
 
-<sup>3</sup> Für die Vertiefung Public and Nonprofit Management kann die Aufnahme vom Nachweis weiterer 30 Credits abhängig gemacht werden.
+<sup>3</sup> Für die Aufnahme in die Vertiefung Marketing müssen Marketingkenntnisse im Umfang von mindestens 8 Credits nachgewiesen werden.
 
-<sup>4</sup> für die Vertiefung Marketing kann die Aufnahme vom Nachweis weiterer 8 Credits abhängig gemacht werden.
+<sup>4</sup> Bewerberinnen und Bewerber müssen ausserdem
 
-<sup>5</sup> Die Bewerberinnen und Bewerber müssen ausserdem
-
-- a. in der Lage sein, dem Unterricht in deutscher und englischer Sprache zu folgen,
+- a. nachweislich in der Lage sein, dem Unterricht in deutscher und englischer Sprache zu folgen,
 - b. die Eignungsabklärung erfolgreich absolvieren.
 
-###### § 8 Eignungsabklärung
+<sup>5</sup> Die Studienleitung teilt den Zulassungsentscheid schriftlich mit. Der Zulassungsentscheid kann Auflagen zur Nachqualifikation mit Erfüllungsfristen enthalten.
+
+###### § 8[^3] Eignungsabklärung
 
 <sup>1</sup> Die ZHAW führt für sämtliche Bewerberinnen und Bewerber ein Verfahren zur Eignungsabklärung durch.
 
@@ -81,13 +81,12 @@ Ein Wechsel der Vertiefung richtet sich sinngemäss nach § 18 RPO.
 
 - a. Allgemeine Fachkompetenz,
 - b. Vertiefungsrelevante Fachkompetenz,
-- c. Sprachkompetenz in Englisch und Deutsch.
+- c. Hohe Motivation und Leistungsfähigkeit,
+- d. Kommunikative Kompetenz in Englisch und Deutsch.
 
-<sup>3</sup> Bewerberinnen und Bewerber haben die Eignungsabklärung bestanden, wenn die Kriterien gemäss Abs. 2 lit. a–c als erfüllt beurteilt werden.
+<sup>3</sup> Bewerberinnen und Bewerber haben die Eignungsabklärung bestanden, wenn zwei Kriterien gemäss Abs. 2 lit. a–d mit mindestens «gut» und ein weiteres Kriterium mit «sehr gut» bewertet werden.
 
-###### § 9 Aufnahmegespräch
-
-Mit allen Bewerberinnen und Bewerbern wird ein Aufnahmegespräch geführt.
+###### § 9[^4]
 
 # C. Module
 
@@ -96,7 +95,7 @@ Mit allen Bewerberinnen und Bewerbern wird ein Aufnahmegespräch geführt.
 Das Studienangebot besteht aus folgenden Modulkategorien:
 
 - a. Advanced Management Topics,
-- b. Wissenschaftliches Arbeiten / Wissenschaftliche Praxisprojekte,
+- b. Wissenschaftliches Arbeiten/Wissenschaftliche Praxisprojekte,
 - c. Major-Angebot in der gewählten Vertiefung,
 - d. Masterarbeit.
 
@@ -162,3 +161,5 @@ Die Studienordnung für den Masterstudiengang Business Administration (Marketing
 
 [^1]: OS 64, 428. Vom Fachhochschulrat genehmigt am 30. Juni 2009.
 [^2]: LS 414.252.3.
+[^3]: Fassung gemäss B vom 8. September 2011 (OS 66, 812; ABl 2011, 2867). In Kraft seit 1. Januar 2012.
+[^4]: Aufgehoben durch B vom 8. September 2011 (OS 66, 812; ABl 2011, 2867). In Kraft seit 1. Januar 2012.
