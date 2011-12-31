@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/63/1185_1183_1185"
 title: "Verordnung vom 31. Oktober 1947 über die Alters- und Hinterlassenenversicherung (AHVV)"
 short: "AHVV"
 lang: "de"
-version: "2011-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20110401/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20110401-de-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1185_1183_1185/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1185_1183_1185-20120101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 831.101
 
 (AHVV)1
-vom 31. Oktober 1947 (Stand am 1. April 2011)
+vom 31. Oktober 1947 (Stand am 1. Januar 2012)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 81 des Bundesgesetzes vom 6. Oktober 20002
@@ -137,29 +137,11 @@ AHVV
 
 Art. 221
 
-Erfüllung der Voraussetzungen für eine verhältnismässig kurze Zeit
+Verhältnismässig kurze Zeit
 
-1 Als Personen, welche die Voraussetzungen von Artikel 1a Absatz 1 AHVG nur für
-
-eine verhältnismässig kurze Zeit erfüllen, gelten solche, die:22
-a.
-
-sich ausschliesslich zu Besuchs-, Kur-, Ferien- oder Studienzwecken in der
-Schweiz aufhalten, sofern sie in der Schweiz keine Erwerbstätigkeit ausüben
-und keinen Wohnsitz begründen;
-
-b.
-
-in der Schweiz während längstens drei aufeinander folgenden Monaten im
-Kalenderjahr eine Erwerbstätigkeit ausüben und dafür von einem Arbeitgeber im Ausland entlöhnt werden;
-
-c.
-
-in der Schweiz während höchstens drei aufeinander folgenden Monaten im
-Kalenderjahr selbständig erwerbstätig sind.
-
-2 …23
-
+Als verhältnismässig kurze Zeit nach Artikel 1a Absatz 2 Buchstabe c AHVG gilt
+eine Erwerbstätigkeit, die drei aufeinander folgende Monate im Kalenderjahr nicht
+überschreitet.
 Art. 3
 
 Angehörige ausländischer staatlicher Altersund Hinterlassenenversicherungen
@@ -169,11 +151,11 @@ Angehörige ausländischer staatlicher Altersund Hinterlassenenversicherungen
 welche der Einbezug in die Versicherung eine nicht zumutbare Doppelbelastung
 bedeuten würde, sind von der zuständigen Ausgleichskasse auf begründetes Gesuch
 hin von der obligatorischen Versicherung auszunehmen.
-2 …24
+2 …22
 
-Art. 425
+Art. 423
 
-C.26 Beitritt zur Versicherung
+C.24 Beitritt zur Versicherung
 I. Personen, welche im Ausland von einem Arbeitgeber in der Schweiz
 beschäftigt werden
 Art. 5
@@ -183,33 +165,6 @@ Berechtigung zur Weiterführung der Versicherung
 Personen, die im Ausland für einen Arbeitgeber in der Schweiz tätig sind, können die
 Versicherung weiterführen, falls sie während mindestens fünf aufeinander folgenden
 Jahren versichert waren und dies unmittelbar vor:
-21
-22
-23
-
-24
-25
-26
-
-Fassung gemäss Ziff. I der V vom 16. Sept. 1996, in Kraft seit 1. Jan. 1997
-(AS 1996 2758).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3710).
-Aufgehoben durch Ziff. I 5 der V vom 8. Nov. 2006 über die Änderung von V im
-Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG
-sowie des KVG und des AHVG, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
-Aufgehoben durch Ziff. I des BRB vom 30. Dez. 1953 (AS 1954 219).
-Aufgehoben durch Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5183).
-Ursprünglich Bst. B. Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit
-1. Jan. 1997 (AS 1996 668).
-
-3
-
-831.101
-
-Alters- und Hinterlassenenversicherung
-
 a.
 
 Aufnahme der Tätigkeit im Ausland; oder
@@ -224,7 +179,26 @@ Gesuch
 
 Zur Weiterführung der Versicherung haben Arbeitnehmer und Arbeitgeber der
 zuständigen Ausgleichskasse ein gemeinsames schriftliches Gesuch einzureichen.
+
+21
+22
+23
+24
+
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4759).
+Aufgehoben durch Ziff. I des BRB vom 30. Dez. 1953 (AS 1954 219).
+Aufgehoben durch Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5183).
+Ursprünglich Bst. B. Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit
+1. Jan. 1997 (AS 1996 668).
+
+3
+
+831.101
 Art. 5b
+
+Alters- und Hinterlassenenversicherung
 
 Versicherungsbeginn
 
@@ -246,14 +220,14 @@ Einhaltung einer Frist von 30 Tagen auf Ende eines Kalendermonats von der Versic
 der Arbeitnehmer den Arbeitgeber in der Schweiz, so wird die Versicherung weitergeführt, wenn Arbeitgeber und Arbeitnehmer innerhalb von sechs Monaten ab Arbeitsbeginn ein gemeinsames schriftliches Gesuch einreichen.
 
 II. Personen mit Wohnsitz in der Schweiz, die auf Grund
-zwischenstaatlicher Vereinbarung nicht versichert sind27
+zwischenstaatlicher Vereinbarung nicht versichert sind25
 Art. 5d
 
 Beitrittsberechtigung
 
 Der Versicherung können Personen beitreten, die ihren Wohnsitz in der Schweiz
 haben, aber auf Grund einer zwischenstaatlichen Vereinbarung nicht versichert
-sind.28 Der Beitritt ist der Ausgleichskasse des Wohnsitzkantons zu erklären.
+sind.26 Der Beitritt ist der Ausgleichskasse des Wohnsitzkantons zu erklären.
 Art. 5e
 
 Versicherungsbeginn
@@ -261,21 +235,6 @@ Versicherungsbeginn
 1 Wird die Beitrittserklärung innerhalb von sechs Monaten eingereicht, so beginnt
 
 die Versicherung mit dem Tag, an dem die zwischenstaatliche Vereinbarung wirksam wird.
-
-27
-28
-
-4
-
-Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2824).
-Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2824).
-
-831.101
-
-AHVV
-
 2 Wird die Beitrittserklärung später eingereicht, beginnt die Versicherung am ersten
 
 Tag des der Beitrittserklärung folgenden Monats.
@@ -289,10 +248,25 @@ Versicherungsende
 2 Kommt eine versicherte Person ihren Verpflichtungen trotz Mahnung nicht nach,
 
 stellt ihr die Ausgleichskasse eine zweite Mahnung zu und setzt ihr unter Androhung
-des Ausschlusses eine Nachfrist von 30 Tagen an. Nach unbenutztem Ablauf der
-Frist wird die versicherte Person von der Versicherung ausgeschlossen.29
 
-III.30 Nichterwerbstätige Studierende mit Wohnsitz im Ausland
+25
+26
+
+4
+
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2824).
+Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2824).
+
+831.101
+
+AHVV
+
+des Ausschlusses eine Nachfrist von 30 Tagen an. Nach unbenutztem Ablauf der
+Frist wird die versicherte Person von der Versicherung ausgeschlossen.27
+
+III.28 Nichterwerbstätige Studierende mit Wohnsitz im Ausland
 Art. 5g
 
 Berechtigung zur Weiterführung der Versicherung
@@ -323,21 +297,7 @@ bis zum 31. Dezember des Folgejahres einreichen. Vor Ablauf der Frist stellt die
 Ausgleichskasse den Versicherten eine eingeschriebene Mahnung mit Androhung
 des Ausschlusses zu.
 
-29
-30
-
-Fassung gemäss Ziff. I der V vom 18. Sept. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2629).
-Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2824).
-
-5
-
-831.101
-
-Alters- und Hinterlassenenversicherung
-
-IV.31 Nichterwerbstätige Personen, die ihren versicherten Ehegatten
+IV.29 Nichterwerbstätige Personen, die ihren versicherten Ehegatten
 ins Ausland begleiten
 Art. 5j
 
@@ -349,7 +309,24 @@ halb von sechs Monaten ab der Abreise ins Ausland eingereicht wird.
 2 Wird die Beitrittserklärung später eingereicht, beginnt die Versicherung am ersten
 
 Tag des der Beitrittserklärung folgenden Monats.
+
+27
+28
+29
+
+Fassung gemäss Ziff. I der V vom 18. Sept. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2629).
+Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2824).
+Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2824).
+
+5
+
+831.101
 Art. 5k
+
+Alters- und Hinterlassenenversicherung
 
 Versicherungsende
 
@@ -367,10 +344,30 @@ ausdrücklich Ausnahmen vorgesehen sind, das im In- und Ausland erzielte Bar- od
 Naturaleinkommen aus einer Tätigkeit einschliesslich der Nebenbezüge.
 2 Nicht zum Erwerbseinkommen gehören:
 
-a.32 Der Militärsold, die Funktionsvergütung des Zivilschutzes sowie die soldähnlichen Vergütungen in öffentlichen Feuerwehren, Jungschützenleiterkursen und Leiterkursen von «Jugend und Sport»;
-b.33 Versicherungsleistungen bei Unfall, Krankheit oder Invalidität, ausgenommen die Taggelder nach Artikel 25 des Bundesgesetzes vom 19. Juni 195934
-über die Invalidenversicherung (IVG) und nach Artikel 29 des Bundesgesetzes vom 19. Juni 199235 über die Militärversicherung;
+a.30 Der Militärsold, die Funktionsvergütung des Zivilschutzes sowie die soldähnlichen Vergütungen in öffentlichen Feuerwehren, Jungschützenleiterkursen und Leiterkursen von «Jugend und Sport»;
+b.31 Versicherungsleistungen bei Unfall, Krankheit oder Invalidität, ausgenommen die Taggelder nach Artikel 25 des Bundesgesetzes vom 19. Juni 195932
+über die Invalidenversicherung (IVG) und nach Artikel 29 des Bundesgesetzes vom 19. Juni 199233 über die Militärversicherung;
+c.
 
+Leistungen von Fürsorgeeinrichtungen;
+
+d.
+
+…34
+
+e.
+
+…35
+
+f.36
+
+Familienzulagen, die als Kinder-, Ausbildungs-, Haushalts-, Heirats- und Geburtszulagen im orts- oder branchenüblichen Rahmen gewährt werden;
+
+g.37 Zuwendungen für die Aus- und Weiterbildung; werden diese vom Arbeitgeber geleistet, so sind sie nur vom Erwerbseinkommen ausgenommen, falls
+die Aus- und Weiterbildung in engem Zusammenhang mit der beruflichen
+Tätigkeit der begünstigten Person steht;
+
+30
 31
 32
 33
@@ -381,19 +378,6 @@ b.33 Versicherungsleistungen bei Unfall, Krankheit oder Invalidität, ausgenomme
 
 6
 
-c.
-
-Leistungen von Fürsorgeeinrichtungen;
-
-d.
-
-…36
-
-e.
-
-…37
-Eingefügt durch Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2824).
 Fassung gemäss Ziff. II der V vom 27. Okt. 1987, in Kraft seit 1. Jan. 1988
 (AS 1987 1397).
 Fassung gemäss Ziff. I der V vom 10. Sept. 2003, in Kraft seit 1. Jan. 2004
@@ -402,32 +386,45 @@ SR 831.20
 SR 833.1
 Aufgehoben durch Ziff. I der V vom 31. Aug. 1992 (AS 1992 1830).
 Aufgehoben durch Ziff. I der V vom 29. Juni 1983 (AS 1983 903).
+Fassung gemäss Art. 143 der V vom 20. Dez. 1982 über die Unfallversicherung, in Kraft
+seit 1. Jan. 1984 (AS 1983 38).
+Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4711).
 
 831.101
 
 AHVV
 
-f.38 Familienzulagen, die als Kinder-, Ausbildungs-, Haushalts-, Heirats- und Geburtszulagen im orts- oder branchenüblichen Rahmen gewährt werden;
-g.39 Zuwendungen für die Aus- und Weiterbildung; werden diese vom Arbeitgeber geleistet, so sind sie nur vom Erwerbseinkommen ausgenommen, falls
-die Aus- und Weiterbildung in engem Zusammenhang mit der beruflichen
-Tätigkeit der begünstigten Person steht;
-h.40 reglementarische Leistungen von Einrichtungen der beruflichen Vorsorge,
+h.38 reglementarische Leistungen von Einrichtungen der beruflichen Vorsorge,
 wenn der Begünstigte bei Eintritt des Vorsorgefalles oder bei Auflösung der
 Vorsorgeeinrichtung die Leistungen persönlich beanspruchen kann;
-i.–k.41 … .42
-Art. 6bis 43
-Art. 6ter 44
+i.–k.39 … .40
+Art. 6bis 41
+Art. 6ter 42
 
 Im Ausland erzieltes Erwerbseinkommen
 
 Von der Beitragserhebung ist das Erwerbseinkommen ausgenommen, das Personen
 mit Wohnsitz in der Schweiz zufliesst
-a.45 als Inhaber oder Teilhaber von Betrieben oder von Betriebsstätten in einem
+a.43 als Inhaber oder Teilhaber von Betrieben oder von Betriebsstätten in einem
 Nichtvertragsstaat;
-b.46 als Organen einer juristischen Person in einem Nichtvertragsstaat;
-c.47 als Personen, welche eine Steuer nach dem Aufwand gemäss Artikel 14 des
-Bundesgesetzes vom 14. Dezember 199048 über die direkte Bundessteuer
+b.44 als Organen einer juristischen Person in einem Nichtvertragsstaat;
+c.45 als Personen, welche eine Steuer nach dem Aufwand gemäss Artikel 14 des
+Bundesgesetzes vom 14. Dezember 199046 über die direkte Bundessteuer
 (DBG) entrichten.
+Art. 6quater 47
+
+Beiträge der erwerbstätigen Versicherten nach dem 64. bzw.
+65. Altersjahr
+
+1 Frauen, die das 64., und Männer, die das 65. Altersjahr vollendet haben, entrichten
+
+vom Einkommen aus unselbständiger Erwerbstätigkeit nur für den Teil Beiträge, der
+je Arbeitgeber 1400 Franken im Monat bzw. 16 800 Franken im Jahr übersteigt.
+2 Frauen, die das 64., und Männer, die das 65. Altersjahr vollendet haben, entrichten
+
+vom Einkommen aus selbständiger Erwerbstätigkeit nur für den Teil Beiträge, der
+16 800 Franken im Jahr übersteigt.
 
 38
 39
@@ -439,12 +436,7 @@ Bundesgesetzes vom 14. Dezember 199048 über die direkte Bundessteuer
 45
 46
 47
-48
 
-Fassung gemäss Art. 143 der V vom 20. Dez. 1982 über die Unfallversicherung, in Kraft
-seit 1. Jan. 1984 (AS 1983 38).
-Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4711).
 Fassung gemäss Ziff. I der V vom 18. Sept. 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 2629).
 Aufgehoben durch Ziff. I der V vom 18. Sept. 2000 (AS 2000 2629).
@@ -460,42 +452,32 @@ Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Juni 2002
 Fassung gemäss Ziff. I der V vom 26. Sept. 1994, in Kraft seit 1. Jan. 1995
 (AS 1994 2162).
 SR 642.11
+Ursprünglich Art. 6ter. Eingefügt durch Ziff. I der V vom 5. April 1978 (AS 1978 420).
+Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5631).
 
 7
 
 831.101
-Art. 6quater 49
 
 Alters- und Hinterlassenenversicherung
-
-Beiträge der erwerbstätigen Versicherten nach dem 64. bzw.
-65. Altersjahr
-
-1 Frauen, die das 64., und Männer, die das 65. Altersjahr vollendet haben, entrichten
-
-vom Einkommen aus unselbständiger Erwerbstätigkeit nur für den Teil Beiträge, der
-je Arbeitgeber 1400 Franken im Monat bzw. 16 800 Franken im Jahr übersteigt.
-2 Frauen, die das 64., und Männer, die das 65. Altersjahr vollendet haben, entrichten
-
-vom Einkommen aus selbständiger Erwerbstätigkeit nur für den Teil Beiträge, der
-16 800 Franken im Jahr übersteigt.
 
 I. Beiträge vom Einkommen aus unselbständiger Erwerbstätigkeit
 Art. 7
 
 Bestandteile des massgebenden Lohnes
 
-Zu dem für die Berechnung der Beiträge massgebenden Lohn gehören insbesondere:50
+Zu dem für die Berechnung der Beiträge massgebenden Lohn gehören insbesondere:48
 a.
 
 Zeit-, Stück- (Akkord-) und Prämienlohn, einschliesslich Entschädigungen
 für Überzeitarbeit, Nachtarbeit und Stellvertreterdienst;
 
-b.51 Orts- und Teuerungszulagen;
-c.52 Gratifikationen, Treue- und Leistungsprämien sowie der Wert von Arbeitnehmeraktien, soweit dieser den Erwerbspreis übersteigt und der Arbeitnehmer über die Aktie verfügen kann; bei gebundenen Arbeitnehmeraktien
+b.49 Orts- und Teuerungszulagen;
+c.50 Gratifikationen, Treue- und Leistungsprämien sowie der Wert von Arbeitnehmeraktien, soweit dieser den Erwerbspreis übersteigt und der Arbeitnehmer über die Aktie verfügen kann; bei gebundenen Arbeitnehmeraktien
 bestimmen sich Wert und Zeitpunkt der Einkommensrealisierung nach den
 Vorschriften der direkten Bundessteuer;
-d.53 Entgelte der Kommanditäre, die aus einem Arbeitsverhältnis zur Kommanditgesellschaft fliessen; Gewinnanteile der Arbeitnehmer, soweit sie den Zins
+d.51 Entgelte der Kommanditäre, die aus einem Arbeitsverhältnis zur Kommanditgesellschaft fliessen; Gewinnanteile der Arbeitnehmer, soweit sie den Zins
 einer allfälligen Kapitaleinlage übersteigen;
 e.
 
@@ -509,36 +491,8 @@ g.
 
 Provisionen und Kommissionen;
 
-h.54 Tantiemen, feste Entschädigungen und Sitzungsgelder an die Mitglieder der
+h.52 Tantiemen, feste Entschädigungen und Sitzungsgelder an die Mitglieder der
 Verwaltung und der geschäftsführenden Organe;
-49
-
-50
-51
-52
-53
-54
-
-8
-
-Ursprünglich Art. 6ter. Eingefügt durch Ziff. I der V vom 5. April 1978 (AS 1978 420).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5631).
-Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4711).
-Fassung gemäss Ziff. I 1 der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
-(AS 1972 2507).
-Fassung gemäss Ziff. I der V vom 31. Aug. 1992, in Kraft seit 1. Jan. 1993
-(AS 1992 1830).
-Fassung gemäss Ziff. I der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1976
-(AS 1974 1594).
-Fassung gemäss Ziff. I der V vom 16. Sept. 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 2579).
-
-831.101
-
-AHVV
-
 i.
 
 Einkommen der Behördemitglieder von Bund, Kantonen und der Gemeinden;
@@ -552,8 +506,21 @@ l.
 
 Honorare der Privatdozenten und ähnlich besoldeter Lehrkräfte;
 
-m.55 Leistungen des Arbeitgebers für den Lohnausfall infolge Unfalles oder
+m.53 Leistungen
+
+des Arbeitgebers für den Lohnausfall infolge Unfalles oder
+
 Krankheit;
+
+48
+49
+50
+51
+52
+53
+
+8
+
 n.
 
 Leistungen der Arbeitgeber für den Lohnausfall infolge Militärdienstes;
@@ -562,26 +529,34 @@ o.
 
 Ferien- und Feiertagsentschädigungen;
 
-p.56 Leistungen des Arbeitgebers, die in der Übernahme des Arbeitnehmerbeitrages für die Alters-, Hinterlassenen- und Invalidenversicherung, die Erwerbsersatzordnung und die Arbeitslosenversicherung sowie der Steuern bestehen;
+Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4711).
+Fassung gemäss Ziff. I 1 der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
+(AS 1972 2507).
+Fassung gemäss Ziff. I der V vom 31. Aug. 1992, in Kraft seit 1. Jan. 1993
+(AS 1992 1830).
+Fassung gemäss Ziff. I der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1976
+(AS 1974 1594).
+Fassung gemäss Ziff. I der V vom 16. Sept. 1998, in Kraft seit 1. Jan. 1999
+(AS 1998 2579).
+Fassung gemäss Ziff. I des BRB vom 30. Dez. 1953 (AS 1954 219).
+
+831.101
+
+AHVV
+
+p.54 Leistungen des Arbeitgebers, die in der Übernahme des Arbeitnehmerbeitrages für die Alters-, Hinterlassenen- und Invalidenversicherung, die Erwerbsersatzordnung und die Arbeitslosenversicherung sowie der Steuern bestehen;
 ausgenommen ist die Übernahme der Arbeitnehmerbeiträge auf Naturalleistungen und Globallöhnen;
-q.57 Leistungen des Arbeitgebers bei Beendigung des Arbeitsverhältnisses, soweit sie nicht gemäss Artikel 8bis oder 8ter vom massgebenden Lohn ausgenommen sind; Renten werden in Kapital umgerechnet; das Bundesamt stellt
+q.55 Leistungen des Arbeitgebers bei Beendigung des Arbeitsverhältnisses, soweit sie nicht gemäss Artikel 8bis oder 8ter vom massgebenden Lohn ausgenommen sind; Renten werden in Kapital umgerechnet; das Bundesamt stellt
 dafür verbindliche Tabellen auf.
-Art. 858
+Art. 856
 
 Ausnahmen vom massgebenden Lohn
 
 Nicht zum massgebenden Lohn gehören:
-
-55
-56
-57
-58
-59
-60
-
 a.
 
-reglementarische Beiträge des Arbeitgebers an Vorsorgeeinrichtungen, welche die Voraussetzungen der Steuerbefreiung nach dem DBG59 erfüllen;
+reglementarische Beiträge des Arbeitgebers an Vorsorgeeinrichtungen, welche die Voraussetzungen der Steuerbefreiung nach dem DBG57 erfüllen;
 
 b.
 
@@ -596,10 +571,24 @@ an Hinterlassene von Arbeitnehmern, bei Firmenjubiläen, Verlobung, Hochzeit ode
 d.
 
 Leistungen des Arbeitgebers an Arzt-, Arznei-, Spital- oder Kurkosten, sofern diese nicht durch die obligatorische Krankenpflegeversicherung
-(Art. 25–31 des BG vom 18. März 199460 über die Krankenversicherung –
+(Art. 25–31 des BG vom 18. März 199458 über die Krankenversicherung –
 KVG) gedeckt sind und alle Arbeitnehmer gleich behandelt werden.
 
-Fassung gemäss Ziff. I des BRB vom 30. Dez. 1953 (AS 1954 219).
+Art. 8bis 59
+
+Sozialleistungen bei ungenügender beruflicher Vorsorge
+
+Leistungen des Arbeitgebers bei Beendigung eines mehrjährigen Arbeitsverhältnisses sind für jedes Jahr, in dem der Arbeitnehmer nicht in der beruflichen Vorsorge
+versichert war, bis zur Höhe der im Zeitpunkt der Auszahlung geltenden halben
+minimalen monatlichen Altersrente vom massgebenden Lohn ausgenommen.
+
+54
+55
+56
+57
+58
+59
+
 Eingefügt durch Ziff. I der V vom 5. April 1978 (AS 1978 420). Fassung gemäss Ziff. I
 der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5125).
 Eingefügt durch Ziff. I der V vom 27. Mai 1981 (AS 1981 538). Fassung gemäss Ziff. I
@@ -608,20 +597,16 @@ Fassung gemäss Ziff. I der V vom 16. Sept. 1996, in Kraft seit 1. Jan. 1997
 (AS 1996 2758).
 SR 642.11
 SR 832.10
+Eingefügt durch Ziff. I des BRB vom 10. Mai 1957 (AS 1957 406). Fassung gemäss
+Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5125). Siehe auch die
+SchlB dieser Änd. am Ende dieses Textes.
 
 9
 
 831.101
-Art. 8bis 61
+Art. 8ter 60
 
 Alters- und Hinterlassenenversicherung
-
-Sozialleistungen bei ungenügender beruflicher Vorsorge
-
-Leistungen des Arbeitgebers bei Beendigung eines mehrjährigen Arbeitsverhältnisses sind für jedes Jahr, in dem der Arbeitnehmer nicht in der beruflichen Vorsorge
-versichert war, bis zur Höhe der im Zeitpunkt der Auszahlung geltenden halben
-minimalen monatlichen Altersrente vom massgebenden Lohn ausgenommen.
-Art. 8ter 62
 
 Sozialleistungen bei Entlassungen aus betrieblichen Gründen
 
@@ -635,60 +620,28 @@ betriebliche Gründe gelten Betriebsschliessungen, -zusammenlegungen und
 a.
 
 wenn die Voraussetzungen nach Artikel 53b Absatz 1 Buchstabe a oder b des
-Bundesgesetzes vom 25. Juni 198263 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge für eine Teilliquidation der Vorsorgeeinrichtung,
+Bundesgesetzes vom 25. Juni 198261 über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge für eine Teilliquidation der Vorsorgeeinrichtung,
 welche die obligatorische berufliche Vorsorge durchführt, erfüllt sind; oder
 
 b.
 
 im Falle einer durch Sozialplan geregelten kollektiven Entlassung.
 
-Art. 964
+Art. 962
 
 Unkosten
 
 1 Unkosten sind Auslagen, die dem Arbeitnehmer bei der Ausführung seiner Arbei-
 
-ten entstehen. Unkostenentschädigungen gehören nicht zum massgebenden Lohn.65
+ten entstehen. Unkostenentschädigungen gehören nicht zum massgebenden Lohn.63
 2 Keine Unkostenentschädigungen sind regelmässige Entschädigungen für die Fahrt
 
 des Arbeitnehmers vom Wohnort zum gewöhnlichen Arbeitsort sowie für die übliche
 Verpflegung am Wohnort oder am gewöhnlichen Arbeitsort; sie gehören grundsätzlich zum massgebenden Lohn.
-3 …66
+3 …64
 
-Art. 1067
-
-61
-
-62
-
-63
-64
-65
-66
-67
-
-10
-
-Eingefügt durch Ziff. I des BRB vom 10. Mai 1957 (AS 1957 406). Fassung gemäss
-Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5125). Siehe auch die
-SchlB dieser Änd. am Ende dieses Textes.
-Eingefügt durch Ziff. 1 der V vom 18. Sept. 2000 (AS 2000 2629). Fassung gemäss
-Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5125). Siehe auch die
-SchlB dieser Änd. am Ende dieses Textes.
-SR 831.40
-Fassung gemäss Ziff. I der V vom 16. Sept. 1996, in Kraft seit 1. Jan. 1997
-(AS 1996 2758).
-Zweiter Satz eingefügt durch Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4711).
-Aufgehoben durch Ziff. I der V vom 26. Sept. 2008, mit Wirkung seit 1. Jan. 2009
-(AS 2008 4711).
-Aufgehoben durch Ziff. I der V vom 26. Sept. 1994 (AS 1994 2162).
-
-831.101
-
-AHVV
-
-Art. 1168
+Art. 1065
+Art. 1166
 
 Verpflegung und Unterkunft
 
@@ -700,6 +653,36 @@ werden mit 33 Franken im Tag bewertet. Vorbehalten bleibt Artikel 14.
 2 Gewährt der Arbeitgeber nicht volle Verpflegung und Unterkunft, so ist der Ansatz
 
 wie folgt aufzuteilen:
+
+60
+
+61
+62
+63
+64
+65
+66
+
+10
+
+Eingefügt durch Ziff. 1 der V vom 18. Sept. 2000 (AS 2000 2629). Fassung gemäss
+Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5125). Siehe auch die
+SchlB dieser Änd. am Ende dieses Textes.
+SR 831.40
+Fassung gemäss Ziff. I der V vom 16. Sept. 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 2758).
+Zweiter Satz eingefügt durch Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4711).
+Aufgehoben durch Ziff. I der V vom 26. Sept. 2008, mit Wirkung seit 1. Jan. 2009
+(AS 2008 4711).
+Aufgehoben durch Ziff. I der V vom 26. Sept. 1994 (AS 1994 2162).
+Fassung gemäss Ziff. I der V vom 22. Sept. 2006, in Kraft seit 1. Jan. 2007
+(AS 2006 4141).
+
+831.101
+
+AHVV
+
 Franken
 
 Frühstück
@@ -718,14 +701,14 @@ Unterkunft
 
 11.50
 
-Art. 1269
-Art. 1370
+Art. 1267
+Art. 1368
 
 Anders geartetes Naturaleinkommen
 
 Der Wert anders gearteten Naturaleinkommens ist von Fall zu Fall den Umständen
 entsprechend von der Ausgleichskasse zu schätzen.
-Art. 1471
+Art. 1469
 
 Mitarbeitende Familienmitglieder
 
@@ -737,17 +720,9 @@ AHVG.
 
 Naturaleinkommen mitarbeitender Familienmitglieder wird nach den Artikeln 11 und 13 bewertet.
 
-3 Sofern
+3 Sofern das Bar- und Naturaleinkommen mitarbeitender Familienmitglieder in der
 
-das Bar- und Naturaleinkommen mitarbeitender Familienmitglieder die
-nachfolgenden Ansätze nicht erreicht, werden die Beiträge bemessen auf Grund
-eines monatlichen Globaleinkommens von:
-
-68
-69
-70
-71
-
+Landwirtschaft die nachfolgenden Ansätze nicht erreicht, werden die Beiträge bemessen aufgrund eines monatlichen Globaleinkommens von:70
 a.
 
 2070 Franken für allein stehende mitarbeitende Familienmitglieder;
@@ -757,54 +732,56 @@ b.
 3060 Franken für verheiratete mitarbeitende Familienmitglieder; arbeiten
 beide Ehegatten im Betrieb voll mit, so gilt für jeden der Ansatz von Buchstabe a.
 
-Fassung gemäss Ziff. I der V vom 22. Sept. 2006, in Kraft seit 1. Jan. 2007
-(AS 2006 4141).
+Art. 1571
+
+Trinkgelder
+
+1–2 …72
+3 Die Trinkgelder der Arbeitnehmer im Transportgewerbe werden soweit zum mass-
+
+gebenden Lohn gezählt, als darauf in der obligatorischen Unfallversicherung Prämien erhoben werden.
+67
+68
+69
+70
+71
+72
+
 Aufgehoben durch Ziff. I der V vom 26. Sept. 1994 (AS 1994 2162).
 Fassung gemäss Ziff. I des BRB vom 4. Juli 1961, in Kraft seit 1. Jan. 1962
 (AS 1961 495).
 Fassung gemäss Ziff. I der V vom 22. Sept. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4141).
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4759).
+Fassung gemäss Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
+Aufgehoben durch Ziff. I der V vom 7. Dez. 1981 (AS 1981 2042).
 
 11
 
 831.101
-Art. 1572
+Art. 1673
 
 Alters- und Hinterlassenenversicherung
 
-Trinkgelder
-
-1–2 …73
-3 Die Trinkgelder der Arbeitnehmer im Transportgewerbe werden soweit zum mass-
-
-gebenden Lohn gezählt, als darauf in der obligatorischen Unfallversicherung Prämien erhoben werden.
-Art. 1674
-
 Beiträge der Arbeitnehmer nicht beitragspflichtiger Arbeitgeber
 
-1 Beträgt der massgebende Lohn eines Arbeitnehmers, dessen Arbeitgeber nicht der
-
-Beitragspflicht untersteht, weniger als 55 700 Franken im Jahr, so werden seine
-Beiträge nach Artikel 21 berechnet. Für die Festsetzung und die Ermittlung der
-Beiträge gelten die Artikel 22–27 sinngemäss.75
-2 Hat der Arbeitgeber dem Beitragsbezug nach Artikel 14 Absatz 1 AHVG zuge-
-
-stimmt, so ist die sinkende Skala von Artikel 21 nicht anwendbar.76
+Für die Festsetzung und die Ermittlung der Beiträge gelten die Artikel 22–27 sinngemäss. Vorbehalten bleibt Artikel 6 Absatz 2 AHVG.
 
 II. Beiträge vom Einkommen aus selbständiger Erwerbstätigkeit
 1. Allgemeines
-Art. 1777
+Art. 1774
 
 Begriff des Einkommens aus selbständiger Erwerbstätigkeit
 
 Als Einkommen aus selbständiger Erwerbstätigkeit im Sinne von Artikel 9 Absatz 1
 AHVG gelten alle in selbständiger Stellung erzielten Einkünfte aus einem Handels-,
 Industrie-, Gewerbe-, Land- und Forstwirtschaftsbetrieb, aus einem freien Beruf,
-sowie aus jeder anderen selbständigen Erwerbstätigkeit, einschliesslich der Kapitalund Überführungsgewinne nach Artikel 18 Absatz 2 DBG78 und der Gewinne aus
+sowie aus jeder anderen selbständigen Erwerbstätigkeit, einschliesslich der Kapitalund Überführungsgewinne nach Artikel 18 Absatz 2 DBG75 und der Gewinne aus
 der Veräusserung von land- und forstwirtschaftlichen Grundstücken nach Artikel 18
 Absatz 4 DBG, mit Ausnahme der Einkünfte aus zu Geschäftsvermögen erklärten
 Beteiligungen nach Artikel 18 Absatz 2 DBG.
-Art. 1879
+Art. 1876
 
 Abzüge vom Einkommen
 
@@ -812,44 +789,40 @@ Abzüge vom Einkommen
 
 e AHVG zulässigen Abzüge sind die Vorschriften über die direkte Bundessteuer
 massgebend.
-72
+1bis Die Geschäftsverluste nach Artikel 9 Absatz 2 Buchstabe c AHVG können
+abgezogen werden, wenn sie im jeweiligen und dem unmittelbar vorangegangenen
+Beitragsjahr eingetreten und verbucht worden sind.77
+2 Der Zinssatz nach Artikel 9 Absatz 2 Buchstabe f AHVG entspricht der jährlichen
+
+Durchschnittsrendite der Anleihen in Schweizer Franken der nicht öffentlichen
+inländischen Schuldner gemäss Statistik der Schweizerischen Nationalbank, aufoder abgerundet auf das nächste halbe Prozent. Das Eigenkapital wird auf die nächsten 1000 Franken aufgerundet.78
+
 73
 74
 75
 76
 77
 78
-79
 
 12
 
-Fassung gemäss Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
-Aufgehoben durch Ziff. I der V vom 7. Dez. 1981 (AS 1981 2042).
-Fassung gemäss Ziff. I der V vom 13. Sept. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 4376).
-Fassung gemäss Ziff. I der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 4573).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4759).
 Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 1441). Siehe dazu die SchlB. am Ende dieses Textes.
 SR 642.11
 Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 1441).
+Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5125). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4759).
 
 831.101
 
 AHVV
 
-1bis Die Geschäftsverluste nach Artikel 9 Absatz 2 Buchstabe c AHVG können
-abgezogen werden, wenn sie im jeweiligen und dem unmittelbar vorangegangenen
-Beitragsjahr eingetreten und verbucht worden sind.80
-2 Der nach Artikel 9 Absatz 2 Buchstabe f AHVG vom Einkommen abzuziehende
-
-Zins des im Betrieb investierten Eigenkapitals entspricht der jährlichen Durchschnittsrendite der Anleihen in Schweizer Franken der nicht öffentlichen inländischen Schuldner gemäss Statistik der Schweizerischen Nationalbank. Der Zinssatz
-wird auf das nächste halbe Prozent auf- oder abgerundet. Das Eigenkapital wird auf
-die nächsten 1000 Franken aufgerundet.
-Art. 1981
+Art. 1979
 
 Geringfügiger Nebenerwerb aus selbstständiger Erwerbstätigkeit
 
@@ -864,12 +837,12 @@ Beitragspflichtige Personen
 Erwerbstätigkeit sind vom Eigentümer, bei Pacht oder Nutzniessung vom Pächter
 oder Nutzniesser zu entrichten. In Zweifelsfällen hat derjenige die Beiträge zu entrichten, der für das entsprechende Einkommen steuerpflichtig ist oder, wenn dafür
 keine Steuerpflicht besteht, den Betrieb auf eigene Rechnung führt.
-2 …82
+2 …80
 3 Die Teilhaber von Kollektiv- und Kommanditgesellschaften sowie von anderen auf
 
 einen Erwerbszweck gerichteten Personengesamtheiten ohne juristische Persönlichkeit haben die Beiträge von ihrem Anteil am Einkommen der Personengesamtheit zu
-entrichten.83
-Art. 2184
+entrichten.81
+Art. 2182
 
 Sinkende Beitragsskala für Selbstständigerwerbende
 
@@ -878,15 +851,61 @@ Sinkende Beitragsskala für Selbstständigerwerbende
 das Einkommen aus selbstständiger Erwerbstätigkeit mindestens 9300
 Franken, aber weniger als 55 700 Franken im Jahr, so werden die Beiträge wie folgt
 berechnet:
+Jährliches Erwerbseinkommen in Franken
+von mindestens
 
+aber weniger als
+
+9 300
+16 900
+21 200
+23 500
+25 800
+28 100
+30 400
+32 700
+35 000
+37 300
+39 600
+41 900
+44 200
+
+16 900
+21 200
+23 500
+25 800
+28 100
+30 400
+32 700
+35 000
+37 300
+39 600
+41 900
+44 200
+46 500
+
+79
 80
 81
 82
-83
-84
 
-Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5125). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+Beitragsansatz in Prozenten
+des Erwerbseinkommens
+
+4,2
+4,3
+4,4
+4,5
+4,6
+4,7
+4,9
+5,1
+5,3
+5,5
+5,7
+5,9
+6,2
+
 Fassung gemäss Ziff. I der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 4573).
 Aufgehoben durch Ziff. I des BRB vom 10. März 1957 (AS 1957 406).
@@ -906,37 +925,11 @@ von mindestens
 
 aber weniger als
 
-9 300
-16 900
-21 200
-23 500
-25 800
-28 100
-30 400
-32 700
-35 000
-37 300
-39 600
-41 900
-44 200
 46 500
 48 800
 51 100
 53 400
 
-16 900
-21 200
-23 500
-25 800
-28 100
-30 400
-32 700
-35 000
-37 300
-39 600
-41 900
-44 200
-46 500
 48 800
 51 100
 53 400
@@ -945,19 +938,6 @@ aber weniger als
 Beitragsansatz in Prozenten
 des Erwerbseinkommens
 
-4,2
-4,3
-4,4
-4,5
-4,6
-4,7
-4,9
-5,1
-5,3
-5,5
-5,7
-5,9
-6,2
 6,5
 6,8
 7,1
@@ -965,8 +945,8 @@ des Erwerbseinkommens
 
 2 Beträgt das nach Artikel 6quater anrechenbare Einkommen weniger als 9300 Franken, so hat der Versicherte einen Beitrag von 4,2 Prozent zu entrichten.
 
-2. Festsetzung und Ermittlung der Beiträge85
-Art. 2286
+2. Festsetzung und Ermittlung der Beiträge83
+Art. 2284
 
 Beitragsjahr und zeitliche Bemessung der Beiträge
 
@@ -975,11 +955,26 @@ Beitragsjahr und zeitliche Bemessung der Beiträge
 Kalenderjahr.
 2 Für die Bemessung der Beiträge massgebend ist das Einkommen nach dem Ergeb-
 
-nis des im Beitragsjahr abgeschlossenen Geschäftsjahres und das am Ende des Geschäftsjahres im Betrieb investierte Eigenkapital.87
+nis des im Beitragsjahr abgeschlossenen Geschäftsjahres und das am Ende des Geschäftsjahres im Betrieb investierte Eigenkapital.85
 3 Stimmt das Geschäftsjahr nicht mit dem Beitragsjahr überein, so wird das Ein-
 
-kommen nicht zwischen den Beitragsjahren aufgeteilt. Vorbehalten bleibt Absatz 4.88
+kommen nicht zwischen den Beitragsjahren aufgeteilt. Vorbehalten bleibt Absatz 4.86
+4 Wird in einem Beitragsjahr kein Geschäftsabschluss erstellt, ist das Einkommen
 
+des Geschäftsjahres entsprechend seiner Dauer auf die Beitragsjahre aufzuteilen.
+5 Das Einkommen wird nicht in ein Jahreseinkommen umgerechnet.87
+
+Art. 2388
+
+Ermittlung des Einkommens und des Eigenkapitals
+
+1 Die kantonalen Steuerbehörden ermitteln das für die Bemessung der Beiträge mass-
+
+gebende Erwerbseinkommen auf Grund der rechtskräftigen Veranlagung für die
+direkte Bundessteuer, das im Betrieb investierte Eigenkapital auf Grund der entspre-
+
+83
+84
 85
 86
 87
@@ -995,32 +990,24 @@ Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4711).
 Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4711).
+Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4711).
+Fassung gemäss Ziff. I des BRB vom 19. Nov. 1965, in Kraft seit 1. Jan. 1966
+(AS 1965 1021).
 
 831.101
 
 AHVV
 
-4 Wird in einem Beitragsjahr kein Geschäftsabschluss erstellt, ist das Einkommen
-
-des Geschäftsjahres entsprechend seiner Dauer auf die Beitragsjahre aufzuteilen.
-5 Das Einkommen wird nicht in ein Jahreseinkommen umgerechnet.89
-
-Art. 2390
-
-Ermittlung des Einkommens und des Eigenkapitals
-
-1 Die kantonalen Steuerbehörden ermitteln das für die Bemessung der Beiträge mass-
-
-gebende Erwerbseinkommen auf Grund der rechtskräftigen Veranlagung für die
-direkte Bundessteuer, das im Betrieb investierte Eigenkapital auf Grund der entsprechenden rechtskräftigen kantonalen Veranlagung unter Berücksichtigung der interkantonalen Repartitionswerte.91
+chenden rechtskräftigen kantonalen Veranlagung unter Berücksichtigung der interkantonalen Repartitionswerte.89
 2 Liegt eine rechtskräftige Veranlagung für die direkte Bundessteuer nicht vor, so
 
 werden die massgebenden Steuerfaktoren der rechtskräftigen Veranlagung für die
 kantonale Einkommenssteuer, und, bei deren Fehlen, der überprüften Deklaration für
-die direkte Bundessteuer entnommen.92
+die direkte Bundessteuer entnommen.90
 3 Bei Nachsteuerverfahren gelten die Bestimmungen der Absätze 1 und 2 sinnge-
 
-mäss.93
+mäss.91
 4 Die Angaben der kantonalen Steuerbehörden sind für die Ausgleichskassen ver-
 
 bindlich.
@@ -1028,29 +1015,34 @@ bindlich.
 
 gleichskassen das für die Beitragsfestsetzung massgebende Erwerbseinkommen und
 das im Betrieb investierte Eigenkapital auf Grund der ihnen zur Verfügung stehenden Daten selbst einzuschätzen. Die Beitragspflichtigen haben den Ausgleichskassen
-die erforderlichen Auskünfte zu erteilen und auf Verlangen Unterlagen einzureichen.94
+die erforderlichen Auskünfte zu erteilen und auf Verlangen Unterlagen einzureichen.92
 
-…95
-Art. 2496
+…93
+Art. 2494
 
 Akontobeiträge
 
 1 Im laufenden Beitragsjahr haben die Beitragspflichtigen periodisch Akontobeiträge
 
 zu leisten.
+2 Die Ausgleichskassen bestimmen die Akontobeiträge auf Grund des voraussicht-
+
+lichen Einkommens des Beitragsjahres. Sie können dabei vom Einkommen ausgehen, das der letzten Beitragsverfügung zu Grunde lag, es sei denn der Beitragspflichtige mache glaubhaft, dieses entspreche offensichtlich nicht dem voraussichtlichen
+Einkommen.
+3 Zeigt sich während oder nach Ablauf des Beitragsjahres, dass das Einkommen
+
+wesentlich vom voraussichtlichen Einkommen abweicht, so passen die Ausgleichskassen die Akontobeiträge an.
+4 Die Beitragspflichtigen haben den Ausgleichskassen die für die Festsetzung der
+
+Akontobeiträge erforderlichen Auskünfte zu erteilen, Unterlagen auf Verlangen einzureichen und wesentliche Abweichungen vom voraussichtlichen Einkommen zu
+melden.
 89
 90
 91
 92
 93
 94
-95
-96
 
-Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4711).
-Fassung gemäss Ziff. I des BRB vom 19. Nov. 1965, in Kraft seit 1. Jan. 1966
-(AS 1965 1021).
 Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 1441).
 Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
@@ -1069,22 +1061,11 @@ Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
 
 Alters- und Hinterlassenenversicherung
 
-2 Die Ausgleichskassen bestimmen die Akontobeiträge auf Grund des voraussicht-
-
-lichen Einkommens des Beitragsjahres. Sie können dabei vom Einkommen ausgehen, das der letzten Beitragsverfügung zu Grunde lag, es sei denn der Beitragspflichtige mache glaubhaft, dieses entspreche offensichtlich nicht dem voraussichtlichen
-Einkommen.
-3 Zeigt sich während oder nach Ablauf des Beitragsjahres, dass das Einkommen
-
-wesentlich vom voraussichtlichen Einkommen abweicht, so passen die Ausgleichskassen die Akontobeiträge an.
-4 Die Beitragspflichtigen haben den Ausgleichskassen die für die Festsetzung der
-
-Akontobeiträge erforderlichen Auskünfte zu erteilen, Unterlagen auf Verlangen einzureichen und wesentliche Abweichungen vom voraussichtlichen Einkommen zu
-melden.
 5 Werden innert Frist die erforderlichen Auskünfte nicht erteilt, die Unterlagen nicht
 
 eingereicht oder die Akontobeiträge nicht bezahlt, so setzen die Ausgleichskassen
 die geschuldeten Akontobeiträge in einer Verfügung fest.
-Art. 2597
+Art. 2595
 
 Festsetzung und Ausgleich
 
@@ -1099,35 +1080,18 @@ von den Beitragspflichtigen zu wenig entrichteten Beiträge sind innert
 3 Zuviel entrichtete Beiträge haben die Ausgleichskassen zurückzuerstatten oder zu
 
 verrechnen.
-Art. 2698
+Art. 2696
 
-…99
-Art. 27100
+…97
+Art. 2798
 
 Meldungen der Steuerbehörden
 
-1 Die Ausgleichskassen verlangen für die ihnen angeschlossenen Selbständigerwer-
+1 Die Ausgleichskassen verlangen für die ihnen angeschlossenen Selbstständiger-
 
-benden von den kantonalen Steuerbehörden die für die Berechnung der Beiträge
-erforderlichen Angaben. In Abzug gebrachte Beiträge an die Alters-, Hinterlassenenund Invalidenversicherung sowie an die Erwerbsersatzordnung sind von den Steuerbehörden wieder aufzurechnen. Das Bundesamt erlässt Weisungen über die erforderlichen Angaben und das Meldeverfahren.
-
-97
-
-Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 1441).
-98
-Aufgehoben durch Ziff. I der V vom 1. März 2000 (AS 2000 1441).
-99
-Titel aufgehoben durch Ziff. I der V vom 1. März 2000 (AS 2000 1441).
-100 Aufgehoben durch Ziff. I des BRB vom 20. April 1951 (AS 1951 394). Fassung gemäss
-Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 1441).
-
-16
-
-831.101
-
-AHVV
-
+werbenden von den kantonalen Steuerbehörden die für die Berechnung der Beiträge
+erforderlichen Angaben. Das Bundesamt erlässt Weisungen über die erforderlichen
+Angaben und das Meldeverfahren.99
 2 Die kantonalen Steuerbehörden übermitteln die Angaben für jedes Steuerjahr lau-
 
 fend den Ausgleichskassen.
@@ -1138,9 +1102,32 @@ Angaben gegebenenfalls an die zuständige Ausgleichskasse weiter.
 4 Steuerbehörden, welche die Meldungen über die zentrale Informatik- und Kommu-
 
 nikationsplattform des Bundes Sedex übermitteln, erhalten für jeden Selbstständigerwerbenden pro Beitragsjahr eine Vergütung von 7 Franken aus dem Ausgleichsfonds der Alters- und Hinterlassenenversicherung. Das Bundesamt berechnet die
-Vergütungen für die jeweiligen kantonalen Steuerbehörden.101
+Vergütungen für die jeweiligen kantonalen Steuerbehörden.100
 
-B. Die Beiträge der Nichterwerbstätigen102
+95
+
+Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 1441).
+96
+Aufgehoben durch Ziff. I der V vom 1. März 2000 (AS 2000 1441).
+97
+Titel aufgehoben durch Ziff. I der V vom 1. März 2000 (AS 2000 1441).
+98
+Aufgehoben durch Ziff. I des BRB vom 20. April 1951 (AS 1951 394). Fassung gemäss
+Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 1441).
+99
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4759).
+100 Fassung gemäss Ziff. I der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 4573). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+
+16
+
+831.101
+
+AHVV
+
+B. Die Beiträge der Nichterwerbstätigen101
 Art. 28
 
 Bemessung der Beiträge
@@ -1149,8 +1136,8 @@ Bemessung der Beiträge
 
 von 387 Franken (Art. 10 Abs. 2 AHVG) vorgesehen ist, bemessen sich aufgrund
 ihres Vermögens und Renteneinkommens. Nicht zum Renteneinkommen gehören die
-Renten nach den Artikeln 36 und 39 IVG103. Berechnet werden die Beiträge wie
-folgt:
+Renten nach den Artikeln 36 und 39 IVG102. Die Beiträge werden wie folgt
+berechnet:
 Vermögen bzw. mit 20 multipliziertes
 jährliches Renteneinkommen
 
@@ -1167,33 +1154,59 @@ Franken
 
 387
 420
-2856
-8400
+2 856
+19 350
 
 –
 84
 126
-–.104
+–.103
 
 weniger als
 
 300 000
 300 000
 1 750 000
-4 000 000 und mehr
+8 300 000 und mehr
 
 2 Verfügt ein Nichterwerbstätiger gleichzeitig über Vermögen und Renteneinkommen, so wird der mit 20 multiplizierte jährliche Rentenbetrag zum Vermögen hinzugerechnet.
-3 Für die Berechnung des Beitrages ist das Vermögen einschliesslich des mit 20 multiplizierten jährlichen Rentenbetrages auf die nächsten 50000 Franken abzurunden.
+3 Für die Berechnung des Beitrages ist das Vermögen einschliesslich des mit 20 mul-
+
+tiplizierten jährlichen Rentenbetrages auf die nächsten 50000 Franken abzurunden.
+4 Ist eine verheiratete Person als Nichterwerbstätige beitragspflichtig, so bemessen
+
+sich ihre Beiträge aufgrund der Hälfte des ehelichen Vermögens und Renteneinkommens. Dies gilt ebenfalls für das ganze Kalenderjahr der Heirat. Im ganzen
+Kalenderjahr der Scheidung bemessen sich die Beiträge nach Absatz 1. Dasselbe gilt
+für die Zeit nach der Verwitwung.104
+4bis …105
+5 Nichterwerbstätige Ehegatten, deren Beiträge nicht als bezahlt gelten (Art. 3 Abs. 3
+
+AHVG), haben sich bei der zuständigen Ausgleichskasse zu melden.106
+6 Nichterwerbstätige,
+
+die Leistungen nach dem Bundesgesetz vom 6. Oktober
+2006107 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversi-
 
 101
+102
+103
+104
+105
+106
+107
 
-Fassung gemäss Ziff. I der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 4573). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-102 Ursprünglich Tit. vor Art. 27; hierher versetzt gemäss Ziff. II Abs. 2 des BRB
+Ursprünglich Tit. vor Art. 27; hierher versetzt gemäss Ziff. II Abs. 2 des BRB
 vom 19. Nov. 1965, in Kraft seit 1. Jan. 1966 (AS 1965 1021).
-103 SR 831.20
-104 Fassung gemäss Ziff. I der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 4573).
+SR 831.20
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4759).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995 (AS 1996 668). Fassung gemäss Ziff. I
+der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3337).
+Eingefügt durch Ziff. I der V vom 20. Sept. 2002 (AS 2002 3337). Aufgehoben durch
+Ziff. I der V vom 19. Okt. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 4759).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+SR 831.30
 
 17
 
@@ -1201,24 +1214,10 @@ vom 19. Nov. 1965, in Kraft seit 1. Jan. 1966 (AS 1965 1021).
 
 Alters- und Hinterlassenenversicherung
 
-4 Ist eine verheiratete Person als Nichterwerbstätige beitragspflichtig, so bemessen
-
-sich ihre Beiträge aufgrund der Hälfte des ehelichen Vermögens und Renteneinkommens. Dies gilt ebenfalls für das ganze Kalenderjahr der Heirat. Im ganzen
-Kalenderjahr der Scheidung bemessen sich die Beiträge nach Absatz 1. Dasselbe gilt
-für die Zeit nach der Verwitwung.105
-4bis Unter den Voraussetzungen von Artikel 3 Absatz 3 AHVG gelten die Beiträge
-nichterwerbstätiger Personen auch für das ganze Kalenderjahr als bezahlt, in dem
-ihre Ehe geschlossen oder aufgelöst wird.106
-5 Nichterwerbstätige Ehegatten, deren Beiträge nicht als bezahlt gelten (Art. 3 Abs. 3
-
-AHVG), haben sich bei der zuständigen Ausgleichskasse zu melden.107
-6 Nichterwerbstätige,
-
-die Leistungen nach dem Bundesgesetz vom 6. Oktober
-2006108 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung beziehen, bezahlen den Mindestbeitrag, es sei denn, die Berücksichtigung
+cherung beziehen, bezahlen den Mindestbeitrag, es sei denn, die Berücksichtigung
 des Mindestbeitrags sei bei der Berechnung der jährlichen Ergänzungsleistungen für
-einen Einnahmenüberschuss ausschlaggebend.109
-Art. 28bis 110
+einen Einnahmenüberschuss ausschlaggebend.108
+Art. 28bis 109
 
 Personen, die nicht dauernd voll erwerbstätig sind
 
@@ -1230,7 +1229,7 @@ nach Artikel 28 entsprechen. Ihre Beiträge vom Erwerbseinkommen müssen auf
 jeden Fall den Mindestbeitrag nach Artikel 28 erreichen.
 2 Besteht eine Beitragspflicht wie für Nichterwerbstätige, so ist Artikel 30 anwendbar.
 
-Art. 29111
+Art. 29110
 
 Beitragsjahr und Bemessungsgrundlagen
 
@@ -1240,25 +1239,30 @@ Kalenderjahr.
 2 Die Beiträge bemessen sich aufgrund des im Beitragsjahr erzielten Renteneinkom-
 
 mens und des Vermögens am 31. Dezember. Das Renteneinkommen wird nicht in
-ein Jahreseinkommen umgerechnet. Vorbehalten bleibt Absatz 6.112
-105
-106
-107
+ein Jahreseinkommen umgerechnet. Vorbehalten bleibt Absatz 6.111
+3 Die kantonalen Steuerbehörden ermitteln das für die Beitragsbemessung mass-
+
+gebende Vermögen auf Grund der entsprechenden rechtskräftigen kantonalen Veranlagung. Sie berücksichtigen dabei die interkantonalen Repartitionswerte.
+4 Die Ausgleichskassen ermitteln das Renteneinkommen; sie arbeiten dabei mit den
+
+kantonalen Steuerbehörden zusammen.
+5 Der für die Besteuerung nach dem Aufwand nach Artikel 14 DBG112 geschätzte
+
+Aufwand ist dem Renteneinkommen gleichzusetzen. Die betreffenden Veranlagungen für die direkte Bundessteuer sind für die Ausgleichskassen verbindlich.
+6 Bei einer Beitragspflicht von weniger als einem Jahr werden die Beiträge im Ver-
+
+hältnis zur Dauer der Beitragspflicht erhoben. Massgebend für die Beitragsbemessung sind das auf ein Jahreseinkommen umgerechnete Renteneinkommen und das
+von den Steuerbehörden für dieses Kalenderjahr ermittelte Vermögen. Auf Verlangen des Versicherten wird auf das Vermögen am Ende der Beitragspflicht abgestellt,
+falls dieses vom Vermögen, das die Steuerbehörden ermittelt haben, erheblich abweicht.113
 108
 109
 110
 111
 112
+113
 
 18
 
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995 (AS 1996 668). Fassung gemäss Ziff. I
-der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3337).
-Eingefügt durch Ziff. I der V vom 20. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3337).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-SR 831.30
 Eingefügt durch Ziff. I der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 4573).
 Eingefügt durch Ziff. I der V vom 5. April 1978 (AS 1978 420). Fassung gemäss Ziff. I
@@ -1267,30 +1271,19 @@ Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 1441).
 Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Jan. 2009
 (AS 2008 4711).
+SR 642.11
+Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Jan. 2009
+(AS 2008 4711).
 
 831.101
 
 AHVV
 
-3 Die kantonalen Steuerbehörden ermitteln das für die Beitragsbemessung mass-
-
-gebende Vermögen auf Grund der entsprechenden rechtskräftigen kantonalen Veranlagung. Sie berücksichtigen dabei die interkantonalen Repartitionswerte.
-4 Die Ausgleichskassen ermitteln das Renteneinkommen; sie arbeiten dabei mit den
-
-kantonalen Steuerbehörden zusammen.
-5 Der für die Besteuerung nach dem Aufwand nach Artikel 14 DBG113 geschätzte
-
-Aufwand ist dem Renteneinkommen gleichzusetzen. Die betreffenden Veranlagungen für die direkte Bundessteuer sind für die Ausgleichskassen verbindlich.
-6 Bei einer Beitragspflicht von weniger als einem Jahr werden die Beiträge im Ver-
-
-hältnis zur Dauer der Beitragspflicht erhoben. Massgebend für die Beitragsbemessung sind das auf ein Jahreseinkommen umgerechnete Renteneinkommen und das
-von den Steuerbehörden für dieses Kalenderjahr ermittelte Vermögen. Auf Verlangen des Versicherten wird auf das Vermögen am Ende der Beitragspflicht abgestellt,
-falls dieses vom Vermögen, das die Steuerbehörden ermittelt haben, erheblich abweicht.114
 7 Im Übrigen gelten für die Festsetzung und die Ermittlung der Beiträge die Arti-
 
 kel 22–27 sinngemäss. Die Vergütung nach Artikel 27 Absatz 4 wird für jeden
-Nichterwerbstätigen ausgerichtet, der mehr als den Mindestbeitrag schuldet.115
-Art. 29bis 116
+Nichterwerbstätigen ausgerichtet, der mehr als den Mindestbeitrag schuldet.114
+Art. 29bis 115
 
 Meldung der Studierenden durch die Lehranstalten
 
@@ -1311,25 +1304,7 @@ Kalenderjahres.
 4 Setzt der Eintritt in die Lehranstalt eine Erwerbstätigkeit der Studierenden voraus,
 
 so entfällt die Meldepflicht.
-
-113
-114
-
-SR 642.11
-Fassung gemäss Ziff. I der V vom 26. Sept. 2008, in Kraft seit 1. Jan. 2009
-(AS 2008 4711).
-115 Eingefügt durch Ziff. I der V vom 26. Sept. 2008 (AS 2008 4711). Fassung gemäss Ziff. I
-der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 4573). Siehe auch die
-SchlB dieser Änd. am Ende dieses Textes.
-116 Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-
-19
-
-831.101
-Art. 29ter 117
-
-Alters- und Hinterlassenenversicherung
+Art. 29ter 116
 
 Bezug der Beiträge durch die Lehranstalten
 
@@ -1352,7 +1327,22 @@ der Ausgleichskasse bei Unstimmigkeiten Einsicht in die massgebenden Akten zu ge
 
 2 Kann die Lehranstalt den Beitragsbezug nicht gewährleisten, löst die Ausgleichskasse die Vereinbarung auf.
 
-Art. 30118
+114
+
+Eingefügt durch Ziff. I der V vom 26. Sept. 2008 (AS 2008 4711). Fassung gemäss Ziff. I
+der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 4573). Siehe auch die
+SchlB dieser Änd. am Ende dieses Textes.
+115 Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+116 Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+
+19
+
+831.101
+Art. 30117
+
+Alters- und Hinterlassenenversicherung
 
 Anrechnung der Beiträge vom Erwerbseinkommen
 
@@ -1363,43 +1353,20 @@ wurden, an die Beiträge angerechnet werden, die sie als Nichterwerbstätige zu 
 2 Nichterwerbstätige, die die Anrechnung verlangen, müssen die Beiträge, die von
 
 ihrem Erwerbseinkommen bezahlt wurden, der Ausgleichskasse gegenüber nachweisen, der sie als Nichterwerbstätige angeschlossen sind.
-3 …119
+3 …118
 
 C. Herabsetzung und Erlass der Beiträge für Selbständigerwerbende
-und Nichterwerbstätige120
+und Nichterwerbstätige119
 Art. 31
 
-Herabsetzung der Beiträge121
+Herabsetzung der Beiträge120
 
 1 Beitragspflichtige, die Anspruch auf Herabsetzung des Beitrages erheben, haben
 
 ihrer Ausgleichskasse ein schriftliches Gesuch und die zu dessen Beurteilung notwendigen Unterlagen einzureichen und glaubhaft zu machen, dass ihnen die Bezahlung des vollen Beitrages nicht zugemutet werden kann.
-
-117
-118
-119
-120
-121
-
-20
-
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Aufgehoben durch Ziff. I des BRB vom 20. April 1951 (AS 1951 394). Fassung gemäss
-Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
-Aufgehoben durch Ziff. I der V vom 16. Sept. 1996 (AS 1996 2758).
-Ursprünglich Tit. vor Art. 30; hierher versetzt gemäss Ziff. I der V vom 5. April 1978,
-in Kraft seit 1. Jan. 1979 (AS 1978 420).
-Fassung gemäss Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
-(AS 1951 394).
-
-831.101
-
-AHVV
-
 2 Die Herabsetzung wird von der Ausgleichskasse nach Durchführung der notwendi-
 
-gen Erhebungen verfügt.122
+gen Erhebungen verfügt.121
 Art. 32
 
 Erlass der Beiträge
@@ -1411,38 +1378,72 @@ bezeichnete Behörde zur Vernehmlassung weiterzuleiten.
 2 Auf Grund der Vernehmlassung der vom Wohnsitzkanton bezeichneten Behörde
 
 entscheidet die Ausgleichskasse über das Erlassgesuch. Der Erlass kann für höchstens zwei Jahre bewilligt werden.
+
+117
+118
+119
+120
+121
+
+20
+
+Aufgehoben durch Ziff. I des BRB vom 20. April 1951 (AS 1951 394). Fassung gemäss
+Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
+Aufgehoben durch Ziff. I der V vom 16. Sept. 1996 (AS 1996 2758).
+Ursprünglich Tit. vor Art. 30; hierher versetzt gemäss Ziff. I der V vom 5. April 1978,
+in Kraft seit 1. Jan. 1979 (AS 1978 420).
+Fassung gemäss Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
+(AS 1951 394).
+Fassung gemäss Ziff. I des BRB vom 4. Juli 1961, in Kraft seit 1. Jan. 1962
+(AS 1961 495). Satz 2 aufgehoben durch Ziff. I 1 der V vom 11. Okt. 1972
+(AS 1972 2507).
+
+831.101
+
+AHVV
+
 3 Die Erlassverfügung ist auch dem Wohnsitzkanton zuzustellen. Dieser ist befugt,
 
-Einsprache nach Artikel 52 ATSG zu erheben oder die Rechtsmittel nach den Artikeln 56 und 62 ATSG zu ergreifen.123
-4 …124
+Einsprache nach Artikel 52 ATSG zu erheben oder die Rechtsmittel nach den Artikeln 56 und 62 ATSG zu ergreifen.122
+4 …123
 
 D. Die Beiträge der Arbeitgeber
-Art. 33125
+Art. 33124
 
 Ausnahmen von der Beitragspflicht
 
 Von der Beitragspflicht als Arbeitgeber sind ausgenommen:
-a.126 die in Artikel 2 des Gaststaatgesetzes vom 22. Juni 2007127 genannten diplomatischen Missionen, die ständigen Vertretungen oder anderen Vertretungen bei zwischenstaatlichen Organisationen, die Sondermissionen sowie
+a.125 die in Artikel 2 des Gaststaatgesetzes vom 22. Juni 2007126 genannten diplomatischen Missionen, die ständigen Vertretungen oder anderen Vertretungen bei zwischenstaatlichen Organisationen, die Sondermissionen sowie
 die konsularischen Posten;
-b.128 die institutionellen Begünstigten nach Artikel 2 Absatz 1 Buchstaben a, b, i,
+b.127 die institutionellen Begünstigten nach Artikel 2 Absatz 1 Buchstaben a, b, i,
 j, k, l und m des Gaststaatgesetzes vom 22. Juni 2007, die aufgrund eines
 Sitzabkommens mit dem Bundesrat Vorrechte, Immunitäten und Erleichterungen geniessen;
 c.
 
-122
+die Verwaltungen und Verkehrsunternehmungen ausländischer Staaten.
 
+E. Beitragsbezug128
+I. Allgemeines129
+Art. 34130
+
+Zahlungsperioden
+
+1 Es haben der Ausgleichskasse die Beiträge zu zahlen:
+
+a.
+
+122
 123
 124
 125
 126
 127
 128
+129
+130
 
-die Verwaltungen und Verkehrsunternehmungen ausländischer Staaten.
+Arbeitgeber monatlich oder, wenn die jährliche Lohnsumme 200 000 Franken nicht übersteigt, vierteljährlich;
 
-Fassung gemäss Ziff. I des BRB vom 4. Juli 1961, in Kraft seit 1. Jan. 1962
-(AS 1961 495). Satz 2 aufgehoben durch Ziff. I 1 der V vom 11. Okt. 1972
-(AS 1972 2507).
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3710).
 Aufgehoben durch Ziff. I des BRB vom 10. Mai 1957 (AS 1957 406).
@@ -1453,43 +1454,36 @@ Fassung gemäss Anhang Ziff. 14 der Gaststaatverordnung vom 7. Dez. 2007
 SR 192.12
 Fassung gemäss Anhang Ziff. 14 der Gaststaatverordnung vom 7. Dez. 2007
 (AS 2007 6657).
+Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 1441).
+Eingefügt durch Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 1441).
+Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 1441).
 
 21
 
 831.101
+b.
 
 Alters- und Hinterlassenenversicherung
-
-E. Beitragsbezug129
-I. Allgemeines130
-Art. 34131
-
-Zahlungsperioden
-
-1 Es haben der Ausgleichskasse die Beiträge zu zahlen:
-
-a.
-
-Arbeitgeber monatlich oder, wenn die jährliche Lohnsumme 200 000 Franken nicht übersteigt, vierteljährlich;
-
-b.
 
 Selbstständigerwerbende und Nichterwerbstätige sowie Arbeitnehmer nicht
 beitragspflichtiger Arbeitgeber, vierteljährlich.
 
-c.132 Arbeitgeber im vereinfachten Verfahren nach den Artikeln 2 und 3 des Bundesgesetzes vom 17. Juni 2005133 über Massnahmen zur Bekämpfung der
+c.131 Arbeitgeber im vereinfachten Verfahren nach den Artikeln 2 und 3 des Bundesgesetzes vom 17. Juni 2005132 über Massnahmen zur Bekämpfung der
 Schwarzarbeit (BGSA), jährlich.
 2 Die Ausgleichskasse kann in begründeten Fällen für Beitragspflichtige nach Ab-
 
 satz 1 Buchstaben a und b, deren Jahresbeitrag an die Alters-, Hinterlassenen- und
 Invalidenversicherung sowie an die Erwerbsersatzordnung 3000 Franken nicht
-übersteigt, längere, höchstens aber jährliche Zahlungsperioden festsetzen.134
+übersteigt, längere, höchstens aber jährliche Zahlungsperioden festsetzen.133
 3 Die für eine Zahlungsperiode geschuldeten Beiträge sind innert zehn Tagen nach
 
 deren Ablauf zu bezahlen. Im vereinfachten Verfahren nach den Artikeln 2 und 3
 BGSA haben die Arbeitgeber die Beiträge innert 30 Tagen ab Rechnungsstellung zu
-bezahlen.135
-Art. 34a136
+bezahlen.134
+Art. 34a135
 
 Mahnung für Beitragszahlung und Abrechnung
 
@@ -1499,38 +1493,7 @@ oder die Lohnbeiträge nicht abrechnen, sind von der Ausgleichskasse unverzügli
 schriftlich zu mahnen.
 2 Mit der Mahnung ist eine Mahngebühr von 20–200 Franken aufzuerlegen.
 
-129
-130
-131
-132
-133
-134
-135
-136
-
-22
-
-Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 1441).
-Eingefügt durch Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 1441).
-Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 1441).
-Eingefügt durch Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
-in Kraft seit 1. Jan. 2008 (AS 2007 373).
-SR 822.41
-Fassung gemäss Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
-in Kraft seit 1. Jan. 2008 (AS 2007 373).
-Fassung gemäss Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
-in Kraft seit 1. Jan. 2008 (AS 2007 373).
-Eingefügt durch Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 1441).
-
-831.101
-
-AHVV
-
-Art. 34b137
+Art. 34b136
 
 Zahlungsaufschub
 
@@ -1545,7 +1508,33 @@ Verhältnisse des Beitragspflichtigen schriftlich fest.
 3 Der Zahlungsaufschub fällt ohne weiteres dahin, wenn die Zahlungsbedingungen
 
 nicht eingehalten werden. Die Bewilligung des Zahlungsaufschubes gilt als Mahnung im Sinne von Artikel 34a, sofern diese noch nicht ergangen ist.
-Art. 34c138
+
+131
+132
+133
+134
+135
+136
+
+22
+
+Eingefügt durch Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
+in Kraft seit 1. Jan. 2008 (AS 2007 373).
+SR 822.41
+Fassung gemäss Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
+in Kraft seit 1. Jan. 2008 (AS 2007 373).
+Fassung gemäss Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
+in Kraft seit 1. Jan. 2008 (AS 2007 373).
+Eingefügt durch Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 1441).
+Eingefügt durch Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 1441).
+
+831.101
+
+AHVV
+
+Art. 34c137
 
 Uneinbringliche Beiträge
 
@@ -1556,16 +1545,34 @@ die geschuldeten Beiträge als uneinbringlich abzuschreiben. Bei späterer Zahlu
 2 Wird ein Teil der Forderungen als uneinbringlich abgeschrieben, so ist der einge-
 
 brachte Betrag nach Deckung allfälliger Betreibungskosten vorab auf die geschuldeten Arbeitnehmerbeiträge und sodann nach prozentual gleichen Teilen auf die
-übrigen gemäss Artikel 219 des Bundesgesetzes vom 11. April 1889139 über Schuldbetreibung und Konkurs (SchKG) in der zweiten Klasse eingereihten Beitragsforderungen anzurechnen.140
+übrigen gemäss Artikel 219 des Bundesgesetzes vom 11. April 1889138 über Schuldbetreibung und Konkurs (SchKG) in der zweiten Klasse eingereihten Beitragsforderungen anzurechnen.139
 
-II. Lohnbeiträge141
-Art. 34d142
+II. Lohnbeiträge140
+Art. 34d141
 
 Geringfügiger Lohn
 
 1 Vom massgebenden Lohn, der je Arbeitgeber den Betrag von 2300 Franken im
 
-Kalenderjahr nicht übersteigt, werden die Beiträge nur auf Verlangen des Versicherten erhoben.143
+Kalenderjahr nicht übersteigt, werden die Beiträge nur auf Verlangen des Versicherten erhoben.142
+2 Auf
+
+dem massgebenden Lohn der in Privathaushalten beschäftigten Personen
+müssen die Beiträge in jedem Fall entrichtet werden. Dasselbe gilt für den Lohn der
+Personen, die von Tanz- und Theaterproduzenten, Orchestern, Phono- und Audiovisionsproduzenten, Radio und Fernsehen sowie von Schulen im künstlerischen
+Bereich beschäftigt werden.143
+
+3 Akzeptiert der Arbeitnehmer die ungekürzte Lohnzahlung, so kann er nachträglich
+
+nicht mehr verlangen, dass die Beiträge erhoben werden.
+Art. 35144
+
+Akontobeiträge
+
+1 Im laufenden Jahr haben die Arbeitgeber periodisch Akontobeiträge zu entrichten.
+
+Diese werden von der Ausgleichskasse auf Grund der voraussichtlichen Lohnsumme
+festgesetzt.
 137
 138
 139
@@ -1573,9 +1580,8 @@ Kalenderjahr nicht übersteigt, werden die Beiträge nur auf Verlangen des Versi
 141
 142
 143
+144
 
-Eingefügt durch Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 1441).
 Eingefügt durch Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 1441).
 SR 281.1
@@ -1587,6 +1593,10 @@ Eingefügt durch Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
 in Kraft seit 1. Jan. 2008 (AS 2007 373).
 Fassung gemäss Ziff. I der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 4573).
+Fassung gemäss Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5183).
+Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 1441).
 
 23
 
@@ -1594,34 +1604,16 @@ Fassung gemäss Ziff. I der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011
 
 Alters- und Hinterlassenenversicherung
 
-2 Auf
-
-dem massgebenden Lohn der in Privathaushalten beschäftigten Personen
-müssen die Beiträge in jedem Fall entrichtet werden. Dasselbe gilt für den Lohn der
-Personen, die von Tanz- und Theaterproduzenten, Orchestern, Phono- und Audiovisionsproduzenten, Radio und Fernsehen sowie von Schulen im künstlerischen
-Bereich beschäftigt werden.144
-
-3 Akzeptiert der Arbeitnehmer die ungekürzte Lohnzahlung, so kann er nachträglich
-
-nicht mehr verlangen, dass die Beiträge erhoben werden.
-Art. 35145
-
-Akontobeiträge
-
-1 Im laufenden Jahr haben die Arbeitgeber periodisch Akontobeiträge zu entrichten.
-
-Diese werden von der Ausgleichskasse auf Grund der voraussichtlichen Lohnsumme
-festgesetzt.
 2 Die Arbeitgeber haben der Ausgleichskasse wesentliche Änderungen der Lohn-
 
 summe während des laufenden Jahres zu melden.
 3 Sofern Gewähr für eine pünktliche Zahlung besteht, kann die Ausgleichskasse den
 
 Arbeitgebern bewilligen, statt der Akontobeiträge die tatsächlich für die Zahlungsperiode geschuldeten Beiträge zu entrichten.
-4 Im vereinfachten Verfahren nach den Artikeln 2 und 3 BGSA146 entrichten die
+4 Im vereinfachten Verfahren nach den Artikeln 2 und 3 BGSA145 entrichten die
 
-Arbeitgeber keine Akontobeiträge.147
-Art. 36148
+Arbeitgeber keine Akontobeiträge.146
+Art. 36147
 
 Abrechnung und Ausgleich
 
@@ -1640,30 +1632,7 @@ Artikel 35 Absatz 3 entrichtet, so entspricht die Abrechnungsperiode der Zahlung
 
 trägen und den tatsächlich geschuldeten Beiträgen aufgrund der Abrechnung vor.
 Ausstehende Beiträge sind innert 30 Tagen ab Rechnungsstellung zu bezahlen. Überschüssige Beiträge werden von der Ausgleichskasse zurückerstattet oder verrechnet.
-
-144
-145
-146
-147
-148
-
-24
-
-Fassung gemäss Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5183).
-Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 1441).
-SR 822.41
-Eingefügt durch Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
-in Kraft seit 1. Jan. 2008 (AS 2007 373).
-Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 1441).
-
-831.101
-
-AHVV
-
-Art. 37149
+Art. 37148
 
 Beitragsbezug bei Weinbauakkordanten
 
@@ -1673,22 +1642,48 @@ zuständigen Ausgleichskasse zu entrichten.
 2 Die Arbeitgeber sind verpflichtet, den Weinbauakkordanten die Arbeitgeberbei-
 
 träge auf dem gesamten an sie ausbezahlten Lohn zu vergüten.
-Art. 38150
+Art. 38149
 
 Veranlagung
 
 1 Werden innert Frist die für die Abrechnung erforderlichen Angaben nicht gemacht
 
-oder die Arbeitgeber- oder Arbeitnehmerbeiträge nicht bezahlt, hat die Ausgleichskasse die geschuldeten Beiträge durch eine Veranlagungsverfügung festzusetzen.151
+oder die Arbeitgeber- oder Arbeitnehmerbeiträge nicht bezahlt, hat die Ausgleichskasse die geschuldeten Beiträge durch eine Veranlagungsverfügung festzusetzen.150
+
+145
+146
+147
+148
+149
+150
+
+24
+
+SR 822.41
+Eingefügt durch Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
+in Kraft seit 1. Jan. 2008 (AS 2007 373).
+Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 1441).
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5125).
+Fassung gemäss Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
+(AS 1951 394).
+Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 1441).
+
+831.101
+
+AHVV
+
 2 Die Ausgleichskasse ist berechtigt, die Veranlagungsverfügung auf Grund einer
 
 Prüfung der Verhältnisse an Ort und Stelle zu erlassen. Sie kann bei Veranlagungen
 für das laufende Jahr zunächst von der voraussichtlichen Lohnsumme ausgehen und
-sie erst nach Jahresende bereinigen.152
+sie erst nach Jahresende bereinigen.151
 3 Die Kosten der Veranlagung können den Säumigen auferlegt werden.
 
-III. Nachzahlung und Rückerstattung von Beiträgen153
-Art. 39154
+III. Nachzahlung und Rückerstattung von Beiträgen152
+Art. 39153
 
 Nachzahlung geschuldeter Beiträge
 
@@ -1707,32 +1702,6 @@ Erlass der Nachzahlung
 
 derten Beiträge nicht zu schulden, ist die Nachzahlung ganz oder teilweise zu erlassen, wenn diese für sie angesichts ihrer Verhältnisse eine grosse Härte bedeuten
 würde.
-149
-150
-151
-152
-153
-154
-
-Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5125).
-Fassung gemäss Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
-(AS 1951 394).
-Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 1441).
-Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 1441).
-Eingefügt durch Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 1441).
-Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 1441).
-
-25
-
-831.101
-
-Alters- und Hinterlassenenversicherung
-
 2 Der Erlass wird von der Ausgleichskasse auf schriftliches Gesuch des Nachzah-
 
 lungspflichtigen hin verfügt. Das Gesuch ist zu begründen und innert 30 Tagen seit
@@ -1740,16 +1709,38 @@ der Zustellung der Nachzahlungsverfügung der Ausgleichskasse einzureichen. Vorb
 3 Sind die Voraussetzungen des Absatzes 1 offensichtlich erfüllt, so kann die Aus-
 
 gleichskasse den Erlass auch von sich aus verfügen.
-4 Die Erlassverfügungen sind den Gesuchstellern zuzustellen.155
+4 Die Erlassverfügungen sind den Gesuchstellern zuzustellen.154
 
-Art. 41156
+Art. 41155
 
 Rückforderung zuviel bezahlter Beiträge
 
 Wer nicht geschuldete Beiträge entrichtet, kann sie von der Ausgleichskasse zurückfordern. Vorbehalten bleibt die Verjährung gemäss Artikel 16 Absatz 3 AHVG.
 
-IV. Zinsen157
-Art. 41bis 158
+151
+152
+153
+154
+155
+
+Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 1441).
+Eingefügt durch Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 1441).
+Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 1441).
+Fassung gemäss Ziff. I 1 der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
+(AS 1972 2507).
+Fassung gemäss Ziff. I des BRB vom 30. Dez. 1953 (AS 1954 219).
+
+25
+
+831.101
+
+Alters- und Hinterlassenenversicherung
+
+IV. Zinsen156
+Art. 41bis 157
 
 Verzugszinsen
 
@@ -1763,43 +1754,14 @@ b.
 
 Beitragspflichtige auf für vergangene Kalenderjahre nachgeforderten Beiträgen, ab dem 1. Januar nach Ablauf des Kalenderjahres, für welches die Beiträge geschuldet sind;
 
-c.159 Arbeitgeber auf auszugleichenden sowie auf den im vereinfachten Verfahren
-nach den Artikeln 2 und 3 BGSA160 zu bezahlenden Beiträgen, die sie nicht
+c.158 Arbeitgeber auf auszugleichenden sowie auf den im vereinfachten Verfahren
+nach den Artikeln 2 und 3 BGSA159 zu bezahlenden Beiträgen, die sie nicht
 innert 30 Tagen ab Rechnungsstellung leisten, ab Rechnungsstellung durch
 die Ausgleichskasse;
-d.161 Arbeitgeber auf auszugleichenden Beiträgen sowie auf den im vereinfachten
+d.160 Arbeitgeber auf auszugleichenden Beiträgen sowie auf den im vereinfachten
 Verfahren nach den Artikeln 2 und 3 BGSA zu bezahlenden Beiträgen, für
 die innert 30 Tagen nach Ablauf der Abrechnungsperiode keine ordnungsgemässe Abrechnung bei der Ausgleichskasse eingeht, ab dem 1. Januar
 nach Ablauf der Abrechnungsperiode;
-155
-156
-157
-158
-
-159
-160
-161
-
-26
-
-Fassung gemäss Ziff. I 1 der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
-(AS 1972 2507).
-Fassung gemäss Ziff. I des BRB vom 30. Dez. 1953 (AS 1954 219).
-Eingefügt durch Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 1441).
-Eingefügt durch Ziff. I der V vom 5. April 1978 (AS 1978 420). Fassung gemäss Ziff. I
-der V vom 1. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 1441). Siehe dazu die SchlB.
-am Ende dieses Textes.
-Fassung gemäss Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
-in Kraft seit 1. Jan. 2008 (AS 2007 373).
-SR 822.41
-Fassung gemäss Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
-in Kraft seit 1. Jan. 2008 (AS 2007 373).
-
-831.101
-
-AHVV
-
 e.
 
 Selbständigerwerbende, Nichterwerbstätige und Arbeitnehmer ohne beitragspflichtigen Arbeitgeber auf auszugleichenden persönlichen Beiträgen, die sie
@@ -1815,7 +1777,32 @@ Beitragsjahr folgenden Kalenderjahres.
 2 Der Zinsenlauf endet mit der vollständigen Bezahlung der Beiträge, mit Einrei-
 
 chung der ordnungsgemässen Abrechnung oder bei deren Fehlen mit der Rechnungsstellung. Bei Beitragsnachforderungen endet der Zinsenlauf mit der Rechnungsstellung, sofern die Beiträge innert Frist bezahlt werden.
-Art. 41ter 162
+
+156
+157
+
+158
+159
+160
+
+26
+
+Eingefügt durch Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 1441).
+Eingefügt durch Ziff. I der V vom 5. April 1978 (AS 1978 420). Fassung gemäss Ziff. I
+der V vom 1. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 1441). Siehe dazu die SchlB.
+am Ende dieses Textes.
+Fassung gemäss Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
+in Kraft seit 1. Jan. 2008 (AS 2007 373).
+SR 822.41
+Fassung gemäss Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
+in Kraft seit 1. Jan. 2008 (AS 2007 373).
+
+831.101
+
+AHVV
+
+Art. 41ter 161
 
 Vergütungszinsen
 
@@ -1831,7 +1818,7 @@ ab Eingang der vollständigen und ordnungsgemässen Abrechnung bei der Ausgleich
 30 Tagen erfolgt.
 4 Die Zinsen laufen bis zur vollständigen Rückerstattung.
 
-Art. 42163
+Art. 42162
 
 Verschiedenes
 
@@ -1841,13 +1828,31 @@ Verschiedenes
 
 rechnet.
 
+F. Haftung der Erben163
+Art. 43
+
+…164
+
+Stirbt ein Beitragspflichtiger, so haften seine Erben solidarisch für die von ihm zu
+seinen Lebzeiten geschuldeten Beiträge. Vorbehalten bleiben die Artikel 566, 589
+und 593 des Zivilgesetzbuches165.
+
+161
+
 162
+163
+164
+165
 
 Eingefügt durch Ziff. I der V vom 5. April 1978 (AS 1978 420). Fassung gemäss Ziff. I
 der V vom 1. März 2000, in Kraft seit 1. Jan. 2001 (AS 2000 1441). Siehe dazu die SchlB.
 am Ende dieses Textes.
-163 Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
+Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
 (AS 2000 1441). Siehe dazu die SchlB. am Ende dieses Textes.
+Eingefügt durch Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 1441).
+Aufgehoben durch Ziff. I der V vom 1. März 2000 (AS 2000 1441).
+SR 210
 
 27
 
@@ -1855,19 +1860,10 @@ am Ende dieses Textes.
 
 Alters- und Hinterlassenenversicherung
 
-F. Haftung der Erben164
-Art. 43
-
-…165
-
-Stirbt ein Beitragspflichtiger, so haften seine Erben solidarisch für die von ihm zu
-seinen Lebzeiten geschuldeten Beiträge. Vorbehalten bleiben die Artikel 566, 589
-und 593 des Zivilgesetzbuches166.
-
-Dritter Abschnitt: Die Renten und die Hilflosenentschädigung167
+Dritter Abschnitt: Die Renten und die Hilflosenentschädigung166
 A. Der Rentenanspruch
-Art. 44–45168
-Art. 46169
+Art. 44–45167
+Art. 46168
 
 Anspruch auf Witwen- und Witwerrente
 
@@ -1885,42 +1881,14 @@ nach Artikel 49 zustehen würde.
 der Witwe oder des Witwers erloschen ist, lebt am ersten Tag des der Auflösung der
 Ehe folgenden Monats wieder auf, wenn die Ehe nach weniger als zehnjähriger
 Dauer geschieden oder als ungültig erklärt wird.
-Art. 47170
+Art. 47169
 
 Waisenrenten für nachgeborene Kinder
 
 Das nach dem Tod des Vaters geborene Kind hat Anspruch auf eine Waisenrente.
 Der Anspruch entsteht am ersten Tag des der Geburt folgenden Monats.
-Art. 48171
-
-164
-165
-166
-167
-168
-169
-170
-171
-
-28
-
-Eingefügt durch Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 1441).
-Aufgehoben durch Ziff. I der V vom 1. März 2000 (AS 2000 1441).
-SR 210
-Fassung gemäss Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
-Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668).
-Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668).
-
-831.101
-
-AHVV
-
-Art. 49172
+Art. 48170
+Art. 49171
 
 Renten für Pflegekinder
 
@@ -1933,7 +1901,28 @@ Pflegeeltern bereits eine ordentliche Waisenrente nach Artikel 25 AHVG bezieht.
 3 Der Anspruch erlischt, wenn das Pflegekind zu einem Elternteil zurückkehrt oder
 
 von diesem unterhalten wird.
-Art. 49bis173
+
+166
+167
+168
+
+Fassung gemäss Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
+Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+169 Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+170 Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668).
+171 Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+
+28
+
+831.101
+
+AHVV
+
+Art. 49bis172
 
 Ausbildung
 
@@ -1951,7 +1940,7 @@ sie einen Anteil Schulunterricht enthalten.
 
 Erwerbseinkommen erzielt, das höher ist als die maximale volle Altersrente der
 AHV.
-Art. 49ter174
+Art. 49ter173
 
 Beendigung und Unterbrechung der Ausbildung
 
@@ -1975,23 +1964,8 @@ c.
 gesundheits- oder schwangerschaftsbedingte Unterbrüche von längstens
 12 Monaten.
 
-172
-
-Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-173 Eingefügt durch Ziff. I der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 4573).
-174 Eingefügt durch Ziff. I der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 4573).
-
-29
-
-831.101
-
-Alters- und Hinterlassenenversicherung
-
 B. Die ordentlichen Renten
-Art. 50175
+Art. 50174
 
 Begriff des vollen Beitragsjahres
 
@@ -1999,7 +1973,22 @@ Ein volles Beitragsjahr liegt vor, wenn eine Person insgesamt länger als elf Mo
 im Sinne von Artikel 1a oder 2 AHVG versichert war und während dieser Zeit den
 Mindestbeitrag bezahlt hat oder Beitragszeiten im Sinne von Artikel 29ter Absatz 2
 Buchstaben b und c AHVG aufweist.
-Art. 50a176
+
+172
+
+Eingefügt durch Ziff. I der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 4573).
+173 Eingefügt durch Ziff. I der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 4573).
+174 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3710).
+
+29
+
+831.101
+Art. 50a175
+
+Alters- und Hinterlassenenversicherung
 
 Ermittlung der Beitragsdauer aus den Jahren 1948–1968
 
@@ -2010,15 +1999,16 @@ Ausgleichskasse die Beitragsdauer in einem vereinfachten Verfahren festsetzen.
 2 Das Bundesamt stellt für die Ermittlung der Beitragsdauer aus den Jahren 1948–
 
 1968 verbindliche Tabellen auf.
-Art. 50b177
+Art. 50b176
 
 Einkommensteilung
 a. Allgemeine Bestimmungen
 
-1 Die Einkommen von Ehepaaren werden in jedem Jahr, in dem beide Ehegatten in
+1 Die
 
-der AHV versichert gewesen sind, hälftig geteilt. Beitragslücken, die nach den Artikeln 52b–52d aufgefüllt werden können, gelten dabei als Versicherungszeiten. Die
-Anrechnung fehlender Beitragsjahre nach Artikel 52b erfolgt auf Grund der Beitragsjahre im Zeitpunkt der Scheidung oder des Eintretens des zweiten Versicherungsfalles.
+Einkommen von Ehepaaren werden in jedem Kalenderjahr, in dem beide
+Ehegatten in der AHV versichert gewesen sind, hälftig geteilt.177
+
 2 Auch wenn die beiden Ehegatten in einem Kalenderjahr nicht während der gleichen
 
 Monate versichert sind, werden die Einkommen während des ganzen Kalenderjahres
@@ -2035,23 +2025,6 @@ Ungültigerklärung der Ehe
 
 Ehegatten gemeinsam oder jeder für sich die Vornahme der Einkommensteilung
 verlangen. Artikel 50g bleibt vorbehalten.
-175
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3710).
-176 Ursprünglich Art. 50 bis. Eingefügt durch Ziff. I der V vom 26. Sept. 1994, in Kraft seit
-1. Jan. 1995 (AS 1994 2162).
-177 Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-178 Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-
-30
-
-831.101
-
-AHVV
-
 2 Das Gesuch um Vornahme der Einkommensteilung kann bei jeder Ausgleichskasse
 
 eingereicht werden, die für einen der Ehegatten ein individuelles Konto führt.
@@ -2063,6 +2036,30 @@ c. Aufgaben der auftraggebenden Ausgleichskassen
 
 entgegennimmt (auftraggebende Ausgleichskasse), beauftragt sämtliche Ausgleichskassen, welche individuelle Konten der Ehegatten führen (beteiligte Ausgleichskassen), die Einkommen während der Ehejahre aufzuteilen. Sie teilt den beteiligten
 Ausgleichskassen mit, für welche Jahre die Einkommensteilung vorgenommen werden muss.
+
+175
+176
+177
+178
+179
+
+30
+
+Ursprünglich Art. 50 bis. Eingefügt durch Ziff. I der V vom 26. Sept. 1994, in Kraft seit
+1. Jan. 1995 (AS 1994 2162).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4759).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+
+831.101
+
+AHVV
+
 2 Nach Abschluss des Verfahrens zur Einkommensteilung stellt die auftraggebende
 
 Ausgleichskasse jedem Ehegatten eine Übersicht über seine individuellen Konten
@@ -2101,24 +2098,6 @@ e. Verfahren bei Anmeldung durch einen Ehegatten
 eingereicht, so stellt die auftraggebende Ausgleichskasse dem andern Ehegatten eine
 Mitteilung über das Gesuch zu. Sie fordert diesen auf, am Verfahren teilzunehmen
 und weist ihn auf die Folgen der Nichtteilnahme hin.
-
-179
-
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-180 Fassung gemäss Ziff. I der V vom 7. Nov. 2007, in Kraft seit 1. Juli 2008
-(AS 2007 5271).
-181 Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-182 Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-
-31
-
-831.101
-
-Alters- und Hinterlassenenversicherung
-
 2 Verzichtet der andere Ehegatte auf eine Teilnahme oder kann ihm die Mitteilung
 
 nicht zugestellt werden, insbesondere weil seine Adresse unbekannt ist, so erhält nur
@@ -2130,7 +2109,30 @@ f. Verfahren bei Rentenbezug
 
 Bezieht ein Ehegatte bereits eine Rente, so ist das Verfahren auf Einkommensteilung
 von Amtes wegen durch die Ausgleichskasse einzuleiten, welche die Rente ausrichtet.
+
+180
+181
+182
+183
+184
+
+Fassung gemäss Ziff. I der V vom 7. Nov. 2007, in Kraft seit 1. Juli 2008
+(AS 2007 5271).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Fassung gemäss Ziff. I der V vom 7. Nov. 2007, in Kraft seit 1. Juli 2008
+(AS 2007 5271).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+
+31
+
+831.101
 Art. 50h185
+
+Alters- und Hinterlassenenversicherung
 
 g. Wirkung der Einkommensteilung
 
@@ -2155,36 +2157,6 @@ angerechnet, falls dies für die Berechtigten vorteilhafter ist.189
 
 te bezieht oder bezogen hat, wird für die Jahre des Rentenbezuges ausschliesslich das
 für die Invalidenrente massgebende durchschnittliche Jahreseinkommen als Erwerbseinkommen des Ehegatten im Sinne von Artikel 29quinquies AHVG berücksichtigt.190
-
-183
-184
-185
-186
-187
-188
-189
-190
-
-32
-
-Fassung gemäss Ziff. I der V vom 7. Nov. 2007, in Kraft seit 1. Juli 2008
-(AS 2007 5271).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Fassung gemäss Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
-Aufgehoben durch Ziff. I der V vom 17. Sept. 1997 (AS 1997 2219).
-Fassung gemäss Ziff. I der V vom 24. Sept. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4361).
-Fassung gemäss Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-
-831.101
-
-AHVV
-
 5 Hat der Ehegatte lediglich einen Anspruch auf eine halbe oder Viertelsinvaliden-
 
 rente, so wird die Hälfte des massgebenden durchschnittlichen Jahreseinkommens
@@ -2199,6 +2171,40 @@ Aufwertungsfaktoren
 1 Das Bundesamt legt die Faktoren für die Aufwertung der Summe der Erwerbsein-
 
 kommen nach Artikel 30 Absatz 1 AHVG jährlich fest.194
+185
+186
+187
+188
+189
+190
+191
+192
+193
+194
+
+32
+
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Fassung gemäss Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
+Aufgehoben durch Ziff. I der V vom 17. Sept. 1997 (AS 1997 2219).
+Fassung gemäss Ziff. I der V vom 24. Sept. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4361).
+Fassung gemäss Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Eingefügt durch Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+
+831.101
+
+AHVV
+
 2 Die Aufwertungsfaktoren werden ermittelt, indem der Rentenindex nach Artikel
 33ter Absatz 2 AHVG durch den mit 1,1 gewichteten Durchschnitt der Lohnindizes
 aller Kalenderjahre von der ersten Eintragung in das individuelle Konto des Versicherten bis zum Vorjahr des Eintritts des Versicherungsfalles geteilt wird.195
@@ -2217,49 +2223,19 @@ a.
 
 der Landesindex der Konsumentenpreise Ende Juni innert Jahresfrist um
 mehr als 4 Prozent gestiegen ist
+oder
 
 b.
 
 die Renten auf den vorangehenden 1. Januar nicht erhöht worden sind.198
 
-oder
 1bis Für den Wert von 100 Punkten des Rentenindexes nach Artikel 33ter Absatz 2
 
 AHVG gelten folgende Grundlagen:
 a.
 
-191
-192
-193
-194
-195
-196
-197
-198
-
 beim Landesindex der Konsumentenpreise der Stand von 104,1 Punkten
 (Sept. 1977 = 100);
-
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Eingefügt durch Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
-Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Fassung gemäss Ziff. I der V vom 17. Sept. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2219).
-Eingefügt durch Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
-Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
-ganzen Erlass berücksichtigt.
-Fassung gemäss Ziff. I der V vom 24. Juni 1992, in Kraft seit 1. Jan. 1992
-(AS 1992 1288).
-
-33
-
-831.101
-
-Alters- und Hinterlassenenversicherung
 
 b.199 beim Nominallohnindex der Stand von 1004 Punkten (Juni 1939 = 100).200
 2 Das Bundesamt überprüft periodisch die finanzielle Lage der Alters- und Hinterlas-
@@ -2272,7 +2248,33 @@ AHVG.
 Art. 51quater 201 Mitteilung der Rentenanpassung
 Die Anpassung der Rente an den Rentenindex gemäss Artikel 33ter Absatz 1 AHVG
 wird dem Berechtigten nur auf schriftliches Verlangen durch eine Verfügung bekannt gegeben.
+
+195
+196
+197
+198
+199
+200
+201
+
+Fassung gemäss Ziff. I der V vom 17. Sept. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2219).
+Eingefügt durch Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
+Bezeichnung gemäss nicht veröffentlichtem BRB vom 19. Dez. 1997. Diese Änd. ist im
+ganzen Erlass berücksichtigt.
+Fassung gemäss Ziff. I der V vom 24. Juni 1992, in Kraft seit 1. Jan. 1992
+(AS 1992 1288).
+Fassung gemäss Ziff. I der V vom 24. Sept. 2004, in Kraft seit 1. Jan. 2005
+(AS 2004 4361).
+Eingefügt durch Art. 11 der V 82 vom 24. Juni 1981 über die Anpassungen an die Lohnund Preisentwicklung bei der AHV/IV, in Kraft seit 1. Jan. 1982 (AS 1981 1014).
+Eingefügt durch Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
+
+33
+
+831.101
 Art. 52202
+
+Alters- und Hinterlassenenversicherung
 
 Abstufung der Teilrenten
 
@@ -2301,6 +2303,25 @@ aber weniger als
 34,10
 36,37
 38,64
+40,91
+43,19
+45,46
+47,73
+50,01
+52,28
+54,55
+56,82
+59,10
+61,37
+63,64
+65,91
+68,19
+70,46
+72,73
+75,01
+77,28
+79,55
+81,82
 
 2,28
 ,55
@@ -2320,8 +2341,29 @@ aber weniger als
 36,37
 38,64
 40,91
+43,19
+45,46
+47,73
+50,01
+52,28
+54,55
+56,82
+59,10
+61,37
+63,64
+65,91
+68,19
+70,46
+72,73
+75,01
+77,28
+79,55
+81,82
+84,10
 
-199
+202
+
+34
 
 Teilrente in Prozenten
 der Vollrente
@@ -2347,106 +2389,6 @@ Rentenskala
 36,36
 38,64
 40,91
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-
-Fassung gemäss Ziff. I der V vom 24. Sept. 2004, in Kraft seit 1. Jan. 2005
-(AS 2004 4361).
-200 Eingefügt durch Art. 11 der V 82 vom 24. Juni 1981 über die Anpassungen an die Lohnund Preisentwicklung bei der AHV/IV, in Kraft seit 1. Jan. 1982 (AS 1981 1014).
-201 Eingefügt durch Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
-202 Aufgehoben durch Ziff. I des BRB vom 10. Mai 1957 (AS 1957 406). Fassung gemäss
-Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
-
-34
-
-831.101
-
-AHVV
-
-Verhältnis zwischen den vollen Beitragsjahren
-der Versicherten
-und denen seines Jahrgangs in Prozenten
-von mindestens
-
-aber weniger als
-
-40,91
-43,19
-45,46
-47,73
-50,01
-52,28
-54,55
-56,82
-59,10
-61,37
-63,64
-65,91
-68,19
-70,46
-72,73
-75,01
-77,28
-79,55
-81,82
-84,10
-86,37
-88,64
-90,91
-93,19
-95,46
-97,73
-
-43,19
-45,46
-47,73
-50,01
-52,28
-54,55
-56,82
-59,10
-61,37
-63,64
-65,91
-68,19
-70,46
-72,73
-75,01
-77,28
-79,55
-81,82
-84,10
-86,37
-88,64
-90,91
-93,19
-95,46
-97,73
-100,00
-
-Teilrente in Prozenten
-der Vollrente
-
-Nummer der
-Rentenskala
-
 43,18
 45,45
 47,73
@@ -2466,14 +2408,25 @@ Rentenskala
 79,55
 81,82
 84,09
-86,36
-88,64
-90,91
-93,18
-95,45
-97,73
-100,00
 
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+13
+14
+15
+16
+17
+18
 19
 20
 21
@@ -2493,6 +2446,51 @@ Rentenskala
 35
 36
 37
+
+Aufgehoben durch Ziff. I des BRB vom 10. Mai 1957 (AS 1957 406). Fassung gemäss
+Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
+
+831.101
+
+AHVV
+
+Verhältnis zwischen den vollen Beitragsjahren
+der Versicherten
+und denen seines Jahrgangs in Prozenten
+von mindestens
+
+aber weniger als
+
+84,10
+86,37
+88,64
+90,91
+93,19
+95,46
+97,73
+
+86,37
+88,64
+90,91
+93,19
+95,46
+97,73
+100,00
+
+Teilrente in Prozenten
+der Vollrente
+
+Nummer der
+Rentenskala
+
+86,36
+88,64
+90,91
+93,18
+95,45
+97,73
+100,00
+
 38
 39
 40
@@ -2507,18 +2505,7 @@ Rentenskala
 denen seines Jahrganges mindestens 97,73 Prozent, so wird die Vollrente gewährt.
 3–4 …204
 
-203
-
-Eingefügt durch Ziff. I der V vom 16. Sept. 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 2579).
-204 Aufgehoben durch Ziff. I der V vom 18. Okt. 2000 (AS 2002 1351).
-
-35
-
-831.101
 Art. 52a205
-
-Alters- und Hinterlassenenversicherung
 
 Eintritt des Versicherungsfalles vor dem 21. Altersjahr
 
@@ -2540,6 +2527,28 @@ Beitragszeiten im Jahr der Entstehung des Rentenanspruchs
 
 Beitragszeiten zwischen dem 31. Dezember vor dem Eintritt des Versicherungsfalles
 und der Entstehung des Rentenanspruchs können zur Auffüllung von Beitragslücken
+203
+204
+205
+206
+207
+
+Eingefügt durch Ziff. I der V vom 16. Sept. 1998, in Kraft seit 1. Jan. 1999
+(AS 1998 2579).
+Aufgehoben durch Ziff. I der V vom 18. Okt. 2000 (AS 2002 1351).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+
+35
+
+831.101
+
+Alters- und Hinterlassenenversicherung
+
 herangezogen werden. Die in diesem Zeitraum erzielten Erwerbseinkommen werden
 bei der Rentenberechnung aber nicht berücksichtigt.
 Art. 52d208
@@ -2551,6 +2560,10 @@ nach Artikel 1a oder 2 AHVG versichert war oder sich hätte versichern können,
 folgende Beitragsjahre zusätzlich angerechnet:209
 Bei vollen Beitragsjahren des
 Versicherten
+
+Zusätzlich anrechenbare
+Beitragsjahre bis zu
+
 von
 
 bis
@@ -2562,39 +2575,13 @@ ab 34
 26
 33
 
-205
-206
-207
-208
-209
+Art. 52e210
 
-36
-
-Zusätzlich anrechenbare
-Beitragsjahre bis zu
+Anspruch auf Anrechnung von Erziehungsgutschriften
 
 1
 2
 3
-
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3710).
-
-831.101
-
-AHVV
-
-Art. 52e210
-
-Anspruch auf Anrechnung von Erziehungsgutschriften
 
 Ein Anspruch auf Anrechnung von Erziehungsgutschriften besteht auch für Jahre, in
 denen die Eltern Kinder unter ihrer Obhut hatten, ohne dass ihnen die elterliche
@@ -2613,6 +2600,30 @@ wurde oder welcher hinterblieben ist.
 2bis Steht die elterliche Sorge geschiedenen oder unverheirateten Eltern gemeinsam
 zu, so können diese vorbehältlich Absatz 4 schriftlich vereinbaren, welchem Elternteil die ganze Erziehungsgutschrift angerechnet werden soll. Ohne eine solche Vereinbarung wird die Erziehungsgutschrift hälftig aufgeteilt. Artikel 29sexies Absatz 3
 zweites Satz AHVG gilt sinngemäss.212
+
+208
+209
+210
+211
+212
+
+36
+
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3710).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995 (AS 1996 668). Fassung gemäss Ziff. I
+der V vom 25. Aug. 1999, in Kraft seit 1. Jan. 2000 (AS 1999 2681).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Eingefügt durch Ziff. I der V vom 25. Aug. 1999, in Kraft seit 1. Jan. 2000
+(AS 1999 2681).
+
+831.101
+
+AHVV
+
 3 Stirbt das Kind im Kalenderjahr der Geburt, so werden Erziehungsgutschriften für
 
 ein Jahr angerechnet. Diese Gutschriften werden zwischen den Ehegatten aufgeteilt,
@@ -2628,38 +2639,11 @@ Erziehungsgutschrift angerechnet.
 Art. 52g213
 
 Betreuungsgutschriften
-a. Erfordernis des gemeinsamen Haushaltes
+a. Erfordernis der leichten Erreichbarkeit
 
-Das Erfordernis des gemeinsamen Haushaltes mit der betreuten Person ist erfüllt bei:
-a.
-
-gleicher Wohnung;
-
-b.
-
-einer anderen Wohnung im gleichen Gebäude;
-
-c.
-
-einer Wohnung in einem anderen Gebäude auf demselben oder einem benachbarten Grundstück.
-
-210
-
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995 (AS 1996 668). Fassung gemäss Ziff. I
-der V vom 25. Aug. 1999, in Kraft seit 1. Jan. 2000 (AS 1999 2681).
-211 Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-212 Eingefügt durch Ziff. I der V vom 25. Aug. 1999, in Kraft seit 1. Jan. 2000
-(AS 1999 2681).
-213 Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-
-37
-
-831.101
-
-Alters- und Hinterlassenenversicherung
-
+Das Erfordernis der leichten Erreichbarkeit ist insbesondere dann erfüllt, wenn die
+Betreuungsperson nicht mehr als 30 km entfernt von der betreuten Person wohnt
+oder diese innert einer Stunde erreichen kann.
 Art. 52h214
 Art. 52i215
 
@@ -2682,7 +2666,31 @@ sowohl von der betreuenden als auch von der betreuten Person oder deren gesetzli
 2 Wird die Betreuungsgutschrift von mehreren Personen geltend gemacht, so haben
 
 sie die Anmeldung gemeinsam einzureichen.
+213
+214
+
+215
+216
+217
+
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995 (AS 1996 668). Fassung gemäss Ziff. I
+der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 4759).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).Aufgehoben durch Ziff. I der V vom 21. Mai 2003, mit Wirkung seit
+1. Jan. 2004 (AS 2003 3835).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+
+37
+
+831.101
 Art. 53218
+
+Alters- und Hinterlassenenversicherung
 
 Rententabellen
 
@@ -2699,38 +2707,6 @@ Summe der Renten bei Ehepaaren mit unvollständiger Beitragsdauer
 
 Weisen nicht beide Ehegatten eine vollständige Beitragsdauer auf, so entspricht der
 Höchstbetrag der beiden Renten einem Prozentsatz des maximalen Betrages bei
-214
-
-215
-216
-217
-218
-219
-220
-221
-
-38
-
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).Aufgehoben durch Ziff. I der V vom 21. Mai 2003, mit Wirkung seit
-1. Jan. 2004 (AS 2003 3835).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Fassung gemäss Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
-zu beziehen bei der Eidgenössischen Drucksachen- und Materialzentrale, 3003 Bern.
-Fassung gemäss Ziff. I der V vom 31. Aug. 1992, in Kraft seit 1. Jan. 1993
-(AS 1992 1830).
-Eingefügt durch Ziff. I 1 der V vom 11. Okt. 1972 (AS 1972 2507). Fassung gemäss
-Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 668).
-
-831.101
-
-AHVV
-
 Vollrenten (Art. 35 Abs. 1 AHVG). Dieser wird ermittelt, indem die Summe aus dem
 Prozentanteil der niedrigeren Rentenskala und dem doppelten Prozentanteil der
 höheren Rentenskala (Art. 52) durch drei geteilt wird.
@@ -2752,6 +2728,12 @@ weniger als 23
 30–31
 32–34
 35–38
+39–45
+mehr als 45
+
+218
+219
+220
 
 100
 90
@@ -2763,12 +2745,23 @@ weniger als 23
 30
 20
 10
-
-39–45
-mehr als 45
-
 5
 0
+
+Fassung gemäss Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
+zu beziehen bei der Eidgenössischen Drucksachen- und Materialzentrale, 3003 Bern.
+Fassung gemäss Ziff. I der V vom 31. Aug. 1992, in Kraft seit 1. Jan. 1993
+(AS 1992 1830).
+221 Eingefügt durch Ziff. I 1 der V vom 11. Okt. 1972 (AS 1972 2507). Fassung gemäss
+Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 668).
+222 Aufgehoben durch Ziff. I des BRB vom 20. April 1951 (AS 1951 394). Fassung gemäss
+Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 668).
+
+38
+
+831.101
+
+AHVV
 
 Art. 54bis 223
 
@@ -2784,21 +2777,6 @@ monatlichen Höchstbetrag der Altersrente (Art. 34 Abs. 3 AHVG).
 4 Bei Teilrenten entspricht der gekürzte Betrag dem Prozentanteil nach Artikel 52 an
 
 der nach den Absätzen 1 und 2 gekürzten Vollrente.
-
-222
-
-Aufgehoben durch Ziff. I des BRB vom 20. April 1951 (AS 1951 394). Fassung gemäss
-Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 668).
-223 Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-224 Aufgehoben durch Ziff. II 2 der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5155).
-
-39
-
-831.101
-
-Alters- und Hinterlassenenversicherung
 
 C. Ausserordentliche Renten225
 Art. 55226
@@ -2823,7 +2801,39 @@ a.
 b.231 die Altersrenten, die eine Invalidenrente ablösen;
 c.
 
+223
+224
+225
+226
+227
+228
+229
+230
+231
+
 die Altersrenten, zu denen eine Hilflosenentschädigung gewährt wird;
+
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Aufgehoben durch Ziff. II 2 der V vom 28. Sept. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5155).
+Ursprünglich vor Art. 56
+Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Eingefügt durch Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
+Aufgehoben durch Ziff. I der V vom 29. Juni 1983 (AS 1983 903).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+
+39
+
+831.101
+
+Alters- und Hinterlassenenversicherung
 
 d.–f.232 …
 g.
@@ -2838,40 +2848,6 @@ Zuschlag beim Rentenaufschub
 1 Der prozentuale Zuschlag zur aufgeschobenen Rente beträgt nach einer Aufschubs-
 
 dauer von:
-
-225
-226
-227
-228
-229
-230
-231
-232
-233
-234
-
-40
-
-Ursprünglich vor Art. 56
-Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Eingefügt durch Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
-Aufgehoben durch Ziff. I der V vom 29. Juni 1983 (AS 1983 903).
-Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668).
-SR 831.20. Abkürzung gemäss Ziff. I der V vom 5. April 1978 (AS 1978 420).
-Eingefügt durch Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125). Fassung gemäss
-Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 668).
-
-831.101
-
-AHVV
-
 Jahren
 
 1
@@ -2938,27 +2914,30 @@ Aufschub ist innert eines Jahres vom Beginn der Aufschubsdauer an schriftlich zu
 erklären. Ist innert Frist keine Aufschubserklärung erfolgt, so wird die Altersrente
 nach den allgemein geltenden Vorschriften festgesetzt und ausbezahlt.
 2 Der Abruf erfolgt in schriftlicher Form.
+
+232
+233
+234
+
+Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668).
+SR 831.20. Abkürzung gemäss Ziff. I der V vom 5. April 1978 (AS 1978 420).
+Eingefügt durch Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125). Fassung gemäss
+Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997 (AS 1996 668).
+235 Eingefügt durch Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
+236 Fassung gemäss Ziff. I der V vom 14. Nov. 2001, in Kraft seit 1. Jan. 2002
+(AS 2002 199).
+
+40
+
+831.101
+
+AHVV
+
 3 Wird eine aufgeschobene Altersrente abgerufen, so wird sie vom folgenden Monat
 
 an ausbezahlt, eine Nachzahlung von Renten ist ausgeschlossen.
 4 Stirbt der Rentenberechtigte, so gilt die Altersrente als abgerufen.237
 5 …238
-
-235
-236
-
-Eingefügt durch Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
-Fassung gemäss Ziff. I der V vom 14. Nov. 2001, in Kraft seit 1. Jan. 2002
-(AS 2002 199).
-237 Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-238 Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668).
-
-41
-
-831.101
-
-Alters- und Hinterlassenenversicherung
 
 II. Der Rentenvorbezug239
 Art. 56240
@@ -2995,6 +2974,30 @@ bei Waisenrenten 40 Prozent.
 
 Kürzungsbetrag nach Artikel 56 nicht übersteigen. Bei Änderungen in der Anspruchsberechtigung ist der Kürzungsbetrag anzupassen.
 
+237
+238
+239
+240
+
+241
+
+Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668).
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Fassung gemäss Ziff. I der V vom 29. Nov. 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 668). Siehe auch Bst. c Abs. 3 der SchlB dieser Änd. am Ende der
+vorliegenden V.
+Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+
+41
+
+831.101
+
+Alters- und Hinterlassenenversicherung
+
 E. Rentenvorausberechnungen242
 Art. 58243
 
@@ -3004,32 +3007,6 @@ Anspruch und Kosten
 
 die Hinterlassenenrenten vorausberechnen lassen.
 2 Vorausberechnungen sind unentgeltlich.
-
-239
-240
-
-241
-242
-243
-
-42
-
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Fassung gemäss Ziff. I der V vom 29. Nov. 1996, in Kraft seit 1. Jan. 1997
-(AS 1996 668). Siehe auch Bst. c Abs. 3 der SchlB dieser Änd. am Ende der
-vorliegenden V.
-Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Eingefügt durch Ziff. I der V vom 18. Sept. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2629).
-Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668). Fassung gemäss
-Ziff. I der V vom 18. Sept. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2629).
-
-831.101
-
-AHVV
-
 3 Für die Vorausberechnung einer Altersrente kann ausnahmsweise ein Gebühr von
 
 höchstens 300 Franken erhoben werden, wenn:
@@ -3062,6 +3039,28 @@ ordentlichen Rentenalters oder des Vorbezugs massgebend.
 
 Art. 61–66246
 
+242
+243
+244
+245
+246
+
+42
+
+Eingefügt durch Ziff. I der V vom 18. Sept. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2629).
+Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668). Fassung gemäss
+Ziff. I der V vom 18. Sept. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2629).
+Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668). Fassung gemäss
+Ziff. I der V vom 18. Sept. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2629).
+Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668). Fassung gemäss
+Ziff. I der V vom 18. Sept. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2629).
+Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668).
+
+831.101
+
+AHVV
+
 F.247 Die Hilflosenentschädigung und die Hilfsmittel
 Art. 66bis
 
@@ -3070,35 +3069,6 @@ Hilflosenentschädigung248
 1 Für die Bemessung der Hilflosigkeit ist Artikel 37 Absätze 1, 2 Buchstaben a und b
 
 sowie 3 Buchstaben a–d der Verordnung vom 17. Januar 1961249 über die Invalidenversicherung (IVV) sinngemäss anwendbar.250
-
-244
-245
-246
-247
-
-248
-249
-250
-
-Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668). Fassung gemäss
-Ziff. I der V vom 18. Sept. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2629).
-Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668). Fassung gemäss
-Ziff. I der V vom 18. Sept. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2629).
-Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668).
-Ursprünglich Bst. D, danach Bst. E. Eingefügt durch Ziff. I des BRB vom 10. Jan. 1969
-(AS 1969 125). Fassung gemäss Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
-(AS 1978 420).
-Fassung gemäss Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
-SR 831.201
-Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2011
-(AS 2009 3523 6847 Ziff. II 1).
-
-43
-
-831.101
-
-Alters- und Hinterlassenenversicherung
-
 2 Für die Revision der Hilflosenentschädigung sind die Artikel 87–88bis IVV sinn-
 
 gemäss anwendbar.251
@@ -3120,11 +3090,11 @@ Art. 66quater 257
 
 steht später ein Anspruch auf eine Hilflosenentschädigung der Unfallversicherung,
 so überweist die Ausgleichskasse die Hilflosenentschädigung der AHV dem leistungspflichtigen Unfallversicherer.
-2 Hat der Versicherte Anspruch auf eine Hilflosenentschädigung der Unfallversiche-
+247
 
-rung und wird diese aus unfallfremden Gründen später erhöht, so überweist die
-Ausgleichskasse dem leistungspflichtigen Unfallversicherer den Betrag der Hilflosenentschädigung, den die AHV dem Versicherten ausrichten würde, wenn er keinen Unfall erlitten hätte.
-
+248
+249
+250
 251
 252
 253
@@ -3134,8 +3104,13 @@ Ausgleichskasse dem leistungspflichtigen Unfallversicherer den Betrag der Hilflo
 
 257
 
-44
-
+Ursprünglich Bst. D, danach Bst. E. Eingefügt durch Ziff. I des BRB vom 10. Jan. 1969
+(AS 1969 125). Fassung gemäss Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979
+(AS 1978 420).
+Fassung gemäss Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
+SR 831.201
+Fassung gemäss Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2011
+(AS 2009 3523 6847 Ziff. II 1).
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3710).
 Eingefügt durch Ziff. I der V vom 24. Juni 2009, in Kraft seit 1. Jan. 2011
@@ -3150,9 +3125,16 @@ Eingefügt durch Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125). Fassung gemäs
 Art. 143 der V vom 20. Dez. 1982 über die Unfallversicherung, in Kraft seit 1. Jan. 1984
 (AS 1983 38).
 
+43
+
 831.101
 
-AHVV
+Alters- und Hinterlassenenversicherung
+
+2 Hat der Versicherte Anspruch auf eine Hilflosenentschädigung der Unfallversiche-
+
+rung und wird diese aus unfallfremden Gründen später erhöht, so überweist die
+Ausgleichskasse dem leistungspflichtigen Unfallversicherer den Betrag der Hilflosenentschädigung, den die AHV dem Versicherten ausrichten würde, wenn er keinen Unfall erlitten hätte.
 
 H. Verschiedene Bestimmungen258
 I. Geltendmachung des Anspruchs259
@@ -3173,15 +3155,6 @@ Artikel 66 IVV263.264
 tionen auf die Leistungen der Versicherung, die Anspruchsvoraussetzungen und die
 Anmeldung hinzuweisen.265
 
-II. Festsetzung der Renten
-Art. 68
-
-Ordentliche Renten
-
-1 Das Anmeldeformular hat alle Angaben zu enthalten, die für die Bemessung der
-
-Rente notwendig sind.266
-
 258
 
 259
@@ -3192,7 +3165,8 @@ Rente notwendig sind.266
 263
 264
 265
-266
+
+44
 
 Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
 (AS 1996 668). Fassung gemäss Ziff. I der V vom 18. Sept. 2000, in Kraft seit
@@ -3211,14 +3185,19 @@ Eingefügt durch Ziff. I der V vom 29. Juni 1983, in Kraft seit 1. Jan. 1984
 (AS 1983 903). Ursprünglich Art 1bis.
 Fassung gemäss Ziff. I des BRB vom 19. Nov. 1965, in Kraft seit 1. Jan. 1966
 (AS 1965 1021).
-Fassung gemäss Ziff. I der V vom 7. Nov. 2007 (AS 2007 5271).
-
-45
 
 831.101
 
-Alters- und Hinterlassenenversicherung
+AHVV
 
+II. Festsetzung der Renten
+Art. 68
+
+Ordentliche Renten
+
+1 Das Anmeldeformular hat alle Angaben zu enthalten, die für die Bemessung der
+
+Rente notwendig sind.266
 2 Die Ausgleichskasse klärt anhand dieser Angaben ab, ob die gesuchstellende Per-
 
 son in der Schweiz Wohnsitz hat oder hatte und lässt durch die Zentrale Ausgleichsstelle (ZAS) die individuellen Konten zusammenrufen, prüft die Berechtigung und
@@ -3251,12 +3230,7 @@ Anspruchs auf eine Hilflosenentschädigung notwendig sind.
 3 Die Ausgleichskasse hat das Datum der Einreichung festzuhalten und die Anmel-
 
 dung der zuständigen Invalidenversicherungs-Stelle (im Folgenden IV-Stelle genannt) weiterzuleiten.275
-Art. 69ter 276
-
-Abklärung der Hilflosigkeit
-
-Die Artikel 69–72bis IVV277 sind sinngemäss anwendbar.
-
+266
 267
 268
 269
@@ -3266,11 +3240,8 @@ Die Artikel 69–72bis IVV277 sind sinngemäss anwendbar.
 273
 274
 275
-276
-277
 
-46
-
+Fassung gemäss Ziff. I der V vom 7. Nov. 2007 (AS 2007 5271).
 Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
 (AS 1996 668).
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
@@ -3284,14 +3255,17 @@ Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668).
 Eingefügt durch Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3710).
 Fassung gemäss Ziff. II der V vom 15. Juni 1992 (AS 1992 1251).
-Eingefügt durch Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125). Fassung gemäss
-Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3710).
-SR 831.201
+
+45
 
 831.101
+Art. 69ter 276
 
-AHVV
+Alters- und Hinterlassenenversicherung
 
+Abklärung der Hilflosigkeit
+
+Die Artikel 69–72bis IVV277 sind sinngemäss anwendbar.
 Art. 69quater 278 Beschluss
 1 Ist die Abklärung der Verhältnisse abgeschlossen, so entscheidet die IV-Stelle über
 
@@ -3319,18 +3293,21 @@ Meldepflicht
 1 Bei jeder wesentlichen Änderung der persönlichen Verhältnisse und der Hilflosig-
 
 keit des Leistungsberechtigten hat dieser oder sein gesetzlicher Vertreter oder gegebenenfalls die Drittperson oder Behörde, welcher die Rente oder Hilflosenentschädigung ausbezahlt wird, der Ausgleichskasse Meldung zu erstatten.283
-2 Die Ausgleichskasse bringt die Meldungen nötigenfalls der IV-Stelle zur Kennt-
 
-nis.284
-
+276
+277
 278
 279
 280
 281
 282
 283
-284
 
+46
+
+Eingefügt durch Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125). Fassung gemäss
+Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3710).
+SR 831.201
 Eingefügt durch Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125). Fassung gemäss
 Ziff. II der V vom 15. Juni 1992 (AS 1992 1251).
 SR 831.201
@@ -3342,13 +3319,14 @@ Eingefügt durch Ziff. I des BRB vom 10. Mai 1957 (AS 1957 406). Fassung gemäss
 Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
 Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
 (AS 1996 668).
-Fassung gemäss Ziff. II der V vom 15. Juni 1992 (AS 1992 1251).
-
-47
 
 831.101
 
-Alters- und Hinterlassenenversicherung
+AHVV
+
+2 Die Ausgleichskasse bringt die Meldungen nötigenfalls der IV-Stelle zur Kennt-
+
+nis.284
 
 V. Auszahlung der Renten und Hilflosenentschädigungen
 Art. 71285
@@ -3366,6 +3344,7 @@ Art. 71ter 288
 Auszahlung der Kinderrente289
 
 1 Sind die Eltern des Kindes nicht oder nicht mehr miteinander verheiratet oder leben
+
 sie getrennt, ist die Kinderrente auf Antrag dem nicht rentenberechtigten Elternteil
 auszuzahlen, wenn diesem die elterliche Sorge über das Kind zusteht und es bei ihm
 wohnt. Abweichende vormundschaftliche oder zivilrichterliche Anordnungen bleiben vorbehalten.
@@ -3382,7 +3361,7 @@ Art. 72291
 Termine
 
 Die Ausgleichskassen erteilen die Zahlungsaufträge der Post oder der Bank rechtzeitig, so dass die Auszahlung bis zum 20. Tag des Monats erfolgen kann.
-
+284
 285
 286
 287
@@ -3391,8 +3370,7 @@ Die Ausgleichskassen erteilen die Zahlungsaufträge der Post oder der Bank recht
 290
 291
 
-48
-
+Fassung gemäss Ziff. II der V vom 15. Juni 1992 (AS 1992 1251).
 Fassung gemäss Ziff. 1 des BRB vom 10. Jan. 1969 (AS 1969 125).
 Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668).
 Eingefügt durch Ziff. I der V vom 7 Juli 1982 (AS 1982 1279). Aufgehoben durch Ziff. I
@@ -3406,11 +3384,12 @@ Eingefügt durch Ziff. I der V vom 24. Sept. 2010, in Kraft seit 1. Jan. 2011
 Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
 (AS 1996 668).
 
+47
+
 831.101
-
-AHVV
-
 Art. 73292
+
+Alters- und Hinterlassenenversicherung
 
 Nachweis der Zahlung
 
@@ -3454,6 +3433,8 @@ hat, als er zu beziehen berechtigt war, kann den ihm zustehenden Betrag von der
 298
 299
 
+48
+
 Fassung gemäss Ziff. II 58 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
 (AS 1997 2779).
 Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668).
@@ -3469,11 +3450,9 @@ Ziff. I der V vom 11. Sept. 2002 (AS 2002 3710).
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3710).
 
-49
-
 831.101
 
-Alters- und Hinterlassenenversicherung
+AHVV
 
 Ausgleichskasse nachfordern. Erhält eine Ausgleichskasse Kenntnis davon, dass ein
 Rentenberechtigter keine oder eine zu niedrige Rente bezogen hat, so hat sie den entsprechenden Betrag nachzuzahlen. Vorbehalten bleibt die Verjährung gemäss Artikel 46 AHVG.
@@ -3511,8 +3490,6 @@ Art. 81–82306
 305
 306
 
-50
-
 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3710).
 Eingefügt durch Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
 (AS 1951 394).
@@ -3524,9 +3501,11 @@ der V vom 11. Sept. 2002 (AS 2002 3710).
 Aufgehoben durch Ziff. I der V vom 29. Nov. 1996 (AS 1996 668).
 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3710).
 
+49
+
 831.101
 
-AHVV
+Alters- und Hinterlassenenversicherung
 
 B. Die Verbandsausgleichskassen
 I. Allgemeines
@@ -3564,27 +3543,27 @@ Ordnungsgemässe Durchführung der Versicherung
 
 Verbände, welche eine Ausgleichskasse errichten wollen, haben den Nachweis zu
 erbringen, dass sie rechtzeitig die nötigen Massnahmen ergriffen haben, um die ordnungsgemässe Durchführung der Versicherung von Anfang an sicherzustellen.
+Art. 87
 
+Provisorische Kassenerrichtung
+
+Einem Verband, dessen Errichtungsbeschluss durch Klage beim Richter angefochten
+wird, kann die Bewilligung zur provisorischen Errichtung einer Ausgleichskasse erteilt werden. Die Bewilligung fällt dahin, wenn der Errichtungsbeschluss gerichtlich
 307
 308
 309
+
+50
 
 SR 210
 SR 220
 Fassung gemäss Ziff. I der V vom 29. Juni 1988, in Kraft seit 1. Jan. 1989
 (AS 1988 1480).
 
-51
-
 831.101
-Art. 87
 
-Alters- und Hinterlassenenversicherung
+AHVV
 
-Provisorische Kassenerrichtung
-
-Einem Verband, dessen Errichtungsbeschluss durch Klage beim Richter angefochten
-wird, kann die Bewilligung zur provisorischen Errichtung einer Ausgleichskasse erteilt werden. Die Bewilligung fällt dahin, wenn der Errichtungsbeschluss gerichtlich
 aufgehoben und nicht innert sechs Monaten seit rechtskräftigem Urteil ein neuer Errichtungsbeschluss gefasst wird.
 
 II. Paritätische Verbandsausgleichskassen
@@ -3625,19 +3604,6 @@ Arbeitgeberverbände auf den Nachweis der Erfüllung der Voraussetzungen verzich
 nehmerverbänden vorgelegten Unterlagen, so entscheidet das Departement, ob die
 Voraussetzungen für die paritätische Mitwirkung an der Kassenführung erfüllt sind
 oder nicht.
-
-310
-311
-
-52
-
-SR 210
-SR 220
-
-831.101
-
-AHVV
-
 Art. 91
 
 Verwaltungskosten
@@ -3645,6 +3611,19 @@ Verwaltungskosten
 1 Sofern sich die beteiligten Arbeitgeber- und Arbeitnehmerverbände über die De-
 
 ckung der Verwaltungskosten einer paritätischen Ausgleichskasse nicht einigen können, haben die Arbeitnehmerverbände die Hälfte der Verwaltungskosten zu decken.
+
+310
+311
+
+SR 210
+SR 220
+
+51
+
+831.101
+
+Alters- und Hinterlassenenversicherung
+
 2 Der Anteil der Arbeitnehmerverbände an den Verwaltungskosten darf nicht durch
 
 die Ausgleichskasse von den einzelnen Arbeitnehmern erhoben werden.
@@ -3683,12 +3662,23 @@ die Haftung für Schäden, die vor Eingehen der Bürgschaftsverpflichtung entsta
 sind, übernimmt.
 3 …317
 
+Art. 95
+
+Bürgschaften
+
+1 Der Bürge hat sich solidarisch für die Erfüllung der Verbindlichkeiten nach Arti-
+
+kel 78 Absatz 1 ATSG und Artikel 70 AHVG zu verpflichten.318
+
 312
 313
 314
 315
 316
 317
+318
+
+52
 
 Fassung gemäss Ziff. I des BRB vom 10. Mai 1957, in Kraft seit 1. Jan. 1957
 (AS 1957 406).
@@ -3699,19 +3689,13 @@ Aufgehoben durch Ziff. I des BRD vom 10. Mai 1957 (AS 1957 406).
 Fassung gemäss Ziff. I des BRB vom 10. Mai 1957, in Kraft seit 1. Jan. 1957
 (AS 1957 406).
 Aufgehoben durch Ziff. I des BRD vom 10. Mai 1957 (AS 1957 406).
-
-53
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3710).
 
 831.101
-Art. 95
 
-Alters- und Hinterlassenenversicherung
+AHVV
 
-Bürgschaften
-
-1 Der Bürge hat sich solidarisch für die Erfüllung der Verbindlichkeiten nach Arti-
-
-kel 78 Absatz 1 ATSG und Artikel 70 AHVG zu verpflichten.318
 2 Als Bürgen werden die dem BankG319 unterstellten Banken sowie die in der
 Schweiz für die Kautionsversicherung konzessionierten Versicherungsgesellschaften
 zugelassen.
@@ -3752,28 +3736,6 @@ Errichtung neuer und Umwandlung bestehender Ausgleichskassen
 nen erstmals nach drei und dann jeweils nach fünf Jahren seit Inkrafttreten des
 AHVG eine neue Ausgleichskasse errichten oder an der Verwaltung einer bereits
 bestehenden Ausgleichskasse als weiterer Gründerverband mitwirken.
-
-318
-319
-320
-321
-322
-323
-
-54
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3710).
-SR 952.0
-SR 220
-Fassung gemäss Ziff. I der V vom 7. Dez. 1981 (AS 1981 2042).
-Fassung gemäss Ziff. II Bst. B Ziff. 4 des BRB vom 23. Dez. 1968 (AS 1969 77).
-Fassung gemäss Ziff. I der V von 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
-
-831.101
-
-AHVV
-
 2 Der
 
 Zusammenschluss von Ausgleichskassen ist jederzeit möglich, sofern der
@@ -3784,6 +3746,24 @@ waren.
 3 Gründerverbände, deren Ausgleichskasse aufgelöst wird, können sich mit Bewilli-
 
 gung des Bundesamtes jederzeit an der Verwaltung einer bestehenden Ausgleichskasse beteiligen, sofern besondere Verhältnisse dies angezeigt erscheinen lassen.
+319
+320
+321
+322
+323
+
+SR 952.0
+SR 220
+Fassung gemäss Ziff. I der V vom 7. Dez. 1981 (AS 1981 2042).
+Fassung gemäss Ziff. II Bst. B Ziff. 4 des BRB vom 23. Dez. 1968 (AS 1969 77).
+Fassung gemäss Ziff. I der V von 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
+
+53
+
+831.101
+
+Alters- und Hinterlassenenversicherung
+
 4 Änderungen im Bestand der Gründerverbände einer Ausgleichskasse, die keine
 
 Einwirkung auf die bisherige Mitgliedschaft der Ausgleichskasse haben, können mit
@@ -3814,10 +3794,6 @@ Beschlussfassung aufzunehmen.
 Reglement paritätischer Ausgleichskassen muss, ausser den in Artikel 57
 Absatz 2 AHVG sowie den in Absatz l hiervor genannten, Bestimmungen enthalten
 über:
-
-324
-325
-
 a.
 
 die Beteiligung an den Verwaltungskosten sowie an der Nachschusspflicht
@@ -3831,21 +3807,25 @@ c.
 
 die Verteilung allfälliger Aktiven bzw. die Deckung eines allfälligen Verwaltungskostendefizites im Falle der Liquidation.
 
-Fassung gemäss Ziff. II Bst. B Ziff. 4 des BRB vom 23. Dez. 1968 (AS 1969 77).
-Ausdruck gestrichen durch Ziff. I der V vom 29. Juni 1983 (AS 1983 903).
-
-55
-
-831.101
-
-Alters- und Hinterlassenenversicherung
-
 VI. Kassenvorstand
 Art. 102
 
 Allgemeines
 
 1 Der Kassenvorstand konstituiert sich selbst.
+
+324
+325
+
+54
+
+Fassung gemäss Ziff. II Bst. B Ziff. 4 des BRB vom 23. Dez. 1968 (AS 1969 77).
+Ausdruck gestrichen durch Ziff. I der V vom 29. Juni 1983 (AS 1983 903).
+
+831.101
+
+AHVV
+
 2 Ein Kassenvorstandsmitglied kann nur vom Verband, der es gewählt hat, abberufen
 
 werden.
@@ -3889,19 +3869,20 @@ Artikels 90 Absatz 1.
 
 det das Schiedsgericht nach Artikel 54 Absatz 3 AHVG. Das Bundesgesetz vom 20.
 Dezember 1968327 über das Verwaltungsverfahren findet Anwendung.328
+
 326
 327
 328
-
-56
 
 Fassung gemäss Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
 SR 172.021
 Fassung gemäss Ziff. I der V vom 7. Dez. 1981 (AS 1981 2042).
 
-AHVV
+55
 
 831.101
+
+Alters- und Hinterlassenenversicherung
 
 VII. Kassenleiter
 Art. 106
@@ -3946,12 +3927,13 @@ Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
 (AS 1996 668).
 331 Aufgehoben durch Ziff. II der V vom 15. Juni 1992 (AS 1992 1251).
 
-57
+56
 
 831.101
-Art. 109
 
-Alters- und Hinterlassenenversicherung
+AHVV
+
+Art. 109
 
 Vertretung nach aussen
 
@@ -3971,13 +3953,13 @@ desverwaltung unter der Bezeichnung «Eidgenössische Ausgleichskasse» eine bes
 
 Eidgenössische Ausgleichskasse ist dem Eidgenössischen Finanzdepartement332 unterstellt. Dieses ist ermächtigt, über ihre Organisation, die Kassenzugehörigkeit sowie über die Kassenrevision und Arbeitgeberkontrolle im Einvernehmen
 mit dem Departement des Innern die erforderlichen Vorschriften zu erlassen.
-Art. 111
+Art. 111333
 
 Kassenzugehörigkeit
 
 Der Eidgenössischen Ausgleichskasse werden die Bundesverwaltung, die eidgenössischen Gerichte und die Bundesanstalten angeschlossen. Es können ihr auch andere
 Institutionen angeschlossen werden, die der Oberaufsicht des Bundes unterstellt sind
-oder zum Bund in enger Beziehung stehen. Artikel 118 Absatz 2 gilt sinngemäss.333
+oder zum Bund in enger Beziehung stehen.
 Art. 112334
 
 II. Schweizerische Ausgleichskasse
@@ -3992,17 +3974,17 @@ die Durchführung der freiwilligen Versicherung und der ihr durch zwischenstaatl
 Bezeichnung gemäss Art. 1 des nicht veröffentlichten BRB vom 23. April 1980 über die
 Anpassung von bundesrechtlichen Erlassen an die neuen Bezeichnungen der
 Departemente und Ämter. Diese Änderung ist im ganzen Erlass berücksichtigt.
-333 Dritter Satz eingefügt durch Ziff. I der V vom 27. Sept. 1993, in Kraft seit 1. Jan. 1994
-(AS 1993 2920).
+333 Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4759).
 334 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3710).
 335 Fassung gemäss Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
 (AS 1951 394).
 
-58
+57
 
 831.101
 
-AHVV
+Alters- und Hinterlassenenversicherung
 
 Vereinbarungen zugewiesenen Aufgaben obliegt. Sie erfasst ausserdem die nichterwerbstätigen Studierenden nach Artikel 1a Absatz 3 Buchstabe b AHVG.336 337
 2 Das Kassenreglement wird vom Eidgenössischen Finanzdepartement in Einverneh-
@@ -4045,6 +4027,9 @@ Aufgaben der Zweigstellen
 1 Die Gemeindezweigstellen der kantonalen Ausgleichskassen haben in allen Fällen
 
 folgende Aufgaben zu übernehmen:
+
+336
+
 a.
 
 Auskunftserteilung;
@@ -4057,7 +4042,9 @@ c.
 
 Abgabe der Formulare und der einschlägigen Vorschriften;
 
-336
+d.
+
+Mitwirkung bei der Abrechnung;
 
 Fassung des zweiten Satzes gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit
 1. Jan. 2003 (AS 2002 3710).
@@ -4066,15 +4053,11 @@ Fassung des zweiten Satzes gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft se
 338 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3710).
 
-59
+58
 
 831.101
 
-Alters- und Hinterlassenenversicherung
-
-d.
-
-Mitwirkung bei der Abrechnung;
+AHVV
 
 e.
 
@@ -4126,25 +4109,25 @@ ren. Vorbehalten bleiben die Artikel 119 Absatz 2 und 120 Absatz 1.
 
 339
 
-60
-
 Ausdruck gemäss Ziff. II des BRB vom 5. Febr. 1960, in Kraft seit 1. Jan. 1960
 (AS 1960 235).
 
+59
+
 831.101
-
-AHVV
-
 Art. 118
+
+Alters- und Hinterlassenenversicherung
 
 Nichterwerbstätige
 
 1 Nichterwerbstätige haben ihre Beiträge der Ausgleichskasse ihres Wohnsitzkantons
 
 zu entrichten; die nach Artikel 1a Absatz 4 Buchstabe c AHVG versicherten Personen gehören jedoch der Ausgleichskasse ihres Ehegatten an.340
-2 Versicherte, die frühestens ab dem Kalenderjahr, in welchem sie das 60. Altersjahr
+2 Versicherte, die frühestens ab dem Kalenderjahr, in welchem sie das 58. Altersjahr
 
-vollenden, als Nichterwerbstätige gelten, entrichten ihre Beiträge weiterhin der Verbandsausgleichskasse, welcher sie bisher Beiträge vom Erwerbseinkommen schuldeten, sofern das Bundesamt der Erfassung der Nichterwerbstätigen durch die Verbandsausgleichskasse zugestimmt hat.341
+vollenden, als Nichterwerbstätige gelten, bleiben der bisher zuständigen Ausgleichskasse angeschlossen. Diese Ausgleichskasse ist auch zuständig für den Bezug der
+Beiträge der nichterwerbstätigen beitragspflichtigen Ehegatten dieser Versicherten.341
 3 Nichterwerbstätige Studierende mit Wohnsitz in der Schweiz haben ihre Beiträge
 
 der Ausgleichskasse jenes Kantons zu entrichten, in dem die Studienanstalt liegt.
@@ -4179,10 +4162,12 @@ bandes sind, können wählen, ob sie der kantonalen Ausgleichskasse oder der Ver
 343
 344
 
+60
+
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3710).
-Fassung gemäss Ziff. I der V vom 27. Juni 1990, in Kraft seit 1. Jan. 1991
-(AS 1990 1105).
+Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4759).
 Fassung des Satzes gemäss Ziff. I der V vom 22. Sept. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 4141).
 Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
@@ -4190,11 +4175,9 @@ Fassung gemäss Ziff. I der V vom 18. Okt. 2000, in Kraft seit 1. Jan. 2001
 Fassung gemäss Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
 (AS 1951 394).
 
-61
-
 831.101
 
-Alters- und Hinterlassenenversicherung
+AHVV
 
 1952345 über die Familienzulagen in der Landwirtschaft (FLG)346 ein besonderer
 Beitrag erhoben wird, ist jedoch in allen Fällen mit der Ausgleichskasse des Wohnsitzkantons abzurechnen.347
@@ -4242,17 +4225,17 @@ Ausgleichskasse, welche die Renten festzusetzen und auszuzahlen hat.
 347
 348
 
-62
-
 SR 836.1
 Bezeichnung gemäss Ziff. I der V vom 27. Mai 1981 (AS 1981 538).
 Fassung gemäss Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
 Fassung gemäss Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
 (AS 1951 394).
 
+61
+
 831.101
 
-AHVV
+Alters- und Hinterlassenenversicherung
 
 2 Ist ein Rentenbezüger noch als Selbständigerwerbender beitragspflichtig, so hat die
 
@@ -4306,6 +4289,8 @@ das Bundesamt den Wechsel für die betreffenden Ausgleichskassen bewilligt.
 352
 353
 
+62
+
 Fassung gemäss Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
 (AS 1951 394).
 Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
@@ -4317,11 +4302,9 @@ Ausdruck gemäss Ziff. II des BRB vom 5. Febr. 1960, in Kraft seit 1. Jan. 1960
 Eingefügt durch Ziff. I der V vom 17. Juni 1985, in Kraft seit 1. Jan. 1986
 (AS 1985 913).
 
-63
-
 831.101
 
-Alters- und Hinterlassenenversicherung
+AHVV
 
 Art. 125bis 354 Hilflosenentschädigung
 Die Hilflosenentschädigung wird durch diejenige Ausgleichskasse festgesetzt und
@@ -4362,13 +4345,12 @@ Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
 357 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3710).
 358 Fassung gemäss Ziff. I der V vom 7. Dez. 1981 (AS 1981 2042).
 
-64
+63
 
 831.101
-
-AHVV
-
 Art. 130359
+
+Alters- und Hinterlassenenversicherung
 
 Voraussetzungen für die Übertragung weiterer Aufgaben
 
@@ -4436,11 +4418,11 @@ Fassung gemäss Ziff. I 1 der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
 362 Fassung gemäss Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 5183).
 
-65
+64
 
 831.101
 
-Alters- und Hinterlassenenversicherung
+AHVV
 
 Art. 132bis 363 Ausführung von Kassenaufgaben durch Dritte
 1 Die Bewilligung für die Ausführung bestimmter Aufgaben der Ausgleichskassen
@@ -4496,8 +4478,6 @@ Art. 133bis 369 Zuweisung
 368
 369
 
-66
-
 Eingefügt durch Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
 Eingefügt durch Ziff. I der V vom 7. Juli 1982, in Kraft seit 1. Jan. 1983 (AS 1982 1279).
 SR 172.041.0
@@ -4506,9 +4486,11 @@ Fassung gemäss Ziff. I der V vom 7. Nov. 2007 (AS 2007 5271).
 Fassung gemäss Ziff. I der V vom 7. Nov. 2007 (AS 2007 5271).
 Eingefügt durch Ziff. I der V vom 7. Nov. 2007 (AS 2007 5271).
 
+65
+
 831.101
 
-AHVV
+Alters- und Hinterlassenenversicherung
 
 2 Die Zuweisung erfolgt automatisiert, sobald:
 
@@ -4584,11 +4566,11 @@ Fassung gemäss Ziff. I der V vom 7. Nov. 2007, in Kraft seit 1. Juli 2008
 372 Aufgehoben durch Ziff. I der V vom 7. Nov. 2007, mit Wirkung seit 1. Juli 2008
 (AS 2007 5271).
 
-67
+66
 
 831.101
 
-Alters- und Hinterlassenenversicherung
+AHVV
 
 II. Systematische Verwendung der Versichertennummer
 ausserhalb der AHV373
@@ -4631,7 +4613,9 @@ tem zur Verfügung stellen.
 4 Sie kann weitere technische Lösungen für die Sicherstellung der Bekanntgabe und
 
 Verifizierung einrichten. Dabei kann sie mit den gemeldeten Stellen und Institutionen zusammenarbeiten.
+5 Für die Bekanntgabe oder Verifizierung der Nummer können Daten von verschie-
 
+denen Stellen und Institutionen, welche zur systematischen Verwendung der Versichertennummer verpflichtet oder berechtigt sind, verglichen werden.
 373
 374
 375
@@ -4639,8 +4623,6 @@ Verifizierung einrichten. Dabei kann sie mit den gemeldeten Stellen und Institut
 377
 378
 379
-
-68
 
 Eingefügt durch Ziff. I der V vom 7. Nov. 2007 (AS 2007 5271).
 Eingefügt durch Ziff. 1 der V vom 18. Okt. 1974 (AS 1974 1594). Fassung gemäss Ziff. I
@@ -4651,13 +4633,12 @@ SR 832.10
 Eingefügt durch Ziff. I der V vom 7. Nov. 2007 (AS 2007 5271).
 Tritt am 1. Jan. 2008 in Kraft.
 
+67
+
 831.101
 
-AHVV
+Alters- und Hinterlassenenversicherung
 
-5 Für die Bekanntgabe oder Verifizierung der Nummer können Daten von verschie-
-
-denen Stellen und Institutionen, welche zur systematischen Verwendung der Versichertennummer verpflichtet oder berechtigt sind, verglichen werden.
 6 Im Einzelfall wird die Versichertennummer auf Anfrage hin bekannt gegeben und
 
 verifiziert.
@@ -4713,18 +4694,23 @@ a.
 381
 382
 383
+384
+
+68
 
 bei den Durchführungs-, Kontroll- oder Aufsichtsorganen:
+1. der Invalidenversicherung nach dem IVG384,
 
 Eingefügt durch Ziff. I der V vom 7. Nov. 2007 (AS 2007 5271).
 SR 431.02
 SR 832.10
 Eingefügt durch Ziff. I der V vom 7. Nov. 2007 (AS 2007 5271).
-
-69
+SR 831.20
 
 831.101
-1.
+
+AHVV
+
 2.
 3.
 4.
@@ -4734,9 +4720,6 @@ Eingefügt durch Ziff. I der V vom 7. Nov. 2007 (AS 2007 5271).
 8.
 9.
 
-Alters- und Hinterlassenenversicherung
-
-der Invalidenversicherung nach dem IVG384,
 der Ergänzungsleistungsordnung nach dem Bundesgesetz vom 19. März
 1965385 über Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung,
 der Erwerbsersatzordnung nach dem Erwerbsersatzgesetz vom 25. September 1952386,
@@ -4769,7 +4752,6 @@ Art. 134septies 394 Gebühren
 
 die Bekanntgabe und Verifizierung der Versichertennummer nach Artikel 134quater Absatz 2 oder 4 werden folgende Gebühren erhoben:
 
-384
 385
 
 386
@@ -4782,8 +4764,6 @@ die Bekanntgabe und Verifizierung der Versichertennummer nach Artikel 134quater 
 393
 394
 
-70
-
 a.
 
 eine Fallpauschale von 800 Franken für jeden separat zu behandelnden Datenbestand;
@@ -4792,7 +4772,10 @@ b.
 
 1 Rappen pro Versichertennummer für die Durchführung des vollautomatisierten Datenabgleichs;
 
-SR 831.20
+c.
+
+5 Franken pro Versichertennummer, für die individuelle Abklärungen nötig
+sind.
 [AS 1965 537, 1971 32, 1972 2483 Ziff. III, 1974 1589 Ziff. II, 1978 391 Ziff. II 2,
 1985 2017, 1986 699, 1996 2466 Anhang Ziff. 4, 1997 2952, 2000 2687, 2002 701
 Ziff. I 6 3371 Anhang Ziff. 9 3453, 2003 3837 Anhang Ziff. 4, 2006 979 Art. 2 Ziff. 8.
@@ -4807,14 +4790,11 @@ SR 831.42
 SR 831.40
 Eingefügt durch Ziff. I der V vom 7. Nov. 2007 (AS 2007 5271).
 
+69
+
 831.101
 
-AHVV
-
-c.
-
-5 Franken pro Versichertennummer, für die individuelle Abklärungen nötig
-sind.
+Alters- und Hinterlassenenversicherung
 
 2 Für die Nutzung des Zugangs zum Abfragesystem nach Artikel 134quater Absatz 3
 
@@ -4872,12 +4852,13 @@ Hinterlassenen- und Invalidenvorsorge (AS 1984 543) und durch Ziff. I der V vom
 13. Sept. 1995 (AS 1995 4376). Fassung gemäss Ziff. I der V vom 7. Nov. 2007,
 in Kraft seit 1. Juli 2008 (AS 2007 5271).
 
-71
+70
 
 831.101
-Art. 137401
 
-Alters- und Hinterlassenenversicherung
+AHVV
+
+Art. 137401
 
 Individuelles Konto
 
@@ -4930,8 +4911,6 @@ d.409 das Beitragsjahr und die Beitragsdauer in Monaten;
 408
 409
 
-72
-
 Aufgehoben durch Ziff. I des BRB vom 19. Nov. 1965 (AS 1965 1021). Fassung gemäss
 Ziff. I der V vom 7. Nov. 2007, in Kraft seit 1. Juli 2008 (AS 2007 5271).
 Fassung gemäss Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
@@ -4946,11 +4925,12 @@ Fassung gemäss Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
 (AS 1996 668).
 Fassung gemäss Ziff. I der V vom 5. Juli 1978, in Kraft seit 1. Jan. 1979 (AS 1978 1172).
 
+71
+
 831.101
-
-AHVV
-
 e.
+
+Alters- und Hinterlassenenversicherung
 
 das Jahreseinkommen in Franken;
 
@@ -4958,24 +4938,60 @@ f.410 die für die Festsetzung der Betreuungsgutschrift notwendigen Angaben.
 2 Die Eintragungen auf den individuellen Konten sind auf einer Liste aufzuzeichnen
 
 und der Zentralen Ausgleichsstelle zu melden.411
+Art. 140bis 412 Verbuchung des Einkommens aus unselbstständiger Erwerbstätigkeit
+1 Sind die Voraussetzungen von Artikel 30ter Absatz 3 Buchstabe b AHVG erfüllt, so
+
+trägt die Ausgleichskasse auf schriftliches Gesuch der versicherten Person hin das
+Einkommen aus unselbstständiger Erwerbstätigkeit unter dem Erwerbsjahr ein. Das
+Gesuch kann bis zum Eintritt des Versicherungsfalles gestellt werden.
+2 Die Ausgleichskasse entscheidet mit Verfügung.
+
 Art. 141
 
 Kontenauszüge
 
 1 Der Versicherte hat das Recht, bei jeder Ausgleichskasse, die für ihn ein individu-
 
-elles Konto führt, einen Auszug über die darin gemachten Eintragungen unter Angabe allfälliger Arbeitgeber zu verlangen. Der Kontoauszug wird unentgeltlich abgegeben.412
+elles Konto führt, einen Auszug über die darin gemachten Eintragungen unter Angabe allfälliger Arbeitgeber zu verlangen. Der Kontoauszug wird unentgeltlich abgegeben.413
 1bis Der Versicherte kann überdies bei der für den Beitragsbezug zuständigen oder
 einer andern Ausgleichskasse Auszüge aus sämtlichen bei den einzelnen Ausgleichskassen für ihn geführten individuellen Konten verlangen. Versicherte im Ausland
-richten ihr Gesuch an die Schweizerische Ausgleichskasse.413
+richten ihr Gesuch an die Schweizerische Ausgleichskasse.414
 2 Versicherte können innert 30 Tagen seit Zustellung des Kontenauszuges bei der
 
 Ausgleichskasse eine Berichtigung verlangen. Die Ausgleichskasse entscheidet mit
-Verfügung.414
+Verfügung.415
 3 Wird kein Kontenauszug oder keine Berichtigung verlangt, oder wird das Berichti-
 
 gungsbegehren abgelehnt, so kann bei Eintritt des Versicherungsfalles die Berichtigung von Eintragungen im individuellen Konto nur verlangt werden, soweit deren
-Unrichtigkeit offenkundig ist oder dafür der volle Beweis erbracht wird.415
+Unrichtigkeit offenkundig ist oder dafür der volle Beweis erbracht wird.416
+
+410
+411
+412
+413
+414
+415
+416
+
+72
+
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Fassung gemäss Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
+Eingefügt durch Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4759).
+Fassung gemäss Ziff. I der V vom 16. Sept. 1998, in Kraft seit 1. Jan. 1999
+(AS 1998 2579).
+Eingefügt durch Ziff. I der V vom 7. Dez. 1981 (AS 1981 2042). Fassung gemäss Ziff. I
+der V vom 16. Sept. 1998, in Kraft seit 1. Jan. 1999 (AS 1998 2579).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3710).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3710).
+
+831.101
+
+AHVV
 
 J. Zahlungs- und Abrechnungsverkehr
 I. Zahlungs- und Abrechnungsverkehr mit den Ausgleichskassen
@@ -4988,61 +5004,31 @@ Umfang der Zahlung und Abrechnung
 Beitragspflichtigen als Versichertem oder als Arbeitgeber zu leistenden Beiträge,
 einschliesslich der Verwaltungskostenbeiträge. Mit den Beiträgen sind in der Regel
 die Renten zu verrechnen, auf die der Beitragspflichtige in der Abrechnungsperiode
-
-410
-411
-412
-413
-414
-415
-
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Fassung gemäss Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
-Fassung gemäss Ziff. I der V vom 16. Sept. 1998, in Kraft seit 1. Jan. 1999
-(AS 1998 2579).
-Eingefügt durch Ziff. I der V vom 7. Dez. 1981 (AS 1981 2042). Fassung gemäss Ziff. I
-der V vom 16. Sept. 1998, in Kraft seit 1. Jan. 1999 (AS 1998 2579).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3710).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3710).
-
-73
-
-831.101
-
-Alters- und Hinterlassenenversicherung
-
 selbst Anspruch hatte oder die er in dieser Zeit seinen Arbeitnehmern ausbezahlt
-hat.416
+hat.417
 2 Sind einer Ausgleichskasse weitere Aufgaben im Sinne von Artikel 63 Absatz 4
 
 AHVG übertragen worden, so können die hierfür erforderlichen Beiträge und auszurichtenden Leistungen mit Bewilligung des Bundesamtes in die Abrechnung einbezogen werden, soweit dadurch die Abrechnung nicht erschwert wird.
-3 … 417
+3 … 418
 
-Art. 143418
+Art. 143419
 
-Abrechnungsformen und Lohnaufzeichnung419
+Abrechnungsformen und Lohnaufzeichnung420
 
 1 Die Ausgleichskassen bestimmen die Formen, in welchen die Arbeitgeber gemäss
 
 Artikel 36 abzurechnen haben. Sie stellen den Arbeitgebern die erforderlichen Formulare zur Verfügung und sind nötigenfalls beim Ausfüllen behilflich. Artikel 210
-bleibt vorbehalten.420
+bleibt vorbehalten.421
 2 Die Arbeitgeber haben die Löhne und die weiteren Angaben für die Eintragung in
 
-das individuelle Konto laufend aufzuzeichnen, soweit es für eine geordnete Abrechnung und die Arbeitgeberkontrolle erforderlich ist.421
-Art. 144422
+das individuelle Konto laufend aufzuzeichnen, soweit es für eine geordnete Abrechnung und die Arbeitgeberkontrolle erforderlich ist.422
+Art. 144423
 
 Abrechnungs- und Zahlungskontrolle
 
 Die Ausgleichskasse teilt jedem mit ihr abrechnenden Beitragspflichtigen die Unternehmens-Identifikationsnummer oder die Administrativnummer mit oder teilt ihm
 eine Abrechnungsnummer zu. Sie führt ein Register dieser Beitragspflichtigen.
 
-II. …423
-Art. 145–146
-
-416
 417
 418
 419
@@ -5050,8 +5036,6 @@ Art. 145–146
 421
 422
 423
-
-74
 
 Fassung gemäss Ziff. I des BRB vom 19. Nov. 1965, in Kraft seit 1. Jan. 1966
 (AS 1965 1021).
@@ -5065,11 +5049,15 @@ Fassung gemäss Ziff. I der V vom 18. Sept. 2000, in Kraft seit 1. Jan. 2001
 Eingefügt durch Ziff. I 1 der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
 (AS 1972 2507).
 Fassung gemäss Anhang Ziff. 8 der V vom 26. Jan. 2011 über die UnternehmensIdentifikationsnummer, in Kraft seit 1. April 2011 (AS 2011 533).
-Aufgehoben durch Ziff. I der V vom 16. Sept. 1998 (AS 1998 2579).
+
+73
 
 831.101
 
-AHVV
+Alters- und Hinterlassenenversicherung
+
+II. …
+Art. 145–146424
 
 III. Geldverkehr der Ausgleichskassen
 Art. 147
@@ -5078,20 +5066,20 @@ Grundsatz
 
 1 Der Zahlungsverkehr der Ausgleichskassen ist soweit möglich über ein Post- oder
 
-Bankkonto abzuwickeln.424
+Bankkonto abzuwickeln.425
 2 Die Ausgleichskassen sollen Barmittel nur soweit vorrätig halten, als dies nach den
 
 Verhältnissen zur Bestreitung kleiner Ausgaben nötig ist.
-Art. 148425
+Art. 148426
 
 Geldablieferung
 
 Die Ausgleichskassen liefern die vereinnahmten bundesrechtlich begründeten Sozialbeiträge der Zentralen Ausgleichsstelle täglich in runden Beträgen ab. Das Bundesamt erlässt nach Anhören der Zentralen Ausgleichsstelle die Weisungen über die
 Abwicklung des Geldverkehrs.
-Art. 148bis 426 Geldausweis
+Art. 148bis 427 Geldausweis
 Die Ausgleichskassen reichen der Zentralen Ausgleichsstelle am 15. jeden Monats
 eine Meldung über die ihnen zur Verfügung stehenden Geldmittel ein.
-Art. 149427
+Art. 149428
 
 Geldbedarf
 
@@ -5102,34 +5090,31 @@ forderlichen Geldmittel jeweils rechtzeitig in einem runden Betrag zur Verfügun
 
 gründeter Leistungen zusätzliche Geldmittel, so fordern sie diese bei der Zentralen
 Ausgleichsstelle an.
-Art. 149bis 428 Darlehen
+
+424
+425
+
+Aufgehoben durch Ziff. I der V vom 16. Sept. 1998 (AS 1998 2579).
+Fassung gemäss Ziff. II 58 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2779).
+426 Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
+(AS 2005 5631).
+427 Eingefügt durch Ziff. I der V vom 11. Aug. 1976, in Kraft seit 1. Jan. 1977
+(AS 1976 1720).
+428 Fassung gemäss Ziff. I der V vom 11. Aug. 1976, in Kraft seit 1. Jan. 1977
+(AS 1976 1720).
+
+74
+
+831.101
+
+AHVV
+
+Art. 149bis 429 Darlehen
 Bei Vorliegen besonderer Verhältnisse können den Ausgleichskassen für die vorübergehende Deckung von Verwaltungskosten Darlehen aus dem Ausgleichsfonds
 der Alters- und Hinterlassenenversicherung gewährt werden. Entsprechende Gesuche
 sind an das Bundesamt zu richten. Dieses kann an die Bewilligung Bedingungen
 knüpfen und Sicherstellung verlangen.
-
-424
-425
-426
-427
-428
-
-Fassung gemäss Ziff. II 58 der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2779).
-Fassung gemäss Ziff. I der V vom 23. Nov. 2005, in Kraft seit 1. Jan. 2006
-(AS 2005 5631).
-Eingefügt durch Ziff. I der V vom 11. Aug. 1976, in Kraft seit 1. Jan. 1977
-(AS 1976 1720).
-Fassung gemäss Ziff. I der V vom 11. Aug. 1976, in Kraft seit 1. Jan. 1977
-(AS 1976 1720).
-Eingefügt durch Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
-(AS 1951 394).
-
-75
-
-831.101
-
-Alters- und Hinterlassenenversicherung
 
 IV. Buchführung der Ausgleichskassen
 Art. 150
@@ -5137,8 +5122,8 @@ Art. 150
 Grundsatz
 
 Die Buchhaltung der Ausgleichskasse hat den gesamten Abrechnungs- und Zahlungsverkehr sowie die Betriebsrechnung zu umfassen und jederzeit über alle Forderungs- und Schuldverhältnisse der Ausgleichskasse Aufschluss zu geben.
-Art. 151429
-Art. 152430
+Art. 151430
+Art. 152431
 
 Beitragskonto
 
@@ -5149,14 +5134,35 @@ ein Beitragskonto.
 
 Abrechnungs- und Zahlungspflicht nachgekommen ist und welche Forderungen oder
 Schuldverpflichtungen die Ausgleichskasse ihm gegenüber hat.
-Art. 153431
-Art. 154432
+Art. 153432
+Art. 154433
 
 Kontenplan und Buchführungsweisungen
 
 Das Bundesamt setzt nach Anhören der Zentralen Ausgleichsstelle den Kontenplan
 für die Buchhaltung der Ausgleichskassen fest und erlässt die erforderlichen Buchführungsweisungen.
-Art. 155433
+
+429
+430
+431
+432
+433
+
+Eingefügt durch Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
+(AS 1951 394).
+Aufgehoben durch Ziff. I der V vom 11. Aug. 1976 (AS 1976 1720).
+Fassung gemäss Ziff. I der V vom 13. Sept. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 4376).
+Aufgehoben durch Ziff. I der V vom 13. Sept. 1995 (AS 1995 4376).
+Fassung gemäss Ziff. I der V vom 11. Aug. 1976, in Kraft seit 1. Jan. 1977
+(AS 1976 1720).
+
+75
+
+831.101
+Art. 155434
+
+Alters- und Hinterlassenenversicherung
 
 Bilanz und Betriebsrechnung
 
@@ -5164,24 +5170,6 @@ Die Ausgleichskassen reichen jeweils bis zum 20. des folgenden Monats der Zentra
 20. Februar des folgenden Jahres eine Jahresbilanz mit Jahresbetriebsrechnung ein;
 diese umfasst die Monatsbilanzen und Betriebsrechnungen der Monate Januar bis
 und mit Dezember.
-
-429
-430
-
-Aufgehoben durch Ziff. I der V vom 11. Aug. 1976 (AS 1976 1720).
-Fassung gemäss Ziff. I der V vom 13. Sept. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 4376).
-431 Aufgehoben durch Ziff. I der V vom 13. Sept. 1995 (AS 1995 4376).
-432 Fassung gemäss Ziff. I der V vom 11. Aug. 1976, in Kraft seit 1. Jan. 1977
-(AS 1976 1720).
-433 Fassung gemäss Ziff. I der V vom 13. Sept. 1995, in Kraft seit 1. Jan. 1996
-(AS 1995 4376).
-
-76
-
-831.101
-
-AHVV
 
 V. Aktenaufbewahrung
 Art. 156
@@ -5193,14 +5181,14 @@ Unbefugte keine Einsicht in sie nehmen können.
 die Ablieferung oder Vernichtung alter Akten erlassen.
 
 K. Die Deckung der Verwaltungskosten
-Art. 157434
+Art. 157435
 
 Höchstansatz der Verwaltungskostenbeiträge
 
 Das Departement setzt auf Antrag der Eidgenössischen Kommission für die Alters-,
-Hinterlassenen- und Invalidenversicherung für alle Ausgleichskassen den Höchstansatz für die Verwaltungskostenbeiträge der Arbeitgeber, Selbständigerwerbenden
-und Nichterwerbstätigen fest.
-Art. 158435
+Hinterlassenen- und Invalidenversicherung für alle Ausgleichskassen den Höchstansatz für die Verwaltungskostenbeiträge der Arbeitgeber, Selbstständigerwerbenden, Arbeitnehmer nicht beitragspflichtiger Arbeitgeber und Nichterwerbstätigen
+fest.
+Art. 158436
 
 Zuschüsse aus dem Ausgleichsfonds an die Verwaltungskosten
 der Ausgleichskassen
@@ -5212,7 +5200,23 @@ gleichsfonds der Alters- und Hinterlassenenversicherung gewährt.
 
 ters-, Hinterlassenen- und Invalidenversicherung die Anspruchsvoraussetzungen
 sowie die Berechnung der Zuschüsse.
-Art. 158bis 436 Zuschüsse aus dem Ausgleichsfonds für Vorausberechnungen
+
+434
+
+Fassung gemäss Ziff. I der V vom 13. Sept. 1995, in Kraft seit 1. Jan. 1996
+(AS 1995 4376).
+435 Fassung gemäss Ziff. I der V vom 19. Okt. 2011, in Kraft seit 1. Jan. 2012
+(AS 2011 4759).
+436 Fassung gemäss Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5183).
+
+76
+
+831.101
+
+AHVV
+
+Art. 158bis 437 Zuschüsse aus dem Ausgleichsfonds für Vorausberechnungen
 der Altersrente, Inkasso und Schadenersatzverfahren
 1 Der
 
@@ -5225,29 +5229,13 @@ a.
 b.
 
 80 Franken für jedes gestellte Fortsetzungsbegehren nach Artikel 88
-SchKG437;
+SchKG438;
 
 c.
 
 700 Franken für jeden Schadenfall nach Artikel 52 Absatz 1 AHVG, der gegenüber einem oder mehreren Ersatzpflichtigen geltend gemacht wurde; von
 einer Entschädigung ausgenommen sind Schadenfälle, die mittels Vergleich
 abgeschlossen wurden.
-
-434
-435
-
-Fassung gemäss Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
-Fassung gemäss Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5183).
-436 Eingefügt durch Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5183).
-437 SR 281.1
-
-77
-
-831.101
-
-Alters- und Hinterlassenenversicherung
 
 2 Das Bundesamt für Sozialversicherungen wird mit dem Vollzug und der Kontrolle
 
@@ -5285,34 +5273,34 @@ Ausgleichskasse durchführen, gelten die Bestimmungen der Artikel 159 und 160.
 Absatz 1 genannten Mindestfunktionen ausüben, müssen jährlich mindestens einmal
 an Ort und Stelle revidiert werden. Der Umfang der Revision richtet sich nach den
 der einzelnen Zweigstelle übertragenen Aufgaben.
+437
+
+Eingefügt durch Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5183).
+438 SR 281.1
+
+77
+
+831.101
+
+Alters- und Hinterlassenenversicherung
+
 3 Bei Zweigstellen, die nur die in Artikel 116 Absatz 1 genannten Mindestfunktionen
 
-ausüben, sind alle drei Jahre mindestens einmal Kontrollbesuche vorzunehmen.438
+ausüben, sind alle drei Jahre mindestens einmal Kontrollbesuche vorzunehmen.439
 4 Die Ausgleichskassen entscheiden unter Vorbehalt der Genehmigung des Bundes-
 
 amtes über die Anwendung der Absätze 1–3 auf die einzelnen Zweigstellen.
 
 II. Arbeitgeberkontrollen
-Art. 162439
+Art. 162440
 
 Grundsatz
 
 1 Die
 
 periodische Arbeitgeberkontrolle gemäss Artikel 68 Absatz 2 erster Satz
-AHVG ist an Ort und Stelle durchzuführen.440
-438
-
-Fassung gemäss Ziff. I der V vom 21. Aug. 1991, in Kraft seit 1. Jan. 1992
-(AS 1991 2110).
-439 Fassung gemäss Ziff. I des BRB vom 30. Dez. 1953 (AS 1954 219).
-
-78
-
-831.101
-
-AHVV
-
+AHVG ist an Ort und Stelle durchzuführen.441
 2 Wechselt ein Arbeitgeber die Ausgleichskasse, so hat die bisherige Ausgleichskas-
 
 se dafür zu sorgen, dass der Arbeitgeber für die Zeit bis zum Kassenwechsel kontrolliert wird.
@@ -5320,11 +5308,11 @@ se dafür zu sorgen, dass der Arbeitgeber für die Zeit bis zum Kassenwechsel ko
 
 Stelle und für die Festlegung der Kontrollperioden. Er beachtet dabei insbesondere
 das Ergebnis der letzten Kontrolle sowie die permanente Risikobeurteilung des
-jeweiligen Arbeitgebers. Dem Arbeitgeber ist die Kontrolle rechtzeitig anzukündigen.441
+jeweiligen Arbeitgebers. Dem Arbeitgeber ist die Kontrolle rechtzeitig anzukündigen.442
 4 Das Bundesamt erteilt den Ausgleichskassen Weisungen über die Anordnung von
 
-Kontrollen.442
-Art. 163443
+Kontrollen.443
+Art. 163444
 
 Umfang
 
@@ -5334,11 +5322,37 @@ gaben richtig erfüllt. Die Kontrolle hat sich auf diejenigen Unterlagen zu erst
 welche zur Vornahme dieser Prüfung erforderlich sind.
 2 Gegenstand der Kontrolle ist die unverjährte Beitragsperiode. Sie ist in einem
 
-Umfang durchzuführen, der eine zuverlässige Prüfung gewährleistet und die Feststellung allfälliger Fehler ermöglicht.444
+Umfang durchzuführen, der eine zuverlässige Prüfung gewährleistet und die Feststellung allfälliger Fehler ermöglicht.445
 3 Die Kontrollorgane haben sich auf die Kontrolle zu beschränken. Sie sind nicht
 
 befugt, Verfügungen oder Anordnungen zu treffen. Sie können auch beratende
-Aufgaben übernehmen.445
+Aufgaben übernehmen.446
+439
+440
+441
+442
+443
+444
+445
+
+78
+
+Fassung gemäss Ziff. I der V vom 21. Aug. 1991, in Kraft seit 1. Jan. 1992
+(AS 1991 2110).
+Fassung gemäss Ziff. I des BRB vom 30. Dez. 1953 (AS 1954 219).
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5125).
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5125).
+Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5125).
+Fassung gemäss Ziff. I des BRB vom 30. Dez. 1953 (AS 1954 219).
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5125).
+
+831.101
+
+AHVV
 
 III. Revisions- und Kontrollstellen
 Art. 164
@@ -5353,53 +5367,54 @@ AHVG erfüllen (im Folgenden externe Revisionsstellen genannt), zu revidieren.
 
 können durch besondere Abteilungen der Ausgleichskassen (im folgenden interne
 Revisionsstellen genannt) revidiert werden.
-
-440
-441
-442
-443
-444
-445
-
-Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5125).
-Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5125).
-Eingefügt durch Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5125).
-Fassung gemäss Ziff. I des BRB vom 30. Dez. 1953 (AS 1954 219).
-Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5125).
-Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5125).
-
-79
-
-831.101
 Art. 165
-
-Alters- und Hinterlassenenversicherung
 
 Zulassungsbedingungen
 
 1 Die Zulassung von Revisions- und Kontrollstellen wird an folgende Bedingungen
 
 geknüpft:
-a. 446Die Personen, welche sich mit den Kassenrevisionen und Arbeitgeberkontrollen befassen, müssen über gründliche Kenntnisse der Revisionstechnik,
+a. 447Die Personen, welche sich mit den Kassenrevisionen und Arbeitgeberkontrollen befassen, müssen über gründliche Kenntnisse der Revisionstechnik,
 der Buchhaltung und der Vorschriften des ATSG und des AHVG und ihrer
 Ausführungsbestimmungen sowie der Weisungen des Bundesamtes verfügen.
-b.447 Die Personen, welche die Revisionen und Kontrollen durchzuführen haben,
+b.448 Die Personen, welche die Revisionen und Kontrollen durchzuführen haben,
 müssen sich hauptberuflich der Revisionstätigkeit widmen und, wenn sie in
 unselbständiger Stellung sind, in einem Arbeitsvertragsverhältnis zur Revisionsstelle oder in den Fällen des Artikels 164 Absatz 2 zur Ausgleichskasse
 stehen.
-c.448 Die Personen, welche die Revisionen und Kontrollen zu leiten haben, müssen im Besitze des eidgenössischen Diploms für Wirtschaftsprüfer sein.
+c.449 Die Personen, welche die Revisionen und Kontrollen zu leiten haben, müssen im Besitze des eidgenössischen Diploms für Wirtschaftsprüfer sein.
 2 Die externen Revisionsstellen müssen ferner, soweit es sich nicht um kantonale
 
 Kontrollstellen handelt, folgende Bedingungen erfüllen:
-a.449 Sie müssen ordentliche Mitglieder der Treuhandkammer sein; das Bundesamt kann Ausnahmen zulassen.
-b.450 Sie müssen sich für Kassenrevisionen über Aufträge von mindestens drei
+a.450 Sie müssen ordentliche Mitglieder der Treuhandkammer sein; das Bundesamt kann Ausnahmen zulassen.
+b.451 Sie müssen sich für Kassenrevisionen über Aufträge von mindestens drei
 Ausgleichskassen oder Zweigstellen im Sinne von Artikel 161 Absatz 1 und
 für Arbeitgeberkontrollen über Aufträge von mindestens zehn Arbeitgebern
+446
+447
+448
+449
+450
+451
+
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5125).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3710).
+Fassung gemäss Ziff. I der V vom 31. Aug. 1992, in Kraft seit 1. Jan. 1993
+(AS 1992 1830).
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5125).
+Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5125).
+Fassung gemäss Ziff. I der V vom 31. Aug. 1992, in Kraft seit 1. Jan. 1993
+(AS 1992 1830).
+
+79
+
+831.101
+
+Alters- und Hinterlassenenversicherung
+
 im Jahr ausweisen; das Bundesamt kann für bereits zugelassene Revisionsstellen eine Ausnahme machen.
 c.
 
@@ -5416,30 +5431,6 @@ und Einhaltung der Zulassungsbedingungen nötig sind.
 
 tätigkeit obliegen und bei deren Durchführung von der Kassenleitung unabhängig
 sein. Sie dürfen nicht im Rahmen von Zweigstellen organisiert werden.
-
-446
-447
-448
-449
-450
-
-80
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3710).
-Fassung gemäss Ziff. I der V vom 31. Aug. 1992, in Kraft seit 1. Jan. 1993
-(AS 1992 1830).
-Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5125).
-Fassung gemäss Ziff. I der V vom 17. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5125).
-Fassung gemäss Ziff. I der V vom 31. Aug. 1992, in Kraft seit 1. Jan. 1993
-(AS 1992 1830).
-
-831.101
-
-AHVV
-
 4 Die externen und internen Revisionsstellen können gegen angemessene Vergütung
 
 gleichzeitig andere Revisionen und Kontrollen für den Verband oder den Kanton
@@ -5471,6 +5462,9 @@ unabhängig sein.
 2 Bei Befangenheit haben die Revisionsstellen bzw. die mit der Revision oder Kon-
 
 trolle beauftragten Personen in den Ausstand zu treten. Ausstandsgründe sind insbesondere:
+
+80
+
 a.
 
 wesentliche finanzielle oder gleichwertige Beteiligung am Gründerverband,
@@ -5480,6 +5474,10 @@ b.
 
 ein Dienstvertrags- oder Auftragsverhältnis, das sich nicht auf die Vornahme
 einer Revision oder Kontrolle bezieht, mit dem zu kontrollierenden Arbeitgeber oder mit einem Konkurrenzunternehmen.
+
+831.101
+
+AHVV
 
 Art. 168
 
@@ -5499,12 +5497,6 @@ Revisions- und Kontrollberichte
 1 Über jede Revision einer Ausgleichskasse oder einer Zweigstelle sowie über jede
 
 Arbeitgeberkontrolle ist ein Bericht abzufassen.
-81
-
-831.101
-
-Alters- und Hinterlassenenversicherung
-
 2 Die Revisions- und Kontrollberichte haben erschöpfend Aufschluss zu geben über
 
 Umfang und Gegenstand der vorgenommenen Prüfungen sowie über die festgestellten Mängel oder Unregelmässigkeiten. Sie haben das materielle und formelle Ergebnis der vorgenommenen Prüfungen zu enthalten und die genaue Einhaltung der
@@ -5518,7 +5510,7 @@ onsstellen von den für die Revisions- oder Kontrollstelle zeichnungsberechtigte
 Personen zu unterzeichnen.
 4 Die Revisionsberichte sind dem Bundesamt in einer von diesem zu bestimmenden
 
-Frist in doppelter Ausfertigung zuzustellen. Weitere Doppel gehen direkt an die Ausgleichskasse und an ihre Gründerverbände. Die Kontrollberichte sind den Ausgleichskassen zuzustellen.451
+Frist in doppelter Ausfertigung zuzustellen. Weitere Doppel gehen direkt an die Ausgleichskasse und an ihre Gründerverbände. Die Kontrollberichte sind den Ausgleichskassen zuzustellen.452
 Art. 170
 
 Tarif
@@ -5532,9 +5524,21 @@ tungskosten der Ausgleichskassen.
 3 Erschwert
 
 der Arbeitgeber die Arbeitgeberkontrolle in pflichtwidriger Weise,
-indem er namentlich die für eine ordnungsgemässe Kontrolle erforderlichen Aufzeichnungen (Art. 143 Abs. 2) nicht oder nur mangelhaft führt oder sich der Kontrolle zu entziehen versucht, so kann ihm die Ausgleichskasse die Mehrkosten auferlegen, die ihr dadurch erwachsen.452
+indem er namentlich die für eine ordnungsgemässe Kontrolle erforderlichen Aufzeichnungen (Art. 143 Abs. 2) nicht oder nur mangelhaft führt oder sich der Kontrolle zu entziehen versucht, so kann ihm die Ausgleichskasse die Mehrkosten auferlegen, die ihr dadurch erwachsen.453
 
-IV. Ergänzende Revisionen und Kontrollen453
+452
+
+Fassung gemäss Ziff. I 1 der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
+(AS 1972 2507).
+453 Eingefügt durch Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
+
+81
+
+831.101
+
+Alters- und Hinterlassenenversicherung
+
+IV. Ergänzende Revisionen und Kontrollen454
 Art. 171
 1 Das Bundesamt ist befugt, nötigenfalls ergänzende Kassenrevisionen selbst vorzu-
 
@@ -5544,21 +5548,8 @@ lassen.
 
 ist das Bundesamt zuständig.
 
-451
-
-Fassung gemäss Ziff. I 1 der V vom 11. Okt. 1972, in Kraft seit 1. Jan. 1973
-(AS 1972 2507).
-452 Eingefügt durch Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
-453 Fassung gemäss Ziff. I der V von, 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
-
-82
-
-831.101
-
-AHVV
-
 M. …
-Art. 172–173454
+Art. 172–173455
 
 N. Die Zentrale Ausgleichsstelle (ZAS)
 Art. 174
@@ -5567,25 +5558,17 @@ Aufgaben
 
 1 Der ZAS obliegen ausser den in Artikel 71 AHVG sowie in den Artikeln 133bis,
 
-134ter–134octies, 149, 154 und 171 dieser Verordnung genannten Aufgaben:455
-a. 456die Aufgaben nach Artikel 5 Absatz 4 der Verordnung des EDI vom 7. November 2007457 über die Mindeststandards der technischen und organisatorischen Massnahmen bei der systematischen Verwendung der AHV-Versichertennummer ausserhalb der AHV;
+134ter–134octies, 149, 154 und 171 dieser Verordnung genannten Aufgaben:456
+a. 457die Aufgaben nach Artikel 5 Absatz 4 der Verordnung des EDI vom 7. November 2007458 über die Mindeststandards der technischen und organisatorischen Massnahmen bei der systematischen Verwendung der AHV-Versichertennummer ausserhalb der AHV;
 b.
 
-…458
+…459
 
-c.459 der Zusammenruf der individuellen Konten eines Versicherten bei Eintritt
+c.460 der Zusammenruf der individuellen Konten eines Versicherten bei Eintritt
 des Versicherungsfalles;
-d.460 die Auswertung der Meldungen461 gemäss Artikel 140 Absatz 2 sowie des
+d.461 die Auswertung der Meldungen462 gemäss Artikel 140 Absatz 2 sowie des
 Leistungsregisters im Auftrag und nach den Bedürfnissen des Bundesamtes;
-e.462 Entgegennahme der Todesfallmeldungen der Zivilstandsämter und Weiterleitung an die Ausgleichskasse, soweit die Meldungen Leistungsbezüger betreffen, die im zentralen Register vermerkt sind;
-f.463 die Führung eines zentralen Registers über alle Bezüger von Ergänzungsleistungen, die keine Rente der AHV oder IV beziehen.
-2 Die ZAS stellt der Geschäftsstelle des Ausgleichsfonds der Alters- und Hinterlas-
-
-senenversicherung die für eine zweckmässige Anlagebewirtschaftung notwendige
-Infrastruktur zur Verfügung.464
-3 Die ZAS hat dem Bundesamt jährlich einen einlässlichen Bericht über die Durch-
-
-führung der ihr gemäss Absatz 1 obliegenden Aufgaben zu erstatten.
+e.463 Entgegennahme der Todesfallmeldungen der Zivilstandsämter und Weiterleitung an die Ausgleichskasse, soweit die Meldungen Leistungsbezüger betreffen, die im zentralen Register vermerkt sind;
 454
 455
 456
@@ -5596,8 +5579,10 @@ führung der ihr gemäss Absatz 1 obliegenden Aufgaben zu erstatten.
 461
 462
 463
-464
 
+82
+
+Fassung gemäss Ziff. I der V von, 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
 Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3710).
 Fassung gemäss Ziff. I der V vom 7. Nov. 2007 (AS 2007 5271).
 Aufgehoben durch Ziff. I der V vom 18. Okt. 1974 (AS 1974 1594). Fassung gemäss
@@ -5609,17 +5594,20 @@ Fassung gemäss Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
 Wort gemäss Ziff. I der V vom 17. Jan. 1985, in Kraft seit 1. Jan. 1986 (AS 1985 913).
 Eingefügt durch Ziff. I der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
 (AS 1974 1594).
-Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
-(AS 1996 668).
-Fassung gemäss Ziff. I der V vom 16. Sept. 1996, in Kraft seit 1. Jan. 1997
-(AS 1996 2758).
-
-83
 
 831.101
-Art. 175
 
-Alters- und Hinterlassenenversicherung
+AHVV
+
+f.464 die Führung eines zentralen Registers über alle Bezüger von Ergänzungsleistungen, die keine Rente der AHV oder IV beziehen.
+2 Die ZAS stellt der Geschäftsstelle des Ausgleichsfonds der Alters- und Hinterlas-
+
+senenversicherung die für eine zweckmässige Anlagebewirtschaftung notwendige
+Infrastruktur zur Verfügung.465
+3 Die ZAS hat dem Bundesamt jährlich einen einlässlichen Bericht über die Durch-
+
+führung der ihr gemäss Absatz 1 obliegenden Aufgaben zu erstatten.
+Art. 175
 
 Organisation
 
@@ -5638,16 +5626,41 @@ Departement und Bundesamt
 
 1 Mit der Durchführung der dem Bundesrat gemäss Artikel 76 ATSG und Artikel 72
 
-AHVG zustehenden Aufgaben wird das Departement beauftragt.465 Es kann bestimmte Aufgaben dem Bundesamt zur selbständigen Erledigung übertragen.
+AHVG zustehenden Aufgaben wird das Departement beauftragt.466 Es kann bestimmte Aufgaben dem Bundesamt zur selbständigen Erledigung übertragen.
 2 Das Bundesamt kann den mit der Durchführung der Versicherung betrauten Stellen
 
-für den einheitlichen Vollzug im Allgemeinen und im Einzelfall Weisungen erteilen.466
-3 … 467
+für den einheitlichen Vollzug im Allgemeinen und im Einzelfall Weisungen erteilen.467
+3 … 468
 4 Das Bundesamt ordnet die Zusammenarbeit zwischen den Ausgleichskassen und
 
 der Zentralen Ausgleichsstelle und sorgt für einen zweckmässigen Einsatz technischer Einrichtungen. Vorschriften, welche Organisation und Tätigkeit der Zentralen
-Ausgleichsstelle berühren, sind im Einvernehmen mit der Eidgenössischen Finanzverwaltung zu erlassen.468
-5 …469
+Ausgleichsstelle berühren, sind im Einvernehmen mit der Eidgenössischen Finanzverwaltung zu erlassen.469
+
+464
+465
+466
+467
+468
+469
+
+Eingefügt durch Ziff. I der V vom 29. Nov. 1995, in Kraft seit 1. Jan. 1997
+(AS 1996 668).
+Fassung gemäss Ziff. I der V vom 16. Sept. 1996, in Kraft seit 1. Jan. 1997
+(AS 1996 2758).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3710).
+Fassung gemäss Ziff. I der V vom 21. Jan. 1987, in Kraft seit 1. Juli 1987 (AS 1987 445).
+Aufgehoben durch Ziff. I der V vom 21. Jan. 1987 (AS 1987 445).
+Eingefügt durch Ziff. I des BRB vom 3. April 1964 (AS 1964 332). Fassung gemäss
+Ziff. I der V vom 21. Jan. 1987, in Kraft seit 1. Juli 1987 (AS 1987 445).
+
+83
+
+831.101
+
+Alters- und Hinterlassenenversicherung
+
+5 …470
 
 Art. 177
 
@@ -5655,43 +5668,18 @@ Eidgenössische Kommission für die Alters-, Hinterlassenenund Invalidenversiche
 
 1 Die Mitglieder der Eidgenössischen Kommission für die Alters-, Hinterlassenen-
 
-und Invalidenversicherung470 werden jeweils für eine Amtsdauer von vier Jahren
+und Invalidenversicherung471 werden jeweils für eine Amtsdauer von vier Jahren
 gewählt.
 2 Die Kommission gibt sich ihr Geschäftsreglement selbst.
 3 Das Sekretariat der Kommission wird vom Bundesamt geführt.
 
-465
-466
-467
-468
-469
-
-470
-
-84
-
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3710).
-Fassung gemäss Ziff. I der V vom 21. Jan. 1987, in Kraft seit 1. Juli 1987 (AS 1987 445).
-Aufgehoben durch Ziff. I der V vom 21. Jan. 1987 (AS 1987 445).
-Eingefügt durch Ziff. I des BRB vom 3. April 1964 (AS 1964 332). Fassung gemäss
-Ziff. I der V vom 21. Jan. 1987, in Kraft seit 1. Juli 1987 (AS 1987 445).
-Eingefügt durch Anhang Ziff. 20 der V vom 3. Febr. 1993 über Vorinstanzen des
-Bundesgerichts und des Eidgenössischen Versicherungsgerichts (AS 1993 901).
-Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3710).
-Bezeichnung gemäss Ziff. II Bst. a des BRB vom 10. Jan. 1969 (AS 1969 125).
-
-831.101
-
-AHVV
-
-Art. 178471
+Art. 178472
 
 Berichterstattung durch die Ausgleichskassen
 
 Die Ausgleichskassen haben dem Bundesamt nach dessen Weisungen über ihre
-Geschäftsführung jährlich Bericht zu erstatten. … 472
-Art. 179473
+Geschäftsführung jährlich Bericht zu erstatten. … 473
+Art. 179474
 
 Mängelbehebung
 
@@ -5714,40 +5702,40 @@ durchzuführen. Ihre Kosten sind von der Ausgleichskasse zu tragen.
 ordnungsgemässe Durchführung der Aufgaben der Ausgleichskasse besteht. Der
 Kommissär hat dem Departement einen Schlussbericht zu erstatten.
 
-Fünfter Abschnitt: Die Versicherungseinrichtungen
-Art. 181–199474
-
-Sechster Abschnitt: Die Rechtspflege
-Art. 200475
-
-Besondere Zuständigkeit
-
-Wohnt ein obligatorisch versicherter Beschwerdeführer im Ausland, so ist das Versicherungsgericht des Kantons, in welchem der Arbeitgeber des Versicherten den
-Sitz hat, zur Beurteilung der Beschwerde zuständig.
+470
 
 471
 472
 473
 474
-475
 
+84
+
+Eingefügt durch Anhang Ziff. 20 der V vom 3. Febr. 1993 über Vorinstanzen des
+Bundesgerichts und des Eidgenössischen Versicherungsgerichts (AS 1993 901).
+Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3710).
+Bezeichnung gemäss Ziff. II Bst. a des BRB vom 10. Jan. 1969 (AS 1969 125).
 Fassung gemäss Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
 (AS 1951 394).
 Satz 2 aufgehoben durch Ziff. I des BRB vom 15. Jan. 1971 (AS 1971 29).
 Fassung gemäss Ziff. I des BRB vom 30. Dez. 1953 (AS 1954 219).
-Aufgehoben durch Art. 61 der V vom 15. April 1984 über die berufliche Alters-,
-Hinterlassenen- und Invalidenvorsorge (AS 1984 543).
-Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
-(AS 2002 3710).
-
-85
 
 831.101
 
-Alters- und Hinterlassenenversicherung
+AHVV
 
-Art. 200bis 476
-Art. 201477
+Fünfter Abschnitt: Die Versicherungseinrichtungen
+Art. 181–199475
+
+Sechster Abschnitt: Die Rechtspflege
+Art. 200476
+
+Besondere Zuständigkeit
+
+Wohnt ein obligatorisch versicherter Beschwerdeführer im Ausland, so ist das Versicherungsgericht des Kantons, in welchem der Arbeitgeber des Versicherten den
+Sitz hat, zur Beurteilung der Beschwerde zuständig.
+Art. 200bis 477
+Art. 201478
 
 Beschwerdebefugnis der Behörden
 
@@ -5758,35 +5746,24 @@ Entscheide des Bundesverwaltungsgerichts berechtigt.
 2 Die Entscheide sind den beschwerdeberechtigten Behörden mit eingeschriebenem
 
 Brief zuzustellen.
-Art. 202478
-Art. 203479
-Art. 203a480
-Art. 204481
+Art. 202479
+Art. 203480
+Art. 203a481
 
-Siebenter Abschnitt: Verschiedene Bestimmungen
-Art. 205482
-
-Mahnung
-
-1 Wer die im AHVG und in dieser Verordnung enthaltenen Ordnungs- und Kontroll-
-
-vorschriften verletzt, ist von der Ausgleichskasse schriftlich zu mahnen unter Berechnung einer Mahngebühr von 20–200 Franken.
-2 Die Mahngebühren sind mit der Auferlegung vollstreckbar und können verrechnet
-
-werden.
-
+475
 476
 477
-
 478
+
 479
-
 480
+
 481
-482
 
-86
-
+Aufgehoben durch Art. 61 der V vom 15. April 1984 über die berufliche Alters-,
+Hinterlassenen- und Invalidenvorsorge (AS 1984 543).
+Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
+(AS 2002 3710).
 Eingefügt durch Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
 (AS 1951 394). Aufgehoben durch Ziff. I der V vom 11. Sept. 2002 (AS 2002 3710).
 Fassung gemäss Ziff. II 91 der V vom 8. Nov. 2006 über die Anpassung von
@@ -5798,16 +5775,27 @@ Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung 
 1. Jan. 2007 (AS 2006 4705).
 Eingefügt durch Ziff. I der V vom 17. Sept. 1997 (AS 1997 2219). Aufgehoben durch
 Ziff. I der V vom 11. Sept. 2002 (AS 2002 3710).
-Aufgehoben durch Anhang Ziff. 15 der V vom 30. Jan. 1991 über die Genehmigung
-kantonaler Erlasse durch den Bund (AS 1991 370).
-Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 1441).
+
+85
 
 831.101
 
-AHVV
+Alters- und Hinterlassenenversicherung
 
-Art. 206483
+Art. 204482
+
+Siebenter Abschnitt: Verschiedene Bestimmungen
+Art. 205483
+
+Mahnung
+
+1 Wer die im AHVG und in dieser Verordnung enthaltenen Ordnungs- und Kontroll-
+
+vorschriften verletzt, ist von der Ausgleichskasse schriftlich zu mahnen unter Berechnung einer Mahngebühr von 20–200 Franken.
+2 Die Mahngebühren sind mit der Auferlegung vollstreckbar und können verrechnet
+
+werden.
+Art. 206484
 
 Verwendung von Mahngebühren, Ordnungsbussen,
 Verzugszinsen und Zuschlägen
@@ -5815,7 +5803,7 @@ Verzugszinsen und Zuschlägen
 Die Mahngebühren, die Ordnungsbussen sowie ein Fünftel der Verzugszinsen und
 der Zuschläge nach Artikel 14bis AHVG verfallen der Ausgleichskasse und sind zur
 Deckung der Verwaltungskosten zu verwenden.
-Art. 207484
+Art. 207485
 
 Verjährung
 
@@ -5834,7 +5822,30 @@ Auskunftspflicht
 1 Die Ausgleichskassen bzw. die Arbeitgeber haben den Revisions- bzw. Kontroll-
 
 stellen Einsicht in ihre Bücher und Belege zu gewähren und alle Aufschlüsse zu
-erteilen, die zur Erfüllung der Revisions- und Kontrollpflichten erforderlich sind.485
+erteilen, die zur Erfüllung der Revisions- und Kontrollpflichten erforderlich sind.486
+482
+483
+484
+485
+486
+
+86
+
+Aufgehoben durch Anhang Ziff. 15 der V vom 30. Jan. 1991 über die Genehmigung
+kantonaler Erlasse durch den Bund (AS 1991 370).
+Fassung gemäss Ziff. I der V vom 1. März 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 1441).
+Fassung gemäss Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
+in Kraft seit 1. Jan. 2008 (AS 2007 373).
+Fassung gemäss Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
+(AS 1951 394).
+Fassung gemäss Art. 61 der V vom 18. April 1984 über die berufliche Alters-,
+Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 1985 (AS 1984 543).
+
+831.101
+
+AHVV
+
 2 Die
 
 Selbständigerwerbenden, Nichterwerbstätigen und Arbeitnehmer ohne beitragspflichtige Arbeitgeber sind gehalten, den Ausgleichskassen wahrheitsgetreue
@@ -5843,37 +5854,14 @@ Auskunft zu erteilen, soweit dies für die Durchführung der Alters- und Hinterl
 3 Die Ausgleichskassen, die Arbeitgeber und alle sonstigen mit der Durchführung
 
 des AHVG und deren Kontrolle beauftragten Personen und Stellen sowie die Versicherten sind verpflichtet, dem Bundesamt alle Auskünfte zu geben und alle Akten
-zur Einsichtnahme einzusenden, deren dieses zur Durchführung der Aufsicht bedarf.486
-Art. 209bis 487 Streitigkeiten über Datenbekanntgaben
+zur Einsichtnahme einzusenden, deren dieses zur Durchführung der Aufsicht bedarf.487
+Art. 209bis 488 Streitigkeiten über Datenbekanntgaben
 Über Streitigkeiten betreffend die Datenbekanntgabe nach Artikel 50a AHVG entscheidet das Bundesamt mittels Verfügung.
-483
-484
-485
-486
-487
-
-Fassung gemäss Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
-in Kraft seit 1. Jan. 2008 (AS 2007 373).
-Fassung gemäss Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
-(AS 1951 394).
-Fassung gemäss Art. 61 der V vom 18. April 1984 über die berufliche Alters-,
-Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 1985 (AS 1984 543).
-Fassung gemäss Art. 61 der V vom 18. April 1984 über die berufliche Alters-,
-Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 1985 (AS 1984 543).
-Eingefügt durch Ziff. I der V vom 21. Jan. 1987 (AS 1987 445). Fassung gemäss Ziff. I
-der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2905).
-
-87
-
-831.101
-
-Alters- und Hinterlassenenversicherung
-
-Art. 209ter 488 Kosten der Bekanntgabe und Publikation von Daten
+Art. 209ter 489 Kosten der Bekanntgabe und Publikation von Daten
 1 In den Fällen nach Artikel 50a Absatz 4 AHVG wird eine Gebühr erhoben, wenn
 
 die Datenbekanntgabe zahlreiche Kopien oder andere Vervielfältigungen oder besondere Nachforschungen erfordert. Die Höhe dieser Gebühr entspricht den in den
-Artikeln 14 und 16 der Verordnung vom 10. September 1969489 über Kosten und
+Artikeln 14 und 16 der Verordnung vom 10. September 1969490 über Kosten und
 Entschädigungen im Verwaltungsverfahren festgesetzten Beträgen.
 2 Für Publikationen nach Artikel 50a Absatz 3 AHVG wird eine kostendeckende
 
@@ -5881,16 +5869,39 @@ Gebühr erhoben.
 3 Die Gebühr kann wegen Bedürftigkeit der gebührenpflichtigen Person oder aus
 
 anderen wichtigen Gründen ermässigt oder erlassen werden.
-Art. 210490
+Art. 210491
 
 Formulare
 
 1 Das Bundesamt bestimmt die amtlichen Formulare und gibt sie heraus. Es kann die
 
 Verwendung weiterer einheitlicher Formulare vorschreiben.
-2 … 491
+2 … 492
 
-Art. 211492
+487
+488
+489
+490
+491
+492
+
+Fassung gemäss Art. 61 der V vom 18. April 1984 über die berufliche Alters-,
+Hinterlassenen- und Invalidenvorsorge, in Kraft seit 1. Jan. 1985 (AS 1984 543).
+Eingefügt durch Ziff. I der V vom 21. Jan. 1987 (AS 1987 445). Fassung gemäss Ziff. I
+der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2905).
+Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
+(AS 2000 2905).
+SR 172.041.0
+Fassung gemäss Ziff. I des BRB vom 19. Nov. 1965, in Kraft seit 1. Jan. 1966
+(AS 1965 1021).
+Aufgehoben durch Ziff. I der V vom 11. Aug. 1976 (AS 1976 1720).
+
+87
+
+831.101
+Art. 211493
+
+Alters- und Hinterlassenenversicherung
 
 Pauschalfrankatur
 
@@ -5901,41 +5912,11 @@ kann auch auf andere Organe sowie auf die Postsendungen und Zahlungen der Ausgle
 weitern Aufgaben betreffen, ausgedehnt werden.
 2 Das Bundesamt ordnet im Einvernehmen mit dem Geschäftsbereich Postfinance
 
-der Schweizerischen Post das Nähere.493
+der Schweizerischen Post das Nähere.494
 3 Missbräuche werden wie Taxhinterziehungen nach Artikel 62 des Postverkehrs-
 
-gesetzes vom 2. Oktober 1924494 geahndet.
-
-488
-489
-490
-491
-492
-493
-494
-
-88
-
-Eingefügt durch Ziff. I der V vom 22. Nov. 2000, in Kraft seit 1. Jan. 2001
-(AS 2000 2905).
-SR 172.041.0
-Fassung gemäss Ziff. I des BRB vom 19. Nov. 1965, in Kraft seit 1. Jan. 1966
-(AS 1965 1021).
-Aufgehoben durch Ziff. I der V vom 11. Aug. 1976 (AS 1976 1720).
-Fassung gemäss Ziff. I des BRB vom 19. Nov. 1965, in Kraft seit 1. Jan. 1966
-(AS 1965 1021).
-Fassung gemäss Ziff. I der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
-(AS 1997 2779).
-[BS 7 754; AS 1949 827, 1967 1485, 1969 1117 Ziff. II 1232, 1972 2667, 1974 1857
-Anhang Ziff. 17, 1975 2027, 1977 2117 Ziff. II, 1979 1170 Ziff. VI, 1986 1974 Art. 54
-Ziff. 4, 1993 901 Anhang Ziff. 17 3128 Art. 22, 1995 5489, 1997 2452 Anhang Ziff. 1].
-Heute: nach Art. 19 des Postgesetzes vom 30. April 1997 (SR 783.0).
-
-831.101
-
-AHVV
-
-Art. 211bis 495 Verwendung von Mitteln aus dem AHV-Ausgleichsfonds für
+gesetzes vom 2. Oktober 1924495 geahndet.
+Art. 211bis 496 Verwendung von Mitteln aus dem AHV-Ausgleichsfonds für
 Aufklärungs- und Informationsmassnahmen
 1 Der Ausgleichsfonds der Alters- und Hinterlassenenversicherung gewährt Beiträge
 
@@ -5948,11 +5929,11 @@ Bedeutung der jeweiligen Projekte.
 3 Die aus dem Fonds zu gewährenden Mittel für Informationsaufgaben müssen vom
 
 Departement genehmigt werden. Der Verwaltungsrat des Fonds wird angehört.
-Art. 211ter 496 Durchführung des vereinfachten Abrechnungsverfahrens
+Art. 211ter 497 Durchführung des vereinfachten Abrechnungsverfahrens
 1 Der
 
 Ausgleichsfonds der Alters- und Hinterlassenenversicherung gewährt den
-Ausgleichskassen Beiträge an die Einführungskosten des vereinfachten Abrechnungsverfahrens nach den Artikeln 2 und 3 BGSA497. Das Bundesamt ist für die
+Ausgleichskassen Beiträge an die Einführungskosten des vereinfachten Abrechnungsverfahrens nach den Artikeln 2 und 3 BGSA498. Das Bundesamt ist für die
 Konzeption und Koordination der Beiträge besorgt.
 
 2 Der
@@ -5962,59 +5943,66 @@ Ausgleichskassen für die Durchführung des vereinfachten Abrechnungsverfahrens
 nach den Artikeln 2 und 3 BGSA pauschale Zuschüsse an ihre Verwaltungskosten.
 Für Arbeitgeber, die das vereinfachte Abrechnungsverfahren anwenden, deckt die
 Pauschale die Verwaltungskosten, die trotz rationeller Verwaltung nicht durch die
+
+493
+494
+495
+
+496
+497
+498
+
+88
+
+Fassung gemäss Ziff. I des BRB vom 19. Nov. 1965, in Kraft seit 1. Jan. 1966
+(AS 1965 1021).
+Fassung gemäss Ziff. I der V vom 1. Dez. 1997, in Kraft seit 1. Jan. 1998
+(AS 1997 2779).
+[BS 7 754; AS 1949 827, 1967 1485, 1969 1117 Ziff. II 1232, 1972 2667, 1974 1857
+Anhang Ziff. 17, 1975 2027, 1977 2117 Ziff. II, 1979 1170 Ziff. VI, 1986 1974 Art. 54
+Ziff. 4, 1993 901 Anhang Ziff. 17 3128 Art. 22, 1995 5489, 1997 2452 Anhang Ziff. 1].
+Heute: nach Art. 19 des Postgesetzes vom 30. April 1997 (SR 783.0).
+Eingefügt durch Ziff. I der V vom 16. Sept. 1996, in Kraft seit 1. Jan. 1997
+(AS 1997 2758).
+Eingefügt durch Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
+in Kraft seit 1. Jan. 2008 (AS 2007 373).
+SR 822.41
+
+831.101
+
+AHVV
+
 Verwaltungskostenbeiträge finanziert werden können. Das Bundesamt ist für die
 Konzeption und Koordination der Zuschüsse besorgt.
-
 3 Die aus dem Fonds zu gewährenden Mittel müssen dem Departement zur Geneh-
 
 migung vorgelegt werden. Das Departement hört den Verwaltungsrat des Fonds an.
-Art. 211quater 498
+Art. 211quater 499
 
 Vergütungen für nicht einbringliche Betreibungskosten
 
 1 Der
 
 Ausgleichsfonds der Alters- und Hinterlassenenversicherung vergütet den
-Ausgleichskassen die nach Artikel 68 SchKG499 geleisteten Kostenvorschüsse für
+Ausgleichskassen die nach Artikel 68 SchKG500 geleisteten Kostenvorschüsse für
 die Betreibung, sofern der Schuldner für diese nicht aufkommt und dafür ein Verlustschein vorliegt.
 2 Das Bundesamt für Sozialversicherungen wird mit dem Vollzug und der Kontrolle
 
 beauftragt.
-
-495
-496
-497
-498
-499
-
-Eingefügt durch Ziff. I der V vom 16. Sept. 1996, in Kraft seit 1. Jan. 1997
-(AS 1997 2758).
-Eingefügt durch Anhang Ziff. 2 der V vom 6. Sept. 2006 gegen die Schwarzarbeit,
-in Kraft seit 1. Jan. 2008 (AS 2007 373).
-SR 822.41
-Eingefügt durch Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
-(AS 2009 5183).
-SR 281.1
-
-89
-
-831.101
-Art. 212500
-
-Alters- und Hinterlassenenversicherung
+Art. 212501
 
 Periodische Überprüfung
 
 1 Das Bundesamt überprüft periodisch die technischen Grundlagen der Versicherung.
 
 Die hiefür massgebenden Richtlinien sind von einem Ausschuss der Eidgenössischen
-Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung gutzuheissen.501
+Kommission für die Alters-, Hinterlassenen- und Invalidenversicherung gutzuheissen.502
 2 Zur Aufstellung der Rechnungsgrundlagen dienen in erster Linie die bei der Zentra-
 
 len Ausgleichsstelle vorhandenen statistischen Angaben, welche im Auftrag und
 nach den Weisungen des Bundesamtes auszuwerten sind. Die Auswertung kann
 gemäss dem Stichprobeverfahren gestützt auf einen angemessenen Teil des statistischen Materials erfolgen.
-Art. 212bis 502 Berichterstattung durch das Bundesamt
+Art. 212bis 503 Berichterstattung durch das Bundesamt
 Das Bundesamt verfasst über jedes Geschäftsjahr der Alters- und Hinterlassenenversicherung einen Bericht. Dieser ist dem Bundesrat zur Genehmigung vorzulegen und
 wird nachher veröffentlicht.
 Art. 213
@@ -6024,7 +6012,28 @@ Rechnungsablage des Ausgleichsfonds
 Die gemäss Artikel 109 AHVG vom Verwaltungsrat abzulegende Rechnung des
 Ausgleichsfonds der Alters- und Hinterlassenenversicherung ist dem Bundesrat zur
 Genehmigung vorzulegen und wird von diesem nach der Genehmigung veröffentlicht.
-Art. 214503
+
+499
+500
+501
+502
+503
+
+Eingefügt durch Ziff. I der V vom 30. Sept. 2009, in Kraft seit 1. Jan. 2010
+(AS 2009 5183).
+SR 281.1
+Fassung gemäss Ziff. I des BRB vom 3. April 1964, in Kraft seit 1. Jan. 1964
+(AS 1964 332).
+Fassung gemäss Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
+Eingefügt durch Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
+(AS 1951 394).
+
+89
+
+831.101
+Art. 214504
+
+Alters- und Hinterlassenenversicherung
 
 In der Staatsrechnung auszuweisende Rückstellung
 
@@ -6034,35 +6043,10 @@ sicherung nach Artikel 111 AHVG ist in der eidgenössischen Staatsrechnung auszu
 2 Die Rückstellung wird vom Eidgenössischen Finanzdepartement verwaltet.
 
 Achter Abschnitt:
-Die Baubeiträge an Heime und andere Einrichtungen für Betagte504
-Art. 215–219505
-500
-501
-502
-503
-504
-505
-
-90
-
-Fassung gemäss Ziff. I des BRB vom 3. April 1964, in Kraft seit 1. Jan. 1964
-(AS 1964 332).
-Fassung gemäss Ziff. I des BRB vom 10. Jan. 1969 (AS 1969 125).
-Eingefügt durch Ziff. I des BRB vom 20. April 1951, in Kraft seit 1. Jan. 1951
-(AS 1951 394).
-Fassung gemäss Ziff. I der V vom 17. Juni 1985, in Kraft seit 1. Jan. 1986
-(AS 1985 913).
-Fassung gemäss Ziff. I der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
-(AS 1974 1594).
-Aufgehoben durch Ziff. I der V vom 24. Sept. 2004, mit Wirkung seit 1. Jan. 2005
-(AS 2004 4361).
-
-831.101
-
-AHVV
-
-Art. 220506
-Art. 221507
+Die Baubeiträge an Heime und andere Einrichtungen für Betagte505
+Art. 215–219506
+Art. 220507
+Art. 221508
 
 Rückerstattung der Beiträge
 
@@ -6078,8 +6062,31 @@ fremdung geltend zu machen.
 des Bundes ohne Eintragung im Grundbuch und im Nachgang zu den bestehenden
 Grundpfandrechten.
 
-Neunter Abschnitt:508 Die Beiträge zur Förderung der Altershilfe
-Art. 222509
+504
+505
+506
+507
+508
+
+90
+
+Fassung gemäss Ziff. I der V vom 17. Juni 1985, in Kraft seit 1. Jan. 1986
+(AS 1985 913).
+Fassung gemäss Ziff. I der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
+(AS 1974 1594).
+Aufgehoben durch Ziff. I der V vom 24. Sept. 2004, mit Wirkung seit 1. Jan. 2005
+(AS 2004 4361).
+Eingefügt durch Ziff. 1 der V vom 18. Okt. 1974 (AS 1974 1594).Aufgehoben durch
+Ziff. I der V vom 24. Sept. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4361).
+Eingefügt durch Ziff. 1 der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
+(AS 1974 1594).
+
+831.101
+
+AHVV
+
+Neunter Abschnitt:509 Die Beiträge zur Förderung der Altershilfe
+Art. 222510
 
 Beitragsberechtigung
 
@@ -6104,34 +6111,10 @@ auf höchstens vier Jahre über die zu erreichenden Ziele und die anrechenbaren 
 3 Die Versicherung beteiligt sich anteilsmässig an den Beiträgen der Invalidenversi-
 
 cherung an Organisationen der privaten Invalidenhilfe im Sinne von Artikel 74
-IVG510, welche in erheblichem Umfang Leistungen im Interesse von Personen
+IVG511, welche in erheblichem Umfang Leistungen im Interesse von Personen
 erbringen, die erst nach Erreichen des Rentenalters in ihrer Gesundheit beeinträchtigt
-wurden. Die Höhe des Anteils richtet sich nach den Bestimmungen von Artikel 108quater IVV511.
-
-506
-507
-508
-509
-
-510
-511
-
-Eingefügt durch Ziff. 1 der V vom 18. Okt. 1974 (AS 1974 1594).Aufgehoben durch
-Ziff. I der V vom 24. Sept. 2004, mit Wirkung seit 1. Jan. 2005 (AS 2004 4361).
-Eingefügt durch Ziff. 1 der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
-(AS 1974 1594).
-Eingefügt durch Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
-Fassung gemäss Ziff. I 16 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
-(AS 2007 5823). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-SR 831.20
-SR 831.201
-
-91
-
-831.101
-Art. 223512
-
-Alters- und Hinterlassenenversicherung
+wurden. Die Höhe des Anteils richtet sich nach den Bestimmungen von Artikel 108quater IVV512.
+Art. 223513
 
 Subventionskriterien
 
@@ -6151,10 +6134,27 @@ Personalaufwand festgelegt.
 5 Weiterbildungen des Hilfspersonals zum Zweck des Erwerbs von Grundfertigkei-
 
 ten werden pauschal abgegolten. Die Anforderungen an die Weiterbildung des Hilfspersonals werden im Leistungsvertrag geregelt.
+509
+510
+
+Eingefügt durch Ziff. I der V vom 5. April 1978, in Kraft seit 1. Jan. 1979 (AS 1978 420).
+Fassung gemäss Ziff. I 16 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
+(AS 2007 5823). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+511 SR 831.20
+512 SR 831.201
+513 Fassung gemäss Ziff. I 16 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
+(AS 2007 5823). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+
+91
+
+831.101
+
+Alters- und Hinterlassenenversicherung
+
 6 Das Bundesamt kann die Ausrichtung der Beiträge an Bedingungen knüpfen und
 
 mit Auflagen verbinden.
-Art. 224513
+Art. 224514
 
 Höhe der Beiträge
 
@@ -6169,7 +6169,7 @@ angemessen Rechnung. Finanzleistungen anderer öffentlichrechtlicher Gebietskör
 2 Für die Durchführung der Weiterbildung und von Kursen nach Artikel 222 Ab-
 
 satz 1 Buchstaben b und c legt das Bundesamt einen Pauschalbeitrag pro teilnehmende Person fest.
-Art. 225514
+Art. 225515
 
 Verfahren
 
@@ -6177,22 +6177,6 @@ Verfahren
 
 dung Angaben über die Struktur, das Tätigkeitsprogramm und die finanzielle Lage
 zu machen.
-
-512
-
-Fassung gemäss Ziff. I 16 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
-(AS 2007 5823). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-513 Fassung gemäss Ziff. I 16 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
-(AS 2007 5823). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-514 Fassung gemäss Ziff. I 16 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
-(AS 2007 5823). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
-
-92
-
-831.101
-
-AHVV
-
 2 Das Bundesamt bestimmt, welche Unterlagen im Hinblick auf den Abschluss eines
 
 Leistungsvertrages einzureichen sind.
@@ -6211,8 +6195,21 @@ kann mit dem Leistungsvertragspartner Akonto-Zahlungen vereinbaren.
 
 der Beiträge Aufschluss zu erteilen und den Kontrollorganen Einsicht in die Kostenrechnung zu gewähren.
 
-Zehnter Abschnitt: Schlussbestimmungen515
-Art. 226516
+514
+
+Fassung gemäss Ziff. I 16 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
+(AS 2007 5823). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+515 Fassung gemäss Ziff. I 16 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008
+(AS 2007 5823). Siehe auch die SchlB dieser Änd. am Ende dieses Textes.
+
+92
+
+831.101
+
+AHVV
+
+Zehnter Abschnitt: Schlussbestimmungen516
+Art. 226517
 
 Inkrafttreten und Vollzug
 
@@ -6224,11 +6221,11 @@ Inkrafttreten und Vollzug
 
 erlassen oder das Bundesamt mit dem Erlass ergänzender Vorschriften beauftragen.
 
-515
+516
 
 Fassung gemäss Ziff. 1 der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
 (AS 1974 1594). Ursprünglich Neunter Abschnitt.
-516 Ursprünglich Art. 222.
+517 Ursprünglich Art. 222.
 
 93
 
@@ -6236,10 +6233,10 @@ Fassung gemäss Ziff. 1 der V vom 18. Okt. 1974, in Kraft seit 1. Jan. 1975
 
 Alters- und Hinterlassenenversicherung
 
-Schlussbestimmungen der Änderung vom 17. Juni 1985517
-Schlussbestimmungen der Änderung vom 13. September 1995518
-Schlussbestimmungen der Änderung vom 29. November 1995519
-a. …520
+Schlussbestimmungen der Änderung vom 17. Juni 1985518
+Schlussbestimmungen der Änderung vom 13. September 1995519
+Schlussbestimmungen der Änderung vom 29. November 1995520
+a. …521
 b. Überführung laufender Renten
 1 Führt die Umrechnung der Renten von verwitweten Personen nach Ziffer 1 Buch-
 
@@ -6272,14 +6269,14 @@ Nach dem Tod eines Ehegatten erhöht sich der Zuschlag um einen Drittel.
 
 betrags beim Rentenvorbezug nach Artikel 56 Absatz 2 AHVV pro Vorbezugsjahr
 3,4 Prozent der vorbezogenen Rente.
-517
+518
 
 AS 1985 913. Aufgehoben durch Ziff. IV 42 der V vom 22. Aug. 2007 zur formellen
 Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-518 AS 1995 4376. Aufgehoben durch Ziff. IV 42 der V vom 22. Aug. 2007 zur formellen
+519 AS 1995 4376. Aufgehoben durch Ziff. IV 42 der V vom 22. Aug. 2007 zur formellen
 Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-519 AS 1996 668
-520 Aufgehoben durch Ziff. IV 42 der V vom 22. Aug. 2007 zur formellen Bereinigung des
+520 AS 1996 668
+521 Aufgehoben durch Ziff. IV 42 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
 94
@@ -6307,13 +6304,13 @@ diesen mit der gleichen Zahlung portofrei auch andere periodische Versicherungso
 verbundene selbständige Versicherungs- oder Fürsorgeeinrichtung ausrichten.
 5 Die Arbeitgeber dürfen nur dann die Renten einer Drittperson oder Behörde aus-
 
-zahlen, wenn die Ausgleichskasse dies verfügt hat.521
+zahlen, wenn die Ausgleichskasse dies verfügt hat.522
 6 Die Arbeitgeber können von der Ausgleichskasse die für die Auszahlung der Ren-
 
 ten und Hilflosenentschädigungen notwendigen Mittel monatlich als zinslosen Vorschuss verlangen.
 
-Schlussbestimmung der Änderung vom 16. September 1996522
-Schlussbestimmungen der Änderung vom 27. April 1998523
+Schlussbestimmung der Änderung vom 16. September 1996523
+Schlussbestimmungen der Änderung vom 27. April 1998524
 1 Leistungsverträge nach Artikel 224 Absatz 1 sind mit Organisationen, die beim
 
 Inkrafttreten der Verordnungsänderung bereits beitragsberechtigt sind, spätestens bis
@@ -6323,18 +6320,18 @@ Ende 1999 abzuschliessen.
 zum Inkrafttreten der Leistungsverträge, längstens jedoch bis Ende 1999,
 erhalten Organisationen nach Artikel 222 Absatz 1 Buchstabe a Beiträge nach bisherigem Recht.
 
-Abweichende Regelung für die Beitragsjahre 2000 und 2001524
+Abweichende Regelung für die Beitragsjahre 2000 und 2001525
 1 In Abweichung von den Artikeln 22 Absatz 1 und 29 Absatz 1 wird der Jahresbei-
 
 trag für die Beitragsperiode 2000/2001 für jedes Beitragsjahr einzeln festgesetzt.
-521
+522
 
 Fassung gemäss Ziff. I der V vom 11. Sept. 2002, in Kraft seit 1. Jan. 2003
 (AS 2002 3710).
-522 AS 1996 2758. Aufgehoben durch Ziff. IV 42 der V vom 22. Aug. 2007 zur formellen
+523 AS 1996 2758. Aufgehoben durch Ziff. IV 42 der V vom 22. Aug. 2007 zur formellen
 Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-523 AS 1998 1499
-524 Eingefügt durch Ziff. I der V vom 10. Nov. 1999, in Kraft seit 1. Jan. 2000
+524 AS 1998 1499
+525 Eingefügt durch Ziff. I der V vom 10. Nov. 1999, in Kraft seit 1. Jan. 2000
 (AS 1999 3044).
 
 95
@@ -6347,13 +6344,13 @@ Alters- und Hinterlassenenversicherung
 
 sen.
 
-Schlussbestimmungen der Änderung vom 1. März 2000525
+Schlussbestimmungen der Änderung vom 1. März 2000526
 1 Die Erhebung der Beiträge der Selbständigerwerbenden, Nichterwerbstätigen und
 
 der Arbeitnehmer nicht beitragspflichtiger Arbeitgeber für Kalenderjahre vor dem
 Inkrafttreten dieser Änderung richtet sich nach bisherigem Recht.
 2 Auf Kapitalgewinnen nach Artikel 17, die vor dem Inkrafttreten dieser Änderung
-erzielt wurden und die einer Jahressteuer nach Artikel 47 oder 218 Absatz 2 DBG526
+erzielt wurden und die einer Jahressteuer nach Artikel 47 oder 218 Absatz 2 DBG527
 unterliegen oder bei Veranlagung der direkten Bundessteuer nach Artikel 41 DBG
 weder im ordentlichen noch im ausserordentlichen Verfahren erfasst werden können,
 wird ein Sonderbeitrag nach den bisherigen Artikeln 23bis, 23bis a und 23ter erhoben.
@@ -6377,7 +6374,7 @@ bisherige Artikel 41bis Absatz 2 Buchstabe c Anwendung.
 der Zinsenlauf und der Zinssatz nach bisherigem Recht, wenn die Betreibung vor
 dem Inkrafttreten dieser Änderung eingeleitet wurde.
 
-Schlussbestimmung der Änderung vom 17. Oktober 2007527
+Schlussbestimmung der Änderung vom 17. Oktober 2007528
 1 Die Artikel 8bis und 8ter finden Anwendung auf die ab Inkrafttreten dieser Änderung ausbezahlten Sozialleistungen, auf denen zu diesem Zeitpunkt noch keine
 Beiträge erhoben worden sind.
 2 Bei der Ermittlung des im Jahr des Inkrafttretens der Änderung von Artikel 18
@@ -6385,9 +6382,9 @@ Beiträge erhoben worden sind.
 Absatz 1bis erzielten Einkommens aus selbstständiger Erwerbstätigkeit können nur
 die in diesem und dem unmittelbar vorangegangenen Beitragsjahr eingetretenen und
 verbuchten Geschäftsverluste abgezogen werden.
-525
 526
 527
+528
 
 96
 
@@ -6399,7 +6396,7 @@ AS 2007 5125
 
 AHVV
 
-Schlussbestimmungen zur Änderung vom 7. November 2007528
+Schlussbestimmungen zur Änderung vom 7. November 2007529
 1 Organe, die mit der Durchführung, Kontrolle oder Aufsicht der folgenden Sozial-
 
 versicherungen betraut sind, verwenden die Versichertennummer nach bisherigem
@@ -6410,36 +6407,36 @@ AHV nach dem AHVG;
 
 b.
 
-Invalidenversicherung nach dem IVG529;
+Invalidenversicherung nach dem IVG530;
 
 c.
 
-Ergänzungsleistungen nach dem Bundesgesetz vom 19. März 1965530 über
+Ergänzungsleistungen nach dem Bundesgesetz vom 19. März 1965531 über
 Ergänzungsleistungen zur Alters-, Hinterlassenen- und Invalidenversicherung;
 
 d.
 
 Erwerbsersatzordnung nach dem Erwerbsersatzgesetz vom 25. September
-1952531;
+1952532;
 
 e.
 
-Familienzulagen in der Landwirtschaft nach dem FLG532.
+Familienzulagen in der Landwirtschaft nach dem FLG533.
 
 2 Organe, die mit der Durchführung, Kontrolle oder Aufsicht der Arbeitslosenversi-
 
-cherung nach dem Arbeitslosenversicherungsgesetz vom 25. Juni 1982533 beauftragt
+cherung nach dem Arbeitslosenversicherungsgesetz vom 25. Juni 1982534 beauftragt
 sind, können die Versichertennummer nach bisherigem Recht bis am 31. Dezember
 2008 verwenden.
 3 Bis zum 31. Dezember 2008 weist die ZAS zusätzlich zur Versichertennummer
 
 nach neuem Recht die Versichertennummer nach bisherigem Recht zu.
 
-Schlussbestimmungen zur Änderung vom 7. November 2007534
+Schlussbestimmungen zur Änderung vom 7. November 2007535
 Die Artikel 222–225 finden nur Anwendung auf die nach Inkrafttreten der Änderung
 vom 7. November 2007 dieser Verordnung beginnenden Aus- und Weiterbildungen.
 
-Schlussbestimmungen der Änderung vom 24. September 2010535
+Schlussbestimmungen der Änderung vom 24. September 2010536
 1 Die Bestimmungen über die Vergütung für Steuermeldungen nach den Artikeln 27
 
 Absatz 4 und 29 Absatz 7 gelten für die ab dem Zeitpunkt des Inkrafttretens dieser
@@ -6447,15 +6444,15 @@ Absatz 4 und 29 Absatz 7 gelten für die ab dem Zeitpunkt des Inkrafttretens die
 2 Steuerbehörden, die ihre Meldungen nicht über die zentrale Informatik- und Kom-
 
 munikationsplattform des Bundes Sedex übermitteln, erhalten pro Beitragsjahr für
-528
 529
 530
-
 531
+
 532
 533
 534
 535
+536
 
 AS 2007 5271
 SR 831.20
