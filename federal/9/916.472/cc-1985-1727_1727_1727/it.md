@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Ordinanza del 30 ottobre 1985 sulle tasse dell'Ufficio federale della sicurezza alimentare e di veterinaria (Ordinanza sulle tasse dell'USAV)"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20110101-it-pdf-a.pdf"
+version: "2012-01-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20120101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sulle tasse dell’Ufficio federale di veterinaria
 916.472
 
 (Ordinanza sulle tasse dell’UFV)1
-del 30 ottobre 1985 (Stato 1° gennaio 2011)
+del 30 ottobre 1985 (Stato 1° gennaio 2012)
 
 Il Consiglio federale svizzero,
 visto l’articolo 7 capoverso 2 della legge del 16 dicembre 20052 sulla protezione
@@ -42,7 +42,7 @@ specie nell’ambito del commercio internazionale.
 
 RU 1985 1727
 1
-Nuovo testo giusta il n. 2 dell'all. 2 all'O del 1° set. 2010 concernente il sistema
+Nuovo testo giusta il n. 2 dell’all. 2 all’O del 1° set. 2010 concernente il sistema
 d’informazione elettronico per la gestione degli esperimenti sugli animali, in vigore
 dal 1° gen. 2011 (RU 2010 3953).
 2
@@ -58,7 +58,7 @@ RS 812.21
 7
 RS 0.916.026.81
 8
-Nuovo testo giusta il n. 2 dell'all. 2 all'O del 1° set. 2010 concernente il sistema
+Nuovo testo giusta il n. 2 dell’all. 2 all’O del 1° set. 2010 concernente il sistema
 d’informazione elettronico per la gestione degli esperimenti sugli animali, in vigore
 dal 1° gen. 2011 (RU 2010 3953).
 9
@@ -280,7 +280,7 @@ Nuovo testo giusta il n. I dell’O del 18 apr. 2007, in vigore dal 1° lug. 200
 2785).
 RS 453
 RS 632.10
-Introdotto dal n. I dell'O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4193).
+Introdotto dal n. I dell’O del 27 ago. 2008, in vigore dal 1° ott. 2008 (RU 2008 4193).
 RS 916.443.12
 RS 916.443.13
 
@@ -422,7 +422,7 @@ funzione del tempo impiegato più le spese.
 1992 3, 1993 820 all. n. 1 1565 art. 13 cpv. 1 2812, 1994 2 269 364,1995 3 3867 all.
 n. 8 5067, 1997 230 299, 1998 726, 1999 577, 2000 419 all. n. 1 2953. RU 2001 2197
 all. n. I 2]
-Nuovo testo giusta il n. 2 dell'all. 2 all'O del 1° set. 2010 concernente il sistema
+Nuovo testo giusta il n. 2 dell’all. 2 all’O del 1° set. 2010 concernente il sistema
 d’informazione elettronico per la gestione degli esperimenti sugli animali, in vigore
 dal 1° gen. 2011 (RU 2010 3953).
 RS 455.1
@@ -512,25 +512,26 @@ Nuovo testo giusta il n. I dell’O dell’8 mar. 2002, in vigore dal 1° giu. 2
 
 Agricoltura
 
-Sezione 6: 38 ...
-Art. 23
+Sezione 6: ...
+Art. 2338
 
-Sezione 7: 39 ...
-Art. 24
+Sezione 7: ...
+Art. 2439
 
 Sezione 8:40
 Perfezionamento ed esami degli organi incaricati di assumere
-le varie funzioni nel Servizio veterinario pubblico
+le varie funzioni nel settore veterinario pubblico41
 Art. 24a
 1 Per il perfezionamento degli organi incaricati di assumere le varie funzioni nel
 
-Servizio veterinario pubblico, l’Ufficio federale riscuote i seguenti importi massimi
-per coprire le spese dei corsi:
+settore veterinario pubblico, l’Ufficio federale riscuote la seguente tassa massima:42
 Fr.
 
 a.
 
 per i veterinari ufficiali
+
+4000.–
 
 b.
 
@@ -542,71 +543,160 @@ c.
 
 per gli esperti ufficiali
 
-2500.–
+1000.–
 
-d.
-
-per gli assistenti specializzati ufficiali
+e.44 per gli assistenti specializzati ufficiali incaricati di altri
+compiti
 
 1000.–
 
 2 Per l’esame, esso riscuote le tasse seguenti:
 
-4000.–
-
-Fr.
-
 a.
+38
+39
+40
+
+41
+
+42
+
+43
+
+44
+
+8
+
+2500.–
+
+d.43 per gli assistenti specializzati ufficiali addetti al controllo
+degli animali da macello e al controllo delle carni
 
 per i veterinari ufficiali
 
+Fr.
+
 800.–
+
+Abrogato dal n. I dell’O del 27 ago. 2008, con effetto dal 1° ott. 2008 (RU 2008 4193).
+Abrogato dal n. I dell’O dell’8 mar. 2002 (RU 2002 1422).
+Introdotta dal n. 5 dell’all. 3 all’O del 17 mag. 1995 sull’igiene delle carni, in vigore dal
+1° lug. 1995 (RU 1995 1666). Nuovo testo giusta il n. 6 dell’all. 2 dell’O del 24 gen. 2007
+concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate
+nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+Nuovo testo giusta il n. II 8 dell’all. 2 all’O del 16 nov. 2011 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario
+pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
+Nuovo testo giusta il n. II 8 dell’all. 2 all’O del 16 nov. 2011 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario
+pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
+Nuovo testo giusta il n. II 8 dell’all. 2 all’O del 16 nov. 2011 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario
+pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
+Introdotta dal n. II 8 dell’all. 2 all’O del 16 nov. 2011 concernente la formazione, il
+perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario
+pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
+
+916.472
+
+Tasse dell’Ufficio federale di veterinaria
+
+Fr.
 
 b.
 
 per i veterinari ufficiali dirigenti
-
-600.–
 
 c.
 
 per gli esperti ufficiali
 
 600.–
+600.–
 
-d.
-
-per gli assistenti specializzati ufficiali (fatta salva la lettera e)
+d.45 per gli assistenti specializzati ufficiali addetti al controllo
+degli animali da macello e al controllo delle carni
 
 400.–
 
-e.
+e.46 per gli assistenti specializzati ufficiali incaricati di altri
+compiti
 
-per gli assistenti specializzati ufficiali che effettuano soltanto
-gli esami trichinoscopici
-
-100.–
+400.–
 
 3 Per il rilascio dell’attestato di capacità ai candidati che hanno superato l’esame,
 
 esso riscuote una tassa di 50 franchi.
 
-38
-39
-40
+Sezione 9:47
+Utilizzo del sistema d’informazione elettronico per la gestione
+degli esperimenti sugli animali
+Art. 24b
+1 Per l’utilizzo del sistema d’informazione elettronico per la gestione degli esperi-
 
-8
+menti sugli animali l’Ufficio federale riscuote dai Cantoni le tasse seguenti:
 
-Abrogata dal n. I dell'O del 27 ago. 2008, con effetto dal 1° ott. 2008 (RU 2008 4193).
-Abrogata dal n. I dell’O dell’8 mar. 2002 (RU 2002 1422).
-Introdotta dal n. 5 dell’all. 3 all’O del 17 mag. 1995 sull’igiene delle carni, in vigore dal
-1° lug. 1995 (RU 1995 1666). Nuovo testo giusta il n. 6 dell’all. 2 dell’O del 24 gen. 2007
-concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate
-nel Servizio veterinario pubblico, in vigore dal 1° apr. 2007 (RU 2007 561).
+Fr.
 
-Tasse dell’Ufficio federale di veterinaria
+a.
+
+rilascio dell’autorizzazione di eseguire un esperimento
+sugli animali o di gestire un centro di detenzione di
+animali da laboratorio, inclusa la redazione di rapporti;
+
+200.– fino a 300.–
+
+b.
+
+rilascio dell’autorizzazione dicompletare un esperimento
+sugli animali o un centro di detenzione di animali da
+laboratorio;
+
+60.– fino a 80.–
+
+rilascio di decisioni concernenti linee e ceppi con mutazioni patologiche (art. 127 OPAn);
+
+200.– fino a 300.–
+
+complementi di decisioni concernenti linee e ceppi con
+mutazioni patologiche (art. 127 OPAn);
+
+60.– fino a 80.–
+
+annualmente per l’accreditamento di una persona, inclusa la gestione continua della formazione, del perfezionamento e dell’aggiornamento.
+
+60.– fino a 80.–
+
+c.
+d.
+e.
+
+45
+
+46
+
+47
+
+Nuovo testo giusta il n. II 8 dell’all. 2 all’O del 16 nov. 2011 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario
+pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
+Nuovo testo giusta il n. II 8 dell’all. 2 all’O del 16 nov. 2011 concernente la formazione,
+il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario
+pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
+Introdotta dal n. 2 dell’all. 2 all’O del 1° set. 2010 concernente il sistema d’informazione
+elettronico per la gestione degli esperimenti sugli animali, in vigore dal 1° gen. 2012
+(RU 2010 3953).
+
+9
 
 916.472
+
+Agricoltura
+
+2 Se
+
+l’UFV svolge i compiti di un Cantone che non lavora con il sistema
+d’informazione elettronico, la tassa ammonta al doppio dell’importo di cui al capoverso 1.
 
 Capitolo 3: Disposizioni finali
 Art. 25
@@ -616,43 +706,48 @@ Diritto previgente: abrogazioni
 Sono abrogate:
 1.
 
-La tariffa del 13 giugno 197741 delle tasse dell’Ufficio federale di veterinaria;
+La tariffa del 13 giugno 197748 delle tasse dell’Ufficio federale di veterinaria;
 
 2.
 
-La tariffa delle tasse del 1° aprile 197242 per la visita veterinaria di confine
+La tariffa delle tasse del 1° aprile 197249 per la visita veterinaria di confine
 del bestiame esportato temporaneamente nella Repubblica federale di Germania o in Austria a scopo d’alpeggio o di svernamento.
 
 Art. 26
 
 Disposizione transitoria
 
-La tariffa del 13 giugno 197743 è applicabile alle prestazioni fornite prima dell’entrata in vigore della presente ordinanza.
+La tariffa del 13 giugno 197750 è applicabile alle prestazioni fornite prima dell’entrata in vigore della presente ordinanza.
 Art. 27
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1986.
 
-41
-42
-43
+48
+49
+50
+
+10
 
 [RU 1977 1230, 1981 572 art. 72 n. 5 1248 art. 24 n. 2, 1979 2633 art. 2 n. 7]
 [RU 1972 715]
 [RU 1977 1230, 1981 572 art. 72 n. 5 1248 art. 24 n. 2, 1979 2633 art. 2 n. 7]
 
-9
+Tasse dell’Ufficio federale di veterinaria
 
 916.472
+Allegato51
 
-Agricoltura
-
-Allegato44
-
-44
-
-10
+51
 
 Introdotto dal n. II dell’O dell’8 mar. 2002 (RU 2002 1422). Abrogato dal n. I dell’O del
 18 apr. 2007, con effetto dal 1° lug. 2007 (RU 2007 2785).
+
+11
+
+916.472
+
+12
+
+Agricoltura
